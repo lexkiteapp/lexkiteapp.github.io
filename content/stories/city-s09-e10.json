@@ -1,0 +1,546 @@
+{
+ "id": "city-s09-e10",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 10,
+ "level": "B1",
+ "title": "The Seventh Sign",
+ "summary": "Seven sentence patterns come together at the seventh sign in the courtyard above the bay.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-23924d73",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Seven Empty Circles",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Each symbol has a matching circle.",
+     "img": "c1-p01-6460c7cd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you recognise the first symbol?",
+     "img": "c1-p02-d7dc2a9b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That symbol reminds me of our first request.",
+     "img": "c1-p03-47194292",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The sequence begins with a door.",
+     "img": "c1-p04-a267e202",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you repeat the polite request?",
+     "img": "c1-p05-9f9acfb9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please open the door.",
+     "img": "c1-p06-adfb8dc9",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That signal means the sentence worked.",
+     "img": "c1-p07-1af7681d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The next pattern involves water.",
+     "img": "c1-p08-7d1a1845",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I have some water, please?",
+     "img": "c1-p09-84627afe",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We received a response again.",
+     "img": "c1-p10-e9056665",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to complete the whole sequence.",
+     "img": "c1-p11-ba3fdd5f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What does the bridge symbol mean?",
+     "img": "c1-p12-b544f8f8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "symbol",
+    "request",
+    "sequence",
+    "repeat",
+    "signal",
+    "pattern",
+    "response",
+    "complete"
+   ],
+   "quiz": [
+    {
+     "q": "What is the first carving?",
+     "options": [
+      "Door",
+      "Boat",
+      "Leaf"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Door\"."
+    },
+    {
+     "q": "What lights the second circle?",
+     "options": [
+      "A key",
+      "A polite request for water",
+      "A bell"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A polite request for water\"."
+    },
+    {
+     "q": "How many circles remain dark?",
+     "options": [
+      "Two",
+      "Seven",
+      "Five"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Five\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "How many circles glow?"
+   },
+   "say": {
+    "q": "Ask someone to repeat a request.",
+    "a": [
+     "Could you repeat the polite request?"
+    ]
+   }
+  },
+  {
+   "title": "Remember the Trail",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "I recognise that bridge from yesterday.",
+     "img": "c2-p01-1d9127f2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The bridge is across the stream.",
+     "img": "c2-p02-640245ea",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The response is another golden light.",
+     "img": "c2-p03-745e44a6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to describe the compass next.",
+     "img": "c2-p04-8759a951",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The compass is round and gold.",
+     "img": "c2-p05-c77b5595",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I recognise the next pattern too.",
+     "img": "c2-p06-e95cf091",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Turn left at the corner.",
+     "img": "c2-p07-0a73c60e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The meaning matters more than the exact voice.",
+     "img": "c2-p08-e0fed6ab",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Could you repeat the lantern request?",
+     "img": "c2-p09-1ea29628",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "May I borrow a lantern, please?",
+     "img": "c2-p10-2285e92e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can combine what we learned.",
+     "img": "c2-p11-98ccce03",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Only the final signal is missing.",
+     "img": "c2-p12-d6aed4a9",
+     "h": 810
+    }
+   ],
+   "words": [
+    "response",
+    "pattern",
+    "request",
+    "repeat",
+    "combine",
+    "signal"
+   ],
+   "quiz": [
+    {
+     "q": "What is the fourth object?",
+     "options": [
+      "Lantern",
+      "Compass",
+      "Cup"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Compass\"."
+    },
+    {
+     "q": "Which direction does James give?",
+     "options": [
+      "Right",
+      "Back",
+      "Left"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Left\"."
+    },
+    {
+     "q": "How many circles glow now?",
+     "options": [
+      "Six",
+      "Four",
+      "Seven"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Six\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "How many circles are lit?"
+   },
+   "say": {
+    "q": "Explain how to use earlier lessons.",
+    "a": [
+     "We can combine what we learned."
+    ]
+   }
+  },
+  {
+   "title": "Not Just a Password",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "The last symbol shows two open hands.",
+     "img": "c3-p01-5122325b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could we repeat the comparison pattern?",
+     "img": "c3-p02-b3e135be",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The lower route is longer but safer.",
+     "img": "c3-p03-282b6e32",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That response is different this time.",
+     "img": "c3-p04-a31448eb",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Perhaps the meaning is about helping someone.",
+     "img": "c3-p05-3dfd039c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need to combine a question and answer.",
+     "img": "c3-p06-60c47938",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you help me read this map?",
+     "img": "c3-p07-d640d96b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Of course, I can show you the route.",
+     "img": "c3-p08-1891a262",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That exchange made the circle flash!",
+     "img": "c3-p09-df9d6535",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "If we listen, we can complete the task.",
+     "img": "c3-p10-22087706",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Let's repeat the exchange with a clear answer.",
+     "img": "c3-p11-16ff77ad",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What does this symbol mean?",
+     "img": "c3-p12-19a720a1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "symbol",
+    "repeat",
+    "pattern",
+    "response",
+    "combine",
+    "exchange",
+    "complete"
+   ],
+   "quiz": [
+    {
+     "q": "What does the final carving show?",
+     "options": [
+      "Two hands",
+      "Two cups",
+      "Two boats"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"The last symbol shows two open hands.\""
+    },
+    {
+     "q": "What makes the circle flash?",
+     "options": [
+      "A compass",
+      "A conversation",
+      "A flag"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A conversation\"."
+    },
+    {
+     "q": "What should they combine?",
+     "options": [
+      "Two keys",
+      "Two maps",
+      "A question and answer"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"We need to combine a question and answer.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "Which circle flashes?"
+   },
+   "say": {
+    "q": "Explain why listening matters.",
+    "a": [
+     "If we listen, we can complete the task."
+    ]
+   }
+  },
+  {
+   "title": "The Last Light",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "It means we should help each other.",
+     "img": "c4-p01-b6bc7af5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That exchange has a clear meaning.",
+     "img": "c4-p02-3f003e67",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you show me the next path?",
+     "img": "c4-p03-0ba4c7e7",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, follow the path towards the stone gate.",
+     "img": "c4-p04-e14fc867",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The final signal is staying on!",
+     "img": "c4-p05-420ad037",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We managed to complete the sequence together.",
+     "img": "c4-p06-6b404b50",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My sandwich never gives a useful response.",
+     "img": "c4-p07-957d999c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We had to combine speaking with listening.",
+     "img": "c4-p08-1c9fd907",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The arch is opening at last.",
+     "img": "c4-p09-fb522b65",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "There is another gate beyond this one.",
+     "img": "c4-p10-7b77efe6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at that familiar pair of leaves.",
+     "img": "c4-p11-e77310a3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Who designed this place for everyone?",
+     "img": "c4-p12-ae893b5b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "exchange",
+    "signal",
+    "sequence",
+    "complete",
+    "response",
+    "combine"
+   ],
+   "quiz": [
+    {
+     "q": "What stays lit?",
+     "options": [
+      "The lantern",
+      "The seventh circle",
+      "The tower"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The seventh circle\"."
+    },
+    {
+     "q": "What appears beyond the arch?",
+     "options": [
+      "A boat",
+      "A fountain",
+      "Another gate"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"There is another gate beyond this one.\""
+    },
+    {
+     "q": "What emblem is on that gate?",
+     "options": [
+      "Two leaves",
+      "A cup",
+      "A clock"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Two leaves\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What emblem is carved on the gate?"
+   },
+   "say": {
+    "q": "Ask for directions.",
+    "a": [
+     "Could you show me the next path?"
+    ]
+   }
+  }
+ ]
+}

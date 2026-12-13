@@ -4211,5 +4211,295 @@
    "산 말까": "Ini bukan bentuk valid; polanya -(으)ㄹ까 말까, yaitu batang verba plus ㄹ까 lalu 말까.",
    "만든 말까": "Ini bukan bentuk valid; polanya -(으)ㄹ까 말까, yaitu batang verba plus ㄹ까 lalu 말까."
   }
+ },
+ "depends-gi-narumida": {
+  "t": "-기 나름이다 – tergantung bagaimana melakukannya",
+  "x": "Tambahkan 기 나름이다 pada batang kata kerja untuk mengatakan bahwa hasilnya bergantung pada cara seseorang melakukan sesuatu: 생각하다 → 생각하기 나름이에요. Tidak ada kala atau ㄴ/는 sebelum 기, dan bentuk tak beraturan tetap seperti batang kamus (만들기, 듣기, 짓기). \"행복은 생각하기 나름이에요.\" (Kebahagiaan tergantung bagaimana kita memikirkannya.) \"맛은 만들기 나름이에요.\" (Rasanya tergantung cara membuatnya.) Untuk faktor biasa, pakai N에 달려 있다 ('tergantung pada N'), seperti \"성공은 노력에 달려 있어요.\" (Keberhasilan tergantung usaha.) Untuk 'persis seperti yang dilakukan' pakai -는 대로, bukan 기 나름이다.",
+  "mw": [
+   "기 melekat pada batang kata; 생각하는 나름이다 salah, jadi pakai 생각하기 나름이에요.",
+   "ㄹ tetap ada sebelum 기, sehingga 만들으기 tidak sah; bentuk yang benar 만들기 나름이에요.",
+   "Bentuk lampau seperti 키운 tidak bisa berada sebelum 나름이다; pakai 키우기 나름이에요."
+  ],
+  "ow": {
+   "생각하는": "생각하는 adalah bentuk adnominal dan tidak bisa mendahului 나름이다; yang diperlukan 기, yaitu 생각하기.",
+   "생각한": "생각한 adalah adnominal lampau dan tidak bisa mendahului 나름이다; bentuknya 생각하기.",
+   "생각하면": "생각하면 berarti 'kalau berpikir'; tidak cocok dengan pola 기 나름이다 yang memerlukan 생각하기.",
+   "키운": "키운 adalah adnominal lampau dan tidak bisa mendahului 나름이다; yang diperlukan 키우기.",
+   "키우는": "키우는 adalah bentuk adnominal dan tidak bisa mendahului 나름이다; pola ini memerlukan 키우기.",
+   "키워서": "키워서 berarti 'membesarkan lalu'; tidak bisa mendahului 나름이라고, yang memerlukan 키우기.",
+   "만들으기": "만들으기 menambahkan 으 yang tidak perlu setelah ㄹ; 만들다 cukup memakai 기, yaitu 만들기.",
+   "만드기": "만드기 salah menghilangkan ㄹ sebelum 기; ㄹ tetap ada, yaitu 만들기.",
+   "만든": "만든 adalah adnominal lampau dan tidak bisa mendahului 나름이에요; pakai 만들기.",
+   "들기": "들기 salah mengubah ㄷ menjadi ㄹ; perubahan hanya terjadi sebelum vokal, jadi 듣기.",
+   "들으기": "들으기 menambahkan 으 sebelum 기, padahal 기 tidak memerlukan vokal penghubung; bentuknya 듣기.",
+   "들었기": "들었기 menambahkan penanda lampau, padahal 기 나름이다 memakai batang polos 듣기.",
+   "쓰는": "쓰는 adalah bentuk adnominal dan tidak bisa mendahului 나름이라서; pola ini memerlukan 쓰기.",
+   "쓴": "쓴 adalah adnominal lampau dan tidak bisa mendahului 나름이라서; pola ini memerlukan 쓰기.",
+   "써서": "써서 berarti 'memakai lalu'; tidak cocok dengan pola 기 나름이다 yang memerlukan 쓰기.",
+   "지기": "지기 salah menghilangkan ㅅ pada 짓다; ㅅ hanya hilang sebelum vokal, jadi 짓기.",
+   "지으기": "지으기 menerapkan perubahan ㅅ sebelum 기, padahal 기 diawali konsonan; pakai 짓기.",
+   "짓는": "짓는 adalah bentuk adnominal dan tidak bisa mendahului 나름이라서; pola ini memerlukan 짓기."
+  }
+ },
+ "do-then-switch-assda-ga": {
+  "t": "-았다가/-었다가 – melakukan, lalu (hasilnya berbalik)",
+  "x": "Tambahkan 았다가 setelah batang berakhiran ㅏ atau ㅗ dan 었다가 setelah batang lain, dengan subjek yang sama sepanjang kalimat: 가다 → 갔다가, 사다 → 샀다가, 입다 → 입었다가, 켜다 → 켰다가, 쓰다 → 썼다가. Tindakan pertama sudah selesai, lalu tindakan berikutnya membalikkan, membatalkan, atau bertentangan dengannya. \"옷을 샀다가 환불했어요.\" (Saya membeli baju, tetapi lalu mengembalikannya.) \"불을 켰다가 껐어요.\" (Saya menyalakan lampu, lalu mematikannya.) -다가 biasa berarti menyela tindakan yang sedang berlangsung, jadi tidak cocok di sini.",
+  "mw": [
+   "Tindakan pertama sudah selesai, jadi pakai 샀다가 dengan lampau 았/었, bukan 사다가 biasa.",
+   "켜다 menyatu dengan 었 menjadi 켰, jadi 켜었다가 salah; bentuk yang benar 켰다가.",
+   "Bentuk kini 는/ㄴ tidak bisa berada sebelum 다가 di sini; pakai 았/었, seperti 입었다가, untuk tindakan yang sudah selesai."
+  ],
+  "ow": {
+   "사다가": "사다가 tidak memiliki penanda lampau; artinya 'di tengah membeli', bukan pembelian yang sudah selesai.",
+   "산다가": "산다가 menaruh ㄴ kini sebelum 다가, yang tidak pernah terjadi; pembelian selesai adalah 샀다가.",
+   "살다가": "살다가 berasal dari 살다 'hidup', jadi artinya 'hidup, lalu', bukan pembelian.",
+   "열면서": "열면서 berarti 'sambil membuka', yaitu tindakan bersamaan, bukan yang dibatalkan.",
+   "열으다가": "열으다가 menambahkan 으 berlebih pada 열다; batangnya tetap 열, bentuknya 열었다가.",
+   "열었어서": "열었어서 bukan akhiran yang sah; 어서 tidak pernah mengikuti 었 lampau, jadi pakai 열었다가.",
+   "키었다가": "키었다가 adalah ejaan salah untuk 켜다; bentuk kontraksi yang benar 켰다가.",
+   "켜었다가": "켜었다가 membiarkan vokal tidak menyatu; 켜다 ditambah 었 harus menjadi 켰다가.",
+   "켠다가": "켠다가 menaruh ㄴ kini sebelum 다가, yang tidak pernah terjadi; bentuknya 켰다가.",
+   "쓰었다가": "쓰었다가 melewatkan penghilangan ㅡ; 쓰다 ditambah 었 harus menjadi 썼다가.",
+   "쓴다가": "쓴다가 menaruh ㄴ kini sebelum 다가, yang tidak pernah terjadi; bentuknya 썼다가.",
+   "쓸다가": "쓸다가 berasal dari 쓸다 'menyapu', bukan 쓰다, sehingga maknanya berubah.",
+   "가았다가": "가았다가 membiarkan 가 dan 았 tidak menyatu; bentuk gabungan yang benar 갔다가.",
+   "간다가": "간다가 menaruh ㄴ kini sebelum 다가, yang tidak pernah terjadi; bentuknya 갔다가.",
+   "갔는다가": "갔는다가 menambahkan 는 berlebih setelah 갔 lampau; 다가 langsung melekat, jadi 갔다가.",
+   "벗어었다가": "벗어었다가 menyisipkan 어 dua kali; batang langsung memakai 었, jadi 벗었다가.",
+   "벗은다가": "벗은다가 mencampur pengubah lampau 은 dengan 다가, yang tidak pernah terjadi; pakai 벗었다가.",
+   "벗었다고": "벗었다고 adalah akhiran kutipan, bukan penghubung 'melepas, lalu'; pakai 벗었다가."
+  }
+ },
+ "even-joecha": {
+  "t": "조차 – bahkan (kasus ekstrem)",
+  "x": "Tambahkan 조차 langsung pada nomina: 이름 → 이름조차, 한 잔 → 한 잔조차. Dengan kata kerja, tambahkan 기 dulu: 일어나기조차. Setelah 에게 ia berada paling akhir: 가족에게조차. Ia menggantikan 이/가 dan 을/를, dan memerlukan akhiran negatif atau yang menyatakan kesulitan. \"이름조차 몰라요.\" (Saya bahkan tidak tahu namanya.) \"가족에게조차 말하지 못했어요.\" (Saya bahkan tidak bisa memberi tahu keluarga saya.) \"일어나기조차 힘들어요.\" (Bangun saja sulit.) Ini bersifat formal dan dipakai dalam tulisan. Jangan pernah dipakai dalam kalimat positif biasa.",
+  "mw": [
+   "조차 memerlukan akhiran negatif atau sulit, jadi kalimat positif salah; pakai 못 마셨어요.",
+   "조차 menggantikan 이/가, jadi 이름이조차 salah dan 이름조차 benar.",
+   "조차 berada setelah partikel 에게, jadi urutannya 가족에게조차, bukan 가족조차에게."
+  ],
+  "ow": {
+   "이름이조차": "이름이조차 menumpuk partikel subjek 이 sebelum 조차; bentuknya 이름조차.",
+   "이름마다": "이름마다 berarti 'untuk setiap nama'; bukan 'bahkan namanya'.",
+   "이름처럼": "이름처럼 berarti 'seperti namanya'; tidak bisa menandai contoh ekstrem.",
+   "가족조차에게": "가족조차에게 menaruh 조차 sebelum 에게; urutan yang benar 가족에게조차.",
+   "가족에게서조차": "가족에게서조차 menandai sumber ('dari keluarga'), padahal kata kerja memerlukan penerima: 가족에게조차.",
+   "가족에게마다": "가족에게마다 berarti 'kepada setiap anggota keluarga'; bukan 'bahkan kepada keluarga'.",
+   "한 잔마다": "한 잔마다 berarti 'setiap gelas'; bukan 'satu gelas pun tidak'.",
+   "한 잔이조차": "한 잔이조차 menumpuk partikel subjek 이 sebelum 조차; bentuknya 한 잔조차.",
+   "한 잔처럼": "한 잔처럼 berarti 'seperti segelas'; tidak bisa menyatakan 'satu gelas pun tidak'.",
+   "전문가가조차": "전문가가조차 menumpuk partikel subjek 가 sebelum 조차; bentuknya 전문가조차.",
+   "전문가에게": "전문가에게 berarti 'kepada ahli'; tidak cocok dengan makna contoh ekstrem di sini.",
+   "전문가끼리": "전문가끼리 berarti 'di antara para ahli'; bukan 'bahkan ahlinya'.",
+   "우산이조차": "우산이조차 menumpuk partikel subjek 이 sebelum 조차; bentuknya 우산조차.",
+   "우산조차가": "우산조차가 menambahkan 가 setelah 조차; di sini 조차 berdiri sendiri, jadi 우산조차.",
+   "우산마다": "우산마다 berarti 'setiap payung'; bukan 'payung pun tidak'.",
+   "일어나조차": "일어나조차 melewatkan 기; kata kerja memerlukan 기 sebelum 조차, jadi 일어나기조차.",
+   "일어나서조차": "일어나서조차 memakai penghubung 서; 조차 memerlukan bentuk nomina 일어나기조차.",
+   "일어나는조차": "일어나는조차 meninggalkan pengubah polos tanpa nomina; seharusnya 일어나기조차."
+  }
+ },
+ "every-time-eul-ttaemada": {
+  "t": "-(으)ㄹ 때마다 – setiap kali",
+  "x": "Tambahkan ㄹ 때마다 pada batang vokal dan 을 때마다 pada batang konsonan: 보다 → 볼 때마다, 먹다 → 먹을 때마다. Batang ㄹ hanya mempertahankan ㄹ (만들다 → 만들 때마다), dan kata kerja ㄷ tak beraturan berubah (듣다 → 들을 때마다). Klausa utama menyebut hasil yang rutin, kini atau lampau, bukan peristiwa tunggal. \"볼 때마다 웃어요.\" (Setiap kali melihatnya, saya tertawa.) \"갈 때마다 비가 왔어요.\" (Setiap kali saya pergi, hujan turun.) Bisa dipakai dengan kata kerja maupun kata sifat (힘들 때마다, setiap kali sulit). Jangan campur dengan ㄹ 때 (ketika) yang menggambarkan satu kesempatan.",
+  "mw": [
+   "듣다 tak beraturan ㄷ, jadi 듣을 때마다 salah; sebelum vokal menjadi 들을 때마다.",
+   "Kata kerja batang ㄹ seperti 만들다 tidak memakai 을, jadi 만들을 때마다 salah; katakan 만들 때마다.",
+   "때까지 berarti 'sampai' dan tidak bisa menyatakan pengulangan; pakai 때마다 untuk 'setiap kali'."
+  ],
+  "ow": {
+   "보을 때마다": "보을 때마다 bukan bentuk yang ada; setelah batang vokal 보- akhirannya ㄹ, jadi 볼 때마다.",
+   "보면 때마다": "보면 때마다 mencampur 면 'jika' dengan 마다; pola ini memerlukan 볼 때마다.",
+   "볼 때까지": "볼 때까지 berarti 'sampai saat melihat', bukan 'setiap kali saya melihat'.",
+   "만들을 때마다": "만들을 때마다 menambahkan 을 pada batang ㄹ; kata kerja batang ㄹ hanya memakai ㄹ tanpa 을, jadi 만들 때마다.",
+   "만들어서 때마다": "만들어서 때마다 bukan pola; 마다 mengikuti 때, jadi 만들 때마다.",
+   "만들 때까지": "만들 때까지 berarti 'sampai dia membuatnya', yang merusak makna kebiasaan.",
+   "듣을 때마다": "듣을 때마다 mengabaikan perubahan ㄷ tak beraturan; sebelum vokal 듣다 menjadi 들을 때마다.",
+   "들으면 때마다": "들으면 때마다 mencampur 면 'jika' dengan 마다; pola ini memerlukan 들을 때마다.",
+   "들을 때까지": "들을 때까지 berarti 'sampai saya mendengar', bukan 'setiap kali saya mendengar'.",
+   "가을 때마다": "가을 때마다 berarti 'musim gugur'; bentuk kata kerjanya 갈 때마다.",
+   "가면 때마다": "가면 때마다 mencampur 면 'jika' dengan 마다; pola ini memerlukan 갈 때마다.",
+   "갈 때까지": "갈 때까지 berarti 'sampai saya pergi', yang tidak menggambarkan kebiasaan berulang.",
+   "만나을 때마다": "만나을 때마다 salah menambahkan 을 pada batang vokal; pakai 만날 때마다.",
+   "만나서 때마다": "만나서 때마다 bukan pola; 마다 mengikuti 때, jadi 만날 때마다.",
+   "만날 때까지": "만날 때까지 berarti 'sampai kita bertemu', bukan 'setiap kali kita bertemu'.",
+   "힘드를 때마다": "힘드를 때마다 salah menghilangkan ㄹ pada batang; 힘들다 mempertahankannya, jadi 힘들 때마다.",
+   "힘들면 때마다": "힘들면 때마다 mencampur 면 'jika' dengan 마다; pola ini memerlukan 힘들 때마다.",
+   "힘들어서 때마다": "힘들어서 때마다 bukan pola; 마다 mengikuti 때, jadi 힘들 때마다."
+  }
+ },
+ "if-i-do-jani": {
+  "t": "-자니 – kalau dilakukan, maka… (dilema)",
+  "x": "Tambahkan 자니 langsung pada batang kata kerja dan sebutkan dua pilihan yang masing-masing ada kekurangannya: 'kalau saya A, ada masalah; kalau tidak (안 V-자니), masalah lain.' Pembicaranya orang pertama yang sama di kedua bagian. Bentuk tak beraturan tetap seperti bentuk dasar karena 자 diawali konsonan: 듣자니, 돕자니; batang ㄹ mempertahankan ㄹ (만들자니). \"가자니 멀고 안 가자니 섭섭해요.\" (Kalau pergi jauh, kalau tidak pergi saya merasa tidak enak.) \"먹자니 살찌고 안 먹자니 배고파요.\" (Makan bikin gemuk, tidak makan bikin lapar.) Berbeda dengan -(으)려니, pola ini menimbang alternatif yang nyata.",
+  "mw": [
+   "Pilihan kedua mencerminkan yang pertama, jadi tulis 안 가자니, bukan 안 가려니 yang mengubah makna.",
+   "ㄹ dipertahankan sebelum 자니, sehingga batang 만들 tetap dan 만드자니 salah; pakai 만들자니.",
+   "Batang ㄷ tak beraturan mempertahankan ㄷ sebelum konsonan, jadi 들자니 salah dan 듣자니 benar."
+  ],
+  "ow": {
+   "가려고": "가려고 berarti 'untuk pergi', jadi tidak bisa menimbang pilihan dalam dilema.",
+   "가자마자": "가자마자 berarti 'begitu saya pergi', yaitu penghubung waktu, bukan dilema.",
+   "가자고": "가자고 adalah ajakan atau kutipan 'ayo pergi', bukan cara menimbang pilihan.",
+   "먹자마자": "먹자마자 berarti 'begitu saya makan', yaitu penghubung waktu, bukan dilema.",
+   "먹으려고": "먹으려고 berarti 'untuk makan', jadi tidak bisa memaparkan pilihan beserta kekurangannya.",
+   "먹자고": "먹자고 adalah ajakan atau kutipan 'ayo makan', bukan cara menimbang pilihan.",
+   "듣자마자": "듣자마자 berarti 'begitu saya mendengar', yaitu penghubung waktu, bukan dilema.",
+   "들자니": "들자니 salah mengubah ㄷ menjadi ㄹ; ㄷ berubah hanya sebelum vokal, jadi 듣자니.",
+   "들으려고": "들으려고 berarti 'untuk mendengarkan', jadi tidak bisa menimbang pilihan dalam dilema.",
+   "만드자니": "만드자니 salah menghilangkan ㄹ; ㄹ tetap ada sebelum 자니, jadi bentuknya 만들자니.",
+   "만들려고": "만들려고 berarti 'untuk membuat', jadi tidak bisa menimbang pilihan dalam dilema.",
+   "만들자고": "만들자고 adalah ajakan atau kutipan 'ayo buat', bukan cara menimbang pilihan.",
+   "쉬자고": "쉬자고 adalah ajakan atau kutipan 'ayo istirahat', bukan cara menimbang pilihan.",
+   "쉬려고": "쉬려고 berarti 'untuk beristirahat', jadi tidak bisa menimbang pilihan dalam pasangan dilema.",
+   "쉬자마자": "쉬자마자 berarti 'begitu saya beristirahat', yaitu penghubung waktu, bukan dilema.",
+   "도우자니": "도우자니 menerapkan ㅂ tak beraturan terlalu dini; ㅂ menjadi 우 hanya sebelum vokal.",
+   "돕자마자": "돕자마자 berarti 'begitu saya membantu', yaitu penghubung waktu, bukan dilema.",
+   "돕자고": "돕자고 adalah ajakan atau kutipan 'ayo bantu', bukan cara menimbang pilihan."
+  }
+ },
+ "might-eul-su-do-itda": {
+  "t": "-(으)ㄹ 수도 있다 – mungkin / bisa jadi",
+  "x": "Pakai pola ini saat sesuatu mungkin terjadi tetapi tidak pasti. Tambahkan -ㄹ pada batang tanpa konsonan akhir dan -을 pada batang berkonsonan akhir: \"올 수도 있어요\" (mungkin datang/hujan), \"먹을 수도 있어요\" (mungkin saya makan). Batang ㄹ mempertahankan ㄹ (\"만들 수도 있어요\"), dan ㅂ tak beraturan berubah: 춥다 menjadi \"추울 수도 있어요\" (mungkin dingin). Untuk dugaan lampau pakai 았/었을: \"도착했을 수도 있어요\" (mungkin mereka sudah tiba). Ini berbeda dari -(으)ㄹ 수 있다 yang berarti kemampuan atau izin.",
+  "mw": [
+   "Dugaan masa depan memakai ㄹ, bukan ㄴ lampau, jadi katakan 올 수도 있어요, bukan 온 수도 있어요.",
+   "Batang ㄹ seperti 만들다 tidak menambah 을; bentuknya 만들 수도 있어요, bukan 만들을 수도 있어요.",
+   "Dugaan tentang hal yang sudah terjadi memerlukan 았/었을, jadi 도착했을 수도 있어요 dengan 벌써."
+  ],
+  "ow": {
+   "오는 수도 있으니까": "오는 수도 있으니까 berarti 'kadang terjadi', bukan kemungkinan sekarang; pakai 올 수도 있으니까.",
+   "온 수도 있으니까": "온 수도 있으니까 adalah pengubah lampau dan tidak bisa berada sebelum 수도 di sini; bentuknya 올 수도 있으니까.",
+   "올 것도 있으니까": "올 것도 있으니까 bukan pola ini; bentuk kemungkinannya 올 수도 있으니까.",
+   "만들을 수도 있어요": "만들을 수도 있어요 sudah berakhiran ㄹ, jadi menambahkan 을 salah; bentuknya 만들 수도 있어요.",
+   "만든 수도 있어요": "만든 수도 있어요 adalah pengubah lampau dan tidak cocok sebelum 수도 untuk 'mungkin' masa depan; pakai 만들 수도 있어요.",
+   "만들 수도 있었어요": "만들 수도 있었어요 berbentuk lampau, bertentangan dengan syarat masa depan 시간이 있으면; pakai 있어요.",
+   "도착한 수도 있어요": "도착한 수도 있어요 bukan bentuk dugaan yang sah; dugaan lampau memerlukan 도착했을 수도 있어요.",
+   "도착했는 수도 있어요": "도착했는 수도 있어요 mencampur lampau dengan pengubah kini 는; bentuknya 도착했을 수도 있어요.",
+   "도착했을 것도 있어요": "도착했을 것도 있어요 bukan pola ini; bentuknya 도착했을 수도 있어요.",
+   "춥을 수도 있으니까": "춥을 수도 있으니까 tak beraturan ㅂ, jadi ㅂ berubah menjadi 우 sebelum ㄹ, yaitu 추울 수도 있으니까.",
+   "추운 수도 있으니까": "추운 수도 있으니까 adalah pengubah kini dan tidak bisa berada sebelum 수도; bentuknya 추울 수도 있으니까.",
+   "춥는 수도 있으니까": "춥는 수도 있으니까 salah karena kata sifat tidak pernah memakai 는; bentuknya 추울 수도 있으니까.",
+   "들은 수도 있어요": "들은 수도 있어요 bukan bentuk dugaan yang sah; dugaan lampau memerlukan 들었을 수도 있어요.",
+   "듣었을 수도 있어요": "듣었을 수도 있어요 mengabaikan perubahan ㄷ tak beraturan; 듣다 menjadi 들었 sebelum vokal.",
+   "들었는 수도 있어요": "들었는 수도 있어요 mencampur lampau dengan pengubah kini 는; bentuknya 들었을 수도 있어요.",
+   "잃어버려 수도 있어서": "잃어버려 수도 있어서 kekurangan akhiran ㄹ; bentuknya 잃어버릴 수도 있어서.",
+   "잃어버리을 수도 있어서": "잃어버리을 수도 있어서 salah: batang vokal hanya memakai ㄹ, bukan 을; bentuknya 잃어버릴 수도 있어서.",
+   "잃어버린 수도 있어서": "잃어버린 수도 있어서 adalah pengubah lampau dan tidak bermakna 'mungkin' masa depan; pakai 잃어버릴 수도 있어서."
+  }
+ },
+ "on-the-way-neun-gire": {
+  "t": "-는 길에 – dalam perjalanan ke / saat bepergian",
+  "x": "Tambahkan 는 길에 pada batang kata kerja gerak untuk mengatakan bahwa ada hal lain yang terjadi atau dilakukan selama perjalanan itu: 가다 → 가는 길에, 오다 → 오는 길에, 돌아오다 → 돌아오는 길에, 출근하다 → 출근하는 길에. Selalu memakai 는, baik perjalanan menuju maupun dari suatu tempat, dan tidak pernah berbentuk lampau atau masa depan. Pakai hanya dengan kata kerja gerak. \"집에 오는 길에 빵을 샀어요.\" (Dalam perjalanan pulang, saya membeli roti.) \"나가는 길에 문 좀 닫아 주세요.\" (Tolong tutup pintu saat keluar.) Untuk kata kerja non-gerak, pakai -는 김에.",
+  "mw": [
+   "Perjalanan sedang berlangsung, jadi pakai 는 kini sebelum 길에; 간 길에 salah, 가는 길에 benar.",
+   "길에 adalah partikel tempat pada 길 'jalan', jadi 길이 tidak bisa menghubungkan klausa; katakan 가는 길에.",
+   "청소하다 bukan kata kerja gerak, jadi -는 길에 tidak cocok; pakai -는 김에 untuk memanfaatkan kesempatan."
+  ],
+  "ow": {
+   "간 길에": "간 길에 memakai 은 lampau untuk perjalanan yang sedang berlangsung; bentuknya 가는 길에.",
+   "가는 길이": "가는 길이 menjadikan 길 subjek; penghubung klausa memerlukan partikel 에, jadi 가는 길에.",
+   "가러 길에": "가러 길에 bukan pola yang sah; tujuan -러 tidak pernah bergabung dengan 길에, jadi pakai 가는 길에.",
+   "돌아온 길에": "돌아온 길에 memakai pengubah lampau; perjalanan pulang yang sedang berlangsung memerlukan 돌아오는 길에.",
+   "돌아오는 길이": "돌아오는 길이 menjadikan 길 subjek; penghubung memerlukan partikel 에 pada 돌아오는 길에.",
+   "돌아오러 길에": "돌아오러 길에 bukan pola yang sah; tujuan -러 tidak pernah bergabung dengan 길에, jadi pakai 돌아오는 길에.",
+   "출근한 길에": "출근한 길에 memakai pengubah lampau; perjalanan ke kantor yang sedang berlangsung memerlukan 출근하는 길에.",
+   "출근하는 길이": "출근하는 길이 menjadikan 길 subjek; penghubung memerlukan partikel 에 pada 출근하는 길에.",
+   "출근하러 길에": "출근하러 길에 bukan pola yang sah; tujuan -러 tidak pernah bergabung dengan 길에, jadi pakai 출근하는 길에.",
+   "나갈 길에": "나갈 길에 memakai pengubah masa depan; -는 길에 memerlukan bentuk kini 나가는 길에.",
+   "나가는 길이": "나가는 길이 menjadikan 길 subjek; penghubung memerlukan partikel 에 pada 나가는 길에.",
+   "나가러 길에": "나가러 길에 bukan pola yang sah; tujuan -러 tidak pernah bergabung dengan 길에, jadi pakai 나가는 길에.",
+   "내려온 길에": "내려온 길에 memakai pengubah lampau; perjalanan turun yang sedang berlangsung memerlukan 내려오는 길에.",
+   "내려오는 길이": "내려오는 길이 menjadikan 길 subjek; penghubung memerlukan partikel 에 pada 내려오는 길에.",
+   "내려올 길에": "내려올 길에 memakai pengubah masa depan; -는 길에 memerlukan bentuk kini 내려오는 길에.",
+   "걸어간 길에": "걸어간 길에 memakai pengubah lampau; perjalanan jalan kaki yang sedang berlangsung memerlukan 걸어가는 길에.",
+   "걸어가는 길이": "걸어가는 길이 menjadikan 길 subjek; penghubung memerlukan partikel 에 pada 걸어가는 길에.",
+   "걸어갈 길에": "걸어갈 길에 memakai pengubah masa depan; -는 길에 memerlukan bentuk kini 걸어가는 길에."
+  }
+ },
+ "rather-than-eul-ba-eneun": {
+  "t": "-(으)ㄹ 바에는 – daripada",
+  "x": "Tambahkan ㄹ 바에는 pada batang kata kerja tanpa konsonan akhir atau berakhiran ㄹ (고생하다 → 고생할 바에는, 살다 → 살 바에는), dan 을 바에는 setelah konsonan lain (입다 → 입을 바에는). Kata kerja tak beraturan berubah dulu: 돕다 → 도울, 듣다 → 들을. Pilihan pertama lebih buruk, sehingga bagian kedua biasanya memakai 차라리 dan -겠어요 atau -는 게 낫다. \"이렇게 고생할 바에는 차라리 그만두겠어요.\" (Daripada menderita seperti ini, lebih baik saya berhenti.) \"들을 바에는 책을 읽겠어요.\" (Daripada mendengarkan, saya akan membaca.)",
+  "mw": [
+   "Akhirannya harus ㄹ, bukan 는; katakan 고생할 바에는, jangan 고생하는 바에는, karena pilihan pertama hanya dibayangkan.",
+   "Batang ㄹ hanya memakai ㄹ tanpa 을 tambahan, jadi 살다 menjadi 살 바에는, bukan 살을 바에는.",
+   "듣다 tak beraturan ㄷ, dan ㄷ menjadi ㄹ sebelum vokal, jadi pakai 들을 바에는, bukan 듣을 바에는."
+  ],
+  "ow": {
+   "사는 바에는": "사는 바에는 memakai 는 kini, padahal 바에는 memerlukan akhiran ㄹ; 살다 menjadi 살 바에는.",
+   "살은 바에는": "살은 바에는 memakai akhiran lampau ㄴ, padahal 바에는 memerlukan akhiran ㄹ; bentuknya 살 바에는.",
+   "살을 바에는": "살을 바에는 mempertahankan ㄹ dan menambah 을; batang ㄹ hanya memakai ㄹ, jadi 살 바에는.",
+   "도을 바에는": "도을 바에는 menghilangkan ㅂ tanpa membentuk 우; bentuk ㅂ tak beraturannya 도울 바에는.",
+   "돕을 바에는": "돕을 바에는 mengabaikan ㅂ tak beraturan; sebelum vokal ㅂ menjadi 우, jadi 도울 바에는.",
+   "도운 바에는": "도운 바에는 memakai akhiran lampau ㄴ, padahal 바에는 memerlukan akhiran ㄹ: 도울 바에는.",
+   "듣을 바에는": "듣을 바에는 mengabaikan perubahan ㄷ tak beraturan; sebelum vokal ㄷ menjadi ㄹ: 들을 바에는.",
+   "듣는 바에는": "듣는 바에는 memakai 는 kini, padahal 바에는 memerlukan akhiran ㄹ: 들을 바에는.",
+   "들은 바에는": "들은 바에는 memakai akhiran lampau ㄴ, padahal 바에는 memerlukan akhiran ㄹ: 들을 바에는.",
+   "고생하는 바에는": "고생하는 바에는 memakai 는 kini, padahal 바에는 memerlukan akhiran ㄹ: 고생할 바에는.",
+   "고생한 바에는": "고생한 바에는 memakai akhiran lampau ㄴ, padahal 바에는 memerlukan akhiran ㄹ: 고생할 바에는.",
+   "고생할 만큼은": "고생할 만큼은 berarti 'sebanyak yang kamu derita'; tidak bisa menyatakan memilih B daripada A.",
+   "입을 만큼은": "입을 만큼은 berarti 'sebanyak yang kamu kenakan'; tidak bisa menyatakan memilih B daripada A.",
+   "입는 바에는": "입는 바에는 memakai 는 kini, padahal 바에는 memerlukan akhiran ㄹ: 입을 바에는.",
+   "입기 전에는": "입기 전에는 berarti 'sebelum memakai'; tidak mengandung makna lebih memilih B daripada A.",
+   "있는 바에는": "있는 바에는 memakai 는 kini, padahal 바에는 memerlukan akhiran ㄹ: 있을 바에는.",
+   "있은 바에는": "있은 바에는 memakai akhiran lampau ㄴ, padahal 바에는 memerlukan akhiran ㄹ: 있을 바에는.",
+   "있을 바에서는": "있을 바에서는 mengubah partikel tetap 는 menjadi 서는; frasa bakunya 있을 바에는."
+  }
+ },
+ "realization-neun-gunyo": {
+  "t": "-군요 / -는군요 – Oh begitu! / wah…!",
+  "x": "Pakai pola ini saat kamu baru menyadari atau mengetahui sesuatu. Kata kerja memakai 는군요 (오다 → 오는군요, batang ㄹ menghilangkan ㄹ: 만들다 → 만드는군요), kata sifat memakai 군요 (예쁘다 → 예쁘군요), dan nomina memakai (이)군요 (형이군요). Untuk lampau letakkan 았/었 langsung sebelum 군요 (왔군요), dan untuk dugaan masa depan pakai 겠군요. \"눈이 오는군요.\" (Oh, salju turun.) \"정말 예쁘군요.\" (Cantik sekali.) \"벌써 열두 시가 됐군요.\" (Sudah jam dua belas.) Jangan tambah 는 setelah 았/었, dan hanya untuk informasi baru.",
+  "mw": [
+   "오다 adalah kata kerja, jadi bentuk kini memerlukan 는: 오는군요; 군요 biasa hanya untuk kata sifat dan 이다.",
+   "좋다 adalah kata sifat, jadi memakai 군요 biasa tanpa 는; 좋는군요 bukan bentuk yang sah.",
+   "Peristiwa lampau memakai 았/었 langsung sebelum 군요, jadi 왔군요; 았는군요 tidak pernah ada."
+  ],
+  "ow": {
+   "오군요": "오군요 memakai akhiran kata sifat pada kata kerja; bentuk kini kata kerjanya 오는군요.",
+   "온군요": "온군요 adalah partisip lampau plus 군요, bukan akhiran yang sah; salju yang sedang turun adalah 오는군요.",
+   "오는건요": "오는건요 berarti 'yang datang itu' dan bukan seruan kesadaran; pakai 오는군요.",
+   "오는군요": "오는군요 adalah bentuk kini; hujan yang turun semalam memerlukan 왔군요 lampau.",
+   "예쁜군요": "예쁜군요 menaruh bentuk pengubah ㄴ sebelum 군요; kata sifat menempelkan 군요 pada batang: 예쁘군요.",
+   "예쁘는군요": "예쁘는군요 menambahkan akhiran kata kerja 는 pada kata sifat; kata sifat memakai 군요 biasa.",
+   "예뻤는군요": "예뻤는군요 menambah 는 setelah 었 lampau, yang tidak pernah terjadi; dan tas itu cantik sekarang, jadi 예쁘군요.",
+   "형군요": "형군요 menghilangkan 이 pada nomina berkonsonan akhir; nomina semacam itu memerlukan 이: 형이군요.",
+   "형인군요": "형인군요 memakai pengubah 인 sebelum 군요; bentuk kesadarannya 형이군요.",
+   "형이는군요": "형이는군요 menambahkan akhiran kata kerja 는 pada nomina; pakai 형이군요.",
+   "왔는군요": "왔는군요 menambah 는 setelah 았 lampau; bentuk lampaunya cukup 왔군요.",
+   "오겠군요": "오겠군요 adalah dugaan tentang masa depan; peristiwa lampau yang terlihat dari jalan basah memerlukan 왔군요.",
+   "만들으시는군요": "만들으시는군요 mempertahankan ㄹ pada 만들다; ㄹ hilang sebelum 시, jadi 만드시는군요.",
+   "만들시는군요": "만들시는군요 mempertahankan ㄹ sebelum 시, yang tidak diizinkan; bentuknya 만드시는군요.",
+   "만드신군요": "만드신군요 menghilangkan akhiran kata kerja 는 dan salah mengira 신 sebagai pengubah; pakai 만드시는군요.",
+   "도착하군요": "도착하군요 tidak memiliki akhiran kata kerja 는; dan pernyataan tentang besok memerlukan 겠, seperti 도착하겠군요.",
+   "도착한군요": "도착한군요 bukan akhiran yang sah; kesimpulan tentang besok memerlukan 도착하겠군요.",
+   "도착했군요": "도착했군요 berbentuk lampau; kedatangan besok adalah dugaan masa depan, jadi 도착하겠군요."
+  }
+ },
+ "to-the-extent-eul-jeongdoro": {
+  "t": "-(으)ㄹ 정도로 – sampai-sampai",
+  "x": "Tambahkan -ㄹ pada batang berakhiran vokal atau ㄹ, dan -을 pada batang berakhiran konsonan lain, lalu 정도로: 울다 → 울 정도로, 믿다 → 믿을 정도로, 막히다 → 막힐 정도로. Klausa kedua lalu menunjukkan seberapa kuat sesuatu itu. Nomina juga bisa langsung berada sebelum 정도로. \"숨이 막힐 정도로 더웠어요.\" (Panasnya sampai sulit bernapas.) \"믿을 수 없을 정도로 맛있어요.\" (Enaknya luar biasa.) \"사막 정도로 더워요.\" (Panasnya seperti gurun.) Jangan pernah menulis 울을 정도로 atau 막히을 정도로.",
+  "mw": [
+   "울다 adalah batang ㄹ, jadi hanya memakai ㄹ: katakan 울 정도로, bukan 울을 정도로.",
+   "막히다 berakhiran vokal, jadi pakai ㄹ dan tulis 막힐 정도로, bukan 막히을 정도로.",
+   "없다 berakhiran konsonan, jadi memerlukan 을 penuh: 없을 정도로, bukan 없으 정도로."
+  ],
+  "ow": {
+   "울을 정도로": "울을 정도로 menambahkan 을 berlebih pada batang ㄹ; batang ㄹ hanya memakai ㄹ, jadi 울 정도로.",
+   "울 정도를": "울 정도를 menjadikan frasa sebagai objek sehingga tidak bisa menjelaskan tingkat; pakai 울 정도로.",
+   "울 정도도": "울 정도도 berarti 'bahkan tingkatnya' dan tidak menghubungkan klausa; pakai 울 정도로.",
+   "믿을 수 없은 정도로": "믿을 수 없은 정도로 bukan pengubah yang sah di sini; klausa tingkat memerlukan 없을, jadi 없을 정도로.",
+   "믿을 수 없을 정도가": "믿을 수 없을 정도가 menjadikan frasa sebagai subjek, sehingga kata kerja berikutnya tidak punya penghubung; pakai 정도로.",
+   "믿을 수 없을 정도에": "믿을 수 없을 정도에 menandai titik atau waktu, sehingga tidak bisa menunjukkan tingkat di sini; pakai 정도로.",
+   "숨이 막히을 정도로": "숨이 막히을 정도로 salah menambahkan 을 pada batang vokal; batang vokal memakai ㄹ, jadi 막힐 정도로.",
+   "숨이 막히 정도로": "숨이 막히 정도로 adalah batang polos yang tidak bisa mengubah 정도; bentuknya harus 막힐 정도로.",
+   "숨이 막힐 정도를": "숨이 막힐 정도를 menjadikan objek dan membiarkan 더웠어요 tanpa penghubung; pakai 막힐 정도로.",
+   "사막 정도가": "사막 정도가 menjadikan frasa sebagai subjek, dan 덥대요 lalu tidak punya penghubung; pakai 사막 정도로.",
+   "사막 정도를": "사막 정도를 menjadikan objek, yang tidak cocok dengan kata sifat 덥다; pakai 사막 정도로.",
+   "사막 정도에": "사막 정도에 menandai titik atau waktu dan tidak menunjukkan tingkat di sini; pakai 사막 정도로.",
+   "얼을 정도로": "얼을 정도로 menambahkan 을 berlebih pada batang ㄹ; batang ㄹ hanya memakai ㄹ, jadi 얼 정도로.",
+   "얼 정도가": "얼 정도가 menjadikan frasa sebagai subjek, sehingga 추웠어요 tidak terhubung dengannya; pakai 정도로.",
+   "얼 정도에": "얼 정도에 menandai titik atau waktu, sehingga tidak bisa menunjukkan tingkat di sini; pakai 얼 정도로.",
+   "없으 정도로": "없으 정도로 adalah bentuk yang tidak lengkap; batang konsonan memerlukan 을 penuh, jadi 없을 정도로.",
+   "없을 정도를": "없을 정도를 menjadikan objek dan membiarkan 바빠요 tanpa penghubung; pakai 없을 정도로.",
+   "없을 정도에": "없을 정도에 menandai titik atau waktu dan tidak menunjukkan tingkat di sini; pakai 없을 정도로."
+  }
  }
 }

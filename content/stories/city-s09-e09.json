@@ -1,0 +1,541 @@
+{
+ "id": "city-s09-e09",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 9,
+ "level": "B1",
+ "title": "The Broken Promise",
+ "summary": "A misunderstanding at the meeting shelter tests a promise until Emma, James and Leo repair the trust.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-9b8e42a2",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "James": "carlos",
+  "Emma": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Bench",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "I made a promise to Leo.",
+     "img": "c1-p01-2a8bcf6d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps there was a misunderstanding.",
+     "img": "c1-p02-380c8b90",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I feel disappointed, but I should check.",
+     "img": "c1-p03-cf638a53",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you confirm the meeting place?",
+     "img": "c1-p04-6a3c1dda",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I sent a message yesterday.",
+     "img": "c1-p05-4c0dd479",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Was there a reply?",
+     "img": "c1-p06-0e1365fe",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I assumed he understood my message.",
+     "img": "c1-p07-12b626a7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should explain the situation before blaming him.",
+     "img": "c1-p08-547d3891",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "You're right. I need to listen.",
+     "img": "c1-p09-25b684e8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's check the other shelter.",
+     "img": "c1-p10-13fcd7f5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can see an orange jacket!",
+     "img": "c1-p11-2aed27b4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That might be Leo.",
+     "img": "c1-p12-2c875af8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "promise",
+    "confirm",
+    "message",
+    "reply",
+    "explain"
+   ],
+   "quiz": [
+    {
+     "q": "Who is missing?",
+     "options": [
+      "Leo",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What did James send?",
+     "options": [
+      "A parcel",
+      "A message",
+      "A map"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A message\"."
+    },
+    {
+     "q": "What colour is the jacket?",
+     "options": [
+      "Blue",
+      "Pink",
+      "Orange"
+     ],
+     "answer": 2,
+     "explain": "James says, \"I can see an orange jacket!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What colour is the distant jacket?"
+   },
+   "say": {
+    "q": "Explain why you should not blame someone.",
+    "a": [
+     "We should explain the situation before blaming him."
+    ]
+   }
+  },
+  {
+   "title": "Two Meeting Places",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "I assumed we agreed to meet here.",
+     "img": "c2-p01-8c955459",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I owe you an apology.",
+     "img": "c2-p02-feeee8f6",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I was disappointed when nobody came.",
+     "img": "c2-p03-4dd68a0e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you explain what happened?",
+     "img": "c2-p04-f86e7524",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Your message showed a different shelter.",
+     "img": "c2-p05-5437399e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I assumed both shelters were the same.",
+     "img": "c2-p06-11144a86",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I didn't confirm which one you meant.",
+     "img": "c2-p07-8f206f69",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That misunderstanding was partly my fault.",
+     "img": "c2-p08-b3a9daf8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It was an honest mistake.",
+     "img": "c2-p09-248595ad",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I accept your apology.",
+     "img": "c2-p10-41b5d746",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Thank you for being patient.",
+     "img": "c2-p11-38bee3c7",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My sandwich was less patient.",
+     "img": "c2-p12-9b6796b6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "apology",
+    "explain",
+    "message",
+    "confirm",
+    "accept"
+   ],
+   "quiz": [
+    {
+     "q": "Where was Leo?",
+     "options": [
+      "Tower",
+      "Second shelter",
+      "Garden"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Second shelter\"."
+    },
+    {
+     "q": "What caused the problem?",
+     "options": [
+      "Rain",
+      "A broken boat",
+      "Different meeting places"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Different meeting places\"."
+    },
+    {
+     "q": "What does Leo accept?",
+     "options": [
+      "An apology",
+      "A ticket",
+      "A lantern"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"I accept your apology.\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "How many shelter symbols are on the map?"
+   },
+   "say": {
+    "q": "Apologize for a mistake.",
+    "a": [
+     "I owe you an apology."
+    ]
+   }
+  },
+  {
+   "title": "A Clear Agreement",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "How can we prevent another misunderstanding?",
+     "img": "c3-p01-bbc3d5ca",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should confirm the exact location.",
+     "img": "c3-p02-1f7df606",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "And we should reply to every change.",
+     "img": "c3-p03-6ffbe2a4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I promise to check before leaving.",
+     "img": "c3-p04-7fcd3f6e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I appreciate that promise.",
+     "img": "c3-p05-b3d83f9f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Trust grows when people keep their word.",
+     "img": "c3-p06-e67ee3e1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I accept responsibility for my mistake.",
+     "img": "c3-p07-589c1c52",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We can share responsibility next time.",
+     "img": "c3-p08-75eefad0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's agree on our next meeting place.",
+     "img": "c3-p09-8847c6af",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I will send a clear message.",
+     "img": "c3-p10-ca8870f5",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I'll reply so you know I understand.",
+     "img": "c3-p11-726d8e09",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Now we have a better plan.",
+     "img": "c3-p12-7985fff6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "confirm",
+    "reply",
+    "promise",
+    "appreciate",
+    "accept",
+    "responsibility",
+    "message"
+   ],
+   "quiz": [
+    {
+     "q": "What should they confirm?",
+     "options": [
+      "Location",
+      "Lunch",
+      "Weather"
+     ],
+     "answer": 0,
+     "explain": "James says, \"We should confirm the exact location.\""
+    },
+    {
+     "q": "Who will reply?",
+     "options": [
+      "Emma",
+      "Leo",
+      "Victor"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What grows when promises are kept?",
+     "options": [
+      "A tree",
+      "A tower",
+      "Trust"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Trust grows when people keep their word.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What place is marked by the next pictogram?"
+   },
+   "say": {
+    "q": "Confirm a meeting place.",
+    "a": [
+     "We should confirm the exact location."
+    ]
+   }
+  },
+  {
+   "title": "The Seventh Symbol",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "I feel less disappointed now.",
+     "img": "c4-p01-603403ed",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Your apology helped us rebuild trust.",
+     "img": "c4-p02-b71fc3a2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can prevent mistakes by asking questions.",
+     "img": "c4-p03-7431ced4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I appreciate your help, Emma.",
+     "img": "c4-p04-7cec2b2e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I appreciate a clear plan too.",
+     "img": "c4-p05-faeaa095",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look, there is another stone arch.",
+     "img": "c4-p06-9e46b171",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Seven symbols surround that opening.",
+     "img": "c4-p07-11388c2e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The last symbol shows two hands.",
+     "img": "c4-p08-84fca5c4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps we need to share responsibility here.",
+     "img": "c4-p09-870e7c6e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should explain what we learned.",
+     "img": "c4-p10-377a3d4d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I accept that listening matters too.",
+     "img": "c4-p11-ffb9ab9e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But why are there seven empty circles?",
+     "img": "c4-p12-bb8e0a94",
+     "h": 810
+    }
+   ],
+   "words": [
+    "apology",
+    "appreciate",
+    "responsibility",
+    "explain",
+    "accept"
+   ],
+   "quiz": [
+    {
+     "q": "What helped rebuild trust?",
+     "options": [
+      "A compass",
+      "An apology",
+      "A ferry"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Your apology helped us rebuild trust.\""
+    },
+    {
+     "q": "What does the last symbol show?",
+     "options": [
+      "A cup",
+      "A flag",
+      "Two hands"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"The last symbol shows two hands.\""
+    },
+    {
+     "q": "What remains unlit?",
+     "options": [
+      "Seven circles",
+      "A lantern",
+      "A clock"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"But why are there seven empty circles?\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What does the last carving show?"
+   },
+   "say": {
+    "q": "Suggest how to prevent mistakes.",
+    "a": [
+     "We can prevent mistakes by asking questions."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "id": "city-s09-e01",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 1,
+ "level": "A1",
+ "title": "The Silent Door",
+ "summary": "Emma and James reach an island where a polite, complete sentence is the key to the first stone arch.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-4288d7b3",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Small Boat",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Look! An island!",
+     "img": "c1-p01-ff28cc5f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This boat is very small.",
+     "img": "c1-p02-b6951fb0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I have a map.",
+     "img": "c1-p03-7cc70aae",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you open it fully?",
+     "img": "c1-p04-92c233fe",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at this stone.",
+     "img": "c1-p05-945a14bf",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is that a key?",
+     "img": "c1-p06-6eb8b51c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "No, it is a door.",
+     "img": "c1-p07-1dce1097",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you help me?",
+     "img": "c1-p08-7f37b93a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Close your bag first.",
+     "img": "c1-p09-28cc799e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My lunch is on the boat!",
+     "img": "c1-p10-9c8077c1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This island looks fun.",
+     "img": "c1-p11-2e29a859",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please close the map.",
+     "img": "c1-p12-2cc61e99",
+     "h": 810
+    }
+   ],
+   "words": [
+    "island",
+    "look",
+    "boat",
+    "map",
+    "open",
+    "stone",
+    "key",
+    "door",
+    "help",
+    "close",
+    "fully"
+   ],
+   "quiz": [
+    {
+     "q": "Where are they going?",
+     "options": [
+      "A city",
+      "An island",
+      "A school"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"An island\"."
+    },
+    {
+     "q": "What does Emma have?",
+     "options": [
+      "A map",
+      "A phone",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A map\"."
+    },
+    {
+     "q": "What almost falls?",
+     "options": [
+      "A key",
+      "A stone",
+      "A sandwich"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A sandwich\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What object is shown on the map?"
+   },
+   "say": {
+    "q": "Ask someone to open a map.",
+    "a": [
+     "Can you open the map?",
+     "Please open the map."
+    ]
+   }
+  },
+  {
+   "title": "The Silent Door",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The boat is behind us.",
+     "img": "c2-p01-a3f1164e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This island is very green.",
+     "img": "c2-p02-4f2b5404",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you see the door?",
+     "img": "c2-p03-fc49140b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look at the round stone.",
+     "img": "c2-p04-a054f198",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is no key.",
+     "img": "c2-p05-667c18ee",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you open the door?",
+     "img": "c2-p06-f5c0796f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can try.",
+     "img": "c2-p07-1d180500",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please say a word.",
+     "img": "c2-p08-5d78ed84",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Open!",
+     "img": "c2-p09-713f96ef",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The door is still shut.",
+     "img": "c2-p10-73a73c23",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you help?",
+     "img": "c2-p11-16b58576",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's look at the map.",
+     "img": "c2-p12-ccd7db77",
+     "h": 810
+    }
+   ],
+   "words": [
+    "boat",
+    "island",
+    "door",
+    "stone",
+    "look",
+    "key",
+    "open",
+    "word",
+    "say",
+    "help",
+    "map"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the round stone?",
+     "options": [
+      "A mouth",
+      "A bird",
+      "A fish"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A mouth\"."
+    },
+    {
+     "q": "Does the door have a keyhole?",
+     "options": [
+      "Yes",
+      "No",
+      "It has two"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"No\"."
+    },
+    {
+     "q": "What do they look at again?",
+     "options": [
+      "A bag",
+      "A boat",
+      "A map"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Let's look at the map.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What symbol is on the round stone?"
+   },
+   "say": {
+    "q": "Ask for help.",
+    "a": [
+     "Can you help?",
+     "Can you help me?"
+    ]
+   }
+  },
+  {
+   "title": "The First Sentence",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This word is not enough.",
+     "img": "c3-p01-fe8fe030",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Say it with please.",
+     "img": "c3-p02-ba12d11f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please open the door.",
+     "img": "c3-p03-2e4b7a43",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look! It can move!",
+     "img": "c3-p04-81e48137",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The stone is warm.",
+     "img": "c3-p05-43f8d668",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This is not a key.",
+     "img": "c3-p06-56fa0643",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It can help us.",
+     "img": "c3-p07-073eeac5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please close your bag.",
+     "img": "c3-p08-a904a689",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can keep the stone.",
+     "img": "c3-p09-96aa5b4a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you see the path?",
+     "img": "c3-p10-dfb33015",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The map shows a tree.",
+     "img": "c3-p11-21dffd32",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's go together.",
+     "img": "c3-p12-6bea3202",
+     "h": 810
+    }
+   ],
+   "words": [
+    "word",
+    "say",
+    "door",
+    "open",
+    "look",
+    "stone",
+    "key",
+    "help",
+    "close",
+    "map",
+    "path"
+   ],
+   "quiz": [
+    {
+     "q": "What opens the first door?",
+     "options": [
+      "A key",
+      "A full polite sentence",
+      "A push"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A full polite sentence\"."
+    },
+    {
+     "q": "What does James pick up?",
+     "options": [
+      "A stone disk",
+      "A cup",
+      "A leaf"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A stone disk\"."
+    },
+    {
+     "q": "What is on the map next?",
+     "options": [
+      "A house",
+      "A boat",
+      "A tree"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"The map shows a tree.\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What color does the stone glow?"
+   },
+   "say": {
+    "q": "Open the first door politely.",
+    "a": [
+     "Please open the door."
+    ]
+   }
+  },
+  {
+   "title": "Seven Signs",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Look at this tree.",
+     "img": "c4-p01-8a8b844b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is another door.",
+     "img": "c4-p02-229d8a28",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we open it?",
+     "img": "c4-p03-751594ff",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The map has seven signs.",
+     "img": "c4-p04-22136497",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "One word can help us.",
+     "img": "c4-p05-7387b47e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "But say a full sentence.",
+     "img": "c4-p06-fe7858a9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please open the door.",
+     "img": "c4-p07-1ac92fee",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It needs a new word.",
+     "img": "c4-p08-d3d92e51",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you see a key?",
+     "img": "c4-p09-ff01ddb2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "No, but look here.",
+     "img": "c4-p10-22516ec4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The boat can wait.",
+     "img": "c4-p11-63ed4a02",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's find some water.",
+     "img": "c4-p12-41a95b8b",
+     "h": 720
+    }
+   ],
+   "words": [
+    "look",
+    "door",
+    "open",
+    "map",
+    "word",
+    "help",
+    "say",
+    "key",
+    "boat"
+   ],
+   "quiz": [
+    {
+     "q": "How many signs are on the tree?",
+     "options": [
+      "Three",
+      "Five",
+      "Seven"
+     ],
+     "answer": 2,
+     "explain": "James says, \"The map has seven signs.\""
+    },
+    {
+     "q": "What symbol is on the second door?",
+     "options": [
+      "A water drop",
+      "A sun",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A water drop\"."
+    },
+    {
+     "q": "What do they need next?",
+     "options": [
+      "Lunch",
+      "Water",
+      "A phone"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Water\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What symbol is on the second arch?"
+   },
+   "say": {
+    "q": "Ask if someone can see a key.",
+    "a": [
+     "Can you see a key?"
+    ]
+   }
+  }
+ ]
+}
