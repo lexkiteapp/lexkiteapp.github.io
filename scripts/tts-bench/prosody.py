@@ -26,7 +26,9 @@ def normalize(t):
     t = re.sub(r'\b(\d{1,3}(?:,\d{3})+|\d+)\b', lambda m: _w(int(m.group(1).replace(',', ''))), t)
     return re.sub(r'\s+', ' ', t).strip()
 PAUSE = {'c': 0.18, 'm': 0.28, 's': 0.38, 'q': 0.42, 'e': 0.36}
-def chunks(text, min_words=3):
+def chunks(text, min_words=3, whole_up_to=0):
+    """whole_up_to: câu ≤ số chữ này giữ NGUYÊN một khối (bench 13/12: tách cụm làm hẹp dải ngữ điệu 13,9 → 9,3 nửa cung) – chỉ tách câu dài."""
+    if whole_up_to and len(text.split()) <= whole_up_to and len(re.findall(r'[.!?…]["\u201d]?\s+["\u201c]?[A-Z]', text)) == 0: return [(text if re.search(r'[.!?…]["\u201d]*$', text) else text + '.', 's', 0.0)]
     out = []
     for sent in re.split(r'(?<=[.!?…])["”]?\s+(?=["“]?[A-Z0-9])', text.strip()):
         sent = sent.strip()
@@ -61,20 +63,3 @@ def trim(x, sr, keep=0.03, thr_db=-42):
     if len(x) == 0: return x
     idx = np.where(np.abs(x) > 10 ** (thr_db / 20) * max(1e-6, float(np.abs(x).max())))[0]
     return x[max(0, idx[0] - int(sr * keep)): idx[-1] + int(sr * keep)] if len(idx) else x
-YN = re.compile(r"^[\"']?(are|is|am|was|were|do|does|did|can|could|will|would|should|shall|may|might|must|have|has|had|isn't|aren't|don't|doesn't|didn't|can't|couldn't|won't|wouldn't|shouldn't)\b", re.I)
-def is_yn(chunk):
-    """Câu hỏi có/không (lên giọng cuối): kết thúc ?, mở bằng trợ động từ, không có 'or' chọn lựa."""
-    c = chunk.strip(); return c.rstrip('"\u201d').endswith('?') and bool(YN.match(c)) and not re.search(r'\bor\b', c, re.I)
-def rise(x, sr, st=6.0, tail=0.7, ramp=0.35):
-    """Nâng f0 dần ở cuối câu hỏi (Kokoro hay hạ giọng cuối câu hỏi): WORLD chỉ trên `tail` giây cuối, f0 tăng dần tới +st nửa cung ở mép, ghép crossfade 25 ms."""
-    import pyworld as pw
-    n = min(len(x), int(sr * tail)); head, seg = x[:-n], x[-n:].astype(np.float64)
-    f0, t = pw.harvest(seg, sr, f0_floor=65, f0_ceil=450, frame_period=5.0)
-    v = np.where(f0 > 0)[0]
-    if len(v) < 8: return x
-    end = v[-1]; a = max(0, end - int(ramp / 0.005)); g = np.ones_like(f0)
-    g[a:end + 1] = 2 ** (st * np.linspace(0, 1, end - a + 1) ** 1.6 / 12); g[end + 1:] = g[end]
-    sp = pw.cheaptrick(seg, f0, t, sr); ap = pw.d4c(seg, f0, t, sr); y = pw.synthesize(f0 * g, sp, ap, sr, frame_period=5.0).astype(np.float32)[:n]
-    y = np.pad(y, (0, n - len(y))); f = int(sr * 0.025); w = np.linspace(0, 1, f)
-    y[:f] = y[:f] * w + x[-n:][:f] * (1 - w)
-    return np.concatenate([head, y])

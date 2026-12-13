@@ -5,7 +5,7 @@
 import argparse, json, os, subprocess, sys, time, wave
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from prosody import normalize, chunks, assemble, is_yn, rise, trim as trim_
+from prosody import normalize, chunks, assemble
 ap = argparse.ArgumentParser(); ap.add_argument('--engine', required=True); ap.add_argument('--out', default='.tts-bench/audio')
 ap.add_argument('--modes', default='plain,prosody'); ap.add_argument('--models', default='/tmp/piper')
 a = ap.parse_args(); HERE = os.path.dirname(os.path.abspath(__file__))
@@ -20,7 +20,7 @@ def to_np(x):
     return np.asarray(x, np.float32).reshape(-1)
 
 # ---- engine: (who) → synth(text, speed) → (pcm, sr). CFG: tên → (hàm dựng synth theo who, speed cơ sở)
-CFGS = {}; RISE = {'kokoro-r4': 4, 'kokoro-r7': 7, 'kokoro-r10': 10}   # cấu hình có nâng giọng cuối câu hỏi có/không (chỉ chế độ prosody)
+CFGS = {}
 if a.engine == 'kokoro':
     from kokoro import KPipeline
     P = {'a': KPipeline(lang_code='a', repo_id='hexgrad/Kokoro-82M')}
@@ -30,8 +30,7 @@ if a.engine == 'kokoro':
             return lambda t, sp=speed: (np.concatenate([to_np(au) for _, _, au in P['a'](t, voice=v, speed=sp) if au is not None]), 24000)
         return f
     APP = {'ama': 'af_heart', 'carlos': 'am_michael'}
-    CFGS = {'kokoro': mk(APP), 'kokoro-blend': mk({'ama': 'af_heart,af_bella', 'carlos': 'am_michael,am_fenrir'}),
-            'kokoro-r4': mk(APP), 'kokoro-r7': mk(APP), 'kokoro-r10': mk(APP)}
+    CFGS = {'kokoro': mk(APP), 'kokoro-blend': mk({'ama': 'af_heart,af_bella', 'carlos': 'am_michael,am_fenrir'})}
 elif a.engine == 'piper':
     from piper import PiperVoice
     V = {'ama': 'en_US-lessac-high', 'carlos': 'en_US-ryan-high'}; vs = {}
@@ -74,7 +73,6 @@ else: sys.exit(f'engine lạ: {a.engine}')
 
 for name, build in CFGS.items():
     for mode in a.modes.split(','):
-        if name in RISE and mode != 'prosody': continue
         cfg = f'{name}-{mode}'; d = f'{a.out}/{cfg}'; os.makedirs(d, exist_ok=True); ok = 0
         for it in S:
             try:
@@ -82,9 +80,8 @@ for name, build in CFGS.items():
                 if mode == 'plain': pcm, sr = syn(it['text'])
                 else:
                     ps = []; sr = 24000
-                    for txt, kind, gap in chunks(normalize(it['text'])):
+                    for txt, kind, gap in chunks(normalize(it['text']), whole_up_to=22 if mode == 'prosody' else 0):
                         pc, sr = syn(txt, 0.97 if kind == 'q' else 1.0)
-                        if name in RISE and is_yn(txt): pc = rise(trim_(pc, sr), sr, st=RISE[name])
                         ps.append((pc, gap))
                     pcm = assemble(ps, sr)
                 ms = (time.time() - t0) * 1000; encode(pcm, sr, f'{d}/{it["id"]}.mp3')
