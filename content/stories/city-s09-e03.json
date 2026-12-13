@@ -1,0 +1,558 @@
+{
+ "id": "city-s09-e03",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 3,
+ "level": "A1",
+ "title": "The Bridge of Echoes",
+ "summary": "A talking bridge answers only to the right place words, and Emma and James find the way across.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-f16c2dcc",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "James": "carlos",
+  "Emma": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Talking Bridge",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "My voice comes back!",
+     "img": "c1-p01-bfe3404b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Listen to the echo.",
+     "img": "c1-p02-8b84b9fb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is someone under the bridge?",
+     "img": "c1-p03-228d053c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look under the wooden rail.",
+     "img": "c1-p04-a2125bfe",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The echo sounds like me.",
+     "img": "c1-p05-aba9c7a9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your voice is very loud.",
+     "img": "c1-p06-b23a0af8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Hello, bridge!",
+     "img": "c1-p07-4fd5b5bd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Listen again, James.",
+     "img": "c1-p08-fdb5a0f0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The echo says hello.",
+     "img": "c1-p09-34216aa4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The path ends here.",
+     "img": "c1-p10-7157b6d0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we go across?",
+     "img": "c1-p11-9f67e7b3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the map.",
+     "img": "c1-p12-0ded11c8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "voice",
+    "echo",
+    "listen",
+    "bridge",
+    "under",
+    "path",
+    "across",
+    "rail"
+   ],
+   "quiz": [
+    {
+     "q": "What comes back?",
+     "options": [
+      "His voice",
+      "His cup",
+      "His boat"
+     ],
+     "answer": 0,
+     "explain": "James says, \"My voice comes back!\""
+    },
+    {
+     "q": "What is under the rail?",
+     "options": [
+      "A flower",
+      "A speaker",
+      "A hat"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A speaker\"."
+    },
+    {
+     "q": "What blocks the path?",
+     "options": [
+      "A tree",
+      "A boat",
+      "A gate"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A gate\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What is under the rail?"
+   },
+   "say": {
+    "q": "Describe the sound.",
+    "a": [
+     "I hear an echo."
+    ]
+   }
+  },
+  {
+   "title": "Left or Right?",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "There is a tree on the left.",
+     "img": "c2-p01-6c9c0a70",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A rock is on the right.",
+     "img": "c2-p02-cbd56b25",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The tree is near us.",
+     "img": "c2-p03-cf1f6767",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The far bank looks green.",
+     "img": "c2-p04-9731a0b6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look above the gate.",
+     "img": "c2-p05-e745af9b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The left arrow points here.",
+     "img": "c2-p06-a1b0dc58",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The right arrow points there.",
+     "img": "c2-p07-1711d0ef",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the path near the tree?",
+     "img": "c2-p08-88a97a8a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, the path is here.",
+     "img": "c2-p09-5c79bb3a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The rock is not far.",
+     "img": "c2-p10-c4ec733d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A bird is above the bridge.",
+     "img": "c2-p11-4335a318",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Its home is under that branch.",
+     "img": "c2-p12-b55f18fe",
+     "h": 810
+    }
+   ],
+   "words": [
+    "left",
+    "right",
+    "near",
+    "far",
+    "above",
+    "path",
+    "bridge",
+    "under",
+    "arrow",
+    "branch"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the tree?",
+     "options": [
+      "Right",
+      "Left",
+      "Across the sea"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"There is a tree on the left.\""
+    },
+    {
+     "q": "What is on the right?",
+     "options": [
+      "A cup",
+      "A boat",
+      "A rock"
+     ],
+     "answer": 2,
+     "explain": "James says, \"A rock is on the right.\""
+    },
+    {
+     "q": "What is above the bridge?",
+     "options": [
+      "A bird",
+      "A fish",
+      "A dog"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"A bird is above the bridge.\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What is carved above the gate?"
+   },
+   "say": {
+    "q": "Say where the tree is.",
+    "a": [
+     "The tree is on the left."
+    ]
+   }
+  },
+  {
+   "title": "The Third Sentence",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Left! Right!",
+     "img": "c3-p01-10403173",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Listen to your voice.",
+     "img": "c3-p02-fe197ca9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The gate is still closed.",
+     "img": "c3-p03-7a63cc41",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Say where the bridge is.",
+     "img": "c3-p04-c50aec67",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The bridge is across the stream.",
+     "img": "c3-p05-0b8ea456",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look above the gate now.",
+     "img": "c3-p06-4a99b367",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The gate is open!",
+     "img": "c3-p07-c477b3f7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Stay on the path.",
+     "img": "c3-p08-857a8b95",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The water is under us.",
+     "img": "c3-p09-cba76040",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The far bank is ahead.",
+     "img": "c3-p10-b06530a2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The tree is on our left.",
+     "img": "c3-p11-48020c93",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can walk across now.",
+     "img": "c3-p12-700ba3a4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "left",
+    "right",
+    "voice",
+    "listen",
+    "bridge",
+    "across",
+    "above",
+    "path",
+    "under",
+    "far",
+    "stream",
+    "ahead"
+   ],
+   "quiz": [
+    {
+     "q": "What opens the gate?",
+     "options": [
+      "A key",
+      "A cup",
+      "A full sentence"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A full sentence\"."
+    },
+    {
+     "q": "What lights up?",
+     "options": [
+      "A bridge sign",
+      "A shoe",
+      "A bag"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A bridge sign\"."
+    },
+    {
+     "q": "Where is the water?",
+     "options": [
+      "Above them",
+      "Under them",
+      "Inside the bag"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Under them\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "Which sign lights up?"
+   },
+   "say": {
+    "q": "Describe the bridge location.",
+    "a": [
+     "The bridge is across the stream."
+    ]
+   }
+  },
+  {
+   "title": "A New Direction",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "We are across the stream.",
+     "img": "c4-p01-144be26a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The bridge is behind us.",
+     "img": "c4-p02-7572a840",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you hear my echo?",
+     "img": "c4-p03-97a56508",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your voice is quiet here.",
+     "img": "c4-p04-2ddf91a6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Listen! No echo now.",
+     "img": "c4-p05-529d6a65",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A hut is near that rock.",
+     "img": "c4-p06-85b28e2c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is it far from here?",
+     "img": "c4-p07-6f502b70",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "No, it is on the right.",
+     "img": "c4-p08-aed6deb4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look above its door.",
+     "img": "c4-p09-33206eea",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a box inside.",
+     "img": "c4-p10-f56b5c14",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The box is empty.",
+     "img": "c4-p11-7e0ab52c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the compass?",
+     "img": "c4-p12-0add97fa",
+     "h": 810
+    }
+   ],
+   "words": [
+    "across",
+    "bridge",
+    "echo",
+    "voice",
+    "listen",
+    "near",
+    "far",
+    "right",
+    "above",
+    "stream"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the hut?",
+     "options": [
+      "On the right",
+      "On the boat",
+      "Under water"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"On the right\"."
+    },
+    {
+     "q": "What is above its door?",
+     "options": [
+      "A cup",
+      "A compass sign",
+      "A bird"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A compass sign\"."
+    },
+    {
+     "q": "What is missing?",
+     "options": [
+      "A shoe",
+      "A map",
+      "A compass"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A compass\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What shape is the empty recess?"
+   },
+   "say": {
+    "q": "Ask where an object is.",
+    "a": [
+     "Where is the compass?"
+    ]
+   }
+  }
+ ]
+}
