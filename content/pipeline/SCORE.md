@@ -20,16 +20,16 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
 | Đích ko | **99** | 99 | 99% | 100% | 0 |
 | Đích de | **40.1** | 40.1 | 40.1% | 100% | 0 |
-| Đích zh | **0.3** | 0.3 | 0.3% | 100% | 0 |
-| Đích fi | **0.3** | 0.3 | 0.3% | 100% | 0 |
+| Đích zh | **28.8** | 0.3 | 28.8% | 100% | 0 |
+| Đích fi | **11.7** | 0.3 | 11.7% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
 | Ngang EN es | **51.8** | 51.8 | 51.8% | 100% | 0 |
-| Ngang EN fr | **53.8** | 53.8 | 53.8% | 100% | 0 |
+| Ngang EN fr | **72** | 53.8 | 72% | 100% | 0 |
 | Ngang EN ja | **51.3** | 51.3 | 51.3% | 100% | 0 |
-| Ngang EN ko | **41.8** | 41.8 | 41.8% | 100% | 0 |
-| Ngang EN pt | **43.7** | 43.7 | 43.7% | 100% | 0 |
+| Ngang EN ko | **50.4** | 41.8 | 50.4% | 100% | 0 |
+| Ngang EN pt | **76.3** | 43.7 | 76.3% | 100% | 0 |
 | Ngôn ngữ đích | **99.8** | 99.8 | 0% | 100% | 0 |
-| Đích ngang tiếng Anh | **48.5** | 48.5 | 0% | 100% | 0 |
+| Đích ngang tiếng Anh | **60.4** | 48.5 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -102,8 +102,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | TOEFL Listening | 470 / 400 | 100% | 5 |
 | TOEFL Writing | 212 / 200 | 100% | 5 |
 | TOEFL Speaking | 300 / 300 | 100% | 5 |
-| JLPT 読解 | 30 / 150 | 20% | 0 |
-| TOPIK II 읽기 | 10 / 60 | 17% | 0 |
+| JLPT 読解 | 109 / 150 | 73% | 0 |
+| TOPIK II 읽기 | 50 / 60 | 83% | 0 |
 | Cambridge A2 (chưa làm) | 6 / 6 | 100% | 8 |
 | Cambridge B1 (chưa làm) | 6 / 6 | 100% | 8 |
 | Cambridge B2 (chưa làm) | 6 / 6 | 100% | 8 |
@@ -165,7 +165,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 3063 / 3000 | 100% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 168 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 1718 / 495 | 100% | 15 |
+| câu điền từ (3/điểm) (chưa làm) | 2330 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 233 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 51 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 12 / 8 | 100% | 5 |
@@ -212,8 +212,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
-| điểm ngữ pháp A1–B2 (chưa làm) | 0 / 165 | 0% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 0 / 495 | 0% | 15 |
+| điểm ngữ pháp A1–B2 (chưa làm) | 168 / 165 | 100% | 10 |
+| câu điền từ (3/điểm) (chưa làm) | 1680 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 0 / 150 | 0% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
 | chủ đề phát âm (chưa làm) | 0 / 8 | 0% | 5 |
@@ -224,7 +224,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
-| điểm ngữ pháp A1–B2 (chưa làm) | 0 / 165 | 0% | 10 |
+| điểm ngữ pháp A1–B2 (chưa làm) | 167 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 0 / 495 | 0% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 0 / 150 | 0% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
@@ -237,10 +237,10 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 4569 / 3000 | 100% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 1020 / 495 | 100% | 15 |
-| mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |
-| cuộc gọi AI A1→B2+ (chưa làm) | 29 / 24 | 100% | 10 |
-| chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
+| câu điền từ (3/điểm) (chưa làm) | 2300 / 495 | 100% | 15 |
+| mục Can-do (15 ngôn ngữ) (chưa làm) | 230 / 150 | 100% | 10 |
+| cuộc gọi AI A1→B2+ (chưa làm) | 48 / 24 | 100% | 10 |
+| chủ đề phát âm (chưa làm) | 12 / 8 | 100% | 5 |
 | kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
 
 ## Ngang EN es
@@ -264,9 +264,9 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (C1) | 3063 / 5000 | 61% | 15 |
 | điểm ngữ pháp A1–C2 | 233 / 230 | 100% | 8 |
-| bài tập ngữ pháp (10/điểm) | 1718 / 2300 | 75% | 15 |
-| giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 0 / 230 | 0% | 12 |
-| câu ví dụ dịch 15 ngôn ngữ (chưa làm) | 0 / 5000 | 0% | 10 |
+| bài tập ngữ pháp (10/điểm) | 2330 / 2300 | 100% | 15 |
+| giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 233 / 230 | 100% | 12 |
+| câu ví dụ dịch 15 ngôn ngữ (chưa làm) | 292 / 5000 | 6% | 10 |
 | truyện ngắn có câu hỏi (chưa làm) | 0 / 30 | 0% | 10 |
 | cuộc gọi AI | 51 / 48 | 100% | 10 |
 | chủ đề phát âm | 12 / 12 | 100% | 5 |
@@ -295,27 +295,27 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | từ qua cổng (C1) | 2908 / 5000 | 58% | 15 |
 | điểm ngữ pháp A1–C2 | 190 / 230 | 83% | 8 |
 | bài tập ngữ pháp (10/điểm) | 1140 / 2300 | 50% | 15 |
-| giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 42 / 230 | 18% | 12 |
+| giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 190 / 230 | 83% | 12 |
 | câu ví dụ dịch 15 ngôn ngữ (chưa làm) | 0 / 5000 | 0% | 10 |
 | truyện ngắn có câu hỏi (chưa làm) | 0 / 30 | 0% | 10 |
 | cuộc gọi AI | 25 / 48 | 52% | 10 |
 | chủ đề phát âm | 8 / 12 | 67% | 5 |
 | mục Can-do A1–C2 | 190 / 230 | 83% | 5 |
-| bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0) (chưa làm) | 10 / 230 | 4% | 0 |
+| bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0) (chưa làm) | 60 / 230 | 26% | 0 |
 
 ## Ngang EN pt
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | từ qua cổng (C1) | 4569 / 5000 | 91% | 15 |
-| điểm ngữ pháp A1–C2 | 170 / 230 | 74% | 8 |
-| bài tập ngữ pháp (10/điểm) | 1020 / 2300 | 44% | 15 |
-| giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 0 / 230 | 0% | 12 |
+| điểm ngữ pháp A1–C2 | 230 / 230 | 100% | 8 |
+| bài tập ngữ pháp (10/điểm) | 2300 / 2300 | 100% | 15 |
+| giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 230 / 230 | 100% | 12 |
 | câu ví dụ dịch 15 ngôn ngữ (chưa làm) | 0 / 5000 | 0% | 10 |
 | truyện ngắn có câu hỏi (chưa làm) | 0 / 30 | 0% | 10 |
-| cuộc gọi AI | 29 / 48 | 60% | 10 |
-| chủ đề phát âm | 8 / 12 | 67% | 5 |
-| mục Can-do A1–C2 | 170 / 230 | 74% | 5 |
+| cuộc gọi AI | 48 / 48 | 100% | 10 |
+| chủ đề phát âm | 12 / 12 | 100% | 5 |
+| mục Can-do A1–C2 | 230 / 230 | 100% | 5 |
 | bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0) (chưa làm) | 0 / 230 | 0% | 0 |
 
 ## Ngôn ngữ đích
