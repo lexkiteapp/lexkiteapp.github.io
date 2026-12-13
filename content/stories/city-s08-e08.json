@@ -1,0 +1,540 @@
+{
+ "id": "city-s08-e08",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 8,
+ "level": "A2",
+ "title": "The Follow-up Email",
+ "summary": "At home, Emma writes a polite thank-you email after the interview, with help from James.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-fa49aa26",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Blank Screen",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I need to write a follow-up email.",
+     "img": "c1-p01-23a784e5",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What message do you want to send?",
+     "img": "c1-p02-5380f0b8",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I want to thank Helen for her time.",
+     "img": "c1-p03-ba12419d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Start with a polite greeting.",
+     "img": "c1-p04-a457a2ab",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Should I mention the team task?",
+     "img": "c1-p05-a80b4ef0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Yes, include one useful detail.",
+     "img": "c1-p06-1631c3de",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I enjoyed working with the team.",
+     "img": "c1-p07-4a26391c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That sounds professional.",
+     "img": "c1-p08-90a73d34",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I will keep the message short.",
+     "img": "c1-p09-ac7809d7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Check the subject before you continue.",
+     "img": "c1-p10-1e5f51e6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "A clear subject helps Helen.",
+     "img": "c1-p11-2f927c63",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Now save your draft.",
+     "img": "c1-p12-60abb0c4",
+     "h": 720
+    }
+   ],
+   "words": [
+    "message",
+    "polite",
+    "mention",
+    "detail",
+    "professional",
+    "subject",
+    "draft"
+   ],
+   "quiz": [
+    {
+     "q": "Who is Emma writing to?",
+     "options": [
+      "Maya",
+      "Helen",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Helen\"."
+    },
+    {
+     "q": "What does James suggest including?",
+     "options": [
+      "A useful detail",
+      "A joke",
+      "A recipe"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Yes, include one useful detail.\""
+    },
+    {
+     "q": "What does Emma save?",
+     "options": [
+      "A photo",
+      "A map",
+      "A draft"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Now save your draft.\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What is drawn in the notebook?"
+   },
+   "say": {
+    "q": "Say this in English: A clear subject helps Helen.",
+    "a": [
+     "A clear subject helps Helen."
+    ]
+   }
+  },
+  {
+   "title": "The Wrong Attachment",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "My draft is almost ready.",
+     "img": "c2-p01-9304fbfe",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did you include an attachment?",
+     "img": "c2-p02-bb2f6b43",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, a photo of our welcome box.",
+     "img": "c2-p03-c4b25c53",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That attachment looks like lunch.",
+     "img": "c2-p04-32d64d2e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh no, another sandwich!",
+     "img": "c2-p05-efc0ae68",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "At least it looks delicious.",
+     "img": "c2-p06-4a7e531f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I should remove that attachment.",
+     "img": "c2-p07-3c05648c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Check each detail before you send it.",
+     "img": "c2-p08-79c1b082",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Helen did not request a photo.",
+     "img": "c2-p09-f9fe3c92",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Then remove it from the message.",
+     "img": "c2-p10-2243363f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I will include only my thoughts.",
+     "img": "c2-p11-9c2a4d94",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Your draft is much clearer now.",
+     "img": "c2-p12-67bddd77",
+     "h": 720
+    }
+   ],
+   "words": [
+    "draft",
+    "attachment",
+    "detail",
+    "message"
+   ],
+   "quiz": [
+    {
+     "q": "What is in the wrong attachment?",
+     "options": [
+      "A mug",
+      "A sandwich",
+      "A clock"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A sandwich\"."
+    },
+    {
+     "q": "Did Helen request a photo?",
+     "options": [
+      "No",
+      "Yes",
+      "Two photos"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"No\"."
+    },
+    {
+     "q": "What does Emma remove?",
+     "options": [
+      "The greeting",
+      "The subject",
+      "The attachment"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I should remove that attachment.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What is in the thumbnail?"
+   },
+   "say": {
+    "q": "Say this in English: Then remove it from the message.",
+    "a": [
+     "Then remove it from the message."
+    ]
+   }
+  },
+  {
+   "title": "One Last Check",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can you review my email?",
+     "img": "c3-p01-d39eb868",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The greeting is polite and friendly.",
+     "img": "c3-p02-1331d22b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I want to sound professional.",
+     "img": "c3-p03-2d9bfd84",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Mention how you solved the problem.",
+     "img": "c3-p04-54df8c42",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We used paper to protect the mug.",
+     "img": "c3-p05-d3103c2d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That detail shows teamwork.",
+     "img": "c3-p06-a17df530",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Should I mention the next interview?",
+     "img": "c3-p07-e153ba8d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "You can ask about the next step.",
+     "img": "c3-p08-c16c0837",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I look forward to your reply.",
+     "img": "c3-p09-034083a9",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Review the subject and greeting again.",
+     "img": "c3-p10-5da916fd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I will end with a polite thank-you.",
+     "img": "c3-p11-af42b14d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Review complete. It is ready to send.",
+     "img": "c3-p12-81148c18",
+     "h": 720
+    }
+   ],
+   "words": [
+    "review",
+    "polite",
+    "professional",
+    "mention",
+    "detail",
+    "reply",
+    "subject"
+   ],
+   "quiz": [
+    {
+     "q": "What protected the mug?",
+     "options": [
+      "A cloth",
+      "Paper",
+      "A bag"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"We used paper to protect the mug.\""
+    },
+    {
+     "q": "What does Emma ask about?",
+     "options": [
+      "The next interview",
+      "Lunch",
+      "A new desk"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Should I mention the next interview?\""
+    },
+    {
+     "q": "What does James review again?",
+     "options": [
+      "The photo",
+      "The map",
+      "The subject and greeting"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Review the subject and greeting again.\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What separates the mug from other items?"
+   },
+   "say": {
+    "q": "Say this in English: You can ask about the next step.",
+    "a": [
+     "You can ask about the next step."
+    ]
+   }
+  },
+  {
+   "title": "A New Invitation",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I sent the email this morning.",
+     "img": "c4-p01-0f1a1d6d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did you receive a reply?",
+     "img": "c4-p02-88bbec71",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Not yet. I can wait.",
+     "img": "c4-p03-db450ff4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That is a professional attitude.",
+     "img": "c4-p04-c55f47c0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, I have a new message!",
+     "img": "c4-p05-498ac0a9",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is it a reply from Helen?",
+     "img": "c4-p06-0c385523",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, she wants another interview.",
+     "img": "c4-p07-167893af",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you confirm what she wants?",
+     "img": "c4-p08-4397698b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "She wants me to meet the team.",
+     "img": "c4-p09-6102595d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Remember to confirm the time.",
+     "img": "c4-p10-6cb33a2e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I will confirm the time now.",
+     "img": "c4-p11-acddd565",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I wonder what is inside that yellow folder.",
+     "img": "c4-p12-bf748046",
+     "h": 720
+    }
+   ],
+   "words": [
+    "reply",
+    "professional",
+    "message",
+    "confirm"
+   ],
+   "quiz": [
+    {
+     "q": "When did Emma send the email?",
+     "options": [
+      "At night",
+      "This morning",
+      "Last week"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I sent the email this morning.\""
+    },
+    {
+     "q": "Who replies?",
+     "options": [
+      "Helen",
+      "Leo",
+      "Maya"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Helen\"."
+    },
+    {
+     "q": "What must Emma confirm?",
+     "options": [
+      "Her shoes",
+      "Her lunch",
+      "The time"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Remember to confirm the time.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What symbol shows the time?"
+   },
+   "say": {
+    "q": "Say this in English: Can you confirm what she wants?",
+    "a": [
+     "Can you confirm what she wants?"
+    ]
+   }
+  }
+ ]
+}

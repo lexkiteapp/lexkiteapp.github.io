@@ -1,0 +1,548 @@
+{
+ "id": "city-s08-e07",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 7,
+ "level": "A2",
+ "title": "The Team Task",
+ "summary": "A practical team task tests how Emma works with Leo and Maya.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-ae65d1c7",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Helen": "ama",
+  "Leo": "carlos",
+  "Emma": "ama",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Shared Task",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Today you will join our team.",
+     "img": "c1-p01-346e36e5",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Our task is to prepare a welcome pack.",
+     "img": "c1-p02-e50c2672",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "What should we prepare first?",
+     "img": "c1-p03-9d5d69e1",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Let's make a plan together.",
+     "img": "c1-p04-b8157ce2",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I can collect the supplies.",
+     "img": "c1-p05-0a62a216",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we share the work?",
+     "img": "c1-p06-44bd4811",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "We need a clear plan.",
+     "img": "c1-p07-abbcc4a5",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Our team needs a map.",
+     "img": "c1-p08-b34badd9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can prepare the notebook.",
+     "img": "c1-p09-7d30e676",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Please check the deadline.",
+     "img": "c1-p10-9bc4bb91",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The deadline is before lunch.",
+     "img": "c1-p11-72e64960",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's complete the task together.",
+     "img": "c1-p12-16807ec6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "team",
+    "task",
+    "prepare",
+    "plan",
+    "collect",
+    "share",
+    "deadline",
+    "complete"
+   ],
+   "quiz": [
+    {
+     "q": "What is the task?",
+     "options": [
+      "A welcome pack",
+      "A cake",
+      "A poster"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Our task is to prepare a welcome pack.\""
+    },
+    {
+     "q": "What does Emma prepare?",
+     "options": [
+      "A mug",
+      "A notebook",
+      "A clock"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I can prepare the notebook.\""
+    },
+    {
+     "q": "When is the deadline?",
+     "options": [
+      "After dinner",
+      "Next week",
+      "Before lunch"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"The deadline is before lunch.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What color is the notebook?"
+   },
+   "say": {
+    "q": "Say this in English: The deadline is before lunch.",
+    "a": [
+     "The deadline is before lunch."
+    ]
+   }
+  },
+  {
+   "title": "The Missing Mug",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "I cannot find the mug.",
+     "img": "c2-p01-6472bf3c",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Did you collect all the supplies?",
+     "img": "c2-p02-2d6cd478",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I forgot to check the lower shelf.",
+     "img": "c2-p03-fc666d60",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's solve this problem together.",
+     "img": "c2-p04-8a4f9ee6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Can you move that empty box?",
+     "img": "c2-p05-850a41f5",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Here is a mug!",
+     "img": "c2-p06-f3887500",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That mug is for a mouse!",
+     "img": "c2-p07-06faa9d4",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "We need a larger mug instead.",
+     "img": "c2-p08-5d2afe21",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I can collect it now.",
+     "img": "c2-p09-adb303be",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Good teamwork helps us solve problems.",
+     "img": "c2-p10-313871c8",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Let's check our plan again.",
+     "img": "c2-p11-c762dde7",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We have all the supplies.",
+     "img": "c2-p12-afd3a40a",
+     "h": 720
+    }
+   ],
+   "words": [
+    "collect",
+    "solve",
+    "plan"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A map",
+      "A mug",
+      "A notebook"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A mug\"."
+    },
+    {
+     "q": "What is the first mug like?",
+     "options": [
+      "Tiny",
+      "Broken",
+      "Blue"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Tiny\"."
+    },
+    {
+     "q": "Where is the full-size mug?",
+     "options": [
+      "In a bag",
+      "Under the table",
+      "On the upper shelf"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"On the upper shelf\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "How big is the first mug?"
+   },
+   "say": {
+    "q": "Say this in English: Good teamwork helps us solve problems.",
+    "a": [
+     "Good teamwork helps us solve problems."
+    ]
+   }
+  },
+  {
+   "title": "A Better Plan",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "How should we arrange these items?",
+     "img": "c3-p01-93004a6f",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Put the notebook beside the mug.",
+     "img": "c3-p02-9867b89c",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Can we share our ideas first?",
+     "img": "c3-p03-f173c29b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I think we need some protection.",
+     "img": "c3-p04-a9b2006b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "That is a useful suggestion.",
+     "img": "c3-p05-7740b7fa",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "My suggestion is more packing paper.",
+     "img": "c3-p06-4c46ea80",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can solve this with less paper.",
+     "img": "c3-p07-ea97feba",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Let's arrange the items carefully.",
+     "img": "c3-p08-40aabe8e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Will we meet the deadline?",
+     "img": "c3-p09-5d537848",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, our team can complete this task.",
+     "img": "c3-p10-0857c6de",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "We should share this suggestion with Helen.",
+     "img": "c3-p11-a42eae51",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Now we can close the box.",
+     "img": "c3-p12-832740cd",
+     "h": 720
+    }
+   ],
+   "words": [
+    "arrange",
+    "share",
+    "suggestion",
+    "solve",
+    "deadline",
+    "team",
+    "task",
+    "complete",
+    "beside",
+    "protection"
+   ],
+   "quiz": [
+    {
+     "q": "What protects the mug?",
+     "options": [
+      "A map",
+      "Packing paper",
+      "A notebook"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"My suggestion is more packing paper.\""
+    },
+    {
+     "q": "What does Leo suggest?",
+     "options": [
+      "More packing paper",
+      "No box",
+      "A bigger notebook"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"My suggestion is more packing paper.\""
+    },
+    {
+     "q": "What does Leo close?",
+     "options": [
+      "A door",
+      "A drawer",
+      "The box"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Now we can close the box.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What separates the items?"
+   },
+   "say": {
+    "q": "Say this in English: Let's arrange the items carefully.",
+    "a": [
+     "Let's arrange the items carefully."
+    ]
+   }
+  },
+  {
+   "title": "The Result",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Did you complete the welcome pack?",
+     "img": "c4-p01-3004d2de",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, we followed our plan.",
+     "img": "c4-p02-08afd790",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "How did you arrange everything?",
+     "img": "c4-p03-95b7adcf",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We used paper to protect the mug.",
+     "img": "c4-p04-e47e4ab3",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Did everyone share the work?",
+     "img": "c4-p05-c3f76351",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, we worked as a team.",
+     "img": "c4-p06-c482ca40",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "You finished before the deadline.",
+     "img": "c4-p07-81af6875",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We learned to check our work.",
+     "img": "c4-p08-e3e2e6af",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Good teamwork makes a real difference.",
+     "img": "c4-p09-57c360e2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I enjoyed working with your team.",
+     "img": "c4-p10-f0e492f1",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Please send me your thoughts tomorrow.",
+     "img": "c4-p11-5ec8c294",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can prepare an email tonight.",
+     "img": "c4-p12-5e6f4da0",
+     "h": 720
+    }
+   ],
+   "words": [
+    "complete",
+    "plan",
+    "arrange",
+    "share",
+    "team",
+    "deadline",
+    "prepare"
+   ],
+   "quiz": [
+    {
+     "q": "Did they finish on time?",
+     "options": [
+      "No",
+      "Yes",
+      "Not yet"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Yes\"."
+    },
+    {
+     "q": "What does Helen request?",
+     "options": [
+      "An email with thoughts",
+      "A new mug",
+      "A map"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"An email with thoughts\"."
+    },
+    {
+     "q": "What remains closed?",
+     "options": [
+      "The window",
+      "The notebook",
+      "The yellow folder"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The yellow folder\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What symbol is on the card?"
+   },
+   "say": {
+    "q": "Say this in English: We learned to check our work.",
+    "a": [
+     "We learned to check our work."
+    ]
+   }
+  }
+ ]
+}
