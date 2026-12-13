@@ -138,6 +138,7 @@
     calles: ['cpack/es/cl.js'],
     callfr: ['cpack/fr/cl.js'], // 24 cuộc gọi AI tiếng Pháp A1–C1 (french-course.md W4; js/call.js chọn theo tl)
     callpt: ['packs/tl/pt/cl.js'], // cuộc gọi pt-BR, ngoài cpack
+    storypt: ['packs/tl/pt/st.js'], // truyện ngắn pt-BR (cùng pipeline storyfr)
     storyfr: ['packs/tl/fr/st.js'], // truyện ngắn fr (docs/specs/target-stories.md; scripts/target/stories-pack.mjs) – nạp khi mở #/lesson/go?story=fr-…
     jakana: ['packs/tl/ja/kana-ui.js'], // bài chữ cái hiragana/katakana (japanese-course.md W1a; dữ liệu nét App.jaKana), ngoài cpack
     japr: ['packs/tl/ja/drill/dr.js'], // câu hỏi luyện tiếng Nhật (js/espr.js TLC.ja; japanese-course.md W2b), ngoài cpack
