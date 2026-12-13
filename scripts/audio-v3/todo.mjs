@@ -2,7 +2,7 @@
 //   node scripts/audio-v3/todo.mjs --count | --shard i/N --limit L [--tier T] --out .v3/todo.json
 // Chỉ câu ĐÃ có file cũ (have) và chưa có -s3; trong cùng tầng sắp theo khóa (shard chia theo vị trí → rời nhau, chạy lại lấy đúng phần còn thiếu).
 import fs from 'node:fs'; import { collect } from '../sentence-audio/corpus.mjs'; import { readIndex } from '../sentence-audio/lib.mjs'; import { readS3, FAIL } from './s3.mjs';
-export const TIERS = [
+const TIERS = [
   ['examples-uk', 'examples-us'],                                                     // 0: câu ví dụ trong từ điển/thẻ từ (nghe nhiều nhất)
   ['lesson-teacher', 'lesson-stories', 'pron', 'say-native', 'ui-lines', 'irregular', 'gold-examples'],   // 1: bài luyện + giáo viên + phát âm
   ['calls', 'roleplay', 'speak-situations', 'confidence', 'speaking-questions', 'speaking-samples'],       // 2: hội thoại / nhập vai / nói

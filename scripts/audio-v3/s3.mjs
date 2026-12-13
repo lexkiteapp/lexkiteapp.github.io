@@ -2,8 +2,8 @@
 // Tách khỏi audio-index.js (không đụng readIndex/writeIndex của luồng cũ): 4 tệp theo khoảng giá trị khóa như lib.mjs (mỗi tệp < trần 159 KB gzip).
 import fs from 'node:fs'; import { encode, DEC } from '../sentence-audio/keyset.mjs'; import { SHARDS, shardOf } from '../sentence-audio/lib.mjs';
 export const FAIL = 'web/audio/l/v3-fail.tsv';   // khóa\tlý do (trượt cổng audio-v3 – giữ bản cũ; todo.mjs --retry-fail thử lại)
-export const S3 = '-s3', BASE = 'web/cpack/audio/s3-index';
-export const files = (b = BASE) => Array.from({ length: SHARDS }, (_, i) => i ? `${b}-${i}.js` : `${b}.js`);
+const BASE = 'web/cpack/audio/s3-index';
+const files = (b = BASE) => Array.from({ length: SHARDS }, (_, i) => i ? `${b}-${i}.js` : `${b}.js`);
 export function readS3(b = BASE) { const g = {}; for (const f of files(b)) if (fs.existsSync(f)) new Function('self', fs.readFileSync(f, 'utf8'))(g); return new Set(g.LISTEN_AUDIO_S3 || []); }
 export function writeS3(keys, b = BASE) {
   const part = Array.from({ length: SHARDS }, () => []); for (const k of keys) part[shardOf(k)].push(k);
