@@ -3,13 +3,14 @@ import fs from 'node:fs'; import path from 'node:path'; import { createRequire }
 const WEB = 'web', L15 = 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' '), rd = f => fs.readFileSync(path.join(WEB, f), 'utf8');
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
 // Dựng app trong jsdom: nạp từng script của app/index.html, các gói tải lười đọc thẳng từ đĩa (lazyfix.js).
-const errors = [], vc = new jsdom.VirtualConsole(), SCRIPT = /<script(?: defer)? src="([^"]+)"><\/script>/g;
+const errors = [], vc = new jsdom.VirtualConsole();
 vc.on('jsdomError', e => /Not implemented|Could not parse CSS/.test(e.message) || errors.push(e.message));
-const page = rd('app/index.html'), w = new jsdom.JSDOM(page.replace(/<!--hero-->[\s\S]*?<!--\/hero-->/, '').replace(SCRIPT, '').replace(/<link[^>]+>/g, ''),
-  { url: 'http://localhost/app/#/practice', runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: vc }).window;
+const page = rd('app/index.html'), w = new jsdom.JSDOM(page, { url: 'http://localhost/app/#/practice', runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: vc }).window;
+const srcs = [...w.document.querySelectorAll('script[src]')].map(n => n.getAttribute('src'));
+w.document.querySelectorAll('script, link').forEach(n => n.remove()); // không tải tài nguyên ngoài; chạy tay từng script bên dưới
 Object.assign(w, { scrollTo() {}, CSS: { escape: s => s }, matchMedia: () => ({ matches: false, addEventListener() {}, addListener() {} }), fetch: async () => ({ ok: false, status: 404, json: async () => ({}), text: async () => '' }) });
 w.HTMLElement.prototype.scrollIntoView = () => {};
-for (const m of page.matchAll(SCRIPT)) { try { w.eval(rd(m[1])); } catch (e) { errors.push(m[1] + ': ' + e.message); } }
+for (const f of srcs) { try { w.eval(rd(f)); } catch (e) { errors.push(f + ': ' + e.message); } }
 createRequire(import.meta.url)('./lazyfix.js')(w, fs, path, WEB, errors);
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
 for (let k = 0; k < 100 && !w.document.querySelector('#modeGrid'); k++) await tick(100);
