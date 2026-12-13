@@ -549,7 +549,7 @@ jobs:
           YIELD="node scripts/ci/record-yield.mjs vocab-img-scene $ACC --unit 'ảnh đạt'"
           if [ -f m/plan.json ]; then YIELD="node scripts/vocab-img/muse.mjs report --dir m"; fi   # ảnh Muse: ghi sổ, không tính sản lượng lượt vẽ
           REGEN="$YIELD >/dev/null && node scripts/vocab-img/scene-publish.mjs --dir m --index --variants $LX_IN1 >/dev/null && { node scripts/build-lexicon.mjs --write >/dev/null || [ -s dist/lexicon.json ]; } && { cp \"$RUNNER_TEMP/fill-report.json\" m/fill-report.json 2>/dev/null || true; }"
-          bash scripts/ci/commit-regen.sh "Ảnh cảnh theo nghĩa: lượt fill ${{ github.run_id }} ($ACC ảnh)" "$REGEN" reports/yield/vocab-img-scene.json content/lexicon/img.json content/lexicon/vimg-scenes.json content/lexicon/vimg-scene-queue.json content/lexicon/vimg-muse.json web/js/lexicon-img.json extension/app/js/lexicon-img.json web/js/vimg extension/app/js/vimg
+          bash scripts/ci/commit-regen.sh "Ảnh cảnh theo nghĩa: lượt fill ${{ github.run_id }} ($ACC ảnh)" "$REGEN" reports/yield/vocab-img-scene.json content/lexicon/img.json content/lexicon/vimg-scenes.json content/lexicon/vimg-scene-queue.json content/lexicon/vimg-muse.json web/js/lexicon-img.json web/js/vimg
           if [ -f m/tao-lai.txt ]; then { echo '### Ảnh cần tạo lại'; echo '```'; cat m/tao-lai.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"; fi
       - name: Kho ảnh gốc cho video (GitHub Release 'vimg-masters' – miễn phí, không vào Pages/kho media)
         env: { GH_TOKEN: '${{ github.token }}' }
