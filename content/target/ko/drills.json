@@ -16280,6 +16280,746 @@
     "en": "I have so much work lately that I do not even have time to eat lunch.",
     "why": "없다 ends in a consonant, so it takes the full 을: 없을 정도로."
    }
+  ],
+  "advice-neun-ge-johda": [
+   {
+    "s": "열이 많이 나니까 오늘은 집에서 ___ 좋겠어요.",
+    "a": "쉬는 게",
+    "o": [
+     "쉬는 게",
+     "쉬기 게",
+     "쉬는데 게",
+     "쉬어요 게"
+    ],
+    "en": "You have a high fever, so it would be better to rest at home today.",
+    "why": "Advice takes the verb stem plus 는 and 게: 쉬는 게 좋겠어요."
+   },
+   {
+    "s": "건강을 위해서 밤에는 라면을 ___ 좋아요.",
+    "a": "먹지 않는 게",
+    "o": [
+     "먹지 않는데 게",
+     "먹지 않는 게",
+     "먹지 않아서 게",
+     "먹지 않으면 게"
+    ],
+    "en": "For your health, it is better not to eat ramen at night.",
+    "why": "'Better not to' is 지 않는 게 좋다, so 먹지 않는 게 좋아요 is the only fit."
+   },
+   {
+    "s": "건강을 위해 매일 삼십 분씩 ___ 좋아요.",
+    "a": "걷는 게",
+    "o": [
+     "걸는 게",
+     "걷는 게",
+     "걷을 게",
+     "걸어서 게"
+    ],
+    "en": "For your health, it is good to walk thirty minutes every day.",
+    "why": "걷다 takes 는 directly, giving 걷는 게 좋아요."
+   },
+   {
+    "s": "친구 생일이니까 케이크를 직접 ___ 좋겠어요.",
+    "a": "만드는 게",
+    "o": [
+     "만들은 게",
+     "만드는 게",
+     "만들어서 게",
+     "만들는 게"
+    ],
+    "en": "It is your friend's birthday, so it would be better to bake the cake yourself.",
+    "why": "만들다 drops ㄹ before 는, so the form is 만드는 게."
+   },
+   {
+    "s": "시험 전날에는 밤을 새우지 않고 충분히 자는 게 ___.",
+    "a": "좋아요",
+    "o": [
+     "좋아요",
+     "좋아해요",
+     "좋아하세요",
+     "좋아하요"
+    ],
+    "en": "The day before an exam, it is better to sleep enough and not stay up all night.",
+    "why": "게 is followed by the adjective 좋아요; 좋아하다 means 'to like' and needs a person as subject."
+   },
+   {
+    "s": "약속 시간에 늦을 것 같으면 미리 ___ 게 좋겠어요.",
+    "a": "연락하는",
+    "o": [
+     "연락하는",
+     "연락한다",
+     "연락하던",
+     "연락해서"
+    ],
+    "en": "If you think you will be late for the appointment, it would be better to contact them in advance.",
+    "why": "Before 게 the verb needs the modifier form 는, so 연락하는 게 좋겠어요."
+   }
+  ],
+  "compared-ye-bihaeseo": [
+   {
+    "s": "우리 동네 식당은 ___ 음식 값이 비싸지 않아요.",
+    "a": "맛에 비해",
+    "o": [
+     "맛에 비해",
+     "맛을 비해",
+     "맛에 비하는",
+     "맛보다 비해"
+    ],
+    "en": "The restaurants in our neighborhood are not expensive compared to how good the food tastes.",
+    "why": "A noun takes 에 before 비해, so 맛에 비해 compares price against taste."
+   },
+   {
+    "s": "저는 매일 한 시간씩 ___ 실력이 별로 늘지 않아요.",
+    "a": "연습하는 데 비해",
+    "o": [
+     "연습하는 데는 비해",
+     "연습하는 데 비해",
+     "연습하는 데 대해",
+     "연습하는 데 보다"
+    ],
+    "en": "Compared to how much I practice for an hour every day, my skill hardly improves.",
+    "why": "A verb clause needs 는 데 before 비해, so 연습하는 데 비해 is the only complete form."
+   },
+   {
+    "s": "새로 이사한 집은 방이 ___ 월세가 싸요.",
+    "a": "넓은 데 비해",
+    "o": [
+     "넓는 데 비해",
+     "넓은 데 비해",
+     "넓은 데는 비해",
+     "넓은 데 대해"
+    ],
+    "en": "The house we moved into has a cheap rent compared to how big the rooms are.",
+    "why": "넓다 is an adjective, so it takes the ㄴ/은 form 넓은 before 데 비해, not 는."
+   },
+   {
+    "s": "___ 올겨울은 눈이 적게 왔어요.",
+    "a": "지난겨울에 비해",
+    "o": [
+     "지난겨울에 비해",
+     "지난겨울보다 비해",
+     "지난겨울을 비해",
+     "지난겨울에 대해"
+    ],
+    "en": "Compared to last winter, it snowed less this winter.",
+    "why": "에 비해 sets last winter as the standard, while 에 대해 only means 'about'."
+   },
+   {
+    "s": "___ 동생은 키가 작은 편이에요.",
+    "a": "형에 비해서",
+    "o": [
+     "형에 비해서",
+     "형을 비해서",
+     "형에 비하는",
+     "형에 대해서"
+    ],
+    "en": "Compared to my older brother, my younger brother is on the short side.",
+    "why": "The standard of comparison takes 에, so 형에 비해서 is correct and 형을 is not."
+   },
+   {
+    "s": "저는 야식을 ___ 살이 잘 안 쪄요.",
+    "a": "많이 먹는 데 비해",
+    "o": [
+     "많이 먹는 데 비해",
+     "많이 먹는 데 대해",
+     "많이 먹는 데 보다",
+     "많이 먹는 것 비해"
+    ],
+    "en": "Compared to how many late-night snacks I eat, I hardly gain weight.",
+    "why": "A verb clause uses 는 데 비해, and 것 or 보다 cannot replace 데 here."
+   }
+  ],
+  "continue-eo-gada-oda": [
+   {
+    "s": "저녁 준비가 거의 다 ___ 조금만 기다려 주세요.",
+    "a": "돼 가니까",
+    "o": [
+     "돼 오니까",
+     "돼 가니까",
+     "돼 가고서",
+     "돼 봤으니까"
+    ],
+    "en": "Dinner is almost ready, so please wait a little.",
+    "why": "가다 shows the work moving toward completion, and 니까 gives the reason: 돼 가니까."
+   },
+   {
+    "s": "저는 십 년 동안 이 회사에서 일을 ___.",
+    "a": "해 왔어요",
+    "o": [
+     "해 왔어요",
+     "해 갔어요",
+     "해 가요",
+     "해 갈게요"
+    ],
+    "en": "I have worked at this company for ten years.",
+    "why": "십 년 동안 means from the past until now, so 오다 is needed: 해 왔어요."
+   },
+   {
+    "s": "한국에 온 지 일 년이 지나서 한국어가 점점 ___.",
+    "a": "늘어 가요",
+    "o": [
+     "늘어 와요",
+     "늘어 가요",
+     "늘어 봐요",
+     "늘어 줘요"
+    ],
+    "en": "A year after coming to Korea, my Korean is gradually improving.",
+    "why": "A change that keeps progressing forward takes 가다: 늘어 가요."
+   },
+   {
+    "s": "이 가게는 할아버지 때부터 가족이 대대로 ___ 가게예요.",
+    "a": "운영해 온",
+    "o": [
+     "운영해 간",
+     "운영해 본",
+     "운영해 줄",
+     "운영해 온"
+    ],
+    "en": "This is a shop the family has run for generations since my grandfather's time.",
+    "why": "Something that has continued from the past to now uses 온 before a noun: 운영해 온."
+   },
+   {
+    "s": "저는 어릴 때부터 이 노래를 계속 ___ 이제는 가사를 다 외워요.",
+    "a": "들어 와서",
+    "o": [
+     "들어 와서",
+     "들어 가서",
+     "들어 와도",
+     "들어 줘서"
+    ],
+    "en": "I have listened to this song since I was little, so I now know all the lyrics.",
+    "why": "Listening continuously from childhood up to now needs 오다 plus the reason 서: 들어 와서."
+   },
+   {
+    "s": "회사 일이 힘들지만 앞으로도 꾸준히 ___ 생각이에요.",
+    "a": "해 갈",
+    "o": [
+     "해 갈",
+     "해 온",
+     "해 본",
+     "해 갔던"
+    ],
+    "en": "The work is hard, but I plan to keep going steadily from now on.",
+    "why": "Continuing into the future takes 가다 in the future form: 해 갈 생각이에요."
+   }
+  ],
+  "easy-hard-gi-swipda": [
+   {
+    "s": "이 책은 글씨가 커서 할머니도 ___ 쉬워요.",
+    "a": "읽기",
+    "o": [
+     "읽고",
+     "읽기",
+     "읽는",
+     "읽어"
+    ],
+    "en": "This book has large print, so even grandma finds it easy to read.",
+    "why": "The verb needs 기 before 쉬워요, giving 읽기 쉬워요."
+   },
+   {
+    "s": "한국어 발음하기가 아직 많이 ___.",
+    "a": "어려워요",
+    "o": [
+     "어렵어요",
+     "어려워요",
+     "어렵아요",
+     "어려와요"
+    ],
+    "en": "Pronouncing Korean is still very hard for me.",
+    "why": "어렵다 is a ㅂ-irregular adjective, so ㅂ becomes 우 and the form is 어려워요."
+   },
+   {
+    "s": "이 신발은 가볍고 푹신해서 오래 ___ 편해요.",
+    "a": "걷기",
+    "o": [
+     "걷고",
+     "걷는",
+     "걷어",
+     "걷기"
+    ],
+    "en": "These shoes are light and soft, so they are comfortable to walk in for a long time.",
+    "why": "The shoe is the subject of 편해요, so the action takes 기: 걷기 편해요."
+   },
+   {
+    "s": "이 식당은 자리가 좁아서 아이와 ___ 불편해요.",
+    "a": "앉기",
+    "o": [
+     "앉기",
+     "앉고",
+     "앉는",
+     "앉은"
+    ],
+    "en": "This restaurant is cramped, so it is awkward to sit there with a child.",
+    "why": "기 turns 앉다 into a noun that 불편해요 can evaluate: 앉기 불편해요."
+   },
+   {
+    "s": "이 약은 쓴맛이 없어서 어린이도 ___ 좋아요.",
+    "a": "먹기",
+    "o": [
+     "먹어",
+     "먹고",
+     "먹기",
+     "먹는"
+    ],
+    "en": "This medicine has no bitter taste, so it is easy for children to take.",
+    "why": "먹다 needs 기 before the evaluating adjective 좋아요: 먹기 좋아요."
+   },
+   {
+    "s": "이 노래는 가사가 빨라서 따라 ___ 힘들어요.",
+    "a": "부르기",
+    "o": [
+     "불르기",
+     "부르고",
+     "부르는",
+     "부르기"
+    ],
+    "en": "This song's lyrics are fast, so it is hard to sing along.",
+    "why": "부르다 keeps its stem before 기, so 부르기 is right and 불르기 is a wrong 르 pattern."
+   }
+  ],
+  "even-while-eumyeonseodo": [
+   {
+    "s": "민수는 숙제가 있다는 걸 ___ 모른 척하고 게임만 했어요.",
+    "a": "알면서도",
+    "o": [
+     "알으면서도",
+     "알는데도",
+     "알면서도",
+     "아는면서도"
+    ],
+    "en": "Minsu knew he had homework but pretended not to and only played games.",
+    "why": "ㄹ stem 알다 drops the 으 and takes 면서도: 알면서도."
+   },
+   {
+    "s": "민지 씨는 요즘 많이 ___ 후배들 앞에서는 항상 웃어요.",
+    "a": "힘들면서도",
+    "o": [
+     "힘들으면서도",
+     "힘든면서도",
+     "힘들면서도",
+     "힘들었면서도"
+    ],
+    "en": "Minji is very tired these days, yet she always smiles in front of her juniors.",
+    "why": "ㄹ-ending 힘들다 takes 면서도 directly: 힘들면서도."
+   },
+   {
+    "s": "이 소설은 ___ 재미있어서 단숨에 읽었어요.",
+    "a": "어려우면서도",
+    "o": [
+     "어렵으면서도",
+     "어려워면서도",
+     "어려우면서도",
+     "어렵면서도"
+    ],
+    "en": "This novel is hard, yet it was so fun that I read it in one go.",
+    "why": "ㅂ-irregular 어렵다 becomes 어려우 before 면서도: 어려우면서도."
+   },
+   {
+    "s": "동생은 설거지가 ___ 엄마를 위해서 끝까지 했어요.",
+    "a": "싫으면서도",
+    "o": [
+     "싫면서도",
+     "싫은면서도",
+     "싫으면서도",
+     "싫었면서도"
+    ],
+    "en": "My younger brother hated washing dishes, yet he finished them all for Mom.",
+    "why": "A stem ending in a consonant takes 으면서도: 싫으면서도."
+   },
+   {
+    "s": "친구가 부르는 소리를 ___ 못 들은 척하고 지나갔어요.",
+    "a": "들으면서도",
+    "o": [
+     "듣으면서도",
+     "들면서도",
+     "들으면서도",
+     "들어면서도"
+    ],
+    "en": "I heard my friend calling me, yet I pretended not to and walked past.",
+    "why": "ㄷ-irregular 듣다 changes to 들 before a vowel: 들으면서도."
+   },
+   {
+    "s": "시간이 ___ 귀찮아서 모임에 안 갔어요.",
+    "a": "있으면서도",
+    "o": [
+     "있면서도",
+     "있는면서도",
+     "있어면서도",
+     "있으면서도"
+    ],
+    "en": "I had the time, yet I felt too lazy and did not go to the gathering.",
+    "why": "있다 ends in a consonant, so it takes 으면서도: 있으면서도."
+   }
+  ],
+  "in-the-middle-neun-dojung": [
+   {
+    "s": "사장님과 회의를 ___ 급한 전화가 왔어요.",
+    "a": "하는 도중에",
+    "o": [
+     "한 도중에",
+     "하는 도중이",
+     "하는 도중에",
+     "하기 도중에"
+    ],
+    "en": "An urgent call came in while I was in a meeting with the boss.",
+    "why": "An action still in progress needs the present modifier 하는 before 도중에, not the past 한."
+   },
+   {
+    "s": "학교에 ___ 갑자기 소나기가 쏟아졌어요.",
+    "a": "가는 도중에",
+    "o": [
+     "간 도중에",
+     "가는 도중에",
+     "가는 도중을",
+     "가기 도중에"
+    ],
+    "en": "A sudden shower poured down on my way to school.",
+    "why": "The trip is still ongoing, so 가는 도중에 is right and 간 도중에 is not."
+   },
+   {
+    "s": "엄마가 저녁을 ___ 정전이 됐어요.",
+    "a": "만드는 도중에",
+    "o": [
+     "만들는 도중에",
+     "만든 도중에",
+     "만드는 도중에",
+     "만드는 도중이"
+    ],
+    "en": "The power went out while Mom was cooking dinner.",
+    "why": "The verb 만들다 drops its ㄹ before 는, giving 만드는 도중에."
+   },
+   {
+    "s": "영화 ___ 갑자기 불이 꺼졌어요.",
+    "a": "도중에",
+    "o": [
+     "도중이",
+     "도중으로",
+     "도중을",
+     "도중에"
+    ],
+    "en": "The lights suddenly went out in the middle of the movie.",
+    "why": "After a noun like 영화, 도중 takes 에 to mark the point in time."
+   },
+   {
+    "s": "방에서 음악을 ___ 초인종이 울렸어요.",
+    "a": "듣는 도중에",
+    "o": [
+     "들는 도중에",
+     "들은 도중에",
+     "듣는 도중이",
+     "듣는 도중에"
+    ],
+    "en": "The doorbell rang while I was listening to music in my room.",
+    "why": "듣다 keeps its ㄷ before 는, so 듣는 is correct and 들는 is wrong."
+   },
+   {
+    "s": "아이가 밥을 ___ 갑자기 울기 시작했어요.",
+    "a": "먹는 도중에",
+    "o": [
+     "먹은 도중에",
+     "먹을 도중에",
+     "먹는 도중에",
+     "먹는 도중이"
+    ],
+    "en": "The child suddenly began to cry in the middle of eating.",
+    "why": "The interrupted meal is still in progress, so the present form 먹는 fits."
+   }
+  ],
+  "only-after-go-seoya": [
+   {
+    "s": "아이는 엄마 얼굴을 직접 ___ 안심하고 잠들었어요.",
+    "a": "보고서야",
+    "o": [
+     "봤고서야",
+     "보면서야",
+     "보고서야",
+     "보고서야서"
+    ],
+    "en": "The child fell asleep reassured only after seeing his mother's face in person.",
+    "why": "-고서야 attaches to the bare verb stem 보-, so 보고서야 is the only correct form."
+   },
+   {
+    "s": "밤이 ___ 겨우 집에 돌아왔어요.",
+    "a": "되고서야",
+    "o": [
+     "됐고서야",
+     "되면서야",
+     "되고야서",
+     "되고서야"
+    ],
+    "en": "I finally got home only after night had fallen.",
+    "why": "-고서야 does not take the past tense inside it, so 되고서야 is correct."
+   },
+   {
+    "s": "약을 먹은 지 사흘이 ___ 열이 내렸어요.",
+    "a": "지나서야",
+    "o": [
+     "지났어서야",
+     "지나서야",
+     "지났서야",
+     "지나면서야"
+    ],
+    "en": "The fever went down only after three days had passed since I took the medicine.",
+    "why": "-아서야 follows the plain stem 지나-, giving 지나서야 with no past marker."
+   },
+   {
+    "s": "시험에서 떨어지고 ___ 공부의 중요성을 깨달았어요.",
+    "a": "나서야",
+    "o": [
+     "났고서야",
+     "나면서야",
+     "났어서야",
+     "나서야"
+    ],
+    "en": "I realized how important studying is only after I failed the exam.",
+    "why": "The pattern -고 나서야 uses 나서야 with no past tense, so 났고서야 and 났어서야 are wrong."
+   },
+   {
+    "s": "한참 이야기를 ___ 그가 화난 이유를 알았어요.",
+    "a": "들어서야",
+    "o": [
+     "듣어서야",
+     "들었서야",
+     "들어서야",
+     "들으면서야"
+    ],
+    "en": "I understood why he was angry only after listening to him for a long while.",
+    "why": "듣다 is a ㄷ-irregular verb, so before a vowel it becomes 들어서야, not 듣어서야."
+   },
+   {
+    "s": "몸이 많이 ___ 건강을 챙기기 시작했어요.",
+    "a": "아파서야",
+    "o": [
+     "아프어서야",
+     "아팠서야",
+     "아프면서야",
+     "아파서야"
+    ],
+    "en": "I started taking care of my health only after I became quite ill.",
+    "why": "아프다 drops its 으 and takes 아, giving 아파서야, not 아프어서야."
+   }
+  ],
+  "or-geona": [
+   {
+    "s": "일요일 오후에는 보통 집에서 영화를 ___ 책을 읽어요.",
+    "a": "보거나",
+    "o": [
+     "보거나",
+     "봤거나",
+     "봐거나",
+     "보는거나"
+    ],
+    "en": "On Sunday afternoons I usually watch a movie or read a book at home.",
+    "why": "-거나 attaches straight to the bare stem 보, with no tense or modifier before it."
+   },
+   {
+    "s": "발이 아파서 그래요. 신발이 너무 ___ 작으면 불편해요.",
+    "a": "크거나",
+    "o": [
+     "크고나",
+     "크거나",
+     "크거든",
+     "큰거나"
+    ],
+    "en": "My feet hurt because of it. Shoes that are too big or too small are uncomfortable.",
+    "why": "An adjective takes -거나 on its bare stem 크, giving 크거나 before 작으면."
+   },
+   {
+    "s": "휴일에는 공원에서 ___ 벤치에서 낮잠을 자요.",
+    "a": "놀거나",
+    "o": [
+     "노거나",
+     "놀으거나",
+     "놀는거나",
+     "놀거나"
+    ],
+    "en": "On holidays I play in the park or take a nap on a bench.",
+    "why": "The ㄹ of 놀다 stays before -거나, because ㄹ drops only before ㄴ, ㅂ, ㅅ or 오."
+   },
+   {
+    "s": "그 사람이 내일 파티에 ___ 말거나 저는 상관없어요.",
+    "a": "오거나",
+    "o": [
+     "오고나",
+     "오는거나",
+     "오거나",
+     "와거나"
+    ],
+    "en": "Whether that person comes to the party tomorrow or not, I don't care.",
+    "why": "오거나 말거나 repeats the stem 오 with 거나, and 말거나 is the fixed second half."
+   },
+   {
+    "s": "어제 저녁에는 숙제를 끝내고 책을 읽거나 음악을 ___",
+    "a": "들었어요.",
+    "o": [
+     "들었어요.",
+     "듣었어요.",
+     "들으었어요.",
+     "들는어요."
+    ],
+    "en": "Yesterday evening, after finishing homework, I read a book or listened to music.",
+    "why": "Tense goes only on the last verb, and 듣다 turns ㄷ into ㄹ before a vowel: 들었어요."
+   },
+   {
+    "s": "날씨가 너무 ___ 추우면 밖에 안 나가고 집에 있어요.",
+    "a": "덥거나",
+    "o": [
+     "더우거나",
+     "덥고나",
+     "더워거나",
+     "덥거나"
+    ],
+    "en": "When the weather is too hot or too cold, I stay home and don't go out.",
+    "why": "The ㅂ of 덥다 stays before a consonant like ㄱ, so it is 덥거나, not 더우거나."
+   }
+  ],
+  "until-eul-ttaekkaji": [
+   {
+    "s": "버스가 ___ 정류장에서 계속 기다렸어요.",
+    "a": "올 때까지",
+    "o": [
+     "오기 때까지",
+     "올 때까지",
+     "온 때까지",
+     "올 때부터"
+    ],
+    "en": "I kept waiting at the bus stop until the bus came.",
+    "why": "Use the future modifier 올 before 때까지 to mark the end point of waiting."
+   },
+   {
+    "s": "엄마가 저녁을 ___ 거실에서 책을 읽고 있을게요.",
+    "a": "만들 때까지",
+    "o": [
+     "만들을 때까지",
+     "만든 때까지",
+     "만들 때까지",
+     "만들기 때까지"
+    ],
+    "en": "I will keep reading in the living room until Mom makes dinner.",
+    "why": "만들다 is an ㄹ-stem verb, so it takes -ㄹ directly: 만들 때까지."
+   },
+   {
+    "s": "물이 ___ 가스 불을 켜 두세요.",
+    "a": "뜨거워질 때까지",
+    "o": [
+     "뜨겁을 때까지",
+     "뜨거워진 때까지",
+     "뜨거워지기 때까지",
+     "뜨거워질 때까지"
+    ],
+    "en": "Leave the gas on until the water gets hot.",
+    "why": "뜨겁다 is a ㅂ-irregular verb and becomes 뜨거워질 before 때까지."
+   },
+   {
+    "s": "숙제를 ___ 게임을 하지 마세요.",
+    "a": "끝낼 때까지",
+    "o": [
+     "끝낸 때까지",
+     "끝낼 때까지",
+     "끝내기 때까지",
+     "끝낼 때부터"
+    ],
+    "en": "Please do not play games until you finish your homework.",
+    "why": "The ban on playing lasts up to the finishing point, so 끝낼 때까지 fits."
+   },
+   {
+    "s": "감기가 ___ 집에서 푹 쉬세요.",
+    "a": "나을 때까지",
+    "o": [
+     "낫을 때까지",
+     "나은 때까지",
+     "나을 때까지",
+     "낫기 때까지"
+    ],
+    "en": "Please rest well at home until your cold gets better.",
+    "why": "낫다 is a ㅅ-irregular verb; the ㅅ drops and it becomes 나을 때까지."
+   },
+   {
+    "s": "어제는 다리가 ___ 공원을 걸었어요.",
+    "a": "아플 때까지",
+    "o": [
+     "아프을 때까지",
+     "아픈 때까지",
+     "아프기 때까지",
+     "아플 때까지"
+    ],
+    "en": "Yesterday I walked in the park until my legs hurt.",
+    "why": "아프다 ends in a vowel, so it takes -ㄹ: 아플 때까지."
+   }
+  ],
+  "warning-daga-neun": [
+   {
+    "s": "밤마다 라면과 치킨을 ___ 살이 찔 거예요.",
+    "a": "먹다가는",
+    "o": [
+     "먹으다가는",
+     "먹다가는",
+     "먹어다가는",
+     "먹으니까는"
+    ],
+    "en": "If you keep eating ramen and fried chicken every night, you will gain weight.",
+    "why": "먹다 has a consonant-final stem, so -다가는 attaches directly: 먹다가는."
+   },
+   {
+    "s": "친구들하고 놀기만 ___ 기말시험에 떨어질 거예요.",
+    "a": "놀다가는",
+    "o": [
+     "노다가는",
+     "놀으다가는",
+     "놀다가는",
+     "놀아다가는"
+    ],
+    "en": "If you keep just hanging out with friends, you will fail the final exam.",
+    "why": "The ㄹ of 놀다 stays before -다가는, so it is 놀다가는, not 노다가는."
+   },
+   {
+    "s": "길이 너무 막혀요. ___ 비행기를 놓치겠어요.",
+    "a": "이러다가는",
+    "o": [
+     "이러다가는",
+     "이렇다가는",
+     "이래다가는",
+     "이렇게다가는"
+    ],
+    "en": "The road is so jammed. If this keeps up, we will miss our flight.",
+    "why": "'If this keeps up' is the fixed form 이러다가는, from the verb 이러다."
+   },
+   {
+    "s": "그렇게 매일 소주를 마시다가는 건강이 ___.",
+    "a": "나빠질 거예요",
+    "o": [
+     "좋아질 거예요",
+     "나빠졌을 거예요",
+     "나빠지고 있어요",
+     "나빠질 거예요"
+    ],
+    "en": "If you drink soju every day like that, your health will get worse.",
+    "why": "-다가는 warns about a future bad result, so it needs 나빠질 거예요, not a good or past result."
+   },
+   {
+    "s": "새 신발이 불편한데 계속 ___ 발에 물집이 생기겠어요.",
+    "a": "걷다가는",
+    "o": [
+     "걷다가는",
+     "걸다가는",
+     "걸으다가는",
+     "걸는다가는"
+    ],
+    "en": "Your new shoes are uncomfortable, so if you keep walking in them, you will get blisters.",
+    "why": "걷다 is ㄷ-irregular but the ㄷ stays before a consonant, so 걷다가는 is correct."
+   },
+   {
+    "s": "회의에 지각을 자주 ___ 해고될 수 있어요.",
+    "a": "하다가는",
+    "o": [
+     "해다가는",
+     "한다가는",
+     "하는다가는",
+     "하다가는"
+    ],
+    "en": "If you are late to meetings so often, you could get fired.",
+    "why": "The verb stem 하 takes -다가는 directly, giving 하다가는."
+   }
   ]
  }
 }

@@ -1,13 +1,13 @@
 {
  "tl": "ko",
- "points": 220,
- "migrated": 220,
- "passing": 220,
+ "points": 230,
+ "migrated": 230,
+ "passing": 230,
  "notMigrated": 0,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 220,
+  "ofMigrated": 230,
   "typesAvailable": [
    "cloze"
   ]
@@ -232,7 +232,17 @@
   "on-the-way-neun-gire",
   "rather-than-eul-ba-eneun",
   "realization-neun-gunyo",
-  "to-the-extent-eul-jeongdoro"
+  "to-the-extent-eul-jeongdoro",
+  "advice-neun-ge-johda",
+  "compared-ye-bihaeseo",
+  "continue-eo-gada-oda",
+  "easy-hard-gi-swipda",
+  "even-while-eumyeonseodo",
+  "in-the-middle-neun-dojung",
+  "only-after-go-seoya",
+  "or-geona",
+  "until-eul-ttaekkaji",
+  "warning-daga-neun"
  ],
  "errors": 0
 }
