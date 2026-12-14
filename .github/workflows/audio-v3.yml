@@ -140,12 +140,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
+        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}', persist-credentials: false }   # khoá chỉ nằm trong bước đẩy (zizmor artipacked), không lưu lại trong .git
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Gỡ tầng khỏi chỉ mục -s3 → main
-        env: { TIER: '${{ github.event.inputs.rollback_tier }}' }
+        env: { TIER: '${{ github.event.inputs.rollback_tier }}', K: '${{ secrets.BOT_DEPLOY_KEY }}' }
         run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          printf '%s\n' "$K" > ~/.ssh/bot && chmod 600 ~/.ssh/bot; export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/bot -o IdentitiesOnly=yes"
+          git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
           [[ "$TIER" =~ ^[0-3]$ ]] || { echo "tầng không hợp lệ"; exit 1; }
           bash scripts/ci/commit-regen.sh "Âm thanh: hoàn tác tầng $TIER của giọng -s3 [CF-Pages-Skip]" \
             "node scripts/audio-v3/rollback.mjs --tier $TIER" \
