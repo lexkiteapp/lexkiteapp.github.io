@@ -30,6 +30,7 @@ jobs:
     outputs:
       left: ${{ steps.c.outputs.left }}
       shards: ${{ steps.c.outputs.shards }}
+      par: ${{ steps.c.outputs.par }}
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
@@ -44,18 +45,19 @@ jobs:
           LX_RETRY: ${{ github.event.inputs.retry_fail }}
         run: |
           [[ "$LX_TIER$LX_LIMIT$LX_CAP" =~ ^[0-9]*$ ]] || { echo "input không hợp lệ"; exit 1; }
-          if node -e "const s=require('./web/free-tier-state.json');process.exit((s.paused||[]).includes('audio-v3.yml')?0:1)"; then echo "audio-v3.yml đang tắt theo free-tier-state.json"; echo "left=0" >> "$GITHUB_OUTPUT"; echo "shards=[]" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if node -e "const s=require('./web/free-tier-state.json');process.exit((s.paused||[]).includes('audio-v3.yml')?0:1)"; then echo "audio-v3.yml đang tắt theo free-tier-state.json"; echo "left=0" >> "$GITHUB_OUTPUT"; echo "shards=[]" >> "$GITHUB_OUTPUT"; echo "par=2" >> "$GITHUB_OUTPUT"; exit 0; fi
           A=""; [ -n "$LX_TIER" ] && A="--tier $LX_TIER"; [ "$LX_RETRY" = "true" ] && A="$A --retry-fail"
           left=$(node scripts/audio-v3/todo.mjs --count $A | grep -o 'left=[0-9]*' | grep -o '[0-9]*')
           echo "left=$left" >> "$GITHUB_OUTPUT"
           cap=$(( LX_CAP > 30 ? 30 : LX_CAP ))
+          echo "par=$(node scripts/ci/shards.mjs --par 10 --reserve 16)" >> "$GITHUB_OUTPUT"   # song song = min(10, 40 − job đang chạy − 16): luôn chừa ≥ 16 runner cho CI chính
           echo "shards=$(node scripts/ci/shards.mjs --left "$left" --per "$LX_LIMIT" --min 10 --cap "$cap")" >> "$GITHUB_OUTPUT"
   gen:
     needs: plan
     if: needs.plan.outputs.left != '0'
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 200
-    strategy: { max-parallel: 10, fail-fast: false, matrix: { shard: '${{ fromJSON(needs.plan.outputs.shards) }}' } }
+    strategy: { max-parallel: '${{ fromJSON(needs.plan.outputs.par || 10) }}', fail-fast: false, matrix: { shard: '${{ fromJSON(needs.plan.outputs.shards) }}' } }
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
@@ -108,6 +110,7 @@ jobs:
         uses: ./.github/actions/setup-ffmpeg
       - name: Kiểm độ to (−16 LUFS ±1 LU, đỉnh ≤ −1 dBTP) trước khi đẩy
         if: github.event.inputs.rollback_tier == ''
+        timeout-minutes: 10
         run: |
           [ -d .media-out/audio/l ] || { echo "không có file mới"; exit 0; }
           node scripts/audio/loudness.mjs measure .media-out/audio/l --out "$RUNNER_TEMP/l.json" && node scripts/audio/loudness.mjs gate "$RUNNER_TEMP/l.json"
@@ -119,12 +122,14 @@ jobs:
           printf '%s\n' "$K" > ~/.ssh/m2 && chmod 600 ~/.ssh/m2 && echo "MEDIA_KEY_M2=$HOME/.ssh/m2" >> "$GITHUB_ENV"
       - name: Đẩy mp3 -s3 lên kho media
         if: github.event.inputs.rollback_tier == ''
+        timeout-minutes: 20
         env: { RUN_ID: '${{ github.run_id }}' }
         run: |
           [ -d .media-out/audio/l ] && ls .media-out/audio/l | head -1 | grep -q . || { echo "không có file mới"; exit 0; }
           node scripts/media/push.mjs --src .media-out --kind audio --msg "audio/l: giọng tự nhiên -s3 (run $RUN_ID)"
       - name: Gộp chỉ mục -s3 + sổ trượt → main
         if: github.ref == 'refs/heads/main' && github.event.inputs.rollback_tier == ''
+        timeout-minutes: 10
         env: { LEFT: '${{ needs.plan.outputs.left }}' }
         run: |
           rm -f ~/.ssh/m2
@@ -141,6 +146,7 @@ jobs:
             web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js
       - name: Hoàn tác một tầng (rollback_tier) → gỡ khỏi chỉ mục -s3 → main
         if: github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'
+        timeout-minutes: 10
         env: { TIER: '${{ github.event.inputs.rollback_tier }}' }
         run: |
           [[ "$TIER" =~ ^[0-3]$ ]] || { echo "tầng không hợp lệ"; exit 1; }

@@ -32,7 +32,7 @@ for (const { r, files: fs_ } of groups.values()) {
   git('commit', '-qm', MSG);
   let ok = false;
   // tệp chỉ THÊM (tên băm, không trùng) → đụng nhau thì lấy đầu nhánh mới rồi commit lại (không cần rebase trên clone nông)
-  for (let t = 1; t <= 5 && !ok; t++) { try { git('push', '-q', 'origin', 'HEAD:main'); ok = true; } catch { git('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', 'main'); git('reset', '-q', '--mixed', 'FETCH_HEAD'); if (!stage()) { ok = true; break; } git('commit', '-qm', MSG); } }
+  for (let t = 1; t <= 5 && !ok; t++) { try { git('push', '-q', 'origin', 'HEAD:main'); ok = true; } catch { Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 2000 * t + Math.floor(Math.random() * 3000)); git('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', 'main'); git('reset', '-q', '--mixed', 'FETCH_HEAD'); if (!stage()) { ok = true; break; } git('commit', '-qm', MSG); } }
   fs.rmSync(dir, { recursive: true, force: true });
   if (!ok) { console.error(`✗ media/push: đẩy ${r.repo} thất bại`); process.exit(1); }
   console.log(`  ✓ đã đẩy ${r.repo}`);
