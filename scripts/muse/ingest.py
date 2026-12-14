@@ -1,41 +1,59 @@
-# Nạp bản thu Muse (docs/MUSE.md; CI – audio-v3.yml job muse; lô CSV: scripts/muse/batches.mjs): mp3 người thu → cắt lặng mép → −16 LUFS ±0,6 (CÙNG hàm với audio-v3: av3lib.encode) → mp3 mono 24 kHz 64 kbps
-# `<khóa>-s3.mp3` + cổng chất lượng như câu TTS (UTMOS ≥ 3,5, WER ≤ 10 %, lặng mép, độ to). Trượt → không xuất bản (app giữ giọng cũ). Kết quả: res-muse.json (ok|mos|wer|1 | fail:…).
+# Nạp bản thu Muse (docs/MUSE.md; CI – audio-v3.yml publish khi có muse_branch; lô CSV: scripts/muse/batches.mjs).
+# HỒ SƠ NGƯỜI (không dùng UTMOS – thước TTS): cắt lặng mép → nén nhẹ → −16 LUFS ±0,6 (CÙNG hàm av3lib.encode) → mp3 mono 24 kHz 64 kbps `<khóa>-s3.mp3`
+# → cổng từng clip (av3lib.gate human=True): WER ≤ 10 % (giữ hard), độ to sau chuẩn hoá, clipping, nhiễu nền SNR, độ dài, lặng mép/giữa câu, tốc độ.
+# WER trượt → ASR thứ hai (medium.en) + so dạng nói: đồng ý với câu chữ → qua kèm lý do (muse-report.json `asr2`); đọc sai/đánh vần → KHÔNG qua, vào danh sách thu lại (`rerecord`).
+# Kết quả: res-muse.json (ok|mos|wer|M | fail:…) – tầng 'M' không tính vào cổng TB-lô TTS (merge.mjs). Trượt → không xuất bản (app giữ giọng cũ).
 #   python3 scripts/muse/ingest.py --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res .media-out/.v3/res-muse.json
-import argparse, json, os, shutil, subprocess, sys
+import argparse, json, os, re, shutil, subprocess, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 for p in ('scripts/tts-bench', 'scripts/word-audio', 'scripts/audio-v3'): sys.path.insert(0, os.path.join(ROOT, p))
 ap = argparse.ArgumentParser(); [ap.add_argument('--' + k, required=True) for k in ('in', 'plan', 'out', 'res')]; a = ap.parse_args()
-import torch
 from prosody import normalize, spoken
 from asr_lib import hear
-from av3lib import gate, _wer, encode, pcm16
-utmos = torch.hub.load('tarepan/SpeechMOS:v1.2.0', 'utmos22_strong', trust_repo=True).eval()
-COMP = 'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=1'   # nén nhẹ (đề của chủ): đỉnh người thu cao hơn TTS → độ to đạt −16 LUFS mà không kẹp mạnh
+from av3lib import gate, _wer, encode, pcm16, WER_MAX
+COMP = 'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=1'   # nén nhẹ: đỉnh người thu cao hơn TTS → đạt −16 LUFS mà không kẹp mạnh
 TRIM = 'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,areverse,' + COMP
 def load(f):
     return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f, '-af', TRIM, '-ac', '1', '-ar', '24000', '-f', 'f32le', '-']), np.float32).copy()
-os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True); res = {}; ok = n = 0
+_m2 = None
+def hear2(dst):   # ASR thứ hai: Whisper medium.en (lớn hơn small.en của cổng chính), cùng đệm lặng
+    global _m2
+    if _m2 is None:
+        from faster_whisper import WhisperModel; _m2 = WhisperModel('medium.en', device='cpu', compute_type='int8')
+    w = dst + '.pad.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', dst, '-af', 'adelay=600:all=1,apad=pad_dur=0.6', '-ar', '16000', '-ac', '1', w], check=True)
+    seg, _ = _m2.transcribe(w, language='en', beam_size=5, temperature=0.0, without_timestamps=True, condition_on_previous_text=False); os.remove(w)
+    return ''.join(s.text for s in seg).strip()
+def spelled(heard):   # "B I C Y C E": toàn chữ cái rời → người thu đánh vần thay vì đọc từ
+    t = re.findall(r"[A-Za-z0-9]+", heard); return len(t) >= 3 and sum(len(w) == 1 for w in t) / len(t) >= 0.7
+os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True); res = {}; ok = n = 0; rep = {'asr2': [], 'rerecord': [], 'other': []}
 for it in json.load(open(a.plan)):
     src = os.path.join(a.__dict__['in'], it['file'])
     if not os.path.exists(src): print('thiếu', it['file']); continue
-    ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1
+    ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(it['text']); t = normalize(txt)
     try:
         pcm = load(src)
         if not len(pcm): raise ValueError('im lặng sau khi cắt')
         if not encode(pcm, dst): raise ValueError('độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP')
-        x = pcm16(dst)
-        with torch.no_grad(): mos = float(utmos(torch.from_numpy(x)[None], 16000)[0])
-        heard = hear(dst); t = normalize(spoken(it['text'])); why = gate(t, heard, mos, x, orig=spoken(it['text']))
-        wer = min(_wer(r_, heard)[0] for r_ in (t, spoken(it['text'])))
-    except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'
+        x = pcm16(dst); heard = hear(dst); why = gate(t, heard, 5.0, x, orig=txt, human=True)
+        wer = min(_wer(r_, heard)[0] for r_ in (t, txt))
+        if why.startswith('WER'):
+            if spelled(heard): rep['rerecord'].append(dict(file=it['file'], text=it['text'], heard=heard, why='đánh vần thay vì đọc từ'))
+            else:
+                h2 = hear2(dst); w2 = min(_wer(r_, h2)[0] for r_ in (t, txt)); why2 = gate(t, h2, 5.0, x, orig=txt, human=True)
+                if not why2: rep['asr2'].append(dict(file=it['file'], text=it['text'], heard1=heard, heard2=h2, wer1=round(wer, 3), wer2=round(w2, 3))); why, wer = '', w2
+                else: rep['rerecord'].append(dict(file=it['file'], text=it['text'], heard=heard, heard2=h2, why='ASR thứ hai cũng không khớp: ' + why2))
+        elif why: rep['other'].append(dict(file=it['file'], text=it['text'], why=why))
+    except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'; rep['other'].append(dict(file=it['file'], text=it['text'], why=why))
     if why:
         if os.path.exists(dst): os.remove(dst)
         for k in ks: res[k] = 'fail:' + why
         print('✗', it['file'], why)
     else:
         for k in ks:
-            res[k] = f'ok|{mos:.2f}|{wer:.3f}|1'
+            res[k] = f'ok|5.00|{wer:.3f}|M'
             if k != ks[0]: shutil.copyfile(dst, f'{a.out}/{k}-s3.mp3')   # cùng chữ, khóa khác (Anh/Mỹ…) → cùng bản thu
         ok += 1
-json.dump(res, open(a.res, 'w')); print(f'✓ Muse: {n} tệp · đạt {ok} · trượt {n - ok}')
+json.dump(res, open(a.res, 'w')); json.dump(rep, open(os.path.join(os.path.dirname(a.res), 'muse-report.json'), 'w'), ensure_ascii=False, indent=1)
+print(f'✓ Muse: {n} tệp · đạt {ok} (qua nhờ ASR thứ hai {len(rep["asr2"])}) · trượt {n - ok} · THU LẠI {len(rep["rerecord"])} · lỗi khác {len(rep["other"])}')
+for r in rep['rerecord']: print('THU LẠI', r['file'], '|', r['text'], '|', r['heard'], '|', r['why'])
