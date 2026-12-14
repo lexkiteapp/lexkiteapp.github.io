@@ -1,13 +1,13 @@
 {
  "tl": "ja",
  "points": 302,
- "migrated": 160,
- "passing": 160,
- "notMigrated": 142,
+ "migrated": 190,
+ "passing": 190,
+ "notMigrated": 112,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ja mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 160,
+  "ofMigrated": 190,
   "typesAvailable": [
    "cloze"
   ]
@@ -172,7 +172,37 @@
   "beki-should",
   "wake-ni-wa-ikanai",
   "tsumori-vs-yotei",
-  "nakereba-ikenai"
+  "nakereba-ikenai",
+  "temo-concession",
+  "tara-dou",
+  "ka-dou-ka",
+  "embedded-question",
+  "to-iu-noun",
+  "koto-da-advice",
+  "nda-explanation",
+  "chau-casual",
+  "seigo-intro",
+  "o-verb-ni-naru",
+  "o-verb-suru",
+  "irassharu-set",
+  "mairu-itasu-set",
+  "o-ka-adj",
+  "counter-irregular",
+  "counter-more-b1",
+  "age-date-number",
+  "fraction-percent",
+  "gairaigo-adj",
+  "fukugou-verb",
+  "suffix-teki-sei",
+  "onomatopoeia",
+  "fillers-backchannel",
+  "discourse-sosite",
+  "discourse-dakara",
+  "discourse-shikashi",
+  "discourse-tsumari",
+  "sonkei-forms",
+  "kenjou-forms",
+  "teineigo-gozaimasu"
  ],
  "errors": 0
 }

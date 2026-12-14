@@ -2863,123 +2863,588 @@
  },
  "temo-concession": {
   "t": "ても・でも: aunque",
-  "x": "\"て-form + も\" significa 'aunque' o 'incluso si': \"雨が降っても、行きます\" (Iré aunque llueva). Con adjetivos en い: \"高くても\"; con sustantivos y adjetivos en な: \"でも\": \"休みでも\". A menudo se usa con \"いくら\" o \"たとえ\". Ejemplos: \"疲れていても働く\", \"高くても買います\"."
+  "x": "Este patrón significa 'aunque' o 'a pesar de': el resultado sigue igual sea cual sea la condición. Con verbos se añade も a la forma te: \"雨が降っても、行きます\" (Iré aunque llueva); los verbos sonorizados dan \"呼んでも\" (aunque llame). Con adjetivos い se usa \"高くても\" (aunque sea caro); los sustantivos y adjetivos な llevan \"でも\": \"日曜日でも\" (incluso en domingo). Adverbios como \"いくら\", \"たとえ\" y \"どんなに\" lo refuerzan. No lo sustituyas por \"たら\" ni \"れば\", que dan una condición simple, y no digas \"高いでも\".",
+  "mw": [
+   "Los adjetivos い no pueden llevar でも directamente; la い final cambia a く ante ても, así que 高いでも es incorrecto y 高くても es correcto.",
+   "Un sustantivo necesita でも, no ても; 日曜日ても no es una forma, así que la partícula で debe ir antes de も tras un sustantivo como 日曜日.",
+   "Tras un verbo acabado en ん la forma te es で, así que ても pasa a でも; 呼んても es incorrecto porque la terminación sonorizada necesita el で sonoro."
+  ],
+  "ow": {
+   "いと": "いと no es una terminación condicional normal; en 高いと el と significaría 'siempre que es caro', un hecho general, no la idea de 'por caro que sea, lo compro' de aquí.",
+   "かったら": "かったら es el condicional pasado 'si fue caro'; pero いくら exige 'por mucho que', así que encaja la concesión くても y かったら no.",
+   "くれば": "くれば es el condicional ば 'si es caro'; expresa una condición simple y no puede expresar 'por caro que sea', que いくら requiere en esta frase.",
+   "たら": "たら da una condición simple 'si/cuando'; en estas frases たとえ, どんなに y el contraste con el resultado necesitan la concesión ても en lugar de たら.",
+   "だと": "だと es 'si es' o 'cuando es' con un resultado general; con たとえ日曜日 la idea 'incluso en domingo' necesita でも, así que だと no encaja aquí.",
+   "だら": "だら es la forma たら tras verbos en ん, una condición simple 'si llamo'; la frase dice que aun así no hay respuesta, lo que necesita でも, no だら.",
+   "ったら": "ったら es la forma たら tras un verbo en っ, un simple 'si llueve'; たとえ pide 'aunque', así que se requiere っても y ったら no encaja.",
+   "では": "では es una cadena de partículas negativa o de contraste, como en ではない; tras 呼ん no tiene sentido, ya que la frase necesita でも para 'por más que llame'.",
+   "と": "と es un condicional general 'cuando'; tras どんなに忙しく no puede expresar 'por ocupado que esté', que necesita ても, así que と no encaja en esta frase.",
+   "なので": "なので da un motivo 'porque es domingo'; la frase significa 'incluso en domingo trabajo', un contraste, así que encaja でも y no なので.",
+   "なら": "なら es 'si es el caso'; para 日曜日 o 呼ん no puede dar 'aunque' ni 'por más que', así que hace falta でも en lugar de なら.",
+   "ので": "ので expresa un motivo 'porque está ocupado'; la frase dice que lee aunque esté ocupado, así que encaja la concesión ても y ので contradice el significado.",
+   "ると": "ると significa 'cuando llueve' en sentido general; con たとえ la frase significa 'aunque llueva', así que hace falta っても, no ると.",
+   "れば": "れば es el condicional simple 'si'; どんなに y 彼は仕事が忙しく piden 'por ocupado que esté' o 'aunque esté ocupado', así que encaja ても y れば no."
+  }
  },
  "tara-dou": {
   "t": "たらどう: ¿qué tal si?",
-  "x": "\"た form + らどうですか\" es una sugerencia amistosa: \"少し休んだらどうですか\" (¿Por qué no descansa un poco?). En el habla informal \"たらどう?\". Es más suave que \"ほうがいい\" y ofrece una idea. Ejemplos: \"医者に行ったらどうですか\", \"話してみたらどう?\"."
+  "x": "Este patrón hace una sugerencia suave, '¿qué tal si haces' o '¿por qué no'. Pon \"どうですか\" tras la forma simple de pasado del verbo más ら: \"少し休んだらどうですか\" (¿Por qué no descansas un poco?). Los verbos que acaban en ん o ぐ lo sonorizan a \"だら\": \"飲んだらどう\" (¿qué tal si bebes?). Los amigos pueden omitir です: \"聞いてみたらどう？\" (¿qué tal si preguntas?). Es más suave que \"ほうがいい\" (más vale), y ofrece una idea. No uses la forma simple de diccionario aquí, ni \"ても\" ni \"ながら\" aquí.",
+  "mw": [
+   "ながら significa 'mientras hace' y no puede formar una sugerencia; el patrón necesita la forma de pasado más ら, como 休んだら, ante どうですか.",
+   "ても significa 'aunque' y no sugiere nada; para decir '¿por qué no consultas?' el verbo debe ser 相談したら, no 相談しても.",
+   "La sugerencia necesita la forma de pasado del verbo, no la de diccionario, así que 休むら es incorrecto; usa 休んだら para '¿por qué no descansas?'."
+  ],
+  "ow": {
+   "たら": "たら es correcto tras verbos que acaban en し, い o っ; pero en 少し休ん y 眠いなら…飲ん la base acaba en ん, así que debe sonorizarse a だら.",
+   "だら": "だら es solo para verbos cuyo pasado acaba en ん o ぐ, como 休んだ; tras し, 聞い o もらっ el pasado es た, así que だら no encaja en esas frases.",
+   "ても": "ても significa 'aunque', así que 相談しても sería una concesión; estas preguntas sugieren una acción con どうですか, que necesita たら en lugar de ても.",
+   "でも": "でも significa 'aunque' tras verbos en ん o 'o algo así' tras sustantivos; en 飲んでもどうですか el patrón de sugerencia necesita だら, no でも.",
+   "ながら": "ながら significa 'mientras' hace dos acciones a la vez; en estas frases どうですか pide una sugerencia, así que ながら no puede unir 休む, 聞く ni 診る a ella."
+  }
  },
  "ka-dou-ka": {
   "t": "かどうか: si o no",
-  "x": "\"Plain form + かどうか\" significa 'si o no': \"彼が来るかどうか分かりません\" (No sé si vendrá). Convierte una pregunta de sí/no en parte de una oración. Combínalo con 分かる, 知る, 調べる, 聞く. Con sustantivos y adjetivos en な se omite だ: \"本当かどうか\". Ejemplos: \"行くかどうか決める\", \"おいしいかどうか食べてみる\"."
+  "x": "Este patrón significa 'si o no' e inserta una pregunta de sí/no dentro de una frase. Añade \"かどうか\" a la forma simple: \"彼が来るかどうか分かりません\" (No sé si vendrá). Con sustantivos y adjetivos な se elimina だ: \"本当かどうか\" (si es verdad). Se combina con verbos como \"分かる\", \"調べる\", \"聞く\" y \"確かめる\". Ambas partes son obligatorias, así que no lo recortes a \"かどう\", y no lo confundas con \"かもしれない\" (quizá), que expresa una suposición, no una pregunta.",
+  "mw": [
+   "かどうか debe quedar entero; かどう solo está incompleto, así que hace falta la partícula か al final para cerrar la pregunta incrustada de sí/no.",
+   "かもしれ forma parte de かもしれない 'quizá' y no puede incrustar una pregunta; para decir que preguntarás si la tienda está abierta, usa かどうか.",
+   "No insertes の ante かどうか tras un predicado simple; 正しいかどうか es la forma natural, mientras que 正しいのかどうか es un estilo distinto y más torpe."
+  ],
+  "ow": {
+   "かどう": "かどう es una forma truncada sin la か final; no puede cerrar la pregunta incrustada, así que en estas frases hace falta かどうか completo.",
+   "かもしれ": "かもしれ es la base de かもしれない 'quizá'; da una suposición, no una pregunta incrustada, así que no puede seguir a 来る o 面白い para significar 'si'.",
+   "ことか": "ことか es una exclamación como en 何と大変なことか; no incrusta una pregunta de sí/no, así que no puede sustituir a かどうか tras 来る o 開いている.",
+   "ことが": "ことが nominaliza un verbo como sujeto, 'el hecho de que'; no significa 'si', así que 降ることが調べて no tiene sentido junto a 調べてください.",
+   "ことを": "ことを convierte una cláusula en complemento, 'el hecho de que'; no puede expresar incertidumbre, así que 行けることを分かりません es incorrecto cuando quieres decir 'si puedo ir'.",
+   "のかどう": "のかどう está incompleto, sin か, y のかどうか añadiría una nominalización innecesaria aquí; 正しいかどうか es la forma estándar tras un adjetivo.",
+   "のが": "のが convierte una cláusula en sujeto, 'que sea interesante'; no puede decir 'si lo es o no', así que no encaja en la frase sobre leer para comprobar."
+  }
  },
  "embedded-question": {
   "t": "preguntas incrustadas con か",
-  "x": "Una pregunta con palabra interrogativa puede ir dentro de una oración con \"か\", sin どうか: \"何を食べたいか決めましたか\" (¿Ya decidiste qué quieres comer?). La forma llana va antes de か. A menudo con 分かる, 知る, 決める, 教える. Ejemplos: \"誰が来るか知っています\", \"どこへ行くか教えてください\"."
+  "x": "Una pregunta con palabra interrogativa puede ir dentro de una frase mayor cuando la cierra \"か\", y no hace falta \"どうか\". Pon la forma simple antes de \"か\": \"何を食べたいか決めましたか\" (¿Has decidido qué quieres comer?). El verbo principal suele ser \"分かる\", \"知る\", \"決める\" o \"教える\", como en \"誰が来るか知っています\" (Sé quién viene) y \"どこへ行くか教えてください\" (Dime adónde vas). No añadas \"を\" ni \"が\" tras la pregunta incrustada; \"か\" va solo. La palabra interrogativa ya aporta la pregunta.",
+  "mw": [
+   "La pregunta incrustada se cierra con \"か\" mismo; añadir \"を\" tras la forma simple es incorrecto.",
+   "No uses \"が\" en lugar de \"か\" para cerrar la pregunta incrustada con palabra interrogativa; \"が\" no puede marcar una pregunta."
+  ],
+  "ow": {
+   "が": "が marca un sujeto o un contraste y no puede cerrar una pregunta incrustada; cada hueco aquí necesita か tras la forma simple.",
+   "に": "に marca un tiempo, destino o lugar, así que no puede seguir a una cláusula en forma simple para hacer una pregunta incrustada en estas frases.",
+   "は": "は marca un tema, y no convierte una cláusula como 何を食べたい en una pregunta que 決める o 分かる puedan tomar.",
+   "へ": "へ marca una dirección de movimiento; tras una cláusula en forma simple aquí no tiene sentido, y solo か da la pregunta incrustada.",
+   "を": "を puede marcar un complemento tras un sustantivo, pero no se une a una cláusula interrogativa como 誰が窓を割った; el hueco necesita か."
+  }
  },
  "to-iu-noun": {
   "t": "という: llamado",
-  "x": "\"A + という + B\" significa 'B llamado A': \"田中という人から電話がありました\" (Hubo una llamada de una persona llamada Tanaka). Se usa para nombres y para explicar cosas desconocidas: \"富士山という山\". \"ということ\" explica el sentido. Ejemplos: \"さくらという名前\", \"日本という国\"."
+  "x": "\"A + という + B\" significa 'B llamado A': \"田中という人から電話がありました\" (Hubo una llamada de una persona llamada Tanaka). Nombra a una persona, lugar o cosa, o presenta algo que el oyente quizá no conozca: \"富士山という山\" (una montaña llamada Monte Fuji). La forma es fija, así que mantén \"という\" entero y pon un sustantivo justo después. No lo cambies por \"といって\" ni \"といい\" ante un sustantivo, y \"として\" significa 'como', no 'llamado': \"さくらという名前\" (un nombre llamado Sakura). Un uso relacionado es \"ということ\", que explica un significado.",
+  "mw": [
+   "Ante un sustantivo la forma fija es \"という\"; \"といって\" es una forma de enlace de verbos y no puede modificar a un sustantivo.",
+   "\"といい\" no es una forma que modifique sustantivos; usa \"という\" para decir que una persona o cosa se llama de algún modo.",
+   "\"として\" significa 'como' (en el papel de), así que no puede decir que alguien se llama o es llamado de algún modo."
+  ],
+  "ow": {
+   "といい": "といい no es una forma que modifique sustantivos, así que no puede unir un nombre como 田中 o 「さくら」 con el sustantivo siguiente en estas frases.",
+   "といって": "といって es una forma de enlace de 言う ('diciendo y...'), así que ante 人 o 名前 no significa 'llamado'; estos huecos necesitan という.",
+   "として": "として significa 'como' o 'en el papel de', así que 山本さんとして方 no significaría una persona llamada Yamamoto; las frases necesitan という."
+  }
  },
  "koto-da-advice": {
   "t": "ことだ: consejo",
-  "x": "\"Dictionary form + ことだ\" da un consejo firme: \"試験に合格したければ、毎日勉強することだ\" (Si quieres aprobar, estudia todos los días). Negativo: \"ないことだ\". Suena algo autoritario, propio de profesores y mayores. Ejemplos: \"風邪を治すには寝ることだ\", \"無理をしないことです\"."
+  "x": "\"Dictionary form + ことだ\" da un consejo firme: \"試験に合格したければ、毎日勉強することだ\" (Si quieres aprobar, estudia todos los días). Para la negación se usa la forma ない: \"無理をしないことです\" (No te esfuerces demasiado). Suele seguir a una condición como \"〜たければ\" o \"〜なら\", y suena algo autoritario, por eso lo usan profesores y mayores con los más jóvenes. Usa el cortés \"ことです\" en el habla formal. No lo uses para hechos ni suposiciones, y no lo unas al pasado: \"風邪を治すには寝ることだ\" (Para curar un resfriado, duerme).",
+  "mw": [
+   "\"はず\" expresa expectativa, no consejo; usa \"ことだ\" tras la forma de diccionario para aconsejar.",
+   "Para la negación, une \"ことだ\" a la forma ない: \"しないことだ\", no \"するないこと\".",
+   "El consejo con \"ことです\" lleva la forma de diccionario, no la forma de pasado \"た\"."
+  ],
+  "ow": {
+   "ため": "ため significa 'con el fin de' o 'porque'; en estas frases no daría un consejo, y だ o です final necesita こと.",
+   "ところの": "ところの es un enlace rígido de oración de relativo; ante だ o です no da consejo como こと en estas frases.",
+   "はず": "はず expresa una expectativa ('debería ser así'), así que convertiría el consejo en una predicción; las frases de consejo aquí necesitan こと.",
+   "ほど": "ほど significa 'hasta el punto de'; ante です no puede expresar un consejo como 'deberías acostarte temprano', que necesita こと.",
+   "わけ": "わけ significa 'razón' o 'de ahí que', así que ante だ o です plantea una explicación, no un consejo; estos huecos necesitan こと."
+  }
  },
  "nda-explanation": {
   "t": "んです: explicar",
-  "x": "\"Plain form + んです\" (formal \"のです\") explica una razón o la pide: \"頭が痛いんです\" (Es que me duele la cabeza). \"どうしたんですか\" pregunta qué pasó. Suena natural al dar contexto o al preguntar por algo que se observa. Los sustantivos y los adjetivos en な llevan \"なんです\". Ejemplos: \"行きたいんですが\", \"どうして泣いているんですか\"."
+  "x": "Pon \"ん\" antes de \"です\" tras una forma simple para explicar un motivo o pedirlo: \"頭が痛いんです\" (Es que me duele la cabeza). \"どうしたんですか\" (¿Qué pasa?) muestra que notaste algo y quieres el trasfondo. Los verbos y adjetivos い se unen directamente, en cualquier tiempo: \"帰るんです\", \"来なかったんです\". Los sustantivos y adjetivos な necesitan \"なんです\": \"休みなんです\" (Es que estoy de descanso). Un error común es añadir \"な\" tras un verbo o adjetivo い. A diferencia de un \"痛いです\" (Me duele) neutro, \"んです\" suena a dar contexto, así que sirve para excusas y aperturas como 'En realidad...' o 'Es que...'. La forma formal es \"のです\".",
+  "mw": [
+   "な solo aparece tras un sustantivo o un adjetivo な; tras el adjetivo い 痛い la forma simple se une directamente, así que 痛いんです es correcto.",
+   "Forma simple más です a secas expone un hecho; para pedir una explicación hace falta ん, así que どうしたんですか es la pregunta natural.",
+   "が no puede ir entre una forma simple y です; la ん explicativa es lo que enlaza la cláusula con です."
+  ],
+  "ow": {
+   "が": "En estas frases が no puede ir ante です, ya que 痛いがです o 来なかったがです es agramatical; が marca un sujeto o significa 'pero', no una explicación.",
+   "な": "な solo hace falta tras un sustantivo o un adjetivo な; aquí la palabra anterior es un verbo o adjetivo い como 痛い, 忙しい, 帰る o 来なかった, así que なです es incorrecto.",
+   "に": "に marca un tiempo, lugar o destino; no puede unir un verbo simple con です, así que 帰るにです o どうしたにですか no tiene sentido en estas explicaciones.",
+   "を": "を marca un complemento directo; no hay complemento tras 痛い, 忙しい o どうした, así que をです no es una forma posible de explicar un motivo."
+  }
  },
  "chau-casual": {
   "t": "ちゃう・ている→てる: contracciones informales",
-  "x": "En el habla informal, \"てしまう\" pasa a \"ちゃう\" (\"でしまう\" → \"じゃう\"), \"ている\" pasa a \"てる\", \"ておく\" pasa a \"とく\", \"なければ\" pasa a \"なきゃ\": \"財布を忘れちゃった\" (Uy, me olvidé la cartera). Son para amigos y familia, no para la escritura formal. Ejemplos: \"食べちゃった\", \"見てる\", \"読んどく\"."
+  "x": "Entre amigos y familia se acortan las terminaciones verbales. \"てしまう\" pasa a \"ちゃう\" (\"でしまう\" a \"じゃう\"), y añade pesar o idea de acción completada: \"財布を忘れちゃった\" (Vaya, me olvidé la cartera). \"ている\" pasa a \"てる\", así que \"何してるの\" (¿Qué haces?) usa \"の\" para preguntar. \"ておく\" pasa a \"とく\": \"買っとくよ\" (Lo compro de antemano). Se unen a la base simple, no a la forma て completa: no se dice 'ておいて' dentro de una contracción. Además \"なければ\" pasa a \"なきゃ\". Evítalas en la escritura formal, con un jefe o al hablar con cortesía; allí se usa \"てしまいました\" o \"ています\".",
+  "mw": [
+   "とった no es contracción de nada; la terminación de pesar 'uy, lo hice' para 忘れて es ちゃった, de てしまった.",
+   "En el habla informal la partícula interrogativa es の, y が no puede cerrar una pregunta, así que 何してるの es la forma natural.",
+   "La contracción sustituye ておく por とく justo tras el verbo en forma simple, así que 買っておくよ o 買っとくよ es correcto, no 買ってとく."
+  ],
+  "ow": {
+   "ある": "ある tras un verbo necesita la forma て, como en 買ってある, y indica un estado ya existente; no puede unirse a 買っ ni 冷やし, y no significa 'lo haré de antemano'.",
+   "おいて": "おいて es la forma completa de ておく y necesita て delante; 買っおいて o 冷やしおいて está mal, y la contracción informal es とく.",
+   "が": "が no puede cerrar una pregunta informal tras 何してる; が marca un sujeto o significa 'pero', mientras que aquí hace falta の.",
+   "しまう": "しまう es la forma de diccionario sin contraer y no puede seguir a 買っ ni 冷やし; el hueco necesita una contracción informal, y しまう subraya pesar o finalización, no preparación.",
+   "てる": "てる significa 'está haciendo' (progresivo), así que 食べてる dice 'está comiendo'; el hueco dice que toda la tarta ha desaparecido, lo que exige la forma de acción completada ちゃった.",
+   "とく": "とく significa 'hacer de antemano', así que 忘れとく o 食べとく significaría olvidar o comer de antemano, lo que contradice las frases sobre una cartera olvidada y una tarta ya terminada.",
+   "ない": "ない forma la negación, así que 忘れない diría 'no me olvidaré' y 食べない 'no comeré'; ambos chocan con la acción lamentada y ya terminada de estas frases.",
+   "へ": "へ marca una dirección; tras 何してる no puede formar una pregunta, y ninguna terminación verbal se puede sustituir por ella, así que 何してるへ es imposible.",
+   "よう": "よう forma 'hagamos' o 'como', así que 忘れよう significaría 'olvidemos'; además no puede seguir a 向かって en esta frase, que necesita るの.",
+   "るを": "るを no es una palabra; la contracción de ている más la の interrogativa es るの, y を no puede seguir a una base verbal para preguntar 'adónde vas'.",
+   "を": "を marca un complemento directo, y 何してるを no es una pregunta; el habla informal pregunta con の tras la forma simple, así que を no puede llenar el hueco."
+  }
  },
  "seigo-intro": {
   "t": "nociones de keigo: です・ます y honoríficos",
-  "x": "El japonés tiene tres niveles. Teineigo (cortés): です・ます. Sonkeigo (honorífico) eleva al interlocutor: \"先生はもうお帰りになりました\" (El profesor ya se fue a casa). Kenjōgo (humilde) rebaja al propio hablante. Usa el honorífico para las acciones del oyente y el humilde para las tuyas. Ejemplos: \"社長がいらっしゃいます\", \"私が参ります\"."
+  "x": "El japonés tiene tres niveles. Teineigo (cortés) es simplemente です・ます. Sonkeigo (honorífico) eleva la acción de la otra persona con \"お + stem + になる\": \"先生はもうお帰りになりました\" (El profesor ya se ha ido a casa). Kenjōgo (humilde) rebaja tu propia acción con \"お + stem + する\": \"私が資料をお持ちします\" (Traeré los materiales). Ajusta el patrón a quien actúa: honorífico para el oyente o un tercero, humilde para ti mismo. Un error frecuente es usar el humilde \"お待ちして\" para un invitado, o \"お持ちになります\" para tu propio acto. Compara \"お戻りになりますか\" (¿Volverá usted?) con \"戻ります\" (Yo vuelvo).",
+  "mw": [
+   "お帰りしました es el patrón humilde, que rebaja al profesor; para la acción de otra persona hace falta el honorífico お帰りになりました.",
+   "お持ちになります eleva tu propia acción y suena a alabarte; cuando eres tú quien actúa, usa el humilde お持ちします.",
+   "お待ちして es humilde y rebaja al invitado; para la acción del cliente hace falta el honorífico お待ちになって."
+  ],
+  "ow": {
+   "いたし": "いたし es la base verbal humilde, e いたします rebaja a quien actúa; rebajaría al profesor o al director en estas frases, y お持ちいたし solo es además un final sin terminar.",
+   "いたして": "いたして es humilde y rebaja a quien actúa; los invitados y el cliente son otros cuya acción debe elevarse, así que お待ちいたしています es incorrecto aquí.",
+   "ください": "ください hace una petición al oyente; en estas frases el hablante se ofrece a llevar o guardar el objeto, y お帰りください no puede ir con ました.",
+   "し": "し es la base humilde de する, así que お帰りします o お戻りします rebaja al profesor o al director; para ellos hace falta el honorífico になり.",
+   "して": "して es la forma te humilde, así que お待ちしています rebaja a los invitados; para su acción la forma correcta es el honorífico になって.",
+   "なさい": "なさい es una orden o petición, así que お持ちなさい ordenaría a alguien llevarlo; el hablante se ofrece a llevar el objeto, lo que necesita します.",
+   "なさいます": "なさいます es honorífico y elevaría la propia acción del hablante; cuando me ofrezco a llevar o cuidar el equipaje, debo usar en cambio el humilde します.",
+   "になります": "になります es honorífico, así que お持ちになります eleva al hablante; en estas frases el hablante es quien lleva o cuida el objeto, lo que pide します.",
+   "申し": "申し es una base verbal humilde de 'decir' y no encaja en el patrón お + base; お戻り申しますか rebajaría al director, mientras que la pregunta necesita になり.",
+   "申して": "申して es 'decir' humilde y no un honorífico; お待ち申して rebajaría a los invitados y es una frase escrita rígida, así que no encaja en estas frases."
+  }
  },
  "o-verb-ni-naru": {
   "t": "お〜になる: honorífico",
-  "x": "\"お + verb stem + になる\" es un honorífico regular que eleva a quien actúa: \"社長はもうお出かけになりました\" (El presidente ya salió). Con verbos する: \"ご + noun + なさる\". No se usa para las acciones del propio hablante. Ejemplos: \"お読みになる\", \"お待ちになる\"."
+  "x": "\"お + verb stem + になる\" es un honorífico regular que eleva a quien actúa: \"社長はもうお出かけになりました\" (El presidente ya ha salido). La forma continua es \"お読みになっています\" (está leyendo). Con verbos する se usa \"ご + noun + なさる\", como \"ご出席なさる\" (asiste). Nunca lo uses para tus propias acciones: \"私がお待ちになります\" es incorrecto, mientras que el humilde \"お待ちします\" es correcto. No olvides \"に\": \"お買いなりました\" es un error común. Algunos verbos tienen formas especiales, como \"ご覧になる\" para 'ver'.",
+  "mw": [
+   "お〜になる eleva a quien actúa, así que no puede describir mi propio acto; para mí hace falta el humilde お待ちします.",
+   "お〜する es humilde y rebaja al profesor; para la acción del profesor hace falta el honorífico お読みになる.",
+   "El patrón necesita に: お買いになる; omitirlo (お買いなる) no es gramatical."
+  ],
+  "ow": {
+   "いたし": "いたし es humilde (する); el presidente es un superior, así que rebajar su acción con いたし es incorrecto aquí.",
+   "いたして": "いたして es humilde; la acción del profesor debe elevarse, así que no puede llenar el hueco de お読み___います.",
+   "し": "し solo da お買いし, el patrón humilde お〜する, que rebajaría la propia compra del presidente.",
+   "して": "して da お〜して, una forma simple o humilde que no honra al profesor ni al invitado en estas frases.",
+   "申し": "申し es humilde (言う) y no puede seguir a una base como お出かけ; rebajaría al presidente.",
+   "申して": "申して es humilde y no se combina con お読み; la frase necesita になって honorífico."
+  }
  },
  "o-verb-suru": {
   "t": "お〜する: humilde",
-  "x": "\"お + verb stem + する\" (o いたす) es una forma humilde regular: \"お荷物をお持ちします\" (Permítame llevarle el equipaje). Rebaja la acción del hablante y eleva al oyente. No se usa para las acciones del otro. Con sustantivos する: \"ご説明します\". Ejemplos: \"お待ちします\", \"お貸ししましょうか\"."
+  "x": "\"お + verb stem + する\" es una forma humilde: rebaja la propia acción del hablante ante el oyente, como en \"お荷物をお持ちします\" (Permítame llevarle el equipaje). Con sustantivos する se usa \"ご + noun + する\": \"ご案内します\" (Le acompañaré). La terminación más formal es いたす: \"お送りいたします\". Nunca lo uses para la acción de la otra persona; para ella se usa \"お持ちになる\". Los ofrecimientos suelen terminar en ましょうか: \"お手伝いしましょうか\" (¿Le ayudo?). Las formas pasivas simples como \"預かられます\" son honoríficas, no humildes.",
+  "mw": [
+   "お〜になる honra a la otra persona; para mi ofrecimiento a un profesor hace falta el humilde お〜する.",
+   "ご〜になる honra a la otra persona, así que no puede describir lo que haré por el invitado.",
+   "お電話ください es una petición al oyente, y くださる es la amabilidad del otro lado; mi promesa necesita お電話します."
+  ],
+  "ow": {
+   "お手伝いくださり": "くださり es lo que la otra persona hace por ti; aquí me ofrezco a ayudar, así que va en la dirección equivocada.",
+   "お手伝いなさい": "なさい es una orden; no puede seguir a 私が y ましょうか en un ofrecimiento al profesor.",
+   "お手伝いになり": "お〜になり honra a quien actúa, pero quien actúa soy yo, así que el honorífico no puede elevar mi propia ayuda.",
+   "お持ちください": "お持ちください pide al oyente que lleve la bolsa; la frase ofrece que yo la lleve.",
+   "お持ちになり": "お持ちになり es honorífico para la acción del profesor, pero aquí quien lleva es el hablante 私.",
+   "お送りくださり": "くださり describe la amabilidad del profesor hacia mí, no que yo envíe los materiales.",
+   "お送りになり": "お送りになり eleva a quien actúa, pero 私が es quien actúa, así que el honorífico está mal colocado.",
+   "お電話ください": "お電話ください pide al invitado que llame; no encaja con 私から en la frase.",
+   "お電話になり": "お電話になり es honorífico y me elevaría a mí mismo; el hablante necesita el humilde お電話し.",
+   "お預かりください": "お預かりください pide al cliente que lo guarde, lo contrario de mi ofrecimiento de recibir el equipaje.",
+   "お預かりになり": "お預かりになり eleva a quien actúa, pero soy yo quien recibe el equipaje, así que es incorrecto.",
+   "ご案内ください": "ご案内ください pide al invitado que guíe, lo contrario de mi ofrecimiento de mostrarle el camino.",
+   "ご案内になり": "ご案内になり es honorífico para la otra persona; 私が guiando necesita el humilde ご案内し.",
+   "持たれ": "持たれ es el pasivo honorífico de la otra persona; mi propia acción necesita el humilde お持ちし.",
+   "案内され": "案内され es un pasivo honorífico y me elevaría; el hablante necesita ご案内し.",
+   "送られ": "送られ es un pasivo honorífico para el acto de otra persona, no para mi propio envío.",
+   "電話され": "電話され es un pasivo honorífico para otra persona; mi propia llamada necesita お電話し.",
+   "預かられ": "預かられ es una forma pasiva honorífica; mi propia acción necesita el humilde お預かりし."
+  }
  },
  "irassharu-set": {
   "t": "いらっしゃる・おっしゃる・なさる",
-  "x": "Verbos honoríficos especiales sustituyen a los normales: いらっしゃる (行く, 来る, いる), おっしゃる (言う), なさる (する), ご覧になる (見る), 召し上がる (食べる, 飲む), くださる (くれる). \"先生は何とおっしゃいましたか\" (¿Qué dijo el profesor?). Ejemplos: \"社長はいらっしゃいます\", \"何を召し上がりますか\"."
+  "x": "Verbos honoríficos especiales sustituyen a los normales: \"いらっしゃる\" (ir, venir, estar), \"おっしゃる\" (decir), \"なさる\" (hacer), \"召し上がる\" (comer, beber). Elevan a la otra persona: \"先生は何とおっしゃいましたか\" (¿Qué dijo el profesor?). Sus formas en ます terminan en い: \"いらっしゃいます\", \"なさいます\". No uses verbos humildes como \"参ります\" o \"申します\" para la otra persona; rebajan al lado del hablante. Compara \"いただく\", que significa que el hablante recibe o come con humildad, por eso se usa \"召し上がる\" para el invitado.",
+  "mw": [
+   "参ります es humilde (ir/venir) y rebaja al sujeto; para el profesor hace falta el honorífico いらっしゃいました.",
+   "いただく es humilde, así que no sirve para preguntar qué come un invitado; usa el honorífico 召し上がる.",
+   "申します es humilde y no puede elevar al presidente; hace falta el honorífico おっしゃる."
+  ],
+  "ow": {
+   "いたしました": "いたしました es humilde (する), así que rebajaría la acción del profesor o del hablante; aquí hay que elevar a la otra persona.",
+   "いたします": "いたします es humilde; para preguntar por un presidente o director hace falta un honorífico especial.",
+   "いただいてください": "いただく es humilde, así que pedir al invitado que いただいて lo rebaja; usa 召し上がって.",
+   "いただきますか": "いただきますか es humilde, así que preguntar así a un invitado lo rebaja; 召し上がりますか es lo adecuado.",
+   "おります": "おります es la forma humilde de いる, usada para uno mismo; preguntar dónde está el presidente exige いらっしゃいます.",
+   "伺いました": "伺いました es humilde (visitar), así que rebajaría el propio viaje del profesor en esta pregunta.",
+   "参りました": "参りました es humilde (ir/venir); sirve para la acción del hablante, no para la del profesor.",
+   "参ります": "参ります es humilde (ir/venir) y no puede usarse para el presidente o director en estas preguntas.",
+   "参りますか": "参りますか es humilde y rebajaría al invitado; preguntar qué come el invitado necesita 召し上がりますか.",
+   "申しました": "申しました es humilde (decir), así que no puede relatar lo que dijo el profesor; おっしゃいました es lo correcto.",
+   "申します": "申します es humilde y rebaja al hablante, así que no encaja en una pregunta sobre la otra persona.",
+   "申しますか": "申しますか es humilde (decir) y no tiene relación con comer; aquí la pregunta adecuada es 召し上がりますか.",
+   "食べさせてください": "食べさせて significa hacer comer a alguien, una petición causativa; no es honorífico para invitar al huésped.",
+   "食べてやってください": "食べてやって es un patrón de favor condescendiente; no honra al invitado, así que es incorrecto en esta invitación."
+  }
  },
  "mairu-itasu-set": {
   "t": "参る・申す・いたす",
-  "x": "Verbos humildes especiales rebajan al hablante: 参る (行く, 来る), 申す (言う), いたす (する), おる (いる), いただく (食べる, もらう), 拝見する (見る), 伺う (訪ねる, 聞く). \"はじめまして。田中と申します\" (Mucho gusto. Me llamo Tanaka). Úsalos para ti y tu grupo. Ejemplos: \"私が参ります\", \"よろしくお願いいたします\"."
+  "x": "Los verbos humildes rebajan al hablante y a su propio grupo, lo que eleva al oyente. \"参る\" sustituye a 'ir' o 'venir', \"申す\" a 'decir' y \"いたす\" a 'hacer'. Añade \"ます\": \"田中と申します\" (Me llamo Tanaka), \"私が参ります\" (Iré yo), \"お願いいたします\" (Le ruego su ayuda). Nunca los uses para la otra persona: las acciones de un cliente necesitan \"いらっしゃる\", \"おっしゃる\" o \"なさる\". Un error común es decir \"私は田中とおっしゃいます\", que te eleva a ti mismo. Compara \"おる\" y \"いただく\", otros verbos humildes.",
+  "mw": [
+   "おっしゃる es el verbo de respeto para el habla de otra persona, así que usarlo para tu propio nombre te eleva a ti mismo; usa 申します.",
+   "いらっしゃる honra el movimiento de la otra persona; para tu propia visita a la empresa hace falta el humilde 参ります.",
+   "なさる es la forma de respeto de する y no puede describir tu propia tarea; el humilde いたします es lo correcto para ti."
+  ],
+  "ow": {
+   "いらっしゃいました": "Es el pasado de respeto de 'venir' o 'estar' y eleva al sujeto; en la frase de 参りました el hablante se refiere a sí mismo, así que suena como alabarse a uno mismo.",
+   "いらっしゃいます": "Este verbo de respeto honra a otra persona; en las frases del ejercicio el sujeto es el hablante (mi nombre, mi visita), así que hace falta el humilde 申します o 参ります.",
+   "いらっしゃって": "Es la forma te de respeto para la venida o presencia de otra persona; ante おりました la frase necesita el humilde 申して, pues el padre del hablante forma parte de su grupo.",
+   "おいでになりました": "おいでになる es de respeto y honra al sujeto; en 'he venido de Tokio' el sujeto es el hablante, así que hay que usar el humilde 参りました.",
+   "おいでになります": "Es una forma de respeto para la visita de un invitado; con 'iré a su empresa' el hablante es quien va, así que se eleva a sí mismo por error.",
+   "おっしゃいます": "おっしゃる es el verbo de respeto de 'decir'; en estas frases el hablante da su propio nombre o una tarea, así que no puede llenar el hueco donde hace falta 申します o いたします.",
+   "おっしゃって": "Es la forma te de respeto de 'decir'; la frase trata de que el padre del hablante transmite saludos, y un miembro del propio grupo no se eleva ante alguien externo, así que 申して es lo correcto.",
+   "お越しになりました": "お越しになる es un honorífico para la venida de otra persona; 'he venido de Tokio' habla de uno mismo, así que encaja el humilde 参りました y esto no.",
+   "お越しになります": "Este honorífico es para la llegada de un invitado; aquí el hablante va a la empresa, así que hace falta el humilde 参ります y esto eleva por error al hablante.",
+   "くださいます": "くださる significa que alguien superior te da algo; en estas frases el hueco necesita el acto del propio hablante (encargarse de la recepción, hacer una petición), así que encaja いたします, no un verbo de dar.",
+   "されます": "される es la forma pasiva honorífica de する para otra persona; con 'me encargaré de la recepción' el hablante actúa, así que hace falta el humilde いたします.",
+   "なさいます": "なさる es la forma de respeto de する; en 'espero con interés' y 'me encargaré de la recepción' el hablante actúa, así que te eleva por error y hace falta いたします.",
+   "召し上がって": "召し上がる es el verbo de respeto para comer o beber; no tiene relación con transmitir saludos y no puede ir con おりました, que necesita el humilde 申して."
+  }
  },
  "o-ka-adj": {
   "t": "お・ご + sustantivo",
-  "x": "El prefijo honorífico \"お\" se usa con palabras japonesas nativas y \"ご\" con palabras de origen chino: \"お茶\", \"お名前\", \"ご家族\", \"ご両親\". Las formas fijas no son intercambiables: \"お電話\", \"ご連絡\". Eleva las cosas del otro. Nunca lo uses para tu propia familia. Ejemplos: \"お元気ですか\", \"ご住所\"."
+  "x": "El prefijo \"お\" se une sobre todo a palabras japonesas nativas, y \"ご\" a palabras de origen chino, para mostrar respeto por las cosas o acciones de la otra persona: \"お名前\" (su nombre), \"お仕事\" (su trabajo), \"ご両親\" (sus padres), \"ご氏名\" (su nombre completo). El emparejamiento es casi fijo, así que \"ご名前\" suena mal. Un error común es usarlo para la propia familia, como \"ご家族\" para tus propios parientes. Con un verbo humilde, como en \"ご説明いたします\", \"ご\" muestra respeto al oyente. Compara \"大\" y \"小\", que son palabras de tamaño, no honoríficas.",
+  "mw": [
+   "両親 es una palabra de origen chino, así que lleva ご; お両親 es el emparejamiento incorrecto para este sustantivo.",
+   "名前 es una palabra japonesa nativa y lleva お; ご名前 no es la forma fija habitual.",
+   "El prefijo honorífico es para las cosas de la otra persona; añadirlo a tu propia familia rebaja al oyente y suena mal."
+  ],
+  "ow": {
+   "お": "お se usa con sustantivos japoneses nativos, pero aquí el sustantivo es de origen chino como 両親, 出席, 氏名 o 説明, así que el prefijo fijo es ご y お suena mal.",
+   "ご": "ご se usa con palabras de origen chino, pero en 'su nombre' y 'su trabajo' los sustantivos 名前 y 仕事 son palabras japonesas nativas, así que el prefijo fijo es お y ご es incorrecto.",
+   "大": "大 significa grande y es un prefijo de tamaño, no honorífico; 大両親 o 大名前 no es una palabra, así que no puede mostrar respeto a la otra persona en estas frases.",
+   "小": "小 significa pequeño y es un prefijo de tamaño; no muestra respeto, así que 小名前 o 小出席 no tiene sentido en estas peticiones y preguntas corteses."
+  }
  },
  "counter-irregular": {
   "t": "contadores con cambios de sonido",
-  "x": "Muchos contadores cambian de sonido después de ciertos números: 本 es いっぽん, にほん, さんぼん, よんほん, ろっぽん, はっぽん, じゅっぽん. 匹 y 杯 siguen el mismo patrón (いっぴき, さんびき, ろっぴき). Aprende primero 一, 三, 六, 八 y 十, porque son los que más cambian. \"ビールを三本買いました\" (Compré tres botellas de cerveza). Ejemplos: \"ろっぽん\", \"はっぴき\"."
+  "x": "Muchos contadores cambian de sonido tras ciertos números. \"本\" para cosas largas y delgadas pasa a \"いっぽん\", \"さんぼん\", \"ろっぽん\", \"はっぽん\"; \"匹\" para animales pequeños lo sigue: \"さんびき\", \"ろっぴき\", \"はっぴき\"; \"杯\" para tazas da \"いっぱい\", \"さんばい\", \"ろっぱい\". Aprende primero 一, 三, 六, 八 y 十. \"ビールを三本買いました\" (Compré tres botellas de cerveza). \"犬が六匹います\" (Hay seis perros). Un error común es leer todos los números con el sonido normal, como \"さんほん\". Elige el contador según la forma del objeto.",
+  "mw": [
+   "Tras 三, el contador 本 se sonoriza en ぼん, así que さんぼん es correcto y さんほん es un error típico de estudiante.",
+   "Tras 六, el contador 匹 se duplica en っぴき, así que ろっぴき es correcto; ろくひき con el sonido normal es incorrecto.",
+   "Tras 六, el contador de tazas 杯 pasa a ぱい, así que ろっぱい es correcto; ろくはい conserva el sonido normal y es incorrecto."
+  ],
+  "ow": {
+   "人": "人 solo cuenta personas; en estas frases lo contado son cerveza, perros, paraguas, peces y tazas de té, así que 人 no encaja en ningún hueco.",
+   "匹": "匹 cuenta animales pequeños y peces; encaja con perros y peces, pero en las frases de cerveza, café, paraguas y té los objetos no son animales, así que no encaja.",
+   "台": "台 cuenta máquinas y vehículos; ninguno de los objetos del ejercicio (cerveza, perros, café, paraguas, peces, té) es una máquina, así que no encaja en estas frases.",
+   "本": "本 cuenta cosas largas y delgadas como botellas y paraguas; encaja con ellas, pero no con perros, peces, café ni té de las otras frases, que necesitan 匹 o 杯.",
+   "杯": "杯 cuenta tazas o vasos de bebida; encaja con café y té, pero no con las botellas de cerveza, paraguas, perros ni peces, que llevan 本 o 匹.",
+   "枚": "枚 cuenta cosas planas y finas como papel y platos; ningún objeto de estas frases es plano, así que no encaja en ningún hueco."
+  }
  },
  "counter-more-b1": {
   "t": "〜階・〜足・〜匹・〜頭・〜羽",
-  "x": "Más contadores: \"階\" (pisos), \"足\" (pares de zapatos y calcetines), \"匹\" (animales pequeños), \"頭\" (animales grandes), \"羽\" (aves y conejos). \"犬が二匹、鳥が三羽います\" (Hay dos perros y tres pájaros). 三階 es さんがい. Ejemplos: \"靴を一足\", \"馬が二頭\"."
+  "x": "Elige el contador según lo que cuentes. Los pisos llevan \"階\" y los pares de calzado \"足\". Los animales pequeños llevan \"匹\", los grandes como elefantes y caballos \"頭\", y las aves \"羽\". Frases de ejemplo: \"犬が二匹、鳥が三羽います\" (Hay dos perros y tres pájaros), \"象が三頭います\" (Hay tres elefantes), \"くつ下を三足買いました\" (Compré tres pares de calcetines). Cambios de sonido: \"三階\" es さんがい y \"三匹\" es さんびき. Los estudiantes suelen usar \"匹\" para todos los animales. Compara con \"本\" para cosas largas y delgadas y \"枚\" para cosas planas.",
+  "mw": [
+   "Las aves se cuentan con 羽, no con 匹; 匹 es para animales terrestres pequeños como perros, gatos y peces, así que usa 三羽 para tres pájaros.",
+   "Los animales grandes como elefantes, caballos y vacas llevan 頭; usar 匹 los hace sonar pequeños, así que di 三頭 para tres elefantes.",
+   "五足 cuenta pares de zapatos o calcetines, no pisos; el piso de un edificio o el nivel de una habitación se cuenta siempre con 階, así que di 五階."
+  ],
+  "ow": {
+   "個": "個 cuenta objetos pequeños y redondos como manzanas o huevos. No se usa para animales, pisos ni calcetines, así que no encaja en ninguno de los seis huecos.",
+   "匹": "匹 cuenta animales pequeños como perros y gatos. Los pájaros y gorriones necesitan 羽 y los elefantes 頭; los pisos y calcetines usan 階 y 足, así que 匹 nunca encaja.",
+   "台": "台 cuenta máquinas y vehículos como coches u ordenadores. No puede contar un gorrión en el jardín, así que es incorrecto en esta frase.",
+   "本": "本 cuenta cosas largas y delgadas como bolígrafos y botellas. Aquí se ofrece para pájaros, elefantes y un gorrión, ninguno de los cuales se cuenta con 本.",
+   "枚": "枚 cuenta cosas planas como papel, entradas y platos. Los gorriones, elefantes y pisos no son objetos planos, así que 枚 es incorrecto en estas frases.",
+   "羽": "羽 es correcto para aves, pero no cuenta pisos ni calcetines. En 私の部屋は五___です o くつ下を三___ es incorrecto; necesitan 階 y 足.",
+   "足": "足 cuenta pares de zapatos y calcetines, así que solo es correcto para くつ下. No puede contar pisos, perros ni pájaros, ni un edificio de diez plantas.",
+   "階": "階 cuenta pisos y solo es correcto en las frases de la habitación y el edificio. Para pájaros, calcetines, elefantes o perros es incorrecto.",
+   "頭": "頭 cuenta animales grandes y solo es correcto para elefantes. Para pájaros, pisos o un gorrión es incorrecto; ahí se usa 羽 o 階."
+  }
  },
  "age-date-number": {
   "t": "edades, años y números grandes",
-  "x": "Las edades usan 歳: \"二十歳\" (はたち) es irregular. Los números grandes se forman con 万 (10 000) y 億 (100 000 000): \"五十万\" es 500 000. \"約\" significa 'alrededor de'. Pregunta \"何歳ですか\". Los años se leen con 年: \"二千二十六年\". Ejemplos: \"三十歳\", \"人口は約五十万人です\"."
+  "x": "La edad usa \"歳\": \"姉は三十歳です\" (mi hermana tiene treinta años) y la pregunta es \"何歳ですか\". La edad de veinte años es irregular: \"二十歳\" se lee はたち. Los números grandes se agrupan de cuatro en cuatro: \"万\" es 10.000 y \"億\" es 100.000.000, así que \"五十万\" es 500.000 y \"二百万円\" (dos millones de yenes) es 200 x 10.000. El dinero lleva \"円\" y las personas \"人\". \"約\" significa 'aproximadamente'. Los estudiantes suelen decir 'cincuenta mil' como cinco-diezmil y confunden \"歳\" (edad) con \"年\" (año).",
+  "mw": [
+   "年 significa un año del calendario o una duración, no la edad de una persona; para dar la edad se usa 歳 tras el número, como en 三十歳.",
+   "El japonés cuenta en unidades de 万 (10.000), así que 500.000 es 五十万; 千 solo llega a 9.000 antes de la siguiente unidad y no puede ir tras 五十.",
+   "人 cuenta personas; los precios llevan 円, así que un sello de 120 yenes es 百二十円, no 百二十人."
+  ],
+  "ow": {
+   "人": "人 cuenta personas. Encaja en 人口 en otros contextos, pero en estos huecos no puede expresar una edad, un precio en yenes ni un múltiplo de diez mil, así que es incorrecto.",
+   "個": "個 cuenta objetos pequeños como manzanas. No nombra una unidad de edad, dinero ni números como 万, así que no encaja con el precio del coche ni con la edad.",
+   "億": "億 es 100.000.000, mucho mayor que el valor necesario. Diez veces 一万 es 十万, así que usar 億 aquí multiplicaría el número por diez mil.",
+   "十": "十 significa diez. En 約五十___人 daría 五十十人, que no es un número; hace falta la unidad siguiente tras 十, que es 万.",
+   "千": "千 es la unidad de millares. 五十千人 no es como cuenta el japonés; tras 九千 los números pasan a 万, así que 千 no encaja en estos huecos.",
+   "年": "年 es un año, no una edad. La edad usa 歳, así que 姉は三十年です significaría treinta años de duración y 祖母は八十年 suena a una duración.",
+   "日": "日 es un día o una fecha. No puede indicar edad, así que 三十日 significaría treinta días, y 祖母は八十日になりました es incorrecto.",
+   "月": "月 significa mes. Una edad necesita 歳, así que 姉は三十月 no es una edad sino un recuento de meses muy extraño, y es incorrecto aquí.",
+   "歳": "歳 solo es correcto para edades. No puede seguir a un precio como 二百万 o 百二十, ya que el dinero lleva 円, y tampoco puede ser una unidad de tamaño.",
+   "百": "百 es 100. Diez veces 一万 es 十万, así que 十百 no sería la respuesta, y 百 no puede formar las unidades grandes; es demasiado pequeño aquí.",
+   "階": "階 cuenta los pisos de un edificio. No puede dar un precio en yenes, una edad ni un número, así que 百二十階 es incorrecto para el sello."
+  }
  },
  "fraction-percent": {
   "t": "fracciones, porcentajes y proporciones",
-  "x": "El porcentaje es パーセント o %. En Japón también se usa 割 para décimas: \"三割\" es el 30 por ciento. Fracciones: \"二分の一\" (un medio), \"三分の二\" (dos tercios); el denominador va primero. \"倍\" significa 'veces': \"二倍\" (el doble). Ejemplos: \"半分\", \"五割の人\", \"三倍になった\"."
+  "x": "\"割\" cuenta décimos, así que \"三割\" es el 30 por ciento y \"二割引き\" (20 % de descuento) es una rebaja. El porcentaje también puede ser パーセント o %. En las fracciones el denominador va primero: \"二分の一\" (un medio) y \"三分の二\" (dos tercios), unidos por \"分の\". \"倍\" significa 'veces' e indica un múltiplo: \"二倍\" (el doble), \"三倍\" (el triple). Los estudiantes suelen invertir el orden de la fracción o confundir 割 con 倍: 割 es una parte de un todo, mientras que 倍 dice cuántas veces mayor es algo. Compara también \"半分\" (la mitad).",
+  "mw": [
+   "En japonés el denominador va primero, así que un medio es 二分の一, no 一分の二; el orden invertido significaría dos sobre uno, o sea dos.",
+   "倍 significa 'veces más', no una parte de un todo; para decir que el 30 por ciento de los alumnos va en bici, usa 割 y di 三割.",
+   "割 es un décimo, así que 二割 significa 20 por ciento; para decir que un precio se duplicó, usa 倍 y di 二倍."
+  ],
+  "ow": {
+   "三": "三 solo es correcto como denominador en 三分の一 o como número ante 割 y 倍. Como numerador tras 三分の daría tres de tres, que es el total.",
+   "二": "二 es correcto en 二分の一 y 二倍, pero como numerador en 三分の二 daría dos tercios, no un treinta y tres por ciento aproximado, así que falla aquí.",
+   "倍": "倍 significa 'veces' y solo es correcto para el precio duplicado y los miembros triplicados. Para el 30 por ciento o el 20 % de descuento significaría tres o dos veces, lo cual es incorrecto.",
+   "分": "分 forma parte de 分の, pero no puede llenar un hueco tras un número por sí solo. 三分 significaría tres minutos o partes, no décimos ni 'veces'.",
+   "分の": "分の une un denominador con un numerador, como en 二分の一. No puede seguir a 三 aquí para decir 30 por ciento o 20 % de descuento, así que la frase se rompe.",
+   "割": "割 significa un décimo, así que encaja en 三割 y 二割引き. Para un precio duplicado o miembros triplicados, 割 daría porcentaje, no 'veces', así que es incorrecto.",
+   "四": "四 daría 四分の... como numerador y arruinaría el sentido. Un treinta y tres por ciento aproximado es un tercio, así que el numerador debe ser 一, no 四.",
+   "回": "回 cuenta ocurrencias como 'tres veces' de visitas. No puede expresar un décimo, un descuento ni un crecimiento múltiple, así que es incorrecto en estas frases.",
+   "度目": "度目 significa 'la enésima vez' como ocurrencia. No puede decir que los socios se triplicaron, así que 三度目に増えて es incorrecto; hace falta 倍."
+  }
  },
  "gairaigo-adj": {
   "t": "préstamos y adjetivos en な",
-  "x": "Los préstamos en katakana pueden funcionar como adjetivos en な: \"おしゃれ\" (elegante), \"ユニーク\", \"シンプル\": \"このデザインはシンプルです\", \"シンプルな部屋\". Se comportan como adjetivos en な: negativo \"ではありません\", modifican sustantivos con \"な\". Ojo: el significado original puede cambiar. Ejemplos: \"スマートな人\", \"おしゃれな店\"."
+  "x": "Los préstamos en katakana como \"おしゃれ\" (elegante), \"シンプル\" (sencillo) y \"ユニーク\" (singular) se comportan como adjetivos な. Ante un sustantivo llevan \"な\": \"シンプルなデザイン\" (un diseño sencillo). Al final de la frase llevan \"です\", con \"でした\" para el pasado y \"ではありません\" para la negación: \"この部屋はモダンです\" (Esta habitación es moderna). Los estudiantes suelen añadir \"い\" como si fueran adjetivos い, u olvidan \"な\" ante un sustantivo. Los adjetivos い auténticos como \"高い\" no necesitan \"な\". El significado puede desviarse de la palabra original.",
+  "mw": [
+   "Los préstamos como シンプル son de tipo な, así que nunca llevan い; la forma ante un sustantivo es シンプルな.",
+   "おしゃれ es una palabra de tipo な, así que una frase cortés termina directamente con です y no se inserta い.",
+   "La partícula de enlace の no se usa aquí; un adjetivo prestado necesita な ante el sustantivo que describe."
+  ],
+  "ow": {
+   "い": "い es la terminación de los adjetivos い auténticos; los préstamos como おしゃれ, モダン y ユニーク son de tipo な, así que おしゃれい o モダンい no son palabras.",
+   "かったです": "かったです es el pasado de los adjetivos い; スムーズ es de tipo な, así que el pasado cortés aquí debe ser スムーズでした, no スムーズかったです.",
+   "だ": "だ es la cópula simple; choca con el estilo cortés です de estas frases, y ante un sustantivo (カジュアルだ服) hace falta la forma de enlace な.",
+   "な": "な une un adjetivo con un sustantivo siguiente; al final de la frase (おしゃれな。, スムーズな。) deja la frase sin terminar, así que hace falta です o でした.",
+   "に": "に forma un adverbio, así que シンプルにデザイン significaría 'simplemente'; al final de la frase おしゃれに。 queda incompleto, así que no encaja en estos huecos.",
+   "ます": "ます es una terminación verbal; los adjetivos y los adjetivos prestados no la admiten, así que おしゃれます o モダンます no son válidos; です es la terminación cortés."
+  }
  },
  "fukugou-verb": {
   "t": "verbos compuestos",
-  "x": "Dos verbos se combinan en uno: el primero en forma de raíz más el segundo. Segundos verbos comunes: 始める (empezar), 終わる (terminar), 続ける (continuar), 出す (empezar de repente), 込む (dentro). \"三時から勉強し始めました\" (Empecé a estudiar a las tres). Ejemplos: \"食べ終わる\", \"降り出す\", \"書き続ける\"."
+  "x": "Un verbo compuesto une dos verbos: el primero en su base (la parte anterior a ます) más un segundo verbo. Segundos verbos comunes: \"始める\" (empezar), \"終わる\" (terminar), \"続ける\" (continuar), \"出す\" (echarse a). \"三時から勉強し始めました\" (Empecé a estudiar a las tres), \"雨が降り出しました\" (Empezó a llover). Todo el compuesto se conjuga como el segundo verbo. Un error común es dejar el primer verbo en forma de diccionario, como en \"やる終わる\". Nota: \"始める\" necesita un agente, mientras que \"始まる\" simplemente ocurre.",
+  "mw": [
+   "始まる significa que algo empieza por sí solo; cuando una persona inicia una acción hace falta el transitivo 始める tras la base.",
+   "El primer verbo debe ir en su base (やり), no en forma de diccionario (やる), ante 終わる.",
+   "El segundo verbo es 出す, así que ました se une a la base 出し; 出ます no es la conjugación de 出す."
+  ],
+  "ow": {
+   "出さ": "出さ es la base negativa de 出す y necesita ない detrás; ante ました no es una forma válida, así que el hueco necesita 出し.",
+   "出す": "出す es la forma de diccionario y no puede ir seguida de ました; aquí el compuesto necesita la base 出し para decir que empezó la lluvia o el llanto.",
+   "出て": "出て es la forma て de 出る, otro verbo; 降り出て y 泣き出て no son compuestos, y ました no puede seguirlos.",
+   "始まり": "始まり es la base de 始まる, que significa que algo empieza solo; estas frases tienen una persona que inicia una acción, así que hace falta 始め.",
+   "始めよう": "始めよう es la forma volitiva, 'empecemos'; no puede ir seguida de ました, así que no encaja en estas frases en pasado.",
+   "始める": "始める es la forma de diccionario; ました debe unirse a la base 始め, así que 勉強し始めるました y 習い始めるました son incorrectos.",
+   "終わった": "終わった ya es pasado; añadir ました detrás duplicaría el tiempo, así que ante ました se requiere la base 終わり.",
+   "終わら": "終わら es la base negativa y necesita ない detrás; ante ました no es válida, así que 終わり es la base correcta aquí.",
+   "終わる": "終わる es la forma de diccionario; ante ました se requiere la base 終わり, así que やり終わるました no es gramatical.",
+   "終われ": "終われ es la base potencial o imperativa de 終わる; no significa 'terminó de hacer' y no puede ir ante ました, así que hace falta 終わり."
+  }
  },
  "suffix-teki-sei": {
   "t": "〜的・〜性・〜化",
-  "x": "Los sufijos forman sustantivos y adjetivos: \"〜的\" (-ico, de tipo; un adjetivo en な: \"一般的な考え方\"), \"〜性\" (cualidad: \"安全性\"), \"〜化\" (-ización: \"デジタル化\"). Son comunes en noticias y textos académicos. Ejemplos: \"経済的\", \"可能性\", \"都市化\"."
+  "x": "Estos sufijos crean palabras a partir de sustantivos. \"〜的\" forma un adjetivo な que significa 'como o relativo a': \"一般的な考え方\" (una forma de pensar general), \"積極的に\" (activamente). \"〜性\" forma un sustantivo de cualidad: \"安全性\" (seguridad), \"可能性\" (posibilidad). \"〜化\" significa 'volverse' o '-ización': \"デジタル化\" (digitalización), \"高齢化\" (envejecimiento). Son comunes en noticias y escritos académicos. Errores: usar 的 donde hace falta un sustantivo, o quitar 的 ante \"な\". No todos los sustantivos admiten los tres.",
+  "mw": [
+   "一般 solo es un sustantivo, así que no puede llevar な ante un sustantivo; añadir 的 forma el adjetivo な 一般的.",
+   "的 forma un adjetivo, pero が necesita un sustantivo para la cualidad; 性 forma el sustantivo 安全性, 'seguridad'.",
+   "性 nombra una cualidad, pero un proceso que avanza necesita 化, que significa 'volverse digital' (デジタル化)."
+  ],
+  "ow": {
+   "中": "中 significa 'durante' o 'dentro' (今日中); 一般中 y 高齢中 no son palabras, así que no puede aportar el significado 'general' ni 'envejecimiento' aquí.",
+   "化": "化 significa 'volverse'; 一般化な no sería el simple adjetivo 'general', y 安全化が高い o 危険化がある no expresan un nivel ni un riesgo.",
+   "家": "家 nombra a una persona que se especializa (専門家); 安全家 y 危険家 no son palabras, así que no puede expresar una cualidad ni un riesgo aquí.",
+   "性": "性 forma un sustantivo de cualidad; 一般性な, 積極性に y デジタル性が進む no funcionan, porque な o に necesita 的 y un proceso necesita 化.",
+   "的": "的 forma un adjetivo な, así que 安全的が高い y 危険的がある fallan porque が necesita un sustantivo; デジタル的が進む además carece de la idea de volverse.",
+   "者": "者 significa 'una persona' (学習者); デジタル者, 積極者 y 高齢者 no encajan en estas frases, que describen una tendencia o cualidad, no una persona."
+  }
  },
  "onomatopoeia": {
   "t": "onomatopeyas",
-  "x": "El japonés usa muchas palabras de sonido y de manera (擬音語, 擬態語), normalmente con \"と\" o \"する\": \"雨がざあざあ降っています\" (La lluvia cae a cántaros). Ejemplos: \"ふわふわ\" (suave), \"どきどき\" (corazón latiendo fuerte), \"ぺらぺら\" (con fluidez), \"ぐっすり\" (dormir profundamente). Se repiten o terminan en っ / ん. Ejemplos: \"わくわくする\"."
+  "x": "El japonés tiene muchas palabras de sonido y de manera (擬音語, 擬態語). Suelen modificar directamente a un verbo o llevar \"と\" o \"する\": \"雨がざあざあ降っています\" (Está lloviendo a cántaros). La mayoría son sílabas duplicadas: \"ふわふわ\" (suave y esponjoso), \"どきどき\" (el corazón late con fuerza). Otras terminan en っ o ん, o son formas fijas como \"ぐっすり\" (profundamente dormido). Cada palabra encaja solo en ciertas escenas, así que apréndela con su verbo: \"ぺらぺら\" va con una habilidad lingüística, \"ぐっすり\" con \"寝る\". No las acortes ni cambies el patrón: \"どきどき\" no puede pasar a \"どき\".",
+  "mw": [
+   "La palabra de sonido se usa directamente ante el verbo; añadir を la convierte en complemento, lo que no es.",
+   "Cada palabra mimética tiene su propia escena; una palabra de textura suave no puede describir cómo duerme alguien.",
+   "La forma duplicada es la palabra misma; recortarla a una sílaba da una no-palabra."
+  ],
+  "ow": {
+   "ぐうぐう": "Es un sonido de ronquido o de tripas; no encaja con un latido nervioso, para el que どきどき es la palabra del corazón que late con fuerza.",
+   "ぐっすり": "Significa dormir profundamente, así que solo funciona con 寝る; no puede describir la lluvia, un pastel esponjoso, la fluidez ni estrellas que centellean.",
+   "ざあざあ": "Es el sonido de una lluvia fuerte; en estas frases sobre sueño, textura de pastel, latido, nivel de inglés o estrellas no tiene sentido.",
+   "どきどき": "Es un corazón que late con fuerza por nervios o emoción; no encaja con la lluvia, un pastel esponjoso, el sueño, la fluidez ni las estrellas.",
+   "ふわふわ": "Describe una textura suave y esponjosa como la de un pastel o una nube; no encaja con la lluvia, el sueño, el latido, la habilidad lingüística ni la luz centelleante.",
+   "ぺらぺら": "Significa hablar con fluidez un idioma, así que solo encaja en la frase del nivel de inglés; no puede describir la lluvia, el pastel, el sueño, el latido ni las estrellas."
+  }
  },
  "fillers-backchannel": {
   "t": "muletillas y asentimientos",
-  "x": "Las muletillas te dan tiempo para pensar: \"ええと\", \"あのう\", \"そうですね\". Los asentimientos muestran que escuchas: \"はい\", \"ええ\", \"そうですか\", \"なるほど\", \"へえ\". Una conversación sin ellos suena fría. Usa \"そうですね\" antes de dar una opinión. Ejemplos: \"ええと、少し考えさせてください\", \"なるほど、分かりました\"."
+  "x": "Las muletillas te dan tiempo para pensar: \"ええと\" (eh), \"あのう\" (disculpe, eh), \"そうですね\" (veamos). Las interjecciones de escucha muestran que atiendes: \"はい\", \"ええ\", \"そうですか\", \"なるほど\" (ya veo), \"へえ\" (vaya). Sin ellas suenas frío. Elige según la función: \"あのう\" abre una petición, \"ええと\" llena una pausa al recordar, \"へえ\" reacciona ante una noticia sorprendente, \"なるほど\" muestra comprensión. Saludos como \"さようなら\" u \"おやすみなさい\" no son reacciones: \"へえ、すごいですね\" es natural.",
+  "mw": [
+   "Una despedida no puede usarse como reacción; usa una interjección como へえ para responder a una noticia.",
+   "Un saludo de buenas noches no muestra comprensión; usa なるほど para decir que entendiste la explicación.",
+   "Una disculpa no es forma de iniciar una pregunta; empieza con あのう y luego di すみません."
+  ],
+  "ow": {
+   "いいえ": "Significa 'no'; no abre una pregunta cortés a un desconocido, así que no puede sustituir a あのう en la frase de la estación.",
+   "おめでとう": "Es una felicitación por una buena noticia; no es una muletilla para pensar, así que no puede sustituir a ええと al dudar sobre la lectura de un kanji.",
+   "おやすみなさい": "Es un saludo de buenas noches; no es una reacción a una noticia ni una respuesta a si entendiste, así que no encaja en ninguno de los diálogos.",
+   "ごちそうさま": "Se dice tras una comida; no es una reacción ante una noticia sorprendente, así que no puede sustituir a へえ tras oír que alguien escaló una montaña.",
+   "ごめんなさい": "Es una disculpa; ni muestra que entendiste la explicación ni reacciona a una noticia, así que no encaja en estas respuestas.",
+   "さようなら": "Es una despedida; en estas frases la conversación apenas empieza o continúa, así que un adiós no tiene sentido.",
+   "なるほど": "Muestra que entendiste una explicación; sirve en la frase de la explicación, pero para abrir una petición o recordar un nombre no encaja.",
+   "へえ": "Reacciona ante una noticia sorprendente; encaja cuando un amigo cuenta un dato sorprendente, pero no para dudar sobre un nombre ni para abrir una petición."
+  }
  },
  "discourse-sosite": {
   "t": "そして・それから・それに",
-  "x": "\"そして\" añade el siguiente dato o une oraciones: \"朝起きて、そして、顔を洗います\". \"それから\" indica orden: 'y luego'. \"それに\" añade otra razón: \"このカフェは安いです。それに、静かです\" (Este café es barato. Además, es tranquilo). Ejemplos: \"そして、三年が過ぎました\", \"それから、駅へ行きました\"."
+  "x": "\"そして\" añade el siguiente hecho o enlaza cosas similares: \"姉は歌が上手です。そして、ダンスも得意です\" (Mi hermana canta bien. Y también baila bien). \"それから\" indica orden, 'y luego': \"まず手を洗います。それから、野菜を切ります\" (Primero lávate las manos. Luego corta las verduras). \"それに\" apila un punto más, normalmente un motivo: \"このカフェは安いです。それに、静かです\" (Esta cafetería es barata. Además, es tranquila). No los uses cuando la segunda frase contrasta o da un resultado: eso necesita \"しかし\" (pero) o \"だから\" (así que).",
+  "mw": [
+   "それに añade un punto y no significa 'luego'; usa それから para hechos en orden temporal.",
+   "それから expresa secuencia, no un mérito adicional; usa それに para añadir otro punto bueno.",
+   "そして no puede introducir un contraste; usa しかし cuando la segunda frase va contra la primera."
+  ],
+  "ow": {
+   "しかし": "Significa 'pero' y señala contraste; encaja en la frase de los zapatos, pero en las demás la segunda frase añade o continúa, así que es incorrecto.",
+   "それとも": "Significa 'o' y ofrece una elección entre opciones; aquí la segunda frase añade un dato o un paso, no una alternativa.",
+   "たとえば": "Introduce un ejemplo de lo recién dicho; la segunda frase no es un ejemplo, así que no encaja en estos huecos.",
+   "だから": "Significa 'así que' y da un resultado; encaja en la frase de la lluvia, pero en las demás la segunda frase añade o continúa, no es una consecuencia.",
+   "つまり": "Significa 'en otras palabras' y reformula la primera frase; aquí la segunda frase añade información nueva, así que no encaja.",
+   "なぜなら": "Significa 'porque' e inicia el motivo de la primera frase; aquí la segunda frase es una adición o un paso siguiente, no una causa."
+  }
  },
  "discourse-dakara": {
   "t": "だから・それで・ですから",
-  "x": "\"だから\" y \"ですから\" dan el resultado: 'así que, por lo tanto': \"雨でした。だから、家にいました\" (Llovía. Así que me quedé en casa). \"ですから\" es cortés. \"それで\" conecta causas al contar una historia, o pregunta '¿y entonces?'. Ejemplos: \"忙しいです。ですから、行けません\", \"それで、どうなりましたか\"."
+  "x": "Estos tres conectores expresan un resultado tras una causa. \"だから\" es el 'así que' de uso cotidiano: \"明日は試験です。だから、今晩は早く寝ます\" (Mañana es el examen, así que dormiré temprano). \"ですから\" es su forma cortés, usada en el trato al cliente y en discursos: \"本日は定休日です。ですから、ご予約はお受けできません\" (Hoy cerramos, por lo que no aceptamos reservas). \"それで\" enlaza hechos en un relato como consecuencia simple: \"熱がありました。それで、休みました\" (Tenía fiebre, así que descansé). Los estudiantes suelen poner aquí una palabra de contraste como \"しかし\"; el enlace causa-resultado necesita una de estas tres.",
+  "mw": [
+   "La frase tras el conector debe derivarse de la causa, así que mezclar una palabra de contraste rompe la lógica.",
+   "Usar \"だから\" en un anuncio de tienda suena demasiado brusco; el cortés \"ですから\" encaja en el lenguaje de servicio formal.",
+   "\"それで\" encaja con un resultado simple en la narración, así que combinarlo con una suposición como \"でしょう\" y una palabra de alternativa no es natural."
+  ],
+  "ow": {
+   "けれども": "\"けれども\" significa 'pero, sin embargo' e introduce un contraste, pero las frases del ejercicio dan una causa y su resultado, así que choca.",
+   "しかし": "\"しかし\" señala un contraste, pero en estas frases la segunda parte es el resultado natural de la primera (lluvia, ocupado, examen), así que invierte la lógica.",
+   "それとも": "\"それとも\" ofrece una alternativa en una pregunta ('o'); ninguna de estas frases presenta una elección, solo una causa seguida de un resultado.",
+   "たとえば": "\"たとえば\" introduce un ejemplo; aquí la segunda frase es un resultado, no una ilustración de la primera, así que no encaja.",
+   "ところが": "\"ところが\" marca un giro inesperado; en estas frases el resultado es el esperado (tarde por el tráfico, reposo tras la fiebre), así que es incorrecto."
+  }
  },
  "discourse-shikashi": {
   "t": "しかし・でも・ところが",
-  "x": "\"しかし\" es el 'sin embargo' formal: \"頑張りました。しかし、だめでした\" (Me esforcé. Sin embargo, no salió bien). \"でも\" es el 'pero' informal. \"ところが\" introduce un resultado inesperado. \"けれども\" es otra opción formal. Ejemplos: \"行きたいです。でも、時間がありません\", \"ところが、誰もいませんでした\"."
+  "x": "Estos conectores giran la frase en sentido opuesto. \"しかし\" es el 'sin embargo' formal estándar: \"頑張りました。しかし、だめでした\" (Me esforcé. Sin embargo, no salió bien). \"でも\" es el 'pero' informal: \"行きたいです。でも、お金がありません\" (Quiero ir. Pero no tengo dinero). \"ところが\" añade sorpresa, porque el resultado difiere de lo esperado: \"店へ行きました。ところが、もうなくなっていました\" (Fui a la tienda, pero ya no estaba). Los estudiantes los confunden con \"だから\" (causa) o \"つまり\" (reformulación); un contraste necesita una palabra de contraste.",
+  "mw": [
+   "\"だから\" da un resultado, así que tras 'quiero ir' convierte la falta de dinero en consecuencia en lugar de obstáculo.",
+   "\"それに\" solo añade más de lo mismo; un hecho inesperado como los trenes parados necesita \"ところが\" para mostrar la sorpresa.",
+   "\"つまり\" reformula con otras palabras, así que no puede unir esfuerzo con fracaso, que son resultados opuestos."
+  ],
+  "ow": {
+   "それから": "\"それから\" significa 'y luego' y ordena hechos en el tiempo; en estas frases la segunda contradice a la primera, así que no encaja en ninguna.",
+   "それに": "\"それに\" añade otro punto en la misma dirección ('además'), pero las frases necesitan un giro (se esforzó pero fracasó), así que es incorrecto.",
+   "だから": "\"だから\" introduce un resultado de la primera frase; aquí la segunda va en contra (llamó pero no hubo respuesta), así que pone la lógica al revés.",
+   "つまり": "\"つまり\" reformula la frase anterior ('en otras palabras'); las frases del ejercicio dan un hecho contrastante en lugar de una paráfrasis, así que no encaja."
+  }
  },
  "discourse-tsumari": {
   "t": "つまり・たとえば",
-  "x": "\"つまり\" reformula con otras palabras: 'es decir, o sea': \"つまり、来ないということですか\" (O sea, ¿quieres decir que no vendrás?). \"たとえば\" introduce un ejemplo: \"たとえば、りんごやバナナです\". También \"すなわち\" es formal. Ejemplos: \"つまり、反対ですか\", \"たとえば、京都や奈良です\"."
+  "x": "\"つまり\" reformula lo anterior con otras palabras o saca la conclusión: 'en otras palabras, es decir'. Es habitual para confirmar: \"つまり、来ないということですか\" (O sea, ¿quieres decir que no vendrás?), y para el parentesco: \"兄の息子、つまり、私のおいです\" (el hijo de mi hermano, es decir, mi sobrino). \"たとえば\" aporta un ejemplo concreto de una afirmación general: \"有名な都市、たとえば、京都や奈良です\" (ciudades famosas, por ejemplo Kioto y Nara). Los estudiantes los confunden: \"つまり\" repite lo mismo, mientras que \"たとえば\" nombra uno o dos elementos de un grupo. No uses \"しかし\" ni \"だから\" aquí.",
+  "mw": [
+   "\"たとえば\" da un ejemplo de un grupo, así que no puede reformular a la misma persona como 'mi sobrino'; usa \"つまり\" para la equivalencia.",
+   "\"つまり\" parafrasea, así que no puede introducir Kioto y Nara como elementos de una lista; hace falta \"たとえば\".",
+   "\"それに\" añade un punto extra, mientras que el patrón \"ということですね\" pide confirmar una conclusión, así que necesita \"つまり\"."
+  ],
+  "ow": {
+   "しかし": "\"しかし\" marca un contraste, pero en estas frases la segunda parte reformula o ejemplifica la primera en lugar de oponerse, así que es incorrecto.",
+   "それに": "\"それに\" añade otro punto ('además'); las frases necesitan una reformulación, conclusión o ejemplo, no un motivo adicional, así que no encaja.",
+   "たとえば": "\"たとえば\" es correcto en las frases de las ciudades y la afición, pero en las del sobrino, el cuñado y 'quieres decir' el texto reformula algo, así que ahí es incorrecto.",
+   "だから": "\"だから\" expresa un resultado; las frases del ejercicio aclaran o ilustran en lugar de dar causa y efecto, así que rompe el sentido.",
+   "つまり": "\"つまり\" es correcto en las frases del sobrino, el cuñado y la confirmación, pero en las de ciudades y afición hace falta un ejemplo, así que ahí es incorrecto.",
+   "ところが": "\"ところが\" introduce un giro inesperado; ninguna frase del ejercicio contiene una sorpresa, solo una reformulación o un ejemplo, así que no puede encajar."
+  }
  },
  "sonkei-forms": {
   "t": "Verbos honoríficos: お〜になる y verbos especiales",
-  "x": "Para elevar a la persona de quien hablas, usa お＋raíz＋\"になる\" o un verbo especial: 言う→おっしゃる, 行く→いらっしゃる, 見る→ごらんになる, 食べる→召し上がる. \"先生が本をお読みになりました\" (El profesor leyó el libro). \"部長はもう帰られました\" (El gerente ya se fue a casa). Nunca los uses para tus propias acciones."
+  "x": "Los verbos honoríficos elevan a la persona de la que hablas. Usa お＋base＋\"になる\", un verbo especial como \"おっしゃる\" (decir), \"いらっしゃる\" (ir, estar), \"ご覧になる\" (ver), \"召し上がる\" (comer), o la forma れる/られる. \"先生が本をお読みになりました\" (El profesor leyó el libro). \"部長はもう帰られました\" (El jefe ya se ha ido a casa). Úsalos solo para la otra persona, nunca para ti. Los estudiantes suelen mezclarlos con los humildes \"お読みする\" o \"拝見する\", que rebajan al propio lado del hablante.",
+  "mw": [
+   "お〜する es un patrón humilde que rebaja al hablante, así que no puede describir lo que hace un profesor; usa お〜になる para la persona a la que respetas.",
+   "いただく es el verbo humilde para recibir o comer; para el comer de un invitado usa el honorífico 召し上がる.",
+   "まいる es humilde, para tu propio movimiento; para el ir o venir de un jefe usa いらっしゃる."
+  ],
+  "ow": {
+   "いただきます": "いただきます es el verbo humilde para que el hablante coma o reciba; aquí preguntas al invitado qué tomará, así que hace falta el honorífico.",
+   "お帰りいたしました": "いたす es humilde y rebaja al sujeto, pero el director es la persona a respetar, así que lo rebaja por error en la frase.",
+   "お帰りしました": "お〜する es el patrón humilde para tus propias acciones; el director se fue a casa, así que suena como si rebajaras al director.",
+   "お目にかけた": "お目にかける es humilde y significa mostrar algo a un superior; que el profesor vea una película necesita aquí el honorífico ご覧になる.",
+   "お読みしました": "お〜する es humilde y rebaja a quien lee, pero el profesor es la persona a respetar, así que rebajaría al profesor en lugar de elevarlo.",
+   "まいります": "まいる es el verbo humilde para ir; usarlo para preguntar por el viaje de mañana de un jefe lo rebajaría, así que usa いらっしゃいます en esta pregunta.",
+   "伺います": "伺う es humilde para visitar o preguntar; usado hacia el jefe sobre Osaka lo rebaja, así que no encaja en esta pregunta.",
+   "帰らせていただきました": "Este causativo humilde significa que el hablante recibió permiso para irse; el sujeto es el director, así que no puede elevarlo en esta frase.",
+   "承った": "承る es humilde para oír o recibir; no significa ver, y rebajaría al profesor que vio la película en esta frase.",
+   "拝見した": "拝見する es el verbo humilde para que el hablante mire; aquí el profesor vio la película, así que hace falta en cambio el honorífico ご覧になった.",
+   "拝見します": "拝見する es 'ver' humilde para el hablante, y la frase pregunta qué tomará el invitado, así que no encaja ni en significado ni en respeto.",
+   "拝読しました": "拝読する es 'leer' humilde para tu propia lectura; el profesor es quien lee aquí, así que lo rebaja y es incorrecto en este contexto.",
+   "申しました": "申す es humilde para el propio decir del hablante; lo dijo el cliente, así que hace falta おっしゃいました para elevar al cliente.",
+   "申し上げました": "申し上げる es habla humilde hacia un superior; el cliente es quien habla aquí, así que rebaja al cliente por error en esta frase.",
+   "申し上げます": "申し上げる es 'decir' humilde, y la frase pregunta qué comerá el invitado, así que ni el significado ni el nivel de respeto encajan aquí.",
+   "言いいたしました": "No es una forma correcta; el いたす humilde no se une a 言い, y el cliente debe elevarse con おっしゃいました.",
+   "読みいたしました": "Es una frase humilde mal formada; いたす necesita お〜いたす, y lo humilde rebaja de todos modos al profesor, que debe elevarse en esta frase."
+  }
  },
  "kenjou-forms": {
   "t": "Verbos humildes: お〜する y verbos especiales",
-  "x": "Para rebajarte a ti mismo, usa お＋raíz＋\"する\" o un verbo especial: 行く→伺う・参る, 言う→申す, 見る→拝見する, もらう→いただく. \"先生のお宅に伺います\" (Visitaré su casa, profesor). \"私が資料をお持ちします\" (Yo llevaré los documentos). Úsalos solo para tu propio lado, nunca para la persona a quien respetas."
+  "x": "Los verbos humildes rebajan a tu propio lado para elevar a la otra persona. Usa お＋base＋\"する\" o un verbo especial: 行く→\"伺う\" o \"参る\", 言う→\"申す\", 見る→\"拝見する\", もらう→\"いただく\". \"先生のお宅に伺います\" (Visitaré su casa, profesor). \"私が資料をお持ちします\" (Llevaré los documentos). Con sustantivos se usa \"ご説明いたします\" (Lo explicaré). Úsalos solo para ti o tu grupo, nunca para la persona a la que respetas, cuyas acciones llevan \"お〜になる\" o \"いらっしゃる\".",
+  "mw": [
+   "拝見する es humilde y rebaja al sujeto, así que no puede describir lo que hace el profesor; usa ご覧になる para elevarlo.",
+   "おっしゃる es honorífico para las palabras de otra persona; al dar tu propio nombre usa el humilde 申す, como en 田中と申します.",
+   "お〜になる es honorífico y eleva a quien actúa; ofrecerte tú a llevar algo necesita el humilde お〜する."
+  ],
+  "ow": {
+   "いらっしゃいました": "いらっしゃる es honorífico y eleva a quien actúa; en estas frases eres tú quien visitó o conoció a alguien, así que te elevaría a ti mismo por error.",
+   "いらっしゃいます": "いらっしゃる es honorífico, pero eres tú quien va a casa del profesor, así que te elevaría a ti mismo; usa el humilde 伺います.",
+   "おいでになりました": "おいでになる es el honorífico 'venir o ir', que eleva a quien actúa; aquí conocí a la esposa del presidente, así que me elevaría a mí por error.",
+   "おいでになります": "おいでになる es honorífico para la venida o ida de la otra persona; el hablante es quien visita, así que esto lo elevaría a él mismo.",
+   "おっしゃいます": "おっしゃる es el honorífico 'decir' para la otra persona; decir tu propio nombre necesita el humilde 申す, así que esto te eleva por error.",
+   "お言いになります": "Es un honorífico poco natural construido sobre 言う; el honorífico común es おっしゃる, y tu propio nombre necesita aquí el humilde 申します de todos modos.",
+   "お越しになります": "お越しになる es el honorífico 'venir o ir', que eleva a quien actúa; como visitante en casa del profesor, no puedes elevarte a ti mismo.",
+   "お預かりになり": "お〜になる es honorífico y eleva a quien actúa; el empleado se hace cargo del paraguas, así que hace falta el humilde お預かりします.",
+   "お預けになり": "お預けになる es honorífico para el cliente que deja un objeto; además significa 'depositar', no 'hacerse cargo', así que no encaja en la frase del empleado.",
+   "ください": "ください pide al oyente que haga algo; en お持ちください la otra persona llevaría el equipaje, pero el hablante se ofrece a llevarlo.",
+   "くださいます": "くださる es el verbo honorífico cuando otra persona da algo; en ご説明くださいます explica el otro, pero soy yo quien explica.",
+   "ご覧になりました": "ご覧になる es el honorífico 'ver' para la otra persona; aquí conocí a la esposa del presidente, así que eleva a la persona equivocada y cambia el significado.",
+   "なさいます": "なさる es el honorífico de する y eleva a quien actúa; en estas frases soy yo quien actúa, así que hace falta el humilde いたします o 申します.",
+   "になります": "お〜になる es el patrón honorífico y eleva a quien actúa; en estas frases actúa el hablante, así que lo correcto es el humilde お〜します o いたします.",
+   "預かられ": "預かられる es el honorífico en れる de 預かる y eleva a quien actúa; el empleado recibe el paraguas, así que encaja en cambio el humilde お預かりします."
+  }
  },
  "teineigo-gozaimasu": {
   "t": "ございます y でございます: cortesía formal",
-  "x": "\"ございます\" es la forma muy cortés de ある, y \"でございます\" la de です. Se usan en tiendas, hoteles y anuncios. \"こちらが受付でございます\" (Esta es la recepción). \"おはようございます\" (Buenos días). El hablante lo usa para su propio lado o para algo neutro, no para una persona a quien se honra."
+  "x": "\"ございます\" es la forma muy cortés de ある, y \"でございます\" la de です. Se usan en tiendas, hoteles y avisos. \"こちらが受付でございます\" (Esta es la recepción). \"お手洗いは二階にございます\" (El baño está en el segundo piso). La negación es \"ございません\", y saludos como \"おはようございます\" (Buenos días) son formas fijas. Usa \"でございます\" tras un sustantivo y \"ございます\" para la existencia. Para una persona a quien honrar, di \"いらっしゃいます\" en su lugar, nunca \"ございます\".",
+  "mw": [
+   "Tras un sustantivo, la cópula necesita で, así que でございます es correcto; が ante ございます trata al sustantivo como algo que meramente existe.",
+   "Aquí se omite で, pero tras に el verbo de existencia ございます ya funciona solo; añadir でございます tras に es agramatical.",
+   "ございます es para cosas y hechos neutros; un invitado es una persona a quien honrar, así que debes usar いらっしゃいます."
+  ],
+  "ow": {
+   "あげません": "あげる significa dar, así que あげません dice 'no damos'; no significa 'no tenemos este artículo en stock' en esta frase de tienda.",
+   "あります": "あります es cortés normal y gramatical, pero se espera el formal ございます o ございません en esta frase de servicio o saludo.",
+   "いたします": "いたす es la forma humilde de する, 'hacer'; no significa existir ni ser, así que no puede llenar el hueco en estas frases formales.",
+   "いらっしゃいます": "いらっしゃる es honorífico para el estar o ir de una persona; cosas como el baño usan ございます, y para un invitado es otro uso.",
+   "いらっしゃいません": "いらっしゃらない honra a una persona; un artículo en stock es una cosa, así que いらっしゃいません es incorrecto y ございません es correcto aquí.",
+   "おります": "おる es el verbo humilde para el propio estar del hablante, para seres animados; un baño o una habitación es inanimado, así que ございます encaja aquí.",
+   "がございます": "が ante ございます marca un sujeto, pero 'Esta es la sala de reuniones' necesita la cópula で; en este hueco が vuelve la frase poco natural.",
+   "くださいません": "くださる es honorífico cuando otra persona da; no puede decir que una tienda no tiene existencias, así que hace falta ございません en esta frase.",
+   "でございます": "でございます equivale a です, enlazando sustantivos; el baño 'está situado' en el segundo piso, así que tras に hace falta el verbo de existencia ございます.",
+   "にございます": "に marca lugar o dirección; 'Soy Suzuki, de recepción' enlaza sustantivo con sustantivo, lo que necesita la cópula で, así que にございます es incorrecto.",
+   "まいります": "まいる es 'ir o venir' humilde; no encaja en 'Buenos días' ni 'Gracias', que requieren la forma fija ございます en estos saludos.",
+   "をございます": "を marca un complemento directo, y ございます no lleva complemento; 鈴木をございます es agramatical, pues aquí hace falta la cópula でございます.",
+   "申します": "申す es 'decir' humilde; en 'Buenos días' o 'Esta es la sala de reuniones' no tiene sentido, ya que ahí se requiere el ございます fijo."
+  }
  },
  "o-te-kudasai": {
   "t": "お〜ください: petición honorífica",
