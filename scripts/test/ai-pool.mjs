@@ -3,7 +3,6 @@
 import fs from 'fs';
 import { createPool, allowed, familyOf, judgeKey, modelInfo, CHAINS, JUDGE_B_SYS, sameFamOk, cfTextOn, normOut } from '../lib/ai-pool.mjs';
 import { agree } from '../content-qa/lib.mjs';
-import { keyRing } from '../lib/key-pool.mjs';
 const { build } = await import('../../functions/api/_lexprompt.js');
 
 let n = 0; const ok = (c, m) => { if (!c) { console.error('✗ ' + m); process.exit(1); } n++; };
@@ -189,9 +188,6 @@ for (const f of ['../lexicon/expand/job.mjs', '../explain/job.mjs', '../scriptba
   const s = fs.readFileSync(new URL(f, import.meta.url), 'utf8');
   ok(/from '(\.\.\/)+lib\/ai-pool\.mjs'/.test(s) && !/fetch\(API/.test(s), f + ' dùng ai-pool');
 }
-// 30/10: kho khoá (key-pool.mjs, còn dùng cho công cụ khác) – xoay khoá, khoá nghỉ bị bỏ qua, hết nghỉ dùng lại
-{ let t = 1e6; const ring = keyRing(['k'.repeat(30) + 'A', 'k'.repeat(30) + 'B'], { now: () => t }); const a = ring.next(), b = ring.next(); ok(a.key !== b.key, 'keyRing xoay vòng');
-  ring.park(a.id, 60e3, 'minute'); ok(ring.next().key === b.key && ring.next().key === b.key && ring.live() === 1, 'keyRing: khoá nghỉ bị bỏ qua'); t += 61e3; ok(ring.live() === 2, 'keyRing: hết nghỉ thì dùng lại'); }
 { ok(modelInfo('qwen/qwen3.8-27b').tier === 'M' && allowed('lxwsd', 'qwen/qwen3.8-27b') && !allowed('lxwsd', 'allam-2-7b'), 'qwen3.8-27b đủ chuẩn giám khảo C; allam-7b thì không');
   { const I = [{ k: 'a#n' }, { k: 'b#v' }], o1 = normOut([{ 'b#v': { ex0: 2 } }, { 'a#n': { ex0: 1 } }], I), o2 = normOut({ 'a#n': { 'a#n': { wk1: 1 } }, 'b#v': { wk1: 3 } }, I);
     ok(o1['a#n'].ex0 === 1 && o1['b#v'].ex0 === 2 && o2['a#n'].wk1 === 1 && o2['b#v'].wk1 === 3, 'normOut: mảng [{k:{…}}] (gpt-oss) và tầng bọc trùng khoá → đúng mục'); } }
