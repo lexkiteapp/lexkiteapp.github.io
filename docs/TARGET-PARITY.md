@@ -29,7 +29,7 @@ Màn hình: mọi route chỉ-tiếng-Anh (`lesson|grammar|listen|read|write|pat
 
 Ảnh (trước): `es-daily-path.jpg` (lộ trình ngày) · `es-day1-words.jpg` (từ mới: danh sách đọc) · `es-grammar-mcq.jpg` (ngữ pháp: vào thẳng trắc nghiệm, mẹo 1 dòng sau khi trả lời) · `es-pronunciation.jpg` · `ja-coming-soon.jpg`. Tiếng Anh để so: `en-grammar-hub.jpg`, `en-grammar-lesson.jpg`.
 
-## 1b. Đo lại 06/12/2026 (es · fr · pt so với EN, chuẩn thi thật)
+## 1b. Đo lại 06/12/2026 (số đã cũ, xem §1c) (es · fr · pt so với EN, chuẩn thi thật)
 
 Nguồn số: `node scripts/content-score.mjs` (trục `parity:<tl>`) + đếm `content/target/<tl>/`, `content/exams/<tl>/`. Chuẩn thi chỉ để định dạng và độ khó; **không chép đề** (đề tự soạn từ Tatoeba CC-BY / viết mới, `content/exams/<tl>/CREDITS.md`).
 
@@ -52,6 +52,29 @@ Nguồn số: `node scripts/content-score.mjs` (trục `parity:<tl>`) + đếm `
 | Điểm trục `parity` | – | 41,9 | 46,4 | 40,0 | |
 
 Thứ tự lấp (tác động ÷ công, mỗi lô một PR, nối liên tục): ⓪ chuẩn giáo trình mới (6/12): `lo` + LKF + inventory theo `tl`, rồi bài đủ 6 phần/≥8 dạng + tiêu chí `learnability.mjs` (làm cùng ③, nền cho mọi lô sau; không chép EVP/EGP/Goethe/DELE, không ship dữ liệu SA/NC) ① bài tập ngữ pháp 3→10/điểm (es A2→C2, rồi fr, pt; mỗi lô ~250–300 câu, 3 Sonnet viết + 2 Opus giải mù, LanguageTool CI) ② pt C1/C2 điểm ngữ pháp ③ giải thích sâu 230 điểm/ngôn ngữ ④ từ C1 (+1.950) ⑤ câu ví dụ dịch ⑥ truyện ⑦ đề thi 2→6 đề/cấp + bài đọc/viết/nói ⑧ cuộc gọi C2, phát âm. UI/UX đổi → ảnh trước/sau xin duyệt trước.
+
+## 1c. Bảng khoảng cách 14/12/2026 (es · fr · pt so với EN; thay số của §1b)
+
+Nguồn số: `node scripts/content-score.mjs` (trục `parity:<tl>`; đã sửa lỗi đếm truyện: trước đây đọc `.stories` nên fr/pt luôn 0) + đếm `content/target/<tl>/`, `content/exams/<tl>/`. Điểm trục: es 51,8 · fr 83,4 · pt 82,3.
+
+| Mảng (chuẩn PSTD) | EN | es | fr | pt |
+|---|---|---|---|---|
+| Từ qua cổng (5.000) | 10.683 | 3.068 (còn 27/62 tệp core chưa duyệt) | 3.063 | 4.569 |
+| Từ theo cấp A1·A2·B1·B2·C1·C2 | – | 302·398·656·848·797·37 | 299·414·720·784·694·122 | 236·205·404·991·1.579·1.124 (A1–A2 mỏng) |
+| Điểm ngữ pháp (230) | 300 | 230 | 233 | 230 |
+| Bài tập/cloze (2.300) | 3.258 | 2.300 | 2.330 | 2.300 |
+| Giải thích sâu ≥ 400 ký tự (230) | 112 bài 9 bước | **0** | 233 | 230 |
+| Câu ví dụ dịch 15 ngôn ngữ (5.000) | có | **0** | 419 | **0** |
+| Truyện có câu hỏi (30) | 36 | **0** (chưa có đường ống) | 30 | 16 |
+| Cuộc gọi AI (48) | 60 | 29 | 51 | 48 |
+| Chủ đề phát âm (12) | – | 8 | 12 | 12 |
+| Can-do (230) | – | 230 | 233 | 230 |
+| Đề thi (6 cấp × 3 bộ tự soạn) | ~7.000 câu | 18 bộ | 18 | 18 |
+| Ảnh từ vựng | 9.490 | 0 | 0 | 0 |
+| Nghe · Đọc · Viết có chấm · Nói | 80 · 728 · 418 · có | 0 | 0 | 0 |
+| Bài ngữ pháp đủ 6 phần (230) | 9 bước | 0 | 0 | 0 |
+
+Xếp hạng theo điểm mất (trọng số × tỉ lệ thiếu): **câu ví dụ dịch** (cả ba, −9…−10) > **es: giải thích sâu −12 · truyện −10 · từ −5,8 · cuộc gọi −4** > fr/pt: từ (fr −5,8 · pt −1,3) > pt truyện −4,7. Việc không tốn hạn mức truyện: exTr (≤ 2 lô/ngày), es giải thích sâu 230 điểm, es từ (duyệt 27 tệp core + mở rộng), es gọi +19, es phát âm +4, pt từ A1–B1; bài 6 phần và nghe/đọc/viết/ảnh cần spec riêng.
 
 ## 2. Học ý tưởng từ Duolingo (nguồn công khai, không chép nội dung, hình hay thương hiệu)
 
