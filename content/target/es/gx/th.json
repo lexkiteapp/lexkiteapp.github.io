@@ -600,124 +600,124 @@
   "x": "\"Cuyo\" แปลว่า \"ของผู้ที่\" และผันตามสิ่งที่ถูกครอบครอง ไม่ใช่ตามเจ้าของ ตัวอย่าง: \"El autor cuyo libro leí vive en Bogotá\""
  },
  "lo-que-lo-cual": {
-  "t": "\"Lo que\" และ \"lo cual\"",
-  "x": "\"Lo que\" แปลว่า สิ่งที่ ส่วน \"Lo cual\" อ้างถึงแนวคิดทั้งประโยคก่อนหน้า ตัวอย่าง: \"No vino, lo cual me sorprendió\"; \"Lo que dices es cierto\""
+  "t": "lo que กับ lo cual: 'สิ่งที่' และ 'ซึ่ง'",
+  "x": "ใช้ \"lo que\" แปลว่า 'สิ่งที่' ส่วน \"lo cual\" ใช้ขยายความทั้งประโยคที่เพิ่งพูดไป \"Lo que\" ขึ้นต้นประโยคหรืออยู่หลังกริยาได้ ส่วน \"lo cual\" อยู่หลังเครื่องหมายจุลภาคและอ้างถึงทั้งอนุพากย์ สูตร: อนุพากย์ + จุลภาค + \"lo cual\" + กริยา; \"lo que\" + กริยา ข้อผิดพลาดที่พบบ่อย: \"No me gusta lo cual dices\" ที่ถูกคือ \"No me gusta lo que dices.\" เคล็ดลับ: ถ้าแทนด้วย 'สิ่งที่' ได้ ใช้ได้แค่ \"lo que\" หลังจุลภาคใช้ได้ทั้งคู่ แต่ \"lo cual\" เป็นทางการกว่า ตัวอย่าง: \"No vino, lo cual me sorprendió.\", \"Lo que dices es cierto.\""
  },
  "gerund-adverbial": {
-  "t": "เจรันด์ทำหน้าที่เป็นกริยาวิเศษณ์",
-  "x": "เจรันด์บอกได้ว่าสิ่งหนึ่งเกิดขึ้นอย่างไร เมื่อไร หรือทำไม ตัวอย่าง: \"Saliendo temprano, llegarás a tiempo\""
+  "t": "อนุพากย์เจรันด์: วิธี เหตุผล เงื่อนไข",
+  "x": "เจรันด์ (รูป -ando/-iendo) วางต้นหรือท้ายประโยคเพื่อบอกว่าทำอย่างไร ทำไม หรือภายใต้เงื่อนไขใด ผู้กระทำมักเป็นคนเดียวกับประธานของกริยาหลัก สูตร: รากกริยา + \"-ando\" (กริยา -ar) หรือ \"-iendo\" (กริยา -er/-ir; \"-yendo\" หลังสระ) แล้วตามด้วยประโยคหลัก ข้อผิดพลาดที่พบบ่อย: \"Estudiado mucho, aprobarás\" ที่ถูกคือ \"Estudiando mucho, aprobarás.\" เคล็ดลับ: คิดถึง 'by leaving' หรือ 'if you leave' ในภาษาอังกฤษ และห้ามใช้ participio ตรงนี้ ตัวอย่าง: \"Saliendo temprano, llegarás a tiempo.\", \"Leyendo con atención, aprendí mucho.\""
  },
  "al-plus-infinitive": {
-  "t": "\"Al\" + infinitivo; \"sin\" + infinitivo",
-  "x": "\"Al\" + infinitivo แปลว่า \"เมื่อทำ\" ส่วน \"sin\" + infinitivo แปลว่า \"โดยไม่ทำ\" ตัวอย่าง: \"Al llegar a casa, me cambié\"; \"Sin decir nada, se fue\""
+  "t": "al + infinitivo และ sin + infinitivo",
+  "x": "ใช้ \"al\" + infinitivo แปลว่า 'เมื่อ/ขณะที่ทำ' ซึ่งเกิดพร้อมการกระทำหลัก และ \"sin\" + infinitivo แปลว่า 'โดยไม่ทำ' ในภาษาสเปน หลังบุพบทต้องใช้ infinitivo เสมอ ไม่ใช้ gerundio สูตร: \"al\" + infinitivo, ประโยคหลัก; \"sin\" + infinitivo ข้อผิดพลาดที่พบบ่อย: \"Sin diciendo nada, se fue\" ที่ถูกคือ \"Sin decir nada, se fue.\" เคล็ดลับ: 'without saying' ในภาษาอังกฤษใช้ -ing แต่ภาษาสเปนใช้ infinitivo เปล่า ๆ หลัง \"sin\" ตัวอย่าง: \"Al llegar a casa, me cambié.\", \"Se fue sin decir nada.\""
  },
  "absolute-participle": {
-  "t": "กริยาช่อง 3 แบบอิสระ",
-  "x": "กริยาช่อง 3 ขึ้นต้นอนุประโยคได้ โดยผันตามคำนามของมัน เพื่อบอกว่า \"เมื่อสิ่งนั้นเสร็จแล้ว\" ตัวอย่าง: \"Terminado el trabajo, volvimos a casa\""
+  "t": "Participio สัมบูรณ์: 'เมื่อเสร็จแล้ว'",
+  "x": "Participio อดีตขึ้นต้นประโยคเพื่อบอกว่า 'เมื่อสิ่งนั้นได้ทำเสร็จแล้ว' ทำหน้าที่เป็นอนุพากย์เวลาหรือเหตุผลสั้น ๆ โดยมีคำนามของตัวเองตามหลัง สูตร: participio + คำนาม, ประโยคหลัก; participio ต้องสอดคล้องกับเพศและพจน์ของคำนามนั้น ข้อผิดพลาดที่พบบ่อย: \"Terminada el trabajo, nos fuimos\" ที่ถูกคือ \"Terminado el trabajo, nos fuimos.\" เคล็ดลับ: ถือว่า participio เป็นคำคุณศัพท์ \"el trabajo\" เป็นเพศชาย จึงใช้ \"terminado\" ส่วน \"las clases\" เป็นเพศหญิงพหูพจน์ จึงใช้ \"terminadas\" ตัวอย่าง: \"Terminado el trabajo, volvimos a casa.\", \"Acabada la cena, salieron a caminar.\""
  },
  "clitic-climbing": {
-  "t": "ตำแหน่งสรรพนามกับกริยาเรียงกัน",
-  "x": "เมื่อมีกริยาสองตัว สรรพนามกรรมวางหน้ากริยาตัวแรก หรือต่อท้ายกริยา infinitivo หรือเจรันด์ก็ได้ ตัวอย่าง: \"Te lo voy a decir\" หรือ \"Voy a decírtelo\""
+  "t": "ตำแหน่งสรรพนามกับกริยาต่อเนื่อง",
+  "x": "เมื่อ infinitivo หรือ gerundio ตามหลังกริยาอื่น สรรพนามกรรมวางหน้ากริยาตัวแรก หรือติดท้าย infinitivo หรือ gerundio ก็ได้ ความหมายเหมือนกัน สูตร: \"me/te/nos/se\" + \"lo/la/los/las\" + กริยาผัน + infinitivo; หรือ infinitivo + สรรพนาม โดยเขียนเครื่องหมายเน้นเสียง: \"decírtelo\" ข้อผิดพลาดที่พบบ่อย: \"Voy a te lo decir\" ที่ถูกคือ \"Te lo voy a decir\" หรือ \"Voy a decírtelo.\" เคล็ดลับ: ให้สรรพนามอยู่ติดกัน และอย่าวางไว้ระหว่างกริยาสองตัว ตัวอย่าง: \"Te lo voy a decir.\", \"Quiero dártelo ahora mismo.\""
  },
  "causative-hacer": {
-  "t": "ความหมายใช้ให้ทำของ \"hacer\"",
-  "x": "\"Hacer\" + infinitivo หมายถึงทำให้ใครทำบางอย่างหรือจ้างให้ทำบางอย่าง ตัวอย่าง: \"Hice reparar el carro\"; \"Me hizo reír\""
+  "t": "hacer + infinitivo: ทำให้เกิดการกระทำ",
+  "x": "ใช้ \"hacer\" + infinitivo เพื่อบอกว่าบังคับให้ใครทำสิ่งหนึ่ง หรือให้คนอื่นทำบางอย่างให้ ผู้กระทำแสดงด้วยสรรพนามกรรมวางหน้า \"hacer\" สูตร: (สรรพนาม) + \"hacer\" ในกาลใดก็ได้ + infinitivo; infinitivo ไม่เปลี่ยนรูป ข้อผิดพลาดที่พบบ่อย: \"Hice reparado el carro\" ที่ถูกคือ \"Hice reparar el carro.\" เคล็ดลับ: หลัง \"hacer\" ในความหมายนี้ใช้ infinitivo เปล่า ๆ ไม่ใช่ participio หรือ gerundio ตัวอย่าง: \"Hice reparar el carro.\", \"La película me hizo llorar.\", \"Mi madre nos hizo limpiar el cuarto.\""
  },
  "connectors-result": {
-  "t": "คำเชื่อมบอกผลลัพธ์",
-  "x": "ใช้ \"por lo tanto\", \"por eso\", \"así que\" และ \"de modo que\" เพื่อนำเข้าสู่ผลลัพธ์ ตัวอย่าง: \"Llovía mucho; por lo tanto, cancelamos el paseo\""
+  "t": "คำเชื่อมบอกผล: por lo tanto, así que",
+  "x": "ใช้คำเชื่อมเหล่านี้นำเสนอผลหรือผลที่ตามมาจากสิ่งที่เพิ่งพูด \"Por lo tanto\" และ \"por eso\" เป็นกลาง ส่วน \"así que\" และ \"de modo que\" พบมากในภาษาพูด สูตร: เหตุผล; \"por lo tanto,\" + ผล ข้อผิดพลาดที่พบบ่อย: \"Estudió mucho; sin embargo, aprobó\" ที่ถูกคือ \"Estudió mucho; por lo tanto, aprobó.\" เคล็ดลับ: คำบอกผลแปลว่า 'ดังนั้น' ส่วน \"sin embargo\" แปลว่า 'แต่' ตัวอย่าง: \"Llovía mucho; por lo tanto, cancelamos el paseo.\", \"Llovía fuerte, así que nos quedamos en casa.\""
  },
  "connectors-concession": {
-  "t": "คำเชื่อมบอกการยอมรับ",
-  "x": "ใช้ \"a pesar de\", \"sin embargo\", \"no obstante\" และ \"pese a\" เพื่อแสดงความขัดแย้ง ตัวอย่าง: \"A pesar de la lluvia, fuimos al parque\""
+  "t": "คำเชื่อมขัดแย้ง: a pesar de, sin embargo",
+  "x": "ใช้คำเชื่อมเหล่านี้แสดงว่าบางสิ่งเกิดขึ้นทั้งที่มีอุปสรรค \"A pesar de\" และ \"pese a\" ตามด้วยคำนามหรือ infinitivo ถ้าตามด้วยประโยคเต็มให้เติม \"que\" \"Sin embargo\", \"no obstante\" และ \"aun así\" เชื่อมสองประโยคและคั่นด้วยจุลภาค สูตร: \"a pesar de\" + คำนาม/infinitivo; \"a pesar de que\" + ประโยค ข้อผิดพลาดที่พบบ่อย: \"A pesar que estaba enfermo, fue a trabajar\" ที่ถูกคือ \"A pesar de que estaba enfermo, fue a trabajar.\" เคล็ดลับ: ต้องมี \"de\" อยู่หน้า \"que\" เสมอ ตัวอย่าง: \"A pesar de la lluvia, fuimos al parque.\", \"Era caro; sin embargo, lo compré.\""
  },
  "conversation-markers": {
-  "t": "คำเชื่อมในบทสนทนา",
-  "x": "คำอย่าง \"bueno\", \"o sea\", \"la verdad es que\" และ \"es decir\" ช่วยเรียบเรียงคำพูด ขยายความ หรือทำให้ประโยคนุ่มนวลขึ้น ตัวอย่าง: \"Bueno, o sea, la verdad es que no lo sé\""
+  "t": "คำเชื่อมบทสนทนา: bueno, o sea, la verdad",
+  "x": "ภาษาสเปนพูดใช้คำเล็ก ๆ เพื่อจัดความคิด แก้คำพูด หรือทำให้ความเห็นนุ่มนวลขึ้น \"Bueno\" เปิดหรือเปลี่ยนหัวข้อ \"o sea\" นำคำอธิบายเพิ่ม \"pues\" รักษาตาพูด และ \"la verdad es que\" เตรียมพูดตรง ๆ อย่างนุ่มนวล สูตร: คำเชื่อม + จุลภาค + ความคิดใหม่ ข้อผิดพลาดที่พบบ่อย: \"Es mi tío, por eso, el hermano de mi mamá\" ที่ถูกคือ \"Es mi tío, o sea, el hermano de mi mamá.\" เคล็ดลับ: \"o sea\" แปลว่า 'กล่าวอีกอย่างคือ' ไม่ใช่ 'ดังนั้น' ตัวอย่าง: \"Bueno, o sea, la verdad es que no lo sé.\", \"Bueno, ya llegaron todos, vamos a empezar.\""
  },
  "prep-verb-regime": {
-  "t": "กริยาที่ใช้กับบุพบทเฉพาะ",
-  "x": "กริยาหลายตัวต้องใช้บุพบทเฉพาะ ซึ่งต้องจำไปพร้อมกัน เช่น \"enamorarse de\", \"insistir en\", \"casarse con\" ตัวอย่าง: \"Se enamoró de ella\"; \"Insiste en ir\""
+  "t": "กริยาที่ต้องใช้บุพบทตายตัว",
+  "x": "กริยาสเปนจำนวนมากต้องใช้บุพบทตัวใดตัวหนึ่งโดยเฉพาะ และมักต่างจากภาษาอังกฤษ ต้องจำกริยาพร้อมบุพบทไปด้วยกัน หลังบุพบทตามด้วยคำนาม สรรพนาม หรือ infinitivo สูตร: \"enamorarse de\", \"insistir en\", \"casarse con\", \"soñar con\", \"pensar en\" ข้อผิดพลาดที่พบบ่อย: \"Se enamoró con ella\" ที่ถูกคือ \"Se enamoró de ella.\" เคล็ดลับ: อย่าแปลบุพบททีละคำ จำแต่ละกริยากับคำเล็ก ๆ ของมันเป็นก้อนเดียว ตัวอย่าง: \"Se enamoró de ella.\", \"Insiste en ir.\", \"Mi hermana se casó con un arquitecto.\""
  },
  "por-para-expressions": {
-  "t": "สำนวนกับ \"por\" และ \"para\"",
-  "x": "จำสำนวนตายตัวเหล่านี้: \"por si acaso\" (เผื่อไว้), \"por lo menos\" (อย่างน้อย), \"para nada\" (ไม่เลย), \"por fin\" (ในที่สุด) ตัวอย่าง: \"Lo hice por si acaso\""
+  "t": "สำนวนตายตัวกับ por และ para",
+  "x": "วลีบางวลีกับ \"por\" และ \"para\" เป็นสำนวนตายตัว เปลี่ยนไม่ได้และแปลทีละคำไม่ได้ สูตร: \"por si acaso\" 'เผื่อไว้', \"por lo menos\" 'อย่างน้อย', \"para nada\" 'ไม่เลย', \"por fin\" 'ในที่สุด', \"para colmo\" 'ซ้ำร้ายไปอีก', \"estar por\" + infinitivo 'กำลังจะ' ข้อผิดพลาดที่พบบ่อย: \"Llévate un paraguas para si acaso\" ที่ถูกคือ \"Llévate un paraguas por si acaso.\" เคล็ดลับ: จำแต่ละวลีเป็นก้อนเดียว \"por\" อยู่คู่กับ \"por si acaso\" ทั้งชุด ตัวอย่าง: \"Lo hice por si acaso.\", \"Por lo menos lo intenté.\", \"Para colmo, empezó a llover.\""
  },
  "double-negation": {
-  "t": "การปฏิเสธซ้อน",
-  "x": "ในภาษาสเปน ถ้าคำปฏิเสธอยู่หลังกริยา ต้องมี \"no\" หน้ากริยา แต่ถ้าคำปฏิเสธอยู่หน้ากริยา จะไม่ใช้ \"no\" ตัวอย่าง: \"No dije nada a nadie\"; \"Nunca he visto nada así\""
+  "t": "ปฏิเสธซ้อนด้วย no, nada, nadie, nunca",
+  "x": "ภาษาสเปนใช้คำปฏิเสธร่วมกันได้ ถ้า \"nadie\", \"nada\", \"nunca\" หรือ \"ningún\" อยู่หลังกริยา ต้องมี \"no\" ไว้หน้ากริยา ถ้าคำปฏิเสธมาก่อน ให้ตัด \"no\" ออก สูตร: \"no\" + กริยา + คำปฏิเสธ; คำปฏิเสธ + กริยา หน้าคน \"nadie\" ต้องมี \"a\": \"No vi a nadie.\" ข้อผิดพลาดที่พบบ่อย: \"Dije nada a nadie\" ที่ถูกคือ \"No dije nada a nadie.\" เคล็ดลับ: ไม่เหมือนภาษาอังกฤษ การปฏิเสธเพิ่มไม่ได้หักล้างกัน ตัวอย่าง: \"No dije nada a nadie.\", \"Nunca he visto nada así.\", \"No tengo ningún problema.\""
  },
  "prefixes-suffixes": {
-  "t": "คำนำหน้าและคำต่อท้าย",
-  "x": "คำนำหน้าอย่าง \"in-/im-\", \"re-\", \"des-\" และคำต่อท้ายอย่าง \"-ción\", \"-mente\" ใช้สร้างคำใหม่จากคำที่รู้จักแล้ว ตัวอย่าง: \"Es imposible reinventar la rueda\""
+  "t": "คำนำหน้าและคำลงท้ายสร้างคำ",
+  "x": "คำนำหน้าและคำลงท้ายช่วยให้สร้างและเดาคำใหม่ได้ \"In-\" (หรือ \"im-\") และ \"des-\" มักให้ความหมายตรงข้าม \"re-\" แปลว่าอีกครั้ง \"-dad\" และ \"-ción\" สร้างคำนาม และ \"-mente\" สร้างกริยาวิเศษณ์จากคำคุณศัพท์ สูตร: คำนำหน้า + คำ; คำ + คำลงท้าย หน้า \"p\" หรือ \"b\" \"in-\" เปลี่ยนเป็น \"im-\" ข้อผิดพลาดที่พบบ่อย: \"Es inposible llegar a tiempo\" ที่ถูกคือ \"Es imposible llegar a tiempo.\" เคล็ดลับ: \"des-\" ใช้ยกเลิกได้ (\"deshacer\") ส่วน \"re-\" ใช้ทำซ้ำ (\"rehacer\") ตัวอย่าง: \"Es imposible reinventar la rueda.\", \"Tienes que rehacer la tarea.\", \"Lo que dijo es increíble.\""
  },
  "augmentatives": {
-  "t": "คำขยายขนาด (aumentativos)",
-  "x": "คำต่อท้ายอย่าง \"-ón\", \"-azo\" และ \"-ote\" ทำให้สิ่งของใหญ่ขึ้น หรือแสดงการกระแทกหรืออารมณ์รุนแรง ตัวอย่าง: \"Vive en un casón enorme y siempre da un portazo al salir\""
+  "t": "คำขยายขนาด: -ón, -azo, -ote",
+  "x": "คำลงท้ายขยายขนาดทำให้สิ่งนั้นใหญ่หรือแรงขึ้น \"-ón\" และ \"-ote\" แปลว่าใหญ่ ส่วน \"-azo\" มักหมายถึงการกระแทกหรือการกระทำแรงที่เกิดทันที น้ำเสียงอาจเป็นความรัก ตลก หรือตำหนิ ดูจากบริบท สูตร: คำนาม/คำคุณศัพท์ ตัดสระท้าย + \"-ón\", \"-ote\" หรือ \"-azo\" ข้อผิดพลาดที่พบบ่อย: \"una casón\" ที่ถูกคือ \"un casón\" เคล็ดลับ: คำ \"-ón\" มักเป็นเพศชาย แม้มาจากคำนามเพศหญิงอย่าง \"la casa\" และ \"-azo\" อาจหมายถึงการตีด้วยสิ่งนั้น เช่น การปิดประตูดังปัง ตัวอย่าง: \"Vive en un casón enorme.\", \"Dio un portazo al salir.\", \"Tiene un perro grandote.\""
  },
  "fractions-percentages": {
-  "t": "เศษส่วนและเปอร์เซ็นต์",
-  "x": "เศษส่วนใช้จำนวนนับ + คำคล้ายเลขลำดับ (\"un cuarto\", \"tres quintos\", \"la mitad\") และเปอร์เซ็นต์ใช้ \"por ciento\" ตัวอย่าง: \"El veinticinco por ciento es un cuarto del total\""
+  "t": "การพูดเศษส่วนและเปอร์เซ็นต์",
+  "x": "การพูดเศษส่วนใช้จำนวนนับตามด้วยคำคล้ายลำดับที่ ถ้าตัวเศษมากกว่าหนึ่ง คำตัวส่วนเป็นพหูพจน์ ครึ่งหนึ่งคือ \"la mitad\" เมื่อเป็นคำนาม แต่ใช้ \"medio\" หน้าคำนาม เปอร์เซ็นต์ใช้ \"por ciento\" สูตร: \"un cuarto\", \"tres quintos\", \"un tercio\", \"dos tercios\"; ตั้งแต่สิบเอ็ดขึ้นไปเติม \"-avo\": \"un doceavo\" ข้อผิดพลาดที่พบบ่อย: \"Compré dos tercio de kilo de queso\" ที่ถูกคือ \"Compré dos tercios de kilo de queso.\" เคล็ดลับ: \"por ciento\" ไม่เปลี่ยนรูป ตัวอย่าง: \"El veinticinco por ciento es un cuarto del total.\", \"El cincuenta por ciento es la mitad.\""
  },
  "subj-imperfect-ra-se": {
-  "t": "สับจังก์ทีฟ -ra และ -se",
-  "x": "\"tuviera\" กับ \"tuviese\" มีความหมายเดียวกันหลัง \"si\" หรือกริยาอดีต ในทวีปอเมริกานิยมรูป \"-ra\" ใช้ \"quisiera\" เพื่อขออย่างสุภาพ"
+  "t": "Subjuntivo imperfecto แบบ -ra และ -se",
+  "x": "Subjuntivo imperfecto มีคำลงท้ายสองชุดคือ \"-ra\" และ \"-se\" ซึ่งความหมายเหมือนกันในการใช้ส่วนใหญ่ \"-ra\" พบบ่อยกว่าทุกที่ ส่วน \"-se\" ได้ยินในสเปนและในภาษาเขียนเป็นหลัก สูตร: ใช้รูป pretérito ของ ellos ตัด \"-ron\" ออก เติม \"-ra/-se\": \"tuvieron\" ได้ \"tuviera/tuviese\" รูป \"-ra\" ของ \"querer\" ใช้ขออย่างสุภาพ: \"quisiera\" ข้อผิดพลาดที่พบบ่อย: \"Si tendría más dinero, viajaría\" ที่ถูกคือ \"Si tuviera más dinero, viajaría.\" เคล็ดลับ: หลัง \"si\" ที่เป็นเรื่องไม่จริง ห้ามใช้ condicional ตัวอย่าง: \"Quisiera pedirle un favor.\", \"Si tuviese tiempo, lo haría yo.\""
  },
  "subj-por-mas-que": {
-  "t": "por más que, por mucho que",
-  "x": "ใช้ยอมรับว่าพยายามแค่ไหนผลก็ไม่เปลี่ยน ถ้าเป็นเรื่องสมมติหรืออนาคตให้ใช้สับจังก์ทีฟ: \"Por más que lo intente, no lo logro.\""
+  "t": "por más que, por mucho que + subjuntivo",
+  "x": "สำนวนเหล่านี้ยอมรับว่าความพยายามหรือปริมาณไม่เปลี่ยนผลลัพธ์ คือ 'ไม่ว่าจะมากแค่ไหน' ใช้ subjuntivo presente กับความพยายามในปัจจุบันหรืออนาคต และ imperfecto กับความพยายามในอดีตหรือที่ไม่จริง สูตร: \"por más que/por mucho que\" + subjuntivo แล้วผลเป็น indicativo ข้อผิดพลาดที่พบบ่อย: \"Por más que insistirá, no me convencerá\" ที่ถูกคือ \"Por más que insista, no me convencerá.\" เคล็ดลับ: กาลอนาคตไม่ตามหลัง \"por más que\" ในกรณีนี้ ตัวอย่าง: \"Por más que lo intente, no lo voy a lograr.\", \"Por mucho que insistieras, no cambiaría de opinión.\""
  },
  "subj-reduplication": {
-  "t": "สับจังก์ทีฟซ้ำคำ",
-  "x": "ซ้ำกริยาสับจังก์ทีฟตัวเดิมรอบคำเชื่อม แปลว่า ไม่ว่าอย่างไรก็ตาม: \"pase lo que pase\", \"sea como sea\" เป็นรูปแบบตายตัว"
+  "t": "Subjuntivo ซ้ำคำ: pase lo que pase",
+  "x": "ภาษาสเปนซ้ำกริยา subjuntivo รอบคำสัมพันธ์เพื่อแปลว่า 'ไม่ว่าอะไร/อย่างไร/ใคร' เป็นรูปแบบตายตัว และกริยาที่ซ้ำต้องเหมือนกันทุกประการ สูตร: กริยา subjuntivo + \"lo que\"/\"como\"/\"quien\" + กริยาเดิม: \"pase lo que pase\", \"sea como sea\", \"digan lo que digan\" ข้อผิดพลาดที่พบบ่อย: \"Pase lo que pasa\" ที่ถูกคือ \"Pase lo que pase.\" เคล็ดลับ: คล้าย 'come what may' ในภาษาอังกฤษ กริยาทั้งสองเป็น subjuntivo ตัวอย่าง: \"Pase lo que pase, te apoyaré.\", \"Sea como sea, tenemos que terminar hoy.\", \"Digan lo que digan, no voy a cambiar de idea.\""
  },
  "subj-no-es-que": {
-  "t": "no es que + สับจังก์ทีฟ",
-  "x": "ใช้ปฏิเสธเหตุผลที่คนอาจคิด ก่อนบอกเหตุผลจริง: \"No es que no quiera ayudarte, es que no puedo.\" เหตุผลจริงใช้มาลาบอกเล่า"
+  "t": "no es que + subjuntivo: ปฏิเสธเหตุผล",
+  "x": "ใช้ \"no es que\" ปฏิเสธเหตุผลที่อาจเป็นไปได้ แล้วบอกเหตุผลจริงด้วย \"es que\" เหตุผลที่ถูกปฏิเสธใช้ subjuntivo ส่วนเหตุผลจริงใช้ indicativo สูตร: \"no es que\" + subjuntivo, \"es que\" + indicativo ใช้ subjuntivo imperfecto สำหรับอดีต ข้อผิดพลาดที่พบบ่อย: \"No es que no quiero ir\" ที่ถูกคือ \"No es que no quiera ir, es que tengo un examen mañana.\" เคล็ดลับ: เป็นการปฏิเสธข้ออ้าง จึงตามด้วย subjuntivo ตัวอย่าง: \"No es que no quiera ayudarte, es que no puedo.\", \"No es que la película fuera mala.\""
  },
  "aunque-mood-contrast": {
-  "t": "aunque: บอกเล่าหรือสับจังก์ทีฟ",
-  "x": "ใช้กับมาลาบอกเล่า \"aunque\" พูดถึงข้อเท็จจริง: \"Aunque es caro, lo compro.\" ใช้กับสับจังก์ทีฟอดีตเป็นการสมมติ: \"Aunque fuera caro, lo compraría.\""
+  "t": "aunque: indicativo เทียบ subjuntivo",
+  "x": "อารมณ์ของกริยาหลัง \"aunque\" แสดงทัศนคติของคุณ indicativo นำเสนอข้อเท็จจริงที่รู้หรือยอมรับ: 'แม้ว่า' ส่วน subjuntivo นำเสนอสิ่งที่ไม่แน่นอน อนาคต หรือจินตนาการ: 'ต่อให้' สูตร: \"aunque\" + indicativo สำหรับข้อเท็จจริงที่รู้; \"aunque\" + subjuntivo presente สำหรับความไม่แน่ใจในอนาคต; \"aunque\" + subjuntivo imperfecto สำหรับสมมติ ข้อผิดพลาดที่พบบ่อย: \"Aunque ayer llueva, hoy las calles están secas\" ที่ถูกคือ \"Aunque ayer llovió, hoy las calles están secas.\" เคล็ดลับ: เหตุการณ์ในอดีตที่รู้แล้วใช้ indicativo ตัวอย่าง: \"Aunque es caro, lo compro.\", \"Aunque fuera caro, lo compraría.\""
  },
  "si-de-plus-infinitive": {
-  "t": "de + อินฟินิทีฟบอกเงื่อนไข",
-  "x": "\"De\" + อินฟินิทีฟใช้แทนประโยค \"si\" ได้: \"De haberlo sabido, habría venido antes.\" เรื่องอดีตใช้ \"haber\" + พาร์ติซิเปิล"
+  "t": "de + infinitivo เป็นเงื่อนไข",
+  "x": "\"De\" + infinitivo ใช้แทนอนุพากย์ \"si\" ได้ในภาษาสเปนที่เป็นทางการหรือภาษาเขียน ใช้ \"de\" + infinitivo ธรรมดากับเงื่อนไขปัจจุบันหรืออนาคต และ \"de\" + \"haber\" + participio กับอดีต สูตร: \"de\" + infinitivo, ผล; \"de haber\" + participio, \"habría\" + participio ข้อผิดพลาดที่พบบ่อย: \"De hubiera sabido que estabas enfermo, te habría visitado\" ที่ถูกคือ \"De haber sabido que estabas enfermo, te habría visitado.\" เคล็ดลับ: หลัง \"de\" ไม่มีการผันกริยา ตัวอย่าง: \"De haberlo sabido, habría venido antes.\", \"De seguir así, tendremos que cancelar el viaje.\""
  },
  "en-caso-de-que": {
   "t": "en caso de que, siempre y cuando",
-  "x": "ใช้บอกเงื่อนไขและตามด้วยสับจังก์ทีฟ: \"En caso de que llame, dile que no estoy.\" หน้าคำนามใช้ \"en caso de\" โดยไม่มี \"que\""
+  "x": "วลีเหล่านี้กำหนดเงื่อนไขและใช้ subjuntivo: \"en caso de que\" แปลว่า 'ในกรณีที่' และ \"siempre y cuando\" หรือ \"siempre que\" แปลว่า 'ตราบเท่าที่' หน้าคำนามให้ใช้ \"en caso de\" โดยไม่มี \"que\" สูตร: \"en caso de que\"/\"siempre y cuando\" + subjuntivo; \"en caso de\" + คำนาม ข้อผิดพลาดที่พบบ่อย: \"En caso de que llama, dile que no estoy\" ที่ถูกคือ \"En caso de que llame, dile que no estoy.\" เคล็ดลับ: กริยาผันต้องมี \"que\" และ subjuntivo ตัวอย่าง: \"En caso de que llame, dile que no estoy.\", \"Te presto el carro siempre y cuando lo manejes con cuidado.\""
  },
  "conditional-conjecture-past": {
-  "t": "คาดเดาอดีตด้วยรูปเงื่อนไข",
-  "x": "ใช้รูปเงื่อนไขเดาเรื่องในอดีต: \"Serían las tres cuando salimos\" หมายถึงตอนนั้นคงราวสามโมง"
+  "t": "Condicional เดาเรื่องในอดีต",
+  "x": "ใช้ condicional เพื่อเดาหรือประมาณเรื่องในอดีต: 'คงจะเป็น น่าจะเป็น' เป็นคู่อดีตของ futuro ที่ใช้เดาเรื่องปัจจุบัน (\"Serán las tres\" = ตอนนี้คงสามโมงแล้ว) สูตร: รากของ futuro + \"-ía, -ías, -ía, -íamos, -ían\": \"serían\", \"tendría\", \"estaría\" ข้อผิดพลาดที่พบบ่อย: \"Anoche no vino; supongo que estará cansada\" ที่ถูกคือ \"Anoche no vino; supongo que estaría cansada.\" เคล็ดลับ: 'ตอนนี้' ใช้ futuro ส่วน 'ตอนนั้น' ใช้ condicional ตัวอย่าง: \"Serían las tres cuando salimos.\", \"En esa foto mi abuelo tendría unos veinte años.\""
  },
  "passive-se-formal": {
-  "t": "se ในป้ายและข้อบังคับ",
-  "x": "ในป้ายและกฎ \"se\" + กริยาไม่บอกผู้กระทำ กริยาผันตามสิ่งของ: \"Se alquilan habitaciones.\" ถ้าตามด้วยอินฟินิทีฟใช้เอกพจน์: \"Se prohíbe fumar.\""
+  "t": "se แบบทางการในป้ายและกฎ",
+  "x": "ในประกาศ กฎ และโฆษณา \"se\" + กริยาซ่อนผู้กระทำและเน้นที่สิ่งของ เมื่อคำนามพหูพจน์เป็นสิ่งนั้น กริยาก็เป็นพหูพจน์ด้วย ส่วนกับ infinitivo หรืออนุพากย์ กริยาคงเอกพจน์ สูตร: \"se\" + กริยาบุรุษที่สาม (สอดคล้องกับคำนาม) + คำนาม ข้อผิดพลาดที่พบบ่อย: \"Se alquila habitaciones\" ที่ถูกคือ \"Se alquilan habitaciones.\" เคล็ดลับ: ถามว่าอะไรถูกให้เช่าหรือถูกห้าม ถ้าเป็นพหูพจน์ ให้กริยาเป็นพหูพจน์ ตัวอย่าง: \"Se alquilan habitaciones.\", \"Se prohíbe fumar.\", \"Se ruega no tocar las obras expuestas.\""
  },
  "passive-ser-formal": {
-  "t": "กรรมวาจกด้วย ser ในภาษาทางการ",
-  "x": "ข่าวและงานเขียนทางการใช้ \"ser\" + พาร์ติซิเปิลที่ผันตามประธาน และใช้ \"por\" บอกผู้กระทำ: \"Fue declarado ganador por el jurado.\""
+  "t": "Pasiva ด้วย ser ในข้อความทางการ",
+  "x": "ข่าวและงานเขียนทางการใช้ pasiva แบบ \"ser\" เมื่อเน้นสิ่งที่เกิดขึ้นกับประธาน ผู้กระทำ (ถ้ามี) ตามหลัง \"por\" สูตร: \"ser\" ในกาลใดก็ได้ + participio + \"por\" + ผู้กระทำ; participio สอดคล้องกับเพศและพจน์ของประธาน ข้อผิดพลาดที่พบบ่อย: \"La obra fue diseñado por un arquitecto\" ที่ถูกคือ \"La obra fue diseñada por un arquitecto.\" เคล็ดลับ: \"ser\" + participio บรรยายการกระทำหรือเหตุการณ์ ส่วน \"estar\" + participio บรรยายผลหรือสภาพ ตัวอย่าง: \"Fue declarado ganador por el jurado.\", \"El premio será entregado por la ministra de Cultura.\""
  },
  "impersonal-uno": {
   "t": "uno และ se สำหรับพูดทั่วไป",
-  "x": "ใช้ \"se\" หรือ \"uno\" พูดถึงคนโดยทั่วไป: \"Se dice que es rico.\" สำนวน \"Uno nunca sabe\" มักรวมผู้พูดด้วย"
+  "x": "เมื่อพูดถึงคนโดยทั่วไป ภาษาสเปนใช้ \"se\" หรือ \"uno\" (หรือ \"una\" ถ้าผู้พูดเป็นผู้หญิง) กับกริยาบุรุษที่สามเอกพจน์ \"Uno\" มักรวมผู้พูดด้วย เหมือน 'you' หรือ 'one' ในภาษาอังกฤษ สูตร: \"uno/una\" + กริยาบุรุษที่สามเอกพจน์; \"se\" + กริยาบุรุษที่สาม ข้อผิดพลาดที่พบบ่อย: \"En el campo se se levanta temprano\" ที่ถูกคือ \"En el campo uno se levanta temprano.\" เคล็ดลับ: กับกริยาสะท้อน ใช้ \"uno\" ห้ามใช้ \"se\" ซ้อนสองตัว ตัวอย่าง: \"Uno nunca sabe lo que va a pasar.\", \"Se dice que es rico.\", \"En este pueblo se vive muy tranquilo.\""
  },
  "impersonal-third-plural": {
-  "t": "บุรุษที่สามพหูพจน์แบบไม่ระบุคน",
-  "x": "กริยาบุรุษที่สามพหูพจน์ที่ไม่มีประธานหมายถึงไม่รู้หรือไม่สำคัญว่าใครทำ: \"Dicen que va a llover.\" อาจเป็นคนเดียวก็ได้"
+  "t": "'พวกเขา' ทั่วไปด้วยรูป ellos",
+  "x": "กริยาบุรุษที่สามพหูพจน์ที่ไม่มีประธานอาจหมายถึง 'พวกเขา' หรือ 'ใครสักคน' เมื่อไม่รู้ผู้กระทำหรือไม่สำคัญ อาจหมายถึงคนเดียวก็ได้ ภาษาอังกฤษมักใช้ passive หรือ 'they' สูตร: กริยารูป ellos โดยไม่มี \"ellos\" และไม่มีประธานที่ระบุ ข้อผิดพลาดที่พบบ่อย: \"Me robé la bicicleta en el parque\" (ประโยคนี้แปลว่าคุณขโมยเอง) ที่ถูกคือ \"Me robaron la bicicleta en el parque.\" เคล็ดลับ: ถ้าไม่รู้ว่าใครทำ ให้ใช้พหูพจน์ ตัวอย่าง: \"Dicen que va a llover.\", \"Están llamando a la puerta.\", \"En el barrio dicen que van a subir el precio del gas.\""
  },
  "nominalised-infinitive": {
-  "t": "อินฟินิทีฟใช้เป็นคำนาม",
-  "x": "อินฟินิทีฟเป็นประธานหรือคำนามได้ เป็นเพศชายเอกพจน์เสมอ: \"Fumar es perjudicial.\" ใส่คำนำหน้าได้: \"El saber no ocupa lugar.\""
+  "t": "Infinitivo ใช้เป็นคำนาม",
+  "x": "Infinitivo ทำหน้าที่เป็นประธานหรือคำนามได้ เป็นเพศชายเอกพจน์เสมอ ดังนั้นกริยาหรือคำคุณศัพท์ที่มาด้วยต้องเป็นเอกพจน์ เมื่อมี \"el\" จะเป็นคำนามที่เป็นทางการหรือเป็นนามธรรมมากขึ้น สูตร: infinitivo + \"es\"/กริยาเอกพจน์ + คำคุณศัพท์เอกพจน์; หรือ \"el\" + infinitivo ข้อผิดพลาดที่พบบ่อย: \"Fumar son perjudiciales\" ที่ถูกคือ \"Fumar es perjudicial.\" เคล็ดลับ: ภาษาอังกฤษพูดว่า 'smoking is' และ infinitivo ภาษาสเปนทำงานเหมือนคำนาม -ing นั้น ตัวอย่าง: \"Fumar es perjudicial.\", \"El saber no ocupa lugar.\", \"El sonar de las campanas despertó al pueblo.\""
  },
  "lo-adjective-relative": {
-  "t": "lo + คุณศัพท์, lo que",
-  "x": "\"lo\" + คุณศัพท์เรียกลักษณะเชิงนามธรรม: \"Lo bueno de vivir aquí es la tranquilidad.\" ในโครง \"lo\" + คุณศัพท์ + \"que\" (แค่ไหน) คุณศัพท์ผันตามคำนาม"
+  "t": "lo + คำคุณศัพท์: lo bueno de, lo difícil que",
+  "x": "\"Lo\" + คำคุณศัพท์เพศชายเอกพจน์ระบุคุณสมบัติหรือแง่มุมนามธรรม: 'ข้อดี' ใน \"lo\" + คำคุณศัพท์ + \"que\" (แค่ไหน...) คำคุณศัพท์สอดคล้องกับคำนามที่มันขยาย สูตร: \"lo\" + คำคุณศัพท์ + \"de\" + คำนามหรือ infinitivo; \"lo\" + คำคุณศัพท์ + \"que\" + กริยา ข้อผิดพลาดที่พบบ่อย: \"No te imaginas lo altos que son esas montañas\" ที่ถูกคือ \"No te imaginas lo altas que son esas montañas.\" เคล็ดลับ: \"lo\" ไม่เปลี่ยนรูป แต่คำคุณศัพท์หลังมันเปลี่ยนได้ ตัวอย่าง: \"Lo bueno de vivir aquí es la tranquilidad.\", \"No sabes lo difícil que fue el examen.\""
  },
  "nominalisation-suffixes": {
-  "t": "สร้างคำนามจากกริยาและคุณศัพท์",
-  "x": "ปัจจัยที่พบบ่อย: \"-ción\" และ \"-miento\" สำหรับการกระทำ (\"construcción\", \"crecimiento\") ส่วน \"-eza\" และ \"-dad\" สำหรับคุณสมบัติ (\"belleza\", \"bondad\")"
+  "t": "เปลี่ยนกริยาและคำคุณศัพท์เป็นคำนาม",
+  "x": "คำลงท้ายเปลี่ยนกริยาและคำคุณศัพท์เป็นคำนาม \"-ción\" และ \"-miento\" ระบุการกระทำหรือผลลัพธ์ ส่วน \"-eza\" และ \"-dad\" ระบุคุณสมบัติ คำลงท้ายกำหนดเพศ: \"-ción\", \"-eza\" และ \"-dad\" เป็นเพศหญิง ส่วน \"-miento\" เป็นเพศชาย สูตร: construir เป็น \"construcción\", crecer เป็น \"crecimiento\", bello เป็น \"belleza\", bueno เป็น \"bondad\" ข้อผิดพลาดที่พบบ่อย: \"El belleza del paisaje\" ที่ถูกคือ \"La belleza del paisaje.\" เคล็ดลับ: ดูคำลงท้ายก่อน แล้วค่อยเลือก \"el\" หรือ \"la\" ตัวอย่าง: \"La construcción del puente mostró la belleza del diseño.\", \"El crecimiento de la economía fue lento.\""
  },
  "relative-formal-quienes": {
   "t": "สรรพนามเชื่อมความแบบทางการ",

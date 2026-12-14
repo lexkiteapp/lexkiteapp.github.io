@@ -600,124 +600,124 @@
   "x": "\"Cuyo\"는 \"그의 ~\"라는 뜻이며, 소유자가 아니라 소유되는 대상에 일치합니다. 예: \"El autor cuyo libro leí vive en Bogotá\"."
  },
  "lo-que-lo-cual": {
-  "t": "\"Lo que\"와 \"lo cual\"",
-  "x": "\"Lo que\"는 \"~하는 것\"(그 일, 그 물건)을 뜻합니다. \"Lo cual\"은 앞 문장 전체의 내용을 가리킵니다. 예: \"No vino, lo cual me sorprendió\"; \"Lo que dices es cierto\"."
+  "t": "lo que 대 lo cual: '무엇'과 '그것'",
+  "x": "\"lo que\"는 '~하는 것'에, \"lo cual\"은 방금 말한 생각 전체에 대한 논평에 씁니다. \"Lo que\"는 문장 처음이나 동사 뒤에 올 수 있고, \"lo cual\"은 쉼표 뒤에서 앞의 절 전체를 가리킵니다. 공식: 절＋쉼표＋\"lo cual\"＋동사; \"lo que\"＋동사. 흔한 실수: \"No me gusta lo cual dices\"; 올바른 표현은 \"No me gusta lo que dices.\" 팁: '~하는 것'으로 바꿀 수 있으면 \"lo que\"만 가능하고, 쉼표 뒤에서는 둘 다 가능하지만 \"lo cual\"이 더 격식적입니다. 예문: \"No vino, lo cual me sorprendió.\", \"Lo que dices es cierto.\""
  },
  "gerund-adverbial": {
-  "t": "부사로 쓰이는 현재분사",
-  "x": "현재분사(헤룬디오)는 어떤 일이 어떻게, 언제, 왜 일어나는지를 나타낼 수 있습니다. 예: \"Saliendo temprano, llegarás a tiempo\"."
+  "t": "제룬디오 절: 방법, 이유, 조건",
+  "x": "제룬디오(-ando/-iendo 형태)는 절의 앞이나 뒤에 놓여 어떻게, 왜, 어떤 조건에서 일이 일어나는지를 나타냅니다. 행위자는 보통 주절 동사의 주어와 같습니다. 공식: 어간＋\"-ando\"(-ar 동사) 또는 \"-iendo\"(-er/-ir 동사; 모음 뒤에서는 \"-yendo\"), 그다음 주절. 흔한 실수: \"Estudiado mucho, aprobarás\"; 올바른 표현은 \"Estudiando mucho, aprobarás.\" 팁: 영어의 'by leaving'이나 'if you leave'를 떠올리세요. 여기에는 과거분사를 쓰지 않습니다. 예문: \"Saliendo temprano, llegarás a tiempo.\", \"Leyendo con atención, aprendí mucho.\""
  },
  "al-plus-infinitive": {
-  "t": "\"Al\" + 부정사, \"sin\" + 부정사",
-  "x": "\"Al\" + 부정사는 \"~하자마자\" 또는 \"~할 때\"를, \"sin\" + 부정사는 \"~하지 않고\"를 뜻합니다. 예: \"Al llegar a casa, me cambié\"; \"Sin decir nada, se fue\"."
+  "t": "al＋부정사와 sin＋부정사",
+  "x": "\"al\"＋부정사는 주절 동작과 같은 순간의 '~할 때', \"sin\"＋부정사는 '~하지 않고'를 나타냅니다. 스페인어에서 전치사 뒤에는 항상 부정사가 오며 제룬디오는 쓰지 않습니다. 공식: \"al\"＋부정사, 주절; \"sin\"＋부정사. 흔한 실수: \"Sin diciendo nada, se fue\"; 올바른 표현은 \"Sin decir nada, se fue.\" 팁: 영어 'without saying'은 -ing를 쓰지만, 스페인어는 \"sin\" 뒤에서도 기본형 부정사를 유지합니다. 예문: \"Al llegar a casa, me cambié.\", \"Se fue sin decir nada.\""
  },
  "absolute-participle": {
-  "t": "독립 과거분사구문",
-  "x": "과거분사를 명사에 일치시켜 절의 맨 앞에 두면 \"어떤 일이 끝난 뒤\"라는 뜻을 나타냅니다. 예: \"Terminado el trabajo, volvimos a casa\"."
+  "t": "독립 분사구문: '일이 끝나고 나서'",
+  "x": "과거분사를 문장 맨 앞에 두어 '어떤 일이 끝난 뒤에'를 나타낼 수 있습니다. 뒤에 자기 명사가 오는 짧은 시간절이나 원인절 역할을 합니다. 공식: 과거분사＋명사, 주절; 분사는 그 명사와 성·수가 일치합니다. 흔한 실수: \"Terminada el trabajo, nos fuimos\"; 올바른 표현은 \"Terminado el trabajo, nos fuimos.\" 팁: 분사를 형용사로 생각하세요. \"el trabajo\"는 남성이므로 \"terminado\", \"las clases\"는 여성 복수이므로 \"terminadas\"입니다. 예문: \"Terminado el trabajo, volvimos a casa.\", \"Acabada la cena, salieron a caminar.\""
  },
  "clitic-climbing": {
-  "t": "동사 연쇄에서 대명사의 위치",
-  "x": "동사가 두 개일 때 목적 대명사는 첫 번째 동사 앞에 놓거나 부정사 또는 현재분사 뒤에 붙일 수 있습니다. 예: \"Te lo voy a decir\" 또는 \"Voy a decírtelo\"."
+  "t": "동사가 이어질 때 대명사 위치",
+  "x": "부정사나 제룬디오가 다른 동사 뒤에 올 때, 목적어 대명사는 첫 번째 동사 앞에 두거나 부정사·제룬디오 끝에 붙일 수 있습니다. 두 방법은 의미가 같습니다. 공식: \"me/te/nos/se\"＋\"lo/la/los/las\"＋활용 동사＋부정사; 또는 부정사＋대명사(강세 부호 필요): \"decírtelo\". 흔한 실수: \"Voy a te lo decir\"; 올바른 표현은 \"Te lo voy a decir\" 또는 \"Voy a decírtelo.\" 팁: 대명사는 함께 붙여 두고, 두 동사 사이에는 절대 넣지 마세요. 예문: \"Te lo voy a decir.\", \"Quiero dártelo ahora mismo.\""
  },
  "causative-hacer": {
-  "t": "사역의 \"hacer\"",
-  "x": "\"Hacer\" + 부정사는 누군가에게 무언가를 시키거나 무언가를 하게 한다는 뜻입니다. 예: \"Hice reparar el carro\"; \"Me hizo reír\"."
+  "t": "hacer＋부정사: 행동 시키기",
+  "x": "\"hacer\"＋부정사는 누군가에게 무엇을 하게 하거나, 다른 사람에게 시켜서 하게 한다는 뜻입니다. 행위자는 \"hacer\" 앞에 놓인 목적어 대명사로 나타냅니다. 공식: (대명사)＋모든 시제의 \"hacer\"＋부정사; 부정사는 변하지 않습니다. 흔한 실수: \"Hice reparado el carro\"; 올바른 표현은 \"Hice reparar el carro.\" 팁: 이 의미의 \"hacer\" 뒤에는 분사나 제룬디오가 아니라 기본형 부정사를 씁니다. 예문: \"Hice reparar el carro.\", \"La película me hizo llorar.\", \"Mi madre nos hizo limpiar el cuarto.\""
  },
  "connectors-result": {
-  "t": "결과를 나타내는 연결어",
-  "x": "결과를 이끌 때는 \"por lo tanto\", \"por eso\", \"así que\", \"de modo que\"를 씁니다. 예: \"Llovía mucho; por lo tanto, cancelamos el paseo\"."
+  "t": "결과 연결어: por lo tanto, así que",
+  "x": "이 연결어들은 방금 말한 일의 결과나 결론을 이끕니다. \"Por lo tanto\"와 \"por eso\"는 중립적이고, \"así que\"와 \"de modo que\"는 말할 때 흔합니다. 공식: 이유; \"por lo tanto,\"＋결과. 흔한 실수: \"Estudió mucho; sin embargo, aprobó\"; 올바른 표현은 \"Estudió mucho; por lo tanto, aprobó.\" 팁: 결과를 나타내는 말은 '그래서'라는 뜻이고, \"sin embargo\"는 '하지만'이라는 뜻입니다. 예문: \"Llovía mucho; por lo tanto, cancelamos el paseo.\", \"Llovía fuerte, así que nos quedamos en casa.\""
  },
  "connectors-concession": {
-  "t": "양보를 나타내는 연결어",
-  "x": "대조를 나타낼 때는 \"a pesar de\", \"sin embargo\", \"no obstante\", \"pese a\"를 씁니다. 예: \"A pesar de la lluvia, fuimos al parque\"."
+  "t": "대조 연결어: a pesar de, sin embargo",
+  "x": "이 연결어들은 장애가 있어도 어떤 일이 일어남을 보여 줍니다. \"A pesar de\"와 \"pese a\"는 명사나 부정사를 취하고, 완전한 절 앞에는 \"que\"를 더합니다. \"Sin embargo\", \"no obstante\", \"aun así\"는 두 문장을 이어 주며 쉼표로 구분합니다. 공식: \"a pesar de\"＋명사/부정사; \"a pesar de que\"＋절. 흔한 실수: \"A pesar que estaba enfermo, fue a trabajar\"; 올바른 표현은 \"A pesar de que estaba enfermo, fue a trabajar.\" 팁: \"que\" 앞의 \"de\"는 항상 유지하세요. 예문: \"A pesar de la lluvia, fuimos al parque.\", \"Era caro; sin embargo, lo compré.\""
  },
  "conversation-markers": {
-  "t": "대화 표지어",
-  "x": "\"bueno\", \"o sea\", \"la verdad es que\", \"es decir\" 같은 표현은 말을 정리하거나 명확히 하거나 부드럽게 만듭니다. 예: \"Bueno, o sea, la verdad es que no lo sé\"."
+  "t": "대화 표지: bueno, o sea, la verdad",
+  "x": "구어 스페인어는 생각을 정리하거나, 말을 고치거나, 의견을 부드럽게 할 때 작은 표지를 씁니다. \"Bueno\"는 화제를 열거나 바꾸고, \"o sea\"는 설명을 이끌며, \"pues\"는 말할 차례를 유지하고, \"la verdad es que\"는 솔직하고 부드러운 말을 준비합니다. 공식: 표지＋쉼표＋새 생각. 흔한 실수: \"Es mi tío, por eso, el hermano de mi mamá\"; 올바른 표현은 \"Es mi tío, o sea, el hermano de mi mamá.\" 팁: \"o sea\"는 '다시 말해'라는 뜻이지 '그러므로'가 아닙니다. 예문: \"Bueno, o sea, la verdad es que no lo sé.\", \"Bueno, ya llegaron todos, vamos a empezar.\""
  },
  "prep-verb-regime": {
-  "t": "정해진 전치사를 쓰는 동사",
-  "x": "많은 동사는 특정 전치사를 필요로 하며, 동사와 함께 외워야 합니다. \"enamorarse de\", \"insistir en\", \"casarse con\". 예: \"Se enamoró de ella\"; \"Insiste en ir\"."
+  "t": "전치사가 정해진 동사",
+  "x": "많은 스페인어 동사는 특정 전치사가 필요하며, 영어와 다른 경우가 많습니다. 동사와 전치사를 함께 익혀야 하고, 전치사 뒤에는 명사, 대명사 또는 부정사가 옵니다. 공식: \"enamorarse de\", \"insistir en\", \"casarse con\", \"soñar con\", \"pensar en\". 흔한 실수: \"Se enamoró con ella\"; 올바른 표현은 \"Se enamoró de ella.\" 팁: 전치사를 단어 하나하나 번역하지 말고, 각 동사를 작은 단어와 함께 하나의 덩어리로 저장하세요. 예문: \"Se enamoró de ella.\", \"Insiste en ir.\", \"Mi hermana se casó con un arquitecto.\""
  },
  "por-para-expressions": {
-  "t": "\"por\"와 \"para\"가 들어간 표현",
-  "x": "고정 표현을 익히세요. \"por si acaso\"(만약을 위해), \"por lo menos\"(적어도), \"para nada\"(전혀), \"por fin\"(마침내). 예: \"Lo hice por si acaso\"."
+  "t": "por와 para의 고정 표현",
+  "x": "\"por\"와 \"para\"가 들어간 일부 구는 고정되어 있어 바꾸거나 단어별로 번역할 수 없습니다. 공식: \"por si acaso\" '만약을 위해', \"por lo menos\" '적어도', \"para nada\" '전혀', \"por fin\" '마침내', \"para colmo\" '설상가상으로', \"estar por\"＋부정사 '막 ~하려는 참이다'. 흔한 실수: \"Llévate un paraguas para si acaso\"; 올바른 표현은 \"Llévate un paraguas por si acaso.\" 팁: 각 구를 한 덩어리로 익히세요. \"por\"는 \"por si acaso\" 전체에서 유지됩니다. 예문: \"Lo hice por si acaso.\", \"Por lo menos lo intenté.\", \"Para colmo, empezó a llover.\""
  },
  "double-negation": {
-  "t": "이중 부정",
-  "x": "스페인어에서는 동사 뒤에 부정어가 오면 동사 앞에 \"no\"가 필요하고, 부정어가 동사 앞에 오면 \"no\"를 쓰지 않습니다. 예: \"No dije nada a nadie\"; \"Nunca he visto nada así\"."
+  "t": "no, nada, nadie, nunca의 이중 부정",
+  "x": "스페인어는 부정어를 함께 씁니다. \"nadie\", \"nada\", \"nunca\", \"ningún\"이 동사 뒤에 오면 동사 앞에 \"no\"가 있어야 하고, 부정어가 앞에 오면 \"no\"를 뺍니다. 공식: \"no\"＋동사＋부정어; 부정어＋동사. 사람 앞에서 \"nadie\"에는 \"a\"가 필요합니다: \"No vi a nadie.\" 흔한 실수: \"Dije nada a nadie\"; 올바른 표현은 \"No dije nada a nadie.\" 팁: 영어와 달리 부정이 겹쳐도 서로 상쇄되지 않습니다. 예문: \"No dije nada a nadie.\", \"Nunca he visto nada así.\", \"No tengo ningún problema.\""
  },
  "prefixes-suffixes": {
-  "t": "접두사와 접미사",
-  "x": "\"in-/im-\", \"re-\", \"des-\" 같은 접두사와 \"-ción\", \"-mente\" 같은 접미사는 아는 단어로 새 단어를 만듭니다. 예: \"Es imposible reinventar la rueda\"."
+  "t": "접두사와 접미사로 단어 만들기",
+  "x": "접두사와 접미사로 새 단어를 만들고 짐작할 수 있습니다. \"In-\"(또는 \"im-\")과 \"des-\"는 흔히 반대 뜻을 만들고, \"re-\"는 '다시', \"-dad\"와 \"-ción\"은 명사를, \"-mente\"는 형용사에서 부사를 만듭니다. 공식: 접두사＋단어; 단어＋접미사. \"p\"나 \"b\" 앞에서 \"in-\"은 \"im-\"이 됩니다. 흔한 실수: \"Es inposible llegar a tiempo\"; 올바른 표현은 \"Es imposible llegar a tiempo.\" 팁: \"des-\"는 되돌림(\"deshacer\")을, \"re-\"는 반복(\"rehacer\")을 나타낼 수 있습니다. 예문: \"Es imposible reinventar la rueda.\", \"Tienes que rehacer la tarea.\", \"Lo que dijo es increíble.\""
  },
  "augmentatives": {
-  "t": "확대사",
-  "x": "\"-ón\", \"-azo\", \"-ote\" 같은 접미사는 사물을 더 크게 만들거나 타격 또는 강한 감정의 뜻을 더합니다. 예: \"Vive en un casón enorme y siempre da un portazo al salir\"."
+  "t": "확대사: -ón, -azo, -ote",
+  "x": "확대 어미는 무언가를 더 크거나 강하게 만듭니다. \"-ón\"과 \"-ote\"는 크다는 뜻이고, \"-azo\"는 흔히 타격이나 갑작스럽고 강한 행동을 가리킵니다. 어조는 다정하거나 유머러스하거나 비판적일 수 있으니 문맥을 잘 들으세요. 공식: 명사/형용사의 끝 모음 제거＋\"-ón\", \"-ote\" 또는 \"-azo\". 흔한 실수: \"una casón\"; 올바른 표현은 \"un casón\". 팁: \"-ón\" 단어는 \"la casa\" 같은 여성 명사에서 나와도 보통 남성이고, \"-azo\"는 문을 쾅 닫는 것처럼 사물로 치는 것을 뜻할 수 있습니다. 예문: \"Vive en un casón enorme.\", \"Dio un portazo al salir.\", \"Tiene un perro grandote.\""
  },
  "fractions-percentages": {
-  "t": "분수와 백분율",
-  "x": "분수는 기수 + 서수 비슷한 단어(\"un cuarto\", \"tres quintos\", \"la mitad\")로 말하고, 백분율은 \"por ciento\"로 말합니다. 예: \"El veinticinco por ciento es un cuarto del total\"."
+  "t": "분수와 백분율 말하기",
+  "x": "분수는 기수에 서수 비슷한 말을 붙여 말하고, 분자가 1보다 크면 분모 단어는 복수가 됩니다. 절반은 명사로는 \"la mitad\", 명사 앞에서는 \"medio\"입니다. 백분율은 \"por ciento\"를 씁니다. 공식: \"un cuarto\", \"tres quintos\", \"un tercio\", \"dos tercios\"; 11부터는 \"-avo\"를 붙입니다: \"un doceavo\". 흔한 실수: \"Compré dos tercio de kilo de queso\"; 올바른 표현은 \"Compré dos tercios de kilo de queso.\" 팁: \"por ciento\"는 변하지 않습니다. 예문: \"El veinticinco por ciento es un cuarto del total.\", \"El cincuenta por ciento es la mitad.\""
  },
  "subj-imperfect-ra-se": {
-  "t": "-ra형과 -se형 접속법",
-  "x": "\"si\"나 과거 주절 뒤에서 \"tuviera\"와 \"tuviese\"는 뜻이 같으며, 중남미에서는 \"-ra\"가 더 흔합니다. 공손한 바람은 \"quisiera\"로 말합니다."
+  "t": "접속법 불완료 과거: -ra형과 -se형",
+  "x": "접속법 불완료 과거에는 \"-ra\"와 \"-se\" 두 가지 어미가 있으며 대부분의 쓰임에서 뜻이 같습니다. \"-ra\"는 어디서나 더 흔하고, \"-se\"는 주로 스페인과 글에서 들립니다. 공식: ellos의 부정과거형에서 \"-ron\"을 빼고 \"-ra/-se\"를 붙입니다: \"tuvieron\"에서 \"tuviera/tuviese\". \"querer\"의 \"-ra\"형은 공손한 부탁이 됩니다: \"quisiera\". 흔한 실수: \"Si tendría más dinero, viajaría\"; 올바른 표현은 \"Si tuviera más dinero, viajaría.\" 팁: 비현실적인 생각을 나타내는 \"si\" 뒤에는 조건법을 쓰지 않습니다. 예문: \"Quisiera pedirle un favor.\", \"Si tuviese tiempo, lo haría yo.\""
  },
  "subj-por-mas-que": {
-  "t": "por más que, por mucho que",
-  "x": "아무리 애써도 결과가 달라지지 않는다는 양보 표현입니다. 가정이나 미래의 일에는 접속법을 씁니다: \"Por más que lo intente, no lo logro.\""
+  "t": "por más que, por mucho que＋접속법",
+  "x": "이 표현들은 노력이나 양이 결과를 바꾸지 못한다는 양보, 즉 '아무리 ~해도'를 나타냅니다. 현재나 미래의 노력에는 접속법 현재를, 과거나 비현실적인 노력에는 불완료 과거를 씁니다. 공식: \"por más que/por mucho que\"＋접속법, 이어서 결과는 직설법. 흔한 실수: \"Por más que insistirá, no me convencerá\"; 올바른 표현은 \"Por más que insista, no me convencerá.\" 팁: 여기서 \"por más que\" 뒤에는 미래 시제가 오지 않습니다. 예문: \"Por más que lo intente, no lo voy a lograr.\", \"Por mucho que insistieras, no cambiaría de opinión.\""
  },
  "subj-reduplication": {
-  "t": "접속법 반복 구문",
-  "x": "관계사 앞뒤에 같은 접속법을 반복해 \"어떻든 간에\"를 뜻합니다: \"pase lo que pase\", \"sea como sea\". 고정된 형식입니다."
+  "t": "접속법 반복: pase lo que pase",
+  "x": "스페인어는 관계사 앞뒤로 접속법 동사를 반복해 '무엇이/어떻게/누가 ~하든'을 나타냅니다. 이는 고정된 형식이며 반복되는 동사는 정확히 같아야 합니다. 공식: 접속법 동사＋\"lo que\"/\"como\"/\"quien\"＋같은 동사: \"pase lo que pase\", \"sea como sea\", \"digan lo que digan\". 흔한 실수: \"Pase lo que pasa\"; 올바른 표현은 \"Pase lo que pase.\" 팁: 영어의 'come what may'와 같고, 두 동사 모두 접속법입니다. 예문: \"Pase lo que pase, te apoyaré.\", \"Sea como sea, tenemos que terminar hoy.\", \"Digan lo que digan, no voy a cambiar de idea.\""
  },
  "subj-no-es-que": {
-  "t": "no es que + 접속법",
-  "x": "짐작할 수 있는 이유를 부정하고 진짜 이유를 말할 때 씁니다: \"No es que no quiera ayudarte, es que no puedo.\" 진짜 이유는 직설법입니다."
+  "t": "no es que＋접속법: 이유 부정하기",
+  "x": "\"no es que\"로 가능한 이유를 부정하고, \"es que\"로 진짜 이유를 말합니다. 부정되는 이유는 접속법을, 진짜 이유는 직설법을 씁니다. 공식: \"no es que\"＋접속법, \"es que\"＋직설법. 과거에는 접속법 불완료 과거를 씁니다. 흔한 실수: \"No es que no quiero ir\"; 올바른 표현은 \"No es que no quiera ir, es que tengo un examen mañana.\" 팁: 주장을 부정하는 것이므로 접속법이 따라옵니다. 예문: \"No es que no quiera ayudarte, es que no puedo.\", \"No es que la película fuera mala.\""
  },
  "aunque-mood-contrast": {
-  "t": "aunque: 직설법과 접속법",
-  "x": "직설법과 쓰면 \"aunque\"는 알려진 사실입니다: \"Aunque es caro, lo compro.\" 접속법 과거와 쓰면 가정입니다: \"Aunque fuera caro, lo compraría.\""
+  "t": "aunque: 직설법 대 접속법",
+  "x": "\"aunque\" 뒤의 법은 화자의 태도를 보여 줍니다. 직설법은 알고 있거나 인정하는 사실로 '~이지만', 접속법은 불확실하거나 미래이거나 상상한 것으로 '~이라 해도'를 나타냅니다. 공식: 알려진 사실에는 \"aunque\"＋직설법; 미래의 의심에는 \"aunque\"＋접속법 현재; 가정에는 \"aunque\"＋접속법 불완료 과거. 흔한 실수: \"Aunque ayer llueva, hoy las calles están secas\"; 올바른 표현은 \"Aunque ayer llovió, hoy las calles están secas.\" 팁: 알려진 과거 사건에는 직설법을 씁니다. 예문: \"Aunque es caro, lo compro.\", \"Aunque fuera caro, lo compraría.\""
  },
  "si-de-plus-infinitive": {
-  "t": "조건을 나타내는 de + 원형",
-  "x": "\"De\" + 원형은 \"si\"절을 대신할 수 있습니다: \"De haberlo sabido, habría venido antes.\" 과거에는 \"haber\" + 과거분사를 씁니다."
+  "t": "조건을 나타내는 de＋부정사",
+  "x": "격식 있거나 글에서는 \"De\"＋부정사가 \"si\" 절을 대신할 수 있습니다. 현재나 미래 조건에는 \"de\"＋단순 부정사를, 과거에는 \"de\"＋\"haber\"＋과거분사를 씁니다. 공식: \"de\"＋부정사, 결과; \"de haber\"＋과거분사, \"habría\"＋과거분사. 흔한 실수: \"De hubiera sabido que estabas enfermo, te habría visitado\"; 올바른 표현은 \"De haber sabido que estabas enfermo, te habría visitado.\" 팁: \"de\" 뒤에는 동사 어미가 붙지 않습니다. 예문: \"De haberlo sabido, habría venido antes.\", \"De seguir así, tendremos que cancelar el viaje.\""
  },
  "en-caso-de-que": {
   "t": "en caso de que, siempre y cuando",
-  "x": "조건을 나타내며 접속법을 씁니다: \"En caso de que llame, dile que no estoy.\" 명사 앞에서는 \"que\" 없이 \"en caso de\"를 씁니다."
+  "x": "이 구들은 조건을 정하며 접속법을 취합니다. \"en caso de que\"는 '~할 경우에 대비해', \"siempre y cuando\"나 \"siempre que\"는 '~하는 한'이라는 뜻입니다. 명사 앞에서는 \"que\" 없이 \"en caso de\"를 씁니다. 공식: \"en caso de que\"/\"siempre y cuando\"＋접속법; \"en caso de\"＋명사. 흔한 실수: \"En caso de que llama, dile que no estoy\"; 올바른 표현은 \"En caso de que llame, dile que no estoy.\" 팁: 활용된 동사가 오면 \"que\"와 접속법이 필요합니다. 예문: \"En caso de que llame, dile que no estoy.\", \"Te presto el carro siempre y cuando lo manejes con cuidado.\""
  },
  "conditional-conjecture-past": {
-  "t": "과거 추측의 조건법",
-  "x": "조건법으로 과거를 추측합니다: \"Serían las tres cuando salimos\"는 아마 세 시쯤이었다는 뜻입니다."
+  "t": "과거를 추측하는 조건법",
+  "x": "조건법으로 과거의 일을 추측하거나 어림잡을 수 있습니다: '~였을 것이다, 아마 ~였다'. 현재 추측에 쓰는 미래 시제의 과거 짝입니다(\"Serán las tres\" ＝ 지금 세 시일 것이다). 공식: 미래형 어간＋\"-ía, -ías, -ía, -íamos, -ían\": \"serían\", \"tendría\", \"estaría\". 흔한 실수: \"Anoche no vino; supongo que estará cansada\"; 올바른 표현은 \"Anoche no vino; supongo que estaría cansada.\" 팁: '지금'에는 미래 시제를, '그때'에는 조건법을 씁니다. 예문: \"Serían las tres cuando salimos.\", \"En esa foto mi abuelo tendría unos veinte años.\""
  },
  "passive-se-formal": {
-  "t": "안내문의 se 구문",
-  "x": "안내문과 규정에서 \"se\" + 동사는 행위자를 밝히지 않습니다. 동사는 사물에 일치합니다: \"Se alquilan habitaciones.\" 원형이 오면 단수입니다: \"Se prohíbe fumar.\""
+  "t": "안내문과 규정의 격식 있는 se",
+  "x": "안내문, 규정, 광고에서 \"se\"＋동사는 행위자를 숨기고 대상에 초점을 둡니다. 복수 명사가 대상이면 동사도 복수이고, 부정사나 절이 오면 동사는 단수로 남습니다. 공식: \"se\"＋3인칭 동사(명사와 일치)＋명사. 흔한 실수: \"Se alquila habitaciones\"; 올바른 표현은 \"Se alquilan habitaciones.\" 팁: 무엇이 임대되거나 금지되는지 생각하고, 복수라면 동사를 복수로 만드세요. 예문: \"Se alquilan habitaciones.\", \"Se prohíbe fumar.\", \"Se ruega no tocar las obras expuestas.\""
  },
  "passive-ser-formal": {
-  "t": "격식 글의 ser 수동태",
-  "x": "뉴스와 격식 글에서는 \"ser\" + 과거분사를 쓰며 분사는 주어에 일치합니다. 행위자는 \"por\"로 나타냅니다: \"Fue declarado ganador por el jurado.\""
+  "t": "격식 있는 글의 ser 수동태",
+  "x": "뉴스와 격식 있는 글에서는 주어에게 일어나는 일에 초점을 둘 때 \"ser\" 수동태를 씁니다. 행위자를 언급한다면 \"por\" 뒤에 놓습니다. 공식: 모든 시제의 \"ser\"＋과거분사＋\"por\"＋행위자; 분사는 주어와 성·수가 일치합니다. 흔한 실수: \"La obra fue diseñado por un arquitecto\"; 올바른 표현은 \"La obra fue diseñada por un arquitecto.\" 팁: \"ser\"＋과거분사는 행동이나 사건을, \"estar\"＋과거분사는 결과나 상태를 나타냅니다. 예문: \"Fue declarado ganador por el jurado.\", \"El premio será entregado por la ministra de Cultura.\""
  },
  "impersonal-uno": {
-  "t": "일반화의 uno와 se",
-  "x": "\"se\"나 \"uno\"로 일반 사람에 대해 말합니다: \"Se dice que es rico.\" \"Uno nunca sabe\"는 흔히 말하는 사람도 포함합니다."
+  "t": "일반화하는 uno와 se",
+  "x": "사람들 일반을 말할 때 스페인어는 \"se\" 또는 \"uno\"(화자가 여성이면 \"una\")와 3인칭 단수 동사를 씁니다. \"Uno\"는 영어의 'you'나 'one'처럼 화자를 포함하는 경우가 많습니다. 공식: \"uno/una\"＋3인칭 단수 동사; \"se\"＋3인칭 동사. 흔한 실수: \"En el campo se se levanta temprano\"; 올바른 표현은 \"En el campo uno se levanta temprano.\" 팁: 재귀 동사에서는 \"uno\"를 쓰고, \"se\"를 겹쳐 쓰지 마세요. 예문: \"Uno nunca sabe lo que va a pasar.\", \"Se dice que es rico.\", \"En este pueblo se vive muy tranquilo.\""
  },
  "impersonal-third-plural": {
-  "t": "비인칭 3인칭 복수",
-  "x": "주어 없는 3인칭 복수 동사는 행위자를 모르거나 중요하지 않음을 뜻합니다: \"Dicen que va a llover.\" 실제로는 한 사람일 수도 있습니다."
+  "t": "ellos 형태의 비인칭 '그들'",
+  "x": "주어 없는 3인칭 복수 동사는 행위자를 모르거나 중요하지 않을 때 '그들'이나 '누군가'를 뜻할 수 있습니다. 한 사람만 가리킬 수도 있습니다. 영어는 흔히 수동태나 'they'를 씁니다. 공식: 동사의 ellos 형태, \"ellos\"도 명시된 주어도 없음. 흔한 실수: \"Me robé la bicicleta en el parque\"(이 문장은 자신이 훔쳤다는 뜻); 올바른 표현은 \"Me robaron la bicicleta en el parque.\" 팁: 누가 했는지 모르면 복수형을 씁니다. 예문: \"Dicen que va a llover.\", \"Están llamando a la puerta.\", \"En el barrio dicen que van a subir el precio del gas.\""
  },
  "nominalised-infinitive": {
-  "t": "명사로 쓰는 원형",
-  "x": "동사 원형은 주어나 명사가 되며 항상 남성 단수입니다: \"Fumar es perjudicial.\" 관사를 붙일 수도 있습니다: \"El saber no ocupa lugar.\""
+  "t": "명사로 쓰는 부정사",
+  "x": "부정사는 주어나 명사로 쓰일 수 있습니다. 항상 남성 단수이므로 함께 쓰이는 동사나 형용사도 단수입니다. \"el\"과 함께 쓰면 더 격식 있거나 추상적인 명사가 됩니다. 공식: 부정사＋\"es\"/단수 동사＋단수 형용사; 또는 \"el\"＋부정사. 흔한 실수: \"Fumar son perjudiciales\"; 올바른 표현은 \"Fumar es perjudicial.\" 팁: 영어에서 'smoking is'라고 하듯, 스페인어에서는 부정사가 그 -ing 명사처럼 작동합니다. 예문: \"Fumar es perjudicial.\", \"El saber no ocupa lugar.\", \"El sonar de las campanas despertó al pueblo.\""
  },
  "lo-adjective-relative": {
-  "t": "lo + 형용사, lo que",
-  "x": "\"lo\" + 형용사는 추상적인 측면을 가리킵니다: \"Lo bueno de vivir aquí es la tranquilidad.\" \"lo\" + 형용사 + \"que\"(얼마나)에서는 형용사가 명사에 일치합니다."
+  "t": "lo＋형용사: lo bueno de, lo difícil que",
+  "x": "\"Lo\"＋남성 단수 형용사는 추상적인 성질이나 측면을 나타냅니다: '좋은 점'. \"lo\"＋형용사＋\"que\"(얼마나 ~한지)에서 형용사는 수식하는 명사와 일치합니다. 공식: \"lo\"＋형용사＋\"de\"＋명사 또는 부정사; \"lo\"＋형용사＋\"que\"＋동사. 흔한 실수: \"No te imaginas lo altos que son esas montañas\"; 올바른 표현은 \"No te imaginas lo altas que son esas montañas.\" 팁: \"lo\"는 절대 변하지 않지만 뒤의 형용사는 변할 수 있습니다. 예문: \"Lo bueno de vivir aquí es la tranquilidad.\", \"No sabes lo difícil que fue el examen.\""
  },
  "nominalisation-suffixes": {
-  "t": "동사·형용사의 명사화",
-  "x": "흔한 접미사: 동작에는 \"-ción\", \"-miento\" (\"construcción\", \"crecimiento\"), 성질에는 \"-eza\", \"-dad\" (\"belleza\", \"bondad\")를 씁니다."
+  "t": "동사와 형용사를 명사로 바꾸기",
+  "x": "접미사는 동사와 형용사를 명사로 바꿉니다. \"-ción\"과 \"-miento\"는 행동이나 결과를, \"-eza\"와 \"-dad\"는 성질을 나타냅니다. 어미가 성을 결정합니다: \"-ción\", \"-eza\", \"-dad\"는 여성, \"-miento\"는 남성입니다. 공식: construir에서 \"construcción\", crecer에서 \"crecimiento\", bello에서 \"belleza\", bueno에서 \"bondad\". 흔한 실수: \"El belleza del paisaje\"; 올바른 표현은 \"La belleza del paisaje.\" 팁: 먼저 어미를 확인한 다음 \"el\"나 \"la\"를 고르세요. 예문: \"La construcción del puente mostró la belleza del diseño.\", \"El crecimiento de la economía fue lento.\""
  },
  "relative-formal-quienes": {
   "t": "격식 관계대명사",

@@ -600,124 +600,124 @@
   "x": "تعني \"Cuyo\" الملكية وتتفق مع الشيء المملوك لا مع المالك. مثال: \"El autor cuyo libro leí vive en Bogotá\"."
  },
  "lo-que-lo-cual": {
-  "t": "\"Lo que\" و\"lo cual\"",
-  "x": "تعني \"Lo que\" \"ما\" (الشيء الذي). أما \"Lo cual\" فتشير إلى فكرة سابقة كاملة. مثال: \"No vino, lo cual me sorprendió\"؛ \"Lo que dices es cierto\"."
+  "t": "lo que مقابل lo cual: 'ما' و'الذي'",
+  "x": "استخدم \"lo que\" بمعنى 'الشيء الذي'، و\"lo cual\" للتعليق على فكرة كاملة ذكرتها للتو. يمكن أن يبدأ \"Lo que\" الجملة أو يأتي بعد فعل؛ أما \"lo cual\" فيأتي بعد فاصلة ويشير إلى جملة كاملة. الصيغة: جملة + فاصلة + \"lo cual\" + فعل؛ \"lo que\" + فعل. خطأ شائع: \"No me gusta lo cual dices\"؛ والصواب \"No me gusta lo que dices.\" نصيحة: إذا صلح 'الشيء الذي' فلا يصلح إلا \"lo que\"؛ وبعد الفاصلة يصلح الاثنان، لكن \"lo cual\" أكثر رسمية. أمثلة: \"No vino, lo cual me sorprendió.\", \"Lo que dices es cierto.\""
  },
  "gerund-adverbial": {
-  "t": "الجيروند كظرف",
-  "x": "يمكن للجيروند أن يبيّن كيف أو متى أو لماذا يحدث الشيء. مثال: \"Saliendo temprano, llegarás a tiempo\"."
+  "t": "جمل الجيروندو: الطريقة والسبب والشرط",
+  "x": "يمكن للجيروندو (صيغة -ando/-iendo) أن يفتتح الجملة أو يختمها ليبيّن كيف أو لماذا أو بأي شرط يحدث أمر ما. وفاعله عادةً هو فاعل الفعل الرئيسي نفسه. الصيغة: جذر الفعل + \"-ando\" (أفعال -ar) أو \"-iendo\" (أفعال -er/-ir؛ و\"-yendo\" بعد حرف علة)، ثم الجملة الرئيسية. خطأ شائع: \"Estudiado mucho, aprobarás\"؛ والصواب \"Estudiando mucho, aprobarás.\" نصيحة: فكّر في 'by leaving' أو 'if you leave' بالإنجليزية؛ ولا تستخدم اسم المفعول هنا أبدًا. أمثلة: \"Saliendo temprano, llegarás a tiempo.\", \"Leyendo con atención, aprendí mucho.\""
  },
  "al-plus-infinitive": {
-  "t": "\"Al\" + المصدر؛ \"sin\" + المصدر",
-  "x": "تعني \"Al\" + المصدر \"عند القيام\" أو \"حين\"؛ وتعني \"sin\" + المصدر \"دون أن يفعل\". مثال: \"Al llegar a casa, me cambié\"؛ \"Sin decir nada, se fue\"."
+  "t": "al + المصدر وsin + المصدر",
+  "x": "استخدم \"al\" + المصدر بمعنى 'عند فعل' أمر ما في اللحظة نفسها مع الفعل الرئيسي، و\"sin\" + المصدر بمعنى 'دون فعل'. في الإسبانية يتبع حرف الجر المصدر دائمًا، لا الجيروندو. الصيغة: \"al\" + المصدر، الجملة الرئيسية؛ \"sin\" + المصدر. خطأ شائع: \"Sin diciendo nada, se fue\"؛ والصواب \"Sin decir nada, se fue.\" نصيحة: تستخدم الإنجليزية -ing في 'without saying'، لكن الإسبانية تبقي المصدر الصريح بعد \"sin\". أمثلة: \"Al llegar a casa, me cambié.\", \"Se fue sin decir nada.\""
  },
  "absolute-participle": {
-  "t": "اسم المفعول المطلق",
-  "x": "يمكن أن يبدأ اسم المفعول جملة، متفقاً مع اسمه، ليدل على \"بعد أن تم أمر ما\". مثال: \"Terminado el trabajo, volvimos a casa\"."
+  "t": "اسم المفعول المطلق: 'بعد أن انتهى'",
+  "x": "يمكن لاسم المفعول الماضي أن يفتتح الجملة ليدل على 'بعد أن تم أمر ما'. فهو يعمل كجملة زمنية أو سببية قصيرة يتبعها اسمها. الصيغة: اسم المفعول + اسم، الجملة الرئيسية؛ ويطابق اسمُ المفعول هذا الاسمَ في الجنس والعدد. خطأ شائع: \"Terminada el trabajo, nos fuimos\"؛ والصواب \"Terminado el trabajo, nos fuimos.\" نصيحة: عامِل اسم المفعول كصفة؛ \"el trabajo\" مذكر فنقول \"terminado\"، و\"las clases\" مؤنث جمع فنقول \"terminadas\". أمثلة: \"Terminado el trabajo, volvimos a casa.\", \"Acabada la cena, salieron a caminar.\""
  },
  "clitic-climbing": {
-  "t": "موضع الضمائر مع سلسلة الأفعال",
-  "x": "مع فعلين، يمكن أن تأتي ضمائر المفعول قبل الفعل الأول أو تلتصق بالمصدر أو الجيروند. مثال: \"Te lo voy a decir\" أو \"Voy a decírtelo\"."
+  "t": "موضع الضمائر مع سلاسل الأفعال",
+  "x": "حين يأتي مصدر أو جيروندو بعد فعل آخر، يمكن وضع ضمائر المفعول قبل الفعل الأول أو إلحاقها بآخر المصدر أو الجيروندو. والخياران بمعنى واحد. الصيغة: \"me/te/nos/se\" + \"lo/la/los/las\" + فعل مصرَّف + مصدر؛ أو مصدر + ضمائر مع علامة النبر المكتوبة: \"decírtelo\". خطأ شائع: \"Voy a te lo decir\"؛ والصواب \"Te lo voy a decir\" أو \"Voy a decírtelo.\" نصيحة: أبقِ الضمائر معًا ولا تضعها أبدًا بين الفعلين. أمثلة: \"Te lo voy a decir.\", \"Quiero dártelo ahora mismo.\""
  },
  "causative-hacer": {
-  "t": "\"hacer\" السببي",
-  "x": "تعني \"Hacer\" + المصدر أن تجعل شخصاً يفعل شيئاً أو أن تطلب إنجاز شيء ما. مثال: \"Hice reparar el carro\"؛ \"Me hizo reír\"."
+  "t": "hacer + المصدر: التسبب في فعل",
+  "x": "استخدم \"hacer\" + المصدر لتقول إنك تجعل شخصًا يفعل شيئًا، أو إنك تجعل غيرك ينجز لك أمرًا. ويُعبَّر عن الفاعل بضمير مفعول يوضع قبل \"hacer\". الصيغة: (ضمير) + \"hacer\" في أي زمن + مصدر؛ ولا يتغير المصدر أبدًا. خطأ شائع: \"Hice reparado el carro\"؛ والصواب \"Hice reparar el carro.\" نصيحة: بعد \"hacer\" بهذا المعنى استخدم المصدر الصريح، لا اسم المفعول ولا الجيروندو. أمثلة: \"Hice reparar el carro.\", \"La película me hizo llorar.\", \"Mi madre nos hizo limpiar el cuarto.\""
  },
  "connectors-result": {
-  "t": "أدوات الربط للنتيجة",
-  "x": "استخدم \"por lo tanto\" و\"por eso\" و\"así que\" و\"de modo que\" لتقديم النتيجة. مثال: \"Llovía mucho; por lo tanto, cancelamos el paseo\"."
+  "t": "روابط النتيجة: por lo tanto، así que",
+  "x": "استخدم هذه الروابط لتقديم نتيجة ما قلته للتو أو عاقبته. \"Por lo tanto\" و\"por eso\" محايدان؛ أما \"así que\" و\"de modo que\" فشائعان في الكلام. الصيغة: السبب؛ \"por lo tanto,\" + النتيجة. خطأ شائع: \"Estudió mucho; sin embargo, aprobó\"؛ والصواب \"Estudió mucho; por lo tanto, aprobó.\" نصيحة: كلمات النتيجة تعني 'لذلك'، أما \"sin embargo\" فتعني 'لكن'. أمثلة: \"Llovía mucho; por lo tanto, cancelamos el paseo.\", \"Llovía fuerte, así que nos quedamos en casa.\""
  },
  "connectors-concession": {
-  "t": "أدوات الربط للتنازل",
-  "x": "استخدم \"a pesar de\" و\"sin embargo\" و\"no obstante\" و\"pese a\" لإظهار التضاد. مثال: \"A pesar de la lluvia, fuimos al parque\"."
+  "t": "روابط التباين: a pesar de، sin embargo",
+  "x": "استخدم هذه الروابط لإظهار أن أمرًا يحدث رغم عائق. يأتي بعد \"A pesar de\" و\"pese a\" اسم أو مصدر؛ وأضف \"que\" قبل الجملة الكاملة. أما \"Sin embargo\" و\"no obstante\" و\"aun así\" فتربط بين جملتين وتُفصل بفواصل. الصيغة: \"a pesar de\" + اسم/مصدر؛ \"a pesar de que\" + جملة. خطأ شائع: \"A pesar que estaba enfermo, fue a trabajar\"؛ والصواب \"A pesar de que estaba enfermo, fue a trabajar.\" نصيحة: أبقِ \"de\" قبل \"que\" دائمًا. أمثلة: \"A pesar de la lluvia, fuimos al parque.\", \"Era caro; sin embargo, lo compré.\""
  },
  "conversation-markers": {
-  "t": "علامات المحادثة",
-  "x": "كلمات مثل \"bueno\" و\"o sea\" و\"la verdad es que\" و\"es decir\" تنظّم الكلام وتوضّحه أو تخفّف من حدّته. مثال: \"Bueno, o sea, la verdad es que no lo sé\"."
+  "t": "علامات الحوار: bueno، o sea، la verdad",
+  "x": "تستخدم الإسبانية المحكية علامات صغيرة لترتيب الأفكار أو تصحيح النفس أو تلطيف الرأي. \"Bueno\" تفتح موضوعًا أو تغيّره، و\"o sea\" تقدّم توضيحًا، و\"pues\" تحفظ دورك في الكلام، و\"la verdad es que\" تمهّد لقول صريح ألطف. الصيغة: علامة + فاصلة + الفكرة الجديدة. خطأ شائع: \"Es mi tío, por eso, el hermano de mi mamá\"؛ والصواب \"Es mi tío, o sea, el hermano de mi mamá.\" نصيحة: \"o sea\" تعني 'بعبارة أخرى'، لا 'لذلك'. أمثلة: \"Bueno, o sea, la verdad es que no lo sé.\", \"Bueno, ya llegaron todos, vamos a empezar.\""
  },
  "prep-verb-regime": {
-  "t": "أفعال مع حروف جر ثابتة",
-  "x": "كثير من الأفعال يتطلب حرف جر محدداً يجب تعلّمه معها: \"enamorarse de\" و\"insistir en\" و\"casarse con\". مثال: \"Se enamoró de ella\"؛ \"Insiste en ir\"."
+  "t": "أفعال بحروف جر ثابتة",
+  "x": "تحتاج كثير من الأفعال الإسبانية إلى حرف جر معيّن، وكثيرًا ما يختلف عن الإنجليزية. يجب تعلّم الفعل وحرف جره معًا، ثم يأتي بعد حرف الجر اسم أو ضمير أو مصدر. الصيغة: \"enamorarse de\", \"insistir en\", \"casarse con\", \"soñar con\", \"pensar en\". خطأ شائع: \"Se enamoró con ella\"؛ والصواب \"Se enamoró de ella.\" نصيحة: لا تترجم حرف الجر كلمة بكلمة؛ احفظ كل فعل مع كلمته الصغيرة ككتلة واحدة. أمثلة: \"Se enamoró de ella.\", \"Insiste en ir.\", \"Mi hermana se casó con un arquitecto.\""
  },
  "por-para-expressions": {
-  "t": "تعابير بـ\"por\" و\"para\"",
-  "x": "تعلّم التعابير الثابتة: \"por si acaso\" (تحسباً)، و\"por lo menos\" (على الأقل)، و\"para nada\" (إطلاقاً)، و\"por fin\" (أخيراً). مثال: \"Lo hice por si acaso\"."
+  "t": "تعابير ثابتة مع por وpara",
+  "x": "بعض العبارات مع \"por\" و\"para\" ثابتة ولا يجوز تغييرها أو ترجمتها كلمة بكلمة. الصيغة: \"por si acaso\" 'تحسبًا', \"por lo menos\" 'على الأقل', \"para nada\" 'أبدًا', \"por fin\" 'أخيرًا', \"para colmo\" 'والأسوأ من ذلك', \"estar por\" + مصدر 'كاد أن يفعل'. خطأ شائع: \"Llévate un paraguas para si acaso\"؛ والصواب \"Llévate un paraguas por si acaso.\" نصيحة: تعلّم كل عبارة ككتلة؛ تبقى \"por\" في العبارة كلها \"por si acaso\". أمثلة: \"Lo hice por si acaso.\", \"Por lo menos lo intenté.\", \"Para colmo, empezó a llover.\""
  },
  "double-negation": {
-  "t": "النفي المزدوج",
-  "x": "في الإسبانية، إذا جاءت كلمة نفي بعد الفعل لزم وجود \"no\" قبل الفعل؛ وإذا جاءت قبل الفعل حُذفت \"no\". مثال: \"No dije nada a nadie\"؛ \"Nunca he visto nada así\"."
+  "t": "النفي المزدوج مع no وnada وnadie وnunca",
+  "x": "تجمع الإسبانية كلمات النفي معًا. إذا جاءت \"nadie\" أو \"nada\" أو \"nunca\" أو \"ningún\" بعد الفعل فلا بد من \"no\" قبل الفعل؛ وإذا جاءت كلمة النفي أولًا فاحذف \"no\". الصيغة: \"no\" + فعل + كلمة نفي؛ كلمة نفي + فعل. قبل الأشخاص تحتاج \"nadie\" إلى \"a\": \"No vi a nadie.\" خطأ شائع: \"Dije nada a nadie\"؛ والصواب \"No dije nada a nadie.\" نصيحة: بخلاف الإنجليزية، لا يُلغي تعدد النفي بعضه بعضًا. أمثلة: \"No dije nada a nadie.\", \"Nunca he visto nada así.\", \"No tengo ningún problema.\""
  },
  "prefixes-suffixes": {
-  "t": "السوابق واللواحق",
-  "x": "سوابق مثل \"in-/im-\" و\"re-\" و\"des-\" ولواحق مثل \"-ción\" و\"-mente\" تبني كلمات جديدة من كلمات معروفة. مثال: \"Es imposible reinventar la rueda\"."
+  "t": "البوادئ واللواحق لبناء الكلمات",
+  "x": "تتيح البوادئ واللواحق بناء كلمات جديدة وتخمينها. غالبًا ما تعطي \"In-\" (أو \"im-\") و\"des-\" العكس، وتعني \"re-\" مرة أخرى، وتصنع \"-dad\" و\"-ción\" أسماء، وتصنع \"-mente\" ظروفًا من الصفات. الصيغة: بادئة + كلمة؛ كلمة + لاحقة. قبل \"p\" أو \"b\" تصبح \"in-\" إلى \"im-\". خطأ شائع: \"Es inposible llegar a tiempo\"؛ والصواب \"Es imposible llegar a tiempo.\" نصيحة: قد تعني \"des-\" نقض الفعل (\"deshacer\") بينما تعني \"re-\" تكراره (\"rehacer\"). أمثلة: \"Es imposible reinventar la rueda.\", \"Tienes que rehacer la tarea.\", \"Lo que dijo es increíble.\""
  },
  "augmentatives": {
-  "t": "صيغ التكبير",
-  "x": "لواحق مثل \"-ón\" و\"-azo\" و\"-ote\" تجعل الأشياء أكبر أو تضيف معنى الضربة أو الانفعال القوي. مثال: \"Vive en un casón enorme y siempre da un portazo al salir\"."
+  "t": "صيغ التكبير: -ón، -azo، -ote",
+  "x": "تجعل لواحق التكبير الشيء أكبر أو أقوى. تعني \"-ón\" و\"-ote\" الكِبَر، وكثيرًا ما تسمّي \"-azo\" ضربة أو فعلًا قويًا مفاجئًا. قد تكون النبرة حنونة أو مازحة أو ناقدة، فانتبه للسياق. الصيغة: اسم/صفة بعد حذف حرف العلة الأخير + \"-ón\" أو \"-ote\" أو \"-azo\". خطأ شائع: \"una casón\"؛ والصواب \"un casón\". نصيحة: كلمات \"-ón\" مذكرة عادةً حتى لو جاءت من اسم مؤنث مثل \"la casa\"، وقد تعني \"-azo\" ضربة بالشيء نفسه، كإغلاق الباب بعنف. أمثلة: \"Vive en un casón enorme.\", \"Dio un portazo al salir.\", \"Tiene un perro grandote.\""
  },
  "fractions-percentages": {
-  "t": "الكسور والنسب المئوية",
-  "x": "تُقال الكسور بالعدد الأصلي + كلمة شبيهة بالعدد الترتيبي (\"un cuarto\" و\"tres quintos\" و\"la mitad\")، وتُقال النسب المئوية بـ\"por ciento\". مثال: \"El veinticinco por ciento es un cuarto del total\"."
+  "t": "نطق الكسور والنسب المئوية",
+  "x": "للتعبير عن الكسور استخدم عددًا أصليًا مع كلمة شبيهة بالعدد الترتيبي؛ وإذا زاد البسط على واحد صار المقام جمعًا. النصف \"la mitad\" كاسم، لكن \"medio\" قبل الاسم. وتستخدم النسب المئوية \"por ciento\". الصيغة: \"un cuarto\", \"tres quintos\", \"un tercio\", \"dos tercios\"؛ ومن أحد عشر فما فوق أضف \"-avo\": \"un doceavo\". خطأ شائع: \"Compré dos tercio de kilo de queso\"؛ والصواب \"Compré dos tercios de kilo de queso.\" نصيحة: \"por ciento\" لا تتغير أبدًا. أمثلة: \"El veinticinco por ciento es un cuarto del total.\", \"El cincuenta por ciento es la mitad.\""
  },
  "subj-imperfect-ra-se": {
-  "t": "صيغة الاحتمال بـ -ra و-se",
-  "x": "بعد \"si\" أو فعل رئيسي في الماضي تتساوى \"tuviera\" و\"tuviese\" في المعنى، والأشيع في أمريكا \"-ra\". للتمني المهذب استعمل \"quisiera\"."
+  "t": "الشرطي الناقص بصيغتي -ra و-se",
+  "x": "للشرطي الناقص (subjuntivo imperfecto) مجموعتان من النهايات، \"-ra\" و\"-se\"، بالمعنى نفسه في معظم الاستعمالات. \"-ra\" أشيع في كل مكان؛ أما \"-se\" فتُسمع غالبًا في إسبانيا وفي الكتابة. الصيغة: خذ صيغة الماضي (pretérito) لـ ellos، واحذف \"-ron\"، وأضف \"-ra/-se\": \"tuvieron\" تعطي \"tuviera/tuviese\". وصيغة \"-ra\" من \"querer\" تعطي طلبًا مهذبًا: \"quisiera\". خطأ شائع: \"Si tendría más dinero, viajaría\"؛ والصواب \"Si tuviera más dinero, viajaría.\" نصيحة: بعد \"si\" في الأفكار غير الواقعية لا تستخدم الشرطي (condicional) أبدًا. أمثلة: \"Quisiera pedirle un favor.\", \"Si tuviese tiempo, lo haría yo.\""
  },
  "subj-por-mas-que": {
-  "t": "por más que, por mucho que",
-  "x": "تفيدان التسليم بأن الجهد مهما كان لا يغيّر النتيجة. في الافتراض أو المستقبل يأتي بعدهما الاحتمالي: \"Por más que lo intente, no lo logro.\""
+  "t": "por más que وpor mucho que + subjuntivo",
+  "x": "تقرّ هذه العبارات بأن الجهد أو الكمية لا يغيّر النتيجة: 'مهما بلغ'. استخدم الـsubjuntivo الحاضر لجهد حاضر أو مستقبلي، والناقص لجهد ماضٍ أو غير واقعي. الصيغة: \"por más que/por mucho que\" + subjuntivo، ثم النتيجة بصيغة الإخبار (indicativo). خطأ شائع: \"Por más que insistirá, no me convencerá\"؛ والصواب \"Por más que insista, no me convencerá.\" نصيحة: لا يأتي زمن المستقبل بعد \"por más que\" هنا أبدًا. أمثلة: \"Por más que lo intente, no lo voy a lograr.\", \"Por mucho que insistieras, no cambiaría de opinión.\""
  },
  "subj-reduplication": {
-  "t": "تكرار صيغة الاحتمال",
-  "x": "يتكرر الفعل نفسه بصيغة الاحتمال حول اسم موصول بمعنى «مهما يكن»: \"pase lo que pase\" و\"sea como sea\". وهو قالب ثابت."
+  "t": "تكرار الـsubjuntivo: pase lo que pase",
+  "x": "تكرر الإسبانية فعلًا في الـsubjuntivo حول اسم موصول لتعني 'مهما/أيًّا كان/كيفما/مَن كان'. وهذه أنماط ثابتة؛ ويجب أن يطابق الفعل المكرر الأول تمامًا. الصيغة: فعل subjuntivo + \"lo que\"/\"como\"/\"quien\" + الفعل نفسه: \"pase lo que pase\", \"sea como sea\", \"digan lo que digan\". خطأ شائع: \"Pase lo que pasa\"؛ والصواب \"Pase lo que pase.\" نصيحة: يشبه 'come what may' بالإنجليزية؛ والفعلان كلاهما في الـsubjuntivo. أمثلة: \"Pase lo que pase, te apoyaré.\", \"Sea como sea, tenemos que terminar hoy.\", \"Digan lo que digan, no voy a cambiar de idea.\""
  },
  "subj-no-es-que": {
-  "t": "no es que + صيغة الاحتمال",
-  "x": "تُنفى بها علة محتملة قبل ذكر العلة الحقيقية: \"No es que no quiera ayudarte, es que no puedo.\" أما العلة الحقيقية فبصيغة الإخبار."
+  "t": "no es que + subjuntivo: نفي السبب",
+  "x": "استخدم \"no es que\" لرفض سبب محتمل، ثم اذكر السبب الحقيقي بـ\"es que\". السبب المرفوض يأخذ الـsubjuntivo؛ والسبب الحقيقي يأخذ الـindicativo. الصيغة: \"no es que\" + subjuntivo، \"es que\" + indicativo. استخدم الـsubjuntivo الناقص للماضي. خطأ شائع: \"No es que no quiero ir\"؛ والصواب \"No es que no quiera ir, es que tengo un examen mañana.\" نصيحة: إنها تنفي ادعاءً، لذلك يتبعها الـsubjuntivo. أمثلة: \"No es que no quiera ayudarte, es que no puedo.\", \"No es que la película fuera mala.\""
  },
  "aunque-mood-contrast": {
-  "t": "aunque: الإخبار أم الاحتمال",
-  "x": "مع الإخبار تقدّم \"aunque\" حقيقة معلومة: \"Aunque es caro, lo compro.\" ومع ماضي الاحتمال تفيد الافتراض: \"Aunque fuera caro, lo compraría.\""
+  "t": "aunque: الإخبار مقابل الـsubjuntivo",
+  "x": "تُظهر الصيغة بعد \"aunque\" موقفك. يعرض الـindicativo واقعة تعرفها أو تقبلها: 'مع أن'. ويعرض الـsubjuntivo أمرًا غير مؤكد أو مستقبليًا أو متخيَّلًا: 'حتى لو'. الصيغة: \"aunque\" + indicativo للوقائع المعروفة؛ \"aunque\" + subjuntivo حاضر للشك المستقبلي؛ \"aunque\" + subjuntivo ناقص للافتراض. خطأ شائع: \"Aunque ayer llueva, hoy las calles están secas\"؛ والصواب \"Aunque ayer llovió, hoy las calles están secas.\" نصيحة: الحدث الماضي المعروف يأخذ الـindicativo. أمثلة: \"Aunque es caro, lo compro.\", \"Aunque fuera caro, lo compraría.\""
  },
  "si-de-plus-infinitive": {
-  "t": "de + المصدر للشرط",
-  "x": "يمكن أن يحل \"De\" + المصدر محل جملة \"si\": \"De haberlo sabido, habría venido antes.\" وللماضي يُستعمل \"haber\" + اسم المفعول."
+  "t": "de + المصدر كشرط",
+  "x": "يمكن أن يحل \"De\" + المصدر محل جملة \"si\" في الإسبانية الأكثر رسمية أو المكتوبة. استخدم \"de\" + المصدر البسيط للشروط الحاضرة أو المستقبلية، و\"de\" + \"haber\" + اسم المفعول للماضي. الصيغة: \"de\" + مصدر، النتيجة؛ \"de haber\" + اسم مفعول، \"habría\" + اسم مفعول. خطأ شائع: \"De hubiera sabido que estabas enfermo, te habría visitado\"؛ والصواب \"De haber sabido que estabas enfermo, te habría visitado.\" نصيحة: بعد \"de\" لا تصريف للفعل. أمثلة: \"De haberlo sabido, habría venido antes.\", \"De seguir así, tendremos que cancelar el viaje.\""
  },
  "en-caso-de-que": {
-  "t": "en caso de que, siempre y cuando",
-  "x": "تفيدان الشرط وتليهما صيغة الاحتمال: \"En caso de que llame, dile que no estoy.\" وقبل الاسم تأتي \"en caso de\" دون \"que\"."
+  "t": "en caso de que، siempre y cuando",
+  "x": "تضع هذه العبارات شرطًا وتأخذ الـsubjuntivo: \"en caso de que\" بمعنى 'في حال'، و\"siempre y cuando\" أو \"siempre que\" بمعنى 'ما دام/بشرط أن'. قبل الاسم استخدم \"en caso de\" دون \"que\". الصيغة: \"en caso de que\"/\"siempre y cuando\" + subjuntivo؛ \"en caso de\" + اسم. خطأ شائع: \"En caso de que llama, dile que no estoy\"؛ والصواب \"En caso de que llame, dile que no estoy.\" نصيحة: الفعل المصرَّف يحتاج إلى \"que\" والـsubjuntivo. أمثلة: \"En caso de que llame, dile que no estoy.\", \"Te presto el carro siempre y cuando lo manejes con cuidado.\""
  },
  "conditional-conjecture-past": {
-  "t": "الشرطي للتخمين في الماضي",
-  "x": "يُستعمل الزمن الشرطي للتخمين بشأن الماضي: \"Serían las tres cuando salimos\" أي ربما كانت الساعة نحو الثالثة."
+  "t": "الشرطي لتخمين الماضي",
+  "x": "استخدم الشرطي (condicional) لتخمين أمر في الماضي أو تقديره: 'لا بد أنه كان، ربما كان'. وهو نظير الماضي للمستقبل في تخمين الحاضر (\"Serán las tres\" = لا بد أن الساعة الثالثة الآن). الصيغة: جذر المستقبل + \"-ía, -ías, -ía, -íamos, -ían\": \"serían\", \"tendría\", \"estaría\". خطأ شائع: \"Anoche no vino; supongo que estará cansada\"؛ والصواب \"Anoche no vino; supongo que estaría cansada.\" نصيحة: لـ'الآن' استخدم المستقبل، ولـ'حينها' استخدم الشرطي. أمثلة: \"Serían las tres cuando salimos.\", \"En esa foto mi abuelo tendría unos veinte años.\""
  },
  "passive-se-formal": {
-  "t": "se في الإعلانات الرسمية",
-  "x": "في الإعلانات والأنظمة لا يُذكر الفاعل مع \"se\" + الفعل. ويطابق الفعلُ الشيءَ: \"Se alquilan habitaciones.\" ومع المصدر يبقى مفردًا: \"Se prohíbe fumar.\""
+  "t": "se الرسمية في اللافتات والقواعد",
+  "x": "في الإعلانات واللوائح والإعلانات التجارية، يُخفي \"se\" + الفعل الفاعل ويركز على الشيء. وعندما يكون الاسم الجمع هو الشيء، يكون الفعل جمعًا أيضًا؛ ومع المصدر أو الجملة يبقى الفعل مفردًا. الصيغة: \"se\" + فعل الغائب (يطابق الاسم) + اسم. خطأ شائع: \"Se alquila habitaciones\"؛ والصواب \"Se alquilan habitaciones.\" نصيحة: اسأل عما يُؤجَّر أو يُمنع؛ فإن كان جمعًا فاجعل الفعل جمعًا. أمثلة: \"Se alquilan habitaciones.\", \"Se prohíbe fumar.\", \"Se ruega no tocar las obras expuestas.\""
  },
  "passive-ser-formal": {
-  "t": "المبني للمجهول بـ ser",
-  "x": "تستعمل الأخبار والكتابة الرسمية \"ser\" + اسم المفعول المطابق لنائب الفاعل، ويُذكر الفاعل بعد \"por\": \"Fue declarado ganador por el jurado.\""
+  "t": "المبني للمجهول بـser في النصوص الرسمية",
+  "x": "تستخدم الأخبار والكتابة الرسمية المبني للمجهول بـ\"ser\" حين يكون التركيز على ما يقع على الفاعل النحوي. ويأتي الفاعل الحقيقي، إن ذُكر، بعد \"por\". الصيغة: \"ser\" في أي زمن + اسم مفعول + \"por\" + الفاعل؛ ويطابق اسم المفعول المبتدأ في الجنس والعدد. خطأ شائع: \"La obra fue diseñado por un arquitecto\"؛ والصواب \"La obra fue diseñada por un arquitecto.\" نصيحة: \"ser\" + اسم المفعول يصف فعلًا أو حدثًا؛ و\"estar\" + اسم المفعول يصف النتيجة أو الحالة. أمثلة: \"Fue declarado ganador por el jurado.\", \"El premio será entregado por la ministra de Cultura.\""
  },
  "impersonal-uno": {
-  "t": "التعميم بـ uno و se",
-  "x": "تُستعمل \"se\" أو \"uno\" للحديث عن الناس عمومًا: \"Se dice que es rico.\" وعبارة \"Uno nunca sabe\" تشمل المتكلم غالبًا."
+  "t": "uno وse للتعميم",
+  "x": "للحديث عن الناس عمومًا، تستخدم الإسبانية \"se\" أو \"uno\" (أو \"una\" إن كانت المتكلمة امرأة) مع فعل الغائب المفرد. وغالبًا يشمل \"Uno\" المتكلم نفسه، مثل 'you' أو 'one' بالإنجليزية. الصيغة: \"uno/una\" + فعل الغائب المفرد؛ \"se\" + فعل الغائب. خطأ شائع: \"En el campo se se levanta temprano\"؛ والصواب \"En el campo uno se levanta temprano.\" نصيحة: مع الأفعال الانعكاسية استخدم \"uno\"، ولا تكرر \"se\" أبدًا. أمثلة: \"Uno nunca sabe lo que va a pasar.\", \"Se dice que es rico.\", \"En este pueblo se vive muy tranquilo.\""
  },
  "impersonal-third-plural": {
-  "t": "صيغة الغائبين غير المعيّنة",
-  "x": "الفعل بضمير الغائبين دون فاعل ظاهر يعني أن الفاعل مجهول أو غير مهم: \"Dicen que va a llover.\" وقد يكون شخصًا واحدًا."
+  "t": "'هم' غير المحددة بصيغة ellos",
+  "x": "قد يعني فعل الغائبين الجمع بلا فاعل 'هم' أو 'شخص ما' حين يكون الفاعل مجهولًا أو غير مهم. وقد يشير حتى إلى شخص واحد. وتستخدم الإنجليزية غالبًا المبني للمجهول أو 'they'. الصيغة: صيغة ellos للفعل، دون \"ellos\" ودون فاعل مذكور. خطأ شائع: \"Me robé la bicicleta en el parque\" (وهذا يعني أنك سرقتها)؛ والصواب \"Me robaron la bicicleta en el parque.\" نصيحة: إذا لم تعرف من فعل ذلك، فاستخدم الجمع. أمثلة: \"Dicen que va a llover.\", \"Están llamando a la puerta.\", \"En el barrio dicen que van a subir el precio del gas.\""
  },
  "nominalised-infinitive": {
-  "t": "المصدر اسمًا",
-  "x": "يأتي المصدر فاعلًا أو اسمًا، وهو دائمًا مذكر مفرد: \"Fumar es perjudicial.\" ويقبل أداة التعريف: \"El saber no ocupa lugar.\""
+  "t": "المصدر مستخدمًا كاسم",
+  "x": "يمكن للمصدر أن يعمل كفاعل أو اسم. وهو دائمًا مذكر مفرد، فأي فعل أو صفة تصاحبه تكون مفردة. ومع \"el\" يصبح اسمًا أكثر رسمية أو تجريدًا. الصيغة: مصدر + \"es\"/فعل مفرد + صفة مفردة؛ أو \"el\" + مصدر. خطأ شائع: \"Fumar son perjudiciales\"؛ والصواب \"Fumar es perjudicial.\" نصيحة: تقول بالإنجليزية 'smoking is'، وفي الإسبانية يعمل المصدر مثل ذلك الاسم المنتهي بـ-ing. أمثلة: \"Fumar es perjudicial.\", \"El saber no ocupa lugar.\", \"El sonar de las campanas despertó al pueblo.\""
  },
  "lo-adjective-relative": {
-  "t": "lo + صفة، و lo que",
-  "x": "يدل \"lo\" + صفة على جانب مجرد: \"Lo bueno de vivir aquí es la tranquilidad.\" وفي \"lo\" + صفة + \"que\" (كم...) تطابق الصفةُ الاسمَ."
+  "t": "lo + صفة: lo bueno de، lo difícil que",
+  "x": "يسمّي \"Lo\" + صفة مذكرة مفردة صفة أو جانبًا مجردًا: 'الأمر الجيد'. وفي \"lo\" + صفة + \"que\" (كم...) تطابق الصفة الاسم الذي تصفه. الصيغة: \"lo\" + صفة + \"de\" + اسم أو مصدر؛ \"lo\" + صفة + \"que\" + فعل. خطأ شائع: \"No te imaginas lo altos que son esas montañas\"؛ والصواب \"No te imaginas lo altas que son esas montañas.\" نصيحة: \"lo\" لا تتغير أبدًا؛ أما الصفة بعدها فتتغير. أمثلة: \"Lo bueno de vivir aquí es la tranquilidad.\", \"No sabes lo difícil que fue el examen.\""
  },
  "nominalisation-suffixes": {
-  "t": "اشتقاق الأسماء",
-  "x": "لواحق شائعة: \"-ción\" و\"-miento\" للأفعال (\"construcción\" و\"crecimiento\")، و\"-eza\" و\"-dad\" للصفات (\"belleza\" و\"bondad\")."
+  "t": "تحويل الأفعال والصفات إلى أسماء",
+  "x": "تحوّل اللواحق الأفعال والصفات إلى أسماء. تسمّي \"-ción\" و\"-miento\" الأفعال أو نتائجها، بينما تسمّي \"-eza\" و\"-dad\" الصفات. وتحدد النهاية الجنس: \"-ción\" و\"-eza\" و\"-dad\" مؤنثة، و\"-miento\" مذكرة. الصيغة: construir إلى \"construcción\"، وcrecer إلى \"crecimiento\"، وbello إلى \"belleza\"، وbueno إلى \"bondad\". خطأ شائع: \"El belleza del paisaje\"؛ والصواب \"La belleza del paisaje.\" نصيحة: انظر إلى النهاية أولًا، ثم اختر \"el\" أو \"la\". أمثلة: \"La construcción del puente mostró la belleza del diseño.\", \"El crecimiento de la economía fue lento.\""
  },
  "relative-formal-quienes": {
   "t": "أسماء الوصل الرسمية",
