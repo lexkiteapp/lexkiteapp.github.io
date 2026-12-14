@@ -385,7 +385,7 @@ else:
   ok(sc.cardResting({ e4bad: 3, badAt: '2026-11-06T00:00:00Z' }, now, {}) && !sc.cardResting({ e4bad: 3, badAt: '2026-11-04T00:00:00Z' }, now, {}), 'hỏng ≥ 3 lần → nghỉ VIMG_QUEUE_RETRY_DAYS (2) ngày rồi viết lại');
   ok(/!cardResting\(cards\.items\[k\]\)/.test(src) && /\|\| cardResting\(c\)\) continue/.test(src) && !/\(c\.e4bad \|\| 0\) < 3\) todo\.push/.test(src), '--gaps bỏ thẻ đang nghỉ; --cards viết lại thẻ hỏng đã nghỉ xong (không bỏ vĩnh viễn)');
   ok(/e4bad: \(o\.e4bad \|\| 0\) \+ 1, badAt:/.test(src), 'thẻ hỏng ghi badAt (cả nghĩa chưa có thẻ) – không viết lại mỗi lượt');
-  ok(sc.CARD_CHAIN.indexOf('groq') === 0 && sc.CARD_CHAIN.indexOf('gem') < sc.CARD_CHAIN.indexOf('cf2') && /chain: CARD_CHAIN/.test(src), 'thẻ văn bản: Groq/Gemini miễn phí trước cf2 (neuron CF để vẽ)');
+  ok(!sc.CARD_CHAIN.some(x => /groq/.test(x)) && sc.CARD_CHAIN.indexOf('gem') === 0 && sc.CARD_CHAIN.indexOf('gem') < sc.CARD_CHAIN.indexOf('cf2') && /chain: CARD_CHAIN/.test(src), 'thẻ văn bản: Groq/Gemini miễn phí trước cf2 (neuron CF để vẽ)');
   ok(!/GROQ_POOL/.test(wf) && (wf.match(/GEMINI_POOL: \$\{\{ secrets\.GEMINI_POOL \}\}/g) || []).length >= 3, 'prep/shard/fill nhận GEMINI_POOL (Groq đã bỏ 14/12, không còn GROQ_POOL)');
   ok(/scene\.mjs --gaps 1000000 --shard 0\/1/.test(wf) && /m=\$\(\( \(G \+ 39\) \/ 40 \)\)/.test(wf), 'plan: số việc theo số nghĩa vẽ được, 0 nghĩa → bỏ lượt (không cài giám khảo 10 máy cho 1 nghĩa)');
 }

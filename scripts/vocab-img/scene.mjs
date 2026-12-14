@@ -175,7 +175,7 @@ export const CARD_TRIES = 3;   // thẻ trượt cổng → viết lại NGAY tr
 export const CARD_DEAD = 3;
 export const cardResting = (c, now = Date.now(), env = process.env) => !!c && (c.e4bad || 0) >= CARD_DEAD && !!c.badAt && (now - Date.parse(c.badAt)) / 864e5 < +(env.VIMG_QUEUE_RETRY_DAYS ?? 2);
 // thẻ văn bản: kho Groq/Gemini miễn phí TRƯỚC (GROQ_POOL/GEMINI_POOL – xoay khoá, 429 → khoá kế), cf2 (neuron CF dành cho VẼ) chỉ khi hai kho kia không trả lời
-export const CARD_CHAIN = ['groq', 'gem', 'gc-groq', 'gc-gemini', 'cf2', 'gc-cf'];
+export const CARD_CHAIN = ['gem', 'gc-gemini', 'cf2', 'gc-cf'];
 const esc = x => String(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 /** dạng của từ: chính nó, số nhiều, -ing/-ed, gốc bỏ -e/-y (cap 'hunting' cho hunter vẫn là gọi tên từ) */
 export function wordRe(w) {

@@ -44,7 +44,7 @@ const rc = plan.items.map(i => J(`${TD}/${i.id}.json`)).find(d => /room card/i.t
 if (rc) ok(!(rc.hook.judge && rc.hook.mode === 'strong'), 'room card lesson: no "Stop saying" hook after the judge');
 // hook-judge ↔ gold2lesson ↔ tokens stay in sync
 for (const s of ['Americans usually say this.', 'Sound more natural.']) ok(judge.includes(s) && tok.includes(s), `soft hook "${s}" in tokens + judge`);
-ok(judge.includes("chain: ['gc-groq']"), 'hook judge runs on Groq only');
+ok(judge.includes("chain: ['gem', 'cf2', 'gc-gemini']"), 'hook judge runs on Gemini → Workers AI (Groq removed)');
 ok(g2l.includes('What sounds better?') && judge.includes('What sounds better?'), 'soft guess line in sync');
 // the airport case the owner named: never 'gate is'
 const ag = J(`${TD}/tpl1b_airport_gate_cc6fbe.json`); ok(ag.hook.quote === 'The gate is change?', `airport hook quotes the real error (got "${ag.hook.quote}")`);

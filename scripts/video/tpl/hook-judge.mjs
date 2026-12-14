@@ -1,4 +1,4 @@
-// Hook truth judge for template-1b lessons (docs/VIDEO-TEMPLATES.md §9) – Groq (gpt-oss-120b) via scripts/lib/ai-pool.mjs, provider groq only.
+// Hook truth judge for template-1b lessons (docs/VIDEO-TEMPLATES.md §9) – Gemini → Workers AI via scripts/lib/ai-pool.mjs (Groq removed 14/12/2026).
 //   node scripts/video/tpl/hook-judge.mjs [--dir content/video/cine/news/tpl1b] [--ids a,b] [--force] [--dry-run] [--reviewed <file>]
 // --reviewed <file>: NO network call – verdicts come from a human/teacher-reviewed JSON
 //   {"verdicts": {"<lesson id>": {"wrong": "<learner line>", "right": "<correction>", "wrong_is_error": bool, "right_ok": bool,
@@ -68,7 +68,7 @@ async function judge(batch, byId) {
   const out = {};
   for (let i = 0; i < batch.length; i += 8) {
     const items = batch.slice(i, i + 8).map(x => item(x, byId));
-    const r = await pool.judge({ mode: 'judge', items }, { chain: ['gc-groq'] });
+    const r = await pool.judge({ mode: 'judge', items }, { chain: ['gem', 'cf2', 'gc-gemini'] });
     if (!r) { console.error('✗ Groq judge gave no answer for', items.map(x => x.k).join(',')); continue; }
     for (const it of items) if (r.out[it.k]) out[it.k] = { ...r.out[it.k], model: r.model };
   }

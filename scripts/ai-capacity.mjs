@@ -12,7 +12,6 @@ export const MEASURED = {
   'gc-cf': { keys: 70, ciCallsPerDay: 115000, keep: 0.9, vocabImgShare: 1100, model: 'gpt-oss-120b · llama-3.3-70b', note: 'GrabCast MAX 24/10: 1.500/phút, 115.000/ngày/khóa (230.000/tài khoản); xô IP generate 300/phút → ai-pool nhịp 270/phút – chung cho Groq + Cloudflare; ×90 %, trừ vocab-img' },
   jobs: { lexiconWordsPerDay: 400, explainCallsPerDay: 800, scriptsPerDay: 400, note: 'kích thước lượt hằng ngày (--n lexicon, --calls explain × 2 bộ, --max script-bank) – tăng ở workflow nếu muốn nhanh hơn' },
   cf2: { neuronsPerDay: 10000, grants: 3500, neuronsPerCall: 300, model: 'gpt-oss-120b', status: 'chờ quyền Workers AI (token tài khoản 2: 10000 Authentication error)' },
-  'gc-groq': { keys: 108, callsPerDay: 0, status: 'sống 24/10 (gpt-oss-120b) – tính chung trong hạn mức GrabCast ở dòng Cloudflare' },
 };
 const ceil = Math.ceil;
 

@@ -94,9 +94,9 @@ const AIJ = EXT ? { // phiếu chấm có trong tệp → dùng; thiếu → ai-
 // Hạn mức miễn phí theo PHÚT (Gemini 429 cả 16 khoá khi nhiều shard cùng chạy – run 44982384784: shard dừng sau 40/300) → chờ rồi thử lại
 // thay vì bỏ cả lượt; vẫn không tuyến nào sau ~15 phút = hết hạn mức ngày → dừng, lượt sau nối tiếp. Không đổi cổng/ngưỡng.
 const WAITS = (process.env.GEN_WAITS || '60,120,240,480,900').split(',').map(Number);
-// Chia hạn mức ai-pool với phiên fr/ja (điều phối 22/11): SOẠN/sửa chỉ qua Groq (groq → gc-groq), Gemini để CHẤM; mỗi lượt dùng ≤ GEM_MAX lượt gọi
+// Chia hạn mức ai-pool với phiên fr/ja (điều phối 22/11): SOẠN/sửa ưu tiên Workers AI kho CF_POOL (cf2) rồi Gemini (14/12/2026: Groq đã bỏ); mỗi lượt dùng ≤ GEM_MAX lượt gọi
 // Gemini (chia đều theo shard; mặc định 150 ≈ ½ phần còn lại sau mốc đặt lại 08:00 UTC) – hết phần → ghi lô đã nhận, lượt sau nối tiếp.
-const GEN_CHAIN = ['groq', 'gc-groq', ...(+(process.env.AI_POOL_CF2_NEURONS || 0) > 0 ? ['cf2'] : [])], // cf2 = Workers AI kho CF_POOL (30/10 gpt-oss-120b/llama-3.3): dự phòng khi Groq/Gemini cùng cầu dao 429 (run 45574279256: 6/300 từ)
+const GEN_CHAIN = [...(+(process.env.AI_POOL_CF2_NEURONS || 0) > 0 ? ['cf2'] : []), 'gem'], // cf2 = Workers AI kho CF_POOL (30/10 gpt-oss-120b/llama-3.3) trước, Gemini sau (run 45574279256: 6/300 từ khi chỉ một tuyến)
    GEM_MAX = Math.floor((+process.env.AI_GEM_MAX || 150) / SN);
 const gemUsed = () => { const by = (AI.stats ? AI.stats().by : {}) || {}; return Object.entries(by).filter(([k]) => k.startsWith('gem|')).reduce((n, [, v]) => n + v.ok + v.fail + v.bad, 0); };
 // chờ không vượt hạn giờ lượt (run 45004140024: shard bị huỷ ở 150 phút vì chờ)

@@ -6,7 +6,7 @@ import { validate } from '../target/lib.mjs';
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.error('  ✗ ' + m); } };
 const gen = fs.readFileSync('scripts/target/gen.mjs', 'utf8'), wf = fs.readFileSync('.github/workflows/target-content.yml', 'utf8');
 ok(/budget: \{ lexai: 0, cf2: \+\(process\.env\.AI_POOL_CF2_NEURONS \|\| 0\) \}/.test(gen), 'gen.mjs: cf2 lấy trần neuron từ AI_POOL_CF2_NEURONS (không cứng 0)');
-ok(/GEN_CHAIN = \['groq', 'gc-groq', \.\.\.\(\+\(process\.env\.AI_POOL_CF2_NEURONS \|\| 0\) > 0 \? \['cf2'\] : \[\]\)\]/.test(gen), 'gen.mjs: GEN_CHAIN có cf2 khi bật trần neuron');
+ok(/GEN_CHAIN = \[\.\.\.\(\+\(process\.env\.AI_POOL_CF2_NEURONS \|\| 0\) > 0 \? \['cf2'\] : \[\]\), 'gem'\]/.test(gen), 'gen.mjs: GEN_CHAIN có cf2 khi bật trần neuron');
 ok(/AI\.nextReadyMs/.test(gen) && /35 \* 60e3/.test(gen), 'gen.mjs: patient() lùi theo nextReadyMs (≤ 35 phút)');
 ok(/yield\/lượt/.test(gen) && /GITHUB_STEP_SUMMARY/.test(gen), 'gen.mjs: in yield/lượt + ghi step summary');
 ok(/!fresh\.length && poolStop[\s\S]{0,400}process\.exit\(0\)/.test(gen), 'gen.mjs: hết tuyến ai-pool → thoát 0 (không đỏ "words rỗng")');
