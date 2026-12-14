@@ -1,0 +1,566 @@
+{
+ "id": "city-s10-e08",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 8,
+ "level": "A2",
+ "title": "A Day Without Power",
+ "summary": "During a day without power, the friends plan a safe alternative together.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-d42f6cf1",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Victor": "carlos",
+  "Emma": "ama",
+  "Kit": "carlos",
+  "Leo": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Emergency Lights",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "The power is still off.",
+     "img": "c1-p01-3358948c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need a safe exit.",
+     "img": "c1-p02-d9adf1f2",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My battery can provide light.",
+     "img": "c1-p03-d9037383",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Save your battery for later.",
+     "img": "c1-p04-1a7085d1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can follow the exit light.",
+     "img": "c1-p05-228618b6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Should I carry the disk?",
+     "img": "c1-p06-3b9fdeb3",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Leave it here for safety.",
+     "img": "c1-p07-8844f962",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can help everyone.",
+     "img": "c1-p08-751c3322",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Stay together in the corridor.",
+     "img": "c1-p09-3c5c88a6",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The emergency light is working.",
+     "img": "c1-p10-39490d34",
+     "h": 720
+    },
+    {
+     "who": "Kit",
+     "text": "We should save energy.",
+     "img": "c1-p11-7e8d8fbc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's check the corridor together.",
+     "img": "c1-p12-4112b54c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "power",
+    "exit",
+    "safe",
+    "battery",
+    "light",
+    "save",
+    "carry",
+    "help",
+    "together",
+    "emergency",
+    "energy"
+   ],
+   "quiz": [
+    {
+     "q": "What is off?",
+     "options": [
+      "Rain",
+      "Music",
+      "Power"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"The power is still off.\""
+    },
+    {
+     "q": "Where is the disk?",
+     "options": [
+      "Storage tray",
+      "Garden",
+      "Lift"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Storage tray\"."
+    },
+    {
+     "q": "What works?",
+     "options": [
+      "Lift",
+      "Emergency light",
+      "Console"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"The emergency light is working.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What color is the emergency lamp?"
+   },
+   "say": {
+    "q": "Suggest saving energy.",
+    "a": [
+     "We should save energy."
+    ]
+   }
+  },
+  {
+   "title": "The Quiet Corridor",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "The lift has no power.",
+     "img": "c2-p01-45436691",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We can use the stairs.",
+     "img": "c2-p02-697d82cc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that route safe?",
+     "img": "c2-p03-a0d535fb",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, follow the emergency light.",
+     "img": "c2-p04-a1d46ef9",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I carry your bag?",
+     "img": "c2-p05-a0f8bcbf",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Thanks, but save your energy.",
+     "img": "c2-p06-3f289ad1",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My battery is not full.",
+     "img": "c2-p07-6e528f7c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should stay together.",
+     "img": "c2-p08-55254558",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The exit is downstairs.",
+     "img": "c2-p09-549ef403",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can help with light.",
+     "img": "c2-p10-90a01c75",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please carry nothing on the stairs.",
+     "img": "c2-p11-20c9621a",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Even my imaginary sandwich?",
+     "img": "c2-p12-0afa23e8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "power",
+    "safe",
+    "light",
+    "emergency",
+    "carry",
+    "save",
+    "energy",
+    "battery",
+    "together",
+    "exit",
+    "help"
+   ],
+   "quiz": [
+    {
+     "q": "Why not use the lift?",
+     "options": [
+      "No power",
+      "Too noisy",
+      "Too small"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"The lift has no power.\""
+    },
+    {
+     "q": "What does Leo carry?",
+     "options": [
+      "Chair",
+      "Bag",
+      "Disk"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"Can I carry your bag?\""
+    },
+    {
+     "q": "Where is the exit?",
+     "options": [
+      "Roof",
+      "Lift",
+      "Downstairs"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"The exit is downstairs.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "Is the battery indicator full?"
+   },
+   "say": {
+    "q": "Offer to carry a bag.",
+    "a": [
+     "Can I carry your bag?"
+    ]
+   }
+  },
+  {
+   "title": "A Place to Rest",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Everyone can rest here.",
+     "img": "c3-p01-3109a0af",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I help with anything?",
+     "img": "c3-p02-0d261b3d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Please carry this small lantern.",
+     "img": "c3-p03-fda8a290",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This light uses little energy.",
+     "img": "c3-p04-a32d72d2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can save the battery now.",
+     "img": "c3-p05-1f2adae5",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I should rest too.",
+     "img": "c3-p06-35e83f9e",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The emergency supply is ready.",
+     "img": "c3-p07-a143489b",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The exit route is safe.",
+     "img": "c3-p08-7131ceec",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we restore power soon?",
+     "img": "c3-p09-edf8c141",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The repair team is working.",
+     "img": "c3-p10-0579906a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can wait together.",
+     "img": "c3-p11-498d21cd",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My battery needs a rest.",
+     "img": "c3-p12-23eb441c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "help",
+    "carry",
+    "light",
+    "energy",
+    "battery",
+    "save",
+    "emergency",
+    "supply",
+    "exit",
+    "safe",
+    "power",
+    "together",
+    "restore"
+   ],
+   "quiz": [
+    {
+     "q": "What does Maya offer?",
+     "options": [
+      "Disk",
+      "Lantern",
+      "Umbrella"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Lantern\"."
+    },
+    {
+     "q": "What is in the cabinet?",
+     "options": [
+      "Shoes",
+      "Cups",
+      "Lanterns"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Lanterns\"."
+    },
+    {
+     "q": "What is the repair team doing?",
+     "options": [
+      "Working",
+      "Sleeping",
+      "Eating"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"The repair team is working.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What objects are inside the cabinet?"
+   },
+   "say": {
+    "q": "Offer help.",
+    "a": [
+     "Can I help with anything?"
+    ]
+   }
+  },
+  {
+   "title": "The Violet Question",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "The power is back.",
+     "img": "c4-p01-2522fa48",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I charge my battery?",
+     "img": "c4-p02-fe155c2a",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, the supply is stable.",
+     "img": "c4-p03-71671a38",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should still save energy.",
+     "img": "c4-p04-d584b702",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Thank you for your help.",
+     "img": "c4-p05-20ab1220",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "We stayed safe together.",
+     "img": "c4-p06-467fc9ea",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The emergency supply worked well.",
+     "img": "c4-p07-72218c40",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we return to the memory room?",
+     "img": "c4-p08-b8fe3075",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, follow me.",
+     "img": "c4-p09-5e1a6826",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The disk is safe.",
+     "img": "c4-p10-cfcff592",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "There is a new symbol.",
+     "img": "c4-p11-e5977447",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What makes someone human?",
+     "img": "c4-p12-bd2f86b7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "power",
+    "battery",
+    "supply",
+    "save",
+    "energy",
+    "help",
+    "safe",
+    "together",
+    "emergency",
+    "stable"
+   ],
+   "quiz": [
+    {
+     "q": "What has returned?",
+     "options": [
+      "Rain",
+      "Parcel",
+      "Power"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Power\"."
+    },
+    {
+     "q": "Where is the disk?",
+     "options": [
+      "Storage tray",
+      "Stairs",
+      "Bench"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Storage tray\"."
+    },
+    {
+     "q": "What new symbol appears?",
+     "options": [
+      "Chair",
+      "Human silhouette",
+      "Umbrella"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Human silhouette\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What is beside the violet star?"
+   },
+   "say": {
+    "q": "Ask to charge a battery.",
+    "a": [
+     "Can I charge my battery?"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "id": "city-s10-e01",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 1,
+ "level": "A1",
+ "title": "Wake Up, Kit",
+ "summary": "Kit wakes in the city of 2090, and Emma explains friendship through small, kind actions.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-8fd89d29",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Kit": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Wake Up, Kit",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This is our new room.",
+     "img": "c1-p01-a0fd0470",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look at that robot!",
+     "img": "c1-p02-295c9d65",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The robot has a light.",
+     "img": "c1-p03-1fec61d7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you start it?",
+     "img": "c1-p04-bde41172",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This button is green.",
+     "img": "c1-p05-b0f242cf",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please start the robot.",
+     "img": "c1-p06-338e1da4",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Hello! What is your name?",
+     "img": "c1-p07-07996a9f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My name is Emma.",
+     "img": "c1-p08-38157753",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My name is Kit.",
+     "img": "c1-p09-2ee21484",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you help us?",
+     "img": "c1-p10-40b32aaa",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can help.",
+     "img": "c1-p11-072b58fc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Stop! That cup is empty.",
+     "img": "c1-p12-c99ba190",
+     "h": 810
+    }
+   ],
+   "words": [
+    "room",
+    "robot",
+    "light",
+    "start",
+    "button",
+    "name",
+    "help",
+    "cup",
+    "stop",
+    "kit"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the start button?",
+     "options": [
+      "Green",
+      "Red",
+      "Blue"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"This button is green.\""
+    },
+    {
+     "q": "What is the robot called?",
+     "options": [
+      "Leo",
+      "Kit",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Kit\"."
+    },
+    {
+     "q": "What is empty?",
+     "options": [
+      "A bag",
+      "A jug",
+      "A cup"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Stop! That cup is empty.\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What color is the button?"
+   },
+   "say": {
+    "q": "Ask someone to start the robot.",
+    "a": [
+     "Can you start the robot?",
+     "Please start the robot."
+    ]
+   }
+  },
+  {
+   "title": "A Cup of Water",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "I need water.",
+     "img": "c2-p01-1777745e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The water is for us.",
+     "img": "c2-p02-fc175c1c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please put the cup here.",
+     "img": "c2-p03-075c5e7b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This cup needs water.",
+     "img": "c2-p04-3915e27c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you help me?",
+     "img": "c2-p05-650d54b0",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can help you.",
+     "img": "c2-p06-406e3af4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Stop at this line.",
+     "img": "c2-p07-802a875f",
+     "h": 720
+    },
+    {
+     "who": "Kit",
+     "text": "The water is here.",
+     "img": "c2-p08-309bec82",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you, my friend.",
+     "img": "c2-p09-93282446",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "What is a friend?",
+     "img": "c2-p10-60c0fb20",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A friend can help.",
+     "img": "c2-p11-2ccbe06a",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Is this door my friend?",
+     "img": "c2-p12-fa1e8ec5",
+     "h": 810
+    }
+   ],
+   "words": [
+    "water",
+    "cup",
+    "help",
+    "stop",
+    "friend",
+    "door"
+   ],
+   "quiz": [
+    {
+     "q": "What is in the jug?",
+     "options": [
+      "Tea",
+      "Milk",
+      "Water"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Water\"."
+    },
+    {
+     "q": "Where does Kit put the cup?",
+     "options": [
+      "On the counter",
+      "On the dock",
+      "On the floor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"On the counter\"."
+    },
+    {
+     "q": "What does Kit call a possible friend?",
+     "options": [
+      "A light",
+      "A door",
+      "A ball"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"Is this door my friend?\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What color is the cup stripe?"
+   },
+   "say": {
+    "q": "Ask for water.",
+    "a": [
+     "I need water.",
+     "Can you give me water?"
+    ]
+   }
+  },
+  {
+   "title": "What Is a Friend?",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This door is not a friend.",
+     "img": "c3-p01-12338218",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "But the door can open.",
+     "img": "c3-p02-19ab3f53",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A friend can listen.",
+     "img": "c3-p03-821065e5",
+     "h": 720
+    },
+    {
+     "who": "Kit",
+     "text": "Can you start a game?",
+     "img": "c3-p04-4c6ff0f1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please start here.",
+     "img": "c3-p05-96d582ce",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can see a light.",
+     "img": "c3-p06-34bf2da3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Stop at the blue light.",
+     "img": "c3-p07-f3473eb0",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This room is fun.",
+     "img": "c3-p08-6ade5d0b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you open the door?",
+     "img": "c3-p09-4f829dcd",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a red button.",
+     "img": "c3-p10-4a6483b7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That button is not for games.",
+     "img": "c3-p11-45ce1f52",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Why is the light red?",
+     "img": "c3-p12-987e4e5b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "door",
+    "friend",
+    "start",
+    "light",
+    "stop",
+    "room",
+    "button"
+   ],
+   "quiz": [
+    {
+     "q": "What does Kit hold?",
+     "options": [
+      "A ball",
+      "A key",
+      "A map"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A ball\"."
+    },
+    {
+     "q": "What color is the floor-game light?",
+     "options": [
+      "Red",
+      "Blue",
+      "Violet"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Stop at the blue light.\""
+    },
+    {
+     "q": "Which button is not for games?",
+     "options": [
+      "Green",
+      "Blue",
+      "Red"
+     ],
+     "answer": 2,
+     "explain": "Kit says, \"I see a red button.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What color is the wall button?"
+   },
+   "say": {
+    "q": "Ask someone to open the door.",
+    "a": [
+     "Can you open the door?",
+     "Please open the door."
+    ]
+   }
+  },
+  {
+   "title": "The Violet Star",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This room is safe.",
+     "img": "c4-p01-bcdefcd2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The door is closed now.",
+     "img": "c4-p02-a400aad7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can you help me?",
+     "img": "c4-p03-8b936e77",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please wait here.",
+     "img": "c4-p04-f11b152b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I see a blue button.",
+     "img": "c4-p05-3060b169",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you press it?",
+     "img": "c4-p06-a9af3704",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The door is open.",
+     "img": "c4-p07-08b30178",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can a robot be a friend?",
+     "img": "c4-p08-bc349522",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, you are our friend.",
+     "img": "c4-p09-6a3ed292",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I know my name.",
+     "img": "c4-p10-e4e22e76",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "What is that light?",
+     "img": "c4-p11-425c0323",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I need to go there.",
+     "img": "c4-p12-db490eee",
+     "h": 810
+    }
+   ],
+   "words": [
+    "room",
+    "door",
+    "help",
+    "button",
+    "robot",
+    "friend",
+    "name",
+    "light",
+    "press"
+   ],
+   "quiz": [
+    {
+     "q": "Which button opens the exit?",
+     "options": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "answer": 1,
+     "explain": "James says, \"I see a blue button.\""
+    },
+    {
+     "q": "Who calls Kit a friend?",
+     "options": [
+      "Emma",
+      "Nobody",
+      "Victor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Emma\"."
+    },
+    {
+     "q": "What appears on the dock?",
+     "options": [
+      "A leaf",
+      "A circle",
+      "A violet star"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A violet star\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What shape is on the dock?"
+   },
+   "say": {
+    "q": "Ask for help.",
+    "a": [
+     "Can you help me?",
+     "Please help me."
+    ]
+   }
+  }
+ ]
+}

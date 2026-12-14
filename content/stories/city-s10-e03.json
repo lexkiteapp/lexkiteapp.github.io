@@ -1,0 +1,560 @@
+{
+ "id": "city-s10-e03",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 3,
+ "level": "A1",
+ "title": "A Seat for Kit",
+ "summary": "Kit learns to include others when there is only one seat for everybody.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-d77d1c12",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Kit": "carlos",
+  "James": "carlos",
+  "Emma": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Chair Card",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "Where is this chair?",
+     "img": "c1-p01-214d923d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look near the door.",
+     "img": "c1-p02-f19dcd71",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "There is a table.",
+     "img": "c1-p03-bfa9613d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is an empty seat.",
+     "img": "c1-p04-dbdd5ecc",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I sit here?",
+     "img": "c1-p05-62dbcdcb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "You can stand or float.",
+     "img": "c1-p06-08155a7f",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I cannot stand!",
+     "img": "c1-p07-bb0d4ed7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Then float next to me.",
+     "img": "c1-p08-fd002bd9",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This chair is near you.",
+     "img": "c1-p09-ba4a022b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can share this table.",
+     "img": "c1-p10-84126a60",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Leave this seat empty.",
+     "img": "c1-p11-56da423f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Leave some space for others.",
+     "img": "c1-p12-8f3660f3",
+     "h": 810
+    }
+   ],
+   "words": [
+    "chair",
+    "near",
+    "table",
+    "seat",
+    "empty",
+    "sit",
+    "stand",
+    "next",
+    "share",
+    "space",
+    "float"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the card?",
+     "options": [
+      "A chair",
+      "A cup",
+      "A flower"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A chair\"."
+    },
+    {
+     "q": "What can Kit do?",
+     "options": [
+      "Run",
+      "Float",
+      "Walk"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Float\"."
+    },
+    {
+     "q": "What is empty?",
+     "options": [
+      "The room",
+      "The card",
+      "A seat"
+     ],
+     "answer": 2,
+     "explain": "James says, \"There is an empty seat.\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "What picture is on the card?"
+   },
+   "say": {
+    "q": "Ask if a seat is free.",
+    "a": [
+     "Is this seat free?"
+    ]
+   }
+  },
+  {
+   "title": "A Full Table",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this seat free?",
+     "img": "c2-p01-8aacbfb7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This seat is for me.",
+     "img": "c2-p02-dc88f9c4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But you do not sit.",
+     "img": "c2-p03-fbeb1d80",
+     "h": 720
+    },
+    {
+     "who": "Kit",
+     "text": "I can move my chair.",
+     "img": "c2-p04-225d6cc6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The table is full now.",
+     "img": "c2-p05-d9757bb0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can stand here.",
+     "img": "c2-p06-cfe64b87",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Please sit here.",
+     "img": "c2-p07-2ba25c5a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you, Kit.",
+     "img": "c2-p08-f6271590",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we share the table?",
+     "img": "c2-p09-1a65038c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Yes, move the tray.",
+     "img": "c2-p10-751b9176",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Now there is space.",
+     "img": "c2-p11-bebedd8c",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I am next to Emma.",
+     "img": "c2-p12-cb13ae8f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "seat",
+    "sit",
+    "chair",
+    "move",
+    "table",
+    "full",
+    "stand",
+    "share",
+    "space",
+    "next",
+    "kit",
+    "tray"
+   ],
+   "quiz": [
+    {
+     "q": "Who needs a seat?",
+     "options": [
+      "Kit",
+      "Emma",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Emma\"."
+    },
+    {
+     "q": "What does James move?",
+     "options": [
+      "A tray",
+      "A door",
+      "A card"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Yes, move the tray.\""
+    },
+    {
+     "q": "Who sits on the teal chair?",
+     "options": [
+      "Leo",
+      "Kit",
+      "Emma"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Emma\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What color is Emma’s chair?"
+   },
+   "say": {
+    "q": "Invite someone to sit.",
+    "a": [
+     "Please sit here."
+    ]
+   }
+  },
+  {
+   "title": "Room for One More",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Is the table full?",
+     "img": "c3-p01-e0879072",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is an empty chair.",
+     "img": "c3-p02-d6bd9b1f",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can we move that chair?",
+     "img": "c3-p03-51d6b140",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can move it near you.",
+     "img": "c3-p04-4668388b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Leave space by the door.",
+     "img": "c3-p05-fc15bbea",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can stand here.",
+     "img": "c3-p06-eab97114",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "You mean float, my friend.",
+     "img": "c3-p07-bcc296a4",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Please sit next to Emma.",
+     "img": "c3-p08-6ce882e5",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Now we can share.",
+     "img": "c3-p09-0e5bc487",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Put your cup here.",
+     "img": "c3-p10-0502a7cd",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The table is not full.",
+     "img": "c3-p11-e48a007e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "There is space for friends.",
+     "img": "c3-p12-5cbd14db",
+     "h": 810
+    }
+   ],
+   "words": [
+    "table",
+    "full",
+    "chair",
+    "empty",
+    "move",
+    "near",
+    "space",
+    "stand",
+    "sit",
+    "next",
+    "share",
+    "float"
+   ],
+   "quiz": [
+    {
+     "q": "Who arrives?",
+     "options": [
+      "Victor",
+      "Maya",
+      "Leo"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What must stay clear?",
+     "options": [
+      "The doorway",
+      "The card",
+      "The window"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The doorway\"."
+    },
+    {
+     "q": "What color is Leo’s cup?",
+     "options": [
+      "Pink",
+      "Blue",
+      "Green"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Blue\"."
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "Where is the spare chair?"
+   },
+   "say": {
+    "q": "Ask to move a chair.",
+    "a": [
+     "Can we move that chair?"
+    ]
+   }
+  },
+  {
+   "title": "Under the Seat",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "Look under this seat.",
+     "img": "c4-p01-535a16c6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is there a star?",
+     "img": "c4-p02-014f1534",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Yes, a violet star.",
+     "img": "c4-p03-8ed7f328",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a small light.",
+     "img": "c4-p04-c63e02be",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I move closer?",
+     "img": "c4-p05-5c55d61c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please do not move it.",
+     "img": "c4-p06-f408b5f1",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a picture.",
+     "img": "c4-p07-08bb067a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It is near the star.",
+     "img": "c4-p08-811a5b40",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The light is off now.",
+     "img": "c4-p09-888a69f3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need help from Victor.",
+     "img": "c4-p10-2eca9428",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we share this clue?",
+     "img": "c4-p11-2dc37114",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, let us find Victor.",
+     "img": "c4-p12-b8e19de1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "seat",
+    "move",
+    "near",
+    "share",
+    "clue"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the star?",
+     "options": [
+      "On a cup",
+      "Under the seat",
+      "On the door"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"Look under this seat.\""
+    },
+    {
+     "q": "What picture is beside the light?",
+     "options": [
+      "Flower",
+      "Chair",
+      "Antenna"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Antenna\"."
+    },
+    {
+     "q": "Who can help?",
+     "options": [
+      "Victor",
+      "Leo",
+      "Maya"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"We need help from Victor.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What symbol is beside the light?"
+   },
+   "say": {
+    "q": "Describe a light.",
+    "a": [
+     "There is a small light."
+    ]
+   }
+  }
+ ]
+}
