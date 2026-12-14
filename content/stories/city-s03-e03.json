@@ -1,0 +1,561 @@
+{
+ "id": "city-s03-e03",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 3,
+ "level": "A1",
+ "title": "The Missing Jacket",
+ "summary": "A missing jacket sends Emma and James asking simple questions around the hotel.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-f7dc331c",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Olivia": "ama",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Wet Bag",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this your blue jacket?",
+     "img": "c1-p01-2cd44d8f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I wear a different jacket.",
+     "img": "c1-p02-a60636db",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Here is a laundry bag.",
+     "img": "c1-p03-65021f98",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this shirt clean?",
+     "img": "c1-p04-d2228bfe",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, but this jacket is dirty.",
+     "img": "c1-p05-60b2062c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I wash it here?",
+     "img": "c1-p06-017fcf45",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "We wash clothes for guests.",
+     "img": "c1-p07-ee80541c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this white shirt dry?",
+     "img": "c1-p08-d58bf544",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, the shirt is dry.",
+     "img": "c1-p09-5153e16a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is the other bag?",
+     "img": "c1-p10-65496aee",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can find it.",
+     "img": "c1-p11-1eadb0f4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is this bag wet?",
+     "img": "c1-p12-a5d96337",
+     "h": 810
+    }
+   ],
+   "words": [
+    "jacket",
+    "blue",
+    "wear",
+    "bag",
+    "shirt",
+    "clean",
+    "dirty",
+    "wash",
+    "dry",
+    "white",
+    "find",
+    "laundry"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the jacket?",
+     "options": [
+      "Blue",
+      "Pink",
+      "White"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Is this your blue jacket?\""
+    },
+    {
+     "q": "What is on the jacket?",
+     "options": [
+      "A shoe",
+      "Jam",
+      "A key"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Jam\"."
+    },
+    {
+     "q": "What is wet?",
+     "options": [
+      "A shirt",
+      "A towel",
+      "A bag"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Why is this bag wet?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is on the wet bag?"
+   },
+   "say": {
+    "q": "Ask if a shirt is clean.",
+    "a": [
+     "Is this shirt clean?",
+     "Is the shirt clean?"
+    ]
+   }
+  },
+  {
+   "title": "The Flower Button",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "These clothes are not clean.",
+     "img": "c2-p01-ca29f118",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is a dirty shirt.",
+     "img": "c2-p02-fb0ffbc3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I wash this too?",
+     "img": "c2-p03-e18f5354",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "First, we must find the owner.",
+     "img": "c2-p04-e92f7722",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I lose things at hotels too.",
+     "img": "c2-p05-18027ddd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Do you lose your shoes too?",
+     "img": "c2-p06-d682cfa3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "No, I wear them everywhere.",
+     "img": "c2-p07-d17b6b2e",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Look at this white button.",
+     "img": "c2-p08-0343a269",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is it from the blue jacket?",
+     "img": "c2-p09-b60f5b7a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "No, the buttons are different.",
+     "img": "c2-p10-823aa512",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Here is a clean towel.",
+     "img": "c2-p11-36c85071",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who has this flower button?",
+     "img": "c2-p12-d0e7c62b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "clean",
+    "shirt",
+    "dirty",
+    "wash",
+    "find",
+    "lose",
+    "wear",
+    "white",
+    "jacket",
+    "blue"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the shirt?",
+     "options": [
+      "Juice",
+      "Tea",
+      "Milk"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Tea\"."
+    },
+    {
+     "q": "What does James lose?",
+     "options": [
+      "His shoes",
+      "His glasses",
+      "Things at hotels"
+     ],
+     "answer": 2,
+     "explain": "James says, \"I lose things at hotels too.\""
+    },
+    {
+     "q": "What shape is the loose button?",
+     "options": [
+      "Flower",
+      "Square",
+      "Star"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Who has this flower button?\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What shape is the button?"
+   },
+   "say": {
+    "q": "Ask to wash a shirt.",
+    "a": [
+     "Can I wash this shirt?",
+     "Can I wash it?"
+    ]
+   }
+  },
+  {
+   "title": "An Old Friend",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I wear buttons like that.",
+     "img": "c3-p01-b6dbd521",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this your white shirt?",
+     "img": "c3-p02-4b805037",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "No, mine is in my room.",
+     "img": "c3-p03-f5d52641",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Do you know this blue jacket?",
+     "img": "c3-p04-38e17291",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I know that flower.",
+     "img": "c3-p05-f5252b85",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Do you lose things here?",
+     "img": "c3-p06-321638a6",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Sometimes I lose my glasses.",
+     "img": "c3-p07-2083207c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here they are!",
+     "img": "c3-p08-148d2e84",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Can I find my old friend?",
+     "img": "c3-p09-e05d8dc5",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "We can wash this stain.",
+     "img": "c3-p10-48c1f4a6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we dry it here?",
+     "img": "c3-p11-14bdb7ec",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "There is another jacket like this.",
+     "img": "c3-p12-a52949d4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "wear",
+    "shirt",
+    "white",
+    "jacket",
+    "blue",
+    "lose",
+    "find",
+    "wash",
+    "dry",
+    "stain"
+   ],
+   "quiz": [
+    {
+     "q": "Who knows the flower?",
+     "options": [
+      "James",
+      "Emma",
+      "Nora"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "Where are Nora’s glasses?",
+     "options": [
+      "On her nose",
+      "In a bag",
+      "On a chair"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"On her nose\"."
+    },
+    {
+     "q": "What does Nora want to find?",
+     "options": [
+      "Her tea",
+      "Her old friend",
+      "Her shoes"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Can I find my old friend?\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What does Nora touch?"
+   },
+   "say": {
+    "q": "Ask where someone’s glasses are.",
+    "a": [
+     "Where are your glasses?",
+     "Where are the glasses?"
+    ]
+   }
+  },
+  {
+   "title": "Two Matching Jackets",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "The jacket is clean now.",
+     "img": "c4-p01-f115e68f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the other one dirty too?",
+     "img": "c4-p02-94296579",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I do not know.",
+     "img": "c4-p03-07d89cb2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I see your bag?",
+     "img": "c4-p04-9b04302a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Here is an old photo.",
+     "img": "c4-p05-3af4e6dc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "They wear the same jackets.",
+     "img": "c4-p06-fd16b0ab",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the flowers!",
+     "img": "c4-p07-f644295f",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We eat breakfast there every year.",
+     "img": "c4-p08-eb3a85da",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Is this the hotel garden?",
+     "img": "c4-p09-4fee8715",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, we have tea there.",
+     "img": "c4-p10-32643ccf",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is the other jacket?",
+     "img": "c4-p11-3a13162f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we look in the garden?",
+     "img": "c4-p12-9b806719",
+     "h": 810
+    }
+   ],
+   "words": [
+    "jacket",
+    "clean",
+    "dirty",
+    "bag",
+    "wear"
+   ],
+   "quiz": [
+    {
+     "q": "What does Nora show?",
+     "options": [
+      "A photo",
+      "A key",
+      "A plate"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A photo\"."
+    },
+    {
+     "q": "How many jackets are in the photo?",
+     "options": [
+      "Three",
+      "Two",
+      "One"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Two\"."
+    },
+    {
+     "q": "Where will they look?",
+     "options": [
+      "Kitchen",
+      "Lobby",
+      "Garden"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Can we look in the garden?\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What matches on both jackets?"
+   },
+   "say": {
+    "q": "Ask to look in the garden.",
+    "a": [
+     "Can we look in the garden?",
+     "Can I look in the garden?"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N3",
+ "batch": 5,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N3-5-n3-f1-1",
+   "ja-N3-5-n3-f2-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n3-f1",
+   "type": "medium",
+   "text": "これに似たことは映画の発声漫画においてしばしば発見されるかと思う。たとえば黒い線だけで描いた漫画の犬が妙な声をだして何か歌うとする、これが本物の犬の映像だとはなはだ困るであろうが、映画の犬だとそれがきわめて自然なことであり、その歌はほんとうに線画の犬が歌っているとしか思われない。不自然と不自然が完全に調和するのである。これも畢竟、われわれが絵の犬の声を持たない事を知っているからである。それにかかわらずわれわれの視覚からくる暗示は必然にこれが何かしら歌うべきことを要求する。そこへ響いて来る歌の声が、たとえライオンのような声であっても、それはやはりその映画の犬の歌らしくしか聞かれないであろう。映画の犬は決して犬ではないからこそこういう事が可能である。",
+   "notes": [
+    {
+     "w": "畢竟",
+     "r": "ひっきょう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "生ける人形",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2468.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 19–19 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-5-n3-f1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、線画の犬が歌っても自然に感じられるのはなぜだと述べていますか。",
+     "options": [
+      "絵の犬には声がないと、見る人がよく分かっているから",
+      "線画の犬が本物の犬にそっくりに描かれているから",
+      "歌の声が本物の犬の鳴き声に近く聞こえるから",
+      "映画を見る人が歌の内容に深く感動するから"
+     ],
+     "answer": 0,
+     "evidence": "われわれが絵の犬の声を持たない事を知っているからである",
+     "why": {
+      "en": "(1) Because we know a drawn dog has no voice, the song feels natural: 「われわれが絵の犬の声を持たない事を知っているからである」. The other options do not match the passage.",
+      "vi": "(1) Vì ta biết chú chó vẽ không có tiếng nên bài hát nghe tự nhiên: 「われわれが絵の犬の声を持たない事を知っているからである」. Các lựa chọn khác không khớp với đoạn văn.",
+      "es": "(1) Como sabemos que un perro dibujado no tiene voz, la canción resulta natural: 「われわれが絵の犬の声を持たない事を知っているからである」. Las demás opciones no coinciden con el texto.",
+      "pt": "(1) Como sabemos que um cão desenhado não tem voz, a canção parece natural: 「われわれが絵の犬の声を持たない事を知っているからである」. As outras opções não combinam com o texto.",
+      "fr": "(1) Comme nous savons qu'un chien dessiné n'a pas de voix, la chanson paraît naturelle : 「われわれが絵の犬の声を持たない事を知っているからである」. Les autres choix ne correspondent pas au texte.",
+      "de": "(1) Weil wir wissen, dass ein gezeichneter Hund keine Stimme hat, wirkt das Lied natürlich: 「われわれが絵の犬の声を持たない事を知っているからである」. Die anderen Optionen passen nicht zum Text.",
+      "id": "(1) Karena kita tahu anjing gambar tidak punya suara, nyanyiannya terasa wajar: 「われわれが絵の犬の声を持たない事を知っているからである」. Pilihan lain tidak sesuai dengan teks.",
+      "th": "(1) เพราะเรารู้ว่าสุนัขในภาพวาดไม่มีเสียง เพลงจึงฟังดูเป็นธรรมชาติ: 「われわれが絵の犬の声を持たない事を知っているからである」 ตัวเลือกอื่นไม่ตรงกับเนื้อความ",
+      "zh": "(1) 因为我们知道画出来的狗本来没有声音，所以歌声显得自然：「われわれが絵の犬の声を持たない事を知っているからである」。其他选项与原文不符。",
+      "ja": "(1) 絵の犬に声がないと私たちが知っているので、歌が自然に感じられる：「われわれが絵の犬の声を持たない事を知っているからである」。他の選択肢は本文と合いません。",
+      "ko": "(1) 그려진 개에게 목소리가 없다는 것을 우리가 알기에 노래가 자연스럽다: 「われわれが絵の犬の声を持たない事を知っているからである」. 다른 선택지는 본문과 맞지 않는다.",
+      "hi": "(1) हम जानते हैं कि चित्रित कुत्ते की आवाज़ नहीं होती, इसलिए गाना स्वाभाविक लगता है: 「われわれが絵の犬の声を持たない事を知っているからである」। अन्य विकल्प पाठ से मेल नहीं खाते।",
+      "ar": "(1) لأننا نعلم أن الكلب المرسوم لا صوت له، تبدو الأغنية طبيعية: 「われわれが絵の犬の声を持たない事を知っているからである」. الخيارات الأخرى لا تطابق النص.",
+      "ru": "(1) Мы знаем, что у нарисованной собаки нет голоса, поэтому песня кажется естественной: 「われわれが絵の犬の声を持たない事を知っているからである」. Остальные варианты не соответствуют тексту.",
+      "tr": "(1) Çizilmiş köpeğin sesi olmadığını bildiğimiz için şarkı doğal gelir: 「われわれが絵の犬の声を持たない事を知っているからである」. Diğer seçenekler metne uymuyor."
+     }
+    },
+    {
+     "id": "ja-N3-5-n3-f1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "この文章の内容と合っているものはどれですか。",
+     "options": [
+      "映画の犬の声は、本物の犬の声に似ているほど自然に聞こえる",
+      "映画の犬は、本物の犬よりも歌が上手だと思われている",
+      "映画の犬は犬ではないので、意外な声でも自然に聞こえる",
+      "絵の犬には声がないので、歌を聞いても何も感じない"
+     ],
+     "answer": 2,
+     "evidence": "映画の犬は決して犬ではないからこそこういう事が可能である",
+     "why": {
+      "en": "(3) The film dog is not a real dog, so even a lion-like voice sounds natural: 「映画の犬は決して犬ではないからこそこういう事が可能である」. The others contradict the text.",
+      "vi": "(3) Chó trong phim không phải chó thật nên giọng như sư tử cũng nghe tự nhiên: 「映画の犬は決して犬ではないからこそこういう事が可能である」. Các lựa chọn khác trái với văn bản.",
+      "es": "(3) El perro de la película no es un perro real, así que hasta una voz de león suena natural: 「映画の犬は決して犬ではないからこそこういう事が可能である」. Las otras contradicen el texto.",
+      "pt": "(3) O cão do filme não é um cão real, então até uma voz de leão soa natural: 「映画の犬は決して犬ではないからこそこういう事が可能である」. As outras contradizem o texto.",
+      "fr": "(3) Le chien du film n'est pas un vrai chien, donc même une voix de lion paraît naturelle : 「映画の犬は決して犬ではないからこそこういう事が可能である」. Les autres contredisent le texte.",
+      "de": "(3) Der Filmhund ist kein echter Hund, daher klingt selbst eine Löwenstimme natürlich: 「映画の犬は決して犬ではないからこそこういう事が可能である」. Die anderen widersprechen dem Text.",
+      "id": "(3) Anjing di film bukan anjing sungguhan, jadi suara seperti singa pun terdengar wajar: 「映画の犬は決して犬ではないからこそこういう事が可能である」. Pilihan lain bertentangan dengan teks.",
+      "th": "(3) สุนัขในภาพยนตร์ไม่ใช่สุนัขจริง แม้เสียงเหมือนสิงโตก็ฟังเป็นธรรมชาติ: 「映画の犬は決して犬ではないからこそこういう事が可能である」 ตัวเลือกอื่นขัดกับเนื้อความ",
+      "zh": "(3) 电影里的狗不是真狗，所以即使是狮子般的声音也显得自然：「映画の犬は決して犬ではないからこそこういう事が可能である」。其他选项与原文矛盾。",
+      "ja": "(3) 映画の犬は本物の犬ではないので、ライオンのような声でも自然に聞こえる：「映画の犬は決して犬ではないからこそこういう事が可能である」。他は本文と食い違います。",
+      "ko": "(3) 영화 속 개는 진짜 개가 아니므로 사자 같은 목소리도 자연스럽게 들린다: 「映画の犬は決して犬ではないからこそこういう事が可能である」. 다른 선택지는 본문과 모순된다.",
+      "hi": "(3) फ़िल्म का कुत्ता असली कुत्ता नहीं है, इसलिए शेर जैसी आवाज़ भी स्वाभाविक लगती है: 「映画の犬は決して犬ではないからこそこういう事が可能である」। अन्य विकल्प पाठ के विरुद्ध हैं।",
+      "ar": "(3) كلب الفيلم ليس كلبًا حقيقيًا، لذا يبدو حتى صوت الأسد طبيعيًا: 「映画の犬は決して犬ではないからこそこういう事が可能である」. الخيارات الأخرى تناقض النص.",
+      "ru": "(3) Киношная собака — не настоящая, поэтому даже львиный голос звучит естественно: 「映画の犬は決して犬ではないからこそこういう事が可能である」. Остальные варианты противоречат тексту.",
+      "tr": "(3) Filmdeki köpek gerçek bir köpek değildir, bu yüzden aslan sesi bile doğal gelir: 「映画の犬は決して犬ではないからこそこういう事が可能である」. Diğerleri metinle çelişir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-f2",
+   "type": "medium",
+   "text": "まず天気予報などがその一つである。これは今のところ一週間も前から予報を出す事は困難であり、またきのうの天気予報はきょうにとっては無意味であるから、どうしてもこれだけは日々に知らしてもらう必要がある。もっとも天気予報というもののほんとうの意味や価値はとかく誤解されがちであって、てんで始めから当てにしていない人がかなり多数である。そういう人は天気予報など知る必要を感じないでもあろうが、多少でも天気予報の原理に通じ、予報の適用の範囲を心得ている人にとっては、これは時にとっては非常に重宝なありがたいものである。しかしこれとても必ずしも新聞によらなくても他に報知する方法はいくらでもある。処々の交番なり電車停留所に掲示するもいいだろうし、処々に信号の旗を立てるもいいだろう。",
+   "notes": [
+    {
+     "w": "範囲",
+     "r": "はんい"
+    },
+    {
+     "w": "非常",
+     "r": "ひじょう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "一つの思考実験",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2448.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 43–43 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-5-n3-f2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が、天気予報を毎日知らせてもらう必要があると言うのは、なぜですか。",
+     "options": [
+      "一週間前から正確に予報を出すことができるから",
+      "多くの人が天気予報の価値をよく理解しているから",
+      "前日の予報と比べると天気の変化がわかるから",
+      "前の日の予報は次の日には役に立たなくなるから"
+     ],
+     "answer": 3,
+     "evidence": "きのうの天気予報はきょうにとっては無意味である",
+     "why": {
+      "en": "(4) Yesterday's forecast is useless today, so it must be given daily: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "vi": "(4) Dự báo hôm qua vô nghĩa với hôm nay nên phải được báo hằng ngày: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "es": "(4) El pronóstico de ayer no sirve hoy, así que debe informarse a diario: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "pt": "(4) A previsão de ontem não serve hoje, então deve ser divulgada diariamente: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "fr": "(4) La prévision d'hier est inutile aujourd'hui, il faut donc la diffuser chaque jour : 「きのうの天気予報はきょうにとっては無意味である」.",
+      "de": "(4) Die gestrige Vorhersage ist heute nutzlos, daher muss sie täglich mitgeteilt werden: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "id": "(4) Ramalan kemarin tidak berguna hari ini, jadi harus diberitahukan setiap hari: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "th": "(4) พยากรณ์เมื่อวานไม่มีความหมายสำหรับวันนี้ จึงต้องแจ้งทุกวัน: 「きのうの天気予報はきょうにとっては無意味である」",
+      "zh": "(4) 昨天的天气预报对今天毫无意义,所以必须每天通知:「きのうの天気予報はきょうにとっては無意味である」。",
+      "ja": "(4) 前の日の予報は次の日には役に立たないので、毎日知らせてもらう必要がある:「きのうの天気予報はきょうにとっては無意味である」。",
+      "ko": "(4) 어제의 일기예보는 오늘에는 무의미하므로 매일 알려 주어야 한다: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "hi": "(4) कल का पूर्वानुमान आज बेकार है, इसलिए रोज़ बताना ज़रूरी है: 「きのうの天気予報はきょうにとっては無意味である」।",
+      "ar": "(4) توقعات الأمس لا قيمة لها اليوم، لذا يجب إبلاغها يوميًا: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "ru": "(4) Вчерашний прогноз сегодня бесполезен, поэтому его нужно сообщать каждый день: 「きのうの天気予報はきょうにとっては無意味である」.",
+      "tr": "(4) Dünkü tahmin bugün için anlamsızdır, bu yüzden her gün bildirilmelidir: 「きのうの天気予報はきょうにとっては無意味である」."
+     }
+    },
+    {
+     "id": "ja-N3-5-n3-f2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、天気予報を新聞にのせることについて、どう考えていますか。",
+     "options": [
+      "新聞にしかのせられないので、毎日のせるべきだ",
+      "交番や停留所では、予報を正しく伝えられない",
+      "新聞以外にも知らせる方法があるので、なくてもよい",
+      "予報を当てにしない人が多いので、のせなくてよい"
+     ],
+     "answer": 2,
+     "evidence": "必ずしも新聞によらなくても他に報知する方法はいくらでもある",
+     "why": {
+      "en": "(3) Other ways to announce exist, so a newspaper is not required: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "vi": "(3) Có nhiều cách thông báo khác nên không nhất thiết phải qua báo: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "es": "(3) Hay otras formas de avisar, así que no hace falta el periódico: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "pt": "(3) Há outras formas de avisar, então o jornal não é indispensável: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "fr": "(3) Il existe d'autres moyens d'informer, le journal n'est donc pas indispensable : 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "de": "(3) Es gibt andere Wege der Bekanntgabe, die Zeitung ist nicht nötig: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "id": "(3) Ada banyak cara lain untuk memberi tahu, jadi koran tidak wajib: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "th": "(3) มีวิธีแจ้งอื่นอีกมาก จึงไม่จำเป็นต้องผ่านหนังสือพิมพ์: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」",
+      "zh": "(3) 还有很多其他通知方式,不一定非要通过报纸:「必ずしも新聞によらなくても他に報知する方法はいくらでもある」。",
+      "ja": "(3) 他にも知らせる方法が多いので、新聞でなくてもよい:「必ずしも新聞によらなくても他に報知する方法はいくらでもある」。",
+      "ko": "(3) 알리는 다른 방법이 많아 신문이 꼭 필요하지 않다: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "hi": "(3) सूचना देने के और भी कई तरीके हैं, इसलिए अख़बार ज़रूरी नहीं: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」।",
+      "ar": "(3) توجد طرق أخرى كثيرة للإبلاغ فلا حاجة إلى الصحيفة: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "ru": "(3) Есть много других способов сообщить, газета не обязательна: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」.",
+      "tr": "(3) Bildirmenin başka yolları çok, gazete şart değil: 「必ずしも新聞によらなくても他に報知する方法はいくらでもある」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-f4",
+   "type": "short",
+   "text": "しらみを取っているのだということはもちろんはじめは知らなかった。だれかから教わって始めて覚えたことである。きたない着物を引っぱっては何かしら指の先でつまみ取り、そうして口へ運んではかみつぶしている光景が、ひどく珍しく不思議なものに思われた。それがいつのぞいて見ても根気よく同じことを繰り返しているのである。ほかには何もすることがなくて、ただしらみを取るだけがこの男の一日じゅうの仕事であるかのように思われた。",
+   "notes": [
+    {
+     "w": "繰り返し",
+     "r": "くりかえし"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "蒸発皿",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2483.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 32–32 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-5-n3-f4-1",
+     "section": "read",
+     "type": "short",
+     "q": "「この男」の様子を見て、筆者はどう思いましたか。",
+     "options": [
+      "きたない着物を洗うことに、一日じゅうかけているのだと思った",
+      "だれかに教わって、しらみの取り方を覚えているのだと思った",
+      "指でつまんだものを口に入れて、食事をしているのだと思った",
+      "しらみを取ることだけが、この男の一日の仕事のようだと思った"
+     ],
+     "answer": 3,
+     "evidence": "ただしらみを取るだけがこの男の一日じゅうの仕事である",
+     "why": {
+      "en": "(4) The writer felt that picking lice was the man's whole day's work: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. The other options contradict the text.",
+      "vi": "(4) Tác giả thấy việc bắt rận như là công việc cả ngày của người đàn ông: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. Các đáp án khác trái với đoạn văn.",
+      "es": "(4) El autor sintió que quitar piojos era todo el trabajo del día del hombre: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. Las otras opciones contradicen el texto.",
+      "pt": "(4) O autor sentiu que catar piolhos era todo o trabalho do dia do homem: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. As outras opções contradizem o texto.",
+      "fr": "(4) L'auteur a senti qu'épouiller était tout le travail de la journée de l'homme : 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. Les autres choix contredisent le texte.",
+      "de": "(4) Der Autor empfand das Läusesuchen als die ganze Tagesarbeit des Mannes: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. Die anderen Optionen widersprechen dem Text.",
+      "id": "(4) Penulis merasa mencari kutu adalah seluruh pekerjaan sehari-hari pria itu: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. Pilihan lain bertentangan dengan teks.",
+      "th": "(4) ผู้เขียนรู้สึกว่าการจับเหาคืองานทั้งวันของชายผู้นี้: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」 ตัวเลือกอื่นขัดกับเนื้อหา",
+      "zh": "(4) 作者觉得捉虱子似乎就是这个男人一整天的工作：「ただしらみを取るだけがこの男の一日じゅうの仕事である」。其他选项与文章内容不符。",
+      "ja": "(4) 筆者は、しらみを取ることだけが男の一日の仕事のようだと感じた：「ただしらみを取るだけがこの男の一日じゅうの仕事である」。他の選択肢は本文と合わない。",
+      "ko": "(4) 필자는 이가 잡기만이 이 남자의 하루 일처럼 느꼈다: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. 다른 선택지는 본문과 맞지 않는다.",
+      "hi": "(4) लेखक को लगा कि जूँ पकड़ना ही इस आदमी का पूरे दिन का काम है: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」। अन्य विकल्प पाठ से मेल नहीं खाते।",
+      "ar": "(4) شعر الكاتب أن التقاط القمل هو عمل الرجل طوال اليوم: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. الخيارات الأخرى تخالف النص.",
+      "ru": "(4) Автору показалось, что ловля вшей — всё дневное занятие мужчины: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. Остальные варианты противоречат тексту.",
+      "tr": "(4) Yazar, bit ayıklamanın adamın bütün günlük işi olduğunu düşündü: 「ただしらみを取るだけがこの男の一日じゅうの仕事である」. Diğer seçenekler metinle çelişiyor."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-f5",
+   "type": "short",
+   "text": "そのテント生活中にＮ先生に安全剃刀でひげを剃ってもらったのを覚えている。それは剃刀が切れ味があまりよくなくて少し痛かったせいもあるが、それまで一度も安全剃刀というものの体験をもたなかったためにそれがたいそう珍しく新しく感じられたせいもあるらしい。その剃刀が先生のゲッチンゲン大学時代に求めた将来ものだというのでいっそう感心したものらしい。",
+   "notes": [
+    {
+     "w": "安全剃刀",
+     "r": "あんぜんかみそり"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "詩と官能",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2503.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 10–10 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-5-n3-f5-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が先生に安全剃刀でひげを剃ってもらったことを覚えているのは、どうしてですか。",
+     "options": [
+      "安全剃刀を使うのが初めてで、とても珍しく新しく感じたから",
+      "剃刀の切れ味がとてもよくて、少しも痛くなかったから",
+      "先生が剃刀の使い方を、ゲッチンゲン大学で教えてくれたから",
+      "テント生活のあいだ、先生が毎日ひげを剃ってくれたから"
+     ],
+     "answer": 0,
+     "evidence": "それまで一度も安全剃刀というものの体験をもたなかった",
+     "why": {
+      "en": "(1) It was his first experience with a safety razor, so it felt new and unusual: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "vi": "(1) Đây là lần đầu ông dùng dao cạo an toàn nên thấy mới lạ: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "es": "(1) Era su primera vez con una maquinilla de seguridad y le resultó novedoso: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "pt": "(1) Era a primeira vez com um aparelho de barbear de segurança, e achou novidade: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "fr": "(1) C'était sa première fois avec un rasoir de sûreté, ce qui lui sembla nouveau : 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "de": "(1) Es war sein erstes Mal mit einem Sicherheitsrasierer, daher wirkte es neu: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "id": "(1) Itu pertama kalinya ia memakai pisau cukur pengaman, jadi terasa baru: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "th": "(1) เป็นครั้งแรกที่ใช้มีดโกนนิรภัย จึงรู้สึกแปลกใหม่: 「それまで一度も安全剃刀というものの体験をもたなかった」",
+      "zh": "(1) 这是他第一次接触安全剃刀，觉得新奇：「それまで一度も安全剃刀というものの体験をもたなかった」。",
+      "ja": "(1) 安全剃刀を使うのが初めてで、珍しく新しく感じたからです。「それまで一度も安全剃刀というものの体験をもたなかった」と書かれています。",
+      "ko": "(1) 안전면도기를 처음 써 봐서 신기하고 새롭게 느꼈습니다: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "hi": "(1) सेफ्टी रेज़र का यह पहला अनुभव था, इसलिए नया और अनोखा लगा: 「それまで一度も安全剃刀というものの体験をもたなかった」।",
+      "ar": "(1) كانت أول تجربة له مع ماكينة الحلاقة الآمنة فبدت جديدة وغريبة: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "ru": "(1) Это был его первый опыт с безопасной бритвой, поэтому показалось новым: 「それまで一度も安全剃刀というものの体験をもたなかった」.",
+      "tr": "(1) Güvenlik usturasıyla ilk deneyimiydi, bu yüzden yeni ve ilginç geldi: 「それまで一度も安全剃刀というものの体験をもたなかった」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-f6",
+   "type": "short",
+   "text": "表面に現われたそれだけの事実を聞けば、なるほどおかしく聞こえる。しかし、その男が元来どうしてそれほどまでに猫を可愛がるようになったかという過程を考えてみる、そうすると彼の周囲の人間が、少なくも彼の目から見て、彼の人間らしい暖かい心を引出す能力を欠いていたのではないかという疑いが起る。もしそうだとすると彼は淋しい人である。",
+   "notes": [
+    {
+     "w": "淋しい",
+     "r": "さびしい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "鑢屑",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42224.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 36–36 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-5-n3-f6-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、猫をとても可愛がるこの男について、どんな人だと考えていますか。",
+     "options": [
+      "まわりの人に冷たくされても、少しも気にしない強い人",
+      "猫よりも人間のほうを大切に考える、心のやさしい人",
+      "暖かい心を引き出してくれる人が周りにいない、淋しい人",
+      "本当は猫が嫌いなのに、人前で可愛がるふりをする人"
+     ],
+     "answer": 2,
+     "evidence": "彼の人間らしい暖かい心を引出す能力を欠いていた",
+     "why": {
+      "en": "(3) The writer thinks people around him lacked the ability to draw out his warm heart: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. So he is a lonely person (淋しい人).",
+      "vi": "(3) Tác giả cho rằng người xung quanh thiếu khả năng khơi dậy tấm lòng ấm áp của ông ta: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. Vì vậy ông là người cô đơn (淋しい人).",
+      "es": "(3) El autor cree que quienes lo rodean carecían de la capacidad de despertar su calidez humana: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. Por eso es una persona solitaria (淋しい人).",
+      "pt": "(3) O autor acha que as pessoas ao redor não conseguiam despertar o seu coração caloroso: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. Por isso ele é uma pessoa solitária (淋しい人).",
+      "fr": "(3) L'auteur pense que son entourage était incapable de faire naître sa chaleur humaine : 「彼の人間らしい暖かい心を引出す能力を欠いていた」. Il est donc une personne solitaire (淋しい人).",
+      "de": "(3) Der Autor meint, dass seiner Umgebung die Fähigkeit fehlte, sein warmes Herz zu wecken: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. Also ist er ein einsamer Mensch (淋しい人).",
+      "id": "(3) Penulis menganggap orang di sekitarnya tidak mampu menggugah hati hangatnya: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. Jadi ia orang yang kesepian (淋しい人).",
+      "th": "(3) ผู้เขียนคิดว่าคนรอบตัวเขาขาดความสามารถในการดึงจิตใจอบอุ่นของเขาออกมา: 「彼の人間らしい暖かい心を引出す能力を欠いていた」 เขาจึงเป็นคนเหงา (淋しい人)",
+      "zh": "(3) 作者认为他周围的人缺乏唤起他温暖人性的能力：「彼の人間らしい暖かい心を引出す能力を欠いていた」。所以他是个寂寞的人（淋しい人）。",
+      "ja": "(3) 筆者は、周囲の人が「彼の人間らしい暖かい心を引出す能力を欠いていた」のではないかと考え、「彼は淋しい人である」と結論しています。",
+      "ko": "(3) 필자는 주변 사람들이 그의 따뜻한 마음을 끌어내는 능력이 부족했다고 봅니다: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. 그래서 그는 외로운 사람(淋しい人)입니다.",
+      "hi": "(3) लेखक मानता है कि आसपास के लोग उसके गर्मजोशी भरे दिल को जगाने में असमर्थ थे: 「彼の人間らしい暖かい心を引出す能力を欠いていた」। इसलिए वह अकेला व्यक्ति (淋しい人) है।",
+      "ar": "(3) يرى الكاتب أن من حوله افتقروا إلى القدرة على إخراج دفء قلبه: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. لذلك هو شخص وحيد (淋しい人).",
+      "ru": "(3) Автор считает, что окружающим не хватало умения пробудить его тёплое сердце: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. Значит, он одинокий человек (淋しい人).",
+      "tr": "(3) Yazar, çevresindekilerin onun sıcak kalbini ortaya çıkarma yeteneğinden yoksun olduğunu düşünür: 「彼の人間らしい暖かい心を引出す能力を欠いていた」. Bu yüzden yalnız biridir (淋しい人)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-f8",
+   "type": "short",
+   "text": "前いうような家庭であったから、別に心配もしなかった、いたずらにつまらぬことに頭を悩まして、からだを疲労させるということがなかったばかりでなく、学校の教科目その他の物についても困難、苦痛もなく、まず学生時代はのんきに暮らしたほうである。といって、友だちとやたらに交際しておもしろく遊んだというわけではなく、こちらから求めてするような事はさらにしなかった。",
+   "notes": [
+    {
+     "w": "悩まして",
+     "r": "なやまして"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "わが中学時代の勉強法",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card1695.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 20–20 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-5-n3-f8-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は自分の学生時代をどのように述べていますか。",
+     "options": [
+      "勉強のことで苦労が多く、いつも疲れていた",
+      "困ることも苦しいこともなく、のんきに過ごした",
+      "友だちと盛んに付き合い、おもしろく遊んだ",
+      "自分から進んで、友だちを作るようにしていた"
+     ],
+     "answer": 1,
+     "evidence": "まず学生時代はのんきに暮らしたほうである",
+     "why": {
+      "en": "(2) He says he spent his school days carefree: 「まず学生時代はのんきに暮らしたほうである」. He did not socialize much or struggle.",
+      "vi": "(2) Tác giả nói thời đi học sống thong thả, vô lo: 「まず学生時代はのんきに暮らしたほうである」. Ông không giao du nhiều cũng không vất vả.",
+      "es": "(2) Dice que pasó sus años de estudiante sin preocupaciones: 「まず学生時代はのんきに暮らしたほうである」. No socializó mucho ni sufrió.",
+      "pt": "(2) Ele diz que passou a vida de estudante despreocupado: 「まず学生時代はのんきに暮らしたほうである」. Não socializou muito nem sofreu.",
+      "fr": "(2) Il dit avoir vécu ses études sans souci : 「まず学生時代はのんきに暮らしたほうである」. Il n'a ni beaucoup socialisé ni peiné.",
+      "de": "(2) Er sagt, seine Schulzeit sei unbeschwert gewesen: 「まず学生時代はのんきに暮らしたほうである」. Er hatte weder viel Umgang noch Mühe.",
+      "id": "(2) Ia mengatakan masa sekolahnya dilalui santai: 「まず学生時代はのんきに暮らしたほうである」. Ia tidak banyak bergaul maupun kesulitan.",
+      "th": "(2) เขาบอกว่าชีวิตนักเรียนผ่านไปอย่างสบาย ๆ: 「まず学生時代はのんきに暮らしたほうである」 ไม่ได้คบเพื่อนมากและไม่ลำบาก",
+      "zh": "(2) 作者说学生时代过得悠闲自在：「まず学生時代はのんきに暮らしたほうである」。他既没有大量交友，也没有受苦。",
+      "ja": "(2) 学生時代は苦労なくのんきだったと述べています：「まず学生時代はのんきに暮らしたほうである」。友人づきあいは盛んではありません。",
+      "ko": "(2) 학창 시절을 걱정 없이 느긋하게 보냈다고 말합니다: 「まず学生時代はのんきに暮らしたほうである」. 친구와 많이 어울리지도, 고생하지도 않았습니다.",
+      "hi": "(2) लेखक कहता है कि उसका छात्र जीवन बेफिक्री से बीता: 「まず学生時代はのんきに暮らしたほうである」। न ज़्यादा मेलजोल था, न कष्ट।",
+      "ar": "(2) يقول إنه قضى أيام دراسته بلا هموم: 「まず学生時代はのんきに暮らしたほうである」. لم يكثر من مصاحبة الأصدقاء ولم يعانِ.",
+      "ru": "(2) Он говорит, что школьные годы прошли беззаботно: 「まず学生時代はのんきに暮らしたほうである」. Он не водил много знакомств и не мучился.",
+      "tr": "(2) Öğrencilik yıllarını kaygısız geçirdiğini söylüyor: 「まず学生時代はのんきに暮らしたほうである」. Çok arkadaşlık etmedi, zorlanmadı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-f9",
+   "type": "short",
+   "text": "今度法令が変わると他人の家へうっかり黙ってはいって来るものにはピストルを向けてぶっ放してもいいことになるという話である。これは芝生の場合とは逆の方向への推移である。もっともアフリカ内地へでも行けば、今でも、うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され、場合によると命があぶない所もあるかもしれない。",
+   "notes": [
+    {
+     "w": "拘禁",
+     "r": "こうきん"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "Liber Studiorum",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2457.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 37–37 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-5-n3-f9-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、アフリカ内地のある所について、どう言っていますか。",
+     "options": [
+      "うっかり国境に入っただけでも、すぐ捕まる所があるかもしれない",
+      "外国人が国境の近くに住むことは、法律で禁止されている",
+      "視察に来た人は、いつも地元の人の家に泊めてもらえる",
+      "国境を守る人は、ピストルを使うことを許されていない"
+     ],
+     "answer": 0,
+     "evidence": "うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され",
+     "why": {
+      "en": "(1) Even just wandering across a border to look around can get you detained at once: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "vi": "(1) Chỉ cần lỡ vào biên giới để quan sát cũng có thể bị giam ngay: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "es": "(1) Con solo cruzar la frontera por descuido para observar, te pueden detener enseguida: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "pt": "(1) Só por entrar na fronteira sem querer para observar, a pessoa pode ser presa logo: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "fr": "(1) Rien que franchir la frontière par inadvertance pour observer peut mener à une détention immédiate : 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "de": "(1) Schon wer unbedacht die Grenze betritt, um sich umzusehen, kann sofort festgenommen werden: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "id": "(1) Hanya masuk perbatasan tanpa sengaja untuk melihat-lihat bisa langsung ditahan: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "th": "(1) แค่เผลอเข้าไปในเขตชายแดนเพื่อดูลาดเลาก็อาจถูกควบคุมตัวทันที: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」",
+      "zh": "(1) 仅仅是不小心闯入国境去视察，也会立刻被拘留：「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」。",
+      "ja": "(1) 筆者は「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」と述べ、すぐ捕まる所があるかもしれないと言っています。",
+      "ko": "(1) 무심코 국경에 들어가 시찰만 해도 곧바로 구금될 수 있습니다: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "hi": "(1) बस भूल से सीमा में घुसकर मुआयना करने पर भी तुरंत हिरासत हो सकती है: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」।",
+      "ar": "(1) مجرد دخول الحدود بلا قصد للمعاينة قد يؤدي إلى الاحتجاز فورًا: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "ru": "(1) Даже случайно зайдя за границу ради осмотра, можно сразу попасть под арест: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」.",
+      "tr": "(1) Sırf dikkatsizce sınıra girip gözlem yapmak bile hemen tutuklanmaya yol açabilir: 「うっかり国境へ入り込んで視察でもしていたというだけでもすぐ拘禁され」."
+     }
+    }
+   ]
+  }
+ ]
+}

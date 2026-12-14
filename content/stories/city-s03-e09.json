@@ -1,0 +1,561 @@
+{
+ "id": "city-s03-e09",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 9,
+ "level": "B1",
+ "title": "The Faded Photograph",
+ "summary": "A faded photograph is repaired, and its story brings the hotel's past into focus.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-5d581e43",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Printer": "carlos",
+  "James": "carlos",
+  "Nora": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Damaged Picture",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could you help us restore this photograph?",
+     "img": "c1-p01-4b6d5e2b",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "Is this the original or a copy?",
+     "img": "c1-p02-1d96b676",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The original has been inside this frame for years.",
+     "img": "c1-p03-4c3477ab",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "The damage is worse near the window side.",
+     "img": "c1-p04-24abfa46",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain why the quality is so poor?",
+     "img": "c1-p05-d84aa654",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "Sunlight can damage a print over time.",
+     "img": "c1-p06-2686dd61",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have brought a larger frame for protection.",
+     "img": "c1-p07-fc027ffa",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "I can make a copy without touching the surface.",
+     "img": "c1-p08-75995c6e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "If we had another picture, we could compare them.",
+     "img": "c1-p09-a93e5e78",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "One detail is still quite clear.",
+     "img": "c1-p10-902c27b0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I recognize that design from the old jackets.",
+     "img": "c1-p11-e26f30f6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I cannot replace a detail that is completely missing.",
+     "img": "c1-p12-964a7e2e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "restore",
+    "original",
+    "copy",
+    "frame",
+    "damage",
+    "quality",
+    "print",
+    "compare",
+    "detail",
+    "design",
+    "recognize",
+    "replace"
+   ],
+   "quiz": [
+    {
+     "q": "What damaged the photograph?",
+     "options": [
+      "Sunlight",
+      "Rain",
+      "Coffee"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Sunlight\"."
+    },
+    {
+     "q": "What remains clear?",
+     "options": [
+      "A signature",
+      "A sunflower patch",
+      "A room number"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A sunflower patch\"."
+    },
+    {
+     "q": "What does Emma want restored?",
+     "options": [
+      "A jacket",
+      "A key",
+      "A face"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A face\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What shape is on the patch?"
+   },
+   "say": {
+    "q": "Ask a technician to restore a photograph.",
+    "a": [
+     "Could you restore this photograph?",
+     "Can you help me restore this picture?"
+    ]
+   }
+  },
+  {
+   "title": "A Hidden Symbol",
+   "sentences": [
+    {
+     "who": "Printer",
+     "text": "I cannot replace details that are completely missing.",
+     "img": "c2-p01-3f028bce",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please keep the original safe while you work.",
+     "img": "c2-p02-6f2f2d47",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could we compare the two versions on screen?",
+     "img": "c2-p03-be0770d3",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "The quality improves when I adjust the contrast.",
+     "img": "c2-p04-9e37ee39",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That little detail looks like a brass bell.",
+     "img": "c2-p05-bdd32f71",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It turned out that the design contains two symbols.",
+     "img": "c2-p06-776f92a5",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "I'll print a larger version of that corner.",
+     "img": "c2-p07-1895fcfe",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we replace the glass in the old frame?",
+     "img": "c2-p08-1dfefb30",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "This sleeve will prevent further damage during your journey.",
+     "img": "c2-p09-04c5d709",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I hope Nora will recognize the bell.",
+     "img": "c2-p10-c14f7eeb",
+     "h": 810
+    },
+    {
+     "who": "Printer",
+     "text": "The new print is ready now.",
+     "img": "c2-p11-4c554a2a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, there's another shape behind the bell.",
+     "img": "c2-p12-efe14071",
+     "h": 810
+    }
+   ],
+   "words": [
+    "replace",
+    "original",
+    "compare",
+    "quality",
+    "detail",
+    "design",
+    "print",
+    "frame",
+    "damage",
+    "recognize"
+   ],
+   "quiz": [
+    {
+     "q": "What cannot be recovered?",
+     "options": [
+      "The flower",
+      "Completely missing details",
+      "The frame"
+     ],
+     "answer": 1,
+     "explain": "Printer says, \"I cannot replace details that are completely missing.\""
+    },
+    {
+     "q": "What does the technician enlarge?",
+     "options": [
+      "A hotel receipt",
+      "A bus ticket",
+      "A corner of the photo"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A corner of the photo\"."
+    },
+    {
+     "q": "What is behind the bell?",
+     "options": [
+      "A key shape",
+      "A cup",
+      "A chair"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A key shape\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What shape is behind the bell?"
+   },
+   "say": {
+    "q": "Ask to compare two versions.",
+    "a": [
+     "Could we compare these two versions?",
+     "Can I compare the original and the copy?"
+    ]
+   }
+  },
+  {
+   "title": "Nora Remembers",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Did you manage to restore our old picture?",
+     "img": "c3-p01-cc98313f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We made a copy, but the face is still faded.",
+     "img": "c3-p02-9590ac00",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The quality is much better than I expected.",
+     "img": "c3-p03-f61904c5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you recognize the key behind the bell?",
+     "img": "c3-p04-bb358b2f",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That was the club's special design for new guests.",
+     "img": "c3-p05-ea6b3f2f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we compare it with the flower on your jacket?",
+     "img": "c3-p06-3fc78b90",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The smallest detail brings back the happiest memories.",
+     "img": "c3-p07-11a6b031",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have asked you about the bell earlier.",
+     "img": "c3-p08-b170ae7d",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We used it to welcome every new member.",
+     "img": "c3-p09-b87324dd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Will Victor attend our next meeting?",
+     "img": "c3-p10-efbef162",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "He knows more about this club than I do.",
+     "img": "c3-p11-5f66afd0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here he comes, carrying something very familiar.",
+     "img": "c3-p12-fefdb79e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "restore",
+    "copy",
+    "quality",
+    "recognize",
+    "design",
+    "compare",
+    "detail",
+    "fade"
+   ],
+   "quiz": [
+    {
+     "q": "Who remembers the club design?",
+     "options": [
+      "The printer",
+      "Olivia",
+      "Nora"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "What was the bell used for?",
+     "options": [
+      "Welcoming members",
+      "Ordering breakfast",
+      "Closing the garden"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Welcoming members\"."
+    },
+    {
+     "q": "Who arrives with a jacket?",
+     "options": [
+      "The printer",
+      "Victor",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is Victor carrying?"
+   },
+   "say": {
+    "q": "Ask about a past tradition.",
+    "a": [
+     "What did you use the bell for?",
+     "How did you welcome new members?"
+    ]
+   }
+  },
+  {
+   "title": "Victor’s Old Key",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Where did you get that copy of our picture?",
+     "img": "c4-p01-a298632b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The technician improved the quality of the club emblem.",
+     "img": "c4-p02-92b65a17",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I recognize this design from many years ago.",
+     "img": "c4-p03-45cfee3b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Why does the emblem include a key?",
+     "img": "c4-p04-f0a764ca",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Every new member received a symbolic room key.",
+     "img": "c4-p05-26d5d07d",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I thought the damage to your key was permanent.",
+     "img": "c4-p06-6e0aee63",
+     "h": 658
+    },
+    {
+     "who": "Victor",
+     "text": "I had someone restore it for a special occasion.",
+     "img": "c4-p07-f2ab5ede",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Does this have anything to do with our reservation?",
+     "img": "c4-p08-4bc83fa3",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "There is something I need to show you upstairs.",
+     "img": "c4-p09-c632c819",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Should we invite Olivia to come with us?",
+     "img": "c4-p10-edf35099",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, she should see what happened to the booking.",
+     "img": "c4-p11-d5c2cf65",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is our room key inside your old folder?",
+     "img": "c4-p12-aafcadf6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "copy",
+    "quality",
+    "design",
+    "recognize",
+    "damage",
+    "restore"
+   ],
+   "quiz": [
+    {
+     "q": "What does Victor reveal?",
+     "options": [
+      "A brass key",
+      "A cake",
+      "A ticket"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A brass key\"."
+    },
+    {
+     "q": "Who should join them?",
+     "options": [
+      "The printer",
+      "Olivia",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Should we invite Olivia to come with us?\""
+    },
+    {
+     "q": "What is inside the folder?",
+     "options": [
+      "A flower",
+      "A receipt",
+      "A matching hotel key card"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A matching hotel key card\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is visible inside the folder?"
+   },
+   "say": {
+    "q": "Ask about a booking problem politely.",
+    "a": [
+     "Could you explain what happened to our booking?",
+     "Can you tell us why our reservation was duplicated?"
+    ]
+   }
+  }
+ ]
+}

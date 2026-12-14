@@ -19,7 +19,7 @@ const { App, UI } = w, $ = s => w.document.querySelector(s), $$ = s => [...w.doc
 ok(L15.every(l => App.ptGx[l] === `packs/tl/pt/drill/gx-${l}.js` && App.ptPx[l] === `packs/tl/pt/px-${l}.js` && fs.existsSync(path.join(WEB, App.ptGx[l])) && fs.existsSync(path.join(WEB, App.ptPx[l]))) && Object.keys(App.ptGx).length === 15 && Object.keys(App.ptPx).length === 15, 'App.ptGx/ptPx: 15 ngôn ngữ, gói có thật trong web/packs/tl/pt');
 const bun = fs.readFileSync(path.join(WEB, 'js/bundles.js'), 'utf8'), study = fs.readFileSync(path.join(WEB, 'js/study.js'), 'utf8');
 ok(/ptpr: \['packs\/tl\/pt\/drill\/dr\.js'\]/.test(bun) && /ptpx: \['packs\/tl\/pt\/px\.js'\]/.test(bun), 'bundle ptpr/ptpx trỏ web/packs (không thêm byte cpack)');
-ok(/\n {4}pt: \{[^\n]*App\.espr\(q\.get\('lv'\), q\.get\('p'\), 'pt'\)/.test(study) && /\n {4}ptp: \{[^\n]*App\.espron\(q\.get\('tp'\), q\.get\('m'\), 'pt'\)/.test(study), 'study.js: MODES.pt → espr(…, pt), MODES.ptp → espron(…, pt)');
+ok(/\n {4}pt: \{[^\n]*espTL\('pt'\)/.test(study) && /\n {4}ptp: \{[^\n]*App\.espron\(q\.get\('tp'\), q\.get\('m'\), 'pt'\)/.test(study), 'study.js: MODES.pt → espr(…, pt), MODES.ptp → espron(…, pt)');
 
 const loaded = []; App.loadScript = async src => { loaded.push(src); w.eval(fs.readFileSync(path.join(WEB, src), 'utf8')); };
 const spoken = [], accents = [], rewards = []; UI.tts = (t, a) => { spoken.push(t); accents.push(a); }; App.reward = async d => { rewards.push(d); };

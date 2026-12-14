@@ -41,6 +41,8 @@ Tệp đã đặt không bao giờ dời; Worker dò mọi kho nên URL không �
 ## 2c0. Bộ kho ngoài theo khoá (01→13/12/2026, size-guard đỏ: cây 616,5 MB > 600)
 - Cây tăng ~9 MB/ngày (516,9 MB 2/12 → 616,5 MB 13/12: extension/app/cpack, web/cinema/bg, content/target/ko…). Dời tệp KHÔNG chạy ở runtime sang `lexkiteapp/lexkite-native-snapshots` (`assets/<bộ>/`): `cinema-bg` (web/cinema/bg, 13,4 MB) · `stitch-v3` (brand/stitch/v3, 12,6 MB).
 - Khoá `infra/offrepo.lock.json` (commit + số tệp + sha256 danh sách tệp). `node scripts/media/offrepo.mjs pull|check|push [bộ]`; thư mục gitignore. Gate `cinema-bg.mjs` và workflow stitch-quality-qc tải trước khi chấm – tải lỗi/lệch sha256 = ĐỎ (không bỏ qua). Kho ngoài là bản sao off-site (docs/BACKUP.md).
+- Lô 3 – §2c1 (13/12): `extension/app` (3011 tệp, ~60 MB) là BẢN SINH của web/ (build-extension.sh) → gỡ khỏi git (`/extension/app/` gitignore). Bản dựng thử từ main 4199d630: 3011 tệp, 0 khác biệt so với bản đã commit. Dựng lúc dùng: `npm ci` (regen-generated, PR/GEN_REGEN), ext-e2e/cws-publish/cws-media/store-shots tự `bash scripts/build-extension.sh`; local: chạy lệnh đó. Bot gen-sync/audio/i18n/wordlists/vocab-img… thôi commit thư mục này. `ext-sync` (build-extension.sh --check): thư mục không có → chỉ kiểm dựng thử; có (đã dựng) → so từng sha với bản dựng mới. ext-e2e lọc theo nguồn web/js/*.
+
 - Lô 2 (13/12): `stitch-v2-png` (brand/stitch/v2/**/*.png, 102 ảnh ~8,7 MB; bộ có `ext` chỉ dời đuôi đó, HTML/JSON giữ ở repo chính); workflow stitch-refs-qc tải trước khi chấm. Ảnh Stitch mới: nhập vào thư mục → `node scripts/media/offrepo.mjs push stitch-v2-png` → commit lock.
 - Đo sau dời: xem số trong PR; nếu cây vẫn > 585 MB → lô kế (review-queue 4,4 MB, teacher nhân đôi ở extension/app ~7 MB, brand/stitch/v2 png 8,3 MB).
 
@@ -84,7 +86,7 @@ Thay thế ít rủi ro hơn: repo mới từ ảnh chụp cây (không lịch s
 ## 7. Cảnh báo kho media (rà 11/12/2026) – chưa dời
 - GitHub khuyến nghị ≤ 1 GB/kho Pages: **lexkite-media ≈ 1,8 GB, lexkite-media-2 ≈ 2,3 GB** đã vượt (media-4 ≈ 0,2 GB). Chỉ là khuyến nghị; đừng thêm tệp lớn vào m1/m2, mở kho mới trước khi dời.
 - Rà cây tệp m1/m2/m4: không thấy khoá/bí mật; mỗi khoá deploy ghi chỉ thuộc một kho. Nhánh `main` **chưa** chặn force-push/xoá (miễn phí cho repo public, chờ chủ cho phép).
-- Ảnh gốc (release nháp `city-s01-originals`, `city-s02-originals`, `city-s04-originals`, `city-s06-originals`, `vimg-muse-originals`) chép sang Hugging Face private `originals/<tag>/` (`offsite-sync`, không bao giờ xoá; hạn mức private miễn phí 100 GB).
+- Ảnh gốc (release nháp `city-s01-originals`, `city-s02-originals`, `city-s03-originals`, `city-s04-originals`, `city-s06-originals`, `city-s07-originals`, `city-s08-originals`, `city-s09-originals`, `vimg-muse-originals`, `vimg-chatgpt-originals`) chép sang Hugging Face private `originals/<tag>/` (`offsite-sync`, không bao giờ xoá; hạn mức private miễn phí 100 GB).
 
 ## 2c. Hình khẩu hình 44 âm IPA (13/12/2026)
 - Gốc 1024 px (PNG, ~40 MB) + prompt: `lexkiteapp/lexkite-native-snapshots/pron-mouth/` (ipa-01…44.png; đánh số theo prompt: aʊ=16, əʊ=17, h=35, tʃ=36, dʒ=37 – khác thứ tự `cpack/pron/sounds.js`, tra theo id ở `MOUTH_NN` trong `web/js/pron.js`).

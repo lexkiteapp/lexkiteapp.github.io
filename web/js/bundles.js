@@ -37,9 +37,12 @@
     city: ['cpack/stories/comic.js'], // 🏙️ truyện tranh LexKite City – nạp trong stories/ui.js khi cờ city bật (docs/specs/lexkite-city.md)
     city1: ['cpack/stories/city.js'], // dữ liệu từng seri, chỉ tải seri đang mở
     city2: ['cpack/stories/city-s02.js'],
+    city3: ['cpack/stories/city-s03.js'],
     city4: ['cpack/stories/city-s04.js'],
     city6: ['cpack/stories/city-s06.js'],
     city7: ['cpack/stories/city-s07.js'],
+    city8: ['cpack/stories/city-s08.js'],
+    city9: ['cpack/stories/city-s09.js'],
     handoff: ['js/lib/qr.js', 'js/handoff.js'], // 📲 chuyển dữ liệu bằng mã QR, không cần đăng nhập (mã hóa trên máy)
     roleplay: ['js/i18n/en/rpbasic.js', 'js/roleplay/data-everyday.js', 'js/roleplay/data-a.js', 'js/roleplay/data-b.js', 'cpack/roleplay/data-lot1.js', 'cpack/roleplay/data-lot2.js', 'js/roleplay.js'], // Roleplay: 6 tình huống hằng ngày A1–A2 + 10 kịch bản công sở
     say: ['js/i18n/en/v2.js', 'js/i18n/en/say.js', 'js/i18n/en/share.js', 'js/st/v2/runtime.js', 'js/st/v2/shell.js', 'js/st/v2/say-front.js', 'js/st/v2/say-back.js', 'js/say.js'], // 🗣️ Say it like a native: thẻ phản xạ 2 mặt, khung Stitch v2 say-front/back (docs/SAY-NATIVE.md)
@@ -138,6 +141,9 @@
     calles: ['cpack/es/cl.js'],
     callfr: ['cpack/fr/cl.js'], // 24 cuộc gọi AI tiếng Pháp A1–C1 (french-course.md W4; js/call.js chọn theo tl)
     callpt: ['packs/tl/pt/cl.js'], // cuộc gọi pt-BR, ngoài cpack
+    storyfi: ['packs/tl/fi/st.js'], // truyện ngắn fi
+    storyzh: ['packs/tl/zh/st.js'], // truyện ngắn zh (cùng pipeline storyfr)
+    storypt: ['packs/tl/pt/st.js'], // truyện ngắn pt-BR (cùng pipeline storyfr)
     storyfr: ['packs/tl/fr/st.js'], // truyện ngắn fr (docs/specs/target-stories.md; scripts/target/stories-pack.mjs) – nạp khi mở #/lesson/go?story=fr-…
     jakana: ['packs/tl/ja/kana-ui.js'], // bài chữ cái hiragana/katakana (japanese-course.md W1a; dữ liệu nét App.jaKana), ngoài cpack
     japr: ['packs/tl/ja/drill/dr.js'], // câu hỏi luyện tiếng Nhật (js/espr.js TLC.ja; japanese-course.md W2b), ngoài cpack
@@ -151,6 +157,8 @@
     koday: ['packs/tl/ko/drill/dy.js', 'cpack/es-app/day-ui.js'],
     kopr: ['packs/tl/ko/drill/dr.js'],
     callko: ['packs/tl/ko/cl.js'],
+    zhpr: ['packs/tl/zh/drill/dr.js'], // câu điền từ zh (js/espr.js TLC.zh; chinese-course.md), ngoài cpack
+    fipr: ['packs/tl/fi/drill/dr.js'], // câu điền từ fi (js/espr.js TLC.fi; finnish-course.md), ngoài cpack
     lvideo: ['js/i18n/en/lvideo.js', 'js/lib/video-rank.js', 'js/lesson-video.js'], // 🎬 Video bài học (thẻ từ, ngữ pháp, ngày học) – docs/VIDEO-SCALE-PLAN.md §10
     vimg: ['js/vocab-img.js'], // 🖼️ Ảnh minh họa theo nghĩa – CHỈ tải khi cờ vocab_img bật (App.vimgReady), khung app +0
     wordcard: ['js/wordcard.js'], // 🧠 Khối "Hiểu sâu" của thẻ từ (mẹo nhớ · lỗi sai/đúng · dùng khi thi · họ từ)

@@ -168,9 +168,9 @@ fs.writeFileSync(path.join(work, 'web/app/index.html'), 'x\n'); fs.writeFileSync
 git(work, 'config', 'user.name', 't'); git(work, 'config', 'user.email', 't@t');
 const sh = spawnSync('bash', ['-e', '-c', script.join('\n')], { cwd: work, encoding: 'utf8', env: { ...process.env, PUSH_MAIN_SLEEP: '0' } });
 ok(sh.status === 0, `i18n: bước lưu phải đẩy được (rc ${sh.status}) ${sh.stderr.slice(-300)}`);
-const pushed = (p) => execFileSync('git', ['--git-dir', origin, 'show', 'main:' + p]).toString();
+const pushed = (p) => execFileSync('git', ['--git-dir', origin, 'show', 'main:' + p], { stdio: ['ignore', 'pipe', 'pipe'] }).toString();
 ok(sh.status === 0 && pushed('web/js/i18n/vi/tools.js') === 'tools 2\n' && pushed('web/js/i18n/vi.js') === 'core 2\n' && pushed('README') === 'r2\n', 'i18n: nhóm tải lười được commit + giữ lượt đẩy khác');
-ok(sh.status === 0 && pushed('extension/app/js/i18n/vi/tools.js') === 'tools 2\n', 'i18n: bản dịch mới được chép sang add-on trong cùng commit (ext-sync)');
+ok(sh.status === 0 && (() => { try { pushed('extension/app/js/i18n/vi/tools.js'); return false; } catch { return true; } })(), 'i18n: extension/app là bản sinh KHÔNG commit (docs/STORAGE.md §2c1) – bước lưu không đẩy nó');
 try { fs.rmSync(tmp, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 }); } catch { /* dọn dẹp tạm: bỏ qua */ }
 
 // --- không chạy lại lượt đã bị thay thế (25/10: 2 lượt word-audio cũ bị "Re-run" với code cũ)

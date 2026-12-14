@@ -1,0 +1,558 @@
+{
+ "id": "city-s09-e02",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 2,
+ "level": "A1",
+ "title": "The Dry Fountain",
+ "summary": "A dry fountain waits for the right words, and a simple request for water brings it back to life.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-8e3bc420",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Fountain",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This fountain is dry.",
+     "img": "c1-p01-b52ed7b0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is no water.",
+     "img": "c1-p02-ff4d3073",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look! An empty cup.",
+     "img": "c1-p03-3b3b4e29",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the cup clean?",
+     "img": "c1-p04-e54b0eda",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, it is clean.",
+     "img": "c1-p05-a5960dc1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need water.",
+     "img": "c1-p06-5cf5b6a3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you bring the map?",
+     "img": "c1-p07-eeccf6ad",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a stream here.",
+     "img": "c1-p08-ba89b810",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we drink there?",
+     "img": "c1-p09-d818a859",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "No, drink from our bottle.",
+     "img": "c1-p10-9ef7eee8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My bottle is full.",
+     "img": "c1-p11-4432717b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's find the stream.",
+     "img": "c1-p12-96dbc323",
+     "h": 810
+    }
+   ],
+   "words": [
+    "fountain",
+    "dry",
+    "water",
+    "cup",
+    "empty",
+    "clean",
+    "bring",
+    "stream",
+    "drink",
+    "full"
+   ],
+   "quiz": [
+    {
+     "q": "What is dry?",
+     "options": [
+      "A boat",
+      "A fountain",
+      "A tree"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"This fountain is dry.\""
+    },
+    {
+     "q": "What color is the cup?",
+     "options": [
+      "Blue",
+      "Red",
+      "Green"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Blue\"."
+    },
+    {
+     "q": "What shows the stream?",
+     "options": [
+      "A shoe",
+      "A key",
+      "A map"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A map\"."
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What color is the cup?"
+   },
+   "say": {
+    "q": "Ask for water.",
+    "a": [
+     "Can I have some water?"
+    ]
+   }
+  },
+  {
+   "title": "A Little Water",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "The stream is very small.",
+     "img": "c2-p01-972684ff",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the clean channel.",
+     "img": "c2-p02-d332930f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The water can flow here.",
+     "img": "c2-p03-d55e0f69",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But this channel is dry.",
+     "img": "c2-p04-ea368bd2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can I have the cup?",
+     "img": "c2-p05-e098a34c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please give me your bottle first.",
+     "img": "c2-p06-1c83ac05",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Now the cup is full.",
+     "img": "c2-p07-cb5d3609",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Bring it to the fountain.",
+     "img": "c2-p08-1a425747",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can bring it slowly.",
+     "img": "c2-p09-d9e8a4ca",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Don't drink that water.",
+     "img": "c2-p10-96b2bcce",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can drink from my bottle.",
+     "img": "c2-p11-c8695f42",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Good. The fountain is this way.",
+     "img": "c2-p12-a766021f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "stream",
+    "clean",
+    "water",
+    "flow",
+    "dry",
+    "cup",
+    "give",
+    "full",
+    "fountain",
+    "bring",
+    "drink",
+    "channel"
+   ],
+   "quiz": [
+    {
+     "q": "What blocks the channel?",
+     "options": [
+      "A wooden gate",
+      "A boat",
+      "A bag"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A wooden gate\"."
+    },
+    {
+     "q": "What does James fill?",
+     "options": [
+      "A shoe",
+      "A cup",
+      "A hat"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A cup\"."
+    },
+    {
+     "q": "What is safe to drink here?",
+     "options": [
+      "Stream water",
+      "Fountain water",
+      "Their bottled water"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Their bottled water\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What blocks the channel?"
+   },
+   "say": {
+    "q": "Ask for the cup politely.",
+    "a": [
+     "Can I have the cup?"
+    ]
+   }
+  },
+  {
+   "title": "The Second Sentence",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The fountain is still empty.",
+     "img": "c3-p01-20dce5ad",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please give me some space.",
+     "img": "c3-p02-6b753b82",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you fill the fountain?",
+     "img": "c3-p03-7f623973",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This cup is too small.",
+     "img": "c3-p04-1ce462f5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need a new word.",
+     "img": "c3-p05-6f4101ff",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Water!",
+     "img": "c3-p06-ed808edf",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Say a full sentence.",
+     "img": "c3-p07-875d53d1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I have some water, please?",
+     "img": "c3-p08-b492f43d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look! The water can flow!",
+     "img": "c3-p09-de3a2d94",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The fountain is not dry now.",
+     "img": "c3-p10-a677a463",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Give me the map, please.",
+     "img": "c3-p11-8ee8d421",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The second sign is gold.",
+     "img": "c3-p12-a48f5065",
+     "h": 810
+    }
+   ],
+   "words": [
+    "fountain",
+    "empty",
+    "give",
+    "cup",
+    "water",
+    "full",
+    "flow",
+    "dry"
+   ],
+   "quiz": [
+    {
+     "q": "What fails at first?",
+     "options": [
+      "A full request",
+      "A single word",
+      "A map"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A single word\"."
+    },
+    {
+     "q": "What starts flowing?",
+     "options": [
+      "Sand",
+      "Leaves",
+      "Water"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Water\"."
+    },
+    {
+     "q": "What color is the second sign?",
+     "options": [
+      "Gold",
+      "Blue",
+      "Pink"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The second sign is gold.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Which symbol glows?"
+   },
+   "say": {
+    "q": "Make a polite request for water.",
+    "a": [
+     "Can I have some water, please?"
+    ]
+   }
+  },
+  {
+   "title": "The Next Path",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The fountain is full now.",
+     "img": "c4-p01-eb71a3f2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "My cup is empty again.",
+     "img": "c4-p02-f7a1e548",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please bring the cup here.",
+     "img": "c4-p03-4b7dd91e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can leave it clean.",
+     "img": "c4-p04-1d89fc72",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let the water flow.",
+     "img": "c4-p05-e865689d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you see the door?",
+     "img": "c4-p06-e94949b1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a path behind it.",
+     "img": "c4-p07-2782d7d8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The map shows a bridge.",
+     "img": "c4-p08-0a5b6e4b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need to go there.",
+     "img": "c4-p09-4c174cad",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I have a sandwich?",
+     "img": "c4-p10-09b31b96",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please give me half.",
+     "img": "c4-p11-d7ee9090",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Listen! Is that my voice?",
+     "img": "c4-p12-3f55b18a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "fountain",
+    "full",
+    "cup",
+    "empty",
+    "bring",
+    "clean",
+    "water",
+    "flow",
+    "give",
+    "path"
+   ],
+   "quiz": [
+    {
+     "q": "Where do they leave the cup?",
+     "options": [
+      "On a boat",
+      "In a bag",
+      "On a shelf"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"On a shelf\"."
+    },
+    {
+     "q": "What is next on the map?",
+     "options": [
+      "A bridge",
+      "A house",
+      "A shop"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The map shows a bridge.\""
+    },
+    {
+     "q": "What does James hear?",
+     "options": [
+      "A bell",
+      "His own voice",
+      "A dog"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"His own voice\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is the next pictogram?"
+   },
+   "say": {
+    "q": "Ask someone to share food.",
+    "a": [
+     "Please give me half."
+    ]
+   }
+  }
+ ]
+}

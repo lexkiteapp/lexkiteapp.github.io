@@ -1,0 +1,545 @@
+{
+ "id": "city-s08-e10",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 10,
+ "level": "B1",
+ "title": "The Yellow Folder",
+ "summary": "A yellow folder reveals a team exercise that shows what Emma can do.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-033d994f",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Helen": "ama",
+  "Maya": "ama",
+  "Leo": "carlos",
+  "Ruth": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Folder Opens",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I have brought my notebook, as requested.",
+     "img": "c1-p01-7d911996",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Before we begin, what do you expect?",
+     "img": "c1-p02-a66705eb",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I thought it might contain a rejection letter.",
+     "img": "c1-p03-3bd95b04",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "It actually contains a practical exercise.",
+     "img": "c1-p04-5803984e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That is a rather unexpected challenge.",
+     "img": "c1-p05-d8b03e27",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Your objective is to welcome a new employee.",
+     "img": "c1-p06-8d1be650",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could you clarify the objective before we start?",
+     "img": "c1-p07-265c044f",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "We need a simple guide and a welcoming workspace.",
+     "img": "c1-p08-97b417df",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can contribute ideas from our earlier task.",
+     "img": "c1-p09-b090c5b3",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "You will collaborate with Maya and Leo.",
+     "img": "c1-p10-ba0641f4",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Our priority is making newcomers feel comfortable.",
+     "img": "c1-p11-26f54897",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "At least this exercise contains no sandwiches.",
+     "img": "c1-p12-528ac49c",
+     "h": 720
+    }
+   ],
+   "words": [
+    "exercise",
+    "challenge",
+    "objective",
+    "contribute",
+    "priority",
+    "rejection"
+   ],
+   "quiz": [
+    {
+     "q": "What is inside the folder?",
+     "options": [
+      "A rejection letter",
+      "A practical exercise",
+      "A sandwich"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"It actually contains a practical exercise.\""
+    },
+    {
+     "q": "What is the objective?",
+     "options": [
+      "Welcome a new employee",
+      "Sell a desk",
+      "Repair a printer"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Your objective is to welcome a new employee.\""
+    },
+    {
+     "q": "Who will work with Emma?",
+     "options": [
+      "James and Ruth",
+      "Ben and Helen",
+      "Maya and Leo"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"You will collaborate with Maya and Leo.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What pictogram is in the folder?"
+   },
+   "say": {
+    "q": "Say this in English: Could you clarify the objective before we start?",
+    "a": [
+     "Could you clarify the objective before we start?"
+    ]
+   }
+  },
+  {
+   "title": "A Plan for Monday",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "What is our first priority?",
+     "img": "c2-p01-68265c03",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's identify what a newcomer needs first.",
+     "img": "c2-p02-583b94bc",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "We should allocate time for a short tour.",
+     "img": "c2-p03-f9584994",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I can contribute a map of the office.",
+     "img": "c2-p04-822b929a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We could adapt the map for different needs.",
+     "img": "c2-p05-269b454a",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Let's collaborate on a clear welcome guide.",
+     "img": "c2-p06-a670011b",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "How should we allocate the remaining time?",
+     "img": "c2-p07-0f316eba",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Our priority should be the essential information.",
+     "img": "c2-p08-c241b2ac",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "We can identify the emergency contact together.",
+     "img": "c2-p09-49156052",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I have an unexpected problem with this map.",
+     "img": "c2-p10-cac432eb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can adapt it by turning it around.",
+     "img": "c2-p11-a213822f",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That is my most practical contribution today.",
+     "img": "c2-p12-ce5e7287",
+     "h": 720
+    }
+   ],
+   "words": [
+    "priority",
+    "identify",
+    "allocate",
+    "contribute",
+    "adapt"
+   ],
+   "quiz": [
+    {
+     "q": "What does Leo contribute?",
+     "options": [
+      "A map",
+      "A mug",
+      "A phone"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"I can contribute a map of the office.\""
+    },
+    {
+     "q": "What is wrong with the map?",
+     "options": [
+      "It is torn",
+      "It is upside down",
+      "It is missing"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"It is upside down\"."
+    },
+    {
+     "q": "What information is a priority?",
+     "options": [
+      "Lunch prices",
+      "Holiday photos",
+      "Essential contacts"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Essential contacts\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What is wrong with the map?"
+   },
+   "say": {
+    "q": "Say this in English: We should allocate time for a short tour.",
+    "a": [
+     "We should allocate time for a short tour."
+    ]
+   }
+  },
+  {
+   "title": "The Trial Run",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "How will you check the welcome guide?",
+     "img": "c3-p01-2798942f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We could ask someone to follow the instructions.",
+     "img": "c3-p02-ded7b67f",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "I can contribute by acting as a newcomer.",
+     "img": "c3-p03-68a9ca62",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Our objective is to help you find your desk.",
+     "img": "c3-p04-25fcb65a",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "I cannot identify which entrance to use.",
+     "img": "c3-p05-b8415376",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should adapt the guide to show the correct entrance.",
+     "img": "c3-p06-f8cb0048",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "That makes the instructions much clearer.",
+     "img": "c3-p07-1fe04946",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Now evaluate whether the change solves the problem.",
+     "img": "c3-p08-95306203",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "I can find the desk without asking again.",
+     "img": "c3-p09-1bfa7336",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We should allocate space for useful contact information.",
+     "img": "c3-p10-957f0312",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "You have handled the challenge with care.",
+     "img": "c3-p11-762c9445",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We learned more because we chose to collaborate.",
+     "img": "c3-p12-d87dee8f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "evaluate",
+    "contribute",
+    "objective",
+    "identify",
+    "adapt",
+    "allocate",
+    "challenge"
+   ],
+   "quiz": [
+    {
+     "q": "Who acts as a newcomer?",
+     "options": [
+      "Maya",
+      "Ruth",
+      "Helen"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Ruth\"."
+    },
+    {
+     "q": "What symbol marks the entrance?",
+     "options": [
+      "A blue circle",
+      "A red star",
+      "A yellow triangle"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A blue circle\"."
+    },
+    {
+     "q": "What can Ruth find after the change?",
+     "options": [
+      "A printer",
+      "A sandwich",
+      "Her desk"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Our objective is to help you find your desk.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What symbol marks the entrance?"
+   },
+   "say": {
+    "q": "Say this in English: We could ask someone to follow the instructions.",
+    "a": [
+     "We could ask someone to follow the instructions."
+    ]
+   }
+  },
+  {
+   "title": "The Decision",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Let's evaluate the exercise against our original objective.",
+     "img": "c4-p01-89ce6156",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We met the challenge by testing our guide with Ruth.",
+     "img": "c4-p02-a3ab2a8f",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "You managed an unexpected difficulty without blaming anyone.",
+     "img": "c4-p03-4989406e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate the opportunity to learn from the team.",
+     "img": "c4-p04-740d22ca",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Your approach shows genuine potential for this role.",
+     "img": "c4-p05-8cd800d5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Does that mean I have passed the final exercise?",
+     "img": "c4-p06-d4c1ffa3",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "We will discuss the result before making a decision.",
+     "img": "c4-p07-fe428caf",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I understand that the decision takes time.",
+     "img": "c4-p08-07a88048",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "We expect to make a decision tomorrow.",
+     "img": "c4-p09-b203e5d6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I hope my potential is clearer than my first email.",
+     "img": "c4-p10-b2be525a",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Your potential is certainly not limited to sandwiches.",
+     "img": "c4-p11-37f4090d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Then I will keep my phone close tomorrow.",
+     "img": "c4-p12-8d5540cf",
+     "h": 720
+    }
+   ],
+   "words": [
+    "exercise",
+    "objective",
+    "evaluate",
+    "challenge",
+    "potential",
+    "decision"
+   ],
+   "quiz": [
+    {
+     "q": "What did the team test?",
+     "options": [
+      "A printer",
+      "A welcome guide",
+      "A phone"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A welcome guide\"."
+    },
+    {
+     "q": "When is the decision expected?",
+     "options": [
+      "Tomorrow",
+      "Next month",
+      "Yesterday"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"We expect to make a decision tomorrow.\""
+    },
+    {
+     "q": "What will Emma keep close?",
+     "options": [
+      "The folder",
+      "The map",
+      "Her phone"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Then I will keep my phone close tomorrow.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is Emma holding?"
+   },
+   "say": {
+    "q": "Say this in English: I appreciate the opportunity to learn from the team.",
+    "a": [
+     "I appreciate the opportunity to learn from the team."
+    ]
+   }
+  }
+ ]
+}

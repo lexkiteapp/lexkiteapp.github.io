@@ -769,21 +769,21 @@
     },
     {
      "k": "điểm ngữ pháp A1–B2",
-     "have": 180,
+     "have": 188,
      "std": 165,
      "w": 10,
      "future": true
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 1200,
+     "have": 1260,
      "std": 495,
      "w": 15,
      "future": true
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 200,
+     "have": 210,
      "std": 150,
      "w": 10,
      "future": true
@@ -950,7 +950,7 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 840,
+     "have": 1670,
      "std": 495,
      "w": 15,
      "future": true
@@ -1282,8 +1282,8 @@
   },
   "parity:ko": {
    "name": "Ngang EN ko",
-   "score": 52,
-   "coverage": 52,
+   "score": 53.7,
+   "coverage": 53.7,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1296,21 +1296,21 @@
     },
     {
      "k": "điểm ngữ pháp A1–C2",
-     "have": 200,
+     "have": 210,
      "std": 230,
      "w": 8,
      "future": false
     },
     {
      "k": "bài tập ngữ pháp (10/điểm)",
-     "have": 1200,
+     "have": 1260,
      "std": 2300,
      "w": 15,
      "future": false
     },
     {
      "k": "giải thích ngữ pháp sâu (≥ 400 ký tự)",
-     "have": 200,
+     "have": 210,
      "std": 230,
      "w": 12,
      "future": true
@@ -1345,14 +1345,14 @@
     },
     {
      "k": "mục Can-do A1–C2",
-     "have": 200,
+     "have": 210,
      "std": 230,
      "w": 5,
      "future": false
     },
     {
      "k": "bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0)",
-     "have": 200,
+     "have": 210,
      "std": 230,
      "w": 0,
      "future": true
@@ -1448,7 +1448,7 @@
   },
   "parity": {
    "name": "Đích ngang tiếng Anh",
-   "score": 60.7,
+   "score": 61,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

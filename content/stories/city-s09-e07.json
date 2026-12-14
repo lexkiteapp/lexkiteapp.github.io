@@ -1,0 +1,543 @@
+{
+ "id": "city-s09-e07",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 7,
+ "level": "A2",
+ "title": "The Wind Tower",
+ "summary": "Two routes lead around the wind tower, and Emma and James compare them before they choose.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-25ebe6cd",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Two Ways Around",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The wind is strong here.",
+     "img": "c1-p01-0d704f17",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That tower has a large orange flag.",
+     "img": "c1-p02-08921893",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Which route is shorter?",
+     "img": "c1-p03-554bdfdc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The upper route is shorter than this one.",
+     "img": "c1-p04-0f128abe",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "But the lower route looks wider.",
+     "img": "c1-p05-79a5e993",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should compare both paths.",
+     "img": "c1-p06-4f436a0f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The upper path is steep.",
+     "img": "c1-p07-d962ba12",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The lower path looks sheltered.",
+     "img": "c1-p08-1230ae9c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we check the upper path first?",
+     "img": "c1-p09-5b65d97c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Yes, but the wind feels stronger.",
+     "img": "c1-p10-ff9b4a8d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's stay close to the wall.",
+     "img": "c1-p11-3fd6ebcd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The tower is closer than it looks.",
+     "img": "c1-p12-20fc5ec4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "wind",
+    "tower",
+    "flag",
+    "route",
+    "compare",
+    "upper",
+    "steep",
+    "shelter"
+   ],
+   "quiz": [
+    {
+     "q": "What colour is the flag?",
+     "options": [
+      "Orange",
+      "Blue",
+      "Pink"
+     ],
+     "answer": 0,
+     "explain": "James says, \"That tower has a large orange flag.\""
+    },
+    {
+     "q": "Which path looks wider?",
+     "options": [
+      "Upper",
+      "Lower",
+      "Neither"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"But the lower route looks wider.\""
+    },
+    {
+     "q": "What do they check first?",
+     "options": [
+      "The harbour",
+      "The garden",
+      "The upper path"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"The upper path is steep.\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "What colour is the flag?"
+   },
+   "say": {
+    "q": "Compare the two paths.",
+    "a": [
+     "The lower path looks wider."
+    ]
+   }
+  },
+  {
+   "title": "The Windy Slope",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "This slope is steeper than I expected.",
+     "img": "c2-p01-f29bda17",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The wind is stronger up here.",
+     "img": "c2-p02-eb40c960",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My map is difficult to hold.",
+     "img": "c2-p03-f5dd0504",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The wall is too low here.",
+     "img": "c2-p04-bad5ccbc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the shorter route really better?",
+     "img": "c2-p05-953fe167",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Not if it is less safe.",
+     "img": "c2-p06-e79eeb21",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Even my sandwich wants to fly.",
+     "img": "c2-p07-1d2b1865",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Put it away before lunch escapes.",
+     "img": "c2-p08-b24d9ac3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The slope gets even steeper ahead.",
+     "img": "c2-p09-2ab52b67",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can choose a safer route.",
+     "img": "c2-p10-e9e37d5b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Good idea, let's go back.",
+     "img": "c2-p11-b55a294a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should compare the lower path now.",
+     "img": "c2-p12-3bca0cba",
+     "h": 810
+    }
+   ],
+   "words": [
+    "slope",
+    "wind",
+    "route",
+    "choose",
+    "compare"
+   ],
+   "quiz": [
+    {
+     "q": "What is difficult to hold?",
+     "options": [
+      "A lantern",
+      "A map",
+      "A cup"
+     ],
+     "answer": 1,
+     "explain": "James says, \"My map is difficult to hold.\""
+    },
+    {
+     "q": "What does James joke about?",
+     "options": [
+      "A boat",
+      "A compass",
+      "A sandwich"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A sandwich\"."
+    },
+    {
+     "q": "Why do they turn back?",
+     "options": [
+      "The path is exposed and steep",
+      "They lost the map",
+      "The tower vanished"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The path is exposed and steep\"."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What is James holding?"
+   },
+   "say": {
+    "q": "Explain why the exposed path is difficult.",
+    "a": [
+     "The wind is stronger up here."
+    ]
+   }
+  },
+  {
+   "title": "Behind the Wall",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This path is much wider.",
+     "img": "c3-p01-876fc6d0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The wall makes it more sheltered.",
+     "img": "c3-p02-b9ea2ea4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The wind is weaker here.",
+     "img": "c3-p03-97352317",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The slope is gentler too.",
+     "img": "c3-p04-ecdccaca",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It is longer but easier.",
+     "img": "c3-p05-1913a792",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I feel safer behind this wall.",
+     "img": "c3-p06-61683423",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look, another orange flag!",
+     "img": "c3-p07-e3cc20ce",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The flag is moving less here.",
+     "img": "c3-p08-1a387d28",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can compare the flags.",
+     "img": "c3-p09-07d06156",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The wider path is better for us.",
+     "img": "c3-p10-d9795ada",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's choose this sheltered route.",
+     "img": "c3-p11-dca6ad03",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A longer walk can be easier.",
+     "img": "c3-p12-cf9051eb",
+     "h": 810
+    }
+   ],
+   "words": [
+    "wind",
+    "slope",
+    "flag",
+    "compare",
+    "route",
+    "choose",
+    "shelter"
+   ],
+   "quiz": [
+    {
+     "q": "What blocks the wind?",
+     "options": [
+      "A wall",
+      "A boat",
+      "A tree root"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A wall\"."
+    },
+    {
+     "q": "Which path is longer?",
+     "options": [
+      "Upper",
+      "Lower",
+      "Neither"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Lower\"."
+    },
+    {
+     "q": "What moves less here?",
+     "options": [
+      "A map",
+      "A door",
+      "A flag"
+     ],
+     "answer": 2,
+     "explain": "James says, \"The flag is moving less here.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What is beside the tower base?"
+   },
+   "say": {
+    "q": "Compare the sheltered path.",
+    "a": [
+     "It is longer but easier."
+    ]
+   }
+  },
+  {
+   "title": "The Choice",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Here is another speaker by the gate.",
+     "img": "c4-p01-e567dfb2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps we must explain our choice.",
+     "img": "c4-p02-c75cc144",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The lower route is longer but safer.",
+     "img": "c4-p03-41296612",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It is sheltered, so walking is easier.",
+     "img": "c4-p04-27ee600e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The green light is on!",
+     "img": "c4-p05-b44725e6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We made a better choice together.",
+     "img": "c4-p06-7f956ec9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The gate is opening towards the sea.",
+     "img": "c4-p07-866281a0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look, a harbour below the tower.",
+     "img": "c4-p08-18da31eb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a small boat down there.",
+     "img": "c4-p09-fdd8a379",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "But the harbour path is blocked.",
+     "img": "c4-p10-d5641752",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need a plan to reach it.",
+     "img": "c4-p11-68e9c4a8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's choose our next steps carefully.",
+     "img": "c4-p12-2f8187c4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "route",
+    "tower",
+    "choose",
+    "harbour",
+    "shelter"
+   ],
+   "quiz": [
+    {
+     "q": "What do they explain?",
+     "options": [
+      "Their route choice",
+      "Their lunch",
+      "Their names"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Their route choice\"."
+    },
+    {
+     "q": "What colour is the indicator?",
+     "options": [
+      "Orange",
+      "Green",
+      "Pink"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Green\"."
+    },
+    {
+     "q": "What blocks the next path?",
+     "options": [
+      "A tree",
+      "A fountain",
+      "A barrier"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A barrier\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What is moored in the cove?"
+   },
+   "say": {
+    "q": "Explain your choice of route.",
+    "a": [
+     "The lower route is longer but safer."
+    ]
+   }
+  }
+ ]
+}

@@ -7,13 +7,35 @@ let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); proces
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
 
 // ---- 1) Nội dung ----
-const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04', 'city-s06': 'city-s06', 'city-s07': 'city-s07' }, KEYS = { city_s02: undefined, city_s04: '1', city_s06: '1', city_s07: '1' }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
-const WAIT = { 'city-s02': [2, 4, 6] }; // tập còn chờ ảnh đúng – seri đó PHẢI tắt; đủ 12 tập mới được xoá khỏi đây
+const PACK = {
+  'city-s01': 'city',
+  'city-s02': 'city-s02',
+  'city-s03': 'city-s03',
+  'city-s04': 'city-s04',
+  'city-s06': 'city-s06',
+  'city-s07': 'city-s07',
+  'city-s08': 'city-s08',
+  'city-s09': 'city-s09',
+}, KEYS = {
+  city_s02: '1',
+  city_s03: '1',
+  city_s04: '1',
+  city_s06: '1',
+  city_s07: '1',
+  city_s08: '1',
+  city_s09: '1',
+}; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
+const WAIT = {
+  'city-s02': [2, 4, 6],
+}; // tập còn chờ ảnh đúng – seri đó PHẢI tắt, TRỪ khi nằm trong PARTIAL (owner duyệt bật khi chưa đủ 12); đủ 12 tập mới được xoá khỏi đây
+const PARTIAL = {
+  'city-s02': 'owner duyệt 14/12/2026: bật 9/12 tập, tập 2, 4, 6 chưa có ảnh nên chưa có trong app (không có tập nào thiếu ảnh)',
+}; // chỉ cho bật khi MỌI tập đang có đều đủ ảnh (check-media) và các tập thiếu vẫn nằm trong WAIT
 const all = fs.readdirSync(new URL('../../content/stories/', import.meta.url)).filter(f => /^city-/.test(f)).map(f => JSON.parse(rd('content/stories/' + f)));
 ok([...new Set(all.map(x => x.series))].sort().join() === Object.keys(PACK).join() && all.every(x => x.id.startsWith(x.series + '-e')), 'mỗi seri có gói riêng đã khai');
 const c = {}; c.self = c; vm.createContext(c); vm.runInContext(rd('web/cpack/stories/lib.js'), c);
 for (const [se, f] of Object.entries(PACK)) {
-const src = all.filter(x => x.series === se); const nos = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(i => !(WAIT[se] || []).includes(i)); ok(src.length === nos.length, `${se}: đủ ${nos.length} tập`); ok(!WAIT[se] || ('city_' + se.slice(5) in KEYS && !DEFAULTS['city_' + se.slice(5)]), se + ': chưa đủ 12 tập → không được bật');
+const src = all.filter(x => x.series === se); const nos = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(i => !(WAIT[se] || []).includes(i)); ok(src.length === nos.length, `${se}: đủ ${nos.length} tập`); ok(!WAIT[se] || ('city_' + se.slice(5) in KEYS && (!DEFAULTS['city_' + se.slice(5)] || PARTIAL[se])), se + ': chưa đủ 12 tập → không được bật (trừ PARTIAL)');
 const before = (c.STORIES_CITY || []).length; vm.runInContext(rd(`web/cpack/stories/${f}.js`), c); const CITY = c.STORIES_CITY.slice(before); ok(before === all.filter(x => x.series < se).length, 'nạp gói seri sau không đè seri trước');
 ok(CITY.map(x => x.no).join() === nos.join() && !c.STORIES_LIB.some(x => x.kind === 'comic'), se + ': gói đúng thứ tự tập, lib.js (Truyện & podcast) không mang truyện tranh');
 ok(src.map(x => x.level).join() === nos.map(i => ['A1', 'A2', 'B1'][Math.floor((i - 1) / 4)]).join(), 'cấp tăng dần A1 → B1');
@@ -117,6 +139,9 @@ for (const [cfg, ls, on] of [[{ city: '1', city_s04: '1', city_kill: '1' }, { 'l
   const A = await app({ hash: '#/stories', cfg: { city: '1', city_s04: '1' } }); await A.go(); ok(/24/.test(A.$('.cm-entry').textContent), 'lối vào đếm đủ tập hai seri');
   await A.go('#/stories/city'); ok(A.$$('.cm-ses [role=radio]').length === 2 && A.$('.cm-ses [aria-checked="true"]').textContent === 'The Last Envelope' && A.log.need.join() === 'city,city1', 'hai seri: nút chọn, mở S01 trước, chưa tải S04');
   { const B = await app({ hash: '#/stories/city-s02-e01/0/0', cfg: { city: '1', city_s02: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s02/e01/c1-p01-') && B.log.need.join() === 'city,city2', 'S02: công tắc riêng, chỉ tải gói S02'); const D = await app({ hash: '#/stories/city-s02-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S02'); }
+  { const B = await app({ hash: '#/stories/city-s03-e01/0/0', cfg: { city: '1', city_s03: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s03/e01/c1-p01-') && B.log.need.join() === 'city,city3', 'S03: công tắc riêng, chỉ tải gói S03'); const D = await app({ hash: '#/stories/city-s03-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S03'); }
+  { const B = await app({ hash: '#/stories/city-s08-e01/0/0', cfg: { city: '1', city_s08: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s08/e01/c1-p01-') && B.log.need.join() === 'city,city8', 'S08: công tắc riêng, chỉ tải gói S08'); const D = await app({ hash: '#/stories/city-s08-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S08'); }
+  { const B = await app({ hash: '#/stories/city-s09-e01/0/0', cfg: { city: '1', city_s09: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s09/e01/c1-p01-') && B.log.need.join() === 'city,city9', 'S09: công tắc riêng, chỉ tải gói S09'); const D = await app({ hash: '#/stories/city-s09-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S09'); }
   { const B = await app({ hash: '#/stories/city-s06-e02/0/0', cfg: { city: '1', city_s06: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s06/e02/c1-p01-') && B.log.need.join() === 'city,city6', 'S06: công tắc riêng, chỉ tải gói S06'); const D = await app({ hash: '#/stories/city-s06-e02/0/0', cfg: { city: '1', city_s06: '0' } }); await D.go(); ok(!D.$('#cmStage'), 'tắt S06 (city_s06=0) thì link sâu không mở'); }
   { const B = await app({ hash: '#/stories/city-s07-e02/0/0', cfg: { city: '1', city_s07: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s07/e02/c1-p01-') && B.log.need.join() === 'city,city7', 'S07: công tắc riêng, chỉ tải gói S07'); const D = await app({ hash: '#/stories/city-s07-e02/0/0', cfg: { city: '1', city_s07: '0' } }); await D.go(); ok(!D.$('#cmStage'), 'tắt S07 (city_s07=0) thì link sâu không mở'); }
   A.$('.cm-ses [data-s="s04"]').click(); ok(A.w.location.hash === '#/stories/city/s04', 'bấm chọn seri → đổi địa chỉ'); await A.go();

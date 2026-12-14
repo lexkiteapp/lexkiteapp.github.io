@@ -3,6 +3,9 @@
 # Giấy phép: chỉ engine cho dùng thương mại (docs/TTS-BENCH.md §Giấy phép). Ma trận ≤ 6 job song song → chừa ≥ 16 runner (docs/CI-RUNNERS.md).
 name: TTS bench (giọng tự nhiên)
 on:
+  push:   # TẠM (gỡ trước khi gộp)
+    branches: [tts-v3-1016]
+    paths: ['scripts/tts-bench/**', 'scripts/audio-v3/**', '.github/workflows/tts-bench.yml']
   workflow_dispatch:
     inputs:
       engines: { description: 'Danh sách engine (cách nhau dấu phẩy)', default: 'kokoro,piper,kitten,styletts2,chatterbox,melo,pocket,chatterbox-clone' }

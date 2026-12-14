@@ -39,6 +39,8 @@ data class LItem(
     val pairs: List<MatchPair>? = null, val free: Boolean? = null, val who: String? = null, val radio: Boolean? = null,
     /** lpic: part of speech per option (UI looks up the image word#pos) · match: pics = right column shows images (mpic) */
     val ipos: Map<String, String>? = null, val pics: Boolean? = null,
+    /** story line / question gloss in the learner's language ('' when none) – web engine.storyItems `gl` */
+    val gl: String? = null,
 ) {
     /** Hard = the learner must produce the answer (web HARD). */
     val hard get() = type == "build" || type == "tr" || type == "type" || (type == "say" && spoke != true) || (type == "pic" && choice != true)
@@ -58,6 +60,8 @@ object LessonEngine {
     private fun JsonObject.truthy(k: String) = Js.truthy(this[k])
     private fun JsonObject.arr(k: String): List<JsonElement> = (this[k] as? JsonArray) ?: emptyList()
     private fun JsonElement?.obj(): JsonObject? = this as? JsonObject
+    /** web: o[k] ? (o[k][lang] || o[k].en || '') : '' */
+    private fun gloss(o: JsonObject, k: String, lang: String): String { val m = o[k].obj() ?: return ""; return ((m[lang]?.takeIf { Js.truthy(it) } ?: m["en"]) as? JsonPrimitive)?.content ?: "" }
     private fun num(e: JsonElement?) = Js.num(e)
     private fun srs(c: JsonObject): JsonObject? = c["srs"].obj()
     private fun jsRound(x: Double) = floor(x + 0.5)
@@ -378,7 +382,7 @@ object LessonEngine {
         val lines = st.arr("lines").map { it as JsonObject }
         val words = LinkedHashSet<String>().also { set -> lines.forEach { l -> toks(l.s("en")).forEach { set.add(it.lowercase()) } } }.toList()
         lines.forEachIndexed { i, l ->
-            out.add(LItem(++id, "line", "#story", null, retry = 0, free = true, who = l.s("who"), sent = l.s("en"), radio = st.s("kind") == "radio"))
+            out.add(LItem(++id, "line", "#story", null, retry = 0, free = true, who = l.s("who"), sent = l.s("en"), radio = st.s("kind") == "radio", gl = gloss(l, "gl", lang)))
             st.arr("checks").map { it as JsonObject }.filter { num(it["at"]) == i.toDouble() }.forEach { c ->
                 val base = LItem(++id, "", "#story", null, retry = 0)
                 when (c.s("type")) {
@@ -387,7 +391,7 @@ object LessonEngine {
                         val extra = (c["extra"] as? JsonArray)?.map { (it as JsonPrimitive).content } ?: shuffle(words.filter { w -> t.none { it.lowercase() == w } }, r).take(2)
                         out.add(base.copy(type = "build", sent = ln.s("en"), who = ln.s("who"), answer = t.joinToString(" "), tiles = shuffle(t + extra, r)))
                     }
-                    "q" -> { val opts = c.arr("options").map { (it as JsonPrimitive).content }; out.add(base.copy(type = "q", prompt = c.s("q"), answer = opts[num(c["answer"]).toInt()], why = c.s("why"), options = if (c.truthy("keep")) opts else shuffle(opts, r))) }
+                    "q" -> { val opts = c.arr("options").map { (it as JsonPrimitive).content }; out.add(base.copy(type = "q", prompt = c.s("q"), gl = gloss(c, "qGl", lang), answer = opts[num(c["answer"]).toInt()], why = c.s("why"), options = if (c.truthy("keep")) opts else shuffle(opts, r))) }
                     "match" -> out.add(base.copy(type = "match", pairs = c.arr("pairs").map { p -> val po = p as JsonObject; val m = po["m"].obj(); MatchPair(po.s("en"), (m?.get(lang)?.takeIf { Js.truthy(it) } ?: m?.get("en")).let { e -> (e as? JsonPrimitive)?.content ?: "" }) }))
                 }
             }

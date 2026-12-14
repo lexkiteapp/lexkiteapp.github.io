@@ -12,6 +12,9 @@ on:
   push:
     branches: [main]
     paths: ['native/ios/**', 'native/shared/**', 'native/snapshots.lock.json', 'scripts/native/pull-baselines.mjs', 'scripts/native/ios-*', 'scripts/native/pick-sim.py', 'scripts/native/xctest.sh', 'scripts/native/gen.mjs', '.github/workflows/native-ios.yml', 'mobile/ios/App/App/GoogleService-Info.plist', 'web/js/ota-key.js']
+  # 13/12: mỗi đêm 1 lượt trên main – commit máy `[skip ci]` (gen-sync, Xưởng nội dung đêm) đổi native/** KHÔNG kích push/PR nên iOS lệch vector/nội dung suốt 1 ngày mà không ai thấy (grammar quiz 12→17, story gl, tab Part rỗng → 4 test XCTest đỏ). Đỏ ở đây = có việc cho main-red.
+  schedule:
+    - cron: '20 21 * * *'
   workflow_dispatch:
     inputs:
       record: { description: 'Ghi lại ảnh snapshot chuẩn (khi đổi giao diện có chủ đích)', type: boolean, default: false }
@@ -60,6 +63,8 @@ jobs:
         with: { node-version: 22 }
       - name: Tải ảnh chuẩn snapshot từ kho ngoài (native/snapshots.lock.json – không nằm trong repo chính)
         run: node scripts/native/pull-baselines.mjs
+      - name: Dựng extension/app + gói dịch (bản sinh không còn trong git từ #4065)
+        run: node scripts/ci/regen-generated.mjs
       - name: Một nguồn – file sinh khớp nguồn web (tokens, chuỗi 15 ngôn ngữ, khung, vector chấm điểm)
         run: node scripts/native/gen.mjs --check
       - name: Test LexkiteKit (chuẩn + snapshot)

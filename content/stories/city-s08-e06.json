@@ -1,0 +1,548 @@
+{
+ "id": "city-s08-e06",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 6,
+ "level": "A2",
+ "title": "A Difficult Question",
+ "summary": "A difficult question makes Emma admit a mistake honestly and explain what she learned.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-d3f4dff5",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Helen": "ama",
+  "Emma": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Sandwich Problem",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Please explain your mistake.",
+     "img": "c1-p01-21e2c267",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I used the office printer.",
+     "img": "c1-p02-aff91efb",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "How many copies did the printer make?",
+     "img": "c1-p03-4890f45d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I wanted one copy, not twenty.",
+     "img": "c1-p04-00c01b21",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Did you check the settings?",
+     "img": "c1-p05-79995901",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "No. That was my first mistake.",
+     "img": "c1-p06-995415cf",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Please explain what happened next.",
+     "img": "c1-p07-0e067e46",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The printer kept making sandwiches.",
+     "img": "c1-p08-775d8ab9",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "A paper lunch for everyone!",
+     "img": "c1-p09-df2922f3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I had to fix the problem.",
+     "img": "c1-p10-9d2b78aa",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Thank you for being honest.",
+     "img": "c1-p11-3cd5bfcd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Being honest was my first lesson.",
+     "img": "c1-p12-f6117730",
+     "h": 720
+    }
+   ],
+   "words": [
+    "mistake",
+    "explain",
+    "printer",
+    "copy",
+    "check",
+    "fix",
+    "honest",
+    "lesson"
+   ],
+   "quiz": [
+    {
+     "q": "What did Emma print?",
+     "options": [
+      "A map",
+      "A sandwich photo",
+      "A flower"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A sandwich photo\"."
+    },
+    {
+     "q": "How many copies did she want?",
+     "options": [
+      "One",
+      "Twenty",
+      "Ten"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"One\"."
+    },
+    {
+     "q": "What did Helen appreciate?",
+     "options": [
+      "Speed",
+      "Silence",
+      "Honesty"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Honesty\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "How many fingers does Emma raise?"
+   },
+   "say": {
+    "q": "Say this in English: Thank you for being honest.",
+    "a": [
+     "Thank you for being honest."
+    ]
+   }
+  },
+  {
+   "title": "Taking Responsibility",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Did you apologize to your team?",
+     "img": "c2-p01-60a2056b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, I had to apologize.",
+     "img": "c2-p02-f73c9447",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Did you take responsibility?",
+     "img": "c2-p03-b663ebef",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I took responsibility for my mistake.",
+     "img": "c2-p04-6a326c94",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "How did you fix it?",
+     "img": "c2-p05-856c121b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I stopped the printer immediately.",
+     "img": "c2-p06-b8f5eef1",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "What happened to each copy?",
+     "img": "c2-p07-b88e36af",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I used each copy for notes.",
+     "img": "c2-p08-a736e629",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "That was a useful lesson.",
+     "img": "c2-p09-edc1e521",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I learned to check before printing.",
+     "img": "c2-p10-652b7d4e",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "How can you prevent another mistake?",
+     "img": "c2-p11-4bb0bf94",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I check the preview first.",
+     "img": "c2-p12-fef57170",
+     "h": 720
+    }
+   ],
+   "words": [
+    "apologize",
+    "responsibility",
+    "mistake",
+    "fix",
+    "printer",
+    "copy",
+    "lesson",
+    "check",
+    "prevent",
+    "preview"
+   ],
+   "quiz": [
+    {
+     "q": "What did Emma do first?",
+     "options": [
+      "Hide the paper",
+      "Stop the printer",
+      "Leave"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Stop the printer\"."
+    },
+    {
+     "q": "How did she reuse the paper?",
+     "options": [
+      "For notes",
+      "For food",
+      "For tickets"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"For notes\"."
+    },
+    {
+     "q": "What should she check first?",
+     "options": [
+      "The door",
+      "The clock",
+      "The preview"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I check the preview first.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is on the back of the photograph?"
+   },
+   "say": {
+    "q": "Say this in English: I learned to check before printing.",
+    "a": [
+     "I learned to check before printing."
+    ]
+   }
+  },
+  {
+   "title": "A Small Test",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Let's see how you prevent errors.",
+     "img": "c3-p01-605ec0cd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can explain my steps.",
+     "img": "c3-p02-6f554c4b",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Please make one copy of this picture.",
+     "img": "c3-p03-3eb2867f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "First, I check the picture.",
+     "img": "c3-p04-17530282",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "What else should you check?",
+     "img": "c3-p05-25d73a51",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I check the number of copies.",
+     "img": "c3-p06-6e953650",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Good. That helps prevent waste.",
+     "img": "c3-p07-36fca78b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can improve my routine.",
+     "img": "c3-p08-644dc9b9",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Now let's see the result.",
+     "img": "c3-p09-4c8fc339",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "One flower, not twenty sandwiches!",
+     "img": "c3-p10-3ec614ff",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "You know how to fix problems.",
+     "img": "c3-p11-818e3e7b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I want to improve every day.",
+     "img": "c3-p12-adc24e83",
+     "h": 720
+    }
+   ],
+   "words": [
+    "prevent",
+    "explain",
+    "copy",
+    "check",
+    "improve",
+    "fix"
+   ],
+   "quiz": [
+    {
+     "q": "What picture is on the screen?",
+     "options": [
+      "A sandwich",
+      "A sunflower",
+      "A car"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A sunflower\"."
+    },
+    {
+     "q": "Which icon does Emma select?",
+     "options": [
+      "One sheet",
+      "A stack",
+      "A phone"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"One sheet\"."
+    },
+    {
+     "q": "What comes out of the printer?",
+     "options": [
+      "Twenty photos",
+      "Nothing",
+      "One sunflower sheet"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"One sunflower sheet\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "Which print icon does Emma point to?"
+   },
+   "say": {
+    "q": "Say this in English: I can improve my routine.",
+    "a": [
+     "I can improve my routine."
+    ]
+   }
+  },
+  {
+   "title": "The Next Step",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "What lesson will you remember?",
+     "img": "c4-p01-e3d3d63d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Always check before I act.",
+     "img": "c4-p02-dee810ae",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Why is responsibility important?",
+     "img": "c4-p03-782829e6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My actions can affect the team.",
+     "img": "c4-p04-ddb7eead",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Would you apologize again if needed?",
+     "img": "c4-p05-b8b431be",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. I would be honest.",
+     "img": "c4-p06-f735d930",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "How would you improve next time?",
+     "img": "c4-p07-6012c6c7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would ask someone to check.",
+     "img": "c4-p08-333608cd",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Good. Tomorrow you will meet our team.",
+     "img": "c4-p09-b6edf499",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is that folder part of the test?",
+     "img": "c4-p10-a18e634a",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Not yet. Bring your teamwork skills.",
+     "img": "c4-p11-b657f8f0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I hope they like real sandwiches!",
+     "img": "c4-p12-c1a40869",
+     "h": 720
+    }
+   ],
+   "words": [
+    "lesson",
+    "check",
+    "responsibility",
+    "apologize",
+    "honest",
+    "improve"
+   ],
+   "quiz": [
+    {
+     "q": "What can her actions affect?",
+     "options": [
+      "The weather",
+      "The team",
+      "The bus"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"My actions can affect the team.\""
+    },
+    {
+     "q": "Who will Emma meet tomorrow?",
+     "options": [
+      "The team",
+      "A driver",
+      "A baker"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Good. Tomorrow you will meet our team.\""
+    },
+    {
+     "q": "What stays closed?",
+     "options": [
+      "The door",
+      "The laptop",
+      "The yellow folder"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The yellow folder\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What color is the folder?"
+   },
+   "say": {
+    "q": "Say this in English: I would ask someone to check.",
+    "a": [
+     "I would ask someone to check."
+    ]
+   }
+  }
+ ]
+}

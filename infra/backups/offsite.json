@@ -5,10 +5,10 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "580f76396d09650b6ecbf3399588a1ba99046c9cd38375150862783c9d0da1aa",
-    "size": 5296052,
-    "src": "lexkite-d1-main-20261212.bak.ndjson",
-    "at": "2026-12-12T15:33:06.723Z"
+    "sha256": "18b3f5ca80b8b75b432d3c0d00bc051eee2c2dbe49e27d280d05e8e776db9c76",
+    "size": 5340245,
+    "src": "lexkite-d1-main-20261213.bak.ndjson",
+    "at": "2026-12-13T14:26:40.984Z"
    },
    "code/full.bundle": {
     "sha256": "148d3c2bb4b3a9fa08ae4759511d8ecf06cc058d71877a9ff0f19ac0c6084705",
@@ -1606,12 +1606,6 @@
     "src": "s04-scripts.zip",
     "at": "2026-12-11T09:32:24.300Z"
    },
-   "releases/android-aab/lexkite-1.1.0-2576.aab": {
-    "sha256": "c7a97fd1d1e01260158452682c4bf405f97d5d4c92baffbe86a5f10c2d764d47",
-    "size": 89421835,
-    "src": "lexkite-1.1.0-2576.aab",
-    "at": "2026-12-13T05:45:43.974Z"
-   },
    "originals/city-s06-originals/S06_E01_part1.zip": {
     "sha256": "0c176371b5d0114972abf036cc54e8d5d52eae362207fb462991a0b84c0fa694",
     "size": 76532693,
@@ -1761,8 +1755,1232 @@
     "size": 85959,
     "src": "S06_scripts_qa_manifests.zip",
     "at": "2026-12-13T05:56:47.799Z"
+   },
+   "originals/city-s07-originals/S07_E01_part1.zip": {
+    "sha256": "f85b908f1abf34acc7f132558e3d709b7437de86e0b4204a82b77e91b37f26ac",
+    "size": 60656707,
+    "src": "S07_E01_part1.zip",
+    "at": "2026-12-13T14:27:23.252Z"
+   },
+   "originals/city-s07-originals/S07_E01_part2.zip": {
+    "sha256": "7e389203c455137f539416e920cc497aaf17903b7e5ad67fbf1dfc269e04ff7d",
+    "size": 63744054,
+    "src": "S07_E01_part2.zip",
+    "at": "2026-12-13T14:27:27.318Z"
+   },
+   "originals/city-s07-originals/S07_E02_part1.zip": {
+    "sha256": "6d68cc4a30a73802a19afcdb3cdd7d582bc670536293e3ffde30161e781dad9c",
+    "size": 82609893,
+    "src": "S07_E02_part1.zip",
+    "at": "2026-12-13T14:27:31.556Z"
+   },
+   "originals/city-s07-originals/S07_E02_part2.zip": {
+    "sha256": "a3f9d198a770e94e4fab47f48ae755d49612efbc11bc874a6c927ff6cfb698c9",
+    "size": 79531840,
+    "src": "S07_E02_part2.zip",
+    "at": "2026-12-13T14:27:35.742Z"
+   },
+   "originals/city-s07-originals/S07_E03_part1.zip": {
+    "sha256": "6e6e5ca090b2d94cf180930472695dc5380762a6e337af421c0eecb2211c1066",
+    "size": 97696385,
+    "src": "S07_E03_part1.zip",
+    "at": "2026-12-13T14:27:40.927Z"
+   },
+   "originals/city-s07-originals/S07_E03_part2.zip": {
+    "sha256": "7e99f1597c3c2efc1d8051178bf2237d9628b5f100b6c9477d39095cafd0e07c",
+    "size": 88337620,
+    "src": "S07_E03_part2.zip",
+    "at": "2026-12-13T14:27:45.028Z"
+   },
+   "originals/city-s07-originals/S07_E04_part1.zip": {
+    "sha256": "8d4965b1a37165ca36f36189ce4b1194f58a2cb4d68d122a0943eebdf2a33147",
+    "size": 71282749,
+    "src": "S07_E04_part1.zip",
+    "at": "2026-12-13T14:27:48.416Z"
+   },
+   "originals/city-s07-originals/S07_E04_part2.zip": {
+    "sha256": "517b4ee4aab26f93e7ce562448fbad423e8bbf4cd2f5e95a367b911a8aed999f",
+    "size": 71661857,
+    "src": "S07_E04_part2.zip",
+    "at": "2026-12-13T14:27:52.224Z"
+   },
+   "originals/city-s07-originals/S07_E05_part1.zip": {
+    "sha256": "1c57b81a4a1f0866c6ddaf4cc6762cfab32d951bb4414667f7b8b5ec3656d062",
+    "size": 77796129,
+    "src": "S07_E05_part1.zip",
+    "at": "2026-12-13T14:27:56.265Z"
+   },
+   "originals/city-s07-originals/S07_E05_part2.zip": {
+    "sha256": "f7a74030f1c8c655af954fae80e8b6d254e92c487332c5344ab9a5bcba3e2400",
+    "size": 78284847,
+    "src": "S07_E05_part2.zip",
+    "at": "2026-12-13T14:28:00.692Z"
+   },
+   "originals/city-s07-originals/S07_E06_part1.zip": {
+    "sha256": "ad89357f20519e28205d90ef5f410f3d1daab489e656345e02eccb65a6696acb",
+    "size": 86723657,
+    "src": "S07_E06_part1.zip",
+    "at": "2026-12-13T14:28:05.104Z"
+   },
+   "originals/city-s07-originals/S07_E06_part2.zip": {
+    "sha256": "4d95202e458ffb077802955626b6249fafb2f267b113b9ffb8e8d491a1f7184e",
+    "size": 83842059,
+    "src": "S07_E06_part2.zip",
+    "at": "2026-12-13T14:28:09.165Z"
+   },
+   "originals/city-s07-originals/S07_E07_part1.zip": {
+    "sha256": "549d68a2fb1d2864437a816dd5b751fdce92d89518d420de63905b29f4ef91ca",
+    "size": 70302214,
+    "src": "S07_E07_part1.zip",
+    "at": "2026-12-13T14:28:12.725Z"
+   },
+   "originals/city-s07-originals/S07_E07_part2.zip": {
+    "sha256": "d842fd1a5d09b00e970fd3464b0c62f1cc7de6d88b0cd4fd5011a880679f0d72",
+    "size": 75896456,
+    "src": "S07_E07_part2.zip",
+    "at": "2026-12-13T14:28:16.468Z"
+   },
+   "originals/city-s07-originals/S07_E08_part1.zip": {
+    "sha256": "2edbaa8b1e6928f386250d79765a535ba29a006f6559be0030fcdb2e7016f31b",
+    "size": 68439671,
+    "src": "S07_E08_part1.zip",
+    "at": "2026-12-13T14:28:20.256Z"
+   },
+   "originals/city-s07-originals/S07_E08_part2.zip": {
+    "sha256": "2e169a8b215a0410dab3a0a0a907ac86a9121e6383ee2d3b32b3b16de5bfa0e6",
+    "size": 66074719,
+    "src": "S07_E08_part2.zip",
+    "at": "2026-12-13T14:28:23.985Z"
+   },
+   "originals/city-s07-originals/S07_E09_part1.zip": {
+    "sha256": "ff1b87b791acdc90ee7a45c259d3907907038e0655729f1f4e5bf92835bf61cc",
+    "size": 84748958,
+    "src": "S07_E09_part1.zip",
+    "at": "2026-12-13T14:28:28.506Z"
+   },
+   "originals/city-s07-originals/S07_E09_part2.zip": {
+    "sha256": "b4ebea542a4e6e40894fc061d1c795e065d57d84d8f193abe0231f5edcf7f393",
+    "size": 88239046,
+    "src": "S07_E09_part2.zip",
+    "at": "2026-12-13T14:28:33.049Z"
+   },
+   "originals/city-s07-originals/S07_E10_part1.zip": {
+    "sha256": "6920fe13e6c7804b301b18c77c755f31fc804a1cd8520af1d598a897a47c50ce",
+    "size": 82127488,
+    "src": "S07_E10_part1.zip",
+    "at": "2026-12-13T14:28:37.445Z"
+   },
+   "originals/city-s07-originals/S07_E10_part2.zip": {
+    "sha256": "7581cea68db07bdf7a0e6b52ed1121cc0265e2a35b0c4dc0c81f25b3ea89b546",
+    "size": 81638218,
+    "src": "S07_E10_part2.zip",
+    "at": "2026-12-13T14:28:41.695Z"
+   },
+   "originals/city-s07-originals/S07_E11_part1.zip": {
+    "sha256": "226112e01c067d921cffea155841e61527c4a694aa551116d2dd6d94a7577d8c",
+    "size": 95635469,
+    "src": "S07_E11_part1.zip",
+    "at": "2026-12-13T14:28:47.426Z"
+   },
+   "originals/city-s07-originals/S07_E11_part2.zip": {
+    "sha256": "51bc447f4896e94f2b2577bd2e3f31fb7cf6d883f54b13769900abddeed0a785",
+    "size": 91717980,
+    "src": "S07_E11_part2.zip",
+    "at": "2026-12-13T14:28:52.072Z"
+   },
+   "originals/city-s07-originals/S07_E12_part1.zip": {
+    "sha256": "b58f15e8d00f04d990a2c09eee87facc08be3375536987aa5f98aac5dcbd0d2d",
+    "size": 87905897,
+    "src": "S07_E12_part1.zip",
+    "at": "2026-12-13T14:28:56.698Z"
+   },
+   "originals/city-s07-originals/S07_E12_part2.zip": {
+    "sha256": "ba672c6f7db541e27fb391831e4eceaf6e4b755db3c2f7ca897287fb8b78c151",
+    "size": 83199450,
+    "src": "S07_E12_part2.zip",
+    "at": "2026-12-13T14:29:00.897Z"
+   },
+   "originals/city-s07-originals/S07_scripts_qa_manifests.zip": {
+    "sha256": "d97bba46b13eecabf715de35a82c881e9a006169429aea113c879bee0f99c749",
+    "size": 83981,
+    "src": "S07_scripts_qa_manifests.zip",
+    "at": "2026-12-13T14:29:03.540Z"
+   },
+   "originals/city-s09-originals/S09_E01_part1.zip": {
+    "sha256": "be34b8903b4b33b9b7f7e3773f7db836c1fd8b119d7e9823867b9067a5a6493b",
+    "size": 92232986,
+    "src": "S09_E01_part1.zip",
+    "at": "2026-12-13T20:44:46.281Z"
+   },
+   "originals/city-s09-originals/S09_E01_part2.zip": {
+    "sha256": "0e636e3ab6d4b4f5f89549c27a3f75f9d15a8651e6b400e87c8984b31ee9a344",
+    "size": 94515432,
+    "src": "S09_E01_part2.zip",
+    "at": "2026-12-13T20:44:49.991Z"
+   },
+   "originals/city-s09-originals/S09_E02_part1.zip": {
+    "sha256": "61ffe921b42a46bb764667e9685c6919e9a981e2987ee5936d0e0d08c65eb41a",
+    "size": 98864033,
+    "src": "S09_E02_part1.zip",
+    "at": "2026-12-13T20:44:54.290Z"
+   },
+   "originals/city-s09-originals/S09_E02_part2.zip": {
+    "sha256": "83a54aef51137239127e570c74b5cffa31e327aafe244da2fc609cb8f6b0593e",
+    "size": 92172562,
+    "src": "S09_E02_part2.zip",
+    "at": "2026-12-13T20:44:58.754Z"
+   },
+   "originals/city-s09-originals/S09_E03_part1.zip": {
+    "sha256": "0fe6462dc03b14396c9a7f401a68268564782cd6de2c3c34b81780c6959ecc5f",
+    "size": 96412865,
+    "src": "S09_E03_part1.zip",
+    "at": "2026-12-13T20:45:02.986Z"
+   },
+   "originals/city-s09-originals/S09_E03_part2.zip": {
+    "sha256": "949cf2538a32927c3c817858a2a026a57c52af2e1879a77e5f5bd75a7870f0c3",
+    "size": 91453307,
+    "src": "S09_E03_part2.zip",
+    "at": "2026-12-13T20:45:07.055Z"
+   },
+   "originals/city-s09-originals/S09_E04_part1.zip": {
+    "sha256": "56d054193bda6d429231c55f2a6102a539663c3e26b70c24eff795023a87decf",
+    "size": 90723042,
+    "src": "S09_E04_part1.zip",
+    "at": "2026-12-13T20:45:10.879Z"
+   },
+   "originals/city-s09-originals/S09_E04_part2.zip": {
+    "sha256": "25023fe9df2703d3e6558b03459f2643970695bfd6c9bc472085a281ead978b3",
+    "size": 88695109,
+    "src": "S09_E04_part2.zip",
+    "at": "2026-12-13T20:45:15.069Z"
+   },
+   "originals/city-s09-originals/S09_E05_part1.zip": {
+    "sha256": "5f5a7fdd2677d924a66c1dd4b36458e88cc0cb7d275b165a64af1bf7fb8e4e52",
+    "size": 102397831,
+    "src": "S09_E05_part1.zip",
+    "at": "2026-12-13T20:45:19.668Z"
+   },
+   "originals/city-s09-originals/S09_E05_part2.zip": {
+    "sha256": "245352c97b420eda07158e4786760ea082ea087ad770577bc2030a5a533e1661",
+    "size": 95293771,
+    "src": "S09_E05_part2.zip",
+    "at": "2026-12-13T20:45:24.035Z"
+   },
+   "originals/city-s09-originals/S09_E06_part1.zip": {
+    "sha256": "381e79ea367c2fbdee1de26b9b0964dda97a08f55e730cad6f4ecb26f9625eb2",
+    "size": 92282821,
+    "src": "S09_E06_part1.zip",
+    "at": "2026-12-13T20:45:28.055Z"
+   },
+   "originals/city-s09-originals/S09_E06_part2.zip": {
+    "sha256": "b52acd988d6a312673f952e794e31f4c7d68d087eec3d0d87d1e468993bb6be5",
+    "size": 92385643,
+    "src": "S09_E06_part2.zip",
+    "at": "2026-12-13T20:45:31.962Z"
+   },
+   "originals/city-s09-originals/S09_E07_part1.zip": {
+    "sha256": "11dc85b63543dc55e4d4f097a2c277ae112cce478e4c72d6ede4e988fca63ecb",
+    "size": 97912524,
+    "src": "S09_E07_part1.zip",
+    "at": "2026-12-13T20:45:36.460Z"
+   },
+   "originals/city-s09-originals/S09_E07_part2.zip": {
+    "sha256": "0ea0a418e50a0451ae92618132bfce9858f2929693ee8aade570d4e60db70b42",
+    "size": 87869039,
+    "src": "S09_E07_part2.zip",
+    "at": "2026-12-13T20:45:41.066Z"
+   },
+   "originals/city-s09-originals/S09_E08_part1.zip": {
+    "sha256": "f285ae500ba8fd1273160fbf4e13c2c7998b36c60aed0b20aaf97502717c9767",
+    "size": 89968784,
+    "src": "S09_E08_part1.zip",
+    "at": "2026-12-13T20:45:44.543Z"
+   },
+   "originals/city-s09-originals/S09_E08_part2.zip": {
+    "sha256": "3e9259a3be6e0f2e97e0bc1a764ffa27f617427c4516faabc84434719605fd4b",
+    "size": 82026892,
+    "src": "S09_E08_part2.zip",
+    "at": "2026-12-13T20:45:48.125Z"
+   },
+   "originals/city-s09-originals/S09_E09_part1.zip": {
+    "sha256": "83873d2342584301e6d2db9e2fd9ec610b3df687018ffba850373f48a89cc075",
+    "size": 87289963,
+    "src": "S09_E09_part1.zip",
+    "at": "2026-12-13T20:45:51.975Z"
+   },
+   "originals/city-s09-originals/S09_E09_part2.zip": {
+    "sha256": "3f919378167826e106b2a6a9ad9e2f382044a656d3bb15441aa1fd21f57269ba",
+    "size": 81932808,
+    "src": "S09_E09_part2.zip",
+    "at": "2026-12-13T20:45:55.752Z"
+   },
+   "originals/city-s09-originals/S09_E10_part1.zip": {
+    "sha256": "98e0f94d6df8b91fb05ffc2a1a5b89f93516503af3a3fa2e71f6966c8b6f9794",
+    "size": 95401884,
+    "src": "S09_E10_part1.zip",
+    "at": "2026-12-13T20:45:59.980Z"
+   },
+   "originals/city-s09-originals/S09_E10_part2.zip": {
+    "sha256": "11be235990265479847b8ed529a79fff6fa67a73754e90e6be2593cf85d5025b",
+    "size": 89642104,
+    "src": "S09_E10_part2.zip",
+    "at": "2026-12-13T20:46:04.116Z"
+   },
+   "originals/city-s09-originals/S09_E11_part1.zip": {
+    "sha256": "5544ca6662f308d4987e9440c01626dac4283991501e455c3ecac6aad1f97909",
+    "size": 86182143,
+    "src": "S09_E11_part1.zip",
+    "at": "2026-12-13T20:46:07.601Z"
+   },
+   "originals/city-s09-originals/S09_E11_part2.zip": {
+    "sha256": "3e0137db575a598f0f808114bc91d430fe40c9ad79373d29d2aee0138833de0c",
+    "size": 89293503,
+    "src": "S09_E11_part2.zip",
+    "at": "2026-12-13T20:46:11.791Z"
+   },
+   "originals/city-s09-originals/S09_E12_part1.zip": {
+    "sha256": "fc0fc99633350405a23d67aef41db56018325a7c64f16a18c4691f833c65c754",
+    "size": 91341541,
+    "src": "S09_E12_part1.zip",
+    "at": "2026-12-13T20:46:15.560Z"
+   },
+   "originals/city-s09-originals/S09_E12_part2.zip": {
+    "sha256": "098c3570c9c30005028a52d92a8f14f45a72809e35604366a2a126c427819153",
+    "size": 75130028,
+    "src": "S09_E12_part2.zip",
+    "at": "2026-12-13T20:46:19.448Z"
+   },
+   "originals/city-s09-originals/S09_scripts_qa_manifests.zip": {
+    "sha256": "6c8440275ccd93429752427172c08b7c1dd1c0fd535bb867c7e65ab480004c5c",
+    "size": 77511,
+    "src": "S09_scripts_qa_manifests.zip",
+    "at": "2026-12-13T20:46:21.996Z"
+   },
+   "originals/city-s08-originals/S08_E01_part1.zip": {
+    "sha256": "57be4a294e4f56fb1009139380c2cc0b3acff36a691ef9e4fd6b85ea8b9a1556",
+    "size": 72811408,
+    "src": "S08_E01_part1.zip",
+    "at": "2026-12-13T20:46:25.484Z"
+   },
+   "originals/city-s08-originals/S08_E01_part2.zip": {
+    "sha256": "2446ac82518ab27a5a0d3d40dc056f98cb50d31608c82e6df4a78f38be339a5f",
+    "size": 70033038,
+    "src": "S08_E01_part2.zip",
+    "at": "2026-12-13T20:46:29.071Z"
+   },
+   "originals/city-s08-originals/S08_E02_part1.zip": {
+    "sha256": "3d94a4c39f284e3bc923f1da99049169b63dc1212e161dd4c5c204ce1c3f2fe6",
+    "size": 70203342,
+    "src": "S08_E02_part1.zip",
+    "at": "2026-12-13T20:46:32.647Z"
+   },
+   "originals/city-s08-originals/S08_E02_part2.zip": {
+    "sha256": "a299109f998c97a0ab3f3969e137ee41656ba7f936aef98ee949702e4ccee18c",
+    "size": 67033427,
+    "src": "S08_E02_part2.zip",
+    "at": "2026-12-13T20:46:35.984Z"
+   },
+   "originals/city-s08-originals/S08_E03_part1.zip": {
+    "sha256": "bbd3264c3e8f14afa42fe100209589975059f8d7b0ad26b8760ff0f3c8714ccc",
+    "size": 69148884,
+    "src": "S08_E03_part1.zip",
+    "at": "2026-12-13T20:46:39.259Z"
+   },
+   "originals/city-s08-originals/S08_E03_part2.zip": {
+    "sha256": "d56dd3952bb89303142c8ef98f23da34bd8ed1133172f2738bd82b41c4be0094",
+    "size": 56137664,
+    "src": "S08_E03_part2.zip",
+    "at": "2026-12-13T20:46:42.373Z"
+   },
+   "originals/city-s08-originals/S08_E04_part1.zip": {
+    "sha256": "18ea0e4bc843bd978c45ac4d02ffbb6991cd0c5ca0a0e96467219537acee100b",
+    "size": 59636260,
+    "src": "S08_E04_part1.zip",
+    "at": "2026-12-13T20:46:45.325Z"
+   },
+   "originals/city-s08-originals/S08_E04_part2.zip": {
+    "sha256": "ff0408ca4973866d8b344533a28aee9e20706dfb58e623d3e6f9353e106e262a",
+    "size": 57288579,
+    "src": "S08_E04_part2.zip",
+    "at": "2026-12-13T20:46:48.890Z"
+   },
+   "originals/city-s08-originals/S08_E05_part1.zip": {
+    "sha256": "5f529afdb908ee3d8165c784ec535f4f5d23f2f08e3c69eeab7313535aa9d39c",
+    "size": 61841684,
+    "src": "S08_E05_part1.zip",
+    "at": "2026-12-13T20:46:52.439Z"
+   },
+   "originals/city-s08-originals/S08_E05_part2.zip": {
+    "sha256": "d0aae39de3d68d622d33c37c65ca8f11b5dccfe90de977e9a92ff0977867755c",
+    "size": 58226521,
+    "src": "S08_E05_part2.zip",
+    "at": "2026-12-13T20:46:55.714Z"
+   },
+   "originals/city-s08-originals/S08_E06_part1.zip": {
+    "sha256": "dcbdb6c77b3ad541fd3d9a4bd70870d3f54023980ea053bd7f15268ee4ec6b05",
+    "size": 63375356,
+    "src": "S08_E06_part1.zip",
+    "at": "2026-12-13T20:46:58.744Z"
+   },
+   "originals/city-s08-originals/S08_E06_part2.zip": {
+    "sha256": "74d520ce4fc9193f250ab864500bc27bad0683df7cb33c088f186216ee400105",
+    "size": 59872135,
+    "src": "S08_E06_part2.zip",
+    "at": "2026-12-13T20:47:02.201Z"
+   },
+   "originals/city-s08-originals/S08_E07_part1.zip": {
+    "sha256": "d8918b9330c3c6baea8bd9616c6fef826d8a904a032871fcc98d042ec876fcb3",
+    "size": 70572643,
+    "src": "S08_E07_part1.zip",
+    "at": "2026-12-13T20:47:05.606Z"
+   },
+   "originals/city-s08-originals/S08_E07_part2.zip": {
+    "sha256": "65c6b633b5b3f388eda293bd904f4e9426dcabd32834e7af28cae0735420dd20",
+    "size": 69536963,
+    "src": "S08_E07_part2.zip",
+    "at": "2026-12-13T20:47:08.663Z"
+   },
+   "originals/city-s08-originals/S08_E08_part1.zip": {
+    "sha256": "1d71bb3e65f323b57b06196ee4acf496c2837d43a57bd74c0f33d88483bdb0ff",
+    "size": 68250038,
+    "src": "S08_E08_part1.zip",
+    "at": "2026-12-13T20:47:12.032Z"
+   },
+   "originals/city-s08-originals/S08_E08_part2.zip": {
+    "sha256": "5e4cd859e8653fae2e792099365723169630c5be3fa20c8b7cc861d855a9fd67",
+    "size": 63993292,
+    "src": "S08_E08_part2.zip",
+    "at": "2026-12-13T20:47:15.377Z"
+   },
+   "originals/city-s08-originals/S08_E09_part1.zip": {
+    "sha256": "efe27a36f3f1eb3bd5d3a05a25ee3331bbb3d93cc24ab2e6b999459254789c53",
+    "size": 60054020,
+    "src": "S08_E09_part1.zip",
+    "at": "2026-12-13T20:47:19.063Z"
+   },
+   "originals/city-s08-originals/S08_E09_part2.zip": {
+    "sha256": "f69ad0ec07eeb26f0001b5b7901ac9210d7b51bc4dd56403f311ef04d0c45e05",
+    "size": 59602065,
+    "src": "S08_E09_part2.zip",
+    "at": "2026-12-13T20:47:22.044Z"
+   },
+   "originals/city-s08-originals/S08_E10_part1.zip": {
+    "sha256": "7d1f37285376e679f98ad761388ce07a3bd89145e87867981b1417ed581bfdad",
+    "size": 61605671,
+    "src": "S08_E10_part1.zip",
+    "at": "2026-12-13T20:47:25.157Z"
+   },
+   "originals/city-s08-originals/S08_E10_part2.zip": {
+    "sha256": "11d4e9f174606aa2fd46fa909db5ecb7da54644b7dfb2fd9368c6248a4074cad",
+    "size": 59465497,
+    "src": "S08_E10_part2.zip",
+    "at": "2026-12-13T20:47:28.631Z"
+   },
+   "originals/city-s08-originals/S08_E11_part1.zip": {
+    "sha256": "3fa8f8b387da2d494c449ce5bd797a061f33d77736bd6c3278f2d96aa8d61d9f",
+    "size": 68524938,
+    "src": "S08_E11_part1.zip",
+    "at": "2026-12-13T20:47:32.503Z"
+   },
+   "originals/city-s08-originals/S08_E11_part2.zip": {
+    "sha256": "ab794ffe920697fe7818360f70d5675612193829af895be5a376203534937bd8",
+    "size": 65476539,
+    "src": "S08_E11_part2.zip",
+    "at": "2026-12-13T20:47:36.364Z"
+   },
+   "originals/city-s08-originals/S08_E12_part1.zip": {
+    "sha256": "ebe24343c1d9c3ef64f6d016cea5697c5c541696de1a62b6b73384cb877f5d10",
+    "size": 64916854,
+    "src": "S08_E12_part1.zip",
+    "at": "2026-12-13T20:47:39.815Z"
+   },
+   "originals/city-s08-originals/S08_E12_part2.zip": {
+    "sha256": "c63e8460bfe379d322190318060184b4c76c530ae3347517b91bd0437b19d552",
+    "size": 59989677,
+    "src": "S08_E12_part2.zip",
+    "at": "2026-12-13T20:47:42.708Z"
+   },
+   "originals/city-s08-originals/S08_scripts_qa_manifests.zip": {
+    "sha256": "7c89eff652c8bfbb6d702fb63ae18bd0c3b294189cda08f73e7c90ff94c24985",
+    "size": 79705,
+    "src": "S08_scripts_qa_manifests.zip",
+    "at": "2026-12-13T20:47:44.039Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2595.aab": {
+    "sha256": "659752e0cfe343a9807b4831e1b6c0bd8e8a61ee72cf17299d6fd993ee472d12",
+    "size": 90133425,
+    "src": "lexkite-1.1.0-2595.aab",
+    "at": "2026-12-14T00:48:52.925Z"
+   },
+   "originals/vimg-chatgpt-originals/001.png": {
+    "sha256": "23221265d944e313330cd8a9b4f1dd8a4052e42d06a24a60328d357041b6675a",
+    "size": 1220671,
+    "src": "001.png",
+    "at": "2026-12-14T02:21:18.128Z"
+   },
+   "originals/vimg-chatgpt-originals/002.png": {
+    "sha256": "857b8af778aa12fc15fa1f55435721a5011cc4ee77482e9044686234b6a3783a",
+    "size": 972151,
+    "src": "002.png",
+    "at": "2026-12-14T02:21:19.433Z"
+   },
+   "originals/vimg-chatgpt-originals/003.png": {
+    "sha256": "cbb43e385061bf2807c5cd11bf7d6521a15470d76062c6e78a1c517160d22102",
+    "size": 886832,
+    "src": "003.png",
+    "at": "2026-12-14T02:21:20.804Z"
+   },
+   "originals/vimg-chatgpt-originals/004.png": {
+    "sha256": "0c07e2542d3bb24e272a27dcabfa9578e3e343c7e9a0eac680bd39876fadc8a9",
+    "size": 1046316,
+    "src": "004.png",
+    "at": "2026-12-14T02:21:22.363Z"
+   },
+   "originals/vimg-chatgpt-originals/005.png": {
+    "sha256": "dd12c80ba5714c23f11bb5d0b6af547fe125de34fe1340f99a48338e96630568",
+    "size": 1051282,
+    "src": "005.png",
+    "at": "2026-12-14T02:21:23.793Z"
+   },
+   "originals/vimg-chatgpt-originals/006.png": {
+    "sha256": "7c464fd754727ad04cb76b7a1b187424c665ec3cd922c4ba29bef2e938ce4f09",
+    "size": 1719014,
+    "src": "006.png",
+    "at": "2026-12-14T02:21:25.329Z"
+   },
+   "originals/vimg-chatgpt-originals/007.png": {
+    "sha256": "0c220ef2cdbe151dae3bfce789789a33b77f81a4f04a790cb75f64ede2796df4",
+    "size": 1042175,
+    "src": "007.png",
+    "at": "2026-12-14T02:21:26.599Z"
+   },
+   "originals/vimg-chatgpt-originals/008.png": {
+    "sha256": "93593dbd1f04da49fdebfab26144ceb167c7e47924905a3fb35c63c9b328a7d0",
+    "size": 933373,
+    "src": "008.png",
+    "at": "2026-12-14T02:21:28.447Z"
+   },
+   "originals/vimg-chatgpt-originals/009.png": {
+    "sha256": "316a06d85763a8812ed1f4942a0d551ca287b2d17fa75cb860ee578f86c3ed02",
+    "size": 980028,
+    "src": "009.png",
+    "at": "2026-12-14T02:21:29.995Z"
+   },
+   "originals/vimg-chatgpt-originals/010.png": {
+    "sha256": "f31cddeca71f7c2166ca2f1639eb0fc252f86600a067cbbd83140258215e864b",
+    "size": 1084015,
+    "src": "010.png",
+    "at": "2026-12-14T02:21:31.934Z"
+   },
+   "originals/vimg-chatgpt-originals/011.png": {
+    "sha256": "dee9dd976a00efaf21645ba3b42b8abaa0a7e2946d79d601b631b95c342c1034",
+    "size": 995367,
+    "src": "011.png",
+    "at": "2026-12-14T02:21:33.412Z"
+   },
+   "originals/vimg-chatgpt-originals/012.png": {
+    "sha256": "4809967bfbadffc3beb9f28e5b7aadc3c3f1b2661df8d3ade156e5ed57da3fcd",
+    "size": 990503,
+    "src": "012.png",
+    "at": "2026-12-14T02:21:35.443Z"
+   },
+   "originals/vimg-chatgpt-originals/013.png": {
+    "sha256": "cf2ea985579e5dd9a40567d7953218a1ea21e231f5858ddf66ceda8d9a810160",
+    "size": 667424,
+    "src": "013.png",
+    "at": "2026-12-14T02:21:36.693Z"
+   },
+   "originals/vimg-chatgpt-originals/014.png": {
+    "sha256": "25fc9954b2ef7782b818cdc9f8b0ba84e9f876e00af09af17ab3efae9125590c",
+    "size": 1087427,
+    "src": "014.png",
+    "at": "2026-12-14T02:21:38.382Z"
+   },
+   "originals/vimg-chatgpt-originals/015.png": {
+    "sha256": "ddfb875020f7d288789c911e51894f2ea64f324721b37e7da789841d1b5bc781",
+    "size": 858137,
+    "src": "015.png",
+    "at": "2026-12-14T02:21:40.621Z"
+   },
+   "originals/vimg-chatgpt-originals/016.png": {
+    "sha256": "a97d27432e230593bb2346b9a7a41579a9bfd04a9fac1db36a9f351fdadd6c5a",
+    "size": 933657,
+    "src": "016.png",
+    "at": "2026-12-14T02:21:42.310Z"
+   },
+   "originals/vimg-chatgpt-originals/017.png": {
+    "sha256": "16c8a46e0f898dbfa89d8cee96815e37434f80620059f89854b1b4af63aa3d30",
+    "size": 1380146,
+    "src": "017.png",
+    "at": "2026-12-14T02:21:43.956Z"
+   },
+   "originals/vimg-chatgpt-originals/018.png": {
+    "sha256": "87c1c144b7f85a0318445d56dbd58f5b54b22752934508368207dbb00023e43f",
+    "size": 965662,
+    "src": "018.png",
+    "at": "2026-12-14T02:21:45.561Z"
+   },
+   "originals/vimg-chatgpt-originals/019.png": {
+    "sha256": "9e2ba10378b29c2aae6cce1b0dddde51aebf273e1f5583fd12560a8ee9320bb5",
+    "size": 1071265,
+    "src": "019.png",
+    "at": "2026-12-14T02:21:46.720Z"
+   },
+   "originals/vimg-chatgpt-originals/020.png": {
+    "sha256": "eb11230ee7a21c6851c09de3e39e565a4764a0dbb02eb8fe44ac2deac2fb0d52",
+    "size": 1383326,
+    "src": "020.png",
+    "at": "2026-12-14T02:21:48.018Z"
+   },
+   "originals/vimg-chatgpt-originals/021.png": {
+    "sha256": "2e6d446cce2ae2011c43a5eacf8026bf296e17f70b693a0e0aae367fbd3cc731",
+    "size": 485360,
+    "src": "021.png",
+    "at": "2026-12-14T02:21:49.295Z"
+   },
+   "originals/vimg-chatgpt-originals/022.png": {
+    "sha256": "d070f8465eb9351b7c0e8747d313215074a66f48aca3b3dd1754861d955a6657",
+    "size": 911622,
+    "src": "022.png",
+    "at": "2026-12-14T02:21:50.621Z"
+   },
+   "originals/vimg-chatgpt-originals/023.png": {
+    "sha256": "2f8313abc78773b2db115d5c202fdb96b8e1810a10f33149ace3e29f90611cdb",
+    "size": 1434452,
+    "src": "023.png",
+    "at": "2026-12-14T02:21:52.023Z"
+   },
+   "originals/vimg-chatgpt-originals/024.png": {
+    "sha256": "d32b8e167082d77ff5faa6b60b8ab318d829001d694fb2ae558547ba29c1ce1a",
+    "size": 931134,
+    "src": "024.png",
+    "at": "2026-12-14T02:21:53.428Z"
+   },
+   "originals/vimg-chatgpt-originals/025.png": {
+    "sha256": "88a05f4eefcce59c928b64c8f67f544b0918ec4cfe7d95b9d49b0acd48c23fd5",
+    "size": 1106619,
+    "src": "025.png",
+    "at": "2026-12-14T02:21:54.806Z"
+   },
+   "originals/vimg-chatgpt-originals/026.png": {
+    "sha256": "affdcf8824b8a27a6fd0d203460004edaec0cc90165c39acf41cedc8604dd948",
+    "size": 941135,
+    "src": "026.png",
+    "at": "2026-12-14T02:21:56.707Z"
+   },
+   "originals/vimg-chatgpt-originals/027.png": {
+    "sha256": "448213422b4226428e3ad9c0276e230f278e952123f3a991b2889a41ada1f3ed",
+    "size": 701749,
+    "src": "027.png",
+    "at": "2026-12-14T02:21:57.792Z"
+   },
+   "originals/vimg-chatgpt-originals/028.png": {
+    "sha256": "bd4f02c955707f7cdd0368c7ae3c85990ebfdd8158ee6caa5d381445dafbb5cd",
+    "size": 697446,
+    "src": "028.png",
+    "at": "2026-12-14T02:21:58.936Z"
+   },
+   "originals/vimg-chatgpt-originals/029.png": {
+    "sha256": "eff3a76e65e5393141c03981211fc0d9db2a93a45771d4563e3953085cbff18f",
+    "size": 1185942,
+    "src": "029.png",
+    "at": "2026-12-14T02:22:00.137Z"
+   },
+   "originals/vimg-chatgpt-originals/030.png": {
+    "sha256": "18c5d7650fbcad56134e73f2103ca9bef9bc3149770b0afbc106facf2bb00902",
+    "size": 1042233,
+    "src": "030.png",
+    "at": "2026-12-14T02:22:01.297Z"
+   },
+   "originals/vimg-chatgpt-originals/031.png": {
+    "sha256": "58aed5ab545fa3ccbe85d1990e0948570236c88f8573b0a68020abcb74dde6a5",
+    "size": 1010108,
+    "src": "031.png",
+    "at": "2026-12-14T02:22:02.432Z"
+   },
+   "originals/vimg-chatgpt-originals/032.png": {
+    "sha256": "4064a8dd2f4b0240556fab7dae3f7984f34d319af67dd4e4870ffed69ed6e350",
+    "size": 1008980,
+    "src": "032.png",
+    "at": "2026-12-14T02:22:03.608Z"
+   },
+   "originals/vimg-chatgpt-originals/033.png": {
+    "sha256": "687add6001a9d793e1456f83029e03f72e6cf5083258582e5fc877ec2ebbe7c5",
+    "size": 952669,
+    "src": "033.png",
+    "at": "2026-12-14T02:22:04.965Z"
+   },
+   "originals/vimg-chatgpt-originals/034.png": {
+    "sha256": "1ca1e2541ed17674f10a42cf39fc7ab77b05ab705cc7cf8acffe46af50281882",
+    "size": 1133783,
+    "src": "034.png",
+    "at": "2026-12-14T02:22:06.108Z"
+   },
+   "originals/vimg-chatgpt-originals/035.png": {
+    "sha256": "1c2468c5d88f31d4e17919259b125155af7e2b5dbd91211f495c75ee9696efac",
+    "size": 914476,
+    "src": "035.png",
+    "at": "2026-12-14T02:22:07.234Z"
+   },
+   "originals/vimg-chatgpt-originals/036.png": {
+    "sha256": "3557c595be4e0c02675b6b6852d93e00acd3265cc0f989154a05e7120543e964",
+    "size": 1008218,
+    "src": "036.png",
+    "at": "2026-12-14T02:22:08.719Z"
+   },
+   "originals/vimg-chatgpt-originals/037.png": {
+    "sha256": "076d7c94ee116434150d062428b47b2adcd881db76f68786a90212deb174c4e4",
+    "size": 979027,
+    "src": "037.png",
+    "at": "2026-12-14T02:22:10.420Z"
+   },
+   "originals/vimg-chatgpt-originals/038.png": {
+    "sha256": "0307b63f4b94c91807b938cce44a3e3d8b4aa5f183797f1e2b5f13a683c1e0c4",
+    "size": 2110955,
+    "src": "038.png",
+    "at": "2026-12-14T02:22:11.971Z"
+   },
+   "originals/vimg-chatgpt-originals/039.png": {
+    "sha256": "9daaaa18fd29ab9d1f2e0ac5897bc112e5a60ef33dae7eb92c93d6d2c9803bfb",
+    "size": 1105217,
+    "src": "039.png",
+    "at": "2026-12-14T02:22:13.991Z"
+   },
+   "originals/vimg-chatgpt-originals/040.png": {
+    "sha256": "9721a22568fcabfc0737d09d2063b2e088bca44b70e8e59a839d040d5a4554f2",
+    "size": 713002,
+    "src": "040.png",
+    "at": "2026-12-14T02:22:15.925Z"
+   },
+   "originals/vimg-chatgpt-originals/041.png": {
+    "sha256": "2fe2d177cbe5fc6657923bd12b0f764d6ad50c0357e7789a34d0077ef722769a",
+    "size": 1014434,
+    "src": "041.png",
+    "at": "2026-12-14T02:22:17.177Z"
+   },
+   "originals/vimg-chatgpt-originals/042.png": {
+    "sha256": "757d3631ae12a6194df6d608255c031648dc9a889265043df44a9ec492b4ab5e",
+    "size": 1100251,
+    "src": "042.png",
+    "at": "2026-12-14T02:22:18.467Z"
+   },
+   "originals/vimg-chatgpt-originals/043.png": {
+    "sha256": "ecb215e9289a9310e478ed2e626724c003544c1ae4d4ae918d9f5d5bd79aa182",
+    "size": 969453,
+    "src": "043.png",
+    "at": "2026-12-14T02:22:19.709Z"
+   },
+   "originals/vimg-chatgpt-originals/044.png": {
+    "sha256": "251539d72ee9761a898604ceda7c019b6a9d7433ce488bcf9c6d5b00c43a21da",
+    "size": 871396,
+    "src": "044.png",
+    "at": "2026-12-14T02:22:20.928Z"
+   },
+   "originals/vimg-chatgpt-originals/045.png": {
+    "sha256": "6a99568c5f3974a549a54d0d5fe2f41af108de9ae87497065a048ed38d5c06b0",
+    "size": 837419,
+    "src": "045.png",
+    "at": "2026-12-14T02:22:22.207Z"
+   },
+   "originals/vimg-chatgpt-originals/046.png": {
+    "sha256": "7b47757602ee3874cb4db1e2b30529a7bf9e0d4da4340554fbc788c1a4713199",
+    "size": 734297,
+    "src": "046.png",
+    "at": "2026-12-14T02:22:23.469Z"
+   },
+   "originals/vimg-chatgpt-originals/047.png": {
+    "sha256": "b6d40a1582633031b89bb77aee18b85809a777068c8a66f7531587fec957cd97",
+    "size": 1124979,
+    "src": "047.png",
+    "at": "2026-12-14T02:22:24.664Z"
+   },
+   "originals/vimg-chatgpt-originals/048.png": {
+    "sha256": "c012659a70eb302a62d1af2688cb072e37e234732fb1fdd8250d413dc4aab03e",
+    "size": 704130,
+    "src": "048.png",
+    "at": "2026-12-14T02:22:25.871Z"
+   },
+   "originals/vimg-chatgpt-originals/049.png": {
+    "sha256": "4676ba0d2e51e61b094f8101284b5b3038008dacdf36f8022c844117c93370ef",
+    "size": 1245454,
+    "src": "049.png",
+    "at": "2026-12-14T02:22:27.020Z"
+   },
+   "originals/vimg-chatgpt-originals/050.png": {
+    "sha256": "406cd86cf42661688eefd5ef730694b65e69478dc7cec4923d5e71c5e7309cb5",
+    "size": 1138803,
+    "src": "050.png",
+    "at": "2026-12-14T02:22:28.264Z"
+   },
+   "originals/vimg-chatgpt-originals/051.png": {
+    "sha256": "c51470157229338b168de1db464548cbeee4b37657735814c9f22de4e470e923",
+    "size": 858015,
+    "src": "051.png",
+    "at": "2026-12-14T02:22:29.728Z"
+   },
+   "originals/vimg-chatgpt-originals/052.png": {
+    "sha256": "654aaed32009d852b0eb0cbfe2ce9d49dcf56e0f2276ac545d5532e312939518",
+    "size": 847637,
+    "src": "052.png",
+    "at": "2026-12-14T02:22:30.846Z"
+   },
+   "originals/vimg-chatgpt-originals/053.png": {
+    "sha256": "e4acb90d50cb18aabdce0ed1dd6fc5f4dc335df38809479a274113b388f55169",
+    "size": 720763,
+    "src": "053.png",
+    "at": "2026-12-14T02:22:32.015Z"
+   },
+   "originals/vimg-chatgpt-originals/054.png": {
+    "sha256": "b2e244a282ff5a79a40df704506b6f745d4c6f274f3a0ec87ea1278382888dd8",
+    "size": 821160,
+    "src": "054.png",
+    "at": "2026-12-14T02:22:34.498Z"
+   },
+   "originals/vimg-chatgpt-originals/055.png": {
+    "sha256": "b03c37cb02531fdcd354b576b32c2f2c831761e314436fb04b6b92b0d2746f4e",
+    "size": 601547,
+    "src": "055.png",
+    "at": "2026-12-14T02:22:35.754Z"
+   },
+   "originals/vimg-chatgpt-originals/056.png": {
+    "sha256": "0fcc0e09dc91f9afb97c72401e0d38325f078b1e37ada2b737258a2edff15429",
+    "size": 1047571,
+    "src": "056.png",
+    "at": "2026-12-14T02:22:37.116Z"
+   },
+   "originals/vimg-chatgpt-originals/057.png": {
+    "sha256": "e96b988d31e66119e944e6481cff285d8812c4e24fec6b5d01779ef6199a9e09",
+    "size": 759729,
+    "src": "057.png",
+    "at": "2026-12-14T02:22:38.549Z"
+   },
+   "originals/vimg-chatgpt-originals/058.png": {
+    "sha256": "497d712c6e8e8bbee14ab04ef967994d32c5a7776e50e9ff6cf08fa9408fa4c3",
+    "size": 1396972,
+    "src": "058.png",
+    "at": "2026-12-14T02:22:39.705Z"
+   },
+   "originals/vimg-chatgpt-originals/059.png": {
+    "sha256": "ee3214a90a66d330c6717bf6cb89967e6b5b5d0d2515fff9d75cd01f6828090f",
+    "size": 855302,
+    "src": "059.png",
+    "at": "2026-12-14T02:22:40.990Z"
+   },
+   "originals/vimg-chatgpt-originals/060.png": {
+    "sha256": "b152abb65007a57fe3ea83ff18ee85d9dc6faf2291d24b8f759a5be7e738ba88",
+    "size": 714050,
+    "src": "060.png",
+    "at": "2026-12-14T02:22:42.154Z"
+   },
+   "originals/vimg-chatgpt-originals/061.png": {
+    "sha256": "8e9a33de4e00f9fbb210e17b9bd96b8ebedb69044a9ea1c41076524b2332a6e0",
+    "size": 1403480,
+    "src": "061.png",
+    "at": "2026-12-14T02:22:43.350Z"
+   },
+   "originals/vimg-chatgpt-originals/062.png": {
+    "sha256": "1a60eb3f415a6d20d751dd8fc263ca81f72ed5591604952b1989d040174fcaaf",
+    "size": 1227780,
+    "src": "062.png",
+    "at": "2026-12-14T02:22:44.554Z"
+   },
+   "originals/vimg-chatgpt-originals/063.png": {
+    "sha256": "c3edd28f521a569848ac44cd161532711adac6152e22269cb8512191dc34972d",
+    "size": 931278,
+    "src": "063.png",
+    "at": "2026-12-14T02:22:45.847Z"
+   },
+   "originals/vimg-chatgpt-originals/064.png": {
+    "sha256": "dd609f6d5edd07841d4551d028dcacb661c711f935cd2d900d564ca7dc21e7b8",
+    "size": 1204241,
+    "src": "064.png",
+    "at": "2026-12-14T02:22:46.993Z"
+   },
+   "originals/vimg-chatgpt-originals/065.png": {
+    "sha256": "11d0f5a8d26081cb91369e97742b0e0bb716fe1e0ef49311d5fee33627f10108",
+    "size": 1042212,
+    "src": "065.png",
+    "at": "2026-12-14T02:22:48.149Z"
+   },
+   "originals/vimg-chatgpt-originals/066.png": {
+    "sha256": "1d0b6f16ad431a8dd320088f8ae76a191e18c0353b606422ed6e81e393ae8be9",
+    "size": 1068904,
+    "src": "066.png",
+    "at": "2026-12-14T02:22:49.468Z"
+   },
+   "originals/vimg-chatgpt-originals/067.png": {
+    "sha256": "e701ff33368d35e72fd306bdc7e1b630ac024e68cebc2d529e9daa261ac22099",
+    "size": 921460,
+    "src": "067.png",
+    "at": "2026-12-14T02:22:50.612Z"
+   },
+   "originals/vimg-chatgpt-originals/068.png": {
+    "sha256": "50e2fb0f99018e5b899bae56ce70cba06a0d7b1647786f4eba5d802f64ad4d9f",
+    "size": 1307849,
+    "src": "068.png",
+    "at": "2026-12-14T02:22:51.757Z"
+   },
+   "originals/vimg-chatgpt-originals/069.png": {
+    "sha256": "c10c741ac37dd0e39819b7e3aafb430211b6da0346c6d8d2359392431c3512b3",
+    "size": 1499783,
+    "src": "069.png",
+    "at": "2026-12-14T02:22:52.908Z"
+   },
+   "originals/vimg-chatgpt-originals/070.png": {
+    "sha256": "40bc8e07fa9956171fcbaf2fdcb6d73d026228ecd2c9f7a8c1dbf66bcd9674cb",
+    "size": 1087183,
+    "src": "070.png",
+    "at": "2026-12-14T02:22:54.125Z"
+   },
+   "originals/vimg-chatgpt-originals/071.png": {
+    "sha256": "2488e691bf2b0687c438122b6edb90d35b9096990bfb618d9d691901be09c831",
+    "size": 1298008,
+    "src": "071.png",
+    "at": "2026-12-14T02:22:55.696Z"
+   },
+   "originals/vimg-chatgpt-originals/072.png": {
+    "sha256": "38fa031e7de3383f0fa1e27c4cb7f85e6b72661b347efb1f863bfe1645b9ea0a",
+    "size": 705326,
+    "src": "072.png",
+    "at": "2026-12-14T02:22:56.930Z"
+   },
+   "originals/vimg-chatgpt-originals/073.png": {
+    "sha256": "5fe263690205a2327422c1eb7e8225eac5ab9557fdf66b3ea4078ed25bcdd36a",
+    "size": 1094386,
+    "src": "073.png",
+    "at": "2026-12-14T02:22:58.106Z"
+   },
+   "originals/vimg-chatgpt-originals/074.png": {
+    "sha256": "b74a118dd5eea8fea00a4c96cd0eea5eb5abfb8d7af5d13c84f039d38f6cabd6",
+    "size": 1237139,
+    "src": "074.png",
+    "at": "2026-12-14T02:22:59.311Z"
+   },
+   "originals/vimg-chatgpt-originals/075.png": {
+    "sha256": "f3376b9a3d6da53476c1d313e74ad7a7c580ffcd8cdc7b4394c0d6f0a0653a48",
+    "size": 742876,
+    "src": "075.png",
+    "at": "2026-12-14T02:23:00.455Z"
+   },
+   "originals/vimg-chatgpt-originals/076.png": {
+    "sha256": "5949b001b67b72aa3177eed72cd17f46a2ed405ff5e99f158fc25e5ff90bafc8",
+    "size": 864924,
+    "src": "076.png",
+    "at": "2026-12-14T02:23:01.638Z"
+   },
+   "originals/vimg-chatgpt-originals/077.png": {
+    "sha256": "1deb7f37e963bf82b9f642e199c791ee9c2742cb4f30f87c7593ee333d69070e",
+    "size": 1226478,
+    "src": "077.png",
+    "at": "2026-12-14T02:23:02.981Z"
+   },
+   "originals/vimg-chatgpt-originals/078.png": {
+    "sha256": "f3bd565ee6a0524af7b9182486de3dc6d91eefb255fd23c4995e4bc729de3313",
+    "size": 817849,
+    "src": "078.png",
+    "at": "2026-12-14T02:23:04.213Z"
+   },
+   "originals/vimg-chatgpt-originals/079.png": {
+    "sha256": "9fbcdcfd8c02eac0b7281e1598142a2c9eb3b4cd2969272563c6cf19f8bd4e80",
+    "size": 1079798,
+    "src": "079.png",
+    "at": "2026-12-14T02:23:05.647Z"
+   },
+   "originals/vimg-chatgpt-originals/080.png": {
+    "sha256": "85236d973439274a34b5ddeeb5a05b5245b5a7047c74148e183a401c47405b98",
+    "size": 979539,
+    "src": "080.png",
+    "at": "2026-12-14T02:23:06.906Z"
+   },
+   "originals/vimg-chatgpt-originals/081.png": {
+    "sha256": "6bb72d62dca545dd2127480d3c555afc08ea3fc969179b962c09cfe8040dec23",
+    "size": 836596,
+    "src": "081.png",
+    "at": "2026-12-14T02:23:08.022Z"
+   },
+   "originals/vimg-chatgpt-originals/082.png": {
+    "sha256": "a43bca46be63e9705bceaa84f974c0b51114d17bdfc86006c203b1843880de23",
+    "size": 994620,
+    "src": "082.png",
+    "at": "2026-12-14T02:23:09.176Z"
+   },
+   "originals/vimg-chatgpt-originals/083.png": {
+    "sha256": "1dfd59c2005a429cca34d1eae279730bbf5dcbe8afdabc52f64d530833320116",
+    "size": 752825,
+    "src": "083.png",
+    "at": "2026-12-14T02:23:10.359Z"
+   },
+   "originals/vimg-chatgpt-originals/084.png": {
+    "sha256": "1741a6470f4925c1cef9f6bea2788d14ceb732583f88f214bfdec2581f591a0d",
+    "size": 1231465,
+    "src": "084.png",
+    "at": "2026-12-14T02:23:11.639Z"
+   },
+   "originals/vimg-chatgpt-originals/085.png": {
+    "sha256": "e7e54cfeca26fb752c98e56266d24952b918a9f2f89ff49a786ddd3ff969afe3",
+    "size": 1026586,
+    "src": "085.png",
+    "at": "2026-12-14T02:23:12.848Z"
+   },
+   "originals/vimg-chatgpt-originals/086.png": {
+    "sha256": "e48d8b505488c9068b76f40f83e68229d35e6c97010820795081df941874986c",
+    "size": 954469,
+    "src": "086.png",
+    "at": "2026-12-14T02:23:14.418Z"
+   },
+   "originals/vimg-chatgpt-originals/087.png": {
+    "sha256": "087b3cb56354253eac8798b6663881af9b501a7366a7d44e693b27c7d0b2f64e",
+    "size": 1206676,
+    "src": "087.png",
+    "at": "2026-12-14T02:23:16.155Z"
+   },
+   "originals/vimg-chatgpt-originals/088.png": {
+    "sha256": "d501bd138fb56e6eb8ce113ba6a66bc9b974735b1a4bf46fdaeffca18d5a3b8a",
+    "size": 1247797,
+    "src": "088.png",
+    "at": "2026-12-14T02:23:18.118Z"
+   },
+   "originals/vimg-chatgpt-originals/089.png": {
+    "sha256": "4ab0ae0e95d92af8a635a4c0dcb1880dad2796d5772b59ae1a51e53bae546eec",
+    "size": 1252915,
+    "src": "089.png",
+    "at": "2026-12-14T02:23:19.759Z"
+   },
+   "originals/vimg-chatgpt-originals/090.png": {
+    "sha256": "6763246c4aff9082fb020b175eaf7529db55408d3d49641b16034d6100ddeaa5",
+    "size": 1048608,
+    "src": "090.png",
+    "at": "2026-12-14T02:23:20.807Z"
+   },
+   "originals/vimg-chatgpt-originals/091.png": {
+    "sha256": "460505b7b0a5e05b6b5814284349adbfbd93c5f2c7de437cc090fc41509b2bee",
+    "size": 942016,
+    "src": "091.png",
+    "at": "2026-12-14T02:23:21.973Z"
+   },
+   "originals/vimg-chatgpt-originals/092.png": {
+    "sha256": "b205a947ae78833ae1faa0d0cd3933beda81334a23b578ea42d666fba78ee488",
+    "size": 1094852,
+    "src": "092.png",
+    "at": "2026-12-14T02:23:23.106Z"
+   },
+   "originals/vimg-chatgpt-originals/093.png": {
+    "sha256": "2bcf2ac4ac18a9cd2e266de0f8d4cdd6d3c63ed39c8770a68215b47047061399",
+    "size": 1248497,
+    "src": "093.png",
+    "at": "2026-12-14T02:23:24.289Z"
+   },
+   "originals/vimg-chatgpt-originals/094.png": {
+    "sha256": "09c675b8d71f2b0f0905a76cdf4588b75a5c879e19f71a86300ab056ce7c1a98",
+    "size": 1038266,
+    "src": "094.png",
+    "at": "2026-12-14T02:23:25.368Z"
+   },
+   "originals/vimg-chatgpt-originals/095.png": {
+    "sha256": "52ddc6cc64371f4ecd079d485bc9b6a6438fc2b358f587a643f7a07bdbcb2556",
+    "size": 1006064,
+    "src": "095.png",
+    "at": "2026-12-14T02:23:26.486Z"
+   },
+   "originals/vimg-chatgpt-originals/096.png": {
+    "sha256": "76bb6ba71b3644676dc24063c1040b3bca3c34979f3d568923ed8c9d2d9a6ff2",
+    "size": 1353871,
+    "src": "096.png",
+    "at": "2026-12-14T02:23:27.558Z"
+   },
+   "originals/vimg-chatgpt-originals/097.png": {
+    "sha256": "09a46ae65fb2d43e86264e4b73338e035442d7cec61103c58c5f33ac978d73a9",
+    "size": 1104616,
+    "src": "097.png",
+    "at": "2026-12-14T02:23:28.743Z"
+   },
+   "originals/vimg-chatgpt-originals/098.png": {
+    "sha256": "124509427a2460c3f0deaacc01666b5f83ac45296d93e5abe0c86e36e8abcad3",
+    "size": 996215,
+    "src": "098.png",
+    "at": "2026-12-14T02:23:29.910Z"
+   },
+   "originals/vimg-chatgpt-originals/099.png": {
+    "sha256": "025b7c65e626f1faca442c5c6b03884c988f1596bc0c7b0d87a3e3bc01490044",
+    "size": 1117454,
+    "src": "099.png",
+    "at": "2026-12-14T02:23:31.102Z"
+   },
+   "originals/vimg-chatgpt-originals/100.png": {
+    "sha256": "e5c448aa812363542178627df2d00499fe3cdda85b39379c23379af5152ae354",
+    "size": 775925,
+    "src": "100.png",
+    "at": "2026-12-14T02:23:32.378Z"
+   },
+   "originals/vimg-chatgpt-originals/101.png": {
+    "sha256": "1b576ef49b100bad05cad9d17fa5f314cbc74901f957ca8d986fe0b38baa12fe",
+    "size": 1007675,
+    "src": "101.png",
+    "at": "2026-12-14T02:23:33.525Z"
+   },
+   "originals/vimg-chatgpt-originals/102.png": {
+    "sha256": "917d2da7a217ef0c316b6b523b52e28e72bef58ee29fd103c322127cf62dccb1",
+    "size": 809791,
+    "src": "102.png",
+    "at": "2026-12-14T02:23:34.653Z"
+   },
+   "originals/vimg-chatgpt-originals/103.png": {
+    "sha256": "e55a614e23e38aeb59cef647fcd469d4d72827917eaeb96f4c9f5808dc5a4756",
+    "size": 1216565,
+    "src": "103.png",
+    "at": "2026-12-14T02:23:35.891Z"
+   },
+   "originals/vimg-chatgpt-originals/104.png": {
+    "sha256": "76bfa7e4186f780c5dd953958286861302709a2a7c4ba59a780ae6e8f7f28f44",
+    "size": 1191800,
+    "src": "104.png",
+    "at": "2026-12-14T02:23:37.133Z"
+   },
+   "originals/vimg-chatgpt-originals/105.png": {
+    "sha256": "9456557df9d307f87f738c0dcc01a6cc6de9ace0163fa7030acc4ebc4d6c5279",
+    "size": 759719,
+    "src": "105.png",
+    "at": "2026-12-14T02:23:38.241Z"
+   },
+   "originals/vimg-chatgpt-originals/106.png": {
+    "sha256": "d6a45542eb008714b233b169a1d0c5a2e6e82ed95c70872d68f415aed5b4a21d",
+    "size": 998974,
+    "src": "106.png",
+    "at": "2026-12-14T02:23:39.345Z"
+   },
+   "originals/vimg-chatgpt-originals/107.png": {
+    "sha256": "e4c996a2bca05118c825b98c2da3ed6131eaeaa4772068b1b889bbf239791a0a",
+    "size": 811044,
+    "src": "107.png",
+    "at": "2026-12-14T02:23:40.665Z"
+   },
+   "originals/vimg-chatgpt-originals/108.png": {
+    "sha256": "0f512301d697fe49ab9d1ac0e2fa6c5a00091623da1e8799bdbf645d8f0e0553",
+    "size": 626542,
+    "src": "108.png",
+    "at": "2026-12-14T02:23:42.003Z"
+   },
+   "originals/vimg-chatgpt-originals/109.png": {
+    "sha256": "69416d7a4193fdd8f80a60d311cccb96efe3b7c0afb7f9deffa5325f5ecdd9ba",
+    "size": 1075422,
+    "src": "109.png",
+    "at": "2026-12-14T02:23:43.147Z"
+   },
+   "originals/vimg-chatgpt-originals/110.png": {
+    "sha256": "4a231386b76411263ec660677585b50b28a6218e8d205ce0acf574f96fd0253e",
+    "size": 1122333,
+    "src": "110.png",
+    "at": "2026-12-14T02:23:44.324Z"
+   },
+   "originals/vimg-chatgpt-originals/111.png": {
+    "sha256": "0a83530312034347f942f19a728f68ba8677b6541af08e360ef152d95dc0cfda",
+    "size": 1020208,
+    "src": "111.png",
+    "at": "2026-12-14T02:23:46.033Z"
+   },
+   "originals/vimg-chatgpt-originals/112.png": {
+    "sha256": "14c1db94aafe451b516f11421b33a4e1444073e83e230593636f03f87dcc3b60",
+    "size": 1071242,
+    "src": "112.png",
+    "at": "2026-12-14T02:23:48.303Z"
+   },
+   "originals/vimg-chatgpt-originals/113.png": {
+    "sha256": "5408b29f79d97ef11735e5950da874a19b226bacebc4c8076ea651ae4da98b89",
+    "size": 959503,
+    "src": "113.png",
+    "at": "2026-12-14T02:23:50.727Z"
+   },
+   "originals/vimg-chatgpt-originals/114.png": {
+    "sha256": "b28e9c1d48dac6ba20f44eeaa642aeb815d310a4dbf24d54f9079aa924ad567e",
+    "size": 1008805,
+    "src": "114.png",
+    "at": "2026-12-14T02:23:52.536Z"
+   },
+   "originals/vimg-chatgpt-originals/115.png": {
+    "sha256": "715be151ed4d2a42f0e9842b92872673184e3216ee9a8e6ada5f9cd4e82e74e1",
+    "size": 838178,
+    "src": "115.png",
+    "at": "2026-12-14T02:23:54.028Z"
+   },
+   "originals/vimg-chatgpt-originals/116.png": {
+    "sha256": "ca6bebfca2e4027e59ef475caf4bc967f9be8d6b3f3c4a65dc01163d27f07395",
+    "size": 951968,
+    "src": "116.png",
+    "at": "2026-12-14T02:23:56.075Z"
+   },
+   "originals/vimg-chatgpt-originals/117.png": {
+    "sha256": "aec726ec1785c6b5163d00bab8988256c32c89fe457c91570ec0c320dbbf47b1",
+    "size": 1047557,
+    "src": "117.png",
+    "at": "2026-12-14T02:23:57.951Z"
+   },
+   "originals/vimg-chatgpt-originals/118.png": {
+    "sha256": "7e203c69d112d57755c2d173e122c728ce059dc6e0e5f10245c0c82670fc4502",
+    "size": 921911,
+    "src": "118.png",
+    "at": "2026-12-14T02:23:59.747Z"
+   },
+   "originals/vimg-chatgpt-originals/119.png": {
+    "sha256": "102c0b6eda6dea874f88c2774c5a042a55d4d055d8dad90c71c90f72f6c124d5",
+    "size": 1132065,
+    "src": "119.png",
+    "at": "2026-12-14T02:24:01.243Z"
+   },
+   "originals/vimg-chatgpt-originals/120.png": {
+    "sha256": "a1ebd3c5693a4877a04a92ffb0ed0efe5e1f8098ec3aec3fecfb8ce92ba43049",
+    "size": 836669,
+    "src": "120.png",
+    "at": "2026-12-14T02:24:03.387Z"
+   },
+   "originals/vimg-chatgpt-originals/121.png": {
+    "sha256": "f62d7ead41e7608975bc57d06b71f86933281179cc3402d593f243d1ba1efe14",
+    "size": 902503,
+    "src": "121.png",
+    "at": "2026-12-14T02:24:05.184Z"
+   },
+   "originals/vimg-chatgpt-originals/122.png": {
+    "sha256": "53c771cef1d941868745ea9310094863bccda3fdcae55cfa103511d91c749a05",
+    "size": 1126664,
+    "src": "122.png",
+    "at": "2026-12-14T02:24:06.862Z"
+   },
+   "originals/vimg-chatgpt-originals/123.png": {
+    "sha256": "834acfde9f2537d4e2b610b9fa54e06d36fd7192eaa4eab4abc7b197f154a9c2",
+    "size": 1185015,
+    "src": "123.png",
+    "at": "2026-12-14T02:24:08.844Z"
+   },
+   "originals/vimg-chatgpt-originals/124.png": {
+    "sha256": "da4f1f86940dd87c30e499c41232f9c045ff7bd4fc8ec88e035664170becb6c7",
+    "size": 1136695,
+    "src": "124.png",
+    "at": "2026-12-14T02:24:10.884Z"
+   },
+   "originals/vimg-chatgpt-originals/125.png": {
+    "sha256": "fcb894d0692e78cc9dab7ea80a4be67b01efcb4e1a88eef08c2a1dddfcf647ea",
+    "size": 904030,
+    "src": "125.png",
+    "at": "2026-12-14T02:24:12.666Z"
+   },
+   "originals/vimg-chatgpt-originals/126.png": {
+    "sha256": "8455ca3cbf1ff048083c8d553ce08486ce59831bd802c6187cefd017b38fcfcc",
+    "size": 1098922,
+    "src": "126.png",
+    "at": "2026-12-14T02:24:14.218Z"
+   },
+   "originals/vimg-chatgpt-originals/127.png": {
+    "sha256": "892d329c82da8bac08a3761b534bee5ecf021a1ed0bd631b3559b7b783d49605",
+    "size": 993539,
+    "src": "127.png",
+    "at": "2026-12-14T02:24:15.936Z"
+   },
+   "originals/vimg-chatgpt-originals/128.png": {
+    "sha256": "304e251d4a46bb28923374e8c1640055ac30a85355ec88b548c81e671679caa8",
+    "size": 1137107,
+    "src": "128.png",
+    "at": "2026-12-14T02:24:17.366Z"
    }
   }
  },
- "updated": "2026-12-13T05:56:53.074Z"
+ "updated": "2026-12-14T02:26:38.600Z"
 }
