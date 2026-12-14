@@ -4,12 +4,15 @@
 // Tầng = tầng audio-v3 (scripts/audio-v3/s3.mjs TIERS) để rollback/kill switch cùng đơn vị; trong tầng: nhiều nhóm dùng chung trước, ngắn trước (câu ngắn dùng nhiều nhất).
 import fs from 'node:fs'; import { collect } from '../sentence-audio/corpus.mjs'; import { TIERS } from '../audio-v3/s3.mjs';
 const A = process.argv, opt = (k, d) => { const i = A.indexOf('--' + k); return i > 0 ? A[i + 1] : d; }, OUT = opt('out', '.muse-out'), SIZE = +opt('size', 200);
+// Chữ gửi Muse: corpus ghi một số từ theo âm tiết ("BI-cy-cle", "an-es-THE-sia", "ay-tee-EM") – Muse sẽ đánh vần chữ cái → gửi dạng viết thường bình thường ("bicycle", "ATM"). Giữ nguyên khóa/tên tệp đích.
+const OVERRIDE = { 'ay-tee-EM': 'ATM', 'gee-pee-AY': 'GPay', 'self-CHECK-out': 'self-checkout' };
+export const museText = t => { const x = t.trim(); if (OVERRIDE[x]) return OVERRIDE[x]; return /^[A-Za-z]+(?:-[A-Za-z]+)+$/.test(x) && x.split('-').some(g => /^[A-Z]{2,}$/.test(g)) && x.split('-').some(g => /^[a-z]+$/.test(g)) ? x.split('-').join('').toLowerCase() : t; };
 const { jobs, groups } = collect(), tierOf = new Map(), grp = new Map(), FIXED = new Set(['lesson-teacher', 'ui-lines']);
 TIERS.forEach((gs, t) => gs.forEach(g => { for (const k of groups.get(g) || []) if (!tierOf.has(k)) tierOf.set(k, t); }));
 for (const [g, ks] of groups) for (const k of ks) { if (!grp.has(k)) grp.set(k, []); grp.get(k).push(g); }
 const who = v => (v[1] === 'f' ? 'emma' : 'james'), acc = v => (v[0] === 'b' ? 'uk' : 'us'), by = new Map();
-for (const [k, j] of jobs) { const t = tierOf.get(k) ?? TIERS.length - 1, id = `${t}|${who(j.voice)}|${j.text.replace(/\s+/g, ' ').toLowerCase()}`;
-  const e = by.get(id) || { t, who: who(j.voice), text: j.text.replace(/\s+/g, ' ').trim(), keys: [], acc: new Set(), g: new Set(), fixed: false }; e.keys.push(k); e.acc.add(acc(j.voice)); (grp.get(k) || []).forEach(x => { e.g.add(x); if (FIXED.has(x)) e.fixed = true; }); by.set(id, e); }
+for (const [k, j] of jobs) { const t = tierOf.get(k) ?? TIERS.length - 1, id = `${t}|${who(j.voice)}|${museText(j.text.replace(/\s+/g, ' ').trim()).toLowerCase()}`;
+  const e = by.get(id) || { t, who: who(j.voice), text: museText(j.text.replace(/\s+/g, ' ').trim()), keys: [], acc: new Set(), g: new Set(), fixed: false }; e.keys.push(k); e.acc.add(acc(j.voice)); (grp.get(k) || []).forEach(x => { e.g.add(x); if (FIXED.has(x)) e.fixed = true; }); by.set(id, e); }
 const q = s => `"${String(s).replace(/"/g, '""')}"`, H = ['id', 'nhom', 'cau_EN', 'cau_vi_neu_app_noi_vi', 'cam_xuc', 'toc_do', 'nguon', 'giong', 'ten_tep_dich', 'khoa', 'giong_anh_my'];
 const label = t => (t === 'F' ? 'F-loigiaovien' : `T${t}`), order = [['F', [...by.values()].filter(e => e.fixed)], ...TIERS.map((_, t) => [t, [...by.values()].filter(e => e.t === t && !e.fixed)])];
 fs.mkdirSync(OUT, { recursive: true }); const toc = []; const used = new Set();
