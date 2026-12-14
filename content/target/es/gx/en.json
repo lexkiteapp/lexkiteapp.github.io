@@ -360,124 +360,124 @@
   "x": "After expressions of feeling, such as \"me alegra que\" and \"lamento que\", use the subjunctive when the subject changes. Example: \"Me alegra que estés aquí\"."
  },
  "subj-doubt": {
-  "t": "Subjunctive after doubt",
-  "x": "After doubt or denial, such as \"dudo que\" and \"no creo que\", use the subjunctive. Example: \"Dudo que llegue\"."
+  "t": "Subjunctive after doubt and denial",
+  "x": "Use the subjunctive after expressions of doubt or denial, because you present the idea as uncertain, not as a fact. Formula: \"dudo que\" / \"no creo que\" / \"no estoy seguro de que\" + present subjunctive (-ar verbs take -e endings, -er and -ir verbs take -a endings). Common mistake: \"Dudo que viene\"; say \"Dudo que venga\". Tip: \"creo que\" is certain and takes the indicative; adding \"no\" brings doubt, so the subjunctive appears. Examples: \"Dudo que llegue a tiempo.\", \"No creo que ellos vengan hoy.\""
  },
  "subj-impersonal": {
-  "t": "Subjunctive after impersonal phrases",
-  "x": "After phrases such as \"es importante que\", \"es mejor que\" and \"es posible que\", use the subjunctive. Example: \"Es mejor que vayas\"."
+  "t": "Subjunctive after impersonal expressions",
+  "x": "Use the subjunctive after impersonal expressions of opinion, need or possibility when a new subject follows \"que\". Formula: \"es importante / es mejor / es posible / es necesario\" + \"que\" + present subjunctive. Common mistake: \"Es mejor que vas\"; say \"Es mejor que vayas\". Tip: with no new subject, use an infinitive for a general idea (\"Es importante estudiar\"), but \"que\" + subjunctive for a specific person. Examples: \"Es importante que estudies todos los días.\", \"Es posible que mañana haga más frío.\""
  },
  "subj-recommend": {
-  "t": "Subjunctive after recommending",
-  "x": "After verbs such as \"recomendar\", \"pedir\" and \"sugerir\", use \"que\" and the subjunctive. Example: \"Te recomiendo que leas este libro\"."
+  "t": "Subjunctive after recommend, ask, suggest",
+  "x": "Verbs of influence (recommending, asking, suggesting) are followed by \"que\" and the present subjunctive, because you want someone else to do something. Formula: subject 1 + \"recomiendo / pido / sugiero\" + (pronoun) + \"que\" + subject 2 in the subjunctive. Common mistake: \"Te recomiendo que lees este libro\"; say \"Te recomiendo que leas este libro\". Tip: two subjects need \"que\" + subjunctive; one subject needs only an infinitive: \"Recomiendo leer este libro\". Examples: \"Te recomiendo que leas este libro.\", \"Les pedimos que apaguen sus teléfonos.\""
  },
  "subj-irregular-forms": {
-  "t": "Irregular subjunctive forms",
-  "x": "Six common verbs have irregular present subjunctive forms: \"sea\" (ser), \"esté\" (estar), \"vaya\" (ir), \"sepa\" (saber), \"haya\" (haber) and \"dé\" (dar)."
+  "t": "Irregular present subjunctive: sea, esté, vaya...",
+  "x": "Six common verbs do not follow the regular pattern in the present subjunctive. Formula: \"ser\" gives \"sea\", \"estar\" gives \"esté\", \"ir\" gives \"vaya\", \"saber\" gives \"sepa\", \"haber\" gives \"haya\" and \"dar\" gives \"dé\"; the other persons keep the same stem: \"seas\", \"estés\", \"vayas\", \"sepas\", \"den\". Common mistake: \"Espero que tú sabes la dirección\"; say \"Espero que tú sepas la dirección\". Tip: \"dé\" keeps its accent to differ from \"de\" ('of'). Examples: \"Quiero que ustedes vayan a mi casa.\", \"Ojalá que seas feliz.\""
  },
  "subj-cuando-future": {
-  "t": "Cuando with the subjunctive",
-  "x": "When \"cuando\" refers to a future event that has not happened yet, use the subjunctive. Example: \"Cuando llegue, te llamo\"."
+  "t": "Cuando + subjunctive for future events",
+  "x": "Use \"cuando\" with the present subjunctive when it points to a future event that has not happened yet. The main clause is usually in the future or a command. Formula: \"cuando\" + present subjunctive, + future / \"ir a\" / command. Common mistake: \"Cuando llego a casa, te llamaré\"; say \"Cuando llegue a casa, te llamaré\". Tip: English uses the present ('when I get home'); Spanish needs the subjunctive. For habits, use the indicative: \"Cuando llego, siempre cocino\". Examples: \"Cuando llegue a casa, te llamaré.\", \"Te avisaremos cuando lleguen los resultados.\""
  },
  "subj-para-que": {
-  "t": "Purpose with para que",
-  "x": "Use \"para que\" and the subjunctive to say the purpose of an action when the other clause has a different subject. Example: \"Te lo explico para que lo entiendas\"."
+  "t": "Para que + subjunctive: purpose",
+  "x": "Use \"para que\" + subjunctive to say the purpose of an action when the second clause has a different subject from the first. Formula: subject 1 + verb + \"para que\" + subject 2 + present subjunctive. Common mistake: \"Te doy mi número para que me llamas\"; say \"Te doy mi número para que me llames\". Tip: with the same subject there is no \"que\": \"Estudio para aprobar\" ('I study to pass'), but \"Estudio para que mi madre esté feliz\". Examples: \"Te explico esto para que lo entiendas.\", \"Abro la ventana para que entre aire fresco.\""
  },
  "indicative-vs-subjunctive": {
-  "t": "Creer: indicative or subjunctive",
-  "x": "After \"creo que\" and \"pienso que\", use the indicative. After \"no creo que\", use the subjunctive. Example: \"Creo que viene\" and \"No creo que venga\"."
+  "t": "Creer que (indicative) vs no creer que",
+  "x": "After affirmative verbs of opinion such as \"creer que\" and \"pensar que\", Spanish uses the indicative, because you state what you think is true. After a negative such as \"no creo que\", doubt appears and the subjunctive is needed. Formula: \"creo que\" + indicative; \"no creo que\" + subjunctive. Common mistake: \"No creo que viene\"; say \"No creo que venga\". Tip: the word \"no\" is the switch: indicative without it, subjunctive with it. Examples: \"Creo que viene, pero no creo que venga solo.\", \"Pienso que ellos tienen razón.\""
  },
  "imperative-clitics-affirmative": {
-  "t": "Commands with attached pronouns",
-  "x": "In affirmative commands, attach the pronouns to the end of the verb. Often a written accent is needed. Example: \"Dímelo\" and \"Siéntate\"."
+  "t": "Affirmative commands with attached pronouns",
+  "x": "In affirmative commands, object and reflexive pronouns attach to the end of the verb and are written as one word. The stress stays on the same syllable, so a written accent is often needed. Formula: command + \"me / te / se / nos\" + \"lo / la\" (indirect pronoun first, then direct). Common mistake: \"Dime lo ahora\"; say \"Dímelo ahora\". Tip: the stress does not move, so longer words get an accent: \"dime\", but \"dímelo\". Examples: \"Dímelo ahora y siéntate aquí.\", \"Tengo una duda. Explícamela, por favor.\""
  },
  "imperative-clitics-negative": {
   "t": "Negative commands with pronouns",
-  "x": "In negative commands, put the pronouns before the verb, and use the subjunctive form. Example: \"No me lo digas\"."
+  "x": "In negative commands, the pronouns go before the verb as separate words, and the verb uses the present subjunctive form, not the affirmative command. Formula: \"no\" + pronouns (indirect, then direct) + subjunctive. With tú: \"no me lo digas\"; with ustedes: \"no me lo digan\". Common mistake: \"No dímelo\"; say \"No me lo digas\". Tip: compare the pair: \"Dímelo\" (attached, with an accent) and \"No me lo digas\" (separate, no accent). Examples: \"No me lo digas ni te lo lleves.\", \"Raúl, no se lo digas a nadie.\""
  },
  "imperative-ustedes": {
   "t": "Commands for ustedes",
-  "x": "To give a command to a group, use the \"ustedes\" form of the present subjunctive. Example: \"Pasen\" and \"Siéntense\"."
+  "x": "To give a command to a group of people, use the \"ustedes\" form of the present subjunctive (one person addressed as \"usted\" takes the singular \"usted\" form). Formula: -ar verbs end in \"-en\", while -er and -ir verbs end in \"-an\"; in affirmative commands, attach the pronoun to the end. Common mistake: \"Chicos, lávate las manos\"; say \"Chicos, lávense las manos\". Tip: for negative commands, the same form stays and the pronoun moves in front: \"no se sienten\". Examples: \"Pasen y siéntense, por favor.\", \"Niños, lávense las manos antes de comer.\""
  },
  "double-object-pronouns": {
-  "t": "Two object pronouns together",
-  "x": "When two object pronouns appear together, the indirect one goes first: \"me lo\", \"te la\", \"nos los\". Example: \"Me lo dio\"."
+  "t": "Double object pronouns: me lo, te la",
+  "x": "When a sentence has two object pronouns, the indirect one (to whom) goes first and the direct one (what) second, both before the conjugated verb. Formula: \"me / te / nos\" + \"lo / la / los / las\" + verb. The direct pronoun agrees with the thing, not with the person. Common mistake: \"Lo me dio\"; say \"Me lo dio\". Tip: remember 'I before D': indirect before direct. Examples: \"Mi mamá me lo dio ayer.\", \"El pastel es para ti. Mañana te lo traigo.\""
  },
  "se-lo-rule": {
-  "t": "Se before lo, la, los, las",
-  "x": "When \"le\" or \"les\" comes before \"lo\", \"la\", \"los\" or \"las\", it changes to \"se\". Example: \"Se lo expliqué\" and not \"le lo expliqué\"."
+  "t": "Le/les becomes se before lo, la, los, las",
+  "x": "When \"le\" or \"les\" would come right before \"lo\", \"la\", \"los\" or \"las\", it changes to \"se\", which avoids two similar sounds. This \"se\" does not show number or gender; \"lo / la / los / las\" match the thing, not the person. Formula: \"se\" + \"lo / la / los / las\" + verb. Common mistake: \"Le lo expliqué a mi jefe\"; say \"Se lo expliqué a mi jefe\". Tip: add \"a ellos\" or \"a mi jefe\" when you need to clarify who receives it. Examples: \"Se lo expliqué a mi jefe.\", \"Las llaves son de los vecinos y se las devolví.\""
  },
  "se-accidental": {
-  "t": "Accidents with se me",
-  "x": "Use \"se\" plus \"me\", \"te\", \"le\", \"nos\" or \"les\" for something that happens by accident. The verb agrees with the thing, not the person. Example: \"Se me cayó el vaso\"."
+  "t": "Se me + unplanned events",
+  "x": "Use \"se\" plus \"me / te / le / nos / les\" and a third-person verb for accidents or things that just happened, as if it was not your fault. The thing is the subject, so the verb agrees with it; the person appears only in the pronoun. Formula: \"se\" + indirect pronoun + verb + thing. Common mistake: \"Se me olvidé el paraguas\"; say \"Se me olvidó el paraguas\". Tip: a plural thing means a plural verb: \"Se me cayeron las llaves\". Examples: \"Se me cayó el vaso y se me olvidó el paraguas.\", \"Se nos acabó la leche.\""
  },
  "passive-se": {
-  "t": "Passive with se",
-  "x": "Use \"se\" and the verb to say what is done without saying who does it. The verb agrees with the thing. Example: \"Se vende casa\" and \"Se venden casas\"."
+  "t": "Passive se: what is done, not who does it",
+  "x": "Use \"se\" plus a third-person verb to say what is done or sold without saying who does it, as on signs and in general facts. The verb agrees with the thing, so it is singular or plural. Formula: \"se\" + verb (third person, singular or plural) + thing. Common mistake: \"Se vende casas\"; say \"Se venden casas\". Tip: look at the noun: one thing means \"se vende una casa\", many things mean \"se venden casas\". Examples: \"Aquí se habla español y se venden frutas.\", \"Las entradas se compran en la taquilla.\""
  },
  "impersonal-se": {
-  "t": "Impersonal se",
-  "x": "Use \"se\" with a singular verb to talk about people in general, without a specific subject. Example: \"Se puede entrar\"."
+  "t": "Impersonal se: people in general",
+  "x": "Use \"se\" with a singular verb to talk about people in general ('one', 'people', 'you') with no specific subject. Formula: \"se\" + third-person singular verb + adverb, infinitive or \"a\" + person. Common mistake: \"En esta oficina se trabajan mucho\"; say \"En esta oficina se trabaja mucho\". Tip: there is no noun to agree with, so the verb stays singular: \"se puede entrar\", \"se vive bien\". Examples: \"En México se come muy bien.\", \"Se vive bien aquí.\""
  },
  "passive-ser-intro": {
-  "t": "Passive with ser",
-  "x": "To say what was done to something, use \"ser\" plus a participle. The participle agrees with the noun. Example: \"La casa fue construida\"."
+  "t": "Passive with ser + participle",
+  "x": "The passive with \"ser\" says what happened to something and puts the action first, without focusing on who did it. It is more common in writing and news. Formula: \"ser\" (any tense) + participle + optional \"por\" + agent. The participle agrees in gender and number with the subject. Common mistake: \"Las fotos fueron tomado\"; say \"Las fotos fueron tomadas\". Tip: the participle works like an adjective, so match it. Examples: \"La casa fue construida en 1990.\", \"La novela fue escrita por una autora famosa.\""
  },
  "llevar-gerund": {
-  "t": "Llevar plus gerund",
-  "x": "Use \"llevar\" plus a time expression and a gerund to say how long you have been doing something. Example: \"Llevo un año estudiando\"."
+  "t": "Llevar + time + gerund: how long",
+  "x": "Use \"llevar\" plus a time expression and a gerund (the form ending in -ando or -iendo) to say how long something has been going on up to now. Spanish uses the present, where English says 'have been -ing'. Formula: \"llevar\" (present) + time + gerund. Common mistake: \"Estoy estudiando español por tres años\"; say \"Llevo tres años estudiando español\". Tip: only \"llevar\" is conjugated; the gerund never changes. Examples: \"Llevo tres años estudiando español.\", \"Mi hermana lleva dos horas esperando el autobús.\""
  },
  "seguir-gerund": {
-  "t": "Seguir plus gerund",
-  "x": "Use \"seguir\" plus a gerund to say that an action continues. Example: \"Sigo trabajando\" means \"I am still working\"."
+  "t": "Seguir + gerund: still doing",
+  "x": "Use \"seguir\" plus a gerund (the form ending in -ando or -iendo) to say that an action continues and has not stopped. Formula: \"seguir\" conjugated + gerund. In the present, \"seguir\" changes e to i, except for nosotros: \"sigo, sigues, sigue, seguimos, siguen\". Common mistake: \"Sigo trabajar\"; say \"Sigo trabajando\". Tip: think of English 'still' or 'keep on'; \"todavía\" can add emphasis. Examples: \"Sigo trabajando en el mismo lugar.\", \"Aunque es tarde, los niños siguen jugando.\""
  },
  "soler-volver-a": {
-  "t": "Soler and volver a",
-  "x": "Use \"soler\" plus an infinitive for what you usually do. Use \"volver a\" plus an infinitive for doing something again. Example: \"Suelo caminar\" and \"Vuelvo a llamar\"."
+  "t": "Soler and volver a + infinitive",
+  "x": "Use \"soler\" plus an infinitive for what you usually do, and \"volver a\" plus an infinitive for doing something again. \"Soler\" changes o to ue, except for nosotros: \"solemos\". Formula: \"soler\" + infinitive; \"volver\" + \"a\" + infinitive. Common mistake: \"Vuelvo llamar\"; say \"Vuelvo a llamar\". Tip: \"volver a\" already means 'again', so you do not need to add \"otra vez\" or \"de nuevo\". Examples: \"Suelo caminar al trabajo.\", \"Ayer volví a llamar a mi amiga.\""
  },
  "deber-deber-de": {
-  "t": "Deber and deber de",
-  "x": "Use \"deber\" plus an infinitive for obligation. Use \"deber de\" plus an infinitive for a guess. Example: \"Debes dormir\" and \"Debe de estar cansado\"."
+  "t": "Deber vs deber de: obligation or guess",
+  "x": "\"Deber\" plus an infinitive expresses obligation or advice, while \"deber de\" plus an infinitive expresses a guess or probability. Formula: \"deber\" + infinitive = 'should / must'; \"deber de\" + infinitive = 'must (probably)'. Common mistake: \"Debes de dormir más\" when giving advice; say \"Debes dormir más\". Tip: the extra \"de\" adds the idea of 'probably'. In everyday speech many speakers use \"deber\" for both, but keeping them apart is clearest. Examples: \"Debes dormir más.\", \"Debe de estar cansado.\""
  },
  "comparatives-irregular": {
-  "t": "Irregular comparatives",
-  "x": "Four comparatives are irregular: \"mejor\" (better), \"peor\" (worse), \"mayor\" (older) and \"menor\" (younger). Do not use \"más\" before them."
+  "t": "Irregular comparatives: mejor, peor, mayor, menor",
+  "x": "Four adjectives have their own comparative forms, so you never use \"más\" with them: \"mejor\" ('better'), \"peor\" ('worse'), \"mayor\" ('older') and \"menor\" ('younger'). Formula: \"mejor / peor / mayor / menor\" + \"que\" + comparison; the plural adds -es: \"mejores amigos\". Common mistake: \"más mejor\"; say \"mejor\". Tip: \"mayor\" and \"menor\" mostly describe age; for size use \"más grande\" and \"más pequeño\". Examples: \"Mi hermano es mayor que yo, pero mi hermana es menor.\", \"Esta pizza es mejor que la de ayer.\""
  },
  "adjective-position": {
-  "t": "Adjective position and short forms",
-  "x": "Before a masculine singular noun, \"bueno\" and \"malo\" become \"buen\" and \"mal\". Before any singular noun, \"grande\" becomes \"gran\" and means \"great\". Example: \"un buen amigo\", \"una gran ciudad\"."
+  "t": "Adjective position: buen, mal, gran",
+  "x": "Before a masculine singular noun, \"bueno\" and \"malo\" lose their final -o and become \"buen\" and \"mal\". Before any singular noun, \"grande\" becomes \"gran\" and means 'great' or 'impressive', not 'big'. Formula: \"buen / mal\" + masculine noun; \"gran\" + singular noun. Common mistake: \"un bueno amigo\"; say \"un buen amigo\". Tip: after the noun the long form returns and \"grande\" means size: \"una ciudad grande\" is a big city, \"una gran ciudad\" a great one. Examples: \"Es un buen amigo y vive en una gran ciudad.\", \"Fue un mal día.\""
  },
  "relative-quien-donde": {
-  "t": "Relatives quien, donde, lo que",
-  "x": "Use \"quien\" for a person, \"donde\" for a place, and \"lo que\" for an idea or thing in general. Example: \"La mujer con quien hablé\"."
+  "t": "Relatives: quien, donde, lo que",
+  "x": "Relative pronouns join two ideas. Use \"quien\" for a person, often after a preposition, \"donde\" for a place, and \"lo que\" for an idea or a thing in general. Formula: noun + \"con quien / donde\" + clause; \"lo que\" + verb. Common mistake: \"No entiendo que dices\"; say \"No entiendo lo que dices\". Tip: \"lo que\" means 'what' or 'the thing that', and for several people use \"quienes\". Examples: \"La mujer con quien hablé es mi vecina.\", \"Esta es la ciudad donde nací.\""
  },
  "lo-neutral": {
-  "t": "Lo plus adjective",
-  "x": "Use \"lo\" plus a masculine singular adjective to talk about an idea in general. Example: \"Lo importante\" means \"the important thing\"."
+  "t": "Lo + adjective: the ... thing",
+  "x": "\"Lo\" before an adjective turns it into an abstract idea, 'the ... thing' or 'the ... part'. The adjective stays masculine singular. Formula: \"lo\" + masculine singular adjective + \"es\" / \"fue\"; also \"lo\" + adjective + \"que\" for 'how': \"lo difícil que es\", where the adjective agrees: \"lo altas que son\". Common mistake: \"La importante es descansar\"; say \"Lo importante es descansar\". Tip: think 'the ___ thing': \"lo mejor\" is 'the best thing', \"lo malo\" is 'the bad thing'. Examples: \"Lo importante es descansar.\", \"Lo bueno es que nadie salió herido.\""
  },
  "si-real-conditions": {
-  "t": "Real conditions with si",
-  "x": "For a likely condition, use \"si\" plus the present. The result is in the present or the future. Example: \"Si llueve, nos quedamos\"."
+  "t": "Si + present: real conditions",
+  "x": "For a likely or possible condition, use \"si\" followed by the present indicative. The result goes in the present (habit or general truth), the future, or a command. Formula: \"si\" + present, + present / future / command. Common mistake: \"Si lloverá, nos quedamos en casa\"; say \"Si llueve, nos quedamos en casa\". Tip: never put the future right after \"si\" in this pattern; English does the same, with 'if it rains', not 'if it will rain'. Examples: \"Si llueve, nos quedamos en casa.\", \"Si no estudias, no pasarás el examen.\""
  },
  "si-hypothetical": {
-  "t": "Imaginary situations with si",
-  "x": "For an unlikely or imaginary situation, use \"si\" plus the imperfect subjunctive, and the conditional in the result. Example: \"Si tuviera tiempo, viajaría\"."
+  "t": "Si + imperfect subjunctive: imaginary",
+  "x": "For unlikely or imaginary situations, use \"si\" with the imperfect subjunctive and put the result in the conditional. Formula: \"si\" + imperfect subjunctive (-ra form, such as \"tuviera\" or \"fueras\") + conditional (such as \"viajaría\"). Common mistake: \"Si tendría tiempo, viajaría\"; say \"Si tuviera tiempo, viajaría\". Tip: the conditional never follows \"si\"; it belongs only in the result clause, like English 'if I had..., I would...'. Examples: \"Si tuviera tiempo, viajaría más.\", \"Si tú fueras presidente, ¿qué cambiarías?\""
  },
  "por-para-contrast": {
-  "t": "Por or para",
-  "x": "Use \"por\" for cause, thanks and exchange. Use \"para\" for the person who receives something and for a deadline. Example: \"Es para ti\" and \"Gracias por todo\"."
+  "t": "Por vs para: cause, recipient, deadline",
+  "x": "\"Por\" gives a cause or reason, thanks and exchange ('in return for'). \"Para\" gives the recipient of something and a deadline. Formula: \"gracias por\" + reason; \"por\" + cause or price; \"para\" + person; \"para\" + date. Common mistake: \"Necesito el informe por el viernes\"; say \"Necesito el informe para el viernes\". Tip: \"por\" looks back at the reason ('because of'); \"para\" looks forward at the goal ('intended for'). Examples: \"Lo hice por ti, pero es para mi mamá.\", \"Muchas gracias por tu ayuda.\""
  },
  "verb-preposition-pairs": {
   "t": "Verbs with fixed prepositions",
-  "x": "Some verbs always take a certain preposition: \"soñar con\", \"pensar en\", \"depender de\". Learn the verb and its preposition together."
+  "x": "Many Spanish verbs always take a fixed preposition, and it often differs from English. Formula: \"soñar con\", \"pensar en\", \"depender de\", \"casarse con\", \"confiar en\". Common mistake: \"Sueño de viajar\"; say \"Sueño con viajar\". Tip: learn the verb and its preposition as one block: \"pensar en\" is 'to think about' and \"depender de\" is 'to depend on', so do not translate the preposition word by word. Examples: \"Pienso en ti.\", \"Sueño con viajar y dependo de mi familia.\""
  },
  "aunque-indicative": {
-  "t": "Aunque with a real fact",
-  "x": "Use \"aunque\" with the indicative when you state a fact that you know is true. Example: \"Aunque estoy cansado, sigo trabajando\"."
+  "t": "Aunque + indicative: a real fact",
+  "x": "Use \"aunque\" ('although') with the indicative when you state a fact that you know is true and only add a contrast. Formula: \"aunque\" + indicative (any tense) + main clause. Common mistake: \"Aunque esté cansado, sigo trabajando\" when you know you are tired; say \"Aunque estoy cansado, sigo trabajando\". Tip: known fact means indicative; unknown or hypothetical means subjunctive. Examples: \"Aunque estoy cansado, sigo trabajando.\", \"Aunque el examen fue difícil, todos aprobaron.\""
  },
  "reported-simple": {
-  "t": "Reporting what someone said",
-  "x": "To report what someone said, use \"dijo que\" and move the verb into the past. Example: \"Ana dijo: Estoy cansada\" becomes \"Ana dijo que estaba cansada\"."
+  "t": "Reported speech with dijo que",
+  "x": "To report what someone said, use \"dijo que\" followed by a verb that moves back in time. The pronouns and persons change too. Formula: present becomes imperfect (\"estoy\" to \"estaba\"), \"voy a\" becomes \"iba a\", and \"puedo\" becomes \"podía\". Common mistake: \"Ana dijo que estar cansada\"; say \"Ana dijo que estaba cansada\". Tip: Spanish uses no quotation marks here; just \"que\" plus the shifted verb. Examples: \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
   "t": "Questions inside sentences",

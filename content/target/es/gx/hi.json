@@ -360,124 +360,124 @@
   "x": "\"me alegra que\" और \"lamento que\" जैसे भाव प्रकट करने वाले पदों के बाद, जब कर्ता बदल जाए, तो subjunctive का प्रयोग करें। उदाहरण: \"Me alegra que estés aquí\"।"
  },
  "subj-doubt": {
-  "t": "संदेह के बाद subjunctive",
-  "x": "\"dudo que\" और \"no creo que\" जैसे संदेह या इनकार के बाद subjunctive का प्रयोग करें। उदाहरण: \"Dudo que llegue\"।"
+  "t": "संदेह और इनकार के बाद Subjunctive",
+  "x": "संदेह या इनकार वाले भावों के बाद subjunctive का प्रयोग करें, क्योंकि आप बात को तथ्य नहीं, अनिश्चित बताते हैं। सूत्र: \"dudo que\" / \"no creo que\" / \"no estoy seguro de que\" + present subjunctive (-ar क्रियाओं में -e अंत, -er और -ir क्रियाओं में -a अंत)। आम गलती: \"Dudo que viene\"; सही है \"Dudo que venga\"। सुझाव: \"creo que\" निश्चितता है और indicative लेता है; \"no\" जोड़ने से संदेह आता है, इसलिए subjunctive आता है। उदाहरण: \"Dudo que llegue a tiempo.\", \"No creo que ellos vengan hoy.\""
  },
  "subj-impersonal": {
-  "t": "भावार्थक पदों के बाद subjunctive",
-  "x": "\"es importante que\", \"es mejor que\" और \"es posible que\" जैसे पदों के बाद subjunctive का प्रयोग करें। उदाहरण: \"Es mejor que vayas\"।"
+  "t": "अव्यक्तिक अभिव्यक्तियों के बाद Subjunctive",
+  "x": "राय, ज़रूरत या संभावना वाली अव्यक्तिक अभिव्यक्तियों के बाद, जब \"que\" के बाद नया कर्ता हो, तो subjunctive का प्रयोग करें। सूत्र: \"es importante / es mejor / es posible / es necesario\" + \"que\" + present subjunctive। आम गलती: \"Es mejor que vas\"; सही है \"Es mejor que vayas\"। सुझाव: नया कर्ता न हो तो सामान्य विचार के लिए infinitive लें (\"Es importante estudiar\"), पर किसी विशेष व्यक्ति के लिए \"que\" + subjunctive। उदाहरण: \"Es importante que estudies todos los días.\", \"Es posible que mañana haga más frío.\""
  },
  "subj-recommend": {
-  "t": "सुझाव के बाद subjunctive",
-  "x": "\"recomendar\", \"pedir\" और \"sugerir\" जैसी क्रियाओं के बाद \"que\" और subjunctive का प्रयोग करें। उदाहरण: \"Te recomiendo que leas este libro\"।"
+  "t": "सलाह, अनुरोध, सुझाव के बाद Subjunctive",
+  "x": "प्रभाव वाली क्रियाओं (सलाह देना, माँगना, सुझाना) के बाद \"que\" और present subjunctive आता है, क्योंकि आप चाहते हैं कि कोई और कुछ करे। सूत्र: कर्ता 1 + \"recomiendo / pido / sugiero\" + (सर्वनाम) + \"que\" + कर्ता 2 subjunctive में। आम गलती: \"Te recomiendo que lees este libro\"; सही है \"Te recomiendo que leas este libro\"। सुझाव: दो कर्ता हों तो \"que\" + subjunctive; एक कर्ता हो तो सिर्फ़ infinitive: \"Recomiendo leer este libro\"। उदाहरण: \"Te recomiendo que leas este libro.\", \"Les pedimos que apaguen sus teléfonos.\""
  },
  "subj-irregular-forms": {
-  "t": "अनियमित subjunctive रूप",
-  "x": "छह आम क्रियाओं के वर्तमान subjunctive रूप अनियमित हैं: \"sea\" (ser), \"esté\" (estar), \"vaya\" (ir), \"sepa\" (saber), \"haya\" (haber) और \"dé\" (dar)।"
+  "t": "अनियमित present subjunctive: sea, esté, vaya...",
+  "x": "छह आम क्रियाएँ present subjunctive में नियमित ढाँचे का पालन नहीं करतीं। सूत्र: \"ser\" से \"sea\", \"estar\" से \"esté\", \"ir\" से \"vaya\", \"saber\" से \"sepa\", \"haber\" से \"haya\" और \"dar\" से \"dé\"; बाकी पुरुषों में वही धातु रहती है: \"seas\", \"estés\", \"vayas\", \"sepas\", \"den\"। आम गलती: \"Espero que tú sabes la dirección\"; सही है \"Espero que tú sepas la dirección\"। सुझाव: \"dé\" का accent \"de\" ('का') से अलग दिखाने के लिए रहता है। उदाहरण: \"Quiero que ustedes vayan a mi casa.\", \"Ojalá que seas feliz.\""
  },
  "subj-cuando-future": {
-  "t": "Cuando के साथ subjunctive",
-  "x": "जब \"cuando\" किसी ऐसी भविष्य की घटना की ओर इशारा करे जो अभी हुई नहीं है, तो subjunctive का प्रयोग करें। उदाहरण: \"Cuando llegue, te llamo\"।"
+  "t": "भविष्य की घटनाओं के लिए Cuando + subjunctive",
+  "x": "जब \"cuando\" ऐसी भावी घटना की ओर इशारा करे जो अभी हुई नहीं है, तब उसके साथ present subjunctive का प्रयोग करें। मुख्य उपवाक्य प्रायः भविष्य या आदेश में होता है। सूत्र: \"cuando\" + present subjunctive, + भविष्य / \"ir a\" / आदेश। आम गलती: \"Cuando llego a casa, te llamaré\"; सही है \"Cuando llegue a casa, te llamaré\"। सुझाव: अंग्रेज़ी में वर्तमान चलता है ('when I get home'); स्पेनिश में subjunctive चाहिए। आदतों के लिए indicative लें: \"Cuando llego, siempre cocino\"। उदाहरण: \"Cuando llegue a casa, te llamaré.\", \"Te avisaremos cuando lleguen los resultados.\""
  },
  "subj-para-que": {
-  "t": "para que से उद्देश्य",
-  "x": "जब दूसरे उपवाक्य का कर्ता अलग हो, तब किसी काम का उद्देश्य बताने के लिए \"para que\" और subjunctive का प्रयोग करें। उदाहरण: \"Te lo explico para que lo entiendas\"।"
+  "t": "Para que + subjunctive: उद्देश्य",
+  "x": "जब दूसरे उपवाक्य का कर्ता पहले से अलग हो, तब किसी कार्य का उद्देश्य बताने के लिए \"para que\" + subjunctive का प्रयोग करें। सूत्र: कर्ता 1 + क्रिया + \"para que\" + कर्ता 2 + present subjunctive। आम गलती: \"Te doy mi número para que me llamas\"; सही है \"Te doy mi número para que me llames\"। सुझाव: कर्ता एक ही हो तो \"que\" नहीं आता: \"Estudio para aprobar\" ('मैं पास होने के लिए पढ़ता हूँ'), पर \"Estudio para que mi madre esté feliz\"। उदाहरण: \"Te explico esto para que lo entiendas.\", \"Abro la ventana para que entre aire fresco.\""
  },
  "indicative-vs-subjunctive": {
-  "t": "Creer: indicative या subjunctive",
-  "x": "\"creo que\" और \"pienso que\" के बाद indicative का प्रयोग करें। \"no creo que\" के बाद subjunctive का प्रयोग करें। उदाहरण: \"Creo que viene\" और \"No creo que venga\"।"
+  "t": "Creer que (indicative) बनाम no creer que",
+  "x": "\"creer que\" और \"pensar que\" जैसी राय वाली सकारात्मक क्रियाओं के बाद स्पेनिश indicative लेती है, क्योंकि आप वही बताते हैं जो आपको सच लगता है। \"no creo que\" जैसे नकारात्मक रूप के बाद संदेह आ जाता है और subjunctive ज़रूरी है। सूत्र: \"creo que\" + indicative; \"no creo que\" + subjunctive। आम गलती: \"No creo que viene\"; सही है \"No creo que venga\"। सुझाव: शब्द \"no\" स्विच है: उसके बिना indicative, उसके साथ subjunctive। उदाहरण: \"Creo que viene, pero no creo que venga solo.\", \"Pienso que ellos tienen razón.\""
  },
  "imperative-clitics-affirmative": {
-  "t": "जुड़े सर्वनामों वाले आदेश",
-  "x": "सकारात्मक आदेशों में सर्वनामों को क्रिया के अंत में जोड़ें। अक्सर लिखित मात्रा-चिह्न की ज़रूरत पड़ती है। उदाहरण: \"Dímelo\" और \"Siéntate\"।"
+  "t": "जुड़े सर्वनामों वाले सकारात्मक आदेश",
+  "x": "सकारात्मक आदेशों में कर्म और स्वयंवाचक सर्वनाम क्रिया के अंत में जुड़ जाते हैं और एक ही शब्द की तरह लिखे जाते हैं। बल उसी अक्षर पर रहता है, इसलिए प्रायः लिखित accent चाहिए। सूत्र: आदेश + \"me / te / se / nos\" + \"lo / la\" (पहले अप्रत्यक्ष, फिर प्रत्यक्ष सर्वनाम)। आम गलती: \"Dime lo ahora\"; सही है \"Dímelo ahora\"। सुझाव: बल नहीं हिलता, इसलिए लंबे शब्दों पर accent लगता है: \"dime\", पर \"dímelo\"। उदाहरण: \"Dímelo ahora y siéntate aquí.\", \"Tengo una duda. Explícamela, por favor.\""
  },
  "imperative-clitics-negative": {
-  "t": "सर्वनामों वाले नकारात्मक आदेश",
-  "x": "नकारात्मक आदेशों में सर्वनामों को क्रिया से पहले रखें और subjunctive रूप का प्रयोग करें। उदाहरण: \"No me lo digas\"।"
+  "t": "सर्वनामों के साथ नकारात्मक आदेश",
+  "x": "नकारात्मक आदेशों में सर्वनाम क्रिया से पहले अलग शब्दों के रूप में आते हैं, और क्रिया सकारात्मक आदेश वाले रूप में नहीं, present subjunctive रूप में होती है। सूत्र: \"no\" + सर्वनाम (अप्रत्यक्ष, फिर प्रत्यक्ष) + subjunctive। tú के साथ: \"no me lo digas\"; ustedes के साथ: \"no me lo digan\"। आम गलती: \"No dímelo\"; सही है \"No me lo digas\"। सुझाव: जोड़ी की तुलना करें: \"Dímelo\" (जुड़ा हुआ, accent के साथ) और \"No me lo digas\" (अलग-अलग, बिना accent)। उदाहरण: \"No me lo digas ni te lo lleves.\", \"Raúl, no se lo digas a nadie.\""
  },
  "imperative-ustedes": {
   "t": "ustedes के लिए आदेश",
-  "x": "किसी समूह को आदेश देने के लिए वर्तमान subjunctive के \"ustedes\" रूप का प्रयोग करें। उदाहरण: \"Pasen\" और \"Siéntense\"।"
+  "x": "लोगों के समूह को आदेश देने के लिए present subjunctive का \"ustedes\" रूप लें (एक व्यक्ति को \"usted\" कहकर संबोधित करें तो एकवचन \"usted\" रूप लगता है)। सूत्र: -ar क्रियाएँ \"-en\" पर और -er तथा -ir क्रियाएँ \"-an\" पर समाप्त होती हैं; सकारात्मक आदेशों में सर्वनाम अंत में जोड़ें। आम गलती: \"Chicos, lávate las manos\"; सही है \"Chicos, lávense las manos\"। सुझाव: नकारात्मक आदेश में यही रूप रहता है और सर्वनाम आगे आ जाता है: \"no se sienten\"। उदाहरण: \"Pasen y siéntense, por favor.\", \"Niños, lávense las manos antes de comer.\""
  },
  "double-object-pronouns": {
-  "t": "दो कर्म सर्वनाम साथ-साथ",
-  "x": "जब दो कर्म सर्वनाम साथ आएँ, तो अप्रत्यक्ष वाला पहले आता है: \"me lo\", \"te la\", \"nos los\"। उदाहरण: \"Me lo dio\"।"
+  "t": "दोहरे कर्म सर्वनाम: me lo, te la",
+  "x": "जब वाक्य में दो कर्म सर्वनाम हों, तो अप्रत्यक्ष (किसे) पहले और प्रत्यक्ष (क्या) दूसरे स्थान पर आता है, दोनों संयुग्मित क्रिया से पहले। सूत्र: \"me / te / nos\" + \"lo / la / los / las\" + क्रिया। प्रत्यक्ष सर्वनाम वस्तु से मेल खाता है, व्यक्ति से नहीं। आम गलती: \"Lo me dio\"; सही है \"Me lo dio\"। सुझाव: याद रखें 'I before D': अप्रत्यक्ष प्रत्यक्ष से पहले। उदाहरण: \"Mi mamá me lo dio ayer.\", \"El pastel es para ti. Mañana te lo traigo.\""
  },
  "se-lo-rule": {
-  "t": "lo, la, los, las से पहले se",
-  "x": "जब \"le\" या \"les\" के बाद \"lo\", \"la\", \"los\" या \"las\" आए, तो वह \"se\" में बदल जाता है। उदाहरण: \"Se lo expliqué\", न कि \"le lo expliqué\"।"
+  "t": "lo, la, los, las से पहले le/les बनता है se",
+  "x": "जब \"le\" या \"les\" सीधे \"lo\", \"la\", \"los\" या \"las\" से पहले आने वाला हो, तो वह \"se\" में बदल जाता है, जिससे दो एक-जैसी ध्वनियाँ नहीं टकरातीं। यह \"se\" वचन या लिंग नहीं दिखाता; \"lo / la / los / las\" वस्तु से मेल खाते हैं, व्यक्ति से नहीं। सूत्र: \"se\" + \"lo / la / los / las\" + क्रिया। आम गलती: \"Le lo expliqué a mi jefe\"; सही है \"Se lo expliqué a mi jefe\"। सुझाव: कौन पाने वाला है यह स्पष्ट करना हो तो \"a ellos\" या \"a mi jefe\" जोड़ें। उदाहरण: \"Se lo expliqué a mi jefe.\", \"Las llaves son de los vecinos y se las devolví.\""
  },
  "se-accidental": {
-  "t": "se me से अनजाने में हुई घटनाएँ",
-  "x": "अनजाने में हुई घटना के लिए \"se\" के साथ \"me\", \"te\", \"le\", \"nos\" या \"les\" का प्रयोग करें। क्रिया व्यक्ति के नहीं, चीज़ के अनुसार बदलती है। उदाहरण: \"Se me cayó el vaso\"।"
+  "t": "Se me + अनियोजित घटनाएँ",
+  "x": "दुर्घटनाओं या अपने-आप हो गई बातों के लिए, मानो आपकी गलती न हो, \"se\" के साथ \"me / te / le / nos / les\" और तृतीय पुरुष क्रिया का प्रयोग करें। वस्तु कर्ता होती है, इसलिए क्रिया उसी से मेल खाती है; व्यक्ति केवल सर्वनाम में दिखता है। सूत्र: \"se\" + अप्रत्यक्ष सर्वनाम + क्रिया + वस्तु। आम गलती: \"Se me olvidé el paraguas\"; सही है \"Se me olvidó el paraguas\"। सुझाव: बहुवचन वस्तु हो तो बहुवचन क्रिया: \"Se me cayeron las llaves\"। उदाहरण: \"Se me cayó el vaso y se me olvidó el paraguas.\", \"Se nos acabó la leche.\""
  },
  "passive-se": {
-  "t": "se के साथ कर्मवाच्य",
-  "x": "किसने किया, यह बताए बिना कि क्या किया जाता है, यह कहने के लिए \"se\" और क्रिया का प्रयोग करें। क्रिया चीज़ के अनुसार बदलती है। उदाहरण: \"Se vende casa\" और \"Se venden casas\"।"
+  "t": "Passive se: क्या किया जाता है, कौन करता है नहीं",
+  "x": "यह बताने के लिए कि क्या किया या बेचा जाता है, बिना यह कहे कि कौन करता है (जैसे संकेत-पट्टों और सामान्य तथ्यों में), \"se\" के साथ तृतीय पुरुष क्रिया का प्रयोग करें। क्रिया वस्तु से मेल खाती है, इसलिए एकवचन या बहुवचन होती है। सूत्र: \"se\" + क्रिया (तृतीय पुरुष, एकवचन या बहुवचन) + वस्तु। आम गलती: \"Se vende casas\"; सही है \"Se venden casas\"। सुझाव: संज्ञा देखें: एक वस्तु हो तो \"se vende una casa\", कई हों तो \"se venden casas\"। उदाहरण: \"Aquí se habla español y se venden frutas.\", \"Las entradas se compran en la taquilla.\""
  },
  "impersonal-se": {
-  "t": "भावार्थक se",
-  "x": "बिना किसी ख़ास कर्ता के, आम लोगों के बारे में बात करने के लिए एकवचन क्रिया के साथ \"se\" का प्रयोग करें। उदाहरण: \"Se puede entrar\"।"
+  "t": "Impersonal se: सामान्य लोग",
+  "x": "किसी विशेष कर्ता के बिना सामान्य लोगों ('कोई', 'लोग', 'आप') की बात करने के लिए \"se\" के साथ एकवचन क्रिया का प्रयोग करें। सूत्र: \"se\" + तृतीय पुरुष एकवचन क्रिया + क्रिया-विशेषण, infinitive या \"a\" + व्यक्ति। आम गलती: \"En esta oficina se trabajan mucho\"; सही है \"En esta oficina se trabaja mucho\"। सुझाव: मेल खाने के लिए कोई संज्ञा नहीं है, इसलिए क्रिया एकवचन ही रहती है: \"se puede entrar\", \"se vive bien\"। उदाहरण: \"En México se come muy bien.\", \"Se vive bien aquí.\""
  },
  "passive-ser-intro": {
-  "t": "ser के साथ कर्मवाच्य",
-  "x": "किसी चीज़ के साथ क्या किया गया, यह बताने के लिए \"ser\" के साथ कृदंत लगाएँ। कृदंत संज्ञा के अनुसार बदलता है। उदाहरण: \"La casa fue construida\"।"
+  "t": "ser + participle के साथ कर्मवाच्य",
+  "x": "\"ser\" वाला कर्मवाच्य बताता है कि किसी चीज़ के साथ क्या हुआ, और क्रिया को पहले रखता है, यह ध्यान दिए बिना कि किसने किया। यह लेखन और समाचारों में अधिक आम है। सूत्र: \"ser\" (किसी भी काल में) + participle + वैकल्पिक \"por\" + कर्ता। participle लिंग और वचन में कर्ता से मेल खाता है। आम गलती: \"Las fotos fueron tomado\"; सही है \"Las fotos fueron tomadas\"। सुझाव: participle विशेषण की तरह काम करता है, इसलिए उसे मिलाएँ। उदाहरण: \"La casa fue construida en 1990.\", \"La novela fue escrita por una autora famosa.\""
  },
  "llevar-gerund": {
-  "t": "Llevar और gerund",
-  "x": "आप कितने समय से कुछ कर रहे हैं, यह बताने के लिए \"llevar\", समय का पद और gerund लगाएँ। उदाहरण: \"Llevo un año estudiando\"।"
+  "t": "Llevar + समय + gerund: कब से",
+  "x": "अब तक कोई बात कितने समय से चल रही है, यह बताने के लिए \"llevar\", समय-सूचक और gerund (-ando या -iendo वाला रूप) का प्रयोग करें। जहाँ अंग्रेज़ी 'have been -ing' कहती है, वहाँ स्पेनिश वर्तमान लेती है। सूत्र: \"llevar\" (वर्तमान) + समय + gerund। आम गलती: \"Estoy estudiando español por tres años\"; सही है \"Llevo tres años estudiando español\"। सुझाव: केवल \"llevar\" का रूप बदलता है; gerund कभी नहीं बदलता। उदाहरण: \"Llevo tres años estudiando español.\", \"Mi hermana lleva dos horas esperando el autobús.\""
  },
  "seguir-gerund": {
-  "t": "Seguir और gerund",
-  "x": "कोई काम जारी है, यह बताने के लिए \"seguir\" के साथ gerund लगाएँ। उदाहरण: \"Sigo trabajando\" का मतलब है \"I am still working\" (मैं अब भी काम कर रहा हूँ)।"
+  "t": "Seguir + gerund: अब भी कर रहे हैं",
+  "x": "यह बताने के लिए कि कोई क्रिया जारी है और रुकी नहीं है, \"seguir\" के साथ gerund (-ando या -iendo वाला रूप) का प्रयोग करें। सूत्र: संयुग्मित \"seguir\" + gerund। वर्तमान में \"seguir\" में e बदलकर i हो जाता है, nosotros को छोड़कर: \"sigo, sigues, sigue, seguimos, siguen\"। आम गलती: \"Sigo trabajar\"; सही है \"Sigo trabajando\"। सुझाव: अंग्रेज़ी के 'still' या 'keep on' के बारे में सोचें; \"todavía\" ज़ोर जोड़ सकता है। उदाहरण: \"Sigo trabajando en el mismo lugar.\", \"Aunque es tarde, los niños siguen jugando.\""
  },
  "soler-volver-a": {
-  "t": "Soler और volver a",
-  "x": "आप आम तौर पर जो करते हैं, उसके लिए \"soler\" के साथ क्रिया का मूल रूप लगाएँ। कुछ दोबारा करने के लिए \"volver a\" के साथ क्रिया का मूल रूप लगाएँ। उदाहरण: \"Suelo caminar\" और \"Vuelvo a llamar\"।"
+  "t": "Soler और volver a + infinitive",
+  "x": "जो आप आम तौर पर करते हैं उसके लिए \"soler\" + infinitive, और कुछ फिर से करने के लिए \"volver a\" + infinitive का प्रयोग करें। \"Soler\" में o बदलकर ue होता है, nosotros को छोड़कर: \"solemos\"। सूत्र: \"soler\" + infinitive; \"volver\" + \"a\" + infinitive। आम गलती: \"Vuelvo llamar\"; सही है \"Vuelvo a llamar\"। सुझाव: \"volver a\" का अर्थ पहले से 'फिर से' है, इसलिए \"otra vez\" या \"de nuevo\" जोड़ने की ज़रूरत नहीं। उदाहरण: \"Suelo caminar al trabajo.\", \"Ayer volví a llamar a mi amiga.\""
  },
  "deber-deber-de": {
-  "t": "Deber और deber de",
-  "x": "कर्तव्य के लिए \"deber\" के साथ क्रिया का मूल रूप लगाएँ। अंदाज़े के लिए \"deber de\" के साथ क्रिया का मूल रूप लगाएँ। उदाहरण: \"Debes dormir\" और \"Debe de estar cansado\"।"
+  "t": "Deber बनाम deber de: कर्तव्य या अनुमान",
+  "x": "\"Deber\" + infinitive कर्तव्य या सलाह दर्शाता है, जबकि \"deber de\" + infinitive अनुमान या संभावना दर्शाता है। सूत्र: \"deber\" + infinitive = 'चाहिए / ज़रूरी'; \"deber de\" + infinitive = 'होगा (शायद)'। आम गलती: सलाह देते समय \"Debes de dormir más\"; सही है \"Debes dormir más\"। सुझाव: अतिरिक्त \"de\" 'शायद' का भाव जोड़ता है। रोज़मर्रा की बोलचाल में कई लोग दोनों के लिए \"deber\" लेते हैं, पर दोनों को अलग रखना सबसे स्पष्ट है। उदाहरण: \"Debes dormir más.\", \"Debe de estar cansado.\""
  },
  "comparatives-irregular": {
-  "t": "अनियमित तुलनात्मक रूप",
-  "x": "चार तुलनात्मक रूप अनियमित हैं: \"mejor\" (बेहतर), \"peor\" (बदतर), \"mayor\" (बड़ा) और \"menor\" (छोटा)। इनसे पहले \"más\" न लगाएँ।"
+  "t": "अनियमित तुलनात्मक: mejor, peor, mayor, menor",
+  "x": "चार विशेषणों के अपने तुलनात्मक रूप हैं, इसलिए इनके साथ \"más\" कभी नहीं लगता: \"mejor\" ('बेहतर'), \"peor\" ('बदतर'), \"mayor\" ('बड़ा, उम्र में') और \"menor\" ('छोटा, उम्र में')। सूत्र: \"mejor / peor / mayor / menor\" + \"que\" + तुलना; बहुवचन में -es जुड़ता है: \"mejores amigos\"। आम गलती: \"más mejor\"; सही है \"mejor\"। सुझाव: \"mayor\" और \"menor\" अधिकतर उम्र बताते हैं; आकार के लिए \"más grande\" और \"más pequeño\" लें। उदाहरण: \"Mi hermano es mayor que yo, pero mi hermana es menor.\", \"Esta pizza es mejor que la de ayer.\""
  },
  "adjective-position": {
-  "t": "विशेषण की जगह और छोटे रूप",
-  "x": "पुल्लिंग एकवचन संज्ञा से पहले \"bueno\" और \"malo\" बदलकर \"buen\" और \"mal\" हो जाते हैं। किसी भी एकवचन संज्ञा से पहले \"grande\" बदलकर \"gran\" हो जाता है और इसका मतलब \"great\" (महान) होता है। उदाहरण: \"un buen amigo\", \"una gran ciudad\"।"
+  "t": "विशेषण की स्थिति: buen, mal, gran",
+  "x": "पुल्लिंग एकवचन संज्ञा से पहले \"bueno\" और \"malo\" का अंतिम -o हट जाता है और वे \"buen\" तथा \"mal\" बन जाते हैं। किसी भी एकवचन संज्ञा से पहले \"grande\" \"gran\" बन जाता है और उसका अर्थ 'महान' या 'प्रभावशाली' होता है, 'बड़ा' नहीं। सूत्र: \"buen / mal\" + पुल्लिंग संज्ञा; \"gran\" + एकवचन संज्ञा। आम गलती: \"un bueno amigo\"; सही है \"un buen amigo\"। सुझाव: संज्ञा के बाद लंबा रूप लौट आता है और \"grande\" आकार बताता है: \"una ciudad grande\" बड़ा शहर है, \"una gran ciudad\" महान शहर। उदाहरण: \"Es un buen amigo y vive en una gran ciudad.\", \"Fue un mal día.\""
  },
  "relative-quien-donde": {
-  "t": "संबंधसूचक quien, donde, lo que",
-  "x": "व्यक्ति के लिए \"quien\", जगह के लिए \"donde\", और किसी सामान्य विचार या चीज़ के लिए \"lo que\" का प्रयोग करें। उदाहरण: \"La mujer con quien hablé\"।"
+  "t": "संबंधवाचक: quien, donde, lo que",
+  "x": "संबंधवाचक सर्वनाम दो विचारों को जोड़ते हैं। व्यक्ति के लिए \"quien\" (प्रायः पूर्वसर्ग के बाद), स्थान के लिए \"donde\", और किसी विचार या सामान्य चीज़ के लिए \"lo que\" लें। सूत्र: संज्ञा + \"con quien / donde\" + उपवाक्य; \"lo que\" + क्रिया। आम गलती: \"No entiendo que dices\"; सही है \"No entiendo lo que dices\"। सुझाव: \"lo que\" का अर्थ 'जो बात' है, और कई लोगों के लिए \"quienes\" लें। उदाहरण: \"La mujer con quien hablé es mi vecina.\", \"Esta es la ciudad donde nací.\""
  },
  "lo-neutral": {
-  "t": "Lo और विशेषण",
-  "x": "किसी सामान्य विचार के बारे में बात करने के लिए \"lo\" के साथ पुल्लिंग एकवचन विशेषण लगाएँ। उदाहरण: \"Lo importante\" का मतलब है \"the important thing\" (जो महत्वपूर्ण बात है)।"
+  "t": "Lo + विशेषण: ...वाली बात",
+  "x": "विशेषण से पहले \"Lo\" उसे अमूर्त विचार बना देता है: '...वाली बात' या '...वाला पहलू'। विशेषण पुल्लिंग एकवचन ही रहता है। सूत्र: \"lo\" + पुल्लिंग एकवचन विशेषण + \"es\" / \"fue\"; 'कितना' के लिए \"lo\" + विशेषण + \"que\" भी: \"lo difícil que es\", जहाँ विशेषण मेल खाता है: \"lo altas que son\"। आम गलती: \"La importante es descansar\"; सही है \"Lo importante es descansar\"। सुझाव: 'वह ___ बात' सोचें: \"lo mejor\" 'सबसे अच्छी बात', \"lo malo\" 'बुरी बात'। उदाहरण: \"Lo importante es descansar.\", \"Lo bueno es que nadie salió herido.\""
  },
  "si-real-conditions": {
-  "t": "si से वास्तविक शर्तें",
-  "x": "संभावित शर्त के लिए \"si\" के साथ वर्तमान काल का प्रयोग करें। परिणाम वर्तमान या भविष्य में होता है। उदाहरण: \"Si llueve, nos quedamos\"।"
+  "t": "Si + वर्तमान: वास्तविक शर्तें",
+  "x": "संभावित या हो सकने वाली शर्त के लिए \"si\" के बाद present indicative लें। परिणाम वर्तमान (आदत या सामान्य सत्य), भविष्य या आदेश में आता है। सूत्र: \"si\" + वर्तमान, + वर्तमान / भविष्य / आदेश। आम गलती: \"Si lloverá, nos quedamos en casa\"; सही है \"Si llueve, nos quedamos en casa\"। सुझाव: इस ढाँचे में \"si\" के ठीक बाद कभी भविष्य न रखें; अंग्रेज़ी भी यही करती है: 'if it rains', 'if it will rain' नहीं। उदाहरण: \"Si llueve, nos quedamos en casa.\", \"Si no estudias, no pasarás el examen.\""
  },
  "si-hypothetical": {
-  "t": "si से काल्पनिक स्थितियाँ",
-  "x": "असंभव या काल्पनिक स्थिति के लिए \"si\" के साथ imperfect subjunctive और परिणाम में conditional का प्रयोग करें। उदाहरण: \"Si tuviera tiempo, viajaría\"।"
+  "t": "Si + imperfect subjunctive: काल्पनिक",
+  "x": "असंभावित या काल्पनिक स्थितियों के लिए \"si\" के साथ imperfect subjunctive लें और परिणाम conditional में रखें। सूत्र: \"si\" + imperfect subjunctive (-ra रूप, जैसे \"tuviera\" या \"fueras\") + conditional (जैसे \"viajaría\")। आम गलती: \"Si tendría tiempo, viajaría\"; सही है \"Si tuviera tiempo, viajaría\"। सुझाव: conditional \"si\" के बाद कभी नहीं आता; वह केवल परिणाम वाले उपवाक्य में होता है, अंग्रेज़ी 'if I had..., I would...' की तरह। उदाहरण: \"Si tuviera tiempo, viajaría más.\", \"Si tú fueras presidente, ¿qué cambiarías?\""
  },
  "por-para-contrast": {
-  "t": "Por या para",
-  "x": "कारण, धन्यवाद और अदला-बदली के लिए \"por\" का प्रयोग करें। कुछ पाने वाले व्यक्ति और समय-सीमा के लिए \"para\" का प्रयोग करें। उदाहरण: \"Es para ti\" और \"Gracias por todo\"।"
+  "t": "Por बनाम para: कारण, प्राप्तकर्ता, समय-सीमा",
+  "x": "\"Por\" कारण या वजह, धन्यवाद और अदला-बदली ('के बदले') बताता है। \"Para\" किसी चीज़ का प्राप्तकर्ता और समय-सीमा बताता है। सूत्र: \"gracias por\" + कारण; \"por\" + कारण या कीमत; \"para\" + व्यक्ति; \"para\" + तारीख। आम गलती: \"Necesito el informe por el viernes\"; सही है \"Necesito el informe para el viernes\"। सुझाव: \"por\" वजह की ओर पीछे देखता है ('के कारण'); \"para\" लक्ष्य की ओर आगे देखता है ('के लिए')। उदाहरण: \"Lo hice por ti, pero es para mi mamá.\", \"Muchas gracias por tu ayuda.\""
  },
  "verb-preposition-pairs": {
-  "t": "तय पूर्वसर्ग वाली क्रियाएँ",
-  "x": "कुछ क्रियाओं के साथ हमेशा एक ख़ास पूर्वसर्ग आता है: \"soñar con\", \"pensar en\", \"depender de\"। क्रिया और उसका पूर्वसर्ग साथ-साथ सीखें।"
+  "t": "निश्चित पूर्वसर्ग वाली क्रियाएँ",
+  "x": "कई स्पेनिश क्रियाएँ हमेशा एक निश्चित पूर्वसर्ग लेती हैं, जो प्रायः अंग्रेज़ी से अलग होता है। सूत्र: \"soñar con\", \"pensar en\", \"depender de\", \"casarse con\", \"confiar en\"। आम गलती: \"Sueño de viajar\"; सही है \"Sueño con viajar\"। सुझाव: क्रिया और उसके पूर्वसर्ग को एक इकाई की तरह सीखें: \"pensar en\" 'के बारे में सोचना' है और \"depender de\" 'पर निर्भर होना' है, इसलिए पूर्वसर्ग का शब्दशः अनुवाद न करें। उदाहरण: \"Pienso en ti.\", \"Sueño con viajar y dependo de mi familia.\""
  },
  "aunque-indicative": {
-  "t": "Aunque के साथ वास्तविक तथ्य",
-  "x": "जब आप ऐसा तथ्य बताएँ जिसे आप सच जानते हैं, तो \"aunque\" के साथ indicative का प्रयोग करें। उदाहरण: \"Aunque estoy cansado, sigo trabajando\"।"
+  "t": "Aunque + indicative: वास्तविक तथ्य",
+  "x": "जब आप ऐसा तथ्य बताएँ जिसे आप सच जानते हैं और केवल विरोध जोड़ें, तब \"aunque\" ('हालाँकि') के साथ indicative लें। सूत्र: \"aunque\" + indicative (किसी भी काल में) + मुख्य उपवाक्य। आम गलती: जब आप जानते हैं कि थके हैं, तब \"Aunque esté cansado, sigo trabajando\"; सही है \"Aunque estoy cansado, sigo trabajando\"। सुझाव: ज्ञात तथ्य तो indicative; अज्ञात या काल्पनिक तो subjunctive। उदाहरण: \"Aunque estoy cansado, sigo trabajando.\", \"Aunque el examen fue difícil, todos aprobaron.\""
  },
  "reported-simple": {
-  "t": "किसी की कही बात बताना",
-  "x": "किसी की कही बात बताने के लिए \"dijo que\" का प्रयोग करें और क्रिया को भूतकाल में ले जाएँ। उदाहरण: \"Ana dijo: Estoy cansada\" बदलकर \"Ana dijo que estaba cansada\" हो जाता है।"
+  "t": "dijo que के साथ अप्रत्यक्ष कथन",
+  "x": "किसी ने क्या कहा यह बताने के लिए \"dijo que\" के बाद ऐसी क्रिया लें जो समय में पीछे खिसक जाती है। सर्वनाम और पुरुष भी बदलते हैं। सूत्र: वर्तमान imperfect बन जाता है (\"estoy\" से \"estaba\"), \"voy a\" से \"iba a\", और \"puedo\" से \"podía\"। आम गलती: \"Ana dijo que estar cansada\"; सही है \"Ana dijo que estaba cansada\"। सुझाव: यहाँ स्पेनिश उद्धरण-चिह्न नहीं लगाती; बस \"que\" और बदली हुई क्रिया। उदाहरण: \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
   "t": "वाक्य के भीतर प्रश्न",

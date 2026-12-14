@@ -360,124 +360,124 @@
   "x": "\"me alegra que\" ve \"lamento que\" gibi duygu ifadelerinden sonra özne değişiyorsa subjuntivo kullanılır. Örnek: \"Me alegra que estés aquí\"."
  },
  "subj-doubt": {
-  "t": "Şüpheden sonra subjuntivo",
-  "x": "\"dudo que\" ve \"no creo que\" gibi şüphe ya da inkâr ifadelerinden sonra subjuntivo kullanılır. Örnek: \"Dudo que llegue\"."
+  "t": "Şüphe ve inkârdan sonra subjuntivo",
+  "x": "Şüphe veya inkâr bildiren ifadelerden sonra subjuntivo kullan; çünkü düşünceyi kesin bir olgu olarak değil, belirsiz olarak sunarsın. Formül: \"dudo que\" / \"no creo que\" / \"no estoy seguro de que\" + şimdiki zaman subjuntivo (-ar fiilleri -e, -er ve -ir fiilleri -a ekleri alır). Sık yapılan hata: \"Dudo que viene\"; doğrusu \"Dudo que venga\". İpucu: \"creo que\" kesinlik bildirir ve indicativo alır; \"no\" eklenince şüphe girer, bu yüzden subjuntivo gelir. Örnekler: \"Dudo que llegue a tiempo.\", \"No creo que ellos vengan hoy.\""
  },
  "subj-impersonal": {
-  "t": "Kişisiz kalıplardan sonra subjuntivo",
-  "x": "\"es importante que\", \"es mejor que\" ve \"es posible que\" gibi kalıplardan sonra subjuntivo kullanılır. Örnek: \"Es mejor que vayas\"."
+  "t": "Kişisiz ifadelerden sonra subjuntivo",
+  "x": "Görüş, gereklilik veya olasılık bildiren kişisiz ifadelerden sonra, \"que\"nin ardından yeni bir özne geliyorsa subjuntivo kullan. Formül: \"es importante / es mejor / es posible / es necesario\" + \"que\" + şimdiki zaman subjuntivo. Sık yapılan hata: \"Es mejor que vas\"; doğrusu \"Es mejor que vayas\". İpucu: yeni özne yoksa genel bir fikir için mastar kullanılır (\"Es importante estudiar\"); belirli bir kişi için ise \"que\" + subjuntivo gerekir. Örnekler: \"Es importante que estudies todos los días.\", \"Es posible que mañana haga más frío.\""
  },
  "subj-recommend": {
-  "t": "Tavsiyeden sonra subjuntivo",
-  "x": "\"recomendar\", \"pedir\" ve \"sugerir\" gibi fiillerden sonra \"que\" ve subjuntivo kullanılır. Örnek: \"Te recomiendo que leas este libro\"."
+  "t": "Tavsiye, rica, öneri fiillerinden sonra subjuntivo",
+  "x": "Etkileme fiillerinden (tavsiye etmek, rica etmek, önermek) sonra \"que\" ve şimdiki zaman subjuntivo gelir; çünkü başka birinin bir şey yapmasını istersin. Formül: özne 1 + \"recomiendo / pido / sugiero\" + (zamir) + \"que\" + subjuntivo'daki özne 2. Sık yapılan hata: \"Te recomiendo que lees este libro\"; doğrusu \"Te recomiendo que leas este libro\". İpucu: iki özne varsa \"que\" + subjuntivo gerekir; tek özne varsa mastar yeter: \"Recomiendo leer este libro\". Örnekler: \"Te recomiendo que leas este libro.\", \"Les pedimos que apaguen sus teléfonos.\""
  },
  "subj-irregular-forms": {
-  "t": "Düzensiz subjuntivo biçimleri",
-  "x": "Altı yaygın fiilin şimdiki zaman subjuntivo biçimi düzensizdir: \"sea\" (ser), \"esté\" (estar), \"vaya\" (ir), \"sepa\" (saber), \"haya\" (haber) ve \"dé\" (dar)."
+  "t": "Düzensiz subjuntivo: sea, esté, vaya...",
+  "x": "Altı yaygın fiil, şimdiki zaman subjuntivo'da düzenli kalıbı izlemez. Formül: \"ser\" \"sea\", \"estar\" \"esté\", \"ir\" \"vaya\", \"saber\" \"sepa\", \"haber\" \"haya\", \"dar\" \"dé\" olur; diğer kişilerde aynı gövde korunur: \"seas\", \"estés\", \"vayas\", \"sepas\", \"den\". Sık yapılan hata: \"Espero que tú sabes la dirección\"; doğrusu \"Espero que tú sepas la dirección\". İpucu: \"dé\", \"de\" ('-in') sözcüğünden ayrılmak için aksanını korur. Örnekler: \"Quiero que ustedes vayan a mi casa.\", \"Ojalá que seas feliz.\""
  },
  "subj-cuando-future": {
-  "t": "Cuando ile subjuntivo",
-  "x": "\"cuando\" henüz olmamış bir gelecek olayı anlatıyorsa subjuntivo kullanılır. Örnek: \"Cuando llegue, te llamo\"."
+  "t": "Gelecek olaylar için cuando + subjuntivo",
+  "x": "Henüz gerçekleşmemiş bir gelecek olaya işaret ettiğinde \"cuando\" ile şimdiki zaman subjuntivo kullan. Ana cümle genellikle gelecek zamanda veya emirdedir. Formül: \"cuando\" + şimdiki zaman subjuntivo, + gelecek / \"ir a\" / emir. Sık yapılan hata: \"Cuando llego a casa, te llamaré\"; doğrusu \"Cuando llegue a casa, te llamaré\". İpucu: İngilizce şimdiki zaman kullanır ('when I get home'); İspanyolca subjuntivo ister. Alışkanlık için indicativo kullanılır: \"Cuando llego, siempre cocino\". Örnekler: \"Cuando llegue a casa, te llamaré.\", \"Te avisaremos cuando lleguen los resultados.\""
  },
  "subj-para-que": {
-  "t": "Para que ile amaç",
-  "x": "Diğer cümlenin öznesi farklıysa, bir eylemin amacını söylemek için \"para que\" ve subjuntivo kullanılır. Örnek: \"Te lo explico para que lo entiendas\"."
+  "t": "Para que + subjuntivo: amaç",
+  "x": "İkinci cümlenin öznesi birincisinden farklıysa, bir eylemin amacını belirtmek için \"para que\" + subjuntivo kullan. Formül: özne 1 + fiil + \"para que\" + özne 2 + şimdiki zaman subjuntivo. Sık yapılan hata: \"Te doy mi número para que me llamas\"; doğrusu \"Te doy mi número para que me llames\". İpucu: özne aynıysa \"que\" olmaz: \"Estudio para aprobar\" ('geçmek için çalışıyorum'), ama \"Estudio para que mi madre esté feliz\". Örnekler: \"Te explico esto para que lo entiendas.\", \"Abro la ventana para que entre aire fresco.\""
  },
  "indicative-vs-subjunctive": {
-  "t": "Creer: indicativo mu subjuntivo mu?",
-  "x": "\"creo que\" ve \"pienso que\" sonrasında indicativo kullanılır. \"no creo que\" sonrasında subjuntivo kullanılır. Örnek: \"Creo que viene\" ve \"No creo que venga\"."
+  "t": "Creer que (indicativo) ve no creer que",
+  "x": "\"creer que\" ve \"pensar que\" gibi olumlu görüş fiillerinden sonra İspanyolca indicativo kullanır; çünkü doğru olduğunu düşündüğünü dile getirirsin. \"no creo que\" gibi olumsuzdan sonra şüphe doğar ve subjuntivo gerekir. Formül: \"creo que\" + indicativo; \"no creo que\" + subjuntivo. Sık yapılan hata: \"No creo que viene\"; doğrusu \"No creo que venga\". İpucu: anahtar \"no\" sözcüğüdür: o yoksa indicativo, varsa subjuntivo. Örnekler: \"Creo que viene, pero no creo que venga solo.\", \"Pienso que ellos tienen razón.\""
  },
  "imperative-clitics-affirmative": {
-  "t": "Zamir eklenen emirler",
-  "x": "Olumlu emirlerde zamirler fiilin sonuna eklenir. Çoğu zaman yazılı vurgu gerekir. Örnek: \"Dímelo\" ve \"Siéntate\"."
+  "t": "Olumlu emirde eklenen zamirler",
+  "x": "Olumlu emirlerde nesne ve dönüşlü zamirler fiilin sonuna eklenir ve tek sözcük olarak yazılır. Vurgu aynı hecede kalır, bu yüzden çoğu zaman yazılı aksan gerekir. Formül: emir + \"me / te / se / nos\" + \"lo / la\" (önce dolaylı, sonra doğrudan zamir). Sık yapılan hata: \"Dime lo ahora\"; doğrusu \"Dímelo ahora\". İpucu: vurgu kaymaz, bu yüzden uzayan sözcükler aksan alır: \"dime\", ama \"dímelo\". Örnekler: \"Dímelo ahora y siéntate aquí.\", \"Tengo una duda. Explícamela, por favor.\""
  },
  "imperative-clitics-negative": {
   "t": "Zamirli olumsuz emirler",
-  "x": "Olumsuz emirlerde zamirler fiilin önüne konur ve subjuntivo biçimi kullanılır. Örnek: \"No me lo digas\"."
+  "x": "Olumsuz emirlerde zamirler fiilden önce ayrı sözcükler olarak gelir ve fiil, olumlu emir biçimini değil, şimdiki zaman subjuntivo biçimini alır. Formül: \"no\" + zamirler (önce dolaylı, sonra doğrudan) + subjuntivo. tú ile: \"no me lo digas\"; ustedes ile: \"no me lo digan\". Sık yapılan hata: \"No dímelo\"; doğrusu \"No me lo digas\". İpucu: çifti karşılaştır: \"Dímelo\" (bitişik, aksanlı) ve \"No me lo digas\" (ayrı, aksansız). Örnekler: \"No me lo digas ni te lo lleves.\", \"Raúl, no se lo digas a nadie.\""
  },
  "imperative-ustedes": {
-  "t": "Ustedes için emirler",
-  "x": "Bir gruba emir vermek için şimdiki zaman subjuntivonun \"ustedes\" biçimi kullanılır. Örnek: \"Pasen\" ve \"Siéntense\"."
+  "t": "ustedes için emirler",
+  "x": "Bir gruba emir vermek için şimdiki zaman subjuntivo'nun \"ustedes\" biçimini kullan (\"usted\" diye hitap edilen tek kişi \"usted\" tekil biçimini alır). Formül: -ar fiilleri \"-en\", -er ve -ir fiilleri \"-an\" ile biter; olumlu emirlerde zamir sona eklenir. Sık yapılan hata: \"Chicos, lávate las manos\"; doğrusu \"Chicos, lávense las manos\". İpucu: olumsuz emirde aynı biçim kalır, zamir öne geçer: \"no se sienten\". Örnekler: \"Pasen y siéntense, por favor.\", \"Niños, lávense las manos antes de comer.\""
  },
  "double-object-pronouns": {
-  "t": "Birlikte iki nesne zamiri",
-  "x": "İki nesne zamiri birlikte geldiğinde dolaylı olan önce gelir: \"me lo\", \"te la\", \"nos los\". Örnek: \"Me lo dio\"."
+  "t": "İkili nesne zamirleri: me lo, te la",
+  "x": "Bir cümlede iki nesne zamiri varsa, dolaylı olan (kime) önce, doğrudan olan (neyi) sonra gelir; ikisi de çekimli fiilden öncedir. Formül: \"me / te / nos\" + \"lo / la / los / las\" + fiil. Doğrudan zamir kişiye değil, şeye uyar. Sık yapılan hata: \"Lo me dio\"; doğrusu \"Me lo dio\". İpucu: 'I, D'den önce' diye hatırla: dolaylı, doğrudandan önce. Örnekler: \"Mi mamá me lo dio ayer.\", \"El pastel es para ti. Mañana te lo traigo.\""
  },
  "se-lo-rule": {
-  "t": "Lo, la, los, las öncesinde se",
-  "x": "\"le\" veya \"les\", \"lo\", \"la\", \"los\" ya da \"las\" öncesine geldiğinde \"se\" olur. Örnek: \"Se lo expliqué\"; \"le lo expliqué\" değil."
+  "t": "lo, la, los, las öncesinde le/les se olur",
+  "x": "\"le\" veya \"les\" doğrudan \"lo\", \"la\", \"los\" ya da \"las\" önüne gelecekse \"se\"ye dönüşür; böylece iki benzer ses yan yana gelmez. Bu \"se\" sayı ya da cinsiyet göstermez; \"lo / la / los / las\" kişiye değil, şeye uyar. Formül: \"se\" + \"lo / la / los / las\" + fiil. Sık yapılan hata: \"Le lo expliqué a mi jefe\"; doğrusu \"Se lo expliqué a mi jefe\". İpucu: kimin aldığını netleştirmen gerekirse \"a ellos\" veya \"a mi jefe\" ekle. Örnekler: \"Se lo expliqué a mi jefe.\", \"Las llaves son de los vecinos y se las devolví.\""
  },
  "se-accidental": {
-  "t": "Se me ile kazalar",
-  "x": "Kazara olan bir şey için \"se\" ve \"me\", \"te\", \"le\", \"nos\" veya \"les\" kullanılır. Fiil kişiye değil, şeye uyar. Örnek: \"Se me cayó el vaso\"."
+  "t": "Se me + kasıtsız olaylar",
+  "x": "Kazaları veya kendiliğinden olmuş şeyleri, sanki senin suçun değilmiş gibi anlatmak için \"se\" + \"me / te / le / nos / les\" ve üçüncü kişi fiili kullan. Özne şeydir, bu yüzden fiil ona uyar; kişi yalnızca zamirde görünür. Formül: \"se\" + dolaylı zamir + fiil + şey. Sık yapılan hata: \"Se me olvidé el paraguas\"; doğrusu \"Se me olvidó el paraguas\". İpucu: çoğul şey çoğul fiil demektir: \"Se me cayeron las llaves\". Örnekler: \"Se me cayó el vaso y se me olvidó el paraguas.\", \"Se nos acabó la leche.\""
  },
  "passive-se": {
-  "t": "Se ile edilgen",
-  "x": "Kimin yaptığını söylemeden neyin yapıldığını söylemek için \"se\" ve fiil kullanılır. Fiil şeye uyar. Örnek: \"Se vende casa\" ve \"Se venden casas\"."
+  "t": "Edilgen se: kim yaptığı değil, ne yapıldığı",
+  "x": "Yapanı belirtmeden neyin yapıldığını ya da satıldığını söylemek için \"se\" + üçüncü kişi fiili kullan; tabelalarda ve genel bilgilerde olduğu gibi. Fiil şeye uyar, yani tekil veya çoğul olur. Formül: \"se\" + fiil (üçüncü kişi, tekil veya çoğul) + şey. Sık yapılan hata: \"Se vende casas\"; doğrusu \"Se venden casas\". İpucu: isme bak: tek şey için \"se vende una casa\", çok şey için \"se venden casas\". Örnekler: \"Aquí se habla español y se venden frutas.\", \"Las entradas se compran en la taquilla.\""
  },
  "impersonal-se": {
-  "t": "Kişisiz se",
-  "x": "Belirli bir özne olmadan genel olarak insanlardan söz etmek için tekil fiille \"se\" kullanılır. Örnek: \"Se puede entrar\"."
+  "t": "Kişisiz se: genel olarak insanlar",
+  "x": "Belirli bir özne olmadan genel olarak insanlardan ('insan', 'biri', 'sen') söz etmek için \"se\" ile tekil fiil kullan. Formül: \"se\" + üçüncü kişi tekil fiil + zarf, mastar veya \"a\" + kişi. Sık yapılan hata: \"En esta oficina se trabajan mucho\"; doğrusu \"En esta oficina se trabaja mucho\". İpucu: uyulacak bir isim yoktur, bu yüzden fiil tekil kalır: \"se puede entrar\", \"se vive bien\". Örnekler: \"En México se come muy bien.\", \"Se vive bien aquí.\""
  },
  "passive-ser-intro": {
-  "t": "Ser ile edilgen",
-  "x": "Bir şeye ne yapıldığını söylemek için \"ser\" ve bir ortaç kullanılır. Ortaç isme uyar. Örnek: \"La casa fue construida\"."
+  "t": "ser + ortaç ile edilgen",
+  "x": "\"ser\" ile kurulan edilgen, bir şeye ne olduğunu söyler ve eylemi öne çıkarır; yapana odaklanmaz. Yazıda ve haberlerde daha yaygındır. Formül: \"ser\" (her zaman) + ortaç + isteğe bağlı \"por\" + yapan. Ortaç, özneyle cinsiyet ve sayıda uyar. Sık yapılan hata: \"Las fotos fueron tomado\"; doğrusu \"Las fotos fueron tomadas\". İpucu: ortaç sıfat gibi çalışır, bu yüzden uydur. Örnekler: \"La casa fue construida en 1990.\", \"La novela fue escrita por una autora famosa.\""
  },
  "llevar-gerund": {
-  "t": "Llevar artı ulaç",
-  "x": "Bir şeyi ne zamandır yaptığını söylemek için \"llevar\", bir süre ifadesi ve bir ulaç kullanılır. Örnek: \"Llevo un año estudiando\"."
+  "t": "Llevar + süre + gerundio: ne kadardır",
+  "x": "Bir şeyin şimdiye kadar ne kadar süredir sürdüğünü söylemek için \"llevar\" + süre ifadesi + gerundio (-ando veya -iendo ile biten biçim) kullan. Türkçe 'olmuş' derken İspanyolca şimdiki zamanı kullanır. Formül: \"llevar\" (şimdiki zaman) + süre + gerundio. Sık yapılan hata: \"Estoy estudiando español por tres años\"; doğrusu \"Llevo tres años estudiando español\". İpucu: yalnızca \"llevar\" çekimlenir; gerundio hiç değişmez. Örnekler: \"Llevo tres años estudiando español.\", \"Mi hermana lleva dos horas esperando el autobús.\""
  },
  "seguir-gerund": {
-  "t": "Seguir artı ulaç",
-  "x": "Bir eylemin sürdüğünü söylemek için \"seguir\" ve bir ulaç kullanılır. Örnek: \"Sigo trabajando\" ‘Hâlâ çalışıyorum’ demektir."
+  "t": "Seguir + gerundio: hâlâ yapmak",
+  "x": "Bir eylemin sürdüğünü ve durmadığını söylemek için \"seguir\" + gerundio (-ando veya -iendo ile biten biçim) kullan. Formül: çekimli \"seguir\" + gerundio. Şimdiki zamanda \"seguir\" e'yi i'ye çevirir, nosotros hariç: \"sigo, sigues, sigue, seguimos, siguen\". Sık yapılan hata: \"Sigo trabajar\"; doğrusu \"Sigo trabajando\". İpucu: 'hâlâ' ya da 'durmadan'ı düşün; \"todavía\" vurguyu artırabilir. Örnekler: \"Sigo trabajando en el mismo lugar.\", \"Aunque es tarde, los niños siguen jugando.\""
  },
  "soler-volver-a": {
-  "t": "Soler ve volver a",
-  "x": "Genelde ne yaptığını söylemek için \"soler\" ve bir mastar kullanılır. Bir şeyi yeniden yapmak için \"volver a\" ve bir mastar kullanılır. Örnek: \"Suelo caminar\" ve \"Vuelvo a llamar\"."
+  "t": "Soler ve volver a + mastar",
+  "x": "Alışılmış eylemler için \"soler\" + mastar, bir şeyi yeniden yapmak için \"volver a\" + mastar kullan. \"Soler\" o'yu ue'ye çevirir, nosotros hariç: \"solemos\". Formül: \"soler\" + mastar; \"volver\" + \"a\" + mastar. Sık yapılan hata: \"Vuelvo llamar\"; doğrusu \"Vuelvo a llamar\". İpucu: \"volver a\" zaten 'yeniden' demektir, bu yüzden \"otra vez\" veya \"de nuevo\" eklemene gerek yok. Örnekler: \"Suelo caminar al trabajo.\", \"Ayer volví a llamar a mi amiga.\""
  },
  "deber-deber-de": {
-  "t": "Deber ve deber de",
-  "x": "Zorunluluk için \"deber\" ve bir mastar kullanılır. Tahmin için \"deber de\" ve bir mastar kullanılır. Örnek: \"Debes dormir\" ve \"Debe de estar cansado\"."
+  "t": "Deber ve deber de: zorunluluk ya da tahmin",
+  "x": "\"Deber\" + mastar zorunluluk veya öğüt, \"deber de\" + mastar ise tahmin ya da olasılık bildirir. Formül: \"deber\" + mastar = 'meli / zorunda'; \"deber de\" + mastar = 'olmalı (muhtemelen)'. Sık yapılan hata: öğüt verirken \"Debes de dormir más\"; doğrusu \"Debes dormir más\". İpucu: fazladan \"de\" 'muhtemelen' anlamı katar. Günlük konuşmada çoğu kişi ikisi için de \"deber\" kullanır, ama ayrı tutmak en açıktır. Örnekler: \"Debes dormir más.\", \"Debe de estar cansado.\""
  },
  "comparatives-irregular": {
-  "t": "Düzensiz karşılaştırmalar",
-  "x": "Dört karşılaştırma biçimi düzensizdir: \"mejor\" (daha iyi), \"peor\" (daha kötü), \"mayor\" (daha yaşlı) ve \"menor\" (daha genç). Bunların önünde \"más\" kullanılmaz."
+  "t": "Düzensiz karşılaştırma: mejor, peor, mayor, menor",
+  "x": "Dört sıfatın kendi karşılaştırma biçimi vardır, bu yüzden bunlarla \"más\" kullanılmaz: \"mejor\" ('daha iyi'), \"peor\" ('daha kötü'), \"mayor\" ('daha yaşlı') ve \"menor\" ('daha genç'). Formül: \"mejor / peor / mayor / menor\" + \"que\" + karşılaştırma; çoğul -es alır: \"mejores amigos\". Sık yapılan hata: \"más mejor\"; doğrusu \"mejor\". İpucu: \"mayor\" ve \"menor\" çoğunlukla yaşı anlatır; boyut için \"más grande\" ve \"más pequeño\" kullan. Örnekler: \"Mi hermano es mayor que yo, pero mi hermana es menor.\", \"Esta pizza es mejor que la de ayer.\""
  },
  "adjective-position": {
-  "t": "Sıfat konumu ve kısa biçimler",
-  "x": "Eril tekil isimden önce \"bueno\" ve \"malo\", \"buen\" ve \"mal\" olur. Her tekil isimden önce \"grande\", \"gran\" olur ve ‘büyük, ünlü’ anlamına gelir. Örnek: \"un buen amigo\", \"una gran ciudad\"."
+  "t": "Sıfat konumu: buen, mal, gran",
+  "x": "Eril tekil isimden önce \"bueno\" ve \"malo\" sondaki -o'yu atar, \"buen\" ve \"mal\" olur. Her tekil isimden önce \"grande\" \"gran\" olur ve 'büyük' değil, 'harika' ya da 'etkileyici' anlamı taşır. Formül: \"buen / mal\" + eril isim; \"gran\" + tekil isim. Sık yapılan hata: \"un bueno amigo\"; doğrusu \"un buen amigo\". İpucu: isimden sonra uzun biçim döner ve \"grande\" boyutu anlatır: \"una ciudad grande\" büyük bir şehir, \"una gran ciudad\" harika bir şehirdir. Örnekler: \"Es un buen amigo y vive en una gran ciudad.\", \"Fue un mal día.\""
  },
  "relative-quien-donde": {
-  "t": "İlgi sözcükleri quien, donde, lo que",
-  "x": "Kişi için \"quien\", yer için \"donde\", genel bir fikir ya da şey için \"lo que\" kullanılır. Örnek: \"La mujer con quien hablé\"."
+  "t": "İlgi zamirleri: quien, donde, lo que",
+  "x": "İlgi zamirleri iki düşünceyi birleştirir. Kişi için, çoğunlukla edatın ardından \"quien\", yer için \"donde\", genel olarak bir düşünce veya şey için \"lo que\" kullan. Formül: isim + \"con quien / donde\" + yan cümle; \"lo que\" + fiil. Sık yapılan hata: \"No entiendo que dices\"; doğrusu \"No entiendo lo que dices\". İpucu: \"lo que\" 'ne' ya da 'şu şey' demektir; birden çok kişi için \"quienes\" kullan. Örnekler: \"La mujer con quien hablé es mi vecina.\", \"Esta es la ciudad donde nací.\""
  },
  "lo-neutral": {
-  "t": "Lo artı sıfat",
-  "x": "Genel bir fikirden söz etmek için \"lo\" ve eril tekil bir sıfat kullanılır. Örnek: \"Lo importante\" ‘önemli olan’ demektir."
+  "t": "Lo + sıfat: ... olan şey",
+  "x": "\"Lo\" sıfatın önünde onu soyut bir kavrama çevirir: '... olan şey' ya da '... olan kısım'. Sıfat eril tekil kalır. Formül: \"lo\" + eril tekil sıfat + \"es\" / \"fue\"; 'ne kadar' için \"lo\" + sıfat + \"que\" de olur: \"lo difícil que es\"; burada sıfat uyar: \"lo altas que son\". Sık yapılan hata: \"La importante es descansar\"; doğrusu \"Lo importante es descansar\". İpucu: '___ olan şey' diye düşün: \"lo mejor\" 'en iyi şey', \"lo malo\" 'kötü olan şey'. Örnekler: \"Lo importante es descansar.\", \"Lo bueno es que nadie salió herido.\""
  },
  "si-real-conditions": {
-  "t": "Si ile gerçek koşullar",
-  "x": "Olası bir koşul için \"si\" ve şimdiki zaman kullanılır. Sonuç şimdiki ya da gelecek zamandadır. Örnek: \"Si llueve, nos quedamos\"."
+  "t": "Si + şimdiki zaman: gerçek koşullar",
+  "x": "Olası ya da mümkün bir koşul için \"si\" + şimdiki zaman indicativo kullan. Sonuç şimdiki zamanda (alışkanlık, genel doğru), gelecekte veya emirde olur. Formül: \"si\" + şimdiki zaman, + şimdiki zaman / gelecek / emir. Sık yapılan hata: \"Si lloverá, nos quedamos en casa\"; doğrusu \"Si llueve, nos quedamos en casa\". İpucu: bu kalıpta \"si\"den hemen sonra asla gelecek zaman koyma; İngilizce de aynısını yapar: 'if it rains', 'if it will rain' değil. Örnekler: \"Si llueve, nos quedamos en casa.\", \"Si no estudias, no pasarás el examen.\""
  },
  "si-hypothetical": {
-  "t": "Si ile hayali durumlar",
-  "x": "Olası olmayan ya da hayali bir durum için \"si\" ve imperfecto subjuntivo, sonuçta ise condicional kullanılır. Örnek: \"Si tuviera tiempo, viajaría\"."
+  "t": "Si + imperfecto subjuntivo: hayalî",
+  "x": "Olası olmayan veya hayalî durumlar için \"si\" + imperfecto subjuntivo kullan ve sonucu koşul kipine (condicional) koy. Formül: \"si\" + imperfecto subjuntivo (-ra biçimi, örneğin \"tuviera\" ya da \"fueras\") + condicional (örneğin \"viajaría\"). Sık yapılan hata: \"Si tendría tiempo, viajaría\"; doğrusu \"Si tuviera tiempo, viajaría\". İpucu: condicional \"si\"den sonra gelmez; yalnızca sonuç cümlesine aittir, İngilizce 'if I had..., I would...' gibi. Örnekler: \"Si tuviera tiempo, viajaría más.\", \"Si tú fueras presidente, ¿qué cambiarías?\""
  },
  "por-para-contrast": {
-  "t": "Por mu para mı?",
-  "x": "Neden, teşekkür ve takas için \"por\" kullanılır. Bir şeyi alan kişi ve son tarih için \"para\" kullanılır. Örnek: \"Es para ti\" ve \"Gracias por todo\"."
+  "t": "Por ve para: neden, alıcı, son tarih",
+  "x": "\"Por\" neden ya da sebep, teşekkür ve karşılık ('bedeli olarak') bildirir. \"Para\" bir şeyin alıcısını ve son tarihi bildirir. Formül: \"gracias por\" + neden; \"por\" + sebep veya fiyat; \"para\" + kişi; \"para\" + tarih. Sık yapılan hata: \"Necesito el informe por el viernes\"; doğrusu \"Necesito el informe para el viernes\". İpucu: \"por\" nedene geriye bakar ('yüzünden'); \"para\" hedefe ileriye bakar ('için'). Örnekler: \"Lo hice por ti, pero es para mi mamá.\", \"Muchas gracias por tu ayuda.\""
  },
  "verb-preposition-pairs": {
   "t": "Sabit edatlı fiiller",
-  "x": "Bazı fiiller her zaman belirli bir edatla kullanılır: \"soñar con\", \"pensar en\", \"depender de\". Fiili ve edatını birlikte öğren."
+  "x": "Birçok İspanyolca fiil her zaman sabit bir edat alır ve bu çoğu kez Türkçeden farklıdır. Formül: \"soñar con\", \"pensar en\", \"depender de\", \"casarse con\", \"confiar en\". Sık yapılan hata: \"Sueño de viajar\"; doğrusu \"Sueño con viajar\". İpucu: fiili ve edatını tek blok olarak öğren: \"pensar en\" 'düşünmek', \"depender de\" 'bağlı olmak' demektir; edatı sözcük sözcük çevirme. Örnekler: \"Pienso en ti.\", \"Sueño con viajar y dependo de mi familia.\""
  },
  "aunque-indicative": {
-  "t": "Gerçek bir olguyla aunque",
-  "x": "Doğru olduğunu bildiğin bir olguyu belirtirken \"aunque\" ile indicativo kullanılır. Örnek: \"Aunque estoy cansado, sigo trabajando\"."
+  "t": "Aunque + indicativo: gerçek bir olgu",
+  "x": "Doğru olduğunu bildiğin bir olguyu belirtip yalnızca karşıtlık eklerken \"aunque\" ('-e rağmen') ile indicativo kullan. Formül: \"aunque\" + indicativo (her zaman) + ana cümle. Sık yapılan hata: yorgun olduğunu bilirken \"Aunque esté cansado, sigo trabajando\"; doğrusu \"Aunque estoy cansado, sigo trabajando\". İpucu: bilinen olgu indicativo, bilinmeyen ya da varsayımsal subjuntivo demektir. Örnekler: \"Aunque estoy cansado, sigo trabajando.\", \"Aunque el examen fue difícil, todos aprobaron.\""
  },
  "reported-simple": {
-  "t": "Birinin söylediğini aktarma",
-  "x": "Birinin söylediğini aktarmak için \"dijo que\" kullanılır ve fiil geçmişe kaydırılır. Örnek: \"Ana dijo: Estoy cansada\", \"Ana dijo que estaba cansada\" olur."
+  "t": "dijo que ile dolaylı anlatım",
+  "x": "Birinin söylediğini aktarmak için \"dijo que\" ve ardından zamanda geriye kayan bir fiil kullan. Zamirler ve kişiler de değişir. Formül: şimdiki zaman imperfecto olur (\"estoy\" \"estaba\"), \"voy a\" \"iba a\", \"puedo\" \"podía\" olur. Sık yapılan hata: \"Ana dijo que estar cansada\"; doğrusu \"Ana dijo que estaba cansada\". İpucu: İspanyolca burada tırnak işareti kullanmaz; yalnızca \"que\" ve kaymış fiil gelir. Örnekler: \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
   "t": "Cümle içindeki sorular",
