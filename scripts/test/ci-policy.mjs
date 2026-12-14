@@ -400,7 +400,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   { // luật 16 (15/11 – hàng chờ 200–330: PR chỉ đổi nội dung/chữ dịch vẫn chạy ~19–32 job UI nặng): job nặng bỏ qua theo PHẠM VI PR ở mức JOB
     //  (scripts/ci/pr-scope.mjs trong job gate; KHÔNG dùng `paths:` mức workflow; skipped = đạt với required-gate). Mặc định coi là giao diện → chỉ bớt khi MỌI file đều là nội dung/chữ dịch/backend.
-    const SCOPED = { 'stitch-diff': 'ui', 'frame-consistency': 'ui', 'journey-matrix': 'ui', 'qa-bot': 'ui', 'scroll-perf': 'ui', 'ux-cards': 'ui', 'teacher-native': 'ui', 'visual-qa': 'ui,text', 'mobile-qa': 'ui,text', 'journey-e2e': 'ui,text' };
+    const SCOPED = { 'stitch-diff': 'ui', 'frame-consistency': 'ui', 'journey-matrix': 'ui', 'qa-bot': 'ui', 'scroll-perf': 'ui', 'ux-cards': 'ui', 'teacher-native': 'ui', 'visual-qa': 'ui,text', 'mobile-qa': 'ui,text', 'journey-e2e': 'ui,text', 'learn-e2e': 'ui,text' };
     for (const [w, need] of Object.entries(SCOPED)) {
       const src = (srcs.find(([f]) => f === w + '.yml') || [])[1] || '', g = jobs(src).find(j => j.id === 'gate');
       ok(!!g, `luật 16: ${w}.yml thiếu job gate`); if (!g) continue;

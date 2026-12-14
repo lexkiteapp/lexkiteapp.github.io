@@ -1,0 +1,91 @@
+# ci-policy: heavy-gate – việc nặng trên PR chờ npm test xanh (job `gate`, luật 11)
+# 🎓 E2E học thật (web + mobile-web) – hành trình 9–12 của scripts/test/journey-e2e.mjs · docs/specs/learn-e2e.md
+# 9 học từ + tải lại giữa phiên · 10 thi thử + tải lại giữa bài · 11 lùi giọng khi âm thanh 404 · 12 ngôn ngữ đích es/pt/fr/de/zh/ko/ja. Điện thoại 390 + máy tính.
+# Hermetic như journey-e2e (dist cục bộ, /api/* giả, host ngoài rỗng, ?sandbox=1 → 0 chạm prod). Chạy: PR đụng file học · hằng đêm · tay.
+name: Learn E2E
+on:
+  pull_request:
+    paths: ['web/js/**', 'web/cpack/**', 'web/css/**', 'web/app/**', 'web/sw.js', 'scripts/build-web.sh', 'scripts/test/journey-e2e.mjs', 'scripts/test/journey-e2e/**', 'scripts/quality/serve.mjs', '.github/workflows/learn-e2e.yml']
+  push:
+    branches: [main]
+    paths: ['web/js/**', 'web/cpack/**', 'web/css/**', 'web/app/**', 'web/sw.js', 'scripts/build-web.sh', 'scripts/test/journey-e2e.mjs', 'scripts/test/journey-e2e/**', 'scripts/quality/serve.mjs', '.github/workflows/learn-e2e.yml']
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+concurrency:
+  group: learn-e2e-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  gate:
+    # luật 18 (CI làn nhanh, 16/11): PR chỉ chờ làn nhanh – việc nặng bỏ qua trên PR (skipped, không tốn máy), chạy SAU gộp trên push main; nhãn ready-heavy/ready = chạy nặng ngay trên PR
+    if: ${{ github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'ready-heavy') || contains(github.event.pull_request.labels.*.name, 'ready') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions: { contents: read, checks: read, pull-requests: read }
+    outputs: { go: '${{ steps.g.outputs.go == ''true'' && steps.s.outputs.ok != ''false'' && ''true'' || ''false'' }}' }   # + phạm vi PR (scripts/ci/pr-scope.mjs, cần: ui,text)
+    steps:
+      # phạm vi PR (docs/CI-RUNNERS.md › Phạm vi PR): PR chỉ đổi nội dung/chữ dịch/backend → job nặng skipped (required-gate tính đạt); lỗi API → vẫn chạy
+      - id: s
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        env: { GH_TOKEN: '${{ github.token }}', REPO: '${{ github.repository }}', PR: '${{ github.event.pull_request.number }}', LX_ACT: '${{ github.event.action }}', LX_BEF: '${{ github.event.before }}', LX_HEAD: '${{ github.event.pull_request.head.sha }}', LX_READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}', FIX: '${{ contains(github.event.pull_request.labels.*.name, ''main-red-fix'') }}' }
+        run: |
+          # không checkout (job gate không chạy trình duyệt/mã PR): chỉ lấy 2 file qua API tại merge sha
+          mkdir -p scripts/ci .github/workflows
+          for f in scripts/ci/pr-scope.mjs .github/workflows/learn-e2e.yml; do gh api -H 'Accept: application/vnd.github.raw' "repos/$REPO/contents/$f?ref=$GITHUB_SHA" > "$f"; done
+          node scripts/ci/pr-scope.mjs --repo "$REPO" --pr "$PR" --workflow .github/workflows/learn-e2e.yml --need ui,text --carry "$LX_ACT|$LX_BEF|$LX_HEAD|$LX_READY"
+      - id: g
+        env: { GH_TOKEN: '${{ github.token }}', EV: '${{ github.event_name }}', SHA: '${{ github.event.pull_request.head.sha }}', REPO: '${{ github.repository }}', READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}', FIX: '${{ contains(github.event.pull_request.labels.*.name, ''main-red-fix'') }}' }
+        run: |
+          go=true
+          if [ "$EV" = pull_request ] && [ "$READY" != true ]; then
+            n=$(gh api "repos/$REPO/commits/$SHA/check-runs?check_name=npm%20test&per_page=20" --jq '[.check_runs[] | select(.conclusion == "success")] | length' 2>/dev/null) || n=1
+            [ "${n:-1}" -ge 1 ] || go=false
+          fi
+          # máy gác 3/4 (23/11): CÙNG workflow đang ĐỎ trên main → dừng sớm (gate đỏ, 0 job nặng); main-red-retry.mjs chạy lại 1 lần khi main xanh. PR nhãn main-red-fix không bị chặn.
+          wf=$(basename "${GITHUB_WORKFLOW_REF%%@*}"); red=
+          if [ "$go" = true ] && [ "$EV" = pull_request ] && [ "$FIX" != true ]; then
+            m=$(gh api "repos/$REPO/actions/workflows/$wf/runs?branch=main&event=push&status=completed&per_page=5" --jq '[.workflow_runs[] | select(.conclusion != "cancelled" and .conclusion != "skipped")][0].conclusion' 2>/dev/null) || m=
+            if [ "$m" = failure ]; then go=false; red=1; echo "::error title=main đỏ – chờ::$wf đang đỏ trên main – dừng sớm, tự chạy lại 1 lần khi main xanh"; fi
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"; echo "npm test xanh cùng sha → go=$go"
+          [ -z "$red" ] || exit 1
+  learn:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    name: học (${{ matrix.dev }})
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        dev: [m390, desktop]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - name: Build dist
+        run: |
+          npm ci --no-audit --no-fund
+          bash scripts/build-web.sh >/dev/null
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Cài Playwright
+        timeout-minutes: 14
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.50.1
+          bash scripts/ci/pw-install.sh --with-deps chromium
+      - uses: ./.github/actions/apt
+        with: { packages: fonts-noto-color-emoji fonts-noto-core }
+      - name: Chặn lexkite.com (0 lượt chạm prod)
+        run: echo "127.0.0.1 lexkite.com www.lexkite.com audio.lexkite.com media.lexkite.com" | sudo tee -a /etc/hosts >/dev/null
+      - name: Hành trình học 9–12 (${{ matrix.dev }}, en)
+        run: node scripts/test/journey-e2e.mjs --root dist --lang en --device ${{ matrix.dev }} --only 9,10,11,12 --out le-out/${{ matrix.dev }}
+      - if: always()
+        run: cat le-out/${{ matrix.dev }}/summary.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'learn-e2e-${{ matrix.dev }}', path: 'le-out/${{ matrix.dev }}', retention-days: 7, if-no-files-found: ignore }
