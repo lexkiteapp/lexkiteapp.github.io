@@ -9,7 +9,7 @@
  *   store 'edge': đếm ngày gần đúng ở Cache API biên (0 lượt ghi D1) – cho endpoint gọi dày (đồng bộ, thống kê, ảnh)
  *   Burst/phút luôn ở Cache API biên (miễn phí).
  * Cầu dao nhà cung cấp: tổng dùng/ngày của mỗi nhà cung cấp (PROVIDERS, khớp infra/resources.json "cap") giữ < 80% gói miễn phí;
- *   gần trần → endpoint tự hạ cấp (Workers AI thay Gemini, lưu tin nhắn nhưng chưa gửi thư…) hoặc trả 'quota.busy' để máy khách
+ *   gần trần → endpoint tự hạ cấp (lưu tin nhắn nhưng chưa gửi thư…) hoặc trả 'quota.busy' để máy khách
  *   dùng phương án tại máy (chấm nhanh theo quy tắc, kịch bản soạn sẵn). Tính năng học cốt lõi (thẻ, bài học, ôn tập) không đi qua đây.
  * Chống lạm dụng: id/IP bị từ chối ≥ 20 lần/10 phút = 1 "lỗi"; 3 lỗi/24 giờ → khóa tạm 15 phút × 2^(lần khóa − 1) (tối đa 7 ngày).
  * Phản hồi 429: { error:'quota', feature, tier, msg:'quota.daily'|'quota.burst'|'quota.busy'|'quota.blocked', resetAt, wait, signIn, left:0 }
@@ -20,9 +20,9 @@ import { once } from './_schema.js';
 const DAY = 86400e3;
 // [mỗi phút, mỗi ngày] · ipx = trần theo IP = ipx × mức cao nhất của các bậc · providers = cầu dao cần đọc · cost = đơn vị tính cho provider 'ai' (neuron/lượt; 14/12: Mistral Small 3.1 24B ≈ 32k neuron/triệu token vào + 50k/triệu ra → chấm ≈ 120, lượt thoại ≈ 25)
 export const DEFAULTS = {
-  ai:        { anon: [5, 10],    free: [5, 30],    ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 120 }, // chấm Writing/Speaking
-  chat:      { anon: [10, 20],   free: [20, 60],   ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 25 },  // Roleplay for Work (lượt thoại)
-  import:    { anon: [0, 0],     free: [20, 120],  ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 100 }, // Nhập tài liệu: AI điền nghĩa (cần đăng nhập; đếm THEO TỪ, ≤ 20 từ/lời gọi) – docs/specs/import-to-deck.md
+  ai:        { anon: [5, 10],    free: [5, 30],    ipx: 3,  store: 'd1',   providers: ['ai'], cost: 120 }, // chấm Writing/Speaking
+  chat:      { anon: [10, 20],   free: [20, 60],   ipx: 3,  store: 'd1',   providers: ['ai'], cost: 25 },  // Roleplay for Work (lượt thoại)
+  import:    { anon: [0, 0],     free: [20, 120],  ipx: 3,  store: 'd1',   providers: ['ai'], cost: 100 }, // Nhập tài liệu: AI điền nghĩa (cần đăng nhập; đếm THEO TỪ, ≤ 20 từ/lời gọi) – docs/specs/import-to-deck.md
   readable:  { anon: [3, 20],    free: [6, 60],    ipx: 3,  store: 'edge' },                                        // /api/readable: đọc bài từ liên kết (Nhập tài liệu)
   handoff:   { anon: [3, 10],    free: [3, 10],    ipx: 3,  store: 'd1' },                                          // chuyển máy bằng QR (lượt tạo mã)
   contact:   { anon: [2, 5],     free: [2, 5],     ipx: 2,  store: 'd1',   providers: ['mail'] },                   // form liên hệ → thư
@@ -37,7 +37,6 @@ export const DEFAULTS = {
 // Trần gói miễn phí/ngày – PHẢI khớp "cap" trong infra/resources.json (scripts/test/quota.mjs kiểm). perKey: nhân với số khóa đang có.
 export const PROVIDERS = {
   ai: { infra: 'ai', day: 10000, unit: 'neuron' },
-  gemini: { infra: 'gemini', day: 20, unit: 'call/key', perKey: true },
   mail: { infra: 'mail', day: 100, unit: 'mail' },
 };
 export const BREAKER = 0.8;

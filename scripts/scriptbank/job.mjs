@@ -10,7 +10,7 @@ import { DIR, plan, nextBatch, qc, Dedupe, readBank, readJsonl, appendBank, summ
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const MAX = +arg('max', 400), CALLS = +arg('calls', 60), NEURONS = +arg('neurons', 5000), BATCH = Math.min(20, +arg('batch', 20)), CAP = +arg('cap', 6), DRY = process.argv.includes('--dry');
 // AI qua ai-pool (scripts/lib/ai-pool.mjs): vgen = chuỗi soạn (mô hình hạng L); vjudge = giám khảo KHÁC HỌ mô hình đã soạn. Neuron tài khoản 2 = phần cấp điều phối (--neurons).
-const AI = createPool({ budget: { lexai: CALLS * 2, cf2: NEURONS } });
+const AI = createPool({ budget: { cf2: NEURONS } });
 
 fs.mkdirSync(DIR, { recursive: true });
 const F = { review: DIR + '/review.jsonl', pending: DIR + '/pending.jsonl', state: DIR + '/state.json' };

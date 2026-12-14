@@ -577,7 +577,6 @@ node scripts/test/qwk.mjs
 node scripts/test/es-native-bundle.mjs
 node scripts/test/workflow-injection.mjs
 node scripts/test/ms-icons.mjs
-node scripts/test/lexai-oidc.mjs
 node scripts/test/firestore-rules.mjs
 node scripts/test/ext-imgdata.mjs
 node scripts/test/league-xp.mjs

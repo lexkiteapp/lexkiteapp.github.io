@@ -17,7 +17,6 @@ Nguồn duy nhất: `infra/jobs.json`. Sinh lại: `node scripts/jobs/gen.mjs --
 - `d1_internal` — D1 nội bộ (tài khoản 2) (độc quyền)
 - `drive_pool` — Kho Drive (Google API) (độc quyền)
 - `youtube_api` — YouTube API (độc quyền)
-- `gemini` — Gemini (miễn phí) (độc quyền)
 - `workers_ai` — Workers AI tài khoản CHÍNH (neuron) – dành cho AI người dùng; việc nền mặc định 0 neuron (reservations) (độc quyền)
 - `gh_minutes` — Phút GitHub Actions
 - `workers_ai_b` — Workers AI tài khoản 2 (neuron, 10.000/ngày miễn phí) – dành cho việc nền (độc quyền)
@@ -47,7 +46,7 @@ Nguồn duy nhất: `infra/jobs.json`. Sinh lại: `node scripts/jobs/gen.mjs --
 | 00:17 | `free-tier-guard` | `35 1 * * *`<br>`17 * * * *` | reports | gh_minutes | 2 | — | — |
 | 00:17 | `required-gate` | `17,47 * * * *` | reports | gh_minutes | 1 | — | — |
 | 00:17 | `muse-intake` | `17 * * * *` | publishing |  | 2 | — | — |
-| 00:17 | `lexicon-expand` | `17 */3 * * *` | render | cf_pool, gh_minutes | 120 | cf_pool_neurons≈600000, gemini_calls≈20 | ✓ |
+| 00:17 | `lexicon-expand` | `17 */3 * * *` | render | cf_pool, gh_minutes | 120 | cf_pool_neurons≈600000 | ✓ |
 | 00:17 | `social-reconcile` | `17 * * * *` | publishing | grabcast_social, d1_main | 2 | grabcast_social_calls≈10, d1_main_reads≈200, d1_main_writes≈20 | — |
 | 00:20 | `word-audio` | `20 */4 * * *` | render | gh_minutes | 150 | — | — |
 | 00:23 | `blog-listen` | `23 */6 * * *` | render | gh_minutes | 5 | — | — |
@@ -82,11 +81,10 @@ Nguồn duy nhất: `infra/jobs.json`. Sinh lại: `node scripts/jobs/gen.mjs --
 | 02:17 | `content-protect` | `17 2 * * 0` | reports | gh_minutes | 10 | — | — |
 | 02:17 | `perf-flake-report` | `17 2 * * 1` | reports | gh_minutes | 1 | — | — |
 | 02:20 | `font-audit` | `20 2 * * 1` | reports | gh_minutes | 10 | — | — |
-| 02:30 | `i18n` | `30 2 * * *` | render | gemini, gh_minutes | 90 | — | — |
+| 02:30 | `i18n` | `30 2 * * *` | render | gh_minutes | 90 | — | — |
 | 02:30 | `world-scorecard` | `30 2 * * 1` | reports | gh_minutes | 15 | — | — |
-| 02:40 | `vocab-img-scene` | `40 2,4,7,10,13,16,19,22 * * *` | bulk | grabcast_ai, gh_minutes | 120 | grabcast_images≈0, grabcast_text≈300, shards_max≈10, per_shard_images≈max_gc / shards, judge≈local CPU (0 token), grabcast_vision≈6000, gemini_calls≈3 | ✓ |
+| 02:40 | `vocab-img-scene` | `40 2,4,7,10,13,16,19,22 * * *` | bulk | cf_pool, grabcast_ai, gh_minutes | 120 | grabcast_images≈0, grabcast_text≈300, shards_max≈10, per_shard_images≈max_gc / shards, judge≈local CPU (0 token), grabcast_vision≈6000 | ✓ |
 | 02:50 | `social-metrics` | `50 2 * * *` | reports | youtube_api, d1_main | 2 | d1_main_reads≈200, d1_main_writes≈150 | — |
-| 03:17 | `ai-keys-sync` | `17 3 * * 1` | reports | gh_minutes | 1 | — | — |
 | 03:17 | `ota-ios-e2e` | `17 3 * * *` | reports | gh_minutes | 45 | — | — |
 | 03:20 | `visual-qa` | `20 3 * * 1` | reports | gh_minutes | 30 | — | — |
 | 03:23 | `store-rollout` | `23 3 * * *` | publishing | gh_minutes | 2 | — | — |
@@ -110,35 +108,35 @@ Nguồn duy nhất: `infra/jobs.json`. Sinh lại: `node scripts/jobs/gen.mjs --
 | 05:37 | `video-junk` | `37 5 * * 0` | reports | gh_minutes | 15 | — | — |
 | 06:03 | `ads-revenue` | `3 6 * * *` | reports | gh_minutes, d1_main | 2 | d1_main_reads≈1500, d1_main_writes≈300 | — |
 | 06:20 | `footage-verify` | `20 6 * * 1` | reports | drive_pool, d1_internal | 20 | d1_internal_reads≈8000, drive_calls≈300 | ✓ |
-| 06:41 | `ai-golden` | `41 6 * * *` | reports | gemini, gh_minutes | 15 | gemini_calls≈90 | — |
+| 06:41 | `ai-golden` | `41 6 * * *` | reports | cf_pool, gh_minutes | 15 | — | — |
 | 07:20 | `ci-queue-report` | `20 7 * * *` | reports | gh_minutes | 3 | — | — |
-| 07:30 | `explain` | `30 7 * * *` | render | gemini, grabcast_ai, gh_minutes | 40 | gemini_calls≈250, grabcast_text≈200 | — |
+| 07:30 | `explain` | `30 7 * * *` | render | grabcast_ai, gh_minutes | 40 | grabcast_text≈200 | — |
 | 07:43 | `drive-tidy` | `43 7,19 * * *` | archive | drive_pool, d1_internal | 5 | d1_internal_reads≈4000, drive_calls≈300 | ✓ |
 | 07:50 | `backup-health` | `50 7 * * *`<br>`20 9 1 * *` | reports | gh_minutes | 90 | drive_calls≈30 | — |
-| 08:53 | `news-auto` | `53 8 * * *` | render | gh_minutes, workers_ai_b, gemini, drive_pool | 150 | clips≈6, gemini_calls≈12, drive_calls≈60, workers_ai_b_neurons≈3000 | ✓ |
+| 08:53 | `news-auto` | `53 8 * * *` | render | gh_minutes, workers_ai_b, drive_pool | 150 | clips≈6, drive_calls≈60, workers_ai_b_neurons≈3000 | ✓ |
 | 09:41 | `code-mirror` | `41 9 * * *` | archive | gh_minutes | 10 | drive_calls≈6 | — |
 | 11:30 | `release-archive` | `30 11 * * 6` | archive | drive_pool, gh_minutes | 30 | drive_calls≈40 | ✓ |
 | 11:30 | `media-archive` | `30 11 * * 3` | archive | drive_pool, gh_minutes | 90 | drive_calls≈60 | ✓ |
 | 12:00 | `code-bundle` | `0 12 * * 0` | archive | drive_pool, gh_minutes | 60 | drive_calls≈20 | ✓ |
-| 13:05 | `video-tpl1b` | `5 13 * * *` | render (tạm dừng) | gh_minutes, grabcast_ai, drive_pool | 45 | clips≈12, grabcast_calls≈6, drive_calls≈40 | ✓ |
+| 13:05 | `video-tpl1b` | `5 13 * * *` | render (tạm dừng) | cf_pool, gh_minutes, grabcast_ai, drive_pool | 45 | clips≈12, grabcast_calls≈6, drive_calls≈40 | ✓ |
 | 13:10 | `vocab-img` | `10 13 * * *` | bulk | grabcast_ai, gh_minutes | 85 | grabcast_images≈400, grabcast_text≈220, senses≈220, images≈130 | ✓ |
-| 13:11 | `say-native` | `11 13 * * *` | render | gemini, gh_minutes | 40 | gemini_calls≈0 | — |
-| 17:50 | `content-factory` | `50 17 * * *` | render | gemini, grabcast_ai, gh_minutes | 90 | gemini_calls≈280, grabcast_text≈300 | — |
+| 13:11 | `say-native` | `11 13 * * *` | render | cf_pool, gh_minutes | 40 | — | — |
+| 17:50 | `content-factory` | `50 17 * * *` | render | cf_pool, grabcast_ai, gh_minutes | 90 | grabcast_text≈300 | — |
 | 18:30 | `voice-misses` | `30 18 * * *` | render | d1_main, gh_minutes | 15 | d1_main_reads≈20000 | — |
 | 19:00 | `audio` | `0 19 * * *` | render | gh_minutes | 60 | — | — |
 | 19:17 | `audit-all` | `17 19 * * 1,4` | reports | gh_minutes | 300 | — | — |
 | 20:23 | `npm-test-nightly` | `23 20 * * *` | reports | gh_minutes | 30 | — | — |
-| 20:30 | `word-packs` | `30 20 * * *` | render | gh_minutes, gemini | 45 | — | — |
+| 20:30 | `word-packs` | `30 20 * * *` | render | gh_minutes | 45 | — | — |
 | 21:00 | `wordlists` | `0 21 * * *` | render | gh_minutes | 20 | — | — |
 | 21:17 | `teacher-motion` | `17 21 * * *` | reports | gh_minutes | 25 | — | — |
 | 21:20 | `native-ios-nightly` | `20 21 * * *` | reports | gh_minutes | 45 | — | — |
-| 21:30 | `lexicon-i18n` | `30 21 * * *` | render | gemini, gh_minutes | 60 | — | — |
+| 21:30 | `lexicon-i18n` | `30 21 * * *` | render | gh_minutes | 60 | — | — |
 | 21:50 | `sent-packs` | `50 21 * * *` | render | gh_minutes | 60 | — | — |
 | 22:00 | `i18n-leak` | `0 22 * * *` | reports | gh_minutes | 20 | — | — |
 | 22:20 | `tr-packs` | `20 22 * * *` | render | gh_minutes | 90 | — | — |
 | 22:40 | `quality-sweep` | `40 22 * * *` | reports | gh_minutes | 45 | — | ✓ |
 | 23:10 | `content-qa` | `10 23 * * *` | reports | gh_minutes | 5 | — | — |
-| 23:30 | `blog-daily` | `30 23 * * *` | publishing | gemini, gh_minutes | 30 | — | — |
+| 23:30 | `blog-daily` | `30 23 * * *` | publishing | gh_minutes | 30 | — | — |
 
 Sau mốc reset 00:00 UTC (hạn mức D1 miễn phí làm mới), thứ tự: việc nền "đăng bài" trước, rồi dựng, lưu trữ (footage-archive 01:45 → drive-shorts → d1b-migrate 05:30), báo cáo.
 

@@ -413,7 +413,7 @@ export const OPS = {
     await setMeta(db, 'metrics_sync', st);
     return { ...st, weights: await recompute(db) };
   },
-  'POST ai/caption': async ({ env, b }) => { // gợi ý caption + hashtag theo luật viral (VIDEO-SCALE-PLAN §13), pool Gemini miễn phí
+  'POST ai/caption': async ({ env, b }) => { // gợi ý caption + hashtag theo luật viral (VIDEO-SCALE-PLAN §13), Workers AI (runModel)
     const plats = (Array.isArray(b.plats) ? b.plats : []).filter(p => PLAT[p]).slice(0, 5);
     let c = null; if (b.clip && CLIP.test(b.clip)) c = (await approvedClips(env)).find(x => x.id === b.clip) || null;
     const sys = 'You write short-video captions for Lexkite, a free English-learning app (teacher-led news-style shorts). Rules: hook in the first line (<= 8 words; rotate styles: direct question, "Don\'t say X", number, challenge "Can you answer?", surprising fact, POV, textbook vs real American, "90% get this wrong", A/B debate); one learning point; give a reason to SAVE ("Save this for later") and to SHARE ("Send this to a friend who says X"); end with an open question or quiz to drive comments; soft CTA to the free lesson at lexkite.com (no hard selling); plain US English, no emojis spam (max 2), no fake claims, no real people. Hashtags: 3-5 relevant, mix broad (#learnenglish) and niche; Instagram max 5. Reply JSON: {"hooks":[3 strings],"caption":string <= 900 chars without hashtags,"hashtags":[strings without #],"first_comment":string (the quiz answer to pin)}.';

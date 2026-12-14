@@ -6,7 +6,7 @@ on:
     - cron: '41 6 * * *'
   workflow_dispatch:
     inputs:
-      only: { description: 'Tuyến: gem,wai', default: 'gem,wai' }
+      only: { description: 'Tuyến: wai', default: 'wai' }
       model: { description: 'Chỉ đo model có tên chứa chuỗi (vd mistral; nhiều chuỗi cách bằng dấu phẩy) – lặp nhanh khi tinh chỉnh; rỗng = tất cả', default: '' }
   pull_request:
     paths:
@@ -31,9 +31,8 @@ jobs:
         with: { node-version: 22 }
       - run: node scripts/ai-golden/run.mjs --only "$LX_IN1" --model "$LX_IN2" --out reports/ai-golden.json
         env:
-          LX_IN1: ${{ github.event.inputs.only || 'gem,wai' }}
+          LX_IN1: ${{ github.event.inputs.only || 'wai' }}
           LX_IN2: ${{ github.event.inputs.model || '' }}
-          GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
           CF_POOL: ${{ secrets.CF_POOL }}
           CF_POOL_HOLD: ${{ vars.CF_POOL_HOLD }}
       - if: always()
