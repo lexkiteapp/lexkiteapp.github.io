@@ -266,8 +266,9 @@
     const kvoice = kv && kv.accent === accent ? (opts.voice || g.Chars.voice(opts.who)) : kvOf(accent);
     if (g.KVoice && g.LISTEN_AUDIO && prefs().hqVoice !== false && !opts.noHq && LA()) {
       const v = kvoice, whole = g.KVoice.lineKey(v, text);
-      const segs = g.LISTEN_AUDIO.has(whole) ? [[whole, text]] : splitSentences(text).map(p => [g.KVoice.lineKey(v, p), p]);
-      const lead = []; for (const sg of segs) { if (!g.LISTEN_AUDIO.has(sg[0])) break; lead.push(sg); }
+      const hq = k => g.LISTEN_AUDIO.has(k) || (on3() && !!g.LISTEN_AUDIO_S3 && g.LISTEN_AUDIO_S3.has(k)); // có bản trong kho cũ HOẶC chỉ có bản -s3 (lời giáo viên Muse: docs/MUSE.md)
+      const segs = hq(whole) ? [[whole, text]] : splitSentences(text).map(p => [g.KVoice.lineKey(v, p), p]);
+      const lead = []; for (const sg of segs) { if (!hq(sg[0])) break; lead.push(sg); }
       const rest = segs.slice(lead.length).map(x => x[1]).join(' '); // phần sau câu đầu tiên chưa có file → giọng còn lại; câu đã có file vẫn đọc bằng Kokoro (part)
       if (lead.length) {
         const segs = lead, my = ++speakSeq; if ('speechSynthesis' in g) speechSynthesis.cancel();
