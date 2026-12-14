@@ -3688,210 +3688,1338 @@
  },
  "kanji-reading": {
   "t": "On'yomi ve kun'yomi okunuşları",
-  "x": "Çoğu kanjinin bir on'yomi (Çin kökenli, bileşiklerde kullanılır) ve bir kun'yomi (Japon kökenli, tek başına kullanılır) okunuşu vardır. \"山の上に、山頂があります\" (Dağın tepesinde bir zirve var). 山 tek başına やま, 山頂 gibi bileşiklerde さん okunur. Yalnızca kanjiyi değil, sözcükleri öğrenin."
+  "x": "Çoğu kanjinin iki tür okunuşu vardır. On'yomi Çince kökenlidir ve genellikle bileşiklerde görünür; kun'yomi yerli Japoncadır ve genellikle kanji tek başına durduğunda görünür. Yani \"山\" tek başına \"やま\", ama \"山頂\" (zirve) içinde \"さん\" okunur; \"火\" tek başına \"ひ\", ama \"火山\" (yanardağ) içinde \"か\" okunur. Yerli sözcük bileşikleri sesleri kaydırabilir: \"青空\" (mavi gökyüzü) \"あおぞら\" olur ve \"空\" sesli \"ぞら\" olur; \"花火\" (havai fişek) ise \"はなび\" okunur. Sık hata, bir kanjiyi her sözcükte aynı okumaktır. Karşılaştırın: \"学生\" (öğrenci) \"がく\" kullanır, kun okunuşu \"まな\" değil. Sözcükleri bütün öğrenin.",
+  "mw": [
+   "山頂 içinde kanji Çince tarzı bir bileşiğin içindedir, bu yüzden tek başına duran kun'yomi やま değil on'yomi さん alır.",
+   "花火 içinde kanji 花 yerli sözcük bileşiğinde önce gelir ve kun'yomi はな okunuşunu korur; sesli ばな yalnızca ikinci konumda görünür.",
+   "青空 içinde kanji 空 yerli bileşiğin ikinci ögesidir, bu yüzden sesli ぞら olur; tek başına okunuş から burada geçerli değildir."
+  ],
+  "ow": {
+   "あき": "あき, 秋'nin (sonbahar) kun okunuşudur, 空'nin değil, bu yüzden あおぞら okunan 青空'nun ikinci kanjisi olamaz.",
+   "から": "から, 空っぽ (boş) gibi sözcüklerde 空'nin kun okunuşudur, ama 青空 içinde ikinci öge ぞら olarak sesli okunur, bu yüzden から burada yanlıştır.",
+   "かわ": "かわ ikinci cümlede tek başına duran 川 için doğrudur, ama 川'nin okunuşudur, bu yüzden 山頂 içindeki 山'nın on'yomi'si olamaz.",
+   "がわ": "がわ, 北川 gibi başka bir ögeden sonra 川'nin sesli biçimidir; 川'nin tek başına durduğu cümlede düz かわ olarak kalır.",
+   "くう": "くう, 空気 gibi sözcüklerde 空'nin on'yomi'sidir, ama 青空 yerli sözcük bileşiğidir, bu yüzden ikinci kanji くう değil ぞら okunur.",
+   "くさ": "くさ, 草'nin (ot) kun okunuşudur, farklı bir kanjidir; 花火'nun ilk kanjisi 花'dir ve はな okunur.",
+   "さん": "さん, 山'nın on'yomi'sidir ve 山頂'e uyar, ama tek başına duran 川 kun okunuşu ister ve 学 ya da 花'nın hiçbir okunuşu değildir.",
+   "せん": "せん, 河川 gibi sözcüklerde 川'nin on'yomi'sidir, ama soru tek başına 川'nin okunuşunu sorar ve 山頂 içindeki 山 せん değil さん'dır.",
+   "ばな": "ばな, 花 ikinci geldiğinde, 生け花 gibi, はな'nın sesli biçimidir; 花火'da ilk gelir, bu yüzden はな olarak kalır.",
+   "ひ": "ひ tek başına 火'nın kun okunuşudur, ama 火山 içinde ilk kanji on'yomi か alır ve 花火'da sorulan kanji 火 değil 花'dir.",
+   "び": "び, 花火'nun ikinci ögesi olarak 火'nın sesli okunuşudur, ama 火山 içinde ilk kanji か okunur ve 花 kendisi はな'dır.",
+   "ほ": "ほ, 火照る içinde görülen 火'nın seyrek bir kun okunuşudur ve 火山 bileşiğinde kullanılmaz; orada 火 on'yomi か alır.",
+   "ま": "ま tek başına 学'nin okunuşu değildir; kun gövdesi 学ぶ'nun まな'sıdır ve 学生 bileşiğinde on'yomi がく kullanılır.",
+   "まな": "まな, 学ぶ'nun (öğrenmek) kun gövdesidir, ama Çince tarzı 学生 bileşiğinde ilk kanji on'yomi がく alır.",
+   "もの": "もの, 物'nun (şey) kun okunuşudur, farklı bir kanjidir; 学生 içindeki 学 がく okunur.",
+   "やま": "やま, 山'nın tek başına kun okunuşudur, ama 山頂 bileşiğinin içinde on'yomi さん kullanılır, bu yüzden やま uymaz."
+  }
  },
  "jukugo-structure": {
   "t": "Kanji bileşiklerinin yapısı",
-  "x": "İki kanjili bileşikler kalıplarla kurulur: benzer anlamlı (üretim 生産), karşıt (大小), niteleyen + isim (高山), fiil + nesne (読書). \"経済が発展しています\" (Ekonomi gelişiyor). Kalıbı görmek yeni sözcükleri tahmin etmenize yardım eder."
+  "x": "\"熟語\" denen birçok iki kanjili bileşik, okunabilen bir kalıbı izler. Benzer anlamlılar: \"岩石\" (kaya ve taş). Zıt anlamlılar: \"大小\" (büyük ve küçük) ve \"寒暖\" (soğuk ve sıcak). Niteleyici artı isim: \"高山\" (yüksek dağ). Fiil artı nesne: \"読書\" (okuma, 本を読む'dan) ve \"登山\" (dağcılık, 山に登る'dan); burada ikinci kanji eylemin hedefidir. Sık hata, benzer anlamlı çiftleri zıt çiftlerle karıştırmaktır, bu yüzden iki kanjinin uyuşup uyuşmadığını, yoksa karşıt olup olmadığını sorun. Kalıbı görmek \"経済\" ve \"発展\" gibi yeni sözcükleri tahmin etmenize yardım eder.",
+  "mw": [
+   "大小 büyüğü küçükle eşler, yani kanjileri karşıttır; onu benzer anlamlı çift saymak iki kanjinin zıt olduğunu görmezden gelir.",
+   "読書 本を読む'dan gelir, bu yüzden 読 fiil, 書 nesnedir; 読, 書'yi nitelemez, yani niteleyici artı isim değildir.",
+   "岩 ve 石 ikisi de kaya demektir, bu yüzden 岩石 benzer anlamlı bir çifttir; zıt tür, 大小 gibi karşıt kanjiler ister."
+  ],
+  "ow": {
+   "ない": "ない 'var olmayan' demektir ve 意味の___二つの漢字 boşluğunu dolduramaz; 岩 ve 石 ikisi de kaya anlamını taşır.",
+   "仮名": "仮名 hiragana ve katakana demektir; 寒暖 iki kanjiyle yazılır, bu yüzden boşluk 仮名 değil 漢字 ister.",
+   "副詞": "副詞 (zarf) bir sözcük türüdür, bileşik türü değil; 大小 iki kanjili bir bileşiktir, bu yüzden boşluk 熟語 ister.",
+   "助詞": "を gibi 助詞 (edatlar) 読書 ya da 高山 gibi bileşiklerin içinde görünmez, bu yüzden burada nesne ya da isim yuvasını adlandıramaz.",
+   "動詞": "動詞 (fiil) uymaz: 大小 bir bileşiktir, fiil değil, ve 高山 içinde niteleyiciye bağlanan kısım fiil değil 山 ismidir.",
+   "反対語": "反対語 karşıt sözcük demektir; 読書 fiil artı nesne, 高山 niteleyici artı isimdir, bu yüzden hiçbir yuva karşıt çift değildir.",
+   "同義語": "同義語 eş anlamlı sözcük demektir; 読書 bir fiil ile nesnesidir, 本を読む, aynı anlama gelen iki kanji değildir, bu yüzden uymaz.",
+   "数字": "数字 rakam demektir; 寒暖 soğuk ve sıcak kanjilerini eşler, bu yüzden boşluk 数字 değil 漢字 ister.",
+   "数量": "数量 miktar demektir; 登山 içinde kanji 山 tırmanılan dağdır, eylemin hedefidir, bir miktar değildir.",
+   "時間": "時間 zaman demektir; 登山 içindeki 山 insanın nereye tırmandığını adlandırır, bu yüzden bir zaman değil eylemin hedefidir.",
+   "理由": "理由 neden demektir; 登山 içindeki 山 tırmandığınız şeydir, neden tırmandığınız değil, bu yüzden boşluk 対象 (hedef) ister.",
+   "記号": "記号 simge demektir; 寒暖 anlamı olan iki kanji karakterinden oluşur, bu yüzden boşluk 記号 değil 漢字 ister.",
+   "逆の": "逆の zıt demektir ve 大小 ya da 寒暖 gibi çiftleri anlatır; 岩 ve 石 ikisi de kaya demektir, bu yüzden 岩石 zıt bir çift değildir.",
+   "長い": "長い uzun demektir; iki kanjinin birbiriyle ilişkisi hakkında hiçbir şey söylemez, bu yüzden 意味の長い二つの漢字 岩石 için anlamlı bir tanım değildir."
+  }
  },
  "keiyoushi-sa-mi": {
   "t": "〜さ・〜み: sıfatları isimleştirme",
-  "x": "Derece belirten bir isim yapmak için sıfat köküne \"さ\" ekleyin: \"この橋の長さは百メートルです\" (Bu köprünün uzunluğu yüz metredir). \"み\", hissedilen bir niteliği verir: \"甘み\", \"悲しみ\". さ üretkendir; み yalnızca belirli sözcüklerle sınırlıdır."
+  "x": "Bir sıfatı isme çevirmek için い-sıfatının sondaki い'sini atın ya da な-sıfatının gövdesini alın ve \"さ\" veya \"み\" ekleyin. \"さ\" bir derece ya da ölçülebilir miktarı adlandırır ve çok üretkendir: \"長さ\" (uzunluk), \"広さ\" (genişlik), \"美しさ\" (güzellik), \"親切さ\" (nezaket). \"み\" hissedilen bir nitelik ya da tadı adlandırır ve yerleşik sözcüklerle sınırlıdır: \"深み\" (derinlik), \"温かみ\" (sıcaklık), \"甘み\" (tatlılık). Sık hata, \"み\" ekini her sıfata eklemek, \"広み\" gibi, ya da い'yi korumaktır, \"温かいみ\" gibi. \"重さ\" (ağırlık, ölçtüğünüz bir şey) ile \"重み\" (hissedilen ciddiyet ya da önem) karşılaştırın.",
+  "mw": [
+   "み, 深み ve 温かみ gibi yerleşik sözcüklerle sınırlıdır; 広い ölçülebilir bir büyüklüktür, bu yüzden さ alarak 広さ olur.",
+   "美しい takdir ettiğiniz bir niteliktir, ama み alan yerleşik sözcüklerden biri değildir; üretken ek さ 美しさ verir.",
+   "Ek gövdeye eklenir, bu yüzden 温かい'nin sondaki い'si atılmalıdır; 温かいみ bir sözcük değildir, 温かみ ise öyledir."
+  ],
+  "ow": {
+   "く": "く, 広く gibi い-sıfatlarının zarf sonudur ve isim yapamaz, bu yüzden bu cümlelerde 親切 ya da 深'den sonraki boşluğu dolduramaz.",
+   "け": "け, 寒け (ürperti) gibi yalnızca birkaç yerleşik isim oluşturur; üretken değildir ve 美しけ ya da 広け bu cümlelerde sözcük değildir.",
+   "げ": "げ, 悲しげ gibi 'görünen' anlamında bir sıfat yapar; derece ismi yapmaz, bu yüzden 深げがある ya da 温かげが感じられる yanlıştır.",
+   "そう": "そう, 重そう gibi 'gibi görünüyor' anlamında gövdeye eklenir; bir görünüş verir, ölçülebilir bir miktar değil, bu yüzden 重そうを量る anlamsızdır.",
+   "な": "な, bir な-sıfatını sonraki isme bağlar, bu yüzden 親切な に ya da 広な を çalışamaz; burada に ya da を'dan önce bir isim eki gerekir.",
+   "み": "み yalnızca hissedilen nitelikler 深み ve 温かみ için doğrudur; 親切, 美し, 広 ve 重 gibi ölçülebilir derece için cümleler さ ister.",
+   "め": "め, 重め gibi 'oldukça' ya da 'tarafına yakın' anlamı verir; isim eki değildir, bu yüzden 重めを量って ya da 深めがある yanlıştır."
+  }
  },
  "mei-kanji-prefix": {
   "t": "不・無・非・未 önekleri",
-  "x": "Bu önekler bir ismi olumsuzlar: 不 (不便 elverişsiz), 無 (無料 ücretsiz), 非 (非常識 sağduyuya aykırı), 未 (未成年 reşit olmayan). \"不便な所に住んでいます\" (Elverişsiz bir yerde yaşıyorum). Her biri belirli sözcüklerle eşleşir; bunları hazır kalıp olarak öğrenin."
+  "x": "Bu dört ön ek Çince kökenli bir ismi olumsuzlar, ama her biri kendi sabit sözcüklerini taşır. 不 iyi bir niteliğin eksikliğini bildirir: \"不便\" (elverişsiz). 無 hiçbirinin olmaması demektir: \"無料\" (ücretsiz), \"無関係\" (ilgisiz). 非 bir ölçüte aykırılık demektir: \"非常識\" (sağduyudan yoksun). 未 henüz olmamak demektir: \"未成年\" (reşit olmayan), \"未解決\" (çözülmemiş). Öğrenenler bunları sık sık karıştırır, örneğin \"無料\" yerine \"不料\" derler. Ön eki yalnızca anlama bakarak seçemezsiniz, bu yüzden her sözcüğü bir öbek olarak öğrenin. 否 benzer görünür, ama burada ön ek değildir.",
+  "mw": [
+   "無, bir şeyin hiç olmaması ön ekidir, bu yüzden bedelsiz bir hizmet \"無料\" 'dur; \"不料\" Japonca bir sözcük değildir.",
+   "未 henüz olmamak demektir ve henüz yetişkinliğe ulaşmamış kişi \"未成年\" 'dir; \"無成年\" diye bir sözcük yoktur.",
+   "Sağduyuya aykırı olmak 非 ile \"非常識\" 'tir, çünkü bir ölçütü bozar; \"不常識\" kabul edilen bir sözcük değildir."
+  ],
+  "ow": {
+   "不": "不 yalnızca 不便 gibi yerleşik sözcüklerde doğrudur; bu cümlelerdeki sözcükler 無料, 未成年, 非常識, 未解決 ve 無関係'dir, bu yüzden 不 var olmayan sözcükler verir.",
+   "否": "否, 否定 ve 否決 gibi sözcükleri kök olarak oluşturur, 便, 料 ya da 常識'ten önce ön ek olarak değil; bu cümlelerin hiçbirinde gerçek bir sözcük yapmaz.",
+   "未": "未 henüz olmamak demektir ve 未成年 ile 未解決'ya uyar, ama ücretsiz hizmet, elverişsiz, sağduyu ve ilgisiz cümlelerinde gerçekleşmesi beklenen bir şey yoktur.",
+   "無": "無 hiçbirinin olmaması demektir ve 無料 ile 無関係'ye uyar, ama 便, 成年, 常識 ve 解決 ile gerçek bir sözcük oluşturmaz, bu yüzden orada yanlıştır.",
+   "非": "非 bir ölçüte karşı çıkarak 非常識'i oluşturur, ama 便, 料, 成年, 解決 ve 関係 ile sözcük yaratmaz, bu yüzden o cümlelere uymaz."
+  }
  },
  "katakana-gairaigo": {
   "t": "Alıntı sözcükler ve kısaltmalar",
-  "x": "Katakana alıntı sözcükleri ve kısaltmaları yazar: スマートフォン→スマホ, パーソナルコンピューター→パソコン. \"スマホでアプリを使います\" (Akıllı telefonumda uygulama kullanırım). Ses değişimleri İngilizceden farklı olabilir; her sözcüğü ayrı öğrenin."
+  "x": "Katakana alıntı sözcükleri yazar ve uzun olanlar genellikle dört sese kısaltılır. Kısaltılmış biçim çoğunlukla her ögenin ilk bölümünü korur: スマートフォン'dan \"スマホ\" (akıllı telefon), \"パソコン\" (kişisel bilgisayar), \"コンビニ\" (market), \"リモコン\" (uzaktan kumanda). Öğrenenler kısa biçimleri sık sık karıştırır ya da Japoncada kısa biçim kullanılan yerde tam sözcüğü yazar, \"コンビニエンスで\" gibi. Sesler de İngilizceden farklıdır, bu yüzden her sözcüğü Japonların yaptığı gibi yazın. \"テレビ\" ile karşılaştırın: kendisi televizyonun kısaltmasıdır ve gündelik konuşmada zaten kısadır.",
+  "mw": [
+   "Telefonun yaygın yazımı ホ ile \"スマホ\" 'dır; \"スマフォ\" İngilizce sesin yanlış karışımıdır, bu yüzden kısaltılmış sözcüğü olduğu gibi öğrenin.",
+   "Kişisel bilgisayarın kısa biçimi \"パソコン\" 'dur; \"パーソコン\" gibi uzun ünlü eklemek Japonların kullanmadığı bir biçim verir.",
+   "Gündelik konuşma kısa \"コンビニ\" sözcüğünü kullanır; yalnız \"コンビニエンス\" demek eksiktir ve bir dükkân için tuhaf duyulur."
+  ],
+  "ow": {
+   "アプリ": "アプリ uygulamanın (application) kısaltılmış biçimidir, ama bu altı cümlenin hiçbiri onu istemez; boşluklar bilgisayar, telefon ve dükkân sözcüklerinin kısa biçimlerini ister.",
+   "エアコン": "エアコン klimanın (air conditioner) kısa biçimidir, bu yüzden yalnızca o cümleye uyar; bilgisayar, telefon, dükkân, kumanda ve kamera için yanlış öğeyi adlandırır.",
+   "コンビニ": "コンビニ marketin (convenience store) kısa biçimidir, bu yüzden yalnızca dükkân cümlesine uyar; diğer beş kaynak sözcük için yanlış kısaltmadır.",
+   "スマホ": "スマホ akıllı telefondan (smartphone) gelir, bu yüzden yalnızca akıllı telefon cümlesine uyar; diğer cümlelerde uzun kaynak sözcükler farklı kısa biçimlere kısalır.",
+   "テレビ": "テレビ televizyonun kısaltılmış sözcüğüdür, ama buradaki altı uzun sözcüğün hiçbiri ona kısalmaz, bu yüzden bu cümlelerde hiçbir kaynak sözcükle eşleşmez.",
+   "パソコン": "パソコン kişisel bilgisayardan (personal computer) gelir, bu yüzden yalnızca o cümleye uyar; akıllı telefon, dükkân, klima, kumanda ve kamera için yanlıştır.",
+   "リモコン": "リモコン uzaktan kumandadan (remote controller) gelir, bu yüzden yalnızca kumanda cümlesine uyar; bilgisayar, telefon, dükkân, klima ve kamera için yanlıştır."
+  }
  },
  "numbers-writing": {
   "t": "Kanji rakamlar ve büyük sayılar",
-  "x": "Japonca büyük sayıları 万 (on bin), 億 (yüz milyon) birimleriyle sayar: 三千二百万 = 32.000.000. \"売り上げは三千二百万円でした\" (Satışlar 32 milyon yendi). Basamakları üçlü değil, dörtlü gruplayın."
+  "x": "Japonca büyük sayıları üçlü değil dörtlü basamak gruplarıyla sayar. \"千\" (1.000) sonrasında \"万\" (10.000), sonra \"億\" (100.000.000) ve \"兆\" (trilyon) gelir. Böylece \"三千二百万\" (32.000.000) 3.200 tane 万 olarak okunur ve milyonun yüz katı \"一億\"dir. Öğrenciler üçlü virgül alışkanlığını kopyalayıp büyüklüğü karıştırır, örneğin \"3,200,000\" yazar. Sayıları kanjileri toplayarak toplayın, \"三千万\" artı \"二百万\", ve on tane 万 için \"十万\" (100.000) deyin. \"十千\" gibi birimleri üst üste koymayın.",
+  "mw": [
+   "Sayı dörtlü basamak gruplarıyla okunur: 三千二百万 3.200 çarpı 10.000, yani 32.000.000 demektir, 3.200.000 değil.",
+   "On binin on bin katı yüz milyondur, bu yüzden 万 sonrasındaki birim 億'dir; \"一千万\" yalnızca on milyondur.",
+   "Yüz çarpı on bindir, bu yüzden tek kanji 千 kullanılır; \"十千\" gibi birimleri üst üste koymak Japonca bir sayı biçimi değildir."
+  ],
+  "ow": {
+   "一万": "一万 on bindir ve yalnızca 一億 cümlesi için doğru cevaptır; diğerlerinde çarpma ya da çıkarma için yanlış büyüklüktedir.",
+   "一億": "一億 yüz milyondur; yalnızca 百万 çarpı yüz cümlesine uyar ve bin, on bin ya da çıkarma cümleleri için çok büyüktür.",
+   "一兆": "一兆 trilyondur, yani 一億'nin on bin katıdır; buradaki hiçbir cümle bu büyüklüğe ulaşmaz, hepsi için çok büyüktür.",
+   "一千万": "一千万 on milyondur, bu yüzden 十万'in yalnızca yüz katıdır; yüz milyon gereken 百万 çarpı yüz cümlesi için yanlıştır.",
+   "万": "万 on bin için yalın birimdir ve buradaki çarpma sorusuna tam bir sayı cevabı değildir; cümleler 十万 gibi sayılmış bir sayı ister.",
+   "二十万": "二十万 200.000'dir ve buradaki hiçbir cümle bunu vermez; çıkarma 二万, çarpma 十万 verir, bu yüzden bu değer yanlıştır.",
+   "二千": "二千 2.000'dir, yani bin ölçeğinde bir değerdir; 二万五千'ten 五千 çıkarınca yirmi bin kalır, bu yüzden 二千 burada basamak grubu hatasıdır.",
+   "五万": "五万 50.000'dir; çıkarma 五万 değil 二万 bırakır, çünkü 五 千 basamağına aittir, bu yüzden 五万 burada yanlıştır.",
+   "割った": "割った bölündü demektir; 三千二百万 三千万 ile 二百万'in toplanmasıyla oluşur, bölme ise daha küçük ve ilgisiz bir sayı verirdi.",
+   "十": "十 yalnızca 10'dur; yüz çarpı on bindir, bu yüzden on çok küçüktür ve diğer cümleler için de yanlış büyüklüktedir.",
+   "十億": "十億 bir milyardır, yani 一億'nin on katıdır; milyonun yüz katı yalnızca yüz milyondur, bu yüzden bu cevap çok büyüktür.",
+   "千": "千 1.000'dir; yalnızca yüz çarpı on için doğrudur. Bin çarpı yüz ve diğer cümlelerde yanlış büyüklüktedir.",
+   "引いた": "引いた çıkarıldı demektir; 三千二百万 toplamı iki parçanın toplanmasıyla oluşur, çıkarma ise 三千二百万 yerine 二千八百万 verirdi.",
+   "掛けた": "掛けた çarpıldı demektir; 三千万 çarpı 二百万 三千二百万 değil, devasa bir sayı olurdu, bu yüzden çarpma uymaz.",
+   "百": "百 100'dür ve ilk cümlede başlangıç sayısıdır; yüzün on katı yüz değildir, bu yüzden burada ve diğerlerinde yanlıştır.",
+   "百万": "百万 bir milyondur; bin çarpı yüz yüz bindir, bu on kat daha küçüktür, bu yüzden 百万 yanlış büyüklüktedir."
+  }
  },
  "passive-written": {
   "t": "Haber dilinde edilgen",
-  "x": "Haber yazımı, olaya odaklanmak için edilgeni tercih eder: \"新しい法律が発表されました\" (Yeni bir yasa açıklandı). Fail çoğu kez düşer. Sıradan fiillerde V-あれる／られる, する fiillerinde される kullanın. Fail belirtilirse に alır."
+  "x": "Haber dilinde olayı öne almak için edilgen tercih edilir: \"新しい法律が発表されました\" (Yeni bir yasa açıklandı). Eylemi yapan çoğunlukla düşer; gösterilirse に ya da によって alır. Grup 1 fiilleri \"〜れる\" (\"行われる\", 'yapılır'), grup 2 fiilleri \"〜られる\" (\"建てられる\", 'inşa edilir') kullanır; する fiilleri \"される\" olur (\"決定される\", 'karara bağlanır'). Sık hatalar, belirtilmiş bir yapan olmayan olay için etken \"発表しました\" kullanmak ya da 'birine yaptırmak' anlamında ettirgen \"させる\" eklemektir. Sürmekte olan durumlar için nötr \"〜ています\" ile karşılaştırın.",
+  "mw": [
+   "Adı geçen bir yapanı olmayan olay için haber biçemi etken biçimi değil, 'açıklanır' edilgenini ister.",
+   "Grup 2 fiilleri 'rareru' alır, bu yüzden gövde artı 'reru' tek başına yanlıştır ve yeterlilik biçimi gibi duyulur.",
+   "Ettirgen 'saseru' birine bir şey yaptırmak demektir, bu yüzden sadece alınmış bir kararı anlatamaz."
+  ],
+  "ow": {
+   "させて": "させて ettirgendir (birine yaptırmak), bu yüzden bir tesisin inşa edildiğini söyleyemez; edilgen される gerekir.",
+   "させました": "させました birinin başka birine bir şey yaptırdığı anlamına gelir; buradaki cümleler yalnızca bir mekânın belirlendiğini ya da bir şeyin yapıldığını bildirir.",
+   "して": "して etken biçimdir, bu yüzden 建設して いる birinin onu inşa ettiği anlamına gelirdi; tesis için haber edilgeni 建設されて gerekir.",
+   "しました": "しました etkendir ve bir yapan ister; 発表しました yasanın özne olduğu bir cümleye, yapansız uymaz.",
+   "せられました": "せられました eski ve katı bir edilgen biçimdir; modern haber dili ve bu köprü cümlesi 建て sonrasında düz られました kullanır.",
+   "たがりました": "たがりました birinin bir şeyi yapmak istediğini gösterdiği anlamına gelir, bu da bir konferans mekânı kararı için anlamsızdır.",
+   "たられました": "たられました geçerli bir fiil sonu değildir; koşul たら ile られる'yi karıştırır, bu yüzden 建て sonrasında gelemez.",
+   "てれました": "てれました edilgen değildir; 建てる grup 2 fiilidir ve te biçimi artı れる değil 建て+られました ister.",
+   "でき": "でき できる (yapabilmek) fiilinin gövdesidir ve 翻訳___います'i tamamlayamaz; roman için edilgen 翻訳されて gerekir.",
+   "できました": "できました yapabildi ya da tamamlandı demektir, açıklandı değil; 法律が発表 cümlesini edilgen yapmaz.",
+   "なさいました": "なさいました yapanın kendi eylemi için saygı biçimidir ve öznesi mekân olan kişisiz 決定されました ile çelişir.",
+   "なさって": "なさって saygı biçimli etkendir (saygı duyulan biri yapıyor), bu yüzden belirtilmemiş biri tarafından inşa edilen bir tesise uymaz.",
+   "ります": "ります 行わ'ya yanlışlıkla grup 1 gövdesi olarak eklenir; 行う'nun edilgeni 行われます'tir, bu yüzden れます gerekir.",
+   "れたい": "れたい yapılma isteği ekler, bu yüzden 行われたい yapılmayı istemek anlamına gelirdi; festival cümlesi bir olguyu bildirir.",
+   "れろ": "れろ gündelik bir emir biçimidir, bir festivalin yapıldığını belirten haber cümlesi için yanlış üsluptur."
+  }
  },
  "nominal-style": {
   "t": "Yazıda isim tümceli üslup",
-  "x": "Resmî duyurular fiilleri isimlere sıkıştırır: \"会議の開催は来週の予定です\" (Toplantının önümüzdeki hafta yapılması planlanıyor). 会議を開きます yerine 会議の開催 kullanılır. Tipik sonlar 予定です, を実施, の見込み'dir. Nesnel görünür."
+  "x": "Resmî duyurular nesnel görünmek için fiilleri isme çevirir: \"会議を開きます\" yerine \"会議の開催は来週の予定です\" (Toplantı gelecek hafta için planlanmıştır). Kalıp N の + Çin kökenli isim + は + 予定／見込み biçimindedir. Örnekler: \"新製品の発売は来月です\" (Yeni ürün gelecek ay satışa çıkıyor), \"工事の完了は三月末の見込みです\" (İnşaatın mart sonunda bitmesi bekleniyor). Tipik hatalar は öncesine \"開く\" gibi düz fiil koymak ya da isimle が kullanıp ek çatışması yaratmaktır. Doğru sözcüğü seçin: \"開館\" bir binanın açılması, \"開催\" bir etkinliğin düzenlenmesi, \"改定\" ise gözden geçirmektir.",
+  "mw": [
+   "Düz bir fiil isim boşluğunu dolduramaz; isim biçemi kaisai gibi Çin kökenli bir isim ister.",
+   "Konu eki öncesinde düz fiil biçimi yerine fiilin isim biçimi 'hatsubai'yi kullanın.",
+   "N no N yazın, N ga N değil, çünkü bu biçemde ilk isim eylem ismini niteler."
+  ],
+  "ow": {
+   "中心": "中心 merkez ya da çekirdek demektir ve olay anlamı yoktur, bu yüzden yağmurda bir maçın iptal edildiğini söyleyemez.",
+   "中立": "中立 tarafsız demektir ve 中止'dan farklı bir sözcüktür; şiddetli yağmurla iptal edilen maç cümlesi 中止 ister.",
+   "会館": "会館 bir salon ya da binadır; 開館'e benzer ama cümle açma eylemini ister, bu yüzden 会館の予定 uymaz.",
+   "回転": "回転 dönme demektir, bu yüzden ücret değişikliği için anlamsızdır; duyuru ücret revizyonu için 改定 ister.",
+   "売った": "売った geçmiş düz fiildir ve 新製品の___は来月です içinde の sonrasında isim olamaz; 発売 gerekir.",
+   "売って": "売って te biçimidir ve の sonrasında isim olarak gelemez; ürünün çıkışı için duyuru eylem ismi 発売 ister.",
+   "売る": "売る sözlük biçimli bir fiildir; isim biçemi onu 発売 ile değiştirir ve 売る ayrıca \"satışa çıkarmak\" anlamını da taşımaz.",
+   "快感": "快感 hoş duygu demektir ve yalnızca 開館'e benzer; nisanda yeni bir kütüphanenin açılacağını söyleyemez.",
+   "改札": "改札 istasyondaki bilet kapısıdır ve sesi 改定'e yakın olsa da ücret revizyonuyla ilgisi yoktur.",
+   "注意": "注意 dikkat ya da uyarı demektir; şiddetli yağmur nedeniyle maçın 注意 olması iptal anlamına gelmez, bu yüzden 中止 gerekir.",
+   "終わった": "終わった geçmiş düz fiildir, isim değildir, bu yüzden 工事の___は boşluğunu dolduramaz; resmî isim 完了 gerekir.",
+   "終わって": "終わって te biçimidir ve の sonrasına gelemez; isim biçemi işin bitişi için 完了 ismini bekler.",
+   "終わる": "終わる düz bir fiildir ve duyuruda gündelik duyulur; 工事の終わるは dilbilgisine uymaz, bu yüzden 完了 gerekir.",
+   "開いた": "開いた geçmiş düz fiildir ve の sonrasında isim olarak gelemez, bu yüzden 会議の開いたは yanlıştır; resmî isim 開催'dir.",
+   "開いて": "開いて te biçimidir ve の sonrasında は ile gelemez; duyuru toplantının yapılması için 開催 ismini ister.",
+   "開く": "開く bir fiildir; 会議の開くは isim boşluğunu bozar ve isim biçemi resmî isim olarak 開催 ister.",
+   "開拓": "開拓 yeni toprak ya da pazar açmak demektir, ücret revizyonu değil, bu yüzden 料金の開拓 anlamsızdır; 改定 doğrudur.",
+   "開眼": "開眼 manevi uyanış ya da gözleri açmak demektir, bu yüzden bir kütüphanenin açılışını anlatamaz; bina sözcüğü 開館'dir."
+  }
  },
  "da-dearu": {
   "t": "Yazıda だ・である üslubu",
-  "x": "Denemeler ve raporlar です・ます yerine düz \"だ・である\" kullanır: \"これは重要な問題である\" (Bu önemli bir sorundur). Aynı metinde です・ます ile karıştırmayın. Olumsuz: ではない, geçmiş: であった."
+  "x": "Makale ve raporlar です・ます yerine düz yazı üslubunu kullanır: \"これは重要な問題である\" (Bu önemli bir sorundur). İsimler \"だ\" veya daha resmî \"である\" ile biter; fiiller düz kalır, örneğin \"続いている\" (devam ediyor). Olumsuz: \"ではない\"; geçmiş: \"であった\" ya da \"いた\". Bir metinde üslupları asla karıştırmayın; \"おります\" ya da \"ございます\" gibi kibar veya alçakgönüllü biçimlerden kaçının. Sık hatalar, \"である\" yerine \"でいる\" yazmak ve düz bir cümleden sonra artık \"です\" bırakmaktır. Edatlar yine işler: \"知ること\" (bilmek), \"目的は〜ことにあった\" içinde に alır.",
+  "mw": [
+   "Düz üslupla yazılmış bir metnin ortasında desu'ya geçmeyin; bütün metni aynı üslupta tutun.",
+   "Bir raporda te biçiminden sonra imasu değil iru kullanın; kibar bitiş düz yazı üslubunu bozar.",
+   "Yazıda kopula de aru'dur, de iru değil; de iru burada dil bilgisine uygun bir biçim değildir."
+  ],
+  "ow": {
+   "います": "います です・ます kibar biçimidir ve bir makalenin düz üslubunu bozar; 続いている veya 異なっていた gerekir.",
+   "いらっしゃった": "いらっしゃった saygı biçimidir ve saygın bir kişinin eylemini ima eder, oysa sonuçlar ve deneyler kişisizdir; düz いた uyar.",
+   "おりました": "おりました alçakgönüllü kibar biçimdir ve nesnel düz üsluba uymaz; sonuç 'farklıydı' basitçe 異なっていた'dır.",
+   "おります": "おります alçakgönüllüdür ve kibardır, bu yüzden düz yazıyla çelişir; 続いて___ düz いる ile bitmelidir.",
+   "が": "が özneyi işaretler; 目的は〜ことがあった doğal bir ifade değildir, oysa ことにあった amacın tutumları öğrenmekte yattığını söyler.",
+   "ございます": "ございます çok kibardır ve konuşma ya da hizmet diline aittir; araştırmayla ilgili bir tez cümlesi düz いる kullanır.",
+   "だ": "だ, olumsuz いない kalıbını izleyemez; 残って___ düz olumsuz いない ister, çünkü kayıtlar kalmadı.",
+   "であり": "であり cümleyi bitmemiş bırakan bir bağlama biçimidir; birinci ve dördüncü cümleler son である'yi ister.",
+   "でいる": "でいる geçerli bir kopula değildir; yazı dilindeki kopula である'dir, bu yüzden 問題でいる ve ものでいる yanlıştır.",
+   "でした": "でした kibar geçmiş zamandır ve cümle güncel bir sorunla ilgilidir; düz yazı kopulası である gerekir.",
+   "ですか": "ですか kibar bir sorudur, bu yüzden bir sorunla ilgili bildirim cümlesini bitiremez; である gerekir.",
+   "でない": "でない olumsuzun katı ve eksik bir biçimidir; standart yazı olumsuzu ではない'dir ve 残って, いない ister.",
+   "ではない": "ではない bir ismi ya da sıfatı olumsuzlar; 残って'dan sonra fiil olumsuzu いない gerekir, bu yüzden 残ってではない yanlıştır.",
+   "にある": "にある 'bir yerde bulunmak' demektir ve ものである kimlik cümlesini tamamlayamaz; 欠かせないものにある dil bilgisine uygun değildir.",
+   "へ": "へ yön işaretler, ama 知ること___あった amacın bilmekte yattığını söylemek için に ister; へあった anlamsızdır.",
+   "を": "を nesneyi işaretler, ama ある'nın burada nesnesi yoktur; amaç bilmekteydi, bu yüzden 知ることにあった içindeki edat に'dir."
+  }
  },
  "hedges-softeners": {
   "t": "Yumuşatıcılar ve çekinceler",
-  "x": "Çekinceler ifadeyi yumuşatır, sert iddiadan kaçınır: \"それはちょっと難しいですね\" (Bu biraz zor, korkarım). ちょっと, なかなか, ～かもしれません, ～ではないでしょうか hep gücü azaltır. 無理です gibi düz bir ret sert durur."
+  "x": "Yumuşatıcılar, bir ifadenin sert bir iddia gibi duyulmasını önler: \"それはちょっと難しいですね\" (Bu biraz zor olacak, korkarım). \"ちょっと\" ve \"少々\" bir rica ya da reddi yumuşatır, \"なかなか\" zor ya da olumsuz bir düşünceye 'oldukça' katar, \"〜かもしれません\" (olabilir), \"〜ではないでしょうか\" (değil mi?) ve \"〜かと思います\" (sanırım) gibi sonlar gücü azaltır. Sık hata: kolay, olumlu bir düşünceyle \"なかなか\" kullanmak. Düz bir \"無理です\" sert kaçar, önce yumuşatın. \"〜と思います\" ile karşılaştırın: yumuşatmaz, bir görüş bildirir.",
+  "mw": [
+   "なかなか 難しい gibi zor ya da olumsuz düşüncelere uyar; bir yumuşatmada 簡単 ile doğal olarak eşleşmez.",
+   "Kalıp, edatı は olan ではないでしょうか'dır; sonda が ya da を onun yerini tutamaz.",
+   "Çıplak 無理です düz bir reddir; nazik ve dolaylı kılmak için ちょっと ve かもしれません ekleyin."
+  ],
+  "ow": {
+   "あまり": "あまり olumsuz bitiş ister; ikinci cümlede かもしれません ile çelişir ve なかなか gibi 'oldukça' anlamı vermez.",
+   "あろう": "あろう, ある'nın katı istek biçimidir; 'geçeyim' demek için おこう (〜ておこう) isteyen 遠慮して'ya eklenemez.",
+   "いろう": "いろう, 遠慮して'dan sonra geçerli bir biçim değildir; buradaki sabit kalıp 〜ておこう'dur, bu yüzden いろう cümleyi dil bilgisine aykırı kılar.",
+   "が": "が, の＿ないでしょうか boşluğunu dolduramaz; yumuşatma のではないでしょうか'dır, bu yüzden özne işareti değil では gerekir.",
+   "くれよう": "くれよう 'bana vereyim' demek olurdu; kibarca reddetme kararını ifade etmek için 遠慮して ile birleşmez.",
+   "ぜひ": "ぜひ 'mutlaka' demektir ve güçlü bir istek bildirir; zorlukla ilgili bir yumuşatmada hiçbir şeyi yumuşatmaz ve çelişkili duyulur.",
+   "たくさん": "たくさん 'çok' demektir ve miktarı anlatır; ilk cümledeki ちょっと'nun aksine 無理'yi yumuşatıcı olarak niteleyemez.",
+   "たびたび": "たびたび 'sık sık' demektir; bir sıklık sözcüğüdür ve 無理かもしれません'dan önce nazik bir yumuşatıcı olarak anlamsızdır.",
+   "と": "と かもしれません'e uymaz; sabit biçim か＋も＋しれません'dir, bu yüzden と son cümlede ifadeyi bozar.",
+   "な": "な, かもしれません içindeki か'nın yerini tutamaz; なもしれません bir ifade değildir, bu yüzden yumuşatıcı sonu burada başarısız olur.",
+   "に": "に のではないでしょうか'ya uymaz; yapı のでは ister, bu yüzden に bu cümlede sonu dil bilgisine aykırı bırakır.",
+   "よ": "よ cümle sonu edatıdır ve かもしれません içine giremez; ayrıca yumuşatmak yerine iddialılık katar.",
+   "を": "を nesneyi işaretler ve 都合が悪い ile ないでしょうか'yı bağlayamaz; yumuşatma を değil では ister.",
+   "多々": "多々 resmî yazıda 'birçok kez' demektir; bir rica yumuşatıcısı değildir, bu yüzden 待っていただけますか'den önce 少々'nun yerini tutamaz.",
+   "決して": "決して 'asla' demektir ve olumsuz bitiş ister; nazik bir yumuşatma için fazlasıyla güçlüdür ve 待っていただけますか'ye uymaz.",
+   "近々": "近々 'yakında' demektir ve derece değil zamanla ilgilidir; 少々 gibi bekleme ricasını yumuşatmaz."
+  }
  },
  "opinion-phrases": {
   "t": "Görüş bildirme",
-  "x": "Görüşünüzü kalıplarla açın: \"私の考えでは、この計画は無理だと思います\" (Bence bu plan olanaksız). Diğerleri: ～と思います, ～ではないでしょうか, ～と考えられます. Ardından bir gerekçe ekleyin. と思います ile yumuşatın."
+  "x": "Görüşünüzü sabit kalıplarla tanıtın: \"私の考えでは、この計画は無理だと思います\" (Bana göre bu plan imkânsız, diye düşünüyorum). Diğer girişler \"個人的には\" (Kişisel olarak), \"私に言わせれば\" (Bana sorarsanız) ve \"私としては\" (Benim açımdan). Sonu \"〜と思います\", \"〜と考えます\" ya da alçakgönüllü \"〜と考えております\" ile bağlayın. Her girişin kendine özgü eki vardır: では, には, に, として. Arkasına bir gerekçe ekleyin ve と思います ile yumuşatın. Sık hata \"私の考えが\" ya da \"私を言わせれば\" yazmaktır. Daha dolaylı çekimser olan \"〜ではないでしょうか\" ile karşılaştırın.",
+  "mw": [
+   "Giriş 私の考えでは'dir; 考え sonrasındaki ek が değil で artı は'dir, bu yüzden ifade が ile yeniden kurulamaz.",
+   "Bir düşünceyi aktarmak için 考えます öncesinde と gerekir; を nesne belirtir ve görüşün içeriğini tanıtamaz.",
+   "Deyim に ile 私に言わせれば'dir; を ya da が anlamı değiştirir ve sabit bir kalıp değildir."
+  ],
+  "ow": {
+   "あって": "あって 私と sonrasında gelemez; sabit kalıp 私としては'dir ve して ister, bu yüzden あって burada anlamsız bir ifade yapar.",
+   "あります": "あります \"var\" demenin düz nazik biçimidir ve bir şirketin alçakgönüllü görüş bildirimine uymaz; 私ども ile おります gerekir.",
+   "いらっしゃいます": "いらっしゃいます başkasının eylemi için saygı biçimidir; 私どもは ile kullanılırsa konuşanı yüceltir, bu yanlıştır.",
+   "が": "が özneyi belirtir ve sabit girişleri oluşturamaz; 私の考えが ya da この方法が考えます bu cümlelerde işlemez.",
+   "きて": "きて くる'dan gelir ve 私としては oluşturmaz; 私ときては ifadesi vardır ama nötr görüş değil, şikâyetçi farklı bir tondadır.",
+   "ございます": "ございます \"var\" demenin nazik biçimidir ve \"inanıyoruz\" anlamında 考えて sonrasına gelemez; alçakgönüllü sürmekte olan おります gerekir.",
+   "で": "で yalnızca 私の考えでは içinde işler; diğer boşluklarda に, は ya da と yerine geçemez, bu yüzden sabit kalıplar bozulur.",
+   "なって": "なって \"olmak\" demektir ve 私と ile は'yı bağlayamaz; deyim して ister, bu yüzden なって beşinci cümlede yanlış anlam verir.",
+   "に": "に yalnızca 私に言わせれば'ya uyar; 私の考え＿は ya da 個人的に＿は içinde doğal olmayan bir ifade yapar.",
+   "の": "の isimleri bağlar ve 個人的に sonrasında は yerine geçemez; 個人的には standart girişdir, bu yüzden の cümleyi yarım bırakır.",
+   "も": "も \"da/de\" demektir ve fazladan bir konu ekler; burada kullanılan 私の考えでは ya da 個人的には sabit girişlerini oluşturmaz.",
+   "を": "を doğrudan nesne belirtir; 考えます ile içeriği aktaramaz, 私に言わせれば'yı işaretleyemez ya da bu sabit ifadelerde では yerine geçemez."
+  }
  },
  "shidai-depends": {
   "t": "次第だ・によって決まる",
-  "x": "\"N 次第だ\", 'N\\'ye bağlıdır' demektir: \"成功するかどうかは、努力次第です\" (Başarıp başaramayacağınız çabaya bağlı). \"N によって決まる\" fiil biçimidir: \"料金は時間によって決まる\". \"V-stem 次第\" başka bir kullanımdır: '-ır -maz'."
+  "x": "\"N 次第だ\" 'N'e bağlıdır' demektir: \"成功するかどうかは、努力次第です\" (Başarıp başarmayacağınız çabaya bağlı). Doğrudan isimden sonra gelir; \"天気次第で変わります\" (Hava durumuna göre değişir) で biçimini kullanır. \"N によって決まる\" fiil biçimidir: \"料金は時間によって決まる\" (Ücret zamana göre belirlenir) ve \"地域によって異なる\" 'bölgeye göre değişir' demektir. Sık hata, övgü ya da suçu belirten おかげ ya da せい, ya da 'için' anlamındaki にとって kullanmaktır. Başka bir kullanım olan \"V-stem 次第\" 'yapar yapmaz' demektir. İsim niteleyen biçim 〜による ile karşılaştırın.",
+  "mw": [
+   "次第 bağımlılığı bildirir; おかげ 'sayesinde' demektir ve övgü verir, bu yüzden 努力次第です içinde 次第'nin yerine geçemez.",
+   "によって neyin belirlediğini ya da değiştirdiğini gösterir; にとって 'biri için' demektir ve değişimin nedenini ifade edemez.",
+   "Kalıp 地域によって'dır; よって öncesine について eklemek yanlıştır, çünkü によって zaten tek bir sabit ifadedir."
+  ],
+  "ow": {
+   "おいて": "おいて に＋おいて'nın parçasıdır, bir yerde ya da durumda 'de' demektir; 地域に＿異なります içinde 'e göre' anlamı taşımaz.",
+   "おかげ": "おかげ 'sayesinde' demektir ve iyi bir sonuca övgü verir; 天気＿で変わります içinde 次第'nin yaptığı gibi 'bağlıdır' diyemez.",
+   "おき": "おき 一日おき gibi 'bir atlayarak' demektir; sayaçlara eklenir ve 努力 sonrasında bağlılığı ifade edemez.",
+   "ぎり": "ぎり 〜したぎり gibi bir sınır ekidir; 努力 sonrasında bağlılığı gösteren tanınır bir ifade oluşturmaz.",
+   "ごと": "ごと 皮ごと gibi 'birlikte' ya da 'her' demektir; 努力 sonrasında 'bağlıdır' anlamı taşımaz ve burada yanlıştır.",
+   "せい": "せい kötü bir sonuç için suçu yükler; bağlılığı belirtemez, bu yüzden 天気せいで変わります 次第で gereken yerde yanlıştır.",
+   "ついて": "ついて について 'hakkında'dan gelir ve 'e göre' anlamına gelemez; 地域についてよって geçerli değildir ve 地域に＿異なります よって ister.",
+   "ところ": "ところ 'yer' ya da 'tam olmak üzere' demektir ve 天気 ile birleşip 'bağlıdır' anlamı vermez; orada 次第 gerekir.",
+   "とって": "とって にとって 'biri için'den gelir ve に alır; kişinin bakış açısına uyar, 地域 gibi değişen bir etmene değil, bu yüzden よって'nın yerine geçemez.",
+   "につれて": "につれて 'bir şey değiştikçe diğeri de değişir' demektir; belirleyici etmeni adlandırmaz, bu yüzden 利用時間＿決まります için yanlıştır.",
+   "にとって": "にとって bir kişinin bakış açısıyla 'için' demektir; 利用時間 bir bakış açısı değil bir etmendir, bu yüzden 'tarafından belirlenir' anlamına gelemez.",
+   "に対して": "に対して 'yönelik' ya da 'karşıt olarak' demektir; ücreti belirleyen etmeni değil bir hedefi ya da karşıtlığı ifade eder.",
+   "以来": "以来 'o zamandan beri' demektir ve geçmiş bir olayı izler; 仕事の都合 sonrasında 次第 gibi 'bağlıdır' diyemez.",
+   "最中": "最中 bir eylemin 'ortasında' demektir; fiilleri ya da olay isimlerini izler ve 仕事の都合最中です bağlılığı ifade etmez.",
+   "途中": "途中 'yolda' ya da 'yarıda' demektir; ilerlemeyi anlatır, bu yüzden 仕事の都合途中です 次第 gereken yerde anlamsızdır."
+  }
  },
  "ni-oujite": {
   "t": "に応じて・に従って",
-  "x": "\"N に応じて\", 'N\\'ye uygun olarak' demektir: \"収入に応じて、税金が決まります\" (Vergi gelire göre belirlenir). \"N に従って\", 'kurallara ya da talimatlara uyarak' demektir: \"規則に従って、行動してください\". Birincisi uyum sağlar, ikincisi itaat eder."
+  "x": "Gelir, yaş ya da durum gibi bir şeye uyum sağlayarak değişiklik olduğunda \"N に応じて\" kullanılır: \"年齢に応じて、参加費が変わります\" (Katılım ücreti yaşa göre değişir). Kurallara ya da talimatlara uymak için \"N に従って\" kullanılır: \"係員の指示に従って、避難してください\" (Lütfen görevlinin talimatlarına uyarak tahliye olun). İkisinde de ek \"に\", fiil ise te biçimindedir: \"応じて\" ya da \"従って\". Sık yapılan hata, duruma uyum için \"従って\", kurala uymak için \"応じて\" kullanmaktır. Alıştırmalardaki diğer seçenekler başka kalıplardır: \"に対して\" 'karşı/yönelik', \"について\" 'hakkında', \"に反して\" 'aksine' demektir.",
+  "mw": [
+   "Fiil 応じる olduğu için te biçimi 応じて olur; 応じるて sözlük biçimini て ile karıştırır ve gerçek bir biçim değildir.",
+   "応じて değişen bir koşula uyum sağlamayı anlatır, kurallara ise uyulur; bu yüzden 規則 için doğru seçim 従って olur.",
+   "応じて öncesindeki ek を değil に olmalıdır, çünkü kalıp N に応じて biçimindedir; を neye karşılık verildiğini göstermez."
+  ],
+  "ow": {
+   "かけて": "かけて, かける fiilinin te biçimidir ve \"uygun olarak\" anlamına gelmez; 状況にかけて計画を変えます doğal bir cümle değildir.",
+   "にかけて": "にかけて bir dönem boyunca \"...den ... e kadar\" ya da namusunu ortaya koymak anlamına gelir; kurala uymayı anlatamaz, bu yüzden 規則にかけて行動 uymaz.",
+   "について": "について bir konu \"hakkında\" demektir; 収入について vergilerin gelir hakkında belirlendiğini söylerdi, miktara göre ayarlandığını değil.",
+   "にとって": "にとって 私にとって gibi birinin bakış açısıyla \"için\" anlamındadır; 収入 gibi bir miktara ya da uyulan kurallara uymaz.",
+   "にわたって": "にわたって zaman ya da mekânda bir \"aralık boyunca\" demektir; bu yüzden 収入にわたって vergilerin gelire göre değiştiğini anlatmaz.",
+   "に対して": "に対して \"karşı/yönelik\" anlamındadır; 規則に対して行動してください kurallara yönelik davranmak olurdu, uymak değil.",
+   "わたって": "わたって tek başına にわたって kalıbının bir parçasıdır ve önünde に ister; 状況にわたって duruma uyum değil, kapsamayı anlatır.",
+   "先立って": "先立って 出発に先立って gibi bir olaydan \"önce\" demektir; yaşa göre değişen bir ücret için 年齢に先立って anlamsızdır.",
+   "反して": "に反して \"aksine\" demektir; 予算に反して planların bütçeye karşı sunulduğunu söylerdi, yani uyumun tersini.",
+   "対して": "対して \"yönelik/karşılık olarak\" anlamındadır; 状況に対して duruma bakmak olurdu, planı ona göre değiştirmek değil.",
+   "際して": "に際して bir olayın \"vesilesiyle\" demektir; 指示に際して避難 talimat anında demek olurdu, talimata uymak değil."
+  }
  },
  "ni-hokanaranai": {
   "t": "にほかならない: başka bir şey değil",
-  "x": "にほかならない ifadesini bir isimden ya da から ile biten bir sebepten sonra koyarak bir şeyin tam olarak bu olduğunu, başka bir şey olmadığını kesin biçimde söyleyin. Resmîdir; konuşmalara, denemelere ve sonuç cümlelerine uyar. Kibar biçimi にほかなりません. \"彼の合格は毎日の努力の成果にほかなりません\" (Onun sınavı geçmesi, her günkü çabasının meyvesinden başka bir şey değil). \"厳しく言うのは君を心配しているからにほかならない\" (Sert konuşmamın tek nedeni senin için endişelenmem). Basit bir tahmin için kullanmayın; kesin bir yargı gibi duyulur."
+  "x": "Bir şeyin tam olarak bu olduğunu ve başka bir şey olmadığını kesin biçimde söylemek için bir isme ya da \"から\" veya \"ため\" ile biten bir yan cümleye \"にほかならない\" ekleyin. Kibar biçim \"にほかなりません\", geçmiş ise \"にほかならなかった\" 'dır. \"この成功は努力の結果にほかなりません\" (Bu başarı çabanın sonucundan başka bir şey değildir). \"私が提案するのは、成功させたいからにほかなりません\" (Bunu yalnızca başarılı olmasını istediğim için öneriyorum). Edat \"に\" olmalıdır; yerine \"を\" ya da \"で\" yanlıştır ve \"ほかありません\" farklı bir ifadedir. Resmîdir ve tahmin değil kesin bir yargı gibi duyulur. \"にすぎない\" ('sadece') ile karşılaştırın.",
+  "mw": [
+   "ありません bu deyimin parçası değildir; sabit ifade ならない kullanır, bu yüzden にほかありません burada doğru bir biçim değildir.",
+   "Bir から yan cümlesinden sonra edat に olmalıdır ve からにほかならない oluşur; で bu deyimde kullanılmaz ve doğal duyulmaz.",
+   "Deyim ほか'dan önce に ister; を nesne işaretidir ve bu ifadede 言い訳 ismine eklenemez."
+  ],
+  "ow": {
+   "いけなかった": "いけなかった \"izin verilmedi\" demektir; ほかいけなかった bir ifade değildir ve deyim bu cümlede ほか'dan sonra ならなかった ister.",
+   "かまわなかった": "かまわなかった \"umursamadı\" demektir; ほかかまわなかった bir ifade değildir ve onun sessizliğinin yalnızca bir arkadaşı korumak olduğunu söyleyemez.",
+   "からが": "からが konu vurgu biçimidir; yan cümleden sonra ほかなりません'a götüremez, çünkü ikinci cümle からに ister.",
+   "からで": "からで, からです (\"çünkü\") biçimine aittir ve ほかなりません'a bağlanmaz; deyim ikinci cümlede からに ister.",
+   "たまらなかった": "たまらなかった \"dayanamadı\" demektir; ほか'dan sonra gelmez, bu yüzden onun sessizliğinin yalnızca bir arkadaşı korumak olduğunu söyleyemez.",
+   "で": "で araç ya da yer işaretler; 日々の練習のたまもの'dan sonra ほかならない'a katılamaz, o dördüncü cümlede に ister.",
+   "でほかなりません": "でほかなりません, deyimden önce で koyar; birinci cümle に ister, bu yüzden 結果でほかなりません yanlış bir biçimdir.",
+   "にほかありません": "ありません, なりません'in yerine geçer ve sabit ifadeyi bozar; birinci cümle \"sonuçtan başka bir şey değil\" demek için にほかなりません ister.",
+   "ので": "ので \"çünkü\" demektir ve tam bir bağlaçtır; ikinci cümlede から artı に isteyen ほかなりません'dan önce gelemez.",
+   "へ": "へ hareket yönünü işaretler; dördüncü cümlede ほかならない'dan önce eklenemez, orada に gerekir.",
+   "ほかあり": "ほかあり deyimin bir gövdesi değildir; beşinci cümle ません'den önce ほかなり ister ve ほかなりません oluşur.",
+   "ほかありません": "ほかありません なり'den yoksundur; üçüncü cümlede 心に'den sonra ほかなりません gerekir, bu yüzden bu seçenek deyim değildir.",
+   "ほかおり": "おり いる'nin alçakgönüllü gövdesidir; ほかおりません bir ifade değildir ve 言い訳にほか___ません'i bitiremez.",
+   "ほかなりました": "ほかなりました なる'yu geçmişe koyar, böyle bir tanım için anlamsızdır; şimdiki ほかなりません gerekir.",
+   "ほかなりますか": "ほかなりますか cümleyi soruya çevirir; cümle aşkı bir bildirimle tanımlar, bu yüzden soru sonu uymaz.",
+   "を": "を nesneyi işaretler; dördüncü cümlede ほかならない'dan önce deyim に ister, bu yüzden を yanlıştır.",
+   "をほかなりません": "をほかなりません に gereken yerde を kullanır; birinci cümle 結果にほかなりません ister, bu yüzden bu deyim değildir."
+  }
  },
  "wo-yogi-naku": {
   "t": "を余儀なくされる: zorunda kalmak",
-  "x": "İsim ＋を余儀なくされる, dış koşulların seçenek bırakmadığını ve birinin istenmeyen bir şey yapmak zorunda kaldığını anlatır: iptal etmek, emekli olmak, taşınmak, plan değiştirmek. Haberlerde sık geçen resmî, yazılı bir ifadedir. Etken biçim を余儀なくさせる sebebi özne yapar. \"大雨のため、試合は中止を余儀なくされました\" (Şiddetli yağmur yüzünden maç iptal edilmek zorunda kaldı). \"病気が彼に引退を余儀なくさせました\" (Hastalık onu emekli olmaya zorladı). İsim genellikle 中止, 変更 veya 撤退 gibi bir eylem ismidir."
+  "x": "Koşulların seçenek bırakmadığını, yani birinin istenmeyen bir şeyi yapmak zorunda kaldığını söylemek için \"を余儀なくされる\" öncesine bir eylem ismi koyun. Resmîdir ve haberlerde yaygındır: \"大雨のため、試合は中止を余儀なくされました\" (Şiddetli yağmur nedeniyle maç iptal edilmek zorunda kaldı). Edilgen \"余儀なくされる\"nin öznesi etkilenen kişidir; ettirgen \"余儀なくさせる\"nin öznesi nedendir: \"病気が彼に引退を余儀なくさせました\" (Hastalık onu emekli olmaya zorladı). Öncesindeki ek \"を\"dir, \"に\" değil. Öğrenciler sıklıkla \"余儀なくした\" der ya da edilgeni düşürür. 'Yapmaktan kendimi alamam' anlamlı \"せざるを得ない\" ile karşılaştırın.",
+  "mw": [
+   "İsim 余儀なくされる'nin nesnesidir, bu yüzden を alır; に cümleyi isim bir hedef ya da yermiş gibi okutur.",
+   "余儀なくする etken fiil olarak kullanılmaz; \"zorlanmak\" anlamı edilgen 余儀なくされる ister, bu yüzden 余儀なくしました yanlıştır.",
+   "Zarf biçimi 余儀なく'dur ve doğrudan される izlemelidir; 余儀なしに farklı bir sözcüktür ve ifadeyi bozar."
+  ],
+  "ow": {
+   "ありました": "ありました ある'nun geçmişidir; 余儀なくありました gerçek bir ifade değildir, bu yüzden şirketin kapanmak zorunda kaldığını söyleyemez.",
+   "から": "から \"den\" ya da \"çünkü\" demektir ve 余儀なくされた öncesindeki 削減 nesnesini işaretleyemez; fiil burada を ister.",
+   "させた": "させた ettirgendir, \"yaptırdı\"; zorlanan okullardı, bu yüzden させた değil edilgen された gerekir.",
+   "されました": "されました edilgendir ve etkilenen taraf özne olduğunda uyar, ama üçüncü cümlede özne neden 経営難'dir, bu yüzden uymaz.",
+   "した": "した düz etken geçmiştir; 余儀なくした birinin bir şeyi zorladığı anlamına gelirdi, okulların zorlandığı değil, bu yüzden edilgen gerekir.",
+   "で": "で araç ya da neden belirtir; 余儀なくされた öncesinde zorlanan eylemler olan 変更 ya da 削減'yı işaretleyemez ve を ister.",
+   "できた": "できた \"yapabildi\" demektir; 余儀なくできた bir ifade değildir ve okulların seçeneği olmadığı fikriyle çelişir.",
+   "と": "と \"ve\" ya da alıntı demektir; 変更と余儀なくされました dilbilgisine uymaz, çünkü isim を ile nesne olarak işaretlenmelidir.",
+   "ない": "余儀 sonrasındaki ない される öncesinde gereken zarfı vermez; 余儀ないされた yanlıştır, çünkü biçim 余儀なく olmalıdır.",
+   "なき": "なき ない'nin yazınsal niteleyen biçimidir ve bir ismi niteler; 余儀なきされた bu cümlede される ile izlenemez.",
+   "なしに": "なしに \"olmadan\" demektir; 余儀なしにされた deyimin bir biçimi değildir, deyim 余儀なくされた ister.",
+   "なりました": "なりました なる'nun geçmişidir; 余儀なくなりました \"zorlandı\" demenin standart yolu değildir, bu da edilgen ya da ettirgen ister.",
+   "に": "に bir hedef ya da yer belirtir; 変更に余儀なくされました ismi yanlışlıkla bir hedef yapar, oysa deyim zorlanan eylem için を alır.",
+   "余儀なくさせました": "Bu ettirgen havayolunu birini zorlayan yapar; cümle havayolunun tayfun tarafından zorlandığını söyler, bu yüzden edilgen gerekir.",
+   "余儀なくしました": "余儀なくしました etken bir fiildir; havayolunun bir şeyi zorladığı anlamına gelirdi, zorlandığı değil ve standart deyim değildir.",
+   "余儀なくなりました": "余儀なくなりました 余儀なく'yu なる ile karıştırır; \"zorlandı\" için kullanılmaz, bu da edilgen 余儀なくされました ister."
+  }
  },
  "ni-taeru": {
   "t": "にたえる・にたえない: değer ya da dayanılmaz",
-  "x": "İsim ＋にたえる, bir şeyin bir sınavdan geçecek kadar iyi olduğunu söyler: 鑑賞にたえる (izlemeye değer), 批判にたえる (eleştiriye dayanır). Sözlük biçimi fiil ＋にたえない ise yapılamayacak kadar kötü demektir: 見るにたえない, 聞くにたえない. 感謝の念にたえない gibi kalıplar kelimelere sığmayan duyguları anlatır. \"この絵本は大人の鑑賞にもたえる作品です\" (Bu resimli kitap yetişkinlerin bile okumasına değer). \"その番組は内容がひどく、見るにたえませんでした\" (Program o kadar kötüydü ki izlemesi dayanılmazdı). Hepsi resmî duyulur."
+  "x": "\"にたえる\" bir şeyin sınamaya dayanacak kadar iyi olduğunu anlatır: isim + \"にたえる\", örneğin \"鑑賞にたえる\" (izlemeye değer) ve \"批判にたえる\" (eleştiriye dayanır). Sözlük biçimli fiilden sonra \"にたえない\" katlanılmayacak kadar kötü demektir: \"聞くにたえない\" (dinlemeye tahammül edilmez). Hep \"に\" kullanın, asla \"を\" ya da \"で\" değil; katlanılmaz demek istediğinizde \"たえない\"ı \"たえる\"ye çevirmeyin. \"感謝の念にたえない\" (şükranımı anlatamam) gibi sabit ifadeler sözle anlatılamayacak güçte duyguları gösterir. Hepsi resmî duyulur.",
+  "mw": [
+   "Ek \"に\" olmalıdır, bu yüzden \"聞くにたえない\" doğru, \"聞くをたえない\" ya da \"聞くでたえない\" yanlıştır.",
+   "\"にたえる\" ile \"にたえない\" zıttır, bu yüzden kötü bir program için \"見るにたえる\" değil \"見るにたえない\" gelir.",
+   "\"にたえない\" öncesinde fiil sözlük biçiminde kalır; sınamadan sağ çıkan şeyler için \"にたえる\" öncesinde isim de gelebilir."
+  ],
+  "ow": {
+   "あります": "\"鑑賞にたえ\" sonrasında \"あります\" uymaz; burada \"たえる\"nin bir çekimi gerekir ve \"にたえあります\" Japonca bir kalıp değildir.",
+   "かわらない": "\"かわらない\" değişmeyen demektir ve başka bir fiildir; \"見るにかわらない\" programın izlenmez olduğunu söylemez.",
+   "が": "\"が\", \"聞くが\" içinde \"に\" yerine geçemez, çünkü sabit kalıp \"聞くにたえない\" \"たえない\" öncesinde \"に\" ister.",
+   "すぎない": "\"にすぎない\" \"...dan başka bir şey değil\" anlamında farklı bir kalıptır; \"見るにすぎない\" gösterinin izlenmeyecek kadar kötü olduğunu anlatmaz.",
+   "そむく": "\"そむく\" karşı çıkmak demektir ve \"批評に十分\" ile birlikte kullanılmaz; cümle eleştiriye dayanmak anlamında \"たえる\" ister.",
+   "で": "\"で\" araç ya da yer belirtir, bu yüzden \"聞くでたえません\" ve \"聞くでたえない\" olamaz; sabit kalıp \"に\" ister.",
+   "です": "\"です\", \"鑑賞にたえ\" gövdesini izleyemez; fiil \"たえます\" diye çekimlenmelidir, bu yüzden \"たえです\" dilbilgisine uymaz.",
+   "でたえない": "\"でたえない\" uydurma bir kalıptır; \"見る___ありさま\" içinde doğru biçim \"に\" ile \"見るにたえない\"dir.",
+   "なります": "\"たえなります\" mümkün bir fiil biçimi değildir; \"鑑賞にたえ\" \"ます\" ile bitip \"たえます\" (izlemeye değer) olmalıdır.",
+   "にたえる": "\"にたえる\" gerçek bir kalıptır ama dayanır demektir; \"見る___ありさま\" içinde manzara korkunçtur, bu yüzden olumsuz \"にたえない\" gerekir.",
+   "へ": "\"へ\" yön belirtir, bu yüzden \"聞くへたえない\" anlamsızdır; katlanılmazlık kalıbı \"たえない\" öncesinde \"に\" kullanır.",
+   "ほかならない": "\"にほかならない\" \"...dan başkası değil\" anlamında farklı bir anlam taşır; \"見るにほかならない\" programın izlenmez olduğunu söylemez.",
+   "を": "\"を\" nesne belirtir, ama \"たえる\" burada \"を\" ile kullanılmaz; \"聞くをたえない\" yanlıştır ve \"聞くにたえない\" olmalıdır.",
+   "をたえない": "\"をたえない\" var olan bir kalıp değildir; manzara cümlesinde \"見るにたえない\" \"に\" kullanmalıdır.",
+   "反する": "\"反する\" karşı çıkmak demektir ve \"だけの価値がある\" öncesine uymaz; \"批評に反する\" eleştiriyle çelişmek olurdu.",
+   "至る": "\"至る\" ulaşmak demektir, bu yüzden \"批評に至る\" eleştiriye dayanmak anlamına gelmez; dayanmak için fiil \"たえる\"dir."
+  }
  },
  "ni-kakawarazu": {
   "t": "にかかわらず・を問わず: -den bağımsız olarak",
-  "x": "İsim ＋にかかわらず ve isim ＋を問わず, bir şeyin yaş, hava, cinsiyet ya da deneyim gibi bir etkene bağlı olmadığını anlatır. Çoğu zaman 晴雨, 大小 veya 行く行かない gibi karşıt çiftlerden sonra gelir. にかかわらず ile 'rağmen' anlamındaki にもかかわらず'yı karıştırmayın. \"天候にかかわらず、試合は行われます\" (Hava nasıl olursa olsun maç yapılacak). \"経験の有無を問わず、どなたでも応募できます\" (Deneyimli ya da deneyimsiz, herkes başvurabilir). İkisi de duyurularda ve iş ilanlarında yaygındır."
+  "x": "\"にかかわらず\" ve \"を問わず\", bir şeyin bir etkene bağlı olmadığı anlamına gelir. İkisi de bir isimden sonra gelir, çoğunlukla bir karşıt çiftten: \"大小にかかわらず\" (büyük olsun küçük olsun), \"経験の有無を問わず\" (deneyim olsun olmasın). \"にかかわらず\" ayrıca düz bir fiil ya da sıfat artı \"かどうか\" ile de gelebilir: \"行くかどうかにかかわらず\" (gitsen de gitmesen de). Edatları hatırlayın: \"かかわらず\" ile \"に\" ve \"問わず\" ile \"を\"; karıştırmayın. \"にかかわらず\" ile 'rağmen' anlamına gelen \"にもかかわらず\" karıştırılmamalıdır. İkisi de duyurularda yaygındır.",
+  "mw": [
+   "\"かかわらず\" \"に\" alır ve \"問わず\" \"を\" alır, bu yüzden \"天候をかかわらず\" yanlış, \"天候にかかわらず\" doğrudur.",
+   "\"問わず\" sabit olumsuz bağlama biçimidir ve \"を\" alır; \"年齢にも問わず\" iki kalıbı karıştırır.",
+   "\"にもかかわらず\" 'rağmen' demektir ve beklentilerle çelişir, oysa \"にかかわらず\" 'fark etmez' demektir; fazladan \"も\" anlamı değiştirir."
+  ],
+  "ow": {
+   "かかわった": "\"かかわった\", \"かかわる\" (ilgili olmak) fiilinin düz geçmişidir ve fark etmez ifadesini bitiremez; sabit biçim \"かかわらず\" 'dır.",
+   "かかわらない": "\"かかわらない\" cümleyi bitirecek düz bir olumsuzdur; virgülden önce 'fark etmez' için sabit biçim \"かかわらず\" gerekir.",
+   "かかわらぬ": "\"かかわらぬ\" yalnızca bir ismi niteleyen eski bir olumsuzdur; virgülden önceki ifade \"かかわらず\" olmalıdır.",
+   "が": "\"が\" \"問わず\" ifadelerinde kullanılamaz; sabit kalıp \"を問わず\" 'dır, bu yüzden \"性別が問わず\" dil bilgisine aykırıdır.",
+   "で": "\"で\" araç ya da yer işaretler, bu yüzden \"性別で問わず\" ve \"天候でかかわらず\" geçerli değildir; \"を問わず\" ve \"にかかわらず\" sabittir.",
+   "に": "\"に\" \"かかわらず\" 'dan önce doğrudur, ama \"問わず\" 'dan önce yanlıştır; \"性別に問わず\" yaygın bir hatadır, çünkü \"問わず\" \"を\" ister.",
+   "にかかわって": "\"にかかわって\" bir şeye karışmak demektir ve fark etmez kalıbı değildir; \"かどうか\" 'dan sonra \"にかかわらず\" gerekir.",
+   "にかかわれば": "\"にかかわれば\" koşuldur (karışırsa) ve fark etmez anlamına gelmez; \"かどうか\" 'dan sonra \"にかかわらず\" gerekir.",
+   "へ": "\"へ\" yön işaretler, bu yüzden \"天候へかかわらず\" anlamsızdır; sabit kalıp \"かかわらず\" 'dan önce \"に\" kullanır.",
+   "を": "\"を\" \"問わず\" 'dan önce doğrudur, ama \"天候をかかわらず\" yanlıştır, çünkü \"かかわらず\" 'dan önce \"に\" gerekir.",
+   "をかかわらず": "\"をかかわらず\" \"を問わず\" ile \"にかかわらず\" 'ı karıştırır; \"参加するかどうか___\" içinde doğru biçim \"にかかわらず\" 'dır.",
+   "問いて": "\"問いて\" \"問う\" fiilinin eski tarz te biçimidir ve sabit ifadeyi oluşturmaz; doğru biçim \"問わず\" 'dır.",
+   "問って": "\"問って\" \"問う\" fiilinin geçerli bir biçimi değildir; \"問う\" fiili sabit ifade \"を問わず\" içinde kullanılır, bu yüzden \"国籍を問って\" yanlıştır.",
+   "問わず": "\"問わず\" \"を\" 'dan sonra doğrudur, ama \"大小に問わず\" ve \"有無に問わず\" yanlıştır; \"に\" 'dan sonra fiil \"かかわらず\" ister.",
+   "問わない": "\"問わない\" cümleyi bitirecek düz bir olumsuzdur; virgülden önce 'fark etmez' için sabit kalıp \"国籍を問わず\" 'dır."
+  }
  },
  "wo-fumaete": {
   "t": "を踏まえて: -e dayanarak, göz önünde tutarak",
-  "x": "İsim ＋を踏まえて, önceki olguları, sonuçları ya da görüşleri bir sonraki adımın temeli olarak kullanmak demektir. İsimden önce を踏まえた olur; yazıda を踏まえ da kullanılır. Toplantılar, raporlar ve politika konuşmaları için tipiktir. \"アンケートの結果を踏まえて、商品を改良しました\" (Anket sonuçlarına dayanarak ürünü geliştirdik). \"これまでの経験を踏まえた提案です\" (Bu, şimdiye kadarki deneyimimize dayanan bir öneridir). İsim genellikle bilinen bir şeydir: 結果, 議論, 反省, 意見, 現状."
+  "x": "\"を踏まえて\" önceki olguları, sonuçları ya da görüşleri bir sonraki adımın temeli yapmak demektir: \"アンケートの結果を踏まえて、商品を改良しました\" (Anket sonuçlarına dayanarak ürünü geliştirdik). Ek her zaman \"を\"dir. İsimden önce \"を踏まえた\" olur, örneğin \"経験を踏まえた提案\" (deneyime dayanan bir öneri) ve \"を踏まえた上で\" (göz önüne aldıktan sonra) sabit bir ifadedir. Yazıda \"を踏まえ\" da kullanılır. İsim çoğunlukla \"結果\", \"議論\", \"反省\" ya da \"意見\" gibi zaten bilinen bir şeydir. Toplantı ve raporlara özgü, resmî duyulur.",
+  "mw": [
+   "Ek \"に\" değil \"を\"dir: \"反省を踏まえて\" doğrudur, \"反省に踏まえて\" ise sık yapılan bir hatadır.",
+   "\"上で\" öncesinde \"踏まえて\" değil niteleyen biçim \"踏まえた\" kullanın; \"踏まえた上で\" bunu göz önüne aldıktan sonra demektir.",
+   "İki cümleciği bağlamak için sözlük biçimi \"踏まえる\" artı \"ので\" değil \"踏まえて\" kullanın; ikincisi doğal duyulmaz."
+  ],
+  "ow": {
+   "が": "\"が\" bir özneyi belirtir, ama \"反省\" göz önüne alınan şeydir; \"踏まえる\" nesne eki \"を\" ister.",
+   "で": "\"で\" araç ya da yer belirtir, bu yüzden \"状況で踏まえて\" geçerli bir kalıp değildir; temel isim \"踏まえて\" öncesinde \"を\" alır.",
+   "に": "\"に\" öğrencilerin çok yaptığı bir hatadır, ama \"反省に踏まえて\" yanlıştır, çünkü \"踏まえる\" nesne eki \"を\" alır.",
+   "へ": "\"へ\" bir yönü belirtir ve burada hiçbir şey hareket etmez; \"状況へ踏まえて\" dilbilgisine uymaz ve isim \"を\" ister.",
+   "問わず": "\"問わず\" \"を問わず\"un parçasıdır ve 'fark etmeksizin' demektir, geri bildirimi temel almanın tersidir; \"声を___、改善しました\"e uymaz.",
+   "巡って": "\"巡って\" bir anlaşmazlıkla ilgili anlamına gelir ve \"をめぐって\" olarak kullanılır; hizmetin kullanıcı seslerine dayanılarak geliştirildiğini söylemez.",
+   "踏まえ": "\"踏まえ\" yazılı gövdedir ve virgülden önce tek başına kullanılabilir, ama \"踏まえ上で\" yanlıştır; \"上で\" öncesinde \"踏まえた\" gerekir.",
+   "踏まえたの": "\"踏まえたの\" mümkün bir kalıp değildir; \"上で\" öncesinde niteleyen biçim \"踏まえた\" doğrudan eklenir, \"の\" olmadan.",
+   "踏まえて": "\"踏まえて\" cümlecikleri bağlamak için doğrudur, ama \"踏まえて上で\" yanlıştır; \"上で\" öncesinde düz geçmiş \"踏まえた\" kullanın.",
+   "踏まえに": "\"踏まえに\" geçerli bir biçim değildir; \"踏まえる\" bir fiildir ve doğrudan \"に\" alamaz, bu yüzden \"意見を踏まえに\" yanlıştır.",
+   "踏まえよう": "\"踏まえよう\" 'göz önüne alalım' anlamında istek biçimidir ve bu cümlelerde \"上で\"i niteleyemez ya da cümleciği bağlayamaz.",
+   "踏まえる": "\"踏まえる\" sözlük biçimidir ve virgülden önce cümlecikleri bağlamaz; bir sonraki adımın temelini göstermek için \"意見を踏まえて\" gerekir.",
+   "限って": "\"限って\" \"今日に限って\" gibi 'yalnızca' ya da 'özellikle' demektir; kullanıcı seslerini göz önüne almak anlamına gelmez, bu yüzden \"声を限って\" burada yanlıştır."
+  }
  },
  "ni-sai-shite": {
   "t": "に際して・にあたって: vesilesiyle, sırasında",
-  "x": "İsim veya sözlük biçimi fiil ＋に際して ve ＋にあたって, başlama, girme, ayrılma ya da imzalama gibi özel ve tek seferlik bir anı belirtir ve o anda yapılanı tanıtır. İkisi de resmîdir; に際し ve にあたり daha da kalıptır. にあたって çoğu zaman olumlu bir başlangıç ve hazırlık çağrıştırır. \"出発に際して、注意事項を説明します\" (Hareketten önce dikkat edilecek noktaları açıklayacağım). \"新しい事業を始めるにあたって、準備を重ねました\" (Yeni işe başlarken özenle hazırlandık). Günlük rutinler için kullanılmaz."
+  "x": "İsim ya da sözlük biçimli fiil ＋\"に際して\" veya ＋\"にあたって\", başlama, girme, ayrılma ya da imza gibi tek seferlik özel bir anı belirtir ve o anda yapılanı tanıtır. İkisi de resmîdir; \"に際し\" ve \"にあたり\" daha ağır yazı biçimleridir, \"にあたって\" ise çoğunlukla olumlu bir başlangıcı çağrıştırır. \"出発に際して、注意事項を説明します\" (Hareketten önce önlemleri açıklayacağım). \"新しい事業を始めるにあたって、準備を重ねました\" (Yeni işe başlamadan önce özenle hazırlandık). Günlük alışkanlıklar için kullanılmaz. Bir kişiye \"yönelik\" demek olan \"対して\" ile değiştirmeyin.",
+  "mw": [
+   "Bağlayıcı biçim te biçimi \"際して\"dir; geçmiş \"際した\" isteğe götüren bir cümleyi başlatamaz.",
+   "\"にあたって\" için \"あたって\" öncesinde \"に\" gerekir; \"を\" onu başka bir fiil öbeğine çevirir ve dilbilgisine uymaz.",
+   "Bu kalıplar yalnızca özel, tek seferlik anlar içindir; yüz yıkamak gibi günlük bir alışkanlık için \"たら\" kullanılmalıdır."
+  ],
+  "ow": {
+   "が": "\"留学するがあたって\" içinde özne eki が あたって öncesine gelemez; sabit kalıp に ister, bu yüzden が bu cümleye uymaz.",
+   "で": "で yer ya da araç belirtir ve \"にあたって\" oluşturamaz; \"留学するであたって\" bir ifade değildir, boşluğa に gerekir.",
+   "にあたった": "Geçmiş \"にあたった\" düz biçimdir ve \"式典を始める\" ile sonraki isteği bağlayamaz; te biçimi \"にあたって\" gerekir.",
+   "にあたる": "Sözlük biçimi \"にあたる\" cümleciği bitirir ve \"başlamadan önce\" anlamı vermez; cümle te biçimi \"にあたって\" ister.",
+   "を": "を nesne belirtir, ama \"留学するをあたって\" içinde nesne yoktur; sabit kalıp に kullanır, bu yüzden を yanlıştır.",
+   "をあたって": "\"をあたって\" bir kalıp değildir; bir şeyi araştırmak anlamı taşırdı, bu yüzden burada \"törene başlamadan önce\" diyemez.",
+   "反して": "\"反して\" 予想に反して gibi \"aksine\" demektir; bir vesileyi anlatamaz, bu yüzden \"新生活を始めるに反して\" yanlıştır.",
+   "対して": "\"対して\" bir kişiye ya da şeye \"yönelik/karşıt\" anlamındadır; hareket, başlama ya da hizmet kullanma anını anlatamaz.",
+   "比べて": "\"比べて\" \"ile karşılaştırıldığında\" demektir ve karşılaştırılacak iki şey ister; ayrılma ya da başlama anı hakkında bir şey söylemez.",
+   "際した": "\"際した\" düz geçmiştir ve \"契約に\" ile \"印鑑をご用意ください\" isteğini bağlayamaz; burada te biçimi gerekir.",
+   "際する": "\"際する\" düz sözlük biçimidir ve imzayı sonraki isteğe bağlayamaz; bu cümlede \"際して\" gerekir."
+  }
  },
  "wo-motte": {
   "t": "をもって: aracılığıyla; itibarıyla",
-  "x": "İsim ＋をもって'un iki resmî kullanımı vardır: bir araç ya da dayanak (書面をもって, yazılı olarak) veya zamanda bir bitiş noktası (本日をもって, bugün itibarıyla). Çok kibar biçimi をもちまして kapanış anonslarında duyulur. \"これをもちまして、本日の会議を終わります\" (Böylece bugünkü toplantıyı kapatıyoruz). \"結果は書面をもってお知らせします\" (Sonuçları yazılı olarak bildireceğiz). Günlük konuşmada yerine で kullanılır; をもって resmî duyulur."
+  "x": "İsim ＋\"をもって\"nin iki resmî kullanımı vardır. Bir aracı ya da dayanağı (\"書面をもって\", yazılı olarak) ya da zamanda bir kesim noktasını (\"本日をもって\", bugün itibarıyla) belirtir. Çok nazik biçim \"をもちまして\" kapanış anonslarında duyulur ve \"をもって\" \"もつ\"nun te biçimidir. \"これをもちまして、本日の会議を終わります\" (Bununla bugünkü toplantıyı kapatıyoruz). \"結果は書面をもってお知らせします\" (Sonuçları yazılı olarak bildireceğiz). Günlük konuşmada yerine \"で\" kullanılır; \"をもって\" resmî duyulur. Öğrenciler sıklıkla \"にもって\" yazar ya da \"もちまして\"e \"て\" ekler.",
+  "mw": [
+   "Ek \"に\" değil \"を\" olmalıdır; \"本日にもって\" bir kalıp değildir, bu yüzden kesim noktası \"をもって\" alır.",
+   "Nazik biçim \"もちまして\"dir, ます gövdesi artı \"まして\"; \"もってまして\" iki biçimi karıştırır ve kapanışlarda kullanılmaz.",
+   "Gündelik konuşmada arabayla \"で\" gidersiniz; \"をもって\" resmî bir ifadedir ve sıradan ulaşım araçları için tuhaf duyulur."
+  ],
+  "ow": {
+   "おいて": "\"おいて\" \"において\"a (bir yerde ya da durumda) aittir, bu yüzden \"発送をおいて\" anlamsızdır; bildirim işlevi görmek anlamına gelemez.",
+   "が": "が bir özneyi belirtir; \"もって\" öncesindeki boşluk を ister ve \"三月末日がもって\" bir kesim tarihi için ifade değildir.",
+   "ついて": "\"ついて\" \"について\"dan (hakkında) gelir ve に ister; \"午後五時をついて\" dilbilgisine uymaz ve kapanış saati belirleyemez.",
+   "で": "で gündelik konuşmada kesim için işler, ama cümle sabit kalıp \"をもって\" üzerine kurulu resmî bir duyurudur, bu yüzden で burada uymaz.",
+   "とって": "\"とって\" \"にとって\"dan (biri için) gelir ve に alır; \"五時をとって\" öğleden sonra beş itibarıyla anlamına gelemez, bu yüzden burada yanlıştır.",
+   "に": "に \"末日にもって\" içinde を'nun yerine geçemez; kesim tarihi için sabit kalıp \"をもって\"dir, bu yüzden に bu cümlede dilbilgisine uymaz.",
+   "ますと": "\"ますと\" sonu koşul cümleciğine çevirirdi, bu yüzden \"これをもちますと、閉会\" bir kapanış kalıbı değildir; \"もちまして\" gerekir.",
+   "ませぬ": "\"ませぬ\" eski bir olumsuz sondur; \"これをもちませぬ\" bunu tutmamak anlamına gelirdi, bir toplantının kapanış anonsu değil.",
+   "ませば": "\"ませば\" nadir bir yazınsal koşul biçimidir ve \"これをもち\"u nazik kapanış olarak bitiremez; standart biçim \"もちまして\"dir.",
+   "めぐって": "\"めぐって\" bir anlaşmazlıkla ilgili ya da etrafında demektir ve を alır; \"発送をめぐって\" bildirim işlevi değil sevkiyat hakkında bir tartışma derdi.",
+   "もたれまして": "\"もたれまして\" もつ'nun edilgeni ya da saygı biçimidir, yapılmak demektir; sabit kapanış ifadesi \"これをもちまして\" değildir.",
+   "もちて": "\"もちて\" te biçiminin eski, klasik bir biçimidir; modern duyurular \"もって\" kullanır, bu yüzden \"書面をもちて\" bu cümlede yanlış duyulur.",
+   "もちますて": "\"もちますて\" gerçek bir biçim değildir, çünkü ます doğrudan て alamaz; kapanış anonsunda nazik biçim \"もちまして\"dir.",
+   "もった": "\"もった\" もつ'nun düz geçmişidir, ama cümle yazılı olarak anlamında te biçimi \"もって\" ister, bu yüzden \"もった\" yanlıştır.",
+   "もってまして": "\"もってまして\" te biçimini gündelik \"てまして\" ile karıştırır; resmî bir kapanış için doğru sabit ifade \"もちまして\"dir.",
+   "もつて": "\"もつて\" büyük つ ile bir yazım hatasıdır ve もつ'nun te biçiminin standart yazılı biçimi \"もって\"dir.",
+   "よって": "\"よって\" nedeniyle ya da tarafından demektir; \"午後五時をよって\" yanlıştır, çünkü に alır ve \"をもって\" gibi kesim zamanı belirleyemez."
+  }
  },
  "ni-kagiru": {
   "t": "に限る・に限って: en iyisi; tam da o zaman",
-  "x": "İsim veya sözlük biçimi fiil ＋に限る, bir şeyin en iyi seçim olduğunu söyler: 疲れた時は寝るに限る. İsim ＋に限って, onca zaman ya da kişi içinden tam da bu anlamındadır; sonuç genellikle şanssız ya da beklenmediktir, birini savunmak için de kullanılır (うちの子に限って). İsim ＋に限り ise 'yalnızca' demektir. \"疲れた時は早く寝るに限ります\" (Yorgunken erken yatmak gibisi yok). \"急いでいる日に限って、電車が遅れます\" (Tam da acelem olduğu günlerde tren gecikiyor). に限る cümleyi bitirir; に限って ve に限り iki cümleciği bağlar."
+  "x": "İsim ya da sözlük biçimli fiil + \"に限る\", bir şeyin en iyi seçim olduğunu söyler ve cümleyi bitirir: \"疲れた時は寝るに限る\". İsim + \"に限って\" 'tüm zamanlar ya da kişiler arasında tam da' demektir, genellikle talihsiz ya da beklenmedik bir sonuçla gelir ve birini savunmak için de kullanılır (\"うちの子に限って\"). İsim + \"に限り\" 'ile sınırlı' demektir ve iki yan cümleyi bağlar. \"疲れた時は早く寝るに限ります\" (Yorgunken erken yatmak gibisi yok). \"急いでいる日に限って、電車が遅れます\" (Tam da acele ettiğim günlerde tren gecikiyor). \"を限る\" kullanmayın ve \"限って\" ile \"限り\" 'ı değiştirmeyin.",
+  "mw": [
+   "En iyi seçim kalıbı \"に\" edatını alır, \"を\" değil; \"ビールを限る\" bir ifade değildir, bu yüzden \"ビールに限る\" yazın.",
+   "Talihsiz bir rastlantı için \"限って\" gerekir; \"限り\" yalnızca ya da sınırlı demektir ve burada kötü zamanlama anlamını yitirir.",
+   "Bir teklifin bir gruba sınırlı olduğunu söylemek için \"限り\" kullanın; \"限って\" 'tüm zamanlar arasında' demektir ve yanlış bir talihsiz ya da şaşkın ton katar."
+  ],
+  "ow": {
+   "が": "が özneyi işaretler ve \"日に限って\" içinde に'nin yerini tutamaz; kalıp isim + に + 限って'dır, bu yüzden が bu cümlede yanlıştır.",
+   "で": "で yer ya da araç işaretler; \"傘を持っていない日で限って\" dil bilgisine uygun değildir, çünkü kalıp 限って'dan önce に ister.",
+   "に限って": "İlk cümlede boşluk zaten \"飲む\" 'den sonra gelir ve cümleyi bitirir, bu yüzden \"に限って\" onu kapatamaz; en iyiyi söylemek için \"に限ります\" kullanın.",
+   "に限りです": "\"に限りです\" bir biçim değildir; \"限り\" burada です alan bir isim değildir, bu yüzden en iyi seçim cümlesi bunun yerine \"に限ります\" ister.",
+   "を": "を nesneyi işaretler, ama \"日を限って\" anlamı güne sınır koymaya çevirirdi; talihsiz kalıp に ister.",
+   "を限ります": "\"を限ります\" bir şeye sınır koymak demektir ve en iyi seçim anlamına gelmez; \"飲むを限ります\" bu cümlede dil bilgisine uygun değildir.",
+   "先立って": "\"先立って\" 開会に先立って gibi 'önceden' demektir; acele ettiğim anda ışığın kırmızıya döndüğünü söyleyemez.",
+   "反して": "\"反して\" beklentiye aykırı demektir; \"急いでいる時に反して\" talihsiz zamanlamayı ifade etmez, bu yüzden burada uymaz.",
+   "比べて": "\"比べて\" 'ile karşılaştırıldığında' demektir ve iki şey ister; acele edilen tam o anda kötü şansı ifade edemez, bu yüzden burada yanlıştır.",
+   "限った": "\"限った\" düz geçmiştir ve \"先着百名様に限った、記念品\" cümlesini bozar; yan cümle ilk yüz kişiye özel demek için \"限り\" ister.",
+   "限って": "\"早く寝るに限って\" içinde kalıp talihsiz bir zamanlamayı düşündürürdü, ama cümle en iyi olanı söyler, bu yüzden bitiş \"限る\" olmalıdır.",
+   "限らず": "\"限らず\" 'ile sınırlı değil' demektir, gereken anlamın tersidir; cümle hizmetin yalnızca üyeler için olduğunu söyler, bu yüzden yanlıştır.",
+   "限らない": "\"限らない\" 'mutlaka değil' demektir, bu yüzden \"会員の方に限らない\" başkalarının da kullanabileceğini söylerdi ve sonraki cümleyle çelişir.",
+   "限り": "\"限り\" yan cümleleri bağlar ve 'ile sınırlı' der, bu yüzden \"早く寝るに限り\" eksiktir; cümle en iyi seçim için son biçim \"限る\" ister.",
+   "限ります": "\"百名様に限ります、記念品\" içinde kibar cümle sonu cümleyi erken keserdi; hediyeye bağlanan yan cümle \"限り\" ister.",
+   "限る": "\"百名様に限る、記念品を\" içinde sözlük biçimi yalnızca onlar için değil en iyi seçim olduğunu ileri sürerdi; teklif \"限り\" ister.",
+   "限るが": "\"限るが\" bir zıtlık ekler, ama cümle başkalarının kullanamayacağını söylemeye devam eder; doğru sınırlayıcı ifade \"限るが\" değil \"限り\" 'dir.",
+   "限れ": "\"限れ\" koşul ya da emir gövdesidir ve \"早く寝るに限れ\" cümlesini bitiremez; standart en iyi seçim sonu \"限る\" 'dir."
+  }
  },
  "ni-hanshite": {
   "t": "に反して・にそむいて: -in aksine, -e karşı",
-  "x": "İsim ＋に反して, sonucun bir beklentiye, plana ya da kurala ters düştüğünü anlatır: 予想に反して, 期待に反して, 法律に反する. İsimden önce に反する ya da に反した kullanılır. にそむいて ise birinin isteğine ya da öğütlerine karşı davranmaktır, çoğu zaman ahlaki bir ton taşır: 親の期待にそむいて. \"大方の予想に反して、新人が優勝しました\" (Çoğu tahminin aksine bir yeni gelen kazandı). \"本人の意思に反する決定は認められません\" (Kişinin kendi iradesine aykırı bir karar kabul edilemez). İkisi de resmîdir ve haberlerde yaygındır."
+  "x": "İsim + \"に反して\", bir beklentiye, plana ya da kurala 'aykırı olarak' demektir: \"予想に反して\", \"期待に反して\", \"法律に反する\". Bir yan cümleyi nitelemek için \"に反して\", isimden önce ise \"に反する\" ya da \"に反した\" kullanın: \"予想に反する結果\" (tahminlere aykırı bir sonuç). \"にそむいて\" ahlaki bir tonla birinin isteğine ya da öğretisine karşı gelmek demektir: \"親の期待にそむいて\" (ailesinin umutlarına karşı). Öğrenenler sık sık \"法律を反する\" yazar; edat \"に\" olmalıdır. İki olgunun sade karşıtlığı için kullanılmaz; o \"一方\" ister. İkisi de resmîdir ve haberlerde yaygındır.",
+  "mw": [
+   "反する'den önceki edat を değil に olmalıdır: 法律に反する'dir, asla 法律を反する değil.",
+   "Bir isimden önce te biçimi 反して değil 反する ya da 反した kullanın; に反しての isimden önce kullanılmaz.",
+   "に反して, karşı çıkılacak bir beklenti, kural ya da istek ister; bir toplantıya katılmak gibi sade bir eylem uymaz."
+  ],
+  "ow": {
+   "が": "が özneyi işaretler, ama 反する karşı çıkılan şeyi işaretlemek için に ister; 法律が反する bu cümlede dil bilgisine uygun değildir.",
+   "そって": "そって 'boyunca, doğrultusunda' demektir, karşı gelmenin tersidir; öğretmenin dersi cümlesinde anlamı tersine çevirir.",
+   "そむいた": "そむいた geçmiş ya da niteleyici bir biçimdir; cümle yan cümleyi virgüle bağlamak için te biçimi そむいて ister.",
+   "そむく": "そむく düz sözlük biçimidir ve burada yan cümleleri bağlamak için virgülle izlenemez; 親の期待にそむいて gerekir.",
+   "そむけば": "そむけば koşuldur ('karşı gelirse'), ama cümle zaten olmuş bir olguyu bildirir.",
+   "で": "で yer ya da araç işaretler, karşı çıkılan şeyi değil; 法律で反する 行為 ile bağlanmaz ve kalıbı bozar.",
+   "を": "を 法律'i nesne yapardı, ama 反する hedefi için に ister; 法律を反する tipik bir öğrenen hatasıdır.",
+   "反し": "反し gövdedir ve edebî duyulur; okul kuralları cümlesinde 行動'dan önce 反する gibi bir niteleyici gerekir.",
+   "反した": "反した geçmiş zamandır; ilk cümlede yan cümleyi bağlamak için te biçimi gerekir, bu yüzden virgülden önce uymaz.",
+   "反して": "反して virgülden önce doğrudur, ama okul kuralları cümlesinde 行動 isminden önce onu niteleyemez; 反する gerekir.",
+   "反しで": "反しで 反し ile で'yi karıştıran bir yazım hatasıdır; 反する'nin hiçbir biçimi değildir.",
+   "反する": "反する bir ismi niteler, ama ilk cümlede ardından isim değil virgül gelir, bu yüzden orada yanlıştır.",
+   "反すれば": "反すれば 'karşı çıkarsa' demektir, bir koşuldur; okul kuralları cümlesi koşul değil isim niteleyicisi ister.",
+   "基づいて": "基づいて 'dayanarak' demektir; cümle onun öğretinin tersi davrandığını söyler, bu yüzden dayanak anlamı yanlıştır.",
+   "応じて": "応じて 'karşılık olarak, göre' demektir, uyumlu bir ilişkidir; beklentiye ya da öğretiye karşı gelmeyi ifade edemez.",
+   "際して": "際して 'vesilesiyle' demektir ve olaylarla kullanılır; bir beklentiyle zıtlık ifade etmez."
+  }
  },
  "wo-megutte": {
   "t": "をめぐって・をめぐる: bir tartışma konusu etrafında",
-  "x": "İsim ＋をめぐって bir tartışmanın, çatışmanın ya da rekabetin merkezini gösterir; ardından genellikle 争う, 対立する, 議論する veya 意見が分かれる gelir. İsimden önce をめぐる kullanılır. Tarih dersi gibi tarafsız konular için kullanılmaz; orada について gerekir. \"遺産をめぐって、兄弟が争っています\" (Kardeşler miras yüzünden kavga ediyor). \"新しい空港の建設をめぐる議論が続いています\" (Yeni havalimanının yapımı üzerine tartışma sürüyor). Gazete ve raporlar için tipiktir."
+  "x": "İsim ＋\"をめぐって\" bir tartışmanın, çatışmanın ya da yarışın merkezini gösterir; yüklem çoğunlukla \"争う\", \"対立する\", \"議論する\" ya da \"意見が分かれる\"dir. İsimden önce \"をめぐる\" kullanın: \"空港の建設をめぐる議論\" (havalimanı yapımı üzerine tartışma). Ek her zaman \"を\"dir: \"ダムの建設をめぐって、住民の意見が対立しています\" (Halk baraj konusunda bölünmüş durumda). Bir ders gibi nötr konulara uymaz; bunun için \"について\" kullanın. Tipik hata, ismi doğrudan te biçimine eklemektir: \"めぐって話\". Gazete ve raporlara özgüdür, gündelik konuşmada nadiren görülür.",
+  "mw": [
+   "Ek を'dur, asla に ya da で değil: 建設をめぐって yazın.",
+   "İsimden önce めぐって değil めぐる kullanın: 〜をめぐる議論, 〜をめぐって議論 değil.",
+   "めぐって bir anlaşmazlık ya da yarış ister; ders gibi nötr bir konu için について kullanın."
+  ],
+  "ow": {
+   "が": "が bir özneyi belirtir, ama めぐって tartışılan mesele için を ister; ダムの建設がめぐって dilbilgisine uymaz.",
+   "で": "で yer ya da araç belirtir; çekişme noktasını işaretleyemez, bu yüzden 〜をめぐって kalıbı で ile bozulur.",
+   "に": "に burada sık görülen bir öğrenci hatasıdır, ama めぐる tartışılan şey olarak に değil を alır.",
+   "へ": "へ yönü belirtir; burada hiçbir şey bir hedefe doğru gitmiyor ve 記述をめぐって içinde を'nun yerine geçemez.",
+   "めぐって": "めぐって sonraki cümleciğe bağlanan bir te biçimidir; 事件 ya da 議論 isminin önünde めぐる biçimi gerekir.",
+   "めぐら": "めぐら めぐらす'un gövdesidir, めぐる'nun bir biçimi değildir; bu cümlelerde virgülden önceki cümleciği bağlayamaz.",
+   "めぐり": "めぐり yazınsal bir gövde biçimidir ve bir ismi nitelemez; 議論 öncesinde めぐる biçimi gerekir.",
+   "めぐる": "めぐる isimleri niteler; virgüllü ve sonrasında cümlecik gelen cümlelerde bunun yerine te biçimi めぐって gerekir.",
+   "めぐれ": "めぐれ emir ya da koşul gövdesidir ve bir komut ya da koşul verir; bu olgusal ifadelere uymaz.",
+   "めぐろう": "めぐろう 'dolaşalım' anlamında istek biçimidir; cümleler var olan bir anlaşmazlığı anlatır, bu yüzden uymaz."
+  }
  },
  "ni-itaru": {
   "t": "に至る・に至っては・に至るまで",
-  "x": "İsim veya fiil ＋に至る, bir durumun sonunda ciddi ya da son bir noktaya varması demektir: 合意に至る, 死に至る. に至るまで, kapsamın bir uca kadar uzandığını vurgular: çocuklardan yaşlılara kadar. İsim ＋に至っては en uç örneği, genellikle olumsuz olanı öne çıkarır. \"話し合いの結果、合意に至りました\" (Görüşmeler sonunda bir anlaşmaya varıldı). \"子供からお年寄りに至るまで、皆がこの歌を知っています\" (Çocuklardan yaşlılara kadar herkes bu şarkıyı biliyor). Üçü de resmî ve yazı diline özgüdür."
+  "x": "\"に至る\" bir durumun sonunda ciddi ya da son bir noktaya vardığı anlamına gelir; isim ya da düz fiil alır: \"合意に至る\" (anlaşmaya varmak), \"倒産するに至った\" (sonunda iflas etmek). \"に至るまで\" bir aşırı uca kadar giden bir aralığı vurgular: \"社長から新入社員に至るまで\" (başkandan yeni personele kadar). \"に至っては\" çoğunlukla olumsuz olan en uç örneği seçer: \"弟に至っては口もききません\" (kardeşim ise konuşmuyor bile). Öğrenenler sık sık \"合意を至る\" yazar; edat \"に\" olmalıdır. Resmî ve yazı diline aittir, bir yere sade varış için kullanılmaz.",
+  "mw": [
+   "至る'den önceki edat を değil に'dir: 合意に至る, asla 合意を至る değil.",
+   "'-e kadar' için に至るまで kullanın; から〜に至るから yanlıştır, çünkü neden değildir.",
+   "に至る'den sonra kibar geçmiş 至りました'dır, 至るました değil; 至る bir fiildir ve çekimlenir."
+  ],
+  "ow": {
+   "から": "から bir kaynak işaretidir, ama 〜に至る___ aralığın sınırı için まで ister; 新入社員に至るから burada anlamsızdır.",
+   "が": "が özneyi işaretler ve 合意に boşluğunu dolduramaz; 至る fiili hedefin に ile işaretlenmesini ister.",
+   "ずに": "ずに 'yapmadan' demektir; に至っ'dan sonra uç örneği ayıran ては yerine dil bilgisine aykırı bir dizi verir.",
+   "たり": "たり eylemleri sıralar, ama 昨日に至っ___ uç bir örneği ayırmak için konu benzeri ては ister.",
+   "で": "で yer ya da araç işaretler; 至る ile ulaşılan hedefi işaretleyemez, o に ister.",
+   "ほど": "ほど 'kadar, ölçüde' demektir ve 〜に至る___ içine uymaz; orada aralığın sınırını まで verir.",
+   "よう": "よう 'gibi, öyle ki' demektir; に至っ'dan sonra geçerli bir kalıp oluşturmaz, oysa ては gerekir.",
+   "より": "より 'den daha' ya da '-den' demektir; 新入社員に至る___ içinde aralığın sonunu işaretlemez, orada まで doğrudur.",
+   "を": "を yaygın bir hatadır: 至る geçişsizdir ve hedefi に ile alır, bu yüzden 合意を至る yanlıştır.",
+   "反した": "反した 'karşı geldi' demektir; şirketin iflası ulaşılan bir sonuçtur, bir şeye karşı eylem değildir.",
+   "対する": "対する 'karşı, doğru' demektir; 事態がここに対する anlamsızdır, cümle 'bu noktaya ulaşmak' için 至る ister.",
+   "当たった": "当たった 'vurdu ya da karşılık geldi' demektir; bir durumun sonunda iflasla bittiği anlamına gelmez.",
+   "当たる": "当たる 'vurmak, karşılık gelmek' demektir; まで'den önce bir durumun ここ noktasına ulaşmasını ifade edemez.",
+   "至った": "至った iflas cümlesinde doğrudur, ama まで'den önceki cümlede düz biçim 至る gerekir.",
+   "至る": "至る düz biçimdir; 弟に'den sonra konu-karşıtlık kalıbı 至っては ister, bu yüzden tek başına 至る uymaz.",
+   "至れば": "至れば koşuldur ('ulaşırsa'); cümle gerçekten olanı bildirir, bu yüzden uymaz.",
+   "足りた": "足りた '-di yeterliydi' demektir; 至った'ya benzer, ama bir duruma varmak anlamına gelmez.",
+   "関する": "関する 'ilgili olmak' demektir; bir sorunun sonunda bir noktaya vardığını ifade edemez."
+  }
  },
  "towa-iu-mono-no": {
   "t": "とはいうものの・とはいえ: gerçi, yine de",
-  "x": "Bir ifadenin doğru olduğunu kabul edip sonucun beklenen gibi olmadığını söylemek için ardından とはいうものの ya da とはいえ koyun. İkisi de düz biçimdeki isim, sıfat veya fiile bağlanır; とはいえ cümle başında 'yine de' anlamında da kullanılır. けれども'dan daha resmîdirler. \"春とはいえ、まだ寒い日が続いています\" (Bahar gelmiş olsa da soğuk günler sürüyor). \"料理を習い始めたとはいうものの、まだ卵焼きしか作れません\" (Yemek kursuna başladım ama hâlâ yalnızca rulo omlet yapabiliyorum)."
+  "x": "Bir olguyu kabul edip sonucun o olgunun düşündürdüğünün tersine olduğunu söylemek için \"とはいえ\" ya da \"とはいうものの\" kullanın. İsim, sıfat ya da fiilin düz biçimine ekleyin: \"春とはいえ、まだ寒い\" (Bahar olsa da hâlâ soğuk), \"便利になったとはいえ、問題は残っている\" (Kolaylaşmış olsa da sorunlar sürüyor). \"とはいえ\" tek başına bir cümleyi de açabilir, 'bununla birlikte' anlamına gelir. İkisi de 'olsa da' için resmî, yazı biçemli sözcüklerdir. Sık hata, öncesine \"です\" eklemek ya da \"とはいえば\" yazmaktır; biçim sabittir.",
+  "mw": [
+   "とはいえ doğrudan düz biçime eklenir; öncesine です ya da ます eklemek standart Japonca değildir.",
+   "İfade sabit olarak とはいえ'dir; sonu とはいえば yapmak farklı ve yanlış bir biçim verir.",
+   "İkinci ifade とはいうものの ile bitmelidir; son の'yu bırakmak bozuk, eksik bir ifade verir."
+  ],
+  "ow": {
+   "いうより": "いうより 'demektense' demektir ve iki tanımı karşılaştırır; ekonomi cümlesinde bir olguyu kabul etmezdi.",
+   "からには": "からには 'madem ki' demektir ve bir yükümlülük için gerekçe verir; İngilizce çalışma cümlesi gerekçe değil taviz ister.",
+   "ことに": "ことに 'şaşırtıcı biçimde' gibi bir duygu sözcüğünü izler; 退院したとはいう sonrasında böyle bir sözcük yoktur, bu yüzden burada uymaz.",
+   "ためか": "ためか 'belki ... yüzünden' demektir ve bir neden tahmin eder; ödev cümlesi bir neden değil bir karşıtlık bildirir.",
+   "だけあって": "だけあって 'beklendiği gibi' demektir ve bir sonucu över; cümle konuşmanın kötü olduğunu söyler, bu da çelişir.",
+   "といえば": "といえば 'sözü açılmışken' demektir ve bir konu açar; bahar cümlesi bir özne tanıtmak yerine bir olguyu kabul eder.",
+   "として": "として 'olarak, rolünde' demektir; 春 bir rol değildir, bu yüzden kar yağan cümleciğe bağlanamaz.",
+   "とすれば": "とすれば 'varsayarsak' demektir ve bir varsayım kurar; bahar cümlesi takvimdeki gerçek bir olguyu bildirir.",
+   "とはいい": "とはいい gerçek bir biçim değildir; kolaylık cümlesi iki cümleciği bağlamak için tam とはいえ ister.",
+   "とはいえば": "とはいえば standart bir biçim değildir; cümlecik とはいえ ile bitmelidir, bu yüzden kolaylık cümlesinde yanlıştır.",
+   "とはいえる": "とはいえる 'denebilir' demektir ve düşünceyi bitirir; kolaylık cümlesinde gereken 'ama' bağını veremez.",
+   "はいえば": "はいえば bir sözcük değildir; ekonomi cümlesindeki alıntı と sonrasında yalnızca はいえ tavizi tamamlar.",
+   "はいった": "はいった 入る ya da 言う türü fiillerin geçmiş biçimidir ve kalıbı bozar; ekonomi cümlesi はいえ ister.",
+   "ばかりに": "ばかりに 'sırf yüzünden' demektir ve bir nedeni suçlar; İngilizce çalışma cümlesinde karşıtlık vardır, bu yüzden uymaz.",
+   "ものなら": "ものなら 'olabilseydi' demektir ve varsayımsaldır; hastane ve ödev cümleleri taviz isteyen gerçek olguları bildirir."
+  }
  },
  "tokoro-wo": {
   "t": "ところを・ところに: tam o sırada",
-  "x": "Fiil ＋ているところを, birinin bir eylemin tam ortasında yakalandığını ya da ona bir şey yapıldığını söyler; 見られる, 助けられる, 捕まる gibi fiillerle gelir. Kalıp ifade お忙しいところを, birinin vaktini aldığı için teşekkür ya da özür bildirir. Fiil ＋ところに veya ところへ ise tam o sırada biri ya da bir şey geldi demektir. \"授業中に寝ているところを先生に見られました\" (Öğretmen derste uyurken beni gördü). \"出かけようとしたところに、友人から電話がありました\" (Tam çıkmak üzereyken bir arkadaşım aradı). İkisi de derli toplu ve biraz resmî duyulur."
+  "x": "Birinin bir işin ortasında yakalandığı, görüldüğü ya da yardım edildiği durumda \"ところを\" kullanın; sonraki fiil o kişiye etki eder: \"授業中に寝ているところを先生に見られました\" (Derste uyurken öğretmen beni gördü). Tam o anda bir şey geldiğinde \"ところに\" ya da \"ところへ\" kullanılır: \"出かけようとしたところに、友人から電話がありました\" (Tam çıkmak üzereyken bir arkadaşım aradı). Sabit ifade \"お忙しいところを\" birinin vaktini aldığınız için teşekkür eder ya da özür diler. İki edatı karıştırmak klasik hatadır. İkisi de derli toplu ve biraz resmî duyulur.",
+  "mw": [
+   "Sonraki fiil yakalanan ya da yardım edilen kişiye etki ettiğinde を kullanın; に yakalanmayı değil bir şeyin gelişini düşündürürdü.",
+   "Yeni bir olay o anda geldiğinde に ya da へ kullanın; を yalnızca etki edilen kişi içindir.",
+   "Teşekkür ya da özür için sabit ifade お忙しいところを'dur; が meşgul anı yanlışlıkla özneye çevirir."
+  ],
+  "ow": {
+   "が": "が özrü dinlenmeyi özne olarak ifade ederdi; rahatsız etme cümlesinde sabit ifade を ister.",
+   "ところから": "ところから 'noktadan itibaren' ya da 'yerden' demektir; muhafız ve meşgul ziyaret cümleleri ところを ister.",
+   "ところが": "ところが 'ama, beklenmedik şekilde' demektir ve bir karşıtlık başlatır; hırsız ve meşgul ziyaret cümlelerinde etki edilen kişiyi işaretleyemez.",
+   "ところだ": "ところだ bir eylem aşamasını belirterek cümleciği bitirir; şef cümlesi, onu sonraki olaya bağlayan bir edat ister.",
+   "ところの": "ところの isimler arasında resmî bir 'olan' bağıdır; ayrılma cümlesindeki iki olayı bağlayamaz.",
+   "ところまで": "ところまで 'noktasına kadar' demektir ve kapsamı gösterir; hırsız ve meşgul ziyaret cümleleri onun yerine ところを ister.",
+   "ところも": "ところも 'yer de' demektir ve başka bir öge ekler; kesintiye uğrayan bir eylemi sonrasındakine bağlamaz.",
+   "ばかり": "ばかり 'yalnızca' ya da 'az önce yaptı' demektir; paket cümlesinde ばかりに 'tam o sırada' değil 'sırf yüzünden' anlamına gelirdi.",
+   "へ": "へ yön belirtir; rahatsız etme cümlesinde özür, bir varışı değil sabit ifade お休みのところを'yu kullanır.",
+   "ほど": "ほど kapsam ya da derece gösterir; kurtarma cümlesinde 危ないほどを dilbilgisine uymaz.",
+   "まま": "まま 'olduğu gibi' demektir ve bir durumu değiştirmeden korur; 危ないままを kurtarma cümlesinde anlamsızdır.",
+   "より": "より 'den' ya da 'e göre' demektir ve karşılaştırma işaretler; rahatsız etme cümlesinde karşılaştırılacak bir şey yoktur."
+  }
  },
  "ga-hayai-ka": {
   "t": "が早いか・なり: -ir -mez",
-  "x": "Sözlük biçimi fiil ＋が早いか ve ＋なり, birinciyle neredeyse aynı anda gerçekleşen ikinci bir eylemi anlatır; çoğu zaman konuşanı şaşırtır. İkisi de plan ya da rica değil geçmiş olayları anlatır, bu yüzden ardından emir veya dilek gelemez. なり, iki eylemi aynı kişi yaptığında kullanılır. \"ベルが鳴るが早いか、生徒たちは教室を飛び出しました\" (Zil çalar çalmaz öğrenciler sınıftan fırladı). \"彼は部屋に入るなり、ソファに倒れ込みました\" (Odaya girer girmez kanepeye yığıldı)."
+  "x": "İkinci eylemin birincinin hemen ardından, çoğu kez şaşkınlıkla gerçekleştiğini anlatmak için sözlük biçimli fiil artı \"が早いか\" ya da \"なり\" kullanın: \"ベルが鳴るが早いか、生徒たちは教室を飛び出しました\" (Zil çalar çalmaz öğrenciler sınıftan fırladı). \"なり\" iki eylem için aynı kişiyi ister: \"彼は部屋に入るなり、ソファに倒れ込みました\" (Odaya girer girmez kanepeye yığıldı). İkisi de gerçek geçmiş olayları anlatır, bu yüzden emir, istek ya da plan gelmez. Öğrenenler sık sık ilk fiili geçmiş zamanda kullanır ya da \"を早いか\" yazar; kalıp sabittir. \"たとたん\" ile karşılaştırın: daha serbesttir ve farklı özneye izin verir.",
+  "mw": [
+   "İlk fiil olay geçmiş olsa bile sözlük biçiminde kalır; が早いか'dan önce geçmiş zamanlı fiil yanlıştır.",
+   "なり ile iki eylemin de öznesi aynı olmalıdır; ikinci yan cümlede yeni bir özneye izin verilmez.",
+   "Edat を değil が'dır: sabit ifade が早いか'dır, bu yüzden を早いか gerçek bir kalıp değildir."
+  ],
+  "ow": {
+   "が早く": "が早く, 早い'nin bağlama biçimidir ve sabit ifadeyi bozar; dükkân cümlesi tam が早いか ister.",
+   "が早ければ": "が早ければ 'erkense' demektir ve bir koşuldur; dükkân cümlesi 'olur olmaz' için sabit が早いか ister.",
+   "きり": "きり 'yalnızca bu kadar, bir daha asla' demektir; 読む'dan sonra mektup cümlesinde 'olur olmaz' anlamını vermez.",
+   "で": "で yer veya araç işaretler; çocuk cümlesinde 帰るで早いか sabit ifade が早いか'yı bozar.",
+   "と": "と bir koşul ya da aktarım edatıdır; 鳴ると早いか, işaret cümlesinde gereken sabit kalıp değildir.",
+   "とも": "とも 'olsa bile' ya da 'ikisi de' demektir; mektup ve koltuk cümlelerinde なり'nin yerini tutamaz.",
+   "に": "に hedef ya da zaman işaretler; 帰るに早いか gerçek bir kalıp değildir, bu yüzden çocuk cümlesi başarısız olur.",
+   "ばかり": "ばかり 'yalnızca' veya 'az önce yaptı' demektir; mektup cümlesinde 'tam o anda' anlamını vermez.",
+   "まま": "まま 'olduğu gibi' demektir ve bir durumu değişmeden korur; koltuk cümlesinde hemen ardından gelen eylemi ifade edemez.",
+   "も": "も 'de' ya da 'bile' demektir; 鳴るも早いか bir kalıp değildir, bu yüzden işaret cümlesi yanlıştır.",
+   "を": "を nesneyi işaretler; sabit ifade が早いか'dır, bu yüzden çocuk cümlesinde 帰るを早いか yanlıştır.",
+   "を早いか": "を早いか gerçek bir kalıp değildir; dükkân cümlesinde 早いか'dan önceki edat が olmalıdır.",
+   "早くて": "早くて, 早い'nin て biçimidir ve yan cümleleri gevşekçe bağlar; öğretmen cümlesi sabit 早いか ister.",
+   "早ければ": "早ければ 'erkense' demektir ve bir koşul koyar; öğretmen cümlesi 'olur olmaz' için 早いか ister.",
+   "早さで": "早さで 'hızıyla' demektir ve hızı isim olarak ele alır; öğretmen cümlesi sabit 早いか ister."
+  }
  },
  "ba-koso": {
   "t": "ばこそ: tam da ... olduğu için",
-  "x": "Bir sebebin gerçek ve tek sebep olduğunu vurgulamak için ば biçiminden sonra こそ koyun: 思えばこそ, あればこそ. Sonuç dışarıdan çoğu zaman sert ya da şaşırtıcı görünür. Resmî ve duygusaldır; konuşmada からこそ daha yaygındır. \"あなたのことを思えばこそ、厳しく言うのです\" (Sert konuşuyorsam, tam da seni düşündüğüm için). \"健康であればこそ、好きな仕事が続けられます\" (Sevdiğim işi ancak sağlıklı olduğum için sürdürebiliyorum). Cümle çoğu zaman のです ile biter."
+  "x": "Bir fiilin veya sıfatın ば biçimine こそ ekleyerek bir nedenin gerçek ve tek neden olduğunu vurgularsınız: \"思えばこそ\" (tam da önemsediğim için), \"あればこそ\" (yalnızca var olduğu için). Sıra şöyledir: koşul ば, sonra こそ, virgül ve sonuç: \"仲間を信じていればこそ、仕事を任せられます\" (İş arkadaşlarıma güvendiğim için, tam da bu yüzden işi onlara emanet edebiliyorum). Sonuç dışarıdan sert ya da şaşırtıcı görünebilir ve cümle sık sık \"のだ\" veya \"のです\" ile biter. Resmî ve duygusal bir kalıptır; konuşmada \"からこそ\" daha yaygındır. Öğrenenler こそ'tan önce düz biçim ya da たら koyar; bu yanlıştır.",
+  "mw": [
+   "こそ, ば biçiminden sonra gelmelidir; bu yüzden こそ'tan önce 思う, 思えば olmalıdır.",
+   "Kullanılan koşul ば'dır, asla たら değildir; bu yüzden こそ'tan önce であれば yazın.",
+   "Cümle sonu, はずだ ile tahmin etmek yerine のだ ile konuşanın nedenini açıklamalıdır."
+  ],
+  "ow": {
+   "いたらこそ": "たら biçimi bu sabit kalıpta こそ almaz; meslektaşlara güvenmeyle ilgili boşluklu cümlede yalnızca いればこそ doğrudur.",
+   "いるこそ": "Sözlük biçimi いる doğrudan こそ ile devam edemez; kalıp önce ば biçimi olan いれば'yı gerektirir.",
+   "いればさえ": "さえ 'bile' veya 'yalnızca' demektir ve いればさえ yerleşik bir kalıp değildir; cümle nedeni vurgulamak için こそ ister.",
+   "たら": "たら başka bir koşul biçimidir ve あれ ile こそ arasına uymaz; boşluk あれば'nın ば sonekini ister.",
+   "て": "て, あれ gövdesine eklenemez; cümle, こそ'tan önce あれば'yı oluşturan ば'yı gerektirir.",
+   "ても": "ても 'olsa bile' demektir ve こそ ile çelişir; bu cümlede 'tek gerçek neden' anlamını veremez.",
+   "と": "と başka bir koşul edatıdır ama あれ___こそ içinde あれ'den sonra gelemez; kalıbı yalnızca ば tamamlar.",
+   "ど": "ど eski bir 'rağmen' sonekidir; bu cümlede あれ'den sonra gereken neden anlamının tam tersidir.",
+   "どこそ": "どこそ gerçek bir sonek değildir; 思え'den sonra boşluk, 'tam da -dığı için' anlamını vermek üzere ばこそ ister.",
+   "はずだ": "はずだ beklenti bildirir, ama burada konuşan öğüdünün kendi nedenini söylüyor; doğal bitiş のだ'dır.",
+   "ばかり": "ばかり 'yalnızca' veya 'sadece' demektir ve neden anlamı vermez; 思え'den sonra kalıp ばこそ ister.",
+   "ばさえ": "ばさえ geçerli bir kalıp değildir; さえ, hazırlıkla ilgili cümlede gerçek nedeni tek başına vurgulayan こそ'un yerini tutamaz.",
+   "ばしか": "しか olumsuz bir fiil ister, oysa cümle olumludur; bu yüzden ばしか, あれ'den sonra nedeni ifade edemez.",
+   "ばまで": "まで 'bile' veya 'e kadar' demektir; bu yüzden ばまで neden belirtmez, hazırlık cümlesi ばこそ ister.",
+   "まい": "まい olumsuz bir istek biçimidir ve neden bildirmez; öğüt veren yan cümleden sonra yalnızca のだ uyar.",
+   "ものか": "ものか güçlü bir retorik inkârdır ve öğüt cümlesindeki konuşanın şefkatli tonuyla çelişir.",
+   "るこそ": "Sözlük biçimi burada こそ almaz; こそ'tan önce 思う, ば biçimi olan 思えば'ya dönüşmelidir."
+  }
  },
  "kara-ni-wa": {
   "t": "からには・以上は: madem, -dığına göre",
-  "x": "Düz fiil ＋からには ya da ＋以上は, durum bu olduğuna göre konuşanın bir şeyi sonuna kadar yapması gerektiğini ya da yapacağını anlatır. İkinci yarı güçlü bir irade, görev, öğüt ya da yargıdır: つもりだ, べきだ, なければならない. \"約束したからには、必ず守ります\" (Söz verdiğime göre mutlaka tutacağım). \"試合に出る以上は、優勝を目指します\" (Madem maça çıkıyorum, şampiyonluğu hedefleyeceğim). Yağmur ya da trafik gibi basit bir sebep için kullanmayın."
+  "x": "Bu durum olduğuna göre konuşanın bunu sonuna kadar götürmesi gerektiğini ya da götüreceğini söylemek için düz biçimli fiile からには veya 以上は ekleyin. İkinci yarı, \"つもりだ\", \"べきだ\" ya da \"なければならない\" gibi güçlü bir irade, görev, öğüt veya yargıdır. \"約束したからには、必ず守ります\" (Söz verdiğime göre sözümü tutacağım). \"試合に出る以上は、優勝を目指します\" (Maça çıktığıma göre şampiyonluğu hedefleyeceğim). Yağmur ya da trafik gibi sade bir neden için kullanılmaz; orada \"ので\" veya \"から\" kullanın. 以上, 'üst' kanjisiyle yazılır, bu yüzden 以内 ya da 以下 gibi benzerleriyle değiştirmeyin. 'İptal edildi' gibi tarafsız bir sonuç uymaz.",
+  "mw": [
+   "Yağmur gibi sade bir neden からには'ye uymaz; orada ので kullanın.",
+   "Sözcük 以上'dir (madem ki), 'içinde' anlamına gelen 以内 değil.",
+   "からには'den sonra ana cümle görev ya da kararlılık ister, bu yüzden いいです gibi izin veren bir bitiş çelişir."
+  ],
+  "ow": {
+   "からでは": "からでは yerleşik bir kalıp olarak yoktur; 'Japonya'da yaşadığına göre' demek için boşluk からには ister.",
+   "からとは": "からとは 'madem ki' için bir kalıp değildir; Japonya cümlesinde öncülü öğüde yalnızca からには bağlar.",
+   "からまで": "からまで aralıklar için '... den ... e kadar' demektir, bu yüzden Japonya cümlesinde 'madem ki' anlamını taşımaz.",
+   "さえ": "さえ 'bile' demektir, bu yüzden 受けるさえには dil bilgisine aykırıdır; sınav cümlesi には'den önce から ister.",
+   "ため": "ため, には'den önce bir amaç ya da neden verir ve yerleşik 引き受けたからには kalıbını bozar, bu yüzden boşluk から ister.",
+   "でも": "でも 'bile' ya da 'falan' demektir ve 選ばれたからでも 'seçildiğime göre' anlamına gelmez; boşluk には ister.",
+   "とて": "とて 'olsa bile' anlamında eski bir edattır; seçilmekle ilgili cümlede からには'yı tamamlayamaz.",
+   "にも": "にも 'da' ekler ve sabit biçimi bozar; cümle 'seçildiğime göre' anlamı için からには ister.",
+   "ので": "ので sade bir neden işaretidir; には ile birleşince 引き受けたのでには çıkar, bu geçerli değildir, bu yüzden boşluk から ister.",
+   "ほど": "ほど 'ölçüde' demektir ve からには oluşturamaz; sınav cümlesi 'üstlendiğime göre' anlamı için から ister.",
+   "まで": "まで 'e kadar' ya da 'bile' demektir, bu yüzden 引き受けたまでには 'üstlendiğime göre' anlamına gelmez.",
+   "より": "より 'den daha' ya da '-den' demektir, bu yüzden 受けるよりには anlamsızdır; boşluk からには'yı tamamlamak için から ister.",
+   "以下": "以下 'aşağı' ya da 'aşağıdaki' demektir, bu yüzden 決めた以下は 'kendim karar verdiğime göre' anlamına gelemez; cümle 以上 ister.",
+   "以内": "以内 bir sınır 'içinde' demektir, bu yüzden 決めた以内は 'karar verdiğime göre'yi ifade edemez; cümle 以上 ister.",
+   "以外": "以外 'dışında' demektir, bu yüzden 約束した以外は 'söz verdiğine göre' değil 'söz verdiğin hariç' demek olurdu.",
+   "以来": "以来 bir zamandan 'beri' demektir, 'ever since' gibi, bu yüzden 決めた以来は gereken görev anlamını vermez; 以上 kullanın."
+  }
  },
  "goto-ni": {
   "t": "ごとに・たびに: her, her seferinde",
-  "x": "İsim ＋ごとに, her zaman, mesafe ya da grup biriminde demektir: 一時間ごとに, 一駅ごとに. Fiil ＋ごとに kademeli değişimi de gösterebilir: 一雨ごとに暖かくなる. Sözlük biçimi fiil ＋たびに, bir olay her gerçekleştiğinde demektir; sonuç genellikle aynı duygu ya da alışkanlıktır. \"このバスは十五分ごとに出ます\" (Bu otobüs on beş dakikada bir kalkar). \"この写真を見るたびに、子供の頃を思い出します\" (Bu fotoğrafa her baktığımda çocukluğumu hatırlarım). たびに sayılardan sonra gelmez."
+  "x": "İsim artı \"ごとに\", zaman, mesafe ya da grup biriminin her birinde anlamına gelir: \"一時間ごとに\" (her saat), \"一駅ごとに\" (her istasyonda), \"クラスごとに\" (sınıf sınıf). Sözlük biçimli fiil artı \"たびに\", bir olay her gerçekleştiğinde anlamına gelir ve çoğunlukla aynı duyguyu ya da alışkanlığı verir: \"この写真を見るたびに、子供の頃を思い出します\" (Bu fotoğrafa her baktığımda çocukluğumu hatırlarım). \"たびに\" sayılardan sonra gelmez; \"四年ごとに\" yazın, 四年たびに değil. İkisi de burada に ile biter, asla で ya da を ile değil. \"ずつ\" 'her biri' miktarını bildirir, 'teker teker' gibi, tekrarlanan aralığı değil. \"おき\" bir atlar, gün aşırı gibi.",
+  "mw": [
+   "Sayılar ve birimler ごとに alır, たびに değil; たびに yalnızca fiillerden ya da olay isimlerinden sonra gelir.",
+   "たび'dan sonra edat に'dir, bu yüzden 'her karşılaştığımda' için たびで yanlıştır.",
+   "ずつ her biri için bir miktar verir, tekrarlanan aralık değil; 'her saat' için ごとに kullanın."
+  ],
+  "ow": {
+   "おき": "おき bir birimi atlar, 一日おき gibi, ve fiilden sonra gelemez; şarkı cümlesinde 聞く___に たび ister.",
+   "がち": "がち 'eğilimli' demektir ve fiil gövdesine eklenir, ama sınıf sınıf cümlesi 'her sınıf için' anlamında ごと ister.",
+   "ごとで": "ごと'dan sonra edat に olmalıdır, bu yüzden 会うごとで dil bilgisine aykırıdır; anne cümlesi たびに ister.",
+   "ごとを": "ごとを geçerli bir birleşim değildir; trenin her durağı için edat に olmalıdır, bu yüzden ごとに doğrudur.",
+   "ごろ": "ごろ bir zaman noktası için 'yaklaşık' demektir, bu yüzden 聞くごろに 'her duyduğumda' anlamına gelemez; boşluk たび ister.",
+   "ずつ": "ずつ 'her biri' miktarıdır; anneyle karşılaştığımda, 六十分 ile ya da her istasyonda tekrar anlamı vermez.",
+   "ずつに": "ずつに tuhaf bir birleşimdir; 四年ずつに 'her dört yılda' değil 'her biri dört yıl' demek olur, bu yüzden ごとに doğrudur.",
+   "たび": "たび fiille doğrudur, 聞くたびに gibi, ama olay olmayan 六十分 ve クラス ile ごと gerekir.",
+   "たびで": "たびで dil bilgisine uygun değildir; たび'dan sonra edat に'dir, bu yüzden anne cümlesi 会うたびに olur.",
+   "たびに": "たびに olaylardan sonra gelir, sayılardan ya da gruplardan sonra değil; 四年 ile doğru biçim 'her dört yılda' için 四年ごとに'dir.",
+   "っぱなし": "っぱなし 'olduğu gibi bırakılmış' demektir ve bir grubu bölemez; 'sınıf sınıf' için boşluk ごと ister.",
+   "つど": "つど 'her seferinde' demektir ve そのつど gibi の alır; 六十分'dan sonra gelmez ve otobüs tarifesi cümlesine uymaz.",
+   "ばかりに": "ばかりに 'sırf yüzünden' demektir, olumsuz bir nedendir ve 'her dört yılda' cümlesindeki aralık anlamını vermez.",
+   "ぶり": "ぶり 'bir aradan sonra' demektir, 五年ぶり gibi, bu yüzden 聞くぶりに ya da クラスぶりに uymaz; orada たび veya ごと kullanın.",
+   "ほどを": "ほどを dil bilgisine aykırıdır; her durakta bir değişimi göstermek için cümle ほど artı nesne edatı değil ごとに ister."
+  }
  },
  "ni-ataru": {
   "t": "にあたる: karşılık gelmek, denk gelmek",
-  "x": "İsim ＋にあたる, bir şeyin başka bir şeye eşit olduğunu ya da ona karşılık geldiğini söyler: başka dildeki bir kelime, bir akrabalık, belirli bir güne denk gelen tarih. 'Vesilesiyle' anlamındaki にあたって'dan farklıdır. \"この言葉は英語の何にあたりますか\" (Bu kelime İngilizcede neye karşılık gelir?). \"今年の元日は日曜日にあたります\" (Bu yıl yılbaşı pazara denk geliyor). İsimden önce yine にあたる kalır: 叔父にあたる人, amcam olan kişi. Resmî konuşmada にあたり 'bir işe başlarken' anlamına da gelir."
+  "x": "İsim + \"にあたる\", bir şeyin başka bir şeye eşit olduğunu ya da karşılık geldiğini söyler: bir haftanın günü, bir akrabalık, başka bir dildeki sözcük. \"今年の元日は日曜日にあたります\" (Bu yıl yılbaşı pazara denk geliyor). Bir isimden önce sözlük biçiminde kalır: \"叔父にあたる人\" (amcam olan kişi). Edat her zaman \"に\" 'dir, asla \"で\" ya da \"を\" değil. Farklı bir kullanım, fiile eklenen resmî \"にあたり\" veya \"にあたって\" 'dır ve 'vesilesiyle' demektir: \"開業するにあたり\" (işi açarken). İkisini karıştırmayın: birincisi karşılıktır, ikincisi bir başlangıç noktasını işaretler.",
+  "mw": [
+   "Edat \"に\" olmalıdır; \"で\" ya da \"が\" kullanmak cümleyi karşılık anlamı vermeyen bir şeye çevirir.",
+   "Vesile kalıbı, virgülden önce düz sözlük biçimi \"あたる\" değil \"あたり\" veya \"あたって\" ister.",
+   "Karşılığı soran bir soru, özne işareti \"が\" değil, \"何にあたりますか\" 'daki gibi \"に\" alır."
+  ],
+  "ow": {
+   "あたえます": "\"あたえます\" vermek ya da bahşetmek demektir, bu yüzden boşluklu cümlede 5 Mayıs'ın Çocuk Bayramı'na denk geldiğini söyleyemez.",
+   "あたえる": "\"あたえる\" vermek demektir; arigatou'yu 'veren' bir İngilizce ifade sormak o cümlede anlamsızdır.",
+   "あたった": "Geçmiş biçim \"あたった\", resmî vesile kalıbında virgülden önce \"に\" 'yi izleyemez; boşluk \"あたり\" gövdesini ister.",
+   "あたら": "\"あたら\" yalnızca olumsuz bir gövdedir ve kendi başına bir sözcük değildir, bu yüzden bu cümleleri bitiremez ya da bağlayamaz.",
+   "あたる": "\"あたる\" bir ilişki ya da karşılık için doğrudur, ama mezuniyet ve işyeri açma cümlelerinde yan cümleleri bağlamak için \"あたり\" biçimi gerekir.",
+   "あてる": "\"あてる\" bir şeye vurmak ya da atamak demektir, geçişli bir fiildir, bu yüzden bir tarihin ya da sözcüğün başkasına karşılık geldiğini ifade edemez.",
+   "あまります": "\"あまります\" artmak demektir, 5 Mayıs'ın Çocuk Bayramı'yla çakıştığını söylemez.",
+   "あまる": "\"あまる\" kalmak ya da aşmak demektir; bir sözcüğün İngilizcede \"ありがとう\" 'ya karşılık geldiği anlamına gelmez.",
+   "あらたまります": "\"あらたまります\" yenilenmek ya da resmîleşmek demektir; boşluklu cümlede bir takvim gününün bayramla örtüşmesiyle ilgisizdir.",
+   "が": "\"が\" tarihi özne olarak işaretlerdi, ama \"あたる\" doğum gününün cumaya denk geldiğini söylemek için \"に\" ister.",
+   "つけ": "\"つけ\" 'するに___' içinde \"に\" 'yi izleyip 'vesilesiyle' veremez; sabit biçim \"あたり\" ister.",
+   "で": "\"で\" yer ya da araç işaretler, bu yüzden \"土曜日であたります\" dil bilgisine uygun değildir; bir güne denk gelmek için fiil \"に\" ister.",
+   "であたる": "\"であたる\" bir kalıp değildir; boşluklu cümlede \"いとこ\" ile karşılık geldiği kişi \"にあたる\" ile bağlanmalıdır.",
+   "とり": "\"とり\" \"するに\" 'den sonra bir kalıp oluşturmaz, bu yüzden işyeri açmak için gereken resmî anlamı veremez.",
+   "にあたって": "\"にあたって\" vesile biçimidir ve \"人\" isminden önce ilgi cümlesi sözlük biçimi \"にあたる\" ister.",
+   "より": "\"より\" '-den' ya da '-den daha' demektir; ardından gelen \"するに___\" işyeri açmak için doğal, sabit bir ifade vermez.",
+   "を": "\"を\" nesneyi işaretler, ama buradaki \"あたる\" geçişsizdir, bu yüzden \"土曜日をあたります\" bir günün üzerine düşen tarih için yanlıştır.",
+   "をあたる": "\"をあたる\" bir karşılık kalıbı değildir; \"いとこ\" ile ilişki, \"人\" isminden önce \"にあたる\" ister."
+  }
  },
  "ta-ga-saigo": {
   "t": "たが最後: bir kez olursa geri dönüşü yok",
-  "x": "Geçmiş zaman fiil ＋が最後 ya da たら最後, bir şey bir kez olursa kötü ve durdurulamaz bir sonucun mutlaka geleceğini söyler. İkinci yarıda sık sık 絶対に, 二度と veya もう bulunur. Duygusal ve biraz dramatiktir; konuşmada ve öykülerde kullanılır. \"あの人に話したが最後、町中に知られてしまいます\" (Ona bir kez anlatırsan bütün kasaba duyar). \"この犬は一度かみついたら最後、絶対に離しません\" (Bu köpek bir kez ısırdı mı asla bırakmaz). İyi ya da nötr sonuçlar için kullanmayın."
+  "x": "Geçmiş fiil + \"が最後\" (ya da \"たら最後\"), bir şey bir kez olursa kötü ve durdurulamaz bir sonucun geleceğini söyler. İkinci yarı çoğunlukla olumsuzdur: \"二度と\", \"絶対に\" ya da \"もう\" sık görülür. \"あの人に話したが最後、町中に知られます\" (Ona bir kez anlatırsan bütün kasaba öğrenir). Fiil \"た\" ile düz geçmiş biçimde olmalı, sonra \"が最後\" gelmelidir. \"最後\"i 'ilk' anlamlı \"最初\", 'yakın zamanda' anlamlı \"最近\" ya da 'ortasında' anlamlı \"最中\" ile değiştirmeyin; farklı anlam verirler. Dramatik duyulur, bu yüzden öykülerde ya da uyarılarda kullanın, iyi ya da nötr sonuçlar için ve nazik \"ました\" ile kullanmayın.",
+  "mw": [
+   "\"た\" ile \"最後\" arasındaki bağ \"が\"dır, \"の\" ya da \"に\" değil.",
+   "Fiil \"が最後\" öncesinde sözlük biçimi \"貸す\" değil, düz geçmiş biçim \"た\" olmalıdır.",
+   "\"最初\" ilk demektir, bu yüzden \"入ったが最初\" son ve geri döndürülemez nokta fikrini bozar."
+  ],
+  "ow": {
+   "てが": "\"てが\" bir bağlayıcı değildir; \"貸して\" \"が最後\"i bağlayamaz, bu da düz geçmiş \"貸した\" ister.",
+   "で": "\"で\" \"食べた\" ile \"最後\" arasında duramaz; bu boşluklu cümlelerdeki sabit kalıp \"が\" ister.",
+   "ないが": "\"ないが\" \"ama değil\" anlamında olumsuz bir biçimdir; boşluk gerçekleşmiş bir geçmiş olay ister, bu yüzden \"貸したが\" uyar.",
+   "に": "\"に\" burada geçmiş fiili \"最後\"e bağlayamaz; \"食べたに最後\" bir kalıp değildir, \"が\" ise kalıptır.",
+   "に最後": "\"に最後\" bir kalıp değildir; \"言い出した\" sonrasında boşluk, bir kez konuşursa hiçbir şeyin değişmediğini söylemek için \"が最後\" ister.",
+   "の": "\"の\" cümleciği isme çevirir, ama \"読み始めたの最後\" sabit bir ifade değildir; \"が\" \"たが最後\" yapar.",
+   "の最後": "\"の最後\" bir şeyin sonu anlamına gelirdi, \"bir kez olursa\" değil, bu yüzden \"言い出したの最後\" boşlukta uymaz.",
+   "るが": "\"るが\" sözlük biçimine eklenir ve \"ama\" demektir, ama \"が最後\" düz geçmiş \"貸したが\" ister.",
+   "を": "\"を\" nesne belirtir ve geçmiş fiili \"最後\"e bağlayamaz; boşluklu cümleler \"が\" ister.",
+   "を最後": "\"を最後\" \"X'i son olarak\" demektir, bu yüzden \"言い出したを最後\" gereken \"bir kez olursa\" anlamını vermez.",
+   "最中": "\"最中\" \"ortasında\" demektir, bu yüzden \"入ったが最中\" yanlıştır; bataklık ve hayalet odası cümleleri bir bitiş noktası, \"最後\" ister.",
+   "最初": "\"最初\" ilk demektir, tersi bir fikirdir, bu yüzden \"踏み入れたが最初\" bir daha çıkamayacağınız anlamına gelmez.",
+   "最近": "\"最近\" yakın zamanda demektir; \"入ったが最近\" hayalet öyküsü boşluğunda geri döndürülemez bir sonuç konusunda uyarmaz."
+  }
  },
  "you-mono-nara": {
   "t": "ようものなら: olur da ... ederse (felaket gelir)",
-  "x": "İstek biçimi fiil ＋ものなら bir eylemi hayal eder ve ardından korkunç bir şey geleceği konusunda uyarır: azar işitmek, büyük bir kaza, işten olmak. たら'dan daha güçlü ve duygusaldır. Sonuç ciddi, genellikle abartılı bir durumdur. \"少しでも遅刻しようものなら、部長に怒鳴られます\" (Azıcık geç kalsam müdür bana bağırır). \"あの先生に口答えしようものなら、大変なことになります\" (O öğretmene karşılık verecek olursan başın büyük derde girer). Sohbette ve denemelerde yaygındır."
+  "x": "İstek biçimli fiil + \"ものなら\" bir eylemi hayal eder ve korkunç bir şeyin izleyeceği konusunda uyarır. İstek biçimi ru-fiilleri için \"よう\", u-fiilleri için \"おう\"dur ve \"する\" \"しようものなら\" olur. \"少しでも遅刻しようものなら、部長に怒鳴られます\" (Azıcık bile geç kalsam müdür bana bağırır). \"この坂で転ぼうものなら、大けがをします\" (Bu yokuşta düşersen ağır yaralanırsın). Düz \"たら\"dan daha güçlü ve duygusaldır, sonuç ciddi, abartılı bir sonuçtur. İyi sonuçlar için kullanmayın ve \"もの\"u \"こと\" ya da \"わけ\" ile değiştirmeyin.",
+  "mw": [
+   "Fiil istek biçiminde olmalıdır, bu yüzden \"割るものなら\" \"割ろうものなら\" olmalıdır.",
+   "Sabit kalıp \"ものなら\"ı oluşturmak için isim \"こと\" değil \"もの\" olmalıdır.",
+   "Son \"なら\"dır ve \"まで\" ya da \"さえ\" bu koşul kalıbında onun yerine geçemez."
+  ],
+  "ow": {
+   "かも": "\"かも\" belki demektir ve \"転ぼうもの\" sonrasında \"なら\"nın yerine geçemez; koşul bağı kaybolur.",
+   "こと": "\"こと\" bir cümleciği isme çevirir, ama kalıp \"近づこうものなら\" içinde sabit bir uyarı vermek için \"もの\" ister.",
+   "さえ": "\"さえ\" bile demektir, ama \"転ぼうものさえ\" bir kalıp değildir; koşul sonu \"なら\" gerekir.",
+   "した": "\"した\" düz geçmiştir, ama \"不用意な発言でも\" sonrasında \"ものなら\" mümkün bir eylemi hayal etmek için istek biçimi \"しよう\" ister.",
+   "して": "\"して\" te biçimidir ve \"ものなら\" öncesine gelemez; boşluk öncesinde \"しよう\" ister.",
+   "しまい": "\"しまい\" yapmayacağım anlamında olumsuz istek biçimidir ve olası dikkatsiz bir eylem konusunda uyarmak için \"ものなら\"a bağlanamaz.",
+   "しよ": "\"しよ\" standart olmayan kırpılmış bir biçimdir; kalıp \"ものなら\" öncesinde tam \"しよう\" ister.",
+   "しろう": "\"しろう\" \"する\"nun geçerli bir istek biçimi değildir; sürüş cümlesinde doğru biçim \"しよう\"dur.",
+   "するの": "\"するの\" fiili isimleştirir ve hayal edilen, istek anlamı vermez, bu yüzden boşlukta \"ものなら\" onu izleyemez.",
+   "ところ": "\"ところ\" yer ya da an demektir ve \"近づこうものなら\" içinde \"もの\"un yerine geçemez; sabit kalıbı bozar.",
+   "まで": "\"まで\" \"e kadar\" ya da \"bile\" demektir, bu yüzden \"転ぼうものまで\" bir koşul vermez; boşluk \"なら\" ile biter.",
+   "ものか": "\"ものか\" hayal edilen koşul değil güçlü bir retorik inkârdır (\"sanki yapacakmışım gibi\"), bu yüzden kırık tabak cümlesine uymaz.",
+   "もので": "\"もので\" \"çünkü\" demektir ve bir gerekçe verir, ama tabak cümlesi kötü sonuçtan önce \"ものなら\" ile bir uyarı ister.",
+   "ものの": "\"ものの\" \"olsa da\" demektir, bu da \"ひどく叱られます\" sonucuyla çelişir; boşluk \"ものなら\" ister.",
+   "わけ": "\"わけ\" neden ya da anlam demektir ve \"近づこうわけなら\" içinde \"もの\"un yerine geçemez; sabit kalıp \"ようものなら\"dır."
+  }
  },
  "to-iedomo": {
   "t": "といえども: bile, her ne kadar",
-  "x": "İsim ＋といえども, yüksek statüsü ya da özel bir niteliği olan biri veya bir şeyin bile istisna olmadığını anlatır. İkinci yarı genellikle bir kural, sınır ya da yükümlülük bildirir. Resmî ve yazı dilidir; konuşmada でも kullanılır. \"子供といえども、ルールは守らなければなりません\" (Çocuklar bile kurallara uymak zorundadır). \"どんな天才といえども、努力なしには成功できません\" (Ne kadar dahi olursa olsun, kimse çabasız başaramaz). Küçük bir miktarla, o kadarının bile önemli olduğunu vurgular: 一円といえども."
+  "x": "\"といえども\"i bir isme ekleyerek yüksek mevkili ya da özel niteliği olan birinin ya da bir şeyin de istisna olmadığını söyleyin. İkinci yarı çoğunlukla bir kuralı, sınırı ya da yükümlülüğü belirtir. Biçim resmî ve yazılıdır; konuşmada insanlar \"でも\" kullanır. Son sabittir: \"子供といえども、ルールは守らなければなりません\" (Çocuklar bile kurallara uymak zorundadır). 'sözü açılmışken' anlamlı \"といえば\" ya da 'daha çok' anlamlı \"というより\" ile karıştırmayın. \"とはいえ\" yakındır, ama 'bununla birlikte' anlamıyla yeni bir cümleyi başlatır.",
+  "mw": [
+   "Son sabit olarak いえども'dir; いえでも geçerli bir biçim değildir, bu yüzden resmî taviz bu şekilde kurulamaz.",
+   "というより 'yerine' demektir, bu yüzden bir sınırın herkes için geçerli olduğu tavizini veremez; 'bile' için といえども kullanın.",
+   "といえば yalnızca bir konu tanıtır ('sözü açılmışken'), bu yüzden 'bir yen bile' tavizli anlamını yapamaz."
+  ],
+  "ow": {
+   "いい": "いい farklı bir sözcüktür ('iyi'); sabit tavizli biçim いえども'dir, bu yüzden いい いかに名人と___ども içindeki いえ boşluğunu dolduramaz.",
+   "いう": "いう sözlük biçimidir, ama bu kalıp ども öncesinde eski biçim いえ ister, bu yüzden いうども usta cümlesinde işlemez.",
+   "いうなり": "いうなり 'söyler söylemez' ya da 'söylendiği gibi' demektir ve 'bile' anlamına gelmez, bu yüzden ebeveyn-çocuk cümlesinde 親子と sonrasında gelemez.",
+   "いえば": "いえば 'dersen' koşul biçimidir, bu yüzden 親子といえば 'ebeveyn ve çocuktan söz açılmışken' anlamına gelirdi, burada gereken 'arasında bile' değil.",
+   "いお": "いお いう'nun hiçbir biçimi değildir; ども öncesindeki biçim いえ olmalıdır, bu yüzden いおども usta cümlesinde anlamsızdır.",
+   "いったの": "いったの geçmiş 'dedi' artı の'dir, bu yüzden taviz olarak işleyemez; 親子といったの bu cümlede mümkün bir ifade değildir.",
+   "が": "が bir özneyi belirtir ve 一円 ile いえども arasına konamaz; alıntı eki と şarttır, bu yüzden 一日が いえども yanlıştır.",
+   "というより": "というより 'yerine' demektir, bu yüzden 大臣というより 'bakandan çok...' derdi, 'bakan bile' değil ve yasa cümleciği anlamsız olurdu.",
+   "といえば": "といえば 'sözü açılmışken' demektir, bu yüzden 大臣といえば bir konu tanıtır; cümle 'bakan bile' tavizini ister, bu yüzden uymaz.",
+   "といっては": "といっては '... demek (fazla olur)' için kullanılır ve taviz değildir, bu yüzden 大臣といっては、法律を... doğal olmayan ve yanlış duyulur.",
+   "どもが": "ども sabit bir sondur ve が onu izleyemez; 経験豊かな医者といえどもが dilbilgisine uymaz, bu yüzden cümlecik ども'de bitmelidir.",
+   "どもに": "ども sabit bir sondur ve ek almaz; 医者といえどもに dilbilgisine uymaz, bu yüzden ifade virgülden önce ども'de bitmelidir.",
+   "どもを": "ども を alamaz, çünkü nesne alacak fiil yoktur; 医者といえどもを dilbilgisine uymaz, bu yüzden ども virgülden önce tek başına durur.",
+   "に": "に いえども öncesindeki alıntı と'nun yerine geçemez; 一円にいえども geçerli bir ifade değildir, bu yüzden verilen cümlelerde buradaki ek と olmalıdır.",
+   "を": "を nesne belirtir ve bir ismi いえども'ye bağlayamaz; 一日をいえども dilbilgisine uymaz, bu yüzden alıntı eki と gerekir."
+  }
  },
  "nai-mono-ka": {
   "t": "ないものか: keşke bir yolu olsa",
-  "x": "Olumsuz fiil ＋ものか ya da daha yumuşak ないものだろうか ve ないものでしょうか, bir şeyin bir şekilde yapılabilmesine dair güçlü bir isteği anlatır. Çoğu zaman 何とか, どうにか veya もう少し ile gelir; fiil sıklıkla yeterlilik biçimindedir. \"もっと楽に覚える方法はないものでしょうか\" (Daha kolay ezberlemenin bir yolu yok mu acaba?). \"何とか彼女を説得できないものか\" (Keşke onu bir şekilde ikna edebilsem). Olumlu fiilden sonra gelen ve kesin ret bildiren ものか ile karıştırmayın."
+  "x": "Olumsuz fiil artı \"ものか\", ya da daha yumuşak \"ないものだろうか\" ve \"ないものでしょうか\", bir şeyin bir şekilde yapılabilmesine dair güçlü bir dilek bildirir. Sıklıkla \"何とか\", \"どうにか\" ya da \"もう少し\" ile gelir ve fiil çoğunlukla yeterlik biçimindedir: \"もっと楽に覚える方法はないものでしょうか\" (Bunu hatırlamanın daha kolay bir yolu yok mu acaba?). \"何とか彼女を説得できないものか\" (Keşke onu bir şekilde ikna edebilsem). Fiil, もの'dan hemen önce düz ない olmalıdır; \"なく\" ya da \"ず\" gibi biçimler bağlanmaz. Olumlu bir fiilden sonra gelen \"できるものか\" ile karıştırmayın; o güçlü bir ret ('yapamam asla') anlamına gelir.",
+  "mw": [
+   "ないこと dileği taşıyamaz; sabit kalıp もの'dan hemen önce ない ister, bu yüzden ないことか farklı, doğal olmayan bir cümle gibi duyulur.",
+   "Olumlu fiil artı ものか güçlü bir inkârdır, bu yüzden できるものか 'asla yapamam' demektir; dilek olumsuz できないものか ister.",
+   "ものだか gerçek bir sonek değildir; dileği yumuşatmak için soru ifadesini koruyan ものだろうか (ya da ものでしょうか) kullanın."
+  ],
+  "ow": {
+   "か": "か, ろうか'dan hemen önce ものだ'yı izleyemez; ものかろうか bir biçim değildir, bu yüzden son cümlede だろうか oluşturmak için kopula だ gerekir.",
+   "こと": "こと farklı bir isimdir; dilek biçimi ないものか olarak sabittir, bu yüzden どうにかならないことか tren ya da gürültü hakkındaki boşluklu cümlelerde çalışmaz.",
+   "ず": "ず eski olumsuzdur ve ものか'ya bağlanamaz; 見つけられずものか dil bilgisine aykırıdır, bu yüzden sorun cümlesinde düz ない gerekir.",
+   "で": "で, もの ile ろうか'ya katılamaz; ものでろうか bir biçim değildir, çünkü kibar sürüm ものでしょうか, düz sürüm ものだろうか'dır.",
+   "ところ": "ところ yer ya da an demektir; どうにかならないところか sabit ifade değildir, bu yüzden tren ve gürültü cümlelerinde もの gerekir.",
+   "な": "な, もの'yu ろうか'ya bağlamaz; ものなろうか geçerli değildir, çünkü kopula son cümlede ものだろうか içinde だ olarak görünmelidir.",
+   "なかったら": "なかったら bir koşuldur ('değilse'), bu yüzden dileği bozar; 見つけられなかったらものか dil bilgisine aykırıdır, ものか'dan hemen önce ない gerekir.",
+   "なかろ": "なかろ ない'nin eski istek biçimidir ve bu dileği oluşturamaz, bu yüzden できなかろものでしょうか dil bilgisine aykırıdır; ものでしょうか'dan önce düz ない gerekir.",
+   "なく": "なく fiilden önce kullanılan zarf biçimidir, bu yüzden 見つけられなくものか dil bilgisine aykırıdır; dilek kalıbı boşlukta もの'dan önce ない ister.",
+   "なけれ": "なけれ koşul gövdesidir ve ば ister; できなければものでしょうか bir dilek değildir, bu yüzden ものでしょうか'dan önceki sözcük ない olmalıdır.",
+   "はず": "はず 'olmalı' (beklenti) demektir, bu yüzden どうにかならないはずか bir dilek ifade etmez; sabit ifade gürültü cümlesinde もの ister.",
+   "ほど": "ほど 'ölçüde' demektir, bu yüzden ならないほどか bir dilek oluşturmaz; sabit ifade kalabalık tren cümlesinde もの ister.",
+   "もので": "もので 'çünkü' demektir, bu yüzden 見られないもので でしょうか dil bilgisine aykırıdır; dilek, o cümlede でしょうか'dan önce düz もの ister.",
+   "ものの": "ものの 'rağmen' demektir, bu yüzden 見られないものの でしょうか bir dilek oluşturmaz; manzara cümlesinde でしょうか'dan önce yalın もの olmalıdır.",
+   "ものを": "ものを pişmanlık ya da zıtlık ('oysa') bildirir, bu yüzden 見られないものを でしょうか dil bilgisine aykırıdır; dilek sorusu でしょうか'dan önce yalın もの ister."
+  }
  },
  "zu-ni-sumu": {
   "t": "ずにすむ・ないですむ: -meden kurtulmak",
-  "x": "Olumsuz gövde ＋ずにすむ, ないですむ ya da なくてすむ, zahmetli ya da masraflı bir şeyden çoğu zaman şans ya da yardım sayesinde kurtulabildiğinizi anlatır. Düzensiz する, せずにすむ olur. Genellikle geçmiş zamanda gelir: すみました. \"友達が車で送ってくれたので、タクシー代を払わずにすみました\" (Arkadaşım arabayla bıraktı, taksi parası ödemek zorunda kalmadım). \"早めに予約したおかげで、並ばないですみました\" (Erken rezervasyon sayesinde sıra beklemek zorunda kalmadım). Bir kural değil, rahatlama ifade eder."
+  "x": "Olumsuz gövde ＋ \"ずにすむ\", \"ないですむ\" ya da \"なくてすむ\", sıkıntılı ya da pahalı bir şeyden, çoğunlukla şans ya da yardım sayesinde kaçınabildiğiniz anlamına gelir. Üç biçim birbirinin yerine kullanılır; \"ずに\" biraz daha resmîdir. Düzensiz する \"せずに\" olur, asla \"しずに\" değil. Çoğunlukla geçmişte gelir: \"友達が車で送ってくれたので、タクシー代を払わずにすみました\" (Bir arkadaşım arabayla bıraktı, bu yüzden taksi parası ödemek zorunda kalmadım). \"早めに予約したおかげで、並ばないですみました\" (Erken rezervasyon sayesinde sıra beklemek zorunda kalmadım). Kural değil rahatlamayı gösterir. \"すむ\"u \"なる\" ya da başka bir fiille karıştırmayın.",
+  "mw": [
+   "する fiili eski gövde せ'yi ister, bu yüzden せずに doğrudur; しずに geçerli bir olumsuz biçim değildir ve 質問しずに kullanılamaz.",
+   "Olumsuz biçimleri karıştırmayın: ずに ve ないで fiile eklenir, ama なくに bir biçim değildir; ぬれずに ya da ぬれないで kullanın.",
+   "Kalıp 'olmadan hallolmak' anlamındaki すむ ile biter; なる 'olmak' demektir, bu yüzden 行かなくてなりました bir yolculuktan kaçınmayı ifade edemez."
+  ],
+  "ow": {
+   "いました": "いました いる'nin nazik geçmişidir ('oradaydı'), bu yüzden 行かなくていました hiçbir şeyden kaçınmak anlamına gelmez; burada gereken son すみました'dir.",
+   "きました": "きました 'geldi' demektir, bu yüzden 窓口に行かなくてきました mümkün bir cümle değildir; kaçınma anlamı son olarak すみました ister.",
+   "くんだ": "くんだ くむ'nun ('su çekti') geçmişidir ve farklı bir fiildir, bu yüzden タクシーに乗らないでくんだ anlamsızdır; bu cümlede すんだ gerekir.",
+   "さずに": "さずに する'dan değil さす ('göstermek', 'uygulamak') fiilinden gelir; 質問さずに yanlıştır, bu yüzden bu cümlede する'nun olumsuz gövdesi せずに gerekir.",
+   "ざる": "ざる すむ'a değil isimlere eklenen klasik bir olumsuzdur; 払わざるにすんだ dilbilgisine uymaz, bu yüzden にすんだ öncesinde ず gerekir.",
+   "しずに": "しずに する artı ずに gibi görünür, ama する eski gövde せ'yi alır, bu yüzden 質問しずに sık görülen bir öğrenci hatasıdır ve burada doğru değildir.",
+   "すずに": "すずに gerçek bir biçim değildir; する fiili せずに ister, bu yüzden 質問すずにすみました saçmadır, çünkü Japoncada すず'ye hiçbir şey eklenmez.",
+   "ずで": "ずで geçerli bir bağ değildir; kalıp すむ öncesinde ずに ister, bu yüzden 行かずですむようになりました yanlıştır ve dükkân cümlesinde kullanılmaz.",
+   "な": "な düz bir yasak sonudur (yapma) ve にすんだ'ya bağlanamaz; 払わなにすんだ bir biçim değildir ve burada olumsuz ず gerekir.",
+   "ないに": "ないに gerçek bir biçim değildir; ない で ile bağlanabilir (ないで) ama に ile değil, bu yüzden 行かないにすむ dükkân cümlesinde dilbilgisine uymaz.",
+   "なくに": "なくに geçerli bir biçim değildir; seçenekler なくて, ないで ve ずに'dir, bu yüzden ぬれなくにすんだ şemsiye cümlesinde yanlıştır, bu da ずに ister.",
+   "なりました": "なりました 'oldu' demektir, bu yüzden 行かなくてなりました 'gitmek zorunda kalmadı' değildir; bir şeyden kaçınma fikri son olarak すみました ister.",
+   "ぬ": "ぬ eski olumsuz sondur ve bir sözcüğü bitirebilir ya da niteleyebilir, ama ぬにすんだ bir biçim değildir; cümle に öncesinde ぬ değil ず ister.",
+   "ぬに": "ぬに modern Japoncada geçerli bir biçim değildir, bu yüzden ぬれぬにすんだ dilbilgisine uymaz; ぬれ şemsiye cümlesinde ずに (ぬれずに) alır.",
+   "のんだ": "のんだ のむ'nun ('içti') geçmişidir, bu yüzden タクシーに乗らないでのんだ ücretten kaçınmakla ilgisizdir; burada gereken fiil すんだ'dır.",
+   "やんだ": "やんだ やむ'nun ('durdu', yağmur gibi) geçmişidir, bu yüzden タクシーに乗らないでやんだ 'taksiye gerek kalmadı' değildir; すんだ doğrudur."
+  }
  },
  "kanenai": {
   "t": "かねない・かねる: pekâlâ olabilir; yapamam",
-  "x": "Fiil gövdesi ＋かねない, kötü bir sonucun kolayca gerçekleşebileceği konusunda uyarır: 事故になりかねない. Yalnızca istenmeyen sonuçlar için kullanılır. Fiil gövdesi ＋かねる ise konuşanın konumu ya da duyguları yüzünden bir şeyi yapamayacağını söyler; iş dünyasında kibar bir ret biçimidir. Birbirine benzerler ama neredeyse zıt anlamlıdırlar. \"睡眠不足は事故につながりかねません\" (Uykusuzluk pekâlâ bir kazaya yol açabilir). \"そのご質問にはお答えしかねます\" (Maalesef bu soruyu yanıtlayamam)."
+  "x": "Fiil gövdesi artı \"かねない\", istenmeyen bir sonucun kolayca olabileceği konusunda uyarır; iyi sonuçlar için asla kullanılmaz: \"事故を起こしかねない\" (kaza yapabilir). Kibar biçim: \"かねません\". Olumlu \"かねる\" farklı bir kullanımdır: konuşan bir şeyi yapamaz, kibar bir iş reddidir: \"お答えしかねます\" (Üzgünüm, cevap veremem). Yani olumsuz biçim 'olabilir', olumlu biçim 'yapamam' demektir. Gövdeye eklenir, asla sözlük biçimine değil: \"言いかねない\" (söyleyebilir). \"がちだ\" (alışkanlık eğilimi) ve \"おそれがある\" (tarafsız risk) ile karşılaştırın.",
+  "mw": [
+   "\"かねない\" fiil gövdesine (\"つきかねない\"), sözlük biçimine değil eklenir ve asla hoş bir sonuca eklenmez.",
+   "\"かねる\" yapamam demektir, bu yüzden \"かねます\" reddeder; \"かねません\" ise bir risk konusunda uyarır ve anlamı değiştirir.",
+   "Kibarca reddetmek için fiil gövdesiyle \"しかねます\" kullanın; \"かねません\" isteğin kabul edilebileceğini yanlış biçimde söylerdi."
+  ],
+  "ow": {
+   "かねて": "\"かねて\" önceden anlamına gelen bir zarftır, fiil sonu değildir; burada \"かね\" olasılık vermek için \"ません\" ile devam etmelidir.",
+   "かねました": "\"かねました\" geçmiş zamandır, ama ilk boşluk sorun olabilecek bir şeyle ilgili şimdiki zaman uyarısı ister, bu yüzden uymaz.",
+   "かねます": "\"かねます\" yapamam demektir ve uyarıyı reddetmeye çevirirdi; bağlam bir olasılık ister, bu yüzden bunun yerine \"かねません\" uyar.",
+   "かねません": "\"かねません\" bir riskten söz eder, ama bu cümlelerdeki ret \"かねます\" ister; olumsuz biçim anlamı büsbütün değiştirir.",
+   "かねり": "\"かねり\" gerçek bir çekim değildir; fiil \"かねる\" 'dir ve gövdesi \"かね\" bu cümlede \"ません\" alır.",
+   "かねりません": "\"かねりません\" geçerli bir biçim değildir; \"かねる\" bir alt tek basamaklı fiildir, bu yüzden \"かねません\" olur, \"かねりません\" değil.",
+   "かねる": "\"かねる\" düz sözlük biçimidir, ama cümlede zaten \"ません\" vardır, bu yüzden gövde \"かね\" ondan önce olduğu gibi bırakılmalıdır.",
+   "かねるません": "\"かねるません\" sözlük biçimine yanlışlıkla \"ます\" ekler; kibar biçimler gövdeye eklenir ve \"かねません\" verir.",
+   "がたい": "\"がたい\" yapması zor demektir ve duygular için fiil gövdesine eklenir, ama burada bir kaza riskini ifade edemez.",
+   "がたいです": "\"がたいです\" yapması zor demektir, dükkânın itibarını kaybedebileceğini söylemez; risk \"かねません\" ister.",
+   "がちです": "\"がちです\" eğilimli demektir, yani alışkanlık eğilimidir; cevap vermeyi reddetmek \"かねます\" ister, bu yüzden \"がちです\" uymaz.",
+   "されかねます": "\"されかねます\" yerine oturmayan bir edilgen ekler; kibarca reddetmek için \"し\" ögesine \"かねます\" eklenir ve \"しかねます\" çıkar.",
+   "しかねでございます": "\"しかねでございます\" bozuktur; \"かね\" ardından \"でございます\" alamaz ve doğru kibar ret \"しかねます\" 'dir.",
+   "しかねません": "\"しかねません\" konuşanın kabul edebileceğini söyler, yani amaçlanan retin tersini; \"しかねます\" olmalıdır.",
+   "すぎます": "\"すぎます\" fazla demektir; \"お答えしすぎます\" konuşanın cevap veremeyeceğini değil, fazla cevap verdiğini söylerdi.",
+   "ようがありません": "\"ようがありません\" yapmanın yolu yoktur demektir, anlamca yakındır ama risk uyarısı değildir, bu yüzden güveni yitirme olasılığına uymaz.",
+   "得ない": "\"得ない\" (えない) olamaz ya da mümkün değil demektir, yani bir hız kazası olabileceği uyarısının tersidir."
+  }
  },
  "you-ga-nai": {
   "t": "ようがない: ... etmenin yolu yok",
-  "x": "Fiil gövdesi ＋ようがない, bir şeyi yapmanın yöntemi ya da imkânı olmadığını, ne kadar istense de imkânsız olduğunu anlatır. Kibar biçimi ようがありません. も ile daha güçlüdür: どうしようもない. \"住所が分からないので、手紙の送りようがありません\" (Adresi bilmediğim için mektup göndermemin yolu yok). \"壊れてしまった時計は、もう直しようがないそうです\" (Bozulan saatin artık tamir edilmesinin imkânı yokmuş). する alan isimlerle 連絡しようがない biçimini kullanın."
+  "x": "Fiil gövdesi + \"ようがない\" ne kadar istenirse istensin bir şeyi yapmanın yolu ya da aracı olmadığını söyler: \"直しようがない\" (düzeltmenin yolu yok). Nazik biçim: \"ようがありません\". Ek her zaman \"が\"dır ve fiil gövdesini alır, bu yüzden \"する\" \"し\" olur: \"連絡しようがありません\" (onlara ulaşmanın yolu yok). Çoğunlukla eksik bilgi ya da umutsuz bir durum gibi bir nedeni izler. \"ならない\" (hissetmekten kendimi alamam) ya da \"わけにはいかない\" (toplumsal nedenlerle yapılmamalı) ile karıştırmayın. Karşıtı \"ようがある\" bir yol olduğunu söyler: \"やりようはある\" (yapmanın yolları var).",
+  "mw": [
+   "Fiil gövdesini kullanın: \"連絡しようがない\", \"連絡するようがない\" değil; \"する\" \"ようがない\" öncesinde \"し\" olur.",
+   "\"よう\" sonrasındaki ek \"が\" olmalıdır (\"怒りようがない\"), ve \"を\" \"ありません\" ile bu şekilde birleşmez.",
+   "\"ない\" \"ようが\" sonrasında sıfat olarak gelmelidir; \"ようがいない\" yanlıştır, çünkü \"いない\" canlılar için kullanılır."
+  ],
+  "ow": {
+   "いない": "\"いない\" canlılar için \"いる\"nin olumsuzudur; \"送りようがいない\" yanlıştır, çünkü \"ようが\" \"ない\" ya da \"ありません\" ister.",
+   "こと": "\"こと\" bir fiili isme çevirir, ama \"修理しことがありません\" bir kalıp değildir ve cümle \"ようがありません\" ister.",
+   "すまない": "\"すまない\" özür ya da bitmemiş demektir; bir mektup gönderecek yolun olmamasıyla ilgisi yoktur, bu yüzden \"ようがすまない\" anlamsızdır.",
+   "だけ": "\"だけ\" yalnızca demektir, bu yüzden \"直しだけがない\" düzeltmenin imkânsız olduğunu söylemez; kalıp \"がない\" öncesinde \"よう\" ister.",
+   "で": "\"で\" yer ya da araç belirtir, bu yüzden \"疑いようでない\" yanlıştır, çünkü \"ようが\" \"ない\" öncesinde \"が\" taşımalıdır.",
+   "ならない": "\"ならない\" bir şeyi yapmaktan kendini alamamak demektir, bu yüzden \"送りようがならない\" burada anlamsızdır ve cümle \"ない\" ister.",
+   "に": "\"に\" hedef ya da yer belirtir, bu yüzden \"疑いようにない\" dilbilgisine uymaz; sabit biçim \"よう\" sonrasında \"が\" ister.",
+   "へ": "\"へ\" konu ya da özne değil yön belirtir, bu yüzden \"怒りようへありません\" burada öfkenin imkânsız olduğunu söylemez.",
+   "ほう": "\"ほう\" taraf ya da yön demektir; \"直しほうがない\" düzeltilecek bir taraf olmadığı anlamına gelirdi, bir yolun olmadığı değil.",
+   "ほど": "\"ほど\" kapsam demektir, bu yüzden \"直しほどがない\" bir kapsam olmadığını söylerdi, bu da onarımın imkânsız olduğunu belirtmez.",
+   "まで": "\"まで\" \"e kadar\" demektir, bu yüzden \"直しまでがない\" bir kalıp değildir; \"がない\" öncesinde \"よう\" ismi gerekir.",
+   "もの": "\"もの\" bir şey demektir, bu yüzden \"修理しものがありません\" onarımın imkânsız olduğunu değil bir nesne olmadığını iddia ederdi.",
+   "ようがあります": "\"ようがあります\" bir yol olduğunu söyler, bu da onlara ulaşmak için yapılacak hiçbir şey olmadığı yolundaki amaçlanan anlamın tersidir.",
+   "ようでありません": "\"ようでありません\" dilbilgisine uymaz; \"ようである\" farklı bir anlam taşır ve kalıp \"ようがありません\" ister.",
+   "ようにありません": "\"ようにありません\" sabit bir kalıp değildir; \"に\" \"が\"nın yerine geçemez, bu yüzden onlara haber vermenin yolu olmadığını söyleyemez.",
+   "を": "\"を\" nesne belirtir, bu yüzden \"怒りようをありません\" yanlıştır; \"ある\" burada \"が\" alır ve \"ようが\" yazılmalıdır."
+  }
  },
  "nu-bekarazu": {
   "t": "べからず・まじき: yasaktır; yakışmayan",
-  "x": "Bunlar levhalarda ve resmî yazılarda hâlâ görülen klasik biçimlerdir. Sözlük biçimi fiil ＋べからず, eski tabelalardaki gibi kesin bir yasaktır: 立ち入るべからず. べからざる isimden önce gelir: 欠くべからざる, vazgeçilmez. ＋にあるまじき, bir role yakışmayan davranışı anlatır. \"芝生に入るべからず\" (Çimlere basmayınız). \"それは政治家としてあるまじき発言です\" (Bu, bir politikacıya yakışmayan bir söz). Kaskatı duyulurlar ve sohbette nadirdirler."
+  "x": "Bunlar tabelalarda ve resmî yazıda hâlâ görülen klasik biçimlerdir. Sözlük biçimli fiil + \"べからず\" katı bir yasaktır: \"立ち入るべからず\" (Girmek yasaktır). İsim öncesinde \"べからざる\" olur: \"欠くべからざる人材\" (vazgeçilmez kişi). \"あるまじき\" \"にあるまじき\" ile gelir ve bir rolde kabul edilemez davranışı anlatır: \"教師にあるまじき行為\" (öğretmene yakışmayan davranış). \"べからず\"u yalnızca cümle bitiren olarak kullanın, isimlerin önünde değil. \"する\" gibi fiiller \"すべからず\" olarak görünür. Katı duyulurlar ve günlük konuşmada nadirdir.",
+  "mw": [
+   "\"べからず\" sözlük biçimine (\"入るべからず\") eklenir, olumsuz gövdeye değil; \"入らべからず\" yanlıştır.",
+   "İsim öncesinde \"べからず\" değil \"べからざる\" kullanın; \"欠くべからざるもの\" doğru sabit biçimdir.",
+   "\"あるまじき\" sabit klasik sıfat biçimidir; \"あるまじい\" standart yazıda kullanılmaz."
+  ],
+  "ow": {
+   "ざる": "\"ざる\" tek başına klasik bir olumsuz sondur; \"ある\" sonrasında \"まじき\" yerine geçemez ve gövdesiz \"べから\" sonrasında gelemez.",
+   "ざるを": "\"ざるを\" \"〜せざるを得ない\" kalıbına aittir; \"忘る\"u yasak olarak tamamlamaz, bu yüzden \"忘るざるを\" bir cümle değildir.",
+   "ざれ": "\"ざれ\" çekimli klasik olumsuz gövdedir ve \"人材\" öncesinde isim niteleyen biçim olarak \"べから\"ya eklenmez.",
+   "ず": "\"ず\" \"べからず\"u bitirir ama \"人材\" isminin öncesinde \"べから\" sonrasında duramaz; isim biçimi \"ざる\" ister.",
+   "ずに": "\"ずに\" \"yapmadan\" demektir, bu yüzden \"べからずに\" isim öncesine uymaz ve vazgeçilmez bir kişiyi anlatmaz.",
+   "ない": "\"ない\" düz olumsuzdur ve klasik \"あるまじき\" kalıbını oluşturmaz; \"作家にあるない行為\" dilbilgisine uymaz.",
+   "べからざる": "\"べからざる\" isim öncesinde kullanılır, ama \"立ち入る___\" ve \"初心忘る___\" içinde cümle biter, bu yüzden \"べからず\" gerekir.",
+   "べからず": "\"べからず\" cümle sonunda yasak olarak biter, bu yüzden \"ものです\" ya da \"行為\"i niteleyemez; isim niteleyen \"べからざる\" ya da \"まじき\" gerekir.",
+   "べく": "\"べく\" \"amacıyla\" ya da \"-meli\" demektir ve yasak oluşturmaz; \"立ち入るべく\" cümleyi yarım bırakırdı.",
+   "べくして": "\"べくして\" \"beklendiği gibi olmak\" demektir, bu yüzden \"初心忘るべくして\" yasak bildirmez ve yarım duyulur.",
+   "まいと": "\"まいと\" yapmama niyeti biçimidir; affedilebilir davranışları anlatmaz ve \"行為\"i niteleyemez.",
+   "まじき": "\"まじき\" \"にある\" sonrasında \"行為\" gibi isimleri niteler, ama tabela ya da yasağı bitiremez; \"立ち入る\" için \"べからず\" kullanın.",
+   "まじく": "\"まじく\" \"まじき\"nin zarf biçimidir ve \"行為\"i niteleyemez; isim öncesinde sıfat biçimi \"まじき\" gerekir."
+  }
  },
  "passive-on-causes": {
   "t": "と言われる・と考えられる: kişisiz edilgen",
-  "x": "Söyleme ve düşünme fiillerinin edilgen biçimleri, kimin düşündüğünü belirtmeden genel bir görüşü aktarır: と言われている, と考えられている, と見られている, 知られている. Yazıya nesnel bir hava katarlar; haberlerde ve raporlarda yaygındırlar. \"この寺は千年前に建てられたと言われています\" (Bu tapınağın bin yıl önce yapıldığı söylenir). \"景気は回復に向かっていると見られています\" (Ekonominin toparlanmakta olduğu düşünülüyor). とされる resmî bir çeşididir: 名作とされる, başyapıt sayılır."
+  "x": "Söyleme ve düşünme edilgenleri, görüşü kimin taşıdığını belirtmeden genel bir kanıyı aktarır ve haber ile raporlarda sık görülür. Godan fiillere れる, ichidan fiillere られる eklenir: \"言われている\" (denir), \"考えられている\" (düşünülür), \"思われている\", \"知られている\"; する ise \"される\" olur. Örnekler: \"この城は十六世紀に建てられたと言われています\" (Bu kalenin on altıncı yüzyılda yapıldığı söylenir); \"彼の研究は高く評価されている\" (Onun araştırması yüksek değer görüyor). \"とされる\" 'sayılır' anlamında resmî bir çeşittir. Tipik hatalar わ'yı düşürmek (言れて) ya da son ekleri üst üste koymaktır (言わられて).",
+  "mw": [
+   "言う う ile biten bir godan fiildir, bu yüzden edilgeni 言われる'dir; 言れる わ'yı atlar ve bir sözcük değildir.",
+   "考える ichidan'dır, bu yüzden edilgen られる ister ve 考えられる olur; 考えれる farklı, yeterlilik biçemli bir hatadır ve burada yanlıştır.",
+   "する'nun edilgeni される'dir, すられる değil; する bölümü bu anlamda doğrudan られる alamaz."
+  ],
+  "ow": {
+   "かれて": "かれて 評価 ile edilgen olarak birleşmeyen başıboş bir sondur; 評価___いる içinde 評価する fiili edilgen される ister.",
+   "さしています": "さしています etken bir biçimdir (さす), edilgen değildir; cümle tablonun 'sayıldığını' söyler, bu yüzden edilgen されています gerekir.",
+   "させれています": "させれています ettirgen させ ile れ'yi karıştırır ve gerçek bir biçim değildir; burada tablo değerlendirilmektedir, bu yüzden されています gerekir.",
+   "すられています": "すられています す'ye yanlışlıkla られ ekler; する'nun edilgeni され'dir, bu yüzden 美しい作品の一つとされています doğrudur.",
+   "らて": "らて edilgen anlamı olmayan bozuk bir sondur; Fuji Dağı cümlesinde 知 sonrasında edilgen 知られています vermek için られて gerekir.",
+   "られて": "られて 知 gibi ichidan gövdelerden sonra doğrudur, ama burada uymaz: 評価 する-edilgeni され ister ve 評価られて bir sözcük değildir.",
+   "りて": "りて bir edilgen son değildir; 知る'nun edilgeni 知られる'dir, bu yüzden 知りて Fuji Dağı'nın yaygın bilindiğini söyleyemez.",
+   "れて": "れて tek başına 評価 sonrasında yeterli değildir; 評価する'nin edilgeni 評価される'dir, bu yüzden 評価れて yüksek değer görmek anlamına gelemez.",
+   "ろて": "ろて Japoncada hiçbir fiil ya da edilgen son değildir, bu yüzden Fuji Dağı cümlesinde 知___います'i tamamlayamaz.",
+   "思えられて": "思えられて 思える (düşünülebilir) ile られる'yi yanlış karıştırır; 思う'nun edilgeni 思われる'dir ve kasaba adı için 思われています verir.",
+   "思りて": "思りて bir sözcük değildir; 思う う ile biten bir godan fiildir, bu yüzden edilgeni 思われて'dir ve 由来するものだと思われています'e uyar.",
+   "思れて": "思れて わ'yı düşürür; う ile biten godan fiiller edilgende われ alır, bu yüzden doğru biçim 思われて'dir, 思れて değil.",
+   "考えらて": "考えらて られて'nin れ'sini yitirmiştir, bu yüzden geçerli bir edilgen değildir; 設定ミスだと考えられて bu cümlenin ihtiyaç duyduğu biçimdir.",
+   "考えりて": "考えりて bir sözcük değildir; ichidan 考える edilgen için られて ister, bu yüzden hata nedeni cümlesinde 考えられて doğrudur.",
+   "考えれて": "考えれて godan fiiller için olan れて'yi kullanır; ichidan 考える られて alır, bu yüzden edilgen 考えられて'dir, 考えれて değil.",
+   "言いられて": "言いられて られて'yi い gövdesine ekler; 言う godan'dır, bu yüzden edilgeni 建てられたと言われています'te olduğu gibi 言われて'dir.",
+   "言れて": "言れて わ'yı atlar; 言う'nun edilgeni 言われて'dir, bu yüzden 十六世紀に建てられたと言れています yanlıştır.",
+   "言わられて": "言わられて 言わ üzerine られ yığar; tek son yeterlidir, bu yüzden kale cümlesinde doğru edilgen 言われて'dir."
+  }
  },
  "causative-reflection": {
   "t": "させられる: düşündürmek, duygulandırmak",
-  "x": "Ettirgen edilgen, kimse zorlamadan bir şeyin içinizde uyandırdığı duyguyu anlatabilir: 考えさせられる (düşündürür), 感心させられる (hayran bırakır), 驚かされる (şaşırtır). Olayın ya da kişinin sizi derinden etkilediğini gösterir. \"彼の努力には感心させられました\" (Çabası beni çok etkiledi). \"子供の素直な質問に、はっとさせられることがあります\" (Çocukların içten soruları bazen durup düşünmeme yol açar). う sesiyle biten fiillerde kısa biçim yaygındır: 驚かされる, 泣かされる."
+  "x": "Ettirgen edilgen, bir olayın içinizde uyandırdığı duyguyu ya da düşünceyi, kimse sizi zorlamadan anlatabilir: \"考えさせられる\" (düşünmeye itildim), \"感心させられる\" (derinden etkilendim), \"驚かされる\" (şaşırdım). させられる ile ya da godan fiillerde kısa される ile kurulur, örneğin \"驚かされる\". Örnekler: \"彼の努力には感心させられました\" (Onun çabasına derinden hayran kaldım); \"子供の一言に、はっとさせられました\" (Bir çocuğun sözü beni birden durdurdu). Eylemi yapan に veya には alır. Öğrenenler sık sık \"考えさせました\" (birine düşündürdüm) ile yetinir; bu anlamı tersine çevirir.",
+  "mw": [
+   "考えさせました düz ettirgendir, 'birine düşündürdüm' demektir; düşünmeye itildiğinizi söylemek için られ ekleyin: 考えさせられました.",
+   "驚く fiilinin kısa edilgeni 驚かされる'dir; 驚かさられる uzun ve kısa biçimleri karıştırır ve gerçek bir sözcük değildir.",
+   "感心させます 'birini etkilersiniz' anlamına gelir; büyükannenin sizde uyandırdığı kendi duygunuz için 感心させられます kullanın."
+  ],
+  "ow": {
+   "させたいです": "させたいです 'birine yaptırmak istiyorum' demektir, edilgen duygu içermeyen bir istektir; buradaki 痛感___ hissettirildiğinizi söylemelidir.",
+   "させてあげます": "させてあげます 'iyilik olarak birinin yapmasına izin vermek' demektir ve kendi tepkinizle ilgisizdir; 感心___ させられます ister.",
+   "させました": "させました etken ettirgendir, 'yaptırdı' demektir; cümle konuşanın etkilenmesiyle ilgili olduğundan させられました gerekir.",
+   "させます": "させます etken ettirgendir, 'yaptırır' demektir; büyükannenin yaşam tarzı beni etkiliyor, bu yüzden gereken biçim 感心させられます'tir.",
+   "させれました": "させれました, させ ile れ'yi birleştiren bozuk bir biçimdir; doğru ettirgen edilgen, 考えさせられました'daki gibi させられました'dır.",
+   "させれる": "させれる, させられる'deki ら'yı eksik bırakır, bu yüzden geçerli bir biçim değildir; 子供の一言に、はっと___ させられる ister.",
+   "さられました": "さられました sonu bozar; 驚く'nun kısa edilgeni 驚かされました, uzun biçimi させられました'dır, asla さられました değildir.",
+   "さられる": "さられる gerçek bir biçim değildir; çocuğun sözüyle ilgili cümlede はっとする için doğru ettirgen edilgen はっとさせられる'dir.",
+   "してあげました": "してあげました 'iyilik olarak birine yaptı' demektir; etkilenme anlamı taşımaz, bu yüzden 痛感___ させられました ister.",
+   "してあげます": "してあげます 'biri için bir şey yapmak' demektir ve kendi duygunuzu anlatmaz; 感心___ bunun yerine させられます ister.",
+   "しました": "しました düz etken geçmiş zamandır, 'yaptı' demektir; 自分の甘さに気づか___ söz bana fark ettirdi demek için edilgen され gerektirir.",
+   "しれました": "しれました, 驚く'nun edilgeni değildir; 驚か'dan sonra edilgen sonek されました olmalıdır, şaşırmak için 驚かされました çıkar.",
+   "せさました": "せさました せ ile さ'yı karıştırır ve bir sözcük değildir; 驚か'dan sonra doğru biçim されました'dır, yani şaşırdım.",
+   "せてあげました": "せてあげました 'iyilik olarak birinin yapmasına izin vermek' demektir ve fark etmekle ilgisizdir; 気づかされました gerekir.",
+   "ませんでした": "ませんでした fiilsiz yalın bir olumsuz geçmiştir, bu yüzden 気づか___ onu alamaz; cümle, sözün gerçekten fark ettirdiğini söyler.",
+   "られさせました": "られさせました sırayı tersine çevirir; ettirgen edilgen させられました'dır, 考えさせられました'daki gibi させ önce, られ sonra gelir.",
+   "られさせる": "られさせる, させられる'yi tersine çevirir; doğru sıra önce させ sonra られ'dir, bu yüzden はっと___ことがあります させられる ister."
+  }
  },
  "keigo-mixed": {
   "t": "Kaçınılması gereken çift saygı biçimleri",
-  "x": "Bir fiile iki saygı biçimi eklemek yaygın bir hatadır: おっしゃられる, おっしゃる'nun üzerine られる ekler; お帰りになられる da お帰りになる'nun üzerine られる ekler. Tek saygı biçimi yeterlidir ve daha doğal duyulur. Saygı duyulan biri için alçakgönüllü fiiller de kullanmayın. \"社長がそうおっしゃいました\" (Şirket başkanı öyle söyledi). \"先生はもうお帰りになりました\" (Öğretmen eve gitti bile). お召し上がりください gibi yerleşik kalıplar istisnadır; emin değilseniz tek biçim kullanın."
+  "x": "Bir fiile iki saygı biçimi eklemek yaygın bir hatadır: \"おっしゃられる\" zaten saygılı olan おっしゃる üzerine られる ekler, \"お帰りになられる\" ise お帰りになる üzerine られる ekler. Bir saygı biçimi yeter ve daha doğal duyulur. Ayrıca saygı duyulan kişi için alçakgönüllü fiillerden kaçının. \"社長がそうおっしゃいました\" (Başkan öyle söyledi); \"先生はもうお帰りになりました\" (Öğretmen çoktan eve gitti). お〜になる ya da \"召し上がる\" (yemek) ve \"ご覧になる\" (görmek) gibi özel bir fiil kullanın. \"お召し上がりください\" gibi sabit kalıplar kabul edilen istisnalardır, ama emin değilseniz yalnızca bir biçim kullanın.",
+  "mw": [
+   "おっしゃる zaten saygılıdır, bu yüzden られる eklemek çift saygı biçimi yapar; temiz biçim おっしゃいました'dır.",
+   "お帰りになる zaten saygılıdır ve られる eklemek gereksizdir; saygın bir müşteri için お帰りになりました yeterlidir.",
+   "ご覧になる kendi başına tamdır, bu yüzden ご覧になられる ikinci bir saygı biçimi ekler; ご覧になりましたか doğrudur."
+  ],
+  "ow": {
+   "いたしました": "いたしました alçakgönüllüdür (いたす) ve kendi eyleminizi anlatır; müşterinin ayrılması saygılı お帰りになりました ister.",
+   "いただいて": "いただいて alçakgönüllüdür ve 'almak' demektir; öğretmene yemesini söylemek alçakgönüllü bir fiil değil saygılı 召し上がって ister.",
+   "おられになって": "おられになって, おる (alçakgönüllü ya da düz) ile になる'yu yanlış karıştırır; masadaki bir müşteri için standart saygı biçimi いらっしゃって'dır.",
+   "お召し上がられて": "お召し上がられて zaten saygılı olan 召し上がる üzerine お〜られる ekler, yani çift saygı biçimidir; burada 召し上がってください yeterlidir.",
+   "ご覧され": "ご覧され doğru bir biçim değildir; ご覧 なる ile eşleşir, bu yüzden müdürün görüp görmediğini sormak için ご覧になりましたか doğrudur.",
+   "ご覧になられ": "ご覧になられ, ご覧になる'ye られる ekler, yani çift saygı biçimidir; ご覧___になりましたか içindeki boşluk yalnızca ご覧 ister.",
+   "しました": "しました kendi eyleminiz için düz kibar biçimdir ve saygı göstermez; お帰りに___ müşteriyi onurlandırmak için なりました ister.",
+   "伺いました": "伺いました alçakgönüllüdür, 'ziyaret ettim/sordum'; başkanın kendi sözlerinden bahsetmesi saygılı おっしゃいました ister.",
+   "伺って": "伺って alçakgönüllüdür, 'ziyaret etmek', ve masada bekleyen bir müşteriyi anlatamaz; saygılı いらっしゃって kullanın.",
+   "参られて": "参られて, られる eklenmiş alçakgönüllü 参る'dur ve bir müşteriyi anlatmak için yanlıştır; burada kullanılacak saygı biçimi いらっしゃって'dır.",
+   "参りました": "参りました alçakgönüllüdür, 'geldim/gittim', kendi hareketiniz için kullanılır; müşterinin eve gitmesini anlatamaz, bu da なりました ister.",
+   "召し上がられまして": "召し上がられまして çift saygı biçimidir (召し上がる artı られる); doğal rica yalnızca 召し上がって ください'dir.",
+   "拝見": "拝見 alçakgönüllüdür, 'görmek', ve müdür için kullanılamaz; ご覧になりましたか boşlukta ご覧 ister.",
+   "申しました": "申しました alçakgönüllüdür, kendi sözleriniz için kullanılır; bunu başkan söyledi, bu yüzden saygılı おっしゃいました gerekir.",
+   "申し上げました": "申し上げました alçakgönüllüdür, 'alçakgönüllülükle söyledim', üstünüze söylediğiniz kendi sözleriniz içindir; konuşan başkansa yanlıştır.",
+   "考えて": "考えて bir て biçimidir ve お___になりました içine katılamaz; お〜になる kalıbı yalın gövde お考えになりました ister.",
+   "考えられ": "考えられ edilgen gövdedir ve çift biçim olan お考えられになりました verir; kalıp düz gövde 考え ister.",
+   "考える": "考える sözlük biçimidir ve お___になりました içine giremez; saygı kalıbı gövde お考えになりました ister."
+  }
  },
  "keigo-business-calls": {
   "t": "Telefon görüşmeleri ve ziyaretlerde keigo",
-  "x": "Şirket dışından biriyle konuşurken kendi iş arkadaşlarınızdan, patronunuz bile olsa, saygı biçimi kullanmadan söz edin: 田中はただいま外出しております. Kendi tarafınız için alçakgönüllü biçimler kullanın: 申し伝える, 伺う, おる. Temel ifadeler: 席を外しております, 少々お待ちください ve 折り返しお電話いたします. \"あいにく田中はただいま外出しております\" (Maalesef Tanaka şu anda dışarıda). \"戻りましたら、折り返しお電話するよう申し伝えます\" (Döndüğünde sizi geri aramasını kendisine ileteceğim)."
+  "x": "Şirket dışından biriyle konuşurken kendi iş arkadaşlarınız, patronunuz bile 'iç' sayılır, bu yüzden onlar için alçakgönüllü biçimler kullanın ve saygı biçimlerini bırakın: \"山田はただいま席を外しております\" (Yamada şu anda yerinde değil). Kendi tarafınız için \"おります\", \"申し伝える\" ve \"伺う\" kullanın; \"おっしゃる\" gibi saygı fiillerini yalnızca arayan için kullanın: \"もう一度おっしゃっていただけますか\" (Tekrar söyler misiniz?). Sık hatalar, kendi çalışanlarınız için \"いらっしゃいます\" ya da arayan için \"申す\" kullanmaktır. Düz \"います\" doğrudur ama burada fazla gündeliktir.",
+  "mw": [
+   "いらっしゃる anlattığı kişiyi yüceltir, bu yüzden dışarıdan gelen bir telefonda kendi iş arkadaşınız için kullanmak ciddi bir hatadır; おります kullanın.",
+   "いらっしゃる saygılıdır ve karşı tarafı anlatır, ama ziyarete giden sizsiniz, bu yüzden alçakgönüllü fiil 伺う gerekir.",
+   "申す alçakgönüllüdür ve konuşanı alçaltır, bu yüzden arayan için kullanılamaz; saygılı おっしゃる doğru seçimdir."
+  ],
+  "ow": {
+   "いらっしゃいます": "Saygı biçimidir, bu yüzden dışarıdan bir arayana karşı kendi iş arkadaşınızı (ya da kendinizi) yüceltirdi; bu boşluklu cümlelerde konuşan bunu değil alçakgönüllü bir biçim ister.",
+   "いらっしゃって": "Bu, いらっしゃる fiilinin karşı kişi için kullanılan saygı te biçimidir; arayanın adını sormak alçakgönüllü 伺って ister, bu yüzden burada uymaz.",
+   "おいでです": "おいでです saygılıdır ve başkasının durumunu anlatır; Sato, konuşanın dışarıdan bir telefondaki iş arkadaşıdır, bu yüzden alçakgönüllü おります gerekir.",
+   "おいでになります": "おいでになる, Yamada'yı bir yabancının önünde yücelten saygı biçimidir; Yamada'nın yerinde olmadığını ya da ziyaret edeceğinizi söylemek için alçakgönüllü おります gerekir.",
+   "おっしゃいます": "おっしゃる saygılıdır ve arayanın sözleri için kullanılır; burada konuşan bir mesajı iletiyor, bu yüzden alçakgönüllü 申し伝えます doğrudur.",
+   "お伝えになります": "お〜になる saygılıdır ve konuşanın mesajı iletme eylemini yüceltirdi; alçakgönüllü 申し伝えます bu telefona uyar.",
+   "お越しになります": "お越しになる karşı tarafın ziyareti için saygı biçimidir; konuşan müşterinin ofisine giden kişidir, bu yüzden alçakgönüllü 伺います gerekir.",
+   "ご覧になって": "ご覧になる görmek için saygı biçimidir ve sormak anlamına gelemez; arayanın adını sormak için konuşan alçakgönüllü 伺って ister.",
+   "なさいます": "なさる, する fiilinin saygı biçimidir ve Yamada'yı ya da Sato'yu yüceltirdi; dışarıdan bir telefonda doğru bitiş alçakgönüllü おります'tir.",
+   "伝えなさいます": "伝えなさる saygılıdır ve konuşanın mesajı iletme eylemini yüceltirdi; alçakgönüllü 申し伝えます doğrudur.",
+   "伺っていただけ": "伺う alçakgönüllüdür, bu yüzden arayanın yaptığını anlatamaz; arayandan konuşmasını istiyorsunuz, bu da saygılı おっしゃって ister.",
+   "参っていただけ": "参る alçakgönüllüdür ve gitmek ya da gelmek demektir; arayanın bir şeyi tekrar söyleme eylemi için kullanılamaz, bu yüzden uymaz.",
+   "召し上がって": "召し上がる yemek ya da içmek için saygı biçimidir, bu yüzden arayanın adını sorarken yanlış anlam taşır; 伺って doğrudur.",
+   "申していただけ": "申す alçakgönüllüdür, bu yüzden arayandan 申す demesini istemek arayanı alçaltır; arayanın konuşması için saygılı おっしゃる gerekir."
+  }
  },
  "sonkei-adjective": {
   "t": "Sıfat ve isimlerle お ve ご",
-  "x": "Başkasının durumuna ya da eşyasına saygı göstermek için çoğu öz Japonca kelimeye お (お忙しい, お元気, お名前), çoğu Çince kökenli kelimeye ご (ご多忙, ご意見, ご家族) ekleyin. Bu karşınızdaki kişi için kullanılır, kendiniz için değil. \"先生はいつもお忙しそうですね\" (Hocam, hep meşgul görünüyorsunuz). \"ご親切に教えていただき、ありがとうございました\" (Nazikçe anlattığınız için teşekkür ederim). Birkaç istisna olduğundan yaygın çiftleri kalıp olarak öğrenin."
+  "x": "Başkasının durumuna ya da eşyalarına saygıyı göstermek için çoğu yerli Japonca sözcüğe お, çoğu Çin kökenli sözcüğe ご eklenir. \"お忙しい中、ご出席いただき\" (Yoğun programınıza rağmen katıldığınız için teşekkürler) ikisini de gösterir: お忙しい bir sıfat, ご出席 bir isimdir. Daha fazla çift: \"お優しい方\" (nazik biri), \"ご多忙\" (çok meşgul), \"ご結婚\" (evlilik). Yalnızca karşı taraf için kullanın, kendiniz için asla: \"私のご都合\" yanlıştır. Sıfat normal sonunu korur, bu yüzden \"お忙しい\" 中 öncesinde yalın kalır. Birkaç sözcük istisnadır, bu yüzden yaygın çiftleri sabit biçimler olarak öğrenin.",
+  "mw": [
+   "ご Çin kökenli sözcükler içindir, ama 忙しい yerli Japonca bir sıfattır, bu yüzden お alır; standart biçim お忙しい'dir.",
+   "多忙 Çin kökenli bir sözcüktür, bu yüzden ご alır, お değil; yoğun program için standart sabit biçim ご多忙'dir.",
+   "お ve ご başkalarına saygıyı gösterir, bu yüzden kendi uygunluğunuza ご eklemek yanlıştır; kendi tarafınızdan saygı öneki olmadan söz edin."
+  ],
+  "ow": {
+   "お": "お yerli Japonca sözcükler için önektir, ama 多忙 ve 都合 ご alan Çin kökenli sözcüklerdir, bu yüzden お bu iki cümledeki boşluklara uymaz.",
+   "が": "が özne edatıdır ve saygı önekinin gerektiği yere gelemez; ご多忙 ve 先生のご都合 isim öncesinde ご önekini ister.",
+   "に": "に yer ya da hedef edatıdır ve saygı biçimi oluşturmak için 多忙 ya da 都合 önüne eklenemez, bu yüzden iki boşlukta da uymaz.",
+   "を": "を nesne belirtir, ama 多忙 ya da 都合 öncesinde fiil yoktur; boşluk ご önekini ister, bu yüzden bir edat cümleyi dilbilgisine aykırı yapar.",
+   "優しく": "優しく zarf biçimidir ve 方 ismini niteleyemez; cümle お優しい方 doğal okunsun diye yalın 優しい biçimini ister.",
+   "優しくて": "優しくて bağlama biçimidir ve 方'yı havada bırakır; ismi doğrudan nitelemek için cümle sözlük biçimi 優しい ister.",
+   "優しさ": "優しさ nezaket anlamında bir isimdir, bu yüzden お優しさ方 dilbilgisine uymaz; cümle kişiyi anlatmak için 優しい sıfatını ister.",
+   "忙しく": "忙しく zarf biçimidir, ama 中 ismi izler, bu yüzden yalın 忙しい gerekir; お忙しく中 standart Japonca değildir.",
+   "忙しくて": "忙しくて bağlama biçimidir ve 中 isminin önüne gelemez; cümle お忙しい中 olsun diye sözlük biçimi 忙しい ister.",
+   "忙しさ": "忙しさ meşguliyet anlamında bir isimdir ve お忙しさ中 doğal bir ifade değildir; sabit ifade sıfat biçimi お忙しい中'yı alır.",
+   "結婚し": "結婚し bir gövde biçimidir ve ご sonrasında isim olarak gelemez; sabit ifade ご結婚 は öncesinde yalın isim 結婚'yi kullanır.",
+   "結婚して": "結婚して te biçimli bir fiildir, bu yüzden ご結婚しては doğal bir tebrik değildir; boşluk ご sonrasında yalın isim 結婚'yi ister.",
+   "結婚する": "結婚する sözlük biçimli bir fiildir ve ご結婚するは dilbilgisine uymaz; saygı eki ご yalnızca 結婚 ismine eklenir.",
+   "若く": "若く zarf biçimidir ve ですね öncesinde cümleyi bitiremez; boşluk お若いですね olsun diye yalın sıfat 若い ister.",
+   "若くて": "若くて arkasında bir cümlecik isteyen te biçimidir; ですね öncesinde cümle お若いですね vermek için yalın sıfat 若い ister.",
+   "若さ": "若さ bir isimdir ve お若さですね genç göründüğünüz anlamına gelmez; doğal iltifat ですね ile sıfat お若い'yi kullanır."
+  }
  },
  "written-style-na": {
   "t": "Yazı dili: ごとし ve なり",
-  "x": "ごとし, 'gibi' demenin klasik yoludur: fiilden önce ごとく, isimden önce ごとき, sonda ごとし. なり〜なり yapısındaki なり seçenekleri sıralar: ya A ya B ya da benzeri bir şey. Bunlar yazılı ve resmî biçimlerdir; atasözlerinde ve konuşmalarda sık geçer. \"光陰矢のごとし\" (Zaman ok gibi uçar). \"彼は風のごとく走り去りました\" (Rüzgâr gibi koşup gitti). \"電話なり手紙なりで連絡してください\" (Lütfen telefonla, mektupla ya da benzeri bir yolla iletişime geçin)."
+  "x": "\"ごとし\" atasözlerinde ve konuşmalarda bulunan, 'gibi' ya da 'olarak' demenin klasik bir yoludur. Biçim değiştirir: fiilden önce \"ごとく\", isimden önce \"ごとき\", cümle sonunda \"ごとし\". \"彼は風のごとく走り去りました\" (Rüzgâr gibi koşup gitti) ごとく'yu kullanır; \"夢のごとき出来事\" (rüya gibi bir olay) ごとき'yi kullanır. Başka bir kalıp \"なり〜なり\"dir, 'A ya da B ya da benzeri' demektir: \"電話なり手紙なりで連絡してください\" (Lütfen telefon, mektup ya da benzeriyle ulaşın). Öğrenciler biçimleri sık karıştırır ya da なり yerine なら yazar. Gündelik \"ように\" ve \"ような\" ile karşılaştırın.",
+  "mw": [
+   "ごとし yalnızca cümleyi bitirir; 出来事 isminin önünde niteleyen biçim ごとき gerekir.",
+   "走り去る gibi fiilin önünde zarf biçimi ごとく gerekir; ごとき yalnızca isimlere eklenir ve fiili niteleyemez.",
+   "Bu kalıpta なり her seçenekten sonra tekrarlanır; なら koşuldur ve alternatifleri sıralamaz, bu yüzden なり〜なり kullanın."
+  ],
+  "ow": {
+   "が": "が bir özneyi belirtir ve ごと'u izleyemez; cümle ごとく olması için 振る舞った öncesinde zarf sonu く ister, bu yüzden が burada dilbilgisine uymaz.",
+   "き": "ごとき bir isim tarafından izlenmesi gereken niteleyen biçimdir, ama 振る舞った burada bir fiildir, bu yüzden zarf biçimi ごとく gerekir.",
+   "ごとき": "ごとき isimden önceki biçimdir; ok cümlesinde 過ぎ去る fiili izler, bu yüzden zarf biçimi ごとく gerekir ve ごとき yalnızca rüya cümlesinde doğrudur.",
+   "ごとく": "ごとく fiili niteler, ama rüya cümlesi 出来事 ismiyle sürer ve ごとき ister; ごとく yalnızca 過ぎ去る gibi bir fiilin önünde uyardı.",
+   "ごとし": "ごとし cümle sonu biçimidir, bu yüzden 過ぎ去る ya da 出来事 öncesinde cümle ortasında görünemez; o cümleler sırasıyla ごとく ve ごとき ister.",
+   "ごとに": "ごとに 日ごとに gibi \"her\" ya da \"her seferinde\" demektir, bu yüzden benzetmeden anlamı değiştirir; zamanın ok ya da rüya gibi uçtuğunu ifade edemez.",
+   "し": "し ごとし verirdi, bu cümle sonu biçimidir ve fiil 振る舞った tarafından izlenemez; zarf sonu く gerekir.",
+   "ず": "ず klasik olumsuz sondur ve ごとず verir, bu bir sözcük değildir; fiilin önündeki benzetme く ile biten ごとく ister.",
+   "だの": "だの örnekleri gündelik biçimde sıralar (AだのBだの) ve sabit ifade 大なり小なり içinde 大 ve 小 ile eşleşmez, bu da なり ister.",
+   "で": "で araç ya da neden belirtir, ama buradaki sabit ifade による'dur, bu yüzden 理由でよる dilbilgisine uymaz; よる öncesinde に edatı gerekir.",
+   "とか": "とか gündelik bir sıralama edatıdır ve sabit ifade 大なり小なり'yi oluşturmaz; yazı biçemi 大 ve 小 sonrasında なり ister.",
+   "なら": "なら \"eğer\" demek olan bir koşuldur, bu yüzden 電話なら手紙なり içinde alternatifleri sıralayamaz; eşli なり〜なり kalıbı burada なり ister.",
+   "ならば": "ならば \"eğer\" demek olan resmî bir koşuldur, bu yüzden telefon ile mektup arasında seçenek sunmaz; cümle 手紙なり öncesinde なり ister.",
+   "なる": "なる \"olmak\" demektir, bu yüzden 電話なる手紙なり seçeneklerin listesi olarak anlamsızdır; cümle なり edatını ister.",
+   "やら": "やら de AやらBやら gibi öğeleri sıralar, ama sabit ifade 大なり小なり içinde kullanılmaz, bu yüzden bu boşluğa uymaz.",
+   "を": "を doğrudan nesne belirtir, ama よる fiili を almaz, bu yüzden 理由をよる dilbilgisine uymaz; neden に ile işaretlenir."
+  }
  },
  "noun-clause-kotogara": {
   "t": "こと ve もの: farkları",
-  "x": "İkisi de bir cümleciği isme çevirir, ama こと bir olayı, olguyu ya da eylemi adlandırır (読むこと, 大切なこと); もの ise somut bir şeyi adlandırır ya da kalıp yapılarda görünür. Geçmiş zaman fiil ＋ものだ eski bir alışkanlığı özlemle anar; sözlük biçimi fiil ＋ものだ doğal ya da beklenen olanı belirtir. \"私の夢は世界中を旅することです\" (Hayalim dünyayı gezmek). \"子供のころは、よくこの川で泳いだものです\" (Çocukken bu nehirde sık sık yüzerdim). Yetenek ve deneyimler こと ile kurulur: ことができる, ことがある."
+  "x": "\"こと\" da \"もの\" da bir cümleciği isme çevirir. \"こと\" bir eylemi, olguyu ya da olayı adlandırır: \"写真を撮ることです\" (Fotoğraf çekmektir); ayrıca \"ことができる\" ve \"ことがある\" içinde yer alır. Geçmiş fiilden sonra \"もの\" nostaljik bir alışkanlığı anar: \"よく遊んだものです\" (Sık sık oynardım); sözlük biçimli fiilden sonra genel bir gerçeği söyler: \"人は失敗するものだ\" (İnsan hata yapar). Sık hata, nostalji için \"こと\" ya da düz eylem için \"もの\" kullanmaktır. Kural: yapmak ya da olgu \"こと\", anı ya da insan doğası \"もの\" ister. Algı fiillerinden sonra ikisinin yerine \"の\" gelir, örneğin \"歌うのを聞く\".",
+  "mw": [
+   "Hobi bir etkinliktir, bu yüzden ismileştirici こと olmalıdır; もの somut bir nesne gibi duyulurdu.",
+   "Çocukluk alışkanlığını anmak geçmiş fiil artı ものだ ister; こと yalnızca bir eylemi adlandırır ve nostalji taşımaz.",
+   "İnsanlar hakkındaki genel gerçek sözlük biçimli fiil artı ものだ ile söylenir; こと yalnızca başarısız olma eylemini adlandırırdı."
+  ],
+  "ow": {
+   "から": "から \"den\" ya da \"çünkü\" demektir ve cümleciği ismileştiremez, bu yüzden boşluklu cümlelerin hiçbirine uymaz; örneğin 撮るからです bir hobi anlamına gelmezdi.",
+   "こと": "こと bir eylemi ya da olguyu adlandırır, bu yüzden hobi ve dinleme cümlelerine uyar; çocukluk alışkanlığı ve \"herkes hata yapar\" cümlelerinde もの'un taşıdığı nostalji ya da genel gerçek anlamını yitirir.",
+   "ため": "ため \"uğruna\" ya da \"çünkü\" demektir; isim cümleciği yapamaz, bu yüzden \"önemli olan vazgeçmemektir\" cümlesinde ないため yanlış anlam verir.",
+   "ところ": "ところ yer ya da bir eylemin anını belirtir; hobiyi, geçmiş alışkanlığı ya da genel gerçeği söyleyemez, bu yüzden hobi ve çocukluk cümlelerinde uymaz.",
+   "に": "に yer, zaman ya da hedef için bir edattır; onun şarkı söylediğini duymak cümlesinde 聞く fiili 歌うの sonrasında nesne eki を ister, bu yüzden orada に yanlıştır.",
+   "ばかり": "ばかり \"yalnızca\" ya da \"az önce\" demektir; 聞く sonrasında yalnızca dinlemeyi söylerdi, \"başkalarını dinlemek önemlidir\" cümlesini bozar ve cümleciği ismileştirmez.",
+   "へ": "へ hareket yönünü belirtir; 歌うの sonrasında 聞く nesne alır, bu yüzden へ onun şarkı söylediğini duymak cümlesinde ikisini bağlayamaz.",
+   "ほど": "ほど \"ölçüde\" demektir; derece katar ve ismileştiremez, bu yüzden 撮るほどです hobi değil \"fotoğraf çekecek ölçüde\" anlamına gelirdi.",
+   "まで": "まで \"e kadar\" ya da \"bile\" demektir; 聞く sonrasında \"dinlemek bile\" anlamına gelirdi, isim cümleciği oluşturmaz ve cümleyi bozar.",
+   "もの": "もの çocukluk alışkanlığı ve genel gerçek cümlelerine uyar; hobi, dinleme ve \"önemli olan\" cümlelerinde cümlecik bir eylemi adlandırır, bu yüzden もの yanlışlıkla somut bir şey gibi duyulurdu."
+  }
  },
  "ni-sasete": {
   "t": "Tartışmada yumuşatma ve vurgu",
-  "x": "Resmî tartışmada Japonca iddiaları sık sık yumuşatır: と考えられます, と言えるでしょう, 断言はできませんが. Bir noktayı vurgulamak için と言っても過言ではない (... desek abartı olmaz) gibi güçlü kalıplar kullanılır. Dikkatli ama net duyulmak için ikisini dengeleyin. \"この結果は偶然とは言い切れないと思います\" (Bu sonucun salt bir tesadüf olduğu söylenemez diye düşünüyorum). \"これは歴史的な発見と言っても過言ではありません\" (Buna tarihî bir keşif desek abartı olmaz)."
+  "x": "Resmî Japoncada iddialar yumuşatılır, sonra önemli noktalar vurgulanır. Çekimser olmak için \"断言はできませんが\" (Kesin söyleyemem ama...), \"と考えられます\" (düşünülmektedir) ya da \"と言えるでしょう\" (söylenebilir) kullanılır. Vurgulamak için \"と言っても過言ではありません\" (söylemek abartı olmaz) kalıbında \"も\" şarttır, \"過言\" ise abartı demektir. \"これこそ…にほかならない\" (bu tam olarak...dır) gibi güçlü özdeşleştirmede \"ほかならない\" öncesinde \"に\" gelir. Tavizde \"ではある\" ile \"が\" eşleşir: \"便利ではあるが\" (kullanışlıdır ama). \"過言\" ile \"方言\" (lehçe) karıştırılmamalıdır. İki hamleyi dengeleyin.",
+  "mw": [
+   "と言っても içindeki も zorunludur; olmazsa taviz kaybolur ve \"abartı olmaz\" kalıbı bozulur.",
+   "過言 abartı demektir; 無言 sessizlik demektir, bu yüzden ikisini karıştırmak anlamı tamamen değiştirir.",
+   "ほかならない öncesinde に gerekir; を nesne belirtir ve ismi bu sabit ifadeye bağlayamaz."
+  ],
+  "ow": {
+   "が": "が \"kullanışlıdır ama\" cümlesinde doğrudur, ama 言って___過言 cümlesinde gerekli olan も yerine geçer, bu yüzden 言ってが過言ではありません dilbilgisine uymaz.",
+   "て": "て, でしょう öncesinde yeterlilik biçimi 言え'yi izleyemez; 言えてでしょう geçerli bir çekimser ifade değildir, でしょう ile yalnızca düz 言える bağlanır.",
+   "で": "で araç ya da yer belirtir; ほかならない öncesinde sabit kalıp に ister, bu yüzden ものでほかならない gerçek bir ifade değildir.",
+   "に": "ほかならない öncesinde に gerekir, ama 言って___過言 cümlesinde 言ってに dilbilgisine uymaz, çünkü taviz も ister.",
+   "にして": "にして \"olarak\" ya da \"bile\" anlamındadır; \"kullanışlıdır ama\" cümlesinin iki cümleciğini bağlayamaz, karşıtlık が'sı gerekir.",
+   "にも": "にも \"...de de\" ya da \"...e bile\" demektir; ではある sonrasında karşıtlık anlatamaz, bu yüzden 便利ではあるにも \"ama\" demenin doğal yolu değildir.",
+   "のを": "のを ismileştirir ve nesne belirtir; ではある sonrasında \"ama\" anlamı veremez, bu yüzden sorunlar hakkındaki cümle karşıtlığını yitirirdi.",
+   "ば": "ば koşul biçimidir; でしょう düz biçim 言える ister, bu yüzden 言えばでしょう dilbilgisine uymaz.",
+   "へ": "へ hareket yönü belirtir, bu yüzden ismi ほかならない'ya bağlayamaz; \"aradığım şeyden başkası değil\" cümlesinde に gerekir.",
+   "まして": "まして ます'in tuhaf bir devam biçimidir; が öncesinde çekimserlik için olumsuz ません gerekir, bu yüzden できましてが \"kesin söyleyemem\" demez.",
+   "ますれ": "ますれ nadir koşul biçimi ますれば'nın gövdesidir ve が öncesine gelemez, bu yüzden できますれが geçerli bir nazik olumsuz değildir.",
+   "ませる": "ませる burada nazik bir biçim değildir; çekimserlik ません ister, bu yüzden できませるが dilbilgisine uymaz ve \"kesin söyleyemem\" anlamına gelmez.",
+   "よ": "よ cümle sonu edatıdır; 言え ile でしょう arasında yersizdir, bu yüzden 言えよでしょう düz 言える'nin aksine dilbilgisine uymaz.",
+   "を": "を doğrudan nesne belirtir; 言ってを過言 de ものをほかならない da uymaz, çünkü birincisi も, ikincisi に ister.",
+   "伝言": "伝言 sözlü mesaj demektir; 言っても伝言ではない \"abartı olmaz\" anlamına gelmez, çünkü sabit kalıp 過言 ister.",
+   "方言": "方言 lehçe demektir; 言っても方言ではない \"lehçe değildir\" der ve 過言 isteyen \"abartı olmaz\" anlamını kaçırır.",
+   "無言": "無言 sessizlik demektir; 天才と言っても無言ではない bir dâhi hakkında anlamsızdır, çünkü sabit kalıp 過言 ister."
+  }
  },
  "dialects-kansai": {
   "t": "Kansai ağzının temelleri",
-  "x": "Osaka ve Kyoto'da duyulan Kansai ağzının kendine özgü yaygın biçimleri vardır: あかん (olmaz), ほんま (gerçekten), おおきに (teşekkürler), だ yerine や ve olumsuzluk eki ない yerine へん, örneğin 行かへん. Kyoto'da はる hafif bir saygı biçimi olarak da kullanılır: 先生が来はる. Bunları televizyonda ve komedide duyarsınız, tanımak işe yarar. \"ほんまにおおきに\" (Çok teşekkürler). \"今日は雨やから、行かへんわ\" (Bugün yağmur var, o yüzden gitmiyorum)."
+  "x": "Osaka ve Kyoto çevresinde konuşulan Kansai lehçesi televizyonda sık duyulur. Başlıca biçimler: \"あかん\" (olmaz), \"それはあかんで\" (Bu olmaz) gibi, \"ほんま\" (gerçekten) ve \"ほんまに\" (hakikaten), \"おおきに\" (teşekkürler), \"めっちゃ\" (çok, \"めっちゃうまい\" gibi) ve olumsuzluk için \"へん\", örneğin \"行かへん\" (gitmeyeceğim). \"で\" ve \"わ\" gibi sonlar vurgu katar. \"おおきに\" (teşekkürler) ile \"ほんまに\" (gerçekten) karıştırılmamalı, olumlu cümlede \"全然\" veya \"あまり\" kullanılmamalıdır. Bu biçimleri tanıyın, ama resmî ortamlarda ya da tanımadığınız kişilerle standart Japonca kullanın.",
+  "mw": [
+   "へん, Kansai'nin gündelik olumsuzudur ve kibar です ile birleşmez; standart kibar olumsuz ません'dir.",
+   "おおきに teşekkür eder anlamına gelir, ほんまに ise gerçekten demektir; bunları karıştırmak 'gerçekten' sözcüğü için yanlış anlam verir.",
+   "全然 ve benzeri sözcükler olumsuzla gider; lezzetli yemekle ilgili olumlu cümle とても veya めっちゃ ister."
+  ],
+  "ow": {
+   "あかん": "あかん 'olmaz' veya 'yapılmaz' demektir; 'dokunma' uyarısına uyar, ama gerçekten lezzetli, gitmek ya da gitmemek ve 'gerçekten' sözcüğü cümlelerinde yanlış anlam verir.",
+   "あまり": "あまり 'pek değil' demektir ve olumsuz fiil ister; 'Takoyaki gerçekten lezzetli' cümlesinde olumlu anlamla çelişir ve めっちゃ'nın yerini tutamaz.",
+   "ええ": "ええ 'iyi' veya 'tamam' demektir; uyarı cümlesinde 触ったらええで 'dokunmak sorun değil' derdi, yani ters anlam verir ve 行か'dan sonra olumsuz olarak gelemez.",
+   "おおきに": "おおきに teşekkür demektir; yalnızca dükkân cümlesine uyar, 'gerçekten lezzetli' veya 'gerçekten sözcüğü' cümlelerinde yanlış anlam verir.",
+   "しんどい": "しんどい 'yorgun' veya 'zor' demektir; 'gerçekten' için Kansai sözcüğü olarak yanlıştır, çünkü o sözcük ほんまに'dir ve yorgunluk cümleye uymaz.",
+   "ちっとも": "ちっとも 'hiç' demektir ve olumsuz ister; olumlu takoyaki cümlesinde うまい ile çelişir ve pekiştirici olarak çalışmaz.",
+   "ちゃう": "ちゃう 'farklı' veya 'hayır' demektir; dükkân cümlesindeki 'teşekkürler' sözcüğü değildir, o おおきに'dir.",
+   "とても": "とても 'çok' için standart Japoncadır, ama cümle bir Kansai biçimi ister ve 'とてもにおいしい' yanlıştır, çünkü とても, おいしい'den önce に almaz.",
+   "なんでや": "なんでや 'neden?' demektir; bir dükkân çalışanı teşekkür etmek için bunu söylemez, bu yüzden 'teşekkürler' anlamlı cümlede başarısız olur.",
+   "ねん": "ねん açıklayıcı tonlu bir Kansai cümle sonudur; 行か'dan sonra olumsuzu kuramaz, olumsuz 行かへん'deki gibi へん ister.",
+   "ほんま": "ほんま 'gerçekten' demektir ve lezzetli cümlesine uyar; uyarı, gitmek ya da gitmemek ve 'gerçekten' sözcüğü cümlelerinde yanlıştır, çünkü alıntılanan sözcük ほんまに biçimini ister.",
+   "めっちゃ": "めっちゃ 'çok' demektir ve takoyaki cümlesine uyar; 'これ、___においしいわ' gibi に'den önce yanlıştır, çünkü めっちゃ に olmadan doğrudan kullanılır.",
+   "やで": "やで vurgu katan bir cümle sonudur; 行か'dan sonra olumsuz kuramaz, bu yüzden 行かやで dil bilgisine aykırıdır.",
+   "全然": "全然 normalde olumsuzla gider, bu yüzden olumlu 'gerçekten lezzetli' ve 'gerçekten nefis' cümlelerinde çelişir ve yanlış duyulur.",
+   "決して": "決して 'asla' demektir ve olumsuz ister; takoyaki cümlesinde うまい ile çelişir ve olumlu pekiştirici olamaz."
+  }
  },
  "idioms-yojijukugo": {
   "t": "Dört karakterli deyimler",
-  "x": "四字熟語, koca bir fikri tek kelimeye sığdıran dört kanjili deyimlerdir. Yaygın olanlar: 一石二鳥 (bir taşla iki kuş), 十人十色 (herkes farklıdır), 自業自得 (ne ekersen onu biçersin), 一期一会 (ömürde bir kez yaşanan buluşma) ve 異口同音 (herkes aynı şeyi söyler). İsim gibi kullanılırlar, sık sık です veya に ile. \"人の好みは十人十色です\" (Zevkler kişiden kişiye değişir). \"この出会いを一期一会と思って大切にしています\" (Bu karşılaşmayı ömürde bir kez gelen bir fırsat sayıp değerini biliyorum)."
+  "x": "四字熟語, bütün bir fikri tek bir bileşikte toplayan dört kanjili deyimlerdir. Yaygın olanlar: \"一石二鳥\" (tek hareketle iki kazanç), \"十人十色\" (herkes farklıdır), \"自業自得\" (ekersen biçersin), \"一期一会\" (ömürde bir kez karşılaşma) ve \"異口同音\" (herkes aynı şeyi söyler). İsim gibi davranırlar: \"です\" ya da \"だ\" ekleyin, \"人の好みは十人十色です\" (Zevkler kişiden kişiye değişir) gibi, ya da fiili nitelemek için \"に\" kullanın, \"皆が異口同音に賛成した\" (Herkes tek ağızdan onayladı) gibi. Öğrenenler sık sık tek tek kanjilerden tahmin eder, ama her deyim tek bir birim olarak öğrenilmelidir.",
+  "mw": [
+   "異口同音, onaylamak gibi bir fiili nitelerken で ile değil に ile zarf olarak işler.",
+   "一期一会 と思う ya da と言う ile alıntılanır; をする alan bir fiil değildir.",
+   "Dört kanjili deyim bir isimdir, bu yüzden cümleyi です ile bitirir, asla にです ile değil."
+  ],
+  "ow": {
+   "一期一会": "Ömürde bir kez karşılaşma demektir, ama bu boşluklu cümlelerin hiçbiri bir karşılaşmayla ilgili değildir, bu yüzden hiçbir boşluğa uymaz.",
+   "一目瞭然": "Bir bakışta bariz demektir; renkler ya da ilk kez yenen yemekle ilgili cümlelerin hiçbiri bir şeyin apaçık görünmesiyle ilgili değildir.",
+   "一石二鳥": "Tek hareketle iki kazanç demektir. Bisiklet cümlesine uyar, ama uyuyakalmak bir kayıptır ve politika değişikliği kazanç değildir.",
+   "以心伝心": "Sözsüz anlaşma demektir; yeni bir yemekle uğraşmada insanlar arasında sözsüz iletişim yoktur.",
+   "十人十色": "Herkes farklıdır demektir. Yalnızca en sevilen renkler için doğrudur; politika değişikliğini ya da zor kazanılmış bir yemeği anlatmaz.",
+   "半信半疑": "Yarı inanıp yarı kuşku duymak demektir; cümledeki aşçı uğraştı ve bitirdi, mesele şüphe değildir.",
+   "四苦八苦": "Büyük çile demektir; kişiden kişiye değişen en sevilen renkler cümlesi hiç zahmetle ilgili değildir.",
+   "温故知新": "Geçmişten yeni şeyler öğrenmek demektir; patronun akşama kadar emri değiştirmesi tarihten içgörü kazanmakla ilgili değildir.",
+   "異口同音": "Hep bir ağızdan aynı şeyi söylemek demektir. Toplantıya uyar, ama bisiklet yararlarına, uyuyakalmaya ya da en sevilen renklere uymaz.",
+   "自業自得": "Kendi eylemlerinin sonucuna katlanmak demektir. Uyuyakalmak uyar, ama bisiklet iyi sonuç verir, kendi yaptığı sıkıntı değil.",
+   "自画自賛": "Kendi işini övmek demektir; en sevilen renk ya da politika değişikliği cümlelerinde kimse kendini övmüyor."
+  }
  },
  "idioms-kotowaza": {
   "t": "Yaygın atasözleri",
-  "x": "ことわざ, ders veren kısa sözlerdir. Yaygın olanları öğrenin: 急がば回れ (acele işe şeytan karışır), 猿も木から落ちる (ustalar da hata yapar), 石の上にも三年 (sabreden derviş muradına ermiş), 百聞は一見にしかず (görmek inanmaktır). Çoğu zaman と言います ya da と言うように ile alıntılanırlar. \"猿も木から落ちると言いますから、名人でも失敗はあります\" (Maymun bile ağaçtan düşer derler; ustalar da yanılır). \"百聞は一見にしかずで、実際に行ってみると印象が変わりました\" (Görmek inanmaktır: oraya gidince izlenimim değişti)."
+  "x": "ことわざ, ders içeren kısa sözlerdir ve sözcükleri sabittir, bu yüzden sözcükleri değiştiremezsiniz. Yaygın olanları öğrenin: \"急がば回れ\" (acele işe şeytan karışır), \"猿も木から落ちる\" (ustalar bile hata yapar), \"石の上にも三年\" (sabırla her şey olur), \"百聞は一見にしかず\" (görmek inanmaktır). Çoğunlukla \"と言います\" veya \"と言うように\" ile alıntılanır. \"猿も木から落ちると言いますから、名人でも失敗はあります\" (Dedikleri gibi, maymun bile ağaçtan düşer, ustalar da hata yapar). Sık hata, bir edatı ya da sayıyı değiştirmektir, \"木から\" yerine \"木に\" gibi. Her sözü tek bir birim olarak ele alın.",
+  "mw": [
+   "Atasözü sabittir: 木から落ちる'dir (ağaçtan düşmek), bu yüzden から'yı に yapmak onu bozar.",
+   "急がば 'acelen varsa' demektir, bu yüzden ikinci yarı 走れ değil 回れ (dolambaçlı yolu tut) olmalıdır.",
+   "Sabit sayı 三年'dir (üç yıl); 三日 anlamı çabuk vazgeçmeye çevirir."
+  ],
+  "ow": {
+   "七": "七転び八起き içinde ilk sayı zaten 七'dir; ikinci boşlukta 七, yedi kez düşüp sekiz kez kalkmak yerine anlamsızlık verir.",
+   "三日": "三日 çabuk vazgeçmeyi çağrıştırır, sabrın tersidir; taşın üstünde oturma atasözü ikinci cümlede 三年 ister.",
+   "九": "九 sözün parçası değildir; 七転び八起き yedi düşüşü sekiz kalkışla eşler, bu yüzden dokuz sabit ifadeyi bozar.",
+   "六": "六 yedi düşüşten sonra altı kalkış verir ve düştüğünüzden bir kez fazla kalkmak noktasını kaybeder.",
+   "十年": "十年 sabit ifade değildir; atasözü üç yıl der, bu yüzden 十年 bu cümlede uydurma bir çeşitleme gibi duyulur.",
+   "心": "心 kalp demektir; atasözü yağmurdan sonra zeminin (地) sertleştiğini söyler ve 雨降って心固まる var olan bir söz değildir.",
+   "急": "急 急がば回れ içinde geçer, ama 急より証拠 bir şey ifade etmez; söz, kanıtla karşılaştırmak için 論 (tartışma) ister.",
+   "案": "案 案ずるより産むが易し gibi başka sözlerde geçer, ama 案より証拠 kanıtın tartışmadan üstün olduğunu söyleyen söz değildir.",
+   "止まれ": "止まれ 急がば止まれ makul duyulur, ama gerçek atasözü durmayı değil, dolambaçlı yolu, yani 回れ'yi öğütler.",
+   "水": "水 雨降って___固まる'a uymaz; su sertleşmez, söz yağmurdan sonra zeminin (地) sağlamlaşmasından söz eder.",
+   "犬": "犬 başka bir atasözü olan 犬も歩けば棒に当たる içinde geçer; köpekler tırmanmaz, bu yüzden 犬も木から落ちる ustaların hata yapmasına uymaz.",
+   "猫": "猫 burada yanlıştır; kediler iyi tırmanıcıdır ve söz, ünlü bir ağaç tırmanıcısı olduğu hâlde düşen maymundan (猿) söz eder.",
+   "百年": "百年 çok fazla uzundur; atasözü üç yıl sabır der, bu yüzden 百年 taş sözünü tamamlamaz.",
+   "空": "空 gökyüzü demektir; söz yağmurdan sonra zeminin sertleştiğini söyler, bu yüzden 雨降って空固まる anlamsızdır.",
+   "花": "花 花より団子 (güzellik yerine yemek) içinde geçer, ama 花より証拠 bir söz değildir; kanıt sözü 論 kullanır.",
+   "走れ": "走れ 急がば走れ dersle çelişir; koşmak aceleci seçenektir ve atasözü güvenli dolambaçlı yolu 回れ ile öğütler.",
+   "進め": "進め 急がば進め öğüdün tersidir; güvenli bir yol seçme cümlesi ilerlemek değil 回れ ister.",
+   "鳥": "鳥 yanlıştır; kuşlar uçar, bu yüzden 鳥も木から落ちる, yine de kayan bir ustayı anlatan, 猿 kullanan söze uymaz."
+  }
  },
  "idioms-kanyouku": {
   "t": "Vücut organlı deyimler",
-  "x": "Pek çok deyim vücut organlarını kullanır. 顔が広い çok insan tanımak; 口が堅い sır tutmak; 鼻が高い gurur duymak; 耳が痛い bir sözün tam yerine oturması; 手が足りない el yetmemesi demektir. Anlamları tek tek kelimelerden çıkarılamaz, bu yüzden bütün olarak öğrenin. \"彼は顔が広いので、誰にでも紹介してくれます\" (Çevresi çok geniş, sizi herkesle tanıştırabilir). \"息子が賞を取って、私も鼻が高いです\" (Oğlum ödül aldı, çok gururluyum)."
+  "x": "Birçok deyim vücut bölümlerini kullanır ve anlamı sözcük sözcük tahmin edilemez. \"顔が広い\" çok kişi tanımak, \"口が堅い\" sır tutmak, \"鼻が高い\" gurur duymak, \"耳が痛い\" söylenenin tam yerine oturması, \"手が足りない\" yardımın yetersiz olması demektir. Vücut bölümü ile fiil ya da sıfat sabittir, bu yüzden \"足が広い\" yanlıştır. \"彼は顔が広いので、誰にでも紹介してくれます\" (Çok kişi tanıdığı için seni herkesle tanıştırabilir). \"口が堅い\" ile 'dili gevşek' anlamına gelen \"口が軽い\" karıştırılmamalıdır. Her deyimi tek bir birim olarak öğrenin.",
+  "mw": [
+   "Vücut bölümü sabittir: çok kişi tanımak 顔が広い'dir (geniş yüz), 足が広い değil.",
+   "口が重い sessiz olmak ya da konuşmaya isteksiz olmak demektir, güvenilir olmak değil; sır tutmak 口が堅い'dir.",
+   "İşçi yetersizliği 手が足りない'dir (eller); 足が足りない gerçek anlamıyla bacak eksikliği olurdu."
+  ],
+  "ow": {
+   "口": "口, 口が堅い için doğru bölümdür, ama 口が広い bir deyim değildir ve fiyat cümlesinde ağız fırlamaz.",
+   "太く": "太く (kalın) bir deyim oluşturmaz; sabırsızlıkla beklemek, haber bekleyen biri gibi boynu uzatmak anlamında 首を長くする'dir.",
+   "広い": "広い, 口が___ için cevap değildir; 顔が広い içinde kullanılır ve 口が広い sır hakkında yerleşik bir ifade değildir.",
+   "広く": "広く (geniş) 首を'den sonra gelemez; sabırsızlıkla beklemenin kalıbı 首を長くして'dir, 首を広くして değil.",
+   "歯": "歯 diş demektir; 歯が飛び出る bir deyim değildir, oysa yüksek fiyata şaşırmak 目が飛び出る'dir.",
+   "目": "目 yalnızca şok edici bir fiyat içeren 目が飛び出る için doğrudur; 目が広い ya da 目が足りない yoktur ve 目にたこ yanlıştır.",
+   "耳": "耳 yalnızca 耳にたこができる (duymaktan bıkmak) için doğrudur; 耳が広い bir deyim değildir ve fiyat karşısında kulaklar fırlamaz.",
+   "足": "足 bacak demektir; 足が足りない yardım eksikliği deyimi değildir, o 手が足りない'dir, bu yüzden cümle 手 ister.",
+   "軽い": "口が軽い dili gevşek demektir, 口が堅い'in zıddıdır; onu seçseydiniz kadına sır emanet edemezdiniz.",
+   "首": "首 boyun demektir; 首を長くする içinde kullanılır, ama 首が広い ve 首が足りない bu cümlelerde deyim değildir.",
+   "高い": "高い 鼻が高い (gururlu) içinde kullanılır, ama 口が高い bir deyim değildir, bu yüzden sır tutan birini anlatamaz.",
+   "高く": "高く 首を___して'ya uymaz; 首を高くして deyim değildir, sabırsız bekleme kalıbı 長く ister.",
+   "鼻": "鼻 鼻が高い (gururlu) içinde geçer, ama 鼻が広い, 鼻にたこ ve 鼻が飛び出る bu cümlelerde deyim değildir."
+  }
  },
  "reading-literary": {
   "t": "Gazete ve deneme üslubu",
-  "x": "Haberlerde ve denemelerde yazılı Japonca düz üslubu kullanır: です yerine だ ya da である, ました yerine düz geçmiş zaman. Cümlecikler te biçimi yerine fiil gövdesiyle bağlanır: 会見を開き、. Yaygın ifadeler: とみられる (sanılıyor), を受け (... üzerine) ve となった (... ile sonuçlandı). \"首相は来月、海外を訪問する予定である\" (Başbakanın gelecek ay yurt dışına gitmesi planlanıyor). \"大雨の影響で、多くの便が欠航となった\" (Şiddetli yağmur nedeniyle birçok sefer iptal edildi)."
+  "x": "Haber ve denemelerde düz biçem kullanılır: \"です\" yerine \"だ\" ya da \"である\", \"ました\" yerine düz geçmiş. Cümlecikler te biçimiyle değil fiil gövdesiyle zincirlenir: \"会見を開き、辞任を表明した\" (basın toplantısı düzenleyip istifasını açıkladı). Kalıp ifadeler: \"とみられる\" (sanılıyor), \"を受け\" (...in üzerine), \"見通しだ\" (bekleniyor). \"首相は来月、海外を訪問する予定である\" (Başbakan gelecek ay yurt dışına gitmeyi planlıyor). Öğrenciler çoğunlukla \"です\" ya da te biçimini korur, bu da yazı değil konuşma gibi duyulur.",
+  "mw": [
+   "Haber biçeminde te biçimi \"開いて\" konuşma gibi duyulur; yazılı bağ gövde \"開き\"tir.",
+   "Nazik \"みられます\" haber yazısında yersizdir; düz \"みられる\" kullanın.",
+   "\"影響を受け\" nesne eki \"を\" ister; \"で\" burada \"受ける\" fiiliyle birleşemez."
+  ],
+  "ow": {
+   "ある": "\"見通しある\" burada dilbilgisine uymaz; isim \"見通し\" yalın \"ある\" değil \"だ\" ya da \"である\" alır.",
+   "います": "\"います\" naziktir ve konuşma dilindedir, \"見通し\"e eklenmez; haber yazısı düz \"だ\" ile biter.",
+   "が": "\"影響が受け\" yanlıştır: \"受ける\" bu sabit kalıpta \"が\" değil nesne eki \"を\" alır.",
+   "する": "\"見通しする\" bir kalıp değildir; \"見通し\" bir isimdir ve beklendiğini söylemek için \"だ\" ya da \"である\" ile kullanılır.",
+   "で": "\"影響で受け\" yanlıştır, çünkü \"受ける\" nesnesinin \"を\" ile işaretlenmesini ister; \"で\" neden ya da yer belirtir.",
+   "に": "\"影響に受け\" yanlıştır; \"受ける\" \"影響\"i \"に\" edatıyla değil \"を\" ile nesne olarak alır.",
+   "みさせた": "\"みさせた\" ettirgen geçmiştir, birinin başkasına baktırdığı anlamına gelir; 'sanılıyor' edilgen anlamını veremez.",
+   "みさせる": "\"みさせる\" ettirgendir, 'birine izlettirmek'; cümle 'sanılıyor' için edilgen \"みられる\" ister.",
+   "みたがる": "\"みたがる\" üçüncü bir kişinin bir şeyi görmek istediği anlamına gelir; haberde varsayılan bir nedeni anlatamaz.",
+   "入": "\"打ち入れ\" sabit ifade değildir; yeni bir politikayı ortaya koymak anlamı \"打ち出す\" bileşiğindedir.",
+   "切": "\"打ち切\" \"打ち切る\"u (sona erdirmek) verir, bu da yeni bir politika açıklamakla çelişir.",
+   "折って": "\"折って\" katlamak ya da kırmak demektir; polis bir adamı arıyor, bu da \"追って\" (peşine düşmek) ister.",
+   "織って": "\"織って\" kumaş dokumak demektir; polisin \"追って\" ile izlediği bir adamın nerede olduğuyla anlamsızdır.",
+   "負って": "\"負って\" taşımak ya da yüklenmek demektir; birinin nerede olduğu \"追う\" ile izlenir, bu yüzden \"負って\" uymaz.",
+   "込": "\"打ち込\" \"打ち込む\"u (çakmak ya da kendini adamak) gösterir, yeni bir politika ortaya koymayı değil.",
+   "開か": "\"開か\" olumsuz gövdedir, bu yüzden cümlecikleri bağlayamaz; yazılı bağ gövde \"開き\" ister.",
+   "開く": "\"開く\" sözlük biçimidir; cümleciği bitirir, bu yüzden \"、\" sonrasındaki ikinci fiil bağlanamaz; \"開き\" kullanın.",
+   "開こ": "\"開こ\" \"開こう\" gibi istek gövdesidir; iki cümleciği bağlayamaz, bu da \"開き\" gövdesini ister."
+  }
  }
 }
