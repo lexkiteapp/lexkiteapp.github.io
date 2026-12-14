@@ -22,7 +22,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
   for (const phase of ['truoc', 'sau']) {
     const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme: scheme, serviceWorkers: 'block',
       ...(phase === 'sau' ? { recordVideo: { dir: `${OUT}/rec-${tag}`, size: { width: 390, height: 844 } } } : {}) });
-    await ctx.addInitScript(([w, d, ph]) => { try { localStorage.setItem('lk.ux1', '1'); localStorage.setItem('lk.ret', '1'); localStorage.setItem('lk.tphoto', '1'); localStorage.setItem('lk.tmotion', '1'); localStorage.setItem('lk.tpw', w); if (ph === 'truoc') localStorage.setItem('lk.thello', d); else localStorage.removeItem('lk.thello'); } catch (e) { /* */ } }, [who, day, phase]);
+    await ctx.addInitScript(([w, d, ph]) => { try { localStorage.setItem('lk.ux1', '1'); localStorage.setItem('lk.ret', '1'); localStorage.setItem('lk.tphoto', '1'); localStorage.setItem('lk.tmotion', '1'); localStorage.setItem('lk.tpw', w); localStorage.setItem('lk.lsn.path', '4'); if (ph === 'truoc') localStorage.setItem('lk.thello', d); else localStorage.removeItem('lk.thello'); } catch (e) { /* */ } }, [who, day, phase]);
     await ctx.addInitScript(probe); await serve(ctx, ROOT);
     const page = await ctx.newPage(), reqs = [];
     page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`)); page.on('requestfinished', async r => { if (/hello-today/.test(r.url())) { let sz = 0; try { sz = (await r.sizes()).responseBodySize; } catch (e) { /* */ } reqs.push([r.url().split('/').pop(), sz]); } });
