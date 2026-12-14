@@ -65,20 +65,23 @@ jobs:
         dev: [m390, desktop]
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: gen-if-needed (luật 18, gọi thẳng script)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/ci/regen-generated.mjs --needed
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - name: Build dist
         run: |
           npm ci --no-audit --no-fund
           bash scripts/build-web.sh >build.log 2>&1 || { grep -v -E 'WARNING|│|╵|original key' build.log | tail -40; exit 1; }  # lỗi build hiện đuôi log (không nuốt vào /dev/null)
-      - uses: ./.github/actions/playwright-cache
+      - uses: $/.github/actions/playwright-cache
         with: { browsers: '--with-deps chromium' }
       - name: Cài Playwright
         timeout-minutes: 14
-        run: |
-          npm i --no-save --no-audit --no-fund playwright@1.50.1
-          bash scripts/ci/pw-install.sh --with-deps chromium
-      - uses: ./.github/actions/apt
+        run: bash scripts/ci/pw-shots-setup.sh
+      - uses: $/.github/actions/apt
         with: { packages: fonts-noto-color-emoji fonts-noto-core }
       - name: Chặn lexkite.com (0 lượt chạm prod)
         run: echo "127.0.0.1 lexkite.com www.lexkite.com audio.lexkite.com media.lexkite.com" | sudo tee -a /etc/hosts >/dev/null
