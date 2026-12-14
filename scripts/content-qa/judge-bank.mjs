@@ -58,7 +58,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const audioOnly = items.length - items.filter(textual).length;
   console.log(`kho ${items.length} câu · chữ chấm được ${items.length - audioOnly} · thiếu chữ (cần ASR) ${audioOnly} · mẫu ${mine.length}`);
   if (A.includes('--dry')) process.exit(0);
-  const AI = createPool({ budget: { lexai: 0, cf2: 0 }, prompt: req => ({ sys: JUDGE_SYS(RUBRIC), user: JSON.stringify(req.items), temp: 0.1 }) });
+  const AI = createPool({ prompt: req => ({ sys: JUDGE_SYS(RUBRIC), user: JSON.stringify(req.items), temp: 0.1 }) });
   const bi = A.indexOf('--budget-min'), deadline = Date.now() + (bi >= 0 ? +A[bi + 1] : 45) * 60000;
   const R = await judge(mine, AI, console.log, { deadline }); R.needAsr = audioOnly;
   fs.mkdirSync('reports', { recursive: true }); fs.writeFileSync('reports/bank-judge.json', JSON.stringify(R, null, 1));

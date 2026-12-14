@@ -66,9 +66,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Lô ${{ matrix.area }}/${{ matrix.kind }} s${{ matrix.shard }}
-        env:  # ai-pool: gem (GEMINI_POOL) → groq (GROQ_POOL) → GrabCast; cf2 = 0 neuron (kho CF để cho ảnh)
+        env:  # ai-pool: cf2 (Workers AI kho CF_POOL, trần AI_POOL_CF2_NEURONS) → gc-cf (GrabCast, khi AI_POOL_CF_TEXT=1)
           LX_IN1: ${{ inputs.n || '25' }}
-          GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
           GRABCAST_AI_KEY: ${{ secrets.GRABCAST_AI_KEY }}
           AI_POOL_GC_MAX: '200'
           CF_POOL: ${{ secrets.CF_POOL }}

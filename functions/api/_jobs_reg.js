@@ -31,10 +31,6 @@ export const REG = {
    "label": "YouTube API",
    "exclusive": true
   },
-  "gemini": {
-   "label": "Gemini (miễn phí)",
-   "exclusive": true
-  },
   "workers_ai": {
    "label": "Workers AI tài khoản CHÍNH (neuron) – dành cho AI người dùng; việc nền mặc định 0 neuron (reservations)",
    "exclusive": true
@@ -145,7 +141,6 @@ export const REG = {
    ],
    "priority": "publishing",
    "resources": [
-    "gemini",
     "gh_minutes"
    ],
    "minutes": 30,
@@ -460,14 +455,11 @@ export const REG = {
    ],
    "priority": "render",
    "resources": [
-    "gemini",
+    "cf_pool",
     "gh_minutes"
    ],
    "minutes": 40,
-   "est": {
-    "gemini_calls": 0,
-    "groq_calls": 300
-   },
+   "est": {},
    "lease": false
   },
   {
@@ -658,13 +650,11 @@ export const REG = {
    ],
    "priority": "render",
    "resources": [
-    "gemini",
     "grabcast_ai",
     "gh_minutes"
    ],
    "minutes": 40,
    "est": {
-    "gemini_calls": 250,
     "grabcast_text": 200
    },
    "lease": false
@@ -744,7 +734,6 @@ export const REG = {
    ],
    "priority": "render",
    "resources": [
-    "gemini",
     "gh_minutes"
    ],
    "minutes": 90,
@@ -773,7 +762,6 @@ export const REG = {
    ],
    "priority": "render",
    "resources": [
-    "gemini",
     "gh_minutes"
    ],
    "minutes": 60,
@@ -1047,8 +1035,7 @@ export const REG = {
    ],
    "priority": "render",
    "resources": [
-    "gh_minutes",
-    "gemini"
+    "gh_minutes"
    ],
    "minutes": 45,
    "est": {},
@@ -1159,13 +1146,11 @@ export const REG = {
    "resources": [
     "gh_minutes",
     "workers_ai_b",
-    "gemini",
     "drive_pool"
    ],
    "minutes": 150,
    "est": {
     "clips": 6,
-    "gemini_calls": 12,
     "drive_calls": 60,
     "workers_ai_b_neurons": 3000
    },
@@ -1239,32 +1224,14 @@ export const REG = {
    ],
    "priority": "reports",
    "resources": [
-    "gemini",
+    "cf_pool",
     "gh_minutes"
    ],
    "minutes": 15,
-   "est": {
-    "gemini_calls": 90,
-    "groq_calls": 600
-   },
+   "est": {},
    "lease": false,
    "paused": false,
-   "_note": "03/11: cổng chất lượng AI người dùng (docs/AI-CHAIN.md §4) – ~20 bài IELTS + ~20 lượt roleplay × mỗi model Gemini/Groq/Llama, giám khảo khác họ; gọi thẳng nhà cung cấp bằng GEMINI_POOL/GROQ_POOL/CF_POOL (≈ 250 lượt/ngày, không chạm API của site)."
-  },
-  {
-   "id": "ai-keys-sync",
-   "workflow": "ai-keys-sync.yml",
-   "cron": [
-    "17 3 * * 1"
-   ],
-   "priority": "reports",
-   "resources": [
-    "gh_minutes"
-   ],
-   "minutes": 1,
-   "lease": false,
-   "paused": false,
-   "_note": "03/11: đồng bộ GEMINI_POOL/GROQ_POOL vào kho khóa mã hóa của site (/api/keysync, OIDC) – 2 lượt gọi API/tuần (docs/AI-CHAIN.md §3)."
+   "_note": "03/11 (14/12 Gemini/Groq bỏ): cổng chất lượng AI người dùng (docs/AI-CHAIN.md §4) – ~20 bài IELTS + ~20 lượt roleplay × mỗi model Workers AI, giám khảo khác họ (Workers AI); gọi thẳng nhà cung cấp bằng CF_POOL (không chạm API của site)."
   },
   {
    "id": "vocab-img-scene",
@@ -1274,6 +1241,7 @@ export const REG = {
    ],
    "priority": "bulk",
    "resources": [
+    "cf_pool",
     "grabcast_ai",
     "gh_minutes"
    ],
@@ -1284,9 +1252,7 @@ export const REG = {
     "shards_max": 10,
     "per_shard_images": "max_gc / shards",
     "judge": "local CPU (0 token)",
-    "grabcast_vision": 6000,
-    "gemini_calls": 3,
-    "groq_calls": 500
+    "grabcast_vision": 6000
    },
    "lease": true,
    "paused": false,
@@ -1529,8 +1495,7 @@ export const REG = {
    ],
    "minutes": 120,
    "est": {
-    "cf_pool_neurons": 600000,
-    "gemini_calls": 20
+    "cf_pool_neurons": 600000
    },
    "lease": true,
    "_note": "26/10: GrabCast hỏng → AI qua kho CF_POOL (ai-pool cf2 xoay ~120 tài khoản, 4006/429 → tài khoản kế; JSON bị cắt → chia đôi lô). Trần 600k neuron/lượt ≈ 50 % kho, chạy 00:12 UTC ngay sau giờ đặt lại neuron, trước lượt ảnh 01:40 (ảnh 8 lượt/ngày vắt kho). Kho Gemini rỗng → bỏ Gemini (calls 0) → chỉ cf_pool + gh_minutes, chạy được cả khi điều phối sập (d1-quota). 27/10: kho CF có vẻ tính theo cửa sổ 24 giờ trượt → lịch mỗi 3 giờ (kho cạn → dừng ~40 s); pilot theo lịch bỏ qua khi lô pilot hôm nay đã có."
@@ -1543,6 +1508,7 @@ export const REG = {
    ],
    "priority": "render",
    "resources": [
+    "cf_pool",
     "gh_minutes",
     "grabcast_ai",
     "drive_pool"
@@ -1675,13 +1641,12 @@ export const REG = {
    ],
    "priority": "render",
    "resources": [
-    "gemini",
+    "cf_pool",
     "grabcast_ai",
     "gh_minutes"
    ],
    "minutes": 90,
    "est": {
-    "gemini_calls": 280,
     "grabcast_text": 300
    },
    "lease": false

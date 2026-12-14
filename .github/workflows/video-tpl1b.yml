@@ -1,5 +1,5 @@
 # video-tpl1b: gold scripts → template-1b shorts in batches (docs/VIDEO-TEMPLATES.md §9). 0 credits (Kokoro + Rhubarb + numpy renderer + Groq judge).
-# plan (Groq hook-truth judge + matrix ≤ 10 jobs) → render (voice → render → qc_tpl → rubric ≥ 90; ONE automatic fix + re-render on reject)
+# plan (hook-truth judge + matrix ≤ 10 jobs) → render (voice → render → qc_tpl → rubric ≥ 90; ONE automatic fix + re-render on reject)
 # → store (batch host-scale gate → lexkite-shorts + Drive pool → Admin › Video "Chờ duyệt", queue ready; contact sheet + report + 3 samples artifact).
 # NEVER publishes: YouTube/social stay a manual/admin action until the owner approves the first batch (approval gate, METHODS §7).
 # Registered in infra/jobs.json as paused (dispatch only, lease --force in the store job – the only Drive/shared-resource step; plan = Groq judge
@@ -32,8 +32,13 @@ jobs:
           case "$B$IDS" in *[!a-z0-9_,]*) echo "::error::bad input"; exit 1;; esac
           python3 -c "import json,os;p=json.load(open('$TD/plan.json'));ids=[i for i in os.environ['IDS'].split(',') if i] or [x['id'] for x in p['items'] if str(x['batch'])==os.environ['B']];print(','.join(ids))" > /tmp/ids
           [ -s /tmp/ids ] || { echo "::error::empty batch"; exit 1; }; echo "IDS=$(cat /tmp/ids)" >> "$GITHUB_ENV"
-      - name: Hook truth – Groq judge (strong hook only for real errors; soft rewrite; reject wrong corrections)
-        env: { GRABCAST_AI_KEY: '${{ secrets.GRABCAST_AI_KEY }}' }
+      - name: Hook truth – Workers AI judge (strong hook only for real errors; soft rewrite; reject wrong corrections)
+        env:   # ai-pool: cf2 = Workers AI kho CF_POOL (14/12/2026: Gemini + Groq bỏ hẳn); GrabCast gc-cf chỉ khi AI_POOL_CF_TEXT=1
+          GRABCAST_AI_KEY: ${{ secrets.GRABCAST_AI_KEY }}
+          CF_POOL: ${{ secrets.CF_POOL }}
+          CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}
+          VIMG_POOL_SKIP: '0'
+          AI_POOL_CF2_NEURONS: '60000'
         run: node scripts/video/tpl/hook-judge.mjs --ids "$IDS"
       - name: Keep verdicts on main (idempotent re-runs)
         run: |

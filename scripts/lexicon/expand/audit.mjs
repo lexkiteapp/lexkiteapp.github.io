@@ -29,9 +29,9 @@ const V = {}, chunks = (a, n) => Array.from({ length: Math.ceil(a.length / n) },
 const verdict = (o, k) => { const v = o && o[k]; if (!v || typeof v !== 'object') return null; return v.ok === false || v.ok === 'false' ? { bad: [].concat(v.bad || 'lỗi') } : v.ok === true || v.ok === 'true' ? { bad: [] } : null; };
 for (const ch of chunks(S, 5)) {
   const req = { mode: 'lxaudit', items: ch.map(forAudit) };
-  const a = await AI.judge(req, { chain: ['gem', 'cf2'] });
-  const b = a && await AI.judge(req, { chain: ['gem', 'cf2'], exclude: [a.fam], excludeModels: [a.model] });
-  const c = b && await AI.judge(req, { chain: ['cf2', 'gem'], slot: 'C', exclude: [a.fam, b.fam], excludeModels: [a.model, b.model] });
+  const a = await AI.judge(req, { chain: ['cf2'] });
+  const b = a && await AI.judge(req, { chain: ['cf2'], exclude: [a.fam], excludeModels: [a.model] });
+  const c = b && await AI.judge(req, { chain: ['cf2'], slot: 'C', exclude: [a.fam, b.fam], excludeModels: [a.model, b.model] });
   for (const k of ch) { const vs = [a, b, c].map(j => j && verdict(j.out, k)); if (vs.every(Boolean)) V[k] = { vs, by: [a.model, b.model, c.model] }; }
 }
 const miss = S.filter(k => !V[k]);
