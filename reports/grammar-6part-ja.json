@@ -1,13 +1,13 @@
 {
  "tl": "ja",
  "points": 302,
- "migrated": 130,
- "passing": 130,
- "notMigrated": 172,
+ "migrated": 160,
+ "passing": 160,
+ "notMigrated": 142,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ja mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 130,
+  "ofMigrated": 160,
   "typesAvailable": [
    "cloze"
   ]
@@ -142,7 +142,37 @@
   "tame-reason",
   "you-da-resemble",
   "rashii-hearsay",
-  "sou-da-hearsay"
+  "sou-da-hearsay",
+  "sou-da-look",
+  "mitai-example",
+  "hazu-wake",
+  "noni-concession",
+  "node-reason-written",
+  "te-form-reason",
+  "nagara-concession",
+  "te-iku-kuru",
+  "te-aru",
+  "te-iru-completed",
+  "bakari-recent",
+  "tokoro-aspect",
+  "ta-bakari-te-bakari",
+  "dake-nomi-sae",
+  "hodo-kurai",
+  "kurai-approximate",
+  "koso-emphasis",
+  "toshite",
+  "ni-tsuite",
+  "ni-yotte",
+  "ni-taishite",
+  "no-tame-ni",
+  "ni-kanshite",
+  "noni-purpose",
+  "koto-ni-suru",
+  "you-ni-suru",
+  "beki-should",
+  "wake-ni-wa-ikanai",
+  "tsumori-vs-yotei",
+  "nakereba-ikenai"
  ],
  "errors": 0
 }
