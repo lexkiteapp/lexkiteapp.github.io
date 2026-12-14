@@ -1,6 +1,6 @@
 # Nạp bản thu Muse (docs/MUSE.md; CI – audio-v3.yml publish khi có muse_branch; lô CSV: scripts/muse/batches.mjs).
 # HỒ SƠ NGƯỜI (không dùng UTMOS – thước TTS): cắt lặng mép → nén nhẹ → −16 LUFS ±0,6 (CÙNG hàm av3lib.encode) → mp3 mono 24 kHz 64 kbps `<khóa>-s3.mp3`
-# → cổng từng clip (av3lib.gate human=True): WER ≤ 10 % (giữ hard), độ to sau chuẩn hoá, clipping, nhiễu nền SNR, độ dài, lặng mép/giữa câu, tốc độ.
+# → cổng từng clip (av3lib.gate human=True + noise.py): WER ≤ 10 % (giữ hard), độ to sau chuẩn hoá, clipping, nhiễu nền (SNR ≥ 25 dB, noise.py), độ dài, lặng mép/giữa câu, tốc độ.
 # WER trượt → ASR thứ hai (medium.en) + so dạng nói: đồng ý với câu chữ → qua kèm lý do (muse-report.json `asr2`); đọc sai/đánh vần → KHÔNG qua, vào danh sách thu lại (`rerecord`).
 # Kết quả: res-muse.json (ok|mos|wer|M | fail:…) – tầng 'M' không tính vào cổng TB-lô TTS (merge.mjs). Trượt → không xuất bản (app giữ giọng cũ).
 #   python3 scripts/muse/ingest.py --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res .media-out/.v3/res-muse.json
@@ -12,6 +12,7 @@ ap = argparse.ArgumentParser(); [ap.add_argument('--' + k, required=True) for k 
 from prosody import normalize, spoken
 from asr_lib import hear
 from av3lib import gate, _wer, encode, pcm16, WER_MAX
+from noise import noise_snr, SNR_MIN
 COMP = 'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=1'   # nén nhẹ: đỉnh người thu cao hơn TTS → đạt −16 LUFS mà không kẹp mạnh
 TRIM = 'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,areverse,' + COMP
 def load(f):
@@ -32,6 +33,8 @@ for it in json.load(open(a.plan)):
     if not os.path.exists(src): print('thiếu', it['file']); continue
     ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(it['text']); t = normalize(txt); alt = re.sub(r'(?<=[A-Za-z])-(?=[A-Za-z])', '', it['text']).lower() if re.fullmatch(r"[A-Za-z]+(?:-[A-Za-z]+)+", it['text'].strip()) else None   # chữ ghi theo âm tiết (BI-cy-cle): người thu đọc TỪ → so với từ ghép lại (bicycle)
     try:
+        raw16 = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', src, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-']), np.float32); snr = noise_snr(raw16)   # nền đo trên bản GỐC (chưa cắt lặng)
+        if snr is not None and snr < SNR_MIN: raise ValueError(f'nhiễu nền SNR {snr:.0f} dB')
         pcm = load(src)
         if not len(pcm): raise ValueError('im lặng sau khi cắt')
         if not encode(pcm, dst): raise ValueError('độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP')

@@ -130,6 +130,10 @@ jobs:
         run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
+      - name: Muse – tự kiểm chỉ số nhiễu nền (tín hiệu tổng hợp)
+        if: github.event.inputs.muse_branch != ''
+        timeout-minutes: 2
+        run: python3 scripts/audio-v3/noise.py --selftest
       - name: Muse – nạp (cắt lặng · −16 LUFS · cổng chất lượng)
         if: github.event.inputs.muse_branch != ''
         timeout-minutes: 45
