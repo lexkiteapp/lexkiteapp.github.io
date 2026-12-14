@@ -14,15 +14,62 @@
  },
  "desu-negative": {
   "t": "ではありません / じゃないです: bukan",
-  "x": "Untuk mengatakan 'bukan', ubah です menjadi \"ではありません\" (sopan, agak formal) atau \"じゃないです\" (santai, lisan): \"これはペンではありません\" (Ini bukan pulpen). Keduanya sama artinya. Dalam tulisan dan ucapan formal gunakan ではありません. Contoh: \"学生じゃないです\", \"医者ではありません\"."
+  "x": "Untuk mengatakan 'bukan', ganti です dengan \"ではありません\" (sopan, agak formal) atau \"じゃないです\" (santai, lisan). Nomina tetap sama dan は masih menandai topik: \"これはペンではありません\" (Ini bukan pulpen), \"学生じゃないです\" (Saya bukan pelajar). Keduanya sopan dan bermakna sama, tetapi dalam tulisan dan ucapan formal pilih ではありません. ありません adalah bentuk negatif sopan dari あります, jadi dapat mengakhiri kalimat sendiri. Kesalahan umum: membuang では (hanya 'ペンありません') atau menambah です setelah ありません. Bandingkan: \"医者です\" (adalah dokter) dan \"医者ではありません\" (bukan dokter). Lampau: ではありませんでした.",
+  "mw": [
+   "Partikel では harus tepat setelah nomina; tanpanya ありません menggantung dan kalimat tidak lengkap.",
+   "ありません sudah negatif sopan, jadi menambah です setelahnya berlebihan dan salah; kalimat berakhir di situ.",
+   "ない tidak memakai ます, dan ではないます bukan kata; pakai ではありません atau じゃないです."
+  ],
+  "ow": {
+   "ありません": "Dalam pola じゃ___です, ありません sudah akhiran sopan yang lengkap, sehingga bertabrakan dengan です dan menghasilkan じゃありませんです yang salah.",
+   "いません": "いません adalah negatif います untuk keberadaan makhluk hidup; tidak dapat menegasikan nomina seperti 病院 atau 犬, jadi tidak cocok di sini.",
+   "しません": "しません berarti 'tidak melakukan' dan milik verba する; setelah では tidak dapat menyatakan bahwa sebuah bangunan bukan rumah sakit.",
+   "ではありました": "Ini bukan bentuk yang nyata; ありました adalah lampau あります dan tidak dapat mengikuti では untuk membentuk negatif lampau, sedangkan kalimat membahas saat ini.",
+   "ではありますか": "Ini mengubah kalimat menjadi pertanyaan 'apakah ...?', padahal konteksnya pernyataan fakta, 'saya bukan guru lagi', jadi pertanyaan salah.",
+   "ではありませんでした": "Ini negatif lampau 'bukan (dulu)'; kalimat mengatakan 'sekarang' (今は), sehingga dibutuhkan ではありません bentuk kini, bukan lampau.",
+   "と": "と berarti 'dan' atau 'dengan'; tidak dapat menghubungkan nomina dengan ありません, sehingga '犬と ありません' tidak bermakna di tempat yang butuh では.",
+   "なく": "なく adalah bentuk adverbia dari ない dan butuh verba atau て sesudahnya; じゃなく です tidak gramatikal, dan kalimat butuh ない biasa sebelum です.",
+   "に": "に menandai tempat, waktu atau sasaran; tidak dapat menegasikan nomina, sehingga 犬にありません berarti semacam 'tidak ada pada anjing' dan salah.",
+   "へ": "へ menandai arah gerakan; tidak dapat membentuk 'bukan' dengan nomina, sehingga 休みへありません bukan kalimat yang sah.",
+   "ません": "ません hanya akhiran verba dan tidak dapat menempel pada partikel では; ではません bukan kata, jadi dibutuhkan ありません.",
+   "を": "を menandai objek langsung verba; di sini tidak ada objek, dan 犬をありません bukan cara yang sah untuk mengatakan 'bukan anjing'."
+  }
  },
  "desu-past": {
   "t": "でした: adalah (lampau)",
-  "x": "Bentuk lampau sopan dari です adalah \"でした\": \"昨日は休みでした\" (Kemarin hari libur). Bentuk negatif lampaunya \"ではありませんでした\" atau \"じゃなかったです\". Dipakai untuk orang, tempat, dan hari yang sekarang tidak demikian lagi. Contoh: \"雨でした\", \"先生ではありませんでした\"."
+  "x": "Lampau sopan dari です adalah \"でした\", berarti 'adalah/telah' untuk orang, tempat, hari, dan cuaca: \"昨日は休みでした\" (Kemarin libur). Cukup ganti です dengan でした dan biarkan nomina. Negatif lampau adalah \"ではありませんでした\" atau yang santai \"じゃなかったです\": \"先生ではありませんでした\" (dulu bukan guru). Pelajar sering menempelkan ました pada nomina, padahal ました hanya untuk verba, dan ですた bukan kata. Jangan campur ありません kini dengan lampau; penanda lampau でした harus di akhir. Bandingkan \"学生です\" (adalah pelajar) dan \"学生でした\" (dulu pelajar). Kata waktu seperti 昨日 dan 去年 biasanya menandai bentuk ini.",
+  "mw": [
+   "ました adalah lampau verba; nomina seperti 雨 memakai でした untuk 'adalah', jadi lampau sopan nomina tidak pernah 雨ました.",
+   "Lampau です adalah でした satu kesatuan; ですた bukan kata, jadi です harus berubah seluruhnya menjadi でした.",
+   "ないでした bukan bentuk yang sah; negatif lampau sopan adalah ではありませんでした, dengan penanda lampau di ujung."
+  ],
+  "ow": {
+   "ありませんです": "ありません sudah mengakhiri kalimat negatif sopan, dan menambah です salah; kalimat juga tidak punya penanda lampau, sehingga tidak berarti 'dulu bukan'.",
+   "いませんでした": "いませんでした adalah negatif lampau います untuk keberadaan makhluk hidup; tidak dapat menegasikan 日曜日, jadi setelah では itu kata yang salah.",
+   "が": "が menandai subjek, dan ありませんでした butuh では sebelumnya; 簡単がありませんでした berarti semacam 'tidak ada kemudahan', bukan makna yang dimaksud.",
+   "で": "で saja menandai tempat atau sarana; negatif lampau butuh pasangan では sebelum ありませんでした, sehingga 簡単でありませんでした tidak wajar di sini.",
+   "です": "です adalah kala kini; kalimat ini membahas kemarin, tahun lalu atau masa kecil, sehingga dibutuhkan bentuk lampau でした, bukan です.",
+   "ないでした": "ないでした mencampur negatif biasa dengan lampau sopan dan bukan bentuk yang sah; negatif lampau sopan yang benar adalah ありませんでした.",
+   "ました": "ました adalah akhiran lampau verba; nomina seperti 雨 atau カレー tidak dapat memakainya, 雨ました tidak gramatikal dan でした yang dibutuhkan.",
+   "ます": "ます adalah akhiran sopan kini atau mendatang untuk verba; tidak dapat mengikuti nomina, dan kalimat ini toh membahas masa lalu.",
+   "ません": "ません adalah negatif kini verba; tidak dapat mengikuti nomina seperti カレー, dan tidak menandai lampau yang dibutuhkan kalimat ini.",
+   "を": "を menandai objek langsung verba; 簡単を ありませんでした tidak punya verba yang menerima objek, sehingga tidak dapat membentuk 'dulu tidak mudah'."
+  }
  },
  "ka-question": {
   "t": "か: pertanyaan ya/tidak",
-  "x": "Tambahkan \"か\" di akhir kalimat sopan untuk membuat pertanyaan ya/tidak; urutan kata tidak berubah dan nada biasanya naik. \"あなたは先生ですか\" artinya 'Apakah Anda guru?'. Jawab dengan \"はい\" (ya) atau \"いいえ\" (tidak). Contoh: \"学生ですか\", \"お元気ですか\"."
+  "x": "Tambahkan \"か\" di akhir kalimat sopan untuk membuat pertanyaan; urutan kata tidak berubah dan nada biasanya naik. \"あなたは先生ですか\" berarti 'Apakah Anda guru?'. か yang sama mengikuti kata tanya seperti どこ, いつ, 何 dan だれ: \"これはいくらですか\" (Berapa harganya?). Untuk pertanyaan ya/tidak, jawab dengan \"はい\" (ya) atau \"いいえ\" (tidak). Jangan tertukar dengan partikel が, に atau を, yang tampilannya berbeda dan fungsinya lain. Kesalahan umum adalah mengetik が untuk か, sehingga pertanyaan menjadi pernyataan. Bandingkan \"学生です\" (adalah pelajar) dan \"学生ですか\" (apakah dia pelajar?).",
+  "mw": [
+   "が menandai subjek, bukan pertanyaan; di akhir kalimat sopan penanda tanya adalah か.",
+   "に menandai tempat atau waktu dan tidak dapat mengakhiri kalimat; untuk bertanya, taruh か setelah です atau ます.",
+   "を menandai objek langsung setelah nomina; tidak dapat berada sebelum です, dan どこ sudah melengkapi kalimat sebelum か."
+  ],
+  "ow": {
+   "が": "が menandai subjek dan bukan penanda tanya akhir kalimat; mengakhiri kalimat ini dengan が terdengar seperti klausa menggantung, bukan pertanyaan.",
+   "で": "で menandai tempat atau sarana di tengah kalimat; tidak dapat mengakhiri pertanyaan sopan, sehingga どこです で bukan cara sah untuk menanyakan 'di mana?'.",
+   "に": "に menandai tempat, waktu atau sasaran di tengah kalimat; tidak dapat menutup kalimat sopan, sehingga tidak dapat menanyakan siapa, kapan atau jam berapa di sini.",
+   "を": "を menandai objek verba dan tidak dapat mengakhiri kalimat; setelah です atau ます ia tidak bermakna, sehingga penanda tanya か diperlukan."
+  }
  },
  "wa-topic": {
   "t": "は: penanda topik",
@@ -55,7 +102,19 @@
  },
  "no-possessive": {
   "t": "の: kepemilikan dan atribut",
-  "x": "\"の\" menghubungkan dua kata benda, seperti 'milik' atau 'dari': \"私の本\" (buku saya), \"日本語の先生\" (guru bahasa Jepang). Pemilik atau kategori ada di depan, kata benda utama di belakang. Kata benda terakhir boleh dihilangkan bila sudah jelas: \"これは私のです\". Contoh: \"田中さんの傘\", \"英語の辞書\"."
+  "x": "\"の\" menghubungkan dua nomina, mirip 's atau 'of' dalam bahasa Inggris: \"私の本\" (buku saya), \"日本語の先生\" (guru bahasa Jepang). Pemilik atau kategori ditaruh dahulu dan nomina utama terakhir, sehingga urutannya kebalikan dari 'buku milik saya'. Nomina pertama bisa orang, tempat atau mata pelajaran: \"田中さんの車\" (mobil Pak Tanaka), \"大学の図書館\" (perpustakaan universitas). Bila konteks jelas, nomina akhir dapat dihilangkan: \"これは私のです\" (Ini punya saya). Kesalahan pelajar adalah menaruh が, を atau に di antara dua nomina; hanya の yang menghubungkan nomina dengan nomina.",
+  "mw": [
+   "Nomina dihubungkan dengan の, bukan penanda subjek seperti が; が akan menjadikan nomina pertama subjek klausa baru.",
+   "を menandai objek verba, sehingga tidak dapat menghubungkan pemilik dengan miliknya; pakai の di antara dua nomina.",
+   "に menandai waktu, tempat atau arah, bukan kategori; mata pelajaran atau pekerjaan dihubungkan ke nomina dengan の."
+  ],
+  "ow": {
+   "が": "が menandai subjek verba atau kata sifat; dalam kalimat isian ini ia akan menghubungkan dua nomina seperti 私 dan 本, yang tidak gramatikal, sehingga の dibutuhkan.",
+   "で": "で menandai tempat tindakan atau sarana; tidak dapat menghubungkan pemilik dengan benda, sehingga 私で本 atau 母で眼鏡 tidak bermakna di sini.",
+   "に": "に menandai waktu, tujuan atau tempat keberadaan; di antara dua nomina seperti 大学 dan 図書館 ia tidak menyatakan kepemilikan atau jenis.",
+   "へ": "へ menandai arah gerakan dan butuh verba gerak; kalimat ini tidak ada gerakan, sehingga tidak dapat menghubungkan nomina.",
+   "を": "を menandai objek langsung verba; dalam kalimat ini kekosongan berada di antara dua nomina, sehingga を akan keliru menjadikan nomina pertama objek."
+  }
  },
  "ga-subject": {
   "t": "が: subjek, kesukaan, dan kemampuan",
@@ -88,7 +147,18 @@
  },
  "ni-time": {
   "t": "に: titik waktu",
-  "x": "\"に\" menandai titik waktu yang tepat: \"七時に起きます\" (Saya bangun jam tujuh), \"月曜日に会います\". Kata seperti 今日, 明日, 毎日, dan 今 tidak memakai に. Untuk rentang waktu pakai から dan まで. Contoh: \"八時に寝ます\", \"日曜日に行きます\"."
+  "x": "\"に\" menandai titik waktu yang tepat saat sesuatu terjadi: jam, hari dalam seminggu atau tanggal. \"七時に起きます\" (Saya bangun jam tujuh), \"日曜日に友達に会います\" (Hari Minggu saya bertemu teman), \"四月三日に来ました\" (Saya datang tanggal tiga April). Taruh kata waktu sebelum verba dan tempelkan に tepat sesudahnya. Kata waktu relatif seperti 今日, 明日, 毎日, 今 dan 去年 tidak memakai に: \"明日行きます\" (Besok saya pergi). Untuk rentang waktu pakai から dan まで. Kesalahan umum adalah memakai を atau で setelah kata waktu; hanya に yang menandai titik waktu.",
+  "mw": [
+   "Memakai を setelah kata waktu salah; を menandai objek verba, sedangkan titik waktu butuh に.",
+   "で menandai tempat tindakan atau sarana, sehingga tidak dapat menandai kapan sesuatu terjadi; pakai に setelah hari atau jam.",
+   "Kata waktu relatif seperti 今日, 明日 dan 毎日 tidak memakai に; menambahkannya terdengar tidak wajar, jadi hilangkan."
+  ],
+  "ow": {
+   "が": "が menandai subjek; setelah kata waktu seperti 七時 atau 日曜日 ia akan menjadikan waktu itu subjek, tetapi kalimat ini menyatakan kapan seseorang bertindak, sehingga に dibutuhkan.",
+   "で": "で menandai tempat tindakan atau sarana; tidak pernah menandai waktu seperti 七時 atau 土曜日, sehingga tidak dapat menyatakan kapan tindakan terjadi dalam kalimat ini.",
+   "へ": "へ menandai arah gerakan menuju tempat; jam atau tanggal bukan tujuan, sehingga tidak cocok setelah 十時 atau 四月三日.",
+   "を": "を menandai objek langsung; waktu seperti 九時半 atau 日曜日 bukan objek verba 起きる, 寝る atau 始まる, sehingga を tidak gramatikal di sini."
+  }
  },
  "ni-destination": {
   "t": "に / へ: tujuan",
@@ -118,31 +188,129 @@
  },
  "de-means": {
   "t": "で: sarana dan alat",
-  "x": "\"で\" juga menandai sarana, alat, atau bahan: \"バスで行きます\" (Saya pergi naik bus), \"はしで食べます\" (Saya makan dengan sumpit), \"日本語で話します\" (Saya berbicara dalam bahasa Jepang). Contoh: \"電車で来ました\", \"ペンで書きます\"."
+  "x": "\"で\" menandai sarana, alat atau bahan yang dipakai untuk melakukan sesuatu: \"バスで行きます\" (Saya pergi naik bus), \"はしで食べます\" (Saya makan dengan sumpit), \"日本語で話します\" (Saya berbicara dalam bahasa Jepang). Nomina sebelum で adalah yang dipakai, dan verba menyatakan apa yang dilakukan dengannya. Berlaku untuk kendaraan, alat makan, alat tulis, dan bahasa. Jangan tertukar dengan に yang menandai tujuan atau orang, atau を yang menandai objek tindakan. Kendaraan memakai で, tempat tujuan memakai へ atau に: \"タクシーで病院へ行きます\" (Saya pergi ke rumah sakit naik taksi).",
+  "mw": [
+   "を menandai objek yang dikenai tindakan; kendaraan atau alat yang dipakai memakai で, bukan を.",
+   "に menandai tujuan atau penerima, bukan alat; untuk 'dengan sumpit' pakai おはしで.",
+   "が menandai subjek, sehingga alat akan menjadi pelaku tindakan; alat memakai で."
+  ],
+  "ow": {
+   "が": "が menandai subjek; dalam kalimat ini pembicara atau anak yang bertindak, sehingga が setelah バス, おはし atau 鉛筆 akan keliru menjadikan alat sebagai pelaku.",
+   "に": "に menandai tujuan, penerima atau waktu; tidak berarti 'dengan' atau 'naik', sehingga tidak dapat menyatakan alat dalam おはしでご飯を食べます.",
+   "へ": "へ menandai arah gerakan; bus, pensil atau sendok bukan tujuan, sehingga tidak dapat menunjukkan sarana dalam kalimat ini.",
+   "を": "を menandai objek langsung; kalimat ini sudah punya objek seperti 名前 atau スープ, dan alat bukan yang dikenai tindakan, jadi を salah."
+  }
  },
  "to-with": {
   "t": "と: bersama, dan",
-  "x": "\"と\" berarti 'bersama' (orang) atau 'dan' (daftar lengkap): \"友達と映画を見ます\" (Saya menonton film bersama teman), \"犬と猫\" (anjing dan kucing). Contoh: \"家族と住んでいます\", \"母と買い物に行きます\"."
+  "x": "Partikel \"と\" punya dua tugas. Setelah orang berarti 'dengan' dan menandai rekan dalam suatu tindakan: \"友達と映画を見ます\" (Saya menonton film dengan teman). Di antara nomina berarti 'dan' dan memberi daftar lengkap: \"犬と猫\" (anjing dan kucing). Ia juga menandai pihak lain dalam tindakan timbal balik seperti けんかする atau 結婚する: \"兄とけんかしました\" (Saya bertengkar dengan kakak). Jangan pakai \"を\" atau \"が\" untuk teman bersama, dan jangan pakai \"と\" untuk menggabung verba atau kata sifat. Untuk daftar tak lengkap ('A, B dan seterusnya') pilih \"や\".",
+  "mw": [
+   "Teman bersama memakai と ('dengan'); を menandai yang dikenai tindakan, sehingga を kedua setelah orang tidak bermakna.",
+   "Untuk menggabung dua nomina menjadi daftar lengkap ('A dan B') pakai と; mengulang を setelah tiap nomina bukan cara sah untuk mendaftar.",
+   "Tindakan timbal balik seperti けんかする butuh と untuk pihak lain; が akan menjadikan kakak subjek, bukan lawannya."
+  ],
+  "ow": {
+   "が": "が menandai subjek, bukan teman bersama atau butir daftar, sehingga tidak dapat berarti 'dengan teman' atau 'roti dan telur' dalam kalimat ini.",
+   "で": "で menandai tempat atau sarana tindakan ('di', 'dengan alat'); tidak dapat menyatakan 'bersama orang' atau 'dan' di antara nomina dalam kalimat ini.",
+   "へ": "へ menandai arah ('menuju'); tidak ada kalimat di sini yang menggambarkan gerakan menuju orang atau daftar, sehingga tidak cocok.",
+   "を": "を menandai objek langsung verba; teman, kakak atau nomina kedua di sini adalah teman bersama atau butir daftar, sehingga を memberi makna yang salah."
+  }
  },
  "kara-made": {
   "t": "から / まで: dari dan sampai",
-  "x": "\"から\" berarti 'dari' dan \"まで\" berarti 'sampai' atau 'hingga', untuk waktu dan tempat: \"九時から五時まで働きます\" (Saya bekerja dari jam sembilan sampai lima), \"駅まで歩きます\". Contoh: \"家から学校まで\", \"月曜日から金曜日まで\"."
+  "x": "\"から\" menandai titik awal dan \"まで\" menandai titik akhir, dalam waktu atau tempat: \"九時から五時まで働きます\" (Saya bekerja dari jam sembilan sampai jam lima), \"家から学校まで歩きます\" (Saya berjalan dari rumah ke sekolah). Masing-masing juga dapat berdiri sendiri: \"駅まで行きます\" (Saya pergi sampai stasiun), \"三時からです\" (Mulai jam tiga). Letakkan tepat setelah nomina dan sebelum verba atau です. Kesalahan umum: memakai \"で\" atau \"に\" untuk awal atau akhir, atau menukar pasangannya. Perhatikan bahwa \"までに\" berarti 'paling lambat' pada tenggat, ide yang berbeda dari 'sampai'.",
+  "mw": [
+   "までに berarti 'paling lambat' pada tenggat dan tidak sama dengan まで; titik awal rentang ditandai から, bukan までに atau pasangan yang tertukar.",
+   "で menandai tempat tindakan atau sarana; tidak dapat menandai titik awal perjalanan kaki, yang butuh から.",
+   "Memakai から dua kali membuat rentang tanpa akhir; ujung rentang harus ditandai まで."
+  ],
+  "ow": {
+   "から": "から menandai titik awal, sehingga bila kalimat butuh ujung rentang (金曜日まで, 一時まで) ia memberi arah yang salah.",
+   "で": "で menandai tempat tindakan atau sarana; tidak dapat menandai awal atau akhir rentang waktu atau rute dalam kalimat ini.",
+   "に": "に menandai satu titik waktu atau tujuan; tidak menyatakan awal atau akhir rentang seperti 九時から atau 家まで di sini.",
+   "まで": "まで menandai titik akhir, sehingga bila kalimat butuh titik awal (九時から, 駅から, 家から) ia membalik maknanya.",
+   "を": "を menandai objek langsung; nomina di sini adalah waktu atau tempat yang memulai atau mengakhiri rentang, sehingga を tidak gramatikal dalam kalimat ini."
+  }
  },
  "ya-list": {
   "t": "や: menyebut contoh",
-  "x": "\"や\" menyebut beberapa contoh dari yang lebih banyak: \"机の上に本やノートがあります\" (Di atas meja ada buku, buku catatan, dan lain-lain). Bandingkan dengan \"と\" yang menyebut daftar lengkap. Sering diakhiri \"など\". Contoh: \"りんごやバナナ\", \"犬や猫など\"."
+  "x": "\"や\" mendaftar beberapa contoh dari banyak, sehingga daftarnya terbuka: \"机の上に本やノートがあります\" (Di atas meja ada buku, buku catatan dan sebagainya). Hanya menggabungkan nomina, dan nomina terakhir sering diikuti \"など\" ('dan sebagainya'): \"犬や猫などが好きです\" (Saya suka anjing, kucing dan sebagainya). Bandingkan \"と\" yang memberi daftar lengkap: \"本とノート\" berarti persis sebuah buku dan sebuah buku catatan. Setelah daftar, partikel biasa datang sekali, seperti \"りんごやバナナを買いました\". Jangan menaruh partikel kedua tepat setelah や, dan jangan memakai や untuk menggabung verba.",
+  "mw": [
+   "と menutup daftar sebagai lengkap, yang bertentangan dengan など ('dan sebagainya'); pakai や bila ada butir lain yang tersirat.",
+   "を objek langsung di antara butir daftar memutus daftar nomina; や saja yang menggabungkannya, dan partikel hanya mengikuti butir terakhir.",
+   "Partikel lain tidak dapat berada di antara nomina dan や; nomina terhubung langsung ke や tanpa apa pun di antaranya."
+  ],
+  "ow": {
+   "で": "で menandai tempat atau sarana, bukan daftar; tidak dapat menghubungkan 本 dan ノート atau 犬 dan 猫 sebagai contoh suatu kelompok dalam kalimat ini.",
+   "に": "に menandai lokasi, waktu atau sasaran; di antara dua nomina yang sama-sama contoh ia tidak menggabungkannya, sehingga gagal di sini.",
+   "は": "は menandai topik kalimat; menaruhnya di antara dua butir daftar akan menjadikan nomina pertama topik dan memotong daftar, yang salah di sini.",
+   "へ": "へ menandai arah gerakan; tidak ada gerakan dalam kalimat ini dan ia tidak dapat menggabungkan butir seperti 財布 dan 鍵.",
+   "を": "を hanya menandai satu objek langsung; tidak dapat menghubungkan dua contoh sebagai daftar terbuka, dan を kedua juga membuat kalimat tidak gramatikal."
+  }
  },
  "kore-sore-are": {
   "t": "これ・それ・あれ・どれ",
-  "x": "Kata ganti ini menunjuk benda menurut jarak: \"これ\" (dekat saya), \"それ\" (dekat Anda), \"あれ\" (jauh dari keduanya), \"どれ\" (yang mana). \"それは何ですか\" artinya 'Itu apa?'. Berdiri sendiri dan tidak diikuti kata benda. Contoh: \"これは本です\", \"どれがいいですか\"."
+  "x": "Keempat pronomina ini menggantikan benda dan dipilih menurut jarak: \"これ\" (ini, dekat saya), \"それ\" (itu, dekat Anda), \"あれ\" (itu, jauh dari kita berdua) dan \"どれ\" (yang mana di antara beberapa). Mereka bekerja seperti nomina dan memakai は atau が: \"それは何ですか\" (Itu apa?), \"あれは学校です\" (Yang di sana itu sekolah). Tidak pernah langsung diikuti nomina; untuk menerangkan nomina pakai この・その・あの. Kesalahan umum: \"これ本\" untuk 'buku ini'; ucapkan \"この本\". Karena どれ adalah kata tanya, ia memakai が, bukan は: \"どれが私の傘ですか\" (Yang mana payung saya?). Di telepon atau tulisan, それ juga dapat merujuk sesuatu yang baru disebut.",
+  "mw": [
+   "これ adalah pronomina dan tidak dapat langsung berada sebelum nomina; dengan nomina pakai この, atau sisipkan の.",
+   "Bila dua orang memandang benda yang jauh bersama, keduanya memakai あれ; それ akan menunjuk sesuatu yang dekat lawan bicara.",
+   "どれ adalah kata tanya, dan kata tanya tidak dapat menjadi topik dengan は; butuh が sebagai subjek."
+  ],
+  "ow": {
+   "あの": "あの butuh nomina tepat sesudahnya ('itu ... di sana'), tetapi kekosongan ini berdiri sendiri sebagai subjek, sehingga あの tidak cocok.",
+   "あれ": "あれ menunjuk sesuatu yang jauh dari kedua pembicara; salah dalam kalimat di mana bendanya di tangan atau pertanyaannya menanyakan yang mana.",
+   "この": "この harus diikuti nomina, seperti この時計; di sini kekosongan adalah pronomina polos sebelum は atau が, sehingga tidak gramatikal.",
+   "これ": "これ berarti benda dekat pembicara; salah bila bendanya jauh atau pertanyaan menanyakan yang mana di antara banyak.",
+   "それ": "それ berarti benda dekat lawan bicara; dalam kalimat ini benda itu milik pembicara sendiri, jauh dari keduanya, atau tidak diketahui, sehingga tidak cocok.",
+   "だれ": "だれ berarti 'siapa' dan menanyakan orang; kalimat ini menanyakan benda (payung, sepatu), yang butuh どれ, bukan kata untuk orang.",
+   "どこ": "どこ berarti 'di mana' dan menanyakan tempat; kalimat ini menanyakan yang mana di antara beberapa benda, sehingga kata tempat tidak bermakna.",
+   "どの": "どの berarti 'yang mana' tetapi harus diikuti nomina (どの靴); kekosongan ini pronomina yang berdiri sendiri sebelum が, sehingga どれ yang dibutuhkan.",
+   "どれ": "どれ menanyakan yang mana di antara beberapa; salah bila pembicara menunjukkan benda yang sudah dikenal atau menunjuk satu benda jauh yang tertentu."
+  }
  },
  "kono-sono-ano": {
   "t": "この・その・あの + kata benda",
-  "x": "Sebelum kata benda pakai \"この\" (ini), \"その\" (itu, dekat Anda), dan \"あの\" (itu di sana); kata tanyanya \"どの\" (yang mana). Selalu butuh kata benda: \"この本\", \"あの人\". Contoh: \"あの人は先生です\", \"どの電車ですか\"."
+  "x": "この, その, あの dan どの adalah kata tunjuk yang selalu berada tepat sebelum nomina. \"この\" dekat pembicara (ini), \"その\" dekat lawan bicara (itu), \"あの\" jauh dari keduanya (itu yang di sana), dan \"どの\" menanyakan yang mana. Contoh: \"この本は私のです\" (Buku ini milik saya), \"あの建物は市役所です\" (Gedung di sana itu balai kota), \"どの人が田中さんですか\" (Yang mana Pak Tanaka?). Kata ini tidak dapat berdiri sendiri; tanpa nomina pakai これ・それ・あれ・どれ. Kesalahan umum adalah \"これ本\" untuk \"この本\". Untuk tempat pakai ここ・そこ・あそこ, bukan kata-kata ini.",
+  "mw": [
+   "これ adalah pronomina dan tidak dapat menerangkan nomina; sebelum nomina bentuknya harus この.",
+   "あれ adalah pronomina yang berdiri sendiri; untuk menerangkan nomina seperti 人 dibutuhkan kata tunjuk あの.",
+   "どれ berdiri sendiri; sebelum nomina kata tanya 'yang mana' harus どの."
+  ],
+  "ow": {
+   "あそこ": "あそこ berarti 'di sana' sebagai tempat; tidak dapat menerangkan nomina, sehingga tidak dapat berada sebelum 建物 atau 人 dalam kalimat ini.",
+   "あの": "あの berarti jauh dari kedua pembicara; salah bila bendanya di tangan, bila pertanyaan menanyakan 'yang mana', atau bila bendanya dekat.",
+   "あれ": "あれ adalah pronomina dan tidak dapat diikuti nomina; kalimat butuh kata seperti あの sebelum 建物.",
+   "ここ": "ここ berarti 'di sini' sebagai tempat; tidak dapat langsung menerangkan nomina seperti ペン, sehingga この yang dibutuhkan.",
+   "この": "この berarti dekat pembicara; salah bila bendanya jauh, milik lawan bicara, atau bila pertanyaan menanyakan 'yang mana'.",
+   "これ": "これ adalah pronomina yang berdiri sendiri dan tidak dapat berada sebelum nomina seperti ペン; bentuk adjektival この yang dibutuhkan.",
+   "その": "その berarti dekat lawan bicara atau sudah disebut; di sini orangnya jauh dari keduanya, atau bukunya ada di tangan pembicara, sehingga tidak cocok.",
+   "だれ": "だれ berarti 'siapa' dan tidak dapat menerangkan nomina seperti 傘; pertanyaan menanyakan payung yang mana, yang butuh どの.",
+   "どこ": "どこ berarti 'di mana' dan tidak dapat menerangkan nomina seperti 傘; untuk menanyakan 'payung yang mana' dibutuhkan どの.",
+   "どの": "どの berarti 'yang mana' dan menanyakan pilihan; salah bila bendanya ditunjuk, dipegang, atau sudah dikenali.",
+   "どれ": "どれ adalah pronomina yang berdiri sendiri berarti 'yang mana' dan tidak dapat langsung mendahului nomina seperti 傘; bentuk どの yang dibutuhkan."
+  }
  },
  "koko-soko-asoko": {
   "t": "ここ・そこ・あそこ・どこ",
-  "x": "Kata-kata ini menunjuk tempat: \"ここ\" (di sini), \"そこ\" (di situ, dekat Anda), \"あそこ\" (di sana), \"どこ\" (di mana). \"トイレはあそこです\" artinya 'Toilet ada di sana'. Tambahkan \"こちら\" untuk 'lewat sini' yang sopan. Contoh: \"ここは学校です\", \"駅はどこですか\"."
+  "x": "Kata-kata ini menyebut tempat menurut jarak: \"ここ\" (di sini, dekat pembicara), \"そこ\" (di situ, dekat lawan bicara), \"あそこ\" (di sana, jauh dari keduanya) dan \"どこ\" (di mana). Contoh: \"トイレはあそこです\" (Toilet ada di sana), \"駅はどこですか\" (Stasiun di mana?), \"ここは私の部屋です\" (Ini kamar saya). Kata-kata ini menjawab pertanyaan lokasi, sehingga berpasangan dengan です atau に ありますか. Jangan pakai これ・それ・あれ untuk tempat; itu menunjuk benda. Mereka juga tidak dapat berdiri sebelum nomina seperti この・その・あの. Di telepon, \"そこ\" adalah tempat lawan bicara dan \"ここ\" tempat sendiri. Bentuk sopannya こちら, そちら, あちら, どちら.",
+  "mw": [
+   "あれ menunjuk benda, bukan tempat; untuk lokasi seperti sudut toilet pakai あそこ.",
+   "どれ menanyakan benda yang mana di antara beberapa; untuk menanyakan letak sesuatu, katanya harus どこ.",
+   "これ menunjuk benda; untuk 'tempat ini' atau 'ini kamar saya', pakai ここ."
+  ],
+  "ow": {
+   "あそこ": "あそこ berarti tempat yang jauh dari kedua pembicara; salah bila pembicara berada di tempat itu sendiri, atau bila pertanyaan menanyakan letak sesuatu.",
+   "あの": "あの harus diikuti nomina (あの橋), tetapi kalimat ini butuh kata tempat yang berdiri sendiri, sehingga あの tidak cocok.",
+   "あれ": "あれ menunjuk benda yang jauh, bukan tempat; tidak dapat berarti 'di sana' sebagai lokasi, sehingga tidak cocok dalam kalimat tempat.",
+   "ここ": "ここ berarti 'tempat ini, dekat saya'; salah bila tempatnya jauh atau pembicara bertanya 'di mana?'.",
+   "この": "この butuh nomina sesudahnya (この部屋); kekosongan di sini adalah kata tempat polos sebelum は, sehingga この tidak gramatikal.",
+   "これの": "これの berarti 'milik benda ini' dan merupakan bentuk posesif; tidak dapat menyebut tempat 'di sini' sebagai topik, sehingga ここ yang benar.",
+   "そこ": "そこ berarti tempat dekat lawan bicara; di sini pembicara berada di tempat itu sendiri, tempatnya jauh, atau jawabannya butuh kata lain.",
+   "だれ": "だれ berarti 'siapa' dan menanyakan orang; kalimat ini menanyakan di mana sekolah, sehingga dibutuhkan kata tempat.",
+   "どこ": "どこ berarti 'di mana' dan merupakan kata tanya; tidak dapat mengisi jawaban seperti 'di sana' atau 'ini perpustakaan'.",
+   "どの": "どの berarti 'yang mana' dan harus mendahului nomina; tidak dapat menanyakan tempat, yang dalam kalimat ini butuh どこ.",
+   "どれ": "どれ berarti 'benda yang mana' di antara beberapa; tidak menanyakan tempat, sehingga tidak dapat menggantikan どこ dalam 'Di mana sekolahmu?'."
+  }
  },
  "aru-iru": {
   "t": "ある dan いる: keberadaan",
@@ -163,19 +331,79 @@
  },
  "location-ni-aru": {
   "t": "tempat に benda が あります",
-  "x": "Untuk mengatakan apa yang ada di suatu tempat, pakai \"場所に + もの + が + あります/います\": \"部屋にテレビがあります\" (Di kamar ada TV). Untuk mengatakan di mana benda yang sudah dikenal berada, pakai \"もの + は + 場所 + に + あります\": \"テレビは部屋にあります\". Contoh: \"駅の前に銀行があります\"."
+  "x": "Untuk mengatakan apa yang ada di suatu tempat, pakai \"場所に + もの + が + あります\": \"部屋にテレビがあります\" (Di kamar ada TV). Pakai あります untuk benda dan tumbuhan, dan います untuk manusia dan hewan: \"いすの下に猫がいます\" (Di bawah kursi ada kucing). Untuk mengatakan letak benda yang sudah dikenal, balik urutannya dan pakai penanda topik: \"銀行は駅の前にあります\" (Bank ada di depan stasiun). Pelajar sering menulis で, bukan に, karena で menandai tempat terjadinya tindakan, bukan tempat keberadaan. Ingat juga bahwa 'ada X' memperkenalkan informasi baru dengan が, sedangkan 'X ada di sana' memakai は.",
+  "mw": [
+   "で menandai tempat tindakan seperti makan atau belajar; keberadaan butuh に, sehingga tempat benda atau orang harus memakai に.",
+   "あります hanya untuk benda mati; kucing, orang atau hewan hidup apa pun butuh います.",
+   "は akan menjadikan nomina topik yang sudah dikenal; saat memperkenalkan hal baru yang ada di suatu tempat, tandai dengan が."
+  ],
+  "ow": {
+   "から": "から berarti 'dari' atau 'sejak', sehingga tidak dapat menandai tempat keberadaan; tempat dalam pola ini butuh に.",
+   "で": "で menandai tempat terjadinya tindakan; dengan あります dan います lokasi keberadaan butuh に, sehingga で salah dalam kalimat ini.",
+   "と": "と berarti 'dan' atau 'dengan'; menghubungkan nomina, tetapi tidak menandai tempat keberadaan maupun subjek yang mengikuti tempat.",
+   "へ": "へ menandai arah gerakan, seperti 京都へ行きます; dengan あります tidak ada gerakan, sehingga lokasi memakai に.",
+   "を": "を menandai objek langsung verba tindakan; あります dan います bukan transitif, sehingga yang ada memakai が dan tempat memakai に.",
+   "先生": "先生 berarti 'guru', seorang manusia, sehingga butuh います; dalam kalimat ini verbanya あります, dan guru bukan papan tulis.",
+   "友達": "友達 berarti 'teman', seorang manusia, sehingga butuh います, bukan あります; juga tidak cocok dengan makna TV pada kalimat kamar.",
+   "子ども": "子ども berarti 'anak', manusia hidup, sehingga butuh います; dengan あります dan benda seperti papan tulis, tidak cocok.",
+   "学生": "学生 berarti 'pelajar', seorang manusia, sehingga memakai います; tidak cocok dengan kalimat あります tentang benda di ruang kelas.",
+   "本": "本 berarti 'buku', benda mati yang memakai あります; kalimat di bawah kursi berakhir います, yang butuh hewan hidup seperti kucing.",
+   "犬": "犬 berarti 'anjing', hewan yang butuh います; kalimat kamar memakai あります dengan TV, sehingga anjing tidak cocok.",
+   "鍵": "鍵 berarti 'kunci', benda mati yang memakai あります; kalimat berakhir います, sehingga butuh makhluk hidup seperti kucing.",
+   "靴": "靴 berarti 'sepatu', benda mati yang memakai あります; dengan います di bawah kursi nomina harus hewan seperti kucing."
+  }
  },
  "position-words": {
   "t": "上・下・中・前・後ろ・隣",
-  "x": "Kata posisi adalah kata benda, dihubungkan dengan \"の\" lalu \"に\": \"机の下に鞄があります\" (Ada tas di bawah meja). Yaitu 上 (atas), 下 (bawah), 中 (dalam), 前 (depan), 後ろ (belakang), 隣 (sebelah). Contoh: \"箱の中\", \"学校の隣\"."
+  "x": "Kata posisi adalah nomina, sehingga ditempelkan pada nomina acuan dengan \"の\" lalu memakai に untuk lokasi: \"机の下に鞄があります\" (Di bawah meja ada tas). Yang utama: 上 (di atas, pada), 下 (di bawah), 中 (di dalam), 前 (di depan), 後ろ (di belakang), 横 dan 隣 (di samping). Pilih menurut hubungan sebenarnya: \"箱の中に猫がいます\" (Di dalam kotak ada kucing), \"学校の隣に公園があります\" (Di sebelah sekolah ada taman). Jangan membuang の: nomina acuan datang lebih dulu. 隣 menyiratkan tetangga terdekat sejenis, sedangkan 横 sekadar 'di sisi'. Pasangkan dengan あります atau います.",
+  "mw": [
+   "Kata posisi adalah nomina, sehingga butuh の setelah nomina acuan; menulis 机下 tanpa の bukan bahasa Jepang yang wajar.",
+   "Lokasi keberadaan memakai に, bukan で; で hanya cocok untuk tindakan yang terjadi di tempat itu.",
+   "Jangan menumpuk dua に; nomina acuan terhubung ke kata posisi dengan の, dan hanya tempat akhir yang memakai に."
+  ],
+  "ow": {
+   "上": "上 berarti 'di atas' atau 'pada'; gagal bila kalimat butuh 'di bawah', 'di dalam' atau 'di samping', seperti bersembunyi di bawah meja atau surat yang disegel dalam amplop.",
+   "下": "下 berarti 'di bawah'; salah bila maknanya 'di dalam' tas, 'di samping' bank, atau 'di atas' kepala kita, dan hanya cocok dengan kalimat kacamata di atas buku secara terbalik.",
+   "中": "中 berarti 'di dalam'; gagal untuk sesuatu di bawah meja, di samping bank atau di atas kepala kita, karena konteks itu bukan soal terkurung.",
+   "前": "前 berarti 'di depan'; tidak cocok untuk merangkak ke bawah meja, dompet di dalam tas atau surat yang dimasukkan ke amplop, yang hubungannya 'di bawah' atau 'di dalam'.",
+   "後ろ": "後ろ berarti 'di belakang'; tidak ada kalimat di sini yang menggambarkan sesuatu di belakang benda lain, sehingga bertabrakan dengan makna di bawah, di dalam, di samping atau di atas.",
+   "横": "横 berarti 'di samping' atau 'di sisi'; tidak menyatakan masuk ke bawah meja, dan kantor pos yang berdiri berdampingan lebih baik diungkapkan dengan 隣.",
+   "隣": "隣 berarti 'di sebelah'; gagal bila maknanya di bawah, di dalam atau di atas, karena benda di situ bukan tetangga yang berdiri berdampingan."
+  }
  },
  "masu-present": {
   "t": "bentuk ます: sekarang dan akan datang (sopan)",
-  "x": "Bentuk ます itu sopan dan mencakup kebiasaan masa kini serta masa depan: \"毎日、水を飲みます\" (Saya minum air setiap hari), \"明日、行きます\" (Saya akan pergi besok). Kata kerja di akhir kalimat dan tidak berubah menurut orang. Contoh: \"食べます\", \"勉強します\"."
+  "x": "Bentuk ます adalah non-lampau sopan: mencakup kebiasaan dan masa depan, dan tidak berubah menurut orang atau jumlah. Ambil bentuk dasar verba dan tambahkan ます: 飲む menjadi 飲みます, 食べる menjadi 食べます, dan 勉強する menjadi 勉強します. Contoh: \"毎日、水を飲みます\" (Setiap hari saya minum air), \"明日、友達に会います\" (Besok saya akan bertemu teman). Verba tetap di akhir kalimat. Negatifnya ません, lampaunya ました, dan negatif lampaunya ませんでした. Jangan menempelkan です pada verba: です mengikuti nomina dan kata sifat. Kata waktu seperti 毎日 atau 明日 menunjukkan apakah itu kebiasaan atau masa depan.",
+  "mw": [
+   "です hanya untuk nomina dan kata sifat; bentuk dasar verba memakai ます, sehingga menulis 飲みでした bukan akhiran verba yang sah.",
+   "ました adalah kala lampau, sehingga dengan 明日 (besok) dibutuhkan ます non-lampau untuk menyatakan rencana.",
+   "です tidak dapat mengikuti bentuk dasar verba seperti 起き; akhiran verba sopan adalah ます."
+  ],
+  "ow": {
+   "でした": "でした adalah lampau です, dipakai setelah nomina dan kata sifat; tidak dapat menempel pada bentuk dasar verba seperti 飲み, dan kalimat ini kebiasaan atau rencana.",
+   "です": "です mengikuti nomina dan kata sifat-な, bukan bentuk dasar verba; 読みです atau 行きです bukan bentuk verba yang sah dalam kalimat kebiasaan dan masa depan ini.",
+   "ました": "ました adalah lampau sopan, tetapi kalimat ini berkata 'setiap pagi', 'besok' atau 'minggu depan', sehingga kala lampau bertentangan dengan kata waktunya.",
+   "ましょうか": "ましょうか berarti 'bagaimana kalau kita ...?' sebagai tawaran atau usul; pernyataan bahwa kakak bangun jam enam adalah fakta biasa, bukan ajakan.",
+   "ません": "ません adalah negatif sopan; kalimat ini menegaskan kebiasaan atau rencana, sehingga 'tidak' bertentangan dengan makna membaca, bertemu atau pergi.",
+   "ませんでした": "ませんでした adalah negatif lampau sopan, berarti 'tidak (dulu)'; bertabrakan dengan kebiasaan kini dan rencana mendatang yang digambarkan kalimat ini."
+  }
  },
  "masen-negative": {
   "t": "ません: negatif sopan",
-  "x": "Ubah ます menjadi \"ません\" untuk negatif sopan: \"肉を食べません\" (Saya tidak makan daging). Ini juga berarti 'tidak akan'. Pakai \"あまり\" atau \"全然\" di depannya untuk 'tidak begitu' atau 'sama sekali tidak'. Contoh: \"行きません\", \"分かりません\"."
+  "x": "Ubah ます menjadi \"ません\" untuk membuat negatif sopan: \"肉を食べません\" (Saya tidak makan daging). Berlaku untuk kebiasaan, fakta umum dan masa depan, sehingga \"明日は行きません\" (Besok saya tidak pergi) benar. Taruh \"あまり\" (tidak banyak) atau \"全然\" (sama sekali tidak) sebelumnya: \"全然分かりません\" (Saya sama sekali tidak mengerti). Pelajar sering menambah です, seperti ませんです, yang salah, atau memakai ない biasa dengan です dalam ujaran formal. Untuk lampau pakai ませんでした. Letakkan di akhir klausa.",
+  "mw": [
+   "ない ditambah です terdengar tidak wajar dalam ujaran sopan yang cermat; negatif sopan adalah ません, dibentuk dari bentuk dasar verba.",
+   "ません sudah mengakhiri kalimat, sehingga menambah です setelahnya tidak gramatikal.",
+   "全然 butuh akhiran negatif; dengan ます afirmatif ia salah, jadi pakai ません."
+  ],
+  "ow": {
+   "たいでした": "たいでした bukan kata; bentuk keinginan adalah たかったです, dan tidak ada kalimat di sini yang menyatakan keinginan lampau, sehingga tidak dapat mengikuti bentuk dasar verba.",
+   "です": "です tidak dapat menempel pada bentuk dasar verba seperti 食べ atau 行き; ia mengikuti nomina dan kata sifat, sehingga 食べです atau 行きです tidak gramatikal di sini.",
+   "ました": "ました membentuk lampau afirmatif, tetapi tiap kalimat menyatakan pembicara tidak melakukan sesuatu sekarang, sebagai kebiasaan atau di masa depan, sehingga negatif dibutuhkan.",
+   "ましょう": "ましょう berarti 'mari kita ...', sebuah ajakan; kalimat ini menyatakan fakta tentang tidak melakukan sesuatu, sehingga ajakan tidak masuk akal.",
+   "ます": "ます adalah afirmatif dan menyatakan tindakan terjadi, yang bertentangan dengan alasan yang diberikan, seperti vegetarian atau tidak menyetir, yang menuntut negatif.",
+   "ませんでした": "ませんでした adalah negatif lampau 'tidak (dulu)'; kalimat ini menggambarkan kebiasaan kini atau rencana besok, sehingga bentuk lampau salah waktu."
+  }
  },
  "mashita-past": {
   "t": "ました: lampau sopan",
@@ -192,15 +420,49 @@
  },
  "masendeshita-past-neg": {
   "t": "ませんでした: negatif lampau sopan",
-  "x": "Negatif lampau sopan adalah \"ませんでした\": \"今朝は何も食べませんでした\" (Pagi ini saya tidak makan apa pun). Tambahkan \"ません\" pada bentuk dasar lalu \"でした\". Contoh: \"行きませんでした\", \"来ませんでした\"."
+  "x": "Tambahkan \"ませんでした\" pada bentuk dasar verba untuk mengatakan tidak melakukan sesuatu: \"今朝は何も食べませんでした\" (Pagi ini saya tidak makan apa pun). Ini lampau dari ません, jadi dipakai untuk waktu yang sudah lewat seperti 'kemarin' atau 'minggu lalu'. Kata tanya dengan も (何も, 誰も, 一度も) butuh akhiran negatif: \"誰にも会いませんでした\" (Saya tidak bertemu siapa pun). Kesalahan umum: menambah です setelahnya, atau mencampur akhiran menjadi ませんました. Bandingkan ました (melakukan) dan ません (tidak melakukan).",
+  "mw": [
+   "ませんでした sudah mengakhiri kalimat, sehingga menambah です setelahnya tidak gramatikal.",
+   "Akhirannya tetap ませんでした; mencampurnya dengan ました menjadi ませんました bukan bentuk nyata.",
+   "ない diikuti でした adalah campuran gaya biasa dan sopan dan terdengar salah; negatif lampau sopan adalah ませんでした."
+  ],
+  "ow": {
+   "ました": "ました adalah lampau afirmatif 'melakukan'; kalimat ini punya 何も, 誰も atau 全然 yang butuh negatif, dan maknanya tidak ada yang terjadi.",
+   "ましょう": "ましょう berarti 'mari kita ...'; kalimat ini melaporkan apa yang tidak terjadi di masa lalu, sehingga ajakan sama sekali tidak sesuai maknanya.",
+   "ます": "ます adalah afirmatif kini atau mendatang; kalimat merujuk pagi ini, kemarin atau bulan lalu, dan butuh akhiran negatif lampau.",
+   "ません": "ません adalah negatif kini atau mendatang; di sini waktunya lampau, seperti 昨日 atau 先週, sehingga negatif lampau ませんでした yang dibutuhkan."
+  }
  },
  "mashou-invite": {
   "t": "ましょう: ayo",
-  "x": "Ubah ます menjadi \"ましょう\" untuk mengajak atau menawarkan melakukan sesuatu bersama: \"一緒に昼ご飯を食べましょう\" (Ayo makan siang bersama). Juga untuk menawarkan bantuan: \"持ちましょうか\" (Mau saya bawakan?). Contoh: \"行きましょう\", \"始めましょう\"."
+  "x": "Ganti ます dengan \"ましょう\" untuk mengusulkan melakukan sesuatu bersama: \"一緒に昼ご飯を食べましょう\" (Mari makan siang bersama). Menempel pada bentuk dasar verba, sehingga 行きます menjadi \"行きましょう\" (Ayo pergi). Dalam bentuk tanya juga menawarkan bantuan, \"持ちましょうか\" (Perlu saya bawakan?). Jangan tertukar dengan でしょう yang berarti 'mungkin'. Tidak punya bentuk lampau, sehingga ましょうでした salah. Usulan negatifnya ませんか, ajakan yang lebih lembut. Ini ujaran sopan.",
+  "mw": [
+   "でしょう berarti 'mungkin' dan menempel pada bentuk biasa atau nomina; ajakan butuh bentuk dasar verba plus ましょう.",
+   "Bentuk dasar kehilangan ます sebelum ましょう, sehingga menumpuk ますましょう bukan bentuk yang sah.",
+   "ましょう tidak punya kala lampau; ajakan menatap ke depan, sehingga menambah でした tidak gramatikal."
+  ],
+  "ow": {
+   "でした": "でした adalah lampau です, dipakai setelah nomina dan kata sifat; tidak dapat mengikuti bentuk dasar verba seperti 食べ atau 行き, dan kalimat ini ajakan.",
+   "でしょう": "でしょう berarti 'mungkin' atau 'bukan?'; kalimat ini mengajak orang lain bertindak bersama, yang butuh ましょう, sehingga でしょう mengubah makna sepenuhnya.",
+   "です": "です tidak dapat menempel pada bentuk dasar verba seperti 食べ atau 始め; ia mengikuti nomina dan kata sifat, dan tidak mengajak siapa pun.",
+   "ました": "ました adalah lampau 'melakukan'; kalimat berkata 'ayo' atau 'sudah waktunya', sehingga tindakan belum terjadi dan bentuk lampau salah.",
+   "ませんでした": "ませんでした adalah negatif lampau 'tidak (dulu)'; pembicara ingin mulai atau pergi sekarang, sehingga negatif lampau bertentangan dengan ajakan."
+  }
  },
  "masenka-invite": {
   "t": "ませんか: maukah Anda",
-  "x": "\"ませんか\" adalah ajakan sopan yang lembut: \"コーヒーを飲みませんか\" (Mau minum kopi?). Lebih halus daripada ましょう karena bertanya. Jawab \"いいですね\" atau \"ええ、ぜひ\". Contoh: \"映画を見ませんか\", \"一緒に行きませんか\"."
+  "x": "\"ませんか\" adalah ajakan sopan yang lembut, dibentuk dari bentuk ます-dasar verba plus ません dan partikel tanya か. Secara harfiah menanyakan 'tidakkah Anda ...?', sehingga lawan bicara mudah menolak: \"コーヒーを飲みませんか\" (Mau minum kopi?). Lebih halus dari ましょう yang mengusulkan lebih langsung. Jawab \"いいですね\" atau \"ええ、ぜひ\". Kata waktu seperti \"今度の日曜日\" (Minggu depan ini) sering menetapkan latar. Kesalahan umum: memakai ました lampau, atau negatif biasa tanpa か, yang terdengar seperti pernyataan.",
+  "mw": [
+   "Bentuk lampau menanyakan apakah sesuatu sudah terjadi; ajakan tentang masa depan butuh ませんか, bukan ましたか.",
+   "Tanpa partikel tanya か, ません hanya pernyataan negatif ('saya tidak pergi'), bukan ajakan.",
+   "ませんでしたか adalah pertanyaan negatif lampau ('bukankah kamu ...?'), sehingga tidak dapat mengajak seseorang pada rencana mendatang."
+  ],
+  "ow": {
+   "ました": "ました adalah pernyataan lampau biasa ('melakukan'); kalimat ini menunjuk masa depan (besok, minggu depan, malam ini) dan mengajak seseorang, sehingga tidak cocok.",
+   "ましたか": "ましたか menanyakan 'apakah kamu ...?' tentang masa lalu; dengan kata waktu seperti 明日 atau 来週 kalimat harus ajakan masa depan, sehingga salah.",
+   "ませんでした": "ませんでした berarti 'tidak (dulu)' dan tidak punya penanda tanya, sehingga tidak dapat menanyakan 'maukah' dalam kalimat mana pun di sini.",
+   "ませんでしたか": "ませんでしたか menanyakan 'bukankah kamu ...?' tentang masa lalu; kalimat isian ini mengajak seseorang ke acara mendatang, yang butuh ませんか."
+  }
  },
  "tai-want": {
   "t": "たい: ingin melakukan",
@@ -220,47 +482,220 @@
  },
  "te-kudasai": {
   "t": "てください: tolong lakukan",
-  "x": "Pakai bentuk て ditambah \"ください\" untuk meminta dengan sopan: \"ここに名前を書いてください\" (Tolong tulis nama Anda di sini). Untuk 'tolong beri saya' dengan kata benda, pakai \"を ください\": \"水をください\". Contoh: \"待ってください\", \"見てください\"."
+  "x": "Pakai bentuk-て plus \"ください\" untuk meminta dengan sopan: \"ここに名前を書いてください\" (Tolong tulis nama Anda di sini). Bentuk-て bergantung pada verba: 書く→書いて, 待つ→待って, 読む→読んで, dan 開ける→開けて. Jangan menempelkan ください pada bentuk kamus. Untuk 'tolong beri saya' suatu nomina, pakai \"を ください\": \"水をください\" (Tolong beri saya air). Contoh lain: \"ちょっと待ってください\" (Tolong tunggu sebentar). Ini permintaan sopan, bukan perintah, tetapi kepada atasan masih agak langsung.",
+  "mw": [
+   "Untuk verba berakhir む, ぶ atau ぬ bentuk-て menjadi んで (読んで), bukan んて; bunyi bersuara harus dipertahankan.",
+   "待つ menjadi 待って dengan っ kecil; 待ちて bukan bentuk nyata dan tidak pernah dipakai.",
+   "ください butuh bentuk-て; bentuk kamus 開ける tidak dapat langsung digabung dengannya."
+  ],
+  "ow": {
+   "たください": "た adalah akhiran lampau biasa, bukan bentuk-て; ください butuh て atau で setelah bentuk dasar verba, sehingga たください tidak gramatikal di setiap kalimat di sini.",
+   "ってください": "って benar hanya setelah verba seperti 待つ atau 言う; setelah bentuk dasar 待っ atau 言っ ia akan menggandakan っ, dan setelah 読ん, 開け atau 書い itu bentuk yang salah.",
+   "てください": "てください benar untuk 書く, 言う, 開ける dan 座る, tetapi 読む butuh で bersuara, sehingga dalam 'この本を読ん___' itu akhiran yang salah.",
+   "でください": "でください hanya milik setelah verba yang bentuk-て-nya んで atau いで, seperti 読む; setelah 書い, 言っ, 開け atau 座っ bunyi bersuara itu salah.",
+   "るください": "る adalah akhiran bentuk kamus; tidak dapat bergabung dengan ください. Verba harus berubah ke bentuk-て dahulu, sehingga るください tidak gramatikal di setiap kalimat di sini."
+  }
  },
  "i-adj-present": {
   "t": "kata sifat-い: bentuk kini",
-  "x": "Kata sifat-い berakhiran い dan bisa menerangkan kata benda atau berdiri sebelum です: \"この部屋は広いです\" (Kamar ini luas), \"広い部屋\" (kamar yang luas). Tambahkan です agar sopan. Contoh: \"高いです\", \"おいしいです\"."
+  "x": "Kata sifat-い berakhir dengan い dan dapat menerangkan nomina langsung atau berdiri sebelum です: \"この部屋は広いです\" (Kamar ini luas), \"広い部屋\" (kamar yang luas). Kata sifat sudah berfungsi sebagai predikat; です hanya menambah kesopanan, sehingga gaya biasa cukup \"広い\". Jangan menambah だ, ます atau ません setelahnya: \"広いだです\" salah. Contoh lain: \"今日は寒いです\" (Hari ini dingin). Bandingkan kata sifat-な, yang butuh な sebelum nomina dan だ dalam ujaran biasa.",
+  "mw": [
+   "Setelah kata sifat-い, ujaran sopan hanya memakai です; だです mencampur だ biasa dengan です sopan dan tidak gramatikal.",
+   "ます menempel pada verba, bukan kata sifat; kata sifat seperti 寒い tidak dapat memakai ます, jadi pakai です.",
+   "ません adalah negatif verba sopan; kata sifat-い membentuk negatifnya dengan くない, sehingga ません tidak dapat mengikuti 寒い."
+  ],
+  "ow": {
+   "します": "します adalah bentuk sopan verba する ('melakukan'); kata sifat-い seperti 広い atau 寒い bukan verba, sehingga tidak dapat memakai します di sini.",
+   "だ": "だ adalah kopula biasa dan tidak ditambahkan setelah kata sifat-い; 広い, おいしい dan 寒い sudah mengakhiri kalimat biasa, dan kalimat sopan ini butuh です.",
+   "だです": "だです adalah campuran tidak baku antara だ biasa dan です sopan; setelah kata sifat-い seperti 広い atau 寒い, hanya です yang benar.",
+   "ではありません": "ではありません adalah negatif sopan ('bukan'), tetapi tiap kalimat menyatakan fakta positif seperti 'Kamar ini luas', dan ia juga tidak dapat langsung mengikuti 広い.",
+   "ます": "ます adalah akhiran verba; kata sifat seperti おいしい, 軽い atau やさしい bukan verba dan tidak dapat memakainya, sehingga ます salah dalam setiap kalimat di sini.",
+   "ません": "ません adalah negatif verba sopan; kata sifat-い tidak dapat memakainya, dan kalimat menyatakan keadaan positif seperti 'Hari ini dingin', sehingga gagal."
+  }
  },
  "i-adj-negative": {
   "t": "kata sifat-い: くないです",
-  "x": "Untuk menegasikan kata sifat-い, buang い dan tambahkan \"くない\": \"高くないです\" (Tidak mahal). Alternatif sopannya \"高くありません\". Jangan pakai ではありません dengan kata sifat-い. Pengecualian: いい menjadi \"よくない\". Contoh: \"安くないです\", \"おいしくありません\"."
+  "x": "Untuk menegasikan kata sifat-い, buang い terakhir dan tambahkan \"くない\", lalu です agar sopan: \"高い\" menjadi \"高くないです\" (Tidak mahal). Alternatif yang sama sopannya adalah \"〜くありません\": \"広くありません\" (Tidak luas). Jangan menempelkan じゃない atau ではありません pada kata sifat-い, karena itu untuk nomina dan kata sifat-な. Satu kata tak beraturan adalah いい, yang menjadi \"よくない\" (tidak baik). Dengan \"あまり\" berarti 'tidak terlalu': \"あまり辛くないです\". Bandingkan lampau \"高くなかったです\".",
+  "mw": [
+   "Kata sifat-い tidak dapat memakai じゃない; い terakhir harus berubah menjadi く sebelum ない, sehingga 高い menjadi 高くない.",
+   "ありません sudah mengakhiri kalimat dengan sopan, sehingga menambah です setelahnya adalah akhiran ganda dan salah.",
+   "いい tak beraturan dan bentuk dasar negatifnya berasal dari bentuk lama よい, sehingga harus よくない, bukan いくない."
+  ],
+  "ow": {
+   "い": "い polos membuat kata sifat tetap positif, sehingga 高いないです atau 広いありません tidak gramatikal, dan 辛いです akan berarti kari itu pedas, kebalikan dari maksud.",
+   "かっ": "かっ hanya bentuk dasar akhiran かった, sehingga 高かっないです mustahil; kalimat ini negatif kini, bukan lampau.",
+   "かった": "かった adalah bentuk lampau biasa dan tidak dapat diikuti ない atau ありません; kalimat di sini berkala kini, sehingga 難しかったないです salah.",
+   "くありません": "くありません sudah negatif sopan yang lengkap, sehingga 辛くありませんです atau 熱くありませんです menumpuk akhiran kedua di atasnya.",
+   "くて": "くて adalah bentuk-て untuk menyambung klausa, sehingga 高くてないです atau 難しくてないです tidak membentuk negatif; bentuk dasarnya harus く langsung sebelum ない.",
+   "くない": "くない benar untuk 辛___です dan 熱___です, tetapi sebelum ない atau ありません ia menggandakan negatif, seperti 高くないないです atau 広くないありません, yang tidak gramatikal.",
+   "くなく": "くなく adalah bentuk dasar negatif penyambung yang butuh klausa sesudahnya, seperti くなくて; tidak dapat mengakhiri kalimat dengan です, sehingga 辛くなくです salah.",
+   "ない": "ない polos tanpa く tidak dapat menempel pada bentuk dasar kata sifat, sehingga 辛ないです tidak gramatikal; kata sifat-い harus berubah ke く dahulu untuk menjadi くない."
+  }
  },
  "i-adj-past": {
   "t": "kata sifat-い: かったです",
-  "x": "Untuk lampau kata sifat-い, buang い dan tambahkan \"かった\": \"昨日は暑かったです\" (Kemarin panas). Negatif lampaunya \"くなかったです\". Contoh: \"楽しかったです\", \"おいしくなかったです\"."
+  "x": "Untuk lampau kata sifat-い, buang い terakhir dan tambahkan \"かった\", lalu です agar sopan: \"暑い\" menjadi \"暑かったです\" (Tadi panas). Negatif lampau mengganti くない dengan くなかった: \"面白くなかったです\" (Tidak menarik). いい yang tak beraturan menjadi \"よかったです\" (Tadi bagus). Jangan menyalin pola nomina でした dari \"学生でした\", karena \"暑いでした\" salah. Kata waktu seperti \"昨日\" atau \"子どものとき\" sering menandai lampau. Bandingkan bentuk kini \"暑いです\" dan \"暑くないです\".",
+  "mw": [
+   "でした milik nomina dan kata sifat-な; kata sifat-い mengubah akhirannya sendiri menjadi かった, lalu menambah です.",
+   "Negatif lampau sopan adalah くなかったです; くないでした keliru mencampur negatif kini dengan lampau nomina.",
+   "いい tak beraturan dan lampaunya よかった, sehingga いかった bukan kata."
+  ],
+  "ow": {
+   "い": "い polos adalah bentuk kini, tetapi 昨日, 先週 dan 子どものとき menunjuk lampau, sehingga 暑いです atau 広いです tidak cocok dalam kalimat ini.",
+   "いじゃなかった": "じゃなかった adalah negatif lampau nomina dan kata sifat-な; setelah kata sifat-い, 面白いじゃなかったです salah, sebab 面白くなかった yang benar.",
+   "かった": "かった benar untuk kalimat lampau positif, tetapi 面白___ dan あまり楽し___ butuh negatif, karena filmnya tidak selesai ditonton dan あまり menuntut negatif.",
+   "く": "く hanya bentuk dasar sebelum ない atau なかった, sehingga 暑くです atau 楽しくです tidak dapat mengakhiri kalimat; lampau butuh かった atau くなかった.",
+   "くない": "くない adalah negatif kini, tetapi kalimat ini menceritakan minggu lalu, kemarin atau masa kecil, sehingga dibutuhkan lampau くなかった.",
+   "くないでした": "くないでした adalah campuran keliru yang umum antara negatif kini dan でした; bahasa Jepang yang benar adalah 面白くなかったです atau 楽しくなかったです."
+  }
  },
  "na-adj-present": {
   "t": "kata sifat-な",
-  "x": "Kata sifat-な diikuti \"な\" sebelum kata benda dan \"です\" di akhir kalimat: \"静かな町\" (kota yang tenang), \"この町は静かです\". Contoh umum: 好き, きれい, 有名, 元気, 便利. Perhatikan bahwa きれい dan 嫌い tampak seperti kata sifat-い tetapi sebenarnya kata sifat-な. Contoh: \"有名な人\", \"元気です\"."
+  "x": "Kata sifat-な memakai \"な\" sebelum nomina dan \"です\" di akhir kalimat: \"静かな町\" (kota yang tenang), \"この町は静かです\" (Kota ini tenang). Contoh khasnya 好き, きれい, 有名, 元気 dan 便利. Jangan menambah な sebelum です, dan jangan memakai い atau の sebagai pengganti な. Waspadai きれい dan 嫌い yang berakhir い tetapi kata sifat-な: \"きれいな人\" (orang yang cantik). Bandingkan kata sifat-い yang langsung sebelum nomina: \"高い本\". Contoh: \"有名な人です\" (Dia orang terkenal).",
+  "mw": [
+   "Akhiran い hanya milik kata sifat-い; kata sifat-な butuh な sebelum nomina, sehingga 静かい salah.",
+   "な hanya dipakai sebelum nomina; di akhir kalimat kata sifat langsung diikuti です.",
+   "の menghubungkan dua nomina, bukan kata sifat dan nomina; きれい adalah kata sifat-な, sehingga butuh な."
+  ],
+  "ow": {
+   "い": "い adalah akhiran kata sifat-い; 静かい, 便利い dan きれいい tidak ada, sebab kata sifat-な butuh な sebelum nomina dan です di akhir.",
+   "が": "が menandai subjek, sehingga 元気が子どもたち atau 静かが町 memecah frasa nomina; kata sifat harus terhubung ke nomina dengan な, dan 便利が。 akan berakhir menggantung.",
+   "で": "で adalah bentuk-て atau penanda tempat, sehingga 静かで町 atau 便利で所 tidak menghubungkan kata sifat dengan nomina; mengakhiri dengan 静かで。 membuat kalimat menggantung.",
+   "な": "な benar tepat sebelum nomina, tetapi di akhir, seperti この公園は静かな。 atau とても便利な。, nomina hilang, dan kalimat butuh です.",
+   "に": "に mengubah kata sifat-な menjadi adverbia, seperti 静かに, sehingga 静かに町 atau 便利に所 tidak dapat menerangkan nomina; 便利に。 di akhir kalimat juga tidak lengkap.",
+   "の": "の menghubungkan dua nomina, seperti 私の町, tetapi tidak dapat menggabungkan kata sifat dengan nomina, sehingga 静かの町, きれいの人 dan 元気の子どもたち salah; な dibutuhkan.",
+   "ます": "ます adalah akhiran sopan khusus verba; kata sifat tidak dapat memakainya, sehingga 静かます tidak gramatikal, dan akhiran sopan di sini adalah です."
+  }
  },
  "na-adj-negative": {
   "t": "kata sifat-な: negatif dan lampau",
-  "x": "Kata sifat-な memakai です seperti kata benda: negatif \"ではありません\" atau \"じゃないです\", lampau \"でした\", negatif lampau \"ではありませんでした\". \"あの店は便利ではありません\" (Toko itu tidak praktis). Contoh: \"元気でした\", \"静かじゃないです\"."
+  "x": "Kata sifat-な dikonjugasikan seperti nomina dengan です: bentuk dasar tidak berubah, hanya tambahkan akhiran. Negatif \"ではありません\" (atau santai \"じゃないです\"), lampau \"でした\", negatif lampau \"ではありませんでした\". \"あの店は便利ではありません\" (Toko itu tidak praktis). \"きのうは暇でした\" (Kemarin saya senggang). Jangan meminjam akhiran kata sifat-い seperti くない atau かった, dan jangan mencampur \"ない\" dengan \"でした\". Polanya sama dengan 'Dia bukan pelajar', sehingga pelajar dapat memakai kembali kebiasaan nomina.",
+  "mw": [
+   "Kata sifat-な tidak pernah memakai akhiran kata sifat-い く; butuh では sebelum ありません.",
+   "Lampau kata sifat-な adalah でした, bukan akhiran kata sifat-い かったです.",
+   "Negatif lampau adalah ではありませんでした; ではないでした mencampur ない biasa dengan でした sopan."
+  ],
+  "ow": {
+   "い": "い tidak dapat mengikuti 便利 atau bentuk dasar kata sifat-な serupa; ia milik kata sifat-い, sehingga 便利いありません tidak gramatikal di sini.",
+   "いでした": "いでした bukan akhiran yang nyata; kata sifat-な memakai でした langsung, seperti 暇でした, tanpa い yang disisipkan.",
+   "いません": "いません adalah negatif verba いる (ada, untuk makhluk hidup), sehingga tidak dapat menegasikan kata sifat-な seperti 上手 dalam kalimat ini.",
+   "いませんでした": "いませんでした adalah negatif lampau いる, bukan kata sifat; 好きでは butuh ありませんでした untuk mengatakan anak itu tidak menyukai sayur.",
+   "かったです": "かったです adalah lampau kata sifat-い seperti 高い; 暇 adalah kata sifat-な, sehingga butuh でした.",
+   "く": "く adalah bentuk dasar adverbia atau negatif kata sifat-い; setelah 便利 ia salah karena kata sifat-な butuh では sebelum ありません.",
+   "くありません": "くありません menegasikan kata sifat-い seperti 高い; 有名 dan 上手では memakai ではありません dan ありません, sehingga salah dalam kalimat ini.",
+   "くなかったです": "くなかったです adalah negatif lampau kata sifat-い; 好きでは harus dilanjutkan dengan ありませんでした untuk menggambarkan kata sifat-な di masa lampau.",
+   "しません": "しません menegasikan する (melakukan); kalimat 上手では___ butuh ありません yang melengkapi ではありません, sehingga しません tidak bermakna.",
+   "でしょうか": "でしょうか mengajukan pertanyaan sopan, tetapi 昨日の夜は静か___ adalah pernyataan bahwa tenang lalu menjelaskan alasannya; butuh でした.",
+   "です": "です adalah kala kini, tetapi 昨日の夜 dan よく眠れました yang menyusul menempatkan ketenangan di masa lampau, sehingga harus でした.",
+   "ではありませんでした": "ではありませんでした adalah negatif lampau, tetapi 今も ('masih') dalam kalimat tentang kota ini menuntut negatif kini ではありません.",
+   "ではないでした": "ではないでした bukan bentuk yang sah; ない dan でした tidak dapat digabung, negatif lampau adalah ではありませんでした.",
+   "な": "な menghubungkan kata sifat-な dengan nomina sesudahnya, seperti 便利な店, tetapi di sini ありません mengikuti; negatif butuh では, bukan な.",
+   "ないでした": "ないでした tidak gramatikal; setelah では negatif lampau sopan harus ありませんでした, bukan ない plus でした.",
+   "ました": "ました adalah akhiran lampau verba dan tidak dapat menempel pada kata sifat-な 暇; predikat butuh でした.",
+   "ます": "ます adalah akhiran verba sopan dan tidak dapat mengikuti kata sifat-な 静か; kalimat butuh kopula でした untuk keadaan lampau."
+  }
  },
  "adj-and-noun": {
   "t": "kata sifat + kata benda",
-  "x": "Kata sifat diletakkan sebelum kata benda yang diterangkannya. Kata sifat-い tetap bentuknya: \"大きい犬\" (anjing besar). Kata sifat-な menambah な: \"静かな部屋\" (kamar yang tenang). Tidak perlu partikel di antaranya. Contoh: \"新しい車\", \"きれいな花\"."
+  "x": "Kata sifat diletakkan langsung sebelum nomina yang diterangkannya, tanpa partikel di antaranya. Kata sifat-い memakai bentuk kamusnya: \"大きい犬\" (anjing besar), \"新しい車\" (mobil baru). Kata sifat-な menambahkan な: \"静かな部屋\" (kamar yang tenang), \"きれいな花\" (bunga yang cantik). 大きい juga punya varian 大きな yang hanya dipakai sebelum nomina. Kesalahan umum: menghilangkan な, menambah の, atau memakai bentuk-て atau bentuk adverbia sebelum nomina. Untuk mengatakan 'dan' antarkata sifat, pakai bentuk-て.",
+  "mw": [
+   "Kata sifat-な membutuhkan な sebelum nomina; tanpa な kata sifat itu tidak dapat menerangkan nomina.",
+   "Menambahkan い atau akhiran lain pada きれい salah; hanya bentuk dasar きれい ditambah な yang dapat menerangkan nomina.",
+   "Antara kata sifat-い dan nomina tidak perlu の; の akan mengubah kata sifat menjadi frasa nomina."
+  ],
+  "ow": {
+   "い": "い tidak menempel pada きれい; kata sifat-な butuh な sebelum 花, dan きれいい bukan kata.",
+   "きれいな": "きれいな adalah penerang yang baik, tetapi dalam 新しい___を買いました kekosongan harus berupa nomina 車 yang diterangkan 新しい; きれいな akan menumpuk dua penerang tanpa nomina.",
+   "だ": "だ adalah kopula biasa dan tidak dapat menghubungkan きれい dengan 花; sebelum nomina, kata sifat-な butuh な, bukan だ.",
+   "にぎやかで": "にぎやかで adalah bentuk-て (ramai dan ...), dipakai menyambung klausa, bukan menerangkan 町 secara langsung; ここは___町です butuh にぎやかな.",
+   "にぎやかなら": "にぎやかなら berarti 'jika ramai', yaitu kondisional; tidak dapat menerangkan 町 di sini, yang butuh bentuk atributif にぎやかな.",
+   "にぎやかに": "にぎやかに adalah bentuk adverbia yang menerangkan verba; sebelum nomina 町 kata sifat-な harus berbentuk にぎやかな.",
+   "の": "の tidak dapat menghubungkan kata sifat-な dan nomina dalam きれい___花; kata sifat harus memakai な agar menerangkan 花 langsung.",
+   "冷たいの": "冷たいの berarti 'yang dingin' dan sudah menggantikan nomina, jadi tidak dapat berada sebelum 飲み物; pakai 冷たい saja.",
+   "冷たく": "冷たく adalah bentuk adverbia atau bentuk dasar-te; sebelum nomina 飲み物 kata sifat-い harus tetap 冷たい.",
+   "冷たければ": "冷たければ adalah kondisional yang berarti 'jika dingin', sehingga tidak dapat menerangkan 飲み物 dalam 冷たい飲み物をください.",
+   "大きく": "大きく adalah bentuk adverbia dan tidak dapat menerangkan nomina 犬 atau 象; sebelum nomina pakai 大きな atau 大きい.",
+   "大きくて": "大きくて adalah bentuk-て untuk menyambung klausa ('besar dan ...'); tidak dapat langsung berada sebelum 犬 atau 象 sebagai penerang nomina.",
+   "大きければ": "大きければ adalah kondisional yang berarti 'jika besar', sehingga tidak menerangkan nomina 犬 atau 象 dalam kalimat ini.",
+   "好きな": "好きな adalah penerang yang sah yang berarti 'disukai', tetapi 新しい___を買いました sudah punya kata sifat 新しい dan butuh nomina seperti 車, bukan kata sifat lain.",
+   "静かに": "静かに adalah adverbia yang berarti 'dengan tenang' dan tidak dapat mengisi tempat nomina setelah 新しい; ia bukan nomina maupun kendaraan yang dapat dibeli."
+  }
  },
  "adj-te-connect": {
   "t": "bentuk て kata sifat: dan",
-  "x": "Untuk menggabungkan kata sifat dalam satu kalimat, pakai bentuk て: kata sifat-い mengubah い menjadi \"くて\", kata sifat-な menambah \"で\": \"この町は小さくて静かです\" (Kota ini kecil dan tenang). Contoh: \"安くておいしいです\", \"きれいで便利です\"."
+  "x": "Untuk menggabungkan dua deskripsi dalam satu kalimat, pakai bentuk-て dari kata sifat pertama. Pada kata sifat-い, い berubah menjadi くて: \"小さい\" menjadi \"小さくて\", sehingga \"この町は小さくて静かです\" (Kota ini kecil dan tenang). Pada kata sifat-な tambahkan で: \"きれいで広いです\" (Bersih dan luas). Hanya kata sifat terakhir yang membawa です dan kala. Jangan pakai いて, pola verba, pada kata sifat-い, dan jangan pakai くて setelah kata sifat-な. Ini menghubungkan sifat; berbeda dari penerang nomina.",
+  "mw": [
+   "Kata sifat-い tidak memakai いて; い terakhir berubah menjadi くて untuk menyambungnya.",
+   "Kata sifat-な memakai で, bukan くて, karena ia bukan kata sifat-い.",
+   "Partikel に membentuk adverbia; untuk menghubungkan dua kata sifat, kata sifat-な butuh で."
+  ],
+  "ow": {
+   "いて": "いて adalah pola bentuk-て verba (seperti 歩いて), bukan kata sifat; 小さい, 安い, 大きい dan 明るい harus mengubah い menjadi くて dalam kalimat ini.",
+   "いで": "いで bukan penghubung kata sifat yang sah; kata sifat-い seperti 大きい dan 明るい butuh くて, sedangkan kata sifat-な memakai で tanpa い.",
+   "くく": "くく bukan bentuk kata sifat apa pun; bentuk-て yang benar dari 小さい atau 安い mengganti い terakhir dengan くて.",
+   "くて": "くて hanya untuk kata sifat-い; きれい dan 親切 adalah kata sifat-な, sehingga butuh で sebelum kata sifat berikutnya dalam kalimat ini.",
+   "て": "て saja tidak dapat menempel pada bentuk dasar kata sifat seperti 小さ atau きれい; kata sifat-い butuh くて dan kata sifat-な butuh で untuk menghubungkan dua deskripsi.",
+   "で": "で cocok setelah kata sifat-な, tetapi 小さ, 安, 大き dan 明る di sini adalah bentuk dasar kata sifat-い, sehingga butuh くて untuk menyambung kata sifat berikutnya.",
+   "に": "に membentuk adverbia atau menandai tempat atau sasaran; untuk mengatakan 'dan' antara きれい dan 広い, atau 親切 dan おもしろい, dibutuhkan で."
+  }
  },
  "interrogatives": {
   "t": "何・誰・いつ・どこ・どう",
-  "x": "Kata tanya tetap berada di tempat jawabannya, dan \"か\" mengakhiri kalimat: \"誕生日はいつですか\" (Kapan ulang tahun Anda?). Yaitu 何 (apa), 誰 (siapa), いつ (kapan), どこ (di mana), どう (bagaimana). Contoh: \"これは何ですか\", \"あの人は誰ですか\"."
+  "x": "Kata tanya menggantikan informasi yang belum diketahui, dan か menutup kalimat: \"誕生日はいつですか\" (Kapan ulang tahunmu?). Yang pokok adalah 何 (apa), 誰 atau だれ (siapa), いつ (kapan), どこ (di mana) dan どう (bagaimana). Pakai 何 untuk benda: \"これは何ですか\" (Ini apa?). Pakai 誰 untuk orang: \"あの人は誰ですか\" (Siapa orang itu?). Jawab dengan mengganti informasi sebenarnya: \"来月の五日です\" (Tanggal lima bulan depan). Bila kata tanya adalah subjek, pakai が, bukan は: \"誰が来ましたか\" (Siapa yang datang?). Untuk harga pakai いくら, untuk menghitung pakai いくつ.",
+  "mw": [
+   "Kata tanya yang menanyakan subjek tidak dapat menjadi topik, jadi memakai が, bukan は.",
+   "Memakai どこ (di mana) untuk pertanyaan tanggal memberi jenis jawaban yang salah; tanggal atau waktu butuh いつ.",
+   "誰 hanya menanyakan orang; benda seperti pulpen atau buku butuh 何 (apa)."
+  ],
+  "ow": {
+   "いくつ": "いくつ menanyakan jumlah benda atau usia, tetapi kalimat ini menanyakan tanggal, benda atau orang, sehingga jumlah tidak cocok.",
+   "いくら": "いくら menanyakan harga, padahal jawaban di sini adalah tanggal, nama, pulpen, kamus atau ibu, sehingga pertanyaan uang tidak masuk akal.",
+   "いつ": "いつ menanyakan kapan; benar untuk ulang tahun dan ujian, tetapi pada pertanyaan siapa dan apa, jawabannya (Pak Tanaka, pulpen, kamus, ibu) bukan waktu.",
+   "だれ": "だれ menanyakan siapa dan butuh orang sebagai jawaban; untuk tanggal ujian, 'Senin depan' adalah waktu, dan untuk tas, kamus adalah benda, sehingga tidak cocok.",
+   "どう": "どう menanyakan bagaimana keadaan sesuatu, tetapi pertanyaan ini butuh tanggal, orang atau benda sebagai jawaban, bukan kondisi.",
+   "どこ": "どこ menanyakan di mana dan mengharapkan tempat, tetapi jawaban di sini adalah tanggal, orang, pulpen atau kamus, yang semuanya bukan lokasi.",
+   "誰": "誰 menanyakan siapa dan butuh orang; untuk ulang tahun jawabannya tanggal, dan untuk pulpen atau tas jawabannya benda, sehingga salah di situ."
+  }
  },
  "ikura-price": {
   "t": "いくら: berapa harganya",
-  "x": "Tanyakan harga dengan \"いくらですか\": \"このりんごはいくらですか\" (Berapa harga apel ini?). Jawab dengan angka ditambah \"円\": \"百円です\". Untuk menanyakan total, katakan \"全部でいくらですか\". Contoh: \"これはいくらですか\", \"二百円です\"."
+  "x": "Pakai いくら untuk menanyakan harga: \"このりんごはいくらですか\" (Berapa harga apel ini?). Letakkan barang di depan dengan は, lalu いくら, lalu ですか. Jawab dengan angka plus 円: \"一つ百円です\" (Satu 100 yen). Untuk total, tambahkan 全部で atau 合計で: \"全部でいくらですか\" (Berapa semuanya?). Untuk lampau, ganti です dengan でした: \"切符はいくらでしたか\" (Berapa harga tiketnya?). Kesalahan umum: memakai 何 atau どこ di tempat いくら, atau mengakhiri jawaban dengan ます, bukan です. Jangan tertukar dengan いくつ, yang menanyakan jumlah benda atau usia, bukan harga.",
+  "mw": [
+   "何 menanyakan apa sesuatu itu, sehingga tidak dapat menanyakan harga; pertanyaan harga butuh いくら.",
+   "ます adalah akhiran verba dan tidak dapat mengikuti harga seperti 千円; jawaban nomina diakhiri です.",
+   "どこ menanyakan tempat, sehingga tidak dapat menanyakan berapa totalnya; pakai いくら."
+  ],
+  "ow": {
+   "いつ": "いつ menanyakan kapan, tetapi kalimat ini menanyakan berapa harga sesuatu dan jawabannya jumlah seperti 100 yen atau 3.000 yen, bukan waktu.",
+   "か": "か adalah partikel tanya dan jawaban \"千円___\" adalah pernyataan, sehingga menambah か mengubah jawaban menjadi pertanyaan, bukan menyebut harga.",
+   "が": "が menandai subjek dan tidak dapat mengakhiri jawaban \"千円___\"; kalimat butuh kopula です untuk mengatakan bahwa payung itu seribu yen.",
+   "だれ": "だれ menanyakan siapa dan butuh orang sebagai jawaban, tetapi jawaban di sini adalah harga seperti 2.000 yen, 1.000 yen atau 500 yen.",
+   "どこ": "どこ menanyakan di mana dan mengharapkan tempat, padahal jawaban penjual berupa jumlah uang, sehingga tidak dapat menggantikan いくら dalam pertanyaan ini.",
+   "どれ": "どれ menanyakan yang mana di antara beberapa barang, tetapi pertanyaan di sini adalah total harga kue, yang dijawab dengan jumlah uang.",
+   "ます": "ます menempel pada bentuk dasar verba, bukan nomina seperti 千円, sehingga \"千円ます\" tidak gramatikal; akhiran nomina yang sopan adalah です.",
+   "何": "何 menanyakan apa sesuatu itu dan akan dijawab dengan benda, tetapi jawaban di sini adalah jumlah uang, sehingga いくら yang dibutuhkan.",
+   "誰": "誰 menanyakan siapa dan butuh orang, tetapi jawaban di sini adalah harga seperti 100 yen atau 3.000 yen, sehingga tidak cocok."
+  }
  },
  "numbers-basic": {
   "t": "angka 1–10.000",
-  "x": "Angka dibentuk dari 一二三四五六七八九十 dan satuan: 百 (100), 千 (1.000), 万 (10.000). \"千五百\" adalah 1.500. Bacaan khusus: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3.000 さんぜん. Contoh: \"二十五\", \"三百円\", \"一万円\"."
+  "x": "Bilangan dibentuk dari 一二三四五六七八九十 ditambah satuan 百 (100), 千 (1.000) dan 万 (10.000). Sebut satuan terbesar dahulu lalu tambahkan yang lebih kecil: \"千五百\" adalah 1.500 dan \"百二十\" adalah 120. 百 dan 千 berdiri sendiri untuk 100 dan 1.000, tetapi 10.000 selalu 一万. Perubahan bunyi: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3.000 さんぜん, 8.000 はっせん. Harga berakhir 円 dan です: \"この本は千五百円です\" (Buku ini harganya 1.500 yen). Orang memakai 人 dan います: \"学生が八千人います\" (Ada 8.000 pelajar).",
+  "mw": [
+   "百 dan 千 berdiri sendiri untuk 100 dan 1.000, sehingga menambah 一 sebelumnya terdengar tidak wajar.",
+   "Bilangan 10.000 adalah 一万, tidak pernah 万 saja, sehingga 一 tidak boleh dibuang.",
+   "300 dibaca さんびゃく dengan b bersuara, bukan さんひゃく; 600 dan 800 juga berubah."
+  ],
+  "ow": {
+   "あります": "あります untuk benda mati, tetapi 学生 (pelajar) adalah manusia, sehingga います dibutuhkan; ia benar untuk benda seperti buku.",
+   "が": "が adalah partikel dan tidak dapat mengakhiri pernyataan harga; kalimat ini butuh kopula です setelah jumlah yen.",
+   "します": "します berarti melakukan; tidak dapat menyatakan ada 8.000 pelajar dan tidak dapat mengikuti harga, yang butuh です atau います.",
+   "できます": "できます berarti dapat melakukan, sehingga tidak menyatakan harga atau jumlah pelajar dan tidak dapat melengkapi kalimat ini.",
+   "ます": "ます adalah akhiran verba dan tidak dapat menempel langsung pada nomina seperti 千五百円; harga ditutup dengan です.",
+   "を": "を menandai objek langsung dan tidak dapat mengakhiri kalimat yang menyatakan harga; kalimat butuh です setelah jumlah yen.",
+   "一万": "一万 adalah 10.000, tetapi sepuluh koin 100 yen berjumlah 1.000 yen, sehingga sepuluh kali terlalu besar untuk kekosongan ini.",
+   "十": "十 hanya 10, tetapi sepuluh koin 100 yen berjumlah 1.000 yen, sehingga jumlahnya jauh terlalu kecil.",
+   "百": "百 adalah 100 yen, hanya satu koin; sepuluh koin 100 yen berjumlah 1.000 yen, sehingga 百 tidak cocok."
+  }
  },
  "time-clock": {
   "t": "jam: 時・分",

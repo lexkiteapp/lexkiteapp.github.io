@@ -75,7 +75,36 @@
    "tenses": [
     "masen"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N1 は N2 ではありません / N2 じゃないです",
+   "mistakes": [
+    {
+     "wrong": "これはペンありません。",
+     "right": "これはペンではありません。"
+    },
+    {
+     "wrong": "私は学生じゃありませんです。",
+     "right": "私は学生ではありません。"
+    },
+    {
+     "wrong": "田中さんは医者ではないます。",
+     "right": "田中さんは医者ではありません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "これはペンではありません。",
+     "en": "This is not a pen."
+    },
+    {
+     "s": "田中さんは医者ではありません。",
+     "en": "Mr. Tanaka is not a doctor."
+    },
+    {
+     "s": "私は学生じゃないです。",
+     "en": "I am not a student."
+    }
+   ]
   },
   {
    "id": "desu-past",
@@ -89,7 +118,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N1 は N2 でした / N2 ではありませんでした",
+   "mistakes": [
+    {
+     "wrong": "昨日は雨ました。",
+     "right": "昨日は雨でした。"
+    },
+    {
+     "wrong": "昨日は休みですた。",
+     "right": "昨日は休みでした。"
+    },
+    {
+     "wrong": "先週の試験は簡単ないでした。",
+     "right": "先週の試験は簡単ではありませんでした。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "昨日は雨でした。",
+     "en": "Yesterday was rainy."
+    },
+    {
+     "s": "父は先生でした。",
+     "en": "My father was a teacher."
+    },
+    {
+     "s": "おとといは日曜日ではありませんでした。",
+     "en": "The day before yesterday was not Sunday."
+    }
+   ]
   },
   {
    "id": "ka-question",
@@ -103,7 +161,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "文 (ます形 / です) + か。",
+   "mistakes": [
+    {
+     "wrong": "あなたは先生ですが。",
+     "right": "あなたは先生ですか。"
+    },
+    {
+     "wrong": "お元気ですに。",
+     "right": "お元気ですか。"
+    },
+    {
+     "wrong": "トイレはどこをですか。",
+     "right": "トイレはどこですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "あなたは先生ですか。",
+     "en": "Are you a teacher?"
+    },
+    {
+     "s": "田中さんは何を飲みますか。",
+     "en": "What will Mr. Tanaka drink?"
+    },
+    {
+     "s": "トイレはどこですか。",
+     "en": "Where is the restroom?"
+    }
+   ]
   },
   {
    "id": "wa-topic",
@@ -181,7 +268,36 @@
    "example": "これは私の本です。",
    "example_en": "This is my book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N1 の N2（N1 = 持ち主・種類、N2 = 中心の名詞）",
+   "mistakes": [
+    {
+     "wrong": "私が本です。",
+     "right": "私の本です。"
+    },
+    {
+     "wrong": "これは田中さんを車です。",
+     "right": "これは田中さんの車です。"
+    },
+    {
+     "wrong": "私は日本語に先生です。",
+     "right": "私は日本語の先生です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "これは私の本です。",
+     "en": "This is my book."
+    },
+    {
+     "s": "田中さんの傘は青いです。",
+     "en": "Mr. Tanaka's umbrella is blue."
+    },
+    {
+     "s": "私は日本語の先生です。",
+     "en": "I am a Japanese teacher."
+    }
+   ]
   },
   {
    "id": "ga-subject",
@@ -263,7 +379,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "時間・曜日・日付 に V（例：七時に起きます）",
+   "mistakes": [
+    {
+     "wrong": "七時を起きます。",
+     "right": "七時に起きます。"
+    },
+    {
+     "wrong": "日曜日で友達に会います。",
+     "right": "日曜日に友達に会います。"
+    },
+    {
+     "wrong": "今日に学校へ行きます。",
+     "right": "今日学校へ行きます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "七時に起きます。",
+     "en": "I get up at seven."
+    },
+    {
+     "s": "土曜日に部屋を掃除します。",
+     "en": "I clean my room on Saturday."
+    },
+    {
+     "s": "授業は九時半に始まります。",
+     "en": "Class starts at half past nine."
+    }
+   ]
   },
   {
    "id": "ni-destination",
@@ -347,7 +492,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N（手段・道具）で V（例：バスで行きます）",
+   "mistakes": [
+    {
+     "wrong": "バスを会社へ行きます。",
+     "right": "バスで会社へ行きます。"
+    },
+    {
+     "wrong": "おはしに ご飯を食べます。",
+     "right": "おはしでご飯を食べます。"
+    },
+    {
+     "wrong": "鉛筆が名前を書きます。",
+     "right": "鉛筆で名前を書きます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "電車で学校へ来ました。",
+     "en": "I came to school by train."
+    },
+    {
+     "s": "ペンで名前を書きます。",
+     "en": "I write my name with a pen."
+    },
+    {
+     "s": "日本語で話してください。",
+     "en": "Please speak in Japanese."
+    }
+   ]
   },
   {
    "id": "to-with",
@@ -361,7 +535,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N（人）と V　／　N1 と N2",
+   "mistakes": [
+    {
+     "wrong": "私は友達を映画を見ます。",
+     "right": "私は友達と映画を見ます。"
+    },
+    {
+     "wrong": "スーパーでりんごをみかんを買いました。",
+     "right": "スーパーでりんごとみかんを買いました。"
+    },
+    {
+     "wrong": "私はきのう兄がけんかしました。",
+     "right": "私はきのう兄とけんかしました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "友達と映画を見ます。",
+     "en": "I watch a movie with a friend."
+    },
+    {
+     "s": "朝はパンと卵を食べます。",
+     "en": "In the morning I eat bread and eggs."
+    },
+    {
+     "s": "母と買い物に行きます。",
+     "en": "I go shopping with my mother."
+    }
+   ]
   },
   {
    "id": "kara-made",
@@ -375,7 +578,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N1 から N2 まで　（時間・場所の始まりと終わり）",
+   "mistakes": [
+    {
+     "wrong": "九時までに五時から働きます。",
+     "right": "九時から五時まで働きます。"
+    },
+    {
+     "wrong": "駅で家まで歩きます。",
+     "right": "駅から家まで歩きます。"
+    },
+    {
+     "wrong": "月曜日から金曜日から学校があります。",
+     "right": "月曜日から金曜日まで学校があります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "九時から五時まで働きます。",
+     "en": "I work from nine to five."
+    },
+    {
+     "s": "家から学校まで自転車で行きます。",
+     "en": "I go from home to school by bicycle."
+    },
+    {
+     "s": "昼休みは十二時から一時までです。",
+     "en": "Lunch break is from twelve to one."
+    }
+   ]
   },
   {
    "id": "ya-list",
@@ -387,7 +619,36 @@
    "example": "机の上に本やノートがあります。",
    "example_en": "There are books and notebooks on the desk.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N1 や N2 (など)　（例の一部を並べる）",
+   "mistakes": [
+    {
+     "wrong": "机の上に本とノートなどがあります。",
+     "right": "机の上に本やノートなどがあります。"
+    },
+    {
+     "wrong": "私は犬を猫などの動物が好きです。",
+     "right": "私は犬や猫などの動物が好きです。"
+    },
+    {
+     "wrong": "店で野菜でや果物を買いました。",
+     "right": "店で野菜や果物を買いました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "机の上に本やノートがあります。",
+     "en": "There are books, notebooks and so on on the desk."
+    },
+    {
+     "s": "りんごやバナナを買いました。",
+     "en": "I bought apples, bananas and so on."
+    },
+    {
+     "s": "公園には子どもやお年寄りなどがいます。",
+     "en": "In the park there are children, elderly people and others."
+    }
+   ]
   },
   {
    "id": "kore-sore-are",
@@ -401,7 +662,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "これ／それ／あれ／どれ は N です（代名詞は単独で使い、名詞は続けない）",
+   "mistakes": [
+    {
+     "wrong": "これ本は私のです。",
+     "right": "これは私の本です。"
+    },
+    {
+     "wrong": "あれは何の山ですか。それは富士山です。（遠くの山を二人で見ていて）",
+     "right": "あれは何という山ですか。あれは富士山です。"
+    },
+    {
+     "wrong": "どれは田中さんの傘ですか。",
+     "right": "どれが田中さんの傘ですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "これは私の新しい時計です。",
+     "en": "This is my new watch."
+    },
+    {
+     "s": "それは誰の傘ですか。",
+     "en": "Whose umbrella is that?"
+    },
+    {
+     "s": "あれは学校です。どれがあなたの靴ですか。",
+     "en": "That over there is a school. Which ones are your shoes?"
+    }
+   ]
   },
   {
    "id": "kono-sono-ano",
@@ -415,7 +705,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "この／その／あの／どの + N は〜です（指示語は名詞の前に置く）",
+   "mistakes": [
+    {
+     "wrong": "これ本は私のです。",
+     "right": "この本は私のです。"
+    },
+    {
+     "wrong": "あれ人は田中さんです。",
+     "right": "あの人は田中さんです。"
+    },
+    {
+     "wrong": "どれ傘があなたのですか。",
+     "right": "どの傘があなたのですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この本はとても面白いです。",
+     "en": "This book is very interesting."
+    },
+    {
+     "s": "あの建物は市役所です。",
+     "en": "That building over there is the city hall."
+    },
+    {
+     "s": "どの人が田中さんですか。",
+     "en": "Which person is Mr. Tanaka?"
+    }
+   ]
   },
   {
    "id": "koko-soko-asoko",
@@ -429,7 +748,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "ここ／そこ／あそこ／どこ は N です；N は ここ／そこ／あそこ／どこ です",
+   "mistakes": [
+    {
+     "wrong": "トイレはあれです。",
+     "right": "トイレはあそこです。"
+    },
+    {
+     "wrong": "駅はどれですか。",
+     "right": "駅はどこですか。"
+    },
+    {
+     "wrong": "これは私の部屋です。（部屋に入って、場所を説明して）",
+     "right": "ここは私の部屋です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ここは私の部屋です。",
+     "en": "This is my room."
+    },
+    {
+     "s": "トイレはあそこです。",
+     "en": "The restroom is over there."
+    },
+    {
+     "s": "駅はどこですか。",
+     "en": "Where is the station?"
+    }
+   ]
   },
   {
    "id": "aru-iru",
@@ -478,7 +826,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "場所 に もの が あります / います · もの は 場所 に あります",
+   "mistakes": [
+    {
+     "wrong": "部屋でテレビがあります。",
+     "right": "部屋にテレビがあります。"
+    },
+    {
+     "wrong": "いすの下に猫があります。",
+     "right": "いすの下に猫がいます。"
+    },
+    {
+     "wrong": "駅の前に銀行はあります。",
+     "right": "駅の前に銀行があります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "部屋にテレビがあります。",
+     "en": "There is a TV in the room."
+    },
+    {
+     "s": "教室に学生がいます。",
+     "en": "There are students in the classroom."
+    },
+    {
+     "s": "図書館は駅の前にあります。",
+     "en": "The library is in front of the station."
+    }
+   ]
   },
   {
    "id": "position-words",
@@ -492,7 +869,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N1 の 上・下・中・前・後ろ・横・隣 に N2 が あります",
+   "mistakes": [
+    {
+     "wrong": "机下に鞄があります。",
+     "right": "机の下に鞄があります。"
+    },
+    {
+     "wrong": "箱の中で本があります。",
+     "right": "箱の中に本があります。"
+    },
+    {
+     "wrong": "学校に隣に公園があります。",
+     "right": "学校の隣に公園があります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "机の下に鞄があります。",
+     "en": "There is a bag under the desk."
+    },
+    {
+     "s": "箱の中に猫がいます。",
+     "en": "There is a cat in the box."
+    },
+    {
+     "s": "学校の隣に公園があります。",
+     "en": "There is a park next to the school."
+    }
+   ]
   },
   {
    "id": "masu-present",
@@ -506,7 +912,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V ます形 (語幹 + ます) · 否定 ません · 過去 ました",
+   "mistakes": [
+    {
+     "wrong": "毎日、水を飲みでした。",
+     "right": "毎日、水を飲みます。"
+    },
+    {
+     "wrong": "明日、友達に会いました。",
+     "right": "明日、友達に会います。"
+    },
+    {
+     "wrong": "毎朝、六時に起きです。",
+     "right": "毎朝、六時に起きます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "毎日、水を飲みます。",
+     "en": "I drink water every day."
+    },
+    {
+     "s": "明日、友達に会います。",
+     "en": "I will meet a friend tomorrow."
+    },
+    {
+     "s": "毎朝、六時に起きます。",
+     "en": "I get up at six every morning."
+    }
+   ]
   },
   {
    "id": "masen-negative",
@@ -520,7 +955,36 @@
    "tenses": [
     "masen"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V語幹 + ません（食べます → 食べません）· あまり／全然 + 〜ません",
+   "mistakes": [
+    {
+     "wrong": "私は肉を食べないです。",
+     "right": "私は肉を食べません。"
+    },
+    {
+     "wrong": "私は全然分かります。",
+     "right": "私は全然分かりません。"
+    },
+    {
+     "wrong": "私は肉を食べませんです。",
+     "right": "私は肉を食べません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は肉を食べません。",
+     "en": "I do not eat meat."
+    },
+    {
+     "s": "明日は学校へ行きません。",
+     "en": "I will not go to school tomorrow."
+    },
+    {
+     "s": "私はあまりお酒を飲みません。",
+     "en": "I do not drink alcohol very much."
+    }
+   ]
   },
   {
    "id": "mashita-past",
@@ -569,7 +1033,36 @@
    "tenses": [
     "masendeshita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V語幹 + ませんでした（食べます → 食べませんでした）",
+   "mistakes": [
+    {
+     "wrong": "今朝は何も食べませんでしたです。",
+     "right": "今朝は何も食べませんでした。"
+    },
+    {
+     "wrong": "昨日は誰も学校へ行きませんました。",
+     "right": "昨日は誰も学校へ行きませんでした。"
+    },
+    {
+     "wrong": "昨日は何も食べないでした。",
+     "right": "昨日は何も食べませんでした。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今朝は何も食べませんでした。",
+     "en": "I did not eat anything this morning."
+    },
+    {
+     "s": "昨日は誰も学校へ行きませんでした。",
+     "en": "Nobody went to school yesterday."
+    },
+    {
+     "s": "先月は一度も料理をしませんでした。",
+     "en": "I did not cook even once last month."
+    }
+   ]
   },
   {
    "id": "mashou-invite",
@@ -583,7 +1076,36 @@
    "tenses": [
     "mashou"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V語幹 + ましょう（行きます → 行きましょう）· 一緒に／さあ + 〜ましょう",
+   "mistakes": [
+    {
+     "wrong": "一緒に昼ご飯を食べでしょう。",
+     "right": "一緒に昼ご飯を食べましょう。"
+    },
+    {
+     "wrong": "一緒に昼ご飯を食べますましょう。",
+     "right": "一緒に昼ご飯を食べましょう。"
+    },
+    {
+     "wrong": "もう始めましょうでした。",
+     "right": "もう始めましょう。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "一緒に昼ご飯を食べましょう。",
+     "en": "Let's eat lunch together."
+    },
+    {
+     "s": "そろそろ行きましょう。",
+     "en": "Let's go soon."
+    },
+    {
+     "s": "少し休みましょう。",
+     "en": "Let's rest a little."
+    }
+   ]
   },
   {
    "id": "masenka-invite",
@@ -597,7 +1119,36 @@
    "tenses": [
     "masen"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V ます形 → 〜ませんか（誘い）／ 返事：いいですね・ええ、ぜひ",
+   "mistakes": [
+    {
+     "wrong": "明日、一緒にコーヒーを飲みましたか。",
+     "right": "明日、一緒にコーヒーを飲みませんか。"
+    },
+    {
+     "wrong": "今度の日曜日、遊びに行きません。",
+     "right": "今度の日曜日、遊びに行きませんか。"
+    },
+    {
+     "wrong": "今晩、一緒に食事をしませんでしたか。",
+     "right": "今晩、一緒に食事をしませんか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明日の午後、一緒にコーヒーを飲みませんか。",
+     "en": "Would you like to have coffee together tomorrow afternoon?"
+    },
+    {
+     "s": "来週、一緒に映画を見ませんか。",
+     "en": "Would you like to watch a movie together next week?"
+    },
+    {
+     "s": "今度の土曜日、うちへ遊びに来ませんか。",
+     "en": "Would you like to come over to my house this coming Saturday?"
+    }
+   ]
   },
   {
    "id": "tai-want",
@@ -646,7 +1197,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V て形 ＋ ください（書く→書いて、読む→読んで）／ N を ください",
+   "mistakes": [
+    {
+     "wrong": "この本を読んてください。",
+     "right": "この本を読んでください。"
+    },
+    {
+     "wrong": "ちょっと待ちてください。",
+     "right": "ちょっと待ってください。"
+    },
+    {
+     "wrong": "ドアを開けるください。",
+     "right": "ドアを開けてください。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ここに名前を書いてください。",
+     "en": "Please write your name here."
+    },
+    {
+     "s": "もう一度、言ってください。",
+     "en": "Please say it once more."
+    },
+    {
+     "s": "水をください。",
+     "en": "Please give me some water."
+    }
+   ]
   },
   {
    "id": "i-adj-present",
@@ -660,7 +1240,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "い-adj（〜い）＋ です／い-adj ＋ N（広い部屋）",
+   "mistakes": [
+    {
+     "wrong": "この部屋は広いだです。",
+     "right": "この部屋は広いです。"
+    },
+    {
+     "wrong": "冬の朝はとても寒います。",
+     "right": "冬の朝はとても寒いです。"
+    },
+    {
+     "wrong": "今日は寒いません。",
+     "right": "今日は寒いです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この部屋は広いです。",
+     "en": "This room is spacious."
+    },
+    {
+     "s": "今日は寒いです。",
+     "en": "It is cold today."
+    },
+    {
+     "s": "あの先生はやさしい人です。",
+     "en": "That teacher is a kind person."
+    }
+   ]
   },
   {
    "id": "i-adj-negative",
@@ -674,7 +1283,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "い-adj（〜い）→ 〜くないです／〜くありません",
+   "mistakes": [
+    {
+     "wrong": "この本は高いじゃないです。",
+     "right": "この本は高くないです。"
+    },
+    {
+     "wrong": "この部屋は広くありませんです。",
+     "right": "この部屋は広くありません。"
+    },
+    {
+     "wrong": "あの店はいくないです。",
+     "right": "あの店はよくないです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この本は高くないです。",
+     "en": "This book is not expensive."
+    },
+    {
+     "s": "今日はあまり暑くありません。",
+     "en": "It is not very hot today."
+    },
+    {
+     "s": "この問題は難しくないです。",
+     "en": "This question is not difficult."
+    }
+   ]
   },
   {
    "id": "i-adj-past",
@@ -688,7 +1326,36 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "い-adj（〜い）→ 〜かったです／〜くなかったです",
+   "mistakes": [
+    {
+     "wrong": "昨日は暑いでした。",
+     "right": "昨日は暑かったです。"
+    },
+    {
+     "wrong": "この映画は面白くないでした。",
+     "right": "この映画は面白くなかったです。"
+    },
+    {
+     "wrong": "昨日の天気はいかったです。",
+     "right": "昨日の天気はよかったです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "昨日は暑かったです。",
+     "en": "It was hot yesterday."
+    },
+    {
+     "s": "先月の旅行は楽しかったです。",
+     "en": "Last month's trip was fun."
+    },
+    {
+     "s": "きのうのパーティーはあまり楽しくなかったです。",
+     "en": "Yesterday's party was not much fun."
+    }
+   ]
   },
   {
    "id": "na-adj-present",
@@ -702,7 +1369,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "な-adj ＋ です／な ＋ N（静か です／静かな 町）",
+   "mistakes": [
+    {
+     "wrong": "静かい町が好きです。",
+     "right": "静かな町が好きです。"
+    },
+    {
+     "wrong": "この町は静かなです。",
+     "right": "この町は静かです。"
+    },
+    {
+     "wrong": "彼女はきれいの人です。",
+     "right": "彼女はきれいな人です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "静かな町が好きです。",
+     "en": "I like quiet towns."
+    },
+    {
+     "s": "この店はとても便利です。",
+     "en": "This shop is very convenient."
+    },
+    {
+     "s": "元気な子どもたちが公園を走っています。",
+     "en": "Lively children are running in the park."
+    }
+   ]
   },
   {
    "id": "na-adj-negative",
@@ -716,7 +1412,36 @@
    "tenses": [
     "masen"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "な-adj(語幹) + ではありません / でした / ではありませんでした",
+   "mistakes": [
+    {
+     "wrong": "あの店は便利くありません。",
+     "right": "あの店は便利ではありません。"
+    },
+    {
+     "wrong": "きのうは暇かったです。",
+     "right": "きのうは暇でした。"
+    },
+    {
+     "wrong": "子どものとき、野菜が好きではないでした。",
+     "right": "子どものとき、野菜が好きではありませんでした。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この町は静かではありません。",
+     "en": "This town is not quiet."
+    },
+    {
+     "s": "昨日は元気でした。",
+     "en": "I was well yesterday."
+    },
+    {
+     "s": "その映画は有名ではありませんでした。",
+     "en": "That movie was not famous."
+    }
+   ]
   },
   {
    "id": "adj-and-noun",
@@ -730,7 +1455,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "い-adj + N / な-adj + な + N / 大きな + N",
+   "mistakes": [
+    {
+     "wrong": "きれい花を買いました。",
+     "right": "きれいな花を買いました。"
+    },
+    {
+     "wrong": "きれいいな花を買いました。",
+     "right": "きれいな花を買いました。"
+    },
+    {
+     "wrong": "新しいの車を買いました。",
+     "right": "新しい車を買いました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "大きい犬を見ました。",
+     "en": "I saw a big dog."
+    },
+    {
+     "s": "静かな部屋で勉強します。",
+     "en": "I study in a quiet room."
+    },
+    {
+     "s": "冷たい水をください。",
+     "en": "Please give me some cold water."
+    }
+   ]
   },
   {
    "id": "adj-te-connect",
@@ -744,7 +1498,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "い-adj(〜い→〜くて) / な-adj + で + adj",
+   "mistakes": [
+    {
+     "wrong": "この町は小さいて静かです。",
+     "right": "この町は小さくて静かです。"
+    },
+    {
+     "wrong": "この部屋はきれいくて広いです。",
+     "right": "この部屋はきれいで広いです。"
+    },
+    {
+     "wrong": "彼は親切にておもしろい人です。",
+     "right": "彼は親切でおもしろい人です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この町は小さくて静かです。",
+     "en": "This town is small and quiet."
+    },
+    {
+     "s": "このカメラは安くて便利です。",
+     "en": "This camera is cheap and convenient."
+    },
+    {
+     "s": "彼女はきれいで親切です。",
+     "en": "She is pretty and kind."
+    }
+   ]
   },
   {
    "id": "interrogatives",
@@ -758,7 +1541,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "何・誰（だれ）・いつ・どこ・どう ＋ です／が ＋ か（答えの位置に疑問詞）",
+   "mistakes": [
+    {
+     "wrong": "誰は来ましたか。",
+     "right": "誰が来ましたか。"
+    },
+    {
+     "wrong": "誕生日はどこですか。",
+     "right": "誕生日はいつですか。"
+    },
+    {
+     "wrong": "これは誰ですか。",
+     "right": "これは何ですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "あの人は誰ですか。",
+     "en": "Who is that person?"
+    },
+    {
+     "s": "駅はどこですか。",
+     "en": "Where is the station?"
+    },
+    {
+     "s": "今日の天気はどうですか。",
+     "en": "How is the weather today?"
+    }
+   ]
   },
   {
    "id": "ikura-price",
@@ -772,7 +1584,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N は いくら です か　／　全部で いくら ですか　（答え：数 ＋ 円 です）",
+   "mistakes": [
+    {
+     "wrong": "このりんごは何ですか。（値段を聞くとき）",
+     "right": "このりんごはいくらですか。"
+    },
+    {
+     "wrong": "この傘はいくらですか。「千円ます。」",
+     "right": "この傘はいくらですか。「千円です。」"
+    },
+    {
+     "wrong": "全部でどこですか。",
+     "right": "全部でいくらですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この傘はいくらですか。",
+     "en": "How much is this umbrella?"
+    },
+    {
+     "s": "全部でいくらですか。",
+     "en": "How much is it in total?"
+    },
+    {
+     "s": "切符はいくらでしたか。",
+     "en": "How much was the ticket?"
+    }
+   ]
   },
   {
    "id": "numbers-basic",
@@ -786,7 +1627,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "数（千・百・十・一の順）＋ 円／人／冊 ＋ です／います　例：千五百円です",
+   "mistakes": [
+    {
+     "wrong": "この本は一百円です。",
+     "right": "この本は百円です。"
+    },
+    {
+     "wrong": "この車は万円です。",
+     "right": "この車は一万円です。"
+    },
+    {
+     "wrong": "三百円はさんひゃくえんです。",
+     "right": "三百円はさんびゃくえんです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この本は千五百円です。",
+     "en": "This book costs 1,500 yen."
+    },
+    {
+     "s": "この大学には学生が八千人います。",
+     "en": "This university has 8,000 students."
+    },
+    {
+     "s": "このかばんは一万円です。",
+     "en": "This bag costs 10,000 yen."
+    }
+   ]
   },
   {
    "id": "time-clock",
