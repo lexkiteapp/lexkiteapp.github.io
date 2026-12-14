@@ -6,11 +6,11 @@ import { rd } from '../lexicon/lib.mjs';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const c = await coverage(), img = JSON.parse(rd('content/lexicon/img.json')).items;
 
-ok(c.withImg >= 10552, `số ảnh không được giảm (${c.withImg} < 10552)`);
-ok(c.coverage >= 0.987, `độ phủ ≥ 98,7 % (${c.coverage})`);
-ok(c.missing <= 136, `nghĩa thiếu ảnh không được tăng (${c.missing} > 136)`);
+ok(c.withImg >= 10558, `số ảnh không được giảm (${c.withImg} < 10558)`);
+ok(c.coverage >= 0.9877, `độ phủ ≥ 98,77 % (${c.coverage})`);
+ok(c.missing <= 130, `nghĩa thiếu ảnh không được tăng (${c.missing} > 130)`);
 // thiếu chỉ được là hư từ (ô khái niệm) hoặc 11 nghĩa đã biết (4 thành ngữ, 4 cụm, 3 từ nhạy cảm cố ý bỏ); nghĩa mới thêm vào kho phải kèm ảnh
-const KNOWN = new Set(['hit the books#idiom', 'call it a day#idiom', 'on a shoestring#idiom', 'hustle and bustle#idiom', 'make the most of#collocation', 'take responsibility for#phr', 'keep in touch#phr', 'do harm#phr', 'suicide#n', 'massacre#v', 'behead#v']);
+const KNOWN = new Set(['hit the books#idiom', 'keep in touch#phr', 'suicide#n', 'massacre#v', 'behead#v']);
 ok(c.missOther.every(k => KNOWN.has(k)), 'nghĩa mới thêm vào kho từ chưa có ảnh: ' + c.missOther.filter(k => !KNOWN.has(k)).join(', '));
 ok(c.missFunc.every(k => FUNC.has(k.split('#')[1])), 'missFunc chỉ gồm hư từ');
 ok(c.imgNotInLex.length === 0, 'ảnh mồ côi (không còn nghĩa trong kho từ): ' + c.imgNotInLex.slice(0, 5));
