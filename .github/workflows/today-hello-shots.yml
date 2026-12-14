@@ -1,0 +1,32 @@
+# ci-policy: fast-lane – chạy tay + khi đổi chính script/workflow chụp (đường dẫn hẹp); không có việc nặng
+# 👋 Ảnh chụp + số đo clip chào trên thẻ Hôm nay (web/js/teacher-hello.js): 390×844 sáng/tối × Emma/James, trước/giữa/sau + video quay trang + LCP/CLS/tác vụ dài. 0 credit, artifact 7 ngày.
+name: Today hello shots
+on:
+  workflow_dispatch:
+  push:
+    branches: ['today-hello-shots*']
+  pull_request:
+    paths: ['scripts/test/today-hello-shots.mjs', '.github/workflows/today-hello-shots.yml']
+permissions:
+  contents: read
+concurrency:
+  group: today-hello-shots-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  shots:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Chụp + đo
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.50.1
+          bash scripts/ci/pw-install.sh --with-deps chromium
+          node scripts/test/today-hello-shots.mjs web out/today-hello | tee -a "$GITHUB_STEP_SUMMARY"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: today-hello-shots, path: out/today-hello, retention-days: 7 }

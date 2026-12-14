@@ -1,0 +1,62 @@
+// 👋 Ảnh chụp + số đo clip chào giáo viên ảnh trên thẻ Hôm nay (web/js/teacher-hello.js, docs/CHARACTERS.md §Clip chào trên thẻ Hôm nay).
+// Chạy hermetic (phục vụ web/ không mạng, ux-guard-lib) ở 390×844, sáng + tối, cho Emma và James: TRƯỚC (đã chào hôm nay → ảnh tĩnh) và SAU (clip phát một lần).
+// Xuất: <out>/<người>-<sáng|tối>-{truoc,giua,sau}.png, <người>-<sáng|tối>.webm (quay trang), metrics.json (LCP, CLS, tác vụ dài, byte clip, lệch khung clip ↔ ảnh) + report.md.
+// Đỏ khi: clip không phát / lệch khung > 2 px / byte clip > 230 KB / LCP sau > LCP trước + 150 ms / có CLS do clip / lỗi trang.
+// Dùng: node scripts/test/today-hello-shots.mjs [web] [out]
+import fs from 'node:fs';
+import { chromium } from 'playwright';
+import { serve } from './ux-guard-lib.mjs';
+
+const [ROOT = 'web', OUT = 'out/today-hello'] = process.argv.slice(2).filter(a => !a.startsWith('--'));
+fs.mkdirSync(OUT, { recursive: true });
+const day = new Date().toISOString().slice(0, 10), errs = [], rows = [];
+const browser = await chromium.launch();
+const probe = () => {   // cài trước khi trang chạy: LCP, CLS, tác vụ dài
+  window.__m = { lcp: 0, cls: 0, long: 0 };
+  try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.lcp = Math.max(window.__m.lcp, e.startTime); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) { /* */ }
+  try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__m.cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch (e) { /* */ }
+  try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.long += e.duration; }).observe({ type: 'longtask', buffered: true }); } catch (e) { /* */ }
+};
+for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
+  const tag = `${who}-${scheme}`, res = { tag };
+  for (const phase of ['truoc', 'sau']) {
+    const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme: scheme, serviceWorkers: 'block',
+      ...(phase === 'sau' ? { recordVideo: { dir: `${OUT}/rec-${tag}`, size: { width: 390, height: 844 } } } : {}) });
+    await ctx.addInitScript(([w, d, ph]) => { try { localStorage.setItem('lk.ux1', '1'); localStorage.setItem('lk.ret', '1'); localStorage.setItem('lk.tphoto', '1'); localStorage.setItem('lk.tmotion', '1'); localStorage.setItem('lk.tpw', w); if (ph === 'truoc') localStorage.setItem('lk.thello', d); else localStorage.removeItem('lk.thello'); } catch (e) { /* */ } }, [who, day, phase]);
+    await ctx.addInitScript(probe); await serve(ctx, ROOT);
+    const page = await ctx.newPage(), reqs = [];
+    page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`)); page.on('requestfinished', async r => { if (/hello-today/.test(r.url())) { let sz = 0; try { sz = (await r.sizes()).responseBodySize; } catch (e) { /* */ } reqs.push([r.url().split('/').pop(), sz]); } });
+    await page.goto('https://lk.test/app/?sandbox=1&ux1=1&ret=1&hl=en#/', { waitUntil: 'load' }).catch(e => errs.push(`${tag}/${phase}: ${e.message}`));
+    await page.waitForTimeout(phase === 'truoc' ? 4500 : 1500);
+    if (phase === 'truoc') {
+      await page.screenshot({ path: `${OUT}/${tag}-truoc.png` });
+      const m = await page.evaluate(() => window.__m); res.truoc = { lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), long: Math.round(m.long), hello_req: reqs.length };
+    } else {
+      const t0 = Date.now(); let playing = false;
+      for (let i = 0; i < 40 && !playing; i++) { playing = await page.evaluate(() => { const v = document.querySelector('video.tph-today'); return !!(v && !v.paused && v.currentTime > 0.05); }); if (!playing) await page.waitForTimeout(250); }
+      res.sau = { played: playing, t_play_ms: Date.now() - t0 };
+      if (playing) {
+        await page.waitForFunction(() => { const v = document.querySelector('video.tph-today'); return !v || v.currentTime >= 1.7; }, null, { timeout: 8000 }).catch(() => {});
+        await page.screenshot({ path: `${OUT}/${tag}-giua.png` });
+        res.sau.geom = await page.evaluate(() => { const v = document.querySelector('video.tph-today'), im = document.querySelector('img.tslot-img.tph'); if (!v || !im) return null; const a = v.getBoundingClientRect(), b = im.getBoundingClientRect(); return { dx: +(a.left - b.left).toFixed(2), dy: +(a.top - b.top).toFixed(2), dw: +(a.width - b.width).toFixed(2), dh: +(a.height - b.height).toFixed(2), dur: +v.duration.toFixed(2) }; });
+        await page.waitForFunction(() => !document.querySelector('video.tph-today'), null, { timeout: 12000 }).catch(() => errs.push(`${tag}: clip không kết thúc/gỡ`));
+        await page.waitForTimeout(600); await page.screenshot({ path: `${OUT}/${tag}-sau.png` });
+        res.sau.day_marked = await page.evaluate(d => localStorage.getItem('lk.thello') === d, day);
+      } else errs.push(`${tag}: clip KHÔNG phát trong 10 s`);
+      const m = await page.evaluate(() => window.__m); Object.assign(res.sau, { lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), long: Math.round(m.long), hello_req: reqs });
+    }
+    await ctx.close();
+  }
+  const rec = fs.existsSync(`${OUT}/rec-${tag}`) ? fs.readdirSync(`${OUT}/rec-${tag}`).filter(f => f.endsWith('.webm'))[0] : null; if (rec) { fs.renameSync(`${OUT}/rec-${tag}/${rec}`, `${OUT}/${tag}.webm`); fs.rmSync(`${OUT}/rec-${tag}`, { recursive: true, force: true }); }
+  const g = res.sau && res.sau.geom; if (g && (Math.abs(g.dx) > 2 || Math.abs(g.dy) > 2 || Math.abs(g.dw) > 2 || Math.abs(g.dh) > 2)) errs.push(`${tag}: clip lệch khung ảnh ${JSON.stringify(g)}`);
+  if (res.sau && res.sau.hello_req) for (const [f, sz] of res.sau.hello_req) if (/mp4$/.test(f) && sz > 230e3) errs.push(`${tag}: ${f} ${sz} B > 230 KB`);
+  if (res.sau && res.truoc && res.sau.lcp > res.truoc.lcp + 150) errs.push(`${tag}: LCP sau ${res.sau.lcp} ms > trước ${res.truoc.lcp} ms + 150`);
+  if (res.sau && res.sau.cls > (res.truoc ? res.truoc.cls : 0) + 0.01) errs.push(`${tag}: CLS tăng do clip (${res.truoc && res.truoc.cls} → ${res.sau.cls})`);
+  rows.push(res);
+}
+await browser.close();
+fs.writeFileSync(`${OUT}/metrics.json`, JSON.stringify({ errs, rows }, null, 1));
+fs.writeFileSync(`${OUT}/report.md`, `# Clip chào Hôm nay (390×844)\n\n| ca | phát | t_play | lệch khung (dx,dy,dw,dh) | LCP trước→sau | CLS trước→sau | tác vụ dài trước→sau | byte clip |\n|---|---|---|---|---|---|---|---|\n${rows.map(r => `| ${r.tag} | ${r.sau.played} | ${r.sau.t_play_ms} ms | ${r.sau.geom ? [r.sau.geom.dx, r.sau.geom.dy, r.sau.geom.dw, r.sau.geom.dh].join(', ') : '–'} | ${r.truoc.lcp}→${r.sau.lcp} ms | ${r.truoc.cls}→${r.sau.cls} | ${r.truoc.long}→${r.sau.long} ms | ${(r.sau.hello_req || []).map(x => x.join(':')).join(' ')} |`).join('\n')}\n\n${errs.length ? '## Lỗi\n' + errs.map(e => '- ' + e).join('\n') : 'Không lỗi.'}\n`);
+console.log(fs.readFileSync(`${OUT}/report.md`, 'utf8'));
+if (errs.length) { console.error(`✗ today-hello-shots: ${errs.length} lỗi`); process.exit(1); }
+console.log('✓ today-hello-shots OK');
