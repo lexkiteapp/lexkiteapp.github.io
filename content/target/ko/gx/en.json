@@ -5845,5 +5845,295 @@
    "나는다기보다": "나는다기보다 is wrongly formed: 나다 ends in a vowel and the past needs 았/었, so 났다기보다.",
    "났는다기보다": "났는다기보다 stacks past 았 with present 는; the past form is simply 났다기보다."
   }
+ },
+ "even-granting-dason-chido": {
+  "t": "-다손 치더라도 – even granting that",
+  "x": "Add 다손 치더라도 to an adjective stem, ㄴ다손 or 는다손 to a verb stem, and 았/었다손 to the past: 비싸다 → 비싸다손 치더라도, 가다 → 간다손 치더라도, 먹다 → 먹는다손 치더라도, 살다 → 산다손 치더라도 (ㄹ drops). You concede a point only for argument's sake, then add a counter claim. It is formal and literary. \"실수였다손 치더라도 책임은 져야 한다.\" (Even supposing it was a mistake, you must take responsibility.) The second clause often denies the expected result. Compare plain -더라도 for 'even if'.",
+  "mw": [
+   "Adjectives take plain 다 before 손, so 비싼다손 is wrong and it must be 비싸다손.",
+   "A verb needs 는다 after a consonant stem, so 먹다손 is wrong and it must be 먹는다손.",
+   "A ㄹ-stem verb drops ㄹ before ㄴ, so 살는다손 is wrong and it must be 산다손."
+  ],
+  "ow": {
+   "옳은다손 치더라도": "An adjective like 옳다 never takes ㄴ다, so 옳은다손 is not a valid form.",
+   "옳다손 쳐더라도": "The verb is 치다, and the retrospective ending attaches as 치더라도, not 쳐더라도.",
+   "옳다손 치더라면": "The concessive ending is 더라도; 더라면 is a conditional and does not fit here.",
+   "사과하다손 치더라도": "A verb stem needs ㄴ/는 before 다손, so it must be 사과한다손.",
+   "사과하는다손 치더라도": "A vowel-ending verb takes ㄴ다, so 사과하는다손 is wrong and it is 사과한다손.",
+   "사과한다손 치도록": "치도록 is a purposive ending 'so that' and cannot express a concession.",
+   "실수인다손 치더라도": "A noun predicate cannot take ㄴ다, so 실수인다손 is not a valid form.",
+   "실수였는다손 치더라도": "Past 였 already marks tense, so adding 는다 on top of it is wrong.",
+   "실수였다손 치도록": "치도록 is a purposive ending 'so that' and cannot express a concession.",
+   "살는다손 치더라도": "A ㄹ-stem drops ㄹ before ㄴ, so 살는다 is wrong and it is 산다.",
+   "사는다손 치더라도": "After the ㄹ drops, 사는다 wrongly adds both 는 and ㄴ; the form is 산다.",
+   "살다손 치더라도": "A verb needs ㄴ/는 before 다손, so 살다손 is wrong and it is 산다손.",
+   "어려운다손 치더라도": "An adjective takes plain 다, so 어려운다손 wrongly adds ㄴ to the ㅂ-changed stem.",
+   "어려웠는다손 치더라도": "Past 었 already marks tense, so adding 는다 after it is wrong.",
+   "어렵는다손 치더라도": "An adjective never takes 는다, so 어렵는다손 is not a valid form.",
+   "드는다손 치더라도": "In 들다 the ㄹ drops before ㄴ, so 드는다 is wrong and it is 든다.",
+   "들다손 치더라도": "A verb needs ㄴ/는 before 다손, so 들다손 is wrong and it is 든다손.",
+   "든다손 치더라니": "치더라니 is not the concessive ending; it must be 더라도 to concede."
+  }
+ },
+ "ever-since-eun-irae": {
+  "t": "-(으)ㄴ 이래(로) – ever since",
+  "x": "Attach ㄴ 이래(로) to a vowel-ending verb stem and 은 이래(로) to a consonant-ending one: 입사하다 → 입사한 이래로, 받다 → 받은 이래로. ㄹ-stems drop the ㄹ (알다 → 안 이래로), and irregulars change as usual (돕다 → 도운 이래로, 짓다 → 지은 이래로). After a noun use 이래 directly. It marks an unbroken period from a past start up to now, so it is formal and often followed by 처음, 한 번도 or 계속. \"개교 이래 처음으로 우승했다.\" (We won for the first time since the school opened.) Use it with action verbs only.",
+  "mw": [
+   "The start point must be a completed past event, so use 입사한, not the present form 입사하는.",
+   "알다 drops ㄹ before ㄴ, so the past modifier is 안, and 알은 is never used.",
+   "After a noun, 이래 stands alone as 'since', and 이래서 is a different word meaning 'because of this'."
+  ],
+  "ow": {
+   "입사하는 이래로": "The present modifier cannot mark a finished start point; use the past form 입사한.",
+   "입사할 이래로": "The future modifier 할 does not fit a start point that already happened, so it is wrong.",
+   "입사한 이래를": "이래 acts as an adverbial 'since' and cannot take the object marker 를.",
+   "이내": "이내 means 'within' a limit, so it cannot express 'since' a starting point.",
+   "이하": "이하 means 'below' or 'the following', and it does not mean 'since' a point in time.",
+   "이전": "이전 means 'before' a point, which contradicts a period that continues up to now.",
+   "돕은 이래로": "돕다 is ㅂ-irregular, so the ㅂ changes to 우 and the form is 도운, not 돕은.",
+   "돕는 이래로": "The present modifier 돕는 cannot mark a completed start point; the past 도운 is needed.",
+   "도울 이래로": "The future modifier 도울 does not fit a start point that already happened.",
+   "이래서": "이래서 comes from 이렇다 'be like this' and means 'because of this', not 'since' a noun.",
+   "이래도": "이래도 means 'even like this' and cannot follow a noun to mark a starting point.",
+   "이래야": "이래야 means 'only if it is like this', and it does not mark a starting point.",
+   "알은 이래로": "알다 drops its ㄹ before ㄴ, so 알은 is wrong; the past modifier is 안.",
+   "아는 이래로": "The present modifier 아는 cannot mark a completed start point; use 안.",
+   "알 이래로": "The future modifier 알 does not fit a start point that already happened.",
+   "짓은 이래로": "짓다 is ㅅ-irregular, so the ㅅ drops before a vowel and the form is 지은, not 짓은.",
+   "짓는 이래로": "The present modifier 짓는 cannot mark a completed start point; use the past 지은.",
+   "지을 이래로": "The future modifier 지을 does not fit a building event that happened in 1900."
+  }
+ },
+ "in-that-neun-jeomeseo": {
+  "t": "-ㄴ/는 점에서 – in that; from the point of view that",
+  "x": "Use 는 점에서 after a verb, ㄴ 점에서 after a vowel-ending adjective, 은 점에서 after a consonant-ending adjective, and 인 점에서 after a noun: 가다 → 가는 점에서, 간단하다 → 간단한 점에서, 쉽다 → 쉬운 점에서, 학생 → 학생인 점에서. A ㄹ stem drops ㄹ: 들다 → 드는 점에서. Add 다는 to quote a whole clause. It gives the viewpoint for a judgment, common in reports and speeches. \"비용이 적게 드는 점에서 매력적입니다.\" (It is attractive in that it costs little.) \"그런 점에서 동의합니다.\" (In that respect, I agree.) Unlike -기 때문에, it is not a plain cause.",
+  "mw": [
+   "A noun-type word like 효율적 needs the copula form 인 before 점에서, not 은.",
+   "들다 is a ㄹ-stem verb, so the ㄹ drops and the form is 드는, never 들는.",
+   "The particle must be 에서 to mark the viewpoint; 에 alone does not work here."
+  ],
+  "ow": {
+   "있다는 점에게": "에게 marks a living recipient, but 점 is an abstract point, so 에서 is needed.",
+   "있다고 점에서": "The quoting ending must be the modifier 다는 before 점; 다고 cannot modify a noun.",
+   "있기 점에서": "The nominal 기 does not directly modify 점, so it must be 있다는 or 있는.",
+   "보호하은 점에서": "A verb never takes 은 for the present, and 하 needs the modifier 는: 보호하는.",
+   "보호하다는 점에서": "The plain dictionary form 하다 cannot take 는; a verb quote is 한다는 instead.",
+   "보호하기 점에서": "The nominal 기 does not directly modify 점, so 보호하는 is required here.",
+   "쉽은 점에서": "ㅂ-irregular adjectives change ㅂ to 우 before a vowel ending, so it is 쉬운.",
+   "쉽는 점에서": "Adjectives do not take the verb modifier 는, and 쉽다 needs the form 쉬운.",
+   "쉬우는 점에서": "An adjective does not take the verb modifier 는; the correct form is 쉬운.",
+   "들는 점에서": "ㄹ-stem verbs drop ㄹ before 는, so 들는 is wrong and 드는 is correct.",
+   "들은 점에서": "들은 is the past form of 듣다 or an ㄹ error; 비용이 들다 needs the form 드는.",
+   "들다는 점에서": "The dictionary form 들다 cannot take 는; the quoted form would be 든다는.",
+   "그렇은 점에서": "그렇다 is an ㅎ-irregular adjective that becomes 그런, not 그렇은, before 점.",
+   "그렇는 점에서": "그렇다 is an adjective, so it cannot take 는 and must become 그런 before 점.",
+   "그런 점에게": "에게 is for living recipients; a viewpoint like 그런 점 takes 에서 instead.",
+   "전문가는 점에서": "A noun needs the copula 인 before 점에서, so 는 attached to it is wrong.",
+   "전문가이는 점에서": "The copula 이다 is an adjective-like form, so it becomes 인, not 이는.",
+   "전문가이은 점에서": "The copula contracts after a noun: 이 + ㄴ gives 인, so 이은 is wrong."
+  }
+ },
+ "merely-e-bulgwahada": {
+  "t": "-에 불과하다 – be merely, be no more than",
+  "x": "Attach 에 불과하다 directly to a noun or an amount: 소문에 불과하다, 열 명에 불과하다. After a verb use the noun form: -(으)ㄴ/는 것에 불과하다. 불과하다 is an adjective, so the modifier is 불과한 and the past is 불과했다. It belittles or minimises, so it does not suit neutral statements. Before a number, 불과 stands alone for 'only': 불과 삼 일 만에. \"그것은 소문에 불과합니다.\" (That is merely a rumor.) \"지원자는 열 명에 불과했다.\" (There were only ten applicants.) \"이 돈은 시작에 불과해요.\" (This money is just the beginning.) Compare 에 지나지 않는다, a close synonym.",
+  "mw": [
+   "불과하다 is an adjective, so it has no present form -ㄴ다; the dictionary form 불과하다 is used.",
+   "The noun needs 에 before 불과하다, and the subject marker 이 cannot replace it.",
+   "As an adjective it takes the modifier 불과한 before a noun, not the verb form 불과하는."
+  ],
+  "ow": {
+   "뿐이다": "뿐이다 follows a noun directly, and it does not take 에 before it, so it is wrong here.",
+   "불구하다": "불구하다 appears in 에도 불구하고 'despite', and it does not mean 'merely'.",
+   "불과한다": "불과하다 is an adjective, so the verb-style present 불과한다 is not a real form.",
+   "불과한니다": "The formal ending is 불과합니다, with ㅂ added to the stem, so 불과한니다 is wrong.",
+   "뿐입니다": "뿐입니다 does not attach after 에, so 일부에 뿐입니다 is not grammatical.",
+   "불구합니다": "불구하다 belongs to 에도 불구하고 'despite', so it cannot say 'only a small part'.",
+   "불가": "불가 means 'impossible' in compounds, and it cannot stand before a number as 'only'.",
+   "불구": "불구 comes from 에도 불구하고 'despite', and it does not give the sense of 'only'.",
+   "불문": "불문 means 'regardless of', as in 남녀노소 불문, and it cannot mean 'only' before a number.",
+   "불과한니": "The reason ending after the vowel stem 불과하 is 니, so it must be 불과하니.",
+   "불과하으니": "A vowel-ending stem like 불과하 does not take 으, so 불과하으니 is wrong.",
+   "뿐이니": "뿐이니 cannot follow 에, so 시작에 뿐이니 is not a valid pattern.",
+   "불과한지만": "The connective is 지만 attached to the past 불과했, so 불과한지만 is not a real form.",
+   "불과해었지만": "The past of 불과하다 is 불과했다, so the doubled 해었 is wrong.",
+   "불과였지만": "불과 is not a noun with 이다 here; the adjective stem is 불과하, so 불과였지만 is wrong.",
+   "불과해기 때문에": "The nominal ending is 기 after the stem 불과하, so 불과해기 is not a valid form.",
+   "불과한 때문에": "때문에 needs 기 before it after a predicate, so 불과한 때문에 is ungrammatical.",
+   "불과하기 때문이": "때문이 needs a following 다 or 에서; here 때문에 is required to link the clauses."
+  }
+ },
+ "no-time-eul-saedo-eopsi": {
+  "t": "-(으)ㄹ 새도 없이 – with no time to",
+  "x": "Attach 을 새도 없이 to a verb stem ending in a consonant and ㄹ 새도 없이 to a stem ending in a vowel; ㄹ stems just drop their ㄹ: 먹다 → 먹을 새도 없이, 말하다 → 말할 새도 없이, 열다 → 열 새도 없이. It says an event happened too fast for anyone to act, and the main clause is normally past. \"말할 새도 없이 전화가 끊겼다.\" (The call was cut before I could speak.) \"생각할 새도 없이 몸이 움직였다.\" (My body moved before I could think.) 새 is short for 사이; 겨를 and 틈 also work. Unlike -자마자, it stresses lack of time.",
+  "mw": [
+   "The modifier before 새 must be -(으)ㄹ, so 먹는 is wrong and 먹을 is right.",
+   "A vowel-ending stem takes only ㄹ: 말하 + ㄹ gives 말할, never 말하을.",
+   "The main clause normally stays in the past because the event already happened, so 움직여요 sounds off."
+  ],
+  "ow": {
+   "먹는 새도 없이": "새 requires the prospective -(으)ㄹ, so the present modifier 는 is wrong here.",
+   "먹을 새도 없다": "없다 ends the sentence, but the clause must connect to the next one with 없이.",
+   "먹을 때도 없이": "때 means 'time when', not 'spare moment', so this does not form the pattern.",
+   "밟은 새도 없이": "The past modifier 은 is wrong because the pattern needs the prospective 을.",
+   "밟 새도 없이": "A consonant-ending stem needs 을 before 새, so 밟 alone is incomplete.",
+   "밟을 새도 없는": "없는 modifies a noun, but here 없이 is needed to link to the next clause.",
+   "챙기을 새도 없이": "A vowel-ending stem like 챙기 takes only ㄹ, so 챙기을 is wrong.",
+   "챙긴 새도 없이": "The past modifier ㄴ is wrong because the pattern needs the prospective ㄹ.",
+   "챙길 새도 없는": "없는 modifies a noun, but this clause must connect to the next with 없이.",
+   "묻을 새도 없이": "묻다 'ask' is ㄷ-irregular, so ㄷ changes to ㄹ before a vowel: 물을.",
+   "물은 새도 없이": "The past modifier 은 is wrong because the pattern needs the prospective 을.",
+   "물을 때도 없이": "때 means 'time when', not 'spare moment', so the pattern needs 새도 없이.",
+   "줍을 새도 없이": "줍다 is ㅂ-irregular, so ㅂ changes to 우 before a vowel: 주울.",
+   "주운 새도 없이": "The past modifier 운 is wrong because the pattern needs the prospective 을.",
+   "주울 새도 없는": "없는 modifies a noun, but this clause must connect to the next with 없이.",
+   "열을 새도 없이": "A ㄹ-stem verb like 열다 never adds 을, so only ㄹ remains: 열.",
+   "연 새도 없이": "The past modifier 연 is wrong because the pattern needs the prospective ㄹ.",
+   "여는 새도 없이": "The present modifier 는 is wrong because 새 needs the prospective ㄹ form."
+  }
+ },
+ "once-go-seoneun": {
+  "t": "-고서는 – if one does (negative outcome)",
+  "x": "Attach 고서는 directly to a verb stem, with no 으 and no change for consonant stems: 놀다 → 놀고서는, 먹다 → 먹고서는, 만들다 → 만들고서는. The clause that follows is usually negative or impossible, such as 어렵다, 안 되다 or -ㄹ 수 없다, so it warns that 'doing it like this' will not work. The negative form -지 않고서는 states a strict condition, 'unless you do'. \"그렇게 놀고서는 합격하기 어렵다.\" (You can hardly pass if you play like that.) \"확인하지 않고서는 알 수 없다.\" (You cannot know unless you check.) It is mostly written or formal; the colloquial form is -고는.",
+  "mw": [
+   "The clause after -고서는 must be negative or impossible, so 알 수 있습니다 is wrong; use 알 수 없습니다.",
+   "A positive result like 합격할 수 있다 clashes with the warning tone, so use 합격하기 어렵다 instead.",
+   "고서는 attaches straight to the stem, so 먹으고서는 is wrong; the form is 먹고서는 with no 으."
+  ],
+  "ow": {
+   "놀으고서는": "놀다 is a plain verb stem, and 고서는 never takes 으, so 놀으고서는 is wrong.",
+   "놀았고서는": "The past marker 았 cannot sit inside -고서는, so 놀았고서는 is not a valid form.",
+   "확인하지 않으고서는": "After 않 the ending 고서는 attaches directly, and 으 is never inserted.",
+   "확인하지 않았고서는": "The past marker 았 cannot sit inside this condition, so 않았고서는 is wrong.",
+   "확인하지 않고서가": "The ending must be 고서는; 고서가 is not a valid connective form.",
+   "들러서는": "들러서는 comes from 들르다 'stop by', which does not fit carrying a load.",
+   "들으고서는": "The stem 들 takes 고서는 directly, and 들으고서는 wrongly inserts 으.",
+   "들었고서는": "The past marker 었 cannot sit inside -고서는, so 들었고서는 is wrong.",
+   "보으고서는": "The stem 보 ends in a vowel and 고서는 never takes 으, so 보으고서는 is wrong.",
+   "봤고서는": "The past form 봤 cannot be followed by 고서는, so the stem 보 is needed.",
+   "보고서에는": "보고서에는 reads as the noun 보고서 'report' plus 에는, not the verb ending.",
+   "확보하지 않고서는": "With the subject 예산이 the passive 확보되다 is needed, not the active 확보하다.",
+   "확보되지 않았고서는": "The past marker 았 cannot sit inside -고서는, so 않았고서는 is wrong.",
+   "확보되지 않으고서는": "After 않 the ending 고서는 attaches directly, and 으 is never inserted.",
+   "않으고서는": "The helper 않 takes 고서는 directly, so 않으고서는 wrongly adds 으.",
+   "않았고서는": "The past marker 았 cannot sit inside the condition, so 않았고서는 is wrong.",
+   "않고서나": "The ending must be 고서는; 고서나 is not a valid conditional form.",
+   "놀아서는": "놀아서는 is a different 'if/because' ending that does not form the 고서는 condition, so it does not match the pattern here."
+  }
+ },
+ "prior-to-e-apseo": {
+  "t": "-에 앞서 – prior to; before doing",
+  "x": "Attach 에 앞서 to a noun, or 기에 앞서 to a verb stem, to say 'prior to X, first do Y'. Never put a tense before 앞서, and ㄹ-stems keep their ㄹ: 만들다 → 만들기에 앞서. It is formal, typical of announcements, manuals, and speeches: \"회의에 앞서 인사를 드리겠습니다.\" (Before the meeting, I will say a greeting.) \"시작하기에 앞서 주의 사항을 안내합니다.\" (Before we begin, we explain the precautions.) The main clause happens first, then the named event. Everyday speech prefers the neutral -기 전에, and 'after' is -(으)ㄴ 후에 or -(으)ㄴ 다음에.",
+  "mw": [
+   "앞서 never follows a past tense, so use 시작하기에 앞서 instead of 시작했기에 앞서.",
+   "A noun links to 앞서 with 에, not 에게, which is for people: 계약에 앞서.",
+   "A ㄹ-stem keeps its ㄹ before 기, so 만들다 gives 만들기에 앞서, never 만드기에."
+  ],
+  "ow": {
+   "시작했기에 앞서": "A past tense cannot precede 앞서, because the event named is always later; use 시작하기에 앞서.",
+   "시작하는데 앞서": "-는데 is a background connective and does not combine with 앞서; the form needs 기에 앞서.",
+   "시작하기에 앞에": "앞에 means 'in front of' as a place, so it cannot express 'before an event'; use 앞서.",
+   "수술에게 앞서": "에게 marks a person or animal recipient, so it is wrong for an event like 수술; use 에 앞서.",
+   "수술로 앞서": "The particle 로 means direction or means and does not combine with 앞서 here; use 에 앞서.",
+   "수술에 앞에": "앞에 means 'in front of' as a place, so the idiom for 'prior to' must use 앞서.",
+   "만드기에 앞서": "The ㄹ of 만들다 must be kept before 기, so 만드기에 is wrong; use 만들기에 앞서.",
+   "만들었기에 앞서": "A past tense cannot precede 앞서, because the action is meant to come first; use 만들기에 앞서.",
+   "에 앞에": "앞에 means 'in front of' as a place, so it does not give 'prior to' after an event noun.",
+   "에 앞으로": "앞으로 means 'in the future', and it cannot take the place of 앞서 in this fixed phrase.",
+   "에 앞을": "앞을 is the object form of 'front' and cannot form the connective 'prior to'; use 앞서.",
+   "사용하려고 앞서": "-려고 expresses intention and does not link to 앞서; the pattern needs 기에 앞서.",
+   "사용하는 앞서": "The modifier -는 cannot directly precede 앞서; the correct form is 사용하기에 앞서.",
+   "사용하고 앞서": "-고 joins sequential actions and cannot link to 앞서; use 기에 앞서.",
+   "식사로 앞서": "로 does not mark the event that comes after; the connective is 식사에 앞서.",
+   "식사한 앞서": "A modifier form with a past tense cannot precede 앞서; use the noun 식사에 앞서.",
+   "식사하는 앞서": "The modifier -는 cannot directly precede 앞서; with a noun, use 식사에 앞서.",
+   "만들기로 앞서": "만들기로 앞서 is not a valid combination; the pattern needs 기에 앞서 after the verb stem."
+  }
+ },
+ "purpose-goja": {
+  "t": "-고자 – in order to (formal)",
+  "x": "Attach 고자 directly to a verb stem, with no change for consonants or ㄹ: 해결하다 → 해결하고자, 돕다 → 돕고자, 만들다 → 만들고자. It states a purpose in formal speech and writing, and the main verb is often 하다, 노력하다 or 마련하다. Both clauses need the same subject, and the verb before it takes no tense. \"문제를 해결하고자 노력했습니다.\" (I worked to solve the problem.) \"감사 인사를 드리고자 합니다.\" (I would like to express my thanks.) At the end of a sentence, 고자 하다 means 'want to' in a formal way. Adjectives cannot use it. The casual equivalent is -(으)려고.",
+  "mw": [
+   "Tense cannot appear before 고자: 합격했고자 is wrong, so use the bare stem 합격하고자.",
+   "고자 needs the same subject in both clauses; for a different subject use 도록 instead.",
+   "Adjectives cannot take 고자; 건강하다 must become the verb 건강해지다 'become healthy' first."
+  ],
+  "ow": {
+   "드렸고자 합니다": "A past marker cannot appear before 고자, so 드렸고자 is wrong; use 드리고자.",
+   "드리고자고 합니다": "고자 is not followed by 고 here; the pattern is 고자 합니다 without any extra 고.",
+   "드리고저 합니다": "The ending is spelled 고자, not 고저, so this form is a spelling error.",
+   "해결했고자": "A tense marker cannot appear before 고자, so the stem must stay bare: 해결하고자.",
+   "해결하려고자": "-(으)려고 and 고자 are two different purpose endings and cannot be stacked together.",
+   "해결하고저": "The ending is spelled 고자, not 고저, so this form is a spelling error.",
+   "합격하러": "-(으)러 needs a movement verb like 가다 or 오다, but 공부했다 is not one.",
+   "합격하자고": "하자고 quotes a suggestion 'let's', so it cannot state the subject's own purpose here.",
+   "합격했고자": "A past marker cannot appear before 고자, so use the bare stem 합격하고자.",
+   "도우고자": "도우다 is a different verb, and 돕다 does not change its stem before a consonant like ㄱ.",
+   "도와고자": "The ㅂ becomes 와 only before a vowel ending, while 고자 starts with a consonant.",
+   "돕았고자": "A past marker cannot appear before 고자, so 돕았고자 is wrong; use 돕고자.",
+   "만드고자": "ㄹ drops only before ㄴ, ㅂ, ㅅ, and 고자 begins with ㄱ, so the ㄹ stays: 만들고자.",
+   "만들으고자": "A ㄹ stem takes no 으, and 고자 attaches directly, so 만들으고자 is wrong.",
+   "만들었고자": "A past marker cannot appear before 고자, so use the bare stem 만들고자.",
+   "살펴보았고자 한다": "A past marker cannot appear before 고자, so 살펴보았고자 is wrong.",
+   "살펴보려고자 한다": "-(으)려고 and 고자 are two different purpose endings and cannot be stacked together.",
+   "살펴보고자 하다": "A sentence in a report must end in 한다, not the dictionary form 하다."
+  }
+ },
+ "rather-than-neuni": {
+  "t": "-느니 – rather than; better … than",
+  "x": "Attach 느니 directly to a verb stem, with or without a final consonant: 일하다 → 일하느니, 굶다 → 굶느니, 듣다 → 듣느니. A stem ending in ㄹ drops it: 놀다 → 노느니, 만들다 → 만드느니. The clause before it names the option you reject, and the main clause, usually with 차라리, states what you prefer, ending in -겠다 or -는 게 낫다. \"후회하느니 해 보는 게 낫다.\" (Better to try than to regret it.) \"굶느니 라면이라도 먹겠다.\" (I would rather eat even instant noodles than starve.) Both clauses share one subject, and adjectives are not allowed.",
+  "mw": [
+   "The ending is 느니 with no extra 는: 일하는니 is invalid, so use 일하느니.",
+   "A ㄹ-stem verb drops its ㄹ before 느니: 놀다 becomes 노느니, never 놀느니.",
+   "느니 takes no tense marker, so 후회했느니 is wrong; the past is unneeded, so use 후회하느니."
+  ],
+  "ow": {
+   "일하는니": "느니 is a fixed ending that does not add 는, so 일하는니 is not a valid form.",
+   "일하느라": "-느라 means 'because of being busy doing', and it cannot express a preferred choice.",
+   "일하다니": "-다니 expresses surprise at a fact, and it does not pair with a 차라리 choice.",
+   "놀느니": "A ㄹ-stem verb drops its ㄹ before ㄴ, so 놀느니 is wrong and 노느니 is correct.",
+   "놀으느니": "The ㄹ stem takes neither 으 nor its own ㄹ here, so 놀으느니 is not a valid form.",
+   "놀느라": "-느라 gives a reason for a busy state, and 놀느라 also keeps the ㄹ that should drop.",
+   "후회했느니": "느니 cannot follow a past tense marker 았/었, so 후회했느니 is wrong here.",
+   "후회할느니": "느니 cannot follow the future form ㄹ, so 후회할느니 is not a valid form.",
+   "후회하러": "-(으)러 means 'in order to' with a movement verb, and it does not mean 'rather than'.",
+   "굶는니": "느니 is a fixed ending that does not add 는, so 굶는니 is not a valid form.",
+   "굶느라": "-느라 gives a reason such as 'because of fasting', which does not fit a 차라리 choice.",
+   "굶었느니": "느니 cannot follow the past marker 었, so 굶었느니 is not a valid form.",
+   "들으느니": "느니 follows the stem 듣 directly with no 으, so 들으느니 is wrong.",
+   "들느니": "The ㄷ changes to ㄹ only before a vowel, so before 느니 the stem stays 듣.",
+   "듣느라": "-느라 states a reason for being busy listening, so it does not mean 'rather than'.",
+   "만들느니": "A ㄹ-stem verb drops its ㄹ before ㄴ, so 만들느니 is wrong and 만드느니 is correct.",
+   "만들으느니": "The ㄹ stem never takes 으 or keeps its ㄹ before 느니, so 만들으느니 is wrong.",
+   "만드느라": "-느라 gives a reason for being busy, and it does not show a choice of 'rather than'."
+  }
+ },
+ "worth-eumjikhada": {
+  "t": "-(으)ㅁ직하다 – be worth; be likely",
+  "x": "Attach 음직하다 to a verb stem ending in a consonant and ㅁ직하다 to a stem ending in a vowel: 믿다 → 믿음직하다, 먹다 → 먹음직하다, 바라다 → 바람직하다. It means 'worth doing' or 'plausible'. Before a noun use the modifier 음직한 / ㅁ직한. \"그는 믿음직한 사람이에요.\" (He is a dependable person.) \"일어남직한 이야기\" (a story that could happen) It is not freely productive and mostly appears in fixed words, unlike -(으)ㄹ 만하다, which combines with almost any verb.",
+  "mw": [
+   "The ending is 음직, not 을직: 먹을직해 is wrong, so use 먹음직해 with a consonant stem.",
+   "A vowel stem takes only ㅁ: 일어나 + ㅁ직한 gives 일어남직한, so 일어나음직한 is wrong.",
+   "음직하다 is an adjective, so before a noun it needs the modifier ending: 믿음직한 사람."
+  ],
+  "ow": {
+   "믿을직한": "The ending is 음직, not 을직, so 믿을직한 is not a valid form.",
+   "믿음직하는": "음직하다 is an adjective, so the modifier is 한, not the verb form 하는.",
+   "믿는직한": "믿는직한 mixes a present modifier with 직한, which is not a valid pattern.",
+   "먹을직해": "The ending is 음직, not 을직, so 먹을직해 is not a valid form.",
+   "먹는직해": "먹는직해 mixes a present modifier with 직하다, which is not a valid pattern.",
+   "먹음직히": "음직하다 is an adjective, so 히 cannot replace 해 before 보여서.",
+   "일어나음직한": "A vowel stem like 일어나 takes only ㅁ, so it must be 일어남직한.",
+   "일어날직한": "The ending is ㅁ직, not ㄹ직, so 일어날직한 is not a valid form.",
+   "일어남직하는": "음직하다 is an adjective, so before a noun it takes 한, not 하는.",
+   "바랄직한": "바람직하다 is a fixed word built on 바라다, so 바랄직한 is not a valid form.",
+   "바라음직한": "A vowel stem like 바라 takes only ㅁ, and the real word is 바람직하다.",
+   "바람직하는": "바람직하다 is an adjective, so it needs the modifier 한, not 하는.",
+   "있을직한": "The ending is 음직, not 을직, so 있을직한 is not a valid form.",
+   "있는직한": "있는직한 mixes a present modifier with 직한, which is not a valid pattern.",
+   "있음직하는": "음직하다 is an adjective, so before 일 it needs 한, not 하는.",
+   "칭찬받을직한": "The ending is 음직, not 을직, so 칭찬받을직한 is not valid.",
+   "칭찬받는직한": "칭찬받는직한 mixes a present modifier with 직한, which is not a valid pattern.",
+   "칭찬받음직하는": "음직하다 is an adjective, so before 일 it needs 한, not 하는."
+  }
  }
 }
