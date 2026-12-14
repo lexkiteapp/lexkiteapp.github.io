@@ -2863,123 +2863,588 @@
  },
  "temo-concession": {
   "t": "ても・でも: meskipun",
-  "x": "\"て-form + も\" berarti 'meskipun' atau 'sekalipun': \"雨が降っても、行きます\" (Meskipun hujan, saya akan pergi). Untuk kata sifat-い: \"高くても\", untuk kata benda dan kata sifat-な: \"でも\": \"休みでも\". Sering dipakai dengan \"いくら\" atau \"たとえ\". Contoh: \"疲れていても働く\", \"高くても買います\"."
+  "x": "Pola ini berarti 'meskipun' atau 'walaupun': hasilnya tetap sama apa pun syaratnya. Untuk kata kerja, tambahkan も pada bentuk te: \"雨が降っても、行きます\" (Saya tetap pergi meskipun hujan); kata kerja bersuara menjadi \"呼んでも\" (meskipun saya memanggil). Untuk kata sifat-い pakai \"高くても\" (meskipun mahal); kata benda dan kata sifat-な memakai \"でも\": \"日曜日でも\" (bahkan pada hari Minggu). Kata keterangan seperti \"いくら\", \"たとえ\", dan \"どんなに\" menguatkannya. Jangan menggantinya dengan \"たら\" atau \"れば\", yang memberi syarat biasa, dan jangan katakan \"高いでも\".",
+  "mw": [
+   "Kata sifat-い tidak bisa langsung memakai でも; い di akhir berubah menjadi く sebelum ても, jadi 高いでも salah dan 高くても benar.",
+   "Kata benda memerlukan でも, bukan ても; 日曜日ても bukan bentuk yang ada, partikel で harus datang sebelum も setelah kata benda seperti 日曜日.",
+   "Setelah kata kerja berakhir ん bentuk te-nya で, jadi ても menjadi でも; 呼んても salah karena akhiran bersuara memerlukan で yang bersuara."
+  ],
+  "ow": {
+   "いと": "いと bukan akhiran bersyarat yang normal; pada 高いと, と berarti 'setiap kali mahal', fakta umum, bukan gagasan 'semahal apa pun, saya akan beli'.",
+   "かったら": "かったら adalah syarat lampau 'kalau dulu mahal'; tetapi いくら menuntut 'seberapa pun', jadi konsesi くても yang cocok dan かったら tidak.",
+   "くれば": "くれば adalah syarat ば 'kalau mahal'; menyatakan syarat biasa dan tidak bisa menyatakan 'semahal apa pun', yang dituntut いくら pada kalimat ini.",
+   "たら": "たら memberi syarat biasa 'kalau/ketika'; pada kalimat ini たとえ, どんなに, dan kontras dengan hasil memerlukan konsesi ても, bukan たら.",
+   "だと": "だと berarti 'kalau begitu' atau 'ketika' dengan hasil umum; dengan たとえ日曜日 gagasan 'bahkan pada hari Minggu' memerlukan でも, jadi だと tidak cocok di sini.",
+   "だら": "だら adalah bentuk たら setelah kata kerja ん, syarat biasa 'kalau saya memanggil'; kalimat mengatakan tetap tidak ada jawaban, yang memerlukan でも, bukan だら.",
+   "ったら": "ったら adalah bentuk たら setelah kata kerja っ, syarat biasa 'kalau hujan'; たとえ menuntut 'meskipun', jadi っても diperlukan dan ったら tidak cocok.",
+   "では": "では adalah rangkaian partikel negatif atau kontras, seperti pada ではない; setelah 呼ん tidak masuk akal, karena kalimat memerlukan でも untuk 'bagaimanapun saya memanggil'.",
+   "と": "と adalah syarat umum 'ketika'; setelah どんなに忙しく tidak bisa menyatakan 'sesibuk apa pun', yang memerlukan ても, jadi と tidak cocok untuk kalimat ini.",
+   "なので": "なので memberi alasan 'karena hari Minggu'; kalimat bermaksud 'bahkan pada hari Minggu saya bekerja', suatu kontras, jadi でも cocok dan なので tidak.",
+   "なら": "なら berarti 'kalau memang demikian'; untuk 日曜日 atau 呼ん tidak bisa menyatakan 'meskipun' atau 'bagaimanapun', jadi diperlukan でも, bukan なら.",
+   "ので": "ので menyatakan alasan 'karena dia sibuk'; kalimat mengatakan dia tetap membaca meskipun sibuk, jadi konsesi ても cocok dan ので bertentangan dengan makna.",
+   "ると": "ると berarti 'ketika hujan' dalam arti umum; dengan たとえ kalimat bermaksud 'meskipun hujan', jadi っても diperlukan, bukan ると.",
+   "れば": "れば adalah syarat biasa 'kalau'; どんなに dan 彼は仕事が忙しく menuntut 'sesibuk apa pun' atau 'meskipun sibuk', jadi ても cocok dan れば tidak."
+  }
  },
  "tara-dou": {
   "t": "たらどう: bagaimana kalau",
-  "x": "\"た form + らどうですか\" adalah saran yang ramah: \"少し休んだらどうですか\" (Bagaimana kalau istirahat sebentar?). Dalam percakapan santai \"たらどう?\". Lebih lembut daripada \"ほうがいい\" dan menawarkan gagasan. Contoh: \"医者に行ったらどうですか\", \"話してみたらどう?\"."
+  "x": "Pola ini membuat saran yang halus, 'bagaimana kalau' atau 'mengapa tidak'. Letakkan \"どうですか\" setelah bentuk lampau biasa dari kata kerja ditambah ら: \"少し休んだらどうですか\" (Bagaimana kalau beristirahat sebentar?). Kata kerja berakhir ん atau ぐ menjadi \"だら\": \"飲んだらどう\" (bagaimana kalau minum). Teman dapat menghilangkan です: \"聞いてみたらどう？\" (bagaimana kalau bertanya?). Lebih lembut daripada \"ほうがいい\" (sebaiknya) dan menawarkan gagasan. Jangan pakai bentuk kamus biasa di sini, dan jangan pakai \"ても\" atau \"ながら\" di sini.",
+  "mw": [
+   "ながら berarti 'sambil melakukan' dan tidak bisa membuat saran; pola ini memerlukan bentuk lampau ditambah ら, seperti 休んだら, sebelum どうですか.",
+   "ても berarti 'meskipun' dan tidak menyarankan apa pun; untuk mengatakan 'bagaimana kalau berkonsultasi', kata kerja harus 相談したら, bukan 相談しても.",
+   "Saran memerlukan bentuk lampau kata kerja, bukan bentuk kamus, jadi 休むら salah; pakai 休んだら untuk 'bagaimana kalau beristirahat'."
+  ],
+  "ow": {
+   "たら": "たら benar setelah kata kerja berakhir し, い, atau っ; tetapi pada 少し休ん dan 眠いなら…飲ん batangnya berakhir ん, jadi harus bersuara menjadi だら.",
+   "だら": "だら hanya untuk kata kerja yang lampaunya berakhir ん atau ぐ, seperti 休んだ; setelah し, 聞い, atau もらっ lampaunya た, jadi だら tidak cocok untuk kalimat ini.",
+   "ても": "ても berarti 'meskipun', jadi 相談しても akan menjadi konsesi; pertanyaan ini menyarankan tindakan dengan どうですか, yang memerlukan たら, bukan ても.",
+   "でも": "でも berarti 'meskipun' setelah kata kerja ん atau 'atau semacamnya' setelah kata benda; pada 飲んでもどうですか pola saran memerlukan だら, bukan でも.",
+   "ながら": "ながら berarti 'sambil' untuk dua tindakan sekaligus; pada kalimat ini どうですか meminta saran, jadi ながら tidak bisa menghubungkan 休む, 聞く, atau 診る dengannya."
+  }
  },
  "ka-dou-ka": {
   "t": "かどうか: apakah atau tidak",
-  "x": "\"Plain form + かどうか\" berarti 'apakah atau tidak': \"彼が来るかどうか分かりません\" (Saya tidak tahu apakah dia akan datang). Menjadikan pertanyaan ya/tidak bagian dari kalimat. Digabung dengan 分かる, 知る, 調べる, 聞く. Untuk kata benda dan kata sifat-な buang だ: \"本当かどうか\". Contoh: \"行くかどうか決める\", \"おいしいかどうか食べてみる\"."
+  "x": "Pola ini berarti 'apakah atau tidak' dan menaruh pertanyaan ya/tidak di dalam kalimat. Pasang \"かどうか\" pada bentuk biasa: \"彼が来るかどうか分かりません\" (Saya tidak tahu apakah dia akan datang). Untuk kata benda dan kata sifat-な, hilangkan だ: \"本当かどうか\" (apakah itu benar). Pola ini berpasangan dengan kata kerja seperti \"分かる\", \"調べる\", \"聞く\", dan \"確かめる\". Kedua bagian diperlukan, jadi jangan dipotong menjadi \"かどう\", dan jangan dikacaukan dengan \"かもしれない\" (mungkin), yang menyatakan dugaan, bukan pertanyaan.",
+  "mw": [
+   "かどうか harus utuh; かどう saja tidak lengkap, jadi partikel か diperlukan di akhir untuk menutup pertanyaan ya/tidak yang tersemat.",
+   "かもしれ adalah bagian dari かもしれない 'mungkin' dan tidak bisa menyematkan pertanyaan; untuk mengatakan Anda akan bertanya apakah toko buka, pakai かどうか.",
+   "Jangan menyisipkan の sebelum かどうか setelah predikat biasa; 正しいかどうか adalah bentuk yang wajar, sedangkan 正しいのかどうか adalah gaya lain yang lebih kaku."
+  ],
+  "ow": {
+   "かどう": "かどう adalah bentuk terpotong tanpa か penutup; tidak bisa menutup pertanyaan tersemat, jadi pada kalimat ini diperlukan かどうか yang utuh.",
+   "かもしれ": "かもしれ adalah batang dari かもしれない 'mungkin'; menyatakan dugaan, bukan pertanyaan tersemat, jadi tidak bisa mengikuti 来る atau 面白い untuk berarti 'apakah'.",
+   "ことか": "ことか adalah seruan seperti pada 何と大変なことか; tidak menyematkan pertanyaan ya/tidak, jadi tidak bisa menggantikan かどうか setelah 来る atau 開いている.",
+   "ことが": "ことが menominalkan kata kerja sebagai subjek, 'fakta bahwa'; tidak berarti 'apakah', jadi 降ることが調べて tidak masuk akal di samping 調べてください.",
+   "ことを": "ことを mengubah klausa menjadi objek, 'fakta bahwa'; tidak bisa menyatakan ketidakpastian, jadi 行けることを分かりません salah bila maksudnya 'apakah saya bisa pergi'.",
+   "のかどう": "のかどう tidak lengkap, tanpa か, dan のかどうか menambah penominal yang tidak diperlukan di sini; 正しいかどうか adalah bentuk baku setelah kata sifat.",
+   "のが": "のが menjadikan klausa sebagai subjek, 'bahwa itu menarik'; tidak bisa berarti 'apakah atau tidak', jadi tidak cocok untuk kalimat tentang membaca untuk memeriksa."
+  }
  },
  "embedded-question": {
   "t": "pertanyaan tersisip dengan か",
-  "x": "Pertanyaan berkata tanya bisa berada di dalam kalimat dengan \"か\", tanpa どうか: \"何を食べたいか決めましたか\" (Sudah memutuskan mau makan apa?). Bentuk biasa diletakkan sebelum か. Sering dengan 分かる, 知る, 決める, 教える. Contoh: \"誰が来るか知っています\", \"どこへ行くか教えてください\"."
+  "x": "Pertanyaan dengan kata tanya dapat berada di dalam kalimat yang lebih besar bila ditutup \"か\", dan \"どうか\" tidak diperlukan. Letakkan bentuk biasa sebelum \"か\": \"何を食べたいか決めましたか\" (Sudah memutuskan mau makan apa?). Kata kerja utamanya biasanya \"分かる\", \"知る\", \"決める\", atau \"教える\", seperti pada \"誰が来るか知っています\" (Saya tahu siapa yang datang) dan \"どこへ行くか教えてください\" (Tolong beri tahu ke mana Anda pergi). Jangan menambah \"を\" atau \"が\" setelah pertanyaan tersemat; \"か\" berdiri sendiri. Kata tanya sudah membawa pertanyaan.",
+  "mw": [
+   "Pertanyaan tersemat ditutup oleh \"か\" sendiri; menambah \"を\" setelah bentuk biasa salah.",
+   "Jangan memakai \"が\" sebagai pengganti \"か\" untuk menutup pertanyaan tersemat dengan kata tanya; \"が\" tidak dapat menandai pertanyaan."
+  ],
+  "ow": {
+   "が": "が menandai subjek atau pertentangan dan tidak dapat menutup pertanyaan tersemat; setiap kolom di sini memerlukan か setelah bentuk biasa.",
+   "に": "に menandai waktu, tujuan, atau tempat, jadi tidak bisa mengikuti klausa bentuk biasa untuk membuat pertanyaan tersemat pada kalimat ini.",
+   "は": "は menandai topik, dan tidak bisa mengubah klausa seperti 何を食べたい menjadi pertanyaan yang dapat diterima 決める atau 分かる.",
+   "へ": "へ menandai arah gerak; setelah klausa bentuk biasa di sini tidak masuk akal, dan hanya か yang membentuk pertanyaan tersemat.",
+   "を": "を dapat menandai objek setelah kata benda, tetapi tidak menempel pada klausa kata tanya seperti 誰が窓を割った; kolom ini memerlukan か."
+  }
  },
  "to-iu-noun": {
   "t": "という: yang disebut, bernama",
-  "x": "\"A + という + B\" berarti 'B yang disebut A': \"田中という人から電話がありました\" (Ada telepon dari orang bernama Tanaka). Dipakai untuk nama dan untuk menjelaskan hal yang belum dikenal: \"富士山という山\". \"ということ\" menjelaskan makna. Contoh: \"さくらという名前\", \"日本という国\"."
+  "x": "\"A + という + B\" berarti 'B yang disebut A': \"田中という人から電話がありました\" (Ada telepon dari seseorang bernama Tanaka). Pola ini menamai orang, tempat, atau benda, atau memperkenalkan sesuatu yang mungkin belum diketahui pendengar: \"富士山という山\" (gunung yang disebut Fuji). Bentuknya tetap, jadi pertahankan \"という\" utuh dan letakkan kata benda tepat sesudahnya. Jangan mengubahnya menjadi \"といって\" atau \"といい\" sebelum kata benda, dan \"として\" berarti 'sebagai', bukan 'disebut': \"さくらという名前\" (nama yang disebut Sakura). Pemakaian yang berkaitan adalah \"ということ\", yang menjelaskan makna.",
+  "mw": [
+   "Sebelum kata benda, bentuk tetapnya adalah \"という\"; \"といって\" adalah bentuk penghubung kata kerja dan tidak bisa menerangkan kata benda.",
+   "\"といい\" bukan bentuk yang menerangkan kata benda; pakai \"という\" untuk mengatakan seseorang atau sesuatu disebut sebagai sesuatu.",
+   "\"として\" berarti 'sebagai' (dalam peran), jadi tidak bisa menyatakan seseorang diberi nama atau disebut sesuatu."
+  ],
+  "ow": {
+   "といい": "といい bukan bentuk penerang kata benda, jadi tidak bisa menghubungkan nama seperti 田中 atau 「さくら」 dengan kata benda sesudahnya pada kalimat ini.",
+   "といって": "といって adalah bentuk penghubung dari 言う ('berkata dan...'), jadi sebelum 人 atau 名前 tidak berarti 'disebut'; kolom ini memerlukan という.",
+   "として": "として berarti 'sebagai' atau 'dalam peran', jadi 山本さんとして方 tidak berarti orang yang bernama Yamamoto; kalimat memerlukan という."
+  }
  },
  "koto-da-advice": {
   "t": "ことだ: saran",
-  "x": "\"Dictionary form + ことだ\" memberi saran yang tegas: \"試験に合格したければ、毎日勉強することだ\" (Kalau mau lulus ujian, belajarlah setiap hari). Negatif: \"ないことだ\". Terdengar agak berwibawa, dipakai guru dan senior. Contoh: \"風邪を治すには寝ることだ\", \"無理をしないことです\"."
+  "x": "\"Dictionary form + ことだ\" memberi nasihat yang kuat: \"試験に合格したければ、毎日勉強することだ\" (Kalau ingin lulus, belajarlah setiap hari). Untuk negatif, pakai bentuk ない: \"無理をしないことです\" (Jangan memaksakan diri). Sering mengikuti syarat seperti \"〜たければ\" atau \"〜なら\", dan terdengar agak berwibawa, jadi guru dan senior memakainya kepada yang lebih muda. Pakai \"ことです\" yang sopan dalam ujaran resmi. Jangan dipakai untuk fakta atau dugaan, dan jangan dilekatkan pada bentuk lampau: \"風邪を治すには寝ることだ\" (Untuk menyembuhkan flu, tidurlah).",
+  "mw": [
+   "\"はず\" menyatakan harapan, bukan nasihat; pakai \"ことだ\" setelah bentuk kamus untuk menasihati.",
+   "Untuk negatif, lekatkan \"ことだ\" pada bentuk ない: \"しないことだ\", bukan \"するないこと\".",
+   "Nasihat dengan \"ことです\" memakai bentuk kamus, bukan bentuk lampau \"た\"."
+  ],
+  "ow": {
+   "ため": "ため berarti 'untuk tujuan' atau 'karena'; pada kalimat ini tidak memberi nasihat, dan だ atau です di akhir memerlukan こと.",
+   "ところの": "ところの adalah penghubung klausa relatif yang kaku; sebelum だ atau です tidak memberi nasihat seperti こと pada kalimat ini.",
+   "はず": "はず menyatakan harapan ('seharusnya begitu'), jadi mengubah nasihat menjadi prediksi; kalimat nasihat di sini memerlukan こと.",
+   "ほど": "ほど berarti 'sampai tingkat'; sebelum です tidak bisa menyatakan nasihat seperti 'sebaiknya tidur lebih awal', yang memerlukan こと.",
+   "わけ": "わけ berarti 'alasan' atau 'maka dari itu', jadi sebelum だ atau です menyatakan penjelasan, bukan nasihat; kolom ini memerlukan こと."
+  }
  },
  "nda-explanation": {
   "t": "んです: menjelaskan",
-  "x": "\"Plain form + んです\" (formal \"のです\") menjelaskan alasan atau menanyakannya: \"頭が痛いんです\" (Soalnya kepala saya sakit). \"どうしたんですか\" menanyakan apa yang terjadi. Terdengar alami saat memberi latar atau menanyakan hal yang teramati. Kata benda dan kata sifat-な memakai \"なんです\". Contoh: \"行きたいんですが\", \"どうして泣いているんですか\"."
+  "x": "Letakkan \"ん\" sebelum \"です\" setelah bentuk biasa untuk menjelaskan atau menanyakan alasan: \"頭が痛いんです\" (Soalnya kepala saya sakit). \"どうしたんですか\" (Ada apa?) menunjukkan Anda memperhatikan sesuatu dan ingin tahu latar belakangnya. Kata kerja dan kata sifat-い menempel langsung: \"帰るんです\", \"来なかったんです\". Kata benda dan kata sifat-な memerlukan \"なんです\": \"休みなんです\" (Saya sedang libur). Kesalahan umum: menambah \"な\" setelah kata kerja atau kata sifat-い. Berbeda dengan \"痛いです\" (Sakit) yang datar, \"んです\" terdengar memberi konteks, cocok untuk alasan. Bentuk formalnya \"のです\".",
+  "mw": [
+   "な hanya muncul setelah kata benda atau kata sifat-な; setelah kata sifat-い 痛い bentuk biasa menempel langsung, jadi 痛いんです benar.",
+   "Bentuk biasa ditambah です saja menyatakan fakta; untuk meminta penjelasan diperlukan ん, jadi どうしたんですか adalah pertanyaan yang wajar.",
+   "が tidak bisa berada di antara bentuk biasa dan です; ん yang menjelaskan itulah yang menghubungkan klausa dengan です."
+  ],
+  "ow": {
+   "が": "Pada kalimat ini が tidak bisa berdiri sebelum です, sebab 痛いがです atau 来なかったがです tidak gramatikal; が menandai subjek atau berarti 'tetapi', bukan penjelasan.",
+   "な": "な hanya diperlukan setelah kata benda atau kata sifat-な; di sini kata sebelumnya adalah kata kerja atau kata sifat-い seperti 痛い, 忙しい, 帰る, atau 来なかった, jadi なです salah.",
+   "に": "に menandai waktu, tempat, atau sasaran; tidak bisa menghubungkan kata kerja biasa dengan です, jadi 帰るにです atau どうしたにですか tidak masuk akal dalam penjelasan ini.",
+   "を": "を menandai objek langsung; tidak ada objek setelah 痛い, 忙しい, atau どうした, jadi をです bukan cara yang mungkin untuk menjelaskan alasan."
+  }
  },
  "chau-casual": {
   "t": "ちゃう・ている→てる: singkatan santai",
-  "x": "Dalam percakapan santai, \"てしまう\" menjadi \"ちゃう\" (\"でしまう\" → \"じゃう\"), \"ている\" menjadi \"てる\", \"ておく\" menjadi \"とく\", \"なければ\" menjadi \"なきゃ\": \"財布を忘れちゃった\" (Aduh, dompetku ketinggalan). Dipakai dengan teman dan keluarga, bukan dalam tulisan formal. Contoh: \"食べちゃった\", \"見てる\", \"読んどく\"."
+  "x": "Teman dan keluarga memperpendek akhiran kata kerja. \"てしまう\" menjadi \"ちゃう\" (\"でしまう\" menjadi \"じゃう\"), dan menambahkan nuansa menyesal atau selesai: \"財布を忘れちゃった\" (Aduh, dompetku ketinggalan). \"ている\" menjadi \"てる\", sehingga \"何してるの\" (Sedang apa?) bertanya dengan \"の\". \"ておく\" menjadi \"とく\": \"買っとくよ\" (Aku belikan dulu). Pasang pada bentuk biasa, bukan bentuk te penuh. Juga \"なければ\" menjadi \"なきゃ\". Hindari dalam tulisan resmi, dengan atasan, atau ujaran sopan; di sana pakai \"てしまいました\" atau \"ています\".",
+  "mw": [
+   "とった bukan kontraksi dari apa pun; akhiran penyesalan 'aduh, aku melakukannya' untuk 忘れて adalah ちゃった, dari てしまった.",
+   "Dalam percakapan santai, penanda pertanyaan adalah の, dan が tidak bisa menutup pertanyaan, jadi 何してるの adalah bentuk yang wajar.",
+   "Kontraksi mengganti ておく dengan とく tepat setelah kata kerja bentuk biasa, jadi 買っておくよ atau 買っとくよ benar, bukan 買ってとく."
+  ],
+  "ow": {
+   "ある": "ある setelah kata kerja memerlukan bentuk te, seperti 買ってある, dan berarti keadaan yang sudah ada; tidak bisa menempel pada 買っ atau 冷やし, dan tidak berarti 'aku lakukan lebih dulu'.",
+   "おいて": "おいて adalah bentuk penuh dari ておく dan memerlukan て di depannya; 買っおいて atau 冷やしおいて rusak, dan kontraksi santainya adalah とく.",
+   "が": "が tidak bisa mengakhiri pertanyaan santai setelah 何してる; が menandai subjek atau berarti 'tetapi', sedangkan akhiran tanya yang diperlukan di sini adalah の.",
+   "しまう": "しまう adalah bentuk kamus tanpa kontraksi dan tidak bisa mengikuti 買っ atau 冷やし; kolom ini memerlukan kontraksi santai, dan しまう menekankan penyesalan atau penyelesaian, bukan persiapan.",
+   "てる": "てる berarti 'sedang melakukan' (progresif), jadi 食べてる berarti 'sedang makan'; kalimat kosong ini menyatakan semua kue sudah habis, yang memerlukan bentuk selesai ちゃった.",
+   "とく": "とく berarti 'melakukan lebih dulu', jadi 忘れとく atau 食べとく berarti lupa atau makan lebih dulu, bertentangan dengan kalimat tentang dompet yang terlupa dan kue yang sudah habis.",
+   "ない": "ない membentuk negatif, jadi 忘れない berarti 'aku tidak akan lupa' dan 食べない 'aku tidak akan makan'; keduanya bertentangan dengan tindakan menyesal yang sudah selesai pada kalimat ini.",
+   "へ": "へ menandai arah; setelah 何してる tidak bisa membentuk pertanyaan, dan tidak ada akhiran kata kerja yang bisa digantikannya, jadi 何してるへ tidak mungkin.",
+   "よう": "よう membentuk 'mari lakukan' atau 'seperti', jadi 忘れよう berarti 'mari lupakan'; juga tidak bisa mengikuti 向かって dalam kalimat ini, yang memerlukan るの.",
+   "るを": "るを bukan kata; kontraksi dari ている ditambah の tanya adalah るの, dan を tidak bisa mengikuti batang kata kerja untuk menanyakan 'mau ke mana'.",
+   "を": "を menandai objek langsung, dan 何してるを bukan pertanyaan; bahasa santai bertanya dengan の setelah bentuk biasa, jadi を tidak bisa mengisi kolom itu."
+  }
  },
  "seigo-intro": {
   "t": "dasar keigo: です・ます vs hormat",
-  "x": "Bahasa Jepang punya tiga tingkat. Teineigo (sopan): です・ます. Sonkeigo (hormat) meninggikan lawan bicara: \"先生はもうお帰りになりました\" (Guru sudah pulang). Kenjōgo (rendah hati) merendahkan diri sendiri. Pakai bentuk hormat untuk tindakan pendengar dan bentuk rendah hati untuk tindakan sendiri. Contoh: \"社長がいらっしゃいます\", \"私が参ります\"."
+  "x": "Bahasa Jepang punya tiga tingkat. Teineigo (sopan) hanyalah です・ます. Sonkeigo (hormat) meninggikan tindakan orang lain dengan \"お + stem + になる\": \"先生はもうお帰りになりました\" (Guru sudah pulang). Kenjōgo (merendah) menurunkan tindakan sendiri dengan \"お + stem + する\": \"私が資料をお持ちします\" (Saya akan membawa materinya). Cocokkan pola dengan pelakunya: hormat untuk pendengar atau pihak ketiga, merendah untuk diri sendiri. Kesalahan sering: memakai \"お待ちして\" untuk tamu, atau \"お持ちになります\" untuk tindakan sendiri. Bandingkan \"お戻りになりますか\" (Anda akan kembali?) dengan \"戻ります\".",
+  "mw": [
+   "お帰りしました adalah pola merendah, yang merendahkan guru; untuk tindakan orang lain diperlukan pola hormat お帰りになりました.",
+   "お持ちになります meninggikan tindakan sendiri dan terdengar seperti memuji diri; bila Anda sendiri yang bertindak, pakai お持ちします yang merendah.",
+   "お待ちして bersifat merendah dan merendahkan tamu; untuk tindakan pelanggan diperlukan pola hormat お待ちになって."
+  ],
+  "ow": {
+   "いたし": "いたし adalah batang kata kerja merendah, dan いたします merendahkan pelaku; pada kalimat ini akan merendahkan guru atau manajer, dan お持ちいたし saja juga akhiran yang belum selesai.",
+   "いたして": "いたして bersifat merendah dan merendahkan pelaku; para tamu dan pelanggan adalah orang lain yang tindakannya harus ditinggikan, jadi お待ちいたしています salah di sini.",
+   "ください": "ください mengajukan permintaan kepada pendengar; pada kalimat ini pembicara menawarkan membawa atau menyimpan barang, dan お帰りください tidak bisa diikuti ました.",
+   "し": "し adalah batang merendah dari する, jadi お帰りします atau お戻りします merendahkan guru atau manajer; untuk mereka diperlukan pola hormat になり.",
+   "して": "して adalah bentuk te merendah, jadi お待ちしています merendahkan para tamu; untuk tindakan mereka bentuk hormat になって yang benar.",
+   "なさい": "なさい adalah perintah atau permintaan, jadi お持ちなさい akan memerintah seseorang membawanya; pembicara menawarkan membawa barang itu, yang memerlukan します.",
+   "なさいます": "なさいます bersifat hormat dan akan meninggikan tindakan pembicara sendiri; bila saya menawarkan membawa atau menjaga bagasi, saya harus memakai します yang merendah.",
+   "になります": "になります bersifat hormat, jadi お持ちになります meninggikan pembicara; pada kalimat ini pembicara yang membawa atau menjaga barang, yang memerlukan します.",
+   "申し": "申し adalah batang kata kerja merendah untuk 'berkata' dan tidak cocok dengan pola お + batang; お戻り申しますか akan merendahkan manajer, sedangkan pertanyaan memerlukan になり.",
+   "申して": "申して adalah 'berkata' yang merendah dan bukan bentuk hormat; お待ち申して akan merendahkan para tamu dan merupakan frasa tulis yang kaku, jadi tidak cocok untuk kalimat ini."
+  }
  },
  "o-verb-ni-naru": {
   "t": "お〜になる: bentuk hormat",
-  "x": "\"お + verb stem + になる\" adalah bentuk hormat beraturan yang meninggikan pelaku: \"社長はもうお出かけになりました\" (Direktur sudah keluar). Dengan kata kerja する: \"ご + noun + なさる\". Tidak dipakai untuk tindakan pembicara sendiri. Contoh: \"お読みになる\", \"お待ちになる\"."
+  "x": "\"お + verb stem + になる\" adalah bentuk hormat beraturan yang meninggikan pelaku: \"社長はもうお出かけになりました\" (Direktur sudah pergi keluar). Bentuk berlangsungnya \"お読みになっています\" (sedang membaca). Untuk kata kerja する pakai \"ご + noun + なさる\", seperti pada \"ご出席なさる\" (menghadiri). Jangan dipakai untuk tindakan sendiri: \"私がお待ちになります\" salah, sedangkan \"お待ちします\" yang merendah benar. Jangan lupa \"に\": \"お買いなりました\" adalah kesalahan umum. Beberapa kata kerja punya bentuk khusus, seperti \"ご覧になる\" untuk 'melihat'.",
+  "mw": [
+   "お〜になる meninggikan pelaku, jadi tidak bisa menggambarkan tindakan saya sendiri; untuk saya diperlukan お待ちします yang merendah.",
+   "お〜する bersifat merendah dan merendahkan guru; untuk tindakan guru diperlukan お読みになる yang hormat.",
+   "Pola ini memerlukan に: お買いになる; tanpa itu (お買いなる) tidak gramatikal."
+  ],
+  "ow": {
+   "いたし": "いたし bersifat merendah (する); direktur adalah atasan, jadi merendahkan tindakannya dengan いたし salah di sini.",
+   "いたして": "いたして bersifat merendah; tindakan guru harus ditinggikan, jadi tidak bisa mengisi bagian お読み___います.",
+   "し": "し saja menghasilkan お買いし, pola merendah お〜する, yang akan merendahkan pembelian direktur sendiri.",
+   "して": "して menghasilkan お〜して, bentuk biasa atau merendah yang tidak menghormati guru atau tamu pada kalimat ini.",
+   "申し": "申し bersifat merendah (言う) dan tidak bisa mengikuti batang seperti お出かけ; akan merendahkan direktur.",
+   "申して": "申して bersifat merendah dan tidak bergabung dengan お読み; kalimat memerlukan になって yang hormat."
+  }
  },
  "o-verb-suru": {
   "t": "お〜する: rendah hati",
-  "x": "\"お + verb stem + する\" (atau いたす) adalah bentuk rendah hati beraturan: \"お荷物をお持ちします\" (Biar saya bawakan barang Anda). Merendahkan tindakan pembicara dan meninggikan pendengar. Tidak dipakai untuk tindakan orang lain itu sendiri. Dengan kata benda-する: \"ご説明します\". Contoh: \"お待ちします\", \"お貸ししましょうか\"."
+  "x": "\"お + verb stem + する\" adalah bentuk merendah: menurunkan tindakan pembicara sendiri terhadap pendengar, seperti pada \"お荷物をお持ちします\" (Biar saya bawakan bagasi Anda). Untuk kata benda する pakai \"ご + noun + する\": \"ご案内します\" (Saya akan menunjukkan jalannya). Akhiran yang lebih formal adalah いたす: \"お送りいたします\". Jangan dipakai untuk tindakan orang lain; untuk mereka pakai \"お持ちになる\". Tawaran sering berakhir ましょうか: \"お手伝いしましょうか\" (Mau saya bantu?). Bentuk pasif biasa seperti \"預かられます\" bersifat hormat, bukan merendah.",
+  "mw": [
+   "お〜になる menghormati orang lain; untuk tawaran saya sendiri kepada guru diperlukan お〜する yang merendah.",
+   "ご〜になる menghormati orang lain, jadi tidak bisa menggambarkan apa yang akan saya lakukan untuk tamu.",
+   "お電話ください adalah permintaan kepada pendengar, dan くださる adalah kebaikan pihak lain; janji saya memerlukan お電話します."
+  ],
+  "ow": {
+   "お手伝いくださり": "くださり adalah apa yang orang lain lakukan untuk Anda; di sini saya menawarkan bantuan, jadi arahnya salah.",
+   "お手伝いなさい": "なさい adalah perintah; tidak bisa mengikuti 私が dan ましょうか dalam tawaran kepada profesor.",
+   "お手伝いになり": "お〜になり menghormati pelaku, tetapi pelakunya saya, jadi bentuk hormat tidak bisa meninggikan bantuan saya sendiri.",
+   "お持ちください": "お持ちください meminta pendengar membawa tas; kalimat ini menawarkan agar saya yang membawanya.",
+   "お持ちになり": "お持ちになり bersifat hormat untuk tindakan profesor, tetapi di sini pembicara 私 yang membawa.",
+   "お送りくださり": "くださり menggambarkan kebaikan profesor kepada saya, bukan saya yang mengirim materinya.",
+   "お送りになり": "お送りになり meninggikan pelaku, padahal 私が pelakunya, jadi bentuk hormat salah tempat.",
+   "お電話ください": "お電話ください meminta tamu menelepon; tidak cocok dengan 私から dalam kalimat.",
+   "お電話になり": "お電話になり bersifat hormat dan akan meninggikan saya; pembicara memerlukan お電話し yang merendah.",
+   "お預かりください": "お預かりください meminta pelanggan menyimpannya, kebalikan dari tawaran saya untuk membawa bagasi.",
+   "お預かりになり": "お預かりになり meninggikan pelaku, padahal saya yang membawa bagasi, jadi salah.",
+   "ご案内ください": "ご案内ください meminta tamu menunjukkan jalan, kebalikan dari tawaran saya untuk menunjukkan jalan kepada mereka.",
+   "ご案内になり": "ご案内になり bersifat hormat untuk orang lain; 私が yang menunjukkan jalan memerlukan ご案内し yang merendah.",
+   "持たれ": "持たれ adalah pasif hormat untuk orang lain; tindakan saya sendiri memerlukan お持ちし yang merendah.",
+   "案内され": "案内され adalah pasif hormat dan akan meninggikan saya; pembicara memerlukan ご案内し.",
+   "送られ": "送られ adalah pasif hormat untuk tindakan orang lain, bukan untuk pengiriman saya sendiri.",
+   "電話され": "電話され adalah pasif hormat untuk orang lain; telepon saya sendiri memerlukan お電話し.",
+   "預かられ": "預かられ adalah bentuk pasif hormat; tindakan saya sendiri memerlukan お預かりし yang merendah."
+  }
  },
  "irassharu-set": {
   "t": "いらっしゃる・おっしゃる・なさる",
-  "x": "Kata kerja hormat khusus menggantikan yang biasa: いらっしゃる (行く, 来る, いる), おっしゃる (言う), なさる (する), ご覧になる (見る), 召し上がる (食べる, 飲む), くださる (くれる). \"先生は何とおっしゃいましたか\" (Apa kata guru?). Contoh: \"社長はいらっしゃいます\", \"何を召し上がりますか\"."
+  "x": "Kata kerja hormat khusus menggantikan yang biasa: \"いらっしゃる\" (pergi, datang, ada), \"おっしゃる\" (berkata), \"なさる\" (melakukan), \"召し上がる\" (makan, minum). Kata-kata ini meninggikan lawan bicara: \"先生は何とおっしゃいましたか\" (Apa kata guru?). Bentuk ます-nya berakhir い: \"いらっしゃいます\", \"なさいます\". Jangan memakai kata kerja merendah seperti \"参ります\" atau \"申します\" untuk orang lain; kata itu merendahkan pihak pembicara. Bandingkan \"いただく\", yang berarti pembicara menerima atau makan dengan rendah hati, sehingga untuk tamu dipakai \"召し上がる\".",
+  "mw": [
+   "参ります bersifat merendah (pergi/datang) dan merendahkan subjek; untuk guru diperlukan kata hormat いらっしゃいました.",
+   "いただく bersifat merendah, jadi tidak bisa menanyakan apa yang dimakan tamu; pakai kata hormat 召し上がる.",
+   "申します bersifat merendah dan tidak bisa meninggikan presiden direktur; diperlukan kata hormat おっしゃる."
+  ],
+  "ow": {
+   "いたしました": "いたしました bersifat merendah (する), jadi merendahkan tindakan guru atau pembicara; di sini orang lain harus ditinggikan.",
+   "いたします": "いたします bersifat merendah; untuk presiden direktur atau manajer yang ditanyakan, diperlukan kata kerja hormat khusus.",
+   "いただいてください": "いただく bersifat merendah, jadi meminta tamu いただいて merendahkannya; pakai 召し上がって.",
+   "いただきますか": "いただきますか bersifat merendah, jadi bertanya begitu kepada tamu merendahkannya; 召し上がりますか yang cocok.",
+   "おります": "おります adalah bentuk merendah dari いる untuk diri sendiri; menanyakan di mana presiden direktur berada memerlukan いらっしゃいます.",
+   "伺いました": "伺いました bersifat merendah (berkunjung), jadi merendahkan perjalanan guru sendiri dalam pertanyaan ini.",
+   "参りました": "参りました bersifat merendah (pergi/datang); untuk tindakan pembicara sendiri, bukan tindakan guru.",
+   "参ります": "参ります bersifat merendah (pergi/datang) dan tidak bisa dipakai untuk presiden direktur atau manajer dalam pertanyaan ini.",
+   "参りますか": "参りますか bersifat merendah dan akan merendahkan tamu; menanyakan apa yang dimakan tamu memerlukan 召し上がりますか.",
+   "申しました": "申しました bersifat merendah (berkata), jadi tidak bisa melaporkan apa yang guru katakan; おっしゃいました yang benar.",
+   "申します": "申します bersifat merendah dan merendahkan pembicara, jadi tidak cocok untuk pertanyaan tentang orang lain.",
+   "申しますか": "申しますか bersifat merendah (berkata) dan tidak berkaitan dengan makan; di sini pertanyaan 召し上がりますか yang cocok.",
+   "食べさせてください": "食べさせて berarti menyuruh seseorang makan, permintaan kausatif; bukan bentuk hormat untuk mengundang tamu.",
+   "食べてやってください": "食べてやって adalah pola budi yang merendahkan; tidak menghormati tamu, jadi salah dalam undangan ini."
+  }
  },
  "mairu-itasu-set": {
   "t": "参る・申す・いたす",
-  "x": "Kata kerja rendah hati khusus merendahkan pembicara: 参る (行く, 来る), 申す (言う), いたす (する), おる (いる), いただく (食べる, もらう), 拝見する (見る), 伺う (訪ねる, 聞く). \"はじめまして。田中と申します\" (Senang berkenalan. Nama saya Tanaka). Pakai untuk diri sendiri dan kelompok Anda. Contoh: \"私が参ります\", \"よろしくお願いいたします\"."
+  "x": "Kata kerja merendah menurunkan pembicara dan kelompoknya sendiri, sehingga meninggikan pendengar. \"参る\" menggantikan 'pergi' atau 'datang', \"申す\" menggantikan 'berkata', dan \"いたす\" menggantikan 'melakukan'. Tambahkan \"ます\": \"田中と申します\" (Nama saya Tanaka), \"私が参ります\" (Saya yang akan pergi), \"お願いいたします\" (Mohon bantuannya). Jangan dipakai untuk orang lain: tindakan klien memakai \"いらっしゃる\", \"おっしゃる\", atau \"なさる\". Kesalahan umum adalah \"私は田中とおっしゃいます\", yang meninggikan diri sendiri. Bandingkan \"おる\" dan \"いただく\", kata kerja merendah lainnya.",
+  "mw": [
+   "おっしゃる adalah kata kerja hormat untuk ucapan orang lain, jadi memakainya untuk nama sendiri meninggikan diri; pakai 申します.",
+   "いらっしゃる menghormati gerakan orang lain; untuk kunjungan sendiri ke perusahaan diperlukan 参ります yang merendah.",
+   "なさる adalah bentuk hormat dari する dan tidak bisa menggambarkan tugas sendiri; いたします yang merendah yang benar untuk diri sendiri."
+  ],
+  "ow": {
+   "いらっしゃいました": "Ini bentuk lampau hormat dari 'datang' atau 'ada' dan meninggikan subjek; pada kalimat 参りました pembicara memaksudkan dirinya sendiri, jadi terdengar seperti memuji diri.",
+   "いらっしゃいます": "Kata kerja hormat ini menghormati orang lain; pada kalimat kosong pembicara adalah subjeknya (nama saya, kunjungan saya), jadi diperlukan 申します atau 参ります yang merendah.",
+   "いらっしゃって": "Ini bentuk te hormat untuk kedatangan atau keberadaan orang lain; sebelum おりました kalimat memerlukan 申して yang merendah karena ayah pembicara termasuk kelompok pembicara.",
+   "おいでになりました": "おいでになる bersifat hormat dan menghormati subjek; pada 'Saya datang dari Tokyo' pembicara adalah subjeknya, jadi harus dipakai 参りました yang merendah.",
+   "おいでになります": "Ini bentuk hormat untuk kunjungan tamu; pada 'Saya akan datang ke perusahaan Anda' pembicara yang pergi, jadi keliru meninggikan diri sendiri.",
+   "おっしゃいます": "おっしゃる adalah kata kerja hormat untuk 'berkata'; pada kalimat ini pembicara menyebut nama atau tugasnya sendiri, jadi tidak bisa mengisi kolom yang memerlukan 申します atau いたします.",
+   "おっしゃって": "Ini bentuk te hormat dari 'berkata'; kalimat ini tentang ayah pembicara yang menyampaikan salam, dan anggota kelompok sendiri tidak ditinggikan kepada orang luar, jadi 申して yang benar.",
+   "お越しになりました": "お越しになる adalah ungkapan hormat untuk kedatangan orang lain; 'Saya datang dari Tokyo' tentang diri sendiri, jadi 参りました yang merendah yang cocok dan ini tidak.",
+   "お越しになります": "Ungkapan hormat ini untuk tamu yang tiba; di sini pembicara yang pergi ke perusahaan, jadi 参ります yang merendah diperlukan dan ini keliru meninggikan pembicara.",
+   "くださいます": "くださる berarti seseorang yang lebih tinggi memberi kepada Anda; pada kalimat ini kolom memerlukan tindakan pembicara sendiri (mengurus penerimaan, mengajukan permintaan), jadi いたします cocok, bukan kata kerja memberi.",
+   "されます": "される adalah bentuk pasif hormat dari する untuk orang lain; pada 'Saya yang akan mengurus resepsi' pembicara yang bertindak, jadi いたします yang merendah diperlukan.",
+   "なさいます": "なさる adalah bentuk hormat dari する; pada 'Saya menantikan' dan 'Saya yang akan mengurus resepsi' pembicara yang bertindak, jadi keliru meninggikan diri dan いたします diperlukan.",
+   "召し上がって": "召し上がる adalah kata kerja hormat untuk makan atau minum; tidak ada hubungannya dengan menyampaikan salam dan tidak bisa berpasangan dengan おりました, yang memerlukan 申して yang merendah."
+  }
  },
  "o-ka-adj": {
   "t": "お・ご + kata benda",
-  "x": "Awalan hormat \"お\" dipakai dengan kata asli Jepang dan \"ご\" dengan kata serapan Tionghoa: \"お茶\", \"お名前\", \"ご家族\", \"ご両親\". Bentuk tetap tidak bisa ditukar: \"お電話\", \"ご連絡\". Meninggikan milik lawan bicara. Jangan dipakai untuk keluarga sendiri. Contoh: \"お元気ですか\", \"ご住所\"."
+  "x": "Awalan \"お\" umumnya melekat pada kata asli Jepang, dan \"ご\" pada kata asal Tionghoa, untuk menunjukkan hormat pada milik atau tindakan orang lain: \"お名前\" (nama Anda), \"お仕事\" (pekerjaan Anda), \"ご両親\" (orang tua Anda), \"ご氏名\" (nama lengkap Anda). Pasangannya kebanyakan tetap, jadi \"ご名前\" terdengar salah. Kesalahan umum adalah memakainya untuk keluarga sendiri, seperti \"ご家族\" untuk kerabat sendiri. Dengan kata kerja merendah, seperti \"ご説明いたします\", \"ご\" menunjukkan hormat kepada pendengar. Bandingkan \"大\" dan \"小\", yang kata ukuran, bukan penghormatan.",
+  "mw": [
+   "両親 adalah kata asal Tionghoa, jadi memakai ご; お両親 adalah pasangan yang salah untuk kata benda ini.",
+   "名前 adalah kata asli Jepang dan memakai お; ご名前 bukan bentuk tetap yang lazim.",
+   "Awalan hormat untuk milik orang lain; menempelkannya pada keluarga sendiri merendahkan pendengar dan terdengar salah."
+  ],
+  "ow": {
+   "お": "お dipakai pada kata benda asli Jepang, tetapi di sini kata bendanya berasal dari Tionghoa seperti 両親, 出席, 氏名, atau 説明, jadi ご adalah awalan tetapnya dan お terdengar salah.",
+   "ご": "ご dipakai pada kata asal Tionghoa, tetapi pada 'nama Anda' dan 'pekerjaan Anda' kata 名前 dan 仕事 adalah kata asli Jepang, jadi お adalah awalan tetapnya dan ご salah.",
+   "大": "大 berarti besar dan merupakan awalan ukuran, bukan penghormatan; 大両親 atau 大名前 bukan kata, jadi tidak bisa menunjukkan hormat kepada orang lain pada kalimat ini.",
+   "小": "小 berarti kecil dan merupakan awalan ukuran; tidak menunjukkan hormat, jadi 小名前 atau 小出席 tidak masuk akal dalam permintaan dan pertanyaan sopan ini."
+  }
  },
  "counter-irregular": {
   "t": "penggolong dengan perubahan bunyi",
-  "x": "Banyak penggolong berubah bunyi setelah angka tertentu: 本 menjadi いっぽん, にほん, さんぼん, よんほん, ろっぽん, はっぽん, じゅっぽん. 匹 dan 杯 mengikuti pola yang sama (いっぴき, さんびき, ろっぴき). Pelajari 一, 三, 六, 八, dan 十 lebih dulu karena paling banyak berubah. \"ビールを三本買いました\" (Saya membeli tiga botol bir). Contoh: \"ろっぽん\", \"はっぴき\"."
+  "x": "Banyak kata bantu bilangan berubah bunyi setelah angka tertentu. \"本\" untuk benda panjang dan tipis menjadi \"いっぽん\", \"さんぼん\", \"ろっぽん\", \"はっぽん\"; \"匹\" untuk hewan kecil mengikutinya: \"さんびき\", \"ろっぴき\", \"はっぴき\"; \"杯\" untuk cangkir menjadi \"いっぱい\", \"さんばい\", \"ろっぱい\". Pelajari lebih dulu 一, 三, 六, 八, dan 十. \"ビールを三本買いました\" (Saya membeli tiga botol bir). \"犬が六匹います\" (Ada enam ekor anjing). Kesalahan umum adalah membaca semua angka dengan bunyi biasa, seperti \"さんほん\". Pilih kata bantu bilangan menurut bentuk bendanya.",
+  "mw": [
+   "Setelah 三, kata bantu bilangan 本 menjadi bersuara ぼん, jadi さんぼん benar dan さんほん adalah kesalahan khas pelajar.",
+   "Setelah 六, kata bantu bilangan 匹 menggandakan menjadi っぴき, jadi ろっぴき benar; ろくひき yang biasa salah.",
+   "Setelah 六, kata bantu bilangan cangkir 杯 menjadi ぱい, jadi ろっぱい benar; ろくはい mempertahankan bunyi biasa dan salah."
+  ],
+  "ow": {
+   "人": "人 hanya menghitung orang; pada kalimat ini yang dihitung adalah bir, anjing, payung, ikan, dan cangkir teh, jadi 人 tidak cocok untuk kolom mana pun.",
+   "匹": "匹 menghitung hewan kecil dan ikan; cocok untuk anjing dan ikan, tetapi pada kalimat bir, kopi, payung, dan teh bendanya bukan hewan, jadi tidak cocok.",
+   "台": "台 menghitung mesin dan kendaraan; tidak satu pun benda dalam kalimat ini (bir, anjing, kopi, payung, ikan, teh) adalah mesin, jadi tidak cocok.",
+   "本": "本 menghitung benda panjang dan tipis seperti botol dan payung; cocok untuk itu, tetapi tidak untuk anjing, ikan, kopi, atau teh di kalimat lain, yang memerlukan 匹 atau 杯.",
+   "杯": "杯 menghitung cangkir atau gelas minuman; cocok untuk kopi dan teh, tetapi tidak untuk botol bir, payung, anjing, atau ikan, yang memakai 本 atau 匹.",
+   "枚": "枚 menghitung benda pipih dan tipis seperti kertas dan piring; tidak ada benda dalam kalimat ini yang pipih, jadi tidak cocok untuk kolom mana pun."
+  }
  },
  "counter-more-b1": {
   "t": "〜階・〜足・〜匹・〜頭・〜羽",
-  "x": "Penggolong lain: \"階\" (lantai), \"足\" (pasang sepatu dan kaus kaki), \"匹\" (hewan kecil), \"頭\" (hewan besar), \"羽\" (burung dan kelinci). \"犬が二匹、鳥が三羽います\" (Ada dua anjing dan tiga burung). 三階 dibaca さんがい. Contoh: \"靴を一足\", \"馬が二頭\"."
+  "x": "Pilih kata bantu bilangan menurut apa yang dihitung. Lantai memakai \"階\" dan pasangan alas kaki memakai \"足\". Hewan kecil memakai \"匹\", hewan besar seperti gajah dan kuda memakai \"頭\", dan burung memakai \"羽\". Contoh kalimat: \"犬が二匹、鳥が三羽います\" (Ada dua anjing dan tiga burung), \"象が三頭います\" (Ada tiga gajah), \"くつ下を三足買いました\" (Saya membeli tiga pasang kaus kaki). Perubahan bunyi: \"三階\" dibaca さんがい dan \"三匹\" さんびき. Pelajar sering memakai \"匹\" untuk semua hewan. Bandingkan \"本\" untuk benda panjang dan tipis serta \"枚\" untuk benda pipih.",
+  "mw": [
+   "Burung dihitung dengan 羽, bukan 匹; 匹 untuk hewan darat kecil seperti anjing, kucing, dan ikan, jadi pakai 三羽 untuk tiga burung.",
+   "Hewan besar seperti gajah, kuda, dan sapi memakai 頭; dengan 匹 mereka terdengar kecil, jadi katakan 三頭 untuk tiga gajah.",
+   "五足 menghitung pasang sepatu atau kaus kaki, bukan lantai; lantai gedung atau tingkat ruangan selalu dihitung dengan 階, jadi katakan 五階."
+  ],
+  "ow": {
+   "個": "個 menghitung benda bulat kecil seperti apel atau telur. Kata ini tidak dipakai untuk hewan, lantai, atau kaus kaki, jadi tidak cocok untuk keenam kolom di sini.",
+   "匹": "匹 menghitung hewan kecil seperti anjing dan kucing. Burung dan burung gereja memerlukan 羽, gajah memerlukan 頭; lantai dan kaus kaki memakai 階 dan 足, jadi 匹 tidak pernah cocok.",
+   "台": "台 menghitung mesin dan kendaraan seperti mobil atau komputer. Kata ini tidak bisa menghitung burung gereja di kebun, jadi salah pada kalimat ini.",
+   "本": "本 menghitung benda panjang dan tipis seperti pena dan botol. Di sini ditawarkan untuk burung, gajah, dan burung gereja, yang tidak satu pun dihitung dengan 本.",
+   "枚": "枚 menghitung benda pipih seperti kertas, tiket, dan piring. Burung gereja, gajah, dan lantai bukan benda pipih, jadi 枚 salah pada kalimat ini.",
+   "羽": "羽 benar untuk burung, tetapi tidak bisa menghitung lantai atau kaus kaki. Pada 私の部屋は五___です atau くつ下を三___ kata ini salah; keduanya memerlukan 階 dan 足.",
+   "足": "足 menghitung pasang sepatu dan kaus kaki, jadi benar hanya untuk くつ下. Kata ini tidak bisa menghitung lantai, anjing, burung, atau gedung sepuluh lantai.",
+   "階": "階 menghitung lantai dan benar hanya untuk kalimat tentang kamar dan gedung. Untuk burung, kaus kaki, gajah, atau anjing, kata ini salah.",
+   "頭": "頭 menghitung hewan besar dan benar hanya untuk gajah. Untuk burung, lantai, atau burung gereja kata ini salah; pakai 羽 atau 階 di sana."
+  }
  },
  "age-date-number": {
   "t": "usia, tahun, dan angka besar",
-  "x": "Usia memakai 歳: \"二十歳\" (はたち) tak beraturan. Angka besar dibentuk dengan 万 (10.000), 億 (100.000.000): \"五十万\" adalah 500.000. \"約\" berarti 'sekitar'. Tanyakan \"何歳ですか\". Tahun dibaca dengan 年: \"二千二十六年\". Contoh: \"三十歳\", \"人口は約五十万人です\"."
+  "x": "Usia memakai \"歳\": \"姉は三十歳です\" (Kakak perempuan saya berusia tiga puluh tahun) dan pertanyaannya \"何歳ですか\". Usia dua puluh tidak beraturan: \"二十歳\" dibaca はたち. Angka besar dikelompokkan empat-empat: \"万\" adalah 10.000 dan \"億\" 100.000.000, jadi \"五十万\" adalah 500.000 dan \"二百万円\" (dua juta yen) adalah 200 x 10.000. Uang memakai \"円\" dan orang memakai \"人\". \"約\" berarti 'sekitar'. Pelajar sering mengucapkan 'lima puluh ribu' sebagai lima-sepuluh-ribu dan mencampuradukkan \"歳\" (usia) dengan \"年\" (tahun).",
+  "mw": [
+   "年 berarti tahun kalender atau rentang waktu, bukan usia seseorang; pakai 歳 setelah angka untuk menyatakan usia, seperti pada 三十歳.",
+   "Bahasa Jepang menghitung dalam satuan 万 (10.000), jadi 500.000 adalah 五十万; 千 hanya sampai 9.000 sebelum satuan berikutnya dan tidak bisa mengikuti 五十.",
+   "人 menghitung orang; harga memakai 円, jadi perangko seharga 120 yen adalah 百二十円, bukan 百二十人."
+  ],
+  "ow": {
+   "人": "人 menghitung orang. Kata ini cocok pada 人口, tetapi pada kolom kosong ini tidak bisa menyatakan usia, harga dalam yen, atau kelipatan sepuluh ribu, jadi salah.",
+   "個": "個 menghitung benda kecil seperti apel. Kata ini tidak menyebut satuan usia, uang, atau angka seperti 万, jadi tidak cocok untuk harga mobil maupun usia.",
+   "億": "億 adalah 100.000.000, jauh lebih besar dari nilai yang diperlukan. Sepuluh kali 一万 adalah 十万, jadi memakai 億 di sini akan melipatkan angka itu sepuluh ribu kali.",
+   "十": "十 berarti sepuluh. Pada 約五十___人 akan menjadi 五十十人, yang bukan angka; yang diperlukan adalah satuan di atas 十, yaitu 万.",
+   "千": "千 adalah satuan ribuan. 五十千人 bukan cara orang Jepang berhitung; setelah 九千 angka langsung beralih ke 万, jadi 千 tidak cocok untuk kolom ini.",
+   "年": "年 adalah tahun, bukan usia. Usia memakai 歳; 姉は三十年です berarti tiga puluh tahun, dan 祖母は八十年 terdengar seperti durasi.",
+   "日": "日 adalah hari atau tanggal. Kata ini tidak bisa menyatakan usia, jadi 三十日 berarti tiga puluh hari, dan 祖母は八十日になりました salah.",
+   "月": "月 berarti bulan. Usia memerlukan 歳; 姉は三十月 bukan usia melainkan hitungan bulan yang sangat aneh, dan salah di sini.",
+   "歳": "歳 benar hanya untuk usia. Kata ini tidak bisa mengikuti harga seperti 二百万 atau 百二十, karena uang memakai 円, dan juga bukan satuan ukuran.",
+   "百": "百 adalah 100. Sepuluh kali 一万 adalah 十万, jadi 十百 bukan jawabannya; 百 tidak dapat membentuk satuan besar dan jauh terlalu kecil di sini.",
+   "階": "階 menghitung lantai gedung. Kata ini tidak dapat menyatakan harga dalam yen, usia, atau angka, jadi 百二十階 salah untuk perangko."
+  }
  },
  "fraction-percent": {
   "t": "pecahan, persen, dan rasio",
-  "x": "Persen adalah パーセント atau %. Jepang juga memakai 割 untuk persepuluhan: \"三割\" adalah 30 persen. Pecahan: \"二分の一\" (satu per dua), \"三分の二\" (dua per tiga); penyebut disebut lebih dulu. \"倍\" berarti 'kali lipat': \"二倍\" (dua kali lipat). Contoh: \"半分\", \"五割の人\", \"三倍になった\"."
+  "x": "\"割\" menghitung persepuluhan, jadi \"三割\" adalah 30 persen dan \"二割引き\" (diskon 20%) adalah potongan harga. Persen juga bisa パーセント atau %. Pada pecahan, penyebut datang lebih dulu: \"二分の一\" (setengah) dan \"三分の二\" (dua pertiga), dihubungkan \"分の\". \"倍\" berarti '-kali' dan menyatakan kelipatan: \"二倍\" (dua kali lipat), \"三倍\" (tiga kali lipat). Pelajar sering membalik urutan pecahan atau mencampur 割 dengan 倍: 割 adalah bagian dari keseluruhan, sedangkan 倍 menyatakan berapa kali lebih besar. Bandingkan juga \"半分\" (setengah).",
+  "mw": [
+   "Dalam bahasa Jepang penyebut datang lebih dulu, jadi setengah adalah 二分の一, bukan 一分の二; urutan terbalik berarti dua per satu, yaitu dua.",
+   "倍 berarti 'sekian kali lipat', bukan bagian dari keseluruhan; untuk mengatakan 30 persen siswa naik sepeda, pakai 割 dan katakan 三割.",
+   "割 adalah sepersepuluh, jadi 二割 berarti 20 persen; untuk mengatakan harga berlipat dua, pakai 倍 dan katakan 二倍."
+  ],
+  "ow": {
+   "三": "三 benar hanya sebagai penyebut pada 三分の一 atau sebagai angka sebelum 割 dan 倍. Sebagai pembilang setelah 三分の, hasilnya tiga dari tiga, yaitu satu keseluruhan.",
+   "二": "二 benar pada 二分の一 dan 二倍, tetapi sebagai pembilang pada 三分の二 hasilnya dua pertiga, bukan sekitar tiga puluh tiga persen, jadi gagal di sini.",
+   "倍": "倍 berarti '-kali' dan benar hanya untuk harga yang berlipat dua dan anggota yang berlipat tiga. Untuk 30 persen atau diskon 20%, artinya tiga atau dua kali, yang salah.",
+   "分": "分 adalah bagian dari 分の, tetapi tidak bisa mengisi kolom setelah angka sendirian. 三分 berarti tiga menit atau bagian, bukan persepuluhan atau '-kali'.",
+   "分の": "分の menghubungkan penyebut dengan pembilang, seperti pada 二分の一. Kata ini tidak bisa mengikuti 三 di sini untuk menyatakan 30 persen atau diskon 20%, sehingga kalimat rusak.",
+   "割": "割 berarti sepersepuluh, jadi cocok untuk 三割 dan 二割引き. Untuk harga yang berlipat dua atau anggota yang berlipat tiga, 割 menghasilkan persen, bukan '-kali', jadi salah.",
+   "四": "四 sebagai pembilang menghasilkan 四分の... dan merusak makna. Sekitar tiga puluh tiga persen adalah sepertiga, jadi pembilangnya harus 一, bukan 四.",
+   "回": "回 menghitung kejadian seperti 'tiga kali' sebagai kunjungan. Kata ini tidak bisa menyatakan persepuluhan, diskon, atau pertumbuhan berlipat, jadi salah pada kalimat ini.",
+   "度目": "度目 berarti 'kali ke-n' sebagai kejadian. Kata ini tidak bisa mengatakan keanggotaan bertambah tiga kali lipat, jadi 三度目に増えて salah; diperlukan 倍."
+  }
  },
  "gairaigo-adj": {
   "t": "kata serapan dan kata sifat-な",
-  "x": "Kata serapan katakana bisa berfungsi sebagai kata sifat-な: \"おしゃれ\" (modis), \"ユニーク\", \"シンプル\": \"このデザインはシンプルです\", \"シンプルな部屋\". Perilakunya seperti kata sifat-な: negatif \"ではありません\", penerang kata benda \"な\". Perhatikan bahwa makna aslinya bisa bergeser. Contoh: \"スマートな人\", \"おしゃれな店\"."
+  "x": "Kata serapan katakana seperti \"おしゃれ\" (bergaya), \"シンプル\" (sederhana), dan \"ユニーク\" (unik) berperilaku seperti kata sifat-な. Sebelum kata benda mereka memakai \"な\": \"シンプルなデザイン\" (desain yang sederhana). Di akhir kalimat memakai \"です\", dengan \"でした\" untuk lampau dan \"ではありません\" untuk negatif: \"この部屋はモダンです\" (Kamar ini modern). Pelajar sering menambahkan \"い\" seolah-olah kata sifat-い, atau lupa \"な\" sebelum kata benda. Kata sifat-い sejati seperti \"高い\" tidak memerlukan \"な\". Maknanya bisa bergeser dari kata asalnya.",
+  "mw": [
+   "Kata serapan seperti シンプル bertipe な, jadi tidak pernah memakai い; bentuknya シンプルな sebelum kata benda.",
+   "おしゃれ adalah kata bertipe な, jadi kalimat sopan berakhir langsung dengan です tanpa menyisipkan い.",
+   "Partikel の tidak dipakai di sini; kata sifat serapan memerlukan な sebelum kata benda yang diterangkannya."
+  ],
+  "ow": {
+   "い": "い adalah akhiran kata sifat-い sejati; kata serapan seperti おしゃれ, モダン, dan ユニーク bertipe な, jadi おしゃれい atau モダンい bukan kata.",
+   "かったです": "かったです adalah bentuk lampau kata sifat-い; スムーズ bertipe な, jadi bentuk lampau sopan di sini harus スムーズでした, bukan スムーズかったです.",
+   "だ": "だ adalah kopula biasa; bentrok dengan gaya sopan です pada kalimat ini, dan sebelum kata benda (カジュアルだ服) diperlukan bentuk penghubung な.",
+   "な": "な menghubungkan kata sifat dengan kata benda sesudahnya; di akhir kalimat (おしゃれな。, スムーズな。) kalimat menggantung, jadi diperlukan です atau でした.",
+   "に": "に membentuk adverbia, jadi シンプルにデザイン berarti 'dengan sederhana'; di akhir kalimat おしゃれに。 tidak lengkap, jadi tidak cocok untuk kolom ini.",
+   "ます": "ます adalah akhiran kata kerja; kata sifat dan kata sifat serapan tidak bisa memakainya, jadi おしゃれます atau モダンます tidak valid; です adalah akhiran sopan."
+  }
  },
  "fukugou-verb": {
   "t": "kata kerja majemuk",
-  "x": "Dua kata kerja digabung menjadi satu: yang pertama dalam bentuk dasar ditambah yang kedua. Kata kerja kedua yang umum: 始める (mulai), 終わる (selesai), 続ける (melanjutkan), 出す (mulai tiba-tiba), 込む (masuk ke dalam). \"三時から勉強し始めました\" (Saya mulai belajar jam tiga). Contoh: \"食べ終わる\", \"降り出す\", \"書き続ける\"."
+  "x": "Kata kerja majemuk menggabungkan dua kata kerja: kata kerja pertama dalam bentuk batang (bagian sebelum ます) ditambah kata kerja kedua. Kata kerja kedua yang umum: \"始める\" (mulai), \"終わる\" (selesai), \"続ける\" (melanjutkan), \"出す\" (tiba-tiba mulai). \"三時から勉強し始めました\" (Saya mulai belajar sejak pukul tiga), \"雨が降り出しました\" (Hujan mulai turun). Seluruh majemuk dikonjugasi seperti kata kerja kedua. Kesalahan umum adalah membiarkan kata kerja pertama dalam bentuk kamus, seperti \"やる終わる\". Perhatikan: \"始める\" memerlukan pelaku, sedangkan \"始まる\" terjadi begitu saja.",
+  "mw": [
+   "始まる berarti sesuatu mulai dengan sendirinya; bila seseorang memulai tindakan, diperlukan 始める yang transitif setelah batang kata.",
+   "Kata kerja pertama harus dalam bentuk batang (やり), bukan bentuk kamus (やる), sebelum 終わる.",
+   "Kata kerja kedua adalah 出す, jadi ました menempel pada batang 出し; 出ます bukan konjugasi dari 出す."
+  ],
+  "ow": {
+   "出さ": "出さ adalah batang negatif dari 出す dan memerlukan ない sesudahnya; sebelum ました bentuk ini tidak valid, jadi kolom memerlukan 出し.",
+   "出す": "出す adalah bentuk kamus dan tidak bisa diikuti ました; di sini majemuk memerlukan batang 出し untuk mengatakan hujan atau tangis mulai.",
+   "出て": "出て adalah bentuk te dari 出る, kata kerja lain; 降り出て dan 泣き出て bukan majemuk, dan ました tidak bisa mengikutinya.",
+   "始まり": "始まり adalah batang dari 始まる, yang berarti sesuatu mulai sendiri; kalimat ini memiliki orang yang memulai tindakan, jadi diperlukan 始め.",
+   "始めよう": "始めよう adalah bentuk volisional, berarti 'mari kita mulai'; tidak bisa diikuti ました, jadi tidak cocok untuk kalimat lampau ini.",
+   "始める": "始める adalah bentuk kamus; ました harus menempel pada batang 始め, jadi 勉強し始めるました dan 習い始めるました salah.",
+   "終わった": "終わった sudah bentuk lampau; menambah ました sesudahnya akan menggandakan kala, jadi batang 終わり diperlukan sebelum ました.",
+   "終わら": "終わら adalah batang negatif dan memerlukan ない sesudahnya; sebelum ました tidak valid, jadi 終わり adalah batang yang benar di sini.",
+   "終わる": "終わる adalah bentuk kamus; sebelum ました diperlukan batang 終わり, jadi やり終わるました tidak gramatikal.",
+   "終われ": "終われ adalah batang potensial atau imperatif dari 終わる; tidak berarti 'selesai melakukan' dan tidak bisa mendahului ました, jadi 終わり diperlukan."
+  }
  },
  "suffix-teki-sei": {
   "t": "〜的・〜性・〜化",
-  "x": "Akhiran membentuk kata benda dan kata sifat: \"〜的\" (bersifat, -ik; kata sifat-な: \"一般的な考え方\"), \"〜性\" (sifat: \"安全性\"), \"〜化\" (-isasi: \"デジタル化\"). Umum dalam berita dan tulisan akademik. Contoh: \"経済的\", \"可能性\", \"都市化\"."
+  "x": "Akhiran ini membentuk kata dari kata benda. \"〜的\" membentuk kata sifat-な yang berarti 'bersifat atau berkaitan dengan': \"一般的な考え方\" (cara berpikir yang umum), \"積極的に\" (secara aktif). \"〜性\" membentuk kata benda untuk suatu sifat: \"安全性\" (keselamatan), \"可能性\" (kemungkinan). \"〜化\" berarti 'menjadi' atau '-isasi': \"デジタル化\" (digitalisasi), \"高齢化\" (penuaan penduduk). Sering dipakai dalam berita dan tulisan akademis. Kesalahan: memakai 的 di tempat yang memerlukan kata benda, atau menghilangkan 的 sebelum \"な\". Tidak setiap kata benda menerima ketiganya.",
+  "mw": [
+   "一般 saja adalah kata benda, jadi tidak bisa memakai な sebelum kata benda; menambah 的 membentuk kata sifat-な 一般的.",
+   "的 membentuk kata sifat, tetapi が memerlukan kata benda untuk sifat itu; 性 membentuk kata benda 安全性, yang berarti 'keselamatan'.",
+   "性 menamai suatu sifat, tetapi proses yang sedang maju memerlukan 化, yang berarti 'menjadi digital' (デジタル化)."
+  ],
+  "ow": {
+   "中": "中 berarti 'selama' atau 'di dalam' (今日中); 一般中 dan 高齢中 bukan kata, jadi tidak bisa memberi makna 'umum' atau 'menua' di sini.",
+   "化": "化 berarti 'menjadi'; 一般化な bukan kata sifat 'umum' yang biasa, dan 安全化が高い atau 危険化がある tidak menyatakan tingkat atau risiko.",
+   "家": "家 menamai orang yang berspesialisasi (専門家); 安全家 dan 危険家 bukan kata, jadi tidak bisa menyatakan sifat atau risiko di sini.",
+   "性": "性 membentuk kata benda sifat; 一般性な, 積極性に, dan デジタル性が進む tidak berfungsi, karena な atau に memerlukan 的 dan suatu proses memerlukan 化.",
+   "的": "的 membentuk kata sifat-な, jadi 安全的が高い dan 危険的がある gagal karena が memerlukan kata benda; デジタル的が進む juga tidak memuat gagasan menjadi.",
+   "者": "者 berarti 'seseorang' (学習者); デジタル者, 積極者, dan 高齢者 tidak cocok untuk kalimat yang menggambarkan tren atau sifat, bukan orang."
+  }
  },
  "onomatopoeia": {
   "t": "onomatope",
-  "x": "Bahasa Jepang banyak memakai kata tiruan bunyi dan keadaan (擬音語, 擬態語), biasanya dengan \"と\" atau \"する\": \"雨がざあざあ降っています\" (Hujan turun deras). Contoh: \"ふわふわ\" (lembut), \"どきどき\" (jantung berdebar), \"ぺらぺら\" (fasih), \"ぐっすり\" (tidur nyenyak). Biasanya diulang atau berakhir dengan っ / ん. Contoh: \"わくわくする\"."
+  "x": "Bahasa Jepang memiliki banyak kata bunyi dan kata keadaan (擬音語, 擬態語). Biasanya menerangkan kata kerja langsung atau memakai \"と\" atau \"する\": \"雨がざあざあ降っています\" (Hujan turun deras). Kebanyakan berupa suku kata ganda: \"ふわふわ\" (lembut), \"どきどき\" (jantung berdebar). Yang lain berakhir っ atau ん, atau berbentuk tetap seperti \"ぐっすり\" (tidur nyenyak). Tiap kata hanya cocok untuk adegan tertentu, jadi pelajari bersama kata kerjanya: \"ぺらぺら\" cocok dengan kemampuan bahasa, \"ぐっすり\" dengan \"寝る\". Jangan memendekkan atau mengubah polanya: \"どきどき\" tidak bisa menjadi \"どき\".",
+  "mw": [
+   "Kata bunyi dipakai langsung sebelum kata kerja; menambah を menjadikannya objek, padahal bukan.",
+   "Setiap kata tiruan punya adegannya sendiri; kata untuk tekstur lembut tidak bisa menggambarkan cara seseorang tidur.",
+   "Bentuk ganda adalah katanya sendiri; dipotong menjadi satu suku kata menghasilkan bukan-kata."
+  ],
+  "ow": {
+   "ぐうぐう": "Ini bunyi dengkuran atau perut keroncongan; tidak cocok untuk debar jantung yang gugup, yang katanya どきどき.",
+   "ぐっすり": "Berarti tidur nyenyak, jadi hanya cocok dengan 寝る; tidak bisa menggambarkan hujan, kue lembut, kefasihan, atau bintang berkelip.",
+   "ざあざあ": "Ini bunyi hujan deras; pada kalimat tentang tidur, tekstur kue, debar jantung, kemampuan bahasa Inggris, atau bintang tidak masuk akal.",
+   "どきどき": "Ini jantung berdebar karena gugup atau antusias; tidak cocok untuk hujan, kue lembut, tidur, kefasihan, atau bintang.",
+   "ふわふわ": "Ini menggambarkan tekstur lembut dan mengembang seperti kue atau awan; tidak cocok untuk hujan, tidur, debar jantung, kemampuan bahasa, atau cahaya berkelip.",
+   "ぺらぺら": "Berarti lancar berbicara dalam suatu bahasa, jadi hanya cocok untuk kalimat kemampuan bahasa Inggris; tidak bisa menggambarkan hujan, kue, tidur, debar jantung, atau bintang."
+  }
  },
  "fillers-backchannel": {
   "t": "kata pengisi dan tanggapan",
-  "x": "Kata pengisi memberi waktu berpikir: \"ええと\", \"あのう\", \"そうですね\". Tanggapan menunjukkan Anda menyimak: \"はい\", \"ええ\", \"そうですか\", \"なるほど\", \"へえ\". Percakapan tanpa semua itu terdengar dingin. Pakai \"そうですね\" sebelum menyampaikan pendapat. Contoh: \"ええと、少し考えさせてください\", \"なるほど、分かりました\"."
+  "x": "Kata pengisi memberi waktu berpikir: \"ええと\" (anu), \"あのう\" (permisi, anu), \"そうですね\" (coba saya lihat). Tanggapan menunjukkan Anda mendengarkan: \"はい\", \"ええ\", \"そうですか\", \"なるほど\" (oh begitu), \"へえ\" (wah). Tanpa itu Anda terdengar dingin. Pilih menurut fungsi: \"あのう\" membuka permintaan, \"ええと\" mengisi jeda saat mengingat, \"へえ\" menanggapi kabar mengejutkan, \"なるほど\" menunjukkan pemahaman. Salam seperti \"さようなら\" atau \"おやすみなさい\" bukan tanggapan: \"へえ、すごいですね\" wajar.",
+  "mw": [
+   "Salam perpisahan tidak bisa dipakai sebagai tanggapan; pakai kata tanggapan seperti へえ untuk merespons kabar.",
+   "Salam sebelum tidur tidak menunjukkan pemahaman; pakai なるほど untuk mengatakan Anda mengerti penjelasannya.",
+   "Permintaan maaf bukan cara memulai pertanyaan; mulailah dengan あのう, lalu katakan すみません."
+  ],
+  "ow": {
+   "いいえ": "Berarti 'tidak'; tidak membuka pertanyaan sopan kepada orang asing, jadi tidak bisa menggantikan あのう pada kalimat stasiun.",
+   "おめでとう": "Ini ucapan selamat untuk kabar baik; bukan kata pengisi saat berpikir, jadi tidak bisa menggantikan ええと ketika ragu membaca kanji.",
+   "おやすみなさい": "Ini salam selamat tidur; bukan tanggapan atas kabar atau jawaban apakah Anda mengerti, jadi tidak cocok untuk kedua dialog.",
+   "ごちそうさま": "Diucapkan setelah makan; bukan tanggapan atas kabar mengejutkan, jadi tidak bisa menggantikan へえ setelah mendengar tentang mendaki gunung.",
+   "ごめんなさい": "Ini permintaan maaf; tidak menunjukkan Anda memahami penjelasan dan tidak menanggapi kabar, jadi tidak cocok untuk balasan ini.",
+   "さようなら": "Ini salam perpisahan; pada kalimat ini percakapan baru dimulai atau berlanjut, jadi ucapan selamat tinggal tidak masuk akal.",
+   "なるほど": "Menunjukkan Anda memahami penjelasan; cocok untuk kalimat penjelasan, tetapi tidak untuk membuka permintaan atau mengingat nama.",
+   "へえ": "Menanggapi kabar mengejutkan; cocok ketika teman menyampaikan fakta mengejutkan, tetapi tidak untuk ragu mengingat nama atau membuka permintaan."
+  }
  },
  "discourse-sosite": {
   "t": "そして・それから・それに",
-  "x": "\"そして\" menambah fakta berikutnya atau menyambung kalimat: \"朝起きて、そして、顔を洗います\". \"それから\" menunjukkan urutan: 'lalu'. \"それに\" menambah alasan lain: \"このカフェは安いです。それに、静かです\" (Kafe ini murah. Lagi pula, tenang). Contoh: \"そして、三年が過ぎました\", \"それから、駅へ行きました\"."
+  "x": "\"そして\" menambahkan fakta berikutnya atau menghubungkan hal yang serupa: \"姉は歌が上手です。そして、ダンスも得意です\" (Kakak saya pandai menyanyi. Dan dia juga pandai menari). \"それから\" menunjukkan urutan, 'lalu': \"まず手を洗います。それから、野菜を切ります\" (Pertama cuci tangan. Lalu potong sayuran). \"それに\" menumpuk satu poin lagi, biasanya alasan: \"このカフェは安いです。それに、静かです\" (Kafe ini murah. Lagi pula, tenang). Jangan dipakai bila kalimat kedua bertentangan atau berupa akibat: itu memerlukan \"しかし\" (tetapi) atau \"だから\" (jadi).",
+  "mw": [
+   "それに menambah satu poin dan tidak berarti 'lalu'; pakai それから untuk peristiwa berurutan dalam waktu.",
+   "それから menyatakan urutan, bukan keunggulan tambahan; pakai それに untuk menambah poin baik lainnya.",
+   "そして tidak bisa memperkenalkan pertentangan; pakai しかし bila kalimat kedua berlawanan dengan yang pertama."
+  ],
+  "ow": {
+   "しかし": "Berarti 'tetapi' dan menandai pertentangan; cocok untuk kalimat sepatu, tetapi pada kalimat lain, kalimat kedua menambah atau mengikuti, jadi salah.",
+   "それとも": "Berarti 'atau' dan menawarkan pilihan antar opsi; di sini kalimat kedua menambah fakta atau langkah, bukan alternatif.",
+   "たとえば": "Memperkenalkan contoh dari hal yang baru disebut; kalimat kedua bukan contoh, jadi tidak cocok untuk kolom ini.",
+   "だから": "Berarti 'jadi' dan memberi akibat; cocok untuk kalimat hujan, tetapi di tempat lain kalimat kedua menambah atau mengikuti, bukan akibat.",
+   "つまり": "Berarti 'dengan kata lain' dan menyatakan ulang kalimat pertama; di sini kalimat kedua menambah informasi baru, jadi tidak cocok.",
+   "なぜなら": "Berarti 'karena' dan memulai alasan untuk kalimat pertama; di sini kalimat kedua adalah tambahan atau langkah berikutnya, bukan sebab."
+  }
  },
  "discourse-dakara": {
   "t": "だから・それで・ですから",
-  "x": "\"だから\" dan \"ですから\" menyatakan akibat: 'jadi, karena itu': \"雨でした。だから、家にいました\" (Hujan. Jadi saya di rumah). \"ですから\" bersifat sopan. \"それで\" menyambung sebab dalam bercerita, atau menanyakan 'lalu?'. Contoh: \"忙しいです。ですから、行けません\", \"それで、どうなりましたか\"."
+  "x": "Ketiga kata sambung ini menyatakan akibat setelah sebab. \"だから\" adalah 'jadi' sehari-hari: \"明日は試験です。だから、今晩は早く寝ます\" (Besok ujian, jadi malam ini saya tidur cepat). \"ですから\" adalah bentuk sopannya, dipakai dalam layanan dan pidato: \"本日は定休日です。ですから、ご予約はお受けできません\" (Hari ini kami tutup, jadi tidak bisa menerima reservasi). \"それで\" menghubungkan peristiwa dalam cerita sebagai akibat biasa: \"熱がありました。それで、休みました\" (Saya demam, jadi saya beristirahat). Pelajar sering memasang kata pertentangan seperti \"しかし\"; hubungan sebab-akibat memerlukan salah satu dari ketiganya.",
+  "mw": [
+   "Kalimat setelah kata sambung harus mengikuti dari sebabnya, jadi mencampurkan kata pertentangan merusak logika.",
+   "Memakai \"だから\" dalam pengumuman toko terdengar terlalu lugas; \"ですから\" yang sopan cocok untuk bahasa layanan resmi.",
+   "\"それで\" cocok untuk akibat biasa dalam narasi, jadi memasangkannya dengan dugaan seperti \"でしょう\" dan kata pilihan itu tidak wajar."
+  ],
+  "ow": {
+   "けれども": "\"けれども\" berarti 'tetapi, namun' dan memperkenalkan pertentangan, padahal kalimat-kalimat ini memberi sebab dan akibatnya, jadi bertentangan.",
+   "しかし": "\"しかし\" menandai pertentangan, tetapi pada kalimat ini bagian kedua adalah akibat wajar dari yang pertama (hujan, sibuk, ujian), jadi membalik logikanya.",
+   "それとも": "\"それとも\" menawarkan pilihan dalam pertanyaan ('atau'); tidak ada kalimat di sini yang menyajikan pilihan, hanya sebab diikuti akibat.",
+   "たとえば": "\"たとえば\" memperkenalkan contoh; di sini kalimat kedua adalah akibat, bukan ilustrasi dari yang pertama, jadi tidak cocok.",
+   "ところが": "\"ところが\" menandai perkembangan tak terduga; pada kalimat ini hasilnya sudah dapat diduga (terlambat karena macet, istirahat karena demam), jadi salah."
+  }
  },
  "discourse-shikashi": {
   "t": "しかし・でも・ところが",
-  "x": "\"しかし\" adalah 'namun' yang formal: \"頑張りました。しかし、だめでした\" (Saya sudah berusaha keras. Namun, tidak berhasil). \"でも\" adalah 'tapi' yang santai. \"ところが\" memperkenalkan hasil tak terduga. \"けれども\" adalah pilihan formal lain. Contoh: \"行きたいです。でも、時間がありません\", \"ところが、誰もいませんでした\"."
+  "x": "Kata sambung ini membalik arah kalimat. \"しかし\" adalah 'namun' baku yang formal: \"頑張りました。しかし、だめでした\" (Saya sudah berusaha keras. Namun tidak berhasil). \"でも\" adalah 'tetapi' santai: \"行きたいです。でも、お金がありません\" (Saya ingin pergi. Tetapi saya tidak punya uang). \"ところが\" menambah kejutan, karena hasilnya berbeda dari harapan: \"店へ行きました。ところが、もうなくなっていました\" (Saya pergi ke toko, tetapi barangnya sudah habis). Pelajar mencampurnya dengan \"だから\" (sebab) atau \"つまり\" (penegasan ulang); pertentangan memerlukan kata pertentangan.",
+  "mw": [
+   "\"だから\" memberi akibat, jadi setelah 'saya ingin pergi' ia keliru menjadikan kekurangan uang sebagai akibat, bukan rintangan.",
+   "\"それに\" hanya menambah hal sejenis; fakta tak terduga seperti kereta berhenti memerlukan \"ところが\" untuk menunjukkan kejutan.",
+   "\"つまり\" menyatakan ulang dengan kata lain, jadi tidak bisa menghubungkan usaha dengan kegagalan, yang merupakan hasil berlawanan."
+  ],
+  "ow": {
+   "それから": "\"それから\" berarti 'lalu' dan mengurutkan peristiwa dalam waktu; pada kalimat ini kalimat kedua bertentangan dengan yang pertama, jadi tidak cocok untuk satu pun.",
+   "それに": "\"それに\" menambah poin lain ke arah yang sama ('selain itu'), padahal kalimat ini memerlukan pembalikan (sudah berusaha tetapi gagal), jadi salah.",
+   "だから": "\"だから\" memperkenalkan akibat dari kalimat pertama; di sini kalimat kedua berlawanan (sudah menelepon tetapi tidak ada jawaban), jadi logikanya terbalik.",
+   "つまり": "\"つまり\" menyatakan ulang kalimat sebelumnya ('dengan kata lain'); kalimat ini menyatakan fakta yang bertentangan, bukan parafrase, jadi tidak cocok."
+  }
  },
  "discourse-tsumari": {
   "t": "つまり・たとえば",
-  "x": "\"つまり\" menyatakan ulang dengan kata lain: 'dengan kata lain, yaitu': \"つまり、来ないということですか\" (Jadi maksudnya Anda tidak datang?). \"たとえば\" memperkenalkan contoh: \"たとえば、りんごやバナナです\". Juga \"すなわち\" yang formal. Contoh: \"つまり、反対ですか\", \"たとえば、京都や奈良です\"."
+  "x": "\"つまり\" menyatakan ulang apa yang disebut sebelumnya dengan kata lain atau menarik kesimpulan: 'dengan kata lain, yaitu'. Sering dipakai untuk konfirmasi: \"つまり、来ないということですか\" (Jadi, maksud Anda tidak akan datang?), dan untuk kekerabatan: \"兄の息子、つまり、私のおいです\" (anak laki-laki kakak saya, yaitu keponakan saya). \"たとえば\" membawa contoh konkret untuk pernyataan umum: \"有名な都市、たとえば、京都や奈良です\" (kota terkenal, misalnya Kyoto dan Nara). Pelajar sering tertukar: \"つまり\" mengatakan hal yang sama lagi, sedangkan \"たとえば\" menyebut satu atau dua anggota dari suatu kelompok. Jangan pakai \"しかし\" atau \"だから\" di sini.",
+  "mw": [
+   "\"たとえば\" memberi contoh dari kelompok, jadi tidak bisa menyatakan ulang orang yang sama sebagai 'keponakan saya'; pakai \"つまり\" untuk kesetaraan.",
+   "\"つまり\" memparafrasekan, jadi tidak bisa memperkenalkan Kyoto dan Nara sebagai anggota daftar; di sini diperlukan \"たとえば\".",
+   "\"それに\" menambah poin lain, sedangkan pola \"ということですね\" meminta konfirmasi kesimpulan, jadi memerlukan \"つまり\"."
+  ],
+  "ow": {
+   "しかし": "\"しかし\" menandai pertentangan, tetapi pada kalimat ini bagian kedua menyatakan ulang atau memberi contoh bagian pertama, bukan menentangnya, jadi salah.",
+   "それに": "\"それに\" menambah poin lain ('selain itu'); kalimat ini memerlukan pernyataan ulang, kesimpulan, atau contoh, bukan alasan tambahan, jadi tidak cocok.",
+   "たとえば": "\"たとえば\" benar untuk kalimat kota dan hobi, tetapi pada kalimat keponakan, ipar, dan 'maksud Anda' teks menyatakan ulang sesuatu, jadi salah di sana.",
+   "だから": "\"だから\" menyatakan akibat; kalimat ini menjelaskan atau mengilustrasikan, bukan memberi sebab-akibat, jadi merusak maknanya.",
+   "つまり": "\"つまり\" benar untuk kalimat keponakan, ipar, dan konfirmasi, tetapi pada kalimat kota dan hobi diperlukan contoh, jadi di sini salah.",
+   "ところが": "\"ところが\" memperkenalkan perubahan tak terduga; tidak ada kejutan dalam kalimat ini, hanya pernyataan ulang atau contoh, jadi tidak cocok."
+  }
  },
  "sonkei-forms": {
   "t": "Kata kerja hormat: お〜になる dan kata kerja khusus",
-  "x": "Untuk menghormati orang yang dibicarakan, pakai お＋batang kata＋\"になる\" atau kata kerja khusus: 言う→おっしゃる, 行く→いらっしゃる, 見る→ごらんになる, 食べる→召し上がる. \"先生が本をお読みになりました\" (Guru membaca buku itu). \"部長はもう帰られました\" (Kepala bagian sudah pulang). Jangan dipakai untuk tindakan diri sendiri."
+  "x": "Kata kerja hormat meninggikan orang yang dibicarakan. Pakai お＋batang＋\"になる\", kata kerja khusus seperti \"おっしゃる\" (berkata), \"いらっしゃる\" (pergi, ada), \"ご覧になる\" (melihat), \"召し上がる\" (makan), atau bentuk れる/られる. \"先生が本をお読みになりました\" (Guru telah membaca buku itu). \"部長はもう帰られました\" (Kepala bagian sudah pulang). Pakai hanya untuk orang lain, tidak pernah untuk diri sendiri. Pelajar sering mencampurnya dengan bentuk merendah \"お読みする\" atau \"拝見する\", yang menurunkan pihak pembicara sendiri.",
+  "mw": [
+   "お〜する adalah pola merendah yang menurunkan pembicara, jadi tidak bisa menggambarkan apa yang guru lakukan; pakai お〜になる untuk orang yang dihormati.",
+   "いただく adalah kata kerja merendah untuk menerima atau makan; untuk makannya tamu pakai kata hormat 召し上がる.",
+   "まいる bersifat merendah, dipakai untuk gerakan sendiri; untuk perginya atau datangnya manajer pakai いらっしゃる."
+  ],
+  "ow": {
+   "いただきます": "いただきます adalah kata kerja merendah untuk pembicara yang makan atau menerima; di sini Anda menanyakan apa yang akan tamu pesan, jadi diperlukan bentuk hormat.",
+   "お帰りいたしました": "いたす bersifat merendah dan menurunkan subjek, padahal atasan adalah orang yang dihormati, jadi keliru merendahkannya dalam kalimat ini.",
+   "お帰りしました": "お〜する adalah pola merendah untuk tindakan sendiri; atasan yang pulang, jadi terdengar seolah Anda merendahkan atasan.",
+   "お目にかけた": "お目にかける bersifat merendah dan berarti menunjukkan sesuatu kepada atasan; guru yang menonton film di sini memerlukan kata hormat ご覧になる.",
+   "お読みしました": "お〜する bersifat merendah dan menurunkan pembaca, padahal guru adalah orang yang dihormati, jadi akan merendahkan guru, bukan meninggikannya.",
+   "まいります": "まいる adalah kata kerja merendah untuk 'pergi'; memakainya untuk menanyakan perjalanan manajer besok akan merendahkannya, jadi pakai いらっしゃいます dalam pertanyaan ini.",
+   "伺います": "伺う bersifat merendah untuk berkunjung atau bertanya; dipakai kepada manajer tentang Osaka akan merendahkannya, jadi tidak cocok untuk pertanyaan ini.",
+   "帰らせていただきました": "Kausatif merendah ini berarti pembicara diizinkan pulang; atasan adalah subjeknya, jadi tidak bisa meninggikannya dalam kalimat ini.",
+   "承った": "承る bersifat merendah untuk mendengar atau menerima; tidak berarti melihat, dan akan merendahkan guru yang menonton film dalam kalimat ini.",
+   "拝見した": "拝見する adalah kata kerja merendah untuk pembicara yang melihat; guru yang menonton film di sini, jadi diperlukan kata hormat ご覧になった.",
+   "拝見します": "拝見する adalah 'melihat' yang merendah untuk pembicara, sedangkan kalimat menanyakan apa yang akan tamu pesan; tidak cocok dari segi makna maupun tingkat hormat.",
+   "拝読しました": "拝読する adalah 'membaca' yang merendah untuk bacaan sendiri; guru adalah pembacanya di sini, jadi merendahkannya dan salah dalam konteks ini.",
+   "申しました": "申す bersifat merendah untuk ucapan pembicara sendiri; pelanggan yang mengatakannya, jadi diperlukan おっしゃいました untuk meninggikan pelanggan.",
+   "申し上げました": "申し上げる adalah ujaran merendah kepada atasan; di sini pelanggan adalah pembicaranya, jadi keliru merendahkan pelanggan dalam kalimat ini.",
+   "申し上げます": "申し上げる adalah 'berkata' yang merendah, sedangkan kalimat menanyakan apa yang akan dimakan tamu; makna maupun tingkat hormatnya tidak cocok di sini.",
+   "言いいたしました": "Ini bentuk yang tidak benar; いたす yang merendah tidak menempel pada 言い, dan pelanggan harus ditinggikan dengan おっしゃいました.",
+   "読みいたしました": "Ini frasa merendah yang salah bentuk; いたす memerlukan お〜いたす, dan bentuk merendah tetap akan merendahkan guru, yang harus ditinggikan dalam kalimat ini."
+  }
  },
  "kenjou-forms": {
   "t": "Kata kerja rendah hati: お〜する dan kata kerja khusus",
-  "x": "Untuk merendahkan diri, pakai お＋batang kata＋\"する\" atau kata kerja khusus: 行く→伺う・参る, 言う→申す, 見る→拝見する, もらう→いただく. \"先生のお宅に伺います\" (Saya akan berkunjung ke rumah Bapak/Ibu guru). \"私が資料をお持ちします\" (Saya yang akan membawakan dokumennya). Hanya untuk pihak sendiri, bukan untuk orang yang dihormati."
+  "x": "Kata kerja merendah menurunkan pihak sendiri agar lawan bicara ditinggikan. Pakai お＋batang＋\"する\" atau kata kerja khusus: 行く→\"伺う\" atau \"参る\", 言う→\"申す\", 見る→\"拝見する\", もらう→\"いただく\". \"先生のお宅に伺います\" (Saya akan berkunjung ke rumah Bapak/Ibu guru). \"私が資料をお持ちします\" (Saya akan membawakan dokumennya). Untuk kata benda \"ご説明いたします\" (Saya akan menjelaskan). Pakai hanya untuk diri sendiri atau kelompok sendiri, tidak pernah untuk orang yang dihormati, yang tindakannya memakai \"お〜になる\" atau \"いらっしゃる\".",
+  "mw": [
+   "拝見する bersifat merendah dan merendahkan subjek, jadi tidak bisa menggambarkan apa yang guru lakukan; pakai ご覧になる untuk meninggikan guru.",
+   "おっしゃる adalah kata hormat untuk ucapan orang lain; saat menyebut nama sendiri pakai 申す yang merendah, seperti pada 田中と申します.",
+   "お〜になる bersifat hormat dan meninggikan pelaku; menawarkan membawa sesuatu sendiri memerlukan お〜する yang merendah."
+  ],
+  "ow": {
+   "いらっしゃいました": "いらっしゃる bersifat hormat dan meninggikan pelaku; pada kalimat ini Andalah yang berkunjung atau bertemu, jadi kata ini keliru meninggikan diri sendiri.",
+   "いらっしゃいます": "いらっしゃる bersifat hormat, tetapi Andalah yang pergi ke rumah guru, jadi akan meninggikan diri sendiri; pakai 伺います yang merendah.",
+   "おいでになりました": "おいでになる adalah 'datang atau pergi' yang hormat dan meninggikan pelaku; di sini saya bertemu istri presiden direktur, jadi keliru meninggikan saya.",
+   "おいでになります": "おいでになる bersifat hormat untuk kedatangan atau kepergian orang lain; pembicara adalah pengunjung, jadi ini akan meninggikan diri sendiri.",
+   "おっしゃいます": "おっしゃる adalah 'berkata' yang hormat untuk orang lain; menyebut nama sendiri memerlukan 申す yang merendah, jadi ini keliru meninggikan diri.",
+   "お言いになります": "Ini bentuk hormat yang tidak wajar dari 言う; kata hormat yang lazim adalah おっしゃる, dan nama sendiri di sini tetap memerlukan 申します yang merendah.",
+   "お越しになります": "お越しになる adalah 'datang atau pergi' yang hormat dan meninggikan pelaku; sebagai pengunjung rumah guru, Anda tidak bisa meninggikan diri sendiri.",
+   "お預かりになり": "お〜になる bersifat hormat dan meninggikan pelaku; staf menjaga payung, jadi diperlukan お預かりします yang merendah.",
+   "お預けになり": "お預けになる adalah bentuk hormat untuk pelanggan yang menitipkan barang; artinya juga 'menitipkan', bukan 'menjaga', jadi tidak cocok untuk kalimat staf ini.",
+   "ください": "ください meminta pendengar melakukan sesuatu; pada お持ちください orang lain yang membawa bagasi, padahal pembicara menawarkan membawanya sendiri.",
+   "くださいます": "くださる adalah kata kerja hormat untuk orang lain yang memberi sesuatu; pada ご説明くださいます orang lain yang menjelaskan, padahal saya yang menjelaskan.",
+   "ご覧になりました": "ご覧になる adalah 'melihat' yang hormat untuk orang lain; di sini saya bertemu istri presiden direktur, jadi meninggikan orang yang salah dan mengubah makna.",
+   "なさいます": "なさる adalah bentuk hormat dari する, meninggikan pelaku; pada kalimat ini sayalah pelakunya, jadi diperlukan いたします atau 申します yang merendah.",
+   "になります": "お〜になる adalah pola hormat dan meninggikan pelaku; pada kalimat ini pembicara yang bertindak, jadi お〜します atau いたします yang merendah yang benar.",
+   "預かられ": "預かられる adalah bentuk hormat れる dari 預かる dan meninggikan pelaku; staf mengambil payung, jadi お預かりします yang merendah yang cocok."
+  }
  },
  "teineigo-gozaimasu": {
   "t": "ございます dan でございます: sopan formal",
-  "x": "\"ございます\" adalah bentuk sangat sopan dari ある, dan \"でございます\" dari です. Dipakai di toko, hotel, dan pengumuman. \"こちらが受付でございます\" (Ini adalah meja resepsionis). \"おはようございます\" (Selamat pagi). Penutur memakainya untuk pihak sendiri atau hal netral, bukan untuk orang yang harus dihormati."
+  "x": "\"ございます\" adalah bentuk sangat sopan dari ある, dan \"でございます\" dari です. Dipakai di toko, hotel, dan pengumuman. \"こちらが受付でございます\" (Ini meja resepsi). \"お手洗いは二階にございます\" (Toilet ada di lantai dua). Bentuk negatifnya \"ございません\", dan salam seperti \"おはようございます\" (Selamat pagi) adalah bentuk tetap. Pakai \"でございます\" setelah kata benda dan \"ございます\" untuk keberadaan. Untuk orang yang dihormati, katakan \"いらっしゃいます\" dan jangan \"ございます\".",
+  "mw": [
+   "Setelah kata benda, kopula memerlukan で, jadi でございます benar; が sebelum ございます memperlakukan kata benda sebagai sesuatu yang sekadar ada.",
+   "で dihilangkan di sini, tetapi setelah に kata kerja keberadaan ございます sudah cukup sendiri; menambah でございます setelah に tidak gramatikal.",
+   "ございます untuk benda dan fakta netral; tamu adalah orang yang dihormati, jadi harus memakai いらっしゃいます."
+  ],
+  "ow": {
+   "あげません": "あげる berarti memberi, jadi あげません berarti 'kami tidak memberi'; tidak berarti 'kami tidak punya barang ini' dalam kalimat toko ini.",
+   "あります": "あります sopan biasa dan gramatikal, tetapi dalam kalimat layanan atau salam ini yang diharapkan adalah ございます atau ございません yang formal.",
+   "いたします": "いたす adalah bentuk merendah dari する, 'melakukan'; tidak berarti ada atau adalah, jadi tidak bisa mengisi kolom pada kalimat formal ini.",
+   "いらっしゃいます": "いらっしゃる bersifat hormat untuk keberadaan atau kepergian seseorang; benda seperti toilet memakai ございます, dan untuk tamu itu penggunaan yang berbeda.",
+   "いらっしゃいません": "いらっしゃらない menghormati orang; barang yang tersedia adalah benda, jadi いらっしゃいません salah dan ございません yang benar di sini.",
+   "おります": "おる adalah kata kerja merendah untuk keberadaan pembicara sendiri, untuk yang bernyawa; toilet atau ruangan tidak bernyawa, jadi ございます yang cocok.",
+   "がございます": "が sebelum ございます menandai subjek, tetapi 'Ini ruang rapat' memerlukan kopula で; di kolom ini が membuat kalimat tidak wajar.",
+   "くださいません": "くださる bersifat hormat untuk orang lain yang memberi; tidak bisa menyatakan toko tidak punya stok, jadi kalimat ini memerlukan ございません.",
+   "でございます": "でございます setara です, menghubungkan kata benda; toilet 'berada' di lantai dua, jadi setelah に diperlukan kata kerja keberadaan ございます.",
+   "にございます": "に menandai tempat atau arah; 'Saya Suzuki di resepsi' menghubungkan kata benda dengan kata benda, yang memerlukan kopula で, jadi にございます salah.",
+   "まいります": "まいる adalah 'pergi atau datang' yang merendah; tidak cocok untuk 'Selamat pagi' atau 'Terima kasih', yang memerlukan bentuk tetap ございます dalam salam ini.",
+   "をございます": "を menandai objek langsung, dan ございます tidak menerima objek; 鈴木をございます tidak gramatikal, di sini diperlukan kopula でございます.",
+   "申します": "申す adalah 'berkata' yang merendah; pada 'Selamat pagi' atau 'Ini ruang rapat' tidak masuk akal, karena di sana ございます yang tetap diperlukan."
+  }
  },
  "o-te-kudasai": {
   "t": "お〜ください: permintaan hormat",
