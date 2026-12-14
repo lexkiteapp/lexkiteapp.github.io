@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
-      - name: gen-if-needed (luật 18; gọi thẳng script, như action cùng tên, để không thêm `uses: ./`)
+      - name: gen-if-needed (luật 18, gọi thẳng script)
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: node scripts/ci/regen-generated.mjs --needed
