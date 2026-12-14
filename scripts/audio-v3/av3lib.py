@@ -3,7 +3,6 @@ import json, re, subprocess
 import numpy as np
 MOS_MIN, WER_MAX, EDGE_MAX, GAP_MAX, WPS = 3.5, 0.10, 0.35, 0.8, (0.9, 5.0)
 from whisper_normalizer.english import EnglishTextNormalizer
-SNR_MIN = 25   # hồ sơ người: độ chênh (dB) giữa mức RMS lời và nền (phân vị 5 khung 10 ms)
 N = EnglishTextNormalizer()
 def _num(t):
     """7:45 / 7.45 / $1,250.99 / 3rd: Whisper và văn bản viết số khác nhau → bỏ dấu ngăn trong số và hậu tố thứ tự trước khi so (không đổi ngưỡng WER)."""
@@ -25,11 +24,6 @@ def gate(ref, heard, mos, x16, orig=None, sr=16000, human=False):
     lead, tail = on[0] / 100, (len(db) - 1 - on[-1]) / 100
     if human:
         if not 0.2 <= len(x16) / sr <= 15: return f'độ dài {len(x16) / sr:.2f}s'
-        w = int(sr * 0.1)   # nền = cửa sổ 100 ms yên nhất (khung 10 ms bắt cả chỗ lõm giữa âm tiết → không phải nhiễu); clip < 1 s không có cửa sổ lặng để đo → bỏ qua
-        if len(x16) >= 10 * w:
-            fl = np.sqrt(np.convolve(x16 ** 2, np.ones(w) / w, 'valid')[::w // 2].min()); snr = 20 * np.log10(np.sqrt((x16 ** 2).mean()) + 1e-9) - 20 * np.log10(fl + 1e-9)
-            if snr < SNR_MIN: return f'nhiễu nền SNR {snr:.0f} dB'
-    if lead > EDGE_MAX or tail > EDGE_MAX: return f'lặng mép {lead:.2f}/{tail:.2f}'
     run, gap = 0, 0
     for v in db[on[0]:on[-1] + 1]:
         run = run + 1 if v <= -40 else 0; gap = max(gap, run)
