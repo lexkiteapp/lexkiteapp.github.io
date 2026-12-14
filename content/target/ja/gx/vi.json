@@ -3448,243 +3448,1433 @@
  },
  "o-te-kudasai": {
   "t": "お〜ください: lời nhờ tôn kính",
-  "x": "Đặt お trước thân từ động từ rồi thêm \"ください\" để nhờ khách hoặc cấp trên một cách lịch sự: \"こちらでお待ちください\" (Xin vui lòng đợi ở đây). Với động từ する dùng ご: \"ご確認ください\" (Xin hãy kiểm tra). Kính trọng hơn ～てください. Không dùng cho hành động của chính mình."
+  "x": "Đặt \"お\" trước thân động từ và thêm \"ください\" để đưa ra lời đề nghị lịch sự với khách hay cấp trên: \"こちらでお待ちください\" (Xin vui lòng đợi ở đây). Thân là thể ます bỏ ます, nên \"座ります\" thành \"お座りください\", không bao giờ là \"お座ってください\". Với động từ する và danh từ Hán-Nhật dùng \"ご\": \"ご確認ください\" (Xin vui lòng kiểm tra). Nó kính trọng hơn thể て thông thường \"待ってください\". Chỉ dùng cho hành động của người kia; hành động của mình thì nói \"お待ちします\". Lỗi hay gặp là trộn thể て vào hoặc chọn sai tiền tố.",
+  "mw": [
+   "Mẫu お〜ください cần thân động từ (thể ます bỏ ます); thể て 座って là mẫu khác, nên お座ってください là sai.",
+   "Tiền tố ご đi với danh từ する Hán-Nhật như 確認, còn お đi với thân động từ thuần Nhật; vì vậy お確認 không tự nhiên ở đây.",
+   "お〜ください nhờ người nghe làm việc; không thể miêu tả hành động của mình, cái đó cần dạng khiêm nhường お〜します."
+  ],
+  "ow": {
+   "あげ": "あげる nghĩa là tôi cho ai đó ngang hay thấp hơn; nó không phải đuôi nhờ vả, nên お書きあげ không điền được vào chỗ trước lời đề nghị lịch sự trong câu này.",
+   "くれ": "くれる là động từ cho thân mật; sau お書き nó không tạo được lời nhờ, và くれ cũng quá suồng sã cho biển báo lịch sự nhờ khách viết tên.",
+   "ご確認で": "で chỉ nơi chốn hay phương tiện, nên ご確認で ください khiến 書類を không có động từ nhận; câu cần danh từ trần đứng trước ください.",
+   "ご確認の": "の nối danh từ, nên ご確認の ください sẽ để lại một bổ ngữ treo lơ lửng; lời nhờ cần danh từ đi thẳng với ください, không có trợ từ.",
+   "ご確認を": "ご確認を ください nói được, nhưng khi こちらの書類を đã có を thì を thứ hai gây xung đột hai tân ngữ, nên cần danh từ trần.",
+   "やる": "やる nghĩa là cho người dưới hay làm qua loa; nó bất lịch sự và không tạo được lời nhờ lịch sự sau お書き, nên không hợp với biển báo.",
+   "取って": "Thể て thuộc lời nhờ thường 〜てください; sau お động từ phải là thân 取り, nên お取ってください là sự pha trộn sai của hai mẫu.",
+   "取る": "Thể từ điển 取る không thể đứng trước ください sau お; lời nhờ kính ngữ cần thân 取り, nên お取るください sai ngữ pháp trong câu này.",
+   "取れ": "取れ là thể khả năng hay mệnh lệnh của 取る và không khớp với thân cần dùng ở đây; お取れください không phải lời nhờ hợp lệ trong câu của tờ rơi.",
+   "座った": "座った là thì quá khứ, nhưng lời mời ai đó ngồi ngay bây giờ cần thân 座り sau お; お座ったください không thể là dạng đúng trong câu này.",
+   "座って": "座って là thể て của 座ってください; ghép với お và ください thì đánh dấu lời nhờ hai lần, nên お座ってください là lỗi điển hình của người học.",
+   "座る": "座る là thể từ điển và không thể kèm ください sau お; cần thân 座り, nên どうぞお座るください sai ngữ pháp khi mời khách ngồi.",
+   "待った": "待った là thể quá khứ; câu nhờ khách đợi đến lượt, và お待ったください không phải lời nhờ kính ngữ hợp lệ, vốn cần thân 待ち.",
+   "待って": "待って là thể て dùng trong 待ってください; với お nó thành mẫu pha trộn, nên お待ってください sai khi cần thân 待ち.",
+   "待つ": "待つ là thể từ điển và không nối được với ください sau お; lời nhờ kính ngữ cần thân 待ち, nên お待つください không hợp lệ ở đây.",
+   "注意し": "注意し là thân của 注意する, nhưng chỉ dùng dạng し + ください khi không có ご; vì câu đã có ご, ご注意し ください sai và cần danh từ 注意.",
+   "注意する": "注意する là động từ đầy đủ ở thể từ điển; sau ご nó không thể đứng trước ください, nên ご注意する ください sai; mẫu này cần danh từ trần 注意.",
+   "注意な": "な gắn với tính từ đuôi na, nhưng 注意 ở đây là danh từ; ご注意な ください không hợp lệ, và lời nhờ lịch sự cần danh từ trần trước ください."
+  }
  },
  "sasete-itadaku": {
   "t": "させていただく: xin phép một cách khiêm nhường",
-  "x": "\"V-させていただく\" nghĩa là 'tôi xin được làm với sự cho phép của quý vị', dùng cho hành động của mình. \"本日は私が説明させていただきます\" (Hôm nay tôi xin được giải thích). Dùng quá nhiều nghe nặng nề, nên chỉ dùng khi thật sự có sự cho phép hoặc lợi ích từ người nghe. Không dùng cho hành động của người khác."
+  "x": "\"V-させていただく\" nghĩa là 'tôi xin phép được làm' một cách khiêm nhường và chỉ dùng cho hành động của chính mình: \"本日は私が説明させていただきます\" (Hôm nay tôi xin được giải thích). Với động từ nhóm phụ âm, dạng là thể て của thể sai khiến: \"休ませていただきます\" (Tôi xin phép nghỉ), và với động từ する là \"確認させていただきます\" (Tôi xin phép kiểm tra). Câu hỏi \"使わせていただけませんか\" (Cho tôi xin phép dùng được không ạ?) rất lịch sự. Lạm dụng nghe nặng nề, nên chỉ dùng khi sự cho phép hay lợi ích của người nghe là có thật. Không bao giờ dùng cho hành động của người khác; với họ hãy nói \"なさいます\".",
+  "mw": [
+   "させていただく chỉ hạ mình cho hành động của người nói; với giám đốc hay khách phải dùng kính ngữ như なさいます, không dùng させていただきます.",
+   "Cặp て + あげる thêm sắc thái cho tặng, mâu thuẫn với いただく, nên dạng có あげて là sai; chỉ cần kết thúc bằng いただきます.",
+   "Động từ nhóm phụ âm nhận せる, không phải させる: 休む thành 休ませて, nên 休まさせて là dạng mở rộng quá đà hay gặp và nghe sai."
+  ],
+  "ow": {
+   "あげます": "あげます nghĩa là tôi cho ai đó thứ gì, nên 休ませてあげます sẽ có nghĩa tôi cho người khác nghỉ; nó không thể hiện việc tôi nghỉ có phép.",
+   "いらっしゃい": "いらっしゃる là kính ngữ cho hành động của người khác, nên không dùng được khi hỏi liệu chúng tôi có thể dùng bức ảnh hay không; câu hỏi này nói về hành động của chính mình.",
+   "くださり": "くださる cho thấy người bề trên vui lòng ban cho; câu này xin phép phía tôi được dùng bức ảnh, nên くださり sai chiều.",
+   "さしあげ": "さしあげる nghĩa là biếu một cách khiêm nhường cho người bề trên, không phải nhận sự cho phép; 使わせてさしあげませんか sẽ là đề nghị cho họ dùng, sai chiều.",
+   "さしあげます": "さしあげます là động từ khiêm nhường chỉ việc biếu người trên; 休ませてさしあげます sẽ có nghĩa cho người khác nghỉ, không phải tôi nghỉ ngày mai.",
+   "させてくださいます": "させてくださる nghĩa là người bề trên vui lòng cho tôi làm, nên nó miêu tả lòng tốt của người khác và không hợp khi người nói thông báo kế hoạch kiểm tra tài liệu.",
+   "されて": "されて là thể bị động của する, không nối với いただく để có nghĩa tôi làm khi được phép; trong các câu này mẫu cần thể sai khiến させて.",
+   "されていただきます": "される là thể bị động hay kính ngữ và không hoạt động như thể sai khiến; 確認されていただきます sai ngữ pháp, và người nói phải dùng させて cho hành động của mình.",
+   "していらっしゃいます": "していらっしゃいます là kính ngữ cho hành động đang diễn ra của người khác, nên người nói không thể dùng cho kế hoạch kiểm tra tài liệu của chính mình.",
+   "しようと": "しようと là thể ý chí nghĩa là 'định làm' và không nối với いただきます; lời thông báo kết thúc cần させて trước いただきます.",
+   "すれば": "すれば là thể điều kiện nghĩa là 'nếu làm'; 自己紹介をすれば いただきます không phải mẫu hợp lệ, và câu cần thể て sai khiến させて.",
+   "なさって": "なさって là thể て kính ngữ dành cho người khác; 終了なさって いただきます sẽ tôn vinh chính cửa hàng và trộn hai hướng lịch sự, nên cần させて.",
+   "やります": "やります là động từ thân mật chỉ việc cho người dưới, nên 休ませてやります sẽ có nghĩa tôi cho người khác nghỉ như một ân huệ; sai khi tôi tự xin nghỉ.",
+   "務めさせてあげます": "あげます nghĩa là tôi làm ơn cho ai, nghe kiêu căng khi thông báo tôi sẽ làm người dẫn chương trình; cần いただきます khiêm nhường.",
+   "務めさせてくださいます": "くださいます miêu tả người bề trên vui lòng làm gì cho tôi, nên không dùng được khi tôi thông báo hôm nay tôi sẽ làm người dẫn chương trình.",
+   "務めさせてやります": "やります là thân mật và hàm ý làm ơn cho người dưới; nghe thô lỗ khi người nói thông báo vai trò người dẫn chương trình tại sự kiện trang trọng."
+  }
  },
  "itadaku-kudasaru": {
   "t": "いただく và くださる: nhận và cho một cách lịch sự",
-  "x": "\"くださる\" nghĩa là người bề trên cho tôi: \"先生が教えてくださいました\" (Thầy đã dạy cho tôi). \"いただく\" nghĩa là tôi nhận từ người bề trên: \"先生に教えていただきました\" (Tôi được thầy dạy). Chọn theo người thực hiện: bề trên dùng くださる, tôi dùng いただく."
+  "x": "\"くださる\" nghĩa là người đáng kính cho tôi thứ gì đó hoặc làm ơn cho tôi: \"先生が教えてくださいました\" (Thầy đã dạy cho tôi). \"いただく\" nghĩa là tôi nhận từ người đáng kính: \"先生に教えていただきました\" (Tôi được thầy dạy). Chọn theo người hành động: cấp trên là chủ ngữ của くださる, còn tôi là chủ ngữ của いただく và người cho đi với に. Lỗi thường gặp là đổi chỗ hai từ hoặc dùng いただく với cấp trên làm chủ ngữ. Đừng nhầm với \"あげる\", \"くれる\" và \"さしあげる\".",
+  "mw": [
+   "Khi người đáng kính là chủ ngữ thì cần くださる; いただく biến tôi thành người nhận, nên 先生が…いただきました mâu thuẫn với chủ ngữ của chính nó.",
+   "Khi tôi là chủ ngữ và thầy là nguồn thì cần いただく; くださる tôn cao người nói, điều này không thể với phía của mình.",
+   "Cấp trên làm ơn phải là chủ ngữ của くださる; ở đây 社長 hành động, nên いただきます (tôi nhận) là sai chiều."
+  ],
+  "ow": {
+   "あげました": "あげました là động từ cho thông thường dành cho người ngang hàng hoặc thấp hơn, nên không dùng được khi thầy giáo hoặc hàng xóm cho tôi thứ gì; nó cũng sai chiều.",
+   "あげます": "あげます nghĩa là tôi cho người cùng hoặc thấp hơn; nó không thể thể hiện việc giám đốc có lòng tham dự, vì giám đốc ở bậc cao và hành động cho tôi.",
+   "いただきました": "いただきました nghĩa là tôi đã nhận thứ gì đó, nên cần tôi làm chủ ngữ; khi thầy giáo, hàng xóm hoặc khách là chủ ngữ thì động từ phải là くださいました.",
+   "いただきます": "いただきます biến người nói thành người nhận, nên mâu thuẫn với 社長が làm chủ ngữ; giám đốc là người hành động cho tôi, nên cần くださいます.",
+   "いらっしゃいました": "いらっしゃる là kính ngữ của đến, đi hoặc ở, không dùng cho việc cho hay viết thư; nó không thể nghĩa là tôi nhờ giám đốc viết thư giới thiệu cho mình.",
+   "くださいました": "くださいました nghĩa là cấp trên đã cho tôi thứ gì, nên không phù hợp khi tôi là chủ ngữ, như trong 私は先生に辞書を…; ở đó cần いただきました.",
+   "くれました": "くれました là từ thông thường cho 'đã cho tôi'; nó suồng sã và không tôn kính thầy giáo, nên quá thấp khi tôi nhận từ điển từ thầy.",
+   "さしあげました": "さしあげました là động từ khiêm nhường chỉ việc cho cấp trên, nên bị ngược chiều khi hàng xóm hoặc khách là người cho hoặc khen tôi.",
+   "さしあげます": "さしあげます nghĩa là tôi khiêm nhường cho cấp trên; nó không thể mô tả việc giám đốc có lòng tham dự, vì ơn từ giám đốc đến tôi.",
+   "なさいました": "なさる là kính ngữ của する và không mang nghĩa làm ơn cho tôi; 書いてなさいました không phải dạng hợp lệ, và cần いただきました.",
+   "まいりました": "まいる là động từ khiêm nhường của đến hoặc đi và không thể diễn tả việc cho hay nhận rau củ hay lời khen, nên không phù hợp với các câu này.",
+   "やりました": "やりました là động từ suồng sã chỉ việc cho người dưới, động vật hoặc cây cối; nó bất lịch sự với thầy giáo và sai chiều khi nhận từ điển."
+  }
  },
  "business-greetings": {
   "t": "Câu chào công sở: お世話になっております",
-  "x": "Các câu cố định mở đầu và kết thúc cuộc trao đổi công việc. \"いつもお世話になっております\" nói đầu tiên khi gọi điện và trong email (Cảm ơn quý vị đã luôn giúp đỡ). \"よろしくお願いいたします\" kết thúc lời nhờ. \"お忙しいところ恐れ入ります\" xin lỗi vì làm phiền. Hãy học như những cụm cố định."
+  "x": "Các cụm chào hỏi trong kinh doanh là khối cố định nên hãy học nguyên cụm. \"いつもお世話になっております\" (Cảm ơn quý vị đã luôn quan tâm giúp đỡ) dùng để mở đầu cuộc gọi và email; cấu trúc là お世話に + なって + おります. Với ơn đã nhận trong quá khứ, dùng \"先日は大変お世話になりました\" (Cảm ơn anh chị rất nhiều về sự giúp đỡ hôm trước). Để kết thúc lời nhờ, nói \"よろしくお願いいたします\", hoặc trang trọng hơn là \"お願い申し上げます\" (Tôi xin khiêm tốn nhờ cậy). \"お忙しいところ恐れ入ります\" là lời xin lỗi vì làm phiền. Người học hay thay bằng くれて hoặc あげて, hoặc đổi đuôi động từ; các cụm này không cho phép thay đổi.",
+  "mw": [
+   "お世話に đi với なる chứ không phải する; しております nghĩa là 'đang làm', nên mất nghĩa cảm ơn.",
+   "Lời nhờ khiêm nhường cần mẫu お + thân động từ: お願い + いたします. Dạng thường 願う không thể đặt vào vị trí đó.",
+   "お世話に theo sau là なる, vì sự giúp đỡ xảy ra với bạn; くれる sẽ đảo chiều của ơn huệ."
+  ],
+  "ow": {
+   "あげて": "あげる nghĩa là làm ơn cho người khác, nên お世話にあげております sẽ khẳng định bạn đang giúp đối phương, ngược với lời cảm ơn.",
+   "あげまして": "あげる không phải dạng khiêm nhường của 'giữ liên lạc'; ご無沙汰しておりまして cần おります, còn あげまして ở đây sẽ nghĩa là 'cho'.",
+   "いらっしゃいまして": "いらっしゃる là kính ngữ nâng người khác lên; ở đây người nói xin lỗi vì sự im lặng của chính mình, nên cần おります khiêm nhường.",
+   "くださいまして": "くださる mô tả người khác cho mình ơn; người nói đang xin lỗi vì sự vắng mặt của chính mình, nên くださいまして không phù hợp.",
+   "くださいます": "くださいます là kính ngữ cho hành động của người khác; lời kết お願い申し上げます là lời nhờ khiêm nhường của chính người nói, nên くださいます mâu thuẫn.",
+   "くれ": "くれる là lời nói thường cho 'cho tôi'; cụm cảm ơn お世話になりました cần なり, còn くれ quá suồng sã và phá vỡ cụm cố định.",
+   "くれて": "くれて suồng sã và đảo chiều ơn huệ; 'お世話にくれて' không phải cụm từ, và lời mở đầu cần なって với おります.",
+   "し": "お世話にし không phải cụm từ; cụm cố định dùng なる, nên 'お世話になりました' là đúng, còn し sẽ thành 'đã làm ơn'.",
+   "して": "お世話にして sai, vì ơn được nhận nên cần なって; して sẽ nghĩa là 'đang làm' và mất nghĩa cảm ơn.",
+   "なさいます": "なさる là dạng kính ngữ của する dành cho người khác; お願い là lời nhờ của chính người nói, nên なさいます sẽ tôn nhầm người.",
+   "になります": "になります là dạng hành chính không gắn với お願い ở đây; cụm cố định là お願い申し上げます, nên nghe sai.",
+   "やり": "やる nghĩa là cho người dưới hoặc làm một cách tùy tiện; お世話にやりました không phải cụm từ, và quá thô lỗ trong kinh doanh.",
+   "失望": "失望 nghĩa là 'thất vọng'; お先に失望いたします sẽ nói bạn thất vọng khi ra về, còn cụm cố định là お先に失礼します.",
+   "欠礼": "欠礼 nghĩa là bỏ qua lời chào, như thiệp năm mới; nó không nghĩa 'xin phép về trước' ở đây, điều dùng 失礼.",
+   "無礼": "無礼 nghĩa là thô lỗ, nên お先に無礼いたします sẽ nói bạn cố ý thô lỗ; cụm chào ra về lịch sự dùng 失礼.",
+   "願う": "願う là thể từ điển; sau お mẫu khiêm nhường cần thân 願い cộng いたします, nên お願うします sai ngữ pháp.",
+   "願えば": "願えば là điều kiện 'nếu mong'; nó không thể theo sau お và đứng trước いたします, nên lời nhờ lịch sự お願いいたします bị hỏng.",
+   "願って": "願って là thể te 'mong và'; mẫu lời nhờ dùng thân từ, nên お願いして không phải cụm cố định ở đây."
+  }
  },
  "keigo-email": {
   "t": "Mở đầu và kết thúc email trang trọng",
-  "x": "Email trang trọng có bố cục cố định: lời chào, tự giới thiệu, nội dung chính, kết thư. \"ご確認のほど、よろしくお願いいたします\" (Xin quý vị kiểm tra giúp) là câu kết thường gặp. \"取り急ぎ、お礼まで\" (Vội vàng xin cảm ơn) kết một thư ngắn. \"貴社ますますご繁栄のこととお慶び申し上げます\" mở đầu thư rất trang trọng."
+  "x": "Email trang trọng có bố cục cố định: lời chào, tự giới thiệu, nội dung chính, lời kết. Câu kết thường gặp là \"ご確認のほど、よろしくお願いいたします\" (Xin vui lòng kiểm tra); hành động của chính mình dùng động từ khiêm nhường như いたす hoặc 申し上げる. \"取り急ぎ、お礼まで\" kết thúc một ghi chú ngắn, và \"貴社ますますご繁栄のこととお慶び申し上げます\" mở đầu một lá thư rất trang trọng. Đừng dùng động từ kính ngữ như いらっしゃる hay くださる cho bản thân, và đừng đặt ご trước 拝見 hoặc 拝読, vì đó là từ khiêm nhường. Thay vào đó dùng ご + 確認 + ください để nhờ người đọc.",
+  "mw": [
+   "くださる là kính ngữ và mô tả hành động của người đọc, nên không dùng được cho lời nhờ của chính mình; cần いたします khiêm nhường.",
+   "いらっしゃる là kính ngữ và nâng người khác lên; niềm vui của chính bạn cần お慶び申し上げます khiêm nhường.",
+   "拝見 đã là động từ khiêm nhường cho việc bạn xem; nhờ người khác kiểm tra cần ご確認ください, không phải ご拝見."
+  ],
+  "ow": {
+   "いらっしゃいました": "いらっしゃる nâng người khác lên, nhưng ご連絡を差し上げました là hành động của chính người nói với khách hàng, nên dạng kính ngữ này là sai.",
+   "いらっしゃいます": "いらっしゃる là kính ngữ cho người khác, nên お願いいたします hay お慶び申し上げます, là hành động khiêm nhường của chính bạn, không dùng nó trong các lời kết này.",
+   "おっしゃいます": "おっしゃる nghĩa là 'ai đó nói' trong lời nói kính ngữ; nó không hợp với お願い hay お慶び, nơi người viết khiêm nhường bày tỏ mong muốn của chính mình.",
+   "くださいました": "くださる mô tả khách hàng làm ơn cho bạn; ご連絡を差し上げました cần hành động cho khiêm nhường của người viết, nên くださいました đảo ngược nó.",
+   "くださいます": "くださいます là kính ngữ cho hành động của người đọc; お願い và お慶び là hành động của chính người viết, nên nó phá vỡ mẫu khiêm nhường trong các lời kết này.",
+   "くださって": "くださって sẽ nghĩa là người đọc vui lòng đợi bạn; trong お待ちしております chính người viết đang đợi, nên cần して khiêm nhường.",
+   "なさいます": "なさる là dạng kính ngữ của する; lời cảm ơn của chính người viết, 御礼申し上げます, phải khiêm nhường, nên なさいます sẽ nâng nhầm người.",
+   "なさって": "なさって là kính ngữ và đặt người đọc làm chủ ngữ, nhưng お待ちしております là sự chờ đợi khiêm nhường của chính người viết, nên không phù hợp.",
+   "になって": "になって không khiêm nhường; お待ちになっております là dạng pha trộn tôn kính người viết, trong khi お待ちして là dạng khiêm nhường đúng.",
+   "召し上がりました": "召し上がる nghĩa là 'ăn' trong lời nói kính ngữ; nó không liên quan gì đến liên lạc với khách hàng, nên ご連絡を召し上がりました vô nghĩa.",
+   "召し上がります": "召し上がる nghĩa là 'ăn' (kính ngữ), nên 御礼召し上がります sẽ nói 'ăn lời cảm ơn'; lời kết cảm ơn cần 申し上げます.",
+   "拝聴": "拝聴 là từ khiêm nhường chỉ việc nghe một bài nói; nó dành cho hành động của chính bạn, nên ご拝聴ください không dùng để nhờ người đọc kiểm tra tệp.",
+   "拝見": "拝見 là khiêm nhường cho việc bạn xem; nhờ người đọc xem một tệp cần ご確認ください kính ngữ, không phải ご拝見ください.",
+   "拝読": "拝読 là khiêm nhường cho việc bạn tự đọc một lá thư; bảo người đọc đọc tệp đính kèm bằng ご拝読ください là sai, vì hạ thấp họ."
+  }
  },
  "ni-oite": {
   "t": "において: ở, tại (trang trọng)",
-  "x": "\"N において\" chỉ nơi chốn, thời gian hay lĩnh vực trong văn nói và viết trang trọng; giống で. \"この分野において、彼は第一人者です\" (Trong lĩnh vực này, ông ấy là người đứng đầu). \"会議は東京において行われます\" (Cuộc họp được tổ chức tại Tokyo). Trước danh từ dùng ～における: \"日本における人口\"."
+  "x": "\"N において\" đánh dấu nơi chốn, thời gian hoặc lĩnh vực trong lời nói và văn viết trang trọng; nó hoạt động như で. \"この分野において、彼は第一人者です\" (Trong lĩnh vực này, ông ấy là người dẫn đầu). \"会議は東京において行われます\" (Cuộc họp được tổ chức ở Tokyo). Dạng đầy đủ là に + おいて, nên \"体育館において\" và \"体育館におき\" không được lẫn lộn. Thêm は để đối chiếu: \"現代社会においては\" (Trong xã hội hiện đại). Trước danh từ dùng ～における, như \"日本における人口\" (dân số ở Nhật Bản). Đừng nhầm với 'にとって' (đối với ai) hoặc 'に対して' (hướng tới).",
+  "mw": [
+   "において là cụm trợ từ cố định từ に + おいて; にして là dạng khác, nên không thể đánh dấu nơi diễn ra sự kiện.",
+   "Trước danh từ dạng là における; において không thể bổ nghĩa trực tiếp danh từ, nên 日本における人口 cần ở vị trí đó.",
+   "に対して nghĩa là hướng tới hoặc chống lại một người hay vật; nó không thể đánh dấu lĩnh vực mà ai đó là bậc thầy, điều cần において."
+  ],
+  "ow": {
+   "おいた": "おいた là quá khứ của おく, 'đặt'; nó phá vỡ cụm cố định において, nên kiểu bổ nghĩa 教育の現場におけるの変化 không thể dùng nó trong chủ đề được trích dẫn.",
+   "おいて": "おいて đúng cho 'ở' như cụm động từ, nhưng trong chủ đề 教育の現場に___変化 chỗ trống đứng trước danh từ, nên cần おける.",
+   "おき": "おき là thân của おく và không tạo cụm において; trước danh từ 変化 cần dạng cố định おける thay vào.",
+   "ついて": "について nghĩa là 'về' một chủ đề, không phải 'ở' nơi chốn hay thời gian; 過去について sẽ nghĩa là 'về quá khứ' và lỡ mất nghĩa 'trong quá khứ'.",
+   "とって": "にとって nghĩa là 'đối với ai đó' và đánh dấu quan điểm của một người; nó không thể đánh dấu nơi tổ chức lễ tốt nghiệp hay thời điểm xảy ra lũ lụt.",
+   "にしたがって": "にしたがって nghĩa là 'theo đúng' hoặc 'khi một việc thay đổi'; nó không diễn tả lĩnh vực mà cô ấy nổi tiếng.",
+   "にしたがっては": "にしたがっては là dạng hiếm của 'tuân theo' điều gì; 現代社会にしたがっては không diễn tả 'trong xã hội hiện đại', điều cần においては.",
+   "につれては": "につれて nghĩa là 'khi một việc thay đổi, việc khác thay đổi'; nó mô tả thay đổi song song, không phải bối cảnh như xã hội hiện đại.",
+   "にとって": "にとって nghĩa là 'đối với' quan điểm một người; lĩnh vực y học không phải một người, nên にとって không nghĩa 'trong lĩnh vực' ở đây.",
+   "にわたっては": "にわたって nghĩa là 'trải qua một khoảng hoặc phạm vi'; 現代社会にわたっては sẽ nói 'khắp xã hội hiện đại', không phải bối cảnh 'trong xã hội hiện đại'.",
+   "に対して": "に対して nghĩa là hướng tới hoặc chống lại một đối tượng; địa điểm cuộc họp, Tokyo, và lĩnh vực y học không phải đối tượng, nên nó không nghĩa 'ở'.",
+   "に関して": "に関して nghĩa là 'về' một chủ đề; 東京に関して行われます sẽ nói nó được tổ chức 'về Tokyo', không phải nơi diễn ra cuộc họp.",
+   "対して": "対して sau に nghĩa là 'hướng tới' ai đó; 過去に対して sẽ là 'hướng tới quá khứ', không phải 'trong quá khứ', và 体育館に対して không phải 'trong phòng tập'."
+  }
  },
  "ni-kansuru-modifier": {
   "t": "に関する・についての: về, liên quan đến",
-  "x": "Để bổ nghĩa cho danh từ theo chủ đề, dùng \"N に関する\" hoặc \"N についての\": \"環境に関する調査\" (cuộc khảo sát về môi trường), \"日本についての本\" (cuốn sách về Nhật Bản). Đây là dạng bổ nghĩa danh từ của に関して và について. Văn phong tiêu đề, báo cáo ưa dùng に関する."
+  "x": "Để mô tả danh từ theo chủ đề của nó, đặt \"に関する\" hoặc \"についての\" giữa chủ đề và danh từ: \"環境に関する調査\" (cuộc khảo sát về môi trường), \"日本についての本\" (cuốn sách về Nhật Bản). Chúng là dạng bổ nghĩa danh từ của \"に関して\" và \"について\"; tiêu đề và báo cáo trang trọng ưa dùng \"に関する\", còn \"についての\" nhẹ nhàng hơn một chút. Đừng bao giờ thêm \"の\" sau \"に関する\", và đừng thêm \"な\". Trước động từ dùng thể thường: \"地震の仕組みについて研究している\" (Tôi nghiên cứu cơ chế của động đất).",
+  "mw": [
+   "Sau \"に関する\" danh từ theo ngay; thêm \"の\" thành \"に関するの\", không phải từ, nên bỏ đi.",
+   "\"について\" cần \"の\" để bổ nghĩa danh từ, nên \"についてな\" sai; dùng \"についての\" trước danh từ.",
+   "Dạng bổ nghĩa danh từ là \"に関する\", không bao giờ là \"に関しの\"; \"関し\" không thể nhận \"の\" như danh từ."
+  ],
+  "ow": {
+   "ついた": "\"ついた\" là quá khứ của \"つく\" (dính, gắn vào) và không nghĩa 'về'; câu nghiên cứu cần \"ついて\" để nghĩa 'về cơ chế của động đất'.",
+   "ついてな": "\"な\" không thể theo sau \"ついて\"; trước danh từ như \"本\" hay \"相談\" dạng phải là \"ついての\", nên \"ついてな\" không hợp lệ trong câu sách hay câu tư vấn.",
+   "ついてに": "\"に\" sau \"ついて\" không phải mẫu; để bổ nghĩa \"相談\" bạn cần \"ついての\", nên \"ついてに\" phá vỡ sự bổ nghĩa danh từ ở đây.",
+   "ついての": "\"ついての\" đúng trước danh từ, nhưng trong câu động đất có động từ \"研究している\" theo sau, nên cần \"ついて\" thường và \"の\" sai ở đó.",
+   "ついてを": "\"を\" không thể theo sau \"ついて\"; \"についてを\" không phải mẫu, và câu sách cùng câu tư vấn cần \"についての\" để nối với danh từ.",
+   "つくの": "\"つく\" nghĩa là gắn vào hoặc bật lên và không liên quan chủ đề; \"つくの\" không thể nói 'tư vấn về con đường tương lai', điều cần \"ついての\".",
+   "についてな": "\"な\" dùng với tính từ đuôi na, không phải sau \"について\"; để bổ nghĩa \"本\" trong câu lịch sử bạn cần \"についての\", nên \"についてな\" sai.",
+   "についてに": "\"についてに\" chồng hai trợ từ và không phải mẫu thật; cuốn sách lịch sử cần \"についての\" để nối chủ đề với danh từ.",
+   "についてを": "\"についてを\" không hợp lệ; \"を\" không theo sau \"について\", và danh từ \"本\" trong câu lịch sử cần \"についての\" thay vào.",
+   "に関しの": "\"関し\" là thân của \"関する\" và không thể nhận \"の\"; trước \"調査\" hay \"ニュース\" chỉ \"に関する\" dùng được, nên \"に関しの\" không phải từ.",
+   "に関すると": "\"に関すると\" là dạng điều kiện 'nếu liên quan', không thể bổ nghĩa danh từ; trước \"調査\" hay \"ニュース\" bạn cần \"に関する\" thường.",
+   "に関するな": "\"な\" không thể theo sau dạng động từ \"関する\"; bổ nghĩa \"ニュース\" cần \"に関する\" một mình, nên \"に関するな\" sai ngữ pháp trong các câu này.",
+   "に関するの": "\"に関するの\" danh hóa cụm và chặn danh từ theo sau; \"調査\" và \"ニュース\" phải theo ngay sau \"に関する\", không có \"の\".",
+   "関しの": "\"関しの\" không phải từ; động từ \"関する\" không thể nhận \"の\" ở dạng này, nên trong câu quy tắc dữ liệu cá nhân \"関する\" là lựa chọn đúng duy nhất.",
+   "関すると": "\"関すると\" sẽ nghĩa là 'khi liên quan' và không thể bổ nghĩa \"規則\"; câu quy tắc cần \"関する\" thường ngay trước danh từ.",
+   "関するな": "\"な\" không theo sau \"関する\"; \"関するな\" chỉ có thể đọc là lời cấm 'đừng liên quan', không phải sự nối với \"規則\"."
+  }
  },
  "ni-yoru-to": {
   "t": "によると・によれば: theo như",
-  "x": "\"N によると/によれば\" nêu nguồn tin, theo sau là đuôi câu truyền đạt như そうだ・ということだ・らしい: \"新聞によると、来月値上がりするそうです\" (Theo báo, tháng sau giá sẽ tăng). Không dùng cho ý kiến của chính mình."
+  "x": "\"N によると\" hoặc \"N によれば\" nêu nguồn của tin tức, và câu kết thúc bằng dạng truyền đạt như \"そうだ\", \"らしい\" hay \"ということだ\": \"新聞によると、来月値上がりするそうです\" (Theo báo, tháng sau giá sẽ tăng). Nguồn là danh từ như \"天気予報\" hay \"友達の話\", và \"によれば\" trang trọng hơn một chút. Không dùng cho ý kiến của chính mình, nên \"と思います\" không hợp. Trong văn viết, \"によると\" còn đi với \"という\": \"地元の人の話によれば、池に亀がいるという\" (Theo người địa phương, trong ao có rùa).",
+  "mw": [
+   "\"によると\" nêu một nguồn tin, nên kết thúc bằng \"と思います\" (ý kiến của mình) là mâu thuẫn; hãy dùng đuôi truyền đạt như \"そうです\" hay \"らしい\".",
+   "Cụm cố định là \"によると\", nên \"にとると\" không phải là từ; \"とる\" không có nghĩa 'dựa vào' và không thể trích nguồn như vậy.",
+   "\"によって\" nghĩa là 'bởi' hoặc 'tùy theo' nên không trích nguồn; để nói 'theo báo' hãy dùng \"によると\"."
+  ],
+  "ow": {
+   "おくと": "\"おくと\" là thể điều kiện của \"おく\" (đặt), nên \"話におくと\" vô nghĩa; câu về bác sĩ cần \"によると\" để trích nguồn.",
+   "かければ": "\"かければ\" là thể điều kiện của \"かける\" (treo hay tốn), và \"話にかければ\" không có nghĩa 'theo'; câu về con rùa cần \"よれば\".",
+   "かんする": "\"かんする\" chỉ là cách viết kana của \"関する\" (liên quan đến), dấu hiệu chủ đề; \"新聞にかんすると\" không có nghĩa 'theo', nên cần \"よる\".",
+   "すると": "\"すると\" nghĩa là 'rồi thì' hay 'nếu làm'; trong \"話にすると\" nó không trích nguồn, nên câu về bác sĩ cần \"よると\" để nói 'theo bác sĩ'.",
+   "すれば": "\"すれば\" nghĩa là 'nếu làm'; \"話にすれば\" không có nghĩa 'theo người địa phương', nên câu về con rùa cần \"よれば\".",
+   "たいする": "\"たいする\" là cách viết kana của \"対する\" ('đối với') và chỉ đối tượng; \"新聞にたいすると\" không trích nguồn, nên câu về tờ báo cần \"よる\".",
+   "とる": "\"とる\" nghĩa là 'lấy', nên \"新聞にとると\" không phải cụm cố định; chỉ \"によると\" mới trích tờ báo làm nguồn ở đây, nên cần \"よる\".",
+   "とると": "\"とると\" là thể điều kiện của \"とる\" (lấy), nên \"話にとると\" không phải mẫu câu; để nói 'theo bác sĩ' cần \"よると\".",
+   "とれば": "\"とれば\" là thể điều kiện của \"とる\" (lấy); \"話にとれば\" không phải cụm cố định, nên câu về con rùa cần \"よれば\".",
+   "にかけると": "\"にかけると\" là dạng nhân hay 'nếu treo lên', không phải dấu hiệu nguồn tin; \"説明にかけると\" không có nghĩa 'theo', nên dùng \"によると\".",
+   "にしたがって": "\"にしたがって\" nghĩa là 'khi' hay 'theo' một sự thay đổi hoặc quy tắc, và sau nó không có dấu phẩy rồi dạng truyền đạt; không thể trích dự báo làm nguồn.",
+   "にしては": "\"にしては\" nghĩa là 'so với' hay 'xét về', như 'giỏi so với người mới học'; không trích giáo viên làm nguồn, nên câu về kỳ thi cần \"によると\".",
+   "にとって": "\"にとって\" nghĩa là 'đối với' ai, nêu quan điểm của họ, không phải nguồn tin; \"友達の話にとって\" không thể báo rằng cửa hàng đóng cửa, nên cần \"によれば\".",
+   "に対して": "\"に対して\" nghĩa là 'đối với' hay 'trái lại'; nó chỉ đối tượng hay sự đối chiếu, không chỉ nguồn tin, nên không thể trích dự báo hay người bạn.",
+   "に対すると": "\"に対すると\" không phải cụm chuẩn; \"対する\" chỉ đối tượng và không đi với \"と\" để trích nguồn, nên câu về giáo viên cần \"によると\".",
+   "に応じて": "\"に応じて\" nghĩa là 'tùy theo' một tình huống, như 'tùy theo ngân sách'; không trích nguồn, nên không thể báo rằng cửa hàng đóng cửa."
+  }
  },
  "ni-taishite-b2": {
   "t": "に対する・に対して: đối với, trái lại",
-  "x": "\"N に対して\" chỉ đối tượng của hành động hay cảm xúc, hoặc sự tương phản: \"客に対して失礼です\" (Thật bất lịch sự với khách); \"兄は静かなのに対して、弟はにぎやかだ\" (Anh trai trầm lặng, trong khi em trai thì sôi nổi). Trước danh từ: に対する. \"環境問題に対する関心\"."
+  "x": "\"N に対して\" chỉ đối tượng của hành động hay cảm xúc, hoặc dùng để đối chiếu. \"客に対して失礼です\" (Thật bất lịch sự với khách). Để đối chiếu, nối hai vế bằng \"のに対して\": \"兄は静かなのに対して、弟はにぎやかだ\" (Anh tôi trầm tính, còn em tôi thì sôi nổi). Trước danh từ dùng \"に対する\": \"環境問題に対する関心\" (sự quan tâm đối với vấn đề môi trường). Tính từ đuôi na cần thêm \"な\", như \"社交的なのに対して\". Đừng nhầm với \"にとって\" (xét theo quan điểm của ai) hay \"について\" (về).",
+  "mw": [
+   "\"にとって\" nêu quan điểm của ai đó ('đối với tôi'), không chỉ đối tượng của hành vi, nên với việc vô lễ với giáo viên phải dùng \"に対して\".",
+   "Trước danh từ phải dùng \"に対する\"; \"に対して\" là dạng trạng ngữ và không thể bổ nghĩa trực tiếp cho \"関心\".",
+   "Khi đối chiếu với tính từ đuôi na, phải có \"な\" cộng \"の\" trước \"に対して\", nên viết \"社交的なのに対して\", không viết \"社交的なに対して\"."
+  ],
+  "ow": {
+   "おいて": "\"おいて\" chỉ là phần đuôi của \"において\" ('ở, tại'), dùng để chỉ nơi chốn hay tình huống; \"お客において\" không có nghĩa 'đối với khách', nên cần \"対して\".",
+   "ついて": "\"ついて\" nghĩa là 'về' một chủ đề, không diễn tả thái độ đối với người hay sự đối chiếu; trong các câu về nhân viên và mùa mưa thì không thay được \"対して\".",
+   "とって": "\"とって\" (từ \"にとって\") nghĩa là 'đối với' theo quan điểm của ai; không thể chỉ hành vi hướng tới khách hay sự tương phản giữa mưa mùa hè và mùa đông.",
+   "において": "\"において\" chỉ nơi hay thời điểm xảy ra việc ('ở, tại'); không thể chỉ đối tượng của sự vô lễ hay phàn nàn, nên các câu về giáo viên và giá tăng cần \"に対して\".",
+   "にしたがって": "\"にしたがって\" nghĩa là 'cùng với' sự thay đổi hay 'theo' một quy tắc; không chỉ đối tượng hay sự đối chiếu, nên không nối được tính cách của hai anh em.",
+   "にとって": "\"にとって\" nghĩa là 'đối với' ai, nêu quan điểm của họ, nên không chỉ được đối tượng của sự vô lễ, quan tâm hay phàn nàn; chỗ trống cần \"に対して\" hoặc \"に対する\".",
+   "にもかかわらず": "\"にもかかわらず\" nghĩa là 'bất chấp', nối các vế trái với dự đoán; hai anh em khác tính nhau nhưng không phải 'bất chấp' nhau, nên \"のに対して\" mới hợp.",
+   "によって": "\"によって\" nghĩa là 'bởi' hoặc 'tùy theo', chỉ tác nhân hay nguyên nhân; không chỉ được đối tượng của sự vô lễ hay quan tâm, nên các câu về giáo viên và môi trường cần \"に対して\" và \"に対する\".",
+   "にわたって": "\"にわたって\" nghĩa là 'suốt' một phạm vi thời gian hay không gian; không chỉ đối tượng hay sự đối chiếu, nên không hợp với các câu về giáo viên hay môi trường.",
+   "わたって": "\"わたって\" thuộc \"にわたって\" ('suốt'), chỉ phạm vi thời gian hay không gian; các câu về nhân viên và mùa mưa không có phạm vi nào, mà cần \"対して\".",
+   "関して": "\"関して\" nghĩa là 'liên quan đến' một chủ đề; \"お客に関して\" chỉ nói 'về khách' như một chủ đề chứ không nói nhân viên đã cư xử thế nào với họ, nên \"対して\" mới hợp, và nó cũng không đánh dấu sự đối chiếu."
+  }
  },
  "ni-shitagatte": {
   "t": "にしたがって・につれて: càng... càng, theo đó",
-  "x": "\"A にしたがって/につれて B\" nghĩa là B thay đổi khi A thay đổi: \"年をとるにつれて、体力が落ちます\" (Càng lớn tuổi, thể lực càng giảm). Cả A và B đều phải là sự thay đổi, không phải trạng thái cố định. につれて không đi với mệnh lệnh hay ý chí ở B."
+  "x": "\"A にしたがって/につれて B\" nói rằng B thay đổi dần khi A thay đổi, nên cả hai vế phải là sự thay đổi, không phải trạng thái cố định. Gắn vào động từ thể từ điển hoặc danh từ chỉ sự thay đổi: \"年をとるにつれて、体力が落ちます\" (Càng lớn tuổi, thể lực càng giảm); \"町が発展するにしたがって、人口が増えました\" (Khi thị trấn phát triển, dân số tăng lên). Người học hay đặt thể quá khứ trước nó, hoặc viết \"について\". \"につれて\" không thể nhận mệnh lệnh hay ý chí ở B, trong khi \"にしたがって\" còn có thể nghĩa 'theo đúng' một quy tắc.",
+  "mw": [
+   "Dùng thể từ điển trước nó: \"とった\" là sai, nên nói \"年をとるにつれて\".",
+   "Tính từ trạng thái phải trở thành sự thay đổi trước: nói \"上手になるにつれて\", không phải \"上手なにつれて\".",
+   "Mẫu là \"につれて\", không phải \"について\"; \"について\" chỉ nghĩa 'về' một chủ đề."
+  ],
+  "ow": {
+   "おいて": "\"おいて\" chỉ xuất hiện trong \"において\" (ở, trong một lĩnh vực); trong các câu này không nêu nơi chốn hay lĩnh vực, nên nó không thể nối hai sự thay đổi.",
+   "ついて": "\"ついて\" thuộc \"について\" ('về'), giới thiệu một chủ đề; nó không thể diễn tả một sự thay đổi diễn ra cùng với sự thay đổi khác, như \"日が沈むに\" cần.",
+   "とった": "\"とった\" là thể quá khứ, nhưng \"につれて\" cần thể từ điển; \"年を\" cộng quá khứ \"とった\" phá vỡ mẫu.",
+   "とって": "\"とって\" là thể te của \"とる\"; \"につれて\" cần thể từ điển thường \"とる\" ngay trước nó, nên \"年をとってにつれて\" sai ngữ pháp.",
+   "とれ": "\"とれ\" là thân điều kiện hoặc khả năng; nó không thể đứng trước \"につれて\", vốn cần thể từ điển thường \"とる\" ở đây.",
+   "において": "\"において\" nghĩa là 'ở, trong' một nơi hay tình huống; nó không thể cho thấy sự phát triển của thị trấn và dân số tăng cùng thay đổi.",
+   "にとって": "\"にとって\" cho quan điểm của một người ('đối với N') và theo sau danh từ; nó không thể nối hai sự thay đổi như \"夜が更ける\" và \"寒くなる\".",
+   "に対して": "\"に対して\" nghĩa là 'hướng tới' hoặc 'trái lại' một đối tượng; nó không diễn tả sự thay đổi dần cùng với sự thay đổi khác trong các câu này.",
+   "よると": "\"によると\" nghĩa là 'theo' một nguồn như tin tức; nó không thể nói rằng màu bầu trời đổi cùng với hoàng hôn.",
+   "対して": "\"対して\" xuất phát từ \"に対して\" ('hướng tới, chống lại'); sau \"山を登るに\" hay \"会社が大きくなるに\" nó không nghĩa 'khi', nên câu hỏng.",
+   "関して": "\"関して\" xuất phát từ \"に関して\" ('về'); nó giới thiệu một chủ đề, nên không thể nói rằng bầu trời đổi khi mặt trời lặn."
+  }
  },
  "ni-totte": {
   "t": "にとって: đối với, theo quan điểm của",
-  "x": "\"N にとって\" nêu người hoặc nhóm mà quan điểm được lấy làm chuẩn: \"私にとって、家族は一番大切です\" (Đối với tôi, gia đình là quan trọng nhất). Theo sau là một nhận định như 大切・難しい・重要. Không dùng với động từ hành động; hãy dùng のために."
+  "x": "\"N にとって\" nêu người hay nhóm mà một nhận định được đưa ra theo quan điểm của họ: \"私にとって、家族は一番大切です\" (Đối với tôi, gia đình là quan trọng nhất). Theo sau là một đánh giá như \"大切\", \"難しい\" hay \"危険\", không phải động từ chỉ hành động. Trước danh từ dùng \"にとっての\": \"農家にとっての大問題\" (vấn đề lớn đối với nông dân). Đừng nhầm với \"によって\" ('bởi, tùy theo') chỉ tác nhân hay nguyên nhân, hay \"のために\" ('vì') hợp với mục đích và hành động.",
+  "mw": [
+   "\"によって\" nghĩa là 'bởi' hoặc 'tùy theo'; để nêu quan điểm cho một nhận định, hãy dùng \"にとって\".",
+   "\"につれて\" nối hai sự thay đổi ('khi... thì'); không thể nêu nhận định đứng từ quan điểm của ai.",
+   "Trước danh từ mẫu câu cần \"の\": nói \"にとっての大問題\", không nói \"にとって大問題\"."
+  ],
+  "ow": {
+   "かけて": "\"かけて\" xuất phát từ \"にかけて\" ('từ... đến' một khoảng); sau \"高齢者に\" hay \"彼に\" thì không nêu được quan điểm cho một nhận định.",
+   "かけての": "\"かけての\" xuất phát từ \"にかけての\" ('trải dài'); \"農家に\" cộng nó không có nghĩa 'vấn đề đối với nông dân', mà cần \"にとっての\".",
+   "つれて": "\"つれて\" xuất phát từ \"につれて\" ('khi, cùng với sự thay đổi'); ở đây không có sự thay đổi nào được miêu tả, nên không thể có nghĩa 'đối với người cao tuổi' hay 'đối với anh ấy'.",
+   "つれての": "\"つれての\" là dạng bổ nghĩa danh từ của \"につれて\" ('khi'); \"農家につれての大問題\" không nêu quan điểm nào nên không hợp.",
+   "にかけて": "\"にかけて\" chỉ khoảng thời gian hay nơi chốn ('từ... đến'), không phải quan điểm; không thể đứng sau \"私\" hay \"子ども\" để nói 'đối với tôi, đối với một đứa trẻ'.",
+   "にしたがって": "\"にしたがって\" nối hai sự thay đổi ('khi') hoặc nghĩa là 'theo'; không nêu được quan điểm về việc chữ Hán khó đối với người học.",
+   "につれて": "\"につれて\" nối hai sự thay đổi đồng thời ('khi'); \"私につれて、家族は一番大切です\" không miêu tả sự thay đổi nào nên không hợp.",
+   "によって": "\"によって\" chỉ tác nhân hay 'tùy theo'; không thể có nghĩa 'đối với tôi' hay 'đối với một đứa trẻ' khi nêu quan điểm cho một nhận định.",
+   "にわたって": "\"にわたって\" nghĩa là 'suốt' một khoảng thời gian hay không gian; không thể cho biết nhận định như 'chữ Hán khó' xuất phát từ quan điểm của ai.",
+   "よって": "\"よって\" từ \"によって\" ('bởi, do'); sau \"高齢者に\" hay \"彼に\" nó không diễn tả quan điểm, nên \"危険だ\" không có người đánh giá.",
+   "よっての": "\"よっての\" là dạng bổ nghĩa danh từ của \"によって\"; \"農家によっての大問題\" sẽ có nghĩa 'tùy theo nông dân', không phải 'vấn đề đối với nông dân'."
+  }
  },
  "to-shite-wa": {
   "t": "としては・にしては: với tư cách, xét về",
-  "x": "\"N としては\" nghĩa là 'với tư cách N': \"私としては賛成です\" (Về phần tôi, tôi tán thành). \"N にしては\" nghĩa là 'so với N thì bất ngờ': \"子どもにしては、よく知っています\" (Cậu bé biết nhiều so với một đứa trẻ). Cái đầu nêu lập trường, cái sau nêu khoảng cách với kỳ vọng."
+  "x": "\"N としては\" nghĩa là 'với tư cách N' và nêu lập trường hay vai trò: \"私としては、この案に反対です\" (Về phần tôi, tôi phản đối kế hoạch này). \"N にしては\" nghĩa là 'so với N' và báo hiệu sự chênh lệch với kỳ vọng: \"子どもにしては、よく知っています\" (Cậu ấy biết nhiều so với một đứa trẻ). Danh từ thường không cần dạng thêm, và \"にしては\" cũng theo sau động từ thể thường: \"半年しか勉強していないにしては上手です\". Đừng lẫn: \"にしては\" không nêu được vai trò, và \"としては\" không thể hiện sự ngạc nhiên. So sánh với \"として\" ('với tư cách') không có \"は\".",
+  "mw": [
+   "\"にしては\" cho thấy sự ngạc nhiên so với kỳ vọng; để nêu lập trường của mình, dùng \"としては\".",
+   "Để so sánh với điều được kỳ vọng ở một mùa hay một mức giá, dùng \"にしては\"; \"としては\" chỉ nêu vai trò.",
+   "Để nói ai đó hành động trong vai trò như thông dịch viên, dùng \"として\"; \"にしては\" sẽ gợi ý sự ngạc nhiên."
+  ],
+  "ow": {
+   "でして": "\"でして\" là dạng nối lịch sự của \"です\"; không gắn vào \"私\" để tạo 'về phần tôi', điều đó cần \"として\".",
+   "とっては": "\"とっては\" từ \"にとっては\" ('đối với, theo quan điểm của'); nó cần \"に\" và nêu quan điểm, không phải sự chênh lệch kỳ vọng mà \"冬に\" đòi hỏi.",
+   "において": "\"において\" nghĩa là 'ở, tại' một nơi, sự kiện hay lĩnh vực; sau \"通訳\" nó không có nghĩa cô ấy dự cuộc họp với vai trò thông dịch viên.",
+   "について": "\"について\" nghĩa là 'về'; \"この値段について\" hay \"通訳について\" sẽ nêu một chủ đề, không phải sự chênh lệch kỳ vọng hay một vai trò.",
+   "にとって": "\"にとって\" nêu quan điểm ('đối với N'); \"通訳にとって会議に参加した\" không tự nhiên vì cần một vai trò, không phải quan điểm.",
+   "によって": "\"によって\" chỉ tác nhân hay 'tùy theo'; nó không diễn đạt sự chênh lệch kỳ vọng hay vai trò trong các câu này.",
+   "にわたって": "\"にわたって\" nghĩa là 'suốt' một khoảng thời gian hay phạm vi; nó không diễn đạt sự chênh lệch kỳ vọng cũng không phải vai trò.",
+   "に対して": "\"に対して\" nghĩa là 'đối với' hay 'trái lại'; \"親に対して\" sẽ có nghĩa 'đối với cha mẹ', không phải 'với tư cách cha mẹ', và nó không chỉ sự chênh lệch kỳ vọng.",
+   "のして": "\"のして\" không phải mẫu ngữ pháp; \"私のして\" không nêu được lập trường, điều đó cần \"として\".",
+   "よっては": "\"よっては\" từ \"によっては\" ('tùy theo'); \"冬によっては\" sẽ có nghĩa 'vào một số mùa đông', không phải 'so với mùa đông mà lại ấm bất ngờ'.",
+   "わたっては": "\"わたっては\" từ \"にわたっては\" ('trên một phạm vi'); \"冬にわたっては\" không so sánh sự ấm áp hôm nay với điều mùa đông khiến ta kỳ vọng.",
+   "をして": "\"をして\" là mẫu tác nhân sai khiến (\"AをしてB させる\"); \"私をしては\" không thể có nghĩa 'về phần tôi', điều đó cần \"として\"."
+  }
  },
  "wo-chuushin-ni": {
   "t": "を中心に: lấy ... làm trung tâm",
-  "x": "\"N を中心に(して)\" nghĩa là N là trung tâm hoặc phần chính: \"駅を中心に、店が集まっています\" (Các cửa hàng tập trung quanh nhà ga). Cũng dùng cho trọng tâm chính: \"音楽を中心に、文化を学ぶ\". Trước danh từ: を中心とした."
+  "x": "\"N を中心に\" (cũng \"を中心にして\") nói rằng N là trung tâm hay phần chính, và phần còn lại lan ra xung quanh: \"駅を中心に、店が集まっています\" (Các cửa hàng tập trung quanh nhà ga). Dùng được cho địa điểm lẫn nhóm hay chủ đề chính: \"若者を中心にした企画\" (một kế hoạch lấy giới trẻ làm trung tâm). Trước danh từ dùng \"を中心とした\" hay \"を中心にした\", không dùng \"中心の\". Đừng đổi を thành が hay で: trung tâm là tân ngữ được đánh dấu bằng を. So sánh \"を中心に\" với \"をはじめ\", nêu một ví dụ tiêu biểu đứng đầu trong danh sách.",
+  "mw": [
+   "Trung tâm phải được đánh dấu bằng を, không phải が; が中心に không phải mẫu cố định, nên dùng を中心に cho nghĩa 'lấy... làm trung tâm'.",
+   "Sau を中心 câu cần に (hoặc にして); で không có nghĩa 'lấy làm trung tâm', nên mẫu câu dở dang và không tự nhiên.",
+   "Trước danh từ dùng 中心とした hay 中心にした; 中心の企画 sẽ có nghĩa 'kế hoạch của trung tâm', nên を bị bỏ lơ lửng sai chỗ."
+  ],
+  "ow": {
+   "が": "が đánh dấu chủ ngữ, nhưng nhà ga là trung tâm được nêu như tân ngữ, nên 駅が中心に không phải mẫu cố định; câu cần を.",
+   "が中心に": "が中心に không phải cụm cố định; trong câu về bão, vùng Kanto là trung tâm và phải được đánh dấu bằng を, thành を中心に.",
+   "に": "に đánh dấu vị trí hay đích, nhưng ở đây mẫu 駅を中心に cần を ngay trước 中心; với に nó không có nghĩa 'lấy làm trung tâm'.",
+   "も": "も nghĩa là 'cũng' và thêm một mục thứ hai; câu nêu nhà ga là trung tâm chính, nên cần を, không phải も.",
+   "を中心が": "が sau 中心 biến mẫu thành dấu chủ ngữ, nhưng 'quanh Kanto' phải là trạng ngữ và kết thúc bằng に, nên を中心が không hợp lệ.",
+   "を中心で": "で đánh dấu nơi chốn hay phương tiện hành động, không phải trạng ngữ 'lấy làm trung tâm'; câu về bão cần を中心に, nên を中心で sai.",
+   "中心で": "で không theo sau 中心 để nói 'lấy làm trung tâm' trong câu về lũ; vùng đó đã được đánh dấu bằng を, nên cần 中心に.",
+   "中心と": "と nghĩa là 'và' hay 'cùng'; chỗ trống theo sau là にした, nên 中心と sẽ cho 中心とにした không tự nhiên; khung câu cần 中心 một mình.",
+   "中心の": "の biến 中心 thành bổ ngữ danh từ ('của trung tâm'), nhưng chỗ trống theo sau là にした, nên 中心の sẽ phá mẫu câu.",
+   "中心へ": "へ chỉ hướng di chuyển; lũ không lan 'về phía trung tâm' ở đây, và を中心に là mẫu cố định cần に.",
+   "中心を": "Vùng đó đã được đánh dấu bằng を, nên を thứ hai không thể theo sau; câu cần 中心に làm trạng ngữ.",
+   "中心地": "中心地 nghĩa là 'khu vực trung tâm' như danh từ; với 太陽を và に trong câu, mẫu cần 中心, không phải 中心地.",
+   "最初": "最初 nghĩa là 'đầu tiên' hay 'khởi đầu', nên 太陽を最初に sẽ có nghĩa làm gì đó với mặt trời trước, không phải các hành tinh quay quanh nó.",
+   "熱心": "熱心 nghĩa là 'nhiệt tình' hay 'hăng hái'; nghe giống 中心 nhưng 熱心に活動している sẽ mất nghĩa 'xây dựng quanh các diễn viên trẻ'.",
+   "用心": "用心 nghĩa là 'thận trọng'; 俳優を用心に vô nghĩa và chỉ giống 中心 về âm và chữ Hán.",
+   "真ん中ほど": "真ん中ほど nghĩa là 'khoảng giữa'; nó không phải mẫu trợ từ và không theo sau を với に để có nghĩa 'lấy mặt trời làm trung tâm'.",
+   "関心": "関心 nghĩa là 'sự quan tâm'; 俳優を関心に活動している không nói rằng đoàn kịch xây dựng quanh các diễn viên trẻ, điều đó cần 中心."
+  }
  },
  "wo-hajime": {
   "t": "をはじめ: bắt đầu từ, đứng đầu là",
-  "x": "\"N をはじめ(として), ...\" nêu ví dụ quan trọng nhất trước, rồi đến những cái khác: \"社長をはじめ、全員が出席しました\" (Tất cả đều có mặt, đứng đầu là giám đốc). Theo sau là một nhóm những thứ tương tự. Dùng cho danh sách rộng, không dùng cho thứ tự đơn thuần."
+  "x": "\"N をはじめ(として)\" nêu ví dụ quan trọng hay tiêu biểu nhất trước, rồi theo sau là một nhóm rộng hơn gồm những thứ tương tự: \"社長をはじめ、全員が出席しました\" (Mọi người đều tham dự, đứng đầu là giám đốc). Danh từ được đánh dấu bằng を là thành viên dẫn đầu của nhóm, như \"東京をはじめ、大阪や京都にも\" (Trước hết là Tokyo, và cả Osaka lẫn Kyoto). Trước danh từ dùng \"をはじめとする\". Dạng はじめ là cố định: đừng đổi thành \"はじまり\" hay \"はじめて\". Nó không nói về thứ tự thời gian, nên đừng dùng cho 'trước hết'.",
+  "mw": [
+   "Ví dụ dẫn đầu phải được đánh dấu bằng を; が hay で trước はじめ phá mẫu cố định, nên dùng をはじめ để nêu ví dụ chính.",
+   "はじめ là dạng cố định trong mẫu này; はじまり hay はじまって là dạng của 'bắt đầu' và không có nghĩa 'bắt đầu từ' một nhóm ví dụ.",
+   "をはじめ liệt kê một ví dụ chính của nhóm; nó không đánh dấu thời điểm bắt đầu, nên dùng に cho 'lúc bảy giờ'."
+  ],
+  "ow": {
+   "が": "が sẽ đánh dấu giám đốc làm chủ ngữ, nhưng 社長___はじめ là mẫu cố định cần を; với が cụm không có nghĩa 'bắt đầu từ'.",
+   "がはじめ": "がはじめ không phải mẫu; hiệu trưởng được nêu như ví dụ dẫn đầu bằng をはじめ, nên が không thay được を trong câu này.",
+   "で": "で đánh dấu nơi chốn hay phương tiện; 社長ではじめ sẽ không có nghĩa 'bắt đầu từ giám đốc', nên mẫu cần を, không phải で.",
+   "ではじめ": "ではじめ không phải mẫu cố định và nghe như 'bắt đầu ở'; câu về hiệu trưởng cần をはじめ để nêu ví dụ dẫn đầu.",
+   "に": "に đánh dấu đích hay thời gian, nhưng ví dụ dẫn đầu trước はじめ phải được đánh dấu bằng を, nên 社長にはじめ không hợp lệ.",
+   "にはじめ": "にはじめ không phải mẫu; để nói 'bao gồm cả hiệu trưởng' câu cần をはじめ, không phải に cộng はじめ.",
+   "は": "は đánh dấu chủ đề, nhưng câu nêu một ví dụ dẫn đầu của nhóm, cần を trước はじめ, nên コーヒーははじめ sai.",
+   "はじまって": "はじまって là thể て của 'bắt đầu' (tự động từ); 象をはじまって sai ngữ pháp, vì mẫu dùng dạng danh từ はじめ.",
+   "はじまり": "はじまり nghĩa là 'sự khởi đầu' (danh từ); nó không theo sau を ở đây, và câu về sở thú cần はじめ như 'bao gồm cả voi'.",
+   "はじまる": "はじまる nghĩa là 'bắt đầu' và nhận chủ ngữ; 東京をはじまる không có nghĩa 'trước hết là Tokyo', điều đó cần はじめ.",
+   "はじめて": "はじめて nghĩa là 'lần đầu tiên'; 象をはじめて sẽ đọc là 'lần đầu với voi', không phải 'bao gồm cả voi'.",
+   "有名で": "有名で là thể て làm câu dở dang; câu kết thúc bằng 全国で___, nên cần 有名です để kết.",
+   "有名な": "有名な là bổ ngữ danh từ và cần danh từ theo sau; ở đây câu kết thúc ở chỗ trống, nên không thể kết thúc bằng 有名な.",
+   "有名に": "有名に là dạng trạng ngữ và cần động từ như なる; câu nói các sản phẩm nổi tiếng, nên cần 有名です."
+  }
  },
  "ni-kakete-mo": {
   "t": "にかけては・にわたって: lĩnh vực và phạm vi",
-  "x": "\"N にわたって\" chỉ khoảng thời gian hay không gian rộng: \"三日間にわたって、会議が開かれました\" (Cuộc họp kéo dài suốt ba ngày). \"N にかけては\" nghĩa là 'nói về tài năng ở N': \"料理にかけては、彼女が一番です\" (Về nấu ăn, cô ấy giỏi nhất)."
+  "x": "\"N にわたって\" cho thấy phạm vi rộng về thời gian hoặc không gian, thường đi với số: \"三日間にわたって、会議が開かれました\" (Cuộc họp được tổ chức suốt ba ngày). \"N にかけては\" nghĩa là 'về tài năng trong N' và theo sau là lời khen: \"料理にかけては、母は誰にも負けない\" (Về nấu ăn, mẹ tôi không thua ai). Cách dùng thứ ba, \"AからBにかけて\", cho khoảng thời gian hoặc khu vực lỏng: \"今夜から明日の朝にかけて\" (từ tối nay đến sáng mai). Đừng nhầm lẫn: にわたって cần phạm vi rộng, còn にかけては cần năng lực. Đừng dùng にかけては cho khoảng thời gian.",
+  "mw": [
+   "にかけて đơn lẻ cho khoảng 'từ A đến B' lỏng; với khoảng chính xác như 'suốt ba ngày' hãy dùng にわたって.",
+   "にわたって chỉ phạm vi thời gian hoặc không gian, không phải tài năng; để nói 'về nấu ăn' bạn cần にかけては.",
+   "Với から ... にかけて điểm cuối mơ hồ như dự báo thời tiết; にわたって hợp với toàn bộ phạm vi rộng, không phải 'từ tối nay đến sáng' kéo dài."
+  ],
+  "ow": {
+   "ことにしては": "ことにしては nghĩa là 'so với' hoặc 'xét rằng' và so sánh với một tiêu chuẩn; nó không nói 'về chạy bộ', điều cần ことにかけて.",
+   "ことにとって": "にとって nghĩa là 'đối với ai đó' và cần một người; 走ることにとって vô nghĩa ở đây và không giới thiệu một tài năng.",
+   "ことにわたって": "にわたって chỉ phạm vi rộng về thời gian hoặc không gian, không phải năng lực; 走ることにわたって không thể nghĩa 'về chạy bộ'.",
+   "したがっては": "したがって nghĩa là 'theo đúng'; したがっては không phải mẫu, và nó không thể nối 料理の腕 với một lời khẳng định về tài năng.",
+   "ついて": "について nghĩa là 'về' một chủ đề; 半年について sẽ nghĩa là 'về nửa năm' và không cho 'suốt nửa năm', điều cần にわたって.",
+   "つれては": "につれて nghĩa là 'khi một việc thay đổi'; つれては không phải mẫu và không chỉ tài năng, nên không thể thay かけては.",
+   "とって": "にとって nghĩa là 'đối với' ai đó; 半年にとって続けられた không có nghĩa, và nó không thể nghĩa 'suốt nửa năm'.",
+   "にかけては": "にかけては nói về tài năng trong một lĩnh vực; trong câu cuộc họp ta cần một khoảng thời gian, 'suốt ba ngày', điều cần にわたって.",
+   "にしては": "にしては nghĩa là 'xét ra' hoặc 'so với'; 三日間にしては ngụ ý độ dài bất ngờ, không phải cuộc họp kéo dài ba ngày.",
+   "にとって": "にとって nghĩa là 'đối với' một người, nên 三日間にとって vô nghĩa; khoảng thời gian cần にわたって.",
+   "にとっては": "にとっては nghĩa là 'đối với' một người; chiều dài mười ki-lô-mét của con sông cần dấu phạm vi, nên にわたって là đúng.",
+   "に対しては": "に対しては nghĩa là 'đối với' hoặc 'chống lại' một người hay vật; nó không mô tả phạm vi của con sông, điều cần にわたって.",
+   "わたっては": "わたっては không phải mẫu cho tài năng; にわたって chỉ phạm vi, và câu nấu ăn cần かけては.",
+   "対して": "に対して nghĩa là 'đối với' hoặc 'trái lại'; 半年に対して không nghĩa 'suốt nửa năm', điều cần にわたって.",
+   "関して": "に関して nghĩa là 'về'; 明日の朝に関して sẽ nói 'về sáng mai', không phải khoảng 'đến sáng mai'."
+  }
  },
  "bakari-ka": {
   "t": "ばかりか: không chỉ ... mà còn",
-  "x": "\"A ばかりか B\" thêm B mạnh hơn hoặc đáng ngạc nhiên hơn vào A: \"彼は英語ばかりか、中国語も話せます\" (Anh ấy không chỉ nói được tiếng Anh mà cả tiếng Trung). B thường đi với も hoặc さえ. Khá trang trọng; だけでなく là cách nói bình thường."
+  "x": "\"A ばかりか B\" thêm vào A một ý B mạnh hơn hoặc bất ngờ hơn: \"彼は英語ばかりか、中国語も話せます\" (Anh ấy không chỉ nói được tiếng Anh mà còn nói được tiếng Trung). A là danh từ hoặc mệnh đề thể thường, còn B thường đi với \"も\", \"さえ\" hoặc \"まで\", như \"財布を落としたばかりか、携帯電話まで壊した\" (Tôi không chỉ làm rơi ví mà còn làm hỏng cả điện thoại). Mẫu này khá trang trọng, chủ yếu dùng trong văn viết; \"だけでなく\" là cách nói thường ngày. Đừng nhầm với \"ばかりに\", chỉ lý do xấu, 'chỉ vì'. B phải là ý nặng hơn.",
+  "mw": [
+   "\"ばかりに\" chỉ nguyên nhân tiêu cực, 'chỉ vì A mà B hỏng', nên không thể mang nghĩa 'không chỉ A mà còn B'; hãy dùng \"ばかりか\".",
+   "Thiếu \"か\" ở cuối thì \"ばかり\" nghĩa là 'vừa' hoặc 'khoảng' và mất nghĩa 'không chỉ'; cần dùng đủ \"ばかりか\" để thêm ý.",
+   "\"しか\" phải đi với phủ định và nghĩa là 'chỉ'; nó không thể thay \"だけ\" trong \"だけでなく\", vì mẫu này cần \"だけ\" ngay trước \"でなく\"."
+  ],
+  "ow": {
+   "くせに": "\"くせに\" là 'mặc dù' mang tính trách móc (phàn nàn về A), nên không thể thêm ý như 'không chỉ tiếng Anh mà còn tiếng Trung' trong các câu này.",
+   "しか": "\"しか\" cần kết thúc phủ định và nghĩa là 'không gì ngoài'; trong câu \"だけでなく\" nó không tạo được khung 'không chỉ', và các mệnh đề khác không có phủ định.",
+   "たびに": "\"たびに\" nghĩa là 'mỗi khi', nối một sự việc với kết quả lặp lại; các câu điền chỗ trống thêm một sự thật thứ hai, nên từ chỉ sự lặp lại không phù hợp.",
+   "ところで": "\"ところで\" nghĩa là 'nhân tiện' hoặc 'dù có', đổi chủ đề hoặc nhượng bộ, chứ không thêm mục thứ hai như 'cũng tiếng Trung'.",
+   "ばかりに": "\"ばかりに\" nghĩa là 'chỉ vì A mà có kết quả xấu B', là quan hệ nhân quả; các câu điền chỗ trống liệt kê hai sự thật, nên cần \"ばかりか\".",
+   "ばかりの": "\"ばかりの\" là bổ ngữ danh từ nghĩa là 'chỉ' hoặc 'vừa mới'; chỗ trống phải nối hai mệnh đề trước \"も\" phía sau, điều mà \"の\" bổ nghĩa không làm được.",
+   "ばかりも": "\"ばかりも\" không phải mẫu cố định ở đây; trợ từ \"も\" đã có sau dấu phẩy, và \"ばかりか\" là cụm cố định cho 'không chỉ'.",
+   "ばかりを": "\"ばかりを\" đánh dấu 'chỉ' trên tân ngữ ('chỉ làm X'), nên không thể nối sự thật thứ nhất với sự thật thứ hai mạnh hơn trong các câu này.",
+   "ほど": "\"ほど\" nghĩa là 'đến mức' hoặc 'bằng', so sánh mức độ, nên không cho nghĩa 'không chỉ A mà còn B' trước \"でなく\".",
+   "まま": "\"まま\" nghĩa là 'nguyên như vậy' hoặc 'giữ nguyên trạng thái'; nó miêu tả tình trạng không đổi, nên không hợp với khung 'không chỉ cũ'.",
+   "ように": "\"ように\" nghĩa là 'để' hoặc 'như là', nêu mục đích hoặc sự giống nhau, chứ không thêm ý như 'đắt mà còn nặng'.",
+   "より": "\"より\" nghĩa là 'hơn' trong so sánh; câu thêm đặc điểm thứ hai (cả điện thoại), không phải so sánh, nên \"より\" không phù hợp."
+  }
  },
  "ue-ni": {
   "t": "うえに: hơn nữa, thêm vào đó",
-  "x": "\"A うえに B\" thêm B cùng loại (tốt+tốt hoặc xấu+xấu) vào A: \"この店は安いうえに、おいしいです\" (Quán này vừa rẻ lại vừa ngon). Gắn vào dạng thường; danh từ thêm の, tính từ な thêm な."
+  "x": "\"A うえに B\" thêm B cùng loại (tốt+tốt hay xấu+xấu) vào A: \"この店は安いうえに、おいしいです\" (Quán này rẻ mà còn ngon). Gắn nó vào thể thường; danh từ nhận \"の\" (\"寝不足のうえに\" đã thiếu ngủ lại còn) và tính từ đuôi na nhận \"な\" (\"静かなうえに\" yên tĩnh mà còn). B thường có \"も\". Trộn tốt với xấu nghe lạ, nên dùng \"が\" hay \"のに\". Đừng nhầm với \"うえで\", nghĩa là 'sau khi làm' hay 'khi làm', không phải 'hơn nữa'.",
+  "mw": [
+   "\"うえで\" nghĩa là 'sau khi làm' hay 'trong quá trình', nên không thêm được đặc điểm thứ hai; với 'rẻ mà còn ngon' dùng \"うえに\".",
+   "\"うえに\" nối hai điểm cùng hướng; ghép một điểm tốt với một điểm xấu (\"頭がいい\" và \"性格が悪い\") nghe không tự nhiên, nên dùng \"が\" hay \"のに\" để đối chiếu.",
+   "Tính từ đuôi na cần \"な\" và danh từ cần \"の\" trước \"うえに\"; \"静かうえに\" bỏ liên kết và sai ngữ pháp."
+  ],
+  "ow": {
+   "うえで": "\"うえで\" nghĩa là 'sau khi làm' hay 'trong quá trình làm'; các câu ở đây thêm một sự thật thứ hai, như 'phần ăn cũng nhiều', nên không hợp.",
+   "うちに": "\"うちに\" nghĩa là 'trong khi' hay 'trước khi trạng thái thay đổi'; nó miêu tả khoảng thời gian, không phải điểm thêm như 'lại còn gió' hay 'lại còn chắc chắn'.",
+   "たびに": "\"たびに\" nghĩa là 'mỗi lần'; các câu điền chỗ trống nêu hai đặc điểm cùng lúc, không phải sự việc lặp lại, nên \"たびに\" cho nghĩa sai.",
+   "ところで": "\"ところで\" nghĩa là 'nhân tiện' hay 'dù có'; nó chuyển chủ đề, nên không thêm được đặc điểm thứ hai như 'phần ăn cũng nhiều'.",
+   "とたんに": "\"とたんに\" nghĩa là 'ngay khoảnh khắc việc gì xảy ra' và cần động từ quá khứ; nó không thêm được đặc điểm thứ hai như 'khó theo dõi' vào một lời giải thích dài.",
+   "ばかりに": "\"ばかりに\" nghĩa là 'chỉ vì A, kết quả xấu'; nó diễn đạt nguyên nhân, còn các câu ở đây chỉ chồng điểm thứ hai lên điểm thứ nhất.",
+   "までに": "\"までに\" nghĩa là 'trước hạn chót' và theo sau thời gian hay hành động; nó không nối được hai miêu tả như 'nhẹ và chắc' trong các câu này.",
+   "ものの": "\"ものの\" nghĩa là 'tuy A, vẫn B', một sự nhượng bộ; câu về việc lạc đường và bị ướt mưa là sự chồng chất những điều xấu, không phải sự đối lập."
+  }
  },
  "ue-de": {
   "t": "うえで: khi, sau khi",
-  "x": "\"V-る/Nの うえで\" nghĩa là 'trong quá trình làm': \"契約するうえで、注意が必要です\" (Cần chú ý khi ký hợp đồng). \"V-たうえで\" nghĩa là 'sau khi làm và dựa trên đó': \"よく相談したうえで、決めます\" (Tôi sẽ quyết định sau khi bàn bạc kỹ)."
+  "x": "\"V-る/Nの うえで\" nghĩa là 'trong quá trình làm': \"契約するうえで、注意が必要です\" (Cần cẩn thận khi ký hợp đồng), thường theo sau là từ như 'quan trọng' hay 'cần thiết'. \"V-た うえで\" nghĩa là 'sau khi làm và dựa trên đó': \"よく相談したうえで、決めます\" (Tôi sẽ quyết định sau khi bàn bạc kỹ), và vế chính là bước tiếp theo. Nghĩa 'sau khi' cần thể quá khứ \"た\": \"相談するうえで\" sẽ đổi nghĩa. Đừng nhầm với \"うえに\" ('hơn nữa'), vốn thêm một điểm.",
+  "mw": [
+   "\"うえに\" nghĩa là 'hơn nữa', thêm điểm thứ hai; sau \"考えた\" nghĩa 'sau khi suy nghĩ' cần \"うえで\", không phải \"うえに\".",
+   "Với 'sau khi bàn bạc', động từ phải ở thể quá khứ \"相談した\" trước \"うえで\"; thể từ điển \"相談する\" nghĩa là 'trong quá trình', làm đổi nghĩa.",
+   "Nghĩa 'trong khi làm' nhận thể từ điển, không phải \"〜ている\"; \"生活しているうえで\" không tự nhiên, nên dùng \"生活するうえで\"."
+  ],
+  "ow": {
+   "あまり": "\"あまり\" nghĩa là 'quá nhiều' hay 'không mấy'; nó không nối \"相談した\" với quyết định theo nghĩa 'sau khi bàn bạc', nên trình tự ở đây bị mất.",
+   "うえに": "\"うえに\" nghĩa là 'hơn nữa'; các câu diễn đạt 'khi làm' hay 'sau khi làm' điều gì, không phải một sự thật thêm vào, nên \"うえに\" cho nghĩa sai.",
+   "うちに": "\"うちに\" nghĩa là 'trong khi' hay 'trước khi nó thay đổi'; sau \"相談した\" nó không nói được 'sau khi bàn bạc', và cũng không hợp với 'khi sống ở Nhật'.",
+   "くせに": "\"くせに\" là 'mặc dù' mang ý trách móc; các câu ở đây là phát biểu trung tính về một quy trình hay điều kiện, không có lời phàn nàn.",
+   "ところが": "\"ところが\" nghĩa là 'tuy nhiên' hay 'nhưng bất ngờ', và mở đầu một sự đối lập; các câu điền chỗ trống diễn đạt một quy trình, nên không theo sau động từ được.",
+   "ばかりか": "\"ばかりか\" nghĩa là 'không những A mà còn B'; câu về sống ở Nhật không thêm điểm thứ hai, nên cho nghĩa sai.",
+   "ばかりに": "\"ばかりに\" nghĩa là 'chỉ vì A, kết quả xấu'; các câu là quy trình hay điều kiện trung tính, không phải nguyên nhân đáng tiếc.",
+   "まで": "\"まで\" nghĩa là 'cho đến' hay 'thậm chí'; nó không diễn đạt 'khi làm' trong \"留学生活を送る\" hay 'sau khi làm' trong các câu khác.",
+   "ものの": "\"ものの\" nghĩa là 'tuy A, vẫn B'; các câu ở đây không đối lập hai ý, chúng nối một hành động với điều theo sau hoặc điều cần thiết."
+  }
  },
  "hanmen": {
   "t": "反面・一方で: mặt khác",
-  "x": "\"A 反面/一方で B\" nêu hai mặt của cùng một sự việc: \"便利な反面、危険もあります\" (Tiện lợi nhưng cũng có nguy hiểm). A và B là mặt tốt và mặt xấu của cùng một chủ thể. 一方で cũng có thể nêu hai sự việc riêng biệt."
+  "x": "\"A 反面 B\" cho thấy hai mặt đối lập của cùng một sự việc, và B thường là mặt bất ngờ hoặc tiêu cực. Đặt sau mệnh đề thể thường; tính từ đuôi na dùng \"な\" còn danh từ dùng \"である\": \"便利な反面、家賃が高いです\" (Tiện lợi nhưng tiền thuê nhà lại cao). \"一方で\" tương tự nhưng còn có thể đối chiếu hai chủ thể riêng biệt: \"兄は勉強が得意な一方で、運動は苦手だ\" (Anh tôi học giỏi nhưng chơi thể thao kém). Người học hay dùng cho những đối chiếu không liên quan, hoặc để cả hai mặt đều tốt. Khác với 'nhưng' đầu câu, nó nằm trong một câu duy nhất. Đừng nhầm \"反面\" với \"方面\" (phương hướng).",
+  "mw": [
+   "Thiếu \"な\" thì tính từ đuôi na không nối được với \"反面\"; hãy viết \"便利な反面\", vì chỉ 便利 thì không gắn được vào nó.",
+   "\"反面\" cần hai mặt của cùng một chủ thể; hai sự việc không liên quan về hôm nay và ngày mai nên nối bằng cách đối chiếu đơn giản như \"ですが\".",
+   "Nếu cả hai vế đều tích cực thì không có sự đối lập, nên \"反面\" nghe sai; B phải là mặt đối nghịch, chẳng hạn mặt trái của một điểm tốt."
+  ],
+  "ow": {
+   "きり": "\"きり\" nghĩa là 'chỉ vậy rồi không còn gì sau đó' (như trong 会ったきり), nên không thể nối mặt tốt và mặt xấu trong \"便利な___、家賃が高い\".",
+   "ごと": "\"ごと\" nghĩa là 'cùng với' (như trong 皮ごと), là hậu tố danh từ; nó không thể nối hai mệnh đề đối lập như 'vui nhưng cũng khó' ở đây.",
+   "なって": "\"なって\" là thể te sẽ tiếp tục nối các mệnh đề, nhưng \"反面\" đã nối hai mặt rồi, nên câu về cái đèn cần dạng thường \"なる\" trước \"ことがある\".",
+   "なれ": "\"なれ\" là thân điều kiện hoặc mệnh lệnh và không thể đứng trước \"ことがある\" trong câu về cái đèn; mẫu cần thể từ điển \"なる\".",
+   "なろう": "\"なろう\" là thể ý chí ('hãy trở thành'), không hợp với \"熱く___ことがある\", nơi cần thể từ điển \"なる\".",
+   "ばかり": "\"ばかり\" nghĩa là 'chỉ' hoặc 'vừa', nên không diễn đạt được 'tiện lợi nhưng tiền thuê cao'; nó không đối chiếu hai mặt của thị trấn hay công việc.",
+   "一度に": "\"一度に\" nghĩa là 'cùng một lúc', không liên quan gì đến việc đối chiếu học tập và thể thao của người anh; ở đây cần \"一方で\".",
+   "一気に": "\"一気に\" nghĩa là 'một hơi', là trạng từ chỉ cách thức; nó không thể nối hai mệnh đề đối lập về năng lực của người anh.",
+   "一緒に": "\"一緒に\" nghĩa là 'cùng nhau'; trong câu về người anh nó không tạo ra sự đối lập giữa học tập và thể thao, nên không phù hợp.",
+   "場面": "\"場面\" nghĩa là 'cảnh' hoặc 'tình huống'; nó trông giống \"反面\" nhưng \"自由な場面、寂しい\" vô nghĩa và không có nghĩa 'nhưng cũng'.",
+   "方面": "\"方面\" nghĩa là 'hướng' hoặc 'khu vực'; nó đọc giống \"反面\" nhưng không thể diễn tả hai mặt, nên 'tự do nhưng cô đơn' sai khi dùng nó.",
+   "正面": "\"正面\" nghĩa là 'phía trước' (mặt trước của tòa nhà); nó chung một chữ Hán với \"反面\" nhưng không thể đối chiếu tự do và cô đơn.",
+   "漏れたくない": "\"漏れたくない\" sẽ nói rằng thông tin không 'muốn' bị rò rỉ, điều này kỳ lạ với một sự vật; câu nêu một rủi ro, nên \"漏れやすい\" mới phù hợp.",
+   "漏れない": "\"漏れない\" nói rằng thông tin không bị rò rỉ, sẽ không có mặt trái nào, nên mâu thuẫn với sự đối lập sau \"便利な反面\".",
+   "漏れられる": "\"漏れられる\" không phải tiếng Nhật tự nhiên; 漏れる là nội động từ và không có dạng khả năng như vậy, nên không thể nghĩa 'dễ rò rỉ' trước \"ので\"."
+  }
  },
  "kawari-ni": {
   "t": "かわりに: thay vì, đổi lại",
-  "x": "\"N のかわりに\" nghĩa là 'thay cho N': \"肉のかわりに、豆腐を使います\" (Tôi dùng đậu phụ thay cho thịt). \"V-るかわりに\" nghĩa là 'đổi lại': \"手伝ってもらうかわりに、昼ご飯をおごります\" (Đổi lại việc được giúp, tôi sẽ mời bữa trưa)."
+  "x": "\"かわりに\" có hai cách dùng. Sau danh từ với \"の\" nghĩa là 'thay vì': \"肉のかわりに、豆腐を使います\" (Tôi dùng đậu phụ thay cho thịt). Sau động từ thể thường nghĩa là 'đổi lại' hoặc 'vừa làm X vừa Y': \"手伝ってもらうかわりに、昼ご飯をおごります\" (Đổi lại việc anh giúp, tôi sẽ mời bữa trưa). Cũng có thể thay một người: \"母のかわりに\" (thay mẹ tôi). Người học hay bỏ \"の\" trước danh từ hoặc thêm vào sau động từ. Đừng lẫn với \"ばかりに\" (chỉ vì) hoặc \"くせに\" (mặc dù).",
+  "mw": [
+   "Với danh từ, \"の\" là bắt buộc trước \"かわりに\"; \"肉かわりに\" chưa hoàn chỉnh, nên viết \"肉のかわりに\".",
+   "Sau động từ, \"かわりに\" gắn trực tiếp vào thể thường không có \"の\"; \"もらうのかわりに\" là phần thêm hay gặp nhưng sai.",
+   "Trợ từ sau \"かわり\" là \"に\", không phải \"で\"; \"のかわりで\" không tạo thành cụm 'thay vì', nên giữ \"のかわりに\"."
+  ],
+  "ow": {
+   "くせに": "\"くせに\" nghĩa là 'mặc dù' với giọng chỉ trích, nên không thể nói 'đổi lại sự giúp đỡ' hay 'thay vì thịt' trong các câu này.",
+   "した後": "\"した後\" nghĩa là 'sau khi làm', không cho nghĩa 'thay vì đi ăn ngoài'; mệnh đề trước \"ことにした\" cần thể thường \"する\".",
+   "して": "\"して\" là thể te và không thể đứng trước \"ことにした\"; để nói 'quyết định nấu ăn' cần thể từ điển \"する\" sau \"かわりに\".",
+   "しろ": "\"しろ\" là mệnh lệnh thô lỗ 'làm đi!', và không thể đứng trước \"ことにした\"; câu này thuật lại một quyết định, nên cần \"する\".",
+   "とたんに": "\"とたんに\" nghĩa là 'ngay khi', mô tả một sự việc đột ngột sau việc khác, nên không nghĩa 'đổi lại các buổi học tiếng Anh'.",
+   "ばかりに": "\"ばかりに\" nghĩa là 'chỉ vì' và nêu lý do xấu; nó không nghĩa 'thay vì' hay 'đổi lại', nên sai trong mọi câu điền chỗ trống này.",
+   "ほどに": "\"ほどに\" diễn tả mức độ, 'đến mức mà'; nó không thể thay thế một người hay vật, nên 'thay vì thịt hay xe' không được truyền đạt.",
+   "行きます": "\"行きます\" là thì hiện tại, nhưng câu nói 昨日 (hôm qua), nên cần thể quá khứ \"行きました\"; hiện tại ở đây không khớp thời gian.",
+   "行く": "\"行く\" là hiện tại thường, và câu nói 'Hôm qua tôi đã đi'; với 昨日 phải dùng thể quá khứ \"行きました\", nên không phù hợp.",
+   "行って": "\"行って\" là thể te để câu dở dang, nên câu về buổi học hôm qua không thể kết thúc bằng nó; cần \"行きました\"."
+  }
  },
  "nimo-kakawarazu": {
   "t": "にもかかわらず: mặc dù",
-  "x": "\"A にもかかわらず B\" nói B xảy ra bất chấp A, một cách trang trọng: \"雨にもかかわらず、大勢の人が集まりました\" (Dù trời mưa, rất nhiều người đã tụ họp). Đứng trước là dạng thường; danh từ và tính từ な không thêm だ. B là sự thật, không phải lời yêu cầu."
+  "x": "\"A にもかかわらず B\" nói B xảy ra bất chấp A, giọng trang trọng: \"雨にもかかわらず、大勢の人が集まりました\" (Bất chấp trời mưa, rất đông người đã tụ họp). Động từ và tính từ đuôi い dùng thể thường; danh từ và tính từ đuôi na bỏ \"だ\" và \"な\": \"病気にもかかわらず\" (dù đang ốm). B nêu một sự thật nên yêu cầu hay mệnh lệnh không tự nhiên. Mạnh hơn \"のに\" và hay gặp trong văn viết. Người học hay nhầm với \"のせいで\" (đổ lỗi) và \"のおかげで\" (nhờ), vốn chỉ nguyên nhân chứ không phải đối lập. Cũng đừng nói \"雨だにもかかわらず\".",
+  "mw": [
+   "Với danh từ, gắn \"にもかかわらず\" trực tiếp; \"雨だ\" có \"だ\" là sai vì danh từ bỏ \"だ\" trước mẫu câu này.",
+   "Danh từ như 病気 không có \"な\" trước \"にもかかわらず\"; \"病気な\" là sai, nên viết \"病気にもかかわらず\" hoặc \"病気であるにもかかわらず\".",
+   "Vế sau phải là sự thật hay kết quả, không phải lời nhờ; \"手伝ってください\" không tự nhiên, nên dùng câu quá khứ như \"手伝ってくれました\"."
+  ],
+  "ow": {
+   "おかげで": "\"おかげで\" nêu nguyên nhân tốt, 'nhờ', nên không thể có nghĩa 'bất chấp'; \"忙しいおかげで手伝ってくれた\" vô lý trong các câu này.",
+   "からには": "\"からには\" nghĩa là 'một khi' và dẫn đến nghĩa vụ; không có nghĩa 'dù đã cố gắng nhưng không có kết quả'.",
+   "せいで": "\"せいで\" nêu nguyên nhân xấu, 'vì'; sau \"忙しい\" nó sẽ nói việc bận rộn khiến anh ấy giúp, trái hẳn với 'bất chấp'.",
+   "ために": "\"ために\" nghĩa là 'vì' hay 'bởi vì'; nó nêu mục đích hay lý do, không phải sự đối lập 'dù đang bận' mà câu này cần.",
+   "におうじて": "\"におうじて\" nghĩa là 'tùy theo' hay 'đáp lại'; không thể diễn tả việc anh ấy lại đến muộn dù đã bị nhắc nhiều lần.",
+   "にしたがって": "\"にしたがって\" nghĩa là 'khi' (cùng thay đổi) hay 'theo'; không tạo ra sự đối lập cần cho 'bất chấp lời cảnh báo' hay 'ngày thường mà đông'.",
+   "につれて": "\"につれて\" nghĩa là 'khi X thay đổi thì Y thay đổi'; nó miêu tả sự thay đổi song song, không phải kết quả bất ngờ sau 'ngày thường' hay 'nỗ lực'.",
+   "にとって": "\"にとって\" nghĩa là 'đối với' hay 'từ quan điểm của'; 平日にとって遊園地は混んでいた là vô nghĩa, nên không cho nghĩa 'bất chấp' ở đây.",
+   "によって": "\"によって\" nghĩa là 'bởi' hay 'tùy theo', chỉ phương tiện và tác nhân; 雨によって人が集まった là vô lý và mất nghĩa 'bất chấp trời mưa'.",
+   "のおかげで": "\"のおかげで\" nghĩa là 'nhờ'; 雨のおかげで人が集まった sẽ coi mưa là nguyên nhân tốt, trái với 'bất chấp trời mưa'.",
+   "のせいで": "\"のせいで\" đổ lỗi, 'vì mưa', nên việc người ta tụ họp vì mưa hay vì bệnh là vô lý; nó thiếu nghĩa 'bất chấp'."
+  }
  },
  "kuse-ni": {
   "t": "くせに: thế mà (chê trách)",
-  "x": "\"A くせに B\" chê trách ai đó vì B trái với điều A khiến ta mong đợi: \"知っているくせに、教えてくれません\" (Biết rõ thế mà không chịu nói cho tôi). Mang sắc thái trách móc hoặc khinh thường, nên không dùng tùy tiện cho người đáng kính hay cho chính mình."
+  "x": "\"A くせに B\" chỉ trích ai đó vì B mâu thuẫn với điều A khiến ta mong đợi: \"知っているくせに、教えてくれません\" (Biết rõ mà không chịu chỉ cho tôi). Dùng thể thường của động từ và tính từ đuôi い, \"な\" sau tính từ đuôi な (\"元気なくせに\"), và \"の\" sau danh từ (\"子どものくせに\"). Cả hai mệnh đề cùng một chủ ngữ, giọng điệu là trách móc hoặc khinh miệt, nên tránh dùng cho người đáng kính hay cho bản thân. Một cách thay trung tính là \"のに\" ('mặc dù'): \"高いのに、おいしくない\". Người học hay quên の hoặc な.",
+  "mw": [
+   "Danh từ cần の trước くせに, nên 'đứa trẻ' phải là 子どものくせに, không phải 子どもくせに.",
+   "Tính từ đuôi な cần な trước くせに: 元気なくせに là đúng, còn 元気くせに trơn thì không.",
+   "くせに mang tính khinh miệt, nên sai khi nói về thầy giáo đáng kính; なのに trung tính là lựa chọn an toàn."
+  ],
+  "ow": {
+   "うえで": "うえで nghĩa là 'trong quá trình' hoặc 'sau khi làm'; nó không thể diễn tả sự chỉ trích về một mâu thuẫn như biết đáp án mà vẫn im lặng.",
+   "うちに": "うちに nghĩa là 'trong khi một trạng thái còn kéo dài', nên 'khi còn là trẻ con' hay 'khi có tiền' không cho sự đối lập mang tính trách móc cần ở đây.",
+   "ごとに": "ごとに nghĩa là 'mỗi lần' hoặc 'mỗi', nên nó không thể nối 'có tiền' với 'keo kiệt' như sự chỉ trích một mâu thuẫn.",
+   "たびに": "たびに nghĩa là 'mỗi khi', sẽ biến các câu này thành sự việc lặp đi lặp lại thay vì lời trách về một sự không nhất quán.",
+   "ところで": "ところで nghĩa là 'nhân tiện' hoặc 'dù có', nên sau 'biết đáp án' nó sẽ không diễn tả lời phàn nàn về hành vi bất ngờ.",
+   "ばかり": "ばかり nghĩa là 'chỉ' hoặc 'vừa', nên nó không thể nối 'anh ấy không bao giờ dọn dẹp' với 'than phiền về người khác' như một lời chỉ trích.",
+   "ばかりに": "ばかりに nghĩa là 'chỉ vì', đổ lỗi kết quả xấu cho một nguyên nhân, không phải mắng ai về sự mâu thuẫn như 'trẻ con mà nói lớn'.",
+   "ほど": "ほど nghĩa là 'đến mức', nên nó sẽ so sánh mức độ ('tệ như') thay vì chỉ trích một mâu thuẫn trong các câu này.",
+   "まえに": "まえに nghĩa là 'trước khi làm', nên nó cho thứ tự thời gian và không thể diễn tả sự trách móc rằng bạn muốn đi mà không chịu nói ra."
+  }
  },
  "monono": {
   "t": "ものの・とはいえ: tuy nhiên",
-  "x": "\"A ものの B\" thừa nhận A nhưng B đi theo hướng ngược lại: \"頭では分かっているものの、行動できません\" (Tôi hiểu trong đầu nhưng không hành động được). Sắc thái trang trọng, hợp văn viết. \"とはいえ\" dùng tương tự: \"春とはいえ、まだ寒い\"."
+  "x": "\"A ものの B\" thừa nhận A nhưng nói B đi theo hướng ngược lại: \"頭では分かっているものの、行動できません\" (Tôi hiểu trong đầu nhưng không thể hành động). Nó theo sau động từ hoặc tính từ thể thường và nghe trang trọng, chủ yếu trong văn viết. \"とはいえ\" cho sự nhượng bộ tương tự sau danh từ hoặc mệnh đề: \"春とはいえ、まだ寒い\" (Tuy là mùa xuân nhưng vẫn còn lạnh). B là kết quả bất ngờ hoặc tiêu cực, không phải hệ quả tự nhiên của A. Lỗi hay gặp là bỏ \"と\" (\"春はいえ\") hoặc \"の\" cuối, và đặt kết quả phù hợp sau nó.",
+  "mw": [
+   "Cụm cố định là とはいえ với trợ từ と; 春はいえ không phải tiếng Nhật đúng ngữ pháp.",
+   "Liên từ là ものの đầy đủ; kết thúc bằng もの sau 言った làm câu chưa hoàn chỉnh.",
+   "ものの cần B đối lập với A; một kết quả phù hợp với A, như lái xe hằng ngày sau khi mua xe, phá vỡ mẫu này."
+  ],
+  "ow": {
+   "いい": "いい là tính từ thường 'tốt'; nó không thể hoàn chỉnh とは để tạo とはいえ nhượng bộ trong 'dù có rẻ'.",
+   "いう": "いう là thể từ điển của 'nói'; sự nhượng bộ ở đây cần dạng cố định いえ, nên とはいう làm câu không tự nhiên.",
+   "いった": "いった là quá khứ của 'nói' ('đã nói'), nhưng sự nhượng bộ とはいえ cần いえ, và thì quá khứ không hợp với 'dù rẻ'.",
+   "うえで": "うえで nghĩa là 'trong quá trình' hoặc 'sau khi làm', nên không thể thừa nhận một điểm rồi đối lập nó, như 'biết mà không hành động được'.",
+   "おかげで": "おかげで nghĩa là 'nhờ' và đưa ra nguyên nhân tích cực, nhưng 'tôi đã mua' và 'chưa bao giờ dùng' là đối lập, không phải nhân quả.",
+   "ことで": "ことで nghĩa là 'bằng cách làm' hoặc 'vì', gợi ra lý do và không diễn tả được sự đối lập giữa có bằng lái và không bao giờ lái.",
+   "では": "では nghĩa là 'ở' hoặc 'về' trong các dạng phủ định hay đối lập; 春では không tạo thành cụm nhượng bộ 'tuy là mùa xuân'.",
+   "とおりに": "とおりに nghĩa là 'đúng như', nên sau 'nói là sẽ nhận' nó sẽ nói 'đúng như đã nói', không phải sự nhượng bộ rằng thiếu tự tin.",
+   "ところの": "ところの là từ nối mệnh đề quan hệ cứng nhắc cho danh từ theo sau, nên không thể nối 'nói là sẽ nhận' với 'tôi không tự tin'.",
+   "とたん": "とたん nghĩa là 'ngay khi', cho thứ tự tức thì, không hợp với sự đối lập về việc hứa mà thiếu tự tin.",
+   "には": "には đánh dấu mục tiêu hoặc một người trong đối lập; 春には sẽ nghĩa là 'vào mùa xuân', không cho 'tuy là mùa xuân' trước いえ.",
+   "へは": "へは đánh dấu phương hướng như chủ đề, nên 春へは sẽ nghĩa là 'hướng về mùa xuân' và không thể tạo cụm 'tuy là mùa xuân'.",
+   "ほど": "ほど nghĩa là 'đến mức', nên sau 'tôi biết về mặt lý thuyết' nó sẽ so sánh mức độ thay vì nhượng bộ một điểm.",
+   "ものだから": "ものだから đưa ra lý do, 'vì', nên nó sẽ biến việc có bằng lái thành nguyên nhân của việc không có cơ hội, phi logic ở đây.",
+   "ものなら": "ものなら là điều kiện nghĩa 'nếu có thể', không thể nêu một sự thật như 'tôi có bằng lái' rồi đối lập nó.",
+   "ように": "ように nghĩa là 'để' hoặc 'theo cách', và không thể nối 'tôi đã mua' với 'tôi chưa dùng' như một sự nhượng bộ."
+  }
  },
  "nagara-mo": {
   "t": "ながらも: tuy vẫn, mặc dù",
-  "x": "\"A ながらも B\" nghĩa là 'tuy A nhưng B': \"貧しいながらも、幸せに暮らしました\" (Dù nghèo, họ vẫn sống hạnh phúc). Theo sau thân từ động từ, tính từ い hoặc danh từ. Chủ ngữ của hai vế là một. Không phải ながら 'đồng thời'."
+  "x": "\"A ながらも B\" nghĩa là 'mặc dù A, B': \"貧しいながらも、幸せに暮らしました\" (Họ sống hạnh phúc dù nghèo). Nó gắn vào thân động từ, tính từ đuôi い hoặc danh từ: \"知りながらも\", \"狭いながらも\", \"子どもながらも\". Chủ ngữ giống nhau ở cả hai vế, và văn phong trang trọng, văn viết. Đừng nhầm với \"ながら\" đơn giản, nghĩa là 'vừa làm hai việc cùng lúc'. Người học hay bỏ \"も\" hoặc thêm trợ từ như \"を\". \"ながらに\" là một dạng khác, nghĩa là 'trong trạng thái'.",
+  "mw": [
+   "ながら một mình thường nghĩa là 'vừa làm'; để nghĩa 'mặc dù' hãy thêm も, như 貧しいながらも, cho rõ ràng.",
+   "Sau phần nhượng bộ câu cần một mệnh đề chính đầy đủ; cụm danh từ trơn với を làm câu dở dang.",
+   "Sau ながら trợ từ là も, không phải を; 子どもながらも giữ nghĩa 'mặc dù' và nối với phần ý kiến."
+  ],
+  "ow": {
+   "おかげで": "おかげで nghĩa là 'nhờ' và diễn tả nhân quả, nhưng 'nghèo' và 'sống hạnh phúc' là đối lập, không phải nguyên nhân.",
+   "が": "が là dấu chủ ngữ ở đây và không thể theo sau ながら để hoàn chỉnh 'dù người nhỏ bé, cô ấy rất khỏe'; đuôi cố định là ながらも.",
+   "がてら": "がてら nghĩa là 'nhân tiện trên đường đi', kết hợp hai mục đích, và không thể nghĩa 'mặc dù anh ấy nhận ra' trong mệnh đề về việc không chịu thừa nhận.",
+   "しだいで": "しだいで nghĩa là 'tùy thuộc vào', nên không thể nối 'nhận ra lỗi của mình' và 'không chịu thừa nhận' như một sự nhượng bộ.",
+   "つつある": "つつある nghĩa là 'đang trong quá trình', mô tả sự thay đổi dần dần và không thể diễn tả 'mặc dù' trong câu này.",
+   "ながらに": "ながらに nghĩa là 'trong trạng thái' (như trong 生まれながらに), nên không cho 'dù nghèo' hay 'đáng tiếc' trong các câu này.",
+   "の": "の là trợ từ sở hữu hoặc danh hóa; sau 体が小さいながら đuôi nhượng bộ cố định là も, nên の phá vỡ cấu trúc.",
+   "へ": "へ đánh dấu phương hướng, nên sau ながら nó vô nghĩa về mặt ngữ pháp trong 'dù người nhỏ bé, cô ấy rất khỏe'.",
+   "ほどに": "ほどに nghĩa là 'đến mức độ', nên sau 貧しい nó sẽ mô tả mức độ thay vì 'dù nghèo'.",
+   "や": "や nghĩa là 'và' để liệt kê danh từ, nên sau 子どもながら nó không thể tạo sự nhượng bộ; đuôi cố định là も.",
+   "わが家に": "に đánh dấu địa điểm hoặc đích đến, nhưng câu gọi nhà ta là 'nơi hạnh phúc' và cần danh từ trơn trước です.",
+   "わが家は": "わが家は thêm dấu chủ đề thứ hai trước です, nên câu '(đó là) ngôi nhà hạnh phúc' sẽ không tự nhiên ở đây.",
+   "わが家を": "を đánh dấu tân ngữ, nhưng ở đây không có động từ; câu là X là ngôi nhà hạnh phúc, nên を trước です sai.",
+   "を": "を đánh dấu tân ngữ trực tiếp, nhưng ở đây không có gì là tân ngữ; sau ながら chỉ trợ từ も cho 'dù người nhỏ bé'."
+  }
  },
  "tokoro-ga": {
   "t": "ところが: nhưng, thật bất ngờ",
-  "x": "\"ところが\" mở đầu câu mới có sự việc trái với điều dự đoán: \"早く着いた。ところが、店は閉まっていた\" (Tôi đến sớm. Nhưng cửa hàng đã đóng cửa). Nó thuật lại kết quả bất ngờ, không phải lời yêu cầu hay ý kiến. \"それなのに\" mang cảm xúc mạnh hơn."
+  "x": "\"ところが\" mở đầu một câu mới và thuật lại kết quả trái với điều bạn mong đợi: \"早く着いた。ところが、店は閉まっていた\" (Tôi đến sớm. Nhưng cửa hàng đã đóng cửa). Câu thứ hai là sự thật quá khứ mà bạn nhận ra hay biết được, nên không thể là lời nhờ, lời mời hay ý kiến. Người học hay dùng nó như 'nhưng' thông thường hoặc như từ chỉ nguyên nhân. \"それなのに\" (vậy mà) hoạt động giống vậy nhưng cảm xúc hơn: \"練習した。それなのに、失敗した\" (Tôi đã luyện tập, vậy mà vẫn thất bại).",
+  "mw": [
+   "ところが đưa ra một sự thật gây ngạc nhiên, không phải lời gợi ý; theo sau nó là miêu tả quá khứ, không phải lời mời như 入りましょう.",
+   "ところが mở đầu câu riêng sau dấu chấm và không dùng trong một vế với と思いますが; hãy nêu kỳ vọng trước, rồi đến điều bất ngờ.",
+   "したがって nghĩa là 'do đó' và báo hiệu kết quả logic, nên mâu thuẫn với một thất bại trái ngược với nỗ lực ở câu đầu."
+  ],
+  "ow": {
+   "したがって": "したがって nghĩa là 'do đó' và đánh dấu một kết luận logic, nhưng trong các câu này sự thật thứ hai mâu thuẫn với sự thật thứ nhất (đến sớm, cửa hàng đóng cửa), nên không hợp.",
+   "そこで": "そこで nghĩa là 'vậy nên, lúc đó' và mở đầu một hành động đáp lại; các câu điền chỗ trống nêu sự thật gây ngạc nhiên, không phải phản ứng, nên không hợp.",
+   "そのおかげで": "そのおかげで nghĩa là 'nhờ vậy' và nêu kết quả tốt; thất bại sau nhiều luyện tập là kết quả xấu, bất ngờ, nên không hợp ở đây.",
+   "そのため": "そのため nghĩa là 'vì lý do đó' và nối nguyên nhân với kết quả tự nhiên của nó, nhưng các câu này cho thấy kết quả trái với kỳ vọng, nên không hợp.",
+   "それで": "それで nghĩa là 'và vì vậy' và tiếp tục chuỗi nguyên nhân kết quả tự nhiên; ở đây câu thứ hai đảo ngược điều mong đợi, nên それで không hợp.",
+   "たとえば": "たとえば nghĩa là 'ví dụ' và mở đầu một ví dụ của câu trước; câu thứ hai ở đây là sự thật tương phản, không phải ví dụ, nên không hợp.",
+   "だから": "だから nghĩa là 'cho nên' và trình bày câu thứ hai như kết quả tự nhiên của câu thứ nhất; các câu này cho thấy sự đảo ngược gây ngạc nhiên, nên không hợp.",
+   "つまり": "つまり nghĩa là 'nói cách khác' và diễn đạt lại câu trước; câu thứ hai ở đây thêm một sự thật tương phản thay vì diễn đạt lại, nên không hợp."
+  }
  },
  "dake-atte": {
   "t": "だけあって・だけに: xứng đáng với",
-  "x": "\"A だけあって B\" nói B đúng như điều A khiến ta mong đợi: \"専門家だけあって、詳しいですね\" (Đúng là chuyên gia, anh biết rõ thật). A là địa vị hay nỗ lực, B là kết quả tốt. \"だけに\" còn có thể thêm áp lực."
+  "x": "\"A だけあって B\" nói rằng B đúng như điều người ta mong đợi từ địa vị, nỗ lực hoặc chất lượng của A, và hầu hết là lời khen: \"専門家だけあって、詳しいですね\" (Đúng là chuyên gia có khác, anh biết nhiều thật). A gắn vào danh từ hoặc động từ thể thường, và B nên là kết quả tốt. \"だけに\" nghĩa là 'chính vì', nên cũng có thể làm sâu thêm kết quả xấu: \"期待していただけに、がっかりした\" (Vì đã kỳ vọng nhiều nên tôi càng thất vọng). Đừng dùng \"だけあって\" cho kết quả bất ngờ; hãy dùng \"にもかかわらず\" thay vào.",
+  "mw": [
+   "だけあって cần kết quả phù hợp với địa vị hoặc nỗ lực của A; 新人 mà làm chậm là kết quả tiêu cực, không hợp với giọng khen của nó.",
+   "だけあって khen một kết quả tự nhiên và không thể đưa ra kết quả xấu không thể tránh như không mua được; hãy dùng だけに cho kiểu nhấn mạnh đó.",
+   "Dạng đúng là だけあって thông thường, với あって là thể te của ある; だけあるて không phải từ, nên hãy viết đúng."
+  ],
+  "ow": {
+   "うちに": "うちに nghĩa là 'trong khi (một trạng thái còn kéo dài)'; nó không thể nói kết quả phù hợp với địa vị hay nỗ lực, nên không hợp với câu như 専門家___詳しい hoặc 期待が大きかった___失望も大きかった.",
+   "くせに": "くせに nghĩa là 'mặc dù vậy mà' và chỉ trích mâu thuẫn; nó mang sự trách móc, trong khi các câu này khen một kết quả tự nhiên hoặc nêu nguyên nhân phù hợp, nên không phù hợp.",
+   "ところに": "ところに nghĩa là 'ngay khi một việc xảy ra' và mô tả thời điểm; nó không thể nối kỳ vọng cao với thất vọng lớn, nên không hợp với câu cuối.",
+   "どころか": "どころか nghĩa là 'đừng nói đến' và phủ định điều mong đợi; các câu này nói kết quả khớp với kỳ vọng, nên không phù hợp.",
+   "にもかかわらず": "にもかかわらず nghĩa là 'bất chấp' và chỉ sự đối lập; ở đây kết quả đúng như nguyên nhân dẫn đến, nên không phù hợp.",
+   "ばかりに": "ばかりに nghĩa là 'chỉ vì' và đưa ra lý do cho một kết quả đáng tiếc; các câu này có kết quả tốt phù hợp với địa vị, nên không phù hợp.",
+   "ままに": "ままに nghĩa là 'cứ như vậy, tùy ý' và mô tả việc làm theo điều gì mà không đổi; nó không thể diễn tả nguyên nhân và kết quả được mong đợi, nên không hợp với câu cuối.",
+   "ものの": "ものの nghĩa là 'tuy' và thừa nhận một sự thật trước khi đối lập; các câu ở đây cho thấy nguyên nhân và kết quả phù hợp không có đối lập, nên không phù hợp."
+  }
  },
  "okage-sei": {
   "t": "おかげで・せいで: nhờ, tại vì",
-  "x": "\"おかげで\" chỉ nguyên nhân tốt, \"せいで\" chỉ nguyên nhân xấu: \"薬のおかげで、すぐ治りました\" (Nhờ thuốc, tôi khỏi nhanh). \"寝坊したせいで、遅刻した\" (Vì ngủ quên nên tôi đến muộn). Kết quả đã xảy ra rồi. Dùng ために cho nguyên nhân trung tính."
+  "x": "\"おかげで\" nêu nguyên nhân tốt còn \"せいで\" nêu nguyên nhân xấu, và ở cả hai kết quả đã xảy ra rồi: \"薬のおかげで、すぐ治りました\" (Nhờ thuốc, tôi khỏi nhanh), \"寝坊したせいで、遅刻した\" (Vì ngủ quên nên tôi bị muộn). Với danh từ thêm の: \"大雪のせいで\"; với động từ dùng thể thường. Đánh giá của người nói rất quan trọng: cùng một sự việc có thể là \"おかげ\" hay \"せい\" tùy cảm nhận. Lý do trung tính dùng ために, và \"おかげ\" có thể nghe mỉa mai.",
+  "mw": [
+   "せいで đổ lỗi cho nguyên nhân xấu, nên nguyên nhân dễ chịu hay trung tính là sai sắc thái; với kết quả xấu như trượt kỳ thi, せいで hợp còn おかげで thì không.",
+   "おかげで bày tỏ lòng biết ơn về kết quả tốt, nên せいで (đổ lỗi) mâu thuẫn với việc đỗ kỳ thi; thầy giáo giúp đỡ thì cần おかげで.",
+   "Thái độ của người nói quyết định lựa chọn: kết quả mát mẻ dễ chịu nhờ mưa là một lợi ích, nên おかげで hợp còn せいで nghe tiêu cực kỳ lạ."
+  ],
+  "ow": {
+   "うちに": "うちに nghĩa là 'trong lúc (một trạng thái còn kéo dài)'; nó chỉ thời điểm, không phải nguyên nhân và kết quả, nên không thay được せいで trong câu về tiếng ồn công trường khiến bạn không ngủ được.",
+   "おかげで": "おかげで ghi công nguyên nhân tốt kèm lòng biết ơn, nhưng các câu như 寝坊した___遅れた và 大雪の___行けなかった nêu nguyên nhân xấu và kết quả xấu, nên không hợp.",
+   "かわりに": "かわりに nghĩa là 'thay vì, đổi lại' và chỉ sự thay thế, không phải nguyên nhân đằng sau một kết quả; không hợp với các câu về lời khuyên hay sự giúp đỡ dẫn đến sự nhẹ nhõm.",
+   "くせに": "くせに nghĩa là 'dù' và dùng để trách một sự mâu thuẫn; không câu nào ở đây chê trách ai, chúng chỉ nêu nguyên nhân và kết quả của nó, nên không hợp.",
+   "せいで": "せいで đổ lỗi cho nguyên nhân xấu, nhưng ở những câu mà lời khuyên hay sự giúp đỡ dẫn đến kết quả tốt kèm lòng biết ơn thì nó nghe tiêu cực và không hợp; ở đó cần おかげで.",
+   "ばかりで": "ばかりで nghĩa là 'chỉ, toàn' (ví dụ 問題ばかりで) và không nối tiếng ồn với việc không ngủ được, nên không hợp với câu về tiếng ồn công trường.",
+   "ものの": "ものの nghĩa là 'tuy' và diễn tả sự tương phản; mọi câu ở đây đều là nguyên nhân dẫn đến kết quả tương ứng, nên không hợp."
+  }
  },
  "kara-koso": {
   "t": "からこそ: chính vì",
-  "x": "\"A からこそ B\" nhấn mạnh rằng chính A, chứ không gì khác, là lý do thật sự của B: \"努力したからこそ、成功しました\" (Chính vì đã nỗ lực nên tôi mới thành công). Dùng cho lý do mà người nói chắc chắn, thường là điều tích cực."
+  "x": "\"A からこそ B\" nhấn mạnh rằng A, và không gì khác, là lý do thật sự của B, thường là lý do người nói chắc chắn và hay mang tính tích cực: \"努力したからこそ、成功しました\" (Chính vì đã nỗ lực nên tôi mới thành công). Gắn vào thể thường; danh từ và tính từ đuôi na dùng \"だからこそ\", như \"好きだからこそ\" (chính vì yêu em). Chỉ dùng cho lý do đáng nhấn mạnh; với nguyên nhân bình thường thì \"から\" hoặc \"ので\" là đủ. So sánh \"からには\" (một khi đã), dẫn đến nghĩa vụ, và \"ばかりに\", mang sự hối tiếc.",
+  "mw": [
+   "Danh từ và tính từ đuôi na cần \"だ\" phía trước: nói \"好きだからこそ\", không nói \"好きからこそ\".",
+   "Nó nhấn mạnh một lý do; với nguyên nhân bình thường, trung tính hãy dùng \"ので\" hoặc \"から\" thay vì \"からこそ\".",
+   "Dạng đầy đủ là \"からこそ\"; bỏ \"から\" và chỉ nói \"こそ\" sau động từ là sai."
+  ],
+  "ow": {
+   "からでは": "\"からでは\" không phải liên từ nghĩa là vì; nó không thể đưa ra lý do được nhấn mạnh trong \"信頼している___、この仕事を君に頼むんだ\".",
+   "からといって": "\"からといって\" nghĩa là chỉ vì, và cần đuôi phủ định như \"とは限らない\"; ở đây lý do là tích cực và chân thành.",
+   "からには": "\"からには\" nghĩa là một khi đã, và dẫn đến bổn phận hoặc quyết tâm; nó không nhấn mạnh lý do thật, như \"努力した___、成功しました\" cần.",
+   "くせに": "\"くせに\" quở trách một mâu thuẫn (mặc dù); nỗ lực dẫn đến thành công không phải mâu thuẫn, nên không phù hợp ở đây.",
+   "さえも": "\"さえも\" nghĩa là ngay cả và thêm một ví dụ cực đoan; nó không thể theo sau \"思うから\" để nhấn mạnh lý do phản đối.",
+   "しか": "\"しか\" nghĩa là chỉ và đòi vị ngữ phủ định; \"反対するのです\" ở dạng khẳng định, nên sai trong câu này.",
+   "だけあって": "\"だけあって\" nghĩa là xứng đáng với, khen một kết quả khớp với kỳ vọng; nó không nhấn mạnh rằng \"好き\" là lý do duy nhất của sự nghiêm khắc.",
+   "ところで": "\"ところで\" nghĩa là dù có hoặc nhân tiện; nó không thể nối \"苦しい時期があった\" làm lý do để hiểu hạnh phúc.",
+   "どころか": "\"どころか\" nghĩa là chẳng hề, phủ định mệnh đề đầu; \"信頼している\" được hiểu là lý do thật, không bị phủ định.",
+   "にもかかわらず": "\"にもかかわらず\" nghĩa là bất chấp; thích ai đó là lý do để nói nghiêm khắc, không phải đối lập, nên nó đảo ngược nghĩa.",
+   "のくせに": "\"のくせに\" trách ai không xứng với địa vị, như dù bạn thích nó; nó thêm sự khinh miệt, không phải lý do được nhấn mạnh.",
+   "ばかり": "\"ばかり\" nghĩa là chỉ hoặc khoảng; \"思うからばかり\" không tự nhiên và không nhấn mạnh lý do như \"こそ\".",
+   "ばかりに": "\"ばかりに\" nghĩa là chỉ vì và dẫn đến kết quả xấu, đáng tiếc; thành công sau nỗ lực là tích cực, nên không phù hợp.",
+   "ほどに": "\"ほどに\" diễn tả mức độ, đến mức mà; nó không nêu lý do, nên \"苦しい時期があった___\" không thể nhận nó.",
+   "学びながら": "\"学びながら\" nghĩa là vừa học vừa; chỗ trống cần một vị ngữ quá khứ đã hoàn tất để hoàn chỉnh \"たくさん___\" sau \"失敗したからこそ\".",
+   "学べば": "\"学べば\" là điều kiện nếu; câu thuật lại một sự thật quá khứ có thật, nên cần \"学べました\" để khớp với \"失敗したからこそ\".",
+   "学んでから": "\"学んでから\" nghĩa là sau khi học và để câu dở dang; chỗ trống phải kết thúc mệnh đề, nên không phù hợp."
+  }
  },
  "bakari-ni": {
   "t": "ばかりに: chỉ vì",
-  "x": "\"A ばかりに B\" nói rằng chỉ vì A mà có kết quả xấu B: \"油断したばかりに、失敗しました\" (Chỉ vì chủ quan mà tôi đã thất bại). Mang sắc thái hối tiếc. Dùng dạng thường; danh từ thêm な hoặc だった."
+  "x": "\"A ばかりに B\" nói rằng chỉ vì A mà một kết quả không mong muốn B xảy ra, nên mang sự hối tiếc hoặc đổ lỗi: \"油断したばかりに、失敗しました\" (Chỉ vì sơ ý mà tôi đã thất bại). Gắn vào thể thường; danh từ hoặc tính từ đuôi na dùng \"な\" hoặc \"だった\", như \"病気だったばかりに\" (chỉ vì bị bệnh). B thường tiêu cực và là sự thật, hay đi với \"しまう\". So sánh \"おかげで\" (nhờ), mang nghĩa tích cực, và \"ために\" (vì), trung tính; chỉ \"ばかりに\" thêm sự hối tiếc: \"うそをついたばかりに\" (chỉ vì đã nói dối).",
+  "mw": [
+   "\"ばかりに\" dẫn đến kết quả xấu; với kết quả tốt hãy dùng \"おかげで\" (nhờ) thay vào.",
+   "Danh từ cần \"だった\" hoặc \"な\" phía trước: nói \"病気だったばかりに\", không nói \"病気ばかりに\".",
+   "Kết quả phải là điều không mong muốn; một kết quả thành công như \"成功しました\" mâu thuẫn với giọng hối tiếc."
+  ],
+  "ow": {
+   "うえで": "\"うえで\" nghĩa là sau khi làm hoặc trong quá trình làm; nó không đưa ra nguyên nhân gây hối tiếc, nên \"お金がない___、進学をあきらめた\" không dùng được.",
+   "うちに": "\"うちに\" nghĩa là trong khi hoặc trước khi một trạng thái thay đổi; \"急いでいた___\" cần một nguyên nhân cho việc quên ví, chứ không phải khoảng thời gian.",
+   "おかげで": "\"おかげで\" nghĩa là nhờ và ghi công cho kết quả tốt; trong các câu này kết quả là xấu (thua trận hoặc mất lòng tin), nên sẽ thành mỉa mai.",
+   "だけあって": "\"だけあって\" nghĩa là xứng đáng với, nối với kết quả tốt xứng đáng; mất lòng tin vì nói dối không phải là lời khen, nên không phù hợp.",
+   "とおりに": "\"とおりに\" nghĩa là đúng như; \"地図を確かめなかった___\" cần nguyên nhân cho việc đi đường vòng, chứ không phải cách thức làm theo điều gì.",
+   "ところで": "\"ところで\" nghĩa là dù có hoặc nhân tiện; nó không thể nêu nguyên nhân gây hối tiếc, nên \"うそをついた___\" không có cách nối hợp lệ."
+  }
  },
  "totan": {
   "t": "とたん・や否や: ngay khi",
-  "x": "\"V-たとたん(に) B\" nghĩa là B xảy ra ngay khi A xảy ra, thường bất ngờ: \"ドアを開けたとたん、猫が飛び出しました\" (Vừa mở cửa, con mèo đã nhảy ra). B là sự việc quá khứ, không phải mệnh lệnh hay ý chí. \"や否や\" cứng hơn: \"ベルが鳴るや否や\"."
+  "x": "\"V-たとたん(に) B\" nghĩa là B xảy ra đúng khoảnh khắc A xảy ra, thường là điều bất ngờ: \"ドアを開けたとたん、猫が飛び出しました\" (Ngay khi tôi mở cửa, con mèo chạy ra). Dùng thể quá khứ thông thường trước nó; B là sự thật quá khứ, không bao giờ là mệnh lệnh, mong muốn hay kế hoạch, và chủ ngữ của A không phải là ý định có chủ ý của người nói. \"V-るや否や\" trang trọng, dùng trong văn viết, nhận thể từ điển: \"ベルが鳴るや否や\" (ngay khi chuông reo). Khác với \"たら\" hay \"てから\", nó nhấn mạnh không có khoảng cách nào.",
+  "mw": [
+   "\"とたん\" theo sau thể quá khứ \"V-た\", nên nói \"開けたとたん\", không nói \"開けるとたん\".",
+   "Kết quả phải là sự thật quá khứ; lời nhờ như \"電話してください\" không thể theo sau \"とたん\".",
+   "\"や否や\" gắn vào thể từ điển \"V-る\", không phải thể quá khứ, như trong \"鳴るや否や\"."
+  ],
+  "ow": {
+   "あいだ": "\"あいだ\" nghĩa là trong một khoảng thời gian; \"ドアを開けた___\" là một hành động tức thời tiếp theo là một bất ngờ, nên không hợp.",
+   "あいだに": "\"あいだに\" nghĩa là trong khi một việc còn tiếp diễn; \"電車に乗った___、寝てしまいました\" cần một liên kết tức thời, không phải một khoảng thời gian.",
+   "うちに": "\"うちに\" nghĩa là trong khi trạng thái còn kéo dài hay trước khi nó thay đổi; \"立ち上がった___\" là một hành động đã hoàn tất, nên không hợp.",
+   "くせに": "\"くせに\" nghĩa là 'mặc dù' và mang ý trách; \"ベルが鳴る___、生徒たちは教室を出た\" nêu thời điểm, không phải mâu thuẫn.",
+   "ながら": "\"ながら\" nghĩa là làm hai hành động cùng lúc; mở cửa và con mèo chạy ra là nối tiếp nhau, không đồng thời.",
+   "ながらに": "\"ながらに\" nghĩa là trong một trạng thái nhất định, như \"生まれながらに\"; nó không đánh dấu khoảnh khắc sau khi lên tàu.",
+   "ながらも": "\"ながらも\" nghĩa là 'mặc dù'; \"ベルが鳴る___、生徒たちは\" cần liên kết nối tiếp ngay lập tức, không phải sự nhượng bộ.",
+   "ほどに": "\"ほどに\" diễn tả mức độ hay phạm vi; nó không nối một khoảnh khắc với kết quả của nó, nên \"ベルが鳴る___\" không dùng được.",
+   "まえに": "\"まえに\" nghĩa là trước khi làm; \"窓を開けた___、強い風\" nói gió đến sau khi mở, nên đảo ngược thứ tự.",
+   "可": "Chỉ \"否\" mới hoàn chỉnh cụm cố định \"や否や\"; \"可\" nghĩa là có thể và không tạo cách diễn đạt như vậy trong câu này.",
+   "是": "Chỉ \"否\" mới hoàn chỉnh cụm cố định \"や否や\"; \"是\" nghĩa là đúng hay vâng và không tạo nên nó sau \"終わるや\".",
+   "非": "Chỉ \"否\" mới hoàn chỉnh cụm cố định \"や否や\"; \"非\" nghĩa là sai hay phi- và không phải chữ đúng ở đây."
+  }
  },
  "uchi-ni-b2": {
   "t": "ないうちに・ているうちに",
-  "x": "\"V-ないうちに\" nghĩa là 'trước khi thay đổi': \"暗くならないうちに帰りましょう\" (Hãy về trước khi trời tối). \"V-ているうちに\" nghĩa là 'trong lúc đang diễn ra thì có thay đổi': \"話しているうちに、仲良くなった\" (Trong lúc trò chuyện, chúng tôi trở nên thân nhau)."
+  "x": "\"V-ないうちに\" nghĩa là 'trước khi tình huống thay đổi': \"暗くならないうちに帰りましょう\" (Hãy về nhà trước khi trời tối). Vế sau là hành động bạn làm trong khoảng đó. \"V-ているうちに\" nghĩa là 'trong khi nó tiếp diễn, một thay đổi tự xảy ra': \"話しているうちに、仲良くなった\" (Trong lúc trò chuyện, chúng tôi trở nên thân thiết). Tính từ và danh từ cũng dùng được: \"若いうちに\" (khi còn trẻ). Lỗi hay gặp là dùng khẳng định thông thường cho 'trước khi'. Khác với \"まえに\", nó mang tính khẩn trương.",
+  "mw": [
+   "Với 'trước khi trời tối', động từ phải ở dạng phủ định: ならない. なる thường nghĩa là 'trong khi trời tối dần', làm mất ý chạy đua với sự thay đổi.",
+   "Đồ ăn nóng được ăn trước khi nguội, nên vế phải phủ định 冷めない; 冷める sẽ có nghĩa 'trong khi đang nguội', nghe lạ ở đây.",
+   "Sau danh từ hay tính từ theo nghĩa 'trong khi' dùng うちに, không phải あいだで; あいだで nghĩa là 'giữa' một nhóm và không đánh dấu được khoảng thời gian."
+  ],
+  "ow": {
+   "あいだで": "あいだで nghĩa là 'giữa' người hay nhóm, không phải một khoảng thời gian, nên không nối được 忘れない hay 冷めない với vế chính ở đây; あいだに gần hơn, nhưng dùng うちに.",
+   "あとで": "あとで nghĩa là 'sau khi làm', nên 若いあとで sẽ nói 'sau khi trẻ', vô nghĩa; câu muốn nói 'khi còn trẻ', cần うちに.",
+   "いて": "いて là thể て và không đứng trước うちに được; 食べていて うちに sai ngữ pháp, vì mẫu cần thể từ điển いる, như 食べているうちに.",
+   "いれ": "いれ là thân điều kiện hay dạng giống mệnh lệnh và không đứng trước うちに được; ở đây cần いる thường để 食べているうちに đúng dạng.",
+   "いろ": "いろ là mệnh lệnh của いる, dạng ra lệnh, và không dùng được trong vế bổ nghĩa danh từ trước うちに trong 食べているうちに.",
+   "かわりに": "かわりに nghĩa là 'thay vì' hay 'đổi lại', nên 何度も聞いているかわりに sẽ nói 'thay vì nghe nhiều', không phải 'trong lúc cứ nghe, tôi dần thích'.",
+   "くせに": "くせに nghĩa là 'mặc dù' với giọng chê trách; 何度も聞いているくせに sẽ trách người nghe thay vì miêu tả thay đổi dần, nên không hợp.",
+   "とおりに": "とおりに nghĩa là 'đúng như, theo cách mà', nên 何度も聞いているとおりに sẽ có nghĩa 'đúng như tôi đang nghe', không nói gì về thay đổi theo thời gian.",
+   "ところに": "ところに đánh dấu thời điểm có việc gì xảy ra làm gián đoạn, như 帰るところに電話が来た; nó không thể có nghĩa 'trước khi bị quên' trong 忘れないところに.",
+   "ところを": "ところを đánh dấu người bị bắt gặp trong một tình huống, như 寝ているところを見られた; nó không diễn đạt 'khi còn trẻ' trong 若いところを ở câu này.",
+   "とたんに": "とたんに nghĩa là 'ngay khoảnh khắc' và cần động từ quá khứ; 冷めないとたんに sai ngữ pháp, và nó không miêu tả khoảng thời gian để hành động trước khi thay đổi.",
+   "ならず": "ならず là phủ định văn chương nghĩa là 'mà không trở thành'; nó không nối 暗く trực tiếp với うちに được, vì mẫu cần ならない thường.",
+   "ならなく": "ならなく là dạng trạng ngữ của ならない và cần động từ hay て theo sau; 暗くならなく うちに sai ngữ pháp, nên ならない phải đứng trước うちに.",
+   "なれない": "なれない là phủ định thể khả năng, 'không thể trở thành', nên 暗くなれない sẽ có nghĩa 'không thể tối', vô nghĩa trong câu ban ngày.",
+   "ばかりに": "ばかりに nghĩa là 'chỉ vì', nêu kết quả xấu như lý do, như 忘れたばかりに失敗した; nó không đánh dấu khoảng thời gian trong 忘れないばかりに.",
+   "まえに": "まえに nghĩa là 'trước' đơn giản và không nhận động từ phủ định: 冷めないまえに lạ. Dùng うちに để nói hành động trước một thay đổi; まえに theo sau động từ thể từ điển."
+  }
  },
  "tsutsu": {
   "t": "つつ・つつある",
-  "x": "\"V-stem つつ\" trong văn viết nghĩa là làm hai việc cùng lúc: \"歩きつつ考える\" (vừa đi vừa nghĩ), hoặc 'mặc dù': \"悪いと知りつつ\". \"V-stem つつある\" nói một sự thay đổi đang tiến triển: \"景気は回復しつつあります\" (Kinh tế đang phục hồi)."
+  "x": "\"V-stem つつ\" là liên kết kiểu văn viết. Nó nghĩa là 'vừa làm', như \"歩きつつ考える\" (vừa đi vừa nghĩ), hoặc 'mặc dù', như \"悪いと知りつつ、うそをついた\" (Biết là sai mà tôi vẫn nói dối). Gắn nó vào thân ます, nên \"知るつつ\" là sai. \"V-stem つつある\" nói một sự thay đổi đang diễn ra: \"景気は回復しつつあります\" (Nền kinh tế đang phục hồi). Khác với \"ながら\", \"つつある\" chỉ dùng cho thay đổi dần dần và hợp với tin tức, báo cáo, không phải lời nói hằng ngày.",
+  "mw": [
+   "ながら không thay được つつ trước ある, vì ありながら không cho 'thay đổi đang diễn ra'; dùng しつつある để nói nền kinh tế đang dần phục hồi.",
+   "つつ gắn vào thân ます, không phải thể て: 温暖化し đúng và 温暖化していつつ sai, nên bỏ い thừa.",
+   "つつ cần thân ます 知り, không phải thể từ điển 知る; 知るつつ sai ngữ pháp, nên dùng 知りつつ cho 'mặc dù tôi biết'."
+  ],
+  "ow": {
+   "がち": "がち nghĩa là 'có xu hướng', một thói quen hay làm gì đó, như 病気がち; 回復しがちあります sai ngữ pháp và không nói một thay đổi đang diễn ra.",
+   "がちに": "がちに là dạng trạng ngữ của 'có xu hướng' và không dùng với 思い trong 思いがちに; nó không có nghĩa 'mặc dù tôi nghĩ' mà câu cần.",
+   "たまま": "たまま nghĩa là 'giữ nguyên trong một trạng thái', như 座ったまま; 回復したままあります sẽ có nghĩa nền kinh tế 'giữ nguyên ở trạng thái đã phục hồi', không phải đang phục hồi.",
+   "っぱなし": "っぱなし nghĩa là để mặc ở một trạng thái không mong muốn, như 開けっぱなし; 減りっぱなしある không phải dạng hợp lệ và không nói gì về sự giảm dần.",
+   "つつある": "つつある đã có sẵn ある, nên câu 思いつつある、つい sẽ bị lặp; ở đây vế cần つつ trần nghĩa là 'mặc dù tôi nghĩ', không phải 'đang dần nghĩ'.",
+   "ところ": "ところ nghĩa là 'sắp' hay 'đang giữa chừng', như 知るところ; 悪いと知りところ sai ngữ pháp và không có nghĩa 'mặc dù biết là sai'.",
+   "ながら": "ながら nghĩa là 'vừa làm' và 'mặc dù', nhưng không kết hợp với ある để chỉ thay đổi đang tiếp diễn, nên 回復しながらあります và 減りながらある không tự nhiên ở đây.",
+   "ばかり": "ばかり nghĩa là 'chỉ' hay 'vừa mới làm', như 食べたばかり; 回復しばかりあります không hợp lệ và không diễn tả sự thay đổi dần của nền kinh tế.",
+   "ほど": "ほど nghĩa là 'đến mức', nên 失われほどある sẽ có nghĩa 'nhiều như bị mất', không phải 'phong tục đang dần mất'; nó không thay được つつ trước ある.",
+   "まま": "まま nghĩa là 'nguyên như vậy, không đổi', nên 失われままある sẽ có nghĩa 'vẫn mất', mâu thuẫn với ý thay đổi dần mà つつある diễn tả ở đây."
+  }
  },
  "ba-hodo": {
   "t": "ば〜ほど: càng ... càng",
-  "x": "\"V-ば V-るほど\" nói rằng khi điều này tăng thì điều kia cũng tăng: \"読めば読むほど、面白くなります\" (Càng đọc càng thấy thú vị). Với tính từ: \"安ければ安いほどいい\". Cả hai vế lặp lại cùng một từ."
+  "x": "\"V-ば V-るほど\" diễn tả một việc càng tăng thì việc kia cũng tăng theo: \"読めば読むほど、面白くなります\" (Càng đọc càng thấy thú vị). Dùng thể điều kiện ば trước, rồi đến chính từ đó ở thể từ điển cộng \"ほど\". Với tính từ: \"安ければ安いほどいい\" (Càng rẻ càng tốt). Cùng một từ được lặp lại ở cả hai vế. Lỗi hay gặp là dùng \"と\" hoặc \"たら\" thay cho \"ば\", hoặc dùng thể て ở vế đầu. \"ほど\" còn có nghĩa 'đến mức' trong các mẫu khác, nhưng ở đây nó nối hai sự thay đổi.",
+  "mw": [
+   "Vế đầu phải dùng thể ば chứ không phải と: 読めば読むほど là mẫu cố định. と mang nghĩa 'hễ cứ', đó là một mẫu khác.",
+   "たら không thể thay ば trong mẫu này: 練習すれば練習するほど là dạng cố định, còn たら chỉ cho điều kiện một lần.",
+   "Tính từ ở vế đầu phải dùng ければ chứ không phải くて: 近ければ近いほど là đúng, còn 近くて近いほど không phải dạng có thể có của mẫu này."
+  ],
+  "ow": {
+   "ごと": "ごと nghĩa là 'mỗi' hoặc 'cùng với', như trong 一年ごと; 安ければ安いごと không phải cách kết thúc hợp lệ và không diễn tả 'càng rẻ càng tốt'.",
+   "しか": "しか nghĩa là 'chỉ' và cần động từ phủ định, như trong これしかない; 見れば見るしか không thể mang nghĩa 'càng nhìn càng' trong câu nói về chiều sâu này.",
+   "たら": "たら là điều kiện một lần, 'nếu hoặc khi', nên 読めたら読むほど không dùng được; mẫu tỉ lệ cần thể ば 読めば ở vế đầu.",
+   "て": "て là thể te, chỉ nối các hành động; 読めて読むほど không đúng ngữ pháp vì mẫu cần điều kiện ば trước động từ lặp lại.",
+   "と": "と nghĩa là 'hễ' hoặc 'nếu' với kết quả tự nhiên, nhưng 読むと読むほど không phải mẫu này; nghĩa tỉ lệ đòi hỏi ば ở động từ đầu.",
+   "ので": "ので chỉ lý do, 'vì', nên 練習するので sẽ nghĩa là 'vì tôi luyện tập'; nó không thể mang nghĩa 'càng luyện tập càng', nơi ほど lặp lại động từ.",
+   "のに": "のに nghĩa là 'mặc dù', nên 練習するのに và 見るのに tạo ra sự đối lập; chúng không diễn tả việc một thay đổi tăng theo thay đổi kia, điều mà ほど làm được.",
+   "ばかり": "ばかり nghĩa là 'chỉ' hoặc 'vừa mới', nên 見るばかり sẽ đọc là 'chỉ nhìn'; nó không diễn tả chiều sâu tăng dần theo việc xem, điều mà ほど làm được.",
+   "まで": "まで nghĩa là 'cho đến' hoặc 'thậm chí', nên 見るまで sẽ nói 'cho đến khi nhìn'; nó không thể diễn tả nghĩa tỉ lệ mà ほど mang lại trong câu này.",
+   "やら": "やら liệt kê ví dụ, như trong 安いやら高いやら; 安い やら いいです không diễn tả sự thay đổi tỉ lệ, nên không thể thay ほど trong câu này.",
+   "考えた後": "考えた後 nghĩa là 'sau khi nghĩ', một dạng quá khứ không thể đứng trước ほど; mẫu cần thể từ điển 考える, lặp lại động từ ở thể ば.",
+   "考えて": "考えて là thể te, 'nghĩ rồi', và không thể đứng trước ほど; mẫu lặp lại thể từ điển 考える sau 考えれば, tạo thành 考えれば考えるほど.",
+   "考えよう": "考えよう là thể ý chí, 'hãy cùng nghĩ', là một lời đề nghị và không thể đứng trước ほど; mẫu cần thể từ điển thường 考える.",
+   "近く": "近く là dạng trạng từ, nên 近ければ近くほど là sai; ほど cần tính từ dạng thường 近い để lặp lại cùng một từ sau 近ければ.",
+   "近くて": "近くて là thể te của tính từ và không thể đứng trước ほど; mẫu cần dạng thường 近い sau 近ければ, tạo thành 近ければ近いほど.",
+   "近さ": "近さ là danh từ 'độ gần'; 近ければ近さほど là sai, vì mẫu lặp lại chính tính từ là 近い chứ không phải danh từ tạo từ nó."
+  }
  },
  "dokoro-ka": {
   "t": "どころか・どころではない",
-  "x": "\"A どころか B\" phủ nhận A và nói B, điều trái ngược hoặc cực đoan hơn: \"忙しくて、休むどころではありません\" (Bận đến mức không thể nói chuyện nghỉ ngơi). \"漢字どころか、ひらがなも読めない\" (Đến chữ hiragana còn không đọc được, nói gì chữ Hán)."
+  "x": "\"A どころか B\" phủ định A và nói rằng B, điều ngược lại hoặc cực đoan hơn, mới là sự thật. Nó gắn vào danh từ, động từ thể thường hoặc tính từ: \"貯金どころか、借金があります\" (Đừng nói đến tiền tiết kiệm, tôi còn có nợ), \"漢字どころか、ひらがなも読めない\" (Anh ấy ngay cả hiragana cũng không đọc được, nói gì đến kanji). Đuôi \"どころではない\" nghĩa là 'bây giờ không phải lúc cho việc đó': \"忙しくて、休むどころではありません\" (Bận quá nên nghỉ ngơi là chuyện không thể). Người học hay viết \"ところ\" hoặc bỏ \"か\" hay \"ではない\". Khác với \"ばかりか\" thêm ý tương tự, \"どころか\" bác bỏ A.",
+  "mw": [
+   "Cụm cố định là どころではない, với では; chỉ dùng は sẽ phá vỡ thành ngữ và làm nghĩa 'không thể nào' không rõ.",
+   "Khi đối chiếu A với B, どころ phải theo sau bởi か; thiếu nó thì câu không có điểm xoay giữa điều bị phủ định và điều có thật.",
+   "Mẫu là どころ có dấu đục, không phải ところ; ところ nghĩa là nơi chốn hoặc thời điểm và không thể diễn tả 'chẳng hề làm'."
+  ],
+  "ow": {
+   "あたり": "あたり nghĩa là 'khoảng' hoặc 'vùng lân cận', như trong このあたり; nó không thể tạo mẫu 'chẳng hề' trước か, nên 漢字あたりか vô nghĩa trong các câu này.",
+   "うえ": "うえ nghĩa là 'hơn nữa' và thêm ý cùng hướng; nó không thể phủ định mệnh đề đầu, nên 休むうえではない không phải thành ngữ ở đây.",
+   "くせ": "くせ nghĩa là 'mặc dù' với giọng trách móc, như trong 子供のくせに; nó không bao giờ kết hợp với ではない hay か để nói 'chẳng hề', nên sai trong các câu này.",
+   "くらい": "くらい nghĩa là 'khoảng' hoặc 'bằng'; 漢字くらいか không phải mẫu và không phủ định mục đầu, nên không cho nghĩa 'chẳng hề' trong các câu này.",
+   "ごろ": "ごろ gắn vào từ chỉ thời gian, như 三時ごろ ('khoảng ba giờ'); sau 暑い hay 見る nó vô nghĩa và không thể diễn tả 'chẳng hề' hay 'không thể nào'.",
+   "ずつ": "ずつ nghĩa là 'mỗi' hoặc 'từng chút' sau số lượng; テレビを見るずつではない vô nghĩa và không thể diễn tả 'không thể nào'.",
+   "だけあって": "だけあって nghĩa là 'đúng như mong đợi từ', nối một phẩm chất với kết quả phù hợp; 貯金だけあって sẽ không cho nghĩa 'đừng nói đến tiền tiết kiệm, tôi còn có nợ'.",
+   "だらけ": "だらけ nghĩa là 'đầy' thứ không mong muốn, như 借金だらけ; nó không thể nhận ではない trong câu về TV, và không phủ định mục đầu ở đây.",
+   "ところ": "ところ với と không đục là một từ khác chỉ nơi chốn hoặc thời điểm; thành ngữ cần どころ có dấu đục, nên 謝るところか không nghĩa 'chẳng hề xin lỗi'.",
+   "ところを": "ところを nghĩa là 'ngay khi' một việc xảy ra, như 見られたところを; nó không thể nghĩa 'chẳng hề', nên 貯金ところを không tạo đối lập với 借金 ở đây.",
+   "ばかりか": "ばかりか nghĩa là 'không chỉ mà còn' và thêm ý cùng hướng; ở đây mệnh đề thứ hai là ngược lại (nợ thay vì tiết kiệm), nên không phù hợp.",
+   "ばかりに": "ばかりに nghĩa là 'chỉ vì' và đưa ra nguyên nhân xấu; nó không phủ định mệnh đề đầu, nên 貯金ばかりに、借金がある phi logic trong câu này.",
+   "ほど": "ほど nghĩa là 'đến mức'; 漢字ほどか và 暑いほどか không phải mẫu, và ほど không thể phủ định mục đầu trong các câu này."
+  }
  },
  "ta-mama": {
   "t": "たまま・っぱなし: để nguyên",
-  "x": "\"V-たまま\" nghĩa là trạng thái đó tiếp diễn không đổi: \"電気をつけたまま、寝てしまいました\" (Tôi ngủ quên mà đèn vẫn bật). \"V-っぱなし\" nghĩa là để nguyên như thế, thường kèm sự trách móc: \"窓を開けっぱなしにする\". Dùng động từ chỉ sự thay đổi, không dùng cùng hành động với trạng thái."
+  "x": "\"V-たまま\" nói rằng một trạng thái vẫn kéo dài nguyên vẹn trong khi việc khác xảy ra: \"電気をつけたまま、寝てしまいました\" (Tôi ngủ quên mà đèn vẫn bật). Dùng thể quá khứ thông thường của động từ chỉ sự thay đổi như つける, 履く hay 開ける, không bao giờ dùng thể từ điển. \"V-ます stem + っぱなし\" cũng nghĩa là để nguyên như vậy, nhưng thường mang ý trách: \"ドアを開けっぱなしにして出かけました\" (Tôi đi ra ngoài mà để cửa mở). Với \"置きっぱなしになっている\" (bị bỏ nằm đó) nó miêu tả trạng thái bị bỏ mặc. Lỗi hay gặp là \"つけるまま\" và \"履いてまま\".",
+  "mw": [
+   "まま cần thể quá khứ た đứng trước; thể từ điển つける đổi nghĩa thành 'theo', không phải 'đèn vẫn còn bật'.",
+   "Thể て không nối được với まま; cần thể quá khứ thông thường 履いた, nên 履いてまま không phải từ hợp lệ.",
+   "っぱなし gắn vào thân ます (開け), không phải thể từ điển; 開けるっぱなし là lỗi điển hình của người học."
+  ],
+  "ow": {
+   "おかげ": "おかげ nghĩa là 'nhờ' và cần の hoặc だ đứng trước; 靴を履いたおかげ sẽ nêu lý do được ghi công, không phải 'vẫn đi giày'.",
+   "がち": "がち nghĩa là 'có xu hướng', như 忘れがち; 置きがちになっている sẽ nói 'có xu hướng bị đặt', không phải dụng cụ bị để nằm đó.",
+   "くらい": "くらい nghĩa là 'khoảng' hay 'đến mức'; 窓を開けたくらい、出かけてしまった không nói rằng cửa sổ vẫn mở khi tôi ra ngoài.",
+   "こ": "こ một mình không phải hậu tố ở đây; 置きっこになっている không phải từ, và chỉ ぱなし mới hoàn chỉnh 置きっぱなし, 'bị bỏ nằm đó'.",
+   "ごろ": "ごろ gắn với từ chỉ thời gian như 三時ごろ; sau động từ quá khứ như 履いた nó vô nghĩa và không nêu được trạng thái tiếp diễn.",
+   "ず": "ず là phủ định cổ 'mà không làm'; 開けずにして出かけた sẽ có nghĩa 'mà không mở', và nó không tạo được 開けっぱなし.",
+   "て": "て sau 開け sẽ cho 開けてにして, sai ngữ pháp; chỗ trống cần っぱなし để tạo 開けっぱなし trước にして.",
+   "てまま": "てまま không phải dạng hợp lệ; mẫu trạng thái cần thể quá khứ た trước まま, nên つけてまま là lỗi hay gặp của người học trong 電気をつけたまま.",
+   "ほど": "ほど nghĩa là 'đến mức'; 眼鏡をかけたほど、お風呂に入った sẽ không nói 'vẫn đeo kính', nên không hợp với các câu này.",
+   "ぽい": "ぽい nghĩa là 'hơi giống' hay 'dễ', như 忘れっぽい; 置きっぽい không phải từ, nên không có nghĩa 'bị bỏ nằm đó'.",
+   "まま": "Trong câu 開け___にして, まま sai nếu thiếu た quá khứ và không tạo được 'để mở' với にして; nó chỉ đúng trong các câu たまま.",
+   "るまま": "るまま nghĩa là 'theo lời bảo', như 言われるまま; nó dùng thể từ điển, nên 電気をつけるまま không nói đèn vẫn bật."
+  }
  },
  "tokoro-datta": {
   "t": "ところだった: suýt nữa",
-  "x": "\"V-るところだった\" nói điều gì suýt xảy ra nhưng đã không xảy ra: \"もう少しで遅刻するところでした\" (Suýt nữa thì tôi đến muộn). Thường dùng với あやうく hoặc もう少しで. Đây là lời kể lại một tình huống suýt xảy ra trong quá khứ."
+  "x": "\"V-るところだった\" nói rằng một việc suýt xảy ra nhưng đã không xảy ra, một tình huống suýt soát được thuật lại từ hiện tại: \"もう少しで遅刻するところでした\" (Tôi suýt thì đến muộn). Luôn dùng thể từ điển trước \"ところ\", dù việc đã qua, và kết thúc bằng だった hay でした. Nó đi tự nhiên với \"あやうく\" hay \"もう少しで\". Đừng nhầm với \"V-たところだ\" (vừa mới làm), như \"今帰ったところです\" (Tôi vừa về đến nhà). Người học hay thêm trợ từ, như \"ところをでした\", hoặc dùng \"はず\" cho tình huống suýt soát.",
+  "mw": [
+   "ところ là danh từ và theo sau trực tiếp bởi だった hay でした; chèn に vào đó làm hỏng câu và không có nghĩa gì ở đây.",
+   "Với tình huống suýt soát dùng thể từ điển trước ところ; quá khứ ひかれた cộng ところ nghĩa là 'vừa bị đâm', mâu thuẫn với việc an toàn.",
+   "はず nghĩa là 'được kỳ vọng là'; nó nêu dự đoán, không phải việc đã tránh được, nên chỉ ところだった mới nói được 'tôi suýt ngã'."
+  ],
+  "ow": {
+   "ため": "ため nghĩa là 'vì' hay 'nhằm mục đích'; 遅刻するためでした nêu một lý do chứ không phải tình huống suýt soát, nên không thay được ところ ở đây.",
+   "つつ": "つつ nghĩa là 'vừa làm' và nối hai hành động; 乗り遅れるつつだった không nói rằng việc gì đó suýt xảy ra.",
+   "ところが": "ところが nghĩa là 'tuy nhiên' và mở đầu một sự đối lập; 遅刻するところがでした không thể kết thúc bằng でした hay だった để nói 'suýt'.",
+   "ところで": "ところで nghĩa là 'nhân tiện' hay 'dù có'; ở đây chỗ trống đã có sẵn でした, nên ところでで là không thể và mẫu câu cần ところ trần.",
+   "ところに": "ところに nghĩa là 'đúng lúc'; nó miêu tả thời điểm, không phải việc đã tránh được, và không thể theo sau bởi だった để có nghĩa 'suýt'.",
+   "ところを": "ところを đánh dấu một thời điểm như tân ngữ, như 見られたところを; nó cần động từ theo sau, nên 落ちるところをだった không phải câu.",
+   "はず": "はず nghĩa là 'hẳn là' hay 'được kỳ vọng'; 落ちるはずだった nói rằng đã được kỳ vọng sẽ rơi, nghĩa khác với tình huống suýt soát.",
+   "ばかり": "ばかり nghĩa là 'chỉ' hay 'vừa mới'; 乗り遅れるばかりだった sẽ có nghĩa chẳng làm gì ngoài việc lỡ, không phải suýt lỡ tàu.",
+   "まで": "まで nghĩa là 'cho đến' hay 'thậm chí'; 乗り遅れるまでだった không phải dạng suýt soát và nghe như 'chỉ là chuyện lỡ thôi'.",
+   "まま": "まま nghĩa là 'nguyên như vậy'; 忘れるままでした nói một trạng thái kéo dài, không phải việc quên đã suýt xảy ra mà tránh được trong câu này.",
+   "もの": "もの nghĩa là 'đồ vật' hay nêu lý do; 忘れるものでした nêu một xu hướng chung, nên không nói được 'tôi suýt quên cuộc hẹn'.",
+   "わけ": "わけ nghĩa là 'lý do' hay 'có nghĩa là'; 落ちるわけだった không phải mẫu suýt soát, nên câu cần ところ để nói 'suýt'."
+  }
  },
  "kakeru-kakeru": {
   "t": "〜かける・きる・つづける・だす",
-  "x": "Thêm các từ này vào thân từ động từ để chỉ giai đoạn: \"かける\" = làm dở, \"だす\" = đột nhiên bắt đầu, \"つづける\" = tiếp tục, \"きる\" = làm trọn. \"この本は三日で読みきれます\" (Cuốn sách này tôi đọc hết được trong ba ngày). \"急に雨が降りだした\" (Trời đột nhiên mưa)."
+  "x": "Gắn các từ này vào thân động từ để chỉ một giai đoạn của hành động. \"かける\" nghĩa là làm dở hoặc sắp xảy ra, \"だす\" nghĩa là đột nhiên bắt đầu, \"つづける\" nghĩa là tiếp tục, và \"きる\" nghĩa là làm hoàn toàn đến cùng. \"この本は三日で読みきれます\" (Tôi có thể đọc hết cuốn sách này trong ba ngày). \"急に雨が降りだした\" (Trời đột nhiên đổ mưa). \"食べかけのパン\" (ổ bánh mì ăn dở). Người mới học hay dùng \"つづける\" cho nghĩa 'xong' hoặc \"かける\" cho nghĩa 'hoàn thành'. \"だす\" chỉ sự bắt đầu đột ngột, còn \"はじめる\" là bắt đầu bình tĩnh, có kế hoạch.",
+  "mw": [
+   "\"つづける\" nghĩa là tiếp tục làm, không phải xong; để nói 'có thể đọc hết từ đầu đến cuối' hãy dùng \"きれる\".",
+   "\"だす\" nghĩa là đột nhiên bắt đầu, nên không mô tả được trạng thái ăn dở; hãy dùng \"かけ\" cho hành động bị gián đoạn.",
+   "\"かける\" nghĩa là làm dở hoặc sắp xảy ra, không phải hoàn thành; \"きる\" là dạng dùng để làm việc gì đến cùng."
+  ],
+  "ow": {
+   "かけた": "Trong câu chạy bộ, \"かけた\" sẽ nghĩa là bạn chỉ chạy dở hoặc suýt chạy, mâu thuẫn với cụm 'đến tận cùng'.",
+   "かけます": "\"かけます\" mô tả trạng thái chưa xong, nhưng câu nói 'cả cuốn sách trong ba ngày', cần nghĩa hoàn thành như \"きれます\".",
+   "きった": "Trong câu về mưa, \"きった\" sẽ nghĩa là mưa đã hết hoàn toàn, mâu thuẫn với nghĩa bắt đầu đột ngột của \"急に\" (đột nhiên).",
+   "きって": "\"きって\" sẽ nói đồ ăn đã được ăn hết hoàn toàn, nhưng người nói nghe điện thoại khi còn một nửa, nên không phù hợp.",
+   "すぎ": "\"すぎ\" nghĩa là quá mức, nên \"読みすぎの本\" sẽ là cuốn sách đọc quá nhiều, chứ không phải cuốn sách đọc dở có kẹp thẻ đánh dấu.",
+   "だし": "\"だし\" xuất phát từ danh từ \"読みだし\" nghĩa là phần mở đầu khi đọc, không mô tả cuốn sách đọc dở trên bàn.",
+   "だした": "Trong câu về chạy quãng đường dài, \"だした\" sẽ nghĩa là bạn đột nhiên bắt đầu chạy, nhưng cụm 'đến cùng' cần sự hoàn thành.",
+   "だします": "\"だします\" nghĩa là đột nhiên bắt đầu, nhưng câu nói về việc đọc xong cả cuốn sách trong ba ngày, nên \"だします\" là sai giai đoạn.",
+   "つくし": "\"つくし\" xuất phát từ \"〜つくす\" (làm đến cạn kiệt) và \"読みつくし\" không tạo thành danh từ chỉ cuốn sách đọc dở.",
+   "つづけた": "\"つづけた\" nghĩa là mưa liên tục, nhưng từ \"急に\" (đột nhiên) trong câu về mưa cần nghĩa bắt đầu đột ngột, không phải tiếp diễn.",
+   "つづけて": "\"つづけて\" sẽ nghĩa là người đó cứ ăn rồi nghe điện thoại, không diễn đạt được trạng thái ăn dở trong câu này.",
+   "つづけます": "\"つづけます\" nghĩa là tiếp tục đọc, không phải đọc xong; câu nói cả cuốn sách trong ba ngày, cần nghĩa hoàn thành của \"きれます\".",
+   "なおした": "\"なおした\" nghĩa là làm lại hành động, nên sẽ nói mưa hoặc việc chạy bộ được làm lại, điều này vô nghĩa trong các câu ở đây.",
+   "なおして": "\"なおして\" nghĩa là ăn lại, nhưng câu nói người đó để đồ ăn dở một nửa để nghe điện thoại.",
+   "切った": "\"切った\" sẽ nghĩa là em bé đã khóc xong hoàn toàn, nhưng câu nói em bé đột nhiên bật khóc, một sự bắt đầu đột ngột.",
+   "抜いた": "\"抜いた\" sẽ nghĩa là khóc đến cùng, nhưng câu mô tả em bé đột nhiên bắt đầu khóc, nên cần dấu hiệu bắt đầu.",
+   "終わった": "\"終わった\" sẽ nghĩa là em bé đã khóc xong, ngược lại với câu, nơi em bé đột nhiên bật khóc."
+  }
  },
  "you-ni-iu": {
   "t": "ように言う・頼む・注意する",
-  "x": "Để thuật lại mệnh lệnh hay lời nhờ, dùng \"V-るように言う/頼む/注意する\"; lời nhờ phủ định dùng ないように: \"先生は静かにするように言いました\" (Cô giáo bảo chúng tôi giữ yên lặng). \"遅れないように注意した\" (Tôi đã nhắc đừng đến muộn). Đây là cách thuật lại gián tiếp."
+  "x": "Để thuật lại gián tiếp một mệnh lệnh hay lời nhờ, dùng \"V-るように言う/頼む/注意する\". Lời nhờ phủ định dùng \"ないように\". \"先生は静かにするように言いました\" (Thầy giáo bảo chúng tôi giữ yên lặng). \"遅れないように注意した\" (Tôi đã nhắc họ đừng đến muộn). Người được bảo nhận \"に\": \"母に早く寝るように言われました\" (Mẹ bảo tôi đi ngủ sớm). Động từ trước \"ように\" ở thể thường, không bao giờ ở thể lịch sự. Người học hay nhầm chiều của động từ: \"頼む\" là nhờ, \"頼まれる\" là bị nhờ. Điều này khác với \"と言う\" trích dẫn.",
+  "mw": [
+   "\"ように\" gắn trực tiếp vào động từ thể thường; \"ことに\" mang nghĩa khác (cảm xúc về một sự thật) và không thuật lại lời nhờ được.",
+   "Phủ định là \"V-ない + ように\"; \"なく\" là dạng trạng ngữ và không nối với \"ように\" ở đây.",
+   "Đừng kết hợp động từ chủ động với chủ ngữ bị động; hãy nói \"母は私に〜言いました\" hoặc \"母に〜言われました\"."
+  ],
+  "ow": {
+   "うえに": "\"うえに\" nghĩa là 'hơn nữa' và thêm một sự thật thứ hai, nên không thuật lại mệnh lệnh hay lời nhờ như \"ように言う\" được.",
+   "うちに": "\"うちに\" nghĩa là 'trong khi' hay 'trước khi nó thay đổi', nên \"早く寝るうちに言われました\" không thuật lại rằng mẹ bảo tôi đi ngủ sớm.",
+   "ことに": "\"ことに\" diễn tả cảm xúc về một sự thật, như \"驚いたことに\", nên không nối được lời chỉ dẫn với \"言う\" hay \"注意する\" trong các câu này.",
+   "そうに": "\"そうに\" nghĩa là 'trông có vẻ', như \"嬉しそうに\", nên không theo sau động từ để thuật lại điều thầy giáo bảo học sinh làm.",
+   "ところに": "\"ところに\" nghĩa là 'đúng lúc', nên \"遅れないところに注意しました\" sẽ nói về thời điểm, không phải nhắc ai đó đừng đến muộn.",
+   "ばかりに": "\"ばかりに\" nghĩa là 'chỉ vì', nêu nguyên nhân đáng tiếc; nó không diễn đạt nội dung một mệnh lệnh như 'hãy yên lặng' trong câu về thầy giáo.",
+   "ものに": "\"ものに\" không phải mẫu để thuật lại lời nhờ; nó không nhận \"言いました\" để có nghĩa thầy giáo bảo cả lớp yên lặng.",
+   "意見を": "\"意見をされた\" không tự nhiên; \"意見\" là danh từ chỉ ý kiến và không có nghĩa 'bị nhắc nhở', nên sai sau \"忘れないように\".",
+   "注意されました": "\"注意されました\" nghĩa là tôi bị nhắc nhở, nhưng ở đây người nói là người nhờ người hàng xóm giữ yên lặng, nên thể bị động đảo ngược vai trò.",
+   "用心": "\"用心\" nghĩa là tự mình cẩn thận, như \"用心する\"; nó không có nghĩa nhắc nhở ai, nên \"用心された\" không hợp với câu về thầy giáo.",
+   "留守": "\"留守\" nghĩa là vắng nhà, nên \"留守された\" không liên quan gì đến việc bị nhắc về bài tập.",
+   "言われました": "\"言われました\" nghĩa là tôi bị bảo, nhưng người nói là người đã nhờ người hàng xóm ồn ào, nên thể bị động đảo ngược người hành động.",
+   "頼まれました": "\"頼まれました\" nghĩa là tôi bị nhờ, nhưng trong câu về căn phòng ồn người nói là người đã nhờ, nên thể bị động đảo ngược người hành động."
+  }
  },
  "you-ni-naru-b2": {
   "t": "ようになっている・ことになっている",
-  "x": "\"V-ことになっている\" nêu quy định hay kế hoạch: \"ここでは靴を脱ぐことになっています\" (Ở đây phải cởi giày). \"V-ようになっている\" nêu cách máy móc hay hệ thống vận hành: \"このドアは自動で開くようになっている\" (Cánh cửa này tự động mở)."
+  "x": "\"V-ことになっている\" nêu quy tắc, tập quán hay sự sắp xếp do người khác quyết định: \"ここでは靴を脱ぐことになっています\" (Ở đây phải cởi giày). \"V-ようになっている\" miêu tả cách một cỗ máy hay hệ thống được chế tạo để hoạt động: \"このドアは自動で開くようになっている\" (Cửa này tự động mở). Cả hai dùng động từ thể thường, và phủ định là \"ないことになっている\". Người học hay đổi lẫn hoặc viết \"ことなっている\" thiếu \"に\". So sánh \"ことにしている\", là thói quen hay quyết định của chính bạn, không phải quy tắc áp đặt lên bạn.",
+  "mw": [
+   "Chức năng có sẵn của máy dùng \"ようになっている\"; \"ことになっている\" sẽ gợi quy tắc hay kế hoạch, không phải thiết kế.",
+   "Trợ từ \"に\" là bắt buộc: \"ことになっている\", không bao giờ là \"ことなっている\".",
+   "\"ことにしている\" là quyết định hay thói quen của chính bạn; quy tắc công ty do người khác quyết định dùng \"ことになっている\"."
+  ],
+  "ow": {
+   "ため": "\"ため\" nghĩa là 'nhằm mục đích' hay 'vì', nên \"脱ぐためになっています\" không nêu quy tắc; mẫu cần \"こと\" hay \"よう\" trước \"になっている\".",
+   "ために": "\"ために\" nêu mục đích hay lý do, nên \"行うためになっています\" không nói cuộc họp được lên lịch vào mỗi thứ Hai.",
+   "ところ": "\"ところ\" nghĩa là nơi chốn hay một thời điểm, nên \"開くところになっている\" không miêu tả cách cửa hay nút bấm được thiết kế để hoạt động.",
+   "ばかり": "\"ばかり\" nghĩa là 'chỉ' hay 'vừa mới làm', nên \"出るばかりになっている\" không nói nước được thiết kế để chảy ra khi nhấn nút.",
+   "もの": "\"もの\" là đồ vật hay đuôi giải thích, nên \"着るものになっています\" không nêu quy tắc đồng phục; cụm cố định dùng \"ことになっている\".",
+   "ものに": "\"ものに\" không thuộc mẫu cố định nào, nên \"行うものになっています\" không diễn đạt rằng cuộc họp được lên lịch vào mỗi thứ Hai.",
+   "わけ": "\"わけ\" nghĩa là 'lý do' hay 'ý nghĩa', nên \"脱ぐわけになっています\" không phải một phát biểu quy tắc; câu cần mẫu \"ことになっている\".",
+   "わけに": "\"わけに\" chỉ xuất hiện trong \"わけにはいかない\" (không thể), nên \"行うわけになっています\" không phải cách hợp lệ để nêu lịch trình."
+  }
  },
  "ni-chigainai": {
   "t": "にちがいない: chắc chắn là",
-  "x": "\"A にちがいない\" nêu niềm tin mạnh dựa trên bằng chứng: \"彼は犯人にちがいありません\" (Chắc chắn anh ta là thủ phạm). Đứng trước là dạng thường; danh từ và tính từ な không thêm だ. Dùng cho sự chắc chắn của chính người nói, không dùng cho điều đã biết trực tiếp."
+  "x": "\"A にちがいない\" nêu niềm tin mạnh rút ra từ bằng chứng: \"彼は犯人にちがいありません\" (Anh ta chắc chắn là thủ phạm). Gắn vào thể thường, nhưng danh từ và tính từ な không dùng \"だ\": \"あの店は有名にちがいない\" (Cửa hàng đó hẳn là nổi tiếng). Với quá khứ, dùng thể quá khứ thường: \"雨が降ったにちがいない\" (Chắc chắn trời đã mưa). Dạng lịch sự là \"ちがいありません\". Nó thể hiện suy luận của chính người nói, không phải sự việc thấy trực tiếp. Lỗi hay gặp: trợ từ là に, không bao giờ là が hay を, và động từ là \"ちがいない\", không phải \"ちがわない\". Nó mạnh và chủ quan hơn 'hẳn là'.",
+  "mw": [
+   "Sau danh từ không được dùng だ: nói 犯人にちがいない, không bao giờ nói 犯人だにちがいない.",
+   "Trợ từ nối là に, không phải が; cụm cố định không nhận dấu chủ ngữ ở đó.",
+   "Để nói điều gì chắc chắn đã xảy ra, đặt động từ ở thể quá khứ thường trước にちがいない, không phải hiện tại."
+  ],
+  "ow": {
+   "あたらない": "あたらない nghĩa là 'không đáng' hoặc 'không trúng', và không bao giờ diễn tả sự chắc chắn; trong các câu này nó không thể theo sau に để cho 'hẳn là'.",
+   "あたりません": "あたりません là dạng lịch sự 'không trúng/không cần', nên không thể hoàn chỉnh suy luận 夜中に雨が降ったに___ nghĩa là 'chắc trời đã mưa'.",
+   "かぎります": "かぎります nghĩa là 'chỉ giới hạn ở' hoặc 'tốt nhất', như 'không gì bằng'; nó không nêu sự chắc chắn sau 降ったに trong câu này.",
+   "が": "が đánh dấu chủ ngữ, nhưng khung cố định là に + ちがいない, nên が không thể nối 係員 với ちがいありません trong câu thẻ tên.",
+   "がちがいない": "がちがいない không phải mẫu thật; にちがいない cần に trước ちがいない, nên が không thể điền chỗ trống sau 雨が降る.",
+   "たえない": "たえない xuất hiện trong các cụm 'không chịu nổi' hoặc 'cảm nhận sâu sắc' như 感謝にたえない; nó không nghĩa 'hẳn là' sau mệnh đề 家にいるに.",
+   "ちがうない": "ちがうない không phải tiếng Nhật hợp lệ; dạng phủ định giống tính từ là ちがいない, nên nó không thể đáp rằng người đó hẳn là giáo viên.",
+   "ちがえない": "ちがえない là thể khả năng 'không thể nhầm' của một động từ khác, không phải 'ちがいない' cố định; nó phá vỡ câu 先生に___.",
+   "ちがわない": "ちがわない sẽ là 'không khác' theo nghĩa đen và không được dùng; dạng cố định là ちがいない, nên sai sau 先生に.",
+   "で": "で đánh dấu nơi chốn hoặc phương tiện; cụm chắc chắn cần に trước ちがいない, nên で không thể điền 合格した___ちがいない.",
+   "のちがいない": "のちがいない không phải mẫu; の trước ちがいない không diễn tả suy luận, nên 雨が降る___ sẽ sai ngữ pháp ở đây.",
+   "へ": "へ đánh dấu hướng di chuyển; cụm chắc chắn cần に, và không có gì trong 合格した___ちがいない di chuyển đến đâu.",
+   "ほかならない": "ほかならない nghĩa là 'không gì khác ngoài' và xác định bản chất (それは愛にほかならない); nó không cho suy luận về việc đèn đang sáng.",
+   "ほかなりません": "ほかなりません là dạng lịch sự 'chẳng gì khác ngoài', khẳng định bản chất; nó không nghĩa 'chắc trời đã mưa' sau 降ったに.",
+   "も": "も nghĩa là 'cũng', và にちがいない cần に; trong 係員___ちがいありません, も sẽ phá vỡ cụm và nghĩa 'ngay cả nhân viên'.",
+   "を": "を đánh dấu tân ngữ trực tiếp; cụm cần に, và 合格した___ちがいない không có động từ nào nhận tân ngữ ở đây.",
+   "をちがいない": "をちがいない không phải mẫu hợp lệ; trợ từ trước ちがいない chỉ là に, nên を không thể hoàn chỉnh 雨が降る___."
+  }
  },
  "osore-ga-aru": {
   "t": "おそれがある・かねない",
-  "x": "\"V-るおそれがある\" cảnh báo khả năng có kết quả xấu: \"台風で被害が出るおそれがあります\" (Có nguy cơ thiệt hại do bão). \"V-stem かねない\" cũng cảnh báo: \"このままでは事故が起きかねない\" (Cứ thế này có thể xảy ra tai nạn). Chỉ dùng cho điều xấu."
+  "x": "\"V-るおそれがある\" cảnh báo một kết quả xấu có thể xảy ra: \"台風で被害が出るおそれがあります\" (Có nguy cơ gây thiệt hại do bão). Danh từ cũng dùng được: \"大雨のおそれがある\" (Có nguy cơ mưa lớn). \"V-ます stem かねない\" cũng cảnh báo, nghe mang tính cá nhân hơn: \"このままでは事故が起きかねない\" (Cứ thế này thì tai nạn có thể xảy ra). Cả hai chỉ dùng cho điều xấu, không dùng cho kết quả mong đợi như đỗ kỳ thi. Đừng nhầm \"おそれ\" với \"おそろしさ\" (sự đáng sợ). So với 'có thể', đây là cảnh báo trang trọng kiểu bản tin.",
+  "mw": [
+   "おそれがある cần một kết quả xấu; dùng thể từ điển, không dùng つもり, để cảnh báo một nguy cơ.",
+   "かねない là dạng phủ định thông thường; \"かねます\" lịch sự lại có nghĩa 'không thể làm'.",
+   "Cả hai mẫu đều không hợp với kết quả tốt; hy vọng đỗ kỳ thi cần かもしれない hay はずだ."
+  ],
+  "ow": {
+   "おそろしさ": "おそろしさ nghĩa là 'sự đáng sợ' hay 'nỗi kinh hoàng' như một danh từ, không phải từ cố định chỉ 'nguy cơ'; không điền được vào 川があふれる___があります để nói nguy cơ tràn bờ.",
+   "おどろき": "おどろき nghĩa là 'sự ngạc nhiên', nên 川があふれるおどろきがあります sẽ đọc là 'có một bất ngờ' và không cảnh báo nguy hiểm.",
+   "かたい": "かたい nghĩa là 'cứng' hay 'chắc' và không phải hậu tố động từ 'がたい'; sau 起き nó không có nghĩa tai nạn có thể xảy ra.",
+   "かねます": "かねます nghĩa là 'không thể làm' trong lời từ chối lịch sự; ở 事故が起き___ nó sẽ sai, vì ta muốn nói 'hoàn toàn có thể xảy ra', không phải 'không thể xảy ra'.",
+   "かねる": "かねる nghĩa là 'không thể làm' và không phải lời cảnh báo; 事故が起きかねる nghe như 'không thể xảy ra tai nạn', nên không hợp với câu.",
+   "がたい": "がたい nghĩa là 'khó mà' (信じがたい); không theo sau 招き trong 誤解を招き___ được vì câu cần 'hoàn toàn có thể gây ra'.",
+   "こわがり": "こわがり miêu tả người nhút nhát; nó không phải từ chỉ 'nguy cơ', nên 絶滅する___がある sẽ không có nghĩa nguy cơ.",
+   "つもり": "つもり diễn tả ý định của người nói, nên 被害が出るつもりがあります sẽ có nghĩa ai đó định gây thiệt hại; không cảnh báo nguy cơ ở đây được.",
+   "ところ": "ところ nghĩa là 'nơi chốn' hay 'sắp sửa'; 絶滅するところがある sẽ nói 'có một phần bị tuyệt chủng', không phải nguy cơ tuyệt chủng.",
+   "はず": "はず diễn tả kỳ vọng rằng điều gì đó hẳn là như vậy; 情報が漏れるはずがあるので nghe lạ và trung tính, không phải cảnh báo nguy cơ.",
+   "ばかり": "ばかり nghĩa là 'chỉ' hay 'vừa mới'; 絶滅するばかりがある sai ngữ pháp và không diễn tả kết quả xấu có thể xảy ra.",
+   "まま": "まま nghĩa là 'nguyên như vậy' (cùng trạng thái); không điền được vào 絶滅する___がある vì ままがある không phải mẫu chỉ nguy cơ.",
+   "予定": "予定 nghĩa là kế hoạch hay lịch trình, nên 被害が出る予定があります sẽ nói thiệt hại đã được lên lịch; nó không phải lời cảnh báo khả năng.",
+   "得ない": "得ない (えない) nghĩa là 'không thể nào'; sau 誤解を招き nó sẽ có nghĩa 'không thể gây hiểu lầm', trái với lời cảnh báo."
+  }
  },
  "kaneru-gatai": {
   "t": "かねる・がたい: khó mà",
-  "x": "\"V-stem かねる\" từ chối một cách lịch sự: \"その意見には賛成しかねます\" (Tôi khó có thể tán thành ý kiến đó). \"V-stem がたい\" nói điều gì khó làm về mặt tình cảm: \"信じがたい話\" (câu chuyện khó tin). Đừng nhầm かねる với かねない nghĩa là 'rất có thể'."
+  "x": "\"V-ます stem かねる\" từ chối lịch sự hoặc nói không thể làm gì đó: \"その意見には賛成しかねます\" (Tôi không thể tán thành ý kiến đó). \"V-ます stem がたい\" nói việc gì đó khó làm, thường vì lý do cảm xúc hoặc đạo đức: \"信じがたい話\" (một câu chuyện khó tin). \"お答えしかねます\" (Tôi không thể trả lời) là cụm điển hình trong công việc. Cùng thân từ đó với phủ định, \"かねない\", nghĩa ngược lại, 'rất có thể xảy ra'. Đừng nhầm lẫn. Cả hai đều trang trọng; với sự dễ hoặc khó thường ngày hãy dùng \"やすい\" hoặc \"にくい\".",
+  "mw": [
+   "かねる đã mang nghĩa 'không thể'; thêm phủ định ません sẽ đảo thành 'rất có thể', không còn là lời từ chối.",
+   "Thân từ trước かねる phải là thân động từ như 答え hoặc しかね; chỉ 'お答え' trơn thì không dùng được.",
+   "やすい nghĩa là 'dễ làm' và có nghĩa ngược với がたい; dùng がたい cho 'khó tin'."
+  ],
+  "ow": {
+   "かけます": "かけます nghĩa là 'bắt đầu làm' hoặc 'treo', nên 返品には応じかけます sẽ nói 'tôi bắt đầu chấp nhận trả hàng', không phải 'tôi không thể chấp nhận'.",
+   "かねて": "かねて nghĩa là 'từ lâu' hoặc 'trước đó'; đây là một từ khác, và 賛成しかねて không thể kết thúc một câu lịch sự từ chối.",
+   "かねない": "かねない nghĩa là 'rất có thể làm' (khả năng xấu), ngược với かねる; nó không thể diễn tả 'khó hiểu' trong câu 理解し___.",
+   "かねません": "かねません là 'rất có thể' lịch sự, ngược với かねます; ở đây người nói đang từ chối, nên 賛成しかねません sẽ nghĩa là 'rất có thể tán thành'.",
+   "かねよう": "かねよう là đuôi giống thể ý chí không dùng với かねる; nó không tạo thành lời từ chối lịch sự sau 賛成し.",
+   "がたく": "がたく là dạng trạng từ, nên cần động từ hoặc は theo sau; 信じがたく話ですが sẽ sai ngữ pháp trước 話 với です.",
+   "がたけれ": "がたけれ chỉ là thân điều kiện (がたければ), nên không đứng một mình trước 話ですが trong 信じ___話ですが.",
+   "がたさ": "がたさ là danh từ nghĩa là 'độ khó', nên 信じがたさ話ですが không nối tự nhiên với 話; cần dạng tính từ がたい.",
+   "きれます": "きれます nghĩa là 'có thể làm xong' hoặc 'bị đứt'; 返品には応じきれます sẽ nói 'tôi có thể chấp nhận trả hàng hoàn toàn', ngược với lời từ chối.",
+   "しかけます": "しかけます nghĩa là 'bắt đầu làm' hoặc 'bố trí', không phải lời từ chối; 答えしかけます sẽ nói 'tôi bắt đầu trả lời', không phải từ chối lịch sự cần có.",
+   "しかねません": "しかねません nghĩa là 'rất có thể làm', ngược với しかねます; お答えしかねません sẽ nói 'tôi rất có thể trả lời', không phải từ chối câu hỏi.",
+   "しかねよう": "しかねよう không phải dạng lịch sự dùng trong tiếng Nhật công việc; sau お答え lời từ chối cần しかねます, không phải しかねよう.",
+   "すぎます": "すぎます nghĩa là 'quá mức' (飲みすぎます); 私一人では決めすぎますので sẽ nói 'tôi quyết định quá nhiều', không đưa ra lý do để hỏi sếp.",
+   "っぽい": "っぽい nghĩa là 'có vẻ như' và gắn vào danh từ; 理解しっぽい sai ngữ pháp và không diễn tả 'khó hiểu'.",
+   "やすい": "やすい nghĩa là 'dễ làm', ngược với がたい; 行動は理解しやすい sẽ nói dễ hiểu, mâu thuẫn với 'tôi không biết anh ấy nghĩ gì'.",
+   "やすいです": "やすいです nghĩa là 'dễ làm' và lịch sự; 決めやすいですので sẽ nói quyết định là dễ, nhưng câu nói người nói không thể tự quyết một mình."
+  }
  },
  "zaru-wo-enai": {
   "t": "ざるを得ない: đành phải",
-  "x": "\"V-ざるを得ない\" nghĩa là không thể không làm, trái với ý muốn: \"会社の命令なので、行かざるを得ません\" (Là lệnh của công ty nên tôi đành phải đi). Dùng thân từ ない với ざる; する thành せざる."
+  "x": "\"V-ざるを得ない\" nghĩa là bạn không thể không làm, trái với ý muốn, vì hoàn cảnh không còn lựa chọn khác: \"会社の命令なので、行かざるを得ません\" (Đó là lệnh của công ty nên tôi buộc phải đi). Gắn \"ざる\" vào thân ない đã bỏ \"ない\" (\"行かない\" thành \"行かざる\"); \"する\" bất quy tắc: \"せざるを得ない\". Nó trang trọng và hơi mang giọng văn viết. Người học hay giữ \"ない\" hay thêm \"ざる\" vào \"する\". So sánh \"ないわけにはいかない\" (bổn phận hay áp lực xã hội) và \"ずにはいられない\" (cảm xúc bạn không kìm được).",
+  "mw": [
+   "ざる đã chứa nghĩa phủ định, nên phải bỏ ない: 行かざる, không bao giờ là 行かないざる.",
+   "する bất quy tắc và thành せ trước ざる, nên 中止するざる sai và 中止せざるを得ない đúng.",
+   "Sau thân động từ gắn ざる trực tiếp, nên 認めなくざる sai; dạng đúng là 認めざるを得ない."
+  ],
+  "ow": {
+   "いられない": "いられない xuất hiện trong ずにはいられない cho cảm xúc không kiềm chế được, nhưng trong các vế này phần kết cố định sau ざる là を得ない, nên いられない không hợp.",
+   "すまない": "すまない thuộc ずにはすまない ('không thể thoát nếu không làm'), nhưng các câu ở đây kết thúc bằng ざるを得ない, nên すまない không hợp.",
+   "ず": "ず là thân phủ định cổ dùng trong ずに hay ずには, nhưng trước を得ない từ cần là ざる, nên ず không hợp với các câu này.",
+   "ずに": "ずに nghĩa là 'mà không làm', không nối trực tiếp với を得ない được; các câu này cần ざる để diễn đạt việc buộc phải làm.",
+   "できない": "できない nghĩa là 'không thể làm' và thay cho 得ない như phần kết cố định, nhưng cụm cố định là ざるを得ない, nên できない không hoàn chỉnh chỗ trống ở câu cuối.",
+   "ない": "ない là phủ định thường và không nối với を得ない ở đây; thân ない phải đổi thành ざる, như 行かざるを得ない, không phải 行かないを得ない.",
+   "ないで": "ないで nghĩa là 'mà không làm' và kết thúc một vế, nên không nối động từ với を得ない được; mẫu cố định trong các câu này cần ざる.",
+   "なく": "なく là phủ định dạng trạng ngữ ('không làm'), một dạng khác với ざる, nên 行かなくを得ません sai ngữ pháp và không hợp với vế câu.",
+   "ぬの": "ぬの không phải dạng của điểm ngữ pháp này; ぬ cổ xuất hiện trong ぬ+danh từ, nhưng ở đây ざる phải đứng trước を得ない, nên ぬの sai.",
+   "まい": "まい diễn tả ý định hay phỏng đoán phủ định ('sẽ không'), nên không truyền đạt được rằng bạn buộc phải đi bộ về nhà hay hủy; cần ざる."
+  }
  },
  "nai-wake-ni-wa": {
   "t": "ないわけにはいかない",
-  "x": "\"V-ないわけにはいかない\" nghĩa là không thể tránh làm vì nghĩa vụ hay hoàn cảnh: \"今日は出席しないわけにはいきません\" (Hôm nay tôi không thể không tham dự). Dạng đối lập \"V-るわけにはいかない\" nghĩa là không thể làm."
+  "x": "\"V-ないわけにはいかない\" nghĩa là bạn không thể tránh làm vì bổn phận, lời hứa hoặc kỳ vọng xã hội: \"今日は出席しないわけにはいきません\" (Hôm nay tôi không thể không có mặt). Dùng thể phủ định thường trước \"わけにはいかない\", và đuôi lịch sự là \"いきません\". Mẫu đối ứng \"V-るわけにはいかない\" nghĩa là bạn không thể làm: \"友人の頼みだから、断るわけにはいかない\" (Là lời nhờ của bạn nên tôi không thể từ chối). Đừng thay \"わけ\" bằng \"はず\" hay \"こと\", và động từ cuối là \"いかない\", không phải \"ならない\". So sánh \"ざるを得ない\" (trang trọng hơn) và \"ないではいられない\" (cảm xúc).",
+  "mw": [
+   "Phủ định phải là ない trước わけ, nên 出席しなくわけには là sai và 出席しないわけには là đúng.",
+   "Danh từ cố định là わけ, không phải はず, nên 断るはずにはいかない là sai và 断るわけにはいかない là đúng.",
+   "Đuôi cố định là いかない/いきません; ならない thuộc các mẫu khác, nên わけにはならない là sai."
+  ],
+  "ow": {
+   "いられない": "いられない thuộc ずにはいられない cho cảm xúc không kiềm chế được, nhưng sau わけには thành ngữ kết thúc bằng いかない, nên いられない không hợp với câu đám cưới.",
+   "こと": "こと danh hóa động từ, nhưng thành ngữ cần わけ trước にはいかない, nên 断ることにはいかない và 勉強しないことにはいかない nghe sai ở đây.",
+   "すまない": "すまない xuất hiện trong ずにはすまない, một mẫu khác; sau わけには đuôi cố định là いかない, nên すまない không hợp với câu đám cưới.",
+   "ず": "ず là thể phủ định cổ xuất hiện trong ずにはいられない; trước わけにはいきません cần ない thường, nên 出席しず sai ngữ pháp.",
+   "た": "た là thể quá khứ và diễn tả hành động đã hoàn thành, nhưng mẫu này cần phủ định thường ない trước わけ, nên 働かたわけには là không thể.",
+   "つもり": "つもり nghĩa là 'ý định', nên 断るつもりにはいかない phá vỡ thành ngữ; danh từ phải là わけ để diễn tả bạn không thể tránh hay làm.",
+   "ところ": "ところ nghĩa là 'nơi chốn' hoặc 'thời điểm', nên 手伝わないところにはいかない không có nghĩa bổn phận; thành ngữ cần わけ ở chỗ trống.",
+   "なく": "なく là dạng phủ định trạng từ và không thể gắn vào わけには; 出席しなくわけには sai ngữ pháp, nên cần ない ở câu đầu.",
+   "なくて": "なくて nối các mệnh đề ('không làm, và'), nên 働かなくてわけには sai ngữ pháp; phủ định thường ない phải đứng ngay trước わけにはいかない.",
+   "ならない": "ならない xuất hiện trong なければならない, nhưng thành ngữ わけには phải kết thúc bằng いかない, nên ならない không hoàn chỉnh câu đám cưới.",
+   "はず": "はず nghĩa là 'hẳn là' hoặc 'được kỳ vọng', nên 勉強しないはずにはいかない vô nghĩa; thành ngữ cần わけ để diễn tả bổn phận không thể thoát.",
+   "もの": "もの nghĩa là 'vật' hoặc đưa ra lời bào chữa, nên 手伝わないものにはいかない không diễn tả bổn phận; わけ là danh từ bắt buộc trong thành ngữ này."
+  }
  },
  "zu-ni-wa-irarenai": {
   "t": "ないではいられない・ずにはいられない",
-  "x": "\"V-ないではいられない\" và \"V-ずにはいられない\" nghĩa là không thể không làm vì cảm xúc mạnh: \"その話を聞いて、笑わずにはいられませんでした\" (Nghe câu chuyện đó, tôi không thể không cười). する thành せずには."
+  "x": "\"V-ないではいられない\" và \"V-ずにはいられない\" nghĩa là bạn không thể không làm điều gì vì cảm xúc hay xung động mạnh: \"その話を聞いて、笑わずにはいられませんでした\" (Nghe câu chuyện đó, tôi không thể không cười). Cả hai gắn vào thân ない; \"ず\" là dạng trang trọng, văn viết hơn, và \"する\" thành \"せずには\". Người học hay trộn các phần: \"ないには\" và \"ずでは\" là sai. Phần kết phải là \"いられない\", không phải \"ならない\". So sánh \"ざるを得ない\" (không có lựa chọn) và \"ないわけにはいかない\" (bổn phận): mẫu này nói về cảm xúc, không phải nghĩa vụ.",
+  "mw": [
+   "Dùng ずに với には, hoặc ないで với は; trộn chúng cho 笑わないには, sai, nên 笑わずにはいられない mới đúng.",
+   "ないで và いられない thuộc mẫu khác, nên trộn thành 撮らないでいられない phá thành ngữ; dùng ずにはいられない.",
+   "Phần kết phải là いられない, vì ならない không có nghĩa không thể không làm; 助けずにはならない sai."
+  ],
+  "ow": {
+   "ありえない": "ありえない nghĩa là 'không thể' hay 'không thể xảy ra', nên 助けないではありえない không có ý xung động không kiềm chế được; cần phần kết いられない.",
+   "くれない": "くれない nghĩa là 'sẽ không cho/làm cho tôi', nên 助けないではくれない đổi nghĩa thành một lời từ chối; thành ngữ cần いられない để chỉ xung động.",
+   "ざる": "ざる xuất hiện trong ざるを得ない, nhưng trước はいられなかった hay にはいられない dạng đúng là ず, nên 泣かざるにはいられなかった sai.",
+   "ずで": "ずで không tồn tại như một từ nối trong thành ngữ này; ずに phải đứng trước は, nên 吹き出さずではいられなかった và 笑わずでは sai ngữ pháp.",
+   "な": "な là mệnh lệnh phủ định ('đừng'), nên 泣かなにはいられなかった sai ngữ pháp; thành ngữ cần ず trước にはいられなかった.",
+   "ないに": "ないに không phải dạng nối; thành ngữ cần ずに hay ないで, nên 笑わないにはいられませんでした và 吹き出さないにはいられなかった sai.",
+   "なかった": "なかった là phủ định quá khứ, nên 撮らなかったにはいられない trộn thì vào thành ngữ; thân phải là ず trước にはいられない.",
+   "なかったに": "なかったに sai ngữ pháp vì phủ định quá khứ không nối với に được; thành ngữ cần ず hay ない ở thân trước は.",
+   "なく": "なく là phủ định dạng trạng ngữ, nên 泣かなくにはいられなかった sai ngữ pháp; thành ngữ cần ず trước にはいられなかった.",
+   "なくて": "なくて nối các vế ('không làm, và'), nên 笑わなくてはいられませんでした và 読まなくていられない mất nghĩa xung động không cưỡng lại được.",
+   "ならない": "ならない xuất hiện trong なければならない hay てならない, nhưng ở đây thành ngữ cần いられない, nên 助けないではならない không có nghĩa không thể không làm."
+  }
  },
  "te-tamaranai": {
   "t": "てたまらない・てしかたがない",
-  "x": "\"V-て/Aくてたまらない\" nói cảm giác hay cảm xúc không chịu nổi: \"眠くてたまりません\" (Tôi buồn ngủ không chịu nổi). てしかたがない cũng tương tự: \"心配でしかたがない\". Chủ yếu dùng cho cảm giác của chính người nói."
+  "x": "\"V-て/A-くて/Na-でたまらない\" nói rằng một cảm giác hay cảm giác cơ thể mạnh đến mức người nói gần như không chịu nổi: \"眠くてたまりません\" (Tôi buồn ngủ không chịu nổi). \"しかたがない\" hoạt động gần giống: \"心配でしかたがない\" (Tôi lo đến mức không chịu nổi). Dùng くて sau tính từ đuôi i, で sau tính từ đuôi na, và \"V-たくてたまらない\" cho mong muốn: \"行きたくてたまらない\" (Tôi muốn đi muốn chết). Nó thuật lại trạng thái của chính người nói; với người khác thêm \"ようだ\" hay \"そうだ\". 'Rất buồn ngủ' thông thường là \"とても眠い\", mạnh nhưng chưa đến mức không chịu nổi.",
+  "mw": [
+   "Tính từ đuôi i phải đổi sang dạng くて trước たまらない; thân thường 眠い không nối với nó được.",
+   "Tính từ đuôi na như 心配 nối bằng で, không phải くて; くて chỉ gắn vào tính từ đuôi i.",
+   "Mẫu này nêu cảm xúc của chính người nói, nên câu về người khác cần đuôi truyền đạt hay phỏng đoán như ようだ."
+  ],
+  "ow": {
+   "ありかた": "ありかた nghĩa là \"cách tồn tại\" và không liên quan đến thành ngữ \"しかたがない\"; trong 嬉しくて___がない chỉ しかた tạo nên cụm cố định.",
+   "かまいません": "かまいません nghĩa là \"không sao\", nên 不安でかまいません sẽ nói lo lắng cũng được, không phải không chịu nổi.",
+   "かまわない": "かまわない nghĩa là \"tôi không bận tâm\", không thể diễn tả cái nóng không chịu nổi; câu cần たまらない sau 暑くて.",
+   "しかく": "しかく (tư cách, hay hình vuông) không kết hợp với がない để thành thành ngữ; しかくがない sẽ có nghĩa \"không có giấy phép\".",
+   "しかけ": "しかけ nghĩa là cơ cấu hay mánh khóe; しかけがない sẽ có nghĩa \"không có mánh khóe\", không phải lo lắng không thể tránh.",
+   "しがち": "しがち nghĩa là \"có xu hướng làm\" và theo sau là だ hay な, không phải がない, nên không diễn tả cảm giác không chịu nổi ở đây.",
+   "しれない": "しれない chỉ dùng trong かもしれない (\"có thể\"); 暑くてしれない không phải câu và không cho cảm giác không chịu nổi.",
+   "すまない": "すまない nghĩa là \"xin lỗi\" hay \"không xong\"; 暑くてすまない không nói rằng cái nóng không chịu nổi.",
+   "すみません": "すみません là lời xin lỗi, nên 不安ですみません sẽ có nghĩa \"xin lỗi vì đã lo lắng\", không phải chờ một mình là không chịu nổi.",
+   "たまった": "たまった là quá khứ của 溜まる (\"chất đống\"); nó không diễn tả cảm giác hiện tại, và cần phủ định たまらない.",
+   "たまって": "たまって là thể て của 溜まる và không thể kết thúc câu; thành ngữ cần phủ định たまらない sau 渇いて.",
+   "たまっています": "たまっています nghĩa là \"đã chất đống\" (như căng thẳng hay bụi), không phải \"không chịu nổi\"; 眠くてたまっています vô nghĩa ở đây.",
+   "たまりました": "たまりました là quá khứ khẳng định của 溜まる; thành ngữ luôn ở dạng phủ định, nên 眠くてたまりました sai.",
+   "たまります": "たまります là 溜まる khẳng định (\"chất đống\"); thiếu phần ない, 眠くてたまります không có nghĩa buồn ngủ không chịu nổi.",
+   "たまる": "たまる là \"tích tụ\" khẳng định thể thường; thành ngữ cần phủ định たまらない, nên 喉が渇いてたまる sai.",
+   "ちがいません": "ちがいません nghĩa là \"chắc chắn là\" và cần động từ hay danh từ đứng trước; 不安でちがいません không có nghĩa lo lắng không chịu nổi.",
+   "みかた": "みかた (quan điểm, hay đồng minh) không tạo thành thành ngữ; 嬉しくてみかたがない vô nghĩa khi vui mừng trước tin tức.",
+   "やりかた": "やりかた nghĩa là \"cách làm\"; やりかたがない sẽ nói không có phương pháp, không phải niềm vui không thể kìm nén."
+  }
  },
  "tagaru-garu": {
   "t": "たがる・がる: mong muốn của ngôi thứ ba",
-  "x": "\"たい\" không thể diễn tả trực tiếp mong muốn của người khác. Với ngôi thứ ba dùng \"V-たがる\": \"子どもは新しいおもちゃを欲しがっています\" (Đứa trẻ muốn món đồ chơi mới). Với cảm giác dùng \"A-がる\": \"寒がる\" (thấy lạnh). Ngôi thứ nhất dùng たい."
+  "x": "\"たい\" và \"ほしい\" nêu mong muốn của chính người nói và nghe gượng khi nói về người thứ ba. Để thuật lại điều người khác muốn, dùng \"V-たがる\" hay \"ほしがる\": \"弟はカレーを食べたがっています\" (Em trai tôi muốn ăn cà ri). Với các cảm xúc khác, bỏ い cuối hay đuôi của tính từ và thêm \"がる\": \"怖がる\" (sợ), \"寒がる\" (thấy lạnh). Dạng tiếp diễn \"ている\" thường dùng cho trạng thái hiện tại. Đừng nói \"私は食べたがっています\" về chính mình, và đừng giữ い như \"怖いがる\". \"たがる\" cho thấy hành vi bên ngoài nhìn thấy được, không phải suy nghĩ ẩn bên trong.",
+  "mw": [
+   "たい chỉ miêu tả mong muốn của chính người nói, nên với em trai phải chuyển sang たがっています để thuật lại điều em muốn.",
+   "がる gắn vào thân tính từ, nên 怖い mất い và thành 怖がる; 怖いがる không phải từ.",
+   "たがる dùng để quan sát người khác, nên dùng cho chính mình nghe lạ; với 私 hãy dùng dạng たい thông thường."
+  ],
+  "ow": {
+   "いがる": "いがる giữ đuôi tính từ い, nhưng がる phải gắn vào thân; 欲しいがる không phải từ trong 弟はすぐに新しい靴を欲し___.",
+   "いて": "いて không thể theo sau 怖 hay 欲し để chỉ trạng thái; 犬が雷の音を怖いています sai ngữ pháp và thiếu mẫu がっています.",
+   "がります": "がります là hiện tại lịch sự không có ている; trong 妹は暗い所を___ câu cần cụm động từ như 怖がっています cho trạng thái hiện tại, ở đây đáp án là dạng dài hơn.",
+   "くがる": "くがる thêm く trước がる, là sai; thân của 欲しい là 欲し, nên 欲しくがる không thể hình thành trong câu này.",
+   "くて": "くて nối các vế và không thể thuật lại về người thứ ba; 犬が雷の音を怖くています sai ngữ pháp và cảm xúc của con chó cần がって.",
+   "そうで": "そうで nghĩa là 'trông có vẻ', chuyển nghĩa sang vẻ bề ngoài; 欲しそうでいます không nói rằng đứa trẻ muốn món đồ chơi.",
+   "たいで": "たいで để dạng たい dở dang và không thể theo sau bởi います; 食べたいでいます sai ngữ pháp khi nói về em trai.",
+   "たいます": "たいます không phải từ, vì たい là tính từ và đi với です, không phải ます; 着たいます không thuật lại được điều em gái tôi muốn.",
+   "たがって": "たがって sẽ gắn đuôi mong muốn vào 怖 trong 犬が雷の音を怖___います; sợ là cảm xúc đi với がって, không phải mong muốn với たがって.",
+   "たがり": "たがり là thân giống danh từ hay dạng nối; 食べたがりいます sai ngữ pháp, vì ている cần thể て たがって.",
+   "たがる": "たがる gắn vào thân động từ (食べたがる) nhưng 欲し là tính từ, nên 欲したがる lạ; tính từ cần がる trực tiếp.",
+   "たくて": "たくて thể hiện mong muốn của người nói, nên 食べたくています sai với em trai và câu cần たがって cho người thứ ba.",
+   "ほしいます": "ほしいます trộn tính từ ほしい với ます, điều không được phép; 着ほしいます không phải từ để nói điều em gái tôi muốn.",
+   "怖いです": "怖いです nêu nỗi sợ của chính tôi hay một sự thật chung; nó không chỉ ra em gái tôi là người cảm thấy, và 妹は暗い所を怖いです sai ngữ pháp với を.",
+   "怖くています": "怖くています trộn thể く của tính từ với いる, sai ngữ pháp; cần dạng động từ 怖がっています.",
+   "怖たがっています": "怖たがっています sai khi thêm たがる vào thân tính từ; 怖 nhận がる, như 怖がっています, không phải 怖たがる."
+  }
  },
  "bekarazu": {
   "t": "べからず・てはならない: cấm đoán trong văn viết",
-  "x": "\"V-るべからず\" và \"V-てはならない\" là lời cấm trong văn viết, trên biển báo và quy định: \"芝生に入るべからず\" (Cấm vào bãi cỏ). \"ここでたばこを吸ってはならない\". Cứng hơn ～てはいけません. する dùng するべからず."
+  "x": "\"V-るべからず\" và \"V-てはならない\" là các lời cấm viết trên biển báo, thông báo và quy định. \"べからず\" gắn vào thể từ điển: \"芝生に入るべからず\" (Không được giẫm lên cỏ); động từ する thành \"するべからず\". \"てはならない\" dùng thể te cộng は: \"ここでたばこを吸ってはならない\" (Không được hút thuốc ở đây). Cả hai đều cứng hơn \"てはいけません\" và không dùng trong lời nói thân mật. Lỗi thường gặp là dùng thể quá khứ hoặc thể て trước べからず, hoặc thay は bằng も, khiến nghĩa thành kiểu cho phép \"even if you do, it is fine\" (dù làm cũng không sao).",
+  "mw": [
+   "べからず đi sau thể từ điển của động từ, nên dạng quá khứ như 捨てた đứng trước nó là sai.",
+   "てはならない cần thể te của động từ ngay phía trước, nên thêm る trước て, như 入るて, là sai ngữ pháp.",
+   "Thay は bằng も làm nghĩa thành \"dù có làm\"; lời cấm cần は đối chiếu trong ては."
+  ],
+  "ow": {
+   "ざる": "ざる là dạng phủ định bổ nghĩa cổ dùng trước danh từ (như trong 知られざる); nó không thể kết thúc một biển báo, nên 入るざる là sai.",
+   "ずして": "ずして nghĩa là \"mà không làm\" và theo sau là một mệnh đề khác; 止めるずして không cấm đỗ xe và không thể kết thúc câu.",
+   "ずは": "ずは nghĩa là \"nếu không\" và để câu ở dạng điều kiện; 泳いずはならない sai ngữ pháp và không cấm bơi.",
+   "たら": "たら diễn tả \"nếu hoặc khi\", nên 話したらならない sai ngữ pháp và không nói rằng việc kể bí mật bị cấm.",
+   "てから": "てから nghĩa là \"sau khi làm\", nên 泳いてからならない sai ngữ pháp và không thể nói rằng bơi ở đây bị cấm.",
+   "ても": "ても nghĩa là \"dù có\"; 話してもならない (thiếu は đối chiếu) không tạo thành lời cấm và nghe như \"dù có kể thì cũng không phải vậy\".",
+   "に": "に là trợ từ chỉ đích hoặc nơi chốn; 暴力を振るってにならない không tạo thành lời cấm, vì lời cấm cần は sau thể te.",
+   "ぬ": "ぬ là đuôi phủ định cổ của động từ; 入るぬ không phải mẫu biển báo cố định, mẫu này cần べからず sau thể từ điển.",
+   "ぬまま": "ぬまま nghĩa là \"mà không làm\"; 止めるぬまま không nêu lệnh cấm, và biển báo cần べからず sau 止める.",
+   "へ": "へ đánh dấu phương hướng; 暴力を振るってへならない sai ngữ pháp vì lời cấm cần は đối chiếu sau て.",
+   "まじき": "まじき là tính từ văn chương nghĩa là \"không xứng đáng\" và theo sau là danh từ (許すまじき行為); nó không thể kết thúc câu 張り紙をするまじき.",
+   "を": "を đánh dấu tân ngữ; 暴力を振るってをならない sai ngữ pháp, vì lời cấm cần は giữa て và ならない."
+  }
  },
  "moraemasenka": {
   "t": "てもらえませんか・ていただけませんか",
-  "x": "\"V-てもらえませんか\" hỏi lịch sự xem ai đó có thể làm gì cho mình không. \"V-ていただけませんか\" lịch sự hơn: \"資料を送っていただけませんか\" (Anh có thể gửi tài liệu cho tôi được không?). Dạng câu hỏi phủ định nhẹ nhàng hơn ください."
+  "x": "\"V-てもらえませんか\" và \"V-ていただけませんか\" lịch sự hỏi xem ai đó có thể làm gì cho bạn không. Gắn vào thể te: \"道を教えていただけませんか\" (Anh có thể chỉ đường cho tôi không?). \"いただく\" là dạng khiêm nhường của \"もらう\", nên dùng với thầy giáo, khách hàng và sếp; \"もらえませんか\" hợp với đồng nghiệp và người lạ ngang hàng. Câu hỏi phủ định nhẹ nhàng hơn \"ください\" vì cho người nghe quyền từ chối. Lỗi hay gặp là \"あげる\": \"説明してあげませんか\" (Để tôi giải thích cho nhé?) là đề nghị giúp của chính mình thay vì nhờ. Khiêm nhường \"いたす\" và \"まいる\" không thể thay họ \"もらう\" ở đây.",
+  "mw": [
+   "あげる cho ai đó ơn của chính mình, nên 説明してあげませんか là đề nghị giúp chứ không phải nhờ thầy giáo; hãy dùng いただけませんか.",
+   "いたしません là dạng khiêm nhường của する và không thể theo sau thể te để tạo lời nhờ; đuôi nhờ là いただけませんか.",
+   "もらえませんか ổn với đồng nghiệp, nhưng với chủ tịch công ty thì quá suồng sã; いただけませんか khiêm nhường hợp với khoảng cách địa vị."
+  ],
+  "ow": {
+   "あげませんか": "あげませんか nghĩa là 'để tôi làm cho nhé?', lời đề nghị từ người nói, nhưng các câu này nhờ người khác làm ơn, nên sai.",
+   "あげられませんか": "あげられませんか hỏi người nói có không thể cho hay làm cho người khác không, chứ không phải người nghe có thể làm cho người nói, nên sai trong các lời nhờ này.",
+   "いたし": "いたし là thân khiêm nhường của する và không thể đặt sau thể te để tạo lời nhờ; ていたしませんか không nhờ ơn, nên sai ở đây.",
+   "いたしませんか": "いたしませんか là khiêm nhường 'Để tôi làm nhé?', hành động của chính người nói, nên không thể nhờ thầy giáo hay người lạ giải thích, gửi hoặc làm gì cho bạn.",
+   "いたせ": "いたせ không phải dạng có thể đứng trước ますか trong các câu này; ていたせますか không phải mẫu nhờ vả, trong khi cần いただけ để nhờ người kia.",
+   "さしあげ": "さしあげ là dạng khiêm nhường của あげる, nghĩa là cho cấp trên, nên ていさしあげませんか sẽ là người nói làm ơn, không phải nhờ.",
+   "さしあげませんか": "さしあげませんか đề nghị làm ơn của chính bạn cho cấp trên, 'Để tôi làm cho ngài nhé?'; các câu này nhờ người nghe hành động, nên không phù hợp.",
+   "まいり": "まいり là dạng khiêm nhường của 行く hoặc 来る, nghĩa là đi hoặc đến; nó không thể diễn tả lời nhờ sau thể te, nên không phù hợp trong các câu này.",
+   "まいれ": "まいれ là dạng khả năng của まいる (đi hoặc đến một cách khiêm nhường) và không tạo lời nhờ; ở câu ký vào đây cần いただけますか.",
+   "やれませんか": "やれませんか là dạng khả năng suồng sã của やる (làm), nghĩa là 'anh không làm được sao?'; nó không dùng động từ nhận cần cho lời nhờ lịch sự và nghe cộc lốc."
+  }
  },
  "moshi-ba-tara": {
   "t": "もし〜たら・ば・なら",
-  "x": "\"もし\" đánh dấu giả định và đi cùng たら, ば hoặc なら: \"もし宝くじに当たったら、世界旅行をします\" (Nếu trúng số, tôi sẽ đi du lịch vòng quanh thế giới). たら rộng nhất; ば hợp với điều kiện chung; なら nêu một chủ đề."
+  "x": "\"もし\" đánh dấu một giả thuyết và đi cùng \"たら\", \"ば\" hoặc \"なら\" ở cuối mệnh đề. \"たら\" là rộng nhất: gắn vào thể quá khứ thường, như \"雨が降ったら\" (nếu trời mưa). \"ば\" đổi đuôi động từ sang hàng e, \"あれば\" (nếu có), và \"なければ\" cho phủ định. \"なら\" tiếp lấy điều người kia vừa nói: \"君が行かないなら\" (nếu cậu không đi). Lỗi hay gặp là gắn たら vào thể từ điển, \"降るたら\". Khác với \"と\", mệnh đề có もし có thể theo sau bởi mong muốn, lời nhờ hoặc quyết định.",
+  "mw": [
+   "たら gắn vào thể quá khứ thường, nên あるたら là sai; động từ phải là あったら, hoặc dùng あれば cho dạng ば.",
+   "降る là thể từ điển; たら cần thể quá khứ 降った, nên 降るたら không đúng ngữ pháp ở bất kỳ văn phong nào.",
+   "Dạng ば phủ định là なければ, không phải ないば; đuôi ない đổi thành なければ."
+  ],
+  "ow": {
+   "たら": "Trong câu có あれ___ hoặc なけれ___, thân ば đã được cho sẵn nên たら không thể gắn vào; và trong câu 'cậu không đi' cần なら.",
+   "たり": "たり liệt kê hành động, 'làm A và B', và không thể mở đầu mệnh đề điều kiện, nên không phù hợp sau もし trong các câu này.",
+   "ては": "ては chỉ hành động lặp lại hoặc lời cảnh báo 'nếu làm X thì không tốt', nhưng các câu này nêu giả thuyết trung tính, nên không phù hợp.",
+   "ても": "ても nghĩa là 'dù có', sự nhượng bộ, đảo ngược kết quả mong đợi; các câu này cho 'nếu A thì B' đơn giản, nên ても sai.",
+   "と": "と cho kết quả tự nhiên hoặc tự động và không thể dẫn đến lời nhờ, mong muốn hay 'tôi sẽ giúp' như các câu này, nên không phù hợp sau もし.",
+   "ながら": "ながら nghĩa là 'vừa làm', hai hành động cùng lúc, nên không thể tạo mệnh đề 'nếu' sau もし trong các câu này.",
+   "なら": "なら theo sau vị ngữ thường hoặc danh từ và đáp lại thông tin đã biết; nó không gắn được vào thân quá khứ 当たっ, 降っ hoặc 着い, nên không phù hợp.",
+   "ば": "ば không gắn được vào thân quá khứ 当たっ, 降っ hoặc 着い; nó cần đuôi hàng e, như あれば, nên trong các câu này cần たら.",
+   "ほど": "ほど nghĩa là 'đến mức', dấu hiệu mức độ, và không tạo mệnh đề điều kiện, nên sai sau もし trong các câu này."
+  }
  },
  "to-sureba": {
   "t": "とすれば・としたら・とすると",
-  "x": "\"A とすれば/としたら/とすると B\" nghĩa là 'nếu giả sử A thì B': \"行くとしたら、いつがいいですか\" (Nếu đi thì khi nào là tốt?). Nói về giả định chưa thành sự thật; B là suy nghĩ hay câu hỏi, không phải kết quả."
+  "x": "\"A とすれば/としたら/とすると B\" nghĩa là 'nếu giả sử A thì B'. Gắn \"と\" vào thể thường, rồi các dạng của する: \"行くとしたら、いつがいいですか\" (Nếu đi thì khi nào là tốt?). A là giả định, chưa phải sự thật, nên B là ý kiến, câu hỏi hay suy luận, không bao giờ là hành động đã xảy ra. \"としたら\" thân mật nhất, \"とすれば\" trang trọng hơn, và \"とすると\" thường rút ra kết luận: \"本当だとすると、大変です\" (Nếu là thật thì nghiêm trọng). Lỗi hay gặp là dạng する sai, như \"とするば\". Khác với \"もし〜たら\", nó nhấn mạnh rằng bạn chỉ đang giả định.",
+  "mw": [
+   "Các dạng là としたら, とすれば và とすると; すたら trộn sai thân する và không phải từ, nên dùng としたら.",
+   "B sau とすれば là phán đoán hay câu hỏi về giả định, nên sự thật quá khứ như 借りました không theo sau được; hãy hỏi điều gì sẽ tốt.",
+   "Thể ば của する là すれば, không phải するば; cụm đúng là とすれば."
+  ],
+  "ow": {
+   "おかげで": "おかげで nêu nguyên nhân cho kết quả tốt sau khi việc gì đã xảy ra; không nêu được giả định như 'nếu chúng ta đi', nên không hợp ở đây.",
+   "くせに": "くせに nghĩa là 'mặc dù' với giọng chê trách, về một sự đối lập có thật, nên không đưa ra được giả định trước câu hỏi như いつがいいですか.",
+   "した": "した là quá khứ thể thường của する; trong câu về tin đồn, と kết thúc cần する hiện tại để tạo とすると, và ないとしたと sẽ biến giả định thành sự thật quá khứ, nên sai.",
+   "して": "して là thể て của する và chỉ nối các vế; câu về tin đồn cần する thể thường trước と cuối để hoàn thành mẫu とすると, nên ないとしてと không hợp lệ.",
+   "しては": "しては nêu sự lặp lại hay lời cảnh báo như 'nếu làm X thì không tốt', nên không tạo được giả định trung tính 'nếu mọi người tham dự'.",
+   "しながら": "しながら nghĩa là 'vừa làm', hai hành động đồng thời, nên không tạo được giả định 'nếu mọi người tham dự' trong câu này.",
+   "しなくて": "しなくて là thể て phủ định 'không làm và', nối lý do hay trình tự chứ không phải giả định; không hợp với câu 'nếu mọi người tham dự'.",
+   "しよう": "しよう là thể ý chí 'hãy làm' hay 'tôi sẽ làm'; nó không xuất hiện trong mẫu と___と, vốn cần thể thường する trước と cuối.",
+   "せいで": "せいで đổ lỗi kết quả xấu cho một nguyên nhân đã xảy ra; nó không nêu được giả định, nên 'nếu câu chuyện của anh ấy là thật' không dùng được.",
+   "ところで": "ところで nghĩa là 'nhân tiện' hay 'dù có', và không đặt ra giả định trước câu hỏi như いつがいいですか, nên không hợp.",
+   "にしては": "にしては nghĩa là 'so với', đánh giá theo một chuẩn, như 'giỏi so với người mới học'; nó không đưa ra giả định 'nếu tôi chuyển nhà', nên không hợp ở đây.",
+   "にもかかわらず": "にもかかわらず nghĩa là 'bất chấp', nói về sự thật có thật; nó không tạo giả định 'nếu câu chuyện của anh ấy là thật', nên không hợp.",
+   "ばかりか": "ばかりか nghĩa là 'không những mà còn', thêm vào một sự thật; nó không diễn đạt 'nếu chúng ta chuyển', nên không hợp ở đây."
+  }
  },
  "ta-toshite-mo": {
   "t": "たとえ〜ても・としても: dù cho",
-  "x": "\"たとえ V-ても/V-たとしても\" nghĩa là dù trong trường hợp đã cho, kết quả vẫn không đổi: \"たとえ失敗しても、後悔しません\" (Dù có thất bại, tôi cũng không hối hận). たとえ thường được thêm vào để nhấn mạnh."
+  "x": "\"たとえ V-ても/V-たとしても\" nghĩa là kết quả vẫn không đổi dù trong một trường hợp nhất định: \"たとえ失敗しても、後悔しません\" (Dù có thất bại, tôi cũng không hối hận). \"たとえ\" là phần nhấn mạnh tùy chọn. Gắn \"ても\" vào thể て (\"雨が降っても\"), vào tính từ đuôi い thành \"高くても\", và vào danh từ thành \"冗談でも\". \"としても\" dài hơn theo sau thể thường: \"冗談だとしても\" (dù là đùa). Lỗi hay gặp là \"降るても\" hay \"高いでも\". Khác với \"たら\" hay \"ば\" chỉ nêu điều kiện thông thường, mẫu này nhượng bộ trường hợp đó và nói kết quả không đổi.",
+  "mw": [
+   "Trước ても cần thể て; thể từ điển 降る không nhận được, nên phải đổi thành 降っても trước.",
+   "Tính từ đuôi い bỏ い và nhận くても; thêm でも trực tiếp vào 高い không phải cách hợp lệ để tạo dạng nhượng bộ.",
+   "Sau danh từ, dùng でも (hoặc だとしても); だでも trộn trợ động từ với でも và không phải dạng có thật."
+  ],
+  "ow": {
+   "からこそ": "\"からこそ\" nhấn mạnh lý do thật sự, 'chính vì', nên không nhượng bộ một trường hợp; trong câu về lời đùa nó sẽ đảo ngược nghĩa thay vì nói lời đó dù sao cũng không thể tha thứ.",
+   "しだけ": "\"しだけ\" không phải dạng nối; だけ nghĩa là chỉ và không bao giờ gắn vào し sau 失敗, nên không nói được 'dù thất bại tôi cũng không hối hận'.",
+   "しながら": "\"しながら\" nghĩa là vừa làm, hai hành động cùng lúc; nó không diễn đạt sự nhượng bộ trong 'dù thất bại', nên 失敗しながら phá câu.",
+   "しほど": "\"しほど\" không phải dạng có thật; ほど chỉ mức độ và cần động từ thể thường đứng trước, nên 失敗しほど không có nghĩa 'dù'.",
+   "たら": "\"たら\" nêu điều kiện thông thường, nếu hay khi; với 高く nó thậm chí không gắn được, vì 高くたら sai, và nó thiếu sự nhượng bộ 'dù' mà たとえ cần.",
+   "たり": "\"たり\" liệt kê hành động, làm cái này cái kia; nó không gắn vào 降っ để có nghĩa dù trời mưa, và để vế câu không có liên kết nhượng bộ.",
+   "だけあって": "\"だけあって\" nghĩa là 'đúng là', khen một phẩm chất; nó không hợp với câu đùa không thể tha thứ, nơi cần sự nhượng bộ 'dù chỉ là đùa'.",
+   "とたんに": "\"とたんに\" nghĩa là ngay khoảnh khắc việc gì xảy ra; không dùng được với vế giả định như 急いだ ở đây, nơi cần sự nhượng bộ thay vì một thời điểm.",
+   "ながら": "\"ながら\" nghĩa là vừa làm, hoặc đôi khi là 'mặc dù'; nó không mang nghĩa giả định mạnh 'dù' mà たとえ đòi hỏi, nên không hợp với câu nào ở đây.",
+   "ばかりに": "\"ばかりに\" nghĩa là chỉ vì, một nguyên nhân tiêu cực; các câu nói về một trường hợp giả định mà kết quả không đổi, không phải nguyên nhân, nên không hợp.",
+   "ほど": "\"ほど\" diễn tả mức độ, khoảng bằng; nó không gắn vào 降っ hay 高く để tạo vế 'dù', nên không dùng với たとえ trong các câu này.",
+   "れば": "\"れば\" nêu điều kiện thông thường, nếu, và không theo sau 高く ở đây; 高くれば không phải dạng hợp lệ, và nó thiếu sự nhượng bộ 'dù' mà たとえ cần."
+  }
  },
  "nai-kagiri": {
   "t": "ないかぎり・かぎり",
-  "x": "\"V-ないかぎり B\" nghĩa là 'trừ khi A xảy ra, B vẫn tiếp tục': \"雨が降らないかぎり、試合は行われます\" (Trừ khi trời mưa, trận đấu vẫn diễn ra). \"V-るかぎり\" nghĩa là 'chừng nào còn': \"生きているかぎり、忘れません\" (Chừng nào còn sống, tôi sẽ không quên)."
+  "x": "\"V-ないかぎり B\" nghĩa là 'trừ khi A xảy ra, B vẫn tiếp diễn': \"雨が降らないかぎり、試合は行われます\" (Trừ khi trời mưa, trận đấu sẽ được tổ chức). Thể phủ định thường đứng trước, và mệnh đề chính thường vẫn phủ định hoặc không đổi. \"V-るかぎり\" nghĩa là 'chừng nào' hoặc 'theo như': \"生きているかぎり、忘れません\" (Chừng nào tôi còn sống, tôi sẽ không quên). \"私が知るかぎり\" (theo như tôi biết) đặt giới hạn của hiểu biết. Người học hay dùng \"ない\" mà thiếu \"かぎり\", hoặc đặt kết quả khẳng định sau \"ないかぎり\". Nó nghiêm ngặt hơn \"なければ\", là điều kiện đơn giản.",
+  "mw": [
+   "Mệnh đề trừ khi với ないかぎり thường dẫn đến kết quả phủ định hoặc không đổi; kết quả khẳng định như 上手になります nghe phi logic.",
+   "かぎり gắn trực tiếp vào động từ hoặc tính từ, nên thêm の trước nó, như 生きているのかぎり, là lỗi ngữ pháp.",
+   "Thân phủ định 謝ら cần ない trước かぎり; 謝らかぎり không phải dạng hợp lệ, nên dùng 謝らないかぎり."
+  ],
+  "ow": {
+   "うえで": "\"うえで\" nghĩa là sau khi làm, hoặc về vấn đề; nó không thể diễn tả giới hạn hiểu biết của tôi trong 知る, nên 知るうえで không nói theo như tôi biết.",
+   "くせに": "\"くせに\" nghĩa là mặc dù, với sắc thái trách móc; sau 努力しない nó thêm sự chỉ trích, không phải điều kiện trừ khi, nên không phù hợp với câu.",
+   "たび": "\"たび\" nghĩa là mỗi lần có việc xảy ra; 知るたび sẽ nói mỗi lần tôi biết, không diễn tả theo như tôi biết trong câu này.",
+   "ところ": "\"ところ\" nghĩa là nơi chốn hoặc thời điểm; 生きているところ nghĩa là nơi người ta sống, và 知るところ không giới hạn phạm vi ở đây, nên không phù hợp.",
+   "ないくせに": "\"ないくせに\" nghĩa là mặc dù không, với sự trách móc; trong 本人が謝らないくせに giọng điệu là buộc tội và câu mất ý trừ khi anh ấy xin lỗi.",
+   "ないどころか": "\"ないどころか\" nghĩa là chẳng hề không, và chỉ điều ngược lại; 降らないどころか sẽ nói không chỉ khô ráo, không cho điều kiện trừ khi trời mưa.",
+   "ないばかり": "\"ないばかり\" không phải mẫu chuẩn, vì ばかり nghĩa là chỉ hoặc gần như; 降らないばかり không thể là trừ khi, nên lựa chọn này không hợp lệ ở đây.",
+   "ないほど": "\"ないほど\" nghĩa là đến mức không, như quá ít để; 降らないほど sẽ so sánh mức độ và không cho trừ khi, nên phá vỡ câu.",
+   "ばかり": "\"ばかり\" nghĩa là chỉ hoặc khoảng; sau 生きている hoặc 努力しない nó không cho điều kiện giới hạn, nên không thể thay かぎり trong bất kỳ câu nào.",
+   "ほど": "\"ほど\" chỉ mức độ hoặc phạm vi, đại khái bằng; 事情がないほど sẽ nghĩa là đến mức không có, không phải trừ khi có hoàn cảnh cản trở, nên không phù hợp.",
+   "まま": "\"まま\" nghĩa là để nguyên một trạng thái; 知るまま không nghĩa là theo như tôi biết, nên không thể đánh dấu phạm vi hiểu biết trong câu này.",
+   "わけ": "\"わけ\" diễn tả lý do hoặc kết luận logic; 生きているわけ nghĩa là lý do còn sống, không phải khoảng thời gian, nên không nghĩa là chừng nào tôi còn sống."
+  }
  },
  "nara-no": {
   "t": "なら〜のに: trái với thực tế",
-  "x": "\"A なら/ば B のに\" tiếc nuối điều không có thật: \"お金があれば、買えるのに\" (Nếu có tiền thì tôi mua được rồi). Tiếc nuối về quá khứ dùng たら〜のに hoặc ば〜のに với dạng quá khứ: \"早く起きていれば、間に合ったのに\"."
+  "x": "\"A なら/ば B のに\" bày tỏ sự tiếc nuối về điều không có thật: \"お金があれば、買えるのに\" (Nếu có tiền thì tôi đã mua được rồi). Mệnh đề \"ば\" hoặc \"たら\" nêu điều kiện không có thật, và \"のに\" ở cuối thêm cảm giác tiếc nuối. Với sự tiếc nuối trong quá khứ, đặt cả hai vế ở quá khứ: \"早く起きていれば、間に合ったのに\" (Nếu dậy sớm thì đã kịp rồi). Lỗi hay gặp là bỏ \"のに\" nên nghe như điều kiện thường, hoặc kết thúc bằng \"行くのに\" cho trường hợp quá khứ. Khác với \"のに\" nghĩa là mặc dù, ở đây nó khép câu và diễn tả sự nuối tiếc.",
+  "mw": [
+   "Thiếu đuôi ば thì あれ chỉ là thân từ và mệnh đề điều kiện chưa hoàn chỉnh, nên dùng あれば trước mệnh đề chính.",
+   "ばかり nghĩa là chỉ hoặc vừa; nó không thể mang sự tiếc nuối của câu trái sự thật, nên câu phải kết thúc bằng のに.",
+   "Sự tiếc nuối quá khứ cần thể quá khứ ở mệnh đề kết quả; 行くのに nghe như mong muốn hiện tại, còn 行ったのに nói tôi đã đi."
+  ],
+  "ow": {
+   "さえ": "\"さえ\" nghĩa là ngay cả hoặc chỉ cần, như trong 時間さえあれば; nó không mang sự tiếc nuối của のに, nên không thể kết thúc các câu về trường hợp không có thật này.",
+   "ずつ": "\"ずつ\" nghĩa là mỗi hoặc theo mức đó, như 一つずつ; ở cuối 買える hay 間に合った nó vô nghĩa và không thể diễn tả sự tiếc nuối.",
+   "ずに": "\"ずに\" nghĩa là mà không làm; sau 晴れてい nó sẽ tạo 晴れていずに, không phải điều kiện, nên không thể cho điều kiện không có thật cho 富士山が見えたのに.",
+   "て": "\"て\" chỉ nối các mệnh đề; お金があれ + て không phải dạng hợp lệ và không cho điều kiện nếu, nên không thể tạo giả thuyết không có thật ở câu đầu.",
+   "と": "\"と\" cho kết quả tự nhiên hoặc tự động, nếu hoặc hễ; nó không tạo điều kiện không có thật, và お金があれと thậm chí không phải dạng hợp lệ ở đây.",
+   "ので": "\"ので\" đưa ra lý do thật, vì; 晴れていれ + ので sai ngữ pháp, và mệnh đề vì không thể thiết lập điều kiện không có thật mà các câu này cần.",
+   "ば": "\"ば\" đúng cho mệnh đề điều kiện trong 買えるのに, nhưng không hợp ở cuối 行った___ hay 行ける___, nơi のに tiếc nuối phải khép câu.",
+   "ばかり": "\"ばかり\" nghĩa là chỉ hoặc vừa; ở cuối 行ける hay 間に合った nó không thêm sự tiếc nuối, nên không thể thay のに trong các câu trái sự thật này."
+  }
  },
  "sae-ba": {
   "t": "さえ〜ば: chỉ cần",
-  "x": "\"N さえ V-ば\" nghĩa là chỉ một điều kiện cũng đủ: \"時間さえあれば、行きたいです\" (Chỉ cần có thời gian, tôi muốn đi). Với động từ: \"V-stem さえすれば\". Diễn đạt điều kiện tối thiểu."
+  "x": "\"N さえ V-ば\" nói rằng chỉ một điều kiện là đủ: \"時間さえあれば、行きたいです\" (Giá mà có thời gian thì tôi muốn đi). Với động từ, dùng thân động từ cộng \"さえ\" và thể ば của する: \"説明を聞きさえすれば\" (chỉ cần nghe giải thích). Với phủ định, \"さえ\" đứng sau danh từ và động từ dùng \"なければ\": \"雨さえ降らなければ\" (chỉ cần trời không mưa). ば phải khép vế câu, và \"さえ\" không thể thay bằng \"しか\" hay \"まで\". So sánh với nghĩa 'ngay cả', như \"子どもでさえ\" (ngay cả trẻ con).",
+  "mw": [
+   "Thể ば cần đuôi điều kiện đúng: あれば, không phải あるば; giữ \"さえ\" trước nó và chia động từ chính xác.",
+   "Sau thân động từ cộng \"さえ\", dùng \"すれば\" cho điều kiện; \"したら\" hay \"すると\" làm mất nghĩa rằng chỉ một điều này là đủ.",
+   "Ở dạng phủ định, thể ば là \"なければ\", nên \"降らなければ\" đúng; \"降らないば\" không phải dạng có thể có."
+  ],
+  "ow": {
+   "こそ": "\"こそ\" nhấn mạnh một điều là 'chính điều này', như 'chính điều này mới...'; nó không đánh dấu một điều kiện đủ trước ば, nên không hợp với các câu điền chỗ trống này.",
+   "し": "\"し\" liệt kê lý do hay nối các vế ('hơn nữa'); không đứng sau danh từ hay thân động từ để tạo mẫu 'chỉ cần' với ば ở đây.",
+   "しか": "\"しか\" cần vị ngữ phủ định ('chỉ, không gì ngoài'), nhưng các câu này kết thúc bằng vế ば khẳng định như あれば, nên không dùng được.",
+   "したい": "\"したい\" nghĩa là 'muốn làm'; chỗ trống cần dạng dẫn vào ば, và 聞きさえしたい không có nghĩa là chỉ cần nghe là đủ.",
+   "しては": "\"しては\" dùng cho 'làm X là không được' hay 'đối với một...'; nó không mang được điều kiện 'chỉ cần nghe' và không kết thúc bằng ば.",
+   "しない": "\"しない\" là phủ định thể thường; ở đây 聞きさえしない sẽ có nghĩa 'thậm chí không nghe', trái với ý câu là 'chỉ cần nghe là được'.",
+   "ずつ": "\"ずつ\" nghĩa là 'mỗi' hay 'từng' sau một số lượng; nó không đánh dấu điều kiện tối thiểu, nên 時間ずつあれば vô nghĩa trong khung này.",
+   "て": "\"て\" nối các vế nhưng không tạo được điều kiện mà câu cần; 降らなければ cần ば, và 降らなけれて không phải dạng có thật.",
+   "と": "\"と\" là trợ từ điều kiện khác và không gắn vào thân なければ; 降らなければと sai và mẫu câu cần ば.",
+   "ほど": "\"ほど\" chỉ mức độ ('đến mức'); nó không có nghĩa 'chỉ cần cái này là đủ', nên ボタンを押しほどすれば vô nghĩa ở đây.",
+   "まで": "\"まで\" nghĩa là 'cho đến' hay 'thậm chí đến mức'; nó không diễn tả một điều kiện đủ duy nhất, nên 時間まであれば sai trong các câu này.",
+   "見た": "\"見た\" là quá khứ thể thường 'đã thấy', không thể theo sau 笑顔さえ rồi dẫn đến kết quả; câu cần thể điều kiện 見れば để hoàn thành さえ〜ば.",
+   "見ない": "\"見ない\" nghĩa là 'không thấy' và phá vỡ ý nghĩa; câu nói chỉ cần nụ cười là đủ, cần 見れば chứ không phải phủ định.",
+   "見ろ": "\"見ろ\" là mệnh lệnh thô 'nhìn đi!'; nó không theo sau さえ trong câu nói về con người, nơi cần thể điều kiện 見れば."
+  }
  },
  "dewa-nai-ka": {
   "t": "ではないか・じゃないか",
-  "x": "\"じゃないか\" dùng để bộc lộ cảm xúc, xác nhận hay rủ rê. Giọng đi xuống thể hiện sự ngạc nhiên: \"これは便利じゃないか\" (Cái này tiện quá còn gì!). V-よう＋じゃないか là lời rủ: \"行こうじゃないか\" (Đi nào!). Mang sắc thái nam tính, thân mật."
+  "x": "\"じゃないか\" thể hiện cảm xúc, xác nhận hoặc lời mời. Với giọng xuống, nó diễn tả sự ngạc nhiên hoặc phát hiện: \"これは便利じゃないか\" (Cái này tiện quá nhỉ!). Sau thể thường nó nhờ người nghe đồng ý: \"約束の時間を過ぎているじゃないか\" (Này, đã quá giờ hẹn rồi đấy!). Với thể ý chí nó là lời mời: \"頑張ろうじゃないか\" (Cùng cố gắng nào). Trong văn viết hoặc diễn văn dùng \"ではないか\"; \"じゃないか\" là thân mật và khá nam tính. Đừng đổi ない thành なく hoặc なくて, và đừng dùng \"だ\" thường trước nó.",
+  "mw": [
+   "Đuôi là dạng cố định ないか, nên \"じゃなくか\" là sai; hãy giữ nguyên \"じゃないか\" và đừng đổi ない thành なく.",
+   "Lời mời cần thể ý chí: 頑張ろう cộng \"じゃないか\"; thể thường \"頑張る\" không tạo cảm giác 'cùng nhau'.",
+   "Với danh từ hoặc tính từ đuôi na, \"じゃないか\" gắn trực tiếp: 考えじゃないか; thêm な trước nó là sai."
+  ],
+  "ow": {
+   "じゃなく": "\"じゃなく\" là dạng phủ định trạng từ phải tiếp tục sang động từ; trước か nó phá vỡ đuôi cố định ないか, nên 便利じゃなくか sai ngữ pháp.",
+   "じゃなくて": "\"じゃなくて\" là thể te 'không phải X và...' nối các mệnh đề; nó không thể kết thúc câu bằng か, nên không tạo được câu cảm thán ở đây.",
+   "だ": "\"だ\" là hệ từ thường và không thể đứng trước ないか; 考えだないか không phải mẫu từ, và biểu thức cần じゃ hoặc では.",
+   "で": "\"で\" đơn lẻ là chưa đủ ở đây; mẫu cần ではないか hoặc じゃないか, nên 考えでないか thiếu trợ từ chủ đề は và nghe sai trong các câu này.",
+   "では": "\"では\" đúng trong ではないか trang trọng và hợp với lời mời 解決しよう___ないか; nhưng trong 約束の時間を過ぎている___ないか chỗ trống thân mật cần じゃ, nên では không phù hợp.",
+   "ではなくて": "\"ではなくて\" là liên từ thể te 'không phải X, và' và không thể dẫn đến か; nó phá vỡ đuôi ないか của câu cảm thán.",
+   "でも": "\"でも\" nghĩa là 'ngay cả' hoặc 'hay gì đó' và không tạo câu cảm thán; 頑張ろうでもないか vô nghĩa như một lời mời.",
+   "とは": "\"とは\" là trợ từ kiểu chủ đề 'về cái gọi là X' và không tạo sự xác nhận; 解決しようとはないか không phải câu chấp nhận được.",
+   "に": "\"に\" đánh dấu đích hoặc nơi chốn và không thể tạo thành mẫu; いい考えにないか sẽ mang nghĩa khác chứ không phải câu cảm thán.",
+   "には": "\"には\" đánh dấu nơi chốn hoặc đích như chủ đề; 解決しようにはないか không phải lời mời, và câu cần では để tạo thành ではないか.",
+   "の": "\"の\" trước ないか sẽ biến câu thành câu hỏi giải thích, 'có phải là...?'; nó không tạo cảm giác ngạc nhiên của じゃないか.",
+   "ばかり": "\"ばかり\" nghĩa là 'chỉ' hoặc 'vừa'; 頑張ろうばかりないか không phải mẫu và câu cần では để mời người khác.",
+   "へは": "\"へは\" đánh dấu phương hướng như chủ đề và không liên quan gì đến lời mời ở thể ý chí; 解決しようへはないか không phải tiếng Nhật."
+  }
  },
  "yoo-da-hearsay": {
   "t": "ということだ・とのことだ",
-  "x": "\"ということだ/とのことだ\" truyền đạt tin nghe được, trang trọng hơn そうだ: \"会議は中止になるということです\" (Nghe nói cuộc họp sẽ bị hủy). とのことだ nhấn mạnh thông điệp trực tiếp. Dùng cho điều nghe từ một nguồn."
+  "x": "\"ということだ\" và \"とのことだ\" thuật lại điều bạn nghe được từ một nguồn, trang trọng hơn 'tôi nghe nói' thông thường. Đặt thể thường trước nó: \"会議は中止になるということです\" (Tôi nghe nói cuộc họp sẽ bị hủy). \"とのことだ\" không có \"という\" và thường chuyển tiếp trực tiếp một lời nhắn: \"社長は明日来られるとのことです\" (Tôi được báo là giám đốc sẽ đến vào ngày mai). Cả hai thường dùng với \"によると\". Đừng thêm だ sau こと trước です, và đừng đổi こと sang danh từ khác như \"もの\" hay \"わけ\".",
+  "mw": [
+   "Dạng này đã kết thúc bằng ことです, nên thêm だ trước です thành trùng trợ động từ; chỉ dùng ということです hay ということだ.",
+   "Cách diễn đạt cố định là とのこと; thay こと bằng もの, như とのもの, phá hoàn toàn nghĩa truyền đạt.",
+   "Trước のこと cần dấu trích dẫn と: 着いたとのことです; bỏ の hay と làm dạng sai."
+  ],
+  "ow": {
+   "が": "\"が\" là trợ từ chủ ngữ hay đối chiếu và không đứng vào chỗ trích dẫn trước のことです; 着いたがのことです không phải cụm có thể có.",
+   "ことで": "\"ことで\" nghĩa là 'vì' hay 'bằng cách'; ということで ở vế cuối không kết thúc câu truyền đạt theo nghĩa 'người ta nói rằng'.",
+   "ことに": "\"ことに\" xuất hiện trong những cụm kiểu 'thật ngạc nhiên'; sau 無理だという nó không kết thúc một lời thuật lại, nên sai ở đây.",
+   "ことを": "\"ことを\" đánh dấu tân ngữ và để câu lơ lửng; lời truyền đạt cần kết thúc bằng ことだ hay ことです, nên không hợp ở đây.",
+   "そうな": "\"そうな\" là dạng bổ nghĩa của そうだ truyền đạt và phải theo sau bởi danh từ; nó không điền được vào chỗ trước ことです, nơi cần という.",
+   "そうにです": "\"そうにです\" không phải dạng có thật; そうだ truyền đạt gắn trực tiếp thành そうです, nên không kết thúc được câu về dự báo.",
+   "だ": "\"だ\" không đứng giữa vế thường và \"のことです\" được; chỗ trống cần trợ từ trích dẫn \"と\", nên 着いただのことです không chấp nhận được.",
+   "で": "\"で\" đánh dấu nơi chốn hay phương tiện; くださるでのことです không thuật lại lời nói được, nên không hợp với chỗ trích dẫn.",
+   "とのはず": "\"とのはず\" không phải dạng có thật; はず nghĩa là 'hẳn là' và không kết hợp với とのこと để thuật lại điều ai đó nói.",
+   "とのもの": "\"とのもの\" không tồn tại; もの nghĩa là đồ vật và không thay こと trong cụm truyền đạt とのこと được.",
+   "とのわけ": "\"とのわけ\" không tồn tại; わけ nghĩa là 'lý do' hay 'nghĩa là', và không mang nghĩa truyền đạt thay cho とのこと.",
+   "な": "\"な\" nối tính từ đuôi na với danh từ; くださるなことです sai vì cụm truyền đạt cần \"と\" cộng \"の\", không phải な.",
+   "に": "\"に\" đánh dấu đích hay nơi chốn và không thay dấu trích dẫn được; 着いたにのことです không phải tiếng Nhật tự nhiên.",
+   "ようで": "\"ようで\" diễn tả phỏng đoán từ bằng chứng ('có vẻ như'), không phải thuật lại điều đã nói, nên không hợp với các câu này.",
+   "ようにです": "\"ようにです\" không phải dạng có thật; ように chỉ mục đích hay cách thức, nên ようにです không diễn đạt được lời truyền đạt ở vế cuối.",
+   "らしい": "\"らしい\" gắn trực tiếp nghĩa 'tôi đoán', nhưng không đứng trước ことです được; らしいことです phá cụm cố định trang trọng.",
+   "らしくです": "\"らしくです\" không đúng ngữ pháp; らしい đổi thành らしく chỉ trước động từ, và không kết thúc được câu truyền đạt lịch sự.",
+   "を": "\"を\" đánh dấu tân ngữ và không thay dấu trích dẫn trong とのことです; 着いたをのことです không phải cụm hợp lệ."
+  }
  },
  "mono-da": {
   "t": "ものだ・ものではない",
-  "x": "\"V-たものだ\" nhớ lại thói quen xưa với nỗi hoài niệm: \"子どものころは、よく川で遊んだものだ\" (Hồi nhỏ tôi thường chơi ở sông). \"V-るものだ\" nêu chân lý chung: \"人は変わるものだ\". \"V-るものではない\" nghĩa là không nên làm."
+  "x": "\"ものだ\" có ba cách dùng. Sau động từ quá khứ, \"V-たものだ\" nhớ lại thói quen cũ với sự hoài niệm: \"子どものころは、よく川で遊んだものだ\" (Hồi nhỏ tôi thường chơi ở sông). Sau thể từ điển, \"V-るものだ\" nêu một chân lý chung hoặc điều tự nhiên: \"人は変わるものだ\" (Con người vẫn thay đổi). Phủ định \"V-るものではない\" nghĩa là không nên: \"人の悪口を言うものではない\" (Không nên nói xấu người khác). Lỗi hay gặp: dùng thể từ điển cho ký ức, hoặc thêm \"だ\" sau \"ではない\". Khác với \"はずだ\" (kỳ vọng), \"ところだ\" (sắp) hay \"ばかりだ\" (vừa làm xong), nó bày tỏ cảm xúc hoặc quy tắc đạo đức.",
+  "mw": [
+   "Ký ức về thói quen cần thể quá khứ: thể từ điển với \"ものだ\" nêu chân lý chung, nên 'tôi từng chơi' phải là \"遊んだものだ\".",
+   "\"ものではない\" đã kết thúc câu ở dạng phủ định; thêm \"だ\" sau \"ない\" sai ngữ pháp, nên câu dừng ở \"ない\".",
+   "Với lời khuyên 'không nên làm X' động từ giữ thể từ điển trước \"ものではない\"; thể quá khứ làm đổi nghĩa và không dùng."
+  ],
+  "ow": {
+   "ところ": "\"ところ\" nghĩa là một thời điểm hoặc nơi chốn, như trong \"〜ところだ\"; nó không mang cảm giác hoài niệm hay đạo đức cần trong câu về học sinh nói chuyện đến sáng.",
+   "ところだ": "\"ところだ\" nghĩa là 'sắp' hoặc 'đang giữa chừng'; nó không thể nhớ lại thói quen thời thơ ấu như chơi ở sông, nên không hợp với câu một.",
+   "はず": "\"はず\" diễn tả kỳ vọng ('hẳn là'); trong 'giữ lời hứa' hay 'thời sinh viên chúng tôi nói chuyện' nó cho ý suy đoán sai chứ không phải thói quen hay quy tắc.",
+   "はずだ": "\"はずだ\" nói rằng người nói kỳ vọng điều gì đó đúng; nó không thể diễn tả sự hoài niệm về thói quen quá khứ như chơi ở sông, nên sai ở đây.",
+   "ばかり": "\"ばかり\" nghĩa là 'chỉ' hoặc 'vừa làm xong'; trước \"だ\" trong câu thời sinh viên nó sẽ nói 'tôi vừa nói chuyện', mất cảm giác thói quen quá khứ lặp lại.",
+   "ばかりだ": "\"ばかりだ\" nghĩa là 'vừa làm xong' hoặc 'cứ ngày càng'; nó không nghĩa 'từng', nên không thể hoàn chỉnh câu về sông thời thơ ấu.",
+   "ほど": "\"ほど\" nghĩa là 'mức độ' hoặc 'khoảng'; nó không thể nêu quy tắc chung như 'lời hứa phải được giữ', nên \"守るほどだ\" cho nghĩa lạ và chưa trọn.",
+   "まま": "\"まま\" nghĩa là 'nguyên như vậy' và giữ trạng thái không đổi; \"守るままだ\" không nói rằng lời hứa nên được giữ, nên sai trong câu này.",
+   "ものか": "\"ものか\" là sự phủ định tu từ mạnh ('đời nào tôi lại'); nó không thể tạo mẫu cố định \"ものではない\", nên sai trong câu về lãng phí thức ăn.",
+   "ものが": "\"ものが\" sẽ đánh dấu từ \"もの\" làm chủ ngữ; dạng cố định \"ものではない\" cần \"もの\" với \"では\", nên trợ từ \"が\" phá vỡ mẫu ở đây.",
+   "ものに": "\"ものに\" thêm trợ từ \"に\" và phá vỡ mẫu cố định; không thể nói \"言うものにではない\", nên nó không nghĩa 'không nên nói xấu'.",
+   "ものの": "\"ものの\" nghĩa là 'tuy'; nó nối hai mệnh đề và không thể đứng trước \"ではない\" để nói 'không nên', nên câu lời khuyên sai.",
+   "ものは": "\"ものは\" biến \"もの\" thành chủ đề, làm tách mẫu cố định \"ものではない\"; \"粗末にするものはではない\" sai ngữ pháp ở đây.",
+   "ものを": "\"ものを\" là trợ từ nghĩa là 'tuy' hoặc 'giá mà'; nó không thể thay \"もの\" trước \"ではない\" trong câu về nói xấu người khác."
+  }
  },
  "no-dewa-nai-ka": {
   "t": "んじゃない・のではないか",
-  "x": "\"のではないか\" nhẹ nhàng nêu nghi ngờ hay ý kiến: \"それは間違いではないでしょうか\" (Đó có phải là nhầm lẫn không ạ?). Thân mật: \"んじゃない?\" \"〜のではないかと思う\" là cách nêu quan điểm mềm mỏng hơn. Tránh khẳng định dứt khoát."
+  "x": "\"のではないか\" nêu nhẹ nhàng một nghi ngờ hay ý kiến, như 'có lẽ là vậy'. Nó theo sau thể thường: \"彼は来ないのではないかと思います\" (Tôi nghĩ có lẽ anh ấy sẽ không đến). Sau danh từ và tính từ đuôi na thêm \"な\": \"少し働きすぎなのではありませんか\" (Anh làm việc hơi quá sức phải không?). Lịch sự hơn: \"〜のではないでしょうか\". Thân mật: \"もう始まっているんじゃない\" (Chắc là bắt đầu rồi), trong đó \"んじゃない\" được nói lên giọng. Đừng hiểu đây là phủ định thông thường; người nói đang phỏng đoán chứ không phủ nhận. So với \"のではなく\" (không phải X mà là Y), vốn là phủ định thật sự. Nó tránh khẳng định dứt khoát.",
+  "mw": [
+   "Với động từ ở thể từ điển, \"の\" gắn trực tiếp; \"な\" thêm vào chỉ dành cho danh từ và tính từ đuôi na, nên \"来るなのでは\" là sai.",
+   "Mẫu câu đầy đủ kết thúc bằng \"かと思います\"; bỏ \"か\" và \"と\" trước \"思います\" làm câu dở dang và thiếu tự nhiên.",
+   "Sau thân tính từ đuôi na như \"働きすぎ\", cần \"なの\" trước \"ではありませんか\"; chỉ \"のでは\" thì không nối được."
+  ],
+  "ow": {
+   "あり": "Trong khung lịch sự \"ではありませんか\" dùng thân \"あり\", nhưng ở đây sau \"では\" là \"でしょうか\", cần \"ない\" thể thường; \"ありでしょうか\" không đúng ngữ pháp.",
+   "ところでは": "\"ところでは\" nghĩa là 'theo như biết' hay 'ở nơi mà'; nó không tạo nên mẫu ý kiến nhẹ nhàng, nên \"来ないところでは\" không có nghĩa 'có lẽ anh ấy không đến'.",
+   "なく": "\"なく\" là dạng trạng ngữ của \"ない\" và cần một vế hay động từ theo sau; \"間違いではなくでしょうか\" và \"高すぎるのではなくかと\" đều sai ngữ pháp.",
+   "なくて": "\"なくて\" là thể て của \"ない\" và nối với cụm theo sau; không thể đứng ngay trước \"でしょうか\" hay \"かと心配です\" trong các câu hỏi này.",
+   "に": "\"に\" chỉ đích hay nơi chốn và không thay được \"の\" danh từ hóa trong \"働きすぎなのではありませんか\"; \"なにではありません\" không hợp lệ.",
+   "のではあり": "\"のではあり\" chỉ là thân của \"ありません\" và chưa đủ trước \"ですか\"; câu cần \"のではない\" để hỏi 'kế hoạch này chẳng phải tốt hơn sao?'.",
+   "のではする": "\"のではする\" không phải dạng có thật; \"する\" không thể theo sau \"のでは\" để tạo nghi ngờ nhẹ nhàng, nên \"いいのではするですか\" vô nghĩa ở đây.",
+   "のではなく": "\"のではなく\" nghĩa là 'không phải X mà là Y' và cần vế đối lập; trước \"ですか\" nó làm câu dở dang và không nêu được ý kiến nhẹ nhàng.",
+   "ばかりでは": "\"ばかりでは\" nghĩa là 'chỉ' hay 'chỉ... thôi thì chưa đủ'; \"来ないばかりでは\" không diễn tả suy đoán rằng anh ấy có thể không đến, nên sai ở đây.",
+   "へ": "\"へ\" chỉ hướng di chuyển; nó không thể làm \"の\" hay \"ん\" giải thích trong \"働きすぎなのではありませんか\" hay \"始まっているんじゃない\".",
+   "ものでは": "\"ものでは\" thuộc \"ものではない\" ('không nên'); \"来ないものではないか\" nghe như lời khuyên đạo đức, không phải phỏng đoán nhẹ nhàng rằng anh ấy có thể không đến.",
+   "を": "\"を\" chỉ tân ngữ trực tiếp và không thay được \"の\" hay \"ん\"; \"始まっているをじゃない\" sai ngữ pháp, nên không hợp trong câu này."
+  }
  },
  "ka-na-kana": {
   "t": "かな・かしら・だろうか",
-  "x": "\"かな\" (thân mật), \"かしら\" (nhẹ nhàng, thường là nữ) và \"だろうか\" (văn viết) dùng để tự hỏi thành tiếng: \"明日は晴れるかな\" (Không biết mai trời có nắng không nhỉ). Đây không phải câu hỏi dành cho người nghe; dùng ですか cho việc đó."
+  "x": "\"かな\" (thân mật), \"かしら\" (nhẹ nhàng, hay dùng cho nữ) và \"だろうか\" (văn viết, suy tư) dùng để tự hỏi thành tiếng: \"明日は晴れるかな\" (Không biết ngày mai trời có nắng không). Chúng đi sau thể thường; sau danh từ và tính từ đuôi na thì bỏ \"だ\": \"あの人は学生かしら\" (Không biết người đó có phải sinh viên không). \"のだろうか\" thêm sắc thái nghi ngờ sâu hơn: \"百年後の地球はどうなっているのだろうか\" (Không biết trái đất trăm năm sau sẽ ra sao). Chúng không phải câu hỏi dành cho người nghe, nên đừng dùng với sếp; với trường hợp đó hãy dùng \"ですか\" hoặc \"でしょうか\".",
+  "mw": [
+   "\"だろうか\" đã là cách kết thúc hoàn chỉnh ở văn phong thường; thêm \"です\" sau nó làm lẫn phong cách và là sai, nên hãy kết thúc câu ở \"か\".",
+   "Sau danh từ thì bỏ \"だ\" trước \"かしら\" và \"かな\"; \"学生だかしら\" là lỗi hay gặp, và dạng đúng là \"学生かしら\".",
+   "\"かな\" là cách tự hỏi thân mật; với thầy giáo hoặc cấp trên nó nghe bất lịch sự, nên cần \"でしょうか\" lịch sự để hỏi họ."
+  ],
+  "ow": {
+   "かしこ": "\"かしこ\" là từ kết thư cổ của phụ nữ, không phải đuôi câu chỉ sự nghi vấn; nó không thể nghĩa là 'không biết bộ đồ này có hợp với tôi không'.",
+   "かねない": "\"かねない\" nghĩa là 'rất có thể xảy ra' theo nghĩa tiêu cực và gắn vào thân động từ; nó không diễn tả sự tự hỏi nhẹ nhàng về việc bộ đồ có hợp với người nói.",
+   "からさ": "\"からさ\" là cụm 'vì' thân mật; nó đưa ra lý do thay vì tự hỏi, nên \"似合うからさ\" không phù hợp với câu tự hỏi này.",
+   "が": "\"が\" là trợ từ không tạo thành câu hỏi; \"来るがしら\" không phải từ, nên câu tự hỏi \"かしら\" cần \"か\" trước \"しら\".",
+   "だぞ": "\"だぞ\" là lời khẳng định mạnh, nam tính với người nghe; nó không thể tự hỏi thành tiếng về chuyến xe buýt tiếp theo, nên sai ở đây.",
+   "だね": "\"だね\" tìm sự đồng ý từ người nghe ('phải không'); trong các câu về thời tiết và xe buýt người nói đang tự hỏi một mình, nên không phù hợp.",
+   "だよ": "\"だよ\" khẳng định chắc chắn với người nghe; nó sẽ nói rằng trời sẽ nắng hoặc cho biết giờ, chứ không tự hỏi, nên sai trong các câu này.",
+   "だろうで": "\"だろうで\" không phải cách kết thúc hợp lệ; \"で\" không thể theo sau \"だろう\" để khép câu hỏi, nên \"成功するだろうで\" sai ngữ pháp.",
+   "だろうの": "\"だろうの\" không phải dạng thật; trợ từ nghi vấn \"か\" phải theo sau \"だろう\", nên \"成功するだろうの\" không nghĩa là 'không biết có thành công không'.",
+   "だろうを": "\"だろうを\" không hợp lệ vì \"を\" đánh dấu tân ngữ chứ không phải câu hỏi; \"成功するだろうを\" vô nghĩa và không thể kết thúc câu này.",
+   "です": "\"です\" là câu khẳng định lịch sự, không phải sự tự hỏi; \"晴れるです\" sai ngữ pháp, và câu cần \"かな\" để tự hỏi thành tiếng.",
+   "のだろうが": "\"のだろうが\" nghĩa là 'dù là vậy' và theo sau là một mệnh đề khác; nó không thể kết thúc câu hỏi về trái đất trăm năm sau.",
+   "のだろうと": "\"のだろうと\" là liên kết dẫn dụng hoặc 'liệu' cần động từ theo sau như 思う; đứng một mình nó để câu về trái đất dở dang.",
+   "のだろうを": "\"のだろうを\" không phải cách kết thúc hợp lệ; \"を\" đánh dấu tân ngữ và không thể khép câu tự hỏi, nên \"なっているのだろうを\" sai ngữ pháp.",
+   "も": "\"も\" nghĩa là 'cũng' và không thể tạo thành \"かしら\"; \"来るもしら\" không phải từ, nên cần trợ từ \"か\" để tạo câu tự hỏi.",
+   "を": "\"を\" đánh dấu tân ngữ và không thể tạo thành \"かしら\"; \"来るをしら\" không phải từ, nên không nghĩa là 'không biết anh ấy có đến không'."
+  }
  },
  "kanji-reading": {
   "t": "Âm On và âm Kun",

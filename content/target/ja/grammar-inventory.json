@@ -8042,7 +8042,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "お + V（ます形の語幹）+ ください / ご + 漢語名詞 + ください（する動詞）",
+   "mistakes": [
+    {
+     "wrong": "どうぞお座ってください。",
+     "right": "どうぞお座りください。"
+    },
+    {
+     "wrong": "こちらの書類をお確認ください。",
+     "right": "こちらの書類をご確認ください。"
+    },
+    {
+     "wrong": "ここで私がお待ちください。",
+     "right": "ここで私がお待ちします。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "こちらでお待ちください。",
+     "en": "Please wait here."
+    },
+    {
+     "s": "明日までにご連絡ください。",
+     "en": "Please contact us by tomorrow."
+    },
+    {
+     "s": "どうぞお気をつけてお帰りください。",
+     "en": "Please take care on your way home."
+    }
+   ]
   },
   {
    "id": "sasete-itadaku",
@@ -8056,7 +8085,36 @@
    "tenses": [
     "caus"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V（使役て形）させて + いただく/いただきます（自分の行為・許可に基づく謙譲）",
+   "mistakes": [
+    {
+     "wrong": "社長がご説明させていただきます。",
+     "right": "社長がご説明なさいます。"
+    },
+    {
+     "wrong": "本日は私が司会をさせていただいてあげます。",
+     "right": "本日は私が司会をさせていただきます。"
+    },
+    {
+     "wrong": "明日は休まさせていただきます。",
+     "right": "明日は休ませていただきます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "本日は私が説明させていただきます。",
+     "en": "Today I will do the explaining."
+    },
+    {
+     "s": "体調が悪いので、今日は早退させていただけませんか。",
+     "en": "I am unwell, so could I please leave early today?"
+    },
+    {
+     "s": "ご質問にお答えさせていただきます。",
+     "en": "Allow me to answer your questions."
+    }
+   ]
   },
   {
    "id": "itadaku-kudasaru",
@@ -8070,7 +8128,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "人が私に〜てくださる / 私は人に〜ていただく（ください・いただくの授受）",
+   "mistakes": [
+    {
+     "wrong": "先生が私に本をいただきました。",
+     "right": "先生が私に本をくださいました。"
+    },
+    {
+     "wrong": "私は先生に辞書をくださいました。",
+     "right": "私は先生に辞書をいただきました。"
+    },
+    {
+     "wrong": "社長が会議に出席していただきます。",
+     "right": "社長が会議に出席してくださいます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "先生が教えてくださいました。",
+     "en": "The teacher taught me."
+    },
+    {
+     "s": "先生に教えていただきました。",
+     "en": "I was taught by the teacher."
+    },
+    {
+     "s": "お客様が私どもの店を褒めてくださいました。",
+     "en": "A customer kindly praised our shop."
+    }
+   ]
   },
   {
    "id": "business-greetings",
@@ -8084,7 +8171,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "いつもお世話になっております / 先日は大変お世話になりました / お願いいたします・お願い申し上げます",
+   "mistakes": [
+    {
+     "wrong": "いつもお世話にしております。",
+     "right": "いつもお世話になっております。"
+    },
+    {
+     "wrong": "どうぞよろしくお願うします。",
+     "right": "どうぞよろしくお願いいたします。"
+    },
+    {
+     "wrong": "先日は大変お世話にくれました。",
+     "right": "先日は大変お世話になりました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "いつもお世話になっております。",
+     "en": "Thank you always for your support."
+    },
+    {
+     "s": "先日は大変お世話になりました。",
+     "en": "Thank you very much for your help the other day."
+    },
+    {
+     "s": "今後とも、ご指導のほどよろしくお願い申し上げます。",
+     "en": "We ask for your continued guidance."
+    }
+   ]
   },
   {
    "id": "keigo-email",
@@ -8098,7 +8214,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "ご + N + のほど、よろしくお願いいたします / お慶び申し上げます / 差し上げる・いたす・申し上げる",
+   "mistakes": [
+    {
+     "wrong": "ご確認のほど、よろしくお願いくださいます。",
+     "right": "ご確認のほど、よろしくお願いいたします。"
+    },
+    {
+     "wrong": "貴社ますますご繁栄のこととお慶びいらっしゃいます。",
+     "right": "貴社ますますご繁栄のこととお慶び申し上げます。"
+    },
+    {
+     "wrong": "詳しい資料を添付いたしますので、ご拝見ください。",
+     "right": "詳しい資料を添付いたしますので、ご確認ください。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ご確認のほど、よろしくお願いいたします。",
+     "en": "Thank you in advance for your confirmation."
+    },
+    {
+     "s": "ご返信を心よりお待ちしております。",
+     "en": "I sincerely look forward to your reply."
+    },
+    {
+     "s": "まずは、取り急ぎ御礼申し上げます。",
+     "en": "For now, please accept my sincere thanks."
+    }
+   ]
   },
   {
    "id": "ni-oite",
@@ -8110,7 +8255,36 @@
    "example": "この分野において、彼は第一人者です。",
    "example_en": "In this field, he is a leading authority.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + において(は) / N + における + N / Nにおいて + 行われる・有名だ",
+   "mistakes": [
+    {
+     "wrong": "会議は東京にして行われます。",
+     "right": "会議は東京において行われます。"
+    },
+    {
+     "wrong": "日本においての人口は減っています。",
+     "right": "日本における人口は減っています。"
+    },
+    {
+     "wrong": "この分野に対して、彼は第一人者です。",
+     "right": "この分野において、彼は第一人者です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この分野において、彼は第一人者です。",
+     "en": "In this field, he is a leading authority."
+    },
+    {
+     "s": "会議は東京において行われます。",
+     "en": "The meeting is held in Tokyo."
+    },
+    {
+     "s": "日本における人口の変化について調べました。",
+     "en": "I researched changes in the population of Japan."
+    }
+   ]
   },
   {
    "id": "ni-kansuru-modifier",
@@ -8124,7 +8298,36 @@
    "tenses": [
     "pass"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N に関する + N ／ N についての + N ／ N に関して・について + V（話題を表す）",
+   "mistakes": [
+    {
+     "wrong": "環境問題に関するの調査が行われました。",
+     "right": "環境問題に関する調査が行われました。"
+    },
+    {
+     "wrong": "日本の歴史についてな本を読みました。",
+     "right": "日本の歴史についての本を読みました。"
+    },
+    {
+     "wrong": "個人情報の扱いに関しの規則が改められた。",
+     "right": "個人情報の扱いに関する規則が改められた。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "環境に関する調査が行われました。",
+     "en": "A survey about the environment was carried out."
+    },
+    {
+     "s": "日本の文化についての本を読みました。",
+     "en": "I read a book about Japanese culture."
+    },
+    {
+     "s": "会議では予算に関する質問が出ました。",
+     "en": "Questions about the budget came up at the meeting."
+    }
+   ]
   },
   {
    "id": "ni-yoru-to",
@@ -8136,7 +8339,36 @@
    "example": "新聞によると、来月値上がりするそうです。",
    "example_en": "According to the newspaper, prices will rise next month.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N によると／によれば、〜そうだ・らしい・ということだ・という（伝聞）",
+   "mistakes": [
+    {
+     "wrong": "天気予報によると、明日は雪が降ると思います。",
+     "right": "天気予報によると、明日は雪が降るそうです。"
+    },
+    {
+     "wrong": "友達の話にとると、その店は閉まったらしいです。",
+     "right": "友達の話によると、その店は閉まったらしいです。"
+    },
+    {
+     "wrong": "新聞によって、来月値上がりするそうです。",
+     "right": "新聞によると、来月値上がりするそうです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "天気予報によると、明日は雪が降るそうです。",
+     "en": "According to the forecast, it will snow tomorrow."
+    },
+    {
+     "s": "友達の話によれば、その店は閉まったらしいです。",
+     "en": "According to my friend, the shop has closed."
+    },
+    {
+     "s": "先生の説明によると、試験は来週だということです。",
+     "en": "According to the teacher's explanation, the exam is next week."
+    }
+   ]
   },
   {
    "id": "ni-taishite-b2",
@@ -8150,7 +8382,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N に対して／に対する+N（相手・対象）／V・い・な+のに対して（対比）",
+   "mistakes": [
+    {
+     "wrong": "先生にとって、そんな言い方は失礼です。",
+     "right": "先生に対して、そんな言い方は失礼です。"
+    },
+    {
+     "wrong": "環境問題に対して関心が高まっています。",
+     "right": "環境問題に対する関心が高まっています。"
+    },
+    {
+     "wrong": "兄は社交的なに対して、弟は内気だ。",
+     "right": "兄は社交的なのに対して、弟は内気だ。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "店員はお客に対して丁寧に接していた。",
+     "en": "The clerk treated customers politely."
+    },
+    {
+     "s": "この製品に対する評価は高いです。",
+     "en": "The evaluation of this product is high."
+    },
+    {
+     "s": "姉は明るいのに対して、妹は物静かです。",
+     "en": "My older sister is cheerful, whereas my younger sister is quiet."
+    }
+   ]
   },
   {
    "id": "ni-shitagatte",
@@ -8164,7 +8425,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V辞書形/Nの変化 + にしたがって / につれて、変化(B)  ※Bは変化、命令・意志は不可",
+   "mistakes": [
+    {
+     "wrong": "年をとったにつれて、体力が落ちます。",
+     "right": "年をとるにつれて、体力が落ちます。"
+    },
+    {
+     "wrong": "日本語が上手なにつれて、友達が増えました。",
+     "right": "日本語が上手になるにつれて、友達が増えました。"
+    },
+    {
+     "wrong": "山を登るについて、気温が下がってきた。",
+     "right": "山を登るにつれて、気温が下がってきた。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "経験を積むにしたがって、仕事が早くなりました。",
+     "en": "As I gained experience, my work became faster."
+    },
+    {
+     "s": "インターネットが普及するにつれて、生活が便利になった。",
+     "en": "As the internet spread, life became more convenient."
+    },
+    {
+     "s": "季節が進むにつれて、日が短くなっていきます。",
+     "en": "As the season advances, the days get shorter."
+    }
+   ]
   },
   {
    "id": "ni-totte",
@@ -8178,7 +8468,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + にとって(の)、評価(大切・難しい・危険など)  ※行為の動詞は不可",
+   "mistakes": [
+    {
+     "wrong": "私によって、家族は一番大切です。",
+     "right": "私にとって、家族は一番大切です。"
+    },
+    {
+     "wrong": "子どもにつれて、この本は難しすぎます。",
+     "right": "子どもにとって、この本は難しすぎます。"
+    },
+    {
+     "wrong": "農家にとって大問題は、水不足だ。",
+     "right": "農家にとっての大問題は、水不足だ。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "留学生にとって、日本の冬は寒すぎます。",
+     "en": "For international students, Japanese winters are too cold."
+    },
+    {
+     "s": "健康にとって、睡眠はとても大切です。",
+     "en": "For your health, sleep is very important."
+    },
+    {
+     "s": "この町の人々にとって、祭りは一年で一番の楽しみだ。",
+     "en": "For the people of this town, the festival is the best part of the year."
+    }
+   ]
   },
   {
    "id": "to-shite-wa",
@@ -8192,7 +8511,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "Nとしては(立場: Nの立場では) / Nにしては(予想とのずれ: Nから考えると意外に)",
+   "mistakes": [
+    {
+     "wrong": "私にしては、この案に反対です。",
+     "right": "私としては、この案に反対です。"
+    },
+    {
+     "wrong": "冬としては、今日は暖かい。",
+     "right": "冬にしては、今日は暖かい。"
+    },
+    {
+     "wrong": "彼女は通訳にしては会議に参加した。",
+     "right": "彼女は通訳として会議に参加した。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "初めて作ったにしては、とても上手にできましたね。",
+     "en": "You did very well for your first time making it."
+    },
+    {
+     "s": "専門家としては、この計画は危険だと思います。",
+     "en": "As an expert, I think this plan is dangerous."
+    },
+    {
+     "s": "留学生にしては、敬語が自然です。",
+     "en": "His honorific speech is natural for an international student."
+    }
+   ]
   },
   {
    "id": "wo-chuushin-ni",
@@ -8206,7 +8554,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N を中心に(して) + V/clause / N を中心とした + N",
+   "mistakes": [
+    {
+     "wrong": "駅が中心に、店が集まっています。",
+     "right": "駅を中心に、店が集まっています。"
+    },
+    {
+     "wrong": "台風は関東を中心で、大きな被害を出しました。",
+     "right": "台風は関東を中心に、大きな被害を出しました。"
+    },
+    {
+     "wrong": "若者を中心の企画を立てました。",
+     "right": "若者を中心とした企画を立てました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "駅を中心に、店が集まっています。",
+     "en": "Shops are clustered around the station."
+    },
+    {
+     "s": "この劇団は若い俳優を中心に活動している。",
+     "en": "This theatre troupe is built around young actors."
+    },
+    {
+     "s": "大雨の被害は川沿いの地区を中心に広がった。",
+     "en": "The flood damage spread, centered on the riverside district."
+    }
+   ]
   },
   {
    "id": "wo-hajime",
@@ -8220,7 +8597,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N1 をはじめ(として)、N2・N3… / N をはじめとする + N",
+   "mistakes": [
+    {
+     "wrong": "社長がはじめ、全員が出席しました。",
+     "right": "社長をはじめ、全員が出席しました。"
+    },
+    {
+     "wrong": "東京をはじまり、大阪や京都にも観光客が多い。",
+     "right": "東京をはじめ、大阪や京都にも観光客が多い。"
+    },
+    {
+     "wrong": "朝七時をはじめ、会議が始まった。",
+     "right": "朝七時に会議が始まった。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "社長をはじめ、全員が出席しました。",
+     "en": "Everyone attended, starting with the president."
+    },
+    {
+     "s": "この店では、コーヒーをはじめ、紅茶も人気です。",
+     "en": "Coffee is especially popular at this shop, and so is tea."
+    },
+    {
+     "s": "米をはじめ、この地方の農産物は全国で有名です。",
+     "en": "Rice and other agricultural products from this region are famous nationwide."
+    }
+   ]
   },
   {
    "id": "ni-kakete-mo",
@@ -8234,7 +8640,36 @@
    "tenses": [
     "pass"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N にわたって / N にかけては / N から N にかけて(の)",
+   "mistakes": [
+    {
+     "wrong": "三日間にかけて、会議が開かれました。",
+     "right": "三日間にわたって、会議が開かれました。"
+    },
+    {
+     "wrong": "料理の腕にわたっては、母は誰にも負けない。",
+     "right": "料理の腕にかけては、母は誰にも負けない。"
+    },
+    {
+     "wrong": "今夜から明日の朝にわたって、雪が降るでしょう。",
+     "right": "今夜から明日の朝にかけて、雪が降るでしょう。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "三日間にわたって、会議が開かれました。",
+     "en": "The meeting was held over three days."
+    },
+    {
+     "s": "料理の腕にかけては、母は誰にも負けない。",
+     "en": "When it comes to cooking, my mother is second to none."
+    },
+    {
+     "s": "今夜から明日の朝にかけて、雪が降るでしょう。",
+     "en": "Snow is expected from tonight into tomorrow morning."
+    }
+   ]
   },
   {
    "id": "bakari-ka",
@@ -8248,7 +8683,36 @@
    "tenses": [
     "pot"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N／普通形 + ばかりか、〜も／さえ／まで（A だけでなく B も：B の方が意外・強い）",
+   "mistakes": [
+    {
+     "wrong": "彼は英語ばかりに、中国語も話せます。",
+     "right": "彼は英語ばかりか、中国語も話せます。"
+    },
+    {
+     "wrong": "雨が降ったばかり、風も強くなりました。",
+     "right": "雨が降ったばかりか、風も強くなりました。"
+    },
+    {
+     "wrong": "このアパートは古いしかでなく、駅からも遠い。",
+     "right": "このアパートは古いだけでなく、駅からも遠い。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "彼女は英語ばかりか、フランス語も話せます。",
+     "en": "She can speak not only English but also French."
+    },
+    {
+     "s": "この町は夏が暑いばかりか、冬も寒いです。",
+     "en": "This town is not only hot in summer but also cold in winter."
+    },
+    {
+     "s": "財布を落としたばかりか、携帯電話まで壊してしまった。",
+     "en": "Not only did I drop my wallet, I even broke my phone."
+    }
+   ]
   },
   {
    "id": "ue-ni",
@@ -8262,7 +8726,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "普通形（Nの／なAな）+ うえに、〜も（A に加えて B：同じ方向のプラス＋プラス／マイナス＋マイナス）",
+   "mistakes": [
+    {
+     "wrong": "この店は安いうえで、おいしいです。",
+     "right": "この店は安いうえに、おいしいです。"
+    },
+    {
+     "wrong": "彼は頭がいいうえに、性格が悪いです。",
+     "right": "彼は頭がいいうえに、性格もいいです。"
+    },
+    {
+     "wrong": "この部屋は静かうえに、広いです。",
+     "right": "この部屋は静かなうえに、広いです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この部屋は広いうえに、駅からも近いです。",
+     "en": "This room is spacious and, on top of that, close to the station."
+    },
+    {
+     "s": "彼女は美人なうえに、頭もいいです。",
+     "en": "She is beautiful and smart as well."
+    },
+    {
+     "s": "昨日は寝不足のうえに、電車も遅れて大変だった。",
+     "en": "Yesterday I was short of sleep, and the train was late too, so it was rough."
+    }
+   ]
   },
   {
    "id": "ue-de",
@@ -8274,7 +8767,36 @@
    "example": "契約するうえで、注意が必要です。",
    "example_en": "Care is needed when signing a contract.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V辞書形／Nの + うえで（〜するとき・〜において）／V過去形（た）+ うえで（〜してから、その上で）",
+   "mistakes": [
+    {
+     "wrong": "よく考えたうえに、返事をします。",
+     "right": "よく考えたうえで、返事をします。"
+    },
+    {
+     "wrong": "家族と相談するうえで、進学先を決めます。",
+     "right": "家族と相談したうえで、進学先を決めます。"
+    },
+    {
+     "wrong": "日本で生活しているうえで、日本語は大切です。",
+     "right": "日本で生活するうえで、日本語は大切です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "部屋を借りるうえで、保証人が必要です。",
+     "en": "A guarantor is needed when renting a room."
+    },
+    {
+     "s": "資料をよく読んだうえで、意見を述べてください。",
+     "en": "Please give your opinion after reading the materials carefully."
+    },
+    {
+     "s": "健康は仕事をするうえで一番大切です。",
+     "en": "Health is the most important thing in doing your job."
+    }
+   ]
   },
   {
    "id": "hanmen",
@@ -8288,7 +8810,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "A(普通形／ナ形容詞＋な／名詞＋である)反面、B ／ A 一方で、B",
+   "mistakes": [
+    {
+     "wrong": "この町は便利反面、家賃が高いです。",
+     "right": "この町は便利な反面、家賃が高いです。"
+    },
+    {
+     "wrong": "今日は雨の反面、明日は晴れです。",
+     "right": "今日は雨ですが、明日は晴れです。"
+    },
+    {
+     "wrong": "この車は安い反面、品質が良いです。",
+     "right": "この車は安い反面、品質はあまりよくありません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "一人暮らしは自由な反面、寂しいこともあります。",
+     "en": "Living alone gives you freedom, but it can also be lonely."
+    },
+    {
+     "s": "このスマホは軽い反面、壊れやすいです。",
+     "en": "This smartphone is light, but it breaks easily."
+    },
+    {
+     "s": "兄は勉強が得意な一方で、運動は苦手です。",
+     "en": "My brother is good at studying, but bad at sports."
+    }
+   ]
   },
   {
    "id": "kawari-ni",
@@ -8302,7 +8853,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N のかわりに、B ／ V(辞書形)かわりに、B",
+   "mistakes": [
+    {
+     "wrong": "肉かわりに、豆腐を使います。",
+     "right": "肉のかわりに、豆腐を使います。"
+    },
+    {
+     "wrong": "手伝ってもらうのかわりに、昼ご飯をおごります。",
+     "right": "手伝ってもらうかわりに、昼ご飯をおごります。"
+    },
+    {
+     "wrong": "車のかわりで、自転車で行きます。",
+     "right": "車のかわりに、自転車で行きます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "バターのかわりに、オリーブオイルを使います。",
+     "en": "I use olive oil instead of butter."
+    },
+    {
+     "s": "今日は父のかわりに、私が会議に出ます。",
+     "en": "Today I will attend the meeting in place of my father."
+    },
+    {
+     "s": "宿題を見てもらうかわりに、彼に夕食を作った。",
+     "en": "In return for his checking my homework, I made him dinner."
+    }
+   ]
   },
   {
    "id": "nimo-kakawarazu",
@@ -8316,7 +8896,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "普通形(名詞・ナ形容詞は だ／な なし)＋にもかかわらず、B",
+   "mistakes": [
+    {
+     "wrong": "雨だにもかかわらず、大勢の人が集まりました。",
+     "right": "雨にもかかわらず、大勢の人が集まりました。"
+    },
+    {
+     "wrong": "彼は病気なにもかかわらず、会議に出席しました。",
+     "right": "彼は病気にもかかわらず、会議に出席しました。"
+    },
+    {
+     "wrong": "忙しいにもかかわらず、手伝ってください。",
+     "right": "忙しいにもかかわらず、手伝ってくれました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "天気が悪いにもかかわらず、試合は行われた。",
+     "en": "Despite the bad weather, the game was held."
+    },
+    {
+     "s": "高いにもかかわらず、その店はいつも満員です。",
+     "en": "Even though it is expensive, that shop is always full."
+    },
+    {
+     "s": "彼は何度も失敗したにもかかわらず、あきらめなかった。",
+     "en": "Despite failing many times, he did not give up."
+    }
+   ]
   },
   {
    "id": "kuse-ni",
@@ -8330,7 +8939,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "A(普通形)+くせに+B(非難) / Nのくせに / な形容詞+なくせに",
+   "mistakes": [
+    {
+     "wrong": "子どもくせに、大人のように話す。",
+     "right": "子どものくせに、大人のように話す。"
+    },
+    {
+     "wrong": "元気くせに、仕事を休んだ。",
+     "right": "元気なくせに、仕事を休んだ。"
+    },
+    {
+     "wrong": "先生のくせに、いつも親切にしてくださいます。",
+     "right": "先生なのに、いつも親切にしてくださいます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "彼は料理ができるくせに、いつも私に作らせる。",
+     "en": "He can cook, yet he always makes me do it."
+    },
+    {
+     "s": "学生のくせに、毎日遊んでばかりいる。",
+     "en": "He is a student, yet he does nothing but play every day."
+    },
+    {
+     "s": "値段が高いくせに、味はあまりよくない。",
+     "en": "It is expensive, yet it does not taste very good."
+    }
+   ]
   },
   {
    "id": "monono",
@@ -8344,7 +8982,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "A(普通形)+ものの、B(逆の結果) / N・Aとはいえ、B",
+   "mistakes": [
+    {
+     "wrong": "春はいえ、まだ寒い日が続きます。",
+     "right": "春とはいえ、まだ寒い日が続きます。"
+    },
+    {
+     "wrong": "引き受けるとは言ったもの、自信がない。",
+     "right": "引き受けるとは言ったものの、自信がない。"
+    },
+    {
+     "wrong": "車を買ったものの、毎日運転しています。",
+     "right": "車を買ったものの、ほとんど運転していません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "試験に合格したものの、まだ就職が決まっていない。",
+     "en": "I passed the exam, but I still have no job."
+    },
+    {
+     "s": "夏とはいえ、朝の山は寒い。",
+     "en": "Even though it is summer, mornings in the mountains are cold."
+    },
+    {
+     "s": "新しい辞書を買ったものの、ほとんど使っていない。",
+     "en": "I bought a new dictionary, but I hardly use it."
+    }
+   ]
   },
   {
    "id": "nagara-mo",
@@ -8358,7 +9025,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "A(Vます形・い形・N)+ながらも、B(逆接) / 同一主語",
+   "mistakes": [
+    {
+     "wrong": "貧しいながら、幸せに暮らしました。",
+     "right": "貧しいながらも、幸せに暮らしました。"
+    },
+    {
+     "wrong": "狭いながらも、楽しいわが家を。",
+     "right": "狭いながらも、楽しいわが家です。"
+    },
+    {
+     "wrong": "子どもながらを、彼の意見は鋭い。",
+     "right": "子どもながらも、彼の意見は鋭い。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "彼は失敗に気づきながらも、そのまま作業を続けた。",
+     "en": "Although he noticed the mistake, he kept working as it was."
+    },
+    {
+     "s": "小さいながらも、この店は人気がある。",
+     "en": "Small as it is, this shop is popular."
+    },
+    {
+     "s": "母は病気ながらも、毎日笑顔で過ごしている。",
+     "en": "Though ill, my mother spends every day smiling."
+    }
+   ]
   },
   {
    "id": "tokoro-ga",
@@ -8372,7 +9068,36 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "A。ところが、B（A の予想に反する事実・過去形で）／それなのに＝感情を込めた「なのに」",
+   "mistakes": [
+    {
+     "wrong": "早く着きました。ところが、店に入りましょう。",
+     "right": "早く着きました。ところが、店は閉まっていました。"
+    },
+    {
+     "wrong": "ところが、雨が降ると思いますが、行きます。",
+     "right": "晴れると思っていました。ところが、雨が降りました。"
+    },
+    {
+     "wrong": "勉強しました。したがって、試験に落ちました。",
+     "right": "勉強しました。ところが、試験に落ちました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "駅まで走った。ところが、電車はもう出た後だった。",
+     "en": "I ran to the station. But the train had already left."
+    },
+    {
+     "s": "安いと聞いて買いに行った。ところが、売り切れだった。",
+     "en": "I heard it was cheap and went to buy it. But it was sold out."
+    },
+    {
+     "s": "一生懸命準備した。それなのに、会議は中止になってしまった。",
+     "en": "I prepared with all my effort. And yet the meeting was cancelled."
+    }
+   ]
   },
   {
    "id": "dake-atte",
@@ -8384,7 +9109,36 @@
    "example": "専門家だけあって、詳しいですね。",
    "example_en": "As expected of an expert, you know the details.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N・V普通形＋だけあって、(良い結果・評価)／だけに＝まさにそうだから、一層…",
+   "mistakes": [
+    {
+     "wrong": "新人だけあって、仕事が遅いですね。",
+     "right": "ベテランだけあって、仕事が速いですね。"
+    },
+    {
+     "wrong": "高いだけあって、買えませんでした。",
+     "right": "高かっただけに、買えませんでした。"
+    },
+    {
+     "wrong": "有名な店だけあるて、いつも込んでいます。",
+     "right": "有名な店だけあって、いつも込んでいます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "プロの歌手だけあって、声がとてもきれいですね。",
+     "en": "As expected of a professional singer, your voice is very beautiful."
+    },
+    {
+     "s": "長年努力してきただけあって、彼の日本語は完璧だ。",
+     "en": "Befitting his years of effort, his Japanese is perfect."
+    },
+    {
+     "s": "楽しみにしていただけに、旅行が中止になって残念だ。",
+     "en": "Precisely because I was looking forward to it, I am sorry the trip was cancelled."
+    }
+   ]
   },
   {
    "id": "okage-sei",
@@ -8398,7 +9152,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N の／V普通形＋おかげで（良い原因）・せいで（悪い原因）、結果／ために＝中立",
+   "mistakes": [
+    {
+     "wrong": "風邪を引いたおかげで、試験を休みました。",
+     "right": "風邪を引いたせいで、試験を休みました。"
+    },
+    {
+     "wrong": "先生が教えてくれたせいで、合格できました。",
+     "right": "先生が教えてくれたおかげで、合格できました。"
+    },
+    {
+     "wrong": "雨のせいで、涼しくて、気持ちよかったです。",
+     "right": "雨のおかげで、涼しくて、気持ちよかったです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "みんなが協力してくれたおかげで、仕事が早く終わった。",
+     "en": "Thanks to everyone's cooperation, the work finished early."
+    },
+    {
+     "s": "電車が遅れたせいで、約束の時間に間に合わなかった。",
+     "en": "Because the train was late, I couldn't make it to the appointment on time."
+    },
+    {
+     "s": "毎日歩いているおかげで、体の調子がいい。",
+     "en": "Thanks to walking every day, I am in good shape."
+    }
+   ]
   },
   {
    "id": "kara-koso",
@@ -8412,7 +9195,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "[普通形]＋からこそ、〜（名・ナ形は＋だからこそ）",
+   "mistakes": [
+    {
+     "wrong": "好きからこそ、厳しく言うのです。",
+     "right": "好きだからこそ、厳しく言うのです。"
+    },
+    {
+     "wrong": "彼は忙しいからこそ、今日は来られません。",
+     "right": "彼は忙しいので、今日は来られません。"
+    },
+    {
+     "wrong": "努力したこそ、成功しました。",
+     "right": "努力したからこそ、成功しました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "毎日練習したからこそ、試験に合格できました。",
+     "en": "It is precisely because I practiced every day that I passed the exam."
+    },
+    {
+     "s": "大切な友達だからこそ、本当のことを言います。",
+     "en": "It is precisely because you are an important friend that I tell you the truth."
+    },
+    {
+     "s": "若いうちに苦労したからこそ、今は何があっても落ち込みません。",
+     "en": "It is precisely because I struggled when young that I do not get discouraged now, whatever happens."
+    }
+   ]
   },
   {
    "id": "bakari-ni",
@@ -8426,7 +9238,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "[普通形]＋ばかりに、〜（名・ナ形は＋なばかりに／だったばかりに）",
+   "mistakes": [
+    {
+     "wrong": "助けてくれたばかりに、試験に合格しました。",
+     "right": "助けてくれたおかげで、試験に合格しました。"
+    },
+    {
+     "wrong": "病気ばかりに、旅行をあきらめた。",
+     "right": "病気だったばかりに、旅行をあきらめた。"
+    },
+    {
+     "wrong": "油断したばかりに、成功しました。",
+     "right": "油断したばかりに、失敗しました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "道を間違えたばかりに、約束の時間に遅れてしまいました。",
+     "en": "Just because I took a wrong turn, I was late for the appointment."
+    },
+    {
+     "s": "一度ミスをしたばかりに、彼は信頼を失った。",
+     "en": "Just because he made one mistake, he lost people's trust."
+    },
+    {
+     "s": "彼女は優しすぎたばかりに、何度もだまされた。",
+     "en": "Just because she was too kind, she was deceived many times."
+    }
+   ]
   },
   {
    "id": "totan",
@@ -8440,7 +9281,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-た＋とたん(に)、〜／V-る＋や否や、〜",
+   "mistakes": [
+    {
+     "wrong": "ドアを開けるとたん、猫が飛び出しました。",
+     "right": "ドアを開けたとたん、猫が飛び出しました。"
+    },
+    {
+     "wrong": "家に着いたとたん、電話してください。",
+     "right": "家に着いたら、電話してください。"
+    },
+    {
+     "wrong": "ベルが鳴ったや否や、生徒たちは教室を出た。",
+     "right": "ベルが鳴るや否や、生徒たちは教室を出た。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "家に着いたとたん、雨が降り出しました。",
+     "en": "The moment I got home, it started to rain."
+    },
+    {
+     "s": "彼は私の顔を見るや否や、走って逃げた。",
+     "en": "The instant he saw my face, he ran away."
+    },
+    {
+     "s": "立ち上がったとたんに、めまいがしました。",
+     "en": "The moment I stood up, I felt dizzy."
+    }
+   ]
   },
   {
    "id": "uchi-ni-b2",
@@ -8454,7 +9324,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-ない／V-ている／Aい／Nの ＋ うちに（変化・状況が変わる前／間に）",
+   "mistakes": [
+    {
+     "wrong": "暗くなるうちに帰りましょう。",
+     "right": "暗くならないうちに帰りましょう。"
+    },
+    {
+     "wrong": "冷めるうちに、召し上がってください。",
+     "right": "冷めないうちに、召し上がってください。"
+    },
+    {
+     "wrong": "若いあいだで、いろいろな国を見ておきたい。",
+     "right": "若いうちに、いろいろな国を見ておきたい。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "忘れないうちに、メモしておきます。",
+     "en": "I will take a note before I forget."
+    },
+    {
+     "s": "何度も聞いているうちに、その曲が好きになった。",
+     "en": "As I listened again and again, I came to like the song."
+    },
+    {
+     "s": "元気なうちに、世界を旅行したい。",
+     "en": "I want to travel the world while I am still healthy."
+    }
+   ]
   },
   {
    "id": "tsutsu",
@@ -8468,7 +9367,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-ます語幹＋つつ（同時・逆接）／V-ます語幹＋つつある（変化が進行中）",
+   "mistakes": [
+    {
+     "wrong": "景気は回復しながらあります。",
+     "right": "景気は回復しつつあります。"
+    },
+    {
+     "wrong": "地球は温暖化していつつあります。",
+     "right": "地球は温暖化しつつあります。"
+    },
+    {
+     "wrong": "悪いと知るつつ、うそをついた。",
+     "right": "悪いと知りつつ、うそをついた。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "歩きつつ考えることが大切だ。",
+     "en": "It is important to think while walking."
+    },
+    {
+     "s": "この村の人口は減りつつある。",
+     "en": "This village's population is steadily declining."
+    },
+    {
+     "s": "彼は反省しつつも、同じ失敗を繰り返した。",
+     "en": "Although he reflected on it, he repeated the same mistake."
+    }
+   ]
   },
   {
    "id": "ba-hodo",
@@ -8482,7 +9410,36 @@
    "tenses": [
     "ba"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-ば＋V-るほど／Aければ＋Aいほど（〜すればするほど、〜）",
+   "mistakes": [
+    {
+     "wrong": "読むと読むほど、面白くなります。",
+     "right": "読めば読むほど、面白くなります。"
+    },
+    {
+     "wrong": "練習したら練習するほど、上手になります。",
+     "right": "練習すれば練習するほど、上手になります。"
+    },
+    {
+     "wrong": "駅に近くて近いほど、家賃は高くなる。",
+     "right": "駅に近ければ近いほど、家賃は高くなる。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "日本語は勉強すればするほど、おもしろくなる。",
+     "en": "The more you study Japanese, the more interesting it gets."
+    },
+    {
+     "s": "部屋は広ければ広いほど、いいです。",
+     "en": "The bigger the room, the better."
+    },
+    {
+     "s": "考えれば考えるほど、分からなくなる。",
+     "en": "The more I think, the less I understand."
+    }
+   ]
   },
   {
    "id": "dokoro-ka",
@@ -8494,7 +9451,36 @@
    "example": "忙しくて、休むどころではありません。",
    "example_en": "I'm so busy that resting is out of the question.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N・V(普通形)・A どころか、～ / V辞書形 どころではない",
+   "mistakes": [
+    {
+     "wrong": "忙しくて、休むどころはありません。",
+     "right": "忙しくて、休むどころではありません。"
+    },
+    {
+     "wrong": "漢字どころ、ひらがなも読めません。",
+     "right": "漢字どころか、ひらがなも読めません。"
+    },
+    {
+     "wrong": "彼は謝るところか、逆に怒り出した。",
+     "right": "彼は謝るどころか、逆に怒り出した。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "貯金どころか、借金があるくらいです。",
+     "en": "Far from having savings, I actually have debts."
+    },
+    {
+     "s": "引っ越しの準備で、テレビを見るどころではありません。",
+     "en": "I am preparing to move, so watching TV is out of the question."
+    },
+    {
+     "s": "今日は暑いどころか、寒くて震えています。",
+     "en": "Far from being hot today, I am shivering with cold."
+    }
+   ]
   },
   {
    "id": "ta-mama",
@@ -8508,7 +9494,36 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-た まま / V-ます語幹 っぱなし(にする・になる)",
+   "mistakes": [
+    {
+     "wrong": "電気をつけるまま、寝てしまいました。",
+     "right": "電気をつけたまま、寝てしまいました。"
+    },
+    {
+     "wrong": "靴を履いてまま、部屋に入らないでください。",
+     "right": "靴を履いたまま、部屋に入らないでください。"
+    },
+    {
+     "wrong": "ドアを開けるっぱなしにして出かけました。",
+     "right": "ドアを開けっぱなしにして出かけました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "窓を開けたまま、出かけてしまいました。",
+     "en": "I went out leaving the window open."
+    },
+    {
+     "s": "眼鏡をかけたまま、お風呂に入ってしまった。",
+     "en": "I got into the bath with my glasses still on."
+    },
+    {
+     "s": "使った道具が置きっぱなしになっています。",
+     "en": "The tools I used are left lying around."
+    }
+   ]
   },
   {
    "id": "tokoro-datta",
@@ -8522,7 +9537,36 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V辞書形 ところだった / ところでした (あやうく・もう少しで ～)",
+   "mistakes": [
+    {
+     "wrong": "あやうく財布を忘れるところにでした。",
+     "right": "あやうく財布を忘れるところでした。"
+    },
+    {
+     "wrong": "車にひかれたところだったが、無事だった。",
+     "right": "車にひかれるところだったが、無事だった。"
+    },
+    {
+     "wrong": "危うく階段から落ちるはずだった。",
+     "right": "危うく階段から落ちるところだった。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "もう少しで電車に乗り遅れるところでした。",
+     "en": "I almost missed the train."
+    },
+    {
+     "s": "危うく大事な書類を捨てるところだった。",
+     "en": "I nearly threw away an important document."
+    },
+    {
+     "s": "熱いお茶をこぼすところでした。",
+     "en": "I almost spilled the hot tea."
+    }
+   ]
   },
   {
    "id": "kakeru-kakeru",
@@ -8536,7 +9580,36 @@
    "tenses": [
     "pot"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-ます形(語幹) + かける / きる / つづける / だす(動作の段階)",
+   "mistakes": [
+    {
+     "wrong": "この本は三日で全部読みつづけます。",
+     "right": "この本は三日で全部読みきれます。"
+    },
+    {
+     "wrong": "食べ物を半分食べだして、電話に出ました。",
+     "right": "食べ物を食べかけたまま、電話に出ました。"
+    },
+    {
+     "wrong": "長い距離を最後まで走りかけた。",
+     "right": "長い距離を最後まで走りきった。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この本は三日で読みきれます。",
+     "en": "I can read this book through in three days."
+    },
+    {
+     "s": "急に雨が降りだした。",
+     "en": "It suddenly began to rain."
+    },
+    {
+     "s": "食べかけのパンが机の上にあります。",
+     "en": "A half-eaten piece of bread is on the desk."
+    }
+   ]
   },
   {
    "id": "you-ni-iu",
@@ -8550,7 +9623,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V辞書形 / V-ない形 + ように + 言う・頼む・注意する(間接的な命令・依頼)",
+   "mistakes": [
+    {
+     "wrong": "先生は私たちに静かにすることに言いました。",
+     "right": "先生は私たちに静かにするように言いました。"
+    },
+    {
+     "wrong": "遅れなくように注意しました。",
+     "right": "遅れないように注意しました。"
+    },
+    {
+     "wrong": "母は私に早く寝るように言われました。",
+     "right": "母に早く寝るように言われました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "医者に毎日運動するように言われました。",
+     "en": "The doctor told me to exercise every day."
+    },
+    {
+     "s": "友達に窓を閉めるように頼みました。",
+     "en": "I asked my friend to close the window."
+    },
+    {
+     "s": "先生は学生に宿題を忘れないように注意しました。",
+     "en": "The teacher warned the students not to forget their homework."
+    }
+   ]
   },
   {
    "id": "you-ni-naru-b2",
@@ -8564,7 +9666,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V辞書形/V-ない形 + ことになっている(規則・予定) / V辞書形 + ようになっている(仕組み)",
+   "mistakes": [
+    {
+     "wrong": "このドアは自動で開くことになっています。",
+     "right": "このドアは自動で開くようになっています。"
+    },
+    {
+     "wrong": "毎週月曜日に会議を行うことなっています。",
+     "right": "毎週月曜日に会議を行うことになっています。"
+    },
+    {
+     "wrong": "当社では、社員は制服を着ることにしています。",
+     "right": "当社では、社員は制服を着ることになっています。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "会議は毎週月曜日に行うことになっている。",
+     "en": "The meeting is scheduled to be held every Monday."
+    },
+    {
+     "s": "この自動販売機はお金を入れると商品が出るようになっている。",
+     "en": "This vending machine is designed so that the product comes out when you insert money."
+    },
+    {
+     "s": "当社では、社員は制服を着ることになっています。",
+     "en": "At our company, employees are supposed to wear uniforms."
+    }
+   ]
   },
   {
    "id": "ni-chigainai",
@@ -8578,7 +9709,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V・い形容詞の普通形 / Nだ・なAだ→だ無し + にちがいない（ありません）",
+   "mistakes": [
+    {
+     "wrong": "彼は犯人だにちがいありません。",
+     "right": "彼は犯人にちがいありません。"
+    },
+    {
+     "wrong": "あの人は先生がちがいない。",
+     "right": "あの人は先生にちがいない。"
+    },
+    {
+     "wrong": "道がぬれている。夜中に雨が降るにちがいない。",
+     "right": "道がぬれている。夜中に雨が降ったにちがいない。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "電気がついているから、彼は家にいるにちがいない。",
+     "en": "The light is on, so he must be home."
+    },
+    {
+     "s": "あの店はいつも人が多いから、きっと有名にちがいない。",
+     "en": "That shop is always crowded, so it must be famous."
+    },
+    {
+     "s": "この成績なら、彼女は合格したにちがいありません。",
+     "en": "With these results, she must have passed."
+    }
+   ]
   },
   {
    "id": "osore-ga-aru",
@@ -8592,7 +9752,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-る／Nの + おそれがある ／ V-ます語幹 + かねない（悪い事態のみ）",
+   "mistakes": [
+    {
+     "wrong": "明日は雨が降るつもりがあります。",
+     "right": "明日は雨が降るおそれがあります。"
+    },
+    {
+     "wrong": "このままでは事故が起きかねます。",
+     "right": "このままでは事故が起きかねない。"
+    },
+    {
+     "wrong": "試験に合格するおそれがあります。",
+     "right": "試験に落ちるおそれがあります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "台風が近づいているので、川があふれるおそれがあります。",
+     "en": "A typhoon is approaching, so there is a risk the river will overflow."
+    },
+    {
+     "s": "そんなことを言うと、彼を怒らせかねない。",
+     "en": "If you say something like that, you could well make him angry."
+    },
+    {
+     "s": "このままでは、この魚は絶滅するおそれがある。",
+     "en": "At this rate, this fish is in danger of extinction."
+    }
+   ]
   },
   {
    "id": "kaneru-gatai",
@@ -8606,7 +9795,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-ます語幹 + かねる（ます）／V-ます語幹 + がたい（感情・状況で難しい）",
+   "mistakes": [
+    {
+     "wrong": "その意見には賛成しかねません。",
+     "right": "その意見には賛成しかねます。"
+    },
+    {
+     "wrong": "この話は信じやすいですが、本当です。",
+     "right": "この話は信じがたいですが、本当です。"
+    },
+    {
+     "wrong": "その質問にはお答えかねます。",
+     "right": "その質問にはお答えしかねます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "申し訳ありませんが、その件にはお答えしかねます。",
+     "en": "I am sorry, but I cannot answer that matter."
+    },
+    {
+     "s": "彼の行動は理解しがたい。",
+     "en": "His behavior is hard to understand."
+    },
+    {
+     "s": "私一人では決めかねますので、上司に相談します。",
+     "en": "I cannot decide on my own, so I will consult my boss."
+    }
+   ]
   },
   {
    "id": "zaru-wo-enai",
@@ -8620,7 +9838,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(ない形から「ない」を除く)+ざるを得ない / する→せざるを得ない / くる→こざるを得ない",
+   "mistakes": [
+    {
+     "wrong": "会社の命令なので、行かないざるを得ません。",
+     "right": "会社の命令なので、行かざるを得ません。"
+    },
+    {
+     "wrong": "予算が足りないので、計画を中止するざるを得ない。",
+     "right": "予算が足りないので、計画を中止せざるを得ない。"
+    },
+    {
+     "wrong": "証拠があるので、認めなくざるを得ない。",
+     "right": "証拠があるので、認めざるを得ない。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "雨がひどいので、試合を中止せざるを得なかった。",
+     "en": "The rain was so heavy that we had no choice but to cancel the match."
+    },
+    {
+     "s": "上司に頼まれたので、残業せざるを得ない。",
+     "en": "My boss asked me, so I have no choice but to work overtime."
+    },
+    {
+     "s": "彼の話が本当だと認めざるを得ません。",
+     "en": "I have to admit that his story is true."
+    }
+   ]
   },
   {
    "id": "nai-wake-ni-wa",
@@ -8634,7 +9881,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(ない形)+わけにはいかない / V(辞書形)+わけにはいかない(=できない)",
+   "mistakes": [
+    {
+     "wrong": "大事な会議なので、今日は出席しなくわけにはいきません。",
+     "right": "大事な会議なので、今日は出席しないわけにはいきません。"
+    },
+    {
+     "wrong": "友人の頼みだから、断るはずにはいかない。",
+     "right": "友人の頼みだから、断るわけにはいかない。"
+    },
+    {
+     "wrong": "上司の結婚式だから、出席しないわけにはならない。",
+     "right": "上司の結婚式だから、出席しないわけにはいかない。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明日は試験なので、今夜は勉強しないわけにはいかない。",
+     "en": "The exam is tomorrow, so I cannot avoid studying tonight."
+    },
+    {
+     "s": "お世話になった先生だから、お礼を言わないわけにはいきません。",
+     "en": "She is a teacher who helped me, so I cannot avoid thanking her."
+    },
+    {
+     "s": "大事な約束なので、遅れるわけにはいかない。",
+     "en": "It is an important promise, so I cannot be late."
+    }
+   ]
   },
   {
    "id": "zu-ni-wa-irarenai",
@@ -8648,7 +9924,36 @@
    "tenses": [
     "zu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(ない形)+ずにはいられない / V(ない形)+ないではいられない / する→せずには",
+   "mistakes": [
+    {
+     "wrong": "その話を聞いて、笑わないにはいられませんでした。",
+     "right": "その話を聞いて、笑わずにはいられませんでした。"
+    },
+    {
+     "wrong": "きれいな景色を見ると、写真を撮らないでいられない。",
+     "right": "きれいな景色を見ると、写真を撮らずにはいられない。"
+    },
+    {
+     "wrong": "困っている人を見ると、助けずにはならない。",
+     "right": "困っている人を見ると、助けずにはいられない。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "面白い本を見つけたので、買わずにはいられなかった。",
+     "en": "I found an interesting book, so I could not help buying it."
+    },
+    {
+     "s": "彼の失敗を見て、笑わないではいられなかった。",
+     "en": "Seeing his mistake, I could not help laughing."
+    },
+    {
+     "s": "友達が泣いているのを見て、声をかけずにはいられなかった。",
+     "en": "Seeing my friend crying, I could not help speaking to her."
+    }
+   ]
   },
   {
    "id": "te-tamaranai",
@@ -8662,7 +9967,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-て / A-くて / Na-で + たまらない・しかたがない（話し手の強い感情・感覚）",
+   "mistakes": [
+    {
+     "wrong": "眠いてたまりません。",
+     "right": "眠くてたまりません。"
+    },
+    {
+     "wrong": "試験の結果が心配くてしかたがない。",
+     "right": "試験の結果が心配でしかたがない。"
+    },
+    {
+     "wrong": "弟は眠くてたまりません。",
+     "right": "弟は眠くてたまらないようです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今日は暑くてたまりません。",
+     "en": "Today is unbearably hot."
+    },
+    {
+     "s": "母のことが心配でしかたがない。",
+     "en": "I can't help worrying about my mother."
+    },
+    {
+     "s": "早く旅行に行きたくてたまらない。",
+     "en": "I can't wait to go on the trip."
+    }
+   ]
   },
   {
    "id": "tagaru-garu",
@@ -8676,7 +10010,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-ます語幹 + たがる / A語幹 + がる（第三者の願望・感情）／ 一人称は V-たい",
+   "mistakes": [
+    {
+     "wrong": "弟はカレーを食べたいです。",
+     "right": "弟はカレーを食べたがっています。"
+    },
+    {
+     "wrong": "妹は暗い所を怖いがっています。",
+     "right": "妹は暗い所を怖がっています。"
+    },
+    {
+     "wrong": "私はケーキを食べたがっています。",
+     "right": "私はケーキを食べたいです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "息子は犬を飼いたがっています。",
+     "en": "My son wants to have a dog."
+    },
+    {
+     "s": "父は寒がって、窓を閉めました。",
+     "en": "My father felt cold and closed the window."
+    },
+    {
+     "s": "友だちは日本へ行きたがっています。",
+     "en": "My friend wants to go to Japan."
+    }
+   ]
   },
   {
    "id": "bekarazu",
@@ -8688,7 +10051,36 @@
    "example": "芝生に入るべからず。",
    "example_en": "Do not enter the lawn.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V辞書形 + べからず／V-て + はならない（書き言葉の禁止。する→するべからず）",
+   "mistakes": [
+    {
+     "wrong": "芝生に入るてはならない。",
+     "right": "芝生に入ってはならない。"
+    },
+    {
+     "wrong": "ここにごみを捨てたべからず。",
+     "right": "ここにごみを捨てるべからず。"
+    },
+    {
+     "wrong": "他人の秘密を話してもならない。",
+     "right": "他人の秘密を話してはならない。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "芝生に入るべからず。",
+     "en": "Do not walk on the grass."
+    },
+    {
+     "s": "ここでたばこを吸ってはならない。",
+     "en": "You must not smoke here."
+    },
+    {
+     "s": "約束を破ってはならない。",
+     "en": "You must not break a promise."
+    }
+   ]
   },
   {
    "id": "moraemasenka",
@@ -8702,7 +10094,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-て もらえませんか / V-て いただけませんか(より丁寧)",
+   "mistakes": [
+    {
+     "wrong": "先生、もう一度説明してあげませんか。",
+     "right": "先生、もう一度説明していただけませんか。"
+    },
+    {
+     "wrong": "資料を送っていたしませんか。",
+     "right": "資料を送っていただけませんか。"
+    },
+    {
+     "wrong": "社長、こちらにサインをしてもらえませんか。",
+     "right": "社長、こちらにサインをしていただけませんか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "資料を送っていただけませんか。",
+     "en": "Could you send me the materials?"
+    },
+    {
+     "s": "ちょっと手伝ってもらえませんか。",
+     "en": "Could you help me a little?"
+    },
+    {
+     "s": "すみません、道を教えていただけませんか。",
+     "en": "Excuse me, could you tell me the way?"
+    }
+   ]
   },
   {
    "id": "moshi-ba-tara",
@@ -8716,7 +10137,36 @@
    "tenses": [
     "tara"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "もし + V-たら / V-ば / N・普通形 + なら、〜",
+   "mistakes": [
+    {
+     "wrong": "もし時間があるたら、手伝います。",
+     "right": "もし時間があれば、手伝います。"
+    },
+    {
+     "wrong": "もし雨が降るたら、試合は中止です。",
+     "right": "もし雨が降ったら、試合は中止です。"
+    },
+    {
+     "wrong": "もし道が分からないば、地図を送ります。",
+     "right": "もし道が分からなければ、地図を送ります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "もし時間があれば、手伝います。",
+     "en": "If I have time, I will help."
+    },
+    {
+     "s": "もし宝くじに当たったら、世界旅行をします。",
+     "en": "If I won the lottery, I would travel the world."
+    },
+    {
+     "s": "もし君が行かないなら、私も行かない。",
+     "en": "If you are not going, neither am I."
+    }
+   ]
   },
   {
    "id": "to-sureba",
@@ -8728,7 +10178,36 @@
    "example": "行くとしたら、いつがいいですか。",
    "example_en": "If we were to go, when would be good?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "Aとすれば / Aとしたら / Aとすると、B(Bは判断・質問)",
+   "mistakes": [
+    {
+     "wrong": "行くとすたら、いつがいいですか。",
+     "right": "行くとしたら、いつがいいですか。"
+    },
+    {
+     "wrong": "一人で住むとすれば、部屋を借りました。",
+     "right": "一人で住むとすれば、どんな部屋がいいですか。"
+    },
+    {
+     "wrong": "彼の話が本当だとするば、大変なことです。",
+     "right": "彼の話が本当だとすれば、大変なことです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "一人で住むとすれば、どんな部屋がいいですか。",
+     "en": "If I were to live alone, what kind of room would be good?"
+    },
+    {
+     "s": "引っ越すとしたら、春がいいと思う。",
+     "en": "If I were to move, I think spring would be best."
+    },
+    {
+     "s": "彼の話が本当だとすると、大変なことです。",
+     "en": "If his story is true, it is serious."
+    }
+   ]
   },
   {
    "id": "ta-toshite-mo",
@@ -8742,7 +10221,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "たとえ + V-ても・Aくても・Nでも / 普通形+としても → 結果は変わらない",
+   "mistakes": [
+    {
+     "wrong": "たとえ雨が降るても、行きます。",
+     "right": "たとえ雨が降っても、行きます。"
+    },
+    {
+     "wrong": "たとえ高いでも、この辞書は買いたい。",
+     "right": "たとえ高くても、この辞書は買いたい。"
+    },
+    {
+     "wrong": "たとえ冗談だでも、許されない言葉だ。",
+     "right": "たとえ冗談でも、許されない言葉だ。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "たとえ失敗しても、後悔しません。",
+     "en": "Even if I fail, I will not regret it."
+    },
+    {
+     "s": "たとえ反対されたとしても、私はやります。",
+     "en": "Even if I am opposed, I will do it."
+    },
+    {
+     "s": "今から急いだとしても、もう間に合わない。",
+     "en": "Even if we hurry now, we will not make it."
+    }
+   ]
   },
   {
    "id": "nai-kagiri",
@@ -8756,7 +10264,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-ない+かぎり(〜しないかぎり、〜ない) / V-る・V-ている・Nである+かぎり(〜のあいだは・〜の範囲では)",
+   "mistakes": [
+    {
+     "wrong": "努力しないかぎり、上手になります。",
+     "right": "努力しないかぎり、上手にはなりません。"
+    },
+    {
+     "wrong": "生きているのかぎり、あなたを忘れません。",
+     "right": "生きているかぎり、あなたを忘れません。"
+    },
+    {
+     "wrong": "本人が謝らかぎり、許すつもりはない。",
+     "right": "本人が謝らないかぎり、許すつもりはない。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "雨が降らないかぎり、試合は行われます。",
+     "en": "Unless it rains, the match will be held."
+    },
+    {
+     "s": "この店がある限り、私は通い続けます。",
+     "en": "As long as this shop exists, I will keep going."
+    },
+    {
+     "s": "私が知るかぎり、彼はうそをつく人ではない。",
+     "en": "As far as I know, he is not a person who lies."
+    }
+   ]
   },
   {
    "id": "nara-no",
@@ -8770,7 +10307,36 @@
    "tenses": [
     "ba"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "A なら/ば/たら、B のに(事実に反する仮定・残念) / 過去:V-ていれば、V-たのに",
+   "mistakes": [
+    {
+     "wrong": "お金があれ、買えるのに。",
+     "right": "お金があれば、買えるのに。"
+    },
+    {
+     "wrong": "もっと時間があれば、旅行に行けるばかり。",
+     "right": "もっと時間があれば、旅行に行けるのに。"
+    },
+    {
+     "wrong": "知っていたら、手伝いに行くのに。",
+     "right": "知っていたら、手伝いに行ったのに。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "お金があれば、買えるのに。",
+     "en": "If I had money, I could buy it."
+    },
+    {
+     "s": "もっと近くに住んでいれば、毎日会えるのに。",
+     "en": "If only we lived closer, we could see each other every day."
+    },
+    {
+     "s": "早く起きていれば、間に合ったのに。",
+     "en": "If I had got up early, I would have been on time."
+    }
+   ]
   },
   {
    "id": "sae-ba",
@@ -8784,7 +10350,36 @@
    "tenses": [
     "ba"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N さえ V-ば / V-stem さえ すれば / V-stem さえ しなければ（これ一つで十分）",
+   "mistakes": [
+    {
+     "wrong": "時間さえあるば、行きたいです。",
+     "right": "時間さえあれば、行きたいです。"
+    },
+    {
+     "wrong": "このボタンを押しさえしたら、動きます。",
+     "right": "このボタンを押しさえすれば、動きます。"
+    },
+    {
+     "wrong": "雨さえ降らないば、楽しい旅行だった。",
+     "right": "雨さえ降らなければ、楽しい旅行だった。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "時間さえあれば、行きたいです。",
+     "en": "If only I had time, I would like to go."
+    },
+    {
+     "s": "説明を聞きさえすれば、使い方はすぐ分かります。",
+     "en": "You only need to hear the explanation to understand how to use it."
+    },
+    {
+     "s": "道具さえそろっていれば、作業を始められる。",
+     "en": "As long as the tools are ready, we can start work."
+    }
+   ]
   },
   {
    "id": "dewa-nai-ka",
@@ -8796,7 +10391,36 @@
    "example": "これは便利じゃないか。",
    "example_en": "Isn't this convenient!",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N／Na／普通形 + じゃないか（ではないか）／V-よう + じゃないか",
+   "mistakes": [
+    {
+     "wrong": "これは便利じゃなくか。",
+     "right": "これは便利じゃないか。"
+    },
+    {
+     "wrong": "みんなで頑張るじゃないか。",
+     "right": "みんなで頑張ろうじゃないか。"
+    },
+    {
+     "wrong": "なかなかいい考えなじゃないか。",
+     "right": "なかなかいい考えじゃないか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "これは便利じゃないか。",
+     "en": "Isn't this convenient!"
+    },
+    {
+     "s": "みんなで頑張ろうじゃないか。",
+     "en": "Let's all do our best, shall we?"
+    },
+    {
+     "s": "おや、約束の時間をもう過ぎているじゃないか。",
+     "en": "Why, it's already past the appointed time!"
+    }
+   ]
   },
   {
    "id": "yoo-da-hearsay",
@@ -8808,7 +10432,36 @@
    "example": "会議は中止になるということです。",
    "example_en": "I hear that the meeting will be cancelled.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "普通形 + ということだ／とのことだ（です）；N によると、〜ということです",
+   "mistakes": [
+    {
+     "wrong": "会議は中止になるということだです。",
+     "right": "会議は中止になるということです。"
+    },
+    {
+     "wrong": "社長は明日来られるとのものです。",
+     "right": "社長は明日来られるとのことです。"
+    },
+    {
+     "wrong": "母から電話があり、無事に着いたとことです。",
+     "right": "母から電話があり、無事に着いたとのことです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "会議は中止になるということです。",
+     "en": "I hear that the meeting will be cancelled."
+    },
+    {
+     "s": "社長は明日来られるとのことです。",
+     "en": "I am told the president will come tomorrow."
+    },
+    {
+     "s": "担当者によると、修理は無理だということです。",
+     "en": "According to the person in charge, repair is impossible."
+    }
+   ]
   },
   {
    "id": "mono-da",
@@ -8822,7 +10475,36 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-た+ものだ(回想) / V-る+ものだ(一般論) / V-る+ものではない(〜べきでない)",
+   "mistakes": [
+    {
+     "wrong": "子どものころは、よく川で遊ぶものだ。",
+     "right": "子どものころは、よく川で遊んだものだ。"
+    },
+    {
+     "wrong": "人の悪口を言うものではないだ。",
+     "right": "人の悪口を言うものではない。"
+    },
+    {
+     "wrong": "食べ物を粗末にしたものではない。",
+     "right": "食べ物を粗末にするものではない。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "子どものころは、よく川で遊んだものだ。",
+     "en": "As a child, I used to play at the river often."
+    },
+    {
+     "s": "季節が変わると、景色も変わるものだ。",
+     "en": "When the seasons change, the scenery naturally changes too."
+    },
+    {
+     "s": "約束は守るものだ。",
+     "en": "Promises are meant to be kept."
+    }
+   ]
   },
   {
    "id": "no-dewa-nai-ka",
@@ -8836,7 +10518,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A(普通形)+のではないか / N・ナA+なのではないか / 〜のではないでしょうか / 〜んじゃない(?)",
+   "mistakes": [
+    {
+     "wrong": "彼は来るなのではないかと思います。",
+     "right": "彼は来るのではないかと思います。"
+    },
+    {
+     "wrong": "この案のほうがいいのではないですか思います。",
+     "right": "この案のほうがいいのではないかと思います。"
+    },
+    {
+     "wrong": "少し働きすぎのではありませんか。",
+     "right": "少し働きすぎなのではありませんか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "それは間違いではないでしょうか。",
+     "en": "Isn't that a mistake?"
+    },
+    {
+     "s": "彼は来ないのではないかと思います。",
+     "en": "I think he may not come."
+    },
+    {
+     "s": "少し働きすぎなのではありませんか。",
+     "en": "Aren't you working a bit too much?"
+    }
+   ]
   },
   {
    "id": "ka-na-kana",
@@ -8848,7 +10559,36 @@
    "example": "明日は晴れるかな。",
    "example_en": "I wonder if it will be sunny tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A(普通形)+かな / かしら / だろうか / のだろうか(独り言)",
+   "mistakes": [
+    {
+     "wrong": "明日は晴れるだろうかです。",
+     "right": "明日は晴れるだろうか。"
+    },
+    {
+     "wrong": "あの人は学生だかしら。",
+     "right": "あの人は学生かしら。"
+    },
+    {
+     "wrong": "先生、これでいいかな。",
+     "right": "先生、これでよろしいでしょうか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明日は晴れるかな。",
+     "en": "I wonder if it will be sunny tomorrow."
+    },
+    {
+     "s": "この服、私に似合うかしら。",
+     "en": "I wonder if these clothes suit me."
+    },
+    {
+     "s": "この計画は本当に成功するだろうか。",
+     "en": "I wonder whether this plan will really succeed."
+    }
+   ]
   },
   {
    "id": "kanji-reading",
