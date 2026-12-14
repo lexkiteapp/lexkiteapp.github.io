@@ -19,6 +19,7 @@ export const REGISTRIES = [
   { file: 'scripts/test/stories-city.mjs', mark: 'const PACK = ' }, // seri City → tệp gói: mỗi seri mới thêm một mục
   { file: 'scripts/test/stories-city.mjs', mark: ', KEYS = ' }, // công tắc riêng từng seri → mặc định
   { file: 'scripts/test/stories-city.mjs', mark: 'const WAIT = ' }, // tập còn chờ ảnh theo seri
+  { file: 'functions/api/config.js', mark: 'export const DEFAULTS = ' }, // mặc định công tắc: mỗi seri một dòng
 ];
 
 const OPEN = { '{': '}', '[': ']', '(': ')' };
