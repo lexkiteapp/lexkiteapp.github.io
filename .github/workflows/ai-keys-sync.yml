@@ -1,4 +1,4 @@
-# Đồng bộ kho khóa AI miễn phí của CI (GEMINI_POOL / GROQ_POOL) vào kho khóa mã hóa của site → chuỗi AI người dùng (docs/AI-CHAIN.md §Khóa).
+# Đồng bộ kho khóa AI miễn phí của CI (GEMINI_POOL; Groq bỏ 14/12/2026) vào kho khóa mã hóa của site → chuỗi AI người dùng (docs/AI-CHAIN.md §Khóa).
 # 03/11: site chỉ có 1 khóa Gemini (chết) và 0 khóa Groq → mọi lượt rơi về Llama 8B. Chạy tay khi chủ nạp khóa mới + mỗi tuần (khóa bị gỡ khỏi secret → xóa khỏi site).
 name: ai-keys-sync
 on:
@@ -22,5 +22,4 @@ jobs:
       - run: node scripts/ai-keys-sync.mjs
         env:
           GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
           LEXKITE_CI_HEADER: ${{ secrets.LEXKITE_CI_HEADER }}

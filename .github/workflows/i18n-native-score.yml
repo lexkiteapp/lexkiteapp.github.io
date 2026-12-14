@@ -28,7 +28,6 @@ jobs:
           LX_IN2: ${{ github.event.inputs.fix == '1' && '--fix' || '' }}
           GRABCAST_AI_KEY: ${{ secrets.GRABCAST_AI_KEY }}
           GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
           CF_AI_TOKEN_2: ${{ secrets.CF_AI_TOKEN_2 }}
           CF_ACCOUNT_2: ${{ secrets.CF_ACCOUNT_2 }}
           AI_POOL_GC_MAX: '200'

@@ -24,7 +24,6 @@ const enc = new TextEncoder();
  * env = biến bí mật Cloudflare đọc chỉ-đọc · cool = thời gian nghỉ mặc định khi 429 không ghi giờ reset (ms) */
 export const PROVIDERS = {
   gemini: { name: 'Google Gemini', cap: QP.gemini.day, re: /^(AIza[\w-]{30,}|AQ\.[\w.-]{20,})$/, env: ['GEMINI_KEY'], cool: 3600e3, tz: 'America/Los_Angeles' },
-  groq: { name: 'Groq', cap: 1000, re: /^gsk_[A-Za-z0-9]{20,}$/, env: ['GROQ_API_KEY', 'GROQ_KEY'], cool: 600e3 },
   openrouter: { name: 'OpenRouter', cap: 50, re: /^sk-or-(v1-)?[A-Za-z0-9]{20,}$/, env: ['OPENROUTER_API_KEY'], cool: 600e3 },
   anthropic: { name: 'Anthropic', cap: null, re: /^sk-ant-[\w-]{20,}$/, env: ['ANTHROPIC_API_KEY'], cool: 600e3 },
   openai: { name: 'OpenAI', cap: null, re: /^sk-(proj-|svcacct-)?[\w-]{20,}$/, env: ['OPENAI_API_KEY'], cool: 600e3 },
@@ -33,7 +32,7 @@ export const PROVIDERS = {
   'cloudflare-ai': { name: 'Cloudflare Workers AI', cap: null, re: null, env: ['CF_AI_TOKEN'], cool: 600e3 }, // token API không có tiền tố → chọn tay
 };
 export const PROVIDER_IDS = Object.keys(PROVIDERS);
-const ORDER = ['anthropic', 'openrouter', 'gemini', 'groq', 'resend', 'brevo', 'openai']; // sk-ant-/sk-or- trước sk-
+const ORDER = ['anthropic', 'openrouter', 'gemini', 'resend', 'brevo', 'openai']; // sk-ant-/sk-or- trước sk-
 
 /** Nhận diện nhà cung cấp theo tiền tố ('' = không rõ). Nhận cả dòng "TEN_BIEN=giá trị" và dấu nháy. */
 export function cleanKey(line) {
@@ -285,7 +284,6 @@ const bearer = k => ({ headers: { Authorization: 'Bearer ' + k } });
 /** Endpoint rẻ nhất (miễn phí, không tốn lượt) của từng nhà cung cấp */
 export const PING = {
   gemini: (env, k) => gemFetch(env, 'models/gemini-2.5-flash', k, null, 'GET'),
-  groq: (env, k) => fetch('https://api.groq.com/openai/v1/models', bearer(k)),
   openrouter: (env, k) => fetch('https://openrouter.ai/api/v1/key', bearer(k)),
   anthropic: (env, k) => fetch('https://api.anthropic.com/v1/models?limit=1', { headers: { 'x-api-key': k, 'anthropic-version': '2023-06-01' } }),
   openai: (env, k) => fetch('https://api.openai.com/v1/models', bearer(k)),

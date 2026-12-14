@@ -1,14 +1,13 @@
 /* Chuỗi model AI phục vụ NGƯỜI DÙNG (/api/ai: chấm Writing/Speaking, Roleplay, Call, tutor, fixer…) – không phải route.
  * Thứ tự theo CHẤT LƯỢNG (bộ golden scripts/ai-golden, docs/AI-CHAIN.md), $0, không AI tài khoản chính:
  *   1. Gemini Flash – kho khóa _keys.js (provider gemini); tên model đọc từ danh sách THẬT của Google (không ghi cứng tên sắp hết hạn)
- *   2. Groq – kho khóa _keys.js (provider groq): các model trong GROQ_OK (đã đạt golden), đúng thứ tự
- *   3. (yếu) Workers AI Llama 8B – CHỈ khi WEAK_OK (golden chưa đạt → tắt) hoặc người gọi nội bộ cho phép (allowWeak). Trả kèm tier 'low'.
+ *   (Groq đã BỎ 14/12/2026: tổ chức Groq bị khoá, owner quyết không dùng nữa.)
+ *   2. (yếu) Workers AI Llama 8B – CHỈ khi WEAK_OK (golden chưa đạt → tắt) hoặc người gọi nội bộ cho phép (allowWeak). Trả kèm tier 'low'.
  * Không model nào đạt → ném 'no-model' → /api/ai trả quota.busy, máy khách dùng phương án tại máy (Nano / chấm quy tắc / kịch bản) thay vì câu sai.
  * Mỗi lượt có hạn giờ tổng (deadline) để không vượt thời gian chờ của máy khách (Roleplay 30 s, chấm bài 60 s). */
 import { candidates, report, gemFetch, isUsable } from './_keys.js';
 
 // Model được phép phục vụ người dùng. Thêm/bớt model = sửa ở đây VÀ chạy golden (ai-golden.yml) – CI trượt nếu model trong danh sách không đạt.
-export const GROQ_OK = ['openai/gpt-oss-120b'];
 export const GEM_RE = /^gemini-(\d+(?:\.\d+)?)-flash(-preview)?$/; // Flash (không lite/image/tts/live)
 export const GEM_FALLBACK = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-2.5-flash'];
 export const WAI_MODEL = '@cf/meta/llama-3.1-8b-instruct-fast';
@@ -20,11 +19,8 @@ export function pickGemini(ids) {
   const v = m => { const x = GEM_RE.exec(m); return x ? +x[1] - (x[2] ? 0.001 : 0) : null; };
   return [...new Set((ids || []).map(x => String(x).replace(/^models\//, '')))].filter(m => v(m) != null).sort((a, b) => v(b) - v(a)).slice(0, 2);
 }
-/** Groq: giữ thứ tự GROQ_OK, chỉ model còn trong danh sách thật (rỗng/lỗi đọc → giữ nguyên GROQ_OK) */
-export const pickGroq = ids => { const s = new Set(ids || []); const f = GROQ_OK.filter(m => s.has(m)); return ids && ids.length ? f : GROQ_OK.slice(); };
-
-const M = { gem: null, gemAt: 0, groq: null, groqAt: 0 };
-export const resetModels = () => { M.gem = M.groq = null; M.gemAt = M.groqAt = 0; };
+const M = { gem: null, gemAt: 0 };
+export const resetModels = () => { M.gem = null; M.gemAt = 0; };
 const tmo = ms => (typeof AbortSignal !== 'undefined' && AbortSignal.timeout ? AbortSignal.timeout(ms) : undefined);
 
 export async function gemModels(env, key) {
@@ -38,22 +34,9 @@ export async function gemModels(env, key) {
   M.gem = list.length ? list : GEM_FALLBACK.slice(0, 2); M.gemAt = Date.now();
   return M.gem;
 }
-async function groqModels(key) {
-  if (M.groq && Date.now() - M.groqAt < MODEL_TTL) return M.groq;
-  let ids = null;
-  try { const r = await fetch('https://api.groq.com/openai/v1/models', { headers: { Authorization: 'Bearer ' + key }, signal: tmo(5000) }); if (r.ok) ids = ((await r.json()).data || []).filter(m => m.active !== false).map(m => m.id); } catch (e) { /* giữ GROQ_OK */ }
-  M.groq = pickGroq(ids); M.groqAt = Date.now();
-  return M.groq;
-}
-
 // Thân yêu cầu từng nhà cung cấp – MỘT nguồn cho máy chủ và bộ golden (scripts/ai-golden/run.mjs gọi y hệt)
 export const gemBody = (m, sys, prompt, temp = 0.2, rp = false) => ({ systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: prompt }] }],
   generationConfig: { responseMimeType: 'application/json', temperature: temp, maxOutputTokens: 8192, thinkingConfig: /gemini-2\./.test(m) ? { thinkingBudget: rp ? 0 : 1024 } : { thinkingLevel: 'low' } } });
-export const groqBody = (m, sys, prompt, temp = 0.2, rp = false) => ({ model: m, messages: [{ role: 'system', content: sys }, { role: 'user', content: prompt }], temperature: temp, max_completion_tokens: 8192,
-  response_format: { type: 'json_object' }, ...(/gpt-oss/.test(m) ? { reasoning_effort: rp ? 'low' : 'medium' } : {}) });
-/** Groq 400 do model không sinh nổi JSON hợp lệ (không phải lỗi khóa) → thử lại không response_format */
-export const JSON_FAIL = /Failed to (generate|validate) JSON|json_validate_failed/i;
-export const groqRetry = b => { const { response_format: _, ...rest } = b; return rest; };
 export const waiBody = (sys, prompt, temp = 0.2) => ({ messages: [{ role: 'system', content: sys + '\nReply with ONE valid JSON object only, no markdown.' }, { role: 'user', content: prompt }], max_tokens: 2048, temperature: temp, response_format: { type: 'json_object' } });
 /** text trả về của Gemini (bỏ phần "thought") */
 export const gemText = j => (((j && j.candidates) || [])[0] || { content: { parts: [] } }).content?.parts?.filter(p => !p.thought).map(p => p.text || '').join('') || '';
@@ -67,10 +50,10 @@ export function validOut(out, prompt) {
   return true;
 }
 
-/** Một lượt qua chuỗi. o: { temp, rp, deadline (ms tuyệt đối), use: { gemini, groq, wai }, allowWeak, gemMs (trần mỗi lượt Gemini) }
- *  → { out, model, route: 'gemini'|'groq'|'wai', tier: 'high'|'low', diag } · không model nào được → Error('no-model') (kèm .diag) */
+/** Một lượt qua chuỗi. o: { temp, rp, deadline (ms tuyệt đối), use: { gemini, wai }, allowWeak, gemMs (trần mỗi lượt Gemini) }
+ *  → { out, model, route: 'gemini'|'wai', tier: 'high'|'low', diag } · không model nào được → Error('no-model') (kèm .diag) */
 export async function runChain(env, sys, prompt, o = {}) {
-  const temp = o.temp ?? 0.2, rp = !!o.rp, use = { gemini: true, groq: true, wai: true, ...(o.use || {}) }, end = o.deadline || Date.now() + (rp ? 25e3 : 55e3);
+  const temp = o.temp ?? 0.2, rp = !!o.rp, use = { gemini: true, wai: true, ...(o.use || {}) }, end = o.deadline || Date.now() + (rp ? 25e3 : 55e3);
   const left = () => end - Date.now(), diag = [];
   const done = (out, model, route, tier) => ({ out, model, route, tier, diag: diag.join(' ') });
 
@@ -79,8 +62,8 @@ export async function runChain(env, sys, prompt, o = {}) {
     if (list.length) {
       const models = await gemModels(env, list[0].key);
       const body = m => gemBody(m, sys, prompt, temp, rp);
-      // mỗi lượt Gemini ≤ gemMs và luôn chừa thời gian cho Groq (Gemini treo không được ăn hết hạn giờ của máy khách)
-      const reserve = use.groq ? (rp ? 8e3 : 20e3) : 2e3, cap = o.gemMs || (rp ? 12e3 : 30e3);
+      // mỗi lượt Gemini ≤ gemMs và luôn chừa thời gian cho Workers AI (Gemini treo không được ăn hết hạn giờ của máy khách)
+      const reserve = use.wai && (WEAK_OK || o.allowWeak) ? (rp ? 8e3 : 20e3) : 2e3, cap = o.gemMs || (rp ? 12e3 : 30e3);
       for (const c of list) {
         if (left() < reserve + 3e3) break;
         let r = null, used = '';
@@ -92,30 +75,6 @@ export async function runChain(env, sys, prompt, o = {}) {
         const out = parseJSON(text);
         if (validOut(out, prompt)) { await report(env, c.id, 'ok'); return done(out, used, 'gemini', 'high'); }
         diag.push('gem:bad');
-      }
-    }
-  }
-
-  if (use.groq && left() > 4e3) {
-    const list = await candidates(env, 'groq', KEY_TRIES); diag.push('groq=' + list.length);
-    if (list.length) {
-      const models = await groqModels(list[0].key);
-      for (const m of models) {
-        let tried = 0;
-        for (const c of list) {
-          if (left() < 4e3 || tried >= KEY_TRIES) break; tried++;
-          let r;
-          try {
-            const go = b => fetch('https://api.groq.com/openai/v1/chat/completions', { method: 'POST', headers: { Authorization: 'Bearer ' + c.key, 'Content-Type': 'application/json' }, signal: tmo(Math.max(3e3, left() - 2e3)), body: JSON.stringify(b) });
-            const b = groqBody(m, sys, prompt, temp, rp); r = await go(b);
-            // golden 03/11: gpt-oss ở chế độ JSON đôi khi trả 400 "Failed to generate/validate JSON" (~10 % bài chấm dài) → thử lại 1 lần không ép chế độ JSON (parseJSON tự tách)
-            if (r.status === 400 && left() > 6e3) { const t = await r.clone().text().catch(() => ''); if (JSON_FAIL.test(t)) { diag.push('groq:json-retry'); r = await go(groqRetry(b)); } }
-          } catch (e) { diag.push('groq:net'); await report(env, c.id, 'err', 'net'); continue; }
-          if (!r.ok) { const t = (await r.text().catch(() => '')).slice(0, 400); diag.push(`groq…${c.key.slice(-4)}:${r.status}`); await report(env, c.id, 'err', r.status, { text: t, retryAfter: r.headers.get('Retry-After') }); if (r.status === 404 || (r.status === 400 && /model/i.test(t))) { M.groqAt = 0; break; } continue; }
-          const j = await r.json().catch(() => null), out = parseJSON((((j && j.choices) || [])[0] || { message: {} }).message.content);
-          if (validOut(out, prompt)) { await report(env, c.id, 'ok'); return done(out, 'groq/' + m, 'groq', 'high'); }
-          diag.push('groq:bad'); break; // model trả sai khuôn → model kế, không đốt thêm khóa
-        }
       }
     }
   }

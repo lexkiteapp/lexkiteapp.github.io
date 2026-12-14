@@ -29,10 +29,10 @@ const tok = async (email, extra = {}) => { const h = b64u(JSON.stringify({ alg: 
 // ---------- Khóa giả (KHÔNG BAO GIỜ được xuất hiện trong phản hồi) ----------
 const G1 = 'AIzaSyA_TEST_gemini_key_number_one_1111', G2 = 'AIzaSyB_TEST_gemini_key_number_two_2222', G3 = 'AIzaSyC_TEST_gemini_key_number_three_33';
 // 17/11: last4 của RESEND có chữ ngoài hex – id khoá ngẫu nhiên (k_ + 12 hex) không thể chứa nó nên 'API list tìm theo last4' hết chập chờn (trước: '3456' trùng id ngẫu nhiên ~1/700 lượt).
-const GROQ = 'gsk_TESTgroqKey0123456789abcdefXYZ', RESEND = 're_TEST_resend_key_abcdef12Qz9', BREVO = 'xkeysib-' + 'a1'.repeat(32) + '-TESTbrevo99', OR = 'sk-or-v1-' + 'ab12'.repeat(12);
+const OPENAI = 'sk-proj-TESTopenaiKey0123456789abcdefXYZ', RESEND = 're_TEST_resend_key_abcdef12Qz9', BREVO = 'xkeysib-' + 'a1'.repeat(32) + '-TESTbrevo99', OR = 'sk-or-v1-' + 'ab12'.repeat(12);
 const ENVG = 'AIzaSyENV_gemini_env_secret_key_000000', LEGACY = 'AIzaSyLEGACY_old_config_list_key_99999', CFTOK = 'cfTESTtoken_abcdefghijklmnopqrstuvwxyz0123';
 const ENCK = Buffer.alloc(32, 5).toString('base64');
-const SECRETS = [G1, G2, G3, GROQ, RESEND, BREVO, OR, ENVG, LEGACY, CFTOK, ENCK];
+const SECRETS = [G1, G2, G3, OPENAI, RESEND, BREVO, OR, ENVG, LEGACY, CFTOK, ENCK];
 const leak = (text, m) => ok(!SECRETS.some(k => text.includes(k)) && !SECRETS.some(k => text.includes(k.slice(0, 16))), 'không lộ khóa: ' + m);
 
 // ---------- Nhà cung cấp giả ----------
@@ -82,7 +82,7 @@ const adm = async (body, o) => { const r = await call(ADM, body, o); ALL.push(r.
 }
 // 2) Tự nhận diện nhà cung cấp (máy chủ) + khớp bản máy khách (admin-keys.js)
 {
-  const cases = [[G1, 'gemini'], ['AQ.Ab8RN6TESTxxxxxxxxxxxxxxxxxx', 'gemini'], [GROQ, 'groq'], [RESEND, 'resend'], [BREVO, 'brevo'], [OR, 'openrouter'], ['sk-ant-api03-' + 'x'.repeat(30), 'anthropic'], ['sk-proj-' + 'y'.repeat(30), 'openai'], [CFTOK, ''], ['hello world', ''], ['GEMINI_KEY=' + G1, 'gemini'], ['"' + GROQ + '",', 'groq']];
+  const cases = [[G1, 'gemini'], ['AQ.Ab8RN6TESTxxxxxxxxxxxxxxxxxx', 'gemini'], [OPENAI, 'openai'], [RESEND, 'resend'], [BREVO, 'brevo'], [OR, 'openrouter'], ['sk-ant-api03-' + 'x'.repeat(30), 'anthropic'], ['sk-proj-' + 'y'.repeat(30), 'openai'], [CFTOK, ''], ['hello world', ''], ['GEMINI_KEY=' + G1, 'gemini'], ['"' + OPENAI + '",', 'openai']];
   for (const [k, p] of cases) ok(K.detect(k) === p, `detect ${k.slice(0, 8)}… → ${p || '(không rõ)'}`);
   const win = { location: { hash: '' }, history: { replaceState() {} }, URLSearchParams }; win.window = win;
   vm.runInNewContext(fs.readFileSync(new URL('../../web/js/admin-keys.js', import.meta.url), 'utf8'), win);
@@ -113,15 +113,15 @@ let ids = {};
   const lg = sql.prepare("SELECT * FROM api_keys WHERE label = 'Gemini (legacy)'").get();
   ok(lg && lg.enc_key && !lg.enc_key.includes(LEGACY) && lg.added_by === 'old@lexkite.com', 'danh sách Gemini cũ được nhập + mã hóa');
   ok(!sql.prepare('SELECT * FROM api_keys').all().some(r => Object.values(r).some(v => typeof v === 'string' && SECRETS.slice(0, 9).some(s => v.includes(s)))), 'D1 không chứa khóa dạng rõ');
-  const a = await adm({ op: 'add', lines: [G1, G2, '', GROQ, RESEND, BREVO, OR, 'garbage-line', G1, ENVG].join('\n'), label: 'Pool A' });
+  const a = await adm({ op: 'add', lines: [G1, G2, '', OPENAI, RESEND, BREVO, OR, 'garbage-line', G1, ENVG].join('\n'), label: 'Pool A' });
   ok(a.s === 200 && a.j.added.length === 6, 'thêm 6 khóa hợp lệ (' + (a.j.added || []).length + ')');
   ok(a.j.skipped.length === 3 && a.j.skipped.some(x => x.reason === 'unknown') && a.j.skipped.filter(x => x.reason === 'duplicate').length === 2, 'bỏ qua: dòng rác, trùng trong lô, trùng env');
   ok(a.j.added.every(x => x.status === 'live') && pings >= 6, 'khóa mới được kiểm ngay (ping rẻ nhất)');
   ok(a.j.added.find(x => x.provider === 'brevo') && a.j.added.find(x => x.provider === 'openrouter'), 'tự nhận diện khi thêm');
   for (const x of a.j.added) ids[x.provider + (ids[x.provider] ? '2' : '')] = x.id;
-  const f = await adm({ op: 'add', lines: CFTOK, provider: 'groq' }); ok(f.s === 200 && f.j.added.length === 0 && f.j.skipped[0].reason === 'format', 'ép nhà cung cấp nhưng sai định dạng → bỏ qua');
+  const f = await adm({ op: 'add', lines: CFTOK, provider: 'openai' }); ok(f.s === 200 && f.j.added.length === 0 && f.j.skipped[0].reason === 'format', 'ép nhà cung cấp nhưng sai định dạng → bỏ qua');
   const c = await adm({ op: 'add', lines: CFTOK, provider: 'cloudflare-ai', label: 'CF token' }); ok(c.j.added.length === 1 && c.j.added[0].provider === 'cloudflare-ai', 'token Cloudflare: chọn tay nhà cung cấp');
-  ok((await adm({ op: 'add', lines: GROQ.replace('gsk_TEST', 'gsk_ZZZZ'), label: 'my ' + G3 })).j.error === 'secret-in-label', 'chặn dán khóa vào nhãn');
+  ok((await adm({ op: 'add', lines: OPENAI.replace('sk-proj-TEST', 'sk-proj-ZZZZ'), label: 'my ' + G3 })).j.error === 'secret-in-label', 'chặn dán khóa vào nhãn');
   ok((await adm({ op: 'add', lines: Array(51).fill(0).map((_, i) => 'gsk_' + 'q'.repeat(20) + i).join('\n') })).j.error === 'too-many', 'tối đa 50 dòng/lần');
   const noenc = await call(ADM, { op: 'add', lines: G3 }, { env: { ...ENV, KEYS_ENC_KEY: '' } }); ok(noenc.s === 503 && noenc.j.error === 'not-configured', 'thiếu KEYS_ENC_KEY → không lưu');
   leak(noenc.text, 'add không cấu hình');
@@ -130,7 +130,7 @@ let ids = {};
 {
   K.resetPool(); const now = Date.now(), day = new Date(now).toISOString().slice(0, 10);
   const R = (id, o = {}) => ({ id, provider: 'gemini', status: 'live', weight: 100, cooldown_until: 0, uses_today: 0, quota_day: day, ...o });
-  const rows = [R('a'), R('b'), R('c', { uses_today: 15 }), R('d', { status: 'dead' }), R('e', { status: 'disabled' }), R('f', { status: 'quota', cooldown_until: now + 60e3 }), R('g', { weight: 0 }), R('h', { provider: 'groq' })];
+  const rows = [R('a'), R('b'), R('c', { uses_today: 15 }), R('d', { status: 'dead' }), R('e', { status: 'disabled' }), R('f', { status: 'quota', cooldown_until: now + 60e3 }), R('g', { weight: 0 }), R('h', { provider: 'openai' })];
   const st = {}, firsts = new Set(); for (let i = 0; i < 6; i++) firsts.add(K.rank(rows, 'gemini', now, st)[0].id);
   ok(firsts.size === 2 && firsts.has('a') && firsts.has('b'), 'hòa điểm → xoay vòng a/b');
   const order = K.rank(rows, 'gemini', now, st).map(r => r.id);
@@ -138,14 +138,14 @@ let ids = {};
   ok(K.rank([R('x', { weight: 300, uses_today: 10 }), R('y', { weight: 100 })], 'gemini', now, {})[0].id === 'x', 'trọng số × lượt còn lại: 300×10 > 100×20');
   ok(K.rank([R('q', { status: 'quota', cooldown_until: now - 1 })], 'gemini', now, {}).length === 1, 'hết giờ nghỉ → dùng lại');
   // phân loại
-  ok(K.classify('gemini', 401).kind === 'dead' && K.classify('groq', 403).kind === 'dead', '401/403 → dead');
+  ok(K.classify('gemini', 401).kind === 'dead' && K.classify('openai', 403).kind === 'dead', '401/403 → dead');
   ok(K.classify('gemini', 400, '{"reason":"API_KEY_INVALID"}').kind === 'dead', 'Gemini 400 API_KEY_INVALID → dead');
   ok(K.classify('gemini', 403, 'User location is not supported').kind === 'transient', '403 vùng chưa hỗ trợ → tạm thời (không giết khóa)');
   const q1 = K.classify('gemini', 429, '"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"', { now });
   ok(q1.kind === 'quota' && q1.until === K.nextReset('gemini', now) && q1.until > now && q1.until - now <= 86400e3, 'hết lượt ngày → nghỉ tới 0 h giờ Thái Bình Dương');
   const q2 = K.classify('gemini', 429, '"retryDelay": "37s"', { now }); ok(q2.kind === 'quota' && q2.until === now + 37000, 'hết lượt phút → nghỉ theo retryDelay');
-  ok(K.classify('groq', 429, '', { retryAfter: '5', now }).until === now + 30000, 'Retry-After ngắn → nghỉ tối thiểu 30 s');
-  ok(K.classify('openrouter', 'net').kind === 'transient' && K.classify('groq', 503).kind === 'transient', 'mạng/5xx → tạm thời');
+  ok(K.classify('openai', 429, '', { retryAfter: '5', now }).until === now + 30000, 'Retry-After ngắn → nghỉ tối thiểu 30 s');
+  ok(K.classify('openrouter', 'net').kind === 'transient' && K.classify('openai', 503).kind === 'transient', 'mạng/5xx → tạm thời');
   ok(K.classify('resend', 401, '{"name":"restricted_api_key"}', { ping: true }).kind === 'ok', 'Resend khóa chỉ-gửi → hợp lệ');
   // vòng thử thật qua ai.js: khóa chết (401/400) bị đánh dấu dead, 429 → quota + nghỉ, còn lại vẫn chạy
   await K.loadPool(ENV, { force: true });
@@ -163,10 +163,10 @@ let ids = {};
   ok(sql.prepare("SELECT uses_today FROM api_keys WHERE id = 'env:GEMINI_KEY'").get().uses_today === 1, 'gọi thành công → uses_today + 1');
   ok((await AI.geminiKeys(ENV)).length === 2 && !(await AI.geminiKeys(ENV)).includes(G1), 'geminiKeys (cầu dao theo số khóa): bỏ khóa chết/tắt, tính khóa đang nghỉ');
   // mạng lỗi 3 lần → nghỉ 15 phút
-  const gid = ids.groq; for (let i = 0; i < 3; i++) await K.report(ENV, gid, 'err', 'net');
+  const gid = ids.openai; for (let i = 0; i < 3; i++) await K.report(ENV, gid, 'err', 'net');
   ok(sql.prepare('SELECT cooldown_until FROM api_keys WHERE id = ?').get(gid).cooldown_until > Date.now() + 14 * 60e3, 'lỗi mạng 3 lần liên tiếp → nghỉ 15 phút');
-  ok((await K.pick(ENV, 'groq')) === null, 'groq đang nghỉ → pick null');
-  await K.report(ENV, gid, 'ok'); ok((await K.pick(ENV, 'groq')).id === gid, 'thành công → hết nghỉ, pick lại được');
+  ok((await K.pick(ENV, 'openai')) === null, 'openai đang nghỉ → pick null');
+  await K.report(ENV, gid, 'ok'); ok((await K.pick(ENV, 'openai')).id === gid, 'thành công → hết nghỉ, pick lại được');
   // Workers AI hết neuron → nghỉ tới 0 h UTC, /api/ai vẫn trả lỗi êm như cũ
   waiFail = '4006: you have used up your daily free allocation of 10,000 neurons';
   await K.report(ENV, 'env:AI', 'err', 429, { text: 'PerDay' });
@@ -176,8 +176,8 @@ let ids = {};
 }
 // 6) Lọc / sắp xếp / phân trang (thuần + qua API)
 {
-  const rows = Array.from({ length: 30 }, (_, i) => ({ id: 'k_' + String(i).padStart(12, '0'), provider: i % 3 ? 'gemini' : 'groq', label: 'L' + i, last4: 'ab' + String(i).padStart(2, '0'), status: i % 5 ? 'live' : 'dead', source: i === 7 ? 'env' : 'db', uses_today: i, last_ok: 1000 - i, err24: i % 4, err_count: 0, created: i, notes: '' }));
-  const a = K.filterRows(rows, { provider: 'groq' }); ok(a.total === 10 && a.rows.every(r => r.provider === 'groq'), 'lọc nhà cung cấp');
+  const rows = Array.from({ length: 30 }, (_, i) => ({ id: 'k_' + String(i).padStart(12, '0'), provider: i % 3 ? 'gemini' : 'openai', label: 'L' + i, last4: 'ab' + String(i).padStart(2, '0'), status: i % 5 ? 'live' : 'dead', source: i === 7 ? 'env' : 'db', uses_today: i, last_ok: 1000 - i, err24: i % 4, err_count: 0, created: i, notes: '' }));
+  const a = K.filterRows(rows, { provider: 'openai' }); ok(a.total === 10 && a.rows.every(r => r.provider === 'openai'), 'lọc nhà cung cấp');
   ok(K.filterRows(rows, { status: 'die' }).total === 6 && K.filterRows(rows, { status: 'dead' }).total === 6, 'lọc dead (cả "die")');
   ok(K.filterRows(rows, { status: 'env' }).total === 1, 'lọc env');
   ok(K.filterRows(rows, { q: 'ab07' }).rows[0].label === 'L7' && K.filterRows(rows, { q: 'k_000000000012' }).total === 1, 'tìm theo last4 / id');
@@ -190,14 +190,14 @@ let ids = {};
 // 7) Thao tác hàng loạt + xóa cần đăng nhập lại
 {
   clearEdge();
-  const two = [ids.groq, ids.resend];
+  const two = [ids.openai, ids.resend];
   ok((await adm({ op: 'set', ids: two, enabled: false })).j.n === 2 && sql.prepare(`SELECT COUNT(*) AS n FROM api_keys WHERE status = 'disabled' AND id IN ('${two.join("','")}')`).get().n === 2, 'tắt hàng loạt');
-  ok((await K.pick(ENV, 'groq')) === null, 'khóa tắt không được chọn');
+  ok((await K.pick(ENV, 'openai')) === null, 'khóa tắt không được chọn');
   await adm({ op: 'set', ids: [...two, ids.gemini], enabled: true });
   ok(sql.prepare(`SELECT COUNT(*) AS n FROM api_keys WHERE status = 'live' AND id IN ('${[...two, ids.gemini].join("','")}')`).get().n === 3, 'bật hàng loạt (khóa dead → live để thử lại)');
-  await adm({ op: 'set', ids: two, weight: 7 }); ok(sql.prepare('SELECT weight FROM api_keys WHERE id = ?').get(ids.groq).weight === 7, 'đặt trọng số hàng loạt');
+  await adm({ op: 'set', ids: two, weight: 7 }); ok(sql.prepare('SELECT weight FROM api_keys WHERE id = ?').get(ids.openai).weight === 7, 'đặt trọng số hàng loạt');
   ok((await adm({ op: 'set', ids: two, weight: 5000 })).j.error === 'weight', 'trọng số ngoài 0–1000 → từ chối');
-  ok((await adm({ op: 'set', ids: [ids.groq], notes: 'backup ' + GROQ })).j.error === 'secret-in-notes', 'chặn khóa trong ghi chú');
+  ok((await adm({ op: 'set', ids: [ids.openai], notes: 'backup ' + OPENAI })).j.error === 'secret-in-notes', 'chặn khóa trong ghi chú');
   const t = await adm({ op: 'test', ids: two }); ok(t.s === 200 && t.j.results.length === 2, 'kiểm ngay hàng loạt');
   mails = []; DEAD.add(BREVO); const tb = await adm({ op: 'test', ids: [ids.brevo] }); ok(tb.j.results[0].status === 'dead', 'kiểm: 401 → dead');
   const del = [ids.gemini, 'env:GEMINI_KEY'];
@@ -217,14 +217,14 @@ let ids = {};
 }
 // 8) Ngưỡng cảnh báo + thư ≤ 1/loại/24 h
 {
-  const S = (o) => ({ provider: 'groq', name: 'Groq', enabled: 4, usable: 2, dead: 2, quota: 0, capacity: 0.5, ...o });
-  ok(K.evalAlerts([S({ usable: 0 })])[0].kind === 'nolive:groq' && K.evalAlerts([S({ usable: 0 })])[0].level === 'crit', '0 khóa dùng được → crit');
-  ok(K.evalAlerts([S({ capacity: 0.19 })])[0].kind === 'cap:groq' && K.evalAlerts([S({ capacity: 0.19 })])[0].level === 'warn', 'dung lượng 19 % → warn');
+  const S = (o) => ({ provider: 'openai', name: 'OpenAI', enabled: 4, usable: 2, dead: 2, quota: 0, capacity: 0.5, ...o });
+  ok(K.evalAlerts([S({ usable: 0 })])[0].kind === 'nolive:openai' && K.evalAlerts([S({ usable: 0 })])[0].level === 'crit', '0 khóa dùng được → crit');
+  ok(K.evalAlerts([S({ capacity: 0.19 })])[0].kind === 'cap:openai' && K.evalAlerts([S({ capacity: 0.19 })])[0].level === 'warn', 'dung lượng 19 % → warn');
   ok(!K.evalAlerts([S({ capacity: 0.2 })]).length && !K.evalAlerts([S({ capacity: 0.21 })]).length, 'dung lượng ≥ 20 % → không cảnh báo');
   ok(!K.evalAlerts([S({ enabled: 0, usable: 0 })]).length, 'nhà cung cấp không có khóa bật → không cảnh báo');
   const day = new Date().toISOString().slice(0, 10);
-  const sm = K.summarize([{ id: '1', provider: 'groq', status: 'live', weight: 1, uses_today: 900, quota_day: day }, { id: '2', provider: 'groq', status: 'dead', weight: 1 }], Date.now());
-  ok(Math.abs(sm[0].capacity - 0.05) < 1e-9 && K.evalAlerts(sm)[0].kind === 'cap:groq', 'tổng hợp: 100 lượt còn / 2000 trần = 5 % → cảnh báo');
+  const sm = K.summarize([{ id: '1', provider: 'brevo', status: 'live', weight: 1, uses_today: 270, quota_day: day }, { id: '2', provider: 'brevo', status: 'dead', weight: 1 }], Date.now());
+  ok(Math.abs(sm[0].capacity - 0.05) < 1e-9 && K.evalAlerts(sm)[0].kind === 'cap:brevo', 'tổng hợp: 30 lượt còn / 600 trần (Brevo 300/khóa × 2) = 5 % → cảnh báo');
   // brevo chỉ có 1 khóa và đã chết → crit + đúng 1 thư
   const a1 = await adm({ op: 'alerts' }); // thư đã gửi ngay khi khóa brevo cuối cùng chết (mục 7)
   ok(a1.j.alerts.some(a => a.kind === 'nolive:brevo') && mails.filter(m => /Brevo/.test(m.subject)).length === 1, 'brevo 0 khóa sống → cảnh báo + 1 thư');
@@ -247,7 +247,7 @@ let ids = {};
 }
 // 10) Giới hạn tốc độ thao tác kiểm
 {
-  clearEdge(); let last; for (let i = 0; i < 7; i++) last = await adm({ op: 'test', ids: [ids.groq] });
+  clearEdge(); let last; for (let i = 0; i < 7; i++) last = await adm({ op: 'test', ids: [ids.openai] });
   ok(last.s === 429 && last.j.error === 'too-fast', 'kiểm khóa > 6 lần/phút → 429');
 }
 
