@@ -7,7 +7,7 @@ import { ipa as jaIpa, accentKana } from './ja-kana.mjs';
 import { ipa as koIpa } from './ko-hangul.mjs';
 
 const GX_LANGS = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
-export const PX_UI = 'ti pk ex pp dc sy qp qd qs mic hd rt sk nm tp'.split(' '), PX_TOPICS = ['vow', 'rr', 'bv', 'seseo', 'stress', 'link', 'jg', 'hq'];
+export const PX_UI = 'ti pk ex pp dc sy qp qd qs mic hd rt sk nm tp'.split(' '), PX_TOPICS = ['vow', 'rr', 'bv', 'seseo', 'stress', 'link', 'jg', 'hq', 'dd', 'll', 'gu', 'dip'];
 const strict = tl => src => x => { if (!src.ipa || !src.ipa[x]) throw new Error(`px ${tl}: thiếu IPA cho "${x}" (content/target/${tl}/pron.json → ipa)`); return src.ipa[x]; };
 export const TLX = {
   es: { D: 'content/target/es/', G: 'ESX', topics: PX_TOPICS, ipa: () => ipaText },
