@@ -35,6 +35,7 @@
     "en": "What do you want?"
    },
    "rank": 13,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "I am well."
    },
    "rank": 26,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -113,6 +115,7 @@
     "en": "I have one."
    },
    "rank": 135,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -136,22 +139,23 @@
     "pt": "onde",
     "fr": "où",
     "de": "wo",
-    "vi": "ở đâu",
+    "vi": "nơi (mà)",
     "id": "di mana",
-    "th": "ที่ไหน",
-    "zh": "哪里",
-    "ja": "どこ",
-    "ko": "어디",
-    "hi": "कहाँ",
-    "ar": "أين",
+    "th": "ที่ซึ่ง",
+    "zh": "…的地方",
+    "ja": "〜する所",
+    "ko": "~하는 곳",
+    "hi": "जहाँ",
+    "ar": "حيث",
     "ru": "где",
-    "tr": "nerede"
+    "tr": "-diği yer"
    },
    "ex": {
     "es": "El lugar donde vivo.",
     "en": "The place where I live."
    },
    "rank": 179,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -194,6 +198,7 @@
     "en": "She is a woman."
    },
    "rank": 195,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -233,6 +238,7 @@
     "en": "I really like this place."
    },
    "rank": 221,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -272,6 +278,7 @@
     "en": "It is true that tomorrow is a holiday."
    },
    "rank": 246,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -313,6 +320,7 @@
     "en": "The police officer helps people on the street."
    },
    "rank": 256,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -340,7 +348,7 @@
     "fr": "addition / compte",
     "de": "Rechnung / Konto",
     "id": "tagihan / akun",
-    "th": "ใบเสร็จ / บัญชี",
+    "th": "บิล / บัญชี",
     "zh": "账单 / 账户",
     "ja": "勘定 / 口座",
     "ko": "계산서 / 계좌",
@@ -354,6 +362,7 @@
     "en": "Waiter, the bill please."
    },
    "rank": 262,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [

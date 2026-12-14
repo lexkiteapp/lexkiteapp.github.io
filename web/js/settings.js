@@ -95,7 +95,8 @@
       ${sec('look', UI.icon('palette') + t('Giao diện'),
         row(t('Ngôn ngữ giao diện'), App.langPicker())
         + row(t('Nghĩa từ hiển thị bằng'), seg('sMean', [['vi', 'Tiếng Việt', ' translate="no" lang="vi" data-keep-vi'], ['en', t('Định nghĩa tiếng Anh')]], I18N.meanLang()))
-        + row(t('Chế độ màu'), seg('sTheme', [['auto', t('Tự động')], ['light', t('Sáng')], ['dark', t('Tối')]], s.theme)))}
+        + row(t('Chế độ màu'), seg('sTheme', [['auto', t('Tự động')], ['light', t('Sáng')], ['dark', t('Tối')]], s.theme))
+        + (window.TPhoto && TPhoto.on() ? row(t('Giáo viên trong bài học'), seg('sTp', [['emma', 'Emma', ' translate="no"'], ['james', 'James', ' translate="no"']], TPhoto.who()), t('Hình minh họa do AI tạo, không phải người thật.')) : ''))}
       ${sec('study', UI.icon('target') + t('Mục tiêu học'),
         tlRow()
         + slide(nc(t('Từ mới mỗi ngày:')), 'vNew', s.dailyNew, `<input type="range" min="0" max="50" id="sNew" value="${s.dailyNew}">`)
@@ -222,6 +223,7 @@
     if ($('#sFeel')) $('#sFeel').onchange = e => { if (window.Sfx && Sfx.feel) Sfx.feel(e.target.checked); }; // 🎮 docs/GAME-FEEL.md – lưu vb.feel, bật/tắt ngay
     if ($('#sHap')) $('#sHap').onchange = e => { if (window.Sfx && Sfx.haptics) Sfx.haptics(e.target.checked); }; // vb.haptics – tôn trọng tắt âm + giảm chuyển động
     $('#sSfx').onchange = e => { s.sfx = e.target.checked; save(); if (s.sfx) { Core.sfxOff = false; Sfx.correct(); } };
+    $$('#sTp button').forEach(b => b.onclick = () => { TPhoto.setWho(b.dataset.v); $$('#sTp button').forEach(x => x.classList.toggle('on', x === b)); }); // giáo viên ảnh (nhóm tphoto): lưu cục bộ lk.tpw
     $$('#sTheme button').forEach(b => b.onclick = () => { s.theme = b.dataset.v; applyTheme(); save(); $$('#sTheme button').forEach(x => x.classList.toggle('on', x === b)); });
     $('#sTest').onclick = () => R && R.notify(true);
     $$('#sMean [data-v]').forEach(b => b.onclick = () => { if (b.dataset.v !== I18N.meanLang()) I18N.setMean(b.dataset.v); });

@@ -87,10 +87,12 @@ object CardMath {
     /** App.meanOf (meaning in the learner's language; native: pass the localized resolver). */
     fun meanOf(c: JsonObject?): String = if (c == null) "" else c.gs("vi").ifEmpty { c.gs("def") }
 
+    /** Cards.hasMean: a card with any meaning to show (vi · English def · gl of the target language) can be practised. */
+    fun hasMean(c: JsonObject): Boolean = c.gt("vi") || c.gt("def") || c.gt("gl")
     /** Cards.dueList(map, {practicable}) */
     fun dueList(cards: Collection<JsonObject>, now: Long, practicable: Boolean = false): List<JsonObject> {
         val end = endOfToday(now)
-        return cards.filter { c -> val s = srsOf(c); (s.gn("reps") > 0 || s.gt("last")) && s.gn("due") <= end && (!practicable || c.gt("vi")) }
+        return cards.filter { c -> val s = srsOf(c); (s.gn("reps") > 0 || s.gt("last")) && s.gn("due") <= end && (!practicable || hasMean(c)) }
     }
     /** Cards.dueCount -> (due, newCount) */
     fun newCount(cards: Collection<JsonObject>, settings: JsonObject, stats: JsonObject?, now: Long): Int {

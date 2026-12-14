@@ -1,0 +1,560 @@
+{
+ "id": "city-s04-e09",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 9,
+ "level": "B1",
+ "title": "The Old Photograph",
+ "summary": "A faded photograph leads the friends to the founder of the café.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-c460ad2d",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Iris": "ama",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Faded Face",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This photograph is so faded that I can barely see the face.",
+     "img": "c1-p01-47b133af",
+     "h": 620
+    },
+    {
+     "who": "James",
+     "text": "The library might have an archive of local photographs.",
+     "img": "c1-p02-83d4ef9c",
+     "h": 692
+    },
+    {
+     "who": "Iris",
+     "text": "I recognize that piano, but the face is unclear.",
+     "img": "c1-p03-8787f8cd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we compare it with another picture?",
+     "img": "c1-p04-5077de7e",
+     "h": 656
+    },
+    {
+     "who": "James",
+     "text": "This faded corner hides an important detail.",
+     "img": "c1-p05-261eae59",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "My memory of that room is still quite clear.",
+     "img": "c1-p06-f817f1c8",
+     "h": 694
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps the founder appears in this album.",
+     "img": "c1-p07-880c2c98",
+     "h": 675
+    },
+    {
+     "who": "James",
+     "text": "We need evidence before we make any guesses.",
+     "img": "c1-p08-2ea5d3b5",
+     "h": 676
+    },
+    {
+     "who": "Iris",
+     "text": "The original picture was taken near the window.",
+     "img": "c1-p09-ad742fc5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we restore the image without damaging it?",
+     "img": "c1-p10-c5a98785",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There may be a record of the café here.",
+     "img": "c1-p11-6934c6ec",
+     "h": 733
+    },
+    {
+     "who": "Iris",
+     "text": "Look at this detail beside the piano!",
+     "img": "c1-p12-d942a8e3",
+     "h": 636
+    }
+   ],
+   "words": [
+    "photograph",
+    "archive",
+    "recognize",
+    "compare",
+    "detail",
+    "memory",
+    "founder",
+    "evidence",
+    "original",
+    "restore",
+    "record",
+    "fade"
+   ],
+   "quiz": [
+    {
+     "q": "Where do they look for pictures?",
+     "options": [
+      "Library",
+      "Station",
+      "Bakery"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The library might have an archive of local photographs.\""
+    },
+    {
+     "q": "What hides a detail?",
+     "options": [
+      "A cup",
+      "A faded corner",
+      "A chair"
+     ],
+     "answer": 1,
+     "explain": "James says, \"This faded corner hides an important detail.\""
+    },
+    {
+     "q": "What shape does Iris find?",
+     "options": [
+      "Heart",
+      "Circle",
+      "Star"
+     ],
+     "answer": 2,
+     "explain": "Iris points at a tiny star beside the piano."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star."
+   },
+   "say": {
+    "q": "Ask to compare two pictures.",
+    "a": [
+     "Can we compare these pictures?",
+     "Could we compare the photographs?"
+    ]
+   }
+  },
+  {
+   "title": "Matching the Past",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "The archive has another view of the same room.",
+     "img": "c2-p01-62d881df",
+     "h": 627
+    },
+    {
+     "who": "Emma",
+     "text": "Let's compare the windows in these two pictures.",
+     "img": "c2-p02-bba3b171",
+     "h": 604
+    },
+    {
+     "who": "Iris",
+     "text": "I recognize those curtains from my childhood.",
+     "img": "c2-p03-19810695",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The photograph shows a star above the piano.",
+     "img": "c2-p04-d70cf805",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That detail matches the star in our café.",
+     "img": "c2-p05-0b2f4aa9",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "What a lovely memory of those evenings.",
+     "img": "c2-p06-add0149b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This record includes a picture of the entrance.",
+     "img": "c2-p07-7bbebef0",
+     "h": 693
+    },
+    {
+     "who": "Emma",
+     "text": "The original entrance had the same round window.",
+     "img": "c2-p08-49d0ef4f",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "The founder always welcomed people who had nowhere to go.",
+     "img": "c2-p09-369c07a1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We still need evidence that these pictures belong together.",
+     "img": "c2-p10-854f1f94",
+     "h": 635
+    },
+    {
+     "who": "Emma",
+     "text": "The faded image has the same unusual frame.",
+     "img": "c2-p11-0bc7ff71",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Wait, there is something tucked behind this picture.",
+     "img": "c2-p12-d63ef1cf",
+     "h": 618
+    }
+   ],
+   "words": [
+    "archive",
+    "compare",
+    "recognize",
+    "photograph",
+    "detail",
+    "memory",
+    "record",
+    "original",
+    "founder",
+    "evidence",
+    "fade"
+   ],
+   "quiz": [
+    {
+     "q": "What does Iris recognize?",
+     "options": [
+      "A bus",
+      "The curtains",
+      "A coat"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"I recognize those curtains from my childhood.\""
+    },
+    {
+     "q": "What matches the café?",
+     "options": [
+      "A menu",
+      "A suitcase",
+      "The star"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"That detail matches the star in our café.\""
+    },
+    {
+     "q": "What is behind the picture?",
+     "options": [
+      "Something tucked away",
+      "A key",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"Wait, there is something tucked behind this picture.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Find the round window."
+   },
+   "say": {
+    "q": "Explain why you need evidence.",
+    "a": [
+     "We need evidence before guessing.",
+     "We need evidence to be sure."
+    ]
+   }
+  },
+  {
+   "title": "A Familiar Smile",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could this be the original negative?",
+     "img": "c3-p01-d981ec2d",
+     "h": 630
+    },
+    {
+     "who": "James",
+     "text": "We can restore a copy using the scanner.",
+     "img": "c3-p02-e6bea251",
+     "h": 665
+    },
+    {
+     "who": "Iris",
+     "text": "Please keep the original safe while you work.",
+     "img": "c3-p03-42ef6a85",
+     "h": 730
+    },
+    {
+     "who": "Emma",
+     "text": "The archive has everything we need for this.",
+     "img": "c3-p04-ed829aec",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should compare the scan with the paper print.",
+     "img": "c3-p05-b7b91f4e",
+     "h": 675
+    },
+    {
+     "who": "Iris",
+     "text": "I recognize her smile now!",
+     "img": "c3-p06-7408573e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Was she the founder of the café?",
+     "img": "c3-p07-f35a8e33",
+     "h": 650
+    },
+    {
+     "who": "Iris",
+     "text": "Yes, that smile brings back a wonderful memory.",
+     "img": "c3-p08-d1d9d008",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The photograph is much clearer than before.",
+     "img": "c3-p09-ef00115d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We have enough evidence to show Maya.",
+     "img": "c3-p10-74cd9ae2",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "She used to leave a blue cup for lonely visitors.",
+     "img": "c3-p11-4cad1430",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Then why is there a clock beside that cup?",
+     "img": "c3-p12-5fd6e939",
+     "h": 693
+    }
+   ],
+   "words": [
+    "original",
+    "restore",
+    "archive",
+    "compare",
+    "recognize",
+    "founder",
+    "memory",
+    "photograph",
+    "evidence"
+   ],
+   "quiz": [
+    {
+     "q": "What do they use to restore a copy?",
+     "options": [
+      "An oven",
+      "A clock",
+      "A scanner"
+     ],
+     "answer": 2,
+     "explain": "James says, \"We can restore a copy using the scanner.\""
+    },
+    {
+     "q": "Who recognizes the woman?",
+     "options": [
+      "Iris",
+      "Emma",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"I recognize her smile now!\""
+    },
+    {
+     "q": "What did the founder leave for visitors?",
+     "options": [
+      "A scarf",
+      "A blue cup",
+      "A ticket"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"She used to leave a blue cup for lonely visitors.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the blue cup."
+   },
+   "say": {
+    "q": "Ask to keep an original safe.",
+    "a": [
+     "Please keep the original safe.",
+     "Could you protect the original?"
+    ]
+   }
+  },
+  {
+   "title": "Time Stands Still",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "This photograph belongs beside our piano.",
+     "img": "c4-p01-b5711897",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I remember how the founder made everyone feel welcome.",
+     "img": "c4-p02-582ee03c",
+     "h": 656
+    },
+    {
+     "who": "Emma",
+     "text": "We should keep a record of these memories.",
+     "img": "c4-p03-236da34f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can restore other pictures another day.",
+     "img": "c4-p04-edd99491",
+     "h": 712
+    },
+    {
+     "who": "Maya",
+     "text": "The wooden star was her way of saying thank you.",
+     "img": "c4-p05-1ae931a1",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "She gave one to anyone who helped a stranger.",
+     "img": "c4-p06-0c91f643",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Nora, that explains the gift Iris brought yesterday.",
+     "img": "c4-p07-8d02141c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The music room was always open to our neighbors.",
+     "img": "c4-p08-23e52585",
+     "h": 647
+    },
+    {
+     "who": "James",
+     "text": "That clock looks exactly like the one above us.",
+     "img": "c4-p09-80be3e04",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "It used to strike twelve when the café opened.",
+     "img": "c4-p10-3bbc3c2d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Strange, the hands have not moved since midnight.",
+     "img": "c4-p11-ac1d88d0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We found the past, but now the clock needs help.",
+     "img": "c4-p12-f6918bb1",
+     "h": 594
+    }
+   ],
+   "words": [
+    "photograph",
+    "founder",
+    "record",
+    "restore"
+   ],
+   "quiz": [
+    {
+     "q": "Where does Maya want the photo?",
+     "options": [
+      "Beside the piano",
+      "At the station",
+      "In the kitchen"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"This photograph belongs beside our piano.\""
+    },
+    {
+     "q": "Why were stars given?",
+     "options": [
+      "To sell tickets",
+      "To thank helpers",
+      "To decorate cakes"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"She gave one to anyone who helped a stranger.\""
+    },
+    {
+     "q": "What has stopped?",
+     "options": [
+      "The scanner",
+      "The music",
+      "The clock"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Strange, the hands have not moved since midnight.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the clock that has stopped."
+   },
+   "say": {
+    "q": "Suggest keeping memories.",
+    "a": [
+     "We should keep a record of these memories.",
+     "We could save these memories."
+    ]
+   }
+  }
+ ]
+}

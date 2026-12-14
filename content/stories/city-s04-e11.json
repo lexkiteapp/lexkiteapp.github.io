@@ -1,0 +1,568 @@
+{
+ "id": "city-s04-e11",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 11,
+ "level": "B1",
+ "title": "The Last Night",
+ "summary": "The café may have to close, so the neighbors come together with a plan.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-2041a48d",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Maya": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos",
+  "Nora": "ama",
+  "Iris": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "An Uncertain Tomorrow",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Our lease ends tomorrow, and I still have no answer.",
+     "img": "c1-p01-1107968a",
+     "h": 676
+    },
+    {
+     "who": "Emma",
+     "text": "When is the deadline for the renewal?",
+     "img": "c1-p02-4ab2431e",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The deadline is tomorrow morning.",
+     "img": "c1-p03-bac6791c",
+     "h": 705
+    },
+    {
+     "who": "James",
+     "text": "Can the café afford the new rent?",
+     "img": "c1-p04-c6982144",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The rent is higher than we expected.",
+     "img": "c1-p05-4b0bc002",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We should ask the community for support.",
+     "img": "c1-p06-0f47d25a",
+     "h": 664
+    },
+    {
+     "who": "Emma",
+     "text": "I can contribute some time to a proposal.",
+     "img": "c1-p07-4aa07dcd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A volunteer could cover part of the evening schedule.",
+     "img": "c1-p08-bbb31c8c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "That commitment would help, but we need a realistic plan.",
+     "img": "c1-p09-953407d4",
+     "h": 635
+    },
+    {
+     "who": "Victor",
+     "text": "The founder made a promise to welcome everyone.",
+     "img": "c1-p10-f50ac91c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we invite our friends before the café closes?",
+     "img": "c1-p11-8c7c985f",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, but please don't promise that we'll stay open.",
+     "img": "c1-p12-4aa029b2",
+     "h": 703
+    }
+   ],
+   "words": [
+    "lease",
+    "renewal",
+    "deadline",
+    "rent",
+    "afford",
+    "support",
+    "community",
+    "contribute",
+    "proposal",
+    "volunteer",
+    "schedule",
+    "commitment"
+   ],
+   "quiz": [
+    {
+     "q": "When does the lease end?",
+     "options": [
+      "Tonight",
+      "Next month",
+      "Tomorrow"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Our lease ends tomorrow, and I still have no answer.\""
+    },
+    {
+     "q": "What has increased?",
+     "options": [
+      "The rent",
+      "The number of chairs",
+      "The cake size"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"The rent is higher than we expected.\""
+    },
+    {
+     "q": "What does Victor suggest?",
+     "options": [
+      "Closing immediately",
+      "Asking the community for support",
+      "Selling the clock"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"We should ask the community for support.\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "Find the envelope."
+   },
+   "say": {
+    "q": "Ask about a deadline.",
+    "a": [
+     "When is the deadline?",
+     "When do we need to reply?"
+    ]
+   }
+  },
+  {
+   "title": "Small Offers, Big Help",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I heard about the lease and came straight here.",
+     "img": "c2-p01-645cd26f",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "The community cannot lose this place without trying.",
+     "img": "c2-p02-d87c6b25",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can contribute a few hours after work.",
+     "img": "c2-p03-1b0c06ad",
+     "h": 694
+    },
+    {
+     "who": "Nora",
+     "text": "I can volunteer in the kitchen on Saturdays.",
+     "img": "c2-p04-f9b83afd",
+     "h": 710
+    },
+    {
+     "who": "Iris",
+     "text": "Could we afford to buy ingredients together?",
+     "img": "c2-p05-0f744316",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We must cover the rent before spending anything extra.",
+     "img": "c2-p06-ef3d9dc8",
+     "h": 651
+    },
+    {
+     "who": "Leo",
+     "text": "Let's make a schedule that suits everyone's routine.",
+     "img": "c2-p07-b5e33edb",
+     "h": 656
+    },
+    {
+     "who": "Nora",
+     "text": "My commitment is one evening each week.",
+     "img": "c2-p08-2e82a98f",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I'll support Nora by helping with the washing up.",
+     "img": "c2-p09-3477a713",
+     "h": 676
+    },
+    {
+     "who": "Leo",
+     "text": "Our proposal should explain how we will share the work.",
+     "img": "c2-p10-70cc3af6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The renewal depends on more than good intentions.",
+     "img": "c2-p11-cfb3268c",
+     "h": 682
+    },
+    {
+     "who": "Nora",
+     "text": "Then let's check the numbers before the deadline.",
+     "img": "c2-p12-44b712a5",
+     "h": 810
+    }
+   ],
+   "words": [
+    "lease",
+    "community",
+    "contribute",
+    "volunteer",
+    "afford",
+    "rent",
+    "schedule",
+    "commitment",
+    "support",
+    "proposal",
+    "renewal",
+    "deadline"
+   ],
+   "quiz": [
+    {
+     "q": "What does Nora bring?",
+     "options": [
+      "A cake tin",
+      "A toolbox",
+      "A photograph"
+     ],
+     "answer": 0,
+     "explain": "Nora comes in with a covered cake tin."
+    },
+    {
+     "q": "What can Leo offer?",
+     "options": [
+      "A new building",
+      "A few hours after work",
+      "A loan"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"I can contribute a few hours after work.\""
+    },
+    {
+     "q": "What must they cover first?",
+     "options": [
+      "A piano",
+      "New decorations",
+      "Rent"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"We must cover the rent before spending anything extra.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Find the star on the card."
+   },
+   "say": {
+    "q": "Offer to help a local café.",
+    "a": [
+     "I can volunteer on Saturdays.",
+     "I can contribute a few hours."
+    ]
+   }
+  },
+  {
+   "title": "A Plan That Could Work",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "We cannot afford to open every night without help.",
+     "img": "c3-p01-8915576f",
+     "h": 662
+    },
+    {
+     "who": "Emma",
+     "text": "Could a shorter schedule reduce the running costs?",
+     "img": "c3-p02-3abb9f6d",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I can contribute my skills when equipment needs repair.",
+     "img": "c3-p03-d1d1ee74",
+     "h": 695
+    },
+    {
+     "who": "James",
+     "text": "Every volunteer needs a clear role and enough rest.",
+     "img": "c3-p04-3a94074c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The proposal should include a trial period.",
+     "img": "c3-p05-035c56ef",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "A trial would show whether the community can manage.",
+     "img": "c3-p06-b2438eb3",
+     "h": 709
+    },
+    {
+     "who": "James",
+     "text": "We need to calculate the rent and other costs.",
+     "img": "c3-p07-1afc5db1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Our support must be practical, not just emotional.",
+     "img": "c3-p08-d4a5fb98",
+     "h": 688
+    },
+    {
+     "who": "Victor",
+     "text": "My commitment is to maintain the clock and piano.",
+     "img": "c3-p09-55b3f667",
+     "h": 683
+    },
+    {
+     "who": "Maya",
+     "text": "Would the owner consider a shorter lease at first?",
+     "img": "c3-p10-e3f9c26e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can request a meeting about the renewal.",
+     "img": "c3-p11-7f975521",
+     "h": 616
+    },
+    {
+     "who": "Emma",
+     "text": "Look, there's still time before the deadline.",
+     "img": "c3-p12-12bbed31",
+     "h": 794
+    }
+   ],
+   "words": [
+    "afford",
+    "schedule",
+    "contribute",
+    "volunteer",
+    "proposal",
+    "community",
+    "rent",
+    "support",
+    "commitment",
+    "lease",
+    "renewal",
+    "deadline"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma suggest reducing?",
+     "options": [
+      "The price of the clock",
+      "Opening hours",
+      "The number of cups"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Could a shorter schedule reduce the running costs?\""
+    },
+    {
+     "q": "What can Victor maintain?",
+     "options": [
+      "The library scanner",
+      "The bus",
+      "The clock and piano"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"My commitment is to maintain the clock and piano.\""
+    },
+    {
+     "q": "What does James request?",
+     "options": [
+      "A meeting about renewal",
+      "A new recipe",
+      "A concert ticket"
+     ],
+     "answer": 0,
+     "explain": "James says, \"We can request a meeting about the renewal.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "Find the toolbox."
+   },
+   "say": {
+    "q": "Suggest reducing costs.",
+    "a": [
+     "Could we reduce opening hours?",
+     "We could open fewer nights."
+    ]
+   }
+  },
+  {
+   "title": "One More Morning",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "I never expected so many people to offer help.",
+     "img": "c4-p01-e34293f8",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "This café gave me a place to feel welcome.",
+     "img": "c4-p02-840046fe",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "And it brought us together again.",
+     "img": "c4-p03-780b6992",
+     "h": 682
+    },
+    {
+     "who": "Leo",
+     "text": "I used to think a star was just decoration.",
+     "img": "c4-p04-0aa33579",
+     "h": 646
+    },
+    {
+     "who": "Victor",
+     "text": "Each star reminds us of something kind we did.",
+     "img": "c4-p05-2eb05e31",
+     "h": 704
+    },
+    {
+     "who": "Emma",
+     "text": "We have a plan, but the owner must agree.",
+     "img": "c4-p06-e2294d58",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I'll send it tonight and request a meeting tomorrow.",
+     "img": "c4-p07-60d7a993",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Whatever happens, thank you for standing beside me.",
+     "img": "c4-p08-3606f5f9",
+     "h": 657
+    },
+    {
+     "who": "Leo",
+     "text": "Should we leave the blue cup out as usual?",
+     "img": "c4-p09-a94a2fe2",
+     "h": 694
+    },
+    {
+     "who": "Maya",
+     "text": "Of course; someone might still need a warm drink.",
+     "img": "c4-p10-96d34e7c",
+     "h": 715
+    },
+    {
+     "who": "James",
+     "text": "A reply has arrived already.",
+     "img": "c4-p11-901d47b4",
+     "h": 703
+    },
+    {
+     "who": "Emma",
+     "text": "They want to meet us here tomorrow morning.",
+     "img": "c4-p12-2835f6ad",
+     "h": 810
+    }
+   ],
+   "words": [
+    "expect",
+    "decoration",
+    "remind",
+    "owner",
+    "reply"
+   ],
+   "quiz": [
+    {
+     "q": "What arrives at the end?",
+     "options": [
+      "A cake",
+      "A new clock",
+      "A reply"
+     ],
+     "answer": 2,
+     "explain": "James says, \"A reply has arrived already.\""
+    },
+    {
+     "q": "When is the meeting?",
+     "options": [
+      "Tomorrow morning",
+      "At midnight",
+      "Next week"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"They want to meet us here tomorrow morning.\""
+    },
+    {
+     "q": "What remains uncertain?",
+     "options": [
+      "Whether the clock works",
+      "Whether the owner agrees",
+      "Whether Nora can bake"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"We have a plan, but the owner must agree.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the phone."
+   },
+   "say": {
+    "q": "Thank someone for their support.",
+    "a": [
+     "Thank you for standing beside me.",
+     "Thank you for your support."
+    ]
+   }
+  }
+ ]
+}

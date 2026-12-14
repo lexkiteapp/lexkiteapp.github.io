@@ -1,0 +1,555 @@
+{
+ "id": "city-s04-e06",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 6,
+ "level": "A2",
+ "title": "The Night Bus",
+ "summary": "Leo's bus is late, and the friends help Iris find her way.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-7fcc4277",
+  "h": 633
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Iris": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Late Bus",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We brought a slice of cake for Leo.",
+     "img": "c1-p01-97bd5880",
+     "h": 604
+    },
+    {
+     "who": "James",
+     "text": "Which platform does his bus leave from?",
+     "img": "c1-p02-970f4655",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My bus is late, but thanks for coming.",
+     "img": "c1-p03-0f1c299b",
+     "h": 652
+    },
+    {
+     "who": "Emma",
+     "text": "How long is the delay tonight?",
+     "img": "c1-p04-9636c66b",
+     "h": 645
+    },
+    {
+     "who": "Leo",
+     "text": "The delay is about twenty minutes.",
+     "img": "c1-p05-57e74bce",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this the right route for your home?",
+     "img": "c1-p06-0632051b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, this route goes past my street.",
+     "img": "c1-p07-1025bbe7",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Excuse me, where can I buy a ticket?",
+     "img": "c1-p08-395a6f6a",
+     "h": 680
+    },
+    {
+     "who": "Leo",
+     "text": "The ticket machine is beside the entrance.",
+     "img": "c1-p09-05173430",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I need to reach my destination before midnight.",
+     "img": "c1-p10-702641bd",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Which destination are you travelling to?",
+     "img": "c1-p11-ef5c12a8",
+     "h": 674
+    },
+    {
+     "who": "Iris",
+     "text": "I cannot find my glasses or my wallet.",
+     "img": "c1-p12-19c8495d",
+     "h": 724
+    }
+   ],
+   "words": [
+    "platform",
+    "delay",
+    "route",
+    "ticket",
+    "destination",
+    "wallet",
+    "excuse",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "Why is Leo waiting?",
+     "options": [
+      "His bus is late",
+      "He lost his cake",
+      "He is working"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"My bus is late, but thanks for coming.\""
+    },
+    {
+     "q": "What does Emma bring?",
+     "options": [
+      "A coat",
+      "Cake",
+      "A book"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"We brought a slice of cake for Leo.\""
+    },
+    {
+     "q": "What can Iris not find?",
+     "options": [
+      "Her suitcase",
+      "Her shoes",
+      "Her glasses and wallet"
+     ],
+     "answer": 2,
+     "explain": "Iris says, \"I cannot find my glasses or my wallet.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the open handbag."
+   },
+   "say": {
+    "q": "Ask about a delay.",
+    "a": [
+     "How long is the delay?",
+     "How long do we have to wait?"
+    ]
+   }
+  },
+  {
+   "title": "A Helpful Stranger",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Could you check your luggage first?",
+     "img": "c2-p01-c1e962bb",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "My luggage only contains clothes and gifts.",
+     "img": "c2-p02-d8740b19",
+     "h": 687
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps your wallet is inside your coat.",
+     "img": "c2-p03-db1fde99",
+     "h": 741
+    },
+    {
+     "who": "Iris",
+     "text": "Here is my wallet, but where are my glasses?",
+     "img": "c2-p04-63d227cd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Your glasses are on top of your head.",
+     "img": "c2-p05-c1e502fd",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Oh, I can finally read the schedule!",
+     "img": "c2-p06-c3f22656",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Let us check the schedule together.",
+     "img": "c2-p07-466b4b90",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Does this route stop near the gift shop?",
+     "img": "c2-p08-7cbb24b5",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "You need to change buses at the next station.",
+     "img": "c2-p09-b2ea0af7",
+     "h": 657
+    },
+    {
+     "who": "Iris",
+     "text": "Where should I change buses?",
+     "img": "c2-p10-33a8755a",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Your destination is just beyond that station.",
+     "img": "c2-p11-8babf11d",
+     "h": 617
+    },
+    {
+     "who": "Emma",
+     "text": "Look, your ticket has a little wooden star.",
+     "img": "c2-p12-72b8227e",
+     "h": 664
+    }
+   ],
+   "words": [
+    "luggage",
+    "wallet",
+    "schedule",
+    "route",
+    "change",
+    "station",
+    "destination",
+    "ticket",
+    "beyond"
+   ],
+   "quiz": [
+    {
+     "q": "Where are the glasses?",
+     "options": [
+      "In her suitcase",
+      "On her head",
+      "On the bench"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Your glasses are on top of your head.\""
+    },
+    {
+     "q": "Where is the wallet?",
+     "options": [
+      "In the bus",
+      "In the cake box",
+      "In her coat"
+     ],
+     "answer": 2,
+     "explain": "Iris finds her wallet in her coat pocket."
+    },
+    {
+     "q": "What must Iris do?",
+     "options": [
+      "Change buses",
+      "Walk home",
+      "Buy a coat"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"You need to change buses at the next station.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star on the ticket."
+   },
+   "say": {
+    "q": "Ask where to change buses.",
+    "a": [
+     "Where should I change buses?",
+     "Where do I change buses?"
+    ]
+   }
+  },
+  {
+   "title": "A Warm Place to Wait",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "We should check the platform before leaving.",
+     "img": "c3-p01-3c9d92d2",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The platform is empty because of the delay.",
+     "img": "c3-p02-76267f79",
+     "h": 598
+    },
+    {
+     "who": "Emma",
+     "text": "Would you like some cake while we wait?",
+     "img": "c3-p03-d0d72627",
+     "h": 753
+    },
+    {
+     "who": "Iris",
+     "text": "Thank you, but let us share it with Leo.",
+     "img": "c3-p04-1b9b1027",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We can wait inside the station shelter.",
+     "img": "c3-p05-a4926589",
+     "h": 680
+    },
+    {
+     "who": "James",
+     "text": "Could you carry your luggage up this step?",
+     "img": "c3-p06-132ae005",
+     "h": 675
+    },
+    {
+     "who": "Iris",
+     "text": "Yes, but could you help me with the door?",
+     "img": "c3-p07-94956933",
+     "h": 703
+    },
+    {
+     "who": "Emma",
+     "text": "The schedule shows another bus arriving soon.",
+     "img": "c3-p08-a1a28c2d",
+     "h": 735
+    },
+    {
+     "who": "Leo",
+     "text": "We should check whether we need to change buses.",
+     "img": "c3-p09-92a60266",
+     "h": 642
+    },
+    {
+     "who": "Iris",
+     "text": "I hope I can arrive before the shop closes.",
+     "img": "c3-p10-787224ab",
+     "h": 675
+    },
+    {
+     "who": "Leo",
+     "text": "You will arrive in time if we leave soon.",
+     "img": "c3-p11-729785b8",
+     "h": 676
+    },
+    {
+     "who": "James",
+     "text": "Look, a bus is coming around the corner.",
+     "img": "c3-p12-67524f1b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "platform",
+    "delay",
+    "station",
+    "luggage",
+    "carry",
+    "schedule",
+    "change",
+    "arrive",
+    "shelter"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma offer?",
+     "options": [
+      "Tea",
+      "A ticket",
+      "Cake"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Would you like some cake while we wait?\""
+    },
+    {
+     "q": "Where do they wait?",
+     "options": [
+      "Inside the shelter",
+      "In a shop",
+      "At home"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"We can wait inside the station shelter.\""
+    },
+    {
+     "q": "What comes around the corner?",
+     "options": [
+      "A bicycle",
+      "A bus",
+      "A taxi"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Look, a bus is coming around the corner.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the bus."
+   },
+   "say": {
+    "q": "Offer food.",
+    "a": [
+     "Would you like some cake?",
+     "Would you like a slice?"
+    ]
+   }
+  },
+  {
+   "title": "The Star Ticket",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Here is your ticket; keep it in your pocket.",
+     "img": "c4-p01-c5c02c78",
+     "h": 724
+    },
+    {
+     "who": "Iris",
+     "text": "I will carry the suitcase myself now.",
+     "img": "c4-p02-85e15539",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you carry the cake box as well?",
+     "img": "c4-p03-850f0e58",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Of course, I have one hand free.",
+     "img": "c4-p04-93fae285",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Will this bus arrive at the next station soon?",
+     "img": "c4-p05-0819d0fb",
+     "h": 653
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, I will travel with Iris that far.",
+     "img": "c4-p06-4761162f",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Thank you for helping me find my way.",
+     "img": "c4-p07-3b21f896",
+     "h": 691
+    },
+    {
+     "who": "Leo",
+     "text": "That is what friends do for each other.",
+     "img": "c4-p08-211cb8d8",
+     "h": 704
+    },
+    {
+     "who": "Emma",
+     "text": "Did you notice the star on her ticket sleeve?",
+     "img": "c4-p09-02fefbfd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It matches the stars at our café.",
+     "img": "c4-p10-dbda8a58",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I want to buy a gift for Maya tomorrow.",
+     "img": "c4-p11-7758c773",
+     "h": 704
+    },
+    {
+     "who": "Leo",
+     "text": "I know a shop that makes wooden stars.",
+     "img": "c4-p12-8107d722",
+     "h": 689
+    }
+   ],
+   "words": [
+    "ticket",
+    "carry",
+    "arrive",
+    "station",
+    "suitcase"
+   ],
+   "quiz": [
+    {
+     "q": "Who travels with Iris?",
+     "options": [
+      "Leo",
+      "Emma",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Yes, I will travel with Iris that far.\""
+    },
+    {
+     "q": "Who is the gift for?",
+     "options": [
+      "Nora",
+      "Maya",
+      "Victor"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"I want to buy a gift for Maya tomorrow.\""
+    },
+    {
+     "q": "What does the shop make?",
+     "options": [
+      "Shoes",
+      "Tickets",
+      "Wooden stars"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"I know a shop that makes wooden stars.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the wooden star."
+   },
+   "say": {
+    "q": "Thank someone for directions.",
+    "a": [
+     "Thank you for helping me find my way.",
+     "Thanks for your help."
+    ]
+   }
+  }
+ ]
+}

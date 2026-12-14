@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Phiên bản add-on tự tăng theo lịch sử git (08/11: 206 commit đụng extension/ từ 01/11 mà manifest vẫn 2.6.444 – chưa ai bump tay nên người dùng không nhận gì).
-//   version = <major.minor của extension/manifest.json> . <số commit trên nhánh hiện tại có đụng extension/>   (≤ 65535 – giới hạn Chrome)
+//   version = <major.minor của extension/manifest.json> . <số commit trên nhánh hiện tại có đụng extension/ hoặc nguồn web chép vào add-on (ADDON_PATHS)>   (≤ 65535 – giới hạn Chrome)
 // Mỗi commit đụng extension/ (kể cả extension/app = bản sao web/) làm số vá tăng ≥ 1 → luôn lớn hơn bản đã đăng; không ai phải bump tay, không xung đột manifest giữa các PR.
 // manifest.json trong kho giữ "major.minor.0" (số danh nghĩa); CHỈ bản dựng đăng cửa hàng được ghi số thật (build-extension.sh --zip với EXT_AUTOVERSION=1).
 // Dùng: node scripts/ext-version.mjs [--apply extension/manifest.json]   (cần clone ĐỦ lịch sử – cws-publish dùng fetch-depth: 0)
@@ -20,7 +20,9 @@ export function nextVersion(manifestVersion, commits) {
 export const publishable = (manifestVersion, lastPublished, commits) => cmp(nextVersion(manifestVersion, commits), lastPublished) > 0;
 /** Thuần: major.minor của manifest không được thấp hơn bản đã đăng (thấp hơn thì số tự tăng không bao giờ vượt được). */
 export const baseOk = (manifestVersion, lastPublished) => { const mm = v => String(v).split('.').slice(0, 2).join('.'); return cmp(mm(manifestVersion), mm(lastPublished)) >= 0; };
-export const countCommits = () => +execFileSync('git', ['rev-list', '--count', 'HEAD', '--', 'extension'], { encoding: 'utf8' }).trim();
+// 13/12: extension/app KHÔNG còn commit (bản sinh của web/) → đếm cả NGUỒN chép vào add-on, nếu không web đổi mà số vá đứng yên → CWS từ chối tải lên. Lịch sử cũ vẫn có 'extension' nên số chỉ tăng (≥ trước đây).
+export const ADDON_PATHS = ['extension', 'web/js', 'web/css', 'web/app', 'web/cpack', 'web/packs', 'web/teach', 'scripts/build-extension.sh'];
+export const countCommits = () => +execFileSync('git', ['rev-list', '--count', 'HEAD', '--', ...ADDON_PATHS], { encoding: 'utf8' }).trim();
 if (isMain(import.meta.url)) {
   const i = process.argv.indexOf('--apply'), file = i > 0 ? process.argv[i + 1] : '';
   const mf = file || 'extension/manifest.json', m = JSON.parse(fs.readFileSync(mf, 'utf8'));

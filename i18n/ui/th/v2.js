@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"กลุ่มชุดคำ",
 "Nhập bộ thẻ Anki":"นำเข้าสำรับ Anki",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"นำเข้าสำรับ Anki (.apkg) ของคุณเป็นชุดคำศัพท์เพื่อเรียนและทบทวน",
-"Nhập vai với Carlos":"สวมบทบาทกับ Carlos",
 "Nhớ lâu":"จำถาวร",
 "Nên luyện tiếp":"ฝึกต่อไป",
 "Nên ôn ngay":"แนะนำตอนนี้",

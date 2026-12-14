@@ -158,7 +158,7 @@ class LearnVectorsTest {
         // #/grammar: the starter lists every lesson and carries three; a quiz answer is graded by the lesson data, a drill by matchAnswer
         val starter = GrammarPack.parse(res("grammar-starter.json"))!!
         assertEquals(80, starter.index.size); val l = starter.lessons.getValue("present-simple")
-        assertEquals(12, l.lList("quiz").size); assertTrue(l.lList("drills").isNotEmpty())
+        assertEquals(17, l.lList("quiz").size); assertTrue(l.lList("drills").isNotEmpty())
         val d = l.lList("drills").first { it.lStr("t") == "fill" || it.lStr("t") == "verb" }
         val right = GrammarCore.grade(d, d.lStrs("a").first(), null, null) as com.lexkite.app.core.write.DrillOutcome.Graded
         assertTrue(right.ok); assertEquals(d.lStrs("a").first(), right.answer)

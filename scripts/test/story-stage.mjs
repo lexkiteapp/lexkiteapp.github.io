@@ -81,6 +81,12 @@ async function browser() {
       const ov = await page.evaluate(() => { const bs = [...document.querySelectorAll('.lsn-ln button, #lsnGo, header button, header a')].map(e => e.getBoundingClientRect().toJSON()).filter(r => r.width); const o = []; bs.forEach((a, i) => bs.slice(i + 1).forEach(b => { if (!(a.right <= b.left + 1 || b.right <= a.left + 1 || a.bottom <= b.top + 1 || b.bottom <= a.top + 1)) o.push([a, b]); })); return o.length; });
       ok(ov === 0, `${tag}: ${ov} cặp nút chồng nhau`);
       await page.evaluate(() => scrollTo(0, 0)); await page.screenshot({ path: `${OUT}/story-after-${tag}.png` });
+      { // truyện ngôn ngữ đích (docs/specs/target-stories.md): gói storyfr nạp theo ?story=fr-…, câu pháp lang=fr, dòng nghĩa theo ngôn ngữ mẹ đẻ, giọng/accent fr
+        const pf = await ctx.newPage(); pf.on('pageerror', e => jsErr.push(e.message)); await pf.goto(`${base}#/lesson/go?story=fr-cafe`, { waitUntil: 'load' }); await pf.waitForSelector('.ss-stage', { timeout: 15000 }).catch(() => {}); await pf.waitForTimeout(1500);
+        await pf.click('#lsnGo').catch(() => {}); await pf.waitForTimeout(800);
+        const fr = await pf.evaluate(() => { const p = document.querySelector('.lsn-ln p'); return { n: document.querySelectorAll('.lsn-ln').length, lang: p ? p.lang : '', txt: p ? p.textContent : '', gl: (document.querySelector('.lsn-ln .lsn-gl') || {}).textContent || '' }; });
+        ok(fr.n >= 1 && fr.lang === 'fr' && /Bonjour/.test(fr.txt) && fr.gl.length > 3, `${tag}: truyện fr-cafe phải hiện câu pháp (lang=fr) + dòng nghĩa ${JSON.stringify(fr)}`);
+        await pf.screenshot({ path: `${OUT}/story-fr-${tag}.png` }); await pf.close(); }
       await ctx.close();
       // ----- khung bài tập -----
       const c2 = await boot(br, scheme, dev.viewport, eng === 'webkit' ? { userAgent: dev.userAgent, hasTouch: true, isMobile: true } : {}), p2 = await c2.newPage();

@@ -1,0 +1,555 @@
+{
+ "id": "city-s04-e12",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 12,
+ "level": "B1",
+ "title": "A Light for Everyone",
+ "summary": "The friends meet the owner's deadline and try to keep the light on for everyone.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-4a6491f9",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Maya": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos",
+  "Nora": "ama",
+  "Leo": "carlos",
+  "Iris": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Morning Meeting",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "The renewal meeting starts in ten minutes.",
+     "img": "c1-p01-587dbbca",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Our proposal includes a shorter opening schedule.",
+     "img": "c1-p02-f9cabc78",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should explain how the community will help.",
+     "img": "c1-p03-229dcd01",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "My contribution will cover small repairs.",
+     "img": "c1-p04-95dbbcf0",
+     "h": 926
+    },
+    {
+     "who": "Nora",
+     "text": "My contribution is fresh cake twice a week.",
+     "img": "c1-p05-1cdf26ab",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can volunteer on the busiest evenings.",
+     "img": "c1-p06-b28f3f09",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "We need a fair agreement for everyone.",
+     "img": "c1-p07-f02722fa",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "The owner might reject our proposal.",
+     "img": "c1-p08-04f09f66",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can negotiate without making unrealistic promises.",
+     "img": "c1-p09-c70b2b5b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The community deserves a chance to be heard.",
+     "img": "c1-p10-0f22f819",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I hope we can preserve this little café.",
+     "img": "c1-p11-dd6267c9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The owner has sent a new message.",
+     "img": "c1-p12-f42f7599",
+     "h": 810
+    }
+   ],
+   "words": [
+    "renewal",
+    "proposal",
+    "schedule",
+    "community",
+    "contribution",
+    "volunteer",
+    "agreement",
+    "negotiate",
+    "preserve"
+   ],
+   "quiz": [
+    {
+     "q": "When is the meeting?",
+     "options": [
+      "In ten minutes",
+      "Tomorrow",
+      "Next month"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"The renewal meeting starts in ten minutes.\""
+    },
+    {
+     "q": "What does Victor offer?",
+     "options": [
+      "A new lease",
+      "Small repairs",
+      "A bus ticket"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"My contribution will cover small repairs.\""
+    },
+    {
+     "q": "What arrives last?",
+     "options": [
+      "A cake",
+      "A photograph",
+      "A message"
+     ],
+     "answer": 2,
+     "explain": "James says, \"The owner has sent a new message.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "Find the toolbox."
+   },
+   "say": {
+    "q": "Suggest a way to reduce costs.",
+    "a": [
+     "We could shorten the opening schedule.",
+     "We could open fewer nights."
+    ]
+   }
+  },
+  {
+   "title": "A Chance to Stay",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "The owner wants to negotiate by phone instead.",
+     "img": "c2-p01-e7a23cdd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can explain the schedule clearly.",
+     "img": "c2-p02-04af5846",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Our proposal reduces costs without closing completely.",
+     "img": "c2-p03-2f6978d0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A shorter lease would reduce our risk.",
+     "img": "c2-p04-f61c2dd3",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "We can afford that amount of rent.",
+     "img": "c2-p05-130fac5e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Will the agreement allow us to review progress?",
+     "img": "c2-p06-e928a99f",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The owner accepts a three-month trial agreement.",
+     "img": "c2-p07-bc23040c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We must confirm the agreement in writing.",
+     "img": "c2-p08-2e27f749",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The renewal document has just arrived.",
+     "img": "c2-p09-e2d2dce3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's review the conditions before you sign.",
+     "img": "c2-p10-a74f13e7",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I accept these conditions and the renewal.",
+     "img": "c2-p11-91cf8ec9",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Now we need to make the schedule work.",
+     "img": "c2-p12-405e9cfc",
+     "h": 810
+    }
+   ],
+   "words": [
+    "negotiate",
+    "schedule",
+    "proposal",
+    "agreement",
+    "review",
+    "renewal"
+   ],
+   "quiz": [
+    {
+     "q": "How does the owner meet Maya?",
+     "options": [
+      "At the library",
+      "By phone",
+      "By train"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"The owner wants to negotiate by phone instead.\""
+    },
+    {
+     "q": "How long is the trial?",
+     "options": [
+      "One week",
+      "One year",
+      "Three months"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"The owner accepts a three-month trial agreement.\""
+    },
+    {
+     "q": "What does Maya sign?",
+     "options": [
+      "The renewal document",
+      "A recipe",
+      "A postcard"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"I accept these conditions and the renewal.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the pen."
+   },
+   "say": {
+    "q": "Ask to review an agreement.",
+    "a": [
+     "Can we review the agreement?",
+     "Could we check the conditions first?"
+    ]
+   }
+  },
+  {
+   "title": "Everyone Has a Part",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "I'll volunteer on Friday and Saturday nights.",
+     "img": "c3-p01-e8ce3f83",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "My contribution should fit around my baking.",
+     "img": "c3-p02-2e86c66c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I'll preserve the clock and check it weekly.",
+     "img": "c3-p03-3d338916",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I can volunteer to welcome new guests.",
+     "img": "c3-p04-2852e53d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's share responsibility instead of leaving everything to Maya.",
+     "img": "c3-p05-8eab6882",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should review our progress every month.",
+     "img": "c3-p06-2c83ed3c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your kindness has given me another chance.",
+     "img": "c3-p07-c9fb26cf",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Does kindness earn me an extra slice?",
+     "img": "c3-p08-afa55f6b",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Only if you share it with someone else.",
+     "img": "c3-p09-926f441f",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "The community is what makes this place special.",
+     "img": "c3-p10-0f403d4e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The founder wanted to preserve that feeling.",
+     "img": "c3-p11-3ef2d284",
+     "h": 936
+    },
+    {
+     "who": "Maya",
+     "text": "Then let's keep the tradition alive tonight.",
+     "img": "c3-p12-9d53e7af",
+     "h": 720
+    }
+   ],
+   "words": [
+    "volunteer",
+    "contribution",
+    "preserve",
+    "responsibility",
+    "review",
+    "community",
+    "tradition"
+   ],
+   "quiz": [
+    {
+     "q": "When will Leo help?",
+     "options": [
+      "Monday mornings",
+      "Every afternoon",
+      "Friday and Saturday nights"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"I'll volunteer on Friday and Saturday nights.\""
+    },
+    {
+     "q": "What does Victor check?",
+     "options": [
+      "The clock",
+      "The bus",
+      "The oven"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"I'll preserve the clock and check it weekly.\""
+    },
+    {
+     "q": "What does Nora ask Leo to do?",
+     "options": [
+      "Buy a cake",
+      "Share the cake",
+      "Close the café"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Only if you share it with someone else.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the folded promise."
+   },
+   "say": {
+    "q": "Offer to help.",
+    "a": [
+     "I can volunteer on Friday.",
+     "I can help with repairs."
+    ]
+   }
+  },
+  {
+   "title": "The Light Stays On",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The renewal means the light can stay on.",
+     "img": "c4-p01-b6afaecb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our responsibility begins tonight, not next month.",
+     "img": "c4-p02-42511054",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The first cup is ready for someone new.",
+     "img": "c4-p03-06f0f532",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "This tradition helped me find my sister again.",
+     "img": "c4-p04-daa0927d",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "A little kindness can change someone's whole evening.",
+     "img": "c4-p05-55120b54",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We can negotiate a future, not just a lease.",
+     "img": "c4-p06-3e7258c6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We still need to negotiate each renewal carefully.",
+     "img": "c4-p07-10bc6ad7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Sharing responsibility makes that possible.",
+     "img": "c4-p08-02931989",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Let's give every helpful act a wooden star.",
+     "img": "c4-p09-4758b9ff",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This tradition reminds us that everyone belongs.",
+     "img": "c4-p10-ca26d236",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "There's always room for one more person.",
+     "img": "c4-p11-9f3d7dd2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I think I've finally found my place here.",
+     "img": "c4-p12-b17b16ae",
+     "h": 810
+    }
+   ],
+   "words": [
+    "renewal",
+    "responsibility",
+    "tradition",
+    "negotiate",
+    "lease",
+    "belong"
+   ],
+   "quiz": [
+    {
+     "q": "What is ready for a new guest?",
+     "options": [
+      "A blue cup",
+      "A suitcase",
+      "A ticket"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"The first cup is ready for someone new.\""
+    },
+    {
+     "q": "What does Iris remember?",
+     "options": [
+      "A job interview",
+      "Finding her sister",
+      "A lost wallet"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"This tradition helped me find my sister again.\""
+    },
+    {
+     "q": "How does Emma feel?",
+     "options": [
+      "Lost",
+      "Angry",
+      "At home"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I think I've finally found my place here.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "Find the blue cup."
+   },
+   "say": {
+    "q": "Welcome a new guest.",
+    "a": [
+     "There is always room for you.",
+     "Please take a seat."
+    ]
+   }
+  }
+ ]
+}

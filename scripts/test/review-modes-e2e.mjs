@@ -18,7 +18,8 @@ const seed = async () => {
   for (const [w, v] of [['river', 'dòng sông'], ['window', 'cửa sổ'], ['garden', 'khu vườn'], ['kitchen', 'nhà bếp']]) mk(w, v, { due: now + 9e9 });
   await Core.Cards.save(map); App.state.cards = await Core.Cards.all();
 };
-const doneOf = page => page.evaluate(() => { const m = /✅\s*(\d+)/.exec((document.querySelector('.study-top') || {}).textContent || ''); return m ? +m[1] : -1; });
+// Thanh trên (#3437) chỉ còn "{n} thẻ còn lại": đã ôn = 3 thẻ đến hạn của seed() − còn lại.
+const doneOf = page => page.evaluate(() => { const b = document.querySelector('.study-top span.small b'); return b ? 3 - +b.textContent : -1; });
 const word = page => page.evaluate(() => (document.querySelector('.back .wc-word') || {}).textContent || '');
 
 async function run(tag, ctxOpts, lang) {

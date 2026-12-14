@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"İngilizce tarzı sonucun",
 "Luyện TOEIC với từ vựng công sở":"İş yeri kelimeleriyle TOEIC pratiği",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"Ama ve Carlos ile görüntülü aramada konuşma ve rol yapma pratiği yap",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"{a} ve {b} ile görüntülü aramada konuşma ve rol yapma pratiği yap",
 "Luyện phản xạ nghe – nói":"Dinleme ve konuşma refleks çalışmaları",
 "Làm thêm lượt nữa":"Bir tur daha oyna",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"Ana noktaları tarar, yeterince yanıt verir ve işime dönerim 💼",

@@ -35,6 +35,7 @@
     "en": "What time is it?"
    },
    "rank": 1,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -75,6 +76,7 @@
     "en": "I like music."
    },
    "rank": 9,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -114,6 +116,7 @@
     "en": "He is my friend."
    },
    "rank": 17,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -153,6 +156,7 @@
     "en": "He saw me."
    },
    "rank": 21,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -192,6 +196,7 @@
     "en": "I only have one minute."
    },
    "rank": 45,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -232,6 +237,7 @@
    },
    "exForm": "sei",
    "rank": 53,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -248,7 +254,7 @@
   {
    "word": "quem",
    "pos": "pron",
-   "ipa": "kẽ",
+   "ipa": "kẽj̃",
    "gl": {
     "vi": "ai",
     "en": "who",
@@ -271,6 +277,7 @@
     "en": "Who are you?"
    },
    "rank": 65,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -310,6 +317,7 @@
     "en": "I want to say the truth."
    },
    "rank": 69,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -332,7 +340,7 @@
     "en": "all",
     "es": "todos",
     "pt": "todo",
-    "fr": "tout",
+    "fr": "tous",
     "de": "alle",
     "id": "semua",
     "th": "ทั้งหมด",
@@ -350,6 +358,7 @@
    },
    "exForm": "todos",
    "rank": 86,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -389,6 +398,7 @@
     "en": "I also like music."
    },
    "rank": 100,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -428,6 +438,7 @@
     "en": "He left without saying goodbye."
    },
    "rank": 110,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -445,22 +456,22 @@
   {
    "word": "este",
    "pos": "pron",
-   "ipa": "ˈɛstʃi",
+   "ipa": "ˈestʃi",
    "gl": {
     "vi": "này",
     "en": "this",
     "es": "este",
     "pt": "este",
-    "fr": "celui‑ci",
+    "fr": "ce",
     "de": "dieser",
     "id": "ini",
     "th": "นี้",
     "zh": "这个",
-    "ja": "これ",
-    "ko": "이것",
+    "ja": "この",
+    "ko": "이",
     "hi": "यह",
     "ar": "هذا",
-    "ru": "это",
+    "ru": "этот",
     "tr": "bu"
    },
    "ex": {
@@ -468,6 +479,7 @@
     "en": "This car is new."
    },
    "rank": 123,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -508,6 +520,7 @@
     "en": "I will stay at home today."
    },
    "rank": 131,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -525,22 +538,22 @@
   {
    "word": "depois",
    "pos": "adv",
-   "ipa": "deˈpojʃ",
+   "ipa": "deˈpojs",
    "gl": {
     "vi": "sau",
-    "en": "after",
+    "en": "later",
     "es": "después",
     "pt": "depois",
     "fr": "après",
-    "de": "nach",
-    "id": "setelah",
-    "th": "หลังจาก",
+    "de": "später",
+    "id": "kemudian",
+    "th": "ทีหลัง",
     "zh": "之后",
     "ja": "後で",
     "ko": "후에",
     "hi": "बाद में",
-    "ar": "بعد",
-    "ru": "после",
+    "ar": "لاحقًا",
+    "ru": "потом",
     "tr": "sonra"
    },
    "ex": {
@@ -548,6 +561,7 @@
     "en": "He arrived later."
    },
    "rank": 135,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -587,6 +601,7 @@
     "en": "I have only one book."
    },
    "rank": 144,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -626,6 +641,7 @@
     "en": "I have two cats."
    },
    "rank": 149,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -645,18 +661,18 @@
    "ipa": "faˈzeʁ",
    "gl": {
     "vi": "làm",
-    "en": "to do / to make",
+    "en": "to make",
     "es": "hacer",
     "pt": "fazer",
     "fr": "faire",
     "de": "machen",
-    "id": "melakukan",
+    "id": "membuat",
     "th": "ทำ",
     "zh": "做",
-    "ja": "する",
-    "ko": "하다",
-    "hi": "करना",
-    "ar": "يفعل",
+    "ja": "作る",
+    "ko": "만들다",
+    "hi": "बनाना",
+    "ar": "يصنع",
     "ru": "делать",
     "tr": "yapmak"
    },
@@ -665,6 +681,7 @@
     "en": "I like to make cake."
    },
    "rank": 153,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -681,7 +698,7 @@
   {
    "word": "fora",
    "pos": "adv",
-   "ipa": "ˈfoɾa",
+   "ipa": "ˈfɔɾɐ",
    "gl": {
     "vi": "bên ngoài",
     "en": "outside",
@@ -689,7 +706,7 @@
     "pt": "fora",
     "fr": "dehors",
     "de": "außerhalb",
-    "id": "luar",
+    "id": "di luar",
     "th": "นอก",
     "zh": "外面",
     "ja": "外",
@@ -704,6 +721,7 @@
     "en": "He is outside the room."
    },
    "rank": 157,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -743,6 +761,7 @@
     "en": "No one knows the answer."
    },
    "rank": 165,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -782,6 +801,7 @@
     "en": "He wants to be able to travel."
    },
    "rank": 174,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -821,6 +841,7 @@
     "en": "I want another book."
    },
    "rank": 187,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -838,7 +859,7 @@
   {
    "word": "ok",
    "pos": "interj",
-   "ipa": "oˈke",
+   "ipa": "oˈkej",
    "gl": {
     "vi": "được",
     "en": "ok",
@@ -861,6 +882,7 @@
     "en": "Okay, let's start."
    },
    "rank": 199,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -901,6 +923,7 @@
     "en": "He has less money."
    },
    "rank": 211,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -921,7 +944,7 @@
    "ipa": "espeˈɾaʁ",
    "gl": {
     "vi": "chờ",
-    "en": "wait",
+    "en": "to wait",
     "es": "esperar",
     "pt": "esperar",
     "fr": "attendre",
@@ -932,7 +955,7 @@
     "ja": "待つ",
     "ko": "기다리다",
     "hi": "इंतजार करना",
-    "ar": "انتظر",
+    "ar": "ينتظر",
     "ru": "ждать",
     "tr": "beklemek"
    },
@@ -941,6 +964,7 @@
     "en": "I will wait here."
    },
    "rank": 216,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -957,7 +981,7 @@
   {
    "word": "nosso",
    "pos": "adj",
-   "ipa": "ˈnosu",
+   "ipa": "ˈnɔsu",
    "gl": {
     "vi": "của chúng tôi",
     "en": "our",
@@ -971,7 +995,7 @@
     "ja": "私たちの",
     "ko": "우리의",
     "hi": "हमारा",
-    "ar": "نا",
+    "ar": "الخاص بنا",
     "ru": "наш",
     "tr": "bizim"
    },
@@ -980,6 +1004,7 @@
     "en": "This is our car."
    },
    "rank": 191,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1021,6 +1046,7 @@
     "en": "He is among the friends."
    },
    "rank": 226,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1037,7 +1063,7 @@
   {
    "word": "voltar",
    "pos": "v",
-   "ipa": "voˈtaʁ",
+   "ipa": "vowˈtaʁ",
    "gl": {
     "vi": "trở lại",
     "en": "to return",
@@ -1051,7 +1077,7 @@
     "ja": "戻る",
     "ko": "돌아가다",
     "hi": "वापस आना",
-    "ar": "العودة",
+    "ar": "يعود",
     "ru": "вернуться",
     "tr": "dönmek"
    },
@@ -1060,6 +1086,7 @@
     "en": "I will return tomorrow."
    },
    "rank": 230,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1099,6 +1126,7 @@
     "en": "She is happy."
    },
    "rank": 234,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1138,6 +1166,7 @@
     "en": "My dear friend arrived."
    },
    "rank": 250,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1177,6 +1206,7 @@
     "en": "I have some money."
    },
    "rank": 254,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1197,7 +1227,7 @@
    "ipa": "pɾesiˈzaʁ",
    "gl": {
     "vi": "cần",
-    "en": "need",
+    "en": "to need",
     "es": "necesitar",
     "pt": "precisar",
     "fr": "avoir besoin",
@@ -1218,6 +1248,7 @@
    },
    "exForm": "Preciso",
    "rank": 266,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1257,6 +1288,7 @@
     "en": "I study while listening to music."
    },
    "rank": 283,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1273,7 +1305,7 @@
   {
    "word": "desde",
    "pos": "prep",
-   "ipa": "deˈzɐ",
+   "ipa": "ˈdezdʒi",
    "gl": {
     "vi": "từ",
     "en": "since",
@@ -1296,6 +1328,7 @@
     "en": "I have lived here since 2010."
    },
    "rank": 287,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1335,6 +1368,7 @@
     "en": "This movie is cool."
    },
    "rank": 291,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1374,6 +1408,7 @@
     "en": "Each person has a book."
    },
    "rank": 295,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1398,8 +1433,8 @@
     "es": "importar",
     "pt": "importar",
     "fr": "importer",
-    "de": "bedeuten",
-    "id": "peduli",
+    "de": "wichtig sein",
+    "id": "penting",
     "th": "สำคัญ",
     "zh": "重要",
     "ja": "重要である",
@@ -1415,6 +1450,7 @@
    },
    "exForm": "importa",
    "rank": 303,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1454,6 +1490,7 @@
     "en": "He arrived first."
    },
    "rank": 307,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1493,6 +1530,7 @@
     "en": "I am going to enter the room."
    },
    "rank": 323,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1532,6 +1570,7 @@
     "en": "This exercise is difficult."
    },
    "rank": 315,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1572,6 +1611,7 @@
     "en": "I want to be a doctor."
    },
    "rank": 331,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1614,6 +1654,7 @@
    },
    "exForm": "entendo",
    "rank": 360,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1654,6 +1695,7 @@
    },
    "exForm": "chego",
    "rank": 364,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1694,6 +1736,7 @@
    },
    "exForm": "dê",
    "rank": 369,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1734,6 +1777,7 @@
     "en": "I will start studying tomorrow."
    },
    "rank": 406,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1773,6 +1817,7 @@
     "en": "He arrived exactly at eight o'clock."
    },
    "rank": 410,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1789,7 +1834,7 @@
   {
    "word": "pois",
    "pos": "conj",
-   "ipa": "pɔjʃ",
+   "ipa": "pojs",
    "gl": {
     "vi": "bởi vì",
     "en": "because",
@@ -1812,6 +1857,7 @@
     "en": "I didn't go, because I was tired."
    },
    "rank": 415,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1851,6 +1897,7 @@
     "en": "I like to think before acting."
    },
    "rank": 419,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1890,6 +1937,7 @@
     "en": "I have some books."
    },
    "rank": 436,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1929,6 +1977,7 @@
     "en": "This place is strange."
    },
    "rank": 440,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1968,6 +2017,7 @@
     "en": "He tried again."
    },
    "rank": 461,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2008,6 +2058,7 @@
    },
    "exForm": "mata",
    "rank": 473,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2048,6 +2099,7 @@
    },
    "exForm": "morreu",
    "rank": 485,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2064,7 +2116,7 @@
   {
    "word": "acontecer",
    "pos": "v",
-   "ipa": "akõtʃeˈseʁ",
+   "ipa": "akõteˈseʁ",
    "gl": {
     "vi": "xảy ra",
     "en": "to happen",
@@ -2087,6 +2139,7 @@
     "en": "What will happen?"
    },
    "rank": 493,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2128,6 +2181,7 @@
    },
    "exForm": "vindo",
    "rank": 499,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2168,6 +2222,7 @@
    },
    "exForm": "estou",
    "rank": 515,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2193,7 +2248,7 @@
     "fr": "vivre",
     "de": "leben",
     "id": "hidup",
-    "th": "อยู่",
+    "th": "ใช้ชีวิต",
     "zh": "生活",
     "ja": "生きる",
     "ko": "살다",
@@ -2207,6 +2262,7 @@
     "en": "I want to live happily."
    },
    "rank": 520,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2246,6 +2302,7 @@
     "en": "The fish is alive."
    },
    "rank": 544,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2264,21 +2321,21 @@
    "pos": "v",
    "ipa": "peʁˈdeʁ",
    "gl": {
-    "vi": "mất",
-    "en": "to lose",
+    "vi": "lỡ",
+    "en": "to miss",
     "es": "perder",
     "pt": "perder",
-    "fr": "perdre",
-    "de": "verlieren",
-    "id": "kehilangan",
-    "th": "เสีย",
-    "zh": "失去",
-    "ja": "失う",
-    "ko": "잃다",
-    "hi": "खोना",
-    "ar": "يفقد",
-    "ru": "терять",
-    "tr": "kaybetmek"
+    "fr": "rater",
+    "de": "verpassen",
+    "id": "ketinggalan",
+    "th": "พลาด",
+    "zh": "错过",
+    "ja": "逃す",
+    "ko": "놓치다",
+    "hi": "चूकना",
+    "ar": "يفوّت",
+    "ru": "пропускать",
+    "tr": "kaçırmak"
    },
    "ex": {
     "pt": "Eu perdi o ônibus.",
@@ -2286,6 +2343,7 @@
    },
    "exForm": "perdi",
    "rank": 548,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2302,7 +2360,7 @@
   {
    "word": "próximo",
    "pos": "adj",
-   "ipa": "ˈpɾɔʃimu",
+   "ipa": "ˈpɾɔsimu",
    "gl": {
     "vi": "tiếp theo",
     "en": "next, nearby",
@@ -2326,6 +2384,7 @@
    },
    "exForm": "próxima",
    "rank": 556,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2365,6 +2424,7 @@
     "en": "She likes to look at the sky."
    },
    "rank": 565,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2404,6 +2464,7 @@
     "en": "He went crazy with joy."
    },
    "rank": 581,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2443,6 +2504,7 @@
     "en": "This book is very expensive."
    },
    "rank": 586,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2459,7 +2521,7 @@
   {
    "word": "mostrar",
    "pos": "v",
-   "ipa": "moʃˈtaʁ",
+   "ipa": "mosˈtɾaʁ",
    "gl": {
     "vi": "cho thấy",
     "en": "to show",
@@ -2482,6 +2544,7 @@
     "en": "Can you show me the way?"
    },
    "rank": 594,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2505,7 +2568,7 @@
     "es": "detrás",
     "pt": "trás",
     "fr": "derrière",
-    "de": "hinter",
+    "de": "zurück",
     "id": "di belakang",
     "th": "ด้านหลัง",
     "zh": "在后面",
@@ -2514,13 +2577,14 @@
     "hi": "पीछे",
     "ar": "خلف",
     "ru": "сзади",
-    "tr": "arkasında"
+    "tr": "geride"
    },
    "ex": {
     "pt": "Ele ficou para trás.",
     "en": "He fell behind."
    },
    "rank": 561,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2539,21 +2603,21 @@
   {
    "word": "continuar",
    "pos": "v",
-   "ipa": "kõtinwaʁ",
+   "ipa": "kõtʃinuˈaʁ",
    "gl": {
     "vi": "tiếp tục",
-    "en": "continue",
+    "en": "to continue",
     "es": "continuar",
     "pt": "continuar",
     "fr": "continuer",
     "de": "fortsetzen",
-    "id": "lanjutkan",
+    "id": "melanjutkan",
     "th": "ต่อ",
     "zh": "继续",
     "ja": "続ける",
     "ko": "계속하다",
     "hi": "जारी रखना",
-    "ar": "استمر",
+    "ar": "يستمر",
     "ru": "продолжать",
     "tr": "devam etmek"
    },
@@ -2562,6 +2626,7 @@
     "en": "He will continue studying."
    },
    "rank": 602,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2601,6 +2666,7 @@
     "en": "He said goodbye and left."
    },
    "rank": 611,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2640,6 +2706,7 @@
     "en": "This is the last book."
    },
    "rank": 628,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2679,6 +2746,7 @@
     "en": "He arrived after the meeting."
    },
    "rank": 636,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2718,6 +2786,7 @@
     "en": "The children like to play in the park."
    },
    "rank": 644,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2757,6 +2826,7 @@
     "en": "It is a real problem."
    },
    "rank": 652,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2797,6 +2867,7 @@
     "en": "He is tall."
    },
    "rank": 692,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2836,6 +2907,7 @@
     "en": "The car is safe."
    },
    "rank": 697,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2876,6 +2948,7 @@
     "en": "I think about the future."
    },
    "rank": 701,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2905,8 +2978,8 @@
     "zh": "请求",
     "ja": "頼む",
     "ko": "부탁하다",
-    "hi": "पूछना",
-    "ar": "طلب",
+    "hi": "माँगना",
+    "ar": "يطلب",
     "ru": "просить",
     "tr": "istemek"
    },
@@ -2915,6 +2988,7 @@
     "en": "He will ask for help."
    },
    "rank": 733,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2931,7 +3005,7 @@
   {
    "word": "conseguir",
    "pos": "v",
-   "ipa": "kõseˈɡeʁ",
+   "ipa": "kõseˈɡiʁ",
    "gl": {
     "vi": "đạt được",
     "en": "to manage",
@@ -2954,6 +3028,7 @@
     "en": "He will manage to get the job."
    },
    "rank": 725,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2971,7 +3046,7 @@
   {
    "word": "dez",
    "pos": "num",
-   "ipa": "deʃ",
+   "ipa": "dɛs",
    "gl": {
     "vi": "mười",
     "en": "ten",
@@ -2994,6 +3069,7 @@
     "en": "Today is June tenth."
    },
    "rank": 761,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3034,6 +3110,7 @@
    },
    "exForm": "uso",
    "rank": 769,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3074,6 +3151,7 @@
    },
    "exForm": "tenta",
    "rank": 773,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3115,6 +3193,7 @@
     "en": "Christmas is in December."
    },
    "rank": 781,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3134,14 +3213,14 @@
    "pos": "v",
    "ipa": "aˈʃaʁ",
    "gl": {
-    "vi": "tìm",
+    "vi": "tìm thấy",
     "en": "to find",
     "es": "encontrar",
     "pt": "achar",
     "fr": "trouver",
     "de": "finden",
     "id": "menemukan",
-    "th": "หา",
+    "th": "หาเจอ",
     "zh": "找到",
     "ja": "見つける",
     "ko": "찾다",
@@ -3156,6 +3235,7 @@
    },
    "exForm": "achei",
    "rank": 749,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3187,7 +3267,7 @@
     "ja": "終える",
     "ko": "끝내다",
     "hi": "समाप्त करना",
-    "ar": "ينتهي",
+    "ar": "ينهي",
     "ru": "заканчивать",
     "tr": "bitirmek"
    },
@@ -3196,6 +3276,7 @@
     "en": "I will finish the work."
    },
    "rank": 801,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3235,6 +3316,7 @@
     "en": "The cat is dead."
    },
    "rank": 843,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3274,6 +3356,7 @@
     "en": "I can explain the problem."
    },
    "rank": 867,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3314,6 +3397,7 @@
     "en": "The movie is interesting."
    },
    "rank": 895,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3353,6 +3437,7 @@
     "en": "He arrived late, huh?"
    },
    "rank": 919,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3369,7 +3454,7 @@
   {
    "word": "breve",
    "pos": "adj",
-   "ipa": "ˈbɾevi",
+   "ipa": "ˈbɾɛvi",
    "gl": {
     "vi": "ngắn",
     "en": "brief",
@@ -3392,6 +3477,7 @@
     "en": "It was a brief speech."
    },
    "rank": 935,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3408,29 +3494,30 @@
   {
    "word": "naquele",
    "pos": "pron",
-   "ipa": "naˈkelɨ",
+   "ipa": "naˈkeli",
    "gl": {
     "vi": "đó (đại từ)",
     "en": "that (masc)",
     "es": "ese",
     "pt": "naquele",
-    "fr": "celui‑là",
-    "de": "jenes",
+    "fr": "ce",
+    "de": "jener",
     "id": "itu",
     "th": "นั้น",
     "zh": "那个",
-    "ja": "あれ",
-    "ko": "그것",
+    "ja": "その",
+    "ko": "그",
     "hi": "वह",
     "ar": "ذلك",
     "ru": "тот",
-    "tr": "şu"
+    "tr": "o"
    },
    "ex": {
     "pt": "Ele chegou naquele momento.",
     "en": "He arrived at that moment."
    },
    "rank": 959,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3471,6 +3558,7 @@
     "en": "He passed through the door."
    },
    "rank": 927,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3503,7 +3591,7 @@
     "ja": "送る",
     "ko": "보내다",
     "hi": "भेजना",
-    "ar": "إرسال",
+    "ar": "يرسل",
     "ru": "отправлять",
     "tr": "göndermek"
    },
@@ -3512,6 +3600,7 @@
     "en": "I will send a letter."
    },
    "rank": 967,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3542,7 +3631,7 @@
     "ja": "落ちる",
     "ko": "떨어지다",
     "hi": "गिरना",
-    "ar": "سقوط",
+    "ar": "يسقط",
     "ru": "падать",
     "tr": "düşmek"
    },
@@ -3551,6 +3640,7 @@
     "en": "He might fall down the stairs."
    },
    "rank": 971,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3581,7 +3671,7 @@
     "ja": "聞く",
     "ko": "듣다",
     "hi": "सुनना",
-    "ar": "سماع",
+    "ar": "يسمع",
     "ru": "слышать",
     "tr": "duymak"
    },
@@ -3590,6 +3680,7 @@
     "en": "I like to hear music."
    },
    "rank": 979,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3629,6 +3720,7 @@
     "en": "He only eats fruit."
    },
    "rank": 999,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3652,22 +3744,23 @@
     "es": "dicho",
     "pt": "dito",
     "fr": "dit",
-    "de": "gesagt",
-    "id": "dikat",
-    "th": "กล่าวว่า",
+    "de": "besagt",
+    "id": "tersebut",
+    "th": "ดังกล่าว",
     "zh": "所说的",
-    "ja": "言われた",
+    "ja": "前述の",
     "ko": "말한",
-    "hi": "कहा गया",
-    "ar": "قيل",
-    "ru": "сказанный",
-    "tr": "söylenmiş"
+    "hi": "उक्त",
+    "ar": "المذكور",
+    "ru": "указанный",
+    "tr": "söz konusu"
    },
    "ex": {
     "pt": "No dito documento, está claro o objetivo.",
     "en": "In the said document, the objective is clear."
    },
    "rank": 1011,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3708,6 +3801,7 @@
     "en": "He wants to seem calm."
    },
    "rank": 1003,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3725,7 +3819,7 @@
   {
    "word": "maldito",
    "pos": "adj",
-   "ipa": "maɫˈditu",
+   "ipa": "mawˈdʒitu",
    "gl": {
     "vi": "đáng nguyền rủa",
     "en": "damned",
@@ -3734,8 +3828,8 @@
     "fr": "maudit",
     "de": "verflucht",
     "id": "terkutuk",
-    "th": "สาปแช่ง",
-    "zh": "该死的",
+    "th": "ต้องคำสาป",
+    "zh": "受诅咒的",
     "ja": "呪われた",
     "ko": "저주받은",
     "hi": "शापित",
@@ -3748,6 +3842,7 @@
     "en": "This place is cursed."
    },
    "rank": 1023,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3787,6 +3882,7 @@
     "en": "He has a long road."
    },
    "rank": 1035,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3811,15 +3907,15 @@
     "es": "conocer",
     "pt": "conhecer",
     "fr": "connaître",
-    "de": "kennen",
-    "id": "mengetahui",
+    "de": "kennenlernen",
+    "id": "mengenal",
     "th": "รู้จัก",
     "zh": "认识",
-    "ja": "知る",
-    "ko": "알다",
+    "ja": "知り合う",
+    "ko": "알게 되다",
     "hi": "जानना",
-    "ar": "يعرف",
-    "ru": "знать",
+    "ar": "يتعرف على",
+    "ru": "познакомиться",
     "tr": "tanımak"
    },
    "ex": {
@@ -3827,6 +3923,7 @@
     "en": "I want to meet you."
    },
    "rank": 1044,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3845,27 +3942,28 @@
    "pos": "v",
    "ipa": "baˈteʁ",
    "gl": {
-    "vi": "đánh",
-    "en": "to beat, to hit",
+    "vi": "gõ",
+    "en": "to knock",
     "es": "golpear",
     "pt": "bater",
     "fr": "frapper",
-    "de": "schlagen",
-    "id": "memukul",
-    "th": "ตี",
-    "zh": "打",
+    "de": "klopfen",
+    "id": "mengetuk",
+    "th": "เคาะ",
+    "zh": "敲",
     "ja": "叩く",
     "ko": "두드리다",
-    "hi": "मारना",
-    "ar": "يضرب",
-    "ru": "бить",
-    "tr": "vurmak"
+    "hi": "खटखटाना",
+    "ar": "يطرق",
+    "ru": "стучать",
+    "tr": "çalmak"
    },
    "ex": {
     "pt": "Ele vai bater na porta.",
     "en": "He will knock on the door."
    },
    "rank": 1048,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3905,6 +4003,7 @@
     "en": "He will prove his innocence."
    },
    "rank": 1056,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3944,6 +4043,7 @@
     "en": "He will flee from the police."
    },
    "rank": 1019,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3984,6 +4084,7 @@
     "en": "What is your name?"
    },
    "rank": 1084,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4014,7 +4115,7 @@
     "ja": "解決する",
     "ko": "해결하다",
     "hi": "समाधान करना",
-    "ar": "حلّ",
+    "ar": "يحلّ",
     "ru": "решать",
     "tr": "çözmek"
    },
@@ -4023,6 +4124,7 @@
     "en": "I need to solve the problem."
    },
    "rank": 1088,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4063,6 +4165,7 @@
    },
    "exForm": "creio",
    "rank": 1092,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4086,7 +4189,7 @@
     "es": "sentarse",
     "pt": "sentar",
     "fr": "s'asseoir",
-    "de": "sitzen",
+    "de": "sich setzen",
     "id": "duduk",
     "th": "นั่ง",
     "zh": "坐",
@@ -4094,7 +4197,7 @@
     "ko": "앉다",
     "hi": "बैठना",
     "ar": "يجلس",
-    "ru": "сидеть",
+    "ru": "садиться",
     "tr": "oturmak"
    },
    "ex": {
@@ -4103,6 +4206,7 @@
    },
    "exForm": "sente-se",
    "rank": 1096,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4142,6 +4246,7 @@
     "en": "It is necessary to study."
    },
    "rank": 1160,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4182,6 +4287,7 @@
     "en": "I like to dance."
    },
    "rank": 1164,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4222,6 +4328,7 @@
     "en": "I will call the doctor."
    },
    "rank": 1176,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4262,6 +4369,7 @@
     "en": "I will receive the letter tomorrow."
    },
    "rank": 1188,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4293,7 +4401,7 @@
     "ja": "出産する",
     "ko": "출산하다",
     "hi": "जन्म देना",
-    "ar": "يضع",
+    "ar": "تلد",
     "ru": "родить",
     "tr": "doğurmak"
    },
@@ -4302,6 +4410,7 @@
     "en": "The cow will give birth tomorrow."
    },
    "rank": 1192,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4343,6 +4452,7 @@
    },
    "exForm": "tornar‑se",
    "rank": 1204,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4361,27 +4471,28 @@
    "pos": "v",
    "ipa": "pɾeokuˈpaʁ",
    "gl": {
-    "vi": "lo lắng",
+    "vi": "làm lo lắng",
     "en": "to worry",
-    "es": "preocuparse",
+    "es": "preocupar",
     "pt": "preocupar",
-    "fr": "s'inquiéter",
-    "de": "sich sorgen",
-    "id": "khawatir",
-    "th": "กังวล",
-    "zh": "担心",
-    "ja": "心配する",
-    "ko": "걱정하다",
-    "hi": "चिंता करना",
-    "ar": "قلق",
+    "fr": "inquiéter",
+    "de": "beunruhigen",
+    "id": "membuat khawatir",
+    "th": "ทำให้กังวล",
+    "zh": "使担心",
+    "ja": "心配させる",
+    "ko": "걱정시키다",
+    "hi": "चिंतित करना",
+    "ar": "يُقلق",
     "ru": "беспокоить",
-    "tr": "endişelenmek"
+    "tr": "endişelendirmek"
    },
    "ex": {
     "pt": "Não quero preocupar você.",
     "en": "I don't want to worry you."
    },
    "rank": 1208,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4412,7 +4523,7 @@
     "ja": "撃つ",
     "ko": "쏘다",
     "hi": "गोली चलाना",
-    "ar": "أطلق النار",
+    "ar": "يطلق النار",
     "ru": "стрелять",
     "tr": "ateş etmek"
    },
@@ -4421,6 +4532,7 @@
     "en": "He will shoot at the target."
    },
    "rank": 1212,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4437,7 +4549,7 @@
   {
    "word": "exceto",
    "pos": "prep",
-   "ipa": "eˈsetʃu",
+   "ipa": "eˈsɛtu",
    "gl": {
     "vi": "ngoại trừ",
     "en": "except",
@@ -4460,6 +4572,7 @@
     "en": "Everyone came except Maria."
    },
    "rank": 1220,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4499,6 +4612,7 @@
     "en": "I am tired after the run."
    },
    "rank": 1317,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4519,25 +4633,26 @@
    "gl": {
     "vi": "cảnh sát kiểm soát",
     "en": "to police",
-    "es": "policiar",
+    "es": "vigilar",
     "pt": "policiar",
-    "fr": "policier",
-    "de": "polizieren",
+    "fr": "surveiller",
+    "de": "überwachen",
     "id": "menjaga keamanan",
-    "th": "ควบคุมโดยตำรวจ",
-    "zh": "警察执勤",
+    "th": "ตรวจตรา",
+    "zh": "维持治安",
     "ja": "警備する",
     "ko": "경찰이 감시하다",
-    "hi": "पुलिस करना",
-    "ar": "يُشرّط",
+    "hi": "निगरानी करना",
+    "ar": "يراقب",
     "ru": "патрулировать",
-    "tr": "polisleştirmek"
+    "tr": "denetlemek"
    },
    "ex": {
     "pt": "A polícia vai policiar o trânsito durante o desfile.",
     "en": "The police will police the traffic during the parade."
    },
    "rank": 1281,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4558,11 +4673,11 @@
    "ipa": "aˈveʁ",
    "gl": {
     "vi": "có, tồn tại",
-    "en": "to exist",
+    "en": "to be (there is)",
     "es": "existir",
     "pt": "haver",
     "fr": "exister",
-    "de": "gibt es",
+    "de": "es gibt",
     "id": "ada",
     "th": "มี",
     "zh": "有",
@@ -4578,6 +4693,7 @@
     "en": "It is necessary that there are many trees in the park."
    },
    "rank": 1293,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4595,7 +4711,7 @@
   {
    "word": "infelizmente",
    "pos": "adv",
-   "ipa": "ĩfeʁmẽˈtʃi",
+   "ipa": "ĩfelizˈmẽtʃi",
    "gl": {
     "vi": "đáng tiếc",
     "en": "unfortunately",
@@ -4618,6 +4734,7 @@
     "en": "Unfortunately, I can't go."
    },
    "rank": 1391,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4657,6 +4774,7 @@
     "en": "He tends to lie."
    },
    "rank": 1415,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4696,6 +4814,7 @@
     "en": "I like to run."
    },
    "rank": 1423,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4735,6 +4854,7 @@
     "en": "It’s good to love music."
    },
    "rank": 1435,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4776,6 +4896,7 @@
     "en": "He is very tired."
    },
    "rank": 1439,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4792,7 +4913,7 @@
   {
    "word": "ridículo",
    "pos": "adj",
-   "ipa": "ʁiˈdikulo",
+   "ipa": "ʁiˈdʒikulu",
    "gl": {
     "vi": "vô lý",
     "en": "ridiculous",
@@ -4815,6 +4936,7 @@
     "en": "It's ridiculous to cry about that."
    },
    "rank": 1459,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4854,6 +4976,7 @@
     "en": "I will finish the work."
    },
    "rank": 1463,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4893,6 +5016,7 @@
     "en": "I need to write a letter."
    },
    "rank": 1471,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4909,7 +5033,7 @@
   {
    "word": "inocente",
    "pos": "adj",
-   "ipa": "inoˈsentʃi",
+   "ipa": "inoˈsẽtʃi",
    "gl": {
     "vi": "vô tội",
     "en": "innocent",
@@ -4932,6 +5056,7 @@
     "en": "He looks innocent."
    },
    "rank": 1467,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4972,6 +5097,7 @@
     "en": "He arrived, obviously, late."
    },
    "rank": 1491,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4991,7 +5117,7 @@
    "ipa": "viˈɾaʁ",
    "gl": {
     "vi": "quay, trở thành",
-    "en": "to turn, become",
+    "en": "to turn, to become",
     "es": "volverse, girar",
     "pt": "virar",
     "fr": "devenir, tourner",
@@ -5011,6 +5137,7 @@
     "en": "He will become a doctor."
    },
    "rank": 1528,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5030,7 +5157,7 @@
    "ipa": "adoˈɾaʁ",
    "gl": {
     "vi": "yêu, mê",
-    "en": "to love, adore",
+    "en": "to love, to adore",
     "es": "amar, adorar",
     "pt": "adorar",
     "fr": "adorer",
@@ -5050,6 +5177,7 @@
     "en": "It's easy to adore chocolate."
    },
    "rank": 1487,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5070,7 +5198,7 @@
    "ipa": "mɐ̃ˈteʁ",
    "gl": {
     "vi": "giữ",
-    "en": "to keep, maintain",
+    "en": "to keep, to maintain",
     "es": "mantener",
     "pt": "manter",
     "fr": "maintenir",
@@ -5090,6 +5218,7 @@
     "en": "It is important to keep calm."
    },
    "rank": 1500,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5131,6 +5260,7 @@
    },
    "exForm": "agradeço",
    "rank": 1516,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5171,6 +5301,7 @@
     "en": "He is an internationally known artist."
    },
    "rank": 1584,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5189,7 +5320,7 @@
    "pos": "v",
    "ipa": "levɐ̃ˈtaʁ",
    "gl": {
-    "en": "get up",
+    "en": "to get up",
     "es": "levantarse",
     "pt": "levantar",
     "fr": "se lever",
@@ -5210,6 +5341,7 @@
     "en": "I need to get up at seven o'clock."
    },
    "rank": 1624,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5240,7 +5372,7 @@
     "ja": "うーん",
     "ko": "음",
     "hi": "हूँ",
-    "ar": "هم",
+    "ar": "همم",
     "ru": "хм",
     "tr": "hım",
     "id": "hmm"
@@ -5250,6 +5382,7 @@
     "en": "Hmm, I don't know."
    },
    "rank": 1644,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5269,7 +5402,7 @@
    "pos": "v",
    "ipa": "depẽˈdeʁ",
    "gl": {
-    "en": "depend",
+    "en": "to depend",
     "es": "depender",
     "pt": "depender",
     "fr": "dépendre",
@@ -5290,6 +5423,7 @@
     "en": "Everything can depend on you."
    },
    "rank": 1652,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5309,7 +5443,7 @@
    "pos": "v",
    "ipa": "feˈʃaʁ",
    "gl": {
-    "en": "close",
+    "en": "to close",
     "es": "cerrar",
     "pt": "fechar",
     "fr": "fermer",
@@ -5330,6 +5464,7 @@
     "en": "I will close the window."
    },
    "rank": 1660,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5371,6 +5506,7 @@
     "en": "I like to rest after work."
    },
    "rank": 1684,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5411,6 +5547,7 @@
     "en": "She wants to obtain the diploma."
    },
    "rank": 1708,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5428,7 +5565,7 @@
   {
    "word": "salvo",
    "pos": "adj",
-   "ipa": "ˈsalvo",
+   "ipa": "ˈsawvu",
    "gl": {
     "vi": "trừ",
     "en": "except",
@@ -5451,6 +5588,7 @@
     "en": "Everyone was invited, except John."
    },
    "rank": 1728,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5468,7 +5606,7 @@
   {
    "word": "aberto",
    "pos": "adj",
-   "ipa": "aˈbeʁtu",
+   "ipa": "aˈbɛʁtu",
    "gl": {
     "vi": "mở",
     "en": "open",
@@ -5479,8 +5617,8 @@
     "id": "terbuka",
     "th": "เปิด",
     "zh": "开",
-    "ja": "開く",
-    "ko": "열다",
+    "ja": "開いている",
+    "ko": "열린",
     "hi": "खुला",
     "ar": "مفتوح",
     "ru": "открытый",
@@ -5492,6 +5630,7 @@
    },
    "exForm": "aberta",
    "rank": 1732,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5522,7 +5661,7 @@
     "ja": "発見する",
     "ko": "발견하다",
     "hi": "खोज करना",
-    "ar": "اكتشاف",
+    "ar": "يكتشف",
     "ru": "обнаружить",
     "tr": "keşfetmek"
    },
@@ -5531,6 +5670,7 @@
     "en": "I want to discover the secret."
    },
    "rank": 1752,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5561,7 +5701,7 @@
     "ja": "飛ぶ",
     "ko": "날다",
     "hi": "उड़ना",
-    "ar": "طيران",
+    "ar": "يطير",
     "ru": "летать",
     "tr": "uçmak"
    },
@@ -5570,6 +5710,7 @@
     "en": "Birds can fly."
    },
    "rank": 1760,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5599,7 +5740,7 @@
     "th": "ในที่สุด",
     "zh": "终于",
     "ja": "ついに",
-    "ko": "마침",
+    "ko": "마침내",
     "hi": "आख़िरकार",
     "ar": "أخيرًا",
     "ru": "наконец",
@@ -5610,6 +5751,7 @@
     "en": "Finally, we arrived home."
    },
    "rank": 1813,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5626,7 +5768,7 @@
   {
    "word": "antigo",
    "pos": "adj",
-   "ipa": "ɐ̃ˈtʒigu",
+   "ipa": "ɐ̃ˈtʃiɡu",
    "gl": {
     "vi": "cũ",
     "en": "old",
@@ -5649,6 +5791,7 @@
     "en": "He lives in an old building."
    },
    "rank": 1776,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5680,7 +5823,7 @@
     "ja": "数える",
     "ko": "세다",
     "hi": "गिनना",
-    "ar": "عدّ",
+    "ar": "يعدّ",
     "ru": "считать",
     "tr": "saymak"
    },
@@ -5689,6 +5832,7 @@
     "en": "I need to count to ten."
    },
    "rank": 1789,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5729,6 +5873,7 @@
     "en": "This product is natural."
    },
    "rank": 1809,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5769,6 +5914,7 @@
     "en": "I need to trust you."
    },
    "rank": 1817,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5809,6 +5955,7 @@
     "en": "I will call my mother."
    },
    "rank": 1829,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5833,14 +5980,14 @@
     "es": "escrito",
     "pt": "escrito",
     "fr": "écrit",
-    "de": "Schrift",
+    "de": "Schriftstück",
     "id": "tulisan",
-    "th": "การเขียน",
-    "zh": "写作",
+    "th": "ข้อเขียน",
+    "zh": "文稿",
     "ja": "書き物",
     "ko": "글",
-    "hi": "लेखन",
-    "ar": "كتابة",
+    "hi": "लेख",
+    "ar": "نص مكتوب",
     "ru": "письмо",
     "tr": "yazı"
    },
@@ -5849,6 +5996,7 @@
     "en": "The writing is on the table."
    },
    "rank": 1845,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5889,6 +6037,7 @@
     "en": "They will get married next month."
    },
    "rank": 1849,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5918,7 +6067,7 @@
     "zh": "找到",
     "ja": "見つける",
     "ko": "찾다",
-    "hi": "खोजना",
+    "hi": "पाना",
     "ar": "يجد",
     "ru": "найти",
     "tr": "bulmak"
@@ -5928,6 +6077,7 @@
     "en": "I need to find my keys."
    },
    "rank": 1857,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5950,11 +6100,11 @@
     "en": "by any chance",
     "es": "por casualidad",
     "pt": "acaso",
-    "fr": "au hasard",
+    "fr": "par hasard",
     "de": "zufällig",
     "id": "secara kebetulan",
     "th": "โดยบังเอิญ",
-    "zh": "偶然",
+    "zh": "碰巧",
     "ja": "たまたま",
     "ko": "우연히",
     "hi": "संयोग से",
@@ -5967,6 +6117,7 @@
     "en": "Do you, by any chance, have a pencil?"
    },
    "rank": 1873,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5992,12 +6143,12 @@
     "fr": "intéresser",
     "de": "interessieren",
     "id": "menarik",
-    "th": "สนใจ",
-    "zh": "感兴趣",
-    "ja": "興味がある",
+    "th": "ทำให้สนใจ",
+    "zh": "使感兴趣",
+    "ja": "興味を持たせる",
     "ko": "관심을 끌다",
-    "hi": "रुचि होना",
-    "ar": "يهم",
+    "hi": "रुचि जगाना",
+    "ar": "يثير اهتمام",
     "ru": "интересовать",
     "tr": "ilgilendirmek"
    },
@@ -6006,6 +6157,7 @@
     "en": "It is important to interest young people in science."
    },
    "rank": 1853,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6025,7 +6177,7 @@
    "pos": "v",
    "ipa": "seˈgiʁ",
    "gl": {
-    "vi": "theo dõi",
+    "vi": "đi theo",
     "en": "to follow",
     "es": "seguir",
     "pt": "seguir",
@@ -6034,7 +6186,7 @@
     "id": "mengikuti",
     "th": "ตาม",
     "zh": "跟随",
-    "ja": "従う",
+    "ja": "たどる",
     "ko": "따르다",
     "hi": "अनुसरण करना",
     "ar": "يتبع",
@@ -6046,6 +6198,7 @@
     "en": "I will follow the road."
    },
    "rank": 1893,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6085,6 +6238,7 @@
     "en": "He is a holy man."
    },
    "rank": 1902,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6104,18 +6258,18 @@
    "ipa": "koloˈkaʁ",
    "gl": {
     "vi": "đặt",
-    "en": "to put, place",
+    "en": "to put, to place",
     "es": "colocar",
     "pt": "colocar",
     "fr": "placer",
-    "de": "setzen",
+    "de": "legen",
     "id": "menaruh",
     "th": "วาง",
     "zh": "放置",
     "ja": "置く",
     "ko": "놓다",
     "hi": "रखना",
-    "ar": "وضع",
+    "ar": "يضع",
     "ru": "помещать",
     "tr": "koymak"
    },
@@ -6124,6 +6278,7 @@
     "en": "I will put the book on the table."
    },
    "rank": 1914,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6143,7 +6298,7 @@
    "ipa": "paˈgaʁ",
    "gl": {
     "vi": "trả tiền",
-    "en": "pay",
+    "en": "to pay",
     "es": "pagar",
     "pt": "pagar",
     "fr": "payer",
@@ -6154,7 +6309,7 @@
     "ja": "支払う",
     "ko": "지불하다",
     "hi": "भुगतान करना",
-    "ar": "دفع",
+    "ar": "يدفع",
     "ru": "платить",
     "tr": "ödemek"
    },
@@ -6164,6 +6319,7 @@
    },
    "exForm": "paga",
    "rank": 1926,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6191,7 +6347,7 @@
     "id": "bangga",
     "th": "ภูมิใจ",
     "zh": "自豪",
-    "ja": "誇り高い",
+    "ja": "誇らしい",
     "ko": "자랑스러운",
     "hi": "गर्वित",
     "ar": "فخور",
@@ -6203,6 +6359,7 @@
     "en": "He is proud of his son."
    },
    "rank": 1930,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6222,7 +6379,7 @@
    "ipa": "toˈkaʁ",
    "gl": {
     "vi": "chơi",
-    "en": "play",
+    "en": "to play",
     "es": "tocar",
     "pt": "tocar",
     "fr": "jouer",
@@ -6243,6 +6400,7 @@
    },
    "exForm": "toca",
    "rank": 1962,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6262,7 +6420,7 @@
    "ipa": "ʁiʁ",
    "gl": {
     "vi": "cười",
-    "en": "laugh",
+    "en": "to laugh",
     "es": "reír",
     "pt": "rir",
     "fr": "rire",
@@ -6273,7 +6431,7 @@
     "ja": "笑う",
     "ko": "웃다",
     "hi": "हँसना",
-    "ar": "ضحك",
+    "ar": "يضحك",
     "ru": "смеяться",
     "tr": "gülmek"
    },
@@ -6282,6 +6440,7 @@
     "en": "She likes to laugh."
    },
    "rank": 1938,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6322,6 +6481,7 @@
     "en": "He is in love."
    },
    "rank": 1942,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6362,6 +6522,7 @@
     "en": "The delay was due to the rain."
    },
    "rank": 1954,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6379,7 +6540,7 @@
   {
    "word": "inútil",
    "pos": "adj",
-   "ipa": "iˈnutʃiɫ",
+   "ipa": "iˈnutʃiw",
    "gl": {
     "vi": "vô ích",
     "en": "useless",
@@ -6390,7 +6551,7 @@
     "id": "tidak berguna",
     "th": "ไม่มีประโยชน์",
     "zh": "无用",
-    "ja": "無駄",
+    "ja": "役に立たない",
     "ko": "쓸모없는",
     "hi": "बेकार",
     "ar": "عديم الفائدة",
@@ -6402,6 +6563,7 @@
     "en": "This umbrella is useless in the rain."
    },
    "rank": 1978,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6418,7 +6580,7 @@
   {
    "word": "vosso",
    "pos": "det",
-   "ipa": "ˈvosi",
+   "ipa": "ˈvɔsu",
    "gl": {
     "vi": "của các bạn",
     "en": "your (plural)",
@@ -6441,6 +6603,7 @@
     "en": "This book is yours."
    },
    "rank": 2006,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6457,7 +6620,7 @@
   {
    "word": "explodir",
    "pos": "v",
-   "ipa": "eʃploˈdiʁ",
+   "ipa": "esploˈdʒiʁ",
    "gl": {
     "vi": "nổ",
     "en": "to explode",
@@ -6480,6 +6643,7 @@
     "en": "The bomb will explode."
    },
    "rank": 2026,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6496,7 +6660,7 @@
   {
    "word": "forte",
    "pos": "adj",
-   "ipa": "ˈfoʁtʃi",
+   "ipa": "ˈfɔʁtʃi",
    "gl": {
     "vi": "mạnh",
     "en": "strong",
@@ -6519,6 +6683,7 @@
     "en": "He is strong."
    },
    "rank": 2030,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6558,6 +6723,7 @@
     "en": "I have been studying a lot lately."
    },
    "rank": 2038,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6597,6 +6763,7 @@
     "en": "I am prepared for the exam."
    },
    "rank": 2042,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

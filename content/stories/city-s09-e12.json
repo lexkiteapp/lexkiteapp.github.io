@@ -1,0 +1,563 @@
+{
+ "id": "city-s09-e12",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 12,
+ "level": "B1",
+ "title": "The Way Home",
+ "summary": "The route is shared, the island says goodbye, and the friends return home by ferry.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-f6d9c96f",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Victor": "carlos",
+  "Iris": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Guide for Others",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Our guide needs a clear route to the pier.",
+     "img": "c1-p01-eb81190d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can share our guide at the entrance.",
+     "img": "c1-p02-31bc7b7a",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can we explain the route with pictures?",
+     "img": "c1-p03-de61df3a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, pictures help people build confidence.",
+     "img": "c1-p04-717da5d5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Although we made a mistake, we learned something useful.",
+     "img": "c1-p05-fcd8c863",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My mistake deserves its own picture.",
+     "img": "c1-p06-7973a925",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your progress matters more than that mistake.",
+     "img": "c1-p07-2e21d2d9",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Then let's share what we learned together.",
+     "img": "c1-p08-00b8eaec",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I promise to keep a copy of our guide.",
+     "img": "c1-p09-490f9d4a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should return these spare tiles to Victor.",
+     "img": "c1-p10-b92624f9",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Thank you for helping future visitors.",
+     "img": "c1-p11-8968f7ec",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Your journey has helped us improve the trail.",
+     "img": "c1-p12-e7540670",
+     "h": 810
+    }
+   ],
+   "words": [
+    "guide",
+    "route",
+    "share",
+    "explain",
+    "confidence",
+    "mistake",
+    "progress",
+    "together",
+    "promise",
+    "return",
+    "journey"
+   ],
+   "quiz": [
+    {
+     "q": "What does the guide use?",
+     "options": [
+      "Pictures",
+      "Passwords",
+      "Coins"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Pictures\"."
+    },
+    {
+     "q": "What does James photograph?",
+     "options": [
+      "A ferry",
+      "The guide",
+      "A lantern"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The guide\"."
+    },
+    {
+     "q": "Who receives the spare tiles?",
+     "options": [
+      "Leo",
+      "Nora",
+      "Victor"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"We should return these spare tiles to Victor.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What is on Leo’s tile?"
+   },
+   "say": {
+    "q": "Describe learning from a mistake.",
+    "a": [
+     "Although we made a mistake, we learned something useful."
+    ]
+   }
+  },
+  {
+   "title": "Back to the Pier",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "We should follow the lower route to the ferry.",
+     "img": "c2-p01-4f06c097",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "If you follow the ramp, you can avoid slippery steps.",
+     "img": "c2-p02-d2bdbf99",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "This journey feels shorter on the way back.",
+     "img": "c2-p03-bbaed2f7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That is a sign of progress.",
+     "img": "c2-p04-a272348b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What I learned was how to ask for help.",
+     "img": "c2-p05-59da499b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My confidence grew when we worked together.",
+     "img": "c2-p06-e40c07bc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you explain where the ferry stops?",
+     "img": "c2-p07-11147244",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The ferry stops beside the wooden shelter.",
+     "img": "c2-p08-c1f53b46",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can share the route with other visitors.",
+     "img": "c2-p09-24aa1407",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I promise not to confuse the shelters again.",
+     "img": "c2-p10-f2a338a3",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Good, my shoes cannot survive another extra journey.",
+     "img": "c2-p11-d42078d6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's return the map at the entrance stand.",
+     "img": "c2-p12-e8144974",
+     "h": 810
+    }
+   ],
+   "words": [
+    "route",
+    "ferry",
+    "journey",
+    "progress",
+    "confidence",
+    "together",
+    "explain",
+    "share",
+    "promise",
+    "return"
+   ],
+   "quiz": [
+    {
+     "q": "Which route do they take?",
+     "options": [
+      "Wet stairs",
+      "Lower ramp",
+      "Upper ridge"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Lower ramp\"."
+    },
+    {
+     "q": "Where does the ferry stop?",
+     "options": [
+      "Tower",
+      "Garden",
+      "Wooden shelter"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"The ferry stops beside the wooden shelter.\""
+    },
+    {
+     "q": "What will Emma return?",
+     "options": [
+      "The map",
+      "A shoe",
+      "A lantern"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Let's return the map at the entrance stand.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is beside the ferry?"
+   },
+   "say": {
+    "q": "Give safe directions.",
+    "a": [
+     "If you follow the ramp, you can avoid slippery steps."
+    ]
+   }
+  },
+  {
+   "title": "One Last Exchange",
+   "sentences": [
+    {
+     "who": "Iris",
+     "text": "I came to collect the map for our next visitors.",
+     "img": "c3-p01-74288fc7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Here is the map and our guide.",
+     "img": "c3-p02-e3f615c1",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Could you explain the difference between these shelters?",
+     "img": "c3-p03-b42dba0a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "One is near the ramp; the other faces the sea.",
+     "img": "c3-p04-f4911560",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We made progress by checking what we meant.",
+     "img": "c3-p05-d18eaa30",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "That is how you build confidence in another language.",
+     "img": "c3-p06-c0b984bb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Next time, I will ask for clearer directions.",
+     "img": "c3-p07-9b0ff363",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "And I promise to confirm the meeting place.",
+     "img": "c3-p08-3c5a9888",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We can return together without getting lost.",
+     "img": "c3-p09-140652ff",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Take this leaf token to remember your journey.",
+     "img": "c3-p10-117ef377",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you. We will share this story.",
+     "img": "c3-p11-7393d64c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our ferry is ready now.",
+     "img": "c3-p12-a749b15f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "guide",
+    "explain",
+    "progress",
+    "confidence",
+    "promise",
+    "return",
+    "together",
+    "journey",
+    "share",
+    "ferry"
+   ],
+   "quiz": [
+    {
+     "q": "Who collects the map?",
+     "options": [
+      "Iris",
+      "Leo",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Iris\"."
+    },
+    {
+     "q": "What will James confirm?",
+     "options": [
+      "The weather",
+      "The meeting place",
+      "The price"
+     ],
+     "answer": 1,
+     "explain": "James says, \"And I promise to confirm the meeting place.\""
+    },
+    {
+     "q": "What does Iris give Emma?",
+     "options": [
+      "A cup",
+      "A compass",
+      "A leaf token"
+     ],
+     "answer": 2,
+     "explain": "Iris says, \"Take this leaf token to remember your journey.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What symbol is on the token?"
+   },
+   "say": {
+    "q": "Describe a future improvement.",
+    "a": [
+     "Next time, I will ask for clearer directions."
+    ]
+   }
+  },
+  {
+   "title": "Home Together",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We made this journey together.",
+     "img": "c4-p01-0cc1410e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "What I learned was that listening matters.",
+     "img": "c4-p02-90a2e30d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My confidence is higher than this ferry's roof.",
+     "img": "c4-p03-152ae6d8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Even a mistake can become a useful lesson.",
+     "img": "c4-p04-2bfd0bb6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should explain the trail to our friends.",
+     "img": "c4-p05-022b2e73",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can share our guide when we return.",
+     "img": "c4-p06-6a0e0c24",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Our progress came from helping each other.",
+     "img": "c4-p07-5c5a46d7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Next time, I will pack two sandwiches.",
+     "img": "c4-p08-bca9b8f9",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Make that three, please.",
+     "img": "c4-p09-32db1083",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That sounds like a very sensible promise.",
+     "img": "c4-p10-df0f9282",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look, we are almost home.",
+     "img": "c4-p11-63db01a6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Every new word can open another door.",
+     "img": "c4-p12-2119aed8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "journey",
+    "together",
+    "confidence",
+    "ferry",
+    "mistake",
+    "explain",
+    "guide",
+    "share",
+    "return",
+    "progress",
+    "promise"
+   ],
+   "quiz": [
+    {
+     "q": "What did James learn?",
+     "options": [
+      "Listening matters",
+      "Maps are useless",
+      "Never travel"
+     ],
+     "answer": 0,
+     "explain": "James says, \"What I learned was that listening matters.\""
+    },
+    {
+     "q": "How many sandwiches does Leo request?",
+     "options": [
+      "Two",
+      "Three",
+      "One"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Three\"."
+    },
+    {
+     "q": "Where are they arriving?",
+     "options": [
+      "Wind tower",
+      "Garden",
+      "Mainland pier"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Mainland pier\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is inside James’s bag?"
+   },
+   "say": {
+    "q": "Reflect on a lesson.",
+    "a": [
+     "What I learned was that listening matters."
+    ]
+   }
+  }
+ ]
+}

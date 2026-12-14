@@ -38,7 +38,7 @@ for (const [k, r] of ok) {
   const prev = img.items[k] || {}, f = r.f || {};
   // dự phòng Noto/Wikimedia: ảnh AI qua cổng THAY h (icon); ảnh Wikimedia ở trường photo giữ cho trang tra từ tới khi soát
   img.items[k] = { h: r.h, url: img.base + r.h + '.webp', alt: k.split('#')[0], sv: STYLE.v, fmt: ['webp', 'avif'], kind: 'scene', ...(r.alpha ? { bg: 'alpha' } : {}),
-    src: { tier: 'ai', lic: 'own', by: 'Lexkite' }, q: { score: +(+f.clip_ex || 0).toFixed(3), vision: f.ask_model || 'gc-vision', conf: f.ask_conf, tries: r.tries || r.att || 1 },
+    src: { tier: 'ai', lic: 'own', by: process.env.VIMG_SRC_BY || 'Lexkite' }, q: { score: +(+f.clip_ex || 0).toFixed(3), vision: f.ask_model || 'gc-vision', conf: f.ask_conf, tries: r.tries || r.att || 1 },
     ph: f.ph, at: now, b: BATCH, repo: pick(reg, `vimg/${r.h}.webp`).id, ...(prev.photo ? { photo: prev.photo } : {}) };
   n++;
 }

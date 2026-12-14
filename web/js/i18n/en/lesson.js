@@ -103,5 +103,7 @@ D.en = Object.assign(D.en || {}, {
   "Lên cấp!": "Level up!",
   "Mở khóa chặng mới": "NEW UNIT UNLOCKED",
   "Vốn từ của bạn đang tăng lên.": "Your English active vocabulary is climbing higher.",
+"Từ mới {a}/{b}": "New word {a} of {b}",
+"Nghe rồi nói theo": "Listen, then say it",
 });
 })(typeof self !== 'undefined' ? self : this);

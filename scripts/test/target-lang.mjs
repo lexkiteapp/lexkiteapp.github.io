@@ -538,5 +538,12 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   const base = readJSON('content/pipeline/target-quality-baseline.json');
   for (const t of Object.keys(base)) { const c = qualityOf(t); ok(['a', 'b', 'c', 'd', 'e'].every(k => c[k] <= base[t][k]), `${t}: chất lượng câu điền từ vượt sổ ratchet ${JSON.stringify(c)}`); } }
 
+// Q5: từ đã thay (thô tục/tên riêng) không được quay lại bộ lõi; tháng không có số nhiều
+{ const blocked = readJSON('content/pipeline/target-blocked.json'), months = { es: ['enero', 'febrero', 'junio', 'julio', 'octubre', 'noviembre'], fr: ['juin', 'octobre', 'novembre'] };
+  for (const tl of ['es', 'fr', 'pt']) { const words = Array.from({ length: 99 }, (_, i) => `content/target/${tl}/core-${String(i + 1).padStart(2, '0')}.json`).filter(f => fs.existsSync(f)).flatMap(f => readJSON(f).words);
+    const back = words.filter(w => blocked[tl].includes(w.word)).map(w => w.word); ok(words.length > 2000 && !back.length, `${tl}: từ bị chặn trong bộ lõi: ${back.join(', ')}`);
+    const mp = words.filter(w => (months[tl] || []).includes(w.word) && w.pos === 'n' && !w.unc).map(w => w.word); ok(!mp.length, `${tl}: tên tháng còn số nhiều: ${mp.join(', ')}`); }
+  const es = readJSON(seedPath('es')), n0 = structuredClone(es); n0.words.find(w => w.pos === 'n').unc = true; ok(validate(n0).some(e => /unc/.test(e)), 'unc kèm plural bị chặn'); }
+
 console.log(fails ? `✗ target-lang: ${fails}/${n} lỗi` : `✓ target-lang: ${n}/${n} đạt`);
 process.exit(fails ? 1 : 0);

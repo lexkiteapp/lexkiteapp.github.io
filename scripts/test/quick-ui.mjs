@@ -36,6 +36,7 @@ window.UI = { icon: (n, cls) => `<svg class="i${cls ? ' ' + cls : ''}" aria-hidd
   toast: () => {},
 };
 
+global.Chars = window.Chars = { name: w => (w === 'carlos' ? 'James' : 'Emma') };
 window.Kit = {
   svg: (m, s) => `<svg class="kit" data-mood="${m}" width="${s}"></svg>`,
 };

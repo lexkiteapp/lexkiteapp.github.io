@@ -50,7 +50,6 @@
    "を": "を só marca um objeto; não acrescenta o sentido de 'também'.",
    "に": "に marca um momento ou um lugar; não significa 'também'.",
    "で": "で marca um lugar ou um meio, não 'também'.",
-   "が": "が marca um sujeito e não acrescenta o sentido de 'também'.",
    "へ": "へ marca uma direção; não significa 'também'."
   }
  },
@@ -69,8 +68,7 @@
    "を": "を marca o objeto de um verbo de ação; o sujeito, ou o objeto de 好き, 上手 ou 怖い, leva が.",
    "に": "に marca um momento ou um destino, não o sujeito nem o objeto de um sentimento.",
    "で": "で marca o lugar ou o meio de uma ação, não o sujeito.",
-   "へ": "へ marca a direção de um movimento, não o sujeito.",
-   "と": "と significa 'e' ou 'com'; não pode marcar o sujeito."
+   "へ": "へ marca a direção de um movimento, não o sujeito."
   }
  },
  "wo-object": {
@@ -115,7 +113,6 @@
   "ow": {
    "を": "を marca o objeto do verbo; o lugar onde a ação acontece leva で.",
    "が": "が marca o sujeito; o lugar de uma ação é marcado com で.",
-   "は": "は transforma o lugar em tópico e perde o sentido de 'em'; aqui você precisa de で.",
    "へ": "へ marca a direção de um movimento; comer, brincar ou comprar acontece em um lugar, com で."
   }
  },
@@ -160,7 +157,8 @@
    "します": "します significa 'fazer'; não diz que algo está lá.",
    "います": "います é para pessoas e animais; coisas como livros levam あります.",
    "きます": "きます significa 'vir'; não expressa existência.",
-   "ききます": "ききます significa 'ouvir' ou 'perguntar'; não expressa existência."
+   "ききます": "ききます significa 'ouvir' ou 'perguntar'; não expressa existência.",
+   "できます": "できます significa 'conseguir fazer'; não expressa existência."
   }
  },
  "location-ni-aru": {

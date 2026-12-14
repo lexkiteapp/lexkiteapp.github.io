@@ -1,0 +1,560 @@
+{
+ "id": "city-s06-e01",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 1,
+ "level": "A1",
+ "title": "A Dog for a Week",
+ "summary": "Emma and James agree to look after Buddy for a week, but a walk in the park ends at an open gate.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-79d72a80",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Meet Buddy",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Can you watch my dog this week?",
+     "img": "c1-p01-26ac22c5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, your dog can stay with us.",
+     "img": "c1-p02-5e9f71d0",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "His food is in this bag.",
+     "img": "c1-p03-e6f2317a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is this his water bowl?",
+     "img": "c1-p04-2e40a058",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, and this bowl is for food.",
+     "img": "c1-p05-ba1e190b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Where is his lead?",
+     "img": "c1-p06-82a0db39",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Use this lead for every walk.",
+     "img": "c1-p07-b820dcf4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can your dog sit?",
+     "img": "c1-p08-e3180699",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Buddy, sit, please.",
+     "img": "c1-p09-8add322a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We have a ball at home.",
+     "img": "c1-p10-6d79e334",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "See you next week!",
+     "img": "c1-p11-ddc08686",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "A week with Buddy sounds easy.",
+     "img": "c1-p12-7fb46604",
+     "h": 720
+    }
+   ],
+   "words": [
+    "dog",
+    "week",
+    "food",
+    "bowl",
+    "water",
+    "lead",
+    "walk",
+    "sit",
+    "ball",
+    "home"
+   ],
+   "quiz": [
+    {
+     "q": "Who owns Buddy?",
+     "options": [
+      "Nora",
+      "Emma",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "Nora asks, \"Can you watch my dog this week?\" She is leaving her own dog, Buddy, with Emma and James, so Nora owns Buddy."
+    },
+    {
+     "q": "How long will Buddy stay?",
+     "options": [
+      "A day",
+      "A week",
+      "A month"
+     ],
+     "answer": 1,
+     "explain": "James says, \"A week with Buddy sounds easy.\""
+    },
+    {
+     "q": "What colour is the water bowl?",
+     "options": [
+      "Red",
+      "Orange",
+      "Blue"
+     ],
+     "answer": 2,
+     "explain": "James asks, \"Is this his water bowl?\" In that panel the water bowl is blue, and Nora says the other bowl is for food."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What colour is the water bowl?"
+   },
+   "say": {
+    "q": "Offer to watch a dog.",
+    "a": [
+     "I can watch your dog.",
+     "Your dog can stay with us."
+    ]
+   }
+  },
+  {
+   "title": "Dinner Time",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Here is your food, Buddy.",
+     "img": "c2-p01-b92860cb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "And here is your water.",
+     "img": "c2-p02-acd71545",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Buddy, sit before you eat.",
+     "img": "c2-p03-c46ae8ab",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "He likes this food.",
+     "img": "c2-p04-9ba361ac",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "His water bowl is empty now.",
+     "img": "c2-p05-9f176bfa",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I can get more water.",
+     "img": "c2-p06-9f66bbf8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the red ball?",
+     "img": "c2-p07-de4feb59",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The ball is under your chair.",
+     "img": "c2-p08-4e2ed250",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This is your new home, Buddy.",
+     "img": "c2-p09-43ae6f62",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is it time for a walk?",
+     "img": "c2-p10-73019211",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, let's go to the park.",
+     "img": "c2-p11-31c54752",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait! My shoe is not a ball.",
+     "img": "c2-p12-b7e97302",
+     "h": 720
+    }
+   ],
+   "words": [
+    "food",
+    "water",
+    "sit",
+    "bowl",
+    "ball",
+    "home",
+    "walk",
+    "park"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the ball?",
+     "options": [
+      "Under a chair",
+      "In a bag",
+      "Outside"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The ball is under your chair.\""
+    },
+    {
+     "q": "What does James fill?",
+     "options": [
+      "A shoe",
+      "A water bowl",
+      "A bag"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"His water bowl is empty now.\""
+    },
+    {
+     "q": "Where will they go?",
+     "options": [
+      "A shop",
+      "A station",
+      "The park"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Yes, let's go to the park.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Where is the red ball?"
+   },
+   "say": {
+    "q": "Ask for water.",
+    "a": [
+     "Can I have some water?",
+     "Where is the water bowl?"
+    ]
+   }
+  },
+  {
+   "title": "A Walk in the Park",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The park is very near our home.",
+     "img": "c3-p01-5d4f0a75",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is the park gate.",
+     "img": "c3-p02-ff7b6413",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's walk by the trees.",
+     "img": "c3-p03-988902fc",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can we sit here?",
+     "img": "c3-p04-cc31caa0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, Buddy needs some water.",
+     "img": "c3-p05-dc9f1241",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look at that yellow ball.",
+     "img": "c3-p06-417dabb1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Our ball is red, James.",
+     "img": "c3-p07-5d3972da",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Hello! Is that Nora's dog?",
+     "img": "c3-p08-c6b76b9b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, he is with us this week.",
+     "img": "c3-p09-f9201536",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Buddy knows this park very well.",
+     "img": "c3-p10-908c98cb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Why does he watch that gate?",
+     "img": "c3-p11-bae3b4bc",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "He likes the little blue bell.",
+     "img": "c3-p12-97248654",
+     "h": 720
+    }
+   ],
+   "words": [
+    "park",
+    "home",
+    "gate",
+    "walk",
+    "sit",
+    "water",
+    "ball",
+    "dog",
+    "week",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "Who meets them?",
+     "options": [
+      "Nora",
+      "Victor",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "After Emma and James reach the park, Victor says, \"Hello! Is that Nora's dog?\" Victor is the person who meets them there."
+    },
+    {
+     "q": "What colour is their ball?",
+     "options": [
+      "Red",
+      "Yellow",
+      "Blue"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Our ball is red, James.\""
+    },
+    {
+     "q": "What is beside the gate?",
+     "options": [
+      "A bowl",
+      "A shoe",
+      "A blue bell"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"He likes the little blue bell.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What hangs beside the park gate?"
+   },
+   "say": {
+    "q": "Suggest a walk.",
+    "a": [
+     "Let’s go to the park.",
+     "Can we walk to the park?"
+    ]
+   }
+  },
+  {
+   "title": "The Open Gate",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Let's go home before dinner.",
+     "img": "c4-p01-face710b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "His lead is still on.",
+     "img": "c4-p02-2fd45063",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can play in the garden.",
+     "img": "c4-p03-f4bba9a9",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Here is your red ball.",
+     "img": "c4-p04-a1c0ec30",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Buddy, sit for a moment.",
+     "img": "c4-p05-71d674d6",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Good dog! Get the ball.",
+     "img": "c4-p06-0cb8baa2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I need his water bowl.",
+     "img": "c4-p07-9013b095",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I'll stay here with Buddy.",
+     "img": "c4-p08-3e2c9aa3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is the garden gate closed?",
+     "img": "c4-p09-ec622c54",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Oh, the gate is open!",
+     "img": "c4-p10-6b850e67",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Buddy, come here, please!",
+     "img": "c4-p11-17bcdc47",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait! Where is Buddy?",
+     "img": "c4-p12-f9abfff4",
+     "h": 720
+    }
+   ],
+   "words": [
+    "home",
+    "lead",
+    "ball",
+    "sit",
+    "dog",
+    "bowl",
+    "water",
+    "gate"
+   ],
+   "quiz": [
+    {
+     "q": "Where do they play?",
+     "options": [
+      "The kitchen",
+      "The garden",
+      "The station"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"We can play in the garden.\""
+    },
+    {
+     "q": "What is open?",
+     "options": [
+      "The gate",
+      "The bag",
+      "The bowl"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Oh, the gate is open!\""
+    },
+    {
+     "q": "Who is missing?",
+     "options": [
+      "Nora",
+      "James",
+      "Buddy"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Wait! Where is Buddy?\" The gate was open, so Buddy is the one who is missing."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What is open?"
+   },
+   "say": {
+    "q": "Ask about the gate.",
+    "a": [
+     "Is the gate closed?",
+     "Is the gate open?"
+    ]
+   }
+  }
+ ]
+}

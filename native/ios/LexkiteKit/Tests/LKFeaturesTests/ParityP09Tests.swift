@@ -49,12 +49,12 @@ final class ParityP09Tests: XCTestCase {
         let (c1, data1, _) = ctx("grammar")
         let lesson = GrammarLessonModel(ctx: c1, id: "present-simple", full: false, pack: pack, shuffle: false)
         await lesson.load()
-        XCTAssertEqual(Array(lesson.steps.suffix(2)), [.quiz, .own]); XCTAssertEqual(lesson.quiz.count, 12)   // web: Luyện tập, then Tự đặt câu when GRAMMAR_CHECK has the lesson
+        XCTAssertEqual(Array(lesson.steps.suffix(2)), [.quiz, .own]); XCTAssertEqual(lesson.quiz.count, 17)   // 13/12: "Xưởng nội dung lô đêm 12-12" (4ae6209e, [skip ci]) grew present-simple quiz 12→17 in grammar-starter.json; web: Luyện tập, then Tự đặt câu when GRAMMAR_CHECK has the lesson
         for (i, q) in lesson.quiz.enumerated() { await lesson.pickQuiz(i, i == 0 ? (q.i("answer") + 1) % max(1, q.strs("options").count) : q.i("answer")) }
         let sum = try XCTUnwrap(lesson.quizSummary)
-        XCTAssertEqual(sum.right, 11); XCTAssertEqual(sum.pct, 92); XCTAssertEqual(sum.xp, GrammarCore.quizXP(11, of: 12))
+        XCTAssertEqual(sum.right, 16); XCTAssertEqual(sum.pct, 94); XCTAssertEqual(sum.xp, GrammarCore.quizXP(16, of: 17))
         let b1 = await data1.load()
-        XCTAssertEqual(Int(JSON.orZero(b1.game["grammarDone"]?["present-simple"])), 92)
+        XCTAssertEqual(Int(JSON.orZero(b1.game["grammarDone"]?["present-simple"])), 94)
         XCTAssertEqual(Int(JSON.orZero(b1.game["xp"])), sum.xp)
         XCTAssertEqual(b1.mistakes.count, 1); XCTAssertEqual(b1.mistakes.first?.s("kind"), "grammar"); XCTAssertEqual(b1.mistakes.first?.s("ref"), "present-simple")
 

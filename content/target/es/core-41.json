@@ -37,6 +37,7 @@
     "en": "The king's crown was made of gold."
    },
    "rank": 3803,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -76,6 +77,7 @@
     "en": "I'm going to bet ten pesos on the game."
    },
    "rank": 4213,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -104,9 +106,9 @@
     "vi": "biểu tượng",
     "id": "simbol",
     "th": "สัญลักษณ์",
-    "zh": "符号",
+    "zh": "象征",
     "ja": "シンボル",
-    "ko": "기호",
+    "ko": "상징",
     "hi": "प्रतीक",
     "ar": "رمز",
     "ru": "символ",
@@ -117,6 +119,7 @@
     "en": "The dove is a symbol of peace."
    },
    "rank": 4424,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -156,6 +159,7 @@
     "en": "I like to practice soccer on weekends."
    },
    "rank": 4531,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -197,6 +201,7 @@
     "en": "The psychiatrist recommended therapy for him."
    },
    "rank": 4734,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -224,7 +229,7 @@
     "fr": "alternative",
     "de": "Alternative",
     "pt": "alternativa",
-    "vi": "sự thay thế",
+    "vi": "phương án thay thế",
     "id": "alternatif",
     "th": "ทางเลือก",
     "zh": "替代方案",
@@ -240,6 +245,7 @@
     "en": "We need an alternative to the current plan."
    },
    "rank": 3779,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -280,6 +286,7 @@
     "en": "I usually have cereal for breakfast every morning."
    },
    "rank": 4742,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -320,6 +327,7 @@
     "en": "The book is written in British style."
    },
    "rank": 4784,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -345,14 +353,14 @@
     "pt": "ciúmes",
     "fr": "jalousie",
     "de": "Eifersucht",
-    "vi": "đố kỵ",
+    "vi": "ghen tuông",
     "id": "cemburu",
-    "th": "ความอิจฉา",
+    "th": "ความหึงหวง",
     "zh": "嫉妒",
     "ja": "嫉妬",
     "ko": "질투",
     "hi": "ईर्ष्या",
-    "ar": "غيور",
+    "ar": "غيرة",
     "ru": "ревность",
     "tr": "kıskançlık"
    },
@@ -361,6 +369,7 @@
     "en": "Jealousy can destroy a relationship."
    },
    "rank": 4816,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -383,7 +392,7 @@
     "en": "related",
     "pt": "relacionado",
     "fr": "lié",
-    "de": "bezogen",
+    "de": "verbunden",
     "vi": "liên quan",
     "id": "terkait",
     "th": "ที่เกี่ยวข้อง",
@@ -400,6 +409,7 @@
     "en": "This topic is related to history."
    },
    "rank": 4825,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -441,6 +451,7 @@
     "en": "The accusation was dismissed."
    },
    "rank": 4874,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -466,9 +477,9 @@
     "pt": "trauma",
     "fr": "traumatisme",
     "de": "Trauma",
-    "vi": "chấn thương",
+    "vi": "sang chấn",
     "id": "trauma",
-    "th": "บาดแผล",
+    "th": "บาดแผลทางใจ",
     "zh": "创伤",
     "ja": "外傷",
     "ko": "외상",
@@ -482,6 +493,7 @@
     "en": "The accident left him with trauma."
    },
    "rank": 4841,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -504,14 +516,14 @@
    "plural": "prioridades",
    "ipa": "pɾjoɾiˈðad",
    "gl": {
-    "vi": "prioritas",
+    "vi": "ưu tiên",
     "en": "priority",
     "es": "prioridad",
     "pt": "prioridade",
     "fr": "priorité",
     "de": "Priorität",
     "id": "prioritas",
-    "th": "ความสำคัญ",
+    "th": "สิ่งสำคัญอันดับแรก",
     "zh": "优先级",
     "ja": "優先度",
     "ko": "우선순위",
@@ -525,6 +537,7 @@
     "en": "The priority is to finish the task."
    },
    "rank": 4891,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -545,7 +558,7 @@
    "pos": "v",
    "ipa": "kalenˈtaɾ",
    "gl": {
-    "vi": "memanaskan",
+    "vi": "hâm nóng",
     "en": "to heat",
     "es": "calentar",
     "pt": "aquecer",
@@ -566,6 +579,7 @@
     "en": "I am going to heat the soup in the microwave."
    },
    "rank": 4943,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -586,7 +600,7 @@
    "plural": "nenes",
    "ipa": "ˈnene",
    "gl": {
-    "vi": "bayi",
+    "vi": "em bé trai",
     "en": "baby boy",
     "es": "nene",
     "pt": "bebê",
@@ -607,6 +621,7 @@
     "en": "The baby boy is sleeping in his crib."
    },
    "rank": 4959,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -627,7 +642,7 @@
    "plural": "síntomas",
    "ipa": "ˈsintoma",
    "gl": {
-    "vi": "gejala",
+    "vi": "triệu chứng",
     "en": "symptom",
     "es": "síntoma",
     "pt": "sintoma",
@@ -648,6 +663,7 @@
     "en": "Fever is a symptom of the infection."
    },
    "rank": 4992,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -666,7 +682,7 @@
    "pos": "v",
    "ipa": "ɡɾaˈβaɾ",
    "gl": {
-    "vi": "memungut pajak",
+    "vi": "đánh thuế",
     "en": "to tax",
     "es": "gravar",
     "pt": "taxar",
@@ -687,6 +703,7 @@
     "en": "The government decided to tax luxury goods."
    },
    "rank": 5016,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -705,14 +722,14 @@
    "pos": "v",
    "ipa": "numeˈɾaɾ",
    "gl": {
-    "vi": "menomori",
+    "vi": "đánh số",
     "en": "to number",
     "es": "numerar",
     "pt": "numerar",
     "fr": "numéroter",
     "de": "nummerieren",
     "id": "menomori",
-    "th": "ลำดับเลข",
+    "th": "ใส่หมายเลข",
     "zh": "编号",
     "ja": "番号付けする",
     "ko": "번호 매기다",
@@ -726,6 +743,7 @@
     "en": "I am going to number the chapters of the book."
    },
    "rank": 5032,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -747,7 +765,7 @@
    "plural": "intercambios",
    "ipa": "inteɾˈkambjo",
    "gl": {
-    "vi": "pertukaran",
+    "vi": "trao đổi",
     "en": "exchange",
     "es": "intercambio",
     "pt": "troca",
@@ -768,6 +786,7 @@
     "en": "Language exchange helps to learn."
    },
    "rank": 5056,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -787,13 +806,13 @@
    "pos": "adj",
    "ipa": "ˈrusa",
    "gl": {
-    "vi": "Rusiawan",
+    "vi": "người Nga (nữ)",
     "en": "Russian (female)",
     "es": "rusa",
     "pt": "russa",
     "fr": "Russe (féminin)",
     "de": "Russin",
-    "id": "Rusiawan",
+    "id": "orang Rusia (perempuan)",
     "th": "คนรัสเซียหญิง",
     "zh": "俄罗斯女性",
     "ja": "ロシア人女性",
@@ -808,6 +827,7 @@
     "en": "My friend is Russian and speaks Spanish."
    },
    "rank": 4934,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -848,6 +868,7 @@
     "en": "The problem is global."
    },
    "rank": 5266,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -865,7 +886,7 @@
    "word": "tenis",
    "pos": "n",
    "gender": "m",
-   "plural": "tenis",
+   "unc": true,
    "ipa": "ˈtenis",
    "gl": {
     "es": "tenis",
@@ -889,6 +910,7 @@
     "en": "I like playing tennis."
    },
    "rank": 5300,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -930,6 +952,7 @@
     "en": "After lunch, I take a nap."
    },
    "rank": 5334,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -955,7 +978,7 @@
     "pt": "agulha",
     "fr": "aiguille",
     "de": "Nadel",
-    "vi": "kim chỉ",
+    "vi": "cây kim",
     "id": "jarum",
     "th": "เข็ม",
     "zh": "针",
@@ -971,6 +994,7 @@
     "en": "I need a needle to sew."
    },
    "rank": 5233,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1011,6 +1035,7 @@
     "en": "The weather is terribly cold."
    },
    "rank": 5398,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1051,6 +1076,7 @@
     "en": "I am impressed with the movie."
    },
    "rank": 5457,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1090,6 +1116,7 @@
     "en": "The internal problem is complex."
    },
    "rank": 5465,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1129,6 +1156,7 @@
     "en": "He/she is an independent person."
    },
    "rank": 5424,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1151,7 +1179,7 @@
    "plural": "manuales",
    "ipa": "maˈnwal",
    "gl": {
-    "vi": "hướng dẫn",
+    "vi": "sách hướng dẫn",
     "en": "manual",
     "es": "manual",
     "pt": "manual",
@@ -1172,6 +1200,7 @@
     "en": "I read the car's manual."
    },
    "rank": 5557,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1213,6 +1242,7 @@
     "en": "I have a chance to win."
    },
    "rank": 5590,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1231,15 +1261,15 @@
    "pos": "v",
    "ipa": "faˈʝaɾ",
    "gl": {
-    "vi": "thất bại",
+    "vi": "thi trượt",
     "en": "to fail",
     "es": "fallar",
     "pt": "falhar",
     "fr": "échouer",
-    "de": "versagen",
+    "de": "durchfallen",
     "id": "gagal",
     "th": "ล้มเหลว",
-    "zh": "失败",
+    "zh": "不及格",
     "ja": "失敗する",
     "ko": "실패하다",
     "hi": "विफल होना",
@@ -1252,6 +1282,7 @@
     "en": "I don't want to fail the exam."
    },
    "rank": 5639,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1274,26 +1305,27 @@
    "ipa": "ɡwaɾˈðjan",
    "gl": {
     "vi": "người bảo vệ",
-    "en": "guardian",
+    "en": "guard",
     "es": "guardián",
-    "pt": "guardião",
+    "pt": "guarda",
     "fr": "gardien",
     "de": "Wächter",
     "id": "penjaga",
-    "th": "ผู้พิทักษ์",
-    "zh": "守护者",
-    "ja": "守護者",
-    "ko": "수호자",
-    "hi": "रक्षक",
+    "th": "ยาม",
+    "zh": "警卫",
+    "ja": "警備員",
+    "ko": "경비원",
+    "hi": "पहरेदार",
     "ar": "حارس",
-    "ru": "хранитель",
-    "tr": "koruyucu"
+    "ru": "охранник",
+    "tr": "bekçi"
    },
    "ex": {
     "es": "El guardián del museo es amable.",
     "en": "The museum guard is friendly."
    },
    "rank": 5656,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1334,6 +1366,7 @@
     "en": "The police are going to surround the house."
    },
    "rank": 5615,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1377,6 +1410,7 @@
     "en": "The vagina is part of the female body."
    },
    "rank": 5664,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1417,6 +1451,7 @@
    },
    "exForm": "avisaré",
    "rank": 5689,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1457,6 +1492,7 @@
    },
    "exForm": "despedirá",
    "rank": 5713,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1497,6 +1533,7 @@
     "en": "I am unable to lift that weight."
    },
    "rank": 5801,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1538,6 +1575,7 @@
     "en": "I bought a new bathtub for the bathroom."
    },
    "rank": 5672,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1580,6 +1618,7 @@
     "en": "I need to present the study certificate."
    },
    "rank": 5705,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1623,6 +1662,7 @@
     "en": "The cowboy rode his horse on the ranch."
    },
    "rank": 5721,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1665,6 +1705,7 @@
     "en": "The surgeon entered the operating room."
    },
    "rank": 6040,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1690,7 +1731,7 @@
     "pt": "ida",
     "fr": "aller",
     "de": "Hinreise",
-    "vi": "đi",
+    "vi": "lượt đi",
     "id": "perjalanan pergi",
     "th": "การเดินทางไป",
     "zh": "去程",
@@ -1698,7 +1739,7 @@
     "ko": "가는 길",
     "hi": "जाने की यात्रा",
     "ar": "ذهاب",
-    "ru": "отправление",
+    "ru": "дорога туда",
     "tr": "gidiş"
    },
    "ex": {
@@ -1706,6 +1747,7 @@
     "en": "The trip to work is by bus."
    },
    "rank": 6048,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1725,7 +1767,7 @@
    "ipa": "aɲaˈðiɾ",
    "gl": {
     "es": "añadir",
-    "en": "add",
+    "en": "to add",
     "pt": "adicionar",
     "fr": "ajouter",
     "de": "hinzufügen",
@@ -1745,6 +1787,7 @@
     "en": "You can add sugar to the coffee."
    },
    "rank": 6066,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1764,7 +1807,7 @@
    "ipa": "konfiɾˈmaɾ",
    "gl": {
     "es": "confirmar",
-    "en": "confirm",
+    "en": "to confirm",
     "pt": "confirmar",
     "fr": "confirmer",
     "de": "bestätigen",
@@ -1784,6 +1827,7 @@
     "en": "I will confirm the reservation."
    },
    "rank": 6074,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1825,6 +1869,7 @@
     "en": "The bay is calm."
    },
    "rank": 6083,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1866,6 +1911,7 @@
     "en": "The invasion of the city lasted weeks."
    },
    "rank": 6157,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1907,6 +1953,7 @@
     "en": "The movie was very exciting."
    },
    "rank": 6189,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1948,6 +1995,7 @@
     "en": "Put the label on the gift."
    },
    "rank": 6253,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1989,6 +2037,7 @@
     "en": "Close the pot with the lid."
    },
    "rank": 6173,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2007,7 +2056,7 @@
    "word": "inocencia",
    "pos": "n",
    "gender": "f",
-   "plural": "inocencias",
+   "unc": true,
    "ipa": "inoˈsensja",
    "gl": {
     "es": "inocencia",
@@ -2018,10 +2067,10 @@
     "de": "Unschuld",
     "id": "kepolosan",
     "th": "ความไร้เดียงสา",
-    "zh": "无辜",
+    "zh": "天真",
     "ja": "無垢",
     "ko": "순수함",
-    "hi": "निर्दोषता",
+    "hi": "मासूमियत",
     "ar": "براءة",
     "ru": "невинность",
     "tr": "masumiyet"
@@ -2031,6 +2080,7 @@
     "en": "She has a lot of innocence."
    },
    "rank": 6301,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2073,6 +2123,7 @@
     "en": "Each individual has rights."
    },
    "rank": 6309,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2115,6 +2166,7 @@
     "en": "The chimney is dirty."
    },
    "rank": 6325,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2140,7 +2192,7 @@
     "vi": "cướp biển",
     "pt": "pirata",
     "fr": "pirate",
-    "de": "Piraten",
+    "de": "Pirat",
     "id": "bajak laut",
     "th": "โจรสลัด",
     "zh": "海盗",
@@ -2156,6 +2208,7 @@
     "en": "The pirate sailed the seas."
    },
    "rank": 6341,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2183,13 +2236,13 @@
     "fr": "fondation",
     "de": "Stiftung",
     "id": "yayasan",
-    "th": "มูลฐาน",
+    "th": "มูลนิธิ",
     "zh": "基金会",
     "ja": "財団",
     "ko": "재단",
-    "hi": "संस्थापन",
+    "hi": "प्रतिष्ठान",
     "ar": "مؤسسة",
-    "ru": "фондация",
+    "ru": "фонд",
     "tr": "vakıf"
    },
    "ex": {
@@ -2197,6 +2250,7 @@
     "en": "The foundation helps children."
    },
    "rank": 6349,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2238,6 +2292,7 @@
     "en": "The kitten sleeps on the chair."
    },
    "rank": 6397,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2279,6 +2334,7 @@
     "en": "Discipline is important at school."
    },
    "rank": 6421,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2322,6 +2378,7 @@
     "en": "He received his boss's approval."
    },
    "rank": 6453,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2347,7 +2404,7 @@
     "fr": "intense",
     "de": "intensiv",
     "id": "intens",
-    "th": "เข้มข้น",
+    "th": "รุนแรง",
     "zh": "强烈的",
     "ja": "激しい",
     "ko": "강렬한",
@@ -2361,6 +2418,7 @@
     "en": "The heat is very intense today."
    },
    "rank": 6551,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2403,6 +2461,7 @@
     "en": "I bought a chocolate cake."
    },
    "rank": 6575,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2443,6 +2502,7 @@
     "en": "The method is proven."
    },
    "rank": 6583,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2484,6 +2544,7 @@
     "en": "I need a flashlight for the night."
    },
    "rank": 6607,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2524,6 +2585,7 @@
    },
    "exForm": "coloca",
    "rank": 6615,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2544,27 +2606,28 @@
    "plural": "revisiones",
    "ipa": "reβiˈsjon",
    "gl": {
-    "vi": "đánh giá",
-    "en": "review",
+    "vi": "kiểm tra",
+    "en": "check, inspection",
     "es": "revisión",
     "pt": "revisão",
     "fr": "révision",
     "de": "Überprüfung",
-    "id": "tinjauan",
+    "id": "pemeriksaan",
     "th": "การตรวจสอบ",
-    "zh": "审查",
-    "ja": "レビュー",
-    "ko": "검토",
-    "hi": "समीक्षा",
-    "ar": "مراجعة",
-    "ru": "обзор",
-    "tr": "inceleme"
+    "zh": "检查",
+    "ja": "点検",
+    "ko": "점검",
+    "hi": "जाँच",
+    "ar": "فحص",
+    "ru": "осмотр",
+    "tr": "kontrol"
    },
    "ex": {
     "es": "Hice una revisión del carro.",
     "en": "I did a review of the car."
    },
    "rank": 6625,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2605,6 +2668,7 @@
     "en": "Evidently, it is raining."
    },
    "rank": 6633,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2648,6 +2712,7 @@
     "en": "The sensor detects movement."
    },
    "rank": 6732,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2678,8 +2743,8 @@
     "ja": "ブロンド",
     "ko": "금발",
     "hi": "सुनहरा",
-    "ar": "شقراء",
-    "ru": "блондин",
+    "ar": "أشقر",
+    "ru": "белокурый",
     "tr": "sarışın"
    },
    "ex": {
@@ -2687,6 +2752,7 @@
     "en": "He has blond hair."
    },
    "rank": 6658,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2721,7 +2787,7 @@
     "ja": "ハエ",
     "ko": "파리",
     "hi": "मक्खी",
-    "ar": "ذباب",
+    "ar": "ذبابة",
     "ru": "муха",
     "tr": "sinek"
    },
@@ -2730,6 +2796,7 @@
     "en": "There is a fly in the kitchen."
    },
    "rank": 6682,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2754,22 +2821,23 @@
     "pt": "suicida",
     "fr": "suicidaire",
     "de": "suizidal",
-    "vi": "tự tử",
-    "id": "bunuh diri",
-    "th": "ฆ่าตัวตาย",
+    "vi": "muốn tự tử",
+    "id": "ingin bunuh diri",
+    "th": "อยากฆ่าตัวตาย",
     "zh": "自杀的",
     "ja": "自殺的",
     "ko": "자살의",
     "hi": "आत्महत्या करने वाला",
     "ar": "انتحاري",
     "ru": "суицидальный",
-    "tr": "intihar"
+    "tr": "intihara meyilli"
    },
    "ex": {
     "es": "Se sentía muy suicida.",
     "en": "He felt very suicidal."
    },
    "rank": 6740,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2811,6 +2879,7 @@
    },
    "exForm": "reveló",
    "rank": 6748,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2853,6 +2922,7 @@
     "en": "My friend is Greek."
    },
    "rank": 6772,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2887,7 +2957,7 @@
     "ja": "記録",
     "ko": "기록",
     "hi": "रिकॉर्ड",
-    "ar": "سجل",
+    "ar": "رقم قياسي",
     "ru": "рекорд",
     "tr": "rekor"
    },
@@ -2896,6 +2966,7 @@
     "en": "She broke the world record."
    },
    "rank": 6780,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2924,7 +2995,7 @@
     "id": "mengekspresikan",
     "th": "แสดงออก",
     "zh": "表达",
-    "ja": "表現する",
+    "ja": "表明する",
     "ko": "표현하다",
     "hi": "व्यक्त करना",
     "ar": "يعبر",
@@ -2937,6 +3008,7 @@
    },
    "exForm": "expresó",
    "rank": 6814,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2977,6 +3049,7 @@
    },
    "exForm": "hirió",
    "rank": 6830,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3018,6 +3091,7 @@
     "en": "The knight wore a shining armor."
    },
    "rank": 6846,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3041,7 +3115,7 @@
     "en": "prosecutor's office",
     "es": "fiscalía",
     "vi": "cơ quan công tố",
-    "pt": "fiscalia",
+    "pt": "promotoria",
     "fr": "parquet",
     "de": "Staatsanwaltschaft",
     "id": "kejaksaan",
@@ -3059,6 +3133,7 @@
     "en": "The prosecutor's office opened an investigation."
    },
    "rank": 6806,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3101,6 +3176,7 @@
     "en": "Keep the milk in the refrigerator."
    },
    "rank": 6862,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3140,6 +3216,7 @@
     "en": "He was expelled from the school."
    },
    "rank": 6919,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3181,6 +3258,7 @@
     "en": "The water flow is constant."
    },
    "rank": 6943,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3220,6 +3298,7 @@
     "en": "I am ready to help."
    },
    "rank": 6951,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3238,7 +3317,7 @@
    "pos": "v",
    "ipa": "maɾaβiˈʝaɾ",
    "gl": {
-    "vi": "để ngạc nhiên",
+    "vi": "làm kinh ngạc",
     "en": "to amaze",
     "es": "maravillar",
     "pt": "maravilhar",
@@ -3260,6 +3339,7 @@
    },
    "exForm": "maravilló",
    "rank": 6895,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3301,6 +3381,7 @@
     "en": "He feels like a failure after the exam."
    },
    "rank": 6911,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3343,6 +3424,7 @@
     "en": "The farmer takes care of his animals."
    },
    "rank": 6975,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3385,6 +3467,7 @@
     "en": "The restaurant's owner is friendly."
    },
    "rank": 6983,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3425,6 +3508,7 @@
     "en": "I am going to invite my friends to dinner."
    },
    "rank": 6992,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3466,6 +3550,7 @@
     "en": "The treatment was brutal."
    },
    "rank": 7008,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3507,6 +3592,7 @@
     "en": "The baby sleeps in its crib."
    },
    "rank": 7017,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3548,6 +3634,7 @@
     "en": "There is a book in the corner."
    },
    "rank": 7042,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3566,7 +3653,7 @@
    "word": "sida",
    "pos": "n",
    "gender": "m",
-   "plural": "sida",
+   "unc": true,
    "ipa": "ˈsiða",
    "gl": {
     "vi": "bệnh AIDS",
@@ -3590,6 +3677,7 @@
     "en": "AIDS is a serious disease."
    },
    "rank": 7125,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3631,6 +3719,7 @@
     "en": "I have an obsession with watches."
    },
    "rank": 7134,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3671,6 +3760,7 @@
     "en": "I am depressed today."
    },
    "rank": 7142,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3692,12 +3782,12 @@
    "plural": "supervisores",
    "ipa": "supeɾβiˈsoɾ",
    "gl": {
-    "vi": "giám sát",
+    "vi": "người giám sát",
     "en": "supervisor",
     "es": "supervisor",
     "pt": "supervisor",
     "fr": "superviseur",
-    "de": "Aufseher",
+    "de": "Vorgesetzter",
     "id": "pengawas",
     "th": "ผู้ควบคุม",
     "zh": "监督员",
@@ -3705,14 +3795,15 @@
     "ko": "감독관",
     "hi": "पर्यवेक्षक",
     "ar": "مشرف",
-    "ru": "надзорщик",
-    "tr": "gözetmen"
+    "ru": "руководитель",
+    "tr": "süpervizör"
    },
    "ex": {
     "es": "El supervisor revisó el informe.",
     "en": "The supervisor reviewed the report."
    },
    "rank": 7150,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3740,7 +3831,7 @@
     "fr": "fraternité",
     "de": "Bruderschaft",
     "id": "persaudaraan",
-    "th": "พี่น้อง",
+    "th": "ความเป็นพี่น้อง",
     "zh": "兄弟情",
     "ja": "兄弟愛",
     "ko": "형제애",
@@ -3754,6 +3845,7 @@
     "en": "The brotherhood among the neighbors is strong."
    },
    "rank": 7174,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3796,6 +3888,7 @@
     "en": "The city resident uses a bicycle."
    },
    "rank": 7191,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3837,6 +3930,7 @@
     "en": "His ambition is to become a doctor."
    },
    "rank": 7199,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3876,6 +3970,7 @@
     "en": "This book is similar to yours."
    },
    "rank": 7490,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3896,7 +3991,7 @@
    "plural": "rompecabezas",
    "ipa": "rompekaˈβesas",
    "gl": {
-    "vi": "teka-teki",
+    "vi": "trò chơi ghép hình",
     "en": "puzzle",
     "es": "rompecabezas",
     "pt": "quebra-cabeça",
@@ -3917,6 +4012,7 @@
     "en": "I like to assemble puzzles."
    },
    "rank": 7602,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3937,7 +4033,7 @@
    "plural": "resúmenes",
    "ipa": "reˈsumen",
    "gl": {
-    "vi": "ringkasan",
+    "vi": "tóm tắt",
     "en": "summary",
     "es": "resumen",
     "pt": "resumo",
@@ -3958,6 +4054,7 @@
     "en": "The summary of the book is short."
    },
    "rank": 7644,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3982,9 +4079,9 @@
     "pt": "deitar",
     "fr": "coucher",
     "de": "hinlegen",
-    "vi": "đặt ngủ",
+    "vi": "cho đi ngủ",
     "id": "menidurkan",
-    "th": "วางนอน",
+    "th": "พาเข้านอน",
     "zh": "让...躺下",
     "ja": "寝かせる",
     "ko": "눕히다",
@@ -3999,6 +4096,7 @@
    },
    "exForm": "acuesto",
    "rank": 7670,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4039,6 +4137,7 @@
    },
    "exForm": "pateo",
    "rank": 7686,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4080,6 +4179,7 @@
     "en": "I need a bandage for the wound."
    },
    "rank": 7726,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4098,7 +4198,7 @@
    "word": "lava",
    "pos": "n",
    "gender": "f",
-   "plural": "lavas",
+   "unc": true,
    "ipa": "ˈlaβa",
    "gl": {
     "es": "lava",
@@ -4122,6 +4222,7 @@
     "en": "The lava covered the area."
    },
    "rank": 7744,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4161,6 +4262,7 @@
     "en": "The god is immortal."
    },
    "rank": 7678,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4203,6 +4305,7 @@
     "en": "We will take a tour of the city."
    },
    "rank": 7694,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4246,6 +4349,7 @@
     "en": "The communist protests in the square."
    },
    "rank": 7702,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4286,6 +4390,7 @@
     "en": "I'm going to throw away the trash."
    },
    "rank": 7964,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4325,6 +4430,7 @@
     "en": "Bye, see you tomorrow."
    },
    "rank": 7988,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4365,6 +4471,7 @@
     "en": "I am thirteen years old."
    },
    "rank": 7996,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4390,9 +4497,9 @@
     "vi": "phủ định",
     "pt": "negativa",
     "fr": "négative",
-    "de": "negative",
+    "de": "negativ",
     "id": "negatif",
-    "th": "ลบ",
+    "th": "เชิงปฏิเสธ",
     "zh": "否定",
     "ja": "否定的な",
     "ko": "부정적인",
@@ -4406,6 +4513,7 @@
     "en": "The answer was negative."
    },
    "rank": 8012,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4448,6 +4556,7 @@
     "en": "The location of the restaurant is easy to find."
    },
    "rank": 8037,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4490,6 +4599,7 @@
     "en": "The monk prayed in the church."
    },
    "rank": 8069,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4531,6 +4641,7 @@
     "en": "The informant gave the information to the police."
    },
    "rank": 8086,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4571,6 +4682,7 @@
     "en": "I will note the address in my notebook."
    },
    "rank": 8094,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4596,7 +4708,7 @@
     "es": "creencia",
     "pt": "crença",
     "fr": "croyance",
-    "de": "Glauben",
+    "de": "Glaube",
     "id": "keyakinan",
     "th": "ความเชื่อ",
     "zh": "信念",
@@ -4612,6 +4724,7 @@
     "en": "His belief is strong."
    },
    "rank": 8135,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4654,6 +4767,7 @@
     "en": "He hung the picture with a hook."
    },
    "rank": 8144,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4696,6 +4810,7 @@
     "en": "I need to talk to an advisor."
    },
    "rank": 8316,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4713,7 +4828,7 @@
    "word": "genética",
    "pos": "n",
    "gender": "f",
-   "plural": "genéticas",
+   "unc": true,
    "ipa": "xeˈnetika",
    "gl": {
     "vi": "di truyền học",
@@ -4737,6 +4852,7 @@
     "en": "I study genetics at the university."
    },
    "rank": 8380,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4778,6 +4894,7 @@
     "en": "The team leader spoke clearly."
    },
    "rank": 8536,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4818,6 +4935,7 @@
     "en": "The project was successful."
    },
    "rank": 8569,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4849,7 +4967,7 @@
     "zh": "烧伤",
     "ja": "やけど",
     "ko": "화상",
-    "hi": "जलन",
+    "hi": "जलने का घाव",
     "ar": "حرق",
     "ru": "ожог",
     "tr": "yanık"
@@ -4859,6 +4977,7 @@
     "en": "I have a burn on my arm."
    },
    "rank": 8610,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4901,6 +5020,7 @@
     "en": "I received the reservation confirmation."
    },
    "rank": 8635,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4919,20 +5039,20 @@
    "pos": "adj",
    "ipa": "diɾiˈxiðo",
    "gl": {
-    "vi": "được chỉ đạo",
-    "en": "directed",
+    "vi": "gửi đến",
+    "en": "addressed",
     "es": "dirigido",
     "pt": "direcionado",
-    "fr": "dirigé",
+    "fr": "adressé",
     "de": "gerichtet",
     "id": "ditujukan",
-    "th": "กำหนด",
-    "zh": "指向的",
-    "ja": "指向された",
-    "ko": "지시된",
-    "hi": "निर्देशित",
+    "th": "ส่งถึง",
+    "zh": "发给…的",
+    "ja": "宛てた",
+    "ko": "대상으로 한",
+    "hi": "संबोधित",
     "ar": "موجه",
-    "ru": "направленный",
+    "ru": "адресованный",
     "tr": "yönlendirilmiş"
    },
    "ex": {
@@ -4940,6 +5060,7 @@
     "en": "The message is addressed to all students."
    },
    "rank": 8643,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4980,6 +5101,7 @@
     "en": "I am going to run the program."
    },
    "rank": 8651,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5022,6 +5144,7 @@
     "en": "The synchronization of the clocks is important."
    },
    "rank": 8684,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5063,6 +5186,7 @@
     "en": "The missile was launched yesterday."
    },
    "rank": 8708,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5104,6 +5228,7 @@
     "en": "What is the bus stop?"
    },
    "rank": 8716,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5143,6 +5268,7 @@
     "en": "The chosen candidate won the election."
    },
    "rank": 8732,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5185,6 +5311,7 @@
     "en": "Easter is celebrated in spring."
    },
    "rank": 8668,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5225,6 +5352,7 @@
     "en": "I want to congratulate María on her success."
    },
    "rank": 8724,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5267,6 +5395,7 @@
     "en": "I like his/her hairstyle."
    },
    "rank": 8821,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5291,7 +5420,7 @@
     "es": "ingenioso",
     "pt": "engenhoso",
     "fr": "ingénieux",
-    "de": "genial",
+    "de": "einfallsreich",
     "id": "cerdik",
     "th": "ฉลาดล้ำ",
     "zh": "巧妙的",
@@ -5307,6 +5436,7 @@
     "en": "He is an ingenious boy."
    },
    "rank": 8838,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5347,6 +5477,7 @@
     "en": "The flight is canceled."
    },
    "rank": 8871,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5389,6 +5520,7 @@
     "en": "He is the team's defender."
    },
    "rank": 8879,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5406,10 +5538,10 @@
    "word": "éxtasis",
    "pos": "n",
    "gender": "m",
-   "plural": "éxtasis",
+   "unc": true,
    "ipa": "ˈekstasis",
    "gl": {
-    "vi": "cực cảm",
+    "vi": "sự ngây ngất",
     "en": "ecstasy",
     "es": "éxtasis",
     "pt": "êxtase",
@@ -5430,6 +5562,7 @@
     "en": "I felt ecstasy when I saw the landscape."
    },
    "rank": 8764,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5473,6 +5606,7 @@
     "en": "My opponent played very well."
    },
    "rank": 9115,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5496,13 +5630,13 @@
     "en": "loving",
     "vi": "cariñoso",
     "pt": "amoroso",
-    "fr": "amoureux",
-    "de": "liebend",
+    "fr": "affectueux",
+    "de": "liebevoll",
     "id": "penyayang",
     "th": "รักใคร่",
-    "zh": "爱慕的",
-    "ja": "愛情的な",
-    "ko": "사랑스러운",
+    "zh": "深情的",
+    "ja": "愛情深い",
+    "ko": "다정한",
     "hi": "प्यार भरा",
     "ar": "محب",
     "ru": "любящий",
@@ -5513,6 +5647,7 @@
     "en": "He is very loving."
    },
    "rank": 9059,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5534,16 +5669,16 @@
    "gl": {
     "es": "definitivo",
     "en": "definitive",
-    "vi": "định đoạt",
+    "vi": "cuối cùng",
     "pt": "definitivo",
     "fr": "définitif",
     "de": "definitiv",
     "id": "definitif",
-    "th": "ที่ชัดเจน",
-    "zh": "决定性的",
-    "ja": "決定的な",
-    "ko": "결정적인",
-    "hi": "निश्चित",
+    "th": "ขั้นสุดท้าย",
+    "zh": "最终的",
+    "ja": "最終的な",
+    "ko": "최종적인",
+    "hi": "अंतिम",
     "ar": "نهائي",
     "ru": "окончательный",
     "tr": "kesin"
@@ -5553,6 +5688,7 @@
     "en": "This is the definitive plan."
    },
    "rank": 9147,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5586,7 +5722,7 @@
     "zh": "园丁",
     "ja": "庭師",
     "ko": "정원사",
-    "hi": "बाग़ी",
+    "hi": "माली",
     "ar": "بستاني",
     "ru": "садовник",
     "tr": "bahçıvan"
@@ -5596,6 +5732,7 @@
     "en": "The gardener takes care of the park's plants."
    },
    "rank": 9179,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5637,6 +5774,7 @@
     "en": "The refugee arrived in the country seeking safety."
    },
    "rank": 9195,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5678,6 +5816,7 @@
     "en": "The dismissal was unexpected."
    },
    "rank": 9203,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5719,6 +5858,7 @@
     "en": "The puppy plays in the garden."
    },
    "rank": 9219,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5758,6 +5898,7 @@
     "en": "The company will offer a new product."
    },
    "rank": 9227,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5799,6 +5940,7 @@
     "en": "Fulfilling the obligation is important."
    },
    "rank": 9251,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5839,6 +5981,7 @@
     "en": "The car can accelerate quickly."
    },
    "rank": 9243,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5880,6 +6023,7 @@
     "en": "It rains continuously."
    },
    "rank": 9492,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5921,6 +6065,7 @@
     "en": "I like roasted peanuts."
    },
    "rank": 9508,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5962,6 +6107,7 @@
     "en": "I will play soccer on the field."
    },
    "rank": 9516,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5985,7 +6131,7 @@
     "es": "relativo a la marina",
     "pt": "naval",
     "fr": "naval",
-    "de": "marine",
+    "de": "Marine-",
     "id": "maritim",
     "th": "ทางเรือ",
     "zh": "海军的",
@@ -6001,6 +6147,7 @@
     "en": "The naval army protects the coast."
    },
    "rank": 9412,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6024,23 +6171,24 @@
     "en": "secondary",
     "pt": "secundário",
     "fr": "secondaire",
-    "de": "sekundär",
-    "vi": "phụ",
-    "id": "sekunder",
-    "th": "รอง",
-    "zh": "次要的",
-    "ja": "二次的な",
-    "ko": "보조의",
-    "hi": "द्वितीयक",
+    "de": "weiterführend",
+    "vi": "trung học",
+    "id": "menengah",
+    "th": "มัธยม",
+    "zh": "中等的",
+    "ja": "中等の",
+    "ko": "중등의",
+    "hi": "माध्यमिक",
     "ar": "ثانوي",
-    "ru": "вторичный",
-    "tr": "ikincil"
+    "ru": "средний",
+    "tr": "orta"
    },
    "ex": {
     "es": "El nivel secundario es obligatorio.",
     "en": "Secondary level is mandatory."
    },
    "rank": 9789,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6082,6 +6230,7 @@
     "en": "I put the fruits in the basket."
    },
    "rank": 9797,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6123,6 +6272,7 @@
     "en": "The rocket launched at ten."
    },
    "rank": 9781,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6143,26 +6293,27 @@
    "ipa": "nomˈbɾaðo",
    "gl": {
     "es": "nombrado",
-    "en": "named",
+    "en": "appointed",
     "pt": "nomeado",
     "fr": "nommé",
-    "de": "benannt",
-    "vi": "được đặt tên",
-    "id": "dinamai",
-    "th": "ที่ตั้งชื่อ",
-    "zh": "被命名的",
-    "ja": "指名された",
-    "ko": "지명된",
-    "hi": "नामित",
-    "ar": "مُسمى",
-    "ru": "названный",
-    "tr": "adlandırılmış"
+    "de": "ernannt",
+    "vi": "được bổ nhiệm",
+    "id": "diangkat",
+    "th": "ที่ได้รับแต่งตั้ง",
+    "zh": "被任命的",
+    "ja": "任命された",
+    "ko": "임명된",
+    "hi": "नियुक्त",
+    "ar": "مُعيَّن",
+    "ru": "назначенный",
+    "tr": "atanan"
    },
    "ex": {
     "es": "El presidente nombrado ayer asumirá el cargo.",
     "en": "The president named yesterday will assume the position."
    },
    "rank": 9821,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6204,6 +6355,7 @@
     "en": "Water is a vital resource."
    },
    "rank": 9829,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6246,6 +6398,7 @@
     "en": "I like the lilac color of her dress."
    },
    "rank": 9813,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6288,6 +6441,7 @@
     "en": "My mother sang me a lullaby to sleep."
    },
    "rank": 9878,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6331,6 +6485,7 @@
     "en": "The car hit the pole."
    },
    "rank": 9894,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6355,10 +6510,10 @@
     "vi": "trái phiếu",
     "en": "bond",
     "es": "documento de deuda o cupón",
-    "pt": "bono",
+    "pt": "título",
     "fr": "obligation",
     "de": "Anleihe",
-    "id": "bono",
+    "id": "obligasi",
     "th": "พันธบัตร",
     "zh": "债券",
     "ja": "債券",
@@ -6373,6 +6528,7 @@
     "en": "I bought a government bond."
    },
    "rank": 10161,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6414,6 +6570,7 @@
     "en": "The merchant sells fruit at the market."
    },
    "rank": 10225,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6455,6 +6612,7 @@
     "en": "I bought a colorful bracelet."
    },
    "rank": 10249,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6479,23 +6637,24 @@
     "en": "trajectory",
     "pt": "trajetória",
     "fr": "trajectoire",
-    "de": "Trasse",
-    "vi": "đường đi",
+    "de": "Werdegang",
+    "vi": "quá trình",
     "id": "trajektori",
     "th": "เส้นทาง",
     "zh": "轨迹",
-    "ja": "軌道",
+    "ja": "経歴",
     "ko": "궤적",
     "hi": "पथ",
     "ar": "مسار",
     "ru": "траектория",
-    "tr": "yörünge"
+    "tr": "kariyer çizgisi"
    },
    "ex": {
     "es": "Su trayectoria profesional es impresionante.",
     "en": "His professional trajectory is impressive."
    },
    "rank": 10298,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6536,6 +6695,7 @@
     "en": "The car's side seat is broken."
    },
    "rank": 10193,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6564,12 +6724,12 @@
     "vi": "cam kết",
     "id": "berkomitmen",
     "th": "มุ่งมั่น",
-    "zh": "承诺的",
+    "zh": "投入的",
     "ja": "コミットした",
     "ko": "헌신적인",
     "hi": "प्रतिबद्ध",
     "ar": "ملتزم",
-    "ru": "обязанный",
+    "ru": "преданный",
     "tr": "bağlı"
    },
    "ex": {
@@ -6577,6 +6737,7 @@
     "en": "I am committed to the project."
    },
    "rank": 10217,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6620,6 +6781,7 @@
     "en": "I visited the psychologist to talk about my problems."
    },
    "rank": 10315,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6664,6 +6826,7 @@
     "en": "The fruit is ripe."
    },
    "rank": 10339,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6696,13 +6859,14 @@
     "hi": "नष्ट करना",
     "ar": "تدمير",
     "ru": "разрушать",
-    "tr": "yıkmak"
+    "tr": "parçalamak"
    },
    "ex": {
     "es": "No quiero destrozar el vaso.",
     "en": "I don't want to destroy the glass."
    },
    "rank": 10379,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6737,13 +6901,14 @@
     "hi": "प्रतिस्थापन",
     "ar": "بديل",
     "ru": "замена",
-    "tr": "değiştirme"
+    "tr": "yedek"
    },
    "ex": {
     "es": "El reemplazo llegó a tiempo.",
     "en": "The replacement arrived on time."
    },
    "rank": 10396,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6764,14 +6929,14 @@
    "plural": "tablas",
    "ipa": "ˈtaβla",
    "gl": {
-    "vi": "bảng",
+    "vi": "tấm ván",
     "en": "board",
     "es": "tabla",
     "pt": "tábua",
     "fr": "planche",
-    "de": "Tafel",
+    "de": "Brett",
     "id": "papan",
-    "th": "บอร์ด",
+    "th": "กระดาน",
     "zh": "板",
     "ja": "板",
     "ko": "판",
@@ -6785,6 +6950,7 @@
     "en": "I put the food on the board."
    },
    "rank": 10527,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6825,6 +6991,7 @@
     "en": "The bank offers a financial service."
    },
    "rank": 10577,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6865,6 +7032,7 @@
     "en": "The room is apart from the rest."
    },
    "rank": 10601,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6906,6 +7074,7 @@
     "en": "My son has a teddy bear."
    },
    "rank": 10609,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6945,6 +7114,7 @@
     "en": "I can tolerate the noise."
    },
    "rank": 10585,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -6967,27 +7137,28 @@
    "plural": "vegetales",
    "ipa": "bexeˈtal",
    "gl": {
-    "vi": "thực vật",
-    "en": "plant",
+    "vi": "rau",
+    "en": "vegetable",
     "es": "vegetal",
-    "pt": "planta",
-    "fr": "plante",
-    "de": "Pflanze",
-    "id": "tumbuhan",
-    "th": "พืช",
-    "zh": "植物",
-    "ja": "植物",
-    "ko": "식물",
-    "hi": "पौधा",
-    "ar": "نبات",
-    "ru": "растение",
-    "tr": "bitki"
+    "pt": "verdura",
+    "fr": "légume",
+    "de": "Gemüse",
+    "id": "sayuran",
+    "th": "ผัก",
+    "zh": "蔬菜",
+    "ja": "野菜",
+    "ko": "채소",
+    "hi": "सब्ज़ी",
+    "ar": "خضار",
+    "ru": "овощ",
+    "tr": "sebze"
    },
    "ex": {
     "es": "El vegetal está fresco.",
     "en": "The vegetable is fresh."
    },
    "rank": 10829,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7030,6 +7201,7 @@
     "en": "The official signed the document."
    },
    "rank": 10837,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7062,7 +7234,7 @@
     "ja": "回す",
     "ko": "돌리다",
     "hi": "घुमाना",
-    "ar": "يدور",
+    "ar": "يدير",
     "ru": "поворачивать",
     "tr": "döndürmek"
    },
@@ -7072,6 +7244,7 @@
    },
    "exForm": "gira",
    "rank": 10854,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7091,7 +7264,7 @@
    "pos": "adj",
    "ipa": "ˈkɾuðo",
    "gl": {
-    "vi": "thô",
+    "vi": "sống",
     "en": "raw",
     "es": "crudo",
     "pt": "cru",
@@ -7112,6 +7285,7 @@
     "en": "Raw fish can cause poisoning."
    },
    "rank": 10862,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7154,6 +7328,7 @@
     "en": "The crane lifted the car from the accident."
    },
    "rank": 10887,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7177,7 +7352,7 @@
    "gl": {
     "es": "reportaje",
     "en": "report",
-    "vi": "báo cáo",
+    "vi": "phóng sự",
     "pt": "reportagem",
     "fr": "reportage",
     "de": "Bericht",
@@ -7196,6 +7371,7 @@
     "en": "The report about the jungle was interesting."
    },
    "rank": 11210,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7213,7 +7389,7 @@
    "word": "cosmos",
    "pos": "n",
    "gender": "m",
-   "plural": "cosmos",
+   "unc": true,
    "ipa": "ˈkosmos",
    "gl": {
     "es": "cosmos",
@@ -7237,6 +7413,7 @@
     "en": "The cosmos is immense."
    },
    "rank": 11218,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7261,13 +7438,13 @@
     "pt": "animado",
     "fr": "animé",
     "de": "lebhaft",
-    "id": "hidup",
-    "th": "กระฉับกระเฉง",
-    "zh": "活泼的",
+    "id": "meriah",
+    "th": "คึกคัก",
+    "zh": "热闹的",
     "ja": "活気のある",
     "ko": "활기찬",
     "hi": "जीवंत",
-    "ar": "نشيط",
+    "ar": "حيوي",
     "ru": "оживлённый",
     "tr": "canlı"
    },
@@ -7276,6 +7453,7 @@
     "en": "The atmosphere is very lively."
    },
    "rank": 11258,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7317,6 +7495,7 @@
     "en": "I bought a bus ticket."
    },
    "rank": 11170,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7359,6 +7538,7 @@
     "en": "The goose was swimming in the lake."
    },
    "rank": 11355,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7401,6 +7581,7 @@
     "en": "My mentor helped me improve."
    },
    "rank": 11371,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7442,6 +7623,7 @@
     "en": "The car's performance has improved."
    },
    "rank": 11274,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7478,13 +7660,14 @@
     "hi": "मलबा",
     "ar": "أنقاض",
     "ru": "обломки",
-    "tr": "molo"
+    "tr": "moloz"
    },
    "ex": {
     "es": "El escombro bloqueó la calle.",
     "en": "The rubble blocked the street."
    },
    "rank": 11282,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7511,22 +7694,23 @@
     "pt": "colo",
     "fr": "genoux",
     "de": "Schoß",
-    "vi": "đùi",
+    "vi": "lòng",
     "id": "pangkuan",
     "th": "ตัก",
     "zh": "膝上",
     "ja": "膝の上",
     "ko": "무릎",
-    "hi": "गोडा",
+    "hi": "गोद",
     "ar": "حضن",
     "ru": "колени",
-    "tr": "kucağ"
+    "tr": "kucak"
    },
    "ex": {
     "es": "El niño se sentó en su regazo.",
     "en": "The child sat on his lap."
    },
    "rank": 11299,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7548,9 +7732,9 @@
    "ipa": "besˈtiɾ",
    "gl": {
     "es": "vestir",
-    "en": "to dress",
+    "en": "to put on, to wear",
     "pt": "vestir",
-    "fr": "habiller",
+    "fr": "mettre",
     "de": "anziehen",
     "vi": "mặc",
     "id": "memakai",
@@ -7560,14 +7744,15 @@
     "ko": "입다",
     "hi": "पहनना",
     "ar": "يلبس",
-    "ru": "одевать",
-    "tr": "giydirmek"
+    "ru": "надевать",
+    "tr": "giymek"
    },
    "ex": {
     "es": "Voy a vestir una chaqueta.",
     "en": "I am going to put on a jacket."
    },
    "rank": 11638,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7609,6 +7794,7 @@
     "en": "I bought a sandwich for lunch."
    },
    "rank": 11646,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7650,6 +7836,7 @@
     "en": "The problem is related to the climate."
    },
    "rank": 11686,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7678,7 +7865,7 @@
     "th": "แจก",
     "zh": "分发",
     "ja": "配る",
-    "ko": "배포하다",
+    "ko": "나눠 주다",
     "hi": "वितरित करना",
     "ar": "يوزع",
     "ru": "распределять",
@@ -7689,6 +7876,7 @@
     "en": "The teacher will hand out the exams."
    },
    "rank": 11702,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7732,6 +7920,7 @@
     "en": "The children play with the sled in the snow."
    },
    "rank": 11710,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7772,6 +7961,7 @@
     "en": "He was rude to his classmates."
    },
    "rank": 11728,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7813,6 +8003,7 @@
     "en": "Fiber is important for health."
    },
    "rank": 11736,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7837,7 +8028,7 @@
     "fr": "saigner",
     "de": "bluten",
     "id": "berdarah",
-    "th": "ไหลเลือด",
+    "th": "เลือดออก",
     "zh": "流血",
     "ja": "出血する",
     "ko": "피가 나다",
@@ -7852,6 +8043,7 @@
     "en": "The wounded person began to bleed."
    },
    "rank": 11760,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7869,7 +8061,7 @@
    "word": "reposo",
    "pos": "n",
    "gender": "m",
-   "plural": "reposos",
+   "unc": true,
    "ipa": "reˈposo",
    "gl": {
     "en": "rest",
@@ -7893,6 +8085,7 @@
     "en": "I need a bit of rest after work."
    },
    "rank": 11778,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7917,21 +8110,22 @@
     "fr": "masculin",
     "de": "maskulin",
     "id": "maskulin",
-    "th": "ชาย",
+    "th": "เพศชาย",
     "zh": "男性的",
     "ja": "男性の",
     "ko": "남성의",
-    "hi": "पुर्लिंग",
+    "hi": "पुल्लिंग",
     "ar": "مذكر",
     "ru": "мужской",
-    "tr": "erkek",
-    "vi": "nam"
+    "tr": "eril",
+    "vi": "giống đực"
    },
    "ex": {
     "es": "El sustantivo es de género masculino.",
     "en": "The noun is masculine gender."
    },
    "rank": 11866,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -7972,6 +8166,7 @@
    },
    "exForm": "chocó",
    "rank": 11834,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8012,6 +8207,7 @@
     "en": "I will note the important information."
    },
    "rank": 11930,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8051,6 +8247,7 @@
     "en": "He is an intimate friend."
    },
    "rank": 11890,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8093,6 +8290,7 @@
     "en": "The traveler arrived late."
    },
    "rank": 11922,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8133,6 +8331,7 @@
     "en": "The blow was very painful."
    },
    "rank": 11938,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8159,7 +8358,7 @@
     "pt": "insistir",
     "fr": "insister",
     "de": "bestehen",
-    "id": "menegaskan",
+    "id": "bersikeras",
     "th": "ย้ำ",
     "zh": "坚持",
     "ja": "しつこく主張する",
@@ -8174,6 +8373,7 @@
     "en": "You must insist on your rights."
    },
    "rank": 11954,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8201,7 +8401,7 @@
     "pt": "folheto",
     "fr": "flyer",
     "de": "Flyer",
-    "id": "selebar",
+    "id": "selebaran",
     "th": "ใบปลิว",
     "zh": "传单",
     "ja": "チラシ",
@@ -8216,6 +8416,7 @@
     "en": "The flyer announced the party on the corner."
    },
    "rank": 11963,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8249,7 +8450,7 @@
     "zh": "中断",
     "ja": "中断",
     "ko": "중단",
-    "hi": "विच्छेदन",
+    "hi": "रुकावट",
     "ar": "انقطاع",
     "ru": "прерывание",
     "tr": "kesinti"
@@ -8259,6 +8460,7 @@
     "en": "There was a power service interruption."
    },
    "rank": 11971,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8301,6 +8503,7 @@
     "en": "The punctuation of the sentence is correct."
    },
    "rank": 11979,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8340,6 +8543,7 @@
     "en": "The soldier is armed."
    },
    "rank": 12096,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8381,6 +8585,7 @@
     "en": "I like to eat fresh cherry."
    },
    "rank": 12120,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8422,6 +8627,7 @@
     "en": "I like raw carrot."
    },
    "rank": 12345,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8462,6 +8668,7 @@
     "en": "The engine is noisy."
    },
    "rank": 12385,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8486,7 +8693,7 @@
    "gl": {
     "es": "milicia",
     "en": "militia",
-    "vi": "quân đội dân quân",
+    "vi": "dân quân",
     "pt": "milícia",
     "fr": "milice",
     "de": "Miliz",
@@ -8505,6 +8712,7 @@
     "en": "The militia protects the area."
    },
    "rank": 12288,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8523,7 +8731,7 @@
    "word": "manteca",
    "pos": "n",
    "gender": "f",
-   "plural": "mantecas",
+   "unc": true,
    "ipa": "manˈteka",
    "gl": {
     "es": "manteca",
@@ -8547,6 +8755,7 @@
     "en": "The lard is in the fridge."
    },
    "rank": 12320,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8568,7 +8777,7 @@
    "ipa": "kaˈβaɾ",
    "gl": {
     "vi": "đào",
-    "en": "dig",
+    "en": "to dig",
     "es": "cavar",
     "pt": "cavar",
     "fr": "creuser",
@@ -8588,6 +8797,7 @@
     "en": "I am going to dig a hole."
    },
    "rank": 12569,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8629,6 +8839,7 @@
     "en": "The reconstruction of the bridge took two years."
    },
    "rank": 12577,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8646,7 +8857,7 @@
    "word": "nostalgia",
    "pos": "n",
    "gender": "f",
-   "plural": "nostalgias",
+   "unc": true,
    "ipa": "nosˈtalxja",
    "gl": {
     "vi": "hoài niệm",
@@ -8670,6 +8881,7 @@
     "en": "I feel nostalgia for my childhood."
    },
    "rank": 12625,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8710,6 +8922,7 @@
     "en": "It is the tenth day of the month."
    },
    "rank": 12649,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8735,7 +8948,7 @@
     "de": "flirten",
     "pt": "flertar",
     "vi": "tán tỉnh",
-    "id": "goda-goda",
+    "id": "menggoda",
     "th": "จีบ",
     "zh": "调情",
     "ja": "ナンパする",
@@ -8750,6 +8963,7 @@
     "en": "He wants to flirt at the party."
    },
    "rank": 12689,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8789,6 +9003,7 @@
     "en": "I am agitated before the exam."
    },
    "rank": 12746,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8829,6 +9044,7 @@
     "en": "I have to drag the suitcase down the hallway."
    },
    "rank": 12763,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8863,13 +9079,14 @@
     "hi": "तोता",
     "ar": "ببغاء",
     "ru": "попугай",
-    "tr": "Papağan"
+    "tr": "papağan"
    },
    "ex": {
     "es": "El loro dice palabras.",
     "en": "The parrot says words."
    },
    "rank": 12918,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8911,6 +9128,7 @@
     "en": "Before dinner, they served an appetizer."
    },
    "rank": 12950,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8951,6 +9169,7 @@
    },
    "exForm": "frito",
    "rank": 12976,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -8979,7 +9198,7 @@
     "de": "Angreifer",
     "id": "penyerang",
     "th": "ผู้ก่อการโจมตี",
-    "zh": "侵略者",
+    "zh": "袭击者",
     "ja": "攻撃者",
     "ko": "공격자",
     "hi": "आक्रमणकर्ता",
@@ -8992,6 +9211,7 @@
     "en": "The aggressor was arrested by the police."
    },
    "rank": 12934,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9019,7 +9239,7 @@
     "fr": "avare",
     "de": "geizig",
     "id": "pelit",
-    "th": "ขี้เกร็ง",
+    "th": "ขี้เหนียว",
     "zh": "吝啬的",
     "ja": "けち",
     "ko": "인색한",
@@ -9033,6 +9253,7 @@
     "en": "My brother is very stingy and never pays the bill."
    },
    "rank": 12968,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9051,7 +9272,7 @@
    "word": "estatus",
    "pos": "n",
    "gender": "m",
-   "plural": "estatus",
+   "unc": true,
    "ipa": "esˈtatus",
    "gl": {
     "vi": "tình trạng",
@@ -9075,6 +9296,7 @@
     "en": "His social status allows him to travel in first class."
    },
    "rank": 13009,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9116,6 +9338,7 @@
     "en": "The pianist played a beautiful song."
    },
    "rank": 13042,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9133,7 +9356,7 @@
    "word": "renacimiento",
    "pos": "n",
    "gender": "m",
-   "plural": "renacimientos",
+   "unc": true,
    "ipa": "renasiˈmjento",
    "gl": {
     "vi": "phục hưng",
@@ -9157,6 +9380,7 @@
     "en": "The Renaissance began in Italy."
    },
    "rank": 13082,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9190,15 +9414,16 @@
     "ja": "宗教家",
     "ko": "종교인",
     "hi": "धार्मिक व्यक्ति",
-    "ar": "ديني",
+    "ar": "رجل دين",
     "ru": "религиозный",
-    "tr": "dini"
+    "tr": "din adamı"
    },
    "ex": {
     "es": "El religioso vivía en el monasterio.",
     "en": "The religious person lived in the monastery."
    },
    "rank": 13090,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9227,7 +9452,7 @@
     "vi": "làm dịu",
     "id": "menenangkan",
     "th": "ทำให้สงบ",
-    "zh": "平静",
+    "zh": "安抚",
     "ja": "落ち着かせる",
     "ko": "진정시키다",
     "hi": "शांत करना",
@@ -9241,6 +9466,7 @@
    },
    "exForm": "calmó",
    "rank": 13114,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9282,6 +9508,7 @@
     "en": "I like chicken broth."
    },
    "rank": 13130,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9325,6 +9552,7 @@
     "en": "The dog gave me a bite."
    },
    "rank": 13186,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9350,14 +9578,14 @@
     "fr": "tapisser",
     "de": "teppichieren",
     "vi": "lát thảm",
-    "id": "menyebarkan karpet",
+    "id": "memasang karpet",
     "th": "ปูพรม",
     "zh": "铺地毯",
     "ja": "カーペットを敷く",
     "ko": "카펫을 깔다",
     "hi": "कार्पेट लगाना",
     "ar": "يغطي بسجادة",
-    "ru": "клеить ковер",
+    "ru": "застилать ковром",
     "tr": "halı döşemek"
    },
    "ex": {
@@ -9365,6 +9593,7 @@
     "en": "We are going to carpet the room."
    },
    "rank": 13162,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9408,6 +9637,7 @@
     "en": "I received the school newsletter."
    },
    "rank": 13469,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9447,6 +9677,7 @@
     "en": "I am going to insert the key into the lock."
    },
    "rank": 13461,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9488,6 +9719,7 @@
     "en": "It is the seventh day of the week."
    },
    "rank": 13509,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9530,6 +9762,7 @@
     "en": "The transaction was completed in seconds."
    },
    "rank": 13549,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9571,6 +9804,7 @@
     "en": "The rider rides a horse."
    },
    "rank": 13477,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9591,7 +9825,7 @@
    "pos": "v",
    "ipa": "atɾopeˈʝaɾ",
    "gl": {
-    "vi": "đâm xe",
+    "vi": "tông phải",
     "en": "to run over",
     "es": "atropellar",
     "pt": "atropelar",
@@ -9613,6 +9847,7 @@
    },
    "exForm": "atropelló",
    "rank": 13485,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9645,7 +9880,7 @@
     "ja": "潜在的に",
     "ko": "잠재적으로",
     "hi": "संभावित रूप से",
-    "ar": "إمكانيًا",
+    "ar": "بشكل محتمل",
     "ru": "потенциально",
     "tr": "potansiyel olarak"
    },
@@ -9654,6 +9889,7 @@
     "en": "That project is potentially risky."
    },
    "rank": 13493,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9696,6 +9932,7 @@
     "en": "The drone flies over the area."
    },
    "rank": 13942,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9720,23 +9957,24 @@
     "en": "medallion",
     "pt": "medalhão",
     "fr": "médaillon",
-    "de": "Medaille",
-    "vi": "huy chương",
-    "id": "medali",
-    "th": "ตรา",
-    "zh": "奖章",
+    "de": "Medaillon",
+    "vi": "mề đay",
+    "id": "medalion",
+    "th": "เหรียญห้อยคอ",
+    "zh": "圆形吊坠",
     "ja": "メダリオン",
     "ko": "메달리온",
     "hi": "पदक",
-    "ar": "ميدالية",
+    "ar": "مدلاة",
     "ru": "медальон",
-    "tr": "madalya"
+    "tr": "madalyon"
    },
    "ex": {
     "es": "Llevaba un medallón de oro.",
     "en": "He wore a gold medallion."
    },
    "rank": 13958,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9777,6 +10015,7 @@
     "en": "Today is sunny."
    },
    "rank": 13966,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9816,6 +10055,7 @@
     "en": "They are going to announce the winner."
    },
    "rank": 13998,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9858,6 +10098,7 @@
     "en": "He has an open mindset."
    },
    "rank": 14088,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9901,6 +10142,7 @@
    },
    "exForm": "albóndigas",
    "rank": 14104,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9919,14 +10161,14 @@
    "word": "succión",
    "pos": "n",
    "gender": "f",
-   "plural": "succiones",
+   "unc": true,
    "ipa": "sukˈsjon",
    "gl": {
     "es": "succión",
     "en": "suction",
     "pt": "sucção",
     "fr": "succion",
-    "de": "Saugsystem",
+    "de": "Saugkraft",
     "id": "hisapan",
     "th": "การดูด",
     "zh": "吸力",
@@ -9943,6 +10185,7 @@
     "en": "The baby's suction is strong."
    },
    "rank": 14137,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -9986,6 +10229,7 @@
     "en": "This spice gives flavor to the dish."
    },
    "rank": 14145,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10026,6 +10270,7 @@
     "en": "The glass is transparent."
    },
    "rank": 14153,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10069,6 +10314,7 @@
     "en": "The chart shows the population growth."
    },
    "rank": 14234,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10093,7 +10339,7 @@
     "fr": "freiner",
     "de": "bremsen",
     "vi": "phanh",
-    "id": "rem",
+    "id": "mengerem",
     "th": "เบรก",
     "zh": "刹车",
     "ja": "ブレーキをかける",
@@ -10108,6 +10354,7 @@
     "en": "You must brake before the curve."
    },
    "rank": 14242,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10149,6 +10396,7 @@
     "en": "The tenant pays the rent each month."
    },
    "rank": 14258,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10167,7 +10415,7 @@
    "word": "totalidad",
    "pos": "n",
    "gender": "f",
-   "plural": "totalidades",
+   "unc": true,
    "ipa": "totaliˈðad",
    "gl": {
     "es": "totalidad",
@@ -10182,8 +10430,8 @@
     "ja": "全体",
     "ko": "전체",
     "hi": "सम्पूर्णता",
-    "ar": "كاملة",
-    "ru": "целостность",
+    "ar": "مجموع",
+    "ru": "совокупность",
     "tr": "bütünlük"
    },
    "ex": {
@@ -10191,6 +10439,7 @@
     "en": "The entirety of the students passed the exam."
    },
    "rank": 14282,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10219,7 +10468,7 @@
     "vi": "làm dịu",
     "id": "menenangkan",
     "th": "ทำให้สงบ",
-    "zh": "平静",
+    "zh": "安抚",
     "ja": "落ち着かせる",
     "ko": "진정시키다",
     "hi": "शांत करना",
@@ -10233,6 +10482,7 @@
    },
    "exForm": "tranquiliza",
    "rank": 14298,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10250,7 +10500,7 @@
    "word": "pipí",
    "pos": "n",
    "gender": "m",
-   "plural": "pipís",
+   "unc": true,
    "ipa": "piˈpi",
    "gl": {
     "en": "pee",
@@ -10266,14 +10516,15 @@
     "ko": "오줌",
     "hi": "पेशाब",
     "ar": "بول",
-    "ru": "моча",
-    "tr": "işemek"
+    "ru": "пи-пи",
+    "tr": "çiş"
    },
    "ex": {
     "es": "El niño dice pipí cuando necesita ir al baño.",
     "en": "The child says pee when he needs to go to the bathroom."
    },
    "rank": 14331,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10295,18 +10546,18 @@
     "en": "to assume",
     "es": "asumir",
     "pt": "assumir",
-    "fr": "supposer",
-    "de": "annehmen",
-    "vi": "giả định",
-    "id": "mengasumsikan",
-    "th": "สมมติ",
-    "zh": "假设",
-    "ja": "仮定する",
-    "ko": "가정하다",
-    "hi": "मान लेना",
-    "ar": "يفترض",
-    "ru": "предполагать",
-    "tr": "varsaymak"
+    "fr": "assumer",
+    "de": "übernehmen",
+    "vi": "đảm nhận",
+    "id": "memikul",
+    "th": "รับผิดชอบ",
+    "zh": "承担",
+    "ja": "引き受ける",
+    "ko": "떠맡다",
+    "hi": "अपने ऊपर लेना",
+    "ar": "يتحمل",
+    "ru": "брать на себя",
+    "tr": "üstlenmek"
    },
    "ex": {
     "es": "Yo asumo la responsabilidad.",
@@ -10314,6 +10565,7 @@
    },
    "exForm": "asumo",
    "rank": 14347,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10344,7 +10596,7 @@
     "ja": "退屈させる",
     "ko": "지루하게 하다",
     "hi": "बोर करना",
-    "ar": "يمل",
+    "ar": "يُضجر",
     "ru": "надоедать",
     "tr": "sıkmak"
    },
@@ -10354,6 +10606,7 @@
    },
    "exForm": "aburre",
    "rank": 14363,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10379,7 +10632,7 @@
     "de": "begleiten",
     "vi": "đi cùng",
     "id": "menemani",
-    "th": "ติดตาม",
+    "th": "ไปเป็นเพื่อน",
     "zh": "陪伴",
     "ja": "同行する",
     "ko": "동행하다",
@@ -10394,6 +10647,7 @@
    },
    "exForm": "acompaño",
    "rank": 14395,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10433,6 +10687,7 @@
     "en": "The Egyptian pharaoh was powerful."
    },
    "rank": 14404,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10452,30 +10707,31 @@
    "word": "mármol",
    "pos": "n",
    "gender": "m",
-   "plural": "mármoles",
+   "unc": true,
    "ipa": "ˈmaɾmol",
    "gl": {
     "es": "piedra usada en escultura y construcción",
-    "en": "stone used in sculpture and construction",
-    "pt": "pedra usada em escultura e construção",
-    "fr": "pierre utilisée en sculpture et construction",
-    "de": "Stein, der in Bildhauerei und Bau verwendet wird",
-    "vi": "đá dùng trong điêu khắc và xây dựng",
-    "id": "batu yang digunakan dalam patung dan konstruksi",
-    "th": "หินที่ใช้ในประติมากรรมและการก่อสร้าง",
-    "zh": "用于雕塑和建筑的石头",
-    "ja": "彫刻や建築に使われる石",
-    "ko": "조각 및 건축에 사용되는 돌",
-    "hi": "मूर्ति और निर्माण में उपयोग किया जाने वाला पत्थर",
-    "ar": "حجر يُستَخدم في النحت والبناء",
-    "ru": "камень, используемый в скульптуре и строительстве",
-    "tr": "heykel ve inşaatta kullanılan taş"
+    "en": "marble",
+    "pt": "mármore",
+    "fr": "marbre",
+    "de": "Marmor",
+    "vi": "đá cẩm thạch",
+    "id": "marmer",
+    "th": "หินอ่อน",
+    "zh": "大理石",
+    "ja": "大理石",
+    "ko": "대리석",
+    "hi": "संगमरमर",
+    "ar": "رخام",
+    "ru": "мрамор",
+    "tr": "mermer"
    },
    "ex": {
     "es": "El mármol de la estatua es blanco.",
     "en": "The marble of the statue is white."
    },
    "rank": 14436,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10493,30 +10749,31 @@
    "word": "psiquiatría",
    "pos": "n",
    "gender": "f",
-   "plural": "psiquiatrías",
+   "unc": true,
    "ipa": "psikjaˈtɾia",
    "gl": {
     "es": "rama de la medicina que trata trastornos mentales",
-    "en": "branch of medicine dealing with mental disorders",
-    "pt": "ramo da medicina que trata de transtornos mentais",
-    "fr": "branche de la médecine qui traite les troubles mentaux",
-    "de": "Zweig der Medizin, der psychische Störungen behandelt",
-    "vi": "nhánh y học chuyên về rối loạn tâm thần",
-    "id": "cabang kedokteran yang menangani gangguan mental",
-    "th": "สาขาการแพทย์ที่ดูแลความผิดปกติทางจิต",
-    "zh": "处理精神障碍的医学分支",
-    "ja": "精神障害を扱う医学の分野",
-    "ko": "정신 장애를 다루는 의학 분야",
-    "hi": "मानसिक विकारों से निपटने वाली चिकित्सा शाखा",
-    "ar": "فرع من الطب يعالج الاضطرابات النفسية",
-    "ru": "раздел медицины, занимающийся психическими расстройствами",
-    "tr": "zihinsel bozukluklarla ilgilenen tıp dalı"
+    "en": "psychiatry",
+    "pt": "psiquiatria",
+    "fr": "psychiatrie",
+    "de": "Psychiatrie",
+    "vi": "tâm thần học",
+    "id": "psikiatri",
+    "th": "จิตเวชศาสตร์",
+    "zh": "精神病学",
+    "ja": "精神医学",
+    "ko": "정신의학",
+    "hi": "मनोरोग विज्ञान",
+    "ar": "الطب النفسي",
+    "ru": "психиатрия",
+    "tr": "psikiyatri"
    },
    "ex": {
     "es": "Estudia psiquiatría en la universidad.",
     "en": "She studies psychiatry at the university."
    },
    "rank": 14476,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10536,30 +10793,31 @@
    "word": "subconsciente",
    "pos": "n",
    "gender": "m",
-   "plural": "subconscientes",
+   "unc": true,
    "ipa": "suβkonsˈsjente",
    "gl": {
     "es": "parte de la mente no consciente",
-    "en": "part of the mind not conscious",
-    "pt": "parte da mente não consciente",
-    "fr": "partie de l'esprit non consciente",
-    "de": "Teil des Geistes, das nicht bewusst ist",
-    "vi": "phần không ý thức của tâm trí",
-    "id": "bagian pikiran yang tidak sadar",
-    "th": "ส่วนของจิตที่ไม่รู้สึกตัว",
-    "zh": "意识不到的心灵部分",
-    "ja": "意識されていない心の部分",
-    "ko": "의식되지 않은 마음의 부분",
-    "hi": "अवचेतन मन का भाग",
-    "ar": "جزء من العقل غير واعٍ",
-    "ru": "часть ума, не осознаваемая",
-    "tr": "bilinç dışı zihin bölümü"
+    "en": "subconscious",
+    "pt": "subconsciente",
+    "fr": "subconscient",
+    "de": "Unterbewusstsein",
+    "vi": "tiềm thức",
+    "id": "alam bawah sadar",
+    "th": "จิตใต้สำนึก",
+    "zh": "潜意识",
+    "ja": "潜在意識",
+    "ko": "잠재의식",
+    "hi": "अवचेतन",
+    "ar": "العقل الباطن",
+    "ru": "подсознание",
+    "tr": "bilinçaltı"
    },
    "ex": {
     "es": "El subconsciente influye en nuestras decisiones.",
     "en": "The subconscious influences our decisions."
    },
    "rank": 14492,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10582,26 +10840,27 @@
    "ipa": "ˈakɾe",
    "gl": {
     "es": "con sabor o olor fuerte y picante",
-    "en": "having a strong, sharp taste or smell",
-    "pt": "com sabor ou cheiro forte e picante",
-    "fr": "au goût ou à l'odeur forte et piquante",
-    "de": "mit starkem, scharfem Geschmack oder Geruch",
-    "vi": "có vị hoặc mùi mạnh và cay",
-    "id": "memiliki rasa atau bau yang kuat dan tajam",
-    "th": "มีรสหรือกลิ่นที่แรงและเผ็ด",
-    "zh": "味道或气味强烈且辛辣",
-    "ja": "強い辛い味や匂いがある",
-    "ko": "강하고 매운 맛이나 냄새가 있다",
-    "hi": "तीव्र, तीखा स्वाद या गंध होना",
-    "ar": "لها طعم أو رائحة قوية وحادة",
-    "ru": "имеет сильный, острый вкус или запах",
-    "tr": "güçlü, keskin bir tat veya kokuya sahip"
+    "en": "sharp, acrid",
+    "pt": "acre",
+    "fr": "âcre",
+    "de": "scharf",
+    "vi": "hăng, gắt",
+    "id": "tajam",
+    "th": "ฉุน",
+    "zh": "辛辣的",
+    "ja": "刺激の強い",
+    "ko": "톡 쏘는",
+    "hi": "तीखा",
+    "ar": "حاد",
+    "ru": "едкий",
+    "tr": "keskin"
    },
    "ex": {
     "es": "El queso tiene un sabor acre.",
     "en": "The cheese has a sharp taste."
    },
    "rank": 14509,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10623,26 +10882,27 @@
    "ipa": "toɾˈniʝo",
    "gl": {
     "es": "pieza metálica con rosca para unir objetos",
-    "en": "metal piece with a thread used to join objects",
-    "pt": "peça metálica com rosca para unir objetos",
-    "fr": "pièce métallique à filetage pour assembler des objets",
-    "de": "Metallstück mit Gewinde zum Verbinden von Gegenständen",
-    "vi": "một chi tiết kim loại có ren để nối vật",
-    "id": "bagian logam berulir untuk menyatukan benda",
-    "th": "ชิ้นส่วนโลหะที่มีเกลียวใช้เชื่อมต่อวัตถุ",
-    "zh": "带螺纹的金属件，用于连接物体",
-    "ja": "ねじ山付きの金属部品、物をつなぐためのもの",
-    "ko": "물건을 연결하기 위한 나사산이 있는 금속 부품",
-    "hi": "वस्तुओं को जोड़ने के लिए थ्रेड वाला धातु का टुकड़ा",
-    "ar": "قطعة معدنية ذات خيط لتوصيل الأشياء",
-    "ru": "металлическая деталь с резьбой для соединения предметов",
-    "tr": "nesneleri birleştirmek için dişli metal parça"
+    "en": "screw",
+    "pt": "parafuso",
+    "fr": "vis",
+    "de": "Schraube",
+    "vi": "đinh vít",
+    "id": "sekrup",
+    "th": "สกรู",
+    "zh": "螺丝",
+    "ja": "ねじ",
+    "ko": "나사",
+    "hi": "पेच",
+    "ar": "برغي",
+    "ru": "винт",
+    "tr": "vida"
    },
    "ex": {
     "es": "Necesito un tornillo para arreglar la silla.",
     "en": "I need a screw to fix the chair."
    },
    "rank": 14549,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10663,26 +10923,27 @@
    "ipa": "konteˈneɾ",
    "gl": {
     "es": "tener dentro algo",
-    "en": "to have something inside",
-    "pt": "ter algo dentro",
-    "fr": "avoir quelque chose à l'intérieur",
-    "de": "etwas enthalten",
-    "vi": "có gì đó bên trong",
-    "id": "memiliki sesuatu di dalam",
-    "th": "มีสิ่งของอยู่ข้างใน",
-    "zh": "包含，装有",
-    "ja": "中に何かがある",
-    "ko": "무언가를 안에 가지고 있다",
-    "hi": "के भीतर कुछ होना",
-    "ar": "يحتوي على شيء",
-    "ru": "содержать что‑то",
-    "tr": "içinde bir şey bulundurmak"
+    "en": "to contain",
+    "pt": "conter",
+    "fr": "contenir",
+    "de": "enthalten",
+    "vi": "chứa",
+    "id": "memuat",
+    "th": "บรรจุ",
+    "zh": "装",
+    "ja": "入れる",
+    "ko": "담다",
+    "hi": "रखना",
+    "ar": "يحتوي",
+    "ru": "содержать",
+    "tr": "içermek"
    },
    "ex": {
     "es": "Esta caja puede contener libros.",
     "en": "This box can contain books."
    },
    "rank": 14484,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10707,12 +10968,12 @@
     "vi": "khuấy",
     "pt": "misturar",
     "fr": "mélanger",
-    "de": "mischen",
+    "de": "umrühren",
     "id": "mengaduk",
     "th": "คน",
     "zh": "搅拌",
     "ja": "かき混ぜる",
-    "ko": "섞다",
+    "ko": "젓다",
     "hi": "हिलाना",
     "ar": "يخلط",
     "ru": "перемешивать",
@@ -10723,6 +10984,7 @@
     "en": "I am going to stir the soup."
    },
    "rank": 14565,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10747,11 +11009,11 @@
     "pt": "exclusivamente",
     "fr": "exclusivement",
     "de": "ausschließlich",
-    "id": "khususnya",
+    "id": "khusus",
     "th": "โดยเฉพาะ",
     "zh": "专门",
     "ja": "専ら",
-    "ko": "독점적으로",
+    "ko": "오로지",
     "hi": "केवल",
     "ar": "حصريًا",
     "ru": "исключительно",
@@ -10762,6 +11024,7 @@
     "en": "This product is exclusively for adults."
    },
    "rank": 14638,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10801,6 +11064,7 @@
     "en": "The government decided to collect more taxes this year."
    },
    "rank": 14662,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10843,6 +11107,7 @@
     "en": "Socrates is a famous philosopher."
    },
    "rank": 14678,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10884,6 +11149,7 @@
     "en": "The invention of the telephone changed the world."
    },
    "rank": 14695,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10905,26 +11171,27 @@
    "ipa": "raˈeɾ",
    "gl": {
     "es": "raer: raspar o rasurar la piel",
-    "en": "to scrape, to shave (skin)",
+    "en": "to scratch",
     "vi": "cào, gãi",
-    "pt": "raspar",
+    "pt": "coçar",
     "fr": "gratter",
-    "de": "schaben",
+    "de": "kratzen",
     "id": "menggaruk",
-    "th": "ขูด",
-    "zh": "刮",
-    "ja": "削る",
+    "th": "เกา",
+    "zh": "挠",
+    "ja": "掻く",
     "ko": "긁다",
     "hi": "खरोंचना",
-    "ar": "خدش",
-    "ru": "соскрести",
-    "tr": "kazımak"
+    "ar": "حكّ",
+    "ru": "чесать",
+    "tr": "kaşımak"
    },
    "ex": {
     "es": "El gato se empezó a raer la espalda.",
     "en": "The cat started to scratch its back."
    },
    "rank": 14719,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -10964,6 +11231,7 @@
     "en": "He explained the problem briefly."
    },
    "rank": 14670,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -11006,6 +11274,7 @@
     "en": "The wall surrounds the city."
    },
    "rank": 14914,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -11026,20 +11295,20 @@
    "pos": "v",
    "ipa": "domiˈnaɾ",
    "gl": {
-    "vi": "thống trị",
-    "en": "dominate",
+    "vi": "thành thạo",
+    "en": "to master",
     "es": "dominar",
     "pt": "dominar",
-    "fr": "dominer",
+    "fr": "maîtriser",
     "de": "beherrschen",
     "id": "menguasai",
-    "th": "ครอบงำ",
-    "zh": "支配",
-    "ja": "支配する",
-    "ko": "지배하다",
-    "hi": "वश में करना",
-    "ar": "يسيطر على",
-    "ru": "доминировать",
+    "th": "เชี่ยวชาญ",
+    "zh": "精通",
+    "ja": "習得する",
+    "ko": "숙달하다",
+    "hi": "महारत हासिल करना",
+    "ar": "يتقن",
+    "ru": "владеть в совершенстве",
     "tr": "hakim olmak"
    },
    "ex": {
@@ -11047,6 +11316,7 @@
     "en": "I want to master Spanish."
    },
    "rank": 14971,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -11088,6 +11358,7 @@
     "en": "I visited the mall's aquarium."
    },
    "rank": 14979,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -11106,10 +11377,10 @@
    "word": "parálisis",
    "pos": "n",
    "gender": "f",
-   "plural": "parálisis",
+   "unc": true,
    "ipa": "paˈɾalisis",
    "gl": {
-    "vi": "liệt dạ",
+    "vi": "chứng liệt",
     "en": "paralysis",
     "es": "parálisis",
     "pt": "paralisia",
@@ -11130,6 +11401,7 @@
     "en": "Paralysis prevented him from walking."
    },
    "rank": 15019,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -11150,20 +11422,20 @@
    "pos": "v",
    "ipa": "pinˈtaɾ",
    "gl": {
-    "vi": "vẽ",
-    "en": "paint",
+    "vi": "sơn",
+    "en": "to paint",
     "es": "pintar",
     "pt": "pintar",
     "fr": "peindre",
-    "de": "malen",
-    "id": "melukis",
-    "th": "วาดภาพ",
-    "zh": "画",
-    "ja": "描く",
-    "ko": "그리다",
-    "hi": "चित्र बनाना",
-    "ar": "يرسم",
-    "ru": "рисовать",
+    "de": "streichen",
+    "id": "mengecat",
+    "th": "ทาสี",
+    "zh": "粉刷",
+    "ja": "塗る",
+    "ko": "칠하다",
+    "hi": "रंगना",
+    "ar": "يدهن",
+    "ru": "красить",
     "tr": "boyamak"
    },
    "ex": {
@@ -11172,6 +11444,7 @@
    },
    "exForm": "pinto",
    "rank": 15043,
+   "cefr": "C2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

@@ -140,6 +140,8 @@ Add **have + past participle**:
 
 ![](media:@s2 "The deduction lesson moves from must be and can't be to must have and might have, the forms used for conclusions about the past")
 
+For a fuller drill on must have, might have and can't have, with clues for choosing the right certainty level, read [modals of deduction](/en/blog/modals-of-deduction/).
+
 ## Modal verbs in writing and exams
 
 In **IELTS Writing Task 2** and academic writing, modals of possibility are a key tool for measured claims: *This policy **could** reduce traffic in city centres* sounds more academic than *This policy will reduce traffic*. Our guide to [hedging in academic writing](/en/blog/hedging-in-academic-writing/) shows how to use *may*, *might* and *could* without weakening every sentence. In the **TOEFL Academic Discussion** task, a clear position plus one carefully hedged claim works well; see our [TOEFL Academic Discussion guide](/en/blog/toefl-academic-discussion-writing/).

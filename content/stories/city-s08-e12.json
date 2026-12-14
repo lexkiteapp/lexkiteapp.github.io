@@ -1,0 +1,551 @@
+{
+ "id": "city-s08-e12",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 12,
+ "level": "B1",
+ "title": "The First Day",
+ "summary": "On her first day Emma welcomes another newcomer and uses what she has learned.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-37050a88",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Helen": "ama",
+  "Maya": "ama",
+  "Ben": "carlos",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Familiar Door",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "My first day finally feels real.",
+     "img": "c1-p01-81622770",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Welcome to the team, Emma.",
+     "img": "c1-p02-f065e21a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you. Where should I begin my training?",
+     "img": "c1-p03-c886c52b",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Your mentor will explain the routine.",
+     "img": "c1-p04-3ae10f40",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "I will be your mentor this week.",
+     "img": "c1-p05-0c928313",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate the guidance.",
+     "img": "c1-p06-5ee18ce9",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Here is your badge and a welcome kit.",
+     "img": "c1-p07-ab4eed7a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I recognize this box from our team task.",
+     "img": "c1-p08-3c4c5623",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your suggestion helped us improve the welcome kit.",
+     "img": "c1-p09-1da0f568",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we include a guide for every newcomer?",
+     "img": "c1-p10-784b75e4",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Certainly. Clear guidance makes a difference.",
+     "img": "c1-p11-e6b6e909",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I remember how confusing this entrance was.",
+     "img": "c1-p12-ef89d6fc",
+     "h": 720
+    }
+   ],
+   "words": [
+    "welcome",
+    "mentor",
+    "routine",
+    "guidance",
+    "badge",
+    "newcomer",
+    "guide"
+   ],
+   "quiz": [
+    {
+     "q": "Who is Emma’s mentor?",
+     "options": [
+      "Maya",
+      "Ben",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "What does Emma recognize?",
+     "options": [
+      "A coat",
+      "The welcome box",
+      "A bicycle"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The welcome box\"."
+    },
+    {
+     "q": "What marks the entrance?",
+     "options": [
+      "A star",
+      "A triangle",
+      "A blue circle"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A blue circle\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What symbol marks the entrance?"
+   },
+   "say": {
+    "q": "Say this in English: Can we include a guide for every newcomer?",
+    "a": [
+     "Can we include a guide for every newcomer?"
+    ]
+   }
+  },
+  {
+   "title": "Learning the Routine",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Our routine begins with a short team meeting.",
+     "img": "c2-p01-18a765f5",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Welcome! Your training starts with this printer.",
+     "img": "c2-p02-3cd8fb0a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I hope it remembers my sandwich story.",
+     "img": "c2-p03-cccd28c3",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Your badge opens the staff room too.",
+     "img": "c2-p04-a0b64d4f",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Please observe how Ben checks each document.",
+     "img": "c2-p05-35d02fe5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can observe first, then try it myself.",
+     "img": "c2-p06-b00c5733",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Exactly. Ask for guidance whenever you need it.",
+     "img": "c2-p07-6fc294fe",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would like some feedback after my attempt.",
+     "img": "c2-p08-854cf2d6",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Excellent. You selected only one copy.",
+     "img": "c2-p09-b778de6d",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "That is good progress for your first morning.",
+     "img": "c2-p10-14281f90",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This training makes me feel more confident.",
+     "img": "c2-p11-9e1ffb29",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Your sandwich can finally retire.",
+     "img": "c2-p12-e46b1aab",
+     "h": 720
+    }
+   ],
+   "words": [
+    "routine",
+    "welcome",
+    "badge",
+    "observe",
+    "guidance",
+    "feedback",
+    "progress",
+    "confident"
+   ],
+   "quiz": [
+    {
+     "q": "What does Ben demonstrate?",
+     "options": [
+      "A bicycle",
+      "A printer",
+      "A coffee machine"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A printer\"."
+    },
+    {
+     "q": "How many copies does Emma print?",
+     "options": [
+      "Twenty",
+      "Two",
+      "One"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"One\"."
+    },
+    {
+     "q": "What is on the sheet?",
+     "options": [
+      "A sunflower",
+      "A map",
+      "A sandwich"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A sunflower\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "How many printed sheets is Emma holding?"
+   },
+   "say": {
+    "q": "Say this in English: I would like some feedback after my attempt.",
+    "a": [
+     "I would like some feedback after my attempt."
+    ]
+   }
+  },
+  {
+   "title": "Someone at the Wrong Door",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "I think I have arrived at the wrong entrance.",
+     "img": "c3-p01-d6e9a220",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Are you joining the training session today?",
+     "img": "c3-p02-c7f39f16",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, I am a newcomer to this department.",
+     "img": "c3-p03-b3f75df4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let me show you the correct entrance.",
+     "img": "c3-p04-bc94623a",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I would appreciate some guidance.",
+     "img": "c3-p05-521006ef",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your mentor will give you a badge near reception.",
+     "img": "c3-p06-779d55ad",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Should I observe the team before starting?",
+     "img": "c3-p07-fbc04f7b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, that helped me understand the routine.",
+     "img": "c3-p08-f450ee77",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "This guide makes the route much clearer.",
+     "img": "c3-p09-ee5f43d8",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Every newcomer deserves a friendly welcome.",
+     "img": "c3-p10-7bdcfb85",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Is this tiny mug part of the kit?",
+     "img": "c3-p11-8f8bec14",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Only if your new colleague is a mouse.",
+     "img": "c3-p12-5d79750e",
+     "h": 720
+    }
+   ],
+   "words": [
+    "newcomer",
+    "guidance",
+    "mentor",
+    "badge",
+    "observe",
+    "routine",
+    "guide",
+    "welcome"
+   ],
+   "quiz": [
+    {
+     "q": "Why is Leo confused?",
+     "options": [
+      "He lost his lunch",
+      "He forgot his name",
+      "He reached the wrong entrance"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"He reached the wrong entrance\"."
+    },
+    {
+     "q": "What does Emma show Leo?",
+     "options": [
+      "A guide",
+      "A contract",
+      "A phone"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A guide\"."
+    },
+    {
+     "q": "What does Leo hold at the end?",
+     "options": [
+      "A large plate",
+      "A tiny mug",
+      "A pen"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Is this tiny mug part of the kit?\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What tiny object does Leo hold?"
+   },
+   "say": {
+    "q": "Say this in English: Let me show you the correct entrance.",
+    "a": [
+     "Let me show you the correct entrance."
+    ]
+   }
+  },
+  {
+   "title": "A Place to Belong",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Maya tells me you helped a newcomer today.",
+     "img": "c4-p01-5fbf9079",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I remembered my own first visit.",
+     "img": "c4-p02-6a4cb66d",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "That shows real progress since your interview.",
+     "img": "c4-p03-34511189",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could I receive feedback on my first day?",
+     "img": "c4-p04-81b9205c",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Your mentor noticed your patience and initiative.",
+     "img": "c4-p05-37d429ce",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Your progress is clear, especially when helping others.",
+     "img": "c4-p06-9c353a7a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I still have much to learn about this role.",
+     "img": "c4-p07-b9cb0bbb",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "That attitude will help you grow.",
+     "img": "c4-p08-36d85de4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I will use your feedback to improve the guide.",
+     "img": "c4-p09-4ede440d",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "You belong here, Emma. Welcome aboard.",
+     "img": "c4-p10-5dc7750f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I feel confident enough to face another challenge.",
+     "img": "c4-p11-e4131d91",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Tomorrow, I can help someone else feel confident too.",
+     "img": "c4-p12-67f30071",
+     "h": 810
+    }
+   ],
+   "words": [
+    "newcomer",
+    "progress",
+    "feedback",
+    "mentor",
+    "guide",
+    "welcome",
+    "confident"
+   ],
+   "quiz": [
+    {
+     "q": "What does Helen praise?",
+     "options": [
+      "Emma’s patience and initiative",
+      "Her sandwich",
+      "Her shoes"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Emma’s patience and initiative\"."
+    },
+    {
+     "q": "Where does Emma put the map?",
+     "options": [
+      "In a mug",
+      "In the yellow folder",
+      "Under a chair"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"In the yellow folder\"."
+    },
+    {
+     "q": "What does Emma want to do tomorrow?",
+     "options": [
+      "Leave the city",
+      "Buy a printer",
+      "Help someone else"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Tomorrow, I can help someone else feel confident too.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What color is the folder?"
+   },
+   "say": {
+    "q": "Say this in English: I will use your feedback to improve the guide.",
+    "a": [
+     "I will use your feedback to improve the guide."
+    ]
+   }
+  }
+ ]
+}

@@ -14,21 +14,21 @@
       theme: {
         extend: {
           colors: {
-            canvas: '#0E191C',
-            deepTeal: '#0F3D3E',
+            canvas: '#0F1C1D',
+            deepTeal: '#CDEFEA',
             tealAccent: '#4FD1C5',
-            tealSoft: '#E6F4F1',
-            tealSurface: '#0E191C',
-            coral: '#F2553B',
-            coralSoft: '#FDF2F0',
-            borderWarm: '#EADEC8',
-            cardBg: '#162528',
-            inkPrimary: '#152528',
-            inkSecondary: '#4A6265',
-            inkMuted: '#7A9193',
-            amberLedge: '#B78900',
+            tealSoft: '#14403F',
+            tealSurface: '#123536',
+            coral: '#FF8A75',
+            coralSoft: '#3A1F1C',
+            borderWarm: '#2B4547',
+            cardBg: '#16282A',
+            inkPrimary: '#E8F1F0',
+            inkSecondary: '#A9C0C2',
+            inkMuted: '#93AEB0',
+            amberLedge: '#F4BF40',
             amberBase: '#F59E0B',
-            amberSoft: '#0E191C'
+            amberSoft: '#3A2E12'
           },
           fontFamily: {
             sans: ['"Nunito Sans"', '"Plus Jakarta Sans"', 'sans-serif'],
@@ -40,8 +40,8 @@
   </script>
   <style>
     body {
-      background-color: #FBF7F1;
-      color: #152528;
+      background-color: #0F1C1D;
+      color: #E8F1F0;
       font-family: 'Plus Jakarta Sans', sans-serif;
       -webkit-font-smoothing: antialiased;
       margin: 0;
@@ -55,50 +55,50 @@
     }
     /* Lexkite tactile ledge & depth */
     .tactile-card {
-      background: #FFFFFF;
-      border: 1.5px solid #EADEC8;
-      box-shadow: 0 3px 0 0 #EADEC8;
+      background: #16282A;
+      border: 1.5px solid #2B4547;
+      box-shadow: 0 3px 0 0 #2B4547;
       border-radius: 16px;
     }
     .tactile-btn-primary {
-      background-color: #0F3D3E;
-      color: #FFFFFF;
-      border: 1.5px solid #092627;
-      box-shadow: 0 3px 0 0 #092627;
+      background-color: #CDEFEA;
+      color: #16282A;
+      border: 1.5px solid #9ADFD6;
+      box-shadow: 0 3px 0 0 #9ADFD6;
       border-radius: 12px;
       transition: all 0.1s ease;
     }
     .tactile-btn-primary:active {
       transform: translateY(2px);
-      box-shadow: 0 1px 0 0 #092627;
+      box-shadow: 0 1px 0 0 #9ADFD6;
     }
     .tactile-btn-secondary {
-      background-color: #FFFFFF;
-      color: #0F3D3E;
-      border: 1.5px solid #EADEC8;
-      box-shadow: 0 2.5px 0 0 #EADEC8;
+      background-color: #16282A;
+      color: #CDEFEA;
+      border: 1.5px solid #2B4547;
+      box-shadow: 0 2.5px 0 0 #2B4547;
       border-radius: 12px;
       transition: all 0.1s ease;
     }
     .tactile-btn-secondary:active {
       transform: translateY(1.5px);
-      box-shadow: 0 1px 0 0 #EADEC8;
+      box-shadow: 0 1px 0 0 #2B4547;
     }
     .tactile-chip {
-      border: 1.5px solid #EADEC8;
-      box-shadow: 0 2px 0 0 #EADEC8;
+      border: 1.5px solid #2B4547;
+      box-shadow: 0 2px 0 0 #2B4547;
       border-radius: 20px;
       transition: all 0.1s ease;
     }
     .tactile-chip:active {
       transform: translateY(1px);
-      box-shadow: 0 1px 0 0 #EADEC8;
+      box-shadow: 0 1px 0 0 #2B4547;
     }
     .tactile-chip.active {
-      background-color: #0F3D3E;
-      color: #FFFFFF;
-      border-color: #092627;
-      box-shadow: 0 2px 0 0 #092627;
+      background-color: #CDEFEA;
+      color: #16282A;
+      border-color: #9ADFD6;
+      box-shadow: 0 2px 0 0 #9ADFD6;
     }
     .no-scrollbar::-webkit-scrollbar {
       display: none;
@@ -107,6 +107,7 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
+      .text-white{color:#0B2B2A!important}
   </style>
 </head>
 <body class="bg-canvas min-h-screen flex justify-center selection:bg-tealAccent selection:text-white">
@@ -146,7 +147,7 @@
             type="text" 
             value="depend" 
             placeholder="Search preposition or verb..." 
-            class="w-full h-11 pl-11 pr-24 bg-cardBg rounded-xl border-[1.5px] border-borderWarm text-[15px] font-bold text-deepTeal placeholder:text-inkMuted focus:outline-none focus:border-tealAccent shadow-[0_2px_0_0_#EADEC8]"
+            class="w-full h-11 pl-11 pr-24 bg-cardBg rounded-xl border-[1.5px] border-borderWarm text-[15px] font-bold text-deepTeal placeholder:text-inkMuted focus:outline-none focus:border-tealAccent shadow-[0_2px_0_0_#2B4547]"
           />
           <div class="absolute right-2 flex items-center gap-1">
             <button class="w-7 h-7 rounded-lg flex items-center justify-center text-inkMuted hover:text-deepTeal" aria-label="Clear search">
@@ -186,9 +187,9 @@
       </section>
 
       <!-- Friendly Study Tip Line -->
-      <div class="bg-amberSoft border border-[#FFDF9E] rounded-xl px-3.5 py-2.5 flex items-start gap-2.5">
-        <span class="material-symbols-rounded text-[#B78900] text-[19px] shrink-0 mt-0.5">lightbulb</span>
-        <p class="text-[12.5px] leading-snug text-[#92400E] font-medium">
+      <div class="bg-amberSoft border border-[#5B4300] rounded-xl px-3.5 py-2.5 flex items-start gap-2.5">
+        <span class="material-symbols-rounded text-[#F4BF40] text-[19px] shrink-0 mt-0.5">lightbulb</span>
+        <p class="text-[12.5px] leading-snug text-[#FFDF9E] font-medium">
           <strong class="font-bold">Study tip:</strong> In 85% of exam errors, learners use <em class="not-italic text-coral font-bold">"depend of"</em> directly translated from French, Spanish, or Vietnamese. In English, it is always <strong class="text-deepTeal underline decoration-tealAccent decoration-2">depend ON</strong>.
         </p>
       </div>
@@ -458,7 +459,7 @@
       <section class="tactile-card p-4 bg-tealSoft/40 border-tealAccent/40">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2.5">
-            <div class="w-10 h-10 rounded-xl bg-deepTeal text-white flex items-center justify-center shadow-[0_2px_0_0_#092627]">
+            <div class="w-10 h-10 rounded-xl bg-deepTeal text-white flex items-center justify-center shadow-[0_2px_0_0_#9ADFD6]">
               <span class="material-symbols-rounded text-[22px]">style</span>
             </div>
             <div>

@@ -30,6 +30,7 @@ public struct TeacherView: View {
 /// Draws one `TeacherScene` (pure values). Poster space 1108×960 → aspect-fit, bottom-aligned in `size`.
 enum TeacherPainter {
     static func draw(_ s: TeacherScene, in g: inout GraphicsContext, size: CGSize) {
+        if !s.photos.isEmpty { TeacherPhotoArt.draw(s.photos, who: s.who, breath: s.breath, in: &g, size: size); return }
         let W = s.size.width, H = s.size.height
         guard W > 0, H > 0, size.width > 0, size.height > 0 else { return }
         let sc = min(size.width / W, size.height / H), ox = (size.width - W * sc) / 2, oy = size.height - H * sc

@@ -37,6 +37,7 @@
     "en": "Be careful when crossing the street."
    },
    "rank": 379,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -76,6 +77,7 @@
     "en": "I am going out although it is raining."
    },
    "rank": 405,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -116,6 +118,7 @@
     "en": "My bedroom is upstairs."
    },
    "rank": 420,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -157,6 +160,7 @@
     "en": "Exercising is good for the body."
    },
    "rank": 435,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -196,6 +200,7 @@
     "en": "The children are playing downstairs."
    },
    "rank": 462,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -235,6 +240,7 @@
     "en": "The weather is bad today."
    },
    "rank": 476,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -277,6 +283,7 @@
     "en": "I bought a pair of shoes."
    },
    "rank": 509,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -316,6 +323,7 @@
     "en": "Also, my brother is coming."
    },
    "rank": 541,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

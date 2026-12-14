@@ -109,6 +109,21 @@ export const REG = {
    "lease": false
   },
   {
+   "id": "audio-v3",
+   "workflow": "audio-v3.yml",
+   "cron": [
+    "41 */4 * * *"
+   ],
+   "priority": "render",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 200,
+   "est": {},
+   "lease": false,
+   "_note": "Giọng chatterbox-clone hàng loạt (LX-1016): ≤10 shard song song; chỉ chạy khi biến repo AUDIO_V3_AUTO=1 (docs/TTS-BENCH.md)"
+  },
+  {
    "id": "web-merge-daily",
    "workflow": "web-merge-daily.yml",
    "cron": [
@@ -1726,6 +1741,20 @@ export const REG = {
    "minutes": 8,
    "lease": false,
    "_note": "16/11: native-qa --online đủ mọi hàng L1 mỗi đêm (PR chỉ dịch ngược hàng đổi); gtx miễn phí, chỉ đọc"
+  },
+  {
+   "id": "native-ios-nightly",
+   "workflow": "native-ios.yml",
+   "cron": [
+    "20 21 * * *"
+   ],
+   "priority": "reports",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 45,
+   "lease": false,
+   "_note": "13/12: bắt lệch iOS do commit máy [skip ci] (gen-sync, Xưởng nội dung đêm)"
   },
   {
    "id": "social-metrics",

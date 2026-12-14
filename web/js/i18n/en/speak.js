@@ -1,5 +1,7 @@
 /* English UI – Play & Speak (#/speak, cờ speak_pack; lazy group, LAZY in scripts/build-i18n.sh) */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D.en = Object.assign(D.en || {}, {
+"Nhập vai với {n}": "Role-play with {n}",
+"Nhập vai với Carlos": "Role-play with Carlos",
 "Bước {n}/{m}": "Step {n} of {m}",
 "{n}/{m} xong": "{n} / {m} done",
 "mẫu câu đã thuộc": "phrases mastered",

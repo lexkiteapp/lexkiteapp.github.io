@@ -1,0 +1,568 @@
+{
+ "id": "city-s07-e02",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 2,
+ "level": "A1",
+ "title": "The Wrong Bouquet",
+ "summary": "A bouquet reaches the wrong shop, and the shape of a vase shows who owns it.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-82b428a5",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama",
+  "Leo": "carlos",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Wrong Bouquet",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Where is the flower shop?",
+     "img": "c1-p01-5863b6e7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is the shop.",
+     "img": "c1-p02-9a22f62e",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Can I put this box here?",
+     "img": "c1-p03-7326afc7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the red flower?",
+     "img": "c1-p04-99f02587",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, but look at the green ribbon.",
+     "img": "c1-p05-6c18d1d2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is the vase?",
+     "img": "c1-p06-494656a2",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The vase is at the bakery.",
+     "img": "c1-p07-8002779a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I bring it back?",
+     "img": "c1-p08-6dcd1b69",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Please bring the flowers, too.",
+     "img": "c1-p09-a3d88f11",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did you send the wrong flowers?",
+     "img": "c1-p10-b20244b6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I did not send that red flower.",
+     "img": "c1-p11-ae4b6049",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The bakery is near here.",
+     "img": "c1-p12-17e19675",
+     "h": 810
+    }
+   ],
+   "words": [
+    "flower",
+    "shop",
+    "put",
+    "red",
+    "green",
+    "vase",
+    "bring",
+    "send",
+    "near"
+   ],
+   "quiz": [
+    {
+     "q": "Where are they?",
+     "options": [
+      "Florist",
+      "Park",
+      "Bank"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Florist\"."
+    },
+    {
+     "q": "What color is the ribbon?",
+     "options": [
+      "Blue",
+      "Green",
+      "Pink"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Yes, but look at the green ribbon.\""
+    },
+    {
+     "q": "Where is the vase?",
+     "options": [
+      "Library",
+      "Home",
+      "Bakery"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"The vase is at the bakery.\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What color is the ribbon?"
+   },
+   "say": {
+    "q": "Ask where a shop is.",
+    "a": [
+     "Where is the flower shop?",
+     "Where is the shop?"
+    ]
+   }
+  },
+  {
+   "title": "Two Green Ribbons",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "The cake shop is not far.",
+     "img": "c2-p01-f1193454",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can I bring you some cake?",
+     "img": "c2-p02-b3dc8fcd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the flower box?",
+     "img": "c2-p03-4345b10c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Here is the vase with water.",
+     "img": "c2-p04-f3febb4e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this the green ribbon?",
+     "img": "c2-p05-fff1487a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, but the red flowers are missing.",
+     "img": "c2-p06-15fb1665",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I put the vase near the window.",
+     "img": "c2-p07-64da7511",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I take a photo?",
+     "img": "c2-p08-26c5540d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Please do not take the vase yet.",
+     "img": "c2-p09-3884e680",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who did you send the cake to?",
+     "img": "c2-p10-cf81d8f9",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Nora lives near the park.",
+     "img": "c2-p11-43dfc04a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is her house far from here?",
+     "img": "c2-p12-aa6565a1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "shop",
+    "far",
+    "bring",
+    "flower",
+    "vase",
+    "water",
+    "green",
+    "red",
+    "put",
+    "near",
+    "take",
+    "send"
+   ],
+   "quiz": [
+    {
+     "q": "What flowers are in the vase?",
+     "options": [
+      "Yellow tulips",
+      "Red roses",
+      "White lilies"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Yellow tulips\"."
+    },
+    {
+     "q": "Who works here?",
+     "options": [
+      "Victor",
+      "Leo",
+      "Nora"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What does James take?",
+     "options": [
+      "A cake",
+      "A vase",
+      "A photo"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Can I take a photo?\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What shape is the blue vase?"
+   },
+   "say": {
+    "q": "Ask permission to take a photo.",
+    "a": [
+     "Can I take a photo?",
+     "Can I take a picture?"
+    ]
+   }
+  },
+  {
+   "title": "The Shape of a Vase",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Here is the red flower you want.",
+     "img": "c3-p01-5a9d29f7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I look at the vase?",
+     "img": "c3-p02-53c345fe",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, but please put it here.",
+     "img": "c3-p03-b456f04c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is water in this vase.",
+     "img": "c3-p04-ec74f7fd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The green ribbon is the same.",
+     "img": "c3-p05-f884dfc4",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "My blue vase is not here.",
+     "img": "c3-p06-792c0717",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did Maya send this tall vase?",
+     "img": "c3-p07-78a3e236",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I can bring it back.",
+     "img": "c3-p08-0560cfc6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we take it to Maya?",
+     "img": "c3-p09-d799846e",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Please put the water in the sink.",
+     "img": "c3-p10-bd2907e2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The shop is not far away.",
+     "img": "c3-p11-8ba1fde0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can bring your blue vase home.",
+     "img": "c3-p12-b59e96df",
+     "h": 810
+    }
+   ],
+   "words": [
+    "flower",
+    "red",
+    "vase",
+    "put",
+    "water",
+    "green",
+    "send",
+    "bring",
+    "take",
+    "shop",
+    "far",
+    "sink"
+   ],
+   "quiz": [
+    {
+     "q": "What shape is Nora’s usual vase?",
+     "options": [
+      "Square",
+      "Round",
+      "Tall"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Round\"."
+    },
+    {
+     "q": "What color are the roses?",
+     "options": [
+      "Red",
+      "Yellow",
+      "Blue"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Red\"."
+    },
+    {
+     "q": "Where does the water go?",
+     "options": [
+      "Floor",
+      "Garden",
+      "Sink"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Please put the water in the sink.\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "Which vase is tall?"
+   },
+   "say": {
+    "q": "Offer to return an item.",
+    "a": [
+     "Can we take it to Maya?",
+     "We can bring it back."
+    ]
+   }
+  },
+  {
+   "title": "A Flower Inside",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Here is the flower for Leo.",
+     "img": "c4-p01-6a799a55",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I bring it to his shop?",
+     "img": "c4-p02-553d408c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, please take this box, too.",
+     "img": "c4-p03-1a0b019c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the blue vase now?",
+     "img": "c4-p04-ae9869d0",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here it is, near the window.",
+     "img": "c4-p05-02e8ab3d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I put fresh water inside?",
+     "img": "c4-p06-8da6ab1e",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Wait, look inside the vase first.",
+     "img": "c4-p07-d7ca4c1f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a flower inside!",
+     "img": "c4-p08-aec13e22",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this the same wooden flower?",
+     "img": "c4-p09-78b77588",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Who can send us these little flowers?",
+     "img": "c4-p10-065871f2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Nora lives near here, not far.",
+     "img": "c4-p11-869038aa",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's bring her vase home.",
+     "img": "c4-p12-e00f5bfd",
+     "h": 810
+    }
+   ],
+   "words": [
+    "flower",
+    "shop",
+    "bring",
+    "take",
+    "vase",
+    "near",
+    "water",
+    "put",
+    "send",
+    "far"
+   ],
+   "quiz": [
+    {
+     "q": "What is inside the blue vase?",
+     "options": [
+      "A key",
+      "A wooden sunflower",
+      "A coin"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A wooden sunflower\"."
+    },
+    {
+     "q": "Who gets the red roses?",
+     "options": [
+      "Leo",
+      "Nora",
+      "Victor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "How many tokens are shown?",
+     "options": [
+      "One",
+      "Three",
+      "Two"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Two\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is inside the empty blue vase?"
+   },
+   "say": {
+    "q": "Ask about a mysterious object.",
+    "a": [
+     "Is this the same wooden flower?",
+     "Where is this flower from?"
+    ]
+   }
+  }
+ ]
+}

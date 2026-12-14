@@ -144,6 +144,8 @@ Mixed conditionals are a natural way to show grammatical range in **IELTS Speaki
 
 In formal writing you can drop *if* and invert the subject and auxiliary:
 
+Other triggers beyond conditionals are covered in our guide to [inversion in English](/en/blog/inversion-in-english/).
+
 - *Had I known about the problem, I would have acted sooner.* (= If I had known)
 - *Were the government to raise taxes, consumption would fall.* (= If the government raised taxes)
 - *Should you require further information, please contact us.* (= If you require)

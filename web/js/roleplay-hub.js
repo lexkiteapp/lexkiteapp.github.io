@@ -14,7 +14,7 @@
       const card = x => ({ em: x.em, lv: R.lvOf(x)[0] + '–' + R.lvOf(x)[2], name: R.nm(x), title: x.title, turns: t('{n} lượt', { n: x.turns.length }), href: '#/roleplay/' + x.id, startL: t('Bắt đầu hội thoại') + ': ' + R.nm(x) });
       const daily = list.filter(R.daily).map(card), work = list.filter(x => !R.daily(x)).map(card), pick = list[Math.floor(Math.random() * list.length)];
       ST2.mount(view, 'roleplay-list', {
-        title: t('Hội thoại đóng vai'), pill: 'Ama', sub: t('Đóng vai hội thoại với AI – từ tình huống hằng ngày (A1–A2) đến công sở: nói bằng micro hoặc gõ phím, nhận điểm và câu viết lại hay hơn.'),
+        title: t('Hội thoại đóng vai'), pill: self.Chars ? Chars.name('ama', 1) : 'AI', sub: t('Đóng vai hội thoại với AI – từ tình huống hằng ngày (A1–A2) đến công sở: nói bằng micro hoặc gõ phím, nhận điểm và câu viết lại hay hơn.'),
         lvL: t('Trình độ'), lvs: ['A1', 'A2', 'B1'].map((a, i) => ({ i, on: i === L, name: a + ' / ' + R.LV[i] })),
         h1: t('Tình huống hằng ngày'), l1: 'A1 – B1', n1: t('{n} tình huống', { n: daily.length }), h2: t('Công sở'), l2: 'B1 – C1', n2: t('{n} tình huống', { n: work.length }), daily, work,
         note: R.signedIn() ? t('AI trên máy (Chrome) hoặc AI miễn phí của Lexkite sẽ đóng vai. Hết lượt AI thì dùng kịch bản soạn sẵn.') : t('Khách: {n} hội thoại có AI mỗi ngày, sau đó dùng kịch bản soạn sẵn. Đăng nhập để luyện với AI nhiều hơn.', { n: R.GUEST_AI }),

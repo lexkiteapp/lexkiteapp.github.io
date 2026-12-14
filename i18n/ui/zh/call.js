@@ -28,6 +28,7 @@
 "Dừng nghe":"停止聆听",
 "Gõ câu trả lời":"输入你的回答",
 "Gọi cho Ama & Carlos":"给 Ama 和 Carlos 打电话",
+"Gọi cho {a} & {b}":"给 {a} 和 {b} 打电话",
 "Gọi hỏi thuê căn hộ":"打电话咨询租房",
 "Gọi ngay":"立即通话",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"来自设备端语法检查器（Harper）的额外建议。",

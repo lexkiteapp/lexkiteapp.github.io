@@ -151,6 +151,11 @@
   g.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && flushVo());
   g.addEventListener('pagehide', flushVo);
   if (offOn()) setTimeout(() => call('resume'), 15000); // lần trước chưa tải xong → tiếp tục âm thầm
+  // 🌙 Phiên ngoại tuyến (D13): 1 lần/ngày, 25 s sau khi mở, cất sẵn phiên hôm nay + ngày mai (≤ 6 MB, js/audio-offline.js session). KHÔNG chạy: mạng di động/tiết kiệm dữ liệu/2g, ngoại tuyến, add-on;
+  // tắt: localStorage lk.sess = '0' hoặc config sess_pre = false. Ghi ngày chỉ khi SW trả kết quả (lỗi → lần mở sau thử lại). Test: scripts/test/sw-session.mjs
+  const sessDay = () => new Date().toDateString(), cn = (g.navigator && navigator.connection) || {};
+  const sessOk = () => { try { if (localStorage.getItem('lk.sess') === '0' || localStorage.getItem('lk.sessDay') === sessDay()) return false; const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'); if (c && c.v && (c.v.sess_pre === false || c.v.sess_pre === 'false')) return false; } catch (e) { return false; } return offline.supported() && navigator.onLine !== false && !cn.saveData && cn.type !== 'cellular' && !/2g$/.test(String(cn.effectiveType || '')); };
+  if (g.document && sessOk()) setTimeout(() => sessOk() && call('session').then(r => { if (r && r.n >= 0) try { localStorage.setItem('lk.sessDay', sessDay()); if (r.n && g.App && App.habTrack) App.habTrack('off_pre'); } catch (e) { /* bỏ qua */ } }), 25000);
   Object.assign(api, { flushVo, unlock, play, preload, isVoice, offline, silent: SILENT, isUnlocked: () => unlocked, el: borrow, blocked, poolSize: () => pool.length });
   g.LKAudio = api;
 })(typeof self !== 'undefined' ? self : globalThis);

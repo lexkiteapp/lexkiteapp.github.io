@@ -1,0 +1,670 @@
+{
+ "personal-pronouns-olla": {
+  "t": "minä olen, sinä olet, hän on – ben ...im, sen ...sin, o ...dir",
+  "x": "Olla (olmak) Fince'nin en yaygın fiilidir ve her kişide değişir: minä olen, sinä olet, hän on, me olemme, te olette, he ovat. hän sözcüğünün hem 'o (erkek)' hem 'o (kadın)' anlamına geldiğine dikkat edin. \"Sinä olet ystävällinen.\" (Sen arkadaş canlısısın.) \"He ovat kotona.\" (Onlar evde.) \"Me olemme täällä.\" (Biz buradayız.) Sık yapılan hata: her kişide on kullanmak, örneğin 'Minä on väsynyt'; doğrusu \"Minä olen väsynyt.\" (Yorgunum.) İpucu: altı biçimi tek bir zincir olarak öğrenin, çünkü ek kişiyi gösterir."
+ },
+ "olla-negative": {
+  "t": "en ole, et ole, ei ole – olla'nın olumsuzu",
+  "x": "'Değilim, değil' demek için Fince kişiye göre değişen bir olumsuzluk fiili ve ardından ole kullanır: en ole, et ole, ei ole, emme ole, ette ole, eivät ole. ole sözcüğü hiç değişmez. \"Hän ei ole kotona.\" (O evde değil.) \"Me emme ole myöhässä.\" (Biz geç kalmadık.) \"Minä en ole väsynyt.\" (Ben yorgun değilim.) Sık yapılan hata: her kişide ei kullanmak, örneğin 'Minä ei ole kotona'; doğrusu \"Minä en ole kotona.\" (Evde değilim.) İpucu: kişiyi olumsuzluk fiili taşır, bu yüzden ole aynı kalır."
+ },
+ "verb-type-1-present": {
+  "t": "puhua – 1. tip fiil, geniş/şimdiki zaman",
+  "x": "1. tip fiiller sözlük biçiminde iki ünlüyle biter, örneğin puhua, asua ve katsoa. Gövdeyi bulmak için son ünlüyü atın (puhu-) ve şu ekleri ekleyin: -n, -t, gövde ünlüsünün ikilenmesi, -mme, -tte, -vat. \"Me asumme Helsingissä.\" (Biz Helsinki'de yaşıyoruz.) \"Te katsotte televisiota.\" (Siz televizyon izliyorsunuz.) \"Hän puhuu suomea.\" (O Fince konuşuyor.) Sık yapılan hata: hän'dan sonra mastar biçimini bırakmak, örneğin 'Hän puhua suomea'; doğrusu \"Hän puhuu suomea.\" Bir başka hata he ile puhuu kullanmaktır; doğrusu \"He puhuvat suomea.\" İpucu: he her zaman -vat ile biter."
+ },
+ "verb-type-2-present": {
+  "t": "syödä – 2. tip fiil, geniş/şimdiki zaman",
+  "x": "2. tip fiiller -da veya -dä ile biter, örneğin syödä, juoda ve käydä. Gövdeyi bulmak için -da/-dä'yı atın (syö-) ve şunları ekleyin: -n, -t, üçüncü tekil kişide hiçbir şey, -mme, -tte, -vät. \"Sinä juot kahvia.\" (Sen kahve içiyorsun.) \"Me käymme kaupassa.\" (Biz markete gidiyoruz.) \"Hän syö leipää.\" (O ekmek yiyor.) Sık yapılan hata: mastarı korumak, örneğin 'Hän syödä leipää'; doğrusu \"Hän syö leipää.\" Bir başka hata he'den sonra tekil biçim kullanmaktır; doğrusu \"He syövät leipää.\" (Onlar ekmek yiyor.) İpucu: hän için hiç ek yoktur, yalnızca çıplak gövde vardır."
+ },
+ "verb-type-3-present": {
+  "t": "mennä – 3. tip fiil, geniş/şimdiki zaman",
+  "x": "3. tip fiiller -la, -na, -ra veya -sta (-lä, -nä, -rä, -stä) ile biter, örneğin mennä, tulla ve opiskella. Eki atın, gövdeyi elde etmek için -e- ekleyin (mene-) ve sonra şunları ekleyin: -n, -t, ikilenmiş ünlü, -mme, -tte, -vät. \"Me tulemme kotiin.\" (Biz eve geliyoruz.) \"Sinä opiskelet suomea.\" (Sen Fince çalışıyorsun.) \"Minä menen kotiin.\" (Ben eve gidiyorum.) Sık yapılan hata: mastar ekini kopyalamak, örneğin 'Minä mennän kotiin'; doğrusu \"Minä menen kotiin.\" Bir başka hata 'He menee'; doğrusu \"He menevät kouluun.\" (Onlar okula gidiyor.) İpucu: eklerden önceki -e-'ye bakın."
+ },
+ "verb-type-4-present": {
+  "t": "haluta – 4. tip fiil, geniş/şimdiki zaman",
+  "x": "4. tip fiiller bir ünlüden sonra -ta veya -tä ile biter, örneğin haluta, osata ve pelata. -ta/-tä'yı atın, gövdeyi elde etmek için -a/-ä ekleyin (halua-) ve sonra şunları ekleyin: -n, -t, ikilenmiş ünlü, -mme, -tte, -vat/-vät. \"Hän osaa uida.\" (O yüzebilir.) \"Sinä pelaat jalkapalloa.\" (Sen futbol oynuyorsun.) \"Minä haluan teetä.\" (Çay istiyorum.) Sık yapılan hata: t'yi korumak, örneğin 'Minä halutan teetä'; doğrusu \"Minä haluan teetä.\" Bir başka hata he ile haluaa kullanmaktır; doğrusu \"He haluavat kahvia.\" (Onlar kahve istiyor.) İpucu: mastardaki t kaybolur."
+ },
+ "negation-ei-present": {
+  "t": "en puhu, et puhu, ei puhu – geniş zamanın olumsuzu",
+  "x": "Bir fiili olumsuz yapmak için önce olumsuzluk fiilini (en, et, ei, emme, ette, eivät), sonra çıplak fiil gövdesini koyun. Gövdede kişi eki ve ikilenmiş ünlü yoktur. \"He eivät syö lihaa.\" (Onlar et yemiyor.) \"Sinä et juo kahvia.\" (Sen kahve içmiyorsun.) \"Hän ei puhu suomea.\" (O Fince konuşmuyor.) Sık yapılan hata: fiilin ekini korumak, örneğin 'Hän ei puhuu suomea'; doğrusu \"Hän ei puhu suomea.\" Bir başkası 'Me emme asumme täällä'; doğrusu \"Me emme asu täällä.\" (Biz burada yaşamıyoruz.) İpucu: ek olumsuzluk fiiline geçer."
+ },
+ "genitive-possession": {
+  "t": "Annan kirja – sahip için tamlayan hali",
+  "x": "Tamlayan (genetiv) bir şeyin kime ait olduğunu gösterir. Sahibe -n ekleyin ve şeyin önüne koyun: Annan kirja (Anna'nın kitabı). Sahip önce gelir ve tamlayan eki sahip olunan şeye göre asla değişmez. \"Veljen koira on iso.\" (Erkek kardeşin köpeği büyük.) \"Opettajan huone on tuolla.\" (Öğretmenin odası şurada.) \"Tämä on Liisan puhelin.\" (Bu Liisa'nın telefonu.) Sık yapılan hata: sahibi -n'siz bırakmak, örneğin 'Isä auto on uusi'; doğrusu \"Isän auto on uusi.\" (Babamın arabası yeni.) İpucu: sözcük sırası İngilizce 's ile aynıdır: önce sahip, sonra şey."
+ },
+ "genitive-total-object": {
+  "t": "ostan uuden takin – tam nesne (tamlayan)",
+  "x": "Eylem tamamlandığında ve nesne bütün, sayılabilir bir şey olduğunda, nesne tekilde yalın biçimde değil tamlayan biçimini (-n eki) alır. Buna tam nesne denir. \"Me ostamme leivän.\" (Biz ekmeği alıyoruz.) \"Sinä suljet ikkunan.\" (Sen pencereyi kapatıyorsun.) \"Ostan uuden takin.\" (Yeni bir ceket alıyorum.) Sık yapılan hata: nesneyi yalın biçimde bırakmak, örneğin 'Hän avaa ovi'; doğrusu \"Hän avaa oven.\" (O kapıyı açıyor.) Sıfat da -n alır: uusi, uuden olur. İpucu: bütün bir şey satın alınıyor, açılıyor ya da kapatılıyorsa -n kullanın."
+ },
+ "partitive-mass-nouns": {
+  "t": "vettä, teetä, leipää – tümlük hali, madde adları",
+  "x": "Tümlük (partitiv) bir şeyin 'bir kısmı' anlamına gelir. Su, çay, ekmek ve balık gibi maddeler ve sayılamayan şeyler için kullanılır. Ünsüzle biten gövdeye -a/-ä ekleyin (leipä, leipää olur) veya ünlüyle bitene -ta/-tä ekleyin (tee, teetä olur); vesi, vettä olur. \"Haluan vettä.\" (Su istiyorum.) \"Hän syö kalaa.\" (O balık yiyor.) \"Juon teetä.\" (Çay içiyorum.) Sık yapılan hata: yalın biçim kullanmak, örneğin 'Syön leipä'; doğrusu \"Syön leipää.\" (Ekmek yiyorum.) İpucu: istemek, yemek ve içmekten sonra bir madde adı neredeyse her zaman tümlük halindedir."
+ },
+ "partitive-negative-object": {
+  "t": "en osta autoa – olumsuzdan sonra tümlük hali",
+  "x": "Olumsuz bir cümlede nesne her zaman tümlük halindedir, bu yüzden tamlayan (-n) tam nesnesi kullanılamaz. en/et/ei vb. sonrasında tümlük ekini kullanın: -a/-ä veya -ta/-tä. \"Hän ei lue lehteä.\" (O gazete okumuyor.) \"Emme syö lihaa.\" (Biz et yemiyoruz.) \"En osta autoa.\" (Araba almıyorum.) Sık yapılan hata: olumlu cümledeki -n'li nesneyi korumak, örneğin 'En osta auton'; doğrusu \"En osta autoa.\" Bir başkası 'Hän ei juo kahvi'; doğrusu \"Hän ei juo kahvia.\" İpucu: olumsuzluk demek tümlük demektir."
+ },
+ "partitive-after-numbers": {
+  "t": "kaksi kirjaa – sayılardan sonra tümlük hali",
+  "x": "Birden büyük herhangi bir sayıdan sonra sayılan ad çoğulda değil, tekil tümlük halinde kalır. Gövdeye -a/-ä (veya -ta/-tä) ekleyin. \"Pöydällä on viisi lasia.\" (Masanın üstünde beş bardak var.) \"Meillä on neljä lasta.\" (Bizim dört çocuğumuz var.) \"Minulla on kolme koiraa.\" (Üç köpeğim var.) Sık yapılan hata: sayıdan sonra çoğul kullanmak, örneğin 'kolme koirat'; doğrusu \"Minulla on kolme koiraa.\" Bir başkası 'kaksi kirja'; doğrusu \"Pöydällä on kaksi kirjaa.\" (Masanın üstünde iki kitap var.) İpucu: sayıdan sonraki ad her zaman tümlük halindedir."
+ },
+ "inessive-location": {
+  "t": "talossa – içinde hali (-de/-da)",
+  "x": "İçinde hali (inessiv) 'nerede, bir şeyin içinde?' sorusunu yanıtlar. Sözcük gövdesine -ssa veya -ssä ekleyin: koulu, koulussa olur; kauppa, kaupassa olur (ünsüz değişimiyle). Art ünlülerde (ä, ö, y) -ssä kullanın. \"Kahvi on kupissa.\" (Kahve fincanın içinde.) \"Olemme kaupassa.\" (Biz markettayız.) \"Asun Turussa.\" (Turku'da yaşıyorum.) Sık yapılan hata: bir yerden sonra yalın biçimi bırakmak, örneğin 'Asun Turku'; doğrusu \"Asun Turussa.\" Bir başkası 'Hän on koulu'; doğrusu \"Hän on koulussa.\" (O okulda.) İpucu: şehir ve ülke adları da -ssa/-ssä alır."
+ },
+ "elative-from": {
+  "t": "koulusta – çıkma hali (-den/-dan)",
+  "x": "Çıkma hali (elativ) bir şeyin içinden çıkmayı ya da kökeni gösterir. Gövdeye -sta veya -stä ekleyin; ünlü uyumu a ya da ä'yı seçer. \"Hän on kotoisin Italiasta.\" (O İtalyalı.) \"Otan avaimen laukusta.\" (Anahtarı çantanın içinden alıyorum.) \"Tulen koulusta.\" (Okuldan geliyorum.) Sık yapılan hata: çıkış noktası için içinde halini kullanmak, örneğin 'Tulen koulussa'; doğrusu \"Tulen koulusta.\" Bir başkası 'kotoisin Suomi'; doğrusu \"Hän on kotoisin Suomesta.\" (O Finlandiyalı.) İpucu: -ssa bulunduğun yerdir, -sta ayrıldığın yerdir."
+ },
+ "illative-into": {
+  "t": "taloon, kouluun – içine hali (-e/-a)",
+  "x": "İçine hali (illativ) bir şeyin içine doğru hareketi gösterir. Çoğu sözcükte son ünlüyü ikileyip -n ekleyin: talo, taloon olur; koulu, kouluun olur. -e ile biten sözcükler -seen alır (huone, huoneeseen olur) ve bazıları -hVn kullanır, örneğin maa, maahan olur. \"Laitan maidon jääkaappiin.\" (Sütü buzdolabına koyuyorum.) \"Lapsi menee huoneeseen.\" (Çocuk odaya giriyor.) \"Menen taloon.\" (Eve giriyorum.) Sık yapılan hata: yalın biçimi bırakmak, örneğin 'Menen talo'; doğrusu \"Menen taloon.\" İpucu: -ssa içinde bulunduğun yerdir, içine hali ise içine gittiğin yerdir."
+ },
+ "adessive-location": {
+  "t": "pöydällä – üstünde hali (-de/-da, üzerinde)",
+  "x": "Üstünde hali (adessiv), masa, avlu, istasyon ve sokak gibi yüzeyler ve açık yerler için 'nerede?' sorusunu yanıtlar. Ünlü uyumuna uyarak gövdeye -lla veya -llä ekleyin. \"Auto on pihalla.\" (Araba avluda.) \"Lapset ovat koulun pihalla.\" (Çocuklar okulun bahçesinde.) \"Olen asemalla.\" (İstasyondayım.) Sık yapılan hata: bir yüzey için içinde halini kullanmak, örneğin 'Kirja on pöydässä'; doğrusu \"Kirja on pöydällä.\" (Kitap masanın üstünde.) Bir başkası 'Olen asema'; doğrusu \"Olen asemalla.\" İpucu: yüzeyler ve açık yerler -lla/-llä alır."
+ },
+ "adessive-means-transport": {
+  "t": "bussilla, junalla – ulaşım aracı için üstünde hali",
+  "x": "Üstünde hali (-lla/-llä) nasıl seyahat ettiğinizi de söyler: otobüsle, trenle, bisikletle. Eki taşıt adına ekleyin; -ssa/-ssä taşıtın içinde olduğunuz anlamına gelirdi. \"Isä matkustaa junalla.\" (Babam trenle seyahat ediyor.) \"Me tulemme kouluun pyörällä.\" (Biz okula bisikletle geliyoruz.) \"Menen kouluun bussilla.\" (Okula otobüsle gidiyorum.) Sık yapılan hata: -ssa kullanmak, örneğin 'Menen kouluun bussissa'; doğrusu \"Menen kouluun bussilla.\" Bir başkası 'junassa'; doğrusu \"Hän tulee kotiin junalla.\" (O eve trenle geliyor.) İpucu: ulaşım aracı -lla/-llä alır."
+ },
+ "ablative-from-surface": {
+  "t": "asemalta – üstünden hali (-den/-dan, yüzeyden)",
+  "x": "Üstünden hali (ablativ) bir yüzeyden, açık bir yerden ya da bir kişiden uzaklaşmayı gösterir. Gövdeye -lta veya -ltä ekleyin. Bu, -lle yönelme halinin tersidir. \"Lapsi tulee pihalta.\" (Çocuk avludan geliyor.) \"Saan kirjeen ystävältä.\" (Bir arkadaştan mektup alıyorum.) \"Tulen asemalta.\" (İstasyondan geliyorum.) Sık yapılan hata: çıkış noktası için üstünde halini kullanmak, örneğin 'Tulen asemalla'; doğrusu \"Tulen asemalta.\" Bir başkası çıplak bir ad kullanmaktır, örneğin 'viestin Anna'; doğrusu \"Saan viestin Annalta.\" (Anna'dan bir mesaj alıyorum.) İpucu: bir kişiden demek -lta demektir."
+ },
+ "allative-to": {
+  "t": "asemalle – üstüne hali (-e/-a, birine)",
+  "x": "Üstüne hali (allativ) bir yüzeye ya da bir kişiye doğru hareketi gösterir. Gövdeye -lle ekleyin: asema, asemalle olur; opettaja, opettajalle olur. Ayrıca bir şeyi kimin aldığını da gösterir. \"Annan kukat äidille.\" (Çiçekleri anneme veriyorum.) \"Lapset menevät pihalle.\" (Çocuklar avluya çıkıyor.) \"Menen asemalle.\" (İstasyona gidiyorum.) Sık yapılan hata: yalın biçimi bırakmak, örneğin 'Menen asema'; doğrusu \"Menen asemalle.\" Bir başkası 'kirjan opettaja'; doğrusu \"Annan kirjan opettajalle.\" (Kitabı öğretmene veriyorum.) İpucu: -lle her zaman aynıdır."
+ },
+ "yes-no-question-ko": {
+  "t": "Puhutko? – -ko/-kö ile evet/hayır soruları",
+  "x": "Evet/hayır sorusu sormak için fiili başa koyun ve ünlü uyumuna göre -ko veya -kö ekleyin. Fiilin zaten doğru kişi ekini taşıması gerekir, çünkü -ko bundan sonra eklenir. \"Onko hän kotona?\" (O evde mi?) \"Tuletteko huomenna?\" (Yarın geliyor musunuz?) \"Puhutko sinä suomea?\" (Sen Fince konuşuyor musun?) Sık yapılan hata: -ko'yu çıplak gövdeye eklemek, örneğin 'Puhuko sinä suomea'; doğrusu \"Puhutko sinä suomea?\" Bir başkası 'Asuuko sinä täällä'; doğrusu \"Asutko sinä täällä?\" (Sen burada mı yaşıyorsun?) İpucu: eki özneye uydurun, sonra -ko/-kö ekleyin."
+ },
+ "question-words": {
+  "t": "mikä, kuka, missä, mihin – soru sözcükleri",
+  "x": "Soru sözcükleri cümleyi başlatır. İnsanlar için kuka, şeyler için mikä, nerede için missä, nereden için mistä, nereye için mihin ve ne zaman için milloin kullanın. \"Mistä sinä tulet?\" (Sen nereden geliyorsun?) \"Milloin sinä tulet kotiin?\" (Eve ne zaman geliyorsun?) \"Mihin sinä menet?\" (Sen nereye gidiyorsun?) Sık yapılan hata: hareket fiiliyle missä kullanmak, örneğin 'Missä sinä menet'; doğrusu \"Mihin sinä menet?\" Bir başkası isim için kuka kullanmaktır; doğrusu \"Mikä sinun nimesi on?\" (Adın ne?) İpucu: sözcüğü, yanıtta beklediğiniz hale göre seçin."
+ },
+ "telling-time-kello": {
+  "t": "kello on viisi – saati söylemek",
+  "x": "Saati söylemek için kello on ve yalın biçimde bir sayı kullanın. Belli bir saatte 'de/da' demek için kello ve sayıyı yine hal eki olmadan kullanın. \"Tulen kotiin kello kuusi.\" (Eve saat altıda geliyorum.) \"Koulu alkaa kello yhdeksän.\" (Okul saat dokuzda başlıyor.) \"Kello on viisi.\" (Saat beş.) Sık yapılan hata: sayıyı bir hale koymak, örneğin 'Kello on viittä'; doğrusu \"Kello on viisi.\" Bir başkası 'kello seitsemässä'; doğrusu \"Elokuva alkaa kello seitsemän.\" (Film saat yedide başlıyor.) İpucu: kello'dan sonra sayı hiçbir ek almaz."
+ },
+ "minulla-on-possession": {
+  "t": "minulla on – bir şeye sahip olmak",
+  "x": "Fincede 'sahip olmak' fiili yoktur. Sahibi üstünde haline (-lla/-llä) koyun ve on kullanın: minulla, sinulla, hänellä, meillä, teillä, heillä. Sahip olunan şey özne olduğu için tek bir şey için fiil on'dur. \"Hänellä on punainen auto.\" (Onun kırmızı bir arabası var.) \"Meillä on iso koti.\" (Bizim büyük bir evimiz var.) \"Minulla on kaksi siskoa.\" (İki kız kardeşim var.) Sık yapılan hata: özne zamirini kullanmak, örneğin 'Minä on kaksi siskoa'; doğrusu \"Minulla on kaksi siskoa.\" Bir başkası 'Sinä on koira'; doğrusu \"Sinulla on koira.\" (Senin bir köpeğin var.) İpucu: 'bende var' diye düşünün."
+ },
+ "minulla-ei-ole": {
+  "t": "minulla ei ole – bir şeye sahip olmamak",
+  "x": "Bir şeyin sizde olmadığını söylemek için sahibi üstünde halinde tutun, ei ole kullanın ve şeyi tümlük haline koyun. Sahip özne olmadığı için kişi ne olursa olsun fiil her zaman ei ole'dir. \"Meillä ei ole koiraa.\" (Bizim köpeğimiz yok.) \"Teillä ei ole lippuja.\" (Sizin biletiniz yok.) \"Minulla ei ole rahaa.\" (Param yok.) Sık yapılan hata: sahiple en/et kullanmak, örneğin 'Minulla en ole rahaa'; doğrusu \"Minulla ei ole rahaa.\" Bir başkası 'ei ole aika'; doğrusu \"Hänellä ei ole aikaa.\" (Onun vakti yok.) İpucu: her zaman ei ole, sonra tümlük hali."
+ },
+ "existential-sentence": {
+  "t": "Pöydällä on kirja – varlık cümleleri",
+  "x": "Bir şeyin bir yerde var olduğunu söylemek için önce yeri bir yer halinde (-ssa, -lla vb.), sonra on'u, sonra şeyi koyun. Şey çoğul olsa bile fiil on kalır ve çoğul ya da sayılamayan şeyler çoğunlukla tümlük halindedir. \"Pöydällä on kirja.\" (Masanın üstünde bir kitap var.) \"Kaupassa on paljon ihmisiä.\" (Markette çok insan var.) \"Pihalla on lapsia.\" (Avluda çocuklar var.) Sık yapılan hata: ovat kullanmak, örneğin 'Kadulla ovat kolme autoa'; doğrusu \"Kadulla on kolme autoa.\" (Sokakta üç araba var.) İpucu: 'orada' için bir sözcük gerekmez."
+ },
+ "adjective-attributive-agreement": {
+  "t": "punainen auto, punaiset autot – sıfat uyumu",
+  "x": "Addan önceki sıfat, sayı ve halde onunla uyum sağlar: punainen auto, punaiset autot, punaisessa autossa. \"Iso talo on vanha.\" (Büyük ev eski.) \"Pienet lapset leikkivät.\" (Küçük çocuklar oynuyor.) \"Punaiset autot ovat kalliita.\" (Kırmızı arabalar pahalı.) Sık yapılan hata: çoğul addan önce tekil sıfat kullanmak, örneğin 'Punainen autot'; doğrusu \"Punaiset autot ovat kalliita.\" Bir başkası 'Hyvä ystävät'; doğrusu \"Hyvät ystävät tulevat.\" (İyi arkadaşlar geliyor.) İpucu: iki sözcüğü birlikte değiştirin, ikisinde de çoğul t olsun."
+ },
+ "adjective-predicate-plural-partitive": {
+  "t": "Kengät ovat uusia – çoğul yüklem sıfatı",
+  "x": "ovat'tan sonra, çoğul bir özneyi niteleyen sıfat çoğul tümlük halindedir: gövdeye -ia/-iä (bazı sözcüklerde -oja/-öjä) ekleyin. -nen ile biten sıfatlar -sia olur: iloinen, iloisia olur. \"Kirjat ovat uusia.\" (Kitaplar yeni.) \"Omenat ovat makeita.\" (Elmalar tatlı.) \"Lapset ovat iloisia.\" (Çocuklar mutlu.) Sık yapılan hata: çoğul özneden sonra tekil sıfat kullanmak, örneğin 'Kengät ovat uusi'; doğrusu \"Kengät ovat uusia.\" (Ayakkabılar yeni.) Bir başkası 'ovat iloinen'; doğrusu \"Lapset ovat iloisia.\" İpucu: uyum değil, çoğul tümlük."
+ },
+ "time-of-day-adessive": {
+  "t": "aamulla, illalla – günün bölümleri",
+  "x": "Bir şeyin günün bir bölümünde olduğunu söylemek için ada -lla/-llä ekleyin: aamulla (sabah), päivällä (gündüz), illalla (akşam), yöllä (gece). Ünsüz değişimi uygulanır: ilta, illalla olur. \"Yöllä minä nukun.\" (Geceleri uyurum.) \"Päivällä olen töissä.\" (Gündüz işteyim.) \"Aamulla luen lehteä.\" (Sabahları gazete okurum.) Sık yapılan hata: -ssa kullanmak, örneğin 'Aamussa luen lehteä'; doğrusu \"Aamulla luen lehteä.\" İpucu: günün bölümleri -lla/-llä alır."
+ },
+ "imperative-singular": {
+  "t": "Tule! Ota! – tekil emir kipi (sen)",
+  "x": "Tek bir kişiye doğrudan emir ya da davet verir. Geniş zaman fiil gövdesini alın ve kişi eki eklemeyin: puhua > puhu, tulla > tule, ottaa > ota. \"Istu tässä.\" (Şuraya otur.) \"Ota kahvia.\" (Kahve al.) \"Tule tänne!\" (Buraya gel!) Sık yapılan hata: sözlük biçimini kullanmak, örneğin 'Tulla tänne!'; bu bir mastardır, emir değil. Doğrusu \"Puhu kovempaa!\" (Daha yüksek sesle konuş!) İpucu: kibar görünmek için kiitos veya ole hyvä ekleyin."
+ },
+ "imperative-negative-ala": {
+  "t": "Älä tule! – älä ile olumsuz emir",
+  "x": "Tek bir kişiye bir şeyi yapmamasını söyler. älä'yı çıplak fiil gövdesinin önüne koyun; gövde olumlu emirle aynıdır: tule > älä tule, syö > älä syö. \"Älä unohda avainta.\" (Anahtarı unutma.) \"Älä puhu nyt.\" (Şimdi konuşma.) \"Älä syö kakkua.\" (Pastayı yeme.) Sık yapılan hata: ei kullanmak, örneğin 'Ei tule tänne!' Ei bildirme cümleleri içindir, o yüzden \"Älä tule tänne!\" (Buraya gelme!) deyin. İpucu: älä asla değişmez; bir grup için älkää ve çoğul gövde kullanın."
+ },
+ "imperative-plural": {
+  "t": "Tulkaa! Istukaa! – çoğul emir kipi (siz)",
+  "x": "Birkaç kişiye ya da te ile hitap ettiğiniz tek bir kişiye kibarca emir verir. Ünlü uyumuna uyarak fiil gövdesine -kaa/-kää ekleyin: istua > istukaa, tulla > tulkaa, odottaa > odottakaa. \"Istukaa tähän.\" (Hepiniz buraya oturun.) \"Odottakaa hetki.\" (Hepiniz bir an bekleyin.) Sık yapılan hata: tekil biçimi kullanmak, örneğin 'Tule tänne, lapset!' Birkaç çocuk için \"Tulkaa tänne, lapset!\" (Buraya gelin, çocuklar!) deyin. İpucu: gövde, geniş zamanda te için kullanılanla aynıdır."
+ },
+ "polite-request-saisinko": {
+  "t": "Saisinko, voisitko – kibar rica biçimleri",
+  "x": "Bu biçimler ricaları yumuşak ve kibar yapar. Saisinko (alabilir miyim) bir tümlük ya da nesneyle kullanılır: \"Saisinko kahvia, kiitos?\" (Rica etsem biraz kahve alabilir miyim?) Voisitko (yapabilir misin, tekil) ve voitteko (yapabilir misiniz, çoğul ya da resmî) bir mastar alır: \"Voisitko avata oven, kiitos?\" (Kapıyı açabilir misin, lütfen?) \"Anteeksi, voitteko auttaa minua?\" (Affedersiniz, bana yardım edebilir misiniz?) Sık yapılan hata: 'Saisin kahvia?' -ko'dan yoksundur. \"Saisinko laskun, kiitos?\" (Hesabı alabilir miyim, lütfen?) deyin. İpucu: yabancılarla voitteko kullanın."
+ },
+ "adjective-before-noun-order": {
+  "t": "Pieni koira – sıfat adın önünde",
+  "x": "Fincede sıfat adının önünde durur ve ad ile hal ve sayıda uyum sağlar. Yani sıfat adla aynı eki alır: iso talo, isossa talossa. \"Näen vanhan talon.\" (Eski bir ev görüyorum.) \"Hän asuu pienessä kaupungissa.\" (O küçük bir kasabada yaşıyor.) Sık yapılan hata: sıfatı adın arkasına koymak, örneğin 'koira pieni' veya 'talossa isossa'. \"Minulla on pieni koira.\" (Küçük bir köpeğim var.) deyin. İpucu: bir hal eki eklediğinizde ikisine de koyun; İngilizce bunu hiç yapmaz."
+ },
+ "gradation-nouns": {
+  "t": "Kauppa > kaupassa – adlarda ünsüz değişimi",
+  "x": "Birçok gövdenin güçlü ve zayıf bir biçimi vardır. Güçlü derece açık hecenin önünde, zayıf derece kapalı hecenin önünde kullanılır: pp > p, kk > k, tt > t, k > yok, t > d, nk > ng. Böylece katu, kadulla olur; kauppa, kaupassa olur. \"Lapset ovat kadulla.\" (Çocuklar sokakta.) \"Keitto on padassa.\" (Çorba tencerede.) Sık yapılan hata: güçlü biçimi korumak, örneğin 'kauppassa'. \"Olen nyt kaupassa.\" (Şimdi marketteyim.) deyin. İpucu: -ssa ve -lla heceyi kapalı yapar."
+ },
+ "gradation-verbs": {
+  "t": "Ottaa > otan – fiillerde ünsüz değişimi",
+  "x": "Fiiller gövde ünsüzünü adlarla aynı şekilde değiştirir. Mastar çoğunlukla güçlü dereceyi taşır; zayıf derece kişi ekinin kapalı hecesinin önünde görünür: ottaa > otan, pitää > pidän, tavata > tapaan, lukea > luemme. \"Me luemme kirjaa.\" (Biz kitap okuyoruz.) \"Pidän kahvista.\" (Kahveyi severim.) Sık yapılan hata: güçlü ünsüzü korumak, örneğin 'ottan' veya 'tavaan'. \"Minä otan teetä.\" (Ben çay alıyorum.) deyin. İpucu: her yeni fiille birlikte birinci tekil kişi biçimini öğrenin."
+ },
+ "nominative-plural-t": {
+  "t": "Kirjat, lapset – -t ile yalın çoğul",
+  "x": "Yalın çoğul, özne olarak birden fazla şeyi işaretler. Ad gövdesine -t ekleyin: kirja > kirjat, kissa > kissat, ystävä > ystävät. -i ile biten gövde -e olur: lapsi > lapset. \"Lapset leikkivät pihalla.\" (Çocuklar avluda oynuyor.) \"Ystävät tulevat huomenna.\" (Arkadaşlar yarın geliyor.) Sık yapılan hata: çoğul fiille tekil kullanmak, örneğin 'Kissa juovat maitoa.' \"Kissat juovat maitoa.\" (Kediler süt içiyor.) deyin. İpucu: fiil de çoğul ek alır."
+ },
+ "possessive-suffixes-pronouns": {
+  "t": "Minun kirjani – iyelik ekleri",
+  "x": "Fince sahipliği, bir iyelik zamiri ile addaki bir ek aracılığıyla gösterir: minun -ni, sinun -si, hänen -nsa/-nsä, meidän -mme, teidän -nne. \"Hänen veljensä asuu Turussa.\" (Onun erkek kardeşi Turku'da yaşıyor.) \"Meidän koulumme on iso.\" (Bizim okulumuz büyük.) \"Sinun äitisi on kotona.\" (Annen evde.) Sık yapılan hata: eki atlamak, örneğin 'minun puhelin'. \"Tämä on minun puhelimeni.\" (Bu benim telefonum.) deyin. İpucu: günlük konuşmada ek açıksa zamir çoğunlukla düşer."
+ },
+ "demonstratives-tama-se": {
+  "t": "Tämä, tuo, se – işaret zamirleri",
+  "x": "Bu sözcükler şeyleri işaret eder. Tämä (bu) konuşana yakındır, tuo (şu) daha uzaktadır ve se (o) önceden bilinen bir şeye gönderme yapar. Çoğulları nämä, nuo ve ne'dir. Sayıda adla uyum sağlarlar: \"Tuo talo on vanha.\" (Şu ev eski.) \"Nämä lapset ovat iloisia.\" (Bu çocuklar mutlu.) Sık yapılan hata: çoğul adla tekil kullanmak, örneğin 'Tämä ovat kirjat.' \"Nämä ovat kirjat.\" (Bunlar kitaplar.) deyin. İpucu: fiil de uyum sağlar: \"Tuo on auto.\" (Şu bir araba.)"
+ },
+ "conjunctions-ja-mutta-koska": {
+  "t": "Ja, mutta, vai, koska – temel bağlaçlar",
+  "x": "Bu sözcükler tümceleri bağlar: ja (ve), mutta (ama), vai (veya, sorularda) ve koska (çünkü). Özne aynı olsa bile her yeni tümcenin kendi fiili olmalıdır. \"Minä asun Turussa ja sinä asut Tampereella.\" (Ben Turku'da, sen Tampere'de yaşıyorsun.) \"Haluatko kahvia vai teetä?\" (Kahve mi çay mı istersin?) Sık yapılan hata: koska'dan sonra fiili atlamak, örneğin 'koska väsynyt'. \"Menen kotiin, koska olen väsynyt.\" (Eve gidiyorum çünkü yorgunum.) deyin. İpucu: mutta ve koska'dan önce virgül koyun."
+ },
+ "object-pronouns-partitive": {
+  "t": "Minua, sinua, häntä – zamir nesneler (tümlük)",
+  "x": "auttaa, rakastaa, kaivata ve çağırma anlamındaki kutsua gibi birçok fiilden sonra zamir nesnesi tümlük halindedir. Biçimler: minua, sinua, häntä, meitä, teitä, heitä. \"Opettaja auttaa meitä.\" (Öğretmen bize yardım ediyor.) \"Ystäväni kutsuu minua.\" (Arkadaşım beni çağırıyor.) Sık yapılan hata: yalın zamiri ya da kesik bir biçimi kullanmak, örneğin 'Hän auttaa minä' veya 'Kaipaan sinu'. \"Hän auttaa minua.\" (O bana yardım ediyor.) deyin. İpucu: tümlük zamirleri, häntä dışında, -a/-ä ile biter."
+ },
+ "past-type1-puhua": {
+  "t": "Puhui, osti – 1. tip fiillerin geçmiş zamanı",
+  "x": "1. tip fiiller -a/-ä gibi bir ünlüyle biter ve geçmiş zamanı -i- ile yapar. Gövdeye -i-, sonra kişi ekini ekleyin: puhua > puhuin, puhui, puhuimme. Son -a/-ä/-e genellikle -i-'den önce düşer: osta- > ostin. \"Isä osti kaupasta leipää ja maitoa.\" (Babam marketten ekmek ve süt aldı.) \"Opettaja kysyi minulta jotain.\" (Öğretmen bana bir şey sordu.) Sık yapılan hata: şimdiki zaman biçimi, örneğin 'me puhui'. \"Eilen me puhuimme puhelimessa.\" (Dün telefonda konuştuk.) deyin. İpucu: üçüncü kişide fiil yalnızca gövde + i'dir."
+ },
+ "past-type2-syoda": {
+  "t": "Söi, joi – 2. tip fiillerin geçmiş zamanı",
+  "x": "2. tip fiiller -da/-dä ile biter. Geçmiş için -da/-dä'yı atın, ünlü çiftini kısaltın (yö > ö, uo > o, ie > e) ve -i- ekleyin: syödä > söin, juoda > join, tuoda > toin. \"Join aamulla kupin teetä.\" (Sabah bir fincan çay içtim.) \"Hän toi kukkia kotiin.\" (O eve çiçek getirdi.) Sık yapılan hata: uzun ünlüyü korumak, örneğin 'syöin' veya 'juoivat'. \"Minä söin leipää.\" (Ben ekmek yedim.) deyin. İpucu: üçüncü kişi söi, joi, toi'dır; ek yoktur."
+ },
+ "past-type3-menna": {
+  "t": "Meni, tuli – 3. tip fiillerin geçmiş zamanı",
+  "x": "3. tip fiiller -la/-na/-ra/-sta ile biter ve gövdeleri -e ile sona erer. Bu gövdeyi alın ve -i- artı kişi ekini ekleyin: mennä > menin, tulla > tulin, juosta > juoksin. Üçüncü kişide fiil yalnızca -i ile biter: meni, tuli. \"Juoksin puistossa melkein tunnin.\" (Parkta neredeyse bir saat koştum.) \"Bussi tuli viisi minuuttia myöhässä.\" (Otobüs beş dakika geç geldi.) Sık yapılan hata: 'tulli' veya 'menni'. \"Hän tuli myöhään kotiin.\" (O eve geç geldi.) deyin. İpucu: gövdenin e'si i ile yer değiştirir."
+ },
+ "past-type4-6-haluta": {
+  "t": "Halusi, tarvitsi – 4-6. tip fiillerin geçmiş zamanı",
+  "x": "Bu fiiller geçmiş -i-'den önce bir bağ ekler. 4. tip (-ta/-tä) -si- verir: haluta > halusin, tavata > tapasin. 5. tip (-ita) -itsi- verir: tarvita > tarvitsin. 6. tip (-eta) -eni- verir: vanheta > vanhenin. \"Ilma lämpeni nopeasti iltapäivällä.\" (Hava öğleden sonra hızla ısındı.) \"Tapasimme ystäviä kaupungilla.\" (Şehirde arkadaşlarla buluştuk.) Sık yapılan hata: 'tarvitin' veya 'haluti'. \"Hän halusi kahvia.\" (O kahve istedi.) deyin. İpucu: -si- bağını geçmiş zaman işareti olarak öğrenin."
+ },
+ "past-olla-olin": {
+  "t": "Olin, oli – olla'nın geçmiş zamanı",
+  "x": "Olla (olmak) geçmiş zamanı oli- ile yapar: olin, olit, oli, olimme, olitte, olivat. Geçmişteki sahipliği de ifade eder: minulla oli 'bende vardı' demektir. \"Meillä oli viime kesänä kaunis loma.\" (Geçen yaz güzel bir tatilimiz vardı.) \"Missä sinä olit eilen illalla?\" (Dün akşam neredeydin?) Sık yapılan hata: her kişide üçüncü kişi biçimini kullanmak, örneğin 'minä oli'. \"Eilen minä olin kotona.\" (Dün evdeydim.) deyin. İpucu: çoğul özneyle olivat kullanın: \"Lapset olivat koulussa.\" (Çocuklar okuldaydı.)"
+ },
+ "past-negative-participle": {
+  "t": "En puhunut – geçmiş zamanın olumsuzu",
+  "x": "Bir şeyin olmadığını söylemek için olumsuzluk fiilini (en, et, ei, emme, ette, eivät) ve geçmiş ortaç ekini kullanın: -nut/-nyt, çoğulda -neet: puhunut, mennyt, tullut. ei fiili zamanı göstermez. \"Hän ei soittanut minulle.\" (O beni aramadı.) \"Emme ostaneet mitään kaupasta.\" (Marketten hiçbir şey almadık.) Sık yapılan hata: 'En näin häntä' geçmiş zamanı en'den sonra koyar. \"En nähnyt häntä eilen.\" (Dün onu görmedim.) deyin. İpucu: ortaç özneyle uyum sağlar: \"Me emme menneet kouluun.\" (Biz okula gitmedik.)"
+ },
+ "perfect-olen-puhunut": {
+  "t": "Olen puhunut – bitmiş geçmiş zaman (perfekt)",
+  "x": "Perfekt geçmişi şimdiye bağlar. Şimdiki zamanda olla ile geçmiş ortacı kullanın: olen, olet, on, olemme, olette, ovat + -nut/-nyt, çoğulda -neet. \"Oletko koskaan käynyt Lapissa?\" (Hiç Laponya'ya gittin mi?) \"Olemme jo syöneet.\" (Biz zaten yedik.) Sık yapılan hata: ortaç yerine geçmiş zaman biçimini kullanmak, örneğin 'Olen asuin Turussa', ya da çoğul özneyle tekil ortaç. \"Olen asunut Turussa kolme vuotta.\" (Üç yıldır Turku'da yaşıyorum.) deyin. İpucu: ortaç sayıda uyum sağlar: He ovat ostaneet."
+ },
+ "translative-ksi": {
+  "t": "Opettajaksi – dönüşme hali -ksi (olmak)",
+  "x": "Dönüşme hali (translativ) yeni bir duruma ya da role dönüşmeyi gösterir. Gövdeye -ksi ekleyin; -nen bunun önünde -se- olur: opettaja > opettajaksi, sininen > siniseksi, jää > jääksi. tulla (olmak), tehdä (yapmak) ve maalata (boyamak) gibi fiilleri izler. \"Hän valmistui opettajaksi viime keväänä.\" (O geçen bahar öğretmen olarak mezun oldu.) \"Lapsi kasvoi isoksi nopeasti.\" (Çocuk hızla büyüdü.) Sık yapılan hata: yalın biçim, örneğin 'tulla lääkäri'. \"Hän haluaa tulla lääkäriksi.\" (O doktor olmak istiyor.) deyin. İpucu: sorun, neye dönüşüyor?"
+ },
+ "essive-na": {
+  "t": "Opettajana – durum hali -na/-nä (olarak)",
+  "x": "Durum hali (essiv) bir rolü, durumu ya da zamanı gösterir. Gövdeye -na/-nä ekleyin: opettaja > opettajana, lapsi > lapsena, maanantai > maanantaina. 'öğretmen olarak, çocukken, pazartesi günü' anlamına gelir. \"Lapsena asuin maalla.\" (Çocukken kırsalda yaşadım.) \"Hän toimi oppaana kesällä.\" (O yazın rehber olarak çalıştı.) Sık yapılan hata: adı çıplak bırakmak, örneğin 'työskentelee opettaja'. \"Hän työskentelee opettajana koulussa.\" (O bir okulda öğretmen olarak çalışıyor.) deyin. İpucu: bir role dönüşmek için -na değil -ksi kullanın."
+ },
+ "kanssa-genitive": {
+  "t": "Ystävän kanssa – kanssa (ile), tamlayandan sonra",
+  "x": "Kanssa 'ile' demektir ve önündeki ad tamlayan halindedir: ystävän kanssa, opettajan kanssa, koirien kanssa. Zamirlerde iyelik eki kanssa'ya eklenir: kanssani, kanssasi, kanssamme. \"Puhuin opettajan kanssa eilen.\" (Dün öğretmenle konuştum.) \"Lapset leikkivät koirien kanssa pihalla.\" (Çocuklar avluda köpeklerle oynuyor.) Sık yapılan hata: yalın hal, örneğin 'ystävä kanssa', ya da minun kanssa. \"Tule kanssani kahville.\" (Benimle kahveye gel.) deyin. İpucu: tamlayan -n ile biter."
+ },
+ "object-total-partial": {
+  "t": "Join kahvin / join kahvia – tam ve kısmi nesne",
+  "x": "Eylem bitmişse ve belirgin bir sonucu varsa nesne tamlayan -n (tekil) ya da yalın -t (çoğul) alır. Eylem sürüyorsa, bitmemişse, olumsuzsa ya da duyguları ifade ediyorsa tümlük halini alır. \"Rakensimme talon yhdessä kesässä.\" (Bir evi tek yazda inşa ettik.) \"Rakennamme taloa vielä.\" (Hâlâ evi inşa ediyoruz.) Sık yapılan hata: duygularla tam hal, örneğin 'Hän rakastaa lapsen.' \"Hän rakastaa lasta.\" (O çocuğu seviyor.) deyin. İpucu: sorun, bitti mi? Ve \"Join eilen kahvin.\" (Dün kahveyi içtim.)"
+ },
+ "object-pronoun-accusative": {
+  "t": "Minut, sinut, hänet – kişi zamiri nesneler",
+  "x": "Bitmiş bir eylemde kişi zamiri nesnesi -t ile biten özel bir belirtme hali alır: minä > minut, sinä > sinut, hän > hänet, me > meidät, te > teidät, he > heidät. Süren eylemde tümlük kullanılır: minua, sinua, häntä. \"Opettaja tuntee meidät hyvin.\" (Öğretmen bizi iyi tanıyor.) \"Odotan sinua asemalla.\" (İstasyonda seni bekliyorum.) Sık yapılan hata: yalın ya da tamlayan hal, örneğin 'Näin hän' veya 'Kutsun sinun juhliin'. \"Näin hänet eilen bussissa.\" (Onu dün otobüste gördüm.) deyin. İpucu: -t bütün bir kişiyi işaretler."
+ },
+ "object-nominative-imperative": {
+  "t": "Osta leipä! – emirden sonra yalın hâlli nesne",
+  "x": "Bir emir kipinden sonra ya da minun täytyy ve meidän pitää gibi bir zorunluluk kalıbıyla, tekil tam nesne tamlayan -n'de değil yalın halde kalır. \"Sulje ovi, kiitos.\" (Kapıyı kapat, lütfen.) \"Meidän pitää siivota huone.\" (Odayı temizlememiz gerekiyor.) Sık yapılan hata: alışkanlıkla -n eklemek, örneğin 'Osta leivän kaupasta!' \"Osta leipä kaupasta!\" (Marketten ekmek al!) veya \"Minun täytyy maksaa lasku.\" (Faturayı ödemem gerekiyor.) deyin. İpucu: aynı kural, yalın halin -t ile bittiği çoğullar için de geçerlidir."
+ },
+ "partitive-plural": {
+  "t": "Omenoita, kenkiä – çoğul tümlük hali",
+  "x": "Çoğul tümlük, belirsiz bir miktar için, olumsuzlarda birden büyük sayılardan sonra ve birçok fiille kullanılır. Çoğul gövde artı -a/-ä veya -ta/-tä ile kurulur: omena > omenoita, kenkä > kenkiä, lapsi > lapsia, kala > kaloja. \"Meillä on ystäviä kaikkialla.\" (Her yerde arkadaşlarımız var.) \"Kaupassa on halpoja kenkiä.\" (Markette ucuz ayakkabılar var.) Sık yapılan hata: 'omenaita' veya 'koiriä'. \"Syön omenoita joka päivä.\" (Her gün elma yiyorum.) deyin. İpucu: ünlü uyumu -a ya da -ä'yı belirler: koiria."
+ },
+ "plural-nominative-t": {
+  "t": "Naiset, kielet – yalın çoğul kalıpları",
+  "x": "Yalın çoğul genellikle gövde + -t'dir: kirja > kirjat. -nen ile biten sözcükler -set olur: nainen > naiset, suomalainen > suomalaiset. -i ile biten sözcükler -et olur: kieli > kielet. \"Kirjat ovat pöydällä.\" (Kitaplar masanın üstünde.) \"Kielet ovat kiinnostavia.\" (Diller ilgi çekici.) Sık yapılan hata: 'nainet' veya 'suomalainet'. \"Naiset odottavat bussia.\" (Kadınlar otobüsü bekliyor.) deyin. İpucu: -nen diğer her biçimde -se- olur, bu yüzden çoğul -set'tir."
+ },
+ "plural-oblique-stem": {
+  "t": "Taloissa, kaduilla – -i- ile çoğul gövde",
+  "x": "Çoğul hal ekleri, -i-, -oi- ya da -ei- içeren bir çoğul gövdeye eklenir: talo > taloissa, huone > huoneissa, katu > kaduilla, lapsi > lapsille, kauppa > kaupoissa. Son ünlü sıklıkla değişir ve ünsüz değişimi uygulanabilir. \"Pöydillä on kynttilöitä.\" (Masaların üstünde mumlar var.) \"Huoneissa on isoja ikkunoita.\" (Odalarda büyük pencereler var.) Sık yapılan hata: -i-'yi yanlış gövdeye eklemek, örneğin 'Katuilla' veya 'talosissa'. \"Kaduilla on paljon ihmisiä.\" (Sokaklarda çok insan var.) deyin. İpucu: -ssa/-lla, -i-'den sonra gelir."
+ },
+ "adjective-agreement": {
+  "t": "pieni talo, pienessä talossa – Sıfat uyumu",
+  "x": "Sıfatlar nitelediği adın halini ve sayısını kopyalar, bu yüzden iki sözcük de aynı eki alır: pieni talo, pienessä talossa, pienissä taloissa. Yalnızca birkaç sıfat sabit kalır. Örnekler: \"Isoissa kaupungeissa on paljon ihmisiä.\" (Büyük şehirlerde çok insan var.) \"Vanhat talot ovat kauniita.\" (Eski evler güzel.) Sık yapılan hata: 'Ostin uusi auton.' Sıfat nesneyle uyuşmalıdır: \"Ostin uuden auton.\" (Yeni bir araba aldım.) İpucu: sıfata ve ada aynı eki koyun, örneğin pienessä kodissa."
+ },
+ "adverb-sti": {
+  "t": "hitaasti, nopeasti – -sti ile zarflar",
+  "x": "Tarz zarfları 'nasıl?' sorusunu yanıtlar. Sıfatın tamlayan gövdesini alın ve -sti ekleyin: hidas, hitaan, hitaasti; nopea, nopeasti; kaunis, kauniisti. -sti'den önceki ünlü çoğunlukla uzundur. hyvä'nın zarfı düzensizdir: hyvin. Örnekler: \"Ajat liian nopeasti.\" (Çok hızlı sürüyorsun.) \"Puhu rauhallisesti, kiitos.\" (Lütfen sakin konuş.) Sık yapılan hata: çıplak sıfatı kullanmak, örneğin 'Hän laulaa kaunis.' Doğrusu: \"Hän laulaa kauniisti.\" (O güzel şarkı söylüyor.) İpucu: tamlayana bakın, çünkü hitaan'daki gibi ünsüz değişimini gösterir."
+ },
+ "comparative-mpi": {
+  "t": "isompi, pienempi – Üstünlük -mpi + kuin",
+  "x": "Karşılaştırma derecesi 'daha X' der. Sıfatın tamlayan gövdesine -mpi ekleyin: iso, isompi; pieni, pienempi; kylmä, kylmempi. Karşılaştırılan şey kuin'den sonra gelir. Bazıları düzensizdir: hyvä, parempi; pitkä, pidempi. Örnekler: \"Helsinki on pienempi kuin Lontoo.\" (Helsinki Londra'dan daha küçük.) \"Tänään on lämpimämpää kuin eilen.\" (Bugün dünden daha sıcak.) Sık yapılan hata: 'isomi kuin tuo'. Doğrusu: \"Tämä auto on isompi kuin tuo.\" (Bu araba şundan daha büyük.) İpucu: ek -mpi'dir, asla -mi değil."
+ },
+ "comparative-partitive": {
+  "t": "minua pidempi – Tümlükle karşılaştırma",
+  "x": "Fincede karşılaştırmanın ikinci bir yolu vardır: karşılaştırılan şeyi tümlük haline koyun ve kuin'i bırakın. Böylece pidempi kuin minä, minua pidempi olur. Karşılaştırma sıfatı aynı kalır. Örnekler: \"Äiti on isää nuorempi.\" (Anne babadan daha genç.) \"Kirja on elokuvaa parempi.\" (Kitap filmden daha iyi.) Sık yapılan hata: adı yalın biçimde bırakmak, örneğin 'Hän on sisko nuorempi.' Doğrusu: \"Hän on siskoa nuorempi.\" (O kız kardeşinden daha genç.) İpucu: bu kalıbı yalnızca karşılaştırma kısaysa kullanın; tüm tümceler için kuin kullanın."
+ },
+ "superlative-in": {
+  "t": "nopein, suurin – Enüstünlük -in",
+  "x": "Enüstünlük derecesi 'en X' der. Sıfatın tamlayan gövdesine -in ekleyin: nopea, nopein; suuri, suurin; lämmin, lämpimin. Sonra herhangi bir sıfat gibi hal ekleri alır. Hyvä düzensizdir: paras. Örnekler: \"Suomen suurin kaupunki on Helsinki.\" (Finlandiya'nın en büyük şehri Helsinki.) \"Kesä on vuoden lämpimin aika.\" (Yaz yılın en sıcak zamanı.) Sık yapılan hata: 'nopeinen juoksija'. Doğrusu: \"Hän on luokan nopein juoksija.\" (O sınıfın en hızlı koşucusu.) İpucu: kaikkein vurgu ekler: kaikkein paras kahvila."
+ },
+ "possessive-suffix-intro": {
+  "t": "kirjani, kirjasi – İyelik ekleri",
+  "x": "İyelik ekleri bir şeyin kime ait olduğunu gösterir. Ad gövdesine ekleyin: -ni (benim), -si (senin), -mme (bizim), -nne (sizin, çoğul), -nsa (onun, onların). Özenli konuşmada çoğunlukla minun, sinun, hänen vb. ile birlikte görünürler. Örnekler: \"Missä on sinun puhelimesi?\" (Senin telefonun nerede?) \"Heidän talonsa on vanha.\" (Onların evi eski.) Sık yapılan hata: 'Meidän kotini on pieni.' Ek sahiple uyuşmalıdır: \"Meidän kotimme on pieni.\" (Bizim evimiz küçük.) İpucu: sinun'dan sonraki ek her zaman -si'dir."
+ },
+ "postposition-place-genitive": {
+  "t": "pöydän alla – tamlayanla yer edatları",
+  "x": "Fince çoğunlukla öneklerin yerine addan sonra gelen ard edatlar kullanır. Ad tamlayan haline girer, sonra alla (altında), päällä (üstünde), edessä (önünde), takana (arkasında), vieressä (yanında), sisällä (içinde) veya välissä (arasında) gelir. Örnekler: \"Kauppa on koulun vieressä.\" (Market okulun yanında.) \"Puhelin on laukun sisällä.\" (Telefon çantanın içinde.) Sık yapılan hata: adı çıplak bırakmak, örneğin 'Auto on talo edessä.' Doğrusu: \"Auto on talon edessä.\" (Araba evin önünde.) İpucu: tamlayan -n ile biter."
+ },
+ "postposition-three-way": {
+  "t": "alla, alle, alta – Durma, yönelme ve ayrılma",
+  "x": "Birçok ard edatın üç biçimi vardır; 'nerede?', 'nereye?' ya da 'nereden?' sorusu değişir. Tamlayan halindeki addan sonra şunları kullanın: alla, päällä (nerede); alle, päälle (nereye); alta, päältä (nereden). Örnekler: \"Lapset istuvat puun alla.\" (Çocuklar ağacın altında oturuyor.) \"Kissa tuli sängyn alta.\" (Kedi yatağın altından çıktı.) Sık yapılan hata: 'Pallo meni sohvan alla.' Hareket 'nereye' biçimini ister: \"Pallo meni sohvan alle.\" (Top kanepenin altına gitti.) İpucu: bir şeyin hareket edip etmediğini sorun."
+ },
+ "conditional-polite-request": {
+  "t": "haluaisin, voisitko – Kibar ricalar",
+  "x": "Koşul kipi bir ricayı yumuşatır ve kibar gösterir. Fiil gövdesini alın ve -isi- artı kişi ekini ekleyin: haluaisin, voisin, saisin. Sorularda -ko/-kö ekleyin: voisitko, saisinko. Ardından gelen fiil yalın mastarda kalır. Örnekler: \"Voisitko sulkea ikkunan?\" (Pencereyi kapatabilir misin?) \"Saisinko laskun?\" (Hesabı alabilir miyim?) Sık yapılan hata: 'Haluisin kupin kahvia.' Doğrusu: \"Haluaisin kupin kahvia.\" (Bir fincan kahve istiyorum.) İpucu: saisinko, bir kafede ya da dükkânda sipariş verirken çok işe yarayan kibar bir kalıptır."
+ },
+ "conditional-jos": {
+  "t": "jos olisi, ostaisin – Jos + koşul kipi",
+  "x": "Gerçek dışı ya da olası olmayan durumlar için Fince cümlenin her iki kısmında da koşul kipini kullanır: jos + koşul kipi, koşul kipi. Koşul kipi -isi- ile oluşur, örneğin olisi, sataisi, ostaisin. Tümceleri bir virgül ayırır. Örnekler: \"Jos sataisi, jäisimme kotiin.\" (Yağmur yağsaydı evde kalırdık.) \"Jos osaisin soittaa, ostaisin kitaran.\" (Çalabilseydim bir gitar alırdım.) Sık yapılan hata: 'Jos minulla on rahaa, ostaisin auton.' Doğrusu: \"Jos minulla olisi rahaa, ostaisin auton.\" (Param olsaydı bir araba alırdım.)"
+ },
+ "modal-voida-osata": {
+  "t": "voida, osata – Yapabilmek + mastar",
+  "x": "İki fiil 'yapabilmek' anlamını ifade eder. Voida olasılık ya da izin, osata ise öğrenilmiş bir beceri anlamına gelir. İkisini de -a/-ä (veya -da, -la, -ra, -ta) ile biten birinci mastar izler: osata puhua, voida tulla. Yalnızca ilk fiil kişi eki alır. Örnekler: \"Voimme tavata torstaina.\" (Perşembe günü buluşabiliriz.) \"Hän osaa soittaa kitaraa.\" (O gitar çalabilir.) Sık yapılan hata: 'Osaan puhun suomea.' İkinci fiil mastarda kalır: \"Osaan puhua suomea.\" (Fince konuşabilirim.) İpucu: 'nasıl yapıldığını bilmek' için osata'yı seçin."
+ },
+ "modal-taytyy-pitaa": {
+  "t": "minun täytyy, minun pitää – Zorunluluk",
+  "x": "'Zorundayım' ya da 'gerekir' demek için Fince her zaman üçüncü tekil kişide olan täytyy veya pitää kullanır. Kişi tamlayan haline girer: minun, sinun, hänen, meidän, teidän, heidän. Sonra birinci mastar gelir. Örnekler: \"Sinun pitää odottaa vähän.\" (Biraz beklemen gerekiyor.) \"Meidän täytyy ostaa leipää.\" (Ekmek almamız gerekiyor.) Sık yapılan hata: özne biçimini kullanmak, örneğin 'Minä täytyy mennä kotiin.' Doğrusu: \"Minun täytyy mennä kotiin.\" (Eve gitmem gerekiyor.) İpucu: täytyy ya da pitää'yı çekimlemeyin, yalnızca tamlayan değişir."
+ },
+ "modal-ei-tarvitse": {
+  "t": "ei tarvitse – Gerekli değil",
+  "x": "Bir şeyin gerekli olmadığını söylemek için ei tarvitse ve ardından birinci mastarı kullanın. Kişi tamlayan halindedir ve tarvitse kişiye ya da sayıya göre asla değişmez. Örnekler: \"Minun ei tarvitse maksaa mitään.\" (Hiçbir şey ödemem gerekmiyor.) \"Meidän ei tarvitse kiirehtiä.\" (Acele etmemiz gerekmiyor.) Sık yapılan hata: 'Sinä ei tarvitse tulla.' Özne tamlayan ister: \"Sinun ei tarvitse tulla.\" (Gelmen gerekmiyor.) İpucu: asla 'ei tarvitsee' yazmayın; \"Teidän ei tarvitse odottaa.\" (Beklemeniz gerekmiyor.) deyin."
+ },
+ "modal-haluta-aikoa": {
+  "t": "haluta, aikoa, yrittää – İstemek ve planlamak",
+  "x": "haluta, aikoa, yrittää ve toivoa gibi isteme ve planlama fiillerinden sonra birinci mastarda ikinci bir fiil gelir. İlk fiil özneyle uyum sağlar ve mastar asla değişmez. Örnekler: \"Haluamme asua kaupungissa.\" (Şehirde yaşamak istiyoruz.) \"Yritän nukkua aikaisin.\" (Erken uyumaya çalışıyorum.) Sık yapılan hata: 'Haluan opin suomea.' İki fiil birden çekimlenmemelidir. Doğrusu: \"Haluan oppia suomea.\" (Fince öğrenmek istiyorum.) İpucu: mastar, kısa bir gövdeden sonra -a/-ä ile biter, örneğin oppia ve tulla."
+ },
+ "government-elative-pitaa": {
+  "t": "pitää + çıkma hali – -sta/-stä ile fiiller",
+  "x": "Bazı fiiller çıkma halinde bir nesne ister; bu hal -sta/-stä ile biter ve 'içinden' anlamına gelir. Örnekler: pitää (sevmek), haaveilla (hayal etmek) ve puhua (hakkında konuşmak): pidän kahvista, puhumme työstä. Düz nesne biçimini kullanmayın. Örnekler: \"Lapset pitävät jäätelöstä.\" (Çocuklar dondurmayı seviyor.) \"Puhuimme eilen koulusta.\" (Dün okul hakkında konuştuk.) Sık yapılan hata: 'Pidän musiikki.' Doğrusu: \"Pidän musiikista.\" (Müziği severim.) İpucu: tümlük nesneli pitää 'sevmek' değil, 'tutmak' anlamına gelir."
+ },
+ "government-partitive-verbs": {
+  "t": "odottaa, auttaa + tümlük hali",
+  "x": "odottaa (beklemek), auttaa (yardım etmek), rakastaa (sevmek) ve kiittää (teşekkür etmek) gibi fiiller -a/-ä veya -ta/-tä ile biten tümlük nesnesi alır. Eylem tamamlansa bile nesne tümlükte kalır: odotan bussia, autan sinua. Örnekler: \"Odotamme ystäviä asemalla.\" (İstasyonda arkadaşları bekliyoruz.) \"Kiitän sinua avusta.\" (Yardım için sana teşekkür ederim.) Sık yapılan hata: 'Autan isä keittiössä.' Doğrusu: \"Autan isää keittiössä.\" (Mutfakta babama yardım ediyorum.) İpucu: bu fiilleri tümlük nesneleriyle birlikte öğrenin, örneğin bussia."
+ },
+ "government-allative-ablative": {
+  "t": "lle / lta – Vermek ve istemek",
+  "x": "Verme fiilleri alıcı için üstüne hali -lle'yi kullanır: antaa, ostaa, kertoa, örneğin annan sinulle. İsteme ya da alma fiilleri kaynak için üstünden hali -lta/-ltä'yı kullanır: kysyä, pyytää, saada. Örnekler: \"Ostin kukkia äidille.\" (Anneme çiçek aldım.) \"Pyysin apua naapurilta.\" (Komşudan yardım istedim.) Sık yapılan hata: 'Kysyin opettaja neuvoa.' Doğrusu: \"Kysyin opettajalta neuvoa.\" (Öğretmenden tavsiye istedim.) Bir başkası eksik ektir, örneğin 'Annan kukat siskoni'; \"Annan kukat siskolleni.\" (Çiçekleri kız kardeşime veriyorum.) yazın."
+ },
+ "government-illative-verbs": {
+  "t": "tutustua, luottaa + içine hali",
+  "x": "Bazı fiiller 'içine' anlamına gelen ve -Vn, -hVn ya da -seen ile biten içine halini ister. Örnekler: tutustua (tanışmak), luottaa (güvenmek), uskoa (inanmak) ve ihastua (vurulmak): luotan sinuun, tutustun kaupunkiin. Örnekler: \"Uskon sinuun.\" (Sana inanıyorum.) \"Olen ihastunut tähän kaupunkiin.\" (Bu şehre vuruldum.) Sık yapılan hata: 'Luotan sinua.' Doğrusu: \"Luotan sinuun.\" (Sana güveniyorum.) Bir başkası: 'Tutustuin uusi naapuri'; \"Tutustuin uuteen naapuriin.\" (Yeni komşuyla tanıştım.) yazın. İpucu: sıfat da içine hali ekini alır."
+ },
+ "passive-present": {
+  "t": "puhutaan – Geniş zamanda edilgen",
+  "x": "Edilgen, kimin yaptığını söylemeden genel olarak insanların bir şey yaptığını söyler. Edilgen gövdeyi kullanın ve -taan/-tään ekleyin: puhua, puhutaan; ostaa, ostetaan; syödä, syödään; mennä, mennään. Olumsuzu ei + çıplak edilgen gövdedir: ei puhuta. Örnekler: \"Kaupassa myydään tuoretta leipää.\" (Markette taze ekmek satılıyor.) \"Suomessa juodaan paljon kahvia.\" (Finlandiya'da çok kahve içilir.) Sık yapılan hata: 'Suomessa puhuu suomea.' Doğrusu: \"Suomessa puhutaan suomea.\" (Finlandiya'da Fince konuşulur.) İpucu: nesne tümlükte ya da yalın biçimde kalır."
+ },
+ "passive-past": {
+  "t": "puhuttiin – Geçmiş zamanda edilgen",
+  "x": "Geçmiş edilgen, kişi belirtmeden genel olarak neyin yapıldığını anlatır. Edilgen gövdeyi kullanın ve -ttiin veya -tiin ekleyin: puhuttiin, ostettiin, syötiin, mentiin, tultiin. Olumsuzu ei + -ttu/-tty ile biten bir biçimdir, örneğin ei puhuttu. Örnekler: \"Talo rakennettiin kolme vuotta sitten.\" (Ev üç yıl önce inşa edildi.) \"Kokouksessa puhuttiin uudesta koulusta.\" (Toplantıda yeni okul konuşuldu.) Sık yapılan hata: 'Illalla syöttiin kalaa.' Doğrusu: \"Illalla syötiin kalaa.\" (Akşam balık yendi.)"
+ },
+ "time-day-and-season": {
+  "t": "illalla, kesällä – Günün saatleri ve mevsimler",
+  "x": "Bir şeyin günün bir bölümünde ya da bir mevsimde olduğunu söylemek için Fince üstünde hali -lla/-llä'yı kullanır: aamulla (sabah), illalla, yöllä, keväällä, kesällä, syksyllä, talvella. Edat gerekmez. Örnekler: \"Illalla luen kirjaa.\" (Akşamları kitap okurum.) \"Keväällä lumi sulaa.\" (İlkbaharda kar erir.) Sık yapılan hata: 'Talvi sataa lunta.' Doğrusu: \"Talvella sataa lunta.\" (Kışın kar yağar.) Bir başkası: 'aamussa'; \"Herään aamulla kello kuusi.\" (Sabah saat altıda uyanırım.) yazın. İpucu: päivällä gündüz demektir."
+ },
+ "time-ago-and-in": {
+  "t": "sitten, kuluttua, päästä – Önce ve sonra",
+  "x": "Bir şeyin ne kadar önce olduğunu söylemek için zamanı tümlük haline koyun ve ardından sitten ekleyin: kaksi vuotta sitten. Bir şeyin olmasına ne kadar kaldığını söylemek için tamlayan ve kuluttua ya da päästä kullanın: tunnin kuluttua. Örnekler: \"Näemme viikon päästä.\" (Bir hafta sonra görüşeceğiz.) \"Kolme päivää sitten satoi lunta.\" (Üç gün önce kar yağdı.) Sık yapılan hata: 'Muutin Suomeen sitten kolme vuotta.' Doğrusu: \"Muutin Suomeen kolme vuotta sitten.\" (Üç yıl önce Finlandiya'ya taşındım.) İpucu: sitten, tıpkı kuluttua gibi zaman sözcüğünü izler."
+ },
+ "conjunction-etta": {
+  "t": "että – Ki/diye tümceleri",
+  "x": "että bağlacı ana tümceyi, birinin ne düşündüğünü, söylediğini ya da umduğunu anlatan bir tümceye bağlar. että'den önce her zaman virgül gelir ve ondan sonraki tümce normal sözcük sırasını korur. Örnekler: \"Hän kertoi, että muuttaa Ouluun.\" (O Oulu'ya taşınacağını söyledi.) \"Toivon, että sää on huomenna kaunis.\" (Yarın havanın güzel olmasını umuyorum.) Sık yapılan hata: että'yi atlamak, örneğin 'Luulen hän tulee myöhään.' Doğrusu: \"Luulen, että hän tulee myöhään.\" (Onun geç geleceğini düşünüyorum.) İpucu: Fince, İngilizcenin aksine että'yi asla düşürmez."
+ },
+ "conjunction-koska-vaikka-mutta": {
+  "t": "koska, vaikka, mutta – Çünkü, her ne kadar, ama",
+  "x": "Koska 'çünkü', vaikka 'her ne kadar' ve mutta 'ama' demektir. Her biri iki tümceyi bağlar ve önünde virgül bulunur (vaikka'dan sonra ana tümceden önce). Fiil ikinci tümcede normal yerinde kalır. Örnekler: \"Olen väsynyt, mutta lähden silti ulos.\" (Yorgunum ama yine de dışarı çıkıyorum.) \"Vaikka olen väsynyt, menen kuntosalille.\" (Yorgun olmama rağmen spor salonuna gideceğim.) Sık yapılan hata: 'Jään kotiin, koska väsynyt olen.' Doğrusu: \"Jään kotiin, koska olen väsynyt.\" (Yorgun olduğum için evde kalıyorum.) İpucu: vaikka'dan sonra asla mutta kullanmayın."
+ },
+ "conjunction-kun-ennen-kuin": {
+  "t": "kun, ennen kuin – Zaman tümceleri",
+  "x": "Kun 'iken/-dığında', ennen kuin 'önce' ve sen jälkeen kun 'sonra' demektir. İki tümceyi bir virgül ayırır ve zamanlar genellikle uyuşur: kun tulin, söin. Örnekler: \"Kun sataa, otan sateenvarjon.\" (Yağmur yağdığında şemsiye alırım.) \"Soitan sinulle, kun tulen kotiin.\" (Eve geldiğimde seni arayacağım.) Sık yapılan hata: 'ennen kun'. Sözcük kuin'dir: \"Riisu kengät, ennen kuin tulet sisään.\" (İçeri girmeden önce ayakkabılarını çıkar.) Bir başkası zaman uyumsuzluğudur, örneğin 'Kun tulen kotiin, söin'; \"Kun tulin kotiin, söin illallista.\" (Eve geldiğimde akşam yemeği yedim.) yazın."
+ },
+ "reflexive-utua": {
+  "t": "pukeutua, peseytyä – Dönüşlü fiiller",
+  "x": "-utua/-ytyä ile biten fiiller kişinin kendi kendine yaptığı bir eylemi anlatır. Bir fiil gövdesinden oluşurlar: pukea, pukeutua (pukeudun); pestä, peseytyä (peseydyn); valmistaa, valmistautua. t, zayıf derecede d olur, örneğin pukeudun. Örnekler: \"Lapsi pukeutuu itse.\" (Çocuk kendi kendine giyiniyor.) \"Valmistaudumme matkaan huolellisesti.\" (Yolculuğa dikkatle hazırlanıyoruz.) Sık yapılan hata: 'Pukeutan nopeasti.' Doğrusu: \"Pukeudun nopeasti ennen töitä.\" (İşten önce hızlıca giyinirim.) Bir başkası: 'peseydy'; \"Hän peseytyy joka aamu.\" (O her sabah yıkanır.) yazın."
+ },
+ "question-words-case": {
+  "t": "kenelle, mistä, millä – Hal biçimlerinde soru sözcükleri",
+  "x": "Soru sözcükleri adlar gibi çekimlenir. Kuka, kenen (kimin), kenelle (kime), keneltä (kimden) olur; mikä, mistä, mihin, missä, millä olur. Cümlenin gerektirdiği hali kullanın. Örnekler: \"Kenelle soitit eilen?\" (Dün kimi aradın?) \"Mihin aikaan juna lähtee?\" (Tren saat kaçta kalkıyor?) Sık yapılan hata: 'Kenelle kanssa puhuit?' kanssa sözcüğü tamlayan ister: \"Kenen kanssa puhuit?\" (Kiminle konuştun?) Bir başkası: 'Mikä kaupungista'; \"Mistä kaupungista sinä tulet?\" (Hangi şehirden geliyorsun?) yazın."
+ },
+ "question-kuinka-monta-paljon": {
+  "t": "kuinka monta, kuinka paljon – Kaç ve ne kadar",
+  "x": "Sayabileceğiniz şeyler için kuinka monta, miktarlar için kuinka paljon kullanın. İkisini de tümlük izler. Sayılabilir şeylerde tekil kullanın: kuinka monta tuntia. Paljon (çok) ve vähän (az) aynı şekilde çalışır. Örnekler: \"Kuinka monta lasta sinulla on?\" (Kaç çocuğun var?) \"Juon vähän kahvia ja paljon vettä.\" (Az kahve ve çok su içerim.) Sık yapılan hata: 'Kuinka monta tunti opiskelet?' Doğrusu: \"Kuinka monta tuntia opiskelet?\" (Kaç saat çalışıyorsun?) İpucu: ayrıca \"Kuinka paljon rahaa sinulla on?\""
+ },
+ "conditional-hypothetical-jos": {
+  "t": "jos + -isi- – Varsayımsal koşul",
+  "x": "Gerçek dışı ya da düşük ihtimalli durumlardan söz eder. İki cümlecik de koşul kipi alır: fiil kökü + -isi- + kişi eki (asua → asuisin, olla → olisi). Örnekler: \"Jos asuisin meren lähellä, uisin joka aamu.\" (Denizin yakınında yaşasaydım her sabah yüzerdim.) \"Matkustaisimme Italiaan, jos meillä olisi rahaa.\" (Param olsaydı İtalya'ya seyahat ederdik.) Sık yapılan hata: Jos minulla olisi rahaa, ostan auton. Doğrusu: \"Jos minulla olisi rahaa, ostaisin auton.\" İpucu: -isi- iki yarıda da olmalı."
+ },
+ "conditional-perfect-unreal-past": {
+  "t": "olisi + ortaç – Geçmiş koşul",
+  "x": "Olması gereken ama olmayan şeyi anlatır. olla fiilinin koşul kipi (olisin, olisit, olisi, olisimme, olisitte, olisivat) + geçmiş ortaç -nut/-nyt (çoğul -neet) kullanılır. jos cümleciği de aynı biçimi alır. Örnekler: \"Olisimme voittaneet pelin, jos olisimme harjoitelleet enemmän.\" (Daha çok çalışsaydık oyunu kazanmış olurduk.) Sık yapılan hata: Jos tiesin asiasta, olisin tullut aikaisemmin. Doğrusu: \"Jos olisin tiennyt asiasta, olisin tullut aikaisemmin.\" İpucu: iki cümlecikte de olisi + ortaç gerekir."
+ },
+ "pluperfect-oli-participle": {
+  "t": "oli + -nut – Geçmişte tamamlanmış (-mişti)",
+  "x": "Geçmişteki başka bir andan önce tamamlanmış eylemi anlatır. Biçim: olla fiilinin geçmişi (olin, olit, oli, olimme, olitte, olivat) + geçmiş ortaç -nut/-nyt (çoğul -neet). Olumsuz: en ollut + ortaç. Örnekler: \"Olimme jo syöneet, kun vieraat saapuivat.\" (Misafirler geldiğinde biz çoktan yemek yemiştik.) \"Hän ei ollut koskaan nähnyt merta.\" (O hiç deniz görmemişti.) Sık yapılan hata: Emme oli tavanneet. Doğrusu: \"Emme olleet tavanneet aiemmin.\" İpucu: çoğul olumsuzda ollut, olleet olur."
+ },
+ "passive-past-tense": {
+  "t": "-ttiin – Geçmiş edilgen (rakennettiin)",
+  "x": "Edilgen, işi kimin yaptığını belirtmeden ne yapıldığını söyler. Geçmiş edilgen, edilgen köke -tiin/-ttiin ekler; kökte çoğu zaman güçlü ünsüz bulunur (sulkea → suljettiin). Olumsuz: ei + -tu/-ttu. Örnekler: \"Kirje lähetettiin eilen.\" (Mektup dün gönderildi.) \"Silta rakennettiin kaksi vuotta sitten.\" (Köprü iki yıl önce yapıldı.) Sık yapılan hata: Ovi suljetiin illalla. Doğrusu: \"Ovi suljettiin illalla.\" İpucu: -ttiin (geçmiş) ile -taan/-tään (şimdiki) karıştırılmamalı: rakennetaan şimdiyi anlatır."
+ },
+ "passive-perfect-on-tehty": {
+  "t": "on tehty – Edilgen perfekt",
+  "x": "Faili belirtmeden yapılmış ya da yapılmış olan işi bildirir. Biçim: on (şimdi) veya oli (geçmiş) + edilgen ortaç -tu/-ty/-ttu/-tty; nesne çoğul olsa bile fiil tekil kalır. Olumsuz: ei ole/ei ollut + ortaç. Örnekler: \"Ikkuna on avattu.\" (Pencere açıldı.) \"Kaikki tehtävät on jo tehty.\" (Tüm görevler zaten yapıldı.) Sık yapılan hata: Tehtävää ei ole tehnyt. Doğrusu: \"Tehtävää ei ole tehty.\" İpucu: edilgen perfektte ovat değil on kullanılır; tehnyt etken biçimdir."
+ },
+ "adjective-infinitive-impersonal": {
+  "t": "On vaikea nukkua – Sıfat + mastar",
+  "x": "Bir şeyi yapmanın kolay, zor, önemli vb. olduğunu söyler. Kalıp: (tamlayan halinde kişi) + on + sıfat + temel mastar. Kişi yoksa sıfat çoğu zaman ayrılma halinde (partitiivi) olur: on tärkeää oppia. Örnekler: \"Meidän on helppo löytää tie.\" (Bizim için yolu bulmak kolay.) \"On hauskaa matkustaa ystävien kanssa.\" (Arkadaşlarla seyahat etmek eğlencelidir.) Sık yapılan hata: Minä on vaikea nukkua. Doğrusu: \"Minun on vaikea nukkua kuumalla säällä.\" İpucu: kişi tamlayan halinde (minun) olur, yalın halde değil."
+ },
+ "infinitive-essa-while": {
+  "t": "-essa/-essä – -ken, -erken",
+  "x": "'-ken, -erken' anlamına gelir ve aynı anda olan iki eylemi bağlar. Mastar köküne -e- + -ssa/-ssä eklenir; özne ana cümleyle aynıysa iyelik eki de gelir: kävellä → kävellessäni. Örnekler: \"Kävellessäni kotiin kuuntelin musiikkia.\" (Eve yürürken müzik dinledim.) \"Odottaessamme bussia keskustelimme koulusta.\" (Otobüsü beklerken okul hakkında konuştuk.) Sık yapılan hata: Syödessä hän luki lehteä. Doğrusu: \"Syödessään hän luki lehteä.\" İpucu: eki ve -essä'daki ä'yı unutmayın."
+ },
+ "infinitive-instructive-en": {
+  "t": "-en – Tarz (araç hali)",
+  "x": "Bir eylemin nasıl yapıldığını anlatır; Türkçedeki '-erek, -ip' gibi. Fiil köküne -en eklenir; kökün son ünlüsü çoğul kökteki gibi korunur ya da değişir (nauraa → nauraen, itkeä → itkien, juosta → juosten). Örnekler: \"Hän tuli kotiin juosten.\" (Eve koşarak geldi.) \"Lapset istuivat hiljaa odottaen opettajaa.\" (Çocuklar öğretmeni bekleyerek sessizce oturdu.) Sık yapılan hata: Tyttö tuli sisään nauren. Doğrusu: \"Tyttö tuli sisään nauraen.\" İpucu: kalıplaşmış bir biçim olarak öğrenin."
+ },
+ "ma-infinitive-massa-masta": {
+  "t": "-massa/-masta – Tam bir işin ortasında",
+  "x": "-ssa/-sta ile MA-mastarı, kişinin bir faaliyetin neresinde olduğunu söyler. MA-köküne -ssa/-ssä (bir işin ortasında olmak, bulunma hali) ya da -sta/-stä (bir işten gelmek, çıkma hali) eklenir. Örnekler: \"Lapset ovat leikkimässä pihalla.\" (Çocuklar bahçede oynuyor.) \"Palasimme juuri syömästä lounasta.\" (Öğle yemeğinden yeni döndük.) Sık yapılan hata: Isä on keittää kahvia. Doğrusu: \"Isä on keittämässä kahvia.\" İpucu: şu anda olan iş için olla + -massa kullanın."
+ },
+ "ma-infinitive-maan-malla-matta": {
+  "t": "-maan, -malla, -matta – MA-mastarı",
+  "x": "MA-mastarının üç biçimi amaç, araç ve yokluk bildirir. Bir şeyi yapmaya gitmek için -maan/-mään, 'yaparak' için -malla/-mällä, 'yapmadan' için -matta/-mättä eklenir. Örnekler: \"Opin suomea katsomalla elokuvia.\" (Film izleyerek Fince öğreniyorum.) \"Hän vastasi kysymykseen miettimättä kauan.\" (Soruya uzun düşünmeden cevap verdi.) Sık yapılan hata: Menen uimassa. Doğrusu: \"Menen uimaan.\" İpucu: -matta zaten olumsuzdur; Hän lähti sanomatta mitään cümlesinde ei yok."
+ },
+ "minen-verbal-noun": {
+  "t": "-minen – Fiilimsi (isim-fiil)",
+  "x": "Fiili isme çevirir, Türkçedeki '-mek, -me' gibi: uida → uiminen (yüzme). MA-köküne -minen eklenir; hal ekleri öncesinde -mis- olur: lukeminen → lukemisesta. Örnekler: \"Pidän matkustamisesta.\" (Seyahat etmeyi severim.) \"Laulaminen auttaa minua rentoutumaan.\" (Şarkı söylemek rahatlamama yardım eder.) Sık yapılan hata: Pidän lukeminen. Doğrusu: \"Pidän lukemisesta.\" (pitää çıkma hali alır, bu yüzden -minen, -misesta olur.) İpucu: uida'nın kökü uim-'dir; isim uiminen olur, uidaminen değil."
+ },
+ "participle-va-active-present": {
+  "t": "-va/-vä – Şimdiki ortaç",
+  "x": "Sıfat gibi çalışır, 'yapan' anlamı verir. Üçüncü çoğul kişiden -t atılır ve -va/-vä elde edilir: kävelevät → kävelevä. İsmiyle hal ve sayıda uyum sağlar. Örnekler: \"Ikkunan vieressä istuva nainen lukee lehteä.\" (Pencerenin yanında oturan kadın gazete okuyor.) \"Pihalla leikkivät lapset ovat naapurin lapsia.\" (Bahçede oynayan çocuklar komşunun çocukları.) Sık yapılan hata: nukkuvä lapsi. Doğrusu: \"Tuolla nukkuva lapsi on pieni.\" İpucu: -va mı -vä mı olacağını ünlü uyumu belirler."
+ },
+ "participle-nut-active-past": {
+  "t": "-nut/-nyt – Geçmiş ortaç",
+  "x": "Bir şeyi yapmış kişiyi sıfat gibi tanımlar. Tekil: kök + -nut/-nyt; çoğul: -neet (jäädä → jäänyt, jääneet). İsmiyle sayıda uyum sağlar. Örnekler: \"Kauan odottanut yleisö taputti.\" (Uzun süre beklemiş olan seyirci alkışladı.) \"Juuri herännyt vauva alkoi itkeä.\" (Yeni uyanmış bebek ağlamaya başladı.) Sık yapılan hata: Kotiin jääneet lapsi on sairas. Doğrusu: \"Kotiin jäänyt lapsi on sairas.\" İpucu: saapua → saapunut olur, saapunnut değil."
+ },
+ "participle-tu-passive-past": {
+  "t": "-tu/-ty – Edilgen geçmiş ortaç",
+  "x": "Kendisine bir şey yapılmış nesneyi anlatır; 'yazılmış', 'haşlanmış' gibi. Edilgen köke -tu/-ty (veya -ttu/-tty) eklenir: kirjoittaa → kirjoitettu. İsmiyle uyum sağlar, çoğulu -tut/-tyt olur. Örnekler: \"Kirjoitettu kirje oli pöydällä.\" (Yazılmış mektup masanın üstündeydi.) \"Suomessa tehtyjä tuotteita myydään kaikkialla.\" (Finlandiya'da üretilen ürünler her yerde satılır.) Sık yapılan hata: Keitetty kalat ovat hyviä. Doğrusu: \"Keitetyt kalat ovat hyviä.\" İpucu: avata → avattu olur, avatu değil."
+ },
+ "participle-agent-ma": {
+  "t": "-ma/-mä – Fail ortacı",
+  "x": "Eylemi kimin yaptığını belirtir: MA-ortacından ve isimden önce tamlayan hali (ya da iyelik eki) gelir. MA-köküne -ma/-mä eklenir; örneğin äidin leipoma kakku, annenin pişirdiği pastadır. Örnekler: \"Veljeni maalaama kuva roikkuu seinällä.\" (Kardeşimin yaptığı resim duvarda asılı.) \"Ystävän ostama lippu maksoi kaksikymmentä euroa.\" (Arkadaşın aldığı bilet yirmi euroydu.) Sık yapılan hata: Äiti leipoma kakku. Doğrusu: \"Äidin leipoma kakku oli todella hyvä.\" İpucu: yapan kişi tamlayan halinde olur ve ünsüz ikizleşmesi korunur: kirjoittama."
+ },
+ "kun-clause-when": {
+  "t": "kun – -dığında",
+  "x": "Kun 'ne zaman, -dığında' anlamına gelir ve zaman cümleciği başlatır. Fiil özneyle uyum sağlar, iki cümleciği virgül ayırır. Anlama göre her zaman kullanılabilir. Örnekler: \"Kun sataa, otan sateenvarjon mukaan.\" (Yağmur yağınca şemsiye alırım.) \"Kun hän soitti, olimme jo lähteneet.\" (O aradığında biz çoktan çıkmıştık.) Sık yapılan hata: Kun oli lapsi, asuin maalla. Doğrusu: \"Kun olin lapsi, asuin maalla.\" İpucu: iki yarıda da kişi ve zaman uyumu gözetin."
+ },
+ "jos-real-condition": {
+  "t": "jos – Gerçek koşullar",
+  "x": "Jos, çok olası bir durum için 'eğer' anlamına gelir. jos cümleciğinde ve ana cümlede şimdiki zaman ya da emir kipi kullanılır. Olumsuzda normal olumsuz fiil gelir: et tule. Örnekler: \"Jos sataa huomenna, jäämme kotiin.\" (Yarın yağmur yağarsa evde kalırız.) \"Jos haluat, voit ottaa lisää kahvia.\" (İstersen biraz daha kahve alabilirsin.) Sık yapılan hata: Jos sataa, en mennä ulos. Doğrusu: \"Jos sataa, en mene ulos.\" İpucu: en'den sonra yalın kök gelir, mastar değil."
+ },
+ "vaikka-concession": {
+  "t": "vaikka – -se de, rağmen",
+  "x": "Vaikka 'her ne kadar, -se de' anlamına gelir ve karşıtlık gösterir. vaikka cümleciğinde normal çekimli fiil bulunur; ana cümle fazladan 'ama' olmadan gelir. Örnekler: \"Vaikka hän on sairas, hän menee töihin.\" (Hasta olmasına rağmen işe gidiyor.) \"Vaikka sataa kovaa, lapset leikkivät ulkona.\" (Yağmur şiddetli yağsa da çocuklar dışarıda oynuyor.) Sık yapılan hata: Vaikka olin väsynyt, mutta työskentelin. Doğrusu: \"Vaikka olin väsynyt, työskentelin.\" İpucu: vaikka cümleciğinden sonra mutta kullanmayın."
+ },
+ "ennen-kuin-before": {
+  "t": "ennen kuin – -meden önce",
+  "x": "Ennen kuin 'önce' anlamına gelir ve iki olayı bağlar. kuin'den sonraki fiil, Türkçe ya da İngilizce olumsuz gibi görünse bile olumlu olur. Örnekler: \"Tarkista osoite, ennen kuin lähetät viestin.\" (Mesajı göndermeden önce adresi kontrol et.) \"Ennen kuin menin nukkumaan, luin vähän.\" (Yatmadan önce biraz okudum.) Sık yapılan hata: Älä lähde, ennen kuin et ole syönyt. Doğrusu: \"Älä lähde, ennen kuin olet syönyt.\" İpucu: kuin'i n ile yazın; kun 'ne zaman' demektir."
+ },
+ "indirect-statement-etta": {
+  "t": "että – Dolaylı anlatım",
+  "x": "Että 'ki, -diğini' anlamına gelir ve söylenen ya da düşünülen şeyi bağlar. Cümlecik normal sözcük sırasını korur. Olumsuz: ettei, etten, ettet, ettemme, ettette, etteivät + yalın fiil kökü. Örnekler: \"Opettaja kertoi, että koe on perjantaina.\" (Öğretmen sınavın cuma günü olduğunu söyledi.) \"Sanoin, etten ymmärrä kysymystä.\" (Soruyu anlamadığımı söyledim.) Sık yapılan hata: Hän sanoi, jotta hän tulee. Doğrusu: \"Hän sanoi, että hän tulee myöhemmin.\" İpucu: jotta 'için, diye' demektir."
+ },
+ "indirect-question-ko": {
+  "t": "-ko/-kö – Dolaylı sorular",
+  "x": "Dolaylı soruda että kullanılmaz. Evet/hayır sorularında fiile -ko/-kö eklenir: tuletko sinä. Soru sözcüklü sorularda soru sözcüğü kullanılır: missä hän asuu. Seçenekler için vai eklenir: menetkö vai et. Örnekler: \"Kysyin, onko ravintola auki.\" (Restoranın açık olup olmadığını sordum.) \"En tiedä, missä hän asuu.\" (Nerede yaşadığını bilmiyorum.) Sık yapılan hata: Hän kysyi, että tuletko sinä juhliin. Doğrusu: \"Hän kysyi, tuletko sinä juhliin.\" İpucu: vai ile fiil biçimini tekrarlayın: vai et."
+ },
+ "relative-joka-subject-object": {
+  "t": "joka/jonka – Sıfat cümlecikleri",
+  "x": "İlgi zamirleri bir cümleciği isme bağlar. Özne için joka, nesne için jonka, ayrılma hali için jota; çoğulda jotka ve joita kullanılır. Sayıda uyum sağlar, halde değil. Örnekler: \"Nainen, jonka tapasin eilen, on opettaja.\" (Dün tanıştığım kadın öğretmen.) \"Ne kirjat, jotka ostin, ovat vanhoja.\" (Aldığım kitaplar eski.) Sık yapılan hata: Mies, kuka asuu vieressä, on lääkäri. Doğrusu: \"Mies, joka asuu vieressä, on lääkäri.\" İpucu: kuka yalnızca soru sorar."
+ },
+ "relative-joka-local-cases": {
+  "t": "jossa, jolta, jolle – İlgi zamirinde yer halleri",
+  "x": "Joka isim gibi çekilir ve cümlecik içindeki göreviyle gereken hali alır: jossa (içinde), josta, johon, jolla, jolta, jolle, jonka kanssa. Örnekler: \"Kaupunki, jossa synnyin, on pieni.\" (Doğduğum şehir küçük.) \"Tyttö, jolta sain kirjan, on naapurini.\" (Kitabı aldığım kız komşum.) Sık yapılan hata: Talo, jonka asun, on vanha. Doğrusu: \"Talo, jossa asun, on vanha.\" İpucu: fiilin hangi hali istediğine bakın: asua -ssa, kirjoittaa -lle alır."
+ },
+ "relative-mika-kaikki-se": {
+  "t": "mikä/mitä – kaikki, se sonrası ilgi",
+  "x": "kaikki, se ya da jotain'den sonra özne için mikä, nesne için mitä kullanın. Tüm bir cümleciğe gönderme yaptığında da mikä kullanılır. Burada joka kullanılmaz. Örnekler: \"Se, mitä tarvitset, löytyy kaapista.\" (İhtiyacın olan şey dolapta.) \"Hän voitti, mikä yllätti kaikki.\" (Kazandı, bu da herkesi şaşırttı.) Sık yapılan hata: Kaikki, jotka sanoit, oli totta. Doğrusu: \"Kaikki, mitä sanoit, oli totta.\" İpucu: kaikki'den sonra fiil tekil olur: oli, olivat değil."
+ },
+ "possessive-suffixes-all-persons": {
+  "t": "-ni, -si, -nsa – İyelik ekleri",
+  "x": "Bu ekler bir şeyin kime ait olduğunu gösterir. İsme -ni (benim), -si (senin), -nsa/-nsä veya -Vn (onun), -mme (bizim), -nne (sizin) eklenir; 'onların' için heidän + -nsa kullanılır. Örnekler: \"Otitko avaimesi mukaan?\" (Anahtarlarını yanına aldın mı?) \"Hän tapasi veljensä kaupungilla.\" (Kardeşiyle şehirde buluştu.) Sık yapılan hata: Heidän talo on iso. Doğrusu: \"Heidän talonsa on iso.\" İpucu: sahip özneyse meidän avaimet yerine avaimemme yazın."
+ },
+ "comparative-partitive-kuin": {
+  "t": "-mpi + ayrılma hali/kuin – Karşılaştırma",
+  "x": "Karşılaştırma sıfat köküne -mpi ekler (suuri → suurempi). Sonra diğer öğe ayrılma halinde ya da kuin + aynı halde verilir. Örnekler: \"Helsinki on Tamperetta suurempi.\" (Helsinki Tampere'den büyük.) \"Tämä kirja on kiinnostavampi kuin tuo.\" (Bu kitap şundan daha ilginç.) Sık yapılan hata: Veljeni on minä pitempi. Doğrusu: \"Veljeni on minua pitempi.\" İpucu: kuin'den sonra ikinci öğe birinciyle aynı halde olur: Tämä auto on nopeampi kuin tuo."
+ },
+ "equal-comparison-yhta-kuin": {
+  "t": "yhtä ... kuin – Eşitlik",
+  "x": "İki şeyin eşit olduğunu söylemek için yhtä + sıfat + kuin, sama + isim + kuin veya yhtä paljon kuin kullanılır. kuin'den sonrası, karşılaştırılan şeyle aynı halde olur. Örnekler: \"Tämä huone on yhtä suuri kuin tuo.\" (Bu oda şu kadar büyük.) \"Meillä on sama opettaja kuin teillä.\" (Bizim sizinle aynı öğretmenimiz var.) Sık yapılan hata: Hän on yhtä nopea kuin sinua. Doğrusu: \"Hän on yhtä nopea kuin sinä.\" İpucu: yhtä ... kuin'den sonra ayrılma hali kullanmayın; kun değil kuin yazın."
+ },
+ "mita-sita-and-superlative": {
+  "t": "mitä ... sitä, -in – Üstünlük",
+  "x": "'Ne kadar ... o kadar ...' için mitä + üstünlük karşılaştırması, sitä + karşılaştırma kullanılır. En üstünlük derecesi -in ekler (nopea → nopein); kaikkein onu güçlendirir. Örnekler: \"Mitä aikaisemmin lähdemme, sitä vähemmän on liikennettä.\" (Ne kadar erken çıkarsak trafik o kadar az.) \"Tämä on kaupungin kaikkein vanhin kirkko.\" (Bu, şehrin en eski kilisesi.) Sık yapılan hata: Mitä enemmän harjoittelet, sitten paremmin puhut. Doğrusu: \"Mitä enemmän harjoittelet, sitä paremmin puhut.\" İpucu: kaikkein, -mpi ile değil -in ile gider."
+ },
+ "causative-verbs-ttaa": {
+  "t": "-ttaa/-ttää – Ettirgen fiiller",
+  "x": "Ettirgen fiiller, birinin başkasını bir şey yapmaya ya da hissetmeye zorladığını veya bir işi yaptırdığını söyler. Fiil köküne -ttaa/-ttää (veya -uttaa/-yttää) eklenir: nauraa → naurattaa. Etkilenen kişi ayrılma halinde olur. \"Äiti nauratti meitä vitseillään.\" (Annem şakalarıyla bizi güldürdü.) \"Korjautin pyöräni huoltoliikkeessä.\" (Bisikletimi serviste tamir ettirdim.) Sık yapılan hata: 'Elokuva itketti minut'. Doğrusu: \"Elokuva itketti minua.\" (Film beni ağlattı.) İpucu: teettää ve korjauttaa'yı hazır çiftler olarak öğrenin."
+ },
+ "becoming-tulla-translative": {
+  "t": "tulla / muuttua – olmak, dönüşmek",
+  "x": "Fince 'olmak, dönüşmek'i tulla ve muuttua ile anlatır. tulla ile köken çıkma halinde (-sta/-stä), sonuç yalın halde kalır. muuttua ile sonuç -ksi alır. \"Hänestä tulee hyvä kokki.\" (İyi bir aşçı olacak.) \"Lumi muuttui vedeksi.\" (Kar suya dönüştü.) Sık yapılan hata: 'Vesi muuttui jää' eksik ek içerir. Doğrusu: \"Vesi muuttui jääksi.\" (Su buza dönüştü.) İpucu: tulla yalın halle, muuttua -ksi ile gider."
+ },
+ "translative-results-time-roles": {
+  "t": "-ksi – Dönüşüm hali: sonuç, süre, rol",
+  "x": "-ksi eki sonucu, ileriye dönük bir süreyi ya da bir rolü gösterir. Köke -ksi eklenir; -nen ile biten sıfatlar değişir: sininen → siniseksi. Zaman ifadelerinde iki sözcük de -ksi alır. \"Maalasin seinän siniseksi.\" (Duvarı maviye boyadım.) \"Tulen kylään kolmeksi päiväksi.\" (Üç günlüğüne ziyarete geleceğim.) Sık yapılan hata: 'kaksi viikoksi'. Doğrusu: \"Hän jäi kotiin kahdeksi viikoksi.\" (İki hafta evde kaldı.) İpucu: 'neye?' ya da 'ne kadar süreliğine?' diye sorun."
+ },
+ "particle-kin-also": {
+  "t": "-kin – da, bile",
+  "x": "-kin eki 'de, dahi, bile' anlamına gelir. Doğrudan sözcüğün sonuna eklenir. Ünlü uyumuyla değişmez ve eklendiği sözcüğü vurgular. \"Maria ostaa kirjankin.\" (Maria kitabı da alıyor.) \"Sinäkin voisit tulla elokuviin.\" (Sen de sinemaya gelebilirsin.) Sık yapılan hata: ayrı yazmak, 'Minä kin tulen mukaan' ya da olumlu cümlede -kaan kullanmak, 'Hänkään tulee mukaan'. Doğrusu: \"Minäkin tulen mukaan.\" (Ben de geliyorum.) İpucu: -kin olumlu cümleler içindir."
+ },
+ "particle-kaan-negative": {
+  "t": "-kaan/-kään – da değil, bile değil",
+  "x": "Olumsuz cümlede -kaan/-kään 'da' (olumsuz), 'bile' anlamına gelir. Sözcüğe eklenir ve ünlü uyumuna uyar: hän → hänkään, kuka → kukaan, mitä → mitään. \"Kukaan ei vastannut puhelimeen.\" (Telefona kimse cevap vermedi.) \"Emme ole käyneet Norjassakaan.\" (Norveç'e de gitmedik.) Sık yapılan hata: 'Hänkin ei tiedä sitä'. Doğrusu: \"Hänkään ei tiedä sitä.\" (O da bunu bilmiyor.) İpucu: olumsuz fiil yoksa -kaan da yok."
+ },
+ "particle-han-reminder": {
+  "t": "-han/-hän – nazik hatırlatma",
+  "x": "-han/-hän eki dinleyiciye bilinen bir şeyi nazikçe hatırlatır ya da soruyu yumuşatır. Doğrudan sözcüğe eklenir ve ünlü uyumuna uyar: se → sehän, tiedät → tiedäthän. \"Tiedäthän, että kauppa on kiinni sunnuntaisin.\" (Dükkânın pazar günleri kapalı olduğunu biliyorsun tabii.) \"Tulethan huomenna kokoukseen?\" (Yarın toplantıya geliyorsun, değil mi?) Sık yapılan hata: 'Se han on erinomainen idea'. Doğrusu: \"Sehän on erinomainen idea!\" (Bu gerçekten harika bir fikir!) İpucu: asla boşluk bırakmayın."
+ },
+ "particle-pa-emphasis": {
+  "t": "-pa/-pä – vurgu, ünlem",
+  "x": "-pa/-pä eki duygu katar: ünlemlerde şaşkınlık, önerilerde samimiyet. Sözcüğe eklenir ve ünlü uyumuna uyar: on → onpa, katso → katsopa, olet → oletpa. Normalde ilk sözcükte durur. \"Katsopa tätä kuvaa!\" (Şu resme bir bak!) \"Oletpa sinä pitkä!\" (Ne kadar uzunsun!) Sık yapılan hata: 'Onpä kylmä sää tänään!' uyumu bozar. Doğrusu: \"Onpa kylmä sää tänään!\" (Bugün hava ne kadar soğuk!) İpucu: kök sözcüğün ünlülerini kontrol edin."
+ },
+ "impersonal-feeling-verbs": {
+  "t": "Minua väsyttää – His fiilleri",
+  "x": "Bazı fiiller insanın üzerine çöken bir hissi anlatır: väsyttää (yorgun hissetmek), pelottaa (korkmak), naurattaa (gülesi gelmek). Kişi ayrılma halinde olur, fiil üçüncü tekil kişide kalır. \"Lasta pelottaa pimeä.\" (Çocuk karanlıktan korkuyor.) \"Häntä itkettää, kun hän kuuntelee tätä laulua.\" (Bu şarkıyı dinleyince ağlayası geliyor.) Sık yapılan hata: 'Minä väsyttää' ya da 'Minun naurattaa'. Doğrusu: \"Minua väsyttää tänä iltana.\" (Bu akşam yorgunum.) İpucu: 'beni yoruyor' diye düşünün."
+ },
+ "zero-person-generic": {
+  "t": "Sıfır kişi – genel ifadeler",
+  "x": "Birinin ya da 'insanın' ne yapabileceğini söylemek için Fince öznesiz üçüncü tekil kişiyi kullanır. Kip fiilinden sonra temel mastar gelir ve cümle genel anlam taşır. \"Täällä voi ostaa lippuja automaatista.\" (Burada biletler makineden alınabilir.) \"Metsässä kuulee linnun laulua.\" (Ormanda kuş sesi duyulur.) Sık yapılan hata: 'Täällä ei voi uimaan'. Doğrusu: \"Täällä ei voi uida.\" (Burada yüzülemez.) İpucu: voi, pitää ve täytyy'den sonra daima A-mastarı kullanın."
+ },
+ "object-nominative-imperative-passive": {
+  "t": "Yalın hâlli nesne – emir, edilgen",
+  "x": "Tam nesne normalde tamlayan -n alır; ancak emir kipinden sonra, edilgen cümlede ya da minun pitää'den sonra yalın halde kalır. Çoğul nesneler -t ile biter; zamirler minut, sinut, hänet olur. \"Avaa ovi, kiitos.\" (Kapıyı aç, lütfen.) \"Kirje pitää lähettää tänään.\" (Mektup bugün gönderilmeli.) Sık yapılan hata: yine de -n eklemek, 'Osta maidon kaupasta'. Doğrusu: \"Osta maito kaupasta.\" (Dükkândan süt al.) İpucu: işi yapan yalın hâlli özne yoksa nesne sade kalır."
+ },
+ "object-total-vs-partial": {
+  "t": "Tam ya da kısmi nesne",
+  "x": "Tam nesne (tamlayan -n, yalın hal ya da çoğulda -t) bitmiş bir işi veya bütün bir şeyi gösterir. Kısmi nesne (-a/-ä/-ta/-tä) bitmemiş ya da süren bir işi gösterir. \"Luin kirjaa tunnin, mutta en lukenut sitä loppuun.\" (Bir saat kitap okudum ama bitirmedim.) \"Rakensimme talon yhdessä kesässä.\" (Evi bir yazda inşa ettik.) Sık yapılan hata: 'Join kahvia loppuun' kısmi nesneyi bitmiş sonuçla karıştırır. Doğrusu: \"Join kahvin loppuun.\" (Kahveyi sonuna kadar içtim.) İpucu: sonuç varsa tam nesne kullanın."
+ },
+ "ordinal-numbers": {
+  "t": "Sıra sayıları – kolmas, viides",
+  "x": "Sıra sayıları sırayı verir: ensimmäinen, toinen, kolmas, neljäs, viides, kahdeksas. Çoğu -s ile biter, ama diğer hallerde kök -nne- alır: kolmannessa, viidennessä. İsmiyle uyum sağlar. \"Tämä on minun kolmas matkani Suomeen.\" (Bu, Finlandiya'ya üçüncü yolculuğum.) \"Syntymäpäiväni on kesäkuun kahdeksas päivä.\" (Doğum günüm haziranın sekizinci günü.) Sık yapılan hata: 'Hän asuu viides kerroksessa'. Doğrusu: \"Hän asuu viidennessä kerroksessa.\" (Beşinci katta oturuyor.) İpucu: ismin halini kopyalayın."
+ },
+ "time-essive-adessive": {
+  "t": "maanantaina, keväällä – zaman ifadeleri",
+  "x": "Haftanın günleri için -na/-nä (essiivi), mevsimler ve diğer dönemler için -lla/-llä (bulunma hali) kullanın. maanantai → maanantaina; kevät → keväällä; viikko → viikolla (kk → k ünsüz değişimiyle). \"Keväällä lumi sulaa nopeasti.\" (Baharda kar çabuk erir.) \"Ensi viikolla meillä on loma.\" (Gelecek hafta tatilimiz var.) Sık yapılan hata: 'Maanantailla menen töihin'. Doğrusu: \"Maanantaina menen töihin.\" (Pazartesi günü işe giderim.) İpucu: günler -na, dönemler -lla alır."
+ },
+ "time-duration-kuluttua-sitten": {
+  "t": "Süre, kuluttua, sitten",
+  "x": "'Ne kadar süre' için ayrılma hali kullanılır: kolme vuotta. 'X süre sonra' için tamlayan + kuluttua: tunnin kuluttua. 'Önce' için ayrılma hali + sitten: viisi vuotta sitten. \"Hän muutti tänne viisi vuotta sitten.\" (Buraya beş yıl önce taşındı.) \"Kokous alkaa tunnin kuluttua.\" (Toplantı bir saat sonra başlıyor.) Sık yapılan hata: 'Palaan kolme päivää kuluttua'. Doğrusu: \"Palaan kolmen päivän kuluttua.\" (Üç gün sonra döneceğim.) İpucu: kuluttua ileriye, sitten geriye bakar."
+ },
+ "genitive-subject-va-participle": {
+  "t": "Tamlayan + -vA ortacı – dolaylı anlatım",
+  "x": "Söylemek ya da düşünmek fiillerinden sonra Fince 'ki' cümleciğini -vA ortacıyla değiştirebilir. Özne tamlayan halinde olur; ana cümleyle aynıysa iyelik eki alır. \"Uskon hänen ymmärtävän asian.\" (Onun konuyu anladığına inanıyorum.) \"Kerroimme lähtevämme aikaisin.\" (Erken çıkacağımızı söyledik.) Sık yapılan hata: 'Hän sanoi että tulevansa huomenna'. Doğrusu: \"Hän sanoi tulevansa huomenna.\" (Yarın geleceğini söyledi.) İpucu: bu yapıda että kullanılmaz."
+ },
+ "genitive-subject-nut-participle": {
+  "t": "-nUt ortacı – geçmişe gönderme",
+  "x": "muistaa ya da myöntää gibi fiillerden sonra daha önceki bir eyleme gönderme yapmak için, -nUt ortacı -neen biçiminde kullanılır; özne aynıysa iyelik eki gelir: nähnyt → nähneensä, ollut → olleensa. \"Muistan tavanneeni hänet jo aiemmin.\" (Onunla daha önce tanıştığımı hatırlıyorum.) \"Hän myönsi unohtaneensa avaimet.\" (Anahtarları unuttuğunu kabul etti.) Sık yapılan hata: 'Hän väitti nähnyt vieraan miehen'. Doğrusu: \"Hän väitti nähneensä vieraan miehen.\" (Yabancı bir adam gördüğünü iddia etti.) İpucu: -neen- + iyelik eki."
+ },
+ "temporal-participle-ttuaan": {
+  "t": "-ttuaan – bir şeyi yaptıktan sonra",
+  "x": "-ttuaan eki '-dikten sonra' anlamına gelir. Edilgen geçmiş ortaç (luettu, syöty) ayrılma halinde (-ttua/-tyä) alınır ve özne için iyelik eki eklenir: luettuaan, syötyään. Özne ana cümleyle aynıdır. \"Ruokailtuaan perhe lähti kävelylle.\" (Yemek yedikten sonra aile yürüyüşe çıktı.) \"Töistä palattuaan isä laittoi ruokaa.\" (İşten döndükten sonra baba yemek yaptı.) Sık yapılan hata: 'Syötyä hän lähti'. Doğrusu: \"Syötyään hän lähti.\" (Yemek yedikten sonra çıktı.) İpucu: edilgen kökü kullanın."
+ },
+ "temporal-infinitive-essaan": {
+  "t": "-essaan – bir şeyi yaparken",
+  "x": "-essA eki + iyelik eki '-erken' anlamına gelir. Fiil köküne -essa/-essä eklenir (kävellä → kävellessä), sonra özne eki gelir: kävellessään (o), kävellessäni (ben). Özne ana cümleyle aynı olmalıdır. \"Autoa ajaessaan ei saa puhua puhelimeen.\" (Araba kullanırken telefonla konuşulmaz.) \"Matkustaessani Lapissa näin revontulia.\" (Laponya'da seyahat ederken kuzey ışıklarını gördüm.) Sık yapılan hata: 'Kävellessä kotiin hän kuuli outoa ääntä'. Doğrusu: \"Kävellessään kotiin hän kuuli outoa ääntä.\" (Eve yürürken garip bir ses duydu.)"
+ },
+ "abessive-infinitive-matta": {
+  "t": "-mattA – yapmadan",
+  "x": "-mattA eki 'yapmadan' anlamına gelir. 3. mastarın kökü alınır ve -matta/-mättä eklenir: sanoa → sanomatta, empiä → empimättä. Nesne ayrılma halinde olur. \"Hän vastasi empimättä.\" (Tereddüt etmeden cevap verdi.) \"Älä lähde kertomatta minulle.\" (Bana söylemeden gitme.) Sık yapılan hata: 'Hän lähti ei sanoen mitään'. Doğrusu: \"Hän lähti sanomatta mitään.\" (Hiçbir şey söylemeden gitti.) İpucu: -mattA zaten olumsuzdur; ek bir olumsuz fiil gerekmez."
+ },
+ "instructive-infinitive-malla": {
+  "t": "-mAllA – yaparak",
+  "x": "-mAllA eki bir şeye nasıl ulaşıldığını söyler: 'yaparak'. 3. mastarın kökü alınır ve -malla/-mällä eklenir: kuunnella → kuuntelemalla, kysyä → kysymällä. \"Hän rentoutuu kuuntelemalla musiikkia.\" (Müzik dinleyerek rahatlıyor.) \"Ongelma ratkesi kysymällä neuvoa.\" (Sorun, tavsiye sorularak çözüldü.) Sık yapılan hata: 'Opin suomea lukea uutisia'. Doğrusu: \"Opin suomea lukemalla uutisia.\" (Haber okuyarak Fince öğreniyorum.) İpucu: 'nasıl?' diye sorun."
+ },
+ "elative-infinitive-masta": {
+  "t": "-mAstA – reddetmek, kaçınmak, yasaklamak",
+  "x": "Reddetmek, kaçınmak, yasaklamak ya da uzak durmak anlamlı fiiller 3. mastarı çıkma halinde alır: -masta/-mästä. Köke eklenir: tulla → tulemasta, puhua → puhumasta. \"Hän pidättäytyi kommentoimasta asiaa.\" (Konu hakkında yorum yapmaktan kaçındı.) \"Lääkäri kielsi minua syömästä sokeria.\" (Doktor şeker yemememi yasakladı.) Sık yapılan hata: 'Hän kieltäytyi tulla kokoukseen'. Doğrusu: \"Hän kieltäytyi tulemasta kokoukseen.\" (Toplantıya gelmeyi reddetti.) İpucu: çıkma hali 'uzağa' demektir."
+ },
+ "agent-participle-ma": {
+  "t": "-mA – fail ortacı",
+  "x": "Fail ortacı, bir ismi onu kimin yaptığı ya da yaptığı üzerinden tanımlar. Yapanı tamlayan haline koyun, sonra fiil kökü + -ma/-mä, sonra ismi getirin. Kısa bir sıfat cümleciği gibi çalışır. \"Lapsen piirtämä kuva on seinällä.\" (Çocuğun çizdiği resim duvarda.) \"Ystäväni keittämä kahvi oli vahvaa.\" (Arkadaşımın pişirdiği kahve sertti.) Sık yapılan hata: 'Opettaja kirjoittama kirje'. Doğrusu: \"Opettajan kirjoittama kirje oli pitkä.\" (Öğretmenin yazdığı mektup uzundu.) İpucu: tamlayan + -ma/-mä."
+ },
+ "agent-participle-possessive": {
+  "t": "-mA + iyelik eki – ostamani",
+  "x": "Yapan bir zamirse onu tamlayan haline koyup -mA ortacına iyelik eki ekleyin: minun ostamani, sinun kirjoittamasi, hänen kertomansa. 'Ben' ve 'sen' için zamir düşebilir. \"Hänen kertomansa tarina oli surullinen.\" (Anlattığı hikâye hüzünlüydü.) \"Meidän valitsemamme reitti oli lyhyt.\" (Seçtiğimiz güzergâh kısaydı.) Sık yapılan hata: 'Sinun kirjoittama kirje'. Doğrusu: \"Sinun kirjoittamasi kirje tuli perille.\" (Yazdığın mektup ulaştı.) İpucu: zamir ve ek uyumlu olmalı."
+ },
+ "passive-past-participle-attribute": {
+  "t": "-ttu/-tty – edilgen geçmiş ortaç",
+  "x": "Edilgen geçmiş ortaç, bitmiş bir durumu ya da bir şeye yapılmış işi gösterir. Edilgen köke -ttu/-tty eklenir: kirjoittaa → kirjoitettu, sulkea → suljettu. Sıfat gibi çekilir ve ismin önünde durabilir. \"Ovi on suljettu.\" (Kapı kapalı.) \"Maalattu seinä kuivui nopeasti.\" (Boyanmış duvar çabuk kurudu.) Sık yapılan hata: 'Kirje on kirjoittu eilen'. Doğrusu: \"Kirje on kirjoitettu eilen.\" (Mektup dün yazıldı.) İpucu: ekte çift tt vardır."
+ },
+ "passive-present-participle-ttava": {
+  "t": "-ttava/-ttävä – yapılması gereken",
+  "x": "Bu ortaç 'yapılması gereken' ya da 'yapılabilir' anlamına gelir. Edilgen köke -ttava/-ttävä eklenir: noudattaa → noudatettava, ymmärtää → ymmärrettävä. İsmiyle uyum sağlar. \"Tämä on tarkasti noudatettava sääntö.\" (Bu, dikkatle uyulması gereken bir kural.) \"Meillä on monta hoidettavaa asiaa.\" (Halletmemiz gereken birçok iş var.) Sık yapılan hata: 'Tämä ohje on helposti ymmärtävä'. Doğrusu: \"Tämä ohje on helposti ymmärrettävä.\" (Bu talimat kolay anlaşılır.)"
+ },
+ "potential-mood": {
+  "t": "-ne- – olasılık kipi",
+  "x": "Olasılık kipi bir şeyin muhtemelen doğru olduğunu söyler. Fiil köküne kişi ekinden önce -ne- eklenir: saapua → saapunee, tulla → tullee. En yaygını olla'dan gelen lienee'dir. Resmî ve çoğunlukla yazılı dildedir. \"Juna saapunee puoli tuntia myöhässä.\" (Tren herhalde yarım saat gecikmeyle gelir.) \"Lienet väsynyt matkan jälkeen.\" (Yolculuktan sonra herhalde yorgunsun.) Sık yapılan hata: 'Hän tulle huomenna'. Doğrusu: \"Hän tullee huomenna.\" (Yarın herhalde gelir.)"
+ },
+ "potential-perfect": {
+  "t": "lienee + -nUt – olasılık perfekti",
+  "x": "Bir şeyin muhtemelen olduğunu söylemek için olla'nın olasılık kipi (lienen, lienet, lienee, lienevät) + geçmiş ortaç kullanılır. Ortaç sayıda uyum sağlar: tekilde -nut/-nyt, çoğulda -neet. Resmî dildir. \"Kirje lienee jo saapunut perille.\" (Mektup herhalde çoktan ulaştı.) \"He lienevät unohtaneet kokouksen.\" (Toplantıyı herhalde unuttular.) Sık yapılan hata: 'Hän lienee lähti'. Doğrusu: \"Hän lienee lähtenyt.\" (Herhalde gitmiştir.)"
+ },
+ "conditional-perfect": {
+  "t": "olisi- + -nUt – geçmiş koşul",
+  "x": "Geçmiş koşul, ne olacağını söyler ama olmamıştır. olla'nın koşul kipi (olisin, olisit, olisi, olisivat) + geçmiş ortaç -nut/-nyt, çoğul -neet kullanılır. Gerçek dışı geçmiş durumları anlatır; çoğu zaman jos cümlesinin iki yarısında da bulunur. \"Olisimme tulleet, jos olisimme saaneet kutsun.\" (Davet alsaydık gelirdik.) \"Mitä olisit tehnyt minun tilanteessani?\" (Benim yerimde olsan ne yapardın?) Sık yapılan hata: 'Jos olisin tiesin'. Doğrusu: \"Jos olisin tiennyt, olisin soittanut.\" (Bilseydim arardım.)"
+ },
+ "nominative-object-exceptions": {
+  "t": "Kirja (yalın hâlli nesne) – tam nesne istisnaları",
+  "x": "Tam nesne normalde tamlayan halindedir; ancak emir kipinde, edilgen cümlede ve öznesi tamlayan olan zorunluluk yapısında yalın halde kalır. Örnekler: \"Ota kirja mukaasi.\" (Kitabı yanına al.) \"Uusi silta rakennettiin kaupunkiin.\" (Kente yeni bir köprü yapıldı.) \"Minun täytyy lukea tämä kirja.\" (Bu kitabı okumam gerekiyor.) Sık yapılan hata: 'Kirjan luettiin eilen'; doğrusu \"Kirja luettiin eilen.\" (Kitap dün okundu.) İpucu: işi yapan kişisel özne yoksa nesne -n almaz."
+ },
+ "quantifier-monta-monet": {
+  "t": "monta / monet – 'çok' için iki kalıp",
+  "x": "İki sözcük de 'çok' anlamına gelir ama farklı biçimler alır. Monta'dan sonra tekil ayrılma hâlli isim gelir; monet'den sonra çoğul yalın hâlli isim gelir ve onunla uyumlanır. Örnekler: \"Pöydällä oli monta lasia.\" (Masanın üstünde birçok bardak vardı.) \"Monet kirjat ovat vanhoja.\" (Birçok kitap eski.) Sık yapılan hata: 'Monta kirja oli hyllyssä'; doğrusu \"Monta kirjaa oli hyllyssä.\" (Rafta birçok kitap vardı.) İpucu: monta tekil, monet çoğul isim alır."
+ },
+ "numeral-oblique-agreement": {
+  "t": "Kolmella lapsella – diğer hallerde sayılar",
+  "x": "Yalın ve belirtme dışındaki hallerde sayı isimle uyum sağlar: ikisi de aynı hali alır ve isim tekil kalır. Örnekler: \"Asuimme viidessä eri kaupungissa.\" (Beş farklı şehirde yaşadık.) \"Kirjoitin kirjeen neljälle ystävälle.\" (Dört arkadaşa mektup yazdım.) Sık yapılan hata: 'Kolmella lasta on oma huone'; doğrusu \"Kolmella lapsella on oma huone.\" (Üç çocuğun kendi odası var.) Aynı şekilde 'kolme ystävän kanssa' yerine \"kolmen ystävän kanssa.\" olmalı. İpucu: hal ekini iki sözcüğe de ekleyin."
+ },
+ "instructive-case": {
+  "t": "-in – araç hali (instruktiivi)",
+  "x": "Araç hali -in ile biter ve çoğunlukla çoğulda, eylemin tarzı ya da aracı için kullanılır: omin silmin (kendi gözleriyle), käsin (elle), jaloin (yaya). Tekil biçimi yoktur ve önündeki sıfat da -in alır. Örnekler: \"Teimme työn omin käsin.\" (İşi kendi ellerimizle yaptık.) \"Vieraat otettiin vastaan avoimin sylin.\" (Misafirler kucak açılarak karşılandı.) Sık yapılan hata: 'omalla silmin'; doğrusu \"Hän näki sen omin silmin.\" (Bunu kendi gözleriyle gördü.) İpucu: yaygın kalıpları öğrenin."
+ },
+ "comitative-ine": {
+  "t": "-ine- – birliktelik hali 'ile birlikte'",
+  "x": "Birliktelik hali 'ile birlikte' demektir. Çoğul kök + -ine- + zorunlu iyelik ekiyle kurulur. Hiçbir zaman kanssa almaz. Örnekler: \"Perhe muutti koirineen uuteen taloon.\" (Aile köpeğiyle birlikte yeni eve taşındı.) \"Opettaja saapui oppilaineen museoon.\" (Öğretmen öğrencileriyle müzeye geldi.) Sık yapılan hata: 'koirineen kanssa' anlamı ikiler, 'lapsinensa' ise 'ben' için yanlıştır; doğrusu \"Tulin lapsineni juhliin.\" (Çocuklarımla partiye geldim.) İpucu: ek özneyle uyumlu olmalı."
+ },
+ "abessive-case-tta": {
+  "t": "-ttA – yoksunluk hali 'sız'",
+  "x": "Yoksunluk hali '-sız' anlamına gelir. -n'siz tamlayan köküne -ttA eklenir: raha → rahatta, työ → työttä, vaiva → vaivatta. -tta/-ttä ünlü uyumuna göre seçilir. Örnekler: \"Kahvi on hyvää myös sokeritta.\" (Kahve şekersiz de güzel.) \"Hän selvisi tehtävästä avutta.\" (Görevi yardımsız başardı.) Sık yapılan hata: 'Hän jäi työtta' uyumu yok sayar, 'vaivaatta' yanlış kök kullanır; doğrusu \"Se onnistui vaivatta.\" (Zahmetsizce başarıldı.) İpucu: konuşmada çoğu kişi ilman der."
+ },
+ "derivation-llinen-ton": {
+  "t": "-llinen / -ton – 'sahip' ve 'yoksun'",
+  "x": "İki ek isimden sıfat yapar: -llinen bir şeye sahip olmayı, -ton/-tön ise yoksunluğu gösterir. İsim köküne eklenir: hyöty → hyödyllinen (yararlı), työ → työtön (işsiz). Örnekler: \"Hän oli työtön mutta toiveikas.\" (İşsizdi ama umutluydu.) \"Tämä on hyödyllinen ja käytännöllinen työkalu.\" (Bu yararlı ve pratik bir alet.) Sık yapılan hata: 'Vaaratton ihmiset'; doğrusu \"Vaarattomat ihmiset auttoivat meitä.\" (Zararsız insanlar bize yardım etti.) İpucu: tunne → tunteellinen olur, 'tunnellinen' değil."
+ },
+ "derivation-sto": {
+  "t": "-sto / -stö – topluluk isimleri",
+  "x": "-sto/-stö eki isim ya da fiil kökünü, birçok şeyin topluluğunu ya da kurumunu belirten isme çevirir: kirja → kirjasto (kütüphane), sana → sanasto (sözvarlığı), kasvi → kasvisto (bitki örtüsü). -sto ya da -stö ünlü uyumuyla seçilir. \"Tämä sanasto kuuluu kielikurssille.\" (Bu sözvarlığı dil kursuna ait.) \"Kasvisto on täällä hyvin rikas.\" (Burada bitki örtüsü çok zengin.) Sık yapılan hata: 'Kirjastö on iso' uyumu bozar; doğrusu \"Kirjasto on iso.\" (Kütüphane büyük.) İpucu: 'kütüphanede' \"kirjastossa\" olur."
+ },
+ "derivation-ja-agent": {
+  "t": "-ja / -jä – fail isimleri",
+  "x": "-ja/-jä eki fiili, eylemi yapan kişiyi bildiren isme çevirir: kuunnella → kuuntelija (dinleyici), kirjoittaa → kirjoittaja (yazar). Mastar eki atılır ve ünlü uyumuna göre -ja ya da -jä eklenir; kök güçlü derecesini korur. \"Ohjelman juontaja oli tuttu.\" (Programın sunucusu tanıdıktı.) \"Jokainen lukija ymmärtää tekstin.\" (Her okur metni anlar.) Sık yapılan hata: 'kirjoitajasta' bir t kaybeder; doğrusu \"Kirja kertoo kirjoittajasta.\" (Kitap yazarı anlatıyor.)"
+ },
+ "concessive-vaikka": {
+  "t": "vaikka – 'her ne kadar'",
+  "x": "Vaikka bir karşıtlık başlatır ve 'her ne kadar, -se de' anlamına gelir. Vaikka zaten karşıtlığı belirttiği için ana cümle mutta ile başlamamalıdır. \"Vaikka olin väsynyt, en mennyt nukkumaan.\" (Yorgun olsam da yatmaya gitmedim.) \"Hän jatkoi työtä, vaikka kukaan ei kiittänyt.\" (Kimse teşekkür etmese de çalışmaya devam etti.) Sık yapılan hata: 'Vaikka satoi, mutta lähdimme ulos'; doğrusu \"Vaikka satoi, lähdimme ulos.\" (Yağmur yağsa da dışarı çıktık.) İpucu: ya vaikka ya mutta kullanın, ikisini birden değil."
+ },
+ "concessive-huolimatta": {
+  "t": "huolimatta – 'rağmen'",
+  "x": "Huolimatta 'rağmen' anlamına gelir. İsmi onun öncesinde ya da sonrasında çıkma halinde (-sta/-stä) kullanın; tam bir cümlecikten önce siitä, että kullanın. \"Hän voitti vaikeuksista huolimatta.\" (Zorluklara rağmen kazandı.) \"Huolimatta sateesta lähdimme ulos.\" (Yağmura rağmen dışarı çıktık.) Sık yapılan hatalar: 'huolimatta sade' çıkma halini eksik bırakır, 'huolimatta että' siitä'yı eksik bırakır; doğrusu \"Huolimatta siitä, että satoi, lähdimme ulos.\" (Yağmur yağmasına rağmen dışarı çıktık.) İpucu: tek başına siitä huolimatta 'yine de' demektir."
+ },
+ "formal-nominal-style": {
+  "t": "hankkeen jatkaminen – isim üslubu",
+  "x": "Resmî yazı, cümlecikler yerine isim öbeklerini tercih eder. Fiilin -minen ismini alın, nesnesini önüne tamlayan halinde koyun ve öbeği her halde kullanın: hankkeen jatkamisesta (projeye devam etmek hakkında). \"Sopimuksen allekirjoittaminen siirtyi ensi viikkoon.\" (Sözleşmenin imzalanması gelecek haftaya ertelendi.) \"Hakemuksen jättäminen vie aikaa.\" (Başvuruyu vermek zaman alır.) Sık yapılan hata: 'hanke jatkaminen' tamlayanı eksik bırakır; doğrusu \"Kokouksessa päätettiin hankkeen jatkamisesta.\" (Toplantıda projeye devam edilmesine karar verildi.)"
+ },
+ "idiom-tapana": {
+  "t": "Minulla on tapana – 'genellikle yaparım'",
+  "x": "Birinin alışkanlığını söylemek için kişinin bulunma hali + on tapana + birinci mastar kullanılır. Kişi -llA halinde olur ve tapana hiç değişmez. Olumsuz için ei ole tapana kullanın. \"Isoäidilläni oli tapana kertoa tarinoita.\" (Büyükannem hikâyeler anlatırdı.) \"Minulla ei ole tapana myöhästyä.\" (Geç kalmak gibi bir alışkanlığım yok.) Sık yapılan hatalar: 'Hän on tapana nousta' bulunma halini eksik bırakır, 'tapaan' yanlış biçimdir; doğrusu \"Hänellä on tapana nousta aikaisin.\" (Genellikle erken kalkar.)"
+ },
+ "government-kuulua-allative": {
+  "t": "kuulua + -lle – 'ait olmak'",
+  "x": "kuulua fiili 'ait olmak' demektir ve sahip, tamlayan değil yönelme halinde (-lle) olur. Sahip bir iyelik eki alabilir: naapurilleni. \"Tämä kunnia kuuluu koko ryhmälle.\" (Bu onur tüm gruba ait.) \"Pihan vieressä oleva maa kuuluu seurakunnalle.\" (Avlunun yanındaki arazi cemaate ait.) Sık yapılan hata: 'Kirjasto kuuluu kaupungin'; doğrusu \"Kirjasto kuuluu kaupungille.\" (Kütüphane belediyeye ait.) Aynı şekilde \"Tämä auto kuuluu naapurilleni.\" İpucu: 'birine gider' diye düşünün, yani -lle."
+ },
+ "government-pyytaa-object-infinitive": {
+  "t": "pyytää / käskeä + -mAAn",
+  "x": "İstemek ve emretmek fiilleri nesne olarak ayrılma hâlli bir kişi, sonra yönelme halinde 3. mastar (-mAAn) alır. Eylemi o kişi yapar, bu yüzden fiilden sonra yalın mastar gelmez. \"Opettaja kehotti oppilaita lukemaan tekstin.\" (Öğretmen öğrencilerden metni okumalarını istedi.) \"Äiti käski meitä siivoamaan huoneen.\" (Annem bize odayı toplamamızı söyledi.) Sık yapılan hatalar: 'Pyysin hänelle tulla mukaan' ve 'Käskin lapset'; doğrusu \"Pyysin häntä tulemaan mukaan.\" (Ondan benimle gelmesini istedim.) İpucu: nesne ayrılma halinde, fiil -mAAn."
+ },
+ "cleft-sentence": {
+  "t": "Se on ..., joka – vurgu cümleleri",
+  "x": "Vurgu cümlesi bir sözcüğü öne çıkarır: Se on/oli + vurgulanan + sıfat cümleciği. Vurgulanan özneyse joka, nesne ya da sahipse jota ya da jonka kullanın. \"Se oli sinun veljesi, joka auttoi minua.\" (Bana yardım eden senin kardeşindi.) \"Se oli juuri tämä kirja, jota etsin.\" (Aradığım tam olarak bu kitaptı.) Sık yapılan hatalar: 'Se oli Matti, mikä soitti' (mikä nesneler içindir) ve 'Liisa, joka me odotimme'; doğrusu \"Se oli Liisa, jota me odotimme.\" (Beklediğimiz Liisa'ydı.)"
+ },
+ "discourse-particles-han-pa": {
+  "t": "-hAn / -pA – söylem parçacıkları",
+  "x": "Bu ekler cümlenin ilk sözcüğüne eklenir. -hAn bilinen ya da açık bir şeyi ima eder; -pA vurgu ya da ünlem katar. Ünlü uyumuyla seçilir: kalın ünlüden sonra -han/-pa, aksi halde -hän/-pä. \"Tämähän on mahtavaa!\" (Ama bu muhteşem!) \"Täälläpä on kaunista!\" (Burası ne güzel!) Sık yapılan hatalar: 'Minä tiedänhän sen' eki fiile koyar, 'Täälläpa' uyumu yok sayar; doğrusu \"Minähän tiedän sen.\" (Ama ben bunu biliyorum.) İpucu: vurguladığınız sözcüğe ekleyin."
+ },
+ "relative-clause-mika": {
+  "t": "mikä / mitä – tüm cümleciğe bağlanan ilgi",
+  "x": "İlgi cümleciği tek bir isme değil, önceki tüm cümleciğe gönderme yapıyorsa joka değil mikä kullanın. kaikki, se ya da benzer bir sözcükten sonra mitä kullanın. \"Hän voitti kilpailun, mikä yllätti kaikki.\" (Yarışmayı kazandı, bu da herkesi şaşırttı.) \"Kaikki, mitä lupasit, on tehty.\" (Söz verdiğin her şey yapıldı.) Sık yapılan hatalar: 'Hän myöhästyi, joka harmitti' ve 'Kaikki, joka hän sanoi'; doğrusu \"Kaikki, mitä hän sanoi, oli totta.\" (Söylediği her şey doğruydu.) İpucu: joka'nın işaret edeceği bir isim gerekir."
+ },
+ "correlative-mita-sita": {
+  "t": "Mitä ... sitä – 'ne kadar ... o kadar'",
+  "x": "Bu kalıp iki karşılaştırmayı bağlar: ilk cümlede mitä + karşılaştırma, ikincide sitä + karşılaştırma. sitä sözcüğü hiç değişmez. \"Mitä aikaisemmin lähdemme, sitä vähemmän on liikennettä.\" (Ne kadar erken çıkarsak trafik o kadar az.) \"Mitä vanhemmaksi tulen, sitä rauhallisemmaksi muutun.\" (Yaşlandıkça o kadar sakinleşiyorum.) Sık yapılan hata: 'sitten paremmin' ya da 'se parempi'; doğrusu \"Mitä enemmän luen, sitä paremmin ymmärrän.\" (Ne kadar çok okursam o kadar iyi anlarım.) İpucu: sitä, se de sitten de değildir."
+ },
+ "purpose-jotta-ettei": {
+  "t": "jotta / ettei – amaç",
+  "x": "Amaç bildirmek için jotta + koşul kipi fiil; olumsuz amaç için ettei + koşul kipi kullanın. Koşul kipi özneyle uyum sağlar, yani çoğul özne -isivat alır. \"Lähdin ajoissa, jotta ehtisin junaan.\" (Trene yetişeyim diye erken çıktım.) \"Hän puhui hiljaa, ettei lapsi heräisi.\" (Çocuk uyanmasın diye sessiz konuştu.) Sık yapılan hata: 'jotta kaikki ymmärtää'; doğrusu \"Hän puhui hitaasti, jotta kaikki ymmärtäisivät.\" (Herkes anlasın diye yavaş konuştu.)"
+ },
+ "formal-conditional-mikali-kunhan": {
+  "t": "mikäli / kunhan – resmî koşullar",
+  "x": "Mikäli resmî dilde 'eğer' anlamına gelir, kunhan ise '-dığı sürece' demektir. İkisi de koşul kipi değil bildirme kipi alır. kysymyksiä gibi belirsiz nesneden sonra fiil tekil kalır. \"Mikäli aikataulu muuttuu, ilmoitamme siitä.\" (Program değişirse bildiririz.) \"Voit tulla mukaan, kunhan olet hiljaa.\" (Sessiz olduğun sürece gelebilirsin.) Sık yapılan hatalar: 'Mikäli kysymyksiä ilmenevät' ve 'Mikäli sinä tulee'; doğrusu \"Mikäli kysymyksiä ilmenee, ottakaa yhteyttä.\" (Sorular çıkarsa lütfen iletişime geçin.)"
+ },
+ "existential-action-verb": {
+  "t": "Eylem fiilleriyle varlık cümleleri",
+  "x": "Varlık cümleleri yalnızca olla ile değil, eylem fiilleriyle de kurulabilir. Önce yer, sonra üçüncü tekil fiil, sonra ayrılma hâlli özne gelir. Ayrılma hali gerçek özne olmadığı için isim çoğul olsa bile fiil tekil kalır. \"Taivaalla lentää lintuja.\" (Gökyüzünde kuşlar uçuyor.) \"Ikkunan takana kasvaa vanhoja puita.\" (Pencerenin arkasında eski ağaçlar büyüyor.) Sık yapılan hata: 'Pihalla leikkivät lapsia'; doğrusu \"Pihalla leikkii lapsia.\" (Bahçede çocuklar oynuyor.) İpucu: tekil fiil + ayrılma hali."
+ },
+ "passive-second-infinitive-ttaessa": {
+  "t": "-ttAessA – edilgen 'iken'",
+  "x": "Belirsiz bir failin bir şey yaptığı zamanı söylemek için edilgen köke -ttAessA ekleyin. Ek sabittir ve iyelik eki almaz. \"Ruokaa valmistettaessa on pestävä kädet.\" (Yemek hazırlanırken eller yıkanmalıdır.) \"Päätöstä tehtäessä kaikkia kuunneltiin.\" (Karar verilirken herkes dinlendi.) Sık yapılan hatalar: tek t'li 'rakennetaessa' ve ekli 'pidettäessään'; doğrusu \"Kokousta pidettäessä puhelimet suljettiin.\" (Toplantı yapılırken telefonlar kapatıldı.)"
+ },
+ "temporal-ennen-kuin": {
+  "t": "ennen kuin – 'önce'",
+  "x": "Ennen kuin henüz olmamış bir şeyle ilgili cümleciği başlatır. Anlam 'henüz değil' olsa da fiil olumlu kalır; Fince bundan sonra ei kullanmaz. \"Hän ehti pois, ennen kuin sade alkoi.\" (Yağmur başlamadan önce gitmeyi başardı.) \"Ennen kuin vastaat, mieti hetki.\" (Cevap vermeden önce biraz düşün.) Sık yapılan hatalar: 'ennen kuin et syö' gereksiz olumsuz ekler, 'ennen kuin mene' kişi ekini eksik bırakır; doğrusu \"Pese kädet, ennen kuin syöt.\" (Yemek yemeden önce ellerini yıka.)"
+ },
+ "indefinite-tahansa": {
+  "t": "kuka tahansa – serbest seçim",
+  "x": "Serbest seçimi, 'herhangi, her ... olsun', anlatmak için soru sözcüğünden sonra tahansa ekleyin: kuka tahansa (herkes), milloin tahansa (her zaman). Yalnızca ilk sözcük çekilir; tahansa hiç değişmez: minkä tahansa, keneltä tahansa. \"Kuka tahansa voi osallistua.\" (Herkes katılabilir.) \"Soita minulle milloin tahansa.\" (Beni istediğin zaman ara.) Sık yapılan hata: 'mikä tahansa kirjan' ve 'kysyä kuka tahansa'; doğrusu \"Voit kysyä keneltä tahansa.\" (Herkese sorabilirsin.) İpucu: zamiri cümlenin gerektirdiği gibi çekin."
+ },
+ "time-postpositions-kuluessa": {
+  "t": "kuluessa / kuluttua / sisällä – süre sınırları",
+  "x": "Bu edatlar tekil tamlayan hâlli isimden sonra gelir, sayıdan sonra bile: kuluessa 'içinde', kuluttua '(şimdiden) sonra', sisällä 'içinde' demektir. \"Kahden päivän kuluttua lähdemme matkalle.\" (İki gün sonra yolculuğa çıkıyoruz.) \"Ilmoitus on tehtävä kuukauden sisällä.\" (Bildirim bir ay içinde yapılmalıdır.) Sık yapılan hatalar: 'viikko kuluessa' ve 'Kolme vuotta kuluttua' tamlayanı eksik bırakır; doğrusu \"Kolmen vuoden kuluttua muutan.\" (Üç yıl sonra taşınacağım.) İpucu: daima tekil tamlayan kullanın."
+ },
+ "cause-vuoksi-ansiosta": {
+  "t": "vuoksi / ansiosta / johdosta – neden",
+  "x": "Bu edatlar tamlayan hâlli isimden sonra gelir ve neden bildirir. Vuoksi, takia ve johdosta tarafsız ya da olumsuz bir neden verir; ansiosta ise 'sayesinde' demektir ve olumludur. İsmin önündeki sıfat da tamlayan alır. \"Sairauden vuoksi hän jäi kotiin.\" (Hastalık yüzünden evde kaldı.) \"Liikenneongelmien johdosta juna myöhästyi.\" (Trafik sorunları yüzünden tren geç kaldı.) Sık yapılan hata: 'Hyvä suunnittelu ansiosta'; doğrusu \"Hyvän suunnittelun ansiosta hanke onnistui.\" (İyi planlama sayesinde proje başarılı oldu.)"
+ }
+}

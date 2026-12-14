@@ -3,6 +3,7 @@
 // quay về file gốc khi bản băm đã gỡ), app di động không mang bản /h/. Dùng: node scripts/test/build-hash.mjs  (trong npm test)
 import fs from 'node:fs';
 import { plan, hashedName, absUrls, plainRefs } from '../build-hash.mjs';
+import { appSrc } from './lib/app-src.mjs';
 let fail = 0; const ok = (c, m) => { if (c) console.log('✓ build-hash: ' + m); else { fail++; console.error('✗ build-hash: ' + m); } };
 const rd = f => fs.readFileSync(f, 'utf8');
 
@@ -31,7 +32,7 @@ ok(plainRefs(A.out.get('js/app.js'), A.map) === base['js/app.js'] && plainRefs('
 ok(/plainRefs\(fs\.readFileSync\(path\.join\(r, 'js\/site\.js'\)/.test(rd('scripts/test/theme-switch.mjs')), 'theme-switch đọc dist/js/site.js qua manifest, không cố định tên');
 
 // Đường quay về file gốc: SW (HASHED) và app.js (UNHASH) phải hiểu đúng tên do build-hash tạo
-const sw = rd('web/sw.js'), app = rd('web/js/app.js');
+const sw = rd('web/sw.js'), app = appSrc();
 const HASHED = new Function('return ' + /const HASHED = (\/.+\/);/.exec(sw)[1])(), UNHASH = new Function('return ' + /const UNHASH = (\/.+\/);/.exec(app)[1])();
 const hn = hashedName('js/lib/ngsl.js', '0123456789');
 ok(('/' + hn).replace(HASHED, '/$1$2') === '/js/lib/ngsl.js' && hn.replace(UNHASH, '$1$2') === 'js/lib/ngsl.js' && hashedName('css/a.css', 'abcdefabcd').replace(UNHASH, '$1$2') === 'css/a.css', 'SW + loadScript/loadCss đổi tên băm về đường dẫn gốc');

@@ -1,7 +1,7 @@
 /* 📚 Trang Thư viện (#/library) + Chủ đề (#/topic/<id>, kể cả chủ đề sâu 'topicx-*'): nhóm bộ từ, lọc CEFR, bộ từ đang học, thêm cả bộ vào flashcard.
  * Tách khỏi app.js (khung app) – chỉ nạp khi mở trang: gói 'libp' (ROUTE_BUNDLE.library/topic trong app.js). Khóa test: scripts/test/shell-lazy.mjs */
 (function () {
-  const { SRS } = Core;
+  const { SRS, endOfToday } = Core;
   const { TOPICS, INDEX, GROUPS } = IELTS_DATA;
   const { $, $$, esc, highlight, toast, posChip, levelChip, ring } = UI;
   const App = window.App;

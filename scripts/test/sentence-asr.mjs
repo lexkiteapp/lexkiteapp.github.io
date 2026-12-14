@@ -15,9 +15,12 @@ for (const k of fk) ok(led.get(k) === 'fail', `${FAIL}: ${k} không phải "fail
 const S = JSON.parse(fs.readFileSync(STATS, 'utf8')), cnt = x => [...led.values()].filter(v => v === x).length;
 ok(S.checked === led.size && S.oldOk === cnt('ok') && S.s2 === cnt('s2') && S.fail === cnt('fail') && S.checked <= S.total, `${STATS} lệch sổ ${LEDGER}`);
 // 4) app: audioUrl (web/js/ui.js) trỏ khóa s2 sang <khóa>-s2.mp3, khóa khác giữ nguyên
-const ui = fs.readFileSync('web/js/ui.js', 'utf8'), line = ui.split('\n').find(l => /g\.audioUrl = k =>/.test(l)) || '';
-const g = { LISTEN_AUDIO_S2: new Set(['abc']) }; vm.runInNewContext(`let cdnFail = 0; const AUDIO_BASES = ['B/']; ${line}`, { g });
+const ui = fs.readFileSync('web/js/ui.js', 'utf8'), line = ui.split('\n').find(l => /g\.audioUrl = k =>/.test(l)) || '', pre = ui.split('\n').filter(l => /^\s*const (on3|lk) = /.test(l)).join('\n');
+const g = { LISTEN_AUDIO_S2: new Set(['abc', 'tri']), LISTEN_AUDIO_S3: new Set(['tri', 'new']) }, ls = {}; vm.runInNewContext(`let cdnFail = 0; const AUDIO_BASES = ['B/']; ${pre}\n${line}`, { g, localStorage: { getItem: k => ls[k] ?? null } });
 ok(g.audioUrl && g.audioUrl('abc') === `B/abc${S2}.mp3` && g.audioUrl('xyz') === 'B/xyz.mp3', `web/js/ui.js audioUrl không trỏ khóa s2 sang "${S2}.mp3"`);
+// -s3 (docs/TTS-BENCH.md): khóa trong LISTEN_AUDIO_S3 → -s3 (thắng -s2); kill switch lk.v3=0 → về -s2/bản cũ
+ok(g.audioUrl('tri') === 'B/tri-s3.mp3' && g.audioUrl('new') === 'B/new-s3.mp3', 'web/js/ui.js audioUrl không trỏ khóa s3 sang -s3.mp3');
+ls['lk.v3'] = '0'; ok(g.audioUrl('tri') === `B/tri${S2}.mp3` && g.audioUrl('new') === 'B/new.mp3', 'web/js/ui.js kill switch lk.v3=0 không lùi về bản cũ');
 // 5) ngưỡng: hằng WER_MAX trong scripts/sentence-asr.py khớp tài liệu (≤ 10 %) – chỉ được siết
 const py = fs.readFileSync('scripts/sentence-asr.py', 'utf8'), w = +((py.match(/^WER_MAX = ([0-9.]+)/m) || [])[1]);
 ok(w > 0 && w <= 0.10, `scripts/sentence-asr.py WER_MAX = ${w} – không được nới quá 0.10`);

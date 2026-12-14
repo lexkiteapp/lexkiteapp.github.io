@@ -4,7 +4,9 @@
 (function (g) {
   const DAY = 864e5;
   const norm = s => String(s || '').toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' -]+/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
-  const toks = s => String(s || '').replace(/[“”"]/g, '').split(/\s+/).map(x => x.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '')).filter(Boolean);
+  const toks = s => { s = String(s || '').replace(/[“”"]/g, ''); if (!/\s/.test(s.trim()) && /\p{Script=Han}/u.test(s)) return [...s.replace(/[^\p{Script=Han}\p{N}]/gu, '')]; // câu tiếng Trung không cách từ: mỗi chữ một ô xếp câu
+    return s.split(/\s+/).map(x => x.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '')).filter(Boolean); };
+  const tight = s => norm(String(s || '').normalize('NFD').replace(/[\u0300-\u0302\u0308\u0327]/g, '').replace(/([a-z])[-‐‑](?=[a-z])/gi, '$1'));
   const same = (a, b) => norm(a) === norm(b);
   // Bộ sinh ngẫu nhiên có hạt giống (test/demo lặp lại được)
   const rng = seed => { let s = (seed >>> 0) || 1; return () => { s ^= s << 13; s ^= s >>> 17; s ^= s << 5; return ((s >>> 0) % 1e6) / 1e6; }; };
@@ -16,9 +18,9 @@
     const T = toks(sentence), W = toks(word).map(x => x.toLowerCase());
     if (!T.length || !W.length) return null;
     const stem = w => (w.length > 4 ? w.replace(/(e|y)$/, '') : w);
-    const hit = (tok, w, last) => { const x = tok.toLowerCase(); return x === w || (last && x.startsWith(stem(w)) && x.length - w.length <= 3); };
-    for (let i = 0; i + W.length <= T.length; i++) {
-      if (W.every((w, k) => hit(T[i + k], w, k === W.length - 1))) return { i, n: W.length, toks: T, form: T.slice(i, i + W.length).join(' ') };
+    const hit = (tok, w, last, loose) => { const x = tok.toLowerCase(); return x === w || (loose && last && x.startsWith(stem(w)) && x.length - w.length <= 3); };
+    for (const loose of [false, true]) for (let i = 0; i + W.length <= T.length; i++) {
+      if (W.every((w, k) => hit(T[i + k], w, k === W.length - 1, loose))) return { i, n: W.length, toks: T, form: T.slice(i, i + W.length).join(' ') };
     }
     return null;
   }
@@ -221,10 +223,10 @@
     const now = opts.now || Date.now(), seed = opts.seed || 1, list = (Array.isArray(cards) ? cards : Object.values(cards || {})).filter(c => c && c.word && (c.vi || c.def));
     const due = list.filter(c => isDue(c, now)).sort((a, b) => a.srs.due - b.srs.due).slice(0, 3);
     const dueK = new Set(due.map(c => norm(c.word))), nNew = Math.max(1, Math.min(4, opts.nNew || 4));
-    const fresh = pickWords(list.filter(c => !dueK.has(norm(c.word)) && !FNRE.test(c.word.trim())), { n: nNew, now, starter: (opts.starter || []).filter(c => c && !FNRE.test(String(c.word).trim())), fixed: opts.fixed }).filter(p => !dueK.has(norm(p.card.word)));
+    const fresh = pickWords(list.filter(c => !dueK.has(norm(c.word)) && !FNRE.test(c.word.trim()) && !isPat(c)), { n: nNew, now, starter: (opts.starter || []).filter(c => c && !FNRE.test(String(c.word).trim()) && !isPat(c)), fixed: opts.fixed }).filter(p => !dueK.has(norm(p.card.word)));
     const bo = Object.assign({}, opts, { match: false, calm: false, perWord: 1 }), mk = (ps, only, k) => (ps.length ? build(ps, Object.assign({}, bo, { only, seed: seed + k })) : []);
     const dp = due.map(c => ({ card: c, why: 'due' })), items = [], id0 = () => 900 + items.length;
-    const A = mk(dp, ['gap', 'type'], 1); items.push(...A);
+    const A = mk(dp, ['gap', 'type'], 1); items.push(...A); const nA = items.length; // blk: A ôn · B mới · E viết (Session.tune)
     fresh.forEach(p => items.push({ id: id0(), type: 'intro', free: true, word: p.card.word, card: p.card, retry: 0, answer: '', hints: [] }));
     const pr = fresh.map(p => p.card).filter(c => c.vi || c.def);
     if (pr.length >= 3) items.push({ id: id0(), type: 'match', word: '#match', card: null, retry: 0, answer: '', hints: HINTS.match, pairs: shuffle(pr, rng(seed + 5)).slice(0, 4) });
@@ -233,7 +235,8 @@
     items.push(...pickOne(['build'], 3), ...pickOne(['say'], 4));
     const w = fresh.map(p => p.card).find(c => !/\s/.test(String(c.word).trim()) && c.ex && toks(c.ex).length >= 3) || (fresh[0] && fresh[0].card);
     if (w) items.push({ id: id0(), type: 'write', word: w.word, card: w, retry: 0, answer: w.word, sent: w.ex || '', skip: true, hints: [] }); // Viết: bỏ qua được, không trừ điểm
-    return { items: items.filter(Boolean), meta: { due: due.length, fresh: fresh.length, first: !due.length } };
+    items.forEach((x, i) => { x.blk = i < nA ? 'A' : x.type === 'write' ? 'E' : x.type === 'build' || x.type === 'say' ? 'C' : 'B'; });
+    return { items: items.filter(Boolean), meta: { due: due.length, fresh: fresh.length, first: !due.length, fw: fresh.map(p => norm(p.card.word)), w2: fresh.length > 1 ? fresh[1].card.word : '' } };
   }
 
   /** Đổi dạng khi người học tắt nghe/nói ("Không nghe được lúc này" / "Không nói được lúc này") */
@@ -254,8 +257,8 @@
     if (it.type === 'say' || (it.type === 'pic' && !it.choice)) return typeof ans === 'number' ? ans >= 0.7 : same(ans, it.answer);
     if (it.type === 'build' || it.type === 'tr') return same(Array.isArray(ans) ? ans.join(' ') : ans, it.answer);
     if (it.type === 'match') return ans === true;
-    if (it.type === 'write') { const T = toks(ans); return T.length >= 3 && T.some(x => norm(x) === norm(it.answer) || norm(x).startsWith(norm(it.answer).slice(0, 4))); } // Viết: câu ngắn có từ đích
-    return same(ans, it.answer);
+    if (it.type === 'write') { const T = toks(ans), has = w => T.some(x => norm(x) === norm(w) || norm(x).startsWith(norm(w).slice(0, 4))); return T.length >= 3 && has(it.answer) && (!it.word2 || has(it.word2)); } // Viết: câu ngắn có từ đích
+    return same(ans, it.answer) || (it.type === 'type' && tight(ans) === tight(it.answer)); // gõ: wellbeing = well-being, resume = résumé
   }
 
   /** Phiên: hàng đợi + lỗi cũ (tối đa 2 lần gặp lại/bài) + COMBO + tiến độ (chỉ tăng khi đúng) */
@@ -263,7 +266,7 @@
   class Session {
     constructor(items, opts = {}) {
       this.q = items.slice(); this.total = items.length; this.solved = 0; this.combo = 0; this.best = 0; this.n = 0; this.ok1 = 0;
-      this.wrong = new Map(); this.firstOk = new Set(); this.soft = new Set(); this.maxRetry = opts.maxRetry == null ? 2 : opts.maxRetry; this.log = []; this.ease = !!opts.ease; this.miss = 0;
+      this.wrong = new Map(); this.firstOk = new Set(); this.soft = new Set(); this.maxRetry = opts.maxRetry == null ? 2 : opts.maxRetry; this.log = []; this.ease = !!opts.ease; this.miss = 0; this.tm = opts.tune || null;
     }
     get cur() { return this.q[0] || null; }
     get done() { return !this.q.length; }
@@ -289,6 +292,13 @@
     }
     skip() { const it = this.q.shift(); if (it) { this.solved++; this.log.push({ id: it.id, type: it.type, word: it.word, skip: true }); } }
     replace(fn) { this.q = this.q.map(fn); }
+    /** Thích nghi Phiên (spec session-5min §3): sai ≥3 trong 6 câu chấm đầu (xét sau mỗi câu) ⇒ bỏ phần bài còn lại của từ mới thứ 4 (còn 3); đúng 100 % khối A+B ⇒ bước Viết dài hơn (2 từ). Gọi trước mỗi bước; mỗi luật tối đa 1 lần. */
+    tune() {
+      const m = this.tm; if (!m || !m.fw) return;
+      if (!m.d1 && this.log.length <= 6) { const bad = this.log.filter(x => x.ok === false).length, w4 = m.fw[3]; if (bad >= 3 || this.log.length === 6) m.d1 = 1;
+        if (bad >= 3 && w4) { const n0 = this.q.length; this.q = this.q.filter(x => !(x.blk === 'B' && x.type !== 'match' && norm(x.word) === w4)); this.q.forEach(x => { if (x.type === 'match' && x.pairs) x.pairs = x.pairs.filter(c => norm(c.word) !== w4); }); this.total -= n0 - this.q.length; m.shrunk = 1; } }
+      const c = this.q[0]; if (c && c.type === 'write' && !m.d2) { m.d2 = 1; if (m.w2 && !m.shrunk && this.log.length && this.log.every(x => x.ok !== false && !x.retry)) c.word2 = m.w2; }
+    }
     get accuracy() { return this.n ? Math.round(this.ok1 * 100 / Math.max(1, this.n - this.log.filter(x => x.retry).length)) : 0; }
   }
 
@@ -359,11 +369,11 @@
     const r = rng(seed || 1), out = []; let id = 0;
     const words = [...new Set(st.lines.flatMap(l => toks(l.en)).map(w => w.toLowerCase()))];
     st.lines.forEach((l, i) => {
-      out.push({ id: ++id, type: 'line', free: true, word: '#story', card: null, retry: 0, who: l.who, sent: l.en, radio: st.kind === 'radio' });
+      out.push({ id: ++id, type: 'line', free: true, word: '#story', card: null, retry: 0, who: l.who, sent: l.en, radio: st.kind === 'radio', gl: l.gl ? (l.gl[lang] || l.gl.en || '') : '' });
       (st.checks || []).filter(c => c.at === i).forEach(c => {
         const base = { id: ++id, word: '#story', card: null, retry: 0 };
         if (c.type === 'tap') { const T = toks(st.lines[c.line].en), extra = c.extra || shuffle(words.filter(w => !T.some(x => x.toLowerCase() === w)), r).slice(0, 2); out.push(Object.assign(base, { type: 'build', sent: st.lines[c.line].en, who: st.lines[c.line].who, answer: T.join(' '), tiles: shuffle(T.concat(extra), r) })); }
-        else if (c.type === 'q') out.push(Object.assign(base, { type: 'q', prompt: c.q, answer: c.options[c.answer], why: c.why || '', options: c.keep ? c.options.slice() : shuffle(c.options.slice(), r) }));
+        else if (c.type === 'q') out.push(Object.assign(base, { type: 'q', prompt: c.q, gl: c.qGl ? (c.qGl[lang] || c.qGl.en || '') : '', answer: c.options[c.answer], why: c.why || '', options: c.keep ? c.options.slice() : shuffle(c.options.slice(), r) }));
         else if (c.type === 'match') out.push(Object.assign(base, { type: 'match', pairs: c.pairs.map(p => ({ word: p.en, mean: p.m[lang] || p.m.en })) }));
       });
     });

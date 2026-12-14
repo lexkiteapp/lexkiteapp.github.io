@@ -16,6 +16,10 @@ export const REGISTRIES = [
   { file: 'web/js/lesson/engine.js', mark: 'const cnt = ' }, // đếm dạng bài trong bài trộn: mỗi dạng mới thêm một mục
   { file: 'web/js/lesson/engine.js', mark: ', RARE = ' }, // độ hiếm dạng bài
   { file: 'web/js/cambridge.js', mark: 'const QTYPE = ' }, // dạng câu Cambridge → dạng QE: mỗi bài thi mới thêm một dạng
+  { file: 'scripts/test/stories-city.mjs', mark: 'const PACK = ' }, // seri City → tệp gói: mỗi seri mới thêm một mục
+  { file: 'scripts/test/stories-city.mjs', mark: ', KEYS = ' }, // công tắc riêng từng seri → mặc định
+  { file: 'scripts/test/stories-city.mjs', mark: 'const WAIT = ' }, // tập còn chờ ảnh theo seri
+  { file: 'functions/api/config.js', mark: 'export const DEFAULTS = ' }, // mặc định công tắc: mỗi seri một dòng
 ];
 
 const OPEN = { '{': '}', '[': ']', '(': ')' };

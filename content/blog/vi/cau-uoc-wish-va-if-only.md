@@ -74,6 +74,10 @@ Sau hope, anh/chị dùng thì bình thường: *I hope she passes the exam. I h
 
 Đây là kiểu ước được tìm nhiều nhất, vì ai cũng có vài điều tiếc. Dùng **wish + had + V3** (quá khứ hoàn thành). Điều ước này không thể thành thật vì chuyện đã xong.
 
+Nếu điều đã qua vẫn còn ảnh hưởng đến hiện tại, cấu trúc phù hợp là [câu điều kiện hỗn hợp](/vi/blog/cau-dieu-kien-hon-hop/).
+
+Cấu trúc đảo ngữ trang trọng tương tự được trình bày trong bài [đảo ngữ trong tiếng Anh](/vi/blog/dao-ngu-trong-tieng-anh/).
+
 - I wish I had left home earlier. Kẹt xe giờ tan tầm kinh khủng. (Thực tế: mình đi trễ.)
 - I wish I hadn't eaten so much at the wedding. (Thực tế: mình ăn quá nhiều.)
 - If only I had saved some money before Tết! (Thực tế: mình tiêu hết.)

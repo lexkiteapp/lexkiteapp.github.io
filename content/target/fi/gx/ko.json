@@ -1,0 +1,670 @@
+{
+ "personal-pronouns-olla": {
+  "t": "minä olen, sinä olet, hän on – 나는 ~이다, 너는 ~이다, 그는 ~이다",
+  "x": "동사 olla(~이다, ~에 있다)는 핀란드어에서 가장 흔한 동사이며 인칭마다 형태가 바뀝니다: minä olen, sinä olet, hän on, me olemme, te olette, he ovat. hän은 '그'와 '그녀'를 모두 뜻합니다. \"Sinä olet ystävällinen.\" (너는 친절하다.) \"He ovat kotona.\" (그들은 집에 있다.) \"Me olemme täällä.\" (우리는 여기 있다.) 흔한 실수: 모든 인칭에 on을 쓰는 것, 예를 들어 'Minä on väsynyt'. 올바른 문장은 \"Minä olen väsynyt.\" (나는 피곤하다.) 팁: 어미가 인칭을 알려 주므로 여섯 형태를 하나의 묶음으로 외우세요."
+ },
+ "olla-negative": {
+  "t": "en ole, et ole, ei ole – olla의 부정형",
+  "x": "'~이 아니다, ~에 없다'를 말할 때 핀란드어는 인칭에 따라 변하는 부정 동사 뒤에 ole를 붙입니다: en ole, et ole, ei ole, emme ole, ette ole, eivät ole. ole 자체는 변하지 않습니다. \"Hän ei ole kotona.\" (그는 집에 없다.) \"Me emme ole myöhässä.\" (우리는 늦지 않았다.) \"Minä en ole väsynyt.\" (나는 피곤하지 않다.) 흔한 실수: 모든 인칭에 ei를 쓰는 것, 예를 들어 'Minä ei ole kotona'. 올바른 문장은 \"Minä en ole kotona.\" (나는 집에 없다.) 팁: 인칭은 부정 동사가 나타내므로 ole는 그대로 둡니다."
+ },
+ "verb-type-1-present": {
+  "t": "puhua – 1유형 동사 현재형",
+  "x": "1유형 동사는 사전형이 모음 두 개로 끝납니다(puhua, asua, katsoa 등). 마지막 모음을 떼어 어간(puhu-)을 만들고 어미 -n, -t, 어간 모음 중복, -mme, -tte, -vat을 붙입니다. \"Me asumme Helsingissä.\" (우리는 헬싱키에 산다.) \"Te katsotte televisiota.\" (너희는 텔레비전을 본다.) \"Hän puhuu suomea.\" (그는 핀란드어를 한다.) 흔한 실수: hän 뒤에 부정사를 그대로 쓰는 것, 예를 들어 'Hän puhua suomea'. 올바른 문장은 \"Hän puhuu suomea.\" 또 he에 puhuu를 쓰는 실수도 있습니다. 올바른 문장은 \"He puhuvat suomea.\" 팁: he는 항상 -vat으로 끝납니다."
+ },
+ "verb-type-2-present": {
+  "t": "syödä – 2유형 동사 현재형",
+  "x": "2유형 동사는 -da 또는 -dä로 끝납니다(syödä, juoda, käydä 등). -da/-dä를 떼어 어간(syö-)을 만든 뒤 -n, -t, 3인칭 단수는 어미 없음, -mme, -tte, -vät을 붙입니다. \"Sinä juot kahvia.\" (너는 커피를 마신다.) \"Me käymme kaupassa.\" (우리는 가게에 간다.) \"Hän syö leipää.\" (그는 빵을 먹는다.) 흔한 실수: 부정사를 그대로 두는 것, 예를 들어 'Hän syödä leipää'. 올바른 문장은 \"Hän syö leipää.\" 또 he에 단수형을 쓰는 실수도 있습니다. 올바른 문장은 \"He syövät leipää.\" (그들은 빵을 먹는다.) 팁: hän은 어미 없이 어간 그대로입니다."
+ },
+ "verb-type-3-present": {
+  "t": "mennä – 3유형 동사 현재형",
+  "x": "3유형 동사는 -la, -na, -ra, -sta(-lä, -nä, -rä, -stä)로 끝납니다(mennä, tulla, opiskella 등). 어미를 떼고 -e-를 붙여 어간(mene-)을 만든 뒤 -n, -t, 모음 중복, -mme, -tte, -vät을 붙입니다. \"Me tulemme kotiin.\" (우리는 집에 온다.) \"Sinä opiskelet suomea.\" (너는 핀란드어를 공부한다.) \"Minä menen kotiin.\" (나는 집에 간다.) 흔한 실수: 부정사 어미를 그대로 쓰는 것, 예를 들어 'Minä mennän kotiin'. 올바른 문장은 \"Minä menen kotiin.\" 'He menee'도 틀린 형태입니다. 올바른 문장은 \"He menevät kouluun.\" (그들은 학교에 간다.) 팁: 어미 앞의 -e-를 찾아보세요."
+ },
+ "verb-type-4-present": {
+  "t": "haluta – 4유형 동사 현재형",
+  "x": "4유형 동사는 모음 뒤에서 -ta 또는 -tä로 끝납니다(haluta, osata, pelata 등). -ta/-tä를 떼고 -a/-ä를 붙여 어간(halua-)을 만든 뒤 -n, -t, 모음 중복, -mme, -tte, -vat/-vät을 붙입니다. \"Hän osaa uida.\" (그는 수영할 수 있다.) \"Sinä pelaat jalkapalloa.\" (너는 축구를 한다.) \"Minä haluan teetä.\" (나는 차를 원한다.) 흔한 실수: t를 남겨 두는 것, 예를 들어 'Minä halutan teetä'. 올바른 문장은 \"Minä haluan teetä.\" he에 haluaa를 쓰는 실수도 있습니다. 올바른 문장은 \"He haluavat kahvia.\" (그들은 커피를 원한다.) 팁: 부정사의 t는 사라집니다."
+ },
+ "negation-ei-present": {
+  "t": "en puhu, et puhu, ei puhu – 현재 부정",
+  "x": "동사를 부정하려면 부정 동사(en, et, ei, emme, ette, eivät)를 먼저 놓고 그 뒤에 어미 없는 동사 어간을 둡니다. 어간에는 인칭 어미도, 모음 중복도 없습니다. \"He eivät syö lihaa.\" (그들은 고기를 먹지 않는다.) \"Sinä et juo kahvia.\" (너는 커피를 마시지 않는다.) \"Hän ei puhu suomea.\" (그는 핀란드어를 하지 못한다.) 흔한 실수: 동사 어미를 그대로 두는 것, 예를 들어 'Hän ei puhuu suomea'. 올바른 문장은 \"Hän ei puhu suomea.\" 'Me emme asumme täällä'도 틀렸습니다. 올바른 문장은 \"Me emme asu täällä.\" (우리는 여기 살지 않는다.) 팁: 어미는 부정 동사로 옮겨 갑니다."
+ },
+ "genitive-possession": {
+  "t": "Annan kirja – 소유자를 나타내는 속격",
+  "x": "속격은 누가 무엇을 가졌는지 나타냅니다. 소유자에 -n을 붙여 소유물 앞에 놓습니다: Annan kirja (안나의 책). 소유자가 먼저 오고, 속격 어미는 소유물에 따라 변하지 않습니다. \"Veljen koira on iso.\" (남동생의 개는 크다.) \"Opettajan huone on tuolla.\" (선생님의 방은 저쪽에 있다.) \"Tämä on Liisan puhelin.\" (이것은 리사의 휴대폰이다.) 흔한 실수: 소유자에 -n을 빼는 것, 예를 들어 'Isä auto on uusi'. 올바른 문장은 \"Isän auto on uusi.\" (아빠의 차는 새것이다.) 팁: 어순은 영어의 's와 같습니다. 소유자가 먼저, 그다음 사물입니다."
+ },
+ "genitive-total-object": {
+  "t": "ostan uuden takin – 전체 목적어(속격)",
+  "x": "행동이 완결되고 목적어가 셀 수 있는 온전한 사물일 때, 단수 목적어는 기본형이 아니라 속격(-n 어미)이 됩니다. 이를 전체 목적어라고 합니다. \"Me ostamme leivän.\" (우리는 빵 한 덩이를 산다.) \"Sinä suljet ikkunan.\" (너는 창문을 닫는다.) \"Ostan uuden takin.\" (나는 새 코트를 산다.) 흔한 실수: 목적어를 기본형으로 두는 것, 예를 들어 'Hän avaa ovi'. 올바른 문장은 \"Hän avaa oven.\" (그는 문을 연다.) 형용사도 -n을 받습니다: uusi는 uuden이 됩니다. 팁: 사물 전체를 사거나 열거나 닫는다면 -n을 쓰세요."
+ },
+ "partitive-mass-nouns": {
+  "t": "vettä, teetä, leipää – 물질명사의 부분격",
+  "x": "부분격은 '~의 일부'를 뜻합니다. 물, 차, 빵, 생선처럼 물질이나 셀 수 없는 것에 씁니다. 자음으로 끝나는 어간에는 -a/-ä를 붙이고(leipä는 leipää), 모음으로 끝나는 어간에는 -ta/-tä를 붙입니다(tee는 teetä). vesi는 vettä가 됩니다. \"Haluan vettä.\" (나는 물을 원한다.) \"Hän syö kalaa.\" (그는 생선을 먹는다.) \"Juon teetä.\" (나는 차를 마신다.) 흔한 실수: 기본형을 쓰는 것, 예를 들어 'Syön leipä'. 올바른 문장은 \"Syön leipää.\" (나는 빵을 먹는다.) 팁: 원하다, 먹다, 마시다 뒤의 물질명사는 거의 항상 부분격입니다."
+ },
+ "partitive-negative-object": {
+  "t": "en osta autoa – 부정문의 부분격",
+  "x": "부정문에서 목적어는 항상 부분격이므로 속격(-n) 전체 목적어는 쓸 수 없습니다. en/et/ei 등 뒤에는 부분격 어미 -a/-ä 또는 -ta/-tä를 씁니다. \"Hän ei lue lehteä.\" (그는 신문을 읽지 않는다.) \"Emme syö lihaa.\" (우리는 고기를 먹지 않는다.) \"En osta autoa.\" (나는 차를 사지 않는다.) 흔한 실수: 긍정문의 -n 목적어를 그대로 쓰는 것, 예를 들어 'En osta auton'. 올바른 문장은 \"En osta autoa.\" 'Hän ei juo kahvi'도 틀렸습니다. 올바른 문장은 \"Hän ei juo kahvia.\" 팁: 부정이면 부분격입니다."
+ },
+ "partitive-after-numbers": {
+  "t": "kaksi kirjaa – 수사 뒤의 부분격",
+  "x": "1보다 큰 수 뒤에서 세는 명사는 복수가 아니라 단수 부분격으로 둡니다. 어간에 -a/-ä(또는 -ta/-tä)를 붙입니다. \"Pöydällä on viisi lasia.\" (탁자 위에 잔이 다섯 개 있다.) \"Meillä on neljä lasta.\" (우리에게는 아이가 넷 있다.) \"Minulla on kolme koiraa.\" (나에게는 개가 세 마리 있다.) 흔한 실수: 수사 뒤에 복수를 쓰는 것, 예를 들어 'kolme koirat'. 올바른 문장은 \"Minulla on kolme koiraa.\" 'kaksi kirja'도 틀렸습니다. 올바른 문장은 \"Pöydällä on kaksi kirjaa.\" (탁자 위에 책이 두 권 있다.) 팁: 수사 뒤의 명사는 항상 부분격입니다."
+ },
+ "inessive-location": {
+  "t": "talossa – 내격(~안에)",
+  "x": "내격은 '어디, 무엇의 안에?'라는 물음에 답합니다. 단어 어간에 -ssa 또는 -ssä를 붙입니다: koulu는 koulussa, kauppa는 kaupassa(자음 교체 적용)가 됩니다. 전설 모음(ä, ö, y)에는 -ssä를 씁니다. \"Kahvi on kupissa.\" (커피가 컵 안에 있다.) \"Olemme kaupassa.\" (우리는 가게에 있다.) \"Asun Turussa.\" (나는 투르쿠에 산다.) 흔한 실수: 장소 뒤에 기본형을 두는 것, 예를 들어 'Asun Turku'. 올바른 문장은 \"Asun Turussa.\" 'Hän on koulu'도 틀렸습니다. 올바른 문장은 \"Hän on koulussa.\" (그는 학교에 있다.) 팁: 도시와 국가 이름도 -ssa/-ssä를 받습니다."
+ },
+ "elative-from": {
+  "t": "koulusta – 출격(~에서, ~로부터)",
+  "x": "출격은 무엇의 안에서 밖으로 나오는 움직임이나 출신을 나타냅니다. 어간에 -sta 또는 -stä를 붙이며 모음 조화에 따라 a 또는 ä가 정해집니다. \"Hän on kotoisin Italiasta.\" (그녀는 이탈리아 출신이다.) \"Otan avaimen laukusta.\" (나는 가방에서 열쇠를 꺼낸다.) \"Tulen koulusta.\" (나는 학교에서 온다.) 흔한 실수: 출발점에 내격을 쓰는 것, 예를 들어 'Tulen koulussa'. 올바른 문장은 \"Tulen koulusta.\" 'kotoisin Suomi'도 틀렸습니다. 올바른 문장은 \"Hän on kotoisin Suomesta.\" (그는 핀란드 출신이다.) 팁: -ssa는 있는 곳, -sta는 떠나온 곳입니다."
+ },
+ "illative-into": {
+  "t": "taloon, kouluun – 입격(~안으로, ~로)",
+  "x": "입격은 무엇의 안으로 들어가는 움직임을 나타냅니다. 대부분의 단어는 마지막 모음을 겹치고 -n을 붙입니다: talo는 taloon, koulu는 kouluun이 됩니다. -e로 끝나는 단어는 -seen을 받고(huone는 huoneeseen), 일부는 -hVn을 씁니다(maa는 maahan). \"Laitan maidon jääkaappiin.\" (나는 우유를 냉장고에 넣는다.) \"Lapsi menee huoneeseen.\" (아이가 방으로 들어간다.) \"Menen taloon.\" (나는 집 안으로 들어간다.) 흔한 실수: 기본형을 그대로 두는 것, 예를 들어 'Menen talo'. 올바른 문장은 \"Menen taloon.\" 팁: -ssa는 안에 있는 곳, 입격은 안으로 들어가는 곳입니다."
+ },
+ "adessive-location": {
+  "t": "pöydällä – 접격(~위에, ~에)",
+  "x": "접격은 탁자, 마당, 역, 거리처럼 표면이나 열린 장소에 대해 '어디에?'라고 답합니다. 모음 조화에 따라 어간에 -lla 또는 -llä를 붙입니다. \"Auto on pihalla.\" (차가 마당에 있다.) \"Lapset ovat koulun pihalla.\" (아이들은 학교 마당에 있다.) \"Olen asemalla.\" (나는 역에 있다.) 흔한 실수: 표면에 내격을 쓰는 것, 예를 들어 'Kirja on pöydässä'. 올바른 문장은 \"Kirja on pöydällä.\" (책은 탁자 위에 있다.) 'Olen asema'도 틀렸습니다. 올바른 문장은 \"Olen asemalla.\" 팁: 표면과 열린 장소에는 -lla/-llä를 씁니다."
+ },
+ "adessive-means-transport": {
+  "t": "bussilla, junalla – 교통수단의 접격",
+  "x": "접격(-lla/-llä)은 이동 수단도 나타냅니다. 버스로, 기차로, 자전거로 같은 표현입니다. 탈것의 이름에 어미를 붙이세요. -ssa/-ssä는 그 안에 있다는 뜻이 됩니다. \"Isä matkustaa junalla.\" (아빠는 기차로 여행한다.) \"Me tulemme kouluun pyörällä.\" (우리는 자전거로 학교에 온다.) \"Menen kouluun bussilla.\" (나는 버스로 학교에 간다.) 흔한 실수: -ssa를 쓰는 것, 예를 들어 'Menen kouluun bussissa'. 올바른 문장은 \"Menen kouluun bussilla.\" 'junassa'도 틀렸습니다. 올바른 문장은 \"Hän tulee kotiin junalla.\" (그는 기차로 집에 온다.) 팁: 이동 수단에는 -lla/-llä를 씁니다."
+ },
+ "ablative-from-surface": {
+  "t": "asemalta – 탈격(~에서)",
+  "x": "탈격은 표면, 열린 장소, 사람에게서 멀어지는 움직임을 나타냅니다. 어간에 -lta 또는 -ltä를 붙입니다. 향격 -lle의 반대입니다. \"Lapsi tulee pihalta.\" (아이가 마당에서 온다.) \"Saan kirjeen ystävältä.\" (나는 친구에게서 편지를 받는다.) \"Tulen asemalta.\" (나는 역에서 온다.) 흔한 실수: 출발점에 접격을 쓰는 것, 예를 들어 'Tulen asemalla'. 올바른 문장은 \"Tulen asemalta.\" 이름을 어미 없이 쓰는 실수도 있습니다, 예를 들어 'viestin Anna'. 올바른 문장은 \"Saan viestin Annalta.\" (나는 안나에게서 메시지를 받는다.) 팁: 사람에게서는 -lta입니다."
+ },
+ "allative-to": {
+  "t": "asemalle – 향격(~위로, ~에게)",
+  "x": "향격은 표면 위로, 또는 사람에게로 향하는 움직임을 나타냅니다. 어간에 -lle를 붙입니다: asema는 asemalle, opettaja는 opettajalle가 됩니다. 무언가를 받는 사람도 나타냅니다. \"Annan kukat äidille.\" (나는 어머니께 꽃을 드린다.) \"Lapset menevät pihalle.\" (아이들이 마당으로 나간다.) \"Menen asemalle.\" (나는 역으로 간다.) 흔한 실수: 기본형을 그대로 두는 것, 예를 들어 'Menen asema'. 올바른 문장은 \"Menen asemalle.\" 'kirjan opettaja'도 틀렸습니다. 올바른 문장은 \"Annan kirjan opettajalle.\" (나는 선생님께 책을 드린다.) 팁: -lle는 항상 같은 형태입니다."
+ },
+ "yes-no-question-ko": {
+  "t": "Puhutko? – -ko/-kö 예·아니요 의문문",
+  "x": "예·아니요 의문문을 만들려면 동사를 맨 앞에 놓고 모음 조화에 따라 -ko 또는 -kö를 붙입니다. -ko는 인칭 어미 뒤에 붙으므로 동사에 먼저 올바른 인칭 어미가 있어야 합니다. \"Onko hän kotona?\" (그는 집에 있나요?) \"Tuletteko huomenna?\" (내일 오시나요?) \"Puhutko sinä suomea?\" (너는 핀란드어를 하니?) 흔한 실수: 기본 어간에 -ko를 붙이는 것, 예를 들어 'Puhuko sinä suomea'. 올바른 문장은 \"Puhutko sinä suomea?\" 'Asuuko sinä täällä'도 틀렸습니다. 올바른 문장은 \"Asutko sinä täällä?\" (너는 여기 사니?) 팁: 주어에 맞는 어미를 먼저 붙이고 -ko/-kö를 더하세요."
+ },
+ "question-words": {
+  "t": "mikä, kuka, missä, mihin – 의문사",
+  "x": "의문사는 문장 맨 앞에 옵니다. 사람에는 kuka, 사물에는 mikä, 어디는 missä, 어디에서는 mistä, 어디로는 mihin, 언제는 milloin을 씁니다. \"Mistä sinä tulet?\" (너는 어디에서 왔니?) \"Milloin sinä tulet kotiin?\" (너는 언제 집에 오니?) \"Mihin sinä menet?\" (너는 어디 가니?) 흔한 실수: 이동 동사와 missä를 쓰는 것, 예를 들어 'Missä sinä menet'. 올바른 문장은 \"Mihin sinä menet?\" 이름을 물을 때 kuka를 쓰는 실수도 있습니다. 올바른 문장은 \"Mikä sinun nimesi on?\" (네 이름이 뭐니?) 팁: 대답에서 기대되는 격에 따라 의문사를 고르세요."
+ },
+ "telling-time-kello": {
+  "t": "kello on viisi – 시각 말하기",
+  "x": "시각을 말할 때는 kello on 뒤에 기본형 숫자를 씁니다. 특정 시각 '~에'를 말할 때도 kello 뒤에 격 어미 없는 숫자를 씁니다. \"Tulen kotiin kello kuusi.\" (나는 여섯 시에 집에 온다.) \"Koulu alkaa kello yhdeksän.\" (학교는 아홉 시에 시작한다.) \"Kello on viisi.\" (다섯 시이다.) 흔한 실수: 숫자에 격 어미를 붙이는 것, 예를 들어 'Kello on viittä'. 올바른 문장은 \"Kello on viisi.\" 'kello seitsemässä'도 틀렸습니다. 올바른 문장은 \"Elokuva alkaa kello seitsemän.\" (영화는 일곱 시에 시작한다.) 팁: kello 뒤의 숫자는 어미를 받지 않습니다."
+ },
+ "minulla-on-possession": {
+  "t": "minulla on – 무언가를 가지고 있다",
+  "x": "핀란드어에는 '가지다'라는 동사가 없습니다. 소유자를 접격(-lla/-llä)으로 쓰고 on을 씁니다: minulla, sinulla, hänellä, meillä, teillä, heillä. 소유물이 주어이므로 사물이 하나면 동사는 on입니다. \"Hänellä on punainen auto.\" (그녀에게는 빨간 차가 있다.) \"Meillä on iso koti.\" (우리에게는 큰 집이 있다.) \"Minulla on kaksi siskoa.\" (나에게는 여동생/언니가 둘 있다.) 흔한 실수: 주격 대명사를 쓰는 것, 예를 들어 'Minä on kaksi siskoa'. 올바른 문장은 \"Minulla on kaksi siskoa.\" 'Sinä on koira'도 틀렸습니다. 올바른 문장은 \"Sinulla on koira.\" (너에게는 개가 있다.) 팁: '내 곁에 ~이 있다'고 생각하세요."
+ },
+ "minulla-ei-ole": {
+  "t": "minulla ei ole – 가지고 있지 않다",
+  "x": "무언가를 가지고 있지 않다고 말하려면 소유자를 접격으로 두고 ei ole를 쓰며 사물은 부분격으로 씁니다. 소유자가 주어가 아니므로 인칭에 상관없이 동사는 항상 ei ole입니다. \"Meillä ei ole koiraa.\" (우리에게는 개가 없다.) \"Teillä ei ole lippuja.\" (너희에게는 표가 없다.) \"Minulla ei ole rahaa.\" (나에게는 돈이 없다.) 흔한 실수: 소유자와 함께 en/et를 쓰는 것, 예를 들어 'Minulla en ole rahaa'. 올바른 문장은 \"Minulla ei ole rahaa.\" 'ei ole aika'도 틀렸습니다. 올바른 문장은 \"Hänellä ei ole aikaa.\" (그에게는 시간이 없다.) 팁: 항상 ei ole 뒤에 부분격입니다."
+ },
+ "existential-sentence": {
+  "t": "Pöydällä on kirja – 존재문",
+  "x": "어떤 것이 어디에 있다고 말하려면 장소를 처격(-ssa, -lla 등)으로 먼저 쓰고, 그다음 on, 그다음 사물을 씁니다. 사물이 복수여도 동사는 on이며, 복수나 셀 수 없는 것은 흔히 부분격이 됩니다. \"Pöydällä on kirja.\" (탁자 위에 책이 있다.) \"Kaupassa on paljon ihmisiä.\" (가게에 사람이 많이 있다.) \"Pihalla on lapsia.\" (마당에 아이들이 있다.) 흔한 실수: ovat를 쓰는 것, 예를 들어 'Kadulla ovat kolme autoa'. 올바른 문장은 \"Kadulla on kolme autoa.\" (거리에 차가 세 대 있다.) 팁: '거기에'에 해당하는 단어는 필요 없습니다."
+ },
+ "adjective-attributive-agreement": {
+  "t": "punainen auto, punaiset autot – 형용사 일치",
+  "x": "명사 앞의 형용사는 명사와 수와 격이 일치합니다: punainen auto, punaiset autot, punaisessa autossa. \"Iso talo on vanha.\" (큰 집은 낡았다.) \"Pienet lapset leikkivät.\" (어린 아이들이 논다.) \"Punaiset autot ovat kalliita.\" (빨간 차들은 비싸다.) 흔한 실수: 복수 명사 앞에 단수 형용사를 쓰는 것, 예를 들어 'Punainen autot'. 올바른 문장은 \"Punaiset autot ovat kalliita.\" 'Hyvä ystävät'도 틀렸습니다. 올바른 문장은 \"Hyvät ystävät tulevat.\" (좋은 친구들이 온다.) 팁: 두 단어를 함께 바꾸세요. 복수 -t가 양쪽에 붙습니다."
+ },
+ "adjective-predicate-plural-partitive": {
+  "t": "Kengät ovat uusia – 복수 서술 형용사",
+  "x": "ovat 뒤에서 복수 주어를 설명하는 형용사는 복수 부분격이 됩니다. 어간에 -ia/-iä(일부 단어는 -oja/-öjä)를 붙입니다. -nen으로 끝나는 형용사는 -sia로 바뀝니다: iloinen은 iloisia가 됩니다. \"Kirjat ovat uusia.\" (책들은 새것이다.) \"Omenat ovat makeita.\" (사과들은 달다.) \"Lapset ovat iloisia.\" (아이들은 즐겁다.) 흔한 실수: 복수 주어 뒤에 단수 형용사를 쓰는 것, 예를 들어 'Kengät ovat uusi'. 올바른 문장은 \"Kengät ovat uusia.\" (신발은 새것이다.) 'ovat iloinen'도 틀렸습니다. 올바른 문장은 \"Lapset ovat iloisia.\" 팁: 일치가 아니라 복수 부분격입니다."
+ },
+ "time-of-day-adessive": {
+  "t": "aamulla, illalla – 하루의 때",
+  "x": "하루 중 어느 때에 일어나는지 말하려면 명사에 -lla/-llä를 붙입니다: aamulla(아침에), päivällä(낮에), illalla(저녁에), yöllä(밤에). 자음 교체가 적용됩니다: ilta는 illalla가 됩니다. \"Yöllä minä nukun.\" (밤에 나는 잔다.) \"Päivällä olen töissä.\" (낮에 나는 직장에 있다.) \"Aamulla luen lehteä.\" (아침에 나는 신문을 읽는다.) 흔한 실수: -ssa를 쓰는 것, 예를 들어 'Aamussa luen lehteä'. 올바른 문장은 \"Aamulla luen lehteä.\" 팁: 하루의 때에는 -lla/-llä를 씁니다."
+ },
+ "imperative-singular": {
+  "t": "Tule! Ota! – 단수 명령형(너)",
+  "x": "한 사람에게 직접 명령하거나 권유합니다. 현재형 동사 어간을 쓰고 인칭 어미는 붙이지 않습니다: puhua > puhu, tulla > tule, ottaa > ota. \"Istu tässä.\" (여기 앉아.) \"Ota kahvia.\" (커피 마셔.) \"Tule tänne!\" (여기로 와!) 흔한 실수: 사전형을 쓰는 것, 예를 들어 'Tulla tänne!'는 부정사이지 명령이 아닙니다. 올바른 문장은 \"Puhu kovempaa!\" (더 크게 말해!) 팁: kiitos나 ole hyvä를 더하면 공손해집니다."
+ },
+ "imperative-negative-ala": {
+  "t": "Älä tule! – älä를 쓰는 부정 명령",
+  "x": "한 사람에게 무언가를 하지 말라고 할 때 씁니다. 긍정 명령과 같은 어미 없는 동사 어간 앞에 älä를 놓습니다: tule > älä tule, syö > älä syö. \"Älä unohda avainta.\" (열쇠를 잊지 마.) \"Älä puhu nyt.\" (지금은 말하지 마.) \"Älä syö kakkua.\" (케이크 먹지 마.) 흔한 실수: ei를 쓰는 것, 예를 들어 'Ei tule tänne!' ei는 평서문용이므로 \"Älä tule tänne!\" (여기 오지 마!)라고 해야 합니다. 팁: älä는 변하지 않습니다. 여러 사람에게는 älkää와 복수 어간을 씁니다."
+ },
+ "imperative-plural": {
+  "t": "Tulkaa! Istukaa! – 복수 명령형(너희)",
+  "x": "여러 사람에게, 또는 te로 부르는 한 사람에게 공손하게 명령합니다. 모음 조화에 따라 동사 어간에 -kaa/-kää를 붙입니다: istua > istukaa, tulla > tulkaa, odottaa > odottakaa. \"Istukaa tähän.\" (여러분, 여기 앉으세요.) \"Odottakaa hetki.\" (여러분, 잠시 기다리세요.) 흔한 실수: 단수형을 쓰는 것, 예를 들어 'Tule tänne, lapset!' 여러 아이에게는 \"Tulkaa tänne, lapset!\" (얘들아, 여기로 오렴!)라고 합니다. 팁: 어간은 현재형 te와 같습니다."
+ },
+ "polite-request-saisinko": {
+  "t": "Saisinko, voisitko – 공손한 요청",
+  "x": "이 형태들은 요청을 부드럽고 공손하게 만듭니다. Saisinko(~을 받을 수 있을까요) 뒤에는 부분격이나 목적어가 옵니다: \"Saisinko kahvia, kiitos?\" (커피 좀 주실 수 있나요?) Voisitko(~해 주실래요, 단수)와 voitteko(복수 또는 격식)는 부정사를 취합니다: \"Voisitko avata oven, kiitos?\" (문 좀 열어 주실래요?) \"Anteeksi, voitteko auttaa minua?\" (실례합니다, 저를 도와주실 수 있나요?) 흔한 실수: 'Saisin kahvia?'는 -ko가 빠졌습니다. 올바른 문장은 \"Saisinko laskun, kiitos?\" (계산서 주시겠어요?) 팁: 낯선 사람에게는 voitteko를 쓰세요."
+ },
+ "adjective-before-noun-order": {
+  "t": "Pieni koira – 명사 앞의 형용사",
+  "x": "핀란드어에서 형용사는 명사 앞에 오며 격과 수가 명사와 일치합니다. 따라서 형용사는 명사와 같은 어미를 받습니다: iso talo, isossa talossa. \"Näen vanhan talon.\" (나는 오래된 집을 본다.) \"Hän asuu pienessä kaupungissa.\" (그녀는 작은 도시에 산다.) 흔한 실수: 형용사를 명사 뒤에 두는 것, 예를 들어 'koira pieni' 또는 'talossa isossa'. 올바른 문장은 \"Minulla on pieni koira.\" (나에게는 작은 개가 있다.) 팁: 격 어미를 붙일 때는 영어와 달리 두 단어 모두에 붙이세요."
+ },
+ "gradation-nouns": {
+  "t": "Kauppa > kaupassa – 명사의 자음 교체",
+  "x": "많은 어간에는 강형과 약형이 있습니다. 열린 음절 앞에서는 강형을, 닫힌 음절 앞에서는 약형을 씁니다: pp > p, kk > k, tt > t, k > 없음, t > d, nk > ng. 그래서 katu는 kadulla, kauppa는 kaupassa가 됩니다. \"Lapset ovat kadulla.\" (아이들은 거리에 있다.) \"Keitto on padassa.\" (수프는 냄비 안에 있다.) 흔한 실수: 강형을 그대로 두는 것, 예를 들어 'kauppassa'. 올바른 문장은 \"Olen nyt kaupassa.\" (나는 지금 가게에 있다.) 팁: -ssa와 -lla가 음절을 닫힌 음절로 만듭니다."
+ },
+ "gradation-verbs": {
+  "t": "Ottaa > otan – 동사의 자음 교체",
+  "x": "동사도 명사와 같은 방식으로 어간 자음이 바뀝니다. 부정사에는 흔히 강형이 있고, 인칭 어미의 닫힌 음절 앞에서는 약형이 나타납니다: ottaa > otan, pitää > pidän, tavata > tapaan, lukea > luemme. \"Me luemme kirjaa.\" (우리는 책을 읽는다.) \"Pidän kahvista.\" (나는 커피를 좋아한다.) 흔한 실수: 강한 자음을 그대로 두는 것, 예를 들어 'ottan' 또는 'tavaan'. 올바른 문장은 \"Minä otan teetä.\" (나는 차를 마신다.) 팁: 새 동사를 배울 때마다 1인칭 형태를 함께 외우세요."
+ },
+ "nominative-plural-t": {
+  "t": "Kirjat, lapset – -t 주격 복수",
+  "x": "주격 복수는 주어가 둘 이상임을 나타냅니다. 명사 어간에 -t를 붙입니다: kirja > kirjat, kissa > kissat, ystävä > ystävät. -i로 끝나는 어간은 -e로 바뀝니다: lapsi > lapset. \"Lapset leikkivät pihalla.\" (아이들이 마당에서 논다.) \"Ystävät tulevat huomenna.\" (친구들이 내일 온다.) 흔한 실수: 복수 동사와 단수를 함께 쓰는 것, 예를 들어 'Kissa juovat maitoa.' 올바른 문장은 \"Kissat juovat maitoa.\" (고양이들이 우유를 마신다.) 팁: 동사도 복수 어미를 받습니다."
+ },
+ "possessive-suffixes-pronouns": {
+  "t": "Minun kirjani – 소유 접미사",
+  "x": "핀란드어는 소유 대명사에 명사의 접미사를 더해 소유를 나타냅니다: minun -ni, sinun -si, hänen -nsa/-nsä, meidän -mme, teidän -nne. \"Hänen veljensä asuu Turussa.\" (그의 형제는 투르쿠에 산다.) \"Meidän koulumme on iso.\" (우리 학교는 크다.) \"Sinun äitisi on kotona.\" (네 어머니는 집에 계신다.) 흔한 실수: 접미사를 빼는 것, 예를 들어 'minun puhelin'. 올바른 문장은 \"Tämä on minun puhelimeni.\" (이것은 내 휴대폰이다.) 팁: 일상 회화에서는 접미사만으로 분명하면 대명사를 생략하는 경우가 많습니다."
+ },
+ "demonstratives-tama-se": {
+  "t": "Tämä, tuo, se – 지시사",
+  "x": "이 단어들은 사물을 가리킵니다. Tämä(이것)는 화자 가까이, tuo(저것)는 더 멀리, se(그것)는 이미 알려진 것을 가리킵니다. 복수형은 nämä, nuo, ne입니다. 이들은 명사와 수가 일치합니다: \"Tuo talo on vanha.\" (저 집은 낡았다.) \"Nämä lapset ovat iloisia.\" (이 아이들은 즐겁다.) 흔한 실수: 복수 명사에 단수를 쓰는 것, 예를 들어 'Tämä ovat kirjat.' 올바른 문장은 \"Nämä ovat kirjat.\" (이것들이 그 책들이다.) 팁: 동사도 일치합니다: \"Tuo on auto.\" (저것은 차이다.)"
+ },
+ "conjunctions-ja-mutta-koska": {
+  "t": "Ja, mutta, vai, koska – 기본 접속사",
+  "x": "이 단어들은 절을 이어 줍니다: ja(그리고), mutta(그러나), vai(또는, 의문문에서), koska(왜냐하면). 주어가 같아도 새 절에는 각각 자기 동사가 필요합니다. \"Minä asun Turussa ja sinä asut Tampereella.\" (나는 투르쿠에 살고 너는 탐페레에 산다.) \"Haluatko kahvia vai teetä?\" (커피를 원하세요, 아니면 차를 원하세요?) 흔한 실수: koska 뒤에 동사를 빼는 것, 예를 들어 'koska väsynyt'. 올바른 문장은 \"Menen kotiin, koska olen väsynyt.\" (나는 피곤해서 집에 간다.) 팁: mutta와 koska 앞에는 쉼표를 찍으세요."
+ },
+ "object-pronouns-partitive": {
+  "t": "Minua, sinua, häntä – 대명사 목적어(부분격)",
+  "x": "auttaa, rakastaa, kaivata, 그리고 '부르다'의 뜻인 kutsua 같은 많은 동사 뒤에서 대명사 목적어는 부분격이 됩니다. 형태는 minua, sinua, häntä, meitä, teitä, heitä입니다. \"Opettaja auttaa meitä.\" (선생님이 우리를 도와준다.) \"Ystäväni kutsuu minua.\" (내 친구가 나를 부른다.) 흔한 실수: 기본 대명사나 잘린 형태를 쓰는 것, 예를 들어 'Hän auttaa minä' 또는 'Kaipaan sinu'. 올바른 문장은 \"Hän auttaa minua.\" (그는 나를 도와준다.) 팁: 부분격 대명사는 häntä를 제외하고 -a/-ä로 끝납니다."
+ },
+ "past-type1-puhua": {
+  "t": "Puhui, osti – 1유형 동사 과거형",
+  "x": "1유형 동사는 -a/-ä 같은 모음으로 끝나며 -i-로 과거를 만듭니다. 어간에 -i-를 붙이고 인칭 어미를 더합니다: puhua > puhuin, puhui, puhuimme. 끝의 -a/-ä/-e는 보통 -i- 앞에서 탈락합니다: osta- > ostin. \"Isä osti kaupasta leipää ja maitoa.\" (아빠는 가게에서 빵과 우유를 샀다.) \"Opettaja kysyi minulta jotain.\" (선생님이 나에게 무언가를 물었다.) 흔한 실수: 현재형을 쓰는 것, 예를 들어 'me puhui'. 올바른 문장은 \"Eilen me puhuimme puhelimessa.\" (어제 우리는 전화로 이야기했다.) 팁: 3인칭은 어간 + i일 뿐입니다."
+ },
+ "past-type2-syoda": {
+  "t": "Söi, joi – 2유형 동사 과거형",
+  "x": "2유형 동사는 -da/-dä로 끝납니다. 과거형은 -da/-dä를 떼고 이중 모음을 줄인 뒤(yö > ö, uo > o, ie > e) -i-를 붙입니다: syödä > söin, juoda > join, tuoda > toin. \"Join aamulla kupin teetä.\" (아침에 나는 차 한 잔을 마셨다.) \"Hän toi kukkia kotiin.\" (그녀는 꽃을 집에 가져왔다.) 흔한 실수: 장모음을 그대로 두는 것, 예를 들어 'syöin' 또는 'juoivat'. 올바른 문장은 \"Minä söin leipää.\" (나는 빵을 먹었다.) 팁: 3인칭은 어미 없이 söi, joi, toi입니다."
+ },
+ "past-type3-menna": {
+  "t": "Meni, tuli – 3유형 동사 과거형",
+  "x": "3유형 동사는 -la/-na/-ra/-sta로 끝나며 어간이 -e로 끝납니다. 그 어간에 -i-와 인칭 어미를 붙입니다: mennä > menin, tulla > tulin, juosta > juoksin. 3인칭은 단순히 -i로 끝납니다: meni, tuli. \"Juoksin puistossa melkein tunnin.\" (나는 공원에서 거의 한 시간을 달렸다.) \"Bussi tuli viisi minuuttia myöhässä.\" (버스가 오 분 늦게 왔다.) 흔한 실수: 'tulli' 또는 'menni'. 올바른 문장은 \"Hän tuli myöhään kotiin.\" (그는 늦게 집에 왔다.) 팁: 어간의 e가 i로 바뀝니다."
+ },
+ "past-type4-6-haluta": {
+  "t": "Halusi, tarvitsi – 4~6유형 동사 과거형",
+  "x": "이 동사들은 과거 -i- 앞에 연결 요소를 더합니다. 4유형(-ta/-tä)은 -si-가 됩니다: haluta > halusin, tavata > tapasin. 5유형(-ita)은 -itsi-가 됩니다: tarvita > tarvitsin. 6유형(-eta)은 -eni-가 됩니다: vanheta > vanhenin. \"Ilma lämpeni nopeasti iltapäivällä.\" (오후에 날씨가 빠르게 따뜻해졌다.) \"Tapasimme ystäviä kaupungilla.\" (우리는 시내에서 친구들을 만났다.) 흔한 실수: 'tarvitin' 또는 'haluti'. 올바른 문장은 \"Hän halusi kahvia.\" (그는 커피를 원했다.) 팁: -si- 연결 요소를 과거의 표지로 익히세요."
+ },
+ "past-olla-olin": {
+  "t": "Olin, oli – olla의 과거형",
+  "x": "olla(~이다)는 oli-로 과거형을 만듭니다: olin, olit, oli, olimme, olitte, olivat. 과거의 소유도 나타냅니다: minulla oli는 '나는 ~을 가지고 있었다'입니다. \"Meillä oli viime kesänä kaunis loma.\" (우리는 지난여름 멋진 휴가를 보냈다.) \"Missä sinä olit eilen illalla?\" (어제 저녁에 너는 어디에 있었니?) 흔한 실수: 모든 인칭에 3인칭 형태를 쓰는 것, 예를 들어 'minä oli'. 올바른 문장은 \"Eilen minä olin kotona.\" (어제 나는 집에 있었다.) 팁: 복수 주어에는 olivat를 씁니다: \"Lapset olivat koulussa.\" (아이들은 학교에 있었다.)"
+ },
+ "past-negative-participle": {
+  "t": "En puhunut – 과거 부정",
+  "x": "어떤 일이 일어나지 않았다고 말하려면 부정 동사(en, et, ei, emme, ette, eivät)에 과거분사 어미 -nut/-nyt, 복수 -neet를 붙입니다: puhunut, mennyt, tullut. 동사 ei는 시제를 나타내지 않습니다. \"Hän ei soittanut minulle.\" (그는 나에게 전화하지 않았다.) \"Emme ostaneet mitään kaupasta.\" (우리는 가게에서 아무것도 사지 않았다.) 흔한 실수: 'En näin häntä'는 en 뒤에 과거형을 놓았습니다. 올바른 문장은 \"En nähnyt häntä eilen.\" (나는 어제 그를 보지 못했다.) 팁: 분사는 주어와 일치합니다: \"Me emme menneet kouluun.\" (우리는 학교에 가지 않았다.)"
+ },
+ "perfect-olen-puhunut": {
+  "t": "Olen puhunut – 현재완료",
+  "x": "현재완료는 과거와 지금을 잇습니다. 현재형 olla에 과거분사를 붙입니다: olen, olet, on, olemme, olette, ovat + -nut/-nyt, 복수 -neet. \"Oletko koskaan käynyt Lapissa?\" (라플란드에 가 본 적 있나요?) \"Olemme jo syöneet.\" (우리는 이미 먹었다.) 흔한 실수: 분사 대신 과거형을 쓰는 것, 예를 들어 'Olen asuin Turussa', 또는 복수 주어에 단수 분사를 쓰는 것. 올바른 문장은 \"Olen asunut Turussa kolme vuotta.\" (나는 투르쿠에서 삼 년 동안 살았다.) 팁: 분사는 수에서 일치합니다: He ovat ostaneet."
+ },
+ "translative-ksi": {
+  "t": "Opettajaksi – 변성격 -ksi(~가 되다)",
+  "x": "변성격은 새로운 상태나 역할로의 변화를 나타냅니다. 어간에 -ksi를 붙이며, -nen은 앞에서 -se-가 됩니다: opettaja > opettajaksi, sininen > siniseksi, jää > jääksi. tulla(~가 되다), tehdä(만들다), maalata(칠하다) 같은 동사 뒤에 옵니다. \"Hän valmistui opettajaksi viime keväänä.\" (그녀는 지난봄에 교사 자격을 얻었다.) \"Lapsi kasvoi isoksi nopeasti.\" (아이는 빠르게 컸다.) 흔한 실수: 기본형을 쓰는 것, 예를 들어 'tulla lääkäri'. 올바른 문장은 \"Hän haluaa tulla lääkäriksi.\" (그녀는 의사가 되고 싶어 한다.) 팁: '무엇으로?'라고 물어 보세요."
+ },
+ "essive-na": {
+  "t": "Opettajana – 양태격 -na/-nä(~로서)",
+  "x": "양태격은 역할, 상태, 때를 나타냅니다. 어간에 -na/-nä를 붙입니다: opettaja > opettajana, lapsi > lapsena, maanantai > maanantaina. 교사로서, 어린이로서, 월요일에라는 뜻입니다. \"Lapsena asuin maalla.\" (어릴 때 나는 시골에 살았다.) \"Hän toimi oppaana kesällä.\" (그는 여름에 가이드로 일했다.) 흔한 실수: 명사를 어미 없이 두는 것, 예를 들어 'työskentelee opettaja'. 올바른 문장은 \"Hän työskentelee opettajana koulussa.\" (그녀는 학교에서 교사로 일한다.) 팁: 어떤 역할로 변하는 경우에는 -na가 아니라 -ksi를 쓰세요."
+ },
+ "kanssa-genitive": {
+  "t": "Ystävän kanssa – kanssa(~와 함께)와 속격",
+  "x": "Kanssa는 '~와 함께'라는 뜻이며 그 앞의 명사는 속격입니다: ystävän kanssa, opettajan kanssa, koirien kanssa. 대명사는 kanssa에 소유 접미사를 붙입니다: kanssani, kanssasi, kanssamme. \"Puhuin opettajan kanssa eilen.\" (어제 나는 선생님과 이야기했다.) \"Lapset leikkivät koirien kanssa pihalla.\" (아이들이 마당에서 개들과 논다.) 흔한 실수: 주격을 쓰는 것, 예를 들어 'ystävä kanssa' 또는 minun kanssa. 올바른 문장은 \"Tule kanssani kahville.\" (나와 함께 커피 마시러 가자.) 팁: 속격은 -n으로 끝납니다."
+ },
+ "object-total-partial": {
+  "t": "Join kahvin / join kahvia – 전체 목적어와 부분 목적어",
+  "x": "행동이 끝나 분명한 결과가 있으면 목적어는 속격 -n(단수) 또는 주격 -t(복수)를 받습니다. 행동이 진행 중이거나 끝나지 않았거나 부정되거나 감정을 나타내면 부분격을 받습니다. \"Rakensimme talon yhdessä kesässä.\" (우리는 한 여름 만에 집을 지었다.) \"Rakennamme taloa vielä.\" (우리는 아직 집을 짓고 있다.) 흔한 실수: 감정에 전체격을 쓰는 것, 예를 들어 'Hän rakastaa lapsen.' 올바른 문장은 \"Hän rakastaa lasta.\" (그는 아이를 사랑한다.) 팁: 끝났는지 물어 보세요. 그리고 \"Join eilen kahvin.\" (나는 어제 커피를 마셨다.)"
+ },
+ "object-pronoun-accusative": {
+  "t": "Minut, sinut, hänet – 인칭 대명사 목적어",
+  "x": "끝난 행동에서는 인칭 대명사 목적어가 -t로 끝나는 특별한 대격을 받습니다: minä > minut, sinä > sinut, hän > hänet, me > meidät, te > teidät, he > heidät. 진행 중인 행동에는 부분격을 씁니다: minua, sinua, häntä. \"Opettaja tuntee meidät hyvin.\" (선생님은 우리를 잘 안다.) \"Odotan sinua asemalla.\" (나는 역에서 너를 기다린다.) 흔한 실수: 주격이나 속격을 쓰는 것, 예를 들어 'Näin hän' 또는 'Kutsun sinun juhliin'. 올바른 문장은 \"Näin hänet eilen bussissa.\" (나는 어제 버스에서 그를 봤다.) 팁: -t는 사람 전체를 나타냅니다."
+ },
+ "object-nominative-imperative": {
+  "t": "Osta leipä! – 명령형 뒤의 주격 목적어",
+  "x": "명령형 뒤나 minun täytyy, meidän pitää 같은 필요 표현에서는 단수 전체 목적어가 속격 -n이 아니라 주격으로 남습니다. \"Sulje ovi, kiitos.\" (문 좀 닫아 주세요.) \"Meidän pitää siivota huone.\" (우리는 방을 청소해야 한다.) 흔한 실수: 습관적으로 -n을 붙이는 것, 예를 들어 'Osta leivän kaupasta!' 올바른 문장은 \"Osta leipä kaupasta!\" (가게에서 빵을 사!) 또는 \"Minun täytyy maksaa lasku.\" (나는 계산서를 내야 한다.) 팁: 복수에서도 같은 규칙이 적용되며, 이때 주격은 -t로 끝납니다."
+ },
+ "partitive-plural": {
+  "t": "Omenoita, kenkiä – 복수 부분격",
+  "x": "복수 부분격은 불특정한 양, 부정문에서 1보다 큰 수 뒤, 그리고 많은 동사와 함께 쓰입니다. 복수 어간에 -a/-ä 또는 -ta/-tä를 붙여 만듭니다: omena > omenoita, kenkä > kenkiä, lapsi > lapsia, kala > kaloja. \"Meillä on ystäviä kaikkialla.\" (우리에게는 어디에나 친구가 있다.) \"Kaupassa on halpoja kenkiä.\" (가게에는 싼 신발이 있다.) 흔한 실수: 'omenaita' 또는 'koiriä'. 올바른 문장은 \"Syön omenoita joka päivä.\" (나는 매일 사과를 먹는다.) 팁: -a인지 -ä인지는 모음 조화가 정합니다: koiria."
+ },
+ "plural-nominative-t": {
+  "t": "Naiset, kielet – 주격 복수의 유형",
+  "x": "주격 복수는 보통 어간 + -t입니다: kirja > kirjat. -nen으로 끝나는 단어는 -set이 됩니다: nainen > naiset, suomalainen > suomalaiset. -i로 끝나는 단어는 -et이 됩니다: kieli > kielet. \"Kirjat ovat pöydällä.\" (책들은 탁자 위에 있다.) \"Kielet ovat kiinnostavia.\" (언어는 흥미롭다.) 흔한 실수: 'nainet' 또는 'suomalainet'. 올바른 문장은 \"Naiset odottavat bussia.\" (여자들이 버스를 기다린다.) 팁: -nen은 다른 모든 형태에서 -se-가 되므로 복수는 -set입니다."
+ },
+ "plural-oblique-stem": {
+  "t": "Taloissa, kaduilla – -i-를 쓰는 복수 어간",
+  "x": "복수 격 어미는 -i-, -oi-, -ei-가 붙은 복수 어간에 연결됩니다: talo > taloissa, huone > huoneissa, katu > kaduilla, lapsi > lapsille, kauppa > kaupoissa. 마지막 모음이 자주 바뀌고 자음 교체가 적용될 수 있습니다. \"Pöydillä on kynttilöitä.\" (탁자들 위에 초가 있다.) \"Huoneissa on isoja ikkunoita.\" (방마다 큰 창문이 있다.) 흔한 실수: 잘못된 어간에 -i-를 붙이는 것, 예를 들어 'Katuilla' 또는 'talosissa'. 올바른 문장은 \"Kaduilla on paljon ihmisiä.\" (거리마다 사람이 많다.) 팁: -ssa/-lla는 -i- 뒤에 옵니다."
+ },
+ "adjective-agreement": {
+  "t": "pieni talo, pienessä talossa – 형용사 일치",
+  "x": "형용사는 설명하는 명사의 격과 수를 따라가므로 두 단어가 같은 어미를 받습니다: pieni talo, pienessä talossa, pienissä taloissa. 고정된 형용사는 몇 개뿐입니다. 예문: \"Isoissa kaupungeissa on paljon ihmisiä.\" (큰 도시에는 사람이 많다.) \"Vanhat talot ovat kauniita.\" (오래된 집들은 아름답다.) 흔한 실수: 'Ostin uusi auton.' 형용사가 목적어와 일치해야 합니다: \"Ostin uuden auton.\" (나는 새 차를 샀다.) 팁: pienessä kodissa처럼 형용사와 명사에 같은 어미를 붙이세요."
+ },
+ "adverb-sti": {
+  "t": "hitaasti, nopeasti – -sti 부사",
+  "x": "방법 부사는 '어떻게?'에 답합니다. 형용사의 속격 어간에 -sti를 붙입니다: hidas, hitaan, hitaasti; nopea, nopeasti; kaunis, kauniisti. -sti 앞의 모음은 흔히 길어집니다. hyvä의 부사는 불규칙하게 hyvin입니다. 예문: \"Ajat liian nopeasti.\" (너는 너무 빠르게 운전한다.) \"Puhu rauhallisesti, kiitos.\" (차분하게 말해 주세요.) 흔한 실수: 형용사를 그대로 쓰는 것, 예를 들어 'Hän laulaa kaunis.' 올바른 문장은 \"Hän laulaa kauniisti.\" (그녀는 아름답게 노래한다.) 팁: hitaan처럼 자음 변화를 보여 주는 속격을 보세요."
+ },
+ "comparative-mpi": {
+  "t": "isompi, pienempi – 비교급 -mpi + kuin",
+  "x": "비교급은 '더 ~한'을 뜻합니다. 형용사의 속격 어간에 -mpi를 붙입니다: iso, isompi; pieni, pienempi; kylmä, kylmempi. 비교 대상은 kuin 뒤에 옵니다. 일부는 불규칙합니다: hyvä, parempi; pitkä, pidempi. 예문: \"Helsinki on pienempi kuin Lontoo.\" (헬싱키는 런던보다 작다.) \"Tänään on lämpimämpää kuin eilen.\" (오늘은 어제보다 따뜻하다.) 흔한 실수: 'isomi kuin tuo'. 올바른 문장은 \"Tämä auto on isompi kuin tuo.\" (이 차가 저 차보다 크다.) 팁: 어미는 -mpi이며 -mi가 아닙니다."
+ },
+ "comparative-partitive": {
+  "t": "minua pidempi – 부분격 비교",
+  "x": "핀란드어에는 비교하는 두 번째 방법이 있습니다. 비교 대상을 부분격으로 두고 kuin을 뺍니다. 그래서 pidempi kuin minä는 minua pidempi가 됩니다. 비교급 형용사는 그대로입니다. 예문: \"Äiti on isää nuorempi.\" (어머니는 아버지보다 젊다.) \"Kirja on elokuvaa parempi.\" (책이 영화보다 낫다.) 흔한 실수: 명사를 기본형으로 두는 것, 예를 들어 'Hän on sisko nuorempi.' 올바른 문장은 \"Hän on siskoa nuorempi.\" (그는 누이보다 어리다.) 팁: 비교가 짧을 때만 이 형태를 쓰고, 절 전체에는 kuin을 쓰세요."
+ },
+ "superlative-in": {
+  "t": "nopein, suurin – 최상급 -in",
+  "x": "최상급은 '가장 ~한'을 뜻합니다. 형용사의 속격 어간에 -in을 붙입니다: nopea, nopein; suuri, suurin; lämmin, lämpimin. 그 뒤에는 다른 형용사처럼 격 어미를 받습니다. hyvä는 불규칙하게 paras입니다. 예문: \"Suomen suurin kaupunki on Helsinki.\" (핀란드에서 가장 큰 도시는 헬싱키이다.) \"Kesä on vuoden lämpimin aika.\" (여름은 일 년 중 가장 따뜻한 때이다.) 흔한 실수: 'nopeinen juoksija'. 올바른 문장은 \"Hän on luokan nopein juoksija.\" (그는 반에서 가장 빠른 달리기 선수이다.) 팁: kaikkein은 강조를 더합니다: kaikkein paras kahvila."
+ },
+ "possessive-suffix-intro": {
+  "t": "kirjani, kirjasi – 소유 접미사",
+  "x": "소유 접미사는 누가 소유하는지 나타냅니다. 명사 어간에 붙입니다: -ni(나의), -si(너의), -mme(우리의), -nne(너희의), -nsa(그의, 그녀의, 그들의). 신중한 말투에서는 minun, sinun, hänen 등과 함께 쓰이는 경우가 많습니다. 예문: \"Missä on sinun puhelimesi?\" (네 휴대폰은 어디 있니?) \"Heidän talonsa on vanha.\" (그들의 집은 낡았다.) 흔한 실수: 'Meidän kotini on pieni.' 접미사가 소유자와 맞아야 합니다: \"Meidän kotimme on pieni.\" (우리 집은 작다.) 팁: sinun 뒤의 접미사는 항상 -si입니다."
+ },
+ "postposition-place-genitive": {
+  "t": "pöydän alla – 속격을 취하는 장소 후치사",
+  "x": "핀란드어는 전치사 대신 명사 뒤에 오는 후치사를 자주 씁니다. 명사를 속격으로 두고 alla(아래), päällä(위), edessä(앞), takana(뒤), vieressä(옆), sisällä(안), välissä(사이)를 붙입니다. 예문: \"Kauppa on koulun vieressä.\" (가게는 학교 옆에 있다.) \"Puhelin on laukun sisällä.\" (휴대폰은 가방 안에 있다.) 흔한 실수: 명사를 어미 없이 두는 것, 예를 들어 'Auto on talo edessä.' 올바른 문장은 \"Auto on talon edessä.\" (차는 집 앞에 있다.) 팁: 속격은 -n으로 끝납니다."
+ },
+ "postposition-three-way": {
+  "t": "alla, alle, alta – 정지, 향함, 출발",
+  "x": "많은 후치사에는 '어디에?', '어디로?', '어디에서?'라는 물음에 따라 세 가지 형태가 있습니다. 속격 명사 뒤에서 alla, päällä(어디에), alle, päälle(어디로), alta, päältä(어디에서)를 씁니다. 예문: \"Lapset istuvat puun alla.\" (아이들이 나무 아래에 앉아 있다.) \"Kissa tuli sängyn alta.\" (고양이가 침대 밑에서 나왔다.) 흔한 실수: 'Pallo meni sohvan alla.' 움직임에는 '~로' 형태가 필요합니다: \"Pallo meni sohvan alle.\" (공이 소파 밑으로 들어갔다.) 팁: 움직임이 있는지 물어 보세요."
+ },
+ "conditional-polite-request": {
+  "t": "haluaisin, voisitko – 공손한 요청",
+  "x": "조건법은 요청을 부드럽고 공손하게 만듭니다. 동사 어간에 -isi-와 인칭 어미를 붙입니다: haluaisin, voisin, saisin. 의문문에서는 -ko/-kö를 더합니다: voisitko, saisinko. 뒤따르는 동사는 기본 부정사로 둡니다. 예문: \"Voisitko sulkea ikkunan?\" (창문 좀 닫아 줄래요?) \"Saisinko laskun?\" (계산서 좀 받을 수 있을까요?) 흔한 실수: 'Haluisin kupin kahvia.' 올바른 문장은 \"Haluaisin kupin kahvia.\" (커피 한 잔 주세요.) 팁: saisinko는 카페나 가게에서 주문할 때 아주 유용한 공손한 표현입니다."
+ },
+ "conditional-jos": {
+  "t": "jos olisi, ostaisin – jos + 조건법",
+  "x": "비현실적이거나 가능성이 낮은 상황에서 핀란드어는 문장의 두 부분 모두에 조건법을 씁니다: jos + 조건법, 조건법. 조건법은 -isi-로 만듭니다: olisi, sataisi, ostaisin. 두 절은 쉼표로 나눕니다. 예문: \"Jos sataisi, jäisimme kotiin.\" (비가 온다면 우리는 집에 있을 것이다.) \"Jos osaisin soittaa, ostaisin kitaran.\" (연주할 줄 안다면 기타를 살 텐데.) 흔한 실수: 'Jos minulla on rahaa, ostaisin auton.' 올바른 문장은 \"Jos minulla olisi rahaa, ostaisin auton.\" (돈이 있다면 차를 살 텐데.)"
+ },
+ "modal-voida-osata": {
+  "t": "voida, osata – can + 부정사",
+  "x": "'~할 수 있다'를 나타내는 동사가 둘 있습니다. voida는 가능성이나 허락을, osata는 배워서 익힌 능력을 뜻합니다. 둘 다 -a/-ä(또는 -da, -la, -ra, -ta)로 끝나는 제1부정사가 뒤따릅니다: osata puhua, voida tulla. 첫 번째 동사만 인칭 어미를 받습니다. 예문: \"Voimme tavata torstaina.\" (우리는 목요일에 만날 수 있다.) \"Hän osaa soittaa kitaraa.\" (그는 기타를 칠 줄 안다.) 흔한 실수: 'Osaan puhun suomea.' 두 번째 동사는 부정사로 남습니다: \"Osaan puhua suomea.\" (나는 핀란드어를 할 줄 안다.) 팁: '~하는 법을 안다'는 osata를 고르세요."
+ },
+ "modal-taytyy-pitaa": {
+  "t": "minun täytyy, minun pitää – ~해야 한다",
+  "x": "'~해야 한다'를 말할 때 핀란드어는 täytyy나 pitää를 쓰며 항상 3인칭 단수입니다. 사람은 속격으로 씁니다: minun, sinun, hänen, meidän, teidän, heidän. 그 뒤에 제1부정사가 옵니다. 예문: \"Sinun pitää odottaa vähän.\" (너는 조금 기다려야 한다.) \"Meidän täytyy ostaa leipää.\" (우리는 빵을 사야 한다.) 흔한 실수: 주격을 쓰는 것, 예를 들어 'Minä täytyy mennä kotiin.' 올바른 문장은 \"Minun täytyy mennä kotiin.\" (나는 집에 가야 한다.) 팁: täytyy나 pitää는 활용하지 않고 속격만 바뀝니다."
+ },
+ "modal-ei-tarvitse": {
+  "t": "ei tarvitse – ~할 필요 없다",
+  "x": "무언가가 필요하지 않다고 말하려면 ei tarvitse 뒤에 제1부정사를 씁니다. 사람은 속격이며, tarvitse는 인칭이나 수에 따라 변하지 않습니다. 예문: \"Minun ei tarvitse maksaa mitään.\" (나는 아무것도 낼 필요가 없다.) \"Meidän ei tarvitse kiirehtiä.\" (우리는 서두를 필요가 없다.) 흔한 실수: 'Sinä ei tarvitse tulla.' 주어에는 속격이 필요합니다: \"Sinun ei tarvitse tulla.\" (너는 올 필요 없다.) 팁: 'ei tarvitsee'라고 쓰지 마세요. \"Teidän ei tarvitse odottaa.\" (여러분은 기다릴 필요가 없다.)"
+ },
+ "modal-haluta-aikoa": {
+  "t": "haluta, aikoa, yrittää – 원함과 계획",
+  "x": "haluta, aikoa, yrittää, toivoa 같은 원함과 계획의 동사 뒤에는 제1부정사 형태의 두 번째 동사가 옵니다. 첫 번째 동사는 주어와 일치하고 부정사는 변하지 않습니다. 예문: \"Haluamme asua kaupungissa.\" (우리는 도시에서 살고 싶다.) \"Yritän nukkua aikaisin.\" (나는 일찍 자려고 노력한다.) 흔한 실수: 'Haluan opin suomea.' 두 동사를 모두 활용하면 안 됩니다. 올바른 문장은 \"Haluan oppia suomea.\" (나는 핀란드어를 배우고 싶다.) 팁: 부정사는 짧은 어간 뒤에 -a/-ä로 끝납니다. oppia, tulla처럼요."
+ },
+ "government-elative-pitaa": {
+  "t": "pitää + 출격 – -sta/-stä를 취하는 동사",
+  "x": "일부 동사는 출격(-sta/-stä, '~에서'라는 뜻) 목적어가 필요합니다. pitää(좋아하다), haaveilla(꿈꾸다), puhua(~에 대해 말하다)가 그 예입니다: pidän kahvista, puhumme työstä. 평범한 목적어 형태를 쓰면 안 됩니다. 예문: \"Lapset pitävät jäätelöstä.\" (아이들은 아이스크림을 좋아한다.) \"Puhuimme eilen koulusta.\" (우리는 어제 학교에 대해 이야기했다.) 흔한 실수: 'Pidän musiikki.' 올바른 문장은 \"Pidän musiikista.\" (나는 음악을 좋아한다.) 팁: 부분격 목적어를 가진 pitää는 '좋아하다'가 아니라 '붙잡다'를 뜻합니다."
+ },
+ "government-partitive-verbs": {
+  "t": "odottaa, auttaa + 부분격",
+  "x": "odottaa(기다리다), auttaa(돕다), rakastaa(사랑하다), kiittää(감사하다) 같은 동사는 -a/-ä 또는 -ta/-tä로 끝나는 부분격 목적어를 취합니다. 행동이 완료되어도 목적어는 부분격으로 남습니다: odotan bussia, autan sinua. 예문: \"Odotamme ystäviä asemalla.\" (우리는 역에서 친구들을 기다린다.) \"Kiitän sinua avusta.\" (도와줘서 고맙다.) 흔한 실수: 'Autan isä keittiössä.' 올바른 문장은 \"Autan isää keittiössä.\" (나는 부엌에서 아버지를 돕는다.) 팁: 이 동사들은 bussia처럼 부분격 목적어와 함께 외우세요."
+ },
+ "government-allative-ablative": {
+  "t": "lle / lta – 주기와 묻기",
+  "x": "주는 동사는 받는 사람에 향격 -lle를 씁니다: antaa, ostaa, kertoa, 예를 들어 annan sinulle. 묻거나 받는 동사는 출처에 탈격 -lta/-ltä를 씁니다: kysyä, pyytää, saada. 예문: \"Ostin kukkia äidille.\" (나는 어머니께 드릴 꽃을 샀다.) \"Pyysin apua naapurilta.\" (나는 이웃에게 도움을 청했다.) 흔한 실수: 'Kysyin opettaja neuvoa.' 올바른 문장은 \"Kysyin opettajalta neuvoa.\" (나는 선생님께 조언을 구했다.) 어미를 빼는 실수도 있습니다, 예를 들어 'Annan kukat siskoni'. 올바른 문장은 \"Annan kukat siskolleni.\" (나는 여동생에게 꽃을 준다.)"
+ },
+ "government-illative-verbs": {
+  "t": "tutustua, luottaa + 입격",
+  "x": "일부 동사는 '~안으로'를 뜻하며 -Vn, -hVn, -seen으로 끝나는 입격이 필요합니다. tutustua(알게 되다), luottaa(신뢰하다), uskoa(믿다), ihastua(반하다)가 그 예입니다: luotan sinuun, tutustun kaupunkiin. 예문: \"Uskon sinuun.\" (나는 너를 믿는다.) \"Olen ihastunut tähän kaupunkiin.\" (나는 이 도시에 반했다.) 흔한 실수: 'Luotan sinua.' 올바른 문장은 \"Luotan sinuun.\" (나는 너를 신뢰한다.) 또 다른 실수: 'Tutustuin uusi naapuri'. 올바른 문장은 \"Tutustuin uuteen naapuriin.\" (나는 새 이웃과 알게 되었다.) 팁: 형용사도 입격 어미를 받습니다."
+ },
+ "passive-present": {
+  "t": "puhutaan – 현재 수동",
+  "x": "수동은 누구인지 밝히지 않고 일반적으로 사람들이 무언가를 한다고 말합니다. 수동 어간에 -taan/-tään을 붙입니다: puhua, puhutaan; ostaa, ostetaan; syödä, syödään; mennä, mennään. 부정은 ei + 어미 없는 수동 어간입니다: ei puhuta. 예문: \"Kaupassa myydään tuoretta leipää.\" (가게에서 신선한 빵을 판다.) \"Suomessa juodaan paljon kahvia.\" (핀란드에서는 커피를 많이 마신다.) 흔한 실수: 'Suomessa puhuu suomea.' 올바른 문장은 \"Suomessa puhutaan suomea.\" (핀란드에서는 핀란드어를 쓴다.) 팁: 목적어는 부분격이나 기본형으로 남습니다."
+ },
+ "passive-past": {
+  "t": "puhuttiin – 과거 수동",
+  "x": "과거 수동은 특정한 사람 없이 일반적으로 무엇이 행해졌는지 말합니다. 수동 어간에 -ttiin 또는 -tiin을 붙입니다: puhuttiin, ostettiin, syötiin, mentiin, tultiin. 부정은 ei + -ttu/-tty로 끝나는 형태입니다. 예를 들어 ei puhuttu. 예문: \"Talo rakennettiin kolme vuotta sitten.\" (그 집은 삼 년 전에 지어졌다.) \"Kokouksessa puhuttiin uudesta koulusta.\" (회의에서 새 학교에 대해 논의했다.) 흔한 실수: 'Illalla syöttiin kalaa.' 올바른 문장은 \"Illalla syötiin kalaa.\" (저녁에 생선을 먹었다.)"
+ },
+ "time-day-and-season": {
+  "t": "illalla, kesällä – 하루의 때와 계절",
+  "x": "하루의 때나 계절에 무언가 일어난다고 말할 때 핀란드어는 접격 어미 -lla/-llä를 씁니다: aamulla(아침에), illalla, yöllä, keväällä, kesällä, syksyllä, talvella. 전치사는 필요 없습니다. 예문: \"Illalla luen kirjaa.\" (저녁에 나는 책을 읽는다.) \"Keväällä lumi sulaa.\" (봄에는 눈이 녹는다.) 흔한 실수: 'Talvi sataa lunta.' 올바른 문장은 \"Talvella sataa lunta.\" (겨울에는 눈이 내린다.) 또 다른 실수: 'aamussa'. 올바른 문장은 \"Herään aamulla kello kuusi.\" (나는 아침 여섯 시에 일어난다.) 팁: päivällä는 낮에라는 뜻입니다."
+ },
+ "time-ago-and-in": {
+  "t": "sitten, kuluttua, päästä – ~전과 ~후",
+  "x": "어떤 일이 얼마 전에 일어났는지 말하려면 시간을 부분격으로 쓰고 그 뒤에 sitten을 붙입니다: kaksi vuotta sitten. 어떤 일이 일어날 때까지의 시간을 말하려면 속격과 kuluttua 또는 päästä를 씁니다: tunnin kuluttua. 예문: \"Näemme viikon päästä.\" (우리는 일주일 뒤에 만난다.) \"Kolme päivää sitten satoi lunta.\" (사흘 전에 눈이 왔다.) 흔한 실수: 'Muutin Suomeen sitten kolme vuotta.' 올바른 문장은 \"Muutin Suomeen kolme vuotta sitten.\" (나는 삼 년 전에 핀란드로 이사했다.) 팁: sitten은 kuluttua처럼 시간어 뒤에 옵니다."
+ },
+ "conjunction-etta": {
+  "t": "että – that절",
+  "x": "접속사 että는 주절을 누군가 생각하거나 말하거나 바라는 내용을 담은 절과 이어 줍니다. että 앞에는 항상 쉼표가 오며, 그 뒤의 절은 정상 어순을 유지합니다. 예문: \"Hän kertoi, että muuttaa Ouluun.\" (그는 오울루로 이사한다고 말했다.) \"Toivon, että sää on huomenna kaunis.\" (나는 내일 날씨가 좋기를 바란다.) 흔한 실수: että를 빼는 것, 예를 들어 'Luulen hän tulee myöhään.' 올바른 문장은 \"Luulen, että hän tulee myöhään.\" (나는 그가 늦게 올 거라고 생각한다.) 팁: 영어와 달리 핀란드어는 että를 생략하지 않습니다."
+ },
+ "conjunction-koska-vaikka-mutta": {
+  "t": "koska, vaikka, mutta – 왜냐하면, 비록, 그러나",
+  "x": "Koska는 '왜냐하면', vaikka는 '비록 ~지만', mutta는 '그러나'를 뜻합니다. 모두 두 절을 잇고 앞에 쉼표를 씁니다(vaikka는 뒤따르는 주절 앞에 쉼표). 두 번째 절에서 동사는 제자리에 둡니다. 예문: \"Olen väsynyt, mutta lähden silti ulos.\" (나는 피곤하지만 그래도 밖에 나간다.) \"Vaikka olen väsynyt, menen kuntosalille.\" (피곤하지만 나는 헬스장에 간다.) 흔한 실수: 'Jään kotiin, koska väsynyt olen.' 올바른 문장은 \"Jään kotiin, koska olen väsynyt.\" (나는 피곤해서 집에 있는다.) 팁: vaikka 뒤에는 mutta를 쓰지 마세요."
+ },
+ "conjunction-kun-ennen-kuin": {
+  "t": "kun, ennen kuin – 시간절",
+  "x": "Kun은 '~할 때', ennen kuin은 '~하기 전에', sen jälkeen kun은 '~한 뒤에'를 뜻합니다. 두 절은 쉼표로 나누며 시제는 보통 일치합니다: kun tulin, söin. 예문: \"Kun sataa, otan sateenvarjon.\" (비가 오면 나는 우산을 챙긴다.) \"Soitan sinulle, kun tulen kotiin.\" (집에 도착하면 전화할게.) 흔한 실수: 'ennen kun'. 올바른 단어는 kuin입니다: \"Riisu kengät, ennen kuin tulet sisään.\" (들어오기 전에 신발을 벗어라.) 시제 불일치도 흔한 실수입니다, 예를 들어 'Kun tulen kotiin, söin'. 올바른 문장은 \"Kun tulin kotiin, söin illallista.\""
+ },
+ "reflexive-utua": {
+  "t": "pukeutua, peseytyä – 재귀 동사",
+  "x": "-utua/-ytyä로 끝나는 동사는 자기 자신에게 하는 행동을 나타냅니다. 동사 어간에서 만듭니다: pukea, pukeutua(pukeudun); pestä, peseytyä(peseydyn); valmistaa, valmistautua. 약형에서 t는 d가 됩니다. 예를 들어 pukeudun. 예문: \"Lapsi pukeutuu itse.\" (아이가 스스로 옷을 입는다.) \"Valmistaudumme matkaan huolellisesti.\" (우리는 여행을 꼼꼼히 준비한다.) 흔한 실수: 'Pukeutan nopeasti.' 올바른 문장은 \"Pukeudun nopeasti ennen töitä.\" (나는 일하기 전에 빨리 옷을 입는다.) 또 다른 실수: 'peseydy'. 올바른 문장은 \"Hän peseytyy joka aamu.\""
+ },
+ "question-words-case": {
+  "t": "kenelle, mistä, millä – 격 변화하는 의문사",
+  "x": "의문사는 명사처럼 격 변화를 합니다. kuka는 kenen(누구의), kenelle(누구에게), keneltä(누구에게서)가 되고, mikä는 mistä, mihin, missä, millä가 됩니다. 문장이 요구하는 격을 쓰세요. 예문: \"Kenelle soitit eilen?\" (어제 누구에게 전화했니?) \"Mihin aikaan juna lähtee?\" (기차는 몇 시에 떠나나요?) 흔한 실수: 'Kenelle kanssa puhuit?' kanssa에는 속격이 필요합니다: \"Kenen kanssa puhuit?\" (누구와 이야기했니?) 또 다른 실수: 'Mikä kaupungista'. 올바른 문장은 \"Mistä kaupungista sinä tulet?\" (너는 어느 도시에서 왔니?)"
+ },
+ "question-kuinka-monta-paljon": {
+  "t": "kuinka monta, kuinka paljon – 몇 개와 얼마나",
+  "x": "셀 수 있는 것에는 kuinka monta, 양에는 kuinka paljon을 씁니다. 둘 다 뒤에 부분격이 옵니다. 셀 수 있는 것은 단수를 씁니다: kuinka monta tuntia. paljon(많이)과 vähän(조금)도 같은 방식입니다. 예문: \"Kuinka monta lasta sinulla on?\" (아이가 몇 명 있나요?) \"Juon vähän kahvia ja paljon vettä.\" (나는 커피는 조금, 물은 많이 마신다.) 흔한 실수: 'Kuinka monta tunti opiskelet?' 올바른 문장은 \"Kuinka monta tuntia opiskelet?\" (몇 시간 공부하니?) 팁: \"Kuinka paljon rahaa sinulla on?\"도 있습니다."
+ },
+ "conditional-hypothetical-jos": {
+  "t": "jos + -isi- – 가정법 조건문",
+  "x": "비현실적이거나 가능성이 낮은 상황을 말합니다. 두 절 모두 조건법을 씁니다. 동사 어간에 -isi-와 인칭 어미를 붙입니다(asua → asuisin, olla → olisi). 예: \"Jos asuisin meren lähellä, uisin joka aamu.\" (바다 가까이에 산다면 매일 아침 수영할 텐데.) \"Matkustaisimme Italiaan, jos meillä olisi rahaa.\" (돈이 있다면 이탈리아로 여행 갈 텐데.) 흔한 실수: Jos minulla olisi rahaa, ostan auton. 올바른 문장: \"Jos minulla olisi rahaa, ostaisin auton.\" 팁: 두 절 모두에 -isi-를 쓰세요."
+ },
+ "conditional-perfect-unreal-past": {
+  "t": "olisi + 분사 – 완료 조건법",
+  "x": "일어날 수 있었지만 일어나지 않은 일을 나타냅니다. olla의 조건법(olisin, olisit, olisi, olisimme, olisitte, olisivat)에 과거분사 -nut/-nyt(복수 -neet)를 붙입니다. jos 절도 같은 형태를 씁니다. 예: \"Olisimme voittaneet pelin, jos olisimme harjoitelleet enemmän.\" (더 연습했더라면 경기를 이겼을 텐데.) 흔한 실수: Jos tiesin asiasta, olisin tullut aikaisemmin. 올바른 문장: \"Jos olisin tiennyt asiasta, olisin tullut aikaisemmin.\" 팁: 두 절 모두 olisi + 분사가 필요합니다."
+ },
+ "pluperfect-oli-participle": {
+  "t": "oli + -nut – 대과거 (했었다)",
+  "x": "대과거는 과거의 어느 시점보다 앞서 끝난 행동을 나타냅니다. 형태는 olla의 과거형(olin, olit, oli, olimme, olitte, olivat)에 과거분사 -nut/-nyt(복수 -neet)를 붙입니다. 부정: en ollut + 분사. 예: \"Olimme jo syöneet, kun vieraat saapuivat.\" (손님들이 도착했을 때 우리는 이미 먹은 뒤였다.) \"Hän ei ollut koskaan nähnyt merta.\" (그는 바다를 본 적이 한 번도 없었다.) 흔한 실수: Emme oli tavanneet. 올바른 문장: \"Emme olleet tavanneet aiemmin.\" 팁: 복수 부정에서는 ollut가 olleet이 됩니다."
+ },
+ "passive-past-tense": {
+  "t": "-ttiin – 과거 수동 (rakennettiin)",
+  "x": "수동은 행위자를 밝히지 않고 무엇이 행해졌는지 말합니다. 과거 수동은 수동 어간에 -tiin/-ttiin을 붙이며, 어간에 강자음이 나타나는 경우가 많습니다(sulkea → suljettiin). 부정: ei + -tu/-ttu. 예: \"Kirje lähetettiin eilen.\" (편지는 어제 발송되었다.) \"Silta rakennettiin kaksi vuotta sitten.\" (다리는 2년 전에 지어졌다.) 흔한 실수: Ovi suljetiin illalla. 올바른 문장: \"Ovi suljettiin illalla.\" 팁: -ttiin(과거)과 -taan/-tään(현재)을 혼동하지 마세요. rakennetaan은 현재입니다."
+ },
+ "passive-perfect-on-tehty": {
+  "t": "on tehty – 수동 완료",
+  "x": "행위자 없이 무엇이 이루어졌는지(또는 이루어져 있었는지)를 전합니다. 형태는 on(현재) 또는 oli(과거)에 수동 분사 -tu/-ty/-ttu/-tty를 붙이며, 목적어가 복수여도 동사는 단수로 둡니다. 부정: ei ole/ei ollut + 분사. 예: \"Ikkuna on avattu.\" (창문이 열려 있다.) \"Kaikki tehtävät on jo tehty.\" (모든 과제가 이미 완료되었다.) 흔한 실수: Tehtävää ei ole tehnyt. 올바른 문장: \"Tehtävää ei ole tehty.\" 팁: 수동 완료에는 ovat이 아니라 항상 on을 쓰세요. tehnyt는 능동형입니다."
+ },
+ "adjective-infinitive-impersonal": {
+  "t": "On vaikea nukkua – 형용사 + 부정사",
+  "x": "무언가를 하는 것이 쉽다, 어렵다, 중요하다 등을 말합니다. 구조는 (속격 인물) + on + 형용사 + 기본 부정사입니다. 인물이 없으면 형용사는 흔히 부분격이 됩니다: on tärkeää oppia. 예: \"Meidän on helppo löytää tie.\" (우리가 길을 찾기는 쉽다.) \"On hauskaa matkustaa ystävien kanssa.\" (친구들과 여행하는 것은 즐겁다.) 흔한 실수: Minä on vaikea nukkua. 올바른 문장: \"Minun on vaikea nukkua kuumalla säällä.\" 팁: 인물은 주격(minä)이 아니라 속격(minun)입니다."
+ },
+ "infinitive-essa-while": {
+  "t": "-essa/-essä – ~하는 동안",
+  "x": "'~하는 동안'을 뜻하며 동시에 일어나는 두 행동을 잇습니다. 부정사 어간에 -e-와 -ssa/-ssä를 붙이고, 주절과 주어가 같으면 소유 접미사를 붙입니다: kävellä → kävellessäni. 예: \"Kävellessäni kotiin kuuntelin musiikkia.\" (집에 걸어가는 동안 음악을 들었다.) \"Odottaessamme bussia keskustelimme koulusta.\" (버스를 기다리는 동안 학교에 대해 이야기했다.) 흔한 실수: Syödessä hän luki lehteä. 올바른 문장: \"Syödessään hän luki lehteä.\" 팁: 접미사와 -essä의 ä를 잊지 마세요."
+ },
+ "infinitive-instructive-en": {
+  "t": "-en – 방식 (도구격)",
+  "x": "행동이 이루어지는 방식을 나타내며 영어의 'laughing', 'running'과 비슷합니다. 동사 어간에 -en을 붙이며, 어간 끝 모음은 복수 어간처럼 유지되거나 바뀝니다(nauraa → nauraen, itkeä → itkien, juosta → juosten). 예: \"Hän tuli kotiin juosten.\" (그는 달려서 집에 왔다.) \"Lapset istuivat hiljaa odottaen opettajaa.\" (아이들은 선생님을 기다리며 조용히 앉아 있었다.) 흔한 실수: Tyttö tuli sisään nauren. 올바른 문장: \"Tyttö tuli sisään nauraen.\" 팁: 굳어진 형태로 외우세요."
+ },
+ "ma-infinitive-massa-masta": {
+  "t": "-massa/-masta – ~하는 중",
+  "x": "-ssa/-sta로 끝나는 MA 부정사는 어떤 활동의 어느 단계에 있는지 나타냅니다. MA 어간에 -ssa/-ssä를 붙이면 ~하는 중(내격), -sta/-stä를 붙이면 ~하고 오는 길(출격)입니다. 예: \"Lapset ovat leikkimässä pihalla.\" (아이들은 마당에서 놀고 있다.) \"Palasimme juuri syömästä lounasta.\" (우리는 방금 점심을 먹고 돌아왔다.) 흔한 실수: Isä on keittää kahvia. 올바른 문장: \"Isä on keittämässä kahvia.\" 팁: 지금 일어나고 있는 일에는 olla + -massa를 쓰세요."
+ },
+ "ma-infinitive-maan-malla-matta": {
+  "t": "-maan, -malla, -matta – MA 부정사",
+  "x": "MA 부정사의 세 형태는 목적, 수단, 부재를 나타냅니다. -maan/-mään은 ~하러 가다, -malla/-mällä는 '~함으로써', -matta/-mättä는 '~하지 않고'입니다. 예: \"Opin suomea katsomalla elokuvia.\" (영화를 보면서 핀란드어를 배운다.) \"Hän vastasi kysymykseen miettimättä kauan.\" (그는 오래 생각하지 않고 질문에 대답했다.) 흔한 실수: Menen uimassa. 올바른 문장: \"Menen uimaan.\" 팁: -matta 자체가 부정의 뜻이라 Hän lähti sanomatta mitään에는 ei가 없습니다."
+ },
+ "minen-verbal-noun": {
+  "t": "-minen – 동명사",
+  "x": "동사를 명사로 만들며 영어의 '-ing'와 비슷합니다: uida → uiminen(수영). MA 어간에 -minen을 붙이고, 격어미 앞에서는 -mis-가 됩니다: lukeminen → lukemisesta. 예: \"Pidän matkustamisesta.\" (나는 여행하는 것을 좋아한다.) \"Laulaminen auttaa minua rentoutumaan.\" (노래하면 긴장이 풀린다.) 흔한 실수: Pidän lukeminen. 올바른 문장: \"Pidän lukemisesta.\" (pitää는 출격을 취하므로 -minen이 -misesta가 됩니다.) 팁: uida의 어간은 uim-이므로 명사는 uidaminen이 아니라 uiminen입니다."
+ },
+ "participle-va-active-present": {
+  "t": "-va/-vä – 현재분사",
+  "x": "'~하고 있는' 형용사처럼 쓰입니다. 3인칭 복수형에서 -t를 떼면 -va/-vä가 됩니다: kävelevät → kävelevä. 꾸미는 명사와 격과 수가 일치합니다. 예: \"Ikkunan vieressä istuva nainen lukee lehteä.\" (창가에 앉아 있는 여자가 신문을 읽고 있다.) \"Pihalla leikkivät lapset ovat naapurin lapsia.\" (마당에서 노는 아이들은 이웃집 아이들이다.) 흔한 실수: nukkuvä lapsi. 올바른 문장: \"Tuolla nukkuva lapsi on pieni.\" 팁: -va인지 -vä인지는 모음조화가 정합니다."
+ },
+ "participle-nut-active-past": {
+  "t": "-nut/-nyt – 과거분사",
+  "x": "무언가를 한 사람을 형용사처럼 묘사합니다. 단수: 어간 + -nut/-nyt, 복수: -neet(jäädä → jäänyt, jääneet). 명사와 수가 일치합니다. 예: \"Kauan odottanut yleisö taputti.\" (오래 기다린 관객들이 박수를 쳤다.) \"Juuri herännyt vauva alkoi itkeä.\" (막 깨어난 아기가 울기 시작했다.) 흔한 실수: Kotiin jääneet lapsi on sairas. 올바른 문장: \"Kotiin jäänyt lapsi on sairas.\" 팁: saapua는 saapunnut가 아니라 saapunut가 됩니다."
+ },
+ "participle-tu-passive-past": {
+  "t": "-tu/-ty – 수동 과거분사",
+  "x": "'쓰인', '삶아진'처럼 어떤 일을 당한 사물을 나타냅니다. 수동 어간에 -tu/-ty(또는 -ttu/-tty)를 붙입니다: kirjoittaa → kirjoitettu. 명사와 일치하므로 복수는 -tut/-tyt입니다. 예: \"Kirjoitettu kirje oli pöydällä.\" (쓰여진 편지가 탁자 위에 있었다.) \"Suomessa tehtyjä tuotteita myydään kaikkialla.\" (핀란드에서 만든 제품은 어디서나 팔린다.) 흔한 실수: Keitetty kalat ovat hyviä. 올바른 문장: \"Keitetyt kalat ovat hyviä.\" 팁: avata는 avatu가 아니라 avattu가 됩니다."
+ },
+ "participle-agent-ma": {
+  "t": "-ma/-mä – 행위자 분사",
+  "x": "행동을 한 사람을 나타냅니다. 속격(또는 소유 접미사) + MA 분사 + 명사 순서입니다. MA 어간에 -ma/-mä를 붙여, äidin leipoma kakku는 어머니가 구운 케이크라는 뜻입니다. 예: \"Veljeni maalaama kuva roikkuu seinällä.\" (내 형이 그린 그림이 벽에 걸려 있다.) \"Ystävän ostama lippu maksoi kaksikymmentä euroa.\" (친구가 산 표는 20유로였다.) 흔한 실수: Äiti leipoma kakku. 올바른 문장: \"Äidin leipoma kakku oli todella hyvä.\" 팁: 행위자는 속격이며 자음 중복은 그대로 유지됩니다: kirjoittama."
+ },
+ "kun-clause-when": {
+  "t": "kun – ~할 때",
+  "x": "Kun은 '~할 때'를 뜻하며 시간절을 이끕니다. 동사는 주어에 일치하고 두 절 사이에 쉼표를 둡니다. 의미에 따라 어떤 시제든 쓸 수 있습니다. 예: \"Kun sataa, otan sateenvarjon mukaan.\" (비가 오면 우산을 가져간다.) \"Kun hän soitti, olimme jo lähteneet.\" (그녀가 전화했을 때 우리는 이미 떠난 뒤였다.) 흔한 실수: Kun oli lapsi, asuin maalla. 올바른 문장: \"Kun olin lapsi, asuin maalla.\" 팁: 두 절의 인칭과 시제를 맞추세요."
+ },
+ "jos-real-condition": {
+  "t": "jos – 실현 가능한 조건",
+  "x": "Jos는 충분히 사실일 수 있는 일에 대한 '만약'입니다. jos 절과 주절에 현재 시제를 쓰거나 주절에 명령형을 씁니다. 부정에는 일반적인 부정 동사를 씁니다: et tule. 예: \"Jos sataa huomenna, jäämme kotiin.\" (내일 비가 오면 우리는 집에 있을 것이다.) \"Jos haluat, voit ottaa lisää kahvia.\" (원하면 커피를 더 드셔도 됩니다.) 흔한 실수: Jos sataa, en mennä ulos. 올바른 문장: \"Jos sataa, en mene ulos.\" 팁: en 뒤에는 부정사가 아니라 어간만 쓰세요."
+ },
+ "vaikka-concession": {
+  "t": "vaikka – 비록 ~이지만",
+  "x": "Vaikka는 '비록 ~이지만', '~임에도'를 뜻하며 대조를 나타냅니다. vaikka 절에는 일반 정동사가 오고, 주절에는 별도의 '그러나'가 필요 없습니다. 예: \"Vaikka hän on sairas, hän menee töihin.\" (그는 아픈데도 출근한다.) \"Vaikka sataa kovaa, lapset leikkivät ulkona.\" (비가 세게 오는데도 아이들은 밖에서 논다.) 흔한 실수: Vaikka olin väsynyt, mutta työskentelin. 올바른 문장: \"Vaikka olin väsynyt, työskentelin.\" 팁: vaikka 절 뒤에는 mutta를 쓰지 마세요."
+ },
+ "ennen-kuin-before": {
+  "t": "ennen kuin – ~하기 전에",
+  "x": "Ennen kuin은 '~하기 전에'를 뜻하며 두 사건을 잇습니다. 영어에서는 부정처럼 들릴 때가 있어도 kuin 뒤의 동사는 긍정입니다. 예: \"Tarkista osoite, ennen kuin lähetät viestin.\" (메시지를 보내기 전에 주소를 확인하세요.) \"Ennen kuin menin nukkumaan, luin vähän.\" (자러 가기 전에 조금 읽었다.) 흔한 실수: Älä lähde, ennen kuin et ole syönyt. 올바른 문장: \"Älä lähde, ennen kuin olet syönyt.\" 팁: kuin은 n으로 쓰세요. kun은 '~할 때'입니다."
+ },
+ "indirect-statement-etta": {
+  "t": "että – 간접 서술",
+  "x": "Että는 '~라고'를 뜻하며 말하거나 생각한 내용을 잇습니다. 절의 어순은 그대로입니다. 부정: ettei, etten, ettet, ettemme, ettette, etteivät + 동사 어간. 예: \"Opettaja kertoi, että koe on perjantaina.\" (선생님은 시험이 금요일이라고 말했다.) \"Sanoin, etten ymmärrä kysymystä.\" (나는 질문을 이해하지 못하겠다고 말했다.) 흔한 실수: Hän sanoi, jotta hän tulee. 올바른 문장: \"Hän sanoi, että hän tulee myöhemmin.\" 팁: jotta는 '~하도록'이라는 뜻입니다."
+ },
+ "indirect-question-ko": {
+  "t": "-ko/-kö – 간접 의문",
+  "x": "간접 의문문에는 että를 쓰지 않습니다. 예/아니오 질문은 동사에 -ko/-kö를 붙입니다: tuletko sinä. 의문사 질문은 의문사를 씁니다: missä hän asuu. 선택지에는 vai를 씁니다: menetkö vai et. 예: \"Kysyin, onko ravintola auki.\" (나는 식당이 열려 있는지 물었다.) \"En tiedä, missä hän asuu.\" (나는 그가 어디에 사는지 모른다.) 흔한 실수: Hän kysyi, että tuletko sinä juhliin. 올바른 문장: \"Hän kysyi, tuletko sinä juhliin.\" 팁: vai 뒤에는 동사 형태를 반복합니다: vai et."
+ },
+ "relative-joka-subject-object": {
+  "t": "joka/jonka – 관계절",
+  "x": "관계대명사는 절을 명사에 연결합니다. 주어에는 joka, 목적어에는 jonka, 부분격에는 jota를 쓰고, 복수는 jotka, joita입니다. 격이 아니라 수에 일치합니다. 예: \"Nainen, jonka tapasin eilen, on opettaja.\" (내가 어제 만난 여자는 선생님이다.) \"Ne kirjat, jotka ostin, ovat vanhoja.\" (내가 산 책들은 오래된 것이다.) 흔한 실수: Mies, kuka asuu vieressä, on lääkäri. 올바른 문장: \"Mies, joka asuu vieressä, on lääkäri.\" 팁: kuka는 의문문에만 씁니다."
+ },
+ "relative-joka-local-cases": {
+  "t": "jossa, jolta, jolle – 관계절의 장소격",
+  "x": "Joka는 명사처럼 어형변화하며 절 안에서 역할에 필요한 격을 취합니다: jossa(그 안에서), josta, johon, jolla, jolta, jolle, jonka kanssa. 예: \"Kaupunki, jossa synnyin, on pieni.\" (내가 태어난 도시는 작다.) \"Tyttö, jolta sain kirjan, on naapurini.\" (내게 책을 준 소녀는 내 이웃이다.) 흔한 실수: Talo, jonka asun, on vanha. 올바른 문장: \"Talo, jossa asun, on vanha.\" 팁: 동사가 어떤 격을 요구하는지 확인하세요. asua는 -ssa, kirjoittaa는 -lle를 씁니다."
+ },
+ "relative-mika-kaikki-se": {
+  "t": "mikä/mitä – kaikki, se 뒤의 관계사",
+  "x": "kaikki, se, jotain 뒤에서는 주어에 mikä, 목적어에 mitä를 씁니다. 앞 문장 전체를 가리킬 때도 mikä를 씁니다. 여기서는 joka를 쓰지 않습니다. 예: \"Se, mitä tarvitset, löytyy kaapista.\" (네가 필요한 것은 찬장에 있다.) \"Hän voitti, mikä yllätti kaikki.\" (그가 이겼고, 그것은 모두를 놀라게 했다.) 흔한 실수: Kaikki, jotka sanoit, oli totta. 올바른 문장: \"Kaikki, mitä sanoit, oli totta.\" 팁: kaikki 뒤의 동사는 단수입니다: olivat가 아니라 oli."
+ },
+ "possessive-suffixes-all-persons": {
+  "t": "-ni, -si, -nsa – 소유 접미사",
+  "x": "이 어미들은 누구의 것인지 나타냅니다. 명사에 -ni(나의), -si(너의), -nsa/-nsä 또는 -Vn(그/그녀의), -mme(우리의), -nne(너희의)를 붙이고, '그들의'는 heidän + -nsa를 씁니다. 예: \"Otitko avaimesi mukaan?\" (열쇠를 챙겼니?) \"Hän tapasi veljensä kaupungilla.\" (그는 시내에서 형제를 만났다.) 흔한 실수: Heidän talo on iso. 올바른 문장: \"Heidän talonsa on iso.\" 팁: 소유자가 주어일 때는 meidän avaimet 대신 avaimemme라고 씁니다."
+ },
+ "comparative-partitive-kuin": {
+  "t": "-mpi + 부분격/kuin – 비교급",
+  "x": "비교급은 형용사 어간에 -mpi를 붙입니다(suuri → suurempi). 비교 대상은 상대의 부분격이나 kuin과 같은 격으로 나타냅니다. 예: \"Helsinki on Tamperetta suurempi.\" (헬싱키는 탐페레보다 크다.) \"Tämä kirja on kiinnostavampi kuin tuo.\" (이 책이 저 책보다 흥미롭다.) 흔한 실수: Veljeni on minä pitempi. 올바른 문장: \"Veljeni on minua pitempi.\" 팁: kuin 뒤의 두 번째 대상은 첫 번째와 격이 같습니다: Tämä auto on nopeampi kuin tuo."
+ },
+ "equal-comparison-yhta-kuin": {
+  "t": "yhtä ... kuin – 동등 비교",
+  "x": "두 대상이 같다고 말할 때는 yhtä + 형용사 + kuin, sama + 명사 + kuin, 또는 yhtä paljon kuin을 씁니다. kuin 뒤는 비교 대상과 같은 격입니다. 예: \"Tämä huone on yhtä suuri kuin tuo.\" (이 방은 저 방만큼 크다.) \"Meillä on sama opettaja kuin teillä.\" (우리는 너희와 같은 선생님이다.) 흔한 실수: Hän on yhtä nopea kuin sinua. 올바른 문장: \"Hän on yhtä nopea kuin sinä.\" 팁: yhtä ... kuin 뒤에는 부분격을 쓰지 말고, kun이 아니라 kuin을 쓰세요."
+ },
+ "mita-sita-and-superlative": {
+  "t": "mitä ... sitä, -in – 최상급",
+  "x": "'~할수록 더 ~하다'는 mitä + 비교급, sitä + 비교급입니다. 최상급은 -in을 붙이며(nopea → nopein), kaikkein으로 더 강조합니다. 예: \"Mitä aikaisemmin lähdemme, sitä vähemmän on liikennettä.\" (일찍 출발할수록 차가 적다.) \"Tämä on kaupungin kaikkein vanhin kirkko.\" (이곳은 도시에서 가장 오래된 교회다.) 흔한 실수: Mitä enemmän harjoittelet, sitten paremmin puhut. 올바른 문장: \"Mitä enemmän harjoittelet, sitä paremmin puhut.\" 팁: kaikkein은 -mpi가 아니라 -in과 함께 씁니다."
+ },
+ "causative-verbs-ttaa": {
+  "t": "-ttaa/-ttää – 사동 동사",
+  "x": "사동 동사는 누군가가 다른 사람에게 무엇을 하게 하거나 느끼게 함, 또는 일을 맡겨 시킴을 나타냅니다. 동사 어간에 -ttaa/-ttää(또는 -uttaa/-yttää)를 붙입니다: nauraa → naurattaa. 영향을 받는 사람은 부분격입니다. \"Äiti nauratti meitä vitseillään.\" (엄마는 농담으로 우리를 웃게 했다.) \"Korjautin pyöräni huoltoliikkeessä.\" (자전거를 정비소에서 수리받았다.) 흔한 실수: 'Elokuva itketti minut'. 올바른 문장: \"Elokuva itketti minua.\" (영화를 보고 눈물이 났다.) 팁: teettää와 korjauttaa는 짝으로 외우세요."
+ },
+ "becoming-tulla-translative": {
+  "t": "tulla / muuttua – ~이 되다",
+  "x": "핀란드어는 tulla와 muuttua로 '되다'를 나타냅니다. tulla는 출발점이 출격(-sta/-stä)이고 결과는 주격입니다. muuttua는 결과가 변격 -ksi를 취합니다. \"Hänestä tulee hyvä kokki.\" (그는 훌륭한 요리사가 될 것이다.) \"Lumi muuttui vedeksi.\" (눈이 물로 변했다.) 흔한 실수: 'Vesi muuttui jää'는 어미가 빠졌습니다. 올바른 문장: \"Vesi muuttui jääksi.\" (물이 얼음으로 변했다.) 팁: tulla는 주격, muuttua는 -ksi와 함께 씁니다."
+ },
+ "translative-results-time-roles": {
+  "t": "-ksi – 변격: 결과, 기간, 역할",
+  "x": "변격 어미 -ksi는 결과, 앞으로의 기간, 역할을 나타냅니다. 어간에 -ksi를 붙이며, -nen형용사는 sininen → siniseksi처럼 바뀝니다. 시간 표현에서는 두 단어 모두 -ksi를 취합니다. \"Maalasin seinän siniseksi.\" (벽을 파랗게 칠했다.) \"Tulen kylään kolmeksi päiväksi.\" (사흘 동안 방문하러 갈게요.) 흔한 실수: 'kaksi viikoksi'. 올바른 문장: \"Hän jäi kotiin kahdeksi viikoksi.\" (그녀는 2주 동안 집에 있었다.) 팁: '무엇으로?' 또는 '얼마 동안?'을 물어 보세요."
+ },
+ "particle-kin-also": {
+  "t": "-kin – 또한, ~도",
+  "x": "불변화사 -kin은 '또한', '~도', '심지어'를 뜻합니다. 단어 끝에 바로 붙이고, 모음조화로 바뀌지 않으며 앞의 단어를 강조합니다. \"Maria ostaa kirjankin.\" (마리아는 책도 산다.) \"Sinäkin voisit tulla elokuviin.\" (너도 영화관에 올 수 있을 거야.) 흔한 실수: 'Minä kin tulen mukaan'처럼 띄어 쓰거나 긍정문에 -kaan을 쓴 'Hänkään tulee mukaan'. 올바른 문장: \"Minäkin tulen mukaan.\" (나도 같이 갈게.) 팁: -kin은 긍정문에 씁니다."
+ },
+ "particle-kaan-negative": {
+  "t": "-kaan/-kään – ~도 아니다",
+  "x": "부정문에서 -kaan/-kään은 '~도 (아니다)', '~조차 (않다)'를 뜻합니다. 단어에 붙이며 모음조화를 따릅니다: hän → hänkään, kuka → kukaan, mitä → mitään. \"Kukaan ei vastannut puhelimeen.\" (아무도 전화를 받지 않았다.) \"Emme ole käyneet Norjassakaan.\" (우리는 노르웨이에도 가 본 적이 없다.) 흔한 실수: 'Hänkin ei tiedä sitä'. 올바른 문장: \"Hänkään ei tiedä sitä.\" (그도 그것을 모른다.) 팁: 부정 동사가 없으면 -kaan도 없습니다."
+ },
+ "particle-han-reminder": {
+  "t": "-han/-hän – 부드러운 상기",
+  "x": "불변화사 -han/-hän은 이미 아는 일을 부드럽게 상기시키거나 질문을 완화합니다. 단어에 바로 붙이고 모음조화를 따릅니다: se → sehän, tiedät → tiedäthän. \"Tiedäthän, että kauppa on kiinni sunnuntaisin.\" (일요일에는 가게가 닫는다는 거 알지?) \"Tulethan huomenna kokoukseen?\" (내일 회의에 올 거지?) 흔한 실수: 'Se han on erinomainen idea'. 올바른 문장: \"Sehän on erinomainen idea!\" (그거 정말 훌륭한 생각이네!) 팁: 절대 띄어 쓰지 마세요."
+ },
+ "particle-pa-emphasis": {
+  "t": "-pa/-pä – 강조, 감탄",
+  "x": "불변화사 -pa/-pä는 감정을 더합니다. 감탄문에서는 놀라움을, 제안에서는 친근함을 나타냅니다. 단어에 붙이고 모음조화를 따릅니다: on → onpa, katso → katsopa, olet → oletpa. 보통 첫 단어에 붙습니다. \"Katsopa tätä kuvaa!\" (이 그림 좀 봐!) \"Oletpa sinä pitkä!\" (너 정말 키가 크구나!) 흔한 실수: 'Onpä kylmä sää tänään!'은 모음조화를 어겼습니다. 올바른 문장: \"Onpa kylmä sää tänään!\" (오늘 날씨 정말 춥네!) 팁: 어간 단어의 모음을 확인하세요."
+ },
+ "impersonal-feeling-verbs": {
+  "t": "Minua väsyttää – 감정 동사",
+  "x": "일부 동사는 사람에게 밀려오는 감정을 나타냅니다: väsyttää(피곤하다), pelottaa(무섭다), naurattaa(웃음이 나다). 사람은 부분격으로 쓰고 동사는 3인칭 단수로 둡니다. \"Lasta pelottaa pimeä.\" (아이는 어둠이 무섭다.) \"Häntä itkettää, kun hän kuuntelee tätä laulua.\" (그는 이 노래를 들으면 눈물이 난다.) 흔한 실수: 'Minä väsyttää' 또는 'Minun naurattaa'. 올바른 문장: \"Minua väsyttää tänä iltana.\" (오늘 저녁은 피곤하다.) 팁: '그것이 나를 피곤하게 한다'라고 생각하세요."
+ },
+ "zero-person-generic": {
+  "t": "무인칭 – 일반적인 진술",
+  "x": "'사람은', '누구나' 할 수 있는 일을 말할 때 핀란드어는 주어 없이 3인칭 단수를 씁니다. 조동사 뒤에는 기본 부정사가 오며 문장이 일반론처럼 들립니다. \"Täällä voi ostaa lippuja automaatista.\" (여기서는 자동판매기에서 표를 살 수 있다.) \"Metsässä kuulee linnun laulua.\" (숲에서는 새소리가 들린다.) 흔한 실수: 'Täällä ei voi uimaan'. 올바른 문장: \"Täällä ei voi uida.\" (여기서는 수영할 수 없다.) 팁: voi, pitää, täytyy 뒤에는 항상 A 부정사를 쓰세요."
+ },
+ "object-nominative-imperative-passive": {
+  "t": "주격 목적어 – 명령형, 수동",
+  "x": "전체 목적어는 보통 속격 -n을 취하지만, 명령형 뒤, 수동문, minun pitää 뒤에서는 주격 그대로입니다. 복수 목적어는 -t로 끝나고 대명사는 minut, sinut, hänet입니다. \"Avaa ovi, kiitos.\" (문 좀 열어 주세요.) \"Kirje pitää lähettää tänään.\" (편지는 오늘 보내야 한다.) 흔한 실수: 그래도 -n을 붙이는 'Osta maidon kaupasta'. 올바른 문장: \"Osta maito kaupasta.\" (가게에서 우유를 사.) 팁: 행동하는 주격 주어가 없으면 목적어는 기본형입니다."
+ },
+ "object-total-vs-partial": {
+  "t": "전체 목적어와 부분 목적어",
+  "x": "전체 목적어(속격 -n, 주격, 복수 -t)는 끝난 행동이나 전체를 나타냅니다. 부분 목적어(-a/-ä/-ta/-tä)는 끝나지 않았거나 진행 중인 행동을 나타냅니다. \"Luin kirjaa tunnin, mutta en lukenut sitä loppuun.\" (한 시간 책을 읽었지만 끝까지 읽지는 않았다.) \"Rakensimme talon yhdessä kesässä.\" (우리는 한 여름 만에 집을 지었다.) 흔한 실수: 'Join kahvia loppuun'은 부분 목적어와 완결 결과를 섞었습니다. 올바른 문장: \"Join kahvin loppuun.\" (커피를 다 마셨다.) 팁: 결과가 있으면 전체 목적어입니다."
+ },
+ "ordinal-numbers": {
+  "t": "서수 – kolmas, viides",
+  "x": "서수는 순서를 나타냅니다: ensimmäinen, toinen, kolmas, neljäs, viides, kahdeksas. 대부분 -s로 끝나지만 다른 격에서는 어간에 -nne-가 나타납니다: kolmannessa, viidennessä. 명사와 일치합니다. \"Tämä on minun kolmas matkani Suomeen.\" (이번이 내 세 번째 핀란드 여행이다.) \"Syntymäpäiväni on kesäkuun kahdeksas päivä.\" (내 생일은 6월 8일이다.) 흔한 실수: 'Hän asuu viides kerroksessa'. 올바른 문장: \"Hän asuu viidennessä kerroksessa.\" (그는 5층에 산다.) 팁: 명사의 격을 그대로 따라 쓰세요."
+ },
+ "time-essive-adessive": {
+  "t": "maanantaina, keväällä – 시간 표현",
+  "x": "요일에는 상태격 -na/-nä, 계절과 기타 기간에는 접촉격 -lla/-llä를 씁니다. maanantai → maanantaina, kevät → keväällä, viikko → viikolla(자음교체 kk → k). \"Keväällä lumi sulaa nopeasti.\" (봄에는 눈이 빨리 녹는다.) \"Ensi viikolla meillä on loma.\" (다음 주에 우리는 휴가다.) 흔한 실수: 'Maanantailla menen töihin'. 올바른 문장: \"Maanantaina menen töihin.\" (월요일에 출근한다.) 팁: 요일은 -na, 기간은 -lla입니다."
+ },
+ "time-duration-kuluttua-sitten": {
+  "t": "기간, kuluttua, sitten",
+  "x": "얼마 동안인지는 부분격으로: kolme vuotta. 'X 후에'는 속격 + kuluttua: tunnin kuluttua. '~ 전에'는 부분격 + sitten: viisi vuotta sitten. \"Hän muutti tänne viisi vuotta sitten.\" (그녀는 5년 전에 이곳으로 이사 왔다.) \"Kokous alkaa tunnin kuluttua.\" (회의는 한 시간 뒤에 시작한다.) 흔한 실수: 'Palaan kolme päivää kuluttua'. 올바른 문장: \"Palaan kolmen päivän kuluttua.\" (사흘 뒤에 돌아올게요.) 팁: kuluttua는 앞날을, sitten은 지난날을 향합니다."
+ },
+ "genitive-subject-va-participle": {
+  "t": "속격 + -vA 분사 – 간접 화법",
+  "x": "말하거나 생각하는 동사 뒤에서 핀란드어는 '~라고' 절을 -vA 분사로 바꿀 수 있습니다. 주어는 속격이 되고, 주절 주어와 같으면 소유 접미사가 됩니다. \"Uskon hänen ymmärtävän asian.\" (나는 그가 그 일을 이해한다고 믿는다.) \"Kerroimme lähtevämme aikaisin.\" (우리는 일찍 떠날 거라고 말했다.) 흔한 실수: 'Hän sanoi että tulevansa huomenna'. 올바른 문장: \"Hän sanoi tulevansa huomenna.\" (그는 내일 오겠다고 말했다.) 팁: 이 구조에서는 että를 쓰지 않습니다."
+ },
+ "genitive-subject-nut-participle": {
+  "t": "-nUt 분사 – 과거 지시",
+  "x": "muistaa, myöntää 같은 동사 뒤에서 앞선 행동을 가리킬 때는 -nUt 분사를 -neen 형태로 쓰고, 주어가 같으면 소유 접미사를 붙입니다: nähnyt → nähneensä, ollut → olleensa. \"Muistan tavanneeni hänet jo aiemmin.\" (그를 전에 만난 적이 있는 걸 기억한다.) \"Hän myönsi unohtaneensa avaimet.\" (그는 열쇠를 잊었다고 인정했다.) 흔한 실수: 'Hän väitti nähnyt vieraan miehen'. 올바른 문장: \"Hän väitti nähneensä vieraan miehen.\" (그는 낯선 남자를 봤다고 주장했다.) 팁: -neen- + 접미사."
+ },
+ "temporal-participle-ttuaan": {
+  "t": "-ttuaan – ~한 후에",
+  "x": "-ttuaan은 '~한 후에'를 뜻합니다. 수동 과거분사(luettu, syöty)를 부분격(-ttua/-tyä)으로 만들고 주어에 맞는 소유 접미사를 붙입니다: luettuaan, syötyään. 주어는 주절과 같아야 합니다. \"Ruokailtuaan perhe lähti kävelylle.\" (식사를 마친 뒤 가족은 산책을 나갔다.) \"Töistä palattuaan isä laittoi ruokaa.\" (퇴근해 돌아온 뒤 아빠는 요리를 했다.) 흔한 실수: 'Syötyä hän lähti'. 올바른 문장: \"Syötyään hän lähti.\" (먹고 나서 그는 떠났다.) 팁: 수동 어간을 쓰세요."
+ },
+ "temporal-infinitive-essaan": {
+  "t": "-essaan – ~하는 동안",
+  "x": "-essA + 소유 접미사는 '~하는 동안'을 뜻합니다. 동사 어간에 -essa/-essä를 붙이고(kävellä → kävellessä), 주어에 맞는 접미사를 붙입니다: kävellessään(그), kävellessäni(나). 주어는 주절과 같아야 합니다. \"Autoa ajaessaan ei saa puhua puhelimeen.\" (운전하는 동안에는 전화 통화를 해서는 안 된다.) \"Matkustaessani Lapissa näin revontulia.\" (라플란드를 여행하는 동안 오로라를 보았다.) 흔한 실수: 'Kävellessä kotiin hän kuuli outoa ääntä'. 올바른 문장: \"Kävellessään kotiin hän kuuli outoa ääntä.\" (집에 걸어가던 중 그는 이상한 소리를 들었다.)"
+ },
+ "abessive-infinitive-matta": {
+  "t": "-mattA – ~하지 않고",
+  "x": "-mattA는 '~하지 않고'를 뜻합니다. 3 부정사 어간에 -matta/-mättä를 붙입니다: sanoa → sanomatta, empiä → empimättä. 목적어는 부분격입니다. \"Hän vastasi empimättä.\" (그는 망설이지 않고 대답했다.) \"Älä lähde kertomatta minulle.\" (나에게 말하지 않고 떠나지 마.) 흔한 실수: 'Hän lähti ei sanoen mitään'. 올바른 문장: \"Hän lähti sanomatta mitään.\" (그는 아무 말도 하지 않고 떠났다.) 팁: -mattA 자체가 '아니'의 뜻이라 따로 부정 동사가 필요 없습니다."
+ },
+ "instructive-infinitive-malla": {
+  "t": "-mAllA – ~함으로써",
+  "x": "-mAllA는 어떻게 이루어지는지, 즉 '~함으로써'를 나타냅니다. 3 부정사 어간에 -malla/-mällä를 붙입니다: kuunnella → kuuntelemalla, kysyä → kysymällä. \"Hän rentoutuu kuuntelemalla musiikkia.\" (그는 음악을 들으며 긴장을 푼다.) \"Ongelma ratkesi kysymällä neuvoa.\" (조언을 구함으로써 문제가 풀렸다.) 흔한 실수: 'Opin suomea lukea uutisia'. 올바른 문장: \"Opin suomea lukemalla uutisia.\" (뉴스를 읽으면서 핀란드어를 배운다.) 팁: '어떻게?'라고 물어 보세요."
+ },
+ "elative-infinitive-masta": {
+  "t": "-mAstA – 거부, 회피, 금지",
+  "x": "거부, 회피, 금지, 삼감을 나타내는 동사는 출격 3 부정사 -masta/-mästä를 취합니다. 어간에 붙입니다: tulla → tulemasta, puhua → puhumasta. \"Hän pidättäytyi kommentoimasta asiaa.\" (그는 그 일에 대한 논평을 삼갔다.) \"Lääkäri kielsi minua syömästä sokeria.\" (의사는 내게 설탕을 먹지 말라고 했다.) 흔한 실수: 'Hän kieltäytyi tulla kokoukseen'. 올바른 문장: \"Hän kieltäytyi tulemasta kokoukseen.\" (그는 회의에 오기를 거부했다.) 팁: 출격은 '~에서 멀어짐'을 뜻합니다."
+ },
+ "agent-participle-ma": {
+  "t": "-mA – 행위자 분사",
+  "x": "행위자 분사는 누가 만들었거나 했는지로 명사를 묘사합니다. 행위자(속격) + 동사 어간 + -ma/-mä + 명사 순서로, 짧은 관계절처럼 작용합니다. \"Lapsen piirtämä kuva on seinällä.\" (아이가 그린 그림이 벽에 있다.) \"Ystäväni keittämä kahvi oli vahvaa.\" (친구가 끓인 커피는 진했다.) 흔한 실수: 'Opettaja kirjoittama kirje'. 올바른 문장: \"Opettajan kirjoittama kirje oli pitkä.\" (선생님이 쓴 편지는 길었다.) 팁: 속격 + -ma/-mä."
+ },
+ "agent-participle-possessive": {
+  "t": "-mA + 소유 접미사 – ostamani",
+  "x": "행위자가 대명사일 때는 속격으로 쓰고 -mA 분사에 소유 접미사를 붙입니다: minun ostamani, sinun kirjoittamasi, hänen kertomansa. 나와 너의 경우 대명사는 생략할 수 있습니다. \"Hänen kertomansa tarina oli surullinen.\" (그가 들려준 이야기는 슬펐다.) \"Meidän valitsemamme reitti oli lyhyt.\" (우리가 고른 길은 짧았다.) 흔한 실수: 'Sinun kirjoittama kirje'. 올바른 문장: \"Sinun kirjoittamasi kirje tuli perille.\" (네가 쓴 편지가 도착했다.) 팁: 대명사와 접미사가 일치해야 합니다."
+ },
+ "passive-past-participle-attribute": {
+  "t": "-ttu/-tty – 수동 과거분사",
+  "x": "수동 과거분사는 완료된 상태나 사물에 가해진 행동을 나타냅니다. 수동 어간에 -ttu/-tty를 붙입니다: kirjoittaa → kirjoitettu, sulkea → suljettu. 형용사처럼 어형변화하며 명사 앞에 올 수 있습니다. \"Ovi on suljettu.\" (문이 닫혀 있다.) \"Maalattu seinä kuivui nopeasti.\" (칠한 벽은 빨리 말랐다.) 흔한 실수: 'Kirje on kirjoittu eilen'. 올바른 문장: \"Kirje on kirjoitettu eilen.\" (편지는 어제 쓰였다.) 팁: 어미에 tt가 겹쳐 있습니다."
+ },
+ "passive-present-participle-ttava": {
+  "t": "-ttava/-ttävä – ~해야 하는",
+  "x": "이 분사는 '해야 하는' 또는 '할 수 있는'을 뜻합니다. 수동 어간에 -ttava/-ttävä를 붙입니다: noudattaa → noudatettava, ymmärtää → ymmärrettävä. 명사와 일치합니다. \"Tämä on tarkasti noudatettava sääntö.\" (이것은 엄격히 지켜야 하는 규칙이다.) \"Meillä on monta hoidettavaa asiaa.\" (우리에게는 처리할 일이 많다.) 흔한 실수: 'Tämä ohje on helposti ymmärtävä'. 올바른 문장: \"Tämä ohje on helposti ymmärrettävä.\" (이 설명은 이해하기 쉽다.)"
+ },
+ "potential-mood": {
+  "t": "-ne- – 가능법",
+  "x": "가능법은 무언가가 아마 사실이라고 말합니다. 인칭 어미 앞의 동사 어간에 -ne-를 붙입니다: saapua → saapunee, tulla → tullee. olla의 lienee가 가장 흔합니다. 격식체이며 주로 글에서 씁니다. \"Juna saapunee puoli tuntia myöhässä.\" (기차는 아마 30분 늦게 도착할 것이다.) \"Lienet väsynyt matkan jälkeen.\" (너는 여행 후라 아마 피곤할 것이다.) 흔한 실수: 'Hän tulle huomenna'. 올바른 문장: \"Hän tullee huomenna.\" (그는 내일 아마 올 것이다.)"
+ },
+ "potential-perfect": {
+  "t": "lienee + -nUt – 가능법 완료",
+  "x": "olla의 가능법(lienen, lienet, lienee, lienevät)에 과거분사를 붙여 무언가가 아마 일어났다고 말합니다. 분사는 수에 일치합니다: 단수 -nut/-nyt, 복수 -neet. 격식체입니다. \"Kirje lienee jo saapunut perille.\" (편지는 아마 이미 도착했을 것이다.) \"He lienevät unohtaneet kokouksen.\" (그들은 아마 회의를 잊어버렸을 것이다.) 흔한 실수: 'Hän lienee lähti'. 올바른 문장: \"Hän lienee lähtenyt.\" (그는 아마 떠났을 것이다.)"
+ },
+ "conditional-perfect": {
+  "t": "olisi- + -nUt – 완료 조건법",
+  "x": "완료 조건법은 일어났을 법한 일을 말합니다. olla의 조건법(olisin, olisit, olisi, olisivat)에 과거분사 -nut/-nyt(복수 -neet)를 붙입니다. 비현실적인 과거 상황을 나타내며 jos 문장의 두 절에 모두 쓰이는 일이 많습니다. \"Olisimme tulleet, jos olisimme saaneet kutsun.\" (초대를 받았다면 우리는 왔을 것이다.) \"Mitä olisit tehnyt minun tilanteessani?\" (내 처지였다면 너는 어떻게 했을까?) 흔한 실수: 'Jos olisin tiesin'. 올바른 문장: \"Jos olisin tiennyt, olisin soittanut.\" (알았더라면 전화했을 텐데.)"
+ },
+ "nominative-object-exceptions": {
+  "t": "Kirja (주격 목적어) – 전체 목적어의 예외",
+  "x": "완전한 목적어는 보통 속격이지만, 명령형, 수동문, 속격 주어를 가진 필요 구문에서는 주격으로 남습니다. 예: \"Ota kirja mukaasi.\" (책을 가져가.) \"Uusi silta rakennettiin kaupunkiin.\" (도시에 새 다리가 놓였다.) \"Minun täytyy lukea tämä kirja.\" (나는 이 책을 읽어야 한다.) 흔한 실수: 'Kirjan luettiin eilen'. 올바른 문장: \"Kirja luettiin eilen.\" (책은 어제 읽혔다.) 팁: 행동하는 인칭 주어가 없으면 목적어에 -n이 붙지 않습니다."
+ },
+ "quantifier-monta-monet": {
+  "t": "monta / monet – 두 가지 'many'",
+  "x": "두 단어 모두 '많은'을 뜻하지만 형태가 다릅니다. monta 뒤에는 단수 부분격 명사가 오고, monet 뒤에는 복수 주격 명사가 오며 그와 일치합니다. 예: \"Pöydällä oli monta lasia.\" (탁자 위에 잔이 많이 있었다.) \"Monet kirjat ovat vanhoja.\" (많은 책이 오래되었다.) 흔한 실수: 'Monta kirja oli hyllyssä'. 올바른 문장: \"Monta kirjaa oli hyllyssä.\" (책장에 책이 많이 있었다.) 팁: monta는 단수 명사, monet은 복수 명사와 함께 씁니다."
+ },
+ "numeral-oblique-agreement": {
+  "t": "Kolmella lapsella – 다른 격의 수사",
+  "x": "주격과 대격 이외에서는 수사가 명사와 일치합니다. 둘 다 같은 격을 취하고 명사는 단수로 둡니다. 예: \"Asuimme viidessä eri kaupungissa.\" (우리는 다섯 개의 다른 도시에서 살았다.) \"Kirjoitin kirjeen neljälle ystävälle.\" (나는 친구 네 명에게 편지를 썼다.) 흔한 실수: 'Kolmella lasta on oma huone'. 올바른 문장: \"Kolmella lapsella on oma huone.\" (세 아이에게 각자 방이 있다.) 마찬가지로 'kolme ystävän kanssa'는 \"kolmen ystävän kanssa.\"가 되어야 합니다. 팁: 두 단어 모두에 격어미를 붙이세요."
+ },
+ "instructive-case": {
+  "t": "-in – 도구격",
+  "x": "도구격은 -in으로 끝나며 주로 복수로 행동의 방식이나 수단을 나타냅니다: omin silmin(자기 눈으로), käsin(손으로), jaloin(걸어서). 단수형이 없으며 앞의 형용사도 -in으로 끝납니다. 예: \"Teimme työn omin käsin.\" (우리는 직접 손으로 그 일을 했다.) \"Vieraat otettiin vastaan avoimin sylin.\" (손님들은 두 팔 벌려 환영받았다.) 흔한 실수: 'omalla silmin'. 올바른 문장: \"Hän näki sen omin silmin.\" (그는 그것을 자기 눈으로 보았다.) 팁: 자주 쓰는 표현을 외우세요."
+ },
+ "comitative-ine": {
+  "t": "-ine- – 공동격 '~와 함께'",
+  "x": "공동격은 '~와 함께'를 뜻합니다. 복수 어간 + -ine- + 소유 접미사로 만들며 소유 접미사는 필수입니다. kanssa와는 함께 쓰지 않습니다. 예: \"Perhe muutti koirineen uuteen taloon.\" (가족은 개와 함께 새 집으로 이사했다.) \"Opettaja saapui oppilaineen museoon.\" (선생님은 학생들과 함께 박물관에 도착했다.) 흔한 실수: 'koirineen kanssa'는 뜻이 이중이 되고, '나'에 'lapsinensa'를 쓰는 것도 틀립니다. 올바른 문장: \"Tulin lapsineni juhliin.\" (나는 아이들과 함께 파티에 왔다.) 팁: 접미사는 주어와 일치합니다."
+ },
+ "abessive-case-tta": {
+  "t": "-ttA – 결여격 '~없이'",
+  "x": "결여격은 '~없이'를 뜻합니다. 속격 어간에서 -n을 뗀 형태에 -ttA를 붙입니다: raha → rahatta, työ → työttä, vaiva → vaivatta. -tta/-ttä는 모음조화로 고릅니다. 예: \"Kahvi on hyvää myös sokeritta.\" (커피는 설탕 없이도 맛있다.) \"Hän selvisi tehtävästä avutta.\" (그는 도움 없이 과제를 해냈다.) 흔한 실수: 'Hän jäi työtta'는 모음조화를 무시했고 'vaivaatta'는 잘못된 어간을 씁니다. 올바른 문장: \"Se onnistui vaivatta.\" (그것은 수월하게 성공했다.) 팁: 말할 때는 보통 ilman을 씁니다."
+ },
+ "derivation-llinen-ton": {
+  "t": "-llinen / -ton – '있는'과 '없는'",
+  "x": "두 접미사가 명사에서 형용사를 만듭니다. -llinen은 무언가를 가진, -ton/-tön은 그것이 없는 뜻입니다. 명사 어간에 붙입니다: hyöty → hyödyllinen(유용한), työ → työtön(실직한). 예: \"Hän oli työtön mutta toiveikas.\" (그는 실직 상태였지만 희망을 잃지 않았다.) \"Tämä on hyödyllinen ja käytännöllinen työkalu.\" (이것은 유용하고 실용적인 도구다.) 흔한 실수: 'Vaaratton ihmiset'. 올바른 문장: \"Vaarattomat ihmiset auttoivat meitä.\" (해를 끼치지 않는 사람들이 우리를 도왔다.) 팁: tunne는 tunnellinen이 아니라 tunteellinen이 됩니다."
+ },
+ "derivation-sto": {
+  "t": "-sto / -stö – 집합 명사",
+  "x": "접미사 -sto/-stö는 명사나 동사 어간을 집합 명사, 즉 여러 사물의 모음이나 기관으로 만듭니다: kirja → kirjasto(도서관), sana → sanasto(어휘), kasvi → kasvisto(식물상). -sto인지 -stö인지는 모음조화로 정합니다. 예: \"Tämä sanasto kuuluu kielikurssille.\" (이 어휘는 어학 강좌에 속한다.) \"Kasvisto on täällä hyvin rikas.\" (이곳의 식물상은 매우 풍부하다.) 흔한 실수: 'Kirjastö on iso'는 모음조화 위반입니다. 올바른 문장: \"Kirjasto on iso.\" (도서관은 크다.) 팁: '도서관에서'는 \"kirjastossa\"입니다."
+ },
+ "derivation-ja-agent": {
+  "t": "-ja / -jä – 행위자 명사",
+  "x": "접미사 -ja/-jä는 동사를 행동하는 사람을 뜻하는 명사로 만듭니다: kuunnella → kuuntelija(듣는 사람), kirjoittaa → kirjoittaja(작가). 부정사 어미를 떼고 모음조화에 따라 -ja 또는 -jä를 붙이며, 어간은 강자음을 유지합니다. 예: \"Ohjelman juontaja oli tuttu.\" (프로그램의 진행자는 낯익은 사람이었다.) \"Jokainen lukija ymmärtää tekstin.\" (읽는 사람은 누구나 글을 이해한다.) 흔한 실수: 'kirjoitajasta'는 t가 빠졌습니다. 올바른 문장: \"Kirja kertoo kirjoittajasta.\" (그 책은 작가에 대한 이야기다.)"
+ },
+ "concessive-vaikka": {
+  "t": "vaikka – '비록 ~이지만'",
+  "x": "Vaikka는 양보를 이끌며 '비록 ~이지만', '~임에도'를 뜻합니다. vaikka가 이미 대조를 나타내므로 주절은 mutta로 시작하면 안 됩니다. 예: \"Vaikka olin väsynyt, en mennyt nukkumaan.\" (피곤했지만 자러 가지 않았다.) \"Hän jatkoi työtä, vaikka kukaan ei kiittänyt.\" (아무도 고마워하지 않았는데도 그는 일을 계속했다.) 흔한 실수: 'Vaikka satoi, mutta lähdimme ulos'. 올바른 문장: \"Vaikka satoi, lähdimme ulos.\" (비가 왔지만 우리는 밖으로 나갔다.) 팁: vaikka와 mutta 중 하나만 쓰고 함께 쓰지 마세요."
+ },
+ "concessive-huolimatta": {
+  "t": "huolimatta – '~에도 불구하고'",
+  "x": "Huolimatta는 '~에도 불구하고'를 뜻합니다. 명사를 출격(-sta/-stä)으로 하여 앞이나 뒤에 두고, 절 전체 앞에서는 siitä, että를 씁니다. 예: \"Hän voitti vaikeuksista huolimatta.\" (그는 어려움에도 불구하고 이겼다.) \"Huolimatta sateesta lähdimme ulos.\" (비가 오는데도 우리는 밖으로 나갔다.) 흔한 실수: 'huolimatta sade'는 출격이 빠졌고 'huolimatta että'는 siitä가 빠졌습니다. 올바른 문장: \"Huolimatta siitä, että satoi, lähdimme ulos.\" (비가 왔지만 우리는 밖으로 나갔다.) 팁: siitä huolimatta만 쓰면 '그럼에도'입니다."
+ },
+ "formal-nominal-style": {
+  "t": "hankkeen jatkaminen – 명사 문체",
+  "x": "격식 있는 글은 절보다 명사구를 선호합니다. 동사의 -minen 명사를 만들고, 그 목적어를 앞에 속격으로 두며, 이 구를 어떤 격으로도 쓸 수 있습니다: hankkeen jatkamisesta(프로젝트를 계속하는 것에 대해). 예: \"Sopimuksen allekirjoittaminen siirtyi ensi viikkoon.\" (계약 서명은 다음 주로 미뤄졌다.) \"Hakemuksen jättäminen vie aikaa.\" (신청서를 제출하는 데 시간이 걸린다.) 흔한 실수: 'hanke jatkaminen'은 속격이 없습니다. 올바른 문장: \"Kokouksessa päätettiin hankkeen jatkamisesta.\" (회의에서 프로젝트를 계속하기로 결정했다.)"
+ },
+ "idiom-tapana": {
+  "t": "Minulla on tapana – '나는 보통'",
+  "x": "습관이 있다고 말할 때는 인물의 접촉격 + on tapana + 1 부정사를 씁니다. 인물은 -llA 격이며 tapana는 변하지 않습니다. 부정은 ei ole tapana입니다. 예: \"Isoäidilläni oli tapana kertoa tarinoita.\" (할머니는 이야기를 들려주시곤 했다.) \"Minulla ei ole tapana myöhästyä.\" (나는 지각하는 버릇이 없다.) 흔한 실수: 'Hän on tapana nousta'는 접촉격이 빠졌고 'tapaan'은 잘못된 형태입니다. 올바른 문장: \"Hänellä on tapana nousta aikaisin.\" (그는 보통 일찍 일어난다.)"
+ },
+ "government-kuulua-allative": {
+  "t": "kuulua + -lle – '~에 속하다'",
+  "x": "동사 kuulua는 '속하다'라는 뜻이며, 소유자는 속격이 아니라 향격(-lle)을 취합니다. 소유자에 naapurilleni처럼 소유 접미사가 붙을 수 있습니다. 예: \"Tämä kunnia kuuluu koko ryhmälle.\" (이 영광은 팀 전체에 속한다.) \"Pihan vieressä oleva maa kuuluu seurakunnalle.\" (마당 옆의 땅은 교구 소유다.) 흔한 실수: 'Kirjasto kuuluu kaupungin'. 올바른 문장: \"Kirjasto kuuluu kaupungille.\" (도서관은 시 소유다.) 마찬가지로 \"Tämä auto kuuluu naapurilleni.\" 팁: '누군가에게 간다'고 생각하면 -lle입니다."
+ },
+ "government-pyytaa-object-infinitive": {
+  "t": "pyytää / käskeä + -mAAn",
+  "x": "부탁하거나 명령하는 동사는 부분격 인물을 목적어로 하고 이어서 입격 3 부정사(-mAAn)를 씁니다. 그 인물이 행동을 하므로 동사 뒤에 단순 부정사는 오지 않습니다. 예: \"Opettaja kehotti oppilaita lukemaan tekstin.\" (선생님은 학생들에게 글을 읽으라고 권했다.) \"Äiti käski meitä siivoamaan huoneen.\" (엄마는 우리에게 방을 치우라고 했다.) 흔한 실수: 'Pyysin hänelle tulla mukaan'과 'Käskin lapset'. 올바른 문장: \"Pyysin häntä tulemaan mukaan.\" (나는 그에게 같이 가자고 부탁했다.) 팁: 목적어는 부분격, 동사는 -mAAn."
+ },
+ "cleft-sentence": {
+  "t": "Se on ..., joka – 강조 구문",
+  "x": "강조 구문은 한 단어에 초점을 둡니다: Se on/oli + 초점 + 관계절. 초점이 주어이면 joka, 목적어나 소유자이면 jota 또는 jonka를 씁니다. 예: \"Se oli sinun veljesi, joka auttoi minua.\" (나를 도운 것은 네 형이었다.) \"Se oli juuri tämä kirja, jota etsin.\" (내가 찾던 바로 이 책이었다.) 흔한 실수: 'Se oli Matti, mikä soitti'(mikä는 사물용)와 'Liisa, joka me odotimme'. 올바른 문장: \"Se oli Liisa, jota me odotimme.\" (우리가 기다린 사람은 리사였다.)"
+ },
+ "discourse-particles-han-pa": {
+  "t": "-hAn / -pA – 담화 불변화사",
+  "x": "이 접어들은 절의 첫 단어에 붙습니다. -hAn은 알려진 일이나 당연함을, -pA는 강조나 감탄을 나타냅니다. 모음은 조화로 고릅니다. 후설모음 뒤에는 -han/-pa, 그 외에는 -hän/-pä입니다. 예: \"Tämähän on mahtavaa!\" (이거 정말 대단하네!) \"Täälläpä on kaunista!\" (여기 정말 아름답구나!) 흔한 실수: 'Minä tiedänhän sen'은 동사에 붙였고 'Täälläpa'는 모음조화를 무시했습니다. 올바른 문장: \"Minähän tiedän sen.\" (나는 그걸 알고 있다니까.) 팁: 강조하고 싶은 단어에 붙이세요."
+ },
+ "relative-clause-mika": {
+  "t": "mikä / mitä – 절 전체를 받는 관계사",
+  "x": "관계절이 단일 명사가 아니라 앞 절 전체를 가리킬 때는 joka가 아니라 mikä를 씁니다. kaikki, se 등의 뒤에서는 mitä를 씁니다. 예: \"Hän voitti kilpailun, mikä yllätti kaikki.\" (그가 대회에서 우승했고, 그것은 모두를 놀라게 했다.) \"Kaikki, mitä lupasit, on tehty.\" (네가 약속한 모든 것이 이루어졌다.) 흔한 실수: 'Hän myöhästyi, joka harmitti'와 'Kaikki, joka hän sanoi'. 올바른 문장: \"Kaikki, mitä hän sanoi, oli totta.\" (그가 한 말은 모두 사실이었다.) 팁: joka는 가리킬 명사가 필요합니다."
+ },
+ "correlative-mita-sita": {
+  "t": "Mitä ... sitä – '~할수록 더'",
+  "x": "이 구조는 두 비교급을 잇습니다. 첫 절에 mitä + 비교급, 둘째 절에 sitä + 비교급을 씁니다. sitä는 변하지 않습니다. 예: \"Mitä aikaisemmin lähdemme, sitä vähemmän on liikennettä.\" (일찍 떠날수록 차가 적다.) \"Mitä vanhemmaksi tulen, sitä rauhallisemmaksi muutun.\" (나이를 먹을수록 더 차분해진다.) 흔한 실수: 'sitten paremmin' 또는 'se parempi'. 올바른 문장: \"Mitä enemmän luen, sitä paremmin ymmärrän.\" (많이 읽을수록 더 잘 이해한다.) 팁: sitä는 se도 sitten도 아닙니다."
+ },
+ "purpose-jotta-ettei": {
+  "t": "jotta / ettei – 목적",
+  "x": "목적은 jotta + 조건법 동사로, 부정적인 목적은 ettei + 조건법으로 나타냅니다. 조건법은 주어에 일치하므로 복수 주어는 -isivat을 취합니다. 예: \"Lähdin ajoissa, jotta ehtisin junaan.\" (기차를 타려고 일찍 출발했다.) \"Hän puhui hiljaa, ettei lapsi heräisi.\" (아이가 깨지 않도록 그는 조용히 말했다.) 흔한 실수: 'jotta kaikki ymmärtää'. 올바른 문장: \"Hän puhui hitaasti, jotta kaikki ymmärtäisivät.\" (모두가 이해하도록 그는 천천히 말했다.)"
+ },
+ "formal-conditional-mikali-kunhan": {
+  "t": "mikäli / kunhan – 격식체 조건",
+  "x": "Mikäli는 격식체의 '만약'이고 kunhan은 '~하기만 하면'을 뜻합니다. 둘 다 조건법이 아니라 직설법을 씁니다. kysymyksiä처럼 부정 목적어 뒤에서 동사는 단수로 둡니다. 예: \"Mikäli aikataulu muuttuu, ilmoitamme siitä.\" (일정이 바뀌면 알려 드리겠습니다.) \"Voit tulla mukaan, kunhan olet hiljaa.\" (조용히만 있으면 같이 가도 돼.) 흔한 실수: 'Mikäli kysymyksiä ilmenevät'와 'Mikäli sinä tulee'. 올바른 문장: \"Mikäli kysymyksiä ilmenee, ottakaa yhteyttä.\" (질문이 있으면 연락해 주십시오.)"
+ },
+ "existential-action-verb": {
+  "t": "행동 동사를 쓴 존재문",
+  "x": "존재문은 olla뿐 아니라 행동 동사도 쓸 수 있습니다. 장소를 먼저 두고, 3인칭 단수 동사, 부분격 주어 순으로 옵니다. 부분격은 진짜 주어가 아니므로 명사가 복수여도 동사는 단수입니다. 예: \"Taivaalla lentää lintuja.\" (하늘에 새들이 날고 있다.) \"Ikkunan takana kasvaa vanhoja puita.\" (창문 뒤에 오래된 나무들이 자라고 있다.) 흔한 실수: 'Pihalla leikkivät lapsia'. 올바른 문장: \"Pihalla leikkii lapsia.\" (마당에서 아이들이 놀고 있다.) 팁: 단수 동사 + 부분격."
+ },
+ "passive-second-infinitive-ttaessa": {
+  "t": "-ttAessA – 수동 '~할 때'",
+  "x": "수동 어간에 -ttAessA를 붙이면 불특정한 행위자가 '~할 때'를 나타냅니다. 어미는 고정되어 있으며 소유 접미사를 취하지 않습니다. 예: \"Ruokaa valmistettaessa on pestävä kädet.\" (음식을 준비할 때는 손을 씻어야 한다.) \"Päätöstä tehtäessä kaikkia kuunneltiin.\" (결정을 내릴 때 모두의 의견을 들었다.) 흔한 실수: t 하나뿐인 'rakennetaessa'와 접미사를 붙인 'pidettäessään'. 올바른 문장: \"Kokousta pidettäessä puhelimet suljettiin.\" (회의가 열리는 동안 전화기는 꺼져 있었다.)"
+ },
+ "temporal-ennen-kuin": {
+  "t": "ennen kuin – '~하기 전에'",
+  "x": "Ennen kuin은 아직 일어나지 않은 일에 대한 절을 이끕니다. 뜻은 '아직 ~하지 않았을 때'지만 동사는 긍정형으로 둡니다. 핀란드어는 그 뒤에 ei를 쓰지 않습니다. 예: \"Hän ehti pois, ennen kuin sade alkoi.\" (그는 비가 시작되기 전에 떠났다.) \"Ennen kuin vastaat, mieti hetki.\" (대답하기 전에 잠깐 생각해 봐.) 흔한 실수: 'ennen kuin et syö'는 불필요한 부정이 들어갔고 'ennen kuin mene'는 인칭 어미가 빠졌습니다. 올바른 문장: \"Pese kädet, ennen kuin syöt.\" (먹기 전에 손을 씻어.)"
+ },
+ "indefinite-tahansa": {
+  "t": "kuka tahansa – 자유 선택",
+  "x": "의문사 뒤에 tahansa를 붙여 '아무 ~나'라는 자유 선택을 나타냅니다: kuka tahansa(누구든지), milloin tahansa(언제든지). 첫 단어만 어형변화하고 tahansa는 변하지 않습니다: minkä tahansa, keneltä tahansa. 예: \"Kuka tahansa voi osallistua.\" (누구나 참여할 수 있다.) \"Soita minulle milloin tahansa.\" (언제든 내게 전화해.) 흔한 실수: 'mikä tahansa kirjan'과 'kysyä kuka tahansa'. 올바른 문장: \"Voit kysyä keneltä tahansa.\" (누구에게든 물어봐도 된다.) 팁: 대명사는 문장에 필요한 격으로 어형변화시키세요."
+ },
+ "time-postpositions-kuluessa": {
+  "t": "kuluessa / kuluttua / sisällä – 시간 제한",
+  "x": "이 후치사들은 숫자 뒤에서도 단수 속격 명사를 뒤따릅니다. kuluessa는 '~ 이내에', kuluttua는 '(지금부터) ~ 후에', sisällä는 '~ 이내에'를 뜻합니다. 예: \"Kahden päivän kuluttua lähdemme matkalle.\" (이틀 후에 우리는 여행을 떠난다.) \"Ilmoitus on tehtävä kuukauden sisällä.\" (신고는 한 달 이내에 해야 한다.) 흔한 실수: 'viikko kuluessa'와 'Kolme vuotta kuluttua'는 속격이 빠졌습니다. 올바른 문장: \"Kolmen vuoden kuluttua muutan.\" (3년 뒤에 이사할 거예요.) 팁: 항상 단수 속격을 쓰세요."
+ },
+ "cause-vuoksi-ansiosta": {
+  "t": "vuoksi / ansiosta / johdosta – 원인",
+  "x": "이 후치사들은 속격 명사 뒤에 와서 원인을 나타냅니다. vuoksi, takia, johdosta는 중립적이거나 부정적인 이유를, ansiosta는 '덕분에'라는 긍정적인 뜻입니다. 명사 앞의 형용사도 속격이 됩니다. 예: \"Sairauden vuoksi hän jäi kotiin.\" (병 때문에 그는 집에 있었다.) \"Liikenneongelmien johdosta juna myöhästyi.\" (교통 문제로 기차가 늦었다.) 흔한 실수: 'Hyvä suunnittelu ansiosta'. 올바른 문장: \"Hyvän suunnittelun ansiosta hanke onnistui.\" (좋은 계획 덕분에 프로젝트가 성공했다.)"
+ }
+}

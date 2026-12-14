@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"โทรฝึกพูด",
 "Các hoạt động của ngày":"กิจกรรมวันนี้",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"คำถามแบบข้อสอบ พร้อมคำอธิบายทันที",
-"Cô Ama":"ครูอามา",
 "Dùng từ trong câu":"ใช้คำในประโยค",
 "Dùng từ vừa học trong tình huống thật":"ใช้คำใหม่ในสถานการณ์จริง",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"ง่ายก่อนแล้วค่อยยาก: จำคำ → จับคู่ → ฟัง → ใช้ในประโยค → พูด",

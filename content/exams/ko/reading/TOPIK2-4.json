@@ -1,0 +1,770 @@
+{
+ "v": 1,
+ "exam": "TOPIK II",
+ "lv": "TOPIK2",
+ "batch": 4,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ko-TOPIK2-4-ko2-dal-1-1",
+   "ko-TOPIK2-4-ko2-dal-4-1",
+   "ko-TOPIK2-4-ko2-hangang-1-3",
+   "ko-TOPIK2-4-ko2-taeyang-1-2",
+   "ko-TOPIK2-4-ko2-taeyang-2-3",
+   "ko-TOPIK2-4-ko2-taeyang-4-2"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-12"
+ },
+ "passages": [
+  {
+   "pid": "ko2-dal-1",
+   "type": "short",
+   "text": "달은 지구의 유일한 자연위성이고, 태양계의 위성 중에서 5번째로 크다. 행성의 크기와 비교하여, 자연위성 중에서 가장 크다. 달의 부피는 지구의 약 1/50 정도이며, 표면 중력은 지구의 약 17%이다. 지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다. 1969년, 인류가 만든 최초 무인 우주선이 달로 보내기 시작하여, 1972년까지 6차례 직접 달을 탐사했다. 이후 달 탐사는 중단했으나, 2000년대에 들어, 달 탐사를 재개하였다. 2020년까지 우주인을 보내는 탐사를 계획했다. 또한, 인도에서 발사한 달 탐사선 찬드라얀 1호가 2009년 9월 26일 달에 있는 물을 발견하였다. 오래 전 소행성이 달과 충돌하여 카모오알레바가 생겼다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "달",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%8B%AC&oldid=42558376",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42558376,
+    "edit": "trích 9 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-dal-1-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "달의 표면 중력은 지구의 약 절반 정도이다.",
+      "달은 인류가 직접 탐험한 유일한 외계 천체이다.",
+      "달은 태양계의 위성 중에서 가장 큰 위성이다.",
+      "1972년 이후에는 달 탐사가 한 번도 이루어지지 않았다."
+     ],
+     "answer": 1,
+     "evidence": "지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다",
+     "why": {
+      "en": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – the Moon is the only world beyond Earth that humans have explored in person so far.",
+      "vi": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – Mặt Trăng là thế giới ngoài Trái Đất duy nhất mà con người đã trực tiếp khám phá.",
+      "es": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – la Luna es el único mundo fuera de la Tierra que los humanos han explorado en persona.",
+      "pt": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – a Lua é o único mundo fora da Terra que os humanos exploraram pessoalmente.",
+      "fr": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – la Lune est le seul monde hors de la Terre que les humains ont exploré en personne.",
+      "de": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – der Mond ist die einzige fremde Welt, die Menschen bisher persönlich erkundet haben.",
+      "id": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – Bulan satu-satunya dunia di luar Bumi yang pernah dijelajahi manusia secara langsung.",
+      "th": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – ดวงจันทร์เป็นโลกนอกโลกเพียงแห่งเดียวที่มนุษย์เคยไปสำรวจด้วยตัวเอง",
+      "zh": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – 月球是迄今人类唯一亲自探索过的地外天体。",
+      "ja": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – 月は、人類が直接探検した唯一の地球外の天体です。",
+      "ko": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – 달은 인류가 직접 가 본 유일한 지구 밖 천체예요.",
+      "hi": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – चंद्रमा अब तक का एकमात्र पृथ्वी-बाहरी पिंड है जिसे इंसानों ने खुद खोजा है।",
+      "ar": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – القمر هو العالم الوحيد خارج الأرض الذي استكشفه البشر بأنفسهم.",
+      "ru": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – Луна — единственное небесное тело вне Земли, которое люди исследовали лично.",
+      "tr": "(2) “지구에서 가장 가까운 천체인 만큼, 달은 현재까지 인류가 직접 탐험한 유일한 외계이다” – Ay, insanların bizzat keşfettiği Dünya dışındaki tek gök cismidir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-dal-2",
+   "type": "short",
+   "text": "대표적인 바다는 고요의 바다, 위난의 바다 등이 있다. 달 표면에서 바다를 제외한 밝은 색조를 띠는 곳을 고지라고 부른다. 대륙에는 분화구들이 빽빽하게 모여 있다. 대륙을 이루는 광물은 주로 칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다. 약 45억 년 전쯤에 생성된 것으로 추정하고 있다. 크레이터는 달에서 흔한 지형이다. 크레이터들 중에서는 광조가 나타나는 것이 있는데, 그중 대표적인 광조가 있는 크레이터는 티코, 케플러, 코페르니쿠스이다. 지구의 산처럼 달의 표면이 솟아오른 것을 산이라고 하고, 그 산들이 모여있는 것이 산맥이다. 달의 표면이 움푹 파인 곳을 계곡이라고 한다. 대표적인 계곡으로 슈뢰터 계곡이 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "달",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%8B%AC&oldid=42558376",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42558376,
+    "edit": "trích 10 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-dal-2-1",
+     "section": "read",
+     "type": "short",
+     "q": "달의 고지가 밝게 보이는 이유를 고르십시오.",
+     "options": [
+      "표면에 얼음이 덮여 있어서 빛을 많이 반사하기 때문이다.",
+      "크레이터가 거의 없어서 표면이 매끄럽기 때문이다.",
+      "고지가 태양처럼 스스로 빛을 내기 때문이다.",
+      "칼슘과 알루미늄이 많은 사장석과 비슷한 광물로 이루어져 있기 때문이다."
+     ],
+     "answer": 3,
+     "evidence": "칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다",
+     "why": {
+      "en": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – its minerals resemble anorthosite, rich in calcium and aluminum, so it looks relatively bright.",
+      "vi": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – khoáng vật giống đá anorthosite giàu canxi và nhôm nên trông tương đối sáng.",
+      "es": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – sus minerales se parecen a la anortosita, rica en calcio y aluminio, y por eso se ve más brillante.",
+      "pt": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – seus minerais se parecem com o anortosito, rico em cálcio e alumínio, por isso parece mais claro.",
+      "fr": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – ses minéraux ressemblent à l’anorthosite, riche en calcium et aluminium, d’où son aspect plus clair.",
+      "de": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – die Minerale ähneln Anorthosit, reich an Kalzium und Aluminium, daher wirkt sie heller.",
+      "id": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – mineralnya mirip anortosit yang kaya kalsium dan aluminium sehingga tampak lebih terang.",
+      "th": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – แร่คล้ายหินแอนอร์โทไซต์ที่มีแคลเซียมและอะลูมิเนียมมาก จึงดูสว่างกว่า",
+      "zh": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – 矿物与富含钙和铝的斜长岩相似，所以看起来相对明亮。",
+      "ja": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – カルシウムとアルミニウムの多い斜長石に似ているため、比較的明るく見えます。",
+      "ko": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – 칼슘과 알루미늄이 많은 사장석과 비슷해서 상대적으로 밝게 보여요.",
+      "hi": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – इसके खनिज कैल्शियम और एल्युमिनियम वाले एनॉर्थोसाइट जैसे हैं, इसलिए यह अपेक्षाकृत चमकीला दिखता है।",
+      "ar": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – معادنها تشبه الأنورثوسيت الغني بالكالسيوم والألومنيوم فتبدو أكثر سطوعًا.",
+      "ru": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – минералы похожи на богатый кальцием и алюминием анортозит, поэтому выглядят светлее.",
+      "tr": "(4) “칼슘과 알루미늄이 많이 함유된 사장석과 비슷하기 때문에 상대적으로 밝게 보인다” – mineralleri kalsiyum ve alüminyumca zengin anortozite benzediği için nispeten parlak görünür."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-dal-3",
+   "type": "medium",
+   "text": "달의 기원에는 여러 가지 설이 있으나 구체적인 가설은 4가지가 있다. 분리설, 동시생성설, 포획설, 충돌설이며, 주장된 시기 순으로 나열되어 있다. 원시지구를 돌고 있던 많은 미행성들이 뭉쳐 그 미행성들이 지구와 달을 생성하였다는 설이다. 그러나 실제로는 지구에 비해 달의 철분이 부족하다는 점이 문제로 제기되고 있어 설득력이 떨어진다. 과거의 달이 지구의 중력에 의해 포획되어 달이 지구 주위를 공전하게 되었다는 설. 하지만 달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다. 지구가 아직 굳지 않았을 때 지금의 대양 부분이 떨어져 나갔다는 설이다. 지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고, 그 충격으로 합체한 천체의 일부가 우주 공간으로 날아가 지구 주위를 회전하면서 기체와 먼지 구름을 형성하게 되었는데, 이것이 모여 달을 형성하게 되었다는 설이다. 특별히 지구와 충돌 각도가 이상적인 45도가 되어 지구와 달이 공존하는 결과를 만들어서 지구에 절대적인 영향을 주게 되었다고 한다. 그러나 테이아도 외부 천체이기 때문에 테이아와 지구의 구성 성분도 다를 수 있다는 문제점도 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "달",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%8B%AC&oldid=42558376",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42558376,
+    "edit": "trích 10 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-dal-3-1",
+     "section": "read",
+     "type": "medium",
+     "q": "충돌설의 내용으로 맞는 것을 고르십시오.",
+     "options": [
+      "화성만 한 천체 테이아가 지구와 충돌해 합쳐졌다는 설이다.",
+      "지구의 일부가 떨어져 나가 달이 되었다는 설이다.",
+      "달이 지구의 중력에 붙잡혀 공전하게 되었다는 설이다.",
+      "작은 천체들이 뭉쳐 지구와 달이 함께 생겼다는 설이다."
+     ],
+     "answer": 0,
+     "evidence": "지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고",
+     "why": {
+      "en": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – in the early Earth a Mars-sized body, Theia, collided with it and the two merged.",
+      "vi": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – thuở đầu Trái Đất, thiên thể cỡ sao Hỏa tên Theia va chạm và hợp nhất với nó.",
+      "es": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – al inicio de la Tierra, un cuerpo del tamaño de Marte, Tea, chocó con ella y se fusionaron.",
+      "pt": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – no início da Terra, um corpo do tamanho de Marte, Theia, colidiu com ela e os dois se fundiram.",
+      "fr": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – aux débuts de la Terre, un corps de la taille de Mars, Théia, l’a percutée et ils ont fusionné.",
+      "de": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – in der Frühzeit der Erde kollidierte ein marsgroßer Körper, Theia, mit ihr und beide verschmolzen.",
+      "id": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – pada awal pembentukan Bumi, benda sebesar Mars bernama Theia menabraknya lalu keduanya menyatu.",
+      "th": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – ในช่วงแรกของโลก วัตถุขนาดเท่าดาวอังคารชื่อเทีย ชนกับโลกแล้วรวมกัน",
+      "zh": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – 地球形成初期，一个火星大小的天体忒伊亚与地球相撞并合并。",
+      "ja": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – 地球形成の初期に火星ほどの大きさの天体テイアが衝突し、二つの天体が合体しました。",
+      "ko": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – 지구가 생길 초기에 화성만 한 천체 테이아가 충돌해 둘이 합쳐졌다는 설이에요.",
+      "hi": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – पृथ्वी के शुरुआती दौर में मंगल जितने बड़े पिंड थिया ने टकराकर उससे मिल जाने की बात है।",
+      "ar": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – في بداية تكوّن الأرض اصطدم بها جرم بحجم المريخ هو ثيا فاندمجا.",
+      "ru": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – в начале формирования Земли с ней столкнулось тело размером с Марс — Тейя, и они слились.",
+      "tr": "(1) “지구 형성 초기에 화성만한 크기의 천체 테이아가 충돌해 두 천체가 합체하고” – Dünya’nın oluşumunun başında Mars boyutundaki Theia ile çarpışıp birleştikleri söylenir."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-dal-3-2",
+     "section": "read",
+     "type": "medium",
+     "q": "포획설의 약점으로 맞는 것을 고르십시오.",
+     "options": [
+      "달의 철분이 지구보다 훨씬 많다는 점이다.",
+      "테이아의 구성 성분이 지구와 다를 수 있다는 점이다.",
+      "달과 지구의 성분이 매우 비슷하고 달이 너무 크다는 점이다.",
+      "지구가 굳기 전에 대양이 떨어져 나갔다는 점이다."
+     ],
+     "answer": 2,
+     "evidence": "달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다",
+     "why": {
+      "en": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – the Moon and Earth are very similar in composition and the Moon is too large, so the idea is less convincing.",
+      "vi": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – Mặt Trăng và Trái Đất có thành phần rất giống nhau và Mặt Trăng quá lớn nên thuyết này kém thuyết phục.",
+      "es": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – la Luna y la Tierra tienen una composición muy parecida y la Luna es demasiado grande, así que la idea convence menos.",
+      "pt": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – a Lua e a Terra têm composição muito parecida e a Lua é grande demais, então a ideia convence menos.",
+      "fr": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – la Lune et la Terre ont une composition très proche et la Lune est trop grosse, d’où une théorie peu convaincante.",
+      "de": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – Mond und Erde sind sehr ähnlich zusammengesetzt und der Mond ist zu groß, daher überzeugt die Idee weniger.",
+      "id": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – komposisi Bulan dan Bumi sangat mirip dan Bulan terlalu besar, sehingga teori ini kurang meyakinkan.",
+      "th": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – ดวงจันทร์กับโลกมีองค์ประกอบคล้ายกันมากและดวงจันทร์ใหญ่เกินไป ทฤษฎีนี้จึงน่าเชื่อถือน้อยลง",
+      "zh": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – 月球与地球成分非常相似，而且月球太大，所以说服力不足。",
+      "ja": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – 月と地球は成分がとてもよく似ていて月も大きすぎるため、説得力が弱いのです。",
+      "ko": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – 달과 지구의 성분이 아주 비슷하고 달이 너무 커서 설득력이 떨어져요.",
+      "hi": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – चंद्रमा और पृथ्वी की संरचना बहुत मिलती है और चंद्रमा बहुत बड़ा है, इसलिए यह मत कमज़ोर पड़ता है।",
+      "ar": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – يتشابه تركيب القمر والأرض كثيرًا والقمر كبير جدًا، فتقلّ قوة إقناع النظرية.",
+      "ru": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – состав Луны и Земли очень схож, а Луна слишком велика, поэтому версия малоубедительна.",
+      "tr": "(3) “달과 지구의 구성성분이 매우 유사하고 너무 크기가 크기 때문에 설득력이 떨어진다” – Ay ile Dünya’nın bileşimi çok benzer ve Ay çok büyüktür; bu yüzden görüş ikna edici değildir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-dal-4",
+   "type": "medium",
+   "text": "달은 석탄과 비슷한 반사율을 보이며 상대적으로 작은 알베도를 갖고있다. 그럼에도 불구하고 달은 태양 다음으로 하늘에서 두 번째로 밝은 물체이다. 달이 1/4일때, 보름달 일때의 1/10 정도의 밝기이며 반달의 1/2정도의 밝기이다. 부가적으로 시각계에서 색의 항상성은 물체와 그 물체 주위의 색깔 관계를 재조정한다. 따라서 둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다. 주연 감광없이 보름달의 끝부분은 달의 중심만큼 밝아 보인다. 이는 어느 방향보다도 태양쪽으로 더 많은 빛을 반사하는 달의 토양의 반사적인 특징 때문이다. 달은 지평선에 가까워질 때 더 커보인다. 달과 지구는 태양 빛을 받고 있기 때문에 달의 모양은 지구와 태양과의 상대 위치에 따라 달리 보인다. 이렇게 달이 달라 보이는 것을 위상 변화라고 한다. 이러한 변화는 달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다. 달, 지구, 태양의 상대 위치가 규칙적으로 바뀌기 때문에 달의 위상변화도 규칙적으로 일어난다. 초저녁 서쪽하늘에 오른쪽만 밝은 얇은 초승달로 시작해서 점점 커져서 반달이 되고 보름달이 된다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "달",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%8B%AC&oldid=42558376",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42558376,
+    "edit": "trích 13 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-dal-4-1",
+     "section": "read",
+     "type": "medium",
+     "q": "달이 하늘에서 밝은 물체로 인식되는 이유를 고르십시오.",
+     "options": [
+      "달의 반사율이 석탄보다 훨씬 높기 때문이다.",
+      "주변 하늘이 비교적 어둡기 때문이다.",
+      "달이 태양보다 더 많은 빛을 내기 때문이다.",
+      "달이 지평선에 가까이 있기 때문이다."
+     ],
+     "answer": 1,
+     "evidence": "둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다",
+     "why": {
+      "en": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – the surrounding sky is comparatively dark, so the sunlit Moon is perceived as bright.",
+      "vi": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – bầu trời xung quanh tương đối tối nên Mặt Trăng được chiếu sáng được nhận ra là sáng.",
+      "es": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – el cielo que la rodea es comparativamente oscuro, así que la Luna iluminada se percibe brillante.",
+      "pt": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – o céu ao redor é comparativamente escuro, então a Lua iluminada é percebida como brilhante.",
+      "fr": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – le ciel environnant est relativement sombre, donc la Lune éclairée paraît brillante.",
+      "de": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – der umgebende Himmel ist vergleichsweise dunkel, daher wirkt der besonnte Mond hell.",
+      "id": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – langit di sekitarnya relatif gelap sehingga Bulan yang disinari tampak terang.",
+      "th": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – ท้องฟ้ารอบข้างค่อนข้างมืด ดวงจันทร์ที่ถูกแสงแดดจึงถูกรับรู้ว่าสว่าง",
+      "zh": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – 周围的天空相对较暗，所以被阳光照亮的月亮被感知为明亮的物体。",
+      "ja": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – 周囲の空が比較的暗いため、日の当たる月が明るい物体として認識されます。",
+      "ko": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – 둘러싼 하늘이 비교적 어두워서 햇빛을 받은 달이 밝게 느껴져요.",
+      "hi": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – आसपास का आकाश अपेक्षाकृत अँधेरा है, इसलिए धूप वाला चंद्रमा चमकदार माना जाता है।",
+      "ar": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – السماء المحيطة مظلمة نسبيًا فيُدرَك القمر المضاء بالشمس لامعًا.",
+      "ru": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – окружающее небо сравнительно тёмное, поэтому освещённая Луна воспринимается яркой.",
+      "tr": "(2) “둘러싸고 있는 하늘이 비교적으로 어둡기 때문에 햇빛 비치는 달을 밝은 물체로 인식한다” – çevresindeki gökyüzü nispeten karanlık olduğundan güneş alan Ay parlak algılanır."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-dal-4-2",
+     "section": "read",
+     "type": "medium",
+     "q": "달의 위상 변화가 생기는 이유를 고르십시오.",
+     "options": [
+      "달이 스스로 내는 빛의 세기가 달라지기 때문이다.",
+      "지구의 그림자가 달 전체를 완전히 가리기 때문이다.",
+      "달의 크기가 매달 커졌다 작아졌다 하기 때문이다.",
+      "달, 지구, 태양의 상대 위치가 바뀌어 반사하는 빛의 양이 변하기 때문이다."
+     ],
+     "answer": 3,
+     "evidence": "달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다",
+     "why": {
+      "en": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – the relative positions of the Moon, Earth and Sun change, altering how much sunlight the Moon reflects toward Earth.",
+      "vi": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – vị trí tương đối của Mặt Trăng, Trái Đất và Mặt Trời thay đổi nên lượng ánh sáng Mặt Trời phản xạ về Trái Đất thay đổi.",
+      "es": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – cambian las posiciones relativas de la Luna, la Tierra y el Sol, y varía la luz solar que la Luna refleja hacia la Tierra.",
+      "pt": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – mudam as posições relativas da Lua, da Terra e do Sol, e varia a luz solar que a Lua reflete para a Terra.",
+      "fr": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – les positions relatives de la Lune, de la Terre et du Soleil changent, et la lumière solaire renvoyée vers la Terre varie.",
+      "de": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – die Stellung von Mond, Erde und Sonne ändert sich, und damit das zur Erde reflektierte Sonnenlicht.",
+      "id": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – posisi relatif Bulan, Bumi, dan Matahari berubah sehingga jumlah cahaya Matahari yang dipantulkan ke Bumi berubah.",
+      "th": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – ตำแหน่งสัมพัทธ์ของดวงจันทร์ โลก และดวงอาทิตย์เปลี่ยนไป ปริมาณแสงอาทิตย์ที่สะท้อนมายังโลกจึงเปลี่ยน",
+      "zh": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – 月亮、地球和太阳的相对位置改变，月亮朝地球反射的阳光量随之变化。",
+      "ja": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – 月・地球・太陽の相対位置が変わり、月が地球側へ反射する太陽光の量が変わるからです。",
+      "ko": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – 달, 지구, 태양의 위치 관계가 바뀌어 달이 지구 쪽으로 반사하는 햇빛의 양이 달라져요.",
+      "hi": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – चंद्रमा, पृथ्वी और सूर्य की सापेक्ष स्थिति बदलती है, जिससे पृथ्वी की ओर परावर्तित धूप की मात्रा बदलती है।",
+      "ar": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – تتغير المواضع النسبية للقمر والأرض والشمس فيتغير مقدار ضوء الشمس المنعكس نحو الأرض.",
+      "ru": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – взаимное положение Луны, Земли и Солнца меняется, и количество отражённого к Земле солнечного света тоже.",
+      "tr": "(4) “달, 지구, 태양의 상대 위치가 바뀌면서 달이 지구 쪽으로 반사하는 태양 빛의 양이 변하기 때문에 생긴다” – Ay, Dünya ve Güneş’in göreli konumları değişir; Ay’ın Dünya’ya yansıttığı ışık miktarı da değişir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-hangang-1",
+   "type": "long",
+   "text": "구석기 시대부터 한강 유역에 사람들이 살기 시작했다. 포전리 점말 동굴과 단양군 애곡리 수양개 선사유적지가 한강의 대표적인 구석기 유적이다. 신석기 시대에는 본격적으로 사람들이 거주하기 시작했으며, 특히 을축년 대홍수 때 서울특별시 강동구 암사동 선사유적지에서 신석기 유적이 발견되었다. 청동기 시대를 지나  백제를 비롯한 마한의 몇몇 소국이 한강에 자리를 잡았고, 그 중 하남 위례성에 도읍한 백제가 한강 일대를 차지하였고, 이후에는 고구려가 한강을 차지한다. 진흥왕 때에 신라는 한강을 차지한다. 이처럼 한강 유역을 소유하면 나라가 번영했다는 것에서 한강이 한반도에서 지리·인구·외교 등에서 훌륭한 조건을 갖추고 있었음을 알 수 있다. 고구려는 한강을 '아리수', 백제는 '욱리하'라 했다. 신라는 한강의 상류를 '이하', 하류를 '왕봉하'라 하였다.삼국사기에 의하면 이때 한강을 '북독'이라고 했다. 고려 시대에는 한강 유역 대부분을 양광도가, 그리고 북한강 유역은 교주도가 관할했고, 지방 3경 중 하나인 남경과 12목 중 광주목·충주목·청주목이 있었다. 당시 한강은 물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고, 모래가 많아 '사평도', '사리진'이라고도 불렀다. 고려가 멸망하고 건국된 조선은 한강 유역의 한양에 도읍을 정했다. 한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데, 당시에 한강이 교통이 편리하고 지리적으로도 좋은 곳이었음을 알 수 있다. 한양의 경창은 조세로 징수한 미곡과 포백을 운송하는 조운제도의 중심이 되었고, 9개의 조창 중에서 충주의 가흥창·원주의 흥원창·춘천의 소양강창 총 3개소가 한강 중류와 상류에 있었다. 한양 근처의 한강은 '경강'이라 했는데 조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다. 그리고 한강 곳곳에 진을 설치하고 수비하게 하였다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "한강",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%95%9C%EA%B0%95&oldid=42027587",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42027587,
+    "edit": "trích 15 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-hangang-1-1",
+     "section": "read",
+     "type": "long",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "조선은 한강의 수운 조건 등을 고려해 한양에 도읍을 정했다.",
+      "백제는 한강 유역을 차지한 뒤 한양에 도읍을 정했다.",
+      "고려는 한강 유역을 포기하고 북쪽으로 수도를 옮겼다.",
+      "고구려는 한강을 '경강'이라고 부르며 수도로 삼았다."
+     ],
+     "answer": 0,
+     "evidence": "한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데",
+     "why": {
+      "en": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Joseon chose Hanyang as its capital for reasons including the Han River’s water-transport conditions.",
+      "vi": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Joseon chọn Hanyang làm kinh đô vì nhiều lẽ, trong đó có điều kiện vận chuyển đường thủy của sông Hán.",
+      "es": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Joseon eligió Hanyang como capital por razones como las condiciones de transporte fluvial del río Han.",
+      "pt": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Joseon escolheu Hanyang como capital por razões como as condições de transporte fluvial do rio Han.",
+      "fr": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Joseon a choisi Hanyang comme capitale, notamment pour les conditions de transport fluvial du fleuve Han.",
+      "de": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Joseon wählte Hanyang als Hauptstadt auch wegen der Wasserwege des Han-Flusses.",
+      "id": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Joseon memilih Hanyang sebagai ibu kota, antara lain karena kondisi angkutan air Sungai Han.",
+      "th": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – โชซอนเลือกฮันยางเป็นเมืองหลวงด้วยเหตุผลหลายอย่าง รวมถึงเส้นทางขนส่งทางน้ำของแม่น้ำฮัน",
+      "zh": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – 朝鲜选择汉阳为都城，原因包括汉江的水运条件等。",
+      "ja": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – 朝鮮は漢江の水運条件などを考慮して漢陽に都を定めました。",
+      "ko": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – 조선은 한강의 물길 조건 등을 고려해 한양에 도읍을 정했어요.",
+      "hi": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – जोसोन ने हान नदी की जलमार्ग सुविधा आदि कारणों से हानयांग को राजधानी चुना।",
+      "ar": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – اختارت جوسون هانيانغ عاصمةً لأسباب منها ظروف النقل المائي في نهر هان.",
+      "ru": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Чосон выбрал Ханян столицей, в частности из-за условий водного транспорта на реке Хан.",
+      "tr": "(1) “한양으로 천도한 이유는 한강의 수운 조건과 풍수지리설의 영향 그리고 정치적 배경 때문인데” – Joseon, Han Nehri’nin su taşımacılığı koşulları gibi nedenlerle Hanyang’ı başkent yaptı."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-hangang-1-2",
+     "section": "read",
+     "type": "long",
+     "q": "고려 시대에 한강을 부른 이름으로 맞는 것을 고르십시오.",
+     "options": [
+      "고구려가 부르던 이름인 '아리수'라고 불렀다.",
+      "한양 근처의 한강을 가리키는 '경강'이라고 불렀다.",
+      "물줄기가 맑다고 하여 '열수'라고 불렀다.",
+      "상류를 '이하', 하류를 '왕봉하'라고 나누어 불렀다."
+     ],
+     "answer": 2,
+     "evidence": "물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고",
+     "why": {
+      "en": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – because its stream runs clear, it was called “Yeolsu”.",
+      "vi": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – vì dòng nước chảy trong vắt nên được gọi là “Yeolsu”.",
+      "es": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – como su corriente fluye clara, la llamaron «Yeolsu».",
+      "pt": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – como sua corrente é clara, foi chamada de «Yeolsu».",
+      "fr": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – comme son cours est limpide, on l’appelait « Yeolsu ».",
+      "de": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – weil der Strom klar fließt, nannte man ihn „Yeolsu“.",
+      "id": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – karena alirannya jernih, sungai itu disebut “Yeolsu”.",
+      "th": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – เพราะสายน้ำใส จึงถูกเรียกว่า “ยอลซู”",
+      "zh": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – 因为水流清澈，被称为“列水”。",
+      "ja": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – 流れが澄んでいることから「列水」と呼ばれました。",
+      "ko": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – 물줄기가 맑다고 해서 ‘열수’라고 불렀어요.",
+      "hi": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – धारा साफ़ होने के कारण इसे “योलसू” कहा गया।",
+      "ar": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – سُمّي «يولسو» لأن مجراه صافٍ.",
+      "ru": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – из-за чистого течения реку называли «Ёльсу».",
+      "tr": "(3) “물줄기가 맑게 뻗어 내린다 하여 '열수'라 했고” – akıntısı berrak olduğu için “Yeolsu” denirdi."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-hangang-1-3",
+     "section": "read",
+     "type": "long",
+     "q": "조운을 통해 경강에서 일어난 일로 맞는 것을 고르십시오.",
+     "options": [
+      "진을 설치하고 수비하던 병사가 모두 사라졌다.",
+      "많은 상인이 모여 하나의 경제권이 만들어졌다.",
+      "충주와 원주에 있던 조창이 한양으로 옮겨졌다.",
+      "상인들이 한강 상류로 모두 이동해 마을이 사라졌다."
+     ],
+     "answer": 1,
+     "evidence": "조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다",
+     "why": {
+      "en": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – through grain transport many merchants gathered at Gyeonggang and formed one economic zone.",
+      "vi": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – nhờ chuyển vận thóc, nhiều thương nhân tụ về Gyeonggang và hình thành một vùng kinh tế.",
+      "es": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – con el transporte de grano muchos mercaderes se reunieron en Gyeonggang y formaron una zona económica.",
+      "pt": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – com o transporte de grãos muitos mercadores se reuniram em Gyeonggang e formaram uma zona econômica.",
+      "fr": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – grâce au transport des grains, de nombreux marchands se réunirent à Gyeonggang et formèrent une zone économique.",
+      "de": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – durch den Getreidetransport versammelten sich viele Händler in Gyeonggang und bildeten einen Wirtschaftsraum.",
+      "id": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – lewat pengangkutan hasil bumi, banyak pedagang berkumpul di Gyeonggang dan membentuk satu kawasan ekonomi.",
+      "th": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – ด้วยการขนส่งข้าว พ่อค้าจำนวนมากมารวมกันที่คย็องกังและเกิดเป็นเขตเศรษฐกิจหนึ่ง",
+      "zh": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – 通过漕运，许多商人聚集到京江，形成了一个经济圈。",
+      "ja": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – 漕運を通じて京江に多くの商人が集まり、一つの経済圏ができました。",
+      "ko": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – 조운 덕분에 경강에 상인이 많이 모여 하나의 경제권이 생겼어요.",
+      "hi": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – अनाज-परिवहन से कई व्यापारी ग्योंगगांग में जुटे और एक आर्थिक क्षेत्र बन गया।",
+      "ar": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – بفضل نقل الحبوب اجتمع تجار كثيرون في غيونغغانغ وتكوّنت منطقة اقتصادية واحدة.",
+      "ru": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – благодаря перевозке зерна в Кёнган собралось много купцов и сложился единый экономический район.",
+      "tr": "(2) “조운을 통해 경강에 많은 상인이 모이며 하나의 경제권이 형성되었다” – tahıl taşımacılığıyla Gyeonggang’a çok tüccar toplandı ve tek bir ekonomik bölge oluştu."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-hangang-2",
+   "type": "medium",
+   "text": "조선 말에는 프랑스와 미국이 한강과 강화도에 침입했고, 개항을 한 후에는 증기선이 한강에서 운항하기도 하였다. 1900년에는 한국 최초의 근대식 철교인 한강철교가 완공되었고, 1916년에는 최초의 인도교가 가설되었다. 1912년, 1920년, 1925년에는 큰 홍수가 났었는데, 특히 1925년의 을축년 대홍수로 인해 한강 유역이 수몰되는 등의 큰 피해를 입었다. 광복 후에는 한국 전쟁 때 한강철교와 인도교가 파괴되었고, 이후 재건되었다. 1970년에는 잠실지역의 하중도를 육지로 만드는 공사가 시작되어 육지와 연결됐고, 잠실지역이 개발되었다. 이 과정에서 남류하던 흐름을 끊으면서 하적호인 석촌호수가 생겨났다. 근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다. 이에 한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다. 이후 수위를 유지하기 위한 수중보인 잠실보와 신곡보가 건설되었다. 2007년에 서울시는 한강 르네상스 프로젝트를 발표했다. 이에 따라 한강에서 수상택시 운영이 이뤄지고 있고, 공원 조성사업으로 한강공원의 개발사업 등이 이뤄지고 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "한강",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%95%9C%EA%B0%95&oldid=42027587",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42027587,
+    "edit": "trích 11 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-hangang-2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "한강의 수질은 근대화 이후에도 계속 깨끗하게 유지되었다.",
+      "한강의 수질이 나빠져서 한강종합개발사업이 중단되었다.",
+      "수질이 나빠진 것은 한강철교가 파괴되었기 때문이다.",
+      "근대화와 산업화로 한강의 수질이 심각하게 나빠졌다."
+     ],
+     "answer": 3,
+     "evidence": "근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다",
+     "why": {
+      "en": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – modernization and industrialization seriously worsened the Han River’s water quality.",
+      "vi": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – hiện đại hóa và công nghiệp hóa làm chất lượng nước sông Hán xấu đi nghiêm trọng.",
+      "es": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – la modernización y la industrialización empeoraron gravemente la calidad del agua del Han.",
+      "pt": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – a modernização e a industrialização pioraram muito a qualidade da água do rio Han.",
+      "fr": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – la modernisation et l’industrialisation ont gravement dégradé la qualité de l’eau du fleuve Han.",
+      "de": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – Modernisierung und Industrialisierung verschlechterten die Wasserqualität des Han stark.",
+      "id": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – modernisasi dan industrialisasi memperburuk kualitas air Sungai Han secara serius.",
+      "th": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – ความทันสมัยและอุตสาหกรรมทำให้คุณภาพน้ำแม่น้ำฮันแย่ลงอย่างมาก",
+      "zh": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – 现代化和工业化使汉江的水质严重恶化。",
+      "ja": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – 近代化・産業化で漢江の水質は深刻に悪化しました。",
+      "ko": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – 근대화와 산업화로 한강의 수질이 심하게 나빠졌어요.",
+      "hi": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – आधुनिकीकरण और औद्योगीकरण से हान नदी का पानी बहुत बिगड़ गया।",
+      "ar": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – أدّى التحديث والتصنيع إلى تدهور شديد في جودة مياه نهر هان.",
+      "ru": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – модернизация и индустриализация сильно ухудшили качество воды в реке Хан.",
+      "tr": "(4) “근대화·산업화로 당시 한강의 수질은 심각하게 악화되었다” – modernleşme ve sanayileşme Han Nehri’nin su kalitesini ciddi biçimde bozdu."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-hangang-2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "한강종합개발사업의 결과로 맞는 것을 고르십시오.",
+     "options": [
+      "공원과 올림픽대로가 만들어지고 수질이 좋아졌다.",
+      "한강철교와 최초의 인도교가 처음으로 가설되었다.",
+      "잠실의 하중도가 육지에서 떨어져 섬이 되었다.",
+      "한강에서 수상택시 운항이 처음으로 금지되었다."
+     ],
+     "answer": 0,
+     "evidence": "한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다",
+     "why": {
+      "en": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – the Han River Comprehensive Development created parks, built Olympic-daero and improved the water quality.",
+      "vi": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – dự án phát triển tổng hợp sông Hán tạo công viên, làm đường Olympic và cải thiện chất lượng nước.",
+      "es": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – el desarrollo integral del Han creó parques, construyó la autovía Olympic y mejoró el agua.",
+      "pt": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – o desenvolvimento integral do Han criou parques, construiu a Olympic-daero e melhorou a água.",
+      "fr": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – l’aménagement global du Han a créé des parcs, bâti l’avenue Olympic et amélioré l’eau.",
+      "de": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – die umfassende Erschließung des Han schuf Parks, baute die Olympic-Straße und verbesserte das Wasser.",
+      "id": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – pembangunan terpadu Sungai Han membuat taman, membangun Jalan Olimpiade, dan memperbaiki kualitas air.",
+      "th": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – โครงการพัฒนาแม่น้ำฮันสร้างสวนสาธารณะ ถนนโอลิมปิก และทำให้น้ำดีขึ้น",
+      "zh": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – 汉江综合开发事业建起公园和奥林匹克大路，并改善了水质。",
+      "ja": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – 漢江総合開発事業で公園が造られ、オリンピック大路ができ、水質が改善されました。",
+      "ko": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – 한강종합개발사업으로 공원과 올림픽대로가 생기고 수질이 좋아졌어요.",
+      "hi": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – हान नदी के समग्र विकास से पार्क बने, ओलंपिक मार्ग बना और पानी सुधरा।",
+      "ar": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – أنشأ مشروع التطوير الشامل حدائق وطريق الأولمبياد وحسّن جودة المياه.",
+      "ru": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – комплексное освоение Хан создало парки, построило шоссе Олимпик и улучшило воду.",
+      "tr": "(1) “한강종합개발사업을 통해 공원을 조성하고 올림픽대로가 만들어지고 수질을 개선시켰다” – Han Nehri kapsamlı geliştirme projesi parklar ve Olimpiyat yolunu yaptı, suyu iyileştirdi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-taeyang-1",
+   "type": "medium",
+   "text": "지구를 비롯한 여러 행성과 소행성, 유성, 혜성 등의 천체가 태양을 중심으로 돌고 있다. 지구는 태양을 일정한 궤도로 공전하고 있으며, 그렇기 때문에 지구에서 바라보는 태양은 연중 일정한 궤도를 운행하는 것처럼 보인다. 이 궤도를 황도라 하고 이 운동을 연주운동이라 한다. 지구는 태양을 공전하는 것 외에도 스스로 24시간에 1회 서에서 동으로 자전하기 때문에, 지구 표면에서 관측하는 사람의 눈에는 태양이 동쪽 지평선에서 떠올라 일정 시간 동안 하늘을 서쪽으로 횡단한 뒤 서쪽 지평선 아래로 지는 것처럼 보인다. 태양은 기원전 46억 년경에 탄생되었다. 태양은 중심핵에서 초당 4억 3천만~6억 톤의 수소를 태운다. 태양은 천문학자들에게 있어 한때는 작고 상대적으로 눈에 띄지 않는 별이었으나 이제는 우리 은하 별들 중에서 밝은 축에 드는 존재로 인정되고 있다. 태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다. 총질량 2퍼센트 미만이 산소, 탄소, 네온, 철 같은 무거운 원소들로 이루어져 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "태양",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%83%9C%EC%96%91&oldid=42819203",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42819203,
+    "edit": "trích 9 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-taeyang-1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "지구에서 볼 때 태양이 움직이는 것처럼 보이는 이유를 고르십시오.",
+     "options": [
+      "태양이 지구 주위를 24시간에 한 바퀴 돌고 있기 때문이다.",
+      "지구가 태양을 중심으로 하루에 한 번 공전하기 때문이다.",
+      "지구가 스스로 24시간에 한 번 서에서 동으로 자전하기 때문이다.",
+      "태양이 하루에 한 번 동쪽에서 서쪽으로 이동하기 때문이다."
+     ],
+     "answer": 2,
+     "evidence": "스스로 24시간에 1회 서에서 동으로 자전하기 때문에",
+     "why": {
+      "en": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – because Earth rotates on its own from west to east once every 24 hours.",
+      "vi": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – vì Trái Đất tự quay từ tây sang đông mỗi 24 giờ một vòng.",
+      "es": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – porque la Tierra gira sobre sí misma de oeste a este una vez cada 24 horas.",
+      "pt": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – porque a Terra gira sobre si mesma de oeste para leste uma vez a cada 24 horas.",
+      "fr": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – parce que la Terre tourne sur elle-même d’ouest en est une fois toutes les 24 heures.",
+      "de": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – weil sich die Erde alle 24 Stunden einmal von West nach Ost dreht.",
+      "id": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – karena Bumi berotasi sendiri dari barat ke timur sekali setiap 24 jam.",
+      "th": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – เพราะโลกหมุนรอบตัวเองจากตะวันตกไปตะวันออกหนึ่งรอบทุก 24 ชั่วโมง",
+      "zh": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – 因为地球每24小时自西向东自转一周。",
+      "ja": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – 地球が24時間に1回、西から東へ自転しているからです。",
+      "ko": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – 지구가 24시간에 한 번 서쪽에서 동쪽으로 스스로 돌기 때문이에요.",
+      "hi": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – क्योंकि पृथ्वी हर 24 घंटे में एक बार पश्चिम से पूर्व की ओर घूमती है।",
+      "ar": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – لأن الأرض تدور حول نفسها من الغرب إلى الشرق مرة كل 24 ساعة.",
+      "ru": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – потому что Земля раз в 24 часа вращается вокруг своей оси с запада на восток.",
+      "tr": "(3) “스스로 24시간에 1회 서에서 동으로 자전하기 때문에” – Dünya 24 saatte bir kez batıdan doğuya kendi çevresinde döndüğü için."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-taeyang-1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "태양 질량의 대부분은 산소, 탄소, 철 같은 무거운 원소이다.",
+      "태양 질량의 약 4분의 3은 수소이고 나머지는 대부분 헬륨이다.",
+      "태양 질량의 약 절반은 수소이고 나머지는 모두 헬륨이다.",
+      "태양은 헬륨이 가장 많고 수소는 2퍼센트 미만이다."
+     ],
+     "answer": 1,
+     "evidence": "태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다",
+     "why": {
+      "en": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – about 75% of the Sun’s mass is hydrogen and most of the other 25% is helium.",
+      "vi": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – khoảng 75% khối lượng Mặt Trời là hiđrô, 25% còn lại phần lớn là heli.",
+      "es": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – cerca del 75 % de la masa del Sol es hidrógeno y casi todo el 25 % restante es helio.",
+      "pt": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – cerca de 75% da massa do Sol é hidrogênio e quase todo o 25% restante é hélio.",
+      "fr": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – environ 75 % de la masse du Soleil est de l’hydrogène, et l’essentiel des 25 % restants de l’hélium.",
+      "de": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – etwa 75 % der Sonnenmasse sind Wasserstoff, der Rest von 25 % meist Helium.",
+      "id": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – sekitar 75% massa Matahari adalah hidrogen dan sebagian besar 25% sisanya helium.",
+      "th": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – ประมาณ 75% ของมวลดวงอาทิตย์เป็นไฮโดรเจน ส่วนอีก 25% ส่วนใหญ่เป็นฮีเลียม",
+      "zh": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – 太阳质量约75%是氢，其余25%大部分是氦。",
+      "ja": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – 太陽の質量の約75%は水素で、残りの25%はほとんどヘリウムです。",
+      "ko": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – 태양 질량의 약 75%는 수소이고 나머지 25%는 대부분 헬륨이에요.",
+      "hi": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – सूर्य के द्रव्यमान का लगभग 75% हाइड्रोजन है और बाकी 25% अधिकतर हीलियम है।",
+      "ar": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – نحو 75% من كتلة الشمس هيدروجين ومعظم الـ25% الباقية هيليوم.",
+      "ru": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – около 75% массы Солнца — водород, а большая часть остальных 25% — гелий.",
+      "tr": "(2) “태양 질량의 약 75%는 수소, 나머지 25%는 대부분 헬륨이다” – Güneş’in kütlesinin yaklaşık %75’i hidrojen, kalan %25’in çoğu helyumdur."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-taeyang-2",
+   "type": "long",
+   "text": "태양핵은 태양 반지름 중 중심에서 약 20 ~ 25 % 거리의 영역이다. 태양은 일생 대부분의 기간 동안 양성자-양성자 연쇄 반응이라는 이름의 핵융합으로 에너지를 만든다. 이 과정을 통해 수소는 헬륨으로 변환된다. 중심핵은 핵융합을 통해 감지 가능한 수준의 열을 만드는 유일한 장소이다. 태양 중심에서 반지름 24퍼센트 지점까지 태양 에너지의 99퍼센트가 생산되고 반지름 30퍼센트 지점에서 융합 작용은 거의 멈춘다. 30퍼센트부터 최외곽까지 나머지 부분은 중심핵과 핵 바로 바깥 층에서 바깥으로 전달되는 에너지로 가열된다. 핵에서 융합을 통해 만들어진 에너지는 층 여러개를 통과한 뒤 광구에 도착하고, 햇빛 또는 입자들의 운동 에너지 형태로 우주로 달아난다. 태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다. 중심핵에서의 융합 속도는 ‘자기 수정적 균형 상태’에 있다. 융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며 중심핵 위층의 무게에 거슬러 근소하게 팽창하고, 융합 속도는 감소하며 섭동 상태는 원래대로 복구된다. 융합 속도가 조금 줄어들면 중심핵은 차가워지면서 조금 쭈그러들고, 융합 속도는 상승하면서 원래 상태로 복귀한다. 따라서 감마선이 태양 표면까지 닿는 데에는 오랜 시간이 걸린다. 이 ‘양성자의 여행 시간’은 약 1만 ~ 1만 7천 년이다. 대류권 바깥층부터 투명한 광구 ‘표면’까지 마지막 여행을 한 후 광자는 가시광선 형태로 태양을 탈출한다. 태양핵에 있는 감마선 하나는 우주로 탈출하기 직전에 수백만 가시광선 형태의 광자로 바뀐다. 중성미자들도 핵에서 일어난 융합작용으로 방출되나 광자와는 달리 중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다. 오랜 기간 동안 태양에서 만들어진 중성미자의 개수는 예상치 1천 분의 1에 불과했다. 최근 중성미자 진동 효과를 발견함으로써 이 불일치에 대한 의문이 해결되었다. 태양은 이론상 예측된 양과 같은 중성미자를 방출하나 중성미자 감지기들이 방출량의 2/3를 놓쳤으며 이는 중성미자들이 맛깔을 바꾸어 놓았기 때문이다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "태양",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%83%9C%EC%96%91&oldid=42819203",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42819203,
+    "edit": "trích 19 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-taeyang-2-1",
+     "section": "read",
+     "type": "long",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "단위 부피당 일률이 매우 높아서 에너지를 많이 만든다.",
+      "중심핵 바깥층에서 대부분의 핵융합이 일어나기 때문이다.",
+      "감마선이 곧바로 우주로 빠져나가기 때문에 에너지가 많다.",
+      "태양이 엄청나게 커서 막대한 에너지를 만들어 낸다."
+     ],
+     "answer": 3,
+     "evidence": "태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다",
+     "why": {
+      "en": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – the Sun makes huge energy not because power per unit volume is high but because the Sun itself is enormous.",
+      "vi": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – Mặt Trời tạo ra năng lượng khổng lồ không phải vì công suất trên mỗi đơn vị thể tích cao mà vì bản thân nó quá lớn.",
+      "es": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – el Sol produce muchísima energía no por su alta potencia por volumen, sino porque es enorme.",
+      "pt": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – o Sol produz enorme energia não por alta potência por volume, mas por ser enorme.",
+      "fr": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – le Soleil produit tant d’énergie non par une forte puissance volumique, mais parce qu’il est énorme.",
+      "de": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – die Sonne erzeugt viel Energie nicht wegen hoher Leistung pro Volumen, sondern weil sie riesig ist.",
+      "id": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – Matahari menghasilkan energi besar bukan karena daya per volume tinggi, melainkan karena ukurannya sangat besar.",
+      "th": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – ดวงอาทิตย์ผลิตพลังงานมหาศาลไม่ใช่เพราะกำลังต่อปริมาตรสูง แต่เพราะตัวมันใหญ่มาก",
+      "zh": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – 太阳产生巨大能量不是因为单位体积功率高，而是因为太阳本身极其巨大。",
+      "ja": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – 太陽が莫大なエネルギーを生むのは、単位体積あたりの出力が高いからではなく、太陽自体がきわめて大きいからです。",
+      "ko": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – 태양이 엄청난 에너지를 만드는 것은 단위 부피당 힘이 세서가 아니라 태양 자체가 아주 크기 때문이에요.",
+      "hi": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – सूर्य इतनी ऊर्जा इसलिए नहीं बनाता कि प्रति इकाई आयतन शक्ति अधिक है, बल्कि इसलिए कि वह स्वयं विशाल है।",
+      "ar": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – تنتج الشمس طاقة هائلة لا لارتفاع القدرة لكل وحدة حجم بل لأنها ضخمة جدًا.",
+      "ru": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – Солнце вырабатывает огромную энергию не из-за высокой мощности на единицу объёма, а потому что оно само огромно.",
+      "tr": "(4) “태양이 막대한 에너지를 생산하는 이유는 단위 부피당 일률이 높아서가 아니라 태양 자체가 엄청나게 크기 때문이다” – Güneş’in devasa enerji üretmesi birim hacim başına gücün yüksekliğinden değil, kendisinin çok büyük olmasındandır."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-taeyang-2-2",
+     "section": "read",
+     "type": "long",
+     "q": "중심핵의 융합 속도가 일정하게 유지되는 이유를 고르십시오.",
+     "options": [
+      "융합이 빨라지면 핵이 팽창해 속도가 줄고, 느려지면 반대가 되기 때문이다.",
+      "핵 바깥층에서 열을 계속 식혀 주기 때문이다.",
+      "융합이 빨라질수록 중심핵이 더 차가워지기 때문이다.",
+      "중성미자가 핵의 열을 모두 가져가 버리기 때문이다."
+     ],
+     "answer": 0,
+     "evidence": "융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며",
+     "why": {
+      "en": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – if fusion speeds up the core heats and expands, which slows fusion; if it slows, the opposite happens.",
+      "vi": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – nếu phản ứng nhanh lên, lõi nóng và giãn ra làm phản ứng chậm lại; nếu chậm đi thì ngược lại.",
+      "es": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – si la fusión se acelera, el núcleo se calienta y se expande, lo que la frena; si se frena, ocurre lo contrario.",
+      "pt": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – se a fusão acelera, o núcleo aquece e se expande, o que a desacelera; se desacelera, ocorre o oposto.",
+      "fr": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – si la fusion s’accélère, le cœur chauffe et se dilate, ce qui la ralentit ; si elle ralentit, c’est l’inverse.",
+      "de": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – beschleunigt sich die Fusion, heizt sich der Kern auf und dehnt sich aus, was sie bremst; umgekehrt genauso.",
+      "id": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – jika fusi menguat, inti memanas dan mengembang sehingga fusi melambat; jika melambat, terjadi sebaliknya.",
+      "th": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – ถ้าฟิวชันเร็วขึ้น แกนร้อนและขยายตัวจนฟิวชันช้าลง ถ้าช้าลงก็เป็นตรงกันข้าม",
+      "zh": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – 聚变加快时核心变热膨胀，聚变随之减慢；聚变变慢则相反。",
+      "ja": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – 融合が速くなると中心核が熱くなって膨張し、融合は遅くなります。遅くなると逆になります。",
+      "ko": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – 융합이 빨라지면 중심핵이 뜨거워져 팽창하고 융합이 느려지며, 느려지면 반대가 돼요.",
+      "hi": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – यदि संलयन तेज़ हो तो कोर गरम होकर फैलता है और संलयन धीमा पड़ता है; धीमा हो तो उल्टा होता है।",
+      "ar": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – إذا تسارع الاندماج سخن القلب وتمدّد فيتباطأ الاندماج، وإذا تباطأ حدث العكس.",
+      "ru": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – если синтез ускоряется, ядро нагревается и расширяется, и синтез замедляется; если замедляется — наоборот.",
+      "tr": "(1) “융합 속도가 약간 빨라지면 중심핵은 더 뜨겁게 가열되며” – füzyon hızlanırsa çekirdek ısınıp genişler ve füzyon yavaşlar; yavaşlarsa tersi olur."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-taeyang-2-3",
+     "section": "read",
+     "type": "long",
+     "q": "중성미자에 대한 설명으로 맞는 것을 고르십시오.",
+     "options": [
+      "광자처럼 태양을 벗어나는 데 오랜 시간이 걸린다.",
+      "핵융합이 일어나지 않는 바깥 층에서만 만들어진다.",
+      "물질과 거의 반응하지 않아 태양을 곧바로 떠날 수 있다.",
+      "예상보다 훨씬 많이 만들어져서 불일치가 생겼다."
+     ],
+     "answer": 2,
+     "evidence": "중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다",
+     "why": {
+      "en": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – neutrinos barely interact with matter, so they can leave the Sun immediately.",
+      "vi": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – hạt neutrino hầu như không tương tác với vật chất nên có thể rời Mặt Trời ngay lập tức.",
+      "es": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – los neutrinos casi no interactúan con la materia, así que pueden salir del Sol de inmediato.",
+      "pt": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – os neutrinos quase não interagem com a matéria, por isso podem deixar o Sol imediatamente.",
+      "fr": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – les neutrinos interagissent à peine avec la matière et quittent donc aussitôt le Soleil.",
+      "de": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – Neutrinos wechselwirken kaum mit Materie und können die Sonne sofort verlassen.",
+      "id": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – neutrino hampir tidak berinteraksi dengan materi sehingga bisa langsung meninggalkan Matahari.",
+      "th": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – นิวทริโนแทบไม่ทำปฏิกิริยากับสสาร จึงออกจากดวงอาทิตย์ได้ทันที",
+      "zh": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – 中微子几乎不与物质相互作用，所以能立刻离开太阳。",
+      "ja": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – ニュートリノは物質とほとんど反応しないため、すぐに太陽を離れられます。",
+      "ko": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – 중성미자는 물질과 거의 반응하지 않아서 태양을 바로 떠날 수 있어요.",
+      "hi": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – न्यूट्रिनो पदार्थ से लगभग क्रिया नहीं करते, इसलिए सूर्य को तुरंत छोड़ सकते हैं।",
+      "ar": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – النيوترينوات بالكاد تتفاعل مع المادة فتغادر الشمس فورًا.",
+      "ru": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – нейтрино почти не взаимодействуют с веществом и поэтому сразу покидают Солнце.",
+      "tr": "(3) “중성미자들은 물질과 거의 상호 반응하지 않아 태양을 즉시 떠날 수 있다” – nötrinolar maddeyle neredeyse etkileşmediğinden Güneş’i hemen terk eder."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-taeyang-3",
+   "type": "short",
+   "text": "지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며 지구의 날씨 및 기후를 만든다. 인류는 선사 시대 이래로 태양이 지구에 미치는 막대한 영향 및 중요성을 알고 있었으며 일부 문화권에서는 태양을 신으로 숭배하기도 했다. 태양에 대한 정확한 과학적 지식의 발달 속도는 느렸으며 19세기까지도 천문학자들은 태양의 물리적 조성 및 에너지 원천에 알아낸 것들이 별로 많지 않았다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "태양",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%83%9C%EC%96%91&oldid=42819203",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42819203,
+    "edit": "trích 3 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-taeyang-3-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "태양이 지구에 미치는 영향은 19세기에 처음 알려졌다.",
+      "햇빛 에너지는 광합성을 일으켜 거의 모든 생명체의 생존을 가능하게 한다.",
+      "일부 문화권에서는 태양을 신으로 숭배한 적이 없다.",
+      "태양에 대한 과학적 지식은 선사 시대에 빠르게 발달했다."
+     ],
+     "answer": 1,
+     "evidence": "지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며",
+     "why": {
+      "en": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – sunlight reaching Earth drives photosynthesis and makes almost all life on Earth possible.",
+      "vi": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – ánh sáng Mặt Trời đến Trái Đất gây ra quang hợp và giúp hầu hết sinh vật sống được.",
+      "es": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – la luz solar que llega a la Tierra impulsa la fotosíntesis y hace posible casi toda la vida.",
+      "pt": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – a luz solar que chega à Terra impulsiona a fotossíntese e torna possível quase toda a vida.",
+      "fr": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – la lumière du Soleil déclenche la photosynthèse et rend possible presque toute la vie sur Terre.",
+      "de": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – das Sonnenlicht treibt die Photosynthese an und ermöglicht fast alles Leben auf der Erde.",
+      "id": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – cahaya Matahari yang tiba di Bumi memicu fotosintesis dan memungkinkan hampir semua kehidupan.",
+      "th": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – แสงอาทิตย์ที่มาถึงโลกทำให้เกิดการสังเคราะห์แสงและทำให้สิ่งมีชีวิตเกือบทั้งหมดอยู่ได้",
+      "zh": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – 到达地球的阳光引发光合作用，使地球上几乎所有生命得以生存。",
+      "ja": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – 地球に届いた日光は光合成を起こし、ほぼすべての生き物の生存を可能にします。",
+      "ko": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – 지구에 닿은 햇빛은 광합성을 일으켜 거의 모든 생명체가 살 수 있게 해요.",
+      "hi": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – पृथ्वी पर पहुँची धूप प्रकाश-संश्लेषण कराती है और लगभग सभी जीवों का जीवन संभव बनाती है।",
+      "ar": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – ضوء الشمس الواصل إلى الأرض يدفع التمثيل الضوئي ويتيح الحياة لكل الكائنات تقريبًا.",
+      "ru": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – солнечный свет запускает фотосинтез и делает возможной почти всю жизнь на Земле.",
+      "tr": "(2) “지구에 도착한 햇빛 에너지는 식물의 광합성을 일으켜 거의 모든 지구상 생명체의 생존을 가능하게 하며” – Dünya’ya ulaşan güneş ışığı fotosentezi başlatır ve neredeyse tüm yaşamı mümkün kılar."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-taeyang-4",
+   "type": "medium",
+   "text": "태양풍이 만들어 낸 성간 매질 속 거품 구조인 태양권은 태양계 내에서 가장 거대한 구조이다. 태양은 백색광을 내지만 지구 표면에서 볼 때 파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다. 빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다. 태양의 절대 등급은 +4.83이나 지구에 매우 가깝기 때문에 겉보기 등급은 -26.74로 아주 밝게 보인다. 태양은 우리 은하 중심을 약 24,000~26,000광년 거리에 두고, 은하계 북극 방향에서 볼 때 시계 방향으로 약 2억 2천 5백만~2억 5천만 년에 1회 돌고 있다. 태양은 현재 우리 은하 오리온 팔의 안쪽 경계 내 국부 거품 영역의 국부 항성간 구름 속을 여행하고 있다. 태양에서 17광년 이내 가까운 별 50개 중 태양은 네 번째로 무거운 별이다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "태양",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%83%9C%EC%96%91&oldid=42819203",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42819203,
+    "edit": "trích 7 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-4-ko2-taeyang-4-1",
+     "section": "read",
+     "type": "medium",
+     "q": "태양이 지구에서 노랗게 보일 수 있는 이유를 고르십시오.",
+     "options": [
+      "태양이 실제로 노란색 빛만 내기 때문이다.",
+      "태양이 지구에 너무 가까이 있기 때문이다.",
+      "대기가 노란색 빛만 통과시키기 때문이다.",
+      "파란색 빛이 대기에서 산란되기 때문이다."
+     ],
+     "answer": 3,
+     "evidence": "파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다",
+     "why": {
+      "en": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – because blue light is scattered by the atmosphere.",
+      "vi": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – vì ánh sáng xanh bị khí quyển tán xạ.",
+      "es": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – porque la luz azul se dispersa en la atmósfera.",
+      "pt": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – porque a luz azul é espalhada pela atmosfera.",
+      "fr": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – parce que la lumière bleue est diffusée par l’atmosphère.",
+      "de": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – weil blaues Licht in der Atmosphäre gestreut wird.",
+      "id": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – karena cahaya biru dihamburkan oleh atmosfer.",
+      "th": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – เพราะแสงสีน้ำเงินกระเจิงในบรรยากาศ",
+      "zh": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – 因为蓝光在大气中被散射。",
+      "ja": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – 青い光が大気で散乱されるからです。",
+      "ko": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – 파란 빛이 대기에서 흩어지기 때문이에요.",
+      "hi": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – क्योंकि नीली रोशनी वायुमंडल में बिखर जाती है।",
+      "ar": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – لأن الضوء الأزرق يتشتت في الغلاف الجوي.",
+      "ru": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – потому что голубой свет рассеивается в атмосфере.",
+      "tr": "(4) “파란색 빛이 일으키는 대기 산란 때문에 노란색으로 보일 수 있다” – çünkü mavi ışık atmosferde saçılır."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-4-ko2-taeyang-4-2",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "태양 빛이 지구에 도달하는 데에는 약 8분 19초가 걸린다.",
+      "태양은 우리 은하의 중심에서 가까운 곳에 있다.",
+      "태양은 가까운 별 50개 중에서 가장 무거운 별이다.",
+      "태양은 우리 은하를 1년에 한 바퀴 돌고 있다."
+     ],
+     "answer": 0,
+     "evidence": "빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다",
+     "why": {
+      "en": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – it takes about 8 minutes 19 seconds for sunlight to reach Earth.",
+      "vi": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – ánh sáng Mặt Trời mất khoảng 8 phút 19 giây để đến Trái Đất.",
+      "es": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – la luz del Sol tarda unos 8 minutos y 19 segundos en llegar a la Tierra.",
+      "pt": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – a luz do Sol leva cerca de 8 minutos e 19 segundos para chegar à Terra.",
+      "fr": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – la lumière du Soleil met environ 8 minutes 19 secondes pour atteindre la Terre.",
+      "de": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – das Sonnenlicht braucht etwa 8 Minuten 19 Sekunden bis zur Erde.",
+      "id": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – cahaya Matahari butuh sekitar 8 menit 19 detik untuk sampai ke Bumi.",
+      "th": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – แสงอาทิตย์ใช้เวลาประมาณ 8 นาที 19 วินาทีจึงมาถึงโลก",
+      "zh": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – 阳光到达地球大约需要8分19秒。",
+      "ja": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – 太陽の光が地球に届くまで約8分19秒かかります。",
+      "ko": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – 햇빛이 지구까지 오는 데 약 8분 19초가 걸려요.",
+      "hi": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – सूर्य की रोशनी को पृथ्वी तक पहुँचने में लगभग 8 मिनट 19 सेकंड लगते हैं।",
+      "ar": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – يستغرق وصول ضوء الشمس إلى الأرض نحو 8 دقائق و19 ثانية.",
+      "ru": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – свету от Солнца нужно около 8 минут 19 секунд, чтобы дойти до Земли.",
+      "tr": "(1) “빛이 태양을 출발하여 이 거리를 지나 지구까지 오는 데에는 약 8분 19초가 걸린다” – Güneş ışığının Dünya’ya ulaşması yaklaşık 8 dakika 19 saniye sürer."
+     }
+    }
+   ]
+  }
+ ]
+}

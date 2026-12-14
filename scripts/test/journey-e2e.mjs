@@ -190,7 +190,7 @@ async function j1(h) {
   h.ok(await h.wait('.pl-result', 8000), 'kiểm tra đầu vào có kết quả');
   h.ok(!(await softAskShown(h)), 'không hỏi nhắc học ngay sau kiểm tra đầu vào (chưa phải bài học)');
   await h.click('.pl-result a[href="#/path"]', { wait: 1200 });
-  await h.click('a.path-cta', { wait: 1200 });
+  await h.click('a.path-cta, a[data-path-cta]', { wait: 1200 }); // khung cũ / khung Stitch (cờ ux1 + lv2_kill, #3758)
   await h.click('.dayv2-steps a[data-step="learn"]', { wait: 1200 });
   h.ok(await learnLesson(h), 'xong bài học đầu tiên (Học từ mới)');
   const stat = await page.locator('#learnStats').textContent().catch(() => '');

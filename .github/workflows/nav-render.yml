@@ -28,3 +28,6 @@ jobs:
           node scripts/test/nav-render.mjs $LX_IN1
         env:
           LX_IN1: ${{ github.event.inputs.base || 'https://lexkite.com/app/' }}
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: { name: nav-render, path: out/nav-render/, retention-days: 7, if-no-files-found: ignore }

@@ -160,7 +160,6 @@ jobs:
           CF_POOL: ${{ secrets.CF_POOL }}
           # 30/10: kho khoá miễn phí (chủ nạp) – ai-pool tuyến 'gem' (Gemini 2.5 Flash: soạn + dịch vi + giám khảo B) và 'groq' (gpt-oss-120b giám khảo A, llama-3.3-70b giám khảo C) đứng trước cf2
           GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
           CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}
           VIMG_POOL_SKIP: '0'
           LX_VI_AI3: ${{ github.event.inputs.vi_ai3 || vars.LX_VI_AI3 || '0' }}   # làn vi-AI3 (02/12)
@@ -190,7 +189,6 @@ jobs:
           LX_IN2: ${{ github.event.inputs.batch }}
           CF_POOL: ${{ secrets.CF_POOL }}
           GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
           CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}
           VIMG_POOL_SKIP: '0'
           VIMG_CF_USE_CF2: '0'

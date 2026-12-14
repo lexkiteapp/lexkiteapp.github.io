@@ -245,7 +245,7 @@ final class CallVectorTests: XCTestCase {
             var ls = strings(i["ls"])
             var flt = CallList.filter(stored: ls[CallList.fltKey])
             func shown(_ st: String, _ o: JSON) {
-                r.eq(render(o["title"]), vi(.callUiGoiChoAmaCarlos), "\(id) \(st) title"); r.eq(render(o["intro"]), vi(.callUiCuocGoiVideoLuyen), "\(id) \(st) intro")
+                r.eq(render(o["title"]), vi(.callUiGoiChoAB).replacingOccurrences(of: "{a}", with: TeacherPhoto.name("ama")).replacingOccurrences(of: "{b}", with: TeacherPhoto.name("carlos")), "\(id) \(st) title"); r.eq(render(o["intro"]), vi(.callUiCuocGoiVideoLuyen), "\(id) \(st) intro")
                 r.eq(render(o["filter"]?["label"]), vi(.callUiLocTheoKyThi), "\(id) \(st) filter label")
                 let b = o["filter"]?.list("buttons") ?? []
                 r.eq(b.map { $0.s("group") }, CallList.groups, "\(id) \(st) groups")
@@ -283,7 +283,7 @@ final class CallVectorTests: XCTestCase {
         for c in V["ring"]?.array ?? [] {
             let id = c.s("id"), i = c["input"] ?? .null, o = c["out"] ?? .null
             guard let s = all.first(where: { $0.id == i.s("call") }) else {
-                r.check(o.t("list"), "\(id): an unknown id shows the list"); r.eq(render(o["title"]), vi(.callUiGoiChoAmaCarlos), "\(id) list title"); continue
+                r.check(o.t("list"), "\(id): an unknown id shows the list"); r.eq(render(o["title"]), vi(.callUiGoiChoAB).replacingOccurrences(of: "{a}", with: TeacherPhoto.name("ama")).replacingOccurrences(of: "{b}", with: TeacherPhoto.name("carlos")), "\(id) list title"); continue
             }
             r.eq(render(o["title"]), names[s.id] ?? s.title, "\(id) title"); r.eq(o.strs("lv"), [s.lv, s.title], "\(id) level + title")
             r.eq(o.s("teacher"), s.teacherName, "\(id) teacher"); r.eq(o.s("role"), s.role, "\(id) role")
@@ -511,7 +511,7 @@ final class CallVectorTests: XCTestCase {
                 if let sm = st["summary"] { if let S = summary { summaryOK(&r, tag, S, sm, names) } else { r.check(false, "\(tag) a summary") } }
                 if let rw = st["rewards"]?.array {
                     r.eq(rw.count, summary == nil ? 0 : 1, "\(tag) rewards")
-                    if let S = summary, let w = rw.first { r.eq(S.reward, ["spoken": w.i("spoken"), "xp": w.i("xp")], "\(tag) reward") }
+                    if let S = summary, let w = rw.first { r.eq(S.reward, ["spoken": w.i("spoken"), "talks": w.i("talks"), "xp": w.i("xp")], "\(tag) reward") }
                 }
                 if !savedCards.isEmpty || st["cards"] != nil {
                     let want = st.list("cards")
@@ -552,7 +552,7 @@ final class CallVectorTests: XCTestCase {
         for _ in 0..<E.depth(coffee) { session.tapOption(0) }
         rig.flush()
         guard case .summary(let S)? = rig.ended else { return XCTFail("the call ends with its summary") }
-        XCTAssertEqual(S.reward, ["spoken": 0, "xp": 10])
+        XCTAssertEqual(S.reward, ["spoken": 0, "talks": E.depth(coffee), "xp": 10])
         XCTAssertEqual(S.recap.notes, [.speak])
         XCTAssertEqual(S.cards.count, coffee.phrases.count)
         XCTAssertTrue(rig.writes.isEmpty, "a call writes no stored choice by itself")

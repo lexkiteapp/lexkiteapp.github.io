@@ -6,7 +6,7 @@ on:
     - cron: '41 6 * * *'
   workflow_dispatch:
     inputs:
-      only: { description: 'Tuyến: gem,groq,wai', default: 'gem,groq,wai' }
+      only: { description: 'Tuyến: gem,wai', default: 'gem,wai' }
   pull_request:
     paths:
       - 'functions/api/_aichain.js'
@@ -30,9 +30,8 @@ jobs:
         with: { node-version: 22 }
       - run: node scripts/ai-golden/run.mjs --only "$LX_IN1" --out reports/ai-golden.json
         env:
-          LX_IN1: ${{ github.event.inputs.only || 'gem,groq,wai' }}
+          LX_IN1: ${{ github.event.inputs.only || 'gem,wai' }}
           GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
           CF_POOL: ${{ secrets.CF_POOL }}
           CF_POOL_HOLD: ${{ vars.CF_POOL_HOLD }}
       - if: always()

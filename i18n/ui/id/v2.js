@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"Grup set",
 "Nhập bộ thẻ Anki":"Impor dek Anki",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Impor dek Anki (.apkg) kamu sebagai set untuk belajar dan mengulang.",
-"Nhập vai với Carlos":"Bermain peran dengan Carlos",
 "Nhớ lâu":"Ingatan tetap",
 "Nên luyện tiếp":"Latihan berikutnya",
 "Nên ôn ngay":"DISARANKAN SEKARANG",

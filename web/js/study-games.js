@@ -13,7 +13,7 @@
     const { accent, emptySource, head, mean, norm, picOk, pool, practiceDone, runQuiz, srcName } = H;
   function runMatch(src) {
     const list = pool(src).filter(w => w.vi);
-    const items = shuffle(list).slice(0, 6);
+    const items = window.Distract ? Distract.distinct(shuffle(list), 6) : shuffle(list).slice(0, 6); // không hai từ cùng nghĩa trong một ván
     if (items.length < 3) return emptySource(src);
     const tiles = shuffle([...items.map(w => ({ id: w.word, label: w.word, kind: 'en' })), ...items.map(w => ({ id: w.word, label: mean(w), kind: 'vi' }))]);
     const t0 = performance.now();
@@ -32,6 +32,7 @@
       if (!sel) { sel = b; b.classList.add('sel'); Sfx.pop(); return; }
       if (sel === b) { b.classList.remove('sel'); sel = null; return; }
       const a = tiles[+sel.dataset.i];
+      if (a.kind === t.kind) { sel.classList.remove('sel'); sel = b; b.classList.add('sel'); Sfx.pop(); return; } // chạm ô cùng cột (từ → từ khác) = đổi ý, không phải ghép sai
       if (a.id === t.id && a.kind !== t.kind) {
         lat[t.id] = Math.round(performance.now() - tDone); tDone = performance.now(); Sfx.answer(true, { el: b }); sel.classList.add('gone'); b.classList.add('gone'); sel = null; left--;
         if (!left) done();
@@ -41,7 +42,7 @@
       }
     });
     async function done() {
-      clearInterval(timer);
+      clearInterval(timer); if (window.PlayBlitz && PlayBlitz.miss) items.filter(w => wrongW.has(w.word)).forEach(PlayBlitz.miss);
       const time = +((performance.now() - t0) / 1000 + misses).toFixed(1);
       const best = state.game.best.match;
       const xp = Game.xpFor('game', { right: items.length - Math.min(misses, items.length), total: items.length }); // không thưởng tốc độ – kỷ lục giờ vẫn có huy hiệu Tia chớp
@@ -86,7 +87,8 @@
       $('#model').onclick = () => speak(w.word, accent(), w.audio);
       $('#modelSlow').onclick = () => speak(w.word, accent(), w.audio, true);
       // Từ ngoài thư viện (vd. mở từ add-on): tự tra phiên âm UK/US, nghĩa và bản ghi phát âm
-      if (!w.ipa || !w.vi || !w.audio) Dict.quick(w.word).then(d => {
+      if (!w.ipa || !w.vi || !w.audio) Dict.quick(w.word).then(d0 => {
+        const d = Dict.asForm(d0, w.word);
         if (!d || !d.found || items[i] !== w) return;
         w.ipa = w.ipa || d.ipa || ''; w.ipaUS = w.ipaUS || d.ipaUS || ''; w.vi = w.vi || d.vi || ''; w.audio = w.audio || d.audio || '';
         const ip = $('#ipaW'); if (ip) ip.innerHTML = w.ipaUS && w.ipaUS !== w.ipa ? `🇬🇧 ${esc(w.ipa)} · 🇺🇸 ${esc(w.ipaUS)}` : esc(w.ipa || '');

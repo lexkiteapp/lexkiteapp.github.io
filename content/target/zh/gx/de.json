@@ -1,0 +1,674 @@
+{
+ "copula-shi-basic": {
+  "t": "是 – sein (identifizieren)",
+  "x": "是 verbindet zwei Nomen und sagt, dass das eine das andere ist, wie „ist“ oder „bin“ im Deutschen. Muster: Subjekt + 是 + Nomen: \"他是我的朋友。\" (Er ist mein Freund.) \"这是一本书。\" (Das ist ein Buch.) \"我是学生。\" (Ich bin Student.) Vor einem Adjektiv steht kein 是, denn Adjektive funktionieren ohne es. Häufiger Fehler: \"我是很高兴。\" ist falsch; sag \"我很高兴。\" Zur Verneinung steht 不 vor 是: \"她不是老师。\" Tipp: 是 nur vor einem Nomen verwenden, wie ein Gleichheitszeichen."
+ },
+ "you-possession": {
+  "t": "有 – haben, besitzen",
+  "x": "有 bedeutet haben oder besitzen und drückt auch aus, dass etwas existiert. Muster: Subjekt + 有 + Objekt, das Objekt folgt direkt auf das Verb: \"她有一辆新车。\" (Sie hat ein neues Auto.) \"你有时间吗？\" (Hast du Zeit?) \"我有两个哥哥。\" (Ich habe zwei ältere Brüder.) Häufiger Fehler: 是 statt „haben“, etwa \"我是一只猫。\"; richtig ist \"我有一只猫。\" 有 wird nie mit 不 verneint, sondern mit 没有: \"我没有钱。\" Tipp: Frag dich, ob du „sein“ oder „haben“ meinst."
+ },
+ "meiyou-not-have": {
+  "t": "没有 – nicht haben",
+  "x": "没有 ist die Verneinung von 有 und bedeutet „nicht haben“ oder „kein … haben“. Muster: Subjekt + 没有 + Objekt: \"他没有手机。\" (Er hat kein Handy.) \"我们今天没有课。\" (Wir haben heute keinen Unterricht.) \"我没有姐姐。\" (Ich habe keine ältere Schwester.) In der Rede entfällt 有 oft vor einem Verb, vor einem einfachen Objekt bleiben beide Zeichen. Häufiger Fehler: 有 mit 不 verneinen, etwa \"我不有姐姐。\"; richtig ist \"我没有姐姐。\" Tipp: 有 steht immer mit 没, nie mit 不. Lerne 没有 als Block."
+ },
+ "zai-location": {
+  "t": "在 – sich befinden, an/in/auf",
+  "x": "在 sagt, wo sich eine Person oder Sache befindet. Muster: Subjekt + 在 + Ort: \"他在学校。\" (Er ist in der Schule.) \"手机在包里。\" (Das Handy ist in der Tasche.) \"我的妈妈在家。\" (Meine Mutter ist zu Hause.) 在 bedeutet schon „sich befinden“, daher steht kein 是 davor. Häufiger Fehler: 是 für einen Ort, etwa \"我的妈妈是家。\"; richtig ist \"我的妈妈在家。\" Verneinung mit 不在: \"她不在这儿。\" Tipp: 是 sagt, was etwas ist, 在 sagt, wo es ist."
+ },
+ "svo-basic-order": {
+  "t": "Wortstellung Subjekt + Verb + Objekt",
+  "x": "Chinesische Sätze folgen derselben Grundreihenfolge wie deutsche Hauptsätze: wer, die Handlung, dann das Betroffene. Muster: Subjekt + Verb + Objekt, ohne Endungen am Verb: \"她吃米饭。\" (Sie isst Reis.) \"弟弟看电视。\" (Mein jüngerer Bruder sieht fern.) \"我喝茶。\" (Ich trinke Tee.) Häufiger Fehler: das Objekt vor dem Verb, etwa \"我茶喝。\"; richtig ist \"我喝茶。\" Zeitwörter wie 今天 stehen vor dem Verb: \"我今天喝茶。\" Tipp: Halte das Verb neben seinem Objekt, dann stimmt die Reihenfolge."
+ },
+ "ma-yes-no-question": {
+  "t": "吗 – Partikel für Ja/Nein-Fragen",
+  "x": "吗 macht aus einer Aussage eine Ja/Nein-Frage. Muster: Aussage + 吗？, die Wortstellung bleibt gleich: \"你喜欢咖啡吗？\" (Magst du Kaffee?) \"他在家吗？\" (Ist er zu Hause?) \"你是学生吗？\" (Bist du Student?) 吗 steht ganz am Satzende. Häufiger Fehler: 吗 in der Satzmitte, etwa \"你吗是学生？\"; richtig ist \"你是学生吗？\" 吗 nie mit einem Fragewort wie 什么 verwenden: \"你想吃什么？\" Tipp: Antworte mit dem Verb, z. B. 是 oder 不是, 有 oder 没有."
+ },
+ "ne-follow-up-question": {
+  "t": "呢 – und du? / wo ist …?",
+  "x": "呢 ist eine leichte Partikel für kurze Rückfragen im Sinne von „und was ist mit …?“. Muster: Thema + 呢？ Nach einer Aussage stellt sie dieselbe Frage zu einem neuen Thema: \"我喝茶，你呢？\" (Ich trinke Tee, und du?) \"我很好，你呢？\" (Mir geht es gut, und dir?) Allein nach einem Nomen fragt sie nach dem Ort: \"我的书呢？\" (Wo ist mein Buch?) Häufiger Fehler: 吗 statt 呢, etwa \"我很好，你吗？\"; richtig ist \"我很好，你呢？\" Tipp: 呢 nur nach einer ersten Aussage oder einem Thema."
+ },
+ "question-words-what-who": {
+  "t": "什么, 谁 – was, wer",
+  "x": "Chinesische Fragewörter bleiben an der Stelle der Antwort und wandern nicht nach vorn. Muster: Subjekt + Verb + 什么/谁？: \"这是什么？\" (Was ist das?) \"他是谁？\" (Wer ist er?) \"你想吃什么？\" (Was möchtest du essen?) Häufiger Fehler: 吗 an eine Frage mit Fragewort hängen, etwa \"你想吃什么吗？\"; richtig ist \"你想吃什么？\" 谁 steht für Personen, 什么 für Dinge; nach dem Namen fragt man \"你叫什么？\" Tipp: Ersetze den unbekannten Teil der Antwort durch 什么 oder 谁."
+ },
+ "question-words-where-when": {
+  "t": "哪儿, 什么时候 – wo, wann",
+  "x": "哪儿 fragt nach dem Ort, 什么时候 nach der Zeit. Sie stehen an der Stelle der Antwort. 什么时候 steht vor dem Verb: \"商店什么时候开门？\" (Wann öffnet der Laden?) 哪儿 folgt auf 去 oder 在: \"你住在哪儿？\" (Wo wohnst du?) \"你去哪儿？\" (Wohin gehst du?) Häufiger Fehler: 吗 anhängen, etwa \"你去哪儿吗？\"; richtig ist \"你去哪儿？\" Tipp: Eine Frage mit 哪儿 oder 什么时候 ist schon vollständig, also nie 吗. Antworte an derselben Stelle: \"我去学校。\" (Ich gehe zur Schule.)"
+ },
+ "question-words-how-why": {
+  "t": "怎么, 为什么 – wie, warum",
+  "x": "怎么 fragt, wie etwas gemacht wird, 为什么 fragt nach dem Grund. Beide stehen vor dem Verb: \"去车站怎么走？\" (Wie komme ich zum Bahnhof?) \"你为什么哭？\" (Warum weinst du?) \"这个字怎么读？\" (Wie liest man dieses Zeichen?) Häufiger Fehler: 为什么 statt 怎么, etwa \"这个字为什么读？\"; das heißt „warum“, richtig ist \"这个字怎么读？\" Nach diesen Wörtern kein 吗; 不 steht nach 为什么: \"你为什么不吃？\" Tipp: 怎么 fragt nach der Methode, 为什么 nach der Ursache."
+ },
+ "bu-negation": {
+  "t": "不 – nicht (Verben und Adjektive)",
+  "x": "不 verneint ein Verb oder Adjektiv, für Gewohnheiten, Vorlieben, Gegenwart und Zukunft. Muster: Subjekt + 不 + Verb/Adj: \"他不累。\" (Er ist nicht müde.) \"今天不热。\" (Heute ist es nicht heiß.) \"我不喝咖啡。\" (Ich trinke keinen Kaffee.) 不 steht direkt vor dem verneinten Wort. Häufiger Fehler: 不 nach dem Verb oder mit 是 als Hilfe, etwa \"我喝不咖啡。\" oder \"我不是喝咖啡。\"; richtig ist \"我不喝咖啡。\" Tipp: Vor einem vierten Ton wird 不 im zweiten Ton gesprochen, geschrieben bleibt 不."
+ },
+ "mei-negation-past": {
+  "t": "没 – nicht (vergangene Handlungen)",
+  "x": "没 sagt, dass eine Handlung nicht stattfand oder noch nicht stattgefunden hat. Muster: Subjekt + 没 + Verb, ohne 了 nach dem Verb: \"他没吃早饭。\" (Er hat nicht gefrühstückt.) \"我没看见她。\" (Ich habe sie nicht gesehen.) \"昨天我没去学校。\" (Gestern war ich nicht in der Schule.) Häufiger Fehler: 不 für Vergangenes, etwa \"昨天我不去学校。\"; richtig ist \"昨天我没去学校。\" Auch \"他没吃了早饭\" ist falsch. Tipp: 没 für Nichtgeschehenes, 不 für Gewohnheiten und Pläne."
+ },
+ "de-possession": {
+  "t": "的 – Besitz und Attribut",
+  "x": "的 verbindet den Besitzer mit dem Besessenen, ähnlich dem deutschen Genitiv. Muster: Besitzer + 的 + Nomen: \"那是老师的电脑。\" (Das ist der Computer des Lehrers.) \"她的名字很好听。\" (Ihr Name klingt schön.) \"这是我朋友的书。\" (Das ist das Buch meines Freundes.) Häufiger Fehler: 的 nach einem Personennomen weglassen, etwa \"这是我朋友书\"; richtig ist \"这是我朋友的书。\" 的 steht nach dem Besitzer, nie davor: \"这是我的书。\" Tipp: Bei engen Verwandten kann 的 entfallen, z. B. \"我妈妈\", bei Freunden und Dingen bleibt es."
+ },
+ "measure-ge-general": {
+  "t": "个 – das allgemeine Zählwort",
+  "x": "Zwischen Zahl und Nomen braucht Chinesisch ein Zählwort; 个 ist das häufigste. Muster: Zahl + 个 + Nomen: \"教室里有五个学生。\" (Im Klassenzimmer sind fünf Schüler.) \"请给我一个杯子。\" (Bitte geben Sie mir eine Tasse.) \"我有三个问题。\" (Ich habe drei Fragen.) Häufiger Fehler: das Zählwort weglassen, etwa \"我有三问题。\"; richtig ist \"我有三个问题。\" Immer erst die Zahl, dann 个, also ist \"我有个三问题\" falsch. Tipp: Im Zweifel ist 个 für Personen und viele Alltagsdinge eine sichere Wahl."
+ },
+ "measure-ben-bei-zhang": {
+  "t": "本, 杯, 张 – besondere Zählwörter",
+  "x": "Viele Nomen brauchen ein besonderes Zählwort statt 个. 本 steht für Bücher, 杯 für Getränke in Tasse oder Glas, 张 für flache Dinge wie Papier, Tickets und Tische. Muster: Zahl + 本/杯/张 + Nomen: \"请给我一杯茶。\" (Bitte geben Sie mir eine Tasse Tee.) \"桌子上有一张纸。\" (Auf dem Tisch liegt ein Blatt Papier.) \"我想买两本书。\" (Ich möchte zwei Bücher kaufen.) Häufiger Fehler: 个 für alles, etwa \"我喝一个水。\"; richtig ist \"我喝一杯水。\" Tipp: Lerne jedes Nomen mit seinem Zählwort."
+ },
+ "numbers-one-to-hundred": {
+  "t": "Zahlen bis hundert",
+  "x": "Die Zahlen von elf bis neunundneunzig bestehen aus Ziffern und 十, das System ist sehr regelmäßig. Zehn ist 十, elf 十一, zwanzig 二十, achtundzwanzig 二十八, also „zwei Zehner plus acht“. Muster: Zehnerziffer + 十 + Einerziffer: \"这本书九十块。\" (Dieses Buch kostet neunzig Yuan.) \"他今年三十五岁。\" (Er ist dieses Jahr fünfunddreißig.) \"我们班有二十八个人。\" (In unserer Klasse sind achtundzwanzig Leute.) Häufiger Fehler: 十 weglassen, etwa \"他今年三五岁。\"; richtig ist \"他今年三十五岁。\" Tipp: erst die Ziffer, dann 十, dann die nächste Ziffer."
+ },
+ "liang-two-counting": {
+  "t": "两 vs. 二 – „zwei“ vor Zählwörtern",
+  "x": "Vor einem Zählwort heißt „zwei“ 两, nicht 二. Muster: 两 + Zählwort + Nomen: \"桌子上有两杯水。\" (Auf dem Tisch stehen zwei Gläser Wasser.) \"我买了两本书。\" (Ich habe zwei Bücher gekauft.) \"我有两个孩子。\" (Ich habe zwei Kinder.) Häufiger Fehler: 二 vor einem Zählwort, etwa \"我有二个孩子。\"; richtig ist \"我有两个孩子。\" 二 verwendest du beim Zählen, in Telefonnummern und in größeren Zahlen wie 十二 oder 二十. Tipp: Wird ein Nomen gezählt, nimm 两 und nicht 二."
+ },
+ "dates-and-weekdays": {
+  "t": "Datum und Wochentage",
+  "x": "Chinesische Daten gehen vom Großen zum Kleinen: erst Monat, dann Tag. 月 steht für den Monat, 号 für den Tag; der Monat bekommt eine Zahl: 一月, 二月 usw. Wochentage sind 星期 plus Zahl, Sonntag ist 星期天: \"明天星期六。\" (Morgen ist Samstag.) \"我的生日是十月十号。\" (Mein Geburtstag ist am zehnten Oktober.) \"今天是五月三号。\" (Heute ist der dritte Mai.) Häufiger Fehler: Tag vor Monat, etwa \"今天是三号五月。\"; richtig ist \"今天是五月三号。\" Tipp: Datum und Wochentag brauchen meist weder 是 noch 在."
+ },
+ "clock-time-expressions": {
+  "t": "Uhrzeit angeben",
+  "x": "点 steht für die Stunde, 分 für Minuten, 半 für halb. Muster: Zahl + 点 + Zahl + 分 oder Zahl + 点半: \"电影九点十分开始。\" (Der Film beginnt um zehn nach neun.) \"我七点起床。\" (Ich stehe um sieben auf.) \"现在是八点半。\" (Es ist jetzt halb neun.) Häufiger Fehler: die Uhrzeit nach dem Verb, etwa \"我起床七点。\"; richtig ist \"我七点起床。\" 半 steht nicht vor der Stunde, also nicht \"半八点\". Tipp: Zeitangaben stehen vor dem Verb und beantworten „wann“."
+ },
+ "hen-adjective-predicate": {
+  "t": "很 – sehr, bei Adjektiven",
+  "x": "Chinesische Adjektive wirken wie Verben und brauchen kein 是. In einer einfachen Aussage steht das Adjektiv meist nach 很, das hier ein leichtes Wort ist und oft nur „ist“ statt „sehr“ bedeutet. Muster: Subjekt + 很 + Adj: \"天气很冷。\" (Das Wetter ist sehr kalt.) \"我的房间很小。\" (Mein Zimmer ist sehr klein.) \"这个菜很好吃。\" (Dieses Gericht schmeckt sehr gut.) Häufiger Fehler: 是 ergänzen, etwa \"这个菜是很好吃。\"; richtig ist \"这个菜很好吃。\" Auch 很 nach dem Adjektiv, etwa \"天气冷很\", ist falsch. Tipp: kein 是 vor Adjektiven, 很 steht zuerst."
+ },
+ "ye-also": {
+  "t": "也 – auch",
+  "x": "也 bedeutet „auch“ und steht nach dem Subjekt, vor dem Verb. Muster: Subjekt + 也 + Verb: \"她也喜欢音乐。\" (Sie mag auch Musik.) \"我妹妹也在这儿。\" (Meine jüngere Schwester ist auch hier.) \"我也是学生。\" (Ich bin auch Student.) Häufiger Fehler: 也 nach 是 oder am Satzanfang, etwa \"我是也学生。\" oder \"也我是学生。\"; richtig ist \"我也是学生。\" Mit 不 lautet die Reihenfolge 也不: \"我也不去。\" Tipp: 也 steht immer direkt vor dem Verb oder Adjektiv, auf das es sich bezieht."
+ },
+ "dou-all": {
+  "t": "都 – alle, beide",
+  "x": "都 bedeutet „alle“ oder „beide“ und bezieht sich auf eine schon genannte Gruppe. Muster: Pluralsubjekt + 都 + Verb: \"他们都是老师。\" (Sie sind alle Lehrer.) \"我们都想去。\" (Wir wollen alle gehen.) \"这些书我都有。\" (Ich habe alle diese Bücher.) 都 steht nach dem Gruppenwort und vor dem Verb. Häufiger Fehler: 都 vorn oder hinten, etwa \"都我们想去。\" oder \"我们想去都。\"; richtig ist \"我们都想去。\" Tipp: Stehen 也 und 都 zusammen, kommt erst 也, dann 都: \"我们也都去。\""
+ },
+ "xiang-want-to": {
+  "t": "想 – wollen, möchten, denken an",
+  "x": "想 zeigt, dass du etwas tun willst oder möchtest. Muster: Subjekt + 想 + Verb: \"她想去北京。\" (Sie möchte nach Peking fahren.) \"我想喝水。\" (Ich möchte Wasser trinken.) \"我不想吃肉。\" (Ich möchte kein Fleisch essen.) Das Verb folgt direkt auf 想, nichts steht dazwischen. Häufiger Fehler: ein zusätzliches Wort nach 想, etwa \"我想会喝水。\" oder \"我想要喝水。\"; richtig ist \"我想喝水。\" Zur Verneinung 不想, nicht 没想. Tipp: 想 ist weicher als 要, es klingt wie „ich möchte“."
+ },
+ "yao-want-need": {
+  "t": "要 – wollen, brauchen, werden",
+  "x": "要 kann „etwas wollen“, „etwas brauchen“ oder „etwas vorhaben“ bedeuten. Mit einem Nomen heißt es „wollen“: \"你要什么颜色？\" (Welche Farbe möchtest du?) Mit einem Verb heißt es „müssen“ oder „werden“: \"明天我要上班。\" (Morgen muss ich zur Arbeit.) Muster: Subjekt + 要 + Nomen/Verb: \"我要一杯咖啡。\" (Ich möchte einen Kaffee.) Häufiger Fehler: 想 nach 要, etwa \"我要想一杯咖啡。\"; richtig ist \"我要一杯咖啡。\" Tipp: Zum Ablehnen nimm 不想, nicht 不要, das „nicht!“ heißt."
+ },
+ "hui-learned-skill": {
+  "t": "会 – können (erlernte Fähigkeit)",
+  "x": "会 sagt, dass du etwas kannst, weil du es gelernt hast. Muster: Subjekt + 会 + Verb: \"他会开车。\" (Er kann Auto fahren.) \"你会做饭吗？\" (Kannst du kochen?) \"我不会游泳。\" (Ich kann nicht schwimmen.) 不 steht vor 会, nicht danach. Häufiger Fehler: falsche Wortstellung bei „wie gut man spricht“, etwa \"我会说中文很好。\"; richtig ist \"我中文说得很好。\" Auch \"他会不开车\" ist falsch; sag \"他不会开车。\" Tipp: 会 steht für Erlerntes wie Schwimmen, Autofahren und Sprachen."
+ },
+ "neng-ability-permission": {
+  "t": "能 – können (Fähigkeit, Erlaubnis)",
+  "x": "能 bedeutet „können“ im Sinne von „in der Lage sein“ oder „dürfen“ in einer Situation. Muster: Subjekt + 能 + Verb: \"你明天能来吗？\" (Kannst du morgen kommen?) \"我今天不能喝酒。\" (Heute kann ich keinen Alkohol trinken.) \"这儿能拍照吗？\" (Darf man hier fotografieren?) Die Verneinung 不能 steht vor 能 selbst. Häufiger Fehler: das Verb verneinen, etwa \"我今天能不喝酒。\"; richtig ist \"我今天不能喝酒。\" Eine Wahlfrage nutzt 能不能 ohne 吗: \"这儿能不能拍照？\" Tipp: 会 ist erlernte Fähigkeit, 能 eine Situation."
+ },
+ "le-completed-action": {
+  "t": "了 – abgeschlossene Handlung",
+  "x": "了 direkt nach einem Verb zeigt, dass die Handlung abgeschlossen ist. Muster: Verb + 了 + Objekt: \"他买了一件衣服。\" (Er hat ein Kleidungsstück gekauft.) \"我们看了电影。\" (Wir haben einen Film gesehen.) \"我吃了早饭。\" (Ich habe gefrühstückt.) 了 ist für sich kein Vergangenheitszeichen, es markiert, dass die Handlung ihr Ende erreicht hat. Häufiger Fehler: 了 doppeln, etwa \"我吃早饭了了。\"; richtig ist \"我吃了早饭。\" Verneinung mit 没 ohne 了: \"我没吃早饭。\" Tipp: Ein 了 nach dem Verb genügt meist, wenn ein einfaches Objekt folgt."
+ },
+ "sentence-final-le-change": {
+  "t": "了 – Zustandsänderung am Satzende",
+  "x": "了 am Satzende zeigt, dass sich eine Lage geändert hat und nun anders ist. Muster: Satz + 了: \"我饿了。\" (Ich habe jetzt Hunger.) \"现在九点了。\" (Es ist schon neun Uhr.) \"天黑了。\" (Es ist dunkel geworden.) Der Satz beschreibt den neuen Zustand, daher steht oft kein 很 oder anderes Gradwort. Häufiger Fehler: 很 vor 了, etwa \"天黑很了\" oder \"我饿很了\"; richtig sind \"天黑了。\" und \"我饿了。\" Tipp: Frag dich, ob etwas anders ist als vorher; wenn ja, beende den Satz mit 了."
+ },
+ "zai-progressive": {
+  "t": "在 – Marker für laufende Handlung",
+  "x": "在 steht direkt vor einem Verb und zeigt, dass die Handlung gerade abläuft. Formel: Subjekt + 在 + Verb, ohne zusätzliches 是 oder 着. Es beantwortet „Was machst du gerade?“ und wird oft mit 呢 am Ende freundlicher. Beispiele: \"妈妈在做饭。\" (Mama kocht gerade.) \"我在等朋友。\" (Ich warte auf einen Freund.) \"他们在开会。\" (Sie sind in einer Besprechung.) Häufiger Fehler: 是 ergänzen oder 在 am Ende wiederholen, etwa 他是在看书 oder 妈妈在做饭在. Sag \"他在看书。\" (Er liest.) Tipp: Verneinung mit 没 vor 在: \"他没在看书。\" (Er liest nicht.)"
+ },
+ "he-and-gen-with": {
+  "t": "和 / 跟 – und, mit",
+  "x": "和 verbindet zwei Nomen wie „und“. 跟 heißt „mit“ und verknüpft eine Person mit der Handlung. Muster: Nomen + 和 + Nomen oder Subjekt + 跟 + Person + (一起) + Verb. 和 verbindet nur Nomen oder Pronomen, nie ganze Sätze. Beispiele: \"我有一个哥哥和一个姐姐。\" (Ich habe einen älteren Bruder und eine ältere Schwester.) \"她跟我一起学中文。\" (Sie lernt mit mir Chinesisch.) \"我和你一起去。\" (Du und ich gehen zusammen.) Häufiger Fehler: das Verb vor 一起, etwa 我和你去一起. Sag \"我和你一起去。\" Tipp: 一起 steht immer vor dem Verb."
+ },
+ "zhe-na-demonstratives": {
+  "t": "这 / 那 – dies und das",
+  "x": "这 heißt „dies“ für Nahes, 那 heißt „das“ für Entfernteres. Allein stehen sie mit 是: 这/那 + 是 + Nomen. Vor einem Nomen brauchen sie ein Zählwort wie 个 oder 本: 这/那 + Zählwort + Nomen. Beispiele: \"这是我的手机。\" (Das ist mein Handy.) \"那个人是谁？\" (Wer ist diese Person?) \"这本书很好。\" (Dieses Buch ist sehr gut.) Häufiger Fehler: das Zählwort weglassen, etwa 这书很好 oder 这人是谁. Sag \"这本书很好。\" Tipp: 个 ist im Zweifel am sichersten; die Plurale sind 这些 und 那些."
+ },
+ "ji-duoshao-how-many": {
+  "t": "几 / 多少 – wie viele, wie viel",
+  "x": "Beide Wörter fragen nach einer Menge. 几 erwartet eine kleine Zahl, meist unter zehn, und braucht immer ein Zählwort: 几 + Zählwort + Nomen. 多少 passt für jede Menge, das Zählwort ist optional: 多少 + Nomen. Beispiele: \"你家有几口人？\" (Wie viele Personen hat deine Familie?) \"这件衣服多少钱？\" (Wie viel kostet dieses Kleidungsstück?) \"你们班有多少学生？\" (Wie viele Schüler hat eure Klasse?) Häufiger Fehler: 几 für Geld oder große Mengen, etwa 你有几个钱. Sag \"你有多少钱？\" (Wie viel Geld hast du?) Tipp: Im Zweifel 多少, und immer bei Preisen."
+ },
+ "qing-polite-request": {
+  "t": "请 – höfliche Bitten",
+  "x": "请 heißt „bitte“ und steht am Anfang einer Bitte oder Einladung. Formel: 请 + Verb, mit optionaler Person: 请 + 你 + Verb. Es dient zum Anbieten, Einladen und um Hilfe zu bitten. Beispiele: \"请喝茶。\" (Bitte trinken Sie Tee.) \"请再说一遍。\" (Bitte sagen Sie es noch einmal.) \"请坐。\" (Bitte setzen Sie sich.) Häufiger Fehler: 请 am Ende wiederholen oder das Objekt falsch stellen, etwa 请你坐下来请 oder 请再一遍说. Sag \"请再说一遍。\" Tipp: Für eine weichere Bitte hänge 一下 an das Verb, z. B. 请等一下 (Bitte warten Sie einen Moment)."
+ },
+ "yidianr-a-little": {
+  "t": "一点儿 – ein bisschen",
+  "x": "一点儿 heißt „ein wenig“ oder „ein bisschen“. Nach einem Adjektiv schwächt es ab oder vergleicht: Adj + 一点儿. Nach einem Verb markiert es eine kleine Menge: Verb + 一点儿 + Nomen. Mit 有 davor zeigt 有一点儿 + Adj ein leicht negatives Gefühl. Beispiele: \"我会说一点儿英语。\" (Ich kann ein bisschen Englisch.) \"这个菜有一点儿辣。\" (Dieses Gericht ist ein wenig scharf.) \"请说慢一点儿。\" (Bitte sprechen Sie etwas langsamer.) Häufiger Fehler: die Teile vertauschen, etwa 请说慢点一儿. Sag \"请说慢一点儿。\" Tipp: 一点儿 folgt dem Adjektiv, 有一点儿 steht davor."
+ },
+ "zuoyou-approximate": {
+  "t": "左右 – ungefähr, etwa",
+  "x": "左右 steht nach einer Zahl oder Menge und bedeutet „ungefähr“ oder „etwa“. Formel: Zahl + Zählwort + 左右. Es passt zu Alter, Uhrzeiten, Entfernungen, Gewichten und Preisen. Es folgt der ganzen Wendung und steht nie vor der Zahl. Beispiele: \"他三十岁左右。\" (Er ist etwa dreißig Jahre alt.) \"我们八点左右出发。\" (Wir fahren gegen acht Uhr los.) \"这本书一百块左右。\" (Dieses Buch kostet etwa hundert Yuan.) Häufiger Fehler: 左右 vor der Zahl, etwa 他左右三十岁. Sag \"他三十岁左右。\" Tipp: 左右 nicht mit 大约 in derselben Wendung kombinieren, eines genügt."
+ },
+ "hao-bu-hao-confirm": {
+  "t": "好吗 – um Zustimmung bitten",
+  "x": "好吗 wird an einen Vorschlag gehängt, um zu fragen, ob der Hörer einverstanden ist. Formel: Vorschlag，好吗？ mit einem Komma vor 好吗. Der Hörer antwortet 好 oder 好的 zur Zustimmung oder 不太好 mit einem Grund. Es ist höflich und freundlich, oft bei Bitten und Einladungen. Beispiele: \"今天早点儿睡，好吗？\" (Lass uns heute früh schlafen gehen, ja?) \"你来我家，好吗？\" (Kommst du zu mir, ja?) \"我们明天去，好吗？\" (Gehen wir morgen, einverstanden?) Häufiger Fehler: doppelte Fragewörter, etwa 好吗吗 oder 是吗好. Sag \"我们明天去，好吗？\" Tipp: 好不好 bedeutet dasselbe."
+ },
+ "time-before-verb": {
+  "t": "Zeitwörter vor dem Verb",
+  "x": "Im Chinesischen stehen Zeitwörter wie 今天, 明天 und 晚上 vor dem Verb, nie danach. Formel: Subjekt + Zeit + Verb. Das Zeitwort kann auch den Satz eröffnen: Zeit + Subjekt + Verb. Bei mehreren Zeitwörtern geht es vom Großen zum Kleinen: 每天早上七点. Beispiele: \"他明天去上海。\" (Er fährt morgen nach Shanghai.) \"我们晚上看电影。\" (Abends sehen wir einen Film.) \"我每天早上七点起床。\" (Ich stehe jeden Morgen um sieben auf.) Häufiger Fehler: die Zeit am Ende, etwa 我去上海明天. Sag \"我明天去上海。\" Tipp: Chinesische Verben ändern sich nie nach der Zeit."
+ },
+ "place-before-verb": {
+  "t": "在 + Ort vor dem Verb",
+  "x": "Um zu sagen, wo eine Handlung stattfindet, steht 在 + Ort vor dem Verb. Formel: Subjekt + 在 + Ort + Verb. Das ist anders als im Deutschen, wo der Ort oft am Ende steht. Die Ortsangabe folgt einem Zeitwort und steht direkt vor dem Verb. Beispiele: \"他在家吃饭。\" (Er isst zu Hause.) \"孩子们在公园玩。\" (Die Kinder spielen im Park.) \"我在公司工作。\" (Ich arbeite in der Firma.) Häufiger Fehler: der Ort nach dem Verb, etwa 我工作在公司 oder 他吃饭在家. Sag \"我在公司工作。\" Tipp: Merke die Reihenfolge Wer, Wann, Wo, Was tun."
+ },
+ "name-and-nationality": {
+  "t": "Name und Herkunft nennen",
+  "x": "Mit 叫 nennst du deinen Namen, mit 是 plus 人 sagst du, woher du kommst. Formel: Subjekt + 叫 + Name，是 + Land + 人. 叫 und 是 sind getrennte Verben und stehen nie nebeneinander. Fragen: 你叫什么名字？ und 你是哪国人？ Beispiele: \"她叫王美，是北京人。\" (Sie heißt Wang Mei und kommt aus Peking.) \"你是哪国人？\" (Aus welchem Land kommst du?) \"我是中国人。\" (Ich bin Chinese.) Häufiger Fehler: beide Verben verbinden, etwa 我叫是小明. Sag \"我叫小明。\" (Ich heiße Xiao Ming.) Tipp: Land + 人 geht mit jedem Land, z. B. 美国人 oder 日本人."
+ },
+ "zenmeyang-opinion": {
+  "t": "怎么样 – nach Meinungen fragen",
+  "x": "怎么样 fragt „wie ist es?“ oder „wie findest du es?“ und holt Meinungen oder Neuigkeiten ein. Formel: Thema + 怎么样？ Das Thema steht zuerst, das Fragewort braucht weder 是 noch 吗. Nach einem Vorschlag fragt es auch nach Zustimmung. Beispiele: \"天气怎么样？\" (Wie ist das Wetter?) \"你的工作怎么样？\" (Wie läuft deine Arbeit?) \"这家店怎么样？\" (Wie ist dieser Laden?) Häufiger Fehler: 吗 oder 是 ergänzen, etwa 这家店怎么样吗 oder 这家店是怎么样. Sag \"这家店怎么样？\" Tipp: Ein Fragewort macht den Satz schon zur Frage, 吗 ist nie nötig."
+ },
+ "guo-past-experience": {
+  "t": "过 – etwas schon einmal getan haben",
+  "x": "过 steht direkt nach einem Verb und sagt, dass du diese Erfahrung irgendwann gemacht hast. Formel: Subjekt + Verb + 过 (+ Objekt). Die Verneinung ist 没(有) + Verb + 过, die Frage endet auf 吗 oder nutzt 有没有. Beispiele: \"你学过游泳吗？\" (Hast du schon mal schwimmen gelernt?) \"我从来没坐过飞机。\" (Ich bin noch nie geflogen.) \"他去过北京。\" (Er war schon in Peking.) Häufiger Fehler: 了 zur Verneinung mit 过, etwa 我没有吃过了寿司. Sag \"我没吃过寿司。\" (Ich habe noch nie Sushi gegessen.) Tipp: Die Häufigkeit steht vor dem Objekt: 去过三次北京."
+ },
+ "zhe-continuing-state": {
+  "t": "着 – ein andauernder Zustand",
+  "x": "着 folgt einem Verb und zeigt einen fortdauernden Zustand wie Halten, Tragen oder Stehen. Formel: Subjekt + Verb + 着 (+ Objekt). Es kann auch zwei Verben verbinden, wobei das erste beschreibt, wie das zweite geschieht: Verb1 + 着 + Verb2. Kein 了 am selben Verb. Beispiele: \"她手里拿着一本书。\" (Sie hält ein Buch in der Hand.) \"他笑着对我说话。\" (Er sprach lächelnd mit mir.) \"门开着。\" (Die Tür ist offen.) Häufiger Fehler: 了 nach 着, etwa 他穿着了一件红衣服. Sag \"他穿着一件红衣服。\" (Er trägt ein rotes Hemd.) Tipp: Die Verneinung ist 没 + Verb + 着."
+ },
+ "bi-comparison-basic": {
+  "t": "比 – zwei Dinge vergleichen",
+  "x": "比 vergleicht zwei Dinge: A + 比 + B + Adjektiv. Das Adjektiv steht allein, ohne 很 oder 非常. Für den Unterschied folgt 一点儿 (ein wenig) oder 得多 (viel) nach dem Adjektiv. Verneint wird mit 没有 statt 不比. Beispiele: \"我的房间比你的大。\" (Mein Zimmer ist größer als deins.) \"这个比那个便宜一点儿。\" (Dieses ist etwas billiger als jenes.) \"他比我高得多。\" (Er ist viel größer als ich.) Häufiger Fehler: 很 im 比-Satz, etwa 今天比昨天很冷. Sag \"今天比昨天冷。\" (Heute ist es kälter als gestern.) Tipp: Verneint: 我没有他高."
+ },
+ "yibian-yibian-simultaneous": {
+  "t": "一边…一边… – zwei Handlungen gleichzeitig",
+  "x": "Dieses Muster verbindet zwei Handlungen, die dieselbe Person gleichzeitig ausführt. Formel: Subjekt + 一边 + Verb1，一边 + Verb2. Beide Teile brauchen 一边, das Subjekt steht nur einmal am Anfang. Beispiele: \"妈妈一边做饭，一边看电视。\" (Mama sieht beim Kochen fern.) \"你不要一边开车，一边打电话。\" (Telefoniere nicht beim Fahren.) \"他一边走路，一边听音乐。\" (Er hört beim Gehen Musik.) Häufiger Fehler: 一边 nur einmal oder das Subjekt wiederholen, etwa 他一边走路，听音乐. Sag \"他一边走路，一边听音乐。\" Tipp: Halte beide Teile kurz."
+ },
+ "yinwei-suoyi-cause-result": {
+  "t": "因为…所以… – Grund und Folge",
+  "x": "因为 leitet den Grund ein, 所以 die Folge. Formel: 因为 + Grund，所以 + Folge. Anders als im Deutschen stehen im Chinesischen meist beide Wörter zusammen. Zuerst kommt der Grund, dann die Folge. Beispiele: \"因为他生病了，所以今天没来上班。\" (Er ist krank, deshalb kam er heute nicht zur Arbeit.) \"我因为太累，所以早早就睡了。\" (Ich war zu müde und ging früh schlafen.) \"因为下雨，所以我们没出去。\" (Weil es regnete, blieben wir drinnen.) Häufiger Fehler: 但是 oder vertauschte Teile, etwa 因为下雨，但是我们没出去. Sag \"因为下雨，所以我们没出去。\" Tipp: 所以 eröffnet die Folge."
+ },
+ "ruguo-jiu-condition": {
+  "t": "如果…就… – wenn … dann",
+  "x": "如果 leitet eine Bedingung ein, 就 das Ergebnis. Formel: 如果 + Bedingung，Subjekt + 就 + Ergebnis. 就 steht nach dem Subjekt und vor dem Verb, nie am Satzanfang. Beispiele: \"如果你想学，我就教你。\" (Wenn du lernen willst, bringe ich es dir bei.) \"如果钱不够，我就不买了。\" (Wenn das Geld nicht reicht, kaufe ich es nicht.) \"如果明天下雨，我们就不去公园。\" (Wenn es morgen regnet, gehen wir nicht in den Park.) Häufiger Fehler: 就 vor das Subjekt oder die Verneinung, etwa 我们不就去公园. Sag \"我们就不去公园。\" Tipp: 就 steht vor 不."
+ },
+ "suiran-danshi-concession": {
+  "t": "虽然…但是… – obwohl … doch",
+  "x": "虽然 nennt eine Tatsache, die du zugibst, 但是 oder 可是 führt den Gegensatz ein. Formel: 虽然 + Satz1，但是 + Satz2. Chinesisch benutzt beide Wörter zusammen. Beispiele: \"虽然我学得不久，但是我说得不错。\" (Obwohl ich noch nicht lange lerne, spreche ich ziemlich gut.) \"虽然路很远，可是我们走得很开心。\" (Obwohl der Weg weit war, gingen wir fröhlich.) \"虽然他很累，但是他还在工作。\" (Er ist müde, arbeitet aber noch.) Häufiger Fehler: 所以 im zweiten Teil, etwa 虽然天气冷，所以他还是出去跑步. Sag \"虽然天气冷，但是他还是出去跑步。\" (Obwohl es kalt ist, geht er trotzdem joggen.) Tipp: Vor 但是 steht ein Komma."
+ },
+ "de-degree-complement": {
+  "t": "得 – wie gut oder wie schnell",
+  "x": "得 verbindet ein Verb mit einer Beschreibung, wie die Handlung ausgeführt wird. Formel: Subjekt + Verb + 得 + Adjektiv, meist mit 很 vor dem Adjektiv. Hat das Verb ein Objekt, wird das Verb wiederholt: Subjekt + Verb + Objekt + Verb + 得 + Adjektiv. Beispiele: \"我哥哥跑得很快。\" (Mein älterer Bruder läuft sehr schnell.) \"你昨天睡得好吗？\" (Hast du gestern gut geschlafen?) \"她唱歌唱得很好。\" (Sie singt sehr gut.) Häufiger Fehler: das Objekt zwischen Verb und 得, etwa 她唱得歌很好 oder 他说汉语得很好. Sag \"他汉语说得很好。\" (Er spricht sehr gut Chinesisch.) Tipp: Verneint: 得不好."
+ },
+ "resultative-wan-finish": {
+  "t": "Verb + 完 – eine Handlung beenden",
+  "x": "完 folgt einem Verb und zeigt, dass die Handlung abgeschlossen ist. Formel: Verb + 完 (+ Objekt). 完 ist hier Teil des Verbs, das Objekt folgt danach. Die Verneinung ist 没 + Verb + 完, ohne 了. Beispiele: \"你吃完饭了吗？\" (Hast du fertig gegessen?) \"这本书我还没看完。\" (Dieses Buch habe ich noch nicht ausgelesen.) \"我写完作业了。\" (Ich habe meine Hausaufgaben fertig.) Häufiger Fehler: das Objekt vor 完 oder 了 in der Verneinung, etwa 我写作业完了 oder 我没写完了作业. Sag \"我没写完作业。\" (Ich habe die Hausaufgaben nicht fertig.) Tipp: 了 darf trotzdem am Satzende stehen."
+ },
+ "resultative-hao-dao-jian": {
+  "t": "Verb + 好/到/见 – Ergebnis einer Handlung",
+  "x": "Manche Verben nehmen direkt dahinter ein kurzes Ergebniswort. 好 heißt gut erledigt oder fertig, 到 heißt Ziel erreicht, 见 heißt wahrgenommen, wie in 看见 und 听见. Formel: Verb + 好/到/见 (+ Objekt). Verneint wird mit 没 + Verb + 到 oder 见, und 了 steht am Ende. Beispiele: \"作业我已经做好了。\" (Meine Hausaufgaben habe ich schon fertig gemacht.) \"我没听见你说什么。\" (Ich habe nicht gehört, was du gesagt hast.) \"我找到我的钥匙了。\" (Ich habe meine Schlüssel gefunden.) Häufiger Fehler: 到 nach dem Objekt, etwa 我找我的钥匙到了 oder 我看了到他. Sag \"我看到他了。\" (Ich habe ihn gesehen.) Tipp: Das Ergebniswort klebt am Verb."
+ },
+ "simple-direction-lai-qu": {
+  "t": "Verb + 来/去 – Richtung",
+  "x": "来 bedeutet zum Sprecher hin, 去 vom Sprecher weg. Sie folgen einem Verb und zeigen die Richtung: Verb + 来/去. Ist ein Ort das Objekt, steht er zwischen Verb und 来/去: Verb + Ort + 来/去. Ein Sachobjekt kann vor oder nach 来/去 stehen. Beispiele: \"她下楼去买东西了。\" (Sie ging nach unten, um etwas zu kaufen.) \"请你把书拿来。\" (Bring bitte das Buch her.) \"他回家来了。\" (Er ist nach Hause gekommen.) Häufiger Fehler: der Ort nach 来 oder 去, etwa 他回来家了 oder 我们去上楼. Sag \"我们上楼去。\" (Gehen wir nach oben.) Tipp: Der Standort des Sprechers entscheidet zwischen 来 und 去."
+ },
+ "ba-basic-object-handling": {
+  "t": "把 – etwas mit einem Objekt tun",
+  "x": "把 zieht das Objekt vor das Verb, um zu zeigen, was man damit tut. Formel: Subjekt + 把 + Objekt + Verb + Ergänzung/了. Das Objekt muss bestimmt sein, und das Verb braucht etwas danach, etwa 了, ein Ergebnis oder eine Richtung. Beispiele: \"他把我的杯子打破了。\" (Er hat meine Tasse zerbrochen.) \"我想把这些衣服洗干净。\" (Ich möchte diese Kleider sauber waschen.) \"我把苹果吃了。\" (Ich habe den Apfel gegessen.) Häufiger Fehler: das Verb vor dem Objekt oder ein nacktes Verb, etwa 我把吃了苹果 oder 我把书看. Sag \"我把书看完了。\" (Ich habe das Buch ausgelesen.) Tipp: 把 betont das Ergebnis."
+ },
+ "bei-passive-intro": {
+  "t": "被 – dem Subjekt widerfährt etwas",
+  "x": "被 zeigt, dass das Subjekt die Handlung erleidet, oft ein unerwünschtes Ereignis. Formel: Betroffener + 被 + (Handelnder) + Verb + Ergänzung/了. Der Handelnde kann entfallen, das Verb braucht ein Ergebnis oder 了, nie ein nacktes Verb. Beispiele: \"他的钱包被偷了。\" (Seine Geldbörse wurde gestohlen.) \"我被老师叫到办公室去了。\" (Ich wurde vom Lehrer ins Büro gerufen.) \"我的杯子被弟弟打破了。\" (Meine Tasse wurde von meinem jüngeren Bruder zerbrochen.) Häufiger Fehler: ein nacktes Verb, etwa 手机被我的哥哥拿. Sag \"手机被我哥哥拿走了。\" (Mein Bruder hat das Handy mitgenommen.) Tipp: 被 passt oft zu schlechten Nachrichten."
+ },
+ "cong-dao-range": {
+  "t": "从…到… – von einem Punkt zum anderen",
+  "x": "从 markiert den Ausgangspunkt, 到 den Endpunkt. Formel: 从 + Anfang + 到 + Ende. Die Wendung steht meist vor dem Verb oder Adjektiv, und 到 kann auch als Verb „ankommen bei“ dienen. Beispiele: \"从这儿到车站不太远。\" (Von hier bis zum Bahnhof ist es nicht allzu weit.) \"我每天从八点工作到五点。\" (Ich arbeite jeden Tag von acht bis fünf.) \"他从家走到学校。\" (Er geht von zu Hause zur Schule.) Häufiger Fehler: 去 statt 到 oder die Dauer am Ende, etwa 他从家走去学校. Sag \"他从家走到学校。\" Tipp: 到 kann auch ein Verb sein."
+ },
+ "li-distance-from": {
+  "t": "离 – Entfernung zwischen zwei Orten",
+  "x": "离 heißt „entfernt von“ und misst den Abstand zwischen zwei Punkten. Formel: A + 离 + B + (很/不) + 远/近. Ein verneintes Adjektiv braucht nur 不, kein 是. Beispiele: \"这儿离火车站有五公里。\" (Von hier zum Bahnhof sind es fünf Kilometer.) \"离考试只有三天了。\" (Bis zur Prüfung sind es nur noch drei Tage.) \"我家离学校很近。\" (Mein Zuhause ist ganz nah an der Schule.) Häufiger Fehler: 从 statt 离, etwa 我家从学校很近. Sag \"我家离学校很近。\" (Mein Zuhause ist nah an der Schule.) Tipp: 从 nimmst du für Bewegung."
+ },
+ "dui-toward-coverb": {
+  "t": "对 – gegenüber einer Person oder Sache",
+  "x": "对 heißt „zu“, „gegenüber“ oder „in Bezug auf“ und richtet eine Haltung oder Handlung auf eine Person oder Sache. Formel: Subjekt + 对 + Person/Sache + Verb/Adjektiv. Die 对-Wendung steht immer vor dem Verb oder Adjektiv. Beispiele: \"他对我很客气。\" (Er ist sehr höflich zu mir.) \"这个工作对身体不好。\" (Diese Arbeit ist nicht gut für die Gesundheit.) \"我对音乐很感兴趣。\" (Ich interessiere mich sehr für Musik.) Häufiger Fehler: die 对-Wendung nach dem Verb oder 很 falsch gesetzt, etwa 我很感兴趣对音乐 oder 老师对我好很. Sag \"老师对我很好。\" (Der Lehrer ist sehr gut zu mir.) Tipp: 对 steht vor dem Verb."
+ },
+ "gei-for-to-coverb": {
+  "t": "给 – jemandem geben oder für jemanden tun",
+  "x": "Als Koverb führt 给 die Person ein, die etwas erhält oder von einer Handlung profitiert. Muster: Subjekt + 给 + Person + Verb (+ Objekt); die 给-Wendung steht vor dem Hauptverb: \"他给我买了一杯咖啡。\" (Er hat mir einen Kaffee gekauft.) \"我想给朋友写一封信。\" (Ich möchte einem Freund einen Brief schreiben.) \"请你给我说一下。\" (Bitte sag es mir.) Häufiger Fehler: die Person nach dem Verb, etwa 我打电话给妈妈每个周末. Sag \"我每个周末都给妈妈打电话。\" (Ich rufe jedes Wochenende meine Mutter an.) Tipp: Denk an 给 als „für“ oder „an“ und setze es direkt vor das Verb."
+ },
+ "gen-with-someone": {
+  "t": "跟 – etwas mit jemandem tun",
+  "x": "跟 heißt „mit“. Es nennt die Person, die bei einer Handlung dabei ist oder mit der man spricht. Muster: Subjekt + 跟 + Person + (一起) + Verb, die 跟-Wendung steht vor dem Verb: \"你可以跟我学汉语。\" (Du kannst mit mir Chinesisch lernen.) \"我跟姐姐住在一起。\" (Ich wohne mit meiner älteren Schwester zusammen.) \"我们跟朋友一起去旅行。\" (Wir reisen zusammen mit Freunden.) Häufiger Fehler: die 跟-Wendung nach dem Verb. Sag \"我跟朋友一起去。\" (Ich gehe mit meinem Freund), nicht 我去跟朋友一起. Tipp: 一起 betont das Gemeinsame; 跟 kann auch nach Verben wie 说话 oder 学习 stehen."
+ },
+ "kuaiyao-le-about-to": {
+  "t": "快要…了 – gleich passiert etwas",
+  "x": "快要…了 sagt, dass etwas sehr bald geschieht. 快要 (oder 快, 就要) steht vor dem Verb und 了 am Ende des Satzes: \"天快要黑了，我们回家吧。\" (Es wird bald dunkel, gehen wir nach Hause.) \"火车快要到了。\" (Der Zug kommt gleich an.) \"他们下个月就要结婚了。\" (Sie heiraten nächsten Monat.) Häufiger Fehler: das 了 am Ende vergessen, etwa 火车快要到. Außerdem passt 快要 nicht zu einer genauen Zeitangabe; dafür 就要: \"明天就要放假了。\" (Morgen beginnen die Ferien.) Tipp: 快要 heißt allgemein „sehr bald“; 就要 darf nach einer genauen Zeit stehen."
+ },
+ "zhengzai-in-progress": {
+  "t": "正在 – eine laufende Handlung",
+  "x": "正在 (oder nur 在) zeigt, dass eine Handlung gerade abläuft. Es steht vor dem Verb, und am Satzende kann 呢 für einen lebhaften Ton stehen: \"他们正在开会。\" (Sie haben gerade eine Besprechung.) \"孩子们在院子里玩呢。\" (Die Kinder spielen im Hof.) \"昨天你打电话时，我正在洗澡。\" (Als du gestern angerufen hast, habe ich gerade geduscht.) Häufiger Fehler: 了 bei einer laufenden Handlung oder das Wort trennen: 我在正做饭. Sag \"我正在做饭。\" (Ich koche gerade.) Tipp: 正在 passt auch zu Szenen in der Vergangenheit, aber hänge nie 了 ans Verb, um den Verlauf zu markieren."
+ },
+ "zai-you-repetition": {
+  "t": "再 und 又 – eine Handlung wiederholen",
+  "x": "再 und 又 heißen beide „wieder“, aber der Zeitbezug unterscheidet sich. 又 steht für eine Wiederholung, die schon geschehen ist (meist mit 了), 再 für eine, die noch nicht geschehen ist: \"今天又下雨了。\" (Heute regnet es schon wieder.) \"请你再说一遍。\" (Bitte sag es noch einmal.) \"他昨天又来了。\" (Er kam gestern wieder.) Häufiger Fehler: 又 für eine künftige Bitte, etwa 明天请又来一次. Sag \"明天请再来一次。\" (Bitte komm morgen noch einmal.) Tipp: 又 blickt auf Geschehenes zurück, 再 voraus auf Geplantes."
+ },
+ "hai-still-also-more": {
+  "t": "还 – noch, auch und zusätzlich",
+  "x": "还 steht vor dem Verb und hat zwei häufige Bedeutungen. Es kann „noch“ heißen und eine anhaltende Lage zeigen, 还没 heißt „noch nicht“. Es kann auch „zusätzlich“ bedeuten: \"他还没起床。\" (Er ist noch nicht aufgestanden.) \"他还在工作。\" (Er arbeitet noch.) \"除了面条，我还想吃饺子。\" (Außer Nudeln möchte ich auch Jiaozi essen.) Häufiger Fehler: 了 bei einem anhaltenden Zustand, etwa 他还在工作了, oder 也 am Ende ergänzen. Sag \"我还要一杯茶。\" (Ich möchte noch eine Tasse Tee.) Tipp: 还 steht direkt vor Verb oder Adjektiv, und 还没 passt zu einer noch nicht geschehenen Handlung."
+ },
+ "xian-ranhou-sequence": {
+  "t": "先…然后… – zuerst, dann",
+  "x": "先…然后… verbindet zwei Handlungen der Reihe nach. 先 steht vor der ersten Handlung, 然后 (oder 再) vor der zweiten: \"你先做作业，然后再玩游戏。\" (Mach zuerst deine Hausaufgaben, dann spiel.) \"他先给我打了电话，然后才来的。\" (Er hat mich erst angerufen und kam dann.) \"先洗手，然后吃饭。\" (Zuerst Hände waschen, dann essen.) Häufiger Fehler: 先 im zweiten Teil wiederholen oder die Reihenfolge umkehren, etwa 先洗手，然后先吃饭. Sag \"先洗手，然后吃饭。\" Tipp: Setze die zuerst geschehende Handlung direkt nach 先 und nie 先 zweimal."
+ },
+ "yijing-already": {
+  "t": "已经…了 – schon erledigt",
+  "x": "已经 heißt „schon“. Es steht vor dem Verb oder Adjektiv, und der Satz endet meist mit 了, um eine abgeschlossene Handlung oder einen geänderten Zustand zu zeigen: \"我已经学了两年汉语了。\" (Ich lerne schon seit zwei Jahren Chinesisch.) \"现在已经十二点了，快睡吧。\" (Es ist schon zwölf Uhr, schlaf jetzt.) \"他已经走了。\" (Er ist schon gegangen.) Häufiger Fehler: 已经 mit Verneinung für „noch nicht“, etwa 他已经没走了. Sag \"他还没走。\" (Er ist noch nicht gegangen.) Nach dem Verb steht 过 oder 了: \"我已经吃过饭了。\" (Ich habe schon gegessen.) Tipp: Für „noch nicht“ nimm 还没, nicht 已经没."
+ },
+ "gang-just-now": {
+  "t": "刚 – gerade eben geschehen",
+  "x": "刚 heißt „gerade“ und zeigt, dass eine Handlung erst vor sehr kurzer Zeit geschah. Es steht vor dem Verb, und danach folgt kein Zeitwort: \"电影刚开始，你就来了。\" (Der Film hatte gerade begonnen, da bist du gekommen.) \"我刚学汉语，说得不太好。\" (Ich lerne erst seit Kurzem Chinesisch und spreche nicht gut.) \"他昨天刚来。\" (Er ist erst gestern angekommen.) Häufiger Fehler: eine Dauer nach dem Verb, etwa 我刚到家了一个小时. Sag \"我到家一个小时了。\" (Ich bin seit einer Stunde zu Hause.) Ein Zeitwort steht vor 刚: 他昨天刚来, nicht 他刚昨天来. Tipp: 刚 betrifft eine sehr junge Handlung, nicht ihre Dauer."
+ },
+ "cai-late-or-hard": {
+  "t": "才 – später oder schwerer als erwartet",
+  "x": "才 steht vor dem Verb und zeigt, dass etwas später, langsamer oder mühsamer geschieht als erwartet. Davor steht meist eine Zeit oder Zahl: \"等了一个小时，车才来。\" (Nach einer Stunde Warten kam der Bus erst.) \"这本书我三天才看完。\" (Ich habe drei ganze Tage gebraucht, um dieses Buch auszulesen.) \"他十点才起床。\" (Er steht erst um zehn Uhr auf.) Häufiger Fehler: 才 nach dem Verb, etwa 他十点起床才. Sag \"他十点才起床。\" Vermeide auch 了 mit 才 in einer einfachen Vergangenheitsaussage: 我六点才到公司. Tipp: 才 drückt Überraschung über eine späte Zeit aus; vergleiche 就 für früh."
+ },
+ "jiu-early-or-easy": {
+  "t": "就 – früher oder leichter als erwartet",
+  "x": "就 steht vor dem Verb und zeigt, dass etwas früher, schneller oder leichter geschieht als erwartet. Davor steht eine Zeit oder Zahl, und 了 beschließt den Satz oft: \"他五分钟就做好了饭。\" (Er hatte das Essen schon in fünf Minuten fertig.) \"我看了一遍就懂了。\" (Ich habe es nach einmal Lesen verstanden.) \"我七点就到公司了。\" (Ich war schon um sieben im Büro.) Häufiger Fehler: 就 nach dem Verb, etwa 我七点到就公司了. Sag \"我七点就到公司了。\" Tipp: 就 ist das Gegenstück zu 才, also 才 für spät oder langsam, 就 für früh oder schnell."
+ },
+ "yinggai-should": {
+  "t": "应该 – sollen und müssen",
+  "x": "应该 drückt Rat, Pflicht oder vernünftige Erwartung aus. Es steht vor dem Verb: \"你生病了，应该去看医生。\" (Du bist krank, du solltest zum Arzt gehen.) \"孩子不应该玩太久手机。\" (Kinder sollten nicht zu lange am Handy spielen.) \"你应该早点儿睡觉。\" (Du solltest etwas früher schlafen gehen.) Zur Verneinung steht 不 vor 应该. Häufiger Fehler: Verneinung mit 没, etwa 我应该没去. Sag \"我不应该去。\" (Ich sollte nicht gehen.) Nach 应该 vermeide 很早; für sanften Rat nimm 早点儿. Tipp: verneine mit 不应该, nie mit 没."
+ },
+ "keyi-permission": {
+  "t": "可以 – Erlaubnis erfragen und erteilen",
+  "x": "可以 heißt „dürfen“ oder „können“ und dient dazu, Erlaubnis zu erfragen, zu geben oder zu verweigern. Es steht vor dem Verb, und mit 吗 wird es zur Frage: \"你可以坐在这儿。\" (Du darfst hier sitzen.) \"医院里不可以大声说话。\" (Im Krankenhaus darf man nicht laut sprechen.) \"我可以进去吗？\" (Darf ich hineingehen?) Häufiger Fehler: Verneinung mit 没, etwa 这里没可以抽烟. Sag \"这里不可以抽烟。\" (Hier darf man nicht rauchen.) Hänge auch kein 不 an das Fragenende, etwa 我可以进去不吗. Tipp: Eine Frage braucht nur 吗 am Ende, die Verneinung ist 不可以."
+ },
+ "bixu-must": {
+  "t": "必须 – müssen",
+  "x": "必须 drückt eine starke Verpflichtung oder Regel aus. Es steht vor dem Verb: \"明天开会，你必须来。\" (Morgen ist eine Besprechung, du musst kommen.) \"坐飞机必须提前到机场。\" (Für einen Flug muss man früh am Flughafen sein.) \"你必须带护照。\" (Du musst deinen Pass mitbringen.) Häufiger Fehler: 必须 verneinen, um etwas zu verbieten, etwa 你必须不迟到. Sag \"你不能迟到。\" (Du darfst nicht zu spät kommen.) Die Verneinung von 必须 wird nicht benutzt; sag 不用 für „nicht nötig“, 不能 oder 不可以 für ein Verbot. Tipp: „müssen“ ist 必须, „nicht dürfen“ ist 不能 oder 别."
+ },
+ "yaoshi-jiu-supposition": {
+  "t": "要是…就… – wenn…dann…",
+  "x": "要是…就… bildet einen Bedingungssatz: 要是 leitet die Bedingung ein, 就 das Ergebnis. 要是 steht am Anfang des Teilsatzes, 就 vor dem Verb des Ergebnisses: \"要是明天天气好，我们就去爬山。\" (Wenn das Wetter morgen gut ist, gehen wir wandern.) \"要是我是你，我就不去。\" (Wenn ich du wäre, würde ich nicht gehen.) \"你要是累了，就休息吧。\" (Wenn du müde bist, ruh dich einfach aus.) Häufiger Fehler: 但是 oder 所以 als zweites Bindewort, etwa 要是你有时间，但是来我家. Sag \"要是你有时间，就来我家。\" (Wenn du Zeit hast, komm zu mir.) Tipp: 要是 und 如果 sind austauschbar, und 就 ist der natürliche Partner für das Ergebnis."
+ },
+ "yi-jiu-as-soon-as": {
+  "t": "一…就… – sobald",
+  "x": "一…就… verbindet zwei Handlungen, die unmittelbar aufeinander folgen. 一 steht direkt vor dem ersten Verb, 就 vor dem zweiten: \"他一看书就想睡觉。\" (Sobald er liest, will er schlafen.) \"孩子一听到音乐就笑了。\" (Das Kind lachte, sobald es die Musik hörte.) \"我一到家就给你打电话。\" (Ich rufe dich an, sobald ich zu Hause bin.) Häufiger Fehler: 就 weglassen, etwa 我一到家，给你打电话, oder 一 vor das Subjekt stellen. Sag \"我一到家就打电话。\" (Ich rufe an, sobald ich zu Hause bin.) Tipp: erst das Subjekt, dann 一 + Verb, dann 就 + Verb."
+ },
+ "shi-de-focus-past": {
+  "t": "是…的 – Fokus auf Wie, Wann oder Wo",
+  "x": "是…的 hebt Einzelheiten eines vergangenen Ereignisses hervor, von dem du schon weißt, dass es geschah, etwa Zeit, Ort oder Art. 是 steht vor dem Fokus, 的 am Satzende: \"我是在北京学的汉语。\" (Ich habe in Peking Chinesisch gelernt.) \"这件衣服是我妈妈给我买的。\" (Dieses Kleidungsstück hat mir meine Mutter gekauft.) \"我是昨天来的。\" (Ich bin gestern gekommen.) Häufiger Fehler: 了 am Verb oder 的 weglassen, etwa 我是坐飞机来. Sag \"我是坐飞机来的。\" (Ich bin mit dem Flugzeug gekommen.) Tipp: Die Handlung selbst ist schon bekannt; gefragt wird nach Wann, Wo, Wie oder mit wem."
+ },
+ "bie-buyao-prohibition": {
+  "t": "别 und 不要 – nicht tun",
+  "x": "别 und 不要 sagen jemandem, etwas nicht zu tun. Sie stehen vor dem Verb, und 请 macht die Bitte höflich: \"请别在这里抽烟。\" (Bitte rauchen Sie hier nicht.) \"你别担心，我会帮你的。\" (Mach dir keine Sorgen, ich helfe dir.) \"不要吃这么多。\" (Iss nicht so viel.) 别 ist etwas umgangssprachlicher. Häufiger Fehler: 别 vor dem Subjekt, etwa 别你说话. Sag \"你别说话。\" (Sprich nicht.) Setze auch kein 了 nach das Verb: 不要吃了这么多. Tipp: erst das Subjekt (oder weggelassen), dann 别 oder 不要, dann das Verb."
+ },
+ "youdian-vs-yidian": {
+  "t": "有点儿 und 一点儿 – ein bisschen",
+  "x": "有点儿 und 一点儿 heißen beide „ein bisschen“, funktionieren aber verschieden. 有点儿 steht vor einem Adjektiv und zeigt meist ein negatives Gefühl: \"今天有点儿热，你多喝点儿水。\" (Heute ist es etwas heiß, trink mehr Wasser.) 一点儿 steht nach einem Adjektiv oder Verb, oft in Vergleichen oder Bitten: \"请说慢一点儿。\" (Bitte sprechen Sie etwas langsamer.) \"这个有点儿贵。\" (Das ist ein bisschen teuer.) Häufiger Fehler: 有点儿 mit 很 verbinden, etwa 这个有点儿很贵. Vor einem Nomen nimm 一点儿: \"我想买便宜一点儿的。\" (Ich möchte etwas Billigeres kaufen.) Tipp: 有点儿 steht vor dem Adjektiv, 一点儿 danach."
+ },
+ "de-clause-modifier": {
+  "t": "的 – ein Nebensatz beschreibt ein Nomen",
+  "x": "Ein ganzer Satz kann ein Nomen beschreiben, wenn 的 zwischen Satz und Nomen steht. Muster: Satz + 的 + Nomen, die Beschreibung kommt also zuerst, anders als im Deutschen: \"他做的菜很好吃。\" (Das Essen, das er kocht, schmeckt sehr gut.) \"那个正在唱歌的人是我同学。\" (Die Person, die gerade singt, ist mein Mitschüler.) \"我买的衣服很贵。\" (Die Kleider, die ich gekauft habe, sind teuer.) Häufiger Fehler: das Nomen in den Satz setzen, etwa 我买衣服的很贵. Sag \"我买的衣服很贵。\" Tipp: Das beschriebene Nomen steht immer zuletzt, direkt nach 的. Lies den Satz zuerst wie ein langes Adjektiv."
+ },
+ "yuelaiyue-more-and-more": {
+  "t": "越来越 – immer mehr",
+  "x": "越来越 zeigt, dass eine Eigenschaft oder ein Gefühl mit der Zeit zunimmt. Es steht vor einem Adjektiv oder mentalen Verb, und 了 beschließt den Satz oft: \"他的汉语越来越好。\" (Sein Chinesisch wird immer besser.) \"这里的人越来越多了。\" (Hier werden es immer mehr Leute.) \"我越来越喜欢他了。\" (Ich mag ihn immer mehr.) Häufiger Fehler: 很 nach 越来越, etwa 天气越来越很冷, oder 了 nach dem Verb. Sag \"天气越来越冷了。\" (Es wird immer kälter.) Tipp: 越来越 enthält den Gradgedanken schon, also nie 很 oder 非常 danach."
+ },
+ "gen-yiyang-same-as": {
+  "t": "跟…一样 – gleich wie",
+  "x": "跟…一样 vergleicht zwei gleiche Dinge. Muster: A + 跟 + B + 一样 (+ Adjektiv), verneint mit 不一样: \"这个跟那个一样大。\" (Dieses ist so groß wie jenes.) \"我们的想法不一样。\" (Unsere Ideen sind nicht gleich.) \"他跟我一样高。\" (Er ist so groß wie ich.) Häufiger Fehler: 很 vor dem Adjektiv, etwa 他跟我一样很高, oder 是 nach 一样. Sag \"我的书跟你的书一样。\" (Mein Buch ist wie deins.) Tipp: Das Adjektiv folgt direkt auf 一样, ohne 很; für „verschieden“ nimm 不一样."
+ },
+ "geng-even-more": {
+  "t": "更 – noch mehr",
+  "x": "更 heißt „noch“ und vergleicht eine Eigenschaft mit etwas schon Bekanntem. Es steht vor einem Adjektiv, allein oder in einem 比-Satz: \"这个更好吃。\" (Dieses schmeckt noch besser.) \"下个月会更忙。\" (Nächsten Monat wird es noch hektischer.) \"今天比昨天更冷。\" (Heute ist es noch kälter als gestern.) Häufiger Fehler: 很 zusammen mit 更, etwa 今天比昨天很更冷, oder 更 vor 比, etwa 他更比我高. Sag \"他比我更高。\" (Er ist noch größer als ich.) Tipp: Im 比-Muster gilt A + 比 + B + 更 + Adjektiv, und 更 steht nie mit 很."
+ },
+ "you-you-both-and": {
+  "t": "又…又… – sowohl…als auch…",
+  "x": "又…又… verbindet zwei Eigenschaften oder Handlungen, die gleichzeitig bestehen. 又 steht vor jedem Adjektiv oder Verbausdruck: \"她又会唱歌又会跳舞。\" (Sie kann sowohl singen als auch tanzen.) \"孩子又累又饿，想回家了。\" (Das Kind ist müde und hungrig und will nach Hause.) \"他又高又瘦。\" (Er ist groß und dünn.) Häufiger Fehler: 很 in einem Teil, etwa 这家饭店又好又很便宜, oder 又 vor dem Subjekt, etwa 又他高又瘦. Sag \"这家饭店又好又便宜。\" (Dieses Restaurant ist gut und günstig.) Tipp: zwei parallele Adjektive oder Verben, ohne 很 dazwischen."
+ },
+ "duration-complement": {
+  "t": "Verb + Dauer – wie lange",
+  "x": "Um zu sagen, wie lange eine Handlung dauerte, steht die Dauer nach dem Verb. Bei einem Objekt wird das Verb wiederholt: Verb + Objekt + Verb + 了 + Dauer. Bei einem Pronomen als Objekt steht die Dauer dazwischen: \"我等了你半个小时。\" (Ich habe eine halbe Stunde auf dich gewartet.) \"她看电视看了三个小时。\" (Sie hat drei Stunden ferngesehen.) \"他每天跑步跑一个小时。\" (Er läuft jeden Tag eine Stunde.) Häufiger Fehler: die Dauer nach dem Objekt, etwa 我学汉语了两年. Sag \"我学汉语学了两年。\" (Ich lerne seit zwei Jahren Chinesisch.) Tipp: Das Verb wird bei einem Nomenobjekt wiederholt, die Dauer folgt immer dem Verb."
+ },
+ "haishi-alternative-question": {
+  "t": "还是 – zwischen Möglichkeiten wählen",
+  "x": "还是 heißt „oder“ in einer Frage mit Auswahl. Muster: A 还是 B, ohne 吗: \"我们坐地铁还是坐公共汽车？\" (Nehmen wir die U-Bahn oder den Bus?) \"你喜欢大的还是小的？\" (Magst du das große oder das kleine?) \"你喝茶还是咖啡？\" (Möchtest du Tee oder Kaffee?) Häufiger Fehler: 或者 in einer Frage, etwa 你喝茶或者咖啡, oder 吗 am Ende. Sag \"你喝茶还是咖啡？\" (Tee oder Kaffee?) Tipp: 还是 gehört in Fragen, bei denen der Hörer wählt; 或者 in Aussagen. 还是 nie mit 吗 verwenden."
+ },
+ "huozhe-or-statement": {
+  "t": "或者 – „oder“ in einer Aussage",
+  "x": "或者 heißt „oder“ in einer Aussage, bei der alle Möglichkeiten recht sind. Muster: A 或者 B, nicht dazu da, den Hörer wählen zu lassen: \"你可以打电话或者发信息。\" (Du kannst anrufen oder eine Nachricht schicken.) \"明天或者后天我都有空。\" (Morgen oder übermorgen habe ich Zeit.) \"周末你去公园或者去商店都可以。\" (Ob du am Wochenende in den Park oder in den Laden gehst, ist egal.) Häufiger Fehler: 或者 in einer Frage, etwa 你想喝茶或者咖啡. Sag \"你想喝茶还是咖啡？\" (Möchtest du Tee oder Kaffee?) Auch 还是 gehört nicht in eine Aussage mit Optionen. Tipp: 或者 für Aussagen, 还是 für Fragen."
+ },
+ "shei-dou-any-all": {
+  "t": "谁/什么/哪儿 + 都 – jeder, alles",
+  "x": "Ein Fragewort mit folgendem 都 heißt „jeder“ oder „irgendein“, ohne Ausnahme. Verneint heißt es „niemand“, „nichts“, „nirgends“. Das Fragewort steht meist vor 都, und 都 vor dem Verb: \"我哪儿都不想去。\" (Ich will nirgendwohin gehen.) \"这个问题他什么都会。\" (Bei diesem Thema kann er alles.) \"这件事谁都知道。\" (Jeder weiß davon.) Häufiger Fehler: das Fragewort nach 都 oder 都 weglassen, etwa 我什么不想吃. Sag \"我什么都不想吃。\" (Ich möchte gar nichts essen.) Tipp: Fragewort + 都 + Verb; für „niemand“ oder „nichts“ steht 不 oder 没 vor dem Verb."
+ },
+ "ba-result-complement": {
+  "t": "把 + Resultatkomplement – ein Objekt zu einem Ergebnis bringen",
+  "x": "把 stellt das Objekt vor das Verb und zeigt, was man damit tut und wie es endet. Das Verb braucht ein Resultat wie 完, 好, 干净 oder 光 bzw. 了; ein bloßes Verb klingt unfertig. Muster: Subjekt + 把 + Objekt + Verb + Resultat. Beispiele: \"请你把桌子擦干净。\" (Bitte wisch den Tisch sauber.) \"他把那杯水喝光了。\" (Er hat das Glas Wasser ausgetrunken.) \"我把作业写完了。\" (Ich habe die Hausaufgaben fertig geschrieben.) Typischer Fehler: das Verb bleibt allein, etwa 我把作业写。 Sag \"我把作业写完了。\" (Ich habe die Hausaufgaben fertig geschrieben.) Tipp: Das Objekt muss bestimmt und bekannt sein, und das Verb braucht ein Resultat."
+ },
+ "ba-place-destination": {
+  "t": "把 + 在/到 – etwas irgendwohin legen oder bringen",
+  "x": "Sagt ein 把-Satz, wo ein Objekt landet, folgt auf das Verb 在 (bleibt an einem Ort) oder 到 (erreicht einen Ort). Muster: Subjekt + 把 + Objekt + Verb + 在/到 + Ort. Beispiele: \"请把车停在门口。\" (Bitte parke das Auto vor dem Eingang.) \"妈妈把孩子送到了学校。\" (Mama hat das Kind zur Schule gebracht.) \"他把书放在桌子上。\" (Er hat das Buch auf den Tisch gelegt.) Typischer Fehler: 在 fehlt, etwa 我把钥匙放书包里了。 Sag \"我把钥匙放在书包里了。\" (Ich habe die Schlüssel in meine Tasche gelegt.) Tipp: 在 steht für den Ruheort, 到 für das Ziel."
+ },
+ "ba-give-transfer": {
+  "t": "把 + 给 – geben und übergeben",
+  "x": "Um in einem 把-Satz zu sagen, wer ein Objekt bekommt, setzt man 给 hinter das Verb, danach die Person. Muster: Subjekt + 把 + Objekt + Verb + 给 + Person. Es passt zu Verben wie 送, 还, 发, 交 und 借. Beispiele: \"老师把试卷发给了大家。\" (Der Lehrer hat die Arbeiten an alle verteilt.) \"请把这张票还给他。\" (Bitte gib ihm dieses Ticket zurück.) \"他把礼物送给了我。\" (Er hat mir das Geschenk gegeben.) Typischer Fehler: 给 weglassen, etwa 他把礼物送了我。 Sag \"他把礼物送给了我。\" (Er hat mir das Geschenk gegeben.) Tipp: 给 steht direkt hinter dem Verb, nie davor."
+ },
+ "ba-negation-position": {
+  "t": "没/不/别 + 把 – einen 把-Satz verneinen",
+  "x": "In einem 把-Satz steht das Verneinungswort vor 把, nie zwischen 把 und dem Verb. 没 steht für die Vergangenheit, 不 für Gewohnheiten oder Willen, 别 für Befehle. Muster: Subjekt + 没/不/别 + 把 + Objekt + Verb + Komplement. Beispiele: \"他没把话说清楚。\" (Er hat sich nicht klar ausgedrückt.) \"别把杯子放在边上。\" (Stell die Tasse nicht an den Rand.) \"我没把门关好。\" (Ich habe die Tür nicht richtig geschlossen.) Typischer Fehler: 没 hinter 把, etwa 我把门没关好。 Sag \"我没把门关好。\" (Ich habe die Tür nicht richtig geschlossen.) Tipp: erst verneinen, dann 把 einsetzen."
+ },
+ "bei-passive-agent": {
+  "t": "被 + Urheber – das Passiv mit genanntem Handelnden",
+  "x": "被 dreht den Satz um: Der Betroffene steht vorn, der Handelnde folgt nach 被. Oft beschreibt es etwas Unerfreuliches, und das Verb braucht ein Komplement oder 了. Muster: Betroffener + 被 + Urheber + Verb + Komplement/了. Beispiele: \"我的作业被老师批评了。\" (Meine Hausaufgaben wurden vom Lehrer kritisiert.) \"那棵树被大风吹倒了。\" (Der Baum wurde vom starken Wind umgeweht.) \"杯子被弟弟打碎了。\" (Die Tasse wurde von meinem jüngeren Bruder zerbrochen.) Typischer Fehler: der Urheber steht hinter dem Verb, etwa 杯子被打碎弟弟了。 Sag \"杯子被弟弟打碎了。\" (Die Tasse wurde von meinem jüngeren Bruder zerbrochen.) Tipp: Der Urheber steht direkt hinter 被."
+ },
+ "bei-passive-no-agent": {
+  "t": "被 ohne Urheber – wenn der Handelnde unbekannt ist",
+  "x": "Den Handelnden nach 被 kann man weglassen, wenn er unbekannt, selbstverständlich oder unwichtig ist. 被 steht dann direkt vor dem Verb, das weiterhin ein Komplement oder 了 braucht. Muster: Betroffener + 被 + Verb + Komplement + 了. Beispiele: \"这些花被踩坏了。\" (Diese Blumen wurden zertrampelt.) \"电脑被修好了吗？\" (Wurde der Computer repariert?) \"我的钱包被偷了。\" (Mein Portemonnaie wurde gestohlen.) Typischer Fehler: ein bloßes Verb, etwa 我的钱包被偷。 Sag \"我的钱包被偷了。\" (Mein Portemonnaie wurde gestohlen.) Tipp: Ohne Urheber steht 被 direkt vor dem Verb, und das Verb darf nicht allein stehen."
+ },
+ "bei-negation": {
+  "t": "没/不 + 被 – einen 被-Satz verneinen",
+  "x": "Einen 被-Satz verneint man mit 没(有) oder 不 vor 被. 没 steht für etwas, das nicht geschehen ist, 不 mit 会 oder 要 für Zukünftiges oder Allgemeines. Muster: Betroffener + 没(有)/不 + 被 + (Urheber) + Verb. Beispiele: \"我的计划没被接受。\" (Mein Plan wurde nicht angenommen.) \"这个房间不会被打扫。\" (Dieses Zimmer wird nicht geputzt werden.) \"他没被老师批评过。\" (Er wurde vom Lehrer noch nie kritisiert.) Typischer Fehler: 没 hinter 被, etwa 这件事被没发现。 Sag \"这件事没被发现。\" (Diese Sache wurde nicht entdeckt.) Tipp: Die Verneinung steht immer vor 被."
+ },
+ "rang-jiao-passive": {
+  "t": "让/叫 – ein umgangssprachliches Passiv",
+  "x": "In der Alltagssprache können 让 und 叫 wie 被 den Handelnden markieren. Anders als bei 被 muss der Handelnde immer genannt werden, notfalls als 人 (jemand). Muster: Betroffener + 让/叫 + Urheber + Verb + Komplement. Beispiele: \"衣服叫雨淋湿了。\" (Die Kleider sind vom Regen nass geworden.) \"我的蛋糕让弟弟吃光了。\" (Mein Kuchen wurde von meinem jüngeren Bruder aufgegessen.) \"我的自行车让人骑走了。\" (Mein Fahrrad wurde von jemandem weggefahren.) Typischer Fehler: den Handelnden auslassen, etwa 我的自行车让骑走了。 Sag \"我的自行车让人骑走了。\" (Mein Fahrrad wurde von jemandem weggefahren.) Tipp: 被 in der Schrift, 让/叫 im Gespräch."
+ },
+ "directional-chu-lai": {
+  "t": "出来/出去 – herauskommen oder hinausgehen",
+  "x": "出来 bedeutet eine Bewegung heraus zum Sprecher hin, 出去 eine Bewegung heraus vom Sprecher weg. Sie stehen hinter dem Verb. Ein Ortsobjekt steht zwischen 出 und 来/去, ein gewöhnliches Objekt dort oder hinter dem ganzen Komplement. Beispiele: \"请你把名字写出来。\" (Bitte schreib deinen Namen auf.) \"孩子们都跑出去玩了。\" (Die Kinder sind alle zum Spielen hinausgerannt.) \"他从包里拿出一本书来。\" (Er holte ein Buch aus seiner Tasche.) Typischer Fehler: das Verb trennen, etwa 他从包里拿来出一本书。 Sag \"他从包里拿出一本书来。\" (Er holte ein Buch aus seiner Tasche.) Tipp: erst 出, dann 来 oder 去."
+ },
+ "directional-shang-qu": {
+  "t": "上来/下去 + Ort – zu einem Ort hinauf- oder hinuntergehen",
+  "x": "Bei zusammengesetzten Richtungen wie 上来, 下去 oder 进去 steht ein Ort zwischen den beiden Teilen. Muster: Verb + 上/下/进 + Ort + 来/去. 来 bedeutet zum Sprecher hin, 去 weg vom Sprecher. Beispiele: \"我们走上楼来吧。\" (Lasst uns nach oben gehen.) \"小猫跳下桌子来了。\" (Das Kätzchen sprang vom Tisch herunter.) \"孩子们爬上山去了。\" (Die Kinder sind den Berg hinaufgestiegen.) Typischer Fehler: den Ort vorn setzen, etwa 孩子们爬山上去了。 Sag \"孩子们爬上山去了。\" (Die Kinder sind den Berg hinaufgestiegen.) Tipp: Der Ort trennt die Verbindung in zwei Teile."
+ },
+ "qilai-start": {
+  "t": "起来 – der Beginn einer Handlung oder eines Zustands",
+  "x": "Hinter einem Verb oder Adjektiv zeigt 起来, dass eine Handlung oder ein Zustand beginnt und andauert. Es kann so viel heißen wie anfangen zu oder immer mehr werden. Muster: Verb/Adjektiv + 起来, oft mit 了 am Ende. Beispiele: \"天一黑，路灯就亮起来了。\" (Sobald es dunkel wurde, gingen die Straßenlaternen an.) \"听到音乐，她唱起歌来。\" (Als sie die Musik hörte, begann sie zu singen.) \"天气冷起来了。\" (Das Wetter ist kalt geworden.) Typischer Fehler: 起来 vor das Verb stellen oder 了 hineinschieben, etwa 天气冷了起来。 Sag \"天气冷起来了。\" (Das Wetter ist kalt geworden.) Tipp: 起来 folgt direkt dem Verb, 了 steht am Ende."
+ },
+ "kanqilai-judgment": {
+  "t": "看起来/听起来 – wie etwas wirkt",
+  "x": "起来 nach einem Sinnesverb gibt einen Eindruck wieder, der auf Sehen, Hören, Schmecken oder Riechen beruht. Es entspricht deutsch aussehen, klingen oder schmecken und wird von einem Adjektiv gefolgt. Muster: 看/听/吃/闻 + 起来 + Adjektiv. Beispiele: \"他看起来有点儿累。\" (Er sieht ein bisschen müde aus.) \"这个办法听起来不错。\" (Diese Methode klingt gut.) \"这道菜看起来很好吃。\" (Dieses Gericht sieht sehr lecker aus.) Typischer Fehler: 来 weglassen, etwa 这道菜看起很好吃。 Sag \"这道菜看起来很好吃。\" (Dieses Gericht sieht sehr lecker aus.) Tipp: 起来 zusammenhalten und direkt hinter das Sinnesverb setzen."
+ },
+ "potential-de-bu": {
+  "t": "V得/不 + Komplement – können oder nicht können",
+  "x": "Ein Potentialkomplement sagt, ob eine Handlung ihr Ergebnis erreichen kann. 得 zwischen Verb und Komplement heißt können, 不 heißt nicht können. Muster: Verb + 得/不 + Resultat/Richtung. Beispiele: \"你听得懂他说的话吗？\" (Verstehst du, was er sagt?) \"门太小，大桌子搬不进去。\" (Die Tür ist zu klein, der große Tisch passt nicht hinein.) \"这么多菜，我一个人吃不完。\" (So viel Essen, ich kann es allein nicht aufessen.) Typischer Fehler: 不 vor das Verb stellen, etwa 我不吃完。 Sag \"我吃不完。\" (Ich kann es nicht aufessen.) Tipp: 不 steht mitten zwischen Verb und Komplement."
+ },
+ "potential-de-liao": {
+  "t": "V得了/不了 – Fähigkeit und Möglichkeit",
+  "x": "得了 und 不了 (liǎo) hinter einem Verb sagen, ob etwas möglich ist oder in deiner Macht liegt; besonders häufig ist die verneinte Form. Muster: Verb + 得了 / 不了. Beispiele: \"这点儿事，我一个人做得了。\" (Diese Kleinigkeit schaffe ich allein.) \"明天我去不了。\" (Morgen kann ich nicht hingehen.) \"这个箱子太重，我拿不了。\" (Dieser Koffer ist zu schwer, ich kann ihn nicht tragen.) Typischer Fehler: 不能 hinter dem Verb, etwa 我拿不能。 Sag \"我拿不了。\" (Ich kann es nicht tragen.) Tipp: 不了 steht direkt hinter dem Verb."
+ },
+ "lian-dou-emphasis": {
+  "t": "连…都/也 – sogar",
+  "x": "连 markiert ein überraschendes Extrem, und 都 oder 也 vor dem Verb vollendet das Muster. Es heißt: sogar dieses ist eingeschlossen, oder: nicht einmal dieses. Muster: 连 + Nomen/Phrase + 都/也 + Verb. Beispiele: \"这道题连老师都做不出来。\" (Diese Aufgabe kann nicht einmal der Lehrer lösen.) \"她连一句话也没说就走了。\" (Sie ging, ohne auch nur ein Wort zu sagen.) \"他连自己的生日都忘了。\" (Er hat sogar seinen eigenen Geburtstag vergessen.) Typischer Fehler: 都/也 weglassen, etwa 他连自己的生日忘了。 Sag \"他连自己的生日都忘了。\" (Er hat sogar seinen eigenen Geburtstag vergessen.) Tipp: 都 oder 也 ist Pflicht und steht direkt vor dem Verb."
+ },
+ "chule-yiwai-exclusion": {
+  "t": "除了…以外, 都 – alle außer",
+  "x": "Mit 都 im zweiten Teil trennt 除了 ein Element vom Rest ab, wie außer. 以外 ist optional. Muster: 除了 + X + (以外)，+ 都 + Verb. Die beschriebene Gruppe steht vor 都. Beispiele: \"除了鱼以外，他什么肉都不吃。\" (Außer Fisch isst er überhaupt kein Fleisch.) \"除了我，别人都同意。\" (Außer mir sind alle einverstanden.) \"除了周日以外，我天天都休息。\" (Außer sonntags ruhe ich mich jeden Tag aus.) Typischer Fehler: 都 auslassen, etwa 除了小王以外，大家来了。 Sag \"除了小王以外，大家都来了。\" (Alle sind gekommen außer Xiao Wang.) Tipp: Steht im zweiten Teil 都, ist es Ausschluss; steht dort 还 oder 也, kommt etwas hinzu."
+ },
+ "chule-yiwai-addition": {
+  "t": "除了…以外, 还/也 – außerdem",
+  "x": "Mit 还 oder 也 im zweiten Teil fügt 除了 etwas hinzu, wie außer … auch noch oder zusätzlich zu. 以外 ist optional. Muster: 除了 + X + (以外)，+ 还/也 + Verb. Die zusätzliche Information steht nach 还 oder 也. Beispiele: \"除了看书，我还喜欢游泳。\" (Außer Lesen schwimme ich auch gern.) \"除了北京以外，我们还去了上海。\" (Außer Peking waren wir auch in Shanghai.) \"除了英语以外，他还会说法语。\" (Außer Englisch spricht er auch Französisch.) Typischer Fehler: 还 auslassen, etwa 除了英语以外，他会说法语。 Sag \"除了英语以外，他还会说法语。\" (Außer Englisch spricht er auch Französisch.) Tipp: 还 vor dem Verb bedeutet Hinzufügen."
+ },
+ "budan-erqie": {
+  "t": "不但…而且 – nicht nur … sondern auch",
+  "x": "不但 führt eine erste Tatsache ein, 而且 fügt eine zweite hinzu, die gleich stark oder stärker ist. Der zweite Teil lässt sich mit 还 oder 也 verstärken. Muster: 不但 + A，而且 + (还/也) + B. Beide Teile haben meist dasselbe Subjekt, daher steht 不但 hinter ihm. Beispiele: \"这里不但风景美，而且空气好。\" (Hier ist die Landschaft schön, und die Luft ist auch gut.) \"他不但学习好，而且很爱帮助别人。\" (Er lernt nicht nur gut, sondern hilft auch gern anderen.) Typischer Fehler: 但是 verwenden, etwa 她不但会唱歌，但是会跳舞。 Sag \"她不但会唱歌，而且会跳舞。\" (Sie kann nicht nur singen, sondern auch tanzen.) Tipp: 而且 fügt hinzu, 但是 setzt entgegen."
+ },
+ "zhiyou-cai": {
+  "t": "只有…才 – nur wenn",
+  "x": "只有 nennt die einzige nötige Bedingung, und 才 leitet das Ergebnis ein, das nur dann eintritt. Muster: 只有 + Bedingung，才 + Ergebnis. 才 steht vor dem Verb des Ergebnisses. Beispiele: \"只有早点出发，才赶得上火车。\" (Nur wenn wir früh losgehen, erreichen wir den Zug.) \"只有你亲自去，他才会相信。\" (Nur wenn du persönlich hingehst, wird er es glauben.) \"只有多练习，才能说得流利。\" (Nur mit viel Übung kann man flüssig sprechen.) Typischer Fehler: 就 im Ergebnis, etwa 只有多练习，就能说得流利。 Sag \"只有多练习，才能说得流利。\" (Nur mit viel Übung kann man flüssig sprechen.) Tipp: 只有 gehört zu 才."
+ },
+ "zhiyao-jiu": {
+  "t": "只要…就 – solange",
+  "x": "只要 nennt eine leichte, hinreichende Bedingung, und 就 führt zum Ergebnis. Es heißt: solange, sobald nur. Muster: 只要 + Bedingung，就 + Ergebnis. Anders als 只有 ist es nicht der einzige Weg; die Bedingung zu erfüllen genügt. Beispiele: \"只要有时间，我就去看你。\" (Solange ich Zeit habe, besuche ich dich.) \"只要多喝水，病就会好得快。\" (Wenn du nur mehr Wasser trinkst, wirst du schneller gesund.) \"只要你努力，就一定能成功。\" (Wenn du dich nur anstrengst, wirst du bestimmt Erfolg haben.) Typischer Fehler: 才 verwenden, etwa 只要你努力，才一定能成功。 Sag \"只要你努力，就一定能成功。\" (Wenn du dich nur anstrengst, wirst du bestimmt Erfolg haben.) Tipp: 只要 gehört zu 就."
+ },
+ "wulun-dou": {
+  "t": "无论…都 – egal was",
+  "x": "无论 heißt egal, und es folgt ein Fragewort oder eine Wahl, etwa 谁, 怎么样 oder A还是B. Das Ergebnis gilt in jedem Fall, und 都 muss vor dem Verb stehen. Muster: 无论 + Fragewort/A还是B，都 + Ergebnis. Beispiele: \"无论多忙，他每天都锻炼。\" (Egal wie beschäftigt er ist, er trainiert jeden Tag.) \"无论你去不去，我都会去。\" (Ob du gehst oder nicht, ich gehe.) \"无论天气怎么样，我们都要去。\" (Egal wie das Wetter ist, wir gehen.) Typischer Fehler: 都 auslassen, etwa 无论天气怎么样，我们要去。 Sag \"无论天气怎么样，我们都要去。\" (Egal wie das Wetter ist, wir gehen.) Tipp: 都 steht hinter dem Subjekt."
+ },
+ "ji-you-both": {
+  "t": "既…又/也 – sowohl … als auch",
+  "x": "既 verbindet zwei Eigenschaften oder Handlungen, die beide auf dasselbe Subjekt zutreffen, wie sowohl … als auch. Der zweite Teil beginnt mit 又 oder 也. Muster: 既 + Adjektiv/Verb，又/也 + Adjektiv/Verb. Beide Teile sollten dieselbe Wortart haben. Beispiele: \"她既是我的老师，又是我的朋友。\" (Sie ist sowohl meine Lehrerin als auch meine Freundin.) \"这个房间既大又干净。\" (Dieses Zimmer ist sowohl groß als auch sauber.) \"这家餐厅的菜既好吃又便宜。\" (Das Essen in diesem Restaurant ist sowohl lecker als auch billig.) Typischer Fehler: 和 verwenden, etwa 既好吃和便宜。 Sag \"既好吃又便宜。\" (sowohl lecker als auch billig.) Tipp: 既 braucht immer 又 oder 也."
+ },
+ "yue-yue-progressive": {
+  "t": "越…越 – je mehr … desto mehr",
+  "x": "Ein zweifaches 越 zeigt, dass etwas zunimmt, während das andere zunimmt. Muster: Subjekt + 越 + Verb + 越 + Adjektiv/Verb. Das zweite 越 steht vor dem Ergebnis. Beispiele: \"这个故事越听越有意思。\" (Je mehr ich diese Geschichte höre, desto interessanter wird sie.) \"他越着急，越说不清楚。\" (Je nervöser er wird, desto undeutlicher spricht er.) \"雨越下越大。\" (Der Regen wird immer stärker.) Typischer Fehler: das zweite 越 auslassen, etwa 雨越下大。 Sag \"雨越下越大。\" (Der Regen wird immer stärker.) Tipp: Setze kein 很 hinter das zweite 越."
+ },
+ "yifangmian-lingyifangmian": {
+  "t": "一方面…另一方面 – einerseits … andererseits",
+  "x": "Dieses Paar stellt zwei Seiten einer Lage ausgewogen dar, etwa zwei Gründe oder zwei Bedürfnisse. Muster: 一方面 + A，另一方面 + B. Der zweite Teil muss 另一方面 sagen, nicht noch einmal 一方面. In Aufsätzen sehr häufig. Beispiele: \"一方面我想去，另一方面又怕太累。\" (Einerseits möchte ich gehen, andererseits fürchte ich, zu müde zu sein.) \"一方面价格高，另一方面质量也不好。\" (Einerseits ist der Preis hoch, andererseits ist auch die Qualität schlecht.) Typischer Fehler: 另外方面. Sag \"一方面要工作，另一方面要照顾孩子。\" (Einerseits muss ich arbeiten, andererseits muss ich mich um die Kinder kümmern.) Tipp: Lerne 另一方面 als einen Block."
+ },
+ "duilaishuo-viewpoint": {
+  "t": "对…来说 – was … betrifft",
+  "x": "对…来说 zeigt, aus wessen Sicht eine Aussage gemacht wird, wie für jemanden oder aus der Sicht von. Die Person steht zwischen 对 und 来说, der Kommentar folgt nach einem Komma. Muster: 对 + Person + 来说，+ Aussage. Beispiele: \"对学生来说，时间最宝贵。\" (Für Schüler ist Zeit das Kostbarste.) \"对老年人来说，健康最重要。\" (Für ältere Menschen ist Gesundheit das Wichtigste.) \"对我来说，这个问题很难。\" (Für mich ist diese Frage schwer.) Typischer Fehler: die Reihenfolge ändern, etwa 对我说来。 Sag \"对我来说，这个问题很难。\" (Für mich ist diese Frage schwer.) Tipp: 对…来说 als eine Einheit sprechen."
+ },
+ "guanyu-duiyu": {
+  "t": "关于 und 对于 – über ein Thema und gegenüber einem Ziel",
+  "x": "关于 führt das Thema oder den Gegenstand ein, wie über. 对于 weist auf ein Ziel oder eine Haltung hin, wie in Bezug auf oder gegenüber. Muster: 关于 + Thema，… / 对于 + Ziel，… Eine 关于-Phrase kann auch ein Nomen beschreiben: 关于历史的书. Beispiele: \"对于这件事，我没有意见。\" (Was diese Sache betrifft, habe ich keine Einwände.) \"这是一本关于历史的书。\" (Das ist ein Buch über Geschichte.) \"关于旅行的计划，我们明天再谈。\" (Über den Reiseplan sprechen wir morgen.) Typischer Fehler: 关于 für eine Haltung verwenden, etwa 关于这个问题我很感兴趣。 Sag \"我对这个问题很感兴趣。\" (Ich interessiere mich sehr für diese Frage.) Tipp: 关于 heißt über, 对 heißt gegenüber."
+ },
+ "zhiyu-topic-shift": {
+  "t": "至于 – was … betrifft, zu einem neuen Thema wechseln",
+  "x": "至于 lenkt das Gespräch auf einen verwandten, aber neuen Punkt, wie was … betrifft. Es folgt meist auf eine Aussage über etwas anderes und führt ein neues Thema ein, zu dem ein Kommentar kommt. Muster: …，至于 + neues Thema，+ Kommentar. Beispiele: \"价格没问题，至于时间，我们再商量。\" (Beim Preis gibt es kein Problem; was die Zeit betrifft, besprechen wir das später.) \"我会准备饭菜，至于饮料，你来买吧。\" (Ich bereite das Essen vor; was die Getränke betrifft, die kaufst du.) Typischer Fehler: 至于是我. Sag \"至于我，明天有时间。\" (Was mich betrifft, ich habe morgen Zeit.) Tipp: Setze nach dem neuen Thema ein Komma."
+ },
+ "shi-rang-causative": {
+  "t": "使/让 – etwas bewirken",
+  "x": "使 und 让 bedeuten veranlassen oder lassen. Zuerst kommt die Ursache, dann 使 oder 让, dann die betroffene Person, dann was mit ihr geschieht. Muster: Ursache + 使/让 + Person + Verb/Adjektiv. 使 ist förmlicher, 让 ist in der Umgangssprache üblich. Beispiele: \"这次旅行使我学到了很多。\" (Diese Reise hat mich viel lernen lassen.) \"他的话让我想起了小时候。\" (Seine Worte erinnerten mich an meine Kindheit.) \"这个消息让大家高兴。\" (Diese Nachricht macht alle froh.) Typischer Fehler: das Ergebnis vor die Person setzen, etwa 这个消息让高兴大家。 Sag \"这个消息让大家高兴。\" (Diese Nachricht macht alle froh.) Tipp: Die Person steht direkt hinter 使/让."
+ },
+ "de-adverbial-marker": {
+  "t": "地 – ein Artwort mit dem Verb verbinden",
+  "x": "地 macht aus einem Adjektiv oder Adverb ein Wort der Art und Weise, das beschreibt, wie eine Handlung ausgeführt wird. Das Muster lautet beschreibendes Wort + 地 + Verb; 地 wird wie die anderen Partikeln gesprochen, aber anders als 的 geschrieben. Beispiele: \"孩子认真地写着作业。\" (Das Kind schreibt sorgfältig seine Hausaufgaben.) \"请你们安静地坐下。\" (Bitte setzt euch ruhig hin.) Typischer Fehler: 的 vor einem Verb, etwa \"她高兴的跳了起来。\" Richtig ist \"她高兴地跳了起来。\" (Sie sprang vor Freude auf.) Tipp: Folgt ein Verb, nimm 地; folgt ein Nomen, nimm 的."
+ },
+ "de-long-modifier": {
+  "t": "的 – lange Attribute vor einem Nomen",
+  "x": "Im Chinesischen steht jedes Attribut, wie lang es auch sei, vor dem Nomen und wird mit 的 daran angeschlossen. Die Reihenfolge ist: ganzer Satz, dann 的, dann das Nomen – das Gegenteil deutscher Relativsätze. Beispiele: \"坐在窗边的那位先生是我的老师。\" (Der Herr am Fenster ist mein Lehrer.) \"这是妈妈为我准备的生日礼物。\" (Das ist das Geburtstagsgeschenk von Mama für mich.) Typischer Fehler: das Attribut um das Verb herum aufteilen, etwa \"我买昨天在书店的那本书。\" Sag \"我昨天在书店买的那本书很有意思。\" (Das Buch, das ich gestern im Buchladen gekauft habe, ist interessant.) Tipp: erst den Satz bauen, dann 的 und Nomen."
+ },
+ "reduplication-adjective": {
+  "t": "AA / AABB-Adjektive – 干干净净",
+  "x": "Verdoppelt man ein Adjektiv, wirkt es anschaulich und nachdrücklich-angenehm. Einsilbige Adjektive werden zu AA, etwa 大大的, zweisilbige zu AABB, etwa 干干净净 und 高高兴兴. Je nach Rolle im Satz folgt 的, 地 oder 得. Beispiele: \"她的眼睛大大的。\" (Ihre Augen sind schön groß.) \"孩子们快快乐乐地唱着歌。\" (Die Kinder singen fröhlich.) Typischer Fehler: nur die Hälfte eines zweisilbigen Worts verdoppeln, etwa \"房间收拾得干干净。\" Richtig ist \"房间收拾得干干净净。\" (Das Zimmer wurde blitzblank aufgeräumt.) Tipp: Setze kein 很 vor ein verdoppeltes Adjektiv."
+ },
+ "reduplication-verb": {
+  "t": "V V / V 一 V – ein kurzes, lockeres Ausprobieren",
+  "x": "Ein verdoppeltes Verb macht die Handlung kurz, beiläufig oder vorsichtig, etwa ‚mal kurz‘. Es mildert Vorschläge und Bitten. Die Formen sind V + V (看看), V + 一 + V (看一看) und in der Vergangenheit V + 了 + V (看了看). Beispiele: \"我们坐下来聊聊吧。\" (Lass uns uns hinsetzen und ein bisschen plaudern.) \"请你等一等，我马上来。\" (Bitte warte einen Moment, ich bin gleich da.) Typischer Fehler: 了 hinter das ganze doppelte Verb setzen, etwa \"我昨天看看了那本书。\" Sag \"我昨天看了看那本书。\" (Ich habe mir gestern das Buch kurz angesehen.) Tipp: 了 steht zwischen den beiden Verben, und 一 kann nicht in die Vergangenheitsform."
+ },
+ "nandao-rhetorical": {
+  "t": "难道…吗 – rhetorische Fragen",
+  "x": "难道 lässt eine Frage wie eine Herausforderung oder Ungläubigkeit klingen, etwa ‚du meinst doch nicht etwa…?‘. Es steht meist vor dem Verb oder am Satzanfang, und der Satz endet normalerweise mit 吗. Beispiele: \"难道你想一个人去吗？\" (Du willst doch wohl nicht allein gehen?) \"这么简单的事，难道你不会吗？\" (So eine einfache Sache, kannst du die etwa nicht?) Typischer Fehler: das 吗 am Ende weglassen, etwa \"难道他没告诉你。\" Sag \"难道他没告诉你吗？\" (Hat er es dir etwa nicht gesagt?) Tipp: Nimm 难道, wenn du die Antwort schon ahnst und Überraschung zeigen willst."
+ },
+ "shibushi-question": {
+  "t": "是不是 – eine Annahme überprüfen",
+  "x": "是不是 bittet den Hörer, etwas zu bestätigen, das du schon glaubst, ähnlich wie ‚nicht wahr?‘ oder ‚stimmt es, dass…?‘. Es steht vor dem Prädikat oder als Anhängsel nach einem Komma. Es macht den Satz bereits zur Frage, daher ist 吗 überflüssig. Beispiele: \"他是不是已经走了？\" (Ist er vielleicht schon gegangen?) \"今天很冷，是不是？\" (Heute ist es sehr kalt, nicht wahr?) Typischer Fehler: zusätzlich 吗, etwa \"你是不是不舒服吗？\" Sag \"你是不是不舒服？\" (Fühlst du dich nicht wohl?) Tipp: Für die Anhängefrage setzt man ein Komma vor 是不是, wie in \"你不舒服，是不是？\""
+ },
+ "zenme-vs-weishenme": {
+  "t": "怎么 und 为什么 – wie, wieso, warum",
+  "x": "怎么 fragt, wie etwas gemacht wird, und kann auch Überraschung ausdrücken, etwa ‚wieso denn?‘. 为什么 fragt schlicht nach dem Grund, ‚warum‘. Nimm 怎么 vor einem Verb für die Methode und 为什么 für die Ursache. Beispiele: \"你为什么不喝咖啡？\" (Warum trinkst du keinen Kaffee?) \"你怎么哭了？\" (Wieso weinst du?) Typischer Fehler: 为什么 für die Methode, etwa \"这个字为什么写？\" Sag \"这个字怎么写？\" (Wie schreibt man dieses Zeichen?) Tipp: Stapele die beiden Wörter nie, denn \"你怎么现在为什么才来\" ist falsch, und \"你怎么现在才来？\" (Wieso kommst du erst jetzt?) ist natürlich."
+ },
+ "bi-degree-difference": {
+  "t": "比 – den Unterschied beziffern",
+  "x": "Bei einem 比-Vergleich steht das Maß des Unterschieds hinter dem Adjektiv. Nimm 一点儿 für einen kleinen Abstand, 得多 oder 多了 für einen großen oder eine genaue Zahl. Muster: A + 比 + B + Adjektiv + Unterschied. Beispiele: \"今天比昨天冷一点儿。\" (Heute ist es ein bisschen kälter als gestern.) \"这本书比那本厚多了。\" (Dieses Buch ist viel dicker als jenes.) Typischer Fehler: 很 hinter 比, etwa \"这个房间比那个很大。\" Sag \"这个房间比那个大得多。\" (Dieses Zimmer ist viel größer als jenes.) Tipp: Mit einer Zahl kein 得多; sag \"他比我高三厘米。\" (Er ist drei Zentimeter größer als ich.)"
+ },
+ "buru-meiyou-comparison": {
+  "t": "不如 und 没有 – sagen, dass etwas weniger ist",
+  "x": "Diese beiden Muster sagen, dass A hinter B zurückbleibt. A + 不如 + B heißt ‚A ist nicht so gut wie B‘ und kann mit einem Adjektiv enden. A + 没有 + B + Adjektiv heißt ‚A ist nicht so … wie B‘. Beispiele: \"今年夏天没有去年热。\" (Dieser Sommer ist nicht so heiß wie letztes Jahr.) \"说得好不如做得好。\" (Gut zu handeln ist besser als gut zu reden.) Typischer Fehler: 很 oder 比 in diese Muster einbauen, etwa \"骑车不如坐地铁很方便。\" Sag \"骑车不如坐地铁方便。\" (Radfahren ist nicht so bequem wie U-Bahn-Fahren.) Tipp: Das Adjektiv nach 没有 steht ohne Zusatz, also \"弟弟没有哥哥高。\" (Mein jüngerer Bruder ist nicht so groß wie mein älterer.)"
+ },
+ "beishu-multiples": {
+  "t": "倍 – sagen, wievielmal so viel",
+  "x": "倍 drückt Vielfache aus. Das Muster A + 是 + B + 的 + Zahl + 倍 heißt, A ist so viel mal B. Für ‚verdoppelt‘ sagt man 增加了一倍, wobei 一倍 einmal die Ausgangsmenge zusätzlich bedeutet. Beispiele: \"他的工资是我的三倍。\" (Sein Gehalt ist dreimal so hoch wie meins.) \"这个城市的人口增加了一倍。\" (Die Einwohnerzahl dieser Stadt hat sich verdoppelt.) Typischer Fehler: 比 mit 倍, etwa \"今年的学生人数比去年两倍。\" Sag \"今年的学生人数是去年的两倍。\" (Die Zahl der Schüler ist dieses Jahr doppelt so hoch wie letztes Jahr.) Tipp: Das Maß steht nach der Vielfachzahl, also \"三倍长\", nicht \"长三倍\"."
+ },
+ "fenshu-fractions": {
+  "t": "分之 – Brüche",
+  "x": "Das Chinesische liest Brüche mit der unteren Zahl zuerst, dann 分之, dann die obere. 三分之二 heißt wörtlich ‚von drei Teilen zwei‘ und bedeutet zwei Drittel. Prozente folgen derselben Logik, etwa 百分之五十. Beispiele: \"我的工资四分之一用来交房租。\" (Ein Viertel meines Gehalts geht für die Miete drauf.) \"这次考试有五分之四的人通过了。\" (Vier Fünftel der Leute haben diese Prüfung bestanden.) Typischer Fehler: 之 vergessen, etwa \"班里有三分二的学生是女生。\" Sag \"班里有三分之二的学生是女生。\" (Zwei Drittel der Klasse sind Mädchen.) Tipp: Sprich zuerst den Nenner; 二分之三 wäre also drei Halbe, nicht zwei Drittel."
+ },
+ "chadianr-nearly": {
+  "t": "差点儿 – ein Beinahe",
+  "x": "差点儿 heißt ‚beinahe‘ und zeigt, dass etwas fast geschehen wäre, aber nicht geschah. Es steht vor dem Verb, und der Satz endet oft mit 了. Bei unerwünschten Dingen wie Stürzen, Zuspätkommen oder Kaputtmachen bedeutet es, dass das Schlimme vermieden wurde. Beispiele: \"他差点儿摔倒了。\" (Er wäre beinahe hingefallen.) \"我差点儿把手机忘在出租车上。\" (Ich hätte mein Handy beinahe im Taxi vergessen.) Typischer Fehler: falsche Wortstellung, etwa \"我差点儿到迟了。\" Sag \"我差点儿迟到了。\" (Ich wäre beinahe zu spät gekommen.) Tipp: 差点儿 steht direkt vor dem Verb, davor das Subjekt."
+ },
+ "lai-qu-purpose": {
+  "t": "来 / 去 – irgendwohin gehen, um etwas zu tun",
+  "x": "Um zu sagen, dass man irgendwohin kommt oder geht, um etwas zu tun, setzt man den Ort direkt hinter 来 oder 去 und dann die Handlung. Das Deutsche sagt ‚in die Bibliothek gehen, um Bücher auszuleihen‘, das Chinesische reiht die Schritte zeitlich: gehen, Ort, Handlung. Beispiele: \"明天我们去公园玩儿。\" (Morgen gehen wir im Park spielen.) \"他来北京学习汉语。\" (Er kommt nach Peking, um Chinesisch zu lernen.) Typischer Fehler: die Handlung vor den Ort setzen, etwa \"我去借书图书馆。\" Sag \"我去图书馆借书。\" (Ich gehe in die Bibliothek, um Bücher auszuleihen.) Tipp: Kein zweites 去 oder 来 am Ende, und kein Wort für ‚um zu‘ nötig."
+ },
+ "jiushi-zhishi-but": {
+  "t": "就是 / 只是 – ein kleiner Haken",
+  "x": "Nach einer positiven Bemerkung fügt 就是 oder 只是 einen kleinen Nachteil hinzu, etwa ‚nur dass…‘ oder ‚das einzige Problem ist…‘. Der erste Teil lobt, der zweite nennt einen kleinen Makel. 就是 ist in der Umgangssprache häufiger. Beispiele: \"他人很好，只是不太爱说话。\" (Er ist ein netter Mensch, er redet nur nicht viel.) \"这里什么都好，就是太吵了。\" (Hier ist alles gut, nur ist es zu laut.) Typischer Fehler: zusätzliche Wörter nach dem Haken-Wort, etwa \"这件衣服很好看，就是有点儿很贵。\" Sag \"这件衣服很好看，就是有点儿贵。\" (Dieses Kleid sieht toll aus, ist nur ein bisschen teuer.) Tipp: Setze nach 就是 weder 所以 noch 但是."
+ },
+ "even-if-jishi-ye": {
+  "t": "即使…也 – selbst wenn",
+  "x": "即使 führt eine Bedingung ein, die man der Argumentation halber einräumt, und 也 im zweiten Satz sagt, dass das Ergebnis trotzdem gleich bleibt. Es ist etwas förmlicher als 就算 und heißt ‚selbst wenn‘. 也 muss vor dem Verb des Hauptsatzes stehen. Beispiele: \"即使价格再高，很多人也愿意买。\" (Selbst wenn der Preis noch höher ist, kaufen viele Leute es gern.) \"即使你不喜欢，也请你试一试。\" (Selbst wenn du es nicht magst, probier es bitte einmal.) Typischer Fehler: 但是 statt 也, etwa \"即使工作很忙，但是他每天都锻炼。\" Sag \"即使工作很忙，他也每天都锻炼。\" (Selbst wenn die Arbeit stressig ist, trainiert er jeden Tag.) Tipp: 也 nie weglassen."
+ },
+ "ningke-yebu": {
+  "t": "宁可…也不 – das kleinere Übel vorziehen",
+  "x": "宁可 zeigt, dass der Sprecher eine unangenehmere Option in Kauf nimmt, um etwas Schlimmeres zu vermeiden. Das Muster lautet 宁可 + akzeptierte Wahl, 也不 + abgelehnte Wahl und heißt ‚lieber … als…‘. Beispiele: \"她宁可少睡一会儿，也不愿意迟到。\" (Sie schläft lieber etwas weniger, als zu spät zu kommen.) \"我宁可自己慢慢做，也不想麻烦别人。\" (Ich mache es lieber langsam selbst, als andere zu belästigen.) Typischer Fehler: 不如 statt 也不, etwa \"我宁可走路去，不如不想挤地铁。\" Sag \"我宁可走路去，也不想挤地铁。\" (Ich gehe lieber zu Fuß, als mich in die U-Bahn zu quetschen.) Tipp: Die abgelehnte Wahl steht immer zweit, nach 也不."
+ },
+ "yuqi-buru": {
+  "t": "与其…不如 – zwei Möglichkeiten abwägen",
+  "x": "与其 nennt die Option, die man nicht bevorzugt, und 不如 führt die bessere ein. Es heißt ‚statt A ist es besser, B zu tun‘ und dient Ratschlägen oder Vorlieben. Beispiele: \"与其抱怨工作太多，不如想办法提高效率。\" (Statt dich über zu viel Arbeit zu beschweren, überleg lieber, wie du effizienter wirst.) \"与其花钱买便宜货，不如买一件好的。\" (Statt billiges Zeug zu kaufen, kaufst du besser ein gutes Stück.) Typischer Fehler: 也不 anstelle von 不如, etwa \"与其在家看电视，也不出去走走。\" Sag \"与其在家看电视，不如出去走走。\" (Statt zu Hause fernzusehen, geh lieber ein bisschen spazieren.) Tipp: 不如 steht direkt vor der besseren Option."
+ },
+ "hekuang-moreover": {
+  "t": "何况 – erst recht",
+  "x": "何况 heißt ‚geschweige denn‘ oder ‚erst recht‘. Zuerst nennt man einen kleineren Fall, der schon scheitert oder gelingt, dann fügt 何况 einen größeren, noch offensichtlicheren Fall hinzu. Oft endet der Satz mit 呢. Beispiele: \"这件事老师都不清楚，何况我们学生。\" (Nicht einmal der Lehrer weiß das, geschweige denn wir.) \"平时都很难约到他，何况是节假日。\" (Schon normalerweise ist er schwer zu treffen, erst recht an Feiertagen.) Typischer Fehler: die beiden Fälle vertauschen, etwa \"孩子都搬不动，何况大人呢？\" Sag \"大人都搬不动，何况孩子呢？\" (Nicht einmal Erwachsene können es bewegen, geschweige denn Kinder.) Tipp: Der erste Fall muss der stärkere sein."
+ },
+ "yimian-miandei": {
+  "t": "以免 / 免得 – ein schlechtes Ergebnis verhindern",
+  "x": "以免 und 免得 leiten ein unerwünschtes Ergebnis ein, das man vermeiden will, etwa ‚damit nicht‘ oder ‚sonst‘. Erst die vorbeugende Handlung, nach dem Komma das schlechte Ergebnis. 免得 ist lockerer, 以免 etwas förmlicher. Beispiele: \"多穿点衣服，免得感冒。\" (Zieh dich wärmer an, damit du dich nicht erkältest.) \"你把地址写下来，免得到时候找不到。\" (Schreib die Adresse auf, damit du sie später findest.) Typischer Fehler: mit 以免 beginnen, etwa \"以免忘在家里，出门前检查一下钥匙。\" Sag \"出门前检查一下钥匙，以免忘在家里。\" (Prüfe vor dem Weggehen die Schlüssel, damit du sie nicht zu Hause vergisst.) Tipp: Das schlechte Ergebnis bleibt der Form nach positiv."
+ },
+ "yibian-purpose": {
+  "t": "以便 – einen Zweck angeben",
+  "x": "以便 führt den Zweck einer Handlung ein, etwa ‚damit‘ oder ‚um zu‘. Erst kommt die Handlung, dann 以便 und das beabsichtigte Ziel. Es ist ziemlich förmlich. Beispiele: \"他把资料整理好，以便明天开会用。\" (Er ordnete die Unterlagen, damit man sie bei der Besprechung morgen nutzen kann.) \"公司提供了地图，以便客人顺利到达。\" (Die Firma stellte eine Karte bereit, damit die Gäste problemlos ankommen.) Typischer Fehler: 以便 an den Anfang stellen, etwa \"以便我们联系您，请留下电话。\" Sag \"请留下电话，以便我们联系您。\" (Bitte hinterlassen Sie Ihre Telefonnummer, damit wir Sie kontaktieren können.) Tipp: Das Ziel nach 以便 sollte ein gutes Ergebnis sein."
+ },
+ "yaobushi-hypothetical": {
+  "t": "要不是 – wenn nicht … wäre",
+  "x": "要不是 führt eine tatsächliche Tatsache als irreale Bedingung ein, ‚wenn nicht … gewesen wäre‘. Der zweite Satz sagt, was sonst geschehen wäre, oft mit 就 und 了. Beispiele: \"要不是路上堵车，我早就到了。\" (Wäre nicht Stau gewesen, wäre ich längst da.) \"要不是他帮忙，这件事不会这么顺利。\" (Ohne seine Hilfe wäre das nicht so glatt gelaufen.) Typischer Fehler: 要 weglassen, etwa \"不是你提醒我，我就忘了。\" Sag \"要不是你提醒我，我就忘了。\" (Hättest du mich nicht erinnert, hätte ich es vergessen.) Tipp: Nach 要不是 nennt man die tatsächliche Tatsache schlicht."
+ },
+ "naipa-even-if": {
+  "t": "哪怕 – selbst wenn, nachdrücklich",
+  "x": "哪怕 (‚selbst wenn‘) hebt einen extremen Fall hervor und zeigt, dass das Ergebnis trotzdem gilt. Stärker als 即使, umgangssprachlich. Im Hauptsatz steht meist 也 oder 都 vor dem Verb. Beispiele: \"哪怕再难，我们也不能放弃。\" (So schwer es auch wird, wir dürfen nicht aufgeben.) \"哪怕只剩一分钟，他都想再试一次。\" (Selbst wenn nur noch eine Minute bleibt, will er es noch einmal versuchen.) Typischer Fehler: 可是 oder 所以 hinzufügen, etwa \"哪怕天气很冷，可是他也每天跑步。\" Sag \"哪怕天气很冷，他也每天跑步。\" (Selbst wenn es kalt ist, läuft er jeden Tag.) Tipp: 哪怕 trägt den Gegensatz schon in sich, ein Bindewort ist unnötig."
+ },
+ "guran-danshi": {
+  "t": "固然…但是 – einen Punkt einräumen",
+  "x": "固然 gibt zu, dass ein Punkt stimmt, und 但是 oder 可是 bringt dann einen Gegenpunkt, den man für ebenso wichtig hält. Es heißt ‚zwar … aber…‘. 固然 steht hinter dem Subjekt des ersten Satzes. Beispiele: \"网上购物固然方便，但是也有风险。\" (Online einzukaufen ist zwar bequem, birgt aber auch Risiken.) \"他的方法固然不错，可是不适合所有人。\" (Seine Methode ist sicher gut, passt aber nicht für alle.) Typischer Fehler: 因为 im zweiten Teil, etwa \"坚持固然很难，因为值得。\" Sag \"坚持固然很难，但是值得。\" (Durchhalten ist zwar schwer, aber es lohnt sich.) Tipp: 固然 steht nie am Satzanfang."
+ },
+ "suizhe-development": {
+  "t": "随着 – mit einer Veränderung",
+  "x": "随着 führt eine Veränderung ein, die parallel zu einer anderen verläuft, etwa ‚mit‘ oder ‚im Zuge von‘. Der Folgesatz hat oft 越来越, 逐渐 oder 变得. 随着 braucht eine Nominalphrase, die eine Entwicklung beschreibt, keinen bloßen Zustand. Beispiele: \"随着城市的发展，交通变得更方便了。\" (Mit der Entwicklung der Stadt ist der Verkehr bequemer geworden.) \"随着年龄的增长，他的想法也变了。\" (Mit zunehmendem Alter haben sich auch seine Ansichten geändert.) Typischer Fehler: \"随着我很忙，没时间运动。\" Sag \"随着工作越来越忙，我没时间运动。\" (Da die Arbeit immer stressiger wird, habe ich keine Zeit für Sport.) Tipp: Nimm ein Nomen wie 发展, 增长 oder 普及."
+ },
+ "tongguo-means": {
+  "t": "通过 – mittels, durch",
+  "x": "通过 führt den Weg, die Methode oder den Kanal ein, über den etwas erreicht wird, etwa ‚durch‘ oder ‚mittels‘. Es steht am Satzanfang, dann ein Komma, dann das Subjekt und das Ergebnis. Setze nach dem Komma nicht 让 oder 使, denn das würde das Subjekt entfernen. Beispiele: \"通过朋友介绍，我找到了这份工作。\" (Durch die Vermittlung eines Freundes habe ich diese Stelle gefunden.) \"通过比较，我们发现第二种办法更省钱。\" (Durch Vergleichen haben wir festgestellt, dass der zweite Weg mehr Geld spart.) Typischer Fehler: \"通过每天练习，让他的口语进步了很多。\" Sag \"通过每天练习，他的口语进步了很多。\" (Durch tägliches Üben ist sein Sprechen viel besser geworden.)"
+ },
+ "youyu-jianyu-reason": {
+  "t": "由于 / 鉴于 – förmliche Begründungen",
+  "x": "由于 und 鉴于 sind förmliche Arten, einen Grund zu nennen, etwa ‚aufgrund‘ und ‚angesichts‘. 由于 nennt eine Ursache und kann mit 所以 stehen. 鉴于 verweist auf eine bekannte Lage, die vor einer Entscheidung berücksichtigt wird. Beispiele: \"鉴于目前的情况，公司决定暂停招聘。\" (Angesichts der aktuellen Lage hat die Firma beschlossen, die Einstellungen auszusetzen.) \"由于大家的努力，计划提前完成了。\" (Dank der Anstrengung aller wurde der Plan früher abgeschlossen.) Typischer Fehler: zusätzlich 因为, etwa \"由于天气不好，因为航班推迟了。\" Sag \"由于天气不好，航班推迟了。\" (Wegen des schlechten Wetters wurde der Flug verschoben.) Tipp: nur ein Begründungswort pro Satz."
+ },
+ "zhisuoyi-shiyinwei": {
+  "t": "之所以…是因为 – erst das Ergebnis, dann die Ursache",
+  "x": "Dieses Muster nennt zuerst ein Ergebnis und dann dessen Ursache, ‚der Grund, warum …, ist, dass…‘. 之所以 folgt dem Subjekt und leitet das Ergebnis ein, 是因为 leitet im zweiten Satz die Ursache ein. Beide Teile sind nötig. Beispiele: \"她之所以成功，是因为从不放弃。\" (Der Grund für ihren Erfolg ist, dass sie nie aufgibt.) \"这里之所以安静，是因为附近没有工厂。\" (Der Grund, warum es hier ruhig ist, ist, dass es in der Nähe keine Fabriken gibt.) Typischer Fehler: 所以 verwenden, etwa \"我之所以学中文，所以我想在北京工作。\" Sag \"我之所以学中文，是因为我想在北京工作。\" (Der Grund, warum ich Chinesisch lerne, ist, dass ich in Peking arbeiten möchte.)"
+ },
+ "duiyu-jiu-eryan": {
+  "t": "对于 / 就…而言 – aus einer Sicht",
+  "x": "对于 und 就…而言 rahmen einen Kommentar aus der Sicht einer Person, Gruppe oder Perspektive (‚was … betrifft‘). Das Thema steht zwischen 就 und 而言 (oder 来说) bzw. hinter 对于. Dann folgt der Kommentar. Beispiele: \"对于老年人而言，安全最重要。\" (Für ältere Menschen ist Sicherheit am wichtigsten.) \"就这个城市而言，房价还算合理。\" (Was diese Stadt betrifft, sind die Immobilienpreise noch angemessen.) Typischer Fehler: die Reihenfolge durcheinanderbringen, etwa \"就而言我个人，这个办法不太合适。\" Sag \"就我个人而言，这个办法不太合适。\" (Was mich persönlich betrifft, ist diese Methode nicht ganz passend.) Tipp: nur einen Rahmen verwenden, nicht beide."
+ },
+ "ba-dangzuo-kancheng": {
+  "t": "把…当作 / 看成 – A als B behandeln",
+  "x": "Diese Verben sagen, dass man etwas als etwas anderes ansieht oder behandelt. Man setzt 把 und das Objekt vor das Verb und fügt dann 当作, 看成 oder 当成 mit der neuen Identität an: \"很多人把工作看成生活的全部。\" (Viele Menschen sehen die Arbeit als ihr ganzes Leben an.) \"老师把每个学生都当作自己的孩子。\" (Die Lehrerin behandelt jeden Schüler wie ihr eigenes Kind.) Typischer Fehler: 把 weglassen und das Verb nach vorn setzen. Sag \"他把这本旧书当作最好的礼物。\" (Er betrachtet dieses alte Buch als das beste Geschenk.) Tipp: 看成 bedeutet oft eine irrtümliche oder persönliche Sicht, 当作 eine bewusste Behandlung."
+ },
+ "bei-suo-wei-suo": {
+  "t": "被…所 / 为…所 – literarisches Passiv",
+  "x": "Das ist eine förmliche, schriftliche Art zu sagen, dass jemand von einer Handlung betroffen ist. 为 oder 被 steht vor dem Handelnden, 所 direkt vor dem Verb: 为 + Handelnder + 所 + Verb. \"这座古城被无数游客所向往。\" (Diese alte Stadt wird von unzähligen Touristen herbeigesehnt.) \"他的想法不为人所理解。\" (Seine Ideen werden von den Leuten nicht verstanden.) Typischer Fehler: 所 hinter das Verb oder vor den Handelnden setzen. Die richtige Reihenfolge ist \"他的勇敢为大家所称赞。\" (Sein Mut wird von allen gelobt.) Tipp: in Aufsätzen und Nachrichten verwenden, im Gespräch das schlichte 被."
+ },
+ "fei-buke-must": {
+  "t": "非…不可 – unbedingt müssen",
+  "x": "Dieses Muster drückt aus, dass etwas geschehen muss oder ganz sicher geschehen wird. Die Verbalphrase steht zwischen 非 und 不可, und 不 darf nicht fehlen. Es kann eine feste Forderung oder eine sichere Vorhersage sein: \"天这么黑，看来非下雨不可。\" (Der Himmel ist so dunkel, es wird bestimmt regnen.) \"这件事非你亲自去不可。\" (Dafür musst du unbedingt persönlich hingehen.) Typischer Fehler: nur mit 可 oder mit 不能 enden. Sag immer \"要想学好，非多练习不可。\" (Wer gut lernen will, muss einfach viel üben.) Tipp: In der Umgangssprache kann 不可 durch 不行 oder 不成 ersetzt werden."
+ },
+ "budebu-forced": {
+  "t": "不得不 – keine andere Wahl haben",
+  "x": "Nimm 不得不, wenn die Umstände keine andere Möglichkeit lassen und man etwas tun muss, das man lieber nicht täte. Es steht direkt vor dem Verb; die doppelte Verneinung macht die Bedeutung stark verpflichtend: \"时间太紧，我不得不放弃这个计划。\" (Die Zeit war zu knapp, deshalb musste ich diesen Plan aufgeben.) \"公司搬家了，她不得不换一份工作。\" (Die Firma ist umgezogen, deshalb musste sie die Stelle wechseln.) Typischer Fehler: das zweite 不 weglassen, was einen anderen Satz ergibt. Sag \"路被封了，我们不得不绕道走。\" (Die Straße wurde gesperrt, deshalb mussten wir einen Umweg nehmen.) Tipp: Der Grund steht meist zuerst im Satz."
+ },
+ "bujin-involuntary": {
+  "t": "不禁 – nicht anders können als",
+  "x": "不禁 beschreibt eine unwillkürliche Reaktion wie Lachen, Seufzen oder Sicherinnern, die man nicht aufhalten kann. Es steht direkt vor dem Verb und hinter dem Subjekt, nie vor dem Subjekt: \"走进老房子，她不禁想起了外婆。\" (Als sie das alte Haus betrat, musste sie unwillkürlich an ihre Großmutter denken.) \"看到孩子们的表演，大家不禁鼓起了掌。\" (Als sie die Aufführung der Kinder sahen, mussten alle unwillkürlich klatschen.) Typischer Fehler: 不禁 vor das Subjekt setzen. Sag \"听到这个好消息，我不禁笑了起来。\" (Als ich die gute Nachricht hörte, musste ich unwillkürlich lachen.) Tipp: Oft steht es mit 起来 oder 了."
+ },
+ "nanmian-inevitable": {
+  "t": "难免 – kaum zu vermeiden",
+  "x": "难免 sagt, dass ein Ergebnis in der Lage kaum zu vermeiden ist, also natürlich oder wahrscheinlich. Zuerst nennt man die Lage, dann steht 难免 vor dem Ergebnis, oft mit 会: \"人在压力大的时候，难免会发脾气。\" (Unter großem Druck verliert man unweigerlich die Beherrschung.) \"初学者难免会犯一些错误。\" (Anfänger machen unweigerlich einige Fehler.) Typischer Fehler: 很 vor 难免 setzen oder danach eine Verneinung verwenden. Sag \"刚到新城市，难免会想家。\" (In einer neuen Stadt hat man unweigerlich Heimweh.) Tipp: Das Ergebnis ist meist etwas Unerwünschtes, aber Verständliches."
+ },
+ "weibi-not-necessarily": {
+  "t": "未必 – nicht unbedingt",
+  "x": "未必 schwächt eine Behauptung ab, indem es sagt, etwas stimme nicht unbedingt. Es steht vor einem Verb oder Adjektiv und ist förmlicher als 不一定: \"成绩好的人未必会教书。\" (Wer gute Noten hat, kann nicht unbedingt gut unterrichten.) \"今天的会议未必能按时结束。\" (Die heutige Sitzung endet möglicherweise nicht pünktlich.) Typischer Fehler: daneben noch ein 不 oder 没 setzen, denn 未必 enthält die Verneinung schon. Sag \"贵的东西未必好用。\" (Teure Sachen sind nicht unbedingt brauchbar.) Tipp: Es widerspricht oft einer Annahme, die alle für selbstverständlich halten."
+ },
+ "hebi-why-bother": {
+  "t": "何必 – wozu nötig",
+  "x": "何必 ist eine rhetorische Frage und heißt, dass man etwas nicht tun muss, ‚wozu denn‘. Es steht vor dem Verb und endet oft mit 呢, mit sanftem, leicht kritischem Ton: \"这么晚了，你何必再跑一趟？\" (Es ist so spät, wozu noch einmal hingehen?) \"大家都是朋友，何必客气呢？\" (Wir sind alle Freunde, wozu so förmlich sein?) Typischer Fehler: 必 allein schreiben oder 何 falsch hinter das Subjekt setzen. Sag \"你何必自己去，让他去吧。\" (Wozu selbst gehen? Lass ihn gehen.) Tipp: Es fragt nie nach Information."
+ },
+ "faner-contrary": {
+  "t": "反而 – entgegen der Erwartung",
+  "x": "反而 führt ein Ergebnis ein, das dem Erwarteten entgegengesetzt ist. Der erste Satz sagt oft, was nicht geschah, häufig mit 不但没 oder 没有, dann beginnt 反而 das unerwartete Ergebnis: \"他不但没生气，反而笑了起来。\" (Er wurde nicht nur nicht wütend, sondern fing sogar an zu lachen.) \"越着急，事情反而越做不好。\" (Je nervöser man ist, desto schlechter gelingt die Arbeit erst recht.) Typischer Fehler: es verwenden, wenn das Ergebnis nicht gegensätzlich ist. Sag \"吃了药，他的病反而更重了。\" (Nach der Medizin ging es ihm sogar schlechter.) Tipp: Setze es hinter das Subjekt."
+ },
+ "pianpian-unluckily": {
+  "t": "偏偏 – ausgerechnet, trotzig",
+  "x": "偏偏 hat zwei Verwendungen. Es zeigt ein unerfreuliches Ereignis zum schlechtestmöglichen Zeitpunkt oder jemanden, der trotzig das Gegenteil des Gewünschten tut. Es steht vor dem Verb des überraschenden Teils: \"我想早点睡，偏偏邻居在唱歌。\" (Ich wollte früh schlafen, aber ausgerechnet da sang der Nachbar.) \"你越不让他去，他偏偏要去。\" (Je mehr du ihn davon abhältst, desto mehr will er ausgerechnet hingehen.) Typischer Fehler: es für einen angenehmen Zufall verwenden. Sag \"我正要出门，偏偏下起雨来了。\" (Als ich gerade aus dem Haus wollte, fing es ausgerechnet an zu regnen.) Tipp: Rechne mit einem Hauch von Ärger."
+ },
+ "bijing-after-all": {
+  "t": "毕竟 – schließlich",
+  "x": "毕竟 erinnert den Hörer an eine grundlegende Tatsache, die den Schluss erklärt oder rechtfertigt. Es folgt dem Subjekt oder eröffnet den Satz, und der eingeleitete Grund ist der Kernpunkt: \"毕竟是老朋友，他不会不帮你的。\" (Ihr seid schließlich alte Freunde, er wird dir bestimmt helfen.) \"这台电脑毕竟用了十年，慢一点很正常。\" (Dieser Computer ist schließlich zehn Jahre alt, da ist es normal, dass er langsam ist.) Typischer Fehler: es hinter 是 setzen. Sag \"他毕竟还是个孩子，别要求太高。\" (Er ist schließlich noch ein Kind, erwarte nicht zu viel.) Tipp: Es stützt eine Entschuldigung oder ein Verständnis."
+ },
+ "jiujing-actually": {
+  "t": "究竟 – was um alles in der Welt",
+  "x": "究竟 verstärkt eine Frage, etwa ‚was zum Kuckuck‘ oder ‚eigentlich wirklich‘. Es steht vor dem Fragewort oder vor einer A 还是 B-Wahl und kommt nur in echten Fragen vor: \"这件事究竟是谁做的？\" (Wer um alles in der Welt hat das getan?) \"你究竟是喜欢这里，还是不喜欢？\" (Gefällt es dir hier nun eigentlich oder nicht?) Typischer Fehler: 吗 an eine Frage mit Fragewort hängen oder es in einer Aussage verwenden. Sag \"你究竟想吃什么？\" (Was um alles in der Welt willst du essen?) Tipp: Es funktioniert auch in eingebetteten Fragen, etwa 不知道他究竟是谁."
+ },
+ "jianzhi-simply": {
+  "t": "简直 – geradezu, regelrecht",
+  "x": "简直 übertreibt, um zu betonen, wie extrem etwas ist, ähnlich wie ‚geradezu‘ oder ‚regelrecht‘. Es steht vor 像, 是 oder einem starken Adjektiv bzw. einer starken Phrase, nie bei milden Beschreibungen: \"今天太热了，简直像在蒸笼里一样。\" (Heute ist es so heiß, es ist geradezu wie in einem Dämpfkorb.) \"他的字写得简直没法看。\" (Seine Handschrift ist geradezu unleserlich.) Typischer Fehler: es mit etwas Gewöhnlichem oder Schwachem koppeln. Sag \"他跑得简直比汽车还快。\" (Er rennt geradezu schneller als ein Auto.) Tipp: Der Satz drückt meist Staunen oder Klage aus."
+ },
+ "genben-yagenr": {
+  "t": "根本 / 压根儿 – überhaupt nicht",
+  "x": "根本 und 压根儿 verstärken eine Verneinung, etwa ‚überhaupt nicht‘ oder ‚von Anfang an nicht‘. Es muss 没 oder 不 folgen, und 压根儿 ist die umgangssprachlichere Form: \"他根本不知道会议改时间了。\" (Er wusste überhaupt nicht, dass sich die Sitzungszeit geändert hat.) \"我压根儿没打算买那件衣服。\" (Ich hatte nie vor, dieses Kleidungsstück zu kaufen.) Typischer Fehler: sie in einem positiven Satz verwenden. Sag \"我根本没听说过这件事。\" (Davon habe ich überhaupt noch nie gehört.) Tipp: 没 für vergangene Tatsachen, 不 für Wille, Fähigkeit und Zustände."
+ },
+ "fanshi-dou": {
+  "t": "凡是…都 – ausnahmslos jeder",
+  "x": "凡是 nennt eine ganze Gruppe, und 都 sagt, dass die Aussage für jedes Mitglied ausnahmslos gilt. Die Gruppe steht nach 凡是, und 都 muss im zweiten Teil vor dem Verb stehen: \"凡是认识他的人，都说他很热心。\" (Alle, die ihn kennen, sagen, er sei sehr hilfsbereit.) \"凡是答应过的事，他都会做到。\" (Was auch immer er versprochen hat, er hält es ein.) Typischer Fehler: 也 statt 都. Sag \"凡是来过这里的人，都忘不了它。\" (Alle, die schon hier waren, können es nicht vergessen.) Tipp: 凡是 kann auch eine Regel einleiten, etwa 凡是规定，大家都要遵守."
+ },
+ "yidan-once": {
+  "t": "一旦 – sobald, falls je",
+  "x": "一旦 führt eine Bedingung ein, die irgendwann eintreten könnte und ein wichtiges Ergebnis nach sich zieht. Es eröffnet den ersten Satz, und im zweiten steht meist 就 oder 都: \"一旦发现问题，请马上告诉我。\" (Sobald du ein Problem entdeckst, sag es mir bitte sofort.) \"机会一旦错过，就不会再来了。\" (Ist eine Gelegenheit einmal verpasst, kommt sie nicht wieder.) Typischer Fehler: im zweiten Satz 但是 oder 所以 hinzufügen. Sag \"一旦养成习惯，就很难改了。\" (Hat sich einmal eine Gewohnheit gebildet, ist sie schwer zu ändern.) Tipp: Es kann vor oder hinter dem Subjekt stehen, etwa 你一旦答应了."
+ },
+ "yi-wei-take-as": {
+  "t": "以…为 – A als B nehmen",
+  "x": "Dieses Muster heißt, A als B zu nehmen oder A als B zu behandeln. Es ist in förmlicher Sprache und Slogans üblich. Das Genommene steht nach 以 und seine Rolle nach 为: \"我们以安全为第一原则。\" (Wir machen Sicherheit zu unserem obersten Grundsatz.) \"这个城市以美食闻名，以热情为荣。\" (Diese Stadt ist für ihr Essen berühmt und stolz auf ihre Herzlichkeit.) Typischer Fehler: 为 vor 以 oder vor das Objekt setzen. Sag \"他以教书为乐，从不觉得累。\" (Er findet Freude am Unterrichten und fühlt sich nie müde.) Tipp: 以…为荣, 以…为耻 und 以…为主 sind feste Wendungen, die man sich merken sollte."
+ },
+ "bingfei-bingbu": {
+  "t": "并非 / 并不 – gar nicht, keineswegs",
+  "x": "并非 und 并不 betonen eine Verneinung und korrigieren oft eine Annahme. 并非 ist förmlich und ersetzt 不是, während 并不 vor einem Adjektiv, Verb oder 是 steht: \"学外语并不像大家想的那么难。\" (Eine Fremdsprache zu lernen ist nicht so schwer, wie alle denken.) \"成功并非一朝一夕的事。\" (Erfolg ist keine Sache eines einzigen Tages.) Typischer Fehler: 并 mit 没 und 是 oder 非 zusammen verwenden. Sag \"我并不是故意的。\" (Ich habe es wirklich nicht absichtlich getan.) Tipp: 并 allein geht nie, direkt danach muss eine Verneinung stehen."
+ },
+ "shier-shier": {
+  "t": "时而…时而 – mal … mal",
+  "x": "Dieses Paar beschreibt zwei wechselnde Zustände oder Handlungen zu verschiedenen Zeitpunkten. Vor jeden Zustand setzt man 时而, ohne weiteres Bindewort dazwischen, und beide Teile sollten ähnlich gebaut sein: \"天气时而晴朗，时而下雨。\" (Das Wetter ist mal sonnig, mal regnerisch.) \"她时而大笑，时而沉默。\" (Sie lacht mal laut, mal schweigt sie.) Typischer Fehler: 而 oder 时候 zwischen die Teile setzen. Sag \"海面时而平静，时而波涛汹涌。\" (Das Meer ist mal ruhig, mal tobt es.) Tipp: Es ist Schriftstil und passt zu Beschreibungen."
+ },
+ "zhi-literary-of": {
+  "t": "之 – literarisches ‚von‘ und Brüche",
+  "x": "之 ist ein schriftliches Wort für 的 in festen Mustern. Man nimmt es für 之一 (einer von), für Brüche wie 三分之一 (ein Drittel) und für einige feste Wendungen. Bei Brüchen nennt man den Nenner zuerst: \"三分之二的学生通过了考试。\" (Zwei Drittel der Schüler haben die Prüfung bestanden.) \"这是我们生活中不可缺少的东西之一。\" (Das ist eines der unverzichtbaren Dinge in unserem Leben.) Typischer Fehler: 之一 vor das Nomen setzen oder 分 weglassen. Sag \"北京是中国最古老的城市之一。\" (Peking ist eine der ältesten Städte Chinas.) Tipp: 之一 steht immer am Ende der Nominalphrase."
+ },
+ "qi-literary-his-its": {
+  "t": "其 – schriftlich sein, ihr, deren",
+  "x": "其 ist ein schriftliches Wort für sein, ihr oder deren und manchmal für ihn, sie oder es als Subjekt eines folgenden Verbs. Es erscheint in 以其, 因其, 使其 und 鼓励其: \"这座桥因其独特的设计而受到欢迎。\" (Diese Brücke ist wegen ihres einzigartigen Designs beliebt.) \"老师表扬了他，并鼓励其继续努力。\" (Der Lehrer lobte ihn und ermutigte ihn, sich weiter anzustrengen.) Typischer Fehler: es mit 它的 stapeln oder als schlichtes Objekt verwenden. Sag \"这家公司以其优质服务而闻名。\" (Diese Firma ist für ihren hochwertigen Service bekannt.) Tipp: Als Objekt nimm 它."
+ },
+ "quyu-tend-to": {
+  "t": "趋于 – sich hin zu etwas entwickeln",
+  "x": "趋于 beschreibt eine allmähliche Bewegung auf einen Zustand zu, meist einen stabilen oder ruhigen. Direkt danach folgt ein Nomen oder Adjektiv wie 稳定, 平静 oder 一致; mit 渐渐 oder 逐渐 zeigt man den Verlauf: \"市场的价格趋于平稳。\" (Die Marktpreise tendieren zur Stabilität.) \"两种意见逐渐趋于一致。\" (Die beiden Meinungen nähern sich allmählich an.) Typischer Fehler: 很 oder 地 hinter 趋于 einfügen. Sag \"他的情绪渐渐趋于平静。\" (Seine Stimmung beruhigt sich allmählich.) Tipp: Es passt zu Nachrichten und Berichten, das folgende Wort ist meist zweisilbig."
+ },
+ "riyi-increasingly": {
+  "t": "日益 – von Tag zu Tag",
+  "x": "日益 heißt zunehmend oder immer mehr mit der Zeit und beschreibt einen stetigen, anhaltenden Trend. Es steht vor einem Adjektiv oder Verb, und man fügt weder 是 noch 很 hinzu: \"人们对环境问题日益关注。\" (Die Menschen beschäftigen sich zunehmend mit Umweltproblemen.) \"城市的交通日益拥挤。\" (Der Verkehr der Stadt wird von Tag zu Tag voller.) Typischer Fehler: 很 vor das Adjektiv setzen. Sag \"污染问题日益严重。\" (Das Verschmutzungsproblem wird jeden Tag ernster.) Tipp: Es ist förmlich, und das Thema ist meist ein gesellschaftlicher oder großer Wandel, kein Einzelereignis."
+ },
+ "result-diao-removal": {
+  "t": "V + 掉 – entfernen oder erledigen",
+  "x": "掉 hinter einem Verb zeigt, dass etwas entfernt, verloren oder losgeworden wird. Es steht oft in einem 把-Satz mit 了: \"请把黑板上的字擦掉。\" (Bitte wisch die Schrift von der Tafel.) \"他把不用的东西都扔掉了。\" (Er hat alles Unbenutzte weggeworfen.) Typischer Fehler: es mit Verben verwenden, die nichts entfernen, etwa 听. Für Beenden nimm 完: \"我听完了他的话。\" (Ich habe ihm zu Ende zugehört.) Außerdem steht die Ortsangabe vor dem Verb: \"我在网上把这些旧书卖掉了。\" (Ich habe diese alten Bücher im Internet verkauft.) Tipp: Denke es dir als ‚weg‘."
+ },
+ "result-kai-spread": {
+  "t": "V + 开 – sich ausbreiten oder öffnen",
+  "x": "开 hinter einem Verb zeigt Öffnen, Ausbreiten oder Trennen. Es bildet 打开 (öffnen), 传开 (sich verbreiten), 躲开 (ausweichen) und 想开 (eine Sorge loslassen). Für die Potentialform nimm 得 oder 不: \"风一吹，窗户就被吹开了。\" (Ein Windstoß, und das Fenster flog auf.) \"别想不开，一切都会好的。\" (Grüble nicht, alles wird gut.) Typischer Fehler: die Ortsangabe hinter das Verb setzen. Sag \"这个好消息很快就在全校传开了。\" (Die gute Nachricht verbreitete sich bald an der ganzen Schule.) Tipp: Behandle 想开 als feste Wendung für aufhören, sich Sorgen zu machen."
+ },
+ "result-shang-attach": {
+  "t": "V + 上 – erreichen oder anbringen",
+  "x": "上 hinter einem Verb zeigt, dass etwas ein Ziel erreicht, sich schließt oder an etwas haftet. Es steht in 关上 (schließen), 考上 (aufgenommen werden), 爱上 (sich verlieben in) und 穿上 (anziehen). Das Objekt folgt auf 上 oder steht in einer 把-Phrase: \"请把门关上。\" (Bitte schließ die Tür.) \"冬天到了，快穿上厚衣服。\" (Der Winter ist da, zieh schnell dicke Kleidung an.) Typischer Fehler: das Objekt vor das Verb setzen oder 了 vor 上 stellen. Sag \"他爱上了这座城市。\" (Er hat sich in diese Stadt verliebt.) Tipp: 了 steht hinter 上."
+ },
+ "qilai-abstract": {
+  "t": "起来 – nach dem Eindruck urteilen",
+  "x": "Nach 看, 闻, 听, 说 oder 做 leitet 起来 deinen Eindruck oder dein Urteil ein, wenn du etwas zu erleben beginnst. Zuerst das Verb, dann 起来, dann das Adjektiv: \"这件衣服看起来很贵，其实不贵。\" (Dieses Kleidungsstück sieht teuer aus, ist es aber eigentlich nicht.) \"这个办法听起来不错，值得试一试。\" (Diese Methode klingt gut und ist einen Versuch wert.) Typischer Fehler: 起来 vor das Verb setzen. Sag \"这道菜闻起来很香。\" (Dieses Gericht riecht gut.) Auch ein Gegensatz geht: \"说起来容易，做起来难。\" (Leicht gesagt, schwer getan.) Tipp: Ein Objekt ist nicht nötig."
+ },
+ "xiaqu-continue": {
+  "t": "下去 – eine Handlung fortsetzen",
+  "x": "下去 hinter einem Verb heißt, dass man etwas von jetzt an weiter tut. Zuerst das Verb, dann 下去, ohne Objekt dazwischen: \"你说下去，我听着呢。\" (Sprich weiter, ich höre zu.) \"再这样下去，身体会垮的。\" (Wenn das so weitergeht, bricht deine Gesundheit zusammen.) Typischer Fehler: 去 vor 下 setzen oder 这样 hinter 下去 stellen. Sag \"你都要坚持下去。\" (Du musst durchhalten.) Eine feste Warnung lautet \"这个习惯不能再这样下去了。\" (Diese Gewohnheit kann so nicht weitergehen.) Tipp: Vergleiche mit 下来, das auf eine bis jetzt fortgesetzte Handlung zurückblickt."
+ }
+}

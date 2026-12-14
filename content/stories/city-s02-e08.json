@@ -1,0 +1,560 @@
+{
+ "id": "city-s02-e08",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 8,
+ "level": "A2",
+ "title": "The Quiet Call",
+ "summary": "Emma joins an important call, but she cannot hear anything.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-2ad69b68",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Ben": "carlos",
+  "Helen": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Silent Headset",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I can't hear anything through this headset.",
+     "img": "c1-p01-866fc9da",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the volume too low?",
+     "img": "c1-p02-aa63b4c5",
+     "h": 606
+    },
+    {
+     "who": "Emma",
+     "text": "The volume is already high.",
+     "img": "c1-p03-837e4b2b",
+     "h": 837
+    },
+    {
+     "who": "James",
+     "text": "Let me check the connection.",
+     "img": "c1-p04-4eadede9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The call has already started.",
+     "img": "c1-p05-276d898b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Try the speaker for a moment.",
+     "img": "c1-p06-fc422de1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can hear music now.",
+     "img": "c1-p07-72c4ef97",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That's the sound from your own computer.",
+     "img": "c1-p08-62f635c5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you hear me through this microphone?",
+     "img": "c1-p09-9cdcb23d",
+     "h": 712
+    },
+    {
+     "who": "James",
+     "text": "The signal looks weak in here.",
+     "img": "c1-p10-4300f446",
+     "h": 743
+    },
+    {
+     "who": "Emma",
+     "text": "Could you contact Ben for help?",
+     "img": "c1-p11-f6a8299d",
+     "h": 721
+    },
+    {
+     "who": "James",
+     "text": "Wait, the mute light is on!",
+     "img": "c1-p12-257fe8aa",
+     "h": 810
+    }
+   ],
+   "words": [
+    "hear",
+    "volume",
+    "connection",
+    "call",
+    "speaker",
+    "microphone",
+    "signal",
+    "contact"
+   ],
+   "quiz": [
+    {
+     "q": "What is too high?",
+     "options": [
+      "The table",
+      "The chair",
+      "The volume"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"The volume is already high.\""
+    },
+    {
+     "q": "What does James check?",
+     "options": [
+      "The connection",
+      "A receipt",
+      "A calendar"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Let me check the connection.\""
+    },
+    {
+     "q": "What light is on?",
+     "options": [
+      "Green",
+      "Mute light",
+      "Blue"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Wait, the mute light is on!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the red light on the headset."
+   },
+   "say": {
+    "q": "Ask if someone can hear you.",
+    "a": [
+     "Can you hear me?",
+     "Can you hear me now?"
+    ]
+   }
+  },
+  {
+   "title": "Can You Hear Me?",
+   "sentences": [
+    {
+     "who": "Ben",
+     "text": "Did you request help with the call?",
+     "img": "c2-p01-7a1966cd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, the microphone seems to be off.",
+     "img": "c2-p02-1640d1ba",
+     "h": 667
+    },
+    {
+     "who": "Ben",
+     "text": "Press mute once to turn it off.",
+     "img": "c2-p03-0852dc8e",
+     "h": 790
+    },
+    {
+     "who": "Emma",
+     "text": "Can you hear me now?",
+     "img": "c2-p04-7cf4ca7a",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "The connection is fine on my phone.",
+     "img": "c2-p05-640a695b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you repeat that, please?",
+     "img": "c2-p06-d78285f3",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Your speaker is working, but the headset isn't.",
+     "img": "c2-p07-14400cc8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is another headset available?",
+     "img": "c2-p08-9a3fb798",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "I'll contact the equipment team.",
+     "img": "c2-p09-1dad1c3f",
+     "h": 655
+    },
+    {
+     "who": "Emma",
+     "text": "Can we arrange a quick test first?",
+     "img": "c2-p10-391542fa",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "The signal improves near the door.",
+     "img": "c2-p11-eaf3d5fe",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is there a star on that case?",
+     "img": "c2-p12-17af032f",
+     "h": 665
+    }
+   ],
+   "words": [
+    "call",
+    "microphone",
+    "hear",
+    "connection",
+    "repeat",
+    "speaker",
+    "available",
+    "contact",
+    "arrange",
+    "signal"
+   ],
+   "quiz": [
+    {
+     "q": "Who comes to help?",
+     "options": [
+      "Ben",
+      "Ruth",
+      "Leo"
+     ],
+     "answer": 0,
+     "explain": "Ben comes to help with the call and checks the headset."
+    },
+    {
+     "q": "Where does the signal improve?",
+     "options": [
+      "Under the desk",
+      "Near the door",
+      "In the kitchen"
+     ],
+     "answer": 1,
+     "explain": "Ben says, \"The signal improves near the door.\""
+    },
+    {
+     "q": "What does Emma notice?",
+     "options": [
+      "A cup",
+      "A pen",
+      "A golden star"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Why is there a star on that case?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star near Ben's bag."
+   },
+   "say": {
+    "q": "Ask someone to say something again.",
+    "a": [
+     "Could you repeat that, please?",
+     "Could you say that again?"
+    ]
+   }
+  },
+  {
+   "title": "The Backup Plan",
+   "sentences": [
+    {
+     "who": "Ben",
+     "text": "Helen gave me permission to use this kit.",
+     "img": "c3-p01-830a3e84",
+     "h": 704
+    },
+    {
+     "who": "Emma",
+     "text": "Is the spare microphone inside?",
+     "img": "c3-p02-6afb1cbb",
+     "h": 703
+    },
+    {
+     "who": "Ben",
+     "text": "Yes, and a small speaker too.",
+     "img": "c3-p03-f7867843",
+     "h": 822
+    },
+    {
+     "who": "Emma",
+     "text": "Let me repeat the test.",
+     "img": "c3-p04-00fe6a31",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Keep the volume at a comfortable level.",
+     "img": "c3-p05-5175c094",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The signal is much better now.",
+     "img": "c3-p06-133ac4c1",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Check mute before you speak again.",
+     "img": "c3-p07-9ad4c4f3",
+     "h": 587
+    },
+    {
+     "who": "Emma",
+     "text": "I will arrange another test with James.",
+     "img": "c3-p08-d4b153eb",
+     "h": 646
+    },
+    {
+     "who": "James",
+     "text": "I'm available for exactly one minute.",
+     "img": "c3-p09-411a3f6f",
+     "h": 970
+    },
+    {
+     "who": "Emma",
+     "text": "Could you repeat the client's first question?",
+     "img": "c3-p10-24be01b4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "They asked about the golden star presentation.",
+     "img": "c3-p11-fce28133",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "So they already know about our project?",
+     "img": "c3-p12-b9b0d7dc",
+     "h": 627
+    }
+   ],
+   "words": [
+    "microphone",
+    "speaker",
+    "repeat",
+    "volume",
+    "signal",
+    "arrange",
+    "available",
+    "kit",
+    "spare",
+    "golden"
+   ],
+   "quiz": [
+    {
+     "q": "Who gave Ben permission?",
+     "options": [
+      "Emma",
+      "Helen",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Ben says, \"Helen gave me permission to use this kit.\""
+    },
+    {
+     "q": "What is inside the case?",
+     "options": [
+      "A sandwich",
+      "A key",
+      "A speaker"
+     ],
+     "answer": 2,
+     "explain": "Ben says, \"Yes, and a small speaker too.\""
+    },
+    {
+     "q": "What did the client ask about?",
+     "options": [
+      "The golden star presentation",
+      "A chair",
+      "Coffee"
+     ],
+     "answer": 0,
+     "explain": "James says, \"They asked about the golden star presentation.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the golden star folder."
+   },
+   "say": {
+    "q": "Ask a colleague to test the equipment.",
+    "a": [
+     "Could we test the microphone?",
+     "Can you help me test the headset?"
+    ]
+   }
+  },
+  {
+   "title": "The Unexpected Invitation",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I'll start the call again now.",
+     "img": "c4-p01-d3fa7d04",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I'll wait outside to keep things quiet.",
+     "img": "c4-p02-855a769c",
+     "h": 733
+    },
+    {
+     "who": "Emma",
+     "text": "Our connection is working again.",
+     "img": "c4-p03-6a972780",
+     "h": 616
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for waiting so patiently.",
+     "img": "c4-p04-afa4cf0c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can share the design with your approval.",
+     "img": "c4-p05-1edc61b6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I have access to the training materials now.",
+     "img": "c4-p06-a97cf6d5",
+     "h": 655
+    },
+    {
+     "who": "Emma",
+     "text": "Are you available for a rehearsal tomorrow?",
+     "img": "c4-p07-03d399e2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can arrange a room for us.",
+     "img": "c4-p08-3175c4ff",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'll contact Helen after this meeting.",
+     "img": "c4-p09-5bffb4c2",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Did they approve the new design?",
+     "img": "c4-p10-61fff2dc",
+     "h": 623
+    },
+    {
+     "who": "Emma",
+     "text": "They want to see it in person.",
+     "img": "c4-p11-1a925703",
+     "h": 690
+    },
+    {
+     "who": "Helen",
+     "text": "They're coming today, not tomorrow!",
+     "img": "c4-p12-794eecf0",
+     "h": 690
+    }
+   ],
+   "words": [
+    "call",
+    "connection",
+    "available",
+    "arrange",
+    "contact",
+    "approval",
+    "rehearsal",
+    "approve"
+   ],
+   "quiz": [
+    {
+     "q": "Where does James wait?",
+     "options": [
+      "In reception",
+      "At home",
+      "Outside"
+     ],
+     "answer": 2,
+     "explain": "James says, \"I'll wait outside to keep things quiet.\""
+    },
+    {
+     "q": "What does Emma offer to arrange?",
+     "options": [
+      "A room",
+      "Lunch",
+      "A taxi"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I can arrange a room for us.\""
+    },
+    {
+     "q": "When is the client coming?",
+     "options": [
+      "Next week",
+      "Today",
+      "Tomorrow"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"They're coming today, not tomorrow!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the phone in Helen's hand."
+   },
+   "say": {
+    "q": "Ask about availability tomorrow.",
+    "a": [
+     "Are you available tomorrow?",
+     "Are you free tomorrow?"
+    ]
+   }
+  }
+ ]
+}

@@ -4,6 +4,246 @@
  "db": "lexkite-sync",
  "items": [
   {
+   "name": "lexkite-d1-main-20261213.bak.ndjson",
+   "day": "2026-12-13",
+   "week": "2026-W50",
+   "at": "2026-12-13T13:31:53.086Z",
+   "sha256": "18b3f5ca80b8b75b432d3c0d00bc051eee2c2dbe49e27d280d05e8e776db9c76",
+   "size": 5340245,
+   "rows": 1638,
+   "counts": {
+    "users": 330,
+    "docs": 470,
+    "league_member": 24,
+    "league_week": 55,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 472,
+    "reports": 16,
+    "report_events": 51,
+    "config": 23,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 1,
+    "api_keys": 196
+   },
+   "copies": [
+    {
+     "driveId": 47,
+     "fileId": "1p9g_j2cuIeHWR4hpLr6aCO8a68fknMfy"
+    },
+    {
+     "driveId": 41,
+     "fileId": "1i_3HSYmXzzJOvhsPs8VAMdvOLUbQBJzU"
+    }
+   ]
+  },
+  {
+   "name": "lexkite-d1-main-20261212.bak.ndjson",
+   "day": "2026-12-12",
+   "week": "2026-W50",
+   "at": "2026-12-12T14:51:03.272Z",
+   "sha256": "580f76396d09650b6ecbf3399588a1ba99046c9cd38375150862783c9d0da1aa",
+   "size": 5296052,
+   "rows": 1631,
+   "counts": {
+    "users": 329,
+    "docs": 469,
+    "league_member": 24,
+    "league_week": 54,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 471,
+    "reports": 15,
+    "report_events": 49,
+    "config": 23,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 1,
+    "api_keys": 196
+   },
+   "copies": [
+    {
+     "driveId": 13,
+     "fileId": "10gAYtDVdDuNzNksCPC0_V2_yZPrMC_sr"
+    },
+    {
+     "driveId": 36,
+     "fileId": "1gDj6pQ8LfMsMzTeBiw7rFZT1Hb2koGR4"
+    }
+   ]
+  },
+  {
+   "name": "lexkite-d1-main-20261211.bak.ndjson",
+   "day": "2026-12-11",
+   "week": "2026-W50",
+   "at": "2026-12-11T15:10:11.066Z",
+   "sha256": "7562ae26655c8db62f47df84e377de43712f19b4b75941f2c2668532d2a21782",
+   "size": 5184778,
+   "rows": 1602,
+   "counts": {
+    "users": 322,
+    "docs": 462,
+    "league_member": 24,
+    "league_week": 54,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 456,
+    "reports": 15,
+    "report_events": 49,
+    "config": 23,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 1,
+    "api_keys": 196
+   },
+   "copies": [
+    {
+     "driveId": 28,
+     "fileId": "12CtLjn0H7O_S85omOcorW2BOTrMVxHw3"
+    },
+    {
+     "driveId": 26,
+     "fileId": "1y2PDjQl98tX2V-M4QC3iaaGM7wsilL8x"
+    }
+   ]
+  },
+  {
+   "name": "lexkite-d1-main-20261210.bak.ndjson",
+   "day": "2026-12-10",
+   "week": "2026-W50",
+   "at": "2026-12-10T14:39:26.969Z",
+   "sha256": "849698f6e786072deb7d438c3aa752324a1e424343b10a57ccad8d96d7e49ad5",
+   "size": 5048702,
+   "rows": 1588,
+   "counts": {
+    "users": 317,
+    "docs": 458,
+    "league_member": 24,
+    "league_week": 54,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 451,
+    "reports": 15,
+    "report_events": 49,
+    "config": 23,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 1,
+    "api_keys": 196
+   },
+   "copies": [
+    {
+     "driveId": 25,
+     "fileId": "1QO-oRPZWyKp2u66u8QxLW82vjJwfxOho"
+    },
+    {
+     "driveId": 23,
+     "fileId": "1sFUHcbTOcS2L8wbb8_5GrP96k6UGR1so"
+    }
+   ]
+  },
+  {
+   "name": "lexkite-d1-main-20261209.bak.ndjson",
+   "day": "2026-12-09",
+   "week": "2026-W50",
+   "at": "2026-12-09T11:26:46.399Z",
+   "sha256": "e81f49c38e7576c6eafe1cda4fce2be53f7c7b0bcd444a1656ef27a5ba2bbd76",
+   "size": 4972307,
+   "rows": 1562,
+   "counts": {
+    "users": 310,
+    "docs": 451,
+    "league_member": 24,
+    "league_week": 51,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 443,
+    "reports": 15,
+    "report_events": 49,
+    "config": 23,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 0,
+    "api_keys": 196
+   },
+   "copies": [
+    {
+     "driveId": 21,
+     "fileId": "1uHygp651gkcN27jKx9_bpTXTP4HbFdkv"
+    },
+    {
+     "driveId": 19,
+     "fileId": "1Mt6sK3ea6cZp2Iei3WXBmFoC_-9O128z"
+    }
+   ]
+  },
+  {
+   "name": "lexkite-d1-main-20261208.bak.ndjson",
+   "day": "2026-12-08",
+   "week": "2026-W50",
+   "at": "2026-12-08T10:57:14.901Z",
+   "sha256": "3b0384acb637ecf2946d73c1c1ed96f3d6af1d22bd618f5fd5f34d8d249870c5",
+   "size": 4707839,
+   "rows": 1513,
+   "counts": {
+    "users": 301,
+    "docs": 441,
+    "league_member": 22,
+    "league_week": 49,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 417,
+    "reports": 15,
+    "report_events": 49,
+    "config": 23,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 0,
+    "api_keys": 196
+   },
+   "copies": [
+    {
+     "driveId": 22,
+     "fileId": "1P5PBTS0nqxmuE3ri_zfsm8fPpDzLyYxf"
+    },
+    {
+     "driveId": 24,
+     "fileId": "1KkYzbDpwQiKUzR33VD9o6gTA-2f7glA7"
+    }
+   ]
+  },
+  {
    "name": "lexkite-d1-main-20261207.bak.ndjson",
    "day": "2026-12-07",
    "week": "2026-W50",
@@ -358,5 +598,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T08:13:35.445Z"
+ "updated": "2026-12-13T13:31:53.086Z"
 }

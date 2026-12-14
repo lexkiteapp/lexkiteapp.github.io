@@ -1,0 +1,562 @@
+{
+ "id": "city-s05-e10",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 10,
+ "level": "B1",
+ "title": "One Last Ticket",
+ "summary": "The return journey is disrupted, and Emma and James look for one last ticket.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-a02f3f9b",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Olivia": "ama",
+  "James": "carlos",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Route Before Breakfast",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is there an alternative to the direct train?",
+     "img": "c1-p01-5aa0be60",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "A replacement bus leaves from the station tomorrow morning.",
+     "img": "c1-p02-6b429df3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Will the replacement service reach the airport in time?",
+     "img": "c1-p03-dd22ef93",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "You must transfer at the northern station.",
+     "img": "c1-p04-101dd06e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "How much time should we allow for the connection?",
+     "img": "c1-p05-40f2a568",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Allow an hour in case of further disruption.",
+     "img": "c1-p06-59c50d94",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our departure is tomorrow afternoon, so that seems possible.",
+     "img": "c1-p07-4bd1649c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we reserve a seat on the replacement bus?",
+     "img": "c1-p08-2ac10205",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "You can reserve seats at the station ticket office.",
+     "img": "c1-p09-2ae0cbcc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's check availability before we pack our bags.",
+     "img": "c1-p10-f994fc68",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The suitcase is ready, but my wallet isn't here yet.",
+     "img": "c1-p11-d463b408",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The lost property counter closes shortly before your departure.",
+     "img": "c1-p12-859efbc7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "alternative",
+    "replacement",
+    "service",
+    "transfer",
+    "connection",
+    "allow",
+    "disruption",
+    "departure",
+    "reserve",
+    "ticket",
+    "availability"
+   ],
+   "quiz": [
+    {
+     "q": "Why is the direct train unavailable?",
+     "options": [
+      "A disruption",
+      "A lost ticket",
+      "A storm"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A disruption\"."
+    },
+    {
+     "q": "Where must they transfer?",
+     "options": [
+      "At the hotel",
+      "At the northern station",
+      "At the market"
+     ],
+     "answer": 1,
+     "explain": "Olivia says, \"You must transfer at the northern station.\""
+    },
+    {
+     "q": "What closes before departure?",
+     "options": [
+      "The cafe",
+      "The hotel",
+      "The lost property counter"
+     ],
+     "answer": 2,
+     "explain": "Olivia says, \"The lost property counter closes shortly before your departure.\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "Which vehicle is shown on the map?"
+   },
+   "say": {
+    "q": "Ask about an alternative route.",
+    "a": [
+     "Is there an alternative route?",
+     "Could we take another route?"
+    ]
+   }
+  },
+  {
+   "title": "One Seat Left",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "The disruption has affected nearly every route from this station.",
+     "img": "c2-p01-24dd6a6f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the replacement bus still available?",
+     "img": "c2-p02-a0a4aab6",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "There is one seat left on the earliest service.",
+     "img": "c2-p03-f7932f9f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "One seat? My suitcase can't travel without me.",
+     "img": "c2-p04-224dbff6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we reserve two seats on a later service?",
+     "img": "c2-p05-d9f60cba",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "The next departure would leave very little time.",
+     "img": "c2-p06-b70f484e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What about an alternative route through the northern station?",
+     "img": "c2-p07-6c71b515",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "That connection requires a short walk between platforms.",
+     "img": "c2-p08-4192daff",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Would our existing ticket cover that transfer?",
+     "img": "c2-p09-86b5d449",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, during this disruption, those tickets are valid there.",
+     "img": "c2-p10-a207d213",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we check the availability of that connection?",
+     "img": "c2-p11-7a588d2d",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Wait, the lift at the transfer station is out of order.",
+     "img": "c2-p12-8f83413a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "disruption",
+    "replacement",
+    "service",
+    "reserve",
+    "departure",
+    "alternative",
+    "connection",
+    "transfer",
+    "ticket",
+    "availability"
+   ],
+   "quiz": [
+    {
+     "q": "How many seats remain on the earliest bus?",
+     "options": [
+      "Two",
+      "One",
+      "Four"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"There is one seat left on the earliest service.\""
+    },
+    {
+     "q": "What covers the northern train transfer?",
+     "options": [
+      "Their existing tickets",
+      "Their passports",
+      "Their hotel receipt"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Their existing tickets\"."
+    },
+    {
+     "q": "What is out of order?",
+     "options": [
+      "A phone",
+      "A ticket machine",
+      "A lift"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Wait, the lift at the transfer station is out of order.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Which facility has a cross over it?"
+   },
+   "say": {
+    "q": "Ask to reserve two seats.",
+    "a": [
+     "Could we reserve two seats?",
+     "Can I book two seats, please?"
+    ]
+   }
+  },
+  {
+   "title": "The Level Entrance",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We can manage stairs, but the suitcase is quite heavy.",
+     "img": "c3-p01-3ba2f310",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's allow extra time for the transfer.",
+     "img": "c3-p02-588730f2",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "There is another alternative with a level entrance.",
+     "img": "c3-p03-38b3cc60",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Does that connection involve a longer journey?",
+     "img": "c3-p04-c2cae582",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Only slightly, and the service has plenty of availability.",
+     "img": "c3-p05-f2f9aa0a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Then we should reserve two seats on that service.",
+     "img": "c3-p06-17f00eda",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Your rail ticket covers the train, but not this bus.",
+     "img": "c3-p07-81fcf4b5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "How much is the additional ticket?",
+     "img": "c3-p08-49a77540",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The machine accepts contactless payment for the bus.",
+     "img": "c3-p09-d4bd1216",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I'll buy my ticket first, then yours.",
+     "img": "c3-p10-4d8eb879",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, both tickets have the same departure time.",
+     "img": "c3-p11-9dc9d178",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Keep them safe; the last connection leaves from a different entrance.",
+     "img": "c3-p12-9f8472a2",
+     "h": 720
+    }
+   ],
+   "words": [
+    "transfer",
+    "allow",
+    "alternative",
+    "entrance",
+    "connection",
+    "availability",
+    "service",
+    "reserve",
+    "ticket",
+    "departure"
+   ],
+   "quiz": [
+    {
+     "q": "Why choose the alternative?",
+     "options": [
+      "It has a level entrance",
+      "It is free",
+      "It has no seats"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"There is another alternative with a level entrance.\""
+    },
+    {
+     "q": "How does James pay?",
+     "options": [
+      "Cash",
+      "Bank card",
+      "A voucher"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Bank card\"."
+    },
+    {
+     "q": "Where does the last connection leave?",
+     "options": [
+      "The hotel",
+      "The market",
+      "A different entrance"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Keep them safe; the last connection leaves from a different entrance.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What does James use to pay?"
+   },
+   "say": {
+    "q": "Ask about an additional ticket.",
+    "a": [
+     "How much is the additional ticket?",
+     "Do I need another ticket?"
+    ]
+   }
+  },
+  {
+   "title": "A Race Against the Clock",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "We should find that entrance before returning to the hotel.",
+     "img": "c4-p01-f518433c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This ticket shows a small bus symbol beside the clock.",
+     "img": "c4-p02-946efdc0",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Follow the blue arrows to the side entrance.",
+     "img": "c4-p03-3da3b4d2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "This alternative seems much easier than carrying luggage upstairs.",
+     "img": "c4-p04-7309f95f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We have enough time if there is no further disruption.",
+     "img": "c4-p05-2d48f439",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "The morning service will stop outside the airport terminal.",
+     "img": "c4-p06-452ae7f2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We'll allow extra time to collect your wallet.",
+     "img": "c4-p07-caae8a06",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I'll confirm the collection arrangements with the office tonight.",
+     "img": "c4-p08-d8d6acfa",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Remember to bring your passport as proof of ownership.",
+     "img": "c4-p09-fc150eee",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "They have just sent a message about an earlier closing time.",
+     "img": "c4-p10-5f893945",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Does that mean our connection is too late?",
+     "img": "c4-p11-bc404716",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We may reach the airport just after the counter closes.",
+     "img": "c4-p12-28f32944",
+     "h": 810
+    }
+   ],
+   "words": [
+    "entrance",
+    "ticket",
+    "alternative",
+    "disruption",
+    "service",
+    "allow",
+    "connection"
+   ],
+   "quiz": [
+    {
+     "q": "What colour are the arrows?",
+     "options": [
+      "Blue",
+      "Red",
+      "Yellow"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Follow the blue arrows to the side entrance.\""
+    },
+    {
+     "q": "What proves ownership?",
+     "options": [
+      "A bus ticket",
+      "A passport",
+      "A suitcase"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Remember to bring your passport as proof of ownership.\""
+    },
+    {
+     "q": "What is the new problem?",
+     "options": [
+      "A missing bag",
+      "A broken phone",
+      "The counter closes earlier"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The counter closes earlier\"."
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What colour are the arrows?"
+   },
+   "say": {
+    "q": "Explain the risk of arriving late.",
+    "a": [
+     "We may arrive after the counter closes.",
+     "Our connection might be too late."
+    ]
+   }
+  }
+ ]
+}

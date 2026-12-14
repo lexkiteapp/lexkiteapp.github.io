@@ -30,20 +30,21 @@ button, input { font: inherit; color: inherit; }
 .nt-keys { cursor: help; opacity: .7; font-size: .9rem; }
 
 /* thẻ kính */
-.nt-card { background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 18px; padding: 14px 15px 11px; box-shadow: 0 18px 44px rgba(0,0,0,.22); text-align: center; }
+.nt-card { background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 18px; padding: 8px 15px 6px; box-shadow: 0 18px 44px rgba(0,0,0,.22); text-align: center; }
 .nt-head { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 10px; }
 .nt-word { font-size: 35px; font-weight: 700; letter-spacing: -.01em; line-height: 1.1; margin: 0; overflow-wrap: anywhere; }
 .nt-chips { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .chip { font-size: 11px; font-weight: 600; padding: 0 7px; border-radius: 99px; background: var(--chip); color: var(--ink); white-space: nowrap; line-height: 1.5; }
 .chip.pos { background: #f1f2f8; color: #565a6e; font-weight: 600; font-size: 11px; }
 @media (prefers-color-scheme: dark) { .chip.pos { background: #263A3F; color: #A3B9B7; } } .chip.cefr { background: #FFB054; color: #3B1D06; } .chip.exam { background: transparent; border: 1px solid rgba(255,255,255,.14); color: var(--mut); }
-.nt-card .ipa { color: var(--mut); font-family: "Charis SIL", "Doulos SIL", "Segoe UI", "Lucida Sans Unicode", "Arial Unicode MS", "Noto Sans", "DejaVu Sans", Roboto, sans-serif; margin-top: 1px; font-size: 13px; }
+.nt-say { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 12px; margin-top: 2px; } /* IPA + nút nghe 1 hàng: tab mới ≤ 45 % màn, nút vẫn 44 px */
+.nt-card .ipa { color: var(--mut); font-family: "Charis SIL", "Doulos SIL", "Segoe UI", "Lucida Sans Unicode", "Arial Unicode MS", "Noto Sans", "DejaVu Sans", Roboto, sans-serif; font-size: 13px; }
 /* nút nghe – cùng mẫu .spks/.spk của bảng tra (content.js) */
-.spks { display: flex; gap: 6px; margin: 5px 0 0; flex-wrap: wrap; justify-content: center; }
+.spks { display: flex; gap: 6px; margin: 0; flex-wrap: wrap; justify-content: center; }
 .spk { border: 0; background: #fdece6; color: #A5300F; border-radius: 999px; height: 24px; padding: 0 10px; cursor: pointer; font: 600 12px/24px -apple-system, "Segoe UI", sans-serif; vertical-align: middle; }
 .spk:hover, .spk[aria-pressed="true"] { background: #CC3F1C; color: #fff; }
 @media (prefers-color-scheme: dark) { .spk { background: #263A3F; color: #ffb199; } }
-.nt-body { position: relative; margin-top: 7px; }
+.nt-body { position: relative; margin-top: 3px; }
 .m1 { font-size: 17px; font-weight: 700; color: var(--acc); }
 .d1 { font-size: 12px; color: var(--dim); }
 .mt { display: block; font-size: .8rem; color: var(--mut); }
@@ -56,12 +57,12 @@ button, input { font: inherit; color: inherit; }
 .quiz-hidden .veil { display: grid; position: absolute; inset: 0; place-items: center; }
 .veil button { border: 1px solid var(--line); border-radius: 99px; padding: 5px 14px; background: rgba(0,0,0,.35); color: var(--ink); font-weight: 600; cursor: pointer; font-size: .85rem; }
 
-.ex { display: block; width: 100%; margin: 6px 0 0; padding: 0; border: 0; background: none; cursor: pointer; color: var(--mut); font-style: italic; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ex { display: block; width: 100%; margin: 3px 0 0; padding: 0; border: 0; background: none; cursor: pointer; color: var(--mut); font-style: italic; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ex.open { white-space: normal; }
 .ex mark { background: rgba(255,176,84,.28); color: var(--ink); font-weight: 700; font-style: normal; padding: 0 2px; border-radius: 4px; }
 .ex .tr { display: block; font-style: normal; color: var(--ink); opacity: .85; font-size: .85rem; margin-top: 2px; }
 
-.more { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin-top: 7px; }
+.more { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin-top: 3px; }
 .more button { border: 1px solid rgba(255,255,255,.14); background: transparent; color: var(--mut); border-radius: 99px; padding: 1px 9px; font-size: 11px; cursor: pointer; }
 .more button b { color: var(--ink); margin-inline-start: 3px; }
 .more button[aria-expanded="true"] { background: var(--chip); color: var(--ink); }
@@ -69,7 +70,7 @@ button, input { font: inherit; color: inherit; }
 .panel span { background: var(--chip); padding: 1px 8px; border-radius: 8px; }
 .panel[hidden] { display: none; }
 
-.nt-act { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.nt-act { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .btn { height: 32px; border: 0; border-radius: 10px; padding: 0 12px; font-weight: 600; font-size: 13px; cursor: pointer; color: #fff; background: rgba(255,255,255,.12); }
 .btn:hover { filter: brightness(1.12); }
 .btn.good { background: rgba(47,191,113,.22); color: #D3F8E2; box-shadow: inset 0 0 0 1px rgba(47,191,113,.45); } .btn.next { background: rgba(255,255,255,.88); color: #0F3D3E; }

@@ -46,7 +46,11 @@ const json = (req, status, data) => new Response(JSON.stringify(data), { status,
 const QUOTA_WARN = 70, QUOTA_CRIT = 90;
 const FREE = { dbBytes: 500 * 1024 * 1024, writesDay: 100000, readsDay: 5000000, authMau: 50000, aiDay: 400 };
 let ready = false;
+CONFIG_KEYS.push('city', 'city_pct', 'city_kill', 'city_s02', 'city_s03', 'city_s04', 'city_s05', 'city_s06', 'city_s07', 'city_s08', 'city_s09'); // 🏙️ LexKite City (functions/api/config.js)
+CONFIG_KEYS.push('tphoto', 'tphoto_pct', 'tmotion'); // 👩‍🏫 giáo viên ảnh: công tắc khẩn/phần trăm (functions/api/config.js)
 CONFIG_KEYS.push('ses', 'ses_pct', 'ses_kill'); // 🕔 Phiên 5 phút (functions/api/config.js)
+CONFIG_KEYS.push('lv2_kill'); // 🧩 công tắc khẩn màn học Stitch lô A2 (functions/api/config.js)
+CONFIG_KEYS.push('sw_kill', 'wi_kill'); // công tắc khẩn Nói/viết câu · Giới thiệu từ (functions/api/config.js)
 CONFIG_KEYS.push('vd_kill'); // 🎙️ công tắc khẩn Nhật ký giọng nói (functions/api/config.js, docs/specs/voice-diary.md) – dòng riêng, không đụng dòng CONFIG_KEYS nhiều PR cùng sửa
 
 // Đếm dòng: bảng nhật ký/lớn dùng MAX(rowid) (đọc 1 dòng, ước lượng) thay COUNT(*) quét cả bảng (23/10: admin_log 27 lượt × 14,5k dòng); cả bản đồ giữ ≥ 10 phút ở bộ nhớ isolate + Cache API biên.

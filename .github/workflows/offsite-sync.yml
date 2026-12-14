@@ -15,7 +15,7 @@ jobs:
     if: ${{ github.repository == 'lexkiteapp/lexkiteapp.github.io' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    env: { LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}', HF_TOKEN: '${{ secrets.HF_TOKEN }}' }
+    env: { LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}', HF_TOKEN: '${{ secrets.HF_TOKEN }}', GITHUB_TOKEN: '${{ github.token }}' }
     steps:
       - uses: actions/checkout@v4
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }   # đẩy sổ lên main qua SSH khoá deploy (ruleset) – docs/CI-RUNNERS.md › required-gate

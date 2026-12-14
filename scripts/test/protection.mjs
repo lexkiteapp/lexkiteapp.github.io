@@ -14,6 +14,7 @@ import { manifest as zManifest, metadata as zMeta } from '../zenodo-deposit.mjs'
 import { cdxFirst, USES as TM_USES } from '../tm-evidence.mjs';
 import { evidenceReport } from '../lib/evidence.mjs';
 import { recordEvidence } from '../lib/content-registry.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 const throws = (f, m) => { try { f(); ok(false, m); } catch { ok(true, m); } };
@@ -132,6 +133,7 @@ ok(/gh run list --workflow blog-publish\.yml --status success/.test(bp) && !/blo
 ok(/commit-regen\.sh/.test(step(cp, 'Commit sổ đăng ký')) && /release addon[\s\S]*release landing[\s\S]*ots\.mjs stamp/.test(step(cp, 'Commit sổ đăng ký')), 'content-protect: sổ sinh lại trên main mới nhất (commit-regen.sh) gồm release addon/landing + OTS');
 ok(/push:[\s\S]*'extension\/manifest\.json'[\s\S]*'content\/landing\/\*\*'/.test(cp) && /release addon/.test(cp) && /release landing/.test(cp), 'content-protect: push add-on lên bản/landing → ghi mốc phát hành');
 ok(/if: github\.event_name != 'push'/.test(step(cp, 'Dò bản sao chép')) && /if: github\.event_name != 'push'/.test(step(cp, 'WAF chống cào')), 'content-protect: lần chạy do push không dò bản sao/WAF');
+{ const ev = fs.readFileSync('.github/workflows/content-evidence.yml', 'utf8'); ok(/git diff --quiet HEAD origin\/main -- content\/protection\/registry\.jsonl/.test(ev) && ev.indexOf('git diff --quiet HEAD origin/main') < ev.indexOf('push-main.sh "Evidence'), 'content-evidence: sổ băm trên main đổi giữa chừng → không đẩy (13/12: ghi đè mất 8 mục publish)'); }
 ok(!/ots stamp|ots\.mjs stamp/.test(fs.readFileSync('package.json', 'utf8') + fs.readFileSync('scripts/test/suite.txt', 'utf8')), 'OTS không chạy cục bộ trong npm test (chỉ CI)');
 if (fs.existsSync(OTS_DIR)) {
   const hashes = new Set(readRegistry().map(e => e.hash)), fl = fs.readdirSync(OTS_DIR).filter(f => !f.startsWith('.'));
@@ -174,7 +176,7 @@ const tdm = JSON.parse(fs.readFileSync('web/.well-known/tdmrep.json', 'utf8'));
 ok(Array.isArray(tdm) && tdm.some(r => r.location === '/*' && r['tdm-reservation'] === 1), 'TDMRep: bảo lưu quyền khai thác văn bản/dữ liệu toàn site');
 ok(/tdm-reservation" content="1"/.test(IP_META) && !/noindex|nofollow|robots/.test(IP_META), 'meta bảo lưu TDM không đụng chỉ mục');
 { const h = themeHead('<head><meta charset="utf-8"><title>t</title></head>'); ok(h.split('tdm-reservation').length === 2 && themeHead(h) === h, 'themeHead chèn meta quyền nội dung 1 lần (idempotent)'); }
-for (const f of ['web/app/index.html', 'web/index.html', 'web/en/terms.html']) { const h = fs.readFileSync(f, 'utf8'); ok(h.includes(IP_META) && /©/.test(h + (f.includes('/app/') ? fs.readFileSync('web/js/app.js', 'utf8') : '')), `${f}: có meta tdm-reservation + dòng ©`); }
+for (const f of ['web/app/index.html', 'web/index.html', 'web/en/terms.html']) { const h = fs.readFileSync(f, 'utf8'); ok(h.includes(IP_META) && /©/.test(h + (f.includes('/app/') ? appSrc() : '')), `${f}: có meta tdm-reservation + dòng ©`); }
 
 // ---------- LICENSE / NOTICE: mã + nội dung © Lexkite, all rights reserved ----------
 const lic = fs.readFileSync('LICENSE', 'utf8'), notice = fs.readFileSync('NOTICE', 'utf8');

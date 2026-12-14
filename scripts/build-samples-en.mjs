@@ -125,10 +125,10 @@ ${group2('all', 'Topics', `${made.length} ${L.items}`, made.map(spCard), '', 'v-
 
 // ---- Vocabulary ----
 {
-  lm = gitDate('web/js/data.js', 'web/js/lib', 'web/cpack/lib', 'web/js/i18n/en.js');
+  lm = gitDate('web/js/data.js', 'web/js/lib', 'web/cpack/lib', 'web/js/i18n/en.js', 'web/js/i18n/en/topics.js');
   const { TOPICS: TP, audioKey } = loadVocab();
   const G = { topics: 'IELTS Vocabulary by Topic', writing: 'IELTS Writing Vocabulary', speaking: 'IELTS Speaking Vocabulary', awl: 'Academic Word List (AWL)', core: 'Core Vocabulary (NGSL)', toeic: 'TOEIC Vocabulary', domain: 'Vocabulary for Specific Fields', exam: 'Vocabulary by Exam' };
-  const c = { self: {}, window: {} }; c.self = c.window = c; vm.createContext(c); vm.runInContext(fs.readFileSync('web/js/i18n/en.js', 'utf8'), c);
+  const c = { self: {}, window: {} }; c.self = c.window = c; vm.createContext(c); for (const f of ['web/js/i18n/en.js', 'web/js/i18n/en/topics.js']) vm.runInContext(fs.readFileSync(f, 'utf8'), c); // tên bộ từ ở nhóm lười en/topics.js (BE4)
   const D = (c.I18N_DICT && c.I18N_DICT.en) || {};
   const enName = x => D[x.name] || x.id.replace(/^(ex|dom|awl|ngsl|tsl)-/, '').replace(/-/g, ' ').replace(/\b\w/g, m => m.toUpperCase());
   const chipsOf = x => { const { level, exams } = vocabMeta(x); return [[`${x.words.length} words`, 'ink'], ...(level ? [[level, 'alt']] : []), ...exams]; };

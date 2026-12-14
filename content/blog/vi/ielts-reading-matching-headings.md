@@ -61,6 +61,8 @@ Dạng này xuất hiện ở cả Academic và General Training. Nó không yê
 
 Phần lớn chúng ta học đọc tiếng Anh qua các bài tập "tìm thông tin": thấy từ trong câu hỏi, dò tìm từ đó trong bài. Kỹ thuật scanning này rất hữu ích cho dạng điền từ, nhưng **ngược hẳn** với matching headings. Ba thói quen gây mất điểm:
 
+Để luyện thêm kỹ năng phán đoán ý kiến tác giả, xem bài [IELTS Reading Yes/No/Not Given](/vi/blog/ielts-reading-yes-no-not-given-meo-lam-bai/).
+
 1. **Nối theo chữ trùng.** Tiêu đề có chữ *pollution*, đoạn có chữ *pollution*, nối luôn. Người ra đề cố tình đặt từ trùng vào tiêu đề sai.
 2. **Dịch từng câu sang tiếng Việt.** Mất thời gian và làm bạn chú ý vào chi tiết thay vì hướng đi của đoạn.
 3. **Bỏ qua từ nối.** Tiếng Việt viết văn nghị luận ít phụ thuộc vào *however, yet, nevertheless* như tiếng Anh. Nhưng trong bài đọc IELTS, ý chính hay nằm **sau** những từ này.

@@ -93,6 +93,7 @@
 - [plans/byte-relief.md](plans/byte-relief.md) — Giải toả totalJs: chuyển dữ liệu lười web/js → web/cpack (BY1–BY5), số đo + thứ tự PR; đọc khi: size-budget sắp đỏ
 - [blog-listen](specs/blog-listen.md) — 🎧 Nghe bài viết (blog): Kokoro dựng trên CI → Release, mốc câu, trình phát, e2e 3 máy; đọc khi mở rộng sang ngôn ngữ/bài khác
 - [plans/ci-repeat-fail.md](plans/ci-repeat-fail.md) — Chặn đỏ lặp CI: cổng → lệnh cục bộ, brief preflight PF1, luật đỏ lần 2; đọc khi: PR đỏ cùng cổng hai lần
+- [plans/cinema-upgrade.md](plans/cinema-upgrade.md) — Đối chiếu kế hoạch ngoài "Cinema" với repo: đã có/thiếu/trùng, 9 PR CU1–CU9 (karaoke từ, soát lô, đồ thị roleplay, lược đồ AI, quiz chuyển giao), phần loại; đọc trước khi giao việc video-học
 - [chon-cta-khu-b](specs/chon-cta-khu-b.md) — Một kiểu chọn (.on) + một CTA chính/màn (khu B rà soát 23/11); đọc khi: sửa chip/tab/thẻ chọn hoặc nút chính
 - [japanese-reading](specs/japanese-reading.md) — 読解 đọc hiểu JLPT N5→N1 (N2–N1 trước): schema, cổng, gói, nguồn mở (spec đã duyệt #3361); đọc khi làm 読解
 - [korean-reading](specs/korean-reading.md) — 읽기 đọc hiểu đoạn văn TOPIK II: cùng engine `reading-lib.mjs` với 読解, nguồn ko.wikipedia/Wikisource (coordinator duyệt 6/12); đọc khi làm 읽기
@@ -111,3 +112,10 @@
 - [DUO-GAP.md](DUO-GAP.md) — Lexkite vs Duolingo theo vòng giữ chân, 1 trang có/yếu/thiếu; đọc khi: chọn việc giữ chân kế
 - [reports/seo-traffic-2026-12-05.md](reports/seo-traffic-2026-12-05.md) — chẩn đoán vì sao Google chưa mang người tới, mốc 30/90/180 ngày; đọc khi chọn việc SEO tháng 12
 - [addon-design](specs/addon-design.md) · [addon-sidepanel](specs/addon-sidepanel.md) — nền UI add-on + bảng cạnh (E1, E7); đọc khi: làm brief E1–E9 của addon-ux-plan
+- [reports/learner-analytics-2026-12-03.md](reports/learner-analytics-2026-12-03.md) — Phân tích người học 3/12 (retention, chuỗi, lỗi, top 10); đọc khi: chọn việc
+- [audit/ui-audit-1911.md](audit/ui-audit-1911.md) — Kết quả rà giao diện app 19/11 (bảng màn–lỗi–mức); đọc khi: sửa UI hoặc cần biết lỗi đã biết
+- [retention-1211](specs/retention-1211.md) — baseline giữ chân 12/11 (D1/D7, 5 điểm rơi) + cách đo ở Quản trị; đọc khi: làm vòng thói quen/nhắc/quay lại
+- [backlog-1211](specs/backlog-1211.md) — đối chiếu spec ↔ main 12/11: hạng mục #1–#12 xong/dở/chưa; đọc khi: chọn việc tiếp theo trong backlog nâng cấp
+- [learner-analytics-2026-12-03](reports/learner-analytics-2026-12-03.md) — phân tích người học 3/12 (D1 ẩn danh); đọc khi: chọn việc giữ chân/kích hoạt
+- [upgrade-2026-11](specs/upgrade-2026-11.md) — Spec nâng cấp toàn diện 11/2026: 12 hạng mục chủ gửi 04/11 (top bar, linh vật, nhập tài liệu, Tab mới, đầu vào, shadowing, sổ lỗi, lượt AI, 1v1, kho cộng…; đọc khi: làm bất kỳ hạng mục nào trong đó
+- [play-community-1211](specs/play-community-1211.md) — Chơi + cộng đồng 12/11: đối chuẩn Duolingo/Quizlet/Kahoot/Memrise/ELSA/Busuu/HelloTalk, 7 khoảng trống xếp theo D1/D7/D30; đọc khi làm đấu bóng ma, mini-game, bạn bè, kho bộ thẻ, sửa bài cộng đồng

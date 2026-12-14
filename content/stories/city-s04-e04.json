@@ -1,0 +1,557 @@
+{
+ "id": "city-s04-e04",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 4,
+ "level": "A1",
+ "title": "The Empty Seat",
+ "summary": "Emma sits with Victor, who is sad and misses an old friend.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-a30b07cf",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Maya": "ama",
+  "James": "carlos",
+  "Victor": "carlos",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Seat",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this seat free?",
+     "img": "c1-p01-2f10d8f9",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, you can sit here.",
+     "img": "c1-p02-8f4a3374",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Victor is alone tonight.",
+     "img": "c1-p03-a71ce3fd",
+     "h": 647
+    },
+    {
+     "who": "Emma",
+     "text": "He looks sad.",
+     "img": "c1-p04-4029efb8",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "His friend is away.",
+     "img": "c1-p05-5a24bbb1",
+     "h": 655
+    },
+    {
+     "who": "Emma",
+     "text": "Can I talk to him?",
+     "img": "c1-p06-0779f081",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, but listen first.",
+     "img": "c1-p07-8fa557c1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's sit together first.",
+     "img": "c1-p08-5e3c7d38",
+     "h": 674
+    },
+    {
+     "who": "Emma",
+     "text": "I want to help.",
+     "img": "c1-p09-eb91f370",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A smile can help.",
+     "img": "c1-p10-0a3e59e9",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Everyone is welcome here.",
+     "img": "c1-p11-69b57f88",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is his seat empty?",
+     "img": "c1-p12-d749f473",
+     "h": 810
+    }
+   ],
+   "words": [
+    "seat",
+    "sit",
+    "alone",
+    "sad",
+    "friend",
+    "talk",
+    "listen",
+    "together",
+    "smile",
+    "welcome"
+   ],
+   "quiz": [
+    {
+     "q": "Who is alone?",
+     "options": [
+      "Leo",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Victor is alone tonight.\""
+    },
+    {
+     "q": "What does Emma hold?",
+     "options": [
+      "A key",
+      "A coat",
+      "A wooden star"
+     ],
+     "answer": 2,
+     "explain": "Emma has a wooden star in her hand."
+    },
+    {
+     "q": "What is across from Victor?",
+     "options": [
+      "A saucer",
+      "A bag",
+      "A hat"
+     ],
+     "answer": 0,
+     "explain": "There is a second saucer, but no friend."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the saucer."
+   },
+   "say": {
+    "q": "Ask if a seat is free.",
+    "a": [
+     "Is this seat free?",
+     "Is this seat taken?"
+    ]
+   }
+  },
+  {
+   "title": "A Quiet Hello",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can I sit with you?",
+     "img": "c2-p01-e48183ce",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, please take a seat.",
+     "img": "c2-p02-b9c2730c",
+     "h": 676
+    },
+    {
+     "who": "Emma",
+     "text": "My name is Emma.",
+     "img": "c2-p03-9e5dc1a7",
+     "h": 670
+    },
+    {
+     "who": "Victor",
+     "text": "My name is Victor.",
+     "img": "c2-p04-21fef6d0",
+     "h": 666
+    },
+    {
+     "who": "Emma",
+     "text": "Would you like some tea?",
+     "img": "c2-p05-220d5b30",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, thank you, my friend.",
+     "img": "c2-p06-adba682d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Do you come here alone?",
+     "img": "c2-p07-37f90dda",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I feel sad tonight.",
+     "img": "c2-p08-f0fd3ac3",
+     "h": 700
+    },
+    {
+     "who": "Emma",
+     "text": "We can talk.",
+     "img": "c2-p09-d6d91c4b",
+     "h": 685
+    },
+    {
+     "who": "Victor",
+     "text": "Can you listen to me?",
+     "img": "c2-p10-2f458d31",
+     "h": 635
+    },
+    {
+     "who": "Emma",
+     "text": "Of course, take your time.",
+     "img": "c2-p11-3a1ea66b",
+     "h": 628
+    },
+    {
+     "who": "Victor",
+     "text": "Look, this is my friend.",
+     "img": "c2-p12-e636247c",
+     "h": 616
+    }
+   ],
+   "words": [
+    "sit",
+    "seat",
+    "name",
+    "friend",
+    "alone",
+    "sad",
+    "talk",
+    "listen"
+   ],
+   "quiz": [
+    {
+     "q": "Who sits with Victor?",
+     "options": [
+      "Maya",
+      "Leo",
+      "Emma"
+     ],
+     "answer": 2,
+     "explain": "Emma asks, \"Can I sit with you?\" and Victor says yes."
+    },
+    {
+     "q": "What does Emma offer?",
+     "options": [
+      "Tea",
+      "Bread",
+      "Milk"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Would you like some tea?\""
+    },
+    {
+     "q": "What does Victor show?",
+     "options": [
+      "A ticket",
+      "A photograph",
+      "A menu"
+     ],
+     "answer": 1,
+     "explain": "Victor shows a photo and says, \"Look, this is my friend.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the two friends in the photo."
+   },
+   "say": {
+    "q": "Ask to sit with someone.",
+    "a": [
+     "Can I sit with you?",
+     "Can I sit here?"
+    ]
+   }
+  },
+  {
+   "title": "A New Friend",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "We were happy here.",
+     "img": "c3-p01-c3d8688c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You can keep that memory.",
+     "img": "c3-p02-977480cf",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Hello! Am I welcome here?",
+     "img": "c3-p03-fc6f8ad7",
+     "h": 722
+    },
+    {
+     "who": "Maya",
+     "text": "Always! Come in, Leo.",
+     "img": "c3-p04-e3b83ed8",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can I join you?",
+     "img": "c3-p05-54a491db",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, sit next to me.",
+     "img": "c3-p06-c4e86ba6",
+     "h": 697
+    },
+    {
+     "who": "Leo",
+     "text": "Let's share this bread together.",
+     "img": "c3-p07-486319aa",
+     "h": 646
+    },
+    {
+     "who": "Emma",
+     "text": "You make Victor smile.",
+     "img": "c3-p08-fd08e580",
+     "h": 626
+    },
+    {
+     "who": "Leo",
+     "text": "My name is Leo.",
+     "img": "c3-p09-848d473e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I'm happy to meet you.",
+     "img": "c3-p10-282bf6c8",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can listen, too.",
+     "img": "c3-p11-6d2345ef",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Look, a star above the door!",
+     "img": "c3-p12-5662bcbb",
+     "h": 703
+    }
+   ],
+   "words": [
+    "happy",
+    "welcome",
+    "sit",
+    "together",
+    "smile",
+    "name",
+    "listen"
+   ],
+   "quiz": [
+    {
+     "q": "Who brings bread?",
+     "options": [
+      "Leo",
+      "Maya",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Let's share this bread together.\""
+    },
+    {
+     "q": "Who shakes Leo's hand?",
+     "options": [
+      "Emma",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "Victor shakes Leo's hand and says, \"I'm happy to meet you.\""
+    },
+    {
+     "q": "What is above the door?",
+     "options": [
+      "A clock",
+      "A cup",
+      "A star"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Look, a star above the door!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star above the door."
+   },
+   "say": {
+    "q": "Introduce yourself.",
+    "a": [
+     "My name is Leo.",
+     "I am Leo."
+    ]
+   }
+  },
+  {
+   "title": "Room for Everyone",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is that star very old?",
+     "img": "c4-p01-c2c1dbb7",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, it is from here.",
+     "img": "c4-p02-bcbf70f5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we welcome more people?",
+     "img": "c4-p03-8329bc67",
+     "h": 674
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, let's move this table.",
+     "img": "c4-p04-2b3808b8",
+     "h": 703
+    },
+    {
+     "who": "James",
+     "text": "We can work together.",
+     "img": "c4-p05-35e45534",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "You are not alone now.",
+     "img": "c4-p06-c84fec67",
+     "h": 721
+    },
+    {
+     "who": "Victor",
+     "text": "I am happy again.",
+     "img": "c4-p07-459e1ba0",
+     "h": 682
+    },
+    {
+     "who": "Emma",
+     "text": "You don't look sad now.",
+     "img": "c4-p08-ee9b685e",
+     "h": 641
+    },
+    {
+     "who": "Victor",
+     "text": "Thank you for your smile.",
+     "img": "c4-p09-deb756b4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's talk again tomorrow.",
+     "img": "c4-p10-be5002b2",
+     "h": 722
+    },
+    {
+     "who": "Maya",
+     "text": "Here is a star for you.",
+     "img": "c4-p11-32ad7414",
+     "h": 741
+    },
+    {
+     "who": "Emma",
+     "text": "What is inside that book?",
+     "img": "c4-p12-f32dd41b",
+     "h": 636
+    }
+   ],
+   "words": [
+    "welcome",
+    "together",
+    "alone",
+    "happy",
+    "sad",
+    "smile",
+    "talk"
+   ],
+   "quiz": [
+    {
+     "q": "Who moves the table with Maya?",
+     "options": [
+      "Leo",
+      "James",
+      "Victor"
+     ],
+     "answer": 1,
+     "explain": "James says, \"We can work together.\""
+    },
+    {
+     "q": "How does Victor feel now?",
+     "options": [
+      "Sad",
+      "Cold",
+      "Happy"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"I am happy again.\""
+    },
+    {
+     "q": "What does Emma notice last?",
+     "options": [
+      "A recipe notebook",
+      "A scarf",
+      "An umbrella"
+     ],
+     "answer": 0,
+     "explain": "Emma sees an old recipe notebook next to the star box."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the old notebook."
+   },
+   "say": {
+    "q": "Invite someone to talk.",
+    "a": [
+     "Let's talk again tomorrow.",
+     "Can we talk tomorrow?"
+    ]
+   }
+  }
+ ]
+}

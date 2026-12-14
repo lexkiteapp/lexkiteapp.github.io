@@ -54,6 +54,7 @@ Nguồn duy nhất: `infra/jobs.json`. Sinh lại: `node scripts/jobs/gen.mjs --
 | 00:23 | `pages-deploy` | `23 */3 * * *` | publishing | gh_minutes | 2 | — | — |
 | 00:23 | `pr-unconflict` | `23,53 * * * *` | reports | gh_minutes | 2 | — | — |
 | 00:23 | `ai-canary` | `23 */3 * * *` | reports | gh_minutes | 2 | — | — |
+| 00:41 | `audio-v3` | `41 */4 * * *` | render | gh_minutes | 200 | — | — |
 | 00:41 | `main-red-sweep` | `41 * * * *` | reports | gh_minutes | 1 | — | — |
 | 00:41 | `ads-revenue-hourly` | `41 * * * *` | reports | gh_minutes, d1_main | 1 | d1_main_reads≈1100, d1_main_writes≈500 | — |
 | 00:47 | `cdn-mirror` | `47 * * * *` | reports | gh_minutes | 3 | — | — |
@@ -130,6 +131,7 @@ Nguồn duy nhất: `infra/jobs.json`. Sinh lại: `node scripts/jobs/gen.mjs --
 | 20:30 | `word-packs` | `30 20 * * *` | render | gh_minutes, gemini | 45 | — | — |
 | 21:00 | `wordlists` | `0 21 * * *` | render | gh_minutes | 20 | — | — |
 | 21:17 | `teacher-motion` | `17 21 * * *` | reports | gh_minutes | 25 | — | — |
+| 21:20 | `native-ios-nightly` | `20 21 * * *` | reports | gh_minutes | 45 | — | — |
 | 21:30 | `lexicon-i18n` | `30 21 * * *` | render | gemini, gh_minutes | 60 | — | — |
 | 21:50 | `sent-packs` | `50 21 * * *` | render | gh_minutes | 60 | — | — |
 | 22:00 | `i18n-leak` | `0 22 * * *` | reports | gh_minutes | 20 | — | — |
@@ -180,7 +182,10 @@ Sau mốc reset 00:00 UTC (hạn mức D1 miễn phí làm mới), thứ tự: v
 | `scripts/vocab-img/cards.mjs` – thẻ nghĩa vimg | `dist/lexicon.json` | vocab-img |
 | `scripts/vocab-img/publish.mjs` – đăng ảnh vimg | `dist/lexicon.json` | vocab-img |
 | `scripts/vocab-img/spot.mjs` – kiểm mẫu ảnh | `dist/lexicon.json` | vocab-img |
+| `scripts/vocab-img/coverage.mjs` – đo độ phủ ảnh theo nghĩa (chỉ đọc, 0 credit) | `loadAllPlus` | vocab-img |
+| `scripts/vocab-img/concept-publish.mjs` – đăng ô khái niệm hư từ (SVG tất định, 0 credit) | `loadAllPlus` | vocab-img |
 | `scripts/vocab-img/scene.mjs` – vẽ ảnh nghĩa | `dist/lexicon.json` | vocab-img-scene |
+| `scripts/vocab-img/muse.mjs` – nạp ảnh Muse theo nghĩa | `dist/lexicon.json` | vocab-img-scene |
 | `scripts/vocab-img/scene-gen.mjs` – vẽ ảnh nghĩa | `dist/lexicon.json` | vocab-img-scene |
 | `scripts/vocab-img/local_judge.py` – vẽ ảnh nghĩa | `dist/lexicon.json` | vocab-img-scene |
 | `scripts/vocab-img/calibrate.py` – vẽ ảnh nghĩa | `dist/lexicon.json` | vocab-img-scene |

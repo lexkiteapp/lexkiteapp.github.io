@@ -26,7 +26,8 @@ export const NOISE = { perf: 2, a11y: 1, firstRun: 5, gates: 20, shell: 10 }; //
 
 // ---------- hàm thuần (có test: scripts/test/world-scorecard.mjs) ----------
 export const parseTotal = s => { const m = s && /Tổng[^0-9]{0,20}([\d.]+)\s*\/\s*100/.exec(s); return m ? +m[1] : null; };
-export const shellScore = (kb, cap, goal) => kb == null ? null : clamp((cap - kb) / (cap - goal) * 100);
+// Trần đã hạ xuống dưới đích (277,9 < 300 KB): công thức nội suy đảo dấu → khung nhỏ hơn đích lại ra 0. Khi đó chỉ còn đạt đích hay không.
+export const shellScore = (kb, cap, goal) => kb == null ? null : cap <= goal ? (kb <= goal ? 100 : 0) : clamp((cap - kb) / (cap - goal) * 100);
 export const ratioScore = (goal, got) => got == null ? null : clamp(100 * Math.min(1, goal / Math.max(got, 1e-9)));
 export function robotsAllows(txt, p = '/') { // nhóm User-agent: * (RFC 9309 rút gọn): Disallow khớp tiền tố dài nhất, Allow thắng khi dài bằng/hơn
   let on = false, seen = false; const rules = [];

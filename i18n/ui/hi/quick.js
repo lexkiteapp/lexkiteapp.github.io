@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"आपकी अंग्रेज़ी शैली का नतीजा",
 "Luyện TOEIC với từ vựng công sở":"ऑफ़िस शब्दावली के साथ TOEIC अभ्यास",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"Ama और Carlos के साथ वीडियो कॉल पर बोलने और रोलप्ले का अभ्यास करें",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"{a} और {b} के साथ वीडियो कॉल पर बोलने और रोलप्ले का अभ्यास करें",
 "Luyện phản xạ nghe – nói":"सुनने और बोलने की फुर्ती का अभ्यास",
 "Làm thêm lượt nữa":"एक राउंड और",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"मुख्य बातें देखकर ज़रूरत भर जवाब देते हैं और आगे बढ़ते हैं 💼",

@@ -31,7 +31,7 @@
 "Chào buổi chiều!":"こんにちは！",
 "Chào buổi sáng!":"おはようございます！",
 "Chào buổi tối!":"こんばんは！",
-"Chào bạn, mình là Ama! Cùng sẵn sàng qua 3 bước nhỏ nhé.":"こんにちは、Amaです！3つの小さなステップで準備しましょう。",
+"Chào bạn, mình là {n}! Cùng sẵn sàng qua 3 bước nhỏ nhé.":"こんにちは、{n}です！3つの小さなステップで準備しましょう。",
 "Chưa có điểm":"スコアなし",
 "Chưa có điểm dự đoán":"予測スコアはまだありません",
 "Chưa luyện":"未練習",

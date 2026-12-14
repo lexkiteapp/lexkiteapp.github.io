@@ -8,8 +8,7 @@
   "Target": "Mục tiêu nói",
   "From your add-on": "Từ tiện ích của bạn",
   "Say them in a sentence today": "Hôm nay hãy nói các từ này trong một câu",
-  "Start speaking drill →": "Bắt đầu luyện nói →",
-  "Role-play with Carlos": "Nhập vai với Carlos"
+  "Start speaking drill →": "Bắt đầu luyện nói →"
  },
  "text": {
   "Café & restaurant": "d.title",
@@ -21,7 +20,8 @@
   "8 / 12 phrases": "d.mastered",
   "mastered": "d.masteredSub",
   "Weekly goal 32 / 50 sentences": "d.week",
-  "4 phrases remaining": "d.remain"
+  "4 phrases remaining": "d.remain",
+  "Role-play with Carlos": "d.rpL"
  },
  "html": {
   ":scope > div > main > div:nth-child(1) > div:nth-child(1)": "d.teacher",

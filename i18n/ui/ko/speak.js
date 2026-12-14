@@ -24,6 +24,8 @@
 "Nghe câu mẫu":"예문 듣기",
 "Nghe rồi nói theo nhé.":"듣고 따라 말해 보세요.",
 "Nhiệm vụ tình huống":"상황 미션",
+"Nhập vai với Carlos":"Carlos와 역할극",
+"Nhập vai với {n}":"{n}와 역할극",
 "Nhịp {n}/3":"{n}/3 박자",
 "Nói cùng nhịp với cô nhé.":"저와 같은 속도로 함께 말해 보세요.",
 "Nói rất tốt!":"정말 잘 말했어요!",

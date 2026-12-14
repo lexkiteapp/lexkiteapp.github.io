@@ -35,6 +35,7 @@
     "en": "This movie is downright boring."
    },
    "rank": 3064,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -77,6 +78,7 @@
     "en": "The maximum speed allowed is 130 km/h."
    },
    "rank": 3129,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -119,6 +121,7 @@
     "en": "The legendary dragon breathes fire."
    },
    "rank": 3171,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -160,6 +163,7 @@
     "en": "Please put your signature here."
    },
    "rank": 3317,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -202,6 +206,7 @@
     "en": "The temperature is high."
    },
    "rank": 3472,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -243,6 +248,7 @@
     "en": "This ladder is too short."
    },
    "rank": 3495,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -270,11 +276,11 @@
     "fr": "adjoint",
     "de": "Stellvertreter",
     "id": "wakil",
-    "th": "ผู้ช่วย",
+    "th": "รอง",
     "zh": "副手",
-    "ja": "副官",
-    "ko": "보조",
-    "hi": "उपयुक्त",
+    "ja": "副責任者",
+    "ko": "부책임자",
+    "hi": "सहायक",
     "ar": "نائب",
     "ru": "заместитель",
     "tr": "yardımcı"
@@ -284,6 +290,7 @@
     "en": "The deputy director is present."
    },
    "rank": 3686,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -310,10 +317,10 @@
     "fr": "pervers",
     "de": "pervers",
     "id": "menyimpang",
-    "th": "บิดเบี้ยว",
+    "th": "วิปริต",
     "zh": "变态的",
     "ja": "倒錯的",
-    "ko": "왜곡된",
+    "ko": "변태적인",
     "hi": "विकृत",
     "ar": "منحرف",
     "ru": "извращённый",
@@ -324,6 +331,7 @@
     "en": "This film is a bit perverse."
    },
    "rank": 3703,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -366,6 +374,7 @@
     "en": "We meet on Wednesday."
    },
    "rank": 3521,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -391,7 +400,7 @@
     "es": "líder",
     "pt": "líder",
     "fr": "leader",
-    "de": "Führer",
+    "de": "Anführer",
     "id": "pemimpin",
     "th": "ผู้นำ",
     "zh": "领袖",
@@ -408,6 +417,7 @@
     "en": "The team leader motivated his teammates."
    },
    "rank": 4130,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -453,6 +463,7 @@
     "en": "The waiter brings the meal."
    },
    "rank": 4310,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -495,6 +506,7 @@
     "en": "The association organizes a concert."
    },
    "rank": 4342,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -524,9 +536,9 @@
     "de": "Symbol",
     "id": "simbol",
     "th": "สัญลักษณ์",
-    "zh": "符号",
+    "zh": "象征",
     "ja": "シンボル",
-    "ko": "기호",
+    "ko": "상징",
     "hi": "प्रतीक",
     "ar": "رمز",
     "ru": "символ",
@@ -538,6 +550,7 @@
     "en": "The heart is a symbol of love."
    },
    "rank": 4392,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -580,6 +593,7 @@
     "en": "We are walking in the valley."
    },
    "rank": 4412,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -622,6 +636,7 @@
     "en": "The knife's blade is very sharp."
    },
    "rank": 4454,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -662,6 +677,7 @@
     "en": "He has a legitimate right to speak."
    },
    "rank": 4536,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -704,6 +720,7 @@
     "en": "It takes guts to tell the truth."
    },
    "rank": 4363,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

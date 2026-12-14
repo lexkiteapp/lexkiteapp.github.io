@@ -62,6 +62,8 @@ async function main() {
   } else if (cmd === 'prune') {
     const hold = held(rows, res); let n = 0;
     for (const k of hold) for (const s of ['', '-s2']) { const f = path.join(dir, k + s + '.mp3'); if (fs.existsSync(f)) { fs.rmSync(f); n++; } }
+    // lý do từng câu bị giữ (chỉ ra log): không cần tải artifact mới biết ASR nghe gì
+    for (const r of rows) if (hold.includes(r.key)) console.log(`HELD\t${r.key}\t${r.voice}\t${res[r.key] || 'chưa nghe'}\t${r.text}`);
     md.push(`## Cổng trước xuất bản (D11a): giữ lại ${hold.length}/${rows.length} câu chưa qua ASR/cấu trúc (không đẩy lên CDN, đêm sau tạo lại) · xoá ${n} tệp`);
   } else { console.error('dùng: check|prune <todo.json> <thư mục> --res R.json [--fail F.json] [--suffix -s2]'); process.exit(2); }
   console.log(md.join('\n')); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md.join('\n') + '\n');

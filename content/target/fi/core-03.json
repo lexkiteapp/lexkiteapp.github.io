@@ -1,0 +1,3417 @@
+{
+ "v": 1,
+ "tl": "fi",
+ "variant": "fi-FI",
+ "status": "pending-review",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 fi_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/fi/fi_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "halu",
+   "pos": "n",
+   "plural": "halut",
+   "ipa": "ˈhɑlu",
+   "gl": {
+    "vi": "mong muốn",
+    "en": "desire, wish",
+    "es": "deseo",
+    "pt": "desejo",
+    "fr": "envie, désir",
+    "de": "Wunsch, Lust",
+    "id": "keinginan",
+    "th": "ความปรารถนา",
+    "zh": "愿望，欲望",
+    "ja": "欲求、願望",
+    "ko": "욕구, 바람",
+    "hi": "इच्छा",
+    "ar": "رغبة",
+    "ru": "желание",
+    "tr": "istek, arzu"
+   },
+   "ex": {
+    "fi": "Minulla on kova halu oppia suomea.",
+    "en": "I have a strong desire to learn Finnish."
+   },
+   "rank": 109,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "päästä",
+   "pos": "v",
+   "ipa": "ˈpæːstæ",
+   "gl": {
+    "vi": "đến được, được đi",
+    "en": "to get (somewhere), to be able to go",
+    "es": "lograr llegar, poder ir",
+    "pt": "conseguir chegar, poder ir",
+    "fr": "arriver à aller, pouvoir aller",
+    "de": "hinkommen, gelangen können",
+    "id": "bisa sampai, bisa pergi",
+    "th": "ได้ไป, ไปถึง",
+    "zh": "能去，到达",
+    "ja": "行ける、たどり着く",
+    "ko": "갈 수 있다, 도달하다",
+    "hi": "पहुँच पाना, जा पाना",
+    "ar": "يتمكن من الوصول",
+    "ru": "попасть, добраться",
+    "tr": "gidebilmek, ulaşmak"
+   },
+   "ex": {
+    "fi": "Haluan päästä kotiin.",
+    "en": "I want to get home."
+   },
+   "rank": 171,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pahoillaan",
+   "pos": "adv",
+   "ipa": "ˈpɑhoilːɑːn",
+   "gl": {
+    "vi": "lấy làm tiếc",
+    "en": "sorry",
+    "es": "apenado, que lo siente",
+    "pt": "sentindo muito, chateado",
+    "fr": "désolé",
+    "de": "leid tun, betrübt",
+    "id": "menyesal",
+    "th": "เสียใจ",
+    "zh": "抱歉的，难过的",
+    "ja": "申し訳なく思って",
+    "ko": "미안한, 유감스러운",
+    "hi": "खेद है, दुखी",
+    "ar": "آسف",
+    "ru": "сожалеющий (мне жаль)",
+    "tr": "üzgün"
+   },
+   "ex": {
+    "fi": "Olen todella pahoillani.",
+    "en": "I am really sorry."
+   },
+   "exForm": "pahoillani",
+   "rank": 175,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     4
+    ]
+   }
+  },
+  {
+   "word": "kertoa",
+   "pos": "v",
+   "ipa": "ˈkertoɑ",
+   "gl": {
+    "vi": "kể, nói cho biết",
+    "en": "to tell",
+    "es": "contar",
+    "pt": "contar",
+    "fr": "raconter, dire",
+    "de": "erzählen",
+    "id": "menceritakan, memberi tahu",
+    "th": "เล่า, บอก",
+    "zh": "告诉，讲述",
+    "ja": "話す、伝える",
+    "ko": "말해 주다, 이야기하다",
+    "hi": "बताना",
+    "ar": "يخبر، يحكي",
+    "ru": "рассказывать",
+    "tr": "anlatmak, söylemek"
+   },
+   "ex": {
+    "fi": "Voitko kertoa minulle perheestäsi?",
+    "en": "Can you tell me about your family?"
+   },
+   "rank": 176,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "vaikka",
+   "pos": "conj",
+   "ipa": "ˈʋɑikːɑ",
+   "gl": {
+    "vi": "mặc dù",
+    "en": "although, even though",
+    "es": "aunque",
+    "pt": "embora",
+    "fr": "bien que",
+    "de": "obwohl",
+    "id": "meskipun",
+    "th": "ถึงแม้ว่า",
+    "zh": "虽然，尽管",
+    "ja": "〜だけれども",
+    "ko": "비록 ~지만",
+    "hi": "हालाँकि",
+    "ar": "مع أن، رغم أن",
+    "ru": "хотя",
+    "tr": "-e rağmen"
+   },
+   "ex": {
+    "fi": "Menen ulos, vaikka sataa.",
+    "en": "I am going out although it is raining."
+   },
+   "rank": 178,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "liian",
+   "pos": "adv",
+   "ipa": "ˈliːɑn",
+   "gl": {
+    "vi": "quá",
+    "en": "too (excessively)",
+    "es": "demasiado",
+    "pt": "demais",
+    "fr": "trop",
+    "de": "zu",
+    "id": "terlalu",
+    "th": "เกินไป",
+    "zh": "太，过于",
+    "ja": "〜すぎる",
+    "ko": "너무",
+    "hi": "बहुत ज़्यादा",
+    "ar": "أكثر من اللازم",
+    "ru": "слишком",
+    "tr": "fazla, çok"
+   },
+   "ex": {
+    "fi": "Tämä kahvi on liian kuumaa.",
+    "en": "This coffee is too hot."
+   },
+   "rank": 181,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "koti",
+   "pos": "n",
+   "plural": "kodit",
+   "ipa": "ˈkoti",
+   "gl": {
+    "vi": "nhà, tổ ấm",
+    "en": "home",
+    "es": "hogar, casa",
+    "pt": "lar, casa",
+    "fr": "foyer, maison",
+    "de": "Zuhause, Heim",
+    "id": "rumah",
+    "th": "บ้าน",
+    "zh": "家",
+    "ja": "家、わが家",
+    "ko": "집",
+    "hi": "घर",
+    "ar": "بيت، منزل",
+    "ru": "дом",
+    "tr": "ev, yuva"
+   },
+   "ex": {
+    "fi": "Menen nyt kotiin.",
+    "en": "I am going home now."
+   },
+   "exForm": "kotiin",
+   "rank": 183,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "muu",
+   "pos": "pron",
+   "ipa": "ˈmuː",
+   "gl": {
+    "vi": "khác",
+    "en": "other, else",
+    "es": "otro",
+    "pt": "outro",
+    "fr": "autre",
+    "de": "andere",
+    "id": "lain",
+    "th": "อื่น",
+    "zh": "其他的",
+    "ja": "ほかの",
+    "ko": "다른",
+    "hi": "अन्य, दूसरा",
+    "ar": "آخر، غير ذلك",
+    "ru": "другой, иной",
+    "tr": "başka"
+   },
+   "ex": {
+    "fi": "Haluatko jotain muuta?",
+    "en": "Do you want something else?"
+   },
+   "exForm": "muuta",
+   "rank": 185,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "näyttää",
+   "pos": "v",
+   "ipa": "ˈnæytːæː",
+   "gl": {
+    "vi": "trông có vẻ",
+    "en": "to look, to seem",
+    "es": "parecer",
+    "pt": "parecer",
+    "fr": "avoir l'air, sembler",
+    "de": "aussehen, scheinen",
+    "id": "terlihat, tampak",
+    "th": "ดูเหมือน",
+    "zh": "看起来",
+    "ja": "〜のように見える",
+    "ko": "~처럼 보이다",
+    "hi": "दिखना, लगना",
+    "ar": "يبدو",
+    "ru": "выглядеть",
+    "tr": "görünmek"
+   },
+   "ex": {
+    "fi": "Sinä näytät väsyneeltä.",
+    "en": "You look tired."
+   },
+   "exForm": "näytät",
+   "rank": 186,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "kiinni",
+   "pos": "adv",
+   "ipa": "ˈkiːnːi",
+   "gl": {
+    "vi": "đóng, đóng lại",
+    "en": "closed, shut",
+    "es": "cerrado",
+    "pt": "fechado",
+    "fr": "fermé",
+    "de": "geschlossen, zu",
+    "id": "tertutup",
+    "th": "ปิดอยู่",
+    "zh": "关着的",
+    "ja": "閉まって",
+    "ko": "닫혀 있는",
+    "hi": "बंद",
+    "ar": "مغلق",
+    "ru": "закрыто",
+    "tr": "kapalı"
+   },
+   "ex": {
+    "fi": "Kauppa on jo kiinni.",
+    "en": "The shop is already closed."
+   },
+   "rank": 189,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "nähdä",
+   "pos": "v",
+   "ipa": "ˈnæhdæ",
+   "gl": {
+    "vi": "nhìn thấy",
+    "en": "to see",
+    "es": "ver",
+    "pt": "ver",
+    "fr": "voir",
+    "de": "sehen",
+    "id": "melihat",
+    "th": "เห็น",
+    "zh": "看见",
+    "ja": "見る、見える",
+    "ko": "보다",
+    "hi": "देखना",
+    "ar": "يرى",
+    "ru": "видеть",
+    "tr": "görmek"
+   },
+   "ex": {
+    "fi": "Haluan nähdä sen elokuvan.",
+    "en": "I want to see that film."
+   },
+   "rank": 190,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ilman",
+   "pos": "prep",
+   "ipa": "ˈilmɑn",
+   "gl": {
+    "vi": "không có",
+    "en": "without",
+    "es": "sin",
+    "pt": "sem",
+    "fr": "sans",
+    "de": "ohne",
+    "id": "tanpa",
+    "th": "โดยไม่มี",
+    "zh": "没有，不带",
+    "ja": "〜なしで",
+    "ko": "~없이",
+    "hi": "के बिना",
+    "ar": "بدون",
+    "ru": "без",
+    "tr": "-sız, olmadan"
+   },
+   "ex": {
+    "fi": "Juon kahvia ilman sokeria.",
+    "en": "I drink coffee without sugar."
+   },
+   "rank": 191,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tapahtua",
+   "pos": "v",
+   "ipa": "ˈtɑpɑhtuɑ",
+   "gl": {
+    "vi": "xảy ra",
+    "en": "to happen",
+    "es": "suceder, pasar",
+    "pt": "acontecer",
+    "fr": "se passer, arriver",
+    "de": "passieren, geschehen",
+    "id": "terjadi",
+    "th": "เกิดขึ้น",
+    "zh": "发生",
+    "ja": "起こる",
+    "ko": "일어나다, 발생하다",
+    "hi": "होना, घटित होना",
+    "ar": "يحدث",
+    "ru": "происходить",
+    "tr": "olmak, meydana gelmek"
+   },
+   "ex": {
+    "fi": "Mitä täällä tapahtui?",
+    "en": "What happened here?"
+   },
+   "exForm": "tapahtui",
+   "rank": 192,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "sinne",
+   "pos": "adv",
+   "ipa": "ˈsinːe",
+   "gl": {
+    "vi": "đến đó",
+    "en": "(to) there",
+    "es": "allí, hacia allá",
+    "pt": "para lá",
+    "fr": "là-bas (vers)",
+    "de": "dorthin",
+    "id": "ke sana",
+    "th": "ไปที่นั่น",
+    "zh": "到那里",
+    "ja": "そこへ",
+    "ko": "거기로",
+    "hi": "वहाँ (की ओर)",
+    "ar": "إلى هناك",
+    "ru": "туда",
+    "tr": "oraya"
+   },
+   "ex": {
+    "fi": "Menen sinne huomenna.",
+    "en": "I am going there tomorrow."
+   },
+   "rank": 194,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "heti",
+   "pos": "adv",
+   "ipa": "ˈheti",
+   "gl": {
+    "vi": "ngay lập tức",
+    "en": "immediately, right away",
+    "es": "enseguida",
+    "pt": "imediatamente",
+    "fr": "tout de suite",
+    "de": "sofort",
+    "id": "segera",
+    "th": "ทันที",
+    "zh": "马上，立刻",
+    "ja": "すぐに",
+    "ko": "즉시, 바로",
+    "hi": "तुरंत",
+    "ar": "فورًا",
+    "ru": "сразу",
+    "tr": "hemen"
+   },
+   "ex": {
+    "fi": "Tulen heti takaisin.",
+    "en": "I will be right back."
+   },
+   "rank": 196,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "varmasti",
+   "pos": "adv",
+   "ipa": "ˈʋɑrmɑsti",
+   "gl": {
+    "vi": "chắc chắn",
+    "en": "certainly, surely",
+    "es": "seguramente, con certeza",
+    "pt": "com certeza",
+    "fr": "sûrement",
+    "de": "sicher, bestimmt",
+    "id": "pasti",
+    "th": "แน่นอน",
+    "zh": "肯定，一定",
+    "ja": "きっと、確かに",
+    "ko": "분명히, 확실히",
+    "hi": "ज़रूर, निश्चित रूप से",
+    "ar": "بالتأكيد",
+    "ru": "наверняка, точно",
+    "tr": "kesinlikle"
+   },
+   "ex": {
+    "fi": "Hän tulee varmasti.",
+    "en": "He will certainly come."
+   },
+   "rank": 200,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "kolme",
+   "pos": "num",
+   "ipa": "ˈkolme",
+   "gl": {
+    "vi": "ba",
+    "en": "three",
+    "es": "tres",
+    "pt": "três",
+    "fr": "trois",
+    "de": "drei",
+    "id": "tiga",
+    "th": "สาม",
+    "zh": "三",
+    "ja": "三",
+    "ko": "셋, 삼",
+    "hi": "तीन",
+    "ar": "ثلاثة",
+    "ru": "три",
+    "tr": "üç"
+   },
+   "ex": {
+    "fi": "Minulla on kolme lasta.",
+    "en": "I have three children."
+   },
+   "rank": 206,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tarvita",
+   "pos": "v",
+   "ipa": "ˈtɑrʋitɑ",
+   "gl": {
+    "vi": "cần",
+    "en": "to need",
+    "es": "necesitar",
+    "pt": "precisar",
+    "fr": "avoir besoin de",
+    "de": "brauchen",
+    "id": "membutuhkan",
+    "th": "ต้องการ, จำเป็นต้องใช้",
+    "zh": "需要",
+    "ja": "必要とする",
+    "ko": "필요하다",
+    "hi": "ज़रूरत होना",
+    "ar": "يحتاج",
+    "ru": "нуждаться",
+    "tr": "ihtiyaç duymak"
+   },
+   "ex": {
+    "fi": "En tarvitse apua.",
+    "en": "I do not need help."
+   },
+   "exForm": "tarvitse",
+   "rank": 207,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ottaa",
+   "pos": "v",
+   "ipa": "ˈotːɑː",
+   "gl": {
+    "vi": "lấy, cầm",
+    "en": "to take",
+    "es": "tomar, coger",
+    "pt": "pegar, tomar",
+    "fr": "prendre",
+    "de": "nehmen",
+    "id": "mengambil",
+    "th": "หยิบ, เอา",
+    "zh": "拿，取",
+    "ja": "取る",
+    "ko": "가지다, 집다",
+    "hi": "लेना",
+    "ar": "يأخذ",
+    "ru": "брать",
+    "tr": "almak"
+   },
+   "ex": {
+    "fi": "Ota lisää kakkua!",
+    "en": "Have some more cake!"
+   },
+   "exForm": "Ota",
+   "rank": 210,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pian",
+   "pos": "adv",
+   "ipa": "ˈpiɑn",
+   "gl": {
+    "vi": "sớm, chẳng bao lâu nữa",
+    "en": "soon",
+    "es": "pronto",
+    "pt": "em breve, logo",
+    "fr": "bientôt",
+    "de": "bald",
+    "id": "segera, sebentar lagi",
+    "th": "ในไม่ช้า",
+    "zh": "很快，不久",
+    "ja": "まもなく",
+    "ko": "곧",
+    "hi": "जल्द",
+    "ar": "قريبًا",
+    "ru": "скоро",
+    "tr": "yakında"
+   },
+   "ex": {
+    "fi": "Nähdään pian!",
+    "en": "See you soon!"
+   },
+   "rank": 212,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "odottaa",
+   "pos": "v",
+   "ipa": "ˈodotːɑː",
+   "gl": {
+    "vi": "chờ, đợi",
+    "en": "to wait",
+    "es": "esperar",
+    "pt": "esperar",
+    "fr": "attendre",
+    "de": "warten",
+    "id": "menunggu",
+    "th": "รอ",
+    "zh": "等",
+    "ja": "待つ",
+    "ko": "기다리다",
+    "hi": "इंतज़ार करना",
+    "ar": "ينتظر",
+    "ru": "ждать",
+    "tr": "beklemek"
+   },
+   "ex": {
+    "fi": "Odota vähän, olen melkein valmis.",
+    "en": "Wait a little, I am almost ready."
+   },
+   "exForm": "Odota",
+   "rank": 213,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tie",
+   "pos": "n",
+   "plural": "tiet",
+   "ipa": "ˈtie",
+   "gl": {
+    "vi": "con đường",
+    "en": "road, way",
+    "es": "camino, carretera",
+    "pt": "estrada, caminho",
+    "fr": "route, chemin",
+    "de": "Weg, Straße",
+    "id": "jalan",
+    "th": "ถนน, ทาง",
+    "zh": "道路",
+    "ja": "道",
+    "ko": "길, 도로",
+    "hi": "सड़क, रास्ता",
+    "ar": "طريق",
+    "ru": "дорога",
+    "tr": "yol"
+   },
+   "ex": {
+    "fi": "Tämä tie vie keskustaan.",
+    "en": "This road leads to the centre."
+   },
+   "rank": 216,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "luoja",
+   "pos": "n",
+   "plural": "luojat",
+   "ipa": "ˈluojɑ",
+   "gl": {
+    "vi": "đấng tạo hóa",
+    "en": "creator (God)",
+    "es": "creador",
+    "pt": "criador",
+    "fr": "créateur",
+    "de": "Schöpfer",
+    "id": "pencipta",
+    "th": "ผู้สร้าง (พระเจ้า)",
+    "zh": "造物主，创造者",
+    "ja": "創造主、創造者",
+    "ko": "창조주, 창조자",
+    "hi": "सृष्टिकर्ता",
+    "ar": "الخالق",
+    "ru": "создатель, Творец",
+    "tr": "yaratıcı"
+   },
+   "ex": {
+    "fi": "Luojan kiitos olet kunnossa!",
+    "en": "Thank goodness you are all right!"
+   },
+   "exForm": "Luojan",
+   "rank": 220,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "word": "enemmän",
+   "pos": "adv",
+   "ipa": "ˈenemːæn",
+   "gl": {
+    "vi": "nhiều hơn",
+    "en": "more",
+    "es": "más",
+    "pt": "mais",
+    "fr": "plus, davantage",
+    "de": "mehr",
+    "id": "lebih banyak",
+    "th": "มากกว่า",
+    "zh": "更多",
+    "ja": "もっと、より多く",
+    "ko": "더 많이",
+    "hi": "अधिक, ज़्यादा",
+    "ar": "أكثر",
+    "ru": "больше",
+    "tr": "daha çok"
+   },
+   "ex": {
+    "fi": "Tarvitsen enemmän aikaa.",
+    "en": "I need more time."
+   },
+   "rank": 222,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "täältä",
+   "pos": "adv",
+   "ipa": "ˈtæːltæ",
+   "gl": {
+    "vi": "từ đây",
+    "en": "from here",
+    "es": "desde aquí, de aquí",
+    "pt": "daqui",
+    "fr": "d'ici",
+    "de": "von hier",
+    "id": "dari sini",
+    "th": "จากที่นี่",
+    "zh": "从这里",
+    "ja": "ここから",
+    "ko": "여기에서",
+    "hi": "यहाँ से",
+    "ar": "من هنا",
+    "ru": "отсюда",
+    "tr": "buradan"
+   },
+   "ex": {
+    "fi": "Lähdetään pois täältä.",
+    "en": "Let's get out of here."
+   },
+   "rank": 223,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "sana",
+   "pos": "n",
+   "plural": "sanat",
+   "ipa": "ˈsɑnɑ",
+   "gl": {
+    "vi": "từ, lời",
+    "en": "word",
+    "es": "palabra",
+    "pt": "palavra",
+    "fr": "mot",
+    "de": "Wort",
+    "id": "kata",
+    "th": "คำ",
+    "zh": "词，单词",
+    "ja": "単語、言葉",
+    "ko": "단어, 말",
+    "hi": "शब्द",
+    "ar": "كلمة",
+    "ru": "слово",
+    "tr": "kelime"
+   },
+   "ex": {
+    "fi": "En ymmärrä tätä sanaa.",
+    "en": "I do not understand this word."
+   },
+   "exForm": "sanaa",
+   "rank": 225,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "vastaan",
+   "pos": "prep",
+   "ipa": "ˈʋɑstɑːn",
+   "gl": {
+    "vi": "chống lại, đấu với",
+    "en": "against",
+    "es": "contra",
+    "pt": "contra",
+    "fr": "contre",
+    "de": "gegen",
+    "id": "melawan",
+    "th": "ต่อต้าน, แข่งกับ",
+    "zh": "对抗，反对",
+    "ja": "〜に対して",
+    "ko": "~에 맞서, ~상대로",
+    "hi": "के ख़िलाफ़",
+    "ar": "ضد",
+    "ru": "против",
+    "tr": "karşı"
+   },
+   "ex": {
+    "fi": "Suomi pelaa tänään Ruotsia vastaan.",
+    "en": "Finland plays against Sweden today."
+   },
+   "rank": 226,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "word": "uskoa",
+   "pos": "v",
+   "ipa": "ˈuskoɑ",
+   "gl": {
+    "vi": "tin",
+    "en": "to believe",
+    "es": "creer",
+    "pt": "acreditar",
+    "fr": "croire",
+    "de": "glauben",
+    "id": "percaya",
+    "th": "เชื่อ",
+    "zh": "相信",
+    "ja": "信じる、思う",
+    "ko": "믿다",
+    "hi": "विश्वास करना",
+    "ar": "يصدق، يعتقد",
+    "ru": "верить",
+    "tr": "inanmak"
+   },
+   "ex": {
+    "fi": "En usko sitä.",
+    "en": "I do not believe it."
+   },
+   "exForm": "usko",
+   "rank": 228,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "takia",
+   "pos": "prep",
+   "ipa": "ˈtɑkiɑ",
+   "gl": {
+    "vi": "vì, do",
+    "en": "because of",
+    "es": "a causa de",
+    "pt": "por causa de",
+    "fr": "à cause de",
+    "de": "wegen",
+    "id": "karena",
+    "th": "เพราะ, เนื่องจาก",
+    "zh": "因为，由于",
+    "ja": "〜のために、〜のせいで",
+    "ko": "~때문에",
+    "hi": "के कारण",
+    "ar": "بسبب",
+    "ru": "из-за",
+    "tr": "yüzünden"
+   },
+   "ex": {
+    "fi": "Juna on myöhässä lumen takia.",
+    "en": "The train is late because of the snow."
+   },
+   "rank": 231,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     4
+    ],
+    "wikt": "từ loại prep ↔ postp"
+   }
+  },
+  {
+   "word": "sisään",
+   "pos": "adv",
+   "ipa": "ˈsisæːn",
+   "gl": {
+    "vi": "vào trong",
+    "en": "in, inside (into)",
+    "es": "adentro",
+    "pt": "para dentro",
+    "fr": "à l'intérieur (vers)",
+    "de": "hinein, herein",
+    "id": "ke dalam",
+    "th": "เข้าไปข้างใน",
+    "zh": "进去，进来",
+    "ja": "中へ",
+    "ko": "안으로",
+    "hi": "अंदर",
+    "ar": "إلى الداخل",
+    "ru": "внутрь",
+    "tr": "içeri"
+   },
+   "ex": {
+    "fi": "Tule sisään!",
+    "en": "Come in!"
+   },
+   "rank": 232,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "käydä",
+   "pos": "v",
+   "ipa": "ˈkæydæ",
+   "gl": {
+    "vi": "ghé, đi đến",
+    "en": "to visit, to go (and come back)",
+    "es": "ir, visitar",
+    "pt": "ir, visitar",
+    "fr": "aller, passer (quelque part)",
+    "de": "besuchen, (kurz) hingehen",
+    "id": "mampir, berkunjung",
+    "th": "ไปแวะ, ไปเยี่ยม",
+    "zh": "去（一趟），访问",
+    "ja": "行ってくる、訪れる",
+    "ko": "다녀오다, 들르다",
+    "hi": "हो आना, जाना",
+    "ar": "يذهب، يزور",
+    "ru": "ходить, посещать",
+    "tr": "uğramak, gidip gelmek"
+   },
+   "ex": {
+    "fi": "Hän käy kaupassa joka päivä.",
+    "en": "She goes to the shop every day."
+   },
+   "exForm": "käy",
+   "rank": 233,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "poika",
+   "pos": "n",
+   "plural": "pojat",
+   "ipa": "ˈpoikɑ",
+   "gl": {
+    "vi": "con trai, cậu bé",
+    "en": "boy, son",
+    "es": "niño, hijo",
+    "pt": "menino, filho",
+    "fr": "garçon, fils",
+    "de": "Junge, Sohn",
+    "id": "anak laki-laki",
+    "th": "เด็กผู้ชาย, ลูกชาย",
+    "zh": "男孩，儿子",
+    "ja": "男の子、息子",
+    "ko": "소년, 아들",
+    "hi": "लड़का, बेटा",
+    "ar": "ولد، ابن",
+    "ru": "мальчик, сын",
+    "tr": "oğlan, oğul"
+   },
+   "ex": {
+    "fi": "Heidän poikansa on viisivuotias.",
+    "en": "Their son is five years old."
+   },
+   "exForm": "poikansa",
+   "rank": 234,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "asia",
+   "pos": "n",
+   "plural": "asiat",
+   "ipa": "ˈɑsiɑ",
+   "gl": {
+    "vi": "việc, chuyện",
+    "en": "thing, matter",
+    "es": "asunto, cosa",
+    "pt": "assunto, coisa",
+    "fr": "chose, affaire",
+    "de": "Sache, Angelegenheit",
+    "id": "hal, urusan",
+    "th": "เรื่อง",
+    "zh": "事情",
+    "ja": "こと、用件",
+    "ko": "일, 사안",
+    "hi": "बात, मामला",
+    "ar": "أمر، مسألة",
+    "ru": "дело, вещь",
+    "tr": "konu, şey"
+   },
+   "ex": {
+    "fi": "Tämä on tärkeä asia.",
+    "en": "This is an important matter."
+   },
+   "rank": 238,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "heittää",
+   "pos": "v",
+   "ipa": "ˈheitːæː",
+   "gl": {
+    "vi": "ném",
+    "en": "to throw",
+    "es": "lanzar, tirar",
+    "pt": "atirar, jogar",
+    "fr": "lancer, jeter",
+    "de": "werfen",
+    "id": "melempar",
+    "th": "ขว้าง, โยน",
+    "zh": "扔，投",
+    "ja": "投げる",
+    "ko": "던지다",
+    "hi": "फेंकना",
+    "ar": "يرمي",
+    "ru": "бросать",
+    "tr": "atmak"
+   },
+   "ex": {
+    "fi": "Heitä pallo minulle!",
+    "en": "Throw me the ball!"
+   },
+   "exForm": "Heitä",
+   "rank": 239,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "luulla",
+   "pos": "v",
+   "ipa": "ˈluːlːɑ",
+   "gl": {
+    "vi": "tưởng, nghĩ là",
+    "en": "to think, to suppose",
+    "es": "creer, suponer",
+    "pt": "achar, pensar",
+    "fr": "croire, penser",
+    "de": "glauben, meinen",
+    "id": "mengira",
+    "th": "คิดว่า, นึกว่า",
+    "zh": "以为，认为",
+    "ja": "思う（思い込む）",
+    "ko": "~라고 생각하다, 여기다",
+    "hi": "समझना, सोचना",
+    "ar": "يظن",
+    "ru": "думать, полагать",
+    "tr": "sanmak"
+   },
+   "ex": {
+    "fi": "Luulin, että olet töissä.",
+    "en": "I thought you were at work."
+   },
+   "exForm": "Luulin",
+   "rank": 244,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "varmaan",
+   "pos": "adv",
+   "ipa": "ˈʋɑrmɑːn",
+   "gl": {
+    "vi": "chắc là",
+    "en": "probably",
+    "es": "probablemente",
+    "pt": "provavelmente",
+    "fr": "probablement",
+    "de": "wahrscheinlich",
+    "id": "mungkin sekali",
+    "th": "คงจะ",
+    "zh": "大概，想必",
+    "ja": "たぶん、きっと",
+    "ko": "아마",
+    "hi": "शायद, संभवतः",
+    "ar": "على الأرجح",
+    "ru": "наверное",
+    "tr": "herhalde"
+   },
+   "ex": {
+    "fi": "Olet varmaan nälkäinen.",
+    "en": "You are probably hungry."
+   },
+   "rank": 245,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "yhä",
+   "pos": "adv",
+   "ipa": "ˈyhæ",
+   "gl": {
+    "vi": "vẫn",
+    "en": "still",
+    "es": "todavía",
+    "pt": "ainda",
+    "fr": "toujours, encore",
+    "de": "immer noch",
+    "id": "masih",
+    "th": "ยังคง",
+    "zh": "仍然",
+    "ja": "いまだに",
+    "ko": "여전히",
+    "hi": "अब भी",
+    "ar": "ما زال",
+    "ru": "всё ещё",
+    "tr": "hâlâ"
+   },
+   "ex": {
+    "fi": "Hän asuu yhä Helsingissä.",
+    "en": "He still lives in Helsinki."
+   },
+   "rank": 246,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "hieno",
+   "pos": "adj",
+   "ipa": "ˈhieno",
+   "gl": {
+    "vi": "tuyệt, đẹp",
+    "en": "great, fine",
+    "es": "estupendo, bonito",
+    "pt": "ótimo, bonito",
+    "fr": "super, beau",
+    "de": "toll, fein",
+    "id": "hebat, bagus",
+    "th": "เยี่ยม, ดีมาก",
+    "zh": "很棒，精美",
+    "ja": "素晴らしい",
+    "ko": "멋진, 훌륭한",
+    "hi": "बढ़िया, शानदार",
+    "ar": "رائع",
+    "ru": "отличный, прекрасный",
+    "tr": "harika, güzel"
+   },
+   "ex": {
+    "fi": "Onpa hieno talo!",
+    "en": "What a fine house!"
+   },
+   "rank": 248,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tuoda",
+   "pos": "v",
+   "ipa": "ˈtuodɑ",
+   "gl": {
+    "vi": "mang đến",
+    "en": "to bring",
+    "es": "traer",
+    "pt": "trazer",
+    "fr": "apporter",
+    "de": "bringen, mitbringen",
+    "id": "membawa (ke sini)",
+    "th": "นำมา",
+    "zh": "带来，拿来",
+    "ja": "持ってくる",
+    "ko": "가져오다",
+    "hi": "लाना",
+    "ar": "يجلب",
+    "ru": "приносить",
+    "tr": "getirmek"
+   },
+   "ex": {
+    "fi": "Voitko tuoda minulle vettä?",
+    "en": "Can you bring me some water?"
+   },
+   "rank": 249,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tuolla",
+   "pos": "adv",
+   "ipa": "ˈtuolːɑ",
+   "gl": {
+    "vi": "ở đằng kia",
+    "en": "over there",
+    "es": "allí",
+    "pt": "ali, lá",
+    "fr": "là-bas",
+    "de": "da drüben, dort",
+    "id": "di sana",
+    "th": "ตรงโน้น",
+    "zh": "在那边",
+    "ja": "あそこで",
+    "ko": "저기에",
+    "hi": "वहाँ, उधर",
+    "ar": "هناك",
+    "ru": "вон там",
+    "tr": "orada"
+   },
+   "ex": {
+    "fi": "Bussipysäkki on tuolla.",
+    "en": "The bus stop is over there."
+   },
+   "rank": 251,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "varma",
+   "pos": "adj",
+   "ipa": "ˈʋɑrmɑ",
+   "gl": {
+    "vi": "chắc chắn",
+    "en": "sure, certain",
+    "es": "seguro",
+    "pt": "certo, seguro",
+    "fr": "sûr, certain",
+    "de": "sicher",
+    "id": "yakin",
+    "th": "แน่ใจ",
+    "zh": "确定的",
+    "ja": "確かな、確信した",
+    "ko": "확실한",
+    "hi": "पक्का, निश्चित",
+    "ar": "متأكد",
+    "ru": "уверенный",
+    "tr": "emin"
+   },
+   "ex": {
+    "fi": "Oletko varma?",
+    "en": "Are you sure?"
+   },
+   "rank": 254,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "yhdessä",
+   "pos": "adv",
+   "ipa": "ˈyhdesːæ",
+   "gl": {
+    "vi": "cùng nhau",
+    "en": "together",
+    "es": "juntos",
+    "pt": "juntos",
+    "fr": "ensemble",
+    "de": "zusammen",
+    "id": "bersama",
+    "th": "ด้วยกัน",
+    "zh": "一起",
+    "ja": "一緒に",
+    "ko": "함께",
+    "hi": "साथ में",
+    "ar": "معًا",
+    "ru": "вместе",
+    "tr": "birlikte"
+   },
+   "ex": {
+    "fi": "Syödään yhdessä!",
+    "en": "Let's eat together!"
+   },
+   "rank": 255,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "rakastaa",
+   "pos": "v",
+   "ipa": "ˈrɑkɑstɑː",
+   "gl": {
+    "vi": "yêu",
+    "en": "to love",
+    "es": "amar",
+    "pt": "amar",
+    "fr": "aimer",
+    "de": "lieben",
+    "id": "mencintai",
+    "th": "รัก",
+    "zh": "爱",
+    "ja": "愛する",
+    "ko": "사랑하다",
+    "hi": "प्यार करना",
+    "ar": "يحب",
+    "ru": "любить",
+    "tr": "sevmek"
+   },
+   "ex": {
+    "fi": "Rakastan sinua.",
+    "en": "I love you."
+   },
+   "exForm": "Rakastan",
+   "rank": 256,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "joo",
+   "pos": "interj",
+   "ipa": "ˈjoː",
+   "gl": {
+    "vi": "ừ, vâng",
+    "en": "yeah, yes",
+    "es": "sí",
+    "pt": "é, sim",
+    "fr": "ouais, oui",
+    "de": "ja",
+    "id": "iya",
+    "th": "อืม, ใช่",
+    "zh": "嗯，是的",
+    "ja": "うん",
+    "ko": "응, 그래",
+    "hi": "हाँ",
+    "ar": "أجل",
+    "ru": "да, ага",
+    "tr": "evet"
+   },
+   "ex": {
+    "fi": "Joo, se sopii minulle.",
+    "en": "Yeah, that suits me."
+   },
+   "rank": 257,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "word": "juttu",
+   "pos": "n",
+   "plural": "jutut",
+   "ipa": "ˈjutːu",
+   "gl": {
+    "vi": "chuyện, việc",
+    "en": "thing, story",
+    "es": "cosa, historia",
+    "pt": "coisa, história",
+    "fr": "truc, histoire",
+    "de": "Sache, Geschichte",
+    "id": "hal, cerita",
+    "th": "เรื่อง",
+    "zh": "事儿，故事",
+    "ja": "こと、話",
+    "ko": "일, 이야기",
+    "hi": "बात, किस्सा",
+    "ar": "شيء، قصة",
+    "ru": "штука, история",
+    "tr": "şey, hikâye"
+   },
+   "ex": {
+    "fi": "Kerron sinulle yhden jutun.",
+    "en": "I will tell you one thing."
+   },
+   "exForm": "jutun",
+   "rank": 258,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "kuollut",
+   "pos": "adj",
+   "ipa": "ˈkuolːut",
+   "gl": {
+    "vi": "đã chết",
+    "en": "dead",
+    "es": "muerto",
+    "pt": "morto",
+    "fr": "mort",
+    "de": "tot",
+    "id": "mati",
+    "th": "ตายแล้ว",
+    "zh": "死的",
+    "ja": "死んだ",
+    "ko": "죽은",
+    "hi": "मृत",
+    "ar": "ميت",
+    "ru": "мёртвый",
+    "tr": "ölü"
+   },
+   "ex": {
+    "fi": "Puhelimeni akku on kuollut.",
+    "en": "My phone battery is dead."
+   },
+   "rank": 260,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "word": "siksi",
+   "pos": "adv",
+   "ipa": "ˈsiksi",
+   "gl": {
+    "vi": "vì thế",
+    "en": "therefore, that is why",
+    "es": "por eso",
+    "pt": "por isso",
+    "fr": "c'est pourquoi",
+    "de": "deshalb",
+    "id": "karena itu",
+    "th": "ดังนั้น",
+    "zh": "所以，因此",
+    "ja": "だから",
+    "ko": "그래서",
+    "hi": "इसलिए",
+    "ar": "لذلك",
+    "ru": "поэтому",
+    "tr": "bu yüzden"
+   },
+   "ex": {
+    "fi": "Olin sairas, siksi en tullut.",
+    "en": "I was ill, that is why I did not come."
+   },
+   "rank": 261,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "oikeassa",
+   "pos": "adv",
+   "ipa": "ˈoikeɑsːɑ",
+   "gl": {
+    "vi": "(nói) đúng",
+    "en": "right (correct, of a person)",
+    "es": "(tener) razón",
+    "pt": "(ter) razão",
+    "fr": "(avoir) raison",
+    "de": "recht (haben)",
+    "id": "benar",
+    "th": "ถูกต้อง (พูดถูก)",
+    "zh": "（说得）对",
+    "ja": "（言うことが）正しい",
+    "ko": "(말이) 맞는",
+    "hi": "सही (होना)",
+    "ar": "محق",
+    "ru": "прав",
+    "tr": "haklı"
+   },
+   "ex": {
+    "fi": "Olet aivan oikeassa.",
+    "en": "You are quite right."
+   },
+   "rank": 263,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "kerran",
+   "pos": "adv",
+   "ipa": "ˈkerːɑn",
+   "gl": {
+    "vi": "một lần",
+    "en": "once",
+    "es": "una vez",
+    "pt": "uma vez",
+    "fr": "une fois",
+    "de": "einmal",
+    "id": "sekali",
+    "th": "หนึ่งครั้ง",
+    "zh": "一次",
+    "ja": "一度",
+    "ko": "한 번",
+    "hi": "एक बार",
+    "ar": "مرة واحدة",
+    "ru": "один раз",
+    "tr": "bir kez"
+   },
+   "ex": {
+    "fi": "Käyn salilla kerran viikossa.",
+    "en": "I go to the gym once a week."
+   },
+   "rank": 266,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "mihin",
+   "pos": "adv",
+   "ipa": "ˈmihin",
+   "gl": {
+    "vi": "đến đâu",
+    "en": "where (to)",
+    "es": "adónde",
+    "pt": "aonde, para onde",
+    "fr": "où (vers)",
+    "de": "wohin",
+    "id": "ke mana",
+    "th": "ไปที่ไหน",
+    "zh": "到哪里",
+    "ja": "どこへ",
+    "ko": "어디로",
+    "hi": "कहाँ (की ओर)",
+    "ar": "إلى أين",
+    "ru": "куда",
+    "tr": "nereye"
+   },
+   "ex": {
+    "fi": "Mihin sinä menet?",
+    "en": "Where are you going?"
+   },
+   "rank": 267,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "lähteä",
+   "pos": "v",
+   "ipa": "ˈlæhteæ",
+   "gl": {
+    "vi": "rời đi, đi",
+    "en": "to leave, to set off",
+    "es": "irse, salir",
+    "pt": "partir, sair",
+    "fr": "partir",
+    "de": "weggehen, abfahren",
+    "id": "berangkat, pergi",
+    "th": "ออกไป, ออกเดินทาง",
+    "zh": "出发，离开",
+    "ja": "出発する、出かける",
+    "ko": "떠나다, 출발하다",
+    "hi": "निकलना, रवाना होना",
+    "ar": "يغادر",
+    "ru": "уходить, отправляться",
+    "tr": "ayrılmak, yola çıkmak"
+   },
+   "ex": {
+    "fi": "Meidän täytyy lähteä nyt.",
+    "en": "We have to leave now."
+   },
+   "rank": 268,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "minne",
+   "pos": "adv",
+   "ipa": "ˈminːe",
+   "gl": {
+    "vi": "đi đâu",
+    "en": "where (to)",
+    "es": "adónde",
+    "pt": "para onde",
+    "fr": "où (vers)",
+    "de": "wohin",
+    "id": "ke mana",
+    "th": "ไปไหน",
+    "zh": "去哪里",
+    "ja": "どこへ",
+    "ko": "어디로",
+    "hi": "किधर",
+    "ar": "إلى أين",
+    "ru": "куда",
+    "tr": "nereye"
+   },
+   "ex": {
+    "fi": "Minne laitoit avaimet?",
+    "en": "Where did you put the keys?"
+   },
+   "rank": 269,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "yhtä",
+   "pos": "adv",
+   "ipa": "ˈyhtæ",
+   "gl": {
+    "vi": "(bằng) như nhau",
+    "en": "equally, as ... as",
+    "es": "igual de, tan",
+    "pt": "igualmente, tão",
+    "fr": "aussi, également",
+    "de": "ebenso, genauso",
+    "id": "sama (se-)",
+    "th": "เท่ากัน",
+    "zh": "同样，一样",
+    "ja": "同じくらい",
+    "ko": "똑같이, ~만큼",
+    "hi": "उतना ही",
+    "ar": "بنفس القدر",
+    "ru": "так же, одинаково",
+    "tr": "aynı derecede"
+   },
+   "ex": {
+    "fi": "Olen yhtä pitkä kuin sinä.",
+    "en": "I am as tall as you."
+   },
+   "rank": 270,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tappaa",
+   "pos": "v",
+   "ipa": "ˈtɑpːɑː",
+   "gl": {
+    "vi": "giết",
+    "en": "to kill",
+    "es": "matar",
+    "pt": "matar",
+    "fr": "tuer",
+    "de": "töten",
+    "id": "membunuh",
+    "th": "ฆ่า",
+    "zh": "杀",
+    "ja": "殺す",
+    "ko": "죽이다",
+    "hi": "मारना",
+    "ar": "يقتل",
+    "ru": "убивать",
+    "tr": "öldürmek"
+   },
+   "ex": {
+    "fi": "Kylmä voi tappaa kukat.",
+    "en": "The cold can kill the flowers."
+   },
+   "rank": 271,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "valmis",
+   "pos": "adj",
+   "ipa": "ˈʋɑlmis",
+   "gl": {
+    "vi": "sẵn sàng, xong",
+    "en": "ready, finished",
+    "es": "listo",
+    "pt": "pronto",
+    "fr": "prêt, terminé",
+    "de": "fertig, bereit",
+    "id": "siap, selesai",
+    "th": "พร้อม, เสร็จ",
+    "zh": "准备好的，完成的",
+    "ja": "準備ができた、完成した",
+    "ko": "준비된, 완성된",
+    "hi": "तैयार",
+    "ar": "جاهز",
+    "ru": "готовый",
+    "tr": "hazır"
+   },
+   "ex": {
+    "fi": "Ruoka on valmis.",
+    "en": "The food is ready."
+   },
+   "rank": 273,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "toinen",
+   "pos": "pron",
+   "ipa": "ˈtoinen",
+   "gl": {
+    "vi": "khác, cái kia",
+    "en": "another, the other",
+    "es": "otro",
+    "pt": "outro",
+    "fr": "autre",
+    "de": "andere",
+    "id": "yang lain",
+    "th": "อีกอันหนึ่ง",
+    "zh": "另一个",
+    "ja": "もう一方の、別の",
+    "ko": "다른 (하나)",
+    "hi": "दूसरा",
+    "ar": "آخر",
+    "ru": "другой",
+    "tr": "diğer"
+   },
+   "ex": {
+    "fi": "Otan toisen kupin kahvia.",
+    "en": "I will take another cup of coffee."
+   },
+   "exForm": "toisen",
+   "rank": 274,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "ihminen",
+   "pos": "n",
+   "plural": "ihmiset",
+   "ipa": "ˈihminen",
+   "gl": {
+    "vi": "con người",
+    "en": "human, person",
+    "es": "persona, ser humano",
+    "pt": "pessoa, ser humano",
+    "fr": "être humain, personne",
+    "de": "Mensch",
+    "id": "manusia, orang",
+    "th": "มนุษย์, คน",
+    "zh": "人",
+    "ja": "人、人間",
+    "ko": "사람, 인간",
+    "hi": "इंसान",
+    "ar": "إنسان",
+    "ru": "человек",
+    "tr": "insan"
+   },
+   "ex": {
+    "fi": "Hän on mukava ihminen.",
+    "en": "She is a nice person."
+   },
+   "rank": 276,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "silloin",
+   "pos": "adv",
+   "ipa": "ˈsilːoin",
+   "gl": {
+    "vi": "lúc đó",
+    "en": "then, at that time",
+    "es": "entonces",
+    "pt": "então, naquela hora",
+    "fr": "alors, à ce moment-là",
+    "de": "damals, dann",
+    "id": "saat itu",
+    "th": "ตอนนั้น",
+    "zh": "那时",
+    "ja": "その時",
+    "ko": "그때",
+    "hi": "तब",
+    "ar": "حينئذ",
+    "ru": "тогда",
+    "tr": "o zaman"
+   },
+   "ex": {
+    "fi": "Silloin asuin Turussa.",
+    "en": "At that time I lived in Turku."
+   },
+   "rank": 278,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "hauska",
+   "pos": "adj",
+   "ipa": "ˈhɑuskɑ",
+   "gl": {
+    "vi": "vui, thú vị",
+    "en": "fun, nice",
+    "es": "divertido",
+    "pt": "divertido",
+    "fr": "amusant, sympa",
+    "de": "lustig, nett",
+    "id": "menyenangkan",
+    "th": "สนุก",
+    "zh": "有趣的",
+    "ja": "楽しい",
+    "ko": "즐거운, 재미있는",
+    "hi": "मज़ेदार",
+    "ar": "ممتع",
+    "ru": "весёлый, приятный",
+    "tr": "eğlenceli"
+   },
+   "ex": {
+    "fi": "Hauskaa viikonloppua!",
+    "en": "Have a nice weekend!"
+   },
+   "exForm": "Hauskaa",
+   "rank": 279,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tyttö",
+   "pos": "n",
+   "plural": "tytöt",
+   "ipa": "ˈtytːø",
+   "gl": {
+    "vi": "cô gái, bé gái",
+    "en": "girl",
+    "es": "niña, chica",
+    "pt": "menina, garota",
+    "fr": "fille",
+    "de": "Mädchen",
+    "id": "anak perempuan",
+    "th": "เด็กผู้หญิง",
+    "zh": "女孩",
+    "ja": "女の子",
+    "ko": "소녀",
+    "hi": "लड़की",
+    "ar": "بنت",
+    "ru": "девочка",
+    "tr": "kız"
+   },
+   "ex": {
+    "fi": "Pieni tyttö leikkii pihalla.",
+    "en": "A little girl is playing in the yard."
+   },
+   "rank": 283,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "nainen",
+   "pos": "n",
+   "plural": "naiset",
+   "ipa": "ˈnɑinen",
+   "gl": {
+    "vi": "phụ nữ",
+    "en": "woman",
+    "es": "mujer",
+    "pt": "mulher",
+    "fr": "femme",
+    "de": "Frau",
+    "id": "wanita",
+    "th": "ผู้หญิง",
+    "zh": "女人",
+    "ja": "女性",
+    "ko": "여자",
+    "hi": "महिला",
+    "ar": "امرأة",
+    "ru": "женщина",
+    "tr": "kadın"
+   },
+   "ex": {
+    "fi": "Tuo nainen on opettajani.",
+    "en": "That woman is my teacher."
+   },
+   "rank": 286,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "rouva",
+   "pos": "n",
+   "plural": "rouvat",
+   "ipa": "ˈrouʋɑ",
+   "gl": {
+    "vi": "bà, phu nhân",
+    "en": "Mrs., madam",
+    "es": "señora",
+    "pt": "senhora",
+    "fr": "madame",
+    "de": "Frau, Dame (Anrede)",
+    "id": "nyonya",
+    "th": "คุณนาย",
+    "zh": "夫人，太太",
+    "ja": "夫人、奥様",
+    "ko": "부인",
+    "hi": "श्रीमती",
+    "ar": "سيدة",
+    "ru": "госпожа",
+    "tr": "hanımefendi"
+   },
+   "ex": {
+    "fi": "Rouva Virtanen asuu naapurissa.",
+    "en": "Mrs. Virtanen lives next door."
+   },
+   "rank": 287,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "kauan",
+   "pos": "adv",
+   "ipa": "ˈkɑuɑn",
+   "gl": {
+    "vi": "lâu",
+    "en": "(for) a long time",
+    "es": "mucho tiempo",
+    "pt": "muito tempo",
+    "fr": "longtemps",
+    "de": "lange",
+    "id": "lama",
+    "th": "นาน",
+    "zh": "很久",
+    "ja": "長い間",
+    "ko": "오래",
+    "hi": "देर तक",
+    "ar": "طويلاً",
+    "ru": "долго",
+    "tr": "uzun süre"
+   },
+   "ex": {
+    "fi": "Kuinka kauan olet asunut täällä?",
+    "en": "How long have you lived here?"
+   },
+   "rank": 289,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "raha",
+   "pos": "n",
+   "plural": "rahat",
+   "ipa": "ˈrɑhɑ",
+   "gl": {
+    "vi": "tiền",
+    "en": "money",
+    "es": "dinero",
+    "pt": "dinheiro",
+    "fr": "argent",
+    "de": "Geld",
+    "id": "uang",
+    "th": "เงิน",
+    "zh": "钱",
+    "ja": "お金",
+    "ko": "돈",
+    "hi": "पैसा",
+    "ar": "مال، نقود",
+    "ru": "деньги",
+    "tr": "para"
+   },
+   "ex": {
+    "fi": "Minulla ei ole rahaa.",
+    "en": "I do not have any money."
+   },
+   "exForm": "rahaa",
+   "rank": 290,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ensin",
+   "pos": "adv",
+   "ipa": "ˈensin",
+   "gl": {
+    "vi": "trước tiên",
+    "en": "first",
+    "es": "primero",
+    "pt": "primeiro",
+    "fr": "d'abord",
+    "de": "zuerst",
+    "id": "pertama-tama",
+    "th": "ก่อนอื่น",
+    "zh": "首先，先",
+    "ja": "まず",
+    "ko": "먼저",
+    "hi": "पहले",
+    "ar": "أولاً",
+    "ru": "сначала",
+    "tr": "önce"
+   },
+   "ex": {
+    "fi": "Syödään ensin.",
+    "en": "Let's eat first."
+   },
+   "rank": 291,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "yksin",
+   "pos": "adv",
+   "ipa": "ˈyksin",
+   "gl": {
+    "vi": "một mình",
+    "en": "alone",
+    "es": "solo",
+    "pt": "sozinho",
+    "fr": "seul",
+    "de": "allein",
+    "id": "sendirian",
+    "th": "คนเดียว",
+    "zh": "独自",
+    "ja": "一人で",
+    "ko": "혼자",
+    "hi": "अकेले",
+    "ar": "وحيدًا",
+    "ru": "один, в одиночку",
+    "tr": "yalnız"
+   },
+   "ex": {
+    "fi": "Hän asuu yksin.",
+    "en": "He lives alone."
+   },
+   "rank": 293,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "joskus",
+   "pos": "adv",
+   "ipa": "ˈjoskus",
+   "gl": {
+    "vi": "thỉnh thoảng",
+    "en": "sometimes",
+    "es": "a veces",
+    "pt": "às vezes",
+    "fr": "parfois",
+    "de": "manchmal",
+    "id": "kadang-kadang",
+    "th": "บางครั้ง",
+    "zh": "有时",
+    "ja": "時々",
+    "ko": "가끔",
+    "hi": "कभी-कभी",
+    "ar": "أحيانًا",
+    "ru": "иногда",
+    "tr": "bazen"
+   },
+   "ex": {
+    "fi": "Joskus käyn uimassa.",
+    "en": "Sometimes I go swimming."
+   },
+   "rank": 294,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "lisää",
+   "pos": "adv",
+   "ipa": "ˈlisæː",
+   "gl": {
+    "vi": "thêm",
+    "en": "more (additional)",
+    "es": "más",
+    "pt": "mais",
+    "fr": "encore, plus de",
+    "de": "mehr, noch",
+    "id": "lagi, tambah",
+    "th": "เพิ่มอีก",
+    "zh": "再，更多",
+    "ja": "もっと、追加で",
+    "ko": "더",
+    "hi": "और",
+    "ar": "المزيد",
+    "ru": "ещё",
+    "tr": "daha"
+   },
+   "ex": {
+    "fi": "Haluatko lisää teetä?",
+    "en": "Would you like more tea?"
+   },
+   "rank": 297,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "apu",
+   "pos": "n",
+   "plural": "avut",
+   "ipa": "ˈɑpu",
+   "gl": {
+    "vi": "sự giúp đỡ",
+    "en": "help",
+    "es": "ayuda",
+    "pt": "ajuda",
+    "fr": "aide",
+    "de": "Hilfe",
+    "id": "bantuan",
+    "th": "ความช่วยเหลือ",
+    "zh": "帮助",
+    "ja": "助け",
+    "ko": "도움",
+    "hi": "मदद",
+    "ar": "مساعدة",
+    "ru": "помощь",
+    "tr": "yardım"
+   },
+   "ex": {
+    "fi": "Tarvitsen apua.",
+    "en": "I need help."
+   },
+   "exForm": "apua",
+   "rank": 298,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "lopettaa",
+   "pos": "v",
+   "ipa": "ˈlopetːɑː",
+   "gl": {
+    "vi": "dừng, kết thúc",
+    "en": "to stop, to finish",
+    "es": "terminar, dejar de",
+    "pt": "parar, terminar",
+    "fr": "arrêter, terminer",
+    "de": "aufhören, beenden",
+    "id": "berhenti, mengakhiri",
+    "th": "หยุด, เลิก",
+    "zh": "停止，结束",
+    "ja": "やめる、終える",
+    "ko": "그만두다, 끝내다",
+    "hi": "बंद करना, ख़त्म करना",
+    "ar": "يوقف، ينهي",
+    "ru": "прекращать, заканчивать",
+    "tr": "bırakmak, bitirmek"
+   },
+   "ex": {
+    "fi": "Haluan lopettaa tupakoinnin.",
+    "en": "I want to stop smoking."
+   },
+   "rank": 302,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "kulta",
+   "pos": "n",
+   "plural": "kullat",
+   "ipa": "ˈkultɑ",
+   "gl": {
+    "vi": "cưng, người yêu dấu",
+    "en": "darling, honey",
+    "es": "cariño",
+    "pt": "querido, amor",
+    "fr": "chéri",
+    "de": "Schatz",
+    "id": "sayang",
+    "th": "ที่รัก",
+    "zh": "亲爱的",
+    "ja": "ダーリン、あなた",
+    "ko": "자기, 여보",
+    "hi": "प्रिय, जान",
+    "ar": "حبيبي",
+    "ru": "дорогой, милый",
+    "tr": "canım, tatlım"
+   },
+   "ex": {
+    "fi": "Hyvää yötä, kulta.",
+    "en": "Good night, darling."
+   },
+   "rank": 303,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     4
+    ]
+   }
+  },
+  {
+   "word": "päivä",
+   "pos": "n",
+   "plural": "päivät",
+   "ipa": "ˈpæiʋæ",
+   "gl": {
+    "vi": "ngày",
+    "en": "day",
+    "es": "día",
+    "pt": "dia",
+    "fr": "jour, journée",
+    "de": "Tag",
+    "id": "hari",
+    "th": "วัน",
+    "zh": "天，日子",
+    "ja": "日",
+    "ko": "날, 하루",
+    "hi": "दिन",
+    "ar": "يوم",
+    "ru": "день",
+    "tr": "gün"
+   },
+   "ex": {
+    "fi": "Tänään on kaunis päivä.",
+    "en": "Today is a beautiful day."
+   },
+   "rank": 305,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pari",
+   "pos": "n",
+   "plural": "parit",
+   "ipa": "ˈpɑri",
+   "gl": {
+    "vi": "một đôi, vài",
+    "en": "couple, pair",
+    "es": "par",
+    "pt": "par",
+    "fr": "paire, couple (quelques)",
+    "de": "Paar",
+    "id": "pasang, beberapa",
+    "th": "คู่, สองสาม",
+    "zh": "一对，几个",
+    "ja": "ペア、二三の",
+    "ko": "쌍, 두어",
+    "hi": "जोड़ी, दो-एक",
+    "ar": "زوج، بضعة",
+    "ru": "пара",
+    "tr": "çift, birkaç"
+   },
+   "ex": {
+    "fi": "Odota pari minuuttia.",
+    "en": "Wait a couple of minutes."
+   },
+   "rank": 306,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "kerta",
+   "pos": "n",
+   "plural": "kerrat",
+   "ipa": "ˈkertɑ",
+   "gl": {
+    "vi": "lần",
+    "en": "time (occasion)",
+    "es": "vez",
+    "pt": "vez",
+    "fr": "fois",
+    "de": "Mal",
+    "id": "kali",
+    "th": "ครั้ง",
+    "zh": "次，回",
+    "ja": "回、度",
+    "ko": "번, 회",
+    "hi": "बार",
+    "ar": "مرة",
+    "ru": "раз",
+    "tr": "kez, defa"
+   },
+   "ex": {
+    "fi": "Olen käynyt siellä kolme kertaa.",
+    "en": "I have been there three times."
+   },
+   "exForm": "kertaa",
+   "rank": 308,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tohtori",
+   "pos": "n",
+   "plural": "tohtorit",
+   "ipa": "ˈtohtori",
+   "gl": {
+    "vi": "tiến sĩ, bác sĩ",
+    "en": "doctor",
+    "es": "doctor",
+    "pt": "doutor",
+    "fr": "docteur",
+    "de": "Doktor",
+    "id": "doktor",
+    "th": "ด็อกเตอร์, หมอ",
+    "zh": "博士，医生",
+    "ja": "博士、先生（医師）",
+    "ko": "박사, 의사 선생님",
+    "hi": "डॉक्टर",
+    "ar": "دكتور",
+    "ru": "доктор",
+    "tr": "doktor"
+   },
+   "ex": {
+    "fi": "Tohtori Lahtinen on nyt vapaa.",
+    "en": "Doctor Lahtinen is free now."
+   },
+   "rank": 309,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tuntua",
+   "pos": "v",
+   "ipa": "ˈtuntuɑ",
+   "gl": {
+    "vi": "cảm thấy, có cảm giác",
+    "en": "to feel, to seem",
+    "es": "sentirse, parecer",
+    "pt": "parecer, sentir-se",
+    "fr": "sembler, donner l'impression",
+    "de": "sich anfühlen",
+    "id": "terasa",
+    "th": "รู้สึก",
+    "zh": "感觉（起来）",
+    "ja": "感じられる",
+    "ko": "느껴지다",
+    "hi": "महसूस होना, लगना",
+    "ar": "يبدو (من حيث الشعور)",
+    "ru": "ощущаться, казаться",
+    "tr": "hissettirmek, gelmek (gibi)"
+   },
+   "ex": {
+    "fi": "Tämä tuntuu hyvältä.",
+    "en": "This feels good."
+   },
+   "exForm": "tuntuu",
+   "rank": 310,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "päivää",
+   "pos": "interj",
+   "ipa": "ˈpæiʋæː",
+   "gl": {
+    "vi": "xin chào",
+    "en": "good day, hello",
+    "es": "buenos días",
+    "pt": "bom dia, olá",
+    "fr": "bonjour",
+    "de": "guten Tag",
+    "id": "selamat siang",
+    "th": "สวัสดี",
+    "zh": "你好",
+    "ja": "こんにちは",
+    "ko": "안녕하세요",
+    "hi": "नमस्ते",
+    "ar": "نهارك سعيد",
+    "ru": "добрый день",
+    "tr": "iyi günler"
+   },
+   "ex": {
+    "fi": "Päivää! Mitä kuuluu?",
+    "en": "Hello! How are you?"
+   },
+   "rank": 312,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "jotta",
+   "pos": "conj",
+   "ipa": "ˈjotːɑ",
+   "gl": {
+    "vi": "để mà",
+    "en": "so that, in order to",
+    "es": "para que",
+    "pt": "para que",
+    "fr": "pour que, afin que",
+    "de": "damit",
+    "id": "supaya",
+    "th": "เพื่อที่",
+    "zh": "以便，为了",
+    "ja": "〜するために",
+    "ko": "~하도록",
+    "hi": "ताकि",
+    "ar": "لكي",
+    "ru": "чтобы",
+    "tr": "-sin diye"
+   },
+   "ex": {
+    "fi": "Opiskelen, jotta saisin työn.",
+    "en": "I study so that I can get a job."
+   },
+   "rank": 313,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "huomenna",
+   "pos": "adv",
+   "ipa": "ˈhuomenːɑ",
+   "gl": {
+    "vi": "ngày mai",
+    "en": "tomorrow",
+    "es": "mañana",
+    "pt": "amanhã",
+    "fr": "demain",
+    "de": "morgen",
+    "id": "besok",
+    "th": "พรุ่งนี้",
+    "zh": "明天",
+    "ja": "明日",
+    "ko": "내일",
+    "hi": "कल (आने वाला)",
+    "ar": "غدًا",
+    "ru": "завтра",
+    "tr": "yarın"
+   },
+   "ex": {
+    "fi": "Nähdään huomenna!",
+    "en": "See you tomorrow!"
+   },
+   "rank": 314,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "myöhään",
+   "pos": "adv",
+   "ipa": "ˈmyøhæːn",
+   "gl": {
+    "vi": "muộn",
+    "en": "late",
+    "es": "tarde",
+    "pt": "tarde",
+    "fr": "tard",
+    "de": "spät",
+    "id": "larut, terlambat",
+    "th": "ดึก, สาย",
+    "zh": "晚，迟",
+    "ja": "遅く",
+    "ko": "늦게",
+    "hi": "देर से",
+    "ar": "متأخرًا",
+    "ru": "поздно",
+    "tr": "geç"
+   },
+   "ex": {
+    "fi": "Menin eilen myöhään nukkumaan.",
+    "en": "I went to bed late yesterday."
+   },
+   "rank": 315,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "uusi",
+   "pos": "adj",
+   "ipa": "ˈuːsi",
+   "gl": {
+    "vi": "mới",
+    "en": "new",
+    "es": "nuevo",
+    "pt": "novo",
+    "fr": "nouveau, neuf",
+    "de": "neu",
+    "id": "baru",
+    "th": "ใหม่",
+    "zh": "新的",
+    "ja": "新しい",
+    "ko": "새, 새로운",
+    "hi": "नया",
+    "ar": "جديد",
+    "ru": "новый",
+    "tr": "yeni"
+   },
+   "ex": {
+    "fi": "Ostin uuden puhelimen.",
+    "en": "I bought a new phone."
+   },
+   "exForm": "uuden",
+   "rank": 316,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tavata",
+   "pos": "v",
+   "ipa": "ˈtɑʋɑtɑ",
+   "gl": {
+    "vi": "gặp",
+    "en": "to meet",
+    "es": "encontrarse con, quedar",
+    "pt": "encontrar",
+    "fr": "rencontrer",
+    "de": "treffen",
+    "id": "bertemu",
+    "th": "พบ",
+    "zh": "见面，遇见",
+    "ja": "会う",
+    "ko": "만나다",
+    "hi": "मिलना",
+    "ar": "يقابل",
+    "ru": "встречать",
+    "tr": "buluşmak, tanışmak"
+   },
+   "ex": {
+    "fi": "Haluan tavata sinut.",
+    "en": "I want to meet you."
+   },
+   "rank": 317,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "niinkö",
+   "pos": "interj",
+   "ipa": "ˈniːŋkø",
+   "gl": {
+    "vi": "thế à?",
+    "en": "really? is that so?",
+    "es": "¿ah, sí?",
+    "pt": "é mesmo?",
+    "fr": "ah bon ?",
+    "de": "ach so? wirklich?",
+    "id": "oh ya?",
+    "th": "งั้นเหรอ",
+    "zh": "是吗？",
+    "ja": "そうなの？",
+    "ko": "그래?",
+    "hi": "अच्छा, ऐसा है?",
+    "ar": "أحقًا؟",
+    "ru": "правда? вот как?",
+    "tr": "öyle mi?"
+   },
+   "ex": {
+    "fi": "Niinkö? En tiennyt sitä.",
+    "en": "Really? I did not know that."
+   },
+   "rank": 319,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại interj ↔ adv/conj"
+   }
+  },
+  {
+   "word": "nähdään",
+   "pos": "interj",
+   "ipa": "ˈnæhdæːn",
+   "gl": {
+    "vi": "hẹn gặp lại",
+    "en": "see you",
+    "es": "nos vemos",
+    "pt": "até logo",
+    "fr": "à plus, à bientôt",
+    "de": "bis dann",
+    "id": "sampai jumpa",
+    "th": "แล้วเจอกัน",
+    "zh": "回头见",
+    "ja": "またね",
+    "ko": "또 보자",
+    "hi": "फिर मिलेंगे",
+    "ar": "إلى اللقاء",
+    "ru": "увидимся",
+    "tr": "görüşürüz"
+   },
+   "ex": {
+    "fi": "Nähdään maanantaina!",
+    "en": "See you on Monday!"
+   },
+   "rank": 322,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ainoa",
+   "pos": "adj",
+   "ipa": "ˈɑinoɑ",
+   "gl": {
+    "vi": "duy nhất",
+    "en": "only, sole",
+    "es": "único",
+    "pt": "único",
+    "fr": "seul, unique",
+    "de": "einzig",
+    "id": "satu-satunya",
+    "th": "เพียงหนึ่งเดียว",
+    "zh": "唯一的",
+    "ja": "唯一の",
+    "ko": "유일한",
+    "hi": "एकमात्र",
+    "ar": "الوحيد",
+    "ru": "единственный",
+    "tr": "tek"
+   },
+   "ex": {
+    "fi": "Hän on perheen ainoa lapsi.",
+    "en": "She is the only child in the family."
+   },
+   "rank": 323,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "milloin",
+   "pos": "adv",
+   "ipa": "ˈmilːoin",
+   "gl": {
+    "vi": "khi nào",
+    "en": "when",
+    "es": "cuándo",
+    "pt": "quando",
+    "fr": "quand",
+    "de": "wann",
+    "id": "kapan",
+    "th": "เมื่อไร",
+    "zh": "什么时候",
+    "ja": "いつ",
+    "ko": "언제",
+    "hi": "कब",
+    "ar": "متى",
+    "ru": "когда",
+    "tr": "ne zaman"
+   },
+   "ex": {
+    "fi": "Milloin kurssi alkaa?",
+    "en": "When does the course start?"
+   },
+   "rank": 327,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}

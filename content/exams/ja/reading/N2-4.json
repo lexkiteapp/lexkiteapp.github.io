@@ -1,0 +1,723 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N2",
+ "batch": 4,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N2-4-n2-c1-1",
+   "ja-N2-4-n2-c2-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n2-c1",
+   "type": "long",
+   "text": "近ごろはまたそういう方法で、望遠鏡を使って空中の高いところの空気のむらを調べようとしている学者もいたようです。\n次には熱い茶わんの湯の表面を日光にすかして見ると、湯の面に虹の色のついた霧のようなものが一皮かぶさっており、それがちょうど亀裂のように縦横に破れて、そこだけが透明に見えます。この不思議な模様が何であるかということは、私の調べたところではまだあまりよくわかっていないらしい。しかしそれも前の温度のむらと何か関係のあることだけは確かでしょう。\n湯が冷えるときにできる熱い冷たいむらがどうなるかということは、ただ茶わんのときだけの問題ではなく、たとえば湖水や海の水が冬になって表面から冷えて行くときにはどんな流れが起こるかというようなことにも関係して来ます。そうなるといろいろの実用上の問題と縁がつながって来ます。\n地面の空気が日光のために暖められてできるときのむらは、飛行家にとっては非常に危険なものです。いわゆる突風なるものがそれです。たとえば森と畑地との境のようなところですと、畑のほうが森よりも日光のためによけいにあたためられるので、畑では空気が上り森ではくだっています。それで畑の上から飛んで来て森の上へかかると、飛行機は自然と下のほうへ押しおろされる傾きがあります。これがあまりにはげしくなると危険になるのです。これと同じような気流の循環が、もっと大仕掛けに陸地と海との間に行なわれております。それはいわゆる海陸風と呼ばれているもので、昼間は海から陸へ、夜は反対に陸から海へ吹きます。少し高いところでは反対の風が吹いています。\nこれと同じようなことが、山の頂きと谷との間にあって山谷風と名づけられています。これがもういっそう大仕掛けになって、たとえばアジア大陸と太平洋との間に起こるとそれがいわゆる季節風で、われわれが冬期に受ける北西の風と、夏期の南がかった風になるのです。\n茶わんの湯のお話は、すればまだいくらでもありますが、今度はこれくらいにしておきましょう。",
+   "notes": [
+    {
+     "w": "亀裂",
+     "r": "きれつ"
+    },
+    {
+     "w": "縁",
+     "r": "えん"
+    },
+    {
+     "w": "非常",
+     "r": "ひじょう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "茶わんの湯",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2363.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 15–20 của bản Aozora (6 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c1-1",
+     "section": "read",
+     "type": "long",
+     "q": "茶わんの湯の表面にできる不思議な模様について、筆者はどう述べていますか。",
+     "options": [
+      "すでに調べつくされていて、できる理由もはっきりしている",
+      "まだよくわからないが、温度のむらと関係はあるはずだ",
+      "温度のむらとはまったく関係がないことが確かである",
+      "望遠鏡を使って調べれば、すぐに理由がわかるはずだ"
+     ],
+     "answer": 1,
+     "evidence": "前の温度のむらと何か関係のあることだけは確かでしょう",
+     "why": {
+      "en": "(2) The text says: \"温度のむらと何か関係のあること\". This matches this option.",
+      "vi": "(2) Bài viết nói: 「温度のむらと何か関係のあること」. Vì vậy đây là đáp án đúng.",
+      "es": "(2) El texto dice: 「温度のむらと何か関係のあること」. Por eso esta opción es la correcta.",
+      "pt": "(2) O texto diz: 「温度のむらと何か関係のあること」. Por isso esta opção é a correta.",
+      "fr": "(2) Le texte dit : 「温度のむらと何か関係のあること」. C'est donc la bonne option.",
+      "de": "(2) Der Text sagt: 「温度のむらと何か関係のあること」. Deshalb ist diese Option richtig.",
+      "id": "(2) Teks menyatakan: 「温度のむらと何か関係のあること」. Karena itu pilihan ini benar.",
+      "th": "(2) ข้อความกล่าวว่า 「温度のむらと何か関係のあること」 ตัวเลือกนี้จึงถูกต้อง",
+      "zh": "(2) 文中写道：「温度のむらと何か関係のあること」。所以这个选项正确。",
+      "ja": "(2) 本文に「温度のむらと何か関係のあること」とあるので、この選択肢が正しい。",
+      "ko": "(2) 본문에 「温度のむらと何か関係のあること」라고 쓰여 있어 이 선택지가 맞다.",
+      "hi": "(2) पाठ में लिखा है: 「温度のむらと何か関係のあること」। इसलिए यह विकल्प सही है।",
+      "ar": "(2) يقول النص: 「温度のむらと何か関係のあること」. لذلك هذا الخيار صحيح.",
+      "ru": "(2) В тексте сказано: 「温度のむらと何か関係のあること」. Поэтому этот вариант верный.",
+      "tr": "(2) Metinde şöyle denir: 「温度のむらと何か関係のあること」. Bu yüzden bu seçenek doğrudur."
+     }
+    },
+    {
+     "id": "ja-N2-4-n2-c1-2",
+     "section": "read",
+     "type": "long",
+     "q": "飛行機が森の上へ来ると下へ押しおろされやすいのは、なぜですか。",
+     "options": [
+      "森の上では空気が下へ動いているから",
+      "畑の上では空気がくだって、森の上では上っているから",
+      "昼間は海から陸へ強い風が吹いているから",
+      "山の頂きと谷との間で風が向きを変えるから"
+     ],
+     "answer": 0,
+     "evidence": "畑では空気が上り森ではくだっています",
+     "why": {
+      "en": "(1) The text says: \"畑では空気が上り森ではくだっています\". This matches this option.",
+      "vi": "(1) Bài viết nói: 「畑では空気が上り森ではくだっています」. Vì vậy đây là đáp án đúng.",
+      "es": "(1) El texto dice: 「畑では空気が上り森ではくだっています」. Por eso esta opción es la correcta.",
+      "pt": "(1) O texto diz: 「畑では空気が上り森ではくだっています」. Por isso esta opção é a correta.",
+      "fr": "(1) Le texte dit : 「畑では空気が上り森ではくだっています」. C'est donc la bonne option.",
+      "de": "(1) Der Text sagt: 「畑では空気が上り森ではくだっています」. Deshalb ist diese Option richtig.",
+      "id": "(1) Teks menyatakan: 「畑では空気が上り森ではくだっています」. Karena itu pilihan ini benar.",
+      "th": "(1) ข้อความกล่าวว่า 「畑では空気が上り森ではくだっています」 ตัวเลือกนี้จึงถูกต้อง",
+      "zh": "(1) 文中写道：「畑では空気が上り森ではくだっています」。所以这个选项正确。",
+      "ja": "(1) 本文に「畑では空気が上り森ではくだっています」とあるので、この選択肢が正しい。",
+      "ko": "(1) 본문에 「畑では空気が上り森ではくだっています」라고 쓰여 있어 이 선택지가 맞다.",
+      "hi": "(1) पाठ में लिखा है: 「畑では空気が上り森ではくだっています」। इसलिए यह विकल्प सही है।",
+      "ar": "(1) يقول النص: 「畑では空気が上り森ではくだっています」. لذلك هذا الخيار صحيح.",
+      "ru": "(1) В тексте сказано: 「畑では空気が上り森ではくだっています」. Поэтому этот вариант верный.",
+      "tr": "(1) Metinde şöyle denir: 「畑では空気が上り森ではくだっています」. Bu yüzden bu seçenek doğrudur."
+     }
+    },
+    {
+     "id": "ja-N2-4-n2-c1-3",
+     "section": "read",
+     "type": "long",
+     "q": "本文の季節風について、正しい説明はどれですか。",
+     "options": [
+      "昼間は海から陸へ、夜は陸から海へ吹く小さな風である",
+      "山の頂きと谷との間で、昼と夜に向きを変えて吹く風である",
+      "畑と森の境で急に起こり、飛行機にとって危険な風である",
+      "大陸と海の間で起こり、冬と夏で向きがちがう風である"
+     ],
+     "answer": 3,
+     "evidence": "われわれが冬期に受ける北西の風と、夏期の南がかった風になるのです",
+     "why": {
+      "en": "(4) The text says: \"冬期に受ける北西の風と、夏期の南がかった風\". This matches this option.",
+      "vi": "(4) Bài viết nói: 「冬期に受ける北西の風と、夏期の南がかった風」. Vì vậy đây là đáp án đúng.",
+      "es": "(4) El texto dice: 「冬期に受ける北西の風と、夏期の南がかった風」. Por eso esta opción es la correcta.",
+      "pt": "(4) O texto diz: 「冬期に受ける北西の風と、夏期の南がかった風」. Por isso esta opção é a correta.",
+      "fr": "(4) Le texte dit : 「冬期に受ける北西の風と、夏期の南がかった風」. C'est donc la bonne option.",
+      "de": "(4) Der Text sagt: 「冬期に受ける北西の風と、夏期の南がかった風」. Deshalb ist diese Option richtig.",
+      "id": "(4) Teks menyatakan: 「冬期に受ける北西の風と、夏期の南がかった風」. Karena itu pilihan ini benar.",
+      "th": "(4) ข้อความกล่าวว่า 「冬期に受ける北西の風と、夏期の南がかった風」 ตัวเลือกนี้จึงถูกต้อง",
+      "zh": "(4) 文中写道：「冬期に受ける北西の風と、夏期の南がかった風」。所以这个选项正确。",
+      "ja": "(4) 本文に「冬期に受ける北西の風と、夏期の南がかった風」とあるので、この選択肢が正しい。",
+      "ko": "(4) 본문에 「冬期に受ける北西の風と、夏期の南がかった風」라고 쓰여 있어 이 선택지가 맞다.",
+      "hi": "(4) पाठ में लिखा है: 「冬期に受ける北西の風と、夏期の南がかった風」। इसलिए यह विकल्प सही है।",
+      "ar": "(4) يقول النص: 「冬期に受ける北西の風と、夏期の南がかった風」. لذلك هذا الخيار صحيح.",
+      "ru": "(4) В тексте сказано: 「冬期に受ける北西の風と、夏期の南がかった風」. Поэтому этот вариант верный.",
+      "tr": "(4) Metinde şöyle denir: 「冬期に受ける北西の風と、夏期の南がかった風」. Bu yüzden bu seçenek doğrudur."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c2",
+   "type": "medium",
+   "text": "なんで自分は、こう苦しまなければ、ならないのであろう。たった一人の兄は、自分を敵のように思っている。顔を合わせるごとに、こちらから口をきいても、浮かない返事をして、話の腰を折ってしまう。それも、自分と沙金とが、今のような事になってみれば、無理のない事に相違ない。が、自分は、あの女に会うたびに、始終兄にすまないと思っている。別して、会ったのちのさびしい心もちでは、よく兄がいとしくなって、人知れない涙もこぼしこぼしした。現に、一度なぞは、このまま、兄にも沙金にも別れて、東国へでも下ろうとさえ、思った事がある。そうしたら、兄も自分を憎まなくなるだろうし、自分も沙金を忘れられるだろう。そう思って、よそながら暇ごいをするつもりで、兄の所へ会いにゆくと、兄はいつも、そっけなく、自分をあしらった。そうして、沙金に会うと、――今度は自分が、せっかくの決心を忘れてしまう。が、そのたびに、自分はどのくらい、自分自身を責めた事であろう。",
+   "src": {
+    "kind": "aozora",
+    "work": "偸盗",
+    "author": "芥川龍之介",
+    "died": 1927,
+    "url": "https://www.aozora.gr.jp/cards/000879/card31.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 156–156 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "自分が兄にすまないと思っているのは、なぜか。",
+     "options": [
+      "兄の大事な仕事を自分がうばってしまったから",
+      "兄に何も言わずに先に東国へ行こうと決めたから",
+      "兄と同じ女の人と親しくなってしまったから",
+      "兄の前でいつも何も話そうとしないでいるから"
+     ],
+     "answer": 2,
+     "evidence": "自分と沙金とが、今のような事になってみれば、無理のない事に相違ない",
+     "why": {
+      "en": "(3) The text says that since he and Sagin became close, his brother's cold attitude is only natural: 「無理のない事」. He feels sorry because he got involved with the woman his brother is involved with.",
+      "vi": "(3) Bài viết nói rằng vì mình và Sagin đã thân thiết như vậy nên thái độ lạnh nhạt của anh là 「無理のない事」. Anh thấy có lỗi vì đã thân với cùng người phụ nữ mà anh trai quan tâm.",
+      "es": "(3) El texto dice que, tras lo ocurrido entre él y Sagin, la frialdad del hermano es 「無理のない事」. Se siente culpable por haberse acercado a la misma mujer que su hermano.",
+      "pt": "(3) O texto diz que, depois do que houve entre ele e Sagin, a frieza do irmão é 「無理のない事」. Ele se sente culpado por ter se aproximado da mesma mulher do irmão.",
+      "fr": "(3) Le texte dit qu'après ce qui s'est passé entre lui et Sagin, la froideur du frère est 「無理のない事」. Il se sent coupable d'être proche de la même femme que son frère.",
+      "de": "(3) Der Text sagt, nach dem, was zwischen ihm und Sagin geschah, sei die Kälte des Bruders 「無理のない事」. Er fühlt sich schuldig, weil er der gleichen Frau nahekam wie sein Bruder.",
+      "id": "(3) Teks menyebut bahwa setelah hubungannya dengan Sagin, sikap dingin kakaknya adalah 「無理のない事」. Ia merasa bersalah karena dekat dengan wanita yang sama dengan kakaknya.",
+      "th": "(3) ในเนื้อเรื่องบอกว่าเมื่อเขากับซากินเป็นเช่นนี้ ท่าทีเย็นชาของพี่ชายก็ 「無理のない事」 เขารู้สึกผิดเพราะไปสนิทกับหญิงคนเดียวกับพี่ชาย",
+      "zh": "(3) 文中说,既然他和沙金变成了那样,哥哥的冷淡就是 「無理のない事」。他因为和哥哥所爱的同一个女人亲近而感到抱歉。",
+      "ja": "(3) 本文に「自分と沙金とが、今のような事になってみれば、無理のない事」とある。兄と同じ女の人と親しくなったので、兄にすまないと思っている。",
+      "ko": "(3) 본문에 그와 사킨이 그렇게 된 이상 형의 냉담함도 「無理のない事」라고 나온다. 형과 같은 여자와 가까워졌기 때문에 미안해한다.",
+      "hi": "(3) पाठ कहता है कि उसके और सागिन के बीच जो हुआ, उसके बाद भाई का रूखापन 「無理のない事」 है। वह उसी स्त्री के करीब आ गया जिससे भाई जुड़ा था, इसलिए शर्मिंदा है।",
+      "ar": "(3) يقول النص إنه بعد ما حدث بينه وبين ساكين فإن برود أخيه 「無理のない事」. يشعر بالذنب لأنه اقترب من المرأة نفسها التي يرتبط بها أخوه.",
+      "ru": "(3) В тексте сказано, что после случившегося между ним и Сакин холодность брата 「無理のない事」. Ему стыдно, что он сблизился с той же женщиной, что и брат.",
+      "tr": "(3) Metin, onunla Sagin arasında olanlardan sonra ağabeyinin soğukluğunun 「無理のない事」 olduğunu söyler. Ağabeyiyle aynı kadına yakınlaştığı için kendini suçlu hisseder."
+     }
+    },
+    {
+     "id": "ja-N2-4-n2-c2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "自分が東国へ行こうと思ったことがあるのは、なぜか。",
+     "options": [
+      "兄に新しい仕事を紹介してもらいたかったから",
+      "兄との関係を直し、沙金を忘れたかったから",
+      "東国にむかしからの友人が待っているから",
+      "都での暮らしが苦しくてお金がなくなったから"
+     ],
+     "answer": 1,
+     "evidence": "兄も自分を憎まなくなるだろうし、自分も沙金を忘れられるだろう",
+     "why": {
+      "en": "(2) He thought that if he left, his brother would stop hating him and he could forget Sagin: 「自分も沙金を忘れられるだろう」. So he wanted to mend things with his brother and forget her.",
+      "vi": "(2) Anh nghĩ nếu rời đi thì anh trai sẽ thôi ghét mình và mình có thể quên Sagin: 「自分も沙金を忘れられるだろう」. Vì vậy anh muốn hàn gắn với anh trai và quên cô ấy.",
+      "es": "(2) Pensó que si se iba, su hermano dejaría de odiarlo y él podría olvidar a Sagin: 「自分も沙金を忘れられるだろう」. Quería arreglar la relación y olvidarla.",
+      "pt": "(2) Ele pensou que, se partisse, o irmão deixaria de odiá-lo e ele poderia esquecer Sagin: 「自分も沙金を忘れられるだろう」. Queria melhorar a relação e esquecê-la.",
+      "fr": "(2) Il pensait qu'en partant, son frère cesserait de le haïr et qu'il oublierait Sagin : 「自分も沙金を忘れられるだろう」. Il voulait réparer la relation et l'oublier.",
+      "de": "(2) Er dachte, wenn er ginge, würde sein Bruder ihn nicht mehr hassen und er könnte Sagin vergessen: 「自分も沙金を忘れられるだろう」. Er wollte die Beziehung bessern und sie vergessen.",
+      "id": "(2) Ia berpikir jika pergi, kakaknya tak akan membencinya lagi dan ia bisa melupakan Sagin: 「自分も沙金を忘れられるだろう」. Ia ingin memperbaiki hubungan dan melupakannya.",
+      "th": "(2) เขาคิดว่าถ้าจากไป พี่ชายจะเลิกเกลียดและเขาจะลืมซากินได้: 「自分も沙金を忘れられるだろう」 จึงอยากแก้ความสัมพันธ์กับพี่ชายและลืมเธอ",
+      "zh": "(2) 他想,如果离开,哥哥就不会再恨他,他自己也能忘掉沙金:「自分も沙金を忘れられるだろう」。所以他想修复与哥哥的关系并忘记她。",
+      "ja": "(2) 「兄も自分を憎まなくなるだろうし、自分も沙金を忘れられるだろう」と考えたからである。兄との関係を直し、沙金を忘れたかった。",
+      "ko": "(2) 떠나면 형도 자신을 미워하지 않게 되고 자신도 사킨을 잊을 수 있을 거라고 생각했다: 「自分も沙金を忘れられるだろう」. 형과의 관계를 고치고 잊고 싶었다.",
+      "hi": "(2) उसने सोचा कि चला जाए तो भाई नफ़रत करना छोड़ देगा और वह सागिन को भूल सकेगा: 「自分も沙金を忘れられるだろう」। वह रिश्ता सुधारना और उसे भूलना चाहता था।",
+      "ar": "(2) ظن أنه إن رحل فلن يكرهه أخوه وسيتمكن من نسيان ساكين: 「自分も沙金を忘れられるだろう」. أراد إصلاح العلاقة ونسيانها.",
+      "ru": "(2) Он думал, что если уедет, брат перестанет его ненавидеть, а он забудет Сакин: 「自分も沙金を忘れられるだろう」. Он хотел наладить отношения и забыть её.",
+      "tr": "(2) Gitse ağabeyinin ondan nefret etmeyi bırakacağını ve kendisinin Sagin'i unutabileceğini düşündü: 「自分も沙金を忘れられるだろう」. İlişkiyi düzeltip onu unutmak istedi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c3",
+   "type": "medium",
+   "text": "丸善の二階の北側の壁には窓がなくて、そこには文学や芸術に関する書籍が高い所から足もとまでぎっしり詰まっている。文学書では、どちらかと言えば近代の人気作家のものが多くてそれらが最も目につきやすい所に並んでいる。中学時代にわれわれが多く耳にしたような著名な作家の名前はここではあまり目に立たない。ちょうど西洋の画廊で古い絵ばかり見て、日本へ帰って始めてキュービストやフュチュリストを見せられたような心持ちがする事がある。実際今の日本の文学者の前でホーマーとかミルトンとかいう名前を持ち出すのはだれでも気がひける事だろうと思う。文学に限らず科学の方面でも今どきベーコンやニュートンの書いたものを読むのは気がさすような周囲の状態である。古いものを新しい目で見るのや、新しいものを古い目で見るような暇つぶしの仕事は、忙しい今の時代には、暇人の道楽でなければ、能率の少ない事業として捨てられなければならないと見える。",
+   "notes": [
+    {
+     "w": "北側",
+     "r": "きたがわ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "丸善と三越",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2437.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 17–17 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c3-1",
+     "section": "read",
+     "type": "medium",
+     "q": "この店の二階の、窓のない壁には何が並んでいるか。",
+     "options": [
+      "文学や芸術についての本",
+      "外国から届いたばかりの新しい雑誌が毎月ならぶ",
+      "科学や機械の仕組みを教える専門の書物",
+      "子どもが楽しめる絵本やおもちゃがたくさん"
+     ],
+     "answer": 0,
+     "evidence": "文学や芸術に関する書籍が高い所から足もとまでぎっしり詰まっている",
+     "why": {
+      "en": "(1) The passage says the windowless wall holds books on literature and art: 「文学や芸術に関する書籍」.",
+      "vi": "(1) Bài viết nói bức tường không có cửa sổ chất đầy sách về văn học và nghệ thuật: 「文学や芸術に関する書籍」.",
+      "es": "(1) El texto dice que la pared sin ventanas está llena de libros de literatura y arte: 「文学や芸術に関する書籍」.",
+      "pt": "(1) O texto diz que a parede sem janelas está cheia de livros de literatura e arte: 「文学や芸術に関する書籍」.",
+      "fr": "(1) Le texte dit que le mur sans fenêtre est rempli de livres de littérature et d'art : 「文学や芸術に関する書籍」.",
+      "de": "(1) Im Text steht, dass die fensterlose Wand voller Bücher über Literatur und Kunst ist: 「文学や芸術に関する書籍」.",
+      "id": "(1) Teks menyebut dinding tanpa jendela penuh buku sastra dan seni: 「文学や芸術に関する書籍」.",
+      "th": "(1) บทความบอกว่าผนังที่ไม่มีหน้าต่างเต็มไปด้วยหนังสือวรรณกรรมและศิลปะ: 「文学や芸術に関する書籍」",
+      "zh": "(1) 文中说没有窗户的墙上塞满了文学和艺术方面的书:「文学や芸術に関する書籍」。",
+      "ja": "(1) 窓のない壁には「文学や芸術に関する書籍」がぎっしり詰まっていると書かれている。",
+      "ko": "(1) 창이 없는 벽에는 문학과 예술 관련 책이 가득하다고 했다: 「文学や芸術に関する書籍」.",
+      "hi": "(1) लेख के अनुसार खिड़की रहित दीवार पर साहित्य और कला की किताबें भरी हैं: 「文学や芸術に関する書籍」.",
+      "ar": "(1) يذكر النص أن الجدار بلا نوافذ مليء بكتب الأدب والفن: 「文学や芸術に関する書籍」.",
+      "ru": "(1) В тексте сказано, что стена без окон забита книгами по литературе и искусству: 「文学や芸術に関する書籍」.",
+      "tr": "(1) Metin, penceresiz duvarın edebiyat ve sanat kitaplarıyla dolu olduğunu söyler: 「文学や芸術に関する書籍」."
+     }
+    },
+    {
+     "id": "ja-N2-4-n2-c3-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、忙しい今の時代の仕事についてどう考えているか。",
+     "options": [
+      "古い名作を読み返す人が増えて、昔の作家が見直されている。",
+      "日本の文学者は外国の作家の名前をよく持ち出して話している。",
+      "忙しい時代なので、新しい作品ほど早く忘れられてしまう。",
+      "古いものを見直す仕事は、今は価値が少ないと見られる。"
+     ],
+     "answer": 3,
+     "evidence": "忙しい今の時代には、暇人の道楽でなければ、能率の少ない事業として捨てられなければならないと見える",
+     "why": {
+      "en": "(4) The author says that in a busy age, work of re-viewing old things is dropped as low in efficiency: 「能率の少ない事業として捨てられなければならない」.",
+      "vi": "(4) Tác giả cho rằng thời bận rộn này, việc xem lại cái cũ bị coi là kém hiệu quả và bị bỏ: 「能率の少ない事業として捨てられなければならない」.",
+      "es": "(4) El autor dice que en una época ajetreada el trabajo de revisar lo antiguo se descarta por poco eficiente: 「能率の少ない事業として捨てられなければならない」.",
+      "pt": "(4) O autor diz que numa época agitada o trabalho de rever o antigo é descartado por ser pouco eficiente: 「能率の少ない事業として捨てられなければならない」.",
+      "fr": "(4) L'auteur dit qu'à une époque pressée, revisiter l'ancien est écarté comme peu efficace : 「能率の少ない事業として捨てられなければならない」.",
+      "de": "(4) Der Autor meint, in der hektischen Zeit werde das Neubetrachten des Alten als wenig effizient verworfen: 「能率の少ない事業として捨てられなければならない」.",
+      "id": "(4) Penulis berkata di zaman sibuk ini, pekerjaan menilik ulang hal lama dibuang karena kurang efisien: 「能率の少ない事業として捨てられなければならない」.",
+      "th": "(4) ผู้เขียนว่ายุคที่ยุ่งนี้ งานทบทวนของเก่าถูกทิ้งเพราะไม่คุ้มประสิทธิภาพ: 「能率の少ない事業として捨てられなければならない」",
+      "zh": "(4) 作者认为在忙碌的时代,重新审视旧事物的工作因效率低而被舍弃:「能率の少ない事業として捨てられなければならない」。",
+      "ja": "(4) 筆者は、忙しい時代には古いものを見直す仕事は「能率の少ない事業」として捨てられると述べている。",
+      "ko": "(4) 필자는 바쁜 시대에 옛것을 다시 보는 일은 효율이 낮아 버려진다고 말한다: 「能率の少ない事業として捨てられなければならない」.",
+      "hi": "(4) लेखक कहता है कि व्यस्त युग में पुरानी चीज़ों को फिर देखने का काम कम कुशल मानकर छोड़ दिया जाता है: 「能率の少ない事業として捨てられなければならない」.",
+      "ar": "(4) يرى الكاتب أن إعادة النظر في القديم في عصر مزدحم يُترك لقلة كفاءته: 「能率の少ない事業として捨てられなければならない」.",
+      "ru": "(4) Автор считает, что в занятое время пересмотр старого отбрасывают как малоэффективный: 「能率の少ない事業として捨てられなければならない」.",
+      "tr": "(4) Yazar, yoğun çağda eskiyi yeniden ele almanın verimsiz sayılıp bırakıldığını söyler: 「能率の少ない事業として捨てられなければならない」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c4",
+   "type": "medium",
+   "text": "今になって考えてみると、このジー、ジーという音の繰り返しは、当時の幼い頭の中に、まだ夢にも知らなかった、遠い遠い所にある、一つの別な珍しい世界からのかすかなおとずれのように響いたのかもしれない。それはとにかく、当時に感じた漠然たる不思議の感じは、年を経て外国語に対する知識の増すとともに、次第に増しはしても、決して減りはしなかった。ただそれが次第に具体的な疑問の形をとって意識されて来たのである。しかし四十余年前に漠然と感ぜられた疑問は今日に至っても依然たる不可解の疑問である。そして少しばかり言語に関する学者の所説などを読んでみても、なかなか簡単にこの疑問の答解は得られそうもないように思われた。\n英語やドイツ語とだんだんに教わるうちに、しばしば日本語とよく似た音をもった同義の語に出会う事がある。これは偶然であろうとは思っても、そのことごとくが偶然の暗合であるという事を証明する事もかなりにむつかしそうに思われた。",
+   "notes": [
+    {
+     "w": "繰り返し",
+     "r": "くりかえし"
+    },
+    {
+     "w": "簡単",
+     "r": "かんたん"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "比較言語学における統計的研究法の可能性について",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2345.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 2–3 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c4-1",
+     "section": "read",
+     "type": "medium",
+     "q": "年がたつにつれて、筆者が子どものころに感じた不思議な感じはどうなったか。",
+     "options": [
+      "年を取るにつれて、不思議な感じはだんだん小さくなった。",
+      "学者の本を読んで、疑問の答えがすぐにわかった。",
+      "不思議な感じは減らず、はっきりした疑問になってきた。",
+      "外国語の勉強をやめて、疑問もすっかり忘れてしまった。"
+     ],
+     "answer": 2,
+     "evidence": "ただそれが次第に具体的な疑問の形をとって意識されて来たのである",
+     "why": {
+      "en": "(3) The passage says the vague sense of wonder never faded and became a concrete question: 「具体的な疑問の形をとって」.",
+      "vi": "(3) Bài viết nói cảm giác kỳ lạ không hề giảm mà trở thành câu hỏi cụ thể: 「具体的な疑問の形をとって」.",
+      "es": "(3) El texto dice que la extrañeza no disminuyó y se volvió una pregunta concreta: 「具体的な疑問の形をとって」.",
+      "pt": "(3) O texto diz que a estranheza não diminuiu e virou uma pergunta concreta: 「具体的な疑問の形をとって」.",
+      "fr": "(3) Le texte dit que l'étonnement n'a pas diminué et est devenu une question concrète : 「具体的な疑問の形をとって」.",
+      "de": "(3) Der Text sagt, das Staunen ließ nicht nach und wurde zu einer konkreten Frage: 「具体的な疑問の形をとって」.",
+      "id": "(3) Teks menyatakan rasa heran tidak berkurang dan menjadi pertanyaan konkret: 「具体的な疑問の形をとって」.",
+      "th": "(3) บทความบอกว่าความแปลกใจไม่ลดลงและกลายเป็นคำถามที่เป็นรูปธรรม: 「具体的な疑問の形をとって」",
+      "zh": "(3) 文中说那种不可思议的感觉没有减少，而是变成了具体的疑问：「具体的な疑問の形をとって」。",
+      "ja": "(3) 不思議な感じは減らず、「具体的な疑問の形をとって」意識されるようになったと書かれている。",
+      "ko": "(3) 글에서 신기한 느낌은 줄지 않고 구체적인 의문이 되었다고 한다: 「具体的な疑問の形をとって」.",
+      "hi": "(3) लेख कहता है कि अचरज कम नहीं हुआ और ठोस प्रश्न बन गया: 「具体的な疑問の形をとって」।",
+      "ar": "(3) يقول النص إن الدهشة لم تقل بل صارت سؤالا محددا: 「具体的な疑問の形をとって」.",
+      "ru": "(3) В тексте сказано, что удивление не уменьшилось и стало конкретным вопросом: 「具体的な疑問の形をとって」.",
+      "tr": "(3) Metin, şaşkınlığın azalmadığını ve somut bir soruya dönüştüğünü söyler: 「具体的な疑問の形をとって」."
+     }
+    },
+    {
+     "id": "ja-N2-4-n2-c4-2",
+     "section": "read",
+     "type": "medium",
+     "q": "日本語とよく似た音の同じ意味の語について、筆者はどう考えているか。",
+     "options": [
+      "似た音の語は、すべて偶然ではないと証明されている。",
+      "すべてが偶然だと証明するのはむずかしそうだ。",
+      "英語やドイツ語には、日本語に似た音の語は一つもない。",
+      "似た音の語に出会っても、ほとんど気にならない。"
+     ],
+     "answer": 1,
+     "evidence": "そのことごとくが偶然の暗合であるという事を証明する事もかなりにむつかしそうに思われた",
+     "why": {
+      "en": "(2) The author finds it hard to prove that all the similar words are mere coincidence: 「偶然の暗合」.",
+      "vi": "(2) Tác giả thấy khó chứng minh rằng tất cả các từ giống nhau chỉ là ngẫu nhiên: 「偶然の暗合」.",
+      "es": "(2) Al autor le resulta difícil probar que todas las palabras parecidas sean casualidad: 「偶然の暗合」.",
+      "pt": "(2) O autor acha difícil provar que todas as palavras parecidas sejam coincidência: 「偶然の暗合」.",
+      "fr": "(2) L'auteur trouve difficile de prouver que tous les mots proches sont des coïncidences : 「偶然の暗合」.",
+      "de": "(2) Dem Autor fällt es schwer zu beweisen, dass alle ähnlichen Wörter Zufall sind: 「偶然の暗合」.",
+      "id": "(2) Penulis merasa sulit membuktikan bahwa semua kata mirip hanyalah kebetulan: 「偶然の暗合」.",
+      "th": "(2) ผู้เขียนเห็นว่าพิสูจน์ได้ยากว่าคำที่คล้ายกันทั้งหมดเป็นเรื่องบังเอิญ: 「偶然の暗合」",
+      "zh": "(2) 作者认为很难证明所有相似的词都只是偶然：「偶然の暗合」。",
+      "ja": "(2) すべてが偶然だと証明するのはむずかしいと筆者は考えている。「偶然の暗合」とある。",
+      "ko": "(2) 저자는 비슷한 말이 모두 우연이라고 증명하기 어렵다고 본다: 「偶然の暗合」.",
+      "hi": "(2) लेखक को सिद्ध करना कठिन लगता है कि सभी मिलते-जुलते शब्द संयोग हैं: 「偶然の暗合」।",
+      "ar": "(2) يرى الكاتب أن إثبات أن كل الكلمات المتشابهة مجرد صدفة أمر صعب: 「偶然の暗合」.",
+      "ru": "(2) Автору трудно доказать, что все похожие слова случайны: 「偶然の暗合」.",
+      "tr": "(2) Yazar, benzer kelimelerin hepsinin tesadüf olduğunu kanıtlamayı zor bulur: 「偶然の暗合」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c5",
+   "type": "medium",
+   "text": "この考えを実証すべき例証をここに列挙することは略しても、こういう考えがそれ自身なんら新しいものでないことは読者に明らかなことである以上、現在の考察を進める上にたいした支障はないであろう。自分のここで言おうとすることは、そういう考えを承認した上での帰結に関することである。\nすなわち、文学が芸術であるためには、それは人間に有用な真実その物の記録でなければならない。また逆にすべての真実なる記録はすべて芸術であるというのである。どんな空想的な夢物語でも多感な抒情詩でも、それが真の記録であるゆえに有益であり同時に美しいというのである。ここまではおそらく多くの読者も少なくも多少の条件付きでは首肯されるであろうと思われる。しかし、さらに一歩を進めて、科学上の傑出した著述はすべて芸術であると言おうとすれば、これにはおそらく容易に同感を表しかねる人が多いであろうと思われる。こういう見方はしかし、実はそれほど無稽なものでないということは、すでに自分のみならず、他の人もしばしば論じたことである。",
+   "notes": [
+    {
+     "w": "抒情詩",
+     "r": "じょじょうし"
+    },
+    {
+     "w": "有益",
+     "r": "ゆうえき"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "科学と文学",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2358.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 56–57 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c5-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者によると、文学が芸術であるために必要なことは何か。",
+     "options": [
+      "人間に役立つ真実の記録であること",
+      "美しい言葉で自分の感情をていねいに表現していること",
+      "空想的で楽しい物語をできるだけ多く書いていること",
+      "読者がまだ知らない新しい考えを伝えてくれること"
+     ],
+     "answer": 0,
+     "evidence": "文学が芸術であるためには、それは人間に有用な真実その物の記録でなければならない",
+     "why": {
+      "en": "(1) It must be a record of truth useful to people: \"人間に有用な真実その物の記録\".",
+      "vi": "(1) Phải là bản ghi chép sự thật hữu ích cho con người: 「人間に有用な真実その物の記録」.",
+      "es": "(1) Debe ser un registro de la verdad útil para las personas: «人間に有用な真実その物の記録».",
+      "pt": "(1) Deve ser um registro da verdade útil às pessoas: «人間に有用な真実その物の記録».",
+      "fr": "(1) Elle doit être un enregistrement de la vérité utile aux humains : « 人間に有用な真実その物の記録 ».",
+      "de": "(1) Sie muss eine für Menschen nützliche Aufzeichnung der Wahrheit sein: „人間に有用な真実その物の記録“.",
+      "id": "(1) Harus berupa catatan kebenaran yang berguna bagi manusia: 「人間に有用な真実その物の記録」.",
+      "th": "(1) ต้องเป็นบันทึกความจริงที่มีประโยชน์ต่อมนุษย์: 「人間に有用な真実その物の記録」",
+      "zh": "(1) 必须是对人类有用的真实记录：「人間に有用な真実その物の記録」。",
+      "ja": "(1) 「人間に有用な真実その物の記録」でなければならないと述べているので、これが正しい。",
+      "ko": "(1) 인간에게 유용한 진실의 기록이어야 한다: 「人間に有用な真実その物の記録」.",
+      "hi": "(1) यह मनुष्य के लिए उपयोगी सत्य का अभिलेख होना चाहिए: 「人間に有用な真実その物の記録」।",
+      "ar": "(1) يجب أن يكون سجلاً للحقيقة النافعة للإنسان: 「人間に有用な真実その物の記録」.",
+      "ru": "(1) Это должна быть запись полезной людям правды: 「人間に有用な真実その物の記録」.",
+      "tr": "(1) İnsanlara yararlı gerçeğin kaydı olmalı: 「人間に有用な真実その物の記録」."
+     }
+    },
+    {
+     "id": "ja-N2-4-n2-c5-2",
+     "section": "read",
+     "type": "medium",
+     "q": "科学上のすぐれた著述は芸術だという見方について、筆者はどう考えているか。",
+     "options": [
+      "多くの人がすぐに賛成するので、これ以上説明する必要はない",
+      "まったく根拠がなく、まじめに考える価値もない見方である",
+      "自分だけが考えついた、だれも言ったことのない新しい説である",
+      "すぐには賛成されにくいが、でたらめなものではない"
+     ],
+     "answer": 3,
+     "evidence": "実はそれほど無稽なものでないということは、すでに自分のみならず、他の人もしばしば論じたことである",
+     "why": {
+      "en": "(4) The author says it is not so groundless and others have often argued it: \"それほど無稽なものでない\".",
+      "vi": "(4) Tác giả nói quan điểm này không vô căn cứ đến thế, người khác cũng từng bàn: 「それほど無稽なものでない」.",
+      "es": "(4) El autor dice que no carece tanto de fundamento y que otros lo han defendido: «それほど無稽なものでない».",
+      "pt": "(4) O autor diz que não é tão infundado e que outros já o defenderam: «それほど無稽なものでない».",
+      "fr": "(4) L'auteur dit que ce n'est pas si absurde et que d'autres l'ont soutenu : « それほど無稽なものでない ».",
+      "de": "(4) Der Autor sagt, die Ansicht sei nicht so unbegründet, und andere hätten sie vertreten: „それほど無稽なものでない“.",
+      "id": "(4) Penulis menyatakan pandangan ini tidak terlalu tanpa dasar dan orang lain juga membahasnya: 「それほど無稽なものでない」.",
+      "th": "(4) ผู้เขียนบอกว่ามุมมองนี้ไม่ไร้เหตุผลถึงขนาดนั้น และคนอื่นก็เคยพูดถึง: 「それほど無稽なものでない」",
+      "zh": "(4) 作者说这种看法并非那么荒谬，别人也常论及：「それほど無稽なものでない」。",
+      "ja": "(4) 「それほど無稽なものでない」と述べ、他の人も論じたとあるので、これが正しい。",
+      "ko": "(4) 필자는 이 견해가 그다지 터무니없지 않고 다른 사람도 논했다고 한다: 「それほど無稽なものでない」.",
+      "hi": "(4) लेखक कहता है कि यह दृष्टिकोण इतना निराधार नहीं है: 「それほど無稽なものでない」।",
+      "ar": "(4) يقول الكاتب إن هذه الرؤية ليست بلا أساس إلى هذا الحد: 「それほど無稽なものでない」.",
+      "ru": "(4) Автор говорит, что взгляд не так уж безоснователен: 「それほど無稽なものでない」.",
+      "tr": "(4) Yazar, görüşün o kadar temelsiz olmadığını söyler: 「それほど無稽なものでない」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c6",
+   "type": "short",
+   "text": "しかし、時代思想がどう変わってもバイオリンの音の出し方には変わりがないのは不思議である。いわゆる思想は流動しても科学的の事実は動かないからであろう。馬の手綱のとり方の要領の変わらないのは、千年や二千年ぐらいたっても馬はやはり同じ馬だからであろう。一人の哲学者が一言二言いったというだけで人間全体が別種の存在に変わって人間界の方則があべこべになるということは想像ができない。",
+   "src": {
+    "kind": "aozora",
+    "work": "「手首」の問題",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2466.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 23–23 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c6-1",
+     "section": "read",
+     "type": "short",
+     "q": "作者が不思議だと言っているのは、どんなことか。",
+     "options": [
+      "時代が変わるにつれて、バイオリンの音の出し方も大きく変わっていくこと",
+      "えらい人が一言いっただけで、人間のあり方がすっかり変わってしまうこと",
+      "考え方は変わっても、バイオリンの音の出し方は変わらないこと",
+      "馬が千年のあいだに、まったく別の動物に変わってしまったこと"
+     ],
+     "answer": 2,
+     "evidence": "時代思想がどう変わってもバイオリンの音の出し方には変わりがないのは不思議である",
+     "why": {
+      "en": "(3) The author finds it strange that 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」 - thoughts change, but how a violin sounds does not.",
+      "vi": "(3) Tác giả thấy lạ vì 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」: tư tưởng đổi nhưng cách tạo âm của violin không đổi.",
+      "es": "(3) Al autor le extraña que 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」: las ideas cambian, pero la forma de sacar sonido al violín no.",
+      "pt": "(3) O autor acha estranho que 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」: as ideias mudam, mas o modo de tirar som do violino não.",
+      "fr": "(3) L'auteur trouve étrange que 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」 : les idées changent, mais la façon de jouer du violon non.",
+      "de": "(3) Den Autor wundert, dass 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」: Ideen wandeln sich, die Tonerzeugung der Geige aber nicht.",
+      "id": "(3) Penulis heran bahwa 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」: pemikiran berubah, tetapi cara menghasilkan bunyi biola tidak.",
+      "th": "(3) ผู้เขียนรู้สึกแปลกที่ 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」 คือความคิดเปลี่ยนไป แต่วิธีสีไวโอลินไม่เปลี่ยน",
+      "zh": "(3) 作者觉得不可思议的是「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」：思想会变，但小提琴的发声方法不变。",
+      "ja": "(3) 筆者は「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」ことを不思議だと述べている。考え方が変わっても奏法は同じだという点である。",
+      "ko": "(3) 필자는 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」는 점이 신기하다고 한다. 사상은 변해도 바이올린 소리 내는 법은 그대로이다.",
+      "hi": "(3) लेखक को अजीब लगता है कि 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」: विचार बदलते हैं, पर वायलिन बजाने का तरीका नहीं बदलता।",
+      "ar": "(3) يستغرب الكاتب أن 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」: الأفكار تتغير لكن طريقة إخراج صوت الكمان لا تتغير.",
+      "ru": "(3) Автору кажется странным, что 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」: идеи меняются, а способ извлекать звук из скрипки нет.",
+      "tr": "(3) Yazar şunu tuhaf bulur: 「時代思想がどう変わってもバイオリンの音の出し方には変わりがない」; düşünceler değişir ama kemanın ses çıkarma yöntemi değişmez."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c7",
+   "type": "short",
+   "text": "私がまだ小学校に行っていた時分に、喜いちゃんという仲の好い友達があった。喜いちゃんは当時中町の叔父さんの宅にいたので、そう道程の近くない私の所からは、毎日会いに行く事が出来悪かった。私はおもに自分の方から出かけないで、喜いちゃんの来るのを宅で待っていた。喜いちゃんはいくら私が行かないでも、きっと向うから来るにきまっていた。そうしてその来る所は、私の家の長屋を借りて、紙や筆を売る松さんの許であった。",
+   "src": {
+    "kind": "aozora",
+    "work": "硝子戸の中",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card760.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 396–396 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c7-1",
+     "section": "read",
+     "type": "short",
+     "q": "私があまり自分から喜いちゃんの所へ行かなかったのは、なぜか。",
+     "options": [
+      "喜いちゃんが私の家に来るのをいやがっていたから",
+      "喜いちゃんの家が近くなくて、行きにくかったから",
+      "松さんに毎日紙や筆を買いに行かなければならなかったから",
+      "小学校の勉強がいそがしくて、時間がなかったから"
+     ],
+     "answer": 1,
+     "evidence": "そう道程の近くない私の所からは、毎日会いに行く事が出来悪かった",
+     "why": {
+      "en": "(2) The text says 毎日会いに行く事が出来悪かった: his place was not close, so it was hard for the narrator to go every day.",
+      "vi": "(2) Văn bản viết 毎日会いに行く事が出来悪かった: nhà cậu ấy không gần, nên người kể khó đi thăm mỗi ngày.",
+      "es": "(2) El texto dice 毎日会いに行く事が出来悪かった: su casa no estaba cerca, así que al narrador le costaba ir cada día.",
+      "pt": "(2) O texto diz 毎日会いに行く事が出来悪かった: a casa dele não era perto, então era difícil o narrador ir todo dia.",
+      "fr": "(2) Le texte dit 毎日会いに行く事が出来悪かった : sa maison n'était pas proche, il était donc difficile d'y aller chaque jour.",
+      "de": "(2) Im Text steht 毎日会いに行く事が出来悪かった: Sein Haus war nicht nah, daher fiel es dem Erzähler schwer, täglich hinzugehen.",
+      "id": "(2) Teks menyebut 毎日会いに行く事が出来悪かった: rumahnya tidak dekat, jadi sulit bagi narator pergi setiap hari.",
+      "th": "(2) ในเรื่องเขียนว่า 毎日会いに行く事が出来悪かった คือบ้านของเขาไม่ใกล้ ผู้เล่าจึงไปหาทุกวันได้ยาก",
+      "zh": "(2) 文中写道 毎日会いに行く事が出来悪かった：他家离得不近，所以叙述者很难每天去看他。",
+      "ja": "(2) 本文に「毎日会いに行く事が出来悪かった」とあり、喜いちゃんの家が近くないため、行きにくかったとわかる。",
+      "ko": "(2) 본문에 毎日会いに行く事が出来悪かった 라고 있어, 그의 집이 가깝지 않아 매일 찾아가기 어려웠음을 알 수 있다.",
+      "hi": "(2) पाठ में 毎日会いに行く事が出来悪かった लिखा है: उसका घर पास नहीं था, इसलिए कथावाचक के लिए रोज़ जाना मुश्किल था।",
+      "ar": "(2) يقول النص 毎日会いに行く事が出来悪かった: بيته ليس قريبًا، فكان صعبًا على الراوي الذهاب كل يوم.",
+      "ru": "(2) В тексте сказано 毎日会いに行く事が出来悪かった: его дом был не близко, поэтому рассказчику было трудно ходить каждый день.",
+      "tr": "(2) Metinde 毎日会いに行く事が出来悪かった yazıyor: evi yakın değildi, bu yüzden anlatıcının her gün gitmesi zordu."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c8",
+   "type": "short",
+   "text": "ロオトの絵がある。どこがいいのかよくは分らない。この人のに似通った日本人の絵も沢山あるようだが、でも、この人のにはどこかに、こせこせしない、のびやかなところがあるような気がする。少し思い切って遠く離れて見ると一層そんな気がする。\nアスランでもビッシェルでも、出来不出来は別として、やはりその人の絵になっていると思う。そして妙に焦ったようなところの見えないだけは気持がいい。",
+   "src": {
+    "kind": "aozora",
+    "work": "二科会展覧会雑感",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card43284.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 11–12 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c8-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者はロオトの絵についてどう感じているか。",
+     "options": [
+      "せかせかしないのびやかさがあると感じている。",
+      "日本人の絵とそっくりで、よいところはないと感じている。",
+      "遠くから見ると、いそいで描いたように見えると感じている。",
+      "出来がよく、どこがいいのかはっきり分かると感じている。"
+     ],
+     "answer": 0,
+     "evidence": "この人のにはどこかに、こせこせしない、のびやかなところがあるような気がする",
+     "why": {
+      "en": "(1) The author says there is something unhurried and relaxed in his work: \"こせこせしない、のびやかなところ\".",
+      "vi": "(1) Tác giả cảm thấy tranh ông có nét thư thả, phóng khoáng: \"こせこせしない、のびやかなところ\".",
+      "es": "(1) El autor siente que su obra tiene algo sereno y desahogado: \"こせこせしない、のびやかなところ\".",
+      "pt": "(1) O autor sente que a obra dele tem algo calmo e solto: \"こせこせしない、のびやかなところ\".",
+      "fr": "(1) L'auteur sent dans son oeuvre quelque chose de posé et d'ample : \"こせこせしない、のびやかなところ\".",
+      "de": "(1) Der Autor empfindet in dem Werk etwas Gelassenes und Weites: \"こせこせしない、のびやかなところ\".",
+      "id": "(1) Penulis merasa lukisannya punya sisi santai dan lapang: \"こせこせしない、のびやかなところ\".",
+      "th": "(1) ผู้เขียนรู้สึกว่าภาพของเขามีความผ่อนคลายไม่เร่งรีบ: \"こせこせしない、のびやかなところ\".",
+      "zh": "(1) 作者觉得他的画有不局促、舒展的地方：\"こせこせしない、のびやかなところ\"。",
+      "ja": "(1) 筆者は、せかせかしないのびやかなところがあると述べている：\"こせこせしない、のびやかなところ\"。",
+      "ko": "(1) 필자는 그의 그림에 조급하지 않은 여유로움이 있다고 느낀다: \"こせこせしない、のびやかなところ\".",
+      "hi": "(1) लेखक को उसकी कला में जल्दबाज़ी रहित, खुलापन लगता है: \"こせこせしない、のびやかなところ\".",
+      "ar": "(1) يشعر الكاتب أن في لوحاته رحابة وعدم تعجّل: \"こせこせしない、のびやかなところ\".",
+      "ru": "(1) Автор чувствует в его работах непринуждённую широту: \"こせこせしない、のびやかなところ\".",
+      "tr": "(1) Yazar resimlerinde telaşsız, ferah bir yan olduğunu hisseder: \"こせこせしない、のびやかなところ\"."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c9",
+   "type": "short",
+   "text": "ところが同じ船と海の事を書たものでも、船長が眼病で、船の操縦ができないのを、眼の見えるふりでどこまでも押し通す様子などになると、筋は海を離れて、船長自身の個人の身の上話しに移ってしまう。だからこういう場合にいくら海が活動してもそれほど役に立たない。それよりか船長の一身上の生活の行路の方が気にかかる、その方を旨く取り扱ってくれる方が極力海を描出するよりも大切であり、かつ読者にありがたいのである。余の見るところではコンラッドはその調子を取らない。",
+   "src": {
+    "kind": "aozora",
+    "work": "コンラッドの描きたる自然について",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card766.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 5–5 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c9-1",
+     "section": "read",
+     "type": "short",
+     "q": "目が悪いのに見えるふりをする船長の話について、筆者はどう考えているか。",
+     "options": [
+      "海の様子をくわしく書けば書くほど、読者は船長の話に引きつけられる。",
+      "船長の話より海の動きを中心に書く方が、読者にとってありがたい。",
+      "船の話は、海をえがくことだけを目的にして書くべきである。",
+      "話が船長の身の上に移るので、海を細かく書いても効果が少ない。"
+     ],
+     "answer": 3,
+     "evidence": "だからこういう場合にいくら海が活動してもそれほど役に立たない",
+     "why": {
+      "en": "(4) The story shifts to the captain's own life, so the sea is \"それほど役に立たない\" (not that useful) however vividly it is described.",
+      "vi": "(4) Truyện chuyển sang đời riêng của thuyền trưởng nên dù tả biển kỹ đến đâu cũng \"それほど役に立たない\" (không có tác dụng mấy).",
+      "es": "(4) La historia pasa a la vida del capitán, así que describir el mar con detalle \"それほど役に立たない\" (no sirve de mucho).",
+      "pt": "(4) A história passa à vida do capitão, então descrever o mar em detalhe \"それほど役に立たない\" (não ajuda muito).",
+      "fr": "(4) L'histoire glisse vers la vie du capitaine ; décrire la mer en détail \"それほど役に立たない\" (n'apporte pas grand-chose).",
+      "de": "(4) Die Geschichte wechselt zum Leben des Kapitäns, daher ist eine genaue Meeresschilderung \"それほど役に立たない\" (kaum nützlich).",
+      "id": "(4) Cerita beralih ke kehidupan kapten, jadi menggambarkan laut secara rinci \"それほど役に立たない\" (tidak terlalu berguna).",
+      "th": "(4) เรื่องย้ายไปที่ชีวิตของกัปตัน ดังนั้นต่อให้บรรยายทะเลละเอียด ก็ \"それほど役に立たない\" (ไม่ค่อยมีประโยชน์)",
+      "zh": "(4) 故事转向船长自己的身世,所以再详细地写海也\"それほど役に立たない\"(作用不大)。",
+      "ja": "(4) 話が船長の身の上に移るので、海をいくら書いても「それほど役に立たない」と述べています。",
+      "ko": "(4) 이야기가 선장 개인의 삶으로 옮겨 가므로 바다를 자세히 그려도 \"それほど役に立たない\"(별 도움이 안 됨)고 합니다.",
+      "hi": "(4) कहानी कप्तान के निजी जीवन की ओर मुड़ जाती है, इसलिए समुद्र का विस्तृत वर्णन भी \"それほど役に立たない\" (ज़्यादा काम का नहीं)।",
+      "ar": "(4) تنتقل القصة إلى حياة القبطان الشخصية، لذا فوصف البحر بالتفصيل \"それほど役に立たない\" (ليس مفيدًا كثيرًا).",
+      "ru": "(4) История переходит к личной жизни капитана, поэтому подробное описание моря \"それほど役に立たない\" (мало помогает).",
+      "tr": "(4) Hikâye kaptanın kendi hayatına kayıyor; bu yüzden denizi ayrıntılı anlatmak \"それほど役に立たない\" (pek işe yaramaz)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-c10",
+   "type": "short",
+   "text": "こういう例はあげれば際限はない。そうしてこういう例として適当なものは、連句として必ずしも上乗なものではなく、むしろあまりよくないほうが多いかもしれない。それはむしろ当然である。連想で呼び出される第一影像はただ一つの可能な付け句の暗示に過ぎないので、それだけでは決して付け句は成立しない、この第一影像を一つの階梯として洗練に洗練を重ねた上で付け句ができあがるべきはずである。",
+   "src": {
+    "kind": "aozora",
+    "work": "連句雑俎",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2461.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 77–77 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-4-n2-c10-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、連想でさいしょにうかぶイメージについて、どう考えているか。",
+     "options": [
+      "そのまま使えば、すぐれた付け句になる",
+      "ほとんどの場合、よくない付け句にしかならない",
+      "くり返しみがいて、はじめて付け句になる",
+      "例が多すぎて、全部はあげられない"
+     ],
+     "answer": 2,
+     "evidence": "それだけでは決して付け句は成立しない",
+     "why": {
+      "en": "(3) The text says the first image from association alone never makes a verse: \"決して付け句は成立しない\". It must be refined repeatedly first.",
+      "vi": "(3) Bài viết nói hình ảnh đầu tiên do liên tưởng chỉ là gợi ý, \"決して付け句は成立しない\"; phải trau chuốt nhiều lần mới thành câu nối.",
+      "es": "(3) El texto dice que la primera imagen por asociación no basta: \"決して付け句は成立しない\". Hay que pulirla una y otra vez.",
+      "pt": "(3) O texto diz que a primeira imagem da associação não basta: \"決して付け句は成立しない\". É preciso lapidá-la repetidamente.",
+      "fr": "(3) Le texte dit que la première image issue de l'association ne suffit pas : \"決して付け句は成立しない\". Il faut l'affiner à plusieurs reprises.",
+      "de": "(3) Der Text sagt, dass das erste Bild der Assoziation allein nie genügt: \"決して付け句は成立しない\". Es muss immer wieder verfeinert werden.",
+      "id": "(3) Teks menyatakan citra pertama dari asosiasi saja tidak cukup: \"決して付け句は成立しない\". Harus disempurnakan berulang kali.",
+      "th": "(3) บทความบอกว่าภาพแรกจากการเชื่อมโยงเพียงอย่างเดียวไม่พอ \"決して付け句は成立しない\" ต้องขัดเกลาซ้ำๆ ก่อน",
+      "zh": "(3) 文章说仅靠联想得到的第一个意象，\"決して付け句は成立しない\"，必须反复推敲琢磨才能成为付句。",
+      "ja": "(3) 本文に「決して付け句は成立しない」とあり、連想で出た最初の像だけでは足りず、何度も洗練してはじめて付け句になる。",
+      "ko": "(3) 본문에 \"決して付け句は成立しない\"라고 하여, 연상으로 떠오른 첫 이미지만으로는 부족하고 거듭 다듬어야 한다.",
+      "hi": "(3) लेख कहता है कि साहचर्य से आई पहली छवि अकेले काफ़ी नहीं: \"決して付け句は成立しない\"। उसे बार-बार निखारना पड़ता है।",
+      "ar": "(3) يقول النص إن الصورة الأولى من التداعي وحدها لا تكفي: \"決して付け句は成立しない\"، ويجب صقلها مراراً.",
+      "ru": "(3) В тексте сказано, что первый образ от ассоциации сам по себе недостаточен: \"決して付け句は成立しない\". Его нужно многократно оттачивать.",
+      "tr": "(3) Metne göre çağrışımla gelen ilk imge tek başına yetmez: \"決して付け句は成立しない\". Tekrar tekrar cilalanmalıdır."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,8 @@
 // Kiểm scripts/ops/backup-health.mjs (gác tuổi sổ sao lưu + diễn tập hằng tháng, docs/BACKUP.md §2): hàm thuần + workflow, không mạng.
 //   node scripts/test/backup-health.mjs
 import fs from 'fs';
+import os from 'os';
+import path from 'path';
 import { staleness, STALE } from '../ops/backup-health.mjs';
 import { pausedStale } from '../ops/lib.mjs';
 
@@ -42,8 +44,20 @@ ok(/permissions: \{ contents: read \}/.test(y), 'backup-health.yml: chỉ đọc
   const { plan, diff } = await import('../ops/offsite-hf.mjs'), items = plan();
   ok(items.some(x => x.path === 'd1/lexkite-d1-main.bak.ndjson' && /\.bak\.ndjson$/.test(x.name)), 'offsite-hf: D1 chép NGUYÊN bản mã (.bak.ndjson mã hoá trong Worker)');
   ok(new Set(items.map(x => x.path)).size === items.length, 'offsite-hf: đường dẫn không trùng');
+  // asset tải đè cùng tên (ota-manifest/latest.json): bản mới giữ đường dẫn cố định, bản cũ không bị bỏ
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'offsite-'));
+  fs.mkdirSync(path.join(tmp, 'infra/backups'), { recursive: true });
+  const asset = (sha, updated) => ({ name: 'latest.json', sha256: sha.repeat(64), size: 1, updated });
+  fs.writeFileSync(path.join(tmp, 'infra/backups/media.json'), JSON.stringify({ repos: {}, releases: { t: [asset('a', '2026-01-01T00:00:00Z'), asset('b', '2026-02-01T00:00:00Z')] } }));
+  const dup = plan(tmp).map(x => `${x.index}:${x.path}`).join();
+  ok(dup === '0:releases/gh/t/prev/aaaaaaaaaaaa/latest.json,1:releases/gh/t/latest.json', 'offsite-hf: asset cùng tên → đường dẫn riêng, giữ đủ');
+  fs.rmSync(tmp, { recursive: true, force: true });
   const d = diff([{ path: 'a', sha256: '1' }, { path: 'b', sha256: '2' }], { a: { sha256: '1' }, b: { sha256: 'x' }, c: { sha256: '3' } });
   ok(d.put.map(x => x.path).join() === 'b' && d.rm.join() === 'c', 'offsite-hf: chỉ tải mục đổi sha, xoá mục không còn trong kế hoạch');
+  const { originals } = await import('../ops/offsite-hf.mjs'), sha = 'a'.repeat(64);
+  const o = originals([{ tag_name: 'city-s01-originals', draft: true, assets: [{ name: 'x.zip', size: 1, url: 'u', digest: 'sha256:' + sha }] }, { tag_name: 'khac', assets: [{ name: 'y' }] }]);
+  ok(o.length === 1 && o[0].path === 'originals/city-s01-originals/x.zip' && o[0].sha256 === sha, 'offsite-hf: ảnh gốc trong release nháp vào kế hoạch kèm sha256');
+  ok(diff([], { [o[0].path]: { sha256: sha } }).rm.length === 0, 'offsite-hf: không bao giờ xoá ảnh gốc trên HF');
   const y = fs.readFileSync('.github/workflows/offsite-sync.yml', 'utf8'), py = fs.readFileSync('scripts/ops/hf_put.py', 'utf8');
   ok(/private=True/.test(py) && /KHÔNG private/.test(py) && /super_squash_history/.test(py), 'hf_put.py: repo PRIVATE (dừng nếu không) + gộp lịch sử');
   ok(/except EntryNotFoundError:/.test(py), 'hf_put.py rm: file đã không còn = đã xoá (idempotent)');

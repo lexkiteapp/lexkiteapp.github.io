@@ -270,6 +270,8 @@ details summary { cursor: pointer; }
 /* ---------- Flashcard ---------- */
 .study-wrap { max-width: 680px; margin: 0 auto; }
 .study-top { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: nowrap; margin-bottom: 1rem; }
+#view header.h-16 { height: 56px; } /* Stitch v2 sinh h-16 (64 px): thanh trên màn học/chào = 56 px */
+.study-top:not(.lk-exitbar) { box-sizing: border-box; height: 56px; padding-block: 0; } /* Stitch: thanh trên màn học = 56 px (nút ✕ vẫn 44 px) */
 .study-top .progress { flex: 1; }
 .flash { perspective: 1600px; -webkit-perspective: 1600px; }
 .flash-inner { position: relative; min-height: 440px; transition: transform .48s cubic-bezier(.25,.8,.25,1); transform-style: preserve-3d; -webkit-transform-style: preserve-3d; cursor: pointer; will-change: transform; transform: translateZ(0); }
@@ -315,6 +317,7 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
 @media (hover: hover) and (pointer: fine) { .option:hover { border-color: var(--primary); } }
 .option.picked { border-color: var(--primary); background: var(--primary-soft); }
 @media (hover: none), (pointer: coarse) { .kbd-hint, .options .kbd { display: none; } }
+@media (hover: none), (pointer: coarse) { .btn .kbd { display: none; } } /* phím gợi ý trong nút (vd ␣ ở game nhịp) */
 .option:active { transform: translateY(2px); border-bottom-width: 2.5px; box-shadow: 0 1px 0 color-mix(in srgb, var(--line) 75%, #000); }
 .option.right { border-color: var(--good); background: var(--good-soft); box-shadow: 0 3px 0 color-mix(in srgb, var(--good) 70%, #000); animation: popBounce .32s cubic-bezier(.34, 1.56, .64, 1); }
 .option.wrong { border-color: var(--again); background: var(--again-soft); box-shadow: 0 3px 0 color-mix(in srgb, var(--again) 70%, #000); animation: shakeWrong .35s ease-in-out; }
@@ -836,6 +839,14 @@ html.native, html.native body {
   overscroll-behavior: none;
 }
 /* 1. Safe-area trên/dưới & thanh bên */
+/* MỘT chủ cho khoảng tai thỏ (cổng scripts/test/safe-area.mjs): dải nền che thanh trạng thái khi nội dung trượt lên; màn ẩn thanh trên (focus) thì #view chừa,
+   khung bài học bên trong (.study-wrap, .lk-exitbar) không chừa thêm lần nữa. */
+html.native body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 60; }
+html.native body.focus #view:not(:has(.pt-safe)) { padding-top: calc(env(safe-area-inset-top, 0px) + var(--sp-2)); }
+html.native .study-wrap { padding-top: 0; }
+/* thanh nút đáy của khung Stitch: chừa vạch home */
+html.native .st .fixed.bottom-0:not(.pb-safe) { padding-bottom: calc(var(--sp-3) + env(safe-area-inset-bottom, 0px)); }
+html.native body.focus .lk-exitbar, html.native body.bare .lk-exitbar { top: env(safe-area-inset-top, 0px); height: 56px; padding-top: var(--sp-2); }
 html.native .topbar { padding-top: max(.6rem, calc(env(safe-area-inset-top, 0px) + .35rem)); }
 /* Khung Stitch màn chào/thiết lập (không có… CSS-NOTES §19 */
 html.native body.bare.v2on #view { padding-top: env(safe-area-inset-top, 0px); }
@@ -1354,7 +1365,7 @@ body:has(> main.doc) { --font: system-ui, -apple-system, "Segoe UI", Roboto, "No
 /* ExitGuard grow(): nút = hộp trong suốt ≥ 44… CSS-NOTES §38 */
 .lk-grow { background: none !important; border-color: transparent !important; box-shadow: none !important; opacity: 1 !important; filter: none !important; }
 .lk-grow:active { transform: none !important; } /* nhấn: chỉ phần nhìn thấy (.lk-face, :active theo lớp gốc) */
-.lk-exitbar { position: sticky; top: 0; z-index: 20; min-height: 56px; margin: 0 0 .5rem; padding: max(6px, env(safe-area-inset-top)) 0 6px; background: var(--bg, transparent); }
+.lk-exitbar { position: sticky; top: 0; z-index: 20; min-height: 56px; height: calc(max(6px, env(safe-area-inset-top)) + 50px); margin: 0 0 .5rem; padding: max(6px, env(safe-area-inset-top)) 0 6px; background: var(--bg, transparent); }
 .lk-exitbar .lk-exit-x { width: 44px; height: 44px; flex: none; display: inline-grid; place-items: center; padding: 0; }
 .lk-exitbar .progress[hidden] { display: block; visibility: hidden; }
 /* ChoiceKit thang gợi ý + dòng dịch chạm để… CSS-NOTES §39 */.ck-hint-l2{font-weight:600}
@@ -1443,7 +1454,7 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
   @keyframes stFlAll { from { transform: scale(1, 1); } to { transform: scale(.97, 1.04); } }
 }
 /* rà soát 23/11 (P0): khung Stitch dùng `fixed bottom-0 w-full… CSS-NOTES §50 */
-@media (max-width: 1023px) { body.v2on nav.fixed.bottom-0.w-full, body.v2on header.fixed.top-0.w-full { left: 0; right: 0; } }
+@media (max-width: 1023px) { nav.fixed.bottom-0.w-full, header.fixed.top-0.w-full { left: 0; right: 0; } } /* KHÔNG gắn body.v2on: lúc đổi route trang 'inner' gỡ v2on trước khi gỡ khung cũ → thanh cũ lệch lề 16 px (chrome-fit #/usage@768 chập chờn) */
 @media (max-width: 1023px) { .v2s-pron-hub { padding-bottom: calc(var(--sp-5) * 7 + env(safe-area-inset-bottom, 0px)); } .v2s-pron-hub div.fixed > div { padding-inline: var(--sp-4); padding-bottom: var(--sp-3); } .v2s-pron-hub button[data-href] { border-radius: var(--r-card, 18px); } } /* Bộ thẻ: Học = CTA chính, còn lại gói vào ⋯ Thêm (docs/specs/chon-cta-khu-b.md) */
 /* Luyện tập (Stitch v2): tên ô ~22/30 px màu chữ chính (liên kết bao thẻ không san hô) – đúng mẫu practice */
 .v2s-practice .skill-card h4 { font-size: var(--fs-lg); line-height: 1.43; color: var(--heading); }
@@ -1483,7 +1494,7 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 /* Ôn thẻ 6/12 */
 .study-wrap { padding-top: env(safe-area-inset-top, 0); }
 .study-top > .icon-btn { flex: none; min-width: 44px; min-height: 44px; }
-.study-top > span.small { flex: none; max-width: 7.5rem; line-height: 1.2; text-align: right; white-space: nowrap; }
+.study-top > span.small { flex: none; line-height: 1.2; text-align: right; white-space: nowrap; }
 .pron2 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-1) var(--sp-4); }
 .pron-acc { display: inline-grid; grid-template-columns: 2rem auto auto; align-items: center; gap: var(--sp-1); }
 .pron2 .icon-btn.sm { min-width: 44px; min-height: 44px; }

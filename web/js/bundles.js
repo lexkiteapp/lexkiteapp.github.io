@@ -4,12 +4,14 @@
   const G = 'js/grammar/';
   // Gói giải thích bổ sung của cấp phát hành ngoài cpack (drill-lib TLP.split): <tiền tố><ngôn ngữ>.js, tải cạnh gói gx gốc (espr.js, day-ui.js)
   g.LK_GX2 = { fr: 'packs/fr/gx2-' };
+  // 🧩 Màn học → Stitch lô A2 (#/usage · #/letters · #/path ·
+  g.LK_LV2 = () => { try { return !!(g.App && App.ux1On && App.ux1On()) && String((JSON.parse(localStorage.getItem('lk.cfg') || '{}').v || {}).lv2_kill) !== '1'; } catch (e) { return false; } };
   g.LK_BUNDLES = {
     demo: ['js/app-demo.js'],
     cxfb: ['js/cx-fallback.js'], // dịch nội dung hỏng ở ngôn ngữ ≠ vi/en → rơi về en, không về vi (contentTranslate, app.js)
     mvar: ['js/mistake-variant.js'], // Mini-test biến thể từ Sổ lỗi sai (#/mistakes?variant=1 + gợi ý trên Hôm nay)
-    grammar: ['js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/structures.js', ...['cpack/grammar/tenses.js', 'cpack/grammar/verbs.js', 'cpack/grammar/sentences.js', 'cpack/grammar/foundation.js', 'cpack/grammar/starter.js', 'cpack/grammar/lazy-a1.js', 'cpack/grammar/academic.js', 'cpack/grammar/lazy-c2.js', 'cpack/grammar/chapters.js', 'cpack/grammar/book2.js', 'cpack/grammar/c1plus.js', 'cpack/grammar/c1plus2.js', 'cpack/grammar/drills-a.js', 'cpack/grammar/drills-b.js', 'cpack/grammar/drills-c.js', 'cpack/grammar/drills-own.js', 'cpack/grammar/drills-d.js', 'cpack/grammar/toeic-mc.js', 'cpack/grammar/toeic-mc2.js', 'cpack/grammar/xbank-g1.js', 'bank-gen', 'cpack/grammar/check.js'].map(f => f.startsWith('cpack/') ? f : G + f + '.js'), 'js/grammar.js'],
-    // 12 bài A1 / 10 bài C2 (~29 KB nén mỗi gói): chỉ tải khi mở bài của cấp đó; gói 'grammar' mang mục lục gọn lazy-a1/c2.js (scripts/grammar/build-lazy-idx.mjs)
+    grammar: ['js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/structures.js', ...['cpack/grammar/tenses.js', 'cpack/grammar/verbs.js', 'cpack/grammar/sentences.js', 'cpack/grammar/foundation.js', 'cpack/grammar/starter.js', 'cpack/grammar/lazy-a1.js', 'cpack/grammar/academic.js', 'cpack/grammar/lazy-c2.js', 'cpack/grammar/chapters.js', 'cpack/grammar/book2.js', 'cpack/grammar/c1plus.js', 'cpack/grammar/c1plus2.js', 'cpack/grammar/lessons-g3.js', 'cpack/grammar/lessons-g4.js', 'cpack/grammar/drills-a.js', 'cpack/grammar/drills-b.js', 'cpack/grammar/drills-c.js', 'cpack/grammar/drills-own.js', 'cpack/grammar/drills-d.js', 'cpack/grammar/toeic-mc.js', 'cpack/grammar/toeic-mc2.js', 'cpack/grammar/xbank-g1.js', 'cpack/grammar/xbank-g2.js', 'bank-gen', 'cpack/grammar/check.js'].map(f => f.startsWith('cpack/') ? f : G + f + '.js'), 'js/grammar.js'],
+    // 12 bài A1 / 10 bài C2 (~29 KB nén mỗi gói): chỉ tải khi mở
     grammarA1: ['cpack/grammar/starter2.js'],
     grammarC2: ['cpack/grammar/mastery.js'],
     pas: ['js/i18n/en/v2.js', 'js/i18n/en/speak.js', 'js/st/common.js', 'js/st/v2/runtime.js', 'js/st/v2/pas-sit.js', 'js/st/v2/pas-drill.js', 'js/characters.js', 'js/speak/data.js', 'js/speak/score.js', 'js/speak/app.js'], // 🎙️ Play & Speak (cờ speak_pack, docs/specs/play-and-speak.md)
@@ -18,12 +20,12 @@
     diary: ['js/i18n/en/score30.js', 'js/i18n/en/diary.js', 'js/speak/score.js', 'cpack/score-app/score30.js', 'cpack/diary-app/diary.js'], // 🎙️ Nhật ký giọng nói: thu 1 câu ở mốc 0/7/14/30/60/90 ngày, chấm bằng Speak.score+Score30.grade, lưu IndexedDB trên máy (docs/specs/voice-diary.md)
     diaryvid: ['js/lib/save-file.js', 'js/characters.js', 'cpack/diary-app/diary-video.js'], // 🎬 dựng video 9:16 trước/sau trên máy – chỉ khi bấm Chia sẻ
     shadow: ['js/speak/score.js', 'js/pron/shadow.js'], // Nói đuổi liên tục (nút trong pron/rhythm.js)
-    words: ['cpack/lib/topics-more.js', 'cpack/lib/skills.js', 'cpack/lib/awl.js', 'cpack/lib/ngsl.js', 'cpack/lib/ngsl2.js', 'cpack/lib/office.js', 'js/distract.js'], // 4 kho từ (~145 KB nén) – không chặn trang đầu, tải khi cần/lúc rảnh
-    readings: ['js/reading.js', 'js/readings.js', 'cpack/readings/more.js', 'cpack/readings/hl.js', 'js/choice-kit.js', 'js/exam-clock.js', 'js/cbt.js', 'js/method.js'], // 30 bài đọc – chỉ tải khi cần (trang chủ tự điền mục "Bài đọc hôm nay")
+    words: ['js/i18n/en/topics.js', 'cpack/lib/topics-more.js', 'cpack/lib/skills.js', 'cpack/lib/awl.js', 'cpack/lib/ngsl.js', 'cpack/lib/ngsl2.js', 'cpack/lib/office.js', 'js/distract.js'], // 4 kho từ (~145 KB nén) – không chặn trang đầu, tải khi cần/lúc rảnh
+    readings: ['js/lexis.js', 'js/reading.js', 'js/readings.js', 'cpack/readings/more.js', 'cpack/readings/hl.js', 'js/choice-kit.js', 'js/exam-clock.js', 'js/cbt.js', 'js/method.js'], // 30 bài đọc – chỉ tải khi cần (trang chủ tự điền mục "Bài đọc hôm nay")
     l1: ['cpack/grammar-l1/ar.js', 'cpack/grammar-l1/de.js', 'cpack/grammar-l1/es.js', 'cpack/grammar-l1/fr.js', 'cpack/grammar-l1/hi.js', 'cpack/grammar-l1/id.js', 'cpack/grammar-l1/ja.js', 'cpack/grammar-l1/ko.js', 'cpack/grammar-l1/pt.js', 'cpack/grammar-l1/ru.js', 'cpack/grammar-l1/th.js', 'cpack/grammar-l1/tr.js', 'cpack/grammar-l1/vi.js', 'cpack/grammar-l1/zh.js'], // ghi chú "vì sao sai" theo tiếng mẹ đẻ – grammar.js nạp đúng 1 gói theo ngôn ngữ giao diện (L1_PACK), KHÔNG prefetch cả 14
     micdiag: ['cpack/lesson/micdiag.js'], // chẩn đoán lỗi micro (micro câm / nhận dạng hỏng) – chỉ nạp khi nhận dạng kết thúc không kết quả
     klocal: ['js/klocal.js'], // Kokoro trên máy cho chữ chưa có file dựng sẵn (docs/specs/kokoro-on-device.md) – tự quyết có nạp mô hình hay không
-    voice: ['js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js'], // danh mục giọng Kokoro: mọi lần phát âm từ/câu dùng giọng chất lượng cao nếu có
+    voice: ['js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js'], // danh mục giọng Kokoro: mọi lần phát âm từ/câu dùng giọng chất lượng cao nếu có
     handsfree: ['js/handsfree.js'],
     selpop: ['js/sel-pop.js'], // bảng bôi đen: tra nghĩa / dịch
     mepage: ['js/me-page.js'], // trang Tôi
@@ -31,7 +33,17 @@
     assist: ['js/assist.js'], // trợ lý viết: ngoài khung app; gói 'writing' mang kèm, AI chấm bài nạp khi cần
     reflex: ['js/reflex.js'],
     watch: ['js/i18n/en/watch.js', 'js/watch-topics.js', 'js/watch.js'], // 🎬 Học qua video (#/watch) – docs/specs/video-learn.md
-    stories: ['js/i18n/en/stories.js', 'js/characters.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/stories/core.js', 'cpack/stories/lib.js', 'cpack/stories/ui.js'], // 📚 Truyện & podcast theo cấp (#/stories, #/story/<id>/<ch>) – docs/STORIES.md
+    stories: ['js/i18n/en/stories.js', 'js/characters.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js', 'cpack/stories/core.js', 'cpack/stories/lib.js', 'cpack/stories/ui.js'], // 📚 Truyện & podcast theo cấp (#/stories, #/story/<id>/<ch>) – docs/STORIES.md
+    city: ['cpack/stories/comic.js'], // 🏙️ truyện tranh LexKite City – nạp trong stories/ui.js khi cờ city bật (docs/specs/lexkite-city.md)
+    city1: ['cpack/stories/city.js'], // dữ liệu từng seri, chỉ tải seri đang mở
+    city2: ['cpack/stories/city-s02.js'],
+    city3: ['cpack/stories/city-s03.js'],
+    city4: ['cpack/stories/city-s04.js'],
+    city5: ['cpack/stories/city-s05.js'],
+    city6: ['cpack/stories/city-s06.js'],
+    city7: ['cpack/stories/city-s07.js'],
+    city8: ['cpack/stories/city-s08.js'],
+    city9: ['cpack/stories/city-s09.js'],
     handoff: ['js/lib/qr.js', 'js/handoff.js'], // 📲 chuyển dữ liệu bằng mã QR, không cần đăng nhập (mã hóa trên máy)
     roleplay: ['js/i18n/en/rpbasic.js', 'js/roleplay/data-everyday.js', 'js/roleplay/data-a.js', 'js/roleplay/data-b.js', 'cpack/roleplay/data-lot1.js', 'cpack/roleplay/data-lot2.js', 'js/roleplay.js'], // Roleplay: 6 tình huống hằng ngày A1–A2 + 10 kịch bản công sở
     say: ['js/i18n/en/v2.js', 'js/i18n/en/say.js', 'js/i18n/en/share.js', 'js/st/v2/runtime.js', 'js/st/v2/shell.js', 'js/st/v2/say-front.js', 'js/st/v2/say-back.js', 'js/say.js'], // 🗣️ Say it like a native: thẻ phản xạ 2 mặt, khung Stitch v2 say-front/back (docs/SAY-NATIVE.md)
@@ -42,16 +54,16 @@
     courses: ['js/courses.js'],
     goal: ['js/i18n/en/goal.js', 'js/st/common.js', 'js/st/goal.js', 'js/goal.js'],
     paraphrase: ['cpack/lib/paraphrase-data.js', 'js/paraphrase.js'],
-    listening: ['js/choice-kit.js', 'js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', ...[1, 2, 3, 4, 5, 6, 7, 8].map(n => `js/listen/test${n}.js`), 'cpack/listen/test9.js', 'cpack/listen/test10.js', 'cpack/listen/test11.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'js/exam-clock.js', 'js/listening.js'],
-    writing: ['js/i18n/en/ideast.js', 'cpack/write/task2-more.js', 'cpack/write/task2-more4.js', 'cpack/write/task2-more5.js', 'cpack/write/task2-more6.js', 'cpack/write/task2-more7.js', 'cpack/write/task2-more8.js', 'cpack/write/task2-more9.js', 'cpack/write/task2-more10.js', 'cpack/write/task1-more.js', 'cpack/write/task1-more2.js', 'cpack/write/task1-more3.js', 'cpack/write/task1-more4.js', 'cpack/write/task1-more5.js', 'cpack/write/task1-more6.js', 'cpack/write/ideas.js', 'js/assist.js', 'js/write.js', 'js/task1.js', 'cpack/write/models.js', 'cpack/write/models2.js', 'cpack/write/models3.js', 'cpack/write/models4.js', 'cpack/write/models5.js', 'cpack/write/models8.js', 'cpack/write/models9.js', 'cpack/write/models10.js', 'cpack/write/models11.js', 'cpack/write/models12.js', 'cpack/write/models13.js', 'cpack/write/models14.js', 'cpack/write/models15.js', 'cpack/write/models16.js', 'cpack/write/models17.js', 'cpack/write/models18.js', 'cpack/write/models19.js', 'cpack/write/models20.js', 'cpack/write/gt-letters.js', 'cpack/write/gt-bands.js', 'js/letters.js', 'js/ideas.js', 'js/phrases-model.js'],
-    mock: ['js/choice-kit.js', 'js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', 'cpack/readtest/_i.js', 'cpack/readtest/test1.js', 'cpack/readtest/test2.js', 'cpack/readtest/test3.js', 'cpack/readtest/test4.js', 'cpack/readtest/test5.js', 'cpack/readtest/test6.js', 'cpack/readtest/test7.js', 'cpack/readtest/test8.js', 'cpack/readtest/test9.js', 'cpack/readtest/test10.js', 'cpack/readtest/explain-a.js', 'cpack/readtest/explain-b.js', 'cpack/readtest/explain-c.js', 'cpack/readtest/explain-d.js', 'cpack/readtest/explain-e.js', 'cpack/readtest/explain-f.js', 'cpack/readtest/explain-g.js', 'cpack/readtest/gt1.js', 'cpack/readtest/gt2.js', 'cpack/readtest/explain-gt.js', 'cpack/readtest/gt3.js', 'cpack/readtest/gt6.js', 'cpack/readtest/rt11.js', 'cpack/readtest/rt12.js', 'cpack/readtest/rt13.js', 'cpack/readtest/rt14.js', 'cpack/readtest/rt15.js', 'cpack/readtest/rt16.js', 'cpack/readtest/rt17.js', 'cpack/readtest/rt18.js', 'cpack/readtest/rt19.js', 'cpack/readtest/rt20.js', 'cpack/readtest/gt8.js', 'cpack/readtest/gt9.js', 'cpack/readtest/gt10.js', 'js/mock.js', 'js/rtype.js', 'js/speech-session.js'],
+    listening: ['js/lexis.js', 'js/choice-kit.js', 'js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', ...[1, 2, 3, 4, 5, 6, 7, 8].map(n => `js/listen/test${n}.js`), 'cpack/listen/test9.js', 'cpack/listen/test10.js', 'cpack/listen/test11.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js', 'js/exam-clock.js', 'js/listening.js'],
+    writing: ['js/lexis.js', 'js/i18n/en/ideast.js', 'cpack/write/task2-more.js', 'cpack/write/task2-more4.js', 'cpack/write/task2-more5.js', 'cpack/write/task2-more6.js', 'cpack/write/task2-more7.js', 'cpack/write/task2-more8.js', 'cpack/write/task2-more9.js', 'cpack/write/task2-more10.js', 'cpack/write/task1-more.js', 'cpack/write/task1-more2.js', 'cpack/write/task1-more3.js', 'cpack/write/task1-more4.js', 'cpack/write/task1-more5.js', 'cpack/write/task1-more6.js', 'cpack/write/ideas.js', 'js/assist.js', 'js/write.js', 'js/task1.js', 'cpack/write/models.js', 'cpack/write/models2.js', 'cpack/write/models3.js', 'cpack/write/models4.js', 'cpack/write/models5.js', 'cpack/write/models8.js', 'cpack/write/models9.js', 'cpack/write/models10.js', 'cpack/write/models11.js', 'cpack/write/models12.js', 'cpack/write/models13.js', 'cpack/write/models14.js', 'cpack/write/models15.js', 'cpack/write/models16.js', 'cpack/write/models17.js', 'cpack/write/models18.js', 'cpack/write/models19.js', 'cpack/write/models20.js', 'cpack/write/gt-letters.js', 'cpack/write/gt-bands.js', 'js/letters.js', 'js/ideas.js', 'js/phrases-model.js'],
+    mock: ['js/lexis.js', 'js/choice-kit.js', 'js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', 'cpack/readtest/_i.js', 'cpack/readtest/test1.js', 'cpack/readtest/test2.js', 'cpack/readtest/test3.js', 'cpack/readtest/test4.js', 'cpack/readtest/test5.js', 'cpack/readtest/test6.js', 'cpack/readtest/test7.js', 'cpack/readtest/test8.js', 'cpack/readtest/test9.js', 'cpack/readtest/test10.js', 'cpack/readtest/explain-a.js', 'cpack/readtest/explain-b.js', 'cpack/readtest/explain-c.js', 'cpack/readtest/explain-d.js', 'cpack/readtest/explain-e.js', 'cpack/readtest/explain-f.js', 'cpack/readtest/explain-g.js', 'cpack/readtest/gt1.js', 'cpack/readtest/gt2.js', 'cpack/readtest/explain-gt.js', 'cpack/readtest/gt3.js', 'cpack/readtest/gt6.js', 'cpack/readtest/rt11.js', 'cpack/readtest/rt12.js', 'cpack/readtest/rt13.js', 'cpack/readtest/rt14.js', 'cpack/readtest/rt15.js', 'cpack/readtest/rt16.js', 'cpack/readtest/rt17.js', 'cpack/readtest/rt18.js', 'cpack/readtest/rt19.js', 'cpack/readtest/rt20.js', 'cpack/readtest/gt8.js', 'cpack/readtest/gt9.js', 'cpack/readtest/gt10.js', 'js/mock.js', 'js/rtype.js', 'js/speech-session.js'],
     dist: ['js/distract.js'],
     lcard: ['js/i18n/en/lcardui.js', 'cpack/lesson/why.js', 'cpack/lesson/card.js'],
-    tsl: ['cpack/lib/tsl-a.js', 'cpack/lib/tsl-b.js', 'cpack/lib/domain-a.js', 'cpack/lib/domain-b.js', 'cpack/lib/exam-vocab.js', 'cpack/lib/exam-vocab2.js', 'cpack/lib/exam-vocab3.js', 'cpack/lib/exam-vocab4.js', 'cpack/lib/nawl.js', 'cpack/lib/bsl.js'],
-    speak: ['js/i18n/en/speakt.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/speak/samples.js', 'cpack/speak/samples2.js', 'cpack/speak/more2.js', 'cpack/speak/more3.js', 'cpack/speak/more4.js', 'js/speak/more.js', 'js/speech-session.js', 'js/speaking.js'],
+    tsl: ['js/i18n/en/topics.js', 'cpack/lib/tsl-a.js', 'cpack/lib/tsl-b.js', 'cpack/lib/domain-a.js', 'cpack/lib/domain-b.js', 'cpack/lib/exam-vocab.js', 'cpack/lib/exam-vocab2.js', 'cpack/lib/exam-vocab3.js', 'cpack/lib/exam-vocab4.js', 'cpack/lib/nawl.js', 'cpack/lib/bsl.js'],
+    speak: ['js/lexis.js', 'js/i18n/en/speakt.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js', 'cpack/speak/samples.js', 'cpack/speak/samples2.js', 'cpack/speak/more2.js', 'cpack/speak/more3.js', 'cpack/speak/more4.js', 'js/speak/more.js', 'js/speech-session.js', 'js/speaking.js'],
     qstats: ['js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', 'cpack/qstats/week.js'],
     pbook: ['cpack/framework/functions.js', 'cpack/framework/phrase-book.js'], // 🗣️ Sổ mẫu câu theo chức năng: nạp khi mở mục trong #/phrases lần đầu (scripts/framework/build-functions.mjs)
-    mediate: ['js/i18n/en/mediate.js', 'js/characters.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'js/mediate-core.js', 'cpack/mediation/index.js', 'js/mediate.js'], // 🤝 Trung gian (docs/specs/mediation.md §2): bài mở thêm cpack/mediation/<id>.js lúc vào
+    mediate: ['js/i18n/en/mediate.js', 'js/characters.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js', 'js/mediate-core.js', 'cpack/mediation/index.js', 'js/mediate.js'], // 🤝 Trung gian (docs/specs/mediation.md §2): bài mở thêm cpack/mediation/<id>.js lúc vào
     // chủ đề sâu (docs/specs/topic-depth.md): giao diện + 1 gói dữ liệu/chủ đề (scripts/build-topic-depth.mjs)
     topicx: ['cpack/topic/ui.js'],
     'topicx-work': ['cpack/topic/work.js'],
@@ -82,28 +94,34 @@
     // ⚙️ Cài đặt (tách khỏi khung 23/10)
     remind: ['js/i18n/en/remind.js', 'js/remind.js'],
     d4: ['js/i18n/en/d4.js', 'cpack/d4/d4.js'], // 🎮 Ôn 3 phút bằng trò chơi: nhóm thử D4 (App.d4Arm/d4On), lối vào Hôm nay, chấm FSRS cho Ghép thẻ + Phản xạ
+    d5: ['js/i18n/en/d5.js', 'cpack/d5/d5.js'], // 🔁 lỗi sai quay lại đúng lúc: loại lỗi + "Vì sao" + đóng sau 2 lần cách ≥ 1 ngày (nhóm thử D5; nạp từ mistake-variant.js)
     d2: ['cpack/d2/tomorrow.js'], // 🌙 kết bài có lý do quay lại: "Ngày mai" + xin quyền nhắc (nhóm thử D2; nạp từ remind.js)
     mail: ['cpack/mail-app/mail.js'], // email nhắc học (remind.js mailSync)
     install: ['js/i18n/en/install.js', 'js/install-sheet.js'], // 📲 mời cài app ở khoảnh khắc giá trị (docs/INSTALL-GROWTH.md)
     settings: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/settings.js', 'js/settings.js'], // ⚙️ khung Stitch v2 (mục lục nhóm hàng) + trang Cài đặt
-    // 🔥 lớp giữ thói quen – luôn nạp cùng gói 'streak' (mỗi file chỉ thuộc 1 gói) struct: ['js/structures.js'], // 🧩 nhận diện cấu trúc (tải lười, ra khỏi khung app 20/10)
+    // 🔥 lớp giữ thói quen – luôn nạp cùng gói 'streak' (mỗi file
+    badges: ['cpack/badges/svg.js'], // 🏅 15 huy hiệu SVG phẳng (LKBadge.svg) – kết bài, chuỗi ngày, lên chặng
     streak: ['js/streak-ui.js'],
     ret: ['js/i18n/en/ret.js', 'js/retention.js'],
+    tlines: ['js/i18n/en/tlines.js', 'cpack/teach/lines/lines.js'], // 💬 câu giáo viên theo ngữ cảnh (D10, cờ tmem; teacher-mood.js say)
     // 📖 trang Từ điển #/dict (tách khỏi app.js 01/11)
     dictp: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/dict.js', 'js/dict-page.js'],
     statsp: ['js/stats-page.js'],
+    contp: ['js/contact-page.js'], // ✉️ trang Liên hệ #/contact (tách khỏi app.js – BA8)
     deckp: ['js/deck-page.js'], // 📒 trang Sổ từ #/deck (tách khỏi app.js)
     libp: ['js/library-page.js'], // 📚 trang Thư viện #/library + Chủ đề #/topic (tách khỏi app.js)
     welcp: ['js/welcome-page.js'], // 🌟 route #/welcome (+ /login, /setup), đăng nhập ở màn chào, finishOnboarding (tách khỏi app.js)
-    idlep: ['js/idle-page.js'], // 🔎📲 ô tìm kiếm toàn cục #gq + nút/gợi ý Cài app: nạp lúc rảnh hoặc khi chạm #gq (tách khỏi app.js)
+    idlep: ['js/idle-page.js', 'js/rare-actions.js'], // 🔎📲 ô tìm kiếm toàn cục #gq + nút/gợi ý Cài app: nạp lúc rảnh hoặc khi chạm #gq (tách khỏi app.js)
     // 🔤 Chia động từ · ✍️ Sửa ngữ pháp
     vcore: ['js/verbs-core.js'],
     verbs: ['js/verbs.js'],
+    verbv2: ['cpack/verbs/page.js'], // 🔤 Chia động từ (Stitch v2, cờ ux1): verbs.js gọi App.verbV2 khi có gói, CSS css/st-v2-verb.css tải theo màn
     irregular: ['js/i18n/en/v2.js', 'js/characters.js', 'js/st/v2/runtime.js', 'js/st/v2/shell.js', 'cpack/irregular/table.js'],
     irvdrill: ['cpack/irregular/drill.js'],
     fixer: ['js/writecheck-rules.js', 'js/fixer.js'],
     // 📘 Cách dùng từ (dữ liệu theo nhóm, usage.js tự gọi App.need)
     uidx: ['js/usage-index.js'],
+    learnv2: ['cpack/learn/kit.js', 'cpack/learn/usage.js', 'cpack/learn/letters.js', 'cpack/learn/path.js'], // 🧩 khung Stitch Kit màn học lô A2 (g.LK_LV2): usage.js/letters.js/path-day.js/tracks.js gọi khi cờ bật; CSS css/st-v2-learn-<màn>.css tải theo màn
     usage: ['js/i18n/en/usage.js', 'js/choice-kit.js', 'js/usage-core.js', 'js/usage.js'],
     uP: ['cpack/usage/prep-adj.js', 'cpack/usage/prep-verb.js', 'cpack/usage/prep-noun.js'],
     uV: ['cpack/usage/verb.js'],
@@ -116,7 +134,7 @@
     placement: ['js/placement.js'], // 🧭 Kiểm tra đầu vào thích ứng (ước tính band + khoảng tin cậy)
     outcome: ['js/i18n/en/outcomes.js', 'js/writecheck-rules.js', 'cpack/outcomes/forms.js', 'cpack/outcomes-app/outcomes-core.js', 'cpack/outcomes-app/outcomes.js'],
     // 🇪🇸 Luyện tiếng TBN (spanish-course.md W2b); dữ liệu cpack/es
-    espr: ['js/i18n/en/espr.js', 'js/i18n/en/lesson.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/qengine.js', 'js/skill-acc.js', 'js/i18n/en/arrange.js', 'js/i18n/en/lcardui.js', 'js/word-arrange.js', 'cpack/es/dr.js', 'cpack/es/px.js', 'js/espr.js', 'cpack/es-app/pron-ui.js'],
+    espr: ['js/i18n/en/espr.js', 'js/i18n/en/lesson.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'cpack/st/v2/word-intro.js', 'cpack/wordintro/wi.js', 'cpack/speakwrite/sw.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/qengine.js', 'js/skill-acc.js', 'js/i18n/en/arrange.js', 'js/i18n/en/lcardui.js', 'js/word-arrange.js', 'cpack/es/dr.js', 'cpack/es/px.js', 'js/espr.js', 'cpack/es-app/pron-ui.js'],
     frpx: ['cpack/fr/px.js'], // chủ đề + cặp tối thiểu + IPA phát âm tiếng Pháp (cpack/es-app/pron-ui.js chung engine es; french-course.md W3)
     ptpx: ['packs/tl/pt/px.js'], // phát âm pt-BR (pron-ui.js bảng TLX; portuguese-course.md W3), ngoài cpack
     ptpr: ['packs/tl/pt/drill/dr.js'], // câu luyện ngữ pháp pt-BR A1–B2 (js/espr.js bảng TLC; portuguese-course.md W2), ngoài cpack
@@ -124,6 +142,10 @@
     calles: ['cpack/es/cl.js'],
     callfr: ['cpack/fr/cl.js'], // 24 cuộc gọi AI tiếng Pháp A1–C1 (french-course.md W4; js/call.js chọn theo tl)
     callpt: ['packs/tl/pt/cl.js'], // cuộc gọi pt-BR, ngoài cpack
+    storyfi: ['packs/tl/fi/st.js'], // truyện ngắn fi
+    storyzh: ['packs/tl/zh/st.js'], // truyện ngắn zh (cùng pipeline storyfr)
+    storypt: ['packs/tl/pt/st.js'], // truyện ngắn pt-BR (cùng pipeline storyfr)
+    storyfr: ['packs/tl/fr/st.js'], // truyện ngắn fr (docs/specs/target-stories.md; scripts/target/stories-pack.mjs) – nạp khi mở #/lesson/go?story=fr-…
     jakana: ['packs/tl/ja/kana-ui.js'], // bài chữ cái hiragana/katakana (japanese-course.md W1a; dữ liệu nét App.jaKana), ngoài cpack
     japr: ['packs/tl/ja/drill/dr.js'], // câu hỏi luyện tiếng Nhật (js/espr.js TLC.ja; japanese-course.md W2b), ngoài cpack
     callja: ['packs/tl/ja/cl.js'], // cuộc gọi ja (japanese-course.md W4), ngoài cpack
@@ -136,6 +158,8 @@
     koday: ['packs/tl/ko/drill/dy.js', 'cpack/es-app/day-ui.js'],
     kopr: ['packs/tl/ko/drill/dr.js'],
     callko: ['packs/tl/ko/cl.js'],
+    zhpr: ['packs/tl/zh/drill/dr.js'], // câu điền từ zh (js/espr.js TLC.zh; chinese-course.md), ngoài cpack
+    fipr: ['packs/tl/fi/drill/dr.js'], // câu điền từ fi (js/espr.js TLC.fi; finnish-course.md), ngoài cpack
     lvideo: ['js/i18n/en/lvideo.js', 'js/lib/video-rank.js', 'js/lesson-video.js'], // 🎬 Video bài học (thẻ từ, ngữ pháp, ngày học) – docs/VIDEO-SCALE-PLAN.md §10
     vimg: ['js/vocab-img.js'], // 🖼️ Ảnh minh họa theo nghĩa – CHỈ tải khi cờ vocab_img bật (App.vimgReady), khung app +0
     wordcard: ['js/wordcard.js'], // 🧠 Khối "Hiểu sâu" của thẻ từ (mẹo nhớ · lỗi sai/đúng · dùng khi thi · họ từ)
@@ -182,13 +206,17 @@
     u1lg: ['js/st/v2/leagues.js'],
     u1ex: ['js/st/v2/exam-readiness.js'],
     u1me: ['js/st/v2/me.js', 'js/ux1-me.js'],
-    lesson: ['js/i18n/en/lesson.js', 'js/i18n/en/lcardui.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/st/v2/lsn-levelup.js', 'js/st/v2/story-duo.js', 'js/listen/kvoice.js', 'js/skill-acc.js', 'js/lesson/engine.js', 'js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/lesson/teacher.js', 'cpack/lesson/stories.js', 'cpack/lesson/path-nodes.js', 'cpack/lesson/ex.js', 'js/lesson/ui.js'],
+    lesson: ['js/i18n/en/lesson.js', 'js/i18n/en/lcardui.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'cpack/st/v2/word-intro.js', 'cpack/wordintro/wi.js', 'cpack/speakwrite/sw.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/st/v2/lsn-levelup.js', 'js/st/v2/story-duo.js', 'js/listen/kvoice.js', 'js/skill-acc.js', 'js/lesson/engine.js', 'js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/lesson/teacher.js', 'cpack/lesson/stories.js', 'cpack/lesson/path-nodes.js', 'cpack/lesson/ex.js', 'js/lesson/ui.js'],
     lgold: ['cpack/lesson/gold.js'],
     trfast: ['cpack/tr-fast.js'], // dịch câu (phrases.js nạp)
     dayv2: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/day.js', 'js/characters.js'], // 📅 Khung Stitch v2 của trang buổi học #/day/N (path-day.js page)
     libv2: ['js/i18n/en/v2.js', 'js/i18n/en/watch.js', 'js/st/v2/runtime.js', 'js/st/v2/library.js', 'js/ux1-lib.js'], // 📚 Thư viện (khung Stitch v2 sau cờ ux1; bọc routes.library)
+    turbo: ['js/i18n/en/turbo.js', 'cpack/turbo/turbo.js'], // ⚡ Học từ siêu tốc (#/vocab?fast=1)
     vhub: ['js/st/v2/vocab-hub.js', 'js/vocab-hub.js'], // 📚 Tab Từ vựng
     ghub: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/grammar.js'], // 📐 Hub Ngữ pháp (khung Stitch v2 grammar; mã dựng dữ liệu nằm trong gói grammar)
     confidence: ['js/i18n/en/confidence.js', 'cpack/confidence/data.js', 'js/speech-session.js', 'js/confidence.js'], // 🔥 Nhịp buổi học: chuỗi đúng liền, lỗi chính tả nhỏ, Giải thích, thẻ số liệu cuối lượt, tạm tắt nghe/nói, chế độ khó
   };
+  // 👩‍🏫 Gói có màn hiện giáo viên (Chars.*, ST.tStill/tFace) hoặc đọc cờ TPhoto → ảnh Emma/James nạp TRƯỚC mã của màn. Thêm màn mới → thêm tên gói vào đây (cổng scripts/test/tphoto.mjs đỏ nếu quên). Lõi ux1 không cần: giáo viên của ux1.js chỉ ở Hôm nay = luôn kèm u1home
+  const TEACH = 'u1home d0 settings dayv2 espr lesson call pas goal onb welcome gend placement pathx pron vhub listenv2 readingv2 skillsv2 testsv2 mediate stories say ret remind umist ustat irvdrill diaryvid tlhub esday frday ptday koday quick roleplayv2';
+  for (const k of TEACH.split(' ')) g.LK_BUNDLES[k].unshift('js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', ...(/^(lesson|call)$/.test(k) ? ['cpack/teacher/live.js'] : []));
 })(window);

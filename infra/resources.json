@@ -291,24 +291,6 @@
       }
     },
     {
-      "key": "groq",
-      "name": "Groq API",
-      "kind": "ai",
-      "purpose": "AI người dùng tuyến 2: gpt-oss-120b (chỉ model đạt bộ golden ai-golden.yml) – functions/api/_aichain.js, docs/AI-CHAIN.md; khóa trong kho mã hóa (đồng bộ từ secret CI GROQ_POOL bằng ai-keys-sync.yml); CI dùng GROQ_POOL trực tiếp (scripts/lib/ai-pool.mjs)",
-      "console": "https://console.groq.com/keys",
-      "free": "Gói miễn phí: ~1.000 lượt/ngày/khóa (gpt-oss-120b; còn trần token/ngày), tự nghỉ khóa khi 429",
-      "upgrade": "Nạp thêm khóa vào secret GROQ_POOL rồi chạy ai-keys-sync",
-      "status": "Đang dùng",
-      "match": [
-        "api.groq.com",
-        "console.groq.com"
-      ],
-      "cap": {
-        "day": 1000,
-        "unit": "call/key"
-      }
-    },
-    {
       "key": "mail",
       "name": "Cloudflare Email Routing + Worker lexkite-mail",
       "kind": "mail",
@@ -837,9 +819,9 @@
       "key": "api-keys",
       "name": "Kho khóa API (Quản trị → Khóa API)",
       "kind": "ai",
-      "purpose": "Quản lý & xoay vòng khóa nhà cung cấp (Gemini, Groq, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare): web/js/admin-keys.js → /api/keys (functions/api/keys.js), kho dùng chung functions/api/_keys.js (ai.js gọi Gemini + Workers AI qua kho). D1 lexkite-sync bảng api_keys (giá trị khóa mã hóa AES-GCM, chỉ trả last4), api_key_events (lỗi theo khóa), key_alerts (cảnh báo, thư qua lexkite-mail ≤ 1/loại/24 h), key_audit (nhật ký); config 'keys:health', 'keys:mail:*'. Env Cloudflare Pages: secret KEYS_ENC_KEY (32 byte base64, openssl rand -base64 32); biến khóa chỉ đọc: GEMINI_KEY, GROQ_API_KEY, OPENROUTER_API_KEY, ANTHROPIC_API_KEY, OPENAI_API_KEY, RESEND_API_KEY, BREVO_API_KEY, CF_AI_TOKEN. Kiểm sức khỏe gọi endpoint miễn phí của từng nhà cung cấp. Hướng dẫn: docs/API-KEYS.md",
+      "purpose": "Quản lý & xoay vòng khóa nhà cung cấp (Gemini, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare): web/js/admin-keys.js → /api/keys (functions/api/keys.js), kho dùng chung functions/api/_keys.js (ai.js gọi Gemini + Workers AI qua kho). D1 lexkite-sync bảng api_keys (giá trị khóa mã hóa AES-GCM, chỉ trả last4), api_key_events (lỗi theo khóa), key_alerts (cảnh báo, thư qua lexkite-mail ≤ 1/loại/24 h), key_audit (nhật ký); config 'keys:health', 'keys:mail:*'. Env Cloudflare Pages: secret KEYS_ENC_KEY (32 byte base64, openssl rand -base64 32); biến khóa chỉ đọc: GEMINI_KEY, GROQ_API_KEY, OPENROUTER_API_KEY, ANTHROPIC_API_KEY, OPENAI_API_KEY, RESEND_API_KEY, BREVO_API_KEY, CF_AI_TOKEN. Kiểm sức khỏe gọi endpoint miễn phí của từng nhà cung cấp. Hướng dẫn: docs/API-KEYS.md",
       "console": "https://lexkite.com/admin.html#keys",
-      "free": "Không tốn phí; trần miễn phí ước lượng/khóa/ngày: Gemini 20 · Groq 1.000 · OpenRouter 50 · Resend 100 · Brevo 300",
+      "free": "Không tốn phí; trần miễn phí ước lượng/khóa/ngày: Gemini 20 · OpenRouter 50 · Resend 100 · Brevo 300",
       "upgrade": "Thêm khóa (tài khoản khác) hoặc nâng gói ở nhà cung cấp",
       "status": "Chờ đặt secret KEYS_ENC_KEY",
       "match": [
@@ -852,7 +834,7 @@
       "key": "grabcast-ai",
       "name": "GrabCast AI pool (văn bản & ảnh dự phòng)",
       "kind": "ai",
-      "purpose": "Kho AI dùng chung của chủ dự án qua GrabCast: POST /api/owner-ai/generate (Gemini/Groq/Cloudflare, tự chuyển nhà cung cấp) và /api/owner-ai/image (luôn provider=cloudflare, ảnh 1024², tự cắt). Dùng làm dự phòng khi Workers AI riêng của Lexkite hết hạn mức. Env: secret GRABCAST_AI_KEY (scope ai:text + ai:image)",
+      "purpose": "Kho AI dùng chung của chủ dự án qua GrabCast: POST /api/owner-ai/generate (Gemini/Cloudflare, tự chuyển nhà cung cấp) và /api/owner-ai/image (luôn provider=cloudflare, ảnh 1024², tự cắt). Dùng làm dự phòng khi Workers AI riêng của Lexkite hết hạn mức. Env: secret GRABCAST_AI_KEY (scope ai:text + ai:image)",
       "console": "https://grabcast.click/admin.html",
       "free": "60 lượt/phút · 3.000 lượt/ngày theo khóa; ảnh 10 lượt/khung",
       "upgrade": "Thêm khóa nhà cung cấp trong GrabCast Admin",

@@ -1,0 +1,621 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N3",
+ "batch": 4,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N3-4-n3-e1-1",
+   "ja-N3-4-n3-e2-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n3-e1",
+   "type": "medium",
+   "text": "こう申し出たとて、誤解をしてもらいたくないのは、この土地を諸君の頭数に分割して、諸君の私有にするという意味ではないのです。諸君が合同してこの土地全体を共有するようにお願いするのです。誰でも少し物を考える力のある人ならすぐわかることだと思いますが、生産の大本となる自然物、すなわち空気、水、土のごとき類のものは、人間全体で使用すべきもので、あるいはその使用の結果が人間全体に役立つよう仕向けられなければならないもので、一個人の利益ばかりのために、個人によって私有さるべきものではありません。しかるに今の世の中では、土地は役に立つようなところは大部分個人によって私有されているありさまです。そこから人類に大害をなすような事柄が数えきれないほど生まれています。それゆえこの農場も、諸君全体の共有にして、諸君全体がこの土地に責任を感じ、助け合って、その生産を計るよう仕向けていってもらいたいと願うのです。",
+   "notes": [
+    {
+     "w": "諸君",
+     "r": "しょくん"
+    },
+    {
+     "w": "利益",
+     "r": "りえき"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "小作人への告別",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card213.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 6–6 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "この文章を書いた人は、土地についてどうしてほしいと言っていますか。",
+     "options": [
+      "土地を人数分に分けて、それぞれの持ち物にしてほしい",
+      "みんなで力を合わせて、土地全体を共有してほしい",
+      "土地を売って、そのお金をみんなで分けてほしい",
+      "土地を一人の責任者にまかせて、管理してもらいたい"
+     ],
+     "answer": 1,
+     "evidence": "諸君が合同してこの土地全体を共有するようにお願いするのです",
+     "why": {
+      "en": "(2) He asks them to share the whole land together: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. He denies dividing it into private plots.",
+      "vi": "(2) Ông nhờ mọi người cùng chung sức sở hữu chung cả khu đất: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. Ông phủ nhận việc chia thành đất riêng.",
+      "es": "(2) Pide que todos compartan juntos toda la tierra: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. Niega que quiera dividirla en parcelas privadas.",
+      "pt": "(2) Ele pede que todos compartilhem juntos toda a terra: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. Nega dividi-la em lotes privados.",
+      "fr": "(2) Il demande que tous partagent ensemble toute la terre : 「諸君が合同してこの土地全体を共有するようにお願いするのです」. Il nie vouloir la diviser en parcelles privées.",
+      "de": "(2) Er bittet darum, das ganze Land gemeinsam zu teilen: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. Er will es nicht in Privatparzellen aufteilen.",
+      "id": "(2) Ia meminta semua orang memiliki seluruh tanah bersama-sama: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. Ia menyangkal membaginya menjadi milik pribadi.",
+      "th": "(2) เขาขอให้ทุกคนร่วมมือกันถือครองที่ดินทั้งผืนร่วมกัน: 「諸君が合同してこの土地全体を共有するようにお願いするのです」 เขาปฏิเสธการแบ่งเป็นของส่วนตัว",
+      "zh": "(2) 他请求大家合力共同拥有整块土地：「諸君が合同してこの土地全体を共有するようにお願いするのです」。他否认要把土地分成私有地。",
+      "ja": "(2) 筆者は「諸君が合同してこの土地全体を共有するようにお願いするのです」と述べています。人数分に分けて私有にする意味ではありません。",
+      "ko": "(2) 그는 모두가 힘을 합쳐 땅 전체를 공유하기를 부탁합니다: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. 사유지로 나누려는 것이 아닙니다.",
+      "hi": "(2) वह चाहता है कि सब मिलकर पूरी ज़मीन साझा करें: 「諸君が合同してこの土地全体を共有するようにお願いするのです」। वह उसे निजी हिस्सों में बाँटना नहीं चाहता।",
+      "ar": "(2) يطلب أن يتشارك الجميع الأرض كلها معًا: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. وينفي تقسيمها إلى ملكيات خاصة.",
+      "ru": "(2) Он просит всех вместе владеть всей землёй сообща: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. Делить её на частные участки он не хочет.",
+      "tr": "(2) Herkesin tüm araziyi birlikte paylaşmasını ister: 「諸君が合同してこの土地全体を共有するようにお願いするのです」. Özel parsellere bölmeyi reddeder."
+     }
+    },
+    {
+     "id": "ja-N3-4-n3-e1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "空気、水、土のような自然物について、書いた人はどう考えていますか。",
+     "options": [
+      "使う人が自分で買えるように、値段を安くするべきだ",
+      "役に立つ土地から順に、一人ずつに分けるべきだ",
+      "一人の利益のためではなく、人間全体のために使うべきだ",
+      "大部分を個人が持つことで、大きな害を防げる"
+     ],
+     "answer": 2,
+     "evidence": "一個人の利益ばかりのために、個人によって私有さるべきものではありません",
+     "why": {
+      "en": "(3) Natural resources are for all people, not one person's profit: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "vi": "(3) Tài nguyên thiên nhiên dành cho cả loài người, không phải lợi ích riêng một người: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "es": "(3) Los recursos naturales son para toda la humanidad, no para el beneficio de un individuo: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "pt": "(3) Os recursos naturais são para toda a humanidade, não para o lucro de um indivíduo: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "fr": "(3) Les ressources naturelles sont pour toute l'humanité, pas pour le profit d'un individu : 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "de": "(3) Naturgüter gehören der ganzen Menschheit, nicht dem Gewinn eines Einzelnen: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "id": "(3) Sumber daya alam untuk seluruh manusia, bukan demi keuntungan satu orang: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "th": "(3) ทรัพยากรธรรมชาติเป็นของมนุษย์ทุกคน ไม่ใช่เพื่อผลประโยชน์ของคนๆ เดียว: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」",
+      "zh": "(3) 自然物属于全人类，不该只为个人利益而私有：「一個人の利益ばかりのために、個人によって私有さるべきものではありません」。",
+      "ja": "(3) 自然物は人間全体のものです。「一個人の利益ばかりのために、個人によって私有さるべきものではありません」と述べています。",
+      "ko": "(3) 자연물은 인류 전체를 위한 것이며 한 사람의 이익을 위한 것이 아닙니다: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "hi": "(3) प्राकृतिक चीज़ें पूरी मानवता के लिए हैं, किसी एक के लाभ के लिए नहीं: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」।",
+      "ar": "(3) الموارد الطبيعية للبشرية جمعاء لا لمصلحة فرد واحد: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "ru": "(3) Природные ресурсы принадлежат всем людям, а не выгоде одного человека: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」.",
+      "tr": "(3) Doğal kaynaklar tüm insanlığındır, tek bir kişinin çıkarı için değildir: 「一個人の利益ばかりのために、個人によって私有さるべきものではありません」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e2",
+   "type": "medium",
+   "text": "そうこうするうちに気候はだんだんと寒くなってきました。青銅の王子の肩ではなかなかしのぎがたいほどになりました。しかし王子は次の日も次の日も今まで長い間見て知っている貧しい正直な人や苦しんでいるえらい人やに自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません。日中は秋とは申しながらさすがに日がぽかぽかとうららかで黄金色の光が赤いかわらや黄になった木の葉を照らしてあたたかなものですから、燕は王子のおおせのままにあちこちと飛び回って御用をたしていました。そのうちに王子のからだの金はだんだんにすくなくなってかわいそうにこの間までまばゆいほどに美しかったおすがたが見る影もないものになってしまいました。ある日の夕方王子は静かに燕をかえり見て、",
+   "notes": [
+    {
+     "w": "燕",
+     "r": "つばめ"
+    },
+    {
+     "w": "飛び回って",
+     "r": "とびまわって"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "燕と王子",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card4994.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 36–36 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "燕がなかなか南に帰れないのは、なぜですか。",
+     "options": [
+      "王子のからだが重くなって、燕が飛べなくなったから",
+      "王子が自分の金を人々に送り、燕がその手伝いをしていたから",
+      "寒さがまだ足りなくて、燕が南へ行く気にならないから",
+      "王子に叱られて、燕が南へ帰ることを禁じられたから"
+     ],
+     "answer": 1,
+     "evidence": "自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません",
+     "why": {
+      "en": "(2) The prince keeps sending his gold to people, so the swallow has no time to go south: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "vi": "(2) Hoàng tử cứ đem vàng của mình cho người ta nên én không có thời gian bay về phương nam: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "es": "(2) El príncipe sigue enviando su oro a la gente, así que la golondrina no tiene tiempo de ir al sur: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "pt": "(2) O príncipe continua enviando seu ouro às pessoas, então a andorinha não tem tempo de ir para o sul: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "fr": "(2) Le prince continue d'envoyer son or aux gens, donc l'hirondelle n'a pas le temps d'aller au sud : 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "de": "(2) Der Prinz schickt weiter sein Gold an Menschen, daher hat die Schwalbe keine Zeit, nach Süden zu fliegen: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "id": "(2) Pangeran terus mengirim emasnya kepada orang, sehingga burung layang-layang tak sempat pulang ke selatan: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "th": "(2) เจ้าชายส่งทองของตนให้ผู้คนต่อไป นกนางแอ่นจึงไม่มีเวลากลับไปทางใต้: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "zh": "(2) 王子不断把自己的金子送给人，所以燕子没有空闲回南方：「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "ja": "(2) 王子が自分の金を人々に送り続けるので、燕は南へ帰る暇がありません：「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "ko": "(2) 왕자가 자기 금을 계속 사람들에게 보내서 제비는 남쪽으로 돌아갈 틈이 없습니다: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "hi": "(2) राजकुमार अपना सोना लोगों को भेजता रहता है, इसलिए अबाबील को दक्षिण लौटने का समय नहीं मिलता: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "ar": "(2) يواصل الأمير إرسال ذهبه إلى الناس، فلا يجد السنونو وقتًا للعودة جنوبًا: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "ru": "(2) Принц продолжает отдавать своё золото людям, поэтому у ласточки нет времени лететь на юг: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」",
+      "tr": "(2) Prens altınını insanlara göndermeye devam ediyor, bu yüzden kırlangıcın güneye dönmeye vakti yok: 「自分のからだの金を送りますので、燕はなかなか南に帰るひまがありません」"
+     }
+    },
+    {
+     "id": "ja-N3-4-n3-e2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "このあと、王子のからだはどうなりましたか。",
+     "options": [
+      "金が増えて、王子のからだがますます重くなった",
+      "金がなくなって、王子は貧しい人と同じ服になった",
+      "金は残っているが、寒さで色が黄色く変わった",
+      "金が少なくなり、以前の美しさがなくなってしまった"
+     ],
+     "answer": 3,
+     "evidence": "王子のからだの金はだんだんにすくなくなって",
+     "why": {
+      "en": "(4) The gold on the prince's body gradually decreased, so his former beauty was gone: 「王子のからだの金はだんだんにすくなくなって」",
+      "vi": "(4) Vàng trên người hoàng tử dần ít đi nên vẻ đẹp trước kia không còn nữa: 「王子のからだの金はだんだんにすくなくなって」",
+      "es": "(4) El oro del cuerpo del príncipe fue disminuyendo y su antigua belleza desapareció: 「王子のからだの金はだんだんにすくなくなって」",
+      "pt": "(4) O ouro do corpo do príncipe foi diminuindo e a antiga beleza se perdeu: 「王子のからだの金はだんだんにすくなくなって」",
+      "fr": "(4) L'or du corps du prince diminuait peu à peu, et sa beauté d'autrefois a disparu : 「王子のからだの金はだんだんにすくなくなって」",
+      "de": "(4) Das Gold am Körper des Prinzen wurde immer weniger, und seine frühere Schönheit war dahin: 「王子のからだの金はだんだんにすくなくなって」",
+      "id": "(4) Emas pada tubuh pangeran makin berkurang, sehingga keindahannya yang dulu hilang: 「王子のからだの金はだんだんにすくなくなって」",
+      "th": "(4) ทองบนตัวเจ้าชายค่อย ๆ น้อยลง ความงามเดิมจึงหายไป: 「王子のからだの金はだんだんにすくなくなって」",
+      "zh": "(4) 王子身上的金子渐渐变少，以前的美丽不复存在：「王子のからだの金はだんだんにすくなくなって」",
+      "ja": "(4) 王子の体の金がだんだん減り、以前の美しい姿ではなくなりました：「王子のからだの金はだんだんにすくなくなって」",
+      "ko": "(4) 왕자의 몸에 있던 금이 점점 줄어 예전의 아름다움이 사라졌습니다: 「王子のからだの金はだんだんにすくなくなって」",
+      "hi": "(4) राजकुमार के शरीर का सोना धीरे-धीरे घटता गया, इसलिए पहले की सुंदरता नहीं रही: 「王子のからだの金はだんだんにすくなくなって」",
+      "ar": "(4) قلّ الذهب على جسد الأمير شيئًا فشيئًا فزال جماله السابق: 「王子のからだの金はだんだんにすくなくなって」",
+      "ru": "(4) Золота на теле принца становилось всё меньше, и прежняя красота исчезла: 「王子のからだの金はだんだんにすくなくなって」",
+      "tr": "(4) Prensin vücudundaki altın giderek azaldı, bu yüzden eski güzelliği kayboldu: 「王子のからだの金はだんだんにすくなくなって」"
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e3",
+   "type": "short",
+   "text": "すべての小学校、中学校の先生が皆立派な科学者でなければならないという事を望むのは無理である。実行不可能である。しかしそんな必要は少しもない。ただ先生自身が本当に自然研究に対する熱があって、そうして誤魔化さない正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である。先生の知識は必ずしもそれほど広い必要はない。いわゆる頭の良い必要はない。",
+   "notes": [
+    {
+     "w": "良い",
+     "r": "よい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "雑感",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card43536.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 5–5 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e3-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、小学校や中学校の先生に何が必要だと言っていますか。",
+     "options": [
+      "先生はみな優れた科学者になるよう努力すること",
+      "自然研究への熱と、正直な態度で生徒と取り組む気",
+      "広い知識と、頭の良さを身につけること",
+      "生徒に自然の知識をたくさん教える力"
+     ],
+     "answer": 1,
+     "evidence": "正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である",
+     "why": {
+      "en": "(2) The writer says teachers only need honesty and passion for nature: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. Vast knowledge is not required.",
+      "vi": "(2) Tác giả nói giáo viên chỉ cần nhiệt huyết với thiên nhiên và sự trung thực: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. Không cần kiến thức rộng.",
+      "es": "(2) El autor dice que al profesor le basta con pasión por la naturaleza y honestidad: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. No necesita un saber amplio.",
+      "pt": "(2) O autor diz que ao professor basta paixão pela natureza e honestidade: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. Não precisa de conhecimento amplo.",
+      "fr": "(2) L'auteur dit qu'il suffit au professeur d'avoir la passion de la nature et de l'honnêteté : 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. Un vaste savoir n'est pas nécessaire.",
+      "de": "(2) Der Autor sagt, Lehrern genügen Begeisterung für die Natur und Ehrlichkeit: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. Breites Wissen ist nicht nötig.",
+      "id": "(2) Penulis berkata guru cukup punya semangat meneliti alam dan sikap jujur: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. Pengetahuan luas tidak wajib.",
+      "th": "(2) ผู้เขียนบอกว่าครูแค่มีใจรักธรรมชาติและความซื่อสัตย์ก็พอ: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」 ไม่จำเป็นต้องรู้กว้าง",
+      "zh": "(2) 作者说教师只需对自然研究有热情并态度诚实即可：「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」。不需要渊博的知识。",
+      "ja": "(2) 筆者は、先生には自然への熱と正直な態度があれば足りると述べています。「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」。広い知識は必要ありません。",
+      "ko": "(2) 필자는 교사에게 자연 연구에 대한 열의와 정직한 태도만 있으면 충분하다고 말합니다: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. 넓은 지식은 필요 없습니다.",
+      "hi": "(2) लेखक कहता है कि शिक्षक के लिए प्रकृति के प्रति लगन और ईमानदारी काफ़ी है: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」। व्यापक ज्ञान ज़रूरी नहीं।",
+      "ar": "(2) يقول الكاتب إن المعلم يكفيه شغف بدراسة الطبيعة وأمانة: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. لا حاجة إلى معرفة واسعة.",
+      "ru": "(2) Автор говорит, что учителю достаточно увлечённости природой и честности: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. Обширные знания не нужны.",
+      "tr": "(2) Yazar, öğretmene doğaya tutku ve dürüstlük yetermiş der: 「正直な態度で、生徒と共に根気よく自然と取込み合うという気があれば十分である」. Geniş bilgi gerekmez."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e4",
+   "type": "short",
+   "text": "子供の時分に老人から聞いた話によると、ほんとうの真剣勝負というものはこれとはまるでちがうものだそうである。にらみ合う時間ばかり長くて、刀の先がちょっとさわったと思うと両方一度にぱっと後ろへ飛びしざってまたにらみ合う。にらみ合うだけでだんだん呼吸がせわしくなって肩息になるのだという。聞いただけでもすごくなる。",
+   "notes": [
+    {
+     "w": "真剣勝負",
+     "r": "しんけんしょうぶ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "映画雑感（Ⅲ）",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2497.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 90–90 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e4-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が老人から聞いた、本当の真剣勝負はどのようなものか。",
+     "options": [
+      "にらみ合いが長く続き、刀が触れるとすぐ離れてまたにらみ合う。",
+      "刀を激しく打ち合って、あっという間に勝負が決まってしまう。",
+      "お互いに刀を一度も触れ合わせないまま、にらみ合いだけで終わる。",
+      "にらみ合いは短く、息が苦しくなる前に相手の肩を斬って終わる。"
+     ],
+     "answer": 0,
+     "evidence": "にらみ合う時間ばかり長くて、刀の先がちょっとさわったと思うと両方一度にぱっと後ろへ飛びしざって",
+     "why": {
+      "en": "(1) The old man says the real duel is mostly staring, with swords briefly touching, both jumping back, and staring again: 「にらみ合う時間ばかり長くて」.",
+      "vi": "(1) Ông lão kể đấu kiếm thật chủ yếu là nhìn chằm chằm, kiếm chạm nhẹ rồi cả hai nhảy lùi và lại nhìn nhau: 「にらみ合う時間ばかり長くて」.",
+      "es": "(1) El anciano dice que el duelo real es sobre todo mirarse fijamente; las espadas se rozan, ambos saltan atrás y vuelven a mirarse: 「にらみ合う時間ばかり長くて」.",
+      "pt": "(1) O velho diz que o duelo real é sobretudo um encarar longo; as espadas se tocam, ambos recuam e voltam a se encarar: 「にらみ合う時間ばかり長くて」.",
+      "fr": "(1) Le vieil homme dit que le vrai duel est surtout un long face-à-face; les lames se touchent, les deux bondissent en arrière et se fixent: 「にらみ合う時間ばかり長くて」.",
+      "de": "(1) Der Alte sagt, das echte Duell besteht meist aus langem Anstarren; die Klingen berühren sich, beide springen zurück und starren wieder: 「にらみ合う時間ばかり長くて」.",
+      "id": "(1) Orang tua itu bilang duel sungguhan sebagian besar saling menatap; pedang bersentuhan, keduanya melompat mundur lalu saling menatap lagi: 「にらみ合う時間ばかり長くて」.",
+      "th": "(1) ชายชราเล่าว่าการดวลจริงส่วนใหญ่คือการจ้องกันนาน ดาบแตะกันแล้วทั้งคู่กระโดดถอยและจ้องกันอีก: 「にらみ合う時間ばかり長くて」.",
+      "zh": "(1) 老人说真正的比剑多半是长时间对峙，刀尖一碰两人就同时跳开，再次对视：「にらみ合う時間ばかり長くて」。",
+      "ja": "(1) 老人の話では、本当の真剣勝負は対峙の時間が長く、刀が触れるとすぐ離れてまた対峙する：「にらみ合う時間ばかり長くて」。",
+      "ko": "(1) 노인에 따르면 진짜 진검승부는 노려보는 시간이 길고, 칼끝이 닿으면 둘 다 뒤로 물러나 다시 노려본다: 「にらみ合う時間ばかり長くて」.",
+      "hi": "(1) बुज़ुर्ग के अनुसार असली द्वंद्व में ज़्यादातर देर तक घूरना होता है; तलवारें छूते ही दोनों पीछे कूदते हैं और फिर घूरते हैं: 「にらみ合う時間ばかり長くて」.",
+      "ar": "(1) يقول الرجل العجوز إن المبارزة الحقيقية تكون غالبًا تحديقًا طويلًا؛ تتلامس السيوف ثم يقفز الاثنان للخلف ويتحدقان من جديد: 「にらみ合う時間ばかり長くて」.",
+      "tr": "(1) Yaşlı adam gerçek düellonun çoğunlukla uzun süre bakışmak olduğunu söyler; kılıçlar değer, ikisi de geri sıçrar ve yine bakışır: 「にらみ合う時間ばかり長くて」.",
+      "ru": "(1) Старик говорит, что настоящий поединок — это в основном долгое противостояние взглядов; клинки касаются, оба отскакивают и снова смотрят: 「にらみ合う時間ばかり長くて」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e5",
+   "type": "short",
+   "text": "アメリカのスロッソンという新聞記者のかいた書物の口絵にある写真はちょっとちがった感じを与える。どこか皮肉な、今にも例の人を笑わせる顔をしそうなところがある。また最近にタイムス週刊の画報に出た、彼がキングス・カレッジで講演をしている横顔もちょっと変っている。顔面に対してかなり大きな角度をして突き出た三角形の大きな鼻が眼に付く。",
+   "notes": [
+    {
+     "w": "角度",
+     "r": "かくど"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "アインシュタイン",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card43074.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 40–40 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e5-1",
+     "section": "read",
+     "type": "short",
+     "q": "タイムス週刊の画報にある講演中の横顔の写真で、筆者が特に目につくと述べているのはどれか。",
+     "options": [
+      "皮肉な表情で今にも人を笑わせようとしている口もと",
+      "キングス・カレッジの講堂にならぶ大勢の聴衆の顔",
+      "顔から大きく突き出ている三角形の大きな鼻",
+      "新聞記者の書物の口絵と同じ、まじめな感じの目つき"
+     ],
+     "answer": 2,
+     "evidence": "かなり大きな角度をして突き出た三角形の大きな鼻が眼に付く",
+     "why": {
+      "en": "(3) The profile photo stands out for the big triangular nose jutting out: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "vi": "(3) Điểm nổi bật trong ảnh nghiêng là chiếc mũi to hình tam giác nhô ra: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "es": "(3) Lo que más llama la atención del perfil es la gran nariz triangular que sobresale: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "pt": "(3) O que mais chama a atenção no perfil é o grande nariz triangular que se projeta: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "fr": "(3) Dans le profil, ce qui frappe est le grand nez triangulaire saillant : 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "de": "(3) Am Profilfoto fällt die große, dreieckig vorstehende Nase auf: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "id": "(3) Yang menonjol pada foto samping adalah hidung besar berbentuk segitiga yang menjorok: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "th": "(3) สิ่งที่สะดุดตาในภาพด้านข้างคือจมูกใหญ่รูปสามเหลี่ยมที่ยื่นออกมา: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "zh": "(3) 侧脸照片中引人注目的是向外突出的三角形大鼻子：「大きな角度をして突き出た三角形の大きな鼻が眼に付く」。",
+      "ja": "(3) 横顔の写真で目につくのは、突き出た三角形の大きな鼻だと述べている：「大きな角度をして突き出た三角形の大きな鼻が眼に付く」。",
+      "ko": "(3) 옆얼굴 사진에서 눈에 띄는 것은 튀어나온 삼각형의 큰 코이다: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "hi": "(3) प्रोफ़ाइल फ़ोटो में सबसे ध्यान खींचने वाली चीज़ बाहर निकली त्रिकोणीय बड़ी नाक है: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "ar": "(3) ما يلفت النظر في صورة الوجه الجانبي هو الأنف الكبير المثلث البارز: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "ru": "(3) В профиле бросается в глаза большой треугольный выступающий нос: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」.",
+      "tr": "(3) Yan profil fotoğrafında dikkat çeken, öne çıkan büyük üçgen buruntur: 「大きな角度をして突き出た三角形の大きな鼻が眼に付く」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e6",
+   "type": "short",
+   "text": "科学者としては、世間に対する自分の義務として、出来得る限りは、世間からの要求に応じなければならないと考える人は、むしろ多数であろう。そう考える以上は、場合によっては自分の大事な研究時間をずいぶん思い切って割いても世間の要求に応じるために忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない。",
+   "src": {
+    "kind": "aozora",
+    "work": "雑記（Ⅰ）",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42220.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 61–61 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e6-1",
+     "section": "read",
+     "type": "short",
+     "q": "「そう考える以上」、世間の要求に応じようとする科学者はどうなると筆者は言っていますか。",
+     "options": [
+      "世間の要求を断るために、研究の時間をもっと増やすことになる",
+      "世間から感謝されるので、心のエネルギーが自然に増えることになる",
+      "大切な研究時間を削って忙しくなり、心の力を余計に使うことになる",
+      "研究に集中できるので、忙しさがなくなって楽になることになる"
+     ],
+     "answer": 2,
+     "evidence": "忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない",
+     "why": {
+      "en": "(3) Meeting the world's demands costs precious research time and extra mental energy: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. The others reverse this.",
+      "vi": "(3) Đáp ứng yêu cầu của xã hội thì mất thời gian nghiên cứu quý giá và tốn thêm năng lượng tinh thần: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. Các đáp án khác nói ngược lại.",
+      "es": "(3) Responder a las demandas del mundo cuesta tiempo de investigación y energía mental extra: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. Las otras opciones dicen lo contrario.",
+      "pt": "(3) Atender às demandas do mundo custa tempo de pesquisa e energia mental extra: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. As outras opções dizem o contrário.",
+      "fr": "(3) Répondre aux demandes du monde coûte du temps de recherche et de l'énergie mentale en plus : 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. Les autres choix disent le contraire.",
+      "de": "(3) Den Erwartungen der Welt zu entsprechen kostet Forschungszeit und zusätzliche geistige Energie: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. Die anderen Optionen sagen das Gegenteil.",
+      "id": "(3) Memenuhi tuntutan masyarakat memakan waktu penelitian dan energi mental ekstra: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. Pilihan lain menyatakan sebaliknya.",
+      "th": "(3) การตอบสนองความต้องการของสังคมต้องเสียเวลาวิจัยอันมีค่าและพลังใจเพิ่ม: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」 ตัวเลือกอื่นกล่าวตรงข้าม",
+      "zh": "(3) 满足社会的要求要牺牲宝贵的研究时间，并额外消耗心力：「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」。其他选项说的正相反。",
+      "ja": "(3) 世間に応じると、大事な研究時間を割き、心のエネルギーも余計に使う：「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」。他の選択肢は逆のことを言っている。",
+      "ko": "(3) 세상의 요구에 응하면 소중한 연구 시간을 쪼개고 정신적 에너지를 더 쓰게 된다: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. 다른 선택지는 반대로 말한다.",
+      "hi": "(3) दुनिया की माँगें पूरी करने में कीमती शोध-समय और अतिरिक्त मानसिक ऊर्जा लगती है: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」। अन्य विकल्प उलटा कहते हैं।",
+      "ar": "(3) تلبية مطالب المجتمع تكلّف وقت بحث ثمينًا وطاقة ذهنية إضافية: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. الخيارات الأخرى تقول العكس.",
+      "ru": "(3) Выполнение требований общества отнимает время исследований и лишнюю душевную энергию: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. Другие варианты говорят обратное.",
+      "tr": "(3) Toplumun taleplerini karşılamak değerli araştırma zamanını ve fazladan zihinsel enerjiyi tüketir: 「忙しい想いをし、従ってそれだけの心のエネルギーを余計に消磨させなければならない」. Diğer seçenekler tersini söyler."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e7",
+   "type": "short",
+   "text": "自白すれば私はその四字から新たに出立したのであります。そうして今のようにただ人の尻馬にばかり乗って空騒ぎをしているようでははなはだ心元ない事だから、そう西洋人ぶらないでも好いという動かすべからざる理由を立派に彼らの前に投げ出してみたら、自分もさぞ愉快だろう、人もさぞ喜ぶだろうと思って、著書その他の手段によって、それを成就するのを私の生涯の事業としようと考えたのです。",
+   "notes": [
+    {
+     "w": "愉快",
+     "r": "ゆかい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "私の個人主義",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card772.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 31–31 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e7-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、何を生涯の事業にしようと考えましたか。",
+     "options": [
+      "西洋人のまねをしなくてよい理由を、著書などで人々に示すこと",
+      "西洋の新しい学問を学ぶために、外国へ留学して研究すること",
+      "人々の意見に合わせて、みんなと楽しく議論を続けていくこと",
+      "自分の若いころをふり返って、くわしい自伝を書き残すこと"
+     ],
+     "answer": 0,
+     "evidence": "著書その他の手段によって、それを成就するのを私の生涯の事業としよう",
+     "why": {
+      "en": "(1) The writer plans to show, through books and other means, why one need not imitate Westerners: 「著書その他の手段によって…生涯の事業としよう」.",
+      "vi": "(1) Tác giả định dùng sách và các cách khác để chứng minh không cần bắt chước người phương Tây: 「著書その他の手段によって…生涯の事業としよう」.",
+      "es": "(1) El autor quiere mostrar con libros y otros medios que no hace falta imitar a los occidentales: 「著書その他の手段によって…生涯の事業としよう」.",
+      "pt": "(1) O autor quer mostrar, por livros e outros meios, que não é preciso imitar os ocidentais: 「著書その他の手段によって…生涯の事業としよう」.",
+      "fr": "(1) L'auteur veut montrer, par des livres et d'autres moyens, qu'il n'est pas nécessaire d'imiter les Occidentaux : 「著書その他の手段によって…生涯の事業としよう」.",
+      "de": "(1) Der Autor will durch Bücher und andere Mittel zeigen, dass man den Westlern nicht nacheifern muss: 「著書その他の手段によって…生涯の事業としよう」.",
+      "id": "(1) Penulis ingin menunjukkan lewat buku dan cara lain bahwa tak perlu meniru orang Barat: 「著書その他の手段によって…生涯の事業としよう」.",
+      "th": "(1) ผู้เขียนจะใช้หนังสือและวิธีอื่นแสดงเหตุผลว่าไม่จำเป็นต้องเลียนแบบชาวตะวันตก: 「著書その他の手段によって…生涯の事業としよう」",
+      "zh": "(1) 作者打算通过著作等手段，说明不必模仿西方人，并以此为毕生事业：「著書その他の手段によって…生涯の事業としよう」。",
+      "ja": "(1) 筆者は著書などで、西洋人のまねをしなくてよい理由を示すことを生涯の事業にしようとしました：「著書その他の手段によって…生涯の事業としよう」。",
+      "ko": "(1) 필자는 저서 등으로 서양인을 흉내 낼 필요가 없는 이유를 보이는 일을 평생의 사업으로 삼으려 했습니다: 「著書その他の手段によって…生涯の事業としよう」.",
+      "hi": "(1) लेखक पुस्तकों और अन्य तरीकों से दिखाना चाहता है कि पश्चिमी लोगों की नकल ज़रूरी नहीं: 「著書その他の手段によって…生涯の事業としよう」।",
+      "ar": "(1) يريد الكاتب أن يبيّن بالكتب ووسائل أخرى أنه لا حاجة لتقليد الغربيين: 「著書その他の手段によって…生涯の事業としよう」.",
+      "ru": "(1) Автор хочет книгами и другими средствами показать, что подражать западным людям не нужно: 「著書その他の手段によって…生涯の事業としよう」.",
+      "tr": "(1) Yazar kitaplar ve başka yollarla Batılıları taklit etmeye gerek olmadığını göstermek istiyor: 「著書その他の手段によって…生涯の事業としよう」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e8",
+   "type": "short",
+   "text": "宗助は約十分もかかって、すべての広告を丁寧に三返ほど読み直した。別に行って見ようと思うものも、買って見たいと思うものも無かったが、ただこれらの広告が判然と自分の頭に映って、そうしてそれを一々読み終せた時間のあった事と、それをことごとく理解し得たと云う心の余裕が、宗助には少なからぬ満足を与えた。彼の生活はこれほどの余裕にすら誇りを感ずるほどに、日曜以外の出入りには、落ちついていられないものであった。",
+   "notes": [
+    {
+     "w": "云う",
+     "r": "いう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "門",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card785.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 67–67 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e8-1",
+     "section": "read",
+     "type": "short",
+     "q": "宗助が少なからぬ満足を感じたのは、どんなことだったか。",
+     "options": [
+      "広告の中に、行ってみたい店や買ってみたい品を見つけられたこと",
+      "広告を読んでいるあいだは、日曜のように落ちついた気持ちでいられたこと",
+      "三度も読み直したので、広告の内容をほとんど覚えてしまったこと",
+      "広告をすべて読み終える時間があり、内容も理解できたという余裕があること"
+     ],
+     "answer": 3,
+     "evidence": "それをことごとく理解し得たと云う心の余裕が、宗助には少なからぬ満足を与えた",
+     "why": {
+      "en": "(4) Sosuke was satisfied by having the time to read every ad and the leisure of understanding them all: 「ことごとく理解し得たと云う心の余裕」.",
+      "vi": "(4) Sōsuke hài lòng vì có thời gian đọc hết quảng cáo và có sự thong thả khi hiểu hết: 「ことごとく理解し得たと云う心の余裕」.",
+      "es": "(4) Sōsuke se satisfizo por tener tiempo de leer todos los anuncios y la holgura de entenderlos del todo: 「ことごとく理解し得たと云う心の余裕」.",
+      "pt": "(4) Sōsuke ficou satisfeito por ter tempo de ler todos os anúncios e a folga de compreendê-los por completo: 「ことごとく理解し得たと云う心の余裕」.",
+      "fr": "(4) Sōsuke est satisfait d'avoir eu le temps de lire toutes les annonces et l'aisance de tout comprendre : 「ことごとく理解し得たと云う心の余裕」.",
+      "de": "(4) Sōsuke war zufrieden, weil er Zeit hatte, alle Anzeigen zu lesen, und die Muße, alles zu verstehen: 「ことごとく理解し得たと云う心の余裕」.",
+      "id": "(4) Sōsuke puas karena punya waktu membaca semua iklan dan kelonggaran batin untuk memahaminya: 「ことごとく理解し得たと云う心の余裕」.",
+      "th": "(4) โซสุเกะพอใจที่มีเวลาอ่านโฆษณาทั้งหมดและมีใจที่ผ่อนคลายพอจะเข้าใจทั้งหมด: 「ことごとく理解し得たと云う心の余裕」.",
+      "zh": "(4) 宗助满足的是有时间读完所有广告，并有余裕全部理解：「ことごとく理解し得たと云う心の余裕」。",
+      "ja": "(4) 広告を全部読む時間があり、すべて理解できたという心の余裕が満足の理由である：「ことごとく理解し得たと云う心の余裕」。",
+      "ko": "(4) 소스케는 광고를 모두 읽을 시간이 있었고 전부 이해했다는 마음의 여유에 만족했다: 「ことごとく理解し得たと云う心の余裕」.",
+      "hi": "(4) सोसुके को सारे विज्ञापन पढ़ने का समय मिलने और सब समझ लेने की मानसिक फुर्सत से संतोष हुआ: 「ことごとく理解し得たと云う心の余裕」.",
+      "ar": "(4) رضي سوسوكي لأن لديه وقتًا لقراءة كل الإعلانات وسعة نفسية لفهمها كلها: 「ことごとく理解し得たと云う心の余裕」.",
+      "ru": "(4) Сосукэ был доволен: у него было время прочесть все объявления и душевный запас, чтобы всё понять: 「ことごとく理解し得たと云う心の余裕」.",
+      "tr": "(4) Sōsuke, tüm ilanları okuyacak zamanı ve hepsini anlayacak gönül rahatlığı olduğu için memnun oldu: 「ことごとく理解し得たと云う心の余裕」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e9",
+   "type": "short",
+   "text": "私はまだ演説ということをあまり――あまりではないほとんどやった事のない男で、頼まれた事は今まで大分ありましたけれどもみんな断ってしまいました。どうも嫌なんですな。それにできないのです。その代り講義の方はこの間まで毎日やって来ましたから、おそらく上手だろうと思うのですけれどもあいにく御頼みが演説でありますから定めて拙いだろうと存じます。",
+   "notes": [
+    {
+     "w": "拙い",
+     "r": "つたない"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "文芸の哲学的基礎",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card755.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 4–4 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e9-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、これから頼まれた演説について、どう思っていますか。",
+     "options": [
+      "講義より演説のほうが得意なので、自信がある",
+      "頼まれた演説は、いつも喜んで引き受けてきた",
+      "毎日講義をしているので、上手に話せるはずだ",
+      "演説は慣れていないので、上手にできないだろう"
+     ],
+     "answer": 3,
+     "evidence": "定めて拙いだろうと存じます",
+     "why": {
+      "en": "(4) The speaker has hardly ever given speeches and says 「定めて拙いだろうと存じます」 (it will surely be poor). He expects not to do well.",
+      "vi": "(4) Người nói hầu như chưa từng diễn thuyết và nói 「定めて拙いだろうと存じます」 (chắc chắn sẽ dở). Ông cho rằng mình sẽ không làm tốt.",
+      "es": "(4) El hablante casi nunca ha dado discursos y dice 「定めて拙いだろうと存じます」 (seguro será malo). Cree que no lo hará bien.",
+      "pt": "(4) O orador quase nunca fez discursos e diz 「定めて拙いだろうと存じます」 (certamente será ruim). Ele acha que não se sairá bem.",
+      "fr": "(4) L'orateur n'a presque jamais fait de discours et dit 「定めて拙いだろうと存じます」 (ce sera sûrement mauvais). Il pense qu'il ne réussira pas.",
+      "de": "(4) Der Sprecher hat fast nie Reden gehalten und sagt 「定めて拙いだろうと存じます」 (sie wird sicher schlecht). Er rechnet damit, es nicht gut zu machen.",
+      "id": "(4) Pembicara hampir tidak pernah berpidato dan berkata 「定めて拙いだろうと存じます」 (pasti buruk). Ia mengira tidak akan berhasil baik.",
+      "th": "(4) ผู้พูดแทบไม่เคยกล่าวสุนทรพจน์ และพูดว่า 「定めて拙いだろうと存じます」 (คงจะแย่แน่) เขาคิดว่าตนจะทำได้ไม่ดี",
+      "zh": "(4) 说话人几乎没做过演讲，并说「定めて拙いだろうと存じます」（一定很拙劣）。他认为自己讲不好。",
+      "ja": "(4) 筆者は演説をほとんどしたことがなく、「定めて拙いだろうと存じます」と言っています。うまくできないだろうと思っています。",
+      "ko": "(4) 화자는 연설을 거의 해 본 적이 없고 「定めて拙いだろうと存じます」(분명 서툴 것)라고 말합니다. 잘하지 못할 것이라 생각합니다.",
+      "hi": "(4) वक्ता ने शायद ही कभी भाषण दिया है और कहता है 「定めて拙いだろうと存じます」 (ज़रूर खराब होगा)। उसे लगता है कि वह अच्छा नहीं कर पाएगा।",
+      "ar": "(4) المتحدث لم يُلقِ خطبًا تقريبًا ويقول 「定めて拙いだろうと存じます」 (ستكون رديئة حتمًا). يتوقع ألا يُحسن الأداء.",
+      "ru": "(4) Оратор почти никогда не выступал с речами и говорит 「定めて拙いだろうと存じます」 (наверняка будет плохо). Он считает, что справится плохо.",
+      "tr": "(4) Konuşmacı neredeyse hiç konuşma yapmamış ve 「定めて拙いだろうと存じます」 (kesin kötü olur) diyor. İyi yapamayacağını düşünüyor."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-e10",
+   "type": "short",
+   "text": "小説はしだいに忙しくなる。朝は依然として寝坊をする。一度家のものが文鳥の世話をしてくれてから、何だか自分の責任が軽くなったような心持がする。家のものが忘れる時は、自分が餌をやる水をやる。籠の出し入れをする。しない時は、家のものを呼んでさせる事もある。自分はただ文鳥の声を聞くだけが役目のようになった。",
+   "notes": [
+    {
+     "w": "寝坊",
+     "r": "ねぼう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "文鳥",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card753.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 44–44 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-4-n3-e10-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、今の文鳥との関わり方をどのように述べているか。",
+     "options": [
+      "世話は主に家の人がするようになり、自分は文鳥の声を聞くだけの役目になった",
+      "小説が忙しくなっても朝は早く起き、毎日自分で餌と水をやり続けている",
+      "忙しさのあまり文鳥の世話を忘れてしまい、家の人にいつも叱られている",
+      "家の人に頼めないので、籠の出し入れまですべて自分一人でしている"
+     ],
+     "answer": 0,
+     "evidence": "自分はただ文鳥の声を聞くだけが役目のようになった",
+     "why": {
+      "en": "(1) The family now cares for the bird, so the author's role is just listening to it: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "vi": "(1) Người nhà giờ chăm chim, nên vai trò của tác giả chỉ là nghe tiếng chim hót: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "es": "(1) Ahora la familia cuida al pájaro y el autor solo escucha su canto: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "pt": "(1) Agora a família cuida do pássaro e o autor só ouve o seu canto: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "fr": "(1) La famille s'occupe désormais de l'oiseau ; l'auteur se contente d'écouter son chant : 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "de": "(1) Die Familie versorgt den Vogel jetzt; der Autor hört nur noch zu: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "id": "(1) Kini keluarga merawat burung itu, sehingga peran penulis hanya mendengar kicauannya: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "th": "(1) ตอนนี้คนในบ้านดูแลนก ผู้เขียนมีหน้าที่แค่ฟังเสียงนก: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "zh": "(1) 现在由家人照顾文鸟,作者的任务只剩听它的叫声:「自分はただ文鳥の声を聞くだけが役目のようになった」。",
+      "ja": "(1) 世話は家の人がするようになり、筆者の役目は声を聞くだけになった。「自分はただ文鳥の声を聞くだけが役目のようになった」。",
+      "ko": "(1) 이제 집안 사람이 새를 돌보고, 필자의 역할은 소리를 듣는 것뿐이다: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "hi": "(1) अब घर के लोग पक्षी की देखभाल करते हैं, लेखक का काम बस उसकी आवाज़ सुनना है: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "ar": "(1) صار أهل البيت يعتنون بالطائر، ودور الكاتب مجرد الاستماع إلى صوته: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "ru": "(1) Теперь о птице заботятся домашние, а роль автора — лишь слушать её голос: 「自分はただ文鳥の声を聞くだけが役目のようになった」.",
+      "tr": "(1) Artık kuşa evdekiler bakıyor; yazarın görevi yalnızca sesini dinlemek: 「自分はただ文鳥の声を聞くだけが役目のようになった」."
+     }
+    }
+   ]
+  }
+ ]
+}

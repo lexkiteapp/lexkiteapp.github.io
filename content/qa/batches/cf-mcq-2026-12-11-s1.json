@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-11-s1",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 1,
+ "checked": [
+  {
+   "id": "deduction-present-b1#0",
+   "ok": false,
+   "note": "explain: 'can't' is not used for positive deduction",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}

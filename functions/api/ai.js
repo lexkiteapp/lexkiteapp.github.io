@@ -3,9 +3,9 @@
  *   Prompt hệ thống do MÁY CHỦ chọn theo task (functions/api/_aitask.js) – trường `sys` cũ bị bỏ qua (máy khách cũ: suy task từ kind/sys, vẫn dùng bản của máy chủ).
  *   Khách: header X-Lexkite-Human = vé người thật (web/js/human.js → /api/human, docs/HUMAN.md); đăng nhập (Authorization: Bearer <Firebase ID token>) thì khỏi cần.
  *   → { out: <JSON kết quả>, left: lượt còn lại hôm nay, model, tier }
- * Chuỗi model theo chất lượng: functions/api/_aichain.js (Gemini Flash → Groq gpt-oss-120b → [Llama 8B chỉ khi golden đạt]) – docs/AI-CHAIN.md.
+ * Chuỗi model theo chất lượng: functions/api/_aichain.js (Gemini Flash → [Llama 8B chỉ khi golden đạt]; Groq bỏ 14/12/2026) – docs/AI-CHAIN.md.
  * Hạn mức: functions/api/_quota.js (tính năng 'ai' = chấm bài, 'chat' = Roleplay kind 'rp') – theo người + theo IP + cầu dao nhà cung cấp
- * (Gemini/Groq gần 80% trần theo số khóa → bỏ tuyến đó; không còn tuyến → 429 'quota.busy', máy khách chấm nhanh theo quy tắc / kịch bản soạn sẵn). Xem docs/QUOTAS.md.
+ * (Gemini gần 80% trần theo số khóa → bỏ tuyến đó; không còn tuyến → 429 'quota.busy', máy khách chấm nhanh theo quy tắc / kịch bản soạn sẵn). Xem docs/QUOTAS.md.
  * Giám sát: mỗi lượt đếm tuyến phục vụ (_aimix.js) → cảnh báo 'ai:weak' khi > 10 % lượt/giờ rơi về model yếu hoặc báo bận.
  * Kết quả lưu đệm trong D1 theo hash đề + bài (chỉ kết quả chất lượng cao) → chấm lại cùng bài không tốn lượt. */
 import { claims } from './sync.js';
@@ -19,6 +19,7 @@ import { humanGate } from './_human.js';
 import { pickSys, enforceHuman, schemaNote } from './_aitask.js';
 import { fitFor } from './_aischema.js';
 
+const INFLIGHT = new Map(); // h → Promise<runChain> đang chạy (trong một isolate) – gộp request trùng
 const MAX_PROMPT = 14000;
 const CACHE_V = 'v2|'; // 03/11: đổi chuỗi model → bỏ đệm cũ (có câu chấm sai của Llama 8B)
 const ORIGINS = /^(https:\/\/((www\.)?lexkite\.com|([a-z0-9-]+\.)?lexkite\.pages\.dev)|https?:\/\/localhost(:\d+)?|capacitor:\/\/localhost|chrome-extension:\/\/[a-z]{32})$/;
@@ -70,7 +71,7 @@ export async function geminiCall(env, body, model) {
 }
 // Người gọi nội bộ (Quản trị: studio, mạng xã hội) – cùng chuỗi chất lượng; được phép rơi về Llama 8B (allowWeak) như trước, vì không phải câu trả lời cho người học.
 export async function runModel(env, sys, prompt, temp = 0.2, use = { gemini: true, wai: true }) {
-  const r = await runChain(env, sys, prompt, { temp, use: { gemini: use.gemini !== false, groq: use.groq !== false, wai: use.wai !== false }, allowWeak: true, deadline: Date.now() + 90e3 });
+  const r = await runChain(env, sys, prompt, { temp, use: { gemini: use.gemini !== false, wai: use.wai !== false }, allowWeak: true, deadline: Date.now() + 90e3 });
   return { out: r.out, model: r.model, diag: r.diag, tier: r.tier, route: r.route };
 }
 let alertAt = 0; // đánh giá cảnh báo tỉ lệ model ≤ 1 lần / 10 phút / isolate, chỉ khi vừa có lượt yếu/bận
@@ -98,14 +99,15 @@ export async function onRequestPost({ request, env, waitUntil }) {
     if (hit) return json(request, 200, { out: JSON.parse(hit.out), cached: true }); // bài đã chấm → không tốn lượt (không báo số lượt còn lại)
     await q.take(imp ? Math.min(20, Math.max(1, Math.floor(+body.n) || 1)) : 1); if (q.res) return q.res;
     // Cầu dao: nhà cung cấp gần 80% trần (theo số khóa) → bỏ tuyến đó; không còn tuyến nào → báo bận (máy khách dùng phương án tại máy)
-    const [gemN, groqN] = await Promise.all([poolCount(env, 'gemini'), poolCount(env, 'groq')]); // đếm, không giải mã
-    const use = { gemini: gemN > 0 && !q.near('gemini', gemN), groq: groqN > 0 && !q.near('groq', groqN), wai: !!env.AI && !q.near('ai') };
+    const gemN = await poolCount(env, 'gemini'); // đếm, không giải mã (Groq bỏ 14/12/2026)
+    const use = { gemini: gemN > 0 && !q.near('gemini', gemN), wai: !!env.AI && !q.near('ai') };
     const day = new Date().toISOString().slice(0, 10), up = 'INSERT INTO ai_quota (id, day, n) VALUES (?1, ?2, 1) ON CONFLICT (id, day) DO UPDATE SET n = n + 1'; // '*' / '*rp': đồng hồ "AI hôm nay" ở Quản trị
     const weakSeen = () => { if (waitUntil && Date.now() - alertAt > 600e3) { alertAt = Date.now(); waitUntil(refreshAlerts(env).catch(() => {})); } };
     let r;
     // fit (CU4): lược đồ rp/rpcoach – sai lược đồ → model kế → hết chuỗi: 'bận' (máy khách rơi về kịch bản)
     // chấm: nhiệt độ 0 – cùng bài ra cùng band (golden 03/11: 0,2 dao động ±0,5)
-    try { r = await runChain(env, sys, prompt, { temp: rp ? 0.7 : 0, rp, use, fit: fitFor(pick.task, body.rp) }); }
+    // 14/12: gộp request trùng – cùng lúc nhiều người gửi CÙNG đề (cùng hash) → một lượt gọi nhà cung cấp, mọi người nhận chung kết quả (giảm lượt/neuron; đệm ai_cache chỉ có sau khi lượt đầu xong)
+    try { let pr = INFLIGHT.get(h), lead = !pr; if (lead) { pr = runChain(env, sys, prompt, { temp: rp ? 0.7 : 0, rp, use, fit: fitFor(pick.task, body.rp) }); INFLIGHT.set(h, pr); pr.then(() => INFLIGHT.delete(h), () => INFLIGHT.delete(h)); } r = await pr; if (!lead) r = { ...r, shared: true }; }
     catch (e) {
       if (e.message !== 'no-model') throw e;
       console.log('ai busy', e.diag || ''); // xem bằng wrangler pages deployment tail – không trả về công khai
@@ -113,11 +115,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
       return (await q.busy()).res;
     }
     const { out, model, route, tier, diag } = r, wai = route === 'wai';
-    const stm = [q.use(route === 'groq' ? 'groq' : wai ? 'ai' : 'gemini', wai ? q.cost : 1), env.DB.prepare(up).bind(rp ? '*rp' : '*', day), mixStmt(env.DB, route)];
+    const stm = [...(r.shared ? [] : [q.use(wai ? 'ai' : 'gemini', wai ? q.cost : 1)]) /* request gộp: không tính lượt nhà cung cấp lần nữa */, env.DB.prepare(up).bind(rp ? '*rp' : '*', day), mixStmt(env.DB, wai && tier === 'high' ? 'waih' : route)];
     if (tier === 'high') stm.push(env.DB.prepare('INSERT OR IGNORE INTO ai_cache (h, out, at) VALUES (?, ?, ?)') /* OR IGNORE: 1 dòng ghi (REPLACE = xoá + chèn = 2); chỉ chạy khi chưa có trong đệm */.bind(h, JSON.stringify(out), Date.now()));
     if (Math.random() < 0.01) stm.push(pruneStmt(env.DB));
     await env.DB.batch(stm);
-    if (WEAK.has(route)) weakSeen();
+    if (WEAK.has(wai && tier === 'high' ? 'waih' : route)) weakSeen();
     out._model = model;
     if (diag && route !== 'gemini') console.log('ai fallback', route, diag); // xem bằng wrangler tail – không trả về công khai
     return json(request, 200, { out, left: q.left, model, tier });

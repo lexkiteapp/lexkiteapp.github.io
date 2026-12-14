@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"Konuşma araması",
 "Các hoạt động của ngày":"Bugünkü etkinlikler",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"Sınav tarzı sorular, anında açıklamalı",
-"Cô Ama":"Ama Öğretmen",
 "Dùng từ trong câu":"Kelimeleri cümlede kullan",
 "Dùng từ vừa học trong tình huống thật":"Yeni kelimeleri gerçek bir durumda kullan",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"Önce kolay, sonra zor: tanı → eşleştir → dinle → cümlede kullan → konuş.",

@@ -60,6 +60,8 @@ Lý do người học hay nhầm:
 
 Hãy tự hỏi đúng một câu: **"Bài đọc có câu nào mâu thuẫn trực tiếp với câu phát biểu không?"**
 
+Dạng hỏi quan điểm tác giả có cách làm riêng, xem bài [IELTS Reading Yes/No/Not Given](/vi/blog/ielts-reading-yes-no-not-given-meo-lam-bai/).
+
 - Có câu mâu thuẫn → **False**.
 - Không có câu nào xác nhận, cũng không có câu nào mâu thuẫn → **Not Given**.
 

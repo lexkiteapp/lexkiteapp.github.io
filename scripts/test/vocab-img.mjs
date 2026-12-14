@@ -47,7 +47,7 @@ ok(checkImg({ ...good, base: 'https://lexkite.com/vimg/' }, senses).some(e => e.
   ok(head.v === 3 && N === 64 && head.base === img.base && !('m' in head) && rd('web/js/lexicon-img.json').length < 200, 'đầu chỉ mục v3 nhỏ {v, base, sv, on, n} – không mang m');
   ok(Object.keys(ix.m).length === Object.values(img.items).filter(e => e.h).length && shards.every((o, i) => Object.keys(o.m).every(k => SH(k.split('#')[0]) === i)), 'mảnh v3 gộp lại khớp img.json, mỗi khoá đúng mảnh fnv(từ) % 64');
   ok(/const SH = \(w, n\) => \{ let h = 0x811c9dc5; for \(const ch of String\(w\)\.toLowerCase\(\)\) \{ h \^= ch\.codePointAt\(0\); h = Math\.imul\(h, 0x01000193\) >>> 0; \} return h % n; \}/.test(rd('web/js/vocab-img.js')) && /imgSh = w => \{ let h = 0x811c9dc5;/.test(rd('scripts/build-lexicon.mjs')), 'hàm mảnh app trùng build-lexicon');
-  ok(['.github/workflows/vocab-img-scene.yml', 'scripts/vocab-img/publish.mjs', '.github/workflows/vocab-img-free.yml'].every(f => /web\/js\/vimg/.test(rd(f)) && /extension\/app\/js\/vimg/.test(rd(f))), 'mọi bước tự commit ảnh có git add các mảnh js/vimg (không lệch → Prod đỏ)');
+  ok(['.github/workflows/vocab-img-scene.yml', 'scripts/vocab-img/publish.mjs', '.github/workflows/vocab-img-free.yml'].every(f => /web\/js\/vimg/.test(rd(f)) && !/extension\/app\/js\/vimg/.test(rd(f))), 'mọi bước tự commit ảnh có git add các mảnh web/js/vimg (extension/app là bản sinh không commit – git add đường bị ignore sẽ đỏ) (không lệch → Prod đỏ)');
   ok(Math.max(...shards.map((_, i) => rd(`web/js/vimg/${String(i).padStart(2, '0')}.json`).length)) < 60e3, 'mỗi mảnh < 60 KB (đủ 20k ảnh ~15 KB)');
   ok(Object.entries(ix.m).every(([k, h]) => img.items[k].h === h) && shards.every((_, i) => !/"(photo|src|by|lic)"/.test(rd(`web/js/vimg/${String(i).padStart(2, '0')}.json`))) && Object.entries(ix.p || {}).every(([k, h]) => img.items[k].photo.h === h && !Object.values(ix.m).includes(h)), 'chỉ mục app chỉ mang h (biểu tượng/minh họa) – không dữ liệu ảnh chụp');
   ok(ix.x.every(k => img.items[k].x2 === true) && Object.keys(img.items).filter(k => img.items[k].x2 === true).length === ix.x.length, 'x = đúng các khoá x2'); }
@@ -386,7 +386,7 @@ else:
   ok(/!cardResting\(cards\.items\[k\]\)/.test(src) && /\|\| cardResting\(c\)\) continue/.test(src) && !/\(c\.e4bad \|\| 0\) < 3\) todo\.push/.test(src), '--gaps bỏ thẻ đang nghỉ; --cards viết lại thẻ hỏng đã nghỉ xong (không bỏ vĩnh viễn)');
   ok(/e4bad: \(o\.e4bad \|\| 0\) \+ 1, badAt:/.test(src), 'thẻ hỏng ghi badAt (cả nghĩa chưa có thẻ) – không viết lại mỗi lượt');
   ok(sc.CARD_CHAIN.indexOf('groq') === 0 && sc.CARD_CHAIN.indexOf('gem') < sc.CARD_CHAIN.indexOf('cf2') && /chain: CARD_CHAIN/.test(src), 'thẻ văn bản: Groq/Gemini miễn phí trước cf2 (neuron CF để vẽ)');
-  ok((wf.match(/GROQ_POOL: \$\{\{ secrets\.GROQ_POOL \}\}/g) || []).length >= 3 && (wf.match(/GEMINI_POOL: \$\{\{ secrets\.GEMINI_POOL \}\}/g) || []).length >= 3, 'prep/shard/fill nhận GROQ_POOL + GEMINI_POOL');
+  ok(!/GROQ_POOL/.test(wf) && (wf.match(/GEMINI_POOL: \$\{\{ secrets\.GEMINI_POOL \}\}/g) || []).length >= 3, 'prep/shard/fill nhận GEMINI_POOL (Groq đã bỏ 14/12, không còn GROQ_POOL)');
   ok(/scene\.mjs --gaps 1000000 --shard 0\/1/.test(wf) && /m=\$\(\( \(G \+ 39\) \/ 40 \)\)/.test(wf), 'plan: số việc theo số nghĩa vẽ được, 0 nghĩa → bỏ lượt (không cài giám khảo 10 máy cho 1 nghĩa)');
 }
 // 03/12: --gaps phủ mọi nghĩa trừ hư từ (cụm từ + vật cụ thể); nghĩa có thẻ cảnh → kind 'scene' (cùng giám khảo, đăng được)

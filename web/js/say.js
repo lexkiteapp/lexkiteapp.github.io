@@ -30,7 +30,7 @@
     const [sid, iid] = String(arg || '').split('/'), s = D.series.find(x => x.id === sid);
     if (!s) return list(view, D);
     const i = Math.max(0, s.items.findIndex(x => x.id === iid));
-    if (!iid || s.items[i].id !== iid) { location.replace('#/say/' + s.id + '/' + s.items[i].id); return; }
+    if (!iid || s.items[i].id !== iid) { location.replace(location.pathname + location.search + '#/say/' + s.id + '/' + s.items[i].id); return; }
     card(view, s, i);
   });
 

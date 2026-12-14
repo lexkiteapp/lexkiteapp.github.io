@@ -1,0 +1,553 @@
+{
+ "id": "city-s04-e08",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 8,
+ "level": "A2",
+ "title": "The Quiet Song",
+ "summary": "Victor is nervous about playing the old piano in front of his friends.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-1c47ef39",
+  "h": 866
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Maya": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos",
+  "Iris": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Behind the Door",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "The music room is ready tonight.",
+     "img": "c1-p01-70a1864b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "What a beautiful piano!",
+     "img": "c1-p02-08531cba",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We used to play music here every night.",
+     "img": "c1-p03-0615af8c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you play a song for us?",
+     "img": "c1-p04-87fc6d7d",
+     "h": 674
+    },
+    {
+     "who": "Maya",
+     "text": "You know this piano better than I do.",
+     "img": "c1-p05-9bc344c2",
+     "h": 683
+    },
+    {
+     "who": "Victor",
+     "text": "I feel nervous in front of people.",
+     "img": "c1-p06-28ac283c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We can keep the room quiet.",
+     "img": "c1-p07-7da9a338",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I need some time to practice.",
+     "img": "c1-p08-7e3cb829",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We would love to listen whenever you are ready.",
+     "img": "c1-p09-cb2b1a78",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I cannot remember the melody.",
+     "img": "c1-p10-2f3f2d27",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps this music book will help.",
+     "img": "c1-p11-ed5e73e1",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That song has a very special meaning.",
+     "img": "c1-p12-5c6c0965",
+     "h": 810
+    }
+   ],
+   "words": [
+    "music",
+    "piano",
+    "song",
+    "nervous",
+    "quiet",
+    "practice",
+    "listen"
+   ],
+   "quiz": [
+    {
+     "q": "Who opens the room?",
+     "options": [
+      "James",
+      "Emma",
+      "Maya"
+     ],
+     "answer": 2,
+     "explain": "Maya opens the door with her brass key."
+    },
+    {
+     "q": "Why does Victor hesitate?",
+     "options": [
+      "He feels nervous",
+      "He is hungry",
+      "He is late"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"I feel nervous in front of people.\""
+    },
+    {
+     "q": "What is inside the book?",
+     "options": [
+      "A ticket",
+      "A wooden star",
+      "A ribbon"
+     ],
+     "answer": 1,
+     "explain": "Victor opens the music book and finds a wooden star."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star in the book."
+   },
+   "say": {
+    "q": "Ask someone to play a song.",
+    "a": [
+     "Could you play a song?",
+     "Would you play a song for us?"
+    ]
+   }
+  },
+  {
+   "title": "A Gentle Beginning",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "I used to perform this song here.",
+     "img": "c2-p01-1c632339",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "You do not have to perform tonight.",
+     "img": "c2-p02-c196e490",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Could you give me a moment to practice?",
+     "img": "c2-p03-a792fa23",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Of course, we can listen from outside.",
+     "img": "c2-p04-958ff78d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let us find a quiet place to sit.",
+     "img": "c2-p05-e391b5b3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "He looks nervous, but he wants to try.",
+     "img": "c2-p06-a2049463",
+     "h": 647
+    },
+    {
+     "who": "Victor",
+     "text": "I remember the first part of the melody.",
+     "img": "c2-p07-3bf6ace0",
+     "h": 683
+    },
+    {
+     "who": "Maya",
+     "text": "You can play it slowly.",
+     "img": "c2-p08-8f063a35",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I feel more confident now.",
+     "img": "c2-p09-c8dffa0d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That music sounds familiar to me.",
+     "img": "c2-p10-d709732c",
+     "h": 656
+    },
+    {
+     "who": "James",
+     "text": "Maybe we heard it at the café before.",
+     "img": "c2-p11-c43a0684",
+     "h": 657
+    },
+    {
+     "who": "Victor",
+     "text": "Look, something is behind the music book.",
+     "img": "c2-p12-b210f6ff",
+     "h": 810
+    }
+   ],
+   "words": [
+    "song",
+    "perform",
+    "practice",
+    "listen",
+    "quiet",
+    "nervous",
+    "confident",
+    "music"
+   ],
+   "quiz": [
+    {
+     "q": "What does Victor need?",
+     "options": [
+      "Time to practice",
+      "A new piano",
+      "A cup of tea"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Could you give me a moment to practice?\""
+    },
+    {
+     "q": "Where do Emma and James sit?",
+     "options": [
+      "Outside the café",
+      "Near the doorway",
+      "At the counter"
+     ],
+     "answer": 1,
+     "explain": "They put two chairs near the open door and listen."
+    },
+    {
+     "q": "What does Victor find?",
+     "options": [
+      "A key",
+      "A coin",
+      "A faded photograph"
+     ],
+     "answer": 2,
+     "explain": "Victor finds a faded photograph behind the music book."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the faded photograph."
+   },
+   "say": {
+    "q": "Ask for a moment to practice.",
+    "a": [
+     "Could you give me a moment to practice?",
+     "Could I practice for a moment?"
+    ]
+   }
+  },
+  {
+   "title": "Friends Who Listen",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "We should invite our friends to listen too.",
+     "img": "c3-p01-445d6d75",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I love a quiet evening with friends.",
+     "img": "c3-p02-653b69d8",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I still feel nervous about making mistakes.",
+     "img": "c3-p03-3986c489",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "You do not need to perform perfectly.",
+     "img": "c3-p04-be1f07fb",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Would you like to hear the whole melody?",
+     "img": "c3-p05-dbb7c2ac",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Yes, please play it for us.",
+     "img": "c3-p06-4ebf6b55",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "All that practice was worth it.",
+     "img": "c3-p07-8b624bd0",
+     "h": 685
+    },
+    {
+     "who": "Maya",
+     "text": "You look much more confident now.",
+     "img": "c3-p08-3b98f6d2",
+     "h": 654
+    },
+    {
+     "who": "Emma",
+     "text": "I want to clap when he finishes.",
+     "img": "c3-p09-2f7b231f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can clap together at the end.",
+     "img": "c3-p10-a404ad77",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That is the last note.",
+     "img": "c3-p11-54239637",
+     "h": 771
+    },
+    {
+     "who": "Iris",
+     "text": "I remember that tune from long ago.",
+     "img": "c3-p12-c285df4f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "listen",
+    "quiet",
+    "nervous",
+    "perform",
+    "practice",
+    "confident",
+    "clap",
+    "tune"
+   ],
+   "quiz": [
+    {
+     "q": "Who joins the listeners?",
+     "options": [
+      "Leo",
+      "Iris",
+      "Nora"
+     ],
+     "answer": 1,
+     "explain": "Iris sits down with them and says, \"I love a quiet evening with friends.\""
+    },
+    {
+     "q": "What does Victor play?",
+     "options": [
+      "A new instrument",
+      "A recording",
+      "The whole melody"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Would you like to hear the whole melody?\""
+    },
+    {
+     "q": "How does Iris react?",
+     "options": [
+      "She remembers the tune",
+      "She leaves",
+      "She falls asleep"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"I remember that tune from long ago.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the piano."
+   },
+   "say": {
+    "q": "Encourage a nervous friend.",
+    "a": [
+     "You do not need to perform perfectly.",
+     "Take your time."
+    ]
+   }
+  },
+  {
+   "title": "The Photograph",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "You should feel confident after that performance.",
+     "img": "c4-p01-7cbbb835",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Everyone wanted to clap for you.",
+     "img": "c4-p02-6f223329",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Thank you for being so patient.",
+     "img": "c4-p03-d695f94b",
+     "h": 686
+    },
+    {
+     "who": "Maya",
+     "text": "Your music brought us together again.",
+     "img": "c4-p04-4327a0d6",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I almost forgot about this photograph.",
+     "img": "c4-p05-6c208829",
+     "h": 638
+    },
+    {
+     "who": "Maya",
+     "text": "Is that our old piano in the photograph?",
+     "img": "c4-p06-6cff17f9",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, but I cannot remember that face.",
+     "img": "c4-p07-9314e494",
+     "h": 693
+    },
+    {
+     "who": "Iris",
+     "text": "Could you let me see the photograph?",
+     "img": "c4-p08-9db1f7d0",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Of course, take a closer look.",
+     "img": "c4-p09-37d8ab5e",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I think I know this person.",
+     "img": "c4-p10-f7ad0b2e",
+     "h": 664
+    },
+    {
+     "who": "Maya",
+     "text": "We should visit the library tomorrow.",
+     "img": "c4-p11-7ffc7245",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Perhaps they have a clearer copy there.",
+     "img": "c4-p12-9f107606",
+     "h": 720
+    }
+   ],
+   "words": [
+    "confident",
+    "clap",
+    "music",
+    "photograph",
+    "piano"
+   ],
+   "quiz": [
+    {
+     "q": "What is in the photograph?",
+     "options": [
+      "A bakery",
+      "A bus",
+      "The old piano"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Is that our old piano in the photograph?\""
+    },
+    {
+     "q": "Who thinks she knows the person?",
+     "options": [
+      "Iris",
+      "Emma",
+      "Maya"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"I think I know this person.\""
+    },
+    {
+     "q": "Where will they go tomorrow?",
+     "options": [
+      "The station",
+      "The library",
+      "The shop"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"We should visit the library tomorrow.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the envelope."
+   },
+   "say": {
+    "q": "Suggest a visit to the library.",
+    "a": [
+     "We should visit the library tomorrow.",
+     "Let us go to the library."
+    ]
+   }
+  }
+ ]
+}

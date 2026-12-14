@@ -113,6 +113,18 @@ jobs:
       - name: Cuộc gọi AI fr (W4) – 24 cuộc A1–C1, một xưng hô tu|vous mỗi cuộc, LanguageTool 0 lỗi trên lời nói/câu mẫu/phản hồi
         if: ${{ matrix.tl == 'fr' }}
         run: node scripts/target/calls-check.mjs --tl fr --lt
+      - name: Truyện ngắn fr – lược đồ + 15 ngôn ngữ + người nói khớp câu hỏi, LanguageTool 0 lỗi (docs/specs/target-stories.md)
+        if: ${{ matrix.tl == 'fr' }}
+        run: node scripts/target/stories-check.mjs --tl fr --lt --min 24 && node scripts/target/stories-pack.mjs fr --check
+      - name: Truyện ngắn pt – cùng cổng (docs/specs/target-stories.md)
+        if: ${{ matrix.tl == 'pt' }}
+        run: node scripts/target/stories-check.mjs --tl pt --lt --min 8 && node scripts/target/stories-pack.mjs pt --check
+      - name: Truyện ngắn zh – cùng cổng, đếm theo chữ (docs/specs/target-stories.md)
+        if: ${{ matrix.tl == 'zh' }}
+        run: node scripts/target/stories-check.mjs --tl zh --min 16 && node scripts/target/stories-pack.mjs zh --check
+      - name: Truyện ngắn fi – cùng cổng (docs/specs/target-stories.md; không có LanguageTool fi)
+        if: ${{ matrix.tl == 'fi' }}
+        run: node scripts/target/stories-check.mjs --tl fi --min 16 && node scripts/target/stories-pack.mjs fi --check
       - uses: actions/cache/save@v4
         if: ${{ always() && hashFiles('.lt-cache/clean.txt') != '' }}
         with: { path: .lt-cache, key: 'lt-${{ matrix.tl }}-${{ github.run_id }}-${{ github.run_attempt }}' }
@@ -152,7 +164,6 @@ jobs:
           LX_IN2: ${{ github.event.inputs.dry == '1' && '--dry' || '' }}
           CF_POOL: ${{ secrets.CF_POOL }}
           GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
           GRABCAST_AI_KEY: ${{ secrets.GRABCAST_AI_KEY }}   # thêm họ mô hình cho giám khảo B khi Gemini 429 (như content-factory)
           AI_POOL_GC_MAX: ${{ github.event.inputs.gc || '100' }}
           AI_POOL_CF2_NEURONS: '120000'   # tuyến cf2 (Workers AI kho CF_POOL) dự phòng khi Groq/Gemini cùng 429; trần neuron/lượt, 4006 hết ngày tự nghỉ

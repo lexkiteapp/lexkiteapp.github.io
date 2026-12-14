@@ -28,6 +28,7 @@
 "Dừng nghe":"Berhenti mendengar",
 "Gõ câu trả lời":"Ketik jawaban",
 "Gọi cho Ama & Carlos":"Telepon Ama & Carlos",
+"Gọi cho {a} & {b}":"Telepon {a} & {b}",
 "Gọi hỏi thuê căn hộ":"Menelepon soal sewa apartemen",
 "Gọi ngay":"Telepon sekarang",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"Saran tambahan dari pemeriksa tata bahasa di perangkat (Harper).",

@@ -116,6 +116,8 @@ You can test your spoken delivery and pronunciation clarity by speaking these ex
 
 When answering Task 2 questions regarding technological progress, structure your essay logically to balance economic benefits against human considerations.
 
+Topics about screens, news and online adverts overlap with this one, so [vocabulary for media and advertising](/en/blog/ielts-vocabulary-for-media-and-advertising/) is a useful companion list.
+
 1. **Introduction:** Paraphrase the prompt using technical synonyms (*technological proliferation, automated platforms*). State your overarching thesis clearly without ambiguous hedging.
 2. **Body Paragraph 1 (Economic and Operational Gains):** Discuss how technology boosts productivity, streamlines logistical chains, and accelerates scientific research. Use specific collocations like *operational scalability* and *unprecedented efficiency*.
 3. **Body Paragraph 2 (Societal and Ethical Repercussions):** Address challenges such as algorithmic accountability, digital isolation, or data exploitation. This balanced perspective demonstrates critical thinking.

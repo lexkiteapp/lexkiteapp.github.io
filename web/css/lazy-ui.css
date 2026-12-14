@@ -247,7 +247,7 @@ body.cbt-mode .view { max-width: none; padding: 0; }
 .model-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .2rem; }
 .model-tx b { font-weight: 600; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .model-tx small { color: var(--muted); }
-.sp-topic select { width: auto; max-width: 100%; min-width: 220px; }
+.sp-topic select { flex: 1 1 100%; width: 100%; }
 #mTabs button .mdone { color: var(--good-text); font-weight: 800; }
 .qe-stats { margin-bottom: 1rem; }
 .qe-tbl { width: 100%; border-collapse: collapse; font-size: .88rem; margin-top: .6rem; }
@@ -328,8 +328,8 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .qe-flagged { box-shadow: inset 3px 0 0 var(--gold-text); }
 .qe-rv { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); align-items: center; padding: var(--sp-2) var(--sp-3); margin-bottom: var(--sp-3); border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--bg); font-size: var(--fs-sm); }
 .qe-n.fl { border-color: var(--gold-text); color: var(--gold-text); }
-.qe-n { min-height: 32px; min-width: 32px; position: relative; }
-.qe-n::after { content: ""; position: absolute; inset: -6px; } /* vùng chạm 44 px (cổng tap-targets) */
+.qe-n { min-height: 34px; min-width: 34px; position: relative; }
+.qe-n::after { content: ""; position: absolute; inset: -6px; } /* 34 - 2 viền + 12 = vùng chạm 44 px (cổng tap-targets) */
 #mkMap .qe-fl { position: relative; }
 #mkMap .qe-fl::after { content: "🚩"; font-size: .6em; position: absolute; inset-block-start: -2px; inset-inline-end: -2px; }
 /* P0 kiểm toán 18/11: nút Nghe (chép chính tả) chiếm cả dòng ở ≤ 480 px → ba nút còn lại không rớt dòng lẻ (style.css) */
@@ -357,7 +357,7 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .hero-main .hero-chip { background: var(--on-hero-bg); color: var(--on-hero); }
 .hero-avatar { width: 72px; height: 72px; font-size: var(--fs-xl); background: var(--on-hero-bg); }
 /* path: màu chặng s1–s4 = token trộn đen (đủ tương phản chữ trắng cả sáng/tối; frame color.inline-literal) */
-.dp-stage { --stg-s1: color-mix(in srgb, var(--good), black 40%); --stg-s2: color-mix(in srgb, var(--primary), black 40%); --stg-s3: color-mix(in srgb, var(--gold-text), black 35%); --stg-s4: color-mix(in srgb, var(--again-text), black 25%); }
+.dp-stage { --stg-s1: color-mix(in srgb, var(--good), black 40%); --stg-s2: color-mix(in srgb, var(--primary), black 40%); --stg-s3: color-mix(in srgb, var(--gold-text), black 45%); --stg-s4: color-mix(in srgb, var(--again-text), black 35%); }
 .wa-box { margin-top: .8rem; --on-color: #fff; --wa-bad: #e11d48; --wa-ok: #16a34a; --wa-ok-bg: rgba(22, 163, 74, .08); }
 .wa-list { display: grid; gap: var(--sp-2); max-height: 420px; overflow: auto; }
 .wa-it { border: 1px solid var(--line); border-radius: var(--r-sm); padding: .55rem .7rem; background: var(--surface); }
@@ -431,9 +431,9 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .cam-fold > summary { display: flex; align-items: center; gap: var(--sp-2); cursor: pointer; list-style-position: inside; }
 .cam-fold > summary h3 { margin: 0; }
 .cam-prog { flex: 1 1 6rem; min-width: 4rem; max-width: 12rem; height: 8px; accent-color: var(--primary); }
-/* Nút chính luôn ở màn đầu: thanh hành động dính đáy (Phòng viết, bài ngữ pháp từng bước) – audit 6/12 cta-fold */
-.gr-nav, .wr-bar { position: sticky; bottom: max(var(--sp-2), env(safe-area-inset-bottom)); z-index: 5; padding: var(--sp-2) 0; background: var(--bg); }
-.wr-bar { background: var(--surface); }
+/* Nút chính luôn ở màn đầu: thanh hành động dính đáy (bài ngữ pháp từng bước) – audit 6/12 cta-fold */
+.gr-nav { position: sticky; bottom: max(var(--sp-2), env(safe-area-inset-bottom)); z-index: 5; padding: var(--sp-2) 0; background: var(--bg); }
+.wr-bar { padding: var(--sp-2) 0 var(--sp-4); } /* Phòng viết: nút chính nằm trong luồng cuối form (cùng các màn học; cổng frame-consistency cta.position), chừa đệm đáy */
 .deck-row { display: grid; grid-template-columns: 46px 1.1fr 1.7fr auto auto; gap: .9rem; align-items: center; padding: var(--sp-3) .2rem; border-bottom: 1px solid var(--line); }
 .deck-row .em { font-size: 1.4rem; width: 44px; height: 44px; border-radius: var(--r-sm); display: grid; place-items: center; background: var(--surface-2); overflow: hidden; }
 .deck-row .em img { width: 100%; height: 100%; object-fit: cover; }
@@ -463,3 +463,4 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
   .hide-sm { display: none !important; }
 }
 .top-stats #installBtn { min-width: 44px; min-height: 44px; justify-content: center; }
+html.native #view .sticky.bottom-3 { bottom: calc(var(--sp-3) + env(safe-area-inset-bottom, 0px)); }

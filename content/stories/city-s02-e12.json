@@ -1,0 +1,566 @@
+{
+ "id": "city-s02-e12",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 12,
+ "level": "B1",
+ "title": "A Place on the Team",
+ "summary": "Emma learns what the star and the duck mean, and finds her place on the team.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-265bc940",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Helen": "ama",
+  "Maya": "ama",
+  "Leo": "carlos",
+  "Ruth": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Golden Seal",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I'm nervous about the feedback inside this envelope.",
+     "img": "c1-p01-6ea178ae",
+     "h": 545
+    },
+    {
+     "who": "James",
+     "text": "Your progress this week has been remarkable.",
+     "img": "c1-p02-20f68406",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My first achievement was finding my own chair.",
+     "img": "c1-p03-9d13b1ef",
+     "h": 680
+    },
+    {
+     "who": "Helen",
+     "text": "Let's reflect on the week before opening it.",
+     "img": "c1-p04-8769a59d",
+     "h": 703
+    },
+    {
+     "who": "Emma",
+     "text": "Every colleague helped me when something went wrong.",
+     "img": "c1-p05-ccd153c0",
+     "h": 664
+    },
+    {
+     "who": "James",
+     "text": "Asking for support was your smartest decision.",
+     "img": "c1-p06-d107678f",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Your contribution made the client meeting more useful.",
+     "img": "c1-p07-f0319e40",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I hope I can improve the training materials.",
+     "img": "c1-p08-afda2519",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Taking responsibility doesn't mean doing everything alone.",
+     "img": "c1-p09-94c2d5cf",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We trust you to ask difficult questions.",
+     "img": "c1-p10-3083236a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we celebrate after we read it?",
+     "img": "c1-p11-7ff93363",
+     "h": 694
+    },
+    {
+     "who": "Helen",
+     "text": "Our welcome kit might need another duck.",
+     "img": "c1-p12-e7ff2469",
+     "h": 636
+    }
+   ],
+   "words": [
+    "feedback",
+    "progress",
+    "achievement",
+    "reflect",
+    "colleague",
+    "support",
+    "contribution",
+    "improve",
+    "responsibility",
+    "trust",
+    "celebrate",
+    "welcome"
+   ],
+   "quiz": [
+    {
+     "q": "What is Emma nervous about?",
+     "options": [
+      "The feedback",
+      "The coffee",
+      "The printer"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I'm nervous about the feedback inside this envelope.\""
+    },
+    {
+     "q": "Who opens the envelope?",
+     "options": [
+      "James",
+      "Helen",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "Helen opens the envelope in front of Emma and James."
+    },
+    {
+     "q": "What small object is inside?",
+     "options": [
+      "A key",
+      "A pen",
+      "A duck charm"
+     ],
+     "answer": 2,
+     "explain": "There is a tiny duck charm inside the envelope."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the small yellow duck in the envelope."
+   },
+   "say": {
+    "q": "Describe something you learned at work.",
+    "a": [
+     "I learned to ask for help.",
+     "I learned to check my work."
+    ]
+   }
+  },
+  {
+   "title": "A Different Kind of Review",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "The feedback praises your honest answer to Clara.",
+     "img": "c2-p01-e124fdf7",
+     "h": 638
+    },
+    {
+     "who": "Emma",
+     "text": "I thought my question might damage her trust.",
+     "img": "c2-p02-ec93a1a6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Your contribution was finding a practical solution instead.",
+     "img": "c2-p03-db796739",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "The client wants us to improve both training formats.",
+     "img": "c2-p04-0cf1189a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That sounds like a huge responsibility.",
+     "img": "c2-p05-33b2ea41",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "You'll have support from the whole team.",
+     "img": "c2-p06-190ee05f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can celebrate this achievement over coffee.",
+     "img": "c2-p07-7e0ec564",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I have learned to reflect before making assumptions.",
+     "img": "c2-p08-5bae6a86",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Your progress is exactly why we need your ideas.",
+     "img": "c2-p09-b84367e7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Will I help every new colleague?",
+     "img": "c2-p10-d514c382",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Yes, you'll help design a better welcome experience.",
+     "img": "c2-p11-8c41b0f6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that the duck from my first desk?",
+     "img": "c2-p12-a7925794",
+     "h": 810
+    }
+   ],
+   "words": [
+    "feedback",
+    "trust",
+    "contribution",
+    "improve",
+    "responsibility",
+    "support",
+    "achievement",
+    "celebrate",
+    "reflect",
+    "progress",
+    "colleague",
+    "welcome"
+   ],
+   "quiz": [
+    {
+     "q": "What does the feedback praise?",
+     "options": [
+      "A new chair",
+      "An honest answer",
+      "A cake"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"The feedback praises your honest answer to Clara.\""
+    },
+    {
+     "q": "What does the client want improved?",
+     "options": [
+      "The office door",
+      "The coffee machine",
+      "Both training formats"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"The client wants us to improve both training formats.\""
+    },
+    {
+     "q": "What does Helen give Emma?",
+     "options": [
+      "A notebook and pencil",
+      "A cup",
+      "A ticket"
+     ],
+     "answer": 0,
+     "explain": "Helen gives Emma a notebook and a pencil for her new responsibility."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the yellow rubber duck on the desk."
+   },
+   "say": {
+    "q": "Accept a new responsibility.",
+    "a": [
+     "I would be happy to help.",
+     "I look forward to working on it."
+    ]
+   }
+  },
+  {
+   "title": "The Meaning of the Duck",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "The duck helps each colleague find the training desk.",
+     "img": "c3-p01-f09ee6aa",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "So the star was never about judging my progress.",
+     "img": "c3-p02-931329dd",
+     "h": 675
+    },
+    {
+     "who": "Helen",
+     "text": "It marks resources that support every new employee.",
+     "img": "c3-p03-8957078e",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We can improve the kit using your first-week experiences.",
+     "img": "c3-p04-f7c625a7",
+     "h": 656
+    },
+    {
+     "who": "Emma",
+     "text": "If I had asked earlier, I'd have saved time.",
+     "img": "c3-p05-fc5fb298",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your mistakes are a useful contribution to our design.",
+     "img": "c3-p06-4a21569b",
+     "h": 638
+    },
+    {
+     "who": "Helen",
+     "text": "Your responsibility is to make these tasks easier.",
+     "img": "c3-p07-e71c9471",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'm proud of our achievement as a team.",
+     "img": "c3-p08-b83d9f62",
+     "h": 683
+    },
+    {
+     "who": "Maya",
+     "text": "Let's reflect on what confused you most.",
+     "img": "c3-p09-68e4e66e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A friendly welcome would have made everything less frightening.",
+     "img": "c3-p10-25bbe403",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "I trust your judgement on that.",
+     "img": "c3-p11-a88160c9",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Come outside; we have something to celebrate.",
+     "img": "c3-p12-c46c8281",
+     "h": 675
+    }
+   ],
+   "words": [
+    "colleague",
+    "progress",
+    "support",
+    "improve",
+    "contribution",
+    "responsibility",
+    "achievement",
+    "reflect",
+    "welcome",
+    "trust",
+    "celebrate"
+   ],
+   "quiz": [
+    {
+     "q": "What does the star mark?",
+     "options": [
+      "A secret review",
+      "A parking space",
+      "Training resources"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"It marks resources that support every new employee.\""
+    },
+    {
+     "q": "What picture does Maya add?",
+     "options": [
+      "A printer",
+      "A train",
+      "A hotel"
+     ],
+     "answer": 0,
+     "explain": "Maya adds a picture of a printer to the training cards."
+    },
+    {
+     "q": "Where does Maya invite Emma?",
+     "options": [
+      "The bank",
+      "The courtyard",
+      "The airport"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Come outside,\" and they go to the courtyard."
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "Find the row of picture cards on the desk."
+   },
+   "say": {
+    "q": "Suggest an improvement for a new employee.",
+    "a": [
+     "We could offer a simple guide.",
+     "We should show them around."
+    ]
+   }
+  },
+  {
+   "title": "The Next Starter",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Our first achievement today is finding enough cups.",
+     "img": "c4-p01-3747617f",
+     "h": 667
+    },
+    {
+     "who": "Emma",
+     "text": "Please tell me you didn't order twelve again.",
+     "img": "c4-p02-e52c439d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should celebrate without creating another coffee mountain.",
+     "img": "c4-p03-31b39dd5",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Your feedback will shape the next training session.",
+     "img": "c4-p04-5026c449",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I look forward to helping our next starter.",
+     "img": "c4-p05-0ab1d4ef",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Does the duck get a piece of cake?",
+     "img": "c4-p06-e9eb81ec",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Only if it promises to share the responsibility.",
+     "img": "c4-p07-dc3e1f8d",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Let's take the kit back to reception.",
+     "img": "c4-p08-50d5b107",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Our next starter is already waiting by the door.",
+     "img": "c4-p09-d5232794",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I remember exactly how that felt on Monday.",
+     "img": "c4-p10-c3dcd61b",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Would you like to show them around?",
+     "img": "c4-p11-ec52219d",
+     "h": 606
+    },
+    {
+     "who": "Emma",
+     "text": "Welcome to the team; let's find your desk together.",
+     "img": "c4-p12-0eca8ca1",
+     "h": 660
+    }
+   ],
+   "words": [
+    "achievement",
+    "celebrate",
+    "feedback",
+    "responsibility",
+    "welcome"
+   ],
+   "quiz": [
+    {
+     "q": "What does Leo count?",
+     "options": [
+      "Cups",
+      "Chairs",
+      "Keys"
+     ],
+     "answer": 0,
+     "explain": "Leo counts the cups and says, \"Our first achievement today is finding enough cups.\""
+    },
+    {
+     "q": "Who is waiting by the door?",
+     "options": [
+      "Clara",
+      "A new starter",
+      "A delivery driver"
+     ],
+     "answer": 1,
+     "explain": "Ruth says, \"Our next starter is already waiting by the door.\""
+    },
+    {
+     "q": "What does Emma offer to find?",
+     "options": [
+      "A cake",
+      "A phone",
+      "The new starter's desk"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Welcome to the team; let's find your desk together.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the yellow duck Emma holds for the newcomer."
+   },
+   "say": {
+    "q": "Welcome a new colleague.",
+    "a": [
+     "Welcome to our team.",
+     "Let me show you your desk."
+    ]
+   }
+  }
+ ]
+}

@@ -4,6 +4,9 @@
 import fs from 'node:fs'; import vm from 'node:vm';
 import { dataFiles } from '../lib/scan-roots.mjs';
 import { lexFiles } from '../lib/lex-files.mjs';
+// `ex` của bài tập tự luận {t, q|parts|start} là LỜI GIẢI (grammar.js chỉ hiện chữ, không đọc). Viết bằng tiếng Việt thì TTS tiếng Anh không đọc được → không thu; ex tiếng Anh giữ nguyên.
+const VI = /[âêôàèìòùăđơưảạấầẩẫậắằẳẵặẻẽẹếềểễệỉĩịỏọốồổỗộớờởỡợủũụứừửữựỳỷỹỵ]/i;
+export const drillNote = (o, v) => typeof o.t === 'string' && ('q' in o || 'parts' in o || 'start' in o) && typeof v === 'string' && VI.test(v.normalize('NFC'));
 export function collect() {
   const groups = new Map(), tag = (g, key) => { if (!groups.has(g)) groups.set(g, new Set()); groups.get(g).add(key); };
   const c = { self: {} }; c.self = c; vm.createContext(c);
@@ -21,7 +24,7 @@ export function collect() {
     for (const l of p.script || []) {
       const text = l.say || l.t; if (!text || l.pause != null) continue;
       const voice = l.say ? v._narrator : (v[l.s] || v._narrator), key = c.KVoice.lineKey(voice, text);
-      jobs.set(key, { voice, text: String(text).trim() }); tag(p._g || 'listening', key);
+      jobs.set(key, { voice, text: c.KVoice.plain(text).trim() }); tag(p._g || 'listening', key);
     }
   }
   // Truyện + Radio của #/lesson (docs/LESSON-ENGINE.md §2c): mỗi câu thoại 1 file theo giọng nhân vật (khớp LessonTeacher.VOICE)
@@ -44,7 +47,7 @@ export function collect() {
   }
   // Câu đọc đơn (UI.tts): giọng chung theo accent – câu hỏi giám khảo Speaking (Anh & Mỹ), TOEFL Listen & Repeat / Interview
   const GEN = { 'en-GB': 'bf_emma', 'en-US': 'af_heart' };
-  const addOne = (voice, text, g) => { if (!text || !String(text).trim()) return; const key = c.KVoice.lineKey(voice, text); jobs.set(key, { voice, text: String(text).trim() }); if (g) tag(g, key); };
+  const addOne = (voice, text, g) => { if (!text || !String(text).trim()) return; const key = c.KVoice.lineKey(voice, text); jobs.set(key, { voice, text: c.KVoice.plain(text).trim() }); if (g) tag(g, key); };
   // câu đọc theo accent người học (state.settings.accent): cả 2 giọng; đọc dài → tách câu giống hệt UI.tts (KVoice.split)
   const both = (text, g) => { for (const v of Object.values(GEN)) addOne(v, text, g); };
   const oneSplit = (v, text, g) => { if (!text) return; const whole = c.KVoice.lineKey(v, text); if (jobs.has(whole)) { tag(g, whole); return; } for (const sen of c.KVoice.split(text)) addOne(v, sen, g); };
@@ -139,7 +142,7 @@ export function collect() {
       // thứ tự nạp như app: web/js/grammar rồi web/cpack/grammar, drills-a/b/c (đều ở cpack) nạp trước, như khi drills-a/b còn ở web/js
       const gj = ls('web/js/grammar'), gc = ls('web/cpack/grammar'), dc = gc.filter(f => /\/drills-c\.js$/.test(f)), da = gc.filter(f => /\/drills-[ab]\.js$/.test(f));
       for (const f of [...da, ...dc, ...gj, ...gc.filter(f => !dc.includes(f) && !da.includes(f))]) L(x, f);
-      const seen = new Set(), walk = o => { if (!o || typeof o !== 'object' || seen.has(o)) return; seen.add(o); for (const [k, v] of Object.entries(o)) { if (k === 'ex') for (const t of strs(v)) bothSplit(t, 'grammar'); else walk(v); } };
+      const seen = new Set(), walk = o => { if (!o || typeof o !== 'object' || seen.has(o)) return; seen.add(o); for (const [k, v] of Object.entries(o)) { if (k === 'ex') { if (!drillNote(o, v)) for (const t of strs(v)) bothSplit(t, 'grammar'); } else walk(v); } };
       walk(x.GRAMMAR); walk(x.GRAMMAR_CHECK); }
   }
   // Từ vựng (giọng Anh bf_emma): mọi lần phát âm từ trong app tự dùng Kokoro, và chế độ Học rảnh tay phát được khi khóa màn hình.

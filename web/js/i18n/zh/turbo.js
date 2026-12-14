@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/zh/turbo.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.zh=Object.assign(D.zh||{},{_1rze:"你用 {time} 学了 {n} 个词",_68m6:"跳过跟读",_41jp:"没听清 – 再试一次或跳过。",_nsh0:"带图片的词还不够 – 稍后再试。",_a2cg:"选出正确的图片",_syd:"这些词明天会进入复习。",_grrt:"再学 {n} 个词",_8edb:"识别结果:{heard}({score}%)",_4gfg:"听听自己的声音",_ujbt:"跟读这个词",_f2lr:"选对图片 {ok}/{n}"});})(typeof self!=='undefined'?self:this);

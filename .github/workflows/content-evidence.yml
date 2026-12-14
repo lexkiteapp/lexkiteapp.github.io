@@ -81,4 +81,8 @@ jobs:
       - name: Commit sổ + bằng chứng
         run: |
           node scripts/content-registry.mjs verify
+          # 14/12: sổ băm là nối thêm theo chuỗi (prev) – push-main.sh đặt NGUYÊN tệp sổ của lượt này lên main, nên nếu blog-publish/content-protect ghi sổ trong ~30 phút lượt này chạy
+          # thì mục của họ bị ghi đè (mất seq 1850–1857, bằng chứng .ots thành mồ côi → main đỏ protection.mjs). Sổ trên main đã đổi → KHÔNG đẩy, lượt sau (cron ngày) làm lại.
+          git fetch -q origin main
+          if ! git diff --quiet HEAD origin/main -- content/protection/registry.jsonl; then echo "::warning::sổ băm trên main đã đổi từ lúc lượt này bắt đầu – không đẩy bằng chứng, lượt sau làm lại"; exit 0; fi
           bash scripts/ci/push-main.sh "Evidence: Wayback/SWH/Zenodo/nhãn hiệu + OTS + RFC 3161 $(date -u +%F)" content/protection/registry.jsonl content/protection/ots content/protection/tsa content/protection/trademark-use.json

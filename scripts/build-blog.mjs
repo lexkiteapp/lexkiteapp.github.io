@@ -220,7 +220,7 @@ function render(md, lang, cover) {
     const ln = lines[i];
     let m;
     if (!ln.trim()) { flush(); i++; continue; }
-    if (ln.startsWith('```')) { flush(); const buf = []; i++; while (i < lines.length && !lines[i].startsWith('```')) buf.push(lines[i++]); i++; out.push(`<pre><code>${esc(buf.join('\n'))}</code></pre>`); continue; }
+    if (ln.startsWith('```')) { flush(); const buf = []; i++; while (i < lines.length && !lines[i].startsWith('```')) buf.push(lines[i++]); i++; out.push(`<pre tabindex="0"><code>${esc(buf.join('\n'))}</code></pre>`); continue; }
     if ((m = ln.match(/^(#{2,4})\s+(.+?)\s*#*$/))) {
       flush(); const lv = m[1].length, txt = m[2], id = hid(txt);
       if (lv === 2) { inFaq = FAQ_RE.test(txt); q = null; toc.push({ id, txt }); }

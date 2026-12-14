@@ -85,6 +85,8 @@ Bốn dạng ở hiện tại trông như sau, và quá khứ, tương lai chỉ
 
 **Quá khứ hoàn thành tiếp diễn: had been + V-ing.** Dùng cho quá trình kéo dài tới một mốc trong quá khứ. *They had been waiting for two hours when the bus arrived.* *The road was slippery because it had been snowing.* Dấu hiệu: for, since, all morning, before.
 
+Đoán về quá khứ không dùng thì riêng mà dùng động từ khuyết thiếu, như trong bài [suy đoán với must have, might have, can't have](/vi/blog/suy-doan-voi-must-have-might-have-cant-have/).
+
 ## Bốn dạng của tương lai
 
 Tiếng Anh không có đuôi động từ riêng cho tương lai; ta ghép trợ động từ với động từ nguyên mẫu. Vì vậy *will* và *be going to* dễ nhầm, nên có một mục riêng ở dưới.

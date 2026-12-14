@@ -153,6 +153,8 @@ Bản đã sửa dài khoảng 40 từ, giữ nghĩa đề và nêu hai lý do n
 
 Mở bài là lời hứa với người đọc, nên viết nó sau dàn ý một phút. Viết xong, đọc mở bài và kết luận cạnh nhau: hai đoạn phải cùng quan điểm nhưng khác chữ. Nếu cần nối ý giữa các đoạn, xem thêm [từ nối trong IELTS Writing](/vi/blog/tu-noi-trong-ielts-writing/); còn lỗi tổng quát, xem [lỗi sai IELTS Writing thường gặp](/vi/blog/loi-sai-ielts-writing-thuong-gap/). Danh sách từ theo chủ đề trong [kho từ vựng](/tu-vung/) giúp anh/chị tìm từ đồng nghĩa phù hợp.
 
+Sau phần mở bài là đoạn dài nhất của bài viết, được trình bày trong bài [đoạn thân bài IELTS Writing Task 2](/vi/blog/doan-than-bai-ielts-writing-task-2/).
+
 ## Làm ngay trong Lexkite: luyện mở bài với đề thật
 
 Lexkite là ứng dụng học độc lập, không có tài liệu chính thức của IELTS. Các bước sau dùng phòng viết và phần mục tiêu của app:

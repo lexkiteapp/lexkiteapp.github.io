@@ -12,6 +12,7 @@
   const load = () => REC ? Promise.resolve(REC) : Core.Store.get('pathDays', {}).then(v => (REC = v || {})).catch(() => (REC = {}));
   const save = () => Core.Store.set('pathDays', REC).catch(() => {});
   const learned = w => { const c = state.cards[w.word.toLowerCase()]; return !!(c && c.srs && c.srs.last); };
+  const allLearned = ws => { const c = g.Distract ? ws.filter(w => !Distract.isFunc(w)) : ws; return (c.length ? c : ws).every(learned); }; // từ ngữ pháp thuần không có thẻ
   const today = () => (state.game.days || {})[Core.todayKey()] || {};
 
   // ---------- Danh sách ngày (thứ tự toàn lộ trình) + trạng thái ----------
@@ -28,7 +29,7 @@
       for (let j = 1; j <= n; j++) {
         const id = u.topic.id + '~' + j, tp = App.topicOf(id); if (!tp) continue;
         const key = TK().key(tr, id), r = REC[key] || (old && REC[id]) || {};
-        out.push({ n: out.length + 1, id, key, tr, j, of: n, unit: u, topic: tp, rec: r, done: u.status === 'done' || !!r.done || (leg && !REC[key] && tp.words.every(learned)) }); // tiến độ cũ: đã học hết từ của ngày (chưa có bản ghi ngày)
+        out.push({ n: out.length + 1, id, key, tr, j, of: n, unit: u, topic: tp, rec: r, done: u.status === 'done' || !!r.done || (leg && !REC[key] && allLearned(tp.words)) }); // tiến độ cũ: đã học hết từ của ngày (chưa có bản ghi ngày)
       }
     }
     // Kiểm tra đầu vào / trình độ chọn → ngày bắt đầu = ngày đầu của chặng gợi ý; ngày trước đó "đã nhảy qua" (vẫn mở để học lại)
@@ -46,8 +47,9 @@
     const X = (k, em, name, sub, mins, href, c) => ({ k, em, name, sub, mins, href, ext: c, tap: !c }); // tap: trang không cộng điểm → xong khi mở
     const ST = P().STEPS(), sub = k => (ST.find(x => x[0] === k) || [])[3];
     const out = [];
-    const due = Core.Cards.dueList(state.cards, { practicable: true }).length;
-    if (d.n > 1 && due > 0 && (due >= 3 || (d.rec.s || []).includes('review'))) out.push({ ...S('review', '🔁', t('Ôn nhanh từ cũ'), t('Lặp lại ngắt quãng – ưu tiên số 1'), 1), href: '#/practice/mcq?src=due', mode: 'mcq', src: 'due' });
+    // không tính từ vừa học hôm nay: "Ôn từ cũ" không tự hiện giữa buổi, mẫu số không nhảy 6 → 7
+    const tk = Core.todayKey(), due = Core.Cards.dueList(state.cards, { practicable: true }).filter(c => c.srs.reps > 0 || !c.srs.last || Core.todayKey(new Date(c.srs.last)) !== tk).length;
+    if (d.n > 1 && (due >= 3 || (d.rec.s || []).includes('review'))) out.push({ ...S('review', '🔁', t('Ôn nhanh từ cũ'), t('Lặp lại ngắt quãng – ưu tiên số 1'), 1), href: '#/practice/mcq?src=due', mode: 'mcq', src: 'due' });
     out.push(S('learn', '🧠', t('Học từ mới'), sub('learn'), 3));
     out.push(S('match', '⚡', t('Ghép thẻ'), sub('match'), 1));
     const early = tier === 0 && d.n <= 3; // 3 ngày đầu cho người mới: chỉ nhận diện (thắng sớm), chưa bắt gõ/nghe chép
@@ -59,8 +61,8 @@
       else out.push(S('cloze', '✍️', t('Điền từ vào câu'), t('Dùng từ trong câu'), 2));
       if (lis && tier === 2) out.push(S('listen', '🎧', t('Nghe & chép'), sub('listen'), 2));
     }
-    // Phần cuối buổi = kỹ năng riêng của gói (hội thoại, dạng câu đề thi, email…); ngày cuối bài: kiểm tra cuối bài thay thế → buổi vẫn ≤ 10 phút
-    const last = d.j === d.of && d.unit.status !== 'done', sk = last ? [] : TK().skill(tr, d, tier, X);
+    // Phần cuối buổi = kỹ năng riêng của gói (hội thoại, dạng câu đề thi, email…); ngày cuối bài: kiểm tra cuối bài thay thế → buổi vẫn ≤ 10 phút (kể cả SAU khi đạt kiểm tra: đổi danh sách bước lúc đó → ngày cuối không bao giờ xong, mất +XP)
+    const last = d.j === d.of, sk = last ? [] : TK().skill(tr, d, tier, X);
     out.push(...mix(d, sk, X)); // 1 bài ngữ pháp + 1 bài phát âm đúng trình độ chặng (nếu có bài khớp)
     out.push(...sk);
     if (last) out.push({ ...S('test', '🏁', t('Kiểm tra bài'), sub('test'), 3), href: P().stepHref(d.unit.topic.id, 'test'), src: 'topic:' + d.unit.topic.id });
@@ -91,9 +93,12 @@
   const minsOf = st => st.filter(s => !s.ok).reduce((a, s) => a + s.mins, 0) || st.reduce((a, s) => a + s.mins, 0);
 
   // Bước ngoài bộ luyện từ (ngữ pháp, hội thoại, cách dùng từ): xong khi bộ đếm hôm nay tăng sau lúc bấm mở (không tính lúc mở)
+  // 'talks' = lượt trả lời trong cuộc gọi bằng gõ/chọn gợi ý (không có micro) – cũng là làm xong bước nói
+  const dayCnt = c => (today()[c] || 0) + (c === 'spoken' ? today().talks || 0 : 0);
   function settleExt() {
     let x = null; try { x = JSON.parse(ls('dayExt') || 'null'); } catch (e) { /* hỏng → bỏ */ }
-    if (!x || x.day !== Core.todayKey() || (today()[x.c] || 0) <= x.base) return false;
+    if (x && x.day !== Core.todayKey()) { const y = new Date(); y.setDate(y.getDate() - 1); if (x.day === Core.todayKey(y)) x.base = 0; else x = null; } // học qua nửa đêm: bộ đếm hôm nay bắt đầu lại từ 0
+    if (!x || dayCnt(x.c) <= x.base) return false;
     ls('dayExt', null); return mark(x.id, x.k);
   }
   function mark(id, k) {
@@ -120,7 +125,7 @@
 .dp-unit .progress{width:84px;flex:none}.dp-stage>summary{list-style:none}.dp-stage>summary::-webkit-details-marker{display:none}.dp-unit .btn{min-height:40px}
 .node.skip span{background:var(--surface-2)}.node .dn{font-weight:800;font-size:1.15rem;color:var(--text)}.node.current .dn{color:#fff}.node.done .dn{color:#5b3a00}
 /* sao XP bước (Stitch dark: #10302f trên chip #1d2f33 → tương phản 1,0, icon tàng hình – visual-qa icon-invisible) → teal accent #2ba39a của chính bản tối */:root[data-theme=dark] .dayv2-steps span[class~="dk:text-[#10302f]"]{color:#2ba39a}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .dayv2-steps span[class~="dk:text-[#10302f]"]{color:#2ba39a}}
-.day-bar{display:flex;align-items:center;gap:.6rem;padding:.45rem .8rem;margin:0 0 .8rem;border-radius:999px;background:var(--surface-2);color:var(--text);text-decoration:none;font-weight:700;font-size:.9rem;min-height:44px}
+.day-bar:not(.day-chip){display:flex;align-items:center;gap:.6rem;padding:.45rem .8rem;margin:0 0 .8rem;border-radius:999px;background:var(--surface-2);color:var(--text);text-decoration:none;font-weight:700;font-size:.9rem;min-height:44px}
 .day-bar .progress{flex:1;height:8px}.day-steps{list-style:none;margin:1rem 0;padding:0;display:grid;gap:.5rem}
 .day-steps a{display:flex;gap:.7rem;align-items:center;min-height:56px;padding:.6rem .8rem;border:1px solid var(--line);border-radius:14px;color:var(--text);text-decoration:none;background:var(--surface)}
 .day-steps a.ok{border-color:var(--good)}.day-steps a.next{border:2px solid var(--primary);box-shadow:0 3px 0 color-mix(in srgb,var(--primary) 40%,transparent)}
@@ -137,15 +142,24 @@
   // nên nhiều lô dồn vào cùng 1 khung → 1 lần Style+Layout 200–270 ms (trace CI #/path). Tab nền không có rAF → dự phòng 100 ms.
   const nextFrame = () => new Promise(r => { let ok = 0; const go = () => { if (!ok) { ok = 1; setTimeout(r, 0); } }; if (g.requestAnimationFrame) requestAnimationFrame(go); setTimeout(go, 100); });
   const yieldMain = () => new Promise(r => (g.scheduler && g.scheduler.yield ? g.scheduler.yield().then(r) : setTimeout(r, 0)));
+  // Stitch Kit (cờ ux1 + công tắc khẩn lv2_kill – window.LK_LV2 ở js/bundles.js): khung web/cpack/learn/path.js (gói learnv2) + CSS màn; lỗi mạng → bản cũ
+  const v2prep = () => (g.LK_LV2 && LK_LV2() ? App.need('learnv2').then(() => App.pathV2 && !App.pathV2.ready && App.pathV2.load()).catch(() => {}) : Promise.resolve());
+  App.pathV2Prep = v2prep; // tracks.js page()
+  const V2 = () => (g.LK_LV2 && LK_LV2() && App.pathV2 && App.pathV2.ready ? App.pathV2 : null);
   async function map() {
     const h0 = location.hash;
-    await load(); const tr = curTr(); await TK().ready(tr); settleExt(); css();
+    await Promise.all([load(), v2prep()]); const tr = curTr(); await TK().ready(tr); settleExt(); css();
     const view = App.view, ds = days();
     await yieldMain(); if (location.hash !== h0) return;
+    const V = V2(); // khung Stitch (cờ ux1 + lv2_kill) hay bản cũ
     if (!ds.length) { view.innerHTML = `<div class="card empty"><div class="em" aria-hidden="true">🗺️</div><h2>${t('Không tải được – thử lại sau')}</h2><button class="btn primary" id="pathRetry">${t('Thử lại')}</button></div>`; $('#pathRetry').onclick = () => App.need('words').then(map).catch(() => {}); return; }
     const ielts = tr.id === 'ielts', cur = ds.find(d => d.status === 'current'), nDone = ds.filter(d => d.done).length;
     const curSt = cur ? cur.unit.stage.id : 's0';
-    view.innerHTML = `<div class="page-head"><div><h1>${ielts ? t('Lộ trình chinh phục IELTS') : tr.em + ' ' + esc(tr.name)}</h1><p class="muted">${t('Đã xong {a}/{b} ngày · mỗi ngày 5–10 phút, dễ trước khó sau.', { a: nDone, b: ds.length })}</p></div>
+    if (V) V.page(view, { title: ielts ? t('Lộ trình chinh phục IELTS') : tr.em + ' ' + tr.name, sub: t('Đã xong {a}/{b} ngày · mỗi ngày 5–10 phút, dễ trước khó sau.', { a: nDone, b: ds.length }),
+      ring: ring(nDone / ds.length * 100, `${Math.round(nDone / ds.length * 100)}%`, 'var(--good)'), switcher: TK().switcher('path'), next: cur ? '' : nextBox(tr),
+      cta: cur && { href: '#/day/' + cur.n, label: `${(cur.rec.s || []).length ? t('Tiếp tục Ngày {n}', { n: cur.n }) : t('Bắt đầu Ngày {n}', { n: cur.n })} · ${cur.unit.topic.name}` },
+      stages: stagesOf(tr).map(st => { const sd = ds.filter(d => d.unit.stage.id === st.id); return V.stage(st, { open: st.id === curSt, lv: ielts ? `${st.cefr} · ${st.band}` : `CEFR ${st.cefr}`, k: sd.filter(d => d.done).length, n: sd.length, rp: st.id === 's0' || st.id === 'comm1' }); }).join('') });
+    else view.innerHTML = `<div class="page-head"><div><h1>${ielts ? t('Lộ trình chinh phục IELTS') : tr.em + ' ' + esc(tr.name)}</h1><p class="muted">${t('Đã xong {a}/{b} ngày · mỗi ngày 5–10 phút, dễ trước khó sau.', { a: nDone, b: ds.length })}</p></div>
       <div class="row">${ring(nDone / ds.length * 100, `${Math.round(nDone / ds.length * 100)}%`, 'var(--good)')}</div></div>${TK().switcher('path')}
       ${cur ? `<a class="btn primary lg block path-cta" href="#/day/${cur.n}">${(cur.rec.s || []).length ? t('Tiếp tục Ngày {n}', { n: cur.n }) : t('Bắt đầu Ngày {n}', { n: cur.n })} · ${esc(cur.unit.topic.name)} →</a>` : `${nextBox(tr)}`}
       <div class="path">${stagesOf(tr).map(st => {
@@ -162,12 +176,14 @@
       const head = (u, ud) => {
         const k = ud.filter(d => d.done).length;
         const testOut = u.status !== 'done' && ud.some(d => d.status === 'locked');
+        if (V) return V.unit(u, k, ud.length, testOut ? P().stepHref(u.topic.id, 'test') : '');
         return `<div class="dp-unit"><span aria-hidden="true">${u.topic.emoji}</span><h3>${esc(u.topic.name)} <span class="small muted">· ${t('{a}/{b} ngày', { a: k, b: ud.length })}</span></h3>
           <div class="progress thin" aria-hidden="true"><i style="width:${k / ud.length * 100}%"></i></div>${testOut ? `<a class="btn sm ghost" href="${P().stepHref(u.topic.id, 'test')}" title="${esc(t('Đã biết các từ này? Đạt ≥ 80% ở bài kiểm tra cuối bài là qua cả bài.'))}">⏩ ${t('Kiểm tra vượt')}</a>` : ''}</div>`;
       };
       const node = (u, d) => {
         const off = Math.round(Math.sin(idx++ * 0.9) * 80);
         const s = { done: t('Đã hoàn thành'), current: t('Hôm nay'), skip: t('Đã nhảy qua'), locked: t('Đang khóa') }[d.status];
+        if (V) return V.day(u, d, { label: s });
         return `<div class="node-wrap${d.status === 'current' ? ' cur' : ''}" style="transform:translateX(${off}px)">${d.status === 'current' ? `<div class="node-tip" aria-hidden="true">${t('Hôm nay')}</div>` : ''}
               <button class="node ${d.status === 'skip' ? 'open skip' : d.status}" data-day="${d.n}" style="--sc:${st.color};--p:${d.done ? 100 : Math.round(d.topic.words.filter(learned).length / d.topic.words.length * 100)}" aria-label="${esc(t('Ngày {n}', { n: d.n }) + ' · ' + u.topic.name + ' – ' + s)}"${d.status === 'current' ? ' aria-current="step"' : ''}>
               <span aria-hidden="true">${d.status === 'locked' ? '🔒' : d.done ? '⭐' : `<b class="dn">${d.n}</b>`}</span></button>
@@ -177,6 +193,7 @@
       // Vẽ theo NGÀY (không theo bài – 1 bài IELTS có thể hơn 10 ngày): lô đầu tới ngày hiện tại + 4 ngày (≥ 10 ngày, cao hơn màn hình) vẽ ngay
       // cùng khung trang (không CLS); phần còn lại nối từng lô 8 ngày ở tác vụ sau, nằm dưới màn → mỗi tác vụ < 50 ms (TBT mobile #/path)
       const seq = units.map(u => ({ u, ud: sd.filter(d => d.unit === u) }));
+      const LO = V ? V.listOpen : '<div class="nodes">', LC = V ? V.listClose : '</div>'; // bản Stitch: danh sách ngày dọc (vpath)
       const flat = []; seq.forEach((x, ui) => x.ud.forEach((d, j) => flat.push({ ui, j, d })));
       const ciDay = flat.findIndex(f => f.d.status === 'current');
       let pos = 0;
@@ -185,10 +202,10 @@
         let html = '', tail = '', open = false;
         for (; pos < end; pos++) {
           const { ui, j, d } = flat[pos], { u, ud } = seq[ui];
-          if (j === 0) { if (open) html += '</div>'; html += head(u, ud) + '<div class="nodes">'; open = true; }
+          if (j === 0) { if (open) html += LC; html += head(u, ud) + LO; open = true; }
           if (open) html += node(u, d); else tail += node(u, d);
         }
-        if (open) html += '</div>';
+        if (open) html += LC;
         return { html, tail };
       };
       const put = ({ html, tail }) => {
@@ -196,14 +213,17 @@
         if (html) { const tmp = document.createElement('div'); tmp.innerHTML = html; bind(tmp); body.append(...tmp.childNodes); }
       };
       put(chunk(Math.min(flat.length, Math.max(10, ciDay + 5))));
+      // Giữ chỗ cho phần chưa vẽ: chiều cao trung bình mỗi ngày của lô đầu × tổng số ngày → trang không dài thêm dần khi đang cuộn (nhảy bố cục)
+      if (pos < flat.length && pos) body.style.minHeight = Math.round(body.offsetHeight / pos * flat.length) + 'px';
       while (pos < flat.length) {
         await nextFrame(); if (!body.isConnected) return;
         put(chunk(Math.min(flat.length, pos + 8)));
       }
+      body.style.minHeight = '';
     };
     $$('.dp-stage').forEach(el => { if (el.open) fill(el); el.addEventListener('toggle', () => el.open && fill(el)); });
     $$('.stage-rp').forEach(a => a.addEventListener('click', e => e.stopPropagation()));
-    const cn = $('.node.current');
+    const cn = $('[data-day][aria-current]'); // nút Ngày hiện tại (bản cũ .node.current / bản Stitch)
     if (cn && !location.hash.includes('?')) setTimeout(() => cn.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }), 150);
   }
 
@@ -236,7 +256,7 @@
     const done = !nx ? `<div role="status" class="mt-3 rounded-[0.75rem] border p-4 text-center font-bold bg-[color:var(--surface)] border-[color:var(--line)]"><span aria-hidden="true">${UI.icon('party-popper')}</span> ${t('Hoàn thành Ngày {n}!', { n: d.n })}</div>${nextDay ? '' : nextBox(d.tr)}` : '';
     const xpAt = i => { let c = 0; for (let j = 0; j <= i; j++) c += Math.floor(15 / st.length) + (j < 15 % st.length ? 1 : 0); return c; }; // thanh +15 XP của ngày: xong bước i → đạt xpAt(i)/15 (chỉ là tiến tới thưởng; +15 trao 1 lần khi xong cả ngày)
     const root = ST2.mount(view, 'day', {
-      title: t('Ngày {n}', { n: d.n }), sub: d.unit.topic.name, back: t('Quay lại'), lp: t('Tiến độ trong ngày'), la: t('Các hoạt động của ngày'), tn: t('Cô Ama'), teacher: Chars.slot('ama', { pose: 'point', size: 's', lazy: false }),
+      title: t('Ngày {n}', { n: d.n }), sub: d.unit.topic.name, back: t('Quay lại'), lp: t('Tiến độ trong ngày'), la: t('Các hoạt động của ngày'), tn: Chars.name('ama', 1), teacher: Chars.slot('ama', { pose: 'point', size: 's', lazy: false }),
       n: String(d.n), chip: stage.name, h1: `${t('Ngày {n}', { n: d.n })}: ${d.unit.topic.name}`,
       words: t('{n} từ mới', { n: d.topic.words.length }), dur: t('≈ {m} phút', { m: minsOf(st) }) + (stage.band === '' || !stage.cefr ? '' : ' · CEFR ' + stage.cefr),
       pt: `${cnt} (${pct}%)`, cnt: `${okN}/${st.length} · ${t('+{n} XP', { n: 15 })}`, pct, okN, total: st.length, cta, extra: done,
@@ -248,7 +268,7 @@
       ls('daySess', d.id);
       const s = st.find(x => x.k === a.dataset.step);
       if (s && s.tap && !s.ok) { mark(d.key, s.k); finishIf(find(d.id)); }
-      else if (s && s.ext) ls('dayExt', JSON.stringify({ id: d.key, k: s.k, c: s.ext, base: today()[s.ext] || 0, day: Core.todayKey() }));
+      else if (s && s.ext) ls('dayExt', JSON.stringify({ id: d.key, k: s.k, c: s.ext, base: dayCnt(s.ext), day: Core.todayKey() }));
     }));
     App.lazy('lvideo').then(() => g.LessonVideo && LessonVideo.scan(view)).then(() => { const w = view.querySelector('[data-lvwrap]'), sl = w && w.querySelector('.lv-slot'); if (w && sl && !sl.hidden) w.hidden = false; }).catch(() => {}); // 🎬 "Video của ngày": thẻ Stitch chỉ hiện khi có video (facade nhẹ: poster, player chỉ tải khi bấm)
   }
@@ -263,7 +283,7 @@
     if (!nx) return App.replaceHash(d ? '#/day/' + d.n : '#/path');
     ls('daySess', d.id);
     if (nx.tap) { mark(d.key, nx.k); finishIf(find(d.id)); }
-    else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: today()[nx.ext] || 0, day: Core.todayKey() }));
+    else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: dayCnt(nx.ext), day: Core.todayKey() }));
     if (!(first && d.n === 1 && nx.k === 'learn')) return App.replaceHash(nx.href); // d.n = 1: đứng ở đầu lộ trình (đã kiểm tra trình độ xếp cao hơn → bài thường)
     App.flFirst = d.id;
     // bài đầu 3 phút: nạp gói firstlesson trước (lỗi mạng → bài thường)
@@ -272,15 +292,37 @@
 
   // Hàng "Ngày n · a/b" nằm trên main nên bị đầu trang dính che (audit 6/12 "Day 1 · 1/6" bị che ở Từ của tôi/Thống kê/Lỗi sai): trang có thanh hub → nhập thành chip của hàng chip
   // (chip, không thêm hàng); trang Stitch có đầu trang cố định (đã đủ 4 viên số) → đưa hàng xuống dưới phần đệm đầu trang của main. Hợp nhất với .topbar cũ: việc U3 (docs/plans/top1-master-plan.md).
+  let lastDay = null;
   function place(view) {
-    const row = view.querySelector('.day-bar'); if (!row) return;
+    const row = view.querySelector('.day-bar:not(.day-chip)');
+    // Trang bài tập vẽ lại (thanh thoát bài dựng lại) sau khi chip đã nhập → hàng đã bị gỡ: dựng lại chip từ dữ liệu lượt này (cùng hash)
+    if (row) lastDay = { hash: location.hash, href: row.getAttribute('href'), n: row.dataset.n, ok: row.dataset.ok, of: row.dataset.of, lab: row.dataset.lab };
+    else if (!lastDay || lastDay.hash !== location.hash) return;
+    const dd = lastDay;
     const r2 = view.querySelector('.hb-r2');
     if (r2 && !r2.querySelector('.day-chip')) { // chip thứ 5 của hàng chip hub (không thêm hàng)
-      const a = document.createElement('a'), lab = row.dataset.lab;
-      a.className = 'hb-c day-chip'; a.href = row.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
-      a.innerHTML = '<span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><b></b></span>'; a.querySelector('b').textContent = row.dataset.ok + '/' + row.dataset.of;
-      r2.appendChild(a); row.remove(); return;
+      const a = document.createElement('a'), lab = dd.lab;
+      a.className = 'hb-c day-chip day-bar'; a.href = dd.href; a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: dd.n }));
+      a.innerHTML = '<span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><b></b></span>'; a.querySelector('b').textContent = dd.ok + '/' + dd.of;
+      r2.appendChild(a); if (row) row.remove(); return;
     }
+    const ts = document.querySelector('.topbar .top-stats'), eb = view.querySelector('.lk-exitbar');
+    const tsOn = ts && ts.offsetParent && getComputedStyle(ts).visibility !== 'hidden' && !document.body.classList.contains('focus'); // màn tập trung: thanh trên ẩn bằng visibility (offsetParent vẫn có)
+    const host = tsOn ? ts : eb;
+    if (host) { // MỘT thanh: chip vào thanh trên (hoặc thanh thoát bài), bỏ hàng riêng ~60 px
+      if (!host.querySelector('.day-chip')) {
+        const c = document.createElement('a'), lab = dd.lab; c.className = 'pill day-chip day-bar'; /* day-bar: móc cho test/đọc màn hình – thanh tiến độ buổi học nay là chip trong thanh trên/thanh thoát */ c.href = dd.href; c.style.minHeight = '44px'; c.style.display = 'inline-flex'; c.style.alignItems = 'center'; // vùng chạm ≥44
+        c.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: dd.n }));
+        c.textContent = dd.ok + '/' + dd.of; c.style.cssText = 'min-width:44px;min-height:44px;padding:0 .3rem;display:inline-flex;align-items:center;justify-content:center'; // chỉ "a/b": 375 px không đẩy nút ra ngoài màn
+        if (host === ts) {
+          ts.insertBefore(c, ts.querySelector('#streakPill') || ts.firstChild);
+          if (ts.lastElementChild.getBoundingClientRect().right > document.documentElement.clientWidth || ts.firstElementChild.getBoundingClientRect().left < 0) { c.remove(); return; } // vẫn không đủ chỗ → giữ hàng riêng
+          if (App.onCleanup) App.onCleanup(() => c.remove());
+        } else { c.style.marginInlineStart = 'auto'; host.appendChild(c); }
+      }
+      if (row) row.remove(); return;
+    }
+    if (!row) return;
     const hd = document.querySelector('header.fixed'), mn = view.querySelector('main');
     if (hd && mn && !mn.contains(row)) { row.style.margin = '0 var(--sp-4) var(--sp-2)'; mn.prepend(row); }
   }
@@ -308,9 +350,11 @@
       if (m && !sid.includes('~') && P().STAGES.some(x => x.units.includes(sid))) return PathReward.done(det, sid, P());
       return;
     }
+    if (det.pct === 0 && /^(mcq|cloze|listen|review)$/.test(s.k)) return; // 0 câu đúng (bấm "Không biết" hết) ≠ xong bước – màn kết giữ nút Làm lượt mới
     if (det.mode === 'learn' && det.items) { // từ vừa học vào flashcard + đánh dấu đã gặp (như path-reward.js)
       const now = Date.now(), IX = (g.IELTS_DATA || {}).INDEX || {};
       for (const w of det.items) {
+        if (g.Distract && Distract.isFunc(w)) continue; // and/of/the: dạy trong bài, không thành thẻ ôn
         if (!App.inDeck(w.word)) await App.addWord(IX[w.word.toLowerCase()] || w, null, { silent: true });
         await Core.Cards.patch(w.word, c => { if (c.srs && !c.srs.last) c.srs = { ...c.srs, last: now, due: now + 6e5 }; }).catch(() => {});
       }
@@ -326,7 +370,7 @@
       title: fin ? '🎉 ' + t('Hoàn thành Ngày {n}!', { n: d.n }) : '' });
     // Nút bước kế tiếp trong buổi: giữ phiên + bộ đếm cho bước ngoài bộ luyện
     const cta = App.view.querySelector('.path-reward .btn.primary');
-    if (cta && nx) cta.addEventListener('click', () => { ls('daySess', d.id); if (nx.tap) mark(d.key, nx.k); else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: today()[nx.ext] || 0, day: Core.todayKey() })); });
+    if (cta && nx) cta.addEventListener('click', () => { ls('daySess', d.id); if (nx.tap) mark(d.key, nx.k); else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: dayCnt(nx.ext), day: Core.todayKey() })); });
   }
 
   // ---------- Kế hoạch hôm nay: "Ngày N" là việc chính (plan.js) ----------

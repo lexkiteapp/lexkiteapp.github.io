@@ -125,7 +125,7 @@
     "hi": "सौभाग्य से",
     "ar": "لحسن الحظ",
     "ru": "к счастью",
-    "tr": "şans eseri"
+    "tr": "neyse ki"
    },
    "ex": {
     "ja": "幸い、雨は止みました。",
@@ -217,10 +217,10 @@
     "zh": "作曲",
     "ja": "作曲",
     "ko": "작곡",
-    "hi": "रचना",
+    "hi": "संगीत रचना",
     "ar": "تأليف موسيقي",
-    "ru": "композиция",
-    "tr": "beste"
+    "ru": "сочинение музыки",
+    "tr": "besteleme"
    },
    "ex": {
     "ja": "彼は新しい曲を作曲しました。",
@@ -307,7 +307,7 @@
     "de": "Karies",
     "id": "gigi berlubang",
     "th": "ฟันผุ",
-    "zh": "虫歯",
+    "zh": "蛀牙",
     "ja": "虫歯",
     "ko": "충치",
     "hi": "दंत क्षय",
@@ -348,19 +348,19 @@
    "gl": {
     "vi": "phiền phức",
     "en": "trouble",
-    "es": "molestia",
+    "es": "molesto",
     "pt": "incômodo",
-    "fr": "ennui",
-    "de": "Mühe",
+    "fr": "embêtant",
+    "de": "mühsam",
     "id": "repot",
     "th": "ยุ่งยาก",
     "zh": "麻烦",
     "ja": "面倒",
-    "ko": "귀찮음",
-    "hi": "झंझट",
+    "ko": "귀찮다",
+    "hi": "झंझट भरा",
     "ar": "مزعج",
-    "ru": "забота",
-    "tr": "zahmet"
+    "ru": "хлопотный",
+    "tr": "zahmetli"
    },
    "ex": {
     "ja": "この手続きは面倒です。",
@@ -392,7 +392,7 @@
    "jlpt": 3,
    "ipa": "monogoto",
    "gl": {
-    "vi": "vật",
+    "vi": "sự việc",
     "en": "things",
     "es": "cosas",
     "pt": "coisas",
@@ -402,7 +402,7 @@
     "th": "สิ่งต่างๆ",
     "zh": "物事",
     "ja": "物事",
-    "ko": "물건",
+    "ko": "사물",
     "hi": "चीज़ें",
     "ar": "أشياء",
     "ru": "вещи",
@@ -590,8 +590,8 @@
     "ko": "녹다",
     "hi": "पिघलना",
     "ar": "يذوب",
-    "ru": "расплавляться",
-    "tr": "eritmek"
+    "ru": "таять",
+    "tr": "erimek"
    },
    "ex": {
     "ja": "氷が溶けます。",
@@ -685,7 +685,7 @@
     "hi": "देखना",
     "ar": "ينظر",
     "ru": "смотреть",
-    "tr": "gözlemlemek"
+    "tr": "seyretmek"
    },
    "ex": {
     "ja": "窓から景色を眺めます。",
@@ -720,17 +720,17 @@
    "ipa": "ɲieɾɯ",
    "gl": {
     "en": "to boil",
-    "vi": "đun sôi",
+    "vi": "sôi",
     "es": "hervir",
     "pt": "cozinhar",
     "fr": "bouillir",
     "de": "kochen",
-    "id": "merebus",
+    "id": "mendidih",
     "th": "ต้ม",
     "zh": "煮熟",
     "ja": "煮える",
     "ko": "끓다",
-    "hi": "उबालना",
+    "hi": "उबलना",
     "ar": "يغلي",
     "ru": "кипеть",
     "tr": "kaynamak"
@@ -768,7 +768,7 @@
    "ipa": "nɯkɯ",
    "gl": {
     "en": "to extract",
-    "vi": "bóc ra",
+    "vi": "nhổ",
     "es": "extraer",
     "pt": "extrair",
     "fr": "extraire",
@@ -821,7 +821,7 @@
     "fr": "laine",
     "de": "Wolle",
     "id": "wol",
-    "th": "ขนสัตว์",
+    "th": "ขนแกะ",
     "zh": "羊毛",
     "ja": "ウール",
     "ko": "양모",
@@ -960,7 +960,7 @@
     "th": "พิเศษ",
     "zh": "格外",
     "ja": "格別",
-    "ko": "특별한",
+    "ko": "특별하다",
     "hi": "विशेष",
     "ar": "استثنائي",
     "ru": "исключительный",
@@ -1049,19 +1049,19 @@
    "gl": {
     "vi": "dán",
     "en": "to attach",
-    "es": "adjuntar",
-    "pt": "anexar",
-    "fr": "attacher",
-    "de": "anhängen",
+    "es": "pegar",
+    "pt": "colar",
+    "fr": "coller",
+    "de": "ankleben",
     "id": "menempelkan",
     "th": "ติด",
-    "zh": "粘贴",
+    "zh": "贴",
     "ja": "くっ付ける",
     "ko": "붙이다",
-    "hi": "जोड़ना",
-    "ar": "إرفاق",
+    "hi": "चिपकाना",
+    "ar": "يلصق",
     "ru": "прикреплять",
-    "tr": "eklemek"
+    "tr": "yapıştırmak"
    },
    "ex": {
     "ja": "紙を壁にくっ付けます。",
@@ -1140,10 +1140,10 @@
    "ipa": "seːsakɯ",
    "gl": {
     "vi": "sản xuất",
-    "en": "manufacture",
+    "en": "production",
     "es": "producción",
     "pt": "produção",
-    "fr": "fabrication",
+    "fr": "réalisation",
     "de": "Herstellung",
     "id": "pembuatan",
     "th": "การผลิต",

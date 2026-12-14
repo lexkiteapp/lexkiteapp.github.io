@@ -20,9 +20,10 @@
     const ds = days(), gap = Core.gap(ds, Date.now()), tier = Core.backTier(gap); if (!tier) return;
     const ep = (() => { const d = new Date(); d.setDate(d.getDate() - gap); return keyOf(d); })(); // đợt nghỉ = ngày học cuối cùng
     try { if (localStorage.getItem(BACK_KEY) === ep) return; localStorage.setItem(BACK_KEY, ep); } catch (e) { /* không lưu được → vẫn hiện, lần sau lặp lại – vô hại */ }
-    const msg = tier === 3 ? t('Rất vui được gặp lại bạn! Ôn nhanh vài từ để lấy lại nhịp nhé.') : tier === 7 ? t('Bạn đã nghỉ {n} ngày – không sao cả! Mình ôn lại vài từ dễ trước nhé.', { n: gap }) : t('Lâu quá mới gặp! Mình bắt đầu lại thật nhẹ nhàng, chỉ vài phút thôi.');
+    const wk = App.wk5On && App.wk5On(); // cờ wk5: không nêu số ngày nghỉ, nút chính vào một bài nhỏ
+    const msg = wk ? t('Không sao cả! Một bài nhỏ là bạn đã trở lại nhịp học rồi.') : tier === 3 ? t('Rất vui được gặp lại bạn! Ôn nhanh vài từ để lấy lại nhịp nhé.') : tier === 7 ? t('Bạn đã nghỉ {n} ngày – không sao cả! Mình ôn lại vài từ dễ trước nhé.', { n: gap }) : t('Lâu quá mới gặp! Mình bắt đầu lại thật nhẹ nhàng, chỉ vài phút thôi.');
     anchor.insertAdjacentHTML('beforebegin', `<section class="card ret-back" aria-label="${esc(t('Chào mừng bạn quay lại!'))}"><div class="ret-back-h">${g.Kit ? g.Kit.svg('happy', 56) : ''}<div><b>${t('Chào mừng bạn quay lại!')}</b><p class="muted small">${esc(msg)}</p></div></div>
-      <div class="ret-back-a"><a class="btn primary" href="#/review" data-back="go">${t('Ôn nhanh vài từ')}</a><button type="button" class="btn" data-back="later">${t('Để sau')}</button></div></section>`);
+      <div class="ret-back-a"><a class="btn primary" href="${wk ? '#/lesson/go' : '#/review'}" data-back="go">${wk ? t('Bắt đầu một bài nhỏ') : t('Ôn nhanh vài từ')}</a><button type="button" class="btn" data-back="later">${t('Để sau')}</button></div></section>`);
     const box = v.querySelector('.ret-back'), hab = App.habTrack || (() => {});
     hab('back_seen');
     box.querySelector('[data-back=go]').addEventListener('click', () => hab('back_go'));

@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"말하기 통화 연습",
 "Các hoạt động của ngày":"오늘의 활동",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"시험 유형 문제, 바로 해설 제공",
-"Cô Ama":"Ama 선생님",
 "Dùng từ trong câu":"문장 속에서 쓰기",
 "Dùng từ vừa học trong tình huống thật":"새 단어를 실제 상황에서 써 보기",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"쉬운 것부터: 알아보기 → 짝 맞추기 → 듣기 → 문장에서 쓰기 → 말하기.",

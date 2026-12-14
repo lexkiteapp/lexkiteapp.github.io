@@ -1,5 +1,6 @@
 package com.lexkite.app
 
+import com.lexkite.app.core.generated.TeacherPhoto
 import androidx.compose.foundation.layout.Box
 import com.lexkite.app.design.LocalLKColors
 import androidx.compose.foundation.background
@@ -117,9 +118,13 @@ class LessonSnapshotTest {
     }
 
     private fun teacher(who: String, dark: Boolean) {
+        TeacherPhoto.enabled = who == "emma" || who == "james" // ama / carlos = the 2D teachers behind the kill switch
+        val role = when (who) { "emma" -> "ama"; "james" -> "carlos"; else -> who }
         val t = Fixtures.t("en")
-        rule.setContent { LKTheme(t, dark, reduceMotion = true) { Box(Modifier.width(220.dp).height(190.dp).background(LocalLKColors.current.background)) { TeacherView(who, null, Modifier.width(220.dp).height(190.dp)) } } }
+        try {
+        rule.setContent { LKTheme(t, dark, reduceMotion = true) { Box(Modifier.width(220.dp).height(190.dp).background(LocalLKColors.current.background)) { TeacherView(role, null, Modifier.width(220.dp).height(190.dp)) } } }
         rule.onRoot().captureRoboImage("src/test/snapshots/teacher-$who-${if (dark) "dark" else "light"}.png")
+        } finally { TeacherPhoto.enabled = true }
     }
 
     @Test fun questionGapEnLight() = shot("question-gap", "en", false)
@@ -226,4 +231,8 @@ class LessonSnapshotTest {
     @Test fun teacherAmaDark() = teacher("ama", true)
     @Test fun teacherCarlosLight() = teacher("carlos", false)
     @Test fun teacherCarlosDark() = teacher("carlos", true)
+    @Test fun teacherEmmaLight() = teacher("emma", false)
+    @Test fun teacherEmmaDark() = teacher("emma", true)
+    @Test fun teacherJamesLight() = teacher("james", false)
+    @Test fun teacherJamesDark() = teacher("james", true)
 }

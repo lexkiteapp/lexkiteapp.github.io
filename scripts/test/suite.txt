@@ -58,7 +58,11 @@ node scripts/test/ipa-accent.mjs
 node scripts/test/lex.mjs
 node scripts/test/dict-sent-lang.mjs
 node scripts/test/vocab-img.mjs
+node scripts/test/turbo-words.mjs
 node scripts/test/vocab-img-strict.mjs
+node scripts/test/vocab-img-muse.mjs
+node scripts/test/vocab-img-coverage.mjs
+node scripts/test/vocab-img-concept.mjs
 node scripts/test/criteria.mjs
 node scripts/test/quiz.mjs
 node scripts/test/notices.mjs
@@ -222,6 +226,7 @@ node scripts/test/motion-core.mjs
 node scripts/test/tpl1b-pipeline.mjs
 node scripts/test/video-layout.mjs
 node scripts/test/video-web.mjs
+node scripts/test/video-manifest.mjs
 node scripts/test/qa-classify.mjs
 node scripts/test/shorts-scale.mjs
 node scripts/test/yt-manual.mjs
@@ -265,6 +270,9 @@ node scripts/test/ext-bundles.mjs
 node scripts/test/img-api.mjs
 node scripts/test/ios-driver-watchdog.mjs
 node scripts/test/audio-coverage.mjs
+node scripts/test/audio-drill-note.mjs
+node scripts/test/audio-brackets.mjs
+node scripts/test/audio-speech.mjs
 node scripts/test/audio-pr-branch.mjs
 node scripts/test/audio-shard-equiv.mjs
 node scripts/test/pages-lag.mjs
@@ -288,6 +296,7 @@ node scripts/test/home-logic.mjs
 node scripts/test/vocab-hub.mjs
 node scripts/test/grammar-hub.mjs
 node scripts/test/roleplay-level.mjs
+node scripts/test/roleplay-graph.mjs
 node scripts/test/pron-hub.mjs
 node scripts/test/dict-hub.mjs
 node scripts/test/inline-box.mjs
@@ -304,6 +313,9 @@ node scripts/test/landing-v3.mjs
 node scripts/test/landing-fonts.mjs
 node scripts/test/sw-cache-fixed.mjs
 node scripts/test/sw-storage.mjs
+node scripts/test/sw-session.mjs
+node scripts/test/learn-correct.mjs
+node scripts/test/learn-progress.mjs
 node scripts/test/api-nocache.mjs
 node scripts/test/get-app.mjs
 node scripts/test/install-links.mjs
@@ -346,6 +358,7 @@ node scripts/test/crashlytics.mjs
 node scripts/test/deep-links.mjs
 node scripts/test/stories.mjs
 node scripts/test/stories-chip.mjs
+node scripts/test/stories-city.mjs
 node scripts/stories/build-lib.mjs --check
 node scripts/content-qa/exam-format-check.mjs
 node scripts/test/ielts-type-coverage.mjs
@@ -380,6 +393,7 @@ node scripts/test/ja-reading.mjs
 node scripts/target/exam-ko-reading.mjs --check --all-langs
 node scripts/test/ko-reading.mjs
 node scripts/test/pt-practice.mjs
+node scripts/test/zh-fi-practice.mjs
 node scripts/test/tl-feedback.mjs
 node scripts/test/lesson-a11y.mjs
 node scripts/test/skill-acc.mjs
@@ -484,6 +498,7 @@ node scripts/test/origin-fetch.mjs
 node scripts/test/story-stage.mjs
 node scripts/test/teacher-bubble.mjs --static
 node scripts/test/teacher-mood.mjs --static
+node scripts/test/teach-lines.mjs
 node scripts/test/voice-source.mjs
 node scripts/test/side-menu.mjs
 node scripts/test/site-footer.mjs
@@ -534,6 +549,8 @@ node scripts/test/install-sheet.mjs
 node scripts/build-go.mjs --check
 node scripts/test/go-landing.mjs
 node scripts/test/mistake-variant.mjs
+node scripts/test/ux1-mistakes-variant.mjs
+node scripts/test/mistakes-d5.mjs
 node scripts/test/review-log.mjs
 node scripts/test/adsense-hygiene.mjs
 node scripts/test/play-duel.mjs
@@ -624,6 +641,9 @@ node scripts/test/social-import-token.mjs
 node scripts/test/first-lesson.mjs
 node scripts/test/first-lesson-words.mjs
 node scripts/test/lesson-session.mjs
+node scripts/test/word-intro.mjs
+node scripts/test/speak-write.mjs
+node scripts/test/kill-keys.mjs
 node scripts/test/cf-paid-deny.mjs
 node scripts/test/learn-counters.mjs
 node scripts/test/streak-tz.mjs
@@ -636,3 +656,9 @@ node scripts/test/cefrj-grammar.mjs
 node scripts/test/sync-algebra.mjs
 node scripts/test/srs-property.mjs
 node scripts/test/preflight.mjs
+node scripts/test/tphoto.mjs
+node scripts/test/cinema-bg.mjs
+node scripts/lint-gate/run.mjs --self
+node scripts/test/page-undeclared.mjs
+node scripts/test/tree-growth.mjs
+node scripts/test/ext-app-untracked.mjs

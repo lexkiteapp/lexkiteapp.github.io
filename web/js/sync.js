@@ -268,6 +268,7 @@
       if (App.need) await App.need('words', 'tsl').catch(() => {});
       // 1 lượt gọi: chỉ trả meta + gói thẻ đã đổi kể từ lần trước
       if (Date.now() < await Store.get('syncPausedUntil', 0)) return setStatus('ok', t('Đồng bộ tạm nghỉ – dữ liệu vẫn trên máy.'));
+      if (offline()) { needPull = true; return netFail(new Error('offline')); } // ngoại tuyến: không gọi mạng chắc chắn lỗi; sự kiện 'online' kéo + gộp + đẩy (D13)
       const pulled = (await Store.get('pulledHashes', {}))[Sync.user.uid] || {};
       let vid = ''; try { const v = localStorage.getItem('lk.vid') || ''; if (/^[a-z0-9]{8,32}$/.test(v) && localStorage.getItem('lk.vidUid') !== Sync.user.uid) vid = v; } catch (e) { /* bỏ qua */ }
       let docs = (await api({ op: 'pull', have: pulled, ...(vid ? { vid } : {}), ...who() })).docs || {};
@@ -437,6 +438,7 @@
   async function push0() {
     if (!Sync.user || Sync.deleting || Sync.mode === 'off') return;
     if (Date.now() < await Store.get('syncPausedUntil', 0)) return;
+    if (offline()) return netFail(new Error('offline')); // ngoại tuyến: giữ dirty (hàng đợi gửi lại), 'online' đẩy ngay – không đốt lượt mạng lỗi (D13)
     setStatus('syncing');
     try {
       if (extReady) await syncExtension().catch(() => false); // từ mới của add-on đi cùng lượt gửi

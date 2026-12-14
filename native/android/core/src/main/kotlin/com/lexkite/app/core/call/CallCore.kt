@@ -48,8 +48,8 @@ class Call(val raw: JsonObject) {
     val phrases: List<Pair<String, String>> = raw.ga("phrases").map { p -> val a = (p as? JsonArray) ?: JsonArray(emptyList()); a.getOrNull(0).s() to a.getOrNull(1).s() }
     val retry = Js.truthy(raw["retry"])
     fun node(id: String?): CNode? = if (id == null) null else nodes[id]
-    /** The teacher's display name (Chars.name): "ama" → "Ama". */
-    val teacher: String get() = who.replaceFirstChar { it.titlecase() }
+    /** The teacher's display name (Chars.name): "ama" → "Emma". */
+    val teacher: String get() = com.lexkite.app.core.generated.TeacherPhoto.name(who)
     /** The graph as JSON (the shape of the vectors' `retry` output). */
     fun json(): JsonObject { val m = LinkedHashMap<String, JsonElement>(raw); m["nodes"] = JsonObject(nodes.mapValues { it.value.j }); if (start != null) m["start"] = JsonPrimitive(start) else m.remove("start"); return JsonObject(m) }
 }
@@ -246,9 +246,9 @@ class CallEngine(consts: JsonObject?, private val contrasts: List<JsonObject>) {
     }
     /** `progress = min(pctMax, round(logged / depth · 100))`, 100 once the call has ended. */
     fun progress(depth: Int, logged: Int, ended: Boolean): Int = if (ended) 100 else minOf(pctMax, jsRound(logged.toDouble() / maxOf(1, depth) * 100))
-    /** `App.reward({ spoken: voiced, xp })`: xp = the one reward rule talk(right: voiced) (turns / used words no longer count). */
+    /** `App.reward({ spoken: voiced, talks: turns - voiced, xp })`: xp = the one reward rule talk(right: voiced) (turns / used words no longer count). */
     @Suppress("UNUSED_PARAMETER")
-    fun reward(turns: Int, voiced: Int, usedWords: Int): Reward = Reward(mapOf("spoken" to voiced), RewardRules.xp("talk", right = voiced))
+    fun reward(turns: Int, voiced: Int, usedWords: Int): Reward = Reward(mapOf("spoken" to voiced, "talks" to turns - voiced), RewardRules.xp("talk", right = voiced))
     /** The summary note as a UI text. */
     fun noteText(n: Note): Tr = when (n.id) {
         "short" -> Tr("Có {n} câu trả lời hơi ngắn – hãy trả lời đầy đủ hơn: thêm một lý do (because…) hoặc một ví dụ (for example…).", mapOf("n" to n.n))

@@ -25,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.lexkite.app.core.generated.TeacherPhoto
 import com.lexkite.app.core.skills.Reward
 import com.lexkite.app.core.speak.MicOutcome
 import com.lexkite.app.core.speak.SpeakDrill
@@ -138,7 +139,7 @@ fun SpeakDrillScreen(ui: DrillUi, a: DrillActions) {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(LKSpacing.spaceSm)) {
                 Box(Modifier.size(96.dp)) { LocalSpeakSlots.current.teacher("ama", ui.pose, Modifier.size(96.dp)) }
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Body(trs(Tr("Cô {n}", mapOf("n" to "Ama"))).uppercase(), color = c.secondary, style = LKType.labelBadge)
+                    Body(trs(Tr("Cô {n}", mapOf("n" to TeacherPhoto.name("ama")))).uppercase(), color = c.secondary, style = LKType.labelBadge)
                     Body(trs(ui.say), style = LKType.titlePill); if (ui.hint.isNotEmpty()) Muted(ui.hint)
                 }
             }
@@ -176,7 +177,7 @@ fun SpeakDrillScreen(ui: DrillUi, a: DrillActions) {
 /** The state of the drill as the screen draws it (also what the snapshot tests feed the screen). */
 fun drillUi(sit: Situation, x: SpeakDrill, rec: Boolean, blocked: Tr? = null): DrillUi {
     val ln = x.line; val res = x.res?.let { DrillResUi(it.score, it.pass, it.stars, it.verdict, it.sub) }
-    return DrillUi(sit.title.split(Regex("\\s*[&,–-]\\s*")).first(), Tr("Câu {n}/{m}", mapOf("n" to x.i + 1, "m" to x.total)), x.total, x.i, x.pct, Tr("Cô {n}", mapOf("n" to "Ama")), x.say, ln.gloss, x.coachPose, x.b,
+    return DrillUi(sit.title.split(Regex("\\s*[&,–-]\\s*")).first(), Tr("Câu {n}/{m}", mapOf("n" to x.i + 1, "m" to x.total)), x.total, x.i, x.pct, Tr("Cô {n}", mapOf("n" to TeacherPhoto.name("ama"))), x.say, ln.gloss, x.coachPose, x.b,
         x.shownWords().map { (w, tap, i) -> DrillWordUi(w, tap, i, res != null && i >= 0 && x.res?.words?.getOrNull(i)?.ok == false) }, x.noMic, rec, res, x.canNext, x.alt,
         x.tip?.let { DrillTipUi(it.ipa, it.note, it.hi) }, x.memory, ln.en, blocked)
 }
