@@ -720,124 +720,124 @@
   "x": "Suffixes courants : \"-ción\" et \"-miento\" pour les actions (\"construcción\", \"crecimiento\"), \"-eza\" et \"-dad\" pour les qualités (\"belleza\", \"bondad\")."
  },
  "relative-formal-quienes": {
-  "t": "Relatifs soutenus",
-  "x": "Après une virgule, \"quienes\" renvoie à des personnes. Après un quantifiant, on emploie \"los cuales / las cuales\" : \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\""
+  "t": "Relatifs soutenus : quienes / los cuales",
+  "x": "À l'écrit soutenu, on évite de répéter 'que' et on emploie 'quienes' pour des personnes après une virgule, et 'los cuales / las cuales' après un quantificateur ou une préposition. Formule : quantificateur + 'de los cuales' ; virgule + 'quienes' (personnes, pluriel). Erreur fréquente : \"muchos de los cual\" ; dites \"muchos de los cuales\". Astuce : 'cuales' s'accorde toujours avec le nom pluriel qu'il remplace, comme 'of whom/of which' en anglais. Exemples : \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\", \"Mis abuelos, quienes vivieron en Lima, me contaron esa historia.\""
  },
  "relative-preposition-article": {
   "t": "Préposition + article + que",
-  "x": "La préposition précède l'article, accordé avec le nom : \"El motivo por el que vine es claro.\" On ne rejette pas la préposition à la fin."
+  "x": "En espagnol soigné, la préposition se place avant le relatif et ne reste jamais en fin de proposition. Ensuite on emploie 'el que, la que, los que, las que' (ou 'el cual') ; l'article s'accorde avec le nom repris. Formule : préposition + article + 'que'. Erreur fréquente : \"La empresa que trabajo para\" ; dites \"La empresa para la que trabajo\". Astuce : l'anglais 'the company I work for' finit par 'for' ; en espagnol, on avance la préposition. Exemples : \"El motivo por el que vine es claro.\", \"Ese es el amigo con el que viajé a Cusco.\""
  },
  "concessive-por-muy": {
-  "t": "por muy ... que",
-  "x": "\"por muy\" + adjectif ou adverbe + \"que\" + subjonctif signifie « si ... soit-il » : \"Por muy difícil que sea, lo lograremos.\" L'adjectif s'accorde."
+  "t": "por muy ... que + subjonctif",
+  "x": "Cette structure signifie 'si ... que ce soit' : on concède une qualité, mais le résultat ne change pas. Formule : por muy + adjectif ou adverbe + que + subjonctif (présent pour le présent ou le futur, imparfait pour le passé ou l'improbable) ; l'adjectif s'accorde avec le sujet. Erreur fréquente : \"Por mucho difícil que sea\" ; dites \"Por muy difícil que sea\". Astuce : 'muy' se place devant un adjectif, mais 'mucho' devant un verbe : \"por mucho que estudies\". Exemples : \"Por muy difícil que sea, lo lograremos.\", \"Por muy cansados que estuvieran, siempre nos ayudaban.\""
  },
  "gerund-absolute": {
   "t": "Gérondif absolu",
-  "x": "Une proposition au gérondif exprime la cause ou l'antériorité : \"Habiendo terminado el trabajo, nos fuimos.\" Elle peut avoir son sujet : \"siendo él el jefe\"."
+  "x": "Une proposition au gérondif en début de phrase, sans 'que', exprime une cause ou une action achevée avant la principale. Formule : 'habiendo' + participe (action antérieure) ; 'siendo' ou 'estando' + complément (cause). Erreur fréquente : \"Haber terminado el trabajo, nos fuimos\" ; dites \"Habiendo terminado el trabajo, nos fuimos\". Astuce : 'Having finished' = 'habiendo terminado' ; le gérondif ne varie jamais en genre ni en nombre. Exemples : \"Habiendo terminado el trabajo, nos fuimos a casa.\", \"Siendo él el jefe, nadie se atrevía a contradecirlo.\""
  },
  "aspectual-periphrases": {
   "t": "echar a, ponerse a, llegar a",
-  "x": "\"ponerse a\" et \"echar a\" + infinitif marquent le début (\"Se puso a llorar\") ; \"echar a\" va surtout avec le mouvement ou les pleurs. \"llegar a\" marque un aboutissement."
+  "x": "Ces périphrases montrent comment une action commence ou évolue. 'Ponerse a' + infinitif signifie se mettre à, souvent brusquement ; 'echar a' + infinitif signifie éclater, surtout avec 'correr', 'llorar' ou 'reír' ; 'llegar a' + infinitif ou 'ser' signifie atteindre un point après effort. Formule : ponerse a / echar a / llegar a + infinitif. Erreur fréquente : \"Se puso en llorar\" ; dites \"Se puso a llorar\". Astuce : la préposition est toujours 'a', tournée vers la nouvelle action. Exemples : \"Se puso a llorar y luego echó a correr.\", \"Con mucho esfuerzo, llegó a ser directora del hospital.\""
  },
  "probability-periphrases": {
-  "t": "deber de, haber de, tener que",
-  "x": "Ils expriment une forte supposition : \"Ha de ser difícil.\" \"Tiene que haberlo olvidado.\" \"deber de\" marque l'hypothèse ; \"haber de\" est soutenu."
+  "t": "Probabilité : deber de, haber de, tener que",
+  "x": "Ces périphrases expriment une forte supposition ('must' en anglais). 'Deber de' + infinitif est une supposition ; 'tener que' + infinitif est la déduction usuelle ; 'haber de' est soutenu ('ha de ser' est courant au Mexique). Pour le passé, ajoutez 'haber' + participe. Formule : deber de / tener que / haber de + infinitif (présent) ; + haber + participe (passé). Erreur : \"Tiene haberlo olvidado\" ; dites \"Tiene que haberlo olvidado\". Astuce : infinitif = maintenant ; 'haber' + participe = avant. Exemples : \"Ha de ser difícil.\", \"Los vecinos deben de haber salido.\", \"Tiene que haberlo olvidado.\""
  },
  "haber-impersonal-tenses": {
-  "t": "haber impersonnel à tous les temps",
-  "x": "Le \"haber\" d'existence reste au singulier à tous les temps, même avec un pluriel : \"Hubo muchos problemas.\" \"Habrá que esperar.\""
+  "t": "Haber impersonnel à tous les temps",
+  "x": "Quand 'haber' signifie 'il y a', il est impersonnel : seule la troisième personne du singulier existe, même avec des noms pluriels, à tous les temps. Formule : 'hay', 'hubo' (passé simple), 'había' (imparfait), 'habrá' (futur), 'haya' (subjonctif) ; 'hay que' ou 'habrá que' + infinitif signifie 'il faut'. Erreur fréquente : \"Hubieron muchos problemas\" ; dites \"Hubo muchos problemas\". Astuce : les noms sont des compléments, pas des sujets : ne mettez jamais 'haber' au pluriel. Exemples : \"Hubo muchos problemas.\", \"Habrá que esperar hasta el lunes.\", \"Antes había tres cines en este barrio.\""
  },
  "ser-estar-set-phrases": {
   "t": "ser de, estar para, estar por",
-  "x": "\"ser de\" marque le propriétaire, l'origine ou la matière. \"estar para\" : être prêt ou d'humeur à. \"estar por\" : être sur le point ou tenté de : \"Estoy por irme.\""
+  "x": "Des locutions avec 'ser' et 'estar' ont un sens propre. 'Ser de' indique le possesseur, l'origine ou la matière ; 'estar para' signifie être prêt ou d'humeur à quelque chose ; 'estar por' signifie être tenté de faire quelque chose ou sur le point de le faire. Formule : ser de + nom ; estar para + nom ; estar por + infinitif. Erreur fréquente : \"Estoy a irme\" ; dites \"Estoy por irme\". Astuce : 'para' va avec une humeur (\"estoy para bromas\"), 'por' avec une inclination vers une action. Exemples : \"Ese reloj antiguo es de mi abuela.\", \"Hoy no estoy para bromas.\", \"Estoy por irme.\""
  },
  "clitic-redundancy": {
-  "t": "Reprise par un pronom",
-  "x": "Quand le complément est placé en tête, un pronom le reprend : \"A Pedro le di el libro.\" \"El informe ya lo envié.\" Direct : lo, la ; indirect : le."
+  "t": "Répéter l'objet avec un clitique",
+  "x": "Quand l'objet vient en premier, comme thème ou pour insister, l'espagnol le reprend par un pronom devant le verbe. Formule : objet + clitique + verbe ; les pronoms directs sont 'lo, la, los, las' et les indirects 'le, les'. Erreur fréquente : \"El informe ya envié\" ; dites \"El informe ya lo envié\". Astuce : l'anglais omet la reprise ('the report I already sent'), mais l'espagnol exige le pronom dès qu'un objet défini ouvre la phrase. Exemples : \"A Pedro le di el libro.\", \"El informe ya lo envié.\", \"Las llaves las dejé sobre la mesa.\""
  },
  "leismo-recognition": {
-  "t": "leísmo (à reconnaître)",
-  "x": "Dans une partie de l'Espagne, \"le\" remplace \"lo\" pour un homme : \"Le vi ayer.\" En Amérique on dit généralement \"Lo vi ayer en la oficina.\""
+  "t": "Leísmo : le reconnaître, ne pas l'employer",
+  "x": "Le 'leísmo' consiste à employer 'le' au lieu de 'lo' pour un homme complément direct. Il est courant en Espagne et toléré là-bas, mais la plupart de l'Amérique latine dit 'lo'. Il faut le comprendre en lecture et employer la forme neutre. Formule : Espagne \"Le vi ayer\" ; neutre \"Lo vi ayer\". Erreur fréquente : \"El libro le compré\" ; dites \"El libro lo compré\". Astuce : le leísmo ne vaut que pour des personnes de sexe masculin, jamais pour des choses. Exemples : \"Lo vi ayer en la oficina.\", \"A Pedro lo llamé esta mañana.\", \"Lo conozco desde niño.\""
  },
  "ethical-dative": {
-  "t": "Datif d'intérêt",
-  "x": "\"me, te, le\" indiquent la personne touchée : \"Se me durmió el niño en el carro.\" Le verbe s'accorde avec le sujet, pas avec la personne touchée."
+  "t": "Datif d'intérêt : se me, se le",
+  "x": "Un pronom comme 'me', 'te' ou 'le' à côté de 'se' montre qui est touché par ce qui arrive, souvent par accident. Ce qui arrive est le sujet, donc le verbe s'accorde avec lui. Formule : se + me/te/le/nos/les + verbe (s'accorde avec la chose). Erreur fréquente : \"Se me olvidó las llaves\" ; dites \"Se me olvidaron las llaves\". Astuce : l'espagnol dit 'les clés se sont oubliées sur moi', donc je ne suis pas le sujet. Exemples : \"Se me durmió el niño en el carro.\", \"A la señora se le escapó el perro esta mañana.\", \"No te me vayas a enfermar justo antes del viaje.\""
  },
  "speech-verbs-reporting": {
-  "t": "Verbes de parole précis",
-  "x": "\"asegurar\", \"admitir\" ou \"advertir\" montrent l'attitude du locuteur : \"Aseguró que no había visto nada.\" Même sujet : \"admitió haberse equivocado.\""
+  "t": "Des verbes de parole plus riches",
+  "x": "Outre 'decir', les verbes de parole montrent l'attitude du locuteur : 'asegurar' (affirmer), 'admitir' (concéder), 'negar' (nier), 'prometer' (promettre), 'advertir' (avertir). Formule : verbe + 'que' + proposition ; si le sujet est le même, verbe + infinitif ; 'advertir de que' pour les avertissements. Erreur fréquente : \"Admitió haber equivocado\" ; dites \"Admitió haberse equivocado\". Astuce : à sujet identique, l'infinitif est plus court et soutenu. Exemples : \"Aseguró que no había visto nada.\", \"Admitió haberse equivocado.\", \"La vecina nos advirtió de que el piso estaba mojado.\""
  },
  "formal-connectors": {
-  "t": "Connecteurs soutenus",
-  "x": "À l'écrit, \"no obstante\" et \"sin embargo\" marquent l'opposition, \"en consecuencia\" la conséquence : \"No obstante, los resultados fueron buenos.\""
+  "t": "Connecteurs soutenus à l'écrit",
+  "x": "L'écrit soutenu relie les idées par des connecteurs figés. 'No obstante' et 'sin embargo' signifient 'cependant' ; 'en consecuencia' et 'por consiguiente' signifient 'par conséquent'. Formule : connecteur en début de proposition, puis une virgule. Erreur fréquente : \"sin obstante\" ; dites \"no obstante\". Astuce : ne mélangez pas les deux moitiés : c'est 'no obstante' et 'sin embargo', jamais 'sin obstante' ni 'no embargo'. Exemples : \"No obstante, los resultados fueron buenos y, en consecuencia, seguiremos.\", \"El plan es caro; sin embargo, resulta necesario.\""
  },
  "hedging-stance": {
-  "t": "Nuancer et prendre position",
-  "x": "On nuance avec \"cabe señalar que\", \"en mi opinión\" ou \"es posible que\" + subjonctif : \"Cabe señalar que, en mi opinión, el plan es viable.\""
+  "t": "Atténuation et prise de position",
+  "x": "Pour paraître prudent, atténuez les affirmations avec des expressions figées : 'parece que' (indicatif), 'cabe señalar que' ('il faut noter que'), 'en mi opinión' et 'es posible que' + subjonctif. Formule : atténuateur + 'que' + proposition ; 'es posible que' + subjonctif. Erreur fréquente : \"Es posible que tiene efectos\" ; dites \"Es posible que tenga efectos\". Astuce : 'es posible que' exprime le doute, il exige donc le subjonctif. Exemples : \"Cabe señalar que, en mi opinión, el plan es viable.\", \"Es posible que la medida tenga efectos no deseados.\""
  },
  "formal-letter-register": {
-  "t": "Registre de la lettre formelle",
-  "x": "Dans une lettre formelle : \"usted\", \"le\", \"su\" et des formules figées : \"Estimado señor Pérez: Le escribo para solicitar información.\" Deux-points après la salutation."
+  "t": "Registre soutenu et familier",
+  "x": "Les lettres formelles emploient 'usted' ('le', 'su') et des formules fixes ; les messages familiers, 'tú', 'te', 'tu' et 'Hola'. Formule : 'Estimado/a' + titre + nom + deux-points ; 'Le escribo para' + infinitif ; 'Le agradecería que' + subjonctif imparfait. Erreur : \"Hola señora Ramírez, te escribo\" ; écrivez \"Estimada señora Ramírez: Le escribo\". Astuce : la salutation d'une lettre finit par deux-points, pas par une virgule. Exemples : \"Estimado señor Pérez: Le escribo para solicitar información.\", \"Le agradecería que me enviara los requisitos.\", \"Quedo atento a su respuesta.\""
  },
  "cleft-sentences": {
   "t": "Phrases clivées avec ser",
-  "x": "Pour mettre en relief : \"ser\" + élément + relatif adapté : \"Es en esta ciudad donde nací.\" \"donde\" pour le lieu, \"quien\" pour les personnes."
+  "x": "Une phrase clivée met un élément en relief : 'ser' + la partie mise en valeur + un mot relatif adapté. Formule : 'es/fue' + focus + 'donde' (lieu), 'quien' (personne), 'cuando' (temps) ; ou 'lo que' + proposition + 'es' + nom ou infinitif. Erreur fréquente : \"Lo que más me gusta está viajar\" ; dites \"Lo que más me gusta es viajar\". Astuce : le temps de 'ser' reflète souvent celui du verbe principal : \"Fue mi tía quien me enseñó\". Exemples : \"Lo que más me gusta es viajar.\", \"Es en esta ciudad donde nací.\", \"Fue mi tía quien me enseñó a cocinar.\""
  },
  "punctuation-spanish": {
-  "t": "Ponctuation espagnole",
-  "x": "Questions et exclamations prennent un signe ouvrant et un signe fermant : \"¿Qué dices?\" \"¡No puede ser!\" Le signe ouvrant se place au début de la question."
+  "t": "Ponctuation espagnole : ¿ ? ¡ !",
+  "x": "L'espagnol marque questions et exclamations aux deux extrémités. Le signe d'ouverture se place là où commence la question ou l'exclamation, même au milieu d'une phrase. Formule : ¿ ... ? et ¡ ... ! ; deux-points introduisent une citation ou un dialogue, et les guillemets « » ou un tiret peuvent marquer la parole. Erreur fréquente : \"Qué dices?\" ; écrivez \"¿Qué dices?\". Astuce : le signe inversé est un panneau qui prévient le lecteur de changer d'intonation dès le début. Exemples : \"¿Qué dices?\", \"¡No puede ser!\", \"Si no te molesta, ¿puedes abrir la ventana?\""
  },
  "absolute-superlative": {
-  "t": "-ísimo et autres intensifs",
-  "x": "\"-ísimo\" signifie « extrêmement » et s'accorde : \"Es riquísimo y facilísimo de preparar.\" Sans \"muy\" ni \"más\". L'orthographe peut changer : \"rico, riquísimo\"."
+  "t": "Superlatif absolu : -ísimo",
+  "x": "La terminaison '-ísimo' signifie 'extrêmement' et s'accorde en genre et en nombre. Formule : retirez la voyelle finale et ajoutez '-ísimo, -ísima, -ísimos, -ísimas' ; l'orthographe peut changer (rico, riquísimo ; largo, larguísimo ; fácil, facilísimo). Erreur fréquente : \"muy riquísimo\" ; dites \"riquísimo\". Astuce : '-ísimo' contient déjà 'très' : jamais 'muy' ni 'más' ; 'sumamente' + adjectif est soutenu, 'rete' + adjectif (Mexique) est familier. Exemples : \"Es riquísimo y facilísimo de preparar.\", \"Mis hermanos quedaron cansadísimos.\", \"El examen fue sumamente difícil.\""
  },
  "discourse-adverbs": {
-  "t": "Adverbes de point de vue",
-  "x": "\"efectivamente\", \"lamentablemente\" ou \"técnicamente hablando\" portent sur toute la phrase : \"Efectivamente, eso es lo que dije.\""
+  "t": "Adverbes de position : efectivamente, etc.",
+  "x": "Les adverbes en '-mente' peuvent encadrer toute la phrase : 'efectivamente' confirme, 'precisamente' précise exactement, 'lamentablemente' exprime un regret, 'técnicamente' limite le point de vue. Formule : adverbe + virgule + proposition ; adverbe = adjectif féminin + '-mente'. Erreur fréquente : \"Lamentable, nadie se hizo responsable\" ; dites \"Lamentablemente, nadie se hizo responsable\". Astuce : l'adverbe commente toute la phrase, il faut donc '-mente', pas l'adjectif seul. Exemples : \"Efectivamente, eso es lo que dije.\", \"Lamentablemente, el vuelo se canceló.\""
  },
  "comparatives-proportional": {
-  "t": "cuanto más ... más, de lo que",
-  "x": "Proportion : \"Cuanto más estudio, más aprendo.\" Devant une proposition, « que » se dit \"de lo que\" : \"más largo de lo que pensaba.\""
+  "t": "cuanto más ... más ; de lo que",
+  "x": "'Cuanto más ... más' signifie 'plus ... plus'. 'De lo que' signifie 'que' quand toute une proposition suit la comparaison. Formule : cuanto + más/menos + proposition, + más/menos/mejor/peor + proposition ; más + adjectif + 'de lo que' + verbe. Erreur fréquente : \"más largo que esperábamos\" ; dites \"más largo de lo que esperábamos\". Astuce : les deux moitiés se répondent, comme 'the more ..., the more ...' en anglais. Exemples : \"Cuanto más estudio, más aprendo.\", \"Cuanto menos duermo, peor me concentro.\", \"El viaje fue más largo de lo que esperábamos.\""
  },
  "subj-fixed-expressions": {
-  "t": "Formules figées au subjonctif",
-  "x": "Souhaits et formules emploient le subjonctif sans verbe principal : \"¡Que descanses!\" \"¡Viva la libertad!\" Aussi \"que yo sepa\" (que je sache)."
+  "t": "Expressions figées au subjonctif",
+  "x": "Les souhaits et formules figées emploient le subjonctif sans verbe principal, souvent parce qu'un 'j'espère' ou 'si seulement' est sous-entendu. Formule : 'que' + subjonctif pour un souhait adressé à quelqu'un ; 'viva / vivan' pour 'vive' ; 'que yo sepa' ('à ma connaissance') ; 'sea como fuere' ('quoi qu'il en soit', avec l'ancien 'fuere'). Erreur fréquente : \"¡Que descansas!\" ; dites \"¡Que descanses!\". Astuce : traitez chaque expression comme un bloc tout fait et apprenez-la en entier. Exemples : \"¡Que descanses!\", \"¡Viva la libertad!\", \"Que yo sepa, nadie ha llamado esta tarde.\""
  },
  "future-subjunctive-recognition": {
-  "t": "Subjonctif futur (à reconnaître)",
-  "x": "Forme ancienne en \"-re\", dans les proverbes et les lois : \"Adonde fueres, haz lo que vieres.\" Aujourd'hui on emploie le subjonctif présent."
+  "t": "Futur du subjonctif : le lire, ne pas l'employer",
+  "x": "Ce temps ancien se termine en '-re' et survit dans les proverbes et les textes juridiques. Il faut le reconnaître, pas l'employer ; le subjonctif présent ou l'indicatif le remplacent. Formule : radical du prétérit + '-re, -res, -re' (fuere, vieres, incumpliere, hubiere). Erreur fréquente : \"Si tuvieres tiempo, llámame\" ; dites \"Si tienes tiempo, llámame\". Astuce : un '-re' dans une loi ou un proverbe se lit comme un subjonctif présent. Exemples : \"Adonde fueres, haz lo que vieres.\", \"Quien incumpliere el contrato pagará una multa.\", \"Quien incumpla el contrato pagará una multa.\""
  },
  "si-concessive": {
   "t": "si bien, aun si, y si",
-  "x": "\"si bien\" concède un fait (indicatif). \"aun si\" concède une hypothèse : \"aun si fuera falso\". \"y si\" avance une possibilité ; \"pero si\" proteste."
+  "x": "'Si bien' + indicatif concède un fait réel ('bien que'). 'Aun si' + subjonctif imparfait concède une hypothèse ('même si'). 'Y si' soulève une possibilité ; '¡Pero si ...!' proteste. Formule : si bien + indicatif ; aun si + subjonctif imparfait. Erreur fréquente : \"Si bien fuera cierto\" ; dites \"Si bien es cierto\". Astuce : malgré 'si', 'si bien' ne veut pas dire 'si' ; il introduit un fait. Exemples : \"Si bien es cierto que mejoró, todavía falta mucho.\", \"Aun si fuera falso, no cambiaría nada.\", \"¡Pero si te lo dije ayer!\""
  },
  "imperfect-courtesy": {
-  "t": "Imparfait de politesse et de narration",
-  "x": "L'imparfait adoucit une demande : \"Perdone, quería preguntarle algo.\" Il sert aussi à raconter un événement de façon vivante."
+  "t": "Imparfait de politesse et de récit",
+  "x": "L'imparfait adoucit les demandes et les questions, comme 'I was wondering' en anglais. Les auteurs l'emploient aussi pour un récit vivant. Formule : 'quería / deseaba / venía a' + infinitif ; pour le récit, une date + imparfait. Erreur fréquente : \"Perdone, quise preguntarle algo\" ; dites \"Perdone, quería preguntarle algo\". Astuce : le prétérit 'quise' évoque une tentative passée, utilisez donc l'imparfait par politesse. Exemples : \"Perdone, quería preguntarle algo.\", \"Buenas tardes, ¿qué deseaba la señora?\", \"En 1969, el ser humano pisaba por primera vez la Luna.\""
  },
  "historic-present": {
   "t": "Présent historique",
-  "x": "Le présent peut raconter le passé pour le rendre vivant, en histoire et dans les anecdotes : \"En 1492, Colón llega a América.\""
+  "x": "Le présent peut raconter des faits passés pour les rendre vivants, en histoire, dans les titres et les anecdotes. Une date passée montre que les faits sont passés. Formule : indicateur de temps passé + présent, et gardez le récit à un seul temps. Erreur fréquente : \"En 1492, Colón llegue a América\" ; dites \"En 1492, Colón llega a América\". Astuce : l'anglais le fait aussi : 'So I'm standing there...'. Exemples : \"En 1492, Colón llega a América.\", \"En 1810 comienzan las primeras luchas por la independencia.\", \"Estoy tranquilo en la fila y, de repente, un señor se me adelanta.\""
  },
  "pret-anterior-recognition": {
-  "t": "Passé antérieur (à reconnaître)",
-  "x": "Temps littéraire, \"hubo\" + participe, pour une action juste antérieure : \"Apenas hubo terminado, salió corriendo.\" À l'oral, on emploie le prétérit."
+  "t": "Pretérito anterior : le lire, ne pas l'employer",
+  "x": "Ce temps littéraire emploie 'hubo' + participe pour une action achevée juste avant une autre action passée, après 'apenas', 'cuando', 'en cuanto' ou 'después que'. À l'oral, employez le prétérit. Formule : hube, hubiste, hubo, hubimos, hubieron + participe. Erreur fréquente : \"Apenas hubo terminó\" ; dites \"Apenas hubo terminado\". Astuce : le participe ne change jamais, et à l'oral \"Apenas terminó, salió\" remplit la même fonction. Exemples : \"Apenas hubo terminado, salió corriendo.\", \"Cuando hubo llegado, todos se levantaron.\", \"Apenas terminó, salió corriendo.\""
  },
  "conditional-rumour": {
-  "t": "Conditionnel de rumeur",
-  "x": "La presse emploie le conditionnel pour une information non confirmée : \"Según el diario, el presidente habría renunciado.\""
+  "t": "Conditionnel de rumeur dans la presse",
+  "x": "La presse emploie le conditionnel pour une information non confirmée, comme 'reportedly' ou 'allegedly' en anglais. Formule : conditionnel simple ('estaría planeando') pour le présent, 'habría' + participe pour l'antérieur, souvent avec 'según'. Erreur fréquente : \"Según fuentes, el ministro haya renunciado\" ; dites \"Según fuentes, el ministro habría renunciado\". Astuce : dans la presse, lisez 'selon certaines informations'. Exemples : \"Según el diario, el presidente habría renunciado.\", \"La empresa estaría planeando cerrar dos plantas.\", \"Los ladrones habrían entrado por una ventana.\""
  },
  "passive-progressive": {
-  "t": "Passif progressif",
-  "x": "\"estar siendo\" + participe exprime un passif en cours : \"El proyecto está siendo evaluado por expertos.\" Le participe s'accorde. Registre soutenu."
+  "t": "Passif en cours : estar siendo",
+  "x": "'Estar siendo' + participe exprime une action passive en cours, comme 'is being evaluated' en anglais. C'est soutenu ; à l'oral on préfère souvent 'se está' + gérondif. Formule : estar (conjugué) + 'siendo' + participe, qui s'accorde avec le sujet. Erreur fréquente : \"Las denuncias están siendo investigados\" ; dites \"Las denuncias están siendo investigadas\". Astuce : cela correspond mot à mot à 'is being + participe'. Exemples : \"El proyecto está siendo evaluado por expertos.\", \"Las denuncias están siendo investigadas por un juez.\", \"Se está construyendo un puente.\""
  },
  "clitics-gerund-infinitive": {
-  "t": "Deux pronoms avec infinitif et gérondif",
-  "x": "Ordre : indirect puis direct ; \"le\" devient \"se\" devant \"lo/la\". Soudés au verbe, ils exigent un accent : \"Estaba dándoselo cuando entró él.\""
+  "t": "Clitiques cumulés dans les périphrases",
+  "x": "Avec un infinitif, un gérondif ou un impératif, les pronoms se collent à la fin du verbe. Avec deux pronoms, l'ordre est indirect puis direct, et 'le/les' devient 'se' devant 'lo/la/los/las'. Formule : verbe + indirect + direct, avec un accent écrit pour garder l'accentuation : 'dándoselo', 'devolvérselo', 'dímelo'. Erreur fréquente : \"darlelo\" ; dites \"dárselo\". Astuce : jamais 'le lo' ; 'se' remplace 'le' pour éviter la collision. Exemples : \"Estaba dándoselo cuando entró él.\", \"El libro es de Ana; tengo que devolvérselo hoy.\", \"Cuéntamelo todo.\""
  },
  "laismo-loismo-recognition": {
-  "t": "laísmo et loísmo (à reconnaître)",
-  "x": "Certains Espagnols emploient \"la\" ou \"lo\" en complément indirect. La norme, et l'usage américain, c'est \"le\" : \"La vi ayer y le di el libro.\""
+  "t": "Laísmo et loísmo : seulement reconnaître",
+  "x": "Le 'laísmo' et le 'loísmo' consistent à employer 'la' ou 'lo' comme complément indirect ; certains locuteurs de régions d'Espagne le font, mais ce n'est pas la norme ni l'usage en Amérique. Il faut le reconnaître et employer 'le'. Formule : les compléments directs prennent 'lo, la' ; les indirects prennent 'le' pour les deux genres. Erreur fréquente : \"La di el libro a María\" ; dites \"Le di el libro a María\". Astuce : demandez 'à qui ?' ; si le pronom répond à cela, c'est 'le'. Exemples : \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
   "t": "voseo (à reconnaître)",

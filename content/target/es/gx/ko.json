@@ -720,124 +720,124 @@
   "x": "흔한 접미사: 동작에는 \"-ción\", \"-miento\" (\"construcción\", \"crecimiento\"), 성질에는 \"-eza\", \"-dad\" (\"belleza\", \"bondad\")를 씁니다."
  },
  "relative-formal-quienes": {
-  "t": "격식 관계대명사",
-  "x": "쉼표 뒤의 \"quienes\"는 사람을 가리킵니다. 수량 표현 뒤에는 \"los cuales / las cuales\"를 씁니다: \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\""
+  "t": "격식 관계사: 쉼표 뒤 quienes",
+  "x": "격식체 글에서는 'que'의 반복을 피하고, 쉼표 뒤에서 사람에게는 'quienes', 수량사나 전치사 뒤에서는 'los cuales / las cuales'를 쓴다. 공식: 수량사 + 'de los cuales'; 쉼표 + 'quienes'(복수의 사람). 흔한 실수: \"muchos de los cual\"; 올바른 표현은 \"muchos de los cuales\". 팁: 'cuales'는 항상 대신하는 복수 명사와 일치한다. 영어의 'of whom/of which'와 같다. 예문: \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\", \"Mis abuelos, quienes vivieron en Lima, me contaron esa historia.\""
  },
  "relative-preposition-article": {
   "t": "전치사 + 관사 + que",
-  "x": "전치사는 관사 앞에 오고 관사는 명사에 일치합니다: \"El motivo por el que vine es claro.\" 전치사를 문장 끝에 남기지 않습니다."
+  "x": "바른 스페인어에서는 전치사를 관계사 앞에 두고, 절의 끝에 남겨 두지 않는다. 그 뒤에는 'el que, la que, los que, las que'(또는 'el cual')를 쓰며, 관사는 가리키는 명사와 일치한다. 공식: 전치사 + 관사 + 'que'. 흔한 실수: \"La empresa que trabajo para\"; 올바른 표현은 \"La empresa para la que trabajo\". 팁: 영어 'the company I work for'는 'for'로 끝나지만, 스페인어에서는 전치사를 앞으로 옮긴다. 예문: \"El motivo por el que vine es claro.\", \"Ese es el amigo con el que viajé a Cusco.\""
  },
  "concessive-por-muy": {
-  "t": "por muy ... que",
-  "x": "\"por muy\" + 형용사·부사 + \"que\" + 접속법은 \"아무리 ...해도\"입니다: \"Por muy difícil que sea, lo lograremos.\" 형용사는 일치시킵니다."
+  "t": "por muy ... que + 접속법",
+  "x": "이 구문은 '아무리 ~해도'라는 뜻으로, 어떤 성질을 인정하더라도 결과는 달라지지 않는다. 공식: por muy + 형용사 또는 부사 + que + 접속법(현재나 미래에는 현재, 과거나 가능성이 낮을 때는 불완료 과거); 형용사는 주어와 일치한다. 흔한 실수: \"Por mucho difícil que sea\"; 올바른 표현은 \"Por muy difícil que sea\". 팁: 'muy'는 형용사 앞, 'mucho'는 동사 앞에 온다: \"por mucho que estudies\". 예문: \"Por muy difícil que sea, lo lograremos.\", \"Por muy cansados que estuvieran, siempre nos ayudaban.\""
  },
  "gerund-absolute": {
-  "t": "독립 gerundio 구문",
-  "x": "gerundio 구문은 이유나 앞선 동작을 나타냅니다: \"Habiendo terminado el trabajo, nos fuimos.\" 자체 주어를 가질 수도 있습니다: \"siendo él el jefe\"."
+  "t": "독립 제룬디오절",
+  "x": "문장 맨 앞에 오는 'que' 없는 제룬디오절은 원인, 또는 주절보다 먼저 끝난 동작을 나타낸다. 공식: 'habiendo' + 과거분사(앞선 동작); 'siendo' 또는 'estando' + 보어(원인). 흔한 실수: \"Haber terminado el trabajo, nos fuimos\"; 올바른 표현은 \"Habiendo terminado el trabajo, nos fuimos\". 팁: 'Having finished' = 'habiendo terminado'; 제룬디오는 성과 수에 따라 변하지 않는다. 예문: \"Habiendo terminado el trabajo, nos fuimos a casa.\", \"Siendo él el jefe, nadie se atrevía a contradecirlo.\""
  },
  "aspectual-periphrases": {
   "t": "echar a, ponerse a, llegar a",
-  "x": "\"ponerse a\"와 \"echar a\" + 원형은 시작을 나타냅니다(\"Se puso a llorar\"). \"echar a\"는 주로 이동이나 울음에 씁니다. \"llegar a\"는 어떤 지점에 이름을 뜻합니다."
+  "x": "이 동사 연결 구문은 동작이 어떻게 시작되고 진행되는지를 보여 준다. 'Ponerse a' + 부정사는 '시작하다'로 흔히 갑작스럽다. 'echar a' + 부정사는 '갑자기 ~하기 시작하다'로 주로 'correr', 'llorar', 'reír'와 쓴다. 'llegar a' + 부정사 또는 'ser'는 노력 끝에 어떤 단계에 이른다는 뜻이다. 공식: ponerse a / echar a / llegar a + 부정사. 흔한 실수: \"Se puso en llorar\"; 올바른 표현은 \"Se puso a llorar\". 팁: 전치사는 항상 'a'이며 새로운 동작을 향한다. 예문: \"Se puso a llorar y luego echó a correr.\", \"Con mucho esfuerzo, llegó a ser directora del hospital.\""
  },
  "probability-periphrases": {
-  "t": "추측의 deber de, haber de, tener que",
-  "x": "강한 추측을 나타냅니다: \"Ha de ser difícil.\" \"Tiene que haberlo olvidado.\" \"deber de\"는 추정, \"haber de\"는 격식체입니다."
+  "t": "추측: deber de, haber de, tener que",
+  "x": "이 구문들은 영어의 'must'처럼 강한 추측을 나타낸다. 'Deber de' + 부정사는 추정, 'tener que' + 부정사는 일상적인 추론이고, 'haber de'는 격식 있게 들리지만 멕시코에서는 'ha de ser'가 흔하다. 과거에 대한 추측에는 'haber' + 과거분사를 더한다. 공식: deber de / tener que / haber de + 부정사(현재); + haber + 과거분사(이전). 흔한 실수: \"Tiene haberlo olvidado\"; 올바른 표현은 \"Tiene que haberlo olvidado\". 팁: 부정사는 현재, 'haber' + 과거분사는 그 이전을 뜻한다. 예문: \"Ha de ser difícil.\", \"Los vecinos deben de haber salido.\", \"Tiene que haberlo olvidado.\""
  },
  "haber-impersonal-tenses": {
   "t": "모든 시제의 비인칭 haber",
-  "x": "존재의 \"haber\"는 명사가 복수여도 모든 시제에서 단수입니다: \"Hubo muchos problemas.\" \"Habrá que esperar.\""
+  "x": "'haber'가 '있다'는 뜻일 때는 비인칭이라서, 모든 시제에서 뒤에 복수 명사가 와도 3인칭 단수만 쓴다. 공식: 'hay', 'hubo'(단순 과거), 'había'(불완료 과거), 'habrá'(미래), 'haya'(접속법); 'hay que' 또는 'habrá que' + 부정사는 '~해야 한다'. 흔한 실수: \"Hubieron muchos problemas\"; 올바른 표현은 \"Hubo muchos problemas\". 팁: 명사는 주어가 아니라 목적어이므로 'haber'를 절대 복수로 쓰지 않는다. 예문: \"Hubo muchos problemas.\", \"Habrá que esperar hasta el lunes.\", \"Antes había tres cines en este barrio.\""
  },
  "ser-estar-set-phrases": {
   "t": "ser de, estar para, estar por",
-  "x": "\"ser de\"는 소유자·출신·재료입니다. \"estar para\"는 준비가 되었거나 그럴 기분, \"estar por\"는 막 하려 하거나 하고 싶음입니다: \"Estoy por irme.\""
+  "x": "'ser'와 'estar'가 들어간 관용 표현은 저마다 고유한 뜻이 있다. 'Ser de'는 소유자, 출신, 재료를 나타내고, 'estar para'는 준비가 되었거나 ~할 기분이라는 뜻이며, 'estar por'는 ~하고 싶은 마음이거나 막 ~하려 한다는 뜻이다. 공식: ser de + 명사; estar para + 명사; estar por + 부정사. 흔한 실수: \"Estoy a irme\"; 올바른 표현은 \"Estoy por irme\". 팁: 'para'는 기분이나 준비 상태와 쓰이고(\"estoy para bromas\"), 'por'는 어떤 행동으로 기우는 마음과 쓰인다. 예문: \"Ese reloj antiguo es de mi abuela.\", \"Hoy no estoy para bromas.\", \"Estoy por irme.\""
  },
  "clitic-redundancy": {
-  "t": "대명사로 목적어 반복",
-  "x": "목적어가 앞에 오면 대명사로 다시 받습니다: \"A Pedro le di el libro.\" \"El informe ya lo envié.\" 직접목적어는 lo, la, 간접목적어는 le입니다."
+  "t": "대명사로 목적어 되풀이하기",
+  "x": "목적어가 화제나 강조를 위해 문장 맨 앞에 오면, 스페인어는 동사 앞에 대명사를 써서 그것을 되풀이한다. 공식: 목적어 + 대명사 + 동사; 직접 목적어 대명사는 'lo, la, los, las', 간접 목적어 대명사는 'le, les'. 흔한 실수: \"El informe ya envié\"; 올바른 표현은 \"El informe ya lo envié\". 팁: 영어는 되풀이를 생략하지만('the report I already sent'), 스페인어는 한정된 목적어가 문장 앞에 올 때마다 대명사가 필요하다. 예문: \"A Pedro le di el libro.\", \"El informe ya lo envié.\", \"Las llaves las dejé sobre la mesa.\""
  },
  "leismo-recognition": {
-  "t": "leísmo(알아듣기용)",
-  "x": "스페인 일부에서는 남성을 가리킬 때 \"lo\" 대신 \"le\"를 씁니다: \"Le vi ayer.\" 중남미 대부분은 \"Lo vi ayer en la oficina.\"라고 합니다."
+  "t": "레이스모: 알아보기만 하고 쓰지 않기",
+  "x": "'Leísmo'는 남성 직접 목적어에 'lo' 대신 'le'를 쓰는 것이다. 스페인에서는 흔하고 용인되지만, 라틴 아메리카 대부분은 'lo'를 쓴다. 학습자는 읽을 때 이해할 수 있으면 되고, 직접 쓸 때는 표준적인 형태를 쓴다. 공식: 스페인 \"Le vi ayer\"; 표준 \"Lo vi ayer\". 흔한 실수: \"El libro le compré\"; 올바른 표현은 \"El libro lo compré\". 팁: leísmo는 남성인 사람에게만 해당하고, 사물에는 쓰지 않는다. 예문: \"Lo vi ayer en la oficina.\", \"A Pedro lo llamé esta mañana.\", \"Lo conozco desde niño.\""
  },
  "ethical-dative": {
-  "t": "이해관계의 여격",
-  "x": "\"me, te, le\"는 영향을 받는 사람을 나타냅니다: \"Se me durmió el niño en el carro.\" 동사는 영향받는 사람이 아니라 주어에 일치합니다."
+  "t": "이해관계의 여격: se me, se le",
+  "x": "'me', 'te', 'le' 같은 대명사를 'se' 옆에 두어 어떤 일로 누가 영향을 받는지를 나타내며, 흔히 뜻하지 않게 일어난 일이다. 일어난 일이 주어이므로 동사는 그것에 일치한다. 공식: se + me/te/le/nos/les + 동사(일어난 일에 일치). 흔한 실수: \"Se me olvidó las llaves\"; 올바른 표현은 \"Se me olvidaron las llaves\". 팁: 스페인어는 '열쇠가 나에게서 저절로 잊혀졌다'고 말하므로 내가 주어가 아니다. 예문: \"Se me durmió el niño en el carro.\", \"A la señora se le escapó el perro esta mañana.\", \"No te me vayas a enfermar justo antes del viaje.\""
  },
  "speech-verbs-reporting": {
-  "t": "다양한 전달 동사",
-  "x": "\"asegurar\", \"admitir\", \"advertir\"는 말한 사람의 태도를 보여 줍니다: \"Aseguró que no había visto nada.\" 주어가 같으면 \"admitió haberse equivocado.\""
+  "t": "더 풍부한 전달 동사",
+  "x": "'decir' 외에도 전달 동사는 말하는 사람의 태도를 보여 준다: 'asegurar'(단언하다), 'admitir'(인정하다), 'negar'(부인하다), 'prometer'(약속하다), 'advertir'(경고하다). 공식: 동사 + 'que' + 절; 주어가 같으면 동사 + 부정사; 경고에는 'advertir de que'. 흔한 실수: \"Admitió haber equivocado\"; 올바른 표현은 \"Admitió haberse equivocado\". 팁: 주어가 같을 때는 부정사가 'que'보다 짧고 더 격식 있다. 예문: \"Aseguró que no había visto nada.\", \"Admitió haberse equivocado.\", \"La vecina nos advirtió de que el piso estaba mojado.\""
  },
  "formal-connectors": {
-  "t": "격식 접속 표현",
-  "x": "글에서는 대조에 \"no obstante\", \"sin embargo\", 결과에 \"en consecuencia\"를 씁니다: \"No obstante, los resultados fueron buenos.\""
+  "t": "글말의 격식 연결어",
+  "x": "격식 있는 글에서는 정해진 연결어로 생각을 이어 간다. 'No obstante'와 'sin embargo'는 '그러나', 'en consecuencia'와 'por consiguiente'는 '그 결과'라는 뜻이다. 공식: 연결어를 절 맨 앞에 두고 쉼표를 찍는다. 흔한 실수: \"sin obstante\"; 올바른 표현은 \"no obstante\". 팁: 두 부분을 섞지 말 것. 'no obstante'와 'sin embargo'가 맞고, 'sin obstante'나 'no embargo'는 틀리다. 예문: \"No obstante, los resultados fueron buenos y, en consecuencia, seguiremos.\", \"El plan es caro; sin embargo, resulta necesario.\""
  },
  "hedging-stance": {
-  "t": "완곡 표현과 입장 밝히기",
-  "x": "\"cabe señalar que\", \"en mi opinión\", \"es posible que\" + 접속법으로 주장을 부드럽게 합니다: \"Cabe señalar que, en mi opinión, el plan es viable.\""
+  "t": "완곡 표현과 입장 나타내기",
+  "x": "신중하게 들리도록 정해진 표현으로 주장을 누그러뜨린다: 'parece que'(직설법), 'cabe señalar que'('~라고 짚어 둘 만하다'), 'en mi opinión', 'es posible que' + 접속법. 공식: 완곡 표현 + 'que' + 절; 'es posible que' + 접속법. 흔한 실수: \"Es posible que tiene efectos\"; 올바른 표현은 \"Es posible que tenga efectos\". 팁: 'es posible que'는 의심을 나타내므로 접속법이 필요하다. 예문: \"Cabe señalar que, en mi opinión, el plan es viable.\", \"Es posible que la medida tenga efectos no deseados.\""
  },
  "formal-letter-register": {
-  "t": "격식 편지의 문체",
-  "x": "격식 편지에는 \"usted\", \"le\", \"su\"와 정형 표현을 씁니다: \"Estimado señor Pérez: Le escribo para solicitar información.\" 인사말 뒤에는 쌍점을 씁니다."
+  "t": "격식체와 비격식체",
+  "x": "격식 있는 편지에서는 'usted' 형태('le', 'su')와 정해진 첫인사·맺음말을 쓰고, 비격식 메시지에서는 'tú', 'te', 'tu'와 'Hola'를 쓴다. 공식: 'Estimado/a' + 호칭 + 성 + 콜론; 'Le escribo para' + 부정사; 'Le agradecería que' + 접속법 불완료 과거. 흔한 실수: \"Hola señora Ramírez, te escribo\"; 올바른 표현은 \"Estimada señora Ramírez: Le escribo\". 팁: 스페인어 편지의 인사말은 쉼표가 아니라 콜론으로 끝난다. 예문: \"Estimado señor Pérez: Le escribo para solicitar información.\", \"Le agradecería que me enviara los requisitos.\", \"Quedo atento a su respuesta.\""
  },
  "cleft-sentences": {
-  "t": "ser 강조 구문",
-  "x": "한 요소를 강조할 때 \"ser\" + 요소 + 알맞은 관계사를 씁니다: \"Es en esta ciudad donde nací.\" 장소는 \"donde\", 사람은 \"quien\"입니다."
+  "t": "ser를 쓴 분열문",
+  "x": "분열문은 한 요소를 초점에 놓는다: 'ser' + 초점이 되는 부분 + 그에 맞는 관계사. 공식: 'es/fue' + 초점 + 'donde'(장소), 'quien'(사람), 'cuando'(때); 또는 'lo que' + 절 + 'es' + 명사 또는 부정사. 흔한 실수: \"Lo que más me gusta está viajar\"; 올바른 표현은 \"Lo que más me gusta es viajar\". 팁: 'ser'의 시제는 보통 주동사와 맞춘다: \"Fue mi tía quien me enseñó\". 예문: \"Lo que más me gusta es viajar.\", \"Es en esta ciudad donde nací.\", \"Fue mi tía quien me enseñó a cocinar.\""
  },
  "punctuation-spanish": {
-  "t": "스페인어 문장 부호",
-  "x": "의문문과 감탄문에는 여는 부호와 닫는 부호가 모두 필요합니다: \"¿Qué dices?\" \"¡No puede ser!\" 여는 부호는 질문이 시작되는 곳에 씁니다."
+  "t": "스페인어 문장 부호: ¿ ? ¡ !",
+  "x": "스페인어는 의문문과 감탄문의 양쪽 끝에 부호를 붙인다. 여는 부호는 문장 중간이라도 의문이나 감탄이 시작되는 자리에 놓는다. 공식: ¿ ... ? 와 ¡ ... !; 콜론은 인용이나 대화를 이끌고, 꺾쇠 따옴표 « »나 대시로 말을 나타낼 수 있다. 흔한 실수: \"Qué dices?\"; 올바른 표현은 \"¿Qué dices?\". 팁: 거꾸로 된 부호는 독자에게 억양을 미리 바꾸라고 알리는 이정표다. 예문: \"¿Qué dices?\", \"¡No puede ser!\", \"Si no te molesta, ¿puedes abrir la ventana?\""
  },
  "absolute-superlative": {
-  "t": "-ísimo와 강조 표현",
-  "x": "\"-ísimo\"는 \"매우\"라는 뜻이며 일치합니다: \"Es riquísimo y facilísimo de preparar.\" \"muy\"나 \"más\"를 덧붙이지 않습니다. 철자가 바뀔 수 있습니다: \"rico, riquísimo\"."
+  "t": "절대 최상급: -ísimo",
+  "x": "어미 '-ísimo'는 '매우, 극히'라는 뜻이며 성과 수에 일치한다. 공식: 끝 모음을 빼고 '-ísimo, -ísima, -ísimos, -ísimas'를 붙인다; 철자가 바뀔 수 있다(rico, riquísimo; largo, larguísimo; fácil, facilísimo). 흔한 실수: \"muy riquísimo\"; 올바른 표현은 \"riquísimo\". 팁: '-ísimo'에는 이미 '매우'가 들어 있으므로 'muy'나 'más'를 붙이지 않는다. 다른 방식으로, 'sumamente' + 형용사는 격식체이고 멕시코의 'rete' + 형용사는 비격식체다. 예문: \"Es riquísimo y facilísimo de preparar.\", \"Mis hermanos quedaron cansadísimos.\", \"El examen fue sumamente difícil.\""
  },
  "discourse-adverbs": {
-  "t": "태도를 나타내는 부사",
-  "x": "\"efectivamente\", \"lamentablemente\", \"técnicamente hablando\" 같은 부사는 문장 전체를 꾸밉니다: \"Efectivamente, eso es lo que dije.\""
+  "t": "태도 부사: efectivamente 등",
+  "x": "'-mente'로 끝나는 부사는 문장 전체를 감쌀 수 있다: 'efectivamente'는 확인, 'precisamente'는 바로 그것임을 짚음, 'lamentablemente'는 유감, 'técnicamente'는 관점을 한정한다. 공식: 부사 + 쉼표 + 절; 부사 = 여성형 형용사 + '-mente'. 흔한 실수: \"Lamentable, nadie se hizo responsable\"; 올바른 표현은 \"Lamentablemente, nadie se hizo responsable\". 팁: 부사는 문장 전체에 대한 논평이므로 형용사 그대로가 아니라 '-mente'가 필요하다. 예문: \"Efectivamente, eso es lo que dije.\", \"Lamentablemente, el vuelo se canceló.\""
  },
  "comparatives-proportional": {
-  "t": "cuanto más ... más, de lo que",
-  "x": "비례: \"Cuanto más estudio, más aprendo.\" 절 앞의 \"~보다\"는 \"de lo que\"입니다: \"más largo de lo que pensaba.\""
+  "t": "cuanto más ... más; de lo que",
+  "x": "'Cuanto más ... más'는 '~할수록 더 ...'라는 뜻이다. 비교 뒤에 절 전체가 오면 'de lo que'가 '~보다'를 뜻한다. 공식: cuanto + más/menos + 절, + más/menos/mejor/peor + 절; más + 형용사 + 'de lo que' + 동사. 흔한 실수: \"más largo que esperábamos\"; 올바른 표현은 \"más largo de lo que esperábamos\". 팁: 앞뒤 두 부분이 서로 짝을 이루며, 영어의 'the more ..., the more ...'와 같다. 예문: \"Cuanto más estudio, más aprendo.\", \"Cuanto menos duermo, peor me concentro.\", \"El viaje fue más largo de lo que esperábamos.\""
  },
  "subj-fixed-expressions": {
-  "t": "접속법 관용 표현",
-  "x": "기원과 정형 표현은 주절 동사 없이 접속법을 씁니다: \"¡Que descanses!\" \"¡Viva la libertad!\" \"que yo sepa\"(내가 알기로는)도 있습니다."
+  "t": "고정된 접속법 표현",
+  "x": "소망과 관용구는 주동사 없이 접속법을 쓰는데, 말하지 않은 '~하기를 바란다'가 깔려 있기 때문인 경우가 많다. 공식: 'que' + 접속법은 상대에게 비는 소망; 'viva / vivan'은 '만세'; 'que yo sepa'('내가 아는 한'); 'sea como fuere'('어쨌든', 옛 형태 'fuere' 포함). 흔한 실수: \"¡Que descansas!\"; 올바른 표현은 \"¡Que descanses!\". 팁: 각 표현을 만들어진 덩어리로 보고 통째로 외운다. 예문: \"¡Que descanses!\", \"¡Viva la libertad!\", \"Que yo sepa, nadie ha llamado esta tarde.\""
  },
  "future-subjunctive-recognition": {
-  "t": "접속법 미래(알아보기)",
-  "x": "\"-re\"로 끝나는 옛 형태로 속담과 법률에 나옵니다: \"Adonde fueres, haz lo que vieres.\" 오늘날에는 접속법 현재를 씁니다."
+  "t": "미래 접속법: 읽을 줄만 알고 쓰지 않기",
+  "x": "이 옛 시제는 '-re'로 끝나며 속담과 법률 문서에 남아 있다. 학습자는 알아보기만 하고 쓰지 않는다. 오늘날에는 현재 접속법이나 직설법이 대신한다. 공식: 단순 과거 어간 + '-re, -res, -re'(fuere, vieres, incumpliere, hubiere). 흔한 실수: \"Si tuvieres tiempo, llámame\"; 올바른 표현은 \"Si tienes tiempo, llámame\". 팁: 법률이나 속담에서 '-re'를 보면 현재 접속법으로 읽는다. 예문: \"Adonde fueres, haz lo que vieres.\", \"Quien incumpliere el contrato pagará una multa.\", \"Quien incumpla el contrato pagará una multa.\""
  },
  "si-concessive": {
   "t": "si bien, aun si, y si",
-  "x": "\"si bien\"은 사실 인정(직설법), \"aun si\"는 가정 양보입니다: \"aun si fuera falso\". \"y si\"는 가능성 제기, \"pero si\"는 항의입니다."
+  "x": "'Si bien' + 직설법은 사실을 인정한다('비록 ~이지만'). 'Aun si' + 접속법 불완료 과거는 가정을 인정한다('설령 ~라 해도'). 'Y si'는 가능성을 꺼내고, '¡Pero si ...!'는 항의를 나타낸다. 공식: si bien + 직설법; aun si + 접속법 불완료 과거. 흔한 실수: \"Si bien fuera cierto\"; 올바른 표현은 \"Si bien es cierto\". 팁: 'si'가 있어도 'si bien'은 '만약'이 아니라 사실을 이끈다. 예문: \"Si bien es cierto que mejoró, todavía falta mucho.\", \"Aun si fuera falso, no cambiaría nada.\", \"¡Pero si te lo dije ayer!\""
  },
  "imperfect-courtesy": {
-  "t": "공손·서술의 불완료 과거",
-  "x": "불완료 과거는 부탁을 부드럽게 합니다: \"Perdone, quería preguntarle algo.\" 사건을 생생하게 서술할 때도 씁니다."
+  "t": "공손함과 서술의 불완료 과거",
+  "x": "불완료 과거는 영어의 'I was wondering'처럼 부탁과 질문을 부드럽게 한다. 글쓴이들은 생생한 서술에도 쓴다. 공식: 'quería / deseaba / venía a' + 부정사; 서술에서는 날짜 + 불완료 과거. 흔한 실수: \"Perdone, quise preguntarle algo\"; 올바른 표현은 \"Perdone, quería preguntarle algo\". 팁: 단순 과거 'quise'는 과거의 한 번의 시도처럼 들리므로, 공손함에는 불완료 과거를 쓴다. 예문: \"Perdone, quería preguntarle algo.\", \"Buenas tardes, ¿qué deseaba la señora?\", \"En 1969, el ser humano pisaba por primera vez la Luna.\""
  },
  "historic-present": {
   "t": "역사적 현재",
-  "x": "역사나 일화에서 현재 시제로 과거를 생생하게 말합니다: \"En 1492, Colón llega a América.\""
+  "x": "현재 시제로 과거의 사건을 생생하게 들려줄 수 있으며, 역사, 신문 표제, 일화에서 쓴다. 과거의 날짜가 사건이 과거임을 알려 준다. 공식: 과거 시간 표지 + 현재 시제, 그리고 이야기는 한 시제로 유지한다. 흔한 실수: \"En 1492, Colón llegue a América\"; 올바른 표현은 \"En 1492, Colón llega a América\". 팁: 영어도 그렇게 한다: 'So I'm standing there...'. 예문: \"En 1492, Colón llega a América.\", \"En 1810 comienzan las primeras luchas por la independencia.\", \"Estoy tranquilo en la fila y, de repente, un señor se me adelanta.\""
  },
  "pret-anterior-recognition": {
-  "t": "직전 과거(알아보기)",
-  "x": "\"hubo\" + 과거분사의 문어 시제로 바로 앞선 동작을 나타냅니다: \"Apenas hubo terminado, salió corriendo.\" 말할 때는 단순 과거를 씁니다."
+  "t": "전과거: 읽을 줄만 알고 쓰지 않기",
+  "x": "이 문어적 시제는 'hubo' + 과거분사를 써서, 다른 과거 동작 직전에 막 끝난 동작을 나타내며 'apenas', 'cuando', 'en cuanto', 'después que' 뒤에 온다. 말할 때는 단순 과거를 쓴다. 공식: hube, hubiste, hubo, hubimos, hubieron + 과거분사. 흔한 실수: \"Apenas hubo terminó\"; 올바른 표현은 \"Apenas hubo terminado\". 팁: 과거분사는 변하지 않으며, 일상 대화에서는 \"Apenas terminó, salió\"가 같은 역할을 한다. 예문: \"Apenas hubo terminado, salió corriendo.\", \"Cuando hubo llegado, todos se levantaron.\", \"Apenas terminó, salió corriendo.\""
  },
  "conditional-rumour": {
-  "t": "소문의 조건법",
-  "x": "보도에서는 확인되지 않은 정보에 조건법을 씁니다: \"Según el diario, el presidente habría renunciado.\" \"~한 것으로 전해진다\"는 뜻입니다."
+  "t": "뉴스의 전언 조건법",
+  "x": "뉴스 보도는 확인되지 않은 정보에 조건법을 써서, 영어의 'reportedly'나 'allegedly' 같은 뜻을 나타낸다. 공식: 단순 조건법('estaría planeando')은 현재, 복합 조건법 'habría' + 과거분사는 이전을 나타내며, 흔히 'según'과 함께 쓴다. 흔한 실수: \"Según fuentes, el ministro haya renunciado\"; 올바른 표현은 \"Según fuentes, el ministro habría renunciado\". 팁: 뉴스에서는 '~할 것이다'가 아니라 '~라고 전해진다'로 읽는다. 예문: \"Según el diario, el presidente habría renunciado.\", \"La empresa estaría planeando cerrar dos plantas.\", \"Los ladrones habrían entrado por una ventana.\""
  },
  "passive-progressive": {
-  "t": "진행 수동태",
-  "x": "\"estar siendo\" + 과거분사는 진행 중인 수동을 나타냅니다: \"El proyecto está siendo evaluado por expertos.\" 분사는 일치하며 격식체입니다."
+  "t": "진행 중인 수동태: estar siendo",
+  "x": "'Estar siendo' + 과거분사는 영어의 'is being evaluated'처럼 진행 중인 수동 동작을 나타낸다. 격식 있는 표현이며, 말할 때는 'se está' + 제룬디오를 더 선호한다. 공식: estar(활용) + 'siendo' + 과거분사(주어와 일치). 흔한 실수: \"Las denuncias están siendo investigados\"; 올바른 표현은 \"Las denuncias están siendo investigadas\". 팁: 'is being + 과거분사'와 단어별로 그대로 대응한다. 예문: \"El proyecto está siendo evaluado por expertos.\", \"Las denuncias están siendo investigadas por un juez.\", \"Se está construyendo un puente.\""
  },
  "clitics-gerund-infinitive": {
-  "t": "원형·gerundio의 두 대명사",
-  "x": "순서는 간접 다음 직접이며 \"lo/la\" 앞의 \"le\"는 \"se\"가 됩니다. 붙여 쓰면 강세 부호가 필요합니다: \"Estaba dándoselo cuando entró él.\""
+  "t": "겹쳐 붙는 대명사",
+  "x": "부정사, 제룬디오, 명령형과 함께 쓰일 때 대명사는 동사 끝에 붙는다. 대명사가 둘이면 간접 목적어, 직접 목적어 순서이고, 'le/les'는 'lo/la/los/las' 앞에서 'se'가 된다. 공식: 동사 + 간접 + 직접, 강세를 지키기 위해 악센트 부호를 쓴다: 'dándoselo', 'devolvérselo', 'dímelo'. 흔한 실수: \"darlelo\"; 올바른 표현은 \"dárselo\". 팁: 'le lo'는 절대 쓰지 않는다. 충돌을 피하려고 'se'가 'le'를 대신한다. 예문: \"Estaba dándoselo cuando entró él.\", \"El libro es de Ana; tengo que devolvérselo hoy.\", \"Cuéntamelo todo.\""
  },
  "laismo-loismo-recognition": {
-  "t": "laísmo와 loísmo(알아보기)",
-  "x": "스페인 일부 화자는 간접목적어에 \"la\"나 \"lo\"를 씁니다. 표준이자 중남미 용법은 \"le\"입니다: \"La vi ayer y le di el libro.\""
+  "t": "라이스모와 로이스모: 알아보기만",
+  "x": "'Laísmo'와 'loísmo'는 간접 목적어에 'la'나 'lo'를 쓰는 것이다. 스페인 일부 지역의 화자들이 그렇게 하지만 표준이 아니며 아메리카에서는 쓰지 않는다. 학습자는 알아보기만 하고 'le'를 쓴다. 공식: 직접 목적어에는 'lo, la', 간접 목적어에는 남녀 모두 'le'. 흔한 실수: \"La di el libro a María\"; 올바른 표현은 \"Le di el libro a María\". 팁: '누구에게?'라고 물어서 대명사가 그에 답하면 'le'다. 예문: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
   "t": "voseo(알아듣기)",

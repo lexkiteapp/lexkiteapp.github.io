@@ -720,124 +720,124 @@
   "x": "आम प्रत्यय: क्रिया-भाव के लिए \"-ción\" और \"-miento\" (\"construcción\", \"crecimiento\"), गुण के लिए \"-eza\" और \"-dad\" (\"belleza\", \"bondad\")।"
  },
  "relative-formal-quienes": {
-  "t": "औपचारिक संबंधवाचक शब्द",
-  "x": "अल्पविराम के बाद \"quienes\" लोगों के लिए आता है। मात्रा-सूचक के बाद \"los cuales / las cuales\" लगता है: \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\""
+  "t": "औपचारिक संबंधवाचक: quienes / los cuales",
+  "x": "औपचारिक लेखन में 'que' दोहराने से बचा जाता है: अल्पविराम के बाद लोगों के लिए 'quienes', और संख्यावाचक या पूर्वसर्ग के बाद 'los cuales / las cuales'। सूत्र: संख्यावाचक + 'de los cuales'; अल्पविराम + 'quienes' (बहुवचन लोग)। आम गलती: \"muchos de los cual\"; सही है \"muchos de los cuales\"। टिप: 'cuales' हमेशा उसी बहुवचन संज्ञा से मेल खाता है जिसकी जगह आता है, जैसे अंग्रेज़ी 'of whom/of which'। उदाहरण: \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\", \"Mis abuelos, quienes vivieron en Lima, me contaron esa historia.\""
  },
  "relative-preposition-article": {
-  "t": "पूर्वसर्ग + आर्टिकल + que",
-  "x": "पूर्वसर्ग आर्टिकल से पहले आता है और आर्टिकल संज्ञा के अनुसार होता है: \"El motivo por el que vine es claro.\" पूर्वसर्ग अंत में नहीं छोड़ा जाता।"
+  "t": "पूर्वसर्ग + उपपद + que",
+  "x": "सावधान स्पेनिश में पूर्वसर्ग संबंधवाचक से पहले आता है, उपवाक्य के अंत में नहीं रहता। उसके बाद 'el que, la que, los que, las que' (या 'el cual') आता है; उपपद उस संज्ञा से मेल खाता है जिसकी ओर संकेत है। सूत्र: पूर्वसर्ग + उपपद + 'que'। आम गलती: \"La empresa que trabajo para\"; सही है \"La empresa para la que trabajo\"। टिप: अंग्रेज़ी 'the company I work for' 'for' पर खत्म होता है; स्पेनिश में पूर्वसर्ग को आगे लाएँ। उदाहरण: \"El motivo por el que vine es claro.\", \"Ese es el amigo con el que viajé a Cusco.\""
  },
  "concessive-por-muy": {
-  "t": "por muy ... que",
-  "x": "\"por muy\" + विशेषण या क्रियाविशेषण + \"que\" + सब्जंक्टिव का अर्थ है \"कितना भी ... हो\": \"Por muy difícil que sea, lo lograremos.\" विशेषण मेल खाता है।"
+  "t": "por muy ... que + सब्जंक्टिव",
+  "x": "इस ढाँचे का अर्थ है 'चाहे कितना भी': एक गुण मान लिया जाता है, पर परिणाम नहीं बदलता। सूत्र: por muy + विशेषण या क्रियाविशेषण + que + सब्जंक्टिव (अभी या भविष्य के लिए वर्तमान, अतीत या असंभव स्थिति के लिए अपूर्ण); विशेषण कर्ता से मेल खाता है। आम गलती: \"Por mucho difícil que sea\"; सही है \"Por muy difícil que sea\"। टिप: 'muy' विशेषण से पहले आता है, पर 'mucho' क्रिया से पहले: \"por mucho que estudies\"। उदाहरण: \"Por muy difícil que sea, lo lograremos.\", \"Por muy cansados que estuvieran, siempre nos ayudaban.\""
  },
  "gerund-absolute": {
-  "t": "स्वतंत्र gerundio रचना",
-  "x": "gerundio वाक्यांश कारण या पहले हुई क्रिया बताता है: \"Habiendo terminado el trabajo, nos fuimos.\" उसका अपना कर्ता भी हो सकता है: \"siendo él el jefe\"।"
+  "t": "स्वतंत्र जेरुंड उपवाक्य",
+  "x": "वाक्य के आरंभ में 'que' के बिना जेरुंड उपवाक्य कारण बताता है या मुख्य क्रिया से पहले पूरी हुई क्रिया। सूत्र: 'habiendo' + पार्टिसिपल (पहले की क्रिया); 'siendo' या 'estando' + पूरक (कारण)। आम गलती: \"Haber terminado el trabajo, nos fuimos\"; सही है \"Habiendo terminado el trabajo, nos fuimos\"। टिप: 'Having finished' = 'habiendo terminado'; जेरुंड लिंग या वचन से नहीं बदलता। उदाहरण: \"Habiendo terminado el trabajo, nos fuimos a casa.\", \"Siendo él el jefe, nadie se atrevía a contradecirlo.\""
  },
  "aspectual-periphrases": {
   "t": "echar a, ponerse a, llegar a",
-  "x": "\"ponerse a\" और \"echar a\" + इनफ़िनिटिव आरंभ बताते हैं (\"Se puso a llorar\"); \"echar a\" अधिकतर गति या रोने के साथ आता है। \"llegar a\" किसी मुकाम तक पहुँचना है।"
+  "x": "ये क्रिया-शृंखलाएँ बताती हैं कि क्रिया कैसे शुरू या विकसित होती है। 'Ponerse a' + infinitivo का अर्थ है शुरू करना, अक्सर अचानक; 'echar a' + infinitivo का अर्थ है फूट पड़ना, ज़्यादातर 'correr', 'llorar', 'reír' के साथ; 'llegar a' + infinitivo या 'ser' का अर्थ है मेहनत के बाद किसी मुकाम तक पहुँचना। सूत्र: ponerse a / echar a / llegar a + infinitivo। आम गलती: \"Se puso en llorar\"; सही है \"Se puso a llorar\"। टिप: पूर्वसर्ग हमेशा 'a' है, जो नई क्रिया की ओर इशारा करता है। उदाहरण: \"Se puso a llorar y luego echó a correr.\", \"Con mucho esfuerzo, llegó a ser directora del hospital.\""
  },
  "probability-periphrases": {
-  "t": "deber de, haber de, tener que",
-  "x": "ये पक्के अनुमान बताते हैं: \"Ha de ser difícil.\" \"Tiene que haberlo olvidado.\" \"deber de\" अटकल है; \"haber de\" औपचारिक लगता है।"
+  "t": "संभावना: deber de, haber de, tener que",
+  "x": "ये शृंखलाएँ पक्के अनुमान को दर्शाती हैं, अंग्रेज़ी 'must' की तरह। 'Deber de' + infinitivo अनुमान है; 'tener que' + infinitivo रोज़मर्रा का निष्कर्ष है; 'haber de' औपचारिक लगता है, पर मेक्सिको में 'ha de ser' आम है। बीते अनुमान के लिए 'haber' + पार्टिसिपल जोड़ें। सूत्र: deber de / tener que / haber de + infinitivo (अभी); + haber + पार्टिसिपल (पहले)। आम गलती: \"Tiene haberlo olvidado\"; सही है \"Tiene que haberlo olvidado\"। टिप: infinitivo का अर्थ अभी, 'haber' + पार्टिसिपल का अर्थ पहले। उदाहरण: \"Ha de ser difícil.\", \"Los vecinos deben de haber salido.\", \"Tiene que haberlo olvidado.\""
  },
  "haber-impersonal-tenses": {
-  "t": "हर काल में निर्वैयक्तिक haber",
-  "x": "अस्तित्व वाला \"haber\" हर काल में एकवचन रहता है, बहुवचन संज्ञा के साथ भी: \"Hubo muchos problemas.\" \"Habrá que esperar.\""
+  "t": "हर काल में अवैयक्तिक haber",
+  "x": "जब 'haber' का अर्थ 'है / हैं' (there is/are) होता है, तो वह अवैयक्तिक है: बहुवचन संज्ञाओं के साथ भी हर काल में केवल अन्य पुरुष एकवचन रूप चलता है। सूत्र: 'hay', 'hubo' (भूतकाल), 'había' (अपूर्ण), 'habrá' (भविष्य), 'haya' (सब्जंक्टिव); 'hay que' या 'habrá que' + infinitivo का अर्थ 'करना पड़ता है'। आम गलती: \"Hubieron muchos problemas\"; सही है \"Hubo muchos problemas\"। टिप: संज्ञाएँ कर्म हैं, कर्ता नहीं, इसलिए 'haber' को कभी बहुवचन न करें। उदाहरण: \"Hubo muchos problemas.\", \"Habrá que esperar hasta el lunes.\", \"Antes había tres cines en este barrio.\""
  },
  "ser-estar-set-phrases": {
   "t": "ser de, estar para, estar por",
-  "x": "\"ser de\" मालिक, मूल या सामग्री बताता है। \"estar para\" तैयार या मूड में होना है। \"estar por\" करने ही वाला या करने को इच्छुक होना: \"Estoy por irme.\""
+  "x": "'ser' और 'estar' के कुछ जमे हुए मुहावरों का अपना अर्थ होता है। 'Ser de' मालिक, मूल या सामग्री बताता है; 'estar para' का अर्थ है किसी चीज़ के लिए तैयार या मूड में होना; 'estar por' का अर्थ है कुछ करने की ओर झुकाव या करने ही वाला होना। सूत्र: ser de + संज्ञा; estar para + संज्ञा; estar por + infinitivo। आम गलती: \"Estoy a irme\"; सही है \"Estoy por irme\"। टिप: 'para' मूड या तैयारी के साथ आता है (\"estoy para bromas\"), जबकि 'por' क्रिया की ओर झुकाव के साथ। उदाहरण: \"Ese reloj antiguo es de mi abuela.\", \"Hoy no estoy para bromas.\", \"Estoy por irme.\""
  },
  "clitic-redundancy": {
-  "t": "सर्वनाम से कर्म दोहराना",
-  "x": "कर्म पहले आए तो सर्वनाम से दोहराते हैं: \"A Pedro le di el libro.\" \"El informe ya lo envié.\" प्रत्यक्ष: lo, la; अप्रत्यक्ष: le।"
+  "t": "क्लिटिक से कर्म दोहराना",
+  "x": "जब कर्म पहले आता है, विषय के रूप में या ज़ोर देने के लिए, तो स्पेनिश उसे क्रिया से पहले सर्वनाम से दोहराती है। सूत्र: कर्म + क्लिटिक + क्रिया; प्रत्यक्ष सर्वनाम 'lo, la, los, las' हैं और अप्रत्यक्ष 'le, les'। आम गलती: \"El informe ya envié\"; सही है \"El informe ya lo envié\"। टिप: अंग्रेज़ी में दोहराव नहीं होता ('the report I already sent'), पर स्पेनिश में निश्चित कर्म वाक्य के आरंभ में हो तो सर्वनाम ज़रूरी है। उदाहरण: \"A Pedro le di el libro.\", \"El informe ya lo envié.\", \"Las llaves las dejé sobre la mesa.\""
  },
  "leismo-recognition": {
-  "t": "leísmo (पहचान के लिए)",
-  "x": "स्पेन के कुछ भागों में पुरुष के लिए \"lo\" की जगह \"le\" बोलते हैं: \"Le vi ayer.\" अधिकतर अमेरिका में \"Lo vi ayer en la oficina.\" आम है।"
+  "t": "Leísmo: पहचानें, प्रयोग न करें",
+  "x": "'Leísmo' का अर्थ है पुरुष प्रत्यक्ष कर्म के लिए 'lo' की जगह 'le' का प्रयोग। यह स्पेन में आम और स्वीकार्य है, पर अधिकांश लैटिन अमेरिका में 'lo' कहा जाता है। सीखने वाले इसे पढ़ते समय समझें और तटस्थ रूप ही प्रयोग करें। सूत्र: स्पेन \"Le vi ayer\"; तटस्थ \"Lo vi ayer\"। आम गलती: \"El libro le compré\"; सही है \"El libro lo compré\"। टिप: leísmo केवल पुरुष व्यक्तियों पर लागू होता है, वस्तुओं पर कभी नहीं। उदाहरण: \"Lo vi ayer en la oficina.\", \"A Pedro lo llamé esta mañana.\", \"Lo conozco desde niño.\""
  },
  "ethical-dative": {
-  "t": "प्रभावित व्यक्ति बताने वाला सर्वनाम",
-  "x": "\"me, te, le\" बताते हैं कि असर किस पर पड़ा: \"Se me durmió el niño en el carro.\" क्रिया कर्ता के अनुसार होती है, प्रभावित व्यक्ति के नहीं।"
+  "t": "रुचि का संप्रदान: se me, se le",
+  "x": "'se' के साथ 'me', 'te' या 'le' जैसा सर्वनाम बताता है कि किसी घटना से कौन प्रभावित है, अक्सर अनजाने में। जो घटित होता है वही कर्ता है, इसलिए क्रिया उसी से मेल खाती है। सूत्र: se + me/te/le/nos/les + क्रिया (वस्तु से मेल)। आम गलती: \"Se me olvidó las llaves\"; सही है \"Se me olvidaron las llaves\"। टिप: स्पेनिश कहती है 'चाबियाँ मुझ पर खुद भूल गईं', इसलिए मैं कर्ता नहीं हूँ। उदाहरण: \"Se me durmió el niño en el carro.\", \"A la señora se le escapó el perro esta mañana.\", \"No te me vayas a enfermar justo antes del viaje.\""
  },
  "speech-verbs-reporting": {
-  "t": "विविध कथन-क्रियाएँ",
-  "x": "\"asegurar\", \"admitir\", \"advertir\" बोलने वाले का रवैया दिखाती हैं: \"Aseguró que no había visto nada.\" कर्ता एक हो तो: \"admitió haberse equivocado.\""
+  "t": "समृद्ध कथन-क्रियाएँ",
+  "x": "'decir' के अलावा कथन-क्रियाएँ वक्ता का रुख दिखाती हैं: 'asegurar' (दावा), 'admitir' (मानना), 'negar' (नकारना), 'prometer' (वादा), 'advertir' (चेतावनी)। सूत्र: क्रिया + 'que' + उपवाक्य; कर्ता समान हो तो क्रिया + infinitivo; चेतावनी के लिए 'advertir de que'। आम गलती: \"Admitió haber equivocado\"; सही है \"Admitió haberse equivocado\"। टिप: कर्ता समान हो तो infinitivo 'que' से छोटा और अधिक औपचारिक है। उदाहरण: \"Aseguró que no había visto nada.\", \"Admitió haberse equivocado.\", \"La vecina nos advirtió de que el piso estaba mojado.\""
  },
  "formal-connectors": {
-  "t": "औपचारिक संयोजक",
-  "x": "लेखन में विरोध के लिए \"no obstante\" या \"sin embargo\" और परिणाम के लिए \"en consecuencia\" आता है: \"No obstante, los resultados fueron buenos.\""
+  "t": "लेखन में औपचारिक संयोजक",
+  "x": "औपचारिक लेखन विचारों को निश्चित संयोजकों से जोड़ता है। 'No obstante' और 'sin embargo' का अर्थ 'फिर भी'; 'en consecuencia' और 'por consiguiente' का अर्थ 'परिणामस्वरूप'। सूत्र: उपवाक्य के आरंभ में संयोजक, फिर अल्पविराम। आम गलती: \"sin obstante\"; सही है \"no obstante\"। टिप: दोनों हिस्सों को न मिलाएँ: 'no obstante' और 'sin embargo' ही सही हैं, 'sin obstante' या 'no embargo' कभी नहीं। उदाहरण: \"No obstante, los resultados fueron buenos y, en consecuencia, seguiremos.\", \"El plan es caro; sin embargo, resulta necesario.\""
  },
  "hedging-stance": {
-  "t": "बात को नरम करना और राय रखना",
-  "x": "\"cabe señalar que\", \"en mi opinión\" या \"es posible que\" + सब्जंक्टिव से दावा नरम होता है: \"Cabe señalar que, en mi opinión, el plan es viable.\""
+  "t": "नरमी और रुख",
+  "x": "सावधान लगने के लिए दावों को निश्चित अभिव्यक्तियों से नरम करें: 'parece que' (indicativo), 'cabe señalar que' ('ध्यान देने योग्य है कि'), 'en mi opinión' और 'es posible que' + सब्जंक्टिव। सूत्र: नरमी-अभिव्यक्ति + 'que' + उपवाक्य; 'es posible que' + सब्जंक्टिव। आम गलती: \"Es posible que tiene efectos\"; सही है \"Es posible que tenga efectos\"। टिप: 'es posible que' संदेह दर्शाता है, इसलिए सब्जंक्टिव ज़रूरी है। उदाहरण: \"Cabe señalar que, en mi opinión, el plan es viable.\", \"Es posible que la medida tenga efectos no deseados.\""
  },
  "formal-letter-register": {
-  "t": "औपचारिक पत्र की शैली",
-  "x": "औपचारिक पत्र में \"usted\", \"le\", \"su\" और तय वाक्यांश आते हैं: \"Estimado señor Pérez: Le escribo para solicitar información.\" अभिवादन के बाद कोलन लगता है।"
+  "t": "औपचारिक और अनौपचारिक शैली",
+  "x": "औपचारिक पत्रों में 'usted' रूप ('le', 'su') और निश्चित आरंभ-समापन होते हैं; अनौपचारिक संदेशों में 'tú', 'te', 'tu' और 'Hola'। सूत्र: 'Estimado/a' + उपाधि + उपनाम + कोलन; 'Le escribo para' + infinitivo; 'Le agradecería que' + अपूर्ण सब्जंक्टिव। आम गलती: \"Hola señora Ramírez, te escribo\"; सही है \"Estimada señora Ramírez: Le escribo\"। टिप: पत्रों में स्पेनिश अभिवादन कोलन पर खत्म होता है, अल्पविराम पर नहीं। उदाहरण: \"Estimado señor Pérez: Le escribo para solicitar información.\", \"Le agradecería que me enviara los requisitos.\", \"Quedo atento a su respuesta.\""
  },
  "cleft-sentences": {
-  "t": "ser वाले बल-वाक्य",
-  "x": "किसी भाग पर ज़ोर के लिए \"ser\" + वह भाग + मेल खाता संबंधवाचक: \"Es en esta ciudad donde nací.\" स्थान के लिए \"donde\", व्यक्ति के लिए \"quien\"।"
+  "t": "ser के साथ क्लेफ्ट वाक्य",
+  "x": "क्लेफ्ट वाक्य एक अंश पर ज़ोर देता है: 'ser' + ज़ोर वाला अंश + उससे मेल खाता संबंधवाचक शब्द। सूत्र: 'es/fue' + ज़ोर + 'donde' (स्थान), 'quien' (व्यक्ति), 'cuando' (समय); या 'lo que' + उपवाक्य + 'es' + संज्ञा या infinitivo। आम गलती: \"Lo que más me gusta está viajar\"; सही है \"Lo que más me gusta es viajar\"। टिप: 'ser' का काल अक्सर मुख्य क्रिया जैसा होता है: \"Fue mi tía quien me enseñó\"। उदाहरण: \"Lo que más me gusta es viajar.\", \"Es en esta ciudad donde nací.\", \"Fue mi tía quien me enseñó a cocinar.\""
  },
  "punctuation-spanish": {
-  "t": "स्पेनी विराम-चिह्न",
-  "x": "प्रश्न और विस्मय में आरंभ और अंत दोनों चिह्न लगते हैं: \"¿Qué dices?\" \"¡No puede ser!\" आरंभिक चिह्न वहीं लगता है जहाँ प्रश्न शुरू हो।"
+  "t": "स्पेनिश विराम-चिह्न: ¿ ? ¡ !",
+  "x": "स्पेनिश प्रश्न और विस्मय को दोनों सिरों पर चिह्नित करती है। आरंभिक चिह्न वहीं लगता है जहाँ प्रश्न या विस्मय शुरू होता है, वाक्य के बीच में भी। सूत्र: ¿ ... ? और ¡ ... !; कोलन उद्धरण या संवाद लाता है, और « » या डैश से संवाद दिखाया जा सकता है। आम गलती: \"Qué dices?\"; सही है \"¿Qué dices?\"। टिप: उल्टा चिह्न पाठक को पहले से स्वर बदलने का संकेत देता है। उदाहरण: \"¿Qué dices?\", \"¡No puede ser!\", \"Si no te molesta, ¿puedes abrir la ventana?\""
  },
  "absolute-superlative": {
-  "t": "-ísimo और अन्य बलवर्धक",
-  "x": "\"-ísimo\" का अर्थ \"अत्यंत\" है और यह मेल खाता है: \"Es riquísimo y facilísimo de preparar.\" इसके साथ \"muy\" या \"más\" नहीं लगता। वर्तनी बदल सकती है: \"rico, riquísimo\"।"
+  "t": "निरपेक्ष उत्कृष्टतावाचक: -ísimo",
+  "x": "प्रत्यय '-ísimo' का अर्थ 'अत्यंत' है और यह लिंग व वचन से मेल खाता है। सूत्र: अंतिम स्वर हटाकर '-ísimo, -ísima, -ísimos, -ísimas' जोड़ें; वर्तनी बदल सकती है (rico, riquísimo; largo, larguísimo; fácil, facilísimo)। आम गलती: \"muy riquísimo\"; सही है \"riquísimo\"। टिप: '-ísimo' में 'very' पहले से है, इसलिए 'muy' या 'más' न जोड़ें; दूसरी शैली के लिए 'sumamente' + विशेषण औपचारिक है और मेक्सिको का 'rete' + विशेषण अनौपचारिक। उदाहरण: \"Es riquísimo y facilísimo de preparar.\", \"Mis hermanos quedaron cansadísimos.\", \"El examen fue sumamente difícil.\""
  },
  "discourse-adverbs": {
-  "t": "रवैया बताने वाले क्रियाविशेषण",
-  "x": "\"efectivamente\", \"lamentablemente\", \"técnicamente hablando\" जैसे शब्द पूरे वाक्य पर लागू होते हैं: \"Efectivamente, eso es lo que dije.\""
+  "t": "रुख वाले क्रियाविशेषण: efectivamente आदि",
+  "x": "'-mente' वाले क्रियाविशेषण पूरे वाक्य को घेर सकते हैं: 'efectivamente' पुष्टि करता है, 'precisamente' ठीक-ठीक इंगित करता है, 'lamentablemente' खेद जताता है, 'técnicamente' दृष्टिकोण सीमित करता है। सूत्र: क्रियाविशेषण + अल्पविराम + उपवाक्य; क्रियाविशेषण = स्त्रीलिंग विशेषण + '-mente'। आम गलती: \"Lamentable, nadie se hizo responsable\"; सही है \"Lamentablemente, nadie se hizo responsable\"। टिप: क्रियाविशेषण पूरे वाक्य पर टिप्पणी करता है, इसलिए '-mente' चाहिए, केवल विशेषण नहीं। उदाहरण: \"Efectivamente, eso es lo que dije.\", \"Lamentablemente, el vuelo se canceló.\""
  },
  "comparatives-proportional": {
-  "t": "cuanto más ... más, de lo que",
-  "x": "अनुपात: \"Cuanto más estudio, más aprendo.\" उपवाक्य से पहले \"से\" के लिए \"de lo que\" आता है: \"más largo de lo que pensaba.\""
+  "t": "cuanto más ... más; de lo que",
+  "x": "'Cuanto más ... más' का अर्थ है 'जितना ज़्यादा ... उतना ज़्यादा'। 'De lo que' का अर्थ 'से (अधिक)' है जब तुलना के बाद पूरा उपवाक्य आए। सूत्र: cuanto + más/menos + उपवाक्य, + más/menos/mejor/peor + उपवाक्य; más + विशेषण + 'de lo que' + क्रिया। आम गलती: \"más largo que esperábamos\"; सही है \"más largo de lo que esperábamos\"। टिप: दोनों हिस्से एक-दूसरे का प्रतिबिंब हैं, जैसे अंग्रेज़ी 'the more ..., the more ...'। उदाहरण: \"Cuanto más estudio, más aprendo.\", \"Cuanto menos duermo, peor me concentro.\", \"El viaje fue más largo de lo que esperábamos.\""
  },
  "subj-fixed-expressions": {
-  "t": "सब्जंक्टिव के तय वाक्यांश",
-  "x": "शुभकामनाएँ और तय सूत्र बिना मुख्य क्रिया के सब्जंक्टिव लेते हैं: \"¡Que descanses!\" \"¡Viva la libertad!\" साथ ही \"que yo sepa\" (जहाँ तक मुझे पता है)।"
+  "t": "सब्जंक्टिव के जमे हुए मुहावरे",
+  "x": "इच्छाएँ और निश्चित सूत्र बिना मुख्य क्रिया के सब्जंक्टिव लेते हैं, अक्सर इसलिए कि अनकहा 'मुझे आशा है' या 'काश' समझा जाता है। सूत्र: किसी के लिए इच्छा में 'que' + सब्जंक्टिव; 'viva / vivan' का अर्थ 'ज़िंदाबाद'; 'que yo sepa' ('जहाँ तक मुझे पता है'); 'sea como fuere' ('जो भी हो', पुराने 'fuere' के साथ)। आम गलती: \"¡Que descansas!\"; सही है \"¡Que descanses!\"। टिप: हर मुहावरे को तैयार खंड मानकर पूरा सीखें। उदाहरण: \"¡Que descanses!\", \"¡Viva la libertad!\", \"Que yo sepa, nadie ha llamado esta tarde.\""
  },
  "future-subjunctive-recognition": {
-  "t": "भविष्य सब्जंक्टिव (पहचान)",
-  "x": "\"-re\" वाला पुराना रूप कहावतों और कानूनों में मिलता है: \"Adonde fueres, haz lo que vieres.\" आज वर्तमान सब्जंक्टिव चलता है।"
+  "t": "भविष्य सब्जंक्टिव: पढ़ें, प्रयोग न करें",
+  "x": "यह पुराना काल '-re' पर खत्म होता है और कहावतों व कानूनी पाठों में बचा है। सीखने वाले इसे पहचानें, प्रयोग न करें; आज इसकी जगह वर्तमान सब्जंक्टिव या indicativo आता है। सूत्र: pretérito का धातु + '-re, -res, -re' (fuere, vieres, incumpliere, hubiere)। आम गलती: \"Si tuvieres tiempo, llámame\"; सही है \"Si tienes tiempo, llámame\"। टिप: कानून या कहावत में '-re' दिखे तो उसे वर्तमान सब्जंक्टिव की तरह पढ़ें। उदाहरण: \"Adonde fueres, haz lo que vieres.\", \"Quien incumpliere el contrato pagará una multa.\", \"Quien incumpla el contrato pagará una multa.\""
  },
  "si-concessive": {
   "t": "si bien, aun si, y si",
-  "x": "\"si bien\" तथ्य स्वीकारता है (इंडिकेटिव); \"aun si\" कल्पना पर रियायत: \"aun si fuera falso\"। \"y si\" संभावना रखता है; \"pero si\" विरोध करता है।"
+  "x": "'Si bien' + indicativo एक सच्चा तथ्य मानता है ('हालाँकि')। 'Aun si' + अपूर्ण सब्जंक्टिव एक परिकल्पना मानता है ('भले ही')। 'Y si' संभावना उठाता है; '¡Pero si ...!' विरोध जताता है। सूत्र: si bien + indicativo; aun si + अपूर्ण सब्जंक्टिव। आम गलती: \"Si bien fuera cierto\"; सही है \"Si bien es cierto\"। टिप: 'si' होने पर भी 'si bien' का अर्थ 'अगर' नहीं है; यह तथ्य प्रस्तुत करता है। उदाहरण: \"Si bien es cierto que mejoró, todavía falta mucho.\", \"Aun si fuera falso, no cambiaría nada.\", \"¡Pero si te lo dije ayer!\""
  },
  "imperfect-courtesy": {
-  "t": "शिष्टता और वर्णन का इम्पर्फ़ेक्ट",
-  "x": "इम्पर्फ़ेक्ट निवेदन को नरम करता है: \"Perdone, quería preguntarle algo.\" घटना को सजीव ढंग से सुनाने में भी आता है।"
+  "t": "शिष्टता और वर्णन का अपूर्ण काल",
+  "x": "अपूर्ण काल अनुरोधों और प्रश्नों को नरम करता है, जैसे अंग्रेज़ी 'I was wondering'। लेखक इसे जीवंत वर्णन के लिए भी प्रयोग करते हैं। सूत्र: 'quería / deseaba / venía a' + infinitivo; वर्णन के लिए तारीख + अपूर्ण। आम गलती: \"Perdone, quise preguntarle algo\"; सही है \"Perdone, quería preguntarle algo\"। टिप: भूतकाल 'quise' बीते प्रयास जैसा लगता है, इसलिए शिष्टता के लिए अपूर्ण प्रयोग करें। उदाहरण: \"Perdone, quería preguntarle algo.\", \"Buenas tardes, ¿qué deseaba la señora?\", \"En 1969, el ser humano pisaba por primera vez la Luna.\""
  },
  "historic-present": {
   "t": "ऐतिहासिक वर्तमान",
-  "x": "इतिहास और किस्सों में बीती बात को सजीव बनाने के लिए वर्तमान काल आता है: \"En 1492, Colón llega a América.\""
+  "x": "वर्तमान काल बीती घटनाओं को जीवंत बनाने के लिए प्रयोग हो सकता है, इतिहास, सुर्खियों और किस्सों में। बीती तारीख दिखाती है कि घटनाएँ अतीत की हैं। सूत्र: भूतकाल का समय-सूचक + वर्तमान काल, और कहानी को एक ही काल में रखें। आम गलती: \"En 1492, Colón llegue a América\"; सही है \"En 1492, Colón llega a América\"। टिप: अंग्रेज़ी भी ऐसा करती है: 'So I'm standing there...'। उदाहरण: \"En 1492, Colón llega a América.\", \"En 1810 comienzan las primeras luchas por la independencia.\", \"Estoy tranquilo en la fila y, de repente, un señor se me adelanta.\""
  },
  "pret-anterior-recognition": {
-  "t": "Pretérito anterior (पहचान)",
-  "x": "साहित्यिक काल, \"hubo\" + पार्टिसिपल, ठीक पहले हुई क्रिया के लिए: \"Apenas hubo terminado, salió corriendo.\" बोलचाल में साधारण भूतकाल आता है।"
+  "t": "Pretérito anterior: पढ़ें, प्रयोग न करें",
+  "x": "यह साहित्यिक काल 'hubo' + पार्टिसिपल से किसी दूसरी भूतकालिक क्रिया से ठीक पहले पूरी हुई क्रिया बताता है, 'apenas', 'cuando', 'en cuanto' या 'después que' के बाद। बोलचाल में pretérito प्रयोग करें। सूत्र: hube, hubiste, hubo, hubimos, hubieron + पार्टिसिपल। आम गलती: \"Apenas hubo terminó\"; सही है \"Apenas hubo terminado\"। टिप: पार्टिसिपल कभी नहीं बदलता, और रोज़मर्रा में \"Apenas terminó, salió\" वही काम करता है। उदाहरण: \"Apenas hubo terminado, salió corriendo.\", \"Cuando hubo llegado, todos se levantaron.\", \"Apenas terminó, salió corriendo.\""
  },
  "conditional-rumour": {
-  "t": "अपुष्ट खबर का कंडीशनल",
-  "x": "समाचार अपुष्ट जानकारी के लिए कंडीशनल लेते हैं: \"Según el diario, el presidente habría renunciado.\" अर्थ है \"कथित तौर पर\"।"
+  "t": "समाचार में अफ़वाह का कंडीशनल",
+  "x": "समाचार अपुष्ट जानकारी के लिए कंडीशनल प्रयोग करते हैं, अंग्रेज़ी 'reportedly' या 'allegedly' की तरह। सूत्र: अभी के लिए सरल कंडीशनल ('estaría planeando'), पहले के लिए पूर्ण कंडीशनल 'habría' + पार्टिसिपल, अक्सर 'según' के साथ। आम गलती: \"Según fuentes, el ministro haya renunciado\"; सही है \"Según fuentes, el ministro habría renunciado\"। टिप: समाचार में इसे 'कथित रूप से' पढ़ें, 'would' नहीं। उदाहरण: \"Según el diario, el presidente habría renunciado.\", \"La empresa estaría planeando cerrar dos plantas.\", \"Los ladrones habrían entrado por una ventana.\""
  },
  "passive-progressive": {
-  "t": "जारी पैसिव",
-  "x": "\"estar siendo\" + पार्टिसिपल चल रही पैसिव क्रिया बताता है: \"El proyecto está siendo evaluado por expertos.\" पार्टिसिपल मेल खाता है। शैली औपचारिक है।"
+  "t": "जारी कर्मवाच्य: estar siendo",
+  "x": "'Estar siendo' + पार्टिसिपल जारी कर्मवाच्य क्रिया दर्शाता है, जैसे अंग्रेज़ी 'is being evaluated'। यह औपचारिक है; बोलचाल में अक्सर 'se está' + जेरुंड चलता है। सूत्र: estar (रूपांतरित) + 'siendo' + पार्टिसिपल, जो कर्ता से मेल खाता है। आम गलती: \"Las denuncias están siendo investigados\"; सही है \"Las denuncias están siendo investigadas\"। टिप: यह 'is being + participle' से शब्द-दर-शब्द मेल खाता है। उदाहरण: \"El proyecto está siendo evaluado por expertos.\", \"Las denuncias están siendo investigadas por un juez.\", \"Se está construyendo un puente.\""
  },
  "clitics-gerund-infinitive": {
-  "t": "इनफ़िनिटिव और gerundio के साथ दो सर्वनाम",
-  "x": "क्रम: पहले अप्रत्यक्ष, फिर प्रत्यक्ष; \"lo/la\" से पहले \"le\" का \"se\" हो जाता है। जोड़ने पर स्वराघात चिह्न लगता है: \"Estaba dándoselo cuando entró él.\""
+  "t": "शृंखलाओं में जुड़े क्लिटिक",
+  "x": "infinitivo, जेरुंड या आज्ञा के साथ सर्वनाम क्रिया के अंत में जुड़ते हैं। दो सर्वनाम हों तो क्रम है अप्रत्यक्ष फिर प्रत्यक्ष, और 'lo/la/los/las' से पहले 'le/les' 'se' बन जाता है। सूत्र: क्रिया + अप्रत्यक्ष + प्रत्यक्ष, बल बनाए रखने के लिए लिखित एक्सेंट के साथ: 'dándoselo', 'devolvérselo', 'dímelo'। आम गलती: \"darlelo\"; सही है \"dárselo\"। टिप: कभी 'le lo' नहीं; टकराव से बचने के लिए 'se' 'le' की जगह आता है। उदाहरण: \"Estaba dándoselo cuando entró él.\", \"El libro es de Ana; tengo que devolvérselo hoy.\", \"Cuéntamelo todo.\""
  },
  "laismo-loismo-recognition": {
-  "t": "laísmo और loísmo (पहचान)",
-  "x": "स्पेन के कुछ वक्ता अप्रत्यक्ष कर्म के लिए \"la\" या \"lo\" बोलते हैं। मानक और अमेरिकी प्रयोग \"le\" है: \"La vi ayer y le di el libro.\""
+  "t": "Laísmo और loísmo: केवल पहचानें",
+  "x": "'Laísmo' और 'loísmo' का अर्थ है अप्रत्यक्ष कर्म के लिए 'la' या 'lo' का प्रयोग; स्पेन के कुछ हिस्सों के कुछ वक्ता ऐसा करते हैं, पर यह मानक नहीं है और अमेरिका में प्रयोग नहीं होता। सीखने वाले इसे पहचानें और 'le' प्रयोग करें। सूत्र: प्रत्यक्ष कर्म 'lo, la' लेते हैं; अप्रत्यक्ष कर्म दोनों लिंगों के लिए 'le'। आम गलती: \"La di el libro a María\"; सही है \"Le di el libro a María\"। टिप: पूछें 'किसको?'; यदि सर्वनाम इसका उत्तर देता है, तो वह 'le' है। उदाहरण: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
   "t": "voseo (पहचान)",

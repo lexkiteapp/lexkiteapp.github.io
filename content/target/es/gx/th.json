@@ -720,124 +720,124 @@
   "x": "ปัจจัยที่พบบ่อย: \"-ción\" และ \"-miento\" สำหรับการกระทำ (\"construcción\", \"crecimiento\") ส่วน \"-eza\" และ \"-dad\" สำหรับคุณสมบัติ (\"belleza\", \"bondad\")"
  },
  "relative-formal-quienes": {
-  "t": "สรรพนามเชื่อมความแบบทางการ",
-  "x": "หลังจุลภาค \"quienes\" ใช้กับคน หลังคำบอกปริมาณใช้ \"los cuales / las cuales\": \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\""
+  "t": "ประโยคสัมพันธ์ทางการ: quienes / los cuales",
+  "x": "งานเขียนทางการเลี่ยงการซ้ำ 'que' โดยใช้ 'quienes' กับคนหลังเครื่องหมายจุลภาค และ 'los cuales / las cuales' หลังคำบอกปริมาณหรือบุพบท สูตร: คำบอกปริมาณ + 'de los cuales'; จุลภาค + 'quienes' (คนพหูพจน์) ข้อผิดพลาดที่พบบ่อย: \"muchos de los cual\" ให้พูดว่า \"muchos de los cuales\" เคล็ดลับ: 'cuales' ต้องตรงกับคำนามพหูพจน์ที่แทน เหมือน 'of whom/of which' ในภาษาอังกฤษ ตัวอย่าง: \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\", \"Mis abuelos, quienes vivieron en Lima, me contaron esa historia.\""
  },
  "relative-preposition-article": {
   "t": "บุพบท + คำนำหน้า + que",
-  "x": "บุพบทอยู่หน้าคำนำหน้า ซึ่งผันตามคำนาม: \"El motivo por el que vine es claro.\" ห้ามวางบุพบทไว้ท้ายประโยค"
+  "x": "ในภาษาสเปนที่พิถีพิถัน บุพบทต้องอยู่หน้าสรรพนามสัมพันธ์ และไม่ค้างไว้ท้ายอนุประโยค หลังบุพบทใช้ 'el que, la que, los que, las que' (หรือ 'el cual') โดยคำนำหน้าต้องตรงกับคำนามที่อ้างถึง สูตร: บุพบท + คำนำหน้า + 'que' ข้อผิดพลาดที่พบบ่อย: \"La empresa que trabajo para\" ให้พูดว่า \"La empresa para la que trabajo\" เคล็ดลับ: ภาษาอังกฤษ 'the company I work for' ลงท้ายด้วย 'for' แต่ภาษาสเปนต้องย้ายบุพบทมาข้างหน้า ตัวอย่าง: \"El motivo por el que vine es claro.\", \"Ese es el amigo con el que viajé a Cusco.\""
  },
  "concessive-por-muy": {
-  "t": "por muy ... que",
-  "x": "\"por muy\" + คุณศัพท์หรือกริยาวิเศษณ์ + \"que\" + สับจังก์ทีฟ แปลว่า ไม่ว่าจะ...แค่ไหน: \"Por muy difícil que sea, lo lograremos.\" คุณศัพท์ต้องผันตาม"
+  "t": "por muy ... que + สภาวะสมมุติ",
+  "x": "รูปแบบนี้แปลว่า 'ไม่ว่าจะ...แค่ไหน' คือยอมรับคุณสมบัติหนึ่ง แต่ผลลัพธ์ไม่เปลี่ยน สูตร: por muy + คุณศัพท์หรือกริยาวิเศษณ์ + que + subjuntivo (ปัจจุบันสำหรับตอนนี้หรืออนาคต, imperfecto สำหรับอดีตหรือกรณีที่ไม่น่าเป็นไปได้) คุณศัพท์ต้องตรงกับประธาน ข้อผิดพลาดที่พบบ่อย: \"Por mucho difícil que sea\" ให้พูดว่า \"Por muy difícil que sea\" เคล็ดลับ: 'muy' อยู่หน้าคุณศัพท์ แต่ 'mucho' อยู่หน้ากริยา: \"por mucho que estudies\" ตัวอย่าง: \"Por muy difícil que sea, lo lograremos.\", \"Por muy cansados que estuvieran, siempre nos ayudaban.\""
  },
  "gerund-absolute": {
-  "t": "อนุประโยค gerundio อิสระ",
-  "x": "อนุประโยค gerundio บอกสาเหตุหรือการกระทำที่เกิดก่อน: \"Habiendo terminado el trabajo, nos fuimos.\" มีประธานของตัวเองได้: \"siendo él el jefe\""
+  "t": "อนุประโยคเจรุนด์อิสระ",
+  "x": "อนุประโยคเจรุนด์ต้นประโยคโดยไม่มี 'que' บอกเหตุผล หรือการกระทำที่จบก่อนการกระทำหลัก สูตร: 'habiendo' + participio (การกระทำก่อนหน้า); 'siendo' หรือ 'estando' + ส่วนเติมเต็ม (เหตุผล) ข้อผิดพลาดที่พบบ่อย: \"Haber terminado el trabajo, nos fuimos\" ให้พูดว่า \"Habiendo terminado el trabajo, nos fuimos\" เคล็ดลับ: 'Having finished' = 'habiendo terminado' เจรุนด์ไม่เปลี่ยนตามเพศหรือพจน์ ตัวอย่าง: \"Habiendo terminado el trabajo, nos fuimos a casa.\", \"Siendo él el jefe, nadie se atrevía a contradecirlo.\""
  },
  "aspectual-periphrases": {
   "t": "echar a, ponerse a, llegar a",
-  "x": "\"ponerse a\" และ \"echar a\" + อินฟินิทีฟ บอกการเริ่ม (\"Se puso a llorar\") โดย \"echar a\" มักใช้กับการเคลื่อนไหวหรือร้องไห้ ส่วน \"llegar a\" บอกการไปถึงจุดหนึ่ง"
+  "x": "โครงสร้างกริยาเหล่านี้แสดงการเริ่มหรือการดำเนินของการกระทำ 'Ponerse a' + infinitivo คือเริ่ม มักกะทันหัน 'echar a' + infinitivo คือเริ่มพรวดพราด ส่วนใหญ่กับ 'correr', 'llorar', 'reír' 'llegar a' + infinitivo หรือ 'ser' คือถึงจุดหนึ่งหลังพยายามมาก สูตร: ponerse a / echar a / llegar a + infinitivo ข้อผิดพลาดที่พบบ่อย: \"Se puso en llorar\" ให้พูดว่า \"Se puso a llorar\" เคล็ดลับ: บุพบทคือ 'a' เสมอ ชี้ไปยังการกระทำใหม่ ตัวอย่าง: \"Se puso a llorar y luego echó a correr.\", \"Con mucho esfuerzo, llegó a ser directora del hospital.\""
  },
  "probability-periphrases": {
-  "t": "deber de, haber de, tener que",
-  "x": "ใช้คาดเดาอย่างมั่นใจ: \"Ha de ser difícil.\" \"Tiene que haberlo olvidado.\" \"deber de\" คือการสันนิษฐาน ส่วน \"haber de\" ฟังเป็นทางการ"
+  "t": "ความน่าจะเป็น: deber de, haber de, tener que",
+  "x": "โครงสร้างเหล่านี้แสดงการเดาอย่างมั่นใจ คล้าย 'must' ในภาษาอังกฤษ 'Deber de' + infinitivo คือการสันนิษฐาน 'tener que' + infinitivo คือการอนุมานในชีวิตประจำวัน 'haber de' ฟังดูเป็นทางการ แต่ 'ha de ser' พบบ่อยในเม็กซิโก การเดาอดีตให้เติม 'haber' + participio สูตร: deber de / tener que / haber de + infinitivo (ตอนนี้); + haber + participio (ก่อนหน้า) ข้อผิดพลาดที่พบบ่อย: \"Tiene haberlo olvidado\" ให้พูดว่า \"Tiene que haberlo olvidado\" เคล็ดลับ: infinitivo = ตอนนี้ 'haber' + participio = ก่อนหน้า ตัวอย่าง: \"Ha de ser difícil.\", \"Los vecinos deben de haber salido.\", \"Tiene que haberlo olvidado.\""
  },
  "haber-impersonal-tenses": {
-  "t": "haber ไม่มีประธานในทุกกาล",
-  "x": "\"haber\" ที่แปลว่ามี เป็นเอกพจน์เสมอทุกกาล แม้คำนามเป็นพหูพจน์: \"Hubo muchos problemas.\" \"Habrá que esperar.\""
+  "t": "haber แบบไม่มีประธานในทุกกาล",
+  "x": "เมื่อ 'haber' แปลว่า 'มี' เป็นกริยาไม่มีประธาน ใช้เฉพาะบุรุษที่สามเอกพจน์เสมอ แม้คำนามเป็นพหูพจน์ ในทุกกาล สูตร: 'hay', 'hubo' (pretérito), 'había' (imperfecto), 'habrá' (อนาคต), 'haya' (subjuntivo); 'hay que' หรือ 'habrá que' + infinitivo แปลว่า 'ต้อง' ข้อผิดพลาดที่พบบ่อย: \"Hubieron muchos problemas\" ให้พูดว่า \"Hubo muchos problemas\" เคล็ดลับ: คำนามเป็นกรรม ไม่ใช่ประธาน จึงไม่ทำ 'haber' เป็นพหูพจน์ ตัวอย่าง: \"Hubo muchos problemas.\", \"Habrá que esperar hasta el lunes.\", \"Antes había tres cines en este barrio.\""
  },
  "ser-estar-set-phrases": {
   "t": "ser de, estar para, estar por",
-  "x": "\"ser de\" บอกเจ้าของ ที่มา หรือวัสดุ \"estar para\" คือพร้อมหรือมีอารมณ์จะ \"estar por\" คือกำลังจะหรืออยากจะ: \"Estoy por irme.\""
+  "x": "สำนวนตายตัวบางอย่างกับ 'ser' และ 'estar' มีความหมายเฉพาะ 'Ser de' บอกเจ้าของ ที่มา หรือวัสดุ 'estar para' แปลว่าพร้อมหรืออารมณ์เหมาะกับบางอย่าง 'estar por' แปลว่าโน้มเอียงหรือกำลังจะทำบางอย่าง สูตร: ser de + คำนาม; estar para + คำนาม; estar por + infinitivo ข้อผิดพลาดที่พบบ่อย: \"Estoy a irme\" ให้พูดว่า \"Estoy por irme\" เคล็ดลับ: 'para' ใช้กับอารมณ์หรือความพร้อม (\"estoy para bromas\") ส่วน 'por' ใช้กับความโน้มเอียงไปสู่การกระทำ ตัวอย่าง: \"Ese reloj antiguo es de mi abuela.\", \"Hoy no estoy para bromas.\", \"Estoy por irme.\""
  },
  "clitic-redundancy": {
-  "t": "ซ้ำกรรมด้วยสรรพนาม",
-  "x": "เมื่อยกกรรมขึ้นต้นประโยค ให้ใช้สรรพนามซ้ำอีกครั้ง: \"A Pedro le di el libro.\" \"El informe ya lo envié.\" กรรมตรง: lo, la กรรมรอง: le"
+  "t": "การซ้ำกรรมด้วยสรรพนามเสริม",
+  "x": "เมื่อกรรมมาก่อน เป็นหัวข้อหรือเพื่อเน้น ภาษาสเปนจะซ้ำกรรมนั้นด้วยสรรพนามหน้ากริยา สูตร: กรรม + clítico + กริยา; สรรพนามกรรมตรงคือ 'lo, la, los, las' และกรรมรองคือ 'le, les' ข้อผิดพลาดที่พบบ่อย: \"El informe ya envié\" ให้พูดว่า \"El informe ya lo envié\" เคล็ดลับ: ภาษาอังกฤษไม่ซ้ำ ('the report I already sent') แต่ภาษาสเปนต้องมีสรรพนามเมื่อกรรมที่เจาะจงขึ้นต้นประโยค ตัวอย่าง: \"A Pedro le di el libro.\", \"El informe ya lo envié.\", \"Las llaves las dejé sobre la mesa.\""
  },
  "leismo-recognition": {
-  "t": "leísmo (เพื่อรู้จัก)",
-  "x": "บางพื้นที่ในสเปนใช้ \"le\" แทน \"lo\" เมื่อหมายถึงผู้ชาย: \"Le vi ayer.\" ในทวีปอเมริกาส่วนใหญ่พูดว่า \"Lo vi ayer en la oficina.\""
+  "t": "Leísmo: รู้จักไว้ ไม่ต้องใช้",
+  "x": "'Leísmo' คือการใช้ 'le' แทน 'lo' กับผู้ชายที่เป็นกรรมตรง พบบ่อยและยอมรับได้ในสเปน แต่ละตินอเมริกาส่วนใหญ่ใช้ 'lo' ผู้เรียนควรเข้าใจเมื่ออ่าน และใช้รูปกลาง สูตร: สเปน \"Le vi ayer\"; รูปกลาง \"Lo vi ayer\" ข้อผิดพลาดที่พบบ่อย: \"El libro le compré\" ให้พูดว่า \"El libro lo compré\" เคล็ดลับ: leísmo ใช้กับผู้ชายเท่านั้น ไม่ใช้กับสิ่งของ ตัวอย่าง: \"Lo vi ayer en la oficina.\", \"A Pedro lo llamé esta mañana.\", \"Lo conozco desde niño.\""
  },
  "ethical-dative": {
-  "t": "สรรพนามบอกผู้ได้รับผลกระทบ",
-  "x": "\"me, te, le\" บอกว่าใครได้รับผลกระทบ: \"Se me durmió el niño en el carro.\" กริยาผันตามประธาน ไม่ใช่ตามผู้ได้รับผล"
+  "t": "กรรมรองแสดงผลกระทบ: se me, se le",
+  "x": "สรรพนามอย่าง 'me', 'te' หรือ 'le' ข้างๆ 'se' บอกว่าใครได้รับผลจากสิ่งที่เกิดขึ้น มักโดยบังเอิญ สิ่งที่เกิดขึ้นเป็นประธาน กริยาจึงตรงกับมัน สูตร: se + me/te/le/nos/les + กริยา (ตรงกับสิ่งนั้น) ข้อผิดพลาดที่พบบ่อย: \"Se me olvidó las llaves\" ให้พูดว่า \"Se me olvidaron las llaves\" เคล็ดลับ: ภาษาสเปนพูดว่า 'กุญแจลืมตัวเองใส่ฉัน' ฉันจึงไม่ใช่ประธาน ตัวอย่าง: \"Se me durmió el niño en el carro.\", \"A la señora se le escapó el perro esta mañana.\", \"No te me vayas a enfermar justo antes del viaje.\""
  },
  "speech-verbs-reporting": {
-  "t": "กริยารายงานคำพูดที่หลากหลาย",
-  "x": "\"asegurar\", \"admitir\", \"advertir\" แสดงท่าทีของผู้พูด: \"Aseguró que no había visto nada.\" ถ้าประธานเดียวกัน: \"admitió haberse equivocado.\""
+  "t": "กริยารายงานที่หลากหลายขึ้น",
+  "x": "นอกจาก 'decir' กริยารายงานยังแสดงท่าทีของผู้พูด: 'asegurar' (ยืนยัน), 'admitir' (ยอมรับ), 'negar' (ปฏิเสธ), 'prometer' (สัญญา), 'advertir' (เตือน) สูตร: กริยา + 'que' + อนุประโยค; ถ้าประธานเดียวกัน กริยา + infinitivo; 'advertir de que' สำหรับคำเตือน ข้อผิดพลาดที่พบบ่อย: \"Admitió haber equivocado\" ให้พูดว่า \"Admitió haberse equivocado\" เคล็ดลับ: เมื่อประธานเดียวกัน infinitivo สั้นกว่าและเป็นทางการกว่า 'que' ตัวอย่าง: \"Aseguró que no había visto nada.\", \"Admitió haberse equivocado.\", \"La vecina nos advirtió de que el piso estaba mojado.\""
  },
  "formal-connectors": {
-  "t": "คำเชื่อมแบบทางการ",
-  "x": "ในงานเขียน \"no obstante\" และ \"sin embargo\" บอกความขัดแย้ง ส่วน \"en consecuencia\" บอกผลลัพธ์: \"No obstante, los resultados fueron buenos.\""
+  "t": "คำเชื่อมทางการในงานเขียน",
+  "x": "งานเขียนทางการเชื่อมความคิดด้วยคำเชื่อมตายตัว 'No obstante' และ 'sin embargo' แปลว่า 'อย่างไรก็ตาม' 'en consecuencia' และ 'por consiguiente' แปลว่า 'ดังนั้น' สูตร: คำเชื่อมต้นอนุประโยค ตามด้วยจุลภาค ข้อผิดพลาดที่พบบ่อย: \"sin obstante\" ให้พูดว่า \"no obstante\" เคล็ดลับ: อย่าสลับครึ่งคำ ต้องเป็น 'no obstante' และ 'sin embargo' ไม่ใช่ 'sin obstante' หรือ 'no embargo' ตัวอย่าง: \"No obstante, los resultados fueron buenos y, en consecuencia, seguiremos.\", \"El plan es caro; sin embargo, resulta necesario.\""
  },
  "hedging-stance": {
-  "t": "การพูดสงวนท่าทีและแสดงจุดยืน",
-  "x": "ทำให้ข้อความนุ่มลงด้วย \"cabe señalar que\", \"en mi opinión\" หรือ \"es posible que\" + สับจังก์ทีฟ: \"Cabe señalar que, en mi opinión, el plan es viable.\""
+  "t": "การลดน้ำหนักและท่าที",
+  "x": "เพื่อให้ฟังรอบคอบ ลดความหนักแน่นด้วยสำนวนตายตัว: 'parece que' (indicativo), 'cabe señalar que' ('ควรกล่าวว่า'), 'en mi opinión' และ 'es posible que' + subjuntivo สูตร: คำลดน้ำหนัก + 'que' + อนุประโยค; 'es posible que' + subjuntivo ข้อผิดพลาดที่พบบ่อย: \"Es posible que tiene efectos\" ให้พูดว่า \"Es posible que tenga efectos\" เคล็ดลับ: 'es posible que' แสดงความไม่แน่ใจ จึงต้องใช้ subjuntivo ตัวอย่าง: \"Cabe señalar que, en mi opinión, el plan es viable.\", \"Es posible que la medida tenga efectos no deseados.\""
  },
  "formal-letter-register": {
-  "t": "ภาษาในจดหมายทางการ",
-  "x": "จดหมายทางการใช้ \"usted\", \"le\", \"su\" และสำนวนตายตัว: \"Estimado señor Pérez: Le escribo para solicitar información.\" หลังคำขึ้นต้นใส่ทวิภาค"
+  "t": "ระดับภาษาทางการและไม่ทางการ",
+  "x": "จดหมายทางการใช้รูป 'usted' ('le', 'su') พร้อมคำขึ้นต้นและลงท้ายตายตัว ข้อความไม่ทางการใช้ 'tú', 'te', 'tu' และ 'Hola' สูตร: 'Estimado/a' + ตำแหน่ง + นามสกุล + เครื่องหมายทวิภาค; 'Le escribo para' + infinitivo; 'Le agradecería que' + imperfecto de subjuntivo ข้อผิดพลาดที่พบบ่อย: \"Hola señora Ramírez, te escribo\" ให้พูดว่า \"Estimada señora Ramírez: Le escribo\" เคล็ดลับ: คำทักทายในจดหมายสเปนลงท้ายด้วยทวิภาค ไม่ใช่จุลภาค ตัวอย่าง: \"Estimado señor Pérez: Le escribo para solicitar información.\", \"Le agradecería que me enviara los requisitos.\", \"Quedo atento a su respuesta.\""
  },
  "cleft-sentences": {
-  "t": "ประโยคเน้นความด้วย ser",
-  "x": "เน้นส่วนใดส่วนหนึ่งด้วย \"ser\" + ส่วนนั้น + คำเชื่อมที่ตรงกัน: \"Es en esta ciudad donde nací.\" ใช้ \"donde\" กับสถานที่ \"quien\" กับคน"
+  "t": "ประโยคเน้นด้วย ser",
+  "x": "ประโยคเน้นวางส่วนหนึ่งไว้เป็นจุดสนใจ: 'ser' + ส่วนที่เน้น + คำสัมพันธ์ที่เหมาะกับมัน สูตร: 'es/fue' + จุดเน้น + 'donde' (สถานที่), 'quien' (คน), 'cuando' (เวลา); หรือ 'lo que' + อนุประโยค + 'es' + คำนามหรือ infinitivo ข้อผิดพลาดที่พบบ่อย: \"Lo que más me gusta está viajar\" ให้พูดว่า \"Lo que más me gusta es viajar\" เคล็ดลับ: กาลของ 'ser' มักสอดคล้องกับกริยาหลัก: \"Fue mi tía quien me enseñó\" ตัวอย่าง: \"Lo que más me gusta es viajar.\", \"Es en esta ciudad donde nací.\", \"Fue mi tía quien me enseñó a cocinar.\""
  },
  "punctuation-spanish": {
-  "t": "เครื่องหมายวรรคตอนภาษาสเปน",
-  "x": "ประโยคคำถามและอุทานต้องมีเครื่องหมายเปิดและปิด: \"¿Qué dices?\" \"¡No puede ser!\" เครื่องหมายเปิดวางตรงจุดที่คำถามเริ่ม"
+  "t": "เครื่องหมายวรรคตอนสเปน: ¿ ? ¡ !",
+  "x": "ภาษาสเปนใส่เครื่องหมายคำถามและอัศเจรีย์ทั้งสองปลาย เครื่องหมายเปิดอยู่ตรงที่คำถามหรืออัศเจรีย์เริ่ม แม้อยู่กลางประโยค สูตร: ¿ ... ? และ ¡ ... !; ทวิภาคนำคำพูดหรือบทสนทนา และใช้ « » หรือขีดยาวแสดงคำพูดได้ ข้อผิดพลาดที่พบบ่อย: \"Qué dices?\" ให้พูดว่า \"¿Qué dices?\" เคล็ดลับ: เครื่องหมายกลับหัวเป็นป้ายบอกผู้อ่านให้เปลี่ยนน้ำเสียงตั้งแต่ต้น ตัวอย่าง: \"¿Qué dices?\", \"¡No puede ser!\", \"Si no te molesta, ¿puedes abrir la ventana?\""
  },
  "absolute-superlative": {
-  "t": "-ísimo และคำเน้นอื่น ๆ",
-  "x": "\"-ísimo\" แปลว่า อย่างยิ่ง และผันตามคำนาม: \"Es riquísimo y facilísimo de preparar.\" ห้ามเติม \"muy\" หรือ \"más\" การสะกดอาจเปลี่ยน: \"rico, riquísimo\""
+  "t": "ขั้นสุดสัมบูรณ์: -ísimo",
+  "x": "ท้ายคำ '-ísimo' แปลว่า 'มากๆ' และตรงกับเพศและพจน์ สูตร: ตัดสระท้ายแล้วเติม '-ísimo, -ísima, -ísimos, -ísimas'; การสะกดอาจเปลี่ยน (rico, riquísimo; largo, larguísimo; fácil, facilísimo) ข้อผิดพลาดที่พบบ่อย: \"muy riquísimo\" ให้พูดว่า \"riquísimo\" เคล็ดลับ: '-ísimo' มีความหมาย 'very' อยู่แล้ว อย่าเติม 'muy' หรือ 'más'; ถ้าอยากเปลี่ยนสไตล์ 'sumamente' + คุณศัพท์เป็นทางการ และ 'rete' + คุณศัพท์แบบเม็กซิโกไม่เป็นทางการ ตัวอย่าง: \"Es riquísimo y facilísimo de preparar.\", \"Mis hermanos quedaron cansadísimos.\", \"El examen fue sumamente difícil.\""
  },
  "discourse-adverbs": {
-  "t": "กริยาวิเศษณ์แสดงท่าที",
-  "x": "คำอย่าง \"efectivamente\", \"lamentablemente\", \"técnicamente hablando\" ขยายทั้งประโยค: \"Efectivamente, eso es lo que dije.\""
+  "t": "กริยาวิเศษณ์แสดงท่าที: efectivamente ฯลฯ",
+  "x": "กริยาวิเศษณ์ลงท้าย '-mente' ครอบทั้งประโยคได้: 'efectivamente' ยืนยัน, 'precisamente' ชี้ตรงจุด, 'lamentablemente' เสียใจ, 'técnicamente' จำกัดมุมมอง สูตร: กริยาวิเศษณ์ + จุลภาค + อนุประโยค; กริยาวิเศษณ์ = คุณศัพท์เพศหญิง + '-mente' ข้อผิดพลาดที่พบบ่อย: \"Lamentable, nadie se hizo responsable\" ให้พูดว่า \"Lamentablemente, nadie se hizo responsable\" เคล็ดลับ: กริยาวิเศษณ์วิจารณ์ทั้งประโยค จึงต้องมี '-mente' ไม่ใช่คุณศัพท์เปล่า ตัวอย่าง: \"Efectivamente, eso es lo que dije.\", \"Lamentablemente, el vuelo se canceló.\""
  },
  "comparatives-proportional": {
-  "t": "cuanto más ... más, de lo que",
-  "x": "ยิ่ง...ยิ่ง: \"Cuanto más estudio, más aprendo.\" หน้าอนุประโยค คำว่า กว่า ใช้ \"de lo que\": \"más largo de lo que pensaba.\""
+  "t": "cuanto más ... más; de lo que",
+  "x": "'Cuanto más ... más' แปลว่า 'ยิ่ง...ยิ่ง' ส่วน 'de lo que' แปลว่า 'กว่า' เมื่อตามด้วยอนุประโยคเต็มหลังการเปรียบเทียบ สูตร: cuanto + más/menos + อนุประโยค, + más/menos/mejor/peor + อนุประโยค; más + คุณศัพท์ + 'de lo que' + กริยา ข้อผิดพลาดที่พบบ่อย: \"más largo que esperábamos\" ให้พูดว่า \"más largo de lo que esperábamos\" เคล็ดลับ: สองครึ่งสะท้อนกัน เหมือน 'the more ..., the more ...' ในภาษาอังกฤษ ตัวอย่าง: \"Cuanto más estudio, más aprendo.\", \"Cuanto menos duermo, peor me concentro.\", \"El viaje fue más largo de lo que esperábamos.\""
  },
  "subj-fixed-expressions": {
-  "t": "สำนวนสับจังก์ทีฟตายตัว",
-  "x": "คำอวยพรและสำนวนใช้สับจังก์ทีฟโดยไม่มีกริยาหลัก: \"¡Que descanses!\" \"¡Viva la libertad!\" และ \"que yo sepa\" (เท่าที่ฉันรู้)"
+  "t": "สำนวน subjuntivo ตายตัว",
+  "x": "ความปรารถนาและสูตรตายตัวใช้ subjuntivo โดยไม่มีกริยาหลัก มักเพราะมี 'ฉันหวังว่า' หรือ 'ขอให้' ที่ไม่ได้พูดออกมา สูตร: 'que' + subjuntivo สำหรับอวยพรใครสักคน; 'viva / vivan' แปลว่า 'ทรงพระเจริญ/จงเจริญ'; 'que yo sepa' ('เท่าที่ฉันรู้'); 'sea como fuere' ('ยังไงก็ตาม' ใช้ 'fuere' แบบโบราณ) ข้อผิดพลาดที่พบบ่อย: \"¡Que descansas!\" ให้พูดว่า \"¡Que descanses!\" เคล็ดลับ: ถือแต่ละสำนวนเป็นก้อนสำเร็จรูปและจำทั้งก้อน ตัวอย่าง: \"¡Que descanses!\", \"¡Viva la libertad!\", \"Que yo sepa, nadie ha llamado esta tarde.\""
  },
  "future-subjunctive-recognition": {
-  "t": "สับจังก์ทีฟอนาคต (เพื่อรู้จัก)",
-  "x": "รูปเก่าลงท้าย \"-re\" พบในสุภาษิตและกฎหมาย: \"Adonde fueres, haz lo que vieres.\" ปัจจุบันใช้สับจังก์ทีฟปัจจุบันแทน"
+  "t": "Futuro de subjuntivo: อ่านออก ไม่ต้องใช้",
+  "x": "กาลโบราณนี้ลงท้าย '-re' ยังพบในสุภาษิตและตัวบทกฎหมาย ผู้เรียนควรจำได้ ไม่ต้องใช้ ปัจจุบันใช้ presente de subjuntivo หรือ indicativo แทน สูตร: รากของ pretérito + '-re, -res, -re' (fuere, vieres, incumpliere, hubiere) ข้อผิดพลาดที่พบบ่อย: \"Si tuvieres tiempo, llámame\" ให้พูดว่า \"Si tienes tiempo, llámame\" เคล็ดลับ: เมื่อเห็น '-re' ในกฎหมายหรือสุภาษิต ให้อ่านเป็น presente de subjuntivo ตัวอย่าง: \"Adonde fueres, haz lo que vieres.\", \"Quien incumpliere el contrato pagará una multa.\", \"Quien incumpla el contrato pagará una multa.\""
  },
  "si-concessive": {
   "t": "si bien, aun si, y si",
-  "x": "\"si bien\" ยอมรับข้อเท็จจริง (มาลาบอกเล่า) \"aun si\" ยอมรับข้อสมมติ: \"aun si fuera falso\" ส่วน \"y si\" เสนอความเป็นไปได้ และ \"pero si\" ใช้ค้าน"
+  "x": "'Si bien' + indicativo ยอมรับข้อเท็จจริง ('แม้ว่า') 'Aun si' + imperfecto de subjuntivo ยอมรับสมมติฐาน ('แม้ว่าจะ') 'Y si' เสนอความเป็นไปได้ '¡Pero si ...!' ใช้ประท้วง สูตร: si bien + indicativo; aun si + imperfecto de subjuntivo ข้อผิดพลาดที่พบบ่อย: \"Si bien fuera cierto\" ให้พูดว่า \"Si bien es cierto\" เคล็ดลับ: แม้มี 'si' แต่ 'si bien' ไม่ได้แปลว่า 'ถ้า' มันนำเสนอข้อเท็จจริง ตัวอย่าง: \"Si bien es cierto que mejoró, todavía falta mucho.\", \"Aun si fuera falso, no cambiaría nada.\", \"¡Pero si te lo dije ayer!\""
  },
  "imperfect-courtesy": {
-  "t": "อดีตกาลแบบสุภาพและเล่าเรื่อง",
-  "x": "รูปนี้ทำให้คำขอนุ่มนวล: \"Perdone, quería preguntarle algo.\" และใช้เล่าเหตุการณ์ให้เห็นภาพได้ด้วย"
+  "t": "Imperfecto เพื่อความสุภาพและการเล่าเรื่อง",
+  "x": "imperfecto ทำให้คำขอและคำถามนุ่มนวลขึ้น เหมือน 'I was wondering' ในภาษาอังกฤษ นักเขียนยังใช้เล่าเรื่องให้เห็นภาพ สูตร: 'quería / deseaba / venía a' + infinitivo; เล่าเรื่อง: วันที่ + imperfecto ข้อผิดพลาดที่พบบ่อย: \"Perdone, quise preguntarle algo\" ให้พูดว่า \"Perdone, quería preguntarle algo\" เคล็ดลับ: pretérito 'quise' ฟังเหมือนความพยายามในอดีต จึงใช้ imperfecto เพื่อความสุภาพ ตัวอย่าง: \"Perdone, quería preguntarle algo.\", \"Buenas tardes, ¿qué deseaba la señora?\", \"En 1969, el ser humano pisaba por primera vez la Luna.\""
  },
  "historic-present": {
-  "t": "ปัจจุบันกาลเล่าอดีต",
-  "x": "ใช้ปัจจุบันกาลเล่าอดีตให้เห็นภาพ ทั้งในประวัติศาสตร์และเรื่องเล่า: \"En 1492, Colón llega a América.\""
+  "t": "Presente histórico",
+  "x": "ปัจจุบันกาลใช้เล่าเหตุการณ์อดีตให้เห็นภาพ ในประวัติศาสตร์ พาดหัวข่าว และเรื่องเล่า วันที่ในอดีตแสดงว่าเหตุการณ์เป็นอดีต สูตร: คำบอกเวลาอดีต + ปัจจุบันกาล และคงเรื่องไว้ในกาลเดียว ข้อผิดพลาดที่พบบ่อย: \"En 1492, Colón llegue a América\" ให้พูดว่า \"En 1492, Colón llega a América\" เคล็ดลับ: ภาษาอังกฤษก็ทำแบบนี้: 'So I'm standing there...' ตัวอย่าง: \"En 1492, Colón llega a América.\", \"En 1810 comienzan las primeras luchas por la independencia.\", \"Estoy tranquilo en la fila y, de repente, un señor se me adelanta.\""
  },
  "pret-anterior-recognition": {
-  "t": "Pretérito anterior (เพื่อรู้จัก)",
-  "x": "กาลในวรรณกรรม \"hubo\" + พาร์ติซิเปิล บอกการกระทำที่เกิดก่อนอีกอย่างทันที: \"Apenas hubo terminado, salió corriendo.\" ภาษาพูดใช้อดีตธรรมดา"
+  "t": "Pretérito anterior: อ่านออก ไม่ต้องใช้",
+  "x": "กาลวรรณกรรมนี้ใช้ 'hubo' + participio แสดงการกระทำที่เสร็จก่อนการกระทำอดีตอีกอย่างทันที หลัง 'apenas', 'cuando', 'en cuanto' หรือ 'después que' ในการพูดให้ใช้ pretérito สูตร: hube, hubiste, hubo, hubimos, hubieron + participio ข้อผิดพลาดที่พบบ่อย: \"Apenas hubo terminó\" ให้พูดว่า \"Apenas hubo terminado\" เคล็ดลับ: participio ไม่เปลี่ยนรูป และในการพูดทั่วไป \"Apenas terminó, salió\" ทำหน้าที่เดียวกัน ตัวอย่าง: \"Apenas hubo terminado, salió corriendo.\", \"Cuando hubo llegado, todos se levantaron.\", \"Apenas terminó, salió corriendo.\""
  },
  "conditional-rumour": {
-  "t": "รูปเงื่อนไขสำหรับข่าวลือ",
-  "x": "ข่าวใช้รูปเงื่อนไขกับข้อมูลที่ยังไม่ยืนยัน: \"Según el diario, el presidente habría renunciado.\" มีความหมายว่า \"มีรายงานว่า\""
+  "t": "Condicional ข่าวลือในข่าว",
+  "x": "ข่าวใช้ condicional กับข้อมูลที่ยังไม่ยืนยัน เหมือน 'reportedly' หรือ 'allegedly' ในภาษาอังกฤษ สูตร: condicional simple ('estaría planeando') สำหรับตอนนี้, condicional perfecto 'habría' + participio สำหรับก่อนหน้า มักมี 'según' ข้อผิดพลาดที่พบบ่อย: \"Según fuentes, el ministro haya renunciado\" ให้พูดว่า \"Según fuentes, el ministro habría renunciado\" เคล็ดลับ: ในข่าวให้อ่านว่า 'ตามรายงาน' ไม่ใช่ 'would' ตัวอย่าง: \"Según el diario, el presidente habría renunciado.\", \"La empresa estaría planeando cerrar dos plantas.\", \"Los ladrones habrían entrado por una ventana.\""
  },
  "passive-progressive": {
-  "t": "กรรมวาจกที่กำลังดำเนิน",
-  "x": "\"estar siendo\" + พาร์ติซิเปิล บอกการถูกกระทำที่กำลังเกิด: \"El proyecto está siendo evaluado por expertos.\" พาร์ติซิเปิลผันตาม เป็นภาษาทางการ"
+  "t": "passive ที่กำลังเกิด: estar siendo",
+  "x": "'Estar siendo' + participio แสดงการกระทำแบบ passive ที่กำลังดำเนินอยู่ เหมือน 'is being evaluated' ในภาษาอังกฤษ เป็นทางการ ในการพูดมักใช้ 'se está' + gerundio แทน สูตร: estar (ผันแล้ว) + 'siendo' + participio ซึ่งตรงกับประธาน ข้อผิดพลาดที่พบบ่อย: \"Las denuncias están siendo investigados\" ให้พูดว่า \"Las denuncias están siendo investigadas\" เคล็ดลับ: แปลตรงตัวได้กับ 'is being + participle' ตัวอย่าง: \"El proyecto está siendo evaluado por expertos.\", \"Las denuncias están siendo investigadas por un juez.\", \"Se está construyendo un puente.\""
  },
  "clitics-gerund-infinitive": {
-  "t": "สรรพนามสองตัวกับอินฟินิทีฟและ gerundio",
-  "x": "ลำดับคือกรรมรองก่อนกรรมตรง และ \"le\" เป็น \"se\" หน้า \"lo/la\" เมื่อติดท้ายกริยาต้องใส่เครื่องหมายเน้นเสียง: \"Estaba dándoselo cuando entró él.\""
+  "t": "สรรพนามเสริมซ้อนในโครงสร้างกริยา",
+  "x": "กับ infinitivo, gerundio หรือประโยคคำสั่ง สรรพนามติดท้ายกริยา เมื่อมีสองตัว เรียงกรรมรองก่อนกรรมตรง และ 'le/les' เป็น 'se' ก่อน 'lo/la/los/las' สูตร: กริยา + กรรมรอง + กรรมตรง พร้อมเครื่องหมายเน้นเสียงเพื่อรักษาการเน้น: 'dándoselo', 'devolvérselo', 'dímelo' ข้อผิดพลาดที่พบบ่อย: \"darlelo\" ให้พูดว่า \"dárselo\" เคล็ดลับ: ห้ามใช้ 'le lo' เด็ดขาด 'se' มาแทน 'le' เพื่อเลี่ยงการชนกัน ตัวอย่าง: \"Estaba dándoselo cuando entró él.\", \"El libro es de Ana; tengo que devolvérselo hoy.\", \"Cuéntamelo todo.\""
  },
  "laismo-loismo-recognition": {
-  "t": "laísmo และ loísmo (เพื่อรู้จัก)",
-  "x": "ผู้พูดบางคนในสเปนใช้ \"la\" หรือ \"lo\" แทนกรรมรอง รูปมาตรฐานและที่ใช้ในอเมริกาคือ \"le\": \"La vi ayer y le di el libro.\""
+  "t": "Laísmo และ loísmo: รู้จักเท่านั้น",
+  "x": "'Laísmo' และ 'loísmo' คือการใช้ 'la' หรือ 'lo' กับกรรมรอง ผู้พูดบางคนในบางส่วนของสเปนทำเช่นนี้ แต่ไม่ใช่มาตรฐานและไม่ใช้ในอเมริกา ผู้เรียนควรจำได้และใช้ 'le' สูตร: กรรมตรงใช้ 'lo, la'; กรรมรองใช้ 'le' ทั้งสองเพศ ข้อผิดพลาดที่พบบ่อย: \"La di el libro a María\" ให้พูดว่า \"Le di el libro a María\" เคล็ดลับ: ถามว่า 'ให้ใคร?' ถ้าสรรพนามตอบคำถามนั้น ให้ใช้ 'le' ตัวอย่าง: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
   "t": "voseo (เพื่อรู้จัก)",

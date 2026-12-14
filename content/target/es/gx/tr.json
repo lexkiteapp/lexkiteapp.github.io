@@ -720,124 +720,124 @@
   "x": "Yaygın ekler: eylemler için \"-ción\" ve \"-miento\" (\"construcción\", \"crecimiento\"), nitelikler için \"-eza\" ve \"-dad\" (\"belleza\", \"bondad\")."
  },
  "relative-formal-quienes": {
-  "t": "Resmî ilgi adılları",
-  "x": "Virgülden sonra \"quienes\" kişileri anlatır. Miktar sözcüklerinden sonra \"los cuales / las cuales\" kullanılır: \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\""
+  "t": "Resmî ilgi: quienes, los cuales",
+  "x": "Resmî yazı 'que' tekrarından kaçınır; virgülden sonra kişiler için 'quienes', nicelik sözcüğü veya edattan sonra 'los cuales / las cuales' kullanır. Formül: nicelik sözcüğü + 'de los cuales'; virgül + 'quienes' (çoğul kişiler). Sık yapılan hata: \"muchos de los cual\"; doğrusu \"muchos de los cuales\". İpucu: 'cuales' her zaman yerine geçtiği çoğul adla uyumludur, İngilizcedeki 'of whom/of which' gibi. Örnekler: \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\", \"Mis abuelos, quienes vivieron en Lima, me contaron esa historia.\""
  },
  "relative-preposition-article": {
-  "t": "İlgeç + tanımlık + que",
-  "x": "İlgeç, adla uyuşan tanımlıktan önce gelir: \"El motivo por el que vine es claro.\" İlgeç cümle sonunda bırakılmaz."
+  "t": "Edat + tanım + que",
+  "x": "Özenli İspanyolcada edat ilgi sözcüğünden önce gelir, cümlecik sonunda asla kalmaz. Ardından 'el que, la que, los que, las que' (veya 'el cual') gelir; tanım, atıf yaptığı adla uyumludur. Formül: edat + tanım + 'que'. Sık yapılan hata: \"La empresa que trabajo para\"; doğrusu \"La empresa para la que trabajo\". İpucu: İngilizce 'the company I work for' 'for' ile biter; İspanyolcada edat öne alınır. Örnekler: \"El motivo por el que vine es claro.\", \"Ese es el amigo con el que viajé a Cusco.\""
  },
  "concessive-por-muy": {
-  "t": "por muy ... que",
-  "x": "\"por muy\" + sıfat veya zarf + \"que\" + istek kipi \"ne kadar ... olsa da\" demektir: \"Por muy difícil que sea, lo lograremos.\" Sıfat uyum gösterir."
+  "t": "por muy ... que + subjuntivo",
+  "x": "Bu kalıp 'ne kadar ... olursa olsun' demektir: bir nitelik kabul edilir ama sonuç değişmez. Formül: por muy + sıfat veya zarf + que + subjuntivo (şimdi ya da gelecek için şimdiki, geçmiş ya da olası olmayan durumlar için imperfecto); sıfat özneyle uyumludur. Sık yapılan hata: \"Por mucho difícil que sea\"; doğrusu \"Por muy difícil que sea\". İpucu: 'muy' sıfattan önce, 'mucho' fiilden önce gelir: \"por mucho que estudies\". Örnekler: \"Por muy difícil que sea, lo lograremos.\", \"Por muy cansados que estuvieran, siempre nos ayudaban.\""
  },
  "gerund-absolute": {
-  "t": "Bağımsız ulaç yapısı",
-  "x": "Ulaç yapısı neden ya da önceki bir eylemi bildirir: \"Habiendo terminado el trabajo, nos fuimos.\" Kendi öznesi olabilir: \"siendo él el jefe\"."
+  "t": "Mutlak gerundio cümlecikleri",
+  "x": "Cümle başındaki, 'que' içermeyen gerundio cümleciği neden ya da ana eylemden önce biten bir eylem bildirir. Formül: 'habiendo' + participio (önceki eylem); 'siendo' veya 'estando' + tümleç (neden). Sık yapılan hata: \"Haber terminado el trabajo, nos fuimos\"; doğrusu \"Habiendo terminado el trabajo, nos fuimos\". İpucu: 'Having finished' = 'habiendo terminado'; gerundio cinse ve sayıya göre değişmez. Örnekler: \"Habiendo terminado el trabajo, nos fuimos a casa.\", \"Siendo él el jefe, nadie se atrevía a contradecirlo.\""
  },
  "aspectual-periphrases": {
   "t": "echar a, ponerse a, llegar a",
-  "x": "\"ponerse a\" ve \"echar a\" + mastar başlamayı bildirir (\"Se puso a llorar\"); \"echar a\" daha çok hareket ve ağlamayla kullanılır. \"llegar a\" bir noktaya varmayı anlatır."
+  "x": "Bu fiil zincirleri bir eylemin nasıl başladığını ya da geliştiğini gösterir. 'Ponerse a' + infinitivo başlamak demektir, çoğu zaman ani; 'echar a' + infinitivo kendini bırakmak demektir, çoğunlukla 'correr', 'llorar' veya 'reír' ile; 'llegar a' + infinitivo ya da 'ser' çabadan sonra bir noktaya ulaşmak demektir. Formül: ponerse a / echar a / llegar a + infinitivo. Sık yapılan hata: \"Se puso en llorar\"; doğrusu \"Se puso a llorar\". İpucu: edat her zaman 'a'dır, yeni eyleme işaret eder. Örnekler: \"Se puso a llorar y luego echó a correr.\", \"Con mucho esfuerzo, llegó a ser directora del hospital.\""
  },
  "probability-periphrases": {
-  "t": "deber de, haber de, tener que",
-  "x": "Güçlü bir tahmin bildirir: \"Ha de ser difícil.\" \"Tiene que haberlo olvidado.\" \"deber de\" varsayımdır; \"haber de\" resmî durur."
+  "t": "Olasılık: deber de, haber de, tener que",
+  "x": "Bu zincirler İngilizce 'must' gibi güçlü bir tahmin bildirir. 'Deber de' + infinitivo varsayımdır; 'tener que' + infinitivo günlük çıkarımdır; 'haber de' resmî duyulur, ama Meksika'da 'ha de ser' yaygındır. Geçmiş tahmin için 'haber' + participio eklenir. Formül: deber de / tener que / haber de + infinitivo (şimdi); + haber + participio (önce). Sık yapılan hata: \"Tiene haberlo olvidado\"; doğrusu \"Tiene que haberlo olvidado\". İpucu: infinitivo şimdiyi, 'haber' + participio öncesini gösterir. Örnekler: \"Ha de ser difícil.\", \"Los vecinos deben de haber salido.\", \"Tiene que haberlo olvidado.\""
  },
  "haber-impersonal-tenses": {
-  "t": "Tüm zamanlarda kişisiz haber",
-  "x": "Varlık bildiren \"haber\", ad çoğul olsa da her zamanda tekil kalır: \"Hubo muchos problemas.\" \"Habrá que esperar.\""
+  "t": "Her zamanda kişisiz haber",
+  "x": "'Haber' 'var' anlamına geldiğinde kişisizdir: çoğul adlarla bile, her zamanda yalnızca üçüncü tekil kişi vardır. Formül: 'hay', 'hubo' (pretérito), 'había' (imperfecto), 'habrá' (gelecek), 'haya' (subjuntivo); 'hay que' veya 'habrá que' + infinitivo 'gerekir' demektir. Sık yapılan hata: \"Hubieron muchos problemas\"; doğrusu \"Hubo muchos problemas\". İpucu: adlar özne değil nesnedir, bu yüzden 'haber'i asla çoğul yapmayın. Örnekler: \"Hubo muchos problemas.\", \"Habrá que esperar hasta el lunes.\", \"Antes había tres cines en este barrio.\""
  },
  "ser-estar-set-phrases": {
   "t": "ser de, estar para, estar por",
-  "x": "\"ser de\" sahip, köken veya malzeme bildirir. \"estar para\" hazır ya da havasında olmak, \"estar por\" yapmak üzere veya niyetinde olmaktır: \"Estoy por irme.\""
+  "x": "'Ser' ve 'estar' ile bazı kalıplaşmış ifadelerin kendi anlamı vardır. 'Ser de' sahip, köken veya madde gösterir; 'estar para' bir şeye hazır ya da keyfi yerinde olmak demektir; 'estar por' bir şeye meyilli olmak ya da yapmak üzere olmak demektir. Formül: ser de + ad; estar para + ad; estar por + infinitivo. Sık yapılan hata: \"Estoy a irme\"; doğrusu \"Estoy por irme\". İpucu: 'para' ruh hali ya da hazırlıkla (\"estoy para bromas\"), 'por' bir eyleme meyille gider. Örnekler: \"Ese reloj antiguo es de mi abuela.\", \"Hoy no estoy para bromas.\", \"Estoy por irme.\""
  },
  "clitic-redundancy": {
-  "t": "Nesneyi adılla yineleme",
-  "x": "Nesne öne alınınca adılla yinelenir: \"A Pedro le di el libro.\" \"El informe ya lo envié.\" Dolaysız: lo, la; dolaylı: le."
+  "t": "Nesneyi klitikle tekrarlamak",
+  "x": "Nesne konu olarak ya da vurgu için başa geldiğinde İspanyolca onu fiilden önce bir zamirle tekrarlar. Formül: nesne + klitik + fiil; doğrudan nesne zamirleri 'lo, la, los, las', dolaylı olanlar 'le, les'dir. Sık yapılan hata: \"El informe ya envié\"; doğrusu \"El informe ya lo envié\". İpucu: İngilizce tekrarı atlar ('the report I already sent'), İspanyolca ise belirli bir nesne cümleyi başlattığında zamiri şart koşar. Örnekler: \"A Pedro le di el libro.\", \"El informe ya lo envié.\", \"Las llaves las dejé sobre la mesa.\""
  },
  "leismo-recognition": {
-  "t": "leísmo (tanıma)",
-  "x": "İspanya'nın bazı yerlerinde erkek için \"lo\" yerine \"le\" denir: \"Le vi ayer.\" Amerika'nın çoğunda olağan biçim \"Lo vi ayer en la oficina.\" şeklidir."
+  "t": "Leísmo: tanıyın, kullanmayın",
+  "x": "'Leísmo', doğrudan nesne olan bir erkek için 'lo' yerine 'le' kullanmaktır. İspanya'da yaygındır ve hoş görülür, ama Latin Amerika'nın çoğunda 'lo' denir. Öğrenenler okurken anlamalı, kendileri nötr biçimi kullanmalıdır. Formül: İspanya \"Le vi ayer\"; nötr \"Lo vi ayer\". Sık yapılan hata: \"El libro le compré\"; doğrusu \"El libro lo compré\". İpucu: leísmo yalnızca erkek kişiler için geçerlidir, nesneler için asla. Örnekler: \"Lo vi ayer en la oficina.\", \"A Pedro lo llamé esta mañana.\", \"Lo conozco desde niño.\""
  },
  "ethical-dative": {
-  "t": "İlgi bildiren yönelme adılı",
-  "x": "\"me, te, le\" olaydan kimin etkilendiğini gösterir: \"Se me durmió el niño en el carro.\" Fiil etkilenen kişiyle değil özneyle uyuşur."
+  "t": "İlgi datifi: se me, se le",
+  "x": "'Se' yanındaki 'me', 'te' veya 'le' gibi bir zamir, olan bir şeyden, çoğu kez istemeden, kimin etkilendiğini gösterir. Olan şey öznedir, fiil onunla uyumlanır. Formül: se + me/te/le/nos/les + fiil (şeyle uyumlu). Sık yapılan hata: \"Se me olvidó las llaves\"; doğrusu \"Se me olvidaron las llaves\". İpucu: İspanyolca 'anahtarlar bende kendiliğinden unutuldu' der, yani özne ben değilim. Örnekler: \"Se me durmió el niño en el carro.\", \"A la señora se le escapó el perro esta mañana.\", \"No te me vayas a enfermar justo antes del viaje.\""
  },
  "speech-verbs-reporting": {
   "t": "Zengin aktarma fiilleri",
-  "x": "\"asegurar\", \"admitir\", \"advertir\" konuşanın tutumunu gösterir: \"Aseguró que no había visto nada.\" Özne aynıysa: \"admitió haberse equivocado.\""
+  "x": "'Decir' dışında aktarma fiilleri konuşanın tutumunu gösterir: 'asegurar' (iddia etmek), 'admitir' (kabul etmek), 'negar' (inkâr etmek), 'prometer' (söz vermek), 'advertir' (uyarmak). Formül: fiil + 'que' + cümlecik; özne aynıysa fiil + infinitivo; uyarılar için 'advertir de que'. Sık yapılan hata: \"Admitió haber equivocado\"; doğrusu \"Admitió haberse equivocado\". İpucu: özne aynıyken infinitivo 'que'den daha kısa ve daha resmîdir. Örnekler: \"Aseguró que no había visto nada.\", \"Admitió haberse equivocado.\", \"La vecina nos advirtió de que el piso estaba mojado.\""
  },
  "formal-connectors": {
-  "t": "Resmî bağlayıcılar",
-  "x": "Yazıda karşıtlık için \"no obstante\" ve \"sin embargo\", sonuç için \"en consecuencia\" kullanılır: \"No obstante, los resultados fueron buenos.\""
+  "t": "Yazıda resmî bağlaçlar",
+  "x": "Resmî yazı fikirleri sabit bağlaçlarla birleştirir. 'No obstante' ve 'sin embargo' 'ancak' demektir; 'en consecuencia' ve 'por consiguiente' 'sonuç olarak' demektir. Formül: cümleciğin başında bağlaç, ardından virgül. Sık yapılan hata: \"sin obstante\"; doğrusu \"no obstante\". İpucu: iki yarıyı karıştırmayın: 'no obstante' ve 'sin embargo' doğrudur, 'sin obstante' ya da 'no embargo' asla. Örnekler: \"No obstante, los resultados fueron buenos y, en consecuencia, seguiremos.\", \"El plan es caro; sin embargo, resulta necesario.\""
  },
  "hedging-stance": {
-  "t": "Yumuşatma ve tutum belirtme",
-  "x": "Savlar \"cabe señalar que\", \"en mi opinión\" veya \"es posible que\" + istek kipiyle yumuşatılır: \"Cabe señalar que, en mi opinión, el plan es viable.\""
+  "t": "Yumuşatma ve tutum",
+  "x": "Temkinli görünmek için iddiaları sabit ifadelerle yumuşatın: 'parece que' (indicativo), 'cabe señalar que' ('belirtmek gerekir'), 'en mi opinión' ve 'es posible que' + subjuntivo. Formül: yumuşatıcı + 'que' + cümlecik; 'es posible que' + subjuntivo. Sık yapılan hata: \"Es posible que tiene efectos\"; doğrusu \"Es posible que tenga efectos\". İpucu: 'es posible que' şüphe bildirir, bu yüzden subjuntivo ister. Örnekler: \"Cabe señalar que, en mi opinión, el plan es viable.\", \"Es posible que la medida tenga efectos no deseados.\""
  },
  "formal-letter-register": {
-  "t": "Resmî mektup üslubu",
-  "x": "Resmî mektupta \"usted\", \"le\", \"su\" ve kalıp sözler kullanılır: \"Estimado señor Pérez: Le escribo para solicitar información.\" Selamlamadan sonra iki nokta gelir."
+  "t": "Resmî ve gayriresmî üslup",
+  "x": "Resmî mektuplar 'usted' biçimlerini ('le', 'su') ve sabit açılış-kapanışları kullanır; gayriresmî mesajlar 'tú', 'te', 'tu' ve 'Hola' kullanır. Formül: 'Estimado/a' + unvan + soyadı + iki nokta; 'Le escribo para' + infinitivo; 'Le agradecería que' + imperfecto subjuntivo. Sık yapılan hata: \"Hola señora Ramírez, te escribo\"; doğrusu \"Estimada señora Ramírez: Le escribo\". İpucu: mektup hitabı virgülle değil iki nokta ile biter. Örnekler: \"Estimado señor Pérez: Le escribo para solicitar información.\", \"Le agradecería que me enviara los requisitos.\", \"Quedo atento a su respuesta.\""
  },
  "cleft-sentences": {
   "t": "ser ile vurgulu cümleler",
-  "x": "Bir öğeyi öne çıkarmak için \"ser\" + öğe + uygun ilgi sözcüğü kullanılır: \"Es en esta ciudad donde nací.\" Yer için \"donde\", kişi için \"quien\"."
+  "x": "Vurgulu cümle bir ögeyi odağa alır: 'ser' + odaklanan kısım + ona uyan bir ilgi sözcüğü. Formül: 'es/fue' + odak + 'donde' (yer), 'quien' (kişi), 'cuando' (zaman); ya da 'lo que' + cümlecik + 'es' + ad veya infinitivo. Sık yapılan hata: \"Lo que más me gusta está viajar\"; doğrusu \"Lo que más me gusta es viajar\". İpucu: 'ser'in zamanı çoğunlukla ana fiili yansıtır: \"Fue mi tía quien me enseñó\". Örnekler: \"Lo que más me gusta es viajar.\", \"Es en esta ciudad donde nací.\", \"Fue mi tía quien me enseñó a cocinar.\""
  },
  "punctuation-spanish": {
-  "t": "İspanyolca noktalama",
-  "x": "Soru ve ünlem cümleleri açılış ve kapanış işareti ister: \"¿Qué dices?\" \"¡No puede ser!\" Açılış işareti sorunun başladığı yere konur."
+  "t": "İspanyol noktalaması: ¿ ? ¡ !",
+  "x": "İspanyolca soru ve ünlemi iki uçta da işaretler. Açılış işareti, cümlenin ortasında bile olsa, sorunun ya da ünlemin başladığı yere konur. Formül: ¿ ... ? ve ¡ ... !; iki nokta alıntı ya da diyaloğu başlatır, « » tırnakları veya uzun çizgi konuşmayı belirtebilir. Sık yapılan hata: \"Qué dices?\"; doğrusu \"¿Qué dices?\". İpucu: ters işaret, okuyucuya tonlamayı erkenden değiştirmesini söyleyen bir yol levhasıdır. Örnekler: \"¿Qué dices?\", \"¡No puede ser!\", \"Si no te molesta, ¿puedes abrir la ventana?\""
  },
  "absolute-superlative": {
-  "t": "-ísimo ve diğer pekiştiriciler",
-  "x": "\"-ísimo\" \"son derece\" demektir ve uyum gösterir: \"Es riquísimo y facilísimo de preparar.\" Yanına \"muy\" veya \"más\" gelmez. Yazım değişebilir: \"rico, riquísimo\"."
+  "t": "Mutlak üstünlük: -ísimo",
+  "x": "'-ísimo' eki 'son derece' anlamındadır ve cins ile sayıda uyum sağlar. Formül: son ünlüyü at ve '-ísimo, -ísima, -ísimos, -ísimas' ekle; yazım değişebilir (rico, riquísimo; largo, larguísimo; fácil, facilísimo). Sık yapılan hata: \"muy riquísimo\"; doğrusu \"riquísimo\". İpucu: '-ísimo' zaten 'çok'u içerir, bu yüzden 'muy' ya da 'más' eklemeyin; başka üslup için 'sumamente' + sıfat resmî, Meksika'ya özgü 'rete' + sıfat gayriresmîdir. Örnekler: \"Es riquísimo y facilísimo de preparar.\", \"Mis hermanos quedaron cansadísimos.\", \"El examen fue sumamente difícil.\""
  },
  "discourse-adverbs": {
-  "t": "Tutum zarfları",
-  "x": "\"efectivamente\", \"lamentablemente\", \"técnicamente hablando\" gibi zarflar tüm cümleyi kapsar: \"Efectivamente, eso es lo que dije.\""
+  "t": "Tutum zarfları: efectivamente vb.",
+  "x": "'-mente' ile biten zarflar tüm cümleyi çerçeveleyebilir: 'efectivamente' doğrular, 'precisamente' tam olarak işaret eder, 'lamentablemente' üzüntü bildirir, 'técnicamente' bakış açısını sınırlar. Formül: zarf + virgül + cümlecik; zarf = dişil sıfat + '-mente'. Sık yapılan hata: \"Lamentable, nadie se hizo responsable\"; doğrusu \"Lamentablemente, nadie se hizo responsable\". İpucu: zarf tüm cümleye yorum getirir, bu yüzden çıplak sıfat değil '-mente' gerekir. Örnekler: \"Efectivamente, eso es lo que dije.\", \"Lamentablemente, el vuelo se canceló.\""
  },
  "comparatives-proportional": {
-  "t": "cuanto más ... más, de lo que",
-  "x": "Orantı: \"Cuanto más estudio, más aprendo.\" Yan cümleden önce \"-den daha\" için \"de lo que\" gelir: \"más largo de lo que pensaba.\""
+  "t": "cuanto más ... más; de lo que",
+  "x": "'Cuanto más ... más' 'ne kadar çok ... o kadar çok' demektir. 'De lo que', karşılaştırmadan sonra tam bir cümlecik geldiğinde 'den' anlamına gelir. Formül: cuanto + más/menos + cümlecik, + más/menos/mejor/peor + cümlecik; más + sıfat + 'de lo que' + fiil. Sık yapılan hata: \"más largo que esperábamos\"; doğrusu \"más largo de lo que esperábamos\". İpucu: iki yarı birbirini yansıtır, İngilizce 'the more ..., the more ...' gibi. Örnekler: \"Cuanto más estudio, más aprendo.\", \"Cuanto menos duermo, peor me concentro.\", \"El viaje fue más largo de lo que esperábamos.\""
  },
  "subj-fixed-expressions": {
-  "t": "Kalıplaşmış istek kipi",
-  "x": "Dilekler ve kalıplar ana fiil olmadan istek kipi alır: \"¡Que descanses!\" \"¡Viva la libertad!\" Ayrıca \"que yo sepa\" (bildiğim kadarıyla)."
+  "t": "Sabit subjuntivo kalıpları",
+  "x": "Dilekler ve kalıplaşmış formüller, çoğu kez söylenmemiş bir 'umarım' ya da 'keşke' anlaşıldığı için, ana fiil olmadan subjuntivo alır. Formül: birine dilek için 'que' + subjuntivo; 'çok yaşa' için 'viva / vivan'; 'que yo sepa' ('bildiğim kadarıyla'); 'sea como fuere' ('ne olursa olsun', eski 'fuere' ile). Sık yapılan hata: \"¡Que descansas!\"; doğrusu \"¡Que descanses!\". İpucu: her kalıbı hazır bir blok sayın ve bütün olarak öğrenin. Örnekler: \"¡Que descanses!\", \"¡Viva la libertad!\", \"Que yo sepa, nadie ha llamado esta tarde.\""
  },
  "future-subjunctive-recognition": {
-  "t": "Gelecek istek kipi (tanıma)",
-  "x": "Atasözü ve yasalarda görülen \"-re\" ekli eski biçimdir: \"Adonde fueres, haz lo que vieres.\" Bugün şimdiki istek kipi kullanılır."
+  "t": "Gelecek subjuntivo: okuyun, kullanmayın",
+  "x": "Bu eski zaman '-re' ile biter ve atasözlerinde ile hukuk metinlerinde yaşar. Öğrenenler onu tanımalı, kullanmamalıdır; bugün yerini şimdiki subjuntivo ya da indicativo alır. Formül: pretérito gövdesi + '-re, -res, -re' (fuere, vieres, incumpliere, hubiere). Sık yapılan hata: \"Si tuvieres tiempo, llámame\"; doğrusu \"Si tienes tiempo, llámame\". İpucu: bir yasada ya da atasözünde '-re' görürseniz onu şimdiki subjuntivo gibi okuyun. Örnekler: \"Adonde fueres, haz lo que vieres.\", \"Quien incumpliere el contrato pagará una multa.\", \"Quien incumpla el contrato pagará una multa.\""
  },
  "si-concessive": {
   "t": "si bien, aun si, y si",
-  "x": "\"si bien\" bir gerçeği kabul eder (bildirme), \"aun si\" bir varsayımı: \"aun si fuera falso\". \"y si\" olasılık ortaya atar, \"pero si\" itiraz eder."
+  "x": "'Si bien' + indicativo doğru bir olguyu kabul eder ('her ne kadar'). 'Aun si' + imperfecto subjuntivo bir varsayımı kabul eder ('...se bile'). 'Y si' bir olasılık ortaya atar; '¡Pero si ...!' itiraz eder. Formül: si bien + indicativo; aun si + imperfecto subjuntivo. Sık yapılan hata: \"Si bien fuera cierto\"; doğrusu \"Si bien es cierto\". İpucu: 'si'ye rağmen 'si bien' 'eğer' demek değildir; bir olguyu getirir. Örnekler: \"Si bien es cierto que mejoró, todavía falta mucho.\", \"Aun si fuera falso, no cambiaría nada.\", \"¡Pero si te lo dije ayer!\""
  },
  "imperfect-courtesy": {
-  "t": "Nezaket ve anlatı için imperfecto",
-  "x": "Imperfecto ricayı yumuşatır: \"Perdone, quería preguntarle algo.\" Bir olayı canlı anlatmak için de kullanılır."
+  "t": "Nezaket ve anlatı imperfecto'su",
+  "x": "Imperfecto istekleri ve soruları yumuşatır, İngilizce 'I was wondering' gibi. Yazarlar canlı anlatım için de kullanır. Formül: 'quería / deseaba / venía a' + infinitivo; anlatı için tarih + imperfecto. Sık yapılan hata: \"Perdone, quise preguntarle algo\"; doğrusu \"Perdone, quería preguntarle algo\". İpucu: pretérito 'quise' geçmişte bir girişim gibi duyulur, nezaket için imperfecto kullanın. Örnekler: \"Perdone, quería preguntarle algo.\", \"Buenas tardes, ¿qué deseaba la señora?\", \"En 1969, el ser humano pisaba por primera vez la Luna.\""
  },
  "historic-present": {
   "t": "Tarihî şimdiki zaman",
-  "x": "Tarih ve anlatılarda geçmiş, canlılık için şimdiki zamanla anlatılır: \"En 1492, Colón llega a América.\""
+  "x": "Şimdiki zaman, tarihte, manşetlerde ve anekdotlarda geçmiş olayları canlı anlatmak için kullanılabilir. Geçmiş bir tarih olayların geçmişte olduğunu gösterir. Formül: geçmiş zaman belirteci + şimdiki zaman; hikâyeyi tek zamanda tutun. Sık yapılan hata: \"En 1492, Colón llegue a América\"; doğrusu \"En 1492, Colón llega a América\". İpucu: İngilizce de bunu yapar: 'So I'm standing there...'. Örnekler: \"En 1492, Colón llega a América.\", \"En 1810 comienzan las primeras luchas por la independencia.\", \"Estoy tranquilo en la fila y, de repente, un señor se me adelanta.\""
  },
  "pret-anterior-recognition": {
-  "t": "Pretérito anterior (tanıma)",
-  "x": "\"hubo\" + ortaçla kurulan yazınsal zaman, hemen önceki eylemi anlatır: \"Apenas hubo terminado, salió corriendo.\" Konuşmada belirli geçmiş kullanılır."
+  "t": "Pretérito anterior: okuyun, kullanmayın",
+  "x": "Bu edebî zaman, 'apenas', 'cuando', 'en cuanto' veya 'después que'den sonra, başka bir geçmiş eylemden hemen önce tamamlanan eylem için 'hubo' + participio kullanır. Konuşmada pretérito kullanın. Formül: hube, hubiste, hubo, hubimos, hubieron + participio. Sık yapılan hata: \"Apenas hubo terminó\"; doğrusu \"Apenas hubo terminado\". İpucu: participio hiç değişmez, günlük konuşmada \"Apenas terminó, salió\" aynı işi görür. Örnekler: \"Apenas hubo terminado, salió corriendo.\", \"Cuando hubo llegado, todos se levantaron.\", \"Apenas terminó, salió corriendo.\""
  },
  "conditional-rumour": {
-  "t": "Söylenti bildiren koşul kipi",
-  "x": "Basın doğrulanmamış bilgide koşul kipi kullanır: \"Según el diario, el presidente habría renunciado.\" \"İddiaya göre\" anlamına gelir."
+  "t": "Haberlerde söylenti koşulu",
+  "x": "Haberler doğrulanmamış bilgi için koşul kipini kullanır, İngilizce 'reportedly' ya da 'allegedly' gibi. Formül: şimdi için basit koşul ('estaría planeando'), önce için 'habría' + participio bileşik koşul, çoğu kez 'según' ile. Sık yapılan hata: \"Según fuentes, el ministro haya renunciado\"; doğrusu \"Según fuentes, el ministro habría renunciado\". İpucu: haberlerde onu 'would' değil 'iddiaya göre' diye okuyun. Örnekler: \"Según el diario, el presidente habría renunciado.\", \"La empresa estaría planeando cerrar dos plantas.\", \"Los ladrones habrían entrado por una ventana.\""
  },
  "passive-progressive": {
-  "t": "Sürerlik bildiren edilgen",
-  "x": "\"estar siendo\" + ortaç süren edilgen eylemi bildirir: \"El proyecto está siendo evaluado por expertos.\" Ortaç uyum gösterir. Resmîdir."
+  "t": "Süren edilgen: estar siendo",
+  "x": "'Estar siendo' + participio, İngilizce 'is being evaluated' gibi süren bir edilgen eylemi bildirir. Resmîdir; konuşmada çoğu kez 'se está' + gerundio tercih edilir. Formül: estar (çekimli) + 'siendo' + participio, özneyle uyumlu. Sık yapılan hata: \"Las denuncias están siendo investigados\"; doğrusu \"Las denuncias están siendo investigadas\". İpucu: kelimesi kelimesine 'is being + participio'ya karşılık gelir. Örnekler: \"El proyecto está siendo evaluado por expertos.\", \"Las denuncias están siendo investigadas por un juez.\", \"Se está construyendo un puente.\""
  },
  "clitics-gerund-infinitive": {
-  "t": "Mastar ve ulaçta iki adıl",
-  "x": "Sıra önce dolaylı sonra dolaysızdır; \"le\", \"lo/la\" önünde \"se\" olur. Bitişik yazılınca vurgu işareti gerekir: \"Estaba dándoselo cuando entró él.\""
+  "t": "Zincirlerde üst üste klitikler",
+  "x": "Infinitivo, gerundio ya da emirle zamirler fiilin sonuna eklenir. İki zamirde sıra dolaylı, sonra doğrudandır; 'le/les', 'lo/la/los/las'tan önce 'se' olur. Formül: fiil + dolaylı + doğrudan, vurguyu korumak için yazılı vurgu işaretiyle: 'dándoselo', 'devolvérselo', 'dímelo'. Sık yapılan hata: \"darlelo\"; doğrusu \"dárselo\". İpucu: asla 'le lo' denmez; çarpışmayı önlemek için 'se', 'le'nin yerini tutar. Örnekler: \"Estaba dándoselo cuando entró él.\", \"El libro es de Ana; tengo que devolvérselo hoy.\", \"Cuéntamelo todo.\""
  },
  "laismo-loismo-recognition": {
-  "t": "laísmo ve loísmo (tanıma)",
-  "x": "İspanya'da bazıları dolaylı nesne için \"la\" veya \"lo\" kullanır. Ölçünlü ve Amerika'daki kullanım \"le\" biçimidir: \"La vi ayer y le di el libro.\""
+  "t": "Laísmo ve loísmo: yalnızca tanıyın",
+  "x": "'Laísmo' ve 'loísmo', dolaylı nesne için 'la' ya da 'lo' kullanmaktır; İspanya'nın bazı yerlerinde bazı konuşurlar bunu yapar, ama standart değildir ve Amerika'da kullanılmaz. Öğrenenler onu tanımalı ve 'le' kullanmalıdır. Formül: doğrudan nesneler 'lo, la' alır; dolaylı nesneler her iki cins için 'le' alır. Sık yapılan hata: \"La di el libro a María\"; doğrusu \"Le di el libro a María\". İpucu: 'kime?' diye sorun; zamir buna yanıt veriyorsa 'le'dir. Örnekler: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
   "t": "voseo (tanıma)",
