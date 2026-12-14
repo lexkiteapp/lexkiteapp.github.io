@@ -14,7 +14,7 @@ export const WAI_MODEL = '@cf/meta/llama-3.1-8b-instruct-fast';
 // 14/12: nhánh lùi THẬT khi Gemini cạn hạn mức – Workers AI (binding env.AI, $0, trong trần neuron của free-tier guard). Mỗi model ỨNG VIÊN được golden đo (báo cáo);
 // chỉ model đã đạt golden mới được vào WAI_OK (rồi golden gác như Gemini: trượt → CI đỏ). Thứ tự = chất lượng đo được.
 export const WAI_CANDIDATES = ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/mistralai/mistral-small-3.1-24b-instruct', '@cf/google/gemma-3-12b-it'];
-export const WAI_OK = [];
+export const WAI_OK = ['@cf/mistralai/mistral-small-3.1-24b-instruct']; // golden 14/12 (sau tinh chỉnh hướng dẫn WAI_IELTS/WAI_RP): bắt lỗi 96 %, band lệch 0,50, roleplay 4,6, vô lý 1, hỏi lại 100 % – golden gác hằng ngày
 export const WEAK_OK = false; // golden 03/11: Llama 3.1 8B trượt (bắt lỗi IELTS < 90 %, roleplay hỏi vô lý) → không phục vụ người dùng
 const KEY_TRIES = 3, MODEL_TTL = 6 * 3600e3;
 

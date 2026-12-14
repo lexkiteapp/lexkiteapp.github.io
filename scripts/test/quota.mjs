@@ -115,8 +115,12 @@ const shapeOk = j => JSON.stringify(Object.keys(j).sort()) === JSON.stringify([.
 {
   keepBreaker = true; clearEdge(); const day = Q.dayKey(), ip = freshIp(); sql.exec("DELETE FROM quota_count WHERE k LIKE 'p:%'");
   sql.exec(`INSERT OR REPLACE INTO quota_count (k, day, n) VALUES ('p:gemini', '${day}', ${Math.ceil(Q.PROVIDERS.gemini.day * Q.BREAKER)})`);
-  const w1 = waiCalls, g1 = gemCalls, b = await ai({ dev: dev('brk2'), ip });
-  ok(b.s === 429 && b.j.msg === 'quota.busy' && shapeOk(b.j) && waiCalls === w1 && gemCalls === g1, 'Gemini ≥ 80% trần (Groq đã bỏ 14/12) → 429 quota.busy, không gọi Gemini/Llama 8B');
+  // 14/12: Gemini gần trần → Workers AI (Mistral đạt golden, tier high) phục vụ; Gemini + Workers AI gần trần → 429 quota.busy (không rơi về Llama 8B)
+  const w1 = waiCalls, g1 = gemCalls, r1 = await ai({ dev: dev('brk1'), ip });
+  ok(r1.s === 200 && r1.j.tier === 'high' && /^workers-ai\//.test(r1.j.model) && waiCalls === w1 + 1 && gemCalls === g1, 'Gemini ≥ 80% trần → Workers AI model đạt golden (tier high): ' + r1.j.model);
+  sql.exec(`INSERT OR REPLACE INTO quota_count (k, day, n) VALUES ('p:ai', '${day}', ${Math.ceil(Q.PROVIDERS.ai.day * Q.BREAKER)})`);
+  const w2 = waiCalls, b = await ai({ dev: dev('brk2'), ip });
+  ok(b.s === 429 && b.j.msg === 'quota.busy' && shapeOk(b.j) && waiCalls === w2 && gemCalls === g1, 'Gemini + Workers AI ≥ 80% trần → 429 quota.busy, không gọi ai');
   const mb = sql.prepare("SELECT SUM(n) AS n FROM ai_quota WHERE id = 'm:busy'").get();
   ok(mb && mb.n >= 1, 'lượt báo bận được đếm cho giám sát (m:busy)');
   sql.exec("DELETE FROM quota_count WHERE k LIKE 'p:%'"); keepBreaker = false;

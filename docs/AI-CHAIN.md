@@ -1,6 +1,6 @@
 # AI người dùng – chuỗi model theo chất lượng
 
-> TL;DR: Mọi tính năng AI cho người học (/api/ai: chấm Writing/Speaking, Roleplay, Call, tutor, fixer, TOEIC/TOEFL…) đi qua MỘT chuỗi `functions/api/_aichain.js`: Gemini Flash (tên đọc từ danh sách thật; Groq đã bỏ 14/12/2026 vì tổ chức bị khoá) → không còn model đạt chất lượng thì báo bận (máy khách tự chấm/kịch bản). Llama 8B không phục vụ người học. Cổng: bộ golden `ai-golden.yml`; giám sát tỉ lệ model + cảnh báo > 10 %/giờ.
+> TL;DR: Mọi tính năng AI cho người học (/api/ai: chấm Writing/Speaking, Roleplay, Call, tutor, fixer, TOEIC/TOEFL…) đi qua MỘT chuỗi `functions/api/_aichain.js`: Gemini Flash (tên đọc từ danh sách thật; Groq đã bỏ 14/12/2026 vì tổ chức bị khoá) → Workers AI Mistral Small 3.1 (đạt golden) → không còn model đạt chất lượng thì báo bận (máy khách tự chấm/kịch bản). Llama 8B không phục vụ người học. Cổng: bộ golden `ai-golden.yml`; giám sát tỉ lệ model + cảnh báo > 10 %/giờ.
 > Đọc khi: sửa ai.js/_aichain.js, thêm/bớt model, thấy cảnh báo `ai:weak`, chủ hỏi "AI trên site ổn không".
 
 ## 1. Sự cố gốc (03/11)
@@ -11,6 +11,7 @@ Nguyên nhân gốc (D1 `api_keys`): kho khóa của **site** chỉ có 1 khóa 
 | Thứ tự | Tuyến | Model | Khóa | Ghi chú |
 |---|---|---|---|---|
 | 1 | `gemini` | Flash số lớn nhất từ `GET /v1beta/models` (`pickGemini`, đệm 6 h; vùng chặn → dò tên qua Worker `GEM`) | kho `_keys.js` provider gemini | mỗi lượt ≤ 12 s thoại / 30 s chấm, chừa giờ cho `wai` khi được phép |
+| 2 | `wai` (tier high) | `WAI_OK` (14/12: `@cf/mistralai/mistral-small-3.1-24b-instruct`, golden: bắt lỗi 96 %, band lệch 0,50, roleplay 4,6, hỏi lại 100 %) – binding `env.AI`, $0 trong trần neuron (cầu dao `ai` 80 %) | – | hướng dẫn riêng `WAI_IELTS`/`WAI_RP` nối vào lời nhắn hệ thống (`waiBody`); thêm model: đo trong `WAI_CANDIDATES` rồi mới vào `WAI_OK`; golden `--model <regex>` để lặp nhanh |
 | – | `wai` | Llama 3.1 8B (binding `env.AI`, tài khoản chính) | – | **tắt cho người học** (`WEAK_OK = false`); chỉ người gọi nội bộ Quản trị (`runModel`, `allowWeak`) – trả `tier: 'low'` |
 - Kết quả phải đúng khuôn người gọi (`validOut`: chấm IELTS cần `overall` + `criteria`; thoại cần `reply`), sai khuôn → model kế.
 - Mỗi tuyến thử ≤ 3 khóa; 401/403 → khóa chết, 429 → nghỉ tới giờ reset (`report` của `_keys.js`).

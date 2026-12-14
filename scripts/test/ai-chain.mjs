@@ -64,8 +64,10 @@ ok(!C.validOut([], 'x') && !C.validOut({}, 'x') && C.validOut({ a: 1 }, 'x'), 'v
 ok(C.gemText({ candidates: [{ content: { parts: [{ text: 'nghĩ', thought: true }, { text: '{"a":1}' }] } }] }) === '{"a":1}', 'gemText bỏ phần thought');
 ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.thinkingLevel === 'low' && C.gemBody('gemini-2.5-flash', 's', 'p', 0.7, true).generationConfig.thinkingConfig.thinkingBudget === 0, 'gemBody: cấu hình suy nghĩ theo đời model');
 
+const waiKeep = [...C.WAI_OK];
 // 3) chuỗi: Gemini → báo bận (Groq đã bỏ 14/12/2026)
 {
+  C.WAI_OK.length = 0; // phần này thử chuỗi KHÔNG có nhánh Workers AI (3b bên dưới thử có)
   C.resetModels(); K.resetPool();
   let r = await C.runChain(ENV, 'sys', IELTS_P);
   ok(r.route === 'gemini' && r.tier === 'high' && r.model === 'gemini-3.9-flash-preview' && r.out.overall === 6, 'Gemini sống → Flash số lớn nhất theo danh sách thật (' + r.model + ')');
@@ -88,7 +90,7 @@ ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.think
 // 3b) nhánh lùi Workers AI cho người học (14/12): chỉ model đã vào WAI_OK (đạt golden) → tier high; Gemini hết → vẫn phục vụ, không báo bận
 {
   ok(C.WAI_OK.every(m => C.WAI_CANDIDATES.includes(m)), 'WAI_OK ⊂ WAI_CANDIDATES (model phải được golden đo trước)');
-  const keep = [...C.WAI_OK]; C.WAI_OK.length = 0; C.WAI_OK.push(C.WAI_CANDIDATES[0]);
+  const keep = waiKeep; C.WAI_OK.length = 0; C.WAI_OK.push(C.WAI_CANDIDATES[0]);
   gemMode = 'dead'; K.resetPool(); sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
   const w0 = waiN; let r = await C.runChain(ENV, 'sys', RP_P, { rp: true });
   ok(r.route === 'wai' && r.tier === 'high' && /^workers-ai\//.test(r.model) && waiN === w0 + 1, 'Gemini chết + model CF đạt golden → Workers AI tier high (không báo bận): ' + r.model);
