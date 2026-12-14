@@ -7,6 +7,9 @@ assert.equal(ceilingEdits('-  "cpackTotal": 1,\n+  "cpackTotal": 2,\n+  "_cpackN
 assert.equal(ceilingEdits('-  "cpackTotal": 1,').length, 0);
 assert.equal(ceilingEdits('+  "contentWarn": 14,\n+  "_totalJsNote": "x"').length, 0);
 assert.ok(ALLOWANCE > 0 && noteExtra() >= 0);
+// 15/12: web/cpack/{es,fr} là bản sinh từ content/target/** (gen-sync commit [skip ci]) → cpack-floor PHẢI chạy trên push chạm NGUỒN, không chỉ 'web/cpack/**' (mốc đứng yên, mọi PR sau vượt trần)
+{ const y = (await import('node:fs')).readFileSync('.github/workflows/cpack-floor.yml', 'utf8');
+  assert.ok(/paths:[^\n]*'content\/target\/\*\*'/.test(y) && /paths:[^\n]*'scripts\/target\/\*\*'/.test(y) && !/workflow_run/.test(y), 'cpack-floor.yml: chạy khi push chạm content/target/** (nguồn của web/cpack/es,fr), không dùng workflow_run (zizmor)'); }
 const git = (...a) => execFileSync('git', a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 if (process.env.GITHUB_EVENT_NAME === 'pull_request') {
   let parents = 0; try { parents = git('rev-list', '--parents', '-n', '1', 'HEAD').split(' ').length - 1; } catch { /* không phải git */ }

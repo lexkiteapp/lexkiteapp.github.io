@@ -37,6 +37,90 @@
     ],
     "en": "You are all very nice.",
     "why": "Ihr (you, plural informal) takes seid as its form of sein; sind goes with wir/sie/Sie and bist with du."
+   },
+   {
+    "s": "Lena ___ meine beste Freundin.",
+    "a": "ist",
+    "o": [
+     "ist",
+     "bin",
+     "sind",
+     "bist"
+    ],
+    "en": "Lena is my best friend.",
+    "why": "Third person singular (Lena = sie) takes ist; bin and sind do not match."
+   },
+   {
+    "s": "___ du müde?",
+    "a": "Bist",
+    "o": [
+     "Ist",
+     "Bist",
+     "Bin",
+     "Seid"
+    ],
+    "en": "Are you tired?",
+    "why": "With du the verb sein is Bist; ist is the er/sie/es form."
+   },
+   {
+    "s": "Max und Tom ___ im Park.",
+    "a": "sind",
+    "o": [
+     "ist",
+     "bin",
+     "sind",
+     "seid"
+    ],
+    "en": "Max and Tom are in the park.",
+    "why": "Two subjects (Max und Tom = sie, plural) take sind; ist is singular."
+   },
+   {
+    "s": "Ich ___ heute sehr müde.",
+    "a": "bin",
+    "o": [
+     "sind",
+     "ist",
+     "bist",
+     "bin"
+    ],
+    "en": "I am very tired today.",
+    "why": "With ich the form is bin; bist belongs to du."
+   },
+   {
+    "s": "Du ___ mein bester Freund.",
+    "a": "bist",
+    "o": [
+     "bist",
+     "bin",
+     "ist",
+     "seid"
+    ],
+    "en": "You are my best friend.",
+    "why": "With du we need bist; ist would be used for er/sie/es."
+   },
+   {
+    "s": "___ ihr schon fertig?",
+    "a": "Seid",
+    "o": [
+     "Bist",
+     "Seid",
+     "Ist",
+     "Sind"
+    ],
+    "en": "Are you (all) finished already?",
+    "why": "With ihr the form is Seid; sind is for wir/sie/Sie."
+   },
+   {
+    "s": "Das Wetter ___ heute schön.",
+    "a": "ist",
+    "o": [
+     "sind",
+     "bist",
+     "ist",
+     "bin"
+    ],
+    "en": "The weather is nice today.",
+    "why": "Das Wetter is singular (es), so ist is right; sind is plural."
    }
   ],
   "haben-present-forms": [
@@ -75,6 +159,90 @@
     ],
     "en": "We have a big dog.",
     "why": "Wir takes the plain infinitive-like form haben; habt belongs to ihr, hat to er/sie/es and hast to du."
+   },
+   {
+    "s": "Ich ___ einen kleinen Bruder.",
+    "a": "habe",
+    "o": [
+     "haben",
+     "hast",
+     "hat",
+     "habe"
+    ],
+    "en": "I have a little brother.",
+    "why": "With ich the form is habe; hat is for er/sie/es."
+   },
+   {
+    "s": "Tom ___ ein neues Fahrrad.",
+    "a": "hat",
+    "o": [
+     "hat",
+     "haben",
+     "habe",
+     "habt"
+    ],
+    "en": "Tom has a new bike.",
+    "why": "Tom is third person singular, so hat is correct; habe is only for ich."
+   },
+   {
+    "s": "Ihr ___ heute keine Schule.",
+    "a": "habt",
+    "o": [
+     "haben",
+     "habt",
+     "hat",
+     "hast"
+    ],
+    "en": "You (all) have no school today.",
+    "why": "With ihr the form is habt; haben is for wir/sie/Sie."
+   },
+   {
+    "s": "___ du Hunger?",
+    "a": "Hast",
+    "o": [
+     "Habt",
+     "Hat",
+     "Hast",
+     "Habe"
+    ],
+    "en": "Are you hungry?",
+    "why": "With du the form is Hast; hat is for er/sie/es."
+   },
+   {
+    "s": "Meine Eltern ___ ein Haus in Wien.",
+    "a": "haben",
+    "o": [
+     "hast",
+     "hat",
+     "habt",
+     "haben"
+    ],
+    "en": "My parents have a house in Vienna.",
+    "why": "Plural subject (meine Eltern = sie) takes haben; hat is singular."
+   },
+   {
+    "s": "Lena und ich ___ am Samstag Zeit.",
+    "a": "haben",
+    "o": [
+     "haben",
+     "hat",
+     "habe",
+     "habt"
+    ],
+    "en": "Lena and I have time on Saturday.",
+    "why": "Lena und ich equals wir, which takes haben; habe is only for ich alone."
+   },
+   {
+    "s": "Das Kind ___ Durst.",
+    "a": "hat",
+    "o": [
+     "haben",
+     "hat",
+     "habt",
+     "hast"
+    ],
+    "en": "The child is thirsty.",
+    "why": "Das Kind is singular (es) and takes hat; haben is plural."
    }
   ],
   "regular-verb-endings": [
@@ -113,6 +281,90 @@
     ],
     "en": "I like listening to music in the evening.",
     "why": "The subject is ich, so hören takes the ending -e: ich höre. Hörst needs du, hört needs er/sie/ihr and hören needs wir/sie."
+   },
+   {
+    "s": "Max ___ gern Fußball.",
+    "a": "spielt",
+    "o": [
+     "spiele",
+     "spielen",
+     "spielt",
+     "spielst"
+    ],
+    "en": "Max likes playing football.",
+    "why": "Er/sie/es takes -t, so Max spielt; spielst is the du form."
+   },
+   {
+    "s": "Ich ___ jeden Morgen Tee.",
+    "a": "trinke",
+    "o": [
+     "trinken",
+     "trinkst",
+     "trinkt",
+     "trinke"
+    ],
+    "en": "I drink tea every morning.",
+    "why": "With ich the ending is -e (trinke); trinkt is for er/ihr."
+   },
+   {
+    "s": "Ihr ___ heute Brot und Milch.",
+    "a": "kauft",
+    "o": [
+     "kauft",
+     "kaufen",
+     "kaufe",
+     "kaufst"
+    ],
+    "en": "You (all) buy bread and milk today.",
+    "why": "With ihr the ending is -t (kauft); kaufen is the wir/sie form."
+   },
+   {
+    "s": "Anna und Lena ___ in der Schule.",
+    "a": "lernen",
+    "o": [
+     "lerne",
+     "lernen",
+     "lernt",
+     "lernst"
+    ],
+    "en": "Anna and Lena learn at school.",
+    "why": "Plural subject takes -en (lernen); lernt is for singular er/sie or ihr."
+   },
+   {
+    "s": "Du ___ sehr schön.",
+    "a": "singst",
+    "o": [
+     "singen",
+     "singe",
+     "singst",
+     "singt"
+    ],
+    "en": "You sing very beautifully.",
+    "why": "With du the ending is -st (singst); singt is for er/ihr."
+   },
+   {
+    "s": "Meine Schwester ___ heute Suppe.",
+    "a": "kocht",
+    "o": [
+     "kochen",
+     "koche",
+     "kochst",
+     "kocht"
+    ],
+    "en": "My sister is cooking soup today.",
+    "why": "Singular third person takes -t (kocht); kochst is the du form."
+   },
+   {
+    "s": "Wir ___ am Wochenende Freunde.",
+    "a": "besuchen",
+    "o": [
+     "besuchen",
+     "besuchst",
+     "besucht",
+     "besuche"
+    ],
+    "en": "We visit friends at the weekend.",
+    "why": "With wir the ending is -en (besuchen); besucht is for er/ihr."
    }
   ],
   "verb-stem-t-d-e-insertion": [
@@ -151,6 +403,90 @@
     ],
     "en": "You all work in the office for a long time today.",
     "why": "Ihr takes the ending -t; after the stem arbeit- an extra -e- is inserted, giving ihr arbeitet. Arbeitt is not a German form."
+   },
+   {
+    "s": "Du ___ in einer Bank.",
+    "a": "arbeitest",
+    "o": [
+     "arbeitst",
+     "arbeitest",
+     "arbeiten",
+     "arbeitet"
+    ],
+    "en": "You work in a bank.",
+    "why": "The stem arbeit- ends in -t, so du needs -est (arbeitest); arbeitst is wrong."
+   },
+   {
+    "s": "Anna ___ auf den Bus.",
+    "a": "wartet",
+    "o": [
+     "warten",
+     "wartt",
+     "wartet",
+     "wartest"
+    ],
+    "en": "Anna is waiting for the bus.",
+    "why": "The stem wart- ends in -t, so er/sie needs -et (wartet); wartt is not possible."
+   },
+   {
+    "s": "Du ___ den Film sehr gut.",
+    "a": "findest",
+    "o": [
+     "findet",
+     "findst",
+     "finden",
+     "findest"
+    ],
+    "en": "You find the film very good.",
+    "why": "The stem find- ends in -d, so du needs -est (findest); findst is hard to say and wrong."
+   },
+   {
+    "s": "Das Kind ___ im Bad.",
+    "a": "badet",
+    "o": [
+     "badet",
+     "badest",
+     "badt",
+     "baden"
+    ],
+    "en": "The child is bathing in the bathroom.",
+    "why": "The stem bad- ends in -d, so er/sie/es needs -et (badet); badt is wrong."
+   },
+   {
+    "s": "Ihr ___ den Weg nicht.",
+    "a": "findet",
+    "o": [
+     "finden",
+     "findet",
+     "findt",
+     "findest"
+    ],
+    "en": "You (all) do not find the way.",
+    "why": "The stem find- ends in -d, so ihr takes -et (findet); findest is the du form."
+   },
+   {
+    "s": "Du ___ nie auf meine Fragen.",
+    "a": "antwortest",
+    "o": [
+     "antworten",
+     "antwortet",
+     "antwortest",
+     "antwortst"
+    ],
+    "en": "You never answer my questions.",
+    "why": "The stem antwort- ends in -t, so du takes -est (antwortest); antwortst is wrong."
+   },
+   {
+    "s": "Er ___ jeden Tag mit seiner Tante.",
+    "a": "redet",
+    "o": [
+     "reden",
+     "redt",
+     "redest",
+     "redet"
+    ],
+    "en": "He talks with his aunt every day.",
+    "why": "The stem red- ends in -d, so er takes -et (redet); redt is wrong."
    }
   ],
   "fahren-a-umlaut-verbs": [
@@ -189,6 +525,90 @@
     ],
     "en": "My mother drives very carefully.",
     "why": "Meine Mutter is a singular third-person subject, so the verb needs umlaut plus -t: fährt. Fahren is plural, fahre is ich."
+   },
+   {
+    "s": "Ich ___ morgen mit dem Zug nach Wien.",
+    "a": "fahre",
+    "o": [
+     "fahre",
+     "fährst",
+     "fahrt",
+     "fährt"
+    ],
+    "en": "I am going to Vienna by train tomorrow.",
+    "why": "Ich has no vowel change, so fahre; fährst is only for du."
+   },
+   {
+    "s": "Anna ___ jeden Morgen mit dem Rad zur Schule.",
+    "a": "fährt",
+    "o": [
+     "fahrt",
+     "fährt",
+     "fahre",
+     "fährst"
+    ],
+    "en": "Anna rides her bike to school every morning.",
+    "why": "Er/sie/es changes a to ä, so fährt; fahrt has no umlaut."
+   },
+   {
+    "s": "Du ___ sehr schnell.",
+    "a": "fährst",
+    "o": [
+     "fahren",
+     "fahrst",
+     "fährst",
+     "fährt"
+    ],
+    "en": "You drive very fast.",
+    "why": "Du changes a to ä with -st (fährst); fahrst lacks the umlaut."
+   },
+   {
+    "s": "Wir ___ im Sommer ans Meer.",
+    "a": "fahren",
+    "o": [
+     "fähre",
+     "fährst",
+     "fährt",
+     "fahren"
+    ],
+    "en": "We go to the sea in summer.",
+    "why": "Wir has no vowel change, so fahren; fährt is the er/sie form."
+   },
+   {
+    "s": "Ihr ___ heute mit dem Auto.",
+    "a": "fahrt",
+    "o": [
+     "fahrt",
+     "fährt",
+     "fahren",
+     "fährst"
+    ],
+    "en": "You (all) are going by car today.",
+    "why": "Ihr has no umlaut (fahrt); fährt is er/sie/es."
+   },
+   {
+    "s": "Das Baby ___ noch im Bett.",
+    "a": "schläft",
+    "o": [
+     "schlaft",
+     "schläft",
+     "schlafst",
+     "schlafen"
+    ],
+    "en": "The baby is still sleeping in bed.",
+    "why": "Schlafen also changes a to ä for er/sie/es (schläft); schlaft has no umlaut."
+   },
+   {
+    "s": "___ du auch nach Berlin?",
+    "a": "Fährst",
+    "o": [
+     "Fahrst",
+     "Fährt",
+     "Fährst",
+     "Fahre"
+    ],
+    "en": "Are you going to Berlin too?",
+    "why": "Du changes a to ä (Fährst); Fahrst lacks the umlaut."
    }
   ],
   "essen-nehmen-e-i-verbs": [
@@ -227,6 +647,90 @@
     ],
     "en": "What are you giving him for his birthday?",
     "why": "With du, geben changes its stem vowel e to i: du gibst. Gebst keeps the wrong vowel and gibt is the er/sie/es form."
+   },
+   {
+    "s": "Ich ___ jeden Tag einen Apfel.",
+    "a": "esse",
+    "o": [
+     "isst",
+     "iss",
+     "esst",
+     "esse"
+    ],
+    "en": "I eat an apple every day.",
+    "why": "Ich keeps the stem vowel e (esse); isst is for du/er."
+   },
+   {
+    "s": "Lena ___ gern Pizza.",
+    "a": "isst",
+    "o": [
+     "isst",
+     "esse",
+     "esst",
+     "essen"
+    ],
+    "en": "Lena likes eating pizza.",
+    "why": "Er/sie/es changes e to i (isst); esst is the ihr form."
+   },
+   {
+    "s": "Du ___ gut Englisch.",
+    "a": "sprichst",
+    "o": [
+     "sprecht",
+     "sprichst",
+     "spricht",
+     "sprechst"
+    ],
+    "en": "You speak English well.",
+    "why": "Du changes e to i (sprichst); sprechst keeps the wrong vowel."
+   },
+   {
+    "s": "Tom ___ ein Stück Kuchen.",
+    "a": "nimmt",
+    "o": [
+     "nehme",
+     "nehmt",
+     "nimmt",
+     "nehmen"
+    ],
+    "en": "Tom takes a piece of cake.",
+    "why": "Er/sie/es changes e to i and doubles m (nimmt); nehmt is the ihr form."
+   },
+   {
+    "s": "Ihr ___ heute den Bus.",
+    "a": "nehmt",
+    "o": [
+     "nimmt",
+     "nimmst",
+     "nehmen",
+     "nehmt"
+    ],
+    "en": "You (all) are taking the bus today.",
+    "why": "Ihr keeps the stem vowel (nehmt); nimmt is er/sie/es."
+   },
+   {
+    "s": "Meine Mutter ___ mir bei den Hausaufgaben.",
+    "a": "hilft",
+    "o": [
+     "hilft",
+     "helfe",
+     "helft",
+     "helfen"
+    ],
+    "en": "My mother helps me with the homework.",
+    "why": "Helfen changes e to i for er/sie/es (hilft); helft is the ihr form."
+   },
+   {
+    "s": "Wer ___ hier Spanisch?",
+    "a": "spricht",
+    "o": [
+     "sprecht",
+     "spricht",
+     "sprechen",
+     "sprichst"
+    ],
+    "en": "Who speaks Spanish here?",
+    "why": "Wer takes the er-form with e to i (spricht); sprichst is du."
    }
   ],
   "lesen-sehen-e-ie-verbs": [
@@ -265,6 +769,90 @@
     ],
     "en": "My father reads the newspaper in the morning.",
     "why": "Mein Vater is a singular third-person subject, so lesen takes the vowel change e to ie: er liest. Lest is the ihr form."
+   },
+   {
+    "s": "Ich ___ gern Krimis.",
+    "a": "lese",
+    "o": [
+     "lest",
+     "lesen",
+     "lese",
+     "liest"
+    ],
+    "en": "I like reading crime novels.",
+    "why": "Ich keeps the stem vowel (lese); liest is for du/er."
+   },
+   {
+    "s": "Du ___ viele Bücher.",
+    "a": "liest",
+    "o": [
+     "lesen",
+     "lese",
+     "lest",
+     "liest"
+    ],
+    "en": "You read many books.",
+    "why": "Du changes e to ie (liest); lese is the ich form."
+   },
+   {
+    "s": "Anna ___ einen Film im Kino.",
+    "a": "sieht",
+    "o": [
+     "sieht",
+     "sehe",
+     "siehst",
+     "seht"
+    ],
+    "en": "Anna is watching a film at the cinema.",
+    "why": "Er/sie/es changes e to ie (sieht); seht is the ihr form."
+   },
+   {
+    "s": "Ihr ___ den Turm dort.",
+    "a": "seht",
+    "o": [
+     "siehst",
+     "seht",
+     "sehen",
+     "sieht"
+    ],
+    "en": "You (all) see the tower there.",
+    "why": "Ihr keeps the stem vowel (seht); sieht is er/sie/es."
+   },
+   {
+    "s": "Wir ___ am Abend fern.",
+    "a": "sehen",
+    "o": [
+     "sehe",
+     "sieht",
+     "sehen",
+     "seht"
+    ],
+    "en": "We watch TV in the evening.",
+    "why": "Wir keeps the infinitive form (sehen); sieht is er/sie/es."
+   },
+   {
+    "s": "Mein Bruder ___ jeden Tag Nachrichten im Internet.",
+    "a": "liest",
+    "o": [
+     "lese",
+     "lesen",
+     "lest",
+     "liest"
+    ],
+    "en": "My brother reads the news on the internet every day.",
+    "why": "Er changes e to ie (liest); lesen is the plural form."
+   },
+   {
+    "s": "___ du das Haus dort?",
+    "a": "Siehst",
+    "o": [
+     "Siehst",
+     "Sehst",
+     "Sieht",
+     "Sehe"
+    ],
+    "en": "Do you see the house over there?",
+    "why": "Du changes e to ie (Siehst); Sehst has no ie."
    }
   ],
   "schlafen-laufen-a-umlaut-verbs": [
@@ -303,6 +891,90 @@
     ],
     "en": "The baby is still sound asleep.",
     "why": "Das Baby is a neuter singular subject (es), so schlafen becomes schläft with umlaut; schläfst would need du."
+   },
+   {
+    "s": "Lena ___ jeden Morgen eine Stunde im Park.",
+    "a": "läuft",
+    "o": [
+     "lauft",
+     "läuft",
+     "laufst",
+     "laufte"
+    ],
+    "en": "Lena runs for an hour in the park every morning.",
+    "why": "With er/sie/es, laufen takes an umlaut: läuft, not lauft."
+   },
+   {
+    "s": "Du ___ heute aber sehr lange, oder?",
+    "a": "schläfst",
+    "o": [
+     "schläft",
+     "schlafst",
+     "schläfst",
+     "schlafe"
+    ],
+    "en": "You are sleeping very long today, aren't you?",
+    "why": "After du, schlafen becomes schläfst; schläft is the er/sie form."
+   },
+   {
+    "s": "Max ___ jeden Tag mit dem Bus zur Arbeit.",
+    "a": "fährt",
+    "o": [
+     "fahrt",
+     "fahre",
+     "fährst",
+     "fährt"
+    ],
+    "en": "Max takes the bus to work every day.",
+    "why": "Fahren has an umlaut in the er form: fährt, and fahrt lacks it."
+   },
+   {
+    "s": "Du ___ heute eine rote Jacke.",
+    "a": "trägst",
+    "o": [
+     "trägst",
+     "tragst",
+     "trägt",
+     "trage"
+    ],
+    "en": "You are wearing a red jacket today.",
+    "why": "Tragen needs the umlaut and -st after du: trägst, while trägt is for er/sie."
+   },
+   {
+    "s": "Anna ___ das Auto jeden Samstag.",
+    "a": "wäscht",
+    "o": [
+     "wasche",
+     "wäscht",
+     "wäschst",
+     "wascht"
+    ],
+    "en": "Anna washes the car every Saturday.",
+    "why": "Waschen has an umlaut with Anna (sie): wäscht, whereas wäschst belongs to du."
+   },
+   {
+    "s": "Du ___ morgen mit dem Zug nach Berlin, oder?",
+    "a": "fährst",
+    "o": [
+     "fährt",
+     "fahrst",
+     "fährst",
+     "fahre"
+    ],
+    "en": "You are taking the train to Berlin tomorrow, aren't you?",
+    "why": "Fahren with du is fährst; fährt would be used for er/sie."
+   },
+   {
+    "s": "Der Hund ___ den ganzen Tag auf dem Sofa.",
+    "a": "schläft",
+    "o": [
+     "schlafe",
+     "schlaft",
+     "schläfst",
+     "schläft"
+    ],
+    "en": "The dog sleeps on the sofa all day.",
+    "why": "Der Hund is er, so schlafen becomes schläft; schläfst is only for du."
    }
   ],
   "verb-second-position": [
@@ -341,6 +1013,90 @@
     ],
     "en": "We are flying to Spain in the summer.",
     "why": "Im Sommer is in first position, so the verb fliegen must stand second, before the subject wir. Fliegt and fliege do not agree with wir."
+   },
+   {
+    "s": "Heute Abend ___ zu Hause.",
+    "a": "bleibe ich",
+    "o": [
+     "bleibe ich",
+     "ich bleibe",
+     "bleibst ich",
+     "bleiben ich"
+    ],
+    "en": "This evening I'm staying at home.",
+    "why": "After Heute Abend the verb must be second, so bleibe ich, not ich bleibe."
+   },
+   {
+    "s": "Am Montag ___ Deutsch.",
+    "a": "lernen wir",
+    "o": [
+     "wir lernen",
+     "lernen wir",
+     "lernt wir",
+     "lerne wir"
+    ],
+    "en": "On Monday we learn German.",
+    "why": "The verb comes right after Am Montag: lernen wir, and wir lernen breaks position 2."
+   },
+   {
+    "s": "Nach der Arbeit ___ einkaufen.",
+    "a": "gehe ich",
+    "o": [
+     "ich gehe",
+     "gehst ich",
+     "gehe ich",
+     "geht ich"
+    ],
+    "en": "After work I go shopping.",
+    "why": "Position 2 holds the verb, so gehe ich fits and ich gehe is wrong."
+   },
+   {
+    "s": "Im Herbst ___ viel Obst.",
+    "a": "essen wir",
+    "o": [
+     "esst wir",
+     "wir essen",
+     "isst wir",
+     "essen wir"
+    ],
+    "en": "In autumn we eat a lot of fruit.",
+    "why": "Im Herbst fills position 1, so the verb follows: essen wir, not wir essen."
+   },
+   {
+    "s": "Nach dem Essen ___ einen Tee.",
+    "a": "trinkst du",
+    "o": [
+     "trinkst du",
+     "trinkt du",
+     "du trinkst",
+     "trinke du"
+    ],
+    "en": "After the meal you drink a tea.",
+    "why": "The verb stays in position 2: trinkst du, and du trinkst puts the subject first."
+   },
+   {
+    "s": "Am Sonntag ___ lange.",
+    "a": "schläft er",
+    "o": [
+     "er schläft",
+     "schläft er",
+     "schlafen er",
+     "schläfst er"
+    ],
+    "en": "On Sunday he sleeps in.",
+    "why": "With Am Sonntag first, the verb is second: schläft er, not er schläft."
+   },
+   {
+    "s": "Um acht Uhr ___ die Hausaufgaben.",
+    "a": "machst du",
+    "o": [
+     "du machst",
+     "macht du",
+     "machst du",
+     "mache du"
+    ],
+    "en": "At eight o'clock you do the homework.",
+    "why": "Um acht Uhr is position 1, so machst du follows; du machst is wrong order."
    }
   ],
   "yes-no-question-order": [
@@ -417,6 +1173,30 @@
     ],
     "en": "What are you doing this evening?",
     "why": "The subject du follows the verb in this question, so machen needs the du ending -st: Was machst du?"
+   },
+   {
+    "s": "___ heißt du? – Ich heiße Tom.",
+    "a": "Wie",
+    "o": [
+     "Wo",
+     "Was",
+     "Wann",
+     "Wie"
+    ],
+    "en": "What is your name? – My name is Tom.",
+    "why": "Asking for a name uses Wie heißt du, and Wo would ask for a place."
+   },
+   {
+    "s": "___ machst du am Wochenende? – Ich besuche Oma.",
+    "a": "Was",
+    "o": [
+     "Was",
+     "Wie",
+     "Wo",
+     "Wann"
+    ],
+    "en": "What are you doing at the weekend? – I'm visiting Grandma.",
+    "why": "The answer names an activity, so Was fits; Wann would ask for a time."
    }
   ],
   "woher-wohin-wer-warum": [
@@ -455,6 +1235,90 @@
     ],
     "en": "Why are you so tired?",
     "why": "The speaker wants the reason for being tired, so the question word is Warum. Woher and Wohin ask about places, Wer about a person."
+   },
+   {
+    "s": "___ kommt dein Freund? – Aus Frankreich.",
+    "a": "Woher",
+    "o": [
+     "Wohin",
+     "Woher",
+     "Wo",
+     "Wer"
+    ],
+    "en": "Where does your friend come from? – From France.",
+    "why": "Aus Frankreich gives the origin, so Woher fits and Wohin asks for direction."
+   },
+   {
+    "s": "___ fahrt ihr im Urlaub? – Nach Italien.",
+    "a": "Wohin",
+    "o": [
+     "Woher",
+     "Wo",
+     "Wohin",
+     "Warum"
+    ],
+    "en": "Where are you going on holiday? – To Italy.",
+    "why": "Nach Italien is a destination, so Wohin is right, not Woher."
+   },
+   {
+    "s": "___ ist das? – Das ist mein Onkel.",
+    "a": "Wer",
+    "o": [
+     "Was",
+     "Wohin",
+     "Wo",
+     "Wer"
+    ],
+    "en": "Who is that? – That is my uncle.",
+    "why": "The answer is a person, so Wer is needed and Was asks about things."
+   },
+   {
+    "s": "___ lernst du Deutsch? – Weil ich in Berlin arbeite.",
+    "a": "Warum",
+    "o": [
+     "Warum",
+     "Wohin",
+     "Wann",
+     "Wer"
+    ],
+    "en": "Why are you learning German? – Because I work in Berlin.",
+    "why": "Weil gives a reason, so Warum is correct; Wann asks for time."
+   },
+   {
+    "s": "___ wohnt Ihre Tante? – In Wien.",
+    "a": "Wo",
+    "o": [
+     "Woher",
+     "Wo",
+     "Wer",
+     "Wohin"
+    ],
+    "en": "Where does your aunt live? – In Vienna.",
+    "why": "In Wien is a place without movement, so Wo fits and Wohin does not."
+   },
+   {
+    "s": "___ kommt der Zug? – Aus München.",
+    "a": "Woher",
+    "o": [
+     "Wohin",
+     "Wo",
+     "Woher",
+     "Warum"
+    ],
+    "en": "Where does the train come from? – From Munich.",
+    "why": "Aus München names the origin, so Woher is right; Wo asks for a location."
+   },
+   {
+    "s": "___ ruft an? – Meine Mutter.",
+    "a": "Wer",
+    "o": [
+     "Wohin",
+     "Wo",
+     "Warum",
+     "Wer"
+    ],
+    "en": "Who is calling? – My mother.",
+    "why": "The answer is a person, so Wer fits and Warum would need a reason."
    }
   ],
   "definite-articles-gender": [
@@ -493,6 +1357,78 @@
     ],
     "en": "The table is very big.",
     "why": "Tisch is masculine and is the subject of ist, so the nominative article der is needed; den would be accusative."
+   },
+   {
+    "s": "___ Hund schläft auf dem Sofa.",
+    "a": "Der",
+    "o": [
+     "Der",
+     "Das",
+     "Die",
+     "Den"
+    ],
+    "en": "The dog is sleeping on the sofa.",
+    "why": "Hund is masculine, so Der is correct and Das is for neuter nouns."
+   },
+   {
+    "s": "___ Mädchen heißt Mia.",
+    "a": "Das",
+    "o": [
+     "Der",
+     "Das",
+     "Die",
+     "Dem"
+    ],
+    "en": "The girl is called Mia.",
+    "why": "Mädchen is neuter, so Das is used, not Die."
+   },
+   {
+    "s": "___ Tasche ist rot.",
+    "a": "Die",
+    "o": [
+     "Das",
+     "Der",
+     "Die",
+     "Den"
+    ],
+    "en": "The bag is red.",
+    "why": "Tasche is feminine, so Die fits and Der is masculine."
+   },
+   {
+    "s": "___ Mann kommt aus Polen.",
+    "a": "Der",
+    "o": [
+     "Das",
+     "Den",
+     "Die",
+     "Der"
+    ],
+    "en": "The man comes from Poland.",
+    "why": "Mann is masculine, so Der is used and Die is feminine."
+   },
+   {
+    "s": "___ Schule beginnt um acht.",
+    "a": "Die",
+    "o": [
+     "Die",
+     "Das",
+     "Der",
+     "Dem"
+    ],
+    "en": "The school starts at eight.",
+    "why": "Schule is feminine, so Die is correct, not Das."
+   },
+   {
+    "s": "___ Apfel ist sehr süß.",
+    "a": "Der",
+    "o": [
+     "Die",
+     "Der",
+     "Das",
+     "Den"
+    ],
+    "en": "The apple is very sweet.",
+    "why": "Apfel is masculine, so Der fits; Das would need a neuter noun."
    }
   ],
   "indefinite-articles-nominative": [
@@ -531,6 +1467,78 @@
     ],
     "en": "That is a good friend of mine.",
     "why": "After Das ist the noun is nominative, and Freund is masculine, so the article is ein (the adjective then takes -er: guter)."
+   },
+   {
+    "s": "Da ist ___ Katze im Garten.",
+    "a": "eine",
+    "o": [
+     "ein",
+     "einen",
+     "eine",
+     "einer"
+    ],
+    "en": "There is a cat in the garden.",
+    "why": "Katze is feminine, so eine is needed and ein is for masculine/neuter."
+   },
+   {
+    "s": "Das ist ___ neues Handy.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einen",
+     "einem",
+     "ein"
+    ],
+    "en": "That is a new mobile phone.",
+    "why": "Handy is neuter, so ein is right; eine would be feminine."
+   },
+   {
+    "s": "Dort steht ___ Frau mit einem Hund.",
+    "a": "eine",
+    "o": [
+     "eine",
+     "ein",
+     "einen",
+     "einer"
+    ],
+    "en": "A woman with a dog is standing there.",
+    "why": "Frau is feminine, so eine fits, not ein."
+   },
+   {
+    "s": "Das ist ___ Auto aus Deutschland.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "ein",
+     "einer",
+     "einen"
+    ],
+    "en": "That is a car from Germany.",
+    "why": "Auto is neuter, so ein is correct, not eine."
+   },
+   {
+    "s": "Das ist ___ Tasche von meiner Schwester.",
+    "a": "eine",
+    "o": [
+     "ein",
+     "einen",
+     "eine",
+     "einer"
+    ],
+    "en": "That is a bag belonging to my sister.",
+    "why": "Tasche is feminine, so eine is right and ein would be wrong."
+   },
+   {
+    "s": "Dort spielt ___ Mädchen im Park.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einen",
+     "einer",
+     "ein"
+    ],
+    "en": "A girl is playing in the park there.",
+    "why": "Mädchen is grammatically neuter, so ein fits; eine would be wrong."
    }
   ],
   "accusative-masculine-article": [
@@ -569,6 +1577,90 @@
     ],
     "en": "I can see the teacher in front of the door.",
     "why": "Lehrer is masculine and the direct object of sehen, so it takes the accusative article den. Dem is dative and des genitive."
+   },
+   {
+    "s": "Wir brauchen noch ___ Tisch für die Küche.",
+    "a": "einen",
+    "o": [
+     "einen",
+     "eine",
+     "ein",
+     "einem"
+    ],
+    "en": "We still need a table for the kitchen.",
+    "why": "Tisch is masculine and is the direct object, so the accusative einen is needed; ein is the nominative form."
+   },
+   {
+    "s": "Anna liest ___ Brief von ihrer Oma.",
+    "a": "den",
+    "o": [
+     "der",
+     "den",
+     "dem",
+     "die"
+    ],
+    "en": "Anna is reading the letter from her grandma.",
+    "why": "Brief is masculine and the direct object, so the definite article becomes den; der is the nominative form."
+   },
+   {
+    "s": "Tom isst jeden Morgen ___ Apfel.",
+    "a": "einen",
+    "o": [
+     "einem",
+     "ein",
+     "einen",
+     "eine"
+    ],
+    "en": "Tom eats an apple every morning.",
+    "why": "Apfel is masculine and the direct object, so the accusative einen is needed; ein would be nominative."
+   },
+   {
+    "s": "Kennst du ___ Mann dort? Er ist mein Onkel.",
+    "a": "den",
+    "o": [
+     "die",
+     "der",
+     "dem",
+     "den"
+    ],
+    "en": "Do you know the man over there? He is my uncle.",
+    "why": "Mann is masculine and the object of kennen, so den is correct; der would be the nominative form."
+   },
+   {
+    "s": "Lena sucht ___ Schlüssel. Er liegt wohl noch im Auto.",
+    "a": "den",
+    "o": [
+     "den",
+     "dem",
+     "die",
+     "der"
+    ],
+    "en": "Lena is looking for the key. It is probably still in the car.",
+    "why": "Schlüssel is masculine and the direct object of sucht, so the accusative den is needed; der is nominative."
+   },
+   {
+    "s": "Ich schreibe ___ Text für die Schule.",
+    "a": "einen",
+    "o": [
+     "eine",
+     "einen",
+     "ein",
+     "einem"
+    ],
+    "en": "I am writing a text for school.",
+    "why": "Text is masculine and the direct object, so einen is the accusative form; ein is wrong because it is nominative."
+   },
+   {
+    "s": "Hol bitte ___ Stuhl aus dem Keller!",
+    "a": "den",
+    "o": [
+     "der",
+     "dem",
+     "den",
+     "die"
+    ],
+    "en": "Please get the chair from the basement!",
+    "why": "Stuhl is masculine and the direct object of hol, so den is correct; der is the nominative form."
    }
   ],
   "kein-negative-article": [
@@ -607,6 +1699,90 @@
     ],
     "en": "She has no brothers or sisters.",
     "why": "Geschwister is a plural noun and the object of haben, so the negative article takes the plural ending: keine."
+   },
+   {
+    "s": "Wir haben heute ___ Hausaufgaben.",
+    "a": "keine",
+    "o": [
+     "kein",
+     "keinen",
+     "nicht",
+     "keine"
+    ],
+    "en": "We have no homework today.",
+    "why": "Hausaufgaben is plural, so the negative article is keine; kein is only for singular masculine and neuter nouns."
+   },
+   {
+    "s": "Er hat ___ Auto, aber ein Fahrrad.",
+    "a": "kein",
+    "o": [
+     "kein",
+     "nicht",
+     "keine",
+     "keinen"
+    ],
+    "en": "He has no car, but he has a bike.",
+    "why": "Auto is neuter and has no article, so it is negated with kein; keine is for feminine and plural nouns."
+   },
+   {
+    "s": "Im Kühlschrank ist ___ Milch mehr.",
+    "a": "keine",
+    "o": [
+     "kein",
+     "keine",
+     "keinen",
+     "nicht"
+    ],
+    "en": "There is no milk left in the fridge.",
+    "why": "Milch is feminine, so the negative article is keine; kein does not match a feminine noun."
+   },
+   {
+    "s": "Das ist ___ Katze, das ist ein Hund.",
+    "a": "keine",
+    "o": [
+     "nicht",
+     "kein",
+     "keine",
+     "keinen"
+    ],
+    "en": "That is not a cat, that is a dog.",
+    "why": "Katze is feminine and is negated with keine; nicht cannot stand directly before a noun with an indefinite article."
+   },
+   {
+    "s": "Das ist ___ Supermarkt, das ist eine Bank.",
+    "a": "kein",
+    "o": [
+     "nicht",
+     "keine",
+     "keinen",
+     "kein"
+    ],
+    "en": "That is not a supermarket, that is a bank.",
+    "why": "Supermarkt is masculine and nominative here, so the negation is kein; keine is for feminine and plural nouns."
+   },
+   {
+    "s": "Wir haben ___ Fragen mehr.",
+    "a": "keine",
+    "o": [
+     "keine",
+     "kein",
+     "nicht",
+     "keinen"
+    ],
+    "en": "We have no more questions.",
+    "why": "Fragen is plural, so keine is needed; kein cannot be used with a plural noun."
+   },
+   {
+    "s": "Mein Opa hat ___ Handy.",
+    "a": "kein",
+    "o": [
+     "keine",
+     "kein",
+     "keinen",
+     "nicht"
+    ],
+    "en": "My grandpa has no mobile phone.",
+    "why": "Handy is neuter, so it is negated with kein; nicht cannot replace kein before a noun without a definite article."
    }
   ],
   "nicht-negation-position": [
@@ -645,6 +1821,90 @@
     ],
     "en": "My father is not working today.",
     "why": "There is no noun to negate; the verb arbeitet itself is negated, so nicht stands at the end of the clause."
+   },
+   {
+    "s": "Das Essen schmeckt mir heute ___.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "nichts",
+     "nicht",
+     "nein"
+    ],
+    "en": "The food does not taste good to me today.",
+    "why": "The verb is negated by putting nicht at the end of the clause; kein is only used before nouns."
+   },
+   {
+    "s": "Lena ist ___ müde, sie hat gut geschlafen.",
+    "a": "nicht",
+    "o": [
+     "nichts",
+     "kein",
+     "keine",
+     "nicht"
+    ],
+    "en": "Lena is not tired, she slept well.",
+    "why": "nicht goes directly before the adjective müde to negate it; kein cannot be used with an adjective."
+   },
+   {
+    "s": "Wir gehen heute ___ ins Kino.",
+    "a": "nicht",
+    "o": [
+     "nicht",
+     "nein",
+     "kein",
+     "keine"
+    ],
+    "en": "We are not going to the cinema today.",
+    "why": "nicht stands before the prepositional phrase ins Kino to negate the verb; kein is only for nouns."
+   },
+   {
+    "s": "Ich verstehe die Frage ___.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "nicht",
+     "nein",
+     "nichts"
+    ],
+    "en": "I do not understand the question.",
+    "why": "A verb with a definite object is negated with nicht at the end; kein is wrong because Frage has a definite article."
+   },
+   {
+    "s": "Der Kuchen ist ___ teuer.",
+    "a": "nicht",
+    "o": [
+     "keine",
+     "kein",
+     "nicht",
+     "nein"
+    ],
+    "en": "The cake is not expensive.",
+    "why": "nicht stands before the adjective teuer; kein cannot negate an adjective."
+   },
+   {
+    "s": "Tom wohnt ___ in Berlin, sondern in Köln.",
+    "a": "nicht",
+    "o": [
+     "nein",
+     "kein",
+     "nichts",
+     "nicht"
+    ],
+    "en": "Tom does not live in Berlin, but in Cologne.",
+    "why": "nicht comes before the prepositional phrase in Berlin that is being contrasted with sondern; kein is wrong here."
+   },
+   {
+    "s": "Meine Schwester kocht ___ gern.",
+    "a": "nicht",
+    "o": [
+     "nicht",
+     "nein",
+     "kein",
+     "nichts"
+    ],
+    "en": "My sister does not like cooking.",
+    "why": "nicht stands before gern to negate it; kein is not used because there is no noun to negate."
    }
   ],
   "plural-noun-forms": [
@@ -683,6 +1943,90 @@
     ],
     "en": "There are many trees in the park.",
     "why": "Viele needs a plural; Baum forms its plural with umlaut and -e: Bäume. Baume lacks the umlaut and Baums is genitive."
+   },
+   {
+    "s": "Im Zoo sehen wir zwei ___.",
+    "a": "Elefanten",
+    "o": [
+     "Elefante",
+     "Elefanten",
+     "Elefantes",
+     "Elefanter"
+    ],
+    "en": "At the zoo we see two elephants.",
+    "why": "Elefant forms its plural with -en, so Elefanten is correct; Elefante and Elefanter are not real plural forms."
+   },
+   {
+    "s": "In meiner Klasse sind zwanzig ___.",
+    "a": "Kinder",
+    "o": [
+     "Kinds",
+     "Kinden",
+     "Kinder",
+     "Kindere"
+    ],
+    "en": "There are twenty children in my class.",
+    "why": "Kind takes -er in the plural, giving Kinder; Kinds is not a German plural."
+   },
+   {
+    "s": "Auf dem Tisch liegen drei ___.",
+    "a": "Äpfel",
+    "o": [
+     "Apfeln",
+     "Apfels",
+     "Apfel",
+     "Äpfel"
+    ],
+    "en": "Three apples are lying on the table.",
+    "why": "Apfel forms its plural with an umlaut, so Äpfel is correct; Apfel stays singular and does not fit with drei."
+   },
+   {
+    "s": "Meine ___ kommen heute zu Besuch.",
+    "a": "Freundinnen",
+    "o": [
+     "Freundinnen",
+     "Freundine",
+     "Freundin",
+     "Freundins"
+    ],
+    "en": "My girlfriends are coming to visit today.",
+    "why": "Feminine nouns ending in -in double the n and add -en, so Freundinnen is right; Freundin is singular."
+   },
+   {
+    "s": "Im Garten blühen viele ___.",
+    "a": "Blumen",
+    "o": [
+     "Blume",
+     "Blumen",
+     "Blumes",
+     "Blumer"
+    ],
+    "en": "Many flowers are blooming in the garden.",
+    "why": "Blume is feminine and takes -n in the plural, so Blumen is correct; Blume is singular and does not fit with viele."
+   },
+   {
+    "s": "Die ___ in der Stadt sind sehr alt.",
+    "a": "Häuser",
+    "o": [
+     "Hause",
+     "Hausen",
+     "Häuser",
+     "Hauser"
+    ],
+    "en": "The houses in the city are very old.",
+    "why": "Haus takes an umlaut and -er in the plural, giving Häuser; Hauser lacks the umlaut."
+   },
+   {
+    "s": "Ich brauche zwei ___ für die Reise.",
+    "a": "Koffer",
+    "o": [
+     "Koffern",
+     "Koffers",
+     "Köffer",
+     "Koffer"
+    ],
+    "en": "I need two suitcases for the trip.",
+    "why": "Koffer has an unchanged plural form, so Koffer is correct; Köffer wrongly adds an umlaut."
    }
   ],
   "possessive-mein-dein": [
@@ -721,6 +2065,90 @@
     ],
     "en": "Those are my parents.",
     "why": "Eltern is plural and stands after Das sind in the nominative, so the possessive ends in -e: meine Eltern."
+   },
+   {
+    "s": "Tom, wie alt ist ___ Bruder?",
+    "a": "dein",
+    "o": [
+     "dein",
+     "mein",
+     "deine",
+     "meine"
+    ],
+    "en": "Tom, how old is your brother?",
+    "why": "The speaker asks Tom, so dein is needed, and Bruder is masculine so there is no -e ending; deine would be for feminine or plural."
+   },
+   {
+    "s": "Ich bin Max, und das ist ___ Hund.",
+    "a": "mein",
+    "o": [
+     "meine",
+     "mein",
+     "dein",
+     "deine"
+    ],
+    "en": "I am Max, and this is my dog.",
+    "why": "The speaker talks about himself, so mein is correct, and Hund is masculine so there is no ending; dein would mean the listener's dog."
+   },
+   {
+    "s": "Wo wohnen ___ Großeltern, Anna?",
+    "a": "deine",
+    "o": [
+     "dein",
+     "meine",
+     "deine",
+     "mein"
+    ],
+    "en": "Where do your grandparents live, Anna?",
+    "why": "Anna is addressed, so the word is dein-, and the plural noun Großeltern needs the ending -e, giving deine."
+   },
+   {
+    "s": "Ich habe eine neue Wohnung. ___ Wohnung ist sehr hell.",
+    "a": "Meine",
+    "o": [
+     "Mein",
+     "Deine",
+     "Dein",
+     "Meine"
+    ],
+    "en": "I have a new flat. My flat is very bright.",
+    "why": "The speaker is talking about herself, so Meine is right, and Wohnung is feminine so it needs the -e ending; Mein has no ending."
+   },
+   {
+    "s": "Du hast ein neues Fahrrad! ___ Fahrrad ist toll.",
+    "a": "Dein",
+    "o": [
+     "Dein",
+     "Deine",
+     "Mein",
+     "Meine"
+    ],
+    "en": "You have a new bike! Your bike is great.",
+    "why": "The speaker addresses du, so Dein is correct, and Fahrrad is neuter so there is no -e; Deine would be for feminine or plural."
+   },
+   {
+    "s": "Ich habe zwei Brüder. ___ Brüder heißen Jan und Ben.",
+    "a": "Meine",
+    "o": [
+     "Mein",
+     "Meine",
+     "Deine",
+     "Dein"
+    ],
+    "en": "I have two brothers. My brothers are called Jan and Ben.",
+    "why": "The speaker talks about himself, so Meine is correct, and the plural Brüder needs the ending -e; Mein lacks it."
+   },
+   {
+    "s": "Paul, ist das ___ Auto da draußen?",
+    "a": "dein",
+    "o": [
+     "deine",
+     "meine",
+     "dein",
+     "mein"
+    ],
+    "en": "Paul, is that your car outside?",
+    "why": "Paul is addressed, so dein is needed, and Auto is neuter so there is no ending; deine would be for feminine or plural."
    }
   ],
   "possessive-unser-ihr-sein": [
@@ -759,6 +2187,90 @@
     ],
     "en": "Anna and Lukas, is that your car?",
     "why": "Anna and Lukas are addressed informally as ihr, so the possessive is euer; Auto is neuter nominative, so it takes no ending."
+   },
+   {
+    "s": "Anna ist müde, ___ Kind schläft nicht.",
+    "a": "ihr",
+    "o": [
+     "ihre",
+     "seine",
+     "sein",
+     "ihr"
+    ],
+    "en": "Anna is tired, her child is not sleeping.",
+    "why": "Anna is female, so the possessive is ihr, and Kind is neuter so there is no ending; sein would refer to a male owner."
+   },
+   {
+    "s": "Wir wohnen gern hier. ___ Wohnung ist klein, aber schön.",
+    "a": "Unsere",
+    "o": [
+     "Unsere",
+     "Unser",
+     "Eure",
+     "Seine"
+    ],
+    "en": "We like living here. Our flat is small but nice.",
+    "why": "The owners are wir, so the word is Unsere, and Wohnung is feminine so it takes the -e ending; Unser has no ending."
+   },
+   {
+    "s": "Das ist Paul, und das ist ___ Schwester.",
+    "a": "seine",
+    "o": [
+     "ihre",
+     "seine",
+     "sein",
+     "unsere"
+    ],
+    "en": "This is Paul, and this is his sister.",
+    "why": "Paul is male, so the possessive is sein-, and Schwester is feminine so it takes -e, giving seine; ihre would mean her."
+   },
+   {
+    "s": "Kinder, wo ist ___ Lehrerin?",
+    "a": "eure",
+    "o": [
+     "euer",
+     "ihre",
+     "eure",
+     "unsere"
+    ],
+    "en": "Kids, where is your teacher?",
+    "why": "The speaker addresses several people (ihr), so the word is euer-, and Lehrerin is feminine so it becomes eure."
+   },
+   {
+    "s": "Lena und Tim wohnen in Wien. ___ Kinder gehen dort zur Schule.",
+    "a": "Ihre",
+    "o": [
+     "Seine",
+     "Ihr",
+     "Unser",
+     "Ihre"
+    ],
+    "en": "Lena and Tim live in Vienna. Their children go to school there.",
+    "why": "The owners are Lena and Tim (they), so the word is Ihre, and the plural Kinder takes the -e ending; Ihr has no ending."
+   },
+   {
+    "s": "Hier wohnen wir. ___ Haus ist alt.",
+    "a": "Unser",
+    "o": [
+     "Unser",
+     "Unsere",
+     "Euer",
+     "Sein"
+    ],
+    "en": "We live here. Our house is old.",
+    "why": "The owners are wir, so the word is Unser, and Haus is neuter so there is no ending; Unsere would be for feminine or plural."
+   },
+   {
+    "s": "Ihr zwei, ___ Training beginnt um acht Uhr.",
+    "a": "Euer",
+    "o": [
+     "Eure",
+     "Euer",
+     "Unser",
+     "Sein"
+    ],
+    "en": "You two, your training starts at eight o'clock.",
+    "why": "The speaker addresses ihr, so the word is Euer, and Training is neuter so there is no ending; Unser would mean our."
    }
   ],
   "personal-pronouns-nominative": [
@@ -797,6 +2309,90 @@
     ],
     "en": "You are rather late today, Paul.",
     "why": "Paul is addressed directly, and bist only goes with du; ihr would need seid, er ist, wir sind."
+   },
+   {
+    "s": "Das ist Frau Meier. ___ ist unsere Nachbarin.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Es",
+     "Sie",
+     "Wir"
+    ],
+    "en": "This is Mrs Meier. She is our neighbour.",
+    "why": "Frau Meier is a woman, so she is replaced by Sie; Er would refer to a man."
+   },
+   {
+    "s": "Das Kind ist krank. ___ liegt im Bett.",
+    "a": "Es",
+    "o": [
+     "Er",
+     "Sie",
+     "Ihr",
+     "Es"
+    ],
+    "en": "The child is sick. It is lying in bed.",
+    "why": "Kind is a neuter noun, so it is replaced by Es; Er and Sie do not match a neuter noun."
+   },
+   {
+    "s": "Lukas und ich gehen ins Kino. ___ sehen einen Film.",
+    "a": "Wir",
+    "o": [
+     "Wir",
+     "Er",
+     "Du",
+     "Ihr"
+    ],
+    "en": "Lukas and I are going to the cinema. We are watching a film.",
+    "why": "The group includes the speaker, so the pronoun is Wir; Ihr would address other people."
+   },
+   {
+    "s": "Anna, Tim, wo seid ___ gerade?",
+    "a": "ihr",
+    "o": [
+     "wir",
+     "ihr",
+     "sie",
+     "du"
+    ],
+    "en": "Anna, Tim, where are you right now?",
+    "why": "Two people are addressed and the verb is seid, so ihr is correct; du would need bist."
+   },
+   {
+    "s": "Der Bus ist spät. ___ kommt erst um acht.",
+    "a": "Er",
+    "o": [
+     "Sie",
+     "Es",
+     "Er",
+     "Du"
+    ],
+    "en": "The bus is late. It only arrives at eight.",
+    "why": "Bus is a masculine noun, so it is replaced by Er; Sie and Es would not match its gender."
+   },
+   {
+    "s": "Ich habe zwei Katzen. ___ sind sehr süß.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Ihr",
+     "Es",
+     "Sie"
+    ],
+    "en": "I have two cats. They are very cute.",
+    "why": "Katzen is plural, so it is replaced by Sie; Er and Es are singular and do not fit sind."
+   },
+   {
+    "s": "Ich bin Lisa. ___ komme aus Wien.",
+    "a": "Ich",
+    "o": [
+     "Ich",
+     "Er",
+     "Du",
+     "Wir"
+    ],
+    "en": "I am Lisa. I come from Vienna.",
+    "why": "The verb form komme goes with the first person singular Ich; Du would need kommst."
    }
   ],
   "personal-pronouns-accusative": [
@@ -835,6 +2431,90 @@
     ],
     "en": "The book is good. I am reading it at the moment.",
     "why": "The pronoun replaces das Buch, a neuter noun, and is the object of lesen, so the accusative neuter pronoun es is needed."
+   },
+   {
+    "s": "Anna und ich sind müde. Max besucht ___ heute.",
+    "a": "uns",
+    "o": [
+     "euch",
+     "uns",
+     "wir",
+     "unser"
+    ],
+    "en": "Anna and I are tired. Max is visiting us today.",
+    "why": "The direct object for 'Anna und ich' is uns (accusative of wir); wir is the subject form."
+   },
+   {
+    "s": "Meine Mutter ruft ___ jeden Tag an.",
+    "a": "mich",
+    "o": [
+     "mir",
+     "ich",
+     "mich",
+     "mein"
+    ],
+    "en": "My mother calls me every day.",
+    "why": "Anrufen takes a direct object, so mich (accusative of ich) is right; mir is dative."
+   },
+   {
+    "s": "Wo ist meine Tasche? Ich suche ___ schon lange.",
+    "a": "sie",
+    "o": [
+     "ihr",
+     "ihn",
+     "es",
+     "sie"
+    ],
+    "en": "Where is my bag? I have been looking for it for a long time.",
+    "why": "Die Tasche is feminine, so the accusative pronoun is sie; ihn would be for a masculine noun."
+   },
+   {
+    "s": "Herr Weber, ich höre ___ nicht gut.",
+    "a": "Sie",
+    "o": [
+     "Sie",
+     "du",
+     "Ihr",
+     "Ihnen"
+    ],
+    "en": "Mr Weber, I can't hear you well.",
+    "why": "Herr Weber is addressed formally, so the accusative object is Sie; Ihnen is dative."
+   },
+   {
+    "s": "Der Film ist langweilig. Ich sehe ___ nicht gern.",
+    "a": "ihn",
+    "o": [
+     "sie",
+     "ihn",
+     "es",
+     "ihm"
+    ],
+    "en": "The film is boring. I don't like watching it.",
+    "why": "Der Film is masculine, so the accusative pronoun is ihn; es is for neuter nouns."
+   },
+   {
+    "s": "Die Kinder sind im Garten. Ich sehe ___ von hier.",
+    "a": "sie",
+    "o": [
+     "ihn",
+     "es",
+     "sie",
+     "ihnen"
+    ],
+    "en": "The children are in the garden. I can see them from here.",
+    "why": "Die Kinder is plural, so the accusative pronoun is sie; ihnen is dative."
+   },
+   {
+    "s": "Ihr seid sehr nett. Wir mögen ___ sehr.",
+    "a": "euch",
+    "o": [
+     "ihr",
+     "euer",
+     "dich",
+     "euch"
+    ],
+    "en": "You are very nice. We like you a lot.",
+    "why": "Mögen takes a direct object, so the accusative of ihr is euch; ihr is only the subject form."
    }
   ],
   "modal-koennen": [
@@ -873,6 +2553,90 @@
     ],
     "en": "Unfortunately we cannot come today.",
     "why": "Wir takes the full plural form können, while the infinitive kommen goes to the end of the clause."
+   },
+   {
+    "s": "Anna ___ sehr gut Klavier spielen.",
+    "a": "kann",
+    "o": [
+     "kann",
+     "könnt",
+     "können",
+     "kannst"
+    ],
+    "en": "Anna can play the piano very well.",
+    "why": "With er/sie/es the form is kann; kannst belongs to du."
+   },
+   {
+    "s": "___ ihr morgen zu meiner Party kommen?",
+    "a": "Könnt",
+    "o": [
+     "Kannst",
+     "Könnt",
+     "Können",
+     "Kann"
+    ],
+    "en": "Can you come to my party tomorrow?",
+    "why": "The subject ihr needs Könnt; Kannst is the du form."
+   },
+   {
+    "s": "Die Kinder ___ schon schnell laufen.",
+    "a": "können",
+    "o": [
+     "kann",
+     "könnt",
+     "können",
+     "kannst"
+    ],
+    "en": "The children can already run fast.",
+    "why": "Plural subject die Kinder takes können; kann is singular."
+   },
+   {
+    "s": "Du ___ hier leider nicht parken.",
+    "a": "kannst",
+    "o": [
+     "könnt",
+     "können",
+     "kann",
+     "kannst"
+    ],
+    "en": "Unfortunately you can't park here.",
+    "why": "The subject du takes kannst; kann is for ich/er/sie/es."
+   },
+   {
+    "s": "Max ___ kein Französisch sprechen.",
+    "a": "kann",
+    "o": [
+     "kann",
+     "kannt",
+     "können",
+     "kannst"
+    ],
+    "en": "Max can't speak French.",
+    "why": "Singular er-form of können is kann, without any -t ending, so kannt is wrong."
+   },
+   {
+    "s": "Entschuldigung, ___ ich hier sitzen?",
+    "a": "Kann",
+    "o": [
+     "Könnt",
+     "Kann",
+     "Können",
+     "Kannst"
+    ],
+    "en": "Excuse me, may I sit here?",
+    "why": "The subject ich takes Kann; Kannst would need du."
+   },
+   {
+    "s": "Ihr ___ heute Abend gern zu uns kommen.",
+    "a": "könnt",
+    "o": [
+     "können",
+     "kannst",
+     "könnt",
+     "kann"
+    ],
+    "en": "You can come to us tonight if you like.",
+    "why": "The subject ihr takes könnt; können is for wir/sie/Sie."
    }
   ],
   "modal-muessen": [
@@ -911,6 +2675,90 @@
     ],
     "en": "We still have to go shopping today.",
     "why": "Wir takes the plural form müssen with umlaut; the infinitive einkaufen stands at the end of the clause."
+   },
+   {
+    "s": "Anna ___ heute Abend ihre Hausaufgaben machen.",
+    "a": "muss",
+    "o": [
+     "musst",
+     "müsst",
+     "müssen",
+     "muss"
+    ],
+    "en": "Anna has to do her homework tonight.",
+    "why": "Singular sie takes muss; musst is the du form."
+   },
+   {
+    "s": "___ du morgen früh aufstehen?",
+    "a": "Musst",
+    "o": [
+     "Musst",
+     "Muss",
+     "Müssen",
+     "Müsst"
+    ],
+    "en": "Do you have to get up early tomorrow?",
+    "why": "The subject du needs Musst; Muss is for ich/er/sie."
+   },
+   {
+    "s": "Ihr ___ leise sein, das Baby schläft.",
+    "a": "müsst",
+    "o": [
+     "muss",
+     "müsst",
+     "müssen",
+     "musst"
+    ],
+    "en": "You must be quiet, the baby is sleeping.",
+    "why": "The subject ihr takes müsst; musst is the du form."
+   },
+   {
+    "s": "Die Schüler ___ viele Wörter lernen.",
+    "a": "müssen",
+    "o": [
+     "musst",
+     "muss",
+     "müssen",
+     "müsst"
+    ],
+    "en": "The students have to learn many words.",
+    "why": "Plural die Schüler takes müssen; muss is singular."
+   },
+   {
+    "s": "Ich ___ jetzt leider gehen.",
+    "a": "muss",
+    "o": [
+     "müsse",
+     "musst",
+     "müssen",
+     "muss"
+    ],
+    "en": "I unfortunately have to go now.",
+    "why": "With ich the form is muss, not müsse or musst."
+   },
+   {
+    "s": "Tom ___ heute nicht arbeiten, er hat frei.",
+    "a": "muss",
+    "o": [
+     "muss",
+     "musst",
+     "müssen",
+     "müsst"
+    ],
+    "en": "Tom doesn't have to work today, he has the day off.",
+    "why": "Singular Tom takes muss; musst is only for du."
+   },
+   {
+    "s": "Frau Berger, Sie ___ bitte hier unterschreiben.",
+    "a": "müssen",
+    "o": [
+     "musst",
+     "müssen",
+     "muss",
+     "müsst"
+    ],
+    "en": "Mrs Berger, you have to sign here, please.",
+    "why": "The formal Sie always takes the plural form müssen, not muss."
    }
   ],
   "modal-wollen": [
@@ -949,6 +2797,78 @@
     ],
     "en": "What do you want to do this evening?",
     "why": "The subject du takes willst; the main verb machen goes to the end of the question as an infinitive."
+   },
+   {
+    "s": "Lena ___ im Sommer nach Italien fahren.",
+    "a": "will",
+    "o": [
+     "willst",
+     "wollt",
+     "will",
+     "wollen"
+    ],
+    "en": "Lena wants to go to Italy in the summer.",
+    "why": "Singular sie takes will; willst is the du form."
+   },
+   {
+    "s": "___ ihr ein Eis essen?",
+    "a": "Wollt",
+    "o": [
+     "Will",
+     "Willst",
+     "Wollen",
+     "Wollt"
+    ],
+    "en": "Do you want to eat an ice cream?",
+    "why": "The subject ihr needs Wollt; Willst is for du."
+   },
+   {
+    "s": "Die Kinder ___ im Park spielen.",
+    "a": "wollen",
+    "o": [
+     "wollen",
+     "wollt",
+     "will",
+     "willst"
+    ],
+    "en": "The children want to play in the park.",
+    "why": "Plural die Kinder takes wollen; will is singular."
+   },
+   {
+    "s": "Max, ___ du mit uns schwimmen gehen?",
+    "a": "willst",
+    "o": [
+     "wollen",
+     "willst",
+     "wollt",
+     "will"
+    ],
+    "en": "Max, do you want to go swimming with us?",
+    "why": "The subject du takes willst; will is for ich/er/sie."
+   },
+   {
+    "s": "Ihr ___ immer alles sofort haben.",
+    "a": "wollt",
+    "o": [
+     "will",
+     "wollen",
+     "wollt",
+     "willst"
+    ],
+    "en": "You always want to have everything immediately.",
+    "why": "The subject ihr takes wollt; wollen is for wir/sie."
+   },
+   {
+    "s": "Mein Vater ___ ein neues Auto kaufen.",
+    "a": "will",
+    "o": [
+     "wollt",
+     "willst",
+     "wollen",
+     "will"
+    ],
+    "en": "My father wants to buy a new car.",
+    "why": "Singular mein Vater takes will; wollen is plural."
    }
   ],
   "modal-moechten": [
@@ -987,6 +2907,90 @@
     ],
     "en": "My son would like an ice cream.",
     "why": "Mein Sohn is third-person singular, and möchte has no -t in that person: er möchte. Möchten would need a plural subject."
+   },
+   {
+    "s": "Anna ___ gern ein Stück Kuchen.",
+    "a": "möchte",
+    "o": [
+     "möchte",
+     "möchtest",
+     "möchtet",
+     "möchten"
+    ],
+    "en": "Anna would like a piece of cake.",
+    "why": "Singular sie takes möchte; möchtest is the du form."
+   },
+   {
+    "s": "___ du Tee oder Kaffee?",
+    "a": "Möchtest",
+    "o": [
+     "Möchte",
+     "Möchtest",
+     "Möchten",
+     "Möchtet"
+    ],
+    "en": "Would you like tea or coffee?",
+    "why": "The subject du needs Möchtest; Möchte is for ich/er/sie."
+   },
+   {
+    "s": "Wir ___ bitte zwei Tickets für den Zug.",
+    "a": "möchten",
+    "o": [
+     "möchtest",
+     "möchte",
+     "möchten",
+     "möchtet"
+    ],
+    "en": "We would like two train tickets, please.",
+    "why": "The subject wir takes möchten; möchte is singular."
+   },
+   {
+    "s": "Ihr ___ sicher etwas essen, oder?",
+    "a": "möchtet",
+    "o": [
+     "möchtest",
+     "möchte",
+     "möchten",
+     "möchtet"
+    ],
+    "en": "You would surely like something to eat, right?",
+    "why": "The subject ihr takes möchtet; möchten is for wir/sie."
+   },
+   {
+    "s": "___ ihr noch Wasser?",
+    "a": "Möchtet",
+    "o": [
+     "Möchtet",
+     "Möchten",
+     "Möchtest",
+     "Möchte"
+    ],
+    "en": "Would you like some more water?",
+    "why": "The subject ihr needs Möchtet; Möchtest is the du form."
+   },
+   {
+    "s": "Was ___ Sie trinken, Frau Müller?",
+    "a": "möchten",
+    "o": [
+     "möchte",
+     "möchten",
+     "möchtet",
+     "möchtest"
+    ],
+    "en": "What would you like to drink, Mrs Müller?",
+    "why": "Formal Sie takes möchten; möchte is for ich/er/sie."
+   },
+   {
+    "s": "Tom ___ gern mit dir ins Kino gehen.",
+    "a": "möchte",
+    "o": [
+     "möchtest",
+     "möchten",
+     "möchte",
+     "möchtet"
+    ],
+    "en": "Tom would like to go to the cinema with you.",
+    "why": "Singular Tom takes möchte; möchten is plural."
    }
   ],
   "separable-verbs-basic": [
@@ -1063,6 +3067,66 @@
     ],
     "en": "Please pass me the salt!",
     "why": "The du imperative of geben uses the changed vowel i and no ending: Gib mir das Salz! Geb keeps the wrong vowel."
+   },
+   {
+    "s": "Lena, ___ das Buch, es ist spannend!",
+    "a": "Lies",
+    "o": [
+     "Liest",
+     "Lest",
+     "Lese",
+     "Lies"
+    ],
+    "en": "Lena, read the book, it is exciting!",
+    "why": "Lesen changes e to ie and keeps it in the imperative, so Lies is right; Lest is the ihr form."
+   },
+   {
+    "s": "Tom, ___ mir bitte dein Handy!",
+    "a": "Zeig",
+    "o": [
+     "Zeig",
+     "Zeigt",
+     "Zeigen",
+     "Zeigst"
+    ],
+    "en": "Tom, show me your phone, please!",
+    "why": "The du-imperative drops -st, giving Zeig; Zeigt is the ihr form."
+   },
+   {
+    "s": "Max, ___ bitte nicht so schnell!",
+    "a": "Fahr",
+    "o": [
+     "Fährst",
+     "Fahr",
+     "Fähr",
+     "Fahrt"
+    ],
+    "en": "Max, don't drive so fast, please!",
+    "why": "Fahren keeps a without an umlaut in the imperative, so Fahr is right; Fähr is wrong."
+   },
+   {
+    "s": "Paul, ___ mir bitte beim Kochen!",
+    "a": "Hilf",
+    "o": [
+     "Hilfst",
+     "Helf",
+     "Hilf",
+     "Hilfe"
+    ],
+    "en": "Paul, please help me cook!",
+    "why": "Helfen changes e to i, so the imperative is Hilf; Helf keeps the infinitive vowel."
+   },
+   {
+    "s": "Anna, ___ bitte noch ein Stück Kuchen!",
+    "a": "Nimm",
+    "o": [
+     "Nehmt",
+     "Nehm",
+     "Nimmst",
+     "Nimm"
+    ],
+    "en": "Anna, please take another piece of cake!",
+    "why": "Nehmen changes e to i and doubles the m, so Nimm is right; Nehm is wrong."
    }
   ],
   "imperative-ihr-form": [
@@ -1101,6 +3165,90 @@
     ],
     "en": "Boys, please come to school on time!",
     "why": "Jungs refers to several boys addressed informally, so the ihr imperative kommt is needed, without the pronoun."
+   },
+   {
+    "s": "Kinder, ___ bitte eure Zähne!",
+    "a": "putzt",
+    "o": [
+     "putzt",
+     "putz",
+     "putzen",
+     "putze"
+    ],
+    "en": "Children, please brush your teeth!",
+    "why": "The ihr-imperative for several people is the verb stem plus -t, so putzt fits; putzen would need Sie."
+   },
+   {
+    "s": "Lena und Tom, ___ bitte die Tür!",
+    "a": "schließt",
+    "o": [
+     "schließen",
+     "schließt",
+     "schließ",
+     "schließest"
+    ],
+    "en": "Lena and Tom, please close the door!",
+    "why": "Addressing two people with ihr needs stem + -t, so schließt is right; schließ is the du-form."
+   },
+   {
+    "s": "Freunde, ___ doch mit uns ins Kino!",
+    "a": "kommt",
+    "o": [
+     "kommen",
+     "komm",
+     "kommt",
+     "kommst"
+    ],
+    "en": "Friends, come to the cinema with us!",
+    "why": "The ihr-imperative is stem + -t, so kommt is correct; kommst belongs to du."
+   },
+   {
+    "s": "Max und Anna, ___ bitte pünktlich!",
+    "a": "seid",
+    "o": [
+     "sei",
+     "bist",
+     "sind",
+     "seid"
+    ],
+    "en": "Max and Anna, please be on time!",
+    "why": "The ihr-imperative of sein is seid; sei is the du-form and sind would be a statement."
+   },
+   {
+    "s": "Kinder, ___ jetzt eure Hefte!",
+    "a": "nehmt",
+    "o": [
+     "nehmt",
+     "nimm",
+     "nehmen",
+     "nehmst"
+    ],
+    "en": "Children, take your notebooks now!",
+    "why": "The ihr-imperative of nehmen keeps the stem vowel and adds -t, so nehmt is right; nimm is the du-form."
+   },
+   {
+    "s": "Anna und Paul, ___ mir bitte kurz!",
+    "a": "helft",
+    "o": [
+     "hilf",
+     "helft",
+     "helfen",
+     "hilft"
+    ],
+    "en": "Anna and Paul, please help me for a moment!",
+    "why": "For ihr the stem helf- takes -t, giving helft; hilf is the du-imperative."
+   },
+   {
+    "s": "Kinder, ___ bitte den Text laut!",
+    "a": "lest",
+    "o": [
+     "lies",
+     "lesen",
+     "lest",
+     "liest"
+    ],
+    "en": "Children, please read the text aloud!",
+    "why": "The ihr-imperative of lesen is lest with no vowel change, while lies is the du-form."
    }
   ],
   "imperative-sie-form": [
@@ -1139,6 +3287,90 @@
     ],
     "en": "Please write your name!",
     "why": "The polite request to a stranger uses Sie, so the verb takes the form schreiben and stands before Sie."
+   },
+   {
+    "s": "___ Sie bitte die Tür!",
+    "a": "Schließen",
+    "o": [
+     "Schließt",
+     "Schließ",
+     "Schließe",
+     "Schließen"
+    ],
+    "en": "Please close the door!",
+    "why": "The polite Sie-imperative uses the infinitive form before Sie, so Schließen is right; Schließt is the ihr-form."
+   },
+   {
+    "s": "___ Sie bitte langsam, ich verstehe nicht alles!",
+    "a": "Sprechen",
+    "o": [
+     "Sprechen",
+     "Sprich",
+     "Spricht",
+     "Sprecht"
+    ],
+    "en": "Please speak slowly, I do not understand everything!",
+    "why": "With Sie the verb stays in the infinitive, so Sprechen fits; Sprich is the du-form."
+   },
+   {
+    "s": "___ Sie bitte Platz!",
+    "a": "Nehmen",
+    "o": [
+     "Nimm",
+     "Nehmen",
+     "Nimmt",
+     "Nehmt"
+    ],
+    "en": "Please take a seat!",
+    "why": "The Sie-imperative is infinitive plus Sie, so Nehmen is correct; Nehmt is for ihr."
+   },
+   {
+    "s": "___ Sie mir bitte Ihre Telefonnummer!",
+    "a": "Geben",
+    "o": [
+     "Gib",
+     "Gebt",
+     "Geben",
+     "Gibt"
+    ],
+    "en": "Please give me your phone number!",
+    "why": "Sie-imperatives keep the infinitive without vowel change, so Geben is right; Gib is the du-form."
+   },
+   {
+    "s": "___ Sie bitte geradeaus!",
+    "a": "Fahren",
+    "o": [
+     "Fahrt",
+     "Fahr",
+     "Fährt",
+     "Fahren"
+    ],
+    "en": "Please drive straight ahead!",
+    "why": "The polite command uses the infinitive Fahren before Sie; Fahrt is the ihr-imperative."
+   },
+   {
+    "s": "___ Sie bitte das Formular aus!",
+    "a": "Füllen",
+    "o": [
+     "Füllen",
+     "Füll",
+     "Füllst",
+     "Füllt"
+    ],
+    "en": "Please fill in the form!",
+    "why": "The Sie-imperative is the infinitive, so Füllen is correct; Füllst is the du-present form."
+   },
+   {
+    "s": "___ Sie bitte noch einmal!",
+    "a": "Wiederholen",
+    "o": [
+     "Wiederholt",
+     "Wiederholen",
+     "Wiederholst",
+     "Wiederhol"
+    ],
+    "en": "Please repeat it once more!",
+    "why": "With Sie the infinitive Wiederholen is used; Wiederholt would address several friends with ihr."
    }
   ],
   "in-akkusativ-dativ-place": [
@@ -1177,6 +3409,90 @@
     ],
     "en": "I put the book in the bag.",
     "why": "Legen shows movement into the bag, so in takes the accusative; Tasche is feminine, and its accusative article is die."
+   },
+   {
+    "s": "Tom steigt in ___ Zug.",
+    "a": "den",
+    "o": [
+     "dem",
+     "der",
+     "den",
+     "die"
+    ],
+    "en": "Tom gets into the train.",
+    "why": "Movement into something (wohin?) takes the accusative, so den is right for masculine Zug; dem is the dative for location."
+   },
+   {
+    "s": "Das Kind schläft in ___ Bett.",
+    "a": "dem",
+    "o": [
+     "den",
+     "das",
+     "der",
+     "dem"
+    ],
+    "en": "The child sleeps in the bed.",
+    "why": "Sleeping is a location (wo?), so the dative dem is needed; das would mean movement into the bed."
+   },
+   {
+    "s": "Meine Schwester wohnt in ___ Stadt.",
+    "a": "der",
+    "o": [
+     "der",
+     "den",
+     "die",
+     "dem"
+    ],
+    "en": "My sister lives in the city.",
+    "why": "Wohnen shows location (wo?), so feminine Stadt takes the dative der; die is the accusative."
+   },
+   {
+    "s": "Max stellt die Flasche in ___ Kühlschrank.",
+    "a": "den",
+    "o": [
+     "dem",
+     "den",
+     "die",
+     "der"
+    ],
+    "en": "Max puts the bottle in the fridge.",
+    "why": "Stellen expresses movement (wohin?), so masculine Kühlschrank takes the accusative den, not dem."
+   },
+   {
+    "s": "Die Katze sitzt in ___ Zimmer.",
+    "a": "dem",
+    "o": [
+     "das",
+     "den",
+     "dem",
+     "die"
+    ],
+    "en": "The cat is sitting in the room.",
+    "why": "Sitzen shows location (wo?), so neuter Zimmer takes the dative dem; das is the accusative of movement."
+   },
+   {
+    "s": "Max legt den Schlüssel in ___ Schublade.",
+    "a": "die",
+    "o": [
+     "der",
+     "dem",
+     "den",
+     "die"
+    ],
+    "en": "Max puts the key into the drawer.",
+    "why": "Legen is movement (wohin?), so feminine Schublade takes the accusative die; der would be the dative."
+   },
+   {
+    "s": "Wir warten in ___ Bibliothek.",
+    "a": "der",
+    "o": [
+     "der",
+     "den",
+     "dem",
+     "die"
+    ],
+    "en": "We are waiting in the library.",
+    "why": "Warten describes where we are (wo?), so feminine Bibliothek takes the dative der, not the accusative die."
    }
   ],
   "mit-dative-transport": [
@@ -1215,6 +3531,90 @@
     ],
     "en": "I am playing football with the children.",
     "why": "Mit takes the dative, and in the dative plural the article is den while the noun adds -n: mit den Kindern."
+   },
+   {
+    "s": "Tom spielt mit ___ Bruder Tennis.",
+    "a": "seinem",
+    "o": [
+     "seinen",
+     "seinem",
+     "seiner",
+     "sein"
+    ],
+    "en": "Tom plays tennis with his brother.",
+    "why": "Mit always takes the dative, so masculine Bruder needs seinem; seinen is the accusative."
+   },
+   {
+    "s": "Wir essen mit ___ Gabel.",
+    "a": "einer",
+    "o": [
+     "eine",
+     "einem",
+     "einer",
+     "einen"
+    ],
+    "en": "We eat with a fork.",
+    "why": "Mit takes the dative and Gabel is feminine, so einer is right; eine is the accusative."
+   },
+   {
+    "s": "Anna geht mit ___ Mutter einkaufen.",
+    "a": "ihrer",
+    "o": [
+     "ihre",
+     "ihrem",
+     "ihr",
+     "ihrer"
+    ],
+    "en": "Anna goes shopping with her mother.",
+    "why": "After mit the feminine dative is ihrer; ihre would be nominative or accusative."
+   },
+   {
+    "s": "Wir fliegen mit ___ Flugzeug nach Wien.",
+    "a": "dem",
+    "o": [
+     "dem",
+     "den",
+     "der",
+     "das"
+    ],
+    "en": "We fly to Vienna by plane.",
+    "why": "Mit needs the dative, so neuter Flugzeug takes dem; das is the accusative."
+   },
+   {
+    "s": "Lena telefoniert mit ___ Eltern.",
+    "a": "ihren",
+    "o": [
+     "ihre",
+     "ihren",
+     "ihrem",
+     "ihrer"
+    ],
+    "en": "Lena is on the phone with her parents.",
+    "why": "Plural dative after mit takes ihren, while ihre is the plain plural form and wrong after mit."
+   },
+   {
+    "s": "Sie spricht mit ___ Lehrerin.",
+    "a": "der",
+    "o": [
+     "die",
+     "den",
+     "der",
+     "dem"
+    ],
+    "en": "She talks with the teacher.",
+    "why": "Mit takes the dative and feminine Lehrerin needs der; die is the nominative or accusative."
+   },
+   {
+    "s": "Ich gehe mit ___ Hund spazieren.",
+    "a": "meinem",
+    "o": [
+     "meinen",
+     "mein",
+     "meiner",
+     "meinem"
+    ],
+    "en": "I go for a walk with my dog.",
+    "why": "Mit requires the dative, so masculine Hund takes meinem; meinen is the accusative."
    }
   ],
   "nach-zu-direction": [
@@ -1253,6 +3653,90 @@
     ],
     "en": "After school I go to the baker.",
     "why": "Going to a shop or person takes zu, and with masculine Bäcker zu dem contracts to zum; zur is for feminine nouns."
+   },
+   {
+    "s": "Anna fährt morgen ___ Berlin.",
+    "a": "nach",
+    "o": [
+     "nach",
+     "zur",
+     "bei",
+     "zu"
+    ],
+    "en": "Anna is travelling to Berlin tomorrow.",
+    "why": "Cities take nach for the direction, so nach is right; zu is used with people and places."
+   },
+   {
+    "s": "Ich gehe heute ___ Arzt.",
+    "a": "zum",
+    "o": [
+     "zu",
+     "zum",
+     "zur",
+     "nach"
+    ],
+    "en": "I am going to the doctor today.",
+    "why": "Persons take zu, and zu + dem becomes zum for masculine Arzt; nach is only for cities and countries."
+   },
+   {
+    "s": "Tom geht jeden Montag ___ Schule.",
+    "a": "zur",
+    "o": [
+     "zum",
+     "nach",
+     "zur",
+     "zu"
+    ],
+    "en": "Tom goes to school every Monday.",
+    "why": "Schule is a place and feminine, so zu + der gives zur; nach does not combine with Schule."
+   },
+   {
+    "s": "Heute Abend fahre ich ___ meinen Freunden.",
+    "a": "zu",
+    "o": [
+     "nach",
+     "zum",
+     "zur",
+     "zu"
+    ],
+    "en": "Tonight I am going to my friends.",
+    "why": "Movement towards people uses zu, and zum or zur do not fit the plural meinen Freunden."
+   },
+   {
+    "s": "Die Familie zieht ___ Österreich.",
+    "a": "nach",
+    "o": [
+     "nach",
+     "zum",
+     "zur",
+     "zu"
+    ],
+    "en": "The family is moving to Austria.",
+    "why": "Countries without an article take nach, so nach fits; zu is used with people and places."
+   },
+   {
+    "s": "Ich muss noch ___ Post.",
+    "a": "zur",
+    "o": [
+     "zum",
+     "zur",
+     "zu",
+     "nach"
+    ],
+    "en": "I still have to go to the post office.",
+    "why": "Post is a feminine place, so zu + der becomes zur; zum would be masculine."
+   },
+   {
+    "s": "Kommst du am Samstag ___ mir?",
+    "a": "zu",
+    "o": [
+     "nach",
+     "bei",
+     "zu",
+     "zum"
+    ],
+    "en": "Are you coming to my place on Saturday?",
+    "why": "Movement to a person uses zu, so zu fits; bei would show location, not direction."
    }
   ],
   "bei-aus-von-dative": [
@@ -1291,6 +3775,90 @@
     ],
     "en": "The present is from my aunt.",
     "why": "The aunt is the person who gave the present, and a giver is introduced with von plus dative: von meiner Tante."
+   },
+   {
+    "s": "Anna arbeitet ___ einer Bank.",
+    "a": "bei",
+    "o": [
+     "aus",
+     "von",
+     "zu",
+     "bei"
+    ],
+    "en": "Anna works at a bank.",
+    "why": "Bei is used for working at a company or place, so bei is right; von would mean belonging to."
+   },
+   {
+    "s": "Mein Freund kommt ___ Brasilien.",
+    "a": "aus",
+    "o": [
+     "aus",
+     "von",
+     "nach",
+     "bei"
+    ],
+    "en": "My friend comes from Brazil.",
+    "why": "Origin from a country is expressed with aus, so aus is correct; von is not used for origin here."
+   },
+   {
+    "s": "Das ist das Auto ___ meinem Vater.",
+    "a": "von",
+    "o": [
+     "aus",
+     "von",
+     "mit",
+     "bei"
+    ],
+    "en": "That is my father's car.",
+    "why": "Von shows who something belongs to, so von fits; aus would be for origin or material."
+   },
+   {
+    "s": "Ich bin heute Abend ___ meiner Freundin.",
+    "a": "bei",
+    "o": [
+     "von",
+     "aus",
+     "bei",
+     "zu"
+    ],
+    "en": "I am at my girlfriend's place this evening.",
+    "why": "Bei shows being at someone's home, so bei is right; zu would show movement towards her."
+   },
+   {
+    "s": "Sie trinkt Wasser ___ einem Glas.",
+    "a": "aus",
+    "o": [
+     "von",
+     "bei",
+     "zu",
+     "aus"
+    ],
+    "en": "She drinks water from a glass.",
+    "why": "Aus means out of a container, so aus is correct; von does not fit drinking from a glass."
+   },
+   {
+    "s": "Ich habe einen Brief ___ meiner Schwester bekommen.",
+    "a": "von",
+    "o": [
+     "von",
+     "bei",
+     "nach",
+     "aus"
+    ],
+    "en": "I received a letter from my sister.",
+    "why": "Von names the sender of something, so von fits; aus would mean out of a place."
+   },
+   {
+    "s": "Die Tasche ist ___ Leder.",
+    "a": "aus",
+    "o": [
+     "von",
+     "aus",
+     "mit",
+     "bei"
+    ],
+    "en": "The bag is made of leather.",
+    "why": "Aus is used for the material something is made of, so aus is right; von does not express material."
    }
   ],
   "clock-time-um": [
@@ -1329,6 +3897,90 @@
     ],
     "en": "We are meeting at ten o'clock.",
     "why": "After um and a number, the clock time ends with Uhr; Stunde names a length of time, not a point on the clock."
+   },
+   {
+    "s": "Es ist 14.30 Uhr, also ___ drei.",
+    "a": "halb",
+    "o": [
+     "um",
+     "nach",
+     "halb",
+     "Uhr"
+    ],
+    "en": "It is 2:30 pm, so half past two.",
+    "why": "In German half past is expressed as halb plus the next hour, so halb fits; um is used for an event time."
+   },
+   {
+    "s": "Ich stehe ___ sieben Uhr auf.",
+    "a": "um",
+    "o": [
+     "in",
+     "am",
+     "zu",
+     "um"
+    ],
+    "en": "I get up at seven o'clock.",
+    "why": "The point in time of an action uses um, so um is right; am is used with days."
+   },
+   {
+    "s": "Es ist 6.10 Uhr, also zehn ___ sechs.",
+    "a": "nach",
+    "o": [
+     "nach",
+     "um",
+     "halb",
+     "vor"
+    ],
+    "en": "It is 6:10, so ten past six.",
+    "why": "Minutes after the hour use nach, so nach is right; vor would mean ten to six."
+   },
+   {
+    "s": "Es ist 10.45 Uhr, also Viertel ___ elf.",
+    "a": "vor",
+    "o": [
+     "nach",
+     "vor",
+     "halb",
+     "um"
+    ],
+    "en": "It is 10:45, so a quarter to eleven.",
+    "why": "Minutes before the next hour use vor, so vor fits; nach would give 11:15."
+   },
+   {
+    "s": "Es ist 8.15 Uhr, also ___ nach acht.",
+    "a": "Viertel",
+    "o": [
+     "halb",
+     "Uhr",
+     "Viertel",
+     "vor"
+    ],
+    "en": "It is 8:15, so a quarter past eight.",
+    "why": "Fifteen minutes past is Viertel nach, so Viertel is right; halb would mean half past."
+   },
+   {
+    "s": "Wie viel ___ ist es?",
+    "a": "Uhr",
+    "o": [
+     "Zeit",
+     "Stunde",
+     "Minute",
+     "Uhr"
+    ],
+    "en": "What time is it?",
+    "why": "The fixed question for the time is Wie viel Uhr ist es, so Uhr is correct; Zeit does not work here."
+   },
+   {
+    "s": "Mein Zug fährt ___ 17 Uhr ab.",
+    "a": "um",
+    "o": [
+     "um",
+     "am",
+     "zu",
+     "in"
+    ],
+    "en": "My train leaves at 5 pm.",
+    "why": "A departure time is given with um, so um is correct; in would mean after a period of time."
    }
   ],
   "ordinal-numbers-dates": [
@@ -1367,6 +4019,90 @@
     ],
     "en": "We are coming on the first of April.",
     "why": "After am (an dem) the date is dative, so the ordinal takes -en: am ersten April. Eins is a cardinal number."
+   },
+   {
+    "s": "Der Kurs beginnt am ___ September.",
+    "a": "dritten",
+    "o": [
+     "dritte",
+     "dritten",
+     "drei",
+     "dreiten"
+    ],
+    "en": "The course starts on the third of September.",
+    "why": "After am the ordinal takes -en, so dritten is right, while dritte lacks the ending."
+   },
+   {
+    "s": "Annas Geburtstag ist am ___ Dezember.",
+    "a": "vierundzwanzigsten",
+    "o": [
+     "vierundzwanzig",
+     "vierundzwanzigste",
+     "vierundzwanzigsten",
+     "vierundzwanzigten"
+    ],
+    "en": "Anna's birthday is on the twenty-fourth of December.",
+    "why": "Ordinals from 20 add -sten plus the -en ending after am, so vierundzwanzigsten, not the cardinal vierundzwanzig."
+   },
+   {
+    "s": "Wir fahren am ___ August nach Italien.",
+    "a": "siebten",
+    "o": [
+     "sieben",
+     "siebte",
+     "siebtem",
+     "siebten"
+    ],
+    "en": "We are going to Italy on the seventh of August.",
+    "why": "The ordinal of sieben is siebt-, and after am it ends in -en, so siebten, not the cardinal sieben."
+   },
+   {
+    "s": "Max hat am ___ Januar eine Prüfung.",
+    "a": "zwanzigsten",
+    "o": [
+     "zwanzigsten",
+     "zwanzig",
+     "zwanzigste",
+     "zwanzigten"
+    ],
+    "en": "Max has an exam on the twentieth of January.",
+    "why": "From 20 on the ordinal ends in -ste, and after am it takes -n, giving zwanzigsten, not zwanzigste."
+   },
+   {
+    "s": "Morgen ist der ___ November.",
+    "a": "sechste",
+    "o": [
+     "sechsten",
+     "sechste",
+     "sechs",
+     "sechte"
+    ],
+    "en": "Tomorrow is the sixth of November.",
+    "why": "After der in the nominative the ordinal ends in -e, so sechste, whereas sechsten is the form after am."
+   },
+   {
+    "s": "Lena kommt am ___ Februar zurück.",
+    "a": "fünften",
+    "o": [
+     "fünfte",
+     "fünf",
+     "fünften",
+     "fünftem"
+    ],
+    "en": "Lena comes back on the fifth of February.",
+    "why": "Dates with am need an ordinal ending in -en, so fünften, not the cardinal fünf."
+   },
+   {
+    "s": "Der Zug fährt am ___ Juli ab.",
+    "a": "elften",
+    "o": [
+     "elf",
+     "elfte",
+     "elfsten",
+     "elften"
+    ],
+    "en": "The train leaves on the eleventh of July.",
+    "why": "The ordinal of elf is elft- and takes -en after am, so elften; elfte lacks the ending."
    }
   ],
   "days-months-prepositions": [
@@ -1405,6 +4141,90 @@
     ],
     "en": "The course starts on Tuesday at nine.",
     "why": "Dienstag is a day of the week, so it takes am; um belongs to the clock time um neun later in the sentence."
+   },
+   {
+    "s": "Wir gehen ___ Samstag ins Kino.",
+    "a": "am",
+    "o": [
+     "am",
+     "im",
+     "um",
+     "in"
+    ],
+    "en": "We are going to the cinema on Saturday.",
+    "why": "Days of the week take am, so am; im is only used with months."
+   },
+   {
+    "s": "___ Januar ist es sehr kalt.",
+    "a": "Im",
+    "o": [
+     "Am",
+     "Im",
+     "In",
+     "Um"
+    ],
+    "en": "It is very cold in January.",
+    "why": "Months take im, so Im; am is only used with days."
+   },
+   {
+    "s": "Lena hat ___ Freitag Geburtstag.",
+    "a": "am",
+    "o": [
+     "um",
+     "in",
+     "am",
+     "im"
+    ],
+    "en": "Lena has her birthday on Friday.",
+    "why": "Freitag is a weekday, so it needs am, not im."
+   },
+   {
+    "s": "Meine Schwester kommt ___ August.",
+    "a": "im",
+    "o": [
+     "am",
+     "zu",
+     "um",
+     "im"
+    ],
+    "en": "My sister is coming in August.",
+    "why": "August is a month, so im is correct and am is wrong."
+   },
+   {
+    "s": "___ Mittwoch spielt Tom Fußball.",
+    "a": "Am",
+    "o": [
+     "Am",
+     "Um",
+     "Im",
+     "Auf"
+    ],
+    "en": "Tom plays football on Wednesday.",
+    "why": "With a weekday we use am, so Am; im would be for a month."
+   },
+   {
+    "s": "Das Konzert ist ___ Dezember.",
+    "a": "im",
+    "o": [
+     "am",
+     "im",
+     "um",
+     "an"
+    ],
+    "en": "The concert is in December.",
+    "why": "Months take im, so im, not am which belongs to days."
+   },
+   {
+    "s": "Anna arbeitet nicht ___ Sonntag.",
+    "a": "am",
+    "o": [
+     "im",
+     "in",
+     "am",
+     "um"
+    ],
+    "en": "Anna does not work on Sunday.",
+    "why": "Sonntag is a weekday, so am is right and im is wrong."
    }
   ],
   "cardinal-numbers-spelling": [
@@ -1443,6 +4263,90 @@
     ],
     "en": "There are thirty-two children in the class.",
     "why": "For thirty-two German names the units first, joins them with und and ends with the tens: zweiunddreißig."
+   },
+   {
+    "s": "Zwanzig plus vier ist ___.",
+    "a": "vierundzwanzig",
+    "o": [
+     "zwanzigvier",
+     "vierzwanzig",
+     "zweiundvierzig",
+     "vierundzwanzig"
+    ],
+    "en": "Twenty plus four is twenty-four.",
+    "why": "German says the unit first, so vierundzwanzig; zweiundvierzig would be 42."
+   },
+   {
+    "s": "Im Bus sitzen sechzig Leute und sieben stehen. Das sind ___ Leute.",
+    "a": "siebenundsechzig",
+    "o": [
+     "siebenundsechzig",
+     "siebensechzig",
+     "sechzigsieben",
+     "sechsundsiebzig"
+    ],
+    "en": "Sixty people are sitting on the bus and seven are standing. That makes sixty-seven people.",
+    "why": "Unit plus und plus ten gives siebenundsechzig; sechsundsiebzig would be 76."
+   },
+   {
+    "s": "Hundert minus eins ist ___.",
+    "a": "neunundneunzig",
+    "o": [
+     "neunzehn",
+     "neunundneunzig",
+     "neunzigneun",
+     "neunneunzig"
+    ],
+    "en": "A hundred minus one is ninety-nine.",
+    "why": "Ninety-nine is neunundneunzig, with und between the parts, unlike neunzehn which is 19."
+   },
+   {
+    "s": "Vier Hefte kosten je zehn Euro, zusammen also ___ Euro.",
+    "a": "vierzig",
+    "o": [
+     "vierzehn",
+     "vierhundert",
+     "vierzig",
+     "vierundzehn"
+    ],
+    "en": "Four notebooks cost ten euros each, so forty euros altogether.",
+    "why": "Four times ten is vierzig; vierzehn is only 14."
+   },
+   {
+    "s": "Fünfzig minus zwei ist ___.",
+    "a": "achtundvierzig",
+    "o": [
+     "vierundachtzig",
+     "zweiundfünfzig",
+     "vierzigacht",
+     "achtundvierzig"
+    ],
+    "en": "Fifty minus two is forty-eight.",
+    "why": "48 is said unit first, achtundvierzig, while vierundachtzig would be 84."
+   },
+   {
+    "s": "Vierzig plus sechs ist ___.",
+    "a": "sechsundvierzig",
+    "o": [
+     "sechsundvierzig",
+     "sechzehn",
+     "vierzigsechs",
+     "vierundsechzig"
+    ],
+    "en": "Forty plus six is forty-six.",
+    "why": "The unit comes first, so sechsundvierzig; vierundsechzig is 64."
+   },
+   {
+    "s": "Ein Jahr hat zwölf Monate, drei Jahre haben also ___ Monate.",
+    "a": "sechsunddreißig",
+    "o": [
+     "dreiunddreißig",
+     "sechsunddreißig",
+     "dreißigsechs",
+     "sechsdreißig"
+    ],
+    "en": "A year has twelve months, so three years have thirty-six months.",
+    "why": "Three times twelve is sechsunddreißig, with und between unit and tens; dreiunddreißig is 33."
    }
   ],
   "conjunctions-und-aber-oder-denn": [
@@ -1481,6 +4385,90 @@
     ],
     "en": "Do you drink tea or coffee?",
     "why": "The question offers a choice between two drinks, so it needs oder; weil, dass and obwohl introduce subordinate clauses."
+   },
+   {
+    "s": "Anna lernt Deutsch, ___ sie wohnt jetzt in Berlin.",
+    "a": "denn",
+    "o": [
+     "weil",
+     "aber",
+     "denn",
+     "oder"
+    ],
+    "en": "Anna is learning German because she now lives in Berlin.",
+    "why": "The conjunction denn gives a reason and keeps the verb in second position (sie wohnt), whereas weil would send the verb to the end."
+   },
+   {
+    "s": "Tom hat Hunger, ___ er isst nichts.",
+    "a": "aber",
+    "o": [
+     "denn",
+     "weil",
+     "oder",
+     "aber"
+    ],
+    "en": "Tom is hungry, but he is not eating anything.",
+    "why": "Aber expresses contrast and keeps normal word order, so aber; denn would give a reason that does not fit."
+   },
+   {
+    "s": "Möchtest du ins Kino gehen, ___ bleiben wir zu Hause?",
+    "a": "oder",
+    "o": [
+     "oder",
+     "aber",
+     "denn",
+     "und"
+    ],
+    "en": "Do you want to go to the cinema, or are we staying at home?",
+    "why": "Oder offers an alternative between two clauses, so oder, not denn which gives a reason."
+   },
+   {
+    "s": "Lena kocht Suppe, ___ Max deckt den Tisch.",
+    "a": "und",
+    "o": [
+     "denn",
+     "und",
+     "aber",
+     "weil"
+    ],
+    "en": "Lena cooks soup and Max sets the table.",
+    "why": "Und simply adds the second main clause, so und; aber would suggest a contrast."
+   },
+   {
+    "s": "Wir bleiben heute zu Hause, ___ es regnet stark.",
+    "a": "denn",
+    "o": [
+     "aber",
+     "weil",
+     "denn",
+     "oder"
+    ],
+    "en": "We are staying at home today because it is raining heavily.",
+    "why": "The conjunction denn introduces the reason with the verb second (es regnet); weil would need the verb at the end."
+   },
+   {
+    "s": "Ich esse gern Fisch, ___ mein Bruder mag ihn nicht.",
+    "a": "aber",
+    "o": [
+     "weil",
+     "oder",
+     "denn",
+     "aber"
+    ],
+    "en": "I like eating fish, but my brother does not like it.",
+    "why": "The two statements contrast, so aber; denn would wrongly give a reason."
+   },
+   {
+    "s": "Fährst du mit dem Zug ___ nimmst du das Auto?",
+    "a": "oder",
+    "o": [
+     "oder",
+     "denn",
+     "aber",
+     "weil"
+    ],
+    "en": "Are you going by train or are you taking the car?",
+    "why": "Two possibilities are offered, so oder, while aber would express contrast."
    }
   ],
   "formal-sie-vs-du": [
@@ -1519,6 +4507,90 @@
     ],
     "en": "Hello Tim, how old are you?",
     "why": "Tim is a friend addressed with informal du, and sein takes the form bist with du; sind would be for Sie."
+   },
+   {
+    "s": "Herr Müller, wo wohnen ___?",
+    "a": "Sie",
+    "o": [
+     "du",
+     "Sie",
+     "ihr",
+     "es"
+    ],
+    "en": "Mr Müller, where do you live?",
+    "why": "Addressing Herr Müller formally needs Sie with the plural verb wohnen, not du."
+   },
+   {
+    "s": "Lena, kommst ___ heute zur Party?",
+    "a": "du",
+    "o": [
+     "Sie",
+     "ihr",
+     "du",
+     "wir"
+    ],
+    "en": "Lena, are you coming to the party today?",
+    "why": "Lena is a friend and kommst is the du form, so du, not Sie."
+   },
+   {
+    "s": "Frau Schmidt, was ___ Sie am Wochenende?",
+    "a": "machen",
+    "o": [
+     "machst",
+     "macht",
+     "mache",
+     "machen"
+    ],
+    "en": "Mrs Schmidt, what are you doing at the weekend?",
+    "why": "Formal Sie takes the third person plural verb, so machen, not machst."
+   },
+   {
+    "s": "Entschuldigung, Herr Keller, ___ Sie aus Wien?",
+    "a": "sind",
+    "o": [
+     "sind",
+     "seid",
+     "bist",
+     "ist"
+    ],
+    "en": "Excuse me, Mr Keller, are you from Vienna?",
+    "why": "Sie always takes sind, whereas bist belongs to du."
+   },
+   {
+    "s": "Tom, woher ___ du?",
+    "a": "kommst",
+    "o": [
+     "kommt",
+     "kommst",
+     "kommen",
+     "komme"
+    ],
+    "en": "Tom, where do you come from?",
+    "why": "With du the verb ends in -st, so kommst, not kommen which goes with Sie."
+   },
+   {
+    "s": "Guten Tag, Frau Berger. Wie geht es ___?",
+    "a": "Ihnen",
+    "o": [
+     "dir",
+     "mir",
+     "Ihnen",
+     "euch"
+    ],
+    "en": "Good day, Mrs Berger. How are you?",
+    "why": "Formal address uses Ihnen, so Ihnen, while dir is the informal form."
+   },
+   {
+    "s": "Hallo Mia, wie geht es ___?",
+    "a": "dir",
+    "o": [
+     "Ihnen",
+     "ihm",
+     "euch",
+     "dir"
+    ],
+    "en": "Hello Mia, how are you?",
+    "why": "Mia is a friend, so the informal dir is used, not the formal Ihnen."
    }
   ],
   "gern-lieber-preference": [
@@ -1557,6 +4629,90 @@
     ],
     "en": "My sister really likes dancing.",
     "why": "To say someone enjoys an activity, German adds the adverb gern after the verb: Sie tanzt sehr gern. Mögen and liebt are verbs."
+   },
+   {
+    "s": "Lena schwimmt ___ im Meer als im Pool.",
+    "a": "lieber",
+    "o": [
+     "lieber",
+     "besser",
+     "gern",
+     "mehr"
+    ],
+    "en": "Lena prefers swimming in the sea to the pool.",
+    "why": "Comparing with als needs lieber, so lieber, not the plain gern."
+   },
+   {
+    "s": "Ich höre sehr ___ Jazz.",
+    "a": "gern",
+    "o": [
+     "lieber",
+     "gern",
+     "besser",
+     "mehr"
+    ],
+    "en": "I like listening to jazz a lot.",
+    "why": "Sehr gern is the normal way to say you like something, so gern; sehr lieber is wrong."
+   },
+   {
+    "s": "Max fährt ___ mit dem Rad als mit dem Bus.",
+    "a": "lieber",
+    "o": [
+     "gern",
+     "sehr",
+     "lieber",
+     "gut"
+    ],
+    "en": "Max prefers going by bike to going by bus.",
+    "why": "The als comparison calls for lieber, not gern."
+   },
+   {
+    "s": "Mia kocht sehr ___ für ihre Freunde.",
+    "a": "gern",
+    "o": [
+     "besser",
+     "mehr",
+     "lieber",
+     "gern"
+    ],
+    "en": "Mia really likes cooking for her friends.",
+    "why": "After sehr the adverb is gern, so gern, since lieber cannot follow sehr."
+   },
+   {
+    "s": "Ich esse ___ Brot als Kuchen.",
+    "a": "lieber",
+    "o": [
+     "lieber",
+     "gern",
+     "gut",
+     "sehr"
+    ],
+    "en": "I prefer eating bread to cake.",
+    "why": "Preference over something else with als needs lieber, not gern."
+   },
+   {
+    "s": "Meine Eltern wohnen ___ auf dem Land als in der Stadt.",
+    "a": "lieber",
+    "o": [
+     "gern",
+     "lieber",
+     "gut",
+     "viel"
+    ],
+    "en": "My parents prefer living in the country to the city.",
+    "why": "With als the preference form lieber is needed, so lieber, not gern."
+   },
+   {
+    "s": "Wir fahren im Sommer sehr ___ ans Meer.",
+    "a": "gern",
+    "o": [
+     "lieber",
+     "mehr",
+     "gern",
+     "besser"
+    ],
+    "en": "In summer we like going to the seaside a lot.",
+    "why": "Sehr gern expresses liking, so gern; lieber needs a comparison and cannot follow sehr."
    }
   ],
   "es-gibt-accusative": [
@@ -1595,6 +4751,66 @@
     ],
     "en": "Is there a bank here?",
     "why": "After gibt es the noun is accusative; Bank is feminine, and its accusative indefinite article stays eine."
+   },
+   {
+    "s": "In meiner Stadt gibt es ___ Park.",
+    "a": "einen",
+    "o": [
+     "ein",
+     "einem",
+     "eine",
+     "einen"
+    ],
+    "en": "There is a park in my town.",
+    "why": "Es gibt takes the accusative and Park is masculine, so einen, not ein."
+   },
+   {
+    "s": "Gibt es hier in der Nähe ___ Apotheke?",
+    "a": "eine",
+    "o": [
+     "eine",
+     "ein",
+     "einen",
+     "einer"
+    ],
+    "en": "Is there a pharmacy nearby?",
+    "why": "Apotheke is feminine, so the accusative is eine, not einen."
+   },
+   {
+    "s": "In unserem Dorf gibt es leider ___ Kino.",
+    "a": "kein",
+    "o": [
+     "keinen",
+     "kein",
+     "keine",
+     "keins"
+    ],
+    "en": "Unfortunately there is no cinema in our village.",
+    "why": "Kino is neuter, so the accusative of kein is kein, not keinen."
+   },
+   {
+    "s": "Neben der Schule gibt es ___ Café.",
+    "a": "ein",
+    "o": [
+     "einen",
+     "eine",
+     "ein",
+     "einem"
+    ],
+    "en": "Next to the school there is a cafe.",
+    "why": "Café is neuter, so the accusative stays ein, not einen."
+   },
+   {
+    "s": "Auf diesem Platz gibt es leider ___ Brunnen.",
+    "a": "keinen",
+    "o": [
+     "kein",
+     "keinem",
+     "keine",
+     "keinen"
+    ],
+    "en": "Unfortunately there is no fountain on this square.",
+    "why": "Brunnen is masculine, so the accusative is keinen, not kein."
    }
   ],
   "perfekt-haben-regular": [
