@@ -264,123 +264,568 @@
  },
  "time-clock": {
   "t": "Cách nói giờ và phút: 時・分",
-  "x": "Nói giờ bằng 時 và phút bằng 分: \"三時十五分\" (3 giờ 15). Dùng \"半\" để nói giờ rưỡi và \"午前/午後\" để chỉ trước/sau 12 giờ trưa. Cách đọc đặc biệt: 四時 よじ, 七時 しちじ, 九時 くじ; 分 được đọc là ふん hoặc ぷん: いっぷん, さんぷん, ろっぷん. Ví dụ: \"七時半\", \"午後二時\"."
+  "x": "Nói giờ bằng \"時\" và phút bằng \"分\": \"三時十五分\" (3:15). Thêm \"半\" cho rưỡi và \"午前/午後\" cho sáng/chiều. Để nói bây giờ là mấy giờ, kết bằng \"です\": \"今、八時半です\" (Bây giờ là 8:30). Để nói khi nào hành động xảy ra, đặt trợ từ \"に\" sau giờ: \"六時に起きます\" (Tôi dậy lúc sáu giờ). Cách đọc bất quy tắc: 四時 là よじ, 七時 しちじ, 九時 くじ, và 分 đổi giữa ふん và ぷん (いっぷん, ろっぷん). Lỗi hay gặp là dùng を hoặc が sau giờ. Lưu ý \"三十分\" có thể gọi là \"半分\" của một giờ.",
+  "mw": [
+   "です là đuôi giống động từ để nêu giờ, và を không thay được vì giờ không phải tân ngữ.",
+   "Giờ của hành động cần trợ từ に, còn が dành cho chủ ngữ nên không nên theo sau giờ ở đây.",
+   "で đánh dấu nơi chốn hay phương tiện, không phải thời gian, nên giờ bắt đầu như 二時 cần に thay vì で."
+  ],
+  "ow": {
+   "が": "Trong các câu này が sẽ đánh dấu chủ ngữ, nhưng giờ không phải chủ ngữ cũng không phải đuôi nêu giờ; ở đây cần です hoặc に.",
+   "します": "します nghĩa là làm việc gì đó, và nó không nêu giờ hay đánh dấu lúc hành động xảy ra nên không hợp các chỗ trống này.",
+   "で": "で đánh dấu nơi chốn hay phương tiện của hành động, không phải thời điểm, nên không theo sau 六時 hay 二時 trong các câu về giờ này.",
+   "へ": "へ đánh dấu hướng đến một nơi nên không đánh dấu giờ bắt đầu; từ đúng ở đây là に.",
+   "ます": "ます là đuôi động từ và không gắn vào giờ trần như 三時十五分 hay 八時半; câu cần です để nêu giờ.",
+   "を": "を đánh dấu tân ngữ trực tiếp, và giờ không phải thứ bị tác động nên sai trong tất cả các câu này.",
+   "三倍": "三倍 nghĩa là gấp ba, nhưng ba mươi phút là một nửa giờ nên cho phân số sai ở đây.",
+   "二倍": "二倍 nghĩa là gấp đôi, nhưng ba mươi phút chỉ là một nửa của sáu mươi phút nên ngược với quan hệ thật.",
+   "全部": "全部 nghĩa là toàn bộ, nhưng ba mươi phút chỉ là một phần của một giờ nên không phải đáp án trong câu này."
+  }
  },
  "dates-days": {
   "t": "Ngày tháng và các thứ trong tuần",
-  "x": "Ngày tháng dùng 月 (tháng) và 日 (ngày): \"五月三日\" (ngày 3 tháng 5). Các thứ trong tuần: 月曜日, 火曜日, 水曜日, 木曜日, 金曜日, 土曜日, 日曜日. Ngày 1 đến 10 và các ngày 14, 20, 24 có cách đọc đặc biệt: ついたち, ふつか, みっか, よっか, はつか. Ví dụ: \"今日は月曜日です\", \"誕生日は十月十日です\"."
+  "x": "Ngày tháng dùng \"月\" (tháng) và \"日\" (ngày): \"五月三日\" (ngày 3 tháng 5). Các thứ trong tuần kết thúc bằng \"曜日\": 月曜日, 火曜日, 水曜日, 木曜日, 金曜日, 土曜日, 日曜日. Để nói ngày hay thứ, kết câu bằng \"です\": \"明日は金曜日です\" (Ngày mai là thứ Sáu). Ngày 1 đến 10, cộng với 14, 20 và 24, đọc bất quy tắc: ついたち, ふつか, みっか, よっか, はつか. Đừng đọc \"二日\" là ににち; đúng là ふつか. Người học hay gắn を hoặc ます vào ngày, nhưng ngày là danh từ nên theo sau là です. Sau 月曜日 là 火曜日, và sau ngày 1 là ngày 2.",
+  "mw": [
+   "Ngày tháng là danh từ nên ます không thể theo sau, và です là cách kết thúc bình thường khi nói ngày.",
+   "Ngày 2 là ふつか chứ không phải ににち, vì các ngày từ 1 đến 10 có cách đọc đặc biệt phải học thuộc.",
+   "Thêm を sau ngày hay thứ sẽ đánh dấu nhầm nó là tân ngữ; câu chỉ cần です."
+  ],
+  "ow": {
+   "が": "が đánh dấu chủ ngữ và không thể kết thúc câu nói về ngày hay thứ, nên không hợp với các chỗ trống này.",
+   "します": "します nghĩa là làm, và nó không phải cách nói ngày hay thứ, nên làm các câu này vô nghĩa.",
+   "ます": "ます là đuôi động từ, nhưng 月曜日 hay 十月十日 là danh từ nên không gắn vào được; cần です.",
+   "ません": "ません là đuôi phủ định của động từ, không thể theo sau danh từ như 金曜日; nó còn phủ nhận ngày thay vì nêu ngày.",
+   "を": "を đánh dấu tân ngữ, nhưng ngày hay thứ ở đây là điều được nêu ra, nên を làm câu sai ngữ pháp.",
+   "一日": "一日 là ngày 1, nhưng câu nói hôm nay đã là ngày 1 rồi, nên ngày mai không thể trùng ngày đó.",
+   "三日": "三日 là ngày 3, sẽ bỏ qua ngày 2; ngày mai sau ngày 1 là ngày 2, nên đáp án này nhảy quá một ngày.",
+   "四日": "四日 là ngày 4, cách ngày 1 ba ngày, nên quá xa để là ngày mai trong các câu này.",
+   "土曜日": "土曜日 là thứ Bảy, đến sau thứ Sáu, không phải ngay sau 月曜日, nên sai khi cần ngày sau 月曜日.",
+   "日曜日": "日曜日 là Chủ nhật, ngày trước thứ Hai theo lịch Nhật, nên không phải ngày tiếp sau thứ Hai.",
+   "水曜日": "水曜日 là thứ Tư, hai ngày sau thứ Hai; nó đúng trong câu あさっては nhưng ở đây chỉ 火曜日 mới đến ngay sau."
+  }
  },
  "counter-tsu": {
   "t": "ひとつ・ふたつ: đếm kiểu thuần Nhật",
-  "x": "Các số đếm thuần Nhật dùng để đếm đồ vật nói chung từ một đến mười: \"ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお\". Đặt số đếm sau danh từ chỉ vật và trợ từ: \"りんごを三つください\" (Cho tôi ba quả táo). Ví dụ: \"ひとつください\", \"二つあります\"."
+  "x": "Số đếm thuần Nhật dùng cho đồ vật nói chung đến mười: \"ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお\". Đặt số sau vật và trợ từ: \"りんごを三つください\" (Cho tôi ba quả táo). Câu tồn tại cũng tương tự: \"机の上にりんごが四つあります\" (Có bốn quả táo trên bàn). Đơn vị \"つ\" hợp với vật tròn hoặc nhỏ như trái cây, bánh, nắm cơm. Không thay bằng đơn vị đặc biệt ở đây: 人 cho người, 本 cho vật dài, 枚 cho vật phẳng, 匹 cho động vật nhỏ, 冊 cho sách. Khi không chắc, dùng \"つ\".",
+  "mw": [
+   "人 đếm người, nên dùng cho táo hay bánh nghe như đếm người; hãy dùng つ cho đồ vật nói chung.",
+   "Thêm を sau số đếm, như 三つを, là không tự nhiên khi số đếm đã đứng ngay trước ください.",
+   "匹 đếm động vật nhỏ, nên bánh được đếm bằng つ chứ không bao giờ bằng 匹."
+  ],
+  "ow": {
+   "三人": "三人 đếm ba người, nhưng trong câu về táo các vật là trái cây nên nó coi chúng nhầm là người.",
+   "三本": "三本 đếm vật dài mảnh như bút chì hay chai, nhưng táo thì tròn nên không hợp với câu này.",
+   "三枚": "三枚 đếm vật phẳng như giấy hay vé, mà quả táo thì không phải, nên sai trong câu về táo.",
+   "二人": "二人 đếm hai người, mà bánh hay trứng không phải người, nên sai trong các câu về bánh và trứng.",
+   "二冊": "二冊 đếm sách và tạp chí, nhưng bánh và trứng là thức ăn nên không dùng được trong các câu này.",
+   "二匹": "二匹 đếm động vật nhỏ như mèo, nên sẽ nghĩa là hai con vật; bánh và trứng cần つ.",
+   "二枚": "二枚 đếm vật phẳng như đĩa hay áo sơ mi, mà bánh hay trứng không phải tấm phẳng nên sai ở đây.",
+   "五人": "五人 đếm năm người, nhưng nắm cơm là thức ăn nên sai trong câu về おにぎり.",
+   "五本": "五本 đếm vật hình trụ dài, mà nắm cơm không dài nên không hợp với câu này.",
+   "五枚": "五枚 đếm vật phẳng, nhưng nắm cơm không phải tấm phẳng nên sai trong câu về おにぎり.",
+   "六人": "六人 đếm sáu người, nhưng quýt là trái cây nên sai trong câu về みかん.",
+   "六匹": "六匹 đếm động vật nhỏ, nên sẽ nghĩa là sáu sinh vật trong hộp; quýt cần つ.",
+   "六枚": "六枚 đếm vật phẳng, nhưng quýt thì tròn nên không hợp với câu về みかん.",
+   "四人": "四人 đếm bốn người, nhưng những quả táo trên bàn là đồ vật nên sai trong câu này.",
+   "四本": "四本 đếm vật dài mảnh, nhưng táo thì tròn nên không dùng được cho táo trên bàn.",
+   "四枚": "四枚 đếm vật phẳng như tờ giấy, mà táo không phẳng nên sai trong câu về cái bàn."
+  }
  },
  "counter-people": {
   "t": "〜人: đếm người",
-  "x": "Đếm người bằng \"人\" (にん): \"三人\" (さんにん), nhưng \"一人\" đọc là ひとり và \"二人\" là ふたり. Bốn người là よにん. \"家族は四人です\" (Gia đình tôi có bốn người). Hỏi bằng \"何人\". Ví dụ: \"五人います\", \"何人ですか\"."
+  "x": "Đếm người bằng \"人\" (にん) sau số: \"三人\" (さんにん), \"五人\" (ごにん). Hai trường hợp bất quy tắc: \"一人\" đọc là ひとり và \"二人\" là ふたり. Bốn người là \"四人\" (よにん), không bao giờ là しにん. Đơn vị đếm thường đứng sau danh từ và trợ từ: \"学生が三人います\" (Có ba học sinh). Hỏi bằng \"何人\" (なんにん): \"何人ですか\" (Mấy người?). Không dùng \"つ\" hay \"匹\" cho người; động vật dùng \"匹\", như \"犬が一匹います\" (Có một con chó). Hỏi về gia đình: \"何人家族ですか\" (Gia đình bạn có mấy người?).",
+  "mw": [
+   "Cách đọc của 一人 là ひとり và 二人 là ふたり; 'ichinin' và 'ninin' là sai.",
+   "Bốn người đọc là よにん; しにん không dùng, nên người học phải học thuộc cách đọc này.",
+   "Số và đơn vị đếm đứng sau danh từ và trợ từ của nó, không đứng trước danh từ như trong tiếng Anh."
+  ],
+  "ow": {
+   "一つ": "一つ là đơn vị đếm chung cho đồ vật nên không đếm người được; trong うちには犬が___います (một con chó) người nói đếm người nên đơn vị phải là 人.",
+   "一本": "一本 đếm vật dài mảnh như bút hay chai, không đếm người; trong うちには犬が___います (một con chó) người nói đếm người nên đơn vị phải là 人.",
+   "三つ": "三つ là đơn vị đếm chung cho đồ vật nên không đếm người được; trong 教室に学生が___います (học sinh) người nói đếm người nên đơn vị phải là 人.",
+   "三本": "三本 đếm vật dài mảnh như bút hay chai, không đếm người; trong 教室に学生が___います (học sinh) người nói đếm người nên đơn vị phải là 人.",
+   "三枚": "三枚 đếm vật phẳng như giấy hay vé, không đếm người; trong 教室に学生が___います (học sinh) người nói đếm người nên đơn vị phải là 人.",
+   "二つ": "二つ là đơn vị đếm chung cho đồ vật nên không đếm người được; trong 私には兄が___います (anh trai) người nói đếm người nên đơn vị phải là 人.",
+   "二匹": "二匹 đếm động vật nhỏ như chó mèo, không đếm người; trong 私には兄が___います (anh trai) người nói đếm người nên đơn vị phải là 人.",
+   "二本": "二本 đếm vật dài mảnh như bút hay chai, không đếm người; trong 私には兄が___います (anh trai) người nói đếm người nên đơn vị phải là 人.",
+   "五匹": "五匹 đếm động vật nhỏ như chó mèo, không đếm người; trong きのう、お客さんが___来ました (khách) người nói đếm người nên đơn vị phải là 人.",
+   "五本": "五本 đếm vật dài mảnh như bút hay chai, không đếm người; trong きのう、お客さんが___来ました (khách) người nói đếm người nên đơn vị phải là 人.",
+   "五枚": "五枚 đếm vật phẳng như giấy hay vé, không đếm người; trong きのう、お客さんが___来ました (khách) người nói đếm người nên đơn vị phải là 人.",
+   "十匹": "十匹 đếm động vật nhỏ như chó mèo, không đếm người; trong このクラスには学生が___います (học sinh) người nói đếm người nên đơn vị phải là 人.",
+   "十本": "十本 đếm vật dài mảnh như bút hay chai, không đếm người; trong このクラスには学生が___います (học sinh) người nói đếm người nên đơn vị phải là 人.",
+   "十枚": "十枚 đếm vật phẳng như giấy hay vé, không đếm người; trong このクラスには学生が___います (học sinh) người nói đếm người nên đơn vị phải là 人.",
+   "四つ": "四つ là đơn vị đếm chung cho đồ vật nên không đếm người được; trong 家族は___です (thành viên gia đình) người nói đếm người nên đơn vị phải là 人.",
+   "四本": "四本 đếm vật dài mảnh như bút hay chai, không đếm người; trong 家族は___です (thành viên gia đình) người nói đếm người nên đơn vị phải là 人.",
+   "四枚": "四枚 đếm vật phẳng như giấy hay vé, không đếm người; trong 家族は___です (thành viên gia đình) người nói đếm người nên đơn vị phải là 人.",
+   "一人": "一人 (ひとり) đúng cho một người, nhưng うちには犬が___います đếm một con chó, tức động vật, nên ở đây cần 一匹."
+  }
  },
  "counter-basic": {
   "t": "〜枚・〜本・〜個",
-  "x": "Chọn loại từ đếm theo hình dạng: \"枚\" cho vật phẳng (giấy, vé), \"本\" cho vật dài (bút, chai), \"個\" cho vật riêng lẻ, thường là vật nhỏ hoặc có hình khối. \"ペンを二本買いました\" (Tôi đã mua hai cây bút). Từ đếm đứng sau số. Ví dụ: \"切符を三枚\", \"卵を六個\"."
+  "x": "Chọn đơn vị đếm theo hình dạng của vật. \"枚\" dùng cho vật phẳng như giấy, vé, đĩa; \"本\" cho vật dài mảnh như bút, ô, chai; \"個\" cho vật nhỏ tròn hoặc gọn như trứng, táo. Mẫu câu: danh từ, trợ từ, số cộng đơn vị đếm: \"ペンを二本買いました\" (Tôi đã mua hai cây bút), \"切符を三枚ください\" (Cho tôi ba tấm vé). Động vật dùng \"匹\": \"かえるが二匹います\" (Có hai con ếch). Lỗi hay gặp là lẫn hình dạng, ví dụ dùng \"本\" cho giấy.",
+  "mw": [
+   "Dùng 枚 cho bút là sai vì bút dài và mảnh nên đi với 本.",
+   "Dùng 本 cho vé là sai vì vé phẳng nên đi với 枚.",
+   "Đặt số và đơn vị đếm sau danh từ và trợ từ; đơn vị đếm phải hợp với hình dạng của vật."
+  ],
+  "ow": {
+   "人": "人 đếm người; ở các câu này vật cần đếm là bút, vé, trứng, giấy, ô hoặc ếch nên 人 không bao giờ hợp.",
+   "冊": "冊 đếm vật đóng thành quyển như sách, vở; không món nào ở đây (bút, vé, ếch) là sách nên sai.",
+   "匹": "匹 đếm động vật nhỏ; chỉ đúng với かえる trong 池にかえるが二___います và sai với bút, vé, trứng, giấy hay ô.",
+   "本": "本 đếm vật dài mảnh; đúng với ペン và 傘 nhưng sai với vé phẳng, giấy, trứng tròn hay con ếch.",
+   "杯": "杯 đếm cốc, ly đồ uống; trứng trong 卵を六___買いました không phải chất lỏng đựng trong cốc nên cần 個.",
+   "枚": "枚 đếm vật phẳng; đúng với 切符 và 紙 nhưng sai với bút, ô, trứng và ếch vì chúng dài, tròn hoặc là động vật."
+  }
  },
  "suki-kirai": {
   "t": "好き・嫌い・上手・下手",
-  "x": "Các từ chỉ cảm xúc và kỹ năng này là tính từ đuôi な đi với が: \"私は音楽が好きです\" (Tôi thích âm nhạc), \"弟は歌が上手です\". Nói 'rất thích' bằng \"大好き\" và 'ghét' bằng \"嫌い\". Đối tượng của sở thích hoặc kỹ năng trong các cấu trúc này đi với が, không dùng を. Ví dụ: \"料理が下手です\", \"犬が嫌いです\"."
+  "x": "好き, 嫌い, 上手 và 下手 là tính từ đuôi な, và điều được thích hay làm giỏi được đánh dấu bằng \"が\", không phải を: \"私は音楽が好きです\" (Tôi thích âm nhạc), \"弟は歌が上手です\" (Em trai tôi hát giỏi). Trước です dùng gốc trần: \"上手です\", không bao giờ \"上手なです\" hay \"上手のです\". Nói 'rất thích' bằng \"大好き\" và 'ghét' bằng \"嫌い\": \"犬が嫌いです\" (Tôi ghét chó). Người học hay dùng を vì trong tiếng Anh 'like' là ngoại động từ, nhưng tiếng Nhật ở đây cần が.",
+  "mw": [
+   "Đối tượng của 好き và 嫌い đi với が, không phải を, dù 'like' trong tiếng Anh nhận tân ngữ trực tiếp.",
+   "Tính từ đuôi な như 上手 đứng thẳng trước です; thêm な hay の trước です là sai.",
+   "Ghét cũng đi với が: nói 犬が嫌いです, không phải 犬を嫌いです, giống như 好き."
+  ],
+  "ow": {
+   "で": "で đánh dấu nơi chốn hay phương tiện của hành động; với 好き, 嫌い, 上手 và 大好き điều được thích hay làm giỏi đi với が nên で sai trong các câu này.",
+   "と": "と nghĩa là 'và' hoặc 'cùng với'; nó không đánh dấu đối tượng của cảm xúc hay kỹ năng trong 野菜___嫌いです hay サッカー___大好きです, nơi cần が.",
+   "に": "に đánh dấu thời gian, đích hoặc nơi chốn; trong 私は音楽___好きです và 父は車の運転___上手です đối tượng của cảm xúc hay kỹ năng đi với が, không phải に.",
+   "へ": "へ đánh dấu hướng di chuyển; không có gì di chuyển trong câu thích âm nhạc hay lái xe giỏi nên へ không nối được với 好き hay 上手.",
+   "上手": "上手 chỉ đúng khi kết thúc câu, như 弟は歌が___です; nó không hợp ở chỗ trống trợ từ, và chỗ trống cuối cần 嫌い.",
+   "上手な": "上手な là dạng bổ nghĩa đứng trước danh từ, như 上手な人; trong 弟は歌が___です nó đứng trước です nên cần 上手 trần.",
+   "上手に": "上手に là dạng phó từ, như 上手に歌う; trong 弟は歌が___です vị ngữ cần 上手 thường trước です, không phải phó từ.",
+   "上手の": "上手の sai vì 上手 là tính từ đuôi な và không đi với の; trước です nó chỉ là 上手, như 弟は歌が上手です.",
+   "便利": "便利 nghĩa là tiện lợi; 私は虫が___です theo sau bởi だから、見たくないです cần cảm giác tiêu cực về côn trùng nên 便利 vô nghĩa.",
+   "好き": "好き nghĩa là thích; trong 私は虫が___です, mệnh đề sau 'nên tôi không muốn nhìn' cho thấy sự ghét nên cần 嫌い, không phải 好き."
+  }
  },
  "greetings-set": {
   "t": "Cách nói cố định và lời chào",
-  "x": "Hãy học những cách nói và lời chào này theo từng cụm hoàn chỉnh: \"おはようございます\" (chào buổi sáng), \"こんにちは\" (xin chào), \"こんばんは\" (chào buổi tối), \"ありがとうございます\" (cảm ơn), \"すみません\" (xin lỗi, xin phép), \"いただきます\" trước khi ăn, \"ごちそうさまでした\" sau khi ăn. Ví dụ: \"どういたしまして\", \"お願いします\"."
+  "x": "Lời chào là cụm cố định, nên hãy học cả cụm và gắn với tình huống. Buổi sáng nói \"おはようございます\" (chào buổi sáng); buổi tối \"こんばんは\" (chào buổi tối) và \"おやすみなさい\" (chúc ngủ ngon, chỉ khi đi ngủ). Trước bữa ăn nói \"いただきます\" (xin mời), sau bữa \"ごちそうさまでした\" (cảm ơn vì bữa ăn). Rời nhà là \"いってきます\" (con đi đây), về nhà là \"ただいま\" (con về rồi). Lỗi thường gặp là dùng đúng từ nhưng sai lúc, như nói \"こんばんは\" vào bữa sáng. Đáp lại lời cảm ơn nói \"どういたしまして\" (không có chi).",
+  "mw": [
+   "Mỗi lời chào gắn với một thời điểm hay hành động; 'こんばんは' dành cho buổi tối nên không dùng chào ai vào buổi sáng.",
+   "Các cụm khi ăn đi thành cặp: 'いただきます' trước khi ăn và 'ごちそうさまでした' sau khi ăn, không bao giờ đảo lại.",
+   "Rời nhà và về nhà dùng hai cụm khác nhau: 'いってきます' khi đi ra ngoài, 'ただいま' khi bạn trở về."
+  ],
+  "ow": {
+   "いただきます": "Câu này chỉ nói ngay trước khi ăn hoặc uống. Trong các câu này không ai đang ăn nên nó không hợp với buổi sáng, lời đáp cảm ơn, giờ đi ngủ hay lúc về đến nhà.",
+   "いってきます": "Đây là lời nói khi rời nhà, như 'con đi đây'. Trong các câu này người ta đang về nhà hoặc gặp ai đó nên sai chiều.",
+   "おはよう": "Đây là dạng thân mật của chào buổi sáng, dùng giữa bạn bè và gia đình. Lời đáp cảm ơn ở đây cần cụm khác, và 'おはよう' cũng thiếu ございます lịch sự.",
+   "おはようございます": "Lời chào buổi sáng lịch sự này chỉ hợp câu ở nơi làm việc buổi sáng. Lúc đi ngủ, sau lời cảm ơn hay khi về nhà thì chào buổi sáng vô nghĩa.",
+   "おやすみなさい": "Câu này nghĩa là chúc ngủ ngon và chỉ nói khi chia tay để đi ngủ. Nó không hợp với bữa ăn, lần gặp đầu hay lời đáp cảm ơn trong các câu này.",
+   "こんばんは": "Câu này chào ai đó vào buổi tối. Câu buổi sáng ở chỗ làm cần lời chào buổi sáng, còn câu giờ đi ngủ cần lời chia tay để ngủ, không phải lời chào.",
+   "ごちそうさま": "Đây là dạng ngắn, thân mật nói sau khi ăn xong. Trong các câu này không ai ăn xong nên không hợp, và cũng không hợp lần gặp đầu.",
+   "ごちそうさまでした": "Câu này nói sau khi ăn xong. Trước khi ăn câu cần cụm ngược lại nên sai lúc và lạc chỗ ở đây.",
+   "ただいま": "Câu này nói khi về đến nhà. Nó không hợp với lời chào buổi sáng, bữa ăn, lời đáp cảm ơn hay giờ đi ngủ trong các câu này vì không ai đang về nhà.",
+   "はじめまして": "Câu này chỉ dùng cho lần gặp đầu tiên. Trong các câu này mọi người đã quen nhau nên không hợp với tình huống buổi sáng, đi ngủ hay cảm ơn."
+  }
  },
  "sentence-order": {
   "t": "Trật tự từ: động từ đứng cuối câu",
-  "x": "Trong trật tự câu cơ bản, động từ đứng ở cuối câu. Thời gian và nơi chốn đứng trước, rồi đến tân ngữ, rồi động từ, và trợ từ cho biết vai trò của từng từ: \"私は毎日学校で日本語を勉強します\". Chủ đề với は thường mở đầu câu. Các thành phần khác có thể đổi vị trí, nhưng động từ vẫn ở cuối. Ví dụ: \"私は朝ご飯を食べます\"."
+  "x": "Trong tiếng Nhật động từ luôn đứng cuối, và các trợ từ cho biết vai trò của từng từ. Thứ tự điển hình là chủ đề, thời gian, nơi chốn, người cùng làm, tân ngữ, rồi động từ: \"私は毎日学校で日本語を勉強します\" (Mỗi ngày tôi học tiếng Nhật ở trường). Dùng \"で\" cho nơi diễn ra hành động, \"を\" cho tân ngữ và \"と\" cho người cùng làm, như \"友達と公園へ行きました\" (Tôi đã đi công viên với bạn). Các phần giữa có thể đổi chỗ, nhưng động từ không bao giờ rời cuối câu. Người học hay bắt chước thứ tự tiếng Anh và đặt động từ sớm, hoặc dùng 'が' ở chỗ tân ngữ cần 'を'. So sánh 'に', đánh dấu nơi đến hoặc thời gian.",
+  "mw": [
+   "Động từ phải ở cuối câu; đặt nó trước tân ngữ như tiếng Anh làm câu sai ngữ pháp.",
+   "Tân ngữ của động từ như 'học' đi với 'を'; 'が' dành cho chủ ngữ nên không đánh dấu được điều được học.",
+   "Nơi diễn ra hành động đi với 'で', không phải 'に'; 'に' dành cho sự tồn tại hay nơi đến, nên 'uống cà phê ở nhà' cần 'で'."
+  ],
+  "ow": {
+   "が": "Trợ từ này đánh dấu chủ ngữ, không phải vai trò được hỏi. Ở đây chỗ trống cần tân ngữ, người cùng làm hoặc nơi diễn ra hành động, và dấu chủ ngữ sẽ làm hỏng các nghĩa này.",
+   "で": "Trợ từ này đánh dấu nơi diễn ra hành động hoặc phương tiện. Nó chỉ hợp các câu có nơi chốn; chỗ trống là tân ngữ hay người cùng làm thì cho nghĩa sai.",
+   "と": "Trợ từ này nghĩa là 'cùng với' hay 'và' cho người cùng làm. Nó chỉ hợp khi có bạn cùng tham gia; chỗ khác, như tân ngữ của học hay nấu, thì vô nghĩa.",
+   "に": "Trợ từ này đánh dấu thời gian, nơi đến hoặc nơi có vật. Không câu nào ở đây dùng nó, vì chỗ trống là tân ngữ, người cùng làm hoặc nơi diễn ra hành động.",
+   "へ": "Trợ từ này đánh dấu hướng di chuyển, như 'về phía'. Trong các câu này chỗ trống không phải hướng nên xung đột với các động từ học, nấu, xem và đợi.",
+   "を": "Trợ từ này đánh dấu tân ngữ trực tiếp. Nó chỉ hợp khi có vật bị tác động; chỗ trống là người cùng làm hay nơi diễn ra hành động thì không dùng được."
+  }
  },
  "frequency-adverbs": {
   "t": "よく・ときどき・あまり・ぜんぜん",
-  "x": "Trạng từ chỉ tần suất đứng trước động từ: \"よく\" (thường), \"ときどき\" (thỉnh thoảng), \"あまり\" và \"ぜんぜん\" (đi với phủ định: không nhiều, hoàn toàn không), \"いつも\" (luôn luôn). \"私はあまりテレビを見ません\" (Tôi không thường xem ti vi). Ví dụ: \"よく行きます\", \"全然食べません\"."
+  "x": "Phó từ chỉ tần suất đứng ngay trước động từ và cho biết bạn làm việc gì thường xuyên đến đâu. \"いつも\" (luôn luôn), \"よく\" (thường) và \"ときどき\" (thỉnh thoảng) đi với động từ khẳng định: \"よく図書館へ行きます\" (Tôi thường đến thư viện). \"あまり\" (không thường lắm) và \"全然\" (hoàn toàn không) phải theo sau bằng động từ phủ định: \"あまりテレビを見ません\" (Tôi không xem tivi nhiều). \"めったに\" (hiếm khi) mạnh hơn cũng đi với phủ định. Lỗi hay gặp là dùng động từ khẳng định sau 'あまり' hoặc '全然'. Ngoài ra 'とても' nghĩa là 'rất' chỉ mức độ, không phải tần suất.",
+  "mw": [
+   "'あまり' và '全然' luôn cần động từ phủ định; đuôi khẳng định như 'ます' sau chúng là lỗi kinh điển của người học.",
+   "'よく' cần động từ khẳng định để nghĩa là 'thường'; với 'ません' nó sẽ mang nghĩa khác, nên giữ động từ khẳng định.",
+   "Phó từ tần suất đứng trước động từ; đặt 'よく' sau 'ます' ở cuối câu là không tự nhiên trong tiếng Nhật."
+  ],
+  "ow": {
+   "あまり": "Từ này nghĩa là 'không thường lắm' và cần động từ phủ định. Trong các câu khẳng định về đi thường xuyên hay uống cà phê thường xuyên, nó xung đột với 'ます' nên sai.",
+   "ぜひ": "Từ này nghĩa là 'nhất định' và diễn đạt mong muốn hay lời mời, không phải tần suất. Nó không hợp với các câu thói quen như không xem tivi, không bao giờ ăn thịt hay thường đến thư viện.",
+   "とても": "Từ này nghĩa là 'rất' và chỉ mức độ, không phải tần suất. Nó không chỉ được tần suất, và với các câu thói quen phủ định hay câu 'thường' thì vô nghĩa.",
+   "どんどん": "Từ này nghĩa là 'nhanh chóng' hay 'liên tiếp', tức nhịp độ thay đổi. Nó không diễn đạt thói quen xảy ra thường đến đâu nên không hợp câu thói quen nào.",
+   "めったに": "Từ này nghĩa là 'hiếm khi' và cần động từ phủ định. Trong câu về cà phê, động từ khẳng định và người nói uống thường xuyên nên mâu thuẫn với nghĩa.",
+   "決して": "Từ này là 'không bao giờ' mạnh dùng với phủ định và câu khẳng định dứt khoát. Trong các câu 'thường' khẳng định nó xung đột, và quá cứng cho những thói quen đời thường ở đây."
+  }
  },
  "degree-adverbs": {
   "t": "とても・すこし・たくさん",
-  "x": "\"とても\" (rất) đứng trước tính từ: \"とてもおいしいです\". \"すこし\" (một chút) có thể bổ nghĩa tính từ hoặc động từ; \"たくさん\" (nhiều) thường bổ nghĩa động từ: \"京都にはお寺がたくさんあります\" (Ở Kyoto có nhiều chùa). Ví dụ: \"少し高いです\", \"たくさん食べます\"."
+  "x": "Phó từ chỉ mức độ nói mức hoặc số lượng, và đứng ngay trước từ mà chúng bổ nghĩa. \"とても\" (rất) làm mạnh tính từ: \"この料理はとてもおいしいです\" (Món này rất ngon). \"少し\" (một chút) làm nhẹ tính từ hoặc động từ: \"少し待ってください\" (Xin đợi một chút). \"たくさん\" (nhiều) đếm vật và không đi với の: \"お寺がたくさんあります\" (Có nhiều ngôi chùa). Đừng dùng とても cho 'nhiều'. \"全然\" và \"あまり\" cần đuôi phủ định: \"全然ありません\" (Hoàn toàn không có). So sánh 少し (một chút) với あまり (không nhiều).",
+  "mw": [
+   "全然 và あまり phải kết thúc bằng dạng phủ định; với あります thì câu sai.",
+   "とても nghĩa là 'rất' cho tính từ; muốn nói 'nhiều thứ' hãy dùng たくさん."
+  ],
+  "ow": {
+   "あまり": "あまり nghĩa là 'không... lắm' và cần đuôi phủ định, nhưng các câu này kết thúc bằng あります hay です nên mâu thuẫn; nó cũng không diễn đạt được 'hoàn toàn không có'.",
+   "とても": "とても nghĩa là 'rất' và đứng trước tính từ; nó không thể nói 'nhiều' trước あります, và quá mạnh để nghĩa là 'một chút' hay nghĩa 'không hề' của số không yên.",
+   "どんどん": "どんどん nghĩa là 'nhanh chóng, ngày càng' và mô tả sự thay đổi liên tục; nó không có nghĩa 'hoàn toàn không' trong câu về tiền, nên không tự nhiên.",
+   "ほとんど": "ほとんど nghĩa là 'hầu hết' hoặc, với phủ định, 'hầu như không'; nó không hợp với 'nhiều ngôi chùa', 'rất đẹp' hay 'đợi một chút' và sai với đuôi khẳng định.",
+   "全然": "全然 nghĩa là 'hoàn toàn không' và đòi đuôi phủ định; sẽ sai trước あります hay おいしいです, và trong 'đợi một chút' nó mâu thuẫn với lời nhờ.",
+   "少し": "少し nghĩa là 'một chút' và quá yếu cho 'nhiều ngôi chùa', 'rất ngon' hay 'nhiều bài tập', và trong câu về số không yên nó cho nghĩa mâu thuẫn.",
+   "決して": "決して nghĩa là 'không bao giờ, tuyệt đối không' và cần đuôi phủ định mạnh; các câu ở đây là khẳng định nên sai ngữ pháp, và nghe cứng, lạc chỗ."
+  }
  },
  "motion-ni-iku": {
   "t": "行く・来る・帰る",
-  "x": "Ba động từ chỉ sự di chuyển cơ bản: 行く (đi khỏi đây), 来る (đến đây) và 帰る (trở về, về nhà). Nơi đến được đánh dấu bằng に hoặc へ: \"毎晩、八時に家へ帰ります\" (Tối nào tôi cũng về nhà lúc tám giờ). Dạng lịch sự: 行きます, 来ます, 帰ります. Ví dụ: \"学校へ行きます\", \"日本へ来ました\"."
+  "x": "Ba động từ chuyển động cơ bản dùng chung một mẫu: nơi chốn + に hoặc へ + động từ. \"行く\" (đi) di chuyển ra xa người nói, \"来る\" (đến) di chuyển về phía người nói, và \"帰る\" (về) là trở lại nhà hay nơi của mình. Ví dụ: \"明日、日本へ行きます\" (Ngày mai tôi sẽ đi Nhật), \"友達が私のうちに来ます\" (Bạn tôi sẽ đến nhà tôi), \"八時に家へ帰ります\" (Tôi về nhà lúc tám giờ). Quá khứ là 行きました, 来ました, 帰りました. Lỗi thường gặp là đánh dấu nơi đến bằng を; hãy dùng に hoặc へ. Đừng dùng 行く cho việc về nhà; 帰る mới hợp.",
+  "mw": [
+   "Nơi đến đi với に hoặc へ, không phải を, khi dùng các động từ chuyển động này.",
+   "Dùng 帰る để nói về nhà; 行く chỉ nói đi ra xa."
+  ],
+  "ow": {
+   "作ります": "作ります nghĩa là 'làm, chế tạo' và không phải động từ chuyển động nên không đi với nơi đến như 家へ; các câu điền chỗ trống cần động từ đi, đến hoặc về.",
+   "書きました": "書きました nghĩa là 'đã viết' và không hợp với nơi đến có へ hay に; các câu này, như đi học bằng xe buýt, cần động từ chuyển động.",
+   "書きます": "書きます nghĩa là 'viết' và không thể theo sau 日本へ hay うちに; các câu về đi hay đến cần 行く, 来る hoặc 帰る.",
+   "聞きます": "聞きます nghĩa là 'nghe, hỏi' và không tả việc di chuyển đến 家; thói quen về nhà khoảng mười giờ của người bố cần 帰ります nên đây sai.",
+   "見ます": "見ます nghĩa là 'nhìn, xem'; nó đi với tân ngữ đánh dấu bằng を và không thể theo sau 家へ, nên hỏng câu 'về nhà lúc tám giờ'.",
+   "読みました": "読みました nghĩa là 'đã đọc' và là hành động quá khứ trên văn bản; nó không đi với nơi đến như 学校へ nên không hoàn thành câu về xe buýt.",
+   "読みます": "読みます nghĩa là 'đọc' và cần vật để đọc, không phải nơi chốn; nó không điền được chỗ trống sau 私のうちに trong câu về người bạn.",
+   "食べました": "食べました nghĩa là 'đã ăn' và không tả việc di chuyển đến công ty; câu về Tanaka ở 会社に cần 来ました.",
+   "食べます": "食べます nghĩa là 'ăn' và không thể theo sau 家へ hay うちに; các câu này cần động từ chuyển động nên nó không hợp.",
+   "飲みました": "飲みました nghĩa là 'đã uống' và đi với đồ uống làm tân ngữ, không phải nơi đến; nó không nói được sáng nay bạn đến trường thế nào.",
+   "飲みます": "飲みます nghĩa là 'uống' và không hợp sau 日本へ hay 私のうちに; các câu đi và đến cần 行きます hoặc 来ます."
+  }
  },
  "polite-style-intro": {
   "t": "Thể lịch sự です・ます",
-  "x": "Thể lịch sự dùng です và ます ở cuối câu. Đây là cách nói phù hợp khi giao tiếp với người lạ, thầy cô và trong cửa hàng. Chào bằng \"はじめまして\" (Rất vui được gặp) và kết thúc phần giới thiệu bằng \"どうぞよろしくお願いします\". Ví dụ: \"私は田中です\", \"お願いします\"."
+  "x": "Văn phong lịch sự kết thúc câu bằng です hoặc ます. Dùng です sau danh từ và tính từ: \"私は山田です\" (Tôi là Yamada), \"趣味は水泳です\" (Sở thích của tôi là bơi lội). Dùng ます sau động từ; quá khứ là ました và phủ định là ません: \"昨日、来ました\" (Hôm qua tôi đã đến). Cụm cố định \"どうぞよろしくお願いします\" (Xin được giúp đỡ) kết thúc phần giới thiệu; お願い là danh từ còn します là động từ lịch sự. Văn phong này an toàn với người lạ, thầy cô và ở cửa hàng. Lỗi hay gặp là gắn ます vào danh từ, hoặc dùng thì hiện tại cho việc đã xảy ra. Đừng dùng ください cho lời chào này.",
+  "mw": [
+   "ます chỉ gắn vào động từ; danh từ như 山田 cần です.",
+   "Việc đã xảy ra xong cần ました, không phải ます hiện tại."
+  ],
+  "ow": {
+   "ありがとう": "ありがとう nghĩa là 'cảm ơn' và là cách nói riêng; nó không thay được お願い trong lời chào cố định よろしくお願いします nên cụm bị hỏng.",
+   "ありました": "ありました là quá khứ của 'có, tồn tại' và không thể theo sau お願い; câu kết 'mong được giúp đỡ' cần します nên đây sai.",
+   "お願いし": "お願いし chỉ là gốc và chưa đủ trước します; thêm vào sẽ ra お願いしします, không phải từ, nên lời chào hỏng.",
+   "ください": "ください nghĩa là 'xin hãy cho' và theo sau lời nhờ có て; nó không đứng trước します trong よろしく___します vì cụm cố định dùng お願い.",
+   "しました": "しました là thì quá khứ, 'đã làm'; câu về ba tháng tới hướng về tương lai nên します hiện tại mới đúng, quá khứ là sai.",
+   "します": "します đúng sau お願い cho lời chào, nhưng nó không thể theo sau danh từ như 山田 hay 水泳 nơi cần です, và không nghĩa là 'đã đến' cho việc đến trong quá khứ.",
+   "ない": "ない là phủ định thân mật; nó xung đột với văn phong lịch sự và không thể theo sau お願い nên lời giới thiệu thành câu lạ và thiếu lịch sự.",
+   "ました": "ました đánh dấu hành động quá khứ nên hợp với 'hôm qua đã đến', nhưng không theo sau được danh từ như 山田 hay 水泳, và sai với lời chào hướng về tương lai お願い.",
+   "ましょう": "ましょう nghĩa là 'hãy cùng' hoặc lời rủ; nó không nêu danh tính, việc đến trong quá khứ hay lời nhờ nên hỏng từng câu tự giới thiệu này.",
+   "ます": "ます là đuôi động từ lịch sự hiện tại và chỉ gắn vào động từ; sau danh từ như 山田 hay 水泳 thì sai ngữ pháp, và cho 'hôm qua đã đến' cần ました quá khứ.",
+   "ません": "ません là phủ định lịch sự, nhưng các câu này nêu sự việc hay lời nhờ, không phải phủ nhận, nên nó mâu thuẫn với nghĩa dự định và sai ở mỗi chỗ trống."
+  }
  },
  "te-form-request": {
   "t": "Cách tạo thể て",
-  "x": "Thể て dùng để nối các hành động và nhờ vả. Động từ nhóm II (Ichidan) bỏ る và thêm て: \"食べる → 食べて\". Động từ nhóm I (Godan) đổi đuôi: う・つ・る → \"って\", ぬ・ぶ・む → \"んで\", く → \"いて\", ぐ → \"いで\", す → \"して\". Bất quy tắc: する → \"して\", 来る → \"来て\", 行く → \"行って\". Ví dụ: \"飲んでください\", \"書いてください\"."
+  "x": "Thể \"て\" nối động từ và, với \"ください\", tạo lời nhờ lịch sự. Động từ nhóm II bỏ る: \"開ける → 開けて\" (mở). Động từ nhóm I đổi theo đuôi: う・つ・る → \"って\" (\"待つ → 待って\", đợi), ぬ・ぶ・む → \"んで\" (\"読む → 読んで\", đọc), く → \"いて\" (\"書く → 書いて\", viết), ぐ → \"いで\", す → \"して\". Bất quy tắc: \"する → して\", \"来る → 来て\", và \"行く → 行って\" là ngoại lệ. Lỗi thường gặp là dùng て trần sau む hay ぶ, như \"読てください\" sai. So thể て trần với \"ください\" (xin hãy làm) và mệnh lệnh thô như \"飲め\".",
+  "mw": [
+   "Với động từ む, ぶ và ぬ đuôi thành んで, nên 読む là 読んで, không phải 読て.",
+   "Với động từ く đuôi thành いて, nên 書く là 書いて; んで thuộc về む, ぶ, ぬ.",
+   "Với động từ つ đuôi thành って, nên 待つ là 待って; chỉ て trần là không đủ."
+  ],
+  "ow": {
+   "いて": "いて chỉ là đuôi của động từ く; ở đây các động từ là 休む, 取る, 待つ và 読む, và trong 書い___ gốc đã kết thúc bằng い nên いて không điền được.",
+   "た": "た là đuôi quá khứ thường và không nối với ください được; lời nhờ cần thể て nên 休んだください hay 取ったください sẽ sai ngữ pháp.",
+   "って": "って dành cho động từ う, つ, る; nó chỉ hợp với 待つ ở câu cuối, còn 休む và 読む cần んで, trong khi 開け, 書い và 取っ đã có sẵn âm biến đổi.",
+   "て": "て trần theo sau các gốc đã thành hình như 開け, 書い và 取っ; sau ん (休ん, 読ん) nó phải thành で, và 待 cần って nên て sai ở đó.",
+   "で": "で theo sau gốc ん như 休ん hay 読ん; sau 開け, 書い và 取っ cần て thường, và 待 cần って nên で sai ở các câu đó.",
+   "んで": "んで là đuôi của động từ む, ぶ, ぬ; trong các câu này 待つ là động từ つ cần って, và các gốc như 書い và 取っ đã mang sẵn biến âm."
+  }
  },
  "te-iru-progress": {
   "t": "ている: hành động đang diễn ra",
-  "x": "Thể て của động từ kết hợp với \"いる\" (lịch sự: \"います\") chỉ hành động đang diễn ra: \"今、本を読んでいます\" (Bây giờ tôi đang đọc sách). Trong văn nói, い thường bị bỏ: \"読んでる\". Thêm từ chỉ thời gian như 今 để nhấn mạnh thời điểm. Ví dụ: \"雨が降っています\", \"電話しています\"."
+  "x": "Động từ thể て cộng \"います\" diễn tả hành động đang diễn ra: \"今、本を読んでいます\" (Bây giờ tôi đang đọc sách). Tạo thể て trước rồi thêm います: \"降る → 降っています\" (trời đang mưa), \"寝る → 寝ています\" (đang ngủ). Tiến hành trong quá khứ là \"ていました\" (đã đang làm). Khi nói, い thường bị lược: \"読んでる\". Thêm 今 để nhấn mạnh thời điểm. Lỗi thường gặp: bỏ mất て, như \"読んいます\", hoặc dùng \"てあります\" vốn tả trạng thái đã chuẩn bị, không phải hành động đang diễn ra. 'is doing' trong tiếng Anh tương ứng với mẫu này.",
+  "mw": [
+   "Thể て phải đứng trước います; 読んいます bỏ mất で nối 読ん và います.",
+   "Sau gốc む, ぶ, ぬ chỗ nối là でいます, nên 遊んでいます chứ không phải 遊んています.",
+   "Dùng thể て của chính động từ: 降る thành 降っています, không bao giờ 降るいます."
+  ],
+  "ow": {
+   "した": "した là quá khứ thường của する; trước います cần thể て して cho việc nấu ăn đang diễn ra, nên 料理をした います không phải thể tiếp diễn đúng ngữ pháp.",
+   "しに": "しに nghĩa là 'để làm' và chỉ mục đích của việc đi; 料理をしにいます sẽ nghĩa là 'ở đó để nấu', không phải mẹ đang nấu bây giờ.",
+   "する": "する là thể từ điển và không nối thẳng với います được; hành động đang diễn ra cần thể て して trước います trong câu nấu ăn.",
+   "たいます": "たいます không phải dạng thật; たい nghĩa là 'muốn' và đi với です, còn thể tiếp diễn cần て cộng います nên 洗ったいます và 降ったいます sai.",
+   "てあります": "てあります tả trạng thái do hành động có chủ ý của ai đó để lại, như 'đã được đặt sẵn'; nó không nghĩa là hành động đang diễn ra nên 寝てあります hay 降ってあります sai cho các sự việc này.",
+   "ていました": "ていました là tiếp diễn quá khứ 'đã đang làm'; câu có 今 và nói 'ngay bây giờ' nên cần います hiện tại, và gốc 読ん cũng cần で.",
+   "ています": "ています hợp với 寝, 洗っ và 降っ, nhưng sau gốc ん của 読ん và 遊ん cần でいます có âm đục nên ています sai ở hai câu đó.",
+   "であります": "であります là 'là' trang trọng, cứng, nối danh từ; nó không tạo thể tiếp diễn nên 読んであります không phải 'đang đọc' và không hợp cảnh.",
+   "でいます": "でいます thuộc về sau gốc ん như 読ん và 遊ん; sau 寝, 洗っ và 降っ cần ています thường nên でいます sai ở các câu đó.",
+   "でした": "でした là quá khứ của です, không phải đuôi động từ; 遊んでした không nghĩa là 'đang chơi bây giờ' và xung đột với từ hiện tại 今.",
+   "でしょう": "でしょう nghĩa là 'có lẽ' và nêu phỏng đoán; nó không tả điều đang xảy ra bây giờ, và 遊んでしょう không phải thể tiếp diễn đúng.",
+   "るいます": "るいます không phải dạng thật; đuôi る từ điển không gắn với います được nên 洗るいます hay 降るいます sai trong các câu này."
+  }
  },
  "te-iru-state": {
   "t": "ている: trạng thái sau hành động và thói quen",
-  "x": "Với một số động từ, ている chỉ trạng thái sau một hành động hoặc sự thay đổi hoặc thói quen thay vì hành động đang diễn ra: \"東京に住んでいます\" (Tôi sống ở Tokyo), \"結婚しています\" (Tôi đã kết hôn), \"毎日走っています\" (Ngày nào tôi cũng chạy bộ). Các động từ chỉ thay đổi như 知る, 持つ, 着る, 住む thường như vậy. Ví dụ: \"眼鏡をかけています\", \"犬を飼っています\"."
+  "x": "Với một số động từ, ている chỉ trạng thái kết quả của một hành động, hoặc thói quen, không phải đang diễn ra: \"東京に住んでいます\" (Tôi sống ở Tokyo), \"結婚しています\" (Tôi đã kết hôn), \"窓が開いています\" (Cửa sổ đang mở). Các động từ chỉ sự thay đổi như 知る, 持つ, 着る và 住む hoạt động như vậy. Dùng dạng \"ます\" trơn sẽ gợi hành động tương lai: \"知ります\" nghĩa là 'tôi sẽ biết', còn \"知っています\" nghĩa là 'tôi biết'. Lỗi thường gặp: ngoại động từ \"開けています\" nói ai đó đang mở; muốn chỉ trạng thái hãy dùng nội động từ \"開いています\". So với \"結婚します\" (Tôi sẽ kết hôn).",
+  "mw": [
+   "住みます là hành động tương lai hay trơn, nên nơi bạn đang sống hiện giờ dùng 住んでいます.",
+   "知ります nghĩa là 'tôi sẽ biết'; điều bạn biết lúc này dùng 知っています.",
+   "開けています đi với người đang mở; trạng thái kết quả cần 開いています."
+  ],
+  "ow": {
+   "たいです": "たいです nghĩa là 'muốn' và nêu mong muốn; 結婚したいです nói ai đó muốn kết hôn, không phải trạng thái hiện tại trong câu, và 知りたいです nghĩa là 'muốn biết'.",
+   "たいます": "たいます không phải dạng thật; たい đi với です nên 働いたいます hay 知ったいます không diễn đạt được trạng thái và sai ngữ pháp ở đây.",
+   "ています": "ています đúng sau 結婚し, かぶっ, 働い, 開い và 知っ, nhưng 住ん đuôi ん và phải thành でいます có âm đục nên ています sai ở câu đầu.",
+   "でありました": "でありました là quá khứ trang trọng, cứng của 'là' nối danh từ; 住んでありました không nói 'tôi sống ở Tokyo' và xung đột với thì hiện tại.",
+   "でいます": "でいます theo sau gốc ん như 住ん; sau 結婚し, かぶっ, 働い, 開い và 知っ cần ています thường nên でいます sai ở các câu đó.",
+   "にいます": "にいます nói 'ở tại một nơi' và theo sau danh từ; sau gốc 住ん nó không thành ngữ pháp nên 住んにいます không cho 'tôi sống ở Tokyo'.",
+   "ましょう": "ましょう nghĩa là 'cùng làm nhé' và tạo lời rủ; 結婚しましょう hay 知りましょう gợi hành động cần làm, không phải trạng thái hiện tại mà mỗi câu báo.",
+   "ます": "ます cho hành động hiện tại hay tương lai lịch sự: 結婚します là 'sẽ kết hôn' và 知ります là 'sẽ biết', nên ます không nêu tình trạng hiện tại ở đây.",
+   "ません": "ません là phủ định lịch sự; 知りません nói 'tôi không biết' và 結婚しません 'tôi sẽ không kết hôn', đảo ngược các trạng thái khẳng định mà các câu này tả.",
+   "るいます": "るいます không phải dạng thật; đuôi る từ điển không gắn với います được nên 働るいます hay 知るいます sai trong các câu này."
+  }
  },
  "te-mo-ii": {
   "t": "てもいい: cho phép",
-  "x": "\"て-form + もいいです\" dùng để xin hoặc cho phép: \"写真を撮ってもいいですか\" (Tôi chụp ảnh được không?). Đáp \"はい、いいですよ\" hoặc từ chối bằng \"すみません、ちょっと…\". Trong văn nói thân mật chỉ cần \"いい?\". Ví dụ: \"入ってもいいです\", \"座ってもいいですか\"."
+  "x": "\"て-form + もいいです\" xin hoặc cho phép: \"写真を撮ってもいいですか\" (Tôi chụp ảnh được không?). Tạo thể て trước rồi thêm も. Sau động từ ぐ, ぬ, ぶ, む thể て có âm đục nên も thành でも: \"読んでもいいですか\" (Tôi đọc được không?). Đáp \"はい、いいですよ\" hoặc từ chối nhẹ bằng \"すみません、ちょっと…\"; từ chối dứt khoát là \"いいえ、いけません\". Đừng dùng ては để cho phép: \"てはいけません\" là cấm, ngược nghĩa. Khi nói thân mật chỉ cần \"いい?\".",
+  "mw": [
+   "Mẫu cần thể て cộng も; dùng thể từ điển (撮る) là sai.",
+   "ては cấm còn も cho phép nên nhầm chúng sẽ đảo ngược nghĩa.",
+   "Động từ đuôi ぐ, ぬ, ぶ, む đi với で nên mẫu thành でもいい."
+  ],
+  "ow": {
+   "ては": "ては mở đầu lời cấm (ではいけません) hoặc điều kiện, nên trong các câu hỏi này nó biến lời xin phép thành lệnh cấm hoặc vô nghĩa.",
+   "ても": "ても đúng khi thể て của động từ kết thúc bằng て, nhưng sau 脱い (脱ぐ) cần でも có âm đục nên ても sai ở câu đó.",
+   "では": "では là dạng có âm đục của ては và mang nghĩa cấm hoặc chủ đề; nó không bao giờ nghĩa là cho phép, và các động từ này đều kết thúc bằng て.",
+   "でも": "でも chỉ đúng sau các động từ có âm đục như 脱いで; sau 撮っ, 開け, 使っ, 座っ và し cần ても thường nên でも sai ở đó.",
+   "ので": "ので nêu lý do ('vì') và không nối động từ với いいですか; nó không xin phép trong các câu hỏi này.",
+   "のに": "のに nghĩa là 'mặc dù' và chỉ sự đối lập; nó không gắn vào gốc thể て hay tạo lời xin như 'Tôi ... được không?'."
+  }
  },
  "te-wa-ikenai": {
   "t": "てはいけない: cấm",
-  "x": "\"て-form + はいけません\" nói rằng điều gì không được phép: \"ここで食べてはいけません\" (Không được ăn ở đây). Rất thường gặp trên biển báo và trong quy định. Trong văn nói có thể rút gọn thành \"ちゃいけない\". Câu đáp cho \"てもいいですか\" có thể là \"いいえ、いけません\". Ví dụ: \"入ってはいけません\", \"触ってはいけません\"."
+  "x": "\"て-form + はいけません\" nói rằng điều gì không được phép: \"ここで食べてはいけません\" (Không được ăn ở đây). Thường gặp trên biển báo và quy định. Sau động từ ぐ, ぬ, ぶ, む thể て có âm đục nên は theo sau で: \"泳いではいけません\" (Không được bơi). Khi nói nó rút gọn thành \"ちゃいけない\" (và \"じゃいけない\" sau で). Đây là câu trả lời dứt khoát cho \"てもいいですか\": \"いいえ、いけません\". Đừng nhầm với \"ないといけません\" (Bạn phải làm), nghĩa vụ ngược nghĩa, và đừng thay は bằng も.",
+  "mw": [
+   "Thay は bằng も cho nghĩa 'dù', không phải lời cấm.",
+   "Động từ đuôi ぐ, ぬ, ぶ, む cần で nên 泳いて sai và 泳いで đúng.",
+   "ないといけません nghĩa là phải làm, nên nó biến lời cấm thành nghĩa vụ."
+  ],
+  "ow": {
+   "ては": "ては đúng sau động từ thể て như 食べ, 話し, 電話をし và 運転し, nhưng sai sau các gốc có âm đục 遊ん và 泳い, vốn cần では.",
+   "ても": "ても nghĩa là 'dù' hoặc cho phép với いい; ても いけません không phải lời cấm nên sai ở mọi câu ở đây.",
+   "でも": "でも nghĩa là 'ngay cả' hay 'dù' có âm đục; nó không tạo lời cấm, và 泳い cần では với は, không phải でも.",
+   "ないと": "ないと nghĩa là 'nếu không làm', nên ないといけません nói bạn phải làm; sau 食べ nó sẽ đòi điều ngược với quy tắc trên biển báo.",
+   "ば": "ば là đuôi điều kiện gắn vào hàng e (食べれば); sau các gốc động từ này nó không tạo từ hợp lệ và không tạo được lời cấm."
+  }
  },
  "nai-form": {
   "t": "Thể ない",
-  "x": "Thể ない là dạng phủ định ở thể thường. Nhóm II (Ichidan): bỏ る và thêm ない: \"食べる → 食べない\". Nhóm I (Godan): đổi âm cuối sang hàng あ rồi thêm ない: \"書く → 書かない\", \"飲む → 飲まない\"; う thành わ: \"買う → 買わない\". Bất quy tắc: する → しない, 来る → 来ない, ある → ない. Ví dụ: \"行かない\", \"見ない\"."
+  "x": "Thể ない là dạng phủ định thường. Động từ nhóm II bỏ る và thêm ない: \"食べる → 食べない\" (không ăn). Động từ nhóm I đổi âm cuối sang hàng あ: \"書く → 書かない\", \"飲む → 飲まない\"; う đổi thành わ: \"買う → 買わない\" (không mua). Bất quy tắc: \"する → しない\", \"来る → 来ない\" (đọc こない), và \"ある → ない\" (không phải あらない). Nó còn dùng trong các mẫu: \"吸わないでください\" (Xin đừng hút thuốc) và \"行かないと\" (nếu chúng ta không đi). Dùng ません khi nói lịch sự; ない dành cho văn phong thường.",
+  "mw": [
+   "Đừng thêm ない thẳng vào thể từ điển; 書くない là sai, âm cuối phải đổi trước.",
+   "Động từ đuôi う đổi thành わ, không phải あ, nên 買あない sai còn 買わない đúng.",
+   "Động từ nhóm II chỉ bỏ る; thêm ら sẽ ra dạng tự bịa như 食べらない."
+  ],
+  "ow": {
+   "ず": "ず là 'không có' trang trọng gắn thành ずに; nó không đi với でください, ように, うちに hay と trong các câu này nên không hợp.",
+   "なかった": "なかった là quá khứ phủ định thường ('đã không'); các câu này cần ない hiện tại trước でください, うちに, ように và と nên なかった sai.",
+   "ます": "ます là đuôi khẳng định lịch sự; trong 'cà phê không đường' nó sẽ nói 'cho đường vào' và không bổ nghĩa cho コーヒー được nên hỏng.",
+   "ません": "ません là phủ định lịch sự và kết thúc câu; nó không đứng được trước でください, うちに, ように, と hay danh từ nên cần ない thường."
+  }
  },
  "nai-de-kudasai": {
   "t": "ないでください: xin đừng",
-  "x": "\"ない form + でください\" nhờ ai đừng làm gì: \"ここで写真を撮らないでください\" (Xin đừng chụp ảnh ở đây). Nhẹ hơn てはいけません vì là lời nhờ. Ví dụ: \"忘れないでください\", \"走らないでください\"."
+  "x": "Gắn \"ないでください\" vào dạng phủ định thường (thể ない) của động từ để nhờ ai đừng làm gì: \"ここで写真を撮らないでください\" (Xin đừng chụp ảnh ở đây), \"約束を忘れないでください\" (Xin đừng quên lời hứa). Hãy tạo thể ない trước (撮る→撮ら, 話す→話さ, 入る→入ら), rồi thêm でください. Đây là lời nhờ lịch sự, nhẹ hơn \"てはいけません\" ('không được'), vốn nêu quy tắc. Lỗi thường gặp là dùng gốc ます hay ません trước ください. Nhớ rằng lời nhờ thường là \"ないで\", không phải \"なくて\".",
+  "mw": [
+   "Dùng thể ない (撮ら), không phải gốc ます (撮り), trước ないでください để tạo lời nhờ.",
+   "Lời nhờ phải là ないで cộng ください; なくて không thể theo sau bằng ください để nghĩa là 'xin đừng'.",
+   "ません là đuôi lịch sự và không thể theo sau bằng でください; hãy bắt đầu từ thể ない thường."
+  ],
+  "ow": {
+   "ず": "ず là dạng 'không làm' mang tính văn chương; trong các câu điền chỗ trống về ảnh, phòng và nhật ký này nó không nối với ください để tạo lời nhờ.",
+   "なくて": "なくて nghĩa là 'không làm, và...' và nối các mệnh đề; trước ください nó không tạo được 'xin đừng' trong câu nào ở đây.",
+   "なくては": "なくては mở đầu 'nếu không làm' và cần いけません sau nó; với ください thì sai trong các câu này.",
+   "ません": "ません là đuôi phủ định lịch sự của động từ; nó không đứng được trước ください nên các câu này cần ないで với thể ない."
+  }
  },
  "nakereba-naranai": {
   "t": "なければならない: phải",
-  "x": "Đổi phần đuôi ない của động từ thành \"なければならない\" (hoặc \"なければなりません\") để nói 'phải, bắt buộc': \"宿題を出さなければなりません\" (Tôi phải nộp bài tập). Các cách diễn đạt tương đương: \"なくてはいけない\" và cách rút gọn trong văn nói là \"なきゃ\". Nó diễn đạt nghĩa vụ, không phải lời khuyên. Ví dụ: \"行かなければなりません\", \"勉強しなければならない\"."
+  "x": "Bỏ い cuối của thể ない, thêm \"ければならない\" (lịch sự: \"なければなりません\") để nói 'phải': \"宿題を出さなければなりません\" (Tôi phải nộp bài tập), \"今日は早く帰らなければならない\" (Hôm nay tôi phải về sớm). Tạo như sau: 出す→出さ+なければ. Nó nêu nghĩa vụ hay sự cần thiết, không chỉ là lời khuyên. Các dạng gần là \"なくてはいけない\" và \"なきゃ\" thân mật. Dạng phủ định đối ứng là \"なくてもいい\" ('không cần'). Người học hay dùng nhầm ないで hoặc なくて thay cho なければ.",
+  "mw": [
+   "Động từ phải ở thể ない (出さ), không phải gốc ます (出し), trước なければならない.",
+   "なければ là dạng điều kiện cố định; ないで không thay được nó trước ならない hay なりません.",
+   "Nghĩa vụ cần なければ; なくても sẽ đảo thành 'không cần', nên hãy chọn cẩn thận."
+  ],
+  "ow": {
+   "ないで": "ないで nghĩa là 'mà không làm' hoặc 'xin đừng'; trước なりません trong các câu này nó không tạo mẫu 'phải'.",
+   "なくて": "なくて nối mệnh đề với 'không làm và...'; nó không đứng trước なりません hay ならない để diễn đạt 'phải' trong các câu này.",
+   "なくても": "なくても nghĩa là 'dù không làm' và đi với いい; trong các câu này nó sẽ đảo nghĩa vụ thành 'không cần' một cách sai lầm."
+  }
  },
  "nakute-mo-ii": {
   "t": "なくてもいい: không cần",
-  "x": "\"なくてもいいです\" nói rằng điều gì không cần thiết: \"明日は来なくてもいいです\" (Ngày mai bạn không cần đến). Đây là dạng đối lập với \"なければならない\". Ví dụ: \"急がなくてもいいです\", \"払わなくてもいいですよ\"."
+  "x": "Đổi い cuối của thể ない thành く, rồi thêm \"てもいい\" (lịch sự: \"なくてもいいです\") để nói điều gì không cần thiết: \"明日は来なくてもいいです\" (Ngày mai bạn không cần đến), \"急がなくてもいいですよ\" (Bạn không cần vội đâu). Tạo như sau: 来る→来ない→来なくても. Nó là mẫu đối lập của \"なければならない\" ('phải'), nên hai mẫu trái nghĩa nhau. Đừng dùng ないでも, và tránh なくては hay なくちゃ thân mật ở đây vì chúng thuộc mẫu 'phải'.",
+  "mw": [
+   "Dạng đúng là なくても; ないでも không dùng cho 'không cần' dù trông giống thể ない.",
+   "なくちゃ là dạng thân mật chỉ nghĩa vụ ('phải'); nó không thể theo sau bằng いいです để nói 'không cần'.",
+   "なくては dẫn đến いけません ('phải'); với いいです mẫu cần なくても để nghĩa là 'không cần'."
+  ],
+  "ow": {
+   "ないでも": "ないでも không phải mẫu tự nhiên; trong các câu về ngày nghỉ, thuốc hay trả tiền này, chỗ nối đúng trước いいです là なくても.",
+   "なくちゃ": "なくちゃ là 'phải' thân mật (なくてはいけない); trong các câu này nó sẽ nói điều ngược lại với 'bạn không cần'.",
+   "なくては": "なくては mở đầu mẫu 'phải' cần いけません hay ならない; trước いいです nó vô nghĩa trong các câu này."
+  }
  },
  "ta-form": {
   "t": "Thể た: dạng quá khứ ở thể thường",
-  "x": "Thể た là dạng quá khứ ở thể thường và có quy tắc biến âm giống thể て: て → た, で → だ. \"昨日は映画を見た\" (Hôm qua tôi đã xem phim), \"飲む → 飲んだ\", \"書く → 書いた\", \"行く → 行った\". Dùng trong văn nói thân mật, văn viết và trước một số mẫu câu cố định. Ví dụ: \"食べた\", \"来た\"."
+  "x": "Thể た là quá khứ thường. Tạo từ thể て bằng cách đổi て thành た và で thành だ: \"見る → 見た\", \"行く → 行った\", \"飲む → 飲んだ\", \"泳ぐ → 泳いだ\". Vậy \"昨日は映画を見た\" (Hôm qua tôi đã xem phim) và \"昨日はコーヒーを飲んだ\" (Hôm qua tôi đã uống cà phê). Động từ đuôi ぐ thành いだ, động từ đuôi む, ぬ, ぶ thành んだ, và く thành いた, trừ 行く là 行った. Đừng bao giờ thêm た vào thể từ điển (見るた). So với ます: quá khứ lịch sự là ました, còn た dùng khi thân mật hay viết.",
+  "mw": [
+   "Đừng gắn た vào thể từ điển; bỏ る và dùng biến đổi âm của thể て.",
+   "Biến âm ん (飲んで) tạo だ có âm đục chứ không phải た, và động từ ぐ cũng thành だ (泳いだ).",
+   "Động từ đuôi ぐ thành いだ ở quá khứ; いた thường chỉ thuộc về động từ đuôi く như 書く."
+  ],
+  "ow": {
+   "いた": "いた là quá khứ của động từ đuôi く như 書く; 泳ぐ đuôi ぐ nên quá khứ phải là いだ, không phải いた, trong câu về bơi.",
+   "た": "た chỉ đúng sau các biến âm không đục (見, 行っ, 買っ); sau ん (飲ん, 読ん) và いで phải là だ có âm đục.",
+   "だ": "だ theo sau ん hoặc い của động từ ぐ (飲ん, 読ん); sau 見, 行っ và 買っ nó sai và cần た thường.",
+   "った": "った dành cho động từ う, つ, る (買う → 買った); 泳ぐ đuôi ぐ nên 泳った không tạo được quá khứ, và nó còn lặp âm như 行っ.",
+   "て": "て là dạng nối, không phải quá khứ cuối câu; các câu này kết thúc bằng động từ quá khứ nên cần た hoặc だ.",
+   "で": "で là dạng nối cho ん và ぐ; nó không kết thúc câu quá khứ được, và các câu ở đây cần だ.",
+   "ない": "ない tạo phủ định, nhưng các câu này nói việc đã xảy ra nên cần đuôi quá khứ.",
+   "る": "る là đuôi từ điển hay hiện tại; gợi ý 昨日 (hôm qua) chỉ hành động đã xong nên 見る sai cho quá khứ.",
+   "んだ": "んだ là quá khứ của động từ む, ぶ, ぬ (飲む → 飲んだ); 泳ぐ là động từ ぐ và quá khứ của nó là 泳いだ nên 泳んだ sai."
+  }
  },
  "dictionary-form": {
   "t": "Thể từ điển: dạng phi quá khứ ở thể thường",
-  "x": "Dạng từ điển (động từ ở thể từ điển đều kết thúc bằng âm thuộc hàng う) là dạng phi quá khứ (hiện tại hoặc tương lai) ở thể thường và là dạng được ghi trong từ điển: \"私は毎朝コーヒーを飲む\" (Sáng nào tôi cũng uống cà phê). Văn nói thân mật và văn bản tường thuật dùng dạng này. Chuyển sang ます khi nói lịch sự. Ví dụ: \"食べる\", \"行く\"."
+  "x": "Thể từ điển là thì hiện tại và tương lai thể thường, và là dạng bạn thấy trong từ điển. Nó kết thúc bằng âm hàng u: \"飲む\", \"行く\", \"走る\", \"起きる\". Dùng cho thói quen và kế hoạch tương lai: \"私は毎朝コーヒーを飲む\" (Sáng nào tôi cũng uống cà phê), \"明日も六時に起きる\" (Mai tôi cũng dậy lúc sáu giờ). Đừng lẫn quá khứ た, phủ định ない, thể て hay gốc động từ (飲み): chúng đổi nghĩa hoặc làm câu dở dang. Thêm ます để nói lịch sự (飲みます). Các gợi ý như 毎朝, 毎晩, 今も và 明日 chỉ hành động lặp lại hoặc sắp tới.",
+  "mw": [
+   "Đừng thêm る vào gốc động từ nhóm phụ âm như 飲み; thể từ điển của 飲む đơn giản là 飲む.",
+   "Thói quen với 毎晩 (mỗi tối) cần thể hiện tại, không phải quá khứ た vốn tả sự việc đã xong.",
+   "Thể て không thể tự kết thúc câu thể thường; hãy kết câu bằng thể từ điển."
+  ],
+  "ow": {
+   "寝た": "寝た là quá khứ; với 今も毎晩 (bây giờ vẫn mỗi tối) câu nêu thói quen nên cần thể hiện tại 寝る.",
+   "寝て": "寝て là thể て nối câu; nó để câu dở dang, trong khi câu này phải kết thúc bằng 寝る.",
+   "寝ない": "寝ない nghĩa là 'không ngủ'; 必ず (nhất định) ở đây nói anh ấy có đi ngủ nên phủ định mâu thuẫn với nghĩa.",
+   "行かない": "行かない là phủ định; câu nói người nói thích trường và đi mỗi ngày nên phủ định là ngược nghĩa.",
+   "行き": "行き là gốc dùng trước ます hay たい; đứng một mình cuối câu thì 行き chưa đủ, cần 行く.",
+   "行った": "行った là quá khứ; với 今も毎日 (bây giờ vẫn mỗi ngày) người nói tả thói quen nên 行く mới đúng.",
+   "走った": "走った là quá khứ, nhưng 今も毎朝 (bây giờ vẫn mỗi sáng) tả thói quen đang tiếp diễn nên thể hiện tại 走る mới hợp.",
+   "走って": "走って là thể て và không thể kết thúc câu thể thường; thói quen được nêu bằng 走る.",
+   "走り": "走り là gốc động từ và cần ます hay đuôi khác; đứng một mình nó không kết thúc được câu.",
+   "起き": "起き chỉ là gốc; muốn nói 'tôi sẽ dậy' động từ cần đủ đuôi thể từ điển 起きる.",
+   "起きた": "起きた là quá khứ, nhưng 明日 (ngày mai) chỉ tương lai nên cần 起きる.",
+   "起きて": "起きて là thể て; nó cần thêm động từ sau, còn câu 明日も...六時に này kết thúc bằng 起きる.",
+   "飲まない": "飲まない là phủ định; người bố thích rượu mà vẫn uống bia nên phủ định nói ngược lại.",
+   "飲み": "飲み là gốc và không thể kết thúc câu thể thường; câu thói quen cần 飲む.",
+   "飲んだ": "飲んだ là quá khứ; 今でも毎晩 (đến nay vẫn mỗi tối) là thói quen hiện tại nên 飲んだ không hợp.",
+   "飲んで": "飲んで là thể て và không thể kết thúc câu; chỉ 飲む hợp với thói quen uống bia."
+  }
  },
  "koto-ga-dekiru": {
   "t": "ことができる: có thể làm",
-  "x": "\"Dictionary form + ことができる\" nghĩa là 'có thể làm' hay 'biết làm': \"私は泳ぐことができます\" (Tôi biết bơi). Nó cũng nói về khả năng xảy ra hoặc sự cho phép: \"ここで泳ぐことができます\". So với dạng khả năng 泳げる có cùng nghĩa nhưng thân mật hơn. Ví dụ: \"話すことができます\", \"読むことができません\"."
+  "x": "\"Dictionary form + ことができる\" nói rằng bạn có thể làm gì hoặc việc đó được phép: \"私は泳ぐことができます\" (Tôi biết bơi), \"ここで写真を撮ることができません\" (Ở đây không được chụp ảnh). Động từ giữ thể từ điển; ことが là cặp cố định vì できる dùng が để đánh dấu việc có thể làm. Phủ định dùng できません. Đừng đổi が thành を, に hay のに, và đừng đặt た quá khứ trước こと: \"泳いだことがある\" nghĩa là 'tôi đã từng bơi', một mẫu khác. Thể khả năng (泳げる) cùng nghĩa và thân mật hơn.",
+  "mw": [
+   "Dùng が, không phải を, trước できる: trong mẫu này việc có thể làm được đánh dấu bằng が.",
+   "Với động từ quá khứ, ことがある nghĩa là 'đã từng làm'; khả năng cần thể từ điển cộng ことができる.",
+   "のに nghĩa là 'mặc dù' hoặc 'để' và không thay được こと trong mẫu 'có thể làm'."
+  ],
+  "ow": {
+   "ことに": "ことに là mẫu khác ('quyết định', 'thật may là'); trước できます việc làm phải được đánh dấu bằng が nên ở đây không dùng được.",
+   "ことを": "ことを đánh dấu tân ngữ của các động từ như 知る hay 忘れる; できる đi với が nên ことを không thể nói 'biết bơi' trong các câu này.",
+   "のに": "のに nghĩa là 'mặc dù' hay 'để'; nó không nối động từ với できる thành 'có thể làm', nên mọi câu ở đây cần ことが.",
+   "のを": "のを danh từ hóa động từ làm tân ngữ (見るのを忘れた); できる không đi với tân ngữ đánh dấu bằng を nên ことが mới đúng ở đây."
+  }
  },
  "koto-ga-aru": {
   "t": "たことがある: đã từng làm",
-  "x": "\"た form + ことがある\" nói rằng bạn đã từng có trải nghiệm đó: \"富士山に登ったことがあります\" (Tôi đã từng leo núi Phú Sĩ). Phủ định là \"ことがありません\". Thường dùng với \"一度\" (một lần) hoặc \"まだ\" (chưa). Ví dụ: \"寿司を食べたことがあります\", \"北海道へ行ったことがありません\"."
+  "x": "\"た form + ことがある\" nói rằng bạn từng có một trải nghiệm vào lúc nào đó trong đời: \"富士山に登ったことがあります\" (Tôi đã từng leo núi Phú Sĩ). \"こと\" biến mệnh đề thành danh từ, còn \"が\" đánh dấu nó là điều tồn tại. Phủ định là \"ことがありません\": \"まだ飛行機に乗ったことがありません\" (Tôi chưa từng đi máy bay). Dùng \"一度\" (một lần) hoặc \"前に\" (trước đây) để nhấn mạnh. Đừng dùng cho một sự việc quá khứ cụ thể như 'hôm qua'; hãy nói \"昨日、映画を見ました\".",
+  "mw": [
+   "Động từ phải ở thể quá khứ thường (thể た), không phải thể từ điển; 'ことがある' sau động từ thể từ điển nghĩa là 'đôi khi'.",
+   "Mẫu này dành cho trải nghiệm đời người, nên thời điểm cụ thể như 'hôm qua' cần thì quá khứ thông thường.",
+   "Phủ định là ことがありません, với động từ giữ thể た đứng trước."
+  ],
+  "ow": {
+   "たところ": "'たところ' nghĩa là 'vừa mới làm' hoặc 'khi làm thì thấy'; trong các câu này cần từ こと để nói 'đã từng trải qua'.",
+   "たほど": "'ほど' nghĩa là 'khoảng' hay 'đến mức'; nó không biến động từ quá khứ thành trải nghiệm trong 'があります'.",
+   "たまで": "'まで' nghĩa là 'cho đến' hay 'ngay cả', nên sau động từ quá khứ trước があります ở đây nó vô nghĩa.",
+   "だけ": "'だけ' nghĩa là 'chỉ'; nó không danh từ hóa động từ, nên 'この歌は前に聞いただけがあります' không phải cụm trải nghiệm hợp lệ.",
+   "ところ": "'ところ' là danh từ chỉ nơi chốn hoặc thời điểm; trong 'った___があります' danh từ diễn đạt trải nghiệm phải là こと.",
+   "ところが": "'ところが' nghĩa là 'tuy nhiên' và mở đầu sự đối lập; nó không thay được ことが trong 'ありません' để nói chưa từng làm gì.",
+   "のが": "'のが' danh từ hóa động từ để nói thích hay khả năng, nhưng 'ことがある' là mẫu cố định cho trải nghiệm nên のがありません là sai ở đây.",
+   "ほど": "'ほど' nghĩa là 'khoảng' hay 'đến mức'; nó không nối động từ quá khứ với あります để diễn đạt trải nghiệm quá khứ.",
+   "まで": "'まで' nghĩa là 'cho đến' hay 'đến tận'; sau thể た cộng が nó không đánh dấu trải nghiệm nên câu hỏng.",
+   "もの": "'もの' là vật cụ thể hoặc từ chỉ lý do; trong các câu này cần danh từ trừu tượng こと để nói 'đã từng làm'.",
+   "ものが": "'ものが' chỉ vật thể có tồn tại; 'ありません' ở đây cần ことが để nghĩa là 'chưa từng làm'."
+  }
  },
  "tsumori-plan": {
   "t": "つもり: định làm",
-  "x": "\"Dictionary form + つもりです\" nêu kế hoạch hay ý định: \"来年、日本へ行くつもりです\" (Năm sau tôi định đi Nhật). Phủ định là \"ないつもりです\" hoặc \"つもりはありません\". Đây là quyết định cá nhân, chắc chắn hơn たい. Ví dụ: \"働くつもりです\", \"辞めないつもりです\"."
+  "x": "\"Dictionary form + つもりです\" nêu kế hoạch hay ý định chắc chắn: \"来年、日本へ行くつもりです\" (Năm sau tôi định đi Nhật). Kế hoạch phủ định dùng thể ない: \"明日は会社へ行かないつもりです\" (Ngày mai tôi không định đến công ty), hoặc \"つもりはありません\" để phủ nhận mạnh hơn. Đây là quyết định cá nhân, chắc hơn 'muốn' với たい. Chỉ dùng cho kế hoạch của mình hoặc khi hỏi người khác; động từ quá khứ đổi nghĩa thành 'giả vờ'. So với \"ところです\" (sắp làm ngay bây giờ).",
+  "mw": [
+   "Dùng thể từ điển hoặc ない trước つもり cho kế hoạch tương lai; dạng quá khứ như 行った đổi nghĩa thành 'tưởng là đã'.",
+   "Để nói 'không định', đặt ない trước つもり (行かないつもり), thay vì nói つもりがない trong văn nói thường.",
+   "つもり nêu ý định của chính bạn; hãy nói ở thể hiện tại, vì つもりでした nghĩa là kế hoạch đã bị bỏ hoặc thất bại."
+  ],
+  "ow": {
+   "ところ": "'ところ' nghĩa là 'sắp làm' ngay lúc này, không phải kế hoạch; với chuyến đi năm sau hay mục tiêu nghề nghiệp cần つもり.",
+   "ながら": "'ながら' nghĩa là 'trong khi làm' và nối hai hành động đồng thời; nó không kết thúc câu bằng です để nêu ý định.",
+   "ほか": "'ほか' nghĩa là 'khác' hay 'ngoài ra' (như ほかに); nó không theo sau 吸わない để nói 'tôi định không hút thuốc'.",
+   "より": "'より' nghĩa là 'hơn' và dùng để so sánh; sau động từ trước です nó không diễn đạt kế hoạch hay ý định."
+  }
  },
  "mae-ni": {
   "t": "前に: trước khi làm",
-  "x": "\"Dictionary form + 前に\" nghĩa là 'trước khi làm': \"寝る前に歯をみがきます\" (Tôi đánh răng trước khi đi ngủ). Với danh từ dùng の: \"食事の前に\". Động từ trước 前に luôn ở dạng từ điển, kể cả với việc đã xảy ra. Ví dụ: \"出かける前に\", \"三年前に\"."
+  "x": "\"Dictionary form + 前に\" nghĩa là 'trước khi làm': \"寝る前に歯をみがきます\" (Tôi đánh răng trước khi đi ngủ). Với danh từ, thêm の: \"試験の前に\" (trước kỳ thi). Động từ trước 前に giữ thể từ điển ngay cả khi cả câu ở quá khứ: \"日本へ来る前に、日本語を勉強しました\" (Tôi đã học tiếng Nhật trước khi đến Nhật). Sự việc nêu trước trong mệnh đề lại xảy ra sau. So với \"てから\" và \"後で\" tả việc xảy ra sau, và \"ながら\" tả việc đồng thời.",
+  "mw": [
+   "Động từ trước 前に luôn ở thể từ điển, kể cả khi câu chính ở thì quá khứ.",
+   "Thêm の giữa danh từ và 前に (食事の前に), vì danh từ không nối thẳng với 前 được.",
+   "Đừng dùng thể た trước 前に; 食べた前に là sai vì 前に chỉ hành động xảy ra sau."
+  ],
+  "ow": {
+   "たり": "'たり' liệt kê các hành động làm ví dụ ('làm những việc như A và B'); nó không thể nghĩa là 'trước' và không gắn vào mệnh đề như từ chỉ thời gian.",
+   "てから": "'てから' nghĩa là 'sau khi làm', đảo ngược thứ tự; các câu này cần hành động xảy ra trước động từ chính.",
+   "ながら": "'ながら' nghĩa là hai hành động cùng lúc; các câu này tả thứ tự nghiêm ngặt nên cần 'trước khi' (前に).",
+   "後で": "'後で' nghĩa là 'sau', ngược với 前に; ở đây hành động đầu phải đến trước hành động chính nên 後で là sai."
+  }
  },
  "ato-de": {
   "t": "てから・あとで: sau khi làm",
-  "x": "\"て-form + から\" và \"た form + あとで\" nghĩa là 'sau khi làm': \"ご飯を食べてから、出かけます\" (Sau khi ăn cơm, tôi sẽ ra ngoài). \"てから\" nhấn mạnh thứ tự các bước; \"あとで\" thì trung tính. Với danh từ dùng \"の後で\": \"食事の後で\". Ví dụ: \"宿題をしてから遊びます\", \"仕事のあとで会いましょう\"."
+  "x": "Cả hai đều nghĩa là 'sau khi làm'. \"て-form + から\" nhấn mạnh bước đầu đã xong hẳn rồi mới đến bước sau: \"手を洗ってから、ご飯を食べます\" (Rửa tay xong thì tôi ăn cơm). \"た-form + あとで\" là 'sau đó' trung tính: \"仕事が終わったあとで、飲みに行きましょう\" (Tan làm xong đi uống nhé). Với danh từ dùng \"の後で\": \"食事の後で\" (sau bữa ăn). Chỉ động từ cuối mới chia thì. Lỗi thường gặp: dùng thể từ điển trước \"あとで\", hoặc nhầm với \"まえに\" nghĩa là 'trước khi' và đi với thể từ điển.",
+  "mw": [
+   "Trước あとで động từ phải ở thể quá khứ た; thể từ điển 洗う sẽ cho thứ tự ngược lại.",
+   "から sau động từ thể từ điển nghĩa là 'vì'; muốn nói 'sau khi làm' cần thể て cộng から.",
+   "Với danh từ thường như 食事 phải thêm の trước あとで; danh từ không nối thẳng với あとで được."
+  ],
+  "ow": {
+   "たり": "たり liệt kê các hành động làm ví dụ (lúc thì thế này lúc thì thế kia); ở đây một bước rõ ràng nối tiếp bước kia nên không hợp.",
+   "た前に": "た前に không phải mẫu câu thật: 前に đi với thể từ điển (る前に) và ở đây nó nghĩa là 'trước', không phải 'sau'.",
+   "てから": "てから đúng khi bước đầu ở thể て, nhưng sau động từ quá khứ như 終わった hay 食べた thì てから không gắn được.",
+   "ながら": "ながら nghĩa là hai hành động cùng lúc; ở các câu này hành động đầu đã xong trước khi hành động sau bắt đầu.",
+   "まえに": "まえに nghĩa là 'trước khi'; ở đây hành động đầu xảy ra trước nên sẽ làm đảo ngược thứ tự sự việc.",
+   "ように": "ように nghĩa là 'để mà' hoặc 'nhằm'; nó diễn tả mục tiêu, không nói một hành động đã xong đứng trước hành động sau.",
+   "る前に": "る前に nghĩa là 'trước khi làm'; nó đảo ngược thứ tự, và cần động từ thể từ điển chứ không phải gốc động từ như trong các câu này."
+  }
  },
  "nagara": {
   "t": "ながら: vừa ... vừa ...",
-  "x": "\"Verb stem + ながら\" nghĩa là hai hành động xảy ra cùng lúc bởi cùng một người: \"音楽を聞きながら勉強します\" (Tôi vừa nghe nhạc vừa học). Hành động chính đứng sau cùng. Không dùng cho hai người khác nhau. Ví dụ: \"歩きながら話します\", \"食べながら見ます\"."
+  "x": "\"Verb stem + ながら\" nghĩa là một người làm hai việc cùng lúc, và việc chính đứng sau cùng: \"音楽を聞きながら勉強します\" (Tôi học bài trong khi nghe nhạc). Tạo gốc bằng cách bỏ ます: \"聞きます\" thành \"聞きながら\", \"食べます\" thành \"食べながら\". Đừng gắn vào thể từ điển hay thể て. Cả hai hành động phải cùng chủ ngữ, nên với hai người hãy dùng mẫu khác. Nó không dùng cho 'sau khi': so sánh \"食べてから\" (sau khi ăn). Ví dụ: \"歩きながら話します\" (Tôi nói chuyện trong khi đi bộ).",
+  "mw": [
+   "ながら gắn vào gốc ます (聞き), không gắn vào thể từ điển 聞く.",
+   "ながら nối hai hành động của cùng một người; chủ ngữ khác ở mệnh đề sau là sai.",
+   "ながら gắn thẳng vào gốc động từ; thể て 食べて không thể đặt trước nó."
+  ],
+  "ow": {
+   "あとで": "あとで nghĩa là 'sau'; trong các câu này hai hành động chồng lên nhau cùng lúc nên từ chỉ thứ tự là sai.",
+   "ために": "ために nghĩa là 'vì mục đích'; nó nêu mục tiêu, nhưng các câu này tả hai hành động xảy ra cùng nhau.",
+   "てから": "てから nghĩa là một hành động xong trước khi hành động sau; các câu này tả hành động đồng thời nên sai.",
+   "でも": "でも nghĩa là 'ngay cả' hoặc 'nhưng'; nó không nối hai hành động đồng thời của một người như trong các câu này.",
+   "ので": "ので nêu lý do ('vì'); các câu này không nêu lý do mà chỉ hai hành động cùng lúc.",
+   "まえに": "まえに nghĩa là 'trước khi'; các hành động ở đây xảy ra cùng nhau, không cái nào sớm hơn cái nào."
+  }
  },
  "te-connect": {
   "t": "Thể て: nối chuỗi hành động",
-  "x": "Thể て nối các hành động theo thứ tự xảy ra; chỉ động từ cuối cùng biểu thị thời gian và mức độ lịch sự: \"朝起きて、顔を洗って、朝ご飯を食べます\" (Tôi dậy, rửa mặt rồi ăn sáng). Dùng cho chuỗi các bước trong một ngày hoặc trong công thức nấu ăn. Ví dụ: \"駅へ行って、電車に乗ります\"."
+  "x": "Thể て nối các hành động theo thứ tự xảy ra, và chỉ động từ cuối mới thể hiện thì và mức lịch sự: \"朝起きて、顔を洗って、朝ご飯を食べます\" (Tôi dậy, rửa mặt và ăn sáng). Tạo từ thể từ điển: 起きる thành \"起きて\", 洗う thành \"洗って\", 消す thành \"消して\". Dùng cho thói quen hằng ngày và các bước công thức: \"銀行へ行って、お金を出します\" (Tôi đến ngân hàng rồi rút tiền). Lỗi thường gặp là gắn đuôi quá khứ hay phủ định vào các động từ trước và biến âm sai. Khác với てから, nó chỉ liệt kê các bước.",
+  "mw": [
+   "Các động từ đầu giữ thể て; gắn ました vào từng cái làm đứt chuỗi, và chỉ động từ cuối mang thì.",
+   "行く bất quy tắc: thể て là 行って, không phải 行きて; hãy dùng biến âm đúng cho từng nhóm động từ.",
+   "Nối các bước bằng て, không bằng dấu phẩy sau thể ます; chỉ động từ cuối mới kết thúc câu."
+  ],
+  "ow": {
+   "た": "た là đuôi quá khứ thường; nó sẽ kết thúc câu quá sớm, trong khi các động từ đầu ở các câu này phải giữ thể て.",
+   "で": "で là dạng có âm đục dùng sau động từ đuôi む, ぶ, ぬ, ぐ; các động từ này đuôi る, う, す hoặc く nên で sai ở đây.",
+   "ない": "ない tạo phủ định; các câu này liệt kê hành động thật sự xảy ra theo thứ tự nên dạng phủ định không hợp."
+  }
  },
  "kara-because": {
   "t": "から: vì",

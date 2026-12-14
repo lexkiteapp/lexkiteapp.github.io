@@ -800,7 +800,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N時 + N分 + です / N時(分)+ に + V",
+   "mistakes": [
+    {
+     "wrong": "今、三時十五分をです。",
+     "right": "今、三時十五分です。"
+    },
+    {
+     "wrong": "私は六時が起きます。",
+     "right": "私は六時に起きます。"
+    },
+    {
+     "wrong": "会議は午後二時で始まります。",
+     "right": "会議は午後二時に始まります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今、三時十五分です。",
+     "en": "It is now a quarter past three."
+    },
+    {
+     "s": "会議は午後二時に始まります。",
+     "en": "The meeting starts at two in the afternoon."
+    },
+    {
+     "s": "私は毎朝七時半に起きます。",
+     "en": "I get up at seven thirty every morning."
+    }
+   ]
   },
   {
    "id": "dates-days",
@@ -814,7 +843,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "月・日・曜日 + です / 今日は+月日+曜日+です",
+   "mistakes": [
+    {
+     "wrong": "今日は五月三日、月曜日ます。",
+     "right": "今日は五月三日、月曜日です。"
+    },
+    {
+     "wrong": "私の誕生日は十月十日を。",
+     "right": "私の誕生日は十月十日です。"
+    },
+    {
+     "wrong": "二日は、ににちです。",
+     "right": "二日は、ふつかです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今日は五月三日、月曜日です。",
+     "en": "Today is Monday, May third."
+    },
+    {
+     "s": "私の誕生日は十月十日です。",
+     "en": "My birthday is October tenth."
+    },
+    {
+     "s": "明日は金曜日です。",
+     "en": "Tomorrow is Friday."
+    }
+   ]
   },
   {
    "id": "counter-tsu",
@@ -828,7 +886,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + を/が + 一つ・二つ…十(とお)+ ください/あります",
+   "mistakes": [
+    {
+     "wrong": "りんごを三人ください。",
+     "right": "りんごを三つください。"
+    },
+    {
+     "wrong": "りんごを三つをください。",
+     "right": "りんごを三つください。"
+    },
+    {
+     "wrong": "ケーキを二匹ください。",
+     "right": "ケーキを二つください。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "りんごを三つください。",
+     "en": "Please give me three apples."
+    },
+    {
+     "s": "机の上にりんごが四つあります。",
+     "en": "There are four apples on the desk."
+    },
+    {
+     "s": "おにぎりを五つ買いました。",
+     "en": "I bought five rice balls."
+    }
+   ]
   },
   {
    "id": "counter-people",
@@ -842,7 +929,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "数 + 人 (一人=ひとり, 二人=ふたり, 三人=さんにん, 四人=よにん) / 何人",
+   "mistakes": [
+    {
+     "wrong": "いちにんで来ました。",
+     "right": "一人で来ました。"
+    },
+    {
+     "wrong": "私には兄がににんいます。",
+     "right": "私には兄が二人います。"
+    },
+    {
+     "wrong": "しにんで食べます。",
+     "right": "四人で食べます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "家族は四人です。",
+     "en": "There are four people in my family."
+    },
+    {
+     "s": "教室に学生が三人います。",
+     "en": "There are three students in the classroom."
+    },
+    {
+     "s": "きのう、お客さんが五人来ました。",
+     "en": "Five guests came yesterday."
+    }
+   ]
   },
   {
    "id": "counter-basic",
@@ -856,7 +972,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "名詞 + を/が + 数 + 枚(平たい)/本(細長い)/個(小さい丸い)",
+   "mistakes": [
+    {
+     "wrong": "ペンを二枚買いました",
+     "right": "ペンを二本買いました"
+    },
+    {
+     "wrong": "切符を三本ください",
+     "right": "切符を三枚ください"
+    },
+    {
+     "wrong": "二本のペンを買いました(数を前に置くだけ)",
+     "right": "ペンを二本買いました"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ペンを二本買いました。",
+     "en": "I bought two pens."
+    },
+    {
+     "s": "切符を三枚ください。",
+     "en": "Please give me three tickets."
+    },
+    {
+     "s": "卵を六個買いました。",
+     "en": "I bought six eggs."
+    }
+   ]
   },
   {
    "id": "suki-kirai",
@@ -870,7 +1015,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "Aは Bが 好き/嫌い/上手/下手/大好き です",
+   "mistakes": [
+    {
+     "wrong": "私は音楽を好きです",
+     "right": "私は音楽が好きです"
+    },
+    {
+     "wrong": "弟は歌が上手なです",
+     "right": "弟は歌が上手です"
+    },
+    {
+     "wrong": "私は犬を嫌いです",
+     "right": "私は犬が嫌いです"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は音楽が好きです。",
+     "en": "I like music."
+    },
+    {
+     "s": "弟は歌が上手です。",
+     "en": "My younger brother is good at singing."
+    },
+    {
+     "s": "料理が下手です。",
+     "en": "I am bad at cooking."
+    }
+   ]
   },
   {
    "id": "greetings-set",
@@ -884,7 +1058,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "おはようございます / こんにちは / こんばんは / いただきます / ごちそうさまでした / ただいま / どういたしまして",
+   "mistakes": [
+    {
+     "wrong": "朝、会社で：こんばんは。",
+     "right": "朝、会社で：おはようございます。"
+    },
+    {
+     "wrong": "ご飯を食べたあとで：いただきます。",
+     "right": "ご飯を食べたあとで：ごちそうさまでした。"
+    },
+    {
+     "wrong": "うちへ帰ったとき：いってきます。",
+     "right": "うちへ帰ったとき：ただいま。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "おはようございます。今日もよろしくお願いします。",
+     "en": "Good morning. I look forward to working with you today as well."
+    },
+    {
+     "s": "はじめまして。田中です。どうぞよろしく。",
+     "en": "Nice to meet you. I am Tanaka. Pleased to meet you."
+    },
+    {
+     "s": "ごちそうさまでした。とてもおいしかったです。",
+     "en": "Thank you for the meal. It was very delicious."
+    }
+   ]
   },
   {
    "id": "sentence-order",
@@ -898,7 +1101,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "(私は) + 時 + 場所で + 人と + 物を + 動詞ます",
+   "mistakes": [
+    {
+     "wrong": "私は毎日日本語が勉強します。",
+     "right": "私は毎日日本語を勉強します。"
+    },
+    {
+     "wrong": "勉強します私は日本語を。",
+     "right": "私は日本語を勉強します。"
+    },
+    {
+     "wrong": "私は毎朝家にコーヒーを飲みます。",
+     "right": "私は毎朝家でコーヒーを飲みます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は毎日学校で日本語を勉強します。",
+     "en": "I study Japanese at school every day."
+    },
+    {
+     "s": "昨日、友達と公園へ行きました。",
+     "en": "Yesterday I went to the park with a friend."
+    },
+    {
+     "s": "母は毎晩台所で料理をします。",
+     "en": "My mother cooks in the kitchen every night."
+    }
+   ]
   },
   {
    "id": "frequency-adverbs",
@@ -912,7 +1144,36 @@
    "tenses": [
     "masen"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "よく + V ます / ときどき + V ます / あまり・全然 + V ません",
+   "mistakes": [
+    {
+     "wrong": "私は全然テレビを見ます。",
+     "right": "私は全然テレビを見ません。"
+    },
+    {
+     "wrong": "私はあまりテレビを見ます。",
+     "right": "私はあまりテレビを見ません。"
+    },
+    {
+     "wrong": "私はテレビを見ますよく。",
+     "right": "私はよくテレビを見ます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私はよく図書館へ行きます。",
+     "en": "I often go to the library."
+    },
+    {
+     "s": "弟は全然肉を食べません。",
+     "en": "My younger brother never eats meat at all."
+    },
+    {
+     "s": "私はあまりカラオケへ行きません。",
+     "en": "I do not go to karaoke very often."
+    }
+   ]
   },
   {
    "id": "degree-adverbs",
@@ -926,7 +1187,32 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "とても＋adj / 少し＋adj・V / たくさん＋V / 全然・あまり＋ない形",
+   "mistakes": [
+    {
+     "wrong": "お金は全然あります。",
+     "right": "お金は全然ありません。"
+    },
+    {
+     "wrong": "京都にはお寺がとてもあります。",
+     "right": "京都にはお寺がたくさんあります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この料理はとてもおいしいです。",
+     "en": "This dish is very delicious."
+    },
+    {
+     "s": "少し待ってください。",
+     "en": "Please wait a little."
+    },
+    {
+     "s": "冬休みは宿題がたくさんありました。",
+     "en": "There was a lot of homework over winter break."
+    }
+   ]
   },
   {
    "id": "motion-ni-iku",
@@ -940,7 +1226,32 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "場所に・へ ＋ 行きます／来ます／帰ります",
+   "mistakes": [
+    {
+     "wrong": "明日、日本を行きます。",
+     "right": "明日、日本へ行きます。"
+    },
+    {
+     "wrong": "毎晩、八時に家へ行きます。",
+     "right": "毎晩、八時に家へ帰ります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明日、日本へ行きます。",
+     "en": "Tomorrow I will go to Japan."
+    },
+    {
+     "s": "田中さんは今日、会社に来ました。",
+     "en": "Tanaka came to the office today."
+    },
+    {
+     "s": "父はいつも十時ごろうちへ帰ります。",
+     "en": "My father usually returns home around ten."
+    }
+   ]
   },
   {
    "id": "polite-style-intro",
@@ -954,7 +1265,32 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N＋です／V語幹＋ます・ました・ません／お願いします",
+   "mistakes": [
+    {
+     "wrong": "私は山田ます。",
+     "right": "私は山田です。"
+    },
+    {
+     "wrong": "私は昨日、ベトナムから来ます。",
+     "right": "私は昨日、ベトナムから来ました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "はじめまして。私は山田です。",
+     "en": "Nice to meet you. I am Yamada."
+    },
+    {
+     "s": "趣味は水泳です。",
+     "en": "My hobby is swimming."
+    },
+    {
+     "s": "これから三か月、どうぞよろしくお願いします。",
+     "en": "For the next three months, I look forward to working with you."
+    }
+   ]
   },
   {
    "id": "te-form-request",
@@ -968,7 +1304,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V て / V で + ください（く→いて・ぐ→いで・む ぶ ぬ→んで・う つ る→って・す→して）",
+   "mistakes": [
+    {
+     "wrong": "この名前を読てください。",
+     "right": "この名前を読んでください。"
+    },
+    {
+     "wrong": "ここに住所を書んでください。",
+     "right": "ここに住所を書いてください。"
+    },
+    {
+     "wrong": "ここで少し待てください。",
+     "right": "ここで少し待ってください。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "水を飲んでください。",
+     "en": "Please drink some water."
+    },
+    {
+     "s": "窓を閉めてください。",
+     "en": "Please close the window."
+    },
+    {
+     "s": "もう一度言ってください。",
+     "en": "Please say it once more."
+    }
+   ]
   },
   {
    "id": "te-iru-progress",
@@ -982,7 +1347,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V て + います（今・ちょうど）／ む・ぶ・ぬ → んでいます",
+   "mistakes": [
+    {
+     "wrong": "弟は今、本を読んいます。",
+     "right": "弟は今、本を読んでいます。"
+    },
+    {
+     "wrong": "今、雨が降るいます。",
+     "right": "今、雨が降っています。"
+    },
+    {
+     "wrong": "子どもたちは今、公園で遊んています。",
+     "right": "子どもたちは今、公園で遊んでいます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "妹は今、テレビを見ています。",
+     "en": "My younger sister is watching TV now."
+    },
+    {
+     "s": "田中さんは電話で話しています。",
+     "en": "Mr. Tanaka is talking on the phone."
+    },
+    {
+     "s": "外で雪が降っています。",
+     "en": "It is snowing outside."
+    }
+   ]
   },
   {
    "id": "te-iru-state",
@@ -996,7 +1390,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V て + います（結果の状態・習慣）／ 住む・結婚する・知る・着る・開く",
+   "mistakes": [
+    {
+     "wrong": "私は東京に住みます。",
+     "right": "私は東京に住んでいます。"
+    },
+    {
+     "wrong": "私は山田さんの電話番号を知ります。",
+     "right": "私は山田さんの電話番号を知っています。"
+    },
+    {
+     "wrong": "窓が開けています。",
+     "right": "窓が開いています。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "兄は結婚しています。",
+     "en": "My older brother is married."
+    },
+    {
+     "s": "彼は眼鏡をかけています。",
+     "en": "He is wearing glasses."
+    },
+    {
+     "s": "私は犬を飼っています。",
+     "en": "I have a dog."
+    }
+   ]
   },
   {
    "id": "te-mo-ii",
@@ -1010,7 +1433,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V て-form + も + いいです(か)／いいですよ",
+   "mistakes": [
+    {
+     "wrong": "写真を撮るもいいですか。",
+     "right": "写真を撮ってもいいですか。"
+    },
+    {
+     "wrong": "ここに座ってはいいですか。",
+     "right": "ここに座ってもいいですか。"
+    },
+    {
+     "wrong": "本を読んてもいいですか。",
+     "right": "本を読んでもいいですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ここで電話をしてもいいですか。",
+     "en": "May I make a phone call here?"
+    },
+    {
+     "s": "このペンを使ってもいいですよ。",
+     "en": "You may use this pen."
+    },
+    {
+     "s": "暑いので、上着を脱いでもいいですか。",
+     "en": "It is hot, so may I take off my jacket?"
+    }
+   ]
   },
   {
    "id": "te-wa-ikenai",
@@ -1024,7 +1476,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V て-form + は + いけません (ぐ・ぬ・ぶ・む → で + は)",
+   "mistakes": [
+    {
+     "wrong": "ここで食べてもいけません。",
+     "right": "ここで食べてはいけません。"
+    },
+    {
+     "wrong": "この川で泳いてはいけません。",
+     "right": "この川で泳いではいけません。"
+    },
+    {
+     "wrong": "ここで食べないといけません。",
+     "right": "ここで食べてはいけません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ここで写真を撮ってはいけません。",
+     "en": "You must not take photos here."
+    },
+    {
+     "s": "廊下で走ってはいけません。",
+     "en": "You must not run in the hallway."
+    },
+    {
+     "s": "夜、コーヒーを飲んではいけません。",
+     "en": "You must not drink coffee at night."
+    }
+   ]
   },
   {
    "id": "nai-form",
@@ -1038,7 +1519,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "Ichidan: 語幹+ない／Godan: 〜u→〜aない (う→わない)／する→しない／来る→来ない／ある→ない",
+   "mistakes": [
+    {
+     "wrong": "書くない",
+     "right": "書かない"
+    },
+    {
+     "wrong": "買あない",
+     "right": "買わない"
+    },
+    {
+     "wrong": "食べらない",
+     "right": "食べない"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今日は学校に行かない。",
+     "en": "I am not going to school today."
+    },
+    {
+     "s": "彼は肉を食べない。",
+     "en": "He does not eat meat."
+    },
+    {
+     "s": "コンビニで何も買わない。",
+     "en": "I do not buy anything at the convenience store."
+    }
+   ]
   },
   {
    "id": "nai-de-kudasai",
@@ -1052,7 +1562,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V（ない形）＋ ないでください（例：撮る→撮らないでください）",
+   "mistakes": [
+    {
+     "wrong": "ここで写真を撮りないでください。",
+     "right": "ここで写真を撮らないでください。"
+    },
+    {
+     "wrong": "ここで写真を撮らなくてください。",
+     "right": "ここで写真を撮らないでください。"
+    },
+    {
+     "wrong": "ここで写真を撮りませんでください。",
+     "right": "ここで写真を撮らないでください。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ここで写真を撮らないでください。",
+     "en": "Please do not take photos here."
+    },
+    {
+     "s": "約束を忘れないでください。",
+     "en": "Please do not forget the promise."
+    },
+    {
+     "s": "部屋の中で走らないでください。",
+     "en": "Please do not run inside the room."
+    }
+   ]
   },
   {
    "id": "nakereba-naranai",
@@ -1066,7 +1605,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V（ない形）→ なければならない／なりません（例：出す→出さなければなりません）",
+   "mistakes": [
+    {
+     "wrong": "宿題を出さなくてはなりません。",
+     "right": "宿題を出さなければなりません。"
+    },
+    {
+     "wrong": "宿題を出しなければなりません。",
+     "right": "宿題を出さなければなりません。"
+    },
+    {
+     "wrong": "宿題を出さないでなりません。",
+     "right": "宿題を出さなければなりません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明日までに宿題を出さなければなりません。",
+     "en": "I have to hand in my homework by tomorrow."
+    },
+    {
+     "s": "今日は早く帰らなければならない。",
+     "en": "I have to go home early today."
+    },
+    {
+     "s": "外国へ行くとき、パスポートを持っていかなければなりません。",
+     "en": "You must take your passport when going abroad."
+    }
+   ]
   },
   {
    "id": "nakute-mo-ii",
@@ -1080,7 +1648,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V（ない形）→ なくてもいい／いいです（例：来る→来なくてもいいです）",
+   "mistakes": [
+    {
+     "wrong": "明日は来ないでもいいです。",
+     "right": "明日は来なくてもいいです。"
+    },
+    {
+     "wrong": "明日は来なくちゃいいです。",
+     "right": "明日は来なくてもいいです。"
+    },
+    {
+     "wrong": "明日は来なくてはいいです。",
+     "right": "明日は来なくてもいいです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明日は来なくてもいいです。",
+     "en": "You do not have to come tomorrow."
+    },
+    {
+     "s": "まだ時間がありますから、急がなくてもいいですよ。",
+     "en": "There is still time, so you do not need to hurry."
+    },
+    {
+     "s": "日曜日は早く起きなくてもいいです。",
+     "en": "You don't have to get up early on Sunday."
+    }
+   ]
   },
   {
    "id": "ta-form",
@@ -1094,7 +1691,36 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(て形)の て→た / で→だ（見る→見た、飲む→飲んだ、行く→行った）",
+   "mistakes": [
+    {
+     "wrong": "昨日は映画を見るた。",
+     "right": "昨日は映画を見た。"
+    },
+    {
+     "wrong": "昨日はコーヒーを飲んた。",
+     "right": "昨日はコーヒーを飲んだ。"
+    },
+    {
+     "wrong": "ゆうべはプールで泳いた。",
+     "right": "ゆうべはプールで泳いだ。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "昨日は映画を見た。",
+     "en": "I watched a movie yesterday."
+    },
+    {
+     "s": "先週、京都へ行った。",
+     "en": "I went to Kyoto last week."
+    },
+    {
+     "s": "さっき、手紙を読んだ。",
+     "en": "I read a letter a while ago."
+    }
+   ]
   },
   {
    "id": "dictionary-form",
@@ -1106,7 +1732,36 @@
    "example": "私は毎朝コーヒーを飲む。",
    "example_en": "I drink coffee every morning.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(辞書形): 食べる・飲む・行く・する・来る（ます形の非過去 ≒ 辞書形）",
+   "mistakes": [
+    {
+     "wrong": "私は毎朝コーヒーを飲みる。",
+     "right": "私は毎朝コーヒーを飲む。"
+    },
+    {
+     "wrong": "弟は毎晩十一時に寝た。（いつも）",
+     "right": "弟は毎晩十一時に寝る。"
+    },
+    {
+     "wrong": "明日も六時に起きて。",
+     "right": "明日も六時に起きる。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は毎朝コーヒーを飲む。",
+     "en": "I drink coffee every morning."
+    },
+    {
+     "s": "弟は毎晩十一時に寝る。",
+     "en": "My brother goes to bed at eleven every night."
+    },
+    {
+     "s": "明日も六時に起きる。",
+     "en": "I will get up at six tomorrow too."
+    }
+   ]
   },
   {
    "id": "koto-ga-dekiru",
@@ -1118,7 +1773,36 @@
    "example": "私は泳ぐことができます。",
    "example_en": "I can swim.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(辞書形)＋ことが できる／できない（できます・できません）",
+   "mistakes": [
+    {
+     "wrong": "私は泳ぐことをできます。",
+     "right": "私は泳ぐことができます。"
+    },
+    {
+     "wrong": "私は泳いだことができます。",
+     "right": "私は泳ぐことができます。"
+    },
+    {
+     "wrong": "彼は日本語を話すのにできます。",
+     "right": "彼は日本語を話すことができます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は泳ぐことができます。",
+     "en": "I can swim."
+    },
+    {
+     "s": "彼は日本語を話すことができます。",
+     "en": "He can speak Japanese."
+    },
+    {
+     "s": "ここで写真を撮ることができません。",
+     "en": "You cannot take photos here."
+    }
+   ]
   },
   {
    "id": "koto-ga-aru",
@@ -1132,7 +1816,36 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(た形) + ことがある / ことがない（ありません）",
+   "mistakes": [
+    {
+     "wrong": "富士山に登るごとがあります。",
+     "right": "富士山に登ったことがあります。"
+    },
+    {
+     "wrong": "私は寿司を食べたことがないです、一度も。",
+     "right": "私は寿司を食べたことがありません。"
+    },
+    {
+     "wrong": "昨日、映画を見たことがあります。",
+     "right": "昨日、映画を見ました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は京都へ行ったことがあります。",
+     "en": "I have been to Kyoto."
+    },
+    {
+     "s": "納豆を食べたことがありますか。",
+     "en": "Have you ever eaten natto?"
+    },
+    {
+     "s": "まだ馬に乗ったことがありません。",
+     "en": "I have never ridden a horse."
+    }
+   ]
   },
   {
    "id": "tsumori-plan",
@@ -1144,7 +1857,36 @@
    "example": "来年、日本へ行くつもりです。",
    "example_en": "I intend to go to Japan next year.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(辞書形/ない形) + つもりです / つもりはありません",
+   "mistakes": [
+    {
+     "wrong": "来年、日本へ行ったつもりです。",
+     "right": "来年、日本へ行くつもりです。"
+    },
+    {
+     "wrong": "明日は会社へ行くつもりがないです。",
+     "right": "明日は会社へ行かないつもりです。"
+    },
+    {
+     "wrong": "私は先生になるつもりでした、来年。",
+     "right": "私は来年、先生になるつもりです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "夏休みに北海道へ行くつもりです。",
+     "en": "I plan to go to Hokkaido in the summer holidays."
+    },
+    {
+     "s": "今日は何も買わないつもりです。",
+     "en": "I don't intend to buy anything today."
+    },
+    {
+     "s": "卒業したら、働くつもりです。",
+     "en": "After I graduate, I intend to work."
+    }
+   ]
   },
   {
    "id": "mae-ni",
@@ -1158,7 +1900,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(辞書形) + 前に / N + の前に",
+   "mistakes": [
+    {
+     "wrong": "寝た前に歯をみがきます。",
+     "right": "寝る前に歯をみがきます。"
+    },
+    {
+     "wrong": "食事前に手を洗います。",
+     "right": "食事の前に手を洗います。"
+    },
+    {
+     "wrong": "日本へ来た前に、日本語を勉強しました。",
+     "right": "日本へ来る前に、日本語を勉強しました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ご飯を食べる前に手を洗います。",
+     "en": "I wash my hands before I eat."
+    },
+    {
+     "s": "出かける前に、天気を調べます。",
+     "en": "I check the weather before going out."
+    },
+    {
+     "s": "試験の前に、ノートを読みます。",
+     "en": "I read my notes before the exam."
+    }
+   ]
   },
   {
    "id": "ato-de",
@@ -1172,7 +1943,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-て + から、… / V-た + あとで、… / N + の後で、…（どちらも「〜した後」）",
+   "mistakes": [
+    {
+     "wrong": "手を洗うあとで、ご飯を食べます。",
+     "right": "手を洗ったあとで、ご飯を食べます。"
+    },
+    {
+     "wrong": "ご飯を食べるから、出かけます。",
+     "right": "ご飯を食べてから、出かけます。"
+    },
+    {
+     "wrong": "食事あとで、散歩します。",
+     "right": "食事のあとで、散歩します。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "手紙を書いてから、出しに行きます。",
+     "en": "After writing the letter, I will go and mail it."
+    },
+    {
+     "s": "仕事が終わったあとで、飲みに行きましょう。",
+     "en": "Let's go for a drink after work is over."
+    },
+    {
+     "s": "食事の後で、散歩します。",
+     "en": "I take a walk after the meal."
+    }
+   ]
   },
   {
    "id": "nagara",
@@ -1186,7 +1986,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-ます語幹 + ながら、〜（同じ人が同時に二つの動作・主な動作は後ろ）",
+   "mistakes": [
+    {
+     "wrong": "音楽を聞くながら勉強します。",
+     "right": "音楽を聞きながら勉強します。"
+    },
+    {
+     "wrong": "私が歌いながら、弟が踊ります。",
+     "right": "私は歌いながら、踊ります。"
+    },
+    {
+     "wrong": "ご飯を食べてながらテレビを見ます。",
+     "right": "ご飯を食べながらテレビを見ます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "音楽を聞きながら勉強します。",
+     "en": "I study while listening to music."
+    },
+    {
+     "s": "歩きながら電話をしないでください。",
+     "en": "Please do not use the phone while walking."
+    },
+    {
+     "s": "父は歌を歌いながら、料理をします。",
+     "en": "Dad cooks while singing."
+    }
+   ]
   },
   {
    "id": "te-connect",
@@ -1200,7 +2029,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V1-て、V2-て、V3-ます/ました（時制と丁寧さは最後の動詞だけ）",
+   "mistakes": [
+    {
+     "wrong": "朝起きました、顔を洗います。",
+     "right": "朝起きて、顔を洗います。"
+    },
+    {
+     "wrong": "図書館へ行きて、本を借りました。",
+     "right": "図書館へ行って、本を借りました。"
+    },
+    {
+     "wrong": "家に帰りました、シャワーを浴びました。",
+     "right": "家に帰って、シャワーを浴びました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "朝起きて、顔を洗って、朝ご飯を食べます。",
+     "en": "I get up, wash my face and eat breakfast."
+    },
+    {
+     "s": "駅へ行って、電車に乗ります。",
+     "en": "I go to the station and take the train."
+    },
+    {
+     "s": "電気を消して、寝ました。",
+     "en": "I turned off the light and went to bed."
+    }
+   ]
   },
   {
    "id": "kara-because",

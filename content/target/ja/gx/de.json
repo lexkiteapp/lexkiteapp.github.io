@@ -264,123 +264,568 @@
  },
  "time-clock": {
   "t": "Uhrzeit: 時・分",
-  "x": "Die Stunde sagt man mit 時, die Minuten mit 分: \"三時十五分\" (3:15). \"半\" heißt 'halb' und \"午前/午後\" 'vormittags/nachmittags'. Unregelmäßig: 四時 よじ, 七時 しちじ, 九時 くじ; 分 ist ふん oder ぷん: いっぷん, さんぷん, ろっぷん. Beispiele: \"七時半\", \"午後二時\"."
+  "x": "Die Stunde sagt man mit \"時\" und die Minuten mit \"分\": \"三時十五分\" (3:15). \"半\" steht für halb und \"午前/午後\" für vormittags/nachmittags. Um die jetzige Uhrzeit zu nennen, schließt man mit \"です\": \"今、八時半です\" (Es ist jetzt 8:30). Um zu sagen, wann etwas geschieht, setzt man die Partikel \"に\" nach der Uhrzeit: \"六時に起きます\" (Ich stehe um sechs auf). Unregelmäßige Lesungen: 四時 ist よじ, 七時 しちじ, 九時 くじ, und 分 wechselt zwischen ふん und ぷん (いっぷん, ろっぷん). Häufiger Fehler: を oder が nach einer Uhrzeit. \"三十分\" kann man auch \"半分\" einer Stunde nennen.",
+  "mw": [
+   "です ist die verbähnliche Endung, um die Uhrzeit zu nennen, und を kann sie nicht ersetzen, da eine Uhrzeit kein Objekt ist.",
+   "Handlungszeiten brauchen die Partikel に, und が gehört zum Subjekt, daher sollte es hier nicht auf eine Uhrzeit folgen.",
+   "で markiert einen Ort oder ein Mittel, keine Zeit, daher braucht eine Startzeit wie 二時 ein に statt で."
+  ],
+  "ow": {
+   "が": "In diesen Sätzen würde が ein Subjekt markieren, aber eine Uhrzeit ist weder Subjekt noch eine nennende Endung; hier braucht man です oder に.",
+   "します": "します heißt „etwas tun“ und nennt weder die Uhrzeit noch markiert es, wann eine Handlung geschieht, daher passt es nicht in diese Lücken.",
+   "で": "で markiert einen Ort oder ein Mittel der Handlung, keinen Zeitpunkt, daher kann es in diesen Uhrzeitsätzen nicht auf 六時 oder 二時 folgen.",
+   "へ": "へ markiert die Richtung zu einem Ort, daher kann es keine Uhrzeit für den Beginn markieren; das richtige Wort ist hier に.",
+   "ます": "ます ist eine Verbendung und kann nicht an eine bloße Zeit wie 三時十五分 oder 八時半 treten; der Satz braucht です, um die Uhrzeit zu nennen.",
+   "を": "を markiert ein direktes Objekt, und eine Uhrzeit ist nicht das, womit etwas getan wird, daher ist es in allen diesen Sätzen falsch.",
+   "三倍": "三倍 heißt dreimal so viel, aber dreißig Minuten sind eine halbe Stunde, daher ergibt es hier einen falschen Bruch.",
+   "二倍": "二倍 heißt doppelt, aber dreißig Minuten sind nur die Hälfte von sechzig Minuten, daher ist es das Gegenteil des wirklichen Verhältnisses.",
+   "全部": "全部 heißt alles davon, aber dreißig Minuten sind nur ein Teil einer Stunde, daher kann es in diesem Satz nicht die Antwort sein."
+  }
  },
  "dates-days": {
   "t": "Datum und Wochentage",
-  "x": "Das Datum besteht aus 月 (Monat) und 日 (Tag): \"五月三日\" (3. Mai). Die Wochentage sind 月曜日, 火曜日, 水曜日, 木曜日, 金曜日, 土曜日, 日曜日. Der 1. bis 10. sowie der 14., 20. und 24. sind unregelmäßig: ついたち, ふつか, みっか, よっか, はつか. Beispiele: \"今日は月曜日です\", \"誕生日は十月十日です\"."
+  "x": "Daten bildet man mit \"月\" (Monat) und \"日\" (Tag): \"五月三日\" (3. Mai). Wochentage enden auf \"曜日\": 月曜日, 火曜日, 水曜日, 木曜日, 金曜日, 土曜日, 日曜日. Um ein Datum oder einen Tag anzugeben, schließt man mit \"です\": \"明日は金曜日です\" (Morgen ist Freitag). Der 1. bis 10. sowie der 14., 20. und 24. sind unregelmäßig: ついたち, ふつか, みっか, よっか, はつか. \"二日\" liest man nicht ににち, sondern ふつか. Ein Datum ist ein Nomen, daher folgt です, nicht を oder ます. Nach 月曜日 kommt 火曜日, nach dem 1. der 2.",
+  "mw": [
+   "Ein Datum ist ein Nomen, daher kann ます nicht folgen; です ist der normale Abschluss, um ein Datum anzugeben.",
+   "Der 2. heißt ふつか und nicht ににち, denn die Tage 1 bis 10 haben Sonderlesungen, die man auswendig lernen muss.",
+   "を nach einem Datum oder Wochentag markiert es fälschlich als Objekt; der Satz braucht nur です."
+  ],
+  "ow": {
+   "が": "が markiert ein Subjekt und kann keinen Satz abschließen, der ein Datum oder einen Tag angibt, daher passt es nicht in diese Lücken.",
+   "します": "します heißt „tun“ und ist keine Art, ein Datum oder einen Wochentag anzugeben, daher werden diese Sätze sinnlos.",
+   "ます": "ます ist eine Verbendung, aber 月曜日 oder 十月十日 ist ein Nomen, daher kann es nicht angehängt werden; です ist nötig.",
+   "ません": "ません ist eine verneinte Verbendung und kann nicht auf ein Nomen wie 金曜日 folgen; außerdem würde es das Datum verneinen statt es anzugeben.",
+   "を": "を markiert ein Objekt, aber ein Datum oder Wochentag ist hier das Angegebene selbst, daher macht を den Satz ungrammatisch.",
+   "一日": "一日 ist der 1., aber der Satz sagt, heute sei schon der 1., daher kann morgen nicht dasselbe Datum sein.",
+   "三日": "三日 ist der 3. und würde den 2. überspringen; morgen nach dem 1. ist der 2., daher springt diese Antwort einen Tag zu weit.",
+   "四日": "四日 ist der 4., drei Tage nach dem 1., also zu weit voraus, um in diesen Sätzen „morgen“ zu sein.",
+   "土曜日": "土曜日 ist Samstag und kommt nach Freitag, nicht direkt nach Montag, daher ist es als Tag nach 月曜日 falsch.",
+   "日曜日": "日曜日 ist Sonntag, der Tag vor Montag im japanischen Kalender, also nicht der Tag, der auf Montag folgt.",
+   "水曜日": "水曜日 ist Mittwoch, zwei Tage nach Montag; im あさっては-Satz stimmt es, aber hier folgt nur 火曜日."
+  }
  },
  "counter-tsu": {
   "t": "ひとつ・ふたつ: heimisches Zählen",
-  "x": "Die heimischen Zahlen zählen allgemeine Gegenstände bis zehn: \"ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお\". Die Anzahl steht nach Objekt und Partikel: \"りんごを三つください\" (Bitte drei Äpfel). Beispiele: \"ひとつください\", \"二つあります\"."
+  "x": "Die einheimischen Zahlen zählen allgemeine Gegenstände bis zehn: \"ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお\". Die Zahl steht nach Gegenstand und Partikel: \"りんごを三つください\" (Bitte geben Sie mir drei Äpfel). Beim Existenzsatz ist es genauso: \"机の上にりんごが四つあります\" (Auf dem Tisch liegen vier Äpfel). Das Zählwort \"つ\" passt zu runden oder kleinen Dingen wie Obst, Kuchen und Reisbällchen. Spezielle Zählwörter ersetzen es hier nicht: 人 für Personen, 本 für Langes, 枚 für Flaches, 匹 für kleine Tiere, 冊 für Bücher. Im Zweifel \"つ\".",
+  "mw": [
+   "人 zählt Personen; für Äpfel oder Kuchen klingt es, als zähle man Menschen; für allgemeine Gegenstände nimmt man つ.",
+   "を nach der Zahl, wie in 三つを, ist unnatürlich, wenn die Zahl direkt vor ください steht.",
+   "匹 zählt kleine Tiere, daher zählt man einen Kuchen mit つ und nie mit 匹."
+  ],
+  "ow": {
+   "三人": "三人 zählt drei Personen, aber im Apfelsatz sind es Früchte, daher behandelt es sie fälschlich wie Menschen.",
+   "三本": "三本 zählt lange, dünne Dinge wie Stifte oder Flaschen, aber Äpfel sind rund, daher passt es nicht in diesen Satz.",
+   "三枚": "三枚 zählt flache Dinge wie Papier oder Fahrkarten, was ein Apfel nicht ist, daher ist es im Apfelsatz falsch.",
+   "二人": "二人 zählt zwei Personen; Kuchen oder Eier sind keine Personen, daher ist es in den Kuchen- und Eiersätzen falsch.",
+   "二冊": "二冊 zählt Bücher und Zeitschriften, aber Kuchen und Eier sind Essen, daher kann es in diesen Sätzen nicht stehen.",
+   "二匹": "二匹 zählt kleine Tiere wie Katzen, es würde also zwei Tiere bedeuten; für Kuchen und Eier braucht man つ.",
+   "二枚": "二枚 zählt flache Gegenstände wie Teller oder Hemden; Kuchen und Eier sind keine flachen Blätter, daher ist es hier falsch.",
+   "五人": "五人 zählt fünf Personen, aber Reisbällchen sind Essen, daher ist es im おにぎり-Satz falsch.",
+   "五本": "五本 zählt lange, zylindrische Dinge, und ein Reisbällchen ist nicht lang, daher passt es nicht in diesen Satz.",
+   "五枚": "五枚 zählt flache Dinge, aber Reisbällchen sind keine flachen Blätter, daher ist es im おにぎり-Satz falsch.",
+   "六人": "六人 zählt sechs Personen, aber Mandarinen sind Früchte, daher ist es im みかん-Satz falsch.",
+   "六匹": "六匹 zählt kleine Tiere, es würde also sechs Lebewesen in der Schachtel bedeuten; für Mandarinen braucht man つ.",
+   "六枚": "六枚 zählt flache Dinge, aber Mandarinen sind rund, daher passt es nicht in den みかん-Satz.",
+   "四人": "四人 zählt vier Personen, aber die Äpfel auf dem Tisch sind Gegenstände, daher ist es in diesem Satz falsch.",
+   "四本": "四本 zählt lange, dünne Dinge, aber Äpfel sind rund, daher passt es nicht zu den Äpfeln auf dem Tisch.",
+   "四枚": "四枚 zählt flache Dinge wie Blätter, aber Äpfel sind nicht flach, daher ist es im Tisch-Satz falsch."
+  }
  },
  "counter-people": {
   "t": "〜人: Personen zählen",
-  "x": "Personen zählt man mit \"人\" (にん): \"三人\" (さんにん), aber \"一人\" ist ひとり und \"二人\" ist ふたり. Vier ist よにん. \"家族は四人です\" (Meine Familie hat vier Personen). Gefragt wird mit \"何人\". Beispiele: \"五人います\", \"何人ですか\"."
+  "x": "Personen zählt man mit \"人\" (にん) nach der Zahl: \"三人\" (さんにん), \"五人\" (ごにん). Zwei Formen sind unregelmäßig: \"一人\" ist ひとり und \"二人\" ist ふたり. Vier Personen heißt \"四人\" (よにん), nie しにん. Das Zählwort folgt meist auf Nomen und Partikel: \"学生が三人います\" (Es sind drei Studenten da). Gefragt wird mit \"何人\" (なんにん): \"何人ですか\" (Wie viele Personen?). Für Personen nicht \"つ\" oder \"匹\" verwenden; Tiere nehmen \"匹\": \"犬が一匹います\" (Da ist ein Hund). Familie: \"何人家族ですか\" (Wie viele Personen hat Ihre Familie?).",
+  "mw": [
+   "一人 liest man ひとり und 二人 ふたり; „ichinin“ und „ninin“ sind falsch.",
+   "Vier Personen heißt よにん; しにん wird nicht benutzt, diese Lesung muss man sich merken.",
+   "Zahl und Zählwort stehen nach dem Nomen und seiner Partikel, nicht davor wie im Deutschen."
+  ],
+  "ow": {
+   "一つ": "一つ ist das allgemeine Zählwort für Gegenstände und kann keine Personen zählen; in うちには犬が___います (ein Hund) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "一本": "一本 zählt lange, dünne Dinge wie Stifte oder Flaschen, keine Personen; in うちには犬が___います (ein Hund) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "三つ": "三つ ist das allgemeine Zählwort für Gegenstände und kann keine Personen zählen; in 教室に学生が___います (Studenten) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "三本": "三本 zählt lange, dünne Dinge wie Stifte oder Flaschen, keine Personen; in 教室に学生が___います (Studenten) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "三枚": "三枚 zählt flache Dinge wie Papier oder Fahrkarten, keine Personen; in 教室に学生が___います (Studenten) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "二つ": "二つ ist das allgemeine Zählwort für Gegenstände und kann keine Personen zählen; in 私には兄が___います (ältere Brüder) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "二匹": "二匹 zählt kleine Tiere wie Hunde und Katzen, keine Personen; in 私には兄が___います (ältere Brüder) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "二本": "二本 zählt lange, dünne Dinge wie Stifte oder Flaschen, keine Personen; in 私には兄が___います (ältere Brüder) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "五匹": "五匹 zählt kleine Tiere wie Hunde und Katzen, keine Personen; in きのう、お客さんが___来ました (Gäste) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "五本": "五本 zählt lange, dünne Dinge wie Stifte oder Flaschen, keine Personen; in きのう、お客さんが___来ました (Gäste) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "五枚": "五枚 zählt flache Dinge wie Papier oder Fahrkarten, keine Personen; in きのう、お客さんが___来ました (Gäste) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "十匹": "十匹 zählt kleine Tiere wie Hunde und Katzen, keine Personen; in このクラスには学生が___います (Studenten) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "十本": "十本 zählt lange, dünne Dinge wie Stifte oder Flaschen, keine Personen; in このクラスには学生が___います (Studenten) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "十枚": "十枚 zählt flache Dinge wie Papier oder Fahrkarten, keine Personen; in このクラスには学生が___います (Studenten) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "四つ": "四つ ist das allgemeine Zählwort für Gegenstände und kann keine Personen zählen; in 家族は___です (Familienmitglieder) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "四本": "四本 zählt lange, dünne Dinge wie Stifte oder Flaschen, keine Personen; in 家族は___です (Familienmitglieder) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "四枚": "四枚 zählt flache Dinge wie Papier oder Fahrkarten, keine Personen; in 家族は___です (Familienmitglieder) zählt der Sprecher Personen, daher muss das Zählwort 人 sein.",
+   "一人": "一人 (ひとり) stimmt für eine Person, aber うちには犬が___います zählt einen Hund, also ein Tier, daher braucht man hier 一匹."
+  }
  },
  "counter-basic": {
   "t": "〜枚・〜本・〜個",
-  "x": "Das Zählwort wählt man nach der Form: \"枚\" für flache Dinge (Papier, Tickets), \"本\" für lange Dinge (Stifte, Flaschen), \"個\" für kleine runde Dinge. \"ペンを二本買いました\" (Ich habe zwei Stifte gekauft). Das Zählwort folgt der Zahl. Beispiele: \"切符を三枚\", \"卵を六個\"."
+  "x": "Das Zählwort richtet sich nach der Form des Gegenstands. \"枚\" steht für flache Dinge wie Papier, Fahrkarten und Teller; \"本\" für lange, dünne Dinge wie Stifte, Schirme und Flaschen; \"個\" für kleine, runde oder kompakte Dinge wie Eier und Äpfel. Das Muster lautet Nomen, Partikel, Zahl plus Zählwort: \"ペンを二本買いました\" (Ich habe zwei Stifte gekauft), \"切符を三枚ください\" (Bitte geben Sie mir drei Fahrkarten). Tiere zählt man mit \"匹\": \"かえるが二匹います\" (Es sind zwei Frösche da). Üblicher Fehler: die Formen vermischen, etwa \"本\" für Papier.",
+  "mw": [
+   "枚 für einen Stift ist falsch, weil Stifte lang und dünn sind und deshalb 本 verlangen.",
+   "本 für eine Fahrkarte ist falsch, weil Fahrkarten flach sind und deshalb 枚 verlangen.",
+   "Zahl und Zählwort stehen hinter dem Nomen und der Partikel; das Zählwort muss zur Form des Gegenstands passen."
+  ],
+  "ow": {
+   "人": "人 zählt Personen; in diesen Sätzen sind die Gegenstände Stifte, Fahrkarten, Eier, Papier, Schirme oder Frösche, daher passt 人 nie.",
+   "冊": "冊 zählt gebundene Dinge wie Bücher und Hefte; keiner der Gegenstände hier (Stifte, Fahrkarten, Frösche) ist ein Buch, daher ist es falsch.",
+   "匹": "匹 zählt kleine Tiere; es stimmt nur für かえる in 池にかえるが二___います und ist falsch für Stifte, Fahrkarten, Eier, Papier oder Schirme.",
+   "本": "本 zählt lange, dünne Dinge; es stimmt für ペン und 傘, ist aber falsch für flache Fahrkarten und Papier, runde Eier oder einen Frosch.",
+   "杯": "杯 zählt Tassen oder Gläser mit einem Getränk; Eier in 卵を六___買いました sind keine Flüssigkeit in einer Tasse, daher braucht man 個.",
+   "枚": "枚 zählt flache Dinge; es stimmt für 切符 und 紙, ist aber falsch für Stifte, Schirme, Eier und Frösche, die lang, rund oder Tiere sind."
+  }
  },
  "suki-kirai": {
   "t": "好き・嫌い・上手・下手",
-  "x": "Diese Gefühle und Fähigkeiten sind な-Adjektive mit が: \"私は音楽が好きです\" (Ich mag Musik), \"弟は歌が上手です\". 'Sehr mögen' heißt \"大好き\", 'nicht mögen' \"嫌い\". Der eigene Wunsch steht mit が, nicht を. Beispiele: \"料理が下手です\", \"犬が嫌いです\"."
+  "x": "好き, 嫌い, 上手 und 下手 sind な-Adjektive, und das Gemochte oder gut Beherrschte wird mit \"が\" markiert, nicht mit を: \"私は音楽が好きです\" (Ich mag Musik), \"弟は歌が上手です\" (Mein Bruder singt gut). Vor です steht der bloße Stamm: \"上手です\", nie \"上手なです\" oder \"上手のです\". „Sehr mögen“ heißt \"大好き\", „nicht mögen“ \"嫌い\": \"犬が嫌いです\" (Ich mag keine Hunde). Lernende nehmen oft を, weil „mögen“ im Deutschen ein Akkusativobjekt hat, doch Japanisch braucht hier が.",
+  "mw": [
+   "Das Objekt von 好き und 嫌い nimmt が, nicht を, auch wenn „mögen“ im Deutschen ein direktes Objekt hat.",
+   "な-Adjektive wie 上手 stehen direkt vor です; ein な oder の davor ist falsch.",
+   "Auch Abneigung nimmt が: sage 犬が嫌いです, nicht 犬を嫌いです, genau wie bei 好き."
+  ],
+  "ow": {
+   "で": "で markiert den Ort oder das Mittel einer Handlung; bei 好き, 嫌い, 上手 und 大好き nimmt das Gemochte oder gut Beherrschte が, daher ist で in diesen Sätzen falsch.",
+   "と": "と heißt „und“ oder „mit“; es kann das Objekt eines Gefühls oder einer Fertigkeit in 野菜___嫌いです oder サッカー___大好きです nicht markieren, wo が nötig ist.",
+   "に": "に markiert eine Zeit, ein Ziel oder einen Ort; in 私は音楽___好きです und 父は車の運転___上手です nimmt das Ziel des Gefühls oder der Fertigkeit が, nicht に.",
+   "へ": "へ markiert die Bewegungsrichtung; in Sätzen über Musikmögen oder gutes Fahren bewegt sich nichts, daher kann へ nicht an 好き oder 上手 anschließen.",
+   "上手": "上手 ist nur richtig, wenn es den Satz beendet, wie in 弟は歌が___です; in den Partikellücken ist es nicht gültig, und die letzte Lücke braucht 嫌い.",
+   "上手な": "上手な ist die attributive Form vor einem Nomen, wie in 上手な人; in 弟は歌が___です steht es vor です, daher braucht man das bloße 上手.",
+   "上手に": "上手に ist die Adverbform, wie in 上手に歌う; in 弟は歌が___です braucht das Prädikat das schlichte 上手 vor です, nicht das Adverb.",
+   "上手の": "上手の ist falsch, weil 上手 ein な-Adjektiv ist und kein の nimmt; vor です steht es einfach als 上手, wie in 弟は歌が上手です.",
+   "便利": "便利 heißt „praktisch“; 私は虫が___です gefolgt von だから、見たくないです braucht ein negatives Gefühl gegenüber Insekten, daher ergibt 便利 keinen Sinn.",
+   "好き": "好き heißt „mögen“; in 私は虫が___です zeigt der nächste Satzteil „deshalb will ich sie nicht sehen“ eine Abneigung, daher braucht man 嫌い, nicht 好き."
+  }
  },
  "greetings-set": {
   "t": "feste Wendungen und Grußformeln",
-  "x": "Lerne Grußformeln als ganze Wendungen: \"おはようございます\" (guten Morgen), \"こんにちは\" (guten Tag), \"こんばんは\" (guten Abend), \"ありがとうございます\" (danke), \"すみません\" (Entschuldigung), \"いただきます\" vor dem Essen, \"ごちそうさまでした\" danach. Beispiele: \"どういたしまして\", \"お願いします\"."
+  "x": "Grußformeln sind feste Wendungen; man lernt jede als Ganzes und ordnet sie einer Situation zu. Morgens sagt man \"おはようございます\" (guten Morgen), abends \"こんばんは\" (guten Abend) und \"おやすみなさい\" (gute Nacht, nur beim Schlafengehen). Vor dem Essen sagt man \"いただきます\" (Danke für das Essen), danach \"ごちそうさまでした\" (Danke für die Mahlzeit). Beim Weggehen heißt es \"いってきます\" (Ich gehe), bei der Rückkehr \"ただいま\" (Ich bin zurück). Häufiger Fehler: die richtigen Worte im falschen Moment, etwa \"こんばんは\" beim Frühstück. Auf Dank antwortet man \"どういたしまして\" (gern geschehen).",
+  "mw": [
+   "Jeder Gruß ist an eine Zeit oder Handlung gebunden; 'こんばんは' gilt für den Abend, daher kann man damit morgens niemanden begrüßen.",
+   "Die Essensformeln sind ein Paar: 'いただきます' kommt vor dem Essen und 'ごちそうさまでした' danach, nie umgekehrt.",
+   "Weggehen und Heimkommen haben verschiedene Wendungen: 'いってきます' beim Hinausgehen, 'ただいま' bei der Rückkehr."
+  ],
+  "ow": {
+   "いただきます": "Das sagt man nur kurz vor dem Essen oder Trinken. In diesen Sätzen isst niemand, daher passt es nicht zum Morgen, zur Antwort auf Dank, zum Schlafengehen oder zur Heimkehr.",
+   "いってきます": "Das sagt man beim Verlassen des Hauses, etwa „Ich gehe“. In diesen Sätzen kehrt man schon heim oder trifft jemanden, daher ist es die falsche Richtung.",
+   "おはよう": "Das ist die lockere Form von „guten Morgen“ unter Freunden und in der Familie. Die Antwort auf Dank braucht eine andere Wendung, und おはよう fehlt zudem das höfliche ございます.",
+   "おはようございます": "Dieser höfliche Morgengruß passt nur zum Satz über den Morgen im Büro. Beim Schlafengehen, nach Dank oder bei der Heimkehr ergibt ein Morgengruß keinen Sinn.",
+   "おやすみなさい": "Das heißt „gute Nacht“ und wird nur beim Abschied zum Schlafen gesagt. Es passt nicht zum Essen, zum ersten Treffen oder zur Antwort auf Dank in diesen Sätzen.",
+   "こんばんは": "Das grüßt jemanden am Abend. Der Satz über den Morgen im Büro braucht einen Morgengruß, und der Satz zum Schlafengehen einen Abschied zum Schlafen, keinen Gruß.",
+   "ごちそうさま": "Das ist die kurze, lockere Form, die man nach dem Essen sagt. In diesen Sätzen hat niemand zu Ende gegessen, daher passt es auch nicht zum ersten Treffen.",
+   "ごちそうさまでした": "Das sagt man, wenn das Essen beendet ist. Vor dem Essen braucht der Satz die gegenteilige Wendung, daher ist es der falsche Moment und hier deplatziert.",
+   "ただいま": "Das sagt man beim Heimkommen. Es passt nicht zum Morgengruß, zum Essen, zur Antwort auf Dank oder zum Schlafengehen in diesen Sätzen, in denen niemand ankommt.",
+   "はじめまして": "Das ist nur für ein erstes Treffen. In diesen Sätzen kennen sich die Leute schon, daher passt es nicht zu den Situationen Morgen, Schlafengehen oder Dank."
+  }
  },
  "sentence-order": {
   "t": "Satzstellung: Verb am Ende",
-  "x": "Das Verb steht immer am Ende. Zuerst kommen Zeit und Ort, dann das Objekt, dann das Verb; Partikeln zeigen die Rolle jedes Worts: \"私は毎日学校で日本語を勉強します\". Das Thema mit は eröffnet meist den Satz. Andere Teile können wandern, das Verb bleibt am Ende. Beispiele: \"私は朝ご飯を食べます\"."
+  "x": "Im Japanischen steht das Verb immer am Ende, und Partikeln zeigen die Rolle jedes Wortes. Eine typische Reihenfolge ist Thema, Zeit, Ort, Partner, Objekt, dann Verb: \"私は毎日学校で日本語を勉強します\" (Ich lerne jeden Tag in der Schule Japanisch). \"で\" steht für den Ort einer Handlung, \"を\" für das Objekt und \"と\" für einen Begleiter, wie in \"友達と公園へ行きました\" (Ich ging mit einem Freund in den Park). Die mittleren Teile können wandern, das Verb nie. Lernende kopieren oft das englische Muster und setzen das Verb früh oder nehmen 'が', wo 'を' nötig ist. Vergleiche 'に' für Ziel oder Zeit.",
+  "mw": [
+   "Das Verb muss am Ende bleiben; steht es wie im Englischen vor dem Objekt, ist der Satz ungrammatisch.",
+   "Das Objekt eines Verbs wie „lernen“ nimmt 'を'; 'が' gehört zum Subjekt und kann nicht markieren, was gelernt wird.",
+   "Der Ort einer Handlung nimmt 'で', nicht 'に'; 'に' gilt für Existenz oder Ziel, daher braucht „zu Hause Kaffee trinken“ ein 'で'."
+  ],
+  "ow": {
+   "が": "Das markiert das Subjekt, nicht die verlangte Rolle. Hier braucht die Lücke das Objekt, einen Begleiter oder den Ort einer Handlung, und ein Subjektmarker würde diese Bedeutungen zerstören.",
+   "で": "Das markiert den Ort einer Handlung oder ein Mittel. Es passt nur zu Sätzen mit einem Ort; wo die Lücke ein Objekt oder ein Begleiter ist, ergibt es die falsche Bedeutung.",
+   "と": "Das heißt „mit“ oder „und“ für einen Begleiter. Es passt nur, wo ein Freund mitmacht; sonst, etwa beim Objekt von „lernen“ oder „kochen“, ergibt es keinen Sinn.",
+   "に": "Das markiert eine Zeit, ein Ziel oder wo etwas existiert. In diesen Sätzen kommt es nicht vor, denn die Lücke ist ein Objekt, ein Begleiter oder der Ort einer Handlung.",
+   "へ": "Das markiert die Bewegungsrichtung, etwa „in Richtung“. In diesen Sätzen ist die Lücke keine Richtung, daher kollidiert es mit den Verben lernen, kochen, ansehen und warten.",
+   "を": "Das markiert das direkte Objekt. Es passt nur, wo etwas bearbeitet wird; wo die Lücke ein Begleiter oder ein Ort der Handlung ist, kann man es nicht verwenden."
+  }
  },
  "frequency-adverbs": {
   "t": "よく・ときどき・あまり・ぜんぜん",
-  "x": "Häufigkeitsadverbien stehen vor dem Verb: \"よく\" (oft), \"ときどき\" (manchmal), \"あまり\" und \"ぜんぜん\" (mit Verneinung: nicht viel, überhaupt nicht), \"いつも\" (immer). \"私はあまりテレビを見ません\" (Ich sehe nicht oft fern). Beispiele: \"よく行きます\", \"全然食べません\"."
+  "x": "Häufigkeitsadverbien stehen direkt vor dem Verb und sagen, wie oft man etwas tut. \"いつも\" (immer), \"よく\" (oft) und \"ときどき\" (manchmal) gehören zu einem bejahten Verb: \"よく図書館へ行きます\" (Ich gehe oft in die Bibliothek). \"あまり\" (nicht sehr oft) und \"全然\" (gar nicht) müssen von einem verneinten Verb gefolgt werden: \"あまりテレビを見ません\" (Ich sehe nicht viel fern). Das stärkere \"めったに\" (kaum jemals) verlangt ebenfalls eine Verneinung. Ein häufiger Fehler ist ein bejahtes Verb nach あまり oder 全然. Auch とても heißt „sehr“ und betrifft den Grad, nicht die Häufigkeit.",
+  "mw": [
+   "あまり und 全然 brauchen immer ein verneintes Verb; eine bejahte Endung wie ます danach ist ein klassischer Lernerfehler.",
+   "よく braucht ein bejahtes Verb, um „oft“ zu bedeuten; mit ません hätte es einen anderen Sinn, also halte das Verb bejaht.",
+   "Häufigkeitsadverbien stehen vor dem Verb; よく nach ます am Satzende zu setzen ist kein natürliches Japanisch."
+  ],
+  "ow": {
+   "あまり": "Das heißt „nicht sehr oft“ und braucht ein verneintes Verb. In den bejahten Sätzen über häufiges Hingehen oder Kaffeetrinken kollidiert es mit ます, daher ist es dort falsch.",
+   "ぜひ": "Das heißt „unbedingt“ und drückt einen Wunsch oder eine Einladung aus, keine Häufigkeit. Es passt nicht zu Gewohnheitssätzen wie nicht fernsehen, nie Fleisch essen oder oft in die Bibliothek gehen.",
+   "とても": "Das heißt „sehr“ und betrifft den Grad, nicht die Häufigkeit. Es kann keine Häufigkeit zeigen, und mit diesen verneinten Gewohnheitssätzen oder Aussagen mit „oft“ ergibt es keinen Sinn.",
+   "どんどん": "Das heißt „rasch“ oder „eins nach dem anderen“, also ein Tempo der Veränderung. Es drückt nicht aus, wie oft eine Gewohnheit vorkommt, daher passt es zu keinem dieser Sätze.",
+   "めったに": "Das heißt „kaum jemals“ und braucht ein verneintes Verb. Im Kaffeesatz ist das Verb bejaht und der Sprecher trinkt ihn oft, daher widerspricht es dem Sinn.",
+   "決して": "Das ist ein starkes „niemals“, benutzt mit Verneinung und festen Aussagen. In den bejahten „oft“-Sätzen kollidiert es und ist zu steif für die alltäglichen Gewohnheiten hier."
+  }
  },
  "degree-adverbs": {
   "t": "とても・すこし・たくさん",
-  "x": "\"とても\" (sehr) steht vor Adjektiven: \"とてもおいしいです\". \"すこし\" (ein wenig) und \"たくさん\" (viel, viele) stehen vor Adjektiven oder Verben: \"京都にはお寺がたくさんあります\" (In Kyoto gibt es viele Tempel). Beispiele: \"少し高いです\", \"たくさん食べます\"."
+  "x": "Gradadverbien sagen, wie viel oder wie viele, und stehen direkt vor dem Wort, das sie bestimmen. \"とても\" (sehr) verstärkt Adjektive: \"この料理はとてもおいしいです\" (Dieses Gericht ist sehr lecker). \"少し\" (ein bisschen) schwächt Adjektive oder Verben ab: \"少し待ってください\" (Bitte warten Sie einen Moment). \"たくさん\" (viel, viele) zählt Dinge und nimmt kein の: \"お寺がたくさんあります\" (Es gibt viele Tempel). Für „viele“ nicht とても verwenden. \"全然\" und \"あまり\" verlangen eine Verneinung: \"全然ありません\" (Es gibt gar nichts). Vergleiche 少し (ein bisschen) mit あまり (nicht viel).",
+  "mw": [
+   "全然 und あまり müssen in einer verneinten Form enden; mit あります ist der Satz falsch.",
+   "とても heißt „sehr“ bei Adjektiven; für „viele Dinge“ nimmt man たくさん."
+  ],
+  "ow": {
+   "あまり": "あまり heißt „nicht sehr“ und verlangt eine Verneinung, aber diese Sätze enden auf あります oder です, daher kollidiert es; ein volles „gar nicht“ kann es auch nicht ausdrücken.",
+   "とても": "とても heißt „sehr“ und steht vor Adjektiven; es kann vor あります nicht „viele“ sagen und ist zu stark für „ein bisschen“ oder das „gar nicht“ bei null Yen.",
+   "どんどん": "どんどん heißt „immer schneller, immer mehr“ und beschreibt eine fortlaufende Veränderung; im Geldsatz bedeutet es nicht „gar nicht“, daher ist es hier unnatürlich.",
+   "ほとんど": "ほとんど heißt „fast alles“ oder mit Verneinung „kaum“; es passt nicht zu „viele Tempel“, „sehr schön“ oder „ein bisschen warten“ und ist mit bejahten Endungen falsch.",
+   "全然": "全然 heißt „gar nicht“ und verlangt eine Verneinung; vor あります oder おいしいです wäre es falsch, und bei „ein bisschen warten“ widerspricht es der Bitte.",
+   "少し": "少し heißt „ein bisschen“ und ist zu schwach für „viele Tempel“, „sehr lecker“ oder „viele Hausaufgaben“; im Null-Geld-Satz ergibt es einen widersprüchlichen Sinn.",
+   "決して": "決して heißt „niemals, keinesfalls“ und verlangt eine starke Verneinung; die Sätze hier sind bejaht, daher ist es ungrammatisch und wirkt steif und deplatziert."
+  }
  },
  "motion-ni-iku": {
   "t": "行く・来る・帰る",
-  "x": "Drei grundlegende Bewegungsverben: 行く (weggehen von hier), 来る (hierher kommen) und 帰る (nach Hause zurückkehren). Das Ziel steht mit に oder へ: \"毎晩、八時に家へ帰ります\" (Jeden Abend komme ich um acht nach Hause). Höfliche Formen: 行きます, 来ます, 帰ります. Beispiele: \"学校へ行きます\", \"日本へ来ました\"."
+  "x": "Drei grundlegende Bewegungsverben teilen ein Muster: Ort + に oder へ + Verb. \"行く\" (gehen) entfernt sich vom Sprecher, \"来る\" (kommen) bewegt sich auf den Sprecher zu, und \"帰る\" (zurückkehren) geht zum eigenen Zuhause oder Ausgangsort. Beispiele: \"明日、日本へ行きます\" (Ich fahre morgen nach Japan), \"友達が私のうちに来ます\" (Ein Freund kommt zu mir nach Hause), \"八時に家へ帰ります\" (Ich gehe um acht nach Hause). Die Vergangenheit ist 行きました, 来ました, 帰りました. Häufiger Fehler: das Ziel mit を zu markieren; nimm に oder へ. Für „nach Hause gehen“ nicht 行く, sondern 帰る.",
+  "mw": [
+   "Das Ziel steht bei diesen Bewegungsverben mit に oder へ, nicht mit を.",
+   "Für die Rückkehr nach Hause nimmt man 帰る; 行く sagt nur „weggehen“."
+  ],
+  "ow": {
+   "作ります": "作ります heißt „machen“ und ist kein Bewegungsverb, daher kann es kein Ziel wie 家へ nehmen; die Lückensätze brauchen ein Verb des Gehens, Kommens oder Zurückkehrens.",
+   "書きました": "書きました heißt „schrieb“ und passt nicht zu einem Ziel mit へ oder に; diese Sätze, etwa mit dem Bus zur Schule fahren, brauchen ein Bewegungsverb.",
+   "書きます": "書きます heißt „schreiben“ und kann nicht auf 日本へ oder うちに folgen; die Sätze über Gehen oder Kommen brauchen 行く, 来る oder 帰る.",
+   "聞きます": "聞きます heißt „hören, fragen“ und beschreibt keine Bewegung nach 家; die Gewohnheit des Vaters, gegen zehn heimzukehren, braucht 帰ります, daher ist es falsch.",
+   "見ます": "見ます heißt „ansehen, zuschauen“; es nimmt ein Objekt mit を und kann nicht auf 家へ folgen, daher scheitert es im Satz „um acht nach Hause gehen“.",
+   "読みました": "読みました heißt „las“ und ist eine vergangene Handlung an einem Text; es kann kein Ziel wie 学校へ nehmen, daher vervollständigt es den Satz mit dem Bus nicht.",
+   "読みます": "読みます heißt „lesen“ und braucht etwas zu Lesendes, keinen Ort; es kann die Lücke nach 私のうちに im Freundessatz nicht füllen.",
+   "食べました": "食べました heißt „aß“ und beschreibt keine Bewegung zum Büro; der Satz über Tanaka bei 会社に braucht stattdessen 来ました.",
+   "食べます": "食べます heißt „essen“ und kann nicht auf 家へ oder うちに folgen; diese Sätze brauchen ein Bewegungsverb, daher passt es nicht.",
+   "飲みました": "飲みました heißt „trank“ und nimmt ein Getränk als Objekt, kein Ziel; es kann nicht sagen, wie man heute Morgen zur Schule ging.",
+   "飲みます": "飲みます heißt „trinken“ und passt nicht nach 日本へ oder 私のうちに; die Sätze über Gehen und Kommen brauchen 行きます oder 来ます."
+  }
  },
  "polite-style-intro": {
   "t": "Höflichkeitsstil です・ます",
-  "x": "Der Höflichkeitsstil verwendet です und ます am Satzende. Er ist die sichere Wahl bei Fremden, Lehrern und im Geschäft. Begrüße mit \"はじめまして\" (Freut mich) und beende eine Vorstellung mit \"どうぞよろしくお願いします\". Beispiele: \"私は田中です\", \"お願いします\"."
+  "x": "Der höfliche Stil beendet einen Satz mit です oder ます. です steht nach Nomen und Adjektiven: \"私は山田です\" (Ich bin Yamada), \"趣味は水泳です\" (Mein Hobby ist Schwimmen). ます steht nach Verben; die Vergangenheit ist ました, die Verneinung ません: \"昨日、来ました\" (Ich bin gestern gekommen). Die feste Wendung \"どうぞよろしくお願いします\" (Bitte wohlwollen Sie mir) schließt eine Vorstellung ab; お願い ist ein Nomen und します das höfliche Verb. Dieser Stil ist sicher bei Fremden, Lehrern und in Geschäften. Häufiger Fehler: ます an ein Nomen hängen oder das Präsens für ein vergangenes Ereignis nehmen. ください passt hier nicht.",
+  "mw": [
+   "ます hängt nur an Verben; ein Nomen wie 山田 braucht です.",
+   "Ein abgeschlossenes vergangenes Ereignis braucht ました, nicht das Präsens ます."
+  ],
+  "ow": {
+   "ありがとう": "ありがとう heißt „danke“ und ist ein eigener Ausdruck; es kann お願い in der festen Grußformel よろしくお願いします nicht ersetzen, sonst bricht die Wendung.",
+   "ありました": "ありました ist die Vergangenheit von „existieren“ und kann nicht auf お願い folgen; die Schlusszeile „Ich freue mich auf die Zusammenarbeit“ braucht します, daher ist es falsch.",
+   "お願いし": "お願いし ist nur ein Stamm und vor します unvollständig; angefügt ergibt es お願いしします, kein Wort, daher scheitert der Gruß.",
+   "ください": "ください heißt „bitte geben Sie“ und folgt einer Bitte mit て; es kann nicht vor します in よろしく___します stehen, denn die feste Wendung nutzt お願い.",
+   "しました": "しました ist die Vergangenheit, „tat“; der Satz über die nächsten drei Monate blickt voraus, daher ist das Präsens します richtig und die Vergangenheit falsch.",
+   "します": "します ist nach お願い für den Gruß richtig, kann aber nicht auf ein Nomen wie 山田 oder 水泳 folgen, wo です nötig ist, und nicht „kam“ für eine vergangene Ankunft bedeuten.",
+   "ない": "ない ist die lockere Verneinung; sie kollidiert mit dem höflichen Stil und kann nicht auf お願い folgen, sodass die Vorstellung seltsam und unhöflich wird.",
+   "ました": "ました markiert eine vergangene Handlung, passt also zu „kam gestern“, kann aber nicht auf ein Nomen wie 山田 oder 水泳 folgen und ist für den vorausschauenden お願い-Gruß falsch.",
+   "ましょう": "ましょう heißt „lass uns“ oder ist ein Vorschlag; es nennt weder eine Identität noch eine vergangene Ankunft noch die Bitte, daher scheitert es in jedem dieser Vorstellungssätze.",
+   "ます": "ます ist die höfliche Präsensendung für Verben und hängt nur an Verben; nach einem Nomen wie 山田 oder 水泳 ist es ungrammatisch, und für „kam gestern“ braucht man die Vergangenheit ました.",
+   "ません": "ません ist die höfliche Verneinung, aber diese Sätze nennen Tatsachen oder Bitten, keine Verneinungen, daher widerspricht es dem gemeinten Sinn und ist in jeder Lücke falsch."
+  }
  },
  "te-form-request": {
   "t": "Bildung der て-Form",
-  "x": "Die て-Form verbindet und bittet. Ichidan-Verben streichen る und nehmen て: \"食べる → 食べて\". Godan-Verben ändern die Endung: う・つ・る → \"って\", ぬ・ぶ・む → \"んで\", く → \"いて\", ぐ → \"いで\", す → \"して\". Unregelmäßig: する → \"して\", 来る → \"来て\", 行く → \"行って\". Beispiele: \"飲んでください\", \"書いてください\"."
+  "x": "Die て-Form verbindet Verben und bildet mit \"ください\" eine höfliche Bitte. Ichidan-Verben streichen る: \"開ける → 開けて\" (öffnen). Godan-Verben ändern sich nach Endung: う・つ・る → \"って\" (\"待つ → 待って\", warten), ぬ・ぶ・む → \"んで\" (\"読む → 読んで\", lesen), く → \"いて\" (\"書く → 書いて\", schreiben), ぐ → \"いで\", す → \"して\". Unregelmäßig: \"する → して\", \"来る → 来て\", und \"行く → 行って\" ist eine Ausnahme. Häufiger Fehler: schlichtes \"て\" nach む oder ぶ, wie im falschen \"読てください\". Vergleiche das bloße \"て\" mit \"ください\" (bitte tun) und einem groben Befehl wie \"飲め\".",
+  "mw": [
+   "Bei Verben auf む, ぶ und ぬ wird die Endung zu んで, also 読む zu 読んで, nicht 読て.",
+   "Bei Verben auf く wird die Endung zu いて, also 書く zu 書いて; んで gehört zu む, ぶ, ぬ.",
+   "Bei Verben auf つ wird die Endung zu って, also 待つ zu 待って; ein bloßes て reicht nicht."
+  ],
+  "ow": {
+   "いて": "いて ist die Endung nur für Verben auf く; hier sind die Verben 休む, 取る, 待つ und 読む, und in 書い___ endet der Stamm schon auf い, daher kann いて die Lücke nicht füllen.",
+   "た": "た ist die schlichte Vergangenheitsendung und kann nicht mit ください verbunden werden; eine Bitte braucht die て-Form, daher wären 休んだください oder 取ったください ungrammatisch.",
+   "って": "って gilt für Verben auf う, つ, る; es passt nur zu 待つ im letzten Satz, aber 休む und 読む brauchen んで, während 開け, 書い und 取っ ihren Lautwechsel schon im Stamm tragen.",
+   "て": "て allein folgt Stämmen, die schon gebildet sind, wie 開け, 書い und 取っ; nach ん (休ん, 読ん) muss es zu で werden, und 待 braucht って, daher scheitert て dort.",
+   "で": "で folgt einem ん-Stamm wie 休ん oder 読ん; nach 開け, 書い und 取っ braucht man das schlichte て, und 待 braucht って, daher ist で in diesen Sätzen falsch.",
+   "んで": "んで ist die Endung für Verben auf む, ぶ, ぬ; in diesen Sätzen ist 待つ ein つ-Verb, das って braucht, und Stämme wie 書い und 取っ tragen ihren Lautwechsel schon."
+  }
  },
  "te-iru-progress": {
   "t": "ている: andauernde Handlung",
-  "x": "Verb in て-Form plus \"いる\" (höflich: \"います\") zeigt eine laufende Handlung: \"今、本を読んでいます\" (Ich lese gerade ein Buch). In der Rede entfällt oft das い: \"読んでる\". Ein Zeitwort wie 今 betont den Augenblick. Beispiele: \"雨が降っています\", \"電話しています\"."
+  "x": "Verb in der て-Form plus \"います\" zeigt eine Handlung im Verlauf: \"今、本を読んでいます\" (Ich lese gerade ein Buch). Bilde zuerst die て-Form, dann います: \"降る → 降っています\" (es regnet), \"寝る → 寝ています\" (schläft). Die vergangene Verlaufsform ist \"ていました\" (tat gerade). Gesprochen fällt das い oft weg: \"読んでる\". 今 betont den Moment. Häufige Fehler: das て auslassen, wie in \"読んいます\", oder \"てあります\" benutzen, das einen vorbereiteten Zustand beschreibt, nicht eine laufende Handlung. Das deutsche „ist gerade dabei“ entspricht diesem Muster.",
+  "mw": [
+   "Die て-Form muss vor います stehen; 読んいます lässt das で aus, das 読ん und います verbindet.",
+   "Nach Stämmen auf む, ぶ, ぬ lautet die Verbindung でいます, also 遊んでいます, nicht 遊んています.",
+   "Nimm die て-Form des Verbs selbst: 降る wird 降っています, nie 降るいます."
+  ],
+  "ow": {
+   "した": "した ist die schlichte Vergangenheit von する; vor います braucht man für das laufende Kochen die て-Form して, daher ist 料理をした います keine grammatische Verlaufsform.",
+   "しに": "しに heißt „um zu tun“ und zeigt den Zweck eines Gangs; 料理をしにいます würde „ist dort, um zu kochen“ bedeuten, nicht dass Mutter gerade kocht.",
+   "する": "する ist die Wörterbuchform und kann nicht direkt mit います verbunden werden; eine laufende Handlung braucht im Kochsatz die て-Form して vor います.",
+   "たいます": "たいます ist keine echte Form; たい heißt „möchte“ und nimmt です, während eine Verlaufsform て plus います braucht, daher sind 洗ったいます und 降ったいます falsch.",
+   "てあります": "てあります beschreibt einen Zustand, den jemand absichtlich herbeigeführt hat, etwa „wurde bereitgestellt“; es bedeutet keine laufende Handlung, daher sind 寝てあります oder 降ってあります für diese Vorgänge falsch.",
+   "ていました": "ていました ist die vergangene Verlaufsform „tat gerade“; der Satz hat 今 und sagt „gerade jetzt“, daher braucht man das Präsens います, und der Stamm 読ん braucht auch で.",
+   "ています": "ています passt zu 寝, 洗っ und 降っ, aber nach den ん-Stämmen 読ん und 遊ん braucht man das stimmhafte でいます, daher ist ています in diesen zwei Sätzen falsch.",
+   "であります": "であります ist ein förmliches, steifes „sein“, das Nomen verbindet; es bildet keine Verlaufsform, daher heißt 読んであります nicht „liest gerade“ und passt nicht zur Szene.",
+   "でいます": "でいます gehört nach ん-Stämme wie 読ん und 遊ん; nach 寝, 洗っ und 降っ braucht man das schlichte ています, daher ist でいます in diesen Sätzen falsch.",
+   "でした": "でした ist die Vergangenheit von です, keine Verbendung; 遊んでした heißt nicht „spielen gerade“ und kollidiert mit dem Gegenwartswort 今.",
+   "でしょう": "でしょう heißt „wahrscheinlich“ und äußert eine Vermutung; es beschreibt nicht, was gerade geschieht, und 遊んでしょう ist keine richtige Verlaufsform.",
+   "るいます": "るいます ist keine echte Form; die Wörterbuchendung る kann nicht an います hängen, daher sind 洗るいます oder 降るいます in diesen Sätzen falsch."
+  }
  },
  "te-iru-state": {
   "t": "ている: Resultatszustand und Gewohnheit",
-  "x": "Bei manchen Verben zeigt ている einen Resultatszustand oder eine Gewohnheit statt einer laufenden Handlung: \"東京に住んでいます\" (Ich wohne in Tokyo), \"結婚しています\" (Ich bin verheiratet), \"毎日走っています\" (Ich laufe jeden Tag). Verben des Wandels wie 知る, 持つ, 着る, 住む verhalten sich oft so. Beispiele: \"眼鏡をかけています\", \"犬を飼っています\"."
+  "x": "Bei manchen Verben zeigt ている den Zustand, der aus einer Handlung folgt, oder eine Gewohnheit, nicht den Verlauf: \"東京に住んでいます\" (Ich wohne in Tokio), \"結婚しています\" (Ich bin verheiratet), \"窓が開いています\" (Das Fenster ist offen). Verben der Veränderung wie 知る, 持つ, 着る und 住む funktionieren so. Die schlichte \"ます\"-Form deutet eine künftige Handlung an: \"知ります\" heißt „ich werde erfahren“, \"知っています\" dagegen „ich weiß“. Häufiger Fehler: das transitive \"開けています\", das sagt, dass jemand es gerade öffnet; für einen Zustand nimmt man das intransitive \"開いています\". Vergleiche \"結婚します\" (ich werde heiraten).",
+  "mw": [
+   "住みます ist eine künftige oder schlichte Handlung; für einen Ort, an dem man jetzt wohnt, nimmt man 住んでいます.",
+   "知ります heißt „ich werde erfahren“; für eine Tatsache, die man jetzt weiß, nimmt man 知っています.",
+   "開けています gehört zu einer Person, die gerade öffnet; ein resultierender Zustand braucht 開いています."
+  ],
+  "ow": {
+   "たいです": "たいです heißt „möchte“ und nennt einen Wunsch; 結婚したいです sagt, dass jemand heiraten möchte, nicht den Zustand im Satz, und 知りたいです heißt „möchte wissen“.",
+   "たいます": "たいます ist keine echte Form; たい nimmt です, daher können 働いたいます oder 知ったいます keinen Zustand ausdrücken und sind hier ungrammatisch.",
+   "ています": "ています ist nach 結婚し, かぶっ, 働い, 開い und 知っ richtig, aber 住ん endet auf ん und muss zu でいます werden, daher scheitert ています im ersten Satz.",
+   "でありました": "でありました ist eine steife Vergangenheit von „sein“, die Nomen verbindet; 住んでありました sagt nicht „ich wohne in Tokio“ und kollidiert mit dem Präsens.",
+   "でいます": "でいます folgt ん-Stämmen wie 住ん; nach 結婚し, かぶっ, 働い, 開い und 知っ braucht man das schlichte ています, daher ist でいます in diesen Sätzen falsch.",
+   "にいます": "にいます heißt „ist an einem Ort“ und folgt einem Nomen; nach dem Stamm 住ん ergibt es keine Grammatik, daher kann 住んにいます nicht „ich wohne in Tokio“ geben.",
+   "ましょう": "ましょう heißt „lass uns tun“ und bildet eine Einladung; 結婚しましょう oder 知りましょう schlägt eine Handlung vor, nicht den gegenwärtigen Zustand, den jeder Satz meldet.",
+   "ます": "ます ist ein schlichtes höfliches Präsens oder Futur: 結婚します heißt „werde heiraten“ und 知ります „werde erfahren“, daher nennt ます hier nicht den aktuellen Zustand.",
+   "ません": "ません ist die höfliche Verneinung; 知りません würde „ich weiß nicht“ und 結婚しません „ich werde nicht heiraten“ sagen, was die bejahten Zustände dieser Sätze umkehrt.",
+   "るいます": "るいます ist keine echte Form; die Wörterbuchendung る kann nicht an います hängen, daher sind 働るいます oder 知るいます in diesen Sätzen falsch."
+  }
  },
  "te-mo-ii": {
   "t": "てもいい: Erlaubnis",
-  "x": "\"て-form + もいいです\" bittet um Erlaubnis oder erteilt sie: \"写真を撮ってもいいですか\" (Darf ich ein Foto machen?). Antworte \"はい、いいですよ\" oder lehne ab mit \"すみません、ちょっと…\". In lockerer Rede genügt \"いい?\". Beispiele: \"入ってもいいです\", \"座ってもいいですか\"."
+  "x": "\"て-form + もいいです\" bittet um Erlaubnis oder erteilt sie: \"写真を撮ってもいいですか\" (Darf ich ein Foto machen?). Bilde zuerst die て-Form, dann füge も an. Nach Verben auf ぐ, ぬ, ぶ, む ist die て-Form stimmhaft, daher wird も zu でも: \"読んでもいいですか\" (Darf ich es lesen?). Antworte \"はい、いいですよ\" oder lehne sanft ab mit \"すみません、ちょっと…\"; ein klares Nein ist \"いいえ、いけません\". Für Erlaubnis nicht ては benutzen: \"てはいけません\" ist ein Verbot, das Gegenteil. Umgangssprachlich genügt \"いい?\".",
+  "mw": [
+   "Das Muster braucht die て-Form plus も; die Wörterbuchform (撮る) ist falsch.",
+   "ては verbietet und も erlaubt, daher kehrt eine Verwechslung die Bedeutung um.",
+   "Verben auf ぐ, ぬ, ぶ, む nehmen で, daher wird das Muster zu でもいい."
+  ],
+  "ow": {
+   "ては": "ては leitet ein Verbot (ではいけません) oder eine Bedingung ein, daher würde es in diesen Fragen aus der Bitte um Erlaubnis ein Verbot oder Unsinn machen.",
+   "ても": "ても ist richtig, wenn die て-Form des Verbs auf て endet, aber nach 脱い (脱ぐ) braucht man die stimmhafte Form でも, daher ist ても in diesem Satz falsch.",
+   "では": "では ist die stimmhafte Version von ては und trägt den Sinn von Verbot oder Thema; es bedeutet nie Erlaubnis, und diese Verben enden ohnehin auf て.",
+   "でも": "でも stimmt nur nach stimmhaften Verben wie 脱いで; nach 撮っ, 開け, 使っ, 座っ und し braucht man das schlichte ても, daher ist でも dort falsch.",
+   "ので": "ので gibt einen Grund an („weil“) und kann ein Verb nicht mit いいですか verbinden; es bittet in diesen Fragen nicht um Erlaubnis.",
+   "のに": "のに heißt „obwohl“ und zeigt einen Gegensatz; es kann nicht an einen て-Formstamm treten und keine Bitte wie „Darf ich ...?“ bilden."
+  }
  },
  "te-wa-ikenai": {
   "t": "てはいけない: Verbot",
-  "x": "\"て-form + はいけません\" sagt, dass etwas nicht erlaubt ist: \"ここで食べてはいけません\" (Hier darf man nicht essen). Häufig auf Schildern und in Regeln. In der Rede wird daraus oft \"ちゃいけない\". Auf \"てもいいですか\" kann man \"いいえ、いけません\" antworten. Beispiele: \"入ってはいけません\", \"触ってはいけません\"."
+  "x": "\"て-form + はいけません\" sagt, dass etwas nicht erlaubt ist: \"ここで食べてはいけません\" (Hier darf man nicht essen). Es ist auf Schildern und in Regeln üblich. Nach Verben auf ぐ, ぬ, ぶ, む ist die て-Form stimmhaft, daher folgt は auf で: \"泳いではいけません\" (Man darf nicht schwimmen). Gesprochen wird es zu \"ちゃいけない\" (und \"じゃいけない\" nach で). Es ist die klare Antwort auf \"てもいいですか\": \"いいえ、いけません\". Nicht mit \"ないといけません\" („man muss es tun“) verwechseln, das die entgegengesetzte Pflicht ausdrückt, und は nicht durch も ersetzen.",
+  "mw": [
+   "Ersetzt man は durch も, heißt es „auch wenn“, was kein Verbot ist.",
+   "Verben auf ぐ, ぬ, ぶ, む brauchen で, daher ist 泳いて falsch und 泳いで richtig.",
+   "ないといけません heißt „muss tun“, daher macht es aus dem Verbot eine Pflicht."
+  ],
+  "ow": {
+   "ては": "ては ist nach て-Form-Verben wie 食べ, 話し, 電話をし und 運転し richtig, aber nach den stimmhaften Stämmen 遊ん und 泳い falsch, die では brauchen.",
+   "ても": "ても heißt „auch wenn“ oder mit いい Erlaubnis; ても いけません ist kein Verbot, daher scheitert es in jedem Satz hier.",
+   "でも": "でも heißt „sogar“ oder stimmhaft „auch wenn“; es kann kein Verbot bilden, und 泳い braucht では mit は, nicht でも.",
+   "ないと": "ないと heißt „wenn man nicht ...“, daher sagt ないといけません, dass man es tun muss; nach 食べ würde es das Gegenteil der Regel auf dem Schild verlangen.",
+   "ば": "ば ist die Konditionalendung, die an die e-Reihe tritt (食べれば); nach diesen Verbstämmen ergibt es kein gültiges Wort und kann kein Verbot bilden."
+  }
  },
  "nai-form": {
   "t": "ない-Form",
-  "x": "Die ない-Form ist die einfache Verneinung. Ichidan: る streichen und ない anfügen: \"食べる → 食べない\". Godan: den letzten Laut in die あ-Reihe ändern und ない anfügen: \"書く → 書かない\", \"飲む → 飲まない\"; う wird zu わ: \"買う → 買わない\". Unregelmäßig: する → しない, 来る → 来ない, ある → ない. Beispiele: \"行かない\", \"見ない\"."
+  "x": "Die ない-Form ist die schlichte Verneinung. Ichidan-Verben streichen る und fügen ない an: \"食べる → 食べない\" (isst nicht). Godan-Verben ändern den Endlaut in die あ-Reihe: \"書く → 書かない\", \"飲む → 飲まない\"; う wird zu わ: \"買う → 買わない\" (kauft nicht). Unregelmäßig: \"する → しない\", \"来る → 来ない\" (gelesen こない) und \"ある → ない\" (nicht あらない). Sie speist auch Muster: \"吸わないでください\" (Bitte nicht rauchen) und \"行かないと\" (wenn wir nicht gehen). Höflich nimmt man ません; ない gehört zum schlichten Stil.",
+  "mw": [
+   "Hänge ない nicht direkt an die Wörterbuchform; 書くない ist falsch, zuerst muss sich der Endlaut ändern.",
+   "Bei Verben auf う wird der Laut zu わ, nicht zu あ, daher ist 買あない falsch und 買わない richtig.",
+   "Ichidan-Verben streichen nur る; ein angefügtes ら ergibt eine erfundene Form wie 食べらない."
+  ],
+  "ow": {
+   "ず": "ず ist ein förmliches „ohne“, das als ずに angehängt wird; es kann in diesen Sätzen nicht でください, ように, うちに oder と nehmen, daher passt es hier nicht.",
+   "なかった": "なかった ist die schlichte verneinte Vergangenheit („tat nicht“); diese Sätze brauchen das verneinte Präsens ない vor でください, うちに, ように und と, daher ist なかった falsch.",
+   "ます": "ます ist eine höfliche bejahte Endung; in „Kaffee ohne Zucker“ würde es „Zucker hineintun“ sagen und kann コーヒー nicht näher bestimmen, daher scheitert es.",
+   "ません": "ません ist die höfliche Verneinung und beendet einen Satz; vor でください, うちに, ように, と oder einem Nomen kann es nicht stehen, daher ist die schlichte ない nötig."
+  }
  },
  "nai-de-kudasai": {
   "t": "ないでください: bitte nicht",
-  "x": "\"ない form + でください\" bittet jemanden, etwas nicht zu tun: \"ここで写真を撮らないでください\" (Bitte hier nicht fotografieren). Es ist sanfter als てはいけません, weil es eine Bitte ist. Beispiele: \"忘れないでください\", \"走らないでください\"."
+  "x": "Man hängt \"ないでください\" an die schlichte Verneinung (ない-Form) eines Verbs, um jemanden zu bitten, etwas nicht zu tun: \"ここで写真を撮らないでください\" (Bitte hier nicht fotografieren), \"約束を忘れないでください\" (Bitte vergessen Sie das Versprechen nicht). Zuerst die ない-Form bilden (撮る→撮ら, 話す→話さ, 入る→入ら), dann でください anfügen. Es ist eine höfliche Bitte, sanfter als \"てはいけません\" („darf nicht“), das eine Regel nennt. Häufiger Fehler: der ます-Stamm oder ません vor ください. Die schlichte Bitte ist \"ないで\", nicht \"なくて\".",
+  "mw": [
+   "Vor ないでください steht die ない-Form (撮ら), nicht der ます-Stamm (撮り), um die Bitte zu bilden.",
+   "Die Bitte muss ないで plus ください sein; なくて kann nicht mit ください zu „bitte nicht“ verbunden werden.",
+   "ません ist eine höfliche Endung und kann nicht von でください gefolgt werden; gehe von der schlichten ない-Form aus."
+  ],
+  "ow": {
+   "ず": "ず ist eine literarische Form für „ohne zu tun“; in diesen Lückensätzen über Fotos, Zimmer und Tagebücher kann es mit ください keine Bitte bilden.",
+   "なくて": "なくて heißt „nicht tun, und ...“ und verbindet Sätze; vor ください kann es in keinem dieser Sätze ein „bitte nicht“ bilden.",
+   "なくては": "なくては leitet „wenn man nicht ...“ ein und braucht danach いけません; mit ください ist es in diesen Sätzen falsch.",
+   "ません": "ません ist die höfliche verneinte Verbendung; sie kann nicht vor ください stehen, daher brauchen diese Sätze ないで mit der ない-Form."
+  }
  },
  "nakereba-naranai": {
   "t": "なければならない: müssen",
-  "x": "Wandle die ない-Form in \"なければならない\" (oder \"なければなりません\") um, um 'müssen' zu sagen: \"宿題を出さなければなりません\" (Ich muss meine Hausaufgaben abgeben). Gleichwertig: \"なくてはいけない\", in der Rede \"なきゃ\". Es drückt Pflicht aus, keinen Rat. Beispiele: \"行かなければなりません\", \"勉強しなければならない\"."
+  "x": "Streiche das letzte い der ない-Form und füge \"ければならない\" an (höflich: \"なければなりません\"), um „müssen“ zu sagen: \"宿題を出さなければなりません\" (Ich muss meine Hausaufgaben abgeben), \"今日は早く帰らなければならない\" (Ich muss heute früh nach Hause). Bilde es als 出す→出さ+なければ. Es nennt Pflicht oder Notwendigkeit, nicht bloßen Rat. Nahe Formen sind \"なくてはいけない\" und die lockere \"なきゃ\". Das Gegenstück ist \"なくてもいい\" („nicht nötig“). Lernende verwechseln oft ないで oder なくて mit なければ.",
+  "mw": [
+   "Das Verb muss vor なければならない in der ない-Form (出さ) stehen, nicht im ます-Stamm (出し).",
+   "なければ ist eine feste Konditionalform; ないで kann es vor ならない oder なりません nicht ersetzen.",
+   "Pflicht braucht なければ; なくても würde sie zu „nicht nötig“ umkehren, wähle also sorgfältig."
+  ],
+  "ow": {
+   "ないで": "ないで heißt „ohne zu tun“ oder „bitte nicht“; vor なりません bildet es in diesen Sätzen nicht das Muster für „müssen“.",
+   "なくて": "なくて verbindet Sätze mit „nicht tun und ...“; es kann in diesen Sätzen nicht vor なりません oder ならない stehen, um „müssen“ auszudrücken.",
+   "なくても": "なくても heißt „auch wenn man nicht ...“ und gehört zu いい; in diesen Sätzen würde es die Pflicht fälschlich zu „nicht nötig“ umkehren."
+  }
  },
  "nakute-mo-ii": {
   "t": "なくてもいい: nicht nötig",
-  "x": "\"なくてもいいです\" sagt, dass etwas nicht nötig ist: \"明日は来なくてもいいです\" (Du musst morgen nicht kommen). Es ist das Gegenstück zu \"なければならない\". Beispiele: \"急がなくてもいいです\", \"払わなくてもいいですよ\"."
+  "x": "Ändere das letzte い der ない-Form zu く und füge \"てもいい\" an (höflich: \"なくてもいいです\"), um zu sagen, dass etwas unnötig ist: \"明日は来なくてもいいです\" (Du musst morgen nicht kommen), \"急がなくてもいいですよ\" (Du musst dich nicht beeilen). Bilde es als 来る→来ない→来なくても. Es ist das verneinte Gegenstück zu \"なければならない\" („müssen“), die beiden sind also Gegensätze. Nicht ないでも verwenden und なくては oder das lockere なくちゃ hier meiden, denn sie gehören zum Muster für „müssen“.",
+  "mw": [
+   "Die Form ist なくても; ないでも wird für „nicht nötig“ nicht verwendet, obwohl es wie die ない-Form aussieht.",
+   "なくちゃ ist eine lockere Form für Pflicht („müssen“); danach kann いいです nicht „nicht nötig“ bedeuten.",
+   "なくては führt zu いけません („müssen“); mit いいです braucht das Muster なくても für „nicht nötig“."
+  ],
+  "ow": {
+   "ないでも": "ないでも ist kein natürliches Muster; in diesen Sätzen über Feiertage, Medizin oder Bezahlen ist die richtige Verbindung vor いいです なくても.",
+   "なくちゃ": "なくちゃ ist ein lockeres „müssen“ (なくてはいけない); in diesen Sätzen würde es das Gegenteil von „du musst nicht“ sagen.",
+   "なくては": "なくては leitet ein „müssen“-Muster ein, das いけません oder ならない braucht; vor いいです ergibt es keinen Sinn."
+  }
  },
  "ta-form": {
   "t": "た-Form: einfache Vergangenheit",
-  "x": "Die た-Form ist die einfache Vergangenheit und folgt denselben Lautwechseln wie die て-Form: て → た, で → だ. \"昨日は映画を見た\" (Gestern habe ich einen Film gesehen), \"飲む → 飲んだ\", \"書く → 書いた\", \"行く → 行った\". Sie steht in lockerer Rede, in Texten und vor einigen festen Mustern. Beispiele: \"食べた\", \"来た\"."
+  "x": "Die た-Form ist die schlichte Vergangenheit. Man bildet sie aus der て-Form, indem man て durch た und で durch だ ersetzt: \"見る → 見た\", \"行く → 行った\", \"飲む → 飲んだ\", \"泳ぐ → 泳いだ\". So: \"昨日は映画を見た\" (Ich habe gestern einen Film gesehen) und \"昨日はコーヒーを飲んだ\" (Ich habe gestern Kaffee getrunken). Verben auf ぐ nehmen いだ, Verben auf む, ぬ, ぶ nehmen んだ, und く nimmt いた, außer 行く, das 行った bildet. Nie た an die Wörterbuchform hängen (見るた). Die höfliche Vergangenheit ist ました, während た locker oder schriftlich ist.",
+  "mw": [
+   "Hänge た nicht an die Wörterbuchform; streiche る und nutze den Lautwechsel der て-Form.",
+   "Der ん-Lautwechsel (飲んで) ergibt das stimmhafte だ, nicht た, und auch Verben auf ぐ nehmen だ (泳いだ).",
+   "Verben auf ぐ werden in der Vergangenheit zu いだ; das schlichte いた gehört nur zu Verben auf く wie 書く."
+  ],
+  "ow": {
+   "いた": "いた ist die Vergangenheit von Verben auf く wie 書く; 泳ぐ endet auf ぐ, daher muss die Vergangenheit im Schwimmsatz いだ lauten, nicht いた.",
+   "た": "た ist nur nach stimmlosen Lautwechseln richtig (見, 行っ, 買っ); nach ん (飲ん, 読ん) und いで muss es stimmhaftes だ sein.",
+   "だ": "だ folgt auf ん oder auf い bei Verben auf ぐ (飲ん, 読ん); nach 見, 行っ und 買っ ist es falsch und das schlichte た nötig.",
+   "った": "った gilt für Verben auf う, つ, る (買う → 買った); 泳ぐ endet auf ぐ, daher kann 泳った keine Vergangenheit bilden, und es würde auch den Laut nach 行っ verdoppeln.",
+   "て": "て ist die verbindende Form, keine Vergangenheit am Satzende; diese Sätze enden auf ein Verb in der Vergangenheit, daher ist た oder だ nötig.",
+   "で": "で ist die verbindende Form für ん und ぐ; es kann einen Satz in der Vergangenheit nicht beenden, und diese Sätze brauchen だ.",
+   "ない": "ない bildet die Verneinung, aber diese Sätze sagen, was bereits geschehen ist, daher braucht man stattdessen die Endung der Vergangenheit.",
+   "る": "る ist die Wörterbuch- oder Präsensendung; der Hinweis 昨日 (gestern) markiert eine abgeschlossene Handlung, daher ist 見る für die Vergangenheit falsch.",
+   "んだ": "んだ ist die Vergangenheit von む, ぶ, ぬ (飲む → 飲んだ); 泳ぐ ist ein ぐ-Verb und seine Vergangenheit lautet 泳いだ, daher ist 泳んだ falsch."
+  }
  },
  "dictionary-form": {
   "t": "Wörterbuchform (einfache Gegenwart)",
-  "x": "Die Wörterbuchform (alle Verben enden auf Laute der う-Reihe) ist die einfache Nichtvergangenheit und die in Wörterbüchern aufgeführte Form: \"私は毎朝コーヒーを飲む\" (Ich trinke jeden Morgen Kaffee). Lockere Rede und Berichte verwenden sie. Für höfliche Rede wechselt man zu ます. Beispiele: \"食べる\", \"行く\"."
+  "x": "Die Wörterbuchform ist das schlichte Präsens und Futur, also die Form, die im Wörterbuch steht. Sie endet auf einen u-Laut: \"飲む\", \"行く\", \"走る\", \"起きる\". Man benutzt sie für Gewohnheiten und Zukunftspläne: \"私は毎朝コーヒーを飲む\" (Ich trinke jeden Morgen Kaffee), \"明日も六時に起きる\" (Ich stehe morgen auch um sechs auf). Keine Mischung mit dem Präteritum た, der Verneinung ない, der て-Form oder dem Stamm (飲み): sie ändern die Bedeutung oder lassen den Satz offen. Mit ます wird sie höflich (飲みます). Hinweise wie 毎朝, 毎晩, 今も und 明日 deuten auf Wiederholtes oder Kommendes.",
+  "mw": [
+   "Hänge kein る an einen Konsonantenstamm wie 飲み; die Wörterbuchform von 飲む ist einfach 飲む.",
+   "Eine Gewohnheit mit 毎晩 (jeden Abend) braucht die Präsensform, nicht das Präteritum た, das ein abgeschlossenes Ereignis beschreibt.",
+   "Die て-Form kann einen schlichten Satz nicht allein beenden; schließe den Satz mit der Wörterbuchform ab."
+  ],
+  "ow": {
+   "寝た": "寝た ist die Vergangenheit; mit 今も毎晩 (immer noch jeden Abend) nennt der Satz eine Gewohnheit, daher braucht man das schlichte Präsens 寝る.",
+   "寝て": "寝て ist die verbindende て-Form; sie lässt den Satz offen, aber dieser muss auf 寝る enden.",
+   "寝ない": "寝ない heißt „schläft nicht“; 必ず (immer) sagt hier, dass er schlafen geht, daher widerspricht die Verneinung dem Sinn.",
+   "行かない": "行かない ist verneint; der Satz sagt, dass der Sprecher die Schule mag und jeden Tag hingeht, daher ist die Verneinung das Gegenteil.",
+   "行き": "行き ist der Stamm vor ます oder たい; als bloßes Satzende ist 行き unvollständig, und man braucht 行く.",
+   "行った": "行った ist die Vergangenheit; mit 今も毎日 (immer noch jeden Tag) beschreibt der Sprecher eine Gewohnheit, daher ist 行く richtig.",
+   "走った": "走った ist die Vergangenheit, aber 今も毎朝 (immer noch jeden Morgen) beschreibt eine andauernde Gewohnheit, daher passt das Präsens 走る.",
+   "走って": "走って ist die て-Form und kann keinen schlichten Satz beenden; die Gewohnheit wird mit 走る ausgedrückt.",
+   "走り": "走り ist der Stamm und braucht ます oder eine andere Endung; allein kann er hier keinen Satz abschließen.",
+   "起き": "起き ist nur der Stamm; um „ich stehe auf“ zu sagen, braucht das Verb die volle Wörterbuchendung 起きる.",
+   "起きた": "起きた ist die Vergangenheit, aber 明日 (morgen) weist auf die Zukunft, daher ist 起きる nötig.",
+   "起きて": "起きて ist die て-Form; sie bräuchte ein weiteres Verb danach, und 明日も ... um sechs endet mit 起きる.",
+   "飲まない": "飲まない ist verneint; der Vater mag Alkohol und trinkt trotzdem Bier, daher sagt die Verneinung das Gegenteil.",
+   "飲み": "飲み ist der Stamm und kann keinen schlichten Satz beenden; im Gewohnheitssatz braucht man 飲む.",
+   "飲んだ": "飲んだ ist die Vergangenheit; 今でも毎晩 (immer noch jeden Abend) ist eine gegenwärtige Gewohnheit, daher passt 飲んだ nicht.",
+   "飲んで": "飲んで ist die て-Form und kann den Satz nicht abschließen; nur 飲む passt zur Gewohnheit, Bier zu trinken."
+  }
  },
  "koto-ga-dekiru": {
   "t": "ことができる: können",
-  "x": "\"Dictionary form + ことができる\" bedeutet 'können' oder 'in der Lage sein': \"私は泳ぐことができます\" (Ich kann schwimmen). Es nennt auch Möglichkeit oder Erlaubnis: \"ここで泳ぐことができます\". Die Potenzialform 泳げる bedeutet dasselbe und ist lockerer. Beispiele: \"話すことができます\", \"読むことができません\"."
+  "x": "\"Dictionary form + ことができる\" sagt, dass man etwas kann oder darf: \"私は泳ぐことができます\" (Ich kann schwimmen), \"ここで写真を撮ることができません\" (Hier darf man nicht fotografieren). Das Verb bleibt in der Wörterbuchform; ことが ist ein festes Paar, weil できる mit が markiert, was getan werden kann. Die Verneinung ist できません. が nicht durch を, に oder のに ersetzen und kein た vor こと setzen: \"泳いだことがある\" heißt „ich bin schon geschwommen“, ein anderes Muster. Die Potenzialform (泳げる) bedeutet dasselbe und ist lockerer.",
+  "mw": [
+   "Vor できる steht が, nicht を: das, was getan werden kann, wird in diesem Muster mit が markiert.",
+   "Mit einem Verb in der Vergangenheit heißt ことがある „schon einmal getan“; Fähigkeit braucht die Wörterbuchform plus ことができる.",
+   "のに heißt „obwohl“ oder „um zu“ und kann こと im Muster für „können“ nicht ersetzen."
+  ],
+  "ow": {
+   "ことに": "ことに ist ein anderes Muster („beschlossen zu“, „erfreulicherweise“); vor できます muss das Getane mit が markiert werden, daher passt es hier nicht.",
+   "ことを": "ことを markiert das Objekt von Verben wie 知る oder 忘れる; できる nimmt が, daher kann ことを in diesen Sätzen nicht „kann schwimmen“ sagen.",
+   "のに": "のに heißt „obwohl“ oder „um zu“; es kann ein Verb nicht als „können“ mit できる verbinden, daher braucht jeder Satz hier ことが.",
+   "のを": "のを macht ein Verb als Objekt zum Nomen (見るのを忘れた); できる nimmt kein mit を markiertes Objekt, daher ist ことが hier richtig."
+  }
  },
  "koto-ga-aru": {
   "t": "たことがある: schon einmal getan",
-  "x": "\"た form + ことがある\" sagt, dass du etwas schon einmal erlebt hast: \"富士山に登ったことがあります\" (Ich bin schon einmal auf den Fuji gestiegen). Verneint: \"ことがありません\". Oft mit \"一度\" (einmal) oder \"まだ\" (noch nicht). Beispiele: \"寿司を食べたことがあります\", \"北海道へ行ったことがありません\"."
+  "x": "\"た form + ことがある\" sagt, dass man irgendwann im Leben etwas erlebt hat: \"富士山に登ったことがあります\" (Ich bin schon einmal auf den Fuji gestiegen). \"こと\" macht den Satzteil zum Nomen, und \"が\" markiert ihn als das, was existiert. Die Verneinung ist \"ことがありません\": \"まだ飛行機に乗ったことがありません\" (Ich bin noch nie geflogen). Zur Betonung dienen \"一度\" (einmal) oder \"前に\" (früher). Nicht für ein bestimmtes Ereignis wie „gestern“ verwenden; dafür sagt man \"昨日、映画を見ました\".",
+  "mw": [
+   "Das Verb muss in der schlichten Vergangenheit (た-Form) stehen, nicht in der Wörterbuchform; 'ことがある' nach einem Verb in Wörterbuchform bedeutet „manchmal“.",
+   "Dieses Muster dient der Lebenserfahrung; eine bestimmte Zeit wie „gestern“ braucht die gewöhnliche Vergangenheit.",
+   "Die Verneinung ist ことがありません, wobei das Verb davor in der た-Form bleibt."
+  ],
+  "ow": {
+   "たところ": "'たところ' heißt „hat gerade getan“ oder „als ich es tat, stellte ich fest“; in diesen Sätzen braucht man こと, um „erlebt haben“ zu sagen.",
+   "たほど": "'ほど' heißt „etwa“ oder „in dem Maße“; es kann ein Verb in der Vergangenheit nicht zu einer Erfahrung mit 'があります' machen.",
+   "たまで": "'まで' heißt „bis“ oder „sogar“, daher ergibt es hier nach einem Verb in der Vergangenheit vor があります keinen Sinn.",
+   "だけ": "'だけ' heißt „nur“; es macht das Verb nicht zum Nomen, daher ist 'この歌は前に聞いただけがあります' keine gültige Erfahrungswendung.",
+   "ところ": "'ところ' ist ein Nomen für Ort oder Moment; in 'った___があります' muss das Nomen für Erfahrung こと sein.",
+   "ところが": "'ところが' heißt „jedoch“ und leitet einen Gegensatz ein; es kann ことが in 'ありません' nicht ersetzen, um „noch nie getan“ zu sagen.",
+   "のが": "'のが' macht ein Verb zum Nomen für Vorlieben oder Fähigkeit, aber 'ことがある' ist das feste Erfahrungsmuster, daher ist のがありません hier falsch.",
+   "ほど": "'ほど' heißt „etwa“ oder „so viel wie“; es kann ein Verb in der Vergangenheit nicht mit あります verbinden, um eine frühere Erfahrung auszudrücken.",
+   "まで": "'まで' heißt „bis“ oder „so weit wie“; nach た-Form plus が markiert es keine Erfahrung, daher bricht der Satz.",
+   "もの": "'もの' ist ein konkretes Ding oder eine Begründungspartikel; in diesen Sätzen ist das abstrakte Nomen こと für „getan haben“ nötig.",
+   "ものが": "'ものが' bezieht sich auf ein körperliches Ding, das existiert; 'ありません' braucht hier ことが, um „noch nie getan“ zu bedeuten."
+  }
  },
  "tsumori-plan": {
   "t": "つもり: beabsichtigen",
-  "x": "\"Dictionary form + つもりです\" nennt einen Plan oder eine Absicht: \"来年、日本へ行くつもりです\" (Nächstes Jahr habe ich vor, nach Japan zu gehen). Verneint: \"ないつもりです\" oder \"つもりはありません\". Es ist eine persönliche Entscheidung, fester als たい. Beispiele: \"働くつもりです\", \"辞めないつもりです\"."
+  "x": "\"Dictionary form + つもりです\" nennt einen festen Plan oder eine Absicht: \"来年、日本へ行くつもりです\" (Ich habe vor, nächstes Jahr nach Japan zu fahren). Für einen negativen Plan nimmt man die ない-Form: \"明日は会社へ行かないつもりです\" (Ich habe nicht vor, morgen ins Büro zu gehen), oder \"つもりはありません\" für ein stärkeres Verneinen. Es ist eine persönliche Entscheidung, fester als „möchte“ mit たい. Nur für den eigenen Plan oder beim Fragen anderer verwenden; ein Verb in der Vergangenheit ändert die Bedeutung zu „so tun als ob“. Vergleiche \"ところです\" (gleich im Begriff zu tun).",
+  "mw": [
+   "Vor つもり steht für einen künftigen Plan die Wörterbuch- oder ない-Form; eine Vergangenheitsform wie 行った ändert die Bedeutung zu „dachte, ich hätte“.",
+   "Für „habe nicht vor“ setzt man ない vor つもり (行かないつもり), statt in schlichter Rede つもりがない zu sagen.",
+   "つもり nennt die eigene Absicht; sage es im Präsens, denn つもりでした heißt, dass der Plan aufgegeben wurde oder scheiterte."
+  ],
+  "ow": {
+   "ところ": "'ところ' heißt „gerade im Begriff“ in diesem Moment, nicht ein Plan; für eine Reise nächstes Jahr oder ein Berufsziel braucht man つもり.",
+   "ながら": "'ながら' heißt „während man etwas tut“ und verbindet zwei gleichzeitige Handlungen; es kann keinen Satz mit です beenden, um eine Absicht zu nennen.",
+   "ほか": "'ほか' heißt „andere“ oder „außer“ (wie in ほかに); es kann nicht auf 吸わない folgen, um „ich habe vor, nicht zu rauchen“ zu sagen.",
+   "より": "'より' heißt „als“ und bildet Vergleiche; nach einem Verb vor です drückt es keinen Plan und keine Absicht aus."
+  }
  },
  "mae-ni": {
   "t": "前に: bevor man etwas tut",
-  "x": "\"Dictionary form + 前に\" bedeutet 'bevor man etwas tut': \"寝る前に歯をみがきます\" (Vor dem Schlafengehen putze ich mir die Zähne). Mit einem Nomen nimmt man の: \"食事の前に\". Das Verb vor 前に steht immer in der Wörterbuchform, auch bei vergangenen Ereignissen. Beispiele: \"出かける前に\", \"三年前に\"."
+  "x": "\"Dictionary form + 前に\" heißt „bevor man etwas tut“: \"寝る前に歯をみがきます\" (Ich putze mir die Zähne, bevor ich ins Bett gehe). Bei einem Nomen setzt man の: \"試験の前に\" (vor der Prüfung). Das Verb vor 前に bleibt in der Wörterbuchform, auch wenn der ganze Satz in der Vergangenheit steht: \"日本へ来る前に、日本語を勉強しました\" (Ich habe Japanisch gelernt, bevor ich nach Japan kam). Das im Nebensatz zuerst genannte Ereignis geschieht später. Vergleiche \"てから\" und \"後で\" (danach) sowie \"ながら\" (gleichzeitig).",
+  "mw": [
+   "Das Verb vor 前に steht immer in der Wörterbuchform, auch wenn der Hauptsatz in der Vergangenheit steht.",
+   "Zwischen Nomen und 前に steht の (食事の前に), weil sich das Nomen nicht direkt mit 前 verbinden lässt.",
+   "Keine た-Form vor 前に: 食べた前に ist falsch, weil 前に auf eine spätere Handlung verweist."
+  ],
+  "ow": {
+   "たり": "'たり' zählt Beispielhandlungen auf („so etwas wie A und B tun“); es kann nicht „vor“ bedeuten und schließt sich nicht als Zeitangabe an den Satzteil an.",
+   "てから": "'てから' heißt „nachdem man etwas getan hat“ und kehrt die Reihenfolge um; diese Sätze brauchen eine Handlung, die vor dem Hauptverb geschieht.",
+   "ながら": "'ながら' heißt zwei gleichzeitige Handlungen; die Sätze beschreiben eine strenge Reihenfolge, daher braucht man hier „vor“ (前に).",
+   "後で": "'後で' heißt „nach“, das Gegenteil von 前に; hier muss die erste Handlung vor der Haupthandlung kommen, daher ist 後で falsch."
+  }
  },
  "ato-de": {
   "t": "てから・あとで: nachdem man etwas getan hat",
-  "x": "\"て-form + から\" und \"た form + あとで\" bedeuten 'nachdem man etwas getan hat': \"ご飯を食べてから、出かけます\" (Nach dem Essen gehe ich aus). \"てから\" betont die Reihenfolge der Schritte, \"あとで\" ist neutral. Mit einem Nomen nimmt man \"の後で\": \"食事の後で\". Beispiele: \"宿題をしてから遊びます\", \"仕事のあとで会いましょう\"."
+  "x": "Beide bedeuten „nachdem“. \"て-form + から\" betont, dass der erste Schritt abgeschlossen ist, bevor der zweite beginnt: \"手を洗ってから、ご飯を食べます\" (Nach dem Händewaschen esse ich). \"た-form + あとで\" ist ein neutrales „danach“: \"仕事が終わったあとで、飲みに行きましょう\" (Lass uns nach der Arbeit etwas trinken gehen). Bei Nomen steht \"の後で\": \"食事の後で\" (nach dem Essen). Nur das letzte Verb zeigt die Zeit. Typische Fehler: die Wörterbuchform vor \"あとで\" oder Verwechslung mit \"まえに\" („vor“, mit Wörterbuchform).",
+  "mw": [
+   "Vor あとで muss das Verb in der Vergangenheitsform (た-Form) stehen; die Wörterbuchform 洗う würde die umgekehrte Reihenfolge bedeuten.",
+   "から nach einem Verb in Wörterbuchform bedeutet „weil“; für „nachdem“ braucht man die て-Form plus から.",
+   "Bei einem einfachen Nomen wie 食事 muss vor あとで ein の stehen; das Nomen kann nicht direkt an あとで angehängt werden."
+  ],
+  "ow": {
+   "たり": "たり zählt Beispielhandlungen auf („mal dies, mal das“); in diesen Sätzen folgt klar ein Schritt auf den anderen, daher passt es nicht.",
+   "た前に": "た前に ist kein echtes Muster: 前に verlangt die Wörterbuchform (る前に) und bedeutet hier „vor“, nicht „nach“.",
+   "てから": "てから passt, wenn der erste Schritt in der て-Form steht, kann aber nicht hinter einem Verb in der Vergangenheit wie 終わった oder 食べた stehen.",
+   "ながら": "ながら bedeutet zwei gleichzeitige Handlungen; in diesen Sätzen ist die erste Handlung beendet, bevor die zweite beginnt.",
+   "まえに": "まえに bedeutet „vor“; hier geschieht die erste Handlung früher, daher würde まえに die Reihenfolge der Ereignisse umkehren.",
+   "ように": "ように bedeutet „damit“ oder „um zu“; es drückt ein Ziel aus, nicht dass eine abgeschlossene Handlung vor der nächsten liegt.",
+   "る前に": "る前に bedeutet „bevor man etwas tut“; es kehrt die Reihenfolge um und würde ein Verb in Wörterbuchform brauchen, nicht den Stamm in diesen Sätzen."
+  }
  },
  "nagara": {
   "t": "ながら: während man etwas tut",
-  "x": "\"Verb stem + ながら\" bedeutet, dass dieselbe Person zwei Handlungen gleichzeitig ausführt: \"音楽を聞きながら勉強します\" (Ich lerne und höre dabei Musik). Die Haupthandlung steht zuletzt. Nicht für zwei verschiedene Personen verwenden. Beispiele: \"歩きながら話します\", \"食べながら見ます\"."
+  "x": "\"Verb stem + ながら\" heißt, dass eine Person zwei Handlungen gleichzeitig ausführt, wobei die Haupthandlung zuletzt steht: \"音楽を聞きながら勉強します\" (Ich lerne und höre dabei Musik). Den Stamm bildet man, indem man ます streicht: \"聞きます\" wird zu \"聞きながら\", \"食べます\" zu \"食べながら\". Nicht an die Wörterbuchform oder て-Form hängen. Beide Handlungen brauchen dasselbe Subjekt; für zwei Personen nimmt man ein anderes Muster. Es heißt nicht „nachdem“: vergleiche \"食べてから\" (nach dem Essen). Beispiel: \"歩きながら話します\" (Ich rede beim Gehen).",
+  "mw": [
+   "ながら hängt am ます-Stamm (聞き), nicht an der Wörterbuchform 聞く.",
+   "ながら verbindet zwei Handlungen einer Person; ein anderes Subjekt im zweiten Satzteil ist falsch.",
+   "ながら hängt direkt am Stamm; die て-Form 食べて kann nicht davor stehen."
+  ],
+  "ow": {
+   "あとで": "あとで heißt „nach“; in diesen Sätzen überschneiden sich die beiden Handlungen zeitlich, daher ist das Wort für die Reihenfolge falsch.",
+   "ために": "ために heißt „zum Zweck von“; es nennt ein Ziel, aber diese Sätze beschreiben zwei Handlungen, die zusammen geschehen.",
+   "てから": "てから heißt, dass eine Handlung beendet ist, bevor die nächste beginnt; diese Sätze beschreiben gleichzeitige Handlungen, daher ist es falsch.",
+   "でも": "でも heißt „sogar“ oder „aber“; es kann zwei gleichzeitige Handlungen einer Person wie in diesen Sätzen nicht verbinden.",
+   "ので": "ので gibt einen Grund an („weil“); diese Sätze nennen keinen Grund, sondern zeigen zwei Handlungen zugleich.",
+   "まえに": "まえに heißt „vor“; die Handlungen hier geschehen zusammen und nicht eine früher als die andere."
+  }
  },
  "te-connect": {
   "t": "て-Form: Abfolge von Handlungen",
-  "x": "Die て-Form verbindet Handlungen in der Reihenfolge, in der sie geschehen; nur das letzte Verb zeigt Zeit und Höflichkeit: \"朝起きて、顔を洗って、朝ご飯を食べます\" (Ich stehe auf, wasche mein Gesicht und frühstücke). Gut für Abläufe im Tag oder in Rezepten. Beispiele: \"駅へ行って、電車に乗ります\"."
+  "x": "Die て-Form verbindet Handlungen in der Reihenfolge, in der sie geschehen, und nur das letzte Verb zeigt Zeit und Höflichkeit: \"朝起きて、顔を洗って、朝ご飯を食べます\" (Ich stehe auf, wasche mein Gesicht und frühstücke). Man bildet sie aus der Wörterbuchform: 起きる wird \"起きて\", 洗う wird \"洗って\", 消す wird \"消して\". Sie dient Tagesabläufen und Rezeptschritten: \"銀行へ行って、お金を出します\" (Ich gehe zur Bank und hebe Geld ab). Häufige Fehler sind Vergangenheits- oder Verneinungsendungen an den früheren Verben und falsche Lautwechsel. Anders als てから zählt sie nur Schritte auf.",
+  "mw": [
+   "Frühere Verben bleiben in der て-Form; ein ました an jedem bricht die Kette, und nur das letzte Verb trägt die Zeit.",
+   "行く ist unregelmäßig: seine て-Form ist 行って, nicht 行きて; nutze für jede Verbgruppe den richtigen Lautwechsel.",
+   "Verbinde die Schritte mit て, nicht mit einem Komma nach der ます-Form; nur das letzte Verb soll den Satz beenden."
+  ],
+  "ow": {
+   "た": "た ist die schlichte Vergangenheitsendung; sie würde den Satz zu früh beenden, während die früheren Verben in diesen Sätzen in der て-Form bleiben müssen.",
+   "で": "で ist die stimmhafte Form nach Verben auf む, ぶ, ぬ, ぐ; diese Verben enden auf る, う, す oder く, daher ist で hier falsch.",
+   "ない": "ない bildet eine Verneinung; diese Sätze zählen Handlungen auf, die der Reihe nach wirklich geschehen, daher passt eine verneinte Form nicht."
+  }
  },
  "kara-because": {
   "t": "から: weil",
