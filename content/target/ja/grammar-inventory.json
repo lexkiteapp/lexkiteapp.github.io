@@ -6760,7 +6760,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V て形 + も / A い→くても / N・な形 + でも + 結果（いくら・たとえ・どんなに）",
+   "mistakes": [
+    {
+     "wrong": "この靴は高いでも、買います。",
+     "right": "この靴は高くても、買います。"
+    },
+    {
+     "wrong": "たとえ日曜日ても、仕事があります。",
+     "right": "たとえ日曜日でも、仕事があります。"
+    },
+    {
+     "wrong": "いくら呼んても、返事がありません。",
+     "right": "いくら呼んでも、返事がありません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "雨が降っても、行きます。",
+     "en": "I will go even if it rains."
+    },
+    {
+     "s": "どんなに忙しくても、朝ご飯は食べます。",
+     "en": "However busy I am, I eat breakfast."
+    },
+    {
+     "s": "日曜日でも、仕事があります。",
+     "en": "Even on Sunday, I have work."
+    }
+   ]
   },
   {
    "id": "tara-dou",
@@ -6774,7 +6803,36 @@
    "tenses": [
     "tara"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V た形 + らどうですか / V た形 + らどう？（提案）",
+   "mistakes": [
+    {
+     "wrong": "少し休みながらどうですか。",
+     "right": "少し休んだらどうですか。"
+    },
+    {
+     "wrong": "先生に相談してもどうですか。",
+     "right": "先生に相談したらどうですか。"
+    },
+    {
+     "wrong": "少し休むらどうですか。",
+     "right": "少し休んだらどうですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "少し休んだらどうですか。",
+     "en": "Why don't you take a rest?"
+    },
+    {
+     "s": "先生に相談したらどうですか。",
+     "en": "Why don't you consult the teacher?"
+    },
+    {
+     "s": "もう一度、聞いてみたらどう？",
+     "en": "Why don't you try asking once more?"
+    }
+   ]
   },
   {
    "id": "ka-dou-ka",
@@ -6786,7 +6844,36 @@
    "example": "彼が来るかどうか分かりません。",
    "example_en": "I don't know whether he will come.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "普通形 + かどうか + 分かる・調べる・聞く（な形・N は だ を省く）",
+   "mistakes": [
+    {
+     "wrong": "彼が来るかどう分かりません。",
+     "right": "彼が来るかどうか分かりません。"
+    },
+    {
+     "wrong": "その店が開いているかもしれ、電話で聞きます。",
+     "right": "その店が開いているかどうか、電話で聞きます。"
+    },
+    {
+     "wrong": "この答えが正しいのかどうか、確かめてください。",
+     "right": "この答えが正しいかどうか、確かめてください。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "彼が来るかどうか分かりません。",
+     "en": "I don't know whether he will come."
+    },
+    {
+     "s": "明日、雨が降るかどうか調べてください。",
+     "en": "Please check whether it will rain tomorrow."
+    },
+    {
+     "s": "パーティーに行けるかどうか、まだ分かりません。",
+     "en": "I don't know yet if I can go to the party."
+    }
+   ]
   },
   {
    "id": "embedded-question",
@@ -6800,7 +6887,32 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "疑問詞 + 〜か(普通形) + 決める/分かる/知る/教える",
+   "mistakes": [
+    {
+     "wrong": "何を食べたいを決めましたか。",
+     "right": "何を食べたいか決めましたか。"
+    },
+    {
+     "wrong": "誰が来るがわかりません。",
+     "right": "誰が来るか分かりません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "どこへ行くか教えてください。",
+     "en": "Please tell me where you are going."
+    },
+    {
+     "s": "誰が窓を割ったか分かりません。",
+     "en": "I do not know who broke the window."
+    },
+    {
+     "s": "会議が何時に始まるか知っていますか。",
+     "en": "Do you know what time the meeting starts?"
+    }
+   ]
   },
   {
    "id": "to-iu-noun",
@@ -6814,7 +6926,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "名前・言葉 + という + 名詞(〜という人/名前/店)",
+   "mistakes": [
+    {
+     "wrong": "田中といって人から電話がありました。",
+     "right": "田中という人から電話がありました。"
+    },
+    {
+     "wrong": "「さくら」といい名前の猫を飼っています。",
+     "right": "「さくら」という名前の猫を飼っています。"
+    },
+    {
+     "wrong": "山本さんとして方をご存じですか。",
+     "right": "山本さんという方をご存じですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "日本という国に住んでいます。",
+     "en": "I live in a country called Japan."
+    },
+    {
+     "s": "さくらという名前の友達がいます。",
+     "en": "I have a friend named Sakura."
+    },
+    {
+     "s": "駅前に「ひまわり」という店があります。",
+     "en": "There is a shop called Himawari in front of the station."
+    }
+   ]
   },
   {
    "id": "koto-da-advice",
@@ -6826,7 +6967,36 @@
    "example": "試験に合格したければ、毎日勉強することだ。",
    "example_en": "If you want to pass, study every day.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V辞書形/Vない形 + ことだ/ことです(〜たければ、〜ことだ)",
+   "mistakes": [
+    {
+     "wrong": "試験に合格したければ、毎日勉強するはずだ。",
+     "right": "試験に合格したければ、毎日勉強することだ。"
+    },
+    {
+     "wrong": "健康でいたければ、無理をするないことだ。",
+     "right": "健康でいたければ、無理をしないことだ。"
+    },
+    {
+     "wrong": "疲れたときは、早く寝たことです。",
+     "right": "疲れたときは、早く寝ることです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "漢字を覚えたければ、何度も書くことだ。",
+     "en": "If you want to learn kanji, you should write them over and over."
+    },
+    {
+     "s": "風邪を治すには、早く寝ることです。",
+     "en": "The way to get over a cold is to go to bed early."
+    },
+    {
+     "s": "体を大切にしたいなら、無理をしないことだ。",
+     "en": "If you value your health, don't push yourself."
+    }
+   ]
   },
   {
    "id": "nda-explanation",
@@ -6840,7 +7010,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "普通形 + んです / のです ; N・な形容詞 + なんです",
+   "mistakes": [
+    {
+     "wrong": "頭が痛いなんです。",
+     "right": "頭が痛いんです。"
+    },
+    {
+     "wrong": "どうしたですか。",
+     "right": "どうしたんですか。"
+    },
+    {
+     "wrong": "今日は忙しいがです。",
+     "right": "今日は忙しいんです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "頭が痛いんです。",
+     "en": "It's that my head hurts."
+    },
+    {
+     "s": "どうしたんですか。",
+     "en": "What's wrong?"
+    },
+    {
+     "s": "実は、来月国へ帰るんです。",
+     "en": "Actually, I'm going back to my country next month."
+    }
+   ]
   },
   {
    "id": "chau-casual",
@@ -6854,7 +7053,36 @@
    "tenses": [
     "ta"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "て形 + しまう → ちゃう ; ている → てる ; ておく → とく",
+   "mistakes": [
+    {
+     "wrong": "財布を忘れとった。",
+     "right": "財布を忘れちゃった。"
+    },
+    {
+     "wrong": "今、何してるが？",
+     "right": "今、何してるの？"
+    },
+    {
+     "wrong": "先に買ってとくよ。",
+     "right": "先に買っとくよ。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "財布を忘れちゃった。",
+     "en": "Oops, I forgot my wallet."
+    },
+    {
+     "s": "今、何してるの？",
+     "en": "What are you doing now?"
+    },
+    {
+     "s": "先に買っとくよ。",
+     "en": "I'll buy it beforehand."
+    }
+   ]
   },
   {
    "id": "seigo-intro",
@@ -6868,7 +7096,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "お + V語幹 + になる(尊敬) ; お + V語幹 + する(謙譲)",
+   "mistakes": [
+    {
+     "wrong": "先生はもうお帰りしました。",
+     "right": "先生はもうお帰りになりました。"
+    },
+    {
+     "wrong": "私が資料をお持ちになります。",
+     "right": "私が資料をお持ちします。"
+    },
+    {
+     "wrong": "お客様はロビーでお待ちしています。",
+     "right": "お客様はロビーでお待ちになっています。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "先生は、もうお帰りになりました。",
+     "en": "The teacher has already gone home."
+    },
+    {
+     "s": "私が資料をお持ちします。",
+     "en": "I'll bring the materials."
+    },
+    {
+     "s": "部長は何時ごろお戻りになりますか。",
+     "en": "About what time will the manager return?"
+    }
+   ]
   },
   {
    "id": "o-verb-ni-naru",
@@ -6882,7 +7139,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "お + 動詞ます形の語幹 + になる (ます形: お〜になります／お〜になっています)。する動詞: ご + 名詞 + なさる",
+   "mistakes": [
+    {
+     "wrong": "私が先生をお待ちになります。",
+     "right": "私が先生をお待ちします。"
+    },
+    {
+     "wrong": "先生は新聞をお読みしています。",
+     "right": "先生は新聞をお読みになっています。"
+    },
+    {
+     "wrong": "社長は新しい車をお買いなりました。",
+     "right": "社長は新しい車をお買いになりました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "先生はもうお帰りになりました。",
+     "en": "The teacher has already gone home."
+    },
+    {
+     "s": "部長は今、お電話をお使いになっています。",
+     "en": "The department head is using the phone now."
+    },
+    {
+     "s": "お客様はこちらでお待ちになってください。",
+     "en": "Please wait here, sir or madam."
+    }
+   ]
   },
   {
    "id": "o-verb-suru",
@@ -6896,7 +7182,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "お + 動詞ます形の語幹 + する／いたす (ご + 名詞 + する)。例: お持ちします、ご案内します",
+   "mistakes": [
+    {
+     "wrong": "先生、そのかばんをお持ちになりましょうか。",
+     "right": "先生、そのかばんをお持ちしましょうか。"
+    },
+    {
+     "wrong": "お客様、会場まで私がご案内になります。",
+     "right": "お客様、会場まで私がご案内します。"
+    },
+    {
+     "wrong": "のちほど、私からお電話くださいます。",
+     "right": "のちほど、私からお電話します。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "先生、資料は私がお届けします。",
+     "en": "Professor, I will deliver the materials to you."
+    },
+    {
+     "s": "こちらでお待ちしています。",
+     "en": "We are waiting for you here."
+    },
+    {
+     "s": "明日、ご連絡いたします。",
+     "en": "I will contact you tomorrow."
+    }
+   ]
   },
   {
    "id": "irassharu-set",
@@ -6910,7 +7225,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "いらっしゃる(行く・来る・いる)・おっしゃる(言う)・なさる(する)・召し上がる(食べる・飲む)。ます形: いらっしゃいます",
+   "mistakes": [
+    {
+     "wrong": "先生は昨日、学校へ参りました。",
+     "right": "先生は昨日、学校へいらっしゃいました。"
+    },
+    {
+     "wrong": "お客様、何をいただきますか。",
+     "right": "お客様、何を召し上がりますか。"
+    },
+    {
+     "wrong": "社長は何と申しましたか。",
+     "right": "社長は何とおっしゃいましたか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "先生は今、教室にいらっしゃいます。",
+     "en": "The teacher is in the classroom now."
+    },
+    {
+     "s": "部長は毎朝、ジョギングをなさいます。",
+     "en": "The department head jogs every morning."
+    },
+    {
+     "s": "どうぞ、お茶を召し上がってください。",
+     "en": "Please have some tea."
+    }
+   ]
   },
   {
    "id": "mairu-itasu-set",
@@ -6924,7 +7268,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "私/うち + 参ります(行く・来る)/申します(言う)/いたします(する) ↔ 相手: いらっしゃる/おっしゃる/なさる",
+   "mistakes": [
+    {
+     "wrong": "はじめまして。私は田中とおっしゃいます。",
+     "right": "はじめまして。私は田中と申します。"
+    },
+    {
+     "wrong": "明日、私が御社にいらっしゃいます。",
+     "right": "明日、私が御社に参ります。"
+    },
+    {
+     "wrong": "受付は私がなさいます。",
+     "right": "受付は私がいたします。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "はじめまして。田中と申します。",
+     "en": "Nice to meet you. My name is Tanaka."
+    },
+    {
+     "s": "明日、私が御社に参ります。",
+     "en": "I will come to your company tomorrow."
+    },
+    {
+     "s": "今後ともよろしくお願いいたします。",
+     "en": "I look forward to your continued support."
+    }
+   ]
   },
   {
    "id": "o-ka-adj",
@@ -6938,7 +7311,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "お + 和語(お茶・お名前・お仕事) / ご + 漢語(ご両親・ご出席・ご氏名・ご説明) ※自分の物には付けない",
+   "mistakes": [
+    {
+     "wrong": "お両親はお元気ですか。",
+     "right": "ご両親はお元気ですか。"
+    },
+    {
+     "wrong": "ご名前を教えていただけますか。",
+     "right": "お名前を教えていただけますか。"
+    },
+    {
+     "wrong": "私のご家族は元気です。",
+     "right": "私の家族は元気です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ご両親はお元気ですか。",
+     "en": "Are your parents well?"
+    },
+    {
+     "s": "お名前を教えていただけますか。",
+     "en": "May I have your name, please?"
+    },
+    {
+     "s": "ご出席をお待ちしています。",
+     "en": "We look forward to your attendance."
+    }
+   ]
   },
   {
    "id": "counter-irregular",
@@ -6952,7 +7354,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "数 + 助数詞(本・匹・杯・枚・台・人) ※一・三・六・八・十で音が変わる(いっぽん・さんびき・ろっぱい)",
+   "mistakes": [
+    {
+     "wrong": "ビールをさんほん買いました。",
+     "right": "ビールをさんぼん買いました。"
+    },
+    {
+     "wrong": "犬がろくひきいます。",
+     "right": "犬がろっぴきいます。"
+    },
+    {
+     "wrong": "お客様にお茶をろくはい出しました。",
+     "right": "お客様にお茶をろっぱい出しました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ビールを三本買いました。",
+     "en": "I bought three bottles of beer."
+    },
+    {
+     "s": "犬が六匹います。",
+     "en": "There are six dogs."
+    },
+    {
+     "s": "コーヒーを二杯飲みました。",
+     "en": "I drank two cups of coffee."
+    }
+   ]
   },
   {
    "id": "counter-more-b1",
@@ -6966,7 +7397,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N が 数+階/足/匹/頭/羽 います・です(階=floors, 足=pairs, 匹=small animals, 頭=large animals, 羽=birds)",
+   "mistakes": [
+    {
+     "wrong": "庭に鳥が三匹います。",
+     "right": "庭に鳥が三羽います。"
+    },
+    {
+     "wrong": "動物園に象が三匹います。",
+     "right": "動物園に象が三頭います。"
+    },
+    {
+     "wrong": "私の部屋は五足です。",
+     "right": "私の部屋は五階です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "犬が二匹、鳥が三羽います。",
+     "en": "There are two dogs and three birds."
+    },
+    {
+     "s": "このビルは十階建てです。",
+     "en": "This is a ten-story building."
+    },
+    {
+     "s": "動物園に象が三頭います。",
+     "en": "There are three elephants at the zoo."
+    }
+   ]
   },
   {
    "id": "age-date-number",
@@ -6980,7 +7440,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "数+歳(ages) / 数+万・億(big numbers) / 数+円(yen) / 約+数(about)",
+   "mistakes": [
+    {
+     "wrong": "姉は三十年です。",
+     "right": "姉は三十歳です。"
+    },
+    {
+     "wrong": "この町の人口は約五十千人です。",
+     "right": "この町の人口は約五十万人です。"
+    },
+    {
+     "wrong": "この切手は百二十人です。",
+     "right": "この切手は百二十円です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この町の人口は約五十万人です。",
+     "en": "The town has a population of about five hundred thousand."
+    },
+    {
+     "s": "祖母は今年、八十歳になりました。",
+     "en": "Grandma turned eighty this year."
+    },
+    {
+     "s": "この車の値段は二百万円です。",
+     "en": "This car costs two million yen."
+    }
+   ]
   },
   {
    "id": "fraction-percent",
@@ -6994,7 +7483,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "X分のY(Y/X) / 数+割(tenths) / 数+倍(times) / 数+パーセント",
+   "mistakes": [
+    {
+     "wrong": "生徒の三倍が自転車で通っています。",
+     "right": "生徒の三割が自転車で通っています。"
+    },
+    {
+     "wrong": "一分の二は半分です。",
+     "right": "二分の一は半分です。"
+    },
+    {
+     "wrong": "値段は去年の二割になりました。去年は千円で、今年は二千円です。",
+     "right": "値段は去年の二倍になりました。去年は千円で、今年は二千円です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "生徒の三割が自転車で通っています。",
+     "en": "Thirty percent of the students commute by bike."
+    },
+    {
+     "s": "二分の一は半分です。",
+     "en": "One out of two is a half."
+    },
+    {
+     "s": "会員の数は三倍に増えました。",
+     "en": "The number of members tripled."
+    }
+   ]
   },
   {
    "id": "gairaigo-adj",
@@ -7008,7 +7526,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "カタカナ語 + です / な + 名詞 / ではありません / でした",
+   "mistakes": [
+    {
+     "wrong": "シンプルいデザインが好きです。",
+     "right": "シンプルなデザインが好きです。"
+    },
+    {
+     "wrong": "この店はとてもおしゃれいです。",
+     "right": "この店はとてもおしゃれです。"
+    },
+    {
+     "wrong": "カジュアルの服で来てください。",
+     "right": "カジュアルな服で来てください。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "この店はとてもおしゃれです。",
+     "en": "This shop is very stylish."
+    },
+    {
+     "s": "私はシンプルな部屋が好きです。",
+     "en": "I like simple rooms."
+    },
+    {
+     "s": "彼の説明はスムーズでした。",
+     "en": "His explanation went smoothly."
+    }
+   ]
   },
   {
    "id": "fukugou-verb",
@@ -7022,7 +7569,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "動詞のます形の語幹 + 始める / 終わる / 続ける / 出す(+ ました)",
+   "mistakes": [
+    {
+     "wrong": "三時から勉強し始まりました。",
+     "right": "三時から勉強し始めました。"
+    },
+    {
+     "wrong": "宿題を全部やる終わりました。",
+     "right": "宿題を全部やり終わりました。"
+    },
+    {
+     "wrong": "突然、雨が降り出ました。",
+     "right": "突然、雨が降り出しました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "彼は朝から本を読み続けています。",
+     "en": "He has been reading a book since morning."
+    },
+    {
+     "s": "子どもたちが急に走り出しました。",
+     "en": "The children suddenly started running."
+    },
+    {
+     "s": "昨日、手紙を書き終わりました。",
+     "en": "I finished writing the letter yesterday."
+    }
+   ]
   },
   {
    "id": "suffix-teki-sei",
@@ -7036,7 +7612,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "名詞 + 的(な/に)/ 名詞 + 性 / 名詞 + 化(する)",
+   "mistakes": [
+    {
+     "wrong": "それは一般な考え方です。",
+     "right": "それは一般的な考え方です。"
+    },
+    {
+     "wrong": "この車は安全的が高いです。",
+     "right": "この車は安全性が高いです。"
+    },
+    {
+     "wrong": "社会のデジタル性が進んでいます。",
+     "right": "社会のデジタル化が進んでいます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "経済的な問題が心配です。",
+     "en": "I am worried about the financial problem."
+    },
+    {
+     "s": "この薬は安全性が確認されています。",
+     "en": "The safety of this medicine has been confirmed."
+    },
+    {
+     "s": "町の都市化が急速に進みました。",
+     "en": "The urbanization of the town advanced rapidly."
+    }
+   ]
   },
   {
    "id": "onomatopoeia",
@@ -7050,7 +7655,36 @@
    "tenses": [
     "te"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "擬音語・擬態語（ざあざあ／ふわふわ）＋ と／する／です",
+   "mistakes": [
+    {
+     "wrong": "雨がざあざあを降っています。",
+     "right": "雨がざあざあ降っています。"
+    },
+    {
+     "wrong": "昨夜はふわふわ寝ました。",
+     "right": "昨夜はぐっすり寝ました。"
+    },
+    {
+     "wrong": "緊張して、胸がどきします。",
+     "right": "緊張して、胸がどきどきします。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "雨がざあざあ降っています。",
+     "en": "The rain is pouring down."
+    },
+    {
+     "s": "このパンはふわふわしています。",
+     "en": "This bread is soft and fluffy."
+    },
+    {
+     "s": "試合の前は、いつも胸がどきどきします。",
+     "en": "Before a match, my heart always pounds."
+    }
+   ]
   },
   {
    "id": "fillers-backchannel",
@@ -7064,7 +7698,36 @@
    "tenses": [
     "caus"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "フィラー（ええと／あのう）・あいづち（なるほど／へえ／そうですか）＋ 文",
+   "mistakes": [
+    {
+     "wrong": "「昨日、富士山に登りました。」「さようなら、すごいですね。」",
+     "right": "「昨日、富士山に登りました。」「へえ、すごいですね。」"
+    },
+    {
+     "wrong": "「説明は分かりましたか。」「はい、おやすみなさい、よく分かりました。」",
+     "right": "「説明は分かりましたか。」「はい、なるほど、よく分かりました。」"
+    },
+    {
+     "wrong": "ごめんなさい、駅はどこですか。",
+     "right": "あのう、すみません。駅はどこですか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "ええと、そうですね、少し考えさせてください。",
+     "en": "Well, let me think a little."
+    },
+    {
+     "s": "「昨日は百キロ走りました。」「へえ、すごいですね。」",
+     "en": "\"Yesterday I ran a hundred kilometers.\" \"Wow, that is amazing.\""
+    },
+    {
+     "s": "なるほど、そういう意味だったんですね。",
+     "en": "I see, so that is what it meant."
+    }
+   ]
   },
   {
    "id": "discourse-sosite",
@@ -7078,7 +7741,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "文1。そして／それから／それに、文2。",
+   "mistakes": [
+    {
+     "wrong": "朝ご飯を食べました。それに、学校へ行きました。",
+     "right": "朝ご飯を食べました。それから、学校へ行きました。"
+    },
+    {
+     "wrong": "このカフェは安いです。それから、静かです。",
+     "right": "このカフェは安いです。それに、静かです。"
+    },
+    {
+     "wrong": "この靴はきれいです。そして、高すぎて買えません。",
+     "right": "この靴はきれいです。しかし、高すぎて買えません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "このカフェは安いです。それに、静かです。",
+     "en": "This cafe is cheap. Besides, it is quiet."
+    },
+    {
+     "s": "手を洗いました。それから、ご飯を食べました。",
+     "en": "I washed my hands. Then I ate."
+    },
+    {
+     "s": "兄は料理が上手です。そして、掃除も好きです。",
+     "en": "My brother cooks well. And he likes cleaning too."
+    }
+   ]
   },
   {
    "id": "discourse-dakara",
@@ -7092,7 +7784,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "原因・理由。だから／それで／ですから、結果（意志・依頼・過去の結果）",
+   "mistakes": [
+    {
+     "wrong": "雨でした。だから、傘を持って行ってください。でも、家にいました。",
+     "right": "雨でした。だから、家にいました。"
+    },
+    {
+     "wrong": "道が混んでいました。ですから、遅れたでしょう。それとも、休みました。",
+     "right": "道が混んでいました。それで、遅れました。"
+    },
+    {
+     "wrong": "本日は定休日です。だから、ご予約はお受けできません。",
+     "right": "本日は定休日です。ですから、ご予約はお受けできません。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "熱がありました。それで、学校を休みました。",
+     "en": "I had a fever. So I stayed home from school."
+    },
+    {
+     "s": "明日は試験です。だから、今晩は早く寝ます。",
+     "en": "Tomorrow is the exam. So I will go to bed early tonight."
+    },
+    {
+     "s": "今日は忙しいです。ですから、行けません。",
+     "en": "I am busy today. Therefore I cannot go."
+    }
+   ]
   },
   {
    "id": "discourse-shikashi",
@@ -7106,7 +7827,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "文1。しかし／でも／ところが、文2（逆の内容・予想外の結果）",
+   "mistakes": [
+    {
+     "wrong": "行きたいです。だから、お金がありません。",
+     "right": "行きたいです。でも、お金がありません。"
+    },
+    {
+     "wrong": "駅に行きました。それに、電車は止まっていました。",
+     "right": "駅に行きました。ところが、電車は止まっていました。"
+    },
+    {
+     "wrong": "頑張りました。つまり、だめでした。",
+     "right": "頑張りました。しかし、だめでした。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "何度も電話しました。しかし、まだ返事がありません。",
+     "en": "I called several times. However, there has been no reply yet."
+    },
+    {
+     "s": "この靴はすてきです。でも、私には大きすぎます。",
+     "en": "These shoes are lovely. But they are too big for me."
+    },
+    {
+     "s": "久しぶりに店へ行きました。ところが、もうなくなっていました。",
+     "en": "I went to the shop after a long time. But it was already gone."
+    }
+   ]
   },
   {
    "id": "discourse-tsumari",
@@ -7120,7 +7870,36 @@
    "tenses": [
     "nai"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "文1。つまり、言い換え／文1。たとえば、具体例（AやBです）",
+   "mistakes": [
+    {
+     "wrong": "彼は私の兄の息子、たとえば、私のおいです。",
+     "right": "彼は私の兄の息子、つまり、私のおいです。"
+    },
+    {
+     "wrong": "日本には有名な都市がたくさんあります。つまり、京都や奈良です。",
+     "right": "日本には有名な都市がたくさんあります。たとえば、京都や奈良です。"
+    },
+    {
+     "wrong": "今日は用事があります。それに、行けないということですね。",
+     "right": "今日は用事があります。つまり、行けないということですね。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "あの人は妻の兄、つまり、私の義理の兄です。",
+     "en": "That person is my wife's brother, that is, my brother-in-law."
+    },
+    {
+     "s": "新しい趣味を始めてみましょう。たとえば、絵を描くことです。",
+     "en": "Let us try a new hobby, for example drawing."
+    },
+    {
+     "s": "明日は仕事があります。つまり、来られないということですか。",
+     "en": "I have work tomorrow. So, you mean you cannot come?"
+    }
+   ]
   },
   {
    "id": "sonkei-forms",
@@ -7134,7 +7913,36 @@
    "tenses": [
     "pass"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "お＋V(ます形の語幹)＋になる / ご覧になる・おっしゃる・いらっしゃる・召し上がる / V＋れる・られる",
+   "mistakes": [
+    {
+     "wrong": "先生が本をお読みしました。",
+     "right": "先生が本をお読みになりました。"
+    },
+    {
+     "wrong": "お客様は何をいただきますか。",
+     "right": "お客様は何を召し上がりますか。"
+    },
+    {
+     "wrong": "部長が明日まいります。",
+     "right": "部長が明日いらっしゃいます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "先生が本をお読みになりました。",
+     "en": "The teacher read a book."
+    },
+    {
+     "s": "社長はもう帰られました。",
+     "en": "The president has already gone home."
+    },
+    {
+     "s": "お客様は何を召し上がりますか。",
+     "en": "What would you like to have, sir?"
+    }
+   ]
   },
   {
    "id": "kenjou-forms",
@@ -7148,7 +7956,36 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "お＋V(ます形の語幹)＋する / ご＋N＋いたす / 伺う・申す・拝見する・いただく",
+   "mistakes": [
+    {
+     "wrong": "先生が資料を拝見しました。",
+     "right": "先生が資料をご覧になりました。"
+    },
+    {
+     "wrong": "私は田中とおっしゃいます。",
+     "right": "私は田中と申します。"
+    },
+    {
+     "wrong": "私が荷物をお持ちになります。",
+     "right": "私が荷物をお持ちします。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私が資料をお持ちします。",
+     "en": "I will carry the documents."
+    },
+    {
+     "s": "明日、部長のお宅に伺います。",
+     "en": "Tomorrow I will visit the manager's house."
+    },
+    {
+     "s": "資料を拝見しました。",
+     "en": "I have looked at the documents."
+    }
+   ]
   },
   {
    "id": "teineigo-gozaimasu",
@@ -7162,7 +7999,36 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N＋でございます / ございます / ございません / ありがとうございます",
+   "mistakes": [
+    {
+     "wrong": "こちらが会議室がございます。",
+     "right": "こちらが会議室でございます。"
+    },
+    {
+     "wrong": "お手洗いは二階にでございます。",
+     "right": "お手洗いは二階にございます。"
+    },
+    {
+     "wrong": "お客様はロビーにございます。",
+     "right": "お客様はロビーにいらっしゃいます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "こちらが受付でございます。",
+     "en": "This is the reception desk."
+    },
+    {
+     "s": "お手洗いは二階にございます。",
+     "en": "The restroom is on the second floor."
+    },
+    {
+     "s": "本日は誠にありがとうございます。",
+     "en": "Thank you very much for today."
+    }
+   ]
   },
   {
    "id": "o-te-kudasai",
