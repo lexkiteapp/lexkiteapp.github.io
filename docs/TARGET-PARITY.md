@@ -155,6 +155,25 @@ Cờ khoá `de_*`/`zh_*`/`fi_*` TẮT (`ready:false`); chỉ bật khi đạt ch
 
 Luật: nguồn mở/giấy phép đúng; không chép đề bản quyền; không nới cổng; UI đổi → ảnh trước/sau gửi chủ duyệt.
 
+## 6b. Bảng khoảng cách zh · de · es so với EN (đo 14/12/2026, đếm từ `content/target/<tl>/`, `scripts/content-score.mjs`)
+
+| Mảng (chuẩn ngang EN, PSTD) | EN | zh | de | es |
+|---|---|---|---|---|
+| Từ qua cổng (5.000) | 10.683 | **30** (231 nháp chờ duyệt) | **30** (465 nháp chờ duyệt) | 3.068 (thiếu ~1.930) |
+| Điểm ngữ pháp A1–B2 / C1–C2 (230) | 300 | 168 / 0 | 176 / 0 | 230 (C1 35, C2 30) |
+| Bài tập điền từ (2.300) | 3.258 | 1.680 (73 %) | **528 (23 %)** | 2.300 |
+| Giải thích gx: số ngôn ngữ · sâu ≥ 400 ký tự | 9 bước | 15 ngôn ngữ · 168/168 | **1/15 ngôn ngữ (chỉ en)** · 175/176 | 15 ngôn ngữ · **0/230** (1 đoạn ~143) |
+| Can-do 15 ngôn ngữ | đủ | 168 mục × 15 | 176 mục × **1** | 230 × 15 |
+| Câu ví dụ dịch 15 ngôn ngữ (5.000) | có | 0 | 0 | 0 |
+| Truyện ngắn có câu hỏi (30) | 36 | 16 (A1+A2) | **0** | **0** |
+| Cuộc gọi AI (48) | 160 | **0** | **0** | 29 |
+| Chủ đề phát âm (12) · xếp lớp · lộ trình ngày (`path-ui`) | đủ · có · 398 ngày | 0 · ✗ · ✗ | 0 · ✗ · ✗ | 2 · 40 câu chưa có màn · 230 ngày |
+| Đề kiểu kỳ thi (HSK / Goethe / DELE) | ~7.000 câu | **0** | **0** | 192 (DELE/SIELE) |
+| Nghe · đọc · viết | 80 · 728 · 418 | 0 | 0 | 0 |
+| Lớp giao diện/dịch cho người dùng nói tiếng đó học tiếng Anh | đủ | (zh có UI + explain + content) | **de có**: UI 7.026 chuỗi, explain 7.011, content 5.821; bản ngữ đang rà (zip ChatGPT) | có |
+
+Thứ tự lấp (khoảng cách lớn nhất trước): (1) kho từ zh/de qua tuyến Claude (§7); (2) de: gx 14 ngôn ngữ còn lại + Can-do 14 ngôn ngữ + bài tập 528→2.300 + truyện; (3) zh/de: cuộc gọi, phát âm, xếp lớp, lộ trình, đề; (4) es: giải thích sâu 230 điểm, truyện, đề, cuộc gọi 29→48, phát âm 2→12; (5) câu ví dụ 15 ngôn ngữ cả ba. Truyện zh còn 14 (B1/B2), de 30.
+
 ## 7. Tuyến Claude cho kho từ (06/12, khi hạn mức Gemini/Groq nghẽn: 24 từ/100 phút)
 `gen.mjs --ext-out f` dựng lô ứng viên (lemma qua kaikki, chống trùng, kèm lời nhắc soạn/chấm/dịch ngược của bảng `tl-gen.mjs`), không gọi AI. Phiên Claude: Sonnet soạn mục (lô 50–100), hai phiên chấm mù tách biệt (khác phiên, ưu tiên khác mô hình) + một phiên dịch ngược, ghi vào `content/target/<tl>/ext/in-NN.json` (`drafts`, `auditA`, `auditB`, `bt`, `models`). Dispatch `target-content` với `ext=<đường tệp>` chạy `gen.mjs --ext-in`: ĐÚNG cổng cũ (LanguageTool 0 lỗi → ngưỡng giám khảo ≥ 4 cả hai → dịch ngược đủ 13 ngôn ngữ → `validate` → trùng lemma → IPA espeak → Wiktionary), không vòng sửa, không nới ngưỡng. `qa.judges` ghi tên mô hình thật. Tệp thiếu `auditA/auditB/bt` → ai-pool chấm (giám khảo khác họ người soạn: cf2/gemini; chế độ "chỉ có bản soạn"). Giám khảo cùng họ với người soạn là điểm yếu so với đường ai-pool → bù bằng LanguageTool + Wiktionary tự kiểm (de) và mẫu soát ≥ 5 %. Tệp `ext/` chỉ nằm ở nhánh dispatch, không vào PR dữ liệu.
 Chạy cục bộ chỉ dựng ứng viên: `NODE_USE_ENV_PROXY=1 node scripts/target/gen.mjs --tl de --n 60 --ext-out <tệp>`.
