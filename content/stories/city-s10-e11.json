@@ -1,0 +1,565 @@
+{
+ "id": "city-s10-e11",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 11,
+ "level": "B1",
+ "title": "A Choice of His Own",
+ "summary": "Kit makes a helpful choice of his own, without being told.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-767c6ad2",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Kit": "carlos",
+  "Maya": "ama",
+  "Emma": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Three Boxes",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "I notice those boxes are difficult to balance.",
+     "img": "c1-p01-9f3850bc",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I appreciate your concern, Kit.",
+     "img": "c1-p02-b5554126",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Would you like me to offer some support?",
+     "img": "c1-p03-a0c5211d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I would rather use a trolley.",
+     "img": "c1-p04-068c58a7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "You can refuse my offer, of course.",
+     "img": "c1-p05-55e14e37",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "An independent choice begins with listening.",
+     "img": "c1-p06-d59bd589",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I notice the trolley has a loose wheel.",
+     "img": "c1-p07-2f89b20b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Good catch. We need another choice.",
+     "img": "c1-p08-ffe445be",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Instead of lifting, we could ask for support.",
+     "img": "c1-p09-21a8aa28",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That is a responsible effort.",
+     "img": "c1-p10-bb266125",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Is checking the trolley my responsibility now?",
+     "img": "c1-p11-b4a84806",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You can choose to help without taking over.",
+     "img": "c1-p12-7b4051b4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "notice",
+    "balance",
+    "appreciate",
+    "offer",
+    "support",
+    "refuse",
+    "independent",
+    "choice",
+    "effort",
+    "responsibility"
+   ],
+   "quiz": [
+    {
+     "q": "What does Maya prefer?",
+     "options": [
+      "A trolley",
+      "A lift ride",
+      "A new box"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A trolley\"."
+    },
+    {
+     "q": "What is wrong with the trolley?",
+     "options": [
+      "Missing handle",
+      "Loose wheel",
+      "Wet shelf"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"I notice the trolley has a loose wheel.\""
+    },
+    {
+     "q": "Where are the boxes placed?",
+     "options": [
+      "Floor",
+      "Roof",
+      "Bench"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Bench\"."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What part of the trolley is tilted?"
+   },
+   "say": {
+    "q": "Offer help politely.",
+    "a": [
+     "Would you like me to offer some support?"
+    ]
+   }
+  },
+  {
+   "title": "A Better Plan",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "Victor, could you offer some support?",
+     "img": "c2-p01-c480073b",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I notice the wheel is loose.",
+     "img": "c2-p02-960e8077",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can you balance the trolley safely?",
+     "img": "c2-p03-85cebe94",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Repairing it is my responsibility.",
+     "img": "c2-p04-747f2cde",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I appreciate your effort.",
+     "img": "c2-p05-06768ec1",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "You can make an independent choice meanwhile.",
+     "img": "c2-p06-e954e3fa",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I could offer Maya a different trolley.",
+     "img": "c2-p07-9a19b046",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Check its condition before you contribute.",
+     "img": "c2-p08-f6e22612",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The wheels look steady and balance well.",
+     "img": "c2-p09-e5c254c8",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Ask Maya for consent before moving her boxes.",
+     "img": "c2-p10-824bed0e",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "She may refuse this choice too.",
+     "img": "c2-p11-3b89f926",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Exactly. Support should respect her decision.",
+     "img": "c2-p12-aa52f537",
+     "h": 810
+    }
+   ],
+   "words": [
+    "offer",
+    "support",
+    "notice",
+    "balance",
+    "responsibility",
+    "effort",
+    "appreciate",
+    "independent",
+    "choice",
+    "contribute",
+    "consent",
+    "refuse"
+   ],
+   "quiz": [
+    {
+     "q": "Who repairs the teal trolley?",
+     "options": [
+      "Kit",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "What color is the spare trolley?",
+     "options": [
+      "Pink",
+      "Blue",
+      "Yellow"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Yellow\"."
+    },
+    {
+     "q": "What should Kit ask for?",
+     "options": [
+      "Consent",
+      "Money",
+      "A photo"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Ask Maya for consent before moving her boxes.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What color is the spare trolley?"
+   },
+   "say": {
+    "q": "Express appreciation.",
+    "a": [
+     "I appreciate your effort."
+    ]
+   }
+  },
+  {
+   "title": "Help Without Taking Over",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "Maya, would you like this independent choice?",
+     "img": "c3-p01-9edb67a4",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I appreciate the effort, but let me check.",
+     "img": "c3-p02-928763ac",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Of course. You can refuse my offer.",
+     "img": "c3-p03-8fb18087",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "This trolley will support the boxes nicely.",
+     "img": "c3-p04-48032a33",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "May I contribute by guiding you?",
+     "img": "c3-p05-8d176650",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, you have my consent to guide me.",
+     "img": "c3-p06-d70b3c72",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Keep the boxes low to maintain balance.",
+     "img": "c3-p07-2a36e4a5",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Moving them safely is still my responsibility.",
+     "img": "c3-p08-2fbfeb0e",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I notice the path is clear.",
+     "img": "c3-p09-b31d26ed",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your support makes this much easier.",
+     "img": "c3-p10-e498eaff",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My independent choice was to ask first.",
+     "img": "c3-p11-a32a0f50",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I appreciate that more than speed.",
+     "img": "c3-p12-97c920ac",
+     "h": 810
+    }
+   ],
+   "words": [
+    "independent",
+    "choice",
+    "effort",
+    "appreciate",
+    "offer",
+    "refuse",
+    "support",
+    "contribute",
+    "consent",
+    "balance",
+    "responsibility",
+    "notice"
+   ],
+   "quiz": [
+    {
+     "q": "What does Maya check?",
+     "options": [
+      "Trolley",
+      "Screen",
+      "Umbrella"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Trolley\"."
+    },
+    {
+     "q": "What does Kit do?",
+     "options": [
+      "Pushes Maya",
+      "Guides Maya",
+      "Records secretly"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Guides Maya\"."
+    },
+    {
+     "q": "Who moves the boxes?",
+     "options": [
+      "Emma",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Maya\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Where are the boxes stacked?"
+   },
+   "say": {
+    "q": "Ask permission to help.",
+    "a": [
+     "May I contribute by guiding you?"
+    ]
+   }
+  },
+  {
+   "title": "The Star Is Ready",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "I want to contribute this lesson.",
+     "img": "c4-p01-e21f6283",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What did your independent choice teach you?",
+     "img": "c4-p02-6660cb3b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I learned to notice before I offer help.",
+     "img": "c4-p03-eb824587",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "You respected my choice and my responsibility.",
+     "img": "c4-p04-b9b50754",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "May I record our effort with your consent?",
+     "img": "c4-p05-c8c8eda9",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, but preserve only the trolley picture.",
+     "img": "c4-p06-ddffbcdf",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "You can refuse any other picture.",
+     "img": "c4-p07-f5e0f013",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That is a good example of support.",
+     "img": "c4-p08-9c668422",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I appreciate your trust in me.",
+     "img": "c4-p09-5b070511",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Your lesson can contribute to the community.",
+     "img": "c4-p10-d4b8c039",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Tomorrow, can we share it together?",
+     "img": "c4-p11-d800e036",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. Let us invite everyone to learn.",
+     "img": "c4-p12-df65fa85",
+     "h": 810
+    }
+   ],
+   "words": [
+    "contribute",
+    "independent",
+    "choice",
+    "notice",
+    "offer",
+    "responsibility",
+    "effort",
+    "consent",
+    "refuse",
+    "support",
+    "appreciate"
+   ],
+   "quiz": [
+    {
+     "q": "What does Kit want to contribute?",
+     "options": [
+      "A lesson",
+      "A shoe",
+      "A battery"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"I want to contribute this lesson.\""
+    },
+    {
+     "q": "Which picture does Maya approve?",
+     "options": [
+      "Portrait",
+      "Trolley",
+      "Private message"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Yes, but preserve only the trolley picture.\""
+    },
+    {
+     "q": "What will happen tomorrow?",
+     "options": [
+      "Repair a lift",
+      "Close the archive",
+      "Share the lesson"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Share the lesson\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What does Kit place into the recess?"
+   },
+   "say": {
+    "q": "Describe what you learned.",
+    "a": [
+     "I learned to notice before I offer help."
+    ]
+   }
+  }
+ ]
+}

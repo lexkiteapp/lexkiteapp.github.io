@@ -1,0 +1,565 @@
+{
+ "id": "city-s10-e10",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 10,
+ "level": "B1",
+ "title": "The Violet Archive",
+ "summary": "The friends discover the purpose of the violet star in the archive.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-ede69583",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Kit": "carlos",
+  "Victor": "carlos",
+  "Emma": "ama",
+  "Leo": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Beyond the Door",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "Could you explain this violet star?",
+     "img": "c1-p01-e9d4fb2b",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Welcome to the community archive.",
+     "img": "c1-p02-7b012a70",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "What is the purpose of this archive?",
+     "img": "c1-p03-2fac4cbf",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The purpose is to preserve examples of cooperation.",
+     "img": "c1-p04-7e7e32f1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Each example teaches a useful lesson.",
+     "img": "c1-p05-e189339c",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can a community contribute to the archive?",
+     "img": "c1-p06-fcc436b9",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, but we need their consent.",
+     "img": "c1-p07-58034079",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Please explain how consent works.",
+     "img": "c1-p08-17a2af77",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "People make their own decision about sharing.",
+     "img": "c1-p09-2e0474fd",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "So we cannot record everything?",
+     "img": "c1-p10-aba7dc87",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Exactly. We preserve only what people approve.",
+     "img": "c1-p11-a1855dff",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "That is an important lesson.",
+     "img": "c1-p12-b725ed50",
+     "h": 810
+    }
+   ],
+   "words": [
+    "explain",
+    "archive",
+    "community",
+    "purpose",
+    "cooperation",
+    "preserve",
+    "example",
+    "lesson",
+    "contribute",
+    "consent",
+    "decision",
+    "record"
+   ],
+   "quiz": [
+    {
+     "q": "What does the star mark?",
+     "options": [
+      "A cafe",
+      "A community archive",
+      "A lift"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"Welcome to the community archive.\""
+    },
+    {
+     "q": "What does the archive preserve?",
+     "options": [
+      "Examples of cooperation",
+      "Every private photo",
+      "Food"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"The purpose is to preserve examples of cooperation.\""
+    },
+    {
+     "q": "Who decides whether to share?",
+     "options": [
+      "The door",
+      "Kit alone",
+      "The people involved"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The people involved\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What are the two people sharing in the pictogram?"
+   },
+   "say": {
+    "q": "Explain the purpose of the archive.",
+    "a": [
+     "The purpose is to preserve examples of cooperation."
+    ]
+   }
+  },
+  {
+   "title": "Familiar Stories",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This example looks familiar.",
+     "img": "c2-p01-46560604",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Our rain lesson involved cooperation.",
+     "img": "c2-p02-24c1d982",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The community can learn from that record.",
+     "img": "c2-p03-0e94757f",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we preserve the wet shoe photo?",
+     "img": "c2-p04-f8a9125e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I would rather keep that photo private.",
+     "img": "c2-p05-d5f55df1",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I respect your decision.",
+     "img": "c2-p06-f7ad9e14",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Thank you for asking for consent.",
+     "img": "c2-p07-434b9ab8",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Could you explain another example?",
+     "img": "c2-p08-95c36c4c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Sharing a seat is cooperation too.",
+     "img": "c2-p09-22946d32",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I remember that lesson clearly.",
+     "img": "c2-p10-8677d98d",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I can contribute a picture of the chair.",
+     "img": "c2-p11-48ca00b4",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "A chair is less embarrassing than a shoe.",
+     "img": "c2-p12-1a7e38f2",
+     "h": 810
+    }
+   ],
+   "words": [
+    "example",
+    "cooperation",
+    "lesson",
+    "community",
+    "record",
+    "preserve",
+    "decision",
+    "consent",
+    "explain",
+    "contribute"
+   ],
+   "quiz": [
+    {
+     "q": "Which photo does Leo keep private?",
+     "options": [
+      "Chair",
+      "Wet shoe",
+      "Umbrella"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"Can we preserve the wet shoe photo?\""
+    },
+    {
+     "q": "What does Leo offer instead?",
+     "options": [
+      "A chair picture",
+      "A battery",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"I can contribute a picture of the chair.\""
+    },
+    {
+     "q": "What does Kit respect?",
+     "options": [
+      "The weather",
+      "A door",
+      "Leo’s decision"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Leo’s decision\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What object is pictured on the display?"
+   },
+   "say": {
+    "q": "Politely express a preference for privacy.",
+    "a": [
+     "I would rather keep that photo private."
+    ]
+   }
+  },
+  {
+   "title": "A New Record",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Could we contribute our delivery lesson?",
+     "img": "c3-p01-51b32aa7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Please explain which example you want to share.",
+     "img": "c3-p02-369732da",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We checked the address through cooperation.",
+     "img": "c3-p03-6fe7601c",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Do you give consent to record that example?",
+     "img": "c3-p04-f6a079f5",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, but preserve only the parcel picture.",
+     "img": "c3-p05-0eef53ad",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "If we remove names, we can protect privacy.",
+     "img": "c3-p06-2dcd628a",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That decision respects the community.",
+     "img": "c3-p07-a6ead649",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "What is the purpose of this empty space?",
+     "img": "c3-p08-49f6086d",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "You can contribute a lesson of your own.",
+     "img": "c3-p09-e4328a25",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I need time to make that decision.",
+     "img": "c3-p10-7b1a3fb7",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "There is no need to rush.",
+     "img": "c3-p11-9317661a",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I will not record a lesson just yet.",
+     "img": "c3-p12-69588fc0",
+     "h": 810
+    }
+   ],
+   "words": [
+    "lesson",
+    "contribute",
+    "example",
+    "explain",
+    "cooperation",
+    "consent",
+    "record",
+    "preserve",
+    "community",
+    "decision",
+    "purpose"
+   ],
+   "quiz": [
+    {
+     "q": "What lesson does Maya offer?",
+     "options": [
+      "Delivery",
+      "Swimming",
+      "Cooking"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"Could we contribute our delivery lesson?\""
+    },
+    {
+     "q": "What should be preserved?",
+     "options": [
+      "Names",
+      "Parcel picture",
+      "Private portraits"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Yes, but preserve only the parcel picture.\""
+    },
+    {
+     "q": "What does Kit need?",
+     "options": [
+      "A new chair",
+      "A bigger lens",
+      "Time"
+     ],
+     "answer": 2,
+     "explain": "Kit says, \"I need time to make that decision.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What shape is the empty display slot?"
+   },
+   "say": {
+    "q": "Explain how to protect privacy.",
+    "a": [
+     "If we remove names, we can protect privacy."
+    ]
+   }
+  },
+  {
+   "title": "The Empty Star",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "The archive has one empty violet star.",
+     "img": "c4-p01-fc620941",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "What is its purpose?",
+     "img": "c4-p02-9d8a61f0",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "It marks a future example of cooperation.",
+     "img": "c4-p03-5c7c781c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Anyone can contribute when they are ready.",
+     "img": "c4-p04-22363d33",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Must I make a record today?",
+     "img": "c4-p05-e872c844",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "No. Consent includes the freedom to refuse.",
+     "img": "c4-p06-2d67799c",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Then my decision is to wait.",
+     "img": "c4-p07-179dcbc2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You can preserve a lesson without rushing.",
+     "img": "c4-p08-debea6c7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I want to help the community first.",
+     "img": "c4-p09-ff43d8c5",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That sounds like a good purpose.",
+     "img": "c4-p10-ec73e035",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Why is Maya carrying so many boxes?",
+     "img": "c4-p11-b8a5367c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps you can choose what happens next.",
+     "img": "c4-p12-9d61b1d3",
+     "h": 810
+    }
+   ],
+   "words": [
+    "archive",
+    "purpose",
+    "example",
+    "cooperation",
+    "contribute",
+    "record",
+    "consent",
+    "decision",
+    "preserve",
+    "lesson",
+    "community"
+   ],
+   "quiz": [
+    {
+     "q": "What marks a future example?",
+     "options": [
+      "Blue cup",
+      "Empty violet star",
+      "Yellow shoe"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"The archive has one empty violet star.\""
+    },
+    {
+     "q": "What does Kit decide?",
+     "options": [
+      "To wait",
+      "To record secretly",
+      "To leave forever"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"To wait\"."
+    },
+    {
+     "q": "Who is carrying boxes?",
+     "options": [
+      "Victor",
+      "Leo",
+      "Maya"
+     ],
+     "answer": 2,
+     "explain": "Kit says, \"Why is Maya carrying so many boxes?\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "How many boxes is Maya carrying?"
+   },
+   "say": {
+    "q": "Describe your goal for the community.",
+    "a": [
+     "I want to help the community first."
+    ]
+   }
+  }
+ ]
+}

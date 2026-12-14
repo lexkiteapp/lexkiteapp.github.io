@@ -113,7 +113,7 @@ for (const tl of TLS) {
   Object.assign(TLM[tl], { grammarAll: (jr(`${d}/grammar-inventory.json`)?.points || []).length,
     deep: Object.values(gx).filter(v => String(v?.x ?? v?.[1] ?? '').length >= 400).length, // giải thích đủ sâu (≥ 400 ký tự: quy tắc + ví dụ + lỗi hay gặp)
     extr: W.filter(w => w.exTr && Object.values(w.exTr).filter(Boolean).length >= 15).length, // câu ví dụ có bản dịch 15 ngôn ngữ
-    stories: Array.isArray(st) ? st.length : (st?.stories || []).length,
+    stories: Array.isArray(st) ? st.length : (st?.items || st?.stories || []).length, // stories.json fr/pt = {items:[…]} (trước đây đọc nhầm .stories → luôn 0)
     g6: jr(`reports/grammar-6part-${tl}.json`)?.passing || 0 }); // bài ngữ pháp đủ 6 phần (docs/specs/grammar-6part-tl.md; cổng grammar-6part.mjs ghi báo cáo)
 }
 const parityParts = tl => [['từ qua cổng (C1)', TLM[tl].words, PSTD.words, 15], ['điểm ngữ pháp A1–C2', TLM[tl].grammarAll, PSTD.grammar, 8],

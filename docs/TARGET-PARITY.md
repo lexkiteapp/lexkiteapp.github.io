@@ -29,7 +29,7 @@ Màn hình: mọi route chỉ-tiếng-Anh (`lesson|grammar|listen|read|write|pat
 
 Ảnh (trước): `es-daily-path.jpg` (lộ trình ngày) · `es-day1-words.jpg` (từ mới: danh sách đọc) · `es-grammar-mcq.jpg` (ngữ pháp: vào thẳng trắc nghiệm, mẹo 1 dòng sau khi trả lời) · `es-pronunciation.jpg` · `ja-coming-soon.jpg`. Tiếng Anh để so: `en-grammar-hub.jpg`, `en-grammar-lesson.jpg`.
 
-## 1b. Đo lại 06/12/2026 (es · fr · pt so với EN, chuẩn thi thật)
+## 1b. Đo lại 06/12/2026 (số đã cũ, xem §1c) (es · fr · pt so với EN, chuẩn thi thật)
 
 Nguồn số: `node scripts/content-score.mjs` (trục `parity:<tl>`) + đếm `content/target/<tl>/`, `content/exams/<tl>/`. Chuẩn thi chỉ để định dạng và độ khó; **không chép đề** (đề tự soạn từ Tatoeba CC-BY / viết mới, `content/exams/<tl>/CREDITS.md`).
 
@@ -52,6 +52,29 @@ Nguồn số: `node scripts/content-score.mjs` (trục `parity:<tl>`) + đếm `
 | Điểm trục `parity` | – | 41,9 | 46,4 | 40,0 | |
 
 Thứ tự lấp (tác động ÷ công, mỗi lô một PR, nối liên tục): ⓪ chuẩn giáo trình mới (6/12): `lo` + LKF + inventory theo `tl`, rồi bài đủ 6 phần/≥8 dạng + tiêu chí `learnability.mjs` (làm cùng ③, nền cho mọi lô sau; không chép EVP/EGP/Goethe/DELE, không ship dữ liệu SA/NC) ① bài tập ngữ pháp 3→10/điểm (es A2→C2, rồi fr, pt; mỗi lô ~250–300 câu, 3 Sonnet viết + 2 Opus giải mù, LanguageTool CI) ② pt C1/C2 điểm ngữ pháp ③ giải thích sâu 230 điểm/ngôn ngữ ④ từ C1 (+1.950) ⑤ câu ví dụ dịch ⑥ truyện ⑦ đề thi 2→6 đề/cấp + bài đọc/viết/nói ⑧ cuộc gọi C2, phát âm. UI/UX đổi → ảnh trước/sau xin duyệt trước.
+
+## 1c. Bảng khoảng cách 14/12/2026 (es · fr · pt so với EN; thay số của §1b)
+
+Nguồn số: `node scripts/content-score.mjs` (trục `parity:<tl>`; đã sửa lỗi đếm truyện: trước đây đọc `.stories` nên fr/pt luôn 0) + đếm `content/target/<tl>/`, `content/exams/<tl>/`. Điểm trục: es 51,8 · fr 83,4 · pt 82,3.
+
+| Mảng (chuẩn PSTD) | EN | es | fr | pt |
+|---|---|---|---|---|
+| Từ qua cổng (5.000) | 10.683 | 3.068 (còn 27/62 tệp core chưa duyệt) | 3.063 | 4.569 |
+| Từ theo cấp A1·A2·B1·B2·C1·C2 | – | 302·398·656·848·797·37 | 299·414·720·784·694·122 | 236·205·404·991·1.579·1.124 (A1–A2 mỏng) |
+| Điểm ngữ pháp (230) | 300 | 230 | 233 | 230 |
+| Bài tập/cloze (2.300) | 3.258 | 2.300 | 2.330 | 2.300 |
+| Giải thích sâu ≥ 400 ký tự (230) | 112 bài 9 bước | **0** | 233 | 230 |
+| Câu ví dụ dịch 15 ngôn ngữ (5.000) | có | **0** | 419 | **0** |
+| Truyện có câu hỏi (30) | 36 | **0** (chưa có đường ống) | 30 | 16 |
+| Cuộc gọi AI (48) | 60 | 29 | 51 | 48 |
+| Chủ đề phát âm (12) | – | 8 | 12 | 12 |
+| Can-do (230) | – | 230 | 233 | 230 |
+| Đề thi (6 cấp × 3 bộ tự soạn) | ~7.000 câu | 18 bộ | 18 | 18 |
+| Ảnh từ vựng | 9.490 | 0 | 0 | 0 |
+| Nghe · Đọc · Viết có chấm · Nói | 80 · 728 · 418 · có | 0 | 0 | 0 |
+| Bài ngữ pháp đủ 6 phần (230) | 9 bước | 0 | 0 | 0 |
+
+Xếp hạng theo điểm mất (trọng số × tỉ lệ thiếu): **câu ví dụ dịch** (cả ba, −9…−10) > **es: giải thích sâu −12 · truyện −10 · từ −5,8 · cuộc gọi −4** > fr/pt: từ (fr −5,8 · pt −1,3) > pt truyện −4,7. Việc không tốn hạn mức truyện: exTr (≤ 2 lô/ngày), es giải thích sâu 230 điểm, es từ (duyệt 27 tệp core + mở rộng), es gọi +19, es phát âm +4, pt từ A1–B1; bài 6 phần và nghe/đọc/viết/ảnh cần spec riêng.
 
 ## 2. Học ý tưởng từ Duolingo (nguồn công khai, không chép nội dung, hình hay thương hiệu)
 
@@ -131,6 +154,25 @@ Cờ khoá `de_*`/`zh_*`/`fi_*` TẮT (`ready:false`); chỉ bật khi đạt ch
 7. Mở cờ (W7) chỉ khi: từ ≥ 3.000 qua cổng, ngữ pháp ≥ 165 điểm A1–B2, drills, Can-do, ≥ 24 cuộc gọi, giọng đạt, `parity:<tl>` không thấp hơn sàn, chủ duyệt ảnh UI.
 
 Luật: nguồn mở/giấy phép đúng; không chép đề bản quyền; không nới cổng; UI đổi → ảnh trước/sau gửi chủ duyệt.
+
+## 6b. Bảng khoảng cách zh · de · es so với EN (đo 14/12/2026, đếm từ `content/target/<tl>/`, `scripts/content-score.mjs`)
+
+| Mảng (chuẩn ngang EN, PSTD) | EN | zh | de | es |
+|---|---|---|---|---|
+| Từ qua cổng (5.000) | 10.683 | **30** (231 nháp chờ duyệt) | **30** (465 nháp chờ duyệt) | 3.068 (thiếu ~1.930) |
+| Điểm ngữ pháp A1–B2 / C1–C2 (230) | 300 | 168 / 0 | 176 / 0 | 230 (C1 35, C2 30) |
+| Bài tập điền từ (2.300) | 3.258 | 1.680 (73 %) | **528 (23 %)** | 2.300 |
+| Giải thích gx: số ngôn ngữ · sâu ≥ 400 ký tự | 9 bước | 15 ngôn ngữ · 168/168 | **1/15 ngôn ngữ (chỉ en)** · 175/176 | 15 ngôn ngữ · **0/230** (1 đoạn ~143) |
+| Can-do 15 ngôn ngữ | đủ | 168 mục × 15 | 176 mục × **1** | 230 × 15 |
+| Câu ví dụ dịch 15 ngôn ngữ (5.000) | có | 0 | 0 | 0 |
+| Truyện ngắn có câu hỏi (30) | 36 | 16 (A1+A2) | **0** | **0** |
+| Cuộc gọi AI (48) | 160 | **0** | **0** | 29 |
+| Chủ đề phát âm (12) · xếp lớp · lộ trình ngày (`path-ui`) | đủ · có · 398 ngày | 0 · ✗ · ✗ | 0 · ✗ · ✗ | 2 · 40 câu chưa có màn · 230 ngày |
+| Đề kiểu kỳ thi (HSK / Goethe / DELE) | ~7.000 câu | **0** | **0** | 192 (DELE/SIELE) |
+| Nghe · đọc · viết | 80 · 728 · 418 | 0 | 0 | 0 |
+| Lớp giao diện/dịch cho người dùng nói tiếng đó học tiếng Anh | đủ | (zh có UI + explain + content) | **de có**: UI 7.026 chuỗi, explain 7.011, content 5.821; bản ngữ đang rà (zip ChatGPT) | có |
+
+Thứ tự lấp (khoảng cách lớn nhất trước): (1) kho từ zh/de qua tuyến Claude (§7); (2) de: gx 14 ngôn ngữ còn lại + Can-do 14 ngôn ngữ + bài tập 528→2.300 + truyện; (3) zh/de: cuộc gọi, phát âm, xếp lớp, lộ trình, đề; (4) es: giải thích sâu 230 điểm, truyện, đề, cuộc gọi 29→48, phát âm 2→12; (5) câu ví dụ 15 ngôn ngữ cả ba. Truyện zh còn 14 (B1/B2), de 30.
 
 ## 7. Tuyến Claude cho kho từ (06/12, khi hạn mức Gemini/Groq nghẽn: 24 từ/100 phút)
 `gen.mjs --ext-out f` dựng lô ứng viên (lemma qua kaikki, chống trùng, kèm lời nhắc soạn/chấm/dịch ngược của bảng `tl-gen.mjs`), không gọi AI. Phiên Claude: Sonnet soạn mục (lô 50–100), hai phiên chấm mù tách biệt (khác phiên, ưu tiên khác mô hình) + một phiên dịch ngược, ghi vào `content/target/<tl>/ext/in-NN.json` (`drafts`, `auditA`, `auditB`, `bt`, `models`). Dispatch `target-content` với `ext=<đường tệp>` chạy `gen.mjs --ext-in`: ĐÚNG cổng cũ (LanguageTool 0 lỗi → ngưỡng giám khảo ≥ 4 cả hai → dịch ngược đủ 13 ngôn ngữ → `validate` → trùng lemma → IPA espeak → Wiktionary), không vòng sửa, không nới ngưỡng. `qa.judges` ghi tên mô hình thật. Tệp thiếu `auditA/auditB/bt` → ai-pool chấm (giám khảo khác họ người soạn: cf2/gemini; chế độ "chỉ có bản soạn"). Giám khảo cùng họ với người soạn là điểm yếu so với đường ai-pool → bù bằng LanguageTool + Wiktionary tự kiểm (de) và mẫu soát ≥ 5 %. Tệp `ext/` chỉ nằm ở nhánh dispatch, không vào PR dữ liệu.

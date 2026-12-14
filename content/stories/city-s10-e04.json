@@ -1,0 +1,553 @@
+{
+ "id": "city-s10-e04",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 4,
+ "level": "A1",
+ "title": "The Lost Signal",
+ "summary": "A missing signal leads Emma and James to a clue about where Kit comes from.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-16dee659",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Kit": "carlos",
+  "Emma": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Dark Light",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "The signal is gone.",
+     "img": "c1-p01-26b9741f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you see the light?",
+     "img": "c1-p02-b9670401",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a violet star.",
+     "img": "c1-p03-fa06ea2d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you hear a sound?",
+     "img": "c1-p04-c0793dd0",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I hear no sound.",
+     "img": "c1-p05-e1821c37",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let us find Victor.",
+     "img": "c1-p06-fc8cb076",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can he test the signal?",
+     "img": "c1-p07-5cbb6643",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, he can help.",
+     "img": "c1-p08-a6e9cb04",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a green door.",
+     "img": "c1-p09-89f7c50c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Victor is at work.",
+     "img": "c1-p10-bc7e6568",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can you hear me, Victor?",
+     "img": "c1-p11-b5638281",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Come in. Let me see.",
+     "img": "c1-p12-483f96f4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "signal",
+    "see",
+    "sound",
+    "hear",
+    "find",
+    "test",
+    "green",
+    "work"
+   ],
+   "quiz": [
+    {
+     "q": "What is gone?",
+     "options": [
+      "The signal",
+      "The chair",
+      "The card"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"The signal is gone.\""
+    },
+    {
+     "q": "Who can help?",
+     "options": [
+      "Leo",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "What color is the workshop door?",
+     "options": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "answer": 2,
+     "explain": "Kit says, \"I see a green door.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What color is the door?"
+   },
+   "say": {
+    "q": "Ask if Victor can hear you.",
+    "a": [
+     "Can you hear me, Victor?"
+    ]
+   }
+  },
+  {
+   "title": "The Quiet Screen",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Put the card here.",
+     "img": "c2-p01-5f1f9471",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can you find the signal?",
+     "img": "c2-p02-aa6165f3",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Look at this screen.",
+     "img": "c2-p03-272cfef7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a red circle.",
+     "img": "c2-p04-c21b6eb3",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The green light is off.",
+     "img": "c2-p05-b178eb02",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Does the screen work?",
+     "img": "c2-p06-4f8ccbae",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, but no signal.",
+     "img": "c2-p07-786269d9",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we test it?",
+     "img": "c2-p08-d6ab7fc2",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We need to find a wire.",
+     "img": "c2-p09-2049e241",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a red wire.",
+     "img": "c2-p10-55722dea",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Take the green wire, please.",
+     "img": "c2-p11-09c35a27",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Red is not green!",
+     "img": "c2-p12-fd8ff844",
+     "h": 810
+    }
+   ],
+   "words": [
+    "signal",
+    "find",
+    "screen",
+    "red",
+    "see",
+    "green",
+    "work",
+    "test",
+    "wire"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the screen?",
+     "options": [
+      "A red circle",
+      "A flower",
+      "A chair"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"I see a red circle.\""
+    },
+    {
+     "q": "What does Victor need?",
+     "options": [
+      "A cup",
+      "A wire",
+      "A bag"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"We need to find a wire.\""
+    },
+    {
+     "q": "Which wire does Kit take?",
+     "options": [
+      "Blue",
+      "Red",
+      "Green"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Take the green wire, please.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What shape is red?"
+   },
+   "say": {
+    "q": "Describe a red circle.",
+    "a": [
+     "I see a red circle."
+    ]
+   }
+  },
+  {
+   "title": "A Small Test",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Where is the plug?",
+     "img": "c3-p01-84e9c4a8",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The plug is here.",
+     "img": "c3-p02-578e31c2",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Let me test the wire.",
+     "img": "c3-p03-7fd73399",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can you hear a sound?",
+     "img": "c3-p04-7dadfc66",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, a short sound.",
+     "img": "c3-p05-a372a89a",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Does the wire work?",
+     "img": "c3-p06-351c0e5e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, the wire is good.",
+     "img": "c3-p07-57f82fbc",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we find the plug?",
+     "img": "c3-p08-c1afe44e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The plug is not in.",
+     "img": "c3-p09-08c60398",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can you fix it?",
+     "img": "c3-p10-0e443e76",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Now let us test it.",
+     "img": "c3-p11-e0ed54e6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I hear a sound!",
+     "img": "c3-p12-52c409ec",
+     "h": 810
+    }
+   ],
+   "words": [
+    "plug",
+    "wire",
+    "test",
+    "sound",
+    "hear",
+    "work",
+    "find"
+   ],
+   "quiz": [
+    {
+     "q": "Who tests the wire?",
+     "options": [
+      "Kit",
+      "Victor",
+      "Emma"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "Is the wire good?",
+     "options": [
+      "Yes",
+      "No",
+      "Unknown"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Yes, the wire is good.\""
+    },
+    {
+     "q": "What does Kit hear?",
+     "options": [
+      "Music",
+      "A voice",
+      "A sound"
+     ],
+     "answer": 2,
+     "explain": "Kit says, \"Can you hear a sound?\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What is disconnected?"
+   },
+   "say": {
+    "q": "Ask where the plug is.",
+    "a": [
+     "Where is the plug?"
+    ]
+   }
+  },
+  {
+   "title": "The New Arrow",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Does the signal work now?",
+     "img": "c4-p01-09eef6dc",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Look at the screen.",
+     "img": "c4-p02-b3b3f672",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a green light.",
+     "img": "c4-p03-7ebd7a5c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you hear the sound?",
+     "img": "c4-p04-0318e3cc",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Yes, I hear it now.",
+     "img": "c4-p05-f918447a",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The test is good.",
+     "img": "c4-p06-2974d292",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we find the star?",
+     "img": "c4-p07-9d3121a4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a star here.",
+     "img": "c4-p08-e706c4ae",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see two arrows.",
+     "img": "c4-p09-f2b5cdb7",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "One goes to the garden.",
+     "img": "c4-p10-c0605c1a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "One goes to the lift.",
+     "img": "c4-p11-63d2dbbd",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Which way is best?",
+     "img": "c4-p12-bfa37ff4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "signal",
+    "work",
+    "screen",
+    "green",
+    "see",
+    "sound",
+    "hear",
+    "test",
+    "find",
+    "arrow"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the light?",
+     "options": [
+      "Red",
+      "Green",
+      "Blue"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"I see a green light.\""
+    },
+    {
+     "q": "How many arrows appear?",
+     "options": [
+      "One",
+      "Three",
+      "Two"
+     ],
+     "answer": 2,
+     "explain": "Kit says, \"I see two arrows.\""
+    },
+    {
+     "q": "Where does the leaf arrow go?",
+     "options": [
+      "The garden",
+      "The lift",
+      "The lounge"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The garden\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "How many arrows are on the screen?"
+   },
+   "say": {
+    "q": "Say that something does not work.",
+    "a": [
+     "It does not work."
+    ]
+   }
+  }
+ ]
+}

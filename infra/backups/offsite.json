@@ -5,10 +5,10 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "18b3f5ca80b8b75b432d3c0d00bc051eee2c2dbe49e27d280d05e8e776db9c76",
-    "size": 5340245,
-    "src": "lexkite-d1-main-20261213.bak.ndjson",
-    "at": "2026-12-13T14:26:40.984Z"
+    "sha256": "fa89af557b182d291e2cfa27a82cb43f54d62b5d6b24441c0747f61283cc07d4",
+    "size": 5404993,
+    "src": "lexkite-d1-main-20261214.bak.ndjson",
+    "at": "2026-12-14T15:33:33.957Z"
    },
    "code/full.bundle": {
     "sha256": "148d3c2bb4b3a9fa08ae4759511d8ecf06cc058d71877a9ff0f19ac0c6084705",
@@ -2979,8 +2979,674 @@
     "size": 1137107,
     "src": "128.png",
     "at": "2026-12-14T02:24:17.366Z"
+   },
+   "originals/vimg-chatgpt-originals/129.png": {
+    "sha256": "3fc70bece9ec6315383d7062e8fb4e75eb50a26e50fe62b617354d5178722627",
+    "size": 963911,
+    "src": "129.png",
+    "at": "2026-12-14T15:33:38.764Z"
+   },
+   "originals/vimg-chatgpt-originals/130.png": {
+    "sha256": "26183b36a7c69c68e2e0d4ce9e42c477d81f65e4fdb1aa5e294f4e545bfbfb23",
+    "size": 651906,
+    "src": "130.png",
+    "at": "2026-12-14T15:33:40.314Z"
+   },
+   "originals/vimg-chatgpt-originals/131.png": {
+    "sha256": "3bf81d9f4554586cd7ba747df036441da971b2922b46762292c48d3f7c818e86",
+    "size": 1424946,
+    "src": "131.png",
+    "at": "2026-12-14T15:34:09.840Z"
+   },
+   "originals/vimg-chatgpt-originals/132.png": {
+    "sha256": "356d4668c71fc79de2085a479d0ded33ebfd22d2dcdb1320bcc65f93253425fe",
+    "size": 814686,
+    "src": "132.png",
+    "at": "2026-12-14T15:34:11.442Z"
+   },
+   "originals/vimg-chatgpt-originals/133.png": {
+    "sha256": "f611e6d45ed856a7882e365621d61ea6b430e52f860f654fb3c91091d6a66727",
+    "size": 907989,
+    "src": "133.png",
+    "at": "2026-12-14T15:34:13.151Z"
+   },
+   "originals/vimg-chatgpt-originals/134.png": {
+    "sha256": "76bae92e696c4d7f8e8ebb0f475514c14f46ed728791f92166ba8c08cee29443",
+    "size": 1006554,
+    "src": "134.png",
+    "at": "2026-12-14T15:34:14.998Z"
+   },
+   "originals/vimg-chatgpt-originals/135.png": {
+    "sha256": "f9f3929fbb97d3aa4b5c47dab93ce5251d3cb18970bb8d48b46cc6b6a8d89e24",
+    "size": 994301,
+    "src": "135.png",
+    "at": "2026-12-14T15:34:16.716Z"
+   },
+   "originals/vimg-chatgpt-originals/136.png": {
+    "sha256": "09ea6f3547b43fae44d55536089554f8797037ea672e63e1976bc9fe19d1ac4a",
+    "size": 1050987,
+    "src": "136.png",
+    "at": "2026-12-14T15:34:18.368Z"
+   },
+   "originals/vimg-chatgpt-originals/137.png": {
+    "sha256": "da75b4f57c85ebadac4fced964bbe6584b024765f92b2c911017d49a01340e33",
+    "size": 898571,
+    "src": "137.png",
+    "at": "2026-12-14T15:34:19.926Z"
+   },
+   "originals/vimg-chatgpt-originals/138.png": {
+    "sha256": "169a3335c1ffa38012c22f7bb62064330d329e76ddb8b38fccd89cf40c17f29e",
+    "size": 1104039,
+    "src": "138.png",
+    "at": "2026-12-14T15:34:21.592Z"
+   },
+   "originals/vimg-chatgpt-originals/139.png": {
+    "sha256": "c3c75de260644a167da40c2f7e24849a41ce6afd51c6c32b6c50b5d1e7e551c4",
+    "size": 1194704,
+    "src": "139.png",
+    "at": "2026-12-14T15:34:23.286Z"
+   },
+   "originals/vimg-chatgpt-originals/140.png": {
+    "sha256": "5a3da2fcd563f581df5d6527c3777199b77f6d214bcecedcc119f8787c0d4453",
+    "size": 950647,
+    "src": "140.png",
+    "at": "2026-12-14T15:34:25.039Z"
+   },
+   "originals/vimg-chatgpt-originals/141.png": {
+    "sha256": "68f5980d95850817cc3c47dd6850674b97c20c1cc7dec393ea52a99a57a45039",
+    "size": 1104465,
+    "src": "141.png",
+    "at": "2026-12-14T15:34:26.823Z"
+   },
+   "originals/vimg-chatgpt-originals/142.png": {
+    "sha256": "d662ab82ca0754faa8f079736d05cb84d5bda5f3b9ef2d89829c7a31089cdadd",
+    "size": 751691,
+    "src": "142.png",
+    "at": "2026-12-14T15:34:55.417Z"
+   },
+   "originals/vimg-chatgpt-originals/143.png": {
+    "sha256": "226c1201e250060882c1d6622b7d2a6d4c8ce4e12a202907912e6b20690d3c8c",
+    "size": 497763,
+    "src": "143.png",
+    "at": "2026-12-14T15:35:24.756Z"
+   },
+   "originals/vimg-chatgpt-originals/144.png": {
+    "sha256": "3a3cc13117073ae094eb07abc168645302ee79df324a2f85428cda68fe48f212",
+    "size": 1131303,
+    "src": "144.png",
+    "at": "2026-12-14T15:35:26.731Z"
+   },
+   "originals/vimg-chatgpt-originals/145.png": {
+    "sha256": "415050600769356d10bee37da9e841d1d1328f86be56fa67b7880ee41499873c",
+    "size": 1337439,
+    "src": "145.png",
+    "at": "2026-12-14T15:35:28.220Z"
+   },
+   "originals/vimg-chatgpt-originals/146.png": {
+    "sha256": "48fbde7601039858b670716125e8e10b32565dff2cd2f96fd27ca1c76f54217b",
+    "size": 873491,
+    "src": "146.png",
+    "at": "2026-12-14T15:35:29.807Z"
+   },
+   "originals/vimg-chatgpt-originals/147.png": {
+    "sha256": "7cda7d1f5a39da9be8c9a749d662ac7eaf84ccee856da189d178f9d2e726e6d8",
+    "size": 832826,
+    "src": "147.png",
+    "at": "2026-12-14T15:36:01.589Z"
+   },
+   "originals/vimg-chatgpt-originals/148.png": {
+    "sha256": "7e08a4fcedc6c6f3c1c2d28d54551a75a8e78dbc8698454e1c1986418adaf0d7",
+    "size": 887095,
+    "src": "148.png",
+    "at": "2026-12-14T15:36:06.375Z"
+   },
+   "originals/vimg-chatgpt-originals/149.png": {
+    "sha256": "efd99d6ed6a886aa73f3394fc891600f752445af24bfc73f819d4dc5d26994a9",
+    "size": 1209703,
+    "src": "149.png",
+    "at": "2026-12-14T15:36:37.249Z"
+   },
+   "originals/vimg-chatgpt-originals/150.png": {
+    "sha256": "dba992482160b6c94fb8cabb09402296d48036aedd088b9e7e194b5dd7691ddd",
+    "size": 954489,
+    "src": "150.png",
+    "at": "2026-12-14T15:36:42.047Z"
+   },
+   "originals/vimg-chatgpt-originals/151.png": {
+    "sha256": "3df786a7ebb4aaf5dd3cd07d24a805c72812f0458c8fff19e837c82b14677503",
+    "size": 1004262,
+    "src": "151.png",
+    "at": "2026-12-14T15:37:13.617Z"
+   },
+   "originals/vimg-chatgpt-originals/152.png": {
+    "sha256": "86a2434b04173eff3bf5b3256761076a882e44fbd5296aa9e9e59e94f9c13eb7",
+    "size": 854929,
+    "src": "152.png",
+    "at": "2026-12-14T15:37:18.679Z"
+   },
+   "originals/vimg-chatgpt-originals/153.png": {
+    "sha256": "623991defa98d82561628bff2cf4d8e2da57e8eb6ea610efeca52c3043d65e2e",
+    "size": 1233817,
+    "src": "153.png",
+    "at": "2026-12-14T15:37:20.248Z"
+   },
+   "originals/vimg-chatgpt-originals/154.png": {
+    "sha256": "3688c3a02ba0428cf7b4928c5ccd5f9d5cb07d5aae59e431b026322227114c87",
+    "size": 933764,
+    "src": "154.png",
+    "at": "2026-12-14T15:37:50.784Z"
+   },
+   "originals/vimg-chatgpt-originals/155.png": {
+    "sha256": "2a1d040e6db63d7e5c6a349b2de35784b9b8eb25324a20027d4a1bffc4ae25bd",
+    "size": 1167231,
+    "src": "155.png",
+    "at": "2026-12-14T15:37:55.403Z"
+   },
+   "originals/vimg-chatgpt-originals/156.png": {
+    "sha256": "971cc2d7c09f6be94a4f879d7fb5e21b853bb31b4b3a5bafee99536ed55d7f4a",
+    "size": 1311441,
+    "src": "156.png",
+    "at": "2026-12-14T15:38:27.010Z"
+   },
+   "originals/vimg-chatgpt-originals/157.png": {
+    "sha256": "754056c4fe8ff56a578a88f534ba4f89d7dbfa9222229f60700e68fef3c1403e",
+    "size": 1119674,
+    "src": "157.png",
+    "at": "2026-12-14T15:39:01.691Z"
+   },
+   "originals/vimg-chatgpt-originals/158.png": {
+    "sha256": "9a1b80abe9435a2f22d0377dcb08e53e3c1fec6a7c168a0a881b9d62746c7a9e",
+    "size": 942395,
+    "src": "158.png",
+    "at": "2026-12-14T15:39:06.501Z"
+   },
+   "originals/vimg-chatgpt-originals/159.png": {
+    "sha256": "cbdb364c8e3826d10b7aab5fb8ef926cc481bafc9fe1ac29616932f68575406d",
+    "size": 822423,
+    "src": "159.png",
+    "at": "2026-12-14T15:39:08.366Z"
+   },
+   "originals/vimg-chatgpt-originals/160.png": {
+    "sha256": "fe9cc92123af4b0e5fa2fc787159516f1bf8fe4f00cf4be6d08f6d1e8b8143e6",
+    "size": 999852,
+    "src": "160.png",
+    "at": "2026-12-14T15:39:40.078Z"
+   },
+   "originals/vimg-chatgpt-originals/161.png": {
+    "sha256": "32ca9b32faffae32e22ad5961aacde8d7712a9c9373dd0a8af4d9e9e7a89362c",
+    "size": 1441006,
+    "src": "161.png",
+    "at": "2026-12-14T15:39:44.874Z"
+   },
+   "originals/vimg-chatgpt-originals/162.png": {
+    "sha256": "02e8aa9b057f3d48b1a4ec6081cb24ef6c36fd1c00805168a86eef0bbd334dc8",
+    "size": 1024853,
+    "src": "162.png",
+    "at": "2026-12-14T15:39:46.446Z"
+   },
+   "originals/vimg-chatgpt-originals/163.png": {
+    "sha256": "e641ed15c8390f33443372fd32bd0e87a09bf9d9b16217339f89075305624f64",
+    "size": 1064411,
+    "src": "163.png",
+    "at": "2026-12-14T15:39:47.937Z"
+   },
+   "originals/vimg-chatgpt-originals/164.png": {
+    "sha256": "d943a78dd14b1a09a8af6f108fd97dab8d6b329373db87cae1a2610a04bfba33",
+    "size": 1206014,
+    "src": "164.png",
+    "at": "2026-12-14T15:39:49.804Z"
+   },
+   "originals/vimg-chatgpt-originals/165.png": {
+    "sha256": "2b94305c50923d00d536b95609a8081a5ae4d1e2e518f4fe04fee6aca1216d9c",
+    "size": 1171333,
+    "src": "165.png",
+    "at": "2026-12-14T15:39:51.363Z"
+   },
+   "originals/vimg-chatgpt-originals/166.png": {
+    "sha256": "631018b01dff8481c0c3560cfc2fafb17cc92a32762dbf707ad6f2c88935356b",
+    "size": 994381,
+    "src": "166.png",
+    "at": "2026-12-14T15:39:53.174Z"
+   },
+   "originals/vimg-chatgpt-originals/167.png": {
+    "sha256": "0122c674748a25df23b517167d81036b71587c9b922522c7385be03bd233624b",
+    "size": 738655,
+    "src": "167.png",
+    "at": "2026-12-14T15:39:54.884Z"
+   },
+   "originals/vimg-chatgpt-originals/168.png": {
+    "sha256": "e284504277b3d74735c483cecd9dc5cd6f7f9396934316355defb1b0ada19a9d",
+    "size": 1051250,
+    "src": "168.png",
+    "at": "2026-12-14T15:39:56.471Z"
+   },
+   "originals/vimg-chatgpt-originals/169.png": {
+    "sha256": "6d57637459a603bee878110a63b09aa34606ac76faa518566ceb35c9551e1ce9",
+    "size": 933929,
+    "src": "169.png",
+    "at": "2026-12-14T15:39:58.134Z"
+   },
+   "originals/vimg-chatgpt-originals/170.png": {
+    "sha256": "3d3f94a63c87b46c214bde0bed3a562e5f4bc21ce77dddb94dfa06fea36d203a",
+    "size": 1329692,
+    "src": "170.png",
+    "at": "2026-12-14T15:39:59.699Z"
+   },
+   "originals/vimg-chatgpt-originals/171.png": {
+    "sha256": "55f67e570962ceeaec6e493f02fb1f1ca744ecadbb17b622b326f45518f9a74d",
+    "size": 1159078,
+    "src": "171.png",
+    "at": "2026-12-14T15:40:01.471Z"
+   },
+   "originals/vimg-chatgpt-originals/172.png": {
+    "sha256": "d36e59b04e8b1390be030cdd23ba7df57d43684971f1cccf32896b7c3d16aa63",
+    "size": 1083200,
+    "src": "172.png",
+    "at": "2026-12-14T15:40:03.405Z"
+   },
+   "originals/vimg-chatgpt-originals/173.png": {
+    "sha256": "4cd129cc28bc7b701fb1897b0a60e1861e28560345078d73301fc90c69595832",
+    "size": 697637,
+    "src": "173.png",
+    "at": "2026-12-14T15:40:34.874Z"
+   },
+   "originals/vimg-chatgpt-originals/174.png": {
+    "sha256": "affb42f1eadda9ac994206bf043128f3f5a5a42251ad709385bf02ea3a63d853",
+    "size": 818001,
+    "src": "174.png",
+    "at": "2026-12-14T15:41:09.606Z"
+   },
+   "originals/vimg-chatgpt-originals/175.png": {
+    "sha256": "062b47b6afc60eae17d65201a86b3b2d819c37809bf4efa906872b44df9cedcc",
+    "size": 1068991,
+    "src": "175.png",
+    "at": "2026-12-14T15:41:14.284Z"
+   },
+   "originals/vimg-chatgpt-originals/176.png": {
+    "sha256": "799754c6f4405873910c1a999c570798892e8ba254ad99150f47d6caaae8f5d7",
+    "size": 961142,
+    "src": "176.png",
+    "at": "2026-12-14T15:41:15.883Z"
+   },
+   "originals/vimg-chatgpt-originals/177.png": {
+    "sha256": "cbd0a8340c5b46854dd2fa03cf883a7cfd70a408fbe03f2da7c7cf508a47bbb5",
+    "size": 762596,
+    "src": "177.png",
+    "at": "2026-12-14T15:41:17.402Z"
+   },
+   "originals/vimg-chatgpt-originals/178.png": {
+    "sha256": "d68cb45f41195a0ba0096d1adf5082849974ba0f7105369c92ab54b48a2a3232",
+    "size": 1235145,
+    "src": "178.png",
+    "at": "2026-12-14T15:41:19.097Z"
+   },
+   "originals/vimg-chatgpt-originals/179.png": {
+    "sha256": "5d08c9535880c75d8abec789c9dae5ad99e5f6a017b27e4af9c47dcab11f0db1",
+    "size": 992606,
+    "src": "179.png",
+    "at": "2026-12-14T15:41:50.762Z"
+   },
+   "originals/vimg-chatgpt-originals/180.png": {
+    "sha256": "4c2782a950d90b535eda63c5aab3ea31ba7f92bbebc22551e6d673c84fd177e9",
+    "size": 999140,
+    "src": "180.png",
+    "at": "2026-12-14T15:41:55.399Z"
+   },
+   "originals/vimg-chatgpt-originals/181.png": {
+    "sha256": "64b1c8b5298978358010cf5c2c4cb9140ec71581569bf3f1b7b9b00baa290f0e",
+    "size": 987663,
+    "src": "181.png",
+    "at": "2026-12-14T15:41:56.988Z"
+   },
+   "originals/vimg-chatgpt-originals/182.png": {
+    "sha256": "8927c2e4eee51355f7241dea7dee3ba49d8885557d08f9df64b194d4da546b77",
+    "size": 1199369,
+    "src": "182.png",
+    "at": "2026-12-14T15:41:59.091Z"
+   },
+   "originals/vimg-chatgpt-originals/183.png": {
+    "sha256": "d678966c08ea6aad73be3bbdf0d27b3b46700d5f49f61222ed15e237b0984d5e",
+    "size": 834515,
+    "src": "183.png",
+    "at": "2026-12-14T15:42:00.957Z"
+   },
+   "originals/vimg-chatgpt-originals/184.png": {
+    "sha256": "3eba78e44ca61267fe3826274c02b33e5c2dd15e45a611e3adb190e857f1ba20",
+    "size": 1263545,
+    "src": "184.png",
+    "at": "2026-12-14T15:42:02.508Z"
+   },
+   "originals/vimg-chatgpt-originals/185.png": {
+    "sha256": "4c85b98d2dde3da33f80cc04330f4c13c4945c3d18f833fdc71a6e088c8c2d08",
+    "size": 1026358,
+    "src": "185.png",
+    "at": "2026-12-14T15:42:34.328Z"
+   },
+   "originals/vimg-chatgpt-originals/186.png": {
+    "sha256": "9c65f438183f5afe62a36b5516b6c4b23426f8ae6318e1286f4c42dd6fa99bdc",
+    "size": 1544280,
+    "src": "186.png",
+    "at": "2026-12-14T15:42:39.194Z"
+   },
+   "originals/vimg-chatgpt-originals/187.png": {
+    "sha256": "3eca5ae2bfe18acec05f37b1a02074a8b774921789880b0e92a905228ad90b4c",
+    "size": 1147961,
+    "src": "187.png",
+    "at": "2026-12-14T15:42:40.684Z"
+   },
+   "originals/vimg-chatgpt-originals/188.png": {
+    "sha256": "5f325707151dc0722a989ee78afd10afb9e18273023090f578aa976ba62150e7",
+    "size": 929431,
+    "src": "188.png",
+    "at": "2026-12-14T15:42:42.281Z"
+   },
+   "originals/vimg-chatgpt-originals/189.png": {
+    "sha256": "fff72dbd3998140ee2810f44b2d5f18aea390cceacb7d288999705a6d4a8a461",
+    "size": 780769,
+    "src": "189.png",
+    "at": "2026-12-14T15:43:13.901Z"
+   },
+   "originals/city-s05-originals/S05_E01_part1.zip": {
+    "sha256": "3f0d6ed4d2e767dcb2e51d68d7524d248f75e75b37a95ec6cb253374c5a48b16",
+    "size": 68148913,
+    "src": "S05_E01_part1.zip",
+    "at": "2026-12-14T15:43:23.197Z"
+   },
+   "originals/city-s05-originals/S05_E01_part2.zip": {
+    "sha256": "8ee010725ad5aa969b9a83456e1c1e2ce579e552f0955fc5853185ee90f8ee99",
+    "size": 64119808,
+    "src": "S05_E01_part2.zip",
+    "at": "2026-12-14T15:43:29.710Z"
+   },
+   "originals/city-s05-originals/S05_E02_part1.zip": {
+    "sha256": "4c06d29eb0b97f0df4ace1b89d682a6bdf499b0dfdfb5c02ec714f14ed6224c3",
+    "size": 78811945,
+    "src": "S05_E02_part1.zip",
+    "at": "2026-12-14T15:44:05.970Z"
+   },
+   "originals/city-s05-originals/S05_E02_part2.zip": {
+    "sha256": "eeba6929940ea232b462a3f599451d571f5130db1fdad95a4953cac166318e01",
+    "size": 69889446,
+    "src": "S05_E02_part2.zip",
+    "at": "2026-12-14T15:44:15.677Z"
+   },
+   "originals/city-s05-originals/S05_E03_part1.zip": {
+    "sha256": "be3949ae13d46c29dc8af7ea86300b589534cef3fcb3fc73aeb314b958077aa3",
+    "size": 76444271,
+    "src": "S05_E03_part1.zip",
+    "at": "2026-12-14T15:44:22.075Z"
+   },
+   "originals/city-s05-originals/S05_E03_part2.zip": {
+    "sha256": "eca425305d222fdc1abb0aedf03e739a22f925c63ddacc8957446b2488917dcb",
+    "size": 69916162,
+    "src": "S05_E03_part2.zip",
+    "at": "2026-12-14T15:44:27.464Z"
+   },
+   "originals/city-s05-originals/S05_E04_part1.zip": {
+    "sha256": "13eacecd1b9c1f2993a08064cee52316cef286c06938f035dfbebaac4351f4b8",
+    "size": 75505264,
+    "src": "S05_E04_part1.zip",
+    "at": "2026-12-14T15:44:33.150Z"
+   },
+   "originals/city-s05-originals/S05_E04_part2.zip": {
+    "sha256": "5e1f97734ab4a3e817bf377f1319f518059ba18e96e3b6f1f062f38de68e42b2",
+    "size": 72305661,
+    "src": "S05_E04_part2.zip",
+    "at": "2026-12-14T15:44:38.792Z"
+   },
+   "originals/city-s05-originals/S05_E05_part1.zip": {
+    "sha256": "230c5b3e81c69e8305a33615e9c22ea16e82cc499927fd58d685d3f6bf0eb7dd",
+    "size": 80173920,
+    "src": "S05_E05_part1.zip",
+    "at": "2026-12-14T15:45:15.255Z"
+   },
+   "originals/city-s05-originals/S05_E05_part2.zip": {
+    "sha256": "13da63f09838e6c12abc156dc7db52fcebfbcc33af554bb814fef1d49b02e1ce",
+    "size": 82541004,
+    "src": "S05_E05_part2.zip",
+    "at": "2026-12-14T15:45:52.767Z"
+   },
+   "originals/city-s05-originals/S05_E06_part1.zip": {
+    "sha256": "eb3966c3ec12e0628b4f440ba24213343ebe046042bbc07a6ceb0d823b9f64cf",
+    "size": 91382955,
+    "src": "S05_E06_part1.zip",
+    "at": "2026-12-14T15:46:02.567Z"
+   },
+   "originals/city-s05-originals/S05_E06_part2.zip": {
+    "sha256": "e0ca3b360ca93a3ef3ced2c82b2381e1aeb064996dce9c76038f1a79b47cce62",
+    "size": 88113981,
+    "src": "S05_E06_part2.zip",
+    "at": "2026-12-14T15:46:38.505Z"
+   },
+   "originals/city-s05-originals/S05_E07_part1.zip": {
+    "sha256": "212417c6aafa4a193ac7a00cdcb20ac2d94dee08a7ce6ad310b8955a1016c5b7",
+    "size": 74211283,
+    "src": "S05_E07_part1.zip",
+    "at": "2026-12-14T15:46:47.036Z"
+   },
+   "originals/city-s05-originals/S05_E07_part2.zip": {
+    "sha256": "dc28cce7acabd0d173ffd258e6342639a6ddd037bcaef995caa309d94c116f2b",
+    "size": 73954862,
+    "src": "S05_E07_part2.zip",
+    "at": "2026-12-14T15:47:23.015Z"
+   },
+   "originals/city-s05-originals/S05_E08_part1.zip": {
+    "sha256": "4f94aa694c10c61cb7427906a0081e2e12794568ac4954ee6982a4f0b3416d61",
+    "size": 84513132,
+    "src": "S05_E08_part1.zip",
+    "at": "2026-12-14T15:47:34.751Z"
+   },
+   "originals/city-s05-originals/S05_E08_part2.zip": {
+    "sha256": "915e4735f04fcbf10019a98d88f34537075d9529b6e3d4aeee79dec8d078b877",
+    "size": 78699396,
+    "src": "S05_E08_part2.zip",
+    "at": "2026-12-14T15:47:41.451Z"
+   },
+   "originals/city-s05-originals/S05_E09_part1.zip": {
+    "sha256": "99adcf0b01906aaaa2f3dd84774fe53290ac75a6e7aee8e35062667080703e19",
+    "size": 70555288,
+    "src": "S05_E09_part1.zip",
+    "at": "2026-12-14T15:48:17.728Z"
+   },
+   "originals/city-s05-originals/S05_E09_part2.zip": {
+    "sha256": "3dee66e39aa324d6c9ca4e9dc6d800031c891b6466f025ac839ed6187364f069",
+    "size": 66892791,
+    "src": "S05_E09_part2.zip",
+    "at": "2026-12-14T15:48:26.955Z"
+   },
+   "originals/city-s05-originals/S05_E10_part1.zip": {
+    "sha256": "620869b64a92e7552d390aad34b2091b0b2b8888f157f834b46a5c00fd301df6",
+    "size": 72341797,
+    "src": "S05_E10_part1.zip",
+    "at": "2026-12-14T15:48:32.404Z"
+   },
+   "originals/city-s05-originals/S05_E10_part2.zip": {
+    "sha256": "22ddd5374fad763246f84ab1c6141ebfada7a6c1b634e44f4f1bcb1bd479c65b",
+    "size": 67103181,
+    "src": "S05_E10_part2.zip",
+    "at": "2026-12-14T15:49:08.362Z"
+   },
+   "originals/city-s05-originals/S05_E11_part1.zip": {
+    "sha256": "e4b886920f61070bd286e13e32bc1555fcafcaa4a1e8dede1178439bdac4c934",
+    "size": 67200603,
+    "src": "S05_E11_part1.zip",
+    "at": "2026-12-14T15:49:17.751Z"
+   },
+   "originals/city-s05-originals/S05_E11_part2.zip": {
+    "sha256": "b358c80bc6be21805f753d9faddfa14a84d8ce671b4d99b0c988cb07b583c30f",
+    "size": 62318866,
+    "src": "S05_E11_part2.zip",
+    "at": "2026-12-14T15:49:23.652Z"
+   },
+   "originals/city-s05-originals/S05_E12_part1.zip": {
+    "sha256": "b8383305fbde236f05f2b2ea5bc099278083a04633aa9e39cd956e3c18a3a7bb",
+    "size": 69828415,
+    "src": "S05_E12_part1.zip",
+    "at": "2026-12-14T15:49:34.544Z"
+   },
+   "originals/city-s05-originals/S05_E12_part2.zip": {
+    "sha256": "32c7ab432803aa6b7da509e4d0f8e96e37a8b863af564519180f0e8857243322",
+    "size": 68134047,
+    "src": "S05_E12_part2.zip",
+    "at": "2026-12-14T15:49:40.765Z"
+   },
+   "originals/city-s05-originals/S05_scripts_qa_manifests.zip": {
+    "sha256": "e206a0e85cc74caa15de9368af967a5cddf46f0fca21de477e92f635b94e7a99",
+    "size": 50470,
+    "src": "S05_scripts_qa_manifests.zip",
+    "at": "2026-12-14T15:50:11.637Z"
+   },
+   "originals/city-s03-originals/S03_E01_part1.zip": {
+    "sha256": "df580326a8ffc480e868f9a8a15fe8f07a3334ec86127b48b98004edd2e03746",
+    "size": 60466321,
+    "src": "S03_E01_part1.zip",
+    "at": "2026-12-14T15:50:17.708Z"
+   },
+   "originals/city-s03-originals/S03_E01_part2.zip": {
+    "sha256": "529b606bebbda314ff8d022023263d118711a829d22c45c8d52ea17ac42226e4",
+    "size": 55502405,
+    "src": "S03_E01_part2.zip",
+    "at": "2026-12-14T15:50:49.991Z"
+   },
+   "originals/city-s03-originals/S03_E02_part1.zip": {
+    "sha256": "24823c3a5d62055c81833568a9cd2cf3b0180bd2d3c8a64b8d84163935737cd3",
+    "size": 62071166,
+    "src": "S03_E02_part1.zip",
+    "at": "2026-12-14T15:51:26.012Z"
+   },
+   "originals/city-s03-originals/S03_E02_part2.zip": {
+    "sha256": "f874bfdbab79d88e23415a6bb503ad1c1784f3aea752c88d4cccd346f10b2933",
+    "size": 60938232,
+    "src": "S03_E02_part2.zip",
+    "at": "2026-12-14T15:51:31.958Z"
+   },
+   "originals/city-s03-originals/S03_E03_part1.zip": {
+    "sha256": "5c82ff4cb828e41ac338b64966ac37b1f2f5062c94a59ae9cc1c8ea308112f4c",
+    "size": 68350896,
+    "src": "S03_E03_part1.zip",
+    "at": "2026-12-14T15:51:35.298Z"
+   },
+   "originals/city-s03-originals/S03_E03_part2.zip": {
+    "sha256": "04464b6e5b0c9fc24569a7d362a6ffca4a500ba6924d4150c3d1465204a48360",
+    "size": 70268720,
+    "src": "S03_E03_part2.zip",
+    "at": "2026-12-14T15:52:08.600Z"
+   },
+   "originals/city-s03-originals/S03_E04_part1.zip": {
+    "sha256": "865aa054bdcd073ebc79f8de15cef09cbc1031aada9c19ddc57ceb05d28bbcfe",
+    "size": 85954013,
+    "src": "S03_E04_part1.zip",
+    "at": "2026-12-14T15:52:45.466Z"
+   },
+   "originals/city-s03-originals/S03_E04_part2.zip": {
+    "sha256": "2632977aa52f3bb2e2385f552d3d2e1a17314257e351287910256dc3cd18382f",
+    "size": 83465920,
+    "src": "S03_E04_part2.zip",
+    "at": "2026-12-14T15:52:52.369Z"
+   },
+   "originals/city-s03-originals/S03_E05_part1.zip": {
+    "sha256": "cf1ba6236a288b6a2d7eeb2125fd109c16028fd4a2d6d81382d1c25be9249171",
+    "size": 62046358,
+    "src": "S03_E05_part1.zip",
+    "at": "2026-12-14T15:53:25.392Z"
+   },
+   "originals/city-s03-originals/S03_E05_part2.zip": {
+    "sha256": "95af782beb9df4692ee1158b43c380e33ea991edb46cd44d7529fe512b9329d1",
+    "size": 59426754,
+    "src": "S03_E05_part2.zip",
+    "at": "2026-12-14T15:53:31.371Z"
+   },
+   "originals/city-s03-originals/S03_E06_part1.zip": {
+    "sha256": "bce6c7cfdfe420ee8bf3524c5481f0798d736be73f72972124d9dbdb4eee91e1",
+    "size": 63314719,
+    "src": "S03_E06_part1.zip",
+    "at": "2026-12-14T15:53:34.284Z"
+   },
+   "originals/city-s03-originals/S03_E06_part2.zip": {
+    "sha256": "0f117f3d956a8eda987c28333d54c2d282cd96586561eb3f830cd03dca5ba134",
+    "size": 67555160,
+    "src": "S03_E06_part2.zip",
+    "at": "2026-12-14T15:53:37.402Z"
+   },
+   "originals/city-s03-originals/S03_E07_part1.zip": {
+    "sha256": "1d2e1de0f7c121a6c96f876d07615f96fb45f20e7ce679f6cd060710092ce4a0",
+    "size": 69423456,
+    "src": "S03_E07_part1.zip",
+    "at": "2026-12-14T15:54:10.576Z"
+   },
+   "originals/city-s03-originals/S03_E07_part2.zip": {
+    "sha256": "ab13ad5c6fa0bf2749a1f3710a9837e23012e9eaa7a720aedf07de1286afcac5",
+    "size": 62360163,
+    "src": "S03_E07_part2.zip",
+    "at": "2026-12-14T15:54:16.935Z"
+   },
+   "originals/city-s03-originals/S03_E08_part1.zip": {
+    "sha256": "6c7de123f3ea8896d3e95bd2e0b80ec18a164a1d8dd58bf06782094d69157074",
+    "size": 65568124,
+    "src": "S03_E08_part1.zip",
+    "at": "2026-12-14T15:54:19.920Z"
+   },
+   "originals/city-s03-originals/S03_E08_part2.zip": {
+    "sha256": "fc9e7a1ac6847d81f95105a58b886bb55590624f6bc290aec0a9efb8f8121f3a",
+    "size": 63044295,
+    "src": "S03_E08_part2.zip",
+    "at": "2026-12-14T15:54:52.915Z"
+   },
+   "originals/city-s03-originals/S03_E09_part1.zip": {
+    "sha256": "933d1804ba6dbb73a1cc0e9e68f701356244052bddd066977900f7adf37bb9cd",
+    "size": 70410455,
+    "src": "S03_E09_part1.zip",
+    "at": "2026-12-14T15:55:29.361Z"
+   },
+   "originals/city-s03-originals/S03_E09_part2.zip": {
+    "sha256": "41aa233bc00fc788ab492d284b0e14aa0f494359d2c49a65cc61420075496691",
+    "size": 66521218,
+    "src": "S03_E09_part2.zip",
+    "at": "2026-12-14T15:56:05.545Z"
+   },
+   "originals/city-s03-originals/S03_E10_part1.zip": {
+    "sha256": "66249c46fa4a335eb03da171ec8ffdd7c59e8287d4c452ee211d2c23636bee99",
+    "size": 60658640,
+    "src": "S03_E10_part1.zip",
+    "at": "2026-12-14T15:56:11.486Z"
+   },
+   "originals/city-s03-originals/S03_E10_part2.zip": {
+    "sha256": "7318103c2a571ad623211b813001a525134c0a4df71c55c7048bc1dafceb8464",
+    "size": 61552169,
+    "src": "S03_E10_part2.zip",
+    "at": "2026-12-14T15:56:14.308Z"
+   },
+   "originals/city-s03-originals/S03_E11_part1.zip": {
+    "sha256": "fb121da88271981da1a88316d102869b5c8b93d521df4556bb5b1dc024c09149",
+    "size": 67195002,
+    "src": "S03_E11_part1.zip",
+    "at": "2026-12-14T15:56:46.607Z"
+   },
+   "originals/city-s03-originals/S03_E11_part2.zip": {
+    "sha256": "d1e2671f43e5476e531b4936dcb106c9c96e084717c01dfc511247fc8fe64bf7",
+    "size": 62319446,
+    "src": "S03_E11_part2.zip",
+    "at": "2026-12-14T15:56:52.695Z"
+   },
+   "originals/city-s03-originals/S03_E12_part1.zip": {
+    "sha256": "2fb285f444f453ac268c066e0c46e8363a6ae2b8208707e92177f656a1fb5112",
+    "size": 75062485,
+    "src": "S03_E12_part1.zip",
+    "at": "2026-12-14T15:57:25.706Z"
+   },
+   "originals/city-s03-originals/S03_E12_part2.zip": {
+    "sha256": "dd6b73de0455770f88afce5c5d2be44d792913226d60b327816d8676410e751f",
+    "size": 77413761,
+    "src": "S03_E12_part2.zip",
+    "at": "2026-12-14T15:58:02.682Z"
+   },
+   "originals/city-s03-originals/S03_scripts_qa_manifests.zip": {
+    "sha256": "fb1c7f47890e34b9449b46603cfbf528ac5fb01842d34732bcd9cd7883f08e88",
+    "size": 89447,
+    "src": "S03_scripts_qa_manifests.zip",
+    "at": "2026-12-14T15:58:07.580Z"
    }
   }
  },
- "updated": "2026-12-14T02:26:38.600Z"
+ "updated": "2026-12-14T15:58:08.226Z"
 }

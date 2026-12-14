@@ -1,0 +1,556 @@
+{
+ "id": "city-s10-e12",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 12,
+ "level": "B1",
+ "title": "Tomorrow Together",
+ "summary": "The friends share what they have learned with the whole community.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-861bcb2f",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Kit": "carlos",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Maya": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Open Doors",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Today we welcome the community.",
+     "img": "c1-p01-dfa19db6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I hope we can share our lesson.",
+     "img": "c1-p02-98eb345e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We have made real progress together.",
+     "img": "c1-p03-834c715b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Will the community trust my story?",
+     "img": "c1-p04-d8485e50",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Trust grows when we tell the truth.",
+     "img": "c1-p05-c543bc6b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I promise to share only approved pictures.",
+     "img": "c1-p06-e7f3bbf8",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "What if we welcome everyone with a smile?",
+     "img": "c1-p07-2ce2b835",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My smile is ready for the future.",
+     "img": "c1-p08-985b4545",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That is excellent progress.",
+     "img": "c1-p09-5e957e90",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Our challenge is making everyone feel included.",
+     "img": "c1-p10-251fb84b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "We can face that challenge together.",
+     "img": "c1-p11-2f52a2f2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let us welcome Maya and Victor.",
+     "img": "c1-p12-e86d99ea",
+     "h": 810
+    }
+   ],
+   "words": [
+    "community",
+    "welcome",
+    "share",
+    "lesson",
+    "progress",
+    "together",
+    "trust",
+    "promise",
+    "future",
+    "challenge"
+   ],
+   "quiz": [
+    {
+     "q": "What picture is approved?",
+     "options": [
+      "Trolley",
+      "Private portrait",
+      "Shoe"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Trolley\"."
+    },
+    {
+     "q": "How does Leo welcome people?",
+     "options": [
+      "With a bell",
+      "With a smile",
+      "With a ticket"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"What if we welcome everyone with a smile?\""
+    },
+    {
+     "q": "What does Emma arrange?",
+     "options": [
+      "Umbrellas",
+      "Boxes",
+      "Chairs"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Chairs\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What furniture is Emma arranging?"
+   },
+   "say": {
+    "q": "Suggest a friendly welcome.",
+    "a": [
+     "What if we welcome everyone with a smile?"
+    ]
+   }
+  },
+  {
+   "title": "Small Stories",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "I am grateful for your help, Kit.",
+     "img": "c2-p01-f39f117d",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My lesson began with three boxes.",
+     "img": "c2-p02-374ccbea",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Every challenge can teach us something.",
+     "img": "c2-p03-b25af6f6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I learned to ask before offering help.",
+     "img": "c2-p04-73ac6bea",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "That is how we build trust.",
+     "img": "c2-p05-210c3957",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can I share my own lesson?",
+     "img": "c2-p06-e8956f90",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Of course, your story belongs to you.",
+     "img": "c2-p07-9f8249ce",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We made room for each other together.",
+     "img": "c2-p08-5055bb26",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I remember that challenge very well.",
+     "img": "c2-p09-ba0a410f",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My gratitude is bigger than that chair.",
+     "img": "c2-p10-b1780d5d",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Should we find a bigger chair?",
+     "img": "c2-p11-ab784903",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No, gratitude does not need furniture.",
+     "img": "c2-p12-f1fb1405",
+     "h": 810
+    }
+   ],
+   "words": [
+    "lesson",
+    "challenge",
+    "trust",
+    "share",
+    "together"
+   ],
+   "quiz": [
+    {
+     "q": "What started Kit’s lesson?",
+     "options": [
+      "A train",
+      "Three boxes",
+      "A phone"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"My lesson began with three boxes.\""
+    },
+    {
+     "q": "What picture does Leo show?",
+     "options": [
+      "A shoe",
+      "A door",
+      "A chair"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A chair\"."
+    },
+    {
+     "q": "Who owns Leo’s story?",
+     "options": [
+      "Leo",
+      "Kit",
+      "Victor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Leo\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What object appears in Leo’s picture?"
+   },
+   "say": {
+    "q": "Express gratitude.",
+    "a": [
+     "I am grateful for your help, Kit."
+    ]
+   }
+  },
+  {
+   "title": "A Promise for Tomorrow",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Our archive belongs to the community.",
+     "img": "c3-p01-7cde4128",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "How can we continue this progress?",
+     "img": "c3-p02-946f6fb2",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We can share a lesson whenever we learn.",
+     "img": "c3-p03-fd2007d8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We have learned to listen with respect.",
+     "img": "c3-p04-037f524d",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I promise to ask before saving memories.",
+     "img": "c3-p05-3fdcf622",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "That promise helps people trust the archive.",
+     "img": "c3-p06-6bd6f749",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The future will bring another challenge.",
+     "img": "c3-p07-f1142d57",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "We can continue learning together.",
+     "img": "c3-p08-e1f9b3e1",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Your gratitude is a gift to us.",
+     "img": "c3-p09-2c075336",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I want to welcome new learners.",
+     "img": "c3-p10-25e5c649",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let us continue making space for them.",
+     "img": "c3-p11-da778a19",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I hope our future includes many friends.",
+     "img": "c3-p12-3228e0fe",
+     "h": 810
+    }
+   ],
+   "words": [
+    "community",
+    "progress",
+    "continue",
+    "share",
+    "lesson",
+    "promise",
+    "trust",
+    "challenge",
+    "future",
+    "together",
+    "welcome",
+    "archive"
+   ],
+   "quiz": [
+    {
+     "q": "Who owns the archive?",
+     "options": [
+      "James alone",
+      "Kit alone",
+      "The community"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Our archive belongs to the community.\""
+    },
+    {
+     "q": "What does Kit promise?",
+     "options": [
+      "Ask before saving",
+      "Save everything",
+      "Close the archive"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"I promise to ask before saving memories.\""
+    },
+    {
+     "q": "What does Emma move?",
+     "options": [
+      "A screen",
+      "A chair",
+      "A box"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A chair\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What is Kit holding?"
+   },
+   "say": {
+    "q": "Describe what you have learned.",
+    "a": [
+     "We have learned to listen with respect."
+    ]
+   }
+  },
+  {
+   "title": "Tomorrow Together",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Look at the city in the morning light.",
+     "img": "c4-p01-40159a24",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The future looks bright from here.",
+     "img": "c4-p02-2fa9109d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Our progress began with one small question.",
+     "img": "c4-p03-d9317c3b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Was the automatic door my first friend?",
+     "img": "c4-p04-644502c7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It was a very polite door.",
+     "img": "c4-p05-82d721f1",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Now I understand friendship better.",
+     "img": "c4-p06-c38cb436",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can continue learning every day.",
+     "img": "c4-p07-5dc0a92d",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I feel gratitude for every lesson.",
+     "img": "c4-p08-31ddefeb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We will share many more stories together.",
+     "img": "c4-p09-ed019366",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I promise to keep asking and listening.",
+     "img": "c4-p10-193d5749",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is always room for another friend.",
+     "img": "c4-p11-ccaf78e5",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I hope we can build our future together.",
+     "img": "c4-p12-a7f0c000",
+     "h": 810
+    }
+   ],
+   "words": [
+    "future",
+    "progress",
+    "continue",
+    "lesson",
+    "together",
+    "share",
+    "promise"
+   ],
+   "quiz": [
+    {
+     "q": "What does Kit remember?",
+     "options": [
+      "Automatic door",
+      "Train ticket",
+      "Blue cup"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"Was the automatic door my first friend?\""
+    },
+    {
+     "q": "What will Kit keep doing?",
+     "options": [
+      "Hiding pictures",
+      "Asking and listening",
+      "Closing doors"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"I promise to keep asking and listening.\""
+    },
+    {
+     "q": "Where do they finish?",
+     "options": [
+      "Workshop",
+      "Lift",
+      "Garden path"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Garden path\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Who is beside Kit at sunrise?"
+   },
+   "say": {
+    "q": "Express hope for the future.",
+    "a": [
+     "I hope we can build our future together."
+    ]
+   }
+  }
+ ]
+}
