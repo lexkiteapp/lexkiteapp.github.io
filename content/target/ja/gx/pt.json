@@ -1781,123 +1781,572 @@
  },
  "duration-kan": {
   "t": "〜時間・〜日・〜週間",
-  "x": "As durações são contadas sem に: \"毎日二時間勉強します\" (Estudo duas horas por dia). Unidades: 時間 (horas), 日 (dias), 週間 (semanas), か月 (meses), 年 (anos). \"分\" também serve para minutos: \"十分\". Pergunte com \"どのくらい\". Exemplos: \"三日間\", \"一週間\", \"二年\"."
+  "x": "Durações são contadas sem に: \"毎日二時間勉強します\" (Estudo duas horas por dia). Unidades: \"時間\" (horas), \"日\" (dias), \"週間\" (semanas), \"か月\" (meses), \"年\" (anos); minutos são \"分\", como em \"十分\". Pergunte com \"どのくらい\". Não misture duração com ponto no tempo: \"二時\" são duas horas da hora marcada, \"二時間\" são duas horas de duração, e \"曜日\" só nomeia um dia da semana. Acrescente \"ぐらい\" para ‘cerca de’: \"二時間ぐらいかかります\" (Leva cerca de duas horas). Exemplos: \"三日間\", \"一週間\", \"二年\".",
+  "mw": [
+   "Omitir 間 transforma uma duração em hora do relógio: 二時 é duas horas da tarde ou da manhã, não duas horas de duração.",
+   "Uma semana de tempo é 一週間; 週 sozinho não é contador de duração.",
+   "Dias de uma viagem usam 日 ou 日間; 曜日 só nomeia dias da semana como segunda-feira."
+  ],
+  "ow": {
+   "で": "で marca lugar ou meio; depois de uma duração como 二時間 não pode ser acrescentado, pois é preciso ぐらい para ‘cerca de’.",
+   "に": "に marca um ponto no tempo ou um alvo; durações não levam に, então 二時間に não significaria ‘cerca de duas horas’ aqui.",
+   "を": "を marca um objeto, mas 二時間 é uma quantidade de tempo, então 二時間を かかります não é como se expressa ‘leva’.",
+   "回": "回 conta quantas vezes uma ação acontece, não quanto dura, então 一回います não pode dizer ‘ficar uma semana’.",
+   "年目": "年目 significa o enésimo ano, um ordinal; 八年目寝ました ou 二年目あります não indicam uma duração.",
+   "時": "時 dá uma hora do relógio, então 二時 significa duas horas; não pode dizer ‘duas horas’ nem ‘oito horas’ de sono ou semanas de folga.",
+   "曜日": "曜日 nomeia um dia da semana (月曜日, 日曜日), nunca um período, então 二曜日 ou 三泊四曜日 não é uma duração.",
+   "月": "月 é um mês do calendário ou a lua; 三泊四月 seria lido como abril, não quatro dias de viagem.",
+   "月目": "月目 significa o enésimo mês, um ordinal, então 一月目います não quer dizer uma semana de estadia.",
+   "番": "番 conta posição ou vez, como em 一番; não pode medir horas de estudo, de sono ou semanas de tempo."
+  }
  },
  "dake-shika": {
   "t": "だけ・しか〜ない",
-  "x": "\"だけ\" significa 'só': \"百円だけあります\" (Tenho só cem ienes). \"しか\" deve vir com negativo e significa 'nada além de, apenas': \"百円しかありません\" (Tenho apenas cem ienes, o que é pouco). Exemplos: \"水だけ飲みます\", \"一人しかいません\"."
+  "x": "\"だけ\" significa ‘só’ e combina com verbo afirmativo: \"百円だけあります\" (Tenho só cem ienes). \"しか\" deve ser seguido de negativa e significa ‘nada além de’, muitas vezes sugerindo que é pouco: \"百円しかありません\" (Só tenho cem ienes). Ambos dizem o mesmo fato, mas しか acrescenta lamento. Exemplos: \"水だけ飲みます\" (Bebo só água), \"一人しかいません\" (Há apenas uma pessoa). Erro comum: unir \"しか\" a verbo afirmativo, ou \"だけ\" a ない, que significa ‘não só’.",
+  "mw": [
+   "しか sempre exige final negativo como ありません; um verbo afirmativo torna a frase errada.",
+   "しか já carrega o sentido negativo; use だけ com verbo afirmativo para o mesmo ‘só’.",
+   "だけ com verbo negativo significa ‘não só’ ou ‘não apenas’, o que muda o sentido."
+  ],
+  "ow": {
+   "しか": "しか exige final negativo; no exercício com 買います e 買います de novo, o verbo é afirmativo, então しか não pode ser usado ali.",
+   "ずつ": "ずつ significa ‘cada’ ou ‘de cada vez’, como em 一つずつ; não diz ‘só’ e não pode restringir o substantivo nestas frases.",
+   "だけ": "だけ está certo com verbos afirmativos, mas com ありません ou いませんでした significaria ‘não só X’, então falha nestas frases negativas.",
+   "へ": "へ marca direção de movimento; nada aqui se move para um lugar, então não pode dar a ideia de ‘só’.",
+   "ほど": "ほど significa ‘cerca de’ ou ‘na medida de’; 百円ほどありません significaria ‘não tanto quanto 100 ienes’, não ‘só 100 ienes’.",
+   "まで": "まで significa ‘até’; marca um limite de tempo ou lugar, então 百円までありません ou 買います não expressa ‘só’.",
+   "を": "を marca o objeto de um verbo; ありません e いませんでした não o levam, e não acrescenta nenhum sentido de ‘só’."
+  }
  },
  "demo-particle": {
   "t": "でも: até, ou algo assim",
-  "x": "\"でも\" depois de um substantivo sugere um exemplo, 'algo como X': \"お茶でも飲みませんか\" (Quer tomar um chá ou algo assim?). Também em perguntas: \"誰でも\" (qualquer pessoa), \"いつでも\" (a qualquer hora), \"どこでも\" (em qualquer lugar). Exemplos: \"コーヒーでもどうですか\", \"何でもいいです\"."
+  "x": "\"でも\" depois de um substantivo sugere suavemente um exemplo, ‘algo como X’: \"お茶でも飲みませんか\" (Que tal um chá ou algo assim?). Também significa ‘até’: \"子どもでもできます\" (Até uma criança consegue). Depois de palavra interrogativa significa ‘qualquer’: \"誰でも\" (qualquer pessoa), \"いつでも\" (a qualquer hora), \"何でもいいです\" (Qualquer coisa serve). Erro comum: usar \"にも\" ou \"へも\", que significam ‘também em/para’, no convite. Substitui \"を\" nesses convites: diga \"お茶でも\", não \"お茶をでも\".",
+  "mw": [
+   "にも significa ‘também em ou para’; uma oferta de ‘chá ou algo assim’ precisa de でも depois do substantivo.",
+   "とも depois de 誰 não é ‘qualquer pessoa’; use でも, como em 誰でも, para ‘qualquer’ com palavra interrogativa.",
+   "までも significa ‘até mesmo’; uma sugestão casual de ‘um filme ou algo assim’ leva でも."
+  ],
+  "ow": {
+   "からも": "からも significa ‘também de’; indica origem ou ponto de partida, não um exemplo, então お茶からも飲みませんか ou 誰からも入れます está errado.",
+   "がも": "がも não é uma combinação normal; が e も não se juntam assim, então não forma oferta, ‘qualquer pessoa’ ou ‘até’ nestas frases.",
+   "とも": "とも significa ‘com também’ ou ‘ambos’; não transforma 誰 em ‘qualquer pessoa’ nem 子ども em ‘até uma criança’, então 誰とも入れます está errado.",
+   "にも": "にも significa ‘também em/para/a’; em お茶にも飲みませんか ou 日曜日にも acrescentaria lugar ou tempo, não sugeriria um exemplo.",
+   "のも": "のも nominaliza um verbo e acrescenta ‘também’, como em 食べるのも; depois de お茶 ou 誰 não dá ‘ou algo assim’ nem ‘qualquer’.",
+   "へも": "へも significa ‘também em direção a’; exige um movimento direcional, que お茶 ou アイスクリーム não fornecem, então está errado aqui.",
+   "までも": "までも significa ‘até mesmo’ e enfatiza um limite; soa estranho e não suaviza um convite como 映画までも見に行きませんか.",
+   "をも": "をも é um ‘objeto também’ rígido e literário; não faz oferta nem ‘qualquer pessoa’, então 子どもをもできます estaria errado."
+  }
  },
  "ne-yo-final": {
   "t": "ね・よ: partículas finais",
-  "x": "\"ね\" busca concordância: \"今日はいい天気ですね\" (Que tempo bom hoje, né?). \"よ\" dá uma informação que o ouvinte talvez não saiba: \"あの店はおいしいですよ\" (Aquela loja é boa, viu). São suaves e comuns na fala; não abuse de \"よ\" com superiores. Exemplos: \"そうですね\", \"行きますよ\"."
+  "x": "Coloque \"ね\" ou \"よ\" no fim absoluto da frase, depois de です, ます ou uma forma simples. \"ね\" busca concordância ou confirma um sentimento compartilhado: \"今日はいい天気ですね\" (Que tempo bom hoje, não é?). \"よ\" dá uma notícia que o ouvinte talvez não saiba: \"あの店はおいしいですよ\" (Aquela loja é boa, garanto). Também se combinam como \"ですよね\" (é, certo?). Deslizes comuns: pôr outra partícula como \"を\" ou \"に\" nessa posição final, ou usar \"よ\" de modo brusco com um superior, o que soa insistente. Escolha \"ね\" quando ambos veem o mesmo, e \"よ\" quando acrescenta algo novo.",
+  "mw": [
+   "A posição final da frase leva só ね ou よ; a marca de objeto を não pode terminar uma frase, então a forma certa é ですよ.",
+   "Usar よ para contar a um professor algo que ele sabe soa insistente; ですよね confirma com delicadeza, então use ね ou ですよね.",
+   "A partícula に marca lugar ou tempo e não pode fechar uma afirmação; para compartilhar um sentimento sobre o tempo, termine com ね."
+  ],
+  "ow": {
+   "で": "で marca lugar ou meio e exige um verbo depois; no fim destas frases de lacuna deixa o pensamento inacabado, ao contrário de ね ou よ.",
+   "に": "に marca alvo, lugar ou tempo, então não pode fechar uma afirmação; nestas frases deixa a frase no ar, sem buscar concordância nem dar notícia.",
+   "へ": "へ marca direção de movimento e exige um verbo depois; não pode terminar a frase sobre o tempo, o ramen ou um cantor, em que ね ou よ cabe.",
+   "を": "を marca o objeto direto e sempre exige um verbo depois; no fim de uma afirmação completa como estas é agramatical, enquanto ね ou よ é natural."
+  }
  },
  "kedo-soften": {
   "t": "けど・が: suavizar um pedido",
-  "x": "Terminar uma oração com \"が\" ou \"けど\" torna um pedido ou pergunta mais suave ao introduzi-lo: \"すみませんが、駅はどこですか\" (Com licença, onde fica a estação?). Aberturas típicas: \"すみませんが\", \"失礼ですが\". Exemplos: \"お願いがあるんですが\", \"ちょっと聞きたいんですけど\"."
+  "x": "Terminar uma oração com \"が\" ou \"けど\" abre um pedido ou pergunta com delicadeza, como introdução, não como um ‘mas’ de verdade. Junte-o a uma oração educada e depois diga o ponto principal: \"すみませんが、駅はどこですか\" (Com licença, onde fica a estação?). Aberturas típicas são \"失礼ですが\" e \"お願いがあるんですが\" (Tenho um favor a pedir). \"けど\" é mais casual que \"が\". Estudantes costumam usar \"を\", \"に\" ou \"で\" aqui, mas só \"が\" ou \"けど\" funciona. Compare \"から\" (porque), que dá um motivo: este padrão só prepara o ouvinte.",
+  "mw": [
+   "A partícula を marca um objeto e não pode ligar uma introdução a uma pergunta; すみませんが é a abertura fixa que a suaviza.",
+   "Depois da oração terminada em んです, o suavizador é が ou けど; に marca um alvo e não liga duas orações assim.",
+   "で marca lugar ou meio e não suaviza; 失礼ですが usa が para introduzir com educação a pergunta sobre um nome."
+  ],
+  "ow": {
+   "で": "で marca um lugar ou meio, ou liga orações em te, mas não pode introduzir um pedido; nestas frases não substitui が, que suaviza a pergunta seguinte.",
+   "と": "と significa ‘e’, ‘com’ ou uma citação; depois de すみません ou 予約したいんです não suaviza a pergunta seguinte, então estas frases ficariam pouco naturais.",
+   "に": "に marca alvo, lugar ou tempo; não pode ligar uma oração de introdução ao pedido que segue, então depois de すみません ou 失礼です quebra a frase.",
+   "へ": "へ marca direção de movimento e exige um verbo; não pode funcionar como suavizador entre uma abertura educada e uma pergunta nestas frases.",
+   "を": "を marca o objeto direto; depois de すみません ou お願いがあるんです não há verbo a que se ligue, então não pode substituir o が suavizador."
+  }
  },
  "donna-dou": {
   "t": "どんな・どう・どうして",
-  "x": "\"どんな + noun\" pergunta o tipo: \"どんな食べ物が好きですか\". \"どう\" pergunta o estado ou a opinião: \"旅行はどうでしたか\". \"どうして\" ou \"なぜ\" pergunta o motivo: \"どうして日本語を勉強しますか\". Responda 'porque' com \"から\" ou \"ので\". Exemplos: \"どんな人ですか\", \"どうしてですか\"."
+  "x": "Três palavras interrogativas, três funções. \"どんな\" deve ser seguido de substantivo e pergunta que tipo: \"どんな音楽が好きですか\" (Que tipo de música você gosta?). \"どう\" aparece sozinho e pergunta estado, gosto ou opinião: \"旅行はどうでしたか\" (Como foi a viagem?). \"どうして\" (ou \"なぜ\") pergunta o motivo, e a resposta termina em \"から\" ou \"ので\": \"熱がありましたから\" (porque eu estava com febre). Os alunos os confundem: \"どんな\" não pode terminar a frase, e \"どう\" não pode vir antes de substantivo. Não os confunda com \"どこ\" (onde) nem \"どれ\" (qual).",
+  "mw": [
+   "どう nunca vem diretamente antes de substantivo; para perguntar que tipo de música, use どんな + substantivo, como em どんな音楽が好きですか.",
+   "どんな precisa de um substantivo depois, então não pode ficar sozinho para perguntar como foi a viagem; use どう para impressões.",
+   "Perguntar por que alguém faltou exige どうして; どんな só descreve um substantivo e não pergunta motivo antes de 休みましたか."
+  ],
+  "ow": {
+   "どう": "どう pergunta estado ou impressão e não pode vir antes de substantivo nem pedir motivo; para ‘que tipo de música’ ou ‘por quê’ é preciso どんな ou どうして, não どう.",
+   "どうして": "どうして pede um motivo e espera resposta com から; nas frases da viagem, da sopa e da cidade as respostas dão impressões ou tipos, não motivos, então não cabe.",
+   "どこ": "どこ pergunta ‘onde’ e espera um lugar; estas frases pedem um motivo, uma impressão ou um tipo, e as respostas (jazz, delicioso, febre) não são lugares.",
+   "どれ": "どれ pergunta ‘qual’ entre opções; não pode perguntar por quê, como foi ou que tipo, e nenhuma resposta nomeia um item escolhido de um conjunto.",
+   "どんな": "どんな pergunta ‘que tipo de’ e deve ser seguido de substantivo; nas frases ‘a viagem foi’, ‘a sopa tem gosto’ e ‘Por que você está estudando’ não há substantivo nem motivo a perguntar."
+  }
  },
  "nani-ka": {
   "t": "何か・誰か・どこか",
-  "x": "Acrescente \"か\" a uma palavra interrogativa para obter 'algo, alguém, algum lugar': \"何か飲みますか\" (Vai beber alguma coisa?). As partículas が e を caem, mas に, へ, で ficam: \"どこかへ行きます\". Exemplos: \"誰かいますか\", \"どこかに行きたい\"."
+  "x": "Acrescente \"か\" a uma palavra interrogativa para dizer ‘algo, alguém, algum lugar’: \"何か\", \"誰か\", \"どこか\". As partículas が e を desaparecem, como em \"何か飲みますか\" (Vai beber alguma coisa?), mas に, へ e で ficam: \"どこかへ行きます\" (Vou a algum lugar). Aponta para algo não especificado, então \"誰かいますか\" (Tem alguém aí?) é uma pergunta natural. Não confunda com \"何も\", que exige verbo negativo e significa ‘nada’, nem com \"何でも\", que significa ‘qualquer coisa’. Um deslize comum é manter が ou を, como em 何かを飲みます.",
+  "mw": [
+   "Depois de palavra interrogativa mais か, を normalmente se omite, então 何かを飲みますか soa pouco natural; diga 何か飲みますか.",
+   "も combina com verbo negativo para dizer ‘ninguém’; numa pergunta afirmativa sobre se há alguém, você precisa de 誰か.",
+   "A partícula へ deve vir depois de か, não antes; どこもへ não é uma palavra, então use どこかへ para ‘para algum lugar’."
+  ],
+  "ow": {
+   "だれか": "Significa ‘alguém’, então só funciona quando a palavra que falta é uma pessoa, como na frase da porta; para bebidas ou lugares, como uma viagem de fim de semana, nomeia o tipo errado de coisa.",
+   "だれも": "Escrito com も exige verbo negativo e significa ‘ninguém’; aqui os verbos são afirmativos (飲みますか, 来ましたよ), então entra em choque nestas frases.",
+   "どこか": "Significa ‘algum lugar’ e só está certo na frase das férias de verão; nas frases de bebida ou sala de aula pergunta por um lugar, não por uma coisa ou pessoa.",
+   "どこが": "どこが pergunta ‘qual lugar é...’ como sujeito; não pode significar ‘algum lugar’, então 週末はどこが行きますか não é uma frase válida.",
+   "どこにも": "どこにも significa ‘em lugar nenhum’ e exige verbo negativo; aqui 行きますか e 行きましたか são afirmativos, então não pode expressar ‘algum lugar’.",
+   "どこへも": "どこへも também significa ‘a lugar nenhum’ e exige final negativo; a pergunta do fim de semana é afirmativa, então não cabe.",
+   "どこも": "どこも significa ‘todo lugar’ ou, com negativa, ‘lugar nenhum’; não pode significar ‘algum lugar’, então falha na pergunta das férias de verão.",
+   "何か": "何か significa ‘algo’, correto nas frases de beber, mas errado nas frases da sala, da porta e da viagem, em que a palavra que falta é uma pessoa ou um lugar.",
+   "何が": "何が faz de ‘o quê’ o sujeito de uma pergunta; 何が飲みますか não é válido, porque quem bebe é uma pessoa, então ‘algo’ precisa de か.",
+   "何に": "何に pergunta ‘a quê’ ou ‘para quê’; antes de 飲みますか o verbo precisa de objeto, não de に, então não dá o sentido ‘algo para beber’.",
+   "何も": "何も exige verbo negativo e significa ‘nada’; com 飲みますか e 飲みましょう as frases são afirmativas, então o contradiz.",
+   "誰とも": "誰とも significa ‘com ninguém’ e exige negativa; em 教室に___いますか o verbo é afirmativo e ninguém está acompanhando.",
+   "誰に": "誰に significa ‘a quem’; na frase da sala exigiria uma ação dirigida a alguém, então 教室に誰にいますか é agramatical.",
+   "誰も": "誰も exige verbo negativo para significar ‘ninguém’; a pergunta da sala usa いますか afirmativo, então está errado aqui."
+  }
  },
  "nani-mo": {
   "t": "何も・誰も・どこにも",
-  "x": "Palavra interrogativa mais \"も\" com verbo negativo significa 'nada, ninguém, lugar nenhum': \"今日は誰も来ませんでした\" (Ninguém veio hoje). A partícula vem antes de も: \"どこにも行きません\". Exemplos: \"何も食べません\", \"誰にも会いませんでした\"."
+  "x": "Uma palavra interrogativa mais \"も\" e verbo negativo significa ‘nada, ninguém, lugar nenhum’: \"今日は誰も来ませんでした\" (Ninguém veio hoje). O verbo deve ser negativo, então \"何も食べません\" (Não como nada) está certo, mas 何も食べます está errado. Partículas além de が e を ficam e vêm antes de も: \"どこにも行きません\" (Não vou a lugar nenhum), \"誰にも会いませんでした\" (Não encontrei ninguém). が e を desaparecem. Não confunda com \"何か\", que é ‘algo’ afirmativo, nem com \"何でも\", ‘qualquer coisa’.",
+  "mw": [
+   "も funciona como ‘nenhum’ só com verbo negativo; terminar com ました faz a frase se contradizer, então use ませんでした.",
+   "Com どこ, a partícula に deve ficar diante de も, então diga どこにも; どこも行きません simples fica incompleto neste sentido.",
+   "A partícula de objeto を desaparece antes de も, então 何をも está errado no japonês do dia a dia; diga 何も食べませんでした."
+  ],
+  "ow": {
+   "だれが": "だれが faz de ‘quem’ o sujeito de uma pergunta; não pode responder ‘ninguém veio’, e 来ませんでした então ficaria sem o も de que precisa para a negação.",
+   "だれにも": "だれにも significa ‘a ninguém’; na frase da sala vazia o sujeito está sendo negado, então に acrescentaria um destinatário que não existe.",
+   "だれも": "Significa ‘ninguém’ e só serve na frase da sala; nas frases da caixa, das compras e da chuva a palavra que falta não é uma pessoa, então não combina.",
+   "どこか": "どこか significa ‘algum lugar’ e é afirmativo; as duas frases da chuva continuam com 行きません negativo, então os contradiz.",
+   "どこが": "どこが pergunta qual lugar é o sujeito; com 行きません a frase diz aonde não fui, então が não dá o sentido de ‘lugar nenhum’.",
+   "どこで": "どこで marca o lugar de uma ação; com 行きません precisaria de um destino, então ‘lugar nenhum’ exige どこにも, não どこで.",
+   "どれに": "どれに significa ‘a qual’ entre opções; as frases da chuva tratam de lugares, então どれ é a palavra interrogativa errada.",
+   "どれも": "どれも significa ‘cada um deles’ ou ‘nenhum’ de um conjunto; a frase do fim de semana trata de ir a lugares, não de escolher itens, então não cabe.",
+   "何か": "何か é ‘algo’ afirmativo; as frases das compras e da caixa terminam com verbos negativos (買っていません, ありません), então entra em choque.",
+   "何が": "何が faz de ‘o quê’ o sujeito; 何が買っていません é agramatical, e a frase da caixa precisa de negativa com も, não が.",
+   "何でも": "何でも significa ‘qualquer coisa’ e leva verbo afirmativo; com ありません ou 買っていません negativos está errado.",
+   "誰か": "誰か significa ‘alguém’ e é afirmativo; na frase do cliente a resposta é いいえ e 来ませんでした, então ‘alguém’ a contradiz.",
+   "誰が": "誰が significa ‘quem’ como sujeito; a resposta ‘Ninguém veio’ exige 誰も, pois 誰が来ませんでした significaria ‘quem não veio’.",
+   "誰でも": "誰でも significa ‘qualquer pessoa’; combina com verbos afirmativos, mas 来ませんでした é negativo, então o sentido se quebra."
+  }
  },
  "hazu-expect": {
   "t": "はず: deve ser",
-  "x": "\"Plain form + はずです\" significa 'deve, é de se esperar', com base em razões: \"彼はもう家にいるはずです\" (Ele já deve estar em casa). O negativo \"はずがない\" significa 'não pode ser'. Antes de substantivos use の, antes de adjetivos な use な. Exemplos: \"来るはずです\", \"知らないはずがない\"."
+  "x": "\"Plain form + はずです\" significa ‘deve ser, é esperado que’, com base em razões que você conhece: \"彼はもう家にいるはずです\" (Ele já deve estar em casa). Antes de substantivo use の (\"休みのはずです\") e antes de adjetivo な use な (\"静かなはずです\"). A negativa \"はずがない\" significa ‘não pode ser, de jeito nenhum’. Expressa expectativa sobre outros ou fatos, não seu plano; para planos use \"つもり\". Comparado a ‘deve ser’, はず se apoia na lógica; um erro comum é 学生なはず em vez de 学生のはず.",
+  "mw": [
+   "Antes de はず o substantivo leva の, não な, então diga 学生のはずです; な aparece só depois de adjetivos な.",
+   "Um adjetivo な precisa de な antes de はず, então 静かのはずです está errado e 静かなはずです é a escolha correta.",
+   "はず enuncia uma expectativa baseada em indícios e não pode expressar sua própria intenção; para planos use つもり."
+  ],
+  "ow": {
+   "くせ": "くせに significa ‘embora’ em tom de crítica; as frases dão razões como ‘ele estudou dez anos’, que pedem ‘deve ser’, não reclamação, então não cabe.",
+   "ため": "ため significa ‘por causa de’ ou ‘com o fim de’; não pode ser seguido de です para dizer ‘deve ser’, então não serve para a expectativa nestas frases.",
+   "つもり": "つもり expressa a intenção do falante; aqui uma razão (saiu às três, enviou ontem, feriado) sustenta uma expectativa sobre outros, então está errado.",
+   "ところ": "ところ marca o ponto de uma ação, como ‘estar prestes a’; não expressa expectativa, então ‘ele está em casa ところです’ estaria errado.",
+   "ほど": "ほど significa ‘cerca de’ ou ‘na medida de’; não pode terminar a frase como ‘deve chegar hoje’, então a frase da entrega não funciona com ele.",
+   "まで": "まで significa ‘até’; marca um limite, então 雨が降るまでです não faz sentido na frase da previsão e não pode expressar expectativa.",
+   "より": "より significa ‘do que’ em comparações; nenhuma comparação aparece nestas frases, então より as quebra e não pode expressar ‘deve ser’."
+  }
  },
  "koto-ni-naru-a2": {
   "t": "ことになる・ことにする",
-  "x": "\"ことにする\" significa que você decide: \"来月、引っ越すことにしました\" (Decidi me mudar no mês que vem). \"ことになる\" significa que foi decidido, por circunstâncias ou por outros: \"来月、引っ越すことになりました\" (Ficou decidido que vou me mudar). Ambos se ligam à forma do dicionário ou ない. Exemplos: \"毎日走ることにする\", \"転勤することになった\"."
+  "x": "\"ことにする\" significa que você mesmo decide algo: \"来月、引っ越すことにしました\" (Decidi me mudar no mês que vem). \"ことになる\" significa que foi decidido pelas circunstâncias ou por outras pessoas: \"四月から東京で働くことになりました\" (Ficou decidido que trabalharei em Tóquio a partir de abril). Ambos seguem a forma de dicionário ou a forma ない, e a partícula é sempre \"に\": \"今日から袋を買わないことにします\" (Vou parar de comprar sacolas). Um deslize comum é misturar os dois. Use o passado para uma decisão já tomada e \"ことになっている\" para regras.",
+  "mw": [
+   "A decisão é marcada pela partícula に, não を; ことをする significaria ‘fazer a coisa’, então é preciso ことにする para dizer ‘decidir’.",
+   "ことになる é uma mudança de estado, então a partícula é に e não が; ことがなる não é um padrão válido em japonês.",
+   "で marca meio ou lugar e não pode marcar o resultado de uma decisão; use ことにします para dizer que decide não comprar sacolas."
+  ],
+  "ow": {
+   "ことが": "が faria da expressão um sujeito, como em ことがあります (há vezes em que); nestas frases しました e なりました precisam de に para significar decidiu ou foi decidido.",
+   "ことで": "ことで significa ‘por causa de / por meio de’ e não pode expressar uma decisão; em 夏に国へ帰る___しました não significaria ‘decidi voltar’.",
+   "ことは": "ことは é uma expressão de tópico ou contraste e não pode ligar-se a しました ou なりました como decisão; estas frases precisam de に logo após こと.",
+   "ことを": "ことを seria o objeto de um verbo, então ことをしました significa ‘fez a coisa’; para ‘decidi me mudar’ ou ‘foi decidido’ a frase precisa de ことに.",
+   "ほどに": "ほどに significa ‘a tal ponto que’ e não pode seguir um verbo simples para dizer que você decidiu; 来月、引っ越すほどにしました não tem sentido aqui.",
+   "まえに": "まえに significa ‘antes de fazer’, como em 走るまえに; não expressa decisão, então 毎朝走るまえにしました não é uma frase válida."
+  }
  },
  "passive-basic": {
   "t": "forma passiva: られる",
-  "x": "A passiva mostra que o sujeito recebe uma ação: \"私は先生にほめられました\" (Fui elogiado pelo professor). Ichidan: acrescente \"られる\": \"食べられる\". Godan: mude o último som para a linha あ e acrescente \"れる\": \"書く → 書かれる\". Irregulares: する → される, 来る → 来られる. Quem age leva に. Exemplos: \"犬にかまれた\", \"友達に呼ばれました\"."
+  "x": "O passivo mostra que o sujeito recebe uma ação: \"私は先生にほめられました\" (Fui elogiado pelo meu professor). Verbos ichidan acrescentam \"られる\" ao radical: \"ほめる → ほめられる\". Verbos godan passam o som final para a linha あ e acrescentam \"れる\": \"しかる → しかられる\", \"頼む → 頼まれる\", \"聞く → 聞かれる\". Irregulares: する → される, 来る → 来られる. Quem age leva に. Estudantes esquecem に ou ligam られる a um verbo godan: \"しかりられる\" está errado. Compare \"食べさせる\" (fazer alguém comer), que é causativo.",
+  "mw": [
+   "Sem a terminação passiva, ほめました diz que o falante elogiou alguém; para dizer que o professor me elogiou, use ほめられました com quem age marcado por に.",
+   "Um verbo godan como しかる leva れる depois da forma da linha あ, dando しかられる; acrescentar られる ao radical da linha い (しかり) é uma mistura errada.",
+   "かむ é um verbo godan, então seu passivo é かまれる; かむられる mistura a mudança da forma ない com a terminação ichidan e não existe."
+  ],
+  "ow": {
+   "かました": "かました não é uma forma de 聞く; quebra o verbo 聞く, então não significa ‘foi perguntado’ como exige a frase da loja de conveniência.",
+   "くれました": "くれました significa que alguém me deu algo, não que me perguntaram; em 道を聞___ também faltaria o か necessário para formar 聞く.",
+   "けました": "けました vem de outro verbo (como あける ou つける) e não se liga a 聞; a frase precisa de 聞かれました, ‘foi perguntado’.",
+   "させました": "させました é o causativo ‘fez alguém fazer’; depois de ほめ significa que eu fiz alguém elogiar, mas a frase diz que fui elogiado pelo professor.",
+   "されました": "されました é o passivo de する ou de verbos em す; 起こす cabe, mas depois de ほめ, しから ou かま não, pois esses verbos têm outras terminações.",
+   "しれました": "しれました não forma o passivo de 起こす; o radical 起こ precisa de さ, então 起こしれました não é uma palavra e não significa ‘foi acordado’.",
+   "すました": "すました não tem o れ do passivo e seria lido como terminação ativa; 先生に起こすました não é gramatical, então é preciso 起こされました.",
+   "せれました": "せれました põe せ antes de れ, e nenhum verbo forma o passivo assim; 起こす precisa de さ, dando 起こされました, então está errado.",
+   "ました": "ました sozinho é o passado polido ativo, então しかりました ou かみました diz que eu fiz; as frases dizem que fui repreendido ou mordido, então é preciso o れ do passivo.",
+   "まりました": "まりました é outra forma verbal (de まる) e não tem sentido passivo; 頼む precisa de 頼まれました para dizer que o gerente me pediu.",
+   "むれました": "むれました mantém o む da forma de dicionário em vez de mudá-lo para ま; 頼むれました não é uma palavra, então a forma deve ser 頼まれました.",
+   "めれます": "めれます é uma forma de tipo potencial a partir de め e também é presente; a frase diz que já aconteceu e é passiva, então é preciso 頼まれました.",
+   "られました": "られました pertence a verbos ichidan como ほめる; しかる e かむ são godan, então しからられました está errado e eles precisam de れました depois da forma da linha あ.",
+   "れました": "れました serve para verbos godan como しかる e かむ, mas depois do ichidan ほめ está errado; ほめ precisa de られました para formar ほめられました."
+  }
  },
  "passive-suffering": {
   "t": "passiva indireta: ser incomodado",
-  "x": "O japonês também tem uma passiva indireta para fatos que afetam o sujeito negativamente, embora ele não seja o objeto: \"雨に降られて、服がぬれました\" (Peguei chuva e minha roupa molhou). Mostra aborrecimento. Comum com 泣く, 来る, 死ぬ, 降る. Exemplos: \"子どもに泣かれた\", \"友達に来られて困った\"."
+  "x": "O japonês também tem um passivo indireto para eventos que afetam negativamente o sujeito, mesmo que ele não seja o objeto da ação: \"雨に降られて、服がぬれました\" (Peguei chuva e minhas roupas molharam). Mostra aborrecimento ou sofrimento. Verbos comuns: 泣く, 来る, 死ぬ, 降る, como em \"子どもに泣かれた\" (a criança chorou e isso me atrapalhou) e \"友達に来られて困った\". Um deslize comum é usar a forma em te ou o causativo: \"雨に降って\" perde o sentido de incômodo.",
+  "mw": [
+   "A forma simples em te 降って só relata a chuva; acrescentar られ mostra que a chuva incomodou o falante, que é o ponto do passivo indireto.",
+   "O causativo 泣かせて significa que eu fiz o bebê chorar; para dizer que o choro do bebê me incomodou, é preciso o passivo 泣かれて.",
+   "O condicional 来れば não pode dar um motivo; 来られて diz que a visita do amigo me incomodou, então não pude estudar."
+  ],
+  "ow": {
+   "いて": "いて é a forma em te de verbos como 泣く, mas só afirma que o bebê chorou e não que eu sofri; 泣いて não tem o sentido passivo necessário para o incômodo.",
+   "えば": "えば é o condicional ‘se’, então 吸えば significaria ‘se o vizinho fumar’; a frase relata um fato real que me incomodou, então é preciso われて.",
+   "かせて": "かせて é causativo, ‘fez o bebê chorar’; não fui eu que fiz o bebê chorar, foi o choro que me incomodou, então é preciso o passivo かれて.",
+   "きて": "きて é a forma em te de 来る ou de 聞く e não combina com 泣; 泣きて não é uma palavra e também não mostraria o incômodo.",
+   "って": "って é uma forma simples em te: 降って ou 吸って só relata o fato; as frases precisam do passivo われて ou られて para mostrar que incomodou o falante.",
+   "むと": "むと é ‘quando/se’ com verbo na forma de dicionário; 盗むと não diz que minha bicicleta foi roubada e fiquei incomodado, então é preciso まれて.",
+   "めば": "めば é o condicional ‘se’ (踏めば, 盗めば); as frases descrevem fatos reais que me machucaram ou incomodaram, então é preciso o passivo まれて.",
+   "らせて": "らせて é causativo, então 降らせて significaria ‘fez chover’; aqui eu não posso fazer chover, e a frase precisa de 降られて, ‘fui pego pela chuva’.",
+   "れて": "れて é a terminação certa para verbos godan, mas 降る precisa de られて; 降れて é outra palavra (potencial, ‘pode cair’), então não cabe na frase da chuva.",
+   "んだら": "んだら significa ‘se/quando’ depois de 踏む, então dá um condicional; a frase é um fato real, ‘pisaram no meu pé’, e exige 踏まれて.",
+   "んで": "んで é a forma simples em te de 踏む ou 盗む, então 踏んで diz que a pessoa pisou e perde o sentido de que eu sofri; é preciso 踏まれて.",
+   "来させ": "来させ é causativo, ‘fazer alguém vir’; o amigo veio por conta própria e me incomodou, então é preciso o passivo 来られて.",
+   "来ない": "来ない é a negativa simples ‘não vem’, que diria que o amigo não veio; a frase diz que a visita me incomodou, o que exige 来られて.",
+   "来れば": "来れば é o condicional ‘se você vier’; a frase relata um fato real e um motivo, então não cabe e é preciso 来られて."
+  }
  },
  "passive-neutral": {
   "t": "passiva sem agente",
-  "x": "No estilo formal ou escrito, usa-se a passiva quando quem age não importa: \"この橋は百年前に作られました\" (Esta ponte foi construída há cem anos). Usada para fatos, história, notícias e regras; quem age é omitido ou marcado por \"によって\". Exemplos: \"この本は多くの人に読まれています\", \"会議は来週開かれます\"."
+  "x": "Quando quem age é pouco importante ou desconhecido, o japonês formal e escrito usa o passivo: \"この橋は百年前に作られました\" (Esta ponte foi construída há cem anos). Verbos godan passam para a linha あ mais \"れる\" (\"読む\" para \"読まれる\"), verbos ichidan acrescentam \"られる\" (\"建てる\" para \"建てられる\"), e \"行う\" vira \"行われる\". Quem age é omitido ou marcado com \"によって\" (\"有名な僧によって\"). Serve para fatos, história, notícias e regras: \"会議は来週開かれます\" (A reunião será realizada na semana que vem). Não confunda com o causativo ou o potencial.",
+  "mw": [
+   "Verbos godan como \"読む\" levam れる depois do som da linha あ (読まれる); \"読みられる\" mistura erradamente a terminação ichidan num radical godan.",
+   "\"歌う\" muda o som final para わ, não う: o passivo é \"歌われる\", então \"歌うれる\" não é uma palavra e deve ser corrigido.",
+   "\"させる\" é o causativo, significando que alguém manda outro construir; para um fato neutro sobre um templo, use o passivo \"建てられる\" com によって."
+  ],
+  "ow": {
+   "い": "Em 行___ます o espaço precisa de わ para formar 行われます; \"行います\" é o ativo ‘realizar’, mas aqui a cerimônia é o sujeito, então se exige o passivo.",
+   "いて": "\"歌いて\" não é uma forma normal; 歌いています seria ativo ‘está cantando’, mas ‘esta canção’ é a coisa cantada, então é preciso o passivo 歌われて.",
+   "いります": "\"開かいります\" não é uma palavra; 開か é o radical da linha あ e deve ser seguido de れます para dizer que a reunião é realizada.",
+   "う": "\"行うます\" é agramatical, pois a forma de dicionário não pode preceder ます; para a cerimônia é preciso o radical passivo 行わ mais れます.",
+   "えて": "\"歌えて\" é a forma em te do potencial ‘pode cantar’, não o passivo; a frase diz que a canção é cantada em muitos países, não que alguém consiga cantá-la.",
+   "えます": "\"開かえます\" não é uma palavra; 開けます é o potencial ou transitivo, mas aqui 開か é fixo e a terminação passiva れます deve segui-lo.",
+   "か": "\"行かます\" não é uma palavra; 行か é só um radical negativo, e nesta frase se exige o radical passivo 行わ mais れ antes de ます.",
+   "させました": "\"させました\" é o passado causativo, significando que alguém fez outra pessoa agir; as frases da ponte e do templo enunciam fatos neutros, então cabe o passivo られました.",
+   "って": "\"歌って\" é a forma ativa em te, então 歌っています significaria ‘está cantando’ com a canção como cantora, o que é absurdo; use o passivo 歌われて.",
+   "ました": "\"作ました\" não é uma palavra, pois a terminação de estilo ichidan não se liga a 作 e o sentido ativo está errado; 作 precisa do passivo られ antes de ました.",
+   "まして": "\"読まして\" é uma forma causativa em te casual e não o passivo; o livro não faz ninguém ler, então é preciso 読まれて antes de います.",
+   "ましょう": "\"建てましょう\" é o volitivo ‘vamos construir’; a frase do templo é um fato passado sobre quem o construiu, então se exige o passado passivo られました.",
+   "ませて": "\"読ませて\" é a forma causativa em te ‘fazer alguém ler’; a frase dá um fato neutro de que o livro é lido no mundo todo, o que exige o passivo 読まれて.",
+   "ります": "\"開かります\" não é uma palavra; o radical da linha あ 開か deve levar れます para formar o passivo ‘será realizado’ da reunião.",
+   "れました": "\"作れました\" seria o potencial ‘conseguiu fazer’ (作る dá 作れる), então a frase da ponte significaria capacidade; o passivo 作られました precisa de ら antes de れ.",
+   "んで": "\"読んで\" é a forma ativa em te, então 読んでいます significa ‘está lendo’; um livro não lê, e a frase precisa do passivo 読まれて para as pessoas que o leem."
+  }
  },
  "causative-basic": {
   "t": "forma causativa: させる",
-  "x": "A causativa diz que alguém faz outra pessoa fazer algo. Ichidan: acrescente \"させる\": \"食べさせる\". Godan: mude o último som para a linha あ e acrescente \"せる\": \"書かせる\". Irregulares: する → させる, 来る → 来させる. Quem é levado a agir leva に (ou を): \"母は弟に野菜を食べさせました\". Exemplos: \"子どもに勉強させる\", \"学生に読ませる\"."
+  "x": "O causativo diz que uma pessoa faz ou manda outra fazer algo. Verbos ichidan acrescentam \"させる\" (\"食べる\" para \"食べさせる\"); verbos godan passam para a linha あ mais \"せる\" (\"読む\" para \"読ませる\"); \"する\" vira \"させる\" e \"来る\" vira \"来させる\". Quem é levado a agir recebe \"に\", ou \"を\" com verbos sem objeto: \"母は弟に野菜を食べさせました\" (Minha mãe fez meu irmão comer legumes). No passado, termine com \"ました\". Erros comuns: \"読まさせる\" e \"食べせる\".",
+  "mw": [
+   "Verbos ichidan precisam do final completo させる depois do radical (食べさせる); omitir さ dá \"食べせる\", que não é uma palavra.",
+   "Verbos godan levam só せる depois da linha あ (読ませる); acrescentar さ dá o incorreto \"読まさせる\", hipercorreção comum entre estudantes.",
+   "O verbo fica na forma causativa (走らせる), não na forma de dicionário mais させる; com verbo intransitivo, quem é levado a agir recebe を."
+  ],
+  "ow": {
+   "させましょう": "\"させましょう\" é o volitivo ‘vamos fazer...’; estas frases usam 昨日, 先週 ou 去年 e relatam fatos passados, então é preciso o passado させました.",
+   "させます": "\"させます\" é não passado, mas palavras de tempo como 昨日, 子どものころ e さっき situam a ação no passado; exige-se o final passado させました.",
+   "させません": "\"させません\" é a negativa ‘não faz’; as frases relatam que a mãe, o gerente ou o pai fizeram alguém agir, então contradiz o texto.",
+   "せましょう": "\"せましょう\" é o volitivo ‘vamos fazer...’; nestas frases o falante relata um fato passado, então o final passado せました deve seguir o radical.",
+   "せます": "\"せます\" é não passado; com 先週 e 去年 o evento já terminou, então 読ませました e 走らせました precisam do passado, não do presente.",
+   "せません": "\"せません\" é a negativa ‘não faz’; o professor e o treinador destas frases fizeram os alunos correr ou ler, então dá o sentido oposto."
+  }
  },
  "causative-permission": {
   "t": "causativa: deixar alguém",
-  "x": "A causativa também pode significar 'deixar' quando a pessoa quer: \"先生は学生に自由に意見を言わせました\" (O professor deixou os alunos dizerem o que pensavam). O contexto distingue 'fazer' de 'deixar'. Costuma vir com \"あげる/くれる\": \"好きなことをさせてあげる\". Exemplos: \"子どもを遊ばせる\", \"自由に選ばせました\"."
+  "x": "O causativo também pode significar ‘deixar’ quando a pessoa quer fazer a ação: \"先生は学生に自由に意見を言わせました\" (O professor deixou os alunos dizerem o que pensam). O contexto distingue ‘fazer’ de ‘deixar’. Quando o falante é quem recebe a permissão, acrescente \"くれる\": \"母は私に好きな服を買わせてくれました\" (Minha mãe me deixou comprar as roupas que eu gostava), mostrando gratidão. \"あげる\" é usado quando se deixa outra pessoa. As formas são as do causativo básico: \"行かせる\", \"留学させる\". Não use \"れる\" nem omita \"せ\".",
+  "mw": [
+   "Quando o falante recebe a permissão, quem dá faz um favor ao falante, por isso se usa くれる; あげる sugeriria que o falante deu permissão a outros.",
+   "Verbos godan levam só せる, então 行く vira 行かせる; acrescentar o さ extra em \"行かさせる\" é uma hipercorreção comum, mas incorreta.",
+   "Com substantivo mais する, o causativo é 留学させる; omitir さ dá \"留学せる\", que não é verbo válido e perde o sentido causativo."
+  ],
+  "ow": {
+   "せてあげました": "\"せてあげました\" significa que quem dá permissão é o falante a outra pessoa; nestas frases o falante recebeu permissão de um pai ou gerente, então é preciso くれました.",
+   "ってくれました": "\"買ってくれました\" seria ‘comprou para mim’, e não ‘deixou-me comprar’; para sentido de permissão o せ causativo deve ficar antes de てくれました aqui.",
+   "てあげました": "\"てあげました\" se liga ao verbo simples como favor do falante; estas frases tratam de ser autorizado, o que exige o causativo せて antes de くれました.",
+   "てくれました": "\"てくれました\" sem せ seria ‘fez por mim’ e não ‘deixou-me fazer’; o radical causativo deve vir primeiro para expressar permissão.",
+   "ました": "\"ました\" sozinho formaria 留学ました ou 帰らました, que não são palavras; estas frases precisam do causativo せ para ‘deixar’ antes de ました.",
+   "ましょう": "\"ましょう\" significa ‘vamos’; as frases são relatos passados de um professor ou pais que permitiram algo, então se exige o causativo passado せました.",
+   "れてくれました": "\"れてくれました\" mistura o passivo れる com くれる, dando ‘foi feito por alguém para mim’; para ‘deixou-me’ o correto é o causativo せてくれました.",
+   "れました": "\"れました\" é a terminação passiva ou potencial, ‘foi feito’ ou ‘pôde’; aqui o professor ou o dono deixa alguém agir, então cabe o causativo せました."
+  }
  },
  "causative-passive": {
   "t": "causativa passiva: ser obrigado a",
-  "x": "Combine causativa e passiva para dizer que foi obrigado a fazer algo contra a vontade: \"子どものころ、ピーマンを食べさせられました\" (Quando criança, me obrigavam a comer pimentão). Forma: causativa + られる, e nos godan a forma curta \"される\": \"行かされる\". Expressa má vontade. Exemplos: \"歌わされた\", \"残業させられました\"."
+  "x": "Combine o causativo e o passivo para dizer que alguém o obrigou a fazer algo que você não queria: \"子どものころ、ピーマンを食べさせられました\" (Quando criança, fui obrigado a comer pimentão). Forma: radical causativo mais \"られる\", logo \"食べさせられる\", e \"する\" vira \"させられる\". Verbos godan encurtam para \"される\": \"書かされる\", \"待たされる\". Quem obriga recebe \"に\". Expressa má vontade. Não confunda com o causativo simples \"書かせる\" (mandar alguém escrever) nem com o passivo simples \"書かれる\" (ser escrito).",
+  "mw": [
+   "Usar só o passivo simples, como 書かれる, significa que algo foi escrito; perde a ideia de que alguém obrigou você a escrever.",
+   "Verbos como 残業する precisam do causativo-passivo completo させられる; só される indica que a ação foi feita a você, não que foi forçado.",
+   "O causativo させました sozinho diz que você fez outra pessoa fazer; para dizer que foi obrigado, acrescente られる ao causativo."
+  ],
+  "ow": {
+   "いました": "いました é o passado de um verbo terminado em い; depois de 歌わ ou dos outros radicais daqui não forma causativo-passivo, então não diz que o fizeram fazer algo.",
+   "させました": "させました é o causativo simples, ‘fez alguém fazer’, então o sujeito seria quem obriga; estas frases dizem que o falante foi obrigado, o que exige られ.",
+   "されました": "されました só está certo depois de radical godan como em 書かされました; depois de 食べ ou 練習 não forma causativo-passivo, então não cabe nestas frases.",
+   "しました": "しました é apenas ‘fez’; depois de 練習 significa ‘eu pratiquei’, sem a ideia de que minha mãe me obrigou, então perde o sentido de coação.",
+   "せました": "せました é um final causativo solto e falta られ; depois de 残業さ significaria ‘fez alguém trabalhar horas extras’, direção oposta à da frase.",
+   "たせました": "たせました é o causativo simples de 待つ, ‘fiz alguém esperar’; aqui o falante foi mantido esperando, então falta a parte passiva.",
+   "たれました": "たれました é o passivo simples de 待つ, que soa pouco natural aqui e não tem o causativo; a ideia de ser obrigado a esperar exige たされました.",
+   "ちません": "ちません é a negativa polida ‘não espera’; a frase está no passado e afirmativa, dizendo que o falante foi mantido esperando por uma hora.",
+   "ました": "ました só torna o verbo polido no passado; depois de 食べ ou 待 não dá causativo-passivo e perde a ideia de que alguém obrigou o falante.",
+   "られました": "られました sozinho é passivo simples; depois de 食べ dá ‘foi comido’ e perde o causativo que diz que minha mãe me obrigou a comer.",
+   "れました": "れました é a terminação passiva depois de radical godan, como em 書かれました; significa ‘foi escrito’ e não tem o sentido de coação necessário depois de 書か.",
+   "わせました": "わせました é o causativo simples de 歌う, ‘fiz alguém cantar’; aqui o veterano obrigou o falante, então é preciso o passivo.",
+   "われました": "われました é o passivo simples de 歌う, ‘foi cantado’ ou ‘disseram que’; falta o causativo que carrega o sentido de coação nesta frase."
+  }
  },
  "causative-te-morau": {
   "t": "させてください: por favor, deixe-me",
-  "x": "\"Causative て-form + ください\" pede permissão com educação: \"私に説明させてください\" (Por favor, deixe-me explicar). Com もらう: \"説明させてもらえませんか\". É um pedido polido para ter permissão de agir. Exemplos: \"私に払わせてください\", \"見せてください\"."
+  "x": "Ponha o verbo na forma causativa em te e acrescente um pedido para pedir permissão com humildade: \"私に説明させてください\" (Deixe-me explicar). Variantes educadas são \"休ませてもらえませんか\" (Poderia me deixar descansar?) e a mais humilde \"撮らせていただけませんか\" (Posso tirar?). Forma: godan \"書かせて\", ichidan \"食べさせて\", \"する\" vira \"させて\". Quem age leva \"に\" ou é omitido. Note que \"説明してください\" simples significa ‘explique, por favor’, direção oposta. Não acrescente um さ extra, como em \"帰らさせて\".",
+  "mw": [
+   "説明してください pede que o ouvinte explique; para pedir permissão de fazer você mesmo é preciso o causativo させて.",
+   "Acrescentar um さ extra a um verbo godan, como em 帰らさせて, é deslize comum; verbos godan levam せて direto depois da linha あ.",
+   "休まれて é a forma passiva ou honorífica e não pede permissão; aqui é preciso o causativo 休ませて."
+  ],
+  "ow": {
+   "させて": "させて é a forma certa depois de verbos ichidan ou する, mas depois de um radical godan como 撮ら cria o errado 撮らさせて; aqui o radical precisa só de せて.",
+   "せない": "せない significa ‘não deixe’, uma negativa, que choca com ください ou もらえませんか nestes pedidos de permissão para fazer algo.",
+   "せれば": "せれば é condicional, ‘se deixar’, e não pode ser seguido de いただけませんか; o pedido exige a forma em te せて.",
+   "って": "って é a forma em te de verbo godan terminado em う, つ ou る, como 帰って; depois de 帰ら não é terminação válida, e a frase pede permissão, não ‘voltar para casa e’.",
+   "ないと": "ないと significa ‘a menos que’ e faz parte de uma expressão de obrigação; não liga 使わ a ください, então falha ao pedir permissão para usar o banheiro.",
+   "られて": "られて é o passivo, forma de estilo ichidan; depois de radicais como 説明さ ou やら não é forma causativa em te válida e não pediria permissão.",
+   "れて": "れて é a forma passiva em te, ‘ser feito a’; faz do falante quem sofre a ação, não quem pede para fazer algo, então falha aqui.",
+   "れば": "れば é uma terminação condicional, ‘se’, que não pode ser seguida de ください; 使われば não é forma real, então o pedido não faz sentido."
+  }
  },
  "ba-conditional-forms": {
   "t": "forma ば: todos os grupos de verbos",
-  "x": "Formas ば dos verbos: ichidan → tire る e acrescente \"れば\" (食べれば); godan → mude o último som para a linha え e acrescente ば (行けば, 飲めば); する → すれば; 来る → 来れば. Negativo: \"なければ\". \"時間があれば、手伝います\" (Se eu tiver tempo, ajudo). Exemplos: \"読めば分かる\", \"勉強しなければ\"."
+  "x": "A forma ば é o condicional ‘se’. Ichidan: tire \"る\" e acrescente \"れば\" (\"食べれば\"). Godan: troque o último som pela linha え e acrescente \"ば\" (\"行けば\", \"飲めば\", \"押せば\"). Irregulares: \"すれば\", \"来れば\". Adjetivos い: \"安ければ\", \"近ければ\". Negativa: \"なければ\". \"時間があれば、手伝います\" (Se eu tiver tempo, ajudo). Não junte ば à forma de dicionário, como \"ある\" mais ば: o radical já termina na linha え e só leva ば. Compare \"毎日練習すれば\" (se você praticar todo dia).",
+  "mw": [
+   "Juntar ば direto à forma de dicionário, como あるば, está errado; o verbo deve primeiro passar para a linha え, dando あれば.",
+   "Adjetivos い não recebem ば diretamente; troque い por ければ, assim 安い vira 安ければ e 近い vira 近ければ.",
+   "A negativa pede なければ, não ないば; troque ない por なければ, como em しなければ, antes de continuar a oração."
+  ],
+  "ow": {
+   "たら": "たら é outro condicional, mas seguiria um radical no passado; estes radicais já terminam em れ, せ ou け, então ば é a única terminação que completa a forma ば.",
+   "と": "と é um condicional diferente que segue verbo ou adjetivo na forma simples; depois de 安けれ ou 近けれ não é terminação válida, e o radical precisa de ば para fechar a forma.",
+   "なら": "なら se liga à forma simples, não a um radical da linha え; depois de 押せ ou 安けれ não é válido, e aqui a questão é formar a forma ば.",
+   "ので": "ので significa ‘porque’ e segue a forma simples; depois do radical 近けれ não faz sentido, e a frase diz ‘se for perto, vou a pé’.",
+   "のに": "のに significa ‘embora’ e expressa contraste; as frases aqui enunciam uma condição simples ‘se...’, então のに dá o sentido errado e não pode seguir radicais como あれ.",
+   "ると": "ると seguiria a forma de dicionário, como あると; depois do radical あれ ou すれ não é terminação válida, e a forma exige ば."
+  }
  },
  "tara-past-discovery": {
   "t": "たら: descoberta e passado",
-  "x": "\"たら\" pode descrever um fato passado seguido de uma descoberta ou resultado inesperado: \"家に帰ったら、手紙が届いていました\" (Quando cheguei em casa, tinha chegado uma carta). A oração principal fica no passado e não pode ser vontade nem pedido. Exemplos: \"窓を開けたら、雪でした\", \"朝起きたら、雨が降っていた\"."
+  "x": "\"たら\" pode descrever uma ação passada seguida de uma descoberta surpreendente. Forma-se a partir do passado: \"帰った\" vira \"帰ったら\", \"飲んだ\" vira \"飲んだら\". A oração principal está no passado e relata o que você encontrou, não uma vontade nem um pedido: \"家に帰ったら、手紙が届いていました\" (Quando cheguei em casa, uma carta tinha chegado). Mais: \"窓を開けたら、雪でした\" (Abri a janela e era neve). Estudantes costumam usar aqui a forma de dicionário \"開けるなら\", que significa ‘se você abrir’ e perde a descoberta. Compare ‘quando’ com \"とき\", que não traz surpresa.",
+  "mw": [
+   "A oração principal relata uma descoberta no passado; uma vontade ou convite como \"書きましょう\" não cabe neste uso.",
+   "Use o passado mais たら para um fato passado real; \"開けるなら\" significa ‘se você vai abrir’ e perde a descoberta.",
+   "たら se liga direto ao radical do passado; \"ての\" ou \"のに\" não podem substituí-lo, pois のに significa ‘embora’."
+  ],
+  "ow": {
+   "ては": "ては liga uma ação a um comentário negativo ou a uma condição como ‘se você fizer isso’; não pode apresentar uma descoberta passada nestas frases.",
+   "ても": "ても significa ‘mesmo que’ e dá uma concessão; nenhuma destas frases é sobre ‘mesmo que’, elas relatam o que se encontrou depois de uma ação.",
+   "では": "では é a forma de tópico contrastante ou ‘se (não) for’; não transforma uma ação de abrir, entrar ou beber numa descoberta.",
+   "でも": "でも significa ‘até’ ou ‘mas’; com a ação passada daqui não daria ‘quando fiz X, encontrei Y’ e é agramatical depois do verbo.",
+   "ので": "ので dá um motivo (‘porque’); aqui o falante não explica por que algo aconteceu, relata uma descoberta surpreendente.",
+   "のに": "のに significa ‘embora’ e espera um contraste; estas frases enunciam uma descoberta, então ‘embora eu tenha chegado em casa’ não faz sentido.",
+   "るとき": "るとき significa ‘quando (faz)’ com a forma de dicionário e sem sentido de surpresa; o exercício precisa de um fato passado com uma descoberta.",
+   "るなら": "るなら é ‘se você vai’; usa uma vontade ou plano, não a ação concluída cujo resultado foi descoberto aqui.",
+   "れば": "れば é uma condição geral ou hipotética; não pode expressar um fato passado único seguido de um achado inesperado."
+  }
  },
  "nara-conditional": {
   "t": "なら: se for o caso",
-  "x": "\"なら\" diz 'se é assim': retoma o que a outra pessoa disse e dá um conselho ou reação: \"行くなら、早く出たほうがいいです\" (Se você vai, é melhor sair cedo). Liga-se à forma simples; com substantivos e adjetivos な, sem だ: \"安いなら\", \"学生なら\". Exemplos: \"日本へ行くなら、京都がいいです\", \"暇なら手伝って\"."
+  "x": "\"なら\" significa ‘se for assim’. Retoma um tópico que a outra pessoa levantou, ou algo que você supõe, e dá um conselho ou uma reação. Liga-se à forma simples; com substantivos e adjetivos な não há \"だ\": \"学生なら\", \"暇なら\", \"安いなら\". Exemplo: \"行くなら、早く出たほうがいいです\" (Se você vai, é melhor sair cedo). Outro: \"日本へ行くなら、京都がおすすめです\" (Se você vai ao Japão, recomendo Quioto). Um erro comum é \"好きだなら\"; elimine \"だ\". Ao contrário de \"たら\", a ação da oração com \"なら\" geralmente ainda não aconteceu.",
+  "mw": [
+   "Com substantivos e adjetivos な omita だ: \"好きだなら\" está errado, diga \"好きなら\".",
+   "なら leva a forma de dicionário para uma ação futura planejada; o passado \"行ったなら\" significa ‘se você foi’ e não cabe.",
+   "Para um plano de que você ouviu falar, use \"飲むなら\" para reagir; \"飲んだら\" significa ‘depois de beber’ e soa como uma sequência."
+  ],
+  "ow": {
+   "から": "から dá um motivo (‘porque’); estas frases oferecem conselho sobre uma situação, então \"好きだから\" enunciaria um fato, não uma condição ‘se’.",
+   "たら": "たら é uma condição geral ou ‘depois de fazer’; não retoma o que a outra pessoa disse, que é o que estas frases de conselho fazem.",
+   "ては": "ては significa ‘se você faz, (ruim)’ ou ação repetida; não pode dar o conselho neutro ‘se for assim’ necessário aqui.",
+   "ても": "ても significa ‘mesmo que’ e inverte a expectativa; estas frases dão conselho ou oferta, não uma concessão.",
+   "とき": "とき significa ‘quando’ e descreve um tempo, não uma condição dada em resposta a alguém; também não pode seguir \"好き\" assim.",
+   "ので": "ので dá um motivo; nenhuma destas frases explica uma causa, elas respondem a uma situação suposta com um conselho.",
+   "のに": "のに significa ‘embora’ e expressa contraste ou pesar, o que choca com os conselhos e convites prestativos destas frases.",
+   "ば": "ば é uma condição geral e não pode se ligar a \"好き\" como escrito; também não responde ao tópico da outra pessoa como なら."
+  }
  },
  "to-ba-tara-nara": {
   "t": "escolher と・ば・たら・なら",
-  "x": "Os quatro condicionais são diferentes. \"と\" é para resultados automáticos (\"春になると暖かくなる\"). \"ば\" é uma condição geral (\"安ければ買う\"). \"たら\" é o mais seguro na fala e em fatos pontuais (\"着いたら電話して\"). \"なら\" responde à fala de alguém (\"行くなら...\"). Na dúvida, use たら. Exemplos: \"押すと開く\", \"安かったら買う\"."
+  "x": "Os quatro condicionais diferem no sentido. \"と\" dá um resultado automático ou habitual: \"ボタンを押すと、切符が出る\" (Quando você aperta o botão, sai um bilhete). \"ば\" enuncia uma condição geral: \"安ければ買う\" (Se for barato, eu compro). \"たら\" serve para eventos únicos e pedidos: \"着いたら電話して\" (Ligue quando chegar). \"なら\" responde ao que alguém disse: \"行くなら...\" Pergunte-se: automático, geral, único ou uma resposta? Use \"たら\" na dúvida, mas não quando o resultado é um pedido em \"と\" ou um hábito.",
+  "mw": [
+   "Um resultado habitual ou automático leva と; たら soa como um evento único, então \"開けたら\" não cabe em ‘toda manhã’.",
+   "Quando alguém menciona um plano, reaja com なら; たら depois de \"行った\" significa ‘depois de ir’ e ignora o plano.",
+   "Para um evento futuro depois do qual você age, use たら; なら com \"終わる\" é uma condição ‘se’ e não cabe neste convite."
+  ],
+  "ow": {
+   "たら": "たら serve a um evento único, não a um resultado repetido ou automático, nem a uma resposta ao plano de alguém, então não combina com essas frases.",
+   "たり": "たり lista ações (‘fazer A e B’); não é condicional e não pode ligar uma condição ao seu resultado nestas frases.",
+   "ては": "ては significa ‘se você faz, (ruim)’ ou repetição; acrescenta um tom negativo que estas frases neutras não têm.",
+   "ても": "ても significa ‘mesmo que’ e mostra uma concessão; nenhuma destas frases admite o sentido de ‘mesmo que’.",
+   "と": "と dá um resultado automático; aqui o falante convida ou aconselha, ou o evento é único, o que と não pode fazer.",
+   "ながら": "ながら significa ‘enquanto faz’ duas ações ao mesmo tempo; não é condicional e não liga uma condição a um resultado aqui.",
+   "なら": "なら reage ao que alguém disse ou planejou; nestas frases não há tal afirmação, então o sentido condicional está errado.",
+   "ば": "ば enuncia uma condição geral, mas não pode expressar um resultado automático, um evento único nem uma resposta, como estas frases exigem."
+  }
  },
  "toki-clause": {
   "t": "とき: quando",
-  "x": "\"とき\" significa 'quando' e vem depois da forma simples ou de um substantivo com の: \"子どものとき、毎日川で遊びました\" (Quando eu era criança, brincava no rio todo dia). Antes de とき, a forma do dicionário mostra a ação ainda não feita, e a \"た form\" mostra que já foi feita. Exemplos: \"日本へ行くとき\", \"家に着いたとき\"."
+  "x": "\"とき\" significa ‘quando’ e liga duas orações. Segue uma forma simples, um adjetivo い, um adjetivo な com な ou um substantivo com の: \"学生のとき\" (quando eu era estudante), \"暇なとき\" (quando estou livre). O tempo antes de とき é relativo: a forma de dicionário significa que a ação ainda está por vir, \"日本へ行くとき、パスポートを持って行きます\" (Quando for ao Japão, levo o passaporte), enquanto a forma た significa que terminou, \"家に着いたとき、電話してください\" (Quando chegar em casa, ligue). Erros comuns: \"学生なとき\" e \"暇のとき\".",
+  "mw": [
+   "Um substantivo precisa de の e um adjetivo な precisa de な antes de とき, então diga \"学生のとき\", não \"学生なとき\".",
+   "Use a forma de dicionário para uma ação ainda por vir (\"行くとき\"); \"行ったとき\" significaria depois de você já ter chegado.",
+   "Não ligue の a um adjetivo な: \"暇のとき\" está errado porque \"暇\" é adjetivo な e precisa de な."
+  ],
+  "ow": {
+   "あいだ": "\"あいだ\" cobre todo um período contínuo; estas frases significam um único momento ou situação (‘quando chego em casa’, ‘quando estou livre’), então \"あいだ\" não cabe.",
+   "はず": "\"はず\" expressa expectativa (‘deve ser’, ‘é esperado que’); não pode significar ‘quando’ em nenhuma destas frases, por exemplo \"寝るはず\" diz que se espera que alguém durma.",
+   "ばかり": "\"ばかり\" significa ‘só’ ou, depois da forma た, ‘acabou de fazer’; \"暇なばかり\" ou \"学生のばかり\" não formam oração de tempo, então não dá ‘quando’ aqui.",
+   "ほど": "\"ほど\" significa ‘na medida de’; \"寝るほど\" ou \"道を渡るほど\" comparam grau e não dão tempo, então as frases perdem o sentido ‘quando’.",
+   "まま": "\"まま\" significa ‘como está, sem mudar’; \"学生のまま\" significaria ‘continuar estudante’ e \"暇なまま\" um estado contínuo, não a moldura de tempo ‘quando’ que estas frases pedem."
+  }
  },
  "aida-clause": {
   "t": "あいだ・うちに: enquanto, antes que mude",
-  "x": "\"あいだ\" significa 'durante' um estado contínuo: \"私が寝ているあいだ\". \"うちに\" significa 'enquanto ainda é assim, antes que mude': \"若いうちに、いろいろな国へ行きたいです\" (Enquanto sou jovem, quero visitar muitos países). Exemplos: \"温かいうちに食べてください\", \"旅行のあいだ\"."
+  "x": "\"あいだ\" e \"うちに\" vêm depois de verbo na forma simples contínua, de adjetivo ou de substantivo com の. \"あいだ\" cobre todo o período em que um estado dura: \"私が出張しているあいだ、母が犬の世話をしてくれました\" (Enquanto eu estava em viagem, minha mãe cuidou do cachorro). \"うちに\" significa ‘antes de o estado mudar’ e serve para uma ação pontual: \"冷めないうちに食べてください\" (Coma antes que esfrie). Use a forma ない para nomear a mudança a evitar e não omita に: \"若いうち\" sozinho não traz a ideia de agir a tempo.",
+  "mw": [
+   "Para dizer ‘antes que esfrie’ use a negativa: \"冷めないうちに\". A forma afirmativa \"冷めるうちに\" não nomeia a mudança que se quer antecipar.",
+   "\"あいだ\" combina com uma ação que dura o tempo todo; \"うちに\" marca uma ação pontual, então \"出張しているうちに、ずっと\" entra em conflito com ‘o tempo todo’.",
+   "Uma ação única feita antes de o estado acabar precisa de に: \"若いうちに\". Sem に, \"うち\" não expressa agir a tempo."
+  ],
+  "ow": {
+   "あいだに": "\"あいだに\" marca uma ação dentro de um intervalo; nas frases com \"ずっと\" a ação dura o tempo todo, por isso é preciso \"あいだ\" simples, e depois de uma oração ない soa pouco natural.",
+   "うちに": "\"うちに\" marca uma ação pontual antes de uma mudança; só está certo nas frases com ない, mas com \"出張している\" e \"寝ている\" mais \"ずっと\" a ação dura o tempo todo, então falha.",
+   "ために": "\"ために\" significa ‘a fim de’ ou ‘por causa de’; \"冷めないために食べる\" diria comer para que não esfrie, e não ‘antes que esfrie’, portanto não dá sentido de tempo.",
+   "ところで": "\"ところで\" significa ‘a propósito’ ou ‘mesmo que’; não expressa um intervalo nem um momento antes de uma mudança, então não liga \"暗くならない\" e \"帰りましょう\" como se pretende.",
+   "ながら": "\"ながら\" significa fazer duas ações ao mesmo tempo com o mesmo sujeito; aqui os sujeitos diferem (\"母\" e \"私\") ou a oração é um estado ou uma negativa como \"暗くならない\", então não serve.",
+   "ばかり": "\"ばかり\" significa ‘só’ ou ‘acabou de’; depois de uma oração ない como \"忘れない\" não dá o sentido de ‘antes de’, e a frase perde a ideia de agir a tempo."
+  }
  },
  "toka-ba-nado": {
   "t": "とか・など: por exemplo",
-  "x": "\"とか\" lista exemplos de modo casual: \"休みの日は、映画とか買い物とかをします\" (Nos dias de folga faço coisas como ver filmes e fazer compras). \"など\" faz o mesmo de modo mais formal: \"本やノートなど\". Exemplos: \"りんごとかバナナとか\", \"東京や大阪など\"."
+  "x": "\"とか\" e \"など\" dão exemplos de uma lista mais longa. \"とか\" é casual e geralmente se repete depois de cada item: \"休みの日は、映画とか買い物とかをします\" (Nos dias de folga faço coisas como ver filmes e fazer compras). \"など\" é um pouco mais formal e vem depois do último item, muitas vezes depois de \"や\": \"机の上に本やノートなどがあります\" (Há livros, cadernos e outras coisas sobre a mesa). Não os misture numa lista como \"本とノートなど\"; use \"や\" antes de \"など\". Nenhum dos dois implica que a lista esteja completa, ao contrário de \"と\".",
+  "mw": [
+   "\"とか\" normalmente se repete depois de cada item, inclusive o último, então escreva \"映画とか買い物とか\", não \"映画とか買い物\".",
+   "Use \"や\", não \"と\", antes de \"など\": \"と\" fecha a lista como completa, enquanto \"や\" com \"など\" sinaliza que existem mais itens."
+  ],
+  "ow": {
+   "しか": "\"しか\" deve ser seguido de negativa e significa ‘nada além de’; nestas frases afirmativas é agramatical, e limita as coisas em vez de dar exemplos.",
+   "ずつ": "\"ずつ\" significa ‘cada’ ou ‘de cada vez’ depois de uma quantidade; \"本やノートずつ\" ou \"財布やかぎずつ\" não tem quantidade, então não pode dar exemplos de coisas.",
+   "だけ": "\"だけ\" significa ‘só’; \"掃除だけ洗濯をします\" nem é gramatical, e excluiria outros itens em vez de sugerir que existem mais.",
+   "へ": "\"へ\" marca direção para um lugar; os itens destas frases são coisas como \"財布\" e \"かぎ\", não destinos, então não pode listar exemplos.",
+   "ほど": "\"ほど\" significa ‘cerca de’ ou ‘na medida de’; compara grau, então \"魚や肉ほど\" ou \"映画鑑賞ほど\" não lista exemplos, e aqui não há comparação.",
+   "まで": "\"まで\" significa ‘até’ ou ‘até mesmo’; marca um ponto final ou extremo, então \"本やノートまで\" implicaria ‘até os cadernos’ em vez de simplesmente listar exemplos."
+  }
  },
  "youni-purpose": {
   "t": "ように: para que",
-  "x": "\"ように\" vem depois de um verbo na forma do dicionário ou ない para dar uma finalidade, sobretudo para coisas fora do controle: \"忘れないように、メモをとります\" (Tomo notas para não esquecer). Verbos potenciais são típicos: \"聞こえるように\". Não use para ações que o falante controla; use ために. Exemplos: \"遅れないように行く\", \"上手になるように練習する\"."
+  "x": "\"ように\" indica um objetivo, principalmente para coisas fora do controle direto do falante, como capacidades ou eventos que acontecem por si. Segue a forma de dicionário (muitas vezes um verbo potencial) ou a forma ない: \"よく聞こえるように話します\" (Falo de modo que se ouça bem), \"忘れないようにメモをとります\" (Anoto para não esquecer). As duas orações podem ter sujeitos diferentes. Um deslize comum é usá-lo depois de uma ação controlável como \"買う\"; use \"ために\" para isso: \"家を買うために貯金します\". Compare: \"ために\" exige o mesmo sujeito nas duas orações.",
+  "mw": [
+   "Comprar uma casa é uma ação que o falante controla, então ように está errado; use ために com a forma de dicionário para esse tipo de propósito.",
+   "O objetivo é evitar esquecer, então o verbo deve ser negativo: 忘れないように; 忘れるように significaria ‘para que eu esqueça’.",
+   "Um verbo potencial como 話せる descreve uma capacidade fora de controle direto, então combina com ように, não ために."
+  ],
+  "ow": {
+   "ために": "Nestas frases de lacuna a oração é um estado ou capacidade não controlada diretamente, como 起きられる ou 聞こえる, então ために está errado; ために serve a ações controláveis com um só sujeito.",
+   "ところ": "ところ significa ‘prestes a’ ou ‘o lugar’, não um propósito; depois de 起きられる ou 見える não pode dizer ‘para que’, então não cabe nestas frases de objetivo.",
+   "はず": "はず significa ‘deve ser’ ou ‘é esperado que seja’, um juízo sobre probabilidade; não pode expressar um objetivo, então 間に合うはず não diria ‘para chegar a tempo’ aqui."
+  }
  },
  "tame-ni-purpose": {
   "t": "ために: a fim de",
-  "x": "\"Dictionary form + ために\" expressa finalidade, para ações que o falante controla: \"日本で働くために、日本語を勉強しています\" (Estudo japonês para trabalhar no Japão). Com substantivo: \"健康のために\". As duas orações têm o mesmo sujeito. Exemplos: \"家を買うために貯金する\", \"試験のために勉強する\"."
+  "x": "\"ために\" indica um propósito para ações que o falante controla. Liga-se a um verbo na forma de dicionário ou a um substantivo mais の: \"留学するために英語を勉強しています\" (Estudo inglês para estudar no exterior), \"健康のために歩きます\" (Caminho pela minha saúde). As duas orações têm o mesmo sujeito. Um deslize comum é usar \"ように\" depois de um verbo controlável como \"買う\", ou escrever \"健康にために\" em vez de \"健康のために\". Compare: \"ように\" serve para capacidades ou coisas fora de controle, como \"話せるように\". Não confunda com \"ながら\" (enquanto faz) nem \"ばかり\" (só).",
+  "mw": [
+   "Para uma ação controlável como comprar uma casa, use ために; ように serve para capacidades e eventos fora do controle do falante.",
+   "Um substantivo se liga a ために com の, não に; a forma correta é 健康のために, que significa ‘pela saúde’.",
+   "ばかり significa ‘só’ ou ‘acabou de fazer’ e não expressa propósito; use ために depois da forma de dicionário para dizer ‘a fim de’."
+  ],
+  "ow": {
+   "ながら": "ながら se liga ao radical do verbo e significa ‘enquanto faz’ duas ações ao mesmo tempo; não expressa propósito, então 家を買いながら não diria ‘a fim de comprar uma casa’.",
+   "ばかり": "ばかり significa ‘só’ ou ‘acabou de fazer’; depois de 買う ou 開く não dá sentido de propósito, e depois do substantivo 健康の não faz sentido, então não cabe.",
+   "ように": "ように expressa objetivos fora de controle, como capacidades; as ações aqui, comprar, abrir ou estudar no exterior, são escolhidas pelo falante, e 健康のように significaria ‘como a saúde’, então está errado."
+  }
  },
  "tame-reason": {
   "t": "ため: por causa de",
-  "x": "No estilo escrito ou formal, \"ため\" dá a razão ou causa, muitas vezes em acidentes e notícias: \"事故のため、電車が遅れています\" (O trem está atrasado por causa de um acidente). Liga-se à forma simples ou a \"noun + の\". O resultado é um fato, não um pedido. Exemplos: \"雨のため中止\", \"病気のため休みます\"."
+  "x": "No estilo escrito ou formal, \"ため\" dá uma causa, muitas vezes em notícias e avisos: \"事故のため、電車が遅れています\" (O trem está atrasado por causa de um acidente). Depois de substantivo precisa de の: \"雨のため\"; depois de verbo ou adjetivo use a forma simples: \"雪が降ったため\". O resultado é um fato, nunca um pedido ou ordem, então \"病気のため、休んでください\" está errado. Um deslize comum é \"事故ので\" ou \"雨ため\". Compare: \"ので\" é mais suave e coloquial, e se liga a um substantivo com な, não の: \"雨なので\" (porque é chuva).",
+  "mw": [
+   "ため depois de substantivo precisa de の, e ので não pode levar の; 事故のため está correto, enquanto 事故ので não é uma expressão válida.",
+   "Um substantivo deve ser ligado com の antes de ため; 雨ため sem partícula soa quebrado, e 雨のため é a forma natural.",
+   "ため dá uma causa para um fato, então o resultado não pode ser um pedido ou ordem; diga o que aconteceu."
+  ],
+  "ow": {
+   "うち": "うち significa ‘enquanto’ ou ‘dentro de um período’, como em 暗くならないうちに; não pode dar uma causa, então 事故のうち não explicaria por que o trem está atrasado.",
+   "とおり": "とおり significa ‘como’ ou ‘exatamente como’, como em 言ったとおり; compara um modo e nunca indica um motivo, então 大雪のとおり não cabe aqui.",
+   "ので": "ので de fato dá um motivo, mas depois de substantivo precisa de な, não の, e é coloquial; 事故のので não é gramatical, então com の só ため cabe nestes avisos formais.",
+   "ばかり": "ばかり significa ‘só’ ou ‘acabou de fazer’; depois de 大雪の não pode ligar uma causa a um resultado, então não dá sentido de motivo nesta frase.",
+   "ほど": "ほど significa ‘na medida de’ e mede grau, como em 泣くほど; não mostra causa, então 工事のほど não pode explicar por que a estrada está fechada."
+  }
  },
  "you-da-resemble": {
   "t": "ようだ・みたいだ: parece",
-  "x": "\"ようだ\" (polido: \"ようです\") dá uma impressão baseada em indícios: \"彼は疲れているようです\" (Ele parece cansado). \"みたいだ\" é a versão casual. Antes de substantivos: \"の\": \"子どものよう\". Também serve para comparações: \"夢のようだ\". Exemplos: \"雨が降ったようです\", \"風邪みたいです\"."
+  "x": "\"ようだ\" (educado \"ようです\") dá uma impressão baseada em indícios que você vê ou ouve: \"彼は疲れているようです\" (Ele parece estar cansado). Segue a forma simples de verbos e adjetivos e, com substantivo, \"の\": \"子どものよう\". Antes de substantivo vira \"ような\" (\"疲れているような顔\", um rosto de aparência cansada), antes de verbo \"ように\". Também compara: \"夢のようだ\" (É como um sonho). \"みたいだ\" é o gêmeo casual e se liga direto ao substantivo: \"風邪みたいです\" (Parece um resfriado). Deslizes comuns: acrescentar \"の\" depois de verbo, ou \"な\" depois de substantivo. Compare \"らしい\" (ouvir dizer) e \"そうだ\" (aparência).",
+  "mw": [
+   "Depois de verbo, ようだ se liga direto à forma simples; o の extra é só para substantivos, então 疲れているの está errado.",
+   "みたい já funciona como ligador de substantivo, então se liga direto a um substantivo; acrescentar の antes, como em 子供のみたい, é pouco natural.",
+   "Com substantivo, ようだ precisa de の, não な: 先生のようだ. O padrão な pertence aos adjetivos na, não aos substantivos."
+  ],
+  "ow": {
+   "そうです": "そうです significa ‘ouvi dizer’ ou ‘parece que vai’ e não cabe depois de uma oração na forma simples como 留守の; a frase precisa do padrão ‘parece’ ようです.",
+   "そうな": "そうな é a forma adnominal do padrão ‘parece que’ e se liga ao radical; não pode seguir 疲れている nem 夏の, então não dá o sentido ‘como/parece’ necessário aqui.",
+   "そうに": "そうに é a forma adverbial do padrão ‘parece que’ (話しそうに); não pode seguir アナウンサー nem かの para fazer a comparação ‘exatamente como’, então está errado aqui.",
+   "はずに": "はずに não é uma forma natural: はず significa ‘deve ser’ e leva の ou だ, nunca に, então não pode expressar a comparação ‘como se ninguém morasse lá’.",
+   "はずの": "はずの significa ‘que deveria’ e transformaria 疲れている顔 num rosto que deveria estar cansado; não descreve um rosto de aparência cansada, então está errado aqui.",
+   "ばかり": "ばかり significa ‘só’ ou ‘acabou de fazer’; depois de アナウンサー diria ‘só locutores’, não ‘como um locutor’, então não dá a comparação.",
+   "ばかりです": "ばかりです significa ‘acabou de fazer’ ou ‘nada além de’; para a casa ao lado diria ‘só vazia’, não que parece vazia, então está errado.",
+   "ほどです": "ほどです mostra grau (‘na medida de’); não expressa uma suposição a partir de indícios como as luzes apagadas, então está errado para a casa vazia.",
+   "ほどな": "ほどな não é uma forma válida de modificar substantivo; ほど precisa de の (夏ほどの), e mesmo assim significa ‘tanto quanto’, não ‘como o verão’, então está errado aqui.",
+   "ような": "ような modifica um substantivo seguinte: está certo antes de 顔 ou 日, mas nas outras frases segue outra forma (です, みたい ou に), então não cabe lá.",
+   "ようの": "ようの não é forma real: ようだ vira ような antes de substantivo e です direto depois, então ようの não pode ligar 風邪をひいた a です.",
+   "らしい": "らしい significa ‘aparentemente’ ou ‘típico de’; antes de 日 não é um modificador natural, e mudaria a comparação ‘como se fosse verão’ para ouvir dizer, então está errado.",
+   "らしく": "らしく é a forma adverbial de らしい e significa ‘de modo típico’; depois de アナウンサー significaria ‘como um verdadeiro locutor’, não ‘exatamente como’, o que difere da comparação.",
+   "らしくて": "らしくて é a forma em te de らしい; não pode ficar antes de です em 風邪をひいた___です, e mudaria o sentido para ouvir dizer, então está errado aqui."
+  }
  },
  "rashii-hearsay": {
   "t": "らしい: pelo visto",
-  "x": "\"らしい\" diz 'pelo visto' ou 'parece', com base no que se ouviu ou em sinais típicos: \"あの店は人気があるらしいです\" (Pelo visto aquela loja é popular). Liga-se à forma simples. Como sufixo significa 'típico de': \"男らしい\". Exemplos: \"来ないらしい\", \"病気らしいです\"."
+  "x": "\"らしい\" diz ‘aparentemente’ ou ‘ouvi dizer’, com base em informações que você obteve de outros ou de sinais, não do seu conhecimento direto: \"あの店は人気があるらしいです\" (Aparentemente aquela loja é popular). Segue a forma simples e, com substantivo ou adjetivo na, liga-se ao radical: \"病気らしい\" (aparentemente doente). Ponha o tempo antes dele: \"別れたらしい\" (aparentemente terminaram). Não o mude para \"らしく\" ou \"らしくて\" no fim da frase; termine com \"らしい\" ou \"らしいです\". Como sufixo também significa ‘típico de’: \"男らしい\". Compare com \"そうだ\", que apenas relata.",
+  "mw": [
+   "Depois de らしい, o final educado é です, não だ: termina em らしいです. Usar だ depois de らしい é um deslize comum.",
+   "Com adjetivos na e substantivos, らしい se liga direto ao radical, então 病気な está errado; diga 病気らしい, sem な.",
+   "らしい não muda de tempo por si; para o passado ponha o verbo ou substantivo no passado antes dele, como em 学生だったらしい."
+  ],
+  "ow": {
+   "らしく": "らしく é a forma adverbial e precisa de outra palavra depois; antes de です não pode terminar a frase, então 人気がある らしくです é agramatical.",
+   "らしくて": "らしくて é a forma em te que liga a outra oração; nestas frases terminadas em です não há a que ligar, então não cabe e é preciso らしい.",
+   "らしさ": "らしさ transforma a palavra em substantivo que significa ‘a qualidade de ser típico’ (男らしさ); nestas frases de ouvir dizer não diria ‘aparentemente’, então está errado."
+  }
  },
  "sou-da-hearsay": {
   "t": "そうだ: ouvi dizer que",
-  "x": "\"Plain form + そうだ\" (polido \"そうです\") relata o que se ouviu: \"天気予報によると、明日は雪だそうです\" (Segundo a previsão do tempo, amanhã vai nevar). Indica-se a fonte com \"によると\" ou \"~から聞いたところ\". Compare com o \"そうだ\" de aparência: \"雪が降りそうだ\". Exemplos: \"田中さんは結婚するそうです\", \"高いそうです\"."
+  "x": "\"Plain form + そうだ\" (educado \"そうです\") relata o que você ouviu, com a fonte marcada por \"によると\" ou \"~の話では\": \"天気予報によると、明日は雪だそうです\" (Segundo a previsão, amanhã vai nevar). Com verbo ou adjetivo i, basta acrescentar: \"結婚するそうです\", \"安いそうです\". Com substantivo ou adjetivo na, o \"だ\" simples fica: \"無料だそうです\". Não acrescente \"の\" nem \"だです\". Difere do \"そうだ\" de aparência, que se liga ao radical (\"降りそうだ\"). Compare \"らしい\" e \"ようだ\", que são suposições, não relatos.",
+  "mw": [
+   "Com um substantivo como 雪, a forma simples だ deve ficar antes de そうです, então 雪のそうです está errado; diga 雪だそうです.",
+   "Depois de verbo, 結婚する já termina na forma simples, então acrescentar だ antes de そうです está errado; だ só vai depois de substantivos e adjetivos na.",
+   "そうだ e そうです são dois níveis da mesma palavra, então usar だ e です juntos (そうだです) mistura estilos e está errado."
+  ],
+  "ow": {
+   "そうだです": "そうだです mistura o だ simples com o です educado numa só terminação; o final educado correto é そうです, então esta forma nunca é gramatical aqui.",
+   "そうです": "そうです está certo depois de verbos e adjetivos i (結婚する, 安い, あった), mas depois de um substantivo como 雪, 無料 ou 八十歳 é preciso o だ simples, então está errado nessas frases.",
+   "だそうです": "だそうです só está certo depois de substantivos e adjetivos na; depois de verbo ou adjetivo i (結婚する, 安い, あった) o だ deve cair, então está errado nessas frases.",
+   "のそうです": "のそうです não é forma de discurso relatado: の liga substantivo a substantivo e não pode preceder そうです, então está errado em todas as frases daqui.",
+   "ようです": "ようです diz ‘parece’, uma suposição baseada no que se vê, não um relato do que foi dito; as expressões de fonte nestas frases pedem そうです."
+  }
  },
  "sou-da-look": {
   "t": "そうだ: parece (aparência)",

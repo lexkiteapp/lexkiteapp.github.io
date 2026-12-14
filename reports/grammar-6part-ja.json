@@ -1,13 +1,13 @@
 {
  "tl": "ja",
  "points": 302,
- "migrated": 100,
- "passing": 100,
- "notMigrated": 202,
+ "migrated": 130,
+ "passing": 130,
+ "notMigrated": 172,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ja mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 100,
+  "ofMigrated": 130,
   "typesAvailable": [
    "cloze"
   ]
@@ -112,7 +112,37 @@
   "potential-basic",
   "volitional-basic",
   "you-ni-naru",
-  "counter-more"
+  "counter-more",
+  "duration-kan",
+  "dake-shika",
+  "demo-particle",
+  "ne-yo-final",
+  "kedo-soften",
+  "donna-dou",
+  "nani-ka",
+  "nani-mo",
+  "hazu-expect",
+  "koto-ni-naru-a2",
+  "passive-basic",
+  "passive-suffering",
+  "passive-neutral",
+  "causative-basic",
+  "causative-permission",
+  "causative-passive",
+  "causative-te-morau",
+  "ba-conditional-forms",
+  "tara-past-discovery",
+  "nara-conditional",
+  "to-ba-tara-nara",
+  "toki-clause",
+  "aida-clause",
+  "toka-ba-nado",
+  "youni-purpose",
+  "tame-ni-purpose",
+  "tame-reason",
+  "you-da-resemble",
+  "rashii-hearsay",
+  "sou-da-hearsay"
  ],
  "errors": 0
 }
