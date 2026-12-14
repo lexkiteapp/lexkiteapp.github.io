@@ -8,7 +8,7 @@ on:
     paths: ['scripts/tts-bench/**', 'scripts/audio-v3/**', '.github/workflows/tts-bench.yml']
   workflow_dispatch:
     inputs:
-      engines: { description: 'Danh sách engine (cách nhau dấu phẩy)', default: 'kokoro,piper,kitten,styletts2,chatterbox,melo,pocket,chatterbox-clone' }
+      engines: { description: 'Danh sách engine (cách nhau dấu phẩy)', default: 'kokoro,piper,kitten,styletts2,chatterbox,melo,pocket,chatterbox-clone,chatterbox-muse' }
 permissions: { contents: read }
 concurrency: { group: tts-bench, cancel-in-progress: false }
 jobs:
@@ -55,6 +55,7 @@ jobs:
             chatterbox) pip install -q chatterbox-tts ;;
             pocket) pip install -q pocket-tts 'kokoro>=0.9.4' ;;
             chatterbox-clone) pip install -q chatterbox-tts 'kokoro>=0.9.4' ;;
+            chatterbox-muse) pip install -q chatterbox-tts ;;
             melo) pip install -q 'git+https://github.com/myshell-ai/MeloTTS.git' && python -m unidic download && python -c "import nltk;nltk.download('averaged_perceptron_tagger_eng');nltk.download('cmudict')" ;;
             *) echo "engine lạ"; exit 1 ;;
           esac
