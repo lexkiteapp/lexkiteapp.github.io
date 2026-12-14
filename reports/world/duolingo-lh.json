@@ -1,17 +1,17 @@
 {
  "url": "https://www.duolingo.com/",
- "at": "2026-12-07T02:21:12.292Z",
+ "at": "2026-12-14T18:05:08.153Z",
  "scores": {
-  "performance": 31,
+  "performance": 33,
   "accessibility": 82,
   "best-practices": 75,
   "seo": 100
  },
  "metrics": {
-  "first-contentful-paint": "6.8 s",
+  "first-contentful-paint": "4.3 s",
   "largest-contentful-paint": "13.2 s",
-  "total-blocking-time": "2,070 ms",
+  "total-blocking-time": "3,700 ms",
   "cumulative-layout-shift": "0",
-  "speed-index": "6.8 s"
+  "speed-index": "5.1 s"
  }
 }
