@@ -7,6 +7,10 @@ assert.equal(ceilingEdits('-  "cpackTotal": 1,\n+  "cpackTotal": 2,\n+  "_cpackN
 assert.equal(ceilingEdits('-  "cpackTotal": 1,').length, 0);
 assert.equal(ceilingEdits('+  "contentWarn": 14,\n+  "_totalJsNote": "x"').length, 0);
 assert.ok(ALLOWANCE > 0 && noteExtra() >= 0);
+// 15/12: web/cpack/{es,fr} là bản sinh (gen-sync commit [skip ci]) → cpack-floor PHẢI chạy theo gen-sync (workflow_run), không chỉ push 'web/cpack/**' (push [skip ci] bị bỏ → mốc đứng yên)
+{ const y = (await import('node:fs')).readFileSync('.github/workflows/cpack-floor.yml', 'utf8');
+  assert.ok(/workflow_run:\s*\n\s*workflows:\s*\[gen-sync\]\s*\n\s*types:\s*\[completed\]/.test(y) && /workflow_run\.conclusion == 'success'/.test(y), 'cpack-floor.yml: chạy sau gen-sync (workflow_run completed, chỉ khi success)');
+  const g = (await import('node:fs')).readFileSync('.github/workflows/gen-sync.yml', 'utf8'); assert.ok(/content\/target\/\*\*/.test(g), 'gen-sync.yml còn theo dõi content/target/** (nguồn của web/cpack/es,fr)'); }
 const git = (...a) => execFileSync('git', a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 if (process.env.GITHUB_EVENT_NAME === 'pull_request') {
   let parents = 0; try { parents = git('rev-list', '--parents', '-n', '1', 'HEAD').split(' ').length - 1; } catch { /* không phải git */ }

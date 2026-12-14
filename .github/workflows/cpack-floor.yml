@@ -5,12 +5,19 @@ on:
   push:
     branches: [main]
     paths: ['web/cpack/**', 'i18n/ui/**', 'scripts/lib/cpack-floor.mjs', 'scripts/ci/cpack-ratchet.mjs', '.github/workflows/cpack-floor.yml']
+  # 15/12: web/cpack/{es,fr} là BẢN SINH (gen-sync dựng từ content/target/** rồi commit [skip ci]) → push 'web/cpack/**' ở trên không bao giờ chạy cho PR nội dung
+  # (es-deep #4234/#4236/#4241: mốc đứng yên, mọi PR sau vượt trần size-budget, phải khai cpack-extra tay). Chạy sau khi gen-sync xong (workflow_run không bị [skip ci] chặn).
+  workflow_run:
+    workflows: [gen-sync]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
 concurrency: { group: cpack-floor, cancel-in-progress: false }
 jobs:
   ratchet:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
