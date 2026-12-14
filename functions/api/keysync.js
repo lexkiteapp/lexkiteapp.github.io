@@ -3,7 +3,7 @@
  * 0 khóa Groq, trong khi 85 + 109 khóa chỉ nằm ở GitHub → mọi lượt rơi về Llama 8B.
  * Gọi DUY NHẤT từ workflow .github/workflows/ai-keys-sync.yml trên nhánh main của repo thật: JWT OIDC GitHub (aud 'lexkite-keysync',
  * job_workflow_ref đúng file đó @refs/heads/main) – người lạ / PR / nhánh khác → 401. Không bao giờ trả về hay ghi log giá trị khóa.
- * POST { provider: 'gemini'|'groq', keys: [string] } → { added, kept, removed, total }
+ * POST { provider: 'gemini', keys: [string] } → { added, kept, removed, total }
  * Khóa đã có (trùng dấu vân tay, kể cả nhập tay) → giữ nguyên trạng thái; khóa do lần đồng bộ trước thêm mà nay không còn trong secret → xóa. */
 import { verifyOidc } from './lexai.js';
 import * as K from './_keys.js';
@@ -20,7 +20,7 @@ export async function onRequestPost({ request, env }) {
   if (!env.DB || !K.encReady(env)) return out(500, { error: 'not-configured' });
   let b; try { b = await readJSON(request, 200000); } catch (e) { const f = bodyFail(e); return out(f.status, { error: f.error }); }
   const provider = b && b.provider;
-  if (provider !== 'gemini' && provider !== 'groq') return out(400, { error: 'provider' });
+  if (provider !== 'gemini') return out(400, { error: 'provider' });
   const re = K.PROVIDERS[provider].re, keys = [...new Set((Array.isArray(b.keys) ? b.keys : []).map(k => K.cleanKey(k)).filter(k => re.test(k)))].slice(0, MAX);
   if (!keys.length) return out(400, { error: 'empty' }); // secret rỗng/hỏng → không xóa gì
   await K.setupKeys(env.DB);

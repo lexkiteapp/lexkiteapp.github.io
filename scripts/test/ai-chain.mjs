@@ -1,4 +1,4 @@
-// Test chuỗi AI người dùng (docs/AI-CHAIN.md): functions/api/_aichain.js (chọn model thật, Gemini → Groq → báo bận, không Llama 8B cho người học),
+// Test chuỗi AI người dùng (docs/AI-CHAIN.md): functions/api/_aichain.js (chọn model thật, Gemini → báo bận, không Llama 8B cho người học),
 // _aimix.js (đếm tuyến + cảnh báo > 10 %/giờ), keysync.js (chỉ workflow main), bộ golden scripts/ai-golden (dữ liệu + chấm điểm + ghép lời nhắn THẬT của web/js).
 // Chạy: node scripts/test/ai-chain.mjs (không mạng – fetch/Gemini/D1 giả)
 import fs from 'node:fs';
@@ -15,17 +15,10 @@ globalThis.caches = { default: { match: async () => undefined, put: async () => 
 
 // ---------- nhà cung cấp giả ----------
 const GOOD_IELTS = JSON.stringify({ overall: 6, criteria: [{ name: 'TR', band: 6, comment: 'x' }], errors: [] });
-let gemMode = 'ok', groqMode = 'ok', gemGen = 0, groqGen = 0, waiN = 0;
+let gemMode = 'ok', gemGen = 0, waiN = 0;
 globalThis.fetch = async (url, init = {}) => {
   url = String(url);
   if (url.includes('generativelanguage.googleapis.com/v1beta/models?')) return new Response(JSON.stringify({ models: ['gemini-2.5-flash', 'gemini-3.8-flash', 'gemini-3.9-flash-lite', 'gemini-3.9-flash-preview', 'gemini-3.6-flash', 'gemini-3.8-pro'].map(m => ({ name: 'models/' + m, supportedGenerationMethods: ['generateContent'] })) }), { status: 200 });
-  if (url === 'https://api.groq.com/openai/v1/models') return new Response(JSON.stringify({ data: [{ id: 'openai/gpt-oss-120b' }, { id: 'llama-3.1-8b-instant' }] }), { status: 200 });
-  if (url === 'https://api.groq.com/openai/v1/chat/completions') { groqGen++; const b = JSON.parse(init.body);
-    if (groqMode === 'dead') return new Response('{"error":{"message":"Invalid API Key"}}', { status: 401 });
-    if (groqMode === 'jsonfail' && b.response_format) return new Response('{"error":{"message":"Failed to generate JSON. Please adjust your prompt. See \'failed_generation\' for more details.","type":"invalid_request_error","code":"json_validate_failed"}}', { status: 400 });
-    if (groqMode === 'restricted') return new Response('{"error":{"message":"Organization has been restricted. Please reach out to support if you believe this was in error.","type":"invalid_request_error"}}', { status: 400 });
-    if (groqMode === '429') return new Response('{"error":{"message":"Rate limit reached ... requests per day (RPD)"}}', { status: 429 });
-    return new Response(JSON.stringify({ choices: [{ message: { content: /"overall": number/.test(b.messages[1].content) ? GOOD_IELTS : '{"reply":"Sure! Small, medium or large?","advance":true}' } }] }), { status: 200 }); }
   throw new Error('mạng bị chặn: ' + url);
 };
 const GEM = { fetch: async (u, init) => { const b = JSON.parse(init.body);
@@ -36,7 +29,7 @@ const GEM = { fetch: async (u, init) => { const b = JSON.parse(init.body);
   const txt = gemMode === 'bad' ? '{"band":6}' : /"overall": number/.test(b.body.contents[0].parts[0].text) ? GOOD_IELTS : '{"reply":"Sure. Small, medium or large?","advance":true}';
   return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: 'thinking…', thought: true }, { text: txt }] } }] }), { status: 200 }); } };
 const AI = { run: async () => { waiN++; return { response: { reply: 'Would you like whole bean or ground coffee?', advance: true } }; } };
-const ENV = { DB, GEM, AI, GEMINI_KEY: 'AIzaSyTEST_chain_gemini_key_0000000000', GROQ_API_KEY: 'gsk_TESTchainGroqKey0123456789abcd' };
+const ENV = { DB, GEM, AI, GEMINI_KEY: 'AIzaSyTEST_chain_gemini_key_0000000000' };
 
 const C = await import(new URL('../../functions/api/_aichain.js', import.meta.url));
 const K = await import(new URL('../../functions/api/_keys.js', import.meta.url));
@@ -61,8 +54,6 @@ const CL = await import(new URL('../ai-golden/client.mjs', import.meta.url));
 ok(JSON.stringify(C.pickGemini(['models/gemini-2.5-flash', 'models/gemini-3.8-flash', 'models/gemini-3.9-flash-preview', 'models/gemini-3.9-flash-lite', 'models/gemini-3.8-pro'])) === '["gemini-3.9-flash-preview","gemini-3.8-flash"]', 'pickGemini: Flash số lớn nhất trước, bỏ lite/pro');
 ok(JSON.stringify(C.pickGemini(['gemini-3.9-flash', 'gemini-3.9-flash-preview'])) === '["gemini-3.9-flash","gemini-3.9-flash-preview"]', 'pickGemini: bản ổn định trước preview cùng số');
 ok(C.pickGemini([]).length === 0, 'pickGemini: rỗng → [] (dùng dò tên dự phòng)');
-ok(JSON.stringify(C.pickGroq(['llama-3.1-8b-instant', 'openai/gpt-oss-120b'])) === JSON.stringify(C.GROQ_OK.filter(m => m === 'openai/gpt-oss-120b')), 'pickGroq: chỉ model đạt golden (GROQ_OK), bỏ model nhỏ');
-ok(JSON.stringify(C.pickGroq(null)) === JSON.stringify(C.GROQ_OK), 'pickGroq: đọc danh sách lỗi → giữ GROQ_OK');
 ok(C.WEAK_OK === false, 'Llama 3.1 8B không phục vụ người học (golden 03/11 trượt)');
 
 // 2) khuôn kết quả
@@ -71,40 +62,32 @@ ok(!C.validOut({ band: 6 }, IELTS_P) && C.validOut(JSON.parse(GOOD_IELTS), IELTS
 ok(!C.validOut({ advance: true }, RP_P) && C.validOut({ reply: 'Hi', advance: true }, RP_P), 'validOut: roleplay cần reply');
 ok(!C.validOut([], 'x') && !C.validOut({}, 'x') && C.validOut({ a: 1 }, 'x'), 'validOut: object không rỗng');
 ok(C.gemText({ candidates: [{ content: { parts: [{ text: 'nghĩ', thought: true }, { text: '{"a":1}' }] } }] }) === '{"a":1}', 'gemText bỏ phần thought');
-ok(C.JSON_FAIL.test('{"error":{"message":"Failed to generate JSON. Please adjust your prompt."}}') && !('response_format' in C.groqRetry(C.groqBody('m', 's', 'p'))) && !C.JSON_FAIL.test('Invalid API Key'), 'Groq lỗi sinh JSON → thử lại không ép JSON (không phải lỗi khóa)');
-  ok(C.groqBody('openai/gpt-oss-120b', 's', 'p', 0.7, true).reasoning_effort === 'low' && C.groqBody('openai/gpt-oss-120b', 's', 'p').reasoning_effort === 'medium' && C.groqBody('x', 's', 'p').response_format.type === 'json_object', 'groqBody: gpt-oss lý luận thấp cho thoại, vừa cho chấm; JSON mode');
 ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.thinkingLevel === 'low' && C.gemBody('gemini-2.5-flash', 's', 'p', 0.7, true).generationConfig.thinkingConfig.thinkingBudget === 0, 'gemBody: cấu hình suy nghĩ theo đời model');
 
-// 3) chuỗi: Gemini → Groq → báo bận
+// 3) chuỗi: Gemini → báo bận (Groq đã bỏ 14/12/2026)
 {
   C.resetModels(); K.resetPool();
   let r = await C.runChain(ENV, 'sys', IELTS_P);
   ok(r.route === 'gemini' && r.tier === 'high' && r.model === 'gemini-3.9-flash-preview' && r.out.overall === 6, 'Gemini sống → Flash số lớn nhất theo danh sách thật (' + r.model + ')');
-  gemMode = 'bad'; r = await C.runChain(ENV, 'sys', IELTS_P);
-  ok(r.route === 'groq' && r.model === 'groq/openai/gpt-oss-120b', 'Gemini trả sai khuôn → Groq gpt-oss-120b');
-  gemMode = 'dead'; K.resetPool(); r = await C.runChain(ENV, 'sys', RP_P, { rp: true, temp: 0.7 });
-  ok(r.route === 'groq' && r.out.reply, 'Gemini chết (403) → Groq');
+  ok(!('groq' in C) && !/groq/i.test(Object.keys(C).join(',')), 'không còn mã Groq trong chuỗi');
+  const w0 = waiN; let err = null;
+  gemMode = 'bad'; try { await C.runChain(ENV, 'sys', IELTS_P); } catch (e) { err = e; }
+  ok(err && err.message === 'no-model' && /gem:bad/.test(err.diag) && waiN === w0, 'Gemini trả sai khuôn → no-model (báo bận), KHÔNG gọi Llama 8B');
+  gemMode = 'dead'; K.resetPool(); err = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true, temp: 0.7 }); } catch (e) { err = e; }
+  ok(err && err.message === 'no-model' && waiN === w0, 'Gemini chết (403) → no-model (báo bận), KHÔNG gọi Llama 8B');
   ok(sql.prepare("SELECT status FROM api_keys WHERE id = 'env:GEMINI_KEY'").get().status === 'dead', 'khóa Gemini 403 → đánh dấu dead trong kho');
-  groqMode = 'jsonfail'; r = await C.runChain(ENV, 'sys', IELTS_P);
-  ok(r.route === 'groq' && r.out.overall === 6 && /json-retry/.test(r.diag), 'Groq 400 "Failed to generate JSON" → thử lại không ép JSON, vẫn trả kết quả');
-  ok(sql.prepare("SELECT status FROM api_keys WHERE id = 'env:GROQ_API_KEY'").get().status === 'live', 'lỗi sinh JSON không làm khóa Groq bị đánh dấu hỏng');
-  { groqMode = 'restricted'; const g0 = groqGen; let e2 = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { e2 = e; }
-    ok(e2 && /groq:restricted/.test(e2.diag) && groqGen - g0 === 1, '14/12: Groq 400 "Organization has been restricted" → bỏ Groq ngay sau 1 lời gọi (không đốt khóa × model): ' + (e2 && e2.diag) + ' · ' + (groqGen - g0) + ' lời gọi'); }
-  groqMode = '429'; const w0 = waiN; let err = null;
-  try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { err = e; }
-  ok(err && err.message === 'no-model' && waiN === w0, 'Gemini chết + Groq hết lượt → no-model (báo bận), KHÔNG gọi Llama 8B');
-  ok(err && /groq/.test(err.diag), 'diag ghi lý do (không lộ khóa): ' + (err && err.diag));
+  ok(err && /gem/.test(err.diag), 'diag ghi lý do (không lộ khóa): ' + (err && err.diag));
   ok(!(err && /TEST/.test(err.diag)), 'diag không chứa khóa');
   r = await C.runChain(ENV, 'sys', RP_P, { rp: true, allowWeak: true }).catch(e => e);
   ok(r.route === 'wai' && r.tier === 'low', 'người gọi nội bộ (allowWeak) → Llama 8B kèm tier low');
-  groqMode = 'ok'; gemMode = 'hang'; sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
-  const t0 = Date.now(); r = await C.runChain(ENV, 'sys', RP_P, { rp: true, gemMs: 3e3 });
-  ok(r.route === 'groq' && Date.now() - t0 < 25e3 && Date.now() - t0 >= 3e3, 'Gemini treo → hết giờ, vẫn kịp Groq trong hạn (' + (Date.now() - t0) + ' ms)');
+  gemMode = 'hang'; sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
+  const t0 = Date.now(); err = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true, gemMs: 3e3 }); } catch (e) { err = e; }
+  ok(err && err.message === 'no-model' && Date.now() - t0 < 25e3 && Date.now() - t0 >= 3e3 && /gem:timeout/.test(err.diag), 'Gemini treo → hết giờ trong hạn, báo bận (' + (Date.now() - t0) + ' ms)');
   gemMode = 'ok';
 }
 // 4) đếm không giải mã (CPU 10 ms gói miễn phí) + candidates giới hạn
 {
-  K.resetPool(); ok(await K.poolCount(ENV, 'groq') === 1 && (await K.candidates(ENV, 'groq', 1)).length === 1, 'poolCount / candidates(limit)');
+  K.resetPool(); ok(await K.poolCount(ENV, 'gemini') === 1 && (await K.candidates(ENV, 'gemini', 1)).length === 1, 'poolCount / candidates(limit)');
   ok(K.HEALTH_BATCH <= 20, 'kiểm sức khỏe theo lô ≤ 20 khóa/lượt (50 subrequest + 50 truy vấn D1 của gói miễn phí)');
 }
 // 5) giám sát tỉ lệ model
@@ -113,13 +96,13 @@ ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.think
   ok(MX.bucket(Date.UTC(2026, 10, 3, 10, 27)) === '2026-11-03T10:2', 'khung 10 phút');
   ok(MX.buckets(3600e3, Date.UTC(2026, 10, 3, 10, 27)).length === 6, '1 giờ = 6 khung');
   const now = Date.now(), add = (route, k) => DB.batch(Array.from({ length: k }, () => MX.mixStmt(DB, route, now)));
-  await add('gemini', 8); await add('groq', 1); await add('busy', 1);
+  await add('gemini', 9); await add('busy', 1);
   let m = await MX.aiMix(DB, 3600e3, now);
   ok(m.total === 10 && m.weak === 1 && m.share === 0.1 && !MX.mixAlerts(m).length, '10 % yếu/bận → chưa cảnh báo (ngưỡng > 10 %)');
   await add('wai', 1); m = await MX.aiMix(DB, 3600e3, now); const a = MX.mixAlerts(m);
   ok(a.length === 1 && a[0].kind === 'ai:weak' && a[0].level === 'warn' && /Llama 1/.test(a[0].msg), '> 10 % → cảnh báo ai:weak (' + Math.round(m.share * 100) + '%)');
   ok(!MX.mixAlerts({ total: 4, weak: 3, share: 0.75 }).length, '< 5 lượt/giờ → không kết luận');
-  ok(MX.mixAlerts({ total: 10, weak: 6, share: 0.6, gemini: 4, groq: 0, wai: 0, busy: 6 })[0].level === 'crit', '> 50 % → crit');
+  ok(MX.mixAlerts({ total: 10, weak: 6, share: 0.6, gemini: 4, wai: 0, busy: 6 })[0].level === 'crit', '> 50 % → crit');
   const old = await MX.aiMix(DB, 3600e3, now + 2 * 3600e3); ok(old.total === 0, 'ngoài cửa sổ 1 giờ → không tính');
   await DB.batch([MX.pruneStmt(DB, now + 4 * 86400e3)]); ok(sql.prepare("SELECT COUNT(*) AS n FROM ai_quota WHERE id LIKE 'm:%'").get().n === 0, 'dọn dòng đếm > 3 ngày');
   const src = fs.readFileSync(new URL('../../functions/api/_keys.js', import.meta.url), 'utf8');
@@ -183,4 +166,4 @@ ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.think
 
 console.log = log;
 if (fails) { console.log(`✗ ai-chain: ${fails}/${n} kiểm tra lỗi`); process.exit(1); }
-console.log(`✓ ai-chain: ${n} kiểm tra – chọn model thật, Gemini → Groq → báo bận (không Llama 8B), cầu dao, giám sát tỉ lệ, keysync, golden, prompt 15 ngôn ngữ`);
+console.log(`✓ ai-chain: ${n} kiểm tra – chọn model thật, Gemini → báo bận (không Llama 8B), cầu dao, giám sát tỉ lệ, keysync, golden, prompt 15 ngôn ngữ`);

@@ -1,9 +1,9 @@
 # API key manager (Admin → Khóa API / API keys)
 
-> TL;DR: Bộ quản lý khóa API (Gemini, Groq, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) trong một kho mã hóa, tự xoay vòng và báo sức khỏe. Gồm thiết lập một lần, lưu trữ, API quản trị /api/keys, cảnh báo, checklist bảo mật.
+> TL;DR: Bộ quản lý khóa API (Gemini, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) trong một kho mã hóa, tự xoay vòng và báo sức khỏe. Gồm thiết lập một lần, lưu trữ, API quản trị /api/keys, cảnh báo, checklist bảo mật.
 > Đọc khi: thêm/xoay khóa hoặc sửa _keys.js.
 
-Lexkite keeps every provider key (Gemini, Groq, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) in one encrypted pool. Server code picks keys from that pool and rotates them automatically. Admins manage the pool at `https://lexkite.com/admin.html#keys`.
+Lexkite keeps every provider key (Gemini, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) in one encrypted pool. Server code picks keys from that pool and rotates them automatically. Admins manage the pool at `https://lexkite.com/admin.html#keys`.
 
 | Piece | File |
 |---|---|
@@ -57,7 +57,6 @@ These keys are listed in the panel but their values never come from the panel:
 
 - **Cloudflare env variables:**
   - `GEMINI_KEY` → gemini
-  - `GROQ_API_KEY` / `GROQ_KEY` → groq
   - `OPENROUTER_API_KEY` → openrouter
   - `ANTHROPIC_API_KEY` → anthropic
   - `OPENAI_API_KEY` → openai
@@ -93,7 +92,6 @@ These keys are listed in the panel but their values never come from the panel:
   | Provider | Endpoint |
   |---|---|
   | Gemini | `GET models/gemini-2.5-flash` (through the US-pinned `lexkite-gemini` Worker) |
-  | Groq | `/openai/v1/models` |
   | OpenRouter | `/api/v1/key` |
   | Anthropic | `/v1/models` |
   | OpenAI | `/v1/models` |

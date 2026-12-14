@@ -27,11 +27,9 @@ const kp = await webcrypto.subtle.generateKey({ name: 'RSASSA-PKCS1-v1_5', modul
 const jwk = { ...(await webcrypto.subtle.exportKey('jwk', kp.publicKey)), kid: 'k1' };
 const b64u = b => Buffer.from(b).toString('base64url'), sec = Math.floor(Date.now() / 1000);
 const tok = async (sub, email) => { const h = b64u(JSON.stringify({ alg: 'RS256', kid: 'k1' })), p = b64u(JSON.stringify({ aud: 'lexkite-app', iss: 'https://securetoken.google.com/lexkite-app', exp: sec + 3600, iat: sec, auth_time: sec, sub, email, email_verified: true })); return h + '.' + p + '.' + b64u(await webcrypto.subtle.sign('RSASSA-PKCS1-v1_5', kp.privateKey, new TextEncoder().encode(h + '.' + p))); };
-let gemCalls = 0, waiCalls = 0, mails = 0, groqCalls = 0;
+let gemCalls = 0, waiCalls = 0, mails = 0;
 let tsMode = 'ok', tsCalls = 0; // Turnstile siteverify giả: 'ok' | 'bad' | 'down' (lỗi mạng) | '500'
 globalThis.fetch = async (url, init) => { if (String(url).includes('googleapis.com/service_accounts')) return { ok: true, json: async () => ({ keys: [jwk] }) }; if (String(url) === 'https://challenges.cloudflare.com/turnstile/v0/siteverify') { tsCalls++; if (tsMode === 'down') throw new Error('net'); if (tsMode === '500') return new Response('x', { status: 500 }); const tok = new URLSearchParams(String(init.body)).get('response'); return new Response(JSON.stringify({ success: tsMode === 'ok' && tok === 'ts-good' })); } url = String(url);
-  if (url === 'https://api.groq.com/openai/v1/models') return new Response(JSON.stringify({ data: [{ id: 'openai/gpt-oss-120b' }] }), { status: 200 });
-  if (url === 'https://api.groq.com/openai/v1/chat/completions') { groqCalls++; return new Response(JSON.stringify({ choices: [{ message: { content: '{"band":7}' } }] }), { status: 200 }); }
   throw new Error('mạng bị chặn trong test: ' + url); };
 
 const log = console.log; console.log = (...a) => { if (!/^(gemini fallback|gemini |ai error|ai fallback|ai busy)/.test(String(a[0]))) log(...a); };
@@ -46,13 +44,15 @@ const QA = await import(new URL('../../functions/api/quota.js', import.meta.url)
 const GEM = { fetch: async () => { gemCalls++; return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"band":6}' }] } }] }), { status: 200 }); } };
 const WAI = { run: async () => { waiCalls++; return { response: { band: 5 } }; } };
 const MAIL = { fetch: async () => { mails++; return new Response('ok'); } };
-const ENV = { DB, AI: WAI, GEM, MAIL, GEMINI_KEY: 'gk_test_SECRET_1', GROQ_API_KEY: 'gsk_TESTquotaSECRET0123456789abcd', ADMIN_EMAILS: 'boss@lexkite.com', UNLIMITED_EMAILS: 'teacher@school.edu' };
+const ENV = { DB, AI: WAI, GEM, MAIL, GEMINI_KEY: 'gk_test_SECRET_1', ADMIN_EMAILS: 'boss@lexkite.com', UNLIMITED_EMAILS: 'teacher@school.edu' };
 const ORIGIN = 'https://lexkite.com';
 let ipSeq = 1; const freshIp = () => `203.0.113.${ipSeq++}`;
 const req = (path, body, { tk, dev, ip = '198.51.100.7', origin = ORIGIN, hdr = {} } = {}) => new Request('https://lexkite.com' + path, { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: origin, 'CF-Connecting-IP': ip, ...(tk ? { Authorization: 'Bearer ' + tk } : {}), ...(dev ? { 'X-Lexkite-Device': dev } : {}), ...hdr }, body: JSON.stringify(body) });
 const parse = async r => { const text = await r.text(); let j = {}; try { j = JSON.parse(text); } catch (e) { /* bỏ qua */ } return { s: r.status, j, text, h: r.headers }; };
 let pn = 0; const prompt = () => 'Please grade this IELTS essay about technology and society, number ' + (++pn) + '. '.repeat(3);
-const ai = (o = {}, body = {}) => AI.onRequestPost({ request: req('/api/ai', { prompt: prompt(), sys: 'grader', ...body }, o), env: o.env || ENV }).then(parse);
+// Groq đã bỏ (14/12): chỉ còn 1 khóa Gemini (trần 20 × 0,8 = 16 lượt/ngày) – các phép thử hạn mức người dùng cần > 16 lượt, nên xóa đếm cầu dao mỗi lượt trừ khi phép thử cầu dao tự đặt (keepBreaker)
+let keepBreaker = false;
+const ai = (o = {}, body = {}) => (keepBreaker || (() => { try { sql.exec("DELETE FROM quota_count WHERE k = 'p:gemini'"); } catch (e) { /* bảng chưa có */ } })(), AI.onRequestPost({ request: req('/api/ai', { prompt: prompt(), sys: 'grader', ...body }, o), env: o.env || ENV }).then(parse));
 const dev = s => ('dev' + s + 'x'.repeat(20)).slice(0, 24);
 const SHAPE = ['error', 'feature', 'tier', 'msg', 'resetAt', 'wait', 'signIn', 'left'];
 const shapeOk = j => JSON.stringify(Object.keys(j).sort()) === JSON.stringify([...SHAPE].sort()) && j.error === 'quota';
@@ -110,21 +110,16 @@ const shapeOk = j => JSON.stringify(Object.keys(j).sort()) === JSON.stringify([.
   let fine = 0; for (let i = 0; i < 12; i++) if ((await ai({ dev: d, ip })).s === 200) fine++;
   ok(fine === 12, 'quota_allow (d:<thiết bị>): không giới hạn');
 }
-// 6) Cầu dao nhà cung cấp (chuỗi _aichain.js): Gemini gần trần → Groq; Gemini + Groq gần trần → quota.busy (máy khách chấm tại máy) –
+// 6) Cầu dao nhà cung cấp (chuỗi _aichain.js): Gemini gần trần → quota.busy (máy khách chấm tại máy) –
 //    KHÔNG BAO GIỜ rơi về Llama 8B tài khoản chính cho người học (golden 03/11: WEAK_OK = false)
 {
-  clearEdge(); const day = Q.dayKey(), ip = freshIp(); sql.exec("DELETE FROM quota_count WHERE k LIKE 'p:%'");
+  keepBreaker = true; clearEdge(); const day = Q.dayKey(), ip = freshIp(); sql.exec("DELETE FROM quota_count WHERE k LIKE 'p:%'");
   sql.exec(`INSERT OR REPLACE INTO quota_count (k, day, n) VALUES ('p:gemini', '${day}', ${Math.ceil(Q.PROVIDERS.gemini.day * Q.BREAKER)})`);
-  const g0 = gemCalls, w0 = waiCalls, q0 = groqCalls, r = await ai({ dev: dev('brk1'), ip });
-  ok(r.s === 200 && gemCalls === g0 && waiCalls === w0 && groqCalls === q0 + 1 && r.j.model === 'groq/openai/gpt-oss-120b' && r.j.tier === 'high', 'Gemini ≥ 80% trần → Groq gpt-oss-120b (' + r.j.model + ')');
-  const pg = sql.prepare("SELECT n FROM quota_count WHERE k = 'p:groq' AND day = ?").get(day);
-  ok(pg && pg.n === 1, 'tính lượt Groq vào cầu dao p:groq (' + (pg && pg.n) + ')');
-  sql.exec(`INSERT OR REPLACE INTO quota_count (k, day, n) VALUES ('p:groq', '${day}', ${Math.ceil(Q.PROVIDERS.groq.day * Q.BREAKER)})`);
   const w1 = waiCalls, b = await ai({ dev: dev('brk2'), ip });
-  ok(b.s === 429 && b.j.msg === 'quota.busy' && shapeOk(b.j) && waiCalls === w1, 'Gemini + Groq ≥ 80% → 429 quota.busy, không gọi Llama 8B');
+  ok(b.s === 429 && b.j.msg === 'quota.busy' && shapeOk(b.j) && waiCalls === w1, 'Gemini ≥ 80% trần (Groq đã bỏ 14/12) → 429 quota.busy, không gọi Llama 8B');
   const mb = sql.prepare("SELECT SUM(n) AS n FROM ai_quota WHERE id = 'm:busy'").get();
   ok(mb && mb.n >= 1, 'lượt báo bận được đếm cho giám sát (m:busy)');
-  sql.exec("DELETE FROM quota_count WHERE k LIKE 'p:%'");
+  sql.exec("DELETE FROM quota_count WHERE k LIKE 'p:%'"); keepBreaker = false;
   // Thư: gần trần → vẫn lưu tin nhắn nhưng không gửi
   sql.exec(`INSERT OR REPLACE INTO quota_count (k, day, n) VALUES ('p:mail', '${day}', ${Q.PROVIDERS.mail.day * Q.BREAKER})`);
   const m0 = mails, c = await parse(await CT.onRequestPost({ request: req('/api/contact', { name: 'A', email: 'a@b.co', msg: 'Hello there, a question', ms: 5000 }, { ip: freshIp() }), env: ENV }));
@@ -154,7 +149,7 @@ const shapeOk = j => JSON.stringify(Object.keys(j).sort()) === JSON.stringify([.
   ok(a1.s === 200 && a2.s === 429, 'hạn mức mới có hiệu lực ngay');
   const st = await qa(A, { op: 'state' });
   ok(st.s === 200 && st.j.top.ai && st.j.top.ai.some(x => x.id === 'u:user1' && x.email === 'learner@gmail.com' && x.n >= 30), 'state: top dùng nhiều hôm nay kèm email');
-  ok(st.j.providers.length === 4 && st.j.providers.every(p => p.cap > 0 && p.breaker < p.cap) && st.j.mix && st.j.mix.h24.total > 0, 'state: nhà cung cấp so với trần + tỉ lệ model phục vụ');
+  ok(st.j.providers.length === 3 && st.j.providers.every(p => p.cap > 0 && p.breaker < p.cap) && st.j.mix && st.j.mix.h24.total > 0, 'state: nhà cung cấp so với trần + tỉ lệ model phục vụ');
   ok(st.j.features.find(f => f.feature === 'ai').custom && !JSON.stringify(st.j).includes('SECRET'), 'state: cấu hình tùy chỉnh, không lộ khóa');
   // Khóa / mở khóa thiết bị
   const bd = dev('blk'), bl = await qa(A, { op: 'blockSet', target: 'd:' + bd, minutes: 0, reason: 'spam' });
