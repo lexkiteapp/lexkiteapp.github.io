@@ -255,6 +255,138 @@
     "queso",
     "chico"
    ]
+  },
+  {
+   "id": "dd",
+   "level": "A2",
+   "ex": [
+    "nada",
+    "lado",
+    "cada",
+    "ciudad",
+    "verdad",
+    "todo",
+    "dado"
+   ],
+   "pairs": [
+    "dado/dato",
+    "nada/nata",
+    "modo/moto",
+    "lodo/loto"
+   ],
+   "dict": [
+    "nada",
+    "lado",
+    "cada",
+    "ciudad",
+    "verdad",
+    "todo"
+   ],
+   "say": [
+    "nada",
+    "lado",
+    "ciudad",
+    "verdad",
+    "todo"
+   ]
+  },
+  {
+   "id": "ll",
+   "level": "A1",
+   "ex": [
+    "calle",
+    "yo",
+    "llave",
+    "playa",
+    "ayer",
+    "lluvia"
+   ],
+   "pairs": [
+    "llama/lama",
+    "pollo/polo",
+    "yo/lo",
+    "llave/clave"
+   ],
+   "dict": [
+    "calle",
+    "yo",
+    "llave",
+    "playa",
+    "ayer",
+    "lluvia"
+   ],
+   "say": [
+    "calle",
+    "yo",
+    "llave",
+    "playa",
+    "lluvia"
+   ]
+  },
+  {
+   "id": "gu",
+   "level": "A2",
+   "ex": [
+    "guerra",
+    "guitarra",
+    "queso",
+    "quien",
+    "pingüino",
+    "bilingüe"
+   ],
+   "pairs": [
+    "guiso/quiso",
+    "queso/peso",
+    "guerra/perra",
+    "gato/pato"
+   ],
+   "dict": [
+    "guerra",
+    "guitarra",
+    "queso",
+    "quien",
+    "pingüino",
+    "bilingüe"
+   ],
+   "say": [
+    "guerra",
+    "guitarra",
+    "queso",
+    "quien",
+    "pingüino"
+   ]
+  },
+  {
+   "id": "dip",
+   "level": "A2",
+   "ex": [
+    "tiene",
+    "bueno",
+    "agua",
+    "país",
+    "día",
+    "maíz",
+    "reír"
+   ],
+   "pairs": [
+    "continuo/continúo",
+    "hacia/hacía"
+   ],
+   "dict": [
+    "tiene",
+    "bueno",
+    "agua",
+    "país",
+    "día",
+    "baúl"
+   ],
+   "say": [
+    "tiene",
+    "bueno",
+    "agua",
+    "país",
+    "día"
+   ]
   }
  ]
 }
