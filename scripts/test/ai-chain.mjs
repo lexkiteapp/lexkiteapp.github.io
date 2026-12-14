@@ -85,6 +85,17 @@ ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.think
   ok(err && err.message === 'no-model' && Date.now() - t0 < 25e3 && Date.now() - t0 >= 3e3 && /gem:timeout/.test(err.diag), 'Gemini treo → hết giờ trong hạn, báo bận (' + (Date.now() - t0) + ' ms)');
   gemMode = 'ok';
 }
+// 3b) nhánh lùi Workers AI cho người học (14/12): chỉ model đã vào WAI_OK (đạt golden) → tier high; Gemini hết → vẫn phục vụ, không báo bận
+{
+  ok(C.WAI_OK.every(m => C.WAI_CANDIDATES.includes(m)), 'WAI_OK ⊂ WAI_CANDIDATES (model phải được golden đo trước)');
+  const keep = [...C.WAI_OK]; C.WAI_OK.length = 0; C.WAI_OK.push(C.WAI_CANDIDATES[0]);
+  gemMode = 'dead'; K.resetPool(); sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
+  const w0 = waiN; let r = await C.runChain(ENV, 'sys', RP_P, { rp: true });
+  ok(r.route === 'wai' && r.tier === 'high' && /^workers-ai\//.test(r.model) && waiN === w0 + 1, 'Gemini chết + model CF đạt golden → Workers AI tier high (không báo bận): ' + r.model);
+  C.WAI_OK.length = 0; let e1 = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { e1 = e; }
+  ok(e1 && e1.message === 'no-model', 'WAI_OK rỗng → người học không bị phục vụ bằng model chưa đạt golden');
+  C.WAI_OK.push(...keep); gemMode = 'ok'; sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
+}
 // 4) đếm không giải mã (CPU 10 ms gói miễn phí) + candidates giới hạn
 {
   K.resetPool(); ok(await K.poolCount(ENV, 'gemini') === 1 && (await K.candidates(ENV, 'gemini', 1)).length === 1, 'poolCount / candidates(limit)');
