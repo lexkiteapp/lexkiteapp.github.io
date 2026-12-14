@@ -57,7 +57,7 @@ const spoken = [], rewards = []; UI.tts = t => { spoken.push(t); }; App.reward =
 ok(typeof App.espron === 'function' && App.esPx && App.esQ && App.esFoot && App.esEnd, 'App.espron + phần dùng chung với espr.js có');
 await App.espron(); await tick(60);
 ok($$('section.card').length === 12 && loaded.some(s => /px-/.test(s)), 'danh sách: 12 chủ đề, gói giải thích theo ngôn ngữ đã tải');
-ok($$('[data-px]').length >= 30 && $$('a.btn[href*="m=sy"]').length === 8 && $$('a.btn[href*="m=pp"]').length === 5, 'mỗi chủ đề: từ mẫu bấm nghe + bài nói; 5 chủ đề có cặp tối thiểu (b/v, c-z-s, nối âm cùng âm → không có)');
+ok($$('[data-px]').length >= 30 && $$('a.btn[href*="m=sy"]').length === 12 && $$('a.btn[href*="m=pp"]').length === 9, 'mỗi chủ đề: từ mẫu bấm nghe + bài nói; 9 chủ đề có cặp tối thiểu (b/v, c-z-s, nối âm cùng âm → không có)');
 $('[data-px]').click(); ok(spoken.length === 1, 'bấm từ mẫu → đọc');
 
 // cặp tối thiểu: nghe 1 từ → chọn; đáp án = từ vừa đọc
