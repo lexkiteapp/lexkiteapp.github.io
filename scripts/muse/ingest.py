@@ -11,7 +11,8 @@ from prosody import normalize, spoken
 from asr_lib import hear
 from av3lib import gate, _wer, encode, pcm16
 utmos = torch.hub.load('tarepan/SpeechMOS:v1.2.0', 'utmos22_strong', trust_repo=True).eval()
-TRIM = 'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,areverse'
+COMP = 'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=1'   # nén nhẹ (đề của chủ): đỉnh người thu cao hơn TTS → độ to đạt −16 LUFS mà không kẹp mạnh
+TRIM = 'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,areverse,' + COMP
 def load(f):
     return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f, '-af', TRIM, '-ac', '1', '-ar', '24000', '-f', 'f32le', '-']), np.float32).copy()
 os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True); res = {}; ok = n = 0
