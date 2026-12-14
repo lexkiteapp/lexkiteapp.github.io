@@ -33,7 +33,6 @@ jobs:
         env:
           LX_IN1: ${{ github.event.inputs.only || 'gem,wai' }}
           LX_IN2: ${{ github.event.inputs.model || '' }}
-          GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
           CF_POOL: ${{ secrets.CF_POOL }}
           CF_POOL_HOLD: ${{ vars.CF_POOL_HOLD }}
       - if: always()

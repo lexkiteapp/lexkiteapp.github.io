@@ -20,7 +20,6 @@ jobs:
         with: { node-version: 22 }
       - name: Chấm
         env:
-          GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
           GRABCAST_AI_KEY: ${{ secrets.GRABCAST_AI_KEY }}
           AI_POOL_GC_MAX: '200'
           CF_POOL: ${{ secrets.CF_POOL }}

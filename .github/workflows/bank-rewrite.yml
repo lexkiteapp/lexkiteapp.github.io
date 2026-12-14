@@ -25,7 +25,6 @@ jobs:
         with: { node-version: 22 }
       - name: Soạn lại + chấm kép
         env:
-          GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
           GRABCAST_AI_KEY: ${{ secrets.GRABCAST_AI_KEY }}
           AI_POOL_GC_MAX: '150'
           CF_POOL: ${{ secrets.CF_POOL }}

@@ -33,7 +33,7 @@ export function loadEnSrc(dir = SRC_DIR) {
   return { m, clash };
 }
 
-/** lời nhắn cục bộ (không qua functions/api/_lexprompt.js build) – một nguồn cho 3 vai */
+/** lời nhắn cục bộ (không qua _lexprompt build) – một nguồn cho 3 vai */
 export const SYS = {
   nsback: lang => `You are a professional ${NAMES[lang]}→English translator. Translate each "t" into natural English, faithfully, without adding or fixing anything. ` +
     'Keep grammar terms, example sentences and symbols (A), (B), →, … as they are. Output JSON {"<k>": {"en": "..."}} for every item.',
@@ -157,7 +157,7 @@ async function main(argv) {
   }
   const [si, sn] = String(arg('--shard') || '1/1').split('/').map(Number), limit = +(arg('--limit') || 400), mine = rd(`${CACHE_DIR}/part-${si}.json`, {});
   const { createPool, CHAINS } = await import('./lib/ai-pool.mjs');
-  const pool = createPool({ budget: { lexai: 0 }, prompt: req => ({ sys: SYS[req.mode](req.lang), user: JSON.stringify(req.items), temp: req.mode === 'nsgen' ? 0.4 : 0.1 }) });
+  const pool = createPool({ prompt: req => ({ sys: SYS[req.mode](req.lang), user: JSON.stringify(req.items), temp: req.mode === 'nsgen' ? 0.4 : 0.1 }) });
   const AI = { ...pool, CHAINS };
   // NS_MIN: dừng đúng hạn để CI kịp lưu phần đã chấm (quá giờ job bị hủy → mất hết, run 42953904883); chốt cứng +4 phút nếu một lô treo trong hàng chờ pool
   const deadline = Date.now() + (+process.env.NS_MIN || 1e6) * 60000, late = () => Date.now() > deadline;
