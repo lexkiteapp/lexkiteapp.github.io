@@ -10,6 +10,6 @@ mkdir -p "$W/s/emma" "$W/s/james" "$W/s/csv"
 for z in "$@"; do n=$(basename "$z" .zip); unzip -qo "$z" -d "$W/s"; cp "$CD/$n.csv" "$W/s/csv/" || { echo "thiếu CSV $n.csv"; exit 1; }; done
 ls "$W/s/emma" "$W/s/james" | grep -c mp3 || true
 T=$(gh auth token --user lexkiteapp); U="https://x-access-token:${T}@github.com/lexkiteapp/lexkiteapp.github.io.git"
-(cd "$W/s" && git init -q && git add -A && git -c user.name=muse-ingest -c user.email=muse@lexkite.invalid commit -qm "muse in" && git -c credential.helper= push -q "$U" "HEAD:refs/heads/$B" 2>&1 | sed "s/$T/***/g")
+(cd "$W/s" && git init -q && git add -A && git -c user.name=muse-ingest -c user.email=muse@lexkite.invalid commit -qm "muse in [CF-Pages-Skip]" && git -c credential.helper= push -q "$U" "HEAD:refs/heads/$B" 2>&1 | sed "s/$T/***/g")
 curl -s -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lexkiteapp/lexkiteapp.github.io/actions/workflows/audio-v3.yml/dispatches" -d "{\"ref\":\"main\",\"inputs\":{\"muse_branch\":\"$B\"}}" && echo "đã gửi: $B"
 echo "sau khi publish xong: git push --delete lên nhánh $B"
