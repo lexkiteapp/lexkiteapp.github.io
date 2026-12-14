@@ -840,83 +840,83 @@
   "x": "西班牙有些人用 \"la\"、\"lo\" 作间接宾语。规范及美洲用法是 \"le\"：\"La vi ayer y le di el libro.\""
  },
  "voseo-recognition": {
-  "t": "voseo（识别）",
-  "x": "阿根廷、乌拉圭、中美洲多地等用 \"vos\" 代替 \"tú\"，如 \"sabés\"、\"tenés\"、\"sos\"。能听懂即可。"
+  "t": "Voseo：认识 vos sabés、vos tenés",
+  "x": "在阿根廷、乌拉圭、中美洲等一些地区，人们用 \"vos\" 代替 \"tú\"。公式：现在时动词重音落在最后一个音节（\"hablás\"，\"tenés\"，\"vivís\"），「你是」说 \"vos sos\"。常见错误：混用两套体系，如 \"vos tienes\"；应说 \"vos tenés\" 或 \"tú tienes\"。提示：只需听懂时，把词尾还原成 tú 的形式（\"podés\" = \"puedes\"）。例句：\"Vos sabés mucho de música.\"，\"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmo 与 dequeísmo",
-  "x": "\"creer\" 等动词后不加 \"de\"：\"Creo que viene.\" 动词或短语要求时必须保留：\"Me di cuenta de que era tarde.\""
+  "t": "Queísmo 与 dequeísmo：que 还是 de que",
+  "x": "Queísmo 是漏掉必需的 \"de\"；dequeísmo 是多加了不需要的一个。表示思考或说话的动词（\"creer\"，\"pensar\"，\"decir\"）直接接 \"que\"，而以 \"de\" 构成的表达则保留它。公式：动词 + \"que\"；\"darse cuenta de que\"，\"estar seguro de que\"。常见错误：\"Pienso de que debemos salir\"；应说 \"Pienso que debemos salir\"。提示：改成问句来检验：\"¿De qué te diste cuenta?\" 需要 \"de\"，而 \"¿Qué piensas?\" 不需要。例句：\"Creo que viene.\"，\"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "主语位置与焦点",
-  "x": "主语可放在动词后，尤其是新信息或需强调时：\"Llegó tarde Ana.\" \"Primero llegaron ellos.\" 动词仍与主语一致。"
+  "t": "动词后的主语：焦点与新信息",
+  "x": "西班牙语的主语可以放在动词之后，尤其当它是新信息或需要强调时。动词仍与该主语一致。公式：动词 + 主语（\"Llegó tarde Ana\"）；用 \"gustar\" 或 \"encantar\" 时，被喜欢的事物才是主语。常见错误：\"A Marta le encanta las novelas\"；应说 \"A Marta le encantan las novelas\"。提示：找出真正的主语，即使它排在最后，并让动词与它保持一致。例句：\"Llegó tarde Ana.\"，\"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "高级话语标记",
-  "x": "\"ahora bien\" 引出保留意见，\"es más\" 加强论点，\"dicho esto\" 转入下一点：\"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "高级话语标记：ahora bien、es más",
+  "x": "正式的口语和书面语用标记词来引导论证。\"Ahora bien\" 在一个观点之后加上保留意见，\"es más\" 加强该观点，\"en todo caso\" 意为「无论如何」，\"cabe preguntarse\" 意为「人们可以问」。公式：标记词 + 逗号 + 新分句。常见错误：把 \"ahora bien\" 当作「现在」，如 \"Ahora bien me voy\"；应说 \"Ahora mismo me voy\"。提示：\"ahora bien\" 使论证转折，\"es más\" 使论证更进一步。例句：\"Ahora bien, cabe preguntarse si es posible.\"，\"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "反讽与曲言",
-  "x": "可以通过否定反面来称赞：\"No está nada mal para un principiante.\" 反讽说的与本意相反，靠语气和语境识别。"
+  "t": "反讽与含蓄陈述：no está nada mal",
+  "x": "含蓄陈述是话说得比本意少，常通过否定反面来表达；反讽是说与本意相反的话，靠语气或语境让人听出来。公式：\"no está nada mal\" =「非常好」；反讽：赞美的词 + 糟糕的情况。常见错误：把 \"no está nada mal\" 听成抱怨；其实它是真心的称赞，可以回答 \"Gracias\"。提示：类似英语的 'not bad at all'，但在西班牙语里更亲切。例句：\"No está nada mal para un principiante.\"，\"¡Qué servicio tan rápido!\"（等了三个小时后说，意思正好相反）。"
  },
  "proverbs-idioms": {
-  "t": "谚语与习语",
-  "x": "谚语固定，不能改词：\"A caballo regalado no se le miran los dientes.\" 它们用寥寥数语评论情境。"
+  "t": "谚语与习语：固定说法",
+  "x": "谚语和习语是固定说法，用寥寥数语评论一种情形，所以不能改动其中的词语或词序。公式：把整句话当作一个整体来记，情形相符时使用。常见错误：\"A caballo regalado no se miran los dientes\"；应说 \"A caballo regalado no se le miran los dientes\"。提示：不要逐字翻译；把每句话与一种情形联系起来，例如迟到。例句：\"Más vale tarde que nunca.\"，\"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "地区词汇差异",
-  "x": "日常用词因国家而异。公共汽车在墨西哥叫 \"camión\"，在加勒比叫 \"guagua\"，在阿根廷叫 \"colectivo\"。"
+  "t": "地区词汇：camión、guagua、colectivo",
+  "x": "同一件日常事物在西语国家有不同的叫法，所以即使自己用中性词，也要学会认出它们。公式：事物 + 地区：城市公交车 = \"camión\"（墨西哥），\"guagua\"（古巴、波多黎各），\"colectivo\"（阿根廷），中性说法 \"autobús\"。常见错误：在阿根廷要 \"camión\"，那里指「卡车」；应说 \"colectivo\"。提示：不确定时用中性词，并留心听当地的说法。例句：\"En México tomo el camión.\"，\"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "间接礼貌表达",
-  "x": "用疑问句和条件式缓和请求：\"¿Le importaría que cerrara la ventana?\" \"importaría que\" 后用过去虚拟式。"
+  "t": "间接礼貌：¿le importaría que...?",
+  "x": "非常礼貌的请求会用疑问句、条件式来缓和语气；当别人要做某事或你在请求许可时，还会用虚拟式过去时。公式：\"¿Le importaría que\" + 虚拟式过去时（\"cerrara\"，\"abriera\"）？常见错误：\"¿Le importaría que cierro la ventana?\"；应说 \"¿Le importaría que cerrara la ventana?\"。提示：条件式（'would'）加过去虚拟式，相当于英语的 'would you mind if I closed'。例句：\"¿Le importaría que cerrara la ventana?\"，\"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "准分裂句",
-  "x": "\"Lo que ... es ...\" 突出句末信息：\"Lo que quiero es que me escuches.\" 指人时：\"Fue Ana quien llamó.\""
+  "t": "准分裂句：lo que... es que、fue... quien",
+  "x": "准分裂句把关键部分放在最后来表示强调。指事物用 \"lo que\"，指人用 \"fue\" + 人 + \"quien\"。公式：\"Lo que\" + 动词 + \"es\" + 名词或 \"que\" 从句；\"Fue\" + 人 + \"quien\" + 动词。常见错误：\"Lo que quiero es que me escuchas\"；应说 \"Lo que quiero es que me escuches\"，因为表示想要时要用虚拟式。提示：指多个人时用 \"fueron\" 和 \"quienes\"：\"Fueron ellos quienes llamaron\"。例句：\"Lo que quiero es que me escuches.\"，\"Fue Ana quien llamó.\"，\"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a + 名词与代词复指",
-  "x": "带 \"a\" 的指人宾语提前时，要用代词复指：\"A Juan lo conocí en Quito.\" 代词与之性数一致。"
+  "t": "a + 名词与重复代词：a Juan lo conocí",
+  "x": "当作直接宾语的人以 \"a\" 开头被提到前面时，西班牙语会在动词前用一个宾格代词重复它。代词的性和数要一致。公式：\"A\" + 人 + \"lo/la/los/las\" + 动词；指「我们」用 \"nos\"。常见错误：\"A Juan conocí en Quito\"；应说 \"A Juan lo conocí en Quito\"。提示：宾语一旦移到前面，代词就提醒动词它指谁；指女性用 \"las\"，不是 \"les\"。例句：\"A Juan lo conocí en Quito.\"，\"A mis vecinas las invité a cenar.\"，\"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de、andar、ir + 副动词",
-  "x": "\"estar a punto de\" + 不定式：差点、即将。\"andar\" + 副动词：到处在做。\"ir\" + 副动词：逐渐：\"Anda buscando trabajo.\""
+  "t": "Estar a punto de、andar + 副动词、ir + 副动词",
+  "x": "有些动词能给另一个动词添加细微含义。\"Estar a punto de\" + 不定式意为「即将」。\"Andar\" + 副动词（-ando/-iendo 形式）表示到处做某事或在一段时间内做某事。\"Ir\" + 副动词表示逐渐进展。公式：动词 + \"de\" + 不定式，或 \"andar/ir\" + 副动词。常见错误：\"Estuvo a punto a caerse\"；应说 \"Estuvo a punto de caerse\"。提示：\"ir\" = 一步一步，\"andar\" = 四处。例句：\"Estuvo a punto de caerse.\"，\"Anda buscando trabajo.\"，\"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "抽象句式中的 ser 与 estar",
-  "x": "\"ser de\" + 不定式：值得、可以（预料、钦佩）。\"estar por\" + 不定式：尚待完成。\"estar en que\"：在于：\"El problema está en que nadie quiere pagar.\""
+  "t": "抽象结构中的 ser 与 estar：es de esperar",
+  "x": "\"ser\" 和 \"estar\" 的一些固定结构表达抽象的意思。\"Ser de\" + 不定式表示某事在意料之中或值得做；\"estar por\" + 不定式表示还有待完成；\"estar en que\" 指出问题所在。公式：\"ser de\" + 不定式；\"estar por\" + 不定式；\"estar en que\" + 从句。常见错误：\"La cena está por hecho\"；应说 \"La cena está por hacer\"。提示：\"estar por\" 意为「尚未」。例句：\"Eso es de esperar.\"，\"La cena está por hacer.\"，\"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "无人称 haber 与代词",
-  "x": "与 \"haber\" 连用时，已知名词用 \"lo, la, los, las\" 代替：\"Problemas, los hubo siempre.\" \"Hubo que\" 表示不得不。"
+  "t": "无人称 haber 与代词：los hubo、hubo que",
+  "x": "无人称的 \"haber\" 没有主语：名词是直接宾语，所以已知的名词可以用 \"lo, la, los, las\" 替代，动词保持单数。公式：名词 + 代词 + \"haber\"（\"Problemas, los hubo\"）；\"hubo que\" + 不定式意为「有必要……」。常见错误：\"Hubieron problemas\"；应说 \"Hubo problemas\"。提示：这里的 \"haber\" 即使接复数名词也绝不用复数。例句：\"Problemas, los hubo siempre.\"，\"Hubo que esperar tres horas.\"，\"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "副动词：宾语与情境",
-  "x": "副动词可描述被看到的宾语在做什么（\"Me vio llegando\"），或交代时间、原因等情境（\"Cayendo la noche, regresamos\"）。"
+  "t": "副动词：宾语正在做什么，或情境",
+  "x": "副动词（-ando/-iendo）在这里有两种用法。在表示看见或发现的动词之后，它描述宾语此刻正在做什么；放在句首时，它表示时间或原因。公式：动词 + 宾语 + 副动词；副动词 + 名词，+ 主句。常见错误：\"Vi a mi profesor caminó por la plaza\"；应说 \"Vi a mi profesor caminando por la plaza\"。提示：副动词不随性数变化；它表示正在进行的动作。例句：\"Me vio llegando.\"，\"Cayendo la noche, regresamos.\"，\"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "评价性后缀",
-  "x": "后缀带有态度：\"-ita\" 表亲昵或小，\"-ucho\" 表轻蔑，\"-ote\" 表大：\"Es un cuartucho, pero la casita es linda.\""
+  "t": "表感情的后缀：-ito、-illo、-ote、-ucho",
+  "x": "后缀能给词添加态度色彩。\"-ito\" 和 \"-illo\" 表示小或亲切，\"-ote\" 表示大，\"-ucho\" 表示轻蔑。公式：去掉词尾元音的词 + 后缀：\"casa\" 变成 \"casita\"，\"cuarto\" 变成 \"cuartucho\"，\"grande\" 变成 \"grandote\"。常见错误：用 \"una casucha acogedora\" 表示舒适的小房子；应说 \"una casita acogedora\"。提示：同一个后缀可亲切也可粗鲁，取决于语境，所以常见的要当作单词来记。例句：\"Es un cuartucho, pero la casita es linda.\"，\"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "书面词缀与词根",
-  "x": "拉丁语和希腊语成分构成书面词：\"in-\"（不）、\"-able\"、\"poli-\"（多）、\"-fobia\"（恐惧）：\"Es una belleza inconmensurable.\""
+  "t": "学术词缀与词根：in-、poli-、-fobia",
+  "x": "正式的西班牙语用拉丁语和希腊语成分构成许多词，所以认识它们就能破解不熟悉的词。公式：前缀 + 词根 + 后缀：\"in-\"（「不」）+ \"conmensurable\"；\"poli-\"（「多」）+ \"glota\"（「舌」）；\"claustro\" + \"-fobia\"（「恐惧」）。常见错误：用 \"agorafobia\" 表示对封闭空间的恐惧；应说 \"claustrofobia\"（\"agorafobia\" 是对开阔空间的恐惧）。提示：很多与英语相同，如 \"políglota\" 和 'polyglot'。例句：\"Es una belleza inconmensurable.\"，\"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "搭配与轻动词",
-  "x": "有些动词与名词固定搭配：\"tomar en cuenta\"、\"hacer caso\"、\"hacer una pregunta\"：\"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "搭配与轻动词：tomar en cuenta、hacer caso",
+  "x": "有些动词只能与特定名词搭配，而且所用动词常常不是英语会想到的那个，所以要把这一对当作一个整体来学。公式：\"tomar en cuenta\"，\"hacer caso (a)\"，\"hacer una pregunta\"，\"dar lugar a\"。常见错误：\"Quiero preguntar una pregunta\"；应说 \"Quiero hacer una pregunta\"。提示：不要逐个动词翻译：'heed' 是 \"hacer caso\"，'ask a question' 是 \"hacer una pregunta\"。例句：\"El jefe tomó en cuenta mis sugerencias.\"，\"Por favor, haz caso a lo que te dice el médico.\"，\"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "独立分词结构",
-  "x": "\"una vez\" + 过去分词表示先完成的事，分词与其名词一致：\"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + 过去分词：正式的先后顺序",
+  "x": "过去分词可以放在分句开头，表示在主要动作之前已经完成的事。它像形容词一样，与名词在性和数上一致。公式：\"una vez\" + 过去分词 + 名词，+ 主句；或只用过去分词 + 名词。常见错误：\"Una vez firmado los documentos\"；应说 \"Una vez firmados los documentos\"。提示：把它理解成「文件已签署」，并让词尾与名词一致。例句：\"Una vez dichas esas palabras, se marchó.\"，\"Una vez terminada la reunión, se levantó el acta.\"，\"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "同位语与插入语",
-  "x": "补充信息放在两个逗号之间，常不加冠词：\"Lima, capital de Perú, es una ciudad enorme.\" 也可用破折号或括号。"
+  "t": "同位语与逗号间的插入语",
+  "x": "同位语是解释另一个名词的名词短语；插入语是句中的简短评论。两者都放在两个逗号之间（破折号或括号也可以），同位语常常省略冠词。公式：名词，+ 解释性短语，+ 动词。常见错误：\"Lima la capital de Perú es enorme\"；应说 \"Lima, capital de Perú, es enorme\"。提示：如果去掉逗号之间的部分句子仍然成立，逗号就用对了。例句：\"Lima, capital de Perú, es una ciudad enorme.\"，\"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "罗马数字与大数",
-  "x": "世纪用罗马数字：\"el siglo XXI\"。\"millón\" 后接名词要加 \"de\"。\"un billón\" 是一万亿，不是 \"mil millones\"。"
+  "t": "罗马数字、世纪与大数",
+  "x": "世纪用罗马数字书写，但按数字读出：\"el siglo XXI\" 读作 \"el siglo veintiuno\"。\"Millón\" 是名词，所以后接另一个名词时要加 \"de\"，复数是 \"millones\"。公式：\"un millón de\" + 名词；\"tres millones de\" + 名词；\"mil millones\" = 10^9；\"un billón\" = 10^12。常见错误：用 \"un billón\" 表示英语的 'a billion'；应说 \"mil millones\"。提示：西班牙语的 \"billón\" 是一百万个百万。例句：\"Estamos en el siglo XXI.\"，\"Hay tres millones de habitantes.\""
  }
 }

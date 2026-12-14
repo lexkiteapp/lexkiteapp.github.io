@@ -840,83 +840,83 @@
   "x": "Algunos hablantes de España usan \"la\" o \"lo\" como indirecto. La norma, y el uso americano, es \"le\": \"La vi ayer y le di el libro.\""
  },
  "voseo-recognition": {
-  "t": "voseo (reconocer)",
-  "x": "En Argentina, Uruguay, gran parte de Centroamérica y otros lugares se usa \"vos\" por \"tú\", con formas como \"sabés\", \"tenés\", \"sos\". Basta con entenderlo."
+  "t": "Voseo: reconocer vos sabés, vos tenés",
+  "x": "El voseo usa \"vos\" en lugar de \"tú\" en Argentina, Uruguay, Centroamérica y otras regiones. Fórmula: los verbos en presente acentúan la última sílaba (\"hablás\", \"tenés\", \"vivís\") y 'tú eres' es \"vos sos\". Error común: mezclar los sistemas, como en \"vos tienes\"; di \"vos tenés\" o \"tú tienes\". Consejo: solo para reconocerlo, devuelve la terminación a la forma de tú (\"podés\" = \"puedes\"). Ejemplos: \"Vos sabés mucho de música.\", \"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmo y dequeísmo",
-  "x": "No se añade \"de\" tras verbos como \"creer\": \"Creo que viene.\" Se mantiene cuando el verbo o la expresión lo exige: \"Me di cuenta de que era tarde.\""
+  "t": "Queísmo y dequeísmo: que frente a de que",
+  "x": "El queísmo omite un \"de\" necesario; el dequeísmo añade uno innecesario. Los verbos de pensamiento o de habla (\"creer\", \"pensar\", \"decir\") llevan \"que\" sin más, mientras que las expresiones construidas con \"de\" lo conservan. Fórmula: verbo + \"que\"; \"darse cuenta de que\", \"estar seguro de que\". Error común: \"Pienso de que debemos salir\"; di \"Pienso que debemos salir\". Consejo: conviértelo en pregunta: \"¿De qué te diste cuenta?\" necesita \"de\", pero \"¿Qué piensas?\" no. Ejemplos: \"Creo que viene.\", \"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "Posición del sujeto y foco",
-  "x": "El sujeto puede ir tras el verbo, sobre todo si es nuevo o enfático: \"Llegó tarde Ana.\" \"Primero llegaron ellos.\" El verbo sigue concordando."
+  "t": "Sujeto después del verbo: foco e información nueva",
+  "x": "En español el sujeto puede ir después del verbo, sobre todo cuando es información nueva o merece énfasis. El verbo sigue concordando con ese sujeto. Fórmula: verbo + sujeto (\"Llegó tarde Ana\"); con \"gustar\" o \"encantar\", lo que gusta es el sujeto. Error común: \"A Marta le encanta las novelas\"; di \"A Marta le encantan las novelas\". Consejo: localiza el sujeto real, aunque vaya al final, y haz concordar el verbo con él. Ejemplos: \"Llegó tarde Ana.\", \"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "Marcadores discursivos avanzados",
-  "x": "\"ahora bien\" introduce una reserva, \"es más\" refuerza, \"dicho esto\" avanza: \"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "Marcadores discursivos avanzados: ahora bien, es más",
+  "x": "El habla y la escritura formales usan marcadores para conducir un argumento. \"Ahora bien\" añade una salvedad tras una idea, \"es más\" la refuerza, \"en todo caso\" significa 'de cualquier modo' y \"cabe preguntarse\" significa 'se puede plantear la duda'. Fórmula: marcador + coma + oración nueva. Error común: usar \"ahora bien\" con el sentido de 'en este momento', como en \"Ahora bien me voy\"; di \"Ahora mismo me voy\". Consejo: \"ahora bien\" gira el argumento, \"es más\" lo lleva más lejos. Ejemplos: \"Ahora bien, cabe preguntarse si es posible.\", \"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "Ironía y lítotes",
-  "x": "Se elogia negando lo contrario: \"No está nada mal para un principiante.\" La ironía dice lo opuesto de lo que se piensa; el tono y el contexto lo revelan."
+  "t": "Ironía y atenuación: no está nada mal",
+  "x": "La atenuación dice menos de lo que se piensa, a menudo negando lo contrario; la ironía dice lo opuesto de lo que se piensa, y el tono o el contexto lo revelan. Fórmula: \"no está nada mal\" = 'está muy bien'; ironía: palabra de elogio + situación mala. Error común: entender \"no está nada mal\" como una queja; es un elogio de verdad, así que responde \"Gracias\". Consejo: como el inglés 'not bad at all', pero más cálido en español. Ejemplos: \"No está nada mal para un principiante.\", \"¡Qué servicio tan rápido!\" (dicho tras esperar tres horas, con el sentido contrario)."
  },
  "proverbs-idioms": {
-  "t": "Refranes y modismos",
-  "x": "Los refranes son fijos; no se cambian sus palabras: \"A caballo regalado no se le miran los dientes.\" Comentan una situación en pocas palabras."
+  "t": "Refranes y modismos: dichos fijos",
+  "x": "Los refranes y los modismos son dichos fijos que comentan una situación en pocas palabras, así que no se pueden cambiar sus palabras ni su orden. Fórmula: aprende el dicho completo como un bloque y úsalo cuando la situación coincida. Error común: \"A caballo regalado no se miran los dientes\"; di \"A caballo regalado no se le miran los dientes\". Consejo: no traduzcas palabra por palabra; asocia cada dicho a una situación, como llegar tarde. Ejemplos: \"Más vale tarde que nunca.\", \"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "Variación léxica regional",
-  "x": "Las palabras cotidianas cambian según el país. El autobús es \"camión\" en México, \"guagua\" en el Caribe y \"colectivo\" en Argentina."
+  "t": "Vocabulario regional: camión, guagua, colectivo",
+  "x": "Una misma cosa cotidiana puede tener nombres distintos en los países hispanohablantes, así que aprende a reconocerlos aunque tú uses una palabra neutra. Fórmula: cosa + región: autobús urbano = \"camión\" (México), \"guagua\" (Cuba, Puerto Rico), \"colectivo\" (Argentina), neutro \"autobús\". Error común: pedir un \"camión\" en Argentina, donde significa 'truck' (vehículo de carga); di \"colectivo\". Consejo: si dudas, usa la palabra neutra y escucha la local. Ejemplos: \"En México tomo el camión.\", \"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "Cortesía indirecta",
-  "x": "Se suaviza con preguntas y condicional: \"¿Le importaría que cerrara la ventana?\" Tras \"importaría que\" va imperfecto de subjuntivo."
+  "t": "Cortesía indirecta: ¿le importaría que...?",
+  "x": "Las peticiones muy corteses suavizan la orden con una pregunta, el condicional y, cuando actúa otra persona o pides permiso, el pretérito imperfecto de subjuntivo. Fórmula: \"¿Le importaría que\" + imperfecto de subjuntivo (\"cerrara\", \"abriera\")? Error común: \"¿Le importaría que cierro la ventana?\"; di \"¿Le importaría que cerrara la ventana?\". Consejo: condicional ('would') más subjuntivo pasado equivale al inglés 'would you mind if I closed'. Ejemplos: \"¿Le importaría que cerrara la ventana?\", \"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "Oraciones pseudoescindidas",
-  "x": "\"Lo que ... es ...\" destaca el final de la oración: \"Lo que quiero es que me escuches.\" Para personas: \"Fue Ana quien llamó.\""
+  "t": "Oraciones perifrásticas de relieve: lo que... es que, fue... quien",
+  "x": "Las oraciones pseudohendidas dan énfasis colocando al final la parte clave. Usa \"lo que\" para cosas y \"fue\" más una persona más \"quien\" para personas. Fórmula: \"Lo que\" + verbo + \"es\" + sustantivo u oración con \"que\"; \"Fue\" + persona + \"quien\" + verbo. Error común: \"Lo que quiero es que me escuchas\"; di \"Lo que quiero es que me escuches\", porque querer exige subjuntivo. Consejo: con varias personas usa \"fueron\" y \"quienes\": \"Fueron ellos quienes llamaron\". Ejemplos: \"Lo que quiero es que me escuches.\", \"Fue Ana quien llamó.\", \"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a + sustantivo con clítico",
-  "x": "Si el complemento de persona va delante con \"a\", se duplica con un clítico: \"A Juan lo conocí en Quito.\" Concuerda en género y número."
+  "t": "A + nombre con clítico repetido: a Juan lo conocí",
+  "x": "Cuando un complemento directo de persona va primero con \"a\", el español lo repite con un pronombre clítico antes del verbo. El clítico concuerda en género y número. Fórmula: \"A\" + persona + \"lo/la/los/las\" + verbo; para 'nosotros', \"nos\". Error común: \"A Juan conocí en Quito\"; di \"A Juan lo conocí en Quito\". Consejo: cuando el complemento pasa al principio, el pronombre le recuerda al verbo de quién se trata; para mujeres usa \"las\", no \"les\". Ejemplos: \"A Juan lo conocí en Quito.\", \"A mis vecinas las invité a cenar.\", \"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de, andar, ir + gerundio",
-  "x": "\"estar a punto de\" + infinitivo: casi. \"andar\" + gerundio: actividad dispersa. \"ir\" + gerundio: progresión: \"Anda buscando trabajo.\""
+  "t": "Estar a punto de, andar + gerundio, ir + gerundio",
+  "x": "Algunos verbos añaden un matiz a otro verbo. \"Estar a punto de\" + infinitivo significa 'a un paso de'. \"Andar\" + gerundio (la forma en -ando/-iendo) describe hacer algo de un lado a otro o durante un período. \"Ir\" + gerundio muestra un progreso gradual. Fórmula: verbo + \"de\" + infinitivo, o \"andar/ir\" + gerundio. Error común: \"Estuvo a punto a caerse\"; di \"Estuvo a punto de caerse\". Consejo: \"ir\" = paso a paso, \"andar\" = de acá para allá. Ejemplos: \"Estuvo a punto de caerse.\", \"Anda buscando trabajo.\", \"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "ser y estar en esquemas abstractos",
-  "x": "\"ser de\" + infinitivo: lo que cabe (esperar, admirar). \"estar por\" + infinitivo: sin hacer aún. \"estar en que\": residir en: \"El problema está en que nadie quiere pagar.\""
+  "t": "Ser y estar en esquemas abstractos: es de esperar",
+  "x": "Algunas construcciones fijas con \"ser\" y \"estar\" expresan ideas abstractas. \"Ser de\" + infinitivo indica que algo es de esperar o digno de hacerse; \"estar por\" + infinitivo significa que algo está todavía sin hacer; \"estar en que\" señala dónde reside un problema. Fórmula: \"ser de\" + infinitivo; \"estar por\" + infinitivo; \"estar en que\" + oración. Error común: \"La cena está por hecho\"; di \"La cena está por hacer\". Consejo: \"estar por\" significa 'todavía por'. Ejemplos: \"Eso es de esperar.\", \"La cena está por hacer.\", \"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "haber impersonal con pronombres",
-  "x": "Con \"haber\", el sustantivo ya conocido se sustituye por \"lo, la, los, las\": \"Problemas, los hubo siempre.\" \"Hubo que\" indica obligación general."
+  "t": "Haber impersonal con pronombres: los hubo, hubo que",
+  "x": "El \"haber\" impersonal no tiene sujeto: el sustantivo es complemento directo, así que un sustantivo conocido puede sustituirse por \"lo, la, los, las\", y el verbo queda en singular. Fórmula: sustantivo + clítico + \"haber\" (\"Problemas, los hubo\"); \"hubo que\" + infinitivo significa 'fue necesario'. Error común: \"Hubieron problemas\"; di \"Hubo problemas\". Consejo: aquí \"haber\" nunca va en plural, ni siquiera con sustantivos plurales. Ejemplos: \"Problemas, los hubo siempre.\", \"Hubo que esperar tres horas.\", \"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "Gerundio predicativo y circunstancial",
-  "x": "El gerundio describe lo que hace el objeto percibido (\"Me vio llegando\") o fija la circunstancia temporal o causal (\"Cayendo la noche, regresamos\")."
+  "t": "Gerundio: lo que hace el objeto, o circunstancia",
+  "x": "El gerundio (-ando/-iendo) tiene aquí dos usos. Tras verbos de ver o encontrar, describe lo que el complemento está haciendo en ese momento; al comienzo de la oración, expresa tiempo o causa. Fórmula: verbo + complemento + gerundio; gerundio + sustantivo, + oración principal. Error común: \"Vi a mi profesor caminó por la plaza\"; di \"Vi a mi profesor caminando por la plaza\". Consejo: el gerundio no cambia por género ni número; muestra una acción en curso. Ejemplos: \"Me vio llegando.\", \"Cayendo la noche, regresamos.\", \"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "Sufijos apreciativos",
-  "x": "Aportan actitud: \"-ita\" indica afecto o pequeñez, \"-ucho\" desprecio y \"-ote\" gran tamaño: \"Es un cuartucho, pero la casita es linda.\""
+  "t": "Sufijos apreciativos: -ito, -illo, -ote, -ucho",
+  "x": "Los sufijos añaden una actitud a la palabra. \"-ito\" e \"-illo\" indican pequeñez o cariño, \"-ote\" indica gran tamaño y \"-ucho\" indica desprecio. Fórmula: palabra sin su vocal final + sufijo: \"casa\" da \"casita\", \"cuarto\" da \"cuartucho\", \"grande\" da \"grandote\". Error común: \"una casucha acogedora\" para una casa pequeña y acogedora; di \"una casita acogedora\". Consejo: el mismo sufijo puede ser cariñoso o grosero según el contexto, así que aprende los más comunes como palabras. Ejemplos: \"Es un cuartucho, pero la casita es linda.\", \"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "Afijos y raíces cultas",
-  "x": "Elementos latinos y griegos forman voces cultas: \"in-\" (no), \"-able\", \"poli-\" (muchos), \"-fobia\" (miedo): \"Es una belleza inconmensurable.\""
+  "t": "Afijos y raíces cultos: in-, poli-, -fobia",
+  "x": "El español formal construye muchas palabras con elementos latinos y griegos, así que conocerlos te permite descifrar palabras desconocidas. Fórmula: prefijo + raíz + sufijo: \"in-\" ('no') + \"conmensurable\"; \"poli-\" ('muchos') + \"glota\" ('lengua'); \"claustro\" + \"-fobia\" ('miedo'). Error común: \"agorafobia\" para el miedo a los espacios cerrados; di \"claustrofobia\" (\"agorafobia\" es el miedo a los espacios abiertos). Consejo: muchas coinciden con el inglés, como \"políglota\" y 'polyglot'. Ejemplos: \"Es una belleza inconmensurable.\", \"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "Colocaciones y verbos de apoyo",
-  "x": "Algunos verbos se combinan de forma fija: \"tomar en cuenta\", \"hacer caso\", \"hacer una pregunta\": \"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "Colocaciones y verbos ligeros: tomar en cuenta, hacer caso",
+  "x": "Algunos verbos solo se combinan con ciertos sustantivos, y el verbo suele no ser el que sugeriría el inglés, así que aprende la pareja como una unidad. Fórmula: \"tomar en cuenta\", \"hacer caso (a)\", \"hacer una pregunta\", \"dar lugar a\". Error común: \"Quiero preguntar una pregunta\"; di \"Quiero hacer una pregunta\". Consejo: no traduzcas verbo por verbo: 'heed' es \"hacer caso\" y 'ask a question' es \"hacer una pregunta\". Ejemplos: \"El jefe tomó en cuenta mis sugerencias.\", \"Por favor, haz caso a lo que te dice el médico.\", \"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "Participio absoluto",
-  "x": "\"una vez\" + participio indica lo concluido antes; el participio concuerda con su sustantivo: \"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + participio: secuencia formal",
+  "x": "Un participio puede abrir una oración para decir lo hecho antes de la acción principal. Funciona como adjetivo, así que concuerda en género y número con su sustantivo. Fórmula: \"una vez\" + participio + sustantivo, + oración principal; o participio + sustantivo solo. Error común: \"Una vez firmado los documentos\"; di \"Una vez firmados los documentos\". Consejo: léelo como 'documentos firmados' y concuerda la terminación. Ejemplos: \"Una vez dichas esas palabras, se marchó.\", \"Una vez terminada la reunión, se levantó el acta.\", \"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "Aposición e incisos",
-  "x": "La información añadida va entre comas, a menudo sin artículo: \"Lima, capital de Perú, es una ciudad enorme.\" También valen rayas o paréntesis."
+  "t": "Aposición e incisos entre comas",
+  "x": "Una aposición es un sintagma nominal que explica otro sustantivo; un inciso es un breve comentario dentro de la oración. Ambos van entre dos comas (también sirven las rayas o los paréntesis), y la aposición suele omitir el artículo. Fórmula: sustantivo, + frase explicativa, + verbo. Error común: \"Lima la capital de Perú es enorme\"; di \"Lima, capital de Perú, es enorme\". Consejo: si puedes quitar lo que va entre comas y la oración sigue funcionando, las comas son correctas. Ejemplos: \"Lima, capital de Perú, es una ciudad enorme.\", \"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "Números romanos y cifras grandes",
-  "x": "Los siglos se escriben en romanos: \"el siglo XXI\". \"millón\" lleva \"de\" ante sustantivo. \"un billón\" es un millón de millones, no \"mil millones\"."
+  "t": "Números romanos, siglos y cifras grandes",
+  "x": "Los siglos se escriben con números romanos pero se leen como números: \"el siglo XXI\" se lee \"el siglo veintiuno\". \"Millón\" es un sustantivo, así que lleva \"de\" ante otro sustantivo y tiene el plural \"millones\". Fórmula: \"un millón de\" + sustantivo; \"tres millones de\" + sustantivo; \"mil millones\" = 10^9; \"un billón\" = 10^12. Error común: \"un billón\" para 'a billion' del inglés; di \"mil millones\". Consejo: el \"billón\" español es un millón de millones. Ejemplos: \"Estamos en el siglo XXI.\", \"Hay tres millones de habitantes.\""
  }
 }

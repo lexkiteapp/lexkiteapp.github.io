@@ -840,83 +840,83 @@
   "x": "Sebagian penutur di Spanyol memakai \"la\" atau \"lo\" untuk objek tak langsung. Bentuk baku dan pemakaian di Amerika adalah \"le\": \"La vi ayer y le di el libro.\""
  },
  "voseo-recognition": {
-  "t": "voseo (dikenali)",
-  "x": "Di Argentina, Uruguay, sebagian besar Amerika Tengah, dan lainnya, \"vos\" dipakai sebagai ganti \"tú\": \"sabés\", \"tenés\", \"sos\". Cukup dipahami."
+  "t": "Voseo: mengenali vos sabés, vos tenés",
+  "x": "Voseo memakai \"vos\" ganti \"tú\" di Argentina, Uruguay, Amerika Tengah, dan beberapa wilayah lain. Rumus: kata kerja presens menekankan suku kata terakhir (\"hablás\", \"tenés\", \"vivís\"), dan 'kamu adalah' ialah \"vos sos\". Kesalahan umum: mencampur sistem, seperti \"vos tienes\"; ucapkan \"vos tenés\" atau \"tú tienes\". Tips: untuk sekadar memahami, ubah akhiran ke bentuk tú (\"podés\" = \"puedes\"). Contoh: \"Vos sabés mucho de música.\", \"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmo dan dequeísmo",
-  "x": "Jangan tambah \"de\" setelah verba seperti \"creer\": \"Creo que viene.\" Pertahankan bila verba atau frasa memerlukannya: \"Me di cuenta de que era tarde.\""
+  "t": "Queísmo dan dequeísmo: que vs. de que",
+  "x": "Queísmo menghilangkan \"de\" yang diperlukan; dequeísmo menambahkan yang tidak perlu. Kata kerja berpikir atau berkata (\"creer\", \"pensar\", \"decir\") memakai \"que\" saja, sedangkan ungkapan berbasis \"de\" tetap memakainya. Rumus: kata kerja + \"que\"; \"darse cuenta de que\", \"estar seguro de que\". Kesalahan umum: \"Pienso de que debemos salir\"; ucapkan \"Pienso que debemos salir\". Tips: ubah jadi pertanyaan: \"¿De qué te diste cuenta?\" butuh \"de\", tetapi \"¿Qué piensas?\" tidak. Contoh: \"Creo que viene.\", \"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "Posisi subjek dan fokus",
-  "x": "Subjek boleh setelah verba, terutama bila informasi baru atau ditekankan: \"Llegó tarde Ana.\" \"Primero llegaron ellos.\" Verba tetap sesuai dengannya."
+  "t": "Subjek setelah kata kerja: fokus dan informasi baru",
+  "x": "Dalam bahasa Spanyol, subjek bisa mengikuti kata kerja, terutama untuk informasi baru atau penekanan. Kata kerja tetap menyesuaikan subjek itu. Rumus: kata kerja + subjek (\"Llegó tarde Ana\"); pada \"gustar\" atau \"encantar\", hal yang disukai adalah subjeknya. Kesalahan umum: \"A Marta le encanta las novelas\"; ucapkan \"A Marta le encantan las novelas\". Tips: cari subjek sebenarnya, meski di akhir, dan sesuaikan kata kerja dengannya. Contoh: \"Llegó tarde Ana.\", \"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "Penanda wacana lanjutan",
-  "x": "\"ahora bien\" memperkenalkan keberatan, \"es más\" memperkuat, \"dicho esto\" melanjutkan: \"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "Penanda wacana lanjutan: ahora bien, es más",
+  "x": "Tuturan dan tulisan formal memakai penanda untuk mengarahkan argumen. \"Ahora bien\" menambah keberatan setelah suatu poin, \"es más\" menguatkannya, \"en todo caso\" berarti 'bagaimanapun', dan \"cabe preguntarse\" berarti 'orang bisa bertanya'. Rumus: penanda + koma + klausa baru. Kesalahan umum: memakai \"ahora bien\" untuk 'sekarang juga', seperti \"Ahora bien me voy\"; ucapkan \"Ahora mismo me voy\". Tips: \"ahora bien\" membelokkan argumen, \"es más\" mendorongnya lebih jauh. Contoh: \"Ahora bien, cabe preguntarse si es posible.\", \"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "Ironi dan litotes",
-  "x": "Pujian bisa dengan menyangkal lawannya: \"No está nada mal para un principiante.\" Ironi mengatakan kebalikan maksudnya; nada dan konteks menunjukkannya."
+  "t": "Ironi dan understatement: no está nada mal",
+  "x": "Understatement mengatakan lebih sedikit dari maksudnya, sering dengan menyangkal lawannya; ironi mengatakan kebalikan dari maksudnya, dan nada atau konteks menunjukkannya. Rumus: \"no está nada mal\" = 'itu sangat bagus'; ironi: kata pujian + situasi buruk. Kesalahan umum: mengira \"no está nada mal\" keluhan; itu pujian sungguhan, jadi jawab \"Gracias\". Tips: seperti 'not bad at all' dalam bahasa Inggris, tetapi lebih hangat dalam bahasa Spanyol. Contoh: \"No está nada mal para un principiante.\", \"¡Qué servicio tan rápido!\" (diucapkan setelah menunggu tiga jam, maksudnya sebaliknya)."
  },
  "proverbs-idioms": {
-  "t": "Peribahasa dan idiom",
-  "x": "Peribahasa bersifat tetap; katanya tidak diubah: \"A caballo regalado no se le miran los dientes.\" Peribahasa mengomentari situasi dengan singkat."
+  "t": "Peribahasa dan idiom: ungkapan tetap",
+  "x": "Peribahasa dan idiom adalah ungkapan tetap yang mengomentari situasi dengan sedikit kata, sehingga kata dan urutannya tidak boleh diubah. Rumus: pelajari seluruh ungkapan sebagai satu blok dan pakai saat situasinya cocok. Kesalahan umum: \"A caballo regalado no se miran los dientes\"; ucapkan \"A caballo regalado no se le miran los dientes\". Tips: jangan terjemahkan kata per kata; kaitkan tiap ungkapan dengan situasi, misalnya terlambat. Contoh: \"Más vale tarde que nunca.\", \"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "Variasi kosakata daerah",
-  "x": "Kata sehari-hari berbeda antarnegara. Bus disebut \"camión\" di Meksiko, \"guagua\" di Karibia, \"colectivo\" di Argentina."
+  "t": "Kosakata regional: camión, guagua, colectivo",
+  "x": "Benda sehari-hari yang sama bisa punya nama berbeda di negara-negara berbahasa Spanyol, jadi kenali semuanya meski kamu memakai kata netral. Rumus: benda + wilayah: bus kota = \"camión\" (Meksiko), \"guagua\" (Kuba, Puerto Riko), \"colectivo\" (Argentina), netral \"autobús\". Kesalahan umum: meminta \"camión\" di Argentina, yang berarti 'truk'; ucapkan \"colectivo\". Tips: saat ragu, pakai kata netral dan dengarkan kata setempat. Contoh: \"En México tomo el camión.\", \"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "Kesantunan tak langsung",
-  "x": "Lunakkan permintaan dengan pertanyaan dan kondisional: \"¿Le importaría que cerrara la ventana?\" Setelah \"importaría que\" pakai subjungtif lampau."
+  "t": "Kesantunan tidak langsung: ¿le importaría que...?",
+  "x": "Permintaan yang sangat sopan melunakkan tuntutan dengan pertanyaan, kondisional, dan, saat orang lain bertindak atau kamu minta izin, subjungtif imperfek. Rumus: \"¿Le importaría que\" + subjungtif imperfek (\"cerrara\", \"abriera\")? Kesalahan umum: \"¿Le importaría que cierro la ventana?\"; ucapkan \"¿Le importaría que cerrara la ventana?\". Tips: kondisional ('would') plus subjungtif lampau setara 'would you mind if I closed' dalam bahasa Inggris. Contoh: \"¿Le importaría que cerrara la ventana?\", \"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "Kalimat belah semu",
-  "x": "\"Lo que ... es ...\" menonjolkan bagian akhir: \"Lo que quiero es que me escuches.\" Untuk orang: \"Fue Ana quien llamó.\""
+  "t": "Kalimat pseudo-belah: lo que... es que, fue... quien",
+  "x": "Kalimat pseudo-belah memberi penekanan dengan menaruh bagian kunci di akhir. Pakai \"lo que\" untuk benda dan \"fue\" plus orang plus \"quien\" untuk orang. Rumus: \"Lo que\" + kata kerja + \"es\" + nomina atau klausa \"que\"; \"Fue\" + orang + \"quien\" + kata kerja. Kesalahan umum: \"Lo que quiero es que me escuchas\"; ucapkan \"Lo que quiero es que me escuches\", karena menginginkan membutuhkan subjungtif. Tips: untuk beberapa orang pakai \"fueron\" dan \"quienes\": \"Fueron ellos quienes llamaron\". Contoh: \"Lo que quiero es que me escuches.\", \"Fue Ana quien llamó.\", \"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a + nomina dengan klitik ganda",
-  "x": "Bila objek orang diletakkan di depan dengan \"a\", ulangi dengan klitik: \"A Juan lo conocí en Quito.\" Klitik sesuai gender dan jumlah."
+  "t": "A + nomina dengan klitik berulang: a Juan lo conocí",
+  "x": "Bila objek langsung berupa orang diletakkan di depan dengan \"a\", bahasa Spanyol mengulanginya dengan pronomina klitik sebelum kata kerja. Klitik sesuai gender dan jumlah. Rumus: \"A\" + orang + \"lo/la/los/las\" + kata kerja; untuk 'kami', \"nos\". Kesalahan umum: \"A Juan conocí en Quito\"; ucapkan \"A Juan lo conocí en Quito\". Tips: setelah objek pindah ke depan, pronomina mengingatkan kata kerja siapa dia; untuk perempuan pakai \"las\", bukan \"les\". Contoh: \"A Juan lo conocí en Quito.\", \"A mis vecinas las invité a cenar.\", \"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de, andar, ir + gerundio",
-  "x": "\"estar a punto de\" + infinitif: nyaris. \"andar\" + gerundio: ke sana kemari melakukan. \"ir\" + gerundio: berangsur: \"Anda buscando trabajo.\""
+  "t": "Estar a punto de, andar + gerundio, ir + gerundio",
+  "x": "Beberapa kata kerja menambah nuansa pada kata kerja lain. \"Estar a punto de\" + infinitif berarti 'hampir'. \"Andar\" + gerundio (bentuk -ando/-iendo) menggambarkan melakukan sesuatu di sana-sini atau selama suatu periode. \"Ir\" + gerundio menunjukkan kemajuan bertahap. Rumus: kata kerja + \"de\" + infinitif, atau \"andar/ir\" + gerundio. Kesalahan umum: \"Estuvo a punto a caerse\"; ucapkan \"Estuvo a punto de caerse\". Tips: \"ir\" = selangkah demi selangkah, \"andar\" = berkeliling. Contoh: \"Estuvo a punto de caerse.\", \"Anda buscando trabajo.\", \"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "ser dan estar dalam pola abstrak",
-  "x": "\"ser de\" + infinitif: patut (diduga, dikagumi). \"estar por\" + infinitif: belum dikerjakan. \"estar en que\": terletak pada: \"El problema está en que nadie quiere pagar.\""
+  "t": "Ser dan estar abstrak: es de esperar",
+  "x": "Beberapa pola tetap dengan \"ser\" dan \"estar\" mengungkapkan gagasan abstrak. \"Ser de\" + infinitif menyatakan sesuatu patut diharapkan atau layak dilakukan; \"estar por\" + infinitif berarti masih harus dikerjakan; \"estar en que\" menyatakan letak masalah. Rumus: \"ser de\" + infinitif; \"estar por\" + infinitif; \"estar en que\" + klausa. Kesalahan umum: \"La cena está por hecho\"; ucapkan \"La cena está por hacer\". Tips: \"estar por\" berarti 'belum'. Contoh: \"Eso es de esperar.\", \"La cena está por hacer.\", \"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "haber impersonal dengan pronomina",
-  "x": "Dengan \"haber\", nomina yang sudah diketahui diganti \"lo, la, los, las\": \"Problemas, los hubo siempre.\" \"Hubo que\" berarti orang harus."
+  "t": "Haber impersonal dengan pronomina: los hubo, hubo que",
+  "x": "\"Haber\" impersonal tidak punya subjek: nomina adalah objek langsung, jadi nomina yang sudah dikenal bisa diganti \"lo, la, los, las\", dan kata kerja tetap tunggal. Rumus: nomina + klitik + \"haber\" (\"Problemas, los hubo\"); \"hubo que\" + infinitif berarti 'perlu'. Kesalahan umum: \"Hubieron problemas\"; ucapkan \"Hubo problemas\". Tips: \"haber\" di sini tidak pernah jamak, meski nominanya jamak. Contoh: \"Problemas, los hubo siempre.\", \"Hubo que esperar tres horas.\", \"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "Gerundio: objek dan keadaan",
-  "x": "Gerundio menggambarkan apa yang dilakukan objek yang dilihat (\"Me vio llegando\") atau menyatakan keadaan waktu atau sebab (\"Cayendo la noche, regresamos\")."
+  "t": "Gerundio: apa yang dilakukan objek, atau keadaan",
+  "x": "Gerundio (-ando/-iendo) di sini punya dua kegunaan. Setelah kata kerja melihat atau menemukan, ia menggambarkan apa yang sedang dilakukan objek saat itu; di awal kalimat, ia menyatakan waktu atau sebab. Rumus: kata kerja + objek + gerundio; gerundio + nomina, + klausa utama. Kesalahan umum: \"Vi a mi profesor caminó por la plaza\"; ucapkan \"Vi a mi profesor caminando por la plaza\". Tips: gerundio tidak pernah berubah menurut gender atau jumlah; ia menunjukkan tindakan yang sedang berlangsung. Contoh: \"Me vio llegando.\", \"Cayendo la noche, regresamos.\", \"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "Sufiks bernuansa",
-  "x": "Sufiks menambah sikap: \"-ita\" sayang atau kecil, \"-ucho\" merendahkan, \"-ote\" besar: \"Es un cuartucho, pero la casita es linda.\""
+  "t": "Sufiks apresiatif: -ito, -illo, -ote, -ucho",
+  "x": "Sufiks menambahkan sikap pada kata. \"-ito\" dan \"-illo\" menunjukkan kekecilan atau kasih sayang, \"-ote\" ukuran besar, dan \"-ucho\" penghinaan. Rumus: kata tanpa vokal akhirnya + sufiks: \"casa\" menjadi \"casita\", \"cuarto\" menjadi \"cuartucho\", \"grande\" menjadi \"grandote\". Kesalahan umum: \"una casucha acogedora\" untuk rumah kecil yang nyaman; ucapkan \"una casita acogedora\". Tips: sufiks yang sama bisa hangat atau kasar tergantung konteks, jadi pelajari yang umum sebagai kata. Contoh: \"Es un cuartucho, pero la casita es linda.\", \"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "Imbuhan dan akar ilmiah",
-  "x": "Unsur Latin dan Yunani membentuk kata formal: \"in-\" (tidak), \"-able\", \"poli-\" (banyak), \"-fobia\" (takut): \"Es una belleza inconmensurable.\""
+  "t": "Afiks dan akar terpelajar: in-, poli-, -fobia",
+  "x": "Bahasa Spanyol formal membentuk banyak kata dari unsur Latin dan Yunani, sehingga mengenalinya membantu menguraikan kata asing. Rumus: prefiks + akar + sufiks: \"in-\" ('tidak') + \"conmensurable\"; \"poli-\" ('banyak') + \"glota\" ('lidah'); \"claustro\" + \"-fobia\" ('takut'). Kesalahan umum: \"agorafobia\" untuk takut ruang tertutup; ucapkan \"claustrofobia\" (\"agorafobia\" ialah takut ruang terbuka). Tips: banyak yang mirip bahasa Indonesia, seperti \"políglota\" dan 'poliglot'. Contoh: \"Es una belleza inconmensurable.\", \"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "Kolokasi dan verba ringan",
-  "x": "Sebagian verba berpasangan tetap: \"tomar en cuenta\", \"hacer caso\", \"hacer una pregunta\": \"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "Kolokasi dan kata kerja ringan: tomar en cuenta, hacer caso",
+  "x": "Beberapa kata kerja hanya berpasangan dengan nomina tertentu, dan kata kerjanya sering bukan yang diduga, jadi pelajari pasangannya sebagai satu unit. Rumus: \"tomar en cuenta\", \"hacer caso (a)\", \"hacer una pregunta\", \"dar lugar a\". Kesalahan umum: \"Quiero preguntar una pregunta\"; ucapkan \"Quiero hacer una pregunta\". Tips: jangan terjemahkan per kata: 'mengindahkan' ialah \"hacer caso\" dan 'mengajukan pertanyaan' ialah \"hacer una pregunta\". Contoh: \"El jefe tomó en cuenta mis sugerencias.\", \"Por favor, haz caso a lo que te dice el médico.\", \"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "Partisip absolut",
-  "x": "\"una vez\" + partisip menandai hal yang selesai lebih dulu; partisip sesuai dengan nominanya: \"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + partisip: urutan formal",
+  "x": "Partisip dapat membuka klausa untuk menyatakan apa yang sudah selesai sebelum tindakan utama. Ia berfungsi seperti adjektiva, jadi sesuai gender dan jumlah dengan nominanya. Rumus: \"una vez\" + partisip + nomina, + klausa utama; atau partisip + nomina saja. Kesalahan umum: \"Una vez firmado los documentos\"; ucapkan \"Una vez firmados los documentos\". Tips: baca sebagai 'dokumen ditandatangani', sesuaikan akhiran dengan nomina. Contoh: \"Una vez dichas esas palabras, se marchó.\", \"Una vez terminada la reunión, se levantó el acta.\", \"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "Aposisi dan sisipan",
-  "x": "Informasi tambahan diapit dua koma, sering tanpa artikel: \"Lima, capital de Perú, es una ciudad enorme.\" Tanda pisah atau kurung juga bisa."
+  "t": "Apositif dan sisipan di antara koma",
+  "x": "Apositif adalah frasa nomina yang menjelaskan nomina lain; sisipan adalah komentar singkat di dalam kalimat. Keduanya ditaruh di antara dua koma (tanda pisah atau kurung juga bisa), dan apositif sering menghilangkan artikel. Rumus: nomina, + frasa penjelas, + kata kerja. Kesalahan umum: \"Lima la capital de Perú es enorme\"; ucapkan \"Lima, capital de Perú, es enorme\". Tips: jika bagian di antara koma bisa dihapus dan kalimat tetap benar, komanya sudah tepat. Contoh: \"Lima, capital de Perú, es una ciudad enorme.\", \"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "Angka Romawi dan bilangan besar",
-  "x": "Abad ditulis dengan angka Romawi: \"el siglo XXI\". \"millón\" memakai \"de\" sebelum nomina. \"un billón\" adalah sejuta juta, bukan \"mil millones\"."
+  "t": "Angka Romawi, abad, dan angka besar",
+  "x": "Abad ditulis dengan angka Romawi tetapi dibaca sebagai bilangan: \"el siglo XXI\" dibaca \"el siglo veintiuno\". \"Millón\" adalah nomina, sehingga memakai \"de\" sebelum nomina lain dan berbentuk jamak \"millones\". Rumus: \"un millón de\" + nomina; \"tres millones de\" + nomina; \"mil millones\" = 10^9; \"un billón\" = 10^12. Kesalahan umum: \"un billón\" untuk 'a billion'; ucapkan \"mil millones\". Tips: \"billón\" Spanyol ialah sejuta juta. Contoh: \"Estamos en el siglo XXI.\", \"Hay tres millones de habitantes.\""
  }
 }

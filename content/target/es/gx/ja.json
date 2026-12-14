@@ -840,83 +840,83 @@
   "x": "スペインの一部の話者は間接目的語に\"la\"や\"lo\"を使います。標準および中南米では\"le\"です：\"La vi ayer y le di el libro.\""
  },
  "voseo-recognition": {
-  "t": "voseo（理解用）",
-  "x": "アルゼンチン、ウルグアイ、中米の多くの地域などでは\"tú\"の代わりに\"vos\"を使い、\"sabés\"、\"tenés\"、\"sos\"と言います。理解できれば十分です。"
+  "t": "ボセオ：vos sabés、vos tenés を聞き取る",
+  "x": "アルゼンチン、ウルグアイ、中米などでは \"tú\" の代わりに \"vos\" を使います。公式：現在形の動詞は最後の音節にアクセントが来て（\"hablás\"，\"tenés\"，\"vivís\"），「あなたは〜である」は \"vos sos\" です。よくある間違い：2つの体系を混ぜること（\"vos tienes\"）。\"vos tenés\" か \"tú tienes\" と言いましょう。ヒント：聞き取りだけなら、語尾を tú の形に戻します（\"podés\" = \"puedes\"）。例文：\"Vos sabés mucho de música.\"，\"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmoとdequeísmo",
-  "x": "\"creer\"などの後に\"de\"は入れません：\"Creo que viene.\" 動詞や表現が要求する場合は残します：\"Me di cuenta de que era tarde.\""
+  "t": "Queísmo と dequeísmo：que か de que か",
+  "x": "Queísmo は必要な \"de\" を落とすこと，dequeísmo は不要なものを足すことです。思考や発言の動詞（\"creer\"，\"pensar\"，\"decir\"）は \"que\" だけを取り，\"de\" を含む表現ではそれを残します。公式：動詞 + \"que\"；\"darse cuenta de que\"，\"estar seguro de que\"。よくある間違い：\"Pienso de que debemos salir\"。正しくは \"Pienso que debemos salir\" です。ヒント：疑問文にして確かめます。\"¿De qué te diste cuenta?\" には \"de\" が必要ですが，\"¿Qué piensas?\" には要りません。例文：\"Creo que viene.\"，\"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "主語の位置と焦点",
-  "x": "主語は、新情報や強調の場合などに動詞の後に置けます：\"Llegó tarde Ana.\" \"Primero llegaron ellos.\" 動詞は主語に一致します。"
+  "t": "動詞の後ろの主語：焦点と新情報",
+  "x": "スペイン語では，主語を動詞の後ろに置くことができます。特に新情報のときや強調したいときです。動詞はその主語に一致させます。公式：動詞 + 主語（\"Llegó tarde Ana\"）；\"gustar\" や \"encantar\" では，好まれる物が主語です。よくある間違い：\"A Marta le encanta las novelas\"。正しくは \"A Marta le encantan las novelas\" です。ヒント：最後に来ていても本当の主語を見つけ，動詞をそれに合わせます。例文：\"Llegó tarde Ana.\"，\"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "上級の談話標識",
-  "x": "\"ahora bien\"は留保、\"es más\"は強調、\"dicho esto\"は話の展開です：\"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "高度な談話標識：ahora bien、es más",
+  "x": "改まった話し言葉や書き言葉では，議論を導く標識を使います。\"Ahora bien\" は主張の後に留保を加え，\"es más\" はそれを強め，\"en todo caso\" は「いずれにせよ」，\"cabe preguntarse\" は「問うことができる」の意味です。公式：標識 + コンマ + 新しい節。よくある間違い：\"ahora bien\" を「今すぐ」の意味で使い，\"Ahora bien me voy\" と言うこと。正しくは \"Ahora mismo me voy\" です。ヒント：\"ahora bien\" は議論の向きを変え，\"es más\" はさらに押し進めます。例文：\"Ahora bien, cabe preguntarse si es posible.\"，\"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "皮肉と控えめ表現",
-  "x": "反対を否定して褒められます：\"No está nada mal para un principiante.\" 皮肉は本心と逆を言い、口調と文脈で分かります。"
+  "t": "皮肉と控えめな表現：no está nada mal",
+  "x": "控えめな表現は，言いたいことより少なく言うもので，反対のことを否定して示すことが多いです。皮肉は本心と逆のことを言い，口調や文脈でそれと分かります。公式：\"no está nada mal\" =「とても良い」；皮肉：褒め言葉 + 悪い状況。よくある間違い：\"no está nada mal\" を不満と聞き取ること。これは本当の称賛なので \"Gracias\" と返しましょう。ヒント：英語の 'not bad at all' に似ていますが，スペイン語のほうが温かみがあります。例文：\"No está nada mal para un principiante.\"，\"¡Qué servicio tan rápido!\"（3時間待たされた後に言う，反対の意味）。"
  },
  "proverbs-idioms": {
-  "t": "ことわざと慣用句",
-  "x": "ことわざは形が固定で、語を変えません：\"A caballo regalado no se le miran los dientes.\" 短い言葉で状況を言い表します。"
+  "t": "ことわざと慣用句：決まり文句",
+  "x": "ことわざや慣用句は，状況を少ない言葉で評する決まり文句なので，語や語順を変えることはできません。公式：句全体をひとまとまりとして覚え，状況が合うときに使います。よくある間違い：\"A caballo regalado no se miran los dientes\"。正しくは \"A caballo regalado no se le miran los dientes\" です。ヒント：一語ずつ訳さず，それぞれの句を遅刻などの状況と結びつけて覚えましょう。例文：\"Más vale tarde que nunca.\"，\"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "地域による語彙の違い",
-  "x": "日常語は国によって異なります。バスはメキシコで\"camión\"、カリブで\"guagua\"、アルゼンチンで\"colectivo\"です。"
+  "t": "地域の語彙：camión、guagua、colectivo",
+  "x": "同じ日常のものでも，スペイン語圏の国によって呼び方が違います。自分では中立的な語を使うとしても，聞いて分かるようにしましょう。公式：物 + 地域：市内バス = \"camión\"（メキシコ），\"guagua\"（キューバ，プエルトリコ），\"colectivo\"（アルゼンチン），中立的には \"autobús\"。よくある間違い：アルゼンチンで \"camión\" を頼むこと。そこでは「トラック」の意味です。\"colectivo\" と言いましょう。ヒント：迷ったら中立的な語を使い，現地の言い方に耳を傾けます。例文：\"En México tomo el camión.\"，\"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "間接的な丁寧表現",
-  "x": "疑問文と過去未来で依頼を和らげます：\"¿Le importaría que cerrara la ventana?\" \"importaría que\"の後は接続法過去です。"
+  "t": "間接的な丁寧さ：¿le importaría que...?",
+  "x": "とても丁寧な依頼は，疑問文と条件法で要求を和らげ，他の人が行う場合や許可を求める場合には接続法過去も使います。公式：\"¿Le importaría que\" + 接続法過去（\"cerrara\"，\"abriera\"）？よくある間違い：\"¿Le importaría que cierro la ventana?\"。正しくは \"¿Le importaría que cerrara la ventana?\" です。ヒント：条件法（'would'）と過去の接続法は，英語の 'would you mind if I closed' に対応します。例文：\"¿Le importaría que cerrara la ventana?\"，\"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "擬似分裂文",
-  "x": "\"Lo que ... es ...\"は文末を強調します：\"Lo que quiero es que me escuches.\" 人の場合：\"Fue Ana quien llamó.\""
+  "t": "疑似分裂文：lo que... es que、fue... quien",
+  "x": "疑似分裂文は，重要な部分を最後に置いて強調します。物には \"lo que\"，人には \"fue\" + 人 + \"quien\" を使います。公式：\"Lo que\" + 動詞 + \"es\" + 名詞または \"que\" 節；\"Fue\" + 人 + \"quien\" + 動詞。よくある間違い：\"Lo que quiero es que me escuchas\"。正しくは \"Lo que quiero es que me escuches\" で，望むときは接続法が必要です。ヒント：複数の人には \"fueron\" と \"quienes\" を使います：\"Fueron ellos quienes llamaron\"。例文：\"Lo que quiero es que me escuches.\"，\"Fue Ana quien llamó.\"，\"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a+名詞の代名詞重複",
-  "x": "人の目的語を\"a\"で文頭に出すと代名詞で受け直します：\"A Juan lo conocí en Quito.\" 代名詞は性数一致します。"
+  "t": "a + 名詞と重複する代名詞：a Juan lo conocí",
+  "x": "直接目的語の人が \"a\" を伴って文頭に出るとき，スペイン語は動詞の前に代名詞でそれを繰り返します。この代名詞は性と数が一致します。公式：\"A\" + 人 + \"lo/la/los/las\" + 動詞；「私たち」は \"nos\"。よくある間違い：\"A Juan conocí en Quito\"。正しくは \"A Juan lo conocí en Quito\" です。ヒント：目的語を前に出したら，代名詞が動詞にそれが誰かを思い出させます。女性には \"las\" を使い，\"les\" は使いません。例文：\"A Juan lo conocí en Quito.\"，\"A mis vecinas las invité a cenar.\"，\"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de・andar・ir+gerundio",
-  "x": "\"estar a punto de\"+不定詞は「今にも」。\"andar\"+gerundioは「あれこれしている」。\"ir\"+gerundioは「徐々に」：\"Anda buscando trabajo.\""
+  "t": "Estar a punto de、andar + 現在分詞、ir + 現在分詞",
+  "x": "ある動詞は，別の動詞にニュアンスを加えます。\"Estar a punto de\" + 不定詞は「まさに〜しようとしている」の意味です。\"Andar\" + 現在分詞（-ando/-iendo の形）は，あちこちで，またはある期間にわたって何かをすることを表します。\"Ir\" + 現在分詞は徐々に進むことを示します。公式：動詞 + \"de\" + 不定詞，または \"andar/ir\" + 現在分詞。よくある間違い：\"Estuvo a punto a caerse\"。正しくは \"Estuvo a punto de caerse\" です。ヒント：\"ir\" = 少しずつ，\"andar\" = あちこち。例文：\"Estuvo a punto de caerse.\"，\"Anda buscando trabajo.\"，\"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "抽象的な構文のserとestar",
-  "x": "\"ser de\"+不定詞は「〜されて当然」、\"estar por\"+不定詞は「これから」、\"estar en que\"は「〜にある」：\"El problema está en que nadie quiere pagar.\""
+  "t": "抽象的な構文での ser と estar：es de esperar",
+  "x": "\"ser\" と \"estar\" を使ったいくつかの決まった構文は，抽象的な意味を表します。\"Ser de\" + 不定詞は，予想されることやする価値があることを表し，\"estar por\" + 不定詞はまだ行われていないことを表し，\"estar en que\" は問題がどこにあるかを示します。公式：\"ser de\" + 不定詞；\"estar por\" + 不定詞；\"estar en que\" + 節。よくある間違い：\"La cena está por hecho\"。正しくは \"La cena está por hacer\" です。ヒント：\"estar por\" は「まだ〜していない」の意味です。例文：\"Eso es de esperar.\"，\"La cena está por hacer.\"，\"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "非人称haberと代名詞",
-  "x": "\"haber\"では既出の名詞を\"lo, la, los, las\"で受けます：\"Problemas, los hubo siempre.\" \"Hubo que\"は「〜しなければならなかった」。"
+  "t": "代名詞を伴う無人称 haber：los hubo、hubo que",
+  "x": "無人称の \"haber\" には主語がありません。名詞は直接目的語なので，既知の名詞は \"lo, la, los, las\" で置き換えられ，動詞は単数のままです。公式：名詞 + 代名詞 + \"haber\"（\"Problemas, los hubo\"）；\"hubo que\" + 不定詞は「〜する必要があった」の意味です。よくある間違い：\"Hubieron problemas\"。正しくは \"Hubo problemas\" です。ヒント：ここでの \"haber\" は，複数名詞でも複数形になりません。例文：\"Problemas, los hubo siempre.\"，\"Hubo que esperar tres horas.\"，\"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "gerundioの目的語用法と状況用法",
-  "x": "知覚される目的語の動作（\"Me vio llegando\"）や、時や理由の状況（\"Cayendo la noche, regresamos\"）を表します。"
+  "t": "現在分詞：目的語の動作，または状況",
+  "x": "現在分詞（-ando/-iendo）には，ここで2つの用法があります。見る・見つける動詞の後では，目的語がその時していることを描写し，文頭では時や原因を表します。公式：動詞 + 目的語 + 現在分詞；現在分詞 + 名詞，+ 主節。よくある間違い：\"Vi a mi profesor caminó por la plaza\"。正しくは \"Vi a mi profesor caminando por la plaza\" です。ヒント：現在分詞は性・数で変化せず，進行中の動作を表します。例文：\"Me vio llegando.\"，\"Cayendo la noche, regresamos.\"，\"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "評価を表す接尾辞",
-  "x": "接尾辞は気持ちを添えます：\"-ita\"は愛着や小ささ、\"-ucho\"は軽蔑、\"-ote\"は大きさ：\"Es un cuartucho, pero la casita es linda.\""
+  "t": "評価の接尾辞：-ito、-illo、-ote、-ucho",
+  "x": "接尾辞は語に話し手の態度を加えます。\"-ito\" と \"-illo\" は小ささや親しみを，\"-ote\" は大きさを，\"-ucho\" は軽蔑を表します。公式：語末の母音を除いた語 + 接尾辞：\"casa\" は \"casita\"，\"cuarto\" は \"cuartucho\"，\"grande\" は \"grandote\" になります。よくある間違い：居心地のよい小さな家を \"una casucha acogedora\" と言うこと。正しくは \"una casita acogedora\" です。ヒント：同じ接尾辞でも文脈で温かくも失礼にもなるので，よく使うものは単語として覚えましょう。例文：\"Es un cuartucho, pero la casita es linda.\"，\"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "学術的な接辞と語根",
-  "x": "ラテン語・ギリシャ語の要素が硬い語を作ります：\"in-\"（否定）、\"-able\"、\"poli-\"（多）、\"-fobia\"（恐怖）：\"Es una belleza inconmensurable.\""
+  "t": "学術的な接辞と語根：in-、poli-、-fobia",
+  "x": "改まったスペイン語には，ラテン語やギリシャ語の要素からできた語が多いので，それを知っていれば見慣れない語も読み解けます。公式：接頭辞 + 語根 + 接尾辞：\"in-\"（「否定」）+ \"conmensurable\"；\"poli-\"（「多くの」）+ \"glota\"（「舌」）；\"claustro\" + \"-fobia\"（「恐怖」）。よくある間違い：閉所への恐怖を \"agorafobia\" と言うこと。正しくは \"claustrofobia\" です（\"agorafobia\" は広場への恐怖）。ヒント：英語と共通するものが多く，\"políglota\" と 'polyglot' がその例です。例文：\"Es una belleza inconmensurable.\"，\"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "コロケーションと機能動詞",
-  "x": "動詞と名詞の決まった結びつきがあります：\"tomar en cuenta\"、\"hacer caso\"、\"hacer una pregunta\"：\"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "コロケーションと軽動詞：tomar en cuenta、hacer caso",
+  "x": "動詞によっては特定の名詞としか結びつかず，英語から連想する動詞とは違うことも多いので，その組み合わせをひとまとまりで覚えます。公式：\"tomar en cuenta\"，\"hacer caso (a)\"，\"hacer una pregunta\"，\"dar lugar a\"。よくある間違い：\"Quiero preguntar una pregunta\"。正しくは \"Quiero hacer una pregunta\" です。ヒント：動詞ごとに訳さないこと。'heed' は \"hacer caso\"，'ask a question' は \"hacer una pregunta\" です。例文：\"El jefe tomó en cuenta mis sugerencias.\"，\"Por favor, haz caso a lo que te dice el médico.\"，\"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "独立分詞構文",
-  "x": "\"una vez\"+過去分詞は先に完了した事柄を表し、分詞は名詞に一致します：\"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + 過去分詞：改まった前後関係",
+  "x": "過去分詞は節の頭に置いて，主な動作の前にすでに済んだことを表せます。形容詞のように働くので，名詞と性・数が一致します。公式：\"una vez\" + 過去分詞 + 名詞，+ 主節；または過去分詞 + 名詞だけ。よくある間違い：\"Una vez firmado los documentos\"。正しくは \"Una vez firmados los documentos\" です。ヒント：「書類が署名された」と読み，語尾を名詞に合わせます。例文：\"Una vez dichas esas palabras, se marchó.\"，\"Una vez terminada la reunión, se levantó el acta.\"，\"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "同格と挿入句",
-  "x": "補足情報は二つのコンマで挟み、冠詞を省くことが多いです：\"Lima, capital de Perú, es una ciudad enorme.\" ダッシュや括弧も使えます。"
+  "t": "同格と，コンマに挟まれた挿入句",
+  "x": "同格は別の名詞を説明する名詞句で，挿入句は文中の短いコメントです。どちらも2つのコンマの間に置き（ダッシュやかっこも使えます），同格では冠詞がよく省かれます。公式：名詞，+ 説明の句，+ 動詞。よくある間違い：\"Lima la capital de Perú es enorme\"。正しくは \"Lima, capital de Perú, es enorme\" です。ヒント：コンマの間を取り除いても文が成り立つなら，コンマの使い方は正しいです。例文：\"Lima, capital de Perú, es una ciudad enorme.\"，\"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "ローマ数字と大きな数",
-  "x": "世紀はローマ数字で書きます：\"el siglo XXI\"。\"millón\"は名詞の前に\"de\"が必要です。\"un billón\"は1兆で、\"mil millones\"ではありません。"
+  "t": "ローマ数字，世紀，大きな数",
+  "x": "世紀はローマ数字で書きますが，数として読みます。\"el siglo XXI\" は \"el siglo veintiuno\" と読みます。\"Millón\" は名詞なので，別の名詞の前では \"de\" を取り，複数形は \"millones\" です。公式：\"un millón de\" + 名詞；\"tres millones de\" + 名詞；\"mil millones\" = 10^9；\"un billón\" = 10^12。よくある間違い：英語の 'a billion' の意味で \"un billón\" と言うこと。正しくは \"mil millones\" です。ヒント：スペイン語の \"billón\" は百万の百万倍です。例文：\"Estamos en el siglo XXI.\"，\"Hay tres millones de habitantes.\""
  }
 }

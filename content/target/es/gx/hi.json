@@ -840,83 +840,83 @@
   "x": "स्पेन के कुछ वक्ता अप्रत्यक्ष कर्म के लिए \"la\" या \"lo\" बोलते हैं। मानक और अमेरिकी प्रयोग \"le\" है: \"La vi ayer y le di el libro.\""
  },
  "voseo-recognition": {
-  "t": "voseo (पहचान)",
-  "x": "अर्जेंटीना, उरुग्वे, मध्य अमेरिका के बड़े भाग आदि में \"tú\" की जगह \"vos\" चलता है: \"sabés\", \"tenés\", \"sos\"। बस समझना काफ़ी है।"
+  "t": "Voseo: vos sabés, vos tenés पहचानना",
+  "x": "Voseo में अर्जेंटीना, उरुग्वे, मध्य अमेरिका और कुछ अन्य क्षेत्रों में \"tú\" की जगह \"vos\" चलता है। सूत्र: वर्तमान काल की क्रियाओं में अंतिम अक्षर पर बल पड़ता है (\"hablás\", \"tenés\", \"vivís\") और 'तुम हो' के लिए \"vos sos\"। आम गलती: दोनों प्रणालियाँ मिलाना, जैसे \"vos tienes\"; कहें \"vos tenés\" या \"tú tienes\"। सुझाव: केवल पहचानने के लिए अंत को tú रूप में बदल लें (\"podés\" = \"puedes\")। उदाहरण: \"Vos sabés mucho de música.\", \"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmo और dequeísmo",
-  "x": "\"creer\" जैसी क्रियाओं के बाद \"de\" नहीं जोड़ते: \"Creo que viene.\" जहाँ क्रिया या वाक्यांश माँगे, वहाँ रखें: \"Me di cuenta de que era tarde.\""
+  "t": "Queísmo और dequeísmo: que बनाम de que",
+  "x": "Queísmo में ज़रूरी \"de\" छूट जाता है; dequeísmo में अनावश्यक de जुड़ जाता है। सोचने या कहने की क्रियाएँ (\"creer\", \"pensar\", \"decir\") सिर्फ़ \"que\" लेती हैं, जबकि \"de\" पर बने मुहावरों में de रहता है। सूत्र: क्रिया + \"que\"; \"darse cuenta de que\", \"estar seguro de que\"। आम गलती: \"Pienso de que debemos salir\"; कहें \"Pienso que debemos salir\"। सुझाव: इसे प्रश्न बना लें: \"¿De qué te diste cuenta?\" में \"de\" चाहिए, पर \"¿Qué piensas?\" में नहीं। उदाहरण: \"Creo que viene.\", \"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "कर्ता का स्थान और फ़ोकस",
-  "x": "कर्ता क्रिया के बाद आ सकता है, खासकर जब वह नई जानकारी हो या उस पर ज़ोर हो: \"Llegó tarde Ana.\" \"Primero llegaron ellos.\" क्रिया फिर भी उसी के अनुसार रहती है।"
+  "t": "क्रिया के बाद कर्ता: ज़ोर और नई सूचना",
+  "x": "स्पेनिश में कर्ता क्रिया के बाद आ सकता है, खासकर जब वह नई सूचना हो या उस पर ज़ोर देना हो। क्रिया फिर भी उसी कर्ता के अनुसार चलती है। सूत्र: क्रिया + कर्ता (\"Llegó tarde Ana\"); \"gustar\" या \"encantar\" के साथ पसंद की गई चीज़ ही कर्ता होती है। आम गलती: \"A Marta le encanta las novelas\"; कहें \"A Marta le encantan las novelas\"। सुझाव: असली कर्ता खोजें, भले वह अंत में हो, और क्रिया उसी से मिलाएँ। उदाहरण: \"Llegó tarde Ana.\", \"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "उन्नत विमर्श-सूचक",
-  "x": "\"ahora bien\" आपत्ति या शर्त लाता है, \"es más\" बात को मज़बूत करता है, \"dicho esto\" आगे बढ़ाता है: \"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "उन्नत संबंध-सूचक: ahora bien, es más",
+  "x": "औपचारिक भाषण और लेखन में तर्क को दिशा देने के लिए ऐसे संकेतक चलते हैं। \"Ahora bien\" किसी बात के बाद आपत्ति जोड़ता है, \"es más\" उसे और मज़बूत करता है, \"en todo caso\" का अर्थ है 'किसी भी हाल में' और \"cabe preguntarse\" का अर्थ है 'पूछा जा सकता है'। सूत्र: संकेतक + अल्पविराम + नया उपवाक्य। आम गलती: \"ahora bien\" को 'अभी' के अर्थ में लेना, जैसे \"Ahora bien me voy\"; कहें \"Ahora mismo me voy\"। सुझाव: \"ahora bien\" तर्क को मोड़ता है, \"es más\" उसे आगे बढ़ाता है। उदाहरण: \"Ahora bien, cabe preguntarse si es posible.\", \"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "व्यंग्य और अल्पोक्ति",
-  "x": "उलटी बात को नकारकर तारीफ़ होती है: \"No está nada mal para un principiante.\" व्यंग्य में कहा हुआ आशय से उलटा होता है; लहजा और प्रसंग बताते हैं।"
+  "t": "व्यंग्य और अल्पोक्ति: no está nada mal",
+  "x": "अल्पोक्ति में मतलब से कम कहा जाता है, अक्सर उलटी बात को नकारकर; व्यंग्य में मतलब का उलटा कहा जाता है, और लहजा या संदर्भ उसे बताता है। सूत्र: \"no está nada mal\" = 'बहुत अच्छा है'; व्यंग्य: प्रशंसा का शब्द + बुरी स्थिति। आम गलती: \"no está nada mal\" को शिकायत समझना; यह सच्ची प्रशंसा है, इसलिए जवाब दें \"Gracias\"। सुझाव: यह अंग्रेज़ी 'not bad at all' जैसा है, पर स्पेनिश में अधिक आत्मीय। उदाहरण: \"No está nada mal para un principiante.\", \"¡Qué servicio tan rápido!\" (तीन घंटे इंतज़ार के बाद, उलटे अर्थ में)।"
  },
  "proverbs-idioms": {
-  "t": "कहावतें और मुहावरे",
-  "x": "कहावतें तय होती हैं, उनके शब्द नहीं बदलते: \"A caballo regalado no se le miran los dientes.\" वे थोड़े शब्दों में स्थिति पर टिप्पणी करती हैं।"
+  "t": "कहावतें और मुहावरे: स्थिर उक्तियाँ",
+  "x": "कहावतें और मुहावरे स्थिर उक्तियाँ हैं जो थोड़े शब्दों में स्थिति पर टिप्पणी करती हैं, इसलिए उनके शब्द या क्रम नहीं बदल सकते। सूत्र: पूरी उक्ति को एक खंड की तरह सीखें और स्थिति मेल खाने पर प्रयोग करें। आम गलती: \"A caballo regalado no se miran los dientes\"; कहें \"A caballo regalado no se le miran los dientes\"। सुझाव: शब्द-दर-शब्द अनुवाद न करें; हर उक्ति को किसी स्थिति से जोड़ें, जैसे देर से आना। उदाहरण: \"Más vale tarde que nunca.\", \"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "क्षेत्रीय शब्द-भेद",
-  "x": "रोज़ के शब्द देश के हिसाब से बदलते हैं। बस को मेक्सिको में \"camión\", कैरिबियन में \"guagua\" और अर्जेंटीना में \"colectivo\" कहते हैं।"
+  "t": "क्षेत्रीय शब्दावली: camión, guagua, colectivo",
+  "x": "एक ही रोज़मर्रा की चीज़ के स्पेनिश-भाषी देशों में अलग नाम हो सकते हैं, इसलिए खुद तटस्थ शब्द बोलें तब भी उन्हें पहचानना सीखें। सूत्र: चीज़ + क्षेत्र: शहरी बस = \"camión\" (मेक्सिको), \"guagua\" (क्यूबा, प्वेर्तो रीको), \"colectivo\" (अर्जेंटीना), तटस्थ \"autobús\"। आम गलती: अर्जेंटीना में \"camión\" माँगना, जहाँ इसका अर्थ 'ट्रक' है; कहें \"colectivo\"। सुझाव: संदेह हो तो तटस्थ शब्द बोलें और स्थानीय शब्द सुनें। उदाहरण: \"En México tomo el camión.\", \"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "परोक्ष शिष्टता",
-  "x": "प्रश्न और कंडीशनल से निवेदन नरम होता है: \"¿Le importaría que cerrara la ventana?\" \"importaría que\" के बाद सब्जंक्टिव भूतकाल आता है।"
+  "t": "अप्रत्यक्ष विनम्रता: ¿le importaría que...?",
+  "x": "बहुत विनम्र अनुरोध माँग को प्रश्न, conditional और, जब कोई और काम करे या अनुमति माँगी जाए, imperfect subjunctive से नरम करते हैं। सूत्र: \"¿Le importaría que\" + imperfect subjunctive (\"cerrara\", \"abriera\")? आम गलती: \"¿Le importaría que cierro la ventana?\"; कहें \"¿Le importaría que cerrara la ventana?\"। सुझाव: conditional ('would') और भूतकालिक subjunctive अंग्रेज़ी 'would you mind if I closed' से मेल खाते हैं। उदाहरण: \"¿Le importaría que cerrara la ventana?\", \"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "छद्म-विभक्त वाक्य",
-  "x": "\"Lo que ... es ...\" वाक्य के अंत पर ज़ोर देता है: \"Lo que quiero es que me escuches.\" व्यक्ति के लिए: \"Fue Ana quien llamó.\""
+  "t": "Pseudo-cleft वाक्य: lo que... es que, fue... quien",
+  "x": "Pseudo-cleft वाक्य मुख्य भाग को अंत में रखकर ज़ोर देते हैं। चीज़ों के लिए \"lo que\" और व्यक्तियों के लिए \"fue\" + व्यक्ति + \"quien\" चलता है। सूत्र: \"Lo que\" + क्रिया + \"es\" + संज्ञा या \"que\" उपवाक्य; \"Fue\" + व्यक्ति + \"quien\" + क्रिया। आम गलती: \"Lo que quiero es que me escuchas\"; कहें \"Lo que quiero es que me escuches\", क्योंकि चाहने के साथ subjunctive आता है। सुझाव: कई लोगों के लिए \"fueron\" और \"quienes\": \"Fueron ellos quienes llamaron\"। उदाहरण: \"Lo que quiero es que me escuches.\", \"Fue Ana quien llamó.\", \"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a + संज्ञा और दोहरा सर्वनाम",
-  "x": "व्यक्ति-कर्म \"a\" के साथ आगे आए तो सर्वनाम से दोहराते हैं: \"A Juan lo conocí en Quito.\" सर्वनाम लिंग और वचन में मेल खाता है।"
+  "t": "A + संज्ञा और दोहराया सर्वनाम: a Juan lo conocí",
+  "x": "जब व्यक्ति-वाचक सीधा कर्म \"a\" के साथ आगे आता है, तो स्पेनिश क्रिया से पहले क्लिटिक सर्वनाम से उसे दोहराती है। क्लिटिक लिंग और वचन से मेल खाता है। सूत्र: \"A\" + व्यक्ति + \"lo/la/los/las\" + क्रिया; 'हमें' के लिए \"nos\"। आम गलती: \"A Juan conocí en Quito\"; कहें \"A Juan lo conocí en Quito\"। सुझाव: कर्म आगे आ जाए तो सर्वनाम क्रिया को याद दिलाता है कि वह कौन है; स्त्रियों के लिए \"las\", \"les\" नहीं। उदाहरण: \"A Juan lo conocí en Quito.\", \"A mis vecinas las invité a cenar.\", \"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de, andar, ir + gerundio",
-  "x": "\"estar a punto de\" + इनफ़िनिटिव: होने ही वाला। \"andar\" + gerundio: इधर-उधर करते रहना। \"ir\" + gerundio: धीरे-धीरे: \"Anda buscando trabajo.\""
+  "t": "Estar a punto de, andar + gerund, ir + gerund",
+  "x": "कुछ क्रियाएँ दूसरी क्रिया में सूक्ष्म अर्थ जोड़ती हैं। \"Estar a punto de\" + infinitive का अर्थ है 'करने ही वाला'। \"Andar\" + gerund (-ando/-iendo रूप) यहाँ-वहाँ या किसी अवधि में कुछ करना बताता है। \"Ir\" + gerund धीरे-धीरे प्रगति दिखाता है। सूत्र: क्रिया + \"de\" + infinitive, या \"andar/ir\" + gerund। आम गलती: \"Estuvo a punto a caerse\"; कहें \"Estuvo a punto de caerse\"। सुझाव: \"ir\" = कदम-दर-कदम, \"andar\" = इधर-उधर। उदाहरण: \"Estuvo a punto de caerse.\", \"Anda buscando trabajo.\", \"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "अमूर्त ढाँचों में ser और estar",
-  "x": "\"ser de\" + इनफ़िनिटिव: (अपेक्षा, प्रशंसा) के योग्य। \"estar por\" + इनफ़िनिटिव: अभी बाक़ी। \"estar en que\": इसमें निहित: \"El problema está en que nadie quiere pagar.\""
+  "t": "अमूर्त रूपों में ser और estar: es de esperar",
+  "x": "\"ser\" और \"estar\" के कुछ स्थिर रूप अमूर्त विचार व्यक्त करते हैं। \"Ser de\" + infinitive बताता है कि कुछ अपेक्षित या करने योग्य है; \"estar por\" + infinitive का अर्थ है अभी करना बाकी है; \"estar en que\" बताता है कि समस्या कहाँ है। सूत्र: \"ser de\" + infinitive; \"estar por\" + infinitive; \"estar en que\" + उपवाक्य। आम गलती: \"La cena está por hecho\"; कहें \"La cena está por hacer\"। सुझाव: \"estar por\" का अर्थ है 'अभी होना बाकी'। उदाहरण: \"Eso es de esperar.\", \"La cena está por hacer.\", \"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "निर्वैयक्तिक haber और सर्वनाम",
-  "x": "\"haber\" के साथ ज्ञात संज्ञा की जगह \"lo, la, los, las\" आते हैं: \"Problemas, los hubo siempre.\" \"Hubo que\" यानी करना पड़ा।"
+  "t": "सर्वनाम के साथ अवैयक्तिक haber: los hubo, hubo que",
+  "x": "अवैयक्तिक \"haber\" का कोई कर्ता नहीं होता: संज्ञा सीधा कर्म है, इसलिए ज्ञात संज्ञा को \"lo, la, los, las\" से बदला जा सकता है, और क्रिया एकवचन रहती है। सूत्र: संज्ञा + क्लिटिक + \"haber\" (\"Problemas, los hubo\"); \"hubo que\" + infinitive का अर्थ है 'ज़रूरी था'। आम गलती: \"Hubieron problemas\"; कहें \"Hubo problemas\"। सुझाव: यहाँ \"haber\" बहुवचन संज्ञाओं के साथ भी कभी बहुवचन नहीं लेता। उदाहरण: \"Problemas, los hubo siempre.\", \"Hubo que esperar tres horas.\", \"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "gerundio: कर्म और परिस्थिति",
-  "x": "यह देखे गए कर्म की क्रिया बताता है (\"Me vio llegando\") या समय अथवा कारण की परिस्थिति (\"Cayendo la noche, regresamos\")।"
+  "t": "Gerund: कर्म क्या कर रहा है, या परिस्थिति",
+  "x": "Gerund (-ando/-iendo) के यहाँ दो प्रयोग हैं। देखने या पाने की क्रियाओं के बाद वह बताता है कि कर्म उस क्षण क्या कर रहा है; वाक्य के आरंभ में वह समय या कारण देता है। सूत्र: क्रिया + कर्म + gerund; gerund + संज्ञा, + मुख्य उपवाक्य। आम गलती: \"Vi a mi profesor caminó por la plaza\"; कहें \"Vi a mi profesor caminando por la plaza\"। सुझाव: gerund लिंग या वचन से नहीं बदलता; वह चल रही क्रिया दिखाता है। उदाहरण: \"Me vio llegando.\", \"Cayendo la noche, regresamos.\", \"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "भाव जताने वाले प्रत्यय",
-  "x": "प्रत्यय रवैया जोड़ते हैं: \"-ita\" स्नेह या छोटापन, \"-ucho\" तिरस्कार, \"-ote\" बड़ा आकार: \"Es un cuartucho, pero la casita es linda.\""
+  "t": "भावबोधक प्रत्यय: -ito, -illo, -ote, -ucho",
+  "x": "प्रत्यय शब्द में भाव जोड़ते हैं। \"-ito\" और \"-illo\" छोटेपन या स्नेह के लिए, \"-ote\" बड़े आकार के लिए और \"-ucho\" तिरस्कार के लिए हैं। सूत्र: अंतिम स्वर हटाया शब्द + प्रत्यय: \"casa\" से \"casita\", \"cuarto\" से \"cuartucho\", \"grande\" से \"grandote\"। आम गलती: आरामदेह छोटे घर के लिए \"una casucha acogedora\"; कहें \"una casita acogedora\"। सुझाव: वही प्रत्यय संदर्भ से स्नेहपूर्ण या अपमानजनक हो सकता है, इसलिए आम रूपों को शब्द की तरह सीखें। उदाहरण: \"Es un cuartucho, pero la casita es linda.\", \"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "विद्वत् प्रत्यय और धातु",
-  "x": "लैटिन और यूनानी अंश औपचारिक शब्द बनाते हैं: \"in-\" (नहीं), \"-able\", \"poli-\" (अनेक), \"-fobia\" (भय): \"Es una belleza inconmensurable.\""
+  "t": "विद्वत्तापूर्ण उपसर्ग और मूल: in-, poli-, -fobia",
+  "x": "औपचारिक स्पेनिश में बहुत से शब्द लैटिन और यूनानी अंशों से बनते हैं, इसलिए इन्हें जानने से अनजाने शब्द समझ आते हैं। सूत्र: उपसर्ग + मूल + प्रत्यय: \"in-\" ('नहीं') + \"conmensurable\"; \"poli-\" ('बहुत') + \"glota\" ('जीभ'); \"claustro\" + \"-fobia\" ('डर')। आम गलती: बंद जगहों के डर के लिए \"agorafobia\"; कहें \"claustrofobia\" (\"agorafobia\" खुली जगहों का डर है)। सुझाव: कई अंग्रेज़ी से मिलते हैं, जैसे \"políglota\" और 'polyglot'। उदाहरण: \"Es una belleza inconmensurable.\", \"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "सह-प्रयोग और सहायक क्रियाएँ",
-  "x": "कुछ क्रियाएँ तय संज्ञाओं के साथ चलती हैं: \"tomar en cuenta\", \"hacer caso\", \"hacer una pregunta\": \"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "सहप्रयोग और हल्की क्रियाएँ: tomar en cuenta, hacer caso",
+  "x": "कुछ क्रियाएँ केवल कुछ संज्ञाओं के साथ आती हैं, और क्रिया अक्सर वह नहीं होती जो अंग्रेज़ी सुझाए, इसलिए जोड़ी को एक इकाई की तरह सीखें। सूत्र: \"tomar en cuenta\", \"hacer caso (a)\", \"hacer una pregunta\", \"dar lugar a\"। आम गलती: \"Quiero preguntar una pregunta\"; कहें \"Quiero hacer una pregunta\"। सुझाव: क्रिया-दर-क्रिया अनुवाद न करें: 'heed' है \"hacer caso\" और 'ask a question' है \"hacer una pregunta\"। उदाहरण: \"El jefe tomó en cuenta mis sugerencias.\", \"Por favor, haz caso a lo que te dice el médico.\", \"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "स्वतंत्र पार्टिसिपल",
-  "x": "\"una vez\" + पार्टिसिपल पहले पूरा हुआ काम बताता है; पार्टिसिपल अपनी संज्ञा के अनुसार होता है: \"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + participle: औपचारिक क्रम",
+  "x": "भूतकालिक कृदंत (participle) उपवाक्य खोलकर बता सकता है कि मुख्य क्रिया से पहले क्या हो चुका है। वह विशेषण की तरह चलता है, इसलिए संज्ञा के लिंग और वचन से मेल खाता है। सूत्र: \"una vez\" + participle + संज्ञा, + मुख्य उपवाक्य; या केवल participle + संज्ञा। आम गलती: \"Una vez firmado los documentos\"; कहें \"Una vez firmados los documentos\"। सुझाव: इसे 'हस्ताक्षरित दस्तावेज़' की तरह पढ़ें और अंत संज्ञा से मिलाएँ। उदाहरण: \"Una vez dichas esas palabras, se marchó.\", \"Una vez terminada la reunión, se levantó el acta.\", \"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "समानाधिकरण और अंतर्वेशन",
-  "x": "अतिरिक्त जानकारी दो अल्पविरामों के बीच आती है, अक्सर बिना आर्टिकल: \"Lima, capital de Perú, es una ciudad enorme.\" डैश या कोष्ठक भी चलते हैं।"
+  "t": "समानाधिकरण और अल्पविरामों के बीच अंतःवाक्य",
+  "x": "Apposition ऐसा संज्ञा-पदबंध है जो दूसरी संज्ञा को समझाता है; parenthetical वाक्य के भीतर छोटी टिप्पणी है। दोनों दो अल्पविरामों के बीच आते हैं (डैश या कोष्ठक भी चलते हैं), और apposition में अक्सर article हट जाता है। सूत्र: संज्ञा, + समझाने वाला पदबंध, + क्रिया। आम गलती: \"Lima la capital de Perú es enorme\"; कहें \"Lima, capital de Perú, es enorme\"। सुझाव: अल्पविरामों के बीच का भाग हटाने पर भी वाक्य ठीक रहे, तो अल्पविराम सही हैं। उदाहरण: \"Lima, capital de Perú, es una ciudad enorme.\", \"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "रोमन अंक और बड़ी संख्याएँ",
-  "x": "सदियाँ रोमन अंकों में लिखते हैं: \"el siglo XXI\"। संज्ञा से पहले \"millón\" के साथ \"de\" लगता है। \"un billón\" दस लाख का दस लाख गुना है, \"mil millones\" नहीं।"
+  "t": "रोमन अंक, शताब्दियाँ और बड़ी संख्याएँ",
+  "x": "शताब्दियाँ रोमन अंकों में लिखी जाती हैं पर संख्या की तरह पढ़ी जाती हैं: \"el siglo XXI\" को \"el siglo veintiuno\" पढ़ते हैं। \"Millón\" संज्ञा है, इसलिए दूसरी संज्ञा से पहले \"de\" लेता है और बहुवचन \"millones\" है। सूत्र: \"un millón de\" + संज्ञा; \"tres millones de\" + संज्ञा; \"mil millones\" = 10^9; \"un billón\" = 10^12। आम गलती: 'एक अरब' के लिए \"un billón\"; कहें \"mil millones\"। सुझाव: स्पेनिश \"billón\" दस लाख गुना दस लाख है। उदाहरण: \"Estamos en el siglo XXI.\", \"Hay tres millones de habitantes.\""
  }
 }
