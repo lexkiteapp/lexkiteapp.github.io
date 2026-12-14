@@ -3237,6 +3237,3542 @@
      ]
     }
    ]
+  },
+  {
+   "id": "pt-medico",
+   "kind": "story",
+   "cefr": "A2",
+   "em": "🩺",
+   "title": "No médico",
+   "titleTr": {
+    "en": "At the doctor's",
+    "vi": "Ở phòng khám",
+    "es": "En el médico",
+    "fr": "Chez le médecin",
+    "de": "Beim Arzt",
+    "id": "Di dokter",
+    "th": "ที่หาหมอ",
+    "zh": "看医生",
+    "ja": "病院で",
+    "ko": "병원에서",
+    "hi": "डॉक्टर के पास",
+    "ar": "عند الطبيب",
+    "ru": "У врача",
+    "tr": "Doktorda"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "pt": "Bom dia, senhora. O que a senhora sente?",
+     "tr": {
+      "en": "Good morning, ma'am. What are you feeling?",
+      "vi": "Chào chị. Chị thấy trong người thế nào?",
+      "es": "Buenos días, señora. ¿Qué siente usted?",
+      "fr": "Bonjour, madame. Qu'est-ce que vous ressentez ?",
+      "de": "Guten Morgen. Was für Beschwerden haben Sie?",
+      "id": "Selamat pagi, Bu. Apa yang Anda rasakan?",
+      "th": "สวัสดีตอนเช้าครับ คุณรู้สึกอย่างไรบ้างครับ",
+      "zh": "早上好，女士。您哪里不舒服？",
+      "ja": "おはようございます。どうされましたか？",
+      "ko": "안녕하십니까, 환자분. 어디가 불편하십니까?",
+      "hi": "नमस्ते, मैडम। आपको क्या तकलीफ़ है?",
+      "ar": "صباح الخير يا سيدتي. بماذا تشعرين؟",
+      "ru": "Доброе утро. Что вас беспокоит?",
+      "tr": "Günaydın hanımefendi. Neyiniz var?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Estou com dor de cabeça e febre.",
+     "tr": {
+      "en": "I have a headache and a fever.",
+      "vi": "Tôi bị đau đầu và sốt.",
+      "es": "Tengo dolor de cabeza y fiebre.",
+      "fr": "J'ai mal à la tête et de la fièvre.",
+      "de": "Ich habe Kopfschmerzen und Fieber.",
+      "id": "Saya sakit kepala dan demam.",
+      "th": "ดิฉันปวดหัวและมีไข้ค่ะ",
+      "zh": "我头疼，还发烧。",
+      "ja": "頭が痛くて、熱があります。",
+      "ko": "머리가 아프고 열이 납니다.",
+      "hi": "मुझे सिरदर्द और बुखार है।",
+      "ar": "أعاني من صداع وحمى.",
+      "ru": "У меня болит голова и температура.",
+      "tr": "Başım ağrıyor ve ateşim var."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Desde quando a senhora está assim?",
+     "tr": {
+      "en": "Since when have you been like this?",
+      "vi": "Chị bị như vậy từ bao giờ?",
+      "es": "¿Desde cuándo está así?",
+      "fr": "Depuis quand êtes-vous dans cet état ?",
+      "de": "Seit wann geht es Ihnen so?",
+      "id": "Sejak kapan Anda seperti ini?",
+      "th": "เป็นมาตั้งแต่เมื่อไรครับ",
+      "zh": "您这样多久了？",
+      "ja": "いつからその状態ですか？",
+      "ko": "언제부터 그러셨습니까?",
+      "hi": "आपको यह कब से है?",
+      "ar": "منذ متى وأنتِ على هذه الحال؟",
+      "ru": "С каких пор вы так себя чувствуете?",
+      "tr": "Ne zamandır böyle?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Desde ontem à noite. Também tenho tosse.",
+     "tr": {
+      "en": "Since last night. I also have a cough.",
+      "vi": "Từ tối qua. Tôi còn bị ho nữa.",
+      "es": "Desde anoche. También tengo tos.",
+      "fr": "Depuis hier soir. J'ai aussi de la toux.",
+      "de": "Seit gestern Abend. Ich habe auch Husten.",
+      "id": "Sejak tadi malam. Saya juga batuk.",
+      "th": "ตั้งแต่เมื่อคืนค่ะ ดิฉันไอด้วยค่ะ",
+      "zh": "从昨天晚上开始的。我还咳嗽。",
+      "ja": "昨日の夜からです。咳も出ます。",
+      "ko": "어젯밤부터입니다. 기침도 합니다.",
+      "hi": "कल रात से। मुझे खाँसी भी है।",
+      "ar": "منذ ليلة أمس. وعندي سعال أيضًا.",
+      "ru": "С вечера вчерашнего дня. Ещё у меня кашель.",
+      "tr": "Dün geceden beri. Öksürüğüm de var."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Abra a boca, por favor.",
+     "tr": {
+      "en": "Open your mouth, please.",
+      "vi": "Chị làm ơn há miệng ra.",
+      "es": "Abra la boca, por favor.",
+      "fr": "Ouvrez la bouche, s'il vous plaît.",
+      "de": "Öffnen Sie bitte den Mund.",
+      "id": "Tolong buka mulut Anda.",
+      "th": "กรุณาอ้าปากครับ",
+      "zh": "请张开嘴。",
+      "ja": "口を開けてください。",
+      "ko": "입을 벌려 주십시오.",
+      "hi": "कृपया अपना मुँह खोलिए।",
+      "ar": "افتحي فمك من فضلك.",
+      "ru": "Откройте рот, пожалуйста.",
+      "tr": "Ağzınızı açın lütfen."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Pronto. É grave, doutor?",
+     "tr": {
+      "en": "Done. Is it serious, doctor?",
+      "vi": "Xong rồi. Có nghiêm trọng không, bác sĩ?",
+      "es": "Listo. ¿Es grave, doctor?",
+      "fr": "Voilà. C'est grave, docteur ?",
+      "de": "Fertig. Ist es schlimm, Herr Doktor?",
+      "id": "Sudah. Apakah ini serius, Dok?",
+      "th": "เรียบร้อยแล้วค่ะ ร้ายแรงไหมคะ คุณหมอ",
+      "zh": "好了。严重吗，医生？",
+      "ja": "はい、開けました。重いですか、先生？",
+      "ko": "다 했습니다. 심각한가요, 선생님?",
+      "hi": "हो गया। क्या यह गंभीर है, डॉक्टर?",
+      "ar": "تمّ. هل الأمر خطير يا دكتور؟",
+      "ru": "Готово. Это серьёзно, доктор?",
+      "tr": "Tamam. Ciddi mi, doktor?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Não, é uma gripe. A senhora precisa descansar.",
+     "tr": {
+      "en": "No, it's the flu. You need to rest.",
+      "vi": "Không, chị bị cúm. Chị cần nghỉ ngơi.",
+      "es": "No, es una gripe. Usted necesita descansar.",
+      "fr": "Non, c'est une grippe. Vous avez besoin de repos.",
+      "de": "Nein, es ist eine Grippe. Sie müssen sich ausruhen.",
+      "id": "Tidak, ini flu. Anda perlu beristirahat.",
+      "th": "ไม่ร้ายแรงครับ เป็นไข้หวัดใหญ่ คุณต้องพักผ่อนครับ",
+      "zh": "不严重，是流感。您需要休息。",
+      "ja": "いいえ、インフルエンザです。ゆっくり休んでください。",
+      "ko": "아닙니다, 독감입니다. 쉬셔야 합니다.",
+      "hi": "नहीं, यह फ़्लू है। आपको आराम करना होगा।",
+      "ar": "لا، إنها إنفلونزا. تحتاجين إلى الراحة.",
+      "ru": "Нет, это грипп. Вам нужно отдохнуть.",
+      "tr": "Hayır, grip. Dinlenmeniz gerekiyor."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Preciso tomar algum remédio?",
+     "tr": {
+      "en": "Do I need to take any medicine?",
+      "vi": "Tôi có cần uống thuốc gì không ạ?",
+      "es": "¿Necesito tomar algún medicamento?",
+      "fr": "Dois-je prendre un médicament ?",
+      "de": "Muss ich ein Medikament nehmen?",
+      "id": "Apakah saya perlu minum obat?",
+      "th": "ต้องกินยาอะไรไหมคะ",
+      "zh": "我需要吃药吗？",
+      "ja": "薬を飲む必要がありますか？",
+      "ko": "약을 먹어야 합니까?",
+      "hi": "क्या मुझे कोई दवा लेनी होगी?",
+      "ar": "هل أحتاج إلى تناول دواء؟",
+      "ru": "Мне нужно принимать какое-нибудь лекарство?",
+      "tr": "Bir ilaç kullanmam gerekiyor mu?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Sim, tome este xarope duas vezes por dia.",
+     "tr": {
+      "en": "Yes, take this syrup twice a day.",
+      "vi": "Có, chị uống siro này hai lần một ngày.",
+      "es": "Sí, tome este jarabe dos veces al día.",
+      "fr": "Oui, prenez ce sirop deux fois par jour.",
+      "de": "Ja, nehmen Sie diesen Saft zweimal täglich.",
+      "id": "Ya, minum sirup ini dua kali sehari.",
+      "th": "ครับ ให้ทานยาน้ำนี้วันละสองครั้งครับ",
+      "zh": "需要，这个糖浆一天服用两次。",
+      "ja": "はい、このシロップを一日二回飲んでください。",
+      "ko": "네, 이 시럽을 하루에 두 번 드십시오.",
+      "hi": "हाँ, यह सिरप दिन में दो बार लीजिए।",
+      "ar": "نعم، تناولي هذا الشراب مرتين في اليوم.",
+      "ru": "Да, принимайте этот сироп два раза в день.",
+      "tr": "Evet, bu şurubu günde iki kez için."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Posso trabalhar amanhã?",
+     "tr": {
+      "en": "Can I work tomorrow?",
+      "vi": "Ngày mai tôi đi làm được không ạ?",
+      "es": "¿Puedo trabajar mañana?",
+      "fr": "Puis-je travailler demain ?",
+      "de": "Kann ich morgen arbeiten?",
+      "id": "Bolehkah saya bekerja besok?",
+      "th": "พรุ่งนี้ดิฉันไปทำงานได้ไหมคะ",
+      "zh": "我明天可以上班吗？",
+      "ja": "明日は仕事をしてもいいですか？",
+      "ko": "내일 일해도 됩니까?",
+      "hi": "क्या मैं कल काम कर सकती हूँ?",
+      "ar": "هل يمكنني العمل غدًا؟",
+      "ru": "Могу ли я завтра работать?",
+      "tr": "Yarın çalışabilir miyim?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Não, fique em casa por dois dias.",
+     "tr": {
+      "en": "No, stay home for two days.",
+      "vi": "Không, chị hãy ở nhà hai ngày.",
+      "es": "No, quédese en casa dos días.",
+      "fr": "Non, restez chez vous pendant deux jours.",
+      "de": "Nein, bleiben Sie zwei Tage zu Hause.",
+      "id": "Tidak, tinggallah di rumah selama dua hari.",
+      "th": "ไม่ได้ครับ ให้อยู่บ้านสองวันครับ",
+      "zh": "不可以，请在家休息两天。",
+      "ja": "いいえ、二日間は家にいてください。",
+      "ko": "아닙니다, 이틀 동안 집에 계십시오.",
+      "hi": "नहीं, दो दिन घर पर रहिए।",
+      "ar": "لا، ابقي في المنزل لمدة يومين.",
+      "ru": "Нет, оставайтесь дома два дня.",
+      "tr": "Hayır, iki gün evde kalın."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Muito obrigada, doutor. Até logo!",
+     "tr": {
+      "en": "Thank you very much, doctor. See you soon!",
+      "vi": "Cảm ơn bác sĩ nhiều ạ. Hẹn sớm gặp lại bác sĩ!",
+      "es": "Muchas gracias, doctor. ¡Hasta pronto!",
+      "fr": "Merci beaucoup, docteur. À bientôt !",
+      "de": "Vielen Dank, Herr Doktor. Bis bald!",
+      "id": "Terima kasih banyak, Dok. Sampai jumpa!",
+      "th": "ขอบคุณมากค่ะ คุณหมอ แล้วพบกันใหม่นะคะ",
+      "zh": "非常感谢您，医生。回头见！",
+      "ja": "先生、どうもありがとうございました。またお願いします！",
+      "ko": "정말 감사합니다, 선생님. 또 뵙겠습니다!",
+      "hi": "बहुत धन्यवाद, डॉक्टर। फिर मिलते हैं!",
+      "ar": "شكرًا جزيلًا يا دكتور. إلى اللقاء قريبًا!",
+      "ru": "Большое спасибо, доктор. До скорой встречи!",
+      "tr": "Çok teşekkür ederim, doktor. Görüşmek üzere!"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 1,
+     "type": "q",
+     "q": "O que Ama sente?",
+     "options": [
+      "Dor de cabeça e febre",
+      "Dor nas costas",
+      "Dor de dente"
+     ],
+     "answer": 0,
+     "why": "Ama: “Estou com dor de cabeça e febre.” → Dor de cabeça e febre",
+     "qTr": {
+      "en": "What does Ama feel?",
+      "vi": "Ama cảm thấy thế nào?",
+      "es": "¿Qué siente Ama?",
+      "fr": "Qu'est-ce qu'Ama ressent ?",
+      "de": "Was für Beschwerden hat Ama?",
+      "id": "Apa yang dirasakan Ama?",
+      "th": "Ama รู้สึกอย่างไร",
+      "zh": "Ama 哪里不舒服？",
+      "ja": "Ama はどこが悪いですか？",
+      "ko": "Ama는 어디가 아픕니까?",
+      "hi": "Ama को क्या तकलीफ़ है?",
+      "ar": "بماذا تشعر Ama؟",
+      "ru": "Что беспокоит Ama?",
+      "tr": "Ama'nın neyi var?"
+     }
+    },
+    {
+     "at": 2,
+     "type": "tap",
+     "line": 2,
+     "extra": [
+      "quando",
+      "hoje"
+     ]
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "Quantas vezes por dia Ama toma o xarope?",
+     "options": [
+      "Duas vezes",
+      "Três vezes",
+      "Uma vez"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Sim, tome este xarope duas vezes por dia.” → Duas vezes",
+     "qTr": {
+      "en": "How many times a day does Ama take the syrup?",
+      "vi": "Ama uống siro mấy lần một ngày?",
+      "es": "¿Cuántas veces al día toma Ama el jarabe?",
+      "fr": "Combien de fois par jour Ama prend-elle le sirop ?",
+      "de": "Wie oft am Tag nimmt Ama den Saft?",
+      "id": "Berapa kali sehari Ama minum sirup?",
+      "th": "Ama ทานยาน้ำวันละกี่ครั้ง",
+      "zh": "Ama 一天服用几次糖浆？",
+      "ja": "Ama はシロップを一日に何回飲みますか？",
+      "ko": "Ama는 하루에 몇 번 시럽을 먹습니까?",
+      "hi": "Ama दिन में कितनी बार सिरप लेती है?",
+      "ar": "كم مرة في اليوم تتناول Ama الشراب؟",
+      "ru": "Сколько раз в день Ama принимает сироп?",
+      "tr": "Ama şurubu günde kaç kez kullanıyor?"
+     }
+    },
+    {
+     "at": 10,
+     "type": "q",
+     "q": "Por quantos dias Ama fica em casa?",
+     "options": [
+      "Por dois dias",
+      "Por uma semana",
+      "Por um dia"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Não, fique em casa por dois dias.” → Por dois dias",
+     "qTr": {
+      "en": "For how many days does Ama stay home?",
+      "vi": "Ama ở nhà mấy ngày?",
+      "es": "¿Por cuántos días se queda Ama en casa?",
+      "fr": "Pendant combien de jours Ama reste-t-elle chez elle ?",
+      "de": "Wie viele Tage bleibt Ama zu Hause?",
+      "id": "Berapa hari Ama tinggal di rumah?",
+      "th": "Ama อยู่บ้านกี่วัน",
+      "zh": "Ama 要在家休息几天？",
+      "ja": "Ama は何日間家にいますか？",
+      "ko": "Ama는 며칠 동안 집에 있습니까?",
+      "hi": "Ama कितने दिन घर पर रहेगी?",
+      "ar": "لكم يومًا تبقى Ama في المنزل؟",
+      "ru": "Сколько дней Ama остаётся дома?",
+      "tr": "Ama kaç gün evde kalıyor?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "match",
+     "pairs": [
+      {
+       "pt": "O que a senhora sente?",
+       "m": {
+        "en": "What are you feeling?",
+        "vi": "Chị thấy trong người thế nào?",
+        "es": "¿Qué siente usted?",
+        "fr": "Qu'est-ce que vous ressentez ?",
+        "de": "Was für Beschwerden haben Sie?",
+        "id": "Apa yang Anda rasakan?",
+        "th": "คุณรู้สึกอย่างไรบ้างครับ",
+        "zh": "您哪里不舒服？",
+        "ja": "どうされましたか？",
+        "ko": "어디가 불편하십니까?",
+        "hi": "आपको क्या तकलीफ़ है?",
+        "ar": "بماذا تشعرين؟",
+        "ru": "Что вас беспокоит?",
+        "tr": "Neyiniz var?"
+       }
+      },
+      {
+       "pt": "É grave, doutor?",
+       "m": {
+        "en": "Is it serious, doctor?",
+        "vi": "Có nghiêm trọng không, bác sĩ?",
+        "es": "¿Es grave, doctor?",
+        "fr": "C'est grave, docteur ?",
+        "de": "Ist es schlimm, Herr Doktor?",
+        "id": "Apakah ini serius, Dok?",
+        "th": "ร้ายแรงไหมคะ คุณหมอ",
+        "zh": "严重吗，医生？",
+        "ja": "重いですか、先生？",
+        "ko": "심각한가요, 선생님?",
+        "hi": "क्या यह गंभीर है, डॉक्टर?",
+        "ar": "هل الأمر خطير يا دكتور؟",
+        "ru": "Это серьёзно, доктор?",
+        "tr": "Ciddi mi, doktor?"
+       }
+      },
+      {
+       "pt": "duas vezes por dia",
+       "m": {
+        "en": "twice a day",
+        "vi": "hai lần một ngày",
+        "es": "dos veces al día",
+        "fr": "deux fois par jour",
+        "de": "zweimal täglich",
+        "id": "dua kali sehari",
+        "th": "วันละสองครั้ง",
+        "zh": "一天两次",
+        "ja": "一日二回",
+        "ko": "하루에 두 번",
+        "hi": "दिन में दो बार",
+        "ar": "مرتين في اليوم",
+        "ru": "два раза в день",
+        "tr": "günde iki kez"
+       }
+      },
+      {
+       "pt": "Até logo!",
+       "m": {
+        "en": "See you soon!",
+        "vi": "Hẹn sớm gặp lại!",
+        "es": "¡Hasta pronto!",
+        "fr": "À bientôt !",
+        "de": "Bis bald!",
+        "id": "Sampai jumpa!",
+        "th": "แล้วพบกันใหม่นะคะ",
+        "zh": "回头见！",
+        "ja": "ではまた！",
+        "ko": "또 뵙겠습니다!",
+        "hi": "फिर मिलते हैं!",
+        "ar": "إلى اللقاء قريبًا!",
+        "ru": "До скорой встречи!",
+        "tr": "Görüşmek üzere!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt-hotel",
+   "kind": "story",
+   "cefr": "A2",
+   "em": "🏨",
+   "title": "Reservar um quarto",
+   "titleTr": {
+    "en": "Booking a room",
+    "vi": "Đặt phòng",
+    "es": "Reservar una habitación",
+    "fr": "Réserver une chambre",
+    "de": "Ein Zimmer reservieren",
+    "id": "Memesan kamar",
+    "th": "จองห้องพัก",
+    "zh": "预订房间",
+    "ja": "部屋の予約",
+    "ko": "객실 예약하기",
+    "hi": "कमरा बुक करना",
+    "ar": "حجز غرفة",
+    "ru": "Бронирование номера",
+    "tr": "Oda rezervasyonu"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "pt": "Boa tarde! Em que posso ajudar?",
+     "tr": {
+      "en": "Good afternoon! How can I help you?",
+      "vi": "Chào chị! Tôi có thể giúp gì cho chị ạ?",
+      "es": "¡Buenas tardes! ¿En qué puedo ayudarla?",
+      "fr": "Bonjour ! En quoi puis-je vous aider ?",
+      "de": "Guten Tag! Wie kann ich Ihnen helfen?",
+      "id": "Selamat siang! Ada yang bisa saya bantu?",
+      "th": "สวัสดีตอนบายครับ ให้ผมช่วยอะไรดีครับ",
+      "zh": "下午好！请问有什么可以帮您？",
+      "ja": "こんにちは！ご用件をお伺いします。",
+      "ko": "안녕하십니까! 무엇을 도와드릴까요?",
+      "hi": "नमस्ते! मैं आपकी क्या मदद कर सकता हूँ?",
+      "ar": "مساء الخير! كيف يمكنني مساعدتك؟",
+      "ru": "Добрый день! Чем могу вам помочь?",
+      "tr": "İyi günler! Size nasıl yardımcı olabilirim?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Boa tarde! Quero reservar um quarto, por favor.",
+     "tr": {
+      "en": "Good afternoon! I'd like to book a room, please.",
+      "vi": "Chào anh! Tôi muốn đặt một phòng.",
+      "es": "¡Buenas tardes! Quiero reservar una habitación, por favor.",
+      "fr": "Bonjour ! Je voudrais réserver une chambre, s'il vous plaît.",
+      "de": "Guten Tag! Ich möchte bitte ein Zimmer reservieren.",
+      "id": "Selamat siang! Saya ingin memesan kamar.",
+      "th": "สวัสดีตอนบ่ายค่ะ ดิฉันอยากจองห้องพักค่ะ",
+      "zh": "下午好！我想订一个房间。",
+      "ja": "こんにちは！部屋を予約したいのですが。",
+      "ko": "안녕하세요! 객실을 예약하고 싶습니다.",
+      "hi": "नमस्ते! मैं एक कमरा बुक करना चाहती हूँ।",
+      "ar": "مساء الخير! أود حجز غرفة من فضلك.",
+      "ru": "Добрый день! Я хотела бы забронировать номер.",
+      "tr": "İyi günler! Bir oda rezerve etmek istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Para quantas noites a senhora quer?",
+     "tr": {
+      "en": "For how many nights would you like it, ma'am?",
+      "vi": "Chị muốn đặt phòng mấy đêm ạ?",
+      "es": "¿Para cuántas noches la quiere usted?",
+      "fr": "Pour combien de nuits la souhaitez-vous, madame ?",
+      "de": "Für wie viele Nächte möchten Sie das Zimmer?",
+      "id": "Untuk berapa malam, Bu?",
+      "th": "คุณต้องการกี่คืนครับ",
+      "zh": "您想订几晚？",
+      "ja": "何泊をご希望でしょうか？",
+      "ko": "며칠 밤을 원하십니까?",
+      "hi": "आप कितनी रातों के लिए चाहेंगी?",
+      "ar": "لكم ليلة تريدين الغرفة يا سيدتي؟",
+      "ru": "На сколько ночей вы хотите номер?",
+      "tr": "Kaç gece için istersiniz hanımefendi?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Para três noites, de sexta a segunda.",
+     "tr": {
+      "en": "For three nights, from Friday to Monday.",
+      "vi": "Ba đêm, từ thứ Sáu đến thứ Hai.",
+      "es": "Para tres noches, de viernes a lunes.",
+      "fr": "Pour trois nuits, de vendredi à lundi.",
+      "de": "Für drei Nächte, von Freitag bis Montag.",
+      "id": "Untuk tiga malam, dari Jumat sampai Senin.",
+      "th": "สามคืนค่ะ ตั้งแต่วันศุกร์ถึงวันจันทร์ค่ะ",
+      "zh": "三晚，从周五到周一。",
+      "ja": "三泊です。金曜日から月曜日までです。",
+      "ko": "3박입니다. 금요일부터 월요일까지입니다.",
+      "hi": "तीन रातों के लिए, शुक्रवार से सोमवार तक।",
+      "ar": "لثلاث ليالٍ، من الجمعة إلى الاثنين.",
+      "ru": "На три ночи, с пятницы по понедельник.",
+      "tr": "Üç gece için, cumadan pazartesiye kadar."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Temos um quarto com vista para o mar.",
+     "tr": {
+      "en": "We have a room with a sea view.",
+      "vi": "Chúng tôi có một phòng nhìn ra biển ạ.",
+      "es": "Tenemos una habitación con vista al mar.",
+      "fr": "Nous avons une chambre avec vue sur la mer.",
+      "de": "Wir haben ein Zimmer mit Meerblick.",
+      "id": "Kami punya kamar dengan pemandangan laut.",
+      "th": "เรามีห้องที่มองเห็นทะเลครับ",
+      "zh": "我们有一间海景房。",
+      "ja": "海の見えるお部屋がございます。",
+      "ko": "바다가 보이는 객실이 있습니다.",
+      "hi": "हमारे पास समुद्र के नज़ारे वाला एक कमरा है।",
+      "ar": "لدينا غرفة تطل على البحر.",
+      "ru": "У нас есть номер с видом на море.",
+      "tr": "Deniz manzaralı bir odamız var."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Quanto custa a diária?",
+     "tr": {
+      "en": "How much is it per night?",
+      "vi": "Giá phòng một đêm là bao nhiêu?",
+      "es": "¿Cuánto cuesta la noche?",
+      "fr": "Combien coûte la nuit ?",
+      "de": "Wie viel kostet eine Nacht?",
+      "id": "Berapa harga per malam?",
+      "th": "คืนละเท่าไรคะ",
+      "zh": "一晚多少钱？",
+      "ja": "一泊おいくらですか？",
+      "ko": "하룻밤에 얼마입니까?",
+      "hi": "एक रात का किराया कितना है?",
+      "ar": "كم سعر الليلة الواحدة؟",
+      "ru": "Сколько стоит одна ночь?",
+      "tr": "Gecelik ücreti ne kadar?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Custa cento e oitenta reais por noite.",
+     "tr": {
+      "en": "It costs 180 reais per night.",
+      "vi": "Giá 180 reais một đêm ạ.",
+      "es": "Cuesta 180 reales por noche.",
+      "fr": "Cela coûte 180 reais par nuit.",
+      "de": "Es kostet 180 Reais pro Nacht.",
+      "id": "Harganya 180 reais per malam.",
+      "th": "คืนละ 180 เรียลครับ",
+      "zh": "一晚180雷亚尔。",
+      "ja": "一泊180レアルです。",
+      "ko": "하룻밤에 180헤알입니다.",
+      "hi": "यह प्रति रात 180 रियाल है।",
+      "ar": "سعر الليلة 180 ريالًا برازيليًا.",
+      "ru": "Стоимость — 180 реалов за ночь.",
+      "tr": "Gecesi 180 real."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "O café da manhã está incluído?",
+     "tr": {
+      "en": "Is breakfast included?",
+      "vi": "Có bao gồm bữa sáng không?",
+      "es": "¿El desayuno está incluido?",
+      "fr": "Le petit-déjeuner est-il inclus ?",
+      "de": "Ist das Frühstück inbegriffen?",
+      "id": "Apakah sarapan sudah termasuk?",
+      "th": "รวมอาหารเช้าไหมคะ",
+      "zh": "含早餐吗？",
+      "ja": "朝食は含まれていますか？",
+      "ko": "조식이 포함되어 있습니까?",
+      "hi": "क्या नाश्ता शामिल है?",
+      "ar": "هل الإفطار مشمول؟",
+      "ru": "Завтрак включён?",
+      "tr": "Kahvaltı dahil mi?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Sim, das sete às dez horas.",
+     "tr": {
+      "en": "Yes, from seven to ten o'clock.",
+      "vi": "Có ạ, từ 7 đến 10 giờ.",
+      "es": "Sí, de siete a diez.",
+      "fr": "Oui, de sept heures à dix heures.",
+      "de": "Ja, von sieben bis zehn Uhr.",
+      "id": "Ya, dari pukul tujuh sampai sepuluh.",
+      "th": "รวมครับ ตั้งแต่เจ็ดโมงถึงสิบโมงครับ",
+      "zh": "含，从七点到十点。",
+      "ja": "はい、七時から十時までです。",
+      "ko": "네, 7시부터 10시까지입니다.",
+      "hi": "जी हाँ, सात बजे से दस बजे तक।",
+      "ar": "نعم، من الساعة السابعة إلى العاشرة.",
+      "ru": "Да, с семи до десяти часов.",
+      "tr": "Evet, yediden ona kadar."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Ótimo! Eu fico com esse quarto.",
+     "tr": {
+      "en": "Great! I'll take that room.",
+      "vi": "Tuyệt quá! Tôi lấy phòng này.",
+      "es": "¡Estupendo! Me quedo con esa habitación.",
+      "fr": "Parfait ! Je prends cette chambre.",
+      "de": "Prima! Ich nehme dieses Zimmer.",
+      "id": "Bagus! Saya ambil kamar itu.",
+      "th": "ยอดเยี่ยมเลยค่ะ ดิฉันเอาห้องนี้ค่ะ",
+      "zh": "太好了！我就订这间房。",
+      "ja": "すばらしい！そのお部屋にします。",
+      "ko": "좋습니다! 그 객실로 하겠습니다.",
+      "hi": "बहुत बढ़िया! मैं यही कमरा लूँगी।",
+      "ar": "رائع! سآخذ هذه الغرفة.",
+      "ru": "Отлично! Я беру этот номер.",
+      "tr": "Harika! O odayı alıyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Perfeito. Pode me dar o seu nome?",
+     "tr": {
+      "en": "Perfect. Could you give me your name?",
+      "vi": "Vâng ạ. Chị cho tôi xin tên được không ạ?",
+      "es": "Perfecto. ¿Puede darme su nombre?",
+      "fr": "Parfait. Pouvez-vous me donner votre nom ?",
+      "de": "Perfekt. Können Sie mir bitte Ihren Namen nennen?",
+      "id": "Baik. Boleh saya minta nama Anda?",
+      "th": "เรียบร้อยครับ ขอทราบชื่อของคุณได้ไหมครับ",
+      "zh": "好的。可以告诉我您的姓名吗？",
+      "ja": "かしこまりました。お名前をいただけますか？",
+      "ko": "좋습니다. 성함을 알려 주시겠습니까?",
+      "hi": "बिल्कुल। क्या आप अपना नाम बता सकती हैं?",
+      "ar": "ممتاز. هل يمكنك إعطائي اسمك؟",
+      "ru": "Отлично. Вы можете назвать своё имя?",
+      "tr": "Mükemmel. Adınızı alabilir miyim?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Claro! Meu nome é Ama Nguyen.",
+     "tr": {
+      "en": "Of course! My name is Ama Nguyen.",
+      "vi": "Được chứ! Tên tôi là Ama Nguyen.",
+      "es": "¡Claro! Mi nombre es Ama Nguyen.",
+      "fr": "Bien sûr ! Je m'appelle Ama Nguyen.",
+      "de": "Natürlich! Mein Name ist Ama Nguyen.",
+      "id": "Tentu! Nama saya Ama Nguyen.",
+      "th": "ได้เลยค่ะ ดิฉันชื่อ Ama Nguyen ค่ะ",
+      "zh": "当然可以！我叫 Ama Nguyen。",
+      "ja": "もちろんです！名前は Ama Nguyen です。",
+      "ko": "물론입니다! 제 이름은 Ama Nguyen입니다.",
+      "hi": "ज़रूर! मेरा नाम Ama Nguyen है।",
+      "ar": "بالطبع! اسمي Ama Nguyen.",
+      "ru": "Конечно! Меня зовут Ama Nguyen.",
+      "tr": "Tabii! Adım Ama Nguyen."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 3,
+     "type": "q",
+     "q": "Para quantas noites Ama quer o quarto?",
+     "options": [
+      "Para três noites",
+      "Para uma noite",
+      "Para uma semana"
+     ],
+     "answer": 0,
+     "why": "Ama: “Para três noites, de sexta a segunda.” → Para três noites",
+     "qTr": {
+      "en": "For how many nights does Ama want the room?",
+      "vi": "Ama muốn đặt phòng mấy đêm?",
+      "es": "¿Para cuántas noches quiere Ama la habitación?",
+      "fr": "Pour combien de nuits Ama veut-elle la chambre ?",
+      "de": "Für wie viele Nächte möchte Ama das Zimmer?",
+      "id": "Untuk berapa malam Ama ingin kamar itu?",
+      "th": "Ama ต้องการห้องพักกี่คืน",
+      "zh": "Ama 想订几晚的房间？",
+      "ja": "Ama は何泊の予約を希望していますか？",
+      "ko": "Ama는 며칠 밤 객실을 원합니까?",
+      "hi": "Ama कितनी रातों के लिए कमरा चाहती है?",
+      "ar": "لكم ليلة تريد Ama الغرفة؟",
+      "ru": "На сколько ночей Ama хочет номер?",
+      "tr": "Ama odayı kaç gece için istiyor?"
+     }
+    },
+    {
+     "at": 5,
+     "type": "tap",
+     "line": 5,
+     "extra": [
+      "custo",
+      "quando"
+     ]
+    },
+    {
+     "at": 6,
+     "type": "q",
+     "q": "Quanto custa a diária?",
+     "options": [
+      "Cento e oitenta reais",
+      "Oitenta reais",
+      "Cento e oito reais"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Custa cento e oitenta reais por noite.” → Cento e oitenta reais",
+     "qTr": {
+      "en": "How much is it per night?",
+      "vi": "Giá phòng một đêm là bao nhiêu?",
+      "es": "¿Cuánto cuesta la noche?",
+      "fr": "Combien coûte la nuit ?",
+      "de": "Wie viel kostet eine Nacht?",
+      "id": "Berapa harga per malam?",
+      "th": "คืนละเท่าไร",
+      "zh": "一晚多少钱？",
+      "ja": "一泊おいくらですか？",
+      "ko": "하룻밤에 얼마입니까?",
+      "hi": "एक रात का किराया कितना है?",
+      "ar": "كم سعر الليلة الواحدة؟",
+      "ru": "Сколько стоит одна ночь?",
+      "tr": "Gecelik ücreti ne kadar?"
+     }
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "O que está incluído no preço?",
+     "options": [
+      "O café da manhã",
+      "O jantar",
+      "O transporte"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Sim, das sete às dez horas.” → O café da manhã",
+     "qTr": {
+      "en": "What is included in the price?",
+      "vi": "Giá phòng đã bao gồm những gì?",
+      "es": "¿Qué está incluido en el precio?",
+      "fr": "Qu'est-ce qui est inclus dans le prix ?",
+      "de": "Was ist im Preis inbegriffen?",
+      "id": "Apa yang termasuk dalam harga?",
+      "th": "ราคานี้รวมอะไรบ้าง",
+      "zh": "价格里包含什么？",
+      "ja": "料金には何が含まれていますか？",
+      "ko": "가격에 무엇이 포함되어 있습니까?",
+      "hi": "कीमत में क्या शामिल है?",
+      "ar": "ما الذي يشمله السعر؟",
+      "ru": "Что включено в стоимость?",
+      "tr": "Fiyata neler dahil?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "match",
+     "pairs": [
+      {
+       "pt": "reservar um quarto",
+       "m": {
+        "en": "to book a room",
+        "vi": "đặt phòng",
+        "es": "reservar una habitación",
+        "fr": "réserver une chambre",
+        "de": "ein Zimmer reservieren",
+        "id": "memesan kamar",
+        "th": "จองห้องพัก",
+        "zh": "预订房间",
+        "ja": "部屋を予約する",
+        "ko": "객실을 예약하다",
+        "hi": "कमरा बुक करना",
+        "ar": "حجز غرفة",
+        "ru": "забронировать номер",
+        "tr": "oda rezerve etmek"
+       }
+      },
+      {
+       "pt": "Quanto custa a diária?",
+       "m": {
+        "en": "How much is it per night?",
+        "vi": "Giá phòng một đêm là bao nhiêu?",
+        "es": "¿Cuánto cuesta la noche?",
+        "fr": "Combien coûte la nuit ?",
+        "de": "Wie viel kostet eine Nacht?",
+        "id": "Berapa harga per malam?",
+        "th": "คืนละเท่าไรคะ",
+        "zh": "一晚多少钱？",
+        "ja": "一泊おいくらですか？",
+        "ko": "하룻밤에 얼마입니까?",
+        "hi": "एक रात का किराया कितना है?",
+        "ar": "كم سعر الليلة الواحدة؟",
+        "ru": "Сколько стоит одна ночь?",
+        "tr": "Gecelik ücreti ne kadar?"
+       }
+      },
+      {
+       "pt": "O café da manhã está incluído?",
+       "m": {
+        "en": "Is breakfast included?",
+        "vi": "Có bao gồm bữa sáng không?",
+        "es": "¿El desayuno está incluido?",
+        "fr": "Le petit-déjeuner est-il inclus ?",
+        "de": "Ist das Frühstück inbegriffen?",
+        "id": "Apakah sarapan sudah termasuk?",
+        "th": "รวมอาหารเช้าไหมคะ",
+        "zh": "含早餐吗？",
+        "ja": "朝食は含まれていますか？",
+        "ko": "조식이 포함되어 있습니까?",
+        "hi": "क्या नाश्ता शामिल है?",
+        "ar": "هل الإفطار مشمول؟",
+        "ru": "Завтрак включён?",
+        "tr": "Kahvaltı dahil mi?"
+       }
+      },
+      {
+       "pt": "Pode me dar o seu nome?",
+       "m": {
+        "en": "Could you give me your name?",
+        "vi": "Chị cho tôi xin tên được không ạ?",
+        "es": "¿Puede darme su nombre?",
+        "fr": "Pouvez-vous me donner votre nom ?",
+        "de": "Können Sie mir bitte Ihren Namen nennen?",
+        "id": "Boleh saya minta nama Anda?",
+        "th": "ขอทราบชื่อของคุณได้ไหมครับ",
+        "zh": "可以告诉我您的姓名吗？",
+        "ja": "お名前をいただけますか？",
+        "ko": "성함을 알려 주시겠습니까?",
+        "hi": "क्या आप अपना नाम बता सकती हैं?",
+        "ar": "هل يمكنك إعطائي اسمك؟",
+        "ru": "Вы можете назвать своё имя?",
+        "tr": "Adınızı alabilir miyim?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt-roupas",
+   "kind": "story",
+   "cefr": "A2",
+   "em": "👗",
+   "title": "Provando um vestido",
+   "titleTr": {
+    "en": "Trying on a dress",
+    "vi": "Thử một chiếc váy",
+    "es": "Probándose un vestido",
+    "fr": "Essayer une robe",
+    "de": "Ein Kleid anprobieren",
+    "id": "Mencoba sebuah gaun",
+    "th": "ลองชุดเดรส",
+    "zh": "试穿连衣裙",
+    "ja": "ワンピースを試着する",
+    "ko": "원피스 입어 보기",
+    "hi": "ड्रेस पहनकर देखना",
+    "ar": "تجربة فستان",
+    "ru": "Примерка платья",
+    "tr": "Elbise denemek"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "pt": "Boa tarde! Posso ajudar a senhora?",
+     "tr": {
+      "en": "Good afternoon! May I help you, ma'am?",
+      "vi": "Chào buổi chiều! Tôi có thể giúp gì cho chị ạ?",
+      "es": "¡Buenas tardes! ¿Puedo ayudarla, señora?",
+      "fr": "Bonjour ! Puis-je vous aider, madame ?",
+      "de": "Guten Tag! Kann ich Ihnen helfen, meine Dame?",
+      "id": "Selamat sore! Ada yang bisa saya bantu, Bu?",
+      "th": "สวัสดีตอนบ่ายครับ! ให้ผมช่วยอะไรไหมครับ คุณผู้หญิง",
+      "zh": "下午好！女士，需要我为您服务吗？",
+      "ja": "こんにちは！お客様、何かお手伝いしましょうか？",
+      "ko": "안녕하세요! 도와드릴까요, 고객님?",
+      "hi": "नमस्कार! क्या मैं आपकी मदद कर सकता हूँ, मैडम?",
+      "ar": "مساء الخير! هل يمكنني مساعدتك يا سيدتي؟",
+      "ru": "Добрый день! Могу ли я вам помочь, сударыня?",
+      "tr": "İyi günler! Size yardımcı olabilir miyim, hanımefendi?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Quero experimentar este vestido azul.",
+     "tr": {
+      "en": "I would like to try on this blue dress.",
+      "vi": "Tôi muốn thử chiếc váy màu xanh này.",
+      "es": "Quiero probarme este vestido azul.",
+      "fr": "Je voudrais essayer cette robe bleue.",
+      "de": "Ich möchte dieses blaue Kleid anprobieren.",
+      "id": "Saya ingin mencoba gaun biru ini.",
+      "th": "ดิฉันอยากลองชุดเดรสสีน้ำเงินตัวนี้ค่ะ",
+      "zh": "我想试穿这件蓝色连衣裙。",
+      "ja": "この青いワンピースを試着したいです。",
+      "ko": "이 파란색 원피스를 입어 보고 싶습니다.",
+      "hi": "मैं यह नीली ड्रेस पहनकर देखना चाहती हूँ।",
+      "ar": "أريد أن أجرّب هذا الفستان الأزرق.",
+      "ru": "Я хочу примерить это синее платье.",
+      "tr": "Bu mavi elbiseyi denemek istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Claro! Qual é o seu tamanho?",
+     "tr": {
+      "en": "Of course! What is your size?",
+      "vi": "Dạ được ạ! Chị mặc cỡ nào ạ?",
+      "es": "¡Claro! ¿Cuál es su talla?",
+      "fr": "Bien sûr ! Quelle est votre taille ?",
+      "de": "Natürlich! Welche Größe haben Sie?",
+      "id": "Tentu! Ukuran Ibu berapa?",
+      "th": "ได้เลยครับ! คุณใส่ไซซ์อะไรครับ",
+      "zh": "当然可以！请问您穿多大尺码？",
+      "ja": "かしこまりました！サイズはおいくつですか？",
+      "ko": "물론입니다! 사이즈가 어떻게 되십니까?",
+      "hi": "ज़रूर! आपका साइज़ क्या है?",
+      "ar": "بالتأكيد! ما هو مقاسك؟",
+      "ru": "Конечно! Какой у вас размер?",
+      "tr": "Elbette! Bedeniniz nedir?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Eu uso tamanho quarenta.",
+     "tr": {
+      "en": "I wear a size 40.",
+      "vi": "Tôi mặc cỡ 40.",
+      "es": "Uso la talla 40.",
+      "fr": "Je porte du 40.",
+      "de": "Ich trage Größe 40.",
+      "id": "Saya memakai ukuran 40.",
+      "th": "ดิฉันใส่ไซซ์ 40 ค่ะ",
+      "zh": "我穿40码。",
+      "ja": "サイズは40です。",
+      "ko": "저는 40 사이즈를 입습니다.",
+      "hi": "मैं 40 साइज़ पहनती हूँ।",
+      "ar": "أرتدي المقاس 40.",
+      "ru": "Я ношу сороковой размер.",
+      "tr": "Ben 40 beden giyiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Aqui está. O provador é ali.",
+     "tr": {
+      "en": "Here you are. The fitting room is over there.",
+      "vi": "Của chị đây ạ. Phòng thử đồ ở đằng kia ạ.",
+      "es": "Aquí tiene. El probador está allí.",
+      "fr": "Voilà. La cabine d'essayage est là-bas.",
+      "de": "Bitte sehr. Die Umkleidekabine ist dort drüben.",
+      "id": "Ini dia. Ruang ganti ada di sana.",
+      "th": "นี่ครับ ห้องลองเสื้ออยู่ตรงนั้นครับ",
+      "zh": "给您。试衣间在那边。",
+      "ja": "どうぞ。試着室はあちらです。",
+      "ko": "여기 있습니다. 탈의실은 저쪽입니다.",
+      "hi": "यह लीजिए। ट्रायल रूम वहाँ है।",
+      "ar": "تفضّلي. غرفة القياس هناك.",
+      "ru": "Вот, пожалуйста. Примерочная вон там.",
+      "tr": "Buyurun. Deneme kabini şurada."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Ficou um pouco grande para mim.",
+     "tr": {
+      "en": "It is a little big on me.",
+      "vi": "Nó hơi rộng với tôi.",
+      "es": "Me queda un poco grande.",
+      "fr": "Il est un peu grand pour moi.",
+      "de": "Es ist mir etwas zu groß.",
+      "id": "Agak kebesaran untuk saya.",
+      "th": "ตัวนี้ค่อนข้างหลวมไปหน่อยค่ะ",
+      "zh": "这件我穿有点大。",
+      "ja": "私には少し大きいです。",
+      "ko": "저한테는 조금 큽니다.",
+      "hi": "यह मुझे थोड़ा बड़ा है।",
+      "ar": "إنه كبير بعض الشيء عليّ.",
+      "ru": "Оно мне немного велико.",
+      "tr": "Bana biraz büyük geldi."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Vou buscar o tamanho trinta e oito.",
+     "tr": {
+      "en": "I will go get the size 38.",
+      "vi": "Tôi sẽ đi lấy cỡ 38 ạ.",
+      "es": "Voy a buscar la talla 38.",
+      "fr": "Je vais chercher la taille 38.",
+      "de": "Ich hole die Größe 38.",
+      "id": "Saya akan mengambilkan ukuran 38.",
+      "th": "เดี๋ยวผมไปหยิบไซซ์ 38 มาให้นะครับ",
+      "zh": "我去给您拿38码的。",
+      "ja": "サイズ38を取ってまいります。",
+      "ko": "38 사이즈를 가져오겠습니다.",
+      "hi": "मैं 38 साइज़ ले आता हूँ।",
+      "ar": "سأذهب لإحضار المقاس 38.",
+      "ru": "Я принесу тридцать восьмой размер.",
+      "tr": "38 bedenini getireyim."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Obrigada. Este fica muito bem!",
+     "tr": {
+      "en": "Thank you. This one looks very good on me!",
+      "vi": "Cảm ơn anh. Chiếc này mặc rất đẹp!",
+      "es": "Gracias. ¡Este me queda muy bien!",
+      "fr": "Merci. Celle-ci me va très bien !",
+      "de": "Danke. Dieses steht mir sehr gut!",
+      "id": "Terima kasih. Yang ini cocok sekali di saya!",
+      "th": "ขอบคุณค่ะ ตัวนี้ใส่แล้วดูดีมากเลยค่ะ!",
+      "zh": "谢谢。这件很合身！",
+      "ja": "ありがとうございます。これはとてもよく似合います！",
+      "ko": "감사합니다. 이건 아주 잘 어울립니다!",
+      "hi": "धन्यवाद। यह मुझ पर बहुत अच्छी लग रही है!",
+      "ar": "شكرًا. هذا يناسبني جدًا!",
+      "ru": "Спасибо. Это мне очень идёт!",
+      "tr": "Teşekkür ederim. Bu çok yakıştı!"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Concordo. Combina com a sua cor.",
+     "tr": {
+      "en": "I agree. It goes well with your coloring.",
+      "vi": "Tôi đồng ý. Nó hợp với màu da của chị.",
+      "es": "Estoy de acuerdo. Combina con su color.",
+      "fr": "Je suis d'accord. Elle s'accorde bien avec votre teint.",
+      "de": "Da stimme ich zu. Es passt gut zu Ihrer Farbe.",
+      "id": "Saya setuju. Cocok dengan warna Ibu.",
+      "th": "ผมเห็นด้วยครับ สีนี้เข้ากับคุณมากครับ",
+      "zh": "我同意。很配您的肤色。",
+      "ja": "同感です。お客様のお色によく合っています。",
+      "ko": "동의합니다. 고객님의 색과 잘 어울립니다.",
+      "hi": "मैं सहमत हूँ। यह आपके रंग से अच्छा मेल खाती है।",
+      "ar": "أوافقك. إنه يتناسب مع لونك.",
+      "ru": "Согласен. Оно подходит к вашему цвету.",
+      "tr": "Katılıyorum. Renginize çok yakışıyor."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Quanto custa este vestido?",
+     "tr": {
+      "en": "How much does this dress cost?",
+      "vi": "Chiếc váy này giá bao nhiêu?",
+      "es": "¿Cuánto cuesta este vestido?",
+      "fr": "Combien coûte cette robe ?",
+      "de": "Wie viel kostet dieses Kleid?",
+      "id": "Berapa harga gaun ini?",
+      "th": "ชุดเดรสตัวนี้ราคาเท่าไหร่คะ",
+      "zh": "这件连衣裙多少钱？",
+      "ja": "このワンピースはおいくらですか？",
+      "ko": "이 원피스는 얼마입니까?",
+      "hi": "यह ड्रेस कितने की है?",
+      "ar": "كم سعر هذا الفستان؟",
+      "ru": "Сколько стоит это платье?",
+      "tr": "Bu elbise ne kadar?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Custa cento e vinte reais.",
+     "tr": {
+      "en": "It costs 120 reais.",
+      "vi": "Giá 120 real ạ.",
+      "es": "Cuesta ciento veinte reales.",
+      "fr": "Elle coûte 120 reais.",
+      "de": "Es kostet 120 Real.",
+      "id": "Harganya 120 real.",
+      "th": "ราคา 120 เรียลครับ",
+      "zh": "一百二十雷亚尔。",
+      "ja": "120レアルです。",
+      "ko": "120헤알입니다.",
+      "hi": "यह 120 रियाल की है।",
+      "ar": "سعره مئة وعشرون ريالًا برازيليًا.",
+      "ru": "Оно стоит сто двадцать реалов.",
+      "tr": "120 real."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Vou levar. Posso pagar com cartão?",
+     "tr": {
+      "en": "I will take it. May I pay by card?",
+      "vi": "Tôi sẽ lấy. Tôi có thể trả bằng thẻ không?",
+      "es": "Me lo llevo. ¿Puedo pagar con tarjeta?",
+      "fr": "Je la prends. Puis-je payer par carte ?",
+      "de": "Ich nehme es. Kann ich mit Karte bezahlen?",
+      "id": "Saya beli. Bolehkah saya membayar dengan kartu?",
+      "th": "ดิฉันเอาตัวนี้ค่ะ จ่ายด้วยบัตรได้ไหมคะ",
+      "zh": "我买了。可以刷卡吗？",
+      "ja": "これにします。カードで支払えますか？",
+      "ko": "이걸로 하겠습니다. 카드로 결제해도 됩니까?",
+      "hi": "मैं इसे ले लूँगी। क्या मैं कार्ड से भुगतान कर सकती हूँ?",
+      "ar": "سآخذه. هل يمكنني الدفع بالبطاقة؟",
+      "ru": "Я возьму. Могу ли я заплатить картой?",
+      "tr": "Bunu alıyorum. Kartla ödeyebilir miyim?"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 1,
+     "type": "q",
+     "q": "Que vestido Ama quer experimentar?",
+     "options": [
+      "O azul",
+      "O vermelho",
+      "O preto"
+     ],
+     "answer": 0,
+     "why": "Ama: “Quero experimentar este vestido azul.” → O azul",
+     "qTr": {
+      "en": "Which dress does Ama want to try on?",
+      "vi": "Ama muốn thử chiếc váy nào?",
+      "es": "¿Qué vestido quiere probarse Ama?",
+      "fr": "Quelle robe Ama veut-elle essayer ?",
+      "de": "Welches Kleid möchte Ama anprobieren?",
+      "id": "Gaun mana yang ingin dicoba Ama?",
+      "th": "อามาอยากลองชุดเดรสตัวไหน",
+      "zh": "Ama想试穿哪件连衣裙？",
+      "ja": "Amaはどのワンピースを試着したいですか？",
+      "ko": "Ama는 어떤 원피스를 입어 보고 싶어 합니까?",
+      "hi": "Ama कौन सी ड्रेस पहनकर देखना चाहती है?",
+      "ar": "أي فستان تريد Ama أن تجرّبه؟",
+      "ru": "Какое платье хочет примерить Ама?",
+      "tr": "Ama hangi elbiseyi denemek istiyor?"
+     }
+    },
+    {
+     "at": 3,
+     "type": "tap",
+     "line": 3,
+     "extra": [
+      "gosto",
+      "cinco"
+     ]
+    },
+    {
+     "at": 5,
+     "type": "q",
+     "q": "Como ficou o primeiro vestido?",
+     "options": [
+      "Um pouco grande",
+      "Muito pequeno",
+      "Perfeito"
+     ],
+     "answer": 0,
+     "why": "Ama: “Ficou um pouco grande para mim.” → Um pouco grande",
+     "qTr": {
+      "en": "How did the first dress fit?",
+      "vi": "Chiếc váy đầu tiên mặc vừa thế nào?",
+      "es": "¿Cómo le quedó el primer vestido?",
+      "fr": "Comment allait la première robe ?",
+      "de": "Wie passte das erste Kleid?",
+      "id": "Bagaimana pas gaun yang pertama?",
+      "th": "ชุดเดรสตัวแรกใส่แล้วเป็นอย่างไร",
+      "zh": "第一件连衣裙穿起来怎么样？",
+      "ja": "最初のワンピースはどうでしたか？",
+      "ko": "첫 번째 원피스는 어땠습니까?",
+      "hi": "पहली ड्रेस कैसी फ़िट हुई?",
+      "ar": "كيف كان الفستان الأول عليها؟",
+      "ru": "Как село первое платье?",
+      "tr": "İlk elbise nasıl oldu?"
+     }
+    },
+    {
+     "at": 10,
+     "type": "q",
+     "q": "Quanto custa o vestido?",
+     "options": [
+      "Cento e vinte reais",
+      "Cento e dois reais",
+      "Duzentos reais"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Custa cento e vinte reais.” → Cento e vinte reais",
+     "qTr": {
+      "en": "How much does the dress cost?",
+      "vi": "Chiếc váy giá bao nhiêu?",
+      "es": "¿Cuánto cuesta el vestido?",
+      "fr": "Combien coûte la robe ?",
+      "de": "Wie viel kostet das Kleid?",
+      "id": "Berapa harga gaun itu?",
+      "th": "ชุดเดรสราคาเท่าไหร่",
+      "zh": "这件连衣裙多少钱？",
+      "ja": "ワンピースはいくらですか？",
+      "ko": "원피스는 얼마입니까?",
+      "hi": "ड्रेस कितने की है?",
+      "ar": "كم سعر الفستان؟",
+      "ru": "Сколько стоит платье?",
+      "tr": "Elbise ne kadar?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "match",
+     "pairs": [
+      {
+       "pt": "experimentar este vestido",
+       "m": {
+        "en": "try on this dress",
+        "vi": "thử chiếc váy này",
+        "es": "probarse este vestido",
+        "fr": "essayer cette robe",
+        "de": "dieses Kleid anprobieren",
+        "id": "mencoba gaun ini",
+        "th": "ลองชุดเดรสตัวนี้",
+        "zh": "试穿这件连衣裙",
+        "ja": "このワンピースを試着する",
+        "ko": "이 원피스를 입어 보다",
+        "hi": "यह ड्रेस पहनकर देखना",
+        "ar": "تجربة هذا الفستان",
+        "ru": "примерить это платье",
+        "tr": "bu elbiseyi denemek"
+       }
+      },
+      {
+       "pt": "Qual é o seu tamanho?",
+       "m": {
+        "en": "What is your size?",
+        "vi": "Chị mặc cỡ nào ạ?",
+        "es": "¿Cuál es su talla?",
+        "fr": "Quelle est votre taille ?",
+        "de": "Welche Größe haben Sie?",
+        "id": "Ukuran Ibu berapa?",
+        "th": "คุณใส่ไซซ์อะไรครับ",
+        "zh": "请问您穿多大尺码？",
+        "ja": "サイズはおいくつですか？",
+        "ko": "사이즈가 어떻게 되십니까?",
+        "hi": "आपका साइज़ क्या है?",
+        "ar": "ما هو مقاسك؟",
+        "ru": "Какой у вас размер?",
+        "tr": "Bedeniniz nedir?"
+       }
+      },
+      {
+       "pt": "O provador é ali.",
+       "m": {
+        "en": "The fitting room is over there.",
+        "vi": "Phòng thử đồ ở đằng kia ạ.",
+        "es": "El probador está allí.",
+        "fr": "La cabine d'essayage est là-bas.",
+        "de": "Die Umkleidekabine ist dort drüben.",
+        "id": "Ruang ganti ada di sana.",
+        "th": "ห้องลองเสื้ออยู่ตรงนั้นครับ",
+        "zh": "试衣间在那边。",
+        "ja": "試着室はあちらです。",
+        "ko": "탈의실은 저쪽입니다.",
+        "hi": "ट्रायल रूम वहाँ है।",
+        "ar": "غرفة القياس هناك.",
+        "ru": "Примерочная вон там.",
+        "tr": "Deneme kabini şurada."
+       }
+      },
+      {
+       "pt": "Posso pagar com cartão?",
+       "m": {
+        "en": "May I pay by card?",
+        "vi": "Tôi có thể trả bằng thẻ không?",
+        "es": "¿Puedo pagar con tarjeta?",
+        "fr": "Puis-je payer par carte ?",
+        "de": "Kann ich mit Karte bezahlen?",
+        "id": "Bolehkah saya membayar dengan kartu?",
+        "th": "จ่ายด้วยบัตรได้ไหมคะ",
+        "zh": "可以刷卡吗？",
+        "ja": "カードで支払えますか？",
+        "ko": "카드로 결제해도 됩니까?",
+        "hi": "क्या मैं कार्ड से भुगतान कर सकती हूँ?",
+        "ar": "هل يمكنني الدفع بالبطاقة؟",
+        "ru": "Могу ли я заплатить картой?",
+        "tr": "Kartla ödeyebilir miyim?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt-fim-de-semana",
+   "kind": "story",
+   "cefr": "A2",
+   "em": "🏖️",
+   "title": "O fim de semana",
+   "titleTr": {
+    "en": "The weekend",
+    "vi": "Cuối tuần",
+    "es": "El fin de semana",
+    "fr": "Le week-end",
+    "de": "Das Wochenende",
+    "id": "Akhir pekan",
+    "th": "สุดสัปดาห์",
+    "zh": "周末",
+    "ja": "週末",
+    "ko": "주말",
+    "hi": "वीकेंड",
+    "ar": "عطلة نهاية الأسبوع",
+    "ru": "Выходные",
+    "tr": "Hafta sonu"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "pt": "Oi, Ama! Como foi o seu fim de semana?",
+     "tr": {
+      "en": "Hi, Ama! How was your weekend?",
+      "vi": "Chào Ama! Cuối tuần của cậu thế nào?",
+      "es": "¡Hola, Ama! ¿Cómo estuvo tu fin de semana?",
+      "fr": "Salut, Ama ! Comment s'est passé ton week-end ?",
+      "de": "Hi, Ama! Wie war dein Wochenende?",
+      "id": "Hai, Ama! Bagaimana akhir pekanmu?",
+      "th": "หวัดดี อามา! สุดสัปดาห์ของเธอเป็นยังไงบ้างครับ",
+      "zh": "嗨，Ama！你周末过得怎么样？",
+      "ja": "やあ、Ama！週末はどうだった？",
+      "ko": "안녕하세요, Ama! 주말 어땠어요?",
+      "hi": "हाय, Ama! तुम्हारा वीकेंड कैसा रहा?",
+      "ar": "مرحبًا يا Ama! كيف كانت عطلة نهاية أسبوعك؟",
+      "ru": "Привет, Ама! Как прошли твои выходные?",
+      "tr": "Selam, Ama! Hafta sonun nasıldı?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Foi ótimo! No sábado, eu fui à praia.",
+     "tr": {
+      "en": "It was great! On Saturday, I went to the beach.",
+      "vi": "Tuyệt lắm! Thứ Bảy mình đã đi biển.",
+      "es": "¡Fue genial! El sábado fui a la playa.",
+      "fr": "C'était super ! Samedi, je suis allée à la plage.",
+      "de": "Es war toll! Am Samstag war ich am Strand.",
+      "id": "Seru banget! Hari Sabtu aku pergi ke pantai.",
+      "th": "สนุกมากเลยค่ะ! วันเสาร์ฉันไปทะเลมา",
+      "zh": "太棒了！星期六我去了海边。",
+      "ja": "最高だったよ！土曜日はビーチに行ったの。",
+      "ko": "아주 좋았어요! 토요일에 해변에 갔어요.",
+      "hi": "बहुत बढ़िया! शनिवार को मैं समुद्र तट पर गई थी।",
+      "ar": "كانت رائعة! يوم السبت ذهبت إلى الشاطئ.",
+      "ru": "Отлично! В субботу я ходила на пляж.",
+      "tr": "Harikaydı! Cumartesi plaja gittim."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Com quem você foi?",
+     "tr": {
+      "en": "Who did you go with?",
+      "vi": "Cậu đi với ai thế?",
+      "es": "¿Con quién fuiste?",
+      "fr": "Tu y es allée avec qui ?",
+      "de": "Mit wem warst du da?",
+      "id": "Kamu pergi dengan siapa?",
+      "th": "เธอไปกับใครครับ",
+      "zh": "你和谁一起去的？",
+      "ja": "誰と行ったの？",
+      "ko": "누구랑 갔어요?",
+      "hi": "तुम किसके साथ गई थीं?",
+      "ar": "مع من ذهبتِ؟",
+      "ru": "С кем ты ходила?",
+      "tr": "Kiminle gittin?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Com a minha irmã. Nós comemos camarão.",
+     "tr": {
+      "en": "With my sister. We ate shrimp.",
+      "vi": "Với chị gái mình. Bọn mình đã ăn tôm.",
+      "es": "Con mi hermana. Comimos camarones.",
+      "fr": "Avec ma sœur. Nous avons mangé des crevettes.",
+      "de": "Mit meiner Schwester. Wir haben Garnelen gegessen.",
+      "id": "Dengan saudara perempuanku. Kami makan udang.",
+      "th": "ไปกับพี่สาวค่ะ เรากินกุ้งกัน",
+      "zh": "和我姐姐。我们吃了虾。",
+      "ja": "姉と。エビを食べたよ。",
+      "ko": "언니랑요. 새우를 먹었어요.",
+      "hi": "अपनी बहन के साथ। हमने झींगा खाया।",
+      "ar": "مع أختي. أكلنا الروبيان.",
+      "ru": "С сестрой. Мы ели креветки.",
+      "tr": "Kız kardeşimle. Karides yedik."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "E no domingo, o que você fez?",
+     "tr": {
+      "en": "And on Sunday, what did you do?",
+      "vi": "Còn Chủ Nhật, cậu đã làm gì?",
+      "es": "¿Y el domingo, qué hiciste?",
+      "fr": "Et dimanche, qu'est-ce que tu as fait ?",
+      "de": "Und was hast du am Sonntag gemacht?",
+      "id": "Terus hari Minggu, kamu ngapain?",
+      "th": "แล้ววันอาทิตย์เธอทำอะไรครับ",
+      "zh": "那星期天你做了什么？",
+      "ja": "日曜日は何をしたの？",
+      "ko": "일요일엔 뭐 했어요?",
+      "hi": "और रविवार को तुमने क्या किया?",
+      "ar": "وماذا فعلتِ يوم الأحد؟",
+      "ru": "А что ты делала в воскресенье?",
+      "tr": "Peki pazar günü ne yaptın?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Fiquei em casa e li um livro.",
+     "tr": {
+      "en": "I stayed home and read a book.",
+      "vi": "Mình ở nhà và đọc một cuốn sách.",
+      "es": "Me quedé en casa y leí un libro.",
+      "fr": "Je suis restée à la maison et j'ai lu un livre.",
+      "de": "Ich bin zu Hause geblieben und habe ein Buch gelesen.",
+      "id": "Aku tinggal di rumah dan membaca buku.",
+      "th": "อยู่บ้านแล้วก็อ่านหนังสือค่ะ",
+      "zh": "我待在家里看了一本书。",
+      "ja": "家にいて、本を読んだよ。",
+      "ko": "집에 있으면서 책을 읽었어요.",
+      "hi": "मैं घर पर रही और एक किताब पढ़ी।",
+      "ar": "بقيت في البيت وقرأت كتابًا.",
+      "ru": "Я осталась дома и читала книгу.",
+      "tr": "Evde kaldım ve bir kitap okudum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Eu fui ao cinema com meus amigos.",
+     "tr": {
+      "en": "I went to the movies with my friends.",
+      "vi": "Mình đã đi xem phim với bạn bè.",
+      "es": "Yo fui al cine con mis amigos.",
+      "fr": "Je suis allé au cinéma avec mes amis.",
+      "de": "Ich war mit meinen Freunden im Kino.",
+      "id": "Aku pergi ke bioskop bersama teman-temanku.",
+      "th": "ผมไปดูหนังกับเพื่อน ๆ ครับ",
+      "zh": "我和朋友们去看电影了。",
+      "ja": "僕は友達と映画に行ったよ。",
+      "ko": "저는 친구들이랑 영화관에 갔어요.",
+      "hi": "मैं अपने दोस्तों के साथ सिनेमा गया था।",
+      "ar": "ذهبت إلى السينما مع أصدقائي.",
+      "ru": "Я ходил в кино с друзьями.",
+      "tr": "Ben arkadaşlarımla sinemaya gittim."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Que filme vocês viram?",
+     "tr": {
+      "en": "What movie did you see?",
+      "vi": "Các cậu đã xem phim gì thế?",
+      "es": "¿Qué película vieron?",
+      "fr": "Vous avez vu quel film ?",
+      "de": "Welchen Film habt ihr gesehen?",
+      "id": "Kalian nonton film apa?",
+      "th": "พวกเธอดูหนังเรื่องอะไรคะ",
+      "zh": "你们看了什么电影？",
+      "ja": "どんな映画を見たの？",
+      "ko": "무슨 영화를 봤어요?",
+      "hi": "तुम लोगों ने कौन सी फ़िल्म देखी?",
+      "ar": "أي فيلم شاهدتم؟",
+      "ru": "Какой фильм вы смотрели?",
+      "tr": "Hangi filmi izlediniz?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Vimos uma comédia brasileira muito engraçada.",
+     "tr": {
+      "en": "We saw a very funny Brazilian comedy.",
+      "vi": "Bọn mình đã xem một bộ phim hài Brazil rất vui nhộn.",
+      "es": "Vimos una comedia brasileña muy divertida.",
+      "fr": "Nous avons vu une comédie brésilienne très drôle.",
+      "de": "Wir haben eine sehr lustige brasilianische Komödie gesehen.",
+      "id": "Kami menonton komedi Brasil yang lucu banget.",
+      "th": "เราดูหนังตลกบราซิลที่ตลกมากครับ",
+      "zh": "我们看了一部非常搞笑的巴西喜剧片。",
+      "ja": "すごく面白いブラジルのコメディを見たよ。",
+      "ko": "아주 웃긴 브라질 코미디를 봤어요.",
+      "hi": "हमने एक बहुत मज़ेदार ब्राज़ीलियाई कॉमेडी देखी।",
+      "ar": "شاهدنا كوميديا برازيلية مضحكة جدًا.",
+      "ru": "Мы смотрели очень смешную бразильскую комедию.",
+      "tr": "Çok komik bir Brezilya komedisi izledik."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Eu quero ver esse filme também.",
+     "tr": {
+      "en": "I want to see that movie too.",
+      "vi": "Mình cũng muốn xem phim đó.",
+      "es": "Yo también quiero ver esa película.",
+      "fr": "Moi aussi, je veux voir ce film.",
+      "de": "Ich möchte diesen Film auch sehen.",
+      "id": "Aku juga mau nonton film itu.",
+      "th": "ฉันก็อยากดูหนังเรื่องนั้นเหมือนกันค่ะ",
+      "zh": "我也想看那部电影。",
+      "ja": "私もその映画が見たいな。",
+      "ko": "저도 그 영화 보고 싶어요.",
+      "hi": "मैं भी वह फ़िल्म देखना चाहती हूँ।",
+      "ar": "أريد أن أشاهد هذا الفيلم أيضًا.",
+      "ru": "Я тоже хочу посмотреть этот фильм.",
+      "tr": "Ben de o filmi izlemek istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Vamos juntos no próximo sábado?",
+     "tr": {
+      "en": "Shall we go together next Saturday?",
+      "vi": "Thứ Bảy tuần sau mình đi cùng nhau nhé?",
+      "es": "¿Vamos juntos el próximo sábado?",
+      "fr": "On y va ensemble samedi prochain ?",
+      "de": "Gehen wir nächsten Samstag zusammen?",
+      "id": "Mau pergi bareng hari Sabtu depan?",
+      "th": "วันเสาร์หน้าไปด้วยกันไหมครับ",
+      "zh": "下周六我们一起去吧？",
+      "ja": "今度の土曜日、一緒に行かない？",
+      "ko": "다음 주 토요일에 같이 갈래요?",
+      "hi": "अगले शनिवार को साथ चलें?",
+      "ar": "هل نذهب معًا يوم السبت القادم؟",
+      "ru": "Пойдём вместе в следующую субботу?",
+      "tr": "Önümüzdeki cumartesi birlikte gidelim mi?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Vamos, sim! Combinado!",
+     "tr": {
+      "en": "Yes, let's go! Deal!",
+      "vi": "Đi chứ! Chốt nhé!",
+      "es": "¡Sí, vamos! ¡Hecho!",
+      "fr": "Oui, allons-y ! D'accord !",
+      "de": "Ja, gern! Abgemacht!",
+      "id": "Ayo, dong! Sepakat!",
+      "th": "ไปสิคะ! ตกลงค่ะ!",
+      "zh": "好啊！一言为定！",
+      "ja": "行く行く！決まりね！",
+      "ko": "네, 좋아요! 그렇게 해요!",
+      "hi": "हाँ, चलते हैं! पक्का!",
+      "ar": "نعم، لنذهب! اتفقنا!",
+      "ru": "Да, пойдём! Договорились!",
+      "tr": "Gidelim tabii! Anlaştık!"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 2,
+     "type": "tap",
+     "line": 2,
+     "extra": [
+      "onde",
+      "foi"
+     ]
+    },
+    {
+     "at": 3,
+     "type": "q",
+     "q": "Com quem Ama foi à praia?",
+     "options": [
+      "Com a irmã",
+      "Com o irmão",
+      "Com Carlos"
+     ],
+     "answer": 0,
+     "why": "Ama: “Com a minha irmã. Nós comemos camarão.” → Com a irmã",
+     "qTr": {
+      "en": "Who did Ama go to the beach with?",
+      "vi": "Ama đã đi biển với ai?",
+      "es": "¿Con quién fue Ama a la playa?",
+      "fr": "Avec qui Ama est-elle allée à la plage ?",
+      "de": "Mit wem war Ama am Strand?",
+      "id": "Ama pergi ke pantai dengan siapa?",
+      "th": "อามาไปทะเลกับใคร",
+      "zh": "Ama和谁一起去了海边？",
+      "ja": "Amaは誰とビーチに行きましたか？",
+      "ko": "Ama는 누구와 해변에 갔습니까?",
+      "hi": "Ama समुद्र तट पर किसके साथ गई?",
+      "ar": "مع من ذهبت Ama إلى الشاطئ؟",
+      "ru": "С кем Ама ходила на пляж?",
+      "tr": "Ama plaja kiminle gitti?"
+     }
+    },
+    {
+     "at": 5,
+     "type": "q",
+     "q": "O que Ama fez no domingo?",
+     "options": [
+      "Leu um livro",
+      "Foi ao cinema",
+      "Foi à praia"
+     ],
+     "answer": 0,
+     "why": "Ama: “Fiquei em casa e li um livro.” → Leu um livro",
+     "qTr": {
+      "en": "What did Ama do on Sunday?",
+      "vi": "Ama đã làm gì vào Chủ Nhật?",
+      "es": "¿Qué hizo Ama el domingo?",
+      "fr": "Qu'est-ce qu'Ama a fait dimanche ?",
+      "de": "Was hat Ama am Sonntag gemacht?",
+      "id": "Apa yang Ama lakukan pada hari Minggu?",
+      "th": "วันอาทิตย์อามาทำอะไร",
+      "zh": "Ama星期天做了什么？",
+      "ja": "Amaは日曜日に何をしましたか？",
+      "ko": "Ama는 일요일에 무엇을 했습니까?",
+      "hi": "Ama ने रविवार को क्या किया?",
+      "ar": "ماذا فعلت Ama يوم الأحد؟",
+      "ru": "Что Ама делала в воскресенье?",
+      "tr": "Ama pazar günü ne yaptı?"
+     }
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "Que tipo de filme Carlos viu?",
+     "options": [
+      "Uma comédia",
+      "Um drama",
+      "Um filme de terror"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Vimos uma comédia brasileira muito engraçada.” → Uma comédia",
+     "qTr": {
+      "en": "What kind of movie did Carlos see?",
+      "vi": "Carlos đã xem loại phim gì?",
+      "es": "¿Qué tipo de película vio Carlos?",
+      "fr": "Quel genre de film Carlos a-t-il vu ?",
+      "de": "Was für einen Film hat Carlos gesehen?",
+      "id": "Film jenis apa yang ditonton Carlos?",
+      "th": "คาร์ลอสดูหนังประเภทไหน",
+      "zh": "Carlos看了什么类型的电影？",
+      "ja": "Carlosはどんな種類の映画を見ましたか？",
+      "ko": "Carlos는 어떤 종류의 영화를 봤습니까?",
+      "hi": "Carlos ने किस तरह की फ़िल्म देखी?",
+      "ar": "أي نوع من الأفلام شاهد Carlos؟",
+      "ru": "Какой фильм смотрел Карлос?",
+      "tr": "Carlos ne tür bir film izledi?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "match",
+     "pairs": [
+      {
+       "pt": "Como foi o seu fim de semana?",
+       "m": {
+        "en": "How was your weekend?",
+        "vi": "Cuối tuần của cậu thế nào?",
+        "es": "¿Cómo estuvo tu fin de semana?",
+        "fr": "Comment s'est passé ton week-end ?",
+        "de": "Wie war dein Wochenende?",
+        "id": "Bagaimana akhir pekanmu?",
+        "th": "สุดสัปดาห์ของเธอเป็นยังไงบ้าง",
+        "zh": "你周末过得怎么样？",
+        "ja": "週末はどうだった？",
+        "ko": "주말 어땠어요?",
+        "hi": "तुम्हारा वीकेंड कैसा रहा?",
+        "ar": "كيف كانت عطلة نهاية أسبوعك؟",
+        "ru": "Как прошли твои выходные?",
+        "tr": "Hafta sonun nasıldı?"
+       }
+      },
+      {
+       "pt": "Fiquei em casa",
+       "m": {
+        "en": "I stayed home",
+        "vi": "Mình ở nhà",
+        "es": "Me quedé en casa",
+        "fr": "Je suis restée à la maison",
+        "de": "Ich bin zu Hause geblieben",
+        "id": "Aku tinggal di rumah",
+        "th": "อยู่บ้านค่ะ",
+        "zh": "我待在家里",
+        "ja": "家にいたよ",
+        "ko": "집에 있었어요",
+        "hi": "मैं घर पर रही",
+        "ar": "بقيت في البيت",
+        "ru": "Я осталась дома",
+        "tr": "Evde kaldım"
+       }
+      },
+      {
+       "pt": "Vimos uma comédia",
+       "m": {
+        "en": "We saw a comedy",
+        "vi": "Bọn mình đã xem một phim hài",
+        "es": "Vimos una comedia",
+        "fr": "Nous avons vu une comédie",
+        "de": "Wir haben eine Komödie gesehen",
+        "id": "Kami menonton sebuah komedi",
+        "th": "เราดูหนังตลกครับ",
+        "zh": "我们看了一部喜剧片",
+        "ja": "コメディを見たよ",
+        "ko": "코미디를 봤어요",
+        "hi": "हमने एक कॉमेडी देखी",
+        "ar": "شاهدنا فيلمًا كوميديًا",
+        "ru": "Мы смотрели комедию",
+        "tr": "Bir komedi izledik"
+       }
+      },
+      {
+       "pt": "Vamos juntos no próximo sábado?",
+       "m": {
+        "en": "Shall we go together next Saturday?",
+        "vi": "Thứ Bảy tuần sau mình đi cùng nhau nhé?",
+        "es": "¿Vamos juntos el próximo sábado?",
+        "fr": "On y va ensemble samedi prochain ?",
+        "de": "Gehen wir nächsten Samstag zusammen?",
+        "id": "Mau pergi bareng hari Sabtu depan?",
+        "th": "วันเสาร์หน้าไปด้วยกันไหมครับ",
+        "zh": "下周六我们一起去吧？",
+        "ja": "今度の土曜日、一緒に行かない？",
+        "ko": "다음 주 토요일에 같이 갈래요?",
+        "hi": "अगले शनिवार को साथ चलें?",
+        "ar": "هل نذهب معًا يوم السبت القادم؟",
+        "ru": "Пойдём вместе в следующую субботу?",
+        "tr": "Önümüzdeki cumartesi birlikte gidelim mi?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt-passagem",
+   "kind": "story",
+   "cefr": "A2",
+   "em": "🚌",
+   "title": "Comprar uma passagem",
+   "titleTr": {
+    "en": "Buying a ticket",
+    "vi": "Mua vé",
+    "es": "Comprar un billete",
+    "fr": "Acheter un billet",
+    "de": "Eine Fahrkarte kaufen",
+    "id": "Membeli tiket",
+    "th": "ซื้อตั๋ว",
+    "zh": "买车票",
+    "ja": "切符を買う",
+    "ko": "표 사기",
+    "hi": "टिकट खरीदना",
+    "ar": "شراء تذكرة",
+    "ru": "Покупка билета",
+    "tr": "Bilet almak"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "pt": "Boa tarde! Quero uma passagem para Curitiba.",
+     "tr": {
+      "en": "Good afternoon! I'd like a ticket to Curitiba.",
+      "vi": "Chào buổi chiều! Tôi muốn mua một vé đi Curitiba ạ.",
+      "es": "¡Buenas tardes! Quiero un billete para Curitiba.",
+      "fr": "Bonjour ! Je voudrais un billet pour Curitiba.",
+      "de": "Guten Tag! Ich möchte eine Fahrkarte nach Curitiba.",
+      "id": "Selamat sore! Saya mau satu tiket ke Curitiba.",
+      "th": "สวัสดีตอนบ่ายค่ะ ดิฉันต้องการตั๋วไป Curitiba ค่ะ",
+      "zh": "下午好！我想买一张去Curitiba的票。",
+      "ja": "こんにちは！Curitiba行きの切符をお願いします。",
+      "ko": "안녕하세요! Curitiba행 표를 한 장 주세요.",
+      "hi": "नमस्कार! मुझे Curitiba का एक टिकट चाहिए।",
+      "ar": "مساء الخير! أريد تذكرة إلى Curitiba.",
+      "ru": "Добрый день! Мне нужен билет до Curitiba.",
+      "tr": "İyi günler! Curitiba'ya bir bilet istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Para quando a senhora quer viajar?",
+     "tr": {
+      "en": "When would you like to travel, ma'am?",
+      "vi": "Chị muốn đi vào lúc nào ạ?",
+      "es": "¿Para cuándo desea viajar, señora?",
+      "fr": "Pour quand souhaitez-vous voyager, madame ?",
+      "de": "Wann möchten Sie reisen, gnädige Frau?",
+      "id": "Anda ingin berangkat kapan, Bu?",
+      "th": "คุณผู้หญิงต้องการเดินทางเมื่อไรครับ",
+      "zh": "女士，请问您想什么时候出发？",
+      "ja": "お客様、いつご出発のご予定でしょうか？",
+      "ko": "손님, 언제 출발하실 건가요?",
+      "hi": "मैडम, आप कब यात्रा करना चाहेंगी?",
+      "ar": "متى تريدين السفر يا سيدتي؟",
+      "ru": "Когда вы хотите поехать, госпожа?",
+      "tr": "Ne zaman seyahat etmek istersiniz, hanımefendi?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Para amanhã de manhã, se possível.",
+     "tr": {
+      "en": "For tomorrow morning, if possible.",
+      "vi": "Nếu được thì sáng mai ạ.",
+      "es": "Para mañana por la mañana, si es posible.",
+      "fr": "Pour demain matin, si possible.",
+      "de": "Für morgen früh, wenn möglich.",
+      "id": "Untuk besok pagi, kalau bisa.",
+      "th": "พรุ่งนี้เช้า ถ้าเป็นไปได้ค่ะ",
+      "zh": "如果可以的话，明天上午。",
+      "ja": "できれば、明日の朝でお願いします。",
+      "ko": "가능하면 내일 아침으로 부탁드려요.",
+      "hi": "अगर हो सके तो कल सुबह के लिए।",
+      "ar": "ليوم غد صباحًا، إن أمكن.",
+      "ru": "На завтра, на утро, если возможно.",
+      "tr": "Mümkünse yarın sabah için."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Temos um ônibus às oito e meia.",
+     "tr": {
+      "en": "We have a bus at eight thirty.",
+      "vi": "Chúng tôi có một chuyến xe buýt lúc tám giờ rưỡi ạ.",
+      "es": "Tenemos un autobús a las ocho y media.",
+      "fr": "Nous avons un bus à huit heures trente.",
+      "de": "Wir haben einen Bus um halb neun.",
+      "id": "Kami punya bus pukul setengah sembilan.",
+      "th": "มีรถบัสเวลา 08:30 น. ครับ",
+      "zh": "我们有一班八点半的大巴。",
+      "ja": "8時半のバスがございます。",
+      "ko": "8시 30분 버스가 있습니다.",
+      "hi": "हमारे पास साढ़े आठ बजे की बस है।",
+      "ar": "لدينا حافلة في الثامنة والنصف.",
+      "ru": "У нас есть автобус в половине девятого.",
+      "tr": "Sekiz buçukta bir otobüsümüz var."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Quanto tempo dura a viagem?",
+     "tr": {
+      "en": "How long does the trip take?",
+      "vi": "Chuyến đi mất bao lâu ạ?",
+      "es": "¿Cuánto dura el viaje?",
+      "fr": "Combien de temps dure le trajet ?",
+      "de": "Wie lange dauert die Fahrt?",
+      "id": "Berapa lama perjalanannya?",
+      "th": "การเดินทางใช้เวลานานแค่ไหนคะ",
+      "zh": "路上要多长时间？",
+      "ja": "移動時間はどのくらいですか？",
+      "ko": "이동 시간이 얼마나 걸리나요?",
+      "hi": "यात्रा में कितना समय लगता है?",
+      "ar": "كم تستغرق الرحلة؟",
+      "ru": "Сколько времени длится поездка?",
+      "tr": "Yolculuk ne kadar sürüyor?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "São seis horas, com uma parada.",
+     "tr": {
+      "en": "Six hours, with one stop.",
+      "vi": "Sáu tiếng, có một điểm dừng ạ.",
+      "es": "Seis horas, con una parada.",
+      "fr": "Six heures, avec un arrêt.",
+      "de": "Sechs Stunden, mit einem Zwischenstopp.",
+      "id": "Enam jam, dengan satu kali berhenti.",
+      "th": "หกชั่วโมง แวะพักหนึ่งครั้งครับ",
+      "zh": "六个小时，中途停靠一次。",
+      "ja": "6時間で、途中1回停車いたします。",
+      "ko": "6시간이고, 중간에 한 번 정차합니다.",
+      "hi": "छह घंटे, बीच में एक ठहराव के साथ।",
+      "ar": "ست ساعات، مع توقف واحد.",
+      "ru": "Шесть часов, с одной остановкой.",
+      "tr": "Altı saat, bir molayla."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Tem ônibus de volta no domingo?",
+     "tr": {
+      "en": "Is there a bus back on Sunday?",
+      "vi": "Chủ nhật có xe chiều về không ạ?",
+      "es": "¿Hay autobús de vuelta el domingo?",
+      "fr": "Y a-t-il un bus pour le retour dimanche ?",
+      "de": "Gibt es am Sonntag einen Bus zurück?",
+      "id": "Apakah ada bus pulang hari Minggu?",
+      "th": "วันอาทิตย์มีรถบัสขากลับไหมคะ",
+      "zh": "周日有返程的大巴吗？",
+      "ja": "日曜日の帰りのバスはありますか？",
+      "ko": "일요일에 돌아오는 버스가 있나요?",
+      "hi": "क्या रविवार को वापसी की बस है?",
+      "ar": "هل توجد حافلة عودة يوم الأحد؟",
+      "ru": "В воскресенье есть автобус обратно?",
+      "tr": "Pazar günü dönüş otobüsü var mı?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Sim, sai às cinco da tarde.",
+     "tr": {
+      "en": "Yes, it leaves at five in the afternoon.",
+      "vi": "Có ạ, xe khởi hành lúc năm giờ chiều.",
+      "es": "Sí, sale a las cinco de la tarde.",
+      "fr": "Oui, il part à dix-sept heures.",
+      "de": "Ja, er fährt um fünf Uhr nachmittags ab.",
+      "id": "Ya, berangkat pukul lima sore.",
+      "th": "มีครับ ออกเวลาห้าโมงเย็น",
+      "zh": "有，下午五点发车。",
+      "ja": "はい、午後5時に出発いたします。",
+      "ko": "네, 오후 5시에 출발합니다.",
+      "hi": "जी हाँ, वह शाम पाँच बजे निकलती है।",
+      "ar": "نعم، تنطلق في الخامسة مساءً.",
+      "ru": "Да, отправляется в пять часов вечера.",
+      "tr": "Evet, akşamüstü beşte kalkıyor."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Quero uma passagem de ida e volta.",
+     "tr": {
+      "en": "I'd like a round-trip ticket.",
+      "vi": "Tôi muốn mua vé khứ hồi ạ.",
+      "es": "Quiero un billete de ida y vuelta.",
+      "fr": "Je voudrais un billet aller-retour.",
+      "de": "Ich möchte eine Fahrkarte für Hin- und Rückfahrt.",
+      "id": "Saya mau tiket pulang-pergi.",
+      "th": "ดิฉันต้องการตั๋วไป-กลับค่ะ",
+      "zh": "我要买往返票。",
+      "ja": "往復の切符をお願いします。",
+      "ko": "왕복표로 주세요.",
+      "hi": "मुझे आने-जाने का टिकट चाहिए।",
+      "ar": "أريد تذكرة ذهاب وإياب.",
+      "ru": "Мне нужен билет туда и обратно.",
+      "tr": "Gidiş dönüş bilet istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "São duzentos e dez reais, senhora.",
+     "tr": {
+      "en": "That's two hundred and ten reais, ma'am.",
+      "vi": "Tổng cộng hai trăm mười reais ạ, thưa chị.",
+      "es": "Son doscientos diez reales, señora.",
+      "fr": "Cela fait deux cent dix reais, madame.",
+      "de": "Das macht zweihundertzehn Reais, gnädige Frau.",
+      "id": "Dua ratus sepuluh reais, Bu.",
+      "th": "สองร้อยสิบเรอัลครับ คุณผู้หญิง",
+      "zh": "一共二百一十雷亚尔，女士。",
+      "ja": "お客様、210レアルでございます。",
+      "ko": "210헤알입니다, 손님.",
+      "hi": "दो सौ दस रियाल हुए, मैडम।",
+      "ar": "المبلغ مئتان وعشرة ريالات برازيلية يا سيدتي.",
+      "ru": "С вас двести десять реалов, госпожа.",
+      "tr": "İki yüz on real tutuyor, hanımefendi."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Aqui está o dinheiro. Em que plataforma sai?",
+     "tr": {
+      "en": "Here's the money. Which platform does it leave from?",
+      "vi": "Đây là tiền ạ. Xe khởi hành ở bến nào ạ?",
+      "es": "Aquí tiene el dinero. ¿De qué andén sale?",
+      "fr": "Voici l'argent. De quel quai part-il ?",
+      "de": "Hier ist das Geld. Von welchem Bussteig fährt er ab?",
+      "id": "Ini uangnya. Berangkat dari peron berapa?",
+      "th": "นี่เงินค่ะ ออกจากชานชาลาไหนคะ",
+      "zh": "钱在这里。从哪个站台发车？",
+      "ja": "お金です。何番ホームから出ますか？",
+      "ko": "여기 돈 있습니다. 몇 번 승강장에서 출발하나요?",
+      "hi": "यह लीजिए पैसे। यह किस प्लेटफ़ॉर्म से निकलती है?",
+      "ar": "تفضّل النقود. من أي رصيف تنطلق؟",
+      "ru": "Вот деньги. С какой платформы отправляется?",
+      "tr": "Buyurun, para burada. Hangi perondan kalkıyor?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Na plataforma doze. Boa viagem!",
+     "tr": {
+      "en": "Platform twelve. Have a good trip!",
+      "vi": "Ở bến số mười hai ạ. Chúc chị một chuyến đi vui vẻ!",
+      "es": "En el andén doce. ¡Buen viaje!",
+      "fr": "Quai douze. Bon voyage !",
+      "de": "Bussteig zwölf. Gute Reise!",
+      "id": "Di peron dua belas. Selamat jalan!",
+      "th": "ชานชาลาที่สิบสองครับ เดินทางโดยสวัสดิภาพนะครับ",
+      "zh": "十二号站台。一路平安！",
+      "ja": "12番ホームです。良い旅を！",
+      "ko": "12번 승강장입니다. 즐거운 여행 되세요!",
+      "hi": "प्लेटफ़ॉर्म बारह पर। यात्रा शुभ हो!",
+      "ar": "على الرصيف رقم اثني عشر. رحلة سعيدة!",
+      "ru": "С платформы двенадцать. Счастливого пути!",
+      "tr": "On iki numaralı perondan. İyi yolculuklar!"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 0,
+     "type": "q",
+     "q": "Para onde Ama quer viajar?",
+     "options": [
+      "Para Curitiba",
+      "Para Salvador",
+      "Para Recife"
+     ],
+     "answer": 0,
+     "why": "Ama: “Boa tarde! Quero uma passagem para Curitiba.” → Para Curitiba",
+     "qTr": {
+      "en": "Where does Ama want to travel to?",
+      "vi": "Ama muốn đi đâu?",
+      "es": "¿A dónde quiere viajar Ama?",
+      "fr": "Où Ama veut-elle voyager ?",
+      "de": "Wohin möchte Ama reisen?",
+      "id": "Ama ingin pergi ke mana?",
+      "th": "Ama ต้องการเดินทางไปที่ไหน",
+      "zh": "Ama想去哪里？",
+      "ja": "Amaはどこへ行きたいですか？",
+      "ko": "Ama는 어디로 가고 싶어 하나요?",
+      "hi": "Ama कहाँ यात्रा करना चाहती है?",
+      "ar": "إلى أين تريد Ama أن تسافر؟",
+      "ru": "Куда хочет поехать Ama?",
+      "tr": "Ama nereye seyahat etmek istiyor?"
+     }
+    },
+    {
+     "at": 4,
+     "type": "tap",
+     "line": 4,
+     "extra": [
+      "dura",
+      "hoje"
+     ]
+    },
+    {
+     "at": 5,
+     "type": "q",
+     "q": "Quanto tempo dura a viagem?",
+     "options": [
+      "Seis horas",
+      "Duas horas",
+      "Oito horas"
+     ],
+     "answer": 0,
+     "why": "Carlos: “São seis horas, com uma parada.” → Seis horas",
+     "qTr": {
+      "en": "How long does the trip take?",
+      "vi": "Chuyến đi mất bao lâu ạ?",
+      "es": "¿Cuánto dura el viaje?",
+      "fr": "Combien de temps dure le trajet ?",
+      "de": "Wie lange dauert die Fahrt?",
+      "id": "Berapa lama perjalanannya?",
+      "th": "การเดินทางใช้เวลานานแค่ไหนคะ",
+      "zh": "路上要多长时间？",
+      "ja": "移動時間はどのくらいですか？",
+      "ko": "이동 시간이 얼마나 걸리나요?",
+      "hi": "यात्रा में कितना समय लगता है?",
+      "ar": "كم تستغرق الرحلة؟",
+      "ru": "Сколько времени длится поездка?",
+      "tr": "Yolculuk ne kadar sürüyor?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "q",
+     "q": "De qual plataforma sai o ônibus?",
+     "options": [
+      "Plataforma doze",
+      "Plataforma dois",
+      "Plataforma vinte"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Na plataforma doze. Boa viagem!” → Plataforma doze",
+     "qTr": {
+      "en": "Which platform does the bus leave from?",
+      "vi": "Xe buýt khởi hành từ bến nào?",
+      "es": "¿De qué andén sale el autobús?",
+      "fr": "De quel quai part le bus ?",
+      "de": "Von welchem Bussteig fährt der Bus ab?",
+      "id": "Bus berangkat dari peron berapa?",
+      "th": "รถบัสออกจากชานชาลาไหน",
+      "zh": "大巴从哪个站台发车？",
+      "ja": "バスは何番ホームから出ますか？",
+      "ko": "버스는 몇 번 승강장에서 출발하나요?",
+      "hi": "बस किस प्लेटफ़ॉर्म से निकलती है?",
+      "ar": "من أي رصيف تنطلق الحافلة؟",
+      "ru": "С какой платформы отправляется автобус?",
+      "tr": "Otobüs hangi perondan kalkıyor?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "match",
+     "pairs": [
+      {
+       "pt": "uma passagem para Curitiba",
+       "m": {
+        "en": "a ticket to Curitiba",
+        "vi": "một vé đi Curitiba",
+        "es": "un billete para Curitiba",
+        "fr": "un billet pour Curitiba",
+        "de": "eine Fahrkarte nach Curitiba",
+        "id": "satu tiket ke Curitiba",
+        "th": "ตั๋วไป Curitiba",
+        "zh": "一张去Curitiba的票",
+        "ja": "Curitiba行きの切符",
+        "ko": "Curitiba행 표 한 장",
+        "hi": "Curitiba का एक टिकट",
+        "ar": "تذكرة إلى Curitiba",
+        "ru": "билет до Curitiba",
+        "tr": "Curitiba'ya bir bilet"
+       }
+      },
+      {
+       "pt": "Quanto tempo dura a viagem?",
+       "m": {
+        "en": "How long does the trip take?",
+        "vi": "Chuyến đi mất bao lâu ạ?",
+        "es": "¿Cuánto dura el viaje?",
+        "fr": "Combien de temps dure le trajet ?",
+        "de": "Wie lange dauert die Fahrt?",
+        "id": "Berapa lama perjalanannya?",
+        "th": "การเดินทางใช้เวลานานแค่ไหนคะ",
+        "zh": "路上要多长时间？",
+        "ja": "移動時間はどのくらいですか？",
+        "ko": "이동 시간이 얼마나 걸리나요?",
+        "hi": "यात्रा में कितना समय लगता है?",
+        "ar": "كم تستغرق الرحلة؟",
+        "ru": "Сколько времени длится поездка?",
+        "tr": "Yolculuk ne kadar sürüyor?"
+       }
+      },
+      {
+       "pt": "ida e volta",
+       "m": {
+        "en": "round trip",
+        "vi": "khứ hồi",
+        "es": "ida y vuelta",
+        "fr": "aller-retour",
+        "de": "Hin- und Rückfahrt",
+        "id": "pulang-pergi",
+        "th": "ไป-กลับ",
+        "zh": "往返",
+        "ja": "往復",
+        "ko": "왕복",
+        "hi": "आना-जाना",
+        "ar": "ذهاب وإياب",
+        "ru": "туда и обратно",
+        "tr": "gidiş dönüş"
+       }
+      },
+      {
+       "pt": "Boa viagem!",
+       "m": {
+        "en": "Have a good trip!",
+        "vi": "Chúc chị một chuyến đi vui vẻ!",
+        "es": "¡Buen viaje!",
+        "fr": "Bon voyage !",
+        "de": "Gute Reise!",
+        "id": "Selamat jalan!",
+        "th": "เดินทางโดยสวัสดิภาพนะครับ",
+        "zh": "一路平安！",
+        "ja": "良い旅を！",
+        "ko": "즐거운 여행 되세요!",
+        "hi": "यात्रा शुभ हो!",
+        "ar": "رحلة سعيدة!",
+        "ru": "Счастливого пути!",
+        "tr": "İyi yolculuklar!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt-restaurante",
+   "kind": "story",
+   "cefr": "A2",
+   "em": "🍽️",
+   "title": "Jantar fora",
+   "titleTr": {
+    "en": "Dining out",
+    "vi": "Đi ăn tối ngoài",
+    "es": "Cenar fuera",
+    "fr": "Dîner au restaurant",
+    "de": "Auswärts essen gehen",
+    "id": "Makan malam di luar",
+    "th": "ออกไปทานอาหารเย็นนอกบ้าน",
+    "zh": "外出用餐",
+    "ja": "外食でディナー",
+    "ko": "외식하기",
+    "hi": "बाहर खाना खाना",
+    "ar": "العشاء خارج المنزل",
+    "ru": "Ужин в ресторане",
+    "tr": "Dışarıda akşam yemeği"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "pt": "Boa noite! Vocês têm reserva?",
+     "tr": {
+      "en": "Good evening! Do you have a reservation?",
+      "vi": "Chào buổi tối! Quý khách có đặt bàn trước không ạ?",
+      "es": "¡Buenas noches! ¿Tienen reserva?",
+      "fr": "Bonsoir ! Avez-vous une réservation ?",
+      "de": "Guten Abend! Haben Sie reserviert?",
+      "id": "Selamat malam! Apakah Anda sudah reservasi?",
+      "th": "สวัสดีตอนเย็นครับ ท่านจองโต๊ะไว้หรือเปล่าครับ",
+      "zh": "晚上好！请问你们有预订吗？",
+      "ja": "こんばんは！ご予約はされていますか？",
+      "ko": "안녕하세요! 예약하셨나요?",
+      "hi": "शुभ संध्या! क्या आपने आरक्षण करवाया है?",
+      "ar": "مساء الخير! هل لديكم حجز؟",
+      "ru": "Добрый вечер! У вас есть бронь?",
+      "tr": "İyi akşamlar! Rezervasyonunuz var mı?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Sim, uma mesa para dois, no nome de Ama.",
+     "tr": {
+      "en": "Yes, a table for two, under the name Ama.",
+      "vi": "Có ạ, một bàn cho hai người, đặt tên Ama.",
+      "es": "Sí, una mesa para dos, a nombre de Ama.",
+      "fr": "Oui, une table pour deux, au nom d'Ama.",
+      "de": "Ja, ein Tisch für zwei, auf den Namen Ama.",
+      "id": "Ya, satu meja untuk dua orang, atas nama Ama.",
+      "th": "มีค่ะ โต๊ะสำหรับสองท่าน จองในชื่อ Ama ค่ะ",
+      "zh": "有的，两个人的位子，订的是Ama的名字。",
+      "ja": "はい、2名のテーブルで、Amaの名前で予約しています。",
+      "ko": "네, 두 명 테이블로 Ama 이름으로 예약했어요.",
+      "hi": "जी हाँ, दो लोगों की मेज़, Ama के नाम पर।",
+      "ar": "نعم، طاولة لشخصين باسم Ama.",
+      "ru": "Да, столик на двоих, на имя Ama.",
+      "tr": "Evet, iki kişilik bir masa, Ama adına."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Perfeito. Venham por aqui, por favor.",
+     "tr": {
+      "en": "Perfect. Please come this way.",
+      "vi": "Tuyệt quá. Mời quý khách đi lối này ạ.",
+      "es": "Perfecto. Pasen por aquí, por favor.",
+      "fr": "Parfait. Venez par ici, s'il vous plaît.",
+      "de": "Perfekt. Bitte kommen Sie hier entlang.",
+      "id": "Sempurna. Silakan lewat sini.",
+      "th": "เรียบร้อยครับ เชิญทางนี้เลยครับ",
+      "zh": "好的。请这边走。",
+      "ja": "かしこまりました。どうぞこちらへ。",
+      "ko": "좋습니다. 이쪽으로 오세요.",
+      "hi": "बहुत अच्छा। कृपया इधर आइए।",
+      "ar": "ممتاز. تفضلوا من هنا من فضلكم.",
+      "ru": "Отлично. Проходите сюда, пожалуйста.",
+      "tr": "Mükemmel. Buyurun, bu tarafa lütfen."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Pode trazer o cardápio?",
+     "tr": {
+      "en": "Could you bring the menu?",
+      "vi": "Anh mang thực đơn giúp tôi được không ạ?",
+      "es": "¿Puede traer la carta?",
+      "fr": "Pouvez-vous apporter la carte ?",
+      "de": "Könnten Sie uns die Speisekarte bringen?",
+      "id": "Bisa tolong bawakan menunya?",
+      "th": "ช่วยนำเมนูมาให้หน่อยได้ไหมคะ",
+      "zh": "可以请您拿一下菜单吗？",
+      "ja": "メニューを持ってきていただけますか？",
+      "ko": "메뉴판 좀 가져다 주시겠어요?",
+      "hi": "क्या आप मेन्यू ला सकते हैं?",
+      "ar": "هل يمكنك إحضار قائمة الطعام؟",
+      "ru": "Не могли бы вы принести меню?",
+      "tr": "Menüyü getirebilir misiniz?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Claro! Hoje o prato do dia é peixe.",
+     "tr": {
+      "en": "Of course! Today's special is fish.",
+      "vi": "Dạ được ạ! Món đặc biệt hôm nay là cá.",
+      "es": "¡Claro! Hoy el plato del día es pescado.",
+      "fr": "Bien sûr ! Aujourd'hui, le plat du jour est du poisson.",
+      "de": "Gern! Das Tagesgericht heute ist Fisch.",
+      "id": "Tentu! Menu spesial hari ini adalah ikan.",
+      "th": "ได้เลยครับ! วันนี้จานแนะนำประจำวันคือปลาครับ",
+      "zh": "当然可以！今日特餐是鱼。",
+      "ja": "かしこまりました！本日の日替わりは魚料理です。",
+      "ko": "물론입니다! 오늘의 요리는 생선입니다.",
+      "hi": "ज़रूर! आज का विशेष व्यंजन मछली है।",
+      "ar": "بالطبع! طبق اليوم هو السمك.",
+      "ru": "Конечно! Блюдо дня сегодня — рыба.",
+      "tr": "Elbette! Bugünün yemeği balık."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Eu quero o peixe com arroz e salada.",
+     "tr": {
+      "en": "I'll have the fish with rice and salad.",
+      "vi": "Tôi muốn món cá với cơm và salad ạ.",
+      "es": "Quiero el pescado con arroz y ensalada.",
+      "fr": "Je voudrais le poisson avec du riz et de la salade.",
+      "de": "Ich nehme den Fisch mit Reis und Salat.",
+      "id": "Saya mau ikan dengan nasi dan salad.",
+      "th": "ดิฉันขอปลากับข้าวและสลัดค่ะ",
+      "zh": "我要鱼，配米饭和沙拉。",
+      "ja": "ご飯とサラダ付きの魚をお願いします。",
+      "ko": "생선에 밥과 샐러드로 주세요.",
+      "hi": "मुझे चावल और सलाद के साथ मछली चाहिए।",
+      "ar": "أريد السمك مع الأرز والسلطة.",
+      "ru": "Я возьму рыбу с рисом и салатом.",
+      "tr": "Pilav ve salata ile balık istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "E para beber? Suco, água ou refrigerante?",
+     "tr": {
+      "en": "And to drink? Juice, water or soda?",
+      "vi": "Còn đồ uống thì sao ạ? Nước ép, nước lọc hay nước ngọt?",
+      "es": "¿Y para beber? ¿Zumo, agua o refresco?",
+      "fr": "Et comme boisson ? Jus, eau ou soda ?",
+      "de": "Und zu trinken? Saft, Wasser oder Limonade?",
+      "id": "Dan minumnya? Jus, air putih, atau minuman bersoda?",
+      "th": "แล้วเครื่องดื่มรับอะไรดีครับ น้ำผลไม้ น้ำเปล่า หรือน้ำอัดลมครับ",
+      "zh": "饮料呢？果汁、水还是汽水？",
+      "ja": "お飲み物はいかがなさいますか？ジュース、お水、それとも炭酸飲料でしょうか？",
+      "ko": "음료는 무엇으로 하시겠어요? 주스, 물, 아니면 탄산음료요?",
+      "hi": "और पीने के लिए? जूस, पानी या कोल्ड ड्रिंक?",
+      "ar": "وللشرب؟ عصير أم ماء أم مشروب غازي؟",
+      "ru": "А из напитков? Сок, вода или газировка?",
+      "tr": "İçecek olarak? Meyve suyu, su ya da gazlı içecek?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Um suco de laranja, por favor.",
+     "tr": {
+      "en": "An orange juice, please.",
+      "vi": "Cho tôi một ly nước cam ạ.",
+      "es": "Un zumo de naranja, por favor.",
+      "fr": "Un jus d'orange, s'il vous plaît.",
+      "de": "Einen Orangensaft, bitte.",
+      "id": "Satu jus jeruk, tolong.",
+      "th": "น้ำส้มหนึ่งแก้วค่ะ",
+      "zh": "请给我一杯橙汁。",
+      "ja": "オレンジジュースをお願いします。",
+      "ko": "오렌지 주스 한 잔 주세요.",
+      "hi": "एक संतरे का जूस, कृपया।",
+      "ar": "عصير برتقال، من فضلك.",
+      "ru": "Апельсиновый сок, пожалуйста.",
+      "tr": "Bir portakal suyu, lütfen."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Já volto com o seu pedido.",
+     "tr": {
+      "en": "I'll be right back with your order.",
+      "vi": "Tôi sẽ quay lại ngay với món của quý khách ạ.",
+      "es": "Enseguida vuelvo con su pedido.",
+      "fr": "Je reviens tout de suite avec votre commande.",
+      "de": "Ich bin gleich mit Ihrer Bestellung zurück.",
+      "id": "Saya segera kembali dengan pesanan Anda.",
+      "th": "เดี๋ยวผมนำอาหารที่สั่งมาให้นะครับ",
+      "zh": "我马上把您点的东西送来。",
+      "ja": "すぐにご注文の品をお持ちします。",
+      "ko": "곧 주문하신 음식을 가져다 드리겠습니다.",
+      "hi": "मैं अभी आपका ऑर्डर लेकर आता हूँ।",
+      "ar": "سأعود حالًا بطلبكم.",
+      "ru": "Сейчас вернусь с вашим заказом.",
+      "tr": "Hemen siparişinizle geliyorum."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Obrigada! A comida está deliciosa!",
+     "tr": {
+      "en": "Thank you! The food is delicious!",
+      "vi": "Cảm ơn anh! Đồ ăn ngon quá ạ!",
+      "es": "¡Gracias! ¡La comida está deliciosa!",
+      "fr": "Merci ! Le repas est délicieux !",
+      "de": "Danke! Das Essen ist köstlich!",
+      "id": "Terima kasih! Makanannya enak sekali!",
+      "th": "ขอบคุณค่ะ! อาหารอร่อยมากเลยค่ะ!",
+      "zh": "谢谢！饭菜太好吃了！",
+      "ja": "ありがとうございます！とても美味しいです！",
+      "ko": "감사합니다! 음식이 정말 맛있어요!",
+      "hi": "धन्यवाद! खाना बहुत स्वादिष्ट है!",
+      "ar": "شكرًا! الطعام لذيذ جدًا!",
+      "ru": "Спасибо! Еда очень вкусная!",
+      "tr": "Teşekkürler! Yemek çok lezzetli!"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Que bom! A senhora quer sobremesa?",
+     "tr": {
+      "en": "Glad to hear it! Would you like dessert, ma'am?",
+      "vi": "Thật tốt quá! Chị có muốn dùng tráng miệng không ạ?",
+      "es": "¡Qué bien! ¿Desea postre, señora?",
+      "fr": "Tant mieux ! Souhaitez-vous un dessert, madame ?",
+      "de": "Das freut mich! Möchten Sie einen Nachtisch, gnädige Frau?",
+      "id": "Syukurlah! Apakah Ibu ingin makanan penutup?",
+      "th": "ดีใจจังครับ! คุณผู้หญิงรับของหวานไหมครับ",
+      "zh": "太好了！女士，您要甜点吗？",
+      "ja": "それはようございました！お客様、デザートはいかがですか？",
+      "ko": "다행입니다! 디저트 드시겠어요, 손님?",
+      "hi": "बहुत अच्छा! क्या आप मिठाई लेंगी, मैडम?",
+      "ar": "يسعدني ذلك! هل ترغبين في تحلية يا سيدتي؟",
+      "ru": "Очень рад! Желаете десерт, госпожа?",
+      "tr": "Ne güzel! Tatlı ister misiniz, hanımefendi?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Quero, um pudim. E a conta, por favor.",
+     "tr": {
+      "en": "Yes, a pudding. And the check, please.",
+      "vi": "Có ạ, cho tôi một phần pudding. Và cho tôi thanh toán luôn ạ.",
+      "es": "Sí, un pudín. Y la cuenta, por favor.",
+      "fr": "Oui, un flan. Et l'addition, s'il vous plaît.",
+      "de": "Ja, einen Pudding. Und die Rechnung, bitte.",
+      "id": "Mau, satu puding. Dan tagihannya, tolong.",
+      "th": "รับค่ะ พุดดิ้งหนึ่งที่ และขอเช็คบิลด้วยค่ะ",
+      "zh": "要，一份布丁。还有，请结账。",
+      "ja": "はい、プリンをお願いします。それと、お会計もお願いします。",
+      "ko": "네, 푸딩 하나 주세요. 그리고 계산서도 부탁드려요.",
+      "hi": "जी हाँ, एक पुडिंग। और बिल भी, कृपया।",
+      "ar": "نعم، بودينغ. والحساب من فضلك.",
+      "ru": "Да, пудинг. И счёт, пожалуйста.",
+      "tr": "Evet, bir puding. Bir de hesabı alayım lütfen."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 1,
+     "type": "q",
+     "q": "Para quantas pessoas é a mesa?",
+     "options": [
+      "Para duas pessoas",
+      "Para quatro pessoas",
+      "Para uma pessoa"
+     ],
+     "answer": 0,
+     "why": "Ama: “Sim, uma mesa para dois, no nome de Ama.” → Para duas pessoas",
+     "qTr": {
+      "en": "How many people is the table for?",
+      "vi": "Bàn này dành cho mấy người?",
+      "es": "¿Para cuántas personas es la mesa?",
+      "fr": "Pour combien de personnes est la table ?",
+      "de": "Für wie viele Personen ist der Tisch?",
+      "id": "Meja itu untuk berapa orang?",
+      "th": "โต๊ะนี้สำหรับกี่คน",
+      "zh": "这张桌子是几个人的？",
+      "ja": "テーブルは何人用ですか？",
+      "ko": "테이블은 몇 명을 위한 건가요?",
+      "hi": "मेज़ कितने लोगों के लिए है?",
+      "ar": "لكم شخصًا الطاولة؟",
+      "ru": "На сколько человек столик?",
+      "tr": "Masa kaç kişilik?"
+     }
+    },
+    {
+     "at": 4,
+     "type": "q",
+     "q": "Qual é o prato do dia?",
+     "options": [
+      "Peixe",
+      "Frango",
+      "Carne"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Claro! Hoje o prato do dia é peixe.” → Peixe",
+     "qTr": {
+      "en": "What is the dish of the day?",
+      "vi": "Món đặc biệt hôm nay là gì?",
+      "es": "¿Cuál es el plato del día?",
+      "fr": "Quel est le plat du jour ?",
+      "de": "Was ist das Tagesgericht?",
+      "id": "Apa menu spesial hari ini?",
+      "th": "จานแนะนำประจำวันคืออะไร",
+      "zh": "今日特餐是什么？",
+      "ja": "本日の日替わりは何ですか？",
+      "ko": "오늘의 요리는 무엇인가요?",
+      "hi": "आज का विशेष व्यंजन क्या है?",
+      "ar": "ما هو طبق اليوم؟",
+      "ru": "Какое блюдо дня?",
+      "tr": "Günün yemeği nedir?"
+     }
+    },
+    {
+     "at": 5,
+     "type": "tap",
+     "line": 5,
+     "extra": [
+      "peixe",
+      "sopa"
+     ]
+    },
+    {
+     "at": 7,
+     "type": "q",
+     "q": "O que Ama quer beber?",
+     "options": [
+      "Suco de laranja",
+      "Água",
+      "Refrigerante"
+     ],
+     "answer": 0,
+     "why": "Ama: “Um suco de laranja, por favor.” → Suco de laranja",
+     "qTr": {
+      "en": "What does Ama want to drink?",
+      "vi": "Ama muốn uống gì?",
+      "es": "¿Qué quiere beber Ama?",
+      "fr": "Que veut boire Ama ?",
+      "de": "Was möchte Ama trinken?",
+      "id": "Ama ingin minum apa?",
+      "th": "Ama ต้องการดื่มอะไร",
+      "zh": "Ama想喝什么？",
+      "ja": "Amaは何を飲みたいですか？",
+      "ko": "Ama는 무엇을 마시고 싶어 하나요?",
+      "hi": "Ama क्या पीना चाहती है?",
+      "ar": "ماذا تريد Ama أن تشرب؟",
+      "ru": "Что хочет выпить Ama?",
+      "tr": "Ama ne içmek istiyor?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "match",
+     "pairs": [
+      {
+       "pt": "Vocês têm reserva?",
+       "m": {
+        "en": "Good evening! Do you have a reservation?",
+        "vi": "Chào buổi tối! Quý khách có đặt bàn trước không ạ?",
+        "es": "¡Buenas noches! ¿Tienen reserva?",
+        "fr": "Bonsoir ! Avez-vous une réservation ?",
+        "de": "Guten Abend! Haben Sie reserviert?",
+        "id": "Selamat malam! Apakah Anda sudah reservasi?",
+        "th": "สวัสดีตอนเย็นครับ ท่านจองโต๊ะไว้หรือเปล่าครับ",
+        "zh": "晚上好！请问你们有预订吗？",
+        "ja": "こんばんは！ご予約はされていますか？",
+        "ko": "안녕하세요! 예약하셨나요?",
+        "hi": "शुभ संध्या! क्या आपने आरक्षण करवाया है?",
+        "ar": "مساء الخير! هل لديكم حجز؟",
+        "ru": "Добрый вечер! У вас есть бронь?",
+        "tr": "İyi akşamlar! Rezervasyonunuz var mı?"
+       }
+      },
+      {
+       "pt": "Pode trazer o cardápio?",
+       "m": {
+        "en": "Could you bring the menu?",
+        "vi": "Anh mang thực đơn giúp tôi được không ạ?",
+        "es": "¿Puede traer la carta?",
+        "fr": "Pouvez-vous apporter la carte ?",
+        "de": "Könnten Sie uns die Speisekarte bringen?",
+        "id": "Bisa tolong bawakan menunya?",
+        "th": "ช่วยนำเมนูมาให้หน่อยได้ไหมคะ",
+        "zh": "可以请您拿一下菜单吗？",
+        "ja": "メニューを持ってきていただけますか？",
+        "ko": "메뉴판 좀 가져다 주시겠어요?",
+        "hi": "क्या आप मेन्यू ला सकते हैं?",
+        "ar": "هل يمكنك إحضار قائمة الطعام؟",
+        "ru": "Не могли бы вы принести меню?",
+        "tr": "Menüyü getirebilir misiniz?"
+       }
+      },
+      {
+       "pt": "o prato do dia",
+       "m": {
+        "en": "the dish of the day",
+        "vi": "món đặc biệt hôm nay",
+        "es": "el plato del día",
+        "fr": "le plat du jour",
+        "de": "das Tagesgericht",
+        "id": "menu spesial hari ini",
+        "th": "จานแนะนำประจำวัน",
+        "zh": "今日特餐",
+        "ja": "本日の日替わり",
+        "ko": "오늘의 요리",
+        "hi": "आज का विशेष व्यंजन",
+        "ar": "طبق اليوم",
+        "ru": "блюдо дня",
+        "tr": "günün yemeği"
+       }
+      },
+      {
+       "pt": "E a conta, por favor.",
+       "m": {
+        "en": "And the check, please.",
+        "vi": "Và cho tôi thanh toán ạ.",
+        "es": "Y la cuenta, por favor.",
+        "fr": "Et l'addition, s'il vous plaît.",
+        "de": "Und die Rechnung, bitte.",
+        "id": "Dan tagihannya, tolong.",
+        "th": "และขอเช็คบิลด้วยค่ะ",
+        "zh": "还有，请结账。",
+        "ja": "それと、お会計をお願いします。",
+        "ko": "그리고 계산서 부탁드려요.",
+        "hi": "और बिल भी, कृपया।",
+        "ar": "والحساب من فضلك.",
+        "ru": "И счёт, пожалуйста.",
+        "tr": "Bir de hesabı alayım lütfen."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt-bairro",
+   "kind": "story",
+   "cefr": "A2",
+   "em": "🏘️",
+   "title": "Meu bairro",
+   "titleTr": {
+    "en": "My neighborhood",
+    "vi": "Khu phố của mình",
+    "es": "Mi barrio",
+    "fr": "Mon quartier",
+    "de": "Meine Nachbarschaft",
+    "id": "Lingkunganku",
+    "th": "ย่านของฉัน",
+    "zh": "我的街区",
+    "ja": "私の街",
+    "ko": "우리 동네",
+    "hi": "मेरा मोहल्ला",
+    "ar": "حيّي",
+    "ru": "Мой район",
+    "tr": "Mahallem"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "pt": "Ama, você gosta do seu bairro novo?",
+     "tr": {
+      "en": "Ama, do you like your new neighborhood?",
+      "vi": "Ama, cậu có thích khu mới của cậu không?",
+      "es": "Ama, ¿te gusta tu barrio nuevo?",
+      "fr": "Ama, tu aimes ton nouveau quartier ?",
+      "de": "Ama, gefällt dir dein neues Viertel?",
+      "id": "Ama, kamu suka lingkungan barumu?",
+      "th": "Ama ชอบย่านใหม่ของเธอไหม",
+      "zh": "Ama，你喜欢你的新街区吗？",
+      "ja": "Ama、新しい街は気に入ってる？",
+      "ko": "Ama, 새 동네 마음에 들어요?",
+      "hi": "Ama, क्या तुम्हें अपना नया मोहल्ला पसंद है?",
+      "ar": "Ama، هل يعجبك حيّك الجديد؟",
+      "ru": "Ama, тебе нравится твой новый район?",
+      "tr": "Ama, yeni mahallen hoşuna gidiyor mu?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Gosto muito! É tranquilo e verde.",
+     "tr": {
+      "en": "I like it a lot! It's quiet and green.",
+      "vi": "Mình thích lắm! Yên tĩnh và nhiều cây xanh.",
+      "es": "¡Me gusta mucho! Es tranquilo y verde.",
+      "fr": "Je l'aime beaucoup ! C'est calme et verdoyant.",
+      "de": "Sehr! Es ist ruhig und grün.",
+      "id": "Suka banget! Tenang dan hijau.",
+      "th": "ชอบมากเลยค่ะ! เงียบสงบและเขียวขจี",
+      "zh": "非常喜欢！又安静又绿意盎然。",
+      "ja": "すごく気に入ってるよ！静かで緑も多いの。",
+      "ko": "정말 좋아요! 조용하고 푸르러요.",
+      "hi": "बहुत पसंद है! यह शांत और हरा-भरा है।",
+      "ar": "يعجبني كثيرًا! إنه هادئ وأخضر.",
+      "ru": "Очень нравится! Тут тихо и зелено.",
+      "tr": "Çok hoşuma gidiyor! Sessiz ve yeşil."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Tem mercado e farmácia por perto?",
+     "tr": {
+      "en": "Is there a market and a pharmacy nearby?",
+      "vi": "Gần đó có siêu thị và hiệu thuốc không?",
+      "es": "¿Hay un mercado y una farmacia cerca?",
+      "fr": "Il y a un marché et une pharmacie à proximité ?",
+      "de": "Gibt es in der Nähe einen Supermarkt und eine Apotheke?",
+      "id": "Ada supermarket dan apotek di dekat sana?",
+      "th": "แถวนั้นมีตลาดกับร้านขายยาไหม",
+      "zh": "附近有超市和药店吗？",
+      "ja": "近くにスーパーと薬局はある？",
+      "ko": "근처에 마트랑 약국 있어요?",
+      "hi": "क्या आसपास बाज़ार और दवाखाना है?",
+      "ar": "هل يوجد سوق وصيدلية قريبان؟",
+      "ru": "Рядом есть магазин и аптека?",
+      "tr": "Yakında market ve eczane var mı?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Sim, tem tudo a cinco minutos a pé.",
+     "tr": {
+      "en": "Yes, everything is a five-minute walk away.",
+      "vi": "Có, cái gì cũng cách đây năm phút đi bộ.",
+      "es": "Sí, hay de todo a cinco minutos a pie.",
+      "fr": "Oui, tout est à cinq minutes à pied.",
+      "de": "Ja, alles ist fünf Minuten zu Fuß entfernt.",
+      "id": "Ada, semuanya lima menit jalan kaki.",
+      "th": "มีค่ะ ทุกอย่างอยู่ห่างไปเดินห้านาที",
+      "zh": "有，什么都有，步行五分钟就到。",
+      "ja": "うん、全部歩いて五分のところにあるよ。",
+      "ko": "네, 다 걸어서 오 분 거리에 있어요.",
+      "hi": "हाँ, सब कुछ पैदल पाँच मिनट की दूरी पर है।",
+      "ar": "نعم، كل شيء على بُعد خمس دقائق سيرًا.",
+      "ru": "Да, всё в пяти минутах пешком.",
+      "tr": "Evet, her şey yürüyerek beş dakika uzaklıkta."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "E o transporte? O metrô é longe?",
+     "tr": {
+      "en": "And transport? Is the metro far?",
+      "vi": "Còn phương tiện đi lại thì sao? Tàu điện ngầm có xa không?",
+      "es": "¿Y el transporte? ¿El metro queda lejos?",
+      "fr": "Et les transports ? Le métro est loin ?",
+      "de": "Und der Nahverkehr? Ist die U-Bahn weit weg?",
+      "id": "Lalu transportasinya? Metronya jauh?",
+      "th": "แล้วการเดินทางล่ะ รถไฟใต้ดินไกลไหม",
+      "zh": "那交通呢？地铁远吗？",
+      "ja": "交通はどう？地下鉄は遠い？",
+      "ko": "교통은요? 지하철은 멀어요?",
+      "hi": "और आने-जाने का साधन? क्या मेट्रो दूर है?",
+      "ar": "والمواصلات؟ هل المترو بعيد؟",
+      "ru": "А транспорт? Метро далеко?",
+      "tr": "Ya ulaşım? Metro uzak mı?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Não, a estação fica na minha rua.",
+     "tr": {
+      "en": "No, the station is on my street.",
+      "vi": "Không, ga ở ngay trên phố mình.",
+      "es": "No, la estación está en mi calle.",
+      "fr": "Non, la station est dans ma rue.",
+      "de": "Nein, die Station ist in meiner Straße.",
+      "id": "Tidak, stasiunnya ada di jalanku.",
+      "th": "ไม่ไกลค่ะ สถานีอยู่ที่ถนนของฉันเลย",
+      "zh": "不远，车站就在我住的那条街上。",
+      "ja": "ううん、駅は私の家の通りにあるの。",
+      "ko": "아니요, 역이 우리 집 길에 있어요.",
+      "hi": "नहीं, स्टेशन मेरी ही गली में है।",
+      "ar": "لا، المحطة في شارعي.",
+      "ru": "Нет, станция на моей улице.",
+      "tr": "Hayır, istasyon benim sokağımda."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Que ótimo! E os vizinhos são simpáticos?",
+     "tr": {
+      "en": "How great! And are the neighbors friendly?",
+      "vi": "Tuyệt quá! Hàng xóm có thân thiện không?",
+      "es": "¡Qué bien! ¿Y los vecinos son simpáticos?",
+      "fr": "Super ! Et les voisins sont sympas ?",
+      "de": "Super! Und sind die Nachbarn nett?",
+      "id": "Bagus sekali! Tetangganya ramah?",
+      "th": "ดีจังเลย! แล้วเพื่อนบ้านใจดีไหม",
+      "zh": "太好了！邻居们友善吗？",
+      "ja": "それはいいね！近所の人たちは親切？",
+      "ko": "정말 잘됐네요! 이웃들은 친절해요?",
+      "hi": "कितना बढ़िया! और पड़ोसी मिलनसार हैं?",
+      "ar": "رائع! وهل الجيران ودودون؟",
+      "ru": "Здорово! А соседи приятные?",
+      "tr": "Çok güzel! Komşular sempatik mi?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "São sim, a vizinha me trouxe um bolo.",
+     "tr": {
+      "en": "They are, yes. The neighbor brought me a cake.",
+      "vi": "Có chứ, cô hàng xóm còn mang cho mình một cái bánh.",
+      "es": "Sí, la vecina me trajo un pastel.",
+      "fr": "Oui, la voisine m'a apporté un gâteau.",
+      "de": "Ja, die Nachbarin hat mir einen Kuchen gebracht.",
+      "id": "Ramah, tetangga perempuanku membawakan kue.",
+      "th": "ใช่ค่ะ เพื่อนบ้านผู้หญิงเอาเค้กมาให้ฉัน",
+      "zh": "是的，女邻居给我送了一个蛋糕。",
+      "ja": "うん、近所の女の人がケーキを持ってきてくれたの。",
+      "ko": "네, 이웃집 여자분이 케이크를 가져다주셨어요.",
+      "hi": "हाँ, पड़ोसन मेरे लिए केक लाई थीं।",
+      "ar": "نعم، جارتي أحضرت لي كعكة.",
+      "ru": "Да, соседка принесла мне пирог.",
+      "tr": "Evet, komşu hanım bana bir pasta getirdi."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Que gentileza! Tem um parque também?",
+     "tr": {
+      "en": "How kind! Is there a park too?",
+      "vi": "Tốt bụng quá! Có công viên nữa không?",
+      "es": "¡Qué amable! ¿Hay un parque también?",
+      "fr": "Quelle gentillesse ! Il y a aussi un parc ?",
+      "de": "Wie nett! Gibt es auch einen Park?",
+      "id": "Baik sekali! Ada taman juga?",
+      "th": "ใจดีจังเลย! มีสวนสาธารณะด้วยไหม",
+      "zh": "真贴心！还有公园吗？",
+      "ja": "親切だね！公園もある？",
+      "ko": "정말 친절하네요! 공원도 있어요?",
+      "hi": "कितनी अच्छी बात है! वहाँ पार्क भी है?",
+      "ar": "يا له من لطف! وهل توجد حديقة أيضًا؟",
+      "ru": "Как мило! А парк там есть?",
+      "tr": "Ne kadar nazik! Park da var mı?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Tem, e eu corro lá todas as manhãs.",
+     "tr": {
+      "en": "There is, and I run there every morning.",
+      "vi": "Có, và sáng nào mình cũng chạy bộ ở đó.",
+      "es": "Sí, y corro allí todas las mañanas.",
+      "fr": "Oui, et j'y cours tous les matins.",
+      "de": "Ja, und ich jogge dort jeden Morgen.",
+      "id": "Ada, dan aku lari di sana setiap pagi.",
+      "th": "มีค่ะ และฉันไปวิ่งที่นั่นทุกเช้า",
+      "zh": "有，我每天早上都在那里跑步。",
+      "ja": "あるよ、毎朝そこで走ってるの。",
+      "ko": "네, 저는 매일 아침 거기서 달려요.",
+      "hi": "हाँ है, और मैं हर सुबह वहाँ दौड़ती हूँ।",
+      "ar": "نعم، وأنا أركض هناك كل صباح.",
+      "ru": "Да, и я бегаю там каждое утро.",
+      "tr": "Var, ben de orada her sabah koşuyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Que legal! Posso visitar você sábado?",
+     "tr": {
+      "en": "How cool! Can I visit you on Saturday?",
+      "vi": "Hay quá! Thứ Bảy mình đến thăm cậu được không?",
+      "es": "¡Qué genial! ¿Puedo visitarte el sábado?",
+      "fr": "Trop bien ! Je peux te rendre visite samedi ?",
+      "de": "Cool! Darf ich dich am Samstag besuchen?",
+      "id": "Keren! Boleh aku mengunjungimu hari Sabtu?",
+      "th": "เจ๋งเลย! วันเสาร์ฉันไปหาเธอได้ไหม",
+      "zh": "太棒了！我周六可以去看你吗？",
+      "ja": "いいね！土曜日に遊びに行ってもいい？",
+      "ko": "멋지네요! 토요일에 놀러 가도 돼요?",
+      "hi": "वाह, क्या बात है! क्या मैं शनिवार को तुमसे मिलने आ सकता हूँ?",
+      "ar": "رائع! هل يمكنني زيارتك يوم السبت؟",
+      "ru": "Здорово! Можно навестить тебя в субботу?",
+      "tr": "Ne güzel! Cumartesi seni ziyaret edebilir miyim?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Pode, sim! Vou preparar um almoço.",
+     "tr": {
+      "en": "Of course you can! I'll make lunch.",
+      "vi": "Được chứ! Mình sẽ chuẩn bị bữa trưa.",
+      "es": "¡Claro que sí! Voy a preparar un almuerzo.",
+      "fr": "Bien sûr ! Je vais préparer un déjeuner.",
+      "de": "Klar, gern! Ich bereite ein Mittagessen vor.",
+      "id": "Boleh banget! Aku akan menyiapkan makan siang.",
+      "th": "ได้เลยค่ะ! ฉันจะเตรียมมื้อเที่ยงไว้",
+      "zh": "当然可以！我来准备午饭。",
+      "ja": "もちろん！お昼ごはんを作るね。",
+      "ko": "물론이죠! 점심을 준비할게요.",
+      "hi": "हाँ, ज़रूर! मैं दोपहर का खाना बनाऊँगी।",
+      "ar": "طبعًا! سأحضّر الغداء.",
+      "ru": "Конечно можно! Я приготовлю обед.",
+      "tr": "Tabii ki! Öğle yemeği hazırlayacağım."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 1,
+     "type": "q",
+     "q": "Como é o bairro de Ama?",
+     "options": [
+      "Tranquilo e verde",
+      "Barulhento",
+      "Muito grande"
+     ],
+     "answer": 0,
+     "why": "Ama: “Gosto muito! É tranquilo e verde.” → Tranquilo e verde",
+     "qTr": {
+      "en": "What is Ama's neighborhood like?",
+      "vi": "Khu phố của Ama như thế nào?",
+      "es": "¿Cómo es el barrio de Ama?",
+      "fr": "Comment est le quartier d'Ama ?",
+      "de": "Wie ist Amas Viertel?",
+      "id": "Bagaimana lingkungan tempat tinggal Ama?",
+      "th": "ย่านของ Ama เป็นอย่างไร",
+      "zh": "Ama住的街区怎么样？",
+      "ja": "Amaの住む街はどんなところですか？",
+      "ko": "Ama의 동네는 어떤가요?",
+      "hi": "Ama का मोहल्ला कैसा है?",
+      "ar": "كيف هو حيّ Ama؟",
+      "ru": "Как выглядит район Ama?",
+      "tr": "Ama'nın mahallesi nasıl?"
+     }
+    },
+    {
+     "at": 3,
+     "type": "tap",
+     "line": 3,
+     "extra": [
+      "dez",
+      "cedo"
+     ]
+    },
+    {
+     "at": 5,
+     "type": "q",
+     "q": "Onde fica a estação de metrô?",
+     "options": [
+      "Na rua de Ama",
+      "No centro",
+      "Perto do parque"
+     ],
+     "answer": 0,
+     "why": "Ama: “Não, a estação fica na minha rua.” → Na rua de Ama",
+     "qTr": {
+      "en": "Where is the metro station?",
+      "vi": "Ga tàu điện ngầm ở đâu?",
+      "es": "¿Dónde está la estación de metro?",
+      "fr": "Où se trouve la station de métro ?",
+      "de": "Wo ist die U-Bahn-Station?",
+      "id": "Di mana stasiun metronya?",
+      "th": "สถานีรถไฟใต้ดินอยู่ที่ไหน",
+      "zh": "地铁站在哪里？",
+      "ja": "地下鉄の駅はどこにありますか？",
+      "ko": "지하철역은 어디에 있나요?",
+      "hi": "मेट्रो स्टेशन कहाँ है?",
+      "ar": "أين تقع محطة المترو؟",
+      "ru": "Где находится станция метро?",
+      "tr": "Metro istasyonu nerede?"
+     }
+    },
+    {
+     "at": 9,
+     "type": "q",
+     "q": "O que Ama faz no parque?",
+     "options": [
+      "Corre",
+      "Lê",
+      "Dorme"
+     ],
+     "answer": 0,
+     "why": "Ama: “Tem, e eu corro lá todas as manhãs.” → Corre",
+     "qTr": {
+      "en": "What does Ama do in the park?",
+      "vi": "Ama làm gì ở công viên?",
+      "es": "¿Qué hace Ama en el parque?",
+      "fr": "Que fait Ama au parc ?",
+      "de": "Was macht Ama im Park?",
+      "id": "Apa yang Ama lakukan di taman?",
+      "th": "Ama ทำอะไรที่สวนสาธารณะ",
+      "zh": "Ama在公园里做什么？",
+      "ja": "Amaは公園で何をしていますか？",
+      "ko": "Ama는 공원에서 무엇을 하나요?",
+      "hi": "Ama पार्क में क्या करती है?",
+      "ar": "ماذا تفعل Ama في الحديقة؟",
+      "ru": "Что делает Ama в парке?",
+      "tr": "Ama parkta ne yapıyor?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "match",
+     "pairs": [
+      {
+       "pt": "Gosto muito!",
+       "m": {
+        "en": "I like it a lot!",
+        "vi": "Mình thích lắm!",
+        "es": "¡Me gusta mucho!",
+        "fr": "J'aime beaucoup !",
+        "de": "Gefällt mir sehr!",
+        "id": "Suka banget!",
+        "th": "ชอบมากเลย!",
+        "zh": "非常喜欢！",
+        "ja": "すごく好き！",
+        "ko": "정말 좋아요!",
+        "hi": "बहुत पसंद है!",
+        "ar": "يعجبني كثيرًا!",
+        "ru": "Очень нравится!",
+        "tr": "Çok hoşuma gidiyor!"
+       }
+      },
+      {
+       "pt": "a cinco minutos a pé",
+       "m": {
+        "en": "a five-minute walk away",
+        "vi": "cách đây năm phút đi bộ",
+        "es": "a cinco minutos a pie",
+        "fr": "à cinq minutes à pied",
+        "de": "fünf Minuten zu Fuß entfernt",
+        "id": "lima menit jalan kaki",
+        "th": "เดินห้านาที",
+        "zh": "步行五分钟",
+        "ja": "歩いて五分のところ",
+        "ko": "걸어서 오 분 거리",
+        "hi": "पैदल पाँच मिनट की दूरी पर",
+        "ar": "على بُعد خمس دقائق سيرًا",
+        "ru": "в пяти минутах пешком",
+        "tr": "yürüyerek beş dakika uzaklıkta"
+       }
+      },
+      {
+       "pt": "a vizinha me trouxe um bolo",
+       "m": {
+        "en": "the neighbor brought me a cake",
+        "vi": "cô hàng xóm mang cho mình một cái bánh",
+        "es": "la vecina me trajo un pastel",
+        "fr": "la voisine m'a apporté un gâteau",
+        "de": "die Nachbarin hat mir einen Kuchen gebracht",
+        "id": "tetangga perempuanku membawakan kue",
+        "th": "เพื่อนบ้านผู้หญิงเอาเค้กมาให้ฉัน",
+        "zh": "女邻居给我送了一个蛋糕",
+        "ja": "近所の女の人がケーキを持ってきてくれた",
+        "ko": "이웃집 여자분이 케이크를 가져다주셨어요",
+        "hi": "पड़ोसन मेरे लिए केक लाई थीं",
+        "ar": "جارتي أحضرت لي كعكة",
+        "ru": "соседка принесла мне пирог",
+        "tr": "komşu hanım bana bir pasta getirdi"
+       }
+      },
+      {
+       "pt": "Posso visitar você sábado?",
+       "m": {
+        "en": "Can I visit you on Saturday?",
+        "vi": "Thứ Bảy mình đến thăm cậu được không?",
+        "es": "¿Puedo visitarte el sábado?",
+        "fr": "Je peux te rendre visite samedi ?",
+        "de": "Darf ich dich am Samstag besuchen?",
+        "id": "Boleh aku mengunjungimu hari Sabtu?",
+        "th": "วันเสาร์ฉันไปหาเธอได้ไหม",
+        "zh": "我周六可以去看你吗？",
+        "ja": "土曜日に遊びに行ってもいい？",
+        "ko": "토요일에 놀러 가도 돼요?",
+        "hi": "क्या मैं शनिवार को तुमसे मिलने आ सकता हूँ?",
+        "ar": "هل يمكنني زيارتك يوم السبت؟",
+        "ru": "Можно навестить тебя в субботу?",
+        "tr": "Cumartesi seni ziyaret edebilir miyim?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt-salao",
+   "kind": "story",
+   "cefr": "A2",
+   "em": "💇",
+   "title": "Marcar horário",
+   "titleTr": {
+    "en": "Booking an appointment",
+    "vi": "Đặt lịch hẹn",
+    "es": "Reservar una cita",
+    "fr": "Prendre rendez-vous",
+    "de": "Termin vereinbaren",
+    "id": "Membuat janji temu",
+    "th": "นัดหมายเวลา",
+    "zh": "预约时间",
+    "ja": "予約をする",
+    "ko": "예약하기",
+    "hi": "अपॉइंटमेंट लेना",
+    "ar": "حجز موعد",
+    "ru": "Запись на приём",
+    "tr": "Randevu alma"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "pt": "Salão Brilho, boa tarde! Posso ajudar?",
+     "tr": {
+      "en": "Brilho Salon, good afternoon! May I help you?",
+      "vi": "Salon Brilho xin chào, chào buổi chiều ạ! Tôi có thể giúp gì cho chị ạ?",
+      "es": "¡Salón Brilho, buenas tardes! ¿Puedo ayudarla?",
+      "fr": "Salon Brilho, bonjour ! Puis-je vous aider ?",
+      "de": "Salon Brilho, guten Tag! Kann ich Ihnen helfen?",
+      "id": "Salon Brilho, selamat sore! Ada yang bisa saya bantu, Bu?",
+      "th": "ร้านเสริมสวย Brilho สวัสดีตอนบ่ายครับ ให้ผมช่วยอะไรไหมครับ",
+      "zh": "Brilho美发沙龙，下午好！请问有什么可以帮您？",
+      "ja": "Salon Brilhoでございます、こんにちは。何かお手伝いできることはございますか？",
+      "ko": "Brilho 살롱입니다, 안녕하세요! 도와드릴까요?",
+      "hi": "Brilho सैलून, नमस्कार! क्या मैं आपकी मदद कर सकता हूँ?",
+      "ar": "صالون Brilho، مساء الخير! هل يمكنني مساعدتك؟",
+      "ru": "Салон Brilho, добрый день! Могу я вам помочь?",
+      "tr": "Brilho Salon, iyi günler! Size yardımcı olabilir miyim?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Boa tarde! Quero marcar um horário.",
+     "tr": {
+      "en": "Good afternoon! I'd like to book an appointment.",
+      "vi": "Chào buổi chiều! Tôi muốn đặt một lịch hẹn ạ.",
+      "es": "¡Buenas tardes! Quiero reservar una cita.",
+      "fr": "Bonjour ! Je voudrais prendre rendez-vous.",
+      "de": "Guten Tag! Ich möchte einen Termin vereinbaren.",
+      "id": "Selamat sore! Saya ingin membuat janji temu.",
+      "th": "สวัสดีตอนบ่ายค่ะ ฉันอยากนัดเวลาค่ะ",
+      "zh": "下午好！我想预约一个时间。",
+      "ja": "こんにちは。予約をお願いしたいのですが。",
+      "ko": "안녕하세요! 예약을 하고 싶습니다.",
+      "hi": "नमस्कार! मैं अपॉइंटमेंट लेना चाहती हूँ।",
+      "ar": "مساء الخير! أرغب في حجز موعد.",
+      "ru": "Добрый день! Я хотела бы записаться.",
+      "tr": "İyi günler! Randevu almak istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Para qual serviço a senhora quer?",
+     "tr": {
+      "en": "Which service would you like, ma'am?",
+      "vi": "Chị muốn dùng dịch vụ nào ạ?",
+      "es": "¿Qué servicio desea, señora?",
+      "fr": "Quel service souhaitez-vous, madame ?",
+      "de": "Welche Leistung wünschen Sie, gnädige Frau?",
+      "id": "Layanan apa yang Ibu inginkan?",
+      "th": "คุณผู้หญิงต้องการบริการอะไรครับ",
+      "zh": "请问您想做什么服务？",
+      "ja": "どのサービスをご希望でしょうか？",
+      "ko": "어떤 서비스를 원하십니까?",
+      "hi": "आप कौन सी सेवा चाहेंगी?",
+      "ar": "أي خدمة تودّين، سيدتي؟",
+      "ru": "Какую услугу вы хотели бы, госпожа?",
+      "tr": "Hangi hizmeti istersiniz, hanımefendi?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Quero cortar e pintar o cabelo.",
+     "tr": {
+      "en": "I'd like a haircut and color.",
+      "vi": "Tôi muốn cắt và nhuộm tóc ạ.",
+      "es": "Quiero cortarme y teñirme el pelo.",
+      "fr": "Je voudrais une coupe et une couleur.",
+      "de": "Ich möchte die Haare schneiden und färben lassen.",
+      "id": "Saya ingin potong dan mewarnai rambut.",
+      "th": "ฉันอยากตัดและย้อมผมค่ะ",
+      "zh": "我想剪发和染发。",
+      "ja": "カットとカラーをお願いしたいです。",
+      "ko": "머리를 자르고 염색하고 싶습니다.",
+      "hi": "मैं बाल कटवाना और रंगवाना चाहती हूँ।",
+      "ar": "أريد قصّ الشعر وصبغه.",
+      "ru": "Я хотела бы подстричься и покраситься.",
+      "tr": "Saçımı kestirip boyatmak istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Qual dia fica melhor para a senhora?",
+     "tr": {
+      "en": "Which day works best for you, ma'am?",
+      "vi": "Chị thấy ngày nào thuận tiện nhất ạ?",
+      "es": "¿Qué día le viene mejor, señora?",
+      "fr": "Quel jour vous conviendrait le mieux, madame ?",
+      "de": "Welcher Tag passt Ihnen am besten, gnädige Frau?",
+      "id": "Hari apa yang paling cocok untuk Ibu?",
+      "th": "คุณผู้หญิงสะดวกวันไหนที่สุดครับ",
+      "zh": "您哪一天最方便？",
+      "ja": "何曜日がご都合よろしいでしょうか？",
+      "ko": "어느 날이 가장 편하십니까?",
+      "hi": "आपके लिए कौन सा दिन सबसे अच्छा रहेगा?",
+      "ar": "أي يوم يناسبك أكثر، سيدتي؟",
+      "ru": "Какой день вам удобнее всего, госпожа?",
+      "tr": "Hangi gün size daha uygun, hanımefendi?"
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Na quinta, depois das duas da tarde.",
+     "tr": {
+      "en": "On Thursday, after two in the afternoon.",
+      "vi": "Thứ Năm, sau hai giờ chiều ạ.",
+      "es": "El jueves, después de las dos de la tarde.",
+      "fr": "Jeudi, après deux heures de l'après-midi.",
+      "de": "Am Donnerstag, nach 14 Uhr.",
+      "id": "Hari Kamis, setelah jam dua siang.",
+      "th": "วันพฤหัสบดี หลังบ่ายสองโมงค่ะ",
+      "zh": "星期四，下午两点以后。",
+      "ja": "木曜日の午後二時以降でお願いします。",
+      "ko": "목요일 오후 두 시 이후입니다.",
+      "hi": "गुरुवार को, दोपहर दो बजे के बाद।",
+      "ar": "يوم الخميس، بعد الثانية بعد الظهر.",
+      "ru": "В четверг, после двух часов дня.",
+      "tr": "Perşembe günü, öğleden sonra ikiden sonra."
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Temos horário às quatro horas.",
+     "tr": {
+      "en": "We have an appointment at four o'clock.",
+      "vi": "Chúng tôi còn lịch lúc bốn giờ ạ.",
+      "es": "Tenemos un horario a las cuatro.",
+      "fr": "Nous avons un créneau à quatre heures.",
+      "de": "Wir haben um vier Uhr einen Termin frei.",
+      "id": "Kami punya jadwal kosong pukul empat.",
+      "th": "เรามีคิวว่างตอนสี่โมงเย็นครับ",
+      "zh": "我们四点有空位。",
+      "ja": "四時でしたらお取りできます。",
+      "ko": "네 시에 가능한 시간이 있습니다.",
+      "hi": "हमारे पास चार बजे का समय उपलब्ध है।",
+      "ar": "لدينا موعد متاح في الساعة الرابعة.",
+      "ru": "У нас есть время на четыре часа.",
+      "tr": "Saat dörtte müsait bir randevumuz var."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Perfeito! Quanto tempo demora?",
+     "tr": {
+      "en": "Perfect! How long does it take?",
+      "vi": "Tuyệt quá! Mất bao lâu ạ?",
+      "es": "¡Perfecto! ¿Cuánto tiempo tarda?",
+      "fr": "Parfait ! Combien de temps cela dure-t-il ?",
+      "de": "Perfekt! Wie lange dauert das?",
+      "id": "Sempurna! Berapa lama waktunya?",
+      "th": "เยี่ยมเลยค่ะ! ใช้เวลานานแค่ไหนคะ",
+      "zh": "太好了！要多长时间？",
+      "ja": "ちょうどいいです！どのくらいかかりますか？",
+      "ko": "좋습니다! 시간이 얼마나 걸립니까?",
+      "hi": "बिल्कुल सही! इसमें कितना समय लगता है?",
+      "ar": "ممتاز! كم يستغرق ذلك؟",
+      "ru": "Отлично! Сколько это занимает времени?",
+      "tr": "Mükemmel! Ne kadar sürer?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "Demora quase duas horas, senhora.",
+     "tr": {
+      "en": "It takes almost two hours, ma'am.",
+      "vi": "Mất gần hai tiếng ạ, thưa chị.",
+      "es": "Tarda casi dos horas, señora.",
+      "fr": "Cela dure presque deux heures, madame.",
+      "de": "Es dauert fast zwei Stunden, gnädige Frau.",
+      "id": "Memakan waktu hampir dua jam, Bu.",
+      "th": "ใช้เวลาเกือบสองชั่วโมงครับ คุณผู้หญิง",
+      "zh": "差不多需要两个小时，女士。",
+      "ja": "二時間近くかかります、お客様。",
+      "ko": "거의 두 시간 걸립니다, 손님.",
+      "hi": "लगभग दो घंटे लगते हैं, मैडम।",
+      "ar": "يستغرق قرابة ساعتين، سيدتي.",
+      "ru": "Это займёт почти два часа, госпожа.",
+      "tr": "Neredeyse iki saat sürer, hanımefendi."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Tudo bem. Qual é o valor?",
+     "tr": {
+      "en": "That's fine. What's the price?",
+      "vi": "Được ạ. Giá bao nhiêu vậy?",
+      "es": "Está bien. ¿Cuál es el precio?",
+      "fr": "D'accord. Quel est le tarif ?",
+      "de": "In Ordnung. Wie hoch ist der Preis?",
+      "id": "Baik. Berapa harganya?",
+      "th": "ได้ค่ะ ราคาเท่าไรคะ",
+      "zh": "好的。价格是多少？",
+      "ja": "わかりました。料金はいくらですか？",
+      "ko": "알겠습니다. 가격이 어떻게 됩니까?",
+      "hi": "ठीक है। कीमत क्या है?",
+      "ar": "حسنًا. كم السعر؟",
+      "ru": "Хорошо. Какова стоимость?",
+      "tr": "Tamam. Ücreti ne kadar?"
+     }
+    },
+    {
+     "who": "carlos",
+     "pt": "São cento e cinquenta reais no total.",
+     "tr": {
+      "en": "It's one hundred and fifty reais in total.",
+      "vi": "Tổng cộng là một trăm năm mươi reais ạ.",
+      "es": "Son ciento cincuenta reales brasileños en total.",
+      "fr": "Cela fait cent cinquante reais au total.",
+      "de": "Das macht insgesamt hundertfünfzig Real.",
+      "id": "Totalnya seratus lima puluh real.",
+      "th": "รวมทั้งหมดหนึ่งร้อยห้าสิบเรียลครับ",
+      "zh": "一共一百五十雷亚尔。",
+      "ja": "合計で百五十レアルになります。",
+      "ko": "총 백오십 헤알입니다.",
+      "hi": "कुल एक सौ पचास रियाल हैं।",
+      "ar": "المجموع مئة وخمسون ريالًا برازيليًا.",
+      "ru": "Всего сто пятьдесят реалов.",
+      "tr": "Toplam yüz elli real."
+     }
+    },
+    {
+     "who": "ama",
+     "pt": "Está ótimo. Então até quinta!",
+     "tr": {
+      "en": "That's great. See you Thursday, then!",
+      "vi": "Tuyệt ạ. Vậy hẹn gặp anh vào thứ Năm!",
+      "es": "Perfecto. ¡Entonces hasta el jueves!",
+      "fr": "Très bien. Alors à jeudi !",
+      "de": "Wunderbar. Dann bis Donnerstag!",
+      "id": "Bagus sekali. Sampai hari Kamis, kalau begitu!",
+      "th": "เยี่ยมเลยค่ะ งั้นเจอกันวันพฤหัสบดีนะคะ",
+      "zh": "太好了。那我们星期四见！",
+      "ja": "結構です。それでは木曜日に！",
+      "ko": "아주 좋습니다. 그럼 목요일에 뵙겠습니다!",
+      "hi": "बहुत बढ़िया। तो गुरुवार को मिलते हैं!",
+      "ar": "ممتاز. إذن أراك يوم الخميس!",
+      "ru": "Прекрасно. Тогда до четверга!",
+      "tr": "Çok iyi. O halde perşembe görüşürüz!"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 1,
+     "type": "tap",
+     "line": 1,
+     "extra": [
+      "marcar",
+      "amanhã"
+     ]
+    },
+    {
+     "at": 3,
+     "type": "q",
+     "q": "O que Ama quer fazer no salão?",
+     "options": [
+      "Cortar e pintar o cabelo",
+      "Fazer as unhas",
+      "Fazer massagem"
+     ],
+     "answer": 0,
+     "why": "Ama: “Quero cortar e pintar o cabelo.” → Cortar e pintar o cabelo",
+     "qTr": {
+      "en": "What does Ama want to do at the salon?",
+      "vi": "Ama muốn làm gì ở salon?",
+      "es": "¿Qué quiere hacer Ama en el salón?",
+      "fr": "Que veut faire Ama au salon ?",
+      "de": "Was möchte Ama im Salon machen lassen?",
+      "id": "Apa yang ingin Ama lakukan di salon?",
+      "th": "Ama ต้องการทำอะไรที่ร้านเสริมสวย",
+      "zh": "Ama想在沙龙做什么？",
+      "ja": "Amaはサロンで何をしたいのですか？",
+      "ko": "Ama는 살롱에서 무엇을 하고 싶어 하나요?",
+      "hi": "Ama सैलून में क्या करवाना चाहती है?",
+      "ar": "ماذا تريد Ama أن تفعل في الصالون؟",
+      "ru": "Что хочет сделать Ama в салоне?",
+      "tr": "Ama salonda ne yaptırmak istiyor?"
+     }
+    },
+    {
+     "at": 6,
+     "type": "q",
+     "q": "A que horas é o horário de Ama?",
+     "options": [
+      "Às quatro horas",
+      "Às duas horas",
+      "Às seis horas"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Temos horário às quatro horas.” → Às quatro horas",
+     "qTr": {
+      "en": "What time is Ama's appointment?",
+      "vi": "Lịch hẹn của Ama là lúc mấy giờ?",
+      "es": "¿A qué hora es la cita de Ama?",
+      "fr": "À quelle heure est le rendez-vous d'Ama ?",
+      "de": "Um wie viel Uhr ist Amas Termin?",
+      "id": "Pukul berapa janji temu Ama?",
+      "th": "Ama มีนัดตอนกี่โมง",
+      "zh": "Ama预约的是几点？",
+      "ja": "Amaの予約は何時ですか？",
+      "ko": "Ama의 예약은 몇 시인가요?",
+      "hi": "Ama का अपॉइंटमेंट कितने बजे है?",
+      "ar": "في أي ساعة موعد Ama؟",
+      "ru": "На какое время записана Ama?",
+      "tr": "Ama'nın randevusu saat kaçta?"
+     }
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "Quanto tempo demora o serviço?",
+     "options": [
+      "Quase duas horas",
+      "Dez minutos",
+      "Quase cinco horas"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Demora quase duas horas, senhora.” → Quase duas horas",
+     "qTr": {
+      "en": "How long does the service take?",
+      "vi": "Dịch vụ mất bao lâu?",
+      "es": "¿Cuánto tiempo tarda el servicio?",
+      "fr": "Combien de temps dure le service ?",
+      "de": "Wie lange dauert die Behandlung?",
+      "id": "Berapa lama layanan itu berlangsung?",
+      "th": "บริการใช้เวลานานเท่าไร",
+      "zh": "这项服务需要多长时间？",
+      "ja": "サービスにはどのくらい時間がかかりますか？",
+      "ko": "서비스에 시간이 얼마나 걸리나요?",
+      "hi": "सेवा में कितना समय लगता है?",
+      "ar": "كم تستغرق الخدمة من الوقت؟",
+      "ru": "Сколько времени занимает услуга?",
+      "tr": "Hizmet ne kadar sürer?"
+     }
+    },
+    {
+     "at": 11,
+     "type": "match",
+     "pairs": [
+      {
+       "pt": "marcar um horário",
+       "m": {
+        "en": "to book an appointment",
+        "vi": "đặt lịch hẹn",
+        "es": "reservar una cita",
+        "fr": "prendre rendez-vous",
+        "de": "einen Termin vereinbaren",
+        "id": "membuat janji temu",
+        "th": "นัดหมายเวลา",
+        "zh": "预约时间",
+        "ja": "予約をする",
+        "ko": "예약하다",
+        "hi": "अपॉइंटमेंट लेना",
+        "ar": "حجز موعد",
+        "ru": "записаться на приём",
+        "tr": "randevu almak"
+       }
+      },
+      {
+       "pt": "Qual dia fica melhor para a senhora?",
+       "m": {
+        "en": "Which day works best for you, ma'am?",
+        "vi": "Chị thấy ngày nào thuận tiện nhất ạ?",
+        "es": "¿Qué día le viene mejor, señora?",
+        "fr": "Quel jour vous conviendrait le mieux, madame ?",
+        "de": "Welcher Tag passt Ihnen am besten, gnädige Frau?",
+        "id": "Hari apa yang paling cocok untuk Ibu?",
+        "th": "คุณผู้หญิงสะดวกวันไหนที่สุดครับ",
+        "zh": "您哪一天最方便？",
+        "ja": "何曜日がご都合よろしいでしょうか？",
+        "ko": "어느 날이 가장 편하십니까?",
+        "hi": "आपके लिए कौन सा दिन सबसे अच्छा रहेगा?",
+        "ar": "أي يوم يناسبك أكثر، سيدتي؟",
+        "ru": "Какой день вам удобнее всего, госпожа?",
+        "tr": "Hangi gün size daha uygun, hanımefendi?"
+       }
+      },
+      {
+       "pt": "Quanto tempo demora?",
+       "m": {
+        "en": "How long does it take?",
+        "vi": "Mất bao lâu ạ?",
+        "es": "¿Cuánto tiempo tarda?",
+        "fr": "Combien de temps cela dure-t-il ?",
+        "de": "Wie lange dauert das?",
+        "id": "Berapa lama waktunya?",
+        "th": "ใช้เวลานานแค่ไหนคะ",
+        "zh": "要多长时间？",
+        "ja": "どのくらいかかりますか？",
+        "ko": "시간이 얼마나 걸립니까?",
+        "hi": "इसमें कितना समय लगता है?",
+        "ar": "كم يستغرق ذلك؟",
+        "ru": "Сколько это занимает времени?",
+        "tr": "Ne kadar sürer?"
+       }
+      },
+      {
+       "pt": "Qual é o valor?",
+       "m": {
+        "en": "What's the price?",
+        "vi": "Giá bao nhiêu vậy?",
+        "es": "¿Cuál es el precio?",
+        "fr": "Quel est le tarif ?",
+        "de": "Wie hoch ist der Preis?",
+        "id": "Berapa harganya?",
+        "th": "ราคาเท่าไรคะ",
+        "zh": "价格是多少？",
+        "ja": "料金はいくらですか？",
+        "ko": "가격이 어떻게 됩니까?",
+        "hi": "कीमत क्या है?",
+        "ar": "كم السعر؟",
+        "ru": "Какова стоимость?",
+        "tr": "Ücreti ne kadar?"
+       }
+      }
+     ]
+    }
+   ]
   }
  ]
 }
