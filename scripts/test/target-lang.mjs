@@ -443,6 +443,16 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   let thr = 0; try { c({ word: '猫', kana: 'ねこ', vclass: 'godan' }); } catch { thr = 1; } ok(thr, 'godan không tận cùng hàng u → lỗi (không đoán)');
   ok(/conj-ja-check\.mjs/.test(rd('.github/workflows/target-content.yml')), 'target-content: kiểm chéo chia ja ↔ Wiktionary trên PR'); }
 
+// W3 ko: bài phát âm (content/target/ko/pron.json) – IPA SINH từ chữ Hàn (ko-hangul.mjs), gói px khớp nguồn, đủ 15 ngôn ngữ, ví dụ giữ nguyên chữ Hàn
+{ const P = await import('../target/px-lib.mjs'), pr = readJSON('content/target/ko/pron.json'), HG = /[\u3131-\u318e\uac00-\ud7a3]/, VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i;
+  ok(pr.topics.map(t => t.id).join() === P.TLX.ko.topics.join() && pr.topics.length === 8, 'ko pron: 8 chủ đề đúng thứ tự');
+  const src = P.buildPx('ko'); ok(src.topics.length === 8 && src.GX_LANGS.length === 15 && src.topics.every(t => t.e.every(x => x[1])), 'buildPx ko: 8 chủ đề, IPA sinh từ chữ Hàn, 15 ngôn ngữ');
+  let miss = [];
+  for (const l of src.GX_LANGS) { const d = readJSON(`content/target/ko/px/${l}.json`);
+    for (const k of P.PX_UI) if (!d.ui[k] || (l !== 'vi' && VN.test(d.ui[k]))) miss.push(`${l}.ui.${k}`);
+    for (const t of pr.topics) { const x = d.tp[t.id]; if (!x || !x.t || !x.x) miss.push(`${l}.tp.${t.id}`); else if (l !== 'vi' && VN.test(x.t + x.x)) miss.push(`${l}.tp.${t.id} lẫn tiếng Việt`); else if (!HG.test(x.x)) miss.push(`${l}.tp.${t.id} mất chữ Hàn`); } }
+  ok(!miss.length, 'ko px: đủ 15 ngôn ngữ × 8 chủ đề + 15 nhãn, ví dụ tiếng Hàn giữ nguyên' + (miss.length ? ': ' + miss.slice(0, 6).join(', ') : ''));
+  try { execFileSync(process.execPath, ['scripts/target/px-pack.mjs', 'ko', '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, 'web/packs/tl/ko/px* lệch nguồn: ' + String(e.stderr)); } }
 // W3 ja: bài phát âm (content/target/ja/pron.json) – cặp tối thiểu KHÁC âm hoặc KHÁC cao độ, IPA + dấu hạ SINH từ kana, gói px khớp nguồn, đủ 15 ngôn ngữ, ví dụ giữ nguyên chữ Nhật
 { const J = await import('../target/ja-kana.mjs'), P = await import('../target/px-lib.mjs'), pr = readJSON('content/target/ja/pron.json'), R = pr.read, VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i;
   ok(pr.topics.map(t => t.id).join() === P.TLX.ja.topics.join() && pr.topics.length === 8, 'ja pron: 8 chủ đề đúng thứ tự');
