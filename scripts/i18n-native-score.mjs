@@ -33,7 +33,7 @@ export function loadEnSrc(dir = SRC_DIR) {
   return { m, clash };
 }
 
-/** lời nhắn cục bộ (không qua /api/lexai build) – một nguồn cho 3 vai */
+/** lời nhắn cục bộ (không qua functions/api/_lexprompt.js build) – một nguồn cho 3 vai */
 export const SYS = {
   nsback: lang => `You are a professional ${NAMES[lang]}→English translator. Translate each "t" into natural English, faithfully, without adding or fixing anything. ` +
     'Keep grammar terms, example sentences and symbols (A), (B), →, … as they are. Output JSON {"<k>": {"en": "..."}} for every item.',

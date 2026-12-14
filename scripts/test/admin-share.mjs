@@ -20,12 +20,12 @@ const kp = await webcrypto.subtle.generateKey({ name: 'RSASSA-PKCS1-v1_5', modul
 const jwk = { ...(await webcrypto.subtle.exportKey('jwk', kp.publicKey)), kid: 'k1' };
 const b64u = b => Buffer.from(b).toString('base64url'), sec = Math.floor(Date.now() / 1000);
 const tok = async email => { const h = b64u(JSON.stringify({ alg: 'RS256', kid: 'k1' })), p = b64u(JSON.stringify({ aud: 'lexkite-app', iss: 'https://securetoken.google.com/lexkite-app', exp: sec + 3600, iat: sec, auth_time: sec, sub: 'u-' + email, email, email_verified: true })); return h + '.' + p + '.' + b64u(await webcrypto.subtle.sign('RSASSA-PKCS1-v1_5', kp.privateKey, new TextEncoder().encode(h + '.' + p))); };
-const GKEY = 'AIzaSyA_TEST_gemini_key_number_one_1111', ENCK = Buffer.alloc(32, 5).toString('base64');
+const GKEY = 'sk-ant-api03-TEST_anthropic_key_number_one_1111', ENCK = Buffer.alloc(32, 5).toString('base64');
 globalThis.fetch = async url => { url = String(url); if (url.includes('googleapis.com/robot') || url.includes('securetoken') || url.includes('service_accounts')) return { ok: true, json: async () => ({ keys: [jwk] }) }; return new Response('{}', { status: 200 }); };
 // Hai admin (chuỗi giả cho test – KHÔNG phải email thật) + 1 người lạ
 const A_MAIL = 'alice.admin@example.test', B_MAIL = 'bob.admin@example.test', X_MAIL = 'stranger@example.test';
 const ENV = { DB, ADMIN_EMAILS: A_MAIL + ',' + B_MAIL, KEYS_ENC_KEY: ENCK };
-const log = console.log; console.log = (...a) => { if (!/^(gemini|ai error)/.test(String(a[0]))) log(...a); };
+const log = console.log; console.log = (...a) => { if (!/^(ai error)/.test(String(a[0]))) log(...a); };
 const KEYS = await import(new URL('../../functions/api/keys.js', import.meta.url));
 const SH = await import(new URL('../../functions/api/admin-shared.js', import.meta.url));
 const PREFS = await import(new URL('../../functions/api/admin-prefs.js', import.meta.url));
@@ -41,7 +41,7 @@ const rec = async (p) => { const r = await p; ALL.push(r.text); if (/"ns"|"areas
 // 1) Khóa API: A thêm → B thấy; B xóa → A mất
 let kid;
 {
-  const add = await rec(keys(A, { op: 'add', lines: GKEY, provider: 'gemini', label: 'chung', test: false }));
+  const add = await rec(keys(A, { op: 'add', lines: GKEY, provider: 'anthropic', label: 'chung', test: false }));
   ok(add.s === 200 && add.j.added && add.j.added.length === 1, 'A thêm khóa');
   kid = add.j.added[0].id;
   const lb = await rec(keys(B, { op: 'list' }));
@@ -86,11 +86,11 @@ let kid;
 }
 // 4) Dấu thay đổi: B thấy khu vực do A sửa (đã che), me = chính mình
 {
-  const add = await rec(keys(A, { op: 'add', lines: 'AIzaSyB_TEST_gemini_key_number_two_2222', provider: 'gemini', test: false }));
+  const add = await rec(keys(A, { op: 'add', lines: 'sk-ant-api03-TEST_anthropic_key_number_two_2222', provider: 'anthropic', test: false }));
   const st = await rec(shared(B, { op: 'stamp' }));
   ok(st.s === 200 && st.j.me === 'b***@example.test' && st.j.areas.keys && st.j.areas.keys.by === 'a***@example.test' && st.j.areas.keys.at > 0, 'stamp.keys: A sửa, B thấy (đã che)');
   ok(st.j.areas['shared:clipviews'] && st.j.areas['shared:ytck'], 'stamp có các khu vực chia sẻ');
-  ok(!st.text.includes('AIzaSyB_TEST'), 'stamp không lộ khóa');
+  ok(!st.text.includes('sk-ant-api03-TEST_anthropic_key_number_two'), 'stamp không lộ khóa');
   void add;
 }
 // 5) Cảnh báo quản trị dùng chung: A đổi → B thấy (trước đây theo từng email)

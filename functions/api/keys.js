@@ -15,7 +15,7 @@ const MAX_BODY = 65536, MAX_LINES = 50, MAX_IDS = 200;
 const json = (req, status, data, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...adminCors(req), ...extra } });
 const run = (db, q, ...a) => db.prepare(q).bind(...a).run();
 const all = async (db, q, ...a) => (await db.prepare(q).bind(...a).all()).results || [];
-const ids = b => (Array.isArray(b.ids) ? b.ids : []).map(String).filter(x => /^(k_[0-9a-f]{12}|env:[A-Z0-9_]{2,40}|legacy:[0-9a-f]{10})$/.test(x)).slice(0, MAX_IDS);
+const ids = b => (Array.isArray(b.ids) ? b.ids : []).map(String).filter(x => /^(k_[0-9a-f]{12}|env:[A-Z0-9_]{2,40})$/.test(x)).slice(0, MAX_IDS);
 const text = (v, n) => String(v == null ? '' : v).replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
 class E extends Error { constructor(code, status = 400) { super(code); this.code = code; this.status = status; } }
 const csvCell = v => { let s = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
@@ -61,9 +61,7 @@ export const OPS = {
     if (b.weight != null && b.weight !== '') { const w = +b.weight; if (!Number.isInteger(w) || w < 0 || w > 1000) throw new E('weight'); sets.push('weight = ?'); args.push(w); }
     for (const k of ['label', 'notes']) if (typeof b[k] === 'string') { const v = text(b[k], k === 'label' ? 60 : 300); if (K.looksSecret(v)) throw new E('secret-in-' + k); sets.push(k + ' = ?'); args.push(v); }
     if (!sets.length) throw new E('nothing');
-    const legacy = list.filter(x => x.startsWith('legacy:')), dbIds = list.filter(x => !x.startsWith('legacy:'));
-    if (dbIds.length) await run(env.DB, `UPDATE api_keys SET ${sets.join(', ')} WHERE id IN (${dbIds.map(() => '?').join(', ')})`, ...args, ...dbIds);
-    for (const r of K.poolRows().filter(r => legacy.includes(r.id))) { if (b.enabled === false) r.status = 'disabled'; if (b.enabled === true) Object.assign(r, { status: 'live', err_count: 0, cooldown_until: 0 }); if (b.weight != null && b.weight !== '') r.weight = +b.weight; } // chỉ trong bộ nhớ (chưa có KEYS_ENC_KEY)
+    await run(env.DB, `UPDATE api_keys SET ${sets.join(', ')} WHERE id IN (${list.map(() => '?').join(', ')})`, ...args, ...list);
     K.resetPool();
     return { ok: true, n: list.length, _d: { ids: list, enabled: b.enabled, weight: b.weight } };
   },
@@ -76,7 +74,6 @@ export const OPS = {
       if (r.source === 'db') await run(env.DB, 'DELETE FROM api_keys WHERE id = ?', r.id);
       gone.push(r);
     }
-    await K.dropLegacy(env.DB, gone.map(r => r.fp).filter(Boolean)); // không để danh sách cũ nhập lại
     K.resetPool();
     return { ok: true, deleted: gone.map(r => r.id), skipped, _d: { deleted: gone.map(r => r.id + ' …' + r.last4), skipped: skipped.length } };
   },
