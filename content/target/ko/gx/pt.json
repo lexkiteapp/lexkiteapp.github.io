@@ -5057,5 +5057,251 @@
    "모릅다니요": "모릅다니요 mistura o estilo formal 습니다 ao padrão; use 모른다니요.",
    "모르는다니요": "모르는다니요 acrescenta 는 a um radical sem consoante final; precisa de ㄴ, então 모른다니요."
   }
+ },
+ "although-eunama": {
+  "t": "-(으)나마 – embora limitado, ao menos",
+  "x": "Terminação formal que admite um limite, mas ainda assim oferece ou faz algo. Use 으나마 após tema terminado em consoante e 나마 após vogal ou tema em ㄹ (o ㄹ cai): 짧다 → 짧으나마, 힘들다 → 힘드나마. Após substantivo use 이나마 ou 나마: 선물이나마, 잠시나마. \"부족하나마 최선을 다했습니다.\" (Embora tenha ficado aquém, fiz o meu melhor.) \"늦게나마 인사드립니다.\" (Ainda que tarde, envio meus cumprimentos.) Convém a discursos e textos; evite na conversa informal. Costuma vir depois de 비록 'embora'.",
+  "mw": [
+   "짧 termina em consoante, por isso exige 으나마; 나마 sozinho só vem após vogal.",
+   "힘들다 perde o ㄹ diante de 나마, dando 힘드나마, e não 힘들으나마.",
+   "선물 termina em consoante, então a forma com substantivo é 이나마, não 나마."
+  ],
+  "ow": {
+   "나마": "나마 só se liga a temas em vogal ou ㄹ e a substantivos terminados em vogal; após consoante exige 으 ou 이.",
+   "으나마": "으나마 só se liga a temas terminados em consoante; após vogal ou ㄹ caído torna-se 나마.",
+   "이나마": "이나마 é para substantivos terminados em consoante; após palavra terminada em vogal basta 나마.",
+   "으니마": "으니마 não é uma terminação real; a forma de concessão é -(으)나마, com 나, não 니.",
+   "라나마": "라나마 não é uma terminação real; a forma de concessão é -(으)나마, ligada diretamente ao tema."
+  }
+ },
+ "because-gillae": {
+  "t": "-길래 – já que vi que (reação)",
+  "x": "Junte 길래 diretamente ao tema de verbo ou adjetivo, qualquer que seja o som final: \"울길래\" (já que ela chorava), \"덥길래\" (já que estava quente). A primeira oração é algo que o falante notou; a segunda costuma ser uma ação passada do próprio falante: \"비가 오길래 우산을 샀어요.\" (Estava chovendo, então comprei um guarda-chuva.) É oral e informal, e a segunda oração não pode ser ordem nem sugestão. Em perguntas, indaga o que há por trás do que se vê: \"뭘 샀길래 기뻐해요?\" (O que você comprou para estar tão feliz?)",
+  "mw": [
+   "A oração depois de -길래 deve ser uma ação passada do falante; uma ordem como 사세요 está errada, então use 샀어요.",
+   "길래 se liga diretamente ao tema, então 덥다 vira 덥길래; o ㅂ não muda para 우 aqui.",
+   "-길래 reage a algo observado, não ao seu próprio sentimento; para seu próprio estado use -아서/어서, como em 졸려서."
+  ],
+  "ow": {
+   "느라고": "느라고 exige o mesmo sujeito nas duas orações e significa 'por estar ocupado fazendo'; não cabe aqui.",
+   "려고": "려고 expressa a intenção do mesmo sujeito, não um motivo baseado em algo observado.",
+   "거든": "거든 significa 'se ou quando' numa condição e não combina com uma ação passada como motivo.",
+   "울으니까": "울으니까 é forma errada; temas em ㄹ como 울다 perdem o ㄹ antes de 니까, e aqui é preciso 길래.",
+   "울려고": "울려고 significa 'para chorar', o que não faz sentido ao consolar uma criança; está errado.",
+   "우느라고": "우느라고 exige o mesmo sujeito nas duas orações; aqui a criança chora e eu a abraço.",
+   "나느라고": "나느라고 exige o mesmo sujeito nas duas ações, mas o cheiro e eu somos distintos.",
+   "나려고": "나려고 significa 'com a intenção de sair', uma intenção, não uma reação a algo notado.",
+   "나거든": "나거든 é um condicional 'se ou quando sair', que não combina com a ação passada 가 봤어요.",
+   "팔으길래": "팔으길래 é forma errada; 팔다 termina em ㄹ e liga 길래 diretamente: 팔길래.",
+   "팔거든": "팔거든 é um condicional 'se vendem', não um motivo para as pessoas fazerem fila.",
+   "팔기에는": "팔기에는 significa 'para vender', outra construção, que não serve para perguntar por que fazem fila.",
+   "하러": "하러 significa 'a fim de', só se usa com verbos de ir ou vir e não dá motivo.",
+   "하느라고": "하느라고 exige o mesmo sujeito; o irmão estuda e eu faço o lanche, então falha.",
+   "하거든": "하거든 é um condicional 'se ele fizer', que não combina com a ação passada 만들어 줬어요.",
+   "더우길래": "더우길래 está errado; o ㅂ vira 우 só antes de vogal, mas 길래 começa com consoante.",
+   "덥느라고": "덥느라고 está errado porque 느라고 só segue verbos de ação, não adjetivos como 덥다.",
+   "덥거든": "덥거든 é um condicional 'se está quente', que não pode vir seguido do passado 틀었어요 como motivo."
+  }
+ },
+ "considering-chigo": {
+  "t": "치고(는) – para um…, como todo…",
+  "x": "Junte 치고 diretamente ao substantivo, sem 이: 외국인 → 외국인치고, 겨울 → 겨울치고. Com 치고는 você julga algo pelo padrão habitual da sua categoria e o resultado contraria a expectativa: \"겨울치고는 따뜻해요.\" (Está quente para o inverno.) Com 치고 e negação, enuncia-se uma regra sem exceções: \"게으른 사람치고 성공한 사람은 없어요.\" (Entre os preguiçosos, nenhum teve sucesso.) Só segue substantivos; um verbo precisa de um substantivo como 사람: \"많이 먹는 사람치고는 날씬해요.\" (Ela é magra para quem come muito.)",
+  "mw": [
+   "O substantivo recebe 치고 diretamente; 겨울이치고는 está errado, diga 겨울치고는.",
+   "치고 não segue forma verbal; acrescente um substantivo, como em 많이 먹는 사람치고는.",
+   "A frase após 치고는 deve dar um julgamento sobre o mesmo sujeito, não reportar uma fala."
+  ],
+  "ow": {
+   "답게": "답게 significa 'condizente com, fiel à natureza de', então não marca um resultado contrário à expectativa.",
+   "마다": "마다 significa 'cada, todo' e não compara algo com o padrão da sua categoria.",
+   "쯤": "쯤 significa 'cerca de, aproximadamente' e se liga a números ou horas, não a substantivos de categoria como estes.",
+   "께서": "께서 é a partícula honorífica de sujeito para pessoas respeitadas, não um modo de julgar uma categoria.",
+   "처럼": "처럼 significa 'como' e compara com um modelo, portanto não expressa um resultado contrário à expectativa."
+  }
+ },
+ "depends-e-dallyeo-itda": {
+  "t": "-에 달려 있다 – depende de",
+  "x": "Ponha 에 após o substantivo e acrescente 달려 있다 para dizer que o resultado depende dele: \"성공은 노력에 달려 있어요.\" (O sucesso depende do esforço.) Para uma ação, use 는 것에 ou -느냐에: \"합격은 얼마나 공부하느냐에 달려 있어요.\" (Passar depende de quanto você estuda.) No passado diz-se 달렸다 ou 달려 있었다: \"결과는 선택에 달렸어요.\" (O resultado dependeu da escolha.) Use 께 para pessoa respeitada: \"부장님께 달려 있습니다.\" (Depende do chefe de departamento.) Não confunda com 달리고 있다, 'está correndo'.",
+  "mw": [
+   "Aquilo de que se depende recebe 에, não a partícula de objeto 을.",
+   "Dependência é um estado, então use 달려 있다; 달리고 있다 significa 'está correndo'.",
+   "Uma oração verbal antes de 달려 있다 exige -느냐에 ou -는 것에, não a forma de dicionário 하다에."
+  ],
+  "ow": {
+   "느냐고": "느냐고 reporta uma pergunta ('perguntando se') e não pode vir antes de 에 달려 있어요.",
+   "느냐를": "느냐를 usa a partícula de objeto, mas 달려 있다 exige 에 após a oração (느냐에).",
+   "느라고": "느라고 dá o motivo de uma ação ocupada e não marca aquilo de que o resultado depende.",
+   "달라 있어요": "달라 vem de 다르다 (diferente) e não se combina com 있어요 para significar 'depende'.",
+   "달려 보세요": "달려 보세요 é uma sugestão de tentar correr e não descreve dependência no passado.",
+   "달리고 있어요": "달리고 있어요 significa 'está correndo'; 'depende de' é a forma de estado 달려 있어요.",
+   "달릴 거예요": "달릴 거예요 é futuro, mas 지난달 (mês passado) exige o passado 달려 있었어요.",
+   "달아 있어요": "달아 não é a forma de tema correta; o verbo é 달리다, que dá 달려 있어요.",
+   "로": "로 marca meio ou direção, não aquilo de que se depende; 달려 있다 leva 에.",
+   "못해요": "못해요 significa 'não consigo fazer' e não é a negação de um verbo em -지.",
+   "아니에요": "아니에요 nega um substantivo, não um verbo em -지, então não cabe após 달려 있지.",
+   "없어요": "없어요 significa 'não há' e não pode negar o verbo após -지; é preciso 않아요.",
+   "에서": "에서 marca lugar ou ponto de partida e não marca quem decide; pessoas honoríficas levam 께.",
+   "와": "와 significa 'e' ou 'com' e não marca aquilo de que um resultado depende; é preciso 에.",
+   "을": "을 é a partícula de objeto e não combina com 달려 있다; aquilo de que se depende leva 에 ou 께."
+  }
+ },
+ "even-the-last-mazeo": {
+  "t": "마저 – até (o último também)",
+  "x": "Junte 마저 diretamente ao substantivo, com ou sem consoante final: 막내 → 막내마저, 돈 → 돈마저. Marca a última pessoa ou coisa restante, depois que as outras já foram afetadas, e costuma trazer lamento. \"막내마저 유학을 갔어요.\" (Até o caçula foi estudar fora.) \"마지막 남은 돈마저 잃었어요.\" (Perdi até o último dinheiro que restava.) \"너마저 나를 떠나니?\" (Até você vai me deixar?) Serve sobretudo para notícias tristes ou ruins. Use 도 para um 'também' neutro, 까지 para 'até', e 조차 com terminações negativas.",
+  "mw": [
+   "A grafia correta é 마저, não 마져; a última sílaba é 저.",
+   "마저 convém ao último item restante; 조차 exige terminação negativa e não combina bem com o passado afirmativo 잃어버렸어요.",
+   "마저 expressa lamento, então não pode ser seguido de comentário alegre como 좋겠다."
+  ],
+  "ow": {
+   "마자": "마자 não é esta partícula; a que significa 'até o último' é 마저.",
+   "마제": "마제 não é partícula coreana; a forma correta é 마저.",
+   "마져": "마져 é um erro de grafia comum; a partícula se escreve 마저.",
+   "에게": "에게 marca a pessoa que recebe algo, então não pode substituir 마저 antes do verbo aqui.",
+   "에서": "에서 marca lugar ou ponto de partida; não pode significar 'até o último' após um substantivo assim."
+  }
+ },
+ "extremely-gi-jjagi-eopda": {
+  "t": "-기 짝이 없다 – extremamente (sem igual)",
+  "x": "Junte 기 짝이 없다 ao tema de um adjetivo ou adjetivo em 하다 para dizer que algo é extremamente assim, em geral negativo ou emotivo: 한심하다 → 한심하기 짝이 없어요. O tema não muda, então os adjetivos em ㅂ ficam como são: 춥기 짝이 없어요, não 추워기. É formal e algo literário, e não se liga a verbos comuns. \"무례하기 짝이 없어요.\" (Ele é extremamente rude.) \"불편하기 짝이 없었어요.\" (Foi extremamente desconfortável.) \"딱하기 짝이 없는 사정\" (uma situação extremamente lastimável). O tempo vai só em 없다; antes de substantivo use 없는.",
+  "mw": [
+   "기 se liga direto ao tema, então 지루하다 vira 지루하기, nunca 지루해기.",
+   "Adjetivos em ㅂ mantêm o tema aqui: 춥기 짝이 없어요, não 추워기, porque 기 começa com consoante.",
+   "Este padrão é só para adjetivos; com verbo, acrescente um adjetivo como 뻔뻔하기."
+  ],
+  "ow": {
+   "게": "게 transforma um adjetivo em advérbio, mas esta expressão fixa exige 기 diretamente antes de 짝이 없다.",
+   "지": "지 é usado na negação como 하지 않다 e não pode substituir 기 antes da expressão fixa 짝이 없다.",
+   "고": "고 liga duas orações; não pode ocupar o lugar do nominalizador 기 em 하기 짝이 없다.",
+   "수가": "수가 없다 significa 'não há como', o que não cabe após adjetivo mais 기.",
+   "리가": "리가 없다 significa 'não há razão para', então não pode dar a ideia de grau extremo.",
+   "길이": "길이 significa 'comprimento' ou 'caminho', e 길이 없다 não é expressão fixa de grau extremo.",
+   "짝이 없어서": "Antes do substantivo 손님 é preciso uma forma modificadora, então 없어서 não pode ser usado.",
+   "짝이 없고": "고 liga orações e não pode modificar diretamente o substantivo 손님; use 없는.",
+   "짝이 없은": "없다 é uma palavra de tipo adjetivo cujo modificador presente é 없는, não 없은.",
+   "차갑게": "차갑게 é forma adverbial e não aceita 짝이 없다; a expressão exige 기.",
+   "차가워기": "ㅂ não muda para 워 antes de 기; a forma correta é 차갑기.",
+   "차가운": "차가운 é forma modificadora e não pode preceder 짝이 없어서 nesta expressão.",
+   "불친절하다": "A forma simples 불친절하다 não pode vir antes de 짝이 없다; use 불친절하기.",
+   "불친절하게": "불친절하게 é um advérbio, mas este padrão exige a forma nominalizada com 기.",
+   "불친절한기": "한 é a terminação modificadora, que não pode se combinar com 기 neste padrão.",
+   "없자고": "자고 reporta uma proposta, mas aqui reporta-se uma afirmação, então é preciso 없다고.",
+   "없으라고": "으라고 reporta uma ordem, o que não cabe numa descrição com 없다.",
+   "없는다고": "는다고 se liga a verbos, e o adjetivo 없다 usa o simples 다고."
+  }
+ },
+ "guess-eul-georyo": {
+  "t": "-(으)ㄹ걸(요) – acho que / provavelmente",
+  "x": "Use -(으)ㄹ걸(요) para uma suposição suave quando não tem certeza. Após consoante junte 을걸요, após vogal ou ㄹ junte ㄹ걸요: 먹다 → 먹을걸요, 살다 → 살걸요. Verbos irregulares mudam antes: 춥다 → 추울걸요. No passado, acrescente 았/었: \"지금쯤 도착했을걸요.\" (Ele provavelmente já chegou.) \"그 영화는 재미없을걸요.\" (Acho que esse filme não é divertido.) Com substantivos use 일걸요: \"저분이 형일걸요.\" (Aquela pessoa provavelmente é o irmão mais velho.) É fala informal, não escrita formal.",
+  "mw": [
+   "춥다 é irregular em ㅂ, então escreve-se 추울걸요; 춥을걸요 está errado.",
+   "-(으)ㄹ걸요 é a terminação completa de uma suposição; não acrescente 그랬어요, que pertence a um padrão de arrependimento.",
+   "Tema terminado em ㄹ leva só ㄹ걸요, então 살다 vira 살걸요, não 살을걸요."
+  ],
+  "ow": {
+   "을게요": "을게요 é uma promessa do falante; não pode expressar uma suposição sobre outra pessoa.",
+   "는걸요": "는걸요 se liga a tema no presente e não pode seguir forma passada nem tema terminado em ㄹ.",
+   "을수록": "을수록 significa 'quanto mais... mais' e não encerra a frase com uma suposição.",
+   "을걸요": "을걸요 segue tema terminado em consoante; não se liga a temas em ㄹ nem a substantivos.",
+   "은걸요": "은걸요 não se liga ao tema em ㄹ 살다; temas em ㄹ levam ㄹ걸요 diretamente.",
+   "춥을걸요": "춥다 é irregular em ㅂ, então o ㅂ deve virar 우 antes da terminação: 추울걸요.",
+   "추웠걸요": "추웠걸요 coloca o marcador de passado no lugar errado; a forma de suposição é 추울걸요.",
+   "추울게요": "추울게요 é forma de promessa e não pode ser usada com o adjetivo 춥다 como suposição.",
+   "이걸요": "이걸요 não é terminação de suposição; após substantivo a forma de suposição é 일걸요.",
+   "일게요": "일게요 é forma de promessa e não expressa suposição sobre uma pessoa.",
+   "듣었을걸요": "듣다 é irregular em ㄷ, então o ㄷ vira ㄹ antes de vogal: 들었을걸요.",
+   "들었을게요": "들었을게요 não é promessa nem suposição válida; a terminação de suposição no passado é 들었을걸요.",
+   "들어을걸요": "들어을걸요 mantém indevidamente o 어 de ligação; a suposição no passado é 들었을걸요.",
+   "있을게요": "있을게요 é uma promessa do falante; uma suposição sobre outra pessoa exige 있을걸요.",
+   "있으걸요": "있으걸요 omite o ㄹ; tema em consoante precisa da terminação completa 을걸요.",
+   "있었걸요": "있었걸요 não é terminação válida; a suposição no presente é 있을걸요."
+  }
+ },
+ "hope-gi-barada": {
+  "t": "-기 바라다 – espero que / por favor",
+  "x": "Junte 기 ao tema de verbo ou adjetivo e depois 바랍니다 (formal) ou 바라요: 건강하다 → 건강하시기 바랍니다. Expressa a esperança do falante e é comum em avisos e cartas. \"합격하기를 바라요.\" (Espero que você passe.) \"조용히 해 주시기 바랍니다.\" (Pedimos silêncio, por favor.) Acrescentar 를 após 기 é opcional. O passado é 바랐어요, não 바랬어요, e a forma formal é 바랍니다, não 바랩니다. Use-o para o que o falante deseja, não para uma simples ordem; 아/어 주시기 바랍니다 é um pedido educado.",
+  "mw": [
+   "A terminação formal é 바랍니다; 바랩니다 é forma errada do verbo 바라다.",
+   "O passado de 바라다 é 바랐어요 ou 바랐습니다; 바랬어요 é erro de grafia comum.",
+   "Antes de 바랍니다 o verbo precisa de 기 (오시기), não de 게; assim um pedido fica 오시기 바랍니다."
+  ],
+  "ow": {
+   "고 바랍니다": "Um verbo ligado com 고 não pode levar a 바랍니다; a esperança exige a forma nominal com 기.",
+   "게 바랍니다": "게 forma uma oração adverbial 'para que'; não forma a expressão de desejo de 바라다.",
+   "는 바랍니다": "는 é o modificador presente de um substantivo seguinte; não pode ficar antes de 바랍니다.",
+   "려고": "려고 significa 'com a intenção de' e não pode ser objeto de 바라다; use 기를.",
+   "러": "러 significa 'a fim de' com verbo de movimento; não expressa desejo com 바라요.",
+   "면서": "면서 significa 'enquanto faz'; a esperança exige 기를 antes de 바라요.",
+   "바랩니다": "바랩니다 não é forma real; a terminação formal e polida de 바라다 é 바랍니다.",
+   "바랬습니다": "O tema passado de 바라다 é 바랐, então a forma é 바랐습니다, não 바랬습니다.",
+   "바랍니까": "바랍니까 é terminação interrogativa, mas esta frase expressa uma esperança, então exige 바랍니다.",
+   "는": "는 é modificador de um substantivo seguinte; não pode ligar 일하 a 바란다고 como desejo.",
+   "게": "게 é terminação adverbial 'para que'; o verbo 바라다 exige aqui a forma nominal 기를.",
+   "면": "면 significa 'se'; forma uma condição e não pode expressar o que o falante espera.",
+   "바랬어요": "O passado de 바라다 é 바랐어요; 바랬어요 é um erro de grafia muito difundido.",
+   "바라었어요": "바라었어요 está errado; o tema 바라 se funde com 았 e dá 바랐어요.",
+   "바랄었어요": "바랄었어요 não é passado válido; o passado é 바랐어요.",
+   "가": "가 marca sujeito, mas aqui 참여 é o objeto da esperança, objeto de 바랍니다.",
+   "에": "에 marca lugar ou tempo, não o objeto da esperança.",
+   "로": "로 marca meio ou direção e não pode marcar o objeto de 바랍니다."
+  }
+ },
+ "just-need-myeon-doeda": {
+  "t": "-(으)면 되다 – basta / só precisa",
+  "x": "Junte 으면 a tema terminado em consoante e 면 a tema terminado em vogal ou ㄹ, depois acrescente 되다. Diz que uma ação ou coisa basta. \"이 약만 먹으면 돼요.\" (Basta tomar este remédio.) \"혼자 살면 돼요.\" (Só precisa morar sozinho.) O substantivo leva (이)면: \"세 시면 돼요.\" (Às três está bom.) Verbos irregulares mudam antes: 춥다 → 추우면, 묻다 → 물으면. Não confunda com -아/어야 되다 'ter que'; 되다 costuma escrever-se 돼요 na fala.",
+  "mw": [
+   "먹 termina em consoante, então precisa de 으면 antes de 되다; 먹면 está errado.",
+   "살다 perde o 으 após ㄹ, então a forma é 살면, nunca 살으면.",
+   "A forma polida de 되다 aqui é 돼요; 되요 é erro de grafia."
+  ],
+  "ow": {
+   "먹면": "먹면 está errado porque tema terminado em consoante precisa de 으 antes de 면, dando 먹으면.",
+   "먹어면": "먹어면 não é forma; a terminação condicional é 으면, ligada diretamente ao tema.",
+   "먹은면": "먹은면 mistura o modificador passado 은 com 면; a forma condicional é simplesmente 먹으면.",
+   "되요": "되요 é erro de grafia comum; a forma contraída de 되어요 escreve-se 돼요.",
+   "데요": "데요 é outra terminação e não completa o padrão 면 되다.",
+   "됐요": "됐요 não é forma válida; o passado é 됐어요 e o presente polido é 돼요.",
+   "살으면": "살다 é tema em ㄹ, que nunca leva 으; a forma é 살면.",
+   "사으면": "사으면 viria de um tema 사, não de 살다; 'viver' é 살면.",
+   "산면": "산면 mistura o modificador 산 com 면; a terminação condicional é 살면.",
+   "싱겁으면": "싱겁다 é irregular em ㅂ, então o ㅂ vira 우 e a forma é 싱거우면.",
+   "싱겁면": "싱겁면 mantém o ㅂ e ignora a mudança irregular; a forma correta é 싱거우면.",
+   "싱거워면": "싱거워면 usa a terminação 아/어; a terminação condicional exige 싱거우면.",
+   "이고": "이고 significa 'é e', liga orações e não forma 'basta que seja N'.",
+   "면": "면 sozinho não pode se ligar a substantivo terminado em consoante como 앞; precisa de 이면.",
+   "이며": "이며 é forma de ligação que significa 'é e', não a condição 'se for'.",
+   "묻으면": "묻다 'perguntar' é irregular em ㄷ, então é 물으면; 묻으면 significaria 'se grudar'.",
+   "묻면": "묻면 ignora a regra irregular do ㄷ e não é forma válida de 'perguntar'.",
+   "물어면": "물어면 mistura a terminação 어 com 면; a forma condicional é 물으면."
+  }
+ },
+ "tends-gi-ilssuida": {
+  "t": "-기 일쑤이다 – costuma / tende a (mau hábito)",
+  "x": "Junte 기 ao tema verbal e acrescente 일쑤예요 (polido), 일쑤입니다 (formal) ou 일쑤였어요 (passado): 자다 → 자기 일쑤예요. Descreve uma ação indesejável que se repete, e o tempo vai só em 일쑤, nunca no verbo. \"늦잠을 자기 일쑤예요.\" (Tenho mania de dormir demais.) \"약속을 잊어버리기 일쑤입니다.\" (Ele vive esquecendo compromissos.) \"길을 헤매기 일쑤였어요.\" (Eu vivia me perdendo.) Use só para maus hábitos; para hábitos neutros diga -곤 하다: \"운동하곤 해요.\" (Costumo malhar.)",
+  "mw": [
+   "-기 일쑤이다 é só para maus hábitos; para hábito neutro ou bom use -곤 하다.",
+   "Nenhuma terminação de tempo vai antes de 기; use o tema simples 잊어버리기 e marque o tempo em 일쑤.",
+   "일쑤 é substantivo, então o passado é 일쑤였어요; 일쑤했어요 não existe, pois 일쑤 não é verbo em 하다."
+  ],
+  "ow": {
+   "는": "는 faz um verbo modificar um substantivo e não pode ficar direto antes de 일쑤; o padrão exige 기.",
+   "게": "게 transforma um verbo em advérbio ('para que'), então não se liga a 일쑤; use 기.",
+   "지": "지 pertence a padrões negativos ou de confirmação como 자지 않다, não a 일쑤; use 기.",
+   "고": "고 significa 'e' e liga duas orações; não prende 일쑤 ao verbo, então use 기.",
+   "도록": "도록 significa 'para que' ou 'até que' e não cabe antes de 일쑤; o padrão exige 기.",
+   "려고": "려고 significa 'a fim de' e expressa intenção, o que não combina com 일쑤; use 기.",
+   "일쑤했어요": "일쑤 é substantivo, não verbo em 하다, então 일쑤했어요 não é palavra; use 일쑤였어요.",
+   "일쑤됐어요": "일쑤 não aceita 되다; como substantivo usa a cópula, então o passado é 일쑤였어요.",
+   "일쑤했었어요": "일쑤했었어요 trata 일쑤 como verbo; o passado correto é 일쑤였어요.",
+   "일쑤합니다": "일쑤 é substantivo e leva a cópula, então a forma formal é 일쑤입니다, não 일쑤합니다.",
+   "일쑤습니다": "일쑤습니다 omite a cópula; a terminação formal após substantivo é 일쑤입니다.",
+   "일쑤입니까": "일쑤입니까 é forma interrogativa, mas esta frase é afirmativa; use 일쑤입니다.",
+   "았기": "Terminação de passado não pode vir antes de 기 neste padrão; junte 기 ao tema simples.",
+   "겠기": "겠 não pode vir antes de 기 neste padrão; junte 기 diretamente ao tema verbal.",
+   "았었기": "Terminação de passado não pode vir antes de 기 neste padrão; use o tema simples mais 기.",
+   "는데": "는데 é conectivo de contexto, não terminação nominalizadora, então não pode preceder 일쑤; use 기.",
+   "면서": "면서 significa 'enquanto faz' e liga ações, então não pode preceder 일쑤; use 기.",
+   "러": "러 expressa finalidade com verbos de movimento, então não cabe antes de 일쑤; use 기."
+  }
  }
 }
