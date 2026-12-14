@@ -1,7 +1,6 @@
 // R3 (06/12): MỘT client GitHub API cho script tự động – scripts/ci/gh-api.mjs (ghFetch/ghJson/ghList). Cổng: tệp dưới scripts/ci/ chứa api.github.com phải import gh-api.mjs;
 // ghList luôn trả mảng hoặc ném GhError (06/12: main-red-retry `.filter is not a function` khi API trả {message}); 403/429 hạn mức ≠ lỗi quyền; workflow chép cả cây scripts/{ci,lib}.
 import fs from 'node:fs';
-import path from 'node:path';
 import { ghJson, ghList, GhError } from '../ci/gh-api.mjs';
 let bad = 0, n = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.error('✗ ' + m); } };
 // 1) cổng nguồn
