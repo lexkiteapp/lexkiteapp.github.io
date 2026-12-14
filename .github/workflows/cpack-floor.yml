@@ -15,11 +15,18 @@ jobs:
   ratchet:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions: { contents: read, issues: write }
     steps:
       - uses: actions/checkout@v4
         with: { ssh-key: "${{ secrets.BOT_DEPLOY_KEY }}" }   # khoá deploy (ruleset main cho bot đẩy thẳng) – docs/CI-RUNNERS.md › required-gate
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: "đo web/cpack (sau npm ci: gói sinh dựng như CI PR) + ghi mốc lên main"
+      - id: m
+        name: "đo web/cpack (sau npm ci: gói sinh dựng như CI PR) + ghi mốc lên main"
         run: |
           COMMIT_REGEN_NO_EXT=1 bash scripts/ci/commit-regen.sh "Mốc web/cpack: ghi số đo sau gộp (cpack-floor)" "npm ci --no-audit --no-fund >/dev/null && node scripts/ci/cpack-ratchet.mjs" scripts/test/cpack-floor.json scripts/test/cpack-notes
+      - name: báo lệch mốc (mốc nhảy > 1 MB một lượt = có lần gộp bị bỏ sót)
+        if: ${{ steps.m.outputs.drift != '' }}
+        env: { GH_TOKEN: '${{ github.token }}', DRIFT: '${{ steps.m.outputs.drift }}', REPO: '${{ github.repository }}', RUN: '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}' }
+        run: |
+          gh issue create --repo "$REPO" --label main-red-fix --title "cpack-floor: mốc web/cpack lệch ${DRIFT} B trong một lượt ghi" --body "Mốc web/cpack đổi ${DRIFT} B (> 1 MB) trong một lần ghi → các lần gộp trước đó đã không chạy cpack-floor (trigger thiếu nguồn mới, [skip ci], hoặc lượt bị huỷ). Lượt: $RUN. Kiểm paths của .github/workflows/cpack-floor.yml so với nguồn sinh web/cpack (gen-sync); docs/CI-RUNNERS.md › Trần web/cpack." || echo "::warning::không tạo được issue"

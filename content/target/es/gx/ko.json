@@ -840,83 +840,83 @@
   "x": "'Laísmo'와 'loísmo'는 간접 목적어에 'la'나 'lo'를 쓰는 것이다. 스페인 일부 지역의 화자들이 그렇게 하지만 표준이 아니며 아메리카에서는 쓰지 않는다. 학습자는 알아보기만 하고 'le'를 쓴다. 공식: 직접 목적어에는 'lo, la', 간접 목적어에는 남녀 모두 'le'. 흔한 실수: \"La di el libro a María\"; 올바른 표현은 \"Le di el libro a María\". 팁: '누구에게?'라고 물어서 대명사가 그에 답하면 'le'다. 예문: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
-  "t": "voseo(알아듣기)",
-  "x": "아르헨티나, 우루과이, 중미 대부분 등에서는 \"tú\" 대신 \"vos\"를 쓰며 \"sabés\", \"tenés\", \"sos\"처럼 말합니다. 이해하면 됩니다."
+  "t": "보세오: vos sabés, vos tenés 알아보기",
+  "x": "아르헨티나, 우루과이, 중앙아메리카 등 일부 지역에서는 \"tú\" 대신 \"vos\"를 씁니다. 공식: 현재형 동사는 마지막 음절에 강세가 오고(\"hablás\", \"tenés\", \"vivís\"), '너는 ~이다'는 \"vos sos\"입니다. 흔한 실수: 두 체계를 섞는 것(\"vos tienes\"). \"vos tenés\" 또는 \"tú tienes\"라고 하세요. 팁: 알아듣기만 할 때는 어미를 tú 형태로 되돌리세요(\"podés\" = \"puedes\"). 예문: \"Vos sabés mucho de música.\", \"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmo와 dequeísmo",
-  "x": "\"creer\" 같은 동사 뒤에는 \"de\"를 넣지 않습니다: \"Creo que viene.\" 동사나 표현이 요구하면 반드시 씁니다: \"Me di cuenta de que era tarde.\""
+  "t": "Queísmo와 dequeísmo: que와 de que",
+  "x": "Queísmo는 꼭 필요한 \"de\"를 빼는 것이고, dequeísmo는 필요 없는 것을 덧붙이는 것입니다. 생각이나 말을 나타내는 동사(\"creer\", \"pensar\", \"decir\")는 \"que\"만 쓰고, \"de\"로 이루어진 표현은 그대로 둡니다. 공식: 동사 + \"que\"; \"darse cuenta de que\", \"estar seguro de que\". 흔한 실수: \"Pienso de que debemos salir\". \"Pienso que debemos salir\"라고 하세요. 팁: 의문문으로 바꿔 보세요. \"¿De qué te diste cuenta?\"에는 \"de\"가 필요하지만 \"¿Qué piensas?\"에는 필요 없습니다. 예문: \"Creo que viene.\", \"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "주어 위치와 초점",
-  "x": "새 정보이거나 강조할 때 주어는 동사 뒤에 올 수 있습니다: \"Llegó tarde Ana.\" \"Primero llegaron ellos.\" 동사는 여전히 주어에 일치합니다."
+  "t": "동사 뒤의 주어: 초점과 새 정보",
+  "x": "스페인어에서는 주어가 동사 뒤에 올 수 있습니다. 특히 새로운 정보이거나 강조하고 싶을 때 그렇습니다. 동사는 여전히 그 주어와 일치합니다. 공식: 동사 + 주어(\"Llegó tarde Ana\"); \"gustar\"나 \"encantar\"에서는 좋아하는 대상이 주어입니다. 흔한 실수: \"A Marta le encanta las novelas\". \"A Marta le encantan las novelas\"라고 하세요. 팁: 맨 뒤에 있어도 진짜 주어를 찾아 동사를 그에 맞추세요. 예문: \"Llegó tarde Ana.\", \"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "고급 담화 표지",
-  "x": "\"ahora bien\"은 유보, \"es más\"는 강화, \"dicho esto\"는 전환입니다: \"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "고급 담화 표지: ahora bien, es más",
+  "x": "격식 있는 말과 글에서는 논증을 이끄는 표지를 씁니다. \"Ahora bien\"은 주장 뒤에 단서를 덧붙이고, \"es más\"는 그것을 강조하며, \"en todo caso\"는 '어쨌든', \"cabe preguntarse\"는 '물어볼 수 있다'를 뜻합니다. 공식: 표지 + 쉼표 + 새 절. 흔한 실수: \"ahora bien\"을 '지금'의 뜻으로 써서 \"Ahora bien me voy\"라고 하는 것. \"Ahora mismo me voy\"라고 하세요. 팁: \"ahora bien\"은 논점을 돌리고, \"es más\"는 한 걸음 더 밀어붙입니다. 예문: \"Ahora bien, cabe preguntarse si es posible.\", \"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "반어와 완곡한 칭찬",
-  "x": "반대를 부정해 칭찬할 수 있습니다: \"No está nada mal para un principiante.\" 반어는 속뜻과 반대로 말하며 어조와 맥락으로 드러납니다."
+  "t": "반어와 완서법: no está nada mal",
+  "x": "완서법은 뜻하는 것보다 덜 말하는 것으로, 흔히 반대를 부정해서 나타냅니다. 반어는 뜻하는 것과 반대로 말하는 것이며, 어조나 맥락으로 알 수 있습니다. 공식: \"no está nada mal\" = '아주 좋다'; 반어: 칭찬하는 말 + 나쁜 상황. 흔한 실수: \"no está nada mal\"을 불평으로 듣는 것. 진짜 칭찬이니 \"Gracias\"라고 답하세요. 팁: 영어의 'not bad at all'과 비슷하지만 스페인어에서는 더 따뜻합니다. 예문: \"No está nada mal para un principiante.\", \"¡Qué servicio tan rápido!\"(세 시간을 기다린 뒤에 하는 말로, 반대의 뜻)."
  },
  "proverbs-idioms": {
-  "t": "속담과 관용구",
-  "x": "속담은 고정되어 있어 단어를 바꾸지 않습니다: \"A caballo regalado no se le miran los dientes.\" 몇 마디로 상황을 논평합니다."
+  "t": "속담과 관용구: 굳어진 표현",
+  "x": "속담과 관용구는 상황을 짧게 논평하는 굳어진 표현이라서 단어나 어순을 바꿀 수 없습니다. 공식: 문장 전체를 한 덩어리로 외우고 상황이 맞을 때 쓰세요. 흔한 실수: \"A caballo regalado no se miran los dientes\". \"A caballo regalado no se le miran los dientes\"라고 하세요. 팁: 단어별로 번역하지 말고 각 표현을 늦는 상황처럼 하나의 상황과 연결하세요. 예문: \"Más vale tarde que nunca.\", \"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "지역별 어휘 차이",
-  "x": "일상어는 나라마다 다릅니다. 버스는 멕시코에서 \"camión\", 카리브에서 \"guagua\", 아르헨티나에서 \"colectivo\"입니다."
+  "t": "지역별 어휘: camión, guagua, colectivo",
+  "x": "같은 일상 사물도 스페인어권 나라마다 이름이 다르므로, 자신은 중립적인 단어를 쓰더라도 알아볼 수 있게 배우세요. 공식: 사물 + 지역: 시내버스 = \"camión\"(멕시코), \"guagua\"(쿠바, 푸에르토리코), \"colectivo\"(아르헨티나), 중립적으로는 \"autobús\". 흔한 실수: 아르헨티나에서 \"camión\"을 찾는 것. 거기서는 '트럭'이라는 뜻입니다. \"colectivo\"라고 하세요. 팁: 확실하지 않으면 중립적인 단어를 쓰고 현지 표현을 귀담아들으세요. 예문: \"En México tomo el camión.\", \"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "간접적 공손 표현",
-  "x": "의문문과 조건법으로 부탁을 부드럽게 합니다: \"¿Le importaría que cerrara la ventana?\" \"importaría que\" 뒤에는 접속법 과거를 씁니다."
+  "t": "간접적인 공손함: ¿le importaría que...?",
+  "x": "매우 공손한 요청은 의문문과 조건법으로 요구를 누그러뜨리고, 다른 사람이 행동하거나 허락을 구할 때는 접속법 과거도 씁니다. 공식: \"¿Le importaría que\" + 접속법 과거(\"cerrara\", \"abriera\")? 흔한 실수: \"¿Le importaría que cierro la ventana?\". \"¿Le importaría que cerrara la ventana?\"라고 하세요. 팁: 조건법('would')과 과거 접속법은 영어의 'would you mind if I closed'에 해당합니다. 예문: \"¿Le importaría que cerrara la ventana?\", \"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "유사 분열문",
-  "x": "\"Lo que ... es ...\"는 문장 끝을 강조합니다: \"Lo que quiero es que me escuches.\" 사람이면 \"Fue Ana quien llamó.\""
+  "t": "유사분열문: lo que... es que, fue... quien",
+  "x": "유사분열문은 핵심 부분을 맨 뒤에 두어 강조합니다. 사물에는 \"lo que\", 사람에는 \"fue\" + 사람 + \"quien\"을 씁니다. 공식: \"Lo que\" + 동사 + \"es\" + 명사 또는 \"que\" 절; \"Fue\" + 사람 + \"quien\" + 동사. 흔한 실수: \"Lo que quiero es que me escuchas\". \"Lo que quiero es que me escuches\"라고 해야 하는데, 원하는 것에는 접속법이 필요하기 때문입니다. 팁: 여러 사람일 때는 \"fueron\"과 \"quienes\"를 씁니다: \"Fueron ellos quienes llamaron\". 예문: \"Lo que quiero es que me escuches.\", \"Fue Ana quien llamó.\", \"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a + 명사와 대명사 중복",
-  "x": "사람 목적어를 \"a\"와 함께 앞에 두면 대명사로 다시 받습니다: \"A Juan lo conocí en Quito.\" 대명사는 성·수가 일치합니다."
+  "t": "a + 명사와 반복 대명사: a Juan lo conocí",
+  "x": "사람인 직접 목적어가 \"a\"와 함께 앞에 올 때, 스페인어는 동사 앞에 대명사로 그것을 되풀이합니다. 이 대명사는 성과 수가 일치합니다. 공식: \"A\" + 사람 + \"lo/la/los/las\" + 동사; '우리'는 \"nos\". 흔한 실수: \"A Juan conocí en Quito\". \"A Juan lo conocí en Quito\"라고 하세요. 팁: 목적어가 앞으로 나오면 대명사가 동사에게 그것이 누구인지 알려 줍니다. 여성에게는 \"las\"를 쓰고 \"les\"는 쓰지 않습니다. 예문: \"A Juan lo conocí en Quito.\", \"A mis vecinas las invité a cenar.\", \"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de, andar, ir + gerundio",
-  "x": "\"estar a punto de\" + 원형은 \"막 ~하려\", \"andar\" + gerundio는 \"~하고 다니다\", \"ir\" + gerundio는 \"점차\"입니다: \"Anda buscando trabajo.\""
+  "t": "Estar a punto de, andar + 현재분사, ir + 현재분사",
+  "x": "어떤 동사들은 다른 동사에 뉘앙스를 더합니다. \"Estar a punto de\" + 부정사는 '막 ~하려는 참'이라는 뜻입니다. \"Andar\" + 현재분사(-ando/-iendo 형태)는 여기저기서 또는 한동안 무언가를 하는 것을 나타냅니다. \"Ir\" + 현재분사는 점진적인 진행을 보여 줍니다. 공식: 동사 + \"de\" + 부정사, 또는 \"andar/ir\" + 현재분사. 흔한 실수: \"Estuvo a punto a caerse\". \"Estuvo a punto de caerse\"라고 하세요. 팁: \"ir\" = 차근차근, \"andar\" = 이리저리. 예문: \"Estuvo a punto de caerse.\", \"Anda buscando trabajo.\", \"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "추상 구문의 ser와 estar",
-  "x": "\"ser de\" + 원형은 \"~할 만하다\", \"estar por\" + 원형은 \"아직 안 했다\", \"estar en que\"는 \"~에 있다\"입니다: \"El problema está en que nadie quiere pagar.\""
+  "t": "추상적 구문의 ser와 estar: es de esperar",
+  "x": "\"ser\"와 \"estar\"를 쓴 몇몇 굳어진 구문은 추상적인 생각을 나타냅니다. \"Ser de\" + 부정사는 예상되는 일이나 할 만한 일을, \"estar por\" + 부정사는 아직 해야 할 일을, \"estar en que\"는 문제가 어디에 있는지를 말합니다. 공식: \"ser de\" + 부정사; \"estar por\" + 부정사; \"estar en que\" + 절. 흔한 실수: \"La cena está por hecho\". \"La cena está por hacer\"라고 하세요. 팁: \"estar por\"는 '아직 ~하지 않은'이라는 뜻입니다. 예문: \"Eso es de esperar.\", \"La cena está por hacer.\", \"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "비인칭 haber와 대명사",
-  "x": "\"haber\"에서는 이미 아는 명사를 \"lo, la, los, las\"로 받습니다: \"Problemas, los hubo siempre.\" \"Hubo que\"는 \"~해야 했다\"입니다."
+  "t": "대명사를 쓴 비인칭 haber: los hubo, hubo que",
+  "x": "비인칭 \"haber\"에는 주어가 없습니다. 명사는 직접 목적어이므로 이미 아는 명사는 \"lo, la, los, las\"로 바꿀 수 있고, 동사는 단수로 남습니다. 공식: 명사 + 대명사 + \"haber\"(\"Problemas, los hubo\"); \"hubo que\" + 부정사는 '~해야 했다'는 뜻입니다. 흔한 실수: \"Hubieron problemas\". \"Hubo problemas\"라고 하세요. 팁: 여기서 \"haber\"는 복수 명사가 와도 절대 복수가 되지 않습니다. 예문: \"Problemas, los hubo siempre.\", \"Hubo que esperar tres horas.\", \"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "gerundio: 목적어와 상황",
-  "x": "지각된 목적어의 동작(\"Me vio llegando\")이나 때·이유의 상황(\"Cayendo la noche, regresamos\")을 나타냅니다."
+  "t": "현재분사: 목적어의 동작 또는 상황",
+  "x": "현재분사(-ando/-iendo)에는 여기서 두 가지 쓰임이 있습니다. 보거나 발견하는 동사 뒤에서는 목적어가 그 순간 하고 있는 일을 묘사하고, 문장 맨 앞에서는 때나 원인을 나타냅니다. 공식: 동사 + 목적어 + 현재분사; 현재분사 + 명사, + 주절. 흔한 실수: \"Vi a mi profesor caminó por la plaza\". \"Vi a mi profesor caminando por la plaza\"라고 하세요. 팁: 현재분사는 성이나 수에 따라 변하지 않으며, 진행 중인 동작을 보여 줍니다. 예문: \"Me vio llegando.\", \"Cayendo la noche, regresamos.\", \"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "평가 접미사",
-  "x": "접미사는 태도를 더합니다: \"-ita\"는 애정이나 작음, \"-ucho\"는 경멸, \"-ote\"는 큼입니다: \"Es un cuartucho, pero la casita es linda.\""
+  "t": "평가 접미사: -ito, -illo, -ote, -ucho",
+  "x": "접미사는 단어에 태도를 더합니다. \"-ito\"와 \"-illo\"는 작음이나 애정을, \"-ote\"는 큰 크기를, \"-ucho\"는 경멸을 나타냅니다. 공식: 마지막 모음을 뺀 단어 + 접미사: \"casa\"는 \"casita\", \"cuarto\"는 \"cuartucho\", \"grande\"는 \"grandote\"가 됩니다. 흔한 실수: 아늑한 작은 집을 \"una casucha acogedora\"라고 하는 것. \"una casita acogedora\"라고 하세요. 팁: 같은 접미사도 맥락에 따라 다정하기도 무례하기도 하므로, 자주 쓰는 것은 단어로 익히세요. 예문: \"Es un cuartucho, pero la casita es linda.\", \"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "학술 접사와 어근",
-  "x": "라틴어·그리스어 요소가 격식 어휘를 만듭니다: \"in-\"(부정), \"-able\", \"poli-\"(다수), \"-fobia\"(공포): \"Es una belleza inconmensurable.\""
+  "t": "학술적 접사와 어근: in-, poli-, -fobia",
+  "x": "격식 있는 스페인어는 라틴어와 그리스어 요소로 많은 단어를 만들므로, 이를 알면 낯선 단어도 풀어 볼 수 있습니다. 공식: 접두사 + 어근 + 접미사: \"in-\"('아닌') + \"conmensurable\"; \"poli-\"('많은') + \"glota\"('혀'); \"claustro\" + \"-fobia\"('공포'). 흔한 실수: 밀폐된 공간에 대한 공포를 \"agorafobia\"라고 하는 것. \"claustrofobia\"라고 하세요(\"agorafobia\"는 트인 공간에 대한 공포). 팁: 영어와 같은 것이 많습니다. \"políglota\"와 'polyglot'이 그 예입니다. 예문: \"Es una belleza inconmensurable.\", \"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "연어와 기능 동사",
-  "x": "일부 동사는 명사와 고정 결합을 이룹니다: \"tomar en cuenta\", \"hacer caso\", \"hacer una pregunta\": \"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "연어와 경동사: tomar en cuenta, hacer caso",
+  "x": "어떤 동사는 특정 명사하고만 결합하며, 영어가 떠올리게 하는 동사와 다른 경우가 많으므로 그 짝을 한 단위로 익히세요. 공식: \"tomar en cuenta\", \"hacer caso (a)\", \"hacer una pregunta\", \"dar lugar a\". 흔한 실수: \"Quiero preguntar una pregunta\". \"Quiero hacer una pregunta\"라고 하세요. 팁: 동사별로 번역하지 마세요. 'heed'는 \"hacer caso\", 'ask a question'은 \"hacer una pregunta\"입니다. 예문: \"El jefe tomó en cuenta mis sugerencias.\", \"Por favor, haz caso a lo que te dice el médico.\", \"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "독립 분사 구문",
-  "x": "\"una vez\" + 과거분사는 먼저 끝난 일을 나타내며 분사는 해당 명사에 일치합니다: \"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + 과거분사: 격식 있는 순서 표현",
+  "x": "과거분사는 절의 맨 앞에 와서 주된 동작 이전에 이미 끝난 일을 나타낼 수 있습니다. 형용사처럼 작용하므로 명사와 성과 수가 일치합니다. 공식: \"una vez\" + 과거분사 + 명사, + 주절; 또는 과거분사 + 명사만. 흔한 실수: \"Una vez firmado los documentos\". \"Una vez firmados los documentos\"라고 하세요. 팁: '서류가 서명된 뒤'로 읽고 어미를 명사에 맞추세요. 예문: \"Una vez dichas esas palabras, se marchó.\", \"Una vez terminada la reunión, se levantó el acta.\", \"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "동격과 삽입구",
-  "x": "부가 정보는 두 쉼표 사이에 두며 흔히 관사를 생략합니다: \"Lima, capital de Perú, es una ciudad enorme.\" 줄표나 괄호도 됩니다."
+  "t": "동격과 쉼표 사이의 삽입어구",
+  "x": "동격은 다른 명사를 설명하는 명사구이고, 삽입어구는 문장 안의 짧은 논평입니다. 둘 다 두 쉼표 사이에 들어가며(대시나 괄호도 가능), 동격은 흔히 관사를 생략합니다. 공식: 명사, + 설명하는 구, + 동사. 흔한 실수: \"Lima la capital de Perú es enorme\". \"Lima, capital de Perú, es enorme\"라고 하세요. 팁: 쉼표 사이의 부분을 빼도 문장이 성립하면 쉼표가 맞게 쓰인 것입니다. 예문: \"Lima, capital de Perú, es una ciudad enorme.\", \"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "로마 숫자와 큰 수",
-  "x": "세기는 로마 숫자로 씁니다: \"el siglo XXI\". \"millón\"은 명사 앞에 \"de\"가 필요합니다. \"un billón\"은 1조이며 \"mil millones\"가 아닙니다."
+  "t": "로마 숫자, 세기, 큰 수",
+  "x": "세기는 로마 숫자로 쓰지만 숫자로 읽습니다. \"el siglo XXI\"는 \"el siglo veintiuno\"라고 읽습니다. \"Millón\"은 명사이므로 다른 명사 앞에서 \"de\"를 취하고, 복수형은 \"millones\"입니다. 공식: \"un millón de\" + 명사; \"tres millones de\" + 명사; \"mil millones\" = 10^9; \"un billón\" = 10^12. 흔한 실수: 영어의 'a billion'을 뜻하며 \"un billón\"이라고 하는 것. \"mil millones\"라고 하세요. 팁: 스페인어의 \"billón\"은 백만의 백만 배입니다. 예문: \"Estamos en el siglo XXI.\", \"Hay tres millones de habitantes.\""
  }
 }

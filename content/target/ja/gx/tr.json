@@ -1781,123 +1781,572 @@
  },
  "duration-kan": {
   "t": "〜時間・〜日・〜週間",
-  "x": "Süreler に olmadan sayılır: \"毎日二時間勉強します\" (Her gün iki saat ders çalışırım). Birimler: 時間 (saat), 日 (gün), 週間 (hafta), か月 (ay), 年 (yıl). Dakika için de \"分\" kullanılır: \"十分\". \"どのくらい\" ile sorun. Örnekler: \"三日間\", \"一週間\", \"二年\"."
+  "x": "Süreler に olmadan sayılır: \"毎日二時間勉強します\" (Her gün iki saat çalışırım). Birimler: \"時間\" (saat), \"日\" (gün), \"週間\" (hafta), \"か月\" (ay), \"年\" (yıl); dakika \"分\"dır, \"十分\" gibi. \"どのくらい\" ile sorulur. Uzunluğu zaman noktasıyla karıştırmayın: \"二時\" saat ikidir, \"二時間\" iki saattir, \"曜日\" ise yalnız haftanın gününü adlandırır. 'Yaklaşık' için \"ぐらい\" ekleyin: \"二時間ぐらいかかります\" (Yaklaşık iki saat sürer). Örnekler: \"三日間\", \"一週間\", \"二年\".",
+  "mw": [
+   "間'yi düşürmek süreyi saate çevirir: 二時 saat ikidir, iki saat değil.",
+   "Bir haftalık süre 一週間'dir; yalnız 週 süre sayacı değildir.",
+   "Bir gezinin günleri 日 ya da 日間 kullanır; 曜日 yalnız pazartesi gibi gün adlarını verir."
+  ],
+  "ow": {
+   "で": "で yeri ya da aracı işaretler; 二時間 gibi sürenin ardına eklenemez, 'yaklaşık' için ぐらい gerekir.",
+   "に": "に zaman noktasını ya da hedefi işaretler; süreler に almaz, bu yüzden 二時間に burada 'yaklaşık iki saat' anlamına gelmezdi.",
+   "を": "を nesneyi işaretler, ama 二時間 bir zaman miktarıdır, bu yüzden 二時間を かかります 'sürer'in anlatılış biçimi değildir.",
+   "回": "回 bir eylemin kaç kez olduğunu sayar, ne kadar sürdüğünü değil, bu yüzden 一回います 'bir hafta kalmak'ı söyleyemez.",
+   "年目": "年目 'n. yıl' demektir, sıra sayısıdır; 八年目寝ました ya da 二年目あります bir süre uzunluğu belirtmez.",
+   "時": "時 saat verir, bu yüzden 二時 saat ikidir; 'iki saat', 'sekiz saat uyku' ya da hafta tatili diyemez.",
+   "曜日": "曜日 haftanın gününü adlandırır (月曜日, 日曜日), hiçbir zaman süreyi, bu yüzden 二曜日 ya da 三泊四曜日 bir süre değildir.",
+   "月": "月 takvim ayı ya da aydır; 三泊四月 dört günlük gezi değil, Nisan olarak okunurdu.",
+   "月目": "月目 'n. ay' demektir, sıra sayısıdır, bu yüzden 一月目います 'bir hafta kalmak' anlamına gelmez.",
+   "番": "番 sırayı ya da dönüşü sayar, 一番 gibi; çalışma, uyku saatlerini ya da hafta süresini ölçemez."
+  }
  },
  "dake-shika": {
   "t": "だけ・しか〜ない",
-  "x": "\"だけ\" 'yalnızca' demektir: \"百円だけあります\" (Sadece yüz yenim var). \"しか\" olumsuzla gelmek zorundadır ve 'ancak, yalnızca' demektir: \"百円しかありません\" (Ancak yüz yenim var, yani az). Örnekler: \"水だけ飲みます\", \"一人しかいません\"."
+  "x": "\"だけ\" 'yalnızca' demektir ve olumlu fiille kullanılır: \"百円だけあります\" (Yalnızca yüz yenim var). \"しか\" olumsuzla gelmelidir ve 'ancak, -den başka yok' demektir, çoğu zaman azlığı ima eder: \"百円しかありません\" (Yüz yenden başka param yok). İkisi de aynı olguyu söyler, ama しか pişmanlık katar. Örnekler: \"水だけ飲みます\" (Yalnız su içerim), \"一人しかいません\" (Yalnızca bir kişi var). Sık hata: \"しか\"yı olumlu fiille ya da \"だけ\"i ない ile birleştirmek; sonuncusu 'yalnız değil' demektir.",
+  "mw": [
+   "しか her zaman ありません gibi olumsuz bitiş ister; olumlu fiil cümleyi yanlış yapar.",
+   "しか zaten olumsuz anlam taşır; aynı 'yalnızca' için olumlu fiille だけ kullanın.",
+   "olumsuz fiille だけ 'yalnız değil' anlamına gelir ve anlamı değiştirir."
+  ],
+  "ow": {
+   "しか": "しか olumsuz bitiş ister; 買います ile ve yine 買います ile boşluk doldurmada fiil olumludur, bu yüzden orada しか kullanılamaz.",
+   "ずつ": "ずつ 'her biri' ya da 'birer birer' demektir, 一つずつ gibi; 'yalnızca' demez ve bu cümlelerde adı kısıtlayamaz.",
+   "だけ": "だけ olumlu fiillerle doğrudur, ama ありません ya da いませんでした ile 'yalnız X değil' anlamına gelir, bu yüzden bu olumsuz cümlelerde yanlıştır.",
+   "へ": "へ hareket yönünü işaretler; burada bir yere doğru hareket yoktur, bu yüzden 'yalnızca' fikrini veremez.",
+   "ほど": "ほど 'kadar' ya da '-ecek ölçüde' demektir; 百円ほどありません 'yalnızca 100 yen' değil, '100 yen kadar yok' anlamına gelirdi.",
+   "まで": "まで 'e kadar' demektir; zamanda ya da yerde bir sınırı işaretler, bu yüzden 百円までありません ya da 買います 'yalnızca' fikrini anlatmaz.",
+   "を": "を fiilin nesnesini işaretler; ありません ve いませんでした onu almaz ve 'yalnızca' anlamı hiç katmaz."
+  }
  },
  "demo-particle": {
   "t": "でも: bile, ya da herhangi bir şey",
-  "x": "İsimden sonra \"でも\" bir örnek önerir, 'X gibi bir şey': \"お茶でも飲みませんか\" (Çay falan içmek ister misiniz?). Sorularda da: \"誰でも\" (herkes), \"いつでも\" (her zaman), \"どこでも\" (her yer). Örnekler: \"コーヒーでもどうですか\", \"何でもいいです\"."
+  "x": "Addan sonra \"でも\" nazikçe bir örnek önerir, 'X gibi bir şey': \"お茶でも飲みませんか\" (Çay falan içer misiniz?). Ayrıca 'bile' demektir: \"子どもでもできます\" (Çocuk bile yapabilir). Soru sözcüğünden sonra 'herhangi' demektir: \"誰でも\" (herkes), \"いつでも\" (her zaman), \"何でもいいです\" (Her şey olur). Sık hata: davet için 'şurada/şuraya da' anlamındaki \"にも\" ya da \"へも\" kullanmak. Böyle tekliflerde \"を\"nin yerini alır: \"お茶でも\" deyin, \"お茶をでも\" değil.",
+  "mw": [
+   "にも 'da/e de' demektir; 'çay falan' teklifi addan sonra でも ister.",
+   "誰'den sonra とも 'herkes' değildir; soru sözcüğüyle 'herhangi' için 誰でも gibi でも kullanın.",
+   "までも 'e kadar bile' demektir; 'bir film falan' gibi rahat öneri でも alır."
+  ],
+  "ow": {
+   "からも": "からも '-den de' demektir; bir kaynağı ya da başlangıç noktasını gösterir, örneği değil, bu yüzden お茶からも飲みませんか ya da 誰からも入れます yanlıştır.",
+   "がも": "がも normal bir birleşim değildir; が ve も böyle birleşmez, bu yüzden bu cümlelerde ne teklif, ne 'herkes', ne de 'bile' yapabilir.",
+   "とも": "とも 'ile de' ya da 'ikisi de' demektir; 誰'yi 'herkes'e ya da 子ども'u 'çocuk bile'ye çeviremez, bu yüzden 誰とも入れます yanlıştır.",
+   "にも": "にも 'de/da' demektir; お茶にも飲みませんか ya da 日曜日にも bir yer ya da zaman ekler, örnek önermez.",
+   "のも": "のも fiili adlaştırır ve 'de' ekler, 食べるのも gibi; お茶 ya da 誰'den sonra 'falan' ya da 'herhangi' anlamını veremez.",
+   "へも": "へも '-e doğru da' demektir; hareket yönü ister, お茶 ya da アイスクリーム bunu sağlamaz, bu yüzden burada yanlıştır.",
+   "までも": "までも 'e kadar bile' demektir ve sınırı vurgular; 映画までも見に行きませんか gibi bir daveti yumuşatamaz, ters durur.",
+   "をも": "をも katı, yazı dilinden 'nesne de' biçimidir; teklif ya da 'herkes' yapmaz, bu yüzden 子どもをもできます yanlış olurdu."
+  }
  },
  "ne-yo-final": {
   "t": "ね・よ: cümle sonu edatları",
-  "x": "\"ね\" onay arar: \"今日はいい天気ですね\" (Bugün hava güzel, değil mi?). \"よ\" dinleyicinin bilmeyebileceği bir bilgi verir: \"あの店はおいしいですよ\" (O dükkân iyidir, söyleyeyim). Yumuşaktırlar ve konuşmada yaygındır; üstlere karşı \"よ\"u aşırı kullanmayın. Örnekler: \"そうですね\", \"行きますよ\"."
+  "x": "\"ね\" ya da \"よ\"yu cümlenin en sonuna, です, ます ya da düz biçimden sonra koyun. \"ね\" onay arar ya da ortak duyguyu doğrular: \"今日はいい天気ですね\" (Bugün hava güzel, değil mi?). \"よ\" dinleyicinin bilmeyebileceği haberi verir: \"あの店はおいしいですよ\" (O dükkân lezzetli, söyleyeyim). \"ですよね\" (öyle, değil mi?) gibi birleşirler. Sık hatalar: o son yere \"を\" ya da \"に\" gibi başka parçacık koymak ya da üst biriyle \"よ\"yu sert kullanmak, bu ısrarcı durur. İkiniz aynı şeyi görüyorsanız \"ね\", yeni bir şey ekliyorsanız \"よ\" seçin.",
+  "mw": [
+   "Cümle sonu yeri yalnız ね ya da よ alır; nesne işareti を cümleyi bitiremez, bu yüzden doğru biçim ですよ'dur.",
+   "Bir öğretmene bildiği şeyi よ ile söylemek ısrarcı durur; ですよね nazikçe teyit eder, bu yüzden ね ya da ですよね kullanın.",
+   "に yeri ya da zamanı işaretler ve bir bildirimi kapatamaz; hava hakkında duyguyu paylaşmak için ね ile bitirin."
+  ],
+  "ow": {
+   "で": "で yeri ya da aracı işaretler ve ardından fiil ister; bu boşluk doldurma cümlelerinin sonunda düşünceyi yarım bırakır, ね ya da よ'dan farklı olarak.",
+   "に": "に hedefi, yeri ya da zamanı işaretler, bu yüzden bir bildirimi kapatamaz; bu cümlelerde onay aramayı ya da haber vermeyi değil, cümleyi askıda bırakır.",
+   "へ": "へ hareket yönünü işaretler ve ardından fiil ister; hava, ramen ya da şarkıcı cümlesini bitiremez, oysa oraya ね ya da よ uyar.",
+   "を": "を doğrudan nesneyi işaretler ve ardından hep fiil ister; bunlar gibi bitmiş bir bildirimin sonunda dilbilgisi dışıdır, ね ya da よ ise doğaldır."
+  }
  },
  "kedo-soften": {
   "t": "けど・が: ricayı yumuşatma",
-  "x": "Cümleyi \"が\" veya \"けど\" ile bitirmek, ricayı ya da soruyu girişle yumuşatır: \"すみませんが、駅はどこですか\" (Affedersiniz, istasyon nerede?). Tipik girişler: \"すみませんが\", \"失礼ですが\". Örnekler: \"お願いがあるんですが\", \"ちょっと聞きたいんですけど\"."
+  "x": "Cümleyi \"が\" ya da \"けど\" ile bitirmek, gerçek bir 'ama' olarak değil, bir giriş olarak rica ya da soruyu yumuşak açar. Kibar bir yan cümleye ekleyin, sonra asıl noktayı söyleyin: \"すみませんが、駅はどこですか\" (Affedersiniz, istasyon nerede?). Tipik girişler \"失礼ですが\" ve \"お願いがあるんですが\" (Bir ricam var). \"けど\", \"が\"dan daha gündelik. Öğrenciler burada sık \"を\", \"に\" ya da \"で\" kullanır, ama yalnız \"が\" ya da \"けど\" işe yarar. Neden veren \"から\" (çünkü) ile karşılaştırın: bu kalıp yalnız dinleyiciyi hazırlar.",
+  "mw": [
+   "を parçacığı nesneyi işaretler ve girişi soruya bağlayamaz; すみませんが soruyu yumuşatan hazır açılıştır.",
+   "んです ile biten yan cümleden sonra yumuşatıcı が ya da けど'dir; に hedefi işaretler ve iki cümleyi böyle bağlayamaz.",
+   "で yeri ya da aracı işaretler ve yumuşatmaz; 失礼ですが ad sorusunu kibarca açmak için が kullanır."
+  ],
+  "ow": {
+   "で": "で yeri ya da aracı işaretler ya da て-biçimli yan cümleleri bağlar, ama rica için giriş yapamaz; bu cümlelerde ardından gelen soruyu yumuşatan が'nın yerini alamaz.",
+   "と": "と 've', 'ile' ya da alıntı demektir; すみません ya da 予約したいんです sonrasında sonraki soruyu yumuşatamaz, bu yüzden bu cümleler onunla doğal olmazdı.",
+   "に": "に hedefi, yeri ya da zamanı işaretler; giriş yan cümlesini ardından gelen ricaya bağlayamaz, bu yüzden すみません ya da 失礼です sonrasında cümleyi bozar.",
+   "へ": "へ hareket yönünü işaretler ve fiil ister; bu cümlelerde kibar bir açılışla soru arasında yumuşatıcı olarak çalışamaz.",
+   "を": "を doğrudan nesneyi işaretler; すみません ya da お願いがあるんです sonrasında bağlanabileceği fiil yoktur, bu yüzden yumuşatıcı が'nın yerini alamaz."
+  }
  },
  "donna-dou": {
   "t": "どんな・どう・どうして",
-  "x": "\"どんな + noun\" türü sorar: \"どんな食べ物が好きですか\". \"どう\" durumu ya da görüşü sorar: \"旅行はどうでしたか\". \"どうして\" veya \"なぜ\" nedenini sorar: \"どうして日本語を勉強しますか\". 'Çünkü' ile \"から\" veya \"ので\" yanıtlayın. Örnekler: \"どんな人ですか\", \"どうしてですか\"."
+  "x": "Üç soru sözcüğü, üç iş. \"どんな\" mutlaka bir adla devam eder ve 'ne tür' diye sorar: \"どんな音楽が好きですか\" (Ne tür müzik seversiniz?). \"どう\" tek başına durur ve durumu, tadı ya da görüşü sorar: \"旅行はどうでしたか\" (Gezi nasıldı?). \"どうして\" (ya da \"なぜ\") nedeni sorar ve yanıt \"から\" ya da \"ので\" ile biter: \"熱がありましたから\" (çünkü ateşim vardı). Öğrenciler bunları karıştırır: \"どんな\" cümleyi bitiremez, \"どう\" adın önüne gelemez. \"どこ\" (nerede) ya da \"どれ\" (hangisi) ile karıştırmayın.",
+  "mw": [
+   "どう doğrudan adın önüne gelmez; ne tür müzik diye sormak için どんな artı ad kullanın: どんな音楽が好きですか.",
+   "どんな'dan sonra ad gerekir, bu yüzden gezi nasıldı diye tek başına soramaz; izlenim için どう kullanın.",
+   "Birinin neden gelmediğini sormak どうして ister; どんな yalnız bir adı betimler ve 休みましたか öncesinde neden soramaz."
+  ],
+  "ow": {
+   "どう": "どう durumu ya da izlenimi sorar, adın önüne gelemez ve neden isteyemez; 'ne tür müzik' ya da 'neden' için どう değil, どんな ya da どうして gerekir.",
+   "どうして": "どうして neden ister ve から yanıtı bekler; gezi, çorba ve kasaba cümlelerinde yanıtlar neden değil, izlenim ya da tür verir, bu yüzden uymaz.",
+   "どこ": "どこ 'nerede' diye sorar ve yer bekler; bu cümleler neden, izlenim ya da tür sorar ve yanıtlar (caz, lezzetli, ateş) yer değildir.",
+   "どれ": "どれ seçenekler arasından 'hangisi' diye sorar; nedeni, nasıl olduğunu ya da türü soramaz ve bu yanıtların hiçbiri bir kümeden seçilen tek öğeyi adlandırmaz.",
+   "どんな": "どんな 'ne tür' diye sorar ve bir adla devam etmelidir; 'gezi nasıldı', 'çorbanın tadı' ve 'Neden çalışıyorsunuz' cümlelerinde sorulacak ad ya da neden yoktur."
+  }
  },
  "nani-ka": {
   "t": "何か・誰か・どこか",
-  "x": "Bir soru sözcüğüne \"か\" ekleyince 'bir şey, birisi, bir yer' olur: \"何か飲みますか\" (Bir şey içecek misiniz?). が ve を düşer, ama に, へ, で kalır: \"どこかへ行きます\". Örnekler: \"誰かいますか\", \"どこかに行きたい\"."
+  "x": "Soru sözcüğüne \"か\" ekleyerek 'bir şey, biri, bir yer' dersiniz: \"何か\", \"誰か\", \"どこか\". が ve を düşer: \"何か飲みますか\" (Bir şey içer misiniz?); ama に, へ ve で kalır: \"どこかへ行きます\" (Bir yere gideceğim). Belirsiz bir şeyi gösterir, bu yüzden \"誰かいますか\" (Kimse var mı?) doğal bir sorudur. Olumsuz fiil isteyen ve 'hiçbir şey' demek olan \"何も\" ya da 'her şey' demek olan \"何でも\" ile karıştırmayın. Sık hata が ya da を'yi bırakmaktır: 何かを飲みます.",
+  "mw": [
+   "Soru sözcüğü artı か'dan sonra を normalde düşer, bu yüzden 何かを飲みますか doğal durmaz; 何か飲みますか deyin.",
+   "も olumsuz fiille 'kimse' anlamına gelir; birinin orada olup olmadığını soran olumlu soruda 誰か gerekir.",
+   "へ, か'dan önce değil sonra gelmelidir; どこもへ bir sözcük değildir, 'bir yere' için どこかへ kullanın."
+  ],
+  "ow": {
+   "だれか": "Bu 'biri' demektir, bu yüzden yalnız eksik sözcük bir kişi olduğunda çalışır, kapı cümlesindeki gibi; içecek ya da hafta sonu gezisi gibi yerler için yanlış türde bir şeyi adlandırır.",
+   "だれも": "も ile yazılınca olumsuz fiil ister ve 'kimse' demektir; burada fiiller olumludur (飲みますか, 来ましたよ), bu yüzden bu cümlelerde çelişir.",
+   "どこか": "'Bir yer' demektir ve yalnız yaz tatili cümlesinde doğrudur; içecek ya da sınıf cümlelerinde bir şeyi ya da kişiyi değil, bir yeri sorar.",
+   "どこが": "どこが özne olarak 'hangi yer' diye sorar; 'bir yere' anlamına gelemez, bu yüzden 週末はどこが行きますか geçerli bir cümle değildir.",
+   "どこにも": "どこにも 'hiçbir yere' demektir ve olumsuz fiil ister; burada 行きますか ve 行きましたか olumludur, bu yüzden 'bir yere' diyemez.",
+   "どこへも": "どこへも da 'hiçbir yere' demektir ve olumsuz bitiş ister; hafta sonu sorusu olumludur, bu yüzden uymaz.",
+   "どこも": "どこも 'her yer' ya da olumsuzla 'hiçbir yer' demektir; 'bir yer' demek olamaz, bu yüzden yaz tatili sorusunda yanlıştır.",
+   "何か": "何か 'bir şey' demektir, içme cümleleri için doğrudur, ama eksik sözcüğün kişi ya da yer olduğu sınıf, kapı ve gezi cümlelerinde yanlıştır.",
+   "何が": "何が 'ne' sözcüğünü sorunun öznesi yapar; 何が飲みますか geçerli değildir, çünkü içen bir kişidir, 'bir şey' için か gerekir.",
+   "何に": "何に '-e ne' ya da 'ne için' diye sorar; 飲みますか öncesinde fiil nesne ister, に değil, bu yüzden 'içecek bir şey' anlamını vermez.",
+   "何も": "何も olumsuz fiil ister ve 'hiçbir şey' demektir; 飲みますか ve 飲みましょう ile cümleler olumludur, bu yüzden onlarla çelişir.",
+   "誰とも": "誰とも 'hiç kimseyle' demektir ve olumsuz ister; 教室に___いますか cümlesinde fiil olumludur ve kimseye eşlik edilmiyor.",
+   "誰に": "誰に 'kime' demektir; sınıf cümlesinde birine yönelik bir eylem gerekirdi, bu yüzden 教室に誰にいますか dilbilgisi dışıdır.",
+   "誰も": "誰も 'kimse' demek için olumsuz fiil ister; sınıf sorusu olumlu いますか kullanır, bu yüzden burada yanlıştır."
+  }
  },
  "nani-mo": {
   "t": "何も・誰も・どこにも",
-  "x": "Soru sözcüğü + \"も\" ve olumsuz fiil 'hiçbir şey, hiç kimse, hiçbir yer' demektir: \"今日は誰も来ませんでした\" (Bugün kimse gelmedi). Edat も'dan önce gelir: \"どこにも行きません\". Örnekler: \"何も食べません\", \"誰にも会いませんでした\"."
+  "x": "Soru sözcüğü artı \"も\" ve olumsuz fiil 'hiçbir şey, hiç kimse, hiçbir yer' demektir: \"今日は誰も来ませんでした\" (Bugün kimse gelmedi). Fiil olumsuz olmalıdır, bu yüzden \"何も食べません\" (Hiçbir şey yemem) doğrudur ama 何も食べます yanlıştır. が ve を dışındaki parçacıklar kalır ve も'dan önce gelir: \"どこにも行きません\" (Hiçbir yere gitmem), \"誰にも会いませんでした\" (Kimseyle görüşmedim). が ve を düşer. Olumlu 'bir şey' olan \"何か\" ya da 'her şey' olan \"何でも\" ile karıştırmayın.",
+  "mw": [
+   "も 'hiç' anlamında yalnız olumsuz fiille çalışır; ました ile bitirmek cümleyi kendisiyle çelişkili yapar, bu yüzden ませんでした kullanın.",
+   "どこ ile に parçacığı も'dan önce kalmalıdır, bu yüzden どこにも deyin; yalın どこも行きません bu anlamda eksiktir.",
+   "Nesne parçacığı を も'dan önce düşer, bu yüzden 何をも gündelik Japoncada yanlıştır; 何も食べませんでした deyin."
+  ],
+  "ow": {
+   "だれが": "だれが 'kim' sözcüğünü soru öznesi yapar; 'kimse gelmedi' yanıtı veremez ve 来ませんでした olumsuzluk için gereken も'yu bulamazdı.",
+   "だれにも": "だれにも 'hiç kimseye' demektir; boş oda cümlesinde özne olumsuzlanıyor, bu yüzden に orada olmayan bir alıcı eklerdi.",
+   "だれも": "Bu 'kimse' demektir ve yalnız oda cümlesine uyar; kutu, alışveriş ve yağmur cümlelerinde eksik sözcük bir kişi değildir, bu yüzden uymaz.",
+   "どこか": "どこか 'bir yer' demektir ve olumludur; iki yağmur cümlesi de olumsuz 行きません ile devam eder, bu yüzden çelişir.",
+   "どこが": "どこが hangi yerin özne olduğunu sorar; 行きません ile cümle nereye gitmediğimi söyler, bu yüzden が 'hiçbir yere' anlamı vermez.",
+   "どこで": "どこで eylemin yerini işaretler; 行きません ile varış yeri gerekirdi, bu yüzden 'hiçbir yere' için どこで değil どこにも gerekir.",
+   "どれに": "どれに seçenekler arasından 'hangisine' demektir; yağmur cümleleri yerlerle ilgilidir, bu yüzden どれ yanlış soru sözcüğüdür.",
+   "どれも": "どれも 'hepsi' ya da bir kümenin 'hiçbiri' demektir; hafta sonu cümlesi bir yere gitmekle ilgilidir, öğe seçmekle değil, bu yüzden uymaz.",
+   "何か": "何か olumlu 'bir şey'dir; alışveriş ve kutu cümleleri olumsuz fiillerle biter (買っていません, ありません), bu yüzden çelişir.",
+   "何が": "何が 'ne'yi özne yapar; 何が買っていません dilbilgisi dışıdır ve kutu cümlesi が değil, も ile olumsuzluk ister.",
+   "何でも": "何でも 'her şey' demektir ve olumlu fiil alır; olumsuz ありません ya da 買っていません ile yanlıştır.",
+   "誰か": "誰か 'biri' demektir ve olumludur; müşteri cümlesinde yanıt いいえ ve 来ませんでした'dır, bu yüzden 'biri' ile çelişir.",
+   "誰が": "誰が özne olarak 'kim' demektir; 'Kimse gelmedi' yanıtı 誰も ister, çünkü 誰が来ませんでした 'kim gelmedi' anlamına gelirdi.",
+   "誰でも": "誰でも 'herkes' demektir; olumlu fiillerle gider, ama 来ませんでした olumsuzdur, bu yüzden anlam bozulur."
+  }
  },
  "hazu-expect": {
   "t": "はず: olmalı",
-  "x": "\"Plain form + はずです\" nedenlere dayanarak 'olmalı, beklenir' demektir: \"彼はもう家にいるはずです\" (O şimdiye evde olmalı). Olumsuzu \"はずがない\" 'olamaz' demektir. İsimlerden önce の, な sıfatlarından önce な kullanın. Örnekler: \"来るはずです\", \"知らないはずがない\"."
+  "x": "\"Plain form + はずです\" bildiğiniz nedenlere dayanan 'olmalı, beklenir' anlamına gelir: \"彼はもう家にいるはずです\" (O şimdiye evde olmalı). Addan önce の kullanılır (\"休みのはずです\"), な-sıfattan önce な (\"静かなはずです\"). Olumsuz \"はずがない\" 'olamaz, imkânsız' demektir. Başkaları ya da olgular hakkında beklenti belirtir, kendi planınızı değil; planlar için \"つもり\" kullanın. 'Mutlaka' ile karşılaştırınca はず mantığa dayanır ve sonuç farklı çıkarsa 'ama tuhaf' diyebilirsiniz. Sık hata 学生のはず yerine 学生なはず yazmaktır.",
+  "mw": [
+   "はず öncesinde ad の alır, な değil, bu yüzden 学生のはずです deyin; な yalnız な-sıfatlardan sonra gelir.",
+   "な-sıfat はず öncesinde な ister, bu yüzden 静かのはずです yanlış, 静かなはずです doğrudur.",
+   "はず kanıta dayanan bir beklentiyi belirtir ve kendi niyetinizi anlatamaz; planlar için つもり kullanın."
+  ],
+  "ow": {
+   "くせ": "くせに eleştirel tonla '-diği halde' demektir; cümleler 'on yıl çalıştı' gibi nedenler verir, bu yüzden şikâyet değil 'olmalı' gerekir, uymaz.",
+   "ため": "ため 'yüzünden' ya da 'amacıyla' demektir; ardından です ile 'olmalı' denemez, bu yüzden bu cümlelerdeki beklentiye uymaz.",
+   "つもり": "つもり konuşanın niyetini anlatır; burada bir neden (üçte çıktı, dün gönderdi, tatil) başkaları hakkındaki beklentiyi destekler, bu yüzden yanlıştır.",
+   "ところ": "ところ 'üzere' gibi eylemin noktasını işaretler; beklenti anlatmaz, bu yüzden 'o evde ところです' yanlış olurdu.",
+   "ほど": "ほど 'kadar' ya da '-ecek ölçüde' demektir; 'bugün gelmeli' diye cümleyi bitiremez, bu yüzden teslimat cümlesinde uymaz.",
+   "まで": "まで 'e kadar' demektir; bir sınırı işaretler, bu yüzden hava durumu cümlesinde 雨が降るまでです anlamsızdır ve beklenti anlatamaz.",
+   "より": "より karşılaştırmada 'den' demektir; bu cümlelerde karşılaştırma yoktur, bu yüzden より cümleleri bozar ve 'olmalı' diyemez."
+  }
  },
  "koto-ni-naru-a2": {
   "t": "ことになる・ことにする",
-  "x": "\"ことにする\" kendi kararınızı bildirir: \"来月、引っ越すことにしました\" (Gelecek ay taşınmaya karar verdim). \"ことになる\" kararın koşullar ya da başkaları tarafından verildiğini bildirir: \"来月、引っ越すことになりました\" (Gelecek ay taşınmam kararlaştırıldı). İkisi de sözlük ya da ない biçimine eklenir. Örnekler: \"毎日走ることにする\", \"転勤することになった\"."
+  "x": "\"ことにする\" bir şeye kendinizin karar verdiğini anlatır: \"来月、引っ越すことにしました\" (Gelecek ay taşınmaya karar verdim). \"ことになる\" kararın koşullarca ya da başkalarınca verildiğini anlatır: \"四月から東京で働くことになりました\" (Nisan'dan itibaren Tokyo'da çalışmam kararlaştırıldı). İkisi de sözlük biçimini ya da ない biçimini izler ve parçacık hep \"に\"dir: \"今日から袋を買わないことにします\" (Bugünden itibaren poşet almayacağım). Sık hata ikisini karıştırmaktır. Verilmiş karar için geçmiş, kurallar için \"ことになっている\" kullanın.",
+  "mw": [
+   "Karar に parçacığıyla işaretlenir, を ile değil; ことをする 'şeyi yapmak' demek olurdu, bu yüzden 'karar vermek' için ことにする gerekir.",
+   "ことになる bir durum değişimidir, bu yüzden parçacık に'dir, が değil; ことがなる Japoncada geçerli bir kalıp değildir.",
+   "で aracı ya da yeri işaretler ve kararın sonucunu işaretleyemez; poşet almamaya karar vermek için ことにします kullanın."
+  ],
+  "ow": {
+   "ことが": "が bu öbeği özne yapardı, ことがあります gibi ('olur ki'); bu cümlelerde しました ve なりました, karar verildi ya da kararlaştırıldı demek için に ister.",
+   "ことで": "ことで '-den dolayı / ile' demektir ve karar anlatamaz; 夏に国へ帰る___しました cümlesinde 'dönmeye karar verdim' anlamına gelmezdi.",
+   "ことは": "ことは konu ya da karşıtlık öbeğidir ve しました ya da なりました ile karar olarak bağlanamaz; bu cümleler こと'dan hemen sonra に ister.",
+   "ことを": "ことを fiilin nesnesi olurdu, bu yüzden ことをしました 'şeyi yaptı' demektir; 'taşınmaya karar verdi' ya da 'kararlaştırıldı' için cümle ことに ister.",
+   "ほどに": "ほどに '-ecek ölçüde' demektir ve karar vermeyi söylemek için düz fiilden sonra gelemez; 来月、引っ越すほどにしました anlamsızdır.",
+   "まえに": "まえに 'önce' demektir, 走るまえに gibi; karar anlatmaz, bu yüzden 毎朝走るまえにしました geçerli bir cümle değildir."
+  }
  },
  "passive-basic": {
   "t": "edilgen biçim: られる",
-  "x": "Edilgen biçim öznenin bir eylemden etkilendiğini gösterir: \"私は先生にほめられました\" (Öğretmenim beni övdü). Ichidan: \"られる\" eklenir: \"食べられる\". Godan: son ses あ sırasına çevrilir ve \"れる\" eklenir: \"書く → 書かれる\". Düzensizler: する → される, 来る → 来られる. Eylemi yapan に alır. Örnekler: \"犬にかまれた\", \"友達に呼ばれました\"."
+  "x": "Edilgen, öznenin bir eylemi aldığını gösterir: \"私は先生にほめられました\" (Öğretmenim tarafından övüldüm). Ichidan fiiller gövdeye \"られる\" ekler: \"ほめる → ほめられる\". Godan fiiller son sesi あ sırasına çevirip \"れる\" ekler: \"しかる → しかられる\", \"頼む → 頼まれる\", \"聞く → 聞かれる\". Düzensiz: する → される, 来る → 来られる. Eylemi yapan に alır. Öğrenciler sık に'yi unutur ya da godan fiile られる ekler: \"しかりられる\" yanlıştır. Ettirgen olan \"食べさせる\" (birine yedirmek) ile karşılaştırın.",
+  "mw": [
+   "Edilgen bitiş olmadan ほめました konuşanın birini övdüğünü söyler; öğretmenin beni övdüğünü söylemek için ほめられました kullanın, yapan に ile işaretlenir.",
+   "しかる gibi godan fiil あ sırası biçiminden sonra れる alır ve しかられる verir; られる'yi い sırası gövdeye (しかり) eklemek yanlış bir karışımdır.",
+   "かむ godan fiildir, bu yüzden edilgeni かまれる'dir; かむられる, ない biçimi değişimiyle ichidan bitişini karıştırır ve yoktur."
+  ],
+  "ow": {
+   "かました": "かました, 聞く'nun bir biçimi değildir; 聞く fiilini bozar, bu yüzden market cümlesinin gerektirdiği 'soruldu' anlamına gelmez.",
+   "くれました": "くれました birinin bana bir şey verdiği anlamına gelir, bana sorulduğu anlamına değil; 道を聞___ cümlesinde 聞く'yu kurmak için gereken か da eksik olurdu.",
+   "けました": "けました あける ya da つける gibi başka bir fiilden gelir ve 聞'ye eklenmez; cümle 聞かれました, 'soruldu', ister.",
+   "させました": "させました ettirgendir, 'birine yaptırdı'; ほめ sonrasında 'birine övdürdüm' olur, oysa cümle öğretmen tarafından övüldüğümü söyler.",
+   "されました": "されました する'nin ya da す ile biten fiillerin edilgenidir; 起こす uyar, ama ほめ, しから ya da かま sonrasında uymaz, çünkü bu fiillerin bitişleri farklıdır.",
+   "しれました": "しれました 起こす'un edilgenini oluşturmaz; 起こ gövdesi さ ister, bu yüzden 起こしれました bir sözcük değildir ve 'uyandırıldı' demek değildir.",
+   "すました": "すました edilgen れ'den yoksundur ve etken fiil bitişi gibi okunurdu; 先生に起こすました dilbilgisi dışıdır, bu yüzden 起こされました gerekir.",
+   "せれました": "せれました, れ'den önce せ koyar ve hiçbir fiil edilgeni böyle kurmaz; 起こす さ ister ve 起こされました verir, bu yüzden yanlıştır.",
+   "ました": "tek başına ました etken kibar geçmiştir, bu yüzden しかりました ya da かみました bunu benim yaptığımı söyler; cümleler azarlandığımı ya da ısırıldığımı söyler, bu yüzden edilgenin れ'si gerekir.",
+   "まりました": "まりました başka bir fiil biçimidir (まる'dan) ve edilgen anlamı yoktur; 頼む müdürün benden rica ettiğini söylemek için 頼まれました ister.",
+   "むれました": "むれました, む'yu ま'ya çevirmek yerine sözlük biçimindeki む'yu korur; 頼むれました bir sözcük değildir, bu yüzden biçim 頼まれました olmalıdır.",
+   "めれます": "めれます, め'den gelen yeterlilik benzeri bir biçimdir ve ayrıca geniş zamandır; cümle olayın olduğunu ve edilgen olduğunu söyler, bu yüzden 頼まれました gerekir.",
+   "られました": "られました, ほめる gibi ichidan fiillere aittir; しかる ve かむ godan fiillerdir, bu yüzden しからられました yanlıştır ve あ sırası biçiminden sonra れました alırlar.",
+   "れました": "れました, しかる ve かむ gibi godan fiillere uyar, ama ichidan ほめ sonrasında yanlıştır; ほめ, ほめられました yapmak için られました ister."
+  }
  },
  "passive-suffering": {
   "t": "dolaylı edilgen: rahatsız olmak",
-  "x": "Japoncada özne nesne olmadığı hâlde olaydan olumsuz etkilendiğinde kullanılan bir dolaylı edilgen de vardır: \"雨に降られて、服がぬれました\" (Yağmura yakalandım ve giysilerim ıslandı). Sıkıntıyı gösterir. 泣く, 来る, 死ぬ, 降る ile yaygındır. Örnekler: \"子どもに泣かれた\", \"友達に来られて困った\"."
+  "x": "Japoncada, özne eylemin nesnesi olmasa bile özneyi olumsuz etkileyen olaylar için dolaylı edilgen de vardır: \"雨に降られて、服がぬれました\" (Yağmura yakalandım ve giysilerim ıslandı). Sıkıntı ya da rahatsızlık gösterir. Yaygın fiiller: 泣く, 来る, 死ぬ, 降る; \"子どもに泣かれた\" (çocuk ağladı ve bu beni zor durumda bıraktı) ve \"友達に来られて困った\" gibi. Sık hata て-biçimi ya da ettirgen kullanmaktır: \"雨に降って\" sıkıntı anlamını yitirir.",
+  "mw": [
+   "Yalın て-biçimi 降って yalnız yağmuru bildirir; られ eklemek yağmurun konuşanı sıkıntıya soktuğunu gösterir, dolaylı edilgenin amacı budur.",
+   "Ettirgen 泣かせて bebeği benim ağlattığımı söyler; bebeğin ağlamasının beni rahatsız ettiğini söylemek için edilgen 泣かれて gerekir.",
+   "Koşul 来れば neden veremez; 来られて arkadaşın ziyaretinin beni zor durumda bıraktığını, bu yüzden çalışamadığımı söyler."
+  ],
+  "ow": {
+   "いて": "いて 泣く gibi fiillerin て-biçimidir, ama yalnız bebeğin ağladığını söyler, benim zorluk çektiğimi değil; 泣いて sıkıntı için gereken edilgen anlamdan yoksundur.",
+   "えば": "えば 'eğer' koşuludur, bu yüzden 吸えば 'komşu sigara içerse' olurdu; cümle beni zor durumda bırakan gerçek bir olayı bildirir, bu yüzden われて gerekir.",
+   "かせて": "かせて ettirgendir, 'bebeği ağlattı'; bebeği ben ağlatmadım, ağlaması beni rahatsız etti, bu yüzden edilgen かれて gerekir.",
+   "きて": "きて 来る ya da 聞く'nun て-biçimidir ve 泣'ye uymaz; 泣きて bir sözcük değildir ve zaten sıkıntıyı göstermezdi.",
+   "って": "って yalın bir て-biçimidir: 降って ya da 吸って yalnız olayı bildirir; cümleler konuşanın zor durumda kaldığını göstermek için edilgen われて ya da られて ister.",
+   "むと": "むと sözlük biçimli fiille 'iken/-se'dir; 盗むと bisikletimin çalındığını ve zorluk çektiğimi söylemez, bu yüzden まれて gerekir.",
+   "めば": "めば 'eğer' koşuludur (踏めば, 盗めば); cümleler bana zarar veren ya da beni zor durumda bırakan gerçek olayları anlatır, bu yüzden edilgen まれて gerekir.",
+   "らせて": "らせて ettirgendir, bu yüzden 降らせて 'yağmuru yağdırdı' olurdu; burada yağmuru ben yağdıramam ve cümle 降られて, 'yağmura yakalandı', ister.",
+   "れて": "れて godan fiiller için doğru bitiştir ama 降る られて ister; 降れて başka bir sözcüktür (yeterlilik, 'yağabilir'), bu yüzden yağmur cümlesine uymaz.",
+   "んだら": "んだら 踏む sonrasında 'eğer/-nca' demektir, bu yüzden koşul verir; cümle gerçek bir olaydır, 'ayağım çiğnendi', 踏まれて ister.",
+   "んで": "んで 踏む ya da 盗む'nun yalın て-biçimidir, bu yüzden 踏んで kişinin bastığını söyler ve benim zorluk çektiğim anlamını yitirir; 踏まれて gerekir.",
+   "来させ": "来させ ettirgendir, 'birini getirmek'; arkadaş kendiliğinden geldi ve beni zor durumda bıraktı, bu yüzden edilgen 来られて gerekir.",
+   "来ない": "来ない yalın olumsuzdur, 'gelmez', arkadaşın gelmediğini söylerdi; cümle ziyaretin beni zor durumda bıraktığını söyler, 来られて ister.",
+   "来れば": "来れば koşuldur, 'gelirsen'; cümle gerçek bir olayı ve nedeni bildirir, bu yüzden uymaz ve 来られて gerekir."
+  }
  },
  "passive-neutral": {
   "t": "failsiz edilgen",
-  "x": "Resmî ya da yazılı üslupta, eylemi yapan önemsiz olduğunda edilgen kullanılır: \"この橋は百年前に作られました\" (Bu köprü yüz yıl önce yapıldı). Olgular, tarih, haberler ve kurallar için kullanılır; eylemi yapan ya anılmaz ya da \"によって\" ile belirtilir. Örnekler: \"この本は多くの人に読まれています\", \"会議は来週開かれます\"."
+  "x": "Eylemi yapan önemsiz ya da bilinmiyorsa resmî ve yazılı Japoncada edilgen kullanılır: \"この橋は百年前に作られました\" (Bu köprü yüz yıl önce yapıldı). Godan fiiller あ sırasına çevirip \"れる\" alır (\"読む\" \"読まれる\" olur), ichidan fiiller \"られる\" ekler (\"建てる\" \"建てられる\" olur) ve \"行う\" \"行われる\" olur. Eylemi yapan ya düşer ya da \"によって\" ile işaretlenir (\"有名な僧によって\"). Olgulara, tarihe, habere ve kurallara uyar: \"会議は来週開かれます\" (Toplantı gelecek hafta yapılacak). Ettirgen ya da yeterlilik biçimleriyle karıştırmayın.",
+  "mw": [
+   "\"読む\" gibi godan fiiller あ sırası sesten sonra れる alır (読まれる); \"読みられる\" ichidan bitişini yanlışlıkla godan gövdeye karıştırır.",
+   "\"歌う\" son sesini う değil わ'ya çevirir: edilgen \"歌われる\"dir, bu yüzden \"歌うれる\" bir sözcük değildir ve düzeltilmelidir.",
+   "\"させる\" ettirgendir, birinin başkasına yaptırması demektir; bir tapınak hakkında tarafsız olgu için によって ile edilgen \"建てられる\" kullanın."
+  ],
+  "ow": {
+   "い": "行___ます boşluğu 行われます için わ ister; \"行います\" etken 'gerçekleştirir'dir, ama burada tören öznedir, bu yüzden edilgen gerekir.",
+   "いて": "\"歌いて\" normal bir biçim değildir; 歌っています etken 'söylüyor' olurdu, ama 'bu şarkı' söylenen şeydir, bu yüzden edilgen 歌われて gerekir.",
+   "いります": "\"開かいります\" bir sözcük değildir; 開か あ sırası gövdesidir ve toplantının yapıldığını söylemek için れます ile devam etmelidir.",
+   "う": "\"行うます\" dilbilgisi dışıdır, çünkü sözlük biçimi ます'tan önce gelemez; tören için edilgen gövde 行わ artı れます gerekir.",
+   "えて": "\"歌えて\" yeterliliğin 'söyleyebilir' て-biçimidir, edilgen değil; cümle şarkının birçok ülkede söylendiğini söyler, kimsenin söyleyebildiğini değil.",
+   "えます": "\"開かえます\" bir sözcük değildir; 開けます yeterlilik ya da geçişlidir, ama burada 開か sabittir ve edilgen bitiş れます ardından gelmelidir.",
+   "か": "\"行かます\" bir sözcük değildir; 行か yalnız olumsuz gövdedir ve bu cümlede ます'tan önce edilgen gövde 行わ artı れ gerekir.",
+   "させました": "\"させました\" ettirgen geçmişidir, birinin başkasını yaptırması demektir; köprü ve tapınak cümleleri tarafsız olguları bildirir, bu yüzden edilgen られました uyar.",
+   "って": "\"歌って\" etken て-biçimidir, bu yüzden 歌っています 'şarkı söylüyor' olurdu; saçmadır, edilgen 歌われて kullanın.",
+   "ました": "\"作ました\" bir sözcük değildir, çünkü ichidan tarzı bitiş 作'ye eklenemez ve etken anlam yanlıştır; 作 ました'dan önce edilgen られ ister.",
+   "まして": "\"読まして\" gündelik ettirgen て-biçimidir, edilgen değil; kitap kimseyi okutmaz, bu yüzden います öncesinde 読まれて gerekir.",
+   "ましょう": "\"建てましょう\" istek kipidir, 'inşa edelim'; tapınak cümlesi kimin yaptığına dair geçmiş bir olgudur, bu yüzden edilgen geçmiş られました gerekir.",
+   "ませて": "\"読ませて\" ettirgen て-biçimidir, 'birine okutmak'; cümle kitabın dünyada okunduğunu tarafsızca söyler, bu yüzden edilgen 読まれて gerekir.",
+   "ります": "\"開かります\" bir sözcük değildir; あ sırası gövdesi 開か, toplantının 'yapılacak' edilgenini oluşturmak için れます almalıdır.",
+   "れました": "\"作れました\" yeterlilik olurdu, '-ebildi' (作る 作れる verir), bu yüzden köprü cümlesi yeteneği anlatırdı; edilgen 作られました, れ'den önce ら ister.",
+   "んで": "\"読んで\" etken て-biçimidir, bu yüzden 読んでいます 'okuyor' demektir; kitap okuyamaz ve cümle insanların okuduğu için edilgen 読まれて ister."
+  }
  },
  "causative-basic": {
   "t": "ettirgen biçim: させる",
-  "x": "Ettirgen biçim, birinin başkasına bir şey yaptırdığını söyler. Ichidan: \"させる\" eklenir: \"食べさせる\". Godan: son ses あ sırasına çevrilir ve \"せる\" eklenir: \"書かせる\". Düzensizler: する → させる, 来る → 来させる. Yaptırılan kişi に (veya を) alır: \"母は弟に野菜を食べさせました\". Örnekler: \"子どもに勉強させる\", \"学生に読ませる\"."
+  "x": "Ettirgen (causative) biçim, bir kişinin başkasına bir şey yaptırdığını ya da yapmasını sağladığını söyler. Ichidan fiiller \"させる\" alır (\"食べる\" \"食べさせる\" olur); godan fiiller あ sırasına geçip \"せる\" alır (\"読む\" \"読ませる\" olur); \"する\" \"させる\", \"来る\" \"来させる\" olur. Eylemi yaptırılan kişi \"に\" alır, nesnesiz fiillerde \"を\" alır: \"母は弟に野菜を食べさせました\" (Annem kardeşime sebze yedirdi). Geçmişte \"ました\" ile bitirin. Sık hatalar \"読まさせる\" ve \"食べせる\"dir.",
+  "mw": [
+   "Ichidan fiiller gövdeden sonra tam させる ister (食べさせる); さ'yı düşürmek bir sözcük olmayan \"食べせる\" verir.",
+   "Godan fiiller あ sırasından sonra yalın せる alır (読ませる); さ eklemek yanlış \"読まさせる\" verir, öğrencilerin sık yaptığı aşırı düzeltmedir.",
+   "Fiil ettirgen biçimde kalır (走らせる), sözlük biçimi artı させる olmaz; nesnesiz fiilde eylemi yaptırılan kişi を alır."
+  ],
+  "ow": {
+   "させましょう": "\"させましょう\" istek kipidir, 'yaptıralım'; bu cümleler 昨日, 先週 ya da 去年 ile geçmiş olayları anlatır, bu yüzden geçmiş させました gerekir.",
+   "させます": "\"させます\" geniş zamandır, ama 昨日, 子どものころ ve さっき gibi zaman sözcükleri eylemi geçmişe yerleştirir; geçmiş bitiş させました gerekir.",
+   "させません": "\"させません\" '-tirmez' olumsuzudur; cümleler annenin, müdürün ya da babanın birine bir şey yaptırdığını bildirir, bu yüzden bununla çelişir.",
+   "せましょう": "\"せましょう\" istek kipidir, 'yaptıralım'; bu cümlelerde konuşan geçmiş bir olayı aktarır, bu yüzden gövdeden sonra geçmiş bitiş せました gelmelidir.",
+   "せます": "\"せます\" geniş zamandır; 先週 ve 去年 ile olay bitmiştir, bu yüzden 読ませました ve 走らせました geçmiş bitiş ister, şimdiki zaman değil.",
+   "せません": "\"せません\" '-tirmez' olumsuzudur; bu cümlelerdeki öğretmen ve antrenör öğrencilere koşturdu ya da okuttu, bu yüzden tersi anlamı verir."
+  }
  },
  "causative-permission": {
   "t": "ettirgen: izin vermek",
-  "x": "Ettirgen, kişi bunu istiyorsa 'izin vermek' anlamına da gelir: \"先生は学生に自由に意見を言わせました\" (Öğretmen öğrencilerin fikirlerini serbestçe söylemesine izin verdi). 'Yaptırmak' ile 'izin vermek' ayrımını bağlam gösterir. Sık sık \"あげる/くれる\" ile eşlenir: \"好きなことをさせてあげる\". Örnekler: \"子どもを遊ばせる\", \"自由に選ばせました\"."
+  "x": "Ettirgen, kişi istediğinde 'izin vermek' anlamına da gelebilir: \"先生は学生に自由に意見を言わせました\" (Öğretmen öğrencilerin fikirlerini özgürce söylemesine izin verdi). 'Yaptırmak' ile 'izin vermek' bağlamla ayrılır. İzin verilen konuşansa \"くれる\" eklenir: \"母は私に好きな服を買わせてくれました\" (Annem sevdiğim giysileri almama izin verdi), minnet gösterir. Başkasına izin verdiğinizde \"あげる\" kullanılır. Biçimler temel ettirgenle aynıdır: \"行かせる\", \"留学させる\". \"れる\" kullanmayın, \"せ\"yi düşürmeyin.",
+  "mw": [
+   "Konuşan izin aldığında, veren kişi konuşana iyilik yapmıştır, bu yüzden くれる kullanılır; あげる, konuşanın başkalarına izin verdiğini düşündürürdü.",
+   "Godan fiiller yalın せる alır, yani 行く 行かせる olur; \"行かさせる\" gibi fazladan さ eklemek sık görülen ama yanlış bir aşırı düzeltmedir.",
+   "Ad artı する fiilinde ettirgen 留学させる'dir; さ'yı atmak \"留学せる\" verir, bu geçerli bir fiil değildir ve ettirgen anlamını yitirir."
+  ],
+  "ow": {
+   "せてあげました": "\"せてあげました\", vericinin başkasına izin verdiğini anlatır; bu cümlelerde konuşan anne babadan ya da müdürden izin almıştır, bu yüzden くれました gerekir.",
+   "ってくれました": "\"買ってくれました\" 'bana aldı' olurdu, 'almama izin verdi' değil; izin anlamı için burada ettirgen せ, てくれました öncesinde kalmalıdır.",
+   "てあげました": "\"てあげました\" konuşanın iyiliği olarak yalın fiile eklenir; bu cümleler izin verilmesiyle ilgilidir, bu yüzden くれました öncesinde ettirgen せて gerekir.",
+   "てくれました": "せ olmadan \"てくれました\" 'benim için yaptı' olurdu, 'yapmama izin verdi' değil; izni anlatmak için ettirgen gövde önce gelmelidir.",
+   "ました": "tek başına \"ました\" 留学ました ya da 帰らました gibi sözcük olmayan biçimler verir; bu cümleler ました öncesinde 'izin vermek' için ettirgen せ ister.",
+   "ましょう": "\"ましょう\" '-elim' demektir; cümleler bir öğretmenin ya da anne babanın bir şeye izin verdiğini anlatan geçmiş haberlerdir, bu yüzden geçmiş ettirgen せました gerekir.",
+   "れてくれました": "\"れてくれました\" edilgen れる ile くれる'yi karıştırır, 'biri benim için yapıldı' gibi olur; 'yapmama izin verdi' için ettirgen せてくれました doğrudur.",
+   "れました": "\"れました\" edilgen ya da yeterlilik bitişidir, 'yapıldı' ya da '-ebildi' demektir; burada öğretmen ya da sahip birine izin verir, bu yüzden ettirgen せました uyar."
+  }
  },
  "causative-passive": {
   "t": "ettirgen edilgen: yaptırılmak",
-  "x": "Ettirgen ve edilgeni birleştirerek istemeden bir şey yaptırıldığınızı söyleyin: \"子どものころ、ピーマンを食べさせられました\" (Çocukken bana biber yedirdiler). Biçim: ettirgen + られる; godan'da kısa biçim \"される\": \"行かされる\". İsteksizliği anlatır. Örnekler: \"歌わされた\", \"残業させられました\"."
+  "x": "Ettirgen ve edilgeni birleştirerek birinin size istemediğiniz bir şeyi yaptırdığını söylersiniz: \"子どものころ、ピーマンを食べさせられました\" (Çocukken bana yeşil biber yedirdiler). Biçim: ettirgen gövde artı \"られる\", yani \"食べさせられる\"; \"する\" \"させられる\" olur. Godan fiiller \"される\"ye kısalır: \"書かされる\", \"待たされる\". Zorlayan kişi \"に\" alır. İsteksizlik anlatır. Yalın ettirgen \"書かせる\" (birine yazdırmak) ya da yalın edilgen \"書かれる\" (yazılmak) ile karıştırmayın.",
+  "mw": [
+   "Yalnız yalın edilgen kullanmak, örneğin 書かれる, bir şeyin yazıldığı anlamına gelir; birinin sizi yazmaya zorladığı anlamı kaybolur.",
+   "残業する gibi fiiller tam ettirgen-edilgen させられる ister; yalın される yalnız eylemin size yapıldığını söyler, zorlandığınızı değil.",
+   "Yalnız ettirgen させました, başkasına yaptırdığınızı söyler; zorlandığınızı söylemek için ettirgene られる ekleyin."
+  ],
+  "ow": {
+   "いました": "いました, い ile biten bir fiilin geçmişidir; 歌わ ya da buradaki diğer gövdelerden sonra ettirgen-edilgen oluşturmaz, bu yüzden bir şeyi yapmaya zorlandığınızı söyleyemez.",
+   "させました": "させました yalın ettirgendir, 'birine yaptırdı'; bu durumda özne zorlayan olurdu, oysa bu cümleler konuşanın zorlandığını söyler, bu yüzden られ gerekir.",
+   "されました": "されました yalnız 書かされました gibi godan gövdeden sonra doğrudur; 食べ ya da 練習 sonrasında ettirgen-edilgen oluşturmaz, bu yüzden bu cümlelere uymaz.",
+   "しました": "しました yalnızca 'yaptı' demektir; 練習 sonrasında 'çalıştım' anlamına gelir, annemin bana yaptırdığı anlamı yoktur, zorlanma anlamını kaçırır.",
+   "せました": "せました yalın bir ettirgen bitişidir ve られ eksiktir; 残業さ sonrasında 'birine fazla mesai yaptırdı' anlamına gelirdi, cümlenin tersi yönündedir.",
+   "たせました": "たせました, 待つ'un yalın ettirgenidir, 'birini bekletmiştim'; burada konuşan bekletilmiştir, bu yüzden edilgen kısım eksiktir.",
+   "たれました": "たれました, 待つ'un yalın edilgenidir, burada doğal durmaz ve ettirgen yoktur; zorla beklemek fikri たされました ister.",
+   "ちません": "ちません 'beklemez' demektir, kibar olumsuz; cümle geçmiş ve olumludur, konuşanın bir saat bekletildiğini söyler.",
+   "ました": "ました yalnız fiili kibar geçmiş yapar; 食べ ya da 待 sonrasında ettirgen-edilgen vermez ve birinin konuşanı zorladığı fikrini düşürür.",
+   "られました": "られました tek başına yalın edilgendir; 食べ sonrasında 'yendi' verir ve annemin bana yedirdiğini söyleyen ettirgeni kaybeder.",
+   "れました": "れました, 書かれました gibi godan gövdeden sonraki edilgen bitişidir; '(yazı) yazıldı' demektir ve 書か sonrasında gereken zorlanma anlamı yoktur.",
+   "わせました": "わせました, 歌う'nun yalın ettirgenidir, 'birine şarkı söyletmiştim'; burada büyük kıdemli konuşanı zorladı, bu yüzden edilgen gerekir.",
+   "われました": "われました, 歌う'nun yalın edilgenidir, 'söylendi' ya da 'denildi'; bu cümledeki zorlanma anlamını taşıyan ettirgen eksiktir."
+  }
  },
  "causative-te-morau": {
   "t": "させてください: izin verin",
-  "x": "\"Causative て-form + ください\" nazikçe izin ister: \"私に説明させてください\" (Lütfen açıklamama izin verin). もらう ile: \"説明させてもらえませんか\". Bir şeyi yapmaya izin istemenin nazik yoludur. Örnekler: \"私に払わせてください\", \"見せてください\"."
+  "x": "Fiili ettirgen て-biçimine koyup bir rica ekleyerek nazikçe izin istersiniz: \"私に説明させてください\" (Bana açıklama izni verin). Kibar türevler \"休ませてもらえませんか\" (Dinlenmeme izin verir misiniz?) ve daha alçakgönüllü \"撮らせていただけませんか\" (Fotoğraf çekebilir miyim?) biçimleridir. Biçim: godan \"書かせて\", ichidan \"食べさせて\", \"する\" \"させて\" olur. Eylemi yapan \"に\" alır ya da düşer. Yalın \"説明してください\" 'lütfen açıklayın' demektir, yani ters yöndedir. Fazladan さ eklemeyin: \"帰らさせて\" yanlıştır.",
+  "mw": [
+   "説明してください dinleyenden açıklamasını ister; kendi açıklamanız için izin istemek üzere ettirgen させて gerekir.",
+   "Godan fiile fazladan さ eklemek, 帰らさせて gibi, sık bir hatadır; godan fiiller あ sırasından hemen sonra せて alır.",
+   "休まれて edilgen ya da saygı biçimidir ve izin istemez; burada ettirgen 休ませて gerekir."
+  ],
+  "ow": {
+   "させて": "させて ichidan fiillerden ya da する'den sonra doğrudur, ama 撮ら gibi godan gövdeden sonra yanlış 撮らさせて üretir; burada gövde yalnız せて ister.",
+   "せない": "せない 'yaptırma' anlamına gelen olumsuzdur ve bu isteklerde ください ya da もらえませんか ile çelişir, çünkü bu isteklerde bir şeyi yapmaya izin istenir.",
+   "せれば": "せれば bir koşuldur, 'izin verirsen'; ardından いただけませんか gelemez; rica て-biçimi せて ister.",
+   "って": "って, う, つ ya da る ile biten godan fiilin て-biçimidir, 帰って gibi; 帰ら sonrasında geçerli bir bitiş değildir ve cümle 'eve gidip' değil, izin ister.",
+   "ないと": "ないと '-mezsen' demektir ve zorunluluk kalıbının parçasıdır; 使わ ile ください'yi bağlayamaz, bu yüzden tuvaleti kullanma izni isteyemez.",
+   "られて": "られて ichidan tarzı edilgen biçimdir; 説明さ ya da やら gibi gövdelerden sonra geçerli bir ettirgen て-biçimi değildir ve izin istemez.",
+   "れて": "れて edilgen て-biçimidir, 'yapılmak'; konuşanı bir şeyi yapmak isteyen değil, eylemden etkilenen yapar, bu yüzden burada yanlıştır.",
+   "れば": "れば bir koşul bitişidir, 'eğer'; ardından ください gelemez; 使われば gerçek bir biçim değildir, rica anlamsız olur."
+  }
  },
  "ba-conditional-forms": {
   "t": "ば biçimi: tüm fiil grupları",
-  "x": "Fiil ば biçimleri: ichidan → る atılır, \"れば\" eklenir (食べれば); godan → son ses え sırasına çevrilir ve ば eklenir (行けば, 飲めば); する → すれば; 来る → 来れば. Olumsuz: \"なければ\". \"時間があれば、手伝います\" (Zamanım olursa yardım ederim). Örnekler: \"読めば分かる\", \"勉強しなければ\"."
+  "x": "ば biçimi 'eğer' koşulunu bildirir. Ichidan: \"る\"yi atıp \"れば\" ekleyin (\"食べれば\"). Godan: son sesi え sırasına çevirip \"ば\" ekleyin (\"行けば\", \"飲めば\", \"押せば\"). Düzensiz: \"すれば\", \"来れば\". い-sıfatlar: \"安ければ\", \"近ければ\". Olumsuz: \"なければ\". \"時間があれば、手伝います\" (Zamanım olursa yardım ederim). ば'yı sözlük biçimine eklemeyin, örneğin \"ある\" artı ば olmaz. Gövde zaten え sırasında bittiği için yalnız ば alır. \"毎日練習すれば\" (her gün çalışırsan) ile karşılaştırın.",
+  "mw": [
+   "ば'yı doğrudan sözlük biçimine eklemek (あるば) yanlıştır; fiil önce え sırasına geçmeli, あれば olmalıdır.",
+   "い-sıfatlar ば'yı doğrudan almaz; い, ければ olur: 安い 安ければ, 近い 近ければ.",
+   "Olumsuzda なければ gerekir, ないば değil; cümlenin geri kalanını eklemeden önce ない'yi なければ yapın, örneğin しなければ."
+  ],
+  "ow": {
+   "たら": "たら başka bir koşuldur ama geçmiş zaman gövdesinden sonra gelir; bu gövdeler zaten れ, せ ya da け ile bitiyor, bu yüzden ば biçimini tamamlayan tek ek ば'dır.",
+   "と": "と düz biçimli fiil ya da sıfattan sonra gelen başka bir koşuldur; 安けれ ya da 近けれ'den sonra geçerli bir bitiş değildir, biçimi tamamlamak için gövde ば ister.",
+   "なら": "なら düz biçime eklenir, え sırası gövdesine değil; 押せ ya da 安けれ'den sonra geçerli değildir, burada soru ば biçiminin oluşturulmasıdır.",
+   "ので": "ので 'çünkü' demektir ve düz biçimden sonra gelir; 近けれ gövdesinden sonra anlamsızdır, cümle ise 'yakınsa yürürüm' der.",
+   "のに": "のに '-diği halde' demektir ve karşıtlık bildirir; buradaki cümleler sade bir 'eğer ...' koşulu verir, bu yüzden のに yanlış anlam verir ve あれ gibi gövdelerden sonra gelemez.",
+   "ると": "ると sözlük biçiminden sonra gelir, örneğin あると; あれ ya da すれ gövdesinden sonra geçerli bir bitiş değildir, biçim ば ister."
+  }
  },
  "tara-past-discovery": {
   "t": "たら: keşif ve geçmiş",
-  "x": "\"たら\", geçmişte bir olayın ardından beklenmedik bir keşfi ya da sonucu anlatabilir: \"家に帰ったら、手紙が届いていました\" (Eve gelince bir mektup gelmişti). Ana cümle geçmiş zamandadır ve irade ya da rica olamaz. Örnekler: \"窓を開けたら、雪でした\", \"朝起きたら、雨が降っていた\"."
+  "x": "\"たら\" geçmiş bir eylemi ve ardından gelen şaşırtıcı bir keşfi anlatabilir. Geçmiş zamandan kurulur: \"帰った\" \"帰ったら\", \"飲んだ\" \"飲んだら\" olur. Ana yan cümle geçmiştir ve bulduğunuzu bildirir, irade ya da rica değil: \"家に帰ったら、手紙が届いていました\" (Eve gelince bir mektup gelmişti). Daha fazla: \"窓を開けたら、雪でした\" (Pencereyi açtım, kar yağıyordu). Öğrenciler burada sık sözlük biçimi \"開けるなら\" kullanır, bu 'açacaksan' demektir ve keşfi yitirir. 'Iken' için \"とき\" ile karşılaştırın, o şaşkınlık vermez.",
+  "mw": [
+   "Ana yan cümle geçmişteki bir keşfi bildirir; \"書きましょう\" gibi irade ya da davet bu kullanıma uymaz.",
+   "Gerçek bir geçmiş olay için geçmiş biçim artı たら kullanın; \"開けるなら\" 'açacaksan' demektir ve keşfi yitirir.",
+   "たら doğrudan geçmiş gövdeye eklenir; \"ての\" ya da \"のに\" onun yerini tutamaz, çünkü のに 'rağmen' demektir."
+  ],
+  "ow": {
+   "ては": "ては bir eylemi olumsuz yoruma ya da 'öyle yaparsan' gibi koşula bağlar; bu cümlelerde geçmiş bir keşfi sunamaz.",
+   "ても": "ても '-se bile' demektir ve taviz verir; bu cümlelerin hiçbiri 'bile' ile ilgili değildir, bir eylemden sonra bulunanı bildirirler.",
+   "では": "では karşıtlık konu biçimi ya da '(öyle) değilse'dir; açma, girme ya da içme eylemini keşfe çevirmez.",
+   "でも": "でも 'bile' ya da 'ama' demektir; buradaki geçmiş eylemle 'X'i yapınca Y'yi buldum' vermez ve fiilden sonra dilbilgisi dışıdır.",
+   "ので": "ので neden verir ('çünkü'); burada konuşan bir şeyin neden olduğunu açıklamıyor, şaşırtıcı bir bulguyu bildiriyor.",
+   "のに": "のに 'rağmen' demektir ve karşıtlık bekler; bu cümleler bir keşfi bildirir, bu yüzden 'eve gelmeme rağmen' anlamsızdır.",
+   "るとき": "るとき sözlük biçimiyle 'iken (yapıyorken)' demektir ve şaşkınlık anlamı yoktur; boşluk doldurma keşifle geçmiş bir olay ister.",
+   "るなら": "るなら 'yapacaksan' demektir; irade ya da plan kullanır, burada sonucu keşfedilen tamamlanmış eylemi değil.",
+   "れば": "れば genel ya da varsayımsal bir koşuldur; ardından beklenmedik bir bulgunun geldiği tek seferlik geçmiş olayı anlatamaz."
+  }
  },
  "nara-conditional": {
   "t": "なら: öyleyse",
-  "x": "\"なら\" 'öyleyse' der: karşıdaki kişinin söylediğini alır ve öğüt ya da tepki verir: \"行くなら、早く出たほうがいいです\" (Gidecekseniz erken çıksanız iyi olur). Sade biçimden sonra gelir; isim ve な sıfatlarında だ olmaz: \"安いなら\", \"学生なら\". Örnekler: \"日本へ行くなら、京都がいいです\", \"暇なら手伝って\"."
+  "x": "\"なら\" 'öyleyse' demektir. Karşı tarafın açtığı ya da varsaydığınız bir konuyu alıp tavsiye ya da tepki verir. Düz biçime eklenir; adlarda ve な-sıfatlarda \"だ\" yoktur: \"学生なら\", \"暇なら\", \"安いなら\". Örnek: \"行くなら、早く出たほうがいいです\" (Gidiyorsan erken çıksan iyi olur). Bir tane daha: \"日本へ行くなら、京都がおすすめです\" (Japonya'ya gideceksen Kyoto'yu öneririm). Sık hata \"好きだなら\"dır; \"だ\"yı silin. \"たら\"dan farklı olarak なら yan cümlesindeki eylem genellikle henüz olmamıştır.",
+  "mw": [
+   "Adlarda ve な-sıfatlarda だ düşer: \"好きだなら\" yanlıştır, \"好きなら\" deyin.",
+   "なら planlanan gelecek eylem için sözlük biçimini alır; geçmiş \"行ったなら\" 'gittiysen' demektir ve uymaz.",
+   "Duyduğunuz bir plana tepki için \"飲むなら\" kullanın; \"飲んだら\" 'içtikten sonra' demektir ve ardışıklık gibi durur."
+  ],
+  "ow": {
+   "から": "から neden verir ('çünkü'); bu cümleler bir durum hakkında tavsiye verir, bu yüzden \"好きだから\" koşul değil olgu söylerdi.",
+   "たら": "たら genel koşul ya da 'yaptıktan sonra' demektir; karşıdakinin söylediğini almaz, oysa bu tavsiye cümleleri bunu yapar.",
+   "ては": "ては '-sen (kötü)' ya da yinelenen eylem demektir; burada gereken tarafsız 'öyleyse' tavsiyesini veremez.",
+   "ても": "ても '-se bile' demektir ve beklentiyi tersine çevirir; bu cümleler taviz değil, tavsiye ya da teklif verir.",
+   "とき": "とき 'iken' demektir ve zamanı anlatır, birine yanıt olarak verilen koşulu değil; ayrıca \"好き\"dan sonra böyle gelemez.",
+   "ので": "ので neden verir; bu cümlelerin hiçbiri nedeni açıklamaz, varsayılan duruma tavsiyeyle karşılık verir.",
+   "のに": "のに 'rağmen' demektir ve karşıtlık ya da pişmanlık anlatır, bu da bu cümlelerdeki yardımsever tavsiye ve davetlerle çelişir.",
+   "ば": "ば genel bir koşuldur ve yazıldığı gibi \"好き\"a eklenemez; ayrıca なら gibi karşıdakinin konusuna yanıt vermez."
+  }
  },
  "to-ba-tara-nara": {
   "t": "と・ば・たら・なら arasında seçim",
-  "x": "Dört koşul biçimi farklıdır. \"と\" otomatik sonuçlar içindir (\"春になると暖かくなる\"). \"ば\" genel bir koşuldur (\"安ければ買う\"). \"たら\" konuşmada ve tek seferlik olaylarda en güvenlisidir (\"着いたら電話して\"). \"なら\" birinin sözüne yanıt verir (\"行くなら...\"). Emin değilseniz たら kullanın. Örnekler: \"押すと開く\", \"安かったら買う\"."
+  "x": "Dört koşul farklı anlamlar taşır. \"と\" otomatik ya da alışkanlık sonucu verir: \"ボタンを押すと、切符が出る\" (Düğmeye basınca bilet çıkar). \"ば\" genel koşulu bildirir: \"安ければ買う\" (Ucuzsa alırım). \"たら\" tek seferlik olaylara ve ricalara uyar: \"着いたら電話して\" (Varınca ara). \"なら\" birinin söylediğine yanıt verir: \"行くなら...\" Kendinize sorun: otomatik mi, genel mi, tek seferlik mi, yanıt mı? Emin değilseniz \"たら\" kullanın, ama sonuç rica olduğunda ya da \"と\"nin alışkanlığında değil.",
+  "mw": [
+   "Alışkanlık ya da otomatik sonuç と alır; たら tek bir olay gibi durur, bu yüzden \"開けたら\" 'her sabah' ile uymaz.",
+   "Biri bir plandan söz edince なら ile tepki verin; \"行った\" sonrasında たら 'gittikten sonra' demektir ve onların planını yok sayar.",
+   "Ardından harekete geçtiğiniz gelecek olay için たら kullanın; \"終わる\" ile なら bir 'eğer' koşuludur ve bu davete uymaz."
+  ],
+  "ow": {
+   "たら": "たら tek seferlik olaya uyar, yinelenen ya da otomatik sonuca ve birinin planına yanıta değil, bu yüzden bu cümlelere uymaz.",
+   "たり": "たり eylemleri sıralar ('A ve B yapmak'); koşul değildir ve bu cümlelerde bir koşulu sonucuna bağlayamaz.",
+   "ては": "ては '-sen (kötü)' ya da yineleme demektir; bu tarafsız cümlelerde olmayan olumsuz bir ton ekler.",
+   "ても": "ても '-se bile' demektir ve taviz gösterir; bu cümlelerin hiçbiri 'bile' anlamına izin vermez.",
+   "と": "と otomatik sonuç verir; burada konuşan davet eder ya da tavsiye verir ya da olay tek seferliktir, bunu と yapamaz.",
+   "ながら": "ながら iki eylemin eşzamanlı yapıldığı 'iken' demektir; koşul değildir ve burada bir koşulu sonuçla bağlamaz.",
+   "なら": "なら birinin söylediğine ya da planına tepki verir; bu cümlelerde böyle bir ifade yoktur, bu yüzden koşul anlamı yanlıştır.",
+   "ば": "ば genel bir koşulu bildirir ama bu cümlelerin gerektirdiği otomatik sonucu, tek seferlik olayı ya da yanıtı anlatamaz."
+  }
  },
  "toki-clause": {
   "t": "とき: -dığında",
-  "x": "\"とき\" '-dığında' demektir ve sade biçimden ya da \"の\" ile isimden sonra gelir: \"子どものとき、毎日川で遊びました\" (Çocukken her gün nehirde oynardım). とき'den önce sözlük biçimi henüz yapılmamış eylemi, \"た form\" yapılmış eylemi gösterir. Örnekler: \"日本へ行くとき\", \"家に着いたとき\"."
+  "x": "\"とき\" 'iken, -diğinde' demektir ve iki yan cümleyi bağlar. Düz biçimi, い-sıfatı, な ile な-sıfatı ya da の ile adı izler: \"学生のとき\" (öğrenciyken), \"暇なとき\" (boş olduğumda). とき'den önceki zaman görecelidir: sözlük biçimi eylemin hâlâ ileride olduğunu, \"日本へ行くとき、パスポートを持って行きます\" (Japonya'ya giderken pasaportumu götürürüm), た biçimi ise bittiğini gösterir, \"家に着いたとき、電話してください\" (Eve varınca lütfen ara). Sık hatalar: \"学生なとき\" ve \"暇のとき\".",
+  "mw": [
+   "Ad の, な-sıfat な ister, bu yüzden \"学生のとき\" deyin, \"学生なとき\" değil.",
+   "Hâlâ ileride olan eylem için sözlük biçimi kullanın (\"行くとき\"); \"行ったとき\" zaten vardıktan sonra anlamına gelirdi.",
+   "な-sıfata の eklemeyin: \"暇のとき\" yanlıştır, çünkü \"暇\" bir な-sıfattır ve な ister."
+  ],
+  "ow": {
+   "あいだ": "\"あいだ\" süren bütün bir zaman aralığını kapsar; bu cümleler tek bir an ya da durum anlatır ('eve gelince', 'boş olunca'), bu yüzden \"あいだ\" uymaz.",
+   "はず": "\"はず\" bir beklentiyi bildirir ('olmalı', 'olması gerekir'); bu cümlelerin hiçbirinde 'iken' demek olamaz, örneğin \"寝るはず\" birinin uyumasının beklendiğini söyler.",
+   "ばかり": "\"ばかり\" 'yalnız' ya da た biçiminden sonra 'az önce yaptı' demektir; \"暇なばかり\" ya da \"学生のばかり\" zaman yan cümlesi kurmaz, bu yüzden burada 'iken' vermez.",
+   "ほど": "\"ほど\" '-ecek ölçüde' demektir; \"寝るほど\" ya da \"道を渡るほど\" dereceyi karşılaştırır ve zaman vermez, bu yüzden cümleler 'iken' anlamını yitirir.",
+   "まま": "\"まま\" 'olduğu gibi, değişmeden' demektir; \"学生のまま\" 'öğrenci kalmak' ve \"暇なまま\" süren bir durum anlamına gelirdi, bu cümlelerin gerektirdiği 'iken' zaman çerçevesi değil."
+  }
  },
  "aida-clause": {
   "t": "あいだ・うちに: -ken, değişmeden önce",
-  "x": "\"あいだ\" süren bir durumun 'sırasında' demektir: \"私が寝ているあいだ\". \"うちに\" '-ken, değişmeden önce' demektir: \"若いうちに、いろいろな国へ行きたいです\" (Gençken birçok ülkeye gitmek istiyorum). Örnekler: \"温かいうちに食べてください\", \"旅行のあいだ\"."
+  "x": "\"あいだ\" ve \"うちに\", sürekli biçimdeki düz fiilden, sıfattan ya da の ile bağlanan addan sonra gelir. \"あいだ\" bir durum sürdüğü süre boyunca olanı anlatır: \"私が出張しているあいだ、母が犬の世話をしてくれました\" (Ben iş seyahatindeyken annem köpeğe baktı). \"うちに\" 'durum değişmeden önce' anlamına gelir ve tek seferlik eylemde kullanılır: \"冷めないうちに食べてください\" (Soğumadan önce yiyin). Kaçınılmak istenen değişimi ない biçimiyle belirtin ve に'yi düşürmeyin: yalnız \"若いうち\" zamanında davranma anlamını taşımaz.",
+  "mw": [
+   "'Soğumadan önce' demek için olumsuz biçim kullanılır: \"冷めないうちに\". Olumlu \"冷めるうちに\", geçmek istediğiniz değişimi göstermez.",
+   "\"あいだ\" tüm süre boyunca süren eyleme uyar; \"うちに\" tek seferlik eylemi işaretler, bu yüzden \"出張しているうちに、ずっと\" 'tüm süre' ile çelişir.",
+   "Durum bitmeden yapılan tek bir eylem に ister: \"若いうちに\". に olmadan \"うち\" zamanında davranmayı anlatmaz."
+  ],
+  "ow": {
+   "あいだに": "\"あいだに\" bir süre içindeki tek eylemi işaretler; \"ずっと\" geçen cümlelerde eylem tüm süre boyunca sürer, bu yüzden yalın \"あいだ\" gerekir; ない yan cümlesinden sonra da doğal durmaz.",
+   "うちに": "\"うちに\" değişimden önceki tek seferlik eylemi işaretler; yalnız ない cümlelerinde doğrudur, \"出張している\" ve \"寝ている\" ile \"ずっと\" birlikte eylem baştan sona sürer, bu yüzden uymaz.",
+   "ために": "\"ために\" 'için' ya da 'yüzünden' demektir; \"冷めないために食べる\" 'soğumadan önce' değil, 'soğumasın diye yemek' anlamına gelirdi, yani burada zaman anlamı vermez.",
+   "ところで": "\"ところで\" 'bu arada' ya da '-se bile' demektir; bir süreyi ya da değişimden önceki noktayı anlatamaz, bu yüzden \"暗くならない\" ile \"帰りましょう\" istenen biçimde bağlanamaz.",
+   "ながら": "\"ながら\" aynı özneyle iki eylemin eşzamanlı yapılmasını anlatır; burada özneler farklıdır (\"母\" ve \"私\") ya da yan cümle \"暗くならない\" gibi bir durum ya da olumsuzdur, bu yüzden uymaz.",
+   "ばかり": "\"ばかり\" 'yalnızca' ya da 'az önce' demektir; \"忘れない\" gibi bir ない yan cümlesinden sonra 'önce' anlamı vermez, cümle zamanında davranma anlamını yitirir."
+  }
  },
  "toka-ba-nado": {
   "t": "とか・など: örneğin",
-  "x": "\"とか\" örnekleri günlük bir tonla sıralar: \"休みの日は、映画とか買い物とかをします\" (Tatil günlerinde film izlemek, alışveriş yapmak gibi şeyler yaparım). \"など\" aynısını daha resmî yapar: \"本やノートなど\". Örnekler: \"りんごとかバナナとか\", \"東京や大阪など\"."
+  "x": "\"とか\" ve \"など\" daha uzun bir listeden örnekler verir. \"とか\" gündeliktir ve genellikle her öğeden sonra yinelenir: \"休みの日は、映画とか買い物とかをします\" (Tatil günlerinde film izlemek, alışveriş yapmak gibi şeyler yaparım). \"など\" biraz daha resmîdir ve son öğeden sonra gelir, çoğunlukla \"や\"yı izler: \"机の上に本やノートなどがあります\" (Masanın üstünde kitaplar, defterler vb. var). Bunları \"本とノートなど\" gibi listede karıştırmayın; \"など\"dan önce \"や\" kullanın. İkisi de, \"と\"nin aksine, listenin eksiksiz olduğunu ima etmez.",
+  "mw": [
+   "\"とか\" normalde son öğe dahil her öğeden sonra yinelenir, bu yüzden \"映画とか買い物とか\" yazın, \"映画とか買い物\" değil.",
+   "\"など\"dan önce \"と\" değil \"や\" kullanın: \"と\" listeyi tam diye kapatır, \"や\" ile \"など\" ise başka öğeler olduğunu belirtir."
+  ],
+  "ow": {
+   "しか": "\"しか\" olumsuzla gelmelidir ve 'den başka' demektir; bu olumlu cümlelerde dilbilgisi dışıdır ve örnek vermek yerine sınırlar.",
+   "ずつ": "\"ずつ\" bir miktardan sonra 'her biri' ya da 'birer' demektir; \"本やノートずつ\" ya da \"財布やかぎずつ\" miktar içermez, bu yüzden şeylere örnek veremez.",
+   "だけ": "\"だけ\" 'yalnızca' demektir; \"掃除だけ洗濯をします\" dilbilgisel bile değildir ve başka öğelerin olduğunu ima etmek yerine onları dışlar.",
+   "へ": "\"へ\" bir yere doğru yönü işaretler; bu cümlelerdeki öğeler \"財布\" ve \"かぎ\" gibi şeylerdir, hedef değil, bu yüzden örnek sıralayamaz.",
+   "ほど": "\"ほど\" 'kadar' ya da '-ecek ölçüde' demektir; dereceyi karşılaştırır, bu yüzden \"魚や肉ほど\" ya da \"映画鑑賞ほど\" örnek sıralamaz ve burada karşılaştırma yoktur.",
+   "まで": "\"まで\" 'e kadar' ya da 'bile' demektir; bir bitiş noktasını ya da aşırılığı işaretler, bu yüzden \"本やノートまで\" örnekleri sıralamak yerine 'defterleri bile' anlamına gelirdi."
+  }
  },
  "youni-purpose": {
   "t": "ように: -sın diye",
-  "x": "\"ように\" sözlük ya da ない biçimli fiilden sonra gelerek amaç bildirir; çoğunlukla denetlenemeyen şeyler içindir: \"忘れないように、メモをとります\" (Unutmayayım diye not alırım). Yeterlilik fiilleri tipiktir: \"聞こえるように\". Konuşanın doğrudan denetlediği eylemlerde kullanmayın; ために kullanın. Örnekler: \"遅れないように行く\", \"上手になるように練習する\"."
+  "x": "\"ように\" bir hedefi belirtir, çoğunlukla konuşanın doğrudan denetimi dışındaki şeyler için, yetenekler ya da kendiliğinden olan olaylar gibi. Sözlük biçimini (çoğu zaman yeterlilik fiili) ya da ない biçimini izler: \"よく聞こえるように話します\" (İyi duyulsun diye konuşurum), \"忘れないようにメモをとります\" (Unutmayayım diye not alırım). İki yan cümlenin öznesi farklı olabilir. Sık hata \"買う\" gibi denetlenebilir eylemden sonra kullanmaktır; bunun için \"ために\" kullanın: \"家を買うために貯金します\". Karşılaştırma: \"ために\" iki yan cümlede aynı özne ister.",
+  "mw": [
+   "Ev almak konuşanın denetlediği eylemdir, bu yüzden ように yanlıştır; bu tür amaç için sözlük biçimiyle ために kullanın.",
+   "Hedef unutmamaktır, bu yüzden fiil olumsuz olmalıdır: 忘れないように; 忘れるように 'unutayım diye' demek olurdu.",
+   "話せる gibi yeterlilik fiili doğrudan denetim dışındaki bir yeteneği anlatır, bu yüzden ために değil, ように ile eşleşir."
+  ],
+  "ow": {
+   "ために": "Bu boşluk doldurma cümlelerinde yan cümle 起きられる ya da 聞こえる gibi doğrudan denetlenmeyen bir durum ya da yetenektir, bu yüzden ために yanlıştır; ために tek özneli denetlenebilir eylemlere uyar.",
+   "ところ": "ところ 'üzere' ya da 'yer' demektir, amaç değil; 起きられる ya da 見える sonrasında '-sin diye' diyemez, bu yüzden bu hedef cümlelerine uymaz.",
+   "はず": "はず 'olmalı' ya da 'olması beklenir' demektir, olasılık hakkında bir yargıdır; amaç anlatamaz, bu yüzden 間に合うはず burada 'zamanında varayım diye' demezdi."
+  }
  },
  "tame-ni-purpose": {
   "t": "ために: -mek için",
-  "x": "\"Dictionary form + ために\" konuşanın denetlediği eylemler için amaç bildirir: \"日本で働くために、日本語を勉強しています\" (Japonya'da çalışmak için Japonca öğreniyorum). İsimle: \"健康のために\". İki cümlenin öznesi aynıdır. Örnekler: \"家を買うために貯金する\", \"試験のために勉強する\"."
+  "x": "\"ために\" konuşanın denetlediği eylemler için amaç belirtir. Sözlük biçimli fiile ya da ad artı の'ye eklenir: \"留学するために英語を勉強しています\" (Yurt dışında okumak için İngilizce çalışıyorum), \"健康のために歩きます\" (Sağlığım için yürürüm). İki yan cümlenin öznesi aynıdır. Sık hata \"買う\" gibi denetlenebilir fiilden sonra \"ように\" kullanmak ya da \"健康のために\" yerine \"健康にために\" yazmaktır. Karşılaştırma: \"ように\" yetenekler ya da denetim dışındaki şeyler içindir, \"話せるように\" gibi. \"ながら\" (-erek) ya da \"ばかり\" (yalnız) ile karıştırmayın.",
+  "mw": [
+   "Ev almak gibi denetlenebilir eylem için ために kullanın; ように yeteneklere ve konuşanın denetimi dışındaki olaylara aittir.",
+   "Ad ために'ye の ile bağlanır, に ile değil; doğru biçim 健康のために, 'sağlığı için' demektir.",
+   "ばかり 'yalnız' ya da 'az önce yaptı' demektir ve amaç belirtemez; 'için' demek için sözlük biçiminden sonra ために kullanın."
+  ],
+  "ow": {
+   "ながら": "ながら fiil gövdesine eklenir ve iki eylemin eşzamanlı yapıldığı 'iken' demektir; amaç anlatamaz, bu yüzden 家を買いながら 'ev almak için' demezdi.",
+   "ばかり": "ばかり 'yalnız' ya da 'az önce yaptı' demektir; 買う ya da 開く sonrasında amaç anlamı vermez, 健康の adından sonra da anlamsızdır, bu yüzden uymaz.",
+   "ように": "ように denetim dışındaki hedefleri anlatır, yetenekler gibi; buradaki eylemler, ev almak, açmak ya da yurt dışında okumak, konuşanın seçtiği şeylerdir ve 健康のように '(sağlık) gibi' demek olurdu, bu yüzden yanlıştır."
+  }
  },
  "tame-reason": {
   "t": "ため: -dığı için",
-  "x": "Yazılı ya da resmî üslupta \"ため\" neden ya da sebep bildirir; çoğunlukla kazalar ve haberler için: \"事故のため、電車が遅れています\" (Kaza nedeniyle tren gecikmeli). Sade biçimden ya da \"noun + の\"dan sonra gelir. Sonuç bir olgudur, rica değildir. Örnekler: \"雨のため中止\", \"病気のため休みます\"."
+  "x": "Yazılı ya da resmî üslupta \"ため\" neden bildirir, çoğu zaman haberlerde ve duyurularda: \"事故のため、電車が遅れています\" (Kaza nedeniyle tren gecikiyor). Addan sonra の ister: \"雨のため\"; fiil ya da sıfattan sonra düz biçim kullanılır: \"雪が降ったため\". Sonuç bir olgudur, asla rica ya da emir değildir, bu yüzden \"病気のため、休んでください\" yanlıştır. Sık hata \"事故ので\" ya da \"雨ため\"dir. Karşılaştırma: \"ので\" daha yumuşak ve konuşma diline yakındır ve addan sonra の değil な alır: \"雨なので\" (yağmur olduğu için).",
+  "mw": [
+   "ため addan sonra の ister ve ので の almaz; 事故のため doğrudur, 事故ので geçerli bir öbek değildir.",
+   "Ad, ため'den önce の ile bağlanmalıdır; parçacıksız 雨ため bozuk durur ve 雨のため doğal biçimdir.",
+   "ため bir olgunun nedenini verir, bu yüzden sonuç rica ya da emir olamaz; olanı bildirin."
+  ],
+  "ow": {
+   "うち": "うち 'iken' ya da 'bir süre içinde' demektir, 暗くならないうちに gibi; neden veremez, bu yüzden 事故のうち trenin neden gecikmeli olduğunu açıklamazdı.",
+   "とおり": "とおり 'gibi' ya da 'tıpkı' demektir, 言ったとおり gibi; bir biçimi karşılaştırır ve asla neden söylemez, bu yüzden 大雪のとおり buraya uymaz.",
+   "ので": "ので neden verir, ama addan sonra の değil な ister ve konuşma dilindedir; 事故のので dilbilgisi dışıdır, bu yüzden の ile bu resmî duyurulara yalnız ため uyar.",
+   "ばかり": "ばかり 'yalnız' ya da 'az önce yaptı' demektir; 大雪の sonrasında neden ile sonucu bağlayamaz, bu yüzden bu cümlede neden anlamı vermez.",
+   "ほど": "ほど '-ecek ölçüde' demektir ve dereceyi ölçer, 泣くほど gibi; neden göstermez, bu yüzden 工事のほど yolun neden kapalı olduğunu açıklayamaz."
+  }
  },
  "you-da-resemble": {
   "t": "ようだ・みたいだ: gibi görünüyor",
-  "x": "\"ようだ\" (nazik: \"ようです\") kanıta dayalı bir izlenim verir: \"彼は疲れているようです\" (Yorgun görünüyor). \"みたいだ\" günlük biçimidir. İsimlerden önce \"の\": \"子どものよう\". Karşılaştırmalar için de kullanılır: \"夢のようだ\". Örnekler: \"雨が降ったようです\", \"風邪みたいです\"."
+  "x": "\"ようだ\" (kibar \"ようです\") gördüğünüz ya da duyduğunuz kanıta dayanan bir izlenim verir: \"彼は疲れているようです\" (Yorgun gibi görünüyor). Fiil ve sıfatların düz biçimini, ad ise \"の\" ile izler: \"子どものよう\". Adın önünde \"ような\" (\"疲れているような顔\", yorgun görünen bir yüz), fiilin önünde \"ように\" olur. Ayrıca karşılaştırır: \"夢のようだ\" (Bir rüya gibi). \"みたいだ\" gündelik ikizidir ve adla doğrudan birleşir: \"風邪みたいです\" (Soğuk algınlığı gibi görünüyor). Sık hatalar: fiilden sonra \"の\" ya da addan sonra \"な\" eklemek. Aktarma olan \"らしい\" ve görünüş olan \"そうだ\" ile karşılaştırın.",
+  "mw": [
+   "Fiilden sonra ようだ doğrudan düz biçime eklenir; fazladan の yalnız adlar içindir, bu yüzden 疲れているの yanlıştır.",
+   "みたい zaten ad bağlayıcısı gibi çalışır, bu yüzden doğrudan adla birleşir; önüne の eklemek, 子供のみたい gibi, doğal durmaz.",
+   "Adla ようだ の ister, な değil: 先生のようだ. な kalıbı な-sıfatlara aittir, adlara değil."
+  ],
+  "ow": {
+   "そうです": "そうです 'duydum' ya da 'olmak üzere görünüyor' demektir ve 留守の gibi düz biçimli yan cümleden sonra uymaz; cümle 'gibi görünüyor' kalıbı ようです ister.",
+   "そうな": "そうな 'görünüyor' kalıbının addan önceki biçimidir ve gövdeye eklenir; 疲れている ya da 夏の'den sonra gelemez, bu yüzden burada gereken 'gibi/görünüyor' anlamını vermez.",
+   "そうに": "そうに 'görünüyor' kalıbının zarf biçimidir (話しそうに); アナウンサー ya da かの sonrasında 'tıpkı' karşılaştırmasını yapamaz, bu yüzden burada yanlıştır.",
+   "はずに": "はずに doğal bir biçim değildir: はず 'olmalı' demektir ve の ya da だ alır, hiçbir zaman に değil, bu yüzden 'kimse yaşamıyormuş gibi' karşılaştırmasını anlatamaz.",
+   "はずの": "はずの 'olması gereken' demektir ve 疲れている顔'yi yorgun olması gereken bir yüze çevirirdi; yorgun görünen bir yüzü anlatmaz, bu yüzden burada yanlıştır.",
+   "ばかり": "ばかり 'yalnız' ya da 'az önce yaptı' demektir; アナウンサー sonrasında 'spiker gibi' değil, 'yalnız spikerler' derdi, bu yüzden karşılaştırmayı vermez.",
+   "ばかりです": "ばかりです 'yeni yaptı' ya da 'hiçbir şey değil' demektir; yan ev için 'boş gibi görünüyor' değil, 'yalnız boş' derdi, bu yüzden yanlıştır.",
+   "ほどです": "ほどです dereceyi gösterir ('ölçüde'); ışıkların kapalı olması gibi kanıttan gelen tahmini anlatmaz, bu yüzden boş ev için yanlıştır.",
+   "ほどな": "ほどな geçerli bir adı niteleme biçimi değildir; ほど の ister (夏ほどの), ama o zaman da 'yaz gibi' değil 'kadar' demektir, bu yüzden burada yanlıştır.",
+   "ような": "ような sonraki adı niteler: 顔 ya da 日 önünde doğrudur, ama diğer cümlelerde başka bir biçim gelir (です, みたい ya da に), bu yüzden orada uymaz.",
+   "ようの": "ようの gerçek bir biçim değildir: ようだ addan önce ような, doğrudan ardından です olur, bu yüzden ようの 風邪をひいた ile です'yi bağlayamaz.",
+   "らしい": "らしい 'görünüşe göre' ya da 'özgü' demektir; 日 önünde doğal bir niteleyici değildir ve 'yazmış gibi' karşılaştırmasını duyuma çevirirdi, bu yüzden yanlıştır.",
+   "らしく": "らしく らしい'nin zarf biçimidir ve 'tipik biçimde' demektir; アナウンサー sonrasında 'tıpkı' değil, 'gerçek bir spiker gibi' anlamına gelirdi, bu karşılaştırmadan farklıdır.",
+   "らしくて": "らしくて らしい'nin て-biçimidir; 風邪をひいた___です içinde です'ten önce duramaz ve anlamı duyuma çevirirdi, bu yüzden burada yanlıştır."
+  }
  },
  "rashii-hearsay": {
   "t": "らしい: anlaşılan",
-  "x": "\"らしい\" duyduğunuza ya da tipik işaretlere dayanarak 'anlaşılan' ya da 'öyle görünüyor' der: \"あの店は人気があるらしいです\" (Anlaşılan o dükkân popüler). Sade biçimden sonra gelir. Sonek olarak 'özgü, -e yakışır' anlamı verir: \"男らしい\". Örnekler: \"来ないらしい\", \"病気らしいです\"."
+  "x": "\"らしい\" kendi doğrudan bilginize değil, başkalarından ya da belirtilerden aldığınız bilgiye dayanarak 'görünüşe göre' ya da 'duydum ki' der: \"あの店は人気があるらしいです\" (Görünüşe göre o dükkân popüler). Düz biçimi izler; ad ya da な-sıfatla gövdeye eklenir: \"病気らしい\" (görünüşe göre hasta). Zamanı önüne koyun: \"別れたらしい\" (görünüşe göre ayrılmışlar). Cümle sonunda \"らしく\" ya da \"らしくて\" yapmayın; \"らしい\" ya da \"らしいです\" ile bitirin. Sonek olarak 'özgü, gibi' anlamına da gelir: \"男らしい\". Yalnız aktaran \"そうだ\" ile karşılaştırın.",
+  "mw": [
+   "らしい'den sonra kibar bitiş です'tir, だ değil: らしいです ile biter. らしい'den sonra だ kullanmak sık bir hatadır.",
+   "な-sıfatlarla ve adlarla らしい doğrudan gövdeye eklenir, bu yüzden 病気な yanlıştır; な olmadan 病気らしい deyin.",
+   "らしい zamanı kendisi değiştirmez; geçmiş için fiili ya da adı önüne geçmişe koyun, 学生だったらしい gibi."
+  ],
+  "ow": {
+   "らしく": "らしく zarf biçimidir ve ardından başka sözcük ister; です öncesinde cümleyi bitiremez, bu yüzden 人気がある らしくです dilbilgisi dışıdır.",
+   "らしくて": "らしくて başka bir yan cümleye bağlayan て-biçimidir; です ile biten bu cümlelerde bağlanacak bir şey yoktur, bu yüzden uymaz ve らしい gerekir.",
+   "らしさ": "らしさ sözcüğü 'özgü olma niteliği' anlamında ada çevirir (男らしさ); bu duyum cümlelerinde 'görünüşe göre' demez, bu yüzden yanlıştır."
+  }
  },
  "sou-da-hearsay": {
   "t": "そうだ: duyduğuma göre",
-  "x": "\"Plain form + そうだ\" (nazik \"そうです\") duyduğunuzu aktarır: \"天気予報によると、明日は雪だそうです\" (Hava durumuna göre yarın kar yağacakmış). Kaynak \"によると\" veya \"~から聞いたところ\" ile belirtilir. Görünüşü bildiren \"そうだ\" ile karşılaştırın: \"雪が降りそうだ\". Örnekler: \"田中さんは結婚するそうです\", \"高いそうです\"."
+  "x": "\"Plain form + そうだ\" (kibar \"そうです\") duyduğunuzu aktarır; kaynak \"によると\" ya da \"~の話では\" ile işaretlenir: \"天気予報によると、明日は雪だそうです\" (Hava durumuna göre yarın kar yağacak). Fiil ya da i-sıfatla sadece ekleyin: \"結婚するそうです\", \"安いそうです\". Ad ya da な-sıfatla düz \"だ\" kalır: \"無料だそうです\". \"の\" eklemeyin, \"だです\" demeyin. Gövdeye eklenen görünüş \"そうだ\"sından (\"降りそうだ\") farklıdır. Aktarma değil tahmin olan \"らしい\" ve \"ようだ\" ile karşılaştırın.",
+  "mw": [
+   "雪 gibi bir adla düz biçim だ そうです'ten önce kalmalıdır, bu yüzden 雪のそうです yanlıştır; 雪だそうです deyin.",
+   "Fiilden sonra 結婚する zaten düz biçimdedir, bu yüzden そうです öncesinde だ eklemek yanlıştır; だ yalnız ad ve な-sıfattan sonra gelir.",
+   "そうだ ve そうです aynı sözcüğün iki düzeyidir, bu yüzden だ ve です'yi birlikte kullanmak (そうだです) üslupları karıştırır ve yanlıştır."
+  ],
+  "ow": {
+   "そうだです": "そうだです düz だ ile kibar です'yi tek bir bitişte karıştırır; doğru kibar bitiş そうです'tir, bu yüzden bu biçim burada hiç dilbilgisel değildir.",
+   "そうです": "そうです fiil ve i-sıfattan sonra doğrudur (結婚する, 安い, あった), ama 雪, 無料 ya da 八十歳 gibi addan sonra düz だ gerekir, bu yüzden o cümlelerde yanlıştır.",
+   "だそうです": "だそうです yalnız ad ve な-sıfattan sonra doğrudur; fiil ya da i-sıfattan sonra (結婚する, 安い, あった) だ düşmelidir, bu yüzden o cümlelerde yanlıştır.",
+   "のそうです": "のそうです aktarma biçimi değildir: の bir adı başka bir ada bağlar ve そうです'ten önce gelemez, bu yüzden buradaki her cümlede yanlıştır.",
+   "ようです": "ようです 'gibi görünüyor' demektir, söylenenin aktarımı değil, gördüğünüze dayalı tahmindir; bu cümlelerdeki kaynak ifadeleri そうです ister."
+  }
  },
  "sou-da-look": {
   "t": "そうだ: gibi görünüyor (görünüş)",

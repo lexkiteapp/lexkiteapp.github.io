@@ -840,83 +840,83 @@
   "x": "'Laísmo' และ 'loísmo' คือการใช้ 'la' หรือ 'lo' กับกรรมรอง ผู้พูดบางคนในบางส่วนของสเปนทำเช่นนี้ แต่ไม่ใช่มาตรฐานและไม่ใช้ในอเมริกา ผู้เรียนควรจำได้และใช้ 'le' สูตร: กรรมตรงใช้ 'lo, la'; กรรมรองใช้ 'le' ทั้งสองเพศ ข้อผิดพลาดที่พบบ่อย: \"La di el libro a María\" ให้พูดว่า \"Le di el libro a María\" เคล็ดลับ: ถามว่า 'ให้ใคร?' ถ้าสรรพนามตอบคำถามนั้น ให้ใช้ 'le' ตัวอย่าง: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
-  "t": "voseo (เพื่อรู้จัก)",
-  "x": "อาร์เจนตินา อุรุกวัย อเมริกากลางส่วนใหญ่ และที่อื่น ใช้ \"vos\" แทน \"tú\" เช่น \"sabés\", \"tenés\", \"sos\" แค่ฟังให้เข้าใจก็พอ"
+  "t": "Voseo: จำ vos sabés, vos tenés ให้ได้",
+  "x": "Voseo ใช้ \"vos\" แทน \"tú\" ในอาร์เจนตินา อุรุกวัย อเมริกากลาง และบางภูมิภาค สูตร: กริยาปัจจุบันเน้นพยางค์สุดท้าย (\"hablás\", \"tenés\", \"vivís\") และ 'คุณเป็น' คือ \"vos sos\" ข้อผิดพลาดที่พบบ่อย: ปนสองระบบ เช่น \"vos tienes\" ให้พูดว่า \"vos tenés\" หรือ \"tú tienes\" เคล็ดลับ: ถ้าแค่ต้องการเข้าใจ ให้แปลงคำลงท้ายกลับเป็นรูป tú (\"podés\" = \"puedes\") ตัวอย่าง: \"Vos sabés mucho de música.\", \"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmo และ dequeísmo",
-  "x": "ไม่เติม \"de\" หลังกริยาอย่าง \"creer\": \"Creo que viene.\" แต่ต้องมีเมื่อกริยาหรือสำนวนต้องการ: \"Me di cuenta de que era tarde.\""
+  "t": "Queísmo และ dequeísmo: que กับ de que",
+  "x": "Queísmo คือการละ \"de\" ที่จำเป็น ส่วน dequeísmo คือการเติม de ที่ไม่จำเป็น กริยาความคิดหรือการพูด (\"creer\", \"pensar\", \"decir\") ใช้ \"que\" เฉย ๆ แต่สำนวนที่สร้างด้วย \"de\" ต้องคง de ไว้ สูตร: กริยา + \"que\"; \"darse cuenta de que\", \"estar seguro de que\" ข้อผิดพลาดที่พบบ่อย: \"Pienso de que debemos salir\" ให้พูดว่า \"Pienso que debemos salir\" เคล็ดลับ: ลองเปลี่ยนเป็นคำถาม \"¿De qué te diste cuenta?\" ต้องมี \"de\" แต่ \"¿Qué piensas?\" ไม่ต้อง ตัวอย่าง: \"Creo que viene.\", \"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "ตำแหน่งประธานกับจุดเน้น",
-  "x": "ประธานอยู่หลังกริยาได้ โดยเฉพาะเมื่อเป็นข้อมูลใหม่หรือต้องการเน้น: \"Llegó tarde Ana.\" \"Primero llegaron ellos.\" กริยายังผันตามประธาน"
+  "t": "ประธานหลังกริยา: จุดเน้นและข้อมูลใหม่",
+  "x": "ในภาษาสเปน ประธานวางหลังกริยาได้ โดยเฉพาะเมื่อเป็นข้อมูลใหม่หรือต้องการเน้น กริยายังต้องสอดคล้องกับประธานนั้น สูตร: กริยา + ประธาน (\"Llegó tarde Ana\"); กับ \"gustar\" หรือ \"encantar\" สิ่งที่ชอบคือประธาน ข้อผิดพลาดที่พบบ่อย: \"A Marta le encanta las novelas\" ให้พูดว่า \"A Marta le encantan las novelas\" เคล็ดลับ: หาประธานที่แท้จริงให้เจอ แม้จะอยู่ท้ายประโยค แล้วทำให้กริยาตรงกับมัน ตัวอย่าง: \"Llegó tarde Ana.\", \"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "คำชี้ทิศทางความระดับสูง",
-  "x": "\"ahora bien\" เปิดข้อสงวน \"es más\" เสริมน้ำหนัก \"dicho esto\" ต่อประเด็น: \"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "คำเชื่อมขั้นสูง: ahora bien, es más",
+  "x": "การพูดและเขียนแบบเป็นทางการใช้คำเชื่อมเพื่อนำทางข้อโต้แย้ง \"Ahora bien\" เพิ่มข้อสงวนหลังประเด็นหนึ่ง \"es más\" ขยายประเด็นให้หนักขึ้น \"en todo caso\" แปลว่า 'อย่างไรก็ตาม' และ \"cabe preguntarse\" แปลว่า 'อาจถามได้ว่า' สูตร: คำเชื่อม + จุลภาค + อนุประโยคใหม่ ข้อผิดพลาดที่พบบ่อย: ใช้ \"ahora bien\" ในความหมาย 'ตอนนี้เลย' เช่น \"Ahora bien me voy\" ให้พูดว่า \"Ahora mismo me voy\" เคล็ดลับ: \"ahora bien\" หักเหข้อโต้แย้ง \"es más\" ดันให้ไกลขึ้น ตัวอย่าง: \"Ahora bien, cabe preguntarse si es posible.\", \"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "การประชดและการพูดให้น้อยกว่าจริง",
-  "x": "ชมได้โดยปฏิเสธสิ่งตรงข้าม: \"No está nada mal para un principiante.\" การประชดพูดตรงข้ามกับใจ โดยน้ำเสียงและบริบทบ่งบอก"
+  "t": "การประชดและการพูดน้อยกว่าจริง: no está nada mal",
+  "x": "การพูดน้อยกว่าจริงคือพูดน้อยกว่าที่คิด มักด้วยการปฏิเสธสิ่งตรงข้าม ส่วนการประชดคือพูดตรงข้ามกับที่หมายถึง และน้ำเสียงหรือบริบทจะบอกเอง สูตร: \"no está nada mal\" = 'ดีมาก'; การประชด: คำชม + สถานการณ์แย่ ข้อผิดพลาดที่พบบ่อย: ฟัง \"no está nada mal\" เป็นคำบ่น ทั้งที่เป็นคำชมจริง ๆ จึงตอบว่า \"Gracias\" เคล็ดลับ: คล้าย 'not bad at all' ในภาษาอังกฤษ แต่อบอุ่นกว่าในภาษาสเปน ตัวอย่าง: \"No está nada mal para un principiante.\", \"¡Qué servicio tan rápido!\" (พูดหลังรอสามชั่วโมง หมายถึงตรงกันข้าม)"
  },
  "proverbs-idioms": {
-  "t": "สุภาษิตและสำนวน",
-  "x": "สุภาษิตเป็นรูปตายตัว ห้ามเปลี่ยนคำ: \"A caballo regalado no se le miran los dientes.\" ใช้ออกความเห็นต่อสถานการณ์ด้วยคำสั้น ๆ"
+  "t": "สุภาษิตและสำนวน: คำพูดตายตัว",
+  "x": "สุภาษิตและสำนวนเป็นคำพูดตายตัวที่วิจารณ์สถานการณ์ด้วยคำไม่กี่คำ จึงเปลี่ยนคำหรือลำดับคำไม่ได้ สูตร: จำทั้งประโยคเป็นก้อนเดียว แล้วใช้เมื่อสถานการณ์ตรงกัน ข้อผิดพลาดที่พบบ่อย: \"A caballo regalado no se miran los dientes\" ให้พูดว่า \"A caballo regalado no se le miran los dientes\" เคล็ดลับ: อย่าแปลทีละคำ ให้โยงแต่ละสำนวนกับสถานการณ์ เช่น การมาสาย ตัวอย่าง: \"Más vale tarde que nunca.\", \"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "คำศัพท์ต่างถิ่น",
-  "x": "คำในชีวิตประจำวันต่างกันไปตามประเทศ รถเมล์คือ \"camión\" ในเม็กซิโก \"guagua\" ในแคริบเบียน และ \"colectivo\" ในอาร์เจนตินา"
+  "t": "คำศัพท์ตามภูมิภาค: camión, guagua, colectivo",
+  "x": "ของใช้ในชีวิตประจำวันอย่างเดียวกันมีชื่อต่างกันในประเทศที่พูดสเปน จึงควรเรียนรู้ที่จะจำได้ แม้ตัวเองจะใช้คำกลาง ๆ สูตร: สิ่งของ + ภูมิภาค: รถเมล์ในเมือง = \"camión\" (เม็กซิโก), \"guagua\" (คิวบา, เปอร์โตริโก), \"colectivo\" (อาร์เจนตินา), คำกลาง \"autobús\" ข้อผิดพลาดที่พบบ่อย: ขอ \"camión\" ในอาร์เจนตินา ซึ่งแปลว่า 'รถบรรทุก' ให้พูดว่า \"colectivo\" เคล็ดลับ: ถ้าไม่แน่ใจ ใช้คำกลางแล้วฟังว่าคนท้องถิ่นใช้คำไหน ตัวอย่าง: \"En México tomo el camión.\", \"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "ความสุภาพแบบอ้อม",
-  "x": "ทำให้คำขอนุ่มด้วยคำถามและรูปเงื่อนไข: \"¿Le importaría que cerrara la ventana?\" หลัง \"importaría que\" ใช้สับจังก์ทีฟอดีต"
+  "t": "ความสุภาพทางอ้อม: ¿le importaría que...?",
+  "x": "การขอที่สุภาพมากจะลดความแข็งด้วยประโยคคำถาม กาลเงื่อนไข และเมื่อคนอื่นเป็นผู้ทำหรือขออนุญาต ใช้สัมพันธการกสมมติ (imperfect subjunctive) สูตร: \"¿Le importaría que\" + imperfect subjunctive (\"cerrara\", \"abriera\")? ข้อผิดพลาดที่พบบ่อย: \"¿Le importaría que cierro la ventana?\" ให้พูดว่า \"¿Le importaría que cerrara la ventana?\" เคล็ดลับ: กาลเงื่อนไข ('would') บวก subjunctive อดีต ตรงกับ 'would you mind if I closed' ในภาษาอังกฤษ ตัวอย่าง: \"¿Le importaría que cerrara la ventana?\", \"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "ประโยคเน้นแบบ lo que",
-  "x": "\"Lo que ... es ...\" เน้นส่วนท้ายประโยค: \"Lo que quiero es que me escuches.\" ถ้าเป็นคน: \"Fue Ana quien llamó.\""
+  "t": "ประโยค pseudo-cleft: lo que... es que, fue... quien",
+  "x": "ประโยค pseudo-cleft เน้นด้วยการวางส่วนสำคัญไว้ท้าย ใช้ \"lo que\" กับสิ่งของ และ \"fue\" + บุคคล + \"quien\" กับคน สูตร: \"Lo que\" + กริยา + \"es\" + คำนาม หรืออนุประโยค \"que\"; \"Fue\" + บุคคล + \"quien\" + กริยา ข้อผิดพลาดที่พบบ่อย: \"Lo que quiero es que me escuchas\" ให้พูดว่า \"Lo que quiero es que me escuches\" เพราะ querer ต้องใช้ subjunctive เคล็ดลับ: ถ้ามีหลายคน ใช้ \"fueron\" และ \"quienes\": \"Fueron ellos quienes llamaron\" ตัวอย่าง: \"Lo que quiero es que me escuches.\", \"Fue Ana quien llamó.\", \"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a + คำนามกับสรรพนามซ้ำ",
-  "x": "เมื่อยกกรรมที่เป็นคนขึ้นต้นด้วย \"a\" ต้องใช้สรรพนามซ้ำ: \"A Juan lo conocí en Quito.\" สรรพนามต้องตรงเพศและพจน์"
+  "t": "A + คำนาม กับสรรพนามซ้ำ: a Juan lo conocí",
+  "x": "เมื่อกรรมตรงที่เป็นบุคคลมาก่อนพร้อม \"a\" ภาษาสเปนจะซ้ำด้วยสรรพนามคลิติกหน้ากริยา คลิติกต้องตรงเพศและพจน์ สูตร: \"A\" + บุคคล + \"lo/la/los/las\" + กริยา; สำหรับ 'เรา' ใช้ \"nos\" ข้อผิดพลาดที่พบบ่อย: \"A Juan conocí en Quito\" ให้พูดว่า \"A Juan lo conocí en Quito\" เคล็ดลับ: เมื่อกรรมย้ายไปหน้า สรรพนามช่วยบอกกริยาว่าเป็นใคร สำหรับผู้หญิงใช้ \"las\" ไม่ใช่ \"les\" ตัวอย่าง: \"A Juan lo conocí en Quito.\", \"A mis vecinas las invité a cenar.\", \"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de, andar, ir + gerundio",
-  "x": "\"estar a punto de\" + อินฟินิทีฟ: เกือบจะ \"andar\" + gerundio: ทำไปเรื่อย \"ir\" + gerundio: ค่อย ๆ: \"Anda buscando trabajo.\""
+  "t": "Estar a punto de, andar + gerund, ir + gerund",
+  "x": "กริยาบางตัวเพิ่มนัยให้กริยาอื่น \"Estar a punto de\" + infinitive แปลว่า 'กำลังจะ' \"Andar\" + gerund (รูป -ando/-iendo) บอกว่าทำสิ่งหนึ่งไปทั่วหรือตลอดช่วงเวลาหนึ่ง \"Ir\" + gerund แสดงความก้าวหน้าทีละน้อย สูตร: กริยา + \"de\" + infinitive หรือ \"andar/ir\" + gerund ข้อผิดพลาดที่พบบ่อย: \"Estuvo a punto a caerse\" ให้พูดว่า \"Estuvo a punto de caerse\" เคล็ดลับ: \"ir\" = ทีละก้าว, \"andar\" = วนไปรอบ ๆ ตัวอย่าง: \"Estuvo a punto de caerse.\", \"Anda buscando trabajo.\", \"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "ser และ estar ในโครงสร้างนามธรรม",
-  "x": "\"ser de\" + อินฟินิทีฟ: น่า (คาด, ชื่นชม) \"estar por\" + อินฟินิทีฟ: ยังไม่ได้ทำ \"estar en que\": อยู่ตรงที่: \"El problema está en que nadie quiere pagar.\""
+  "t": "Ser และ estar ในรูปแบบนามธรรม: es de esperar",
+  "x": "รูปแบบตายตัวบางแบบกับ \"ser\" และ \"estar\" แสดงความคิดนามธรรม \"Ser de\" + infinitive บอกว่าสิ่งนั้นน่าคาดหวังหรือควรทำ \"estar por\" + infinitive แปลว่ายังต้องทำ \"estar en que\" บอกว่าปัญหาอยู่ตรงไหน สูตร: \"ser de\" + infinitive; \"estar por\" + infinitive; \"estar en que\" + อนุประโยค ข้อผิดพลาดที่พบบ่อย: \"La cena está por hecho\" ให้พูดว่า \"La cena está por hacer\" เคล็ดลับ: \"estar por\" แปลว่า 'ยังไม่ได้' ตัวอย่าง: \"Eso es de esperar.\", \"La cena está por hacer.\", \"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "haber ไม่มีประธานกับสรรพนาม",
-  "x": "กับ \"haber\" คำนามที่รู้แล้วแทนด้วย \"lo, la, los, las\": \"Problemas, los hubo siempre.\" ส่วน \"Hubo que\" คือต้อง"
+  "t": "Haber แบบไร้ประธานกับสรรพนาม: los hubo, hubo que",
+  "x": "\"haber\" แบบไร้ประธานไม่มีประธาน คำนามเป็นกรรมตรง จึงใช้ \"lo, la, los, las\" แทนคำนามที่รู้แล้วได้ และกริยายังเป็นเอกพจน์ สูตร: คำนาม + คลิติก + \"haber\" (\"Problemas, los hubo\"); \"hubo que\" + infinitive แปลว่า 'จำเป็นต้อง' ข้อผิดพลาดที่พบบ่อย: \"Hubieron problemas\" ให้พูดว่า \"Hubo problemas\" เคล็ดลับ: ตรงนี้ \"haber\" ไม่เป็นพหูพจน์เลย แม้คำนามเป็นพหูพจน์ ตัวอย่าง: \"Problemas, los hubo siempre.\", \"Hubo que esperar tres horas.\", \"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "Gerundio: กรรมและสภาพการณ์",
-  "x": "ใช้บอกว่ากรรมที่ถูกเห็นกำลังทำอะไร (\"Me vio llegando\") หรือบอกสภาพการณ์ด้านเวลาหรือสาเหตุ (\"Cayendo la noche, regresamos\")"
+  "t": "Gerund: กรรมกำลังทำอะไร หรือสถานการณ์",
+  "x": "Gerund (-ando/-iendo) มีสองการใช้ในที่นี้ หลังกริยาเห็นหรือพบ จะบอกว่ากรรมกำลังทำอะไรในขณะนั้น ที่ต้นประโยคจะบอกเวลาหรือสาเหตุ สูตร: กริยา + กรรม + gerund; gerund + คำนาม, + ประโยคหลัก ข้อผิดพลาดที่พบบ่อย: \"Vi a mi profesor caminó por la plaza\" ให้พูดว่า \"Vi a mi profesor caminando por la plaza\" เคล็ดลับ: gerund ไม่เปลี่ยนตามเพศหรือพจน์ แสดงการกระทำที่กำลังดำเนินอยู่ ตัวอย่าง: \"Me vio llegando.\", \"Cayendo la noche, regresamos.\", \"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "ปัจจัยแสดงความรู้สึก",
-  "x": "ปัจจัยเพิ่มน้ำเสียง: \"-ita\" เอ็นดูหรือเล็ก \"-ucho\" ดูแคลน \"-ote\" ใหญ่: \"Es un cuartucho, pero la casita es linda.\""
+  "t": "คำลงท้ายแสดงทัศนคติ: -ito, -illo, -ote, -ucho",
+  "x": "คำลงท้ายเพิ่มทัศนคติให้คำ \"-ito\" และ \"-illo\" แสดงความเล็กหรือความรัก \"-ote\" แสดงขนาดใหญ่ และ \"-ucho\" แสดงความดูถูก สูตร: คำที่ตัดสระท้าย + คำลงท้าย: \"casa\" เป็น \"casita\", \"cuarto\" เป็น \"cuartucho\", \"grande\" เป็น \"grandote\" ข้อผิดพลาดที่พบบ่อย: \"una casucha acogedora\" สำหรับบ้านหลังเล็กน่าอยู่ ให้พูดว่า \"una casita acogedora\" เคล็ดลับ: คำลงท้ายเดียวกันอาจอบอุ่นหรือหยาบคายตามบริบท จึงควรเรียนคำที่พบบ่อยเป็นคำศัพท์ ตัวอย่าง: \"Es un cuartucho, pero la casita es linda.\", \"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "หน่วยคำและรากศัพท์วิชาการ",
-  "x": "หน่วยคำละตินและกรีกสร้างคำทางการ: \"in-\" (ไม่) \"-able\" \"poli-\" (หลาย) \"-fobia\" (กลัว): \"Es una belleza inconmensurable.\""
+  "t": "คำเติมและรากศัพท์ทางวิชาการ: in-, poli-, -fobia",
+  "x": "ภาษาสเปนแบบเป็นทางการสร้างคำมากมายจากส่วนละตินและกรีก การรู้จักส่วนเหล่านี้จึงช่วยถอดความหมายคำที่ไม่คุ้น สูตร: คำนำหน้า + ราก + คำลงท้าย: \"in-\" ('ไม่') + \"conmensurable\"; \"poli-\" ('หลาย') + \"glota\" ('ลิ้น'); \"claustro\" + \"-fobia\" ('ความกลัว') ข้อผิดพลาดที่พบบ่อย: \"agorafobia\" สำหรับความกลัวที่แคบ ให้พูดว่า \"claustrofobia\" (\"agorafobia\" คือความกลัวที่โล่ง) เคล็ดลับ: หลายคำตรงกับภาษาอังกฤษ เช่น \"políglota\" และ 'polyglot' ตัวอย่าง: \"Es una belleza inconmensurable.\", \"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "คำปรากฏร่วมและกริยาเบา",
-  "x": "กริยาบางตัวจับคู่ตายตัว: \"tomar en cuenta\", \"hacer caso\", \"hacer una pregunta\": \"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "Collocation และกริยาเบา: tomar en cuenta, hacer caso",
+  "x": "กริยาบางตัวใช้คู่กับคำนามบางคำเท่านั้น และกริยามักไม่ใช่ตัวที่ภาษาอังกฤษนึกถึง จึงควรจำเป็นคู่เดียว สูตร: \"tomar en cuenta\", \"hacer caso (a)\", \"hacer una pregunta\", \"dar lugar a\" ข้อผิดพลาดที่พบบ่อย: \"Quiero preguntar una pregunta\" ให้พูดว่า \"Quiero hacer una pregunta\" เคล็ดลับ: อย่าแปลทีละกริยา: 'heed' คือ \"hacer caso\" และ 'ask a question' คือ \"hacer una pregunta\" ตัวอย่าง: \"El jefe tomó en cuenta mis sugerencias.\", \"Por favor, haz caso a lo que te dice el médico.\", \"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "พาร์ติซิเปิลอิสระ",
-  "x": "\"una vez\" + พาร์ติซิเปิล บอกสิ่งที่เสร็จก่อน พาร์ติซิเปิลผันตามคำนามของมัน: \"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + participle: ลำดับเหตุการณ์แบบเป็นทางการ",
+  "x": "Past participle เปิดอนุประโยคเพื่อบอกว่าอะไรเสร็จแล้วก่อนการกระทำหลักได้ ทำหน้าที่เหมือนคุณศัพท์ จึงต้องตรงเพศและพจน์กับคำนาม สูตร: \"una vez\" + participle + คำนาม, + ประโยคหลัก; หรือ participle + คำนามเดี่ยว ๆ ข้อผิดพลาดที่พบบ่อย: \"Una vez firmado los documentos\" ให้พูดว่า \"Una vez firmados los documentos\" เคล็ดลับ: อ่านว่า 'เอกสารที่ลงนามแล้ว' และทำให้คำลงท้ายตรงกับคำนาม ตัวอย่าง: \"Una vez dichas esas palabras, se marchó.\", \"Una vez terminada la reunión, se levantó el acta.\", \"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "ส่วนขยายซ้อนและข้อความแทรก",
-  "x": "ข้อมูลเสริมอยู่ระหว่างจุลภาคสองตัว มักไม่ใช้คำนำหน้า: \"Lima, capital de Perú, es una ciudad enorme.\" ใช้ขีดยาวหรือวงเล็บก็ได้"
+  "t": "คำอธิบายนามและวลีแทรกระหว่างจุลภาค",
+  "x": "Apposition คือวลีนามที่อธิบายคำนามอื่น ส่วนวลีแทรกคือความเห็นสั้น ๆ ในประโยค ทั้งสองอยู่ระหว่างจุลภาคสองตัว (ขีดกลางหรือวงเล็บก็ได้) และ apposition มักละ article สูตร: คำนาม, + วลีอธิบาย, + กริยา ข้อผิดพลาดที่พบบ่อย: \"Lima la capital de Perú es enorme\" ให้พูดว่า \"Lima, capital de Perú, es enorme\" เคล็ดลับ: ถ้าตัดส่วนระหว่างจุลภาคออกแล้วประโยคยังใช้ได้ แสดงว่าใส่จุลภาคถูก ตัวอย่าง: \"Lima, capital de Perú, es una ciudad enorme.\", \"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "เลขโรมันและจำนวนมาก",
-  "x": "ศตวรรษเขียนด้วยเลขโรมัน: \"el siglo XXI\" \"millón\" ต้องมี \"de\" หน้าคำนาม \"un billón\" คือหนึ่งล้านล้าน ไม่ใช่ \"mil millones\""
+  "t": "เลขโรมัน ศตวรรษ และตัวเลขขนาดใหญ่",
+  "x": "ศตวรรษเขียนด้วยเลขโรมันแต่อ่านเป็นตัวเลข: \"el siglo XXI\" อ่านว่า \"el siglo veintiuno\" \"Millón\" เป็นคำนาม จึงต้องมี \"de\" ก่อนคำนามอื่น และพหูพจน์คือ \"millones\" สูตร: \"un millón de\" + คำนาม; \"tres millones de\" + คำนาม; \"mil millones\" = 10^9; \"un billón\" = 10^12 ข้อผิดพลาดที่พบบ่อย: \"un billón\" สำหรับ 'หนึ่งพันล้าน' ให้พูดว่า \"mil millones\" เคล็ดลับ: \"billón\" ของสเปนคือล้านล้าน ตัวอย่าง: \"Estamos en el siglo XXI.\", \"Hay tres millones de habitantes.\""
  }
 }

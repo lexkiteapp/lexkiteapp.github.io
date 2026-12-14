@@ -840,83 +840,83 @@
   "x": "'Laísmo' и 'loísmo' — это 'la' или 'lo' вместо косвенного дополнения; так говорят некоторые в частях Испании, но это не норма и в Америке не используется. Учащимся нужно узнавать это и употреблять 'le'. Формула: прямые дополнения — 'lo, la'; косвенные — 'le' для обоих родов. Частая ошибка: \"La di el libro a María\"; правильно: \"Le di el libro a María\". Совет: спросите «кому?»; если местоимение отвечает на это, то это 'le'. Примеры: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
-  "t": "voseo (узнавать)",
-  "x": "В Аргентине, Уругвае, большой части Центральной Америки и др. вместо \"tú\" говорят \"vos\": \"sabés\", \"tenés\", \"sos\". Достаточно понимать."
+  "t": "Voseo: узнаём vos sabés, vos tenés",
+  "x": "Voseo использует \"vos\" вместо \"tú\" в Аргентине, Уругвае, Центральной Америке и других регионах. Формула: глаголы в настоящем времени ударны на последнем слоге (\"hablás\", \"tenés\", \"vivís\"), а 'ты есть' — \"vos sos\". Частая ошибка: смешение систем, например \"vos tienes\"; говорите \"vos tenés\" или \"tú tienes\". Совет: для понимания верните окончание к форме tú (\"podés\" = \"puedes\"). Примеры: \"Vos sabés mucho de música.\", \"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmo и dequeísmo",
-  "x": "После глаголов вроде \"creer\" не вставляют \"de\": \"Creo que viene.\" Но сохраняют, когда его требует глагол или оборот: \"Me di cuenta de que era tarde.\""
+  "t": "Queísmo и dequeísmo: que или de que",
+  "x": "Queísmo опускает нужное \"de\"; dequeísmo добавляет лишнее. Глаголы мысли и речи (\"creer\", \"pensar\", \"decir\") требуют просто \"que\", а выражения на основе \"de\" сохраняют его. Формула: глагол + \"que\"; \"darse cuenta de que\", \"estar seguro de que\". Частая ошибка: \"Pienso de que debemos salir\"; говорите \"Pienso que debemos salir\". Совет: превратите в вопрос: \"¿De qué te diste cuenta?\" требует \"de\", а \"¿Qué piensas?\" — нет. Примеры: \"Creo que viene.\", \"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "Место подлежащего и фокус",
-  "x": "Подлежащее может стоять после глагола, особенно если оно новое или ударное: \"Llegó tarde Ana.\" \"Primero llegaron ellos.\" Согласование сохраняется."
+  "t": "Подлежащее после глагола: фокус и новая информация",
+  "x": "В испанском подлежащее может стоять после глагола, особенно если это новая информация или акцент. Глагол по-прежнему согласуется с ним. Формула: глагол + подлежащее (\"Llegó tarde Ana\"); при \"gustar\" и \"encantar\" подлежащее — то, что нравится. Частая ошибка: \"A Marta le encanta las novelas\"; говорите \"A Marta le encantan las novelas\". Совет: найдите настоящее подлежащее, даже в конце, и согласуйте с ним глагол. Примеры: \"Llegó tarde Ana.\", \"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "Продвинутые дискурсивные слова",
-  "x": "\"ahora bien\" вводит оговорку, \"es más\" усиливает, \"dicho esto\" ведёт дальше: \"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "Дискурсивные маркеры: ahora bien, es más",
+  "x": "В формальной речи и письме маркеры направляют аргумент. \"Ahora bien\" добавляет оговорку после тезиса, \"es más\" усиливает его, \"en todo caso\" значит 'в любом случае', \"cabe preguntarse\" — 'можно спросить'. Формула: маркер + запятая + новая часть. Частая ошибка: \"ahora bien\" в значении 'прямо сейчас', например \"Ahora bien me voy\"; говорите \"Ahora mismo me voy\". Совет: \"ahora bien\" поворачивает аргумент, \"es más\" продвигает его дальше. Примеры: \"Ahora bien, cabe preguntarse si es posible.\", \"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "Ирония и литота",
-  "x": "Хвалить можно отрицанием противоположного: \"No está nada mal para un principiante.\" Ирония говорит обратное задуманному; это видно по тону и контексту."
+  "t": "Ирония и преуменьшение: no está nada mal",
+  "x": "Преуменьшение говорит меньше, чем имеется в виду, часто отрицая противоположное; ирония говорит обратное тому, что имеется в виду, а тон или контекст это выдают. Формула: \"no está nada mal\" = 'это очень хорошо'; ирония: слово похвалы + плохая ситуация. Частая ошибка: принять \"no está nada mal\" за жалобу; это настоящая похвала, ответьте \"Gracias\". Совет: как английское 'not bad at all', но по-испански теплее. Примеры: \"No está nada mal para un principiante.\", \"¡Qué servicio tan rápido!\" (после трёх часов ожидания, смысл обратный)."
  },
  "proverbs-idioms": {
-  "t": "Пословицы и идиомы",
-  "x": "Пословицы неизменны, слова в них не заменяют: \"A caballo regalado no se le miran los dientes.\" Они кратко комментируют ситуацию."
+  "t": "Пословицы и идиомы: устойчивые выражения",
+  "x": "Пословицы и идиомы — устойчивые выражения, которые комментируют ситуацию в нескольких словах, поэтому слова и их порядок менять нельзя. Формула: учите выражение целиком, как один блок, и используйте, когда ситуация подходит. Частая ошибка: \"A caballo regalado no se miran los dientes\"; говорите \"A caballo regalado no se le miran los dientes\". Совет: не переводите слово за словом; связывайте каждое выражение с ситуацией, например с опозданием. Примеры: \"Más vale tarde que nunca.\", \"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "Региональная лексика",
-  "x": "Бытовые слова различаются по странам. Автобус — \"camión\" в Мексике, \"guagua\" на Карибах, \"colectivo\" в Аргентине."
+  "t": "Региональная лексика: camión, guagua, colectivo",
+  "x": "Одна и та же бытовая вещь по-разному называется в испаноязычных странах, так что учитесь узнавать слова, даже если сами говорите нейтрально. Формула: вещь + регион: городской автобус = \"camión\" (Мексика), \"guagua\" (Куба, Пуэрто-Рико), \"colectivo\" (Аргентина), нейтрально \"autobús\". Частая ошибка: просить \"camión\" в Аргентине, где это 'грузовик'; говорите \"colectivo\". Совет: в сомнении берите нейтральное слово и слушайте местное. Примеры: \"En México tomo el camión.\", \"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "Косвенная вежливость",
-  "x": "Просьбу смягчают вопросом и кондиционалом: \"¿Le importaría que cerrara la ventana?\" После \"importaría que\" — прошедшее субхунтива."
+  "t": "Косвенная вежливость: ¿le importaría que...?",
+  "x": "Очень вежливые просьбы смягчают требование вопросом, условным наклонением и, когда действует другой или вы просите разрешения, прошедшим сослагательным. Формула: \"¿Le importaría que\" + прошедшее сослагательное (\"cerrara\", \"abriera\")? Частая ошибка: \"¿Le importaría que cierro la ventana?\"; говорите \"¿Le importaría que cerrara la ventana?\". Совет: условное ('would') плюс прошедшее сослагательное соответствует английскому 'would you mind if I closed'. Примеры: \"¿Le importaría que cerrara la ventana?\", \"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "Псевдорасщеплённые предложения",
-  "x": "\"Lo que ... es ...\" выделяет конец предложения: \"Lo que quiero es que me escuches.\" О человеке: \"Fue Ana quien llamó.\""
+  "t": "Псевдорасщеплённые фразы: lo que... es que, fue... quien",
+  "x": "Псевдорасщеплённые фразы усиливают акцент, называя главное в конце. Для вещей используйте \"lo que\", для людей — \"fue\" + лицо + \"quien\". Формула: \"Lo que\" + глагол + \"es\" + существительное или оборот с \"que\"; \"Fue\" + лицо + \"quien\" + глагол. Частая ошибка: \"Lo que quiero es que me escuchas\"; говорите \"Lo que quiero es que me escuches\", ведь желание требует сослагательного. Совет: для нескольких людей — \"fueron\" и \"quienes\": \"Fueron ellos quienes llamaron\". Примеры: \"Lo que quiero es que me escuches.\", \"Fue Ana quien llamó.\", \"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a + существительное с дублированием",
-  "x": "Если дополнение-лицо с \"a\" стоит впереди, его дублирует местоимение: \"A Juan lo conocí en Quito.\" Оно согласуется в роде и числе."
+  "t": "A + существительное с повтором клитика: a Juan lo conocí",
+  "x": "Когда прямое дополнение-лицо стоит впереди с \"a\", испанский повторяет его клитиком перед глаголом. Клитик согласуется в роде и числе. Формула: \"A\" + лицо + \"lo/la/los/las\" + глагол; для 'нас' — \"nos\". Частая ошибка: \"A Juan conocí en Quito\"; говорите \"A Juan lo conocí en Quito\". Совет: когда дополнение вынесено вперёд, местоимение напоминает глаголу, о ком речь; для женщин — \"las\", а не \"les\". Примеры: \"A Juan lo conocí en Quito.\", \"A mis vecinas las invité a cenar.\", \"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de, andar, ir + герундий",
-  "x": "\"estar a punto de\" + инфинитив: вот-вот. \"andar\" + герундий: всё что-то делать. \"ir\" + герундий: постепенно: \"Anda buscando trabajo.\""
+  "t": "Estar a punto de, andar + герундий, ir + герундий",
+  "x": "Некоторые глаголы добавляют оттенок другому глаголу. \"Estar a punto de\" + инфинитив значит 'вот-вот'. \"Andar\" + герундий (форма на -ando/-iendo) описывает действие то здесь, то там или в течение периода. \"Ir\" + герундий показывает постепенный прогресс. Формула: глагол + \"de\" + инфинитив, либо \"andar/ir\" + герундий. Частая ошибка: \"Estuvo a punto a caerse\"; говорите \"Estuvo a punto de caerse\". Совет: \"ir\" = шаг за шагом, \"andar\" = повсюду. Примеры: \"Estuvo a punto de caerse.\", \"Anda buscando trabajo.\", \"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "ser и estar в отвлечённых моделях",
-  "x": "\"ser de\" + инфинитив: следует (ожидать, восхищаться). \"estar por\" + инфинитив: ещё не сделано. \"estar en que\": заключаться в: \"El problema está en que nadie quiere pagar.\""
+  "t": "Ser и estar в абстрактных оборотах: es de esperar",
+  "x": "Некоторые устойчивые обороты с \"ser\" и \"estar\" выражают абстрактные идеи. \"Ser de\" + инфинитив говорит, что нечто ожидаемо или достойно того; \"estar por\" + инфинитив — ещё предстоит сделать; \"estar en que\" указывает, в чём проблема. Формула: \"ser de\" + инфинитив; \"estar por\" + инфинитив; \"estar en que\" + предложение. Частая ошибка: \"La cena está por hecho\"; говорите \"La cena está por hacer\". Совет: \"estar por\" значит 'ещё предстоит'. Примеры: \"Eso es de esperar.\", \"La cena está por hacer.\", \"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "Безличный haber с местоимениями",
-  "x": "При \"haber\" известное существительное заменяется на \"lo, la, los, las\": \"Problemas, los hubo siempre.\" \"Hubo que\" — пришлось."
+  "t": "Безличный haber с местоимениями: los hubo, hubo que",
+  "x": "У безличного \"haber\" нет подлежащего: существительное — прямое дополнение, поэтому известное существительное заменяется на \"lo, la, los, las\", а глагол остаётся в единственном числе. Формула: существительное + клитик + \"haber\" (\"Problemas, los hubo\"); \"hubo que\" + инфинитив значит 'пришлось'. Частая ошибка: \"Hubieron problemas\"; говорите \"Hubo problemas\". Совет: \"haber\" здесь никогда не ставится во множественное число, даже при множественных существительных. Примеры: \"Problemas, los hubo siempre.\", \"Hubo que esperar tres horas.\", \"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "Герундий: объект и обстоятельство",
-  "x": "Он описывает, что делает воспринимаемый объект (\"Me vio llegando\"), или задаёт обстоятельство времени или причины (\"Cayendo la noche, regresamos\")."
+  "t": "Герундий: что делает объект, или обстоятельство",
+  "x": "У герундия (-ando/-iendo) здесь два употребления. После глаголов видеть или находить он описывает, что объект делает в этот момент; в начале предложения указывает время или причину. Формула: глагол + объект + герундий; герундий + существительное, + главная часть. Частая ошибка: \"Vi a mi profesor caminó por la plaza\"; говорите \"Vi a mi profesor caminando por la plaza\". Совет: герундий не меняется по роду и числу; он показывает действие в процессе. Примеры: \"Me vio llegando.\", \"Cayendo la noche, regresamos.\", \"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "Оценочные суффиксы",
-  "x": "Суффиксы передают отношение: \"-ita\" — ласку или малый размер, \"-ucho\" — пренебрежение, \"-ote\" — крупный размер: \"Es un cuartucho, pero la casita es linda.\""
+  "t": "Оценочные суффиксы: -ito, -illo, -ote, -ucho",
+  "x": "Суффиксы добавляют слову отношение. \"-ito\" и \"-illo\" выражают малость или нежность, \"-ote\" — большой размер, \"-ucho\" — пренебрежение. Формула: слово без конечной гласной + суффикс: \"casa\" даёт \"casita\", \"cuarto\" даёт \"cuartucho\", \"grande\" даёт \"grandote\". Частая ошибка: \"una casucha acogedora\" для уютного домика; говорите \"una casita acogedora\". Совет: один и тот же суффикс бывает тёплым или грубым в зависимости от контекста, поэтому частые учите как слова. Примеры: \"Es un cuartucho, pero la casita es linda.\", \"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "Книжные аффиксы и корни",
-  "x": "Латинские и греческие элементы образуют книжные слова: \"in-\" (не), \"-able\", \"poli-\" (много), \"-fobia\" (страх): \"Es una belleza inconmensurable.\""
+  "t": "Книжные аффиксы и корни: in-, poli-, -fobia",
+  "x": "Формальный испанский строит много слов из латинских и греческих частей, так что их знание помогает расшифровывать незнакомые слова. Формула: приставка + корень + суффикс: \"in-\" ('не') + \"conmensurable\"; \"poli-\" ('много') + \"glota\" ('язык'); \"claustro\" + \"-fobia\" ('страх'). Частая ошибка: \"agorafobia\" для страха закрытых пространств; говорите \"claustrofobia\" (\"agorafobia\" — страх открытых пространств). Совет: многие похожи на русские, например \"políglota\" и 'полиглот'. Примеры: \"Es una belleza inconmensurable.\", \"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "Коллокации и опорные глаголы",
-  "x": "Некоторые глаголы устойчиво сочетаются: \"tomar en cuenta\", \"hacer caso\", \"hacer una pregunta\": \"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "Коллокации и лёгкие глаголы: tomar en cuenta, hacer caso",
+  "x": "Некоторые глаголы сочетаются лишь с определёнными существительными, и нужный глагол часто не тот, что подсказывает русский; учите пару как единицу. Формула: \"tomar en cuenta\", \"hacer caso (a)\", \"hacer una pregunta\", \"dar lugar a\". Частая ошибка: \"Quiero preguntar una pregunta\"; говорите \"Quiero hacer una pregunta\". Совет: не переводите глагол за глаголом: 'прислушаться' — \"hacer caso\", 'задать вопрос' — \"hacer una pregunta\". Примеры: \"El jefe tomó en cuenta mis sugerencias.\", \"Por favor, haz caso a lo que te dice el médico.\", \"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "Абсолютный причастный оборот",
-  "x": "\"una vez\" + причастие указывает на уже завершённое; причастие согласуется с существительным: \"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + причастие: формальная последовательность",
+  "x": "Причастие может открывать оборот: что было сделано до главного действия. Как прилагательное, оно согласуется с существительным в роде и числе. Формула: \"una vez\" + причастие + существительное, + главная часть; либо только причастие + существительное. Частая ошибка: \"Una vez firmado los documentos\"; говорите \"Una vez firmados los documentos\". Совет: читайте как 'документы подписаны' и согласуйте окончание с существительным. Примеры: \"Una vez dichas esas palabras, se marchó.\", \"Una vez terminada la reunión, se levantó el acta.\", \"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "Приложение и вставки",
-  "x": "Добавочные сведения выделяют двумя запятыми, часто без артикля: \"Lima, capital de Perú, es una ciudad enorme.\" Годятся тире и скобки."
+  "t": "Приложение и вставные конструкции в запятых",
+  "x": "Приложение — именная группа, поясняющая другое существительное; вставная конструкция — короткий комментарий внутри предложения. Обе стоят между двумя запятыми (годятся и тире или скобки), а приложение часто опускает артикль. Формула: существительное, + поясняющая группа, + глагол. Частая ошибка: \"Lima la capital de Perú es enorme\"; говорите \"Lima, capital de Perú, es enorme\". Совет: если часть между запятыми можно убрать и предложение останется верным, запятые стоят правильно. Примеры: \"Lima, capital de Perú, es una ciudad enorme.\", \"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "Римские цифры и большие числа",
-  "x": "Века пишут римскими цифрами: \"el siglo XXI\". \"millón\" требует \"de\" перед существительным. \"un billón\" — это триллион, а не \"mil millones\"."
+  "t": "Римские цифры, века и большие числа",
+  "x": "Века пишут римскими цифрами, но читают как числа: \"el siglo XXI\" читается \"el siglo veintiuno\". \"Millón\" — существительное, поэтому перед другим существительным берёт \"de\" и имеет множественное \"millones\". Формула: \"un millón de\" + существительное; \"tres millones de\" + существительное; \"mil millones\" = 10^9; \"un billón\" = 10^12. Частая ошибка: \"un billón\" для 'a billion'; говорите \"mil millones\". Совет: испанское \"billón\" — это миллион миллионов. Примеры: \"Estamos en el siglo XXI.\", \"Hay tres millones de habitantes.\""
  }
 }

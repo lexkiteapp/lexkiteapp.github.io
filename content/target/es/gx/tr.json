@@ -840,83 +840,83 @@
   "x": "'Laísmo' ve 'loísmo', dolaylı nesne için 'la' ya da 'lo' kullanmaktır; İspanya'nın bazı yerlerinde bazı konuşurlar bunu yapar, ama standart değildir ve Amerika'da kullanılmaz. Öğrenenler onu tanımalı ve 'le' kullanmalıdır. Formül: doğrudan nesneler 'lo, la' alır; dolaylı nesneler her iki cins için 'le' alır. Sık yapılan hata: \"La di el libro a María\"; doğrusu \"Le di el libro a María\". İpucu: 'kime?' diye sorun; zamir buna yanıt veriyorsa 'le'dir. Örnekler: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
-  "t": "voseo (tanıma)",
-  "x": "Arjantin, Uruguay, Orta Amerika'nın büyük bölümü ve başka yerlerde \"tú\" yerine \"vos\" kullanılır: \"sabés\", \"tenés\", \"sos\". Anlamak yeterlidir."
+  "t": "Voseo: vos sabés, vos tenés kalıplarını tanımak",
+  "x": "Voseo; Arjantin, Uruguay, Orta Amerika ve bazı bölgelerde \"tú\" yerine \"vos\" kullanır. Formül: şimdiki zaman fiilleri son heceyi vurgular (\"hablás\", \"tenés\", \"vivís\"); 'sensin' için \"vos sos\" denir. Sık hata: iki sistemi karıştırmak, örneğin \"vos tienes\"; \"vos tenés\" ya da \"tú tienes\" de. İpucu: sadece anlamak için eki tú biçimine çevir (\"podés\" = \"puedes\"). Örnekler: \"Vos sabés mucho de música.\", \"Tú sabes mucho de música, ¿verdad?\""
  },
  "dequeismo-awareness": {
-  "t": "queísmo ve dequeísmo",
-  "x": "\"creer\" gibi fiillerden sonra \"de\" eklenmez: \"Creo que viene.\" Fiil veya deyiş gerektirdiğinde korunur: \"Me di cuenta de que era tarde.\""
+  "t": "Queísmo ve dequeísmo: que mi, de que mi",
+  "x": "Queísmo gereken \"de\" ögesini atar; dequeísmo gereksiz bir tane ekler. Düşünme ve söyleme fiilleri (\"creer\", \"pensar\", \"decir\") yalın \"que\" alır, \"de\" ile kurulu ifadeler onu korur. Formül: fiil + \"que\"; \"darse cuenta de que\", \"estar seguro de que\". Sık hata: \"Pienso de que debemos salir\"; \"Pienso que debemos salir\" de. İpucu: soruya çevir: \"¿De qué te diste cuenta?\" \"de\" ister, \"¿Qué piensas?\" istemez. Örnekler: \"Creo que viene.\", \"Me di cuenta de que era tarde.\""
  },
  "subject-position": {
-  "t": "Öznenin yeri ve odak",
-  "x": "Özne, özellikle yeni ya da vurgulu olduğunda fiilden sonra gelebilir: \"Llegó tarde Ana.\" \"Primero llegaron ellos.\" Fiil yine onunla uyuşur."
+  "t": "Fiilden sonra gelen özne: vurgu ve yeni bilgi",
+  "x": "İspanyolcada özne, özellikle yeni bilgi ya da vurgu söz konusuysa fiilden sonra gelebilir. Fiil yine bu özneye uyar. Formül: fiil + özne (\"Llegó tarde Ana\"); \"gustar\" veya \"encantar\" ile sevilen şey öznedir. Sık hata: \"A Marta le encanta las novelas\"; \"A Marta le encantan las novelas\" de. İpucu: sonda olsa bile gerçek özneyi bul ve fiili ona uydur. Örnekler: \"Llegó tarde Ana.\", \"Primero llegaron ellos; después llegó el director.\""
  },
  "advanced-discourse-markers": {
-  "t": "İleri düzey söylem belirleyicileri",
-  "x": "\"ahora bien\" çekince getirir, \"es más\" güçlendirir, \"dicho esto\" konuyu ilerletir: \"Ahora bien, cabe preguntarse si es posible.\""
+  "t": "İleri söylem belirteçleri: ahora bien, es más",
+  "x": "Resmî konuşma ve yazı, savı yönlendirmek için belirteçler kullanır. \"Ahora bien\" bir noktadan sonra çekince ekler, \"es más\" onu güçlendirir, \"en todo caso\" 'her halükârda', \"cabe preguntarse\" 'sorulabilir' demektir. Formül: belirteç + virgül + yeni yan cümle. Sık hata: \"ahora bien\"i 'hemen şimdi' için kullanmak, örneğin \"Ahora bien me voy\"; \"Ahora mismo me voy\" de. İpucu: \"ahora bien\" savı çevirir, \"es más\" daha da ileri götürür. Örnekler: \"Ahora bien, cabe preguntarse si es posible.\", \"No voy a ir; es más, ni siquiera me invitaron.\""
  },
  "irony-understatement": {
-  "t": "İroni ve olduğundan az gösterme",
-  "x": "Karşıtını olumsuzlayarak övülebilir: \"No está nada mal para un principiante.\" İroni kastedilenin tersini söyler; ton ve bağlam bunu gösterir."
+  "t": "İroni ve hafifletme: no está nada mal",
+  "x": "Hafifletme, kastedilenden azını söyler, çoğu kez zıddını yadsıyarak; ironi kastedilenin tersini söyler, ton veya bağlam bunu belli eder. Formül: \"no está nada mal\" = 'çok iyi'; ironi: övgü sözü + kötü durum. Sık hata: \"no está nada mal\"ı şikâyet sanmak; gerçek bir övgüdür, \"Gracias\" diye yanıtla. İpucu: İngilizcedeki 'not bad at all' gibi, ama İspanyolcada daha sıcak. Örnekler: \"No está nada mal para un principiante.\", \"¡Qué servicio tan rápido!\" (üç saat bekledikten sonra, tersini kastederek)."
  },
  "proverbs-idioms": {
-  "t": "Atasözleri ve deyimler",
-  "x": "Atasözleri kalıplaşmıştır, sözcükleri değiştirilmez: \"A caballo regalado no se le miran los dientes.\" Durumu az sözle yorumlar."
+  "t": "Atasözleri ve deyimler: kalıplaşmış sözler",
+  "x": "Atasözleri ve deyimler, bir durumu az sözle yorumlayan kalıplaşmış sözlerdir; sözcükleri ve sırası değiştirilemez. Formül: sözün tamamını tek blok olarak öğren, durum uyunca kullan. Sık hata: \"A caballo regalado no se miran los dientes\"; \"A caballo regalado no se le miran los dientes\" de. İpucu: sözcük sözcük çevirme; her sözü bir durumla, örneğin gecikmeyle, ilişkilendir. Örnekler: \"Más vale tarde que nunca.\", \"En boca cerrada no entran moscas.\""
  },
  "regional-lexical-variation": {
-  "t": "Bölgesel söz varlığı",
-  "x": "Günlük sözcükler ülkeden ülkeye değişir. Otobüse Meksika'da \"camión\", Karayipler'de \"guagua\", Arjantin'de \"colectivo\" denir."
+  "t": "Bölgesel sözcükler: camión, guagua, colectivo",
+  "x": "Aynı günlük şeyin İspanyolca konuşulan ülkelerde farklı adları olabilir; kendin yansız bir sözcük kullansan da bunları tanımayı öğren. Formül: şey + bölge: şehir otobüsü = \"camión\" (Meksika), \"guagua\" (Küba, Porto Riko), \"colectivo\" (Arjantin), yansız \"autobús\". Sık hata: Arjantin'de \"camión\" istemek; orada 'kamyon' demektir, \"colectivo\" de. İpucu: emin değilsen yansız sözcüğü kullan, yerelini dinle. Örnekler: \"En México tomo el camión.\", \"En Cuba tomamos la guagua.\""
  },
  "politeness-pragmatics": {
-  "t": "Dolaylı nezaket",
-  "x": "Rica, soru ve koşul kipiyle yumuşatılır: \"¿Le importaría que cerrara la ventana?\" \"importaría que\" sonrasında geçmiş istek kipi gelir."
+  "t": "Dolaylı nezaket: ¿le importaría que...?",
+  "x": "Çok nazik rica, isteği bir soru, koşul kipi ve, başkası eylemde bulunuyorsa ya da izin istiyorsan, geçmiş subjuntivo ile yumuşatır. Formül: \"¿Le importaría que\" + geçmiş subjuntivo (\"cerrara\", \"abriera\")? Sık hata: \"¿Le importaría que cierro la ventana?\"; \"¿Le importaría que cerrara la ventana?\" de. İpucu: koşul kipi ('would') artı geçmiş subjuntivo, İngilizcedeki 'would you mind if I closed' ile örtüşür. Örnekler: \"¿Le importaría que cerrara la ventana?\", \"¿Sería tan amable de repetirme su nombre?\""
  },
  "pseudo-cleft": {
-  "t": "Sözde yarık cümleler",
-  "x": "\"Lo que ... es ...\" cümlenin sonunu öne çıkarır: \"Lo que quiero es que me escuches.\" Kişi için: \"Fue Ana quien llamó.\""
+  "t": "Sahte yarık cümleler: lo que... es que, fue... quien",
+  "x": "Sahte yarık cümleler, can alıcı kısmı sona koyarak vurgu verir. Şeyler için \"lo que\", kişiler için \"fue\" artı kişi artı \"quien\" kullan. Formül: \"Lo que\" + fiil + \"es\" + isim ya da \"que\" cümlesi; \"Fue\" + kişi + \"quien\" + fiil. Sık hata: \"Lo que quiero es que me escuchas\"; \"Lo que quiero es que me escuches\" de, çünkü istemek subjuntivo gerektirir. İpucu: birden çok kişide \"fueron\" ve \"quienes\": \"Fueron ellos quienes llamaron\". Örnekler: \"Lo que quiero es que me escuches.\", \"Fue Ana quien llamó.\", \"Lo que más me sorprendió fue su paciencia.\""
  },
  "clitic-doubling-a": {
-  "t": "a + ad ve adıl yinelemesi",
-  "x": "Kişi nesnesi \"a\" ile öne alınınca adılla yinelenir: \"A Juan lo conocí en Quito.\" Adıl cinsiyet ve sayıda uyar."
+  "t": "A + isim ve tekrarlanan klitik: a Juan lo conocí",
+  "x": "Kişi olan bir belirtili nesne \"a\" ile başa gelince İspanyolca onu fiilden önce bir klitik zamirle yineler. Klitik cinsiyet ve sayıya uyar. Formül: \"A\" + kişi + \"lo/la/los/las\" + fiil; 'bize' için \"nos\". Sık hata: \"A Juan conocí en Quito\"; \"A Juan lo conocí en Quito\" de. İpucu: nesne öne geçince zamir fiile onun kim olduğunu hatırlatır; kadınlar için \"las\", \"les\" değil. Örnekler: \"A Juan lo conocí en Quito.\", \"A mis vecinas las invité a cenar.\", \"A nosotros nadie nos avisó.\""
  },
  "lexical-periphrases": {
-  "t": "estar a punto de, andar, ir + ulaç",
-  "x": "\"estar a punto de\" + mastar: az kalsın, üzere. \"andar\" + ulaç: orada burada yapıp durmak. \"ir\" + ulaç: giderek: \"Anda buscando trabajo.\""
+  "t": "Estar a punto de, andar + ulaç, ir + ulaç",
+  "x": "Bazı fiiller başka bir fiile ince anlam katar. \"Estar a punto de\" + mastar 'üzere olmak' demektir. \"Andar\" + gerundio (-ando/-iendo biçimi) bir şeyi şurada burada ya da bir süre boyunca yapmayı anlatır. \"Ir\" + gerundio kademeli ilerlemeyi gösterir. Formül: fiil + \"de\" + mastar ya da \"andar/ir\" + gerundio. Sık hata: \"Estuvo a punto a caerse\"; \"Estuvo a punto de caerse\" de. İpucu: \"ir\" = adım adım, \"andar\" = dört bir yanda. Örnekler: \"Estuvo a punto de caerse.\", \"Anda buscando trabajo.\", \"Poco a poco voy ganando confianza.\""
  },
  "ser-estar-abstract": {
-  "t": "Soyut kalıplarda ser ve estar",
-  "x": "\"ser de\" + mastar: (beklenir, hayran olunur). \"estar por\" + mastar: henüz yapılacak. \"estar en que\": -de yatmak: \"El problema está en que nadie quiere pagar.\""
+  "t": "Soyut kalıplarda ser ve estar: es de esperar",
+  "x": "\"ser\" ve \"estar\" ile bazı kalıplar soyut fikirler anlatır. \"Ser de\" + mastar bir şeyin beklenir ya da yapmaya değer olduğunu söyler; \"estar por\" + mastar henüz yapılacak demektir; \"estar en que\" sorunun nerede olduğunu belirtir. Formül: \"ser de\" + mastar; \"estar por\" + mastar; \"estar en que\" + cümle. Sık hata: \"La cena está por hecho\"; \"La cena está por hacer\" de. İpucu: \"estar por\" 'henüz' anlamına gelir. Örnekler: \"Eso es de esperar.\", \"La cena está por hacer.\", \"El problema está en que nadie quiere pagar.\""
  },
  "haber-pronoun-impersonal": {
-  "t": "Kişisiz haber ve adıllar",
-  "x": "\"haber\" ile bilinen ad \"lo, la, los, las\" adıllarıyla karşılanır: \"Problemas, los hubo siempre.\" \"Hubo que\" gerekmek demektir."
+  "t": "Zamirli kişisiz haber: los hubo, hubo que",
+  "x": "Kişisiz \"haber\"in öznesi yoktur: isim belirtili nesnedir, bu yüzden bilinen isim \"lo, la, los, las\" ile değiştirilebilir ve fiil tekil kalır. Formül: isim + klitik + \"haber\" (\"Problemas, los hubo\"); \"hubo que\" + mastar 'gerekti' demektir. Sık hata: \"Hubieron problemas\"; \"Hubo problemas\" de. İpucu: \"haber\" burada çoğul isimle bile asla çoğul olmaz. Örnekler: \"Problemas, los hubo siempre.\", \"Hubo que esperar tres horas.\", \"Sí, todavía las hay.\""
  },
  "gerund-two-values": {
-  "t": "Ulaç: nesne ve durum",
-  "x": "Ulaç, algılanan nesnenin ne yaptığını (\"Me vio llegando\") ya da zaman veya neden durumunu (\"Cayendo la noche, regresamos\") anlatır."
+  "t": "Gerundio: nesnenin yaptığı iş ya da durum",
+  "x": "Gerundio (-ando/-iendo) burada iki işlev taşır. Görme ya da bulma fiillerinden sonra nesnenin o anda ne yaptığını anlatır; cümle başında zaman ya da neden bildirir. Formül: fiil + nesne + gerundio; gerundio + isim, + ana cümle. Sık hata: \"Vi a mi profesor caminó por la plaza\"; \"Vi a mi profesor caminando por la plaza\" de. İpucu: gerundio cinsiyet ya da sayıya göre değişmez; süren bir eylemi gösterir. Örnekler: \"Me vio llegando.\", \"Cayendo la noche, regresamos.\", \"La encontraron durmiendo en el sofá.\""
  },
  "appreciative-suffixes": {
-  "t": "Değerlendirme ekleri",
-  "x": "Ekler tutum katar: \"-ita\" sevgi ya da küçüklük, \"-ucho\" küçümseme, \"-ote\" irilik: \"Es un cuartucho, pero la casita es linda.\""
+  "t": "Duygu ekleri: -ito, -illo, -ote, -ucho",
+  "x": "Ekler sözcüğe tavır katar. \"-ito\" ve \"-illo\" küçüklük ya da sevgi, \"-ote\" iri boyut, \"-ucho\" küçümseme gösterir. Formül: son ünlüsü atılmış sözcük + ek: \"casa\" \"casita\" olur, \"cuarto\" \"cuartucho\" olur, \"grande\" \"grandote\" olur. Sık hata: rahat küçük bir ev için \"una casucha acogedora\"; \"una casita acogedora\" de. İpucu: aynı ek bağlama göre sıcak ya da kaba olabilir; yaygın olanları sözcük olarak öğren. Örnekler: \"Es un cuartucho, pero la casita es linda.\", \"El perro es un grandote bonachón.\""
  },
  "learned-word-formation": {
-  "t": "Bilimsel ekler ve kökler",
-  "x": "Latince ve Yunanca ögeler resmî sözcükler kurar: \"in-\" (olumsuzluk), \"-able\", \"poli-\" (çok), \"-fobia\" (korku): \"Es una belleza inconmensurable.\""
+  "t": "Bilgince ekler ve kökler: in-, poli-, -fobia",
+  "x": "Resmî İspanyolca, birçok sözcüğü Latince ve Yunanca parçalardan kurar; bunları bilmek tanımadığın sözcükleri çözmeni sağlar. Formül: önek + kök + sonek: \"in-\" ('değil') + \"conmensurable\"; \"poli-\" ('çok') + \"glota\" ('dil'); \"claustro\" + \"-fobia\" ('korku'). Sık hata: kapalı yer korkusu için \"agorafobia\"; \"claustrofobia\" de (\"agorafobia\" açık alan korkusudur). İpucu: çoğu Türkçeyle örtüşür, \"políglota\" ve 'poliglot' gibi. Örnekler: \"Es una belleza inconmensurable.\", \"Quien habla muchas lenguas es políglota.\""
  },
  "collocations": {
-  "t": "Eşdizimler ve yardımcı fiiller",
-  "x": "Bazı fiiller adlarla kalıplaşır: \"tomar en cuenta\", \"hacer caso\", \"hacer una pregunta\": \"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
+  "t": "Eşdizimler ve hafif fiiller: tomar en cuenta, hacer caso",
+  "x": "Bazı fiiller yalnızca belirli isimlerle birleşir ve fiil çoğu kez Türkçenin akla getirdiği olmaz; çifti tek birim olarak öğren. Formül: \"tomar en cuenta\", \"hacer caso (a)\", \"hacer una pregunta\", \"dar lugar a\". Sık hata: \"Quiero preguntar una pregunta\"; \"Quiero hacer una pregunta\" de. İpucu: fiil fiil çevirme: 'dikkate almak' \"hacer caso\", 'soru sormak' \"hacer una pregunta\" olur. Örnekler: \"El jefe tomó en cuenta mis sugerencias.\", \"Por favor, haz caso a lo que te dice el médico.\", \"Quiero hacer una pregunta.\""
  },
  "participle-absolute-formal": {
-  "t": "Bağımsız ortaç yapısı",
-  "x": "\"una vez\" + ortaç önce tamamlananı bildirir; ortaç adıyla uyuşur: \"Una vez dichas esas palabras, se marchó.\""
+  "t": "Una vez + ortaç: resmî sıralama",
+  "x": "Geçmiş ortaç, ana eylemden önce yapılmış olanı belirtmek için bir tümceyi başlatabilir. Sıfat gibi çalışır, bu yüzden ismiyle cinsiyet ve sayıda uyar. Formül: \"una vez\" + ortaç + isim, + ana cümle; ya da yalnızca ortaç + isim. Sık hata: \"Una vez firmado los documentos\"; \"Una vez firmados los documentos\" de. İpucu: 'belgeler imzalanmış' diye oku ve eki isme uydur. Örnekler: \"Una vez dichas esas palabras, se marchó.\", \"Una vez terminada la reunión, se levantó el acta.\", \"Examinadas las pruebas, el juez dictó sentencia.\""
  },
  "apposition-parenthetical": {
-  "t": "Açıklama ve ara sözler",
-  "x": "Ek bilgi iki virgül arasına, çoğu zaman tanımlıksız konur: \"Lima, capital de Perú, es una ciudad enorme.\" Uzun çizgi veya ayraç da olur."
+  "t": "Ek ve virgüller arasındaki ara sözler",
+  "x": "Ek (apozisyon), başka bir ismi açıklayan isim öbeğidir; ara söz, cümle içindeki kısa bir yorumdur. İkisi de iki virgül arasına girer (tire ya da parantez de olur) ve ek çoğu kez artikeli atar. Formül: isim, + açıklayıcı öbek, + fiil. Sık hata: \"Lima la capital de Perú es enorme\"; \"Lima, capital de Perú, es enorme\" de. İpucu: virgüller arasını çıkarınca cümle hâlâ işliyorsa virgüller doğrudur. Örnekler: \"Lima, capital de Perú, es una ciudad enorme.\", \"El resultado, por cierto, no sorprendió a nadie.\""
  },
  "roman-numerals-large-figures": {
-  "t": "Roma rakamları ve büyük sayılar",
-  "x": "Yüzyıllar Roma rakamıyla yazılır: \"el siglo XXI\". \"millón\" addan önce \"de\" alır. \"un billón\" bir trilyondur, \"mil millones\" değildir."
+  "t": "Roma rakamları, yüzyıllar ve büyük sayılar",
+  "x": "Yüzyıllar Roma rakamıyla yazılır ama sayı gibi okunur: \"el siglo XXI\" \"el siglo veintiuno\" diye okunur. \"Millón\" bir isimdir, bu yüzden başka bir isimden önce \"de\" alır ve çoğulu \"millones\"tir. Formül: \"un millón de\" + isim; \"tres millones de\" + isim; \"mil millones\" = 10^9; \"un billón\" = 10^12. Sık hata: 'a billion' için \"un billón\"; \"mil millones\" de. İpucu: İspanyolca \"billón\", bir milyon kere milyondur. Örnekler: \"Estamos en el siglo XXI.\", \"Hay tres millones de habitantes.\""
  }
 }
