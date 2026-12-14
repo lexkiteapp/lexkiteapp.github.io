@@ -1756,12 +1756,6 @@
     "src": "S06_scripts_qa_manifests.zip",
     "at": "2026-12-13T05:56:47.799Z"
    },
-   "releases/android-aab/lexkite-1.1.0-2593.aab": {
-    "sha256": "e82d20b81d5812d1612548a4ad6598d27b78ffb1bf9de93367c9296a24059689",
-    "size": 90132434,
-    "src": "lexkite-1.1.0-2593.aab",
-    "at": "2026-12-13T14:27:16.886Z"
-   },
    "originals/city-s07-originals/S07_E01_part1.zip": {
     "sha256": "f85b908f1abf34acc7f132558e3d709b7437de86e0b4204a82b77e91b37f26ac",
     "size": 60656707,
@@ -2211,8 +2205,14 @@
     "size": 79705,
     "src": "S08_scripts_qa_manifests.zip",
     "at": "2026-12-13T20:47:44.039Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2595.aab": {
+    "sha256": "659752e0cfe343a9807b4831e1b6c0bd8e8a61ee72cf17299d6fd993ee472d12",
+    "size": 90133425,
+    "src": "lexkite-1.1.0-2595.aab",
+    "at": "2026-12-14T00:48:52.925Z"
    }
   }
  },
- "updated": "2026-12-13T20:47:44.514Z"
+ "updated": "2026-12-14T00:48:53.874Z"
 }
