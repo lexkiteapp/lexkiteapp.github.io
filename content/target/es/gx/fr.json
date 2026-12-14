@@ -360,124 +360,124 @@
   "x": "Après les expressions de sentiment, comme \"me alegra que\", \"lamento que\", \"siento que\" et \"me molesta que\", employez le subjonctif quand le sujet change. Le sentiment est dans la principale, et le verbe au subjonctif nomme la cause. Formule : expression de sentiment + \"que\" + subjonctif. Erreur fréquente : \"Me alegra que estás aquí\" ; dites \"Me alegra que estés aquí\". Astuce : avec le même sujet, employez un infinitif : \"Me alegra estar aquí\". Exemples : \"Me alegra que estés aquí.\", \"Lamento que ustedes no puedan venir a la boda.\", \"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
-  "t": "Subjonctif après un doute",
-  "x": "Après le doute ou la négation, comme \"dudo que\" et \"no creo que\", utilisez le subjonctif. Exemple : \"Dudo que llegue\"."
+  "t": "Subjonctif après doute et négation",
+  "x": "Utilisez le subjonctif après les expressions de doute ou de négation, car vous présentez l'idée comme incertaine, non comme un fait. Formule : \"dudo que\" / \"no creo que\" / \"no estoy seguro de que\" + subjonctif présent (les verbes en -ar prennent les terminaisons en -e, ceux en -er et -ir celles en -a). Erreur fréquente : \"Dudo que viene\" ; dites \"Dudo que venga\". Astuce : \"creo que\" exprime la certitude et prend l'indicatif ; avec \"no\", le doute apparaît, donc le subjonctif. Exemples : \"Dudo que llegue a tiempo.\", \"No creo que ellos vengan hoy.\""
  },
  "subj-impersonal": {
-  "t": "Subjonctif après une tournure impersonnelle",
-  "x": "Après des expressions comme \"es importante que\", \"es mejor que\" et \"es posible que\", utilisez le subjonctif. Exemple : \"Es mejor que vayas\"."
+  "t": "Subjonctif après expressions impersonnelles",
+  "x": "Utilisez le subjonctif après les expressions impersonnelles d'opinion, de nécessité ou de possibilité lorsqu'un nouveau sujet suit \"que\". Formule : \"es importante / es mejor / es posible / es necesario\" + \"que\" + subjonctif présent. Erreur fréquente : \"Es mejor que vas\" ; dites \"Es mejor que vayas\". Astuce : sans nouveau sujet, employez l'infinitif pour une idée générale (\"Es importante estudiar\"), mais \"que\" + subjonctif pour une personne précise. Exemples : \"Es importante que estudies todos los días.\", \"Es posible que mañana haga más frío.\""
  },
  "subj-recommend": {
-  "t": "Subjonctif après une recommandation",
-  "x": "Après des verbes comme \"recomendar\", \"pedir\" et \"sugerir\", utilisez \"que\" et le subjonctif. Exemple : \"Te recomiendo que leas este libro\"."
+  "t": "Subjonctif après recommander, demander, suggérer",
+  "x": "Les verbes d'influence (recommander, demander, suggérer) sont suivis de \"que\" et du subjonctif présent, car vous voulez qu'une autre personne fasse quelque chose. Formule : sujet 1 + \"recomiendo / pido / sugiero\" + (pronom) + \"que\" + sujet 2 au subjonctif. Erreur fréquente : \"Te recomiendo que lees este libro\" ; dites \"Te recomiendo que leas este libro\". Astuce : deux sujets exigent \"que\" + subjonctif ; avec un seul sujet, l'infinitif suffit : \"Recomiendo leer este libro\". Exemples : \"Te recomiendo que leas este libro.\", \"Les pedimos que apaguen sus teléfonos.\""
  },
  "subj-irregular-forms": {
-  "t": "Subjonctifs irréguliers",
-  "x": "Six verbes courants ont un subjonctif présent irrégulier : \"sea\" (ser), \"esté\" (estar), \"vaya\" (ir), \"sepa\" (saber), \"haya\" (haber) et \"dé\" (dar)."
+  "t": "Subjonctif présent irrégulier : sea, esté, vaya...",
+  "x": "Six verbes courants ne suivent pas le modèle régulier au subjonctif présent. Formule : \"ser\" donne \"sea\", \"estar\" donne \"esté\", \"ir\" donne \"vaya\", \"saber\" donne \"sepa\", \"haber\" donne \"haya\" et \"dar\" donne \"dé\" ; les autres personnes gardent le même radical : \"seas\", \"estés\", \"vayas\", \"sepas\", \"den\". Erreur fréquente : \"Espero que tú sabes la dirección\" ; dites \"Espero que tú sepas la dirección\". Astuce : \"dé\" garde son accent pour se distinguer de \"de\" ('de'). Exemples : \"Quiero que ustedes vayan a mi casa.\", \"Ojalá que seas feliz.\""
  },
  "subj-cuando-future": {
-  "t": "Cuando avec le subjonctif",
-  "x": "Quand \"cuando\" renvoie à un événement futur qui n'a pas encore eu lieu, utilisez le subjonctif. Exemple : \"Cuando llegue, te llamo\"."
+  "t": "Cuando + subjonctif pour un fait futur",
+  "x": "Employez \"cuando\" avec le subjonctif présent quand il renvoie à un événement futur qui n'a pas encore eu lieu. La principale est généralement au futur ou à l'impératif. Formule : \"cuando\" + subjonctif présent, + futur / \"ir a\" / impératif. Erreur fréquente : \"Cuando llego a casa, te llamaré\" ; dites \"Cuando llegue a casa, te llamaré\". Astuce : l'anglais utilise le présent ('when I get home') ; l'espagnol exige le subjonctif. Pour une habitude, utilisez l'indicatif : \"Cuando llego, siempre cocino\". Exemples : \"Cuando llegue a casa, te llamaré.\", \"Te avisaremos cuando lleguen los resultados.\""
  },
  "subj-para-que": {
-  "t": "Le but avec para que",
-  "x": "Utilisez \"para que\" et le subjonctif pour dire le but d'une action quand l'autre proposition a un sujet différent. Exemple : \"Te lo explico para que lo entiendas\"."
+  "t": "Para que + subjonctif : le but",
+  "x": "Employez \"para que\" + subjonctif pour exprimer le but d'une action quand la seconde proposition a un sujet différent de la première. Formule : sujet 1 + verbe + \"para que\" + sujet 2 + subjonctif présent. Erreur fréquente : \"Te doy mi número para que me llamas\" ; dites \"Te doy mi número para que me llames\". Astuce : avec le même sujet, pas de \"que\" : \"Estudio para aprobar\" ('j'étudie pour réussir'), mais \"Estudio para que mi madre esté feliz\". Exemples : \"Te explico esto para que lo entiendas.\", \"Abro la ventana para que entre aire fresco.\""
  },
  "indicative-vs-subjunctive": {
-  "t": "Creer : indicatif ou subjonctif",
-  "x": "Après \"creo que\" et \"pienso que\", utilisez l'indicatif. Après \"no creo que\", utilisez le subjonctif. Exemple : \"Creo que viene\" et \"No creo que venga\"."
+  "t": "Creer que (indicatif) et no creer que",
+  "x": "Après les verbes d'opinion à la forme affirmative comme \"creer que\" et \"pensar que\", l'espagnol emploie l'indicatif, car vous énoncez ce que vous croyez vrai. Après une négation comme \"no creo que\", le doute apparaît et le subjonctif est nécessaire. Formule : \"creo que\" + indicatif ; \"no creo que\" + subjonctif. Erreur fréquente : \"No creo que viene\" ; dites \"No creo que venga\". Astuce : le mot \"no\" est l'interrupteur : sans lui, indicatif ; avec lui, subjonctif. Exemples : \"Creo que viene, pero no creo que venga solo.\", \"Pienso que ellos tienen razón.\""
  },
  "imperative-clitics-affirmative": {
-  "t": "Ordres avec pronoms collés",
-  "x": "Dans les ordres affirmatifs, collez les pronoms à la fin du verbe. Un accent écrit est souvent nécessaire. Exemple : \"Dímelo\" et \"Siéntate\"."
+  "t": "Impératif affirmatif avec pronoms accolés",
+  "x": "À l'impératif affirmatif, les pronoms compléments et réfléchis se collent à la fin du verbe et s'écrivent en un seul mot. L'accent reste sur la même syllabe, d'où souvent un accent écrit. Formule : impératif + \"me / te / se / nos\" + \"lo / la\" (d'abord le pronom indirect, puis le direct). Erreur fréquente : \"Dime lo ahora\" ; dites \"Dímelo ahora\". Astuce : l'accent ne bouge pas, donc les mots plus longs prennent un accent écrit : \"dime\", mais \"dímelo\". Exemples : \"Dímelo ahora y siéntate aquí.\", \"Tengo una duda. Explícamela, por favor.\""
  },
  "imperative-clitics-negative": {
-  "t": "Ordres négatifs avec pronoms",
-  "x": "Dans les ordres négatifs, placez les pronoms devant le verbe et utilisez la forme du subjonctif. Exemple : \"No me lo digas\"."
+  "t": "Impératif négatif avec pronoms",
+  "x": "À l'impératif négatif, les pronoms se placent avant le verbe comme des mots séparés, et le verbe prend la forme du subjonctif présent, non celle de l'impératif affirmatif. Formule : \"no\" + pronoms (indirect, puis direct) + subjonctif. Avec tú : \"no me lo digas\" ; avec ustedes : \"no me lo digan\". Erreur fréquente : \"No dímelo\" ; dites \"No me lo digas\". Astuce : comparez la paire : \"Dímelo\" (accolé, avec accent) et \"No me lo digas\" (séparé, sans accent). Exemples : \"No me lo digas ni te lo lleves.\", \"Raúl, no se lo digas a nadie.\""
  },
  "imperative-ustedes": {
-  "t": "Ordres pour ustedes",
-  "x": "Pour donner un ordre à un groupe, utilisez la forme \"ustedes\" du subjonctif présent. Exemple : \"Pasen\" et \"Siéntense\"."
+  "t": "Impératif pour ustedes",
+  "x": "Pour donner un ordre à un groupe, utilisez la forme \"ustedes\" du subjonctif présent (une seule personne appelée \"usted\" prend la forme singulière de \"usted\"). Formule : les verbes en -ar se terminent par \"-en\", ceux en -er et -ir par \"-an\" ; à l'impératif affirmatif, le pronom se colle à la fin. Erreur fréquente : \"Chicos, lávate las manos\" ; dites \"Chicos, lávense las manos\". Astuce : à l'impératif négatif, la forme reste la même et le pronom passe devant : \"no se sienten\". Exemples : \"Pasen y siéntense, por favor.\", \"Niños, lávense las manos antes de comer.\""
  },
  "double-object-pronouns": {
-  "t": "Deux pronoms compléments ensemble",
-  "x": "Quand deux pronoms compléments se suivent, l'indirect passe en premier : \"me lo\", \"te la\", \"nos los\". Exemple : \"Me lo dio\"."
+  "t": "Deux pronoms compléments : me lo, te la",
+  "x": "Quand une phrase contient deux pronoms compléments, l'indirect (à qui) vient en premier et le direct (quoi) en second, tous deux avant le verbe conjugué. Formule : \"me / te / nos\" + \"lo / la / los / las\" + verbe. Le pronom direct s'accorde avec la chose, non avec la personne. Erreur fréquente : \"Lo me dio\" ; dites \"Me lo dio\". Astuce : retenez 'I avant D' : indirect avant direct. Exemples : \"Mi mamá me lo dio ayer.\", \"El pastel es para ti. Mañana te lo traigo.\""
  },
  "se-lo-rule": {
-  "t": "Se devant lo, la, los, las",
-  "x": "Quand \"le\" ou \"les\" précède \"lo\", \"la\", \"los\" ou \"las\", il devient \"se\". Exemple : \"Se lo expliqué\" et non \"le lo expliqué\"."
+  "t": "Le/les devient se devant lo, la, los, las",
+  "x": "Quand \"le\" ou \"les\" se trouverait juste devant \"lo\", \"la\", \"los\" ou \"las\", il devient \"se\", pour éviter deux sons semblables. Ce \"se\" n'indique ni le nombre ni le genre ; \"lo / la / los / las\" s'accordent avec la chose, non avec la personne. Formule : \"se\" + \"lo / la / los / las\" + verbe. Erreur fréquente : \"Le lo expliqué a mi jefe\" ; dites \"Se lo expliqué a mi jefe\". Astuce : ajoutez \"a ellos\" ou \"a mi jefe\" pour préciser qui reçoit. Exemples : \"Se lo expliqué a mi jefe.\", \"Las llaves son de los vecinos y se las devolví.\""
  },
  "se-accidental": {
-  "t": "Accidents avec se me",
-  "x": "Utilisez \"se\" plus \"me\", \"te\", \"le\", \"nos\" ou \"les\" pour ce qui arrive par accident. Le verbe s'accorde avec la chose, pas avec la personne. Exemple : \"Se me cayó el vaso\"."
+  "t": "Se me + événements involontaires",
+  "x": "Employez \"se\" avec \"me / te / le / nos / les\" et un verbe à la troisième personne pour les accidents ou ce qui arrive comme si ce n'était pas votre faute. La chose est le sujet, donc le verbe s'accorde avec elle ; la personne n'apparaît que dans le pronom. Formule : \"se\" + pronom indirect + verbe + chose. Erreur fréquente : \"Se me olvidé el paraguas\" ; dites \"Se me olvidó el paraguas\". Astuce : une chose au pluriel appelle un verbe au pluriel : \"Se me cayeron las llaves\". Exemples : \"Se me cayó el vaso y se me olvidó el paraguas.\", \"Se nos acabó la leche.\""
  },
  "passive-se": {
-  "t": "Passif avec se",
-  "x": "Utilisez \"se\" et le verbe pour dire ce qui est fait sans dire qui le fait. Le verbe s'accorde avec la chose. Exemple : \"Se vende casa\" et \"Se venden casas\"."
+  "t": "Se passif : ce qui se fait, sans dire qui le fait",
+  "x": "Employez \"se\" avec un verbe à la troisième personne pour dire ce qui se fait ou se vend sans dire qui le fait, comme sur les panneaux et dans les faits généraux. Le verbe s'accorde avec la chose, donc singulier ou pluriel. Formule : \"se\" + verbe (troisième personne, singulier ou pluriel) + chose. Erreur fréquente : \"Se vende casas\" ; dites \"Se venden casas\". Astuce : regardez le nom : une chose donne \"se vende una casa\", plusieurs choses \"se venden casas\". Exemples : \"Aquí se habla español y se venden frutas.\", \"Las entradas se compran en la taquilla.\""
  },
  "impersonal-se": {
-  "t": "Se impersonnel",
-  "x": "Utilisez \"se\" avec un verbe au singulier pour parler des gens en général, sans sujet précis. Exemple : \"Se puede entrar\"."
+  "t": "Se impersonnel : les gens en général",
+  "x": "Employez \"se\" avec un verbe au singulier pour parler des gens en général ('on', 'les gens', 'vous') sans sujet précis. Formule : \"se\" + verbe à la troisième personne du singulier + adverbe, infinitif ou \"a\" + personne. Erreur fréquente : \"En esta oficina se trabajan mucho\" ; dites \"En esta oficina se trabaja mucho\". Astuce : il n'y a pas de nom avec lequel s'accorder, donc le verbe reste au singulier : \"se puede entrar\", \"se vive bien\". Exemples : \"En México se come muy bien.\", \"Se vive bien aquí.\""
  },
  "passive-ser-intro": {
-  "t": "Passif avec ser",
-  "x": "Pour dire ce qui a été fait à quelque chose, utilisez \"ser\" plus un participe. Le participe s'accorde avec le nom. Exemple : \"La casa fue construida\"."
+  "t": "Passif avec ser + participe",
+  "x": "Le passif avec \"ser\" dit ce qui est arrivé à quelque chose et met l'action en avant, sans insister sur l'auteur. Il est plus courant à l'écrit et dans les journaux. Formule : \"ser\" (à n'importe quel temps) + participe + \"por\" facultatif + agent. Le participe s'accorde en genre et en nombre avec le sujet. Erreur fréquente : \"Las fotos fueron tomado\" ; dites \"Las fotos fueron tomadas\". Astuce : le participe fonctionne comme un adjectif, donc accordez-le. Exemples : \"La casa fue construida en 1990.\", \"La novela fue escrita por una autora famosa.\""
  },
  "llevar-gerund": {
-  "t": "Llevar plus gérondif",
-  "x": "Utilisez \"llevar\" plus une expression de temps et un gérondif pour dire depuis combien de temps vous faites quelque chose. Exemple : \"Llevo un año estudiando\"."
+  "t": "Llevar + durée + gérondif : depuis combien de temps",
+  "x": "Employez \"llevar\" avec une expression de durée et un gérondif (la forme en -ando ou -iendo) pour dire depuis combien de temps quelque chose dure jusqu'à maintenant. L'espagnol utilise le présent, là où l'anglais dit 'have been -ing'. Formule : \"llevar\" (présent) + durée + gérondif. Erreur fréquente : \"Estoy estudiando español por tres años\" ; dites \"Llevo tres años estudiando español\". Astuce : seul \"llevar\" se conjugue ; le gérondif ne change jamais. Exemples : \"Llevo tres años estudiando español.\", \"Mi hermana lleva dos horas esperando el autobús.\""
  },
  "seguir-gerund": {
-  "t": "Seguir plus gérondif",
-  "x": "Utilisez \"seguir\" plus un gérondif pour dire qu'une action continue. Exemple : \"Sigo trabajando\" signifie « Je travaille toujours »."
+  "t": "Seguir + gérondif : continuer à faire",
+  "x": "Employez \"seguir\" avec un gérondif (la forme en -ando ou -iendo) pour dire qu'une action continue et ne s'est pas arrêtée. Formule : \"seguir\" conjugué + gérondif. Au présent, \"seguir\" change e en i, sauf à nosotros : \"sigo, sigues, sigue, seguimos, siguen\". Erreur fréquente : \"Sigo trabajar\" ; dites \"Sigo trabajando\". Astuce : pensez à 'still' ou 'keep on' en anglais ; \"todavía\" peut ajouter de l'emphase. Exemples : \"Sigo trabajando en el mismo lugar.\", \"Aunque es tarde, los niños siguen jugando.\""
  },
  "soler-volver-a": {
-  "t": "Soler et volver a",
-  "x": "Utilisez \"soler\" plus un infinitif pour ce que vous faites d'habitude. Utilisez \"volver a\" plus un infinitif pour refaire quelque chose. Exemple : \"Suelo caminar\" et \"Vuelvo a llamar\"."
+  "t": "Soler et volver a + infinitif",
+  "x": "Employez \"soler\" + infinitif pour ce que vous faites habituellement, et \"volver a\" + infinitif pour refaire quelque chose. \"Soler\" change o en ue, sauf à nosotros : \"solemos\". Formule : \"soler\" + infinitif ; \"volver\" + \"a\" + infinitif. Erreur fréquente : \"Vuelvo llamar\" ; dites \"Vuelvo a llamar\". Astuce : \"volver a\" signifie déjà 'de nouveau', inutile d'ajouter \"otra vez\" ou \"de nuevo\". Exemples : \"Suelo caminar al trabajo.\", \"Ayer volví a llamar a mi amiga.\""
  },
  "deber-deber-de": {
-  "t": "Deber et deber de",
-  "x": "Utilisez \"deber\" plus un infinitif pour l'obligation. Utilisez \"deber de\" plus un infinitif pour une supposition. Exemple : \"Debes dormir\" et \"Debe de estar cansado\"."
+  "t": "Deber et deber de : obligation ou supposition",
+  "x": "\"Deber\" + infinitif exprime l'obligation ou le conseil, tandis que \"deber de\" + infinitif exprime une supposition ou une probabilité. Formule : \"deber\" + infinitif = 'devoir / il faut' ; \"deber de\" + infinitif = 'doit sans doute'. Erreur fréquente : \"Debes de dormir más\" pour donner un conseil ; dites \"Debes dormir más\". Astuce : le \"de\" en plus ajoute l'idée de 'probablement'. Dans la langue courante, beaucoup emploient \"deber\" pour les deux, mais les distinguer reste le plus clair. Exemples : \"Debes dormir más.\", \"Debe de estar cansado.\""
  },
  "comparatives-irregular": {
-  "t": "Comparatifs irréguliers",
-  "x": "Quatre comparatifs sont irréguliers : \"mejor\" (meilleur), \"peor\" (pire), \"mayor\" (plus âgé) et \"menor\" (plus jeune). N'utilisez pas \"más\" devant eux."
+  "t": "Comparatifs irréguliers : mejor, peor, mayor, menor",
+  "x": "Quatre adjectifs ont leur propre comparatif, donc on n'emploie jamais \"más\" avec eux : \"mejor\" ('meilleur'), \"peor\" ('pire'), \"mayor\" ('plus âgé') et \"menor\" ('plus jeune'). Formule : \"mejor / peor / mayor / menor\" + \"que\" + comparaison ; le pluriel ajoute -es : \"mejores amigos\". Erreur fréquente : \"más mejor\" ; dites \"mejor\". Astuce : \"mayor\" et \"menor\" décrivent surtout l'âge ; pour la taille, employez \"más grande\" et \"más pequeño\". Exemples : \"Mi hermano es mayor que yo, pero mi hermana es menor.\", \"Esta pizza es mejor que la de ayer.\""
  },
  "adjective-position": {
-  "t": "Place de l'adjectif et formes courtes",
-  "x": "Devant un nom masculin singulier, \"bueno\" et \"malo\" deviennent \"buen\" et \"mal\". Devant n'importe quel nom singulier, \"grande\" devient \"gran\" et signifie « grand » au sens de remarquable. Exemple : \"un buen amigo\", \"una gran ciudad\"."
+  "t": "Place de l'adjectif : buen, mal, gran",
+  "x": "Devant un nom masculin singulier, \"bueno\" et \"malo\" perdent leur -o final et deviennent \"buen\" et \"mal\". Devant tout nom singulier, \"grande\" devient \"gran\" et signifie 'grand, remarquable', non 'de grande taille'. Formule : \"buen / mal\" + nom masculin ; \"gran\" + nom singulier. Erreur fréquente : \"un bueno amigo\" ; dites \"un buen amigo\". Astuce : après le nom, la forme longue revient et \"grande\" indique la taille : \"una ciudad grande\" est une ville étendue, \"una gran ciudad\" une ville remarquable. Exemples : \"Es un buen amigo y vive en una gran ciudad.\", \"Fue un mal día.\""
  },
  "relative-quien-donde": {
-  "t": "Relatifs quien, donde, lo que",
-  "x": "Utilisez \"quien\" pour une personne, \"donde\" pour un lieu, et \"lo que\" pour une idée ou une chose en général. Exemple : \"La mujer con quien hablé\"."
+  "t": "Relatifs : quien, donde, lo que",
+  "x": "Les pronoms relatifs relient deux idées. Employez \"quien\" pour une personne, souvent après une préposition, \"donde\" pour un lieu et \"lo que\" pour une idée ou une chose en général. Formule : nom + \"con quien / donde\" + proposition ; \"lo que\" + verbe. Erreur fréquente : \"No entiendo que dices\" ; dites \"No entiendo lo que dices\". Astuce : \"lo que\" signifie 'ce que' ou 'la chose que', et pour plusieurs personnes on emploie \"quienes\". Exemples : \"La mujer con quien hablé es mi vecina.\", \"Esta es la ciudad donde nací.\""
  },
  "lo-neutral": {
-  "t": "Lo plus adjectif",
-  "x": "Utilisez \"lo\" plus un adjectif masculin singulier pour parler d'une idée en général. Exemple : \"Lo importante\" signifie « l'important »."
+  "t": "Lo + adjectif : ce qui est ...",
+  "x": "\"Lo\" devant un adjectif en fait une idée abstraite, 'ce qui est ...' ou 'la chose ...'. L'adjectif reste au masculin singulier. Formule : \"lo\" + adjectif masculin singulier + \"es\" / \"fue\" ; aussi \"lo\" + adjectif + \"que\" pour 'combien' : \"lo difícil que es\", où l'adjectif s'accorde : \"lo altas que son\". Erreur fréquente : \"La importante es descansar\" ; dites \"Lo importante es descansar\". Astuce : pensez 'la chose ___' : \"lo mejor\" est 'la meilleure chose', \"lo malo\" est 'la mauvaise chose'. Exemples : \"Lo importante es descansar.\", \"Lo bueno es que nadie salió herido.\""
  },
  "si-real-conditions": {
-  "t": "Conditions réelles avec si",
-  "x": "Pour une condition probable, utilisez \"si\" plus le présent. Le résultat est au présent ou au futur. Exemple : \"Si llueve, nos quedamos\"."
+  "t": "Si + présent : conditions réelles",
+  "x": "Pour une condition probable ou possible, employez \"si\" suivi du présent de l'indicatif. Le résultat se met au présent (habitude ou vérité générale), au futur ou à l'impératif. Formule : \"si\" + présent, + présent / futur / impératif. Erreur fréquente : \"Si lloverá, nos quedamos en casa\" ; dites \"Si llueve, nos quedamos en casa\". Astuce : ne mettez jamais le futur juste après \"si\" dans ce schéma ; l'anglais fait pareil, avec 'if it rains', non 'if it will rain'. Exemples : \"Si llueve, nos quedamos en casa.\", \"Si no estudias, no pasarás el examen.\""
  },
  "si-hypothetical": {
-  "t": "Situations imaginaires avec si",
-  "x": "Pour une situation peu probable ou imaginaire, utilisez \"si\" plus le subjonctif imparfait, et le conditionnel dans le résultat. Exemple : \"Si tuviera tiempo, viajaría\"."
+  "t": "Si + subjonctif imparfait : l'imaginaire",
+  "x": "Pour des situations improbables ou imaginaires, employez \"si\" avec le subjonctif imparfait et mettez le résultat au conditionnel. Formule : \"si\" + subjonctif imparfait (forme en -ra, comme \"tuviera\" ou \"fueras\") + conditionnel (comme \"viajaría\"). Erreur fréquente : \"Si tendría tiempo, viajaría\" ; dites \"Si tuviera tiempo, viajaría\". Astuce : le conditionnel ne suit jamais \"si\" ; il appartient seulement à la proposition de résultat, comme en anglais 'if I had..., I would...'. Exemples : \"Si tuviera tiempo, viajaría más.\", \"Si tú fueras presidente, ¿qué cambiarías?\""
  },
  "por-para-contrast": {
-  "t": "Por ou para",
-  "x": "Utilisez \"por\" pour la cause, les remerciements et l'échange. Utilisez \"para\" pour la personne qui reçoit quelque chose et pour une échéance. Exemple : \"Es para ti\" et \"Gracias por todo\"."
+  "t": "Por et para : cause, destinataire, échéance",
+  "x": "\"Por\" indique la cause ou la raison, le remerciement et l'échange ('en échange de'). \"Para\" indique le destinataire de quelque chose et une échéance. Formule : \"gracias por\" + raison ; \"por\" + cause ou prix ; \"para\" + personne ; \"para\" + date. Erreur fréquente : \"Necesito el informe por el viernes\" ; dites \"Necesito el informe para el viernes\". Astuce : \"por\" regarde en arrière, vers la raison ('à cause de') ; \"para\" regarde en avant, vers le but ('destiné à'). Exemples : \"Lo hice por ti, pero es para mi mamá.\", \"Muchas gracias por tu ayuda.\""
  },
  "verb-preposition-pairs": {
-  "t": "Verbes avec préposition fixe",
-  "x": "Certains verbes sont toujours suivis d'une certaine préposition : \"soñar con\", \"pensar en\", \"depender de\". Apprenez le verbe avec sa préposition."
+  "t": "Verbes à préposition fixe",
+  "x": "De nombreux verbes espagnols prennent toujours une préposition fixe, souvent différente de celle du français. Formule : \"soñar con\", \"pensar en\", \"depender de\", \"casarse con\", \"confiar en\". Erreur fréquente : \"Sueño de viajar\" ; dites \"Sueño con viajar\". Astuce : apprenez le verbe et sa préposition comme un bloc : \"pensar en\" signifie 'penser à' et \"depender de\" 'dépendre de', donc ne traduisez pas la préposition mot à mot. Exemples : \"Pienso en ti.\", \"Sueño con viajar y dependo de mi familia.\""
  },
  "aunque-indicative": {
-  "t": "Aunque avec un fait réel",
-  "x": "Utilisez \"aunque\" avec l'indicatif quand vous énoncez un fait que vous savez vrai. Exemple : \"Aunque estoy cansado, sigo trabajando\"."
+  "t": "Aunque + indicatif : un fait réel",
+  "x": "Employez \"aunque\" ('bien que') avec l'indicatif quand vous énoncez un fait que vous savez vrai et n'ajoutez qu'un contraste. Formule : \"aunque\" + indicatif (à n'importe quel temps) + proposition principale. Erreur fréquente : \"Aunque esté cansado, sigo trabajando\" quand vous savez que vous êtes fatigué ; dites \"Aunque estoy cansado, sigo trabajando\". Astuce : fait connu, indicatif ; fait inconnu ou hypothétique, subjonctif. Exemples : \"Aunque estoy cansado, sigo trabajando.\", \"Aunque el examen fue difícil, todos aprobaron.\""
  },
  "reported-simple": {
-  "t": "Rapporter les paroles de quelqu'un",
-  "x": "Pour rapporter ce que quelqu'un a dit, utilisez \"dijo que\" et mettez le verbe au passé. Exemple : \"Ana dijo: Estoy cansada\" devient \"Ana dijo que estaba cansada\"."
+  "t": "Discours indirect avec dijo que",
+  "x": "Pour rapporter ce que quelqu'un a dit, employez \"dijo que\" suivi d'un verbe qui recule dans le temps. Les pronoms et les personnes changent aussi. Formule : le présent devient imparfait (\"estoy\" devient \"estaba\"), \"voy a\" devient \"iba a\" et \"puedo\" devient \"podía\". Erreur fréquente : \"Ana dijo que estar cansada\" ; dites \"Ana dijo que estaba cansada\". Astuce : l'espagnol n'utilise pas de guillemets ici ; seulement \"que\" plus le verbe décalé. Exemples : \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
   "t": "Questions dans une phrase",

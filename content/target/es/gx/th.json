@@ -360,124 +360,124 @@
   "x": "หลังสำนวนความรู้สึก เช่น \"me alegra que\", \"lamento que\", \"siento que\" และ \"me molesta que\" ให้ใช้ subjunctive เมื่อประธานเปลี่ยน ความรู้สึกอยู่ในอนุประโยคหลัก และกริยา subjunctive บอกสาเหตุ สูตร: สำนวนความรู้สึก + \"que\" + subjunctive ข้อผิดพลาดที่พบบ่อย: \"Me alegra que estás aquí\"; ให้พูดว่า \"Me alegra que estés aquí\" เคล็ดลับ: ถ้าประธานเดียวกัน ให้ใช้ infinitive: \"Me alegra estar aquí\" ตัวอย่าง: \"Me alegra que estés aquí.\", \"Lamento que ustedes no puedan venir a la boda.\", \"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
-  "t": "Subjunctive หลังความสงสัย",
-  "x": "หลังความสงสัยหรือการปฏิเสธ เช่น \"dudo que\" และ \"no creo que\" ให้ใช้ subjunctive ตัวอย่าง: \"Dudo que llegue\""
+  "t": "Subjunctive หลังการสงสัยและการปฏิเสธ",
+  "x": "ใช้ subjunctive หลังสำนวนที่แสดงความสงสัยหรือการปฏิเสธ เพราะเรานำเสนอความคิดนั้นว่าไม่แน่นอน ไม่ใช่ข้อเท็จจริง สูตร: \"dudo que\" / \"no creo que\" / \"no estoy seguro de que\" + present subjunctive (กริยา -ar ลงท้าย -e ส่วนกริยา -er และ -ir ลงท้าย -a) ข้อผิดพลาดที่พบบ่อย: \"Dudo que viene\" ควรพูดว่า \"Dudo que venga\" เคล็ดลับ: \"creo que\" แสดงความมั่นใจจึงใช้ indicative แต่เมื่อเติม \"no\" จะเกิดความสงสัย จึงต้องใช้ subjunctive ตัวอย่าง: \"Dudo que llegue a tiempo.\", \"No creo que ellos vengan hoy.\""
  },
  "subj-impersonal": {
-  "t": "Subjunctive หลังวลีไร้ประธาน",
-  "x": "หลังวลีเช่น \"es importante que\", \"es mejor que\" และ \"es posible que\" ให้ใช้ subjunctive ตัวอย่าง: \"Es mejor que vayas\""
+  "t": "Subjunctive หลังสำนวนที่ไม่มีประธานเฉพาะ",
+  "x": "ใช้ subjunctive หลังสำนวนที่ไม่ระบุประธานซึ่งแสดงความเห็น ความจำเป็น หรือความเป็นไปได้ เมื่อมีประธานใหม่ตามหลัง \"que\" สูตร: \"es importante / es mejor / es posible / es necesario\" + \"que\" + present subjunctive ข้อผิดพลาดที่พบบ่อย: \"Es mejor que vas\" ควรพูดว่า \"Es mejor que vayas\" เคล็ดลับ: ถ้าไม่มีประธานใหม่ ให้ใช้ infinitive กับความคิดทั่วไป (\"Es importante estudiar\") แต่ใช้ \"que\" + subjunctive กับบุคคลที่เจาะจง ตัวอย่าง: \"Es importante que estudies todos los días.\", \"Es posible que mañana haga más frío.\""
  },
  "subj-recommend": {
-  "t": "Subjunctive หลังการแนะนำ",
-  "x": "หลังกริยาเช่น \"recomendar\", \"pedir\" และ \"sugerir\" ให้ใช้ \"que\" และ subjunctive ตัวอย่าง: \"Te recomiendo que leas este libro\""
+  "t": "Subjunctive หลังกริยา แนะนำ ขอ เสนอ",
+  "x": "กริยาที่มีอิทธิพลต่อผู้อื่น (แนะนำ ขอ เสนอ) ตามด้วย \"que\" และ present subjunctive เพราะเราต้องการให้คนอื่นทำบางอย่าง สูตร: ประธาน 1 + \"recomiendo / pido / sugiero\" + (สรรพนาม) + \"que\" + ประธาน 2 ใน subjunctive ข้อผิดพลาดที่พบบ่อย: \"Te recomiendo que lees este libro\" ควรพูดว่า \"Te recomiendo que leas este libro\" เคล็ดลับ: ถ้ามีสองประธานต้องใช้ \"que\" + subjunctive ถ้ามีประธานเดียวใช้ infinitive อย่างเดียว: \"Recomiendo leer este libro\" ตัวอย่าง: \"Te recomiendo que leas este libro.\", \"Les pedimos que apaguen sus teléfonos.\""
  },
  "subj-irregular-forms": {
-  "t": "รูป subjunctive ไม่ปกติ",
-  "x": "กริยาที่พบบ่อยหกตัวมีรูป present subjunctive ไม่ปกติ: \"sea\" (ser), \"esté\" (estar), \"vaya\" (ir), \"sepa\" (saber), \"haya\" (haber) และ \"dé\" (dar)"
+  "t": "Present subjunctive ไม่ปกติ: sea, esté, vaya...",
+  "x": "กริยาที่พบบ่อยหกตัวไม่เป็นไปตามรูปแบบปกติใน present subjunctive สูตร: \"ser\" เป็น \"sea\", \"estar\" เป็น \"esté\", \"ir\" เป็น \"vaya\", \"saber\" เป็น \"sepa\", \"haber\" เป็น \"haya\" และ \"dar\" เป็น \"dé\" ส่วนบุรุษอื่นใช้รากเดียวกัน: \"seas\", \"estés\", \"vayas\", \"sepas\", \"den\" ข้อผิดพลาดที่พบบ่อย: \"Espero que tú sabes la dirección\" ควรพูดว่า \"Espero que tú sepas la dirección\" เคล็ดลับ: \"dé\" มีเครื่องหมายเน้นเสียงเพื่อแยกจาก \"de\" ('ของ') ตัวอย่าง: \"Quiero que ustedes vayan a mi casa.\", \"Ojalá que seas feliz.\""
  },
  "subj-cuando-future": {
-  "t": "Cuando กับ subjunctive",
-  "x": "เมื่อ \"cuando\" หมายถึงเหตุการณ์ในอนาคตที่ยังไม่เกิดขึ้น ให้ใช้ subjunctive ตัวอย่าง: \"Cuando llegue, te llamo\""
+  "t": "Cuando + subjunctive กับเหตุการณ์ในอนาคต",
+  "x": "ใช้ \"cuando\" กับ present subjunctive เมื่อหมายถึงเหตุการณ์ในอนาคตที่ยังไม่เกิดขึ้น ประโยคหลักมักอยู่ในอนาคตหรือเป็นคำสั่ง สูตร: \"cuando\" + present subjunctive, + อนาคต / \"ir a\" / คำสั่ง ข้อผิดพลาดที่พบบ่อย: \"Cuando llego a casa, te llamaré\" ควรพูดว่า \"Cuando llegue a casa, te llamaré\" เคล็ดลับ: ภาษาอังกฤษใช้ปัจจุบัน ('when I get home') แต่ภาษาสเปนต้องใช้ subjunctive ส่วนกิจวัตรให้ใช้ indicative: \"Cuando llego, siempre cocino\" ตัวอย่าง: \"Cuando llegue a casa, te llamaré.\", \"Te avisaremos cuando lleguen los resultados.\""
  },
  "subj-para-que": {
-  "t": "จุดประสงค์ด้วย para que",
-  "x": "ใช้ \"para que\" และ subjunctive เพื่อบอกจุดประสงค์ของการกระทำ เมื่ออีกอนุประโยคมีประธานต่างกัน ตัวอย่าง: \"Te lo explico para que lo entiendas\""
+  "t": "Para que + subjunctive: จุดประสงค์",
+  "x": "ใช้ \"para que\" + subjunctive เพื่อบอกจุดประสงค์ของการกระทำ เมื่อประโยคที่สองมีประธานต่างจากประโยคแรก สูตร: ประธาน 1 + กริยา + \"para que\" + ประธาน 2 + present subjunctive ข้อผิดพลาดที่พบบ่อย: \"Te doy mi número para que me llamas\" ควรพูดว่า \"Te doy mi número para que me llames\" เคล็ดลับ: ถ้าประธานเดียวกันจะไม่มี \"que\": \"Estudio para aprobar\" ('ฉันเรียนเพื่อสอบผ่าน') แต่ \"Estudio para que mi madre esté feliz\" ตัวอย่าง: \"Te explico esto para que lo entiendas.\", \"Abro la ventana para que entre aire fresco.\""
  },
  "indicative-vs-subjunctive": {
-  "t": "Creer: indicative หรือ subjunctive",
-  "x": "หลัง \"creo que\" และ \"pienso que\" ให้ใช้ indicative หลัง \"no creo que\" ให้ใช้ subjunctive ตัวอย่าง: \"Creo que viene\" และ \"No creo que venga\""
+  "t": "Creer que (indicative) กับ no creer que",
+  "x": "หลังกริยาแสดงความเห็นในรูปบอกเล่า เช่น \"creer que\" และ \"pensar que\" ภาษาสเปนใช้ indicative เพราะเราบอกสิ่งที่เชื่อว่าจริง หลังรูปปฏิเสธเช่น \"no creo que\" จะเกิดความสงสัย จึงต้องใช้ subjunctive สูตร: \"creo que\" + indicative; \"no creo que\" + subjunctive ข้อผิดพลาดที่พบบ่อย: \"No creo que viene\" ควรพูดว่า \"No creo que venga\" เคล็ดลับ: คำว่า \"no\" คือตัวสลับ: ไม่มีใช้ indicative มีใช้ subjunctive ตัวอย่าง: \"Creo que viene, pero no creo que venga solo.\", \"Pienso que ellos tienen razón.\""
  },
  "imperative-clitics-affirmative": {
-  "t": "คำสั่งที่มีสรรพนามต่อท้าย",
-  "x": "ในคำสั่งรูปบอกเล่า ให้ต่อสรรพนามไว้ท้ายกริยา มักต้องมีเครื่องหมายเน้นเสียงเวลาเขียน ตัวอย่าง: \"Dímelo\" และ \"Siéntate\""
+  "t": "คำสั่งบอกเล่าที่สรรพนามติดท้ายกริยา",
+  "x": "ในคำสั่งบอกเล่า สรรพนามกรรมและสรรพนามสะท้อนจะติดท้ายกริยาและเขียนเป็นคำเดียว การเน้นเสียงยังอยู่ที่พยางค์เดิม จึงมักต้องใส่เครื่องหมายเน้นเสียง สูตร: คำสั่ง + \"me / te / se / nos\" + \"lo / la\" (กรรมรองก่อน แล้วกรรมตรง) ข้อผิดพลาดที่พบบ่อย: \"Dime lo ahora\" ควรพูดว่า \"Dímelo ahora\" เคล็ดลับ: การเน้นเสียงไม่ย้าย คำที่ยาวขึ้นจึงต้องมีเครื่องหมายเน้น: \"dime\" แต่ \"dímelo\" ตัวอย่าง: \"Dímelo ahora y siéntate aquí.\", \"Tengo una duda. Explícamela, por favor.\""
  },
  "imperative-clitics-negative": {
   "t": "คำสั่งปฏิเสธกับสรรพนาม",
-  "x": "ในคำสั่งปฏิเสธ ให้วางสรรพนามไว้หน้ากริยา และใช้รูป subjunctive ตัวอย่าง: \"No me lo digas\""
+  "x": "ในคำสั่งปฏิเสธ สรรพนามอยู่หน้ากริยาเป็นคำแยก และกริยาใช้รูป present subjunctive ไม่ใช่รูปคำสั่งบอกเล่า สูตร: \"no\" + สรรพนาม (กรรมรอง แล้วกรรมตรง) + subjunctive กับ tú: \"no me lo digas\"; กับ ustedes: \"no me lo digan\" ข้อผิดพลาดที่พบบ่อย: \"No dímelo\" ควรพูดว่า \"No me lo digas\" เคล็ดลับ: เทียบคู่นี้: \"Dímelo\" (ติดกัน มีเครื่องหมายเน้น) และ \"No me lo digas\" (แยกกัน ไม่มีเครื่องหมายเน้น) ตัวอย่าง: \"No me lo digas ni te lo lleves.\", \"Raúl, no se lo digas a nadie.\""
  },
  "imperative-ustedes": {
   "t": "คำสั่งสำหรับ ustedes",
-  "x": "เพื่อสั่งคนกลุ่ม ให้ใช้รูป \"ustedes\" ของ present subjunctive ตัวอย่าง: \"Pasen\" และ \"Siéntense\""
+  "x": "เมื่อสั่งคนหลายคน ให้ใช้รูป \"ustedes\" ของ present subjunctive (คนเดียวที่เรียกว่า \"usted\" ใช้รูป \"usted\" เอกพจน์) สูตร: กริยา -ar ลงท้าย \"-en\" ส่วนกริยา -er และ -ir ลงท้าย \"-an\"; ในคำสั่งบอกเล่าให้ติดสรรพนามไว้ท้ายกริยา ข้อผิดพลาดที่พบบ่อย: \"Chicos, lávate las manos\" ควรพูดว่า \"Chicos, lávense las manos\" เคล็ดลับ: คำสั่งปฏิเสธใช้รูปเดิม และสรรพนามย้ายมาไว้ข้างหน้า: \"no se sienten\" ตัวอย่าง: \"Pasen y siéntense, por favor.\", \"Niños, lávense las manos antes de comer.\""
  },
  "double-object-pronouns": {
-  "t": "สรรพนามกรรมสองตัวด้วยกัน",
-  "x": "เมื่อสรรพนามกรรมสองตัวมาด้วยกัน ตัวกรรมรองมาก่อน: \"me lo\", \"te la\", \"nos los\" ตัวอย่าง: \"Me lo dio\""
+  "t": "สรรพนามกรรมคู่: me lo, te la",
+  "x": "เมื่อประโยคมีสรรพนามกรรมสองตัว กรรมรอง (ให้ใคร) มาก่อน และกรรมตรง (อะไร) มาที่สอง ทั้งคู่อยู่หน้ากริยาที่ผันแล้ว สูตร: \"me / te / nos\" + \"lo / la / los / las\" + กริยา สรรพนามกรรมตรงต้องสอดคล้องกับสิ่งของ ไม่ใช่กับบุคคล ข้อผิดพลาดที่พบบ่อย: \"Lo me dio\" ควรพูดว่า \"Me lo dio\" เคล็ดลับ: จำว่า 'I ก่อน D' คือ กรรมรองก่อนกรรมตรง ตัวอย่าง: \"Mi mamá me lo dio ayer.\", \"El pastel es para ti. Mañana te lo traigo.\""
  },
  "se-lo-rule": {
-  "t": "Se หน้า lo, la, los, las",
-  "x": "เมื่อ \"le\" หรือ \"les\" อยู่หน้า \"lo\", \"la\", \"los\" หรือ \"las\" จะเปลี่ยนเป็น \"se\" ตัวอย่าง: \"Se lo expliqué\" ไม่ใช่ \"le lo expliqué\""
+  "t": "Le/les เป็น se ก่อน lo, la, los, las",
+  "x": "เมื่อ \"le\" หรือ \"les\" จะอยู่ติดหน้า \"lo\", \"la\", \"los\" หรือ \"las\" จะเปลี่ยนเป็น \"se\" เพื่อเลี่ยงเสียงคล้ายกันสองเสียง \"se\" นี้ไม่บอกจำนวนหรือเพศ ส่วน \"lo / la / los / las\" สอดคล้องกับสิ่งของ ไม่ใช่กับบุคคล สูตร: \"se\" + \"lo / la / los / las\" + กริยา ข้อผิดพลาดที่พบบ่อย: \"Le lo expliqué a mi jefe\" ควรพูดว่า \"Se lo expliqué a mi jefe\" เคล็ดลับ: เติม \"a ellos\" หรือ \"a mi jefe\" เมื่อต้องชี้ชัดว่าใครเป็นผู้รับ ตัวอย่าง: \"Se lo expliqué a mi jefe.\", \"Las llaves son de los vecinos y se las devolví.\""
  },
  "se-accidental": {
-  "t": "เหตุไม่ตั้งใจด้วย se me",
-  "x": "ใช้ \"se\" กับ \"me\", \"te\", \"le\", \"nos\" หรือ \"les\" กับเหตุที่เกิดขึ้นโดยไม่ตั้งใจ กริยาสอดคล้องกับสิ่งของ ไม่ใช่คน ตัวอย่าง: \"Se me cayó el vaso\""
+  "t": "Se me + เหตุการณ์ที่ไม่ได้ตั้งใจ",
+  "x": "ใช้ \"se\" กับ \"me / te / le / nos / les\" และกริยาบุรุษที่สาม สำหรับอุบัติเหตุหรือเรื่องที่เกิดขึ้นเอง ราวกับไม่ใช่ความผิดของเรา สิ่งของเป็นประธาน กริยาจึงสอดคล้องกับสิ่งนั้น ส่วนบุคคลปรากฏเฉพาะในสรรพนาม สูตร: \"se\" + สรรพนามกรรมรอง + กริยา + สิ่งของ ข้อผิดพลาดที่พบบ่อย: \"Se me olvidé el paraguas\" ควรพูดว่า \"Se me olvidó el paraguas\" เคล็ดลับ: สิ่งของพหูพจน์ใช้กริยาพหูพจน์: \"Se me cayeron las llaves\" ตัวอย่าง: \"Se me cayó el vaso y se me olvidó el paraguas.\", \"Se nos acabó la leche.\""
  },
  "passive-se": {
-  "t": "ประโยคถูกกระทำด้วย se",
-  "x": "ใช้ \"se\" กับกริยาเพื่อบอกสิ่งที่ถูกทำโดยไม่ระบุว่าใครทำ กริยาสอดคล้องกับสิ่งของ ตัวอย่าง: \"Se vende casa\" และ \"Se venden casas\""
+  "t": "Passive se: สิ่งที่ถูกทำ ไม่ใช่ใครทำ",
+  "x": "ใช้ \"se\" กับกริยาบุรุษที่สาม เพื่อบอกสิ่งที่ถูกทำหรือถูกขายโดยไม่ระบุผู้กระทำ เช่นในป้ายและข้อเท็จจริงทั่วไป กริยาสอดคล้องกับสิ่งของ จึงเป็นเอกพจน์หรือพหูพจน์ สูตร: \"se\" + กริยา (บุรุษที่สาม เอกพจน์หรือพหูพจน์) + สิ่งของ ข้อผิดพลาดที่พบบ่อย: \"Se vende casas\" ควรพูดว่า \"Se venden casas\" เคล็ดลับ: ดูที่คำนาม: สิ่งเดียวคือ \"se vende una casa\" หลายสิ่งคือ \"se venden casas\" ตัวอย่าง: \"Aquí se habla español y se venden frutas.\", \"Las entradas se compran en la taquilla.\""
  },
  "impersonal-se": {
-  "t": "Se แบบไร้ประธาน",
-  "x": "ใช้ \"se\" กับกริยาเอกพจน์เพื่อพูดถึงคนโดยทั่วไป โดยไม่มีประธานเฉพาะ ตัวอย่าง: \"Se puede entrar\""
+  "t": "Impersonal se: คนทั่วไป",
+  "x": "ใช้ \"se\" กับกริยาเอกพจน์เพื่อพูดถึงคนทั่วไป ('เรา' 'ผู้คน' 'คุณ') โดยไม่มีประธานเฉพาะ สูตร: \"se\" + กริยาบุรุษที่สามเอกพจน์ + กริยาวิเศษณ์ infinitive หรือ \"a\" + บุคคล ข้อผิดพลาดที่พบบ่อย: \"En esta oficina se trabajan mucho\" ควรพูดว่า \"En esta oficina se trabaja mucho\" เคล็ดลับ: ไม่มีคำนามให้สอดคล้อง กริยาจึงเป็นเอกพจน์เสมอ: \"se puede entrar\", \"se vive bien\" ตัวอย่าง: \"En México se come muy bien.\", \"Se vive bien aquí.\""
  },
  "passive-ser-intro": {
-  "t": "ประโยคถูกกระทำด้วย ser",
-  "x": "เพื่อบอกว่าสิ่งหนึ่งถูกกระทำ ให้ใช้ \"ser\" กับ participle ซึ่งสอดคล้องกับนาม ตัวอย่าง: \"La casa fue construida\""
+  "t": "Passive ด้วย ser + participle",
+  "x": "passive แบบ \"ser\" บอกว่าอะไรเกิดขึ้นกับสิ่งหนึ่ง โดยเน้นการกระทำก่อน ไม่เน้นว่าใครทำ พบบ่อยในงานเขียนและข่าว สูตร: \"ser\" (ทุกกาล) + participle + \"por\" + ผู้กระทำ (ไม่บังคับ) participle ต้องสอดคล้องกับประธานทั้งเพศและพจน์ ข้อผิดพลาดที่พบบ่อย: \"Las fotos fueron tomado\" ควรพูดว่า \"Las fotos fueron tomadas\" เคล็ดลับ: participle ทำหน้าที่เหมือนคุณศัพท์ จึงต้องปรับให้ตรงกัน ตัวอย่าง: \"La casa fue construida en 1990.\", \"La novela fue escrita por una autora famosa.\""
  },
  "llevar-gerund": {
-  "t": "Llevar กับ gerund",
-  "x": "ใช้ \"llevar\" กับสำนวนบอกเวลาและ gerund เพื่อบอกว่าทำสิ่งหนึ่งมานานเท่าไร ตัวอย่าง: \"Llevo un año estudiando\""
+  "t": "Llevar + ระยะเวลา + gerund: นานเท่าไร",
+  "x": "ใช้ \"llevar\" กับคำบอกเวลาและ gerund (รูปที่ลงท้าย -ando หรือ -iendo) เพื่อบอกว่าบางสิ่งดำเนินมานานเท่าไรจนถึงตอนนี้ ภาษาสเปนใช้ปัจจุบัน ส่วนภาษาอังกฤษใช้ 'have been -ing' สูตร: \"llevar\" (ปัจจุบัน) + ระยะเวลา + gerund ข้อผิดพลาดที่พบบ่อย: \"Estoy estudiando español por tres años\" ควรพูดว่า \"Llevo tres años estudiando español\" เคล็ดลับ: ผัน \"llevar\" เท่านั้น ส่วน gerund ไม่เปลี่ยนรูป ตัวอย่าง: \"Llevo tres años estudiando español.\", \"Mi hermana lleva dos horas esperando el autobús.\""
  },
  "seguir-gerund": {
-  "t": "Seguir กับ gerund",
-  "x": "ใช้ \"seguir\" กับ gerund เพื่อบอกว่าการกระทำยังดำเนินต่อไป ตัวอย่าง: \"Sigo trabajando\" หมายถึง \"I am still working\""
+  "t": "Seguir + gerund: ยังคงทำอยู่",
+  "x": "ใช้ \"seguir\" กับ gerund (รูปที่ลงท้าย -ando หรือ -iendo) เพื่อบอกว่าการกระทำยังดำเนินต่อและไม่ได้หยุด สูตร: \"seguir\" ที่ผันแล้ว + gerund ในปัจจุบัน \"seguir\" เปลี่ยน e เป็น i ยกเว้น nosotros: \"sigo, sigues, sigue, seguimos, siguen\" ข้อผิดพลาดที่พบบ่อย: \"Sigo trabajar\" ควรพูดว่า \"Sigo trabajando\" เคล็ดลับ: นึกถึง 'still' หรือ 'keep on' ในภาษาอังกฤษ; \"todavía\" ช่วยเน้นได้ ตัวอย่าง: \"Sigo trabajando en el mismo lugar.\", \"Aunque es tarde, los niños siguen jugando.\""
  },
  "soler-volver-a": {
-  "t": "Soler และ volver a",
-  "x": "ใช้ \"soler\" กับกริยารูปรากฐานสำหรับสิ่งที่ทำเป็นประจำ ใช้ \"volver a\" กับกริยารูปรากฐานสำหรับการทำซ้ำ ตัวอย่าง: \"Suelo caminar\" และ \"Vuelvo a llamar\""
+  "t": "Soler และ volver a + infinitive",
+  "x": "ใช้ \"soler\" กับ infinitive สำหรับสิ่งที่ทำเป็นปกติ และ \"volver a\" กับ infinitive สำหรับการทำอะไรซ้ำอีกครั้ง \"Soler\" เปลี่ยน o เป็น ue ยกเว้น nosotros: \"solemos\" สูตร: \"soler\" + infinitive; \"volver\" + \"a\" + infinitive ข้อผิดพลาดที่พบบ่อย: \"Vuelvo llamar\" ควรพูดว่า \"Vuelvo a llamar\" เคล็ดลับ: \"volver a\" แปลว่า 'อีกครั้ง' อยู่แล้ว จึงไม่ต้องเติม \"otra vez\" หรือ \"de nuevo\" ตัวอย่าง: \"Suelo caminar al trabajo.\", \"Ayer volví a llamar a mi amiga.\""
  },
  "deber-deber-de": {
-  "t": "Deber และ deber de",
-  "x": "ใช้ \"deber\" กับกริยารูปรากฐานเพื่อบอกหน้าที่ ใช้ \"deber de\" กับกริยารูปรากฐานเพื่อเดา ตัวอย่าง: \"Debes dormir\" และ \"Debe de estar cansado\""
+  "t": "Deber กับ deber de: หน้าที่หรือการเดา",
+  "x": "\"Deber\" + infinitive แสดงหน้าที่หรือคำแนะนำ ส่วน \"deber de\" + infinitive แสดงการคาดเดาหรือความน่าจะเป็น สูตร: \"deber\" + infinitive = 'ควร / ต้อง'; \"deber de\" + infinitive = 'คง (น่าจะ)' ข้อผิดพลาดที่พบบ่อย: \"Debes de dormir más\" เมื่อให้คำแนะนำ ควรพูดว่า \"Debes dormir más\" เคล็ดลับ: \"de\" ที่เพิ่มมาเติมความหมาย 'น่าจะ' ในภาษาพูดคนจำนวนมากใช้ \"deber\" แทนทั้งสองแบบ แต่การแยกกันชัดเจนที่สุด ตัวอย่าง: \"Debes dormir más.\", \"Debe de estar cansado.\""
  },
  "comparatives-irregular": {
-  "t": "ขั้นกว่าไม่ปกติ",
-  "x": "ขั้นกว่าสี่คำไม่ปกติ: \"mejor\" (ดีกว่า), \"peor\" (แย่กว่า), \"mayor\" (แก่กว่า) และ \"menor\" (เด็กกว่า) ไม่ใช้ \"más\" นำหน้า"
+  "t": "Comparative ไม่ปกติ: mejor, peor, mayor, menor",
+  "x": "คุณศัพท์สี่คำมีรูป comparative เฉพาะของตัวเอง จึงไม่ใช้ \"más\" กับคำเหล่านี้: \"mejor\" ('ดีกว่า'), \"peor\" ('แย่กว่า'), \"mayor\" ('อายุมากกว่า') และ \"menor\" ('อายุน้อยกว่า') สูตร: \"mejor / peor / mayor / menor\" + \"que\" + สิ่งที่เปรียบเทียบ; พหูพจน์เติม -es: \"mejores amigos\" ข้อผิดพลาดที่พบบ่อย: \"más mejor\" ควรพูดว่า \"mejor\" เคล็ดลับ: \"mayor\" และ \"menor\" ส่วนใหญ่ใช้กับอายุ; สำหรับขนาดใช้ \"más grande\" และ \"más pequeño\" ตัวอย่าง: \"Mi hermano es mayor que yo, pero mi hermana es menor.\", \"Esta pizza es mejor que la de ayer.\""
  },
  "adjective-position": {
-  "t": "ตำแหน่งและรูปสั้นของคุณศัพท์",
-  "x": "หน้านามเพศชายเอกพจน์ \"bueno\" และ \"malo\" จะเป็น \"buen\" และ \"mal\" หน้านามเอกพจน์ใด ๆ \"grande\" จะเป็น \"gran\" และหมายถึง \"great\" ตัวอย่าง: \"un buen amigo\", \"una gran ciudad\""
+  "t": "ตำแหน่งคุณศัพท์: buen, mal, gran",
+  "x": "หน้าคำนามเพศชายเอกพจน์ \"bueno\" และ \"malo\" ตัด -o ท้ายคำเป็น \"buen\" และ \"mal\" หน้าคำนามเอกพจน์ใดก็ได้ \"grande\" เป็น \"gran\" และแปลว่า 'ยิ่งใหญ่' หรือ 'น่าประทับใจ' ไม่ใช่ 'ใหญ่' สูตร: \"buen / mal\" + นามเพศชาย; \"gran\" + นามเอกพจน์ ข้อผิดพลาดที่พบบ่อย: \"un bueno amigo\" ควรพูดว่า \"un buen amigo\" เคล็ดลับ: หลังคำนามจะกลับเป็นรูปเต็ม และ \"grande\" หมายถึงขนาด: \"una ciudad grande\" คือเมืองใหญ่ \"una gran ciudad\" คือเมืองที่ยิ่งใหญ่ ตัวอย่าง: \"Es un buen amigo y vive en una gran ciudad.\", \"Fue un mal día.\""
  },
  "relative-quien-donde": {
-  "t": "สรรพนามสัมพันธ์ quien, donde, lo que",
-  "x": "ใช้ \"quien\" กับคน \"donde\" กับสถานที่ และ \"lo que\" กับความคิดหรือสิ่งโดยทั่วไป ตัวอย่าง: \"La mujer con quien hablé\""
+  "t": "สรรพนามเชื่อม: quien, donde, lo que",
+  "x": "สรรพนามเชื่อมใช้เชื่อมสองความคิด ใช้ \"quien\" กับบุคคล มักอยู่หลังบุพบท \"donde\" กับสถานที่ และ \"lo que\" กับความคิดหรือสิ่งโดยรวม สูตร: นาม + \"con quien / donde\" + อนุประโยค; \"lo que\" + กริยา ข้อผิดพลาดที่พบบ่อย: \"No entiendo que dices\" ควรพูดว่า \"No entiendo lo que dices\" เคล็ดลับ: \"lo que\" แปลว่า 'สิ่งที่' และเมื่อหมายถึงหลายคนให้ใช้ \"quienes\" ตัวอย่าง: \"La mujer con quien hablé es mi vecina.\", \"Esta es la ciudad donde nací.\""
  },
  "lo-neutral": {
-  "t": "Lo กับคุณศัพท์",
-  "x": "ใช้ \"lo\" กับคุณศัพท์เพศชายเอกพจน์เพื่อพูดถึงแนวคิดโดยทั่วไป ตัวอย่าง: \"Lo importante\" หมายถึง \"the important thing\""
+  "t": "Lo + คุณศัพท์: สิ่งที่...",
+  "x": "\"Lo\" หน้าคุณศัพท์ทำให้กลายเป็นความคิดนามธรรม คือ 'สิ่งที่...' หรือ 'ส่วนที่...' คุณศัพท์คงเป็นเพศชายเอกพจน์ สูตร: \"lo\" + คุณศัพท์เพศชายเอกพจน์ + \"es\" / \"fue\"; และ \"lo\" + คุณศัพท์ + \"que\" แปลว่า 'ช่าง...': \"lo difícil que es\" โดยคุณศัพท์ต้องสอดคล้อง: \"lo altas que son\" ข้อผิดพลาดที่พบบ่อย: \"La importante es descansar\" ควรพูดว่า \"Lo importante es descansar\" เคล็ดลับ: นึกถึง 'สิ่งที่ ___': \"lo mejor\" คือ 'สิ่งที่ดีที่สุด' \"lo malo\" คือ 'สิ่งที่เลว' ตัวอย่าง: \"Lo importante es descansar.\", \"Lo bueno es que nadie salió herido.\""
  },
  "si-real-conditions": {
-  "t": "เงื่อนไขจริงด้วย si",
-  "x": "สำหรับเงื่อนไขที่น่าจะเป็นไปได้ ให้ใช้ \"si\" กับปัจจุบัน ผลลัพธ์เป็นปัจจุบันหรืออนาคต ตัวอย่าง: \"Si llueve, nos quedamos\""
+  "t": "Si + ปัจจุบัน: เงื่อนไขที่เป็นไปได้จริง",
+  "x": "สำหรับเงื่อนไขที่น่าจะเป็นไปได้ ใช้ \"si\" ตามด้วย present indicative ผลลัพธ์อยู่ในปัจจุบัน (นิสัยหรือความจริงทั่วไป) อนาคต หรือคำสั่ง สูตร: \"si\" + ปัจจุบัน, + ปัจจุบัน / อนาคต / คำสั่ง ข้อผิดพลาดที่พบบ่อย: \"Si lloverá, nos quedamos en casa\" ควรพูดว่า \"Si llueve, nos quedamos en casa\" เคล็ดลับ: ในรูปแบบนี้ห้ามใช้อนาคตหลัง \"si\" ภาษาอังกฤษก็เหมือนกัน คือ 'if it rains' ไม่ใช่ 'if it will rain' ตัวอย่าง: \"Si llueve, nos quedamos en casa.\", \"Si no estudias, no pasarás el examen.\""
  },
  "si-hypothetical": {
-  "t": "สถานการณ์สมมติด้วย si",
-  "x": "สำหรับสถานการณ์ที่ไม่น่าเป็นไปได้หรือสมมติ ให้ใช้ \"si\" กับ imperfect subjunctive และใช้ conditional ในส่วนผลลัพธ์ ตัวอย่าง: \"Si tuviera tiempo, viajaría\""
+  "t": "Si + imperfect subjunctive: สถานการณ์สมมุติ",
+  "x": "สำหรับสถานการณ์ที่ไม่น่าจะเป็นไปได้หรือสมมุติ ใช้ \"si\" กับ imperfect subjunctive และให้ผลลัพธ์อยู่ใน conditional สูตร: \"si\" + imperfect subjunctive (รูป -ra เช่น \"tuviera\" หรือ \"fueras\") + conditional (เช่น \"viajaría\") ข้อผิดพลาดที่พบบ่อย: \"Si tendría tiempo, viajaría\" ควรพูดว่า \"Si tuviera tiempo, viajaría\" เคล็ดลับ: conditional ไม่อยู่หลัง \"si\" แต่อยู่เฉพาะในประโยคผลลัพธ์ เหมือน 'if I had..., I would...' ในภาษาอังกฤษ ตัวอย่าง: \"Si tuviera tiempo, viajaría más.\", \"Si tú fueras presidente, ¿qué cambiarías?\""
  },
  "por-para-contrast": {
-  "t": "Por หรือ para",
-  "x": "ใช้ \"por\" กับเหตุ การขอบคุณ และการแลกเปลี่ยน ใช้ \"para\" กับผู้รับและกำหนดเวลา ตัวอย่าง: \"Es para ti\" และ \"Gracias por todo\""
+  "t": "Por กับ para: สาเหตุ ผู้รับ กำหนดเวลา",
+  "x": "\"Por\" บอกสาเหตุหรือเหตุผล การขอบคุณ และการแลกเปลี่ยน ('แลกกับ') ส่วน \"Para\" บอกผู้รับสิ่งของและกำหนดเวลา สูตร: \"gracias por\" + เหตุผล; \"por\" + สาเหตุหรือราคา; \"para\" + บุคคล; \"para\" + วันที่ ข้อผิดพลาดที่พบบ่อย: \"Necesito el informe por el viernes\" ควรพูดว่า \"Necesito el informe para el viernes\" เคล็ดลับ: \"por\" มองย้อนไปที่เหตุผล ('เพราะ'); \"para\" มองไปข้างหน้าที่เป้าหมาย ('สำหรับ') ตัวอย่าง: \"Lo hice por ti, pero es para mi mamá.\", \"Muchas gracias por tu ayuda.\""
  },
  "verb-preposition-pairs": {
-  "t": "กริยาที่ตามด้วยบุพบทคงที่",
-  "x": "กริยาบางตัวต้องตามด้วยบุพบทเฉพาะเสมอ: \"soñar con\", \"pensar en\", \"depender de\" ให้เรียนกริยากับบุพบทไปพร้อมกัน"
+  "t": "กริยาที่ใช้กับบุพบทตายตัว",
+  "x": "กริยาภาษาสเปนจำนวนมากใช้กับบุพบทที่ตายตัวเสมอ และมักต่างจากภาษาอังกฤษ สูตร: \"soñar con\", \"pensar en\", \"depender de\", \"casarse con\", \"confiar en\" ข้อผิดพลาดที่พบบ่อย: \"Sueño de viajar\" ควรพูดว่า \"Sueño con viajar\" เคล็ดลับ: จำกริยาและบุพบทเป็นก้อนเดียวกัน: \"pensar en\" คือ 'คิดถึง' และ \"depender de\" คือ 'ขึ้นอยู่กับ' จึงไม่ควรแปลบุพบททีละคำ ตัวอย่าง: \"Pienso en ti.\", \"Sueño con viajar y dependo de mi familia.\""
  },
  "aunque-indicative": {
-  "t": "Aunque กับข้อเท็จจริง",
-  "x": "ใช้ \"aunque\" กับ indicative เมื่อกล่าวข้อเท็จจริงที่คุณรู้ว่าจริง ตัวอย่าง: \"Aunque estoy cansado, sigo trabajando\""
+  "t": "Aunque + indicative: ข้อเท็จจริง",
+  "x": "ใช้ \"aunque\" ('แม้ว่า') กับ indicative เมื่อบอกข้อเท็จจริงที่เรารู้ว่าจริง และเพียงเพิ่มความขัดแย้ง สูตร: \"aunque\" + indicative (ทุกกาล) + ประโยคหลัก ข้อผิดพลาดที่พบบ่อย: \"Aunque esté cansado, sigo trabajando\" เมื่อรู้ว่าเหนื่อยจริง ควรพูดว่า \"Aunque estoy cansado, sigo trabajando\" เคล็ดลับ: ข้อเท็จจริงที่รู้ใช้ indicative; สิ่งที่ไม่รู้หรือสมมุติใช้ subjunctive ตัวอย่าง: \"Aunque estoy cansado, sigo trabajando.\", \"Aunque el examen fue difícil, todos aprobaron.\""
  },
  "reported-simple": {
-  "t": "การเล่าสิ่งที่คนอื่นพูด",
-  "x": "เพื่อเล่าสิ่งที่คนอื่นพูด ให้ใช้ \"dijo que\" และเลื่อนกริยาไปเป็นอดีต ตัวอย่าง: \"Ana dijo: Estoy cansada\" เป็น \"Ana dijo que estaba cansada\""
+  "t": "Reported speech ด้วย dijo que",
+  "x": "หากต้องการเล่าสิ่งที่ใครพูด ให้ใช้ \"dijo que\" ตามด้วยกริยาที่ถอยเวลาไปในอดีต สรรพนามและบุรุษก็เปลี่ยนด้วย สูตร: ปัจจุบันเป็น imperfect (\"estoy\" เป็น \"estaba\"), \"voy a\" เป็น \"iba a\" และ \"puedo\" เป็น \"podía\" ข้อผิดพลาดที่พบบ่อย: \"Ana dijo que estar cansada\" ควรพูดว่า \"Ana dijo que estaba cansada\" เคล็ดลับ: ภาษาสเปนไม่ใช้เครื่องหมายคำพูดตรงนี้ ใช้แค่ \"que\" + กริยาที่เปลี่ยนเวลา ตัวอย่าง: \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
   "t": "คำถามในประโยค",

@@ -360,124 +360,124 @@
   "x": "\"me alegra que\"、\"lamento que\"、\"siento que\"、\"me molesta que\" のような感情を表す表現の後では、主語が変わるときに接続法を使います。感情は主節にあり、接続法の動詞はその原因を表します。公式：感情表現 + \"que\" + 接続法。よくある間違い：\"Me alegra que estás aquí\"。正しくは \"Me alegra que estés aquí\"。ヒント：主語が同じなら不定詞を使います：\"Me alegra estar aquí\"。例文：\"Me alegra que estés aquí.\"、\"Lamento que ustedes no puedan venir a la boda.\"、\"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
-  "t": "疑いのあとの接続法",
-  "x": "\"dudo que\"や\"no creo que\"など、疑いや否定を表す表現のあとは接続法を使います。例:\"Dudo que llegue\"。"
+  "t": "疑いと否定の後の接続法",
+  "x": "疑いや否定を表す表現の後では接続法を使います。その内容を事実ではなく不確かなこととして示すからです。公式：\"dudo que\" / \"no creo que\" / \"no estoy seguro de que\" + 接続法現在（-ar 動詞は -e の語尾、-er・-ir 動詞は -a の語尾）。よくある間違い：\"Dudo que viene\"。正しくは \"Dudo que venga\"。ヒント：\"creo que\" は確信を表すので直説法を取ります。\"no\" を付けると疑いが生まれ、接続法が現れます。例：\"Dudo que llegue a tiempo.\"、\"No creo que ellos vengan hoy.\""
  },
  "subj-impersonal": {
-  "t": "非人称表現のあとの接続法",
-  "x": "\"es importante que\"、\"es mejor que\"、\"es posible que\"などの表現のあとは接続法を使います。例:\"Es mejor que vayas\"。"
+  "t": "非人称表現の後の接続法",
+  "x": "意見・必要・可能性を表す非人称表現の後で、\"que\" の後に新しい主語が来るときは接続法を使います。公式：\"es importante / es mejor / es posible / es necesario\" + \"que\" + 接続法現在。よくある間違い：\"Es mejor que vas\"。正しくは \"Es mejor que vayas\"。ヒント：新しい主語がなければ、一般的な考えには不定詞を使います（\"Es importante estudiar\"）。特定の人には \"que\" + 接続法です。例：\"Es importante que estudies todos los días.\"、\"Es posible que mañana haga más frío.\""
  },
  "subj-recommend": {
-  "t": "勧めるときの接続法",
-  "x": "\"recomendar\"、\"pedir\"、\"sugerir\"などの動詞のあとは、\"que\"と接続法を使います。例:\"Te recomiendo que leas este libro\"。"
+  "t": "勧める・頼む・提案する動詞の後の接続法",
+  "x": "影響を与える動詞（勧める・頼む・提案する）の後には \"que\" と接続法現在が続きます。他の人に何かをしてほしいからです。公式：主語1 + \"recomiendo / pido / sugiero\" +（代名詞）+ \"que\" + 接続法の主語2。よくある間違い：\"Te recomiendo que lees este libro\"。正しくは \"Te recomiendo que leas este libro\"。ヒント：主語が2つなら \"que\" + 接続法、主語が1つなら不定詞だけです：\"Recomiendo leer este libro\"。例：\"Te recomiendo que leas este libro.\"、\"Les pedimos que apaguen sus teléfonos.\""
  },
  "subj-irregular-forms": {
-  "t": "不規則な接続法の形",
-  "x": "接続法現在が不規則な動詞が、よく使うものに6つあります。\"sea\"(ser)、\"esté\"(estar)、\"vaya\"(ir)、\"sepa\"(saber)、\"haya\"(haber)、\"dé\"(dar)。"
+  "t": "接続法現在の不規則形：sea, esté, vaya…",
+  "x": "よく使う6つの動詞は、接続法現在で規則変化に従いません。公式：\"ser\" は \"sea\"、\"estar\" は \"esté\"、\"ir\" は \"vaya\"、\"saber\" は \"sepa\"、\"haber\" は \"haya\"、\"dar\" は \"dé\" になります。他の人称も同じ語幹を保ちます：\"seas\"、\"estés\"、\"vayas\"、\"sepas\"、\"den\"。よくある間違い：\"Espero que tú sabes la dirección\"。正しくは \"Espero que tú sepas la dirección\"。ヒント：\"dé\" は \"de\"（「〜の」）と区別するためアクセントを残します。例：\"Quiero que ustedes vayan a mi casa.\"、\"Ojalá que seas feliz.\""
  },
  "subj-cuando-future": {
-  "t": "cuandoと接続法",
-  "x": "\"cuando\"がまだ起きていない未来の出来事を指すときは、接続法を使います。例:\"Cuando llegue, te llamo\"。"
+  "t": "Cuando + 接続法：未来の出来事",
+  "x": "\"cuando\" がまだ起きていない未来の出来事を指すときは、接続法現在を使います。主節はたいてい未来形か命令です。公式：\"cuando\" + 接続法現在、+ 未来形 / \"ir a\" / 命令。よくある間違い：\"Cuando llego a casa, te llamaré\"。正しくは \"Cuando llegue a casa, te llamaré\"。ヒント：英語は現在形（「when I get home」）ですが、スペイン語は接続法が必要です。習慣には直説法を使います：\"Cuando llego, siempre cocino\"。例：\"Cuando llegue a casa, te llamaré.\"、\"Te avisaremos cuando lleguen los resultados.\""
  },
  "subj-para-que": {
-  "t": "para queで目的を表す",
-  "x": "もう一方の節の主語が違うとき、動作の目的は\"para que\"と接続法で表します。例:\"Te lo explico para que lo entiendas\"。"
+  "t": "Para que + 接続法：目的",
+  "x": "2つ目の節の主語が1つ目と異なるとき、行為の目的を表すには \"para que\" + 接続法を使います。公式：主語1 + 動詞 + \"para que\" + 主語2 + 接続法現在。よくある間違い：\"Te doy mi número para que me llamas\"。正しくは \"Te doy mi número para que me llames\"。ヒント：主語が同じなら \"que\" は付きません：\"Estudio para aprobar\"（「合格するために勉強する」）。ただし \"Estudio para que mi madre esté feliz\"。例：\"Te explico esto para que lo entiendas.\"、\"Abro la ventana para que entre aire fresco.\""
  },
  "indicative-vs-subjunctive": {
-  "t": "Creer:直説法か接続法か",
-  "x": "\"creo que\"や\"pienso que\"のあとは直説法を使います。\"no creo que\"のあとは接続法を使います。例:\"Creo que viene\"、\"No creo que venga\"。"
+  "t": "Creer que（直説法）と no creer que",
+  "x": "\"creer que\" や \"pensar que\" のような肯定の意見動詞の後では、本当だと思うことを述べるので直説法を使います。\"no creo que\" のような否定の後では疑いが生じ、接続法が必要です。公式：\"creo que\" + 直説法；\"no creo que\" + 接続法。よくある間違い：\"No creo que viene\"。正しくは \"No creo que venga\"。ヒント：\"no\" がスイッチです。なければ直説法、あれば接続法。例：\"Creo que viene, pero no creo que venga solo.\"、\"Pienso que ellos tienen razón.\""
  },
  "imperative-clitics-affirmative": {
-  "t": "代名詞が付く命令",
-  "x": "肯定命令では、代名詞を動詞の末尾に付けます。書くときにアクセント記号が必要になることが多いです。例:\"Dímelo\"、\"Siéntate\"。"
+  "t": "代名詞がつく肯定命令",
+  "x": "肯定命令では、目的語代名詞と再帰代名詞が動詞の末尾に付き、1語として書かれます。強勢は同じ音節に残るので、アクセント符号が必要になることが多くあります。公式：命令 + \"me / te / se / nos\" + \"lo / la\"（間接目的語が先、直接目的語が後）。よくある間違い：\"Dime lo ahora\"。正しくは \"Dímelo ahora\"。ヒント：強勢は動かないので、長い語にはアクセントが付きます：\"dime\" ですが \"dímelo\"。例：\"Dímelo ahora y siéntate aquí.\"、\"Tengo una duda. Explícamela, por favor.\""
  },
  "imperative-clitics-negative": {
-  "t": "代名詞を使う否定命令",
-  "x": "否定命令では、代名詞を動詞の前に置き、接続法の形を使います。例:\"No me lo digas\"。"
+  "t": "代名詞がつく否定命令",
+  "x": "否定命令では、代名詞は動詞の前に別の語として置かれ、動詞は肯定命令ではなく接続法現在の形になります。公式：\"no\" + 代名詞（間接、直接の順）+ 接続法。tú なら：\"no me lo digas\"、ustedes なら：\"no me lo digan\"。よくある間違い：\"No dímelo\"。正しくは \"No me lo digas\"。ヒント：対で比べましょう：\"Dímelo\"（くっつき、アクセントあり）と \"No me lo digas\"（分かれ、アクセントなし）。例：\"No me lo digas ni te lo lleves.\"、\"Raúl, no se lo digas a nadie.\""
  },
  "imperative-ustedes": {
-  "t": "ustedesへの命令",
-  "x": "複数の相手への命令には、接続法現在の\"ustedes\"の形を使います。例:\"Pasen\"、\"Siéntense\"。"
+  "t": "ustedes に対する命令",
+  "x": "複数の人に命令するには、接続法現在の \"ustedes\" の形を使います（\"usted\" で呼ぶ1人には単数の \"usted\" の形です）。公式：-ar 動詞は \"-en\"、-er・-ir 動詞は \"-an\" で終わります。肯定命令では代名詞を末尾に付けます。よくある間違い：\"Chicos, lávate las manos\"。正しくは \"Chicos, lávense las manos\"。ヒント：否定命令では同じ形のまま、代名詞が前に出ます：\"no se sienten\"。例：\"Pasen y siéntense, por favor.\"、\"Niños, lávense las manos antes de comer.\""
  },
  "double-object-pronouns": {
-  "t": "目的語代名詞が2つ並ぶとき",
-  "x": "目的語代名詞が2つ並ぶときは、間接目的語を先に置きます:\"me lo\"、\"te la\"、\"nos los\"。例:\"Me lo dio\"。"
+  "t": "二重目的語代名詞：me lo, te la",
+  "x": "文に目的語代名詞が2つあるとき、間接（誰に）が先、直接（何を）が後で、どちらも活用した動詞の前に置きます。公式：\"me / te / nos\" + \"lo / la / los / las\" + 動詞。直接目的語代名詞は人ではなく物に一致します。よくある間違い：\"Lo me dio\"。正しくは \"Me lo dio\"。ヒント：「I は D の前」と覚えましょう。間接が直接の前です。例：\"Mi mamá me lo dio ayer.\"、\"El pastel es para ti. Mañana te lo traigo.\""
  },
  "se-lo-rule": {
-  "t": "lo, la, los, lasの前のse",
-  "x": "\"le\"や\"les\"が\"lo\"、\"la\"、\"los\"、\"las\"の前に来ると、\"se\"に変わります。例:\"Se lo expliqué\"。\"le lo expliqué\"とは言いません。"
+  "t": "Le/les は lo, la, los, las の前で se になる",
+  "x": "\"le\" や \"les\" が \"lo\"、\"la\"、\"los\"、\"las\" の直前に来るときは \"se\" に変わり、似た音が2つ続くのを避けます。この \"se\" は数も性も示さず、\"lo / la / los / las\" は人ではなく物に一致します。公式：\"se\" + \"lo / la / los / las\" + 動詞。よくある間違い：\"Le lo expliqué a mi jefe\"。正しくは \"Se lo expliqué a mi jefe\"。ヒント：誰が受け取るかをはっきりさせたいときは \"a ellos\" や \"a mi jefe\" を加えます。例：\"Se lo expliqué a mi jefe.\"、\"Las llaves son de los vecinos y se las devolví.\""
  },
  "se-accidental": {
-  "t": "se meで偶然の出来事",
-  "x": "うっかり起きたことには、\"se\"と\"me\"、\"te\"、\"le\"、\"nos\"、\"les\"を使います。動詞は人ではなく、ものに一致します。例:\"Se me cayó el vaso\"。"
+  "t": "Se me + 意図しない出来事",
+  "x": "事故や、自分のせいではないかのように起きたことには、\"se\" に \"me / te / le / nos / les\" と3人称の動詞を使います。物が主語なので動詞はそれに一致し、人は代名詞にだけ現れます。公式：\"se\" + 間接目的語代名詞 + 動詞 + 物。よくある間違い：\"Se me olvidé el paraguas\"。正しくは \"Se me olvidó el paraguas\"。ヒント：物が複数なら動詞も複数です：\"Se me cayeron las llaves\"。例：\"Se me cayó el vaso y se me olvidó el paraguas.\"、\"Se nos acabó la leche.\""
  },
  "passive-se": {
-  "t": "seを使う受け身",
-  "x": "\"se\"と動詞で、誰がしたかを言わずに、されたことを表します。動詞はものに一致します。例:\"Se vende casa\"、\"Se venden casas\"。"
+  "t": "受け身の se：誰がではなく何がされるか",
+  "x": "看板や一般的な事実のように、誰がするかを言わずに、されること・売られることを表すには、\"se\" と3人称の動詞を使います。動詞は物に一致するので、単数にも複数にもなります。公式：\"se\" + 動詞（3人称、単数または複数）+ 物。よくある間違い：\"Se vende casas\"。正しくは \"Se venden casas\"。ヒント：名詞を見ましょう。1つなら \"se vende una casa\"、複数なら \"se venden casas\" です。例：\"Aquí se habla español y se venden frutas.\"、\"Las entradas se compran en la taquilla.\""
  },
  "impersonal-se": {
-  "t": "非人称のse",
-  "x": "\"se\"と単数形の動詞で、特定の主語を立てずに、一般の人々について話します。例:\"Se puede entrar\"。"
+  "t": "非人称の se：一般の人々",
+  "x": "特定の主語なしで一般の人々（「人は」「みんな」「あなた」）について話すには、\"se\" と単数の動詞を使います。公式：\"se\" + 3人称単数の動詞 + 副詞、不定詞、または \"a\" + 人。よくある間違い：\"En esta oficina se trabajan mucho\"。正しくは \"En esta oficina se trabaja mucho\"。ヒント：一致する名詞がないので、動詞は単数のままです：\"se puede entrar\"、\"se vive bien\"。例：\"En México se come muy bien.\"、\"Se vive bien aquí.\""
  },
  "passive-ser-intro": {
-  "t": "serを使う受け身",
-  "x": "ものに対してされたことは、\"ser\"と過去分詞で表します。過去分詞は名詞に一致します。例:\"La casa fue construida\"。"
+  "t": "ser + 過去分詞の受け身",
+  "x": "\"ser\" を使う受け身は、ものに何が起きたかを述べ、誰がしたかに焦点を当てず動作を先に置きます。書き言葉やニュースでより多く使われます。公式：\"ser\"（どの時制でも）+ 過去分詞 + 任意の \"por\" + 動作主。過去分詞は主語と性・数が一致します。よくある間違い：\"Las fotos fueron tomado\"。正しくは \"Las fotos fueron tomadas\"。ヒント：過去分詞は形容詞のように働くので、一致させます。例：\"La casa fue construida en 1990.\"、\"La novela fue escrita por una autora famosa.\""
  },
  "llevar-gerund": {
-  "t": "llevar + 現在分詞",
-  "x": "\"llevar\"、期間を表す表現、現在分詞で、どのくらいの間そうしているかを表します。例:\"Llevo un año estudiando\"。"
+  "t": "Llevar + 期間 + 現在分詞：どれくらい",
+  "x": "\"llevar\" に期間表現と現在分詞（-ando や -iendo で終わる形）を続けると、今までどれくらい続いているかを表せます。英語が「have been -ing」と言うところを、スペイン語は現在形を使います。公式：\"llevar\"（現在形）+ 期間 + 現在分詞。よくある間違い：\"Estoy estudiando español por tres años\"。正しくは \"Llevo tres años estudiando español\"。ヒント：活用するのは \"llevar\" だけで、現在分詞は変わりません。例：\"Llevo tres años estudiando español.\"、\"Mi hermana lleva dos horas esperando el autobús.\""
  },
  "seguir-gerund": {
-  "t": "seguir + 現在分詞",
-  "x": "\"seguir\"と現在分詞で、動作が続いていることを表します。例:\"Sigo trabajando\"は「まだ働いている」という意味です。"
+  "t": "Seguir + 現在分詞：まだしている",
+  "x": "\"seguir\" に現在分詞（-ando や -iendo で終わる形）を続けると、動作が続いていて止まっていないことを表します。公式：活用した \"seguir\" + 現在分詞。現在形では、\"seguir\" は nosotros 以外で e が i に変わります：\"sigo, sigues, sigue, seguimos, siguen\"。よくある間違い：\"Sigo trabajar\"。正しくは \"Sigo trabajando\"。ヒント：英語の「still」や「keep on」を思い浮かべましょう。\"todavía\" で強調もできます。例：\"Sigo trabajando en el mismo lugar.\"、\"Aunque es tarde, los niños siguen jugando.\""
  },
  "soler-volver-a": {
-  "t": "solerとvolver a",
-  "x": "いつもすることには、\"soler\"と不定詞を使います。もう一度することには、\"volver a\"と不定詞を使います。例:\"Suelo caminar\"、\"Vuelvo a llamar\"。"
+  "t": "Soler と volver a + 不定詞",
+  "x": "普段していることには \"soler\" + 不定詞、もう一度することには \"volver a\" + 不定詞を使います。\"Soler\" は nosotros 以外で o が ue に変わります：\"solemos\"。公式：\"soler\" + 不定詞；\"volver\" + \"a\" + 不定詞。よくある間違い：\"Vuelvo llamar\"。正しくは \"Vuelvo a llamar\"。ヒント：\"volver a\" にすでに「再び」の意味があるので、\"otra vez\" や \"de nuevo\" を足す必要はありません。例：\"Suelo caminar al trabajo.\"、\"Ayer volví a llamar a mi amiga.\""
  },
  "deber-deber-de": {
-  "t": "deberとdeber de",
-  "x": "義務には、\"deber\"と不定詞を使います。推量には、\"deber de\"と不定詞を使います。例:\"Debes dormir\"、\"Debe de estar cansado\"。"
+  "t": "Deber と deber de：義務か推測か",
+  "x": "\"Deber\" + 不定詞は義務や助言を表し、\"deber de\" + 不定詞は推測や可能性を表します。公式：\"deber\" + 不定詞 =「〜すべき / 〜しなければならない」；\"deber de\" + 不定詞 =「〜にちがいない（たぶん）」。よくある間違い：助言するときに \"Debes de dormir más\"。正しくは \"Debes dormir más\"。ヒント：余分な \"de\" が「たぶん」の意味を加えます。日常会話では多くの人が両方に \"deber\" を使いますが、区別するのが一番はっきりします。例：\"Debes dormir más.\"、\"Debe de estar cansado.\""
  },
  "comparatives-irregular": {
-  "t": "不規則な比較級",
-  "x": "不規則な比較級は4つあります。\"mejor\"(より良い)、\"peor\"(より悪い)、\"mayor\"(年上)、\"menor\"(年下)。これらの前に\"más\"は付けません。"
+  "t": "不規則な比較級：mejor, peor, mayor, menor",
+  "x": "4つの形容詞は独自の比較級を持つので、\"más\" は決して使いません：\"mejor\"（「より良い」）、\"peor\"（「より悪い」）、\"mayor\"（「年上」）、\"menor\"（「年下」）。公式：\"mejor / peor / mayor / menor\" + \"que\" + 比較対象；複数は -es を付けます：\"mejores amigos\"。よくある間違い：\"más mejor\"。正しくは \"mejor\"。ヒント：\"mayor\" と \"menor\" は主に年齢を表し、大きさには \"más grande\" と \"más pequeño\" を使います。例：\"Mi hermano es mayor que yo, pero mi hermana es menor.\"、\"Esta pizza es mejor que la de ayer.\""
  },
  "adjective-position": {
-  "t": "形容詞の位置と短縮形",
-  "x": "男性単数名詞の前では、\"bueno\"と\"malo\"は\"buen\"と\"mal\"になります。単数名詞の前では、\"grande\"は\"gran\"になり、「偉大な」という意味になります。例:\"un buen amigo\"、\"una gran ciudad\"。"
+  "t": "形容詞の位置：buen, mal, gran",
+  "x": "男性単数名詞の前では、\"bueno\" と \"malo\" は語末の -o が落ちて \"buen\" と \"mal\" になります。単数名詞の前では \"grande\" は \"gran\" になり、「大きい」ではなく「偉大な」「立派な」の意味です。公式：\"buen / mal\" + 男性名詞；\"gran\" + 単数名詞。よくある間違い：\"un bueno amigo\"。正しくは \"un buen amigo\"。ヒント：名詞の後では長い形に戻り、\"grande\" は大きさを表します：\"una ciudad grande\" は大きな都市、\"una gran ciudad\" は偉大な都市です。例：\"Es un buen amigo y vive en una gran ciudad.\"、\"Fue un mal día.\""
  },
  "relative-quien-donde": {
-  "t": "関係詞 quien, donde, lo que",
-  "x": "人には\"quien\"、場所には\"donde\"、一般的な事柄やものには\"lo que\"を使います。例:\"La mujer con quien hablé\"。"
+  "t": "関係詞：quien, donde, lo que",
+  "x": "関係代名詞は2つの考えをつなぎます。人には \"quien\"（前置詞の後が多い）、場所には \"donde\"、考えや物事一般には \"lo que\" を使います。公式：名詞 + \"con quien / donde\" + 節；\"lo que\" + 動詞。よくある間違い：\"No entiendo que dices\"。正しくは \"No entiendo lo que dices\"。ヒント：\"lo que\" は「何」や「〜のこと」の意味で、複数の人には \"quienes\" を使います。例：\"La mujer con quien hablé es mi vecina.\"、\"Esta es la ciudad donde nací.\""
  },
  "lo-neutral": {
-  "t": "lo + 形容詞",
-  "x": "\"lo\"と男性単数の形容詞で、一般的な事柄を表します。例:\"Lo importante\"は「大切なこと」という意味です。"
+  "t": "Lo + 形容詞：〜なこと",
+  "x": "形容詞の前の \"Lo\" は、それを「〜なこと」「〜な部分」という抽象的な意味にします。形容詞は男性単数のままです。公式：\"lo\" + 男性単数形容詞 + \"es\" / \"fue\"；「どれほど」の意味では \"lo\" + 形容詞 + \"que\" もあり：\"lo difícil que es\"、この場合形容詞は一致します：\"lo altas que son\"。よくある間違い：\"La importante es descansar\"。正しくは \"Lo importante es descansar\"。ヒント：「〜なこと」と考えます：\"lo mejor\" は「最善のこと」、\"lo malo\" は「悪いこと」です。例：\"Lo importante es descansar.\"、\"Lo bueno es que nadie salió herido.\""
  },
  "si-real-conditions": {
-  "t": "siで現実的な条件",
-  "x": "起こりそうな条件には、\"si\"と現在形を使います。結果は現在形か未来形です。例:\"Si llueve, nos quedamos\"。"
+  "t": "Si + 現在形：現実的な条件",
+  "x": "ありそうな、または可能な条件には、\"si\" の後に直説法現在を使います。結果は現在形（習慣や一般的な真理）、未来形、または命令です。公式：\"si\" + 現在形、+ 現在形 / 未来形 / 命令。よくある間違い：\"Si lloverá, nos quedamos en casa\"。正しくは \"Si llueve, nos quedamos en casa\"。ヒント：この型では \"si\" の直後に未来形を置きません。英語も同じで、「if it rains」であり「if it will rain」ではありません。例：\"Si llueve, nos quedamos en casa.\"、\"Si no estudias, no pasarás el examen.\""
  },
  "si-hypothetical": {
-  "t": "siで仮定の状況",
-  "x": "ありそうにない状況や想像上の状況には、\"si\"と接続法過去を使い、結果は条件法にします。例:\"Si tuviera tiempo, viajaría\"。"
+  "t": "Si + 接続法不完了過去：想像上のこと",
+  "x": "ありそうにない、または想像上の状況には、\"si\" と接続法不完了過去を使い、結果は条件法にします。公式：\"si\" + 接続法不完了過去（-ra 形、\"tuviera\" や \"fueras\" など）+ 条件法（\"viajaría\" など）。よくある間違い：\"Si tendría tiempo, viajaría\"。正しくは \"Si tuviera tiempo, viajaría\"。ヒント：条件法は \"si\" の後には決して来ません。結果の節だけに属し、英語の「if I had..., I would...」と同じです。例：\"Si tuviera tiempo, viajaría más.\"、\"Si tú fueras presidente, ¿qué cambiarías?\""
  },
  "por-para-contrast": {
-  "t": "porとparaの違い",
-  "x": "\"por\"は原因・感謝・交換に使います。\"para\"は受け取る人と期限に使います。例:\"Es para ti\"、\"Gracias por todo\"。"
+  "t": "Por と para：原因・受取人・期限",
+  "x": "\"Por\" は原因や理由、感謝、交換（「〜の代わりに」）を表します。\"Para\" は何かの受取人と期限を表します。公式：\"gracias por\" + 理由；\"por\" + 原因または値段；\"para\" + 人；\"para\" + 日付。よくある間違い：\"Necesito el informe por el viernes\"。正しくは \"Necesito el informe para el viernes\"。ヒント：\"por\" は理由（「〜のせいで」）を振り返り、\"para\" は目標（「〜のための」）を見据えます。例：\"Lo hice por ti, pero es para mi mamá.\"、\"Muchas gracias por tu ayuda.\""
  },
  "verb-preposition-pairs": {
-  "t": "決まった前置詞を取る動詞",
-  "x": "動詞によっては、いつも決まった前置詞を取ります。\"soñar con\"、\"pensar en\"、\"depender de\"。動詞と前置詞をセットで覚えましょう。"
+  "t": "決まった前置詞をとる動詞",
+  "x": "スペイン語の多くの動詞は常に決まった前置詞をとり、それが英語と異なることもよくあります。公式：\"soñar con\"、\"pensar en\"、\"depender de\"、\"casarse con\"、\"confiar en\"。よくある間違い：\"Sueño de viajar\"。正しくは \"Sueño con viajar\"。ヒント：動詞と前置詞をひとかたまりで覚えましょう。\"pensar en\" は「〜について考える」、\"depender de\" は「〜に頼る」なので、前置詞を単語ごとに訳してはいけません。例：\"Pienso en ti.\"、\"Sueño con viajar y dependo de mi familia.\""
  },
  "aunque-indicative": {
-  "t": "aunque + 事実",
-  "x": "事実だと知っていることを述べるときは、\"aunque\"のあとに直説法を使います。例:\"Aunque estoy cansado, sigo trabajando\"。"
+  "t": "Aunque + 直説法：現実の事実",
+  "x": "本当だと知っている事実を述べ、対比を添えるだけのときは、\"aunque\"（「〜だけれども」）の後に直説法を使います。公式：\"aunque\" + 直説法（どの時制でも）+ 主節。よくある間違い：疲れていると分かっているのに \"Aunque esté cansado, sigo trabajando\"。正しくは \"Aunque estoy cansado, sigo trabajando\"。ヒント：既知の事実なら直説法、未知や仮定なら接続法です。例：\"Aunque estoy cansado, sigo trabajando.\"、\"Aunque el examen fue difícil, todos aprobaron.\""
  },
  "reported-simple": {
-  "t": "人の言葉を伝える",
-  "x": "人が言ったことを伝えるには、\"dijo que\"を使い、動詞を過去にします。例:\"Ana dijo: Estoy cansada\"は\"Ana dijo que estaba cansada\"になります。"
+  "t": "dijo que による間接話法",
+  "x": "誰かが言ったことを伝えるには、\"dijo que\" の後に、時間を遡らせた動詞を続けます。代名詞や人称も変わります。公式：現在形は不完了過去になります（\"estoy\" から \"estaba\"）。\"voy a\" は \"iba a\"、\"puedo\" は \"podía\" になります。よくある間違い：\"Ana dijo que estar cansada\"。正しくは \"Ana dijo que estaba cansada\"。ヒント：ここでスペイン語は引用符を使わず、\"que\" と時制をずらした動詞だけです。例：\"Ana dijo que estaba cansada.\"、\"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
   "t": "文の中の疑問文",
