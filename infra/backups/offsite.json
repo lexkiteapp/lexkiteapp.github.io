@@ -2211,8 +2211,776 @@
     "size": 90133425,
     "src": "lexkite-1.1.0-2595.aab",
     "at": "2026-12-14T00:48:52.925Z"
+   },
+   "originals/vimg-chatgpt-originals/001.png": {
+    "sha256": "23221265d944e313330cd8a9b4f1dd8a4052e42d06a24a60328d357041b6675a",
+    "size": 1220671,
+    "src": "001.png",
+    "at": "2026-12-14T02:21:18.128Z"
+   },
+   "originals/vimg-chatgpt-originals/002.png": {
+    "sha256": "857b8af778aa12fc15fa1f55435721a5011cc4ee77482e9044686234b6a3783a",
+    "size": 972151,
+    "src": "002.png",
+    "at": "2026-12-14T02:21:19.433Z"
+   },
+   "originals/vimg-chatgpt-originals/003.png": {
+    "sha256": "cbb43e385061bf2807c5cd11bf7d6521a15470d76062c6e78a1c517160d22102",
+    "size": 886832,
+    "src": "003.png",
+    "at": "2026-12-14T02:21:20.804Z"
+   },
+   "originals/vimg-chatgpt-originals/004.png": {
+    "sha256": "0c07e2542d3bb24e272a27dcabfa9578e3e343c7e9a0eac680bd39876fadc8a9",
+    "size": 1046316,
+    "src": "004.png",
+    "at": "2026-12-14T02:21:22.363Z"
+   },
+   "originals/vimg-chatgpt-originals/005.png": {
+    "sha256": "dd12c80ba5714c23f11bb5d0b6af547fe125de34fe1340f99a48338e96630568",
+    "size": 1051282,
+    "src": "005.png",
+    "at": "2026-12-14T02:21:23.793Z"
+   },
+   "originals/vimg-chatgpt-originals/006.png": {
+    "sha256": "7c464fd754727ad04cb76b7a1b187424c665ec3cd922c4ba29bef2e938ce4f09",
+    "size": 1719014,
+    "src": "006.png",
+    "at": "2026-12-14T02:21:25.329Z"
+   },
+   "originals/vimg-chatgpt-originals/007.png": {
+    "sha256": "0c220ef2cdbe151dae3bfce789789a33b77f81a4f04a790cb75f64ede2796df4",
+    "size": 1042175,
+    "src": "007.png",
+    "at": "2026-12-14T02:21:26.599Z"
+   },
+   "originals/vimg-chatgpt-originals/008.png": {
+    "sha256": "93593dbd1f04da49fdebfab26144ceb167c7e47924905a3fb35c63c9b328a7d0",
+    "size": 933373,
+    "src": "008.png",
+    "at": "2026-12-14T02:21:28.447Z"
+   },
+   "originals/vimg-chatgpt-originals/009.png": {
+    "sha256": "316a06d85763a8812ed1f4942a0d551ca287b2d17fa75cb860ee578f86c3ed02",
+    "size": 980028,
+    "src": "009.png",
+    "at": "2026-12-14T02:21:29.995Z"
+   },
+   "originals/vimg-chatgpt-originals/010.png": {
+    "sha256": "f31cddeca71f7c2166ca2f1639eb0fc252f86600a067cbbd83140258215e864b",
+    "size": 1084015,
+    "src": "010.png",
+    "at": "2026-12-14T02:21:31.934Z"
+   },
+   "originals/vimg-chatgpt-originals/011.png": {
+    "sha256": "dee9dd976a00efaf21645ba3b42b8abaa0a7e2946d79d601b631b95c342c1034",
+    "size": 995367,
+    "src": "011.png",
+    "at": "2026-12-14T02:21:33.412Z"
+   },
+   "originals/vimg-chatgpt-originals/012.png": {
+    "sha256": "4809967bfbadffc3beb9f28e5b7aadc3c3f1b2661df8d3ade156e5ed57da3fcd",
+    "size": 990503,
+    "src": "012.png",
+    "at": "2026-12-14T02:21:35.443Z"
+   },
+   "originals/vimg-chatgpt-originals/013.png": {
+    "sha256": "cf2ea985579e5dd9a40567d7953218a1ea21e231f5858ddf66ceda8d9a810160",
+    "size": 667424,
+    "src": "013.png",
+    "at": "2026-12-14T02:21:36.693Z"
+   },
+   "originals/vimg-chatgpt-originals/014.png": {
+    "sha256": "25fc9954b2ef7782b818cdc9f8b0ba84e9f876e00af09af17ab3efae9125590c",
+    "size": 1087427,
+    "src": "014.png",
+    "at": "2026-12-14T02:21:38.382Z"
+   },
+   "originals/vimg-chatgpt-originals/015.png": {
+    "sha256": "ddfb875020f7d288789c911e51894f2ea64f324721b37e7da789841d1b5bc781",
+    "size": 858137,
+    "src": "015.png",
+    "at": "2026-12-14T02:21:40.621Z"
+   },
+   "originals/vimg-chatgpt-originals/016.png": {
+    "sha256": "a97d27432e230593bb2346b9a7a41579a9bfd04a9fac1db36a9f351fdadd6c5a",
+    "size": 933657,
+    "src": "016.png",
+    "at": "2026-12-14T02:21:42.310Z"
+   },
+   "originals/vimg-chatgpt-originals/017.png": {
+    "sha256": "16c8a46e0f898dbfa89d8cee96815e37434f80620059f89854b1b4af63aa3d30",
+    "size": 1380146,
+    "src": "017.png",
+    "at": "2026-12-14T02:21:43.956Z"
+   },
+   "originals/vimg-chatgpt-originals/018.png": {
+    "sha256": "87c1c144b7f85a0318445d56dbd58f5b54b22752934508368207dbb00023e43f",
+    "size": 965662,
+    "src": "018.png",
+    "at": "2026-12-14T02:21:45.561Z"
+   },
+   "originals/vimg-chatgpt-originals/019.png": {
+    "sha256": "9e2ba10378b29c2aae6cce1b0dddde51aebf273e1f5583fd12560a8ee9320bb5",
+    "size": 1071265,
+    "src": "019.png",
+    "at": "2026-12-14T02:21:46.720Z"
+   },
+   "originals/vimg-chatgpt-originals/020.png": {
+    "sha256": "eb11230ee7a21c6851c09de3e39e565a4764a0dbb02eb8fe44ac2deac2fb0d52",
+    "size": 1383326,
+    "src": "020.png",
+    "at": "2026-12-14T02:21:48.018Z"
+   },
+   "originals/vimg-chatgpt-originals/021.png": {
+    "sha256": "2e6d446cce2ae2011c43a5eacf8026bf296e17f70b693a0e0aae367fbd3cc731",
+    "size": 485360,
+    "src": "021.png",
+    "at": "2026-12-14T02:21:49.295Z"
+   },
+   "originals/vimg-chatgpt-originals/022.png": {
+    "sha256": "d070f8465eb9351b7c0e8747d313215074a66f48aca3b3dd1754861d955a6657",
+    "size": 911622,
+    "src": "022.png",
+    "at": "2026-12-14T02:21:50.621Z"
+   },
+   "originals/vimg-chatgpt-originals/023.png": {
+    "sha256": "2f8313abc78773b2db115d5c202fdb96b8e1810a10f33149ace3e29f90611cdb",
+    "size": 1434452,
+    "src": "023.png",
+    "at": "2026-12-14T02:21:52.023Z"
+   },
+   "originals/vimg-chatgpt-originals/024.png": {
+    "sha256": "d32b8e167082d77ff5faa6b60b8ab318d829001d694fb2ae558547ba29c1ce1a",
+    "size": 931134,
+    "src": "024.png",
+    "at": "2026-12-14T02:21:53.428Z"
+   },
+   "originals/vimg-chatgpt-originals/025.png": {
+    "sha256": "88a05f4eefcce59c928b64c8f67f544b0918ec4cfe7d95b9d49b0acd48c23fd5",
+    "size": 1106619,
+    "src": "025.png",
+    "at": "2026-12-14T02:21:54.806Z"
+   },
+   "originals/vimg-chatgpt-originals/026.png": {
+    "sha256": "affdcf8824b8a27a6fd0d203460004edaec0cc90165c39acf41cedc8604dd948",
+    "size": 941135,
+    "src": "026.png",
+    "at": "2026-12-14T02:21:56.707Z"
+   },
+   "originals/vimg-chatgpt-originals/027.png": {
+    "sha256": "448213422b4226428e3ad9c0276e230f278e952123f3a991b2889a41ada1f3ed",
+    "size": 701749,
+    "src": "027.png",
+    "at": "2026-12-14T02:21:57.792Z"
+   },
+   "originals/vimg-chatgpt-originals/028.png": {
+    "sha256": "bd4f02c955707f7cdd0368c7ae3c85990ebfdd8158ee6caa5d381445dafbb5cd",
+    "size": 697446,
+    "src": "028.png",
+    "at": "2026-12-14T02:21:58.936Z"
+   },
+   "originals/vimg-chatgpt-originals/029.png": {
+    "sha256": "eff3a76e65e5393141c03981211fc0d9db2a93a45771d4563e3953085cbff18f",
+    "size": 1185942,
+    "src": "029.png",
+    "at": "2026-12-14T02:22:00.137Z"
+   },
+   "originals/vimg-chatgpt-originals/030.png": {
+    "sha256": "18c5d7650fbcad56134e73f2103ca9bef9bc3149770b0afbc106facf2bb00902",
+    "size": 1042233,
+    "src": "030.png",
+    "at": "2026-12-14T02:22:01.297Z"
+   },
+   "originals/vimg-chatgpt-originals/031.png": {
+    "sha256": "58aed5ab545fa3ccbe85d1990e0948570236c88f8573b0a68020abcb74dde6a5",
+    "size": 1010108,
+    "src": "031.png",
+    "at": "2026-12-14T02:22:02.432Z"
+   },
+   "originals/vimg-chatgpt-originals/032.png": {
+    "sha256": "4064a8dd2f4b0240556fab7dae3f7984f34d319af67dd4e4870ffed69ed6e350",
+    "size": 1008980,
+    "src": "032.png",
+    "at": "2026-12-14T02:22:03.608Z"
+   },
+   "originals/vimg-chatgpt-originals/033.png": {
+    "sha256": "687add6001a9d793e1456f83029e03f72e6cf5083258582e5fc877ec2ebbe7c5",
+    "size": 952669,
+    "src": "033.png",
+    "at": "2026-12-14T02:22:04.965Z"
+   },
+   "originals/vimg-chatgpt-originals/034.png": {
+    "sha256": "1ca1e2541ed17674f10a42cf39fc7ab77b05ab705cc7cf8acffe46af50281882",
+    "size": 1133783,
+    "src": "034.png",
+    "at": "2026-12-14T02:22:06.108Z"
+   },
+   "originals/vimg-chatgpt-originals/035.png": {
+    "sha256": "1c2468c5d88f31d4e17919259b125155af7e2b5dbd91211f495c75ee9696efac",
+    "size": 914476,
+    "src": "035.png",
+    "at": "2026-12-14T02:22:07.234Z"
+   },
+   "originals/vimg-chatgpt-originals/036.png": {
+    "sha256": "3557c595be4e0c02675b6b6852d93e00acd3265cc0f989154a05e7120543e964",
+    "size": 1008218,
+    "src": "036.png",
+    "at": "2026-12-14T02:22:08.719Z"
+   },
+   "originals/vimg-chatgpt-originals/037.png": {
+    "sha256": "076d7c94ee116434150d062428b47b2adcd881db76f68786a90212deb174c4e4",
+    "size": 979027,
+    "src": "037.png",
+    "at": "2026-12-14T02:22:10.420Z"
+   },
+   "originals/vimg-chatgpt-originals/038.png": {
+    "sha256": "0307b63f4b94c91807b938cce44a3e3d8b4aa5f183797f1e2b5f13a683c1e0c4",
+    "size": 2110955,
+    "src": "038.png",
+    "at": "2026-12-14T02:22:11.971Z"
+   },
+   "originals/vimg-chatgpt-originals/039.png": {
+    "sha256": "9daaaa18fd29ab9d1f2e0ac5897bc112e5a60ef33dae7eb92c93d6d2c9803bfb",
+    "size": 1105217,
+    "src": "039.png",
+    "at": "2026-12-14T02:22:13.991Z"
+   },
+   "originals/vimg-chatgpt-originals/040.png": {
+    "sha256": "9721a22568fcabfc0737d09d2063b2e088bca44b70e8e59a839d040d5a4554f2",
+    "size": 713002,
+    "src": "040.png",
+    "at": "2026-12-14T02:22:15.925Z"
+   },
+   "originals/vimg-chatgpt-originals/041.png": {
+    "sha256": "2fe2d177cbe5fc6657923bd12b0f764d6ad50c0357e7789a34d0077ef722769a",
+    "size": 1014434,
+    "src": "041.png",
+    "at": "2026-12-14T02:22:17.177Z"
+   },
+   "originals/vimg-chatgpt-originals/042.png": {
+    "sha256": "757d3631ae12a6194df6d608255c031648dc9a889265043df44a9ec492b4ab5e",
+    "size": 1100251,
+    "src": "042.png",
+    "at": "2026-12-14T02:22:18.467Z"
+   },
+   "originals/vimg-chatgpt-originals/043.png": {
+    "sha256": "ecb215e9289a9310e478ed2e626724c003544c1ae4d4ae918d9f5d5bd79aa182",
+    "size": 969453,
+    "src": "043.png",
+    "at": "2026-12-14T02:22:19.709Z"
+   },
+   "originals/vimg-chatgpt-originals/044.png": {
+    "sha256": "251539d72ee9761a898604ceda7c019b6a9d7433ce488bcf9c6d5b00c43a21da",
+    "size": 871396,
+    "src": "044.png",
+    "at": "2026-12-14T02:22:20.928Z"
+   },
+   "originals/vimg-chatgpt-originals/045.png": {
+    "sha256": "6a99568c5f3974a549a54d0d5fe2f41af108de9ae87497065a048ed38d5c06b0",
+    "size": 837419,
+    "src": "045.png",
+    "at": "2026-12-14T02:22:22.207Z"
+   },
+   "originals/vimg-chatgpt-originals/046.png": {
+    "sha256": "7b47757602ee3874cb4db1e2b30529a7bf9e0d4da4340554fbc788c1a4713199",
+    "size": 734297,
+    "src": "046.png",
+    "at": "2026-12-14T02:22:23.469Z"
+   },
+   "originals/vimg-chatgpt-originals/047.png": {
+    "sha256": "b6d40a1582633031b89bb77aee18b85809a777068c8a66f7531587fec957cd97",
+    "size": 1124979,
+    "src": "047.png",
+    "at": "2026-12-14T02:22:24.664Z"
+   },
+   "originals/vimg-chatgpt-originals/048.png": {
+    "sha256": "c012659a70eb302a62d1af2688cb072e37e234732fb1fdd8250d413dc4aab03e",
+    "size": 704130,
+    "src": "048.png",
+    "at": "2026-12-14T02:22:25.871Z"
+   },
+   "originals/vimg-chatgpt-originals/049.png": {
+    "sha256": "4676ba0d2e51e61b094f8101284b5b3038008dacdf36f8022c844117c93370ef",
+    "size": 1245454,
+    "src": "049.png",
+    "at": "2026-12-14T02:22:27.020Z"
+   },
+   "originals/vimg-chatgpt-originals/050.png": {
+    "sha256": "406cd86cf42661688eefd5ef730694b65e69478dc7cec4923d5e71c5e7309cb5",
+    "size": 1138803,
+    "src": "050.png",
+    "at": "2026-12-14T02:22:28.264Z"
+   },
+   "originals/vimg-chatgpt-originals/051.png": {
+    "sha256": "c51470157229338b168de1db464548cbeee4b37657735814c9f22de4e470e923",
+    "size": 858015,
+    "src": "051.png",
+    "at": "2026-12-14T02:22:29.728Z"
+   },
+   "originals/vimg-chatgpt-originals/052.png": {
+    "sha256": "654aaed32009d852b0eb0cbfe2ce9d49dcf56e0f2276ac545d5532e312939518",
+    "size": 847637,
+    "src": "052.png",
+    "at": "2026-12-14T02:22:30.846Z"
+   },
+   "originals/vimg-chatgpt-originals/053.png": {
+    "sha256": "e4acb90d50cb18aabdce0ed1dd6fc5f4dc335df38809479a274113b388f55169",
+    "size": 720763,
+    "src": "053.png",
+    "at": "2026-12-14T02:22:32.015Z"
+   },
+   "originals/vimg-chatgpt-originals/054.png": {
+    "sha256": "b2e244a282ff5a79a40df704506b6f745d4c6f274f3a0ec87ea1278382888dd8",
+    "size": 821160,
+    "src": "054.png",
+    "at": "2026-12-14T02:22:34.498Z"
+   },
+   "originals/vimg-chatgpt-originals/055.png": {
+    "sha256": "b03c37cb02531fdcd354b576b32c2f2c831761e314436fb04b6b92b0d2746f4e",
+    "size": 601547,
+    "src": "055.png",
+    "at": "2026-12-14T02:22:35.754Z"
+   },
+   "originals/vimg-chatgpt-originals/056.png": {
+    "sha256": "0fcc0e09dc91f9afb97c72401e0d38325f078b1e37ada2b737258a2edff15429",
+    "size": 1047571,
+    "src": "056.png",
+    "at": "2026-12-14T02:22:37.116Z"
+   },
+   "originals/vimg-chatgpt-originals/057.png": {
+    "sha256": "e96b988d31e66119e944e6481cff285d8812c4e24fec6b5d01779ef6199a9e09",
+    "size": 759729,
+    "src": "057.png",
+    "at": "2026-12-14T02:22:38.549Z"
+   },
+   "originals/vimg-chatgpt-originals/058.png": {
+    "sha256": "497d712c6e8e8bbee14ab04ef967994d32c5a7776e50e9ff6cf08fa9408fa4c3",
+    "size": 1396972,
+    "src": "058.png",
+    "at": "2026-12-14T02:22:39.705Z"
+   },
+   "originals/vimg-chatgpt-originals/059.png": {
+    "sha256": "ee3214a90a66d330c6717bf6cb89967e6b5b5d0d2515fff9d75cd01f6828090f",
+    "size": 855302,
+    "src": "059.png",
+    "at": "2026-12-14T02:22:40.990Z"
+   },
+   "originals/vimg-chatgpt-originals/060.png": {
+    "sha256": "b152abb65007a57fe3ea83ff18ee85d9dc6faf2291d24b8f759a5be7e738ba88",
+    "size": 714050,
+    "src": "060.png",
+    "at": "2026-12-14T02:22:42.154Z"
+   },
+   "originals/vimg-chatgpt-originals/061.png": {
+    "sha256": "8e9a33de4e00f9fbb210e17b9bd96b8ebedb69044a9ea1c41076524b2332a6e0",
+    "size": 1403480,
+    "src": "061.png",
+    "at": "2026-12-14T02:22:43.350Z"
+   },
+   "originals/vimg-chatgpt-originals/062.png": {
+    "sha256": "1a60eb3f415a6d20d751dd8fc263ca81f72ed5591604952b1989d040174fcaaf",
+    "size": 1227780,
+    "src": "062.png",
+    "at": "2026-12-14T02:22:44.554Z"
+   },
+   "originals/vimg-chatgpt-originals/063.png": {
+    "sha256": "c3edd28f521a569848ac44cd161532711adac6152e22269cb8512191dc34972d",
+    "size": 931278,
+    "src": "063.png",
+    "at": "2026-12-14T02:22:45.847Z"
+   },
+   "originals/vimg-chatgpt-originals/064.png": {
+    "sha256": "dd609f6d5edd07841d4551d028dcacb661c711f935cd2d900d564ca7dc21e7b8",
+    "size": 1204241,
+    "src": "064.png",
+    "at": "2026-12-14T02:22:46.993Z"
+   },
+   "originals/vimg-chatgpt-originals/065.png": {
+    "sha256": "11d0f5a8d26081cb91369e97742b0e0bb716fe1e0ef49311d5fee33627f10108",
+    "size": 1042212,
+    "src": "065.png",
+    "at": "2026-12-14T02:22:48.149Z"
+   },
+   "originals/vimg-chatgpt-originals/066.png": {
+    "sha256": "1d0b6f16ad431a8dd320088f8ae76a191e18c0353b606422ed6e81e393ae8be9",
+    "size": 1068904,
+    "src": "066.png",
+    "at": "2026-12-14T02:22:49.468Z"
+   },
+   "originals/vimg-chatgpt-originals/067.png": {
+    "sha256": "e701ff33368d35e72fd306bdc7e1b630ac024e68cebc2d529e9daa261ac22099",
+    "size": 921460,
+    "src": "067.png",
+    "at": "2026-12-14T02:22:50.612Z"
+   },
+   "originals/vimg-chatgpt-originals/068.png": {
+    "sha256": "50e2fb0f99018e5b899bae56ce70cba06a0d7b1647786f4eba5d802f64ad4d9f",
+    "size": 1307849,
+    "src": "068.png",
+    "at": "2026-12-14T02:22:51.757Z"
+   },
+   "originals/vimg-chatgpt-originals/069.png": {
+    "sha256": "c10c741ac37dd0e39819b7e3aafb430211b6da0346c6d8d2359392431c3512b3",
+    "size": 1499783,
+    "src": "069.png",
+    "at": "2026-12-14T02:22:52.908Z"
+   },
+   "originals/vimg-chatgpt-originals/070.png": {
+    "sha256": "40bc8e07fa9956171fcbaf2fdcb6d73d026228ecd2c9f7a8c1dbf66bcd9674cb",
+    "size": 1087183,
+    "src": "070.png",
+    "at": "2026-12-14T02:22:54.125Z"
+   },
+   "originals/vimg-chatgpt-originals/071.png": {
+    "sha256": "2488e691bf2b0687c438122b6edb90d35b9096990bfb618d9d691901be09c831",
+    "size": 1298008,
+    "src": "071.png",
+    "at": "2026-12-14T02:22:55.696Z"
+   },
+   "originals/vimg-chatgpt-originals/072.png": {
+    "sha256": "38fa031e7de3383f0fa1e27c4cb7f85e6b72661b347efb1f863bfe1645b9ea0a",
+    "size": 705326,
+    "src": "072.png",
+    "at": "2026-12-14T02:22:56.930Z"
+   },
+   "originals/vimg-chatgpt-originals/073.png": {
+    "sha256": "5fe263690205a2327422c1eb7e8225eac5ab9557fdf66b3ea4078ed25bcdd36a",
+    "size": 1094386,
+    "src": "073.png",
+    "at": "2026-12-14T02:22:58.106Z"
+   },
+   "originals/vimg-chatgpt-originals/074.png": {
+    "sha256": "b74a118dd5eea8fea00a4c96cd0eea5eb5abfb8d7af5d13c84f039d38f6cabd6",
+    "size": 1237139,
+    "src": "074.png",
+    "at": "2026-12-14T02:22:59.311Z"
+   },
+   "originals/vimg-chatgpt-originals/075.png": {
+    "sha256": "f3376b9a3d6da53476c1d313e74ad7a7c580ffcd8cdc7b4394c0d6f0a0653a48",
+    "size": 742876,
+    "src": "075.png",
+    "at": "2026-12-14T02:23:00.455Z"
+   },
+   "originals/vimg-chatgpt-originals/076.png": {
+    "sha256": "5949b001b67b72aa3177eed72cd17f46a2ed405ff5e99f158fc25e5ff90bafc8",
+    "size": 864924,
+    "src": "076.png",
+    "at": "2026-12-14T02:23:01.638Z"
+   },
+   "originals/vimg-chatgpt-originals/077.png": {
+    "sha256": "1deb7f37e963bf82b9f642e199c791ee9c2742cb4f30f87c7593ee333d69070e",
+    "size": 1226478,
+    "src": "077.png",
+    "at": "2026-12-14T02:23:02.981Z"
+   },
+   "originals/vimg-chatgpt-originals/078.png": {
+    "sha256": "f3bd565ee6a0524af7b9182486de3dc6d91eefb255fd23c4995e4bc729de3313",
+    "size": 817849,
+    "src": "078.png",
+    "at": "2026-12-14T02:23:04.213Z"
+   },
+   "originals/vimg-chatgpt-originals/079.png": {
+    "sha256": "9fbcdcfd8c02eac0b7281e1598142a2c9eb3b4cd2969272563c6cf19f8bd4e80",
+    "size": 1079798,
+    "src": "079.png",
+    "at": "2026-12-14T02:23:05.647Z"
+   },
+   "originals/vimg-chatgpt-originals/080.png": {
+    "sha256": "85236d973439274a34b5ddeeb5a05b5245b5a7047c74148e183a401c47405b98",
+    "size": 979539,
+    "src": "080.png",
+    "at": "2026-12-14T02:23:06.906Z"
+   },
+   "originals/vimg-chatgpt-originals/081.png": {
+    "sha256": "6bb72d62dca545dd2127480d3c555afc08ea3fc969179b962c09cfe8040dec23",
+    "size": 836596,
+    "src": "081.png",
+    "at": "2026-12-14T02:23:08.022Z"
+   },
+   "originals/vimg-chatgpt-originals/082.png": {
+    "sha256": "a43bca46be63e9705bceaa84f974c0b51114d17bdfc86006c203b1843880de23",
+    "size": 994620,
+    "src": "082.png",
+    "at": "2026-12-14T02:23:09.176Z"
+   },
+   "originals/vimg-chatgpt-originals/083.png": {
+    "sha256": "1dfd59c2005a429cca34d1eae279730bbf5dcbe8afdabc52f64d530833320116",
+    "size": 752825,
+    "src": "083.png",
+    "at": "2026-12-14T02:23:10.359Z"
+   },
+   "originals/vimg-chatgpt-originals/084.png": {
+    "sha256": "1741a6470f4925c1cef9f6bea2788d14ceb732583f88f214bfdec2581f591a0d",
+    "size": 1231465,
+    "src": "084.png",
+    "at": "2026-12-14T02:23:11.639Z"
+   },
+   "originals/vimg-chatgpt-originals/085.png": {
+    "sha256": "e7e54cfeca26fb752c98e56266d24952b918a9f2f89ff49a786ddd3ff969afe3",
+    "size": 1026586,
+    "src": "085.png",
+    "at": "2026-12-14T02:23:12.848Z"
+   },
+   "originals/vimg-chatgpt-originals/086.png": {
+    "sha256": "e48d8b505488c9068b76f40f83e68229d35e6c97010820795081df941874986c",
+    "size": 954469,
+    "src": "086.png",
+    "at": "2026-12-14T02:23:14.418Z"
+   },
+   "originals/vimg-chatgpt-originals/087.png": {
+    "sha256": "087b3cb56354253eac8798b6663881af9b501a7366a7d44e693b27c7d0b2f64e",
+    "size": 1206676,
+    "src": "087.png",
+    "at": "2026-12-14T02:23:16.155Z"
+   },
+   "originals/vimg-chatgpt-originals/088.png": {
+    "sha256": "d501bd138fb56e6eb8ce113ba6a66bc9b974735b1a4bf46fdaeffca18d5a3b8a",
+    "size": 1247797,
+    "src": "088.png",
+    "at": "2026-12-14T02:23:18.118Z"
+   },
+   "originals/vimg-chatgpt-originals/089.png": {
+    "sha256": "4ab0ae0e95d92af8a635a4c0dcb1880dad2796d5772b59ae1a51e53bae546eec",
+    "size": 1252915,
+    "src": "089.png",
+    "at": "2026-12-14T02:23:19.759Z"
+   },
+   "originals/vimg-chatgpt-originals/090.png": {
+    "sha256": "6763246c4aff9082fb020b175eaf7529db55408d3d49641b16034d6100ddeaa5",
+    "size": 1048608,
+    "src": "090.png",
+    "at": "2026-12-14T02:23:20.807Z"
+   },
+   "originals/vimg-chatgpt-originals/091.png": {
+    "sha256": "460505b7b0a5e05b6b5814284349adbfbd93c5f2c7de437cc090fc41509b2bee",
+    "size": 942016,
+    "src": "091.png",
+    "at": "2026-12-14T02:23:21.973Z"
+   },
+   "originals/vimg-chatgpt-originals/092.png": {
+    "sha256": "b205a947ae78833ae1faa0d0cd3933beda81334a23b578ea42d666fba78ee488",
+    "size": 1094852,
+    "src": "092.png",
+    "at": "2026-12-14T02:23:23.106Z"
+   },
+   "originals/vimg-chatgpt-originals/093.png": {
+    "sha256": "2bcf2ac4ac18a9cd2e266de0f8d4cdd6d3c63ed39c8770a68215b47047061399",
+    "size": 1248497,
+    "src": "093.png",
+    "at": "2026-12-14T02:23:24.289Z"
+   },
+   "originals/vimg-chatgpt-originals/094.png": {
+    "sha256": "09c675b8d71f2b0f0905a76cdf4588b75a5c879e19f71a86300ab056ce7c1a98",
+    "size": 1038266,
+    "src": "094.png",
+    "at": "2026-12-14T02:23:25.368Z"
+   },
+   "originals/vimg-chatgpt-originals/095.png": {
+    "sha256": "52ddc6cc64371f4ecd079d485bc9b6a6438fc2b358f587a643f7a07bdbcb2556",
+    "size": 1006064,
+    "src": "095.png",
+    "at": "2026-12-14T02:23:26.486Z"
+   },
+   "originals/vimg-chatgpt-originals/096.png": {
+    "sha256": "76bb6ba71b3644676dc24063c1040b3bca3c34979f3d568923ed8c9d2d9a6ff2",
+    "size": 1353871,
+    "src": "096.png",
+    "at": "2026-12-14T02:23:27.558Z"
+   },
+   "originals/vimg-chatgpt-originals/097.png": {
+    "sha256": "09a46ae65fb2d43e86264e4b73338e035442d7cec61103c58c5f33ac978d73a9",
+    "size": 1104616,
+    "src": "097.png",
+    "at": "2026-12-14T02:23:28.743Z"
+   },
+   "originals/vimg-chatgpt-originals/098.png": {
+    "sha256": "124509427a2460c3f0deaacc01666b5f83ac45296d93e5abe0c86e36e8abcad3",
+    "size": 996215,
+    "src": "098.png",
+    "at": "2026-12-14T02:23:29.910Z"
+   },
+   "originals/vimg-chatgpt-originals/099.png": {
+    "sha256": "025b7c65e626f1faca442c5c6b03884c988f1596bc0c7b0d87a3e3bc01490044",
+    "size": 1117454,
+    "src": "099.png",
+    "at": "2026-12-14T02:23:31.102Z"
+   },
+   "originals/vimg-chatgpt-originals/100.png": {
+    "sha256": "e5c448aa812363542178627df2d00499fe3cdda85b39379c23379af5152ae354",
+    "size": 775925,
+    "src": "100.png",
+    "at": "2026-12-14T02:23:32.378Z"
+   },
+   "originals/vimg-chatgpt-originals/101.png": {
+    "sha256": "1b576ef49b100bad05cad9d17fa5f314cbc74901f957ca8d986fe0b38baa12fe",
+    "size": 1007675,
+    "src": "101.png",
+    "at": "2026-12-14T02:23:33.525Z"
+   },
+   "originals/vimg-chatgpt-originals/102.png": {
+    "sha256": "917d2da7a217ef0c316b6b523b52e28e72bef58ee29fd103c322127cf62dccb1",
+    "size": 809791,
+    "src": "102.png",
+    "at": "2026-12-14T02:23:34.653Z"
+   },
+   "originals/vimg-chatgpt-originals/103.png": {
+    "sha256": "e55a614e23e38aeb59cef647fcd469d4d72827917eaeb96f4c9f5808dc5a4756",
+    "size": 1216565,
+    "src": "103.png",
+    "at": "2026-12-14T02:23:35.891Z"
+   },
+   "originals/vimg-chatgpt-originals/104.png": {
+    "sha256": "76bfa7e4186f780c5dd953958286861302709a2a7c4ba59a780ae6e8f7f28f44",
+    "size": 1191800,
+    "src": "104.png",
+    "at": "2026-12-14T02:23:37.133Z"
+   },
+   "originals/vimg-chatgpt-originals/105.png": {
+    "sha256": "9456557df9d307f87f738c0dcc01a6cc6de9ace0163fa7030acc4ebc4d6c5279",
+    "size": 759719,
+    "src": "105.png",
+    "at": "2026-12-14T02:23:38.241Z"
+   },
+   "originals/vimg-chatgpt-originals/106.png": {
+    "sha256": "d6a45542eb008714b233b169a1d0c5a2e6e82ed95c70872d68f415aed5b4a21d",
+    "size": 998974,
+    "src": "106.png",
+    "at": "2026-12-14T02:23:39.345Z"
+   },
+   "originals/vimg-chatgpt-originals/107.png": {
+    "sha256": "e4c996a2bca05118c825b98c2da3ed6131eaeaa4772068b1b889bbf239791a0a",
+    "size": 811044,
+    "src": "107.png",
+    "at": "2026-12-14T02:23:40.665Z"
+   },
+   "originals/vimg-chatgpt-originals/108.png": {
+    "sha256": "0f512301d697fe49ab9d1ac0e2fa6c5a00091623da1e8799bdbf645d8f0e0553",
+    "size": 626542,
+    "src": "108.png",
+    "at": "2026-12-14T02:23:42.003Z"
+   },
+   "originals/vimg-chatgpt-originals/109.png": {
+    "sha256": "69416d7a4193fdd8f80a60d311cccb96efe3b7c0afb7f9deffa5325f5ecdd9ba",
+    "size": 1075422,
+    "src": "109.png",
+    "at": "2026-12-14T02:23:43.147Z"
+   },
+   "originals/vimg-chatgpt-originals/110.png": {
+    "sha256": "4a231386b76411263ec660677585b50b28a6218e8d205ce0acf574f96fd0253e",
+    "size": 1122333,
+    "src": "110.png",
+    "at": "2026-12-14T02:23:44.324Z"
+   },
+   "originals/vimg-chatgpt-originals/111.png": {
+    "sha256": "0a83530312034347f942f19a728f68ba8677b6541af08e360ef152d95dc0cfda",
+    "size": 1020208,
+    "src": "111.png",
+    "at": "2026-12-14T02:23:46.033Z"
+   },
+   "originals/vimg-chatgpt-originals/112.png": {
+    "sha256": "14c1db94aafe451b516f11421b33a4e1444073e83e230593636f03f87dcc3b60",
+    "size": 1071242,
+    "src": "112.png",
+    "at": "2026-12-14T02:23:48.303Z"
+   },
+   "originals/vimg-chatgpt-originals/113.png": {
+    "sha256": "5408b29f79d97ef11735e5950da874a19b226bacebc4c8076ea651ae4da98b89",
+    "size": 959503,
+    "src": "113.png",
+    "at": "2026-12-14T02:23:50.727Z"
+   },
+   "originals/vimg-chatgpt-originals/114.png": {
+    "sha256": "b28e9c1d48dac6ba20f44eeaa642aeb815d310a4dbf24d54f9079aa924ad567e",
+    "size": 1008805,
+    "src": "114.png",
+    "at": "2026-12-14T02:23:52.536Z"
+   },
+   "originals/vimg-chatgpt-originals/115.png": {
+    "sha256": "715be151ed4d2a42f0e9842b92872673184e3216ee9a8e6ada5f9cd4e82e74e1",
+    "size": 838178,
+    "src": "115.png",
+    "at": "2026-12-14T02:23:54.028Z"
+   },
+   "originals/vimg-chatgpt-originals/116.png": {
+    "sha256": "ca6bebfca2e4027e59ef475caf4bc967f9be8d6b3f3c4a65dc01163d27f07395",
+    "size": 951968,
+    "src": "116.png",
+    "at": "2026-12-14T02:23:56.075Z"
+   },
+   "originals/vimg-chatgpt-originals/117.png": {
+    "sha256": "aec726ec1785c6b5163d00bab8988256c32c89fe457c91570ec0c320dbbf47b1",
+    "size": 1047557,
+    "src": "117.png",
+    "at": "2026-12-14T02:23:57.951Z"
+   },
+   "originals/vimg-chatgpt-originals/118.png": {
+    "sha256": "7e203c69d112d57755c2d173e122c728ce059dc6e0e5f10245c0c82670fc4502",
+    "size": 921911,
+    "src": "118.png",
+    "at": "2026-12-14T02:23:59.747Z"
+   },
+   "originals/vimg-chatgpt-originals/119.png": {
+    "sha256": "102c0b6eda6dea874f88c2774c5a042a55d4d055d8dad90c71c90f72f6c124d5",
+    "size": 1132065,
+    "src": "119.png",
+    "at": "2026-12-14T02:24:01.243Z"
+   },
+   "originals/vimg-chatgpt-originals/120.png": {
+    "sha256": "a1ebd3c5693a4877a04a92ffb0ed0efe5e1f8098ec3aec3fecfb8ce92ba43049",
+    "size": 836669,
+    "src": "120.png",
+    "at": "2026-12-14T02:24:03.387Z"
+   },
+   "originals/vimg-chatgpt-originals/121.png": {
+    "sha256": "f62d7ead41e7608975bc57d06b71f86933281179cc3402d593f243d1ba1efe14",
+    "size": 902503,
+    "src": "121.png",
+    "at": "2026-12-14T02:24:05.184Z"
+   },
+   "originals/vimg-chatgpt-originals/122.png": {
+    "sha256": "53c771cef1d941868745ea9310094863bccda3fdcae55cfa103511d91c749a05",
+    "size": 1126664,
+    "src": "122.png",
+    "at": "2026-12-14T02:24:06.862Z"
+   },
+   "originals/vimg-chatgpt-originals/123.png": {
+    "sha256": "834acfde9f2537d4e2b610b9fa54e06d36fd7192eaa4eab4abc7b197f154a9c2",
+    "size": 1185015,
+    "src": "123.png",
+    "at": "2026-12-14T02:24:08.844Z"
+   },
+   "originals/vimg-chatgpt-originals/124.png": {
+    "sha256": "da4f1f86940dd87c30e499c41232f9c045ff7bd4fc8ec88e035664170becb6c7",
+    "size": 1136695,
+    "src": "124.png",
+    "at": "2026-12-14T02:24:10.884Z"
+   },
+   "originals/vimg-chatgpt-originals/125.png": {
+    "sha256": "fcb894d0692e78cc9dab7ea80a4be67b01efcb4e1a88eef08c2a1dddfcf647ea",
+    "size": 904030,
+    "src": "125.png",
+    "at": "2026-12-14T02:24:12.666Z"
+   },
+   "originals/vimg-chatgpt-originals/126.png": {
+    "sha256": "8455ca3cbf1ff048083c8d553ce08486ce59831bd802c6187cefd017b38fcfcc",
+    "size": 1098922,
+    "src": "126.png",
+    "at": "2026-12-14T02:24:14.218Z"
+   },
+   "originals/vimg-chatgpt-originals/127.png": {
+    "sha256": "892d329c82da8bac08a3761b534bee5ecf021a1ed0bd631b3559b7b783d49605",
+    "size": 993539,
+    "src": "127.png",
+    "at": "2026-12-14T02:24:15.936Z"
+   },
+   "originals/vimg-chatgpt-originals/128.png": {
+    "sha256": "304e251d4a46bb28923374e8c1640055ac30a85355ec88b548c81e671679caa8",
+    "size": 1137107,
+    "src": "128.png",
+    "at": "2026-12-14T02:24:17.366Z"
    }
   }
  },
- "updated": "2026-12-14T00:48:53.874Z"
+ "updated": "2026-12-14T02:26:38.600Z"
 }
