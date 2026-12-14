@@ -201,3 +201,4 @@
 
 ## Phần còn lại của mục lục
 - [INDEX-ARCHIVE.md](INDEX-ARCHIVE.md) — Con trỏ tài liệu đã chuyển, thư mục con (agents/audits/legal/research/specs…), kho docs/archive/ (tách nguyên văn từ INDEX.md khi INDEX chạm 45 KB); đọc khi: tìm dòng mục lục của doc trong thư mục con hoặc archive, hoặc thêm doc mới ở đó
+- [learn-e2e](specs/learn-e2e.md) — E2E học thật web + mobile-web: bảng phủ luồng↔test, runner chỉ cho lỗ hổng, sweep lỗi S1–S3; đọc khi: sửa scripts/test/learn-e2e*, test học đỏ
