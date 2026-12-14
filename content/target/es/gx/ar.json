@@ -120,244 +120,244 @@
   "x": "تُكتب الأيام والشهور بحروف صغيرة، ويتكوّن التاريخ من رقم ثم \"de\" ثم الشهر. الصيغة: \"el\" + رقم + \"de\" + شهر، مثل \"el cinco de mayo\". والأيام هي \"lunes\" و\"martes\" و\"miércoles\" و\"jueves\" و\"viernes\" و\"sábado\" و\"domingo\". خطأ شائع: \"Mi cumpleaños es el cinco en mayo.\"؛ والصحيح \"Mi cumpleaños es el cinco de mayo.\" نصيحة: \"el\" مع اسم اليوم تعني 'في' ذلك اليوم: \"el lunes\". أمثلة: \"Mi cumpleaños es el cinco de mayo.\", \"El martes voy al banco.\", \"Después de marzo viene abril.\""
  },
  "weather-hacer": {
-  "t": "الحديث عن الطقس",
-  "x": "استخدم \"hace\" لمعظم أحوال الطقس، مثل \"hace calor\" و\"hace frío\". واستخدم \"hay\" مع بعض الأسماء، مثل \"hay lluvia\". واستخدم \"llueve\" للمطر."
+  "t": "الطقس: hacer وhay وllover",
+  "x": "تصف الإسبانية الطقس بأفعال المفرد الغائب فقط. استخدم \"hace\" مع الحرارة وأحوال الجو ('يصنع بردًا')، و\"hay\" لما هو موجود في السماء أو الهواء ('يوجد')، و\"llover\" للمطر، وفيه تتحول o إلى ue. القاعدة: \"hace\" + calor/frío/sol/viento؛ \"hay\" + niebla/nubes/tormenta؛ \"llueve\". الخطأ الشائع: \"Es calor\"؛ قل \"Hace calor\". نصيحة: تقول الإنجليزية 'it is hot' أما الإسبانية فتقول 'يصنع حرارة'، فتجنّب \"ser\" و\"estar\" مع \"calor\" و\"frío\". أمثلة: \"Hoy hace frío y llueve.\", \"Hay mucho viento.\""
  },
  "muy-mucho": {
-  "t": "muy وmucho",
-  "x": "استخدم \"muy\" قبل صفة أو ظرف. واستخدم \"mucho\" بعد الفعل. أمثلة: \"muy rico\"، \"como mucho\"."
+  "t": "Muy مقابل mucho: جدًا وكثيرًا",
+  "x": "تعبّر الكلمتان عن الدرجة لكنهما تقعان في موضعين مختلفين. تأتي \"Muy\" ('جدًا') قبل الصفة أو ظرف آخر ولا تتغير أبدًا. وتأتي \"Mucho\" ('كثيرًا') بعد الفعل ولا تتغير أيضًا؛ أما قبل الاسم فتصير صفة وتطابقه، كما في \"muchos libros\". القاعدة: \"muy\" + صفة/ظرف؛ فعل + \"mucho\". الخطأ الشائع: \"Es mucho rico\"؛ قل \"Es muy rico\". نصيحة: انظر إلى الكلمة التالية: كلمة الوصف تحتاج \"muy\" والفعل يحتاج \"mucho\". أمثلة: \"La sopa está muy rica.\", \"Mi hermano duerme mucho.\", \"Ella camina muy rápido.\""
  },
  "tambien-tampoco": {
-  "t": "también وtampoco",
-  "x": "استخدم \"también\" لتوافق على جملة مثبتة. واستخدم \"tampoco\" لتوافق على جملة منفية. أمثلة: \"Yo también trabajo.\"، \"Ella tampoco come carne.\""
+  "t": "También وtampoco: أيضًا ولا ... أيضًا",
+  "x": "استخدم \"también\" ('أيضًا') لتوافق جملة مثبتة، و\"tampoco\" ('ولا ... أيضًا') لتوافق جملة منفية. ويمكن لكل منهما أن يكون جوابًا وحده، بعد ضمير الفاعل. القاعدة: فكرة مثبتة + \"también\"؛ فكرة منفية + \"tampoco\"، كما في \"Yo tampoco\". الخطأ الشائع: \"Yo no como carne también\"؛ قل \"Yo tampoco como carne\". نصيحة: \"tampoco\" يحمل النفي بذاته، فلا تضف \"no\" قبل الفعل: 'وهي أيضًا لا' تُقال \"Ella tampoco come\". أمثلة: \"Yo también trabajo.\", \"Ella tampoco come carne.\", \"A mí también me gusta el helado.\""
  },
  "formal-usted": {
-  "t": "tú وusted",
-  "x": "استخدم \"tú\" مع الأصدقاء والعائلة والأطفال. واستخدم \"usted\" للكلام المهذّب مع كبار السن أو من لا تعرفهم. يأخذ usted صيغة الفعل نفسها لـ él وella. مثال: \"¿Cómo está usted?\""
+  "t": "Tú وusted: «أنت» غير الرسمي والرسمي",
+  "x": "في الإسبانية طريقتان لمخاطبة شخص واحد بـ 'أنت'. استخدم \"tú\" مع الأصدقاء والعائلة والأطفال ومن في عمرك، و\"usted\" مع كبار السن والغرباء والمواقف المهذبة أو المهنية. القاعدة: \"tú\" + فعل المخاطب (\"estás\")؛ \"usted\" + فعل المفرد الغائب (\"está\")، وهو الصيغة نفسها مع \"él\" و\"ella\". الخطأ الشائع: \"¿Cómo estás usted?\"؛ قل \"¿Cómo está usted?\". نصيحة: \"usted\" يستعير فعل 'هو/هي'، ولهذا يبدو محترمًا ومتحفظًا. أمثلة: \"¿Cómo está usted, señora López?\", \"Abuela, ¿cómo estás hoy?\""
  },
  "basic-connectors": {
-  "t": "أدوات الربط: y وpero وo",
-  "x": "استخدم \"y\" للإضافة، و\"pero\" للتعارض، و\"o\" للاختيار، و\"porque\" للسبب. مثال: \"Estudio español porque me gusta.\""
+  "t": "ربط الأفكار: y وpero وporque وo",
+  "x": "أربع كلمات صغيرة تربط الأفكار القصيرة. \"Y\" للإضافة ('و')، و\"pero\" للتعارض ('لكن')، و\"porque\" لذكر السبب ('لأن')، و\"o\" لتقديم خيار ('أو'). القاعدة: فكرة 1 + أداة ربط + فكرة 2، مع فاصلة قبل \"pero\". الخطأ الشائع: \"Estudio español pero me gusta\"؛ قل \"Estudio español porque me gusta\"، لأن الفكرة الثانية سبب لا تعارض. نصيحة: \"porque\" كلمة واحدة تجيب عن \"¿Por qué?\"، أما \"por qué\" بكلمتين فتسأل فقط. أمثلة: \"Estudio español porque me gusta, pero es difícil.\", \"¿Quieres té o café con el desayuno?\""
  },
  "ir-a-near-future": {
-  "t": "ir a + المصدر",
-  "x": "استخدم صيغة من \"ir\" ثم \"a\" ثم المصدر لتقول ما ستفعله. مثال: \"Voy a comer.\""
+  "t": "Ir a + المصدر: الخطط والمستقبل القريب",
+  "x": "استخدم \"ir a\" مع المصدر (infinitive) للحديث عن الخطط وما سيحدث قريبًا. وهي أشيع طريقة للحديث عن المستقبل القريب في الإسبانية اليومية. القاعدة: \"ir\" مصرّفًا (\"voy, vas, va, vamos, van\") + \"a\" + المصدر. الخطأ الشائع: \"Voy comer\"؛ قل \"Voy a comer\". نصيحة: تعمل مثل 'I am going to eat' في الإنجليزية: \"ir\" وحده يتغير بحسب الشخص، و\"a\" الصغيرة لا تُحذف أبدًا، والفعل الثاني يبقى مصدرًا دائمًا. أمثلة: \"Esta tarde voy a comer con mi tía.\", \"Mis amigos van a viajar en diciembre.\", \"Vamos a cenar en casa.\""
  },
  "pret-regular": {
-  "t": "الماضي البسيط للأفعال المنتظمة",
-  "x": "استخدم الماضي البسيط (preterite) للأفعال المنتهية. لأفعال -ar أضف -é، -aste، -ó، -amos، -aron. ولأفعال -er و-ir أضف -í، -iste، -ió، -imos، -ieron، كما في \"hablé\" و\"comí\"."
+  "t": "الماضي البسيط (preterite) للأفعال المنتظمة",
+  "x": "يروي الـ preterite أفعالًا انتهت واكتملت في وقت محدد في الماضي. احذف -ar أو -er أو -ir وأضف اللواحق. القاعدة: أفعال -ar: ‎-é, -aste, -ó, -amos, -aron؛ أفعال -er و-ir: ‎-í, -iste, -ió, -imos, -ieron. الخطأ الشائع: \"Ayer yo hablo con Luis\"؛ قل \"Ayer hablé con Luis\". نصيحة: علامات النبر المكتوبة مهمة، فـ\"hablo\" مضارع أما \"habló\" ماضٍ، وصيغة \"nosotros\" في أفعال -ar مثل \"hablamos\" واحدة في المضارع والماضي. أمثلة: \"Ayer comí tacos y hablé con Luis.\", \"Ella escribió un correo a su jefe.\", \"Ustedes bailaron mucho.\""
  },
  "pret-ser-ir": {
-  "t": "الماضي البسيط لـ ser وir",
-  "x": "للفعلين \"ser\" و\"ir\" صيغ الماضي البسيط نفسها: fui، fuiste، fue، fuimos، fueron. ويبيّن السياق هل المعنى كان أم ذهب."
+  "t": "الماضي البسيط لـ ser وir: fui وfue",
+  "x": "في الـ preterite يتشارك \"ser\" ('كان') و\"ir\" ('ذهب') الصيغ نفسها تمامًا، فيحدد السياق هل المعنى 'كان' أم 'ذهب'. استخدمهما للأحداث المنتهية: رحلة تمت، أو حدث اكتمل وكان جيدًا أو سيئًا. القاعدة: \"fui, fuiste, fue, fuimos, fueron\". الخطأ الشائع: \"Ayer yo fue al cine\"؛ قل \"Ayer yo fui al cine\". نصيحة: بعد \"a\" يعني الفعل 'ذهب' (\"fui a\")؛ وقبل صفة أو اسم يعني 'كان' (\"fue buena\"). أمثلة: \"Fui al cine y la película fue buena.\", \"El año pasado fuimos a México.\""
  },
  "pret-irregular-common": {
-  "t": "صيغ ماضٍ شاذة شائعة",
-  "x": "لبعض الأفعال الشائعة جذر شاذ في الماضي البسيط، مثل \"hacer\" (hic-) و\"tener\" (tuv-) و\"dar\" (di-). ولا تحمل نهاياتها علامة نبر مكتوبة، كما في \"hice\" و\"tuvo\"."
+  "t": "الماضي البسيط الشاذ الشائع",
+  "x": "كثير من الأفعال الشائعة جدًا لها جذع شاذ في الـ preterite وتأخذ مجموعة لواحق واحدة بلا علامات نبر. القاعدة: الجذع + ‎-e, -iste, -o, -imos, -ieron. الجذوع: \"hacer\" ‏hic- (\"hizo\" مع él)، و\"tener\" ‏tuv-، و\"estar\" ‏estuv-، و\"poder\" ‏pud-، و\"decir\" ‏dij- (مع -eron: \"dijeron\"). أما الفعل \"dar\" فله صيغتاه \"di\" و\"dio\". الخطأ الشائع: \"Yo hací la tarea\"؛ قل \"Yo hice la tarea\". نصيحة: لا نبر على \"hice\" أو \"tuvo\"، بخلاف \"hablé\" و\"habló\" المنتظمين. أمثلة: \"Hice la cena y tuve una llamada.\", \"Mi mamá me dio un regalo.\""
  },
  "pret-stem-change-3rd": {
-  "t": "الماضي: e تصبح i",
-  "x": "في الماضي البسيط، تغيّر أفعال -ir التي يتغيّر جذرها في المضارع حرف e إلى i أو o إلى u في صيغة الغائب فقط: \"pidió\"، \"durmió\"، \"pidieron\"، \"durmieron\"."
+  "t": "تغيّر الجذع في الماضي البسيط: pidió وdurmió",
+  "x": "أفعال -ir التي يتغير جذعها في المضارع تتغير مرة أخرى في الـ preterite، لكن في الغائب فقط، مفردًا وجمعًا: تتحول e إلى i وo إلى u. القاعدة: اللواحق المنتظمة مع الحرف المتحرك الجديد: \"pedir\" تعطي \"pidió, pidieron\"؛ و\"dormir\" تعطي \"durmió, durmieron\"؛ و\"servir\" تعطي \"sirvieron\". الخطأ الشائع: \"Ella dormió poco\"؛ قل \"Ella durmió poco\". نصيحة: أفعال -ir وحدها تفعل ذلك؛ أما \"pensar\" و\"volver\" فلا تتغير في الـ preterite. أمثلة: \"Ella durmió poco y pidió un café.\", \"Los meseros sirvieron la sopa.\""
  },
  "pret-spelling-changes": {
-  "t": "تغيّرات الإملاء في الماضي",
-  "x": "في الماضي البسيط يتغيّر إملاء بعض الأفعال للحفاظ على النطق. في صيغة yo يصبح -car إلى -qué ويصبح -gar إلى -gué ويصبح -zar إلى -cé، كما في \"busqué\" و\"llegué\"."
+  "t": "تغيّر الإملاء في الماضي البسيط: llegué وbusqué",
+  "x": "بعض الأفعال تغيّر إملاءها في صيغة \"yo\" من الـ preterite ليحافظ الحرف الساكن الأخير على صوته قبل ‎-é. القاعدة: ‎-car تصير ‎-qué (\"buscar\": \"busqué\")، و‎-gar تصير ‎-gué (\"llegar\": \"llegué\")، و‎-zar تصير ‎-cé (\"empezar\": \"empecé\"). وأيضًا يتحول i غير المنبور بين حرفين متحركين إلى y: \"leer\" تعطي \"leyó\" و\"leyeron\". الخطأ الشائع: \"Llegé temprano\"؛ قل \"Llegué temprano\". نصيحة: في أفعال -car و-gar و-zar تتغير \"yo\" فقط؛ أما \"llegaste\" و\"llegó\" فتُكتبان عاديتين. أمثلة: \"Llegué temprano y busqué la llave.\", \"Empecé a trabajar ayer.\", \"Ella leyó el periódico.\""
  },
  "imperfect-regular": {
-  "t": "الماضي الناقص للأفعال المنتظمة",
-  "x": "استخدم الماضي الناقص (imperfect) لوصف العادات والأحوال المستمرة في الماضي. أضف -aba، -abas، -aba، -ábamos، -aban لأفعال -ar، و-ía، -ías، -ía، -íamos، -ían لأفعال -er و-ir."
+  "t": "الماضي الناقص (imperfect) للأفعال المنتظمة",
+  "x": "يصف الـ imperfect العادات والأفعال المتكررة والمشاهد المستمرة في الماضي، أي كيف كانت الأمور، دون ذكر متى انتهت. القاعدة: أفعال -ar: ‎-aba, -abas, -aba, -ábamos, -aban؛ أفعال -er و-ir: ‎-ía, -ías, -ía, -íamos, -ían. الخطأ الشائع: \"Nosotros jugabamos\"؛ قل \"Nosotros jugábamos\". نصيحة: ترجمه بمعنى 'كان يفعل' أو 'كان يقوم بـ'؛ يقع النبر على ‎-ábamos في أفعال -ar، لكن على í في كل صيغ -er/-ir. أمثلة: \"De niño jugaba en el parque y comía helado.\", \"Mi abuela hacía pan.\", \"Tú caminabas mucho en Lima.\""
  },
  "imperfect-irregular": {
   "t": "الماضي الناقص لـ ser وir وver",
-  "x": "ثلاثة أفعال فقط شاذة في الماضي الناقص: \"ser\" (era، eras، era، éramos، eran) و\"ir\" (iba، ibas، iba، íbamos، iban) و\"ver\" (veía، veías، veía، veíamos، veían)."
+  "x": "ثلاثة أفعال فقط شاذة في الـ imperfect: \"ser\" و\"ir\" و\"ver\". استخدمها كسائر صيغ الـ imperfect: للوصف والعادات وما كان يحدث. القاعدة: \"ser\": \"era, eras, era, éramos, eran\"؛ \"ir\": \"iba, ibas, iba, íbamos, iban\"؛ \"ver\": \"veía, veías, veía, veíamos, veían\". الخطأ الشائع: \"Antes yo soy tímido\"؛ قل \"Antes yo era tímido\". نصيحة: على خلاف الـ preterite الذي يتشارك فيه \"ser\" و\"ir\" الصيغة \"fui\"، يختلفان في الـ imperfect: \"era\" تعني 'كان' و\"iba\" تعني 'كان يذهب'. أمثلة: \"Antes era tímido.\", \"Íbamos a la playa.\", \"Veíamos películas los sábados.\""
  },
  "pret-vs-imperfect-intro": {
-  "t": "الماضي البسيط أم الناقص",
-  "x": "استخدم الماضي الناقص لحدث خلفي جارٍ أو لعادة. واستخدم الماضي البسيط لحدث منتهٍ أو مفاجئ، كما في \"Dormía cuando sonó el teléfono.\""
+  "t": "الماضي البسيط مقابل الناقص: أول مقارنة",
+  "x": "استخدم الـ imperfect للخلفية: ما كان جاريًا أو عادة أو وصفًا. واستخدم الـ preterite للحدث الذي وقع أو قوطع أو انتهى. القاعدة: imperfect (المشهد) + \"cuando\" + preterite (الحدث). الخطأ الشائع: \"Dormí cuando sonó el teléfono\"؛ قل \"Dormía cuando sonó el teléfono\". نصيحة: تخيّل فيلمًا: الـ imperfect هو المشهد الذي يستمر، والـ preterite هو الفعل المفاجئ الذي يقتحمه. أمثلة: \"Cuando llegué, mi hermana dormía.\", \"Mientras preparaba la cena, sonó el teléfono.\", \"Hacía sol cuando vi a mi tía en el mercado.\""
  },
  "present-progressive": {
-  "t": "فعل يجري الآن",
-  "x": "لتقول ما يحدث الآن، استخدم \"estar\" مع الجيروند. ينتهي الجيروند بـ -ando في أفعال -ar وبـ -iendo في أفعال -er و-ir، كما في \"estoy cocinando\"."
+  "t": "Estar + gerund: ما يحدث الآن",
+  "x": "استخدم \"estar\" مع الـ gerund (صيغة -ando/-iendo) لتقول إن الفعل جارٍ الآن. القاعدة: \"estoy, estás, está, estamos, están\" + الجذع + ‎-ando لأفعال -ar، و‎-iendo لأفعال -er و-ir. الخطأ الشائع: \"Estoy cocinado\"؛ قل \"Estoy cocinando\". نصيحة: الـ gerund لا يتغير بحسب الجنس أو العدد؛ \"estar\" وحده يتغير. وبعضها شاذ: \"leer\" تعطي \"leyendo\" و\"dormir\" تعطي \"durmiendo\". أمثلة: \"Estoy cocinando y mi hermano está leyendo.\", \"¿Qué están haciendo ustedes?\""
  },
  "present-perfect-intro": {
-  "t": "الماضي التام",
-  "x": "للحديث عن تجارب قريبة، استخدم \"haber\" في المضارع مع اسم المفعول: he، has، ha، hemos، han + hablado أو comido. مثال: \"he comido\"."
+  "t": "المضارع التام: he comido وhas visto",
+  "x": "يربط المضارع التام الماضي بالحاضر. يصف التجارب القريبة، والأفعال في فترة لم تنتهِ بعد (\"hoy\", \"esta semana\")، وهل حدث شيء أم لا بعد. القاعدة: \"he, has, ha, hemos, han\" + اسم المفعول (‎-ado لأفعال -ar، و‎-ido لأفعال -er و-ir). الخطأ الشائع: \"Yo ha comido\"؛ قل \"Yo he comido\". نصيحة: لا يفصل شيء بين \"haber\" واسم المفعول، لذا يأتي \"no\" و\"ya\" قبل \"he\": \"Ya he comido\". أمثلة: \"Hoy he comido muy bien.\", \"¿Ya has visto la película?\", \"Esta semana hemos trabajado mucho.\""
  },
  "participle-irregular": {
-  "t": "أسماء مفعول شاذة",
-  "x": "لبعض الأفعال اسم مفعول شاذ، فمثلًا \"hacer\" يعطي \"hecho\"، و\"ver\" يعطي \"visto\"، و\"abrir\" يعطي \"abierto\"، و\"escribir\" يعطي \"escrito\"."
+  "t": "أسماء المفعول الشاذة",
+  "x": "لبعض الأفعال الشائعة أسماء مفعول لا تنتهي بـ ‎-ado أو ‎-ido. تُستخدم في الأزمنة التامة (\"he hecho\") وكصفات (\"la puerta abierta\"). القاعدة: \"hacer\" تعطي \"hecho\"، و\"escribir\" تعطي \"escrito\"، و\"decir\" تعطي \"dicho\"، و\"ver\" تعطي \"visto\"، و\"poner\" تعطي \"puesto\"، و\"abrir\" تعطي \"abierto\". الخطأ الشائع: \"He hacido la cena\"؛ قل \"He hecho la cena\". نصيحة: بعد \"haber\" ينتهي اسم المفعول دائمًا بـ ‎-o ولا يطابق الاسم أبدًا. أمثلة: \"He escrito el correo y he hecho la cena.\", \"Mi papá ha abierto la puerta.\""
  },
  "imperative-tu-affirmative": {
-  "t": "أمر مع tú: المثبت",
-  "x": "لإعطاء أمر مثبت لمن تخاطبه بـ \"tú\"، استخدم صيغة الغائب في المضارع: \"abre\"، \"cierra\". وثمانية أفعال شاذة، مثل \"ven\"، \"di\"، \"haz\"، \"ve\"."
+  "t": "أمر المخاطب المثبت (tú)",
+  "x": "لتطلب من صديق أن يفعل شيئًا استخدم أمر \"tú\" المثبت. وفي الأفعال المنتظمة يطابق صيغة المضارع مع \"él\". القاعدة: \"abrir\" تعطي \"abre\"، و\"cerrar\" تعطي \"cierra\". وثمانية أفعال شاذة: \"di, haz, ve, pon, sal, sé, ten, ven\". الخطأ الشائع: \"Cierres la puerta\"؛ قل \"Cierra la puerta\". نصيحة: \"cierres\" صيغة أمر النهي، ولا تُستعمل إلا بعد \"no\". وتتصل الضمائر بآخر الفعل: \"Dime\" و\"Siéntate\". أمثلة: \"Abre la ventana y ven aquí.\", \"Sofía, di la verdad, por favor.\""
  },
  "imperative-tu-negative": {
-  "t": "أمر مع tú: المنفي",
-  "x": "للأمر المنفي مع \"tú\"، استخدم \"no\" مع صيغة المضارع الافتراضي: \"no abras\"، \"no hables\". تأخذ أفعال -ar النهاية -es وتأخذ أفعال -er و-ir النهاية -as."
+  "t": "أمر النهي (tú)",
+  "x": "لتقول لصديق ما لا يفعله استخدم \"no\" مع صيغة \"tú\" من المضارع الالتزامي (حالة فعلية تُستعمل في الأوامر والتمنيات). القاعدة: \"no\" + فعل: أفعال -ar تأخذ ‎-es، وأفعال -er و-ir تأخذ ‎-as، وتُبنى من صيغة \"yo\" بحذف ‎-o: \"no hables\" و\"no abras\" و\"no digas\". الخطأ الشائع: \"No abre la ventana\"؛ قل \"No abras la ventana\". نصيحة: تتبدل الحركة مقارنةً بالمثبت: \"habla\" تصير \"no hables\" و\"abre\" تصير \"no abras\". وتأتي الضمائر قبل الفعل: \"No me digas\". أمثلة: \"No abras la puerta ni hables fuerte.\", \"Luis, no manejes tan rápido.\""
  },
  "imperative-usted": {
   "t": "الأمر مع usted",
-  "x": "لإعطاء أمر مهذّب لمن تخاطبه بـ \"usted\"، استخدم صيغة المضارع الافتراضي: \"pase\"، \"escriba\". أضف الضمير الانعكاسي بعد الأمر المثبت: \"siéntese\"."
+  "x": "لتوجّه أمرًا مهذبًا لمن تخاطبه بـ \"usted\" استخدم صيغة \"usted\" من المضارع الالتزامي، وهي تبدّل حركة المضارع: أفعال -ar تأخذ ‎-e، وأفعال -er و-ir تأخذ ‎-a. القاعدة: \"pasar\" تعطي \"pase\"، و\"escribir\" تعطي \"escriba\"؛ والنهي: \"no\" + الصيغة نفسها، \"no toque\". الخطأ الشائع: \"Pasa por aquí, señor\"؛ قل \"Pase por aquí, señor\". نصيحة: الأمر المثبت يأخذ الضمائر في آخره (\"siéntese\")، والمنفي قبله: \"no se siente\". أمثلة: \"Pase, por favor, y siéntese.\", \"Escriba su nombre aquí.\""
  },
  "reflexive-more-verbs": {
   "t": "الأفعال الانعكاسية في الماضي",
-  "x": "تحتفظ الأفعال الانعكاسية بضميرها في كل الأزمنة. ضع me أو te أو se أو nos قبل الفعل المصرَّف، كما في \"me desperté\" و\"nos vestimos\"."
+  "x": "تحتفظ الأفعال الانعكاسية بضميرها في كل زمن، ومنه الـ preterite، ويطابق الضمير الفاعل دائمًا. كثير من أفعال الروتين اليومي انعكاسية، وبعضها يتغير معناه: \"dormir\" تعني 'ينام' أما \"dormirse\" فتعني 'يغفو'. القاعدة: \"me, te, se, nos, se\" + الفعل المصرّف، كما في \"me desperté\" و\"se bañaron\" و\"nos vestimos\". الخطأ الشائع: \"Desperté tarde\"؛ قل \"Me desperté tarde\". أمثلة: \"Me desperté tarde y me vestí rápido.\", \"Mis hijos se bañaron antes de la cena.\""
  },
  "reciprocal-nos": {
-  "t": "أفعال متبادلة بين الأشخاص",
-  "x": "لتقول إن أشخاصًا يفعلون شيئًا لبعضهم، استخدم ضمير الجمع \"nos\" أو \"se\" مع الفعل، كما في \"nos vemos\" و\"se escriben\"."
+  "t": "الأفعال المتبادلة: nos vemos وse quieren",
+  "x": "يمكن للضمائر الانعكاسية الجمع أن تدل على فعل متبادل: شخصان أو أكثر يفعلان شيئًا أحدهما بالآخر ('بعضنا بعضًا'). لا تصلح إلا ضمائر الجمع: \"nos\" لـ 'نحن' و\"se\" لـ 'هم' أو 'أنتم'. القاعدة: \"nos\" أو \"se\" + فعل جمع. الخطأ الشائع: \"Nosotros llamamos todos los días\"؛ قل \"Nos llamamos todos los días\". نصيحة: إذا احتمل المعنى 'أنفسهم'، أضف \"el uno al otro\" ليتضح معنى 'بعضهم بعضًا'. أمثلة: \"Nos vemos los lunes y nos escribimos mucho.\", \"Ana y Pablo se quieren mucho.\", \"Ustedes se escriben cartas desde hace años.\""
  },
  "gustar-type-verbs": {
-  "t": "أفعال مثل gustar",
-  "x": "مع \"gustar\" و\"encantar\" و\"interesar\"، يتوافق الفعل مع الشيء المحبوب لا مع الشخص. استخدم \"le gusta\" لشيء واحد و\"le gustan\" لعدة أشياء."
+  "t": "أفعال من نوع gustar: encantar وinteresar وdoler",
+  "x": "مع \"gustar\" و\"encantar\" و\"interesar\" و\"molestar\" و\"doler\" يكون الشخص الذي يشعر مفعولًا غير مباشر، والشيء المسبب للشعور هو الفاعل، فيطابقه الفعل. القاعدة: \"me, te, le, nos, les\" + فعل مفرد أو جمع + الشيء: \"me gusta el gato\" و\"me gustan los gatos\". الخطأ الشائع: \"Me gustan bailar\"؛ قل \"Me gusta bailar\"، لأن المصدر يُعدّ مفردًا. و\"Doler\" تتحول فيه o إلى ue: \"me duele la cabeza\". أمثلة: \"A ella le encantan los museos y le interesa el arte.\", \"A nosotros nos gusta bailar.\""
  },
  "indirect-object-pronouns": {
-  "t": "ضمائر المفعول غير المباشر",
-  "x": "تبيّن ضمائر المفعول غير المباشر من يتلقى الشيء: me، te، le، nos، les. وتأتي قبل الفعل المصرَّف، كما في \"Le doy un regalo\"."
+  "t": "ضمائر المفعول غير المباشر: me وte وle وnos وles",
+  "x": "يبيّن ضمير المفعول غير المباشر من يستلم الفعل أو يستفيد منه أو يتأثر به ('إلى' شخص أو 'له'). القاعدة: \"me, te, le, nos, les\" قبل الفعل المصرّف؛ ومع المصدر يمكن أن يتصل به: \"voy a escribirte\". الخطأ الشائع: \"La doy un regalo\"؛ قل \"Le doy un regalo\". نصيحة: \"le\" و\"les\" لا يدلان على الجنس، والإسبانية كثيرًا ما تكرر الشخص مع \"a\": \"Le doy un regalo a mi hermano\" عادية وليست حشوًا. أمثلة: \"Le doy un regalo a mi hermano.\", \"Te escribo mañana.\", \"Les envío un mensaje a mis padres.\""
  },
  "direct-object-pronouns": {
-  "t": "ضمائر المفعول المباشر",
-  "x": "تحلّ ضمائر المفعول المباشر محلّ الشيء أو الشخص الذي يقع عليه الفعل: lo، la، los، las. وتتوافق مع ذلك الاسم في الجنس والعدد وتأتي قبل الفعل."
+  "t": "ضمائر المفعول المباشر: lo وla وlos وlas",
+  "x": "يحل ضمير المفعول المباشر محل الشخص أو الشيء الذي يقع عليه الفعل، لتتجنب تكرار اسم معروف. القاعدة: \"lo\" (مذكر مفرد)، و\"la\" (مؤنث مفرد)، و\"los\" (مذكر جمع)، و\"las\" (مؤنث جمع)، قبل الفعل المصرّف. الخطأ الشائع: \"Veo a María y lo saludo\"؛ قل \"Veo a María y la saludo\". نصيحة: يطابق الضمير الاسم الذي يحل محله لا الفاعل، ويأتي \"no\" قبله: \"No las encuentro\". أمثلة: \"¿El libro? Lo tengo yo.\", \"A Marta la veo mañana.\", \"¿Las llaves? No las encuentro.\""
  },
  "pronoun-position-infinitive": {
-  "t": "الضمائر مع المصدر",
-  "x": "مع المصدر أو الجيروند، يمكن إلصاق ضمير المفعول بآخر الفعل. أضف علامة نبر على الجيروند، كما في \"verla\" و\"leyéndola\"."
+  "t": "الضمائر مع المصدر والـ gerund",
+  "x": "حين يتبع الفعل المصرّف مصدرًا أو gerund، يمكن أن يأتي ضمير المفعول قبل الفعل المصرّف أو يتصل بآخر المصدر أو الـ gerund. كلاهما صحيح. القاعدة: \"La quiero ver\" تساوي \"Quiero verla\"؛ و\"La estoy leyendo\" تساوي \"Estoy leyéndola\". وعند اتصاله بالـ gerund أضف علامة النبر: \"leyéndola\" و\"dándole\". الخطأ الشائع: \"Quiero la ver\"؛ قل \"Quiero verla\". نصيحة: لا تضع الضمير أبدًا بين الفعلين. أمثلة: \"Quiero verla y voy a llamarte.\", \"Estoy leyéndola ahora.\", \"Mis padres quieren verme en Navidad.\""
  },
  "prepositional-pronouns": {
-  "t": "ضمائر بعد حروف الجر",
-  "x": "بعد معظم حروف الجر استخدم هذه الضمائر: mí، ti، él، ella، usted، nosotros، ellos. ومع \"con\" يصبح \"mí\" و\"ti\" إلى \"conmigo\" و\"contigo\"."
+  "t": "الضمائر بعد حروف الجر: mí وti وconmigo",
+  "x": "بعد معظم حروف الجر تستعمل الإسبانية ضمائر الفاعل، ما عدا \"yo\" و\"tú\" فتصيران \"mí\" و\"ti\". القاعدة: \"para mí, para ti, para él, para ella, para usted, para nosotros, para ellos\". ومع \"con\" صيغتان خاصتان هما \"conmigo\" و\"contigo\". الخطأ الشائع: \"Este regalo es para tú\"؛ قل \"Este regalo es para ti\". نصيحة: لـ\"mí\" علامة نبر لتمييزها عن \"mi\" ('لي/ي')، أما \"ti\" فلا علامة عليها أبدًا. أمثلة: \"Este regalo es para ti.\", \"¿Vienes conmigo?\", \"Ese carro es para mí, no para ti.\""
  },
  "personal-a": {
-  "t": "a الشخصية",
-  "x": "ضع \"a\" قبل مفعول مباشر يكون شخصًا محددًا أو حيوانًا أليفًا. ولا تستخدمها مع الأشياء، كما في \"Veo a mi tío\" لكن \"Veo la casa\"."
+  "t": "الـ a الشخصية قبل الأشخاص",
+  "x": "ضع \"a\" قبل المفعول المباشر إذا كان شخصًا محددًا أو حيوانًا أليفًا. لا مقابل لها في الإنجليزية؛ فهي تدل فقط على أن الشخص مفعول به. ولا تُستعمل قبل الأشياء. القاعدة: فعل + \"a\" + شخص، كما في \"Veo a mi tío\"، لكن فعل + شيء، كما في \"Veo la casa\". الخطأ الشائع: \"Conozco tu hermano\"؛ قل \"Conozco a tu hermano\". نصيحة: إذا أجاب المفعول عن 'من؟' فأضف \"a\"، وإن أجاب عن 'ماذا؟' فلا. وتذكّر أن \"a\" + \"el\" تصير \"al\": \"Visito al doctor\". أمثلة: \"Conozco a tu hermano, pero no conozco su casa.\", \"Busco a mi perro por todas partes.\""
  },
  "saber-conocer": {
-  "t": "saber أم conocer",
-  "x": "استخدم \"saber\" للمعلومات والمهارات: \"sé nadar\". واستخدم \"conocer\" للأشخاص والأماكن التي تعرفها: \"conozco a Ana\"."
+  "t": "Saber مقابل conocer: طريقتان للمعرفة",
+  "x": "كلا الفعلين يعني 'يعرف' لكنهما يعملان بشكل مختلف. استخدم \"saber\" للحقائق والمعلومات والمهارات المكتسبة (ومع المصدر يعني 'يعرف كيف'). واستخدم \"conocer\" للإلمام بالأشخاص والأماكن والأشياء. القاعدة: \"saber\": \"sé, sabes, sabe\"؛ \"conocer\": \"conozco, conoces, conoce\"، مع \"a\" قبل الشخص. الخطأ الشائع: \"Sé a tu hermano\"؛ قل \"Conozco a tu hermano\". نصيحة: إن كان يمكنك لقاؤه أو زيارته فاستعمل \"conocer\"؛ وإن كان يمكنك تعلمه أو شرحه فاستعمل \"saber\". أمثلة: \"Sé cocinar, pero no conozco este restaurante.\", \"Mi abuela sabe tejer.\""
  },
  "ser-estar-contrast": {
-  "t": "ser أم estar",
-  "x": "استخدم \"ser\" للصفات الدائمة، مثل \"es alta\". واستخدم \"estar\" لحالة يمكن أن تتغيّر، مثل \"está enfermo\"."
+  "t": "Ser مقابل estar مع الصفات",
+  "x": "كلا الفعلين يعني 'يكون'. استخدم \"ser\" لما يكون عليه الشخص أو الشيء: الصفات الدائمة والهوية والطبع. واستخدم \"estar\" لحاله الآن: الحالة أو الوضع أو النتيجة. القاعدة: \"ser\" + صفة للسمات (\"es alta\")؛ \"estar\" + صفة للأحوال (\"está enfermo\"). الخطأ الشائع: \"Mi hermano es enfermo\"؛ قل \"Mi hermano está enfermo\". نصيحة: اسأل 'هل يمكن أن يتغير هذا اليوم؟'، فإن كان نعم فاستعمل \"estar\". وبعضها يتغير معناه: \"es aburrido\" تعني 'مُمِلّ' و\"está aburrido\" تعني 'يشعر بالملل'. أمثلة: \"La sopa es buena, pero hoy está fría.\", \"Mi casa es grande.\""
  },
  "tener-que-hay-que": {
-  "t": "tener que وhay que",
-  "x": "استخدم \"tener que\" مع المصدر للواجب الشخصي: \"tengo que\". واستخدم \"hay que\" مع المصدر لقاعدة عامة دون فاعل."
+  "t": "Tener que مقابل hay que: الواجب والضرورة",
+  "x": "استخدم \"tener que\" مع المصدر (infinitive) للواجب الشخصي: الفاعل مهم و\"tener\" يتغير معه. واستخدم \"hay que\" مع المصدر للضرورة العامة التي تنطبق على الجميع؛ و\"hay\" لا يتغير أبدًا. الصيغة: \"tengo\", \"tienes\", \"tiene\", \"tenemos\", \"tienen\" + \"que\" + المصدر؛ \"hay que\" + المصدر. خطأ شائع: \"Yo hay que estudiar\"؛ والصواب \"Tengo que estudiar\". نصيحة: \"hay que\" تعني 'يجب على المرء' وليس لها ضمير شخص. أمثلة: \"Tengo que ir al dentista.\", \"Hay que llegar temprano.\", \"Ustedes tienen que traer sus documentos.\""
  },
  "poder-querer-infinitive": {
-  "t": "poder وquerer",
-  "x": "بعد \"poder\" و\"querer\" استخدم المصدر مباشرة دون حرف جر: \"puedo ayudar\"، \"quiero comer\". ويغيّر الفعلان حرف الجذر e إلى ie أو o إلى ue."
+  "t": "Poder وquerer + المصدر",
+  "x": "استخدم \"poder\" ('يستطيع') و\"querer\" ('يريد') متبوعين بالمصدر مباشرة دون حرف جر، للطلب والعرض والتعبير عمّا تريد. كلاهما يغيّر حرف الجذع في المضارع إلا مع \"nosotros\": o إلى ue في \"poder\"، وe إلى ie في \"querer\". الصيغة: \"puedo\", \"puedes\", \"puede\", \"podemos\", \"pueden\" + المصدر؛ \"quiero\", \"quieres\", \"quiere\", \"queremos\", \"quieren\" + المصدر. خطأ شائع: \"Quiero a comer\"؛ والصواب \"Quiero comer\". نصيحة: صرّف الفعل الأول فقط. أمثلة: \"¿Puedes ayudarme?\", \"Quiero aprender más.\", \"Ellos no pueden venir.\""
  },
  "acabar-de": {
-  "t": "فعلتُ للتوّ",
-  "x": "استخدم \"acabar de\" مع المصدر لتقول إن شيئًا حدث قبل لحظات. صرّف \"acabar\" وحده في المضارع: \"acabo de llegar\"."
+  "t": "Acabar de + المصدر: حدث للتو",
+  "x": "استخدم \"acabar de\" مع المصدر لتقول إن شيئًا حدث قبل لحظات. يتغير \"acabar\" وحده، في زمن المضارع؛ ويبقى الفعل الثاني مصدرًا. الصيغة: \"acabo\", \"acabas\", \"acaba\", \"acabamos\", \"acaban\" + \"de\" + المصدر. خطأ شائع: \"Acabé de llegar\" بمعنى 'لقد وصلت للتو'؛ والصواب \"Acabo de llegar\". نصيحة: الإنجليزية تقول 'just' مع صيغة الماضي، لكن الإسبانية تستخدم مضارع \"acabar\". أمثلة: \"Acabo de llegar a casa.\", \"Mis padres acaban de salir.\", \"Ella acaba de comprar una bicicleta.\""
  },
  "por-para-basics": {
-  "t": "por وpara",
-  "x": "استخدم \"para\" للغرض أو الهدف أو الموعد النهائي، كما في \"para el viernes\". واستخدم \"por\" لمكان تمرّ منه أو لسبب، كما في \"por el parque\" و\"gracias por\"."
+  "t": "Por وpara: الاستخدامات الأولى",
+  "x": "استخدم \"para\" للغرض والهدف والمستلِم والموعد النهائي. واستخدم \"por\" للحركة عبر مكان وللسبب، مثل شكر شخص ما. الصيغة: \"para\" + المصدر أو اسم أو تاريخ؛ \"por\" + مكان أو سبب. خطأ شائع: \"Gracias para tu ayuda\"؛ والصواب \"Gracias por tu ayuda\". نصيحة: \"para\" تشير إلى الأمام نحو هدف، مثل 'من أجل'؛ و\"por\" تنظر إلى الطريق الذي تمرّ به أو إلى السبب وراء الشيء. أمثلة: \"Estudio para ser médico.\", \"Camino por el parque.\", \"Necesito el informe para el viernes.\""
  },
  "comparatives-regular": {
-  "t": "المقارنة بـ más وmenos",
-  "x": "للمقارنة بين شيئين استخدم \"más\" أو \"menos\" مع صفة ثم \"que\": \"Mi casa es más grande que la tuya\"."
+  "t": "المقارنة بـ más / menos ... que",
+  "x": "لمقارنة شيئين مختلفين، ضع \"más\" ('أكثر') أو \"menos\" ('أقل') قبل الصفة، ثم \"que\" بمعنى 'من'. تتفق الصفة مع الاسم الأول. الصيغة: A + \"ser\" + \"más\" أو \"menos\" + صفة + \"que\" + B. خطأ شائع: \"Mi casa es más grande de la tuya\"؛ والصواب \"Mi casa es más grande que la tuya\". نصيحة: نهايات '-er' في الإنجليزية و'more' كلتاهما \"más\"؛ وتصلح مع الأسماء أيضًا، كما في \"más verduras que\". أمثلة: \"Mi hermano es más alto que yo.\", \"Una bicicleta es menos rápida que un tren.\", \"Ella come más verduras que su hermano.\""
  },
  "superlatives": {
-  "t": "الأكثر والأفضل",
-  "x": "لصيغة التفضيل استخدم أداة التعريف مع \"más\" أو \"menos\" وصفة ثم \"de\": \"el más alto de la clase\". والصيغتان الشاذتان هما \"mejor\" و\"peor\"."
+  "t": "صيغة التفضيل العليا: el más, el mejor",
+  "x": "للقول إن شيئًا هو الأكثر أو الأقل، استخدم أداة التعريف + \"más\" أو \"menos\" + صفة، و\"de\" للمجموعة. أما \"mejor\" ('الأفضل') و\"peor\" ('الأسوأ') الشاذتان فتدلان أصلًا على 'الأكثر'، لذا لا تأخذان \"más\". الصيغة: \"el\" أو \"la\" أو \"los\" أو \"las\" + اسم + \"más\" أو \"menos\" + صفة + \"de\" + المجموعة؛ \"el mejor\", \"la peor\". خطأ شائع: \"el más mejor\"؛ والصواب \"el mejor\". نصيحة: 'في المدينة' هي \"de la ciudad\" وليست \"en\". أمثلة: \"Es el mejor restaurante de la ciudad.\", \"Este es el edificio más alto de la ciudad.\", \"Julia es la persona más simpática de mi familia.\""
  },
  "tan-como": {
-  "t": "بقدر، بعدد",
-  "x": "لتقول إن شيئين متساويان استخدم \"tan\" مع صفة ثم \"como\". ومع الأسماء استخدم \"tanto\" ووافقه مع الاسم: \"tantos libros como tú\"."
+  "t": "Tan / tanto ... como: المقارنة بالتساوي",
+  "x": "للقول إن شيئين متساويان، استخدم \"tan\" + صفة أو ظرف + \"como\". ومع الأسماء استخدم \"tanto\" + اسم + \"como\"، واجعل \"tanto\" يتفق مع الاسم. الصيغة: \"tan\" + صفة + \"como\"؛ \"tanto\" أو \"tanta\" أو \"tantos\" أو \"tantas\" + اسم + \"como\". خطأ شائع: \"Mi casa es tan grande que la tuya\"؛ والصواب \"Mi casa es tan grande como la tuya\". نصيحة: \"tan\" لا يتغير أبدًا، لكن \"tanto\" يطابق الاسم. أمثلة: \"Mi casa es tan grande como la tuya.\", \"Tengo tantos amigos como tú.\", \"Ella no es tan rápida como su hermano.\""
  },
  "adverbs-mente": {
-  "t": "ظروف تنتهي بـ -mente",
-  "x": "لتكوين كثير من الظروف أضف \"-mente\" إلى صيغة المؤنّث من الصفة: \"rápida\" تصبح \"rápidamente\". وأبقِ علامة نبر الصفة، كما في \"fácilmente\"."
+  "t": "الظروف المنتهية بـ -mente",
+  "x": "كثير من ظروف الحال تأتي من الصفات وتجيب عن السؤال 'كيف؟'. أضف \"-mente\" إلى صيغة المؤنث المفرد للصفة. إذا كانت في الصفة علامة نبر مكتوبة، يحتفظ بها الظرف، ولا تتغير الصفات المنتهية بـ -e أو بحرف ساكن. الصيغة: \"lenta\" تصبح \"lentamente\"؛ و\"fácil\" تصبح \"fácilmente\". خطأ شائع: \"lentomente\"؛ والصواب \"lentamente\". نصيحة: \"-mente\" تعمل مثل '-ly' في الإنجليزية؛ أضفها إلى صيغة المؤنث. أمثلة: \"Mi abuelo camina lentamente.\", \"Ella habla claramente.\", \"Resolvió el problema fácilmente.\""
  },
  "frequency-adverbs": {
-  "t": "ظروف التكرار",
-  "x": "تبيّن ظروف التكرار عدد مرات فعلك لشيء: \"siempre\" دائمًا، \"a veces\" أحيانًا، \"nunca\" أبدًا. ومع \"nunca\" قبل الفعل لا تضف \"no\"."
+  "t": "ظروف التكرار: siempre, a veces, nunca",
+  "x": "ظروف التكرار تقول كم مرة تفعل شيئًا: \"siempre\" ('دائمًا')، \"casi siempre\" ('تقريبًا دائمًا')، \"a veces\" ('أحيانًا')، \"casi nunca\" ('نادرًا جدًا') و\"nunca\" ('أبدًا'). وتأتي عادةً قبل الفعل. الصيغة: ظرف + فعل؛ \"no\" + فعل + \"nunca\". خطأ شائع: \"Yo no nunca como carne\"؛ والصواب \"Nunca como carne\". نصيحة: تقبل الإسبانية النفي المزدوج: إذا جاءت \"nunca\" بعد الفعل فضع \"no\" قبله؛ وإذا جاءت \"nunca\" أولًا فلا تضف \"no\". أمثلة: \"Siempre desayuno temprano.\", \"A veces voy al cine.\", \"Nunca tomo café por la noche.\""
  },
  "ya-todavia": {
-  "t": "ya وtodavía",
-  "x": "استخدم \"ya\" لتقول إن شيئًا حدث بالفعل. واستخدم \"todavía\" لتقول إن شيئًا ما زال قائمًا أو لم يحدث بعد، كما في \"todavía no\"."
+  "t": "Ya وtodavía: بالفعل، لا يزال، ليس بعد",
+  "x": "استخدم \"ya\" بمعنى 'بالفعل' عندما يكون الشيء قد حدث، وفي الأسئلة بمعنى 'هل ... بعد'. واستخدم \"todavía\" بمعنى 'لا يزال'، أو مع \"no\" بمعنى 'ليس بعد'. وكلتاهما تأتي عادةً قبل الفعل. الصيغة: \"ya\" + فعل؛ \"todavía\" + فعل؛ \"todavía no\" + فعل. خطأ شائع: \"Ya no he cenado\" بمعنى 'لم أتناول العشاء بعد'؛ والصواب \"Todavía no he cenado\". نصيحة: \"ya no\" تعني 'لم يعد'، وهي فكرة مختلفة، فاحتفظ بـ \"todavía no\" لمعنى 'ليس بعد'. أمثلة: \"Ya terminé.\", \"Todavía no he cenado.\", \"¿Ya terminaste la tarea?\""
  },
  "numbers-100-plus": {
-  "t": "أعداد فوق المئة",
-  "x": "تتوافق المئات مع الاسم في الجنس: \"doscientos pesos\"، \"doscientas casas\". استخدم \"cien\" وحده و\"ciento\" قبل الأعداد الأخرى، كما في \"ciento veinte\"."
+  "t": "الأعداد فوق 100: المئات والآلاف",
+  "x": "تتفق المئات في الجنس مع الاسم المعدود: \"doscientos pesos\", \"doscientas casas\". استخدم \"cien\" للمئة تمامًا وقبل \"mil\" أو \"millones\"؛ واستخدم \"ciento\" قبل العشرات والآحاد. و\"Mil\" ('ألف') لا يتغير أبدًا. المئات الشاذة هي \"quinientos\" و\"setecientos\" و\"novecientos\". الصيغة: \"ciento\" + عدد؛ \"mil\" + مئات + عشرات. خطأ شائع: \"cien veinte\"؛ والصواب \"ciento veinte\". نصيحة: \"cien\" لا تأتي قبل العشرات أو الآحاد: \"ciento uno\". أمثلة: \"Cuesta mil doscientos pesos.\", \"Hay setecientas sillas.\", \"Mi ciudad tiene ciento veinte mil habitantes.\""
  },
  "ordinal-numbers": {
-  "t": "الأعداد الترتيبية",
-  "x": "تتوافق الأعداد الترتيبية مثل \"primero\" و\"segundo\" و\"tercero\" مع الاسم. ويصبح \"Primero\" و\"tercero\" إلى \"primer\" و\"tercer\" قبل اسم مذكّر."
+  "t": "الأعداد الترتيبية: من primero إلى décimo",
+  "x": "تحدد الأعداد الترتيبية المرتبة: الطوابق والتواريخ والأدوار. وتتفق مع الاسم في الجنس والعدد، كما في \"primero\" و\"primera\". يفقد \"Primero\" و\"tercero\" حرف -o الأخير قبل الاسم المذكر المفرد. الصيغة: \"primero\", \"segundo\", \"tercero\", \"cuarto\", \"quinto\", \"sexto\", \"séptimo\", \"octavo\", \"noveno\", \"décimo\". خطأ شائع: \"el tercero piso\"؛ والصواب \"el tercer piso\". نصيحة: بعد العاشر يستخدم المتحدثون عادةً الأعداد العادية، كما في \"el piso doce\". أمثلة: \"Vivo en el tercer piso.\", \"Es la primera vez que viajo a Chile.\", \"Febrero es el segundo mes del año.\""
  },
  "place-prepositions": {
-  "t": "حروف الجر للمكان",
-  "x": "تبيّن عبارات مثل \"debajo de\" و\"enfrente de\" و\"cerca de\" مكان الشيء. قبل \"el\" يصبح \"de\" إلى \"del\": \"enfrente del banco\"."
+  "t": "حروف الجر المكانية",
+  "x": "عبارات مثل \"al lado de\" و\"enfrente de\" و\"cerca de\" و\"lejos de\" و\"debajo de\"، مع كلمة \"entre\"، تحدد مكان الشيء، وغالبًا مع \"estar\". ومعظمها ينتهي بـ \"de\"، و\"de\" قبل \"el\" تندمج فتصبح \"del\". الصيغة: \"estar\" + عبارة مكان مثل \"cerca de\" + اسم؛ \"de\" + \"el\" تصبح \"del\". خطأ شائع: \"enfrente de el banco\"؛ والصواب \"enfrente del banco\". نصيحة: \"entre\" لا تأخذ \"de\" أبدًا؛ فهي تربط الشيئين مباشرة. أمثلة: \"El banco está al lado del parque.\", \"La farmacia está enfrente del banco.\", \"Mi casa está cerca de la escuela.\""
  },
  "time-hace": {
-  "t": "hace بمعنى منذ",
-  "x": "استخدم \"hace\" مع مدة زمنية بعد فعل ماضٍ لتقول منذ متى حدث الأمر: \"Llegué hace una semana\". واستخدم \"desde hace\" لما يستمر حتى الآن."
+  "t": "Hace + زمن: منذ متى",
+  "x": "استخدم \"hace\" + مدة زمنية مع فعل ماضٍ لتقول منذ متى حدث شيء. واستخدم \"desde hace\" + مدة زمنية مع فعل مضارع لشيء بدأ في الماضي ويستمر الآن. الصيغة: فعل ماضٍ + \"hace\" + زمن؛ فعل مضارع + \"desde hace\" + زمن. خطأ شائع: \"Llegué desde hace tres días\"؛ والصواب \"Llegué hace tres días\". نصيحة: الإنجليزية تضع 'ago' في النهاية، لكن الإسبانية تضع \"hace\" أولًا، ولا تتغير أبدًا: \"hace un año\", \"hace tres años\". أمثلة: \"Llegué hace tres días.\", \"Mi tía se mudó hace cinco meses.\", \"Vivo aquí desde hace dos años.\""
  },
  "question-por-que": {
-  "t": "por qué وporque",
-  "x": "اكتب \"por qué\" كلمتين مع علامة نبر في الأسئلة. واكتب \"porque\" كلمة واحدة دون علامة نبر في الأجوبة: \"¿Por qué estudias? Porque me gusta\"."
+  "t": "Por qué مقابل porque: السؤال والجواب",
+  "x": "اكتب \"por qué\" كلمتين مع علامة نبر لتسأل 'لماذا'، في الأسئلة المباشرة وغير المباشرة. واكتب \"porque\" كلمة واحدة بلا علامة نبر لتذكر السبب، بمعنى 'لأن'. الصيغة: \"por qué\" للأسئلة؛ \"porque\" للأجوبة. خطأ شائع: \"¿Porque estás triste?\"؛ والصواب \"¿Por qué estás triste?\". نصيحة: أدوات الاستفهام تحمل علامة نبر، وكلمة الجواب لا تحملها، فـ 'لماذا' كلمتان و'لأن' كلمة واحدة. أمثلة: \"¿Por qué estudias español?\", \"Porque me encanta.\", \"Dime por qué llegaste tarde.\""
  },
  "cause-consequence-simple": {
-  "t": "لأنّ وإذن",
-  "x": "استخدم \"porque\" لذكر السبب. واستخدم \"así que\" أو \"por eso\" لذكر النتيجة: \"Llovía, así que me quedé en casa\"."
+  "t": "Porque وpor eso وasí que: السبب والنتيجة",
+  "x": "للربط بين السبب والنتيجة، استخدم \"porque\" للسبب و\"por eso\" أو \"así que\" للنتيجة. \"Porque\" تقدّم السبب؛ و\"por eso\" و\"así que\" تقدّمان النتيجة، لذا يأتي السبب أولًا معهما. الصيغة: نتيجة + \"porque\" + سبب؛ سبب + \"así que\" أو \"por eso\" + نتيجة. خطأ شائع: \"Llovía, porque me quedé en casa\"؛ والصواب \"Llovía, así que me quedé en casa\". نصيحة: \"así que\" تعني 'لذلك'، و\"por eso\" تعني 'ولهذا السبب'. أمثلة: \"No salí porque llovía.\", \"Llovía, así que me quedé en casa.\", \"Tengo hambre; por eso voy a comer algo.\""
  },
  "relative-que-simple": {
-  "t": "جمل الصلة مع que",
-  "x": "استخدم \"que\" لربط اسم بمعلومات إضافية عنه. ويمكن أن تشير إلى أشخاص أو أشياء: \"el libro que compré\"."
+  "t": "الجمل الموصولة بـ que",
+  "x": "استخدم \"que\" لربط اسم بمعلومات إضافية عنه. وتصلح للأشخاص والأشياء، وتأتي الجملة الجديدة بعد الاسم مباشرة. الصيغة: اسم + \"que\" + فعل، أو اسم + \"que\" + فاعل + فعل. خطأ شائع: \"El libro que lo compré es bueno\"؛ والصواب \"El libro que compré es bueno\". نصيحة: الإنجليزية كثيرًا ما تحذف 'that'، كما في 'the book I bought'، لكن الإسبانية لا تحذف \"que\" أبدًا، ولا تكرر الاسم بـ \"lo\" أو \"la\". أمثلة: \"La casa que vendieron es muy grande.\", \"Tengo un amigo que vive en Canadá.\", \"El libro que me prestaste es muy interesante.\""
  },
  "future-simple-regular": {
-  "t": "المستقبل البسيط للأفعال المنتظمة",
-  "x": "للحديث عن المستقبل أضف النهايات إلى المصدر كاملًا: -é، -ás، -á، -emos، -án. مثال: \"hablaré\"، \"comerán\"."
+  "t": "المستقبل البسيط: الأفعال المنتظمة",
+  "x": "يتحدث المستقبل البسيط عن الخطط والتوقعات والوعود. أضف النهايات إلى المصدر كاملًا، دون تغيير الجذع، لأفعال -ar و-er و-ir جميعها. الصيغة: المصدر + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\". خطأ شائع: \"Ustedes comerás\"؛ والصواب \"Ustedes comerán\". نصيحة: النهايات هي نفسها لأنواع الأفعال الثلاثة، وكلها عدا \"-emos\" عليها علامة نبر مكتوبة. أمثلة: \"Mañana llamaré a mi tía.\", \"Te escribiré pronto.\", \"Ustedes estarán muy contentos con el resultado.\""
  },
  "future-irregular": {
-  "t": "جذور المستقبل الشاذة",
-  "x": "تغيّر بعض الأفعال جذرها في المستقبل لكنها تحتفظ بالنهايات نفسها: \"tendr-\"، \"har-\"، \"podr-\"، \"dir-\"، \"saldr-\"، \"vendr-\"."
+  "t": "جذوع المستقبل الشاذة",
+  "x": "بعض الأفعال الشائعة تغيّر جذعها في المستقبل لكنها تأخذ النهايات نفسها كالأفعال المنتظمة، فلا يُستخدم المصدر كاملًا. الصيغة: جذع + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\". الجذوع: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\", \"sabr-\", \"querr-\", \"pondr-\". خطأ شائع: \"tenerá\"؛ والصواب \"tendrá\". نصيحة: معظمها يحذف حرف العلة من النهاية، كما في \"podr-\"، وبعضها يضيف d مكانه، كما في \"salir\" التي تصبح \"saldr-\"؛ و\"har-\" و\"dir-\" يفقدان مقطعًا. أمثلة: \"Tendré tiempo el sábado.\", \"Haré las compras mañana.\", \"Ellos me dirán la verdad.\""
  },
  "future-probability": {
-  "t": "المستقبل للتخمين",
-  "x": "يمكننا استخدام زمن المستقبل للتخمين عن الحاضر. ويعني احتمالًا. مثال: \"Estará en casa\" تعني أنه على الأرجح في البيت."
+  "t": "المستقبل للاحتمال: التخمين عن الآن",
+  "x": "تستخدم الإسبانية زمن المستقبل للتخمين عن الحاضر، مثل 'must be' أو 'probably' في الإنجليزية. الفعل يحدث الآن لا لاحقًا، والسياق يبيّن أنه تخمين. الصيغة: صيغة المستقبل = 'على الأرجح' + معنى المضارع. خطأ شائع: \"Pedro estaré en la oficina\"؛ والصواب \"Pedro estará en la oficina\". نصيحة: استخدمه للتخمين وللأوقات أو الأسعار التقريبية؛ أما الحقائق التي تعرفها فاستخدم لها المضارع. أمثلة: \"Ya serán las diez.\", \"Estará en casa.\", \"Ese abrigo será muy caro porque es de cuero.\""
  },
  "conditional-polite": {
-  "t": "طلبات مهذّبة بصيغة الاحتمال",
-  "x": "تجعل صيغة الاحتمال (condicional) الطلبات ألطف وأكثر تهذيبًا. استخدم \"podría\" و\"querría\" و\"me gustaría\". مثال: \"¿Podría ayudarme?\""
+  "t": "الشرطي للطلبات المهذبة",
+  "x": "يجعل الشرطي (conditional) الطلبات والعروض والرغبات أنعم وأكثر تهذيبًا من المضارع. يُشكَّل من المصدر، أو من جذع مثل \"podr-\" أو \"querr-\"، + \"-ía\", \"-ías\", \"-ía\", \"-íamos\", \"-ían\". أنفع الصيغ \"podría\" ('هل يمكنك')، و\"querría\" ('أودّ') و\"me gustaría\" ('أودّ'). خطأ شائع: \"Me gustarías un té\"؛ والصواب \"Me gustaría un té\". نصيحة: مع \"usted\" يبدو الشرطي مهذبًا في المتاجر والفنادق والمكاتب. أمثلة: \"¿Podría abrir la ventana?\", \"Me gustaría un té.\", \"Buenas tardes, querría una habitación doble.\""
  },
  "conditional-advice": {
-  "t": "تقديم النصيحة",
-  "x": "لتقديم النصيحة استخدم صيغة الاحتمال من \"deber\" أو عبارة \"yo que tú\" مع صيغة الاحتمال. مثال: \"Deberías descansar\"."
+  "t": "الشرطي لتقديم النصيحة",
+  "x": "لتقديم النصيحة، استخدم الشرطي من \"deber\"، أو \"yo que tú\" + الشرطي، بمعنى 'لو كنت مكانك'. كلاهما أنعم من الأمر. الصيغة: \"debería\", \"deberías\", \"deberían\"؛ \"yo que tú\" + الشرطي. خطأ شائع: \"Yo que tú, hablaré con ella\"؛ والصواب \"Yo que tú, hablaría con ella\". نصيحة: \"debes\" تبدو كأمر، بينما \"deberías\" تبدو مثل 'should' في الإنجليزية. أمثلة: \"Deberías descansar.\", \"Yo que tú, hablaría con ella.\", \"Ustedes deberían comer menos azúcar.\""
  },
  "past-perfect": {
-  "t": "الماضي البعيد",
-  "x": "استخدم \"había\" مع اسم المفعول لفعل ماضٍ حدث قبل فعل ماضٍ آخر. مثال: \"Ya había salido\" تعني أنه كان قد غادر بالفعل."
+  "t": "الماضي التام: pluscuamperfecto",
+  "x": "يبيّن الماضي التام أن فعلًا ماضيًا حدث قبل فعل ماضٍ آخر أو قبل لحظة ماضية. الصيغة: \"había\", \"habías\", \"había\", \"habíamos\", \"habían\" + اسم المفعول (past participle) (\"-ado\" أو \"-ido\"). خطأ شائع: \"La película ya ha empezado cuando llegamos\"؛ والصواب \"La película ya había empezado cuando llegamos\". نصيحة: \"había\" تقابل 'had' في الإنجليزية، واسم المفعول لا يتغير أبدًا؛ ومن الشاذ منه \"visto\" و\"hecho\" و\"dicho\". أمثلة: \"Cuando llegamos, la película ya había empezado.\", \"Nunca había visto el mar.\", \"Ellos ya habían salido.\""
  },
  "pret-vs-imperfect-narrative": {
-  "t": "الماضي البسيط والناقص في القصص",
-  "x": "في القصة استخدم الماضي الناقص للخلفية وللأفعال المتكرّرة. واستخدم الماضي البسيط للأحداث التي تقع وتنتهي. مثال: \"Dormía cuando sonó el teléfono\"."
+  "t": "الماضي البسيط مقابل الماضي الناقص في القصص",
+  "x": "في القصة يرسم الماضي الناقص (imperfect) المشهد: الخلفية والطقس والمشاعر والأفعال المتكررة. أما الماضي البسيط (preterite) فيحرّك الحبكة بأحداث تبدأ أو تقع أو تنتهي. وكثيرًا ما يقاطع حدثٌ بصيغة الماضي البسيط فعلًا بصيغة الماضي الناقص. الصيغة: الماضي الناقص (\"-aba\", \"-ía\") للمشهد + الماضي البسيط (\"-é\", \"-ó\", \"-ió\") للأحداث. خطأ شائع: \"Dormí cuando sonó el teléfono\"؛ والصواب \"Dormía cuando sonó el teléfono\". نصيحة: الماضي الناقص هو المسرح، والماضي البسيط هو الحدث. أمثلة: \"Era de noche y llovía cuando sonó el teléfono.\", \"Cuando era niña, jugaba con mis primos.\""
  },
  "pret-meaning-change": {
-  "t": "أفعال يتغيّر معناها في الماضي",
-  "x": "يتغيّر معنى بعض الأفعال في الماضي البسيط. \"Supe\" تعني عرفتُ (علمتُ)، و\"conocí\" تعني تعرّفتُ إلى، و\"pude\" تعني تمكّنتُ من."
+  "t": "أفعال تتغير معانيها في الماضي البسيط",
+  "x": "بعض الأفعال لها معنى في الماضي الناقص ومعنى آخر مختلف، يشبه الحدث، في الماضي البسيط. مع \"saber\" تعني \"sabía\" 'كنت أعرف' و\"supe\" 'علمتُ'. ومع \"conocer\" تعني \"conocí\" 'تعرّفتُ على'. ومع \"poder\" تعني \"pude\" 'تمكّنتُ من' و\"no pude\" 'لم أتمكن'. ومع \"querer\" تعني \"quise\" 'حاولتُ'. خطأ شائع: \"Ayer sabía la verdad\" بمعنى 'علمتُ'؛ والصواب \"Ayer supe la verdad\". نصيحة: الماضي البسيط يدل على لحظة واحدة. أمثلة: \"Ayer supe la verdad.\", \"Conocí a su hermano en la fiesta.\", \"Por fin pude abrir la puerta.\""
  },
  "perfect-vs-preterite": {
-  "t": "الماضي التام أم البسيط",
-  "x": "استخدم الماضي التام للخبرة حتى الآن أو لفترة لم تنتهِ. واستخدم الماضي البسيط لوقت منتهٍ. مثال: \"Esta semana he trabajado\" و\"Ayer trabajé\"."
+  "t": "المضارع التام مقابل الماضي البسيط",
+  "x": "استخدم المضارع التام للتجارب حتى الآن أو لفترة لم تنتهِ، مثل 'هذا العام' أو 'هذا الأسبوع'. واستخدم الماضي البسيط لفعل في زمن انتهى، مثل 'أمس' أو 'العام الماضي'. الصيغة: \"he\", \"has\", \"ha\", \"hemos\", \"han\" + اسم المفعول؛ الماضي البسيط لزمن منتهٍ. خطأ شائع: \"Ayer he ido al mercado\"؛ والصواب \"Ayer fui al mercado\". نصيحة: كلمات الزمن ترشدك، مع أن كثيرًا من متحدثي أمريكا اللاتينية يستخدمون الماضي البسيط أكثر. أمثلة: \"Este año he viajado mucho.\", \"El año pasado viajé poco.\", \"Hasta ahora nunca he probado sushi.\""
  },
  "past-progressive": {
-  "t": "أفعال جارية في الماضي",
-  "x": "استخدم \"estaba\" مع الجيروند لوصف فعل كان جاريًا في الماضي. مثال: \"Estaba cocinando cuando llegaste\"."
+  "t": "Estar في الماضي الناقص + gerund",
+  "x": "استخدم \"estaba\" + gerund لوصف فعل كان جاريًا في لحظة من الماضي، وغالبًا ما يقاطعه حدث آخر. الصيغة: \"estaba\", \"estabas\", \"estaba\", \"estábamos\", \"estaban\" + gerund (\"-ando\" أو \"-iendo\"). خطأ شائع: \"Estaba cocinado cuando llegaste\"؛ والصواب \"Estaba cocinando cuando llegaste\". نصيحة: \"estar\" وحده يتغير؛ أما الـ gerund فلا يتغير أبدًا، تمامًا مثل '-ing' في الإنجليزية. أمثلة: \"Estaba cocinando cuando llegaste.\", \"Mis hijos estaban jugando en el parque.\", \"Nosotros estábamos viendo una película.\""
  },
  "subj-present-forms": {
-  "t": "صيغ المضارع الافتراضي",
-  "x": "للمضارع الافتراضي (subjuntivo) خذ صيغة \"yo\" من المضارع، واحذف -o، وأضف الحركة المعاكسة: -e لأفعال -ar و-a لأفعال -er و-ir. مثال: \"tenga\"، \"cierres\"."
+  "t": "صيغ المضارع الالتباسي (subjunctive)",
+  "x": "يُستخدم المضارع الالتباسي بعد تعبيرات معينة، مثل الرغبات والآمال. لتشكيله، خذ صيغة \"yo\" من المضارع، واحذف \"-o\"، وأضف حرف العلة المعاكس: نهايات \"-e\" لأفعال -ar، ونهايات \"-a\" لأفعال -er و-ir. الصيغة: \"hablo\" تصبح \"hable\"؛ و\"tengo\" تصبح \"tenga\"؛ و\"cierro\" تصبح \"cierre\". خطأ شائع: \"Espero que tienes un buen viaje\"؛ والصواب \"Espero que tengas un buen viaje\". نصيحة: أفعال -ar تنتقل إلى e، وأفعال -er و-ir تنتقل إلى a. أمثلة: \"Espero que tengas un buen viaje.\", \"Ojalá que Marta vuelva pronto.\""
  },
  "subj-wishes": {
-  "t": "الافتراضي بعد الرغبات",
-  "x": "بعد أفعال الرغبة والطلب والتفضيل استخدم \"que\" والصيغة الافتراضية عندما يتغيّر الفاعل. مثال: \"Quiero que vengas\"."
+  "t": "Subjunctive بعد الرغبات والطلبات",
+  "x": "بعد أفعال الإرادة والطلب والتفضيل، استخدم \"que\" + subjunctive عندما يتغير الفاعل: أنا أريد، أنت تفعل. وإذا بقي الفاعل نفسه فاستخدم المصدر بدلًا من ذلك. الصيغة: \"querer\" أو \"pedir\" أو \"preferir\" + \"que\" + subjunctive. خطأ شائع: \"Quiero que vienes a mi fiesta\"؛ والصواب \"Quiero que vengas a mi fiesta\". نصيحة: فاعل واحد يأخذ المصدر: \"Quiero comer\"؛ وفاعلان يأخذان subjunctive: \"Quiero que comas\". أمثلة: \"Quiero que vengas a mi fiesta.\", \"Te pido que me ayudes con la tarea.\", \"El profesor prefiere que trabajemos en silencio.\""
  },
  "subj-emotion": {
-  "t": "الافتراضي بعد المشاعر",
-  "x": "بعد عبارات الشعور مثل \"me alegra que\" و\"lamento que\" استخدم الصيغة الافتراضية عندما يتغيّر الفاعل. مثال: \"Me alegra que estés aquí\"."
+  "t": "Subjunctive بعد المشاعر",
+  "x": "بعد تعبيرات الشعور، مثل \"me alegra que\" و\"lamento que\" و\"siento que\" و\"me molesta que\"، استخدم subjunctive عندما يتغير الفاعل. المشاعر في الجملة الرئيسية، وفعل subjunctive يسمّي السبب. الصيغة: تعبير شعور + \"que\" + subjunctive. خطأ شائع: \"Me alegra que estás aquí\"؛ والصواب \"Me alegra que estés aquí\". نصيحة: مع الفاعل نفسه استخدم المصدر: \"Me alegra estar aquí\". أمثلة: \"Me alegra que estés aquí.\", \"Lamento que ustedes no puedan venir a la boda.\", \"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
   "t": "الافتراضي بعد الشك",

@@ -120,244 +120,244 @@
   "x": "दिन और महीने छोटे अक्षरों में लिखे जाते हैं, और तारीख़ में पहले संख्या, फिर \"de\", फिर महीना आता है। सूत्र: \"el\" + संख्या + \"de\" + महीना, जैसे \"el cinco de mayo\"। दिन हैं \"lunes\", \"martes\", \"miércoles\", \"jueves\", \"viernes\", \"sábado\" और \"domingo\"। आम गलती: \"Mi cumpleaños es el cinco en mayo.\"; सही है \"Mi cumpleaños es el cinco de mayo.\" सुझाव: दिन के साथ \"el\" का अर्थ उस दिन 'को' है: \"el lunes\"। उदाहरण: \"Mi cumpleaños es el cinco de mayo.\", \"El martes voy al banco.\", \"Después de marzo viene abril.\""
  },
  "weather-hacer": {
-  "t": "मौसम की बात करना",
-  "x": "ज़्यादातर मौसम के लिए \"hace\" का प्रयोग करें, जैसे \"hace calor\" और \"hace frío\"। कुछ संज्ञाओं के साथ \"hay\" आता है, जैसे \"hay lluvia\"। बारिश के लिए \"llueve\" का प्रयोग करें।"
+  "t": "मौसम: hacer, hay और llover",
+  "x": "स्पेनिश में मौसम बताने के लिए केवल अन्य पुरुष एकवचन की क्रियाएँ चलती हैं। तापमान और हालात के साथ \"hace\" ('यह ठंड बनाता है'), आसमान या हवा में मौजूद चीज़ों के लिए \"hay\" ('है') और बारिश के लिए \"llover\" लगाएँ, जिसमें o बदलकर ue हो जाता है। सूत्र: \"hace\" + calor/frío/sol/viento; \"hay\" + niebla/nubes/tormenta; \"llueve\"। आम गलती: \"Es calor\"; कहें \"Hace calor\"। सुझाव: अंग्रेज़ी में 'it is hot' कहते हैं, पर स्पेनिश में 'यह गर्मी बनाता है', इसलिए \"calor\" और \"frío\" के साथ \"ser\" या \"estar\" न लगाएँ। उदाहरण: \"Hoy hace frío y llueve.\", \"Hay mucho viento.\""
  },
  "muy-mucho": {
-  "t": "Muy और mucho",
-  "x": "विशेषण या क्रियाविशेषण से पहले \"muy\" का प्रयोग करें। क्रिया के बाद \"mucho\" का प्रयोग करें। उदाहरण: \"muy rico\", \"como mucho\"।"
+  "t": "Muy बनाम mucho: बहुत और अधिक",
+  "x": "दोनों शब्द मात्रा या स्तर बताते हैं, पर उनकी जगह अलग है। \"Muy\" ('बहुत') विशेषण या दूसरे क्रियाविशेषण से पहले आता है और कभी नहीं बदलता। \"Mucho\" ('अधिक') क्रिया के बाद आता है और वह भी नहीं बदलता; संज्ञा से पहले यह विशेषण बन जाता है और उसके अनुसार बदलता है, जैसे \"muchos libros\"। सूत्र: \"muy\" + विशेषण/क्रियाविशेषण; क्रिया + \"mucho\"। आम गलती: \"Es mucho rico\"; कहें \"Es muy rico\"। सुझाव: आगे का शब्द देखें: गुण बताने वाले शब्द के लिए \"muy\", क्रिया के लिए \"mucho\"। उदाहरण: \"La sopa está muy rica.\", \"Mi hermano duerme mucho.\", \"Ella camina muy rápido.\""
  },
  "tambien-tampoco": {
-  "t": "También और tampoco",
-  "x": "सकारात्मक वाक्य से सहमति जताने के लिए \"también\" का प्रयोग करें। नकारात्मक वाक्य से सहमति जताने के लिए \"tampoco\" का प्रयोग करें। उदाहरण: \"Yo también trabajo.\", \"Ella tampoco come carne.\""
+  "t": "También और tampoco: भी और भी नहीं",
+  "x": "सकारात्मक कथन से सहमत होने के लिए \"también\" ('भी') और नकारात्मक कथन से सहमत होने के लिए \"tampoco\" ('भी नहीं') लगाएँ। दोनों कर्ता सर्वनाम के बाद अकेले उत्तर के रूप में भी आ सकते हैं। सूत्र: सकारात्मक विचार + \"también\"; नकारात्मक विचार + \"tampoco\", जैसे \"Yo tampoco\"। आम गलती: \"Yo no como carne también\"; कहें \"Yo tampoco como carne\"। सुझाव: \"tampoco\" में नकारात्मकता पहले से है, इसलिए क्रिया से पहले \"no\" न जोड़ें: 'वह भी नहीं' का रूप \"Ella tampoco come\" है। उदाहरण: \"Yo también trabajo.\", \"Ella tampoco come carne.\", \"A mí también me gusta el helado.\""
  },
  "formal-usted": {
-  "t": "Tú और usted",
-  "x": "दोस्तों, परिवार और बच्चों के साथ \"tú\" का प्रयोग करें। बड़ों या अजनबियों से शिष्ट बातचीत में \"usted\" का प्रयोग करें। Usted के साथ क्रिया का वही रूप आता है जो él और ella के साथ आता है। उदाहरण: \"¿Cómo está usted?\""
+  "t": "Tú और usted: अनौपचारिक और औपचारिक 'आप/तुम'",
+  "x": "स्पेनिश में एक व्यक्ति को 'आप/तुम' कहने के दो तरीके हैं। दोस्तों, परिवार, बच्चों और हमउम्र लोगों के साथ \"tú\" लगाएँ; बड़ों, अजनबियों और विनम्र या पेशेवर स्थितियों में \"usted\"। सूत्र: \"tú\" + मध्यम पुरुष की क्रिया (\"estás\"); \"usted\" + अन्य पुरुष एकवचन की क्रिया (\"está\"), जो \"él\" और \"ella\" वाला ही रूप है। आम गलती: \"¿Cómo estás usted?\"; कहें \"¿Cómo está usted?\"। सुझाव: \"usted\" 'वह' की क्रिया उधार लेता है, इसीलिए यह आदरपूर्ण और दूरी वाला लगता है। उदाहरण: \"¿Cómo está usted, señora López?\", \"Abuela, ¿cómo estás hoy?\""
  },
  "basic-connectors": {
-  "t": "जोड़ने वाले शब्द: y, pero, o",
-  "x": "जोड़ने के लिए \"y\", विरोध के लिए \"pero\", विकल्प के लिए \"o\", और कारण के लिए \"porque\" का प्रयोग करें। उदाहरण: \"Estudio español porque me gusta.\""
+  "t": "विचार जोड़ना: y, pero, porque, o",
+  "x": "चार छोटे शब्द छोटे विचारों को जोड़ते हैं। \"Y\" जोड़ता है ('और'), \"pero\" विरोध दिखाता है ('लेकिन'), \"porque\" कारण देता है ('क्योंकि') और \"o\" विकल्प देता है ('या')। सूत्र: विचार 1 + योजक + विचार 2, और \"pero\" से पहले अल्पविराम। आम गलती: \"Estudio español pero me gusta\"; कहें \"Estudio español porque me gusta\", क्योंकि दूसरा विचार कारण है, विरोध नहीं। सुझाव: \"porque\" एक शब्द है और \"¿Por qué?\" का उत्तर देता है; दो शब्दों वाला \"por qué\" केवल प्रश्न पूछता है। उदाहरण: \"Estudio español porque me gusta, pero es difícil.\", \"¿Quieres té o café con el desayuno?\""
  },
  "ir-a-near-future": {
-  "t": "Ir a + क्रिया का मूल रूप",
-  "x": "आप क्या करने वाले हैं, यह बताने के लिए \"ir\" का कोई रूप, फिर \"a\", फिर क्रिया का मूल रूप लगाएँ। उदाहरण: \"Voy a comer.\""
+  "t": "Ir a + क्रिया का मूल रूप: योजनाएँ और निकट भविष्य",
+  "x": "योजनाओं और जल्द होने वाली बातों के लिए \"ir a\" के साथ क्रिया का मूल रूप (infinitive) लगाएँ। रोज़ की स्पेनिश में निकट भविष्य बताने का यह सबसे आम तरीका है। सूत्र: रूपांतरित \"ir\" (\"voy, vas, va, vamos, van\") + \"a\" + मूल क्रिया। आम गलती: \"Voy comer\"; कहें \"Voy a comer\"। सुझाव: यह अंग्रेज़ी 'I am going to eat' जैसा ही चलता है: व्यक्ति के साथ केवल \"ir\" बदलता है, छोटा \"a\" कभी नहीं छूटता, और दूसरी क्रिया हमेशा मूल रूप में रहती है। उदाहरण: \"Esta tarde voy a comer con mi tía.\", \"Mis amigos van a viajar en diciembre.\", \"Vamos a cenar en casa.\""
  },
  "pret-regular": {
-  "t": "नियमित क्रियाओं का भूतकाल",
-  "x": "पूरे हो चुके कामों के लिए preterite का प्रयोग करें। -ar क्रियाओं में -é, -aste, -ó, -amos, -aron जोड़ें। -er और -ir क्रियाओं में -í, -iste, -ió, -imos, -ieron जोड़ें, जैसे \"hablé\" और \"comí\"।"
+  "t": "नियमित क्रियाओं का preterite",
+  "x": "Preterite अतीत में किसी निश्चित समय पर पूरी हो चुकी क्रियाओं को बताता है। -ar, -er या -ir हटाकर प्रत्यय जोड़ें। सूत्र: -ar क्रियाएँ: -é, -aste, -ó, -amos, -aron; -er और -ir क्रियाएँ: -í, -iste, -ió, -imos, -ieron। आम गलती: \"Ayer yo hablo con Luis\"; कहें \"Ayer hablé con Luis\"। सुझाव: लिखित उच्चारण-चिह्न मायने रखते हैं, क्योंकि \"hablo\" वर्तमान है पर \"habló\" भूतकाल, और -ar क्रियाओं का \"nosotros\" रूप जैसे \"hablamos\" वर्तमान और भूतकाल में एक जैसा है। उदाहरण: \"Ayer comí tacos y hablé con Luis.\", \"Ella escribió un correo a su jefe.\", \"Ustedes bailaron mucho.\""
  },
  "pret-ser-ir": {
-  "t": "ser और ir का भूतकाल",
-  "x": "क्रियाओं \"ser\" और \"ir\" के preterite रूप एक जैसे हैं: fui, fuiste, fue, fuimos, fueron। अर्थ \"was\" (था) है या \"went\" (गया), यह संदर्भ से पता चलता है।"
+  "t": "ser और ir का preterite: fui, fue",
+  "x": "Preterite में \"ser\" ('होना') और \"ir\" ('जाना') के रूप बिलकुल एक जैसे हैं, इसलिए संदर्भ से पता चलता है कि अर्थ 'था' है या 'गया'। इन्हें पूरी हो चुकी घटनाओं के लिए लगाएँ: की गई यात्रा, या कोई पूरा हुआ अच्छा या बुरा आयोजन। सूत्र: \"fui, fuiste, fue, fuimos, fueron\"। आम गलती: \"Ayer yo fue al cine\"; कहें \"Ayer yo fui al cine\"। सुझाव: \"a\" के बाद क्रिया का अर्थ 'गया' है (\"fui a\"); विशेषण या संज्ञा से पहले अर्थ 'था' है (\"fue buena\")। उदाहरण: \"Fui al cine y la película fue buena.\", \"El año pasado fuimos a México.\""
  },
  "pret-irregular-common": {
-  "t": "भूतकाल के आम अनियमित रूप",
-  "x": "कुछ आम क्रियाओं का preterite में धातु अनियमित होता है, जैसे \"hacer\" (hic-), \"tener\" (tuv-) और \"dar\" (di-)। इनके प्रत्ययों पर मात्रा-चिह्न नहीं लगता, जैसे \"hice\" और \"tuvo\"।"
+  "t": "आम अनियमित preterite",
+  "x": "कई बहुत आम क्रियाओं का preterite में अनियमित धातु होता है और वे एक ही प्रत्यय-समूह लेती हैं, जिसमें उच्चारण-चिह्न नहीं होते। सूत्र: धातु + -e, -iste, -o, -imos, -ieron। धातुएँ: \"hacer\" hic- (\"hizo\" él के लिए), \"tener\" tuv-, \"estar\" estuv-, \"poder\" pud- और \"decir\" dij- (-eron के साथ: \"dijeron\")। क्रिया \"dar\" के अपने रूप हैं, \"di\" और \"dio\"। आम गलती: \"Yo hací la tarea\"; कहें \"Yo hice la tarea\"। सुझाव: \"hice\" या \"tuvo\" पर चिह्न नहीं लगता, जबकि नियमित \"hablé\" और \"habló\" पर लगता है। उदाहरण: \"Hice la cena y tuve una llamada.\", \"Mi mamá me dio un regalo.\""
  },
  "pret-stem-change-3rd": {
-  "t": "भूतकाल में e से i का बदलाव",
-  "x": "Preterite में, वर्तमान में धातु बदलने वाली -ir क्रियाओं में केवल तृतीय पुरुष में e से i या o से u होता है: \"pidió\", \"durmió\", \"pidieron\", \"durmieron\"।"
+  "t": "Preterite में धातु-परिवर्तन: pidió, durmió",
+  "x": "जो -ir क्रियाएँ वर्तमान में धातु बदलती हैं, वे preterite में फिर बदलती हैं, पर केवल अन्य पुरुष के एकवचन और बहुवचन में: e बदलकर i और o बदलकर u हो जाता है। सूत्र: नए स्वर के साथ नियमित प्रत्यय: \"pedir\" से \"pidió, pidieron\"; \"dormir\" से \"durmió, durmieron\"; \"servir\" से \"sirvieron\"। आम गलती: \"Ella dormió poco\"; कहें \"Ella durmió poco\"। सुझाव: केवल -ir क्रियाएँ ऐसा करती हैं; \"pensar\" और \"volver\" preterite में नहीं बदलतीं। उदाहरण: \"Ella durmió poco y pidió un café.\", \"Los meseros sirvieron la sopa.\""
  },
  "pret-spelling-changes": {
-  "t": "भूतकाल में वर्तनी के बदलाव",
-  "x": "Preterite में कुछ क्रियाएँ ध्वनि बनाए रखने के लिए वर्तनी बदलती हैं। yo रूप में -car से -qué, -gar से -gué और -zar से -cé बनता है, जैसे \"busqué\" और \"llegué\"।"
+  "t": "Preterite में वर्तनी-परिवर्तन: llegué, busqué",
+  "x": "कुछ क्रियाएँ preterite के \"yo\" रूप में वर्तनी बदलती हैं, ताकि -é से पहले अंतिम व्यंजन की ध्वनि वही रहे। सूत्र: -car बदलकर -qué (\"buscar\": \"busqué\"), -gar बदलकर -gué (\"llegar\": \"llegué\"), -zar बदलकर -cé (\"empezar\": \"empecé\")। साथ ही, स्वरों के बीच बिना बलाघात वाला i, y बन जाता है: \"leer\" से \"leyó\" और \"leyeron\"। आम गलती: \"Llegé temprano\"; कहें \"Llegué temprano\"। सुझाव: -car, -gar और -zar क्रियाओं में केवल \"yo\" बदलता है; \"llegaste\" और \"llegó\" सामान्य लिखे जाते हैं। उदाहरण: \"Llegué temprano y busqué la llave.\", \"Empecé a trabajar ayer.\", \"Ella leyó el periódico.\""
  },
  "imperfect-regular": {
   "t": "नियमित क्रियाओं का imperfect",
-  "x": "भूतकाल की आदतों और चलती स्थितियों का वर्णन करने के लिए imperfect का प्रयोग करें। -ar क्रियाओं में -aba, -abas, -aba, -ábamos, -aban और -er तथा -ir क्रियाओं में -ía, -ías, -ía, -íamos, -ían जोड़ें।"
+  "x": "Imperfect अतीत की आदतों, दोहराई गई क्रियाओं और चलते दृश्यों को बताता है, यानी चीज़ें कैसी हुआ करती थीं, बिना यह कहे कि वे कब खत्म हुईं। सूत्र: -ar क्रियाएँ: -aba, -abas, -aba, -ábamos, -aban; -er और -ir क्रियाएँ: -ía, -ías, -ía, -íamos, -ían। आम गलती: \"Nosotros jugabamos\"; कहें \"Nosotros jugábamos\"। सुझाव: इसका अनुवाद 'करता था' या 'कर रहा था' से करें; -ar क्रियाओं में उच्चारण-चिह्न -ábamos पर आता है, पर हर -er/-ir रूप में í पर। उदाहरण: \"De niño jugaba en el parque y comía helado.\", \"Mi abuela hacía pan.\", \"Tú caminabas mucho en Lima.\""
  },
  "imperfect-irregular": {
-  "t": "ser, ir, ver का imperfect",
-  "x": "Imperfect में केवल तीन क्रियाएँ अनियमित हैं: \"ser\" (era, eras, era, éramos, eran), \"ir\" (iba, ibas, iba, íbamos, iban) और \"ver\" (veía, veías, veía, veíamos, veían)।"
+  "t": "ser, ir और ver का imperfect",
+  "x": "Imperfect में केवल तीन क्रियाएँ अनियमित हैं: \"ser\", \"ir\" और \"ver\"। इन्हें बाकी imperfect की तरह ही लगाएँ: वर्णन, आदतों और पहले जैसी बातों के लिए। सूत्र: \"ser\": \"era, eras, era, éramos, eran\"; \"ir\": \"iba, ibas, iba, íbamos, iban\"; \"ver\": \"veía, veías, veía, veíamos, veían\"। आम गलती: \"Antes yo soy tímido\"; कहें \"Antes yo era tímido\"। सुझाव: preterite में \"ser\" और \"ir\" \"fui\" साझा करते हैं, पर imperfect में अलग हैं: \"era\" यानी 'था', \"iba\" यानी 'जाया करता था'। उदाहरण: \"Antes era tímido.\", \"Íbamos a la playa.\", \"Veíamos películas los sábados.\""
  },
  "pret-vs-imperfect-intro": {
-  "t": "Preterite या imperfect",
-  "x": "पृष्ठभूमि में चल रहे काम या आदत के लिए imperfect का प्रयोग करें। पूरे हो चुके काम या अचानक हुई घटना के लिए preterite का प्रयोग करें, जैसे \"Dormía cuando sonó el teléfono.\""
+  "t": "Preterite बनाम imperfect: पहली तुलना",
+  "x": "पृष्ठभूमि के लिए imperfect लगाएँ: जो चल रहा था, कोई आदत या वर्णन। जो घटना घटी, बीच में टूटी या खत्म हुई, उसके लिए preterite लगाएँ। सूत्र: imperfect (दृश्य) + \"cuando\" + preterite (घटना)। आम गलती: \"Dormí cuando sonó el teléfono\"; कहें \"Dormía cuando sonó el teléfono\"। सुझाव: फ़िल्म की कल्पना करें: imperfect वह दृश्य है जो चलता रहता है, और preterite वह अचानक क्रिया है जो उसमें टूटकर आती है। उदाहरण: \"Cuando llegué, mi hermana dormía.\", \"Mientras preparaba la cena, sonó el teléfono.\", \"Hacía sol cuando vi a mi tía en el mercado.\""
  },
  "present-progressive": {
-  "t": "अभी कुछ कर रहे होना",
-  "x": "अभी क्या हो रहा है, यह बताने के लिए \"estar\" के साथ gerund का प्रयोग करें। -ar क्रियाओं में gerund -ando पर और -er तथा -ir क्रियाओं में -iendo पर समाप्त होता है, जैसे \"estoy cocinando\"।"
+  "t": "Estar + gerund: अभी क्या हो रहा है",
+  "x": "किसी क्रिया के अभी चलते होने को बताने के लिए \"estar\" के साथ gerund (-ando/-iendo रूप) लगाएँ। सूत्र: \"estoy, estás, está, estamos, están\" + धातु + -ando (-ar क्रियाओं के लिए), -iendo (-er और -ir क्रियाओं के लिए)। आम गलती: \"Estoy cocinado\"; कहें \"Estoy cocinando\"। सुझाव: gerund लिंग या वचन के अनुसार कभी नहीं बदलता; केवल \"estar\" बदलता है। कुछ रूप अनियमित हैं: \"leer\" से \"leyendo\" और \"dormir\" से \"durmiendo\"। उदाहरण: \"Estoy cocinando y mi hermano está leyendo.\", \"¿Qué están haciendo ustedes?\""
  },
  "present-perfect-intro": {
-  "t": "Present perfect",
-  "x": "हाल के अनुभवों की बात करने के लिए वर्तमान में \"haber\" के साथ भूतकालिक कृदंत लगाएँ: he, has, ha, hemos, han + hablado या comido। उदाहरण: \"he comido\"।"
+  "t": "Present perfect: he comido, has visto",
+  "x": "Present perfect अतीत को वर्तमान से जोड़ता है। यह हाल के अनुभवों, अधूरी अवधि (\"hoy\", \"esta semana\") की क्रियाओं और यह बताता है कि कुछ हो चुका है या नहीं। सूत्र: \"he, has, ha, hemos, han\" + भूतकालिक कृदंत (-ar क्रियाओं के लिए -ado, -er और -ir क्रियाओं के लिए -ido)। आम गलती: \"Yo ha comido\"; कहें \"Yo he comido\"। सुझाव: \"haber\" और कृदंत के बीच कुछ नहीं आता, इसलिए \"no\" और \"ya\" \"he\" से पहले जाते हैं: \"Ya he comido\"। उदाहरण: \"Hoy he comido muy bien.\", \"¿Ya has visto la película?\", \"Esta semana hemos trabajado mucho.\""
  },
  "participle-irregular": {
   "t": "अनियमित भूतकालिक कृदंत",
-  "x": "कुछ क्रियाओं का भूतकालिक कृदंत अनियमित होता है, जैसे \"hacer\" से \"hecho\", \"ver\" से \"visto\", \"abrir\" से \"abierto\" और \"escribir\" से \"escrito\"।"
+  "x": "कुछ आम क्रियाओं के कृदंत -ado या -ido पर खत्म नहीं होते। वे पूर्ण कालों (\"he hecho\") और विशेषण (\"la puerta abierta\") के रूप में काम आते हैं। सूत्र: \"hacer\" से \"hecho\", \"escribir\" से \"escrito\", \"decir\" से \"dicho\", \"ver\" से \"visto\", \"poner\" से \"puesto\", \"abrir\" से \"abierto\"। आम गलती: \"He hacido la cena\"; कहें \"He hecho la cena\"। सुझाव: \"haber\" के बाद कृदंत हमेशा -o पर खत्म होता है और संज्ञा के अनुसार कभी नहीं बदलता। उदाहरण: \"He escrito el correo y he hecho la cena.\", \"Mi papá ha abierto la puerta.\""
  },
  "imperative-tu-affirmative": {
-  "t": "tú के साथ आदेश: सकारात्मक",
-  "x": "जिसे आप \"tú\" कहते हैं, उसे सकारात्मक आदेश देने के लिए वर्तमान काल के तृतीय पुरुष का रूप लगाएँ: \"abre\", \"cierra\"। आठ क्रियाएँ अनियमित हैं, जैसे \"ven\", \"di\", \"haz\", \"ve\"।"
+  "t": "tú के लिए सकारात्मक आदेश",
+  "x": "दोस्त से कुछ करने को कहने के लिए \"tú\" का सकारात्मक आदेश-रूप लगाएँ। नियमित क्रियाओं में यह \"él\" के वर्तमान रूप जैसा ही होता है। सूत्र: \"abrir\" से \"abre\", \"cerrar\" से \"cierra\"। आठ क्रियाएँ अनियमित हैं: \"di, haz, ve, pon, sal, sé, ten, ven\"। आम गलती: \"Cierres la puerta\"; कहें \"Cierra la puerta\"। सुझाव: \"cierres\" नकारात्मक आदेश का रूप है, जो केवल \"no\" के बाद आता है। सर्वनाम अंत में जुड़ते हैं: \"Dime\", \"Siéntate\"। उदाहरण: \"Abre la ventana y ven aquí.\", \"Sofía, di la verdad, por favor.\""
  },
  "imperative-tu-negative": {
-  "t": "tú के साथ आदेश: नकारात्मक",
-  "x": "\"tú\" के साथ नकारात्मक आदेश के लिए \"no\" और वर्तमान subjunctive रूप लगाएँ: \"no abras\", \"no hables\"। -ar क्रियाओं में -es और -er तथा -ir क्रियाओं में -as लगता है।"
+  "t": "tú के लिए नकारात्मक आदेश",
+  "x": "दोस्त को बताने के लिए कि क्या न करे, \"no\" के साथ \"tú\" का present subjunctive रूप लगाएँ (क्रिया का वह भाव जो आदेशों और इच्छाओं में आता है)। सूत्र: \"no\" + क्रिया: -ar क्रियाएँ -es लेती हैं, -er और -ir क्रियाएँ -as, जो \"yo\" रूप से -o हटाकर बनता है: \"no hables\", \"no abras\", \"no digas\"। आम गलती: \"No abre la ventana\"; कहें \"No abras la ventana\"। सुझाव: सकारात्मक रूप की तुलना में स्वर बदल जाते हैं: \"habla\" से \"no hables\", \"abre\" से \"no abras\"। सर्वनाम पहले आते हैं: \"No me digas\"। उदाहरण: \"No abras la puerta ni hables fuerte.\", \"Luis, no manejes tan rápido.\""
  },
  "imperative-usted": {
   "t": "usted के साथ आदेश",
-  "x": "जिसे आप \"usted\" कहते हैं, उसे शिष्ट आदेश देने के लिए वर्तमान subjunctive रूप लगाएँ: \"pase\", \"escriba\"। सकारात्मक आदेश में प्रतिवर्ती सर्वनाम अंत में जोड़ें: \"siéntese\"।"
+  "x": "जिसे आप \"usted\" कहते हैं, उसे विनम्र आदेश देने के लिए \"usted\" का present subjunctive रूप लगाएँ, जो वर्तमान का स्वर बदल देता है: -ar क्रियाएँ -e लेती हैं, -er और -ir क्रियाएँ -a। सूत्र: \"pasar\" से \"pase\", \"escribir\" से \"escriba\"; नकारात्मक: \"no\" + वही रूप, \"no toque\"। आम गलती: \"Pasa por aquí, señor\"; कहें \"Pase por aquí, señor\"। सुझाव: सकारात्मक आदेश में सर्वनाम अंत में जुड़ते हैं (\"siéntese\"), नकारात्मक में पहले आते हैं: \"no se siente\"। उदाहरण: \"Pase, por favor, y siéntese.\", \"Escriba su nombre aquí.\""
  },
  "reflexive-more-verbs": {
-  "t": "भूतकाल में प्रतिवर्ती क्रियाएँ",
-  "x": "प्रतिवर्ती क्रियाएँ हर काल में अपना सर्वनाम रखती हैं। me, te, se, nos या se को रूपांतरित क्रिया से पहले रखें, जैसे \"me desperté\" और \"nos vestimos\"।"
+  "t": "अतीत में प्रतिवाचक क्रियाएँ",
+  "x": "प्रतिवाचक क्रियाएँ हर काल में, preterite सहित, अपना सर्वनाम रखती हैं, और सर्वनाम हमेशा कर्ता के अनुरूप होता है। रोज़ की दिनचर्या की कई क्रियाएँ प्रतिवाचक हैं, और कुछ का अर्थ बदल जाता है: \"dormir\" यानी 'सोना', पर \"dormirse\" यानी 'नींद आ जाना'। सूत्र: \"me, te, se, nos, se\" + रूपांतरित क्रिया, जैसे \"me desperté\", \"se bañaron\", \"nos vestimos\"। आम गलती: \"Desperté tarde\"; कहें \"Me desperté tarde\"। उदाहरण: \"Me desperté tarde y me vestí rápido.\", \"Mis hijos se bañaron antes de la cena.\""
  },
  "reciprocal-nos": {
-  "t": "आपस में किए जाने वाले काम",
-  "x": "लोग एक-दूसरे के साथ कुछ करते हैं, यह कहने के लिए क्रिया के साथ बहुवचन सर्वनाम \"nos\" या \"se\" लगाएँ, जैसे \"nos vemos\" और \"se escriben\"।"
+  "t": "परस्पर क्रियाएँ: nos vemos, se quieren",
+  "x": "बहुवचन प्रतिवाचक सर्वनाम परस्पर क्रिया दिखा सकते हैं: दो या अधिक लोग एक-दूसरे के साथ कुछ करते हैं ('एक-दूसरे को')। केवल बहुवचन सर्वनाम चलते हैं: 'हम' के लिए \"nos\" और 'वे' या 'आप सब' के लिए \"se\"। सूत्र: \"nos\" या \"se\" + बहुवचन क्रिया। आम गलती: \"Nosotros llamamos todos los días\"; कहें \"Nos llamamos todos los días\"। सुझाव: अगर अर्थ 'खुद को' भी हो सकता है, तो 'एक-दूसरे को' साफ़ करने के लिए \"el uno al otro\" जोड़ें। उदाहरण: \"Nos vemos los lunes y nos escribimos mucho.\", \"Ana y Pablo se quieren mucho.\", \"Ustedes se escriben cartas desde hace años.\""
  },
  "gustar-type-verbs": {
-  "t": "gustar जैसी क्रियाएँ",
-  "x": "\"gustar\", \"encantar\" और \"interesar\" के साथ क्रिया व्यक्ति के नहीं, बल्कि पसंद की गई चीज़ के अनुसार बदलती है। एक चीज़ के लिए \"le gusta\" और कई चीज़ों के लिए \"le gustan\" का प्रयोग करें।"
+  "t": "gustar जैसी क्रियाएँ: encantar, interesar, doler",
+  "x": "\"gustar\", \"encantar\", \"interesar\", \"molestar\" और \"doler\" के साथ अनुभव करने वाला व्यक्ति अप्रत्यक्ष कर्म होता है और भावना जगाने वाली चीज़ कर्ता, इसलिए क्रिया उसी चीज़ के अनुसार बदलती है। सूत्र: \"me, te, le, nos, les\" + एकवचन या बहुवचन क्रिया + चीज़: \"me gusta el gato\", \"me gustan los gatos\"। आम गलती: \"Me gustan bailar\"; कहें \"Me gusta bailar\", क्योंकि क्रिया का मूल रूप एकवचन गिना जाता है। \"Doler\" में o बदलकर ue हो जाता है: \"me duele la cabeza\"। उदाहरण: \"A ella le encantan los museos y le interesa el arte.\", \"A nosotros nos gusta bailar.\""
  },
  "indirect-object-pronouns": {
-  "t": "अप्रत्यक्ष कर्म सर्वनाम",
-  "x": "अप्रत्यक्ष कर्म सर्वनाम बताते हैं कि कुछ किसे मिलता है: me, te, le, nos, les। ये रूपांतरित क्रिया से पहले आते हैं, जैसे \"Le doy un regalo\"।"
+  "t": "अप्रत्यक्ष कर्म सर्वनाम: me, te, le, nos, les",
+  "x": "अप्रत्यक्ष कर्म सर्वनाम बताता है कि क्रिया का पाने वाला, लाभ लेने वाला या प्रभावित होने वाला कौन है ('किसी को' या 'किसी के लिए')। सूत्र: \"me, te, le, nos, les\" रूपांतरित क्रिया से पहले; मूल रूप के साथ यह जुड़ सकता है: \"voy a escribirte\"। आम गलती: \"La doy un regalo\"; कहें \"Le doy un regalo\"। सुझाव: \"le\" और \"les\" लिंग नहीं दिखाते, और स्पेनिश में व्यक्ति को अक्सर \"a\" के साथ दोहराया जाता है: \"Le doy un regalo a mi hermano\" सामान्य है, फ़ालतू नहीं। उदाहरण: \"Le doy un regalo a mi hermano.\", \"Te escribo mañana.\", \"Les envío un mensaje a mis padres.\""
  },
  "direct-object-pronouns": {
-  "t": "प्रत्यक्ष कर्म सर्वनाम",
-  "x": "प्रत्यक्ष कर्म सर्वनाम उस चीज़ या व्यक्ति की जगह लेते हैं जिस पर क्रिया का असर होता है: lo, la, los, las। ये उस संज्ञा के लिंग और वचन के अनुसार होते हैं और क्रिया से पहले आते हैं।"
+  "t": "प्रत्यक्ष कर्म सर्वनाम: lo, la, los, las",
+  "x": "प्रत्यक्ष कर्म सर्वनाम उस व्यक्ति या चीज़ की जगह लेता है जिस पर क्रिया होती है, ताकि पहले से ज्ञात संज्ञा दोहरानी न पड़े। सूत्र: \"lo\" (पुल्लिंग एकवचन), \"la\" (स्त्रीलिंग एकवचन), \"los\" (पुल्लिंग बहुवचन), \"las\" (स्त्रीलिंग बहुवचन), रूपांतरित क्रिया से पहले। आम गलती: \"Veo a María y lo saludo\"; कहें \"Veo a María y la saludo\"। सुझाव: सर्वनाम उसी संज्ञा के अनुरूप होता है जिसकी जगह वह आता है, कर्ता के नहीं, और \"no\" उससे पहले आता है: \"No las encuentro\"। उदाहरण: \"¿El libro? Lo tengo yo.\", \"A Marta la veo mañana.\", \"¿Las llaves? No las encuentro.\""
  },
  "pronoun-position-infinitive": {
-  "t": "क्रिया के मूल रूप के साथ सर्वनाम",
-  "x": "क्रिया के मूल रूप या gerund के साथ कर्म सर्वनाम को क्रिया के अंत में जोड़ा जा सकता है। Gerund पर मात्रा-चिह्न लगाएँ, जैसे \"verla\" और \"leyéndola\"।"
+  "t": "infinitive और gerund के साथ सर्वनाम",
+  "x": "जब रूपांतरित क्रिया के बाद infinitive या gerund आए, तो कर्म सर्वनाम रूपांतरित क्रिया से पहले आ सकता है या infinitive/gerund के अंत में जुड़ सकता है। दोनों सही हैं। सूत्र: \"La quiero ver\" बराबर \"Quiero verla\"; \"La estoy leyendo\" बराबर \"Estoy leyéndola\"। gerund से जुड़ने पर उच्चारण-चिह्न लगाएँ: \"leyéndola\", \"dándole\"। आम गलती: \"Quiero la ver\"; कहें \"Quiero verla\"। सुझाव: सर्वनाम को कभी दोनों क्रियाओं के बीच न रखें। उदाहरण: \"Quiero verla y voy a llamarte.\", \"Estoy leyéndola ahora.\", \"Mis padres quieren verme en Navidad.\""
  },
  "prepositional-pronouns": {
-  "t": "पूर्वसर्ग के बाद के सर्वनाम",
-  "x": "ज़्यादातर पूर्वसर्गों के बाद ये सर्वनाम आते हैं: mí, ti, él, ella, usted, nosotros, ellos। \"con\" के साथ \"mí\" और \"ti\" बदलकर \"conmigo\" और \"contigo\" हो जाते हैं।"
+  "t": "पूर्वसर्ग के बाद सर्वनाम: mí, ti, conmigo",
+  "x": "अधिकतर पूर्वसर्गों के बाद स्पेनिश कर्ता सर्वनाम लगाती है, सिवाय \"yo\" और \"tú\" के, जो \"mí\" और \"ti\" बन जाते हैं। सूत्र: \"para mí, para ti, para él, para ella, para usted, para nosotros, para ellos\"। \"con\" के साथ विशेष रूप \"conmigo\" और \"contigo\" हैं। आम गलती: \"Este regalo es para tú\"; कहें \"Este regalo es para ti\"। सुझाव: \"mí\" पर चिह्न इसलिए है कि वह \"mi\" ('मेरा') से अलग दिखे, जबकि \"ti\" पर कभी नहीं होता। उदाहरण: \"Este regalo es para ti.\", \"¿Vienes conmigo?\", \"Ese carro es para mí, no para ti.\""
  },
  "personal-a": {
-  "t": "व्यक्तिवाचक a",
-  "x": "यदि प्रत्यक्ष कर्म कोई ख़ास व्यक्ति या पालतू जानवर हो, तो उससे पहले \"a\" लगाएँ। चीज़ों के लिए इसका प्रयोग न करें, जैसे \"Veo a mi tío\" लेकिन \"Veo la casa\"।"
+  "t": "Personal a: व्यक्तियों से पहले",
+  "x": "जो प्रत्यक्ष कर्म कोई निश्चित व्यक्ति या पालतू जानवर हो, उससे पहले \"a\" लगाएँ। इसका अंग्रेज़ी में अनुवाद नहीं होता; यह केवल व्यक्ति को कर्म के रूप में चिह्नित करता है। चीज़ों से पहले इसे न लगाएँ। सूत्र: क्रिया + \"a\" + व्यक्ति, जैसे \"Veo a mi tío\", पर क्रिया + चीज़, जैसे \"Veo la casa\"। आम गलती: \"Conozco tu hermano\"; कहें \"Conozco a tu hermano\"। सुझाव: यदि कर्म 'किसे?' का उत्तर दे तो \"a\" जोड़ें; यदि 'क्या?' का उत्तर दे तो नहीं। याद रखें \"a\" + \"el\" मिलकर \"al\" बनता है: \"Visito al doctor\"। उदाहरण: \"Conozco a tu hermano, pero no conozco su casa.\", \"Busco a mi perro por todas partes.\""
  },
  "saber-conocer": {
-  "t": "Saber या conocer",
-  "x": "तथ्यों और कौशल के लिए \"saber\" का प्रयोग करें: \"sé nadar\"। जिन लोगों और जगहों से आप परिचित हैं, उनके लिए \"conocer\" का प्रयोग करें: \"conozco a Ana\"।"
+  "t": "Saber बनाम conocer: जानने के दो तरीके",
+  "x": "दोनों क्रियाओं का अर्थ 'जानना' है, पर वे अलग तरह से काम करती हैं। तथ्यों, जानकारी और सीखे हुए कौशल के लिए \"saber\" लगाएँ (मूल रूप के साथ इसका अर्थ 'करना आता है')। लोगों, जगहों और चीज़ों से परिचित होने के लिए \"conocer\" लगाएँ। सूत्र: \"saber\": \"sé, sabes, sabe\"; \"conocer\": \"conozco, conoces, conoce\", और व्यक्ति से पहले \"a\"। आम गलती: \"Sé a tu hermano\"; कहें \"Conozco a tu hermano\"। सुझाव: यदि आप उससे मिल सकते हैं या वहाँ जा सकते हैं तो \"conocer\"; यदि सीख या समझा सकते हैं तो \"saber\"। उदाहरण: \"Sé cocinar, pero no conozco este restaurante.\", \"Mi abuela sabe tejer.\""
  },
  "ser-estar-contrast": {
-  "t": "Ser या estar",
-  "x": "स्थायी गुणों के लिए \"ser\" का प्रयोग करें, जैसे \"es alta\"। बदल सकने वाली अवस्था या स्थिति के लिए \"estar\" का प्रयोग करें, जैसे \"está enfermo\"।"
+  "t": "Ser बनाम estar विशेषणों के साथ",
+  "x": "दोनों क्रियाओं का अर्थ 'होना' है। कोई या कुछ कैसा है, इसके लिए \"ser\" लगाएँ: स्थायी गुण, पहचान और स्वभाव। वह अभी कैसा है, इसके लिए \"estar\": अवस्था, हालत या परिणाम। सूत्र: गुणों के लिए \"ser\" + विशेषण (\"es alta\"); हालत के लिए \"estar\" + विशेषण (\"está enfermo\")। आम गलती: \"Mi hermano es enfermo\"; कहें \"Mi hermano está enfermo\"। सुझाव: पूछें 'क्या यह आज बदल सकता है?'; यदि हाँ, तो \"estar\"। कुछ का अर्थ बदल जाता है: \"es aburrido\" यानी 'उबाऊ', \"está aburrido\" यानी 'ऊबा हुआ'। उदाहरण: \"La sopa es buena, pero hoy está fría.\", \"Mi casa es grande.\""
  },
  "tener-que-hay-que": {
-  "t": "Tener que और hay que",
-  "x": "व्यक्तिगत ज़िम्मेदारी के लिए \"tener que\" के साथ क्रिया का मूल रूप लगाएँ: \"tengo que\"। सामान्य नियम के लिए, बिना कर्ता के, \"hay que\" के साथ क्रिया का मूल रूप लगाएँ।"
+  "t": "Tener que बनाम hay que: बाध्यता और आवश्यकता",
+  "x": "व्यक्तिगत बाध्यता के लिए \"tener que\" + क्रिया का मूल रूप (infinitive) इस्तेमाल करें: कर्ता मायने रखता है और \"tener\" उसके साथ बदलता है। सबके लिए लागू सामान्य आवश्यकता के लिए \"hay que\" + infinitive इस्तेमाल करें; \"hay\" कभी नहीं बदलता। सूत्र: \"tengo\", \"tienes\", \"tiene\", \"tenemos\", \"tienen\" + \"que\" + infinitive; \"hay que\" + infinitive। आम गलती: \"Yo hay que estudiar\"; सही है \"Tengo que estudiar\"। टिप: \"hay que\" का अर्थ 'किसी को भी करना चाहिए' है और इसमें पुरुष (person) नहीं होता। उदाहरण: \"Tengo que ir al dentista.\", \"Hay que llegar temprano.\", \"Ustedes tienen que traer sus documentos.\""
  },
  "poder-querer-infinitive": {
-  "t": "Poder और querer",
-  "x": "\"poder\" और \"querer\" के बाद क्रिया का मूल रूप सीधे, बिना पूर्वसर्ग के लगाएँ: \"puedo ayudar\", \"quiero comer\"। दोनों क्रियाओं में धातु का e बदलकर ie या o बदलकर ue होता है।"
+  "t": "Poder और querer + infinitive",
+  "x": "\"poder\" ('सकना') और \"querer\" ('चाहना') के बाद सीधे infinitive लगाएँ, बिना किसी परसर्ग के, ताकि अनुरोध करें, प्रस्ताव रखें और अपनी इच्छा बताएँ। दोनों वर्तमान में धातु-स्वर बदलते हैं, \"nosotros\" को छोड़कर: \"poder\" में o से ue, \"querer\" में e से ie। सूत्र: \"puedo\", \"puedes\", \"puede\", \"podemos\", \"pueden\" + infinitive; \"quiero\", \"quieres\", \"quiere\", \"queremos\", \"quieren\" + infinitive। आम गलती: \"Quiero a comer\"; सही है \"Quiero comer\"। टिप: केवल पहली क्रिया को बदलें। उदाहरण: \"¿Puedes ayudarme?\", \"Quiero aprender más.\", \"Ellos no pueden venir.\""
  },
  "acabar-de": {
-  "t": "अभी-अभी कुछ किया",
-  "x": "कुछ अभी-अभी हुआ है, यह कहने के लिए \"acabar de\" के साथ क्रिया का मूल रूप लगाएँ। केवल \"acabar\" को वर्तमान में रूपांतरित करें: \"acabo de llegar\"।"
+  "t": "Acabar de + infinitive: अभी-अभी हुआ",
+  "x": "कुछ क्षण पहले कुछ हुआ, यह कहने के लिए \"acabar de\" + infinitive इस्तेमाल करें। वर्तमान काल में केवल \"acabar\" बदलता है; दूसरी क्रिया infinitive रहती है। सूत्र: \"acabo\", \"acabas\", \"acaba\", \"acabamos\", \"acaban\" + \"de\" + infinitive। आम गलती: 'मैं अभी पहुँचा हूँ' के लिए \"Acabé de llegar\"; सही है \"Acabo de llegar\"। टिप: अंग्रेज़ी में 'just' + भूतकाल रूप आता है, पर स्पेनिश में \"acabar\" का वर्तमान रूप इस्तेमाल होता है। उदाहरण: \"Acabo de llegar a casa.\", \"Mis padres acaban de salir.\", \"Ella acaba de comprar una bicicleta.\""
  },
  "por-para-basics": {
-  "t": "Por और para",
-  "x": "उद्देश्य, लक्ष्य या समय-सीमा के लिए \"para\" का प्रयोग करें, जैसे \"para el viernes\"। जिस जगह से गुज़रें या कारण के लिए \"por\" का प्रयोग करें, जैसे \"por el parque\" और \"gracias por\"।"
+  "t": "Por और para: पहले प्रयोग",
+  "x": "उद्देश्य, लक्ष्य, पाने वाले या समय-सीमा के लिए \"para\" इस्तेमाल करें। किसी जगह से गुज़रने और कारण के लिए \"por\" इस्तेमाल करें, जैसे किसी को धन्यवाद देते समय। सूत्र: \"para\" + infinitive, संज्ञा या तारीख; \"por\" + जगह या कारण। आम गलती: \"Gracias para tu ayuda\"; सही है \"Gracias por tu ayuda\"। टिप: \"para\" लक्ष्य की ओर आगे इशारा करता है, जैसे 'के लिए'; \"por\" उस रास्ते को देखता है जिससे गुज़रते हैं या किसी चीज़ के पीछे के कारण को। उदाहरण: \"Estudio para ser médico.\", \"Camino por el parque.\", \"Necesito el informe para el viernes.\""
  },
  "comparatives-regular": {
-  "t": "más और menos से तुलना",
-  "x": "दो चीज़ों की तुलना करने के लिए \"más\" या \"menos\" के साथ विशेषण लगाएँ, फिर \"que\": \"Mi casa es más grande que la tuya\"।"
+  "t": "más / menos ... que से तुलना",
+  "x": "दो अलग चीज़ों की तुलना के लिए विशेषण से पहले \"más\" ('अधिक') या \"menos\" ('कम') लगाएँ, फिर 'से' के लिए \"que\"। विशेषण पहली संज्ञा के अनुसार बदलता है। सूत्र: A + \"ser\" + \"más\" या \"menos\" + विशेषण + \"que\" + B। आम गलती: \"Mi casa es más grande de la tuya\"; सही है \"Mi casa es más grande que la tuya\"। टिप: अंग्रेज़ी का '-er' अंत और 'more' दोनों स्पेनिश में \"más\" हैं; यह संज्ञाओं के साथ भी चलता है, जैसे \"más verduras que\"। उदाहरण: \"Mi hermano es más alto que yo.\", \"Una bicicleta es menos rápida que un tren.\", \"Ella come más verduras que su hermano.\""
  },
  "superlatives": {
-  "t": "सबसे ज़्यादा और सबसे अच्छा",
-  "x": "उत्कृष्टता बताने के लिए आर्टिकल के साथ \"más\" या \"menos\" और विशेषण लगाएँ, फिर \"de\": \"el más alto de la clase\"। अनियमित रूप \"mejor\" और \"peor\" हैं।"
+  "t": "उत्कृष्टतावाचक: el más, el mejor",
+  "x": "किसी को सबसे अधिक या सबसे कम बताने के लिए article + \"más\" या \"menos\" + विशेषण लगाएँ, और समूह के लिए \"de\"। अनियमित \"mejor\" ('सर्वश्रेष्ठ') और \"peor\" ('सबसे बुरा') में पहले से 'सबसे' का अर्थ है, इसलिए उनमें \"más\" नहीं लगता। सूत्र: \"el\", \"la\", \"los\" या \"las\" + संज्ञा + \"más\" या \"menos\" + विशेषण + \"de\" + समूह; \"el mejor\", \"la peor\"। आम गलती: \"el más mejor\"; सही है \"el mejor\"। टिप: 'शहर में' के लिए \"de la ciudad\" आता है, \"en\" नहीं। उदाहरण: \"Es el mejor restaurante de la ciudad.\", \"Este es el edificio más alto de la ciudad.\", \"Julia es la persona más simpática de mi familia.\""
  },
  "tan-como": {
-  "t": "जितना, उतना",
-  "x": "दो चीज़ों को बराबर बताने के लिए \"tan\", विशेषण और \"como\" लगाएँ। संज्ञाओं के साथ \"tanto\" लगाएँ और उसे संज्ञा के अनुसार बदलें: \"tantos libros como tú\"।"
+  "t": "Tan / tanto ... como: बराबरी की तुलना",
+  "x": "दो चीज़ों को बराबर बताने के लिए \"tan\" + विशेषण या क्रिया-विशेषण + \"como\" इस्तेमाल करें। संज्ञाओं के साथ \"tanto\" + संज्ञा + \"como\" इस्तेमाल करें, और \"tanto\" को संज्ञा के अनुसार बदलें। सूत्र: \"tan\" + विशेषण + \"como\"; \"tanto\", \"tanta\", \"tantos\" या \"tantas\" + संज्ञा + \"como\"। आम गलती: \"Mi casa es tan grande que la tuya\"; सही है \"Mi casa es tan grande como la tuya\"। टिप: \"tan\" कभी नहीं बदलता, पर \"tanto\" संज्ञा से मेल खाता है। उदाहरण: \"Mi casa es tan grande como la tuya.\", \"Tengo tantos amigos como tú.\", \"Ella no es tan rápida como su hermano.\""
  },
  "adverbs-mente": {
-  "t": "-mente वाले क्रियाविशेषण",
-  "x": "कई क्रियाविशेषण बनाने के लिए विशेषण के स्त्रीलिंग रूप में \"-mente\" जोड़ें: \"rápida\" से \"rápidamente\" बनता है। विशेषण का मात्रा-चिह्न बनाए रखें, जैसे \"fácilmente\"।"
+  "t": "-mente वाले क्रिया-विशेषण",
+  "x": "रीतिवाचक क्रिया-विशेषण कई बार विशेषणों से बनते हैं और 'कैसे?' का उत्तर देते हैं। विशेषण के स्त्रीलिंग एकवचन रूप में \"-mente\" जोड़ें। यदि विशेषण में लिखित उच्चारण-चिह्न (accent) है, तो क्रिया-विशेषण में भी रहता है, और -e या व्यंजन पर समाप्त होने वाले विशेषण नहीं बदलते। सूत्र: \"lenta\" से \"lentamente\"; \"fácil\" से \"fácilmente\"। आम गलती: \"lentomente\"; सही है \"lentamente\"। टिप: \"-mente\" अंग्रेज़ी के '-ly' जैसा काम करता है; इसे स्त्रीलिंग रूप में जोड़ें। उदाहरण: \"Mi abuelo camina lentamente.\", \"Ella habla claramente.\", \"Resolvió el problema fácilmente.\""
  },
  "frequency-adverbs": {
-  "t": "कितनी बार बताने वाले क्रियाविशेषण",
-  "x": "आवृत्ति के क्रियाविशेषण बताते हैं कि आप कुछ कितनी बार करते हैं: \"siempre\" यानी हमेशा, \"a veces\" यानी कभी-कभी, \"nunca\" यानी कभी नहीं। क्रिया से पहले \"nunca\" हो तो \"no\" न जोड़ें।"
+  "t": "बारंबारता क्रिया-विशेषण: siempre, a veces, nunca",
+  "x": "बारंबारता क्रिया-विशेषण बताते हैं कि आप कोई काम कितनी बार करते हैं: \"siempre\" ('हमेशा'), \"casi siempre\" ('लगभग हमेशा'), \"a veces\" ('कभी-कभी'), \"casi nunca\" ('शायद ही कभी') और \"nunca\" ('कभी नहीं')। ये आमतौर पर क्रिया से पहले आते हैं। सूत्र: क्रिया-विशेषण + क्रिया; \"no\" + क्रिया + \"nunca\"। आम गलती: \"Yo no nunca como carne\"; सही है \"Nunca como carne\"। टिप: स्पेनिश में दोहरा निषेध चलता है: यदि \"nunca\" क्रिया के बाद आए, तो क्रिया से पहले \"no\" लगाएँ; यदि \"nunca\" पहले आए, तो \"no\" न जोड़ें। उदाहरण: \"Siempre desayuno temprano.\", \"A veces voy al cine.\", \"Nunca tomo café por la noche.\""
  },
  "ya-todavia": {
-  "t": "Ya और todavía",
-  "x": "कुछ हो चुका है, यह कहने के लिए \"ya\" का प्रयोग करें। कुछ अब भी सच है या अभी हुआ नहीं है, यह कहने के लिए \"todavía\" का प्रयोग करें, जैसे \"todavía no\"।"
+  "t": "Ya और todavía: पहले ही, अब भी, अभी नहीं",
+  "x": "कुछ हो चुका हो तो 'पहले ही' के लिए \"ya\" इस्तेमाल करें, और प्रश्नों में 'अब तक' के लिए। 'अब भी' के लिए \"todavía\" इस्तेमाल करें, या \"no\" के साथ 'अभी नहीं' के लिए। दोनों आमतौर पर क्रिया से पहले आते हैं। सूत्र: \"ya\" + क्रिया; \"todavía\" + क्रिया; \"todavía no\" + क्रिया। आम गलती: 'मैंने अभी रात का खाना नहीं खाया' के लिए \"Ya no he cenado\"; सही है \"Todavía no he cenado\"। टिप: \"ya no\" का अर्थ 'अब नहीं' है, जो अलग भाव है, इसलिए 'अभी नहीं' के लिए \"todavía no\" रखें। उदाहरण: \"Ya terminé.\", \"Todavía no he cenado.\", \"¿Ya terminaste la tarea?\""
  },
  "numbers-100-plus": {
-  "t": "सौ से ऊपर की संख्याएँ",
-  "x": "सैकड़े लिंग में संज्ञा के अनुसार होते हैं: \"doscientos pesos\", \"doscientas casas\"। अकेले \"cien\" और दूसरी संख्याओं से पहले \"ciento\" का प्रयोग करें, जैसे \"ciento veinte\"।"
+  "t": "100 से ऊपर की संख्याएँ: सैकड़े और हज़ार",
+  "x": "सैकड़े गिनी जा रही संज्ञा के लिंग से मेल खाते हैं: \"doscientos pesos\", \"doscientas casas\"। ठीक 100 के लिए और \"mil\" या \"millones\" से पहले \"cien\" इस्तेमाल करें; दहाइयों और इकाइयों से पहले \"ciento\" इस्तेमाल करें। \"Mil\" ('हज़ार') कभी नहीं बदलता। अनियमित सैकड़े \"quinientos\", \"setecientos\" और \"novecientos\" हैं। सूत्र: \"ciento\" + संख्या; \"mil\" + सैकड़े + दहाई। आम गलती: \"cien veinte\"; सही है \"ciento veinte\"। टिप: \"cien\" दहाइयों या इकाइयों से पहले कभी नहीं आता: \"ciento uno\"। उदाहरण: \"Cuesta mil doscientos pesos.\", \"Hay setecientas sillas.\", \"Mi ciudad tiene ciento veinte mil habitantes.\""
  },
  "ordinal-numbers": {
-  "t": "क्रमसूचक संख्याएँ",
-  "x": "\"primero\", \"segundo\" और \"tercero\" जैसी क्रमसूचक संख्याएँ संज्ञा के अनुसार होती हैं। पुल्लिंग संज्ञा से पहले \"Primero\" और \"tercero\" बदलकर \"primer\" और \"tercer\" हो जाते हैं।"
+  "t": "क्रमवाचक संख्याएँ: primero से décimo",
+  "x": "क्रमवाचक संख्याएँ स्थान बताती हैं: मंज़िलें, तारीखें और बारी। वे लिंग और वचन में संज्ञा से मेल खाती हैं, जैसे \"primero\" और \"primera\"। पुल्लिंग एकवचन संज्ञा से पहले \"Primero\" और \"tercero\" का अंतिम -o हट जाता है। सूत्र: \"primero\", \"segundo\", \"tercero\", \"cuarto\", \"quinto\", \"sexto\", \"séptimo\", \"octavo\", \"noveno\", \"décimo\"। आम गलती: \"el tercero piso\"; सही है \"el tercer piso\"। टिप: दसवें के बाद लोग आमतौर पर साधारण संख्याएँ इस्तेमाल करते हैं, जैसे \"el piso doce\"। उदाहरण: \"Vivo en el tercer piso.\", \"Es la primera vez que viajo a Chile.\", \"Febrero es el segundo mes del año.\""
  },
  "place-prepositions": {
-  "t": "स्थान के पूर्वसर्ग",
-  "x": "\"debajo de\", \"enfrente de\" और \"cerca de\" जैसे पदबंध बताते हैं कि कोई चीज़ कहाँ है। \"el\" से पहले \"de\" बदलकर \"del\" हो जाता है: \"enfrente del banco\"।"
+  "t": "स्थानवाचक पूर्वसर्ग",
+  "x": "\"al lado de\", \"enfrente de\", \"cerca de\", \"lejos de\" और \"debajo de\" जैसे पदबंध, और शब्द \"entre\", बताते हैं कि कोई चीज़ कहाँ है, आमतौर पर \"estar\" के साथ। इनमें से अधिकांश \"de\" पर समाप्त होते हैं, और \"el\" से पहले \"de\" सिकुड़कर \"del\" हो जाता है। सूत्र: \"estar\" + \"cerca de\" जैसा स्थान-पदबंध + संज्ञा; \"de\" + \"el\" बनता है \"del\"। आम गलती: \"enfrente de el banco\"; सही है \"enfrente del banco\"। टिप: \"entre\" के साथ \"de\" नहीं आता; वह दोनों चीज़ों को सीधे जोड़ता है। उदाहरण: \"El banco está al lado del parque.\", \"La farmacia está enfrente del banco.\", \"Mi casa está cerca de la escuela.\""
  },
  "time-hace": {
-  "t": "Hace से कितने समय पहले",
-  "x": "कोई बात कितने समय पहले हुई, यह बताने के लिए भूतकाल की क्रिया के बाद \"hace\" और समयावधि लगाएँ: \"Llegué hace una semana\"। जो अब भी जारी है, उसके लिए \"desde hace\" का प्रयोग करें।"
+  "t": "Hace + समय: कितने समय पहले",
+  "x": "कितने समय पहले कुछ हुआ, यह कहने के लिए भूतकाल की क्रिया के साथ \"hace\" + समयावधि इस्तेमाल करें। जो अतीत में शुरू हुआ और अब भी जारी है, उसके लिए वर्तमान क्रिया के साथ \"desde hace\" + समयावधि इस्तेमाल करें। सूत्र: भूतकाल क्रिया + \"hace\" + समय; वर्तमान क्रिया + \"desde hace\" + समय। आम गलती: \"Llegué desde hace tres días\"; सही है \"Llegué hace tres días\"। टिप: अंग्रेज़ी में 'ago' अंत में आता है, पर स्पेनिश में \"hace\" पहले आता है, और वह कभी नहीं बदलता: \"hace un año\", \"hace tres años\"। उदाहरण: \"Llegué hace tres días.\", \"Mi tía se mudó hace cinco meses.\", \"Vivo aquí desde hace dos años.\""
  },
  "question-por-que": {
-  "t": "Por qué और porque",
-  "x": "प्रश्नों के लिए \"por qué\" को मात्रा-चिह्न के साथ दो शब्दों में लिखें। उत्तरों के लिए \"porque\" को बिना मात्रा-चिह्न के एक शब्द में लिखें: \"¿Por qué estudias? Porque me gusta\"।"
+  "t": "Por qué बनाम porque: पूछना और उत्तर देना",
+  "x": "प्रत्यक्ष और अप्रत्यक्ष प्रश्नों में 'क्यों' पूछने के लिए \"por qué\" को उच्चारण-चिह्न के साथ दो शब्दों में लिखें। कारण बताने के लिए \"porque\" को बिना उच्चारण-चिह्न के एक शब्द में लिखें, जिसका अर्थ 'क्योंकि' है। सूत्र: प्रश्नों के लिए \"por qué\"; उत्तरों के लिए \"porque\"। आम गलती: \"¿Porque estás triste?\"; सही है \"¿Por qué estás triste?\"। टिप: प्रश्नवाचक शब्द में उच्चारण-चिह्न होता है और उत्तर वाले में नहीं, इसलिए 'क्यों' दो शब्द है और 'क्योंकि' एक। उदाहरण: \"¿Por qué estudias español?\", \"Porque me encanta.\", \"Dime por qué llegaste tarde.\""
  },
  "cause-consequence-simple": {
-  "t": "क्योंकि और इसलिए",
-  "x": "कारण बताने के लिए \"porque\" का प्रयोग करें। नतीजा बताने के लिए \"así que\" या \"por eso\" का प्रयोग करें: \"Llovía, así que me quedé en casa\"।"
+  "t": "Porque, por eso, así que: कारण और परिणाम",
+  "x": "कारण और परिणाम को जोड़ने के लिए कारण हेतु \"porque\" और परिणाम हेतु \"por eso\" या \"así que\" इस्तेमाल करें। \"Porque\" कारण लाता है; \"por eso\" और \"así que\" परिणाम लाते हैं, इसलिए इनके साथ कारण पहले आता है। सूत्र: परिणाम + \"porque\" + कारण; कारण + \"así que\" या \"por eso\" + परिणाम। आम गलती: \"Llovía, porque me quedé en casa\"; सही है \"Llovía, así que me quedé en casa\"। टिप: \"así que\" का अर्थ 'इसलिए' है, और \"por eso\" का अर्थ 'इसी वजह से'। उदाहरण: \"No salí porque llovía.\", \"Llovía, así que me quedé en casa.\", \"Tengo hambre; por eso voy a comer algo.\""
  },
  "relative-que-simple": {
-  "t": "que के साथ संबंधसूचक उपवाक्य",
-  "x": "किसी संज्ञा को उसके बारे में अधिक जानकारी से जोड़ने के लिए \"que\" का प्रयोग करें। यह लोगों और चीज़ों, दोनों के लिए आ सकता है: \"el libro que compré\"।"
+  "t": "que के साथ संबंधवाचक उपवाक्य",
+  "x": "किसी संज्ञा को उसके बारे में अधिक जानकारी से जोड़ने के लिए \"que\" इस्तेमाल करें। यह लोगों और चीज़ों दोनों के लिए चलता है; नया उपवाक्य संज्ञा के ठीक बाद आता है। सूत्र: संज्ञा + \"que\" + क्रिया, या संज्ञा + \"que\" + कर्ता + क्रिया। आम गलती: \"El libro que lo compré es bueno\"; सही है \"El libro que compré es bueno\"। टिप: अंग्रेज़ी में अक्सर 'that' छूट जाता है ('the book I bought'), पर \"que\" कभी नहीं छूटता, और संज्ञा \"lo\" या \"la\" से नहीं दोहराई जाती। उदाहरण: \"La casa que vendieron es muy grande.\", \"Tengo un amigo que vive en Canadá.\", \"El libro que me prestaste es muy interesante.\""
  },
  "future-simple-regular": {
-  "t": "सरल भविष्य, नियमित क्रियाएँ",
-  "x": "भविष्य की बात करने के लिए पूरे क्रिया-मूल रूप के बाद प्रत्यय जोड़ें: -é, -ás, -á, -emos, -án। उदाहरण: \"hablaré\", \"comerán\"।"
+  "t": "सरल भविष्य: नियमित क्रियाएँ",
+  "x": "सरल भविष्य योजनाओं, भविष्यवाणियों और वादों की बात करता है। पूरे infinitive में प्रत्यय जोड़ें, धातु बदले बिना, -ar, -er और -ir सभी क्रियाओं के लिए एक जैसे। सूत्र: infinitive + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\"। आम गलती: \"Ustedes comerás\"; सही है \"Ustedes comerán\"। टिप: प्रत्यय तीनों प्रकार की क्रियाओं के लिए समान हैं, और \"-emos\" को छोड़कर सभी में लिखित उच्चारण-चिह्न होता है। उदाहरण: \"Mañana llamaré a mi tía.\", \"Te escribiré pronto.\", \"Ustedes estarán muy contentos con el resultado.\""
  },
  "future-irregular": {
-  "t": "भविष्य के अनियमित धातु",
-  "x": "कुछ क्रियाएँ भविष्य में धातु बदल लेती हैं, पर प्रत्यय वही रहते हैं: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\"।"
+  "t": "भविष्य के अनियमित धातु-रूप",
+  "x": "कुछ आम क्रियाएँ भविष्य में अपना धातु-रूप बदलती हैं, पर नियमित क्रियाओं जैसे ही प्रत्यय लेती हैं, इसलिए पूरा infinitive इस्तेमाल नहीं होता। सूत्र: धातु + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\"। धातु-रूप: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\", \"sabr-\", \"querr-\", \"pondr-\"। आम गलती: \"tenerá\"; सही है \"tendrá\"। टिप: अधिकांश प्रत्यय का स्वर गिरा देती हैं, जैसे \"podr-\", और कुछ उसकी जगह d जोड़ती हैं, जैसे \"salir\" से \"saldr-\"; \"har-\" और \"dir-\" एक अक्षर (syllable) खो देते हैं। उदाहरण: \"Tendré tiempo el sábado.\", \"Haré las compras mañana.\", \"Ellos me dirán la verdad.\""
  },
  "future-probability": {
-  "t": "अंदाज़ा लगाने के लिए भविष्य",
-  "x": "वर्तमान के बारे में अंदाज़ा लगाने के लिए हम भविष्य काल का प्रयोग कर सकते हैं। इसका मतलब \"probably\" यानी शायद होता है। उदाहरण: \"Estará en casa\" का मतलब है \"He is probably at home\" (वह शायद घर पर है)।"
+  "t": "संभावना के लिए भविष्य: अभी के बारे में अनुमान",
+  "x": "स्पेनिश वर्तमान के बारे में अनुमान लगाने के लिए भविष्य काल इस्तेमाल करती है, अंग्रेज़ी के 'must be' या 'probably' की तरह। क्रिया अभी हो रही है, बाद में नहीं, और संदर्भ दिखाता है कि यह अनुमान है। सूत्र: भविष्य रूप = 'शायद' + वर्तमान का अर्थ। आम गलती: \"Pedro estaré en la oficina\"; सही है \"Pedro estará en la oficina\"। टिप: इसे अनुमानों के लिए और अंदाज़न समय या दामों के लिए इस्तेमाल करें; जो तथ्य आपको पता हैं, उनके लिए वर्तमान काल रखें। उदाहरण: \"Ya serán las diez.\", \"Estará en casa.\", \"Ese abrigo será muy caro porque es de cuero.\""
  },
  "conditional-polite": {
-  "t": "conditional से शिष्ट अनुरोध",
-  "x": "Conditional अनुरोध को नरम और शिष्ट बनाता है। \"podría\", \"querría\" और \"me gustaría\" का प्रयोग करें। उदाहरण: \"¿Podría ayudarme?\""
+  "t": "विनम्र अनुरोध के लिए conditional",
+  "x": "Conditional अनुरोध, प्रस्ताव और इच्छाओं को वर्तमान से अधिक नरम और विनम्र बनाता है। यह infinitive, या \"podr-\" या \"querr-\" जैसे धातु-रूप, + \"-ía\", \"-ías\", \"-ía\", \"-íamos\", \"-ían\" से बनता है। सबसे उपयोगी रूप \"podría\" ('सकता/सकती'), \"querría\" ('मैं चाहूँगा') और \"me gustaría\" ('मुझे पसंद आएगा') हैं। आम गलती: \"Me gustarías un té\"; सही है \"Me gustaría un té\"। टिप: \"usted\" के साथ conditional दुकानों, होटलों और दफ़्तरों में विनम्र लगता है। उदाहरण: \"¿Podría abrir la ventana?\", \"Me gustaría un té.\", \"Buenas tardes, querría una habitación doble.\""
  },
  "conditional-advice": {
-  "t": "सलाह देना",
-  "x": "सलाह देने के लिए \"deber\" का conditional या \"yo que tú\" के साथ conditional का प्रयोग करें। उदाहरण: \"Deberías descansar\"।"
+  "t": "सलाह के लिए conditional",
+  "x": "सलाह देने के लिए \"deber\" का conditional इस्तेमाल करें, या \"yo que tú\" + conditional, जिसका अर्थ 'अगर मैं तुम्हारी जगह होता' है। दोनों आदेश से नरम लगते हैं। सूत्र: \"debería\", \"deberías\", \"deberían\"; \"yo que tú\" + conditional। आम गलती: \"Yo que tú, hablaré con ella\"; सही है \"Yo que tú, hablaría con ella\"। टिप: \"debes\" आदेश जैसा लगता है, जबकि \"deberías\" अंग्रेज़ी के 'should' जैसा लगता है। उदाहरण: \"Deberías descansar.\", \"Yo que tú, hablaría con ella.\", \"Ustedes deberían comer menos azúcar.\""
  },
  "past-perfect": {
-  "t": "Past perfect",
-  "x": "किसी भूतकालिक काम से पहले हो चुके भूतकालिक काम के लिए \"había\" के साथ कृदंत लगाएँ। उदाहरण: \"Ya había salido\" का मतलब है \"He had already left\" (वह पहले ही जा चुका था)।"
+  "t": "पूर्ण भूतकाल: pluscuamperfecto",
+  "x": "पूर्ण भूतकाल बताता है कि एक भूतकालीन क्रिया किसी दूसरी भूतकालीन क्रिया या क्षण से पहले हुई। सूत्र: \"había\", \"habías\", \"había\", \"habíamos\", \"habían\" + भूतकालिक कृदंत (past participle) (\"-ado\" या \"-ido\")। आम गलती: \"La película ya ha empezado cuando llegamos\"; सही है \"La película ya había empezado cuando llegamos\"। टिप: \"había\" अंग्रेज़ी के 'had' जैसा है, और कृदंत कभी नहीं बदलता; अनियमित कृदंतों में \"visto\", \"hecho\" और \"dicho\" हैं। उदाहरण: \"Cuando llegamos, la película ya había empezado.\", \"Nunca había visto el mar.\", \"Ellos ya habían salido.\""
  },
  "pret-vs-imperfect-narrative": {
-  "t": "कहानियों में preterite और imperfect",
-  "x": "कहानी में पृष्ठभूमि और दोहराए गए कामों के लिए imperfect का प्रयोग करें। जो घटनाएँ घटती हैं और पूरी हो जाती हैं, उनके लिए preterite का प्रयोग करें। उदाहरण: \"Dormía cuando sonó el teléfono\"।"
+  "t": "कहानियों में preterite बनाम imperfect",
+  "x": "कहानी में imperfect दृश्य बनाता है: पृष्ठभूमि, मौसम, भावनाएँ और दोहराई गई क्रियाएँ। Preterite उन घटनाओं से कथानक आगे बढ़ाता है जो शुरू होती हैं, घटती हैं या खत्म होती हैं। Preterite की घटना अक्सर imperfect की क्रिया को बीच में काटती है। सूत्र: दृश्य के लिए imperfect (\"-aba\", \"-ía\") + घटनाओं के लिए preterite (\"-é\", \"-ó\", \"-ió\")। आम गलती: \"Dormí cuando sonó el teléfono\"; सही है \"Dormía cuando sonó el teléfono\"। टिप: imperfect मंच है, preterite क्रिया है। उदाहरण: \"Era de noche y llovía cuando sonó el teléfono.\", \"Cuando era niña, jugaba con mis primos.\""
  },
  "pret-meaning-change": {
-  "t": "Preterite में अर्थ बदलने वाली क्रियाएँ",
-  "x": "कुछ क्रियाओं का अर्थ preterite में बदल जाता है। \"Supe\" का मतलब है \"I found out\" (मुझे पता चला), \"conocí\" का मतलब है \"I met\" (मैं मिला), और \"pude\" का मतलब है \"I managed to\" (मैं कर पाया)।"
+  "t": "वे क्रियाएँ जो preterite में अर्थ बदलती हैं",
+  "x": "कुछ क्रियाओं का imperfect में एक अर्थ और preterite में अलग, घटना जैसा अर्थ होता है। \"saber\" के साथ \"sabía\" का अर्थ 'मैं जानता था' और \"supe\" का 'मुझे पता चला' है। \"conocer\" के साथ \"conocí\" का अर्थ 'मैं मिला' है। \"poder\" के साथ \"pude\" का अर्थ 'मैं कर पाया' और \"no pude\" का 'मैं नहीं कर पाया' है। \"querer\" के साथ \"quise\" का अर्थ 'मैंने कोशिश की' है। आम गलती: 'मुझे पता चला' के लिए \"Ayer sabía la verdad\"; सही है \"Ayer supe la verdad\"। टिप: preterite एक अकेले क्षण को दर्शाता है। उदाहरण: \"Ayer supe la verdad.\", \"Conocí a su hermano en la fiesta.\", \"Por fin pude abrir la puerta.\""
  },
  "perfect-vs-preterite": {
-  "t": "Present perfect या preterite",
-  "x": "अब तक के अनुभव या अधूरी अवधि के लिए present perfect का प्रयोग करें। बीत चुके समय के लिए preterite का प्रयोग करें। उदाहरण: \"Esta semana he trabajado\" और \"Ayer trabajé\"।"
+  "t": "Present perfect बनाम preterite",
+  "x": "अब तक के अनुभवों या अधूरी अवधि के लिए, जैसे 'इस साल' या 'इस हफ़्ते', present perfect इस्तेमाल करें। पूरी हो चुकी अवधि की क्रिया के लिए, जैसे 'कल' या 'पिछले साल', preterite इस्तेमाल करें। सूत्र: \"he\", \"has\", \"ha\", \"hemos\", \"han\" + कृदंत; बीत चुके समय के लिए preterite। आम गलती: \"Ayer he ido al mercado\"; सही है \"Ayer fui al mercado\"। टिप: समय-सूचक शब्द आपका मार्गदर्शन करते हैं, हालाँकि कई लैटिन अमेरिकी वक्ता preterite का अधिक प्रयोग करते हैं। उदाहरण: \"Este año he viajado mucho.\", \"El año pasado viajé poco.\", \"Hasta ahora nunca he probado sushi.\""
  },
  "past-progressive": {
-  "t": "भूतकाल में चल रहे काम",
-  "x": "भूतकाल में चल रहे काम का वर्णन करने के लिए \"estaba\" के साथ gerund लगाएँ। उदाहरण: \"Estaba cocinando cuando llegaste\"।"
+  "t": "Imperfect में estar + gerund",
+  "x": "भूतकाल के किसी क्षण में चल रही क्रिया का वर्णन करने के लिए \"estaba\" + gerund इस्तेमाल करें, जिसे अक्सर कोई दूसरी घटना बीच में रोक देती है। सूत्र: \"estaba\", \"estabas\", \"estaba\", \"estábamos\", \"estaban\" + gerund (\"-ando\" या \"-iendo\")। आम गलती: \"Estaba cocinado cuando llegaste\"; सही है \"Estaba cocinando cuando llegaste\"। टिप: केवल \"estar\" बदलता है; gerund कभी नहीं बदलता, ठीक अंग्रेज़ी के '-ing' की तरह। उदाहरण: \"Estaba cocinando cuando llegaste.\", \"Mis hijos estaban jugando en el parque.\", \"Nosotros estábamos viendo una película.\""
  },
  "subj-present-forms": {
   "t": "वर्तमान subjunctive के रूप",
-  "x": "वर्तमान subjunctive के लिए वर्तमान काल का \"yo\" रूप लें, -o हटाएँ और उलटा स्वर जोड़ें: -ar क्रियाओं में -e, -er और -ir क्रियाओं में -a। उदाहरण: \"tenga\", \"cierres\"।"
+  "x": "वर्तमान subjunctive कुछ अभिव्यक्तियों के बाद इस्तेमाल होता है, जैसे इच्छाएँ और आशाएँ। इसे बनाने के लिए वर्तमान का \"yo\" रूप लें, \"-o\" हटाएँ, और उलटा स्वर जोड़ें: -ar क्रियाओं के लिए \"-e\" अंत, -er और -ir क्रियाओं के लिए \"-a\" अंत। सूत्र: \"hablo\" से \"hable\"; \"tengo\" से \"tenga\"; \"cierro\" से \"cierre\"। आम गलती: \"Espero que tienes un buen viaje\"; सही है \"Espero que tengas un buen viaje\"। टिप: -ar क्रियाएँ e पर बदलती हैं, और -er तथा -ir क्रियाएँ a पर। उदाहरण: \"Espero que tengas un buen viaje.\", \"Ojalá que Marta vuelva pronto.\""
  },
  "subj-wishes": {
-  "t": "इच्छाओं के बाद subjunctive",
-  "x": "चाहने, माँगने और पसंद करने वाली क्रियाओं के बाद, जब कर्ता बदल जाए, तो \"que\" और subjunctive का प्रयोग करें। उदाहरण: \"Quiero que vengas\"।"
+  "t": "इच्छाओं और अनुरोधों के बाद subjunctive",
+  "x": "चाहने, माँगने और पसंद करने वाली क्रियाओं के बाद, जब कर्ता बदले, \"que\" + subjunctive इस्तेमाल करें: मैं चाहता हूँ, तुम करो। यदि कर्ता वही रहे, तो इसके बजाय infinitive इस्तेमाल करें। सूत्र: \"querer\", \"pedir\" या \"preferir\" + \"que\" + subjunctive। आम गलती: \"Quiero que vienes a mi fiesta\"; सही है \"Quiero que vengas a mi fiesta\"। टिप: एक कर्ता हो तो infinitive: \"Quiero comer\"; दो कर्ता हों तो subjunctive: \"Quiero que comas\"। उदाहरण: \"Quiero que vengas a mi fiesta.\", \"Te pido que me ayudes con la tarea.\", \"El profesor prefiere que trabajemos en silencio.\""
  },
  "subj-emotion": {
   "t": "भावनाओं के बाद subjunctive",
-  "x": "\"me alegra que\" और \"lamento que\" जैसे भाव प्रकट करने वाले पदों के बाद, जब कर्ता बदल जाए, तो subjunctive का प्रयोग करें। उदाहरण: \"Me alegra que estés aquí\"।"
+  "x": "\"me alegra que\", \"lamento que\", \"siento que\" और \"me molesta que\" जैसी भावना-अभिव्यक्तियों के बाद, जब कर्ता बदले, subjunctive इस्तेमाल करें। भावना मुख्य उपवाक्य में होती है, और subjunctive क्रिया कारण बताती है। सूत्र: भावना-अभिव्यक्ति + \"que\" + subjunctive। आम गलती: \"Me alegra que estás aquí\"; सही है \"Me alegra que estés aquí\"। टिप: कर्ता वही हो तो infinitive इस्तेमाल करें: \"Me alegra estar aquí\"। उदाहरण: \"Me alegra que estés aquí.\", \"Lamento que ustedes no puedan venir a la boda.\", \"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
   "t": "संदेह के बाद subjunctive",

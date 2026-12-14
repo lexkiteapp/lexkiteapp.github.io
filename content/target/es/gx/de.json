@@ -120,244 +120,244 @@
   "x": "Tage und Monate schreibt man klein, und Daten bestehen aus Zahl, dann \"de\", dann Monat. Formel: \"el\" + Zahl + \"de\" + Monat, z. B. \"el cinco de mayo\". Die Tage sind \"lunes\", \"martes\", \"miércoles\", \"jueves\", \"viernes\", \"sábado\" und \"domingo\". Häufiger Fehler: \"Mi cumpleaños es el cinco en mayo.\"; richtig: \"Mi cumpleaños es el cinco de mayo.\" Tipp: \"el\" plus Tag heißt 'am' diesem Tag: \"el lunes\". Beispiele: \"Mi cumpleaños es el cinco de mayo.\", \"El martes voy al banco.\", \"Después de marzo viene abril.\""
  },
  "weather-hacer": {
-  "t": "Über das Wetter sprechen",
-  "x": "Für das meiste Wetter verwendest du \"hace\", etwa \"hace calor\" und \"hace frío\". Mit manchen Nomen steht \"hay\", etwa \"hay lluvia\". Für Regen sagst du \"llueve\"."
+  "t": "Wetter: hacer, hay und llover",
+  "x": "Spanisch beschreibt das Wetter nur mit der dritten Person Singular. Man nimmt \"hace\" für Temperatur und Wetterlage ('es macht kalt'), \"hay\" für Dinge am Himmel oder in der Luft ('es gibt') und \"llover\" für Regen, wobei o zu ue wird. Formel: \"hace\" + calor/frío/sol/viento; \"hay\" + niebla/nubes/tormenta; \"llueve\". Häufiger Fehler: \"Es calor\"; richtig: \"Hace calor\". Tipp: Deutsch sagt 'es ist heiß', Spanisch aber 'es macht Hitze'; also kein \"ser\" und \"estar\" mit \"calor\" und \"frío\". Beispiele: \"Hoy hace frío y llueve.\", \"Hay mucho viento.\""
  },
  "muy-mucho": {
-  "t": "Muy und mucho",
-  "x": "Verwende \"muy\" vor einem Adjektiv oder Adverb. Verwende \"mucho\" nach einem Verb. Beispiele: \"muy rico\", \"como mucho\"."
+  "t": "Muy vs mucho: sehr und viel",
+  "x": "Beide drücken ein Maß aus, stehen aber an verschiedenen Stellen. \"Muy\" ('sehr') steht vor einem Adjektiv oder anderen Adverb und bleibt unverändert. \"Mucho\" ('viel') steht nach einem Verb und bleibt ebenfalls gleich; vor einem Nomen wird es zum Adjektiv und passt sich an, wie in \"muchos libros\". Formel: \"muy\" + Adjektiv/Adverb; Verb + \"mucho\". Häufiger Fehler: \"Es mucho rico\"; richtig: \"Es muy rico\". Tipp: Eigenschaften brauchen \"muy\", Handlungen \"mucho\". Beispiele: \"La sopa está muy rica.\", \"Mi hermano duerme mucho.\", \"Ella camina muy rápido.\""
  },
  "tambien-tampoco": {
-  "t": "También und tampoco",
-  "x": "Mit \"también\" stimmst du einem bejahten Satz zu. Mit \"tampoco\" stimmst du einem verneinten Satz zu. Beispiele: \"Yo también trabajo.\", \"Ella tampoco come carne.\""
+  "t": "También und tampoco: auch und auch nicht",
+  "x": "Mit \"también\" ('auch') stimmt man einer positiven Aussage zu, mit \"tampoco\" ('auch nicht', 'ebenfalls nicht') einer negativen. Beide können nach einem Subjektpronomen allein antworten. Formel: positive Aussage + \"también\"; negative Aussage + \"tampoco\", wie in \"Yo tampoco\". Häufiger Fehler: \"Yo no como carne también\"; richtig: \"Yo tampoco como carne\". Tipp: \"tampoco\" enthält schon die Verneinung, vor dem Verb steht also kein \"no\": 'sie auch nicht' heißt \"Ella tampoco come\". Beispiele: \"Yo también trabajo.\", \"Ella tampoco come carne.\", \"A mí también me gusta el helado.\""
  },
  "formal-usted": {
-  "t": "Tú und usted",
-  "x": "Verwende \"tú\" bei Freunden, Familie und Kindern. Verwende \"usted\" als höfliche Anrede für ältere oder unbekannte Personen. Usted hat dieselbe Verbform wie él und ella. Beispiel: \"¿Cómo está usted?\""
+  "t": "Tú und usted: du und Sie",
+  "x": "Spanisch hat zwei Arten, eine einzelne Person mit 'du/Sie' anzusprechen. \"Tú\" gilt für Freunde, Familie, Kinder und Gleichaltrige; \"usted\" für Ältere, Fremde sowie höfliche oder berufliche Situationen. Formel: \"tú\" + Verb in der 2. Person (\"estás\"); \"usted\" + Verb in der 3. Person Singular (\"está\"), dieselbe Form wie bei \"él\" und \"ella\". Häufiger Fehler: \"¿Cómo estás usted?\"; richtig: \"¿Cómo está usted?\". Tipp: \"usted\" übernimmt das Verb von 'er/sie', deshalb klingt es respektvoll und distanziert. Beispiele: \"¿Cómo está usted, señora López?\", \"Abuela, ¿cómo estás hoy?\""
  },
  "basic-connectors": {
-  "t": "Bindewörter: y, pero, o",
-  "x": "Mit \"y\" fügst du etwas hinzu, mit \"pero\" drückst du einen Gegensatz aus, mit \"o\" eine Auswahl und mit \"porque\" einen Grund. Beispiel: \"Estudio español porque me gusta.\""
+  "t": "Ideen verbinden: y, pero, porque, o",
+  "x": "Vier kleine Wörter verbinden Gedanken. \"Y\" fügt hinzu ('und'), \"pero\" zeigt Gegensatz ('aber'), \"porque\" nennt einen Grund ('weil') und \"o\" bietet eine Wahl ('oder'). Formel: Gedanke 1 + Bindewort + Gedanke 2, mit Komma vor \"pero\". Häufiger Fehler: \"Estudio español pero me gusta\"; richtig: \"Estudio español porque me gusta\", denn der zweite Gedanke ist ein Grund. Tipp: \"porque\" ist ein Wort und antwortet auf \"¿Por qué?\"; zweiteiliges \"por qué\" fragt nur. Beispiele: \"Estudio español porque me gusta, pero es difícil.\", \"¿Quieres té o café con el desayuno?\""
  },
  "ir-a-near-future": {
-  "t": "Ir a + Infinitiv",
-  "x": "Verwende eine Form von \"ir\", dann \"a\" und einen Infinitiv, um zu sagen, was du vorhast. Beispiel: \"Voy a comer.\""
+  "t": "Ir a + Infinitiv: Pläne und nahe Zukunft",
+  "x": "Mit \"ir a\" plus Infinitiv spricht man über Pläne und Dinge, die bald geschehen. Im Alltag ist das die häufigste Art, über die nahe Zukunft zu sprechen. Formel: \"ir\" konjugiert (\"voy, vas, va, vamos, van\") + \"a\" + Infinitiv. Häufiger Fehler: \"Voy comer\"; richtig: \"Voy a comer\". Tipp: Es funktioniert wie 'ich werde essen' mit 'ich gehe essen': Nur \"ir\" ändert sich mit der Person, das kleine \"a\" fällt nie weg, und das zweite Verb bleibt immer im Infinitiv. Beispiele: \"Esta tarde voy a comer con mi tía.\", \"Mis amigos van a viajar en diciembre.\", \"Vamos a cenar en casa.\""
  },
  "pret-regular": {
-  "t": "Vergangenheit regelmäßiger Verben",
-  "x": "Das Pretérito steht für abgeschlossene Handlungen. Bei Verben auf -ar hängst du -é, -aste, -ó, -amos, -aron an. Bei Verben auf -er und -ir hängst du -í, -iste, -ió, -imos, -ieron an, wie in \"hablé\" und \"comí\"."
+  "t": "Pretérito der regelmäßigen Verben",
+  "x": "Das Pretérito berichtet von abgeschlossenen Handlungen zu einem bestimmten Zeitpunkt. Man streicht -ar/-er/-ir und hängt Endungen an. Formel: -ar-Verben: -é, -aste, -ó, -amos, -aron; -er- und -ir-Verben: -í, -iste, -ió, -imos, -ieron. Häufiger Fehler: \"Ayer yo hablo con Luis\"; richtig: \"Ayer hablé con Luis\". Tipp: Akzente zählen: \"hablo\" ist Präsens, \"habló\" Vergangenheit; \"nosotros\" wie \"hablamos\" ist bei -ar in beiden gleich. Beispiele: \"Ayer comí tacos y hablé con Luis.\", \"Ella escribió un correo a su jefe.\", \"Ustedes bailaron mucho.\""
  },
  "pret-ser-ir": {
-  "t": "Vergangenheit von ser und ir",
-  "x": "Die Verben \"ser\" und \"ir\" haben im Pretérito dieselben Formen: fui, fuiste, fue, fuimos, fueron. Der Zusammenhang zeigt, ob \"war\" oder \"ging\" gemeint ist."
+  "t": "Pretérito von ser und ir: fui, fue",
+  "x": "Im Pretérito haben \"ser\" ('sein') und \"ir\" ('gehen') genau dieselben Formen; der Kontext zeigt, ob 'war' oder 'ging' gemeint ist. Man nutzt sie für abgeschlossene Ereignisse: eine unternommene Reise oder ein vollendetes gutes oder schlechtes Erlebnis. Formel: \"fui, fuiste, fue, fuimos, fueron\". Häufiger Fehler: \"Ayer yo fue al cine\"; richtig: \"Ayer yo fui al cine\". Tipp: Nach \"a\" bedeutet das Verb 'ging' (\"fui a\"); vor einem Adjektiv oder Nomen bedeutet es 'war' (\"fue buena\"). Beispiele: \"Fui al cine y la película fue buena.\", \"El año pasado fuimos a México.\""
  },
  "pret-irregular-common": {
-  "t": "Häufige unregelmäßige Vergangenheit",
-  "x": "Einige häufige Verben haben im Pretérito einen unregelmäßigen Stamm, etwa \"hacer\" (hic-), \"tener\" (tuv-) und \"dar\" (di-). Ihre Endungen tragen keinen Akzent, wie in \"hice\" und \"tuvo\"."
+  "t": "Häufige unregelmäßige Pretérito-Formen",
+  "x": "Viele sehr häufige Verben haben im Pretérito einen unregelmäßigen Stamm und nehmen eine Endungsreihe ohne Akzente. Formel: Stamm + -e, -iste, -o, -imos, -ieron. Stämme: \"hacer\" hic- (\"hizo\" bei él), \"tener\" tuv-, \"estar\" estuv-, \"poder\" pud- und \"decir\" dij- (mit -eron: \"dijeron\"). Das Verb \"dar\" hat eigene Formen, \"di\" und \"dio\". Häufiger Fehler: \"Yo hací la tarea\"; richtig: \"Yo hice la tarea\". Tipp: Kein Akzent bei \"hice\" oder \"tuvo\", anders als bei regelmäßigem \"hablé\" und \"habló\". Beispiele: \"Hice la cena y tuve una llamada.\", \"Mi mamá me dio un regalo.\""
  },
  "pret-stem-change-3rd": {
-  "t": "Vergangenheit: e wird zu i",
-  "x": "Im Pretérito ändern Verben auf -ir, die im Präsens den Stamm wechseln, e zu i oder o zu u nur in der dritten Person: \"pidió\", \"durmió\", \"pidieron\", \"durmieron\"."
+  "t": "Pretérito-Stammwechsel: pidió, durmió",
+  "x": "-Ir-Verben, die im Präsens den Stamm ändern, ändern ihn im Pretérito noch einmal, aber nur in der dritten Person, Singular und Plural: e wird zu i und o wird zu u. Formel: regelmäßige Endungen mit dem neuen Vokal: \"pedir\" ergibt \"pidió, pidieron\"; \"dormir\" ergibt \"durmió, durmieron\"; \"servir\" ergibt \"sirvieron\". Häufiger Fehler: \"Ella dormió poco\"; richtig: \"Ella durmió poco\". Tipp: Das tun nur -ir-Verben; \"pensar\" und \"volver\" ändern sich im Pretérito nicht. Beispiele: \"Ella durmió poco y pidió un café.\", \"Los meseros sirvieron la sopa.\""
  },
  "pret-spelling-changes": {
-  "t": "Schreibänderungen in der Vergangenheit",
-  "x": "Im Pretérito ändern manche Verben die Schreibung, damit der Laut gleich bleibt. In der yo-Form wird -car zu -qué, -gar zu -gué und -zar zu -cé, wie in \"busqué\" und \"llegué\"."
+  "t": "Pretérito-Schreibwechsel: llegué, busqué",
+  "x": "Manche Verben ändern in der \"yo\"-Form des Pretérito die Schreibung, damit der Konsonant vor -é seinen Laut behält. Formel: -car wird zu -qué (\"buscar\": \"busqué\"), -gar wird zu -gué (\"llegar\": \"llegué\"), -zar wird zu -cé (\"empezar\": \"empecé\"). Zudem wird unbetontes i zwischen Vokalen zu y: \"leer\" ergibt \"leyó\" und \"leyeron\". Häufiger Fehler: \"Llegé temprano\"; richtig: \"Llegué temprano\". Tipp: Bei -car, -gar, -zar ändert sich nur \"yo\"; \"llegaste\" und \"llegó\" bleiben normal. Beispiele: \"Llegué temprano y busqué la llave.\", \"Empecé a trabajar ayer.\", \"Ella leyó el periódico.\""
  },
  "imperfect-regular": {
-  "t": "Imperfecto regelmäßiger Verben",
-  "x": "Das Imperfecto beschreibt Gewohnheiten und andauernde Situationen in der Vergangenheit. Hänge -aba, -abas, -aba, -ábamos, -aban an Verben auf -ar und -ía, -ías, -ía, -íamos, -ían an Verben auf -er und -ir."
+  "t": "Imperfecto der regelmäßigen Verben",
+  "x": "Das Imperfecto beschreibt Gewohnheiten, wiederholte Handlungen und andauernde Szenen in der Vergangenheit, ohne zu sagen, wann es endete. Formel: -ar-Verben: -aba, -abas, -aba, -ábamos, -aban; -er- und -ir-Verben: -ía, -ías, -ía, -íamos, -ían. Häufiger Fehler: \"Nosotros jugabamos\"; richtig: \"Nosotros jugábamos\". Tipp: Übersetze es mit 'früher' oder 'war gerade dabei'; der Akzent liegt bei -ar-Verben auf -ábamos, bei allen -er/-ir-Formen auf dem í. Beispiele: \"De niño jugaba en el parque y comía helado.\", \"Mi abuela hacía pan.\", \"Tú caminabas mucho en Lima.\""
  },
  "imperfect-irregular": {
-  "t": "Imperfecto von ser, ir, ver",
-  "x": "Nur drei Verben sind im Imperfecto unregelmäßig: \"ser\" (era, eras, era, éramos, eran), \"ir\" (iba, ibas, iba, íbamos, iban) und \"ver\" (veía, veías, veía, veíamos, veían)."
+  "t": "Imperfecto von ser, ir und ver",
+  "x": "Nur drei Verben sind im Imperfecto unregelmäßig: \"ser\", \"ir\" und \"ver\". Man nutzt sie für Beschreibungen, Gewohnheiten und Früheres. Formel: \"ser\": \"era, eras, era, éramos, eran\"; \"ir\": \"iba, ibas, iba, íbamos, iban\"; \"ver\": \"veía, veías, veía, veíamos, veían\". Häufiger Fehler: \"Antes yo soy tímido\"; richtig: \"Antes yo era tímido\". Tipp: Anders als im Pretérito, wo \"ser\" und \"ir\" beide \"fui\" haben, unterscheiden sie sich im Imperfecto: \"era\" ist 'war', \"iba\" ist 'ging früher'. Beispiele: \"Antes era tímido.\", \"Íbamos a la playa.\", \"Veíamos películas los sábados.\""
  },
  "pret-vs-imperfect-intro": {
-  "t": "Pretérito oder Imperfecto",
-  "x": "Das Imperfecto steht für eine Hintergrundhandlung im Verlauf oder eine Gewohnheit. Das Pretérito steht für eine abgeschlossene Handlung oder ein plötzliches Ereignis, wie in \"Dormía cuando sonó el teléfono.\""
+  "t": "Pretérito vs Imperfecto: erster Kontrast",
+  "x": "Das Imperfecto steht für den Hintergrund: Laufendes, Gewohnheit, Beschreibung. Das Pretérito steht für das Ereignis, das geschah, unterbrach oder endete. Formel: Imperfecto (Szene) + \"cuando\" + Pretérito (Ereignis). Häufiger Fehler: \"Dormí cuando sonó el teléfono\"; richtig: \"Dormía cuando sonó el teléfono\". Tipp: Wie im Film: Das Imperfecto ist die Kulisse, die weiterläuft, das Pretérito die plötzliche Handlung, die hineinplatzt. Beispiele: \"Cuando llegué, mi hermana dormía.\", \"Mientras preparaba la cena, sonó el teléfono.\", \"Hacía sol cuando vi a mi tía en el mercado.\""
  },
  "present-progressive": {
-  "t": "Etwas gerade tun",
-  "x": "Um zu sagen, was gerade passiert, verwendest du \"estar\" und ein Gerundio. Das Gerundio endet bei Verben auf -ar auf -ando und bei Verben auf -er und -ir auf -iendo, wie in \"estoy cocinando\"."
+  "t": "Estar + Gerundium: was gerade passiert",
+  "x": "Mit \"estar\" plus Gerundium (die Form auf -ando/-iendo) sagt man, dass eine Handlung gerade abläuft. Formel: \"estoy, estás, está, estamos, están\" + Stamm + -ando bei -ar-Verben, -iendo bei -er- und -ir-Verben. Häufiger Fehler: \"Estoy cocinado\"; richtig: \"Estoy cocinando\". Tipp: Das Gerundium ändert sich nie nach Geschlecht oder Zahl; nur \"estar\" ändert sich. Einige sind unregelmäßig: \"leer\" ergibt \"leyendo\" und \"dormir\" ergibt \"durmiendo\". Beispiele: \"Estoy cocinando y mi hermano está leyendo.\", \"¿Qué están haciendo ustedes?\""
  },
  "present-perfect-intro": {
-  "t": "Pretérito perfecto",
-  "x": "Um über kürzlich Erlebtes zu sprechen, verwendest du \"haber\" im Präsens und ein Partizip Perfekt: he, has, ha, hemos, han + hablado oder comido. Beispiel: \"he comido\"."
+  "t": "Pretérito perfecto: he comido, has visto",
+  "x": "Das Pretérito perfecto verbindet die Vergangenheit mit der Gegenwart. Es beschreibt jüngste Erfahrungen, Handlungen in einem nicht abgeschlossenen Zeitraum (\"hoy\", \"esta semana\") und ob etwas schon geschehen ist. Formel: \"he, has, ha, hemos, han\" + Partizip (-ado bei -ar-Verben, -ido bei -er- und -ir-Verben). Häufiger Fehler: \"Yo ha comido\"; richtig: \"Yo he comido\". Tipp: Zwischen \"haber\" und dem Partizip steht nichts, also stehen \"no\" und \"ya\" vor \"he\": \"Ya he comido\". Beispiele: \"Hoy he comido muy bien.\", \"¿Ya has visto la película?\", \"Esta semana hemos trabajado mucho.\""
  },
  "participle-irregular": {
   "t": "Unregelmäßige Partizipien",
-  "x": "Manche Verben haben ein unregelmäßiges Partizip Perfekt, zum Beispiel ergibt \"hacer\" \"hecho\", \"ver\" ergibt \"visto\", \"abrir\" ergibt \"abierto\" und \"escribir\" ergibt \"escrito\"."
+  "x": "Einige häufige Verben haben Partizipien, die nicht auf -ado oder -ido enden. Sie stehen in zusammengesetzten Zeiten (\"he hecho\") und als Adjektive (\"la puerta abierta\"). Formel: \"hacer\" ergibt \"hecho\", \"escribir\" ergibt \"escrito\", \"decir\" ergibt \"dicho\", \"ver\" ergibt \"visto\", \"poner\" ergibt \"puesto\", \"abrir\" ergibt \"abierto\". Häufiger Fehler: \"He hacido la cena\"; richtig: \"He hecho la cena\". Tipp: Nach \"haber\" endet das Partizip immer auf -o und wird nie angeglichen. Beispiele: \"He escrito el correo y he hecho la cena.\", \"Mi papá ha abierto la puerta.\""
  },
  "imperative-tu-affirmative": {
-  "t": "Befehle mit tú: bejaht",
-  "x": "Für einen bejahten Befehl an jemanden, den du mit \"tú\" ansprichst, verwendest du die Form der dritten Person im Präsens: \"abre\", \"cierra\". Acht Verben sind unregelmäßig, etwa \"ven\", \"di\", \"haz\", \"ve\"."
+  "t": "Bejahte Befehle mit tú",
+  "x": "Um einem Freund zu sagen, was er tun soll, nimmt man den bejahten \"tú\"-Imperativ. Bei regelmäßigen Verben entspricht er der Präsensform von \"él\". Formel: \"abrir\" ergibt \"abre\", \"cerrar\" ergibt \"cierra\". Acht Verben sind unregelmäßig: \"di, haz, ve, pon, sal, sé, ten, ven\". Häufiger Fehler: \"Cierres la puerta\"; richtig: \"Cierra la puerta\". Tipp: \"cierres\" ist die verneinte Befehlsform, die man nur nach \"no\" nutzt. Pronomen hängen hinten an: \"Dime\", \"Siéntate\". Beispiele: \"Abre la ventana y ven aquí.\", \"Sofía, di la verdad, por favor.\""
  },
  "imperative-tu-negative": {
-  "t": "Befehle mit tú: verneint",
-  "x": "Für einen verneinten Befehl mit \"tú\" verwendest du \"no\" und die Form des Subjuntivo Präsens: \"no abras\", \"no hables\". Verben auf -ar bekommen -es, Verben auf -er und -ir bekommen -as."
+  "t": "Verneinte Befehle mit tú",
+  "x": "Um einem Freund etwas zu verbieten, nimmt man \"no\" plus die \"tú\"-Form des Präsens Subjuntivo (ein Modus für Befehle und Wünsche). Formel: \"no\" + Verb: -ar-Verben nehmen -es, -er- und -ir-Verben nehmen -as, gebildet aus der \"yo\"-Form ohne -o: \"no hables\", \"no abras\", \"no digas\". Häufiger Fehler: \"No abre la ventana\"; richtig: \"No abras la ventana\". Tipp: Der Vokal tauscht sich gegenüber dem Bejahten: \"habla\" wird zu \"no hables\", \"abre\" zu \"no abras\". Pronomen stehen davor: \"No me digas\". Beispiele: \"No abras la puerta ni hables fuerte.\", \"Luis, no manejes tan rápido.\""
  },
  "imperative-usted": {
   "t": "Befehle mit usted",
-  "x": "Für einen höflichen Befehl an jemanden, den du mit \"usted\" ansprichst, verwendest du die Form des Subjuntivo Präsens: \"pase\", \"escriba\". Beim bejahten Befehl hängst du das Reflexivpronomen an: \"siéntese\"."
+  "x": "Für einen höflichen Befehl an jemanden, den man \"usted\" nennt, nimmt man die \"usted\"-Form des Präsens Subjuntivo, die den Vokal des Präsens vertauscht: -ar-Verben nehmen -e, -er- und -ir-Verben nehmen -a. Formel: \"pasar\" ergibt \"pase\", \"escribir\" ergibt \"escriba\"; verneint: \"no\" + dieselbe Form, \"no toque\". Häufiger Fehler: \"Pasa por aquí, señor\"; richtig: \"Pase por aquí, señor\". Tipp: Beim bejahten Befehl hängen die Pronomen hinten an (\"siéntese\"), beim verneinten stehen sie davor: \"no se siente\". Beispiele: \"Pase, por favor, y siéntese.\", \"Escriba su nombre aquí.\""
  },
  "reflexive-more-verbs": {
   "t": "Reflexive Verben in der Vergangenheit",
-  "x": "Reflexive Verben behalten ihr Pronomen in jeder Zeit. Setze me, te, se, nos oder se vor das konjugierte Verb, wie in \"me desperté\" und \"nos vestimos\"."
+  "x": "Reflexive Verben behalten ihr Pronomen in jeder Zeit, auch im Pretérito, und das Pronomen passt immer zum Subjekt. Viele Verben des Tagesablaufs sind reflexiv, und manche ändern die Bedeutung: \"dormir\" heißt 'schlafen', \"dormirse\" aber 'einschlafen'. Formel: \"me, te, se, nos, se\" + konjugiertes Verb, wie in \"me desperté\", \"se bañaron\", \"nos vestimos\". Häufiger Fehler: \"Desperté tarde\"; richtig: \"Me desperté tarde\". Beispiele: \"Me desperté tarde y me vestí rápido.\", \"Mis hijos se bañaron antes de la cena.\""
  },
  "reciprocal-nos": {
-  "t": "Handlungen untereinander",
-  "x": "Um zu sagen, dass Personen etwas miteinander tun, verwendest du die Pluralpronomen \"nos\" oder \"se\" mit dem Verb, wie in \"nos vemos\" und \"se escriben\"."
+  "t": "Gegenseitige Handlungen: nos vemos, se quieren",
+  "x": "Reflexive Pronomen im Plural können eine gegenseitige Handlung zeigen: Mehrere Personen tun etwas miteinander ('einander'). Nur Pluralpronomen funktionieren: \"nos\" für 'wir' und \"se\" für 'sie' oder 'ihr alle'. Formel: \"nos\" oder \"se\" + Verb im Plural. Häufiger Fehler: \"Nosotros llamamos todos los días\"; richtig: \"Nos llamamos todos los días\". Tipp: Wenn auch 'sich selbst' möglich ist, füge \"el uno al otro\" hinzu, damit 'einander' klar wird. Beispiele: \"Nos vemos los lunes y nos escribimos mucho.\", \"Ana y Pablo se quieren mucho.\", \"Ustedes se escriben cartas desde hace años.\""
  },
  "gustar-type-verbs": {
-  "t": "Verben wie gustar",
-  "x": "Bei \"gustar\", \"encantar\" und \"interesar\" richtet sich das Verb nach der Sache, die gefällt, nicht nach der Person. Verwende \"le gusta\" für eine Sache und \"le gustan\" für mehrere Dinge."
+  "t": "Gustar-Verben: encantar, interesar, doler",
+  "x": "Bei \"gustar\", \"encantar\", \"interesar\", \"molestar\" und \"doler\" ist die fühlende Person ein indirektes Objekt und die Ursache des Gefühls das Subjekt, daher richtet sich das Verb nach dieser Sache. Formel: \"me, te, le, nos, les\" + Verb im Singular oder Plural + Sache: \"me gusta el gato\", \"me gustan los gatos\". Häufiger Fehler: \"Me gustan bailar\"; richtig: \"Me gusta bailar\", denn ein Infinitiv gilt als Singular. \"Doler\" wechselt o zu ue: \"me duele la cabeza\". Beispiele: \"A ella le encantan los museos y le interesa el arte.\", \"A nosotros nos gusta bailar.\""
  },
  "indirect-object-pronouns": {
-  "t": "Indirekte Objektpronomen",
-  "x": "Indirekte Objektpronomen zeigen, wer etwas bekommt: me, te, le, nos, les. Sie stehen vor dem konjugierten Verb, wie in \"Le doy un regalo\"."
+  "t": "Indirekte Objektpronomen: me, te, le, nos, les",
+  "x": "Ein indirektes Objektpronomen sagt, wer etwas erhält, wem etwas nützt oder wen die Handlung betrifft ('an' oder 'für' jemanden). Formel: \"me, te, le, nos, les\" vor dem konjugierten Verb; beim Infinitiv kann es angehängt werden: \"voy a escribirte\". Häufiger Fehler: \"La doy un regalo\"; richtig: \"Le doy un regalo\". Tipp: \"le\" und \"les\" zeigen kein Geschlecht, und Spanisch wiederholt die Person oft mit \"a\": \"Le doy un regalo a mi hermano\" ist normal, nicht überflüssig. Beispiele: \"Le doy un regalo a mi hermano.\", \"Te escribo mañana.\", \"Les envío un mensaje a mis padres.\""
  },
  "direct-object-pronouns": {
-  "t": "Direkte Objektpronomen",
-  "x": "Direkte Objektpronomen ersetzen die Sache oder Person, auf die sich die Handlung richtet: lo, la, los, las. Sie richten sich in Genus und Numerus nach diesem Nomen und stehen vor dem Verb."
+  "t": "Direkte Objektpronomen: lo, la, los, las",
+  "x": "Ein direktes Objektpronomen ersetzt eine Person oder Sache, die die Handlung empfängt, damit man ein bekanntes Nomen nicht wiederholt. Formel: \"lo\" (maskulin Singular), \"la\" (feminin Singular), \"los\" (maskulin Plural), \"las\" (feminin Plural), vor dem konjugierten Verb. Häufiger Fehler: \"Veo a María y lo saludo\"; richtig: \"Veo a María y la saludo\". Tipp: Das Pronomen richtet sich nach dem ersetzten Nomen, nicht nach dem Subjekt, und \"no\" steht davor: \"No las encuentro\". Beispiele: \"¿El libro? Lo tengo yo.\", \"A Marta la veo mañana.\", \"¿Las llaves? No las encuentro.\""
  },
  "pronoun-position-infinitive": {
-  "t": "Pronomen beim Infinitiv",
-  "x": "Bei einem Infinitiv oder Gerundio kann das Objektpronomen ans Verbende angehängt werden. Beim Gerundio kommt ein Akzent dazu, wie in \"verla\" und \"leyéndola\"."
+  "t": "Pronomen bei Infinitiv und Gerundium",
+  "x": "Folgt auf ein konjugiertes Verb ein Infinitiv oder Gerundium, steht das Objektpronomen vor dem konjugierten Verb oder hängt hinten am Infinitiv oder Gerundium. Beides ist richtig. Formel: \"La quiero ver\" entspricht \"Quiero verla\"; \"La estoy leyendo\" entspricht \"Estoy leyéndola\". Beim Gerundium kommt ein Akzent hinzu: \"leyéndola\", \"dándole\". Häufiger Fehler: \"Quiero la ver\"; richtig: \"Quiero verla\". Tipp: Nie zwischen die beiden Verben. Beispiele: \"Quiero verla y voy a llamarte.\", \"Estoy leyéndola ahora.\", \"Mis padres quieren verme en Navidad.\""
  },
  "prepositional-pronouns": {
-  "t": "Pronomen nach Präpositionen",
-  "x": "Nach den meisten Präpositionen verwendest du diese Pronomen: mí, ti, él, ella, usted, nosotros, ellos. Mit \"con\" werden \"mí\" und \"ti\" zu \"conmigo\" und \"contigo\"."
+  "t": "Pronomen nach Präpositionen: mí, ti, conmigo",
+  "x": "Nach den meisten Präpositionen nutzt Spanisch die Subjektpronomen, außer \"yo\" und \"tú\", die zu \"mí\" und \"ti\" werden. Formel: \"para mí, para ti, para él, para ella, para usted, para nosotros, para ellos\". Mit \"con\" gelten die Sonderformen \"conmigo\" und \"contigo\". Häufiger Fehler: \"Este regalo es para tú\"; richtig: \"Este regalo es para ti\". Tipp: \"mí\" hat einen Akzent, um es von \"mi\" ('mein') zu unterscheiden, während \"ti\" nie einen hat. Beispiele: \"Este regalo es para ti.\", \"¿Vienes conmigo?\", \"Ese carro es para mí, no para ti.\""
  },
  "personal-a": {
-  "t": "Das persönliche a",
-  "x": "Setze \"a\" vor ein direktes Objekt, das eine bestimmte Person oder ein Haustier ist. Bei Sachen verwendest du es nicht, wie in \"Veo a mi tío\", aber \"Veo la casa\"."
+  "t": "Persönliches a vor Personen",
+  "x": "Setze \"a\" vor ein direktes Objekt, das eine bestimmte Person oder ein Haustier ist. Es hat keine deutsche Entsprechung und markiert nur das Objekt. Vor Sachen steht es nicht. Formel: Verb + \"a\" + Person, wie in \"Veo a mi tío\", aber Verb + Sache, wie in \"Veo la casa\". Häufiger Fehler: \"Conozco tu hermano\"; richtig: \"Conozco a tu hermano\". Tipp: Antwortet das Objekt auf 'wen?', setze \"a\"; antwortet es auf 'was?', nicht. Denk daran: \"a\" + \"el\" wird zu \"al\": \"Visito al doctor\". Beispiele: \"Conozco a tu hermano, pero no conozco su casa.\", \"Busco a mi perro por todas partes.\""
  },
  "saber-conocer": {
-  "t": "Saber oder conocer",
-  "x": "Verwende \"saber\" für Wissen und Fähigkeiten: \"sé nadar\". Verwende \"conocer\" für Personen und Orte, die du kennst: \"conozco a Ana\"."
+  "t": "Saber vs conocer: zwei Arten zu wissen",
+  "x": "Beide Verben bedeuten 'wissen' oder 'kennen', funktionieren aber anders. \"Saber\" steht für Fakten, Informationen und erlernte Fähigkeiten (mit Infinitiv: 'können'). \"Conocer\" steht für das Vertrautsein mit Personen, Orten und Dingen. Formel: \"saber\": \"sé, sabes, sabe\"; \"conocer\": \"conozco, conoces, conoce\", plus \"a\" vor einer Person. Häufiger Fehler: \"Sé a tu hermano\"; richtig: \"Conozco a tu hermano\". Tipp: Treffen oder besuchen: \"conocer\"; lernen oder erklären: \"saber\". Beispiele: \"Sé cocinar, pero no conozco este restaurante.\", \"Mi abuela sabe tejer.\""
  },
  "ser-estar-contrast": {
-  "t": "Ser oder estar",
-  "x": "Verwende \"ser\" für bleibende Eigenschaften, wie \"es alta\". Verwende \"estar\" für einen Zustand, der sich ändern kann, wie \"está enfermo\"."
+  "t": "Ser vs estar bei Adjektiven",
+  "x": "Beide Verben bedeuten 'sein'. \"Ser\" sagt, wie jemand oder etwas ist: dauerhafte Merkmale, Identität, Charakter. \"Estar\" sagt, wie es gerade ist: Zustand oder Ergebnis. Formel: \"ser\" + Adjektiv für Merkmale (\"es alta\"); \"estar\" + Adjektiv für Zustände (\"está enfermo\"). Häufiger Fehler: \"Mi hermano es enfermo\"; richtig: \"Mi hermano está enfermo\". Tipp: Frag: 'Kann sich das heute ändern?' Wenn ja: \"estar\". Manche ändern die Bedeutung: \"es aburrido\" ist 'langweilig', \"está aburrido\" 'gelangweilt'. Beispiele: \"La sopa es buena, pero hoy está fría.\", \"Mi casa es grande.\""
  },
  "tener-que-hay-que": {
-  "t": "Tener que und hay que",
-  "x": "Verwende \"tener que\" und einen Infinitiv für eine persönliche Pflicht: \"tengo que\". Verwende \"hay que\" und einen Infinitiv für eine allgemeine Regel, ohne Subjekt."
+  "t": "Tener que vs hay que: Pflicht und Notwendigkeit",
+  "x": "Mit \"tener que\" + Infinitiv drückst du eine persönliche Pflicht aus: Das Subjekt zählt, und \"tener\" ändert sich mit ihm. Mit \"hay que\" + Infinitiv drückst du eine allgemeine Notwendigkeit für alle aus; \"hay\" bleibt gleich. Formel: \"tengo\", \"tienes\", \"tiene\", \"tenemos\", \"tienen\" + \"que\" + Infinitiv; \"hay que\" + Infinitiv. Häufiger Fehler: \"Yo hay que estudiar\"; sag \"Tengo que estudiar\". Tipp: \"hay que\" heißt 'man muss' und hat keine Person. Beispiele: \"Tengo que ir al dentista.\", \"Hay que llegar temprano.\", \"Ustedes tienen que traer sus documentos.\""
  },
  "poder-querer-infinitive": {
-  "t": "Poder und querer",
-  "x": "Nach \"poder\" und \"querer\" folgt der Infinitiv direkt, ohne Präposition: \"puedo ayudar\", \"quiero comer\". Beide Verben ändern den Stammvokal e zu ie bzw. o zu ue."
+  "t": "Poder und querer + Infinitiv",
+  "x": "Nach \"poder\" ('können') und \"querer\" ('wollen') steht direkt ein Infinitiv, ohne Präposition: zum Fragen, Anbieten und Sagen, was du willst. Beide haben im Präsens einen Stammwechsel, außer bei \"nosotros\": o zu ue bei \"poder\", e zu ie bei \"querer\". Formel: \"puedo\", \"puedes\", \"puede\", \"podemos\", \"pueden\" + Infinitiv; \"quiero\", \"quieres\", \"quiere\", \"queremos\", \"quieren\" + Infinitiv. Häufiger Fehler: \"Quiero a comer\"; sag \"Quiero comer\". Tipp: Konjugiere nur das erste Verb. Beispiele: \"¿Puedes ayudarme?\", \"Quiero aprender más.\", \"Ellos no pueden venir.\""
  },
  "acabar-de": {
-  "t": "Gerade etwas getan",
-  "x": "Mit \"acabar de\" und einem Infinitiv sagst du, dass etwas eben erst passiert ist. Konjugiere nur \"acabar\" im Präsens: \"acabo de llegar\"."
+  "t": "Acabar de + Infinitiv: etwas ist gerade passiert",
+  "x": "Mit \"acabar de\" + Infinitiv sagst du, dass etwas gerade eben geschehen ist. Nur \"acabar\" ändert sich, im Präsens; das zweite Verb bleibt im Infinitiv. Formel: \"acabo\", \"acabas\", \"acaba\", \"acabamos\", \"acaban\" + \"de\" + Infinitiv. Häufiger Fehler: \"Acabé de llegar\" für 'Ich bin gerade angekommen'; sag \"Acabo de llegar\". Tipp: Im Deutschen steht 'gerade' mit einer Vergangenheitsform, im Spanischen aber das Präsens von \"acabar\". Beispiele: \"Acabo de llegar a casa.\", \"Mis padres acaban de salir.\", \"Ella acaba de comprar una bicicleta.\""
  },
  "por-para-basics": {
-  "t": "Por und para",
-  "x": "Verwende \"para\" für einen Zweck, ein Ziel oder eine Frist, wie in \"para el viernes\". Verwende \"por\" für einen Ort, den man durchquert, oder für einen Grund, wie in \"por el parque\" und \"gracias por\"."
+  "t": "Por und para: erste Verwendungen",
+  "x": "Mit \"para\" nennst du einen Zweck, ein Ziel, einen Empfänger oder eine Frist. Mit \"por\" drückst du Bewegung durch einen Ort und einen Grund aus, etwa beim Danken. Formel: \"para\" + Infinitiv, Nomen oder Datum; \"por\" + Ort oder Grund. Häufiger Fehler: \"Gracias para tu ayuda\"; sag \"Gracias por tu ayuda\". Tipp: \"para\" zeigt nach vorn auf ein Ziel, wie 'um zu'; \"por\" sieht den Weg, den du durchquerst, oder die Ursache dahinter. Beispiele: \"Estudio para ser médico.\", \"Camino por el parque.\", \"Necesito el informe para el viernes.\""
  },
  "comparatives-regular": {
-  "t": "Vergleichen mit más und menos",
-  "x": "Um zwei Dinge zu vergleichen, verwendest du \"más\" oder \"menos\" mit einem Adjektiv und dann \"que\": \"Mi casa es más grande que la tuya\"."
+  "t": "Vergleichen mit más / menos ... que",
+  "x": "Um zwei verschiedene Dinge zu vergleichen, setze \"más\" ('mehr') oder \"menos\" ('weniger') vor ein Adjektiv, dann \"que\" für 'als'. Das Adjektiv richtet sich nach dem ersten Nomen. Formel: A + \"ser\" + \"más\" oder \"menos\" + Adjektiv + \"que\" + B. Häufiger Fehler: \"Mi casa es más grande de la tuya\"; sag \"Mi casa es más grande que la tuya\". Tipp: Die deutsche Endung '-er' und 'mehr' sind beide \"más\"; es geht auch mit Nomen, wie in \"más verduras que\". Beispiele: \"Mi hermano es más alto que yo.\", \"Una bicicleta es menos rápida que un tren.\", \"Ella come más verduras que su hermano.\""
  },
  "superlatives": {
-  "t": "Der meiste und der beste",
-  "x": "Der Superlativ besteht aus dem Artikel, \"más\" oder \"menos\" und einem Adjektiv, dann folgt \"de\": \"el más alto de la clase\". Die unregelmäßigen Formen sind \"mejor\" und \"peor\"."
+  "t": "Superlative: el más, el mejor",
+  "x": "Für 'am meisten' oder 'am wenigsten' nimm Artikel + \"más\" oder \"menos\" + Adjektiv und \"de\" für die Gruppe. Die unregelmäßigen \"mejor\" ('beste') und \"peor\" ('schlechteste') enthalten das schon und stehen ohne \"más\". Formel: \"el\", \"la\", \"los\" oder \"las\" + Nomen + \"más\" oder \"menos\" + Adjektiv + \"de\" + Gruppe; \"el mejor\", \"la peor\". Häufiger Fehler: \"el más mejor\"; sag \"el mejor\". Tipp: 'in der Stadt' heißt \"de la ciudad\", nicht \"en\". Beispiele: \"Es el mejor restaurante de la ciudad.\", \"Este es el edificio más alto de la ciudad.\", \"Julia es la persona más simpática de mi familia.\""
  },
  "tan-como": {
-  "t": "So viel wie, so viele wie",
-  "x": "Um Gleichheit auszudrücken, verwendest du \"tan\", ein Adjektiv und \"como\". Bei Nomen verwendest du \"tanto\" und passt es dem Nomen an: \"tantos libros como tú\"."
+  "t": "Tan / tanto ... como: Gleichheit",
+  "x": "Um Gleichheit auszudrücken, nimm \"tan\" + Adjektiv oder Adverb + \"como\". Bei Nomen nimm \"tanto\" + Nomen + \"como\"; \"tanto\" richtet sich nach dem Nomen. Formel: \"tan\" + Adjektiv + \"como\"; \"tanto\", \"tanta\", \"tantos\" oder \"tantas\" + Nomen + \"como\". Häufiger Fehler: \"Mi casa es tan grande que la tuya\"; sag \"Mi casa es tan grande como la tuya\". Tipp: \"tan\" ändert sich nie, aber \"tanto\" passt sich dem Nomen an. Beispiele: \"Mi casa es tan grande como la tuya.\", \"Tengo tantos amigos como tú.\", \"Ella no es tan rápida como su hermano.\""
  },
  "adverbs-mente": {
   "t": "Adverbien auf -mente",
-  "x": "Viele Adverbien bildest du, indem du \"-mente\" an die feminine Form eines Adjektivs hängst: \"rápida\" wird zu \"rápidamente\". Der Akzent des Adjektivs bleibt erhalten, wie in \"fácilmente\"."
+  "x": "Viele Adverbien der Art und Weise stammen von Adjektiven und beantworten 'wie?'. Hänge \"-mente\" an die weibliche Singularform des Adjektivs. Hat das Adjektiv einen Akzent, behält ihn das Adverb; Adjektive auf -e oder Konsonant bleiben unverändert. Formel: \"lenta\" wird zu \"lentamente\"; \"fácil\" wird zu \"fácilmente\". Häufiger Fehler: \"lentomente\"; sag \"lentamente\". Tipp: \"-mente\" entspricht dem englischen '-ly'; hänge es an die weibliche Form. Beispiele: \"Mi abuelo camina lentamente.\", \"Ella habla claramente.\", \"Resolvió el problema fácilmente.\""
  },
  "frequency-adverbs": {
-  "t": "Adverbien der Häufigkeit",
-  "x": "Häufigkeitsadverbien sagen, wie oft du etwas tust: \"siempre\" immer, \"a veces\" manchmal, \"nunca\" nie. Steht \"nunca\" vor dem Verb, setzt du kein \"no\" dazu."
+  "t": "Häufigkeitsadverbien: siempre, a veces, nunca",
+  "x": "Häufigkeitsadverbien sagen, wie oft du etwas tust: \"siempre\" ('immer'), \"casi siempre\" ('fast immer'), \"a veces\" ('manchmal'), \"casi nunca\" ('fast nie') und \"nunca\" ('nie'). Sie stehen meist vor dem Verb. Formel: Adverb + Verb; \"no\" + Verb + \"nunca\". Häufiger Fehler: \"Yo no nunca como carne\"; sag \"Nunca como carne\". Tipp: Spanisch erlaubt doppelte Verneinung: Steht \"nunca\" nach dem Verb, setze \"no\" davor; steht \"nunca\" zuerst, kein \"no\". Beispiele: \"Siempre desayuno temprano.\", \"A veces voy al cine.\", \"Nunca tomo café por la noche.\""
  },
  "ya-todavia": {
-  "t": "Ya und todavía",
-  "x": "Mit \"ya\" sagst du, dass etwas schon passiert ist. Mit \"todavía\" sagst du, dass etwas noch gilt oder noch nicht passiert ist, wie in \"todavía no\"."
+  "t": "Ya und todavía: schon, noch, noch nicht",
+  "x": "Nimm \"ya\" für 'schon', wenn etwas passiert ist, und in Fragen für 'schon' im Sinne von 'bereits'. Nimm \"todavía\" für 'noch', oder mit \"no\" für 'noch nicht'. Beide stehen meist vor dem Verb. Formel: \"ya\" + Verb; \"todavía\" + Verb; \"todavía no\" + Verb. Häufiger Fehler: \"Ya no he cenado\" für 'Ich habe noch nicht zu Abend gegessen'; sag \"Todavía no he cenado\". Tipp: \"ya no\" heißt 'nicht mehr', also etwas anderes; für 'noch nicht' bleib bei \"todavía no\". Beispiele: \"Ya terminé.\", \"Todavía no he cenado.\", \"¿Ya terminaste la tarea?\""
  },
  "numbers-100-plus": {
-  "t": "Zahlen über hundert",
-  "x": "Hunderter richten sich im Genus nach dem Nomen: \"doscientos pesos\", \"doscientas casas\". Verwende \"cien\" allein und \"ciento\" vor anderen Zahlen, wie in \"ciento veinte\"."
+  "t": "Zahlen über 100: Hunderter und Tausender",
+  "x": "Hunderter richten sich im Genus nach dem gezählten Nomen: \"doscientos pesos\", \"doscientas casas\". Nimm \"cien\" für genau 100 und vor \"mil\" oder \"millones\"; nimm \"ciento\" vor Zehnern und Einern. \"Mil\" ('tausend') ändert sich nie. Unregelmäßig sind \"quinientos\", \"setecientos\" und \"novecientos\". Formel: \"ciento\" + Zahl; \"mil\" + Hunderter + Zehner. Häufiger Fehler: \"cien veinte\"; sag \"ciento veinte\". Tipp: \"cien\" steht nie vor Zehnern oder Einern: \"ciento uno\". Beispiele: \"Cuesta mil doscientos pesos.\", \"Hay setecientas sillas.\", \"Mi ciudad tiene ciento veinte mil habitantes.\""
  },
  "ordinal-numbers": {
-  "t": "Ordnungszahlen",
-  "x": "Ordnungszahlen wie \"primero\", \"segundo\" und \"tercero\" richten sich nach dem Nomen. \"Primero\" und \"tercero\" werden vor einem maskulinen Nomen zu \"primer\" und \"tercer\"."
+  "t": "Ordnungszahlen: primero bis décimo",
+  "x": "Ordnungszahlen geben eine Position an: Stockwerke, Daten, Reihenfolge. Sie richten sich in Genus und Numerus nach dem Nomen: \"primero\", \"primera\". \"Primero\" und \"tercero\" verlieren vor männlichen Singularnomen das -o. Formel: \"primero\", \"segundo\", \"tercero\", \"cuarto\", \"quinto\", \"sexto\", \"séptimo\", \"octavo\", \"noveno\", \"décimo\". Häufiger Fehler: \"el tercero piso\"; sag \"el tercer piso\". Tipp: Nach dem Zehnten nimmt man meist Grundzahlen: \"el piso doce\". Beispiele: \"Vivo en el tercer piso.\", \"Es la primera vez que viajo a Chile.\", \"Febrero es el segundo mes del año.\""
  },
  "place-prepositions": {
   "t": "Ortspräpositionen",
-  "x": "Wendungen wie \"debajo de\", \"enfrente de\" und \"cerca de\" sagen, wo etwas ist. Vor \"el\" wird \"de\" zu \"del\": \"enfrente del banco\"."
+  "x": "Wendungen wie \"al lado de\", \"enfrente de\", \"cerca de\", \"lejos de\" und \"debajo de\" sowie das Wort \"entre\" sagen, wo etwas ist, meist mit \"estar\". Die meisten enden auf \"de\", und \"de\" vor \"el\" wird zu \"del\". Formel: \"estar\" + Ortswendung wie \"cerca de\" + Nomen; \"de\" + \"el\" wird zu \"del\". Häufiger Fehler: \"enfrente de el banco\"; sag \"enfrente del banco\". Tipp: \"entre\" hat nie \"de\"; es verbindet die beiden Dinge direkt. Beispiele: \"El banco está al lado del parque.\", \"La farmacia está enfrente del banco.\", \"Mi casa está cerca de la escuela.\""
  },
  "time-hace": {
-  "t": "Hace für \"vor einer Zeit\"",
-  "x": "Verwende \"hace\" und eine Zeitangabe nach einem Verb in der Vergangenheit, um zu sagen, wie lange etwas her ist: \"Llegué hace una semana\". Verwende \"desde hace\" für etwas, das bis jetzt andauert."
+  "t": "Hace + Zeit: vor wie langer Zeit",
+  "x": "Mit \"hace\" + Zeitraum und einem Vergangenheitsverb sagst du, vor wie langer Zeit etwas geschah. Mit \"desde hace\" + Zeitraum und Präsensverb nennst du, was früher begann und noch andauert. Formel: Vergangenheitsverb + \"hace\" + Zeit; Präsensverb + \"desde hace\" + Zeit. Häufiger Fehler: \"Llegué desde hace tres días\"; sag \"Llegué hace tres días\". Tipp: Deutsch sagt 'vor' + Zeit; \"hace\" steht zuerst und ändert sich nie: \"hace un año\", \"hace tres años\". Beispiele: \"Llegué hace tres días.\", \"Mi tía se mudó hace cinco meses.\", \"Vivo aquí desde hace dos años.\""
  },
  "question-por-que": {
-  "t": "Por qué und porque",
-  "x": "Schreibe \"por qué\" in Fragen getrennt und mit Akzent. Schreibe \"porque\" in Antworten zusammen und ohne Akzent: \"¿Por qué estudias? Porque me gusta\"."
+  "t": "Por qué vs porque: fragen und antworten",
+  "x": "Schreibe \"por qué\" zweiteilig mit Akzent, um 'warum' zu fragen, in direkten und indirekten Fragen. Schreibe \"porque\" in einem Wort ohne Akzent, um den Grund zu nennen: 'weil'. Formel: \"por qué\" für Fragen; \"porque\" für Antworten. Häufiger Fehler: \"¿Porque estás triste?\"; sag \"¿Por qué estás triste?\". Tipp: Fragewörter tragen einen Akzent, das Antwortwort nicht: 'warum' sind zwei Wörter, 'weil' eines. Beispiele: \"¿Por qué estudias español?\", \"Porque me encanta.\", \"Dime por qué llegaste tarde.\""
  },
  "cause-consequence-simple": {
-  "t": "Weil und deshalb",
-  "x": "Mit \"porque\" nennst du einen Grund. Mit \"así que\" oder \"por eso\" nennst du die Folge: \"Llovía, así que me quedé en casa\"."
+  "t": "Porque, por eso, así que: Grund und Folge",
+  "x": "Um Grund und Folge zu verbinden, nimm \"porque\" für den Grund und \"por eso\" oder \"así que\" für die Folge. \"Porque\" leitet die Ursache ein; \"por eso\" und \"así que\" leiten die Folge ein, also steht der Grund bei ihnen zuerst. Formel: Folge + \"porque\" + Grund; Grund + \"así que\" oder \"por eso\" + Folge. Häufiger Fehler: \"Llovía, porque me quedé en casa\"; sag \"Llovía, así que me quedé en casa\". Tipp: \"así que\" heißt 'also', und \"por eso\" heißt 'deshalb'. Beispiele: \"No salí porque llovía.\", \"Llovía, así que me quedé en casa.\", \"Tengo hambre; por eso voy a comer algo.\""
  },
  "relative-que-simple": {
   "t": "Relativsätze mit que",
-  "x": "Mit \"que\" verbindest du ein Nomen mit weiteren Informationen dazu. Es kann sich auf Personen oder Dinge beziehen: \"el libro que compré\"."
+  "x": "Mit \"que\" verbindest du ein Nomen mit weiteren Angaben dazu. Es gilt für Personen und Dinge, und der neue Satz folgt direkt auf das Nomen. Formel: Nomen + \"que\" + Verb, oder Nomen + \"que\" + Subjekt + Verb. Häufiger Fehler: \"El libro que lo compré es bueno\"; sag \"El libro que compré es bueno\". Tipp: Im Englischen fällt 'that' oft weg, im Spanischen nie \"que\", und das Nomen wird nicht mit \"lo\" oder \"la\" wiederholt. Beispiele: \"La casa que vendieron es muy grande.\", \"Tengo un amigo que vive en Canadá.\", \"El libro que me prestaste es muy interesante.\""
  },
  "future-simple-regular": {
-  "t": "Futuro simple, regelmäßige Verben",
-  "x": "Für die Zukunft hängst du Endungen an den ganzen Infinitiv: -é, -ás, -á, -emos, -án. Beispiele: \"hablaré\", \"comerán\"."
+  "t": "Einfaches Futur: regelmäßige Verben",
+  "x": "Das einfache Futur drückt Pläne, Vorhersagen und Versprechen aus. Hänge die Endungen an den ganzen Infinitiv, ohne Stammwechsel, bei Verben auf -ar, -er und -ir gleichermaßen. Formel: Infinitiv + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\". Häufiger Fehler: \"Ustedes comerás\"; sag \"Ustedes comerán\". Tipp: Die Endungen sind für alle drei Verbtypen gleich, und alle außer \"-emos\" tragen einen Akzent. Beispiele: \"Mañana llamaré a mi tía.\", \"Te escribiré pronto.\", \"Ustedes estarán muy contentos con el resultado.\""
  },
  "future-irregular": {
   "t": "Unregelmäßige Futurstämme",
-  "x": "Manche Verben ändern im Futur den Stamm, behalten aber dieselben Endungen: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\"."
+  "x": "Einige häufige Verben ändern im Futur den Stamm, haben aber dieselben Endungen wie regelmäßige Verben; der ganze Infinitiv wird nicht benutzt. Formel: Stamm + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\". Stämme: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\", \"sabr-\", \"querr-\", \"pondr-\". Häufiger Fehler: \"tenerá\"; sag \"tendrá\". Tipp: Meist fällt der Vokal der Endung weg, wie in \"podr-\", manche setzen stattdessen d, wie \"salir\" zu \"saldr-\"; \"har-\" und \"dir-\" verlieren eine Silbe. Beispiele: \"Tendré tiempo el sábado.\", \"Haré las compras mañana.\", \"Ellos me dirán la verdad.\""
  },
  "future-probability": {
-  "t": "Futur für Vermutungen",
-  "x": "Mit dem Futur kannst du etwas über die Gegenwart vermuten. Es bedeutet \"wahrscheinlich\". Beispiel: \"Estará en casa\" heißt \"Er ist wahrscheinlich zu Hause\"."
+  "t": "Futur für Vermutungen über die Gegenwart",
+  "x": "Spanisch nutzt das Futur, um über die Gegenwart zu spekulieren, wie deutsch 'wird wohl' oder 'wahrscheinlich'. Die Handlung geschieht jetzt, nicht später, und der Kontext zeigt die Vermutung. Formel: Futurform = 'wahrscheinlich' + Präsensbedeutung. Häufiger Fehler: \"Pedro estaré en la oficina\"; sag \"Pedro estará en la oficina\". Tipp: Nutze es für Vermutungen und für ungefähre Zeiten oder Preise; für sichere Fakten nimm das Präsens. Beispiele: \"Ya serán las diez.\", \"Estará en casa.\", \"Ese abrigo será muy caro porque es de cuero.\""
  },
  "conditional-polite": {
-  "t": "Höfliche Bitten mit dem Konditional",
-  "x": "Das Konditional macht Bitten weicher und höflicher. Verwende \"podría\", \"querría\" und \"me gustaría\". Beispiel: \"¿Podría ayudarme?\""
+  "t": "Konditional für höfliche Bitten",
+  "x": "Der Konditional lässt Bitten, Angebote und Wünsche weicher und höflicher klingen als das Präsens. Er wird mit dem Infinitiv oder einem Stamm wie \"podr-\" oder \"querr-\" plus \"-ía\", \"-ías\", \"-ía\", \"-íamos\", \"-ían\" gebildet. Am nützlichsten sind \"podría\" ('könnte'), \"querría\" ('ich möchte') und \"me gustaría\" ('ich möchte'). Häufiger Fehler: \"Me gustarías un té\"; sag \"Me gustaría un té\". Tipp: Mit \"usted\" klingt der Konditional in Geschäften, Hotels und Büros höflich. Beispiele: \"¿Podría abrir la ventana?\", \"Me gustaría un té.\", \"Buenas tardes, querría una habitación doble.\""
  },
  "conditional-advice": {
-  "t": "Ratschläge geben",
-  "x": "Für einen Ratschlag verwendest du das Konditional von \"deber\" oder die Wendung \"yo que tú\" mit dem Konditional. Beispiel: \"Deberías descansar\"."
+  "t": "Konditional für Ratschläge",
+  "x": "Für Ratschläge nimm den Konditional von \"deber\" oder \"yo que tú\" + Konditional, was 'an deiner Stelle' heißt. Beides klingt weicher als ein Befehl. Formel: \"debería\", \"deberías\", \"deberían\"; \"yo que tú\" + Konditional. Häufiger Fehler: \"Yo que tú, hablaré con ella\"; sag \"Yo que tú, hablaría con ella\". Tipp: \"debes\" klingt wie ein Befehl, \"deberías\" wie 'du solltest'. Beispiele: \"Deberías descansar.\", \"Yo que tú, hablaría con ella.\", \"Ustedes deberían comer menos azúcar.\""
  },
  "past-perfect": {
-  "t": "Plusquamperfekt",
-  "x": "Verwende \"había\" und ein Partizip für eine vergangene Handlung, die vor einer anderen vergangenen Handlung geschah. Beispiel: \"Ya había salido\" heißt \"Er war schon gegangen\"."
+  "t": "Plusquamperfekt: pluscuamperfecto",
+  "x": "Das Plusquamperfekt sagt, dass eine vergangene Handlung vor einer anderen vergangenen Handlung oder einem Zeitpunkt geschah. Formel: \"había\", \"habías\", \"había\", \"habíamos\", \"habían\" + Partizip (\"-ado\" oder \"-ido\"). Häufiger Fehler: \"La película ya ha empezado cuando llegamos\"; sag \"La película ya había empezado cuando llegamos\". Tipp: \"había\" entspricht 'hatte', und das Partizip ändert sich nie; unregelmäßig sind etwa \"visto\", \"hecho\" und \"dicho\". Beispiele: \"Cuando llegamos, la película ya había empezado.\", \"Nunca había visto el mar.\", \"Ellos ya habían salido.\""
  },
  "pret-vs-imperfect-narrative": {
-  "t": "Pretérito und Imperfecto in Geschichten",
-  "x": "In einer Geschichte verwendest du das Imperfecto für den Hintergrund und für wiederholte Handlungen. Das Pretérito steht für Ereignisse, die eintreten und enden. Beispiel: \"Dormía cuando sonó el teléfono\"."
+  "t": "Pretérito vs Imperfekt in Geschichten",
+  "x": "In Geschichten schafft das Imperfekt die Szene: Hintergrund, Wetter, Gefühle, wiederholte Handlungen. Das Pretérito treibt die Handlung voran mit Ereignissen, die beginnen, geschehen oder enden und oft eine Imperfekt-Handlung unterbrechen. Formel: Imperfekt (\"-aba\", \"-ía\") für die Szene + Pretérito (\"-é\", \"-ó\", \"-ió\") für Ereignisse. Häufiger Fehler: \"Dormí cuando sonó el teléfono\"; sag \"Dormía cuando sonó el teléfono\". Tipp: Das Imperfekt ist die Bühne, das Pretérito die Handlung. Beispiele: \"Era de noche y llovía cuando sonó el teléfono.\", \"Cuando era niña, jugaba con mis primos.\""
  },
  "pret-meaning-change": {
   "t": "Verben mit Bedeutungswechsel im Pretérito",
-  "x": "Manche Verben ändern im Pretérito ihre Bedeutung. \"Supe\" heißt \"ich erfuhr\", \"conocí\" heißt \"ich lernte kennen\" und \"pude\" heißt \"es gelang mir\"."
+  "x": "Manche Verben haben im Imperfekt eine Bedeutung und im Pretérito eine andere, ereignishafte. Bei \"saber\" heißt \"sabía\" 'ich wusste' und \"supe\" 'ich erfuhr'. Bei \"conocer\" heißt \"conocí\" 'ich lernte kennen'. Bei \"poder\" heißt \"pude\" 'es gelang mir' und \"no pude\" 'es gelang mir nicht'. Bei \"querer\" heißt \"quise\" 'ich versuchte'. Häufiger Fehler: \"Ayer sabía la verdad\" für 'Ich erfuhr es'; sag \"Ayer supe la verdad\". Tipp: Das Pretérito markiert einen einzelnen Moment. Beispiele: \"Ayer supe la verdad.\", \"Conocí a su hermano en la fiesta.\", \"Por fin pude abrir la puerta.\""
  },
  "perfect-vs-preterite": {
-  "t": "Pretérito perfecto oder Pretérito",
-  "x": "Das Pretérito perfecto steht für Erfahrungen bis jetzt oder für einen Zeitraum, der noch nicht vorbei ist. Das Pretérito steht für eine abgeschlossene Zeit. Beispiel: \"Esta semana he trabajado\" und \"Ayer trabajé\"."
+  "t": "Pretérito perfecto vs Pretérito",
+  "x": "Nimm das Perfekt für Erfahrungen bis jetzt oder für einen nicht beendeten Zeitraum wie 'dieses Jahr' oder 'diese Woche'. Nimm das Pretérito für eine Handlung in abgeschlossener Zeit wie 'gestern' oder 'letztes Jahr'. Formel: \"he\", \"has\", \"ha\", \"hemos\", \"han\" + Partizip; Pretérito für abgeschlossene Zeit. Häufiger Fehler: \"Ayer he ido al mercado\"; sag \"Ayer fui al mercado\". Tipp: Zeitwörter helfen, doch viele Lateinamerikaner nutzen öfter das Pretérito. Beispiele: \"Este año he viajado mucho.\", \"El año pasado viajé poco.\", \"Hasta ahora nunca he probado sushi.\""
  },
  "past-progressive": {
-  "t": "Vergangene Handlungen im Verlauf",
-  "x": "Mit \"estaba\" und einem Gerundio beschreibst du eine Handlung, die in der Vergangenheit gerade ablief. Beispiel: \"Estaba cocinando cuando llegaste\"."
+  "t": "Estar im Imperfekt + Gerundium",
+  "x": "Nimm \"estaba\" + Gerundium für eine Handlung, die in einem Moment der Vergangenheit im Gang war, oft von einem anderen Ereignis unterbrochen. Formel: \"estaba\", \"estabas\", \"estaba\", \"estábamos\", \"estaban\" + Gerundium (\"-ando\" oder \"-iendo\"). Häufiger Fehler: \"Estaba cocinado cuando llegaste\"; sag \"Estaba cocinando cuando llegaste\". Tipp: Nur \"estar\" ändert sich; das Gerundium bleibt gleich, wie englisch '-ing'. Beispiele: \"Estaba cocinando cuando llegaste.\", \"Mis hijos estaban jugando en el parque.\", \"Nosotros estábamos viendo una película.\""
  },
  "subj-present-forms": {
-  "t": "Subjuntivo Präsens: Formen",
-  "x": "Für den Subjuntivo Präsens nimmst du die \"yo\"-Form des Präsens, streichst das -o und hängst den gegenteiligen Vokal an: -e bei Verben auf -ar, -a bei Verben auf -er und -ir. Beispiel: \"tenga\", \"cierres\"."
+  "t": "Formen des Presente de subjuntivo",
+  "x": "Der Subjuntivo steht nach bestimmten Ausdrücken, etwa bei Wünschen und Hoffnungen. Bilde ihn so: Nimm die \"yo\"-Form des Präsens, streiche \"-o\" und füge den gegenteiligen Vokal an: \"-e\"-Endungen bei -ar-Verben, \"-a\"-Endungen bei -er- und -ir-Verben. Formel: \"hablo\" wird zu \"hable\"; \"tengo\" wird zu \"tenga\"; \"cierro\" wird zu \"cierre\". Häufiger Fehler: \"Espero que tienes un buen viaje\"; sag \"Espero que tengas un buen viaje\". Tipp: -ar-Verben wechseln zu e, -er- und -ir-Verben zu a. Beispiele: \"Espero que tengas un buen viaje.\", \"Ojalá que Marta vuelva pronto.\""
  },
  "subj-wishes": {
-  "t": "Subjuntivo nach Wünschen",
-  "x": "Nach Verben des Wollens, Bittens und Bevorzugens verwendest du \"que\" und den Subjuntivo, wenn das Subjekt wechselt. Beispiel: \"Quiero que vengas\"."
+  "t": "Subjuntivo nach Wünschen und Bitten",
+  "x": "Nach Verben des Wollens, Bittens und Bevorzugens steht \"que\" + Subjuntivo, wenn das Subjekt wechselt: Ich will, du tust. Bleibt das Subjekt gleich, nimm einen Infinitiv. Formel: \"querer\", \"pedir\" oder \"preferir\" + \"que\" + Subjuntivo. Häufiger Fehler: \"Quiero que vienes a mi fiesta\"; sag \"Quiero que vengas a mi fiesta\". Tipp: Ein Subjekt braucht den Infinitiv: \"Quiero comer\"; zwei Subjekte brauchen den Subjuntivo: \"Quiero que comas\". Beispiele: \"Quiero que vengas a mi fiesta.\", \"Te pido que me ayudes con la tarea.\", \"El profesor prefiere que trabajemos en silencio.\""
  },
  "subj-emotion": {
   "t": "Subjuntivo nach Gefühlen",
-  "x": "Nach Ausdrücken des Gefühls wie \"me alegra que\" und \"lamento que\" verwendest du den Subjuntivo, wenn das Subjekt wechselt. Beispiel: \"Me alegra que estés aquí\"."
+  "x": "Nach Gefühlsausdrücken wie \"me alegra que\", \"lamento que\", \"siento que\" und \"me molesta que\" steht der Subjuntivo, wenn das Subjekt wechselt. Das Gefühl steht im Hauptsatz, und das Subjuntivo-Verb nennt den Anlass. Formel: Gefühlsausdruck + \"que\" + Subjuntivo. Häufiger Fehler: \"Me alegra que estás aquí\"; sag \"Me alegra que estés aquí\". Tipp: Bei gleichem Subjekt nimm den Infinitiv: \"Me alegra estar aquí\". Beispiele: \"Me alegra que estés aquí.\", \"Lamento que ustedes no puedan venir a la boda.\", \"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
   "t": "Subjuntivo nach Zweifel",
