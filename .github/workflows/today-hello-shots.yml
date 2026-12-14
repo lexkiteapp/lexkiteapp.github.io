@@ -26,6 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Chụp + đo
+        env: { KINDS: 'hello,fist,thumbs' }
         run: |
           bash scripts/ci/pw-shots-setup.sh
           node scripts/test/today-hello-shots.mjs web out/today-hello | tee -a "$GITHUB_STEP_SUMMARY"

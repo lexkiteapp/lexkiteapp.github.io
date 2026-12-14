@@ -20,17 +20,18 @@ const probe = () => {   // cài trước khi trang chạy: LCP, CLS, tác vụ d
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__m.cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch (e) { /* */ }
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.long += e.duration; }).observe({ type: 'longtask', buffered: true }); } catch (e) { /* */ }
 };
-for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
-  const tag = `${who}-${scheme}`, res = { tag };
+const KINDS = (process.env.KINDS || 'hello').split(',');
+for (const kind of KINDS) for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
+  const tag = kind === 'hello' ? `${who}-${scheme}` : `${kind}-${who}-${scheme}`, res = { tag };
   for (const phase of ['truoc', 'sau']) {
     const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme: scheme, serviceWorkers: 'block',
       ...(phase === 'sau' ? { recordVideo: { dir: `${OUT}/rec-${tag}`, size: { width: 390, height: 844 } } } : {}) });
     await seedUser(ctx, { who, helloDay: phase === 'truoc' ? day : '' });
     await ctx.addInitScript(probe); await serve(ctx, ROOT);
     const page = await ctx.newPage(), reqs = [], cons = [];
-    page.on('console', m => { if (/error|warn/.test(m.type())) cons.push(`${m.type()}: ${m.text().slice(0, 160)}`); }); page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`)); page.on('requestfinished', async r => { if (/hello-today/.test(r.url())) { let sz = 0; try { sz = (await r.sizes()).responseBodySize; } catch (e) { /* */ } reqs.push([r.url().split('/').pop(), sz]); } });
+    page.on('console', m => { if (/error|warn/.test(m.type())) cons.push(`${m.type()}: ${m.text().slice(0, 160)}`); }); page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`)); page.on('requestfinished', async r => { if (/-today-(light|dark)\.(mp4|webp)/.test(r.url())) { let sz = 0; try { sz = (await r.sizes()).responseBodySize; } catch (e) { /* */ } reqs.push([r.url().split('/').pop(), sz]); } });
     // người đã thiết lập (settings.onboarded) mới vào thẻ Hôm nay; người mới thấy màn chào (docs/specs/welcome.md)
-    await page.goto('https://lk.test/app/?sandbox=1&ux1=1&ret=1&hl=en#/home', { waitUntil: 'load' }).catch(e => errs.push(`${tag}/${phase}: ${e.message}`));
+    await page.goto('https://lk.test/app/?sandbox=1&ux1=1&ret=1&hl=en' + (phase === 'sau' ? '&thello=' + kind : '') + '#/home', { waitUntil: 'load' }).catch(e => errs.push(`${tag}/${phase}: ${e.message}`));
     await page.waitForTimeout(phase === 'truoc' ? 4500 : 1500);
     if (phase === 'truoc') {
       await page.screenshot({ path: `${OUT}/${tag}-truoc.png` });
