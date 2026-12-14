@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       only: { description: 'Tuyến: gem,wai', default: 'gem,wai' }
-      model: { description: 'Chỉ đo model khớp regex (vd mistral) – lặp nhanh khi tinh chỉnh; rỗng = tất cả', default: '' }
+      model: { description: 'Chỉ đo model có tên chứa chuỗi (vd mistral; nhiều chuỗi cách bằng dấu phẩy) – lặp nhanh khi tinh chỉnh; rỗng = tất cả', default: '' }
   pull_request:
     paths:
       - 'functions/api/_aichain.js'
