@@ -480,124 +480,124 @@
   "x": "หากต้องการเล่าสิ่งที่ใครพูด ให้ใช้ \"dijo que\" ตามด้วยกริยาที่ถอยเวลาไปในอดีต สรรพนามและบุรุษก็เปลี่ยนด้วย สูตร: ปัจจุบันเป็น imperfect (\"estoy\" เป็น \"estaba\"), \"voy a\" เป็น \"iba a\" และ \"puedo\" เป็น \"podía\" ข้อผิดพลาดที่พบบ่อย: \"Ana dijo que estar cansada\" ควรพูดว่า \"Ana dijo que estaba cansada\" เคล็ดลับ: ภาษาสเปนไม่ใช้เครื่องหมายคำพูดตรงนี้ ใช้แค่ \"que\" + กริยาที่เปลี่ยนเวลา ตัวอย่าง: \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
-  "t": "คำถามในประโยค",
-  "x": "หลังวลีเช่น \"no sé\", \"me preguntó\" และ \"dime\" คำถามยังคงมีเครื่องหมายเน้นเสียง แต่ไม่มีเครื่องหมายคำถาม ตัวอย่าง: \"No sé dónde vive\""
+  "t": "คำถามทางอ้อมหลัง no sé, dime",
+  "x": "คำถามทางอ้อมคือคำถามที่แทรกอยู่ในประโยคบอกเล่าหรือประโยคขอร้อง หลังกริยาอย่าง 'รู้' 'ถาม' หรือ 'บอก' คำคำถามยังคงมีเครื่องหมายเน้นเสียงเขียน แต่ไม่ใช้เครื่องหมายคำถาม สูตร: \"no sé\" / \"me preguntó\" / \"dime\" + คำคำถาม + กริยา (+ ประธาน) ข้อผิดพลาดที่พบบ่อย: \"No sé donde vive\" ที่ถูกคือ \"No sé dónde vive\" เคล็ดลับ: หลังกริยาอดีต กริยาในประโยคย่อยมักเป็น imperfect ตัวอย่าง: \"Me preguntó dónde vivía.\", \"No sé qué hora es.\", \"Dime a qué hora empieza la clase.\""
  },
  "tag-questions": {
-  "t": "ขอการยืนยันด้วยท้ายประโยค",
-  "x": "เติม \"¿verdad?\" หรือ \"¿no?\" ท้ายประโยคบอกเล่าเพื่อขอให้ผู้ฟังยืนยัน ตัวอย่าง: \"Vienes mañana, ¿verdad?\""
+  "t": "คำลงท้ายยืนยัน: ¿verdad? และ ¿no?",
+  "x": "เติมคำลงท้ายสั้นๆ ท้ายประโยคเมื่อคาดว่าผู้ฟังจะเห็นด้วยหรืออยากตรวจสอบบางอย่าง ประโยคยังเรียงคำตามปกติ และมีเครื่องหมายจุลภาคก่อนคำลงท้าย สูตร: ประโยค + จุลภาค + \"¿verdad?\" หรือ \"¿no?\" ใช้ \"¿verdad?\" ได้หลังทุกประโยค ส่วน \"¿no?\" ใช้หลังประโยคบอกเล่าเป็นหลัก ข้อผิดพลาดที่พบบ่อย: \"Hace frío, ¿no es?\" ที่ถูกคือ \"Hace frío, ¿verdad?\" เคล็ดลับ: คำลงท้ายไม่เปลี่ยนรูปเลย ต่างจาก 'isn't it?' หรือ 'don't you?' ในภาษาอังกฤษ ตัวอย่าง: \"Vienes mañana, ¿verdad?\", \"Hace frío, ¿no?\", \"Mañana no hay clase, ¿verdad?\""
  },
  "exclamations-que": {
-  "t": "คำอุทานด้วย qué และ cuánto",
-  "x": "ใช้ \"qué\" หน้าคุณศัพท์ในคำอุทาน ใช้ \"cuánto\" หรือ \"cuánta\" หน้านาม และต้องตรงกับนาม ตัวอย่าง: \"¡Qué bonito!\" และ \"¡Cuánta gente!\""
+  "t": "ประโยคอุทานด้วย qué และ cuánto",
+  "x": "ประโยคอุทานแสดงความประหลาดใจ ชื่นชม หรือรำคาญ ใช้ \"qué\" หน้าคุณศัพท์ และใช้ \"cuánto\" หน้านาม โดยให้สอดคล้องกับเพศและพจน์ของนาม สูตร: \"¡Qué + adjective!\" หรือ \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\" ข้อผิดพลาดที่พบบ่อย: \"¡Cuánto bonito!\" ที่ถูกคือ \"¡Qué bonito!\" เคล็ดลับ: \"qué\" ไม่เปลี่ยนรูปและแปลว่า 'ช่าง...' กับคุณศัพท์ ส่วน \"cuánto\" แปลว่า 'มากมาย' และต้องสอดคล้องกับนาม ต้องใส่เครื่องหมายเน้นเสียงทั้งสองคำ และใส่เครื่องหมายทั้งต้นและท้ายประโยค ตัวอย่าง: \"¡Qué bonito!\", \"¡Cuánta gente hay aquí!\", \"¡Cuántos libros tienes!\""
  },
  "diminutives": {
-  "t": "คำย่อ -ito และ -ita",
-  "x": "เติม -ito หรือ -ita ท้ายคำเพื่อบอกว่าเล็กหรือแสดงความรัก คำลงท้ายต้องตรงกับเพศและพจน์ของนาม ตัวอย่าง: \"perrito\", \"casita\""
+  "t": "คำย่อส่วน -ito และ -ita",
+  "x": "คำย่อส่วนทำให้สิ่งของดูเล็กหรือแสดงความรักใคร่ และเจ้าของภาษาสเปนใช้กันตลอดเวลา สูตร: ตัด -o หรือ -a ท้ายคำออกแล้วเติม -ito หรือ -ita เช่น \"perro\" เป็น \"perrito\" และ \"casa\" เป็น \"casita\" คำลงท้ายคงเพศและพจน์ของนามไว้ และคุณศัพท์ก็เติมได้เช่นกัน ข้อผิดพลาดที่พบบ่อย: \"una casito\" ที่ถูกคือ \"una casita\" เคล็ดลับ: สระของคำย่อส่วนเป็นไปตามนาม ไม่ใช่ตามผู้พูดหรือขนาด ตัวอย่าง: \"Mi perrito es chiquito y vive en una casita.\", \"¿Me das un poquito de agua, por favor?\""
  },
  "years-dates-long": {
   "t": "ปีและวันที่แบบเต็ม",
-  "x": "บอกปีแบบเต็ม: \"mil novecientos noventa\" หรือ \"dos mil veinticinco\" บอกวันที่เป็นวัน, \"de\", เดือน, \"de\", ปี ตัวอย่าง: \"el cinco de marzo de dos mil veinticinco\""
+  "x": "อ่านปีเป็นตัวเลขเต็มจำนวนเดียว ไม่แยกเป็นคู่แบบภาษาอังกฤษ ปี 1995 คือ \"mil novecientos noventa y cinco\" และปี 2024 คือ \"dos mil veinticuatro\" ส่วนวันที่ ให้ใช้วัน แล้ว \"de\" เดือน \"de\" และปี สูตร: \"el\" + วัน + \"de\" + เดือน + \"de\" + ปี วันที่หนึ่งใช้ \"primero\": \"el primero de enero\" ข้อผิดพลาดที่พบบ่อย: \"el doce octubre dos mil veinticuatro\" ที่ถูกคือ \"el doce de octubre de dos mil veinticuatro\" เคล็ดลับ: พูด \"de\" สองครั้ง ตัวอย่าง: \"Nací en mil novecientos noventa y cinco.\", \"Hoy es el doce de octubre de dos mil veinticuatro.\""
  },
  "future-perfect": {
-  "t": "อนาคตสมบูรณ์ (futuro perfecto)",
-  "x": "ใช้ \"habré\" (อนาคตของ \"haber\") + กริยาช่อง 3 เพื่อบอกสิ่งที่จะเสร็จสิ้นแล้วก่อนถึงเวลาหนึ่งในอนาคต หรือใช้เดาเรื่องในอดีต ตัวอย่าง: \"Para el viernes ya habré terminado el informe\""
+  "t": "Future perfect: habré + past participle",
+  "x": "future perfect บอกว่าจะมีอะไรเกิดขึ้นเสร็จแล้วก่อนถึงจุดหนึ่งในอนาคต และใช้เดาเรื่องในอดีตได้ด้วย สูตร: \"habré, habrás, habrá, habremos, habrán\" + past participle ข้อผิดพลาดที่พบบ่อย: \"Cuando llegues, ella ya había salido\" ที่ถูกคือ \"Cuando llegues, ella ya habrá salido\" เคล็ดลับ: ตรงกับ 'will have + participle' ในภาษาอังกฤษ ให้มองหาคำบอกอนาคต เช่น 'ภายในพรุ่งนี้' หรือ 'ปีหน้า' แล้วใช้ \"habr-\" ตัวอย่าง: \"Para el viernes ya habré terminado el informe.\", \"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
  },
  "conditional-perfect": {
-  "t": "เงื่อนไขสมบูรณ์ (condicional perfecto)",
-  "x": "ใช้ \"habría\" + กริยาช่อง 3 เพื่อบอกสิ่งที่น่าจะเกิดขึ้นแต่ไม่ได้เกิด ตัวอย่าง: \"Yo no habría aceptado esa oferta\""
+  "t": "Conditional perfect: habría + past participle",
+  "x": "conditional perfect บอกว่าอะไรน่าจะเกิดขึ้นแต่ไม่ได้เกิด ใช้แสดงความเสียดาย ให้คำแนะนำเกี่ยวกับอดีต และบอกผลของเงื่อนไขในอดีตที่ไม่เป็นจริง สูตร: \"habría, habrías, habría, habríamos, habrían\" + past participle ข้อผิดพลาดที่พบบ่อย: \"Yo en tu lugar no he aceptado ese trabajo\" ที่ถูกคือ \"Yo en tu lugar no habría aceptado ese trabajo\" เคล็ดลับ: \"habría\" คือ 'would have' ในภาษาอังกฤษ ส่วน \"habré\" คือ 'will have' อย่าสับสน ตัวอย่าง: \"Yo no habría aceptado esa oferta.\", \"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
  },
  "subj-imperfect-forms": {
-  "t": "รูปซับจังก์ทีฟอดีตไม่สมบูรณ์",
-  "x": "นำรูป \"ellos\" ของอดีตกาล (pretérito) ตัด -ron ออก แล้วเติม -ra, -ras, -ra, -ramos, -ran ตัวอย่าง: \"habló\" ได้ \"hablaran\"; \"quería que me ayudaras\""
+  "t": "รูป imperfect subjunctive",
+  "x": "imperfect subjunctive ใช้ในที่ที่ปกติใช้ present subjunctive แต่ตัวกระตุ้นอยู่ในอดีต ให้เอารูป \"ellos\" ของ preterite ตัด -ron ออก แล้วเติม -ra, -ras, -ra, -ramos, -ran โดยรูป \"nosotros\" มีเครื่องหมายเน้นเสียง สูตร: \"hablaron\" ได้ \"hablara\"; \"dijeron\" ได้ \"dijera\" ข้อผิดพลาดที่พบบ่อย: \"Quería que me ayudas\" ที่ถูกคือ \"Quería que me ayudaras\" เคล็ดลับ: preterite ที่ไม่ปกติถ่ายทอดรากคำไปด้วย \"tuvieron\" จึงได้ \"tuviera\" ตัวอย่าง: \"Quería que me ayudaras con la mudanza.\", \"Era necesario que ellos dijeran la verdad.\""
  },
  "subj-perfect": {
-  "t": "ซับจังก์ทีฟสมบูรณ์ปัจจุบัน",
-  "x": "ใช้ \"haya\" + กริยาช่อง 3 หลังสำนวนแสดงอารมณ์ ความสงสัย หรือความเป็นไปได้ เกี่ยวกับการกระทำที่เสร็จแล้ว ตัวอย่าง: \"Me alegra que hayas llegado bien\""
+  "t": "Present perfect subjunctive: haya + past participle",
+  "x": "ใช้ present perfect subjunctive กับการกระทำที่เสร็จแล้ว หลังตัวกระตุ้นด้านอารมณ์ ความสงสัย หรือความเป็นไปได้ สูตร: \"haya, hayas, haya, hayamos, hayan\" + past participle เป็นรูป subjunctive ของ \"he llegado\" โดย \"he\" เปลี่ยนเป็น \"haya\" ข้อผิดพลาดที่พบบ่อย: \"Me alegra que has llegado bien\" ที่ถูกคือ \"Me alegra que hayas llegado bien\" เคล็ดลับ: ถ้าตัวกระตุ้นเป็นปัจจุบันและการกระทำเสร็จแล้ว ให้เลือก \"haya + participle\" แทน present subjunctive ธรรมดา ตัวอย่าง: \"Me alegra que hayas llegado bien.\", \"Es posible que ellos ya hayan leído la noticia.\""
  },
  "subj-pluperfect": {
-  "t": "ซับจังก์ทีฟอดีตสมบูรณ์",
-  "x": "ใช้ \"hubiera\" + กริยาช่อง 3 กับความปรารถนาและเงื่อนไขในอดีตที่ไม่ได้เกิดขึ้นจริง ตัวอย่าง: \"Ojalá hubiera estudiado más\""
+  "t": "Pluperfect subjunctive: hubiera + past participle",
+  "x": "pluperfect subjunctive พูดถึงอดีตที่ไม่ได้เกิดขึ้น ได้แก่ ความปรารถนา ความเสียดาย และเงื่อนไขในอดีต และใช้หลังตัวกระตุ้นในอดีตเมื่อการกระทำเกิดก่อนหน้านั้นอีก สูตร: \"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + past participle ข้อผิดพลาดที่พบบ่อย: \"Ojalá yo había estudiado más\" ที่ถูกคือ \"Ojalá yo hubiera estudiado más\" เคล็ดลับ: เป็นคู่ subjunctive ของ \"había + participle\" หลัง \"ojalá\" หรือ \"si\" ในอดีตที่ไม่เป็นจริง ให้ใช้ \"hubiera\" ตัวอย่าง: \"Ojalá hubiera estudiado más.\", \"Me molestó que no me hubieras avisado.\""
  },
  "si-past-unreal": {
-  "t": "เงื่อนไขไม่จริงในอดีต",
-  "x": "เงื่อนไขที่ไม่เป็นจริงในอดีตใช้ \"si\" + ซับจังก์ทีฟอดีตสมบูรณ์ และใช้เงื่อนไขสมบูรณ์ในประโยคผลลัพธ์ ตัวอย่าง: \"Si hubiera sabido la verdad, habría actuado distinto\""
+  "t": "Si + hubiera: เงื่อนไขในอดีตที่ไม่เป็นจริง",
+  "x": "third conditional จินตนาการว่าอดีตอาจต่างออกไป โดยบอกเงื่อนไขในอดีตที่ไม่ได้เกิดขึ้นและผลของมัน สูตร: \"si\" + \"hubiera\" + participle แล้วตามด้วย \"habría\" + participle ข้อผิดพลาดที่พบบ่อย: \"Si habría sabido la verdad, habría actuado distinto\" ที่ถูกคือ \"Si hubiera sabido la verdad, habría actuado distinto\" เคล็ดลับ: ห้ามใช้ conditional หลัง \"si\" ในกรณีนี้ เหมือน 'if I had known' ในภาษาอังกฤษ ประโยคที่ขึ้นต้นด้วย \"si\" ใช้ subjunctive ตัวอย่าง: \"Si hubiera sabido la verdad, habría actuado distinto.\", \"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
  },
  "si-mixed": {
-  "t": "เงื่อนไขแบบผสม",
-  "x": "ผสมเงื่อนไขไม่จริงในอดีตกับผลลัพธ์ในปัจจุบัน: \"si\" + ซับจังก์ทีฟอดีตสมบูรณ์ แล้วตามด้วยเงื่อนไขธรรมดา ตัวอย่าง: \"Si hubiera estudiado medicina, ahora sería doctora\""
+  "t": "เงื่อนไขผสม: เงื่อนไขในอดีต ผลในปัจจุบัน",
+  "x": "เงื่อนไขผสมเชื่อมเงื่อนไขในอดีตที่ไม่เป็นจริงเข้ากับผลที่เป็นจริงในตอนนี้ สูตร: \"si\" + \"hubiera\" + participle แล้วตามด้วย simple conditional (\"sería\", \"viviría\", \"tendría\") คำอย่าง \"ahora\" ชี้ว่าผลอยู่ในปัจจุบัน ข้อผิดพลาดที่พบบ่อย: \"Si hubiera estudiado medicina, ahora soy doctora\" ที่ถูกคือ \"Si hubiera estudiado medicina, ahora sería doctora\" เคล็ดลับ: เงื่อนไขในอดีตใช้รูปประสม ส่วนผลในปัจจุบันใช้รูปเดี่ยว ตัวอย่าง: \"Si hubiera estudiado medicina, ahora sería doctora.\", \"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
  },
  "como-si": {
-  "t": "\"Como si\" (ราวกับว่า)",
-  "x": "\"Como si\" ต้องตามด้วยซับจังก์ทีฟอดีตไม่สมบูรณ์หรืออดีตสมบูรณ์เสมอ ตัวอย่าง: \"Habla como si lo supiera todo\""
+  "t": "Como si + subjunctive: 'ราวกับว่า'",
+  "x": "\"Como si\" เปรียบเทียบสิ่งหนึ่งกับสถานการณ์ในจินตนาการ และต้องใช้ subjunctive เสมอ ใช้ imperfect subjunctive กับสถานการณ์ที่เกิดพร้อมกริยาหลัก และใช้ pluperfect กับสถานการณ์ที่เกิดก่อน สูตร: \"como si\" + imperfect หรือ pluperfect subjunctive ข้อผิดพลาดที่พบบ่อย: \"Camina como si está cansado\" ที่ถูกคือ \"Camina como si estuviera cansado\" เคล็ดลับ: ห้ามใช้ present subjunctive หรือ indicative หลัง \"como si\" เหมือน 'as if he were' ในภาษาอังกฤษ ตัวอย่าง: \"Habla como si lo supiera todo.\", \"Me trata como si yo fuera un niño.\""
  },
  "sequence-of-tenses-subj": {
-  "t": "ความสอดคล้องของกาลกับซับจังก์ทีฟ",
-  "x": "ถ้ากริยาหลักเป็นอดีต กริยาซับจังก์ทีฟจะเป็นอดีตไม่สมบูรณ์ ถ้ากริยาหลักเป็นปัจจุบันหรืออนาคต ให้ใช้ซับจังก์ทีฟปัจจุบัน ตัวอย่าง: \"Me pidió que le prestara dinero\"; \"Espero que me lo devuelva\""
+  "t": "การเทียบกาลของ subjunctive",
+  "x": "กาลของกริยา subjunctive ขึ้นอยู่กับกาลของกริยาหลัก สูตร: กริยาหลักเป็นปัจจุบัน อนาคต หรือประโยคคำสั่ง ใช้ present subjunctive; กริยาหลักเป็นกาลอดีต ใช้ imperfect subjunctive ข้อผิดพลาดที่พบบ่อย: \"Ayer me pidió que le devuelvo su libro\" ที่ถูกคือ \"Ayer me pidió que le devolviera su libro\" เคล็ดลับ: ดูกริยาตัวแรกแล้วจับคู่ให้ตรงกัน ตัวกระตุ้นอดีตใช้ลงท้าย \"-ra\" ตัวกระตุ้นปัจจุบันใช้ลงท้าย \"-e/-a\" ตัวอย่าง: \"Me pidió que le prestara dinero.\", \"Espero que me lo devuelva.\", \"Siempre quise que mis hijos fueran felices.\""
  },
  "aunque-subjunctive": {
-  "t": "\"Aunque\" กับซับจังก์ทีฟ",
-  "x": "\"Aunque\" ใช้อินดิเคทีฟกับข้อเท็จจริงที่รู้อยู่แล้ว และใช้ซับจังก์ทีฟกับสิ่งที่ไม่แน่นอนหรือเป็นสมมติ ตัวอย่าง: \"Aunque llueva, saldré a correr\""
+  "t": "Aunque + subjunctive: 'ต่อให้'",
+  "x": "\"Aunque\" แปลได้ว่า 'แม้ว่า' หรือ 'ต่อให้' ใช้ indicative กับข้อเท็จจริงที่ผู้พูดรู้หรือยอมรับ และใช้ subjunctive กับสิ่งที่ไม่แน่ใจ สมมุติ หรือเกิดในอนาคต สูตร: \"aunque\" + indicative (ข้อเท็จจริง) หรือ \"aunque\" + subjunctive (ไม่แน่ใจ) ข้อผิดพลาดที่พบบ่อย: \"Aunque mañana lloverá, iremos a la playa\" ที่ถูกคือ \"Aunque mañana llueva, iremos a la playa\" เคล็ดลับ: ถามตัวเองว่ากำลังบอกข้อเท็จจริงหรือจินตนาการ ตัวอย่าง: \"Aunque llueva, saldré a correr.\", \"Aunque llueve, saldré a correr.\", \"Aunque algún día tenga mucho dinero, no cambiaré.\""
  },
  "relative-unknown-antecedent": {
-  "t": "อนุประโยคสัมพันธ์กับคนหรือสิ่งที่ไม่ทราบ",
-  "x": "เมื่อคุณหาคนหรือสิ่งที่อาจไม่มีอยู่จริงหรือไม่เจาะจง อนุประโยคสัมพันธ์จะใช้ซับจังก์ทีฟ ตัวอย่าง: \"Busco a alguien que hable japonés\""
+  "t": "Subjunctive กับคนหรือสิ่งที่ไม่รู้จัก",
+  "x": "เมื่ออธิบายคนหรือสิ่งที่อาจไม่มีอยู่ หรือยังระบุตัวไม่ได้ ประโยค \"que\" ใช้ subjunctive ถ้าคนหรือสิ่งนั้นเป็นที่รู้จักและมีจริง ให้ใช้ indicative สูตร: \"busco / necesito / quiero\" + นาม + \"que\" + subjunctive ข้อผิดพลาดที่พบบ่อย: \"Busco un libro que habla de historia antigua\" ที่ถูกคือ \"Busco un libro que hable de historia antigua\" เคล็ดลับ: 'อันไหนก็ได้ที่...' ใช้ subjunctive ส่วน 'อันนั้น' ใช้ indicative ตัวอย่าง: \"Busco a alguien que hable japonés.\", \"Quiero un trabajo que me permita viajar.\""
  },
  "relative-negative-antecedent": {
-  "t": "อนุประโยคสัมพันธ์หลังคำปฏิเสธ",
-  "x": "หลัง \"no hay\", \"nadie\", \"ninguno\" หรือ \"nada\" อนุประโยคสัมพันธ์จะใช้ซับจังก์ทีฟ ตัวอย่าง: \"No hay nadie que sepa la respuesta\""
+  "t": "Subjunctive หลัง nadie, nada, ninguno",
+  "x": "หลังความหมายปฏิเสธ เช่น \"no hay\", \"nadie\", \"ninguno\" หรือ \"nada\" ประโยค \"que\" ใช้ subjunctive เพราะสิ่งที่อธิบายไม่มีอยู่ สูตร: \"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + subjunctive ข้อผิดพลาดที่พบบ่อย: \"No hay nadie que sabe cantar así\" ที่ถูกคือ \"No hay nadie que sepa cantar así\" เคล็ดลับ: ถ้าไม่มีใครอยู่เลย ก็บอกข้อเท็จจริงเกี่ยวกับเขาไม่ได้ จึงใช้ subjunctive ตัวอย่าง: \"No hay nadie que sepa la respuesta.\", \"No conozco a ninguna persona que hable tres idiomas.\", \"Aquí no hay nada que me guste.\""
  },
  "adverbial-time-subjunctive": {
-  "t": "ซับจังก์ทีฟหลังสันธานบอกเวลา",
-  "x": "หลัง \"cuando\", \"en cuanto\" และ \"hasta que\" ใช้ซับจังก์ทีฟกับเหตุการณ์ในอนาคต ส่วน \"antes de que\" ใช้ซับจังก์ทีฟเสมอ ตัวอย่าง: \"En cuanto termine, te aviso\""
+  "t": "Subjunctive หลัง cuando, en cuanto, hasta que",
+  "x": "หลัง \"cuando\", \"en cuanto\", \"hasta que\" และ \"después de que\" ใช้ subjunctive กับเหตุการณ์ที่ยังไม่เกิด ส่วนนิสัยหรือข้อเท็จจริงในอดีตใช้ indicative \"Antes de que\" ใช้ subjunctive เสมอ สูตร: คำบอกเวลา + present subjunctive + อนาคตหรือประโยคคำสั่ง ข้อผิดพลาดที่พบบ่อย: \"En cuanto terminaré el trabajo, te llamaré\" ที่ถูกคือ \"En cuanto termine el trabajo, te llamaré\" เคล็ดลับ: ความหมายอนาคตอยู่ในประโยคหลัก ตัวอย่าง: \"En cuanto termine, te aviso.\", \"Antes de que te vayas, firma aquí.\", \"Cuando lleguemos a Lima, visitaremos el museo.\""
  },
  "conjunctions-condition-purpose": {
-  "t": "สันธานบอกเงื่อนไขและจุดประสงค์",
-  "x": "\"Con tal de que\", \"a menos que\", \"para que\" และ \"sin que\" ตามด้วยซับจังก์ทีฟเสมอ ตัวอย่าง: \"Te lo presto con tal de que me lo devuelvas\""
+  "t": "A menos que, con tal de que, sin que",
+  "x": "สันธานบางตัวบอกเงื่อนไข จุดประสงค์ หรือข้อยกเว้น และใช้ subjunctive เสมอ ได้แก่ \"a menos que\" ('เว้นแต่'), \"con tal de que\" ('ตราบใดที่'), \"para que\" ('เพื่อที่จะ') และ \"sin que\" ('โดยไม่'). สูตร: สันธาน + subjunctive ข้อผิดพลาดที่พบบ่อย: \"Te presto el carro con tal de que lo devuelves lleno\" ที่ถูกคือ \"Te presto el carro con tal de que lo devuelvas lleno\" เคล็ดลับ: จำสี่ตัวนี้เป็นชุด หลังคำเหล่านี้ไม่ใช้ indicative ตัวอย่าง: \"Te lo presto con tal de que me lo devuelvas.\", \"Habla despacio para que todos te entiendan.\", \"No iremos a menos que salga el sol.\""
  },
  "quiza-tal-vez": {
-  "t": "\"Quizás\", \"tal vez\", \"a lo mejor\"",
-  "x": "\"Quizás\" และ \"tal vez\" มักใช้ซับจังก์ทีฟ ส่วน \"a lo mejor\" ใช้อินดิเคทีฟ ตัวอย่าง: \"Quizás venga mañana\"; \"A lo mejor tiene razón\""
+  "t": "Quizás, tal vez และ a lo mejor",
+  "x": "สำนวนเหล่านี้แปลว่า 'บางที' ทั้งหมด \"Quizás\" และ \"tal vez\" มักใช้ subjunctive เพราะผู้พูดไม่แน่ใจ ส่วน \"a lo mejor\" ใช้ indicative เสมอ สูตร: \"quizás / tal vez\" + subjunctive; \"a lo mejor\" + indicative ข้อผิดพลาดที่พบบ่อย: \"A lo mejor venga mañana\" ที่ถูกคือ \"A lo mejor viene mañana\" เคล็ดลับ: \"a lo mejor\" เป็นแบบไม่เป็นทางการ และเป็นตัวเดียวในสามตัวที่ใช้กับ indicative ธรรมดาได้อย่างปลอดภัย ตัวอย่าง: \"Quizás venga mañana.\", \"Tal vez ellos tengan razón.\", \"A lo mejor tiene razón.\""
  },
  "ojala-imperfect": {
-  "t": "\"Ojalá\" กับซับจังก์ทีฟอดีตไม่สมบูรณ์",
-  "x": "\"Ojalá\" + ซับจังก์ทีฟอดีตไม่สมบูรณ์ แสดงความหวังที่เป็นไปได้ยากเกี่ยวกับปัจจุบันหรืออนาคต ตัวอย่าง: \"Ojalá tuviera más tiempo libre\""
+  "t": "Ojalá + imperfect subjunctive",
+  "x": "\"Ojalá\" แสดงความปรารถนา เมื่อใช้กับ imperfect subjunctive จะแสดงความปรารถนาที่เป็นไปได้ยากหรือเป็นไปไม่ได้ในปัจจุบันหรืออนาคต เหมือน 'I wish I had...' ในภาษาอังกฤษ สูตร: \"ojalá\" + imperfect subjunctive ข้อผิดพลาดที่พบบ่อย: \"Ojalá tengo más tiempo libre\" ที่ถูกคือ \"Ojalá tuviera más tiempo libre\" เคล็ดลับ: เปรียบเทียบ \"Ojalá tenga tiempo\" (ความหวังที่เป็นจริงได้) กับ \"Ojalá tuviera tiempo\" (ความปรารถนาที่เอื้อมยาก) รูป \"-ra\" เพิ่มความห่างไกล ตัวอย่าง: \"Ojalá tuviera más tiempo libre.\", \"Ojalá yo pudiera hablar francés.\", \"Ojalá tuviéramos más dinero para viajar.\""
  },
  "passive-ser-agent": {
-  "t": "ประโยคถูกกระทำด้วย \"ser\" และผู้กระทำ",
-  "x": "ใช้ \"ser\" + กริยาช่อง 3 (ผันตามประธาน) + \"por\" + ผู้กระทำ ตัวอย่าง: \"La novela fue escrita por un autor chileno\""
+  "t": "Passive ด้วย ser และ por",
+  "x": "passive เอาผู้รับการกระทำขึ้นก่อน และมักระบุว่าใครเป็นผู้ทำ พบบ่อยในข่าว ประวัติศาสตร์ และงานเขียนทางการ สูตร: ประธาน + \"ser\" + past participle (สอดคล้องกับประธาน) + \"por\" + ผู้กระทำ ข้อผิดพลาดที่พบบ่อย: \"La casa fue construido por mis abuelos\" ที่ถูกคือ \"La casa fue construida por mis abuelos\" เคล็ดลับ: participle ทำหน้าที่เหมือนคุณศัพท์ \"construida\" จึงต้องเป็นเพศหญิงเอกพจน์ให้ตรงกับ \"casa\" ตัวอย่าง: \"La novela fue escrita por un autor chileno.\", \"Estos cuadros fueron pintados por un artista famoso.\""
  },
  "passive-se-vs-ser": {
-  "t": "ประโยคถูกกระทำ \"se\" เทียบกับ \"ser\"",
-  "x": "เมื่อไม่มีผู้กระทำ ภาษาสเปนนิยมใช้ \"se\" แบบถูกกระทำ โดยกริยาผันตามคำนาม ถ้ามีผู้กระทำให้ใช้ \"ser\" ตัวอย่าง: \"Se aprobaron las leyes nuevas\"; \"Fueron aprobadas por el congreso\""
+  "t": "Passive แบบ se เทียบกับแบบ ser",
+  "x": "ภาษาสเปนมี passive สองแบบ passive แบบ \"se\" ใช้บ่อยเมื่อไม่ระบุว่าใครทำ และกริยาสอดคล้องกับนาม passive แบบ \"ser\" ใช้เมื่อระบุผู้กระทำ โดยเฉพาะในงานเขียนทางการ สูตร: \"se\" + กริยา + นาม หรือ \"ser\" + participle + \"por\" ข้อผิดพลาดที่พบบ่อย: \"Se vende muchas casas nuevas\" ที่ถูกคือ \"Se venden muchas casas nuevas\" เคล็ดลับ: ห้ามเติม \"por\" ใน passive แบบ \"se\" ตัวอย่าง: \"Se aprobaron las leyes nuevas.\", \"Las leyes fueron aprobadas por el Congreso.\""
  },
  "estar-participle": {
-  "t": "\"Estar\" + กริยาช่อง 3 (สภาพที่เป็นผล)",
-  "x": "\"Estar\" + กริยาช่อง 3 บอกสภาพที่เกิดจากการกระทำ และกริยาช่อง 3 ผันตามคำนาม ตัวอย่าง: \"La puerta está cerrada\""
+  "t": "Estar + participle: สถานะที่เป็นผลลัพธ์",
+  "x": "\"Estar\" + participle บรรยายสถานะที่เป็นผลจากการกระทำที่เสร็จสิ้นแล้ว เหมือนคุณศัพท์ participle สอดคล้องกับนามในเพศและพจน์ สูตร: นาม + \"estar\" + participle ข้อผิดพลาดที่พบบ่อย: \"La tienda ya es cerrada\" ที่ถูกคือ \"La tienda ya está cerrada\" เคล็ดลับ: \"ser\" + participle บรรยายการกระทำ ('ถูกใครสักคนปิด') ส่วน \"estar\" + participle บรรยายผลลัพธ์ ('ตอนนี้ปิดอยู่') ตัวอย่าง: \"La puerta está cerrada y las cartas ya están enviadas.\", \"Las ventanas están abiertas desde la mañana.\""
  },
  "ser-estar-meaning-change": {
-  "t": "\"Ser\" และ \"estar\" ทำให้ความหมายเปลี่ยน",
-  "x": "คำคุณศัพท์บางคำเปลี่ยนความหมาย: \"ser listo\" คือฉลาด, \"estar listo\" คือพร้อม; \"ser aburrido\" คือน่าเบื่อ, \"estar aburrido\" คือรู้สึกเบื่อ ตัวอย่าง: \"Mi jefe es listo, pero no está listo para la reunión\""
+  "t": "Ser และ estar เปลี่ยนความหมาย",
+  "x": "คุณศัพท์บางตัวเปลี่ยนความหมายตาม \"ser\" หรือ \"estar\" กับ \"ser\" บรรยายคุณสมบัติที่ถาวร กับ \"estar\" บรรยายสถานะหรือสภาพ สูตร: \"ser listo\" คือ 'ฉลาด', \"estar listo\" คือ 'พร้อม'; \"ser aburrido\" คือ 'น่าเบื่อ', \"estar aburrido\" คือ 'เบื่อ'; \"ser verde\" คือ 'สีเขียว', \"estar verde\" คือ 'ยังไม่สุก' ข้อผิดพลาดที่พบบ่อย: \"El niño es listo para salir\" ที่ถูกคือ \"El niño está listo para salir\" เคล็ดลับ: จำคู่เหล่านี้เป็นคำแยกกัน ตัวอย่าง: \"Mi jefe es listo, pero no está listo para la reunión.\", \"Esa fruta está verde todavía.\""
  },
  "reported-backshift": {
-  "t": "ประโยครายงาน: การเลื่อนกาล",
-  "x": "หลังกริยารายงานในอดีต กาลจะถอยหลัง: ปัจจุบันเป็นอดีตไม่สมบูรณ์ อดีตเป็นอดีตสมบูรณ์ อนาคตเป็นเงื่อนไข ตัวอย่าง: \"Dijo que había terminado y que vendría mañana\""
+  "t": "คำพูดอ้อม: การถอยกาล",
+  "x": "เมื่อกริยาอดีตอย่าง \"dijo\" นำสิ่งที่ใครพูด กาลจะถอยไปหนึ่งขั้น สูตร: ปัจจุบันเป็น imperfect, preterite หรือ present perfect เป็น pluperfect และอนาคตเป็น conditional ข้อผิดพลาดที่พบบ่อย: \"Dijo que tiene frío\" ที่ถูกคือ \"Dijo que tenía frío\" เคล็ดลับ: ใช้ตรรกะเดียวกับ 'He said he was...' ในภาษาอังกฤษ แต่ภาษาสเปนต้องใช้รูปที่ตรงกันทุกครั้ง ตัวอย่าง: \"Dijo que había terminado y que vendría mañana.\", \"Ayer me dijo que estaba muy cansada.\", \"Prometió que me llamaría.\""
  },
  "reported-commands-questions": {
-  "t": "คำสั่งและคำถามในประโยครายงาน",
-  "x": "รายงานคำสั่งด้วย \"que\" + ซับจังก์ทีฟอดีตไม่สมบูรณ์ และรายงานคำถามแบบใช่/ไม่ใช่ด้วย \"si\" ตัวอย่าง: \"Me pidió que lo ayudara y preguntó si habíamos comido\""
+  "t": "การเล่าคำขอและคำถามต่อ",
+  "x": "การเล่าคำสั่งหรือคำขอต่อ ใช้กริยาอย่าง \"pedir\" หรือ \"decir\" + \"que\" + imperfect subjunctive หลังกริยาอดีต การเล่าคำถามแบบใช่/ไม่ใช่ต่อ ใช้ \"preguntar si\" + indicative สูตร: \"pidió que\" + imperfect subjunctive; \"preguntó si\" + indicative ข้อผิดพลาดที่พบบ่อย: \"Ella preguntó que yo tenía hambre\" ที่ถูกคือ \"Ella preguntó si yo tenía hambre\" เคล็ดลับ: \"si\" แปลว่า 'หรือไม่' จึงมาแทนที่เครื่องหมายคำถาม ตัวอย่าง: \"Me pidió que lo ayudara y preguntó si habíamos comido.\", \"Nos pidieron que esperáramos en la fila.\""
  },
  "reported-time-shifts": {
-  "t": "คำบอกเวลาและสถานที่ในประโยครายงาน",
-  "x": "ในประโยครายงาน \"mañana\" เปลี่ยนเป็น \"al día siguiente\", \"ayer\" เปลี่ยนเป็น \"el día anterior\" และ \"aquí\" เปลี่ยนเป็น \"allí\" ตัวอย่าง: \"Dijo que lo haría al día siguiente\""
+  "t": "การเปลี่ยนเวลาและสถานที่ในคำพูดอ้อม",
+  "x": "เมื่อเล่าคำพูดทีหลังหรือที่อื่น คำที่ชี้เวลาหรือสถานที่ต้องเปลี่ยน สูตร: \"hoy\" เป็น \"ese día\", \"mañana\" เป็น \"al día siguiente\", \"ayer\" เป็น \"el día anterior\", \"ahora\" เป็น \"entonces\" และ \"aquí\" เป็น \"allí\" ข้อผิดพลาดที่พบบ่อย: \"Dijo que lo haría mañana\" ที่ถูกคือ \"Dijo que lo haría al día siguiente\" เคล็ดลับ: ลองคิดว่าคำนั้นดูเป็นอย่างไรจากช่วงเวลาใหม่ เพราะ 'พรุ่งนี้' กลายเป็น 'วันถัดไป' ตัวอย่าง: \"Dijo que lo haría al día siguiente y que allí hacía frío.\", \"Me explicó que el día anterior había llovido mucho.\""
  },
  "relative-el-cual": {
-  "t": "\"El cual\" และ \"la cual\"",
-  "x": "หลังบุพบท ใช้ \"el cual\", \"la cual\", \"los cuales\" หรือ \"las cuales\" แทน \"que\" ได้ โดยผันตามคำนาม ตัวอย่าง: \"La razón por la cual renuncié es personal\""
+  "t": "El cual และ la cual หลังบุพบท",
+  "x": "\"El cual\", \"la cual\", \"los cuales\" และ \"las cuales\" มาแทน \"que\" หลังบุพบท โดยเฉพาะในภาษาสเปนแบบประณีตหรือภาษาเขียน สอดคล้องกับนามที่อ้างถึง สูตร: นาม + บุพบท + คำนำหน้านาม + \"cual\" (หรือ \"cuales\") ข้อผิดพลาดที่พบบ่อย: \"La ciudad en cual nací\" ที่ถูกคือ \"La ciudad en la cual nací\" เคล็ดลับ: \"cual\" ในที่นี้ไม่มีเครื่องหมายเน้นเสียง และมักสลับกับ \"el que\" ได้ ตัวอย่าง: \"La razón por la cual renuncié es personal.\", \"Esta es la ciudad en la cual nací.\", \"Los amigos con los cuales viajé son muy divertidos.\""
  },
  "relative-cuyo": {
-  "t": "\"Cuyo\" (ซึ่ง...ของเขา)",
-  "x": "\"Cuyo\" แปลว่า \"ของผู้ที่\" และผันตามสิ่งที่ถูกครอบครอง ไม่ใช่ตามเจ้าของ ตัวอย่าง: \"El autor cuyo libro leí vive en Bogotá\""
+  "t": "Cuyo, cuya, cuyos, cuyas: 'ซึ่ง...ของ'",
+  "x": "\"Cuyo\" แปลว่า 'ซึ่ง...ของ' ใช้เชื่อมนามกับเจ้าของ สอดคล้องกับสิ่งที่ถูกครอบครอง ไม่ใช่กับเจ้าของ สูตร: เจ้าของ + \"cuyo / cuya / cuyos / cuyas\" + นามที่ถูกครอบครอง ข้อผิดพลาดที่พบบ่อย: \"La mujer cuya hijo es médico\" ที่ถูกคือ \"La mujer cuyo hijo es médico\" เคล็ดลับ: อย่าใส่คำนำหน้านามระหว่าง \"cuyo\" กับนาม และดูว่านามที่ตามมาทันทีคือคำไหน เพราะ \"hijo\" เป็นเพศชายเอกพจน์ จึงใช้ \"cuyo\" ตัวอย่าง: \"El autor cuyo libro leí vive en Bogotá.\", \"El pueblo cuyas calles son estrechas es muy bonito.\""
  },
  "lo-que-lo-cual": {
   "t": "\"Lo que\" และ \"lo cual\"",

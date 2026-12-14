@@ -480,124 +480,124 @@
   "x": "누군가 한 말을 전하려면 \"dijo que\" 뒤에 시간상 한 단계 물러난 동사를 씁니다. 대명사와 인칭도 바뀝니다. 공식: 현재형은 불완료과거가 됩니다(\"estoy\"에서 \"estaba\"로), \"voy a\"는 \"iba a\"가, \"puedo\"는 \"podía\"가 됩니다. 흔한 실수: \"Ana dijo que estar cansada\"; \"Ana dijo que estaba cansada\"라고 해야 합니다. 팁: 여기서 스페인어는 따옴표를 쓰지 않고 \"que\"와 시제가 이동한 동사만 씁니다. 예문: \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
-  "t": "문장 속 질문",
-  "x": "\"no sé\", \"me preguntó\", \"dime\" 같은 표현 뒤에서 의문사는 악센트를 유지하지만 물음표는 쓰지 않아요. 예: \"No sé dónde vive\"."
+  "t": "간접 의문문: no sé, dime 뒤",
+  "x": "간접 의문문은 평서문이나 요청문 안에 들어간 의문문으로, ‘알다’, ‘묻다’, ‘말하다’ 같은 동사 뒤에 쓰입니다. 의문사는 악센트를 그대로 유지하지만 물음표는 쓰지 않습니다. 공식: \"no sé\" / \"me preguntó\" / \"dime\" + 의문사 + 동사(+ 주어). 흔한 실수: \"No sé donde vive\"; 올바른 표현은 \"No sé dónde vive\". 팁: 과거 동사 뒤에서는 안긴 문장의 동사가 보통 불완료과거가 됩니다. 예문: \"Me preguntó dónde vivía.\", \"No sé qué hora es.\", \"Dime a qué hora empieza la clase.\""
  },
  "tag-questions": {
-  "t": "확인하는 부가 의문문",
-  "x": "문장 끝에 \"¿verdad?\"나 \"¿no?\"를 붙여 듣는 사람에게 확인을 구해요. 예: \"Vienes mañana, ¿verdad?\""
+  "t": "확인 부가 의문: ¿verdad? 와 ¿no?",
+  "x": "듣는 사람의 동의를 기대하거나 무언가를 확인하고 싶을 때, 평서문 끝에 짧은 부가 의문을 붙입니다. 평서문은 평소의 어순을 유지하고, 부가 의문 앞에 쉼표를 씁니다. 공식: 평서문 + 쉼표 + \"¿verdad?\" 또는 \"¿no?\". \"¿verdad?\"는 어떤 문장 뒤에도 쓰고, \"¿no?\"는 주로 긍정문 뒤에 씁니다. 흔한 실수: \"Hace frío, ¿no es?\"; 올바른 표현은 \"Hace frío, ¿verdad?\". 팁: 영어의 ‘isn't it?’이나 ‘don't you?’와 달리 이 부가 의문은 절대 변하지 않습니다. 예문: \"Vienes mañana, ¿verdad?\", \"Hace frío, ¿no?\", \"Mañana no hay clase, ¿verdad?\""
  },
  "exclamations-que": {
-  "t": "Qué와 cuánto 감탄문",
-  "x": "감탄문에서 형용사 앞에는 \"qué\"를 써요. 명사 앞에는 \"cuánto\" 또는 \"cuánta\"를 쓰고 명사에 맞춰요. 예: \"¡Qué bonito!\", \"¡Cuánta gente!\""
+  "t": "qué와 cuánto를 쓰는 감탄문",
+  "x": "감탄문은 놀라움, 감탄, 짜증을 나타냅니다. 형용사 앞에는 \"qué\"를, 명사 앞에는 \"cuánto\"를 쓰며, 명사의 성과 수에 일치시킵니다. 공식: \"¡Qué + adjective!\" 또는 \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\". 흔한 실수: \"¡Cuánto bonito!\"; 올바른 표현은 \"¡Qué bonito!\". 팁: \"qué\"는 변하지 않고 형용사 앞에서 ‘얼마나’를 뜻하며, \"cuánto\"는 ‘이렇게 많은’이라는 뜻으로 명사와 일치합니다. 두 단어 모두 악센트를 유지하고, 문장 처음과 끝에 부호를 씁니다. 예문: \"¡Qué bonito!\", \"¡Cuánta gente hay aquí!\", \"¡Cuántos libros tienes!\""
  },
  "diminutives": {
-  "t": "축소사 -ito, -ita",
-  "x": "단어에 -ito나 -ita를 붙여 작음이나 애정을 나타내요. 어미는 명사의 성과 수에 맞춰요. 예: \"perrito\", \"casita\"."
+  "t": "지소사 -ito와 -ita",
+  "x": "지소사는 작은 것이나 애정을 나타내며, 스페인어 화자들이 매우 자주 씁니다. 공식: 끝의 -o나 -a를 떼고 -ito나 -ita를 붙입니다. 그래서 \"perro\"는 \"perrito\", \"casa\"는 \"casita\"가 됩니다. 어미는 명사의 성과 수를 유지하며, 형용사에도 붙일 수 있습니다. 흔한 실수: \"una casito\"; 올바른 표현은 \"una casita\". 팁: 지소사의 모음은 말하는 사람이나 크기가 아니라 명사를 따릅니다. 예문: \"Mi perrito es chiquito y vive en una casita.\", \"¿Me das un poquito de agua, por favor?\""
  },
  "years-dates-long": {
   "t": "연도와 전체 날짜",
-  "x": "연도는 전부 풀어서 말해요: \"mil novecientos noventa\" 또는 \"dos mil veinticinco\". 날짜는 일, \"de\", 월, \"de\", 연도 순으로 말해요. 예: \"el cinco de marzo de dos mil veinticinco\"."
+  "x": "연도는 영어처럼 두 자리씩 끊지 않고 하나의 수로 말합니다. 1995는 \"mil novecientos noventa y cinco\", 2024는 \"dos mil veinticuatro\"입니다. 날짜는 일, \"de\", 월, \"de\", 연도 순으로 말합니다. 공식: \"el\" + 일 + \"de\" + 월 + \"de\" + 연도. 1일에는 \"primero\"를 씁니다: \"el primero de enero\". 흔한 실수: \"el doce octubre dos mil veinticuatro\"; 올바른 표현은 \"el doce de octubre de dos mil veinticuatro\". 팁: \"de\"를 두 번 말합니다. 예문: \"Nací en mil novecientos noventa y cinco.\", \"Hoy es el doce de octubre de dos mil veinticuatro.\""
  },
  "future-perfect": {
-  "t": "미래완료",
-  "x": "미래의 어느 시점까지 일어나 있을 일을 말하거나 과거에 대해 추측할 때 \"habré\"(\"haber\"의 미래형) + 과거분사를 씁니다. 예: \"Para el viernes ya habré terminado el informe\"."
+  "t": "미래완료: habré + 과거분사",
+  "x": "미래완료는 미래의 어떤 시점까지 일어나 있을 일을 나타냅니다. 과거에 대한 추측을 나타낼 수도 있습니다. 공식: \"habré, habrás, habrá, habremos, habrán\" + 과거분사. 흔한 실수: \"Cuando llegues, ella ya había salido\"; 올바른 표현은 \"Cuando llegues, ella ya habrá salido\". 팁: 영어의 ‘will have + 과거분사’에 해당하므로, ‘내일까지’나 ‘내년’ 같은 미래 표지가 보이면 \"habr-\"를 씁니다. 예문: \"Para el viernes ya habré terminado el informe.\", \"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
  },
  "conditional-perfect": {
-  "t": "조건법 완료",
-  "x": "일어났을 법하지만 일어나지 않은 일을 말할 때 \"habría\" + 과거분사를 씁니다. 예: \"Yo no habría aceptado esa oferta\"."
+  "t": "가능법 완료: habría + 과거분사",
+  "x": "가능법 완료는 일어났을 법하지만 일어나지 않은 일을 나타냅니다. 후회, 과거에 대한 조언, 비현실적인 과거 조건의 결과를 말할 때 씁니다. 공식: \"habría, habrías, habría, habríamos, habrían\" + 과거분사. 흔한 실수: \"Yo en tu lugar no he aceptado ese trabajo\"; 올바른 표현은 \"Yo en tu lugar no habría aceptado ese trabajo\". 팁: \"habría\"는 영어의 ‘would have’이고 \"habré\"는 ‘will have’이니 서로 헷갈리지 마세요. 예문: \"Yo no habría aceptado esa oferta.\", \"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
  },
  "subj-imperfect-forms": {
-  "t": "접속법 불완료과거 형태",
-  "x": "부정과거 \"ellos\" 형태에서 -ron을 떼고 -ra, -ras, -ra, -ramos, -ran을 붙입니다. 예: \"habló\"는 \"hablaran\"이 되며, \"quería que me ayudaras\"."
+  "t": "접속법 불완료과거 활용형",
+  "x": "접속법 불완료과거는 접속법 현재가 나올 자리에, 앞의 동사가 과거일 때 씁니다. 부정과거 \"ellos\" 형에서 -ron을 떼고 -ra, -ras, -ra, -ramos, -ran을 붙이며, \"nosotros\" 형에는 악센트가 붙습니다. 공식: \"hablaron\"에서 \"hablara\", \"dijeron\"에서 \"dijera\". 흔한 실수: \"Quería que me ayudas\"; 올바른 표현은 \"Quería que me ayudaras\". 팁: 불규칙 부정과거는 어간을 그대로 물려주므로 \"tuvieron\"에서 \"tuviera\"가 됩니다. 예문: \"Quería que me ayudaras con la mudanza.\", \"Era necesario que ellos dijeran la verdad.\""
  },
  "subj-perfect": {
-  "t": "접속법 현재완료",
-  "x": "이미 끝난 행동에 대한 감정, 의심, 가능성을 나타내는 표현 뒤에는 \"haya\" + 과거분사를 씁니다. 예: \"Me alegra que hayas llegado bien\"."
+  "t": "접속법 현재완료: haya + 과거분사",
+  "x": "감정, 의심, 가능성을 나타내는 표현 뒤에서 이미 끝난 행동을 말할 때 접속법 현재완료를 씁니다. 공식: \"haya, hayas, haya, hayamos, hayan\" + 과거분사. \"he llegado\"의 접속법 형태로, \"he\"가 \"haya\"로 바뀝니다. 흔한 실수: \"Me alegra que has llegado bien\"; 올바른 표현은 \"Me alegra que hayas llegado bien\". 팁: 앞 표현이 현재이고 행동이 이미 끝났다면, 단순 접속법 현재 대신 \"haya + participle\"를 고릅니다. 예문: \"Me alegra que hayas llegado bien.\", \"Es posible que ellos ya hayan leído la noticia.\""
  },
  "subj-pluperfect": {
-  "t": "접속법 과거완료",
-  "x": "일어나지 않은 과거에 대한 소망과 조건에는 \"hubiera\" + 과거분사를 씁니다. 예: \"Ojalá hubiera estudiado más\"."
+  "t": "접속법 과거완료: hubiera + 과거분사",
+  "x": "접속법 과거완료는 일어나지 않은 과거, 즉 소망, 후회, 과거의 조건을 말할 때 씁니다. 행동이 그보다 더 이전에 일어났을 때, 과거의 표현 뒤에서도 씁니다. 공식: \"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + 과거분사. 흔한 실수: \"Ojalá yo había estudiado más\"; 올바른 표현은 \"Ojalá yo hubiera estudiado más\". 팁: \"había + participle\"의 접속법 짝입니다. \"ojalá\" 뒤나 비현실적인 과거의 \"si\" 뒤에서는 \"hubiera\"를 씁니다. 예문: \"Ojalá hubiera estudiado más.\", \"Me molestó que no me hubieras avisado.\""
  },
  "si-past-unreal": {
-  "t": "과거의 비현실 조건",
-  "x": "과거의 비현실 조건에는 \"si\" + 접속법 과거완료를 쓰고, 결과절에는 조건법 완료를 씁니다. 예: \"Si hubiera sabido la verdad, habría actuado distinto\"."
+  "t": "Si + hubiera: 비현실적인 과거 조건",
+  "x": "제3 조건문은 과거가 달랐다면 어땠을지를 상상합니다. 일어나지 않은 과거의 조건과 그 결과를 말합니다. 공식: \"si\" + \"hubiera\" + 과거분사, 그다음 \"habría\" + 과거분사. 흔한 실수: \"Si habría sabido la verdad, habría actuado distinto\"; 올바른 표현은 \"Si hubiera sabido la verdad, habría actuado distinto\". 팁: 여기서는 \"si\" 바로 뒤에 가능법을 쓰면 안 됩니다. 영어의 ‘if I had known’처럼 \"si\" 절은 접속법을 씁니다. 예문: \"Si hubiera sabido la verdad, habría actuado distinto.\", \"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
  },
  "si-mixed": {
-  "t": "혼합 조건문",
-  "x": "과거의 비현실 조건과 현재의 결과를 섞습니다. \"si\" + 접속법 과거완료, 그다음 단순 조건법을 씁니다. 예: \"Si hubiera estudiado medicina, ahora sería doctora\"."
+  "t": "혼합 조건문: 과거의 조건, 현재의 결과",
+  "x": "혼합 조건문은 비현실적인 과거의 조건을 지금도 사실인 결과와 연결합니다. 공식: \"si\" + \"hubiera\" + 과거분사, 그다음 단순 가능법(\"sería\", \"viviría\", \"tendría\"). \"ahora\" 같은 말이 현재의 결과를 나타냅니다. 흔한 실수: \"Si hubiera estudiado medicina, ahora soy doctora\"; 올바른 표현은 \"Si hubiera estudiado medicina, ahora sería doctora\". 팁: 과거의 조건에는 복합 형태를, 현재의 결과에는 단순 형태를 씁니다. 예문: \"Si hubiera estudiado medicina, ahora sería doctora.\", \"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
  },
  "como-si": {
-  "t": "\"Como si\" (마치 ~인 것처럼)",
-  "x": "\"Como si\" 뒤에는 항상 접속법 불완료과거나 접속법 과거완료가 옵니다. 예: \"Habla como si lo supiera todo\"."
+  "t": "Como si + 접속법: ‘마치 ~처럼’",
+  "x": "\"Como si\"는 어떤 것을 상상 속의 상황에 비유하며, 항상 접속법을 씁니다. 주절 동사와 같은 시점의 상황에는 접속법 불완료과거를, 그보다 앞선 상황에는 접속법 과거완료를 씁니다. 공식: \"como si\" + 접속법 불완료과거 또는 과거완료. 흔한 실수: \"Camina como si está cansado\"; 올바른 표현은 \"Camina como si estuviera cansado\". 팁: 영어의 ‘as if he were’처럼, \"como si\" 뒤에는 접속법 현재나 직설법을 절대 쓰지 않습니다. 예문: \"Habla como si lo supiera todo.\", \"Me trata como si yo fuera un niño.\""
  },
  "sequence-of-tenses-subj": {
   "t": "접속법의 시제 일치",
-  "x": "주절의 동사가 과거이면 접속법 동사는 불완료과거로 씁니다. 주절의 동사가 현재나 미래이면 접속법 현재를 씁니다. 예: \"Me pidió que le prestara dinero\"; \"Espero que me lo devuelva\"."
+  "x": "접속법 동사의 시제는 주절 동사의 시제에 따라 정해집니다. 공식: 주절 동사가 현재, 미래 또는 명령이면 접속법 현재, 주절 동사가 과거 시제이면 접속법 불완료과거. 흔한 실수: \"Ayer me pidió que le devuelvo su libro\"; 올바른 표현은 \"Ayer me pidió que le devolviera su libro\". 팁: 첫 번째 동사를 보고 맞추세요. 과거 표현이면 \"-ra\" 어미, 현재 표현이면 \"-e/-a\" 어미입니다. 예문: \"Me pidió que le prestara dinero.\", \"Espero que me lo devuelva.\", \"Siempre quise que mis hijos fueran felices.\""
  },
  "aunque-subjunctive": {
-  "t": "접속법과 함께 쓰는 \"Aunque\"",
-  "x": "\"Aunque\"는 알려진 사실에는 직설법을, 불확실하거나 가정적인 일에는 접속법을 씁니다. 예: \"Aunque llueva, saldré a correr\"."
+  "t": "Aunque + 접속법: ‘비록 ~일지라도’",
+  "x": "\"Aunque\"는 ‘~이지만’ 또는 ‘~일지라도’를 뜻할 수 있습니다. 화자가 알고 있거나 인정하는 사실에는 직설법을, 불확실하거나 가정이거나 미래의 일에는 접속법을 씁니다. 공식: \"aunque\" + 직설법(알려진 사실) 또는 \"aunque\" + 접속법(불확실). 흔한 실수: \"Aunque mañana lloverá, iremos a la playa\"; 올바른 표현은 \"Aunque mañana llueva, iremos a la playa\". 팁: 내가 사실을 말하는 것인지, 상상하는 것인지 스스로 물어보세요. 예문: \"Aunque llueva, saldré a correr.\", \"Aunque llueve, saldré a correr.\", \"Aunque algún día tenga mucho dinero, no cambiaré.\""
  },
  "relative-unknown-antecedent": {
-  "t": "불특정한 사람이나 사물을 가리키는 관계절",
-  "x": "존재하지 않을 수도 있거나 특정되지 않은 사람이나 사물을 찾을 때 관계절은 접속법을 씁니다. 예: \"Busco a alguien que hable japonés\"."
+  "t": "불특정한 사람이나 사물에 쓰는 접속법",
+  "x": "존재하지 않을 수도 있거나 누구인지 특정할 수 없는 사람이나 사물을 묘사할 때, \"que\" 절에는 접속법을 씁니다. 그 사람이나 사물이 알려져 있고 실재한다면 직설법을 씁니다. 공식: \"busco / necesito / quiero\" + 명사 + \"que\" + 접속법. 흔한 실수: \"Busco un libro que habla de historia antigua\"; 올바른 표현은 \"Busco un libro que hable de historia antigua\". 팁: ‘~하는 것이면 아무거나’는 접속법, ‘바로 그것’은 직설법입니다. 예문: \"Busco a alguien que hable japonés.\", \"Quiero un trabajo que me permita viajar.\""
  },
  "relative-negative-antecedent": {
-  "t": "부정 표현 뒤의 관계절",
-  "x": "\"no hay\", \"nadie\", \"ninguno\", \"nada\" 뒤의 관계절은 접속법을 씁니다. 예: \"No hay nadie que sepa la respuesta\"."
+  "t": "nadie, nada, ninguno 뒤의 접속법",
+  "x": "\"no hay\", \"nadie\", \"ninguno\", \"nada\" 같은 부정적인 표현 뒤에서는 묘사되는 대상이 존재하지 않으므로 \"que\" 절에 접속법을 씁니다. 공식: \"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + 접속법. 흔한 실수: \"No hay nadie que sabe cantar así\"; 올바른 표현은 \"No hay nadie que sepa cantar así\". 팁: 그런 사람이 없다면 그 사람에 대한 사실을 말할 수 없으므로 접속법을 씁니다. 예문: \"No hay nadie que sepa la respuesta.\", \"No conozco a ninguna persona que hable tres idiomas.\", \"Aquí no hay nada que me guste.\""
  },
  "adverbial-time-subjunctive": {
-  "t": "시간 접속사 뒤의 접속법",
-  "x": "\"cuando\", \"en cuanto\", \"hasta que\" 뒤에서는 미래의 일에 접속법을 씁니다. \"antes de que\"는 항상 접속법을 씁니다. 예: \"En cuanto termine, te aviso\"."
+  "t": "cuando, en cuanto, hasta que 뒤의 접속법",
+  "x": "\"cuando\", \"en cuanto\", \"hasta que\", \"después de que\" 뒤에서는 아직 일어나지 않은 일에 접속법을 씁니다. 습관이나 과거의 사실에는 직설법을 씁니다. \"Antes de que\"는 항상 접속법을 씁니다. 공식: 시간 표현 + 접속법 현재 + 미래 또는 명령. 흔한 실수: \"En cuanto terminaré el trabajo, te llamaré\"; 올바른 표현은 \"En cuanto termine el trabajo, te llamaré\". 팁: 미래의 의미는 주절에 있습니다. 예문: \"En cuanto termine, te aviso.\", \"Antes de que te vayas, firma aquí.\", \"Cuando lleguemos a Lima, visitaremos el museo.\""
  },
  "conjunctions-condition-purpose": {
-  "t": "조건과 목적의 접속사",
-  "x": "\"Con tal de que\", \"a menos que\", \"para que\", \"sin que\" 뒤에는 항상 접속법이 옵니다. 예: \"Te lo presto con tal de que me lo devuelvas\"."
+  "t": "a menos que, con tal de que, sin que",
+  "x": "조건, 목적, 예외를 나타내는 접속사 중 일부는 항상 접속법을 씁니다. \"a menos que\"(‘~하지 않는 한’), \"con tal de que\"(‘~하기만 하면’), \"para que\"(‘~하도록’), \"sin que\"(‘~하지 않고’)입니다. 공식: 접속사 + 접속법. 흔한 실수: \"Te presto el carro con tal de que lo devuelves lleno\"; 올바른 표현은 \"Te presto el carro con tal de que lo devuelvas lleno\". 팁: 이 네 개를 한 세트로 외우세요. 뒤에 직설법이 오는 일은 없습니다. 예문: \"Te lo presto con tal de que me lo devuelvas.\", \"Habla despacio para que todos te entiendan.\", \"No iremos a menos que salga el sol.\""
  },
  "quiza-tal-vez": {
-  "t": "\"Quizás\", \"tal vez\", \"a lo mejor\"",
-  "x": "\"Quizás\"와 \"tal vez\"는 보통 접속법을 쓰고, \"a lo mejor\"는 직설법을 씁니다. 예: \"Quizás venga mañana\"; \"A lo mejor tiene razón\"."
+  "t": "Quizás, tal vez, a lo mejor",
+  "x": "이 표현들은 모두 ‘아마도’라는 뜻입니다. \"Quizás\"와 \"tal vez\"는 화자가 확신하지 못하므로 보통 접속법을 쓰고, \"a lo mejor\"는 항상 직설법을 씁니다. 공식: \"quizás / tal vez\" + 접속법; \"a lo mejor\" + 직설법. 흔한 실수: \"A lo mejor venga mañana\"; 올바른 표현은 \"A lo mejor viene mañana\". 팁: \"a lo mejor\"는 구어적인 표현이며, 셋 중에서 직설법을 그대로 써도 안전한 유일한 표현입니다. 예문: \"Quizás venga mañana.\", \"Tal vez ellos tengan razón.\", \"A lo mejor tiene razón.\""
  },
  "ojala-imperfect": {
-  "t": "접속법 불완료과거와 함께 쓰는 \"Ojalá\"",
-  "x": "\"Ojalá\" + 접속법 불완료과거는 현재나 미래에 대한 실현 가능성이 낮은 소망을 나타냅니다. 예: \"Ojalá tuviera más tiempo libre\"."
+  "t": "Ojalá + 접속법 불완료과거",
+  "x": "\"Ojalá\"는 소망을 나타냅니다. 접속법 불완료과거와 함께 쓰면 영어의 ‘I wish I had...’처럼 현재나 미래에 대해 실현 가능성이 낮거나 불가능한 소망을 나타냅니다. 공식: \"ojalá\" + 접속법 불완료과거. 흔한 실수: \"Ojalá tengo más tiempo libre\"; 올바른 표현은 \"Ojalá tuviera más tiempo libre\". 팁: \"Ojalá tenga tiempo\"(현실적인 희망)와 \"Ojalá tuviera tiempo\"(이루기 어려운 소망)를 비교해 보세요. \"-ra\" 형태는 거리감을 더합니다. 예문: \"Ojalá tuviera más tiempo libre.\", \"Ojalá yo pudiera hablar francés.\", \"Ojalá tuviéramos más dinero para viajar.\""
  },
  "passive-ser-agent": {
-  "t": "\"ser\"와 행위자를 쓰는 수동태",
-  "x": "\"ser\" + 과거분사(주어에 일치) + \"por\" + 행위자를 씁니다. 예: \"La novela fue escrita por un autor chileno\"."
+  "t": "ser와 por를 쓰는 수동태",
+  "x": "수동태는 행위를 받는 대상을 앞에 두고, 흔히 행위자를 밝힙니다. 뉴스, 역사, 격식 있는 글에서 자주 쓰입니다. 공식: 주어 + \"ser\" + 과거분사(주어와 일치) + \"por\" + 행위자. 흔한 실수: \"La casa fue construido por mis abuelos\"; 올바른 표현은 \"La casa fue construida por mis abuelos\". 팁: 과거분사는 형용사처럼 작용하므로 \"construida\"는 \"casa\"에 맞춰 여성 단수여야 합니다. 예문: \"La novela fue escrita por un autor chileno.\", \"Estos cuadros fueron pintados por un artista famoso.\""
  },
  "passive-se-vs-ser": {
-  "t": "수동의 \"se\"와 \"ser\"의 차이",
-  "x": "행위자가 없을 때 스페인어는 수동의 \"se\"를 선호하며, 동사는 명사에 일치합니다. 행위자가 있으면 \"ser\"를 씁니다. 예: \"Se aprobaron las leyes nuevas\"; \"Fueron aprobadas por el congreso\"."
+  "t": "se 수동태와 ser 수동태",
+  "x": "스페인어에는 두 가지 수동태가 있습니다. 누가 했는지 말하지 않을 때는 수동의 \"se\"를 많이 쓰며, 동사는 명사와 일치합니다. 행위자를 밝힐 때, 특히 격식 있는 글에서는 \"ser\" 수동태가 나옵니다. 공식: \"se\" + 동사 + 명사; 또는 \"ser\" + 과거분사 + \"por\". 흔한 실수: \"Se vende muchas casas nuevas\"; 올바른 표현은 \"Se venden muchas casas nuevas\". 팁: \"se\" 수동태에는 \"por\"를 절대 덧붙이지 않습니다. 예문: \"Se aprobaron las leyes nuevas.\", \"Las leyes fueron aprobadas por el Congreso.\""
  },
  "estar-participle": {
-  "t": "\"Estar\" + 과거분사 (결과 상태)",
-  "x": "\"Estar\" + 과거분사는 어떤 행동의 결과로 생긴 상태를 나타내며, 과거분사는 명사에 일치합니다. 예: \"La puerta está cerrada\"."
+  "t": "Estar + 과거분사: 결과 상태",
+  "x": "\"Estar\" + 과거분사는 형용사처럼, 끝난 행동의 결과로 생긴 상태를 나타냅니다. 과거분사는 명사의 성과 수에 일치합니다. 공식: 명사 + \"estar\" + 과거분사. 흔한 실수: \"La tienda ya es cerrada\"; 올바른 표현은 \"La tienda ya está cerrada\". 팁: \"ser\" + 과거분사는 행동(‘누군가에 의해 닫혔다’)을, \"estar\" + 과거분사는 결과(‘지금 닫혀 있다’)를 나타냅니다. 예문: \"La puerta está cerrada y las cartas ya están enviadas.\", \"Las ventanas están abiertas desde la mañana.\""
  },
  "ser-estar-meaning-change": {
-  "t": "\"Ser\"와 \"estar\"에 따라 의미가 바뀜",
-  "x": "일부 형용사는 의미가 달라집니다. \"ser listo\"는 영리하다, \"estar listo\"는 준비되었다는 뜻이고, \"ser aburrido\"는 지루한 사람이다, \"estar aburrido\"는 지루함을 느낀다는 뜻입니다. 예: \"Mi jefe es listo, pero no está listo para la reunión\"."
+  "t": "ser와 estar에 따라 뜻이 달라짐",
+  "x": "어떤 형용사는 \"ser\"와 \"estar\" 중 무엇과 쓰느냐에 따라 뜻이 달라집니다. \"ser\"와 쓰면 지속적인 성질을, \"estar\"와 쓰면 상태나 상황을 나타냅니다. 공식: \"ser listo\"는 ‘영리하다’, \"estar listo\"는 ‘준비되었다’; \"ser aburrido\"는 ‘지루하다(재미없다)’, \"estar aburrido\"는 ‘지루해하다’; \"ser verde\"는 ‘초록색이다’, \"estar verde\"는 ‘덜 익었다’. 흔한 실수: \"El niño es listo para salir\"; 올바른 표현은 \"El niño está listo para salir\". 팁: 이 짝들은 서로 다른 단어로 익히세요. 예문: \"Mi jefe es listo, pero no está listo para la reunión.\", \"Esa fruta está verde todavía.\""
  },
  "reported-backshift": {
-  "t": "간접화법: 시제 이동",
-  "x": "전달 동사가 과거이면 시제가 한 단계 뒤로 이동합니다. 현재는 불완료과거로, 부정과거는 과거완료로, 미래는 조건법으로 바뀝니다. 예: \"Dijo que había terminado y que vendría mañana\"."
+  "t": "간접 화법: 시제 후퇴",
+  "x": "\"dijo\" 같은 과거 동사가 누군가가 한 말을 이끌 때, 시제가 한 단계 뒤로 물러납니다. 공식: 현재는 불완료과거로, 부정과거나 현재완료는 과거완료로, 미래는 가능법으로 바뀝니다. 흔한 실수: \"Dijo que tiene frío\"; 올바른 표현은 \"Dijo que tenía frío\". 팁: 영어의 ‘He said he was...’와 논리는 같지만, 스페인어에서는 매번 그에 맞는 형태가 필요합니다. 예문: \"Dijo que había terminado y que vendría mañana.\", \"Ayer me dijo que estaba muy cansada.\", \"Prometió que me llamaría.\""
  },
  "reported-commands-questions": {
-  "t": "간접 명령과 간접 의문",
-  "x": "명령은 \"que\" + 접속법 불완료과거로 전달하고, 예/아니요 의문문은 \"si\"로 전달합니다. 예: \"Me pidió que lo ayudara y preguntó si habíamos comido\"."
+  "t": "요청과 질문 전달하기",
+  "x": "명령이나 요청을 전달할 때는 과거 동사 뒤에 \"pedir\"나 \"decir\" 같은 동사 + \"que\" + 접속법 불완료과거를 씁니다. 예/아니요 질문을 전달할 때는 \"preguntar si\" + 직설법을 씁니다. 공식: \"pidió que\" + 접속법 불완료과거; \"preguntó si\" + 직설법. 흔한 실수: \"Ella preguntó que yo tenía hambre\"; 올바른 표현은 \"Ella preguntó si yo tenía hambre\". 팁: \"si\"는 ‘~인지 아닌지’라는 뜻으로, 물음표를 대신합니다. 예문: \"Me pidió que lo ayudara y preguntó si habíamos comido.\", \"Nos pidieron que esperáramos en la fila.\""
  },
  "reported-time-shifts": {
-  "t": "간접화법의 시간·장소 표현",
-  "x": "간접화법에서 \"mañana\"는 \"al día siguiente\"로, \"ayer\"는 \"el día anterior\"로, \"aquí\"는 \"allí\"로 바뀝니다. 예: \"Dijo que lo haría al día siguiente\"."
+  "t": "간접 화법에서의 시간·장소 변화",
+  "x": "나중에 또는 다른 곳에서 말을 전달할 때는 시간이나 장소를 가리키는 말을 바꿔야 합니다. 공식: \"hoy\"는 \"ese día\", \"mañana\"는 \"al día siguiente\", \"ayer\"는 \"el día anterior\", \"ahora\"는 \"entonces\", \"aquí\"는 \"allí\"가 됩니다. 흔한 실수: \"Dijo que lo haría mañana\"; 올바른 표현은 \"Dijo que lo haría al día siguiente\". 팁: 그 말이 새로운 시점에서 어떻게 보이는지 생각해 보세요. ‘내일’이 ‘다음 날’이 되기 때문입니다. 예문: \"Dijo que lo haría al día siguiente y que allí hacía frío.\", \"Me explicó que el día anterior había llovido mucho.\""
  },
  "relative-el-cual": {
-  "t": "\"El cual\"과 \"la cual\"",
-  "x": "전치사 뒤에서는 \"que\" 대신 \"el cual\", \"la cual\", \"los cuales\", \"las cuales\"를 명사에 일치시켜 쓸 수 있습니다. 예: \"La razón por la cual renuncié es personal\"."
+  "t": "전치사 뒤의 el cual과 la cual",
+  "x": "전치사 뒤에서 \"El cual\", \"la cual\", \"los cuales\", \"las cuales\"는 \"que\"를 대신하며, 특히 격식 있는 말이나 글에서 쓰입니다. 이들은 가리키는 명사와 일치합니다. 공식: 명사 + 전치사 + 관사 + \"cual\"(또는 \"cuales\"). 흔한 실수: \"La ciudad en cual nací\"; 올바른 표현은 \"La ciudad en la cual nací\". 팁: 여기서 \"cual\"에는 악센트가 없으며, 종종 \"el que\"로 바꿔 쓸 수 있습니다. 예문: \"La razón por la cual renuncié es personal.\", \"Esta es la ciudad en la cual nací.\", \"Los amigos con los cuales viajé son muy divertidos.\""
  },
  "relative-cuyo": {
-  "t": "\"Cuyo\" (~의)",
-  "x": "\"Cuyo\"는 \"그의 ~\"라는 뜻이며, 소유자가 아니라 소유되는 대상에 일치합니다. 예: \"El autor cuyo libro leí vive en Bogotá\"."
+  "t": "Cuyo, cuya, cuyos, cuyas: ‘그 ~의’",
+  "x": "\"Cuyo\"는 ‘그 ~의’라는 뜻으로, 명사와 소유자를 이어 줍니다. 소유자가 아니라 소유되는 것에 일치합니다. 공식: 소유자 + \"cuyo / cuya / cuyos / cuyas\" + 소유되는 명사. 흔한 실수: \"La mujer cuya hijo es médico\"; 올바른 표현은 \"La mujer cuyo hijo es médico\". 팁: \"cuyo\"와 명사 사이에 관사를 넣지 마세요. 바로 뒤에 오는 명사가 무엇인지 보세요. \"hijo\"는 남성 단수이므로 \"cuyo\"입니다. 예문: \"El autor cuyo libro leí vive en Bogotá.\", \"El pueblo cuyas calles son estrechas es muy bonito.\""
  },
  "lo-que-lo-cual": {
   "t": "\"Lo que\"와 \"lo cual\"",

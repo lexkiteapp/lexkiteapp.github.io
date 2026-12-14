@@ -480,124 +480,124 @@
   "x": "لنقل ما قاله شخص ما استخدم \"dijo que\" متبوعة بفعل يرجع خطوة إلى الماضي. وتتغير الضمائر والأشخاص أيضًا. الصيغة: المضارع يصبح imperfect (\"estoy\" إلى \"estaba\")، و\"voy a\" تصبح \"iba a\"، و\"puedo\" تصبح \"podía\". خطأ شائع: \"Ana dijo que estar cansada\"؛ والصواب \"Ana dijo que estaba cansada\". نصيحة: لا تستخدم الإسبانية علامات اقتباس هنا؛ فقط \"que\" مع الفعل المتحول زمنيًا. أمثلة: \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
  },
  "indirect-questions": {
-  "t": "أسئلة داخل الجمل",
-  "x": "بعد عبارات مثل \"no sé\" و\"me preguntó\" و\"dime\" تحتفظ أداة الاستفهام بعلامة النبر لكن دون علامات استفهام. مثال: \"No sé dónde vive\"."
+  "t": "الأسئلة غير المباشرة بعد no sé وdime",
+  "x": "السؤال غير المباشر سؤال يوضع داخل جملة خبرية أو طلب، بعد أفعال مثل 'عرف' و'سأل' و'أخبر'. تحتفظ أداة السؤال بعلامتها المكتوبة، لكن دون علامات استفهام. الصيغة: \"no sé\" / \"me preguntó\" / \"dime\" + أداة السؤال + فعل (+ فاعل). الخطأ الشائع: \"No sé donde vive\"؛ والصحيح \"No sé dónde vive\". نصيحة: بعد فعل ماضٍ يذهب الفعل المضمَّن عادةً إلى الـ imperfect. أمثلة: \"Me preguntó dónde vivía.\", \"No sé qué hora es.\", \"Dime a qué hora empieza la clase.\""
  },
  "tag-questions": {
-  "t": "طلب التأكيد بذيل السؤال",
-  "x": "أضف \"¿verdad?\" أو \"¿no?\" في آخر الجملة لتطلب من المستمع التأكيد. مثال: \"Vienes mañana, ¿verdad?\""
+  "t": "أدوات التأكيد: ¿verdad? و¿no?",
+  "x": "أضف أداة قصيرة في نهاية الجملة حين تتوقع موافقة المستمع أو تريد التحقق من أمر. تحتفظ الجملة بترتيبها المعتاد وتأتي فاصلة قبل الأداة. الصيغة: جملة + فاصلة + \"¿verdad?\" أو \"¿no?\". استخدم \"¿verdad?\" بعد أي جملة، و\"¿no?\" غالبًا بعد الجمل المثبتة. الخطأ الشائع: \"Hace frío, ¿no es?\"؛ والصحيح \"Hace frío, ¿verdad?\". نصيحة: الأداة لا تتغير أبدًا، بخلاف 'isn't it?' أو 'don't you?' في الإنجليزية. أمثلة: \"Vienes mañana, ¿verdad?\", \"Hace frío, ¿no?\", \"Mañana no hay clase, ¿verdad?\""
  },
  "exclamations-que": {
-  "t": "التعجّب بـ qué وcuánto",
-  "x": "استخدم \"qué\" قبل صفة في التعجّب. واستخدم \"cuánto\" أو \"cuánta\" قبل اسم ووافقه مع الاسم. مثال: \"¡Qué bonito!\" و\"¡Cuánta gente!\""
+  "t": "التعجب بـ qué وcuánto",
+  "x": "يعبّر التعجب عن الدهشة أو الإعجاب أو الانزعاج. استخدم \"qué\" قبل الصفة، واستخدم \"cuánto\" قبل الاسم مع مطابقته في الجنس والعدد. الصيغة: \"¡Qué + adjective!\" أو \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\". الخطأ الشائع: \"¡Cuánto bonito!\"؛ والصحيح \"¡Qué bonito!\". نصيحة: \"qué\" لا يتغير ويقابل 'ما أجمل' مع الصفات، أما \"cuánto\" فمعناه 'كم من' ويتطابق مع الاسم. أبقِ العلامة على الكلمتين وضع علامتي التعجب في البداية والنهاية. أمثلة: \"¡Qué bonito!\", \"¡Cuánta gente hay aquí!\", \"¡Cuántos libros tienes!\""
  },
  "diminutives": {
-  "t": "التصغير -ito و-ita",
-  "x": "أضف -ito أو -ita إلى الكلمة للدلالة على الصغر أو إظهار المودّة. وتتوافق النهاية مع جنس الاسم وعدده. مثال: \"perrito\"، \"casita\"."
+  "t": "التصغير بـ -ito و-ita",
+  "x": "يدل التصغير على الصغر أو التحبب، ويستخدمه الناطقون بالإسبانية طوال الوقت. الصيغة: احذف -o أو -a الأخيرة وأضف -ito أو -ita، فتصبح \"perro\" هي \"perrito\" و\"casa\" هي \"casita\". تحتفظ النهاية بجنس الاسم وعدده، ويمكن للصفات أن تأخذها أيضًا. الخطأ الشائع: \"una casito\"؛ والصحيح \"una casita\". نصيحة: حرف العلة في التصغير يتبع الاسم، لا المتكلم ولا الحجم. أمثلة: \"Mi perrito es chiquito y vive en una casita.\", \"¿Me das un poquito de agua, por favor?\""
  },
  "years-dates-long": {
   "t": "السنوات والتواريخ الكاملة",
-  "x": "قل السنوات كاملة: \"mil novecientos noventa\" أو \"dos mil veinticinco\". وقل التاريخ هكذا: اليوم، \"de\"، الشهر، \"de\"، السنة. مثال: \"el cinco de marzo de dos mil veinticinco\"."
+  "x": "قل السنة كعدد واحد كامل، لا على شكل زوجين كما في الإنجليزية: 1995 هي \"mil novecientos noventa y cinco\" و2024 هي \"dos mil veinticuatro\". في التواريخ استخدم اليوم ثم \"de\" ثم الشهر ثم \"de\" والسنة. الصيغة: \"el\" + اليوم + \"de\" + الشهر + \"de\" + السنة. لليوم الأول استخدم \"primero\": \"el primero de enero\". الخطأ الشائع: \"el doce octubre dos mil veinticuatro\"؛ والصحيح \"el doce de octubre de dos mil veinticuatro\". نصيحة: قل \"de\" مرتين. أمثلة: \"Nací en mil novecientos noventa y cinco.\", \"Hoy es el doce de octubre de dos mil veinticuatro.\""
  },
  "future-perfect": {
-  "t": "المستقبل التام",
-  "x": "استخدم \"habré\" (مستقبل \"haber\") + اسم المفعول للتعبير عما سيكون قد حدث عند نقطة زمنية مستقبلية، أو لتخمين أمر وقع في الماضي. مثال: \"Para el viernes ya habré terminado el informe\"."
+  "t": "المستقبل التام: habré + اسم المفعول",
+  "x": "يعبّر المستقبل التام عمّا سيكون قد حدث بحلول نقطة في المستقبل، ويمكنه أيضًا التعبير عن تخمين بشأن الماضي. الصيغة: \"habré, habrás, habrá, habremos, habrán\" + اسم المفعول (past participle). الخطأ الشائع: \"Cuando llegues, ella ya había salido\"؛ والصحيح \"Cuando llegues, ella ya habrá salido\". نصيحة: يقابل 'will have + participle' في الإنجليزية، فابحث عن مؤشرات المستقبل مثل 'بحلول الغد' أو 'العام القادم' واستخدم \"habr-\". أمثلة: \"Para el viernes ya habré terminado el informe.\", \"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
  },
  "conditional-perfect": {
-  "t": "الشرطي التام",
-  "x": "استخدم \"habría\" + اسم المفعول للتعبير عما كان سيحدث لكنه لم يحدث. مثال: \"Yo no habría aceptado esa oferta\"."
+  "t": "الشرطي التام: habría + اسم المفعول",
+  "x": "يعبّر الشرطي التام عمّا كان سيحدث لكنه لم يحدث. نستخدمه للندم، والنصيحة عن الماضي، ونتيجة شرط ماضٍ غير واقعي. الصيغة: \"habría, habrías, habría, habríamos, habrían\" + اسم المفعول (past participle). الخطأ الشائع: \"Yo en tu lugar no he aceptado ese trabajo\"؛ والصحيح \"Yo en tu lugar no habría aceptado ese trabajo\". نصيحة: \"habría\" هي 'would have' بالإنجليزية، أما \"habré\" فهي 'will have'، فلا تخلط بينهما. أمثلة: \"Yo no habría aceptado esa oferta.\", \"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
  },
  "subj-imperfect-forms": {
-  "t": "صيغ الشرطي الناقص في صيغة الشرط (subjuntivo)",
-  "x": "خذ صيغة \"ellos\" من الماضي البسيط (pretérito) واحذف -ron ثم أضف -ra و-ras و-ra و-ramos و-ran. مثال: \"habló\" تعطي \"hablaran\"؛ \"quería que me ayudaras\"."
+  "t": "صيغ المضارع الالتباسي الناقص (imperfect subjunctive)",
+  "x": "يُستخدم الـ imperfect subjunctive حيث يظهر الـ present subjunctive، لكن بعد محفّز ماضٍ. خذ صيغة \"ellos\" من الـ preterite، واحذف -ron وأضف -ra, -ras, -ra, -ramos, -ran، مع علامة في صيغة \"nosotros\". الصيغة: \"hablaron\" تعطي \"hablara\"؛ و\"dijeron\" تعطي \"dijera\". الخطأ الشائع: \"Quería que me ayudas\"؛ والصحيح \"Quería que me ayudaras\". نصيحة: تنقل الأفعال الشاذة في الـ preterite جذعها، فـ \"tuvieron\" تعطي \"tuviera\". أمثلة: \"Quería que me ayudaras con la mudanza.\", \"Era necesario que ellos dijeran la verdad.\""
  },
  "subj-perfect": {
-  "t": "الماضي التام في صيغة الشرط (subjuntivo)",
-  "x": "استخدم \"haya\" + اسم المفعول بعد عبارات الشعور أو الشك أو الاحتمال المتعلقة بفعل انتهى. مثال: \"Me alegra que hayas llegado bien\"."
+  "t": "Present perfect subjunctive: haya + اسم المفعول",
+  "x": "استخدم الـ present perfect subjunctive لفعل انتهى بعد محفّز يدل على عاطفة أو شك أو احتمال. الصيغة: \"haya, hayas, haya, hayamos, hayan\" + اسم المفعول (past participle). هو النسخة الالتباسية من \"he llegado\": تتحول \"he\" إلى \"haya\". الخطأ الشائع: \"Me alegra que has llegado bien\"؛ والصحيح \"Me alegra que hayas llegado bien\". نصيحة: إذا كان المحفّز في الحاضر والفعل قد انتهى، فاختر \"haya + participle\" بدل الـ present subjunctive البسيط. أمثلة: \"Me alegra que hayas llegado bien.\", \"Es posible que ellos ya hayan leído la noticia.\""
  },
  "subj-pluperfect": {
-  "t": "الماضي البعيد في صيغة الشرط (subjuntivo)",
-  "x": "استخدم \"hubiera\" + اسم المفعول للتعبير عن الأمنيات والشروط المتعلقة بالماضي التي لم تتحقق. مثال: \"Ojalá hubiera estudiado más\"."
+  "t": "Pluperfect subjunctive: hubiera + اسم المفعول",
+  "x": "يتحدث الـ pluperfect subjunctive عن ماضٍ لم يحدث: أمنيات وندم وشروط ماضية. ويأتي أيضًا بعد محفّز ماضٍ حين يسبقه الفعل زمنيًا. الصيغة: \"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + اسم المفعول (past participle). الخطأ الشائع: \"Ojalá yo había estudiado más\"؛ والصحيح \"Ojalá yo hubiera estudiado más\". نصيحة: هو التوأم الالتباسي لـ \"había + participle\"؛ بعد \"ojalá\" أو \"si\" في ماضٍ غير واقعي استخدم \"hubiera\". أمثلة: \"Ojalá hubiera estudiado más.\", \"Me molestó que no me hubieras avisado.\""
  },
  "si-past-unreal": {
-  "t": "الشروط الماضية غير الواقعية",
-  "x": "للتعبير عن شرط غير واقعي في الماضي استخدم \"si\" + الماضي البعيد في صيغة الشرط، ثم الشرطي التام في الجواب. مثال: \"Si hubiera sabido la verdad, habría actuado distinto\"."
+  "t": "Si + hubiera: شروط ماضية غير واقعية",
+  "x": "الشرط الثالث يتخيل كيف كان يمكن للماضي أن يختلف. يذكر شرطًا ماضيًا لم يتحقق ونتيجته. الصيغة: \"si\" + \"hubiera\" + اسم المفعول، ثم \"habría\" + اسم المفعول. الخطأ الشائع: \"Si habría sabido la verdad, habría actuado distinto\"؛ والصحيح \"Si hubiera sabido la verdad, habría actuado distinto\". نصيحة: لا تضع الـ conditional بعد \"si\" هنا؛ كما في 'if I had known' بالإنجليزية، تأخذ جملة \"si\" الـ subjunctive. أمثلة: \"Si hubiera sabido la verdad, habría actuado distinto.\", \"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
  },
  "si-mixed": {
-  "t": "الجمل الشرطية المختلطة",
-  "x": "اجمع بين شرط ماضٍ غير واقعي ونتيجة في الحاضر: \"si\" + الماضي البعيد في صيغة الشرط، ثم الشرطي البسيط. مثال: \"Si hubiera estudiado medicina, ahora sería doctora\"."
+  "t": "الشروط المختلطة: شرط ماضٍ ونتيجة حاضرة",
+  "x": "يربط الشرط المختلط بين شرط ماضٍ غير واقعي ونتيجة صحيحة الآن. الصيغة: \"si\" + \"hubiera\" + اسم المفعول، ثم الـ conditional البسيط (\"sería\", \"viviría\", \"tendría\"). تدل كلمات مثل \"ahora\" على النتيجة الحاضرة. الخطأ الشائع: \"Si hubiera estudiado medicina, ahora soy doctora\"؛ والصحيح \"Si hubiera estudiado medicina, ahora sería doctora\". نصيحة: الشرط الماضي يستخدم صيغة مركبة، والنتيجة الحاضرة صيغة بسيطة. أمثلة: \"Si hubiera estudiado medicina, ahora sería doctora.\", \"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
  },
  "como-si": {
-  "t": "\"Como si\" (كأنّ)",
-  "x": "يأتي بعد \"Como si\" دائماً الماضي الناقص أو الماضي البعيد في صيغة الشرط. مثال: \"Habla como si lo supiera todo\"."
+  "t": "Como si + subjunctive: 'كأنّ'",
+  "x": "تقارن \"Como si\" شيئًا بوضع متخيَّل، وتأخذ الـ subjunctive دائمًا. استخدم الـ imperfect subjunctive لوضع متزامن مع الفعل الرئيسي، والـ pluperfect لوضع سابق له. الصيغة: \"como si\" + imperfect أو pluperfect subjunctive. الخطأ الشائع: \"Camina como si está cansado\"؛ والصحيح \"Camina como si estuviera cansado\". نصيحة: لا تستخدم الـ present subjunctive ولا الـ indicative بعد \"como si\"، تمامًا كما في 'as if he were' بالإنجليزية. أمثلة: \"Habla como si lo supiera todo.\", \"Me trata como si yo fuera un niño.\""
  },
  "sequence-of-tenses-subj": {
-  "t": "تتابع الأزمنة مع صيغة الشرط (subjuntivo)",
-  "x": "إذا كان الفعل الرئيسي في الماضي، يأتي فعل الـsubjuntivo في الماضي الناقص؛ وإذا كان الرئيسي في المضارع أو المستقبل، فاستخدم المضارع في صيغة الشرط. مثال: \"Me pidió que le prestara dinero\"؛ \"Espero que me lo devuelva\"."
+  "t": "تتابع الأزمنة في الـ subjunctive",
+  "x": "يعتمد زمن فعل الـ subjunctive على زمن الفعل الرئيسي. الصيغة: فعل رئيسي في المضارع أو المستقبل أو الأمر، فـ present subjunctive؛ وفعل رئيسي في زمن ماضٍ، فـ imperfect subjunctive. الخطأ الشائع: \"Ayer me pidió que le devuelvo su libro\"؛ والصحيح \"Ayer me pidió que le devolviera su libro\". نصيحة: انظر إلى الفعل الأول وطابقه: محفّز ماضٍ يعني نهاية \"-ra\"، ومحفّز حاضر يعني نهاية \"-e/-a\". أمثلة: \"Me pidió que le prestara dinero.\", \"Espero que me lo devuelva.\", \"Siempre quise que mis hijos fueran felices.\""
  },
  "aunque-subjunctive": {
-  "t": "\"Aunque\" مع صيغة الشرط (subjuntivo)",
-  "x": "تأتي \"Aunque\" مع صيغة الإخبار (indicativo) عند ذكر حقيقة معروفة، ومع الـsubjuntivo عند ذكر أمر غير مؤكد أو افتراضي. مثال: \"Aunque llueva, saldré a correr\"."
+  "t": "Aunque + subjunctive: 'حتى لو'",
+  "x": "قد تعني \"Aunque\" 'مع أنّ' أو 'حتى لو'. استخدم الـ indicative لحقيقة يعرفها المتكلم أو يقبلها، والـ subjunctive لما هو غير مؤكد أو افتراضي أو مستقبلي. الصيغة: \"aunque\" + indicative (حقيقة معروفة) أو \"aunque\" + subjunctive (غير مؤكد). الخطأ الشائع: \"Aunque mañana lloverá, iremos a la playa\"؛ والصحيح \"Aunque mañana llueva, iremos a la playa\". نصيحة: اسأل نفسك هل تذكر حقيقة أم تتخيلها. أمثلة: \"Aunque llueva, saldré a correr.\", \"Aunque llueve, saldré a correr.\", \"Aunque algún día tenga mucho dinero, no cambiaré.\""
  },
  "relative-unknown-antecedent": {
-  "t": "جملة الصلة مع شخص أو شيء غير معروف",
-  "x": "عندما تبحث عن شخص أو شيء قد لا يوجد أو غير محدد، تأتي جملة الصلة في صيغة الـsubjuntivo. مثال: \"Busco a alguien que hable japonés\"."
+  "t": "Subjunctive مع شخص أو شيء مجهول",
+  "x": "حين تصف شخصًا أو شيئًا قد لا يوجد أو لا تستطيع تحديده، تأخذ جملة \"que\" الـ subjunctive. وإذا كان الشخص أو الشيء معروفًا وحقيقيًا فاستخدم الـ indicative. الصيغة: \"busco / necesito / quiero\" + اسم + \"que\" + subjunctive. الخطأ الشائع: \"Busco un libro que habla de historia antigua\"؛ والصحيح \"Busco un libro que hable de historia antigua\". نصيحة: 'أي واحد...' يعني subjunctive، و'ذلك الواحد' يعني indicative. أمثلة: \"Busco a alguien que hable japonés.\", \"Quiero un trabajo que me permita viajar.\""
  },
  "relative-negative-antecedent": {
-  "t": "جملة الصلة بعد النفي",
-  "x": "بعد \"no hay\" و\"nadie\" و\"ninguno\" و\"nada\" تأتي جملة الصلة في صيغة الـsubjuntivo. مثال: \"No hay nadie que sepa la respuesta\"."
+  "t": "Subjunctive بعد nadie وnada وninguno",
+  "x": "بعد فكرة نافية مثل \"no hay\" أو \"nadie\" أو \"ninguno\" أو \"nada\" تأخذ جملة \"que\" الـ subjunctive، لأن الموصوف غير موجود. الصيغة: \"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + subjunctive. الخطأ الشائع: \"No hay nadie que sabe cantar así\"؛ والصحيح \"No hay nadie que sepa cantar así\". نصيحة: إذا لم يوجد أحد فلا يمكنك ذكر حقائق عنه، فاستخدم الـ subjunctive. أمثلة: \"No hay nadie que sepa la respuesta.\", \"No conozco a ninguna persona que hable tres idiomas.\", \"Aquí no hay nada que me guste.\""
  },
  "adverbial-time-subjunctive": {
-  "t": "صيغة الشرط (subjuntivo) بعد أدوات الربط الزمنية",
-  "x": "بعد \"cuando\" و\"en cuanto\" و\"hasta que\" يُستخدم الـsubjuntivo للأحداث المستقبلية؛ أما \"antes de que\" فتأتي دائماً مع الـsubjuntivo. مثال: \"En cuanto termine, te aviso\"."
+  "t": "Subjunctive بعد cuando وen cuanto وhasta que",
+  "x": "بعد \"cuando\" و\"en cuanto\" و\"hasta que\" و\"después de que\" استخدم الـ subjunctive للأحداث التي لم تقع بعد. وللعادات أو الحقائق الماضية استخدم الـ indicative. أما \"Antes de que\" فتأخذ الـ subjunctive دائمًا. الصيغة: أداة زمن + present subjunctive + مستقبل أو أمر. الخطأ الشائع: \"En cuanto terminaré el trabajo, te llamaré\"؛ والصحيح \"En cuanto termine el trabajo, te llamaré\". نصيحة: فكرة المستقبل توجد في الجملة الرئيسية. أمثلة: \"En cuanto termine, te aviso.\", \"Antes de que te vayas, firma aquí.\", \"Cuando lleguemos a Lima, visitaremos el museo.\""
  },
  "conjunctions-condition-purpose": {
-  "t": "أدوات الربط للشرط والغاية",
-  "x": "يأتي بعد \"Con tal de que\" و\"a menos que\" و\"para que\" و\"sin que\" دائماً الـsubjuntivo. مثال: \"Te lo presto con tal de que me lo devuelvas\"."
+  "t": "A menos que وcon tal de que وsin que",
+  "x": "بعض أدوات الربط تعبّر عن شرط أو غاية أو استثناء، وتأخذ الـ subjunctive دائمًا: \"a menos que\" ('ما لم')، و\"con tal de que\" ('شريطة أن')، و\"para que\" ('كي')، و\"sin que\" ('دون أن'). الصيغة: أداة ربط + subjunctive. الخطأ الشائع: \"Te presto el carro con tal de que lo devuelves lleno\"؛ والصحيح \"Te presto el carro con tal de que lo devuelvas lleno\". نصيحة: احفظ هذه الأربع كمجموعة؛ فلا يأتي بعدها الـ indicative أبدًا. أمثلة: \"Te lo presto con tal de que me lo devuelvas.\", \"Habla despacio para que todos te entiendan.\", \"No iremos a menos que salga el sol.\""
  },
  "quiza-tal-vez": {
-  "t": "\"Quizás\" و\"tal vez\" و\"a lo mejor\"",
-  "x": "تأتي \"Quizás\" و\"tal vez\" عادةً مع الـsubjuntivo؛ بينما تأتي \"a lo mejor\" مع صيغة الإخبار (indicativo). مثال: \"Quizás venga mañana\"؛ \"A lo mejor tiene razón\"."
+  "t": "Quizás وtal vez وa lo mejor",
+  "x": "كل هذه التعابير تعني 'ربما'. تأخذ \"Quizás\" و\"tal vez\" عادةً الـ subjunctive لأن المتكلم غير متأكد، أما \"a lo mejor\" فتأخذ الـ indicative دائمًا. الصيغة: \"quizás / tal vez\" + subjunctive؛ و\"a lo mejor\" + indicative. الخطأ الشائع: \"A lo mejor venga mañana\"؛ والصحيح \"A lo mejor viene mañana\". نصيحة: \"a lo mejor\" هي العامية، وهي الوحيدة من الثلاث التي يأتي معها الـ indicative البسيط بأمان. أمثلة: \"Quizás venga mañana.\", \"Tal vez ellos tengan razón.\", \"A lo mejor tiene razón.\""
  },
  "ojala-imperfect": {
-  "t": "\"Ojalá\" مع الماضي الناقص في صيغة الشرط",
-  "x": "تعبّر \"Ojalá\" + الماضي الناقص في صيغة الشرط عن أمنية بعيدة الاحتمال في الحاضر أو المستقبل. مثال: \"Ojalá tuviera más tiempo libre\"."
+  "t": "Ojalá + imperfect subjunctive",
+  "x": "تعبّر \"Ojalá\" عن أمنية. ومع الـ imperfect subjunctive تدل على أمنية بعيدة الاحتمال أو مستحيلة بشأن الحاضر أو المستقبل، مثل 'I wish I had...' بالإنجليزية. الصيغة: \"ojalá\" + imperfect subjunctive. الخطأ الشائع: \"Ojalá tengo más tiempo libre\"؛ والصحيح \"Ojalá tuviera más tiempo libre\". نصيحة: قارن \"Ojalá tenga tiempo\" (أمل حقيقي) مع \"Ojalá tuviera tiempo\" (أمنية يصعب تحقيقها)؛ فصيغة \"-ra\" تضيف مسافة. أمثلة: \"Ojalá tuviera más tiempo libre.\", \"Ojalá yo pudiera hablar francés.\", \"Ojalá tuviéramos más dinero para viajar.\""
  },
  "passive-ser-agent": {
-  "t": "المبني للمجهول بـ\"ser\" مع ذكر الفاعل",
-  "x": "استخدم \"ser\" + اسم المفعول (متفقاً مع المبتدأ) + \"por\" + الفاعل. مثال: \"La novela fue escrita por un autor chileno\"."
+  "t": "المبني للمجهول بـ ser وpor",
+  "x": "يضع المبني للمجهول متلقي الفعل أولًا، وكثيرًا ما يذكر من قام به. وهو شائع في الأخبار والتاريخ والكتابة الرسمية. الصيغة: مبتدأ + \"ser\" + اسم المفعول (يطابق المبتدأ) + \"por\" + الفاعل. الخطأ الشائع: \"La casa fue construido por mis abuelos\"؛ والصحيح \"La casa fue construida por mis abuelos\". نصيحة: اسم المفعول يعمل كصفة، لذا يجب أن تكون \"construida\" مؤنثة مفردة لتطابق \"casa\". أمثلة: \"La novela fue escrita por un autor chileno.\", \"Estos cuadros fueron pintados por un artista famoso.\""
  },
  "passive-se-vs-ser": {
-  "t": "المبني للمجهول بـ\"se\" مقابل \"ser\"",
-  "x": "عند عدم ذكر الفاعل تفضّل الإسبانية المبني للمجهول بـ\"se\": ويتفق الفعل مع الاسم. أما عند ذكر الفاعل فاستخدم \"ser\". مثال: \"Se aprobaron las leyes nuevas\"؛ \"Fueron aprobadas por el congreso\"."
+  "t": "المبني للمجهول بـ se مقابل ser",
+  "x": "في الإسبانية مبنيان للمجهول. يشيع \"se\" حين لا نذكر من قام بالفعل، ويطابق الفعل الاسم. ويظهر مبني \"ser\" حين يُذكر الفاعل، خاصة في الكتابة الرسمية. الصيغة: \"se\" + فعل + اسم؛ أو \"ser\" + اسم المفعول + \"por\". الخطأ الشائع: \"Se vende muchas casas nuevas\"؛ والصحيح \"Se venden muchas casas nuevas\". نصيحة: لا تضف \"por\" أبدًا إلى مبني \"se\". أمثلة: \"Se aprobaron las leyes nuevas.\", \"Las leyes fueron aprobadas por el Congreso.\""
  },
  "estar-participle": {
-  "t": "\"Estar\" + اسم المفعول (الحالة الناتجة)",
-  "x": "يصف \"Estar\" + اسم المفعول الحالة الناتجة عن فعل ما، ويتفق اسم المفعول مع الاسم. مثال: \"La puerta está cerrada\"."
+  "t": "Estar + اسم المفعول: حالة ناتجة",
+  "x": "يصف \"Estar\" + اسم المفعول الحالة الناتجة عن فعل انتهى، مثل الصفة. يطابق اسم المفعول الاسم في الجنس والعدد. الصيغة: اسم + \"estar\" + اسم المفعول. الخطأ الشائع: \"La tienda ya es cerrada\"؛ والصحيح \"La tienda ya está cerrada\". نصيحة: \"ser\" + اسم المفعول يصف فعلًا ('أغلقها أحد')، أما \"estar\" + اسم المفعول فيصف النتيجة ('مغلق الآن'). أمثلة: \"La puerta está cerrada y las cartas ya están enviadas.\", \"Las ventanas están abiertas desde la mañana.\""
  },
  "ser-estar-meaning-change": {
-  "t": "\"Ser\" و\"estar\" يغيّران المعنى",
-  "x": "بعض الصفات يتغير معناها: \"ser listo\" تعني أن يكون ذكياً، و\"estar listo\" تعني أن يكون جاهزاً؛ \"ser aburrido\" تعني أن يكون مملاً، و\"estar aburrido\" تعني أن يشعر بالملل. مثال: \"Mi jefe es listo, pero no está listo para la reunión\"."
+  "t": "ser وestar يغيّران المعنى",
+  "x": "بعض الصفات يتغير معناها مع \"ser\" أو \"estar\". مع \"ser\" تصف صفة دائمة، ومع \"estar\" تصف حالة أو وضعًا. الصيغة: \"ser listo\" تعني 'ذكي'، و\"estar listo\" تعني 'جاهز'؛ \"ser aburrido\" تعني 'ممل'، و\"estar aburrido\" تعني 'يشعر بالملل'؛ \"ser verde\" تعني 'أخضر'، و\"estar verde\" تعني 'غير ناضج'. الخطأ الشائع: \"El niño es listo para salir\"؛ والصحيح \"El niño está listo para salir\". نصيحة: تعلّم هذه الأزواج ككلمات منفصلة. أمثلة: \"Mi jefe es listo, pero no está listo para la reunión.\", \"Esa fruta está verde todavía.\""
  },
  "reported-backshift": {
-  "t": "الكلام المنقول: تراجع الأزمنة",
-  "x": "بعد فعل النقل في الماضي تتراجع الأزمنة: المضارع إلى الماضي الناقص، والماضي البسيط إلى الماضي البعيد، والمستقبل إلى الشرطي. مثال: \"Dijo que había terminado y que vendría mañana\"."
+  "t": "الكلام المنقول: رجوع الأزمنة خطوة",
+  "x": "حين يقدّم فعل ماضٍ مثل \"dijo\" ما قاله أحد، ترجع الأزمنة خطوة إلى الوراء. الصيغة: يصبح المضارع imperfect، ويصبح الـ preterite أو الـ present perfect هو الـ pluperfect، ويصبح المستقبل conditional. الخطأ الشائع: \"Dijo que tiene frío\"؛ والصحيح \"Dijo que tenía frío\". نصيحة: احتفظ بمنطق 'He said he was...' في الإنجليزية، لكن الإسبانية تحتاج الصيغة المطابقة في كل مرة. أمثلة: \"Dijo que había terminado y que vendría mañana.\", \"Ayer me dijo que estaba muy cansada.\", \"Prometió que me llamaría.\""
  },
  "reported-commands-questions": {
-  "t": "نقل الأوامر والأسئلة",
-  "x": "تُنقل الأوامر بـ\"que\" + الماضي الناقص في صيغة الشرط، وتُنقل أسئلة نعم/لا بـ\"si\". مثال: \"Me pidió que lo ayudara y preguntó si habíamos comido\"."
+  "t": "نقل الطلبات والأسئلة",
+  "x": "لنقل أمر أو طلب، استخدم فعلًا مثل \"pedir\" أو \"decir\" + \"que\" + imperfect subjunctive بعد فعل ماضٍ. ولنقل سؤال بنعم/لا، استخدم \"preguntar si\" + indicative. الصيغة: \"pidió que\" + imperfect subjunctive؛ \"preguntó si\" + indicative. الخطأ الشائع: \"Ella preguntó que yo tenía hambre\"؛ والصحيح \"Ella preguntó si yo tenía hambre\". نصيحة: \"si\" تعني 'هل'، فهي تحل محل علامات الاستفهام. أمثلة: \"Me pidió que lo ayudara y preguntó si habíamos comido.\", \"Nos pidieron que esperáramos en la fila.\""
  },
  "reported-time-shifts": {
-  "t": "كلمات الزمان والمكان في الكلام المنقول",
-  "x": "في الكلام المنقول تتحول \"mañana\" إلى \"al día siguiente\"، و\"ayer\" إلى \"el día anterior\"، و\"aquí\" إلى \"allí\". مثال: \"Dijo que lo haría al día siguiente\"."
+  "t": "تغيّر الزمان والمكان في الكلام المنقول",
+  "x": "حين تنقل الكلام لاحقًا أو في مكان آخر، يجب أن تتغير الكلمات الدالة على الزمان أو المكان. الصيغة: \"hoy\" تصبح \"ese día\"، و\"mañana\" تصبح \"al día siguiente\"، و\"ayer\" تصبح \"el día anterior\"، و\"ahora\" تصبح \"entonces\"، و\"aquí\" تصبح \"allí\". الخطأ الشائع: \"Dijo que lo haría mañana\"؛ والصحيح \"Dijo que lo haría al día siguiente\". نصيحة: اسأل كيف تبدو الكلمة من اللحظة الجديدة، فـ 'غدًا' تصبح 'اليوم التالي'. أمثلة: \"Dijo que lo haría al día siguiente y que allí hacía frío.\", \"Me explicó que el día anterior había llovido mucho.\""
  },
  "relative-el-cual": {
-  "t": "\"El cual\" و\"la cual\"",
-  "x": "بعد حرف الجر يمكنك استخدام \"el cual\" أو \"la cual\" أو \"los cuales\" أو \"las cuales\" بدل \"que\"، مع الاتفاق مع الاسم. مثال: \"La razón por la cual renuncié es personal\"."
+  "t": "el cual وla cual بعد حروف الجر",
+  "x": "تحل \"El cual\" و\"la cual\" و\"los cuales\" و\"las cuales\" محل \"que\" بعد حرف الجر، خاصة في الإسبانية المكتوبة أو الدقيقة. وهي تطابق الاسم الذي تشير إليه. الصيغة: اسم + حرف جر + أداة تعريف + \"cual\" (أو \"cuales\"). الخطأ الشائع: \"La ciudad en cual nací\"؛ والصحيح \"La ciudad en la cual nací\". نصيحة: لا تحمل \"cual\" علامة هنا، ويمكن غالبًا استبدالها بـ \"el que\". أمثلة: \"La razón por la cual renuncié es personal.\", \"Esta es la ciudad en la cual nací.\", \"Los amigos con los cuales viajé son muy divertidos.\""
  },
  "relative-cuyo": {
-  "t": "\"Cuyo\" (الذي ... له)",
-  "x": "تعني \"Cuyo\" الملكية وتتفق مع الشيء المملوك لا مع المالك. مثال: \"El autor cuyo libro leí vive en Bogotá\"."
+  "t": "Cuyo وcuya وcuyos وcuyas: 'الذي ... له'",
+  "x": "تعني \"Cuyo\" 'الذي ... له' وتربط اسمًا بمالكه. وهي تطابق الشيء المملوك لا المالك. الصيغة: المالك + \"cuyo / cuya / cuyos / cuyas\" + الاسم المملوك. الخطأ الشائع: \"La mujer cuya hijo es médico\"؛ والصحيح \"La mujer cuyo hijo es médico\". نصيحة: لا تضع أداة تعريف بين \"cuyo\" والاسم، واسأل أي اسم يأتي بعدها مباشرة، فـ \"hijo\" مذكر مفرد، إذن \"cuyo\". أمثلة: \"El autor cuyo libro leí vive en Bogotá.\", \"El pueblo cuyas calles son estrechas es muy bonito.\""
  },
  "lo-que-lo-cual": {
   "t": "\"Lo que\" و\"lo cual\"",
