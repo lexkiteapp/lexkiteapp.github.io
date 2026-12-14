@@ -5583,5 +5583,267 @@
    "만든": "만든 é o modificador de passado, mas 지금 mostra que ela está cozinhando agora.",
    "만들": "만들 é o modificador de futuro, mas o cheiro mostra que o cozimento já está em andamento."
   }
+ },
+ "about-to-eulyeodeon-chami": {
+  "t": "-(으)려던 참이다 – estar prestes a",
+  "x": "Acrescente 으려던 참이다 a um radical verbal terminado em consoante e 려던 참이다 a um terminado em vogal ou ㄹ: 먹다 → 먹으려던 참이에요, 가다 → 가려던 참이에요, 만들다 → 만들려던 참이에요. Indica o momento logo antes de uma ação, em geral interrompida; por isso o passado 참이었어요 é comum. \"지금 막 전화하려던 참이었어요.\" (Eu estava prestes a ligar.) \"나가려던 참에 비가 왔어요.\" (Quando eu ia sair, começou a chover.) Só se usa com verbos, não com adjetivos. Compare com -(으)려고 하다, 'ter a intenção de'.",
+  "mw": [
+   "Um radical terminado em consoante precisa de 으: 먹 + 으려던; por isso 먹려던 está errado.",
+   "Um verbo com radical em ㄹ mantém o ㄹ e não recebe 으: 만들다 vira 만들려던, nunca 만드려던.",
+   "Depois de radical terminado em vogal use 려던 (não 을려던): 나가려던 참에, pois 을려 não é uma forma válida."
+  ],
+  "ow": {
+   "먹려던 참이었어요": "Um radical terminado em consoante como 먹 precisa de 으 antes de 려던; esta forma está errada.",
+   "먹으려다 참이었어요": "-(으)려다 não pode ser seguido de 참이다; o padrão exige 으려던 como modificador.",
+   "먹으러 참이었어요": "-(으)러 significa 'a fim de' com um verbo de movimento e não se une a 참이다.",
+   "나가으려던 참에": "Um radical terminado em vogal como 나가 não recebe 으; o correto é 나가려던.",
+   "나가려던 참이": "참이 exige um predicado depois, mas aqui 참에 'justo quando' liga ao evento seguinte.",
+   "나가려던 참을": "O marcador de objeto 을 não cabe aqui; é preciso 참에 'justo quando' para ligar os eventos.",
+   "만드려던 참이었는데": "Um verbo com radical em ㄹ mantém o ㄹ; 만들다 vira 만들려던, não 만드려던.",
+   "만들으려던 참이었는데": "Depois de radical em ㄹ não se acrescenta 으; por isso 만들으려던 está errado.",
+   "만들려던 뻔이었는데": "뻔 vem depois de -(으)ㄹ e significa 'quase fez'; 려던 뻔 não é um padrão válido.",
+   "전화하으려던 참이었는데": "Um radical terminado em vogal como 전화하 não recebe 으; 전화하으려던 está errado.",
+   "전화하려던 참었는데": "Falta a cópula: 참 + 이었는데; 참었는데 não é válido.",
+   "전화하려고 참이었는데": "-려고 não pode ser seguido de 참이다; é preciso a forma modificadora 려던.",
+   "읽려던 참이었는데": "읽 termina em consoante, então precisa de 으 antes de 려던: 읽으려던.",
+   "읽으려도 참이었는데": "Para modificar 참, a terminação deve ser 려던; 려도 significa 'mesmo que' e não serve.",
+   "읽고려던 참이었는데": "고려던 não é uma terminação válida; o radical recebe 으려던 diretamente.",
+   "살려던 참이었어요": "살려던 vem de 살다 'morar', não de 사다 'comprar'; significa outra ação.",
+   "사으려던 참이었어요": "Um radical terminado em vogal como 사 não recebe 으; o correto é 사려던.",
+   "사려던 참이라었어요": "참이라었어요 é uma cópula malformada; o passado é 참이었어요."
+  }
+ },
+ "even-man-haedo": {
+  "t": "-만 해도 – só de, até mesmo",
+  "x": "Coloque 만 해도 depois de um substantivo, ou 기만 해도 depois de um radical verbal, para dizer que até uma pequena parte basta para mostrar um grande resultado: 생각 → 생각만 해도, 보다 → 보기만 해도. Costuma comparar o passado com o presente. \"생각만 해도 무서워요.\" (Só de pensar, fico com medo.) \"작년만 해도 편의점이 없었어요.\" (Ainda no ano passado não havia loja de conveniência.) \"이름만 들어도 알아요.\" (Eu sei só de ouvir o nome.) Não confunda com 기만 하면, que significa 'assim que' e não indica grande resultado.",
+  "mw": [
+   "O verbo deve ficar entre 만 e 해도, como em 들어도; 만 해도 não pode ser separado.",
+   "하면 significa 'se'; para uma cena passada é preciso 해도: 작년만 해도 ... 없었어요.",
+   "하고 só liga ações; o sentido de 'só de' exige o padrão fixo 생각만 해도."
+  ],
+  "ow": {
+   "만 하면": "만 하면 significa 'se apenas' ou 'assim que'; não pode mostrar um estado passado agora diferente.",
+   "만 해서": "만 해서 dá uma razão ou meio; não tem o sentido de 'só de', então o padrão precisa de 만 해도.",
+   "만 하고": "만 하고 liga duas ações e não significa 'só de'; não cabe neste contraste.",
+   "만 하자": "만 하자 é uma sugestão ou forma de 'assim que', e não pode levar a um resultado como 'dá para perceber'.",
+   "만 하러": "만 하러 significa 'ir fazer apenas', que indica finalidade e não cabe nesta frase.",
+   "만 하려고": "만 하려고 significa 'com a intenção de apenas fazer'; não mostra que 'só de olhar já basta'.",
+   "만 해야": "만 해야 significa 'só se você fizer', uma condição, e não mostra 'só de'.",
+   "마다": "마다 significa 'cada', então 이름마다 seria 'cada nome', não 'só o nome'.",
+   "처럼": "처럼 significa 'como', então 이름처럼 seria 'como o nome', não 'só o nome'.",
+   "에게": "에게 marca uma pessoa que recebe algo; não pode seguir uma coisa como 이름 aqui.",
+   "해서": "해서 dá uma razão ou meio; para dizer 'ainda há pouco', a terminação deve ser 해도.",
+   "하러": "하러 indica finalidade depois de um verbo de movimento; não pode terminar 5년 전만 aqui.",
+   "하자": "하자 é uma sugestão ou forma de 'assim que', e não leva a um contraste passado como este."
+  }
+ },
+ "indeed-iyamalo": {
+  "t": "-(이)야말로 – justamente, o verdadeiro",
+  "x": "Acrescente 이야말로 a um substantivo terminado em consoante e 야말로 a um terminado em vogal. Destaca o melhor ou mais autêntico exemplo e vem seguido de uma afirmação positiva: \"건강이야말로 가장 소중한 재산이에요.\" (A saúde, acima de tudo, é o bem mais precioso.) \"지금이야말로 시작할 때입니다.\" (É agora o momento de começar.) Dá uma ênfase forte que o marcador de tópico 은/는 não tem, e não se usa em perguntas. Não confunda com 조차 ou 마저, 'até', que costumam ir com negativas: \"여행 갈 시간조차 없어요.\" (Não tenho nem tempo para viajar.)",
+  "mw": [
+   "Depois de substantivo terminado em vogal como 바다, o 이 cai: 바다야말로, não 바다이야말로.",
+   "건강 termina em consoante, então precisa de 이야말로; 야말로 sozinho é só para terminações em vogal.",
+   "(이)야말로 elogia um exemplo positivo, por isso não pode ser seguido de negativa como 친구가 아니에요."
+  ],
+  "ow": {
+   "야말로": "야말로 só se liga a substantivos terminados em vogal; depois de consoante deve ser 이야말로.",
+   "이야말로": "이야말로 só se liga a substantivos terminados em consoante; depois de vogal vira 야말로.",
+   "조차": "조차 significa 'até' e se usa com negativas, não para elogiar o melhor exemplo.",
+   "밖에": "밖에 significa 'nada além de' e exige negativa, então não serve para dar ênfase aqui."
+  }
+ },
+ "just-because-nda-go-haeseo": {
+  "t": "-(ㄴ/는)다고 해서 – só porque",
+  "x": "Serve para rejeitar uma conclusão automática: um fato é verdadeiro, mas o resultado esperado não decorre dele, então a oração principal costuma ser negativa. Verbo: ㄴ다고/는다고 해서; adjetivo: 다고 해서; passado: 았다고/었다고 해서; substantivo: (이)라고 해서. \"많이 먹는다고 해서 건강해지는 것은 아니에요.\" (Só porque come muito, não se fica saudável.) \"비싸다고 해서 다 좋은 건 아니에요.\" (Nem tudo que é caro é bom.) \"한국 사람이라고 해서 다 김치를 좋아하지는 않아요.\" (Nem todo coreano gosta de kimchi.) Ao contrário de 아서/어서, não indica simples causa.",
+  "mw": [
+   "Verbo recebe ㄴ다고/는다고: 먹다 vira 먹는다고 해서, não 먹다고 해서.",
+   "Depois de substantivo terminado em vogal o 이 cai: 부자 recebe 라고 해서, não 이라고 해서.",
+   "A oração seguinte deve rejeitar ou contrastar, como 안 돼요 ou -는 것은 아니에요."
+  ],
+  "ow": {
+   "먹다고 해서": "먹다 é verbo, então o presente deve terminar em 는다고, não em 다고 simples.",
+   "먹은다고 해서": "Um verbo terminado em consoante recebe 는다고 no presente, não 은다고.",
+   "먹는다고 하니까": "하니까 dá uma razão ou relato aqui, então não expressa 'só porque'.",
+   "비싼다고 해서": "비싸다 é adjetivo, então não pode receber a terminação verbal ㄴ다고.",
+   "비싸는다고 해서": "Adjetivos não recebem 는다고; 비싸다 simplesmente acrescenta 다고 해서.",
+   "비싸다고 하니까": "하니까 dá uma razão ou relato aqui, então não expressa 'só porque'.",
+   "외국인라고 해서": "외국인 termina em consoante, então precisa de 이 antes de 라고: 이라고.",
+   "외국인이다고 해서": "Um substantivo recebe (이)라고, não 이다고, antes de 해서.",
+   "외국인이라고 하면서": "하면서 significa 'enquanto diz', então não cabe nesta frase de contraste.",
+   "부자이라고 해서": "부자 termina em vogal, então o 이 cai e a forma é 라고 해서.",
+   "부자다고 해서": "Um substantivo precisa de (이)라고 antes de 해서; 다고 sozinho não se liga a substantivo.",
+   "부자라고 해야": "해야 significa 'só se você fizer', então não cabe neste contraste.",
+   "떨어졌는다고 해서": "O passado 었 já marca o tempo, então 는 não pode ser acrescentado depois dele.",
+   "떨어지다고 해서": "Um evento passado precisa de 았/었, então é 떨어졌다고, não 떨어지다고.",
+   "떨어졌다고 하니까": "하니까 dá uma razão ou relato aqui, então não expressa 'só porque'.",
+   "어려운다고 해서": "어렵다 é adjetivo, então não pode receber ㄴ다고 nem perder o ㅂ assim.",
+   "어렵는다고 해서": "Adjetivos não recebem 는다고; 어렵다 simplesmente acrescenta 다고 해서.",
+   "어려워다고 해서": "다고 se liga ao radical simples 어렵, não à forma 어려워."
+  }
+ },
+ "looks-eo-boida": {
+  "t": "-아/어 보이다 – parecer (visualmente)",
+  "x": "Acrescente 아/어 ao radical de um adjetivo e depois 보이다: 피곤하다 → 피곤해 보여요, 비싸다 → 비싸 보여요. Diz como algo parece pela aparência. Antes de substantivo use 보이는: \"맛있어 보이는 음식\" (comida de aparência deliciosa). No passado, 보였어요: \"행복해 보였어요.\" (Pareciam felizes.) Adjetivos em ㅂ mudam como de costume: \"평화로워 보여요.\" (Parece tranquilo.) É para adjetivos, não verbos; \"먹어 보여요\" está errado. Para supor uma ação, use 것 같다: \"먹는 것 같아요.\" (Parece que estão comendo.)",
+  "mw": [
+   "Use a forma 아/어 do adjetivo: 피곤하다 vira 피곤해 antes de 보이다, não 피곤하.",
+   "O adjetivo recebe 아/어, não a terminação modificadora: diga 비싸 보여요, não 비싼 보여요.",
+   "보이다 não se liga a verbos de ação; para uma suposição sobre uma ação use 것 같다."
+  ],
+  "ow": {
+   "피곤하 보여요": "O radical simples 피곤하 não pode preceder 보이다; um adjetivo em 하다 vira 피곤해 aqui.",
+   "피곤한 보여요": "A forma modificadora 피곤한 não pode preceder 보이다; o adjetivo precisa de 아/어, dando 피곤해.",
+   "피곤해 봐요": "봐요 significa 'experimente fazer', não 'parecer'; o verbo de aparência é 보여요.",
+   "맛있어 보여는": "Antes de substantivo o modificador é 보이는; 보여는 não é uma forma válida.",
+   "맛있어 보는": "보는 significa 'vendo' e não expressa aparência; o modificador é 보이는.",
+   "맛있어 보이은": "보이다 termina em vogal, então seu modificador presente é 보이는, não 보이은.",
+   "비싸 보이서": "A terminação de razão depois de 보이 se contrai em 보여서; 보이서 é grafia errada.",
+   "비싸 봐서": "봐서 significa 'porque experimentei', não 'porque parecia'; a forma de aparência é 보여서.",
+   "비싼 보여서": "O adjetivo precisa de 아/어 antes de 보이다: 비싸, não a forma modificadora 비싼.",
+   "어리 보이세요": "O radical simples 어리 não pode preceder 보이다; 어리 mais 어 se contrai em 어려.",
+   "어려 보세요": "보세요 é uma ordem que significa 'por favor, olhe'; o verbo de aparência é 보이세요.",
+   "어린 보이세요": "O modificador 어린 não pode preceder 보이다; o adjetivo precisa de 아/어, dando 어려.",
+   "행복해서 보였어요": "해서 dá uma razão e quebra a cadeia; o padrão é 행복해 보였어요.",
+   "행복하 보였어요": "O radical simples 행복하 não pode preceder 보이다; um adjetivo em 하다 vira 행복해.",
+   "행복한 보였어요": "O modificador 행복한 não pode preceder 보이다; o adjetivo precisa de 아/어, dando 행복해.",
+   "평화롭어 보여서": "평화롭다 é adjetivo irregular em ㅂ, então vira 평화로워, não 평화롭어.",
+   "평화로와 보여서": "Depois de 로 o irregular em ㅂ recebe 워, dando 평화로워; 로와 é grafia errada.",
+   "평화로운 보여서": "O modificador 평화로운 não pode preceder 보이다; o adjetivo precisa de 아/어, dando 평화로워."
+  }
+ },
+ "no-use-eu-na-ma-na": {
+  "t": "-(으)나 마나 – não adianta fazer, inútil",
+  "x": "Acrescente 나 마나 a um radical verbal terminado em vogal (가다 → 가나 마나) e 으나 마나 a um terminado em consoante (먹다 → 먹으나 마나). Verbos irregulares em ㄷ mudam antes: 듣다 → 들으나 마나. Diz que uma ação é inútil porque o resultado já é óbvio, e a oração principal dá esse resultado. \"물어보나 마나 안 된다고 할 거예요.\" (Não adianta perguntar; vão dizer que não.) \"먹으나 마나 배가 고플 거예요.\" (Comer não adianta; continuarei com fome.) Não admite tempo verbal e vale só para verbos, não adjetivos. Compare com -아/어 봤자, 'mesmo que você tente'.",
+  "mw": [
+   "읽다 termina em consoante, então precisa de 으나 마나; 읽나 마나 omite o 으.",
+   "듣다 é verbo irregular em ㄷ, então o radical vira 들 antes de 으: 들으나 마나, não 듣으나 마나.",
+   "-(으)나 마나 nunca recebe marca de passado; mantenha o radical simples, como em 먹으나 마나."
+  ],
+  "ow": {
+   "먹나 마나": "먹다 termina em consoante, então 으 é obrigatório: 먹으나 마나, não 먹나 마나.",
+   "먹은 마나": "먹은 é modificador passado e não pode se combinar com 마나; o padrão é 먹으나 마나.",
+   "먹으니 마니": "마니 não é uma palavra; o padrão fixo termina em 나 마나, com 마나 inalterado.",
+   "가으나 마나": "가다 termina em vogal, então não se acrescenta 으: 가나 마나.",
+   "갈나 마나": "갈나 não é uma forma de radical válida; o radical terminado em vogal 가 recebe 나 diretamente.",
+   "간 마나": "간 é modificador passado e não pode se combinar com 마나; o padrão é 가나 마나.",
+   "물어보으나 마나": "물어보다 termina em vogal, então não se acrescenta 으: 물어보나 마나.",
+   "물어본 마나": "물어본 é modificador passado e não pode se combinar com 마나; o padrão é 물어보나 마나.",
+   "물어볼 마나": "물어볼 é modificador futuro e não pode se combinar com 마나; use 물어보나 마나.",
+   "읽나 마나": "읽다 termina em consoante, então 으 é obrigatório: 읽으나 마나, não 읽나 마나.",
+   "읽은 마나": "읽은 é modificador passado e não pode se combinar com 마나; o padrão é 읽으나 마나.",
+   "읽으니 마니": "마니 não é uma palavra; o padrão fixo termina em 나 마나, com 마나 inalterado.",
+   "만난 마나": "만난 é modificador passado e não pode se combinar com 마나; o padrão é 만나나 마나.",
+   "만나으나 마나": "만나다 termina em vogal, então não se acrescenta 으: 만나나 마나.",
+   "만날 마나": "만날 é modificador futuro e não pode se combinar com 마나; use 만나나 마나.",
+   "듣으나 마나": "듣다 é irregular em ㄷ, então o ㄷ vira ㄹ antes de 으: 들으나 마나.",
+   "들나 마나": "들 sozinho não tem o 으 de ligação que um radical terminado em consoante recebe: 들으나 마나.",
+   "들은 마나": "들은 é modificador passado e não pode se combinar com 마나; o padrão é 들으나 마나."
+  }
+ },
+ "nothing-lacking-eul-nawi-eopda": {
+  "t": "-(으)ㄹ 나위(가) 없다 – nada a acrescentar, perfeito",
+  "x": "Acrescente 나위 depois de um verbo ou adjetivo na forma -(으)ㄹ e então 없다. É uma expressão fixa e formal de elogio: nada poderia ser acrescentado ou melhorado. \"더할 나위 없이 행복했습니다.\" (Fui feliz como nunca.) \"서비스는 흠잡을 나위가 없었어요.\" (O serviço foi impecável.) \"두말할 나위도 없습니다.\" (Nem é preciso dizer.) O modificador deve ser -(으)ㄹ, nunca -는 ou -(으)ㄴ. Não confunda com -(으)ㄹ 필요가 없다, 'não há necessidade de', que não é elogio.",
+  "mw": [
+   "나위 exige o modificador -(으)ㄹ, então 더할 está correto, não 더하는.",
+   "Use 흠잡을 com a terminação -(으)ㄹ; a forma passada 흠잡은 não pode preceder 나위.",
+   "Para dizer que algo não é necessário, use -(으)ㄹ 필요가 없다, não 나위가 없다."
+  ],
+  "ow": {
+   "나이": "나이 significa 'idade'; a expressão fixa exige 나위, 'margem, espaço'.",
+   "나머지": "나머지 significa 'o resto' e não pode substituir 나위 nesta expressão fixa.",
+   "나중": "나중 significa 'depois' e não tem lugar na expressão 더할 나위 없이.",
+   "잡은": "잡은 é modificador passado; 나위 deve seguir a forma -(으)ㄹ 잡을.",
+   "잡는": "잡는 é modificador presente; 나위 deve seguir a forma -(으)ㄹ 잡을.",
+   "잡던": "잡던 é modificador retrospectivo; 나위 deve seguir a forma -(으)ㄹ 잡을.",
+   "두말한": "두말한 é modificador passado; a expressão fixa é 두말할 나위 없이.",
+   "두말하는": "두말하는 é modificador presente; a expressão fixa é 두말할 나위 없이.",
+   "두말했던": "두말했던 é modificador retrospectivo passado; a expressão fixa usa 두말할.",
+   "없는": "없는 é forma adnominal e não pode modificar diretamente o predicado 만족스럽습니다.",
+   "없다가": "없다가 indica passar de um estado de falta; não cabe nesta frase.",
+   "없으면": "없으면 é condicional 'se não houver' e quebra o sentido do elogio.",
+   "를": "를 é marcador de objeto e não pode ligar 나위 ao predicado 없다 aqui.",
+   "에": "에 é partícula de lugar ou tempo e não pode ligar 나위 ao predicado 없다.",
+   "로": "로 é partícula de instrumento ou direção e não combina com 나위 없다."
+  }
+ },
+ "only-if-eoyaman": {
+  "t": "-아/어야(만) – só se / é preciso (condição)",
+  "x": "Acrescente 아야 a radicais terminados em ㅏ ou ㅗ e 어야 aos demais; 하다 vira 해야. Junte 만 para reforçar 'somente'. Expressa uma condição necessária, e a oração principal costuma terminar em -(으)ㄹ 수 있다 ou -(으)ㄹ 거예요. \"열심히 공부해야만 합격할 수 있어요.\" (Só estudando muito é possível passar.) \"잘 들어야 이해할 수 있어요.\" (Só ouvindo bem dá para entender.) \"서로 도와야 옮길 수 있어요.\" (Só nos ajudando podemos movê-lo.) Ao contrário de -(으)면, diz que a condição é exigida, não apenas suficiente. Verbos em ㄷ e ㅂ mudam como de costume.",
+  "mw": [
+   "Verbos em 하다 se contraem em 해야: 공부하야만 está errado e 공부해야만 está correto.",
+   "Não empilhe -(으)면 sobre ele; a terminação é só 아/어야, como em 만나야 알 수 있어요.",
+   "듣다 é verbo irregular em ㄷ, então antes de 어야 vira 들어야, não 듣아야."
+  ],
+  "ow": {
+   "공부하면만": "공부하면만 não é uma terminação real; 만 se junta a 아/어야, não a -(으)면.",
+   "공부해서만": "공부해서만 dá uma razão e não indica condição necessária; a forma certa é 해야만.",
+   "공부하야만": "하다 se contrai em 해야, então 하야만 é um erro de aprendiz para 해야만.",
+   "아야": "아야 só se liga a radicais em ㅏ ou ㅗ; 있다 termina em ㅣ e recebe 어야.",
+   "으야": "으야 não existe como terminação condicional; o radical 있 recebe 어야.",
+   "어야서": "어야서 não é uma forma real; 아/어야 não recebe 서 depois.",
+   "보야만": "보다 exige 아야 contraído em 봐야, então 보야만 é um erro malformado de aprendiz.",
+   "보어야서": "보어야서 é malformado; a forma contraída correta é 봐야만, sem 서.",
+   "보어야만": "보다, com ㅗ, recebe 아야 e se contrai em 봐야만, não na forma não contraída 보어야만.",
+   "건강하야": "하다 se contrai em 해야, então 건강하야 está errado e 건강해야 está correto.",
+   "건강해야서": "건강해야서 não é uma forma real; 아/어야 não recebe 서 depois.",
+   "건강해아야": "건강해아야 acrescenta um 아 desnecessário; a forma é simplesmente 건강해야.",
+   "듣어야": "듣다 é verbo irregular em ㄷ, então o ㄷ deve virar ㄹ: 들어야, não 듣어야.",
+   "듣아야": "듣다 é irregular em ㄷ e sua vogal pede 어, então 듣아야 está errado; use 들어야.",
+   "들으야": "들으야 confunde -(으)면 com esta terminação; a forma correta é 들어야.",
+   "돕아야만": "돕다 é verbo irregular em ㅂ, então o ㅂ vira 와 e dá 도와야만.",
+   "도우어야만": "돕다 se contrai em 도와, então 도우어야만 não é uma forma padrão.",
+   "돕으야만": "돕으야만 ignora a mudança irregular em ㅂ; a forma correta é 도와야만."
+  }
+ },
+ "rather-gi-boda": {
+  "t": "-기보다(는) – em vez de fazer, antes do que",
+  "x": "Acrescente 기보다 diretamente ao radical de um verbo ou adjetivo, qualquer que seja o som final: 쉬다 → 쉬기보다, 놀다 → 놀기보다, 덥다 → 덥기보다. Nomeia a opção que você não prefere, e a oração seguinte nomeia a melhor, muitas vezes com 더 좋다 ou 낫다. Junte 는 para contraste: \"집에서 쉬기보다 운동하는 게 좋아요.\" (Prefiro fazer exercício a descansar em casa.) \"혼자 고민하기보다는 같이 해결해 봅시다.\" (Em vez de se preocupar sozinho, vamos resolver juntos.) Não admite tempo verbal, então não se diz 쉬었기보다. O verbo final carrega o tempo: \"참기보다 말하는 게 나아요.\" (É melhor falar do que se segurar.)",
+  "mw": [
+   "O padrão não admite tempo; use o radical simples 쉬 mais 기보다, nunca 쉬었기보다.",
+   "낫다 é verbo irregular em ㅅ, então antes de 아요 vira 나아요, não 낫아요.",
+   "A opção preferida depois de 기보다 é um sintagma nominal com 는 게: 쉬는 게 좋아요, não 쉴 게 좋아요."
+  ],
+  "ow": {
+   "지보다": "지보다 não é uma terminação coreana; a forma de comparação é o radical mais 기보다.",
+   "는보다": "는보다 não é uma forma válida; use 기보다, ou 는 것보다 com espaço.",
+   "기에": "기에 dá razão ou finalidade, não o contraste 'em vez de' de 기보다.",
+   "기는": "기는 só acrescenta ênfase a um verbo e sozinho não diz 'em vez de'.",
+   "는보다는": "는보다는 não é uma terminação válida; a forma contrastiva é 기보다는.",
+   "지는": "지는 se usa antes de negativa como 지 않다, então não significa 'em vez de'.",
+   "기를": "기를 apenas nominaliza o verbo como objeto e não dá comparação.",
+   "기만": "기만 significa 'só fazer' e não expressa preferência entre duas opções.",
+   "기가": "기가 apenas nominaliza o verbo como sujeito e não dá comparação.",
+   "다보다": "다보다 não é uma forma válida; a forma de comparação junta 기보다 ao radical.",
+   "은보다": "은보다 não é válido com radical de adjetivo; use 기보다 para dizer 'em vez de ser'.",
+   "기에서": "기에서 não é uma terminação verbal válida e não dá o sentido de 'em vez de'.",
+   "기로": "기로 precisa de um verbo como 하다 para significar 'decidir'; não pode significar 'em vez de'.",
+   "지보다는": "지보다는 não é uma terminação coreana; a forma correta é o radical mais 기보다는.",
+   "기만큼은": "기만큼은 significa 'quanto a ser tanto quanto' e não expressa 'em vez de'."
+  }
+ },
+ "rather-than-neun-dagi-boda": {
+  "t": "-(ㄴ/는)다기보다 – mais do que, em vez de dizer que",
+  "x": "Serve para corrigir uma primeira descrição com outra melhor: A + 다기보다, V + ㄴ/는다기보다, N + (이)라기보다. \"똑똑하다기보다 성실해요.\" (Ele é mais esforçado do que inteligente.) \"공부한다기보다 놀고 있었어요.\" (Eu não estava tanto estudando quanto brincando.) \"친구라기보다 가족 같아요.\" (É menos um amigo do que parte da família.) No passado acrescente 았/었: 화가 났다기보다. Depois de substantivo em vogal use 라기보다, em consoante 이라기보다. O 는 é opcional e dá contraste. 기보다 simples significa 'em vez de fazer' e só compara duas ações.",
+  "mw": [
+   "Um adjetivo como 똑똑하다 recebe 다기보다 diretamente, não ㄴ다기보다.",
+   "Um substantivo terminado em vogal como 친구 recebe 라기보다, sem 이.",
+   "Um verbo como 공부하다 recebe ㄴ다기보다 no presente: 공부한다기보다."
+  ],
+  "ow": {
+   "하다기보다": "하다기보다 cabe só a radical de adjetivo; um verbo como 공부하다 precisa da terminação presente ㄴ다기보다.",
+   "한다기보다": "한다기보다 é para verbos; um adjetivo como 똑똑하다 usa 다기보다 simples.",
+   "하라기보다": "하라기보다 seria uma ordem citada, 'mandar alguém fazer', o que não cabe nesta descrição.",
+   "하는다기보다": "하는다기보다 empilha 는 sobre 다; um verbo em 하다 vira 한다기보다 e um adjetivo 하다기보다.",
+   "다기보다": "다기보다 sem 는 cabe só a adjetivos; um verbo de radical em consoante precisa de 는다기보다.",
+   "은다기보다": "은다기보다 não é uma forma; um radical verbal terminado em consoante recebe 는다기보다.",
+   "으라기보다": "으라기보다 seria uma ordem citada, 'mandar alguém ler', o que não cabe nesta descrição.",
+   "이라기보다": "이라기보다 é para substantivos terminados em consoante; um substantivo em vogal como 친구 recebe 라기보다.",
+   "이다기보다": "이다기보다 não é uma forma normal; para substantivos use (이)라기보다.",
+   "라다기보다": "라다기보다 mistura duas terminações; para substantivos use 라기보다 depois de vogal.",
+   "라기보다": "라기보다 é só para substantivos terminados em vogal; um substantivo em consoante como 선생님 precisa de 이라기보다.",
+   "이라다기보다": "이라다기보다 mistura duas terminações; um substantivo terminado em consoante recebe 이라기보다.",
+   "났기보다": "났기보다 muda o sentido para 'em vez de ficar com raiva'; para corrigir uma descrição use 났다기보다.",
+   "나는다기보다": "나는다기보다 está mal formado: 나다 termina em vogal e o passado exige 았/었, logo 났다기보다.",
+   "났는다기보다": "났는다기보다 empilha o passado 았 com o presente 는; a forma passada é simplesmente 났다기보다."
+  }
  }
 }
