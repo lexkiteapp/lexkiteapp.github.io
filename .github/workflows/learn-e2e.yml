@@ -70,7 +70,7 @@ jobs:
       - name: Build dist
         run: |
           npm ci --no-audit --no-fund
-          bash scripts/build-web.sh >/dev/null
+          bash scripts/build-web.sh >build.log 2>&1 || { grep -v -E 'WARNING|│|╵|original key' build.log | tail -40; exit 1; }  # lỗi build hiện đuôi log (không nuốt vào /dev/null)
       - uses: ./.github/actions/playwright-cache
         with: { browsers: '--with-deps chromium' }
       - name: Cài Playwright
