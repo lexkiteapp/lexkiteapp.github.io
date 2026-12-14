@@ -2,6 +2,34 @@
  * Không phải route (không export onRequest…). Các mode: 'translate'|'judge' (dịch/duyệt nghĩa 13 ngôn ngữ), 'xgen'|'xtr'|'xjudge' (lời giải bài luyện, docs/EXPLAIN.md),
  * 'vgen'|'vjudge' (kho kịch bản video ngắn), 'lx*' (mở rộng kho từ 20k, docs/LEXICON.md). build(b) → { sys, user, temp } | null (yêu cầu sai). */
 const NAMES = { en: 'English', vi: 'Vietnamese', es: 'Spanish', pt: 'Brazilian Portuguese', fr: 'French', de: 'German', id: 'Indonesian', th: 'Thai', zh: 'Simplified Chinese', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', ar: 'Arabic', ru: 'Russian', tr: 'Turkish' };
+const SYS_TR = L => `You are a senior bilingual lexicographer writing an English–${L} learner's dictionary (like Oxford/Cambridge bilingual editions).
+For EACH item translate the English headword into ${L} in EXACTLY the sense shown by its part of speech, definition and example.
+Rules: 1–3 short ${L} equivalents separated by "; " (most common first); keep the part of speech (verb → verb, adjective → adjective);
+never translate a different sense or a homonym; no explanations, no romanization, no English unless it is the normal loanword.
+Return ONE JSON object mapping each item's "k" to its ${L} translation.`;
+const SYS_JUDGE = L => `You are a strict native ${L} reviewer of an English–${L} learner's dictionary.
+For EACH item rate how well "tr" translates the English headword in the sense given by pos, def and ex:
+5 = exact natural equivalent; 4 = acceptable; 3 = vague or slightly off; 2 = wrong sense or wrong part of speech; 1 = wrong.
+Return ONE JSON object mapping each item's "k" to an integer 1–5.`;
+
+// ---------- Lời giải bài luyện ----------
+const XGEN = `You are an expert EFL teacher and author of a learner's usage guide (Cambridge/Oxford style). Each item is one multiple-choice gap question:
+"s" = sentence with ___, "ans" = correct option, "alts" = wrong options the learner may pick, "type" = question type, "ctx" = existing notes (may be empty).
+For EACH item write accurate, short, learner-friendly English:
+- "p": the pattern with the answer in [brackets], e.g. "be engaged [in] + N / V-ing", "forgive sb [for] + N / V-ing", "stop + [V-ing]" (≤ 8 words; for word-choice pairs just the collocation frame).
+- "why": ONE sentence (≤ 22 words) explaining WHY the answer is right: fixed collocation / dependent preposition / rule, plus the meaning nuance (e.g. "for" = reason).
+- "wrong": object mapping EVERY string in "alts" to ONE line (≤ 14 words): what that option would mean instead, or that the combination does not exist. Never claim a wrong option is also correct here; if it is grammatical with another meaning, say so.
+- "hook": a tiny memory tip or contrast pair (≤ 14 words), e.g. "apologize for / forgive for / thank for = reason".
+- "ex": 2 new short natural example sentences (≤ 12 words each) using the same pattern, different from "s".
+Put English words being discussed between *asterisks*. No invented facts. Return ONE JSON object mapping each item's "k" to {p, why, wrong, hook, ex}.`;
+const XTR = L => `You are an expert teacher of English for ${L} speakers. Each item has an English explanation of one quiz answer: "why", "hook", "wrong" (option → note).
+Rewrite them in natural, simple ${L} for learners (not word-for-word): keep the meaning exactly, keep every *asterisked* English word unchanged inside asterisks,
+keep the same keys of "wrong", ≤ 30 words per line. If a typical ${L}-speaker mistake explains the error, you may mention it briefly; never invent rules.
+Return ONE JSON object mapping each item's "k" to {why, hook, wrong}.`;
+const XJUDGE = L => `You are a strict senior English teacher and native ${L} reviewer. Each item: quiz sentence "s", correct answer "ans", and an explanation in ${L} ("why", "hook", "wrong": option → note), plus "p" (pattern) and "ex" (examples).
+Rate 1–5: 5 = fully correct English grammar/usage facts, natural ${L}, every wrong-option note is true; 4 = correct with minor style issues; 3 = vague or one doubtful claim; 2 = a factual error (e.g. calls a wrong option correct, wrong meaning, bad example); 1 = wrong or wrong language.
+Return ONE JSON object mapping each item's "k" to an integer 1–5.`;
+
 // ---------- Kho kịch bản video ngắn (scripts/scriptbank/job.mjs, docs/VIDEO-SCALE-PLAN.md §16) ----------
 // 'vgen': soạn ≤ 20 kịch bản/lần.
 // 'vjudge': Llama 3.3 70B (Workers AI) CHỈ chấm điểm – không viết lại. 429 theo mô hình KHÔNG làm khóa nghỉ (kho lời giải vẫn dùng mô hình khác).
@@ -27,6 +55,9 @@ const VJUDGE = `You are a strict senior American English teacher reviewing 20-se
 Return ONE JSON object mapping each "k" to {"s": score, "f": "≤ 12-word reason when score ≤ 3, else empty"}.`;
 const cutV = x => ({ k: cut(x.k, 80), type: cut(x.type, 30), point: cut(x.point, 300), cefr: cut(x.cefr, 4), diff: cut(x.diff, 8), hook_type: cut(x.hook_type, 20), topic: cut(x.topic, 20), facts: cut(JSON.stringify(x.facts || {}), 900) });
 const cutJ = x => ({ k: cut(x.k, 80), type: cut(x.type, 30), point: cut(x.point, 200), facts: cut(x.facts, 400), hook: cut(x.hook, 60), wrong: cut(x.wrong, 160), right: cut(x.right, 160), why: cut(x.why, 120), ex: (Array.isArray(x.ex) ? x.ex : []).slice(0, 2).map(e => cut(e, 140)), memory: cut(x.memory, 120), quiz: { q: cut(x.quiz && x.quiz.q, 160), options: ((x.quiz && x.quiz.options) || []).slice(0, 4).map(o => cut(o, 60)), answer: +(x.quiz && x.quiz.answer) || 0, explain: cut(x.quiz && x.quiz.explain, 140) }, lines: cut((x.lines || []).map(l => l.say || l).join(' / '), 700) });
+
+// ---------- Mở rộng kho từ 20k (scripts/lexicon/expand/job.mjs, docs/LEXICON.md §Mở rộng) ----------
+// 'lxgen': soạn mục từ từ nghĩa WordNet · 'lxtr': dịch ≤ 10 mục × 13 ngôn ngữ · 'lxjudge': duyệt (CI chọn model qua scripts/lib/ai-pool.mjs).
 export const LX_LANGS = ['es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 // Prompt v3 (pilot 7 run 40080605181 soát tay 19/25: lệch nghĩa prop/tweet, vi sai palm, viết tắt sec, CEFR assault): KHÓA NGHĨA + câu hỏi giám khảo sense/cefr/vi/bad.
 // Prompt v2 (pilot 40077853589: 104/500 đạt; ~100 trượt dịch/dịch ngược, 32 trượt giám khảo – xem docs/LEXICON.md §Mở rộng 20k / Pilot 5).
@@ -106,7 +137,6 @@ const arr = (a, n, m) => (Array.isArray(a) ? a : []).slice(0, n).map(e => cut(e,
 const cutL = x => ({ ...(Array.isArray(x.senses) ? { senses: arr(x.senses, 12, 260) } : {}), ...(x.probes && typeof x.probes === 'object' ? { probes: Object.fromEntries(Object.entries(x.probes).slice(0, 24).map(([i, t]) => [cut(i, 12), cut(t, 220)])) } : {}), ...(x.wk ? { wk: cut(x.wk, 300) } : {}), k: cut(x.k, 60), w: cut(x.w, 60), pos: cut(x.pos, 8), gloss: cut(x.gloss, 300), lemmas: arr(x.lemmas, 4, 40), wnex: arr(x.wnex, 2, 160), cefr: cut(x.cefr, 3), lex: cut(x.lex, 30), ...(Array.isArray(x.vi_wikt) && x.vi_wikt.length ? { vi_wikt: arr(x.vi_wikt, 8, 90) } : {}), topics: (Array.isArray(x.topics) ? x.topics : []).slice(0, 60).map(t => cut(t, 24)),
   def: cut(x.def, 200), ex: (Array.isArray(x.ex) ? x.ex : []).slice(0, 2).map(e => cut(e, 200)), col: (Array.isArray(x.col) ? x.col : []).slice(0, 3).map(e => cut(e, 60)), syn: (Array.isArray(x.syn) ? x.syn : []).slice(0, 3).map(e => cut(e, 40)),
   vi: cut(x.vi, 120), note_vi: cut(x.note_vi, 200), cand: arr(x.cand, 10, 220), ts: arr(x.ts, 8, 120), cols: arr(x.cols, 8, 60), fix: cut(x.fix, 200), need: arr(x.need, 14, 3).filter(l => l === 'vi' || LX_LANGS.includes(l)), n: Math.max(1, Math.min(2, +x.n || 2)), avoid: arr(x.avoid, 2, 220), tr: Object.fromEntries(Object.entries(x.tr && typeof x.tr === 'object' ? x.tr : {}).filter(([l]) => LX_LANGS.includes(l)).map(([l, v]) => [l, cut(v, 100)])) });
-const parseJSON = t => { try { const m = String(t || '').match(/\{[\s\S]*\}/); return m ? JSON.parse(m[0]) : null; } catch (e) { return null; } };
 const cut = (v, n) => String(v == null ? '' : v).slice(0, n);
 const cleanX = x => ({ k: cut(x.k, 120), type: cut(x.type, 40), s: cut(x.s, 300), ans: cut(x.ans, 80), alts: (Array.isArray(x.alts) ? x.alts : []).slice(0, 8).map(a => cut(a, 160)), ctx: cut(x.ctx, 600),
   ...(x.p ? { p: cut(x.p, 120) } : {}), ...(x.why ? { why: cut(x.why, 400), hook: cut(x.hook, 300), wrong: Object.fromEntries(Object.entries(x.wrong || {}).slice(0, 8).map(([a, v]) => [cut(a, 160), cut(v, 300)])) } : {}), ...(Array.isArray(x.ex) ? { ex: x.ex.slice(0, 2).map(e => cut(e, 200)) } : {}) });
