@@ -1,0 +1,533 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N1",
+ "batch": 5,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N1-5-n1-e1-1",
+   "ja-N1-5-n1-e2-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n1-e1",
+   "type": "short",
+   "text": "しかし自分の中にいる極端なエゴイストに言わせれば、自分にとっては先生が俳句がうまかろうが、まずかろうが、英文学に通じていようがいまいが、そんな事はどうでもよかった。いわんや先生が大文豪になろうがなるまいが、そんなことは問題にも何もならなかった。むしろ先生がいつまでも名もないただの学校の先生であってくれたほうがよかったではないかというような気がするくらいである。先生が大家にならなかったら少なくももっと長生きをされたであろうという気がするのである。",
+   "src": {
+    "kind": "aozora",
+    "work": "夏目漱石先生の追憶",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2472.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 30–30 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e1-1",
+     "section": "read",
+     "type": "short",
+     "q": "この文章から読み取れる、筆者の先生に対する気持ちとして最も適当なものはどれか。",
+     "options": [
+      "先生の俳句や英文学の才能を高く評価し、大文豪になることを心から願っている",
+      "先生が有名になることは、弟子である自分にとっても誇らしいことだと感じている",
+      "先生の業績の価値は認めつつも、それを世間に広めようとは思っていない",
+      "先生が名声を得るより、平凡な教師のまま長く生きていてほしかったと思っている"
+     ],
+     "answer": 3,
+     "evidence": "むしろ先生がいつまでも名もないただの学校の先生であってくれたほうがよかった",
+     "why": {
+      "en": "(4) The author wishes the teacher had stayed an obscure schoolteacher and lived longer, not become famous: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "vi": "(4) Tác giả mong thầy mãi là một thầy giáo vô danh và sống lâu hơn, chứ không phải nổi tiếng: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "es": "(4) El autor preferiría que el maestro siguiera siendo un profesor anónimo y viviera más, en vez de ser famoso: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "pt": "(4) O autor preferia que o mestre continuasse um professor anônimo e vivesse mais, em vez de ficar famoso: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "fr": "(4) L'auteur aurait préféré que le maître reste un simple professeur inconnu et vive plus longtemps : 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "de": "(4) Der Autor wünscht sich, der Lehrer wäre ein unbekannter Schullehrer geblieben und älter geworden: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "id": "(4) Penulis berharap sang guru tetap menjadi guru sekolah biasa yang tak dikenal dan berumur panjang: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "th": "(4) ผู้เขียนอยากให้อาจารย์เป็นครูธรรมดาที่ไม่มีชื่อเสียงตลอดไปและมีอายุยืนกว่านี้: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "zh": "(4) 作者希望老师一直只是个默默无闻的普通教师、活得更久，而不是成名：「いつまでも名もないただの学校の先生であってくれたほうがよかった」。",
+      "ja": "(4) 筆者は先生が有名になるより、無名の教師のまま長生きしてほしいと願っている。「いつまでも名もないただの学校の先生であってくれたほうがよかった」が根拠。",
+      "ko": "(4) 필자는 선생님이 유명해지기보다 무명의 평범한 교사로 오래 사시길 바란다: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "hi": "(4) लेखक चाहता है कि गुरु प्रसिद्ध होने के बजाय अनजान साधारण शिक्षक रहकर लंबा जीवन जिएँ: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "ar": "(4) يتمنى الكاتب لو بقي الأستاذ معلمًا مجهولًا عاديًا وعاش أطول بدل أن يشتهر: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "ru": "(4) Автор предпочёл бы, чтобы учитель остался безвестным школьным преподавателем и жил дольше: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」.",
+      "tr": "(4) Yazar, hocanın ünlü olmaktansa sıradan, adsız bir öğretmen kalıp daha uzun yaşamasını istiyor: 「いつまでも名もないただの学校の先生であってくれたほうがよかった」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e2",
+   "type": "short",
+   "text": "もう少し実用を離れた知識でもわれわれは時に自分の畑違いの事で一通りのことを心得ておきたい場合がある。書物を読めばいいとしたところで第一どういう本を読んでいいのかそれが分らない。そういう場合にもし百貨店で買物の節に軽便安直な知識を購入出来れば工合がいい。たとえば相対性原理とはどんな事か、マルキシズムとは何か、バロック芸術とは何、ベースボールとは何、ジャズとは何、そういうことが望みのままに早分りがすれば甚だ便利であり、また時代に適応する所以であるかもしれない。",
+   "notes": [
+    {
+     "w": "購入",
+     "r": "こうにゅう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "夏",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42230.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 8–8 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e2-1",
+     "section": "read",
+     "type": "short",
+     "q": "百貨店で手軽な知識が買えるようになることを、筆者はどう考えているか。",
+     "options": [
+      "知識を安易に買えるようになれば、人々が書物を読まなくなり、望ましくない",
+      "実用に役立つ知識に限って売られるなら、百貨店で買うのも悪くない",
+      "畑違いの知識こそ、時間をかけて書物から順序立てて学ぶべきだ",
+      "専門外の知識が早分りできる売り場は、便利で時代にも合うかもしれない"
+     ],
+     "answer": 3,
+     "evidence": "甚だ便利であり、また時代に適応する所以であるかもしれない",
+     "why": {
+      "en": "(4) The author says quick, easy knowledge outside one's field would be very convenient and may suit the times: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "vi": "(4) Tác giả cho rằng kiến thức nhanh gọn ngoài chuyên môn rất tiện và có thể hợp thời đại: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "es": "(4) El autor dice que obtener rápido conocimientos ajenos a su campo sería muy cómodo y quizá acorde a la época: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "pt": "(4) O autor diz que obter rapidamente conhecimentos fora da sua área seria muito conveniente e talvez adequado à época: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "fr": "(4) L'auteur juge très pratique d'acquérir vite des connaissances hors de son domaine, et peut-être conforme à l'époque : 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "de": "(4) Der Autor hält schnelles Wissen außerhalb des eigenen Fachs für sehr praktisch und vielleicht zeitgemäß: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "id": "(4) Penulis menyebut pengetahuan cepat di luar bidangnya sangat praktis dan mungkin sesuai zaman: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "th": "(4) ผู้เขียนว่าความรู้นอกสาขาที่เข้าใจได้เร็วนั้นสะดวกมาก และอาจเข้ากับยุคสมัย: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "zh": "(4) 作者认为能快速获得专业以外的知识十分方便，或许也顺应时代：「甚だ便利であり、また時代に適応する所以であるかもしれない」。",
+      "ja": "(4) 畑違いの知識を手軽に早分りできることを、筆者は便利で時代にも合うかもしれないと見ている。根拠は「甚だ便利であり、また時代に適応する所以であるかもしれない」。",
+      "ko": "(4) 필자는 전공 밖 지식을 빠르게 얻는 것이 매우 편리하고 시대에 맞을지도 모른다고 본다: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "hi": "(4) लेखक के अनुसार अपने क्षेत्र से बाहर का ज्ञान जल्दी पाना बहुत सुविधाजनक है और शायद समय के अनुरूप भी: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "ar": "(4) يرى الكاتب أن الحصول السريع على معرفة خارج تخصصه مريح جدًا وربما يلائم العصر: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "ru": "(4) Автор считает, что быстро получать знания вне своей области очень удобно и, возможно, отвечает духу времени: 「甚だ便利であり、また時代に適応する所以であるかもしれない」.",
+      "tr": "(4) Yazar, alanı dışındaki bilgiye çabucak ulaşmayı çok kullanışlı ve belki çağa uygun bulur: 「甚だ便利であり、また時代に適応する所以であるかもしれない」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e3",
+   "type": "short",
+   "text": "いったい私にとっては笑うべき事と笑う事とはどうもうまく一致しなかった。たとえば村の名物になっている痴呆の男が往来でいろいろのおかしい芸当や身ぶりをするのを見ていても、少しも笑いたくならなかった。むしろ不快な悲しいような心持ちがした。酒宴の席などでいろいろ滑稽な隠し芸などをやって笑い興じているのを見ると、むしろ恐ろしいような物すごいような気がするばかりで、とてもいっしょになって笑う気になれなかった。もっともこれは単にペシミストの傾向と言ってしまえば、別に問題にはならないかもしれないが。",
+   "src": {
+    "kind": "aozora",
+    "work": "笑い",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2443.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 18–18 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e3-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者の笑いに対する感じ方として、最も適切なものはどれか。",
+     "options": [
+      "世間で滑稽とされる場面でも、不快さや恐ろしさが先に立って笑えなかった",
+      "人前で声を出して笑うことを、品のない振る舞いだと考えて慎んでいた",
+      "滑稽な芸を見ても、自分には到底まねできないという劣等感が先に立った",
+      "周りの人々が笑わないので、その場の空気に合わせて自分も笑わずにいた"
+     ],
+     "answer": 0,
+     "evidence": "むしろ不快な悲しいような心持ちがした",
+     "why": {
+      "en": "(1) Even at what others find funny, the author felt discomfort and fear, not laughter: 「むしろ不快な悲しいような心持ちがした」.",
+      "vi": "(1) Trước cảnh người đời cho là buồn cười, tác giả thấy khó chịu và sợ hãi chứ không cười: 「むしろ不快な悲しいような心持ちがした」.",
+      "es": "(1) Ante lo que otros hallan gracioso, el autor sentía malestar y temor, no risa: 「むしろ不快な悲しいような心持ちがした」.",
+      "pt": "(1) Diante do que os outros acham engraçado, o autor sentia mal-estar e medo, não riso: 「むしろ不快な悲しいような心持ちがした」.",
+      "fr": "(1) Devant ce que les autres trouvent drôle, l'auteur ressentait malaise et effroi, pas l'envie de rire : 「むしろ不快な悲しいような心持ちがした」.",
+      "de": "(1) Bei dem, was andere komisch finden, empfand der Autor Unbehagen und Furcht statt Lachlust: 「むしろ不快な悲しいような心持ちがした」.",
+      "id": "(1) Pada hal yang dianggap lucu orang lain, penulis merasa tidak nyaman dan takut, bukan tertawa: 「むしろ不快な悲しいような心持ちがした」.",
+      "th": "(1) กับสิ่งที่คนอื่นว่าตลก ผู้เขียนรู้สึกอึดอัดและหวาดกลัวมากกว่าจะหัวเราะ: 「むしろ不快な悲しいような心持ちがした」.",
+      "zh": "(1) 面对旁人觉得可笑的场面，作者感到的是不快与恐惧而非笑意：「むしろ不快な悲しいような心持ちがした」。",
+      "ja": "(1) 世間が滑稽とする場面でも、筆者は不快さや恐ろしさを感じ笑えなかった。「むしろ不快な悲しいような心持ちがした」が根拠。",
+      "ko": "(1) 남들이 우스꽝스럽다 여기는 장면에서도 필자는 웃음 대신 불쾌함과 두려움을 느꼈다: 「むしろ不快な悲しいような心持ちがした」.",
+      "hi": "(1) जिस बात को लोग हास्यपूर्ण मानते हैं, उस पर लेखक को हँसी नहीं, अप्रियता और भय महसूस होता था: 「むしろ不快な悲しいような心持ちがした」.",
+      "ar": "(1) أمام ما يراه الناس مضحكًا شعر الكاتب بالضيق والخوف لا بالرغبة في الضحك: 「むしろ不快な悲しいような心持ちがした」.",
+      "ru": "(1) Там, где другим смешно, автору было неприятно и страшно, а не смешно: 「むしろ不快な悲しいような心持ちがした」.",
+      "tr": "(1) Başkalarının komik bulduğu şeylerde yazar gülmek yerine tedirginlik ve korku duyuyordu: 「むしろ不快な悲しいような心持ちがした」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e4",
+   "type": "short",
+   "text": "音的主題に最も単調な太鼓が選ばれ、そうしてそれがこれほどに成効しているということはわれわれに何事かを暗示する。元来有声映画はもちろん音楽ではない。われわれは聴覚と視覚を同時に働かせる事を要求される。この場合にもしあまりに複雑な、それ自身の存在を強く主張するような音楽を持ち込んだとしたらどうであろう。おそらくわれわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまうか、あるいはかえって音楽のほうがわれわれの注意の圏外を上すべりにすべり越してしまうことになりはしないか。ともかくもこれは発声映画製作者に一つの問題を提出するものであろう。",
+   "notes": [
+    {
+     "w": "圏外",
+     "r": "けんがい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "映画雑感（Ⅰ）",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2467.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 20–20 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e4-1",
+     "section": "read",
+     "type": "short",
+     "q": "複雑で存在を強く主張する音楽を有声映画に持ち込んだ場合、筆者はどうなると懸念しているか。",
+     "options": [
+      "音楽が複雑になるほど製作費がかさみ、映画の完成が遅れてしまう。",
+      "音楽が注意を奪って映像が見えなくなるか、逆に音楽が聞き流されてしまう。",
+      "観客が単調な太鼓の音に飽きて、映画そのものを見なくなってしまう。",
+      "聴覚と視覚の両方が鍛えられ、観客が音楽を映画から切り離して楽しむ。"
+     ],
+     "answer": 1,
+     "evidence": "われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう",
+     "why": {
+      "en": "(2) Loud, complex music would absorb attention so that the visuals vanish, or be skimmed past: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "vi": "(2) Nhạc phức tạp, phô trương sẽ hút sự chú ý khiến hình ảnh biến mất, hoặc bị nghe lướt qua: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "es": "(2) Una música compleja y llamativa absorbería la atención y la imagen desaparecería, o pasaría sin ser notada: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "pt": "(2) Uma música complexa e marcante absorveria a atenção e a imagem sumiria, ou passaria despercebida: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "fr": "(2) Une musique complexe et envahissante absorberait l'attention et l'image disparaîtrait, ou elle serait survolée : 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "de": "(2) Aufdringliche, komplexe Musik würde die Aufmerksamkeit aufsaugen, sodass das Bild verschwindet, oder überhört: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "id": "(2) Musik rumit yang menonjol akan menyerap perhatian hingga gambar lenyap, atau justru terlewat begitu saja: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "th": "(2) ดนตรีซับซ้อนที่เด่นเกินไปจะดูดความสนใจจนภาพหายไป หรือไม่ก็ถูกฟังผ่านๆ: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "zh": "(2) 复杂而张扬的音乐会吸走注意力使画面消失，或反而被听而不闻：「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」。",
+      "ja": "(2) 複雑で主張の強い音楽は注意を吸収して映像を消すか、聞き流されてしまうと述べる：「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」。",
+      "ko": "(2) 복잡하고 자기주장이 강한 음악은 주의를 흡수해 영상이 사라지거나 흘려듣게 된다: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "hi": "(2) जटिल और हावी संगीत ध्यान सोख लेगा जिससे दृश्य ओझल हो जाएगा, या वह अनसुना रह जाएगा: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "ar": "(2) الموسيقى المعقدة البارزة تمتص الانتباه فتختفي الصورة، أو تُسمع عرَضًا: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "ru": "(2) Сложная, навязчивая музыка поглотит внимание, и изображение исчезнет, либо её пропустят мимо ушей: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」.",
+      "tr": "(2) Karmaşık, öne çıkan müzik dikkati emer ve görüntü kaybolur, ya da müzik kulak ardı edilir: 「われわれの注意はその音楽のほうに吸収されて視覚のほうが消えてしまう」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e5",
+   "type": "short",
+   "text": "もう四、五日余裕があれば、私も、いろいろと思案し、工夫をこらして、これを、なんとか一つの物語にまとめあげて、お目にかけるのだが、きょうは、すでに三月二日である。この雑誌は、三月十日前後に発売されるらしいのだから、きょうあたりは、それこそぎりぎりの締切日なのであろう。私は、きょうは、どんなことがあっても、この原稿を印刷所へ、とどけなければいけない。そう約束したのである。こんな、苦しい思いをするのも、つまりは日常の怠惰の故である。こんなことでは、たしかにいけない。覚悟ばかりは、たいへんでも、今までみたいに怠けていたんじゃ、ろくな小説家になれない。",
+   "notes": [
+    {
+     "w": "怠惰",
+     "r": "たいだ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "懶惰の歌留多",
+    "author": "太宰治",
+    "died": 1948,
+    "url": "https://www.aozora.gr.jp/cards/000035/card279.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 90–90 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e5-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が原稿の締切間際に「こんな、苦しい思いをする」のは、何が原因だと述べているか。",
+     "options": [
+      "ふだんから怠けがちで、仕事を先へ先へと延ばしてきたこと",
+      "雑誌の発売日が急に早まり、準備の時間が足りなくなったこと",
+      "物語にまとめあげるだけの文才が、もともと自分に欠けていること",
+      "印刷所との約束を、編集者が一方的に変更してしまったこと"
+     ],
+     "answer": 0,
+     "evidence": "つまりは日常の怠惰の故である",
+     "why": {
+      "en": "(1) The author says his anguish stems from everyday idleness: 「つまりは日常の怠惰の故である」. Not the deadline itself or lack of talent.",
+      "vi": "(1) Tác giả cho rằng nỗi khổ này là do thói lười biếng thường ngày: 「つまりは日常の怠惰の故である」. Không phải do hạn chót hay thiếu tài năng.",
+      "es": "(1) El autor atribuye su apuro a la pereza cotidiana: 「つまりは日常の怠惰の故である」. No al plazo en sí ni a la falta de talento.",
+      "pt": "(1) O autor atribui o seu sofrimento à preguiça do dia a dia: 「つまりは日常の怠惰の故である」. Não ao prazo em si nem à falta de talento.",
+      "fr": "(1) L'auteur attribue son tourment à sa paresse quotidienne : 「つまりは日常の怠惰の故である」. Ni l'échéance elle-même ni un manque de talent.",
+      "de": "(1) Der Autor führt seine Qual auf die alltägliche Trägheit zurück: 「つまりは日常の怠惰の故である」. Nicht auf die Frist selbst oder fehlendes Talent.",
+      "id": "(1) Penulis menyebut penderitaannya berasal dari kemalasan sehari-hari: 「つまりは日常の怠惰の故である」. Bukan karena tenggat itu sendiri atau kurang bakat.",
+      "th": "(1) ผู้เขียนระบุว่าความทุกข์นี้เกิดจากความเกียจคร้านในชีวิตประจำวัน: 「つまりは日常の怠惰の故である」 ไม่ใช่เพราะเส้นตายหรือขาดพรสวรรค์",
+      "zh": "(1) 作者认为自己如此痛苦，归根结底是平日的懒惰：「つまりは日常の怠惰の故である」。并非截稿日本身或缺乏才能。",
+      "ja": "(1) 筆者は苦しい思いをするのは日ごろの怠けのせいだと述べる。「つまりは日常の怠惰の故である」が根拠。締切自体や才能不足が原因ではない。",
+      "ko": "(1) 필자는 괴로운 이유가 평소의 게으름 때문이라고 말한다: 「つまりは日常の怠惰の故である」. 마감 자체나 재능 부족 탓이 아니다.",
+      "hi": "(1) लेखक अपनी परेशानी का कारण रोज़मर्रा की काहिली बताता है: 「つまりは日常の怠惰の故である」. कारण स्वयं समय-सीमा या प्रतिभा की कमी नहीं है।",
+      "ar": "(1) يرجع الكاتب معاناته إلى كسله المعتاد: 「つまりは日常の怠惰の故である」. وليس إلى الموعد النهائي نفسه ولا إلى قلة الموهبة.",
+      "ru": "(1) Автор объясняет свои мучения повседневной ленью: 「つまりは日常の怠惰の故である」. Причина не в самом сроке и не в недостатке таланта.",
+      "tr": "(1) Yazar çektiği sıkıntıyı günlük tembelliğine bağlar: 「つまりは日常の怠惰の故である」. Sebep son tarihin kendisi ya da yetenek eksikliği değil."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e6",
+   "type": "short",
+   "text": "という情無い結果になるかも知れない。けれども、私には、その役人のヘラヘラ笑いが気にいらなかったのだ。ご自分の言う事に確信の無い証拠だ。ごまかしている証拠だ。いい加減を言っている証拠だ。もしあの、ヘラヘラ笑いの答弁が、官僚の実体だとしたなら、官僚というものは、たしかに悪いものだ。あまりに、なめている。世の中を、なめ過ぎている。私はラジオを聞きながら、その役人の家に放火してやりたいくらいの極度の憎悪を感じたのである。",
+   "notes": [
+    {
+     "w": "証拠",
+     "r": "しょうこ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "家庭の幸福",
+    "author": "太宰治",
+    "died": 1948,
+    "url": "https://www.aozora.gr.jp/cards/000035/card282.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 39–39 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e6-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者がその役人のヘラヘラ笑いを気にいらなかったのは、なぜか。",
+     "options": [
+      "答弁の内容が事実と違っていて、嘘を重ねているのが明らかだったから",
+      "国民を見下し、わざと難しい言葉で質問をはぐらかしていたから",
+      "笑い方から、自分の言うことに自信がなく、ごまかしていると感じたから",
+      "ラジオの音声が悪く、答弁の趣旨が正しく聞き取れなかったから"
+     ],
+     "answer": 2,
+     "evidence": "ご自分の言う事に確信の無い証拠だ",
+     "why": {
+      "en": "(3) The official's smirk signals he lacks conviction in his own words and is evading: 「ご自分の言う事に確信の無い証拠だ」.",
+      "vi": "(3) Nụ cười cợt của viên chức cho thấy ông ta không tin vào lời mình và đang lảng tránh: 「ご自分の言う事に確信の無い証拠だ」.",
+      "es": "(3) La sonrisa burlona del funcionario muestra que no cree en lo que dice y elude la cuestión: 「ご自分の言う事に確信の無い証拠だ」.",
+      "pt": "(3) O sorriso debochado do funcionário mostra que ele não crê no que diz e está enrolando: 「ご自分の言う事に確信の無い証拠だ」.",
+      "fr": "(3) Le sourire narquois du fonctionnaire montre qu'il ne croit pas à ses propres mots et esquive : 「ご自分の言う事に確信の無い証拠だ」.",
+      "de": "(3) Das Grinsen des Beamten zeigt, dass er seinen eigenen Worten nicht traut und ausweicht: 「ご自分の言う事に確信の無い証拠だ」.",
+      "id": "(3) Senyum sinis pejabat itu menandakan ia tak yakin pada ucapannya sendiri dan berkelit: 「ご自分の言う事に確信の無い証拠だ」.",
+      "th": "(3) รอยยิ้มเยาะของเจ้าหน้าที่แสดงว่าเขาไม่มั่นใจในคำพูดของตนและกำลังเลี่ยง: 「ご自分の言う事に確信の無い証拠だ」.",
+      "zh": "(3) 官员的嬉笑表明他对自己的话没有把握，在含糊搪塞：「ご自分の言う事に確信の無い証拠だ」。",
+      "ja": "(3) 役人のヘラヘラ笑いは、自分の言葉に自信がなくごまかしている証拠だと語り手は見ている。「ご自分の言う事に確信の無い証拠だ」が根拠。",
+      "ko": "(3) 관리의 실실 웃음은 자기 말에 확신이 없고 얼버무리고 있다는 증거로 보인다: 「ご自分の言う事に確信の無い証拠だ」.",
+      "hi": "(3) अधिकारी की खिल्ली उड़ाती हँसी दिखाती है कि उसे अपनी बात पर विश्वास नहीं और वह टालमटोल कर रहा है: 「ご自分の言う事に確信の無い証拠だ」.",
+      "ar": "(3) ضحكة الموظف الساخرة تدل على أنه غير واثق من كلامه ويتهرب: 「ご自分の言う事に確信の無い証拠だ」.",
+      "ru": "(3) Ухмылка чиновника показывает, что он не уверен в своих словах и увиливает: 「ご自分の言う事に確信の無い証拠だ」.",
+      "tr": "(3) Memurun alaycı gülüşü, kendi sözüne güvenmediğini ve geçiştirdiğini gösterir: 「ご自分の言う事に確信の無い証拠だ」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e7",
+   "type": "short",
+   "text": "敬太郎は何気ない振をして、往来へ射す光を横切ったまま、黒い小路を一丁ばかり先へ歩いた。そうしてその小路の尽きる坂下からまた黒い人となって、自分の影法師を自分の身体の中へ畳み込んだようにひっそりと明るい門口まで帰って来た。それからその門を潜った。時々来た事があるので、彼はこの家の勝手をほぼ承知していた。下には客を通す部屋がなくって、二階と三階だけで用を弁じているが、よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから、上って右の奥か、左の横にある広間を覗けば、大抵二人の席が見えるに違ない、もしそこにいなかったら表の方の細長い室まで開けてやろうぐらいの考で、階段を上りかけると、白服の給仕が彼を案内すべく上り口に立っているのに気がついた。",
+   "notes": [
+    {
+     "w": "敬太郎",
+     "r": "けいたろう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "彼岸過迄",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card765.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 350–350 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e7-1",
+     "section": "read",
+     "type": "short",
+     "q": "敬太郎が二階の広間などを覗けば二人の席が見えるはずだと考えたのは、なぜか。",
+     "options": [
+      "二階の広間に二人がいつも座ると、給仕から前もって聞かされていたから",
+      "三階は混雑時にしか使われず、大抵は二階で足りることを以前の来店で知っていたから",
+      "門口に立っていた白服の給仕が、二人は二階にいると案内してくれたから",
+      "一階には客を通す部屋がなく、二人が上がっていくのを見届けていたから"
+     ],
+     "answer": 1,
+     "evidence": "よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから",
+     "why": {
+      "en": "(2) He knew from past visits that the third floor is used only when very crowded: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, so he expected the pair on the second floor.",
+      "vi": "(2) Qua những lần đến trước, anh biết tầng ba chỉ dùng khi rất đông: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, nên đoán hai người ở tầng hai.",
+      "es": "(2) Por visitas anteriores sabía que el tercer piso solo se usa si hay mucha gente: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, así que esperaba verlos en el segundo.",
+      "pt": "(2) Por visitas anteriores sabia que o terceiro andar só é usado quando está muito cheio: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, logo esperava achá-los no segundo.",
+      "fr": "(2) Par ses visites passées, il savait que le troisième étage n'est utilisé qu'en cas de grande affluence : 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, donc il les cherchait au deuxième.",
+      "de": "(2) Von früheren Besuchen wusste er, dass das dritte Stockwerk nur bei großem Andrang genutzt wird: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, also suchte er die beiden im zweiten.",
+      "id": "(2) Dari kunjungan sebelumnya ia tahu lantai tiga hanya dipakai saat sangat ramai: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, jadi ia mengira keduanya di lantai dua.",
+      "th": "(2) จากการมาครั้งก่อนเขารู้ว่าชั้นสามใช้เมื่อคนแน่นมากเท่านั้น: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」 จึงคาดว่าสองคนนั้นอยู่ชั้นสอง",
+      "zh": "(2) 他以前来过，知道三楼只在非常拥挤时才用：「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」，因此预计两人在二楼。",
+      "ja": "(2) 以前の来店で、三階は混雑時だけで大抵二階で済むと知っていた。「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」が根拠。",
+      "ko": "(2) 이전 방문으로 3층은 매우 붐빌 때만 쓰는 줄 알았다: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, 그래서 두 사람이 2층에 있다고 예상했다.",
+      "hi": "(2) पिछली बार आने से वह जानता था कि तीसरी मंज़िल बहुत भीड़ होने पर ही खुलती है: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, इसलिए दोनों दूसरी मंज़िल पर होंगे।",
+      "ar": "(2) عرف من زياراته السابقة أن الطابق الثالث لا يُستخدم إلا عند الزحام الشديد: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」، فتوقع وجودهما في الثاني.",
+      "ru": "(2) По прежним визитам он знал, что третий этаж используют лишь при большом наплыве: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, поэтому ждал их на втором.",
+      "tr": "(2) Önceki ziyaretlerinden üçüncü katın yalnızca çok kalabalıkken kullanıldığını biliyordu: 「よほど込み合わなければ三階へは案内しない、大抵は二階で済むのだから」, bu yüzden ikisini ikinci katta bekledi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e8",
+   "type": "short",
+   "text": "こんな簡単な質問さえ姉には判然答えられなかった。健三は少し的が外れた。けれども自分の方から進んで島田の現在の居所を突き留めようとまでは思っていなかったので、大した失望も感じなかった。彼はこの場合まだそれほどの手数を尽す必要がないと信じていた。たとい尽すにしたところで、一種の好奇心を満足するに過ぎないとも考えていた。その上今の彼はこういう好奇心を軽蔑しなければならなかった。彼の時間はそんな事に使用するには余りに高価すぎた。",
+   "src": {
+    "kind": "aozora",
+    "work": "道草",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card783.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 121–121 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e8-1",
+     "section": "read",
+     "type": "short",
+     "q": "健三が島田の居所を自分から突き留めようとしなかったのは、なぜか。",
+     "options": [
+      "姉の曖昧な返事に腹を立て、島田との関わりを完全に断ちたかったから",
+      "居所を知っても好奇心を満たすだけで、そんな事に時間を割く余裕もないと考えたから",
+      "島田の居所はすでに他の親類から聞いて、おおよそ見当がついていたから",
+      "島田に会うことが恐ろしく、現実と向き合うのを先延ばしにしたかったから"
+     ],
+     "answer": 1,
+     "evidence": "一種の好奇心を満足するに過ぎないとも考えていた",
+     "why": {
+      "en": "(2) He thought finding Shimada would merely satisfy curiosity, and his time was too valuable for it: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "vi": "(2) Anh cho rằng tìm Shimada chỉ thỏa mãn tò mò, mà thời gian của anh quá quý để phí vào đó: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "es": "(2) Pensaba que dar con Shimada solo saciaría la curiosidad y su tiempo era demasiado valioso: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "pt": "(2) Achava que encontrar Shimada só satisfaria a curiosidade e que seu tempo era valioso demais: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "fr": "(2) Il pensait que retrouver Shimada ne ferait que satisfaire sa curiosité, et son temps était trop précieux : 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "de": "(2) Er hielt die Suche nach Shimada für bloße Neugier, und seine Zeit war dafür zu kostbar: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "id": "(2) Ia menganggap mencari Shimada hanya memuaskan rasa ingin tahu, dan waktunya terlalu berharga: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "th": "(2) เขาคิดว่าการหาที่อยู่ชิมาดะเป็นแค่สนองความอยากรู้ และเวลาของเขามีค่าเกินกว่าจะเสียไป: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "zh": "(2) 他认为找到岛田只是满足好奇心，而自己的时间太宝贵，不值得花在这上面：「一種の好奇心を満足するに過ぎないとも考えていた」。",
+      "ja": "(2) 居所を突き止めても好奇心を満たすだけで、時間も惜しいと考えていた。「一種の好奇心を満足するに過ぎないとも考えていた」が根拠。",
+      "ko": "(2) 시마다의 거처를 알아내도 호기심을 채울 뿐이고 그의 시간은 너무 귀했다: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "hi": "(2) उसे लगा कि शिमादा का पता लगाना बस जिज्ञासा शांत करना है, और उसका समय बहुत कीमती था: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "ar": "(2) رأى أن معرفة مكان شيمادا مجرد إشباع للفضول، وأن وقته أثمن من ذلك: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "ru": "(2) Он считал, что поиски Симады лишь удовлетворят любопытство, а его время слишком дорого: 「一種の好奇心を満足するに過ぎないとも考えていた」.",
+      "tr": "(2) Shimada'yı bulmanın yalnızca merakı gidereceğini, vaktinin ise buna harcanamayacak kadar değerli olduğunu düşündü: 「一種の好奇心を満足するに過ぎないとも考えていた」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e9",
+   "type": "short",
+   "text": "南部の紫紺染は、昔は大へん名高いものだったそうですが、明治になってからは、西洋からやすいアニリン色素がどんどんはいって来ましたので、一向はやらなくなってしまいました。それが、ごくちかごろ、またさわぎ出されました。けれどもなにぶん、しばらくすたれていたものですから、製法も染方も一向わかりませんでした。そこで県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました。そしてとうとう、すっかり昔のようないいものが出来るようになって、東京大博覧会へも出ましたし、二等賞も取りました。ここまでは、大てい誰でも知っています。新聞にも毎日出ていました。",
+   "notes": [
+    {
+     "w": "県工業会",
+     "r": "けんこうぎょうかい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "紫紺染について",
+    "author": "宮沢賢治",
+    "died": 1933,
+    "url": "https://www.aozora.gr.jp/cards/000081/card1937.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 3–3 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e9-1",
+     "section": "read",
+     "type": "short",
+     "q": "紫紺染がふたたび評判になったのは、どのような取り組みの結果か。",
+     "options": [
+      "県工業会の役員や学校の教師が、失われていた製法を調べ直して再現に成功したから",
+      "西洋から入った安い染料を使って、昔よりも手軽に製品を作れるようになったから",
+      "東京の博覧会で賞を取った商人が、新しい染方を外国から持ち帰ったから",
+      "明治以後も職人たちが製法を守り続け、限られた人だけが使い続けていたから"
+     ],
+     "answer": 0,
+     "evidence": "県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました",
+     "why": {
+      "en": "(1) Since the method was forgotten, industry-association officials and a craft-school teacher investigated it and recreated the old quality: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "vi": "(1) Vì đã thất truyền cách làm, các viên chức hội công nghiệp và giáo viên trường thủ công đã nghiên cứu và tái tạo chất lượng xưa: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "es": "(1) Al haberse perdido el método, directivos de la asociación industrial y un profesor de la escuela de artesanía lo investigaron y recrearon la calidad antigua: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "pt": "(1) Como o método se perdera, dirigentes da associação industrial e um professor da escola de artesanato o pesquisaram e recriaram a qualidade antiga: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "fr": "(1) La méthode étant oubliée, des responsables de l'association industrielle et un professeur de l'école d'artisanat l'ont étudiée et ont retrouvé la qualité d'antan : 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "de": "(1) Da das Verfahren vergessen war, erforschten Funktionäre des Industrieverbands und ein Lehrer der Kunstgewerbeschule es und erreichten die alte Qualität neu: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "id": "(1) Karena metodenya terlupakan, pengurus asosiasi industri dan guru sekolah kerajinan meneliti dan menghidupkan kembali mutu lama: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "th": "(1) เมื่อวิธีทำสูญหาย เจ้าหน้าที่สมาคมอุตสาหกรรมและครูโรงเรียนหัตถกรรมช่วยกันศึกษาจนทำของคุณภาพแบบเดิมได้อีก: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "zh": "(1) 因制法失传，工业会的干事和工艺学校的老师反复研究，重现了昔日的品质：「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」。",
+      "ja": "(1) 製法が失われていたため、工業会の役員や工芸学校の先生が調べて昔の品を再現した。根拠は 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」。",
+      "ko": "(1) 제법이 잊혀 공업회 임원들과 공예학교 교사가 연구하여 옛 품질을 되살렸다: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "hi": "(1) विधि लुप्त हो चुकी थी, इसलिए उद्योग संघ के अधिकारियों और शिल्प विद्यालय के शिक्षक ने शोध कर पुरानी गुणवत्ता लौटाई: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "ar": "(1) بعد ضياع طريقة الصنع، بحث مسؤولو جمعية الصناعة ومعلم مدرسة الحرف وأعادوا الجودة القديمة: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "ru": "(1) Способ был забыт, поэтому чиновники промышленного союза и учитель ремесленной школы изучили его и вернули прежнее качество: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」.",
+      "tr": "(1) Yöntem unutulduğundan sanayi birliği yetkilileri ve zanaat okulu öğretmeni araştırıp eski kaliteyi yeniden sağladı: 「県工業会の役員たちや、工芸学校の先生は、それについていろいろしらべました」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-e10",
+   "type": "short",
+   "text": "然らばすなわち全国学問の事においても、教育の針路を定めて後進の学生を導き、文を教え芸学を授くる者は、必ず少年の時より身みずから教育を受けて、また他人を教育し、教場実際の経験ある者にして、はじめてその任にあたるべし。すなわち学者をして学問教育の事を司らしむべきゆえんなれども、また一方より見れば、全国の教育事務はひとり学者のみに任すべからず。これを管理してその事を整斉せしむるには、行政の権力を用いて、いわゆる事務家の働に依頼せざるをえず。",
+   "src": {
+    "kind": "aozora",
+    "work": "学問の独立",
+    "author": "福沢諭吉",
+    "died": 1901,
+    "url": "https://www.aozora.gr.jp/cards/000296/card46684.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 41–41 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-5-n1-e10-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、全国の教育事務のあり方についてどう考えているか。",
+     "options": [
+      "教育の事務は学者にすべて任せ、行政の権力は用いないほうがよい",
+      "教育の事務は教場経験のない行政官が、学者の指導抜きで担うべきだ",
+      "方針は学者が担うが、事務の管理には行政の権力と事務家の働きも要る",
+      "教える者は経験を問わず、事務家など広く誰でも務めてよい"
+     ],
+     "answer": 2,
+     "evidence": "全国の教育事務はひとり学者のみに任すべからず",
+     "why": {
+      "en": "(3) Scholars set policy, but administration cannot be left to them alone and needs administrative power and administrators: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "vi": "(3) Học giả định hướng, nhưng việc quản lý không thể giao riêng cho họ mà cần quyền hành chính và nhà nghiệp vụ: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "es": "(3) Los eruditos fijan el rumbo, pero la gestión no debe dejarse solo a ellos: requiere poder administrativo y gestores: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "pt": "(3) Os eruditos definem o rumo, mas a gestão não deve ficar só com eles: exige poder administrativo e gestores: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "fr": "(3) Les lettrés fixent l'orientation, mais la gestion ne leur revient pas seuls : il faut le pouvoir administratif et des gestionnaires : 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "de": "(3) Gelehrte bestimmen die Richtung, doch die Verwaltung darf nicht allein ihnen überlassen werden; Verwaltungsmacht und Fachleute sind nötig: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "id": "(3) Para sarjana menentukan arah, tetapi pengelolaan tak boleh diserahkan hanya kepada mereka; perlu kekuasaan administratif dan pengurus: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "th": "(3) นักวิชาการกำหนดแนวทาง แต่การบริหารจะมอบให้นักวิชาการเพียงลำพังไม่ได้ ต้องอาศัยอำนาจการปกครองและนักบริหาร: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "zh": "(3) 学者定方针，但教育事务不能只交给学者，管理须借助行政权力和事务家：「全国の教育事務はひとり学者のみに任すべからず」。",
+      "ja": "(3) 方針は学者が担うが、事務の管理は学者だけに任せず、行政の権力と事務家の働きが要る。「全国の教育事務はひとり学者のみに任すべからず」が根拠。",
+      "ko": "(3) 방침은 학자가 정하나 사무 관리는 학자에게만 맡길 수 없고 행정 권력과 사무가의 역할이 필요하다: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "hi": "(3) नीति विद्वान तय करते हैं, पर प्रबंधन केवल उन पर नहीं छोड़ा जा सकता; प्रशासनिक सत्ता और प्रबंधकों की ज़रूरत है: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "ar": "(3) يضع العلماء التوجه، لكن لا تُترك الإدارة لهم وحدهم، بل تلزم السلطة الإدارية والإداريون: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "ru": "(3) Учёные определяют курс, но управление нельзя оставлять только им: нужны административная власть и управленцы: 「全国の教育事務はひとり学者のみに任すべからず」.",
+      "tr": "(3) Yön bilginlerce belirlenir, ancak yönetim yalnızca onlara bırakılamaz; idari güç ve yöneticiler gerekir: 「全国の教育事務はひとり学者のみに任すべからず」."
+     }
+    }
+   ]
+  }
+ ]
+}
