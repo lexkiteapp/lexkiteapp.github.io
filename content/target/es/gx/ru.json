@@ -480,124 +480,124 @@
   "x": "Чтобы передать чужие слова, используйте \"dijo que\" и переведите глагол в прошедшее время. Пример: \"Ana dijo: Estoy cansada\" превращается в \"Ana dijo que estaba cansada\"."
  },
  "indirect-questions": {
-  "t": "Вопросы внутри предложений",
-  "x": "После выражений \"no sé\", \"me preguntó\" и \"dime\" вопросительное слово сохраняет ударение, но вопросительных знаков нет. Пример: \"No sé dónde vive\"."
+  "t": "Косвенные вопросы после no sé, dime",
+  "x": "Косвенный вопрос — это вопрос внутри утверждения или просьбы после глаголов вроде «знать», «спрашивать», «сказать». Вопросительное слово сохраняет ударный знак, но вопросительных знаков нет. Формула: \"no sé\" / \"me preguntó\" / \"dime\" + вопросительное слово + глагол (+ подлежащее). Частая ошибка: \"No sé donde vive\"; правильно: \"No sé dónde vive\". Совет: после глагола в прошедшем времени глагол придаточного обычно стоит в имперфекте. Примеры: \"Me preguntó dónde vivía.\", \"No sé qué hora es.\", \"Dime a qué hora empieza la clase.\""
  },
  "tag-questions": {
-  "t": "Уточнение с помощью хвостика",
-  "x": "\"¿verdad?\" или \"¿no?\" в конце утверждения просят собеседника подтвердить его. Пример: \"Vienes mañana, ¿verdad?\""
+  "t": "Уточняющие хвосты: ¿verdad? и ¿no?",
+  "x": "Добавляйте короткий «хвост» в конце фразы, когда ждёте согласия или хотите что-то проверить. Порядок слов в утверждении обычный, перед хвостом ставится запятая. Формула: утверждение + запятая + \"¿verdad?\" или \"¿no?\". \"¿verdad?\" подходит после любой фразы, \"¿no?\" — в основном после утвердительных. Частая ошибка: \"Hace frío, ¿no es?\"; правильно: \"Hace frío, ¿verdad?\". Совет: хвост никогда не меняется, в отличие от английского 'isn't it?' или 'don't you?'. Примеры: \"Vienes mañana, ¿verdad?\", \"Hace frío, ¿no?\", \"Mañana no hay clase, ¿verdad?\""
  },
  "exclamations-que": {
   "t": "Восклицания с qué и cuánto",
-  "x": "В восклицании \"qué\" ставится перед прилагательным. \"cuánto\" или \"cuánta\" ставится перед существительным и согласуется с ним. Пример: \"¡Qué bonito!\" и \"¡Cuánta gente!\""
+  "x": "Восклицания выражают удивление, восхищение или досаду. Ставьте \"qué\" перед прилагательным, а \"cuánto\" перед существительным, согласуя его с родом и числом. Формула: \"¡Qué + adjective!\" или \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\". Частая ошибка: \"¡Cuánto bonito!\"; правильно: \"¡Qué bonito!\". Совет: \"qué\" не изменяется и передаёт «как» с прилагательными, а \"cuánto\" значит «сколько/так много» и согласуется с существительным. У обоих сохраняйте ударение, а знаки ставьте в начале и в конце. Примеры: \"¡Qué bonito!\", \"¡Cuánta gente hay aquí!\", \"¡Cuántos libros tienes!\""
  },
  "diminutives": {
   "t": "Уменьшительные -ito и -ita",
-  "x": "Окончание -ito или -ita добавляется к слову, чтобы обозначить малый размер или выразить нежность. Окончание согласуется с родом и числом существительного. Пример: \"perrito\", \"casita\"."
+  "x": "Уменьшительная форма делает предмет маленьким или выражает нежность, и испаноговорящие используют её постоянно. Формула: отбросьте конечное -o или -a и добавьте -ito или -ita, так \"perro\" становится \"perrito\", а \"casa\" — \"casita\". Окончание сохраняет род и число существительного, прилагательные тоже могут его принимать. Частая ошибка: \"una casito\"; правильно: \"una casita\". Совет: гласная уменьшительного следует за существительным, а не за говорящим или размером. Примеры: \"Mi perrito es chiquito y vive en una casita.\", \"¿Me das un poquito de agua, por favor?\""
  },
  "years-dates-long": {
   "t": "Годы и полные даты",
-  "x": "Годы произносятся полностью: \"mil novecientos noventa\" или \"dos mil veinticinco\". Дата называется так: день, \"de\", месяц, \"de\", год. Пример: \"el cinco de marzo de dos mil veinticinco\"."
+  "x": "Годы произносите одним целым числом, а не парами, как в английском: 1995 — \"mil novecientos noventa y cinco\", 2024 — \"dos mil veinticuatro\". В датах называйте день, затем \"de\", месяц, \"de\" и год. Формула: \"el\" + день + \"de\" + месяц + \"de\" + год. Для первого числа используйте \"primero\": \"el primero de enero\". Частая ошибка: \"el doce octubre dos mil veinticuatro\"; правильно: \"el doce de octubre de dos mil veinticuatro\". Совет: \"de\" говорят дважды. Примеры: \"Nací en mil novecientos noventa y cinco.\", \"Hoy es el doce de octubre de dos mil veinticuatro.\""
  },
  "future-perfect": {
-  "t": "Будущее совершенное",
-  "x": "Используйте \"habré\" (будущее время от \"haber\") + причастие, чтобы сказать, что произойдёт к определённому моменту в будущем, или чтобы строить предположения о прошлом. Пример: \"Para el viernes ya habré terminado el informe\"."
+  "t": "Будущее совершенное: habré + причастие",
+  "x": "Будущее совершенное говорит о том, что уже произойдёт к определённому моменту в будущем. Оно может выражать и предположение о прошлом. Формула: \"habré, habrás, habrá, habremos, habrán\" + причастие прошедшего времени. Частая ошибка: \"Cuando llegues, ella ya había salido\"; правильно: \"Cuando llegues, ella ya habrá salido\". Совет: оно соответствует английскому 'will have + participle'; ищите маркеры будущего («к завтрашнему дню», «в следующем году») и берите \"habr-\". Примеры: \"Para el viernes ya habré terminado el informe.\", \"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
  },
  "conditional-perfect": {
-  "t": "Условное совершенное",
-  "x": "Используйте \"habría\" + причастие, чтобы сказать, что произошло бы, но не произошло. Пример: \"Yo no habría aceptado esa oferta\"."
+  "t": "Условное совершенное: habría + причастие",
+  "x": "Условное совершенное говорит о том, что произошло бы, но не произошло. Мы используем его для сожалений, советов о прошлом и результата нереального условия в прошлом. Формула: \"habría, habrías, habría, habríamos, habrían\" + причастие прошедшего времени. Частая ошибка: \"Yo en tu lugar no he aceptado ese trabajo\"; правильно: \"Yo en tu lugar no habría aceptado ese trabajo\". Совет: \"habría\" — английское 'would have', а \"habré\" — 'will have', не путайте. Примеры: \"Yo no habría aceptado esa oferta.\", \"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
  },
  "subj-imperfect-forms": {
-  "t": "Формы имперфекта сослагательного наклонения",
-  "x": "Возьмите форму \"ellos\" претерита, отбросьте -ron и добавьте -ra, -ras, -ra, -ramos, -ran. Пример: \"habló\" даёт \"hablaran\"; \"quería que me ayudaras\"."
+  "t": "Сослагательное имперфекта: формы",
+  "x": "Имперфект сослагательного ставится там, где стоял бы настоящий субхунтив, но после прошедшего «пускового» слова. Возьмите форму \"ellos\" претерита, отбросьте -ron и добавьте -ra, -ras, -ra, -ramos, -ran; в форме \"nosotros\" ставится ударение. Формула: \"hablaron\" даёт \"hablara\"; \"dijeron\" даёт \"dijera\". Частая ошибка: \"Quería que me ayudas\"; правильно: \"Quería que me ayudaras\". Совет: неправильные претериты передают свою основу, так \"tuvieron\" даёт \"tuviera\". Примеры: \"Quería que me ayudaras con la mudanza.\", \"Era necesario que ellos dijeran la verdad.\""
  },
  "subj-perfect": {
-  "t": "Перфект сослагательного наклонения",
-  "x": "Используйте \"haya\" + причастие после выражений эмоций, сомнения или возможности по поводу завершённого действия. Пример: \"Me alegra que hayas llegado bien\"."
+  "t": "Сослагательное перфекта: haya + причастие",
+  "x": "Перфект сослагательного используют для завершённого действия после слов, выражающих эмоцию, сомнение или возможность. Формула: \"haya, hayas, haya, hayamos, hayan\" + причастие прошедшего времени. Это сослагательная версия \"he llegado\": \"he\" меняется на \"haya\". Частая ошибка: \"Me alegra que has llegado bien\"; правильно: \"Me alegra que hayas llegado bien\". Совет: если пусковое слово в настоящем, а действие уже завершено, выбирайте \"haya + participle\", а не простое настоящее сослагательное. Примеры: \"Me alegra que hayas llegado bien.\", \"Es posible que ellos ya hayan leído la noticia.\""
  },
  "subj-pluperfect": {
-  "t": "Плюсквамперфект сослагательного наклонения",
-  "x": "Используйте \"hubiera\" + причастие для желаний и условий в прошлом, которые не осуществились. Пример: \"Ojalá hubiera estudiado más\"."
+  "t": "Сослагательное плюсквамперфекта: hubiera + причастие",
+  "x": "Плюсквамперфект сослагательного говорит о несбывшемся прошлом: о желаниях, сожалениях и условиях в прошлом. Он также следует за прошедшим пусковым словом, когда действие было ещё раньше. Формула: \"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + причастие прошедшего времени. Частая ошибка: \"Ojalá yo había estudiado más\"; правильно: \"Ojalá yo hubiera estudiado más\". Совет: это сослагательный близнец \"había + participle\"; после \"ojalá\" или \"si\" в нереальном прошлом ставьте \"hubiera\". Примеры: \"Ojalá hubiera estudiado más.\", \"Me molestó que no me hubieras avisado.\""
  },
  "si-past-unreal": {
-  "t": "Нереальные условия в прошлом",
-  "x": "Для нереального условия в прошлом используйте \"si\" + плюсквамперфект сослагательного наклонения, а в следствии условное совершенное. Пример: \"Si hubiera sabido la verdad, habría actuado distinto\"."
+  "t": "Si + hubiera: нереальные условия в прошлом",
+  "x": "Третий тип условных представляет иное прошлое: условие, которое не осуществилось, и его результат. Формула: \"si\" + \"hubiera\" + причастие, затем \"habría\" + причастие. Частая ошибка: \"Si habría sabido la verdad, habría actuado distinto\"; правильно: \"Si hubiera sabido la verdad, habría actuado distinto\". Совет: после \"si\" не ставьте условное наклонение; как в 'if I had known', \"si\"-часть берёт сослагательное. Примеры: \"Si hubiera sabido la verdad, habría actuado distinto.\", \"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
  },
  "si-mixed": {
-  "t": "Смешанные условия",
-  "x": "Сочетайте нереальное условие в прошлом с результатом в настоящем: \"si\" + плюсквамперфект сослагательного наклонения, затем простое условное. Пример: \"Si hubiera estudiado medicina, ahora sería doctora\"."
+  "t": "Смешанные условные: условие в прошлом, результат сейчас",
+  "x": "Смешанное условное связывает нереальное условие в прошлом с результатом, верным сейчас. Формула: \"si\" + \"hubiera\" + причастие, затем простое условное (\"sería\", \"viviría\", \"tendría\"). Слова вроде \"ahora\" указывают на результат в настоящем. Частая ошибка: \"Si hubiera estudiado medicina, ahora soy doctora\"; правильно: \"Si hubiera estudiado medicina, ahora sería doctora\". Совет: условие в прошлом даётся сложной формой, результат в настоящем — простой. Примеры: \"Si hubiera estudiado medicina, ahora sería doctora.\", \"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
  },
  "como-si": {
-  "t": "\"Como si\" (как будто)",
-  "x": "\"Como si\" всегда требует имперфект или плюсквамперфект сослагательного наклонения после себя. Пример: \"Habla como si lo supiera todo\"."
+  "t": "Como si + сослагательное: «как будто»",
+  "x": "\"Como si\" сравнивает что-то с воображаемой ситуацией и всегда требует сослагательного наклонения. Используйте имперфект сослагательного для ситуации, одновременной с главным глаголом, и плюсквамперфект для более ранней. Формула: \"como si\" + имперфект или плюсквамперфект сослагательного. Частая ошибка: \"Camina como si está cansado\"; правильно: \"Camina como si estuviera cansado\". Совет: после \"como si\" никогда не ставьте настоящее сослагательное или изъявительное, как в английском 'as if he were'. Примеры: \"Habla como si lo supiera todo.\", \"Me trata como si yo fuera un niño.\""
  },
  "sequence-of-tenses-subj": {
-  "t": "Согласование времён с сослагательным наклонением",
-  "x": "Если главный глагол в прошедшем времени, глагол в сослагательном наклонении ставится в имперфект; если главный глагол в настоящем или будущем, используйте настоящее сослагательное. Пример: \"Me pidió que le prestara dinero\"; \"Espero que me lo devuelva\"."
+  "t": "Согласование времён в сослагательном",
+  "x": "Время глагола в сослагательном зависит от времени главного глагола. Формула: главный глагол в настоящем, будущем или повелительном, затем настоящее сослагательное; главный глагол в прошедшем, затем имперфект сослагательного. Частая ошибка: \"Ayer me pidió que le devuelvo su libro\"; правильно: \"Ayer me pidió que le devolviera su libro\". Совет: смотрите на первый глагол и подстраивайтесь: прошедшее пусковое слово даёт окончание \"-ra\", настоящее — окончание \"-e/-a\". Примеры: \"Me pidió que le prestara dinero.\", \"Espero que me lo devuelva.\", \"Siempre quise que mis hijos fueran felices.\""
  },
  "aunque-subjunctive": {
-  "t": "\"Aunque\" с сослагательным наклонением",
-  "x": "\"Aunque\" требует изъявительного наклонения для известного факта и сослагательное для чего-то неопределённого или гипотетического. Пример: \"Aunque llueva, saldré a correr\"."
+  "t": "Aunque + сослагательное: «даже если»",
+  "x": "\"Aunque\" может значить «хотя» или «даже если». Изъявительное берите для факта, известного или принятого говорящим, а сослагательное — для неопределённого, гипотетического или будущего. Формула: \"aunque\" + изъявительное (известный факт) или \"aunque\" + сослагательное (неопределённость). Частая ошибка: \"Aunque mañana lloverá, iremos a la playa\"; правильно: \"Aunque mañana llueva, iremos a la playa\". Совет: спросите себя, констатируете вы факт или воображаете его. Примеры: \"Aunque llueva, saldré a correr.\", \"Aunque llueve, saldré a correr.\", \"Aunque algún día tenga mucho dinero, no cambiaré.\""
  },
  "relative-unknown-antecedent": {
-  "t": "Определительное придаточное с неизвестным лицом или предметом",
-  "x": "Когда вы ищете кого-то или что-то, что может не существовать или не является конкретным, в определительном придаточном используется сослагательное наклонение. Пример: \"Busco a alguien que hable japonés\"."
+  "t": "Сослагательное при неизвестном лице или предмете",
+  "x": "Когда вы описываете кого-то или что-то, что может не существовать или что вы не можете определить, придаточное с \"que\" берёт сослагательное. Если лицо или предмет известны и реальны, используйте изъявительное. Формула: \"busco / necesito / quiero\" + существительное + \"que\" + сослагательное. Частая ошибка: \"Busco un libro que habla de historia antigua\"; правильно: \"Busco un libro que hable de historia antigua\". Совет: «любой, который...» значит сослагательное, «тот самый» значит изъявительное. Примеры: \"Busco a alguien que hable japonés.\", \"Quiero un trabajo que me permita viajar.\""
  },
  "relative-negative-antecedent": {
-  "t": "Определительное придаточное после отрицания",
-  "x": "После \"no hay\", \"nadie\", \"ninguno\" или \"nada\" в определительном придаточном используется сослагательное наклонение. Пример: \"No hay nadie que sepa la respuesta\"."
+  "t": "Сослагательное после nadie, nada, ninguno",
+  "x": "После отрицания вроде \"no hay\", \"nadie\", \"ninguno\" или \"nada\" придаточное с \"que\" берёт сослагательное, потому что описываемого не существует. Формула: \"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + сослагательное. Частая ошибка: \"No hay nadie que sabe cantar así\"; правильно: \"No hay nadie que sepa cantar así\". Совет: если никого нет, нельзя утверждать факты о нём, поэтому ставится сослагательное. Примеры: \"No hay nadie que sepa la respuesta.\", \"No conozco a ninguna persona que hable tres idiomas.\", \"Aquí no hay nada que me guste.\""
  },
  "adverbial-time-subjunctive": {
-  "t": "Сослагательное после союзов времени",
-  "x": "После \"cuando\", \"en cuanto\" и \"hasta que\" для будущих событий используется сослагательное наклонение; после \"antes de que\" оно нужно всегда. Пример: \"En cuanto termine, te aviso\"."
+  "t": "Сослагательное после cuando, en cuanto, hasta que",
+  "x": "После \"cuando\", \"en cuanto\", \"hasta que\" и \"después de que\" для событий, которых ещё не было, ставьте сослагательное. Для привычек и фактов прошлого берите изъявительное. \"Antes de que\" всегда требует сослагательного. Формула: слово времени + настоящее сослагательное + будущее или повелительное. Частая ошибка: \"En cuanto terminaré el trabajo, te llamaré\"; правильно: \"En cuanto termine el trabajo, te llamaré\". Совет: идея будущего выражена в главной части. Примеры: \"En cuanto termine, te aviso.\", \"Antes de que te vayas, firma aquí.\", \"Cuando lleguemos a Lima, visitaremos el museo.\""
  },
  "conjunctions-condition-purpose": {
-  "t": "Союзы условия и цели",
-  "x": "\"Con tal de que\", \"a menos que\", \"para que\" и \"sin que\" всегда требуют сослагательного наклонения. Пример: \"Te lo presto con tal de que me lo devuelvas\"."
+  "t": "A menos que, con tal de que, sin que",
+  "x": "Некоторые союзы выражают условие, цель или исключение и всегда берут сослагательное: \"a menos que\" («если только не»), \"con tal de que\" («при условии, что»), \"para que\" («чтобы») и \"sin que\" («без того чтобы»). Формула: союз + сослагательное. Частая ошибка: \"Te presto el carro con tal de que lo devuelves lleno\"; правильно: \"Te presto el carro con tal de que lo devuelvas lleno\". Совет: запомните эти четыре как набор; изъявительное после них невозможно. Примеры: \"Te lo presto con tal de que me lo devuelvas.\", \"Habla despacio para que todos te entiendan.\", \"No iremos a menos que salga el sol.\""
  },
  "quiza-tal-vez": {
-  "t": "\"Quizás\", \"tal vez\", \"a lo mejor\"",
-  "x": "\"Quizás\" и \"tal vez\" обычно требуют сослагательного наклонения; \"a lo mejor\" требует изъявительного. Пример: \"Quizás venga mañana\"; \"A lo mejor tiene razón\"."
+  "t": "Quizás, tal vez и a lo mejor",
+  "x": "Все эти выражения значат «может быть». \"Quizás\" и \"tal vez\" обычно берут сослагательное, потому что говорящий не уверен, а \"a lo mejor\" всегда берёт изъявительное. Формула: \"quizás / tal vez\" + сослагательное; \"a lo mejor\" + изъявительное. Частая ошибка: \"A lo mejor venga mañana\"; правильно: \"A lo mejor viene mañana\". Совет: \"a lo mejor\" разговорное, и только с ним из трёх безопасно простое изъявительное. Примеры: \"Quizás venga mañana.\", \"Tal vez ellos tengan razón.\", \"A lo mejor tiene razón.\""
  },
  "ojala-imperfect": {
-  "t": "\"Ojalá\" с имперфектом сослагательного наклонения",
-  "x": "\"Ojalá\" + имперфект сослагательного наклонения выражает маловероятное желание о настоящем или будущем. Пример: \"Ojalá tuviera más tiempo libre\"."
+  "t": "Ojalá + имперфект сослагательного",
+  "x": "\"Ojalá\" выражает желание. С имперфектом сослагательного оно показывает маловероятное или невозможное желание о настоящем или будущем, как английское 'I wish I had...'. Формула: \"ojalá\" + имперфект сослагательного. Частая ошибка: \"Ojalá tengo más tiempo libre\"; правильно: \"Ojalá tuviera más tiempo libre\". Совет: сравните \"Ojalá tenga tiempo\" (реальная надежда) и \"Ojalá tuviera tiempo\" (трудно достижимое желание); форма на \"-ra\" добавляет дистанцию. Примеры: \"Ojalá tuviera más tiempo libre.\", \"Ojalá yo pudiera hablar francés.\", \"Ojalá tuviéramos más dinero para viajar.\""
  },
  "passive-ser-agent": {
-  "t": "Пассив с \"ser\" и деятелем",
-  "x": "Используйте \"ser\" + причастие (согласуется с подлежащим) + \"por\" + деятель. Пример: \"La novela fue escrita por un autor chileno\"."
+  "t": "Пассив с ser и por",
+  "x": "Пассив ставит получателя действия на первое место и часто называет исполнителя. Он обычен в новостях, истории и официальных текстах. Формула: подлежащее + \"ser\" + причастие (согласуется с подлежащим) + \"por\" + исполнитель. Частая ошибка: \"La casa fue construido por mis abuelos\"; правильно: \"La casa fue construida por mis abuelos\". Совет: причастие ведёт себя как прилагательное, поэтому \"construida\" должно быть женского рода единственного числа, как \"casa\". Примеры: \"La novela fue escrita por un autor chileno.\", \"Estos cuadros fueron pintados por un artista famoso.\""
  },
  "passive-se-vs-ser": {
-  "t": "Пассив с \"se\" и с \"ser\"",
-  "x": "Если деятеля нет, испанский предпочитает пассив с \"se\": глагол согласуется с существительным. Если деятель есть, используйте \"ser\". Пример: \"Se aprobaron las leyes nuevas\"; \"Fueron aprobadas por el congreso\"."
+  "t": "Пассив с se и пассив с ser",
+  "x": "В испанском два пассива. Пассив с \"se\" распространён, когда исполнитель не назван, а глагол согласуется с существительным. Пассив с \"ser\" встречается, когда исполнитель назван, особенно в официальных текстах. Формула: \"se\" + глагол + существительное; или \"ser\" + причастие + \"por\". Частая ошибка: \"Se vende muchas casas nuevas\"; правильно: \"Se venden muchas casas nuevas\". Совет: никогда не добавляйте \"por\" к пассиву с \"se\". Примеры: \"Se aprobaron las leyes nuevas.\", \"Las leyes fueron aprobadas por el Congreso.\""
  },
  "estar-participle": {
-  "t": "\"Estar\" + причастие (результирующее состояние)",
-  "x": "\"Estar\" + причастие описывает состояние, возникшее в результате действия; причастие согласуется с существительным. Пример: \"La puerta está cerrada\"."
+  "t": "Estar + причастие: результирующее состояние",
+  "x": "\"Estar\" + причастие описывает состояние, возникшее в результате завершённого действия, как прилагательное. Причастие согласуется с существительным в роде и числе. Формула: существительное + \"estar\" + причастие. Частая ошибка: \"La tienda ya es cerrada\"; правильно: \"La tienda ya está cerrada\". Совет: \"ser\" + причастие описывает действие («закрыт кем-то»), а \"estar\" + причастие — результат («закрыт сейчас»). Примеры: \"La puerta está cerrada y las cartas ya están enviadas.\", \"Las ventanas están abiertas desde la mañana.\""
  },
  "ser-estar-meaning-change": {
-  "t": "\"Ser\" и \"estar\" меняют значение",
-  "x": "Некоторые прилагательные меняют значение: \"ser listo\" значит быть умным, \"estar listo\" значит быть готовым; \"ser aburrido\" значит быть скучным, \"estar aburrido\" значит скучать. Пример: \"Mi jefe es listo, pero no está listo para la reunión\"."
+  "t": "Ser и estar меняют значение",
+  "x": "Некоторые прилагательные меняют значение с \"ser\" или \"estar\". С \"ser\" они описывают постоянное качество, с \"estar\" — состояние. Формула: \"ser listo\" — «умный», \"estar listo\" — «готов»; \"ser aburrido\" — «скучный», \"estar aburrido\" — «скучающий»; \"ser verde\" — «зелёный», \"estar verde\" — «неспелый». Частая ошибка: \"El niño es listo para salir\"; правильно: \"El niño está listo para salir\". Совет: учите эти пары как отдельные слова. Примеры: \"Mi jefe es listo, pero no está listo para la reunión.\", \"Esa fruta está verde todavía.\""
  },
  "reported-backshift": {
   "t": "Косвенная речь: сдвиг времён",
-  "x": "После глагола речи в прошедшем времени времена сдвигаются назад: настоящее переходит в имперфект, претерит в плюсквамперфект, будущее в условное. Пример: \"Dijo que había terminado y que vendría mañana\"."
+  "x": "Когда глагол в прошедшем, например \"dijo\", вводит чужие слова, времена сдвигаются на шаг назад. Формула: настоящее становится имперфектом, претерит или перфект становится плюсквамперфектом, а будущее становится условным. Частая ошибка: \"Dijo que tiene frío\"; правильно: \"Dijo que tenía frío\". Совет: логика та же, что в английском 'He said he was...', но испанскому каждый раз нужна соответствующая форма. Примеры: \"Dijo que había terminado y que vendría mañana.\", \"Ayer me dijo que estaba muy cansada.\", \"Prometió que me llamaría.\""
  },
  "reported-commands-questions": {
-  "t": "Приказы и вопросы в косвенной речи",
-  "x": "Приказ передаётся через \"que\" + имперфект сослагательного наклонения, а вопрос без вопросительного слова через \"si\". Пример: \"Me pidió que lo ayudara y preguntó si habíamos comido\"."
+  "t": "Передача просьб и вопросов",
+  "x": "Чтобы передать приказ или просьбу, после глагола в прошедшем используйте глагол вроде \"pedir\" или \"decir\" + \"que\" + имперфект сослагательного. Общий вопрос передаётся через \"preguntar si\" + изъявительное. Формула: \"pidió que\" + имперфект сослагательного; \"preguntó si\" + изъявительное. Частая ошибка: \"Ella preguntó que yo tenía hambre\"; правильно: \"Ella preguntó si yo tenía hambre\". Совет: \"si\" значит «ли» и заменяет вопросительные знаки. Примеры: \"Me pidió que lo ayudara y preguntó si habíamos comido.\", \"Nos pidieron que esperáramos en la fila.\""
  },
  "reported-time-shifts": {
-  "t": "Слова времени и места в косвенной речи",
-  "x": "В косвенной речи \"mañana\" превращается в \"al día siguiente\", \"ayer\" в \"el día anterior\", а \"aquí\" в \"allí\". Пример: \"Dijo que lo haría al día siguiente\"."
+  "t": "Сдвиг времени и места в косвенной речи",
+  "x": "Когда вы передаёте слова позже или в другом месте, слова, указывающие на время или место, должны меняться. Формула: \"hoy\" становится \"ese día\", \"mañana\" — \"al día siguiente\", \"ayer\" — \"el día anterior\", \"ahora\" — \"entonces\", а \"aquí\" — \"allí\". Частая ошибка: \"Dijo que lo haría mañana\"; правильно: \"Dijo que lo haría al día siguiente\". Совет: спросите, как слово выглядит из нового момента, ведь «завтра» становится «на следующий день». Примеры: \"Dijo que lo haría al día siguiente y que allí hacía frío.\", \"Me explicó que el día anterior había llovido mucho.\""
  },
  "relative-el-cual": {
-  "t": "\"El cual\" и \"la cual\"",
-  "x": "После предлога вместо \"que\" можно использовать \"el cual\", \"la cual\", \"los cuales\" или \"las cuales\", согласуя с существительным. Пример: \"La razón por la cual renuncié es personal\"."
+  "t": "El cual и la cual после предлогов",
+  "x": "\"El cual\", \"la cual\", \"los cuales\" и \"las cuales\" заменяют \"que\" после предлога, особенно в аккуратной или письменной речи. Они согласуются с существительным, к которому относятся. Формула: существительное + предлог + артикль + \"cual\" (или \"cuales\"). Частая ошибка: \"La ciudad en cual nací\"; правильно: \"La ciudad en la cual nací\". Совет: \"cual\" здесь без ударения, и его часто можно заменить на \"el que\". Примеры: \"La razón por la cual renuncié es personal.\", \"Esta es la ciudad en la cual nací.\", \"Los amigos con los cuales viajé son muy divertidos.\""
  },
  "relative-cuyo": {
-  "t": "\"Cuyo\" (чей, которого)",
-  "x": "\"Cuyo\" означает \"чей\" и согласуется с тем, что принадлежит, а не с владельцем. Пример: \"El autor cuyo libro leí vive en Bogotá\"."
+  "t": "Cuyo, cuya, cuyos, cuyas: «чей»",
+  "x": "\"Cuyo\" значит «чей» и связывает существительное с владельцем. Оно согласуется с тем, чем владеют, а не с владельцем. Формула: владелец + \"cuyo / cuya / cuyos / cuyas\" + предмет владения. Частая ошибка: \"La mujer cuya hijo es médico\"; правильно: \"La mujer cuyo hijo es médico\". Совет: не ставьте артикль между \"cuyo\" и существительным и смотрите, какое существительное идёт сразу после: \"hijo\" мужского рода единственного числа, значит \"cuyo\". Примеры: \"El autor cuyo libro leí vive en Bogotá.\", \"El pueblo cuyas calles son estrechas es muy bonito.\""
  },
  "lo-que-lo-cual": {
   "t": "\"Lo que\" и \"lo cual\"",

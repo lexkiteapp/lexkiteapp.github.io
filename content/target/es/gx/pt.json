@@ -480,124 +480,124 @@
   "x": "Para relatar o que alguém disse, use \"dijo que\" e passe o verbo para o passado. Exemplo: \"Ana dijo: Estoy cansada\" vira \"Ana dijo que estaba cansada\"."
  },
  "indirect-questions": {
-  "t": "Perguntas dentro de frases",
-  "x": "Depois de expressões como \"no sé\", \"me preguntó\" e \"dime\", a palavra interrogativa mantém o acento, mas não há pontos de interrogação. Exemplo: \"No sé dónde vive\"."
+  "t": "Perguntas indiretas após no sé, dime",
+  "x": "Uma pergunta indireta é uma pergunta inserida dentro de uma afirmação ou pedido, depois de verbos como 'saber', 'perguntar' ou 'dizer'. A palavra interrogativa mantém o acento escrito, mas não há pontos de interrogação. Fórmula: \"no sé\" / \"me preguntó\" / \"dime\" + palavra interrogativa + verbo (+ sujeito). Erro comum: \"No sé donde vive\"; diga \"No sé dónde vive\". Dica: depois de um verbo no passado, o verbo da subordinada costuma ir para o imperfeito. Exemplos: \"Me preguntó dónde vivía.\", \"No sé qué hora es.\", \"Dime a qué hora empieza la clase.\""
  },
  "tag-questions": {
-  "t": "Confirmar com perguntas-tag",
-  "x": "Acrescente \"¿verdad?\" ou \"¿no?\" no fim de uma afirmação para pedir que o ouvinte a confirme. Exemplo: \"Vienes mañana, ¿verdad?\""
+  "t": "Tags de confirmação: ¿verdad? e ¿no?",
+  "x": "Acrescente uma pequena fórmula no fim de uma afirmação quando espera a concordância do ouvinte ou quer confirmar algo. A frase mantém a ordem normal das palavras e há uma vírgula antes da fórmula. Fórmula: afirmação + vírgula + \"¿verdad?\" ou \"¿no?\". Use \"¿verdad?\" depois de qualquer frase e \"¿no?\" principalmente depois de frases afirmativas. Erro comum: \"Hace frío, ¿no es?\"; diga \"Hace frío, ¿verdad?\". Dica: a fórmula nunca muda, ao contrário do inglês 'isn't it?' ou 'don't you?'. Exemplos: \"Vienes mañana, ¿verdad?\", \"Hace frío, ¿no?\", \"Mañana no hay clase, ¿verdad?\""
  },
  "exclamations-que": {
   "t": "Exclamações com qué e cuánto",
-  "x": "Use \"qué\" antes de um adjetivo em uma exclamação. Use \"cuánto\" ou \"cuánta\" antes de um substantivo, concordando com ele. Exemplo: \"¡Qué bonito!\" e \"¡Cuánta gente!\""
+  "x": "As exclamações expressam surpresa, admiração ou irritação. Use \"qué\" antes de um adjetivo e \"cuánto\" antes de um substantivo, concordando com ele em gênero e número. Fórmula: \"¡Qué + adjective!\" ou \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\". Erro comum: \"¡Cuánto bonito!\"; diga \"¡Qué bonito!\". Dica: \"qué\" nunca muda e equivale a 'how' com adjetivos, enquanto \"cuánto\" significa 'so much/so many' e concorda com o substantivo. Mantenha o acento nos dois e os sinais no início e no fim. Exemplos: \"¡Qué bonito!\", \"¡Cuánta gente hay aquí!\", \"¡Cuántos libros tienes!\""
  },
  "diminutives": {
   "t": "Diminutivos -ito e -ita",
-  "x": "Acrescente -ito ou -ita a uma palavra para dizer que é pequena ou para mostrar carinho. A terminação concorda com o gênero e o número do substantivo. Exemplo: \"perrito\", \"casita\"."
+  "x": "O diminutivo torna algo pequeno ou mostra carinho, e os falantes de espanhol o usam o tempo todo. Fórmula: tire o -o ou -a final e acrescente -ito ou -ita, assim \"perro\" vira \"perrito\" e \"casa\" vira \"casita\". A terminação mantém o gênero e o número do substantivo, e os adjetivos também podem recebê-la. Erro comum: \"una casito\"; diga \"una casita\". Dica: a vogal do diminutivo segue o substantivo, não o falante nem o tamanho. Exemplos: \"Mi perrito es chiquito y vive en una casita.\", \"¿Me das un poquito de agua, por favor?\""
  },
  "years-dates-long": {
   "t": "Anos e datas completas",
-  "x": "Diga os anos por extenso: \"mil novecientos noventa\" ou \"dos mil veinticinco\". Diga as datas como dia, \"de\", mês, \"de\", ano. Exemplo: \"el cinco de marzo de dos mil veinticinco\"."
+  "x": "Diga os anos como um número inteiro, nunca em pares como no inglês: 1995 é \"mil novecientos noventa y cinco\" e 2024 é \"dos mil veinticuatro\". Para as datas, use o dia, depois \"de\", o mês, \"de\" e o ano. Fórmula: \"el\" + dia + \"de\" + mês + \"de\" + ano. Para o primeiro dia use \"primero\": \"el primero de enero\". Erro comum: \"el doce octubre dos mil veinticuatro\"; diga \"el doce de octubre de dos mil veinticuatro\". Dica: diga \"de\" duas vezes. Exemplos: \"Nací en mil novecientos noventa y cinco.\", \"Hoy es el doce de octubre de dos mil veinticuatro.\""
  },
  "future-perfect": {
-  "t": "Futuro perfeito",
-  "x": "Use \"habré\" (futuro de \"haber\") + particípio para dizer o que já terá acontecido até um momento futuro, ou para fazer suposições sobre o passado. Exemplo: \"Para el viernes ya habré terminado el informe\"."
+  "t": "Futuro composto: habré + particípio",
+  "x": "O futuro composto diz o que terá acontecido até certo ponto do futuro. Também pode expressar uma suposição sobre o passado. Fórmula: \"habré, habrás, habrá, habremos, habrán\" + particípio. Erro comum: \"Cuando llegues, ella ya había salido\"; diga \"Cuando llegues, ella ya habrá salido\". Dica: corresponde ao inglês 'will have + participle', então procure marcas de futuro como 'by tomorrow' ou 'next year' e use \"habr-\". Exemplos: \"Para el viernes ya habré terminado el informe.\", \"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
  },
  "conditional-perfect": {
-  "t": "Condicional perfeito",
-  "x": "Use \"habría\" + particípio para dizer o que teria acontecido, mas não aconteceu. Exemplo: \"Yo no habría aceptado esa oferta\"."
+  "t": "Condicional composto: habría + particípio",
+  "x": "O condicional composto diz o que teria acontecido, mas não aconteceu. Usamo-lo para lamentos, conselhos sobre o passado e o resultado de uma condição irreal no passado. Fórmula: \"habría, habrías, habría, habríamos, habrían\" + particípio. Erro comum: \"Yo en tu lugar no he aceptado ese trabajo\"; diga \"Yo en tu lugar no habría aceptado ese trabajo\". Dica: \"habría\" é o inglês 'would have', enquanto \"habré\" é 'will have'; não os confunda. Exemplos: \"Yo no habría aceptado esa oferta.\", \"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
  },
  "subj-imperfect-forms": {
-  "t": "Formas do pretérito imperfeito do subjuntivo",
-  "x": "Pegue a forma \"ellos\" do pretérito perfeito simples, tire -ron e acrescente -ra, -ras, -ra, -ramos, -ran. Exemplo: \"habló\" dá \"hablaran\"; \"quería que me ayudaras\"."
+  "t": "Formas do subjuntivo imperfeito",
+  "x": "O subjuntivo imperfeito é usado onde apareceria o subjuntivo presente, mas depois de um gatilho no passado. Pegue a forma \"ellos\" do pretérito, tire -ron e acrescente -ra, -ras, -ra, -ramos, -ran, com acento na forma \"nosotros\". Fórmula: \"hablaron\" dá \"hablara\"; \"dijeron\" dá \"dijera\". Erro comum: \"Quería que me ayudas\"; diga \"Quería que me ayudaras\". Dica: os pretéritos irregulares passam o radical adiante, então \"tuvieron\" dá \"tuviera\". Exemplos: \"Quería que me ayudaras con la mudanza.\", \"Era necesario que ellos dijeran la verdad.\""
  },
  "subj-perfect": {
-  "t": "Pretérito perfeito do subjuntivo",
-  "x": "Use \"haya\" + particípio depois de expressões de emoção, dúvida ou possibilidade sobre uma ação concluída. Exemplo: \"Me alegra que hayas llegado bien\"."
+  "t": "Pretérito perfeito do subjuntivo: haya + particípio",
+  "x": "Use o pretérito perfeito do subjuntivo para uma ação concluída depois de um gatilho de emoção, dúvida ou possibilidade. Fórmula: \"haya, hayas, haya, hayamos, hayan\" + particípio. É a versão subjuntiva de \"he llegado\": \"he\" muda para \"haya\". Erro comum: \"Me alegra que has llegado bien\"; diga \"Me alegra que hayas llegado bien\". Dica: se o gatilho está no presente e a ação já terminou, escolha \"haya + participle\" em vez do presente do subjuntivo simples. Exemplos: \"Me alegra que hayas llegado bien.\", \"Es posible que ellos ya hayan leído la noticia.\""
  },
  "subj-pluperfect": {
-  "t": "Mais-que-perfeito do subjuntivo",
-  "x": "Use \"hubiera\" + particípio para desejos e condições sobre o passado que não se realizaram. Exemplo: \"Ojalá hubiera estudiado más\"."
+  "t": "Mais-que-perfeito do subjuntivo: hubiera + particípio",
+  "x": "O mais-que-perfeito do subjuntivo fala do passado que não aconteceu: desejos, lamentos e condições passadas. Também acompanha um gatilho no passado quando a ação foi ainda anterior. Fórmula: \"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + particípio. Erro comum: \"Ojalá yo había estudiado más\"; diga \"Ojalá yo hubiera estudiado más\". Dica: é o gêmeo subjuntivo de \"había + participle\"; depois de \"ojalá\" ou \"si\" num passado irreal, use \"hubiera\". Exemplos: \"Ojalá hubiera estudiado más.\", \"Me molestó que no me hubieras avisado.\""
  },
  "si-past-unreal": {
-  "t": "Condições irreais no passado",
-  "x": "Para uma condição irreal no passado, use \"si\" + mais-que-perfeito do subjuntivo e, na consequência, o condicional perfeito. Exemplo: \"Si hubiera sabido la verdad, habría actuado distinto\"."
+  "t": "Si + hubiera: condições irreais do passado",
+  "x": "O terceiro condicional imagina como o passado poderia ter sido diferente. Indica uma condição passada que não aconteceu e o seu resultado. Fórmula: \"si\" + \"hubiera\" + particípio, depois \"habría\" + particípio. Erro comum: \"Si habría sabido la verdad, habría actuado distinto\"; diga \"Si hubiera sabido la verdad, habría actuado distinto\". Dica: aqui nunca coloque o condicional logo depois de \"si\"; como no inglês 'if I had known', a oração com \"si\" leva o subjuntivo. Exemplos: \"Si hubiera sabido la verdad, habría actuado distinto.\", \"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
  },
  "si-mixed": {
-  "t": "Condições mistas",
-  "x": "Combine uma condição irreal no passado com um resultado no presente: \"si\" + mais-que-perfeito do subjuntivo e, depois, o condicional simples. Exemplo: \"Si hubiera estudiado medicina, ahora sería doctora\"."
+  "t": "Condicionais mistos: condição passada, resultado presente",
+  "x": "Um condicional misto liga uma condição irreal do passado a um resultado que é verdadeiro agora. Fórmula: \"si\" + \"hubiera\" + particípio, depois o condicional simples (\"sería\", \"viviría\", \"tendría\"). Palavras como \"ahora\" marcam o resultado presente. Erro comum: \"Si hubiera estudiado medicina, ahora soy doctora\"; diga \"Si hubiera estudiado medicina, ahora sería doctora\". Dica: a condição passada usa uma forma composta, o resultado presente uma forma simples. Exemplos: \"Si hubiera estudiado medicina, ahora sería doctora.\", \"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
  },
  "como-si": {
-  "t": "\"Como si\" (como se)",
-  "x": "\"Como si\" é sempre seguido do imperfeito ou do mais-que-perfeito do subjuntivo. Exemplo: \"Habla como si lo supiera todo\"."
+  "t": "Como si + subjuntivo: 'como se'",
+  "x": "\"Como si\" compara algo com uma situação imaginária e sempre leva o subjuntivo. Use o imperfeito do subjuntivo para uma situação simultânea ao verbo principal e o mais-que-perfeito para uma anterior. Fórmula: \"como si\" + imperfeito ou mais-que-perfeito do subjuntivo. Erro comum: \"Camina como si está cansado\"; diga \"Camina como si estuviera cansado\". Dica: nunca use o presente do subjuntivo nem o indicativo depois de \"como si\", assim como o inglês 'as if he were'. Exemplos: \"Habla como si lo supiera todo.\", \"Me trata como si yo fuera un niño.\""
  },
  "sequence-of-tenses-subj": {
-  "t": "Concordância de tempos com o subjuntivo",
-  "x": "Se o verbo principal está no passado, o verbo no subjuntivo vai para o imperfeito; se está no presente ou no futuro, use o presente do subjuntivo. Exemplo: \"Me pidió que le prestara dinero\"; \"Espero que me lo devuelva\"."
+  "t": "Correlação de tempos no subjuntivo",
+  "x": "O tempo do verbo no subjuntivo depende do tempo do verbo principal. Fórmula: verbo principal no presente, futuro ou imperativo, depois presente do subjuntivo; verbo principal num tempo passado, depois imperfeito do subjuntivo. Erro comum: \"Ayer me pidió que le devuelvo su libro\"; diga \"Ayer me pidió que le devolviera su libro\". Dica: olhe para o primeiro verbo e acompanhe-o: gatilho no passado significa terminação \"-ra\" e gatilho no presente significa terminação \"-e/-a\". Exemplos: \"Me pidió que le prestara dinero.\", \"Espero que me lo devuelva.\", \"Siempre quise que mis hijos fueran felices.\""
  },
  "aunque-subjunctive": {
-  "t": "\"Aunque\" com o subjuntivo",
-  "x": "\"Aunque\" leva o indicativo para um fato conhecido e o subjuntivo para algo incerto ou hipotético. Exemplo: \"Aunque llueva, saldré a correr\"."
+  "t": "Aunque + subjuntivo: 'mesmo que'",
+  "x": "\"Aunque\" pode significar 'embora' ou 'mesmo que'. Use o indicativo para um fato que o falante conhece ou aceita, e o subjuntivo para algo incerto, hipotético ou futuro. Fórmula: \"aunque\" + indicativo (fato conhecido) ou \"aunque\" + subjuntivo (incerto). Erro comum: \"Aunque mañana lloverá, iremos a la playa\"; diga \"Aunque mañana llueva, iremos a la playa\". Dica: pergunte-se se está afirmando um fato ou imaginando um. Exemplos: \"Aunque llueva, saldré a correr.\", \"Aunque llueve, saldré a correr.\", \"Aunque algún día tenga mucho dinero, no cambiaré.\""
  },
  "relative-unknown-antecedent": {
-  "t": "Oração relativa com pessoa ou coisa desconhecida",
-  "x": "Quando você procura alguém ou algo que talvez não exista ou não seja específico, a oração relativa leva o subjuntivo. Exemplo: \"Busco a alguien que hable japonés\"."
+  "t": "Subjuntivo com pessoa ou coisa desconhecida",
+  "x": "Quando você descreve alguém ou algo que pode não existir, ou que não consegue identificar, a oração com \"que\" leva o subjuntivo. Se a pessoa ou coisa é conhecida e real, use o indicativo. Fórmula: \"busco / necesito / quiero\" + substantivo + \"que\" + subjuntivo. Erro comum: \"Busco un libro que habla de historia antigua\"; diga \"Busco un libro que hable de historia antigua\". Dica: 'qualquer um que...' pede subjuntivo; 'aquele' pede indicativo. Exemplos: \"Busco a alguien que hable japonés.\", \"Quiero un trabajo que me permita viajar.\""
  },
  "relative-negative-antecedent": {
-  "t": "Oração relativa depois de negação",
-  "x": "Depois de \"no hay\", \"nadie\", \"ninguno\" ou \"nada\", a oração relativa leva o subjuntivo. Exemplo: \"No hay nadie que sepa la respuesta\"."
+  "t": "Subjuntivo depois de nadie, nada, ninguno",
+  "x": "Depois de uma ideia negativa como \"no hay\", \"nadie\", \"ninguno\" ou \"nada\", a oração com \"que\" leva o subjuntivo, porque o que se descreve não existe. Fórmula: \"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + subjuntivo. Erro comum: \"No hay nadie que sabe cantar así\"; diga \"No hay nadie que sepa cantar así\". Dica: se ninguém existe, não se podem afirmar fatos sobre essa pessoa, então use o subjuntivo. Exemplos: \"No hay nadie que sepa la respuesta.\", \"No conozco a ninguna persona que hable tres idiomas.\", \"Aquí no hay nada que me guste.\""
  },
  "adverbial-time-subjunctive": {
-  "t": "Subjuntivo depois de conjunções de tempo",
-  "x": "Depois de \"cuando\", \"en cuanto\" e \"hasta que\" usa-se o subjuntivo para fatos futuros; \"antes de que\" sempre leva o subjuntivo. Exemplo: \"En cuanto termine, te aviso\"."
+  "t": "Subjuntivo depois de cuando, en cuanto, hasta que",
+  "x": "Depois de \"cuando\", \"en cuanto\", \"hasta que\" e \"después de que\", use o subjuntivo para eventos que ainda não aconteceram. Para hábitos ou fatos passados, use o indicativo. \"Antes de que\" sempre leva o subjuntivo. Fórmula: palavra de tempo + presente do subjuntivo + futuro ou imperativo. Erro comum: \"En cuanto terminaré el trabajo, te llamaré\"; diga \"En cuanto termine el trabajo, te llamaré\". Dica: a ideia de futuro está na oração principal. Exemplos: \"En cuanto termine, te aviso.\", \"Antes de que te vayas, firma aquí.\", \"Cuando lleguemos a Lima, visitaremos el museo.\""
  },
  "conjunctions-condition-purpose": {
-  "t": "Conjunções de condição e finalidade",
-  "x": "\"Con tal de que\", \"a menos que\", \"para que\" e \"sin que\" são sempre seguidas do subjuntivo. Exemplo: \"Te lo presto con tal de que me lo devuelvas\"."
+  "t": "A menos que, con tal de que, sin que",
+  "x": "Algumas conjunções expressam condição, finalidade ou exceção e sempre levam o subjuntivo: \"a menos que\" ('a menos que'), \"con tal de que\" ('contanto que'), \"para que\" ('para que') e \"sin que\" ('sem que'). Fórmula: conjunção + subjuntivo. Erro comum: \"Te presto el carro con tal de que lo devuelves lleno\"; diga \"Te presto el carro con tal de que lo devuelvas lleno\". Dica: memorize estas quatro como um conjunto; o indicativo nunca vem depois delas. Exemplos: \"Te lo presto con tal de que me lo devuelvas.\", \"Habla despacio para que todos te entiendan.\", \"No iremos a menos que salga el sol.\""
  },
  "quiza-tal-vez": {
-  "t": "\"Quizás\", \"tal vez\", \"a lo mejor\"",
-  "x": "\"Quizás\" e \"tal vez\" normalmente levam o subjuntivo; \"a lo mejor\" leva o indicativo. Exemplo: \"Quizás venga mañana\"; \"A lo mejor tiene razón\"."
+  "t": "Quizás, tal vez e a lo mejor",
+  "x": "Estas expressões significam todas 'talvez'. \"Quizás\" e \"tal vez\" costumam levar o subjuntivo, porque o falante não tem certeza, enquanto \"a lo mejor\" sempre leva o indicativo. Fórmula: \"quizás / tal vez\" + subjuntivo; \"a lo mejor\" + indicativo. Erro comum: \"A lo mejor venga mañana\"; diga \"A lo mejor viene mañana\". Dica: \"a lo mejor\" é a informal, e é a única das três segura com o indicativo simples. Exemplos: \"Quizás venga mañana.\", \"Tal vez ellos tengan razón.\", \"A lo mejor tiene razón.\""
  },
  "ojala-imperfect": {
-  "t": "\"Ojalá\" com o imperfeito do subjuntivo",
-  "x": "\"Ojalá\" + imperfeito do subjuntivo expressa um desejo pouco provável sobre o presente ou o futuro. Exemplo: \"Ojalá tuviera más tiempo libre\"."
+  "t": "Ojalá + imperfeito do subjuntivo",
+  "x": "\"Ojalá\" expressa um desejo. Com o imperfeito do subjuntivo mostra um desejo improvável ou impossível sobre o presente ou o futuro, como o inglês 'I wish I had...'. Fórmula: \"ojalá\" + imperfeito do subjuntivo. Erro comum: \"Ojalá tengo más tiempo libre\"; diga \"Ojalá tuviera más tiempo libre\". Dica: compare \"Ojalá tenga tiempo\" (uma esperança real) com \"Ojalá tuviera tiempo\" (um desejo difícil de alcançar); a forma em \"-ra\" acrescenta distância. Exemplos: \"Ojalá tuviera más tiempo libre.\", \"Ojalá yo pudiera hablar francés.\", \"Ojalá tuviéramos más dinero para viajar.\""
  },
  "passive-ser-agent": {
-  "t": "Voz passiva com \"ser\" e agente",
-  "x": "Use \"ser\" + particípio (concordando com o sujeito) + \"por\" + agente. Exemplo: \"La novela fue escrita por un autor chileno\"."
+  "t": "Passiva com ser e por",
+  "x": "A passiva coloca primeiro o receptor da ação e muitas vezes indica quem a realizou. É comum em notícias, história e escrita formal. Fórmula: sujeito + \"ser\" + particípio (concordando com o sujeito) + \"por\" + agente. Erro comum: \"La casa fue construido por mis abuelos\"; diga \"La casa fue construida por mis abuelos\". Dica: o particípio age como um adjetivo, então \"construida\" deve ser feminino singular para concordar com \"casa\". Exemplos: \"La novela fue escrita por un autor chileno.\", \"Estos cuadros fueron pintados por un artista famoso.\""
  },
  "passive-se-vs-ser": {
-  "t": "Passiva com \"se\" versus \"ser\"",
-  "x": "Sem agente, o espanhol prefere a passiva com \"se\": o verbo concorda com o substantivo. Com agente, use \"ser\". Exemplo: \"Se aprobaron las leyes nuevas\"; \"Fueron aprobadas por el congreso\"."
+  "t": "Passiva com se e passiva com ser",
+  "x": "O espanhol tem duas passivas. A passiva com \"se\" é comum quando não dizemos quem fez a ação, e o verbo concorda com o substantivo. A passiva com \"ser\" aparece quando o agente é nomeado, sobretudo na escrita formal. Fórmula: \"se\" + verbo + substantivo; ou \"ser\" + particípio + \"por\". Erro comum: \"Se vende muchas casas nuevas\"; diga \"Se venden muchas casas nuevas\". Dica: nunca acrescente \"por\" a uma passiva com \"se\". Exemplos: \"Se aprobaron las leyes nuevas.\", \"Las leyes fueron aprobadas por el Congreso.\""
  },
  "estar-participle": {
-  "t": "\"Estar\" + particípio (estado resultante)",
-  "x": "\"Estar\" + particípio descreve o estado resultante de uma ação, e o particípio concorda com o substantivo. Exemplo: \"La puerta está cerrada\"."
+  "t": "Estar + particípio: estado resultante",
+  "x": "\"Estar\" + particípio descreve o estado resultante de uma ação concluída, como um adjetivo. O particípio concorda em gênero e número com o substantivo. Fórmula: substantivo + \"estar\" + particípio. Erro comum: \"La tienda ya es cerrada\"; diga \"La tienda ya está cerrada\". Dica: \"ser\" + particípio descreve uma ação ('was closed by someone'), enquanto \"estar\" + particípio descreve o resultado ('is closed now'). Exemplos: \"La puerta está cerrada y las cartas ya están enviadas.\", \"Las ventanas están abiertas desde la mañana.\""
  },
  "ser-estar-meaning-change": {
-  "t": "\"Ser\" e \"estar\" mudam o sentido",
-  "x": "Alguns adjetivos mudam de sentido: \"ser listo\" é ser esperto, \"estar listo\" é estar pronto; \"ser aburrido\" é ser chato, \"estar aburrido\" é estar entediado. Exemplo: \"Mi jefe es listo, pero no está listo para la reunión\"."
+  "t": "Ser e estar mudam o significado",
+  "x": "Alguns adjetivos mudam de significado com \"ser\" ou \"estar\". Com \"ser\" descrevem uma qualidade duradoura; com \"estar\" descrevem um estado ou condição. Fórmula: \"ser listo\" é 'esperto', \"estar listo\" é 'pronto'; \"ser aburrido\" é 'chato', \"estar aburrido\" é 'entediado'; \"ser verde\" é 'verde', \"estar verde\" é 'imaturo'. Erro comum: \"El niño es listo para salir\"; diga \"El niño está listo para salir\". Dica: aprenda estes pares como palavras separadas. Exemplos: \"Mi jefe es listo, pero no está listo para la reunión.\", \"Esa fruta está verde todavía.\""
  },
  "reported-backshift": {
   "t": "Discurso indireto: mudança de tempos",
-  "x": "Depois de um verbo de relato no passado, os tempos recuam: presente vira imperfeito, pretérito perfeito vira mais-que-perfeito, futuro vira condicional. Exemplo: \"Dijo que había terminado y que vendría mañana\"."
+  "x": "Quando um verbo no passado como \"dijo\" introduz o que alguém disse, os tempos recuam um passo. Fórmula: o presente passa a imperfeito, o pretérito ou o pretérito perfeito passam a mais-que-perfeito, e o futuro passa a condicional. Erro comum: \"Dijo que tiene frío\"; diga \"Dijo que tenía frío\". Dica: mantenha a lógica do inglês 'He said he was...', mas o espanhol exige a forma correspondente cada vez. Exemplos: \"Dijo que había terminado y que vendría mañana.\", \"Ayer me dijo que estaba muy cansada.\", \"Prometió que me llamaría.\""
  },
  "reported-commands-questions": {
-  "t": "Ordens e perguntas no discurso indireto",
-  "x": "Relate uma ordem com \"que\" + imperfeito do subjuntivo e uma pergunta de sim ou não com \"si\". Exemplo: \"Me pidió que lo ayudara y preguntó si habíamos comido\"."
+  "t": "Relatar pedidos e perguntas",
+  "x": "Para relatar uma ordem ou pedido, use um verbo como \"pedir\" ou \"decir\" + \"que\" + imperfeito do subjuntivo depois de um verbo no passado. Para relatar uma pergunta de sim ou não, use \"preguntar si\" + indicativo. Fórmula: \"pidió que\" + imperfeito do subjuntivo; \"preguntó si\" + indicativo. Erro comum: \"Ella preguntó que yo tenía hambre\"; diga \"Ella preguntó si yo tenía hambre\". Dica: \"si\" significa 'se' (no sentido de 'whether'), então ocupa o lugar dos pontos de interrogação. Exemplos: \"Me pidió que lo ayudara y preguntó si habíamos comido.\", \"Nos pidieron que esperáramos en la fila.\""
  },
  "reported-time-shifts": {
-  "t": "Palavras de tempo e lugar no discurso indireto",
-  "x": "No discurso indireto, \"mañana\" vira \"al día siguiente\", \"ayer\" vira \"el día anterior\" e \"aquí\" vira \"allí\". Exemplo: \"Dijo que lo haría al día siguiente\"."
+  "t": "Mudanças de tempo e lugar no discurso indireto",
+  "x": "Quando você relata falas mais tarde ou em outro lugar, as palavras que indicam tempo ou lugar precisam mudar. Fórmula: \"hoy\" passa a \"ese día\", \"mañana\" passa a \"al día siguiente\", \"ayer\" passa a \"el día anterior\", \"ahora\" passa a \"entonces\" e \"aquí\" passa a \"allí\". Erro comum: \"Dijo que lo haría mañana\"; diga \"Dijo que lo haría al día siguiente\". Dica: pergunte-se como a palavra se vê a partir do novo momento, porque 'tomorrow' vira 'the next day'. Exemplos: \"Dijo que lo haría al día siguiente y que allí hacía frío.\", \"Me explicó que el día anterior había llovido mucho.\""
  },
  "relative-el-cual": {
-  "t": "\"El cual\" e \"la cual\"",
-  "x": "Depois de preposição, pode-se usar \"el cual\", \"la cual\", \"los cuales\" ou \"las cuales\" no lugar de \"que\", concordando com o substantivo. Exemplo: \"La razón por la cual renuncié es personal\"."
+  "t": "El cual e la cual depois de preposições",
+  "x": "\"El cual\", \"la cual\", \"los cuales\" e \"las cuales\" substituem \"que\" depois de uma preposição, sobretudo no espanhol cuidado ou escrito. Concordam com o substantivo a que se referem. Fórmula: substantivo + preposição + artigo + \"cual\" (ou \"cuales\"). Erro comum: \"La ciudad en cual nací\"; diga \"La ciudad en la cual nací\". Dica: aqui \"cual\" não leva acento, e muitas vezes pode ser trocado por \"el que\". Exemplos: \"La razón por la cual renuncié es personal.\", \"Esta es la ciudad en la cual nací.\", \"Los amigos con los cuales viajé son muy divertidos.\""
  },
  "relative-cuyo": {
-  "t": "\"Cuyo\" (cujo)",
-  "x": "\"Cuyo\" significa \"cujo\" e concorda com a coisa possuída, não com o possuidor. Exemplo: \"El autor cuyo libro leí vive en Bogotá\"."
+  "t": "Cuyo, cuya, cuyos, cuyas: 'cujo'",
+  "x": "\"Cuyo\" significa 'whose' (cujo) e liga um substantivo ao possuidor. Concorda com a coisa possuída, não com o possuidor. Fórmula: possuidor + \"cuyo / cuya / cuyos / cuyas\" + substantivo possuído. Erro comum: \"La mujer cuya hijo es médico\"; diga \"La mujer cuyo hijo es médico\". Dica: não coloque artigo entre \"cuyo\" e o substantivo, e pergunte qual substantivo vem logo depois, porque \"hijo\" é masculino singular, então \"cuyo\". Exemplos: \"El autor cuyo libro leí vive en Bogotá.\", \"El pueblo cuyas calles son estrechas es muy bonito.\""
  },
  "lo-que-lo-cual": {
   "t": "\"Lo que\" e \"lo cual\"",

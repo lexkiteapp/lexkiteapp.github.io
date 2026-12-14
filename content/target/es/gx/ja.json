@@ -480,124 +480,124 @@
   "x": "人が言ったことを伝えるには、\"dijo que\"を使い、動詞を過去にします。例:\"Ana dijo: Estoy cansada\"は\"Ana dijo que estaba cansada\"になります。"
  },
  "indirect-questions": {
-  "t": "文の中の疑問文",
-  "x": "\"no sé\"、\"me preguntó\"、\"dime\"などのあとでは、疑問詞のアクセント記号は残りますが、疑問符は付けません。例:\"No sé dónde vive\"。"
+  "t": "間接疑問文：no sé、dime のあと",
+  "x": "間接疑問文とは、平叙文や依頼文の中に入れた疑問文のことで、「知る」「尋ねる」「言う」などの動詞のあとに使います。疑問詞はアクセント記号を残しますが、疑問符は付けません。公式：\"no sé\" / \"me preguntó\" / \"dime\" + 疑問詞 + 動詞（+ 主語）。よくある間違い：\"No sé donde vive\"。正しくは \"No sé dónde vive\"。ヒント：過去の動詞のあとでは、埋め込まれた動詞は通常、線過去になります。例文：\"Me preguntó dónde vivía.\"、\"No sé qué hora es.\"、\"Dime a qué hora empieza la clase.\""
  },
  "tag-questions": {
-  "t": "付加疑問で確認する",
-  "x": "文末に\"¿verdad?\"か\"¿no?\"を付けると、相手に確認を求められます。例:\"Vienes mañana, ¿verdad?\""
+  "t": "確認の付加疑問：¿verdad? と ¿no?",
+  "x": "相手の同意を期待するときや、何かを確かめたいときは、平叙文の終わりに短い付加疑問を添えます。文は通常の語順のままで、付加疑問の前にコンマを置きます。公式：平叙文 + コンマ + \"¿verdad?\" または \"¿no?\"。\"¿verdad?\" はどんな文のあとにも使え、\"¿no?\" は主に肯定文のあとで使います。よくある間違い：\"Hace frío, ¿no es?\"。正しくは \"Hace frío, ¿verdad?\"。ヒント：英語の ‘isn't it?’ や ‘don't you?’ と違い、この付加疑問は決して変化しません。例文：\"Vienes mañana, ¿verdad?\"、\"Hace frío, ¿no?\"、\"Mañana no hay clase, ¿verdad?\""
  },
  "exclamations-que": {
-  "t": "quéとcuántoの感嘆文",
-  "x": "感嘆文で、形容詞の前には\"qué\"を使います。名詞の前には\"cuánto\"か\"cuánta\"を使い、名詞に一致させます。例:\"¡Qué bonito!\"、\"¡Cuánta gente!\""
+  "t": "qué と cuánto の感嘆文",
+  "x": "感嘆文は驚き、称賛、いらだちを表します。形容詞の前には \"qué\"、名詞の前には \"cuánto\" を使い、名詞の性と数に一致させます。公式：\"¡Qué + adjective!\" または \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\"。よくある間違い：\"¡Cuánto bonito!\"。正しくは \"¡Qué bonito!\"。ヒント：\"qué\" は変化せず、形容詞の前で「なんて」を表します。\"cuánto\" は「こんなにたくさんの」の意味で、名詞に一致します。どちらもアクセントを残し、文頭と文末に記号を付けます。例文：\"¡Qué bonito!\"、\"¡Cuánta gente hay aquí!\"、\"¡Cuántos libros tienes!\""
  },
  "diminutives": {
-  "t": "縮小辞 -ito・-ita",
-  "x": "語に-itoか-itaを付けると、「小さい」ことや親しみを表します。語尾は名詞の性と数に一致します。例:\"perrito\"、\"casita\"。"
+  "t": "指小辞 -ito と -ita",
+  "x": "指小辞は、小さいものや親しみを表し、スペイン語話者はとてもよく使います。公式：語尾の -o または -a を取って -ito または -ita を付けます。つまり \"perro\" は \"perrito\"、\"casa\" は \"casita\" になります。語尾は名詞の性と数を保ち、形容詞にも付けられます。よくある間違い：\"una casito\"。正しくは \"una casita\"。ヒント：指小辞の母音は名詞に従い、話し手や大きさには左右されません。例文：\"Mi perrito es chiquito y vive en una casita.\"、\"¿Me das un poquito de agua, por favor?\""
  },
  "years-dates-long": {
   "t": "年と完全な日付",
-  "x": "年は全部言います。\"mil novecientos noventa\"、\"dos mil veinticinco\"。日付は、日、\"de\"、月、\"de\"、年の順に言います。例:\"el cinco de marzo de dos mil veinticinco\"。"
+  "x": "年は、英語のように2桁ずつ区切らず、ひとつの数として読みます：1995 は \"mil novecientos noventa y cinco\"、2024 は \"dos mil veinticuatro\" です。日付は、日、\"de\"、月、\"de\"、年の順に言います。公式：\"el\" + 日 + \"de\" + 月 + \"de\" + 年。1日は \"primero\" を使います：\"el primero de enero\"。よくある間違い：\"el doce octubre dos mil veinticuatro\"。正しくは \"el doce de octubre de dos mil veinticuatro\"。ヒント：\"de\" は2回言います。例文：\"Nací en mil novecientos noventa y cinco.\"、\"Hoy es el doce de octubre de dos mil veinticuatro.\""
  },
  "future-perfect": {
-  "t": "未来完了",
-  "x": "未来のある時点までに完了していることや、過去についての推量を表すには、\"habré\"（\"haber\"の未来形）＋過去分詞を使います。例: \"Para el viernes ya habré terminado el informe\"。"
+  "t": "未来完了：habré + 過去分詞",
+  "x": "未来完了は、未来のある時点までに完了しているであろうことを表します。過去についての推測を表すこともできます。公式：\"habré, habrás, habrá, habremos, habrán\" + 過去分詞。よくある間違い：\"Cuando llegues, ella ya había salido\"。正しくは \"Cuando llegues, ella ya habrá salido\"。ヒント：英語の ‘will have + 過去分詞’ に当たるので、‘明日までに’ や ‘来年’ などの未来を示す語があれば \"habr-\" を使います。例文：\"Para el viernes ya habré terminado el informe.\"、\"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
  },
  "conditional-perfect": {
-  "t": "過去未来（条件法完了）",
-  "x": "実際には起こらなかったが起こっただろうことを表すには、\"habría\"＋過去分詞を使います。例: \"Yo no habría aceptado esa oferta\"。"
+  "t": "過去未来完了：habría + 過去分詞",
+  "x": "過去未来完了は、起こるはずだったが起こらなかったことを表します。後悔、過去についての助言、過去の非現実の条件の結果に使います。公式：\"habría, habrías, habría, habríamos, habrían\" + 過去分詞。よくある間違い：\"Yo en tu lugar no he aceptado ese trabajo\"。正しくは \"Yo en tu lugar no habría aceptado ese trabajo\"。ヒント：\"habría\" は英語の ‘would have’、\"habré\" は ‘will have’ に当たるので、混同しないでください。例文：\"Yo no habría aceptado esa oferta.\"、\"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
  },
  "subj-imperfect-forms": {
-  "t": "接続法過去の活用形",
-  "x": "点過去の\"ellos\"の形から-ronを取り、-ra, -ras, -ra, -ramos, -ranを付けます。例: \"habló\"から\"hablaran\"になります。\"quería que me ayudaras\"。"
+  "t": "接続法不完了過去の活用形",
+  "x": "接続法不完了過去は、接続法現在が現れる場面で、きっかけとなる語が過去のときに使います。点過去の \"ellos\" の形から -ron を取り、-ra, -ras, -ra, -ramos, -ran を付けます。\"nosotros\" の形にはアクセント記号が付きます。公式：\"hablaron\" から \"hablara\"、\"dijeron\" から \"dijera\"。よくある間違い：\"Quería que me ayudas\"。正しくは \"Quería que me ayudaras\"。ヒント：不規則な点過去は語幹を引き継ぐので、\"tuvieron\" から \"tuviera\" になります。例文：\"Quería que me ayudaras con la mudanza.\"、\"Era necesario que ellos dijeran la verdad.\""
  },
  "subj-perfect": {
-  "t": "接続法現在完了",
-  "x": "完了した行為について、感情・疑い・可能性を表す表現のあとでは、\"haya\"＋過去分詞を使います。例: \"Me alegra que hayas llegado bien\"。"
+  "t": "接続法現在完了：haya + 過去分詞",
+  "x": "感情、疑い、可能性を表すきっかけの語のあとで、完了した動作を言うときに接続法現在完了を使います。公式：\"haya, hayas, haya, hayamos, hayan\" + 過去分詞。これは \"he llegado\" の接続法版で、\"he\" が \"haya\" に変わります。よくある間違い：\"Me alegra que has llegado bien\"。正しくは \"Me alegra que hayas llegado bien\"。ヒント：きっかけの語が現在で、動作がすでに終わっているなら、ふつうの接続法現在ではなく \"haya + participle\" を選びます。例文：\"Me alegra que hayas llegado bien.\"、\"Es posible que ellos ya hayan leído la noticia.\""
  },
  "subj-pluperfect": {
-  "t": "接続法過去完了",
-  "x": "起こらなかった過去についての願望や条件には、\"hubiera\"＋過去分詞を使います。例: \"Ojalá hubiera estudiado más\"。"
+  "t": "接続法過去完了：hubiera + 過去分詞",
+  "x": "接続法過去完了は、起こらなかった過去について、つまり願望、後悔、過去の条件を述べるときに使います。動作がさらに前に起きた場合の、過去のきっかけの語のあとにも使います。公式：\"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + 過去分詞。よくある間違い：\"Ojalá yo había estudiado más\"。正しくは \"Ojalá yo hubiera estudiado más\"。ヒント：\"había + participle\" の接続法版です。\"ojalá\" や、過去の非現実を表す \"si\" のあとでは \"hubiera\" を使います。例文：\"Ojalá hubiera estudiado más.\"、\"Me molestó que no me hubieras avisado.\""
  },
  "si-past-unreal": {
-  "t": "過去の非現実の条件",
-  "x": "過去の非現実の条件には、\"si\"＋接続法過去完了を使い、結果の部分には条件法完了を使います。例: \"Si hubiera sabido la verdad, habría actuado distinto\"。"
+  "t": "Si + hubiera：過去の非現実の条件文",
+  "x": "第3条件文は、過去が違っていたらどうなったかを思い描きます。起こらなかった過去の条件と、その結果を述べます。公式：\"si\" + \"hubiera\" + 過去分詞、続いて \"habría\" + 過去分詞。よくある間違い：\"Si habría sabido la verdad, habría actuado distinto\"。正しくは \"Si hubiera sabido la verdad, habría actuado distinto\"。ヒント：ここでは \"si\" の直後に条件法を置いてはいけません。英語の ‘if I had known’ と同じで、\"si\" 節は接続法を取ります。例文：\"Si hubiera sabido la verdad, habría actuado distinto.\"、\"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
  },
  "si-mixed": {
-  "t": "混合条件文",
-  "x": "過去の非現実の条件と現在の結果を組み合わせます。\"si\"＋接続法過去完了、そのあとに単純条件法を使います。例: \"Si hubiera estudiado medicina, ahora sería doctora\"。"
+  "t": "混合条件文：過去の条件、現在の結果",
+  "x": "混合条件文は、過去の非現実の条件を、今も当てはまる結果に結び付けます。公式：\"si\" + \"hubiera\" + 過去分詞、続いて単純条件法（\"sería\"、\"viviría\"、\"tendría\"）。\"ahora\" のような語が現在の結果を示します。よくある間違い：\"Si hubiera estudiado medicina, ahora soy doctora\"。正しくは \"Si hubiera estudiado medicina, ahora sería doctora\"。ヒント：過去の条件には複合形、現在の結果には単純形を使います。例文：\"Si hubiera estudiado medicina, ahora sería doctora.\"、\"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
  },
  "como-si": {
-  "t": "\"Como si\"（まるで〜のように）",
-  "x": "\"Como si\"のあとには必ず接続法過去または接続法過去完了が続きます。例: \"Habla como si lo supiera todo\"。"
+  "t": "Como si + 接続法：「まるで〜かのように」",
+  "x": "\"Como si\" は、あるものを想像上の状況にたとえるもので、常に接続法を取ります。主動詞と同じ時の状況には接続法不完了過去、それより前の状況には接続法過去完了を使います。公式：\"como si\" + 接続法不完了過去または過去完了。よくある間違い：\"Camina como si está cansado\"。正しくは \"Camina como si estuviera cansado\"。ヒント：英語の ‘as if he were’ と同じで、\"como si\" のあとには接続法現在も直説法も決して使いません。例文：\"Habla como si lo supiera todo.\"、\"Me trata como si yo fuera un niño.\""
  },
  "sequence-of-tenses-subj": {
   "t": "接続法の時制の一致",
-  "x": "主節の動詞が過去なら、接続法の動詞は過去形にします。主節の動詞が現在または未来なら、接続法現在を使います。例: \"Me pidió que le prestara dinero\"、\"Espero que me lo devuelva\"。"
+  "x": "接続法の動詞の時制は、主動詞の時制によって決まります。公式：主動詞が現在、未来、または命令なら接続法現在、主動詞が過去時制なら接続法不完了過去。よくある間違い：\"Ayer me pidió que le devuelvo su libro\"。正しくは \"Ayer me pidió que le devolviera su libro\"。ヒント：最初の動詞を見て合わせます。過去のきっかけには \"-ra\" 語尾、現在のきっかけには \"-e/-a\" 語尾です。例文：\"Me pidió que le prestara dinero.\"、\"Espero que me lo devuelva.\"、\"Siempre quise que mis hijos fueran felices.\""
  },
  "aunque-subjunctive": {
-  "t": "接続法を伴う\"Aunque\"",
-  "x": "\"Aunque\"は、既知の事実には直説法、不確かなことや仮定のことには接続法を取ります。例: \"Aunque llueva, saldré a correr\"。"
+  "t": "Aunque + 接続法：「たとえ〜でも」",
+  "x": "\"Aunque\" は「〜だけれども」とも「たとえ〜でも」とも訳せます。話し手が知っている事実や認めている事実には直説法、不確かなこと、仮定のこと、未来のことには接続法を使います。公式：\"aunque\" + 直説法（既知の事実）または \"aunque\" + 接続法（不確か）。よくある間違い：\"Aunque mañana lloverá, iremos a la playa\"。正しくは \"Aunque mañana llueva, iremos a la playa\"。ヒント：事実を述べているのか、想像しているのかを自分に問いかけましょう。例文：\"Aunque llueva, saldré a correr.\"、\"Aunque llueve, saldré a correr.\"、\"Aunque algún día tenga mucho dinero, no cambiaré.\""
  },
  "relative-unknown-antecedent": {
-  "t": "不特定の人・物を指す関係節",
-  "x": "存在しないかもしれない、または特定されていない人や物を探している場合、関係節は接続法になります。例: \"Busco a alguien que hable japonés\"。"
+  "t": "不特定の人や物に対する接続法",
+  "x": "存在しないかもしれない人や物、あるいは特定できない人や物を描写するとき、\"que\" の節は接続法を取ります。その人や物が既知で実在するなら直説法を使います。公式：\"busco / necesito / quiero\" + 名詞 + \"que\" + 接続法。よくある間違い：\"Busco un libro que habla de historia antigua\"。正しくは \"Busco un libro que hable de historia antigua\"。ヒント：「〜するようなもの（どれでもよい）」なら接続法、「あの〜するもの」なら直説法です。例文：\"Busco a alguien que hable japonés.\"、\"Quiero un trabajo que me permita viajar.\""
  },
  "relative-negative-antecedent": {
-  "t": "否定のあとの関係節",
-  "x": "\"no hay\"、\"nadie\"、\"ninguno\"、\"nada\"のあとでは、関係節は接続法になります。例: \"No hay nadie que sepa la respuesta\"。"
+  "t": "nadie、nada、ninguno のあとの接続法",
+  "x": "\"no hay\"、\"nadie\"、\"ninguno\"、\"nada\" のような否定の内容のあとでは、描写されるものが存在しないため、\"que\" の節は接続法を取ります。公式：\"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + 接続法。よくある間違い：\"No hay nadie que sabe cantar así\"。正しくは \"No hay nadie que sepa cantar así\"。ヒント：誰も存在しないのなら、その人について事実を述べることはできないので、接続法を使います。例文：\"No hay nadie que sepa la respuesta.\"、\"No conozco a ninguna persona que hable tres idiomas.\"、\"Aquí no hay nada que me guste.\""
  },
  "adverbial-time-subjunctive": {
-  "t": "時を表す接続詞のあとの接続法",
-  "x": "\"cuando\"、\"en cuanto\"、\"hasta que\"のあとでは、未来の出来事に接続法を使います。\"antes de que\"は常に接続法を取ります。例: \"En cuanto termine, te aviso\"。"
+  "t": "cuando、en cuanto、hasta que のあとの接続法",
+  "x": "\"cuando\"、\"en cuanto\"、\"hasta que\"、\"después de que\" のあとでは、まだ起きていない出来事に接続法を使います。習慣や過去の事実には直説法を使います。\"Antes de que\" は常に接続法を取ります。公式：時を表す語 + 接続法現在 + 未来または命令。よくある間違い：\"En cuanto terminaré el trabajo, te llamaré\"。正しくは \"En cuanto termine el trabajo, te llamaré\"。ヒント：未来の意味は主節にあります。例文：\"En cuanto termine, te aviso.\"、\"Antes de que te vayas, firma aquí.\"、\"Cuando lleguemos a Lima, visitaremos el museo.\""
  },
  "conjunctions-condition-purpose": {
-  "t": "条件・目的の接続詞",
-  "x": "\"Con tal de que\"、\"a menos que\"、\"para que\"、\"sin que\"のあとには必ず接続法が続きます。例: \"Te lo presto con tal de que me lo devuelvas\"。"
+  "t": "a menos que、con tal de que、sin que",
+  "x": "条件、目的、例外を表す接続詞のなかには、常に接続法を取るものがあります：\"a menos que\"（「〜でない限り」）、\"con tal de que\"（「〜でありさえすれば」）、\"para que\"（「〜するために」）、\"sin que\"（「〜せずに」）。公式：接続詞 + 接続法。よくある間違い：\"Te presto el carro con tal de que lo devuelves lleno\"。正しくは \"Te presto el carro con tal de que lo devuelvas lleno\"。ヒント：この4つはセットで覚えましょう。直説法が続くことはありません。例文：\"Te lo presto con tal de que me lo devuelvas.\"、\"Habla despacio para que todos te entiendan.\"、\"No iremos a menos que salga el sol.\""
  },
  "quiza-tal-vez": {
-  "t": "\"Quizás\"、\"tal vez\"、\"a lo mejor\"",
-  "x": "\"Quizás\"と\"tal vez\"は通常、接続法を取ります。\"a lo mejor\"は直説法を取ります。例: \"Quizás venga mañana\"、\"A lo mejor tiene razón\"。"
+  "t": "Quizás、tal vez、a lo mejor",
+  "x": "これらの表現はどれも「たぶん」という意味です。\"Quizás\" と \"tal vez\" は、話し手が確信していないため、たいてい接続法を取ります。一方、\"a lo mejor\" は常に直説法を取ります。公式：\"quizás / tal vez\" + 接続法；\"a lo mejor\" + 直説法。よくある間違い：\"A lo mejor venga mañana\"。正しくは \"A lo mejor viene mañana\"。ヒント：\"a lo mejor\" は口語的な表現で、3つのうち直説法をそのまま続けて安心して使えるのはこれだけです。例文：\"Quizás venga mañana.\"、\"Tal vez ellos tengan razón.\"、\"A lo mejor tiene razón.\""
  },
  "ojala-imperfect": {
-  "t": "接続法過去を伴う\"Ojalá\"",
-  "x": "\"Ojalá\"＋接続法過去は、現在や未来についての実現しにくい願望を表します。例: \"Ojalá tuviera más tiempo libre\"。"
+  "t": "Ojalá + 接続法不完了過去",
+  "x": "\"Ojalá\" は願望を表します。接続法不完了過去と使うと、英語の ‘I wish I had...’ のように、現在や未来についての実現しそうにない、あるいは不可能な願いを表します。公式：\"ojalá\" + 接続法不完了過去。よくある間違い：\"Ojalá tengo más tiempo libre\"。正しくは \"Ojalá tuviera más tiempo libre\"。ヒント：\"Ojalá tenga tiempo\"（現実的な希望）と \"Ojalá tuviera tiempo\"（叶いにくい願い）を比べてみましょう。\"-ra\" の形は距離感を加えます。例文：\"Ojalá tuviera más tiempo libre.\"、\"Ojalá yo pudiera hablar francés.\"、\"Ojalá tuviéramos más dinero para viajar.\""
  },
  "passive-ser-agent": {
-  "t": "\"ser\"と行為者を使う受動態",
-  "x": "\"ser\"＋過去分詞（主語に性数一致）＋\"por\"＋行為者を使います。例: \"La novela fue escrita por un autor chileno\"。"
+  "t": "ser と por を使う受け身",
+  "x": "受け身は、動作を受けるものを先頭に置き、しばしば誰がしたかも示します。ニュース、歴史、改まった文章でよく使われます。公式：主語 + \"ser\" + 過去分詞（主語に一致）+ \"por\" + 動作主。よくある間違い：\"La casa fue construido por mis abuelos\"。正しくは \"La casa fue construida por mis abuelos\"。ヒント：過去分詞は形容詞のように働くので、\"construida\" は \"casa\" に合わせて女性単数でなければなりません。例文：\"La novela fue escrita por un autor chileno.\"、\"Estos cuadros fueron pintados por un artista famoso.\""
  },
  "passive-se-vs-ser": {
-  "t": "受動の\"se\"と\"ser\"の違い",
-  "x": "行為者を示さないときは、スペイン語では受動の\"se\"が好まれ、動詞は名詞に一致します。行為者があるときは\"ser\"を使います。例: \"Se aprobaron las leyes nuevas\"、\"Fueron aprobadas por el congreso\"。"
+  "t": "se の受け身と ser の受け身",
+  "x": "スペイン語には2種類の受け身があります。誰がしたかを言わないときは受け身の \"se\" がよく使われ、動詞は名詞に一致します。動作主を示すときは、特に改まった文章で \"ser\" の受け身が現れます。公式：\"se\" + 動詞 + 名詞；または \"ser\" + 過去分詞 + \"por\"。よくある間違い：\"Se vende muchas casas nuevas\"。正しくは \"Se venden muchas casas nuevas\"。ヒント：\"se\" の受け身には \"por\" を決して加えません。例文：\"Se aprobaron las leyes nuevas.\"、\"Las leyes fueron aprobadas por el Congreso.\""
  },
  "estar-participle": {
-  "t": "\"Estar\"＋過去分詞（結果の状態）",
-  "x": "\"Estar\"＋過去分詞は、動作の結果として生じた状態を表し、過去分詞は名詞に一致します。例: \"La puerta está cerrada\"。"
+  "t": "Estar + 過去分詞：結果の状態",
+  "x": "\"Estar\" + 過去分詞は、形容詞のように、完了した動作の結果としての状態を表します。過去分詞は名詞の性と数に一致します。公式：名詞 + \"estar\" + 過去分詞。よくある間違い：\"La tienda ya es cerrada\"。正しくは \"La tienda ya está cerrada\"。ヒント：\"ser\" + 過去分詞は動作（「誰かに閉められた」）を表し、\"estar\" + 過去分詞は結果（「今は閉まっている」）を表します。例文：\"La puerta está cerrada y las cartas ya están enviadas.\"、\"Las ventanas están abiertas desde la mañana.\""
  },
  "ser-estar-meaning-change": {
-  "t": "\"Ser\"と\"estar\"で意味が変わる",
-  "x": "一部の形容詞は意味が変わります。\"ser listo\"は賢いこと、\"estar listo\"は準備ができていること。\"ser aburrido\"は退屈な人であること、\"estar aburrido\"は退屈していること。例: \"Mi jefe es listo, pero no está listo para la reunión\"。"
+  "t": "ser と estar で意味が変わる",
+  "x": "形容詞のなかには、\"ser\" と \"estar\" で意味が変わるものがあります。\"ser\" では持続的な性質を、\"estar\" では状態や状況を表します。公式：\"ser listo\" は「賢い」、\"estar listo\" は「準備ができている」；\"ser aburrido\" は「退屈な（人・物）」、\"estar aburrido\" は「退屈している」；\"ser verde\" は「緑色だ」、\"estar verde\" は「未熟だ」。よくある間違い：\"El niño es listo para salir\"。正しくは \"El niño está listo para salir\"。ヒント：これらの組み合わせは別々の単語として覚えましょう。例文：\"Mi jefe es listo, pero no está listo para la reunión.\"、\"Esa fruta está verde todavía.\""
  },
  "reported-backshift": {
-  "t": "間接話法: 時制の変化",
-  "x": "伝える動詞が過去のとき、時制は一つ前にずれます。現在は線過去に、点過去は過去完了に、未来は条件法になります。例: \"Dijo que había terminado y que vendría mañana\"。"
+  "t": "間接話法：時制のずれ",
+  "x": "\"dijo\" のような過去の動詞が、誰かの言ったことを導くとき、時制は一段階さかのぼります。公式：現在は線過去に、点過去または現在完了は過去完了に、未来は条件法になります。よくある間違い：\"Dijo que tiene frío\"。正しくは \"Dijo que tenía frío\"。ヒント：英語の ‘He said he was...’ と考え方は同じですが、スペイン語ではそのたびに対応する形が必要です。例文：\"Dijo que había terminado y que vendría mañana.\"、\"Ayer me dijo que estaba muy cansada.\"、\"Prometió que me llamaría.\""
  },
  "reported-commands-questions": {
-  "t": "間接話法の命令と疑問",
-  "x": "命令は\"que\"＋接続法過去で伝え、はい・いいえで答える疑問文は\"si\"で伝えます。例: \"Me pidió que lo ayudara y preguntó si habíamos comido\"。"
+  "t": "依頼や質問の間接話法",
+  "x": "命令や依頼を伝えるには、過去の動詞のあとで \"pedir\" や \"decir\" などの動詞 + \"que\" + 接続法不完了過去を使います。はい・いいえで答える質問を伝えるには、\"preguntar si\" + 直説法を使います。公式：\"pidió que\" + 接続法不完了過去；\"preguntó si\" + 直説法。よくある間違い：\"Ella preguntó que yo tenía hambre\"。正しくは \"Ella preguntó si yo tenía hambre\"。ヒント：\"si\" は「〜かどうか」の意味で、疑問符の代わりをします。例文：\"Me pidió que lo ayudara y preguntó si habíamos comido.\"、\"Nos pidieron que esperáramos en la fila.\""
  },
  "reported-time-shifts": {
-  "t": "間接話法の時と場所の語",
-  "x": "間接話法では、\"mañana\"は\"al día siguiente\"に、\"ayer\"は\"el día anterior\"に、\"aquí\"は\"allí\"に変わります。例: \"Dijo que lo haría al día siguiente\"。"
+  "t": "間接話法での時と場所のずれ",
+  "x": "あとから、あるいは別の場所で人の言葉を伝えるときは、時や場所を指す語を変えなければなりません。公式：\"hoy\" は \"ese día\"、\"mañana\" は \"al día siguiente\"、\"ayer\" は \"el día anterior\"、\"ahora\" は \"entonces\"、\"aquí\" は \"allí\" になります。よくある間違い：\"Dijo que lo haría mañana\"。正しくは \"Dijo que lo haría al día siguiente\"。ヒント：その語が新しい時点からどう見えるかを考えましょう。「明日」は「その翌日」になるからです。例文：\"Dijo que lo haría al día siguiente y que allí hacía frío.\"、\"Me explicó que el día anterior había llovido mucho.\""
  },
  "relative-el-cual": {
-  "t": "\"El cual\"と\"la cual\"",
-  "x": "前置詞のあとでは、\"que\"の代わりに\"el cual\"、\"la cual\"、\"los cuales\"、\"las cuales\"を名詞に一致させて使えます。例: \"La razón por la cual renuncié es personal\"。"
+  "t": "前置詞のあとの el cual と la cual",
+  "x": "前置詞のあとでは、\"El cual\"、\"la cual\"、\"los cuales\"、\"las cuales\" が \"que\" の代わりになります。特に丁寧な話し言葉や書き言葉で使われます。これらは指している名詞に一致します。公式：名詞 + 前置詞 + 冠詞 + \"cual\"（または \"cuales\"）。よくある間違い：\"La ciudad en cual nací\"。正しくは \"La ciudad en la cual nací\"。ヒント：ここでの \"cual\" にはアクセント記号が付かず、たいてい \"el que\" に置き換えられます。例文：\"La razón por la cual renuncié es personal.\"、\"Esta es la ciudad en la cual nací.\"、\"Los amigos con los cuales viajé son muy divertidos.\""
  },
  "relative-cuyo": {
-  "t": "\"Cuyo\"（その〜が）",
-  "x": "\"Cuyo\"は「その人の〜」を意味し、持ち主ではなく所有されるものに一致します。例: \"El autor cuyo libro leí vive en Bogotá\"。"
+  "t": "Cuyo、cuya、cuyos、cuyas：「その〜が」",
+  "x": "\"Cuyo\" は「その〜の」を意味し、名詞と所有者を結び付けます。所有者ではなく、所有されるものに一致します。公式：所有者 + \"cuyo / cuya / cuyos / cuyas\" + 所有される名詞。よくある間違い：\"La mujer cuya hijo es médico\"。正しくは \"La mujer cuyo hijo es médico\"。ヒント：\"cuyo\" と名詞の間に冠詞を入れないこと。すぐあとに来る名詞がどれかを確かめましょう。\"hijo\" は男性単数なので \"cuyo\" になります。例文：\"El autor cuyo libro leí vive en Bogotá.\"、\"El pueblo cuyas calles son estrechas es muy bonito.\""
  },
  "lo-que-lo-cual": {
   "t": "\"Lo que\"と\"lo cual\"",

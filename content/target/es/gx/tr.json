@@ -480,124 +480,124 @@
   "x": "Birinin söylediğini aktarmak için \"dijo que\" kullanılır ve fiil geçmişe kaydırılır. Örnek: \"Ana dijo: Estoy cansada\", \"Ana dijo que estaba cansada\" olur."
  },
  "indirect-questions": {
-  "t": "Cümle içindeki sorular",
-  "x": "\"no sé\", \"me preguntó\" ve \"dime\" gibi kalıplardan sonra soru sözcüğü vurgusunu korur ama soru işareti kullanılmaz. Örnek: \"No sé dónde vive\"."
+  "t": "no sé, dime sonrası dolaylı sorular",
+  "x": "Dolaylı soru, bir cümlenin ya da isteğin içine yerleşen sorudur ve 'bilmek', 'sormak' veya 'söylemek' gibi fiillerden sonra gelir. Soru sözcüğü yazılı vurgusunu korur ama soru işareti kullanılmaz. Formül: \"no sé\" / \"me preguntó\" / \"dime\" + soru sözcüğü + fiil (+ özne). Sık yapılan hata: \"No sé donde vive\"; doğrusu \"No sé dónde vive\". İpucu: Geçmiş zamanlı fiilden sonra iç cümledeki fiil genelde imperfecto olur. Örnekler: \"Me preguntó dónde vivía.\", \"No sé qué hora es.\", \"Dime a qué hora empieza la clase.\""
  },
  "tag-questions": {
-  "t": "Soru ekleriyle onay isteme",
-  "x": "Dinleyiciden onay istemek için cümlenin sonuna \"¿verdad?\" veya \"¿no?\" eklenir. Örnek: \"Vienes mañana, ¿verdad?\""
+  "t": "Onay soruları: ¿verdad? ve ¿no?",
+  "x": "Dinleyicinin katılmasını beklediğinizde ya da bir şeyi doğrulamak istediğinizde cümlenin sonuna kısa bir ek ekleyin. Cümle normal sözcük sırasını korur ve ekten önce virgül gelir. Formül: cümle + virgül + \"¿verdad?\" ya da \"¿no?\". \"¿verdad?\" her cümleden sonra, \"¿no?\" çoğunlukla olumlu cümlelerden sonra kullanılır. Sık yapılan hata: \"Hace frío, ¿no es?\"; doğrusu \"Hace frío, ¿verdad?\". İpucu: İngilizcedeki 'isn't it?' ya da 'don't you?' gibi değil, bu ek asla değişmez. Örnekler: \"Vienes mañana, ¿verdad?\", \"Hace frío, ¿no?\", \"Mañana no hay clase, ¿verdad?\""
  },
  "exclamations-que": {
-  "t": "Qué ve cuánto ile ünlemler",
-  "x": "Ünlemde sıfattan önce \"qué\" kullanılır. İsimden önce \"cuánto\" veya \"cuánta\" kullanılır ve isme uyar. Örnek: \"¡Qué bonito!\" ve \"¡Cuánta gente!\""
+  "t": "qué ve cuánto ile ünlemler",
+  "x": "Ünlemler şaşkınlık, hayranlık ya da sıkıntı gösterir. Sıfattan önce \"qué\", isimden önce \"cuánto\" kullanın; isme cinsiyet ve sayıda uyar. Formül: \"¡Qué + adjective!\" ya da \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\". Sık yapılan hata: \"¡Cuánto bonito!\"; doğrusu \"¡Qué bonito!\". İpucu: \"qué\" hiç değişmez ve sıfatlarla 'ne kadar' anlamına gelir; \"cuánto\" ise 'çok fazla' demektir ve isme uyar. İkisinde de vurguyu, başta ve sonda da işaretleri koruyun. Örnekler: \"¡Qué bonito!\", \"¡Cuánta gente hay aquí!\", \"¡Cuántos libros tienes!\""
  },
  "diminutives": {
-  "t": "Küçültme ekleri -ito ve -ita",
-  "x": "Küçüklüğü ya da sevgiyi göstermek için sözcüğe -ito veya -ita eklenir. Ek, ismin cinsine ve sayısına uyar. Örnek: \"perrito\", \"casita\"."
+  "t": "-ito ve -ita küçültme ekleri",
+  "x": "Küçültme eki bir şeyi küçük gösterir ya da sevgi belirtir; İspanyolca konuşanlar bunu sürekli kullanır. Formül: sondaki -o ya da -a düşer, yerine -ito ya da -ita gelir; böylece \"perro\" \"perrito\", \"casa\" \"casita\" olur. Ek, ismin cinsiyetini ve sayısını korur; sıfatlar da bu eki alabilir. Sık yapılan hata: \"una casito\"; doğrusu \"una casita\". İpucu: Küçültmenin ünlüsü konuşana ya da boyuta değil, isme uyar. Örnekler: \"Mi perrito es chiquito y vive en una casita.\", \"¿Me das un poquito de agua, por favor?\""
  },
  "years-dates-long": {
   "t": "Yıllar ve tam tarihler",
-  "x": "Yıllar tam olarak söylenir: \"mil novecientos noventa\" veya \"dos mil veinticinco\". Tarihler gün, \"de\", ay, \"de\", yıl şeklinde söylenir. Örnek: \"el cinco de marzo de dos mil veinticinco\"."
+  "x": "Yılları İngilizcedeki gibi ikili gruplar halinde değil, tek bir sayı olarak söyleyin: 1995 \"mil novecientos noventa y cinco\", 2024 \"dos mil veinticuatro\" olur. Tarihte önce gün, sonra \"de\", ay, \"de\" ve yıl gelir. Formül: \"el\" + gün + \"de\" + ay + \"de\" + yıl. Ayın ilk günü için \"primero\" kullanılır: \"el primero de enero\". Sık yapılan hata: \"el doce octubre dos mil veinticuatro\"; doğrusu \"el doce de octubre de dos mil veinticuatro\". İpucu: \"de\" iki kez söylenir. Örnekler: \"Nací en mil novecientos noventa y cinco.\", \"Hoy es el doce de octubre de dos mil veinticuatro.\""
  },
  "future-perfect": {
-  "t": "Gelecekte tamamlanmış zaman",
-  "x": "Gelecekteki bir ana kadar nelerin olmuş olacağını söylemek ya da geçmiş hakkında tahmin yürütmek için \"habré\" (\"haber\" fiilinin gelecek zamanı) + ortaç kullanılır. Örnek: \"Para el viernes ya habré terminado el informe\"."
+  "t": "Gelecekte bitmiş zaman: habré + ortaç",
+  "x": "Gelecekte bitmiş zaman, gelecekteki belli bir ana kadar nelerin olmuş olacağını anlatır. Geçmişle ilgili bir tahmini de ifade edebilir. Formül: \"habré, habrás, habrá, habremos, habrán\" + geçmiş ortaç. Sık yapılan hata: \"Cuando llegues, ella ya había salido\"; doğrusu \"Cuando llegues, ella ya habrá salido\". İpucu: İngilizcedeki 'will have + participle' ile aynıdır; 'yarına kadar' ya da 'gelecek yıl' gibi gelecek işaretlerine bakıp \"habr-\" kullanın. Örnekler: \"Para el viernes ya habré terminado el informe.\", \"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
  },
  "conditional-perfect": {
-  "t": "Tamamlanmış koşul kipi",
-  "x": "Olabilecek ama olmayan şeyi söylemek için \"habría\" + ortaç kullanılır. Örnek: \"Yo no habría aceptado esa oferta\"."
+  "t": "Bitmiş koşul kipi: habría + ortaç",
+  "x": "Bitmiş koşul kipi, olabilecek ama olmamış şeyi anlatır. Pişmanlık, geçmişle ilgili öğüt ve gerçek olmayan geçmiş koşulun sonucu için kullanırız. Formül: \"habría, habrías, habría, habríamos, habrían\" + geçmiş ortaç. Sık yapılan hata: \"Yo en tu lugar no he aceptado ese trabajo\"; doğrusu \"Yo en tu lugar no habría aceptado ese trabajo\". İpucu: \"habría\" İngilizcedeki 'would have', \"habré\" ise 'will have' demektir; karıştırmayın. Örnekler: \"Yo no habría aceptado esa oferta.\", \"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
  },
  "subj-imperfect-forms": {
-  "t": "Subjuntivo geçmiş (imperfecto) biçimleri",
-  "x": "Pretérito'nun \"ellos\" biçiminden -ron atılır ve -ra, -ras, -ra, -ramos, -ran eklenir. Örnek: \"habló\" biçimi \"hablaran\" olur; \"quería que me ayudaras\"."
+  "t": "Subjuntivo imperfecto çekimleri",
+  "x": "Subjuntivo imperfecto, şimdiki subjuntivonun geçeceği yerde, ama geçmiş bir tetikleyiciden sonra kullanılır. Pretéritonun \"ellos\" biçimini alın, -ron'u atın ve -ra, -ras, -ra, -ramos, -ran ekleyin; \"nosotros\" biçiminde vurgu işareti olur. Formül: \"hablaron\" \"hablara\", \"dijeron\" \"dijera\" olur. Sık yapılan hata: \"Quería que me ayudas\"; doğrusu \"Quería que me ayudaras\". İpucu: Düzensiz pretérito gövdesini aktarır; \"tuvieron\" \"tuviera\" olur. Örnekler: \"Quería que me ayudaras con la mudanza.\", \"Era necesario que ellos dijeran la verdad.\""
  },
  "subj-perfect": {
-  "t": "Subjuntivo yakın geçmiş (perfecto)",
-  "x": "Bitmiş bir eylem hakkında duygu, şüphe veya olasılık bildiren ifadelerden sonra \"haya\" + ortaç kullanılır. Örnek: \"Me alegra que hayas llegado bien\"."
+  "t": "Subjuntivo perfecto: haya + ortaç",
+  "x": "Duygu, şüphe ya da olasılık bildiren bir tetikleyiciden sonra bitmiş bir eylem için subjuntivo perfecto kullanın. Formül: \"haya, hayas, haya, hayamos, hayan\" + geçmiş ortaç. Bu, \"he llegado\"nun subjuntivo karşılığıdır: \"he\" \"haya\" olur. Sık yapılan hata: \"Me alegra que has llegado bien\"; doğrusu \"Me alegra que hayas llegado bien\". İpucu: Tetikleyici şimdiki zamandaysa ve eylem bitmişse, sade şimdiki subjuntivo yerine \"haya + participle\" seçin. Örnekler: \"Me alegra que hayas llegado bien.\", \"Es posible que ellos ya hayan leído la noticia.\""
  },
  "subj-pluperfect": {
-  "t": "Subjuntivo geçmişte tamamlanmış zaman",
-  "x": "Geçmişte gerçekleşmemiş dilekler ve koşullar için \"hubiera\" + ortaç kullanılır. Örnek: \"Ojalá hubiera estudiado más\"."
+  "t": "Subjuntivo pluscuamperfecto: hubiera + ortaç",
+  "x": "Subjuntivo pluscuamperfecto, olmamış geçmişi anlatır: dilekler, pişmanlıklar ve geçmiş koşullar. Eylem daha da önce olduysa geçmiş bir tetikleyiciyi de izler. Formül: \"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + geçmiş ortaç. Sık yapılan hata: \"Ojalá yo había estudiado más\"; doğrusu \"Ojalá yo hubiera estudiado más\". İpucu: \"había + participle\"ın subjuntivo ikizidir; gerçek olmayan geçmişte \"ojalá\" ya da \"si\" sonrasında \"hubiera\" kullanın. Örnekler: \"Ojalá hubiera estudiado más.\", \"Me molestó que no me hubieras avisado.\""
  },
  "si-past-unreal": {
-  "t": "Geçmişte gerçek dışı koşullar",
-  "x": "Geçmişteki gerçek dışı bir koşul için \"si\" + subjuntivo pluscuamperfecto kullanılır, sonuç cümlesinde ise tamamlanmış koşul kipi gelir. Örnek: \"Si hubiera sabido la verdad, habría actuado distinto\"."
+  "t": "Si + hubiera: gerçek olmayan geçmiş koşullar",
+  "x": "Üçüncü tip koşul cümlesi, geçmişin nasıl farklı olabileceğini düşünür. Gerçekleşmemiş bir geçmiş koşulu ve sonucunu belirtir. Formül: \"si\" + \"hubiera\" + ortaç, sonra \"habría\" + ortaç. Sık yapılan hata: \"Si habría sabido la verdad, habría actuado distinto\"; doğrusu \"Si hubiera sabido la verdad, habría actuado distinto\". İpucu: Burada \"si\"den hemen sonra koşul kipi koymayın; İngilizcedeki 'if I had known' gibi \"si\" cümlesi subjuntivo alır. Örnekler: \"Si hubiera sabido la verdad, habría actuado distinto.\", \"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
  },
  "si-mixed": {
-  "t": "Karışık koşullar",
-  "x": "Geçmişteki gerçek dışı bir koşulu şimdiki bir sonuçla birleştirin: \"si\" + subjuntivo pluscuamperfecto, ardından yalın koşul kipi. Örnek: \"Si hubiera estudiado medicina, ahora sería doctora\"."
+  "t": "Karma koşullar: geçmiş koşul, şimdiki sonuç",
+  "x": "Karma koşul cümlesi, gerçek olmayan bir geçmiş koşulu şu anda geçerli bir sonuca bağlar. Formül: \"si\" + \"hubiera\" + ortaç, sonra yalın koşul kipi (\"sería\", \"viviría\", \"tendría\"). \"ahora\" gibi sözcükler şimdiki sonucu belirtir. Sık yapılan hata: \"Si hubiera estudiado medicina, ahora soy doctora\"; doğrusu \"Si hubiera estudiado medicina, ahora sería doctora\". İpucu: Geçmiş koşul bileşik biçim, şimdiki sonuç yalın biçim alır. Örnekler: \"Si hubiera estudiado medicina, ahora sería doctora.\", \"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
  },
  "como-si": {
-  "t": "\"Como si\" (sanki)",
-  "x": "\"Como si\" her zaman subjuntivo imperfecto veya pluscuamperfecto ile kullanılır. Örnek: \"Habla como si lo supiera todo\"."
+  "t": "Como si + subjuntivo: 'sanki'",
+  "x": "\"Como si\" bir şeyi hayali bir durumla karşılaştırır ve her zaman subjuntivo alır. Ana fiille aynı anda olan durum için subjuntivo imperfecto, daha önceki durum için pluscuamperfecto kullanın. Formül: \"como si\" + subjuntivo imperfecto ya da pluscuamperfecto. Sık yapılan hata: \"Camina como si está cansado\"; doğrusu \"Camina como si estuviera cansado\". İpucu: İngilizcedeki 'as if he were' gibi, \"como si\"den sonra asla şimdiki subjuntivo ya da bildirme kipi kullanmayın. Örnekler: \"Habla como si lo supiera todo.\", \"Me trata como si yo fuera un niño.\""
  },
  "sequence-of-tenses-subj": {
-  "t": "Subjuntivo ile zaman uyumu",
-  "x": "Ana fiil geçmiş zamandaysa subjuntivo fiili imperfecto olur; ana fiil şimdiki veya gelecek zamandaysa subjuntivo presente kullanılır. Örnek: \"Me pidió que le prestara dinero\"; \"Espero que me lo devuelva\"."
+  "t": "Subjuntivoda zaman uyumu",
+  "x": "Subjuntivo fiilinin zamanı ana fiilin zamanına bağlıdır. Formül: ana fiil şimdiki, gelecek zamanda ya da emir ise şimdiki subjuntivo; ana fiil geçmiş zamanda ise subjuntivo imperfecto. Sık yapılan hata: \"Ayer me pidió que le devuelvo su libro\"; doğrusu \"Ayer me pidió que le devolviera su libro\". İpucu: İlk fiile bakıp uyum sağlayın: geçmiş tetikleyici \"-ra\" ekini, şimdiki tetikleyici \"-e/-a\" ekini gerektirir. Örnekler: \"Me pidió que le prestara dinero.\", \"Espero que me lo devuelva.\", \"Siempre quise que mis hijos fueran felices.\""
  },
  "aunque-subjunctive": {
-  "t": "\"Aunque\" ile subjuntivo",
-  "x": "\"Aunque\", bilinen bir olgu için bildirme kipi (indicativo), belirsiz veya varsayımsal bir durum için subjuntivo alır. Örnek: \"Aunque llueva, saldré a correr\"."
+  "t": "Aunque + subjuntivo: 'olsa bile'",
+  "x": "\"Aunque\" 'her ne kadar' ya da 'olsa bile' anlamına gelebilir. Konuşanın bildiği ya da kabul ettiği olguda bildirme kipi, belirsiz, varsayımsal ya da gelecekteki şeyde subjuntivo kullanın. Formül: \"aunque\" + bildirme kipi (bilinen) ya da \"aunque\" + subjuntivo (belirsiz). Sık yapılan hata: \"Aunque mañana lloverá, iremos a la playa\"; doğrusu \"Aunque mañana llueva, iremos a la playa\". İpucu: Olgu mu belirtiyorsunuz, hayal mi, kendinize sorun. Örnekler: \"Aunque llueva, saldré a correr.\", \"Aunque llueve, saldré a correr.\", \"Aunque algún día tenga mucho dinero, no cambiaré.\""
  },
  "relative-unknown-antecedent": {
-  "t": "Bilinmeyen kişi ya da şey için ilgi cümlesi",
-  "x": "Var olmayabilecek ya da belirli olmayan birini veya bir şeyi ararken ilgi cümlesi subjuntivo alır. Örnek: \"Busco a alguien que hable japonés\"."
+  "t": "Bilinmeyen kişi ya da şeyde subjuntivo",
+  "x": "Var olmayabilecek ya da kim olduğunu bilmediğiniz birini veya bir şeyi anlatırken \"que\" cümlesi subjuntivo alır. Kişi ya da şey tanınıyor ve gerçekse bildirme kipi kullanılır. Formül: \"busco / necesito / quiero\" + isim + \"que\" + subjuntivo. Sık yapılan hata: \"Busco un libro que habla de historia antigua\"; doğrusu \"Busco un libro que hable de historia antigua\". İpucu: 'herhangi biri' subjuntivo, 'şu belirli olan' bildirme kipi demektir. Örnekler: \"Busco a alguien que hable japonés.\", \"Quiero un trabajo que me permita viajar.\""
  },
  "relative-negative-antecedent": {
-  "t": "Olumsuzluktan sonra ilgi cümlesi",
-  "x": "Şu sözcüklerden sonra: \"no hay\", \"nadie\", \"ninguno\" veya \"nada\"; ilgi cümlesi subjuntivo alır. Örnek: \"No hay nadie que sepa la respuesta\"."
+  "t": "nadie, nada, ninguno sonrası subjuntivo",
+  "x": "\"no hay\", \"nadie\", \"ninguno\" ya da \"nada\" gibi olumsuz bir düşünceden sonra, anlatılan şey var olmadığı için \"que\" cümlesi subjuntivo alır. Formül: \"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + subjuntivo. Sık yapılan hata: \"No hay nadie que sabe cantar así\"; doğrusu \"No hay nadie que sepa cantar así\". İpucu: Kimse yoksa onun hakkında olgu belirtemezsiniz, bu yüzden subjuntivo kullanın. Örnekler: \"No hay nadie que sepa la respuesta.\", \"No conozco a ninguna persona que hable tres idiomas.\", \"Aquí no hay nada que me guste.\""
  },
  "adverbial-time-subjunctive": {
-  "t": "Zaman bağlaçlarından sonra subjuntivo",
-  "x": "Şu sözcüklerden sonra: \"cuando\", \"en cuanto\" ve \"hasta que\"; gelecekteki olaylar için subjuntivo kullanılır; \"antes de que\" her zaman subjuntivo alır. Örnek: \"En cuanto termine, te aviso\"."
+  "t": "cuando, en cuanto, hasta que sonrası subjuntivo",
+  "x": "\"cuando\", \"en cuanto\", \"hasta que\" ve \"después de que\"den sonra henüz olmamış olaylar için subjuntivo kullanın. Alışkanlıklar ya da geçmiş olgular için bildirme kipi gelir. \"Antes de que\" her zaman subjuntivo alır. Formül: zaman sözcüğü + şimdiki subjuntivo + gelecek zaman ya da emir. Sık yapılan hata: \"En cuanto terminaré el trabajo, te llamaré\"; doğrusu \"En cuanto termine el trabajo, te llamaré\". İpucu: Gelecek düşüncesi ana cümlededir. Örnekler: \"En cuanto termine, te aviso.\", \"Antes de que te vayas, firma aquí.\", \"Cuando lleguemos a Lima, visitaremos el museo.\""
  },
  "conjunctions-condition-purpose": {
-  "t": "Koşul ve amaç bağlaçları",
-  "x": "\"Con tal de que\", \"a menos que\", \"para que\" ve \"sin que\" her zaman subjuntivo ile kullanılır. Örnek: \"Te lo presto con tal de que me lo devuelvas\"."
+  "t": "A menos que, con tal de que, sin que",
+  "x": "Bazı bağlaçlar koşul, amaç ya da istisna belirtir ve her zaman subjuntivo alır: \"a menos que\" ('-medikçe'), \"con tal de que\" ('yeter ki'), \"para que\" ('-sın diye') ve \"sin que\" ('-meksizin'). Formül: bağlaç + subjuntivo. Sık yapılan hata: \"Te presto el carro con tal de que lo devuelves lleno\"; doğrusu \"Te presto el carro con tal de que lo devuelvas lleno\". İpucu: Bu dördünü bir set olarak ezberleyin; bildirme kipi onları asla izlemez. Örnekler: \"Te lo presto con tal de que me lo devuelvas.\", \"Habla despacio para que todos te entiendan.\", \"No iremos a menos que salga el sol.\""
  },
  "quiza-tal-vez": {
-  "t": "\"Quizás\", \"tal vez\", \"a lo mejor\"",
-  "x": "\"Quizás\" ve \"tal vez\" genellikle subjuntivo alır; \"a lo mejor\" ise bildirme kipi alır. Örnek: \"Quizás venga mañana\"; \"A lo mejor tiene razón\"."
+  "t": "Quizás, tal vez ve a lo mejor",
+  "x": "Bu ifadelerin hepsi 'belki' demektir. \"Quizás\" ve \"tal vez\" konuşan emin olmadığı için genelde subjuntivo alır; \"a lo mejor\" ise her zaman bildirme kipi alır. Formül: \"quizás / tal vez\" + subjuntivo; \"a lo mejor\" + bildirme kipi. Sık yapılan hata: \"A lo mejor venga mañana\"; doğrusu \"A lo mejor viene mañana\". İpucu: \"a lo mejor\" günlük olandır ve üçü arasında düz bildirme kipiyle güvenle kullanılabilen tek ifadedir. Örnekler: \"Quizás venga mañana.\", \"Tal vez ellos tengan razón.\", \"A lo mejor tiene razón.\""
  },
  "ojala-imperfect": {
-  "t": "\"Ojalá\" ile subjuntivo imperfecto",
-  "x": "\"Ojalá\" + subjuntivo imperfecto, şimdiki veya gelecekteki olası olmayan bir dileği anlatır. Örnek: \"Ojalá tuviera más tiempo libre\"."
+  "t": "Ojalá + subjuntivo imperfecto",
+  "x": "\"Ojalá\" bir dilek bildirir. Subjuntivo imperfecto ile şimdi ya da gelecek için olası olmayan veya imkânsız bir dileği gösterir, İngilizcedeki 'I wish I had...' gibi. Formül: \"ojalá\" + subjuntivo imperfecto. Sık yapılan hata: \"Ojalá tengo más tiempo libre\"; doğrusu \"Ojalá tuviera más tiempo libre\". İpucu: \"Ojalá tenga tiempo\" (gerçek umut) ile \"Ojalá tuviera tiempo\" (ulaşılması zor dilek) karşılaştırın; \"-ra\" biçimi uzaklık katar. Örnekler: \"Ojalá tuviera más tiempo libre.\", \"Ojalá yo pudiera hablar francés.\", \"Ojalá tuviéramos más dinero para viajar.\""
  },
  "passive-ser-agent": {
-  "t": "Fail ve \"ser\" ile edilgen çatı",
-  "x": "Şu yapı kullanılır: \"ser\" + özneyle uyumlu ortaç + \"por\" + fail. Örnek: \"La novela fue escrita por un autor chileno\"."
+  "t": "ser ve por ile edilgen",
+  "x": "Edilgen, eylemi alanı başa koyar ve çoğu zaman yapanı belirtir. Haberlerde, tarihte ve resmî yazıda yaygındır. Formül: özne + \"ser\" + geçmiş ortaç (özneye uyar) + \"por\" + yapan. Sık yapılan hata: \"La casa fue construido por mis abuelos\"; doğrusu \"La casa fue construida por mis abuelos\". İpucu: Ortaç sıfat gibi davranır; bu yüzden \"construida\", \"casa\" ile uyum için dişil tekil olmalıdır. Örnekler: \"La novela fue escrita por un autor chileno.\", \"Estos cuadros fueron pintados por un artista famoso.\""
  },
  "passive-se-vs-ser": {
-  "t": "Edilgen \"se\" ile \"ser\" karşılaştırması",
-  "x": "Fail yoksa İspanyolca edilgen \"se\" yapısını tercih eder: fiil isimle uyum sağlar. Fail varsa \"ser\" kullanılır. Örnek: \"Se aprobaron las leyes nuevas\"; \"Fueron aprobadas por el congreso\"."
+  "t": "se edilgeni ile ser edilgeni",
+  "x": "İspanyolcada iki edilgen vardır. Eylemi kimin yaptığı söylenmediğinde \"se\" edilgeni yaygındır ve fiil isme uyar. Yapan belirtildiğinde, özellikle resmî yazıda \"ser\" edilgeni görülür. Formül: \"se\" + fiil + isim; ya da \"ser\" + ortaç + \"por\". Sık yapılan hata: \"Se vende muchas casas nuevas\"; doğrusu \"Se venden muchas casas nuevas\". İpucu: \"se\" edilgenine asla \"por\" eklemeyin. Örnekler: \"Se aprobaron las leyes nuevas.\", \"Las leyes fueron aprobadas por el Congreso.\""
  },
  "estar-participle": {
-  "t": "\"Estar\" + ortaç (sonuç durumu)",
-  "x": "\"Estar\" + ortaç, bir eylemin sonucunda ortaya çıkan durumu anlatır ve ortaç isimle uyum sağlar. Örnek: \"La puerta está cerrada\"."
+  "t": "Estar + ortaç: sonuç durumu",
+  "x": "\"Estar\" + ortaç, bitmiş bir eylemin sonucu olan durumu sıfat gibi anlatır. Ortaç, ismin cinsiyetine ve sayısına uyar. Formül: isim + \"estar\" + ortaç. Sık yapılan hata: \"La tienda ya es cerrada\"; doğrusu \"La tienda ya está cerrada\". İpucu: \"ser\" + ortaç eylemi ('biri tarafından kapatıldı'), \"estar\" + ortaç sonucu ('şimdi kapalı') anlatır. Örnekler: \"La puerta está cerrada y las cartas ya están enviadas.\", \"Las ventanas están abiertas desde la mañana.\""
  },
  "ser-estar-meaning-change": {
-  "t": "\"Ser\" ve \"estar\" anlamı değiştirir",
-  "x": "Bazı sıfatlar anlam değiştirir: \"ser listo\" zeki olmak, \"estar listo\" hazır olmak; \"ser aburrido\" sıkıcı olmak, \"estar aburrido\" canı sıkkın olmak demektir. Örnek: \"Mi jefe es listo, pero no está listo para la reunión\"."
+  "t": "Ser ve estar anlamı değiştirir",
+  "x": "Bazı sıfatlar \"ser\" ya da \"estar\" ile anlam değiştirir. \"ser\" ile kalıcı bir niteliği, \"estar\" ile bir durumu ya da hâli anlatırlar. Formül: \"ser listo\" 'zeki', \"estar listo\" 'hazır'; \"ser aburrido\" 'sıkıcı', \"estar aburrido\" 'canı sıkkın'; \"ser verde\" 'yeşil', \"estar verde\" 'ham'. Sık yapılan hata: \"El niño es listo para salir\"; doğrusu \"El niño está listo para salir\". İpucu: Bu çiftleri ayrı sözcükler olarak öğrenin. Örnekler: \"Mi jefe es listo, pero no está listo para la reunión.\", \"Esa fruta está verde todavía.\""
  },
  "reported-backshift": {
   "t": "Dolaylı anlatım: zaman kayması",
-  "x": "Geçmiş zamanlı bir aktarım fiilinden sonra zamanlar geriye kayar: şimdiki zaman imperfecto'ya, pretérito pluscuamperfecto'ya, gelecek zaman koşul kipine dönüşür. Örnek: \"Dijo que había terminado y que vendría mañana\"."
+  "x": "\"dijo\" gibi geçmiş zamanlı bir fiil birinin söylediğini aktarırken zamanlar bir adım geriye kayar. Formül: şimdiki zaman imperfecto, pretérito ya da pretérito perfecto pluscuamperfecto, gelecek zaman koşul kipi olur. Sık yapılan hata: \"Dijo que tiene frío\"; doğrusu \"Dijo que tenía frío\". İpucu: Mantık İngilizcedeki 'He said he was...' gibidir, ama İspanyolca her seferinde uygun biçimi ister. Örnekler: \"Dijo que había terminado y que vendría mañana.\", \"Ayer me dijo que estaba muy cansada.\", \"Prometió que me llamaría.\""
  },
  "reported-commands-questions": {
-  "t": "Dolaylı emirler ve sorular",
-  "x": "Emir \"que\" + subjuntivo imperfecto ile, evet/hayır sorusu ise \"si\" ile aktarılır. Örnek: \"Me pidió que lo ayudara y preguntó si habíamos comido\"."
+  "t": "İstekleri ve soruları aktarma",
+  "x": "Bir emri ya da isteği aktarmak için geçmiş fiilden sonra \"pedir\" ya da \"decir\" gibi bir fiil + \"que\" + subjuntivo imperfecto kullanın. Evet/hayır sorusunu aktarmak için \"preguntar si\" + bildirme kipi gelir. Formül: \"pidió que\" + subjuntivo imperfecto; \"preguntó si\" + bildirme kipi. Sık yapılan hata: \"Ella preguntó que yo tenía hambre\"; doğrusu \"Ella preguntó si yo tenía hambre\". İpucu: \"si\" 'olup olmadığı' demektir ve soru işaretlerinin yerini alır. Örnekler: \"Me pidió que lo ayudara y preguntó si habíamos comido.\", \"Nos pidieron que esperáramos en la fila.\""
  },
  "reported-time-shifts": {
-  "t": "Dolaylı anlatımda zaman ve yer sözcükleri",
-  "x": "Dolaylı anlatımda \"mañana\" \"al día siguiente\", \"ayer\" \"el día anterior\", \"aquí\" ise \"allí\" olur. Örnek: \"Dijo que lo haría al día siguiente\"."
+  "t": "Aktarmada zaman ve yer kayması",
+  "x": "Söylenenleri sonra ya da başka bir yerde aktarırken zaman ve yer gösteren sözcükler değişmelidir. Formül: \"hoy\" \"ese día\", \"mañana\" \"al día siguiente\", \"ayer\" \"el día anterior\", \"ahora\" \"entonces\" ve \"aquí\" \"allí\" olur. Sık yapılan hata: \"Dijo que lo haría mañana\"; doğrusu \"Dijo que lo haría al día siguiente\". İpucu: Sözcüğün yeni andan nasıl göründüğünü sorun; çünkü 'yarın' 'ertesi gün' olur. Örnekler: \"Dijo que lo haría al día siguiente y que allí hacía frío.\", \"Me explicó que el día anterior había llovido mucho.\""
  },
  "relative-el-cual": {
-  "t": "\"El cual\" ve \"la cual\"",
-  "x": "Edattan sonra \"que\" yerine isimle uyumlu \"el cual\", \"la cual\", \"los cuales\" veya \"las cuales\" kullanılabilir. Örnek: \"La razón por la cual renuncié es personal\"."
+  "t": "Edatlardan sonra el cual ve la cual",
+  "x": "\"El cual\", \"la cual\", \"los cuales\" ve \"las cuales\", özellikle özenli ya da yazılı İspanyolcada edattan sonra \"que\"nin yerini alır. Gönderme yaptıkları isme uyarlar. Formül: isim + edat + tanımlık + \"cual\" (ya da \"cuales\"). Sık yapılan hata: \"La ciudad en cual nací\"; doğrusu \"La ciudad en la cual nací\". İpucu: \"cual\" burada vurgusuzdur ve çoğu zaman \"el que\" ile değiştirilebilir. Örnekler: \"La razón por la cual renuncié es personal.\", \"Esta es la ciudad en la cual nací.\", \"Los amigos con los cuales viajé son muy divertidos.\""
  },
  "relative-cuyo": {
-  "t": "\"Cuyo\" (kimin)",
-  "x": "\"Cuyo\" \"kimin\" anlamına gelir ve sahibiyle değil, sahip olunan şeyle uyum sağlar. Örnek: \"El autor cuyo libro leí vive en Bogotá\"."
+  "t": "Cuyo, cuya, cuyos, cuyas: 'kimin'",
+  "x": "\"Cuyo\" 'kimin' anlamına gelir ve bir ismi sahibine bağlar. Sahibe değil, sahip olunan şeye uyar. Formül: sahip + \"cuyo / cuya / cuyos / cuyas\" + sahip olunan isim. Sık yapılan hata: \"La mujer cuya hijo es médico\"; doğrusu \"La mujer cuyo hijo es médico\". İpucu: \"cuyo\" ile isim arasına tanımlık koymayın ve hemen sonra hangi ismin geldiğine bakın: \"hijo\" eril tekildir, bu yüzden \"cuyo\". Örnekler: \"El autor cuyo libro leí vive en Bogotá.\", \"El pueblo cuyas calles son estrechas es muy bonito.\""
  },
  "lo-que-lo-cual": {
   "t": "\"Lo que\" ve \"lo cual\"",

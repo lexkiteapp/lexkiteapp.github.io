@@ -480,124 +480,124 @@
   "x": "Untuk melaporkan ucapan seseorang, pakai \"dijo que\" dan ubah kata kerja ke bentuk lampau. Contoh: \"Ana dijo: Estoy cansada\" menjadi \"Ana dijo que estaba cansada\"."
  },
  "indirect-questions": {
-  "t": "Pertanyaan di dalam kalimat",
-  "x": "Setelah frasa seperti \"no sé\", \"me preguntó\" dan \"dime\", kata tanya tetap memakai aksen tetapi tanpa tanda tanya. Contoh: \"No sé dónde vive\"."
+  "t": "Kalimat tanya tak langsung setelah no sé, dime",
+  "x": "Kalimat tanya tak langsung adalah pertanyaan di dalam pernyataan atau permintaan, setelah kata kerja seperti 'tahu', 'bertanya' atau 'memberi tahu'. Kata tanya tetap memakai aksen tulis, tetapi tanpa tanda tanya. Rumus: \"no sé\" / \"me preguntó\" / \"dime\" + kata tanya + kata kerja (+ subjek). Kesalahan umum: \"No sé donde vive\"; yang benar \"No sé dónde vive\". Tips: setelah kata kerja lampau, kata kerja dalam anak kalimat biasanya berbentuk imperfecto. Contoh: \"Me preguntó dónde vivía.\", \"No sé qué hora es.\", \"Dime a qué hora empieza la clase.\""
  },
  "tag-questions": {
-  "t": "Meminta konfirmasi dengan tag",
-  "x": "Tambahkan \"¿verdad?\" atau \"¿no?\" di akhir pernyataan untuk meminta lawan bicara membenarkannya. Contoh: \"Vienes mañana, ¿verdad?\""
+  "t": "Penegas kalimat: ¿verdad? dan ¿no?",
+  "x": "Tambahkan penegas pendek di akhir kalimat saat kamu berharap lawan bicara setuju atau ingin memastikan sesuatu. Kalimatnya tetap berurutan normal dan ada koma sebelum penegas. Rumus: kalimat + koma + \"¿verdad?\" atau \"¿no?\". Pakai \"¿verdad?\" setelah kalimat apa pun, dan \"¿no?\" terutama setelah kalimat positif. Kesalahan umum: \"Hace frío, ¿no es?\"; yang benar \"Hace frío, ¿verdad?\". Tips: penegas ini tidak pernah berubah, tidak seperti 'isn't it?' atau 'don't you?' dalam bahasa Inggris. Contoh: \"Vienes mañana, ¿verdad?\", \"Hace frío, ¿no?\", \"Mañana no hay clase, ¿verdad?\""
  },
  "exclamations-que": {
   "t": "Seruan dengan qué dan cuánto",
-  "x": "Pakai \"qué\" sebelum kata sifat dalam seruan. Pakai \"cuánto\" atau \"cuánta\" sebelum kata benda, dan sesuaikan dengan kata bendanya. Contoh: \"¡Qué bonito!\" dan \"¡Cuánta gente!\""
+  "x": "Seruan menunjukkan kejutan, kekaguman, atau kekesalan. Pakai \"qué\" sebelum kata sifat, dan \"cuánto\" sebelum kata benda dengan menyesuaikan gender dan jumlahnya. Rumus: \"¡Qué + adjective!\" atau \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\". Kesalahan umum: \"¡Cuánto bonito!\"; yang benar \"¡Qué bonito!\". Tips: \"qué\" tidak pernah berubah dan berarti 'betapa' dengan kata sifat, sedangkan \"cuánto\" berarti 'begitu banyak' dan menyesuaikan kata benda. Pertahankan aksen pada keduanya serta tanda di awal dan akhir. Contoh: \"¡Qué bonito!\", \"¡Cuánta gente hay aquí!\", \"¡Cuántos libros tienes!\""
  },
  "diminutives": {
   "t": "Diminutif -ito dan -ita",
-  "x": "Tambahkan -ito atau -ita pada kata untuk menyatakan kecil atau menunjukkan kasih sayang. Akhiran menyesuaikan jenis dan jumlah kata benda. Contoh: \"perrito\", \"casita\"."
+  "x": "Diminutif membuat sesuatu terasa kecil atau menunjukkan kasih sayang, dan penutur bahasa Spanyol memakainya setiap saat. Rumus: hapus -o atau -a di akhir lalu tambahkan -ito atau -ita, sehingga \"perro\" menjadi \"perrito\" dan \"casa\" menjadi \"casita\". Akhiran mengikuti gender dan jumlah kata benda, dan kata sifat juga bisa memakainya. Kesalahan umum: \"una casito\"; yang benar \"una casita\". Tips: vokal diminutif mengikuti kata bendanya, bukan pembicara atau ukurannya. Contoh: \"Mi perrito es chiquito y vive en una casita.\", \"¿Me das un poquito de agua, por favor?\""
  },
  "years-dates-long": {
   "t": "Tahun dan tanggal lengkap",
-  "x": "Ucapkan tahun secara lengkap: \"mil novecientos noventa\" atau \"dos mil veinticinco\". Ucapkan tanggal sebagai hari, \"de\", bulan, \"de\", tahun. Contoh: \"el cinco de marzo de dos mil veinticinco\"."
+  "x": "Ucapkan tahun sebagai satu bilangan utuh, tidak berpasangan seperti dalam bahasa Inggris: 1995 adalah \"mil novecientos noventa y cinco\" dan 2024 adalah \"dos mil veinticuatro\". Untuk tanggal, sebut hari, lalu \"de\", bulan, \"de\" dan tahun. Rumus: \"el\" + hari + \"de\" + bulan + \"de\" + tahun. Untuk tanggal satu pakai \"primero\": \"el primero de enero\". Kesalahan umum: \"el doce octubre dos mil veinticuatro\"; yang benar \"el doce de octubre de dos mil veinticuatro\". Tips: ucapkan \"de\" dua kali. Contoh: \"Nací en mil novecientos noventa y cinco.\", \"Hoy es el doce de octubre de dos mil veinticuatro.\""
  },
  "future-perfect": {
-  "t": "Futuro sempurna",
-  "x": "Gunakan \"habré\" (bentuk futuro dari \"haber\") + participio untuk menyatakan apa yang akan sudah terjadi pada suatu titik di masa depan, atau untuk menebak tentang masa lalu. Contoh: \"Para el viernes ya habré terminado el informe\"."
+  "t": "Futuro perfecto: habré + participio",
+  "x": "Futuro perfecto menyatakan apa yang akan sudah terjadi pada titik tertentu di masa depan. Bentuk ini juga bisa menyatakan dugaan tentang masa lalu. Rumus: \"habré, habrás, habrá, habremos, habrán\" + participio lampau. Kesalahan umum: \"Cuando llegues, ella ya había salido\"; yang benar \"Cuando llegues, ella ya habrá salido\". Tips: padanannya 'will have + participle' dalam bahasa Inggris, jadi cari penanda masa depan seperti 'besok' atau 'tahun depan' dan pakai \"habr-\". Contoh: \"Para el viernes ya habré terminado el informe.\", \"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
  },
  "conditional-perfect": {
-  "t": "Kondisional sempurna",
-  "x": "Gunakan \"habría\" + participio untuk menyatakan apa yang akan terjadi tetapi tidak jadi terjadi. Contoh: \"Yo no habría aceptado esa oferta\"."
+  "t": "Kondisional perfecto: habría + participio",
+  "x": "Kondisional perfecto menyatakan apa yang akan terjadi tetapi tidak terjadi. Kita memakainya untuk penyesalan, saran tentang masa lalu, dan hasil dari syarat masa lalu yang tidak nyata. Rumus: \"habría, habrías, habría, habríamos, habrían\" + participio lampau. Kesalahan umum: \"Yo en tu lugar no he aceptado ese trabajo\"; yang benar \"Yo en tu lugar no habría aceptado ese trabajo\". Tips: \"habría\" setara 'would have', sedangkan \"habré\" setara 'will have', jadi jangan tertukar. Contoh: \"Yo no habría aceptado esa oferta.\", \"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
  },
  "subj-imperfect-forms": {
   "t": "Bentuk subjuntivo imperfecto",
-  "x": "Ambil bentuk \"ellos\" dari preterito, hapus -ron, lalu tambahkan -ra, -ras, -ra, -ramos, -ran. Contoh: \"habló\" menjadi \"hablaran\"; \"quería que me ayudaras\"."
+  "x": "Subjuntivo imperfecto dipakai di tempat subjuntivo presen akan muncul, tetapi setelah pemicu lampau. Ambil bentuk \"ellos\" dari pretérito, hapus -ron dan tambahkan -ra, -ras, -ra, -ramos, -ran, dengan aksen pada bentuk \"nosotros\". Rumus: \"hablaron\" menjadi \"hablara\"; \"dijeron\" menjadi \"dijera\". Kesalahan umum: \"Quería que me ayudas\"; yang benar \"Quería que me ayudaras\". Tips: pretérito tak beraturan mewariskan batangnya, jadi \"tuvieron\" menjadi \"tuviera\". Contoh: \"Quería que me ayudaras con la mudanza.\", \"Era necesario que ellos dijeran la verdad.\""
  },
  "subj-perfect": {
-  "t": "Subjuntivo perfecto",
-  "x": "Gunakan \"haya\" + participio setelah ungkapan perasaan, keraguan, atau kemungkinan tentang tindakan yang sudah selesai. Contoh: \"Me alegra que hayas llegado bien\"."
+  "t": "Subjuntivo perfecto: haya + participio",
+  "x": "Pakai subjuntivo perfecto untuk tindakan yang sudah selesai setelah pemicu perasaan, keraguan, atau kemungkinan. Rumus: \"haya, hayas, haya, hayamos, hayan\" + participio lampau. Ini versi subjuntivo dari \"he llegado\": \"he\" berubah menjadi \"haya\". Kesalahan umum: \"Me alegra que has llegado bien\"; yang benar \"Me alegra que hayas llegado bien\". Tips: jika pemicunya presen dan tindakannya sudah selesai, pilih \"haya + participle\", bukan subjuntivo presen biasa. Contoh: \"Me alegra que hayas llegado bien.\", \"Es posible que ellos ya hayan leído la noticia.\""
  },
  "subj-pluperfect": {
-  "t": "Subjuntivo pluscuamperfecto",
-  "x": "Gunakan \"hubiera\" + participio untuk harapan dan syarat tentang masa lalu yang tidak terjadi. Contoh: \"Ojalá hubiera estudiado más\"."
+  "t": "Subjuntivo pluscuamperfecto: hubiera + participio",
+  "x": "Subjuntivo pluscuamperfecto membicarakan masa lalu yang tidak terjadi: harapan, penyesalan, dan syarat masa lalu. Bentuk ini juga mengikuti pemicu lampau ketika tindakannya terjadi lebih dulu lagi. Rumus: \"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + participio lampau. Kesalahan umum: \"Ojalá yo había estudiado más\"; yang benar \"Ojalá yo hubiera estudiado más\". Tips: ini kembaran subjuntivo dari \"había + participle\"; setelah \"ojalá\" atau \"si\" dalam masa lalu tak nyata, pakai \"hubiera\". Contoh: \"Ojalá hubiera estudiado más.\", \"Me molestó que no me hubieras avisado.\""
  },
  "si-past-unreal": {
-  "t": "Syarat tidak nyata di masa lalu",
-  "x": "Untuk syarat tidak nyata di masa lalu, gunakan \"si\" + subjuntivo pluscuamperfecto, dan kondisional sempurna pada bagian hasilnya. Contoh: \"Si hubiera sabido la verdad, habría actuado distinto\"."
+  "t": "Si + hubiera: syarat masa lalu tak nyata",
+  "x": "Kondisional ketiga membayangkan masa lalu yang berbeda: syarat yang tidak terjadi beserta akibatnya. Rumus: \"si\" + \"hubiera\" + participio, lalu \"habría\" + participio. Kesalahan umum: \"Si habría sabido la verdad, habría actuado distinto\"; yang benar \"Si hubiera sabido la verdad, habría actuado distinto\". Tips: jangan letakkan kondisional tepat setelah \"si\"; seperti 'if I had known', klausa \"si\" memakai subjuntivo. Contoh: \"Si hubiera sabido la verdad, habría actuado distinto.\", \"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
  },
  "si-mixed": {
-  "t": "Syarat campuran",
-  "x": "Campurkan syarat tidak nyata di masa lalu dengan hasil di masa kini: \"si\" + subjuntivo pluscuamperfecto, lalu kondisional sederhana. Contoh: \"Si hubiera estudiado medicina, ahora sería doctora\"."
+  "t": "Kondisional campuran: syarat lampau, hasil kini",
+  "x": "Kondisional campuran menghubungkan syarat masa lalu yang tak nyata dengan hasil yang benar sekarang. Rumus: \"si\" + \"hubiera\" + participio, lalu kondisional sederhana (\"sería\", \"viviría\", \"tendría\"). Kata seperti \"ahora\" menandai hasil di masa kini. Kesalahan umum: \"Si hubiera estudiado medicina, ahora soy doctora\"; yang benar \"Si hubiera estudiado medicina, ahora sería doctora\". Tips: syarat lampau memakai bentuk majemuk, hasil masa kini memakai bentuk sederhana. Contoh: \"Si hubiera estudiado medicina, ahora sería doctora.\", \"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
  },
  "como-si": {
-  "t": "\"Como si\" (seolah-olah)",
-  "x": "\"Como si\" selalu diikuti subjuntivo imperfecto atau pluscuamperfecto. Contoh: \"Habla como si lo supiera todo\"."
+  "t": "Como si + subjuntivo: 'seolah-olah'",
+  "x": "\"Como si\" membandingkan sesuatu dengan situasi khayalan, dan selalu memakai subjuntivo. Pakai subjuntivo imperfecto untuk situasi yang sezaman dengan kata kerja utama, dan pluscuamperfecto untuk yang lebih dulu. Rumus: \"como si\" + subjuntivo imperfecto atau pluscuamperfecto. Kesalahan umum: \"Camina como si está cansado\"; yang benar \"Camina como si estuviera cansado\". Tips: jangan pernah memakai subjuntivo presen atau indikatif setelah \"como si\", sama seperti 'as if he were' dalam bahasa Inggris. Contoh: \"Habla como si lo supiera todo.\", \"Me trata como si yo fuera un niño.\""
  },
  "sequence-of-tenses-subj": {
-  "t": "Urutan kala dengan subjuntivo",
-  "x": "Jika kata kerja utama berada di masa lampau, kata kerja subjuntivo memakai imperfecto; jika kata kerja utama di masa kini atau masa depan, pakai subjuntivo presente. Contoh: \"Me pidió que le prestara dinero\"; \"Espero que me lo devuelva\"."
+  "t": "Urutan kala dalam subjuntivo",
+  "x": "Kala kata kerja subjuntivo bergantung pada kala kata kerja utama. Rumus: kata kerja utama dalam presen, futuro, atau perintah, lalu subjuntivo presen; kata kerja utama dalam kala lampau, lalu subjuntivo imperfecto. Kesalahan umum: \"Ayer me pidió que le devuelvo su libro\"; yang benar \"Ayer me pidió que le devolviera su libro\". Tips: lihat kata kerja pertama dan samakan: pemicu lampau berarti akhiran \"-ra\", pemicu presen berarti akhiran \"-e/-a\". Contoh: \"Me pidió que le prestara dinero.\", \"Espero que me lo devuelva.\", \"Siempre quise que mis hijos fueran felices.\""
  },
  "aunque-subjunctive": {
-  "t": "\"Aunque\" dengan subjuntivo",
-  "x": "\"Aunque\" memakai indikatif untuk fakta yang diketahui dan subjuntivo untuk hal yang tidak pasti atau hipotetis. Contoh: \"Aunque llueva, saldré a correr\"."
+  "t": "Aunque + subjuntivo: 'meskipun'",
+  "x": "\"Aunque\" bisa berarti 'walaupun' atau 'seandainya'. Pakai indikatif untuk fakta yang diketahui atau diterima, dan subjuntivo untuk hal tidak pasti, hipotetis, atau akan datang. Rumus: \"aunque\" + indikatif (fakta diketahui) atau \"aunque\" + subjuntivo (tidak pasti). Kesalahan umum: \"Aunque mañana lloverá, iremos a la playa\"; yang benar \"Aunque mañana llueva, iremos a la playa\". Tips: tanyakan, apakah kamu menyatakan fakta atau membayangkannya. Contoh: \"Aunque llueva, saldré a correr.\", \"Aunque llueve, saldré a correr.\", \"Aunque algún día tenga mucho dinero, no cambiaré.\""
  },
  "relative-unknown-antecedent": {
-  "t": "Klausa relatif dengan orang atau benda yang belum diketahui",
-  "x": "Saat Anda mencari seseorang atau sesuatu yang mungkin tidak ada atau tidak spesifik, klausa relatif memakai subjuntivo. Contoh: \"Busco a alguien que hable japonés\"."
+  "t": "Subjuntivo untuk orang atau benda tak dikenal",
+  "x": "Saat kamu menggambarkan seseorang atau sesuatu yang mungkin tidak ada, atau yang tidak bisa kamu kenali, klausa dengan \"que\" memakai subjuntivo. Jika orang atau bendanya dikenal dan nyata, pakai indikatif. Rumus: \"busco / necesito / quiero\" + kata benda + \"que\" + subjuntivo. Kesalahan umum: \"Busco un libro que habla de historia antigua\"; yang benar \"Busco un libro que hable de historia antigua\". Tips: 'yang mana saja yang...' berarti subjuntivo, 'yang itu' berarti indikatif. Contoh: \"Busco a alguien que hable japonés.\", \"Quiero un trabajo que me permita viajar.\""
  },
  "relative-negative-antecedent": {
-  "t": "Klausa relatif setelah kata negatif",
-  "x": "Setelah \"no hay\", \"nadie\", \"ninguno\", atau \"nada\", klausa relatif memakai subjuntivo. Contoh: \"No hay nadie que sepa la respuesta\"."
+  "t": "Subjuntivo setelah nadie, nada, ninguno",
+  "x": "Setelah gagasan negatif seperti \"no hay\", \"nadie\", \"ninguno\" atau \"nada\", klausa \"que\" memakai subjuntivo karena hal yang digambarkan tidak ada. Rumus: \"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + subjuntivo. Kesalahan umum: \"No hay nadie que sabe cantar así\"; yang benar \"No hay nadie que sepa cantar así\". Tips: jika tidak ada siapa pun, kamu tidak bisa menyatakan fakta tentangnya, jadi pakai subjuntivo. Contoh: \"No hay nadie que sepa la respuesta.\", \"No conozco a ninguna persona que hable tres idiomas.\", \"Aquí no hay nada que me guste.\""
  },
  "adverbial-time-subjunctive": {
-  "t": "Subjuntivo setelah konjungsi waktu",
-  "x": "Setelah \"cuando\", \"en cuanto\", dan \"hasta que\", subjuntivo dipakai untuk peristiwa di masa depan; \"antes de que\" selalu memakai subjuntivo. Contoh: \"En cuanto termine, te aviso\"."
+  "t": "Subjuntivo setelah cuando, en cuanto, hasta que",
+  "x": "Setelah \"cuando\", \"en cuanto\", \"hasta que\" dan \"después de que\", pakai subjuntivo untuk peristiwa yang belum terjadi. Untuk kebiasaan atau fakta lampau, pakai indikatif. \"Antes de que\" selalu memakai subjuntivo. Rumus: kata waktu + subjuntivo presen + futuro atau perintah. Kesalahan umum: \"En cuanto terminaré el trabajo, te llamaré\"; yang benar \"En cuanto termine el trabajo, te llamaré\". Tips: gagasan masa depan ada di klausa utama. Contoh: \"En cuanto termine, te aviso.\", \"Antes de que te vayas, firma aquí.\", \"Cuando lleguemos a Lima, visitaremos el museo.\""
  },
  "conjunctions-condition-purpose": {
-  "t": "Konjungsi syarat dan tujuan",
-  "x": "\"Con tal de que\", \"a menos que\", \"para que\", dan \"sin que\" selalu diikuti subjuntivo. Contoh: \"Te lo presto con tal de que me lo devuelvas\"."
+  "t": "A menos que, con tal de que, sin que",
+  "x": "Beberapa konjungsi menyatakan syarat, tujuan, atau pengecualian, dan selalu memakai subjuntivo: \"a menos que\" ('kecuali'), \"con tal de que\" ('asalkan'), \"para que\" ('supaya') dan \"sin que\" ('tanpa'). Rumus: konjungsi + subjuntivo. Kesalahan umum: \"Te presto el carro con tal de que lo devuelves lleno\"; yang benar \"Te presto el carro con tal de que lo devuelvas lleno\". Tips: hafalkan keempatnya sebagai satu set; indikatif tidak pernah mengikutinya. Contoh: \"Te lo presto con tal de que me lo devuelvas.\", \"Habla despacio para que todos te entiendan.\", \"No iremos a menos que salga el sol.\""
  },
  "quiza-tal-vez": {
-  "t": "\"Quizás\", \"tal vez\", \"a lo mejor\"",
-  "x": "\"Quizás\" dan \"tal vez\" biasanya memakai subjuntivo; \"a lo mejor\" memakai indikatif. Contoh: \"Quizás venga mañana\"; \"A lo mejor tiene razón\"."
+  "t": "Quizás, tal vez, dan a lo mejor",
+  "x": "Ungkapan-ungkapan ini semuanya berarti 'mungkin'. \"Quizás\" dan \"tal vez\" biasanya memakai subjuntivo karena pembicara tidak yakin, sedangkan \"a lo mejor\" selalu memakai indikatif. Rumus: \"quizás / tal vez\" + subjuntivo; \"a lo mejor\" + indikatif. Kesalahan umum: \"A lo mejor venga mañana\"; yang benar \"A lo mejor viene mañana\". Tips: \"a lo mejor\" bersifat santai, dan satu-satunya dari ketiganya yang aman dengan indikatif biasa. Contoh: \"Quizás venga mañana.\", \"Tal vez ellos tengan razón.\", \"A lo mejor tiene razón.\""
  },
  "ojala-imperfect": {
-  "t": "\"Ojalá\" dengan subjuntivo imperfecto",
-  "x": "\"Ojalá\" + subjuntivo imperfecto menyatakan harapan yang kecil kemungkinannya tentang masa kini atau masa depan. Contoh: \"Ojalá tuviera más tiempo libre\"."
+  "t": "Ojalá + subjuntivo imperfecto",
+  "x": "\"Ojalá\" menyatakan harapan. Dengan subjuntivo imperfecto, ia menunjukkan harapan yang kecil kemungkinannya atau mustahil tentang masa kini atau depan, seperti 'I wish I had...'. Rumus: \"ojalá\" + subjuntivo imperfecto. Kesalahan umum: \"Ojalá tengo más tiempo libre\"; yang benar \"Ojalá tuviera más tiempo libre\". Tips: bandingkan \"Ojalá tenga tiempo\" (harapan nyata) dengan \"Ojalá tuviera tiempo\" (harapan yang sulit tercapai); bentuk \"-ra\" menambah jarak. Contoh: \"Ojalá tuviera más tiempo libre.\", \"Ojalá yo pudiera hablar francés.\", \"Ojalá tuviéramos más dinero para viajar.\""
  },
  "passive-ser-agent": {
-  "t": "Pasif dengan \"ser\" dan pelaku",
-  "x": "Gunakan \"ser\" + participio (menyesuaikan dengan subjek) + \"por\" + pelaku. Contoh: \"La novela fue escrita por un autor chileno\"."
+  "t": "Pasif dengan ser dan por",
+  "x": "Pasif menaruh penerima tindakan di depan dan sering menyebut pelakunya. Bentuk ini umum dalam berita, sejarah, dan tulisan formal. Rumus: subjek + \"ser\" + participio lampau (menyesuaikan subjek) + \"por\" + pelaku. Kesalahan umum: \"La casa fue construido por mis abuelos\"; yang benar \"La casa fue construida por mis abuelos\". Tips: participio bersifat seperti kata sifat, jadi \"construida\" harus feminin tunggal agar cocok dengan \"casa\". Contoh: \"La novela fue escrita por un autor chileno.\", \"Estos cuadros fueron pintados por un artista famoso.\""
  },
  "passive-se-vs-ser": {
-  "t": "Pasif \"se\" dibandingkan \"ser\"",
-  "x": "Tanpa pelaku, bahasa Spanyol lebih suka pasif \"se\": kata kerja menyesuaikan dengan kata benda. Dengan pelaku, gunakan \"ser\". Contoh: \"Se aprobaron las leyes nuevas\"; \"Fueron aprobadas por el congreso\"."
+  "t": "Pasif dengan se dan pasif dengan ser",
+  "x": "Bahasa Spanyol punya dua pasif. Pasif \"se\" umum dipakai saat pelaku tidak disebut, dan kata kerjanya menyesuaikan kata benda. Pasif \"ser\" muncul saat pelaku disebut, terutama dalam tulisan formal. Rumus: \"se\" + kata kerja + kata benda; atau \"ser\" + participio + \"por\". Kesalahan umum: \"Se vende muchas casas nuevas\"; yang benar \"Se venden muchas casas nuevas\". Tips: jangan pernah menambahkan \"por\" pada pasif \"se\". Contoh: \"Se aprobaron las leyes nuevas.\", \"Las leyes fueron aprobadas por el Congreso.\""
  },
  "estar-participle": {
-  "t": "\"Estar\" + participio (keadaan hasil)",
-  "x": "\"Estar\" + participio menggambarkan keadaan yang dihasilkan oleh suatu tindakan, dan participio menyesuaikan dengan kata benda. Contoh: \"La puerta está cerrada\"."
+  "t": "Estar + participio: keadaan hasil",
+  "x": "\"Estar\" + participio menggambarkan keadaan akibat tindakan yang sudah selesai, seperti kata sifat. Participio menyesuaikan gender dan jumlah kata benda. Rumus: kata benda + \"estar\" + participio. Kesalahan umum: \"La tienda ya es cerrada\"; yang benar \"La tienda ya está cerrada\". Tips: \"ser\" + participio menggambarkan tindakan ('ditutup oleh seseorang'), sedangkan \"estar\" + participio menggambarkan hasilnya ('sekarang tutup'). Contoh: \"La puerta está cerrada y las cartas ya están enviadas.\", \"Las ventanas están abiertas desde la mañana.\""
  },
  "ser-estar-meaning-change": {
-  "t": "\"Ser\" dan \"estar\" mengubah makna",
-  "x": "Beberapa adjektiva berubah makna: \"ser listo\" berarti pintar, \"estar listo\" berarti siap; \"ser aburrido\" berarti membosankan, \"estar aburrido\" berarti merasa bosan. Contoh: \"Mi jefe es listo, pero no está listo para la reunión\"."
+  "t": "Ser dan estar mengubah makna",
+  "x": "Beberapa kata sifat berubah makna dengan \"ser\" atau \"estar\". Dengan \"ser\" ia menggambarkan sifat yang tetap; dengan \"estar\" ia menggambarkan keadaan atau kondisi. Rumus: \"ser listo\" berarti 'pintar', \"estar listo\" 'siap'; \"ser aburrido\" 'membosankan', \"estar aburrido\" 'bosan'; \"ser verde\" 'hijau', \"estar verde\" 'belum matang'. Kesalahan umum: \"El niño es listo para salir\"; yang benar \"El niño está listo para salir\". Tips: pelajari pasangan ini sebagai kata yang terpisah. Contoh: \"Mi jefe es listo, pero no está listo para la reunión.\", \"Esa fruta está verde todavía.\""
  },
  "reported-backshift": {
-  "t": "Kalimat tidak langsung: pergeseran kala",
-  "x": "Setelah kata kerja pelapor di masa lampau, kala bergeser mundur: presente menjadi imperfecto, pretérito menjadi pluscuamperfecto, futuro menjadi kondisional. Contoh: \"Dijo que había terminado y que vendría mañana\"."
+  "t": "Kalimat tak langsung: pergeseran kala",
+  "x": "Saat kata kerja lampau seperti \"dijo\" memperkenalkan apa yang dikatakan seseorang, kala bergeser satu langkah ke belakang. Rumus: presen menjadi imperfecto, pretérito atau pretérito perfecto menjadi pluscuamperfecto, dan futuro menjadi kondisional. Kesalahan umum: \"Dijo que tiene frío\"; yang benar \"Dijo que tenía frío\". Tips: logikanya seperti 'He said he was...' dalam bahasa Inggris, tetapi bahasa Spanyol selalu butuh bentuk yang sesuai. Contoh: \"Dijo que había terminado y que vendría mañana.\", \"Ayer me dijo que estaba muy cansada.\", \"Prometió que me llamaría.\""
  },
  "reported-commands-questions": {
-  "t": "Perintah dan pertanyaan tidak langsung",
-  "x": "Laporkan perintah dengan \"que\" + subjuntivo imperfecto, dan pertanyaan ya/tidak dengan \"si\". Contoh: \"Me pidió que lo ayudara y preguntó si habíamos comido\"."
+  "t": "Melaporkan permintaan dan pertanyaan",
+  "x": "Untuk melaporkan perintah atau permintaan, pakai kata kerja seperti \"pedir\" atau \"decir\" + \"que\" + subjuntivo imperfecto setelah kata kerja lampau. Untuk melaporkan pertanyaan ya/tidak, pakai \"preguntar si\" + indikatif. Rumus: \"pidió que\" + subjuntivo imperfecto; \"preguntó si\" + indikatif. Kesalahan umum: \"Ella preguntó que yo tenía hambre\"; yang benar \"Ella preguntó si yo tenía hambre\". Tips: \"si\" berarti 'apakah', jadi ia menggantikan tanda tanya. Contoh: \"Me pidió que lo ayudara y preguntó si habíamos comido.\", \"Nos pidieron que esperáramos en la fila.\""
  },
  "reported-time-shifts": {
-  "t": "Kata waktu dan tempat dalam kalimat tidak langsung",
-  "x": "Dalam kalimat tidak langsung, \"mañana\" menjadi \"al día siguiente\", \"ayer\" menjadi \"el día anterior\", dan \"aquí\" menjadi \"allí\". Contoh: \"Dijo que lo haría al día siguiente\"."
+  "t": "Pergeseran waktu dan tempat saat melaporkan",
+  "x": "Saat melaporkan ucapan di lain waktu atau tempat, kata penunjuk waktu atau tempat harus berubah. Rumus: \"hoy\" menjadi \"ese día\", \"mañana\" menjadi \"al día siguiente\", \"ayer\" menjadi \"el día anterior\", \"ahora\" menjadi \"entonces\" dan \"aquí\" menjadi \"allí\". Kesalahan umum: \"Dijo que lo haría mañana\"; yang benar \"Dijo que lo haría al día siguiente\". Tips: tanyakan seperti apa kata itu dari momen yang baru, karena 'besok' menjadi 'keesokan harinya'. Contoh: \"Dijo que lo haría al día siguiente y que allí hacía frío.\", \"Me explicó que el día anterior había llovido mucho.\""
  },
  "relative-el-cual": {
-  "t": "\"El cual\" dan \"la cual\"",
-  "x": "Setelah preposisi, Anda bisa memakai \"el cual\", \"la cual\", \"los cuales\", atau \"las cuales\" sebagai pengganti \"que\", menyesuaikan dengan kata benda. Contoh: \"La razón por la cual renuncié es personal\"."
+  "t": "El cual dan la cual setelah preposisi",
+  "x": "\"El cual\", \"la cual\", \"los cuales\" dan \"las cuales\" menggantikan \"que\" setelah preposisi, terutama dalam bahasa Spanyol yang cermat atau tertulis. Mereka menyesuaikan kata benda yang dirujuk. Rumus: kata benda + preposisi + artikel + \"cual\" (atau \"cuales\"). Kesalahan umum: \"La ciudad en cual nací\"; yang benar \"La ciudad en la cual nací\". Tips: \"cual\" di sini tanpa aksen, dan sering bisa diganti dengan \"el que\". Contoh: \"La razón por la cual renuncié es personal.\", \"Esta es la ciudad en la cual nací.\", \"Los amigos con los cuales viajé son muy divertidos.\""
  },
  "relative-cuyo": {
-  "t": "\"Cuyo\" (yang ... -nya)",
-  "x": "\"Cuyo\" berarti \"yang ... -nya\" (milik) dan menyesuaikan dengan benda yang dimiliki, bukan dengan pemiliknya. Contoh: \"El autor cuyo libro leí vive en Bogotá\"."
+  "t": "Cuyo, cuya, cuyos, cuyas: 'yang ... -nya'",
+  "x": "\"Cuyo\" berarti 'yang ... -nya' (whose) dan menghubungkan kata benda dengan pemiliknya. Ia menyesuaikan benda yang dimiliki, bukan pemilik. Rumus: pemilik + \"cuyo / cuya / cuyos / cuyas\" + benda yang dimiliki. Kesalahan umum: \"La mujer cuya hijo es médico\"; yang benar \"La mujer cuyo hijo es médico\". Tips: jangan taruh artikel antara \"cuyo\" dan kata benda, dan lihat kata benda yang langsung mengikutinya: \"hijo\" maskulin tunggal, jadi \"cuyo\". Contoh: \"El autor cuyo libro leí vive en Bogotá.\", \"El pueblo cuyas calles son estrechas es muy bonito.\""
  },
  "lo-que-lo-cual": {
   "t": "\"Lo que\" dan \"lo cual\"",
