@@ -1,7 +1,7 @@
 {
  "copula-ida": {
   "t": "N이에요 / N예요 – 'là'",
-  "x": "Đuôi lịch sự dùng để nói ai đó hay cái gì đó là gì. Gắn liền sau danh từ: có patchim dùng 이에요, không patchim dùng 예요: \"저는 학생이에요.\" (Tôi là học sinh.) \"제 친구는 가수예요.\" (Bạn tôi là ca sĩ.) Câu hỏi giữ nguyên dạng, chỉ lên giọng: \"이거 책이에요?\" (Đây là sách à?) Không dùng để chỉ vị trí hay sự tồn tại (phải dùng 있어요). Phủ định không nói 안 이에요 mà nói 이 / 가 아니에요. Mẹo: nhìn âm tiết cuối của danh từ; có phụ âm cuối (받침) thì dùng 이에요.",
+  "x": "Đuôi lịch sự dùng để giới thiệu danh tính hoặc xác định sự vật. Gắn liền sau danh từ: có phụ âm cuối (받침) dùng 이에요, không có phụ âm cuối dùng 예요: \"저는 학생이에요.\" (Tôi là học sinh.) \"제 친구는 가수예요.\" (Bạn tôi là ca sĩ.) Câu hỏi giữ nguyên dạng, chỉ lên giọng: \"이거 책이에요?\" (Đây là sách à?) Không dùng để chỉ vị trí hay sự tồn tại (phải dùng 있어요). Phủ định không nói 안 이에요 mà nói 이 / 가 아니에요. Mẹo: nhìn âm tiết cuối của danh từ; có phụ âm cuối (받침) thì dùng 이에요.",
   "mw": [
    "학생 kết thúc bằng phụ âm nên cần 이에요; 예요 chỉ đứng sau nguyên âm.",
    "이에요 phủ định bằng 이 / 가 아니에요, không bao giờ dùng 안."
@@ -16,8 +16,8 @@
   }
  },
  "topic-eun-neun": {
-  "t": "은 / 는 – tiểu từ chủ đề",
-  "x": "Đánh dấu điều mà câu đang nói đến, gần như 'còn về...'. Có patchim dùng 은, không patchim dùng 는: \"저는 한국 사람이에요.\" (Tôi là người Hàn.) \"오늘은 바빠요.\" (Hôm nay thì tôi bận.) Còn dùng để đối chiếu: \"커피는 좋아해요. 차는 안 좋아해요.\" (Cà phê thì tôi thích. Trà thì không.) Nó thay cho 이 / 가 và 을 / 를, nhưng được thêm vào sau 에, 에서. Không gắn ngay sau từ để hỏi: hỏi 'ai làm' thì nói 누가, không nói 누구는. Để chọn, chỉ cần nhìn âm cuối của danh từ: 저는, 책은, 동생은.",
+  "t": "은 / 는 – trợ từ chủ đề",
+  "x": "Đánh dấu điều mà câu đang nói đến, gần như 'còn về...'. Có phụ âm cuối (받침) dùng 은, không có phụ âm cuối dùng 는: \"저는 한국 사람이에요.\" (Tôi là người Hàn.) \"오늘은 바빠요.\" (Hôm nay thì tôi bận.) Còn dùng để đối chiếu: \"커피는 좋아해요. 차는 안 좋아해요.\" (Cà phê thì tôi thích. Trà thì không.) Trợ từ này có thể thay cho 이 / 가 và 을 / 를, nhưng được thêm vào sau 에, 에서. Khi từ để hỏi làm chủ ngữ, hỏi 'ai làm' thì nói 누가, không nói 누구는. Để chọn, chỉ cần nhìn phụ âm cuối của danh từ: 저는, 책은, 동생은.",
   "mw": [
    "책 kết thúc bằng phụ âm nên trợ từ chủ đề là 은, không phải 는.",
    "Từ để hỏi hỏi thông tin mới nên đi với 이 / 가 (누가), không bao giờ đi với trợ từ chủ đề."
@@ -32,8 +32,8 @@
   }
  },
  "subject-i-ga": {
-  "t": "이 / 가 – tiểu từ chủ ngữ",
-  "x": "Đánh dấu chủ ngữ, thường là thông tin mới hoặc câu trả lời cho 'ai', 'cái nào'. Có patchim dùng 이, không patchim dùng 가: \"비가 와요.\" (Trời đang mưa.) \"날씨가 좋아요.\" (Thời tiết đẹp.) Một số từ đổi dạng: 저 thành 제가, 나 thành 내가, 누구 thành 누가: \"누가 왔어요?\" (Ai đã đến?) \"제가 했어요.\" (Chính tôi làm.) Khác với 은 / 는 là nêu chủ đề, 이 / 가 chỉ đích danh đối tượng nào. Hãy xem âm cuối trước: 비가, 날씨가, nhưng 선생님이.",
+  "t": "이 / 가 – trợ từ chủ ngữ",
+  "x": "Đánh dấu chủ ngữ, thường là thông tin mới hoặc câu trả lời cho 'ai', 'cái nào'. Có phụ âm cuối (받침) dùng 이, không có phụ âm cuối dùng 가: \"비가 와요.\" (Trời đang mưa.) \"날씨가 좋아요.\" (Thời tiết đẹp.) Một số từ đổi dạng: 저 thành 제가, 나 thành 내가, 누구 thành 누가: \"누가 왔어요?\" (Ai đã đến?) \"제가 했어요.\" (Chính tôi làm.) Khác với 은 / 는 dùng để nêu chủ đề, 이 / 가 xác định chủ ngữ hoặc đối tượng được nhấn mạnh. Hãy xem âm cuối trước: 비가, 날씨가, nhưng 선생님이.",
   "mw": [
    "Khi đi với 가, 저 đổi thành 제: 제가. Không bao giờ nói 저가.",
    "누구 và 가 rút gọn thành 누가; không dùng 누구가."
@@ -49,8 +49,8 @@
   }
  },
  "object-eul-reul": {
-  "t": "을 / 를 – tiểu từ tân ngữ",
-  "x": "Đánh dấu đối tượng chịu tác động của hành động. Có patchim dùng 을, không patchim dùng 를: \"저는 물을 마셔요.\" (Tôi uống nước.) \"영화를 봐요.\" (Tôi xem phim.) Với động từ 하다 có thể tách danh từ ra: \"운동을 해요.\" (Tôi tập thể dục.) Khi nói thân mật tiểu từ này hay được lược bỏ. Lỗi thường gặp: 좋아하다 đi với 을 / 를, còn tính từ 좋다 đi với 이 / 가: \"저는 개를 좋아해요.\" (Tôi thích chó.) Tìm tân ngữ trước, rồi xem âm cuối của nó: 물을, 영화를, 책을.",
+  "t": "을 / 를 – trợ từ tân ngữ",
+  "x": "Đánh dấu đối tượng chịu tác động của hành động. Có phụ âm cuối (받침) dùng 을, không có phụ âm cuối dùng 를: \"저는 물을 마셔요.\" (Tôi uống nước.) \"영화를 봐요.\" (Tôi xem phim.) Với động từ 하다 có thể tách danh từ ra: \"운동을 해요.\" (Tôi tập thể dục.) Khi nói thân mật trợ từ này hay được lược bỏ. Lỗi thường gặp: 좋아하다 đi với 을 / 를, còn tính từ 좋다 đi với 이 / 가: \"저는 개를 좋아해요.\" (Tôi thích chó.) Tìm tân ngữ trước, rồi xem âm cuối của nó: 물을, 영화를, 책을.",
   "mw": [
    "물 kết thúc bằng phụ âm nên trợ từ tân ngữ là 을, không phải 를.",
    "좋아하다 là động từ nên đi với 을 / 를; chỉ tính từ 좋다 mới đi với 이 / 가."
@@ -67,7 +67,7 @@
  },
  "place-e": {
   "t": "에 – nơi chốn, thời gian, điểm đến",
-  "x": "Chỉ có một dạng cho mọi danh từ, có hay không có patchim. Dùng để chỉ nơi tồn tại, nơi đi đến và thời điểm: \"저는 서울에 살아요.\" (Tôi sống ở Seoul.) \"학교에 가요.\" (Tôi đến trường.) \"세 시에 만나요.\" (Gặp nhau lúc ba giờ nhé.) Các từ 오늘, 어제, 내일, 지금, 언제 không bao giờ đi với 에: \"내일 가요.\" (Mai tôi đi.) Nơi diễn ra một hoạt động thì phải dùng 에서. Hãy tự hỏi: có cái gì ở đó, đi tới đó hay xảy ra lúc đó không? Nếu có, dùng 에.",
+  "x": "Chỉ có một dạng cho mọi danh từ, có hay không có phụ âm cuối (받침). Dùng để chỉ nơi người hoặc vật hiện diện, nơi đi đến và thời điểm: \"저는 서울에 살아요.\" (Tôi sống ở Seoul.) \"학교에 가요.\" (Tôi đến trường.) \"세 시에 만나요.\" (Gặp nhau lúc ba giờ nhé.) Các từ 오늘, 어제, 내일, 지금, 언제 không bao giờ đi với 에: \"내일 가요.\" (Mai tôi đi.) Để chỉ nơi diễn ra hoạt động, thường dùng 에서. Hãy tự hỏi: có cái gì ở đó, đi tới đó hay xảy ra lúc đó không? Nếu có, dùng 에.",
   "mw": [
    "Từ chỉ thời gian như 오늘, 어제, 내일 và 지금 không bao giờ đi với 에.",
    "Nơi diễn ra hành động dùng 에서; 에 dành cho sự tồn tại, điểm đến và thời gian."
@@ -83,7 +83,7 @@
  },
  "place-eseo": {
   "t": "에서 – nơi diễn ra hành động, 'từ'",
-  "x": "Chỉ nơi ai đó làm việc gì, và cả điểm xuất phát của di chuyển. Hình thức không đổi: \"도서관에서 공부해요.\" (Tôi học ở thư viện.) \"식당에서 점심을 먹어요.\" (Tôi ăn trưa ở quán.) \"베트남에서 왔어요.\" (Tôi đến từ Việt Nam.) Phân biệt với 에, vốn đi cùng 있어요, 없어요, 가요, 와요: \"지금 집에 있어요.\" (Bây giờ tôi đang ở nhà.) Riêng với 살다 thì 에 và 에서 đều được dùng. Cách thử nhanh: nếu ai đó làm gì ở đó thì dùng 에서; nếu chỉ là có cái gì ở đó thì dùng 에.",
+  "x": "Chỉ nơi ai đó làm việc gì, và cả điểm xuất phát của sự di chuyển. Hình thức không đổi: \"도서관에서 공부해요.\" (Tôi học ở thư viện.) \"식당에서 점심을 먹어요.\" (Tôi ăn trưa ở quán.) \"베트남에서 왔어요.\" (Tôi đến từ Việt Nam.) Phân biệt với 에, vốn đi cùng 있어요, 없어요, 가요, 와요: \"지금 집에 있어요.\" (Bây giờ tôi đang ở nhà.) Riêng với 살다 thì 에 và 에서 đều được dùng. Cách phân biệt nhanh: nếu ai đó làm gì ở đó thì dùng 에서; nếu chỉ là người hoặc vật hiện diện ở đó thì dùng 에.",
   "mw": [
    "있다 và 없다 nói về sự tồn tại nên nơi chốn dùng 에, không dùng 에서.",
    "Ăn là hành động nên nơi diễn ra hành động dùng 에서."
@@ -98,7 +98,7 @@
  },
  "exist-itda-eopda": {
   "t": "있어요 / 없어요 – có / không có, đang ở",
-  "x": "있어요 nói rằng cái gì đó tồn tại hoặc đang ở đâu; 없어요 là không có. Sự vật đi với 이 / 가, nơi chốn đi với 에: \"집에 고양이가 있어요.\" (Ở nhà có con mèo.) \"교실에 학생이 없어요.\" (Trong lớp không có học sinh.) Cũng dùng để hỏi vị trí: \"화장실이 어디에 있어요?\" (Nhà vệ sinh ở đâu ạ?) Đừng nhầm với 이에요 là để nói đó là cái gì. Phủ định của 있어요 là 없어요, không nói 안 있어요. 있어요 và 없어요 không đổi theo chủ ngữ: cùng một dạng dùng cho tôi, bạn và họ.",
+  "x": "있어요 nói rằng người hoặc vật hiện diện ở đâu đó; 없어요 là không có. Người hoặc vật được nhắc đến đi với 이 / 가, nơi chốn đi với 에: \"집에 고양이가 있어요.\" (Ở nhà có con mèo.) \"교실에 학생이 없어요.\" (Trong lớp không có học sinh.) Cũng dùng để hỏi vị trí: \"화장실이 어디에 있어요?\" (Nhà vệ sinh ở đâu ạ?) Đừng nhầm với 이에요, dùng để xác định danh tính hoặc sự vật. Phủ định của 있어요 là 없어요, không nói 안 있어요. 있어요 và 없어요 không đổi theo chủ ngữ: cùng một dạng dùng cho tôi, bạn và họ.",
   "mw": [
    "Phủ định của 있어요 là 없어요; không dùng 안 있어요.",
    "Vật tồn tại đi với 이 / 가, không đi với trợ từ tân ngữ 을 / 를."
@@ -113,7 +113,7 @@
  },
  "have-itda": {
   "t": "N이 / 가 있어요 – có (sở hữu)",
-  "x": "Tiếng Hàn thường diễn đạt 'có' bằng 있어요: người sở hữu đi với 은 / 는, vật sở hữu đi với 이 / 가 (có patchim dùng 이, không có dùng 가). \"저는 언니가 있어요.\" (Tôi có chị gái.) \"저는 시간이 있어요.\" (Tôi có thời gian.) \"우산이 없어요.\" (Tôi không có ô.) Lỗi hay gặp là gắn 을 / 를 vào vật sở hữu. Phủ định là 없어요, không bao giờ nói 안 있어요: \"돈이 없어요.\" (Tôi không có tiền.) Người được kính trọng có thứ gì thì nói 있으세요, không dùng 계세요.",
+  "x": "Tiếng Hàn thường diễn đạt 'có' bằng 있어요: người sở hữu đi với 은 / 는, người hoặc vật được nhắc đến đi với 이 / 가 (có phụ âm cuối (받침) dùng 이, không có phụ âm cuối dùng 가). \"저는 언니가 있어요.\" (Tôi có chị gái.) \"저는 시간이 있어요.\" (Tôi có thời gian.) \"우산이 없어요.\" (Tôi không có ô.) Lỗi hay gặp là gắn 을 / 를 vào danh từ chỉ người hoặc vật được sở hữu. Phủ định là 없어요, không bao giờ nói 안 있어요: \"돈이 없어요.\" (Tôi không có tiền.) Khi nói một người cần kính trọng có thứ gì, dùng 있으세요, không dùng 계세요.",
   "mw": [
    "Vật sở hữu đi với 이 / 가, không dùng 을 / 를: 언니가 있어요.",
    "Muốn nói không có thì dùng 없어요, không nói 안 있어요."
@@ -130,8 +130,8 @@
   }
  },
  "polite-ayo-eoyo": {
-  "t": "-아요 / -어요 – hiện tại lịch sự",
-  "x": "Đuôi lịch sự dùng hằng ngày (해요체). Bỏ 다, rồi thêm 아요 nếu nguyên âm cuối của gốc từ là ㅏ hoặc ㅗ, còn lại thêm 어요; 하다 thành 해요. Nguyên âm thường hợp nhất: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Bây giờ tôi đang uống cà phê.) \"아침에 빵을 먹어요.\" (Buổi sáng tôi ăn bánh mì.) \"주말에 친구를 만나요.\" (Cuối tuần tôi gặp bạn bè.) Cùng một dạng dùng cho câu kể, câu hỏi và lời gợi ý nhẹ nhàng; ngữ điệu quyết định. Đừng viết 먹아요: 먹다 có ㅓ nên phải dùng 어요.",
+  "t": "-아요 / -어요 – đuôi câu lịch sự ở hiện tại",
+  "x": "Đuôi lịch sự dùng hằng ngày (해요체). Bỏ 다, rồi thêm 아요 nếu nguyên âm cuối của thân từ là ㅏ hoặc ㅗ, còn lại thêm 어요; 하다 thành 해요. Các nguyên âm thường kết hợp lại: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Bây giờ tôi đang uống cà phê.) \"아침에 빵을 먹어요.\" (Buổi sáng tôi ăn bánh mì.) \"주말에 친구를 만나요.\" (Cuối tuần tôi gặp bạn bè.) Cùng một dạng dùng cho câu kể, câu hỏi và lời gợi ý nhẹ nhàng; ngữ điệu và ngữ cảnh quyết định. Đừng viết 먹아요: 먹다 có ㅓ nên phải dùng 어요.",
   "mw": [
    "Sau gốc từ có ㅓ dùng 어요: 먹어요, không phải 먹아요.",
    "Động từ 하다 thành 해요, không phải 하어요: 일해요."
@@ -172,7 +172,7 @@
  },
  "negation-an": {
   "t": "안 + động từ – 'không'",
-  "x": "Đặt 안 ngay trước động từ hoặc tính từ để phủ định. Đuôi câu giữ nguyên, rất hay dùng trong văn nói: \"저는 커피를 안 마셔요.\" (Tôi không uống cà phê.) \"오늘은 안 추워요.\" (Hôm nay không lạnh.) Với động từ danh từ + 하다, 안 đứng giữa: \"주말에는 일 안 해요.\" (Cuối tuần tôi không làm việc.) Riêng 좋아하다 không tách: 안 좋아해요. Không dùng 안 với 있다, 알다, 이다; hãy dùng 없다, 모르다, 아니다. Muốn nói 'không thể' thì dùng 못; 안 chỉ nói là không làm hoặc sẽ không làm.",
+  "x": "Đặt 안 ngay trước động từ hoặc tính từ để phủ định. Đuôi câu giữ nguyên, rất hay dùng trong văn nói: \"저는 커피를 안 마셔요.\" (Tôi không uống cà phê.) \"오늘은 안 추워요.\" (Hôm nay không lạnh.) Với động từ dạng danh từ + 하다, 안 đứng giữa: \"주말에는 일 안 해요.\" (Cuối tuần tôi không làm việc.) Riêng 좋아하다 không tách: 안 좋아해요. Không dùng 안 với 있다, 알다, 이다; hãy dùng 없다, 모르다, 아니다. Muốn nói 'không thể' thì dùng 못; 안 chỉ diễn tả sự phủ định, không nhấn mạnh việc thiếu khả năng.",
   "mw": [
    "Với động từ danh từ + 하다, 안 đứng giữa danh từ và 해요.",
    "알다 phủ định bằng 모르다 (몰라요), không dùng 안."
@@ -186,7 +186,7 @@
  },
  "negation-ji-anayo": {
   "t": "-지 않아요 – phủ định dạng dài",
-  "x": "Thêm 지 않아요 vào gốc của mọi động từ, tính từ, bất kể có patchim hay không: 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Tôi không ăn thịt.) \"이 가방은 비싸지 않아요.\" (Cái túi này không đắt.) \"별로 어렵지 않아요.\" (Không khó lắm.) Nghĩa giống 안 nhưng nghe chỉn chu, hơi giống văn viết hơn. Với động từ 하다, 지 đứng sau 하: 공부하지 않아요, còn dạng ngắn là 공부 안 해요. Thì được chia ở 않: 가지 않았어요. Với danh từ không dùng 지 않아요, mà nói 이 / 가 아니에요.",
+  "x": "Thêm 지 않아요 vào thân của động từ, tính từ, bất kể có phụ âm cuối (받침) hay không: 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Tôi không ăn thịt.) \"이 가방은 비싸지 않아요.\" (Cái túi này không đắt.) \"별로 어렵지 않아요.\" (Không khó lắm.) Nghĩa giống 안 nhưng nghe chỉn chu, hơi giống văn viết hơn. Với động từ 하다, 지 đứng sau 하: 공부하지 않아요, còn dạng ngắn là 공부 안 해요. Dấu hiệu thời gian được gắn vào 않: 가지 않았어요. Với danh từ không dùng 지 않아요, mà nói 이 / 가 아니에요.",
   "mw": [
    "지 않아요 cần có 지 ngay sau gốc từ; các đuôi như 게 hay 고 không thể thay thế được.",
    "Động từ và tính từ dùng cùng một dạng; thêm 고 chỉ có nghĩa là \"và\", không phải \"không\"."
@@ -199,7 +199,7 @@
  },
  "negation-mot": {
   "t": "못 + động từ – không thể",
-  "x": "못 đặt trước động từ nghĩa là không làm được do thiếu khả năng hoặc do hoàn cảnh: \"저는 수영을 못 해요.\" (Tôi không biết bơi.) \"어제는 잠을 못 잤어요.\" (Hôm qua tôi không ngủ được.) Với động từ danh từ + 하다, 못 đứng giữa: 운전 못 해요. Khác với 안 là không làm hoặc chủ ý không làm: \"술은 안 마셔요.\" (Rượu thì tôi không uống.) 못 chỉ dùng với động từ, không bao giờ dùng với tính từ: với 좋아요 phải nói 안 좋아요. Dạng dài là -지 못해요: 읽지 못해요.",
+  "x": "못 đặt trước động từ nghĩa là không làm được do thiếu khả năng hoặc do hoàn cảnh: \"저는 수영을 못 해요.\" (Tôi không biết bơi.) \"어제는 잠을 못 잤어요.\" (Hôm qua tôi không ngủ được.) Với động từ dạng danh từ + 하다, 못 đứng giữa: 운전 못 해요. Khác với 안, dùng để nói không làm hoặc chủ ý không làm: \"술은 안 마셔요.\" (Rượu thì tôi không uống.) Trong cấu trúc phủ định khả năng đang học, 못 dùng với động từ, không dùng trước tính từ: với 좋아요 phải nói 안 좋아요. Dạng dài là -지 못해요: 읽지 못해요.",
   "mw": [
    "Đặt 못 trước động từ để nói bạn không thể làm việc đó; 아니 không có nghĩa là \"không thể\".",
    "못 chỉ dùng cho động từ; với tính từ như 좋아요 thì dùng 안 hoặc 지 않아요."
@@ -213,7 +213,7 @@
  },
  "question-yo": {
   "t": "…요? – câu hỏi bằng cách lên giọng",
-  "x": "Trong kiểu nói lịch sự 해요, chỉ cần lên giọng ở cuối là câu kể thành câu hỏi. Không cần thêm tiểu từ hay đảo trật tự từ: \"학생이에요?\" (Bạn là học sinh à?) \"지금 시간 있어요?\" (Bây giờ bạn rảnh không?) \"김치를 좋아해요?\" (Bạn thích kim chi không?) Khi viết, chỉ có dấu hỏi chấm cho thấy sự khác biệt. Trả lời bằng 네 hoặc 아니요. Với câu hỏi phủ định, 네 là đồng tình với chính câu hỏi: hỏi \"안 가요?\" (Bạn không đi à?) mà đáp 네 nghĩa là \"Vâng, tôi không đi\".",
+  "x": "Trong lối nói lịch sự 해요, chỉ cần lên giọng ở cuối là câu kể thành câu hỏi. Không cần thêm trợ từ hay đảo trật tự từ: \"학생이에요?\" (Bạn là học sinh à?) \"지금 시간 있어요?\" (Bây giờ bạn rảnh không?) \"김치를 좋아해요?\" (Bạn thích kim chi không?) Khi viết, chỉ có dấu hỏi cho thấy sự khác biệt. Trả lời bằng 네 hoặc 아니요. Với câu hỏi phủ định, 네 là đồng tình với chính câu hỏi: hỏi \"안 가요?\" (Bạn không đi à?) mà đáp 네 nghĩa là \"Vâng, tôi không đi\".",
   "mw": [
    "Trong kiểu 해요, hãy giữ 요 và lên giọng; đừng chuyển sang 다 hay 까.",
    "Đừng thêm 어요 vào dạng đã kết thúc bằng 어: phải là 마셔 + 요, không phải 마셔어요."
@@ -228,7 +228,7 @@
  },
  "wh-words": {
   "t": "뭐, 어디, 누구, 언제 – từ để hỏi",
-  "x": "뭐 là 'cái gì', 어디 'ở đâu', 누구 'ai', 언제 'khi nào'. Khác tiếng Việt hay tiếng Anh, từ để hỏi đứng đúng vị trí của câu trả lời: \"이름이 뭐예요?\" (Bạn tên là gì?) \"어디에 가요?\" (Bạn đi đâu đấy?) \"이 사람은 누구예요?\" (Người này là ai?) \"생일이 언제예요?\" (Sinh nhật bạn là khi nào?) Khi làm chủ ngữ, 누구 + 가 rút thành 누가. Trước 예요 dùng 뭐, thành 뭐예요, không nói 뭐이에요. Để trả lời, thay từ để hỏi bằng thông tin: \"생일이 삼월이에요.\" (Sinh nhật tôi vào tháng Ba.)",
+  "x": "뭐 là 'cái gì', 어디 'ở đâu', 누구 'ai', 언제 'khi nào'. Khác với tiếng Anh, từ để hỏi trong tiếng Hàn thường đứng ở vị trí của thành phần cần hỏi, tương tự tiếng Việt: \"이름이 뭐예요?\" (Bạn tên là gì?) \"어디에 가요?\" (Bạn đi đâu đấy?) \"이 사람은 누구예요?\" (Người này là ai?) \"생일이 언제예요?\" (Sinh nhật bạn là khi nào?) Khi làm chủ ngữ, 누구 + 가 rút thành 누가. Trước 예요 dùng 뭐, thành 뭐예요, không nói 뭐이에요. Để trả lời, thay từ để hỏi bằng thông tin: \"생일이 삼월이에요.\" (Sinh nhật tôi vào tháng Ba.)",
   "mw": [
    "Sau 뭐 dùng 예요, không dùng 이에요: nói 뭐예요.",
    "Khi làm chủ ngữ, 누구 + 가 thành 누가; không dùng 누구가."
@@ -245,7 +245,7 @@
  },
  "wh-words-2": {
   "t": "왜, 어떻게, 얼마 – tại sao, thế nào, bao nhiêu",
-  "x": "왜 hỏi lý do, 어떻게 hỏi cách thức, 얼마 hỏi số lượng, thường là giá tiền. \"왜 한국어를 공부해요?\" (Sao bạn học tiếng Hàn?) \"집에 어떻게 가요?\" (Bạn về nhà bằng cách nào?) \"이거 얼마예요?\" (Cái này bao nhiêu tiền?) Câu trả lời cho 왜 thường dùng -아서 / -어서. Đừng nhầm 어떻게 (bằng cách nào) với 어때요 là hỏi cảm nhận: \"이 옷 어때요?\" (Bộ này bạn thấy thế nào?) Ở cửa hàng, 얼마예요? là câu hỏi then chốt; sau nguyên âm là 예요, không bao giờ là 이에요.",
+  "x": "왜 hỏi lý do, 어떻게 hỏi cách thức, 얼마 hỏi số lượng, thường là giá tiền. \"왜 한국어를 공부해요?\" (Sao bạn học tiếng Hàn?) \"집에 어떻게 가요?\" (Bạn về nhà bằng cách nào?) \"이거 얼마예요?\" (Cái này bao nhiêu tiền?) Câu trả lời cho 왜 thường dùng -아서 / -어서. Đừng nhầm 어떻게 (bằng cách nào) với 어때요 là hỏi cảm nhận: \"이 옷 어때요?\" (Bộ này bạn thấy thế nào?) Ở cửa hàng, 얼마예요? là câu hỏi thông dụng để hỏi giá; sau nguyên âm là 예요, không bao giờ là 이에요.",
   "mw": [
    "Hỏi giá thì dùng 얼마예요, không dùng 어떻게; 어떻게 hỏi về cách thức.",
    "Sau nguyên âm đuôi câu là 예요: 얼마예요, không phải 얼마이에요."
@@ -264,8 +264,8 @@
   }
  },
  "sino-numbers": {
-  "t": "일, 이, 삼 – số Hán Hàn",
-  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 là các số từ 1 đến 10; 백 là 100, 천 là 1.000, 만 là 10.000. Số lớn được ghép lại: 이십오 là 25. Dùng bộ số này cho tầng, ngày tháng, tiền, phút, số điện thoại và số phòng: \"저는 이 층에 살아요.\" (Tôi sống ở tầng hai.) \"버스는 삼십 번이에요.\" (Xe buýt số ba mươi.) \"십 분 기다렸어요.\" (Tôi đã đợi mười phút.) Khi đếm đồ vật và nói giờ, hãy dùng số thuần Hàn. Nói 만, không nói 일만. Số điện thoại đọc từng chữ số, và số 0 là 영 hoặc 공.",
+  "t": "일, 이, 삼 – số Hán-Hàn",
+  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 là các số từ 1 đến 10; 백 là 100, 천 là 1.000, 만 là 10.000. Số lớn được ghép lại: 이십오 là 25. Dùng bộ số này cho tầng, ngày tháng, tiền, phút, số điện thoại và số phòng: \"저는 이 층에 살아요.\" (Tôi sống ở tầng hai.) \"버스는 삼십 번이에요.\" (Xe buýt số ba mươi.) \"십 분 기다렸어요.\" (Tôi đã đợi mười phút.) Khi đếm đồ vật và nói giờ, hãy dùng số thuần Hàn. Thông thường đọc 만 thay vì 일만. Số điện thoại được đọc từng chữ số, và số 0 là 영 hoặc 공.",
   "mw": [
    "Tầng, phút và tiền dùng số Hán Hàn: 이 층, không phải 둘 층.",
    "Nói 만 원, không nói 일만 원; đừng đặt 일 trước 만."
@@ -289,7 +289,7 @@
  },
  "native-numbers": {
   "t": "하나, 둘, 셋 – số thuần Hàn",
-  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 là các số từ 1 đến 10; 스물 là 20. Chúng dùng để đếm đồ vật, người, tuổi và giờ. Trước đơn vị đếm, năm số rút gọn: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Có ba quả táo.) \"저는 스무 살이에요.\" (Tôi hai mươi tuổi.) \"커피 한 잔 주세요.\" (Cho tôi một cốc cà phê.) Từ 100 trở lên chỉ dùng số Hán Hàn. Tuổi trên 20 là 스물한 살, 서른 살, v.v. Giờ cũng dùng số thuần Hàn, ví dụ 세 시 (ba giờ).",
+  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 là các số từ 1 đến 10; 스물 là 20. Chúng dùng để đếm đồ vật, người, tuổi và giờ. Trước đơn vị đếm, năm số sau có dạng rút gọn: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Có ba quả táo.) \"저는 스무 살이에요.\" (Tôi hai mươi tuổi.) \"커피 한 잔 주세요.\" (Cho tôi một cốc cà phê.) Từ 100 trở lên dùng số Hán-Hàn. Tuổi trên 20 là 스물한 살, 서른 살, v.v. Giờ cũng dùng số thuần Hàn, ví dụ 세 시 (ba giờ).",
   "mw": [
    "Trước đơn vị đếm dùng dạng ngắn: 세 개, không phải 셋 개.",
    "Hai mươi tuổi là 스무 살 với số thuần Hàn, không phải 이십 살."
@@ -313,7 +313,7 @@
  },
  "counters-gae-myeong": {
   "t": "개, 명, 마리, 잔 – đơn vị đếm",
-  "x": "Trật tự là danh từ, số thuần Hàn, đơn vị đếm. 개 đếm đồ vật, 명 đếm người, 마리 đếm con vật, 잔 đếm cốc, ly: \"학생이 세 명 있어요.\" (Có ba học sinh.) \"고양이 두 마리를 키워요.\" (Tôi nuôi hai con mèo.) \"빵 한 개 주세요.\" (Cho tôi một cái bánh.) \"물을 네 잔 마셨어요.\" (Tôi đã uống bốn cốc nước.) Trước đơn vị đếm dùng 한, 두, 세, 네, không nói 하나 개. Với người cần kính trọng, dùng 분 thay cho 명. Sách đếm bằng 권, còn xe, máy móc đếm bằng 대.",
+  "x": "Trật tự là danh từ, số thuần Hàn, đơn vị đếm. 개 đếm đồ vật, 명 đếm người, 마리 đếm con vật, 잔 đếm cốc, ly: \"학생이 세 명 있어요.\" (Có ba học sinh.) \"고양이 두 마리를 키워요.\" (Tôi nuôi hai con mèo.) \"빵 한 개 주세요.\" (Cho tôi một cái bánh mì.) \"물을 네 잔 마셨어요.\" (Tôi đã uống bốn cốc nước.) Trước đơn vị đếm dùng 한, 두, 세, 네, không nói 하나 개. Khi đếm người cần thể hiện sự kính trọng, dùng 분 thay cho 명. Sách đếm bằng 권, còn xe, máy móc đếm bằng 대.",
   "mw": [
    "Số thuần Hàn rút gọn trước đơn vị đếm: 한, 두, 세, 네, không bao giờ dùng 하나 hay 둘 kèm đơn vị đếm.",
    "Các đơn vị đếm không thay thế cho nhau: 명 cho người, 마리 cho con vật, 개 cho đồ vật, 잔 cho cốc."
@@ -328,8 +328,8 @@
   }
  },
  "clock-time": {
-  "t": "시 / 분 – nói giờ",
-  "x": "Giờ dùng số thuần Hàn với 시; phút dùng số Hán Hàn với 분: \"지금 세 시 삼십 분이에요.\" (Bây giờ là 3 giờ 30.) 반 nghĩa là rưỡi: \"일곱 시 반에 일어나요.\" (Tôi dậy lúc bảy giờ rưỡi.) Thêm 오전 hoặc 오후 trước giờ, không để sau: \"오후 두 시에 만나요.\" (Hẹn gặp lúc 2 giờ chiều nhé.) Hỏi giờ bằng 몇 시예요? Lỗi hay gặp là 삼 시; phải nói 세 시. Để nói khoảng thời gian tính bằng giờ, dùng 시간, như 두 시간. Chữ 시 đọc giống nhau trong cả hai cách dùng.",
+  "t": "시 / 분 – cách nói giờ và phút",
+  "x": "Giờ dùng số thuần Hàn với 시; phút dùng số Hán-Hàn với 분: \"지금 세 시 삼십 분이에요.\" (Bây giờ là 3 giờ 30.) 반 nghĩa là rưỡi: \"일곱 시 반에 일어나요.\" (Tôi dậy lúc bảy giờ rưỡi.) Đặt 오전 (trước 12 giờ trưa) hoặc 오후 (sau 12 giờ trưa) trước số giờ: \"오후 두 시에 만나요.\" (Hẹn gặp lúc 2 giờ chiều nhé.) Hỏi giờ bằng 몇 시예요? Lỗi hay gặp là 삼 시; phải nói 세 시. Để nói khoảng thời gian tính bằng giờ, dùng 시간, như 두 시간. Chữ 시 đọc giống nhau trong cả hai cách dùng.",
   "mw": [
    "Giờ dùng số thuần Hàn: 세 시, không phải 삼 시.",
    "Phút dùng số Hán Hàn: 삼십 분, không phải 서른 분."
@@ -349,8 +349,8 @@
   }
  },
  "dates-days": {
-  "t": "월 / 일 / 요일 – ngày tháng và thứ",
-  "x": "Ngày tháng đi từ lớn đến nhỏ: năm 년, tháng 월, ngày 일, đều dùng số Hán Hàn: \"오늘은 삼월 오 일이에요.\" (Hôm nay là ngày 5 tháng 3.) Tháng sáu và tháng mười bỏ một phụ âm: 유월, 시월. Các thứ là 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일 (thứ Hai đến Chủ nhật): \"금요일에 시험이 있어요.\" (Thứ Sáu có bài kiểm tra.) Hỏi ngày bằng 며칠 và hỏi thứ bằng 무슨 요일: \"오늘 무슨 요일이에요?\" (Hôm nay là thứ mấy?) Lưu ý 일 vừa nghĩa là 'ngày' vừa nghĩa là 'một'.",
+  "t": "월 / 일 / 요일 – ngày tháng và các thứ trong tuần",
+  "x": "Ngày tháng được viết theo thứ tự đơn vị lớn đến nhỏ: năm 년, tháng 월, ngày 일, đều dùng số Hán-Hàn: \"오늘은 삼월 오 일이에요.\" (Hôm nay là ngày 5 tháng 3.) Tháng sáu và tháng mười có cách đọc rút gọn: 유월, 시월. Các thứ là 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일 (thứ Hai đến Chủ nhật): \"금요일에 시험이 있어요.\" (Thứ Sáu có bài kiểm tra.) Hỏi ngày bằng 며칠 và hỏi thứ bằng 무슨 요일: \"오늘 무슨 요일이에요?\" (Hôm nay là thứ mấy?) Lưu ý 일 vừa nghĩa là 'ngày' vừa nghĩa là 'một'.",
   "mw": [
    "Tháng đếm bằng 월, không phải 달: 삼 월, không phải 삼 달.",
    "Tháng sáu và tháng mười là 유월 và 시월; 육월 và 십월 là sai."
@@ -375,7 +375,7 @@
  },
  "price-won": {
   "t": "원 – giá tiền",
-  "x": "Tiền Hàn tính bằng 원 với số Hán Hàn: \"이 빵은 이천 원이에요.\" (Chiếc bánh này giá 2.000 won.) Các đơn vị là 백 (100), 천 (1.000), 만 (10.000). Số tiền lớn được nhóm theo vạn, nên 25.000 là 이만 오천 원: \"모두 이만 오천 원이에요.\" (Tất cả là 25.000 won.) Hỏi giá bằng 얼마: \"사과는 얼마예요?\" (Táo giá bao nhiêu?) Nói 천 원 và 만 원, không thêm 일 phía trước. Ở cửa hàng, người ta hay bỏ 원: nói 이천 là đủ. Cách đếm vẫn theo vạn, nên 100.000 là 십만 원.",
+  "x": "Tiền Hàn Quốc tính bằng đơn vị won (원) và số Hán-Hàn: \"이 빵은 이천 원이에요.\" (Chiếc bánh này giá 2.000 won.) Các đơn vị là 백 (100), 천 (1.000), 만 (10.000). Số tiền lớn được nhóm theo vạn, nên 25.000 là 이만 오천 원: \"모두 이만 오천 원이에요.\" (Tất cả là 25.000 won.) Hỏi giá bằng 얼마: \"사과는 얼마예요?\" (Táo giá bao nhiêu?) Nói 천 원 và 만 원, không thêm 일 phía trước. Ở cửa hàng, người ta hay bỏ 원: nói 이천 là đủ. Cách đếm vẫn theo vạn, nên 100.000 là 십만 원.",
   "mw": [
    "Giá tiền dùng số Hán Hàn: 이천 원, không phải 두 천 원.",
    "Nói 만 원, không nói 일만 원, cho 10.000 won."
@@ -399,7 +399,7 @@
  },
  "demonstratives": {
   "t": "이 / 그 / 저 – này, đó, kia",
-  "x": "이 chỉ vật gần người nói, 그 gần người nghe hoặc đã nhắc đến, 저 xa cả hai. Chúng đứng trước danh từ: \"이 사람은 제 친구예요.\" (Người này là bạn tôi.) \"그 책은 재미있어요.\" (Cuốn sách đó hay lắm.) Khi nói \"cái\" thì dùng 이것, 그것, 저것, văn nói thường là 이거, 그거, 저거: \"저거 뭐예요?\" (Cái đằng kia là gì?) 이, 그, 저 không đứng một mình với nghĩa \"cái này\"; phải có danh từ hoặc 것. Tương tự, 이것 đã là một danh từ hoàn chỉnh nên không đặt danh từ khác sau nó: nói 이 가방, không nói 이것 가방.",
+  "x": "이 chỉ người hoặc vật gần người nói, 그 chỉ đối tượng gần người nghe hoặc đã được nhắc đến, 저 chỉ đối tượng xa cả hai. Chúng đứng trước danh từ: \"이 사람은 제 친구예요.\" (Người này là bạn tôi.) \"그 책은 재미있어요.\" (Cuốn sách đó hay lắm.) Khi nói \"cái\" thì dùng 이것, 그것, 저것, văn nói thường là 이거, 그거, 저거: \"저거 뭐예요?\" (Cái đằng kia là gì?) 이, 그, 저 không đứng một mình với nghĩa \"cái này\"; phải có danh từ hoặc 것. Tương tự, 이것 đã là một danh từ hoàn chỉnh nên không đặt danh từ khác sau nó: nói 이 가방, không nói 이것 가방.",
   "mw": [
    "이, 그, 저 cần có danh từ theo sau; để nói \"cái này\", hãy dùng 이것, 그것 hoặc 저것.",
    "Chọn theo khoảng cách: 이 gần bạn, 그 gần người nghe hoặc đã nhắc đến, 저 xa cả hai."
@@ -415,7 +415,7 @@
  },
  "here-there": {
   "t": "여기 / 거기 / 저기 – đây, đó, đằng kia",
-  "x": "Đây là các từ chỉ nơi chốn tương ứng với 이, 그, 저: 여기 gần người nói, 거기 gần người nghe hoặc nơi đã nhắc, 저기 ở đằng xa. \"여기에 앉으세요.\" (Mời ngồi đây ạ.) \"저기에 은행이 있어요.\" (Đằng kia có ngân hàng.) \"거기에서 뭐 해요?\" (Bạn làm gì ở đó?) Chỉ vị trí hoặc điểm đến dùng 에, chỉ nơi hành động dùng 에서. Gọi nhân viên quán, 저기요 nghĩa là 'cho tôi hỏi'. Nơi mới chỉ nhắc trong câu chuyện thì dùng 거기, không dùng 저기. Trong lời nói, 에 thường bị lược: 여기 앉으세요.",
+  "x": "Đây là các từ chỉ nơi chốn tương ứng với 이, 그, 저: 여기 gần người nói, 거기 gần người nghe hoặc nơi đã nhắc, 저기 ở đằng xa. \"여기에 앉으세요.\" (Mời ngồi đây ạ.) \"저기에 은행이 있어요.\" (Đằng kia có ngân hàng.) \"거기에서 뭐 해요?\" (Bạn làm gì ở đó?) Chỉ vị trí hoặc điểm đến dùng 에, chỉ nơi hành động diễn ra dùng 에서. Khi gọi nhân viên phục vụ, 저기요 nghĩa là 'cho tôi hỏi'. Với nơi đã được nhắc đến trong cuộc trò chuyện thì dùng 거기, không dùng 저기. Trong lời nói, 에 thường bị lược: 여기 앉으세요.",
   "mw": [
    "Các từ chỉ nơi chốn là 여기, 거기 và 저기; 이기 và 그기 không phải từ tiếng Hàn.",
    "Dùng 저기 cho nơi chốn và 저것 cho đồ vật: 저기에 있어요, không nói 저것에 있어요."
@@ -435,7 +435,7 @@
  },
  "adjectives-haeyo": {
   "t": "형용사 + 아요 / 어요 – miêu tả bằng tính từ",
-  "x": "Tính từ tiếng Hàn chia như động từ, nên không thêm từ nào nghĩa là 'là'. Dùng 아요 sau ㅏ hoặc ㅗ, còn lại dùng 어요; tính từ 하다 thành 해요. \"이 집은 커요.\" (Ngôi nhà này to.) \"날씨가 좋아요.\" (Thời tiết đẹp.) \"방이 조용해요.\" (Căn phòng yên tĩnh.) 크다 mất ㅡ, thành 커요. Đừng nói 커 이에요. Trước danh từ, dạng đổi thành -(으)ㄴ, như 큰 집, không phải 커요 집. Tính từ ㅂ như 맵다 thành 매워요: \"김치는 매워요.\" (Kim chi cay.) Phủ định thêm 안 phía trước: 안 커요.",
+  "x": "Tính từ tiếng Hàn chia như động từ, nên không thêm từ nào nghĩa là 'là'. Dùng 아요 sau ㅏ hoặc ㅗ, còn lại dùng 어요; tính từ 하다 thành 해요. \"이 집은 커요.\" (Ngôi nhà này to.) \"날씨가 좋아요.\" (Thời tiết đẹp.) \"방이 조용해요.\" (Căn phòng yên tĩnh.) 크다 mất ㅡ, thành 커요. Đừng nói 커 이에요. Khi bổ nghĩa cho danh từ, tính từ chuyển sang dạng định ngữ -(으)ㄴ, như 큰 집, không phải 커요 집. Tính từ bất quy tắc ㅂ như 맵다 thành 매워요: \"김치는 매워요.\" (Kim chi cay.) Phủ định thêm 안 phía trước: 안 커요.",
   "mw": [
    "크다 bỏ ㅡ trước 어요: 커요, không phải 크어요.",
    "Đừng thêm 이에요 vào tính từ: 커요, không phải 커 이에요."
@@ -462,8 +462,8 @@
   }
  },
  "and-wa-gwa-hago": {
-  "t": "와 / 과 / 하고 – 'và, cùng' nối danh từ",
-  "x": "Dùng để nối danh từ. 과 đứng sau patchim, 와 đứng sau nguyên âm (chú ý ngược với thói quen ở nhiều tiểu từ khác); 하고 đi với mọi danh từ và mang tính văn nói hơn. \"저는 빵과 우유를 먹어요.\" (Tôi ăn bánh mì và uống sữa.) \"개와 고양이를 좋아해요.\" (Tôi thích chó và mèo.) \"친구하고 영화를 봐요.\" (Tôi xem phim với bạn.) Không dùng để nối động từ hay câu; khi đó dùng -고 hoặc 그리고. Trong văn viết 와 / 과 phổ biến; trong lời nói người ta thường chuộng 하고 hoặc (이)랑.",
+  "t": "와 / 과 / 하고 – nối danh từ hoặc chỉ sự đồng hành",
+  "x": "Dùng để nối danh từ. 과 đứng sau phụ âm cuối (받침), 와 đứng sau nguyên âm (chú ý ngược với thói quen ở nhiều trợ từ khác); 하고 đi với mọi danh từ và mang tính văn nói hơn. \"저는 빵과 우유를 먹어요.\" (Tôi ăn bánh mì và uống sữa.) \"개와 고양이를 좋아해요.\" (Tôi thích chó và mèo.) \"친구하고 영화를 봐요.\" (Tôi xem phim với bạn.) Không dùng để nối động từ hay câu; khi đó dùng -고 hoặc 그리고. Trong văn viết 와 / 과 phổ biến; trong lời nói người ta thường chuộng 하고 hoặc (이)랑.",
   "mw": [
    "Sau nguyên âm dùng 와, sau patchim dùng 과; 하고 dùng được sau cả hai.",
    "Chỉ đặt tiểu từ tân ngữ sau danh từ cuối: 빵과 우유를, không nói 빵을과 우유를."
@@ -482,7 +482,7 @@
  },
  "connector-go": {
   "t": "-고 – và, rồi",
-  "x": "Thêm 고 vào gốc động từ hoặc tính từ, có patchim hay không đều như nhau: 먹고, 가고, 싸고. Dùng để liệt kê đặc điểm hoặc hành động nối tiếp: \"저는 밥을 먹고 공부해요.\" (Tôi ăn cơm rồi học.) \"이 식당은 싸고 맛있어요.\" (Quán này rẻ và ngon.) \"어제는 청소하고 빨래했어요.\" (Hôm qua tôi dọn nhà và giặt đồ.) Thường chỉ động từ cuối mang thì. Muốn nối danh từ thì dùng 하고 hoặc 와 / 과, không dùng -고. Để nêu lý do, hãy dùng -아서 / -어서: đó là một cách nối khác.",
+  "x": "Thêm 고 vào thân động từ hoặc tính từ, có phụ âm cuối (받침) hay không đều như nhau: 먹고, 가고, 싸고. Dùng để liệt kê đặc điểm hoặc hành động nối tiếp: \"저는 밥을 먹고 공부해요.\" (Tôi ăn cơm rồi học.) \"이 식당은 싸고 맛있어요.\" (Quán này rẻ và ngon.) \"어제는 청소하고 빨래했어요.\" (Hôm qua tôi dọn nhà và giặt đồ.) Thường chỉ động từ cuối biểu thị thời gian của câu. Muốn nối danh từ thì dùng 하고 hoặc 와 / 과, không dùng -고. Để nêu lý do, hãy dùng -아서 / -어서: đó là một cách nối khác.",
   "mw": [
    "Thêm 고 vào gốc từ trần; 게 hay 다 không thể nối hai mệnh đề với nghĩa \"và\".",
    "Để nối danh từ dùng 하고 hoặc 와 / 과; -고 nối động từ và tính từ, không nối danh từ."
@@ -497,7 +497,7 @@
  },
  "past-asseo-eosseoyo": {
   "t": "-았어요 / -었어요 – quá khứ",
-  "x": "Dùng 았어요 sau nguyên âm ㅏ hoặc ㅗ của gốc từ, còn lại dùng 었어요; 하다 thành 했어요. Nguyên âm hợp nhất: 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (Hôm qua tôi đã xem phim.) \"아침에 빵을 먹었어요.\" (Buổi sáng tôi đã ăn bánh mì.) \"주말에 청소했어요.\" (Cuối tuần tôi đã dọn dẹp.) Gốc từ bất quy tắc cũng đổi: 춥다 → 추웠어요. Với danh từ là 이었어요 / 였어요. Các từ chỉ thời gian như 어제 hay 지난주 thường đi kèm: \"지난주에 한국에 갔어요.\" (Tuần trước tôi đã đi Hàn Quốc.)",
+  "x": "Dùng 았어요 sau nguyên âm ㅏ hoặc ㅗ của thân từ, còn lại dùng 었어요; 하다 thành 했어요. Nguyên âm kết hợp lại: 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (Hôm qua tôi đã xem phim.) \"아침에 빵을 먹었어요.\" (Buổi sáng tôi đã ăn bánh mì.) \"주말에 청소했어요.\" (Cuối tuần tôi đã dọn dẹp.) Thân từ bất quy tắc cũng đổi: 춥다 → 추웠어요. Với danh từ là 이었어요 / 였어요. Các từ chỉ thời gian như 어제 hay 지난주 thường đi kèm: \"지난주에 한국에 갔어요.\" (Tuần trước tôi đã đi Hàn Quốc.)",
   "mw": [
    "Khi nói, nguyên âm hợp nhất: 보다 thành 봤어요, không phải 보았어요.",
    "하다 thành 했어요, không phải 하었어요."
@@ -525,7 +525,7 @@
  },
  "future-l-geoyeyo": {
   "t": "-(으)ㄹ 거예요 – sẽ",
-  "x": "Dùng để nói kế hoạch hoặc dự đoán. Sau nguyên âm thêm ㄹ 거예요 (가다 → 갈 거예요), sau phụ âm thêm 을 거예요 (먹다 → 먹을 거예요); gốc từ kết thúc bằng ㄹ chỉ thêm 거예요 (살 거예요). \"내일 친구를 만날 거예요.\" (Ngày mai tôi sẽ gặp bạn.) \"저녁에 책을 읽을 거예요.\" (Buổi tối tôi sẽ đọc sách.) \"내일은 추울 거예요.\" (Ngày mai có lẽ sẽ lạnh.) Với lời hứa dành cho người nghe, -(으)ㄹ게요 hợp hơn. Luôn viết 거예요, không bao giờ viết 거이에요. Phủ định thêm 안 hoặc dùng -지 않을 거예요.",
+  "x": "Dùng để nói kế hoạch hoặc dự đoán. Sau nguyên âm thêm ㄹ 거예요 (가다 → 갈 거예요), sau phụ âm thêm 을 거예요 (먹다 → 먹을 거예요); thân từ kết thúc bằng ㄹ chỉ thêm 거예요 (살 거예요). \"내일 친구를 만날 거예요.\" (Ngày mai tôi sẽ gặp bạn.) \"저녁에 책을 읽을 거예요.\" (Buổi tối tôi sẽ đọc sách.) \"내일은 추울 거예요.\" (Ngày mai có lẽ sẽ lạnh.) Khi hứa với người nghe, -(으)ㄹ게요 hợp hơn. Luôn viết 거예요, không bao giờ viết 거이에요. Phủ định thêm 안 hoặc dùng -지 않을 거예요.",
   "mw": [
    "Gốc từ kết thúc bằng ㄹ như 만들다 chỉ thêm 거예요: 만들 거예요.",
    "Viết 거예요, không phải 거이에요; sau nguyên âm đuôi là 예요."
@@ -553,7 +553,7 @@
  },
  "progressive-go-itda": {
   "t": "-고 있어요 – đang làm",
-  "x": "Thêm 고 있어요 vào gốc động từ để chỉ hành động đang diễn ra hoặc việc lặp lại dạo này. Patchim không làm đổi dạng: \"지금 책을 읽고 있어요.\" (Tôi đang đọc sách.) \"동생은 자고 있어요.\" (Em tôi đang ngủ.) \"요즘 요리를 배우고 있어요.\" (Dạo này tôi đang học nấu ăn.) Với người cần kính trọng, dùng 고 계세요: \"아버지는 주무시고 계세요.\" (Bố đang ngủ.) Không dùng với tính từ. Với trạng thái kết quả như đang ngồi sẵn, đang mở, tiếng Hàn dùng -아 / -어 있어요.",
+  "x": "Thêm 고 있어요 vào thân động từ để chỉ hành động đang diễn ra hoặc việc lặp lại dạo này. Có hay không có phụ âm cuối (받침) đều dùng cùng một dạng: \"지금 책을 읽고 있어요.\" (Tôi đang đọc sách.) \"동생은 자고 있어요.\" (Em tôi đang ngủ.) \"요즘 요리를 배우고 있어요.\" (Dạo này tôi đang học nấu ăn.) Với người cần kính trọng, dùng 고 계세요: \"아버지는 주무시고 계세요.\" (Bố đang ngủ.) Không dùng với tính từ. Với trạng thái duy trì sau một hành động, như đang ngồi hoặc cửa đang mở, tiếng Hàn dùng -아 / -어 있어요.",
   "mw": [
    "Dùng 고 để nói \"đang làm\"; 러 nghĩa là \"để\" và đi với động từ chỉ sự di chuyển.",
    "면 nghĩa là \"nếu\"; hành động đang diễn ra dùng 고 있어요."
@@ -568,7 +568,7 @@
  },
  "want-go-sipda": {
   "t": "-고 싶어요 – muốn",
-  "x": "Thêm 고 싶어요 vào gốc động từ để nói điều mình muốn làm. Sau nguyên âm hay patchim đều giống nhau: \"저는 한국에 가고 싶어요.\" (Tôi muốn đi Hàn Quốc.) \"떡볶이를 먹고 싶어요.\" (Tôi muốn ăn bánh gạo cay.) \"뭐 하고 싶어요?\" (Bạn muốn làm gì?) Dùng cho người nói, hoặc người nghe trong câu hỏi; nói về ngôi thứ ba thì dùng -고 싶어 해요: \"동생은 자고 싶어 해요.\" (Em tôi muốn ngủ.) Muốn một món đồ cũng phải kèm động từ. Bỏ 다 rồi thêm 고: 가다 → 가고 싶어요.",
+  "x": "Thêm 고 싶어요 vào thân động từ để nói điều mình muốn làm. Sau nguyên âm hay phụ âm cuối (받침) đều giống nhau: \"저는 한국에 가고 싶어요.\" (Tôi muốn đi Hàn Quốc.) \"떡볶이를 먹고 싶어요.\" (Tôi muốn ăn bánh gạo cay.) \"뭐 하고 싶어요?\" (Bạn muốn làm gì?) Dùng cho người nói, hoặc người nghe trong câu hỏi; nói về ngôi thứ ba thì dùng -고 싶어 해요: \"동생은 자고 싶어 해요.\" (Em tôi muốn ngủ.) Khi muốn có một món đồ, có thể dùng một động từ phù hợp với cấu trúc này. Bỏ 다 rồi thêm 고: 가다 → 가고 싶어요.",
   "mw": [
    "Mong muốn của người khác dùng -고 싶어 해요; -고 싶어요 dành cho người nói.",
    "고 gắn vào gốc động từ 마시-, không gắn vào dạng lịch sự 마셔."
@@ -582,7 +582,7 @@
  },
  "please-juseyo": {
   "t": "-아 / -어 주세요 – làm ơn... giúp",
-  "x": "Dùng để nhờ ai làm giúp mình việc gì. Chia động từ sang dạng -아 / -어 rồi thêm 주세요: 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Xin hãy nói chậm.) \"여기에 이름을 써 주세요.\" (Vui lòng ghi tên vào đây.) \"사진 좀 찍어 주세요.\" (Chụp giúp tôi tấm ảnh với.) Thêm 좀 cho mềm mại hơn. Khi xin một vật thì dùng danh từ + 주세요: \"물 주세요.\" (Cho tôi nước.) Với bạn thân có thể bỏ 세요 và nói 줘; với người lạ, muốn lịch sự hơn thì dùng 해 주시겠어요?",
+  "x": "Dùng để nhờ ai làm giúp mình việc gì. Chia động từ sang dạng -아 / -어 rồi thêm 주세요: 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Xin hãy nói chậm.) \"여기에 이름을 써 주세요.\" (Vui lòng ghi tên vào đây.) \"사진 좀 찍어 주세요.\" (Chụp giúp tôi tấm ảnh với.) Thêm 좀 để lời nhờ nghe nhẹ nhàng hơn. Khi muốn xin một đồ vật, dùng danh từ + 주세요: \"물 주세요.\" (Cho tôi nước.) Với bạn thân có thể dùng dạng thân mật 줘; với người lạ, muốn lịch sự hơn thì dùng 해 주시겠어요?",
   "mw": [
    "Đuôi đúng là 주세요, có 세 mà không có 시; 주시요 không phải là dạng tiếng Hàn.",
    "Chỉ thêm 아 / 어 vào động từ chính rồi thêm 주세요; đừng thêm một 어 nữa vào 주다."
@@ -595,7 +595,7 @@
  },
  "honorific-euseyo": {
   "t": "-(으)세요 – đề nghị lịch sự, kính ngữ",
-  "x": "Sau nguyên âm thêm 세요 (가다 → 가세요), sau patchim thêm 으세요 (앉다 → 앉으세요); gốc có ㄹ thì bỏ ㄹ (만들다 → 만드세요). Ở câu đề nghị, đó là lời 'xin mời' lịch sự: \"여기 앉으세요.\" (Mời ngồi đây ạ.) Ở câu kể hoặc câu hỏi, nó tôn kính chủ ngữ: \"어머니는 책을 읽으세요.\" (Mẹ tôi đang đọc sách.) \"어디 가세요?\" (Anh chị đi đâu đấy ạ?) Không dùng cho bản thân mình. 먹다 có dạng riêng là 드세요. Mệnh lệnh thường 먹어라 là bất lịch sự với người lớn. Với 'là', kính ngữ là (이)세요: \"선생님이세요.\" (Cô ấy là giáo viên.)",
+  "x": "Sau nguyên âm thêm 세요 (가다 → 가세요), sau phụ âm cuối (받침) thêm 으세요 (앉다 → 앉으세요); thân từ kết thúc bằng ㄹ thì bỏ ㄹ (만들다 → 만드세요). Ở câu đề nghị, đó là lời 'xin mời' lịch sự: \"여기 앉으세요.\" (Mời ngồi đây ạ.) Ở câu kể hoặc câu hỏi, đuôi này thể hiện sự kính trọng đối với chủ thể: \"어머니는 책을 읽으세요.\" (Mẹ tôi đang đọc sách.) \"어디 가세요?\" (Anh chị đi đâu đấy ạ?) Không dùng cho bản thân mình. 먹다 có dạng riêng là 드세요. Dạng mệnh lệnh ở thể thường 먹어라 là bất lịch sự với người lớn. Với 'là', kính ngữ là (이)세요: \"선생님이세요.\" (Cô ấy là giáo viên.)",
   "mw": [
    "Sau gốc động từ có patchim thêm 으세요: 앉으세요, không nói 앉세요.",
    "Không dùng 세요 cho bản thân mình; nó tôn kính người khác."
@@ -614,7 +614,7 @@
  },
  "lets-ayo-eulkkayo": {
   "t": "-(으)ㄹ까요? – ...nhé? chúng ta ... không?",
-  "x": "Dùng để rủ làm gì đó hoặc hỏi ý kiến người nghe. Sau nguyên âm thêm ㄹ까요 (가다 → 갈까요), sau patchim thêm 을까요 (먹다 → 먹을까요); gốc có ㄹ chỉ thêm 까요 (만들까요). \"같이 밥 먹을까요?\" (Mình cùng ăn cơm nhé?) \"창문을 열까요?\" (Tôi mở cửa sổ nhé?) \"내일 날씨가 좋을까요?\" (Liệu mai trời có đẹp không?) Đáp lời rủ bằng -아요 / -어요 hoặc -(으)ㅂ시다, không lặp lại -(으)ㄹ까요. Với 우리 hoặc 같이 thì nghĩa là 'chúng ta ... nhé'. Câu đáp 좋아요 là đồng ý với lời đề nghị.",
+  "x": "Dùng để rủ làm gì đó hoặc hỏi ý kiến người nghe. Sau nguyên âm thêm ㄹ까요 (가다 → 갈까요), sau phụ âm cuối (받침) thêm 을까요 (먹다 → 먹을까요); thân từ kết thúc bằng ㄹ chỉ thêm 까요 (만들까요). \"같이 밥 먹을까요?\" (Mình cùng ăn cơm nhé?) \"창문을 열까요?\" (Tôi mở cửa sổ nhé?) \"내일 날씨가 좋을까요?\" (Liệu mai trời có đẹp không?) Đáp lời rủ bằng -아요 / -어요 hoặc -(으)ㅂ시다, không lặp lại -(으)ㄹ까요. Với 우리 hoặc 같이 thì nghĩa là 'chúng ta ... nhé'. Đáp 좋아요 để thể hiện đồng ý với lời đề nghị.",
   "mw": [
    "Sau gốc có patchim thêm 을까요: 먹을까요, không phải 먹까요.",
    "Gốc có ㄹ không thêm 을: 열까요, không phải 열을까요."
@@ -639,7 +639,7 @@
  },
  "also-do": {
   "t": "도 – cũng",
-  "x": "Gắn 도 sau danh từ để nói 'cũng'. Chỉ có một dạng và nó thay thế 은 / 는, 이 / 가, 을 / 를: \"친구가 학생이에요. 저도 학생이에요.\" (Bạn tôi là học sinh. Tôi cũng là học sinh.) \"빵을 먹어요. 우유도 마셔요.\" (Tôi ăn bánh mì. Tôi uống cả sữa nữa.) Các tiểu từ khác thì giữ lại, thành 에도, 에서도: \"주말에도 일해요.\" (Cuối tuần tôi cũng làm việc.) Đặt 도 ngay sau thành phần được thêm vào; nói 저는도 là sai. Câu thứ hai thường lặp lại động từ của câu đầu.",
+  "x": "Gắn 도 sau danh từ để nói 'cũng'. Chỉ có một dạng và nó thay thế 은 / 는, 이 / 가, 을 / 를: \"친구가 학생이에요. 저도 학생이에요.\" (Bạn tôi là học sinh. Tôi cũng là học sinh.) \"빵을 먹어요. 우유도 마셔요.\" (Tôi ăn bánh mì. Tôi uống cả sữa nữa.) Các trợ từ chỉ nơi chốn hoặc thời gian thì giữ lại, thành 에도, 에서도: \"주말에도 일해요.\" (Cuối tuần tôi cũng làm việc.) Đặt 도 ngay sau thành phần được thêm vào; nói 저는도 là sai. Câu thứ hai có thể lặp lại động từ hoặc dùng động từ khác nếu phù hợp với nội dung.",
   "mw": [
    "도 thay cho 은 / 는, 이 / 가 hoặc 을 / 를; đừng chồng lên nhau: nói 저도, không nói 저는도.",
    "도 đứng ngay sau thành phần được thêm vào: 커피도 마셔요, không nói 커피를도 마셔요."
@@ -658,7 +658,7 @@
  },
  "possessive-eui": {
   "t": "의 / 제 / 내 – sở hữu",
-  "x": "의 nối người sở hữu với vật được sở hữu, theo thứ tự người sở hữu + 의 + vật. Khi là trợ từ, nó thường được đọc như 에. \"이것은 선생님의 책이에요.\" (Đây là sách của thầy giáo.) 저의 rút thành 제 (lịch sự) và 나의 thành 내 (thân mật): \"제 이름은 민아예요.\" (Tên tôi là Mina.) Khi nói, 의 thường bị bỏ giữa hai danh từ: \"친구 집에 가요.\" (Tôi đến nhà bạn.) Với gia đình, nhà và trường, người Hàn hay nói 우리, nghĩa là 'chúng ta', nơi tiếng Việt nói 'của tôi'. Đừng nhầm 제 (của tôi) với 제가 (tôi, làm chủ ngữ).",
+  "x": "의 nối người sở hữu với vật được sở hữu, theo thứ tự người sở hữu + 의 + vật. Khi là trợ từ, nó thường được đọc như 에. \"이것은 선생님의 책이에요.\" (Đây là sách của thầy giáo.) 저의 rút thành 제 (lịch sự) và 나의 thành 내 (thân mật): \"제 이름은 민아예요.\" (Tên tôi là Mina.) Khi nói, 의 thường bị bỏ giữa hai danh từ: \"친구 집에 가요.\" (Tôi đến nhà bạn.) Với gia đình, nhà và trường, người Hàn hay nói 우리, nghĩa là 'chúng tôi/chúng ta' hoặc 'của chúng tôi', trong những trường hợp tiếng Việt thường nói 'của tôi'. Đừng nhầm 제 (của tôi) với 제가 (tôi, làm chủ ngữ).",
   "mw": [
    "의 nối người sở hữu với vật: 선생님의 책, không phải 선생님를 책.",
    "'Của tôi' là 제 trước danh từ; 저가 / 제가 nghĩa là 'tôi' làm chủ ngữ."
@@ -680,7 +680,7 @@
  },
  "direction-ro": {
   "t": "(으)로 – về hướng; bằng",
-  "x": "Sau nguyên âm hoặc patchim ㄹ dùng 로 (지하철로), sau patchim khác dùng 으로 (손으로). Chỉ hướng đi, công cụ, phương tiện hoặc chất liệu: \"지하철로 가요.\" (Tôi đi bằng tàu điện ngầm.) \"오른쪽으로 가세요.\" (Mời rẽ về bên phải.) \"한국어로 말해요.\" (Tôi nói bằng tiếng Hàn.) So với 에: 에 chỉ đích đến, còn (으)로 nhấn vào hướng đi. Đi bộ không nói 발로 mà nói 걸어서. Lỗi thường gặp là 지하철으로; sau ㄹ phải dùng 로. Chú ý 쪽 kết thúc bằng ㄱ nên viết 오른쪽으로.",
+  "x": "Sau nguyên âm hoặc phụ âm cuối ㄹ dùng 로 (지하철로), sau phụ âm cuối khác dùng 으로 (손으로). Chỉ hướng đi, công cụ, phương tiện hoặc chất liệu: \"지하철로 가요.\" (Tôi đi bằng tàu điện ngầm.) \"오른쪽으로 가세요.\" (Xin hãy đi về phía bên phải.) \"한국어로 말해요.\" (Tôi nói bằng tiếng Hàn.) So với 에: 에 chỉ đích đến, còn (으)로 nhấn vào hướng đi. Đi bộ không nói 발로 mà nói 걸어서. Lỗi thường gặp là 지하철으로; sau ㄹ phải dùng 로. Chú ý 쪽 kết thúc bằng ㄱ nên viết 오른쪽으로.",
   "mw": [
    "Sau nguyên âm hoặc ㄹ dùng 로; 으로 chỉ dùng sau các patchim khác.",
    "Danh từ kết thúc bằng ㄱ như 쪽 đi với 으로: 오른쪽으로."
@@ -698,7 +698,7 @@
  },
  "to-ege-hante": {
   "t": "에게 / 한테 – cho, đến (người)",
-  "x": "Đánh dấu người hoặc con vật nhận điều gì đó. Mỗi từ chỉ có một dạng cho mọi danh từ; 한테 dùng khi nói, 에게 trang trọng hơn, hay dùng khi viết: \"친구에게 선물을 줘요.\" (Tôi tặng quà cho bạn.) \"동생한테 전화했어요.\" (Tôi đã gọi điện cho em.) Người nhận cần kính trọng thì dùng 께: \"선생님께 편지를 써요.\" (Tôi viết thư cho thầy cô.) Nơi chốn và đồ vật dùng 에, không dùng 에게: \"회사에 전화해요.\" (Tôi gọi đến công ty.) \"Từ ai đó\" là 에게서 hoặc 한테서: \"친구한테서 선물을 받았어요.\" (Tôi nhận quà từ bạn.)",
+  "x": "Đánh dấu người hoặc con vật nhận điều gì đó. Mỗi từ chỉ có một dạng cho mọi danh từ; 한테 dùng khi nói, 에게 thường dùng trong văn viết: \"친구에게 선물을 줘요.\" (Tôi tặng quà cho bạn.) \"동생한테 전화했어요.\" (Tôi đã gọi điện cho em.) Khi người nhận là người cần thể hiện sự kính trọng, dùng 께: \"선생님께 편지를 써요.\" (Tôi viết thư cho thầy cô.) Nơi chốn và đồ vật dùng 에, không dùng 에게: \"회사에 전화해요.\" (Tôi gọi đến công ty.) \"Từ ai đó\" là 에게서 hoặc 한테서: \"친구한테서 선물을 받았어요.\" (Tôi nhận quà từ bạn.)",
   "mw": [
    "Nơi chốn và đồ vật dùng 에, không dùng 에게: 회사에 전화해요.",
    "에서 chỉ nơi hành động diễn ra; người nhận quà dùng 에게, 한테 hoặc 께."
@@ -713,7 +713,7 @@
  },
  "from-until": {
   "t": "부터 / 까지 – từ, đến",
-  "x": "부터 chỉ điểm bắt đầu, 까지 chỉ điểm kết thúc; cả hai không đổi theo patchim: \"아홉 시부터 여섯 시까지 일해요.\" (Tôi làm từ chín giờ đến sáu giờ.) \"내일부터 운동할 거예요.\" (Từ mai tôi sẽ tập thể dục.) Quãng đường giữa hai nơi dùng 에서 … 까지: \"집에서 학교까지 걸어가요.\" (Tôi đi bộ từ nhà đến trường.) 부터 chủ yếu nói về thời gian hay thứ tự. 까지 vừa là kéo dài đến, vừa là hạn chót: \"금요일까지 보내 주세요.\" (Hãy gửi trước hết thứ Sáu giúp tôi.)",
+  "x": "부터 chỉ điểm bắt đầu, 까지 chỉ điểm kết thúc; cả hai không đổi theo phụ âm cuối (받침): \"아홉 시부터 여섯 시까지 일해요.\" (Tôi làm việc từ chín giờ đến sáu giờ.) \"내일부터 운동할 거예요.\" (Từ mai tôi sẽ tập thể dục.) Quãng đường giữa hai nơi dùng 에서 … 까지: \"집에서 학교까지 걸어가요.\" (Tôi đi bộ từ nhà đến trường.) 부터 chủ yếu nói về thời gian hay thứ tự. 까지 vừa là kéo dài đến, vừa là hạn chót: \"금요일까지 보내 주세요.\" (Vui lòng gửi chậm nhất vào thứ Sáu.)",
   "mw": [
    "부터 chỉ điểm bắt đầu còn 까지 chỉ điểm kết thúc; đổi chỗ chúng sẽ đảo ngược nghĩa.",
    "Mốc thời gian không đi với 를 hay 에게; hãy dùng 부터 và 까지 (hoặc 에서 … 까지 cho nơi chốn)."
@@ -746,7 +746,7 @@
  },
  "formal-nida": {
   "t": "-ㅂ니다 / -습니다 – lịch sự trang trọng",
-  "x": "Kiểu nói trang trọng dùng trong bản tin, phát biểu, công việc và quân đội. Sau nguyên âm thêm ㅂ니다 (가다 → 갑니다), sau patchim thêm 습니다 (먹다 → 먹습니다); gốc có ㄹ thì bỏ ㄹ (살다 → 삽니다). Câu hỏi kết thúc bằng -ㅂ니까 / -습니까. \"감사합니다.\" (Xin cảm ơn.) \"저는 회사원입니다.\" (Tôi là nhân viên công ty.) \"지금 시작하겠습니다.\" (Bây giờ chúng ta xin bắt đầu.) Trò chuyện thường ngày hay dùng 해요체; xen hai kiểu trong một bài nói là bình thường, nhưng không trộn trong cùng một vế câu. Với danh từ dùng 입니다, câu hỏi là 입니까?",
+  "x": "Kiểu nói trang trọng dùng trong bản tin, phát biểu, công việc và quân đội. Sau nguyên âm thêm ㅂ니다 (가다 → 갑니다), sau phụ âm cuối (받침) thêm 습니다 (먹다 → 먹습니다); thân từ kết thúc bằng ㄹ thì bỏ ㄹ (살다 → 삽니다). Câu hỏi kết thúc bằng -ㅂ니까 / -습니까. \"감사합니다.\" (Xin cảm ơn.) \"저는 회사원입니다.\" (Tôi là nhân viên công ty.) \"지금 시작하겠습니다.\" (Bây giờ xin phép bắt đầu.) Trò chuyện thường ngày hay dùng 해요체; xen hai kiểu trong một bài nói là bình thường, nhưng không trộn trong cùng một vế câu. Với danh từ dùng 입니다, câu hỏi là 입니까?",
   "mw": [
    "Sau nguyên âm thêm ㅂ니다: 학생입니다, không phải 학생습니다.",
    "Sau patchim thêm 습니다: 먹습니다, không phải 먹읍니다."
@@ -773,8 +773,8 @@
   }
  },
  "batchim-reading": {
-  "t": "받침 – phụ âm cuối (patchim)",
-  "x": "받침 là phụ âm nằm ở cuối (dưới) khối âm tiết. Ở cuối từ hoặc trước một phụ âm khác, chỉ nghe được bảy âm: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Vì vậy ㅅ, ㅈ, ㅊ, ㅌ, ㅎ ở cuối đọc như ㄷ, còn ㅍ đọc như ㅂ: 옷 đọc là 옫, 앞 đọc là 압. Âm cuối không bật hơi. Trợ từ cũng phụ thuộc vào điều này. Luyện tập: \"저는 한국어를 공부해요.\" (Tôi học tiếng Hàn.) \"꽃 옆에 앉아요.\" (Tôi ngồi cạnh những bông hoa.) Hãy nhớ rằng chữ viết vẫn giữ nguyên; chỉ có âm được đơn giản hóa, nên chính tả và cách phát âm khác nhau.",
+  "t": "받침 – phụ âm cuối (batchim)",
+  "x": "받침 là phụ âm nằm ở cuối (dưới) khối âm tiết. Ở cuối từ hoặc trước một phụ âm khác, chỉ nghe được bảy âm: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Vì vậy ㅅ, ㅈ, ㅊ, ㅌ, ㅎ ở cuối đọc như ㄷ, còn ㅍ đọc như ㅂ: 옷 đọc là 옫, 앞 đọc là 압. Các âm tắc ở cuối âm tiết không có tiếng bật ra rõ rệt. Việc chọn một số trợ từ cũng phụ thuộc vào phụ âm cuối. Luyện tập: \"저는 한국어를 공부해요.\" (Tôi học tiếng Hàn.) \"꽃 옆에 앉아요.\" (Tôi ngồi cạnh những bông hoa.) Hãy nhớ rằng chữ viết vẫn giữ nguyên; chỉ có âm được đơn giản hóa, nên chính tả và cách phát âm khác nhau.",
   "mw": [
    "Chính tả vẫn là 옷, nhưng âm ở cuối từ là 옫, không phải 옷.",
    "ㅍ cuối trong 앞 được phát âm là ㅂ: 압, không phải 아프."
@@ -802,7 +802,7 @@
  },
  "liaison-yeoneum": {
   "t": "연음 – nối âm",
-  "x": "Khi một âm tiết kết thúc bằng phụ âm và âm tiết sau bắt đầu bằng ㅇ câm, phụ âm đó chuyển sang âm tiết sau. Vì vậy 한국어 nghe như 한구거 và 음악 như 으막. Trợ từ và đuôi từ gây ra hiện tượng này: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' được đọc là 꼬치.) \"옷을 입어요.\" (Tôi mặc quần áo.) Ở đây phụ âm gốc quay lại, không phải âm ở vị trí cuối: 옷이 là 오시. ㅇ cuối không chuyển đi, và trước một từ có nghĩa riêng thì âm được trung hòa trước: 옷 안 là 오단.",
+  "x": "Khi một âm tiết kết thúc bằng phụ âm và âm tiết sau bắt đầu bằng ㅇ không mang âm ở đầu âm tiết, phụ âm đó chuyển sang âm tiết sau. Vì vậy 한국어 nghe như 한구거 và 음악 như 으막. Trợ từ và đuôi từ gây ra hiện tượng này: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' được đọc là 꼬치.) \"옷을 입어요.\" (Tôi mặc quần áo.) Ở đây phụ âm được phát âm theo âm gốc khi chuyển sang đầu âm tiết tiếp theo, thay vì theo âm cuối đã trung hòa: 옷이 là 오시. ㅇ cuối không chuyển đi, và trước một từ có nghĩa riêng thì phụ âm cuối được trung hòa trước khi nối âm: 옷 안 là 오단.",
   "mw": [
    "Với trợ từ bắt đầu bằng nguyên âm, phụ âm gốc chuyển sang: 꽃이 là 꼬치, không phải 꼬이.",
    "Phụ âm gốc ㅅ chuyển đi, không phải âm trung hòa ㄷ: 옷이 là 오시."
@@ -830,7 +830,7 @@
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – đã không",
-  "x": "Phủ định quá khứ theo hai cách: đặt 안 trước động từ quá khứ, hoặc dùng gốc + 지 않았어요. Thì được chia ở động từ cuối nên 지 giữ nguyên. \"어제는 학교에 안 갔어요.\" (Hôm qua tôi không đến trường.) \"아침을 먹지 않았어요.\" (Tôi đã không ăn sáng.) \"숙제를 안 했어요.\" (Tôi chưa làm bài tập.) Dạng dài trang trọng hơn một chút. Nếu đã thử hoặc muốn làm nhưng không làm được thì dùng 못: \"표가 없어서 못 봤어요.\" (Hết vé nên tôi không xem được.) Với động từ 하다, 안 đứng trước 하다: 공부 안 했어요.",
+  "x": "Phủ định quá khứ theo hai cách: đặt 안 trước động từ đã chia ở quá khứ, hoặc dùng thân động từ + 지 않았어요. Thì được chia ở động từ cuối nên 지 giữ nguyên. \"어제는 학교에 안 갔어요.\" (Hôm qua tôi không đến trường.) \"아침을 먹지 않았어요.\" (Tôi đã không ăn sáng.) \"숙제를 안 했어요.\" (Tôi đã không làm bài tập.) Dạng dài trang trọng hơn một chút. Nếu đã thử hoặc muốn làm nhưng không làm được thì dùng 못: \"표가 없어서 못 봤어요.\" (Hết vé nên tôi không xem được.) Với động từ 하다, 안 đứng trước 하다: 공부 안 했어요.",
   "mw": [
    "Đặt 안 thành một từ riêng trước động từ quá khứ: 안 갔어요, không phải 안았어요.",
    "Dạng dài là 지 않았어요; đuôi quá khứ 았 gắn vào 않, không gắn vào động từ chính."
@@ -851,7 +851,7 @@
  },
  "past-copula": {
   "t": "이었어요 / 였어요 – đã là",
-  "x": "Đây là dạng quá khứ của 이에요 / 예요. Sau patchim thêm 이었어요, sau nguyên âm thêm 였어요: \"어제는 제 생일이었어요.\" (Hôm qua là sinh nhật tôi.) \"아버지는 요리사였어요.\" (Bố tôi từng là đầu bếp.) \"첫 수업은 월요일이었어요.\" (Buổi học đầu tiên là thứ Hai.) Phủ định là 이 / 가 아니었어요: \"제 실수가 아니었어요.\" (Đó không phải lỗi của tôi.) Đừng dùng 있었어요 ở đây, vì nó nghĩa là 'đã có'. Sau nguyên âm, 이었어요 thường được rút gọn thành 였어요 khi nói. Kiểu nói thân mật là 이었다 / 였다.",
+  "x": "Đây là dạng quá khứ của 이에요 / 예요. Sau phụ âm cuối (받침) thêm 이었어요, sau nguyên âm thêm 였어요: \"어제는 제 생일이었어요.\" (Hôm qua là sinh nhật tôi.) \"아버지는 요리사였어요.\" (Bố tôi từng là đầu bếp.) \"첫 수업은 월요일이었어요.\" (Buổi học đầu tiên diễn ra vào thứ Hai.) Phủ định là 이 / 가 아니었어요: \"제 실수가 아니었어요.\" (Đó không phải lỗi của tôi.) Đừng dùng 있었어요 ở đây, vì nó nghĩa là 'đã có'. Sau nguyên âm, 이었어요 thường được rút gọn thành 였어요 khi nói. Thể thường là 이었다 / 였다.",
   "mw": [
    "Sau patchim dùng 이었어요: 생일이었어요, không phải 생일였어요.",
    "Sau nguyên âm dùng 였어요: 요리사였어요, không phải 요리사이었어요."
@@ -869,7 +869,7 @@
  },
  "reason-aseo-eoseo": {
   "t": "-아서 / -어서 – vì... nên",
-  "x": "Dùng 아서 sau ㅏ hoặc ㅗ, còn lại dùng 어서; 하다 thành 해서. Nêu nguyên nhân cho vế sau: \"비가 와서 집에 있었어요.\" (Trời mưa nên tôi ở nhà.) \"길이 복잡해서 늦었어요.\" (Đường đông nên tôi đến muộn.) \"만나서 반가워요.\" (Rất vui được gặp bạn.) Không đặt 았 / 었 trước nó: nói 먹어서, không nói 먹었어서. Vế sau không được là câu mệnh lệnh hay lời rủ; trường hợp đó dùng -(으)니까. 이어서 / 여서 đi sau danh từ: 학생이어서. Thì quá khứ của lý do chỉ biểu thị ở động từ cuối câu.",
+  "x": "Dùng 아서 khi nguyên âm cuối của thân từ là ㅏ hoặc ㅗ, còn lại dùng 어서; 하다 thành 해서. Nêu nguyên nhân cho vế sau: \"비가 와서 집에 있었어요.\" (Trời mưa nên tôi ở nhà.) \"길이 복잡해서 늦었어요.\" (Đường đông nên tôi đến muộn.) \"만나서 반가워요.\" (Rất vui được gặp bạn.) Không đặt 았 / 었 trước nó: nói 먹어서, không nói 먹었어서. Vế sau không được là câu mệnh lệnh hay lời rủ; trường hợp đó dùng -(으)니까. 이어서 / 여서 đi sau danh từ: 학생이어서. Trong mẫu cơ bản này, dấu hiệu quá khứ được thể hiện ở động từ cuối câu.",
   "mw": [
    "Không đặt 았 / 었 trước 아서: nói 고파서, không nói 고팠아서.",
    "하다 thành 해서, không phải 하서: 피곤해서."
@@ -890,7 +890,7 @@
  },
  "reason-eunikka": {
   "t": "-(으)니까 – vì, nên (chủ quan)",
-  "x": "Sau nguyên âm thêm 니까 (가니까), sau patchim thêm 으니까 (없으니까); gốc có ㄹ thì bỏ ㄹ (사니까), còn 춥다 thành 추우니까. Nêu lý do mà người nói tin chắc, thường đứng trước lời khuyên, nhờ vả hoặc đề nghị: \"시간이 없으니까 택시를 타요.\" (Không còn thời gian nên đi taxi thôi.) \"추우니까 창문을 닫아 주세요.\" (Lạnh quá, đóng cửa sổ giúp tôi.) Khác -아서, nó đi được sau thì quá khứ: 갔으니까. Tránh dùng khi xin lỗi hay cảm ơn; hãy nói 늦어서 미안해요 (Xin lỗi vì tôi đến muộn).",
+  "x": "Sau nguyên âm thêm 니까 (가니까), sau phụ âm cuối (받침) thêm 으니까 (없으니까); thân từ kết thúc bằng ㄹ thì bỏ ㄹ (사니까), còn 춥다 thành 추우니까. Nêu lý do mà người nói dựa vào để đưa ra nhận định, thường đứng trước lời khuyên, nhờ vả hoặc đề nghị: \"시간이 없으니까 택시를 타요.\" (Không còn thời gian nên đi taxi thôi.) \"추우니까 창문을 닫아 주세요.\" (Lạnh quá, đóng cửa sổ giúp tôi.) Khác -아서, cấu trúc có thể đi sau dấu hiệu quá khứ: 갔으니까. Tránh dùng khi xin lỗi hay cảm ơn; hãy nói 늦어서 미안해요 (Xin lỗi vì tôi đến muộn).",
   "mw": [
    "Sau gốc có patchim thêm 으니까: 없으니까, không phải 없니까.",
    "Gốc ㅂ đổi thành 우: 추우니까, không phải 춥으니까."
@@ -906,7 +906,7 @@
  },
  "contrast-jiman": {
   "t": "-지만 – nhưng",
-  "x": "Thêm 지만 vào gốc động từ hoặc tính từ bất kỳ, patchim không làm thay đổi gì. Nối hai sự việc trái ngược nhau: \"김치는 맵지만 맛있어요.\" (Kim chi cay nhưng ngon.) \"한국어는 어렵지만 재미있어요.\" (Tiếng Hàn khó nhưng thú vị.) Dạng quá khứ đặt trước 지만: \"어제는 바빴지만 오늘은 한가해요.\" (Hôm qua tôi bận nhưng hôm nay rảnh.) Với danh từ nói 이지만 hoặc 지만: 학생이지만. Khi mở đầu một câu mới thì dùng 하지만 hoặc 그렇지만, không dùng riêng 지만. Đừng thêm 으 trước 지만.",
+  "x": "Thêm 지만 vào thân của động từ hoặc tính từ, bất kể có phụ âm cuối (받침) hay không. Nối hai sự việc trái ngược nhau: \"김치는 맵지만 맛있어요.\" (Kim chi cay nhưng ngon.) \"한국어는 어렵지만 재미있어요.\" (Tiếng Hàn khó nhưng thú vị.) Dạng quá khứ đặt trước 지만: \"어제는 바빴지만 오늘은 한가해요.\" (Hôm qua tôi bận nhưng hôm nay rảnh.) Với danh từ nói 이지만 hoặc 지만: 학생이지만. Khi mở đầu một câu mới thì dùng 하지만 hoặc 그렇지만, không dùng riêng 지만. Đừng thêm 으 trước 지만.",
   "mw": [
    "지만 gắn thẳng vào gốc nên không có 으: 맵지만.",
    "Sau danh từ dùng 이지만: 학생이지만, không phải 학생지만."
@@ -924,7 +924,7 @@
  },
  "condition-eumyeon": {
   "t": "-(으)면 – nếu, khi",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 면 (가면, 살면), sau các patchim khác thêm 으면 (있으면); gốc ㅂ bất quy tắc, như 추우면. Nêu điều kiện hoặc ý 'hễ ... thì': \"시간이 있으면 같이 가요.\" (Nếu có thời gian thì cùng đi nhé.) \"봄이 되면 꽃이 펴요.\" (Khi xuân đến, hoa nở.) \"모르면 물어보세요.\" (Không biết thì cứ hỏi.) Với một sự việc đã xảy ra một lần theo nghĩa 'khi tôi đã làm', không dùng 면 mà dùng -(으)ㄹ 때 hoặc -았더니. Vế kết quả có thể là lời nhờ vả hoặc đề nghị.",
+  "x": "Sau nguyên âm hoặc ㄹ thêm 면 (가면, 살면), sau các phụ âm cuối (받침) khác thêm 으면 (있으면); thân từ bất quy tắc ㅂ biến đổi, như 추우면. Nêu điều kiện hoặc ý 'hễ ... thì': \"시간이 있으면 같이 가요.\" (Nếu có thời gian thì cùng đi nhé.) \"봄이 되면 꽃이 펴요.\" (Khi xuân đến, hoa nở.) \"모르면 물어보세요.\" (Không biết thì cứ hỏi.) Với một sự việc đã xảy ra một lần theo nghĩa 'khi tôi đã làm việc đó', không dùng 면 mà dùng -(으)ㄹ 때 hoặc -았더니. Vế kết quả có thể là lời nhờ vả hoặc đề nghị.",
   "mw": [
    "Sau gốc có patchim thêm 으면: 있으면, không phải 있면.",
    "Sau nguyên âm hoặc ㄹ chỉ thêm 면: 오면, không phải 오으면."
@@ -945,7 +945,7 @@
  },
  "ability-l-su-itda": {
   "t": "-(으)ㄹ 수 있어요 / 없어요 – có thể, không thể",
-  "x": "Sau nguyên âm thêm ㄹ 수 있어요 (할 수 있어요), sau patchim thêm 을 수 있어요 (읽을 수 있어요); gốc có ㄹ chỉ thêm 수 (놀 수 있어요). Diễn tả khả năng hoặc sự có thể: \"저는 한국어를 말할 수 있어요.\" (Tôi nói được tiếng Hàn.) \"오늘은 갈 수 없어요.\" (Hôm nay tôi không đi được.) \"여기에서 표를 살 수 있어요?\" (Ở đây mua vé được không?) 수 là một từ riêng nên phải viết cách. Khi xin phép, -아도 돼요 thường tự nhiên hơn. Ở quá khứ: 갈 수 없었어요 (Tôi đã không đi được). Để hỏi về khả năng, chỉ cần lên giọng: 할 수 있어요?",
+  "x": "Sau nguyên âm thêm ㄹ 수 있어요 (할 수 있어요), sau phụ âm cuối (받침) thêm 을 수 있어요 (읽을 수 있어요); thân từ kết thúc bằng ㄹ chỉ thêm 수 (놀 수 있어요). Diễn tả năng lực hoặc khả năng thực hiện một việc: \"저는 한국어를 말할 수 있어요.\" (Tôi nói được tiếng Hàn.) \"오늘은 갈 수 없어요.\" (Hôm nay tôi không đi được.) \"여기에서 표를 살 수 있어요?\" (Ở đây mua vé được không?) 수 là một từ riêng nên phải viết tách bằng dấu cách. Khi xin phép, -아도 돼요 thường tự nhiên hơn. Ở quá khứ: 갈 수 없었어요 (Tôi đã không đi được). Để hỏi về khả năng, chỉ cần lên giọng: 할 수 있어요?",
   "mw": [
    "Trước 수 phải dùng dạng định ngữ có ㄹ: 말할 수, không phải 말하수.",
    "수 là từ riêng nên phải viết cách: 갈 수 없어요, không phải 갈수 없어요."
@@ -967,7 +967,7 @@
  },
  "obligation-eoya-hae": {
   "t": "-아야 / -어야 해요 – phải",
-  "x": "Dùng 아야 sau ㅏ hoặc ㅗ, các trường hợp còn lại dùng 어야; 하다 thành 해야. Theo sau là 해요 hoặc, trong khẩu ngữ, 돼요: \"내일 일찍 일어나야 해요.\" (Mai tôi phải dậy sớm.) \"약을 먹어야 돼요.\" (Bạn cần uống thuốc.) \"여권이 있어야 해요.\" (Bạn phải có hộ chiếu.) Quá khứ là 해야 했어요. Muốn nói 'không cần phải' thì đừng phủ định thành 안 해야 해요, mà dùng -지 않아도 돼요: \"안 와도 돼요.\" (Bạn không cần đến.) Đuôi 야 là mấu chốt: thiếu nó thì câu không còn nghĩa bắt buộc.",
+  "x": "Dùng 아야 nếu nguyên âm cuối của thân từ là ㅏ hoặc ㅗ, các trường hợp còn lại dùng 어야; 하다 thành 해야. Theo sau là 해요 hoặc, trong khẩu ngữ, 돼요: \"내일 일찍 일어나야 해요.\" (Mai tôi phải dậy sớm.) \"약을 먹어야 돼요.\" (Bạn cần uống thuốc.) \"여권이 있어야 해요.\" (Bạn phải có hộ chiếu.) Dạng quá khứ là 해야 했어요. Muốn nói 'không cần phải' thì đừng phủ định thành 안 해야 해요, mà dùng -지 않아도 돼요: \"안 와도 돼요.\" (Bạn không cần đến.) Thành phần 야 là dấu hiệu quan trọng của cấu trúc: thiếu nó thì câu không còn nghĩa bắt buộc.",
   "mw": [
    "하다 thành 해야 nên không thêm 아: 해야 해요, không phải 해아야 해요.",
    "Nghĩa bắt buộc cần 야, không phải 도: 여권이 있어야 해요, không phải 있어도 해요."
@@ -991,7 +991,7 @@
  },
  "permission-eodo-dwae": {
   "t": "-아도 / -어도 돼요 – được phép",
-  "x": "Chia gốc sang dạng -아 / -어 (아 sau ㅏ hoặc ㅗ, còn lại 어, 하다 thành 해) rồi thêm 도 돼요, nghĩa đen là 'dù làm cũng được'. \"여기에 앉아도 돼요?\" (Tôi ngồi đây được không?) \"사진을 찍어도 돼요.\" (Bạn được phép chụp ảnh.) \"내일 전화해도 돼요?\" (Mai tôi gọi điện được chứ?) Đồng ý thì đáp 네, 돼요; từ chối lịch sự thì dùng -(으)면 안 돼요. Chú ý cách viết 돼요, bắt nguồn từ 되어요; viết 되요 là sai. 괜찮아요 có thể thay cho 돼요. Ở cửa hàng hay văn phòng, câu hỏi thường được đáp bằng 네, 괜찮아요.",
+  "x": "Chia động từ sang dạng -아 / -어 (아 nếu nguyên âm cuối của thân từ là ㅏ hoặc ㅗ, còn lại 어, 하다 thành 해) rồi thêm 도 돼요, nghĩa đen là 'dù làm cũng được'. \"여기에 앉아도 돼요?\" (Tôi ngồi đây được không?) \"사진을 찍어도 돼요.\" (Bạn được phép chụp ảnh.) \"내일 전화해도 돼요?\" (Mai tôi gọi điện được chứ?) Đồng ý thì đáp 네, 돼요; từ chối lịch sự thì dùng -(으)면 안 돼요. Chú ý cách viết 돼요, bắt nguồn từ 되어요; viết 되요 là sai. 괜찮아요 có thể thay cho 돼요. Ở cửa hàng hay văn phòng, câu hỏi thường được đáp bằng 네, 괜찮아요.",
   "mw": [
    "Dùng dạng -아 / -어 cộng với 도: 앉아도 돼요, không phải 앉고 돼요.",
    "Viết 돼요, không viết 되요; 돼요 bắt nguồn từ 되어요."
@@ -1005,7 +1005,7 @@
  },
  "prohibition-myeon-an-dwae": {
   "t": "-(으)면 안 돼요 – không được phép",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 면 안 돼요, sau patchim khác thêm 으면 안 돼요. Nghĩa đen là 'nếu làm thì không được': \"여기서 담배를 피우면 안 돼요.\" (Không được hút thuốc ở đây.) \"박물관에서 음식을 먹으면 안 돼요.\" (Không được ăn uống trong bảo tàng.) \"수업에 늦으면 안 돼요.\" (Không được đi học muộn.) Cách nói này có thể nghe khá mạnh; với người lạ, -지 마세요 là lời đề nghị mềm hơn: \"들어가지 마세요.\" (Xin đừng vào.) Câu hỏi 돼요? dùng để xin phép. Hãy so sánh 도 돼요 'được phép' với 면 안 돼요 'không được'.",
+  "x": "Sau nguyên âm hoặc ㄹ thêm 면 안 돼요, sau phụ âm cuối (받침) khác thêm 으면 안 돼요. Nghĩa đen là 'nếu làm thì không được': \"여기서 담배를 피우면 안 돼요.\" (Không được hút thuốc ở đây.) \"박물관에서 음식을 먹으면 안 돼요.\" (Không được ăn uống trong bảo tàng.) \"수업에 늦으면 안 돼요.\" (Không được đến lớp muộn.) Cách nói này có thể nghe khá mạnh; với người lạ, -지 마세요 là lời yêu cầu nhẹ nhàng hơn: \"들어가지 마세요.\" (Xin đừng vào.) Câu hỏi 돼요? dùng để xin phép. Hãy so sánh 도 돼요 'được phép' với 면 안 돼요 'không được'.",
   "mw": [
    "Sau nguyên âm thêm 면, không phải 으면: 피우면 안 돼요.",
    "Sau gốc có patchim thêm 으면: 늦으면 안 돼요, không phải 늦면 안 돼요."
@@ -1024,7 +1024,7 @@
  },
  "intention-ryeogo": {
   "t": "-(으)려고 해요 – định, dự định",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 려고 (가려고, 만들려고), sau patchim khác thêm 으려고 (먹으려고). Đi với 해요 để nói kế hoạch hoặc ý định chưa thực hiện, thường kèm từ chỉ thời gian: \"저는 내년에 한국에 가려고 해요.\" (Năm sau tôi định đi Hàn Quốc.) \"저녁에는 김밥을 만들려고 해요.\" (Tối nay tôi định làm kimbap.) 하려고 했는데 nghĩa là 'tôi đã định làm nhưng...'. Không có 해요, -(으)려고 nối mục đích với hành động: \"살을 빼려고 운동해요.\" (Tôi tập thể dục để giảm cân.) Chủ ngữ của cả hai vế là cùng một người.",
+  "x": "Sau nguyên âm hoặc ㄹ thêm 려고 (가려고, 만들려고), sau phụ âm cuối (받침) khác thêm 으려고 (먹으려고). Đi với 해요 để nói kế hoạch hoặc ý định chưa được thực hiện, thường kèm từ chỉ thời gian: \"저는 내년에 한국에 가려고 해요.\" (Năm sau tôi định đi Hàn Quốc.) \"저녁에는 김밥을 만들려고 해요.\" (Tối nay tôi định làm kimbap.) 하려고 했는데 nghĩa là 'tôi đã định làm nhưng...'. Không có 해요, -(으)려고 nối mục đích với hành động: \"살을 빼려고 운동해요.\" (Tôi tập thể dục để giảm cân.) Chủ ngữ của cả hai vế là cùng một người.",
   "mw": [
    "Sau nguyên âm thêm 려고, không phải 으려고: 가려고 해요.",
    "Gốc có ㄹ chỉ thêm 려고: 만들려고, không phải 만들으려고."
@@ -1042,7 +1042,7 @@
  },
  "experience-eun-jeok": {
   "t": "-(으)ㄴ 적이 있어요 – đã từng",
-  "x": "Sau nguyên âm thêm ㄴ 적 (간 적), sau patchim thêm 은 적 (먹은 적); gốc có ㄹ thì bỏ ㄹ (산 적). Thêm 있어요 là 'đã từng', 없어요 là 'chưa từng': \"저는 한국에 간 적이 있어요.\" (Tôi đã từng đến Hàn Quốc.) \"홍어를 먹은 적이 없어요.\" (Tôi chưa bao giờ ăn cá đuối lên men.) \"한복을 입어 본 적이 있어요?\" (Bạn đã từng mặc thử hanbok chưa?) Dùng cho trải nghiệm đáng chú ý, không dùng cho việc thường ngày như bữa sáng hôm qua. 적 là danh từ nghĩa là 'lần' hoặc 'dịp'; thường đi với 한 번 'một lần'.",
+  "x": "Sau nguyên âm thêm ㄴ 적 (간 적), sau phụ âm cuối (받침) thêm 은 적 (먹은 적); thân từ kết thúc bằng ㄹ thì bỏ ㄹ (산 적). Thêm 있어요 là 'đã từng', 없어요 là 'chưa từng': \"저는 한국에 간 적이 있어요.\" (Tôi đã từng đến Hàn Quốc.) \"홍어를 먹은 적이 없어요.\" (Tôi chưa bao giờ ăn cá đuối.) \"한복을 입어 본 적이 있어요?\" (Bạn đã từng mặc thử hanbok chưa?) Dùng cho trải nghiệm đáng chú ý, không dùng cho việc thường ngày như bữa sáng hôm qua. 적 là danh từ nghĩa là 'lần' hoặc 'dịp'; thường đi với 한 번 'một lần'.",
   "mw": [
    "Sau nguyên âm chỉ thêm ㄴ: 간 적, không phải 가은 적.",
    "Để nói trải nghiệm dùng 적, không phải 때: 간 적이 있어요."
@@ -1061,7 +1061,7 @@
  },
  "try-eo-bwayo": {
   "t": "-아 / -어 보세요 – hãy thử",
-  "x": "Lấy dạng -아 / -어 rồi thêm 보다 ('xem'), nghĩa là làm thử để biết nó như thế nào: 먹어 보세요, 가 보세요, 해 보세요. \"이 음식을 먹어 보세요.\" (Bạn ăn thử món này đi.) \"이 신발을 신어 보세요.\" (Mời đi thử đôi giày này.) Ở quá khứ thường có nghĩa 'đã từng thử': \"제주도에 가 봤어요.\" (Tôi đã đến đảo Jeju rồi.) Đừng nhầm với -고 보니, nghĩa là 'làm rồi mới nhận ra'. Viết liền 보 và đuôi 세요 thành 보세요, không bao giờ viết 봐세요. 해 보세요 nghĩa là 'bạn thử đi'.",
+  "x": "Chia động từ sang dạng -아 / -어 rồi thêm 보다 ('xem'), nghĩa là làm thử để biết nó như thế nào: 먹어 보세요, 가 보세요, 해 보세요. \"이 음식을 먹어 보세요.\" (Bạn ăn thử món này đi.) \"이 신발을 신어 보세요.\" (Mời bạn mang thử đôi giày này.) Ở quá khứ thường có nghĩa 'đã từng thử': \"제주도에 가 봤어요.\" (Tôi đã đến đảo Jeju rồi.) Đừng nhầm với -고 보니, nghĩa là 'làm rồi mới nhận ra'. Viết liền 보 và đuôi 세요 thành 보세요, không bao giờ viết 봐세요. 해 보세요 nghĩa là 'bạn thử đi'.",
   "mw": [
    "Lời đề nghị lịch sự là 보세요, không phải 보서요; đuôi kính ngữ là 세요.",
    "Đừng thêm 세요 vào dạng 봐: 보세요, không phải 봐세요."
@@ -1074,7 +1074,7 @@
  },
  "purpose-eureo": {
   "t": "-(으)러 가요 – đi để làm gì",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 러 (사러, 놀러), sau patchim khác thêm 으러 (먹으러). Nêu mục đích của việc di chuyển và phải theo sau bởi 가다, 오다, 다니다 hay động từ tương tự: \"저는 책을 사러 가요.\" (Tôi đi mua sách.) \"점심 먹으러 갑시다.\" (Ta đi ăn trưa nào.) \"친구가 놀러 왔어요.\" (Bạn đến nhà tôi chơi.) Với động từ khác thì dùng -(으)려고 hoặc -기 위해서. Thì được chia ở động từ di chuyển chính, không chia ở phần mục đích: 사러 갔어요. Viết liền gốc động từ với 러, không cách.",
+  "x": "Sau nguyên âm hoặc ㄹ thêm 러 (사러, 놀러), sau phụ âm cuối (받침) khác thêm 으러 (먹으러). Nêu mục đích của việc di chuyển và phải có động từ chỉ sự di chuyển theo sau, như 가다, 오다, 다니다 hay động từ tương tự: \"저는 책을 사러 가요.\" (Tôi đi mua sách.) \"점심 먹으러 갑시다.\" (Ta đi ăn trưa nào.) \"친구가 놀러 왔어요.\" (Bạn đến nhà tôi chơi.) Với động từ khác thì dùng -(으)려고 hoặc -기 위해서. Thì được chia ở động từ di chuyển chính, không chia ở phần mục đích: 사러 갔어요. Viết liền thân động từ với 러, không cách.",
   "mw": [
    "Đuôi đúng là 러, không phải 려: 사러 가요.",
    "Sau gốc có patchim thêm 으러: 먹으러 가요, không phải 먹려고 가요."
@@ -1095,7 +1095,7 @@
  },
  "while-eumyeonseo": {
   "t": "-(으)면서 – vừa... vừa",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 면서 (보면서, 만들면서), sau patchim khác thêm 으면서 (먹으면서); 듣다 thành 들으면서. Hai hành động diễn ra cùng lúc và có cùng chủ ngữ: \"음악을 들으면서 공부해요.\" (Tôi vừa nghe nhạc vừa học.) \"걸으면서 전화하지 마세요.\" (Đừng vừa đi vừa gọi điện.) Cũng dùng nối hai đặc điểm: \"싸면서 맛있어요.\" (Vừa rẻ lại vừa ngon.) Nếu hai chủ ngữ khác nhau thì dùng -는 동안 thay thế. Không bao giờ dùng cho những hành động diễn ra nối tiếp nhau.",
+  "x": "Sau nguyên âm hoặc ㄹ thêm 면서 (보면서, 만들면서), sau phụ âm cuối (받침) khác thêm 으면서 (먹으면서); 듣다 thành 들으면서. Hai hành động diễn ra cùng lúc và có cùng chủ ngữ: \"음악을 들으면서 공부해요.\" (Tôi vừa nghe nhạc vừa học.) \"걸으면서 전화하지 마세요.\" (Đừng vừa đi vừa gọi điện.) Cũng dùng nối hai đặc điểm: \"싸면서 맛있어요.\" (Vừa rẻ lại vừa ngon.) Nếu hai chủ ngữ khác nhau thì dùng -는 동안 thay thế. Không bao giờ dùng cho những hành động diễn ra nối tiếp nhau.",
   "mw": [
    "Sau gốc có patchim thêm 으면서: 먹으면서, không phải 먹면서.",
    "듣다 đổi ㄷ thành ㄹ trước nguyên âm: 들으면서, không phải 듣으면서."
@@ -1119,7 +1119,7 @@
  },
  "before-gi-jeone": {
   "t": "-기 전에 – trước khi",
-  "x": "Thêm 기 전에 vào gốc động từ, patchim không làm đổi dạng: 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Tôi đánh răng trước khi ngủ.) \"먹기 전에 손을 씻으세요.\" (Hãy rửa tay trước khi ăn.) \"출발하기 전에 전화했어요.\" (Tôi đã gọi điện trước khi xuất phát.) Phần trước 기 không bao giờ mang 았 / 었, kể cả khi câu ở quá khứ. Với danh từ chỉ cần 전에: \"식사 전에 약을 드세요.\" (Hãy uống thuốc trước bữa ăn.) Mẫu đối lập là -(으)ㄴ 후에, nghĩa là 'sau khi' (làm xong việc này rồi mới làm việc kia).",
+  "x": "Thêm 기 전에 vào thân động từ, không thay đổi theo phụ âm cuối (받침): 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Tôi đánh răng trước khi ngủ.) \"먹기 전에 손을 씻으세요.\" (Hãy rửa tay trước khi ăn.) \"출발하기 전에 전화했어요.\" (Tôi đã gọi điện trước khi xuất phát.) Phần trước 기 không bao giờ mang 았 / 었, kể cả khi câu ở quá khứ. Với danh từ chỉ cần 전에: \"식사 전에 약을 드세요.\" (Hãy uống thuốc trước bữa ăn.) Mẫu đối lập là -(으)ㄴ 후에, nghĩa là 'sau khi' (làm xong việc này rồi mới làm việc kia).",
   "mw": [
    "Dùng 기 tạo danh từ trước 전에: 자기 전에, không phải 자는 전에.",
    "Không bao giờ đặt 았 / 었 chỉ quá khứ trước 기: 먹기 전에, không phải 먹었기 전에."
@@ -1135,7 +1135,7 @@
  },
  "after-eun-hue": {
   "t": "-(으)ㄴ 후에 / -고 나서 – sau khi",
-  "x": "-(으)ㄴ 후에: dùng ㄴ sau nguyên âm (본 후에), 은 sau patchim (먹은 후에); gốc có ㄹ thì bỏ ㄹ (만든 후에). -고 나서 gắn vào mọi gốc động từ, nhấn mạnh việc trước phải xong đã. \"밥을 먹은 후에 커피를 마셔요.\" (Ăn cơm xong tôi uống cà phê.) \"숙제를 하고 나서 놀아요.\" (Làm bài xong rồi mới chơi.) 다음에 và 뒤에 dùng tương tự 후에. Với danh từ chỉ dùng 후에: 수업 후에. Đừng viết 먹었은 후에. 나서 viết với 나, không phải 낫. Trong khẩu ngữ, 먹고 나서 cũng rất hay gặp và nghe tự nhiên.",
+  "x": "-(으)ㄴ 후에: dùng ㄴ sau nguyên âm (본 후에), 은 sau phụ âm cuối (받침) (먹은 후에); thân từ kết thúc bằng ㄹ thì bỏ ㄹ (만든 후에). -고 나서 gắn vào thân động từ, nhấn mạnh hành động trước phải hoàn tất. \"밥을 먹은 후에 커피를 마셔요.\" (Ăn cơm xong tôi uống cà phê.) \"숙제를 하고 나서 놀아요.\" (Làm bài xong rồi mới chơi.) 다음에 và 뒤에 dùng tương tự 후에. Sau danh từ có thể dùng trực tiếp 후에: 수업 후에. Đừng viết 먹었은 후에. 나서 viết với 나, không phải 낫. Trong khẩu ngữ, 먹고 나서 cũng rất hay gặp và nghe tự nhiên.",
   "mw": [
    "Đừng thêm 었 chỉ quá khứ trước 은 후에: 먹은 후에, không phải 먹었은 후에.",
    "Cách viết đúng là 나서, không phải 낫서: 하고 나서."
@@ -1157,8 +1157,8 @@
   }
  },
  "adnominal-adj": {
-  "t": "형용사 + -(으)ㄴ + danh từ",
-  "x": "Để đặt tính từ trước danh từ, thêm ㄴ sau nguyên âm (예쁘다 → 예쁜, 크다 → 큰) và 은 sau phụ âm (작다 → 작은, 좋다 → 좋은). \"예쁜 꽃을 샀어요.\" (Tôi đã mua một bông hoa đẹp.) \"작은 방에 살아요.\" (Tôi sống trong một căn phòng nhỏ.) Tính từ bất quy tắc ㅂ cho 운 (춥다 → 추운, 맵다 → 매운); gốc ㄹ bỏ ㄹ (길다 → 긴). Tính từ kết thúc bằng 있다 hoặc 없다 dùng 는: \"재미있는 책이에요.\" (Đó là một cuốn sách thú vị.) Không bao giờ đặt dạng 해요 hay dạng từ điển (예뻐, 예쁘다) trực tiếp trước danh từ. Dạng ấy khi không có danh từ là câu kết thúc bình thường: \"꽃이 예뻐요.\"",
+  "t": "형용사 + -(으)ㄴ + danh từ: định ngữ tính từ",
+  "x": "Để đặt tính từ trước danh từ, thêm ㄴ sau nguyên âm (예쁘다 → 예쁜, 크다 → 큰) và 은 sau phụ âm (작다 → 작은, 좋다 → 좋은). \"예쁜 꽃을 샀어요.\" (Tôi đã mua một bông hoa đẹp.) \"작은 방에 살아요.\" (Tôi sống trong một căn phòng nhỏ.) Tính từ bất quy tắc ㅂ thường chuyển sang 운 (춥다 → 추운, 맵다 → 매운); thân từ kết thúc bằng ㄹ bỏ ㄹ (길다 → 긴). Tính từ kết thúc bằng 있다 hoặc 없다 dùng 는: \"재미있는 책이에요.\" (Đó là một cuốn sách thú vị.) Không bao giờ đặt dạng 해요 hay dạng từ điển (예뻐, 예쁘다) trực tiếp trước danh từ. Khi tính từ làm vị ngữ ở cuối câu, dùng dạng chia phù hợp như 예뻐요: \"꽃이 예뻐요.\"",
   "mw": [
    "Trước danh từ, gốc từ cần ㄴ: 예쁜 꽃, không phải 예쁘 꽃.",
    "Gốc bất quy tắc ㅂ đổi thành 운, không phải 은: 추운 날씨, không phải 춥은 날씨."
@@ -1185,8 +1185,8 @@
   }
  },
  "adnominal-present": {
-  "t": "동사 + -는 + danh từ",
-  "x": "Với hành động hiện tại hoặc thường xuyên bổ nghĩa cho danh từ, thêm 는 vào gốc động từ bất kể patchim: 먹는, 가는. Gốc có ㄹ thì bỏ ㄹ (살다 → 사는). Mệnh đề đứng trước danh từ, giống mệnh đề quan hệ nhưng đảo vị trí so với tiếng Việt. \"지금 먹는 음식이 맛있어요.\" (Món tôi đang ăn bây giờ ngon lắm.) \"서울에 사는 친구가 있어요.\" (Tôi có người bạn sống ở Seoul.) \"자주 가는 카페예요.\" (Đó là quán cà phê tôi hay đến.) Tính từ dùng -(으)ㄴ, nên không bao giờ nói 예쁘는. 있다 và 없다 cũng dùng 는: 맛있는 음식.",
+  "t": "동사 + -는 + danh từ: định ngữ hiện tại",
+  "x": "Với hành động hiện tại hoặc thường xuyên bổ nghĩa cho danh từ, thêm 는 vào thân động từ bất kể có phụ âm cuối (받침) hay không: 먹는, 가는. Thân từ kết thúc bằng ㄹ thì bỏ ㄹ (살다 → 사는). Mệnh đề đứng trước danh từ, giống mệnh đề quan hệ nhưng đảo vị trí so với tiếng Việt. \"지금 먹는 음식이 맛있어요.\" (Món tôi đang ăn bây giờ ngon lắm.) \"서울에 사는 친구가 있어요.\" (Tôi có người bạn sống ở Seoul.) \"자주 가는 카페예요.\" (Đó là quán cà phê tôi hay đến.) Tính từ dùng -(으)ㄴ, nên không bao giờ nói 예쁘는. 있다 và 없다 cũng dùng 는: 맛있는 음식.",
   "mw": [
    "Dạng định ngữ hiện tại là 는, không phải 은: 먹는 음식.",
    "Gốc có ㄹ bỏ ㄹ trước 는: 사는, không phải 살는."
@@ -1201,8 +1201,8 @@
   }
  },
  "adnominal-past": {
-  "t": "동사 + -(으)ㄴ + danh từ – quá khứ",
-  "x": "Để mô tả danh từ bằng việc đã xảy ra, thêm ㄴ sau nguyên âm (보다 → 본, 사다 → 산) và 은 sau phụ âm (먹다 → 먹은, 찍다 → 찍은). Gốc ㄹ bỏ ㄹ (만들다 → 만든), còn bất quy tắc ㄷ đổi 듣다 thành 들은. \"어제 본 영화가 재미있었어요.\" (Bộ phim tôi xem hôm qua rất hay.) \"아침에 먹은 빵이 맛있었어요.\" (Chiếc bánh mì tôi ăn sáng nay rất ngon.) Đuôi này có hình thức giống định ngữ của tính từ, nhưng với động từ nó chỉ quá khứ, còn với tính từ chỉ hiện tại. Không thêm 았 hay 었 trước nó: 먹었은 là sai. So sánh 먹는 (đang) và 먹을 (chưa).",
+  "t": "동사 + -(으)ㄴ + danh từ: định ngữ quá khứ",
+  "x": "Để bổ nghĩa danh từ bằng hành động đã xảy ra, thêm ㄴ sau nguyên âm (보다 → 본, 사다 → 산) và 은 sau phụ âm (먹다 → 먹은, 찍다 → 찍은). Thân từ kết thúc bằng ㄹ bỏ ㄹ (만들다 → 만든), còn bất quy tắc ㄷ đổi 듣다 thành 들은. \"어제 본 영화가 재미있었어요.\" (Bộ phim tôi xem hôm qua rất hay.) \"아침에 먹은 빵이 맛있었어요.\" (Chiếc bánh mì tôi ăn sáng nay rất ngon.) Đuôi này có hình thức giống định ngữ của tính từ, nhưng với động từ nó chỉ quá khứ, còn với tính từ chỉ hiện tại. Không thêm 았 hay 었 trước nó: 먹었은 là sai. So sánh 먹는 (đang) và 먹을 (sẽ ăn hoặc để ăn).",
   "mw": [
    "Sau gốc kết thúc bằng nguyên âm, định ngữ quá khứ chỉ là ㄴ: 본, không phải 보은.",
    "Gốc ㄹ bỏ ㄹ trước ㄴ: 만든, không phải 만들은."
@@ -1226,8 +1226,8 @@
   }
  },
  "adnominal-future": {
-  "t": "동사 + -(으)ㄹ + danh từ – sẽ, để",
-  "x": "Với việc chưa làm, thêm ㄹ sau nguyên âm (하다 → 할, 보다 → 볼) và 을 sau phụ âm (먹다 → 먹을, 입다 → 입을); gốc ㄹ giữ nguyên (살다 → 살). \"내일 먹을 음식을 준비해요.\" (Tôi đang chuẩn bị đồ ăn để ăn ngày mai.) \"오늘은 할 일이 많아요.\" (Hôm nay tôi có nhiều việc phải làm.) \"마실 물 있어요?\" (Có nước để uống không?) Nó thường mang nghĩa 'sẽ được làm' hay 'để làm', không hẳn là tương lai. So sánh 먹는 (đang ăn), 먹은 (đã ăn) và 먹던 (từng ăn). Không viết 하을 hay 가을 cho gốc có nguyên âm; chúng thêm 을 trong khi chỉ cần ㄹ.",
+  "t": "동사 + -(으)ㄹ + danh từ: định ngữ dự kiến",
+  "x": "Với việc chưa làm, thêm ㄹ sau nguyên âm (하다 → 할, 보다 → 볼) và 을 sau phụ âm (먹다 → 먹을, 입다 → 입을); thân từ kết thúc bằng ㄹ giữ nguyên (살다 → 살). \"내일 먹을 음식을 준비해요.\" (Tôi đang chuẩn bị đồ ăn để ăn ngày mai.) \"오늘은 할 일이 많아요.\" (Hôm nay tôi có nhiều việc phải làm.) \"마실 물 있어요?\" (Có nước để uống không?) Nó thường mang nghĩa 'sẽ được làm' hay 'để làm', không hẳn là tương lai. So sánh 먹는 (đang ăn), 먹은 (đã ăn) và 먹던 (từng ăn). Không viết 하을 hay 가을 cho thân từ kết thúc bằng nguyên âm; chúng thêm 을 trong khi chỉ cần ㄹ.",
   "mw": [
    "Hành động chưa làm cần định ngữ tương lai: 먹을 음식, không phải 먹는 음식.",
    "Gốc nguyên âm chỉ nhận ㄹ: 할 일, không phải 하을 일."
@@ -1255,7 +1255,7 @@
  },
  "nominalizer-gi": {
   "t": "-기 – danh từ hóa động từ",
-  "x": "Thêm 기 vào gốc động từ bất kỳ để tạo danh từ: 읽기, 걷기, 말하기. Nó gọi tên hoạt động như một ý niệm chung, sở thích hoặc mục trong danh sách, rồi nhận trợ từ: \"저는 책 읽기를 좋아해요.\" (Tôi thích đọc sách.) \"한국어 말하기가 어려워요.\" (Nói tiếng Hàn thì khó.) \"제 취미는 사진 찍기예요.\" (Sở thích của tôi là chụp ảnh.) Nó cũng xuất hiện trong các mẫu cố định như -기 전에, -기 때문에, -기로 하다 và -기 시작하다. Hình thức giống nhau cho mọi động từ, không đổi theo phụ âm cuối. -는 것 thường an toàn hơn cho hành động cụ thể mà bạn thấy hoặc trải nghiệm.",
+  "x": "Thêm 기 vào thân động từ để tạo danh từ: 읽기, 걷기, 말하기. Dạng này gọi tên hoạt động với nghĩa khái quát, như sở thích hoặc mục trong danh sách; sau đó có thể gắn trợ từ: \"저는 책 읽기를 좋아해요.\" (Tôi thích đọc sách.) \"한국어 말하기가 어려워요.\" (Nói tiếng Hàn thì khó.) \"제 취미는 사진 찍기예요.\" (Sở thích của tôi là chụp ảnh.) Nó cũng xuất hiện trong các mẫu cố định như -기 전에, -기 때문에, -기로 하다 và -기 시작하다. Hình thức giống nhau cho mọi động từ, không đổi theo phụ âm cuối. -는 것 thường phù hợp hơn khi nói về hành động cụ thể mà bạn thấy hoặc trải nghiệm.",
   "mw": [
    "Đuôi danh từ hóa là 기 và trợ từ theo sau: 읽기를, không phải 읽는를.",
    "음 là đuôi danh từ hóa khác và không kết hợp theo cách này: 말하기가, không phải 말하음가."
@@ -1270,7 +1270,7 @@
  },
  "nominalizer-neun-geot": {
   "t": "-는 것 – việc (làm gì)",
-  "x": "Thêm 는 것 vào gốc động từ (gốc ㄹ bỏ ㄹ: 만드는 것). Nó làm cả một mệnh đề đóng vai danh từ: \"저는 책을 읽는 것을 좋아해요.\" (Tôi thích đọc sách.) \"아침에 일어나는 것이 힘들어요.\" (Dậy vào buổi sáng thì mệt.) Trong khẩu ngữ nó được rút gọn: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Hát thì vui.) 것 còn nghĩa là 'đồ vật', nên 먹는 것 có thể là 'đồ ăn'; ngữ cảnh sẽ cho biết. Đừng thêm trợ từ vào dạng rút gọn: 게 đã gồm 이, còn 걸 đã gồm 을. So sánh với -기, nghe trừu tượng hơn.",
+  "x": "Thêm 는 것 vào thân động từ (thân từ kết thúc bằng ㄹ bỏ ㄹ: 만드는 것). Nó làm cả một mệnh đề đóng vai trò như danh từ: \"저는 책을 읽는 것을 좋아해요.\" (Tôi thích đọc sách.) \"아침에 일어나는 것이 힘들어요.\" (Việc thức dậy vào buổi sáng khá vất vả.) Trong khẩu ngữ nó được rút gọn: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Hát thì vui.) 것 còn nghĩa là 'đồ vật', nên 먹는 것 có thể là 'đồ ăn'; ngữ cảnh sẽ cho biết. Đừng thêm trợ từ vào dạng rút gọn: 게 đã gồm 이, còn 걸 đã gồm 을. Đối chiếu với -기, thường mang sắc thái khái quát hơn.",
   "mw": [
    "Danh từ cần dùng là 것, không phải 수: 읽는 것을 좋아해요.",
    "Dạng rút gọn 게 đã chứa trợ từ 이, nên đừng thêm trợ từ nữa: 일어나는 게, không phải 일어나는 걸이."
@@ -1289,7 +1289,7 @@
  },
  "adverb-ge": {
   "t": "-게 – tạo trạng từ",
-  "x": "Thêm 게 vào gốc tính từ, không đổi theo phụ âm cuối: 맛있게, 크게, 예쁘게. Nó mô tả cách hành động được thực hiện: \"음식을 맛있게 먹었어요.\" (Tôi đã ăn món ăn rất ngon miệng.) \"크게 말해 주세요.\" (Xin hãy nói to lên.) \"방을 깨끗하게 청소했어요.\" (Tôi đã dọn phòng sạch sẽ.) Một số từ có trạng từ riêng cần học: 많이, 빨리, 일찍, và 잘 nghĩa là ‘giỏi, tốt’. Nhiều tính từ 하다 dùng 히 hoặc 이: 조용히, 깨끗이. Vì vậy nói 빨리 가요 cho ‘đi nhanh’. Mẫu -게 되다 nghĩa là ‘trở nên’ và là cách dùng khác.",
+  "x": "Thêm 게 vào thân tính từ, không đổi theo phụ âm cuối: 맛있게, 크게, 예쁘게. Nó mô tả cách hành động được thực hiện: \"음식을 맛있게 먹었어요.\" (Tôi đã thưởng thức món ăn rất ngon miệng.) \"크게 말해 주세요.\" (Xin hãy nói to lên.) \"방을 깨끗하게 청소했어요.\" (Tôi đã dọn phòng sạch sẽ.) Một số từ có trạng từ riêng cần học: 많이, 빨리, 일찍, và 잘 nghĩa là ‘tốt, một cách thành thạo’. Nhiều tính từ 하다 dùng 히 hoặc 이: 조용히, 깨끗이. Vì vậy nói 빨리 가요 cho ‘đi nhanh’. Mẫu -게 되다 nghĩa là ‘trở nên’ và là cách dùng khác.",
   "mw": [
    "Dùng 게 để biến tính từ thành trạng từ: 맛있게 먹었어요, không phải 맛있는 먹었어요.",
    "조용하다 dùng 히, không phải 게: 조용히 해 주세요."
@@ -1309,7 +1309,7 @@
  },
  "superlative-jeil": {
   "t": "더 / 가장 / 제일 – hơn, nhất",
-  "x": "더 nghĩa là ‘hơn’; 가장 và 제일 nghĩa là ‘nhất’. Chúng đứng trước tính từ, trạng từ hoặc cụm động từ và không bao giờ đổi hình thức: \"저는 겨울을 제일 좋아해요.\" (Tôi thích mùa đông nhất.) \"이게 더 싸요.\" (Cái này rẻ hơn.) \"한국에서 가장 높은 산이에요.\" (Đó là ngọn núi cao nhất Hàn Quốc.) 제일 hơi khẩu ngữ hơn, 가장 hơi văn viết hơn. Đừng dùng 더 cho nghĩa ‘nhất’. Để nêu phạm vi, dùng 중에서: \"과일 중에서 뭐가 제일 좋아요?\" (Trong các loại trái cây, bạn thích gì nhất?) Để so sánh hai đối tượng, dùng 보다 với 더: \"어제보다 오늘이 더 추워요.\" (Hôm nay lạnh hơn hôm qua.)",
+  "x": "더 nghĩa là ‘hơn’; 가장 và 제일 nghĩa là ‘nhất’. Chúng đứng trước tính từ, trạng từ hoặc cụm động từ và không bao giờ đổi hình thức: \"저는 겨울을 제일 좋아해요.\" (Tôi thích mùa đông nhất.) \"이게 더 싸요.\" (Cái này rẻ hơn.) \"한국에서 가장 높은 산이에요.\" (Đó là ngọn núi cao nhất Hàn Quốc.) 제일 thường dùng trong văn nói hơn, còn 가장 thường gặp hơn trong văn viết. Đừng dùng 더 cho nghĩa ‘nhất’. Để nêu phạm vi, dùng 중에서: \"과일 중에서 뭐가 제일 좋아요?\" (Trong các loại trái cây, bạn thích gì nhất?) Để so sánh hai đối tượng, dùng 보다 với 더: \"어제보다 오늘이 더 추워요.\" (Hôm nay lạnh hơn hôm qua.)",
   "mw": [
    "So sánh hai thứ với 보다 cần 더, không phải 제일: 어제보다 더 추워요.",
    "Chọn một trong cả nhóm (중에서) cần 가장 hoặc 제일, không phải 더: 딸기를 가장 좋아해요."
@@ -1324,7 +1324,7 @@
  },
  "frequency-adverbs": {
   "t": "자주 / 가끔 / 항상 – tần suất",
-  "x": "항상 và 늘 nghĩa là ‘luôn luôn’, 자주 ‘thường’, 가끔 ‘thỉnh thoảng’, 별로 và 전혀 ‘không … lắm’ và ‘không bao giờ’. Chúng thường đứng trước động từ: \"저는 매일 운동해요.\" (Tôi tập thể dục mỗi ngày.) \"주말에는 자주 산에 가요.\" (Cuối tuần tôi thường đi leo núi.) \"가끔 혼자 영화를 봐요.\" (Thỉnh thoảng tôi xem phim một mình.) 별로 và 전혀 cần phủ định: \"술은 전혀 안 마셔요.\" (Tôi không bao giờ uống rượu.) 매일 nghĩa là ‘mỗi ngày’ và là từ chỉ thời gian, không phải từ chỉ mức độ. Để nói bao nhiêu lần, dùng 번: 일주일에 두 번. Trật tự từ khá linh hoạt, nhưng trạng từ đứng gần động từ.",
+  "x": "항상 và 늘 nghĩa là ‘luôn luôn’, 자주 ‘thường’, 가끔 ‘thỉnh thoảng’, 별로 và 전혀 ‘không … lắm’ và ‘hoàn toàn không’. Chúng thường đứng trước động từ: \"저는 매일 운동해요.\" (Tôi tập thể dục mỗi ngày.) \"주말에는 자주 산에 가요.\" (Cuối tuần tôi thường đi leo núi.) \"가끔 혼자 영화를 봐요.\" (Thỉnh thoảng tôi xem phim một mình.) 별로 và 전혀 thường đi cùng dạng phủ định: \"술은 전혀 안 마셔요.\" (Tôi hoàn toàn không uống rượu.) 매일 nghĩa là ‘mỗi ngày’ và là từ chỉ thời gian, không phải từ chỉ mức độ. Để nói bao nhiêu lần, dùng 번: 일주일에 두 번. Trật tự từ khá linh hoạt, nhưng trạng từ đứng gần động từ.",
   "mw": [
    "전혀 cần động từ phủ định: 전혀 안 마셔요, không phải 전혀 마셔요.",
    "별로 cũng cần phủ định: 별로 안 마셔요, không phải 별로 마셔요."
@@ -1344,7 +1344,7 @@
  },
  "degree-adverbs": {
   "t": "아주 / 너무 / 조금 – mức độ",
-  "x": "아주 và 정말 nghĩa là ‘rất, thật sự’, 너무 ‘quá’ (và trong khẩu ngữ là ‘rất’), 조금 hoặc 좀 ‘một chút’. Đặt chúng trước từ mà chúng bổ nghĩa: \"이 음식은 아주 맛있어요.\" (Món này rất ngon.) \"가방이 너무 무거워요.\" (Cái túi nặng quá.) \"조금 피곤해요.\" (Tôi hơi mệt.) 너무 thường mang sắc thái hơi tiêu cực là ‘hơn mức cần’, nên hợp khi theo sau là một kết quả, như không thể mua được thứ gì. 좀 cũng làm lời nhờ vả nhẹ nhàng hơn, như 이것 좀 보세요. Với động từ hành động, ‘nhiều’ là 많이, không phải 아주: \"비가 많이 와요.\" (Trời mưa nhiều.)",
+  "x": "아주 và 정말 nghĩa là ‘rất, thật sự’, 너무 ‘quá’ (và trong khẩu ngữ là ‘rất’), 조금 hoặc 좀 ‘một chút’. Đặt chúng trước từ được bổ nghĩa: \"이 음식은 아주 맛있어요.\" (Món này rất ngon.) \"가방이 너무 무거워요.\" (Cái túi nặng quá.) \"조금 피곤해요.\" (Tôi hơi mệt.) 너무 thường mang sắc thái hơi tiêu cực là ‘hơn mức cần’, nên phù hợp khi muốn nêu kết quả của mức độ quá cao, như không thể mua được thứ gì. 좀 cũng làm lời nhờ vả nhẹ nhàng hơn, như 이것 좀 보세요. Với động từ hành động, ‘nhiều’ là 많이, không phải 아주: \"비가 많이 와요.\" (Trời mưa nhiều.)",
   "mw": [
    "아주 không đi với động từ hành động như 오다; dùng 많이: 비가 많이 와요.",
    "많이 đi với động từ, không đi với tính từ; trước 맛있다 dùng 아주: 아주 맛있어요."
@@ -1363,7 +1363,7 @@
  },
  "connectors-adverbs": {
   "t": "그리고 / 그래서 / 그런데 / 하지만 – từ nối câu",
-  "x": "Những từ này mở đầu câu mới. 그리고 ‘và’, 그래서 ‘nên’, 그런데 ‘nhưng, à mà’, 하지만 ‘tuy nhiên’. \"비가 왔어요. 그래서 집에 있었어요.\" (Trời mưa. Nên tôi ở nhà.) \"밥을 먹었어요. 그리고 산책했어요.\" (Tôi đã ăn cơm. Và tôi đi dạo.) \"가고 싶어요. 하지만 시간이 없어요.\" (Tôi muốn đi. Nhưng tôi không có thời gian.) 그런데 cũng có thể đổi chủ đề. 그래서 không thể mở đầu câu mệnh lệnh; ở đó dùng 그러니까. Trong một câu, dùng -고, -아서 hoặc -지만. Chọn từ nối theo quan hệ giữa hai câu: bổ sung, nguyên nhân, đối lập hoặc chủ đề mới.",
+  "x": "Những từ này mở đầu câu mới. 그리고 ‘và’, 그래서 ‘nên’, 그런데 ‘nhưng, à mà’, 하지만 ‘tuy nhiên’. \"비가 왔어요. 그래서 집에 있었어요.\" (Trời mưa, nên tôi ở nhà.) \"밥을 먹었어요. 그리고 산책했어요.\" (Tôi đã ăn cơm, rồi đi dạo.) \"가고 싶어요. 하지만 시간이 없어요.\" (Tôi muốn đi. Nhưng tôi không có thời gian.) 그런데 cũng có thể đổi chủ đề. 그래서 không thể mở đầu câu mệnh lệnh; ở đó dùng 그러니까. Trong một câu, dùng -고, -아서 hoặc -지만. Chọn từ nối theo quan hệ giữa hai câu: bổ sung, nguyên nhân, đối lập hoặc chủ đề mới.",
   "mw": [
    "Nguyên nhân và kết quả cần 그래서, không phải 그리고: 비가 왔어요. 그래서 집에 있었어요.",
    "Hai sự việc đối lập cần 하지만, không phải 그래서: 맛있어요. 하지만 비싸요."
@@ -1379,7 +1379,7 @@
  },
  "only-man": {
   "t": "만 – chỉ",
-  "x": "Gắn 만 vào danh từ để giới hạn phạm vi; 만 chỉ có một dạng, không đổi sau phụ âm. Trong hầu hết trường hợp, 만 thay cho 이 / 가 và 을 / 를, nhưng đứng sau 에 hoặc 에서 chứ không thay thế chúng: \"저는 물만 마셔요.\" (Tôi chỉ uống nước.) \"한 시간만 기다려 주세요.\" (Xin hãy đợi đúng một tiếng thôi.) \"주말에만 요리해요.\" (Tôi chỉ nấu ăn vào cuối tuần.) Động từ giữ ở dạng khẳng định. So sánh với 밖에: nghĩa tương tự nhưng bắt buộc đi với động từ phủ định và gợi ý 'không đủ': \"물밖에 없어요.\" (Chẳng có gì ngoài nước.) 만 cũng có thể đi sau số: \"한 번만 더 해요.\" (Để tôi thử thêm đúng một lần nữa.)",
+  "x": "Gắn 만 vào danh từ để giới hạn phạm vi; 만 chỉ có một dạng, không đổi sau phụ âm. Trong văn nói, thường, 만 thay cho 이 / 가 và 을 / 를, nhưng đứng sau 에 hoặc 에서 chứ không thay thế chúng: \"저는 물만 마셔요.\" (Tôi chỉ uống nước.) \"한 시간만 기다려 주세요.\" (Xin hãy đợi đúng một tiếng thôi.) \"주말에만 요리해요.\" (Tôi chỉ nấu ăn vào cuối tuần.) Khác với 밖에, 만 không bắt buộc động từ phải ở dạng phủ định. So sánh với 밖에: nghĩa tương tự nhưng bắt buộc đi với động từ phủ định và gợi ý 'không đủ': \"물밖에 없어요.\" (Chẳng có gì ngoài nước.) 만 cũng có thể đi sau số: \"한 번만 더 해요.\" (Để tôi thử thêm đúng một lần nữa.)",
   "mw": [
    "만 thay cho trợ từ chủ ngữ hoặc tân ngữ nên đừng giữ lại: 물만, không phải 물이만.",
    "만 đứng sau 에 và không thay thế nó: 주말에만, không phải 주말만에."
@@ -1396,7 +1396,7 @@
  },
  "every-mada": {
   "t": "마다 – mỗi",
-  "x": "Gắn 마다 vào danh từ, có hay không có patchim đều được, để nói 'mỗi' hoặc 'từng': \"날마다 운동해요.\" (Tôi tập thể dục mỗi ngày.) \"주말마다 부모님께 전화해요.\" (Cuối tuần nào tôi cũng gọi cho bố mẹ.) \"사람마다 생각이 달라요.\" (Mỗi người nghĩ một khác.) Đi sau một thời điểm hoặc khoảng thời gian, nó diễn tả sự lặp lại đều đặn: \"이 버스는 십 분마다 와요.\" (Xe buýt này cứ mười phút lại đến một chuyến.) 날마다 gần với 매일. Với từ có 매 thì đừng thêm 마다: nói 매주 hoặc 주마다, không nói 매주마다. Sau từ chỉ thời gian, nó thay cho 에, dù trong vài cụm vẫn có thể có 에.",
+  "x": "Gắn 마다 vào danh từ, có hay không có phụ âm cuối (받침) đều được, để nói 'mỗi' hoặc 'từng': \"날마다 운동해요.\" (Tôi tập thể dục mỗi ngày.) \"주말마다 부모님께 전화해요.\" (Cuối tuần nào tôi cũng gọi cho bố mẹ.) \"사람마다 생각이 달라요.\" (Mỗi người có một cách nghĩ khác nhau.) Đi sau một thời điểm hoặc khoảng thời gian, nó diễn tả sự lặp lại đều đặn: \"이 버스는 십 분마다 와요.\" (Xe buýt này cứ mười phút lại đến một chuyến.) 날마다 gần với 매일. Với từ có 매 thì đừng thêm 마다: nói 매주 hoặc 주마다, không nói 매주마다. Sau từ chỉ thời gian, nó thay cho 에, dù trong vài cụm vẫn có thể có 에.",
   "mw": [
    "마다 và 매 đều nghĩa là 'mỗi'; chỉ dùng một: 매주 hoặc 주마다, không phải 매주마다.",
    "마다 gắn thẳng vào danh từ, không kèm trợ từ chủ ngữ: 사람마다, không phải 사람이마다."
@@ -1415,7 +1415,7 @@
  },
  "like-cheoreom": {
   "t": "처럼 / 같이 – giống như",
-  "x": "Gắn 처럼 hoặc 같이 vào danh từ để so sánh cách thức hay hình dáng; cả hai chỉ có một dạng và không đổi theo patchim: \"엄마처럼 요리하고 싶어요.\" (Tôi muốn nấu ăn như mẹ.) \"눈같이 하얘요.\" (Trắng như tuyết.) \"가수처럼 노래해요.\" (Bạn hát như ca sĩ vậy.) Viết liền với danh từ thì 같이 là trợ từ; viết tách ra thì nghĩa là 'cùng nhau': \"친구와 같이 가요.\" (Tôi đi cùng với bạn.) Trước danh từ thì dùng 같은: 가수 같은 목소리. Cả 처럼 và 같이 đều mô tả hành động được làm thế nào, nên sau chúng là động từ hoặc tính từ.",
+  "x": "Gắn 처럼 hoặc 같이 vào danh từ để so sánh cách thức hay hình dáng; cả hai chỉ có một dạng và không đổi theo phụ âm cuối (받침): \"엄마처럼 요리하고 싶어요.\" (Tôi muốn nấu ăn như mẹ.) \"눈같이 하얘요.\" (Trắng như tuyết.) \"가수처럼 노래해요.\" (Bạn hát như ca sĩ vậy.) Viết liền với danh từ thì 같이 là trợ từ; viết tách ra thì nghĩa là 'cùng nhau': \"친구와 같이 가요.\" (Tôi đi cùng với bạn.) Trước danh từ thì dùng 같은: 가수 같은 목소리. Cả 처럼 và 같이 đều mô tả cách thức hành động hoặc đặc điểm được so sánh, nên sau chúng là động từ hoặc tính từ.",
   "mw": [
    "처럼 là một từ gắn vào danh từ, không chèn 요 lịch sự vào giữa: 엄마처럼 요리하고, không phải 엄마처럼요 요리하고.",
    "Trước động từ dùng phó từ 처럼 hoặc 같이; 같은 chỉ dùng để bổ nghĩa cho danh từ: 가수처럼 노래해요."
@@ -1433,7 +1433,7 @@
  },
  "lets-biida": {
   "t": "-(으)ㅂ시다 / -자 – chúng ta hãy",
-  "x": "-(으)ㅂ시다 là lời đề nghị trang trọng: ㅂ시다 sau nguyên âm (갑시다, 합시다), 읍시다 sau phụ âm (먹읍시다); thân từ có ㄹ thì bỏ ㄹ (만들다 → 만듭시다, 쉬다 → 쉽시다). -자 mang tính thân mật và gắn được vào mọi thân từ (가자, 먹자, 공부하자). \"같이 갑시다.\" (Chúng ta cùng đi nhé.) \"잠깐 쉽시다.\" (Mình nghỉ một lát nhé.) \"내일 또 만나자.\" (Mai mình lại gặp nhau nhé.) Đừng dùng -(으)ㅂ시다 với người lớn tuổi hay cấp trên, và cũng đừng dùng -자; hãy nói 같이 가실래요? Các dạng này chỉ rủ cùng làm việc gì đó, không phải câu hỏi.",
+  "x": "-(으)ㅂ시다 là lời đề nghị trang trọng: ㅂ시다 sau nguyên âm (갑시다, 합시다), 읍시다 sau phụ âm (먹읍시다); thân từ có ㄹ thì bỏ ㄹ (만들다 → 만듭시다); 쉬다 kết thúc bằng nguyên âm nên thành 쉬다 → 쉽시다. -자 mang tính thân mật và gắn được vào mọi thân từ (가자, 먹자, 공부하자). \"같이 갑시다.\" (Chúng ta cùng đi nhé.) \"잠깐 쉽시다.\" (Mình nghỉ một lát nhé.) \"내일 또 만나자.\" (Mai mình lại gặp nhau nhé.) Đừng dùng -(으)ㅂ시다 với người lớn tuổi hay cấp trên, và cũng đừng dùng -자; hãy nói 같이 가실래요? Các dạng này chỉ rủ cùng làm việc gì đó, không phải câu hỏi.",
   "mw": [
    "Sau phụ âm, lời đề nghị trang trọng là 읍시다, không phải ㅂ시다: 먹읍시다.",
    "-자 và -(으)ㅂ시다 là hai đuôi câu riêng biệt; đừng ghép chúng: 공부하자 hoặc 공부합시다."
@@ -1459,7 +1459,7 @@
  },
  "honorific-verbs": {
   "t": "드시다 / 주무시다 / 계시다 – động từ kính ngữ",
-  "x": "Một số động từ có từ kính ngữ riêng dành cho chủ ngữ: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (ở đâu đó) → 계시다. Trong lời nói lịch sự: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Ông đang ở trong phòng.) \"할머니가 주무세요.\" (Bà đang ngủ.) \"많이 드세요.\" (Xin mời ăn nhiều.) Không bao giờ dùng cho chính mình. Khi người đáng kính sở hữu thứ gì, dùng 있으시다 chứ không phải 계시다. Ở thì quá khứ, thêm 시 trước 었: 드셨어요, 주무셨어요. Dạng trang trọng là 계십니다. Nếu chỉ thêm 시 vào 먹다 thì được 먹으세요, đúng ngữ pháp nhưng kém kính trọng hơn.",
+  "x": "Một số động từ có từ kính ngữ riêng dành cho chủ ngữ: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (ở đâu đó) → 계시다. Trong lời nói lịch sự: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Ông đang ở trong phòng.) \"할머니가 주무세요.\" (Bà đang ngủ.) \"많이 드세요.\" (Xin mời ăn tự nhiên ạ.) Không bao giờ dùng cho chính mình. Khi nói một người cần kính trọng có thứ gì, dùng 있으시다 chứ không phải 계시다. Ở thì quá khứ, kết hợp 시 với dấu hiệu quá khứ 었: 드셨어요, 주무셨어요. Dạng trang trọng là 계십니다. Nếu chỉ thêm 시 vào 먹다 thì được 먹으세요, đúng ngữ pháp nhưng kém kính trọng hơn.",
   "mw": [
    "Với người đáng kính ở đâu đó, dùng 계세요, không dùng 있어요.",
    "Với việc ăn, từ kính ngữ là 드세요; 먹으세요 đúng ngữ pháp nhưng kém kính trọng hơn."
@@ -1485,7 +1485,7 @@
  },
  "humble-deurida": {
   "t": "드리다 / 께 – cho, biếu (khiêm nhường)",
-  "x": "Khi đưa thứ gì cho người đáng kính, dùng 드리다 thay cho 주다 và 께 thay cho 에게 / 한테. Cách này hạ thấp người cho và tôn người nhận: \"할머니께 선물을 드렸어요.\" (Tôi đã tặng bà một món quà.) \"선생님께 말씀드렸어요.\" (Tôi đã thưa với thầy.) \"차 한 잔 드릴게요.\" (Tôi mời bạn một tách trà nhé.) Nó cũng gắn được vào động từ bổ trợ: 도와 드릴까요? (Tôi giúp bạn nhé?) Đừng nhầm 드리다 (cho, khiêm nhường) với 드시다 (ăn hoặc uống, kính ngữ). Khi người đáng kính cho bạn, hãy nói 주시다.",
+  "x": "Khi đưa thứ gì cho người cần thể hiện sự kính trọng, dùng 드리다 thay cho 주다 và 께 thay cho 에게 / 한테. Cách này thể hiện sự khiêm nhường của người cho và sự kính trọng đối với người nhận: \"할머니께 선물을 드렸어요.\" (Tôi đã tặng bà một món quà.) \"선생님께 말씀드렸어요.\" (Tôi đã thưa với thầy.) \"차 한 잔 드릴게요.\" (Tôi mang một tách trà cho anh/chị nhé.) Nó cũng có thể làm động từ bổ trợ sau một động từ khác: 도와 드릴까요? (Tôi giúp bạn nhé?) Đừng nhầm 드리다 (cho, khiêm nhường) với 드시다 (ăn hoặc uống, kính ngữ). Khi người đáng kính cho bạn, hãy nói 주시다.",
   "mw": [
    "Với người đáng kính dùng 께 và 드리다: 할머니께 드렸어요, không phải 할머니에게 줬어요.",
    "드리다 dùng cho hành động của bạn hướng tới họ; 주셨어요 sẽ biến họ thành người cho."
@@ -1507,8 +1507,8 @@
   }
  },
  "informal-banmal": {
-  "t": "반말 – lối nói suồng sã",
-  "x": "반말 thường chỉ bỏ 요 khỏi dạng lịch sự: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 thành 이야 / 야, và 저 thành 나. Dùng với bạn thân cùng tuổi, người nhỏ tuổi hơn và trẻ em: \"밥 먹어?\" (Cậu ăn cơm chưa?) \"이건 내 가방이야.\" (Đây là cặp của tớ.) \"내일 보자.\" (Mai gặp nhé.) 'Vâng' thân mật là 응, không phải 네. Dùng 반말 với người lạ hoặc người lớn tuổi khi chưa được đồng ý nghe rất thất lễ. Nhiều người hỏi trước 말 놓아도 돼요?, nên hãy hỏi trước khi chuyển. Câu mệnh lệnh cũng bỏ 요: 앉아, 와, 해. Các từ khiêm nhường 저 và 제 nhường chỗ cho 나 và 내.",
+  "t": "반말 – lối nói thân mật",
+  "x": "반말 thường chỉ bỏ 요 khỏi dạng lịch sự: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 thành 이야 / 야, và 저 thành 나. Dùng với bạn thân cùng tuổi, người nhỏ tuổi hơn và trẻ em: \"밥 먹어?\" (Cậu đang ăn cơm à?) \"이건 내 가방이야.\" (Đây là cặp của tớ.) \"내일 보자.\" (Mai gặp nhé.) 'Ừ' thân mật là 응, không phải 네. Dùng 반말 với người lạ hoặc người lớn tuổi khi chưa được đồng ý nghe rất thất lễ. Nhiều người hỏi trước 말 놓아도 돼요?, nên hãy hỏi trước khi chuyển. Câu mệnh lệnh cũng bỏ 요: 앉아, 와, 해. Thay các đại từ khiêm nhường 저 và 제 bằng 나 và 내.",
   "mw": [
    "반말 bỏ 요 lịch sự: 밥 먹어?, không phải 밥 먹어요?.",
    "Trong 반말, 'của tôi' là 내, không phải 제 khiêm nhường: 내 가방이야."
@@ -1536,7 +1536,7 @@
  },
  "request-julrae": {
   "t": "-아 / -어 줄래요? – ...giúp được không?",
-  "x": "Tạo dạng -아 / -어 rồi thêm 줄래요 để hỏi xem người nghe có sẵn lòng làm giúp bạn không: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Bạn đóng giúp tôi cái cửa được không?) \"이것 좀 도와 줄래요?\" (Bạn giúp tôi việc này được không?) Cách nói này thân thiện và lịch sự, hợp với người bằng tuổi hoặc nhỏ tuổi hơn. Với bạn thân hãy bỏ 요 và nói 줄래: \"전화 좀 받아 줄래?\" (Cậu nghe giúp tớ cuộc điện thoại nhé?) Với người lớn tuổi hoặc khách hàng, dùng -아 / -어 주시겠어요, kính trọng hơn. Thêm 좀 làm câu mềm hơn. Câu lên giọng ở cuối vì là câu hỏi.",
+  "x": "Chia động từ sang dạng -아 / -어 rồi thêm 줄래요 để hỏi xem người nghe có sẵn lòng làm giúp bạn không: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Bạn đóng cửa giúp tôi được không?) \"이것 좀 도와 줄래요?\" (Bạn giúp tôi việc này được không?) Cách nói này thân thiện và lịch sự, hợp với người bằng tuổi hoặc nhỏ tuổi hơn. Với bạn thân hãy bỏ 요 và nói 줄래: \"전화 좀 받아 줄래?\" (Cậu nghe điện thoại giúp tớ được không?) Với người lớn tuổi hoặc khách hàng, dùng -아 / -어 주시겠어요, kính trọng hơn. Thêm 좀 để lời nhờ nhẹ nhàng hơn. Câu lên giọng ở cuối vì là câu hỏi.",
   "mw": [
    "Đừng ghép 주세요 và 줄래요; chọn một đuôi câu: 닫아 줄래요?",
    "줄게요 là đề nghị làm giúp người khác; để nhờ họ, dùng 줄래요."
@@ -1552,8 +1552,8 @@
   }
  },
  "soft-neunde": {
-  "t": "-는데요 / -(으)ㄴ데요 – đuôi làm mềm câu",
-  "x": "Động từ, 있다, 없다 và dạng quá khứ đi với 는데요; tính từ đi với ㄴ데요 hoặc 은데요; danh từ đi với 인데요. Đuôi câu này để câu bỏ ngỏ, cung cấp bối cảnh và chờ phản ứng, nên lời từ chối hay sự thật nghe nhẹ nhàng: \"지금 바쁜데요.\" (Bây giờ tôi đang bận ạ...) \"저는 잘 모르는데요.\" (Tôi không rõ lắm ạ...) \"여보세요, 민수 씨 있는데요.\" (A lô, anh Minsu có ở đây ạ...) Đừng viết 바쁘는데요: 바쁘다 là tính từ. Ngữ điệu rất quan trọng: giọng hơi lên sẽ mời người nghe đáp lại, và đuôi câu này thường dùng để mở đầu cuộc trò chuyện.",
+  "t": "-는데요 / -(으)ㄴ데요 – đuôi câu tạo sắc thái nhẹ nhàng",
+  "x": "Động từ, 있다, 없다 và dạng quá khứ đi với 는데요; tính từ đi với ㄴ데요 hoặc 은데요; danh từ đi với 인데요. Đuôi này khiến câu có sắc thái bỏ ngỏ, cung cấp bối cảnh và chờ người nghe phản hồi, nên lời từ chối hay sự thật nghe nhẹ nhàng: \"지금 바쁜데요.\" (Bây giờ tôi đang bận ạ...) \"저는 잘 모르는데요.\" (Tôi không rõ lắm ạ...) \"여보세요, 민수 씨 있는데요.\" (A lô, anh Minsu có ở đây ạ...) Đừng viết 바쁘는데요: 바쁘다 là tính từ. Ngữ điệu rất quan trọng: ngữ điệu hơi lên giúp gợi mở phản hồi từ người nghe, và đuôi câu này thường dùng để mở đầu cuộc trò chuyện.",
   "mw": [
    "바쁘다 là tính từ nên đi với ㄴ데요: 바쁜데요, không phải 바쁘는데요.",
    "Động từ đi với 는데요 đầy đủ 는: 오는데요, không phải 온데요."
@@ -1570,7 +1570,7 @@
  },
  "surprise-neyo": {
   "t": "-네요 – cảm thán khi nhận ra",
-  "x": "Thêm 네요 vào bất kỳ thân từ nào khi bạn vừa nhận ra điều gì đó và phản ứng với nó. Thân từ có ㄹ thì bỏ ㄹ (멀다 → 머네요); quá khứ là -았네요 / -었네요, với cách rút gọn thông thường (크다 → 컸네요). \"한국어를 잘하시네요.\" (Ồ, bạn nói tiếng Hàn giỏi quá!) \"밖에 눈이 오네요.\" (Nhìn kìa, tuyết đang rơi.) \"벌써 열두 시네요.\" (Đã mười hai giờ rồi.) Dùng cho điều bạn đang trải nghiệm ngay lúc này, không dùng cho điều đã biết từ lâu, cũng không dùng cho kế hoạch của chính mình. Giọng điệu ấm áp, thường thể hiện sự ngưỡng mộ hay hơi ngạc nhiên. Thân từ không cần thêm 다 hay 어: 덥네요, 맛있네요.",
+  "x": "Thêm 네요 vào bất kỳ thân từ nào khi bạn vừa nhận ra điều gì đó và phản ứng với nó. Thân từ có ㄹ thì bỏ ㄹ (멀다 → 머네요); quá khứ là -았네요 / -었네요, với cách rút gọn thông thường (크다 → 컸네요). \"한국어를 잘하시네요.\" (Ồ, bạn nói tiếng Hàn giỏi quá!) \"밖에 눈이 오네요.\" (Nhìn kìa, tuyết đang rơi.) \"벌써 열두 시네요.\" (Đã mười hai giờ rồi.) Thường dùng khi vừa nhận ra điều gì đó qua trải nghiệm hoặc thông tin mới, không phải để đơn thuần thông báo kế hoạch của bản thân. Giọng điệu thường thân thiện, thường thể hiện sự ngưỡng mộ hay hơi ngạc nhiên. Thân từ không cần thêm 다 hay 어: 덥네요, 맛있네요.",
   "mw": [
    "네요 gắn thẳng vào thân từ; đừng thêm 다 hay 어: 좋네요, không phải 좋다요.",
    "Quá khứ là dạng rút gọn 컸네요, không phải 크었네요."
@@ -1596,7 +1596,7 @@
  },
  "guess-l-geot-gata": {
   "t": "-(으)ㄹ 것 같아요 – có lẽ, chắc là",
-  "x": "Sau nguyên âm thêm ㄹ 것 같아요 (올 것 같아요), sau phụ âm thêm 을 것 같아요 (좋을 것 같아요); động từ bất quy tắc ㅂ cho 추울 것 같아요, còn danh từ đi với 일 (학생일 것 같아요). Mẫu này dùng để phỏng đoán điều có khả năng xảy ra, thường là về tương lai, và cũng làm nhẹ ý kiến. \"내일 비가 올 것 같아요.\" (Tôi nghĩ ngày mai trời sẽ mưa.) \"오늘은 좀 늦을 것 같아요.\" (Hôm nay có lẽ tôi sẽ đến hơi muộn.) 것 là một từ riêng nên phải chừa khoảng cách trước 같아요. Nếu đoán dựa trên điều đang thấy lúc này, nên dùng -는 것 같아요; với sự việc đã xong thì dùng -(으)ㄴ 것 같아요.",
+  "x": "Sau nguyên âm thêm ㄹ 것 같아요 (올 것 같아요), sau phụ âm thêm 을 것 같아요 (좋을 것 같아요); tính từ bất quy tắc ㅂ cho 추울 것 같아요, còn danh từ đi với 일 (학생일 것 같아요). Mẫu này dùng để phỏng đoán điều có khả năng xảy ra, thường là về tương lai, và cũng diễn đạt ý kiến dè dặt hơn. \"내일 비가 올 것 같아요.\" (Tôi nghĩ ngày mai trời sẽ mưa.) \"오늘은 좀 늦을 것 같아요.\" (Hôm nay có lẽ tôi sẽ đến hơi muộn.) 것 là một từ riêng nên cần viết tách 것 và 같아요 bằng dấu cách. Nếu đoán dựa trên điều đang thấy lúc này, nên dùng -는 것 같아요; với sự việc đã xong thì dùng -(으)ㄴ 것 같아요.",
   "mw": [
    "Trước 것 bắt buộc có định ngữ ㄹ: 올 것 같아요, không phải 오 것 같아요.",
    "Sau thân từ kết thúc bằng phụ âm, định ngữ là 을: 맛있을 것 같아요, không phải 맛있 것 같아요."
@@ -1608,8 +1608,8 @@
   }
  },
  "state-eo-itda": {
-  "t": "-아 / -어 있어요 – trạng thái đang giữ nguyên",
-  "x": "Lấy dạng -아 / -어 của nội động từ hoặc động từ bị động rồi thêm 있어요 để diễn tả kết quả của một sự thay đổi vẫn còn tồn tại: \"문이 열려 있어요.\" (Cửa đang mở.) \"할머니가 의자에 앉아 있어요.\" (Bà đang ngồi trên ghế.) \"벽에 사진이 붙어 있어요.\" (Trên tường có dán một tấm ảnh.) Mẫu này không dùng với ngoại động từ đi với 을 / 를. So sánh với 앉고 있어요, chỉ động tác đang ngồi xuống. Với người cần kính trọng dùng 계세요: 앉아 계세요. Với việc mặc quần áo, nói 입고 있어요, vì 입다 là ngoại động từ và dùng mẫu -고 있다.",
+  "t": "-아 / -어 있어요 – trạng thái duy trì sau hành động",
+  "x": "Dùng dạng -아 / -어 của nội động từ hoặc động từ bị động rồi thêm 있어요 để diễn tả trạng thái hình thành sau một hành động hoặc sự thay đổi vẫn đang được duy trì: \"문이 열려 있어요.\" (Cửa đang mở.) \"할머니가 의자에 앉아 있어요.\" (Bà đang ngồi trên ghế.) \"벽에 사진이 붙어 있어요.\" (Trên tường có dán một tấm ảnh.) Mẫu này không dùng với ngoại động từ đi với 을 / 를. So sánh với 앉고 있어요, chỉ động tác đang ngồi xuống. Với người cần kính trọng dùng 계세요: 앉아 계세요. Khi nói đang mặc quần áo, nói 입고 있어요, vì 입다 là ngoại động từ và dùng mẫu -고 있다.",
   "mw": [
    "Trạng thái là kết quả của một sự thay đổi cần -아 / -어 있어요: 열려 있어요, không phải 열고 있어요.",
    "Để chỉ trạng thái đang ngồi, dùng 앉아 있어요; 앉고 있어요 mô tả động tác ngồi xuống."
@@ -1628,8 +1628,8 @@
   }
  },
  "irregular-b": {
-  "t": "ㅂ 불규칙 – 춥다 → 추워요",
-  "x": "Ở nhiều thân từ kết thúc bằng ㅂ, ㅂ đổi thành 우 trước nguyên âm: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요, 어렵다 → 어려워요, 귀엽다 → 귀여워요. Chỉ 돕다 và 곱다 đổi thành 오: 도와요. Trước phụ âm, ㅂ được giữ nguyên: 춥고. \"오늘은 추워요.\" (Hôm nay trời lạnh.) \"김치가 매워요.\" (Kimchi cay.) \"친구를 도와요.\" (Tôi giúp bạn.) Một số từ là quy tắc và giữ ㅂ, như 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요. Hãy học từng từ như một cặp, vì dạng từ điển không cho thấy sự bất quy tắc.",
+  "t": "Bất quy tắc ㅂ – 춥다 → 추워요",
+  "x": "Ở nhiều thân từ kết thúc bằng ㅂ, ㅂ đổi thành 우 trước nguyên âm: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요, 어렵다 → 어려워요, 귀엽다 → 귀여워요. Chỉ 돕다 và 곱다 đổi thành 오: 도와요. Trước phụ âm, ㅂ được giữ nguyên: 춥고. \"오늘은 추워요.\" (Hôm nay trời lạnh.) \"김치가 매워요.\" (Kimchi cay.) \"친구를 도와요.\" (Tôi giúp bạn.) Một số từ chia theo quy tắc thông thường và giữ ㅂ, như 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요. Nên học dạng từ điển cùng dạng đã chia của từng từ, vì dạng từ điển không cho thấy sự bất quy tắc.",
   "mw": [
    "ㅂ phải đổi trước 어요: 춥다 → 추워요, không phải 춥어요.",
    "돕다 là một trong hai thân từ đổi thành 오, không phải 우: 도와요, không phải 도워요."
@@ -1656,8 +1656,8 @@
   }
  },
  "irregular-d": {
-  "t": "ㄷ 불규칙 – 듣다 → 들어요",
-  "x": "Ở một số động từ, ㄷ cuối đổi thành ㄹ trước nguyên âm: 듣다 → 들어요, 걷다 (đi bộ) → 걸어요, 묻다 (hỏi) → 물어요. Trước phụ âm thì giữ nguyên: 듣고, 걷지만. \"저는 음악을 들어요.\" (Tôi nghe nhạc.) \"공원에서 걸었어요.\" (Tôi đã đi bộ trong công viên.) \"선생님께 물어보세요.\" (Hãy hỏi thầy cô.) Các từ khác theo quy tắc: 받다 → 받아요, 닫다 → 닫아요, và 묻다 nghĩa là 'chôn' → 묻어요. Vì vậy nghĩa của 묻다 cho biết nó có bất quy tắc hay không. Quá khứ và tương lai đổi theo cách tương tự: 들었어요, 걸을 거예요, 물을 거예요.",
+  "t": "Bất quy tắc ㄷ – 듣다 → 들어요",
+  "x": "Ở một số động từ, ㄷ cuối đổi thành ㄹ trước nguyên âm: 듣다 → 들어요, 걷다 (đi bộ) → 걸어요, 묻다 (hỏi) → 물어요. Trước phụ âm thì giữ nguyên: 듣고, 걷지만. \"저는 음악을 들어요.\" (Tôi nghe nhạc.) \"공원에서 걸었어요.\" (Tôi đã đi bộ trong công viên.) \"선생님께 물어보세요.\" (Hãy hỏi thầy cô.) Các từ khác theo quy tắc: 받다 → 받아요, 닫다 → 닫아요, và 묻다 nghĩa là 'chôn' → 묻어요. Vì vậy nghĩa của 묻다 cho biết nó có bất quy tắc hay không. Các dạng quá khứ và tương lai cũng biến đổi theo quy tắc này: 들었어요, 걸을 거예요, 물을 거예요.",
   "mw": [
    "ㄷ phải đổi thành ㄹ trước nguyên âm: 듣다 → 들어요, không phải 듣어요.",
    "묻다 nghĩa là 'hỏi' là bất quy tắc: 물어 보세요, không phải 묻어 보세요 (nghĩa là 'chôn')."
@@ -1684,8 +1684,8 @@
   }
  },
  "irregular-eu": {
-  "t": "으 탈락 – 바쁘다 → 바빠요",
-  "x": "Khi thân từ kết thúc bằng ㅡ gặp 아 / 어, ㅡ bị lược bỏ. Nguyên âm của âm tiết đứng trước quyết định: ㅏ hoặc ㅗ đi với ㅏ (바쁘다 → 바빠요, 아프다 → 아파요, 고프다 → 고파요), còn lại đi với ㅓ (예쁘다 → 예뻐요, 슬프다 → 슬퍼요). Thân từ một âm tiết đi với ㅓ: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (Dạo này tôi rất bận.) \"머리가 아파요.\" (Tôi bị đau đầu.) \"편지를 써요.\" (Tôi viết thư.) Thân từ 르 thường theo quy tắc khác. Sự lược bỏ này cũng áp dụng ở quá khứ: 아팠어요, 슬퍼서.",
+  "t": "Lược bỏ ㅡ – 바쁘다 → 바빠요",
+  "x": "Khi thân từ kết thúc bằng ㅡ gặp 아 / 어, ㅡ bị lược bỏ. Nguyên âm của âm tiết đứng trước quyết định: ㅏ hoặc ㅗ đi với ㅏ (바쁘다 → 바빠요, 아프다 → 아파요, 고프다 → 고파요), còn lại đi với ㅓ (예쁘다 → 예뻐요, 슬프다 → 슬퍼요). Thân từ một âm tiết đi với ㅓ: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (Dạo này tôi rất bận.) \"머리가 아파요.\" (Tôi bị đau đầu.) \"편지를 써요.\" (Tôi viết thư.) Thân từ 르 thường theo quy tắc khác. Quy tắc lược bỏ ㅡ cũng áp dụng ở các dạng kết hợp khác, như quá khứ 아팠어요 hoặc dạng nối 슬퍼서.",
   "mw": [
    "ㅡ bị lược bỏ trước 아 / 어: 바쁘다 → 바빠요, không phải 바쁘어요.",
    "Đừng giữ ㅡ: 고프다 → 고파요, không phải 고프어요."
@@ -1712,8 +1712,8 @@
   }
  },
  "irregular-reu": {
-  "t": "르 불규칙 – 모르다 → 몰라요",
-  "x": "Ở hầu hết thân từ kết thúc bằng 르, trước 아 / 어 thì ㅡ bị lược bỏ và thêm một ㄹ vào âm tiết đứng trước: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요, 다르다 → 달라요. Nguyên âm trước 르 chọn 라 (ㅏ, ㅗ) hoặc 러 (nguyên âm khác). \"저는 그 사람을 몰라요.\" (Tôi không biết người đó.) \"지하철이 더 빨라요.\" (Tàu điện ngầm nhanh hơn.) \"노래를 불렀어요.\" (Tôi đã hát một bài.) Một vài từ như 따르다 chỉ bỏ ㅡ: 따라요. Quá khứ cũng làm tương tự: 골랐어요, 잘랐어요. Đừng bao giờ giữ 르 trước 아 / 어.",
+  "t": "Bất quy tắc 르 – 모르다 → 몰라요",
+  "x": "Với phần lớn thân từ kết thúc bằng 르, trước 아 / 어 thì lược bỏ ㅡ và thêm một ㄹ vào âm tiết đứng trước: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요, 다르다 → 달라요. Nguyên âm đứng trước 르 quyết định dùng 라 (ㅏ, ㅗ) hoặc 러 (nguyên âm khác). \"저는 그 사람을 몰라요.\" (Tôi không biết người đó.) \"지하철이 더 빨라요.\" (Tàu điện ngầm nhanh hơn.) \"노래를 불렀어요.\" (Tôi đã hát một bài.) Một vài từ như 따르다 chỉ bỏ ㅡ: 따라요. Các dạng quá khứ cũng biến đổi tương tự: 골랐어요, 잘랐어요. Trong các trường hợp bất quy tắc vừa nêu, không giữ nguyên 르 khi kết hợp với 아 / 어.",
   "mw": [
    "Thân từ 르 cần thêm ㄹ: 모르다 → 몰라요, không phải 모르아요.",
    "Đừng thêm 어요 vào 부르다 như thân từ thường: 불러요, không phải 부르어요."
@@ -3270,7 +3270,7 @@
  },
  "negation-ani": {
   "t": "N이 / 가 아니에요 – không phải là",
-  "x": "Là phủ định của 이에요 / 예요. Danh từ đi với 이 khi có patchim, 가 khi không có, rồi đến 아니에요: \"저는 학생이 아니에요.\" (Tôi không phải học sinh.) \"이건 제 가방이 아니에요.\" (Đây không phải cặp của tôi.) \"저 사람은 의사가 아니에요.\" (Người kia không phải bác sĩ.) Muốn đính chính thì dùng 아니라: \"커피가 아니라 차예요.\" (Không phải cà phê mà là trà.) Không bao giờ nói 안 이에요. Chú ý viết đúng là 아니에요, không phải 아니예요. Để trả lời 'không' cho một câu hỏi, nói 아니요. Bản thân 아니에요 đã nghĩa là 'không phải' nên không cần thêm 안.",
+  "x": "Đây là dạng phủ định của 이에요 / 예요. Danh từ đi với 이 khi có phụ âm cuối (받침), 가 khi không có phụ âm cuối, rồi đến 아니에요: \"저는 학생이 아니에요.\" (Tôi không phải là học sinh.) \"이건 제 가방이 아니에요.\" (Đây không phải là cặp của tôi.) \"저 사람은 의사가 아니에요.\" (Người kia không phải là bác sĩ.) Muốn đính chính thì dùng 아니라: \"커피가 아니라 차예요.\" (Không phải cà phê mà là trà.) Không bao giờ nói 안 이에요. Chú ý viết đúng là 아니에요, không phải 아니예요. Để trả lời 'không' cho một câu hỏi, nói 아니요. Bản thân 아니에요 đã có nghĩa là 'không phải' nên không cần thêm 안.",
   "mw": [
    "Danh từ đứng trước 아니에요 đi với 이 / 가, không dùng 을 / 를.",
    "Viết 아니에요, không viết 아니예요; 아니에요 là cách viết đúng duy nhất."
