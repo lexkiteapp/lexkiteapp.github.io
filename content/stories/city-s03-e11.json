@@ -1,0 +1,565 @@
+{
+ "id": "city-s03-e11",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 11,
+ "level": "B1",
+ "title": "The Missing Bell",
+ "summary": "The missing bell is found, and the friends explain what it means to the hotel.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-44152a8d",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Olivia": "ama",
+  "Emma": "ama",
+  "Nora": "ama",
+  "Victor": "carlos",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Stand",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "We should have checked the bell before the ceremony.",
+     "img": "c1-p01-f3fbe87a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain why this tradition matters so much?",
+     "img": "c1-p02-0ad55e5a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We used to welcome every guest with that bell.",
+     "img": "c1-p03-9811074a",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "This reunion means more to me than I expected.",
+     "img": "c1-p04-07ef1b91",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I'll volunteer to look for the bell.",
+     "img": "c1-p05-d13bc9e5",
+     "h": 681
+    },
+    {
+     "who": "Olivia",
+     "text": "Let's arrange the chairs while James searches.",
+     "img": "c1-p06-c2001215",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can decorate the stand with golden ribbons.",
+     "img": "c1-p07-d6224ce9",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I'll prepare a place for my sister.",
+     "img": "c1-p08-c1342743",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The surprise will be better if she comes.",
+     "img": "c1-p09-3e994857",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That photograph brings back a lovely memory.",
+     "img": "c1-p10-24e5ddc3",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "We need flowers for this special occasion.",
+     "img": "c1-p11-b13d638a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The archive cupboard has a matching sunflower mark.",
+     "img": "c1-p12-4a710f76",
+     "h": 810
+    }
+   ],
+   "words": [
+    "ceremony",
+    "tradition",
+    "welcome",
+    "guest",
+    "reunion",
+    "volunteer",
+    "arrange",
+    "decorate",
+    "prepare",
+    "surprise",
+    "memory",
+    "occasion",
+    "archive"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "The cake",
+      "The bell",
+      "The photograph"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The bell\"."
+    },
+    {
+     "q": "Who offers to search?",
+     "options": [
+      "Nora",
+      "Emma",
+      "James"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"James\"."
+    },
+    {
+     "q": "Who is the window chair for?",
+     "options": [
+      "Nora’s sister",
+      "Olivia",
+      "Victor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Nora’s sister\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What emblem is on the cupboard?"
+   },
+   "say": {
+    "q": "Offer to help prepare a party.",
+    "a": [
+     "I can arrange the chairs.",
+     "I’ll volunteer to decorate."
+    ]
+   }
+  },
+  {
+   "title": "The Locked Cupboard",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Could you explain why this cupboard is locked?",
+     "img": "c2-p01-0ba752ee",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I need permission to open it for a guest.",
+     "img": "c2-p02-084b4b07",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I can volunteer to help you check inside.",
+     "img": "c2-p03-157fb60b",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The manager gave me permission earlier.",
+     "img": "c2-p04-c9767f48",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It turned out that we had a duplicate key.",
+     "img": "c2-p05-197cd4d4",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We used this cupboard to prepare for every ceremony.",
+     "img": "c2-p06-457ef5a7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this cloth part of the tradition?",
+     "img": "c2-p07-21a8b846",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We used it to decorate the welcome table.",
+     "img": "c2-p08-9fc72eeb",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Let's arrange these boxes on the trolley.",
+     "img": "c2-p09-a4e809b0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This little box might contain our surprise.",
+     "img": "c2-p10-20796d26",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That's a memory from our first reunion.",
+     "img": "c2-p11-b503afa8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "If we had a torch, we could see behind these boxes.",
+     "img": "c2-p12-d6094e0c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "guest",
+    "volunteer",
+    "ceremony",
+    "prepare",
+    "tradition",
+    "decorate",
+    "welcome",
+    "arrange",
+    "surprise",
+    "reunion",
+    "memory",
+    "duplicate"
+   ],
+   "quiz": [
+    {
+     "q": "Who unlocks the cupboard?",
+     "options": [
+      "Emma",
+      "Nora",
+      "Olivia"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Olivia\"."
+    },
+    {
+     "q": "What does James find in the box?",
+     "options": [
+      "An old ribbon",
+      "The bell",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"An old ribbon\"."
+    },
+    {
+     "q": "What does James need to see better?",
+     "options": [
+      "A key",
+      "A torch",
+      "A photograph"
+     ],
+     "answer": 1,
+     "explain": "James says, \"If we had a torch, we could see behind these boxes.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Where does James need to look?"
+   },
+   "say": {
+    "q": "Ask politely for permission to open a cupboard.",
+    "a": [
+     "Could I open this cupboard?",
+     "May I look inside?"
+    ]
+   }
+  },
+  {
+   "title": "The Bell Returns",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I brought a torch to help you search.",
+     "img": "c3-p01-ec5ad61f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There's something shiny behind the last box.",
+     "img": "c3-p02-b9d689a6",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That looks like the bell for our ceremony.",
+     "img": "c3-p03-f90f732d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I'll move this box to reach it.",
+     "img": "c3-p04-2f94634e",
+     "h": 712
+    },
+    {
+     "who": "Emma",
+     "text": "What a wonderful surprise for Nora!",
+     "img": "c3-p05-2161ff4c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Please carry it carefully to the ballroom.",
+     "img": "c3-p06-bd1a6d07",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have checked storage before blaming the migration.",
+     "img": "c3-p07-a2ed2253",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's prepare the stand before we show her.",
+     "img": "c3-p08-1d474e03",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Can I volunteer to polish the bell?",
+     "img": "c3-p09-76cc50a6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The base fits the stand perfectly.",
+     "img": "c3-p10-8e1463da",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "This is a memory I can actually touch.",
+     "img": "c3-p11-3f9ab86d",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Now we can welcome everyone in the old way.",
+     "img": "c3-p12-5d36b551",
+     "h": 810
+    }
+   ],
+   "words": [
+    "ceremony",
+    "surprise",
+    "prepare",
+    "volunteer",
+    "memory",
+    "welcome",
+    "storage",
+    "migration"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma bring?",
+     "options": [
+      "A torch",
+      "A cake",
+      "A jacket"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A torch\"."
+    },
+    {
+     "q": "Where is the bell?",
+     "options": [
+      "Under a chair",
+      "Behind a box",
+      "At reception"
+     ],
+     "answer": 1,
+     "explain": "James says, \"There's something shiny behind the last box.\""
+    },
+    {
+     "q": "What does Nora offer to do?",
+     "options": [
+      "Bake a cake",
+      "Open the door",
+      "Polish the bell"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Can I volunteer to polish the bell?\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What fits the brass stand?"
+   },
+   "say": {
+    "q": "Explain where you found a missing item.",
+    "a": [
+     "I found it behind a box.",
+     "It was in the storage cupboard."
+    ]
+   }
+  },
+  {
+   "title": "The First Guest",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "We still need to decorate the cake table.",
+     "img": "c4-p01-e72b7fe1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'll arrange the cups beside the plates.",
+     "img": "c4-p02-c5815c71",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This occasion deserves more than paper cups.",
+     "img": "c4-p03-1fb71451",
+     "h": 712
+    },
+    {
+     "who": "Nora",
+     "text": "Our tradition was always about making people feel welcome.",
+     "img": "c4-p04-e27c3461",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The reunion can finally begin.",
+     "img": "c4-p05-05762559",
+     "h": 813
+    },
+    {
+     "who": "Emma",
+     "text": "Do you think your sister will attend?",
+     "img": "c4-p06-ce420f7f",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I hope she remembers this special occasion.",
+     "img": "c4-p07-22793ad3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Someone is coming along the corridor.",
+     "img": "c4-p08-cc0eb7be",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Our first guest has arrived.",
+     "img": "c4-p09-54ac6a24",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Would you like to ring the bell, Nora?",
+     "img": "c4-p10-623b9ff9",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I think I recognize that sunflower jacket.",
+     "img": "c4-p11-b8647e02",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Nora, is that your sister?",
+     "img": "c4-p12-76dc0cbc",
+     "h": 810
+    }
+   ],
+   "words": [
+    "decorate",
+    "arrange",
+    "occasion",
+    "tradition",
+    "welcome",
+    "reunion",
+    "guest"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma arrange?",
+     "options": [
+      "Flowers",
+      "Cups",
+      "Chairs"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I'll arrange the cups beside the plates.\""
+    },
+    {
+     "q": "Who arrives?",
+     "options": [
+      "A baker",
+      "A driver",
+      "The first guest"
+     ],
+     "answer": 2,
+     "explain": "Olivia says, \"Our first guest has arrived.\""
+    },
+    {
+     "q": "What does Nora recognize?",
+     "options": [
+      "A sunflower jacket",
+      "A red hat",
+      "A white bag"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"I think I recognize that sunflower jacket.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What is embroidered on the sleeve?"
+   },
+   "say": {
+    "q": "Welcome someone to a reunion.",
+    "a": [
+     "Welcome to our reunion.",
+     "We’re so glad you could come."
+    ]
+   }
+  }
+ ]
+}

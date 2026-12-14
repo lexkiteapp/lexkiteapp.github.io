@@ -1,0 +1,556 @@
+{
+ "id": "city-s03-e01",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 1,
+ "level": "A1",
+ "title": "One Room, Two Guests",
+ "summary": "Two guests arrive with valid bookings for one room, until a cancellation opens a spare room with a brass bell inside.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-37450021",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Olivia": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Mix-up",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I have a room.",
+     "img": "c1-p01-10de45b6",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "What is your name?",
+     "img": "c1-p02-3b6ba443",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My name is Emma.",
+     "img": "c1-p03-7d1c890b",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Here is your key.",
+     "img": "c1-p04-b16e1975",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the wrong key?",
+     "img": "c1-p05-9e1b86a4",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, your room is ready.",
+     "img": "c1-p06-a131172c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I have a room too.",
+     "img": "c1-p07-ee12ac3c",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "May I see your card?",
+     "img": "c1-p08-3a8dfa4c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is my card.",
+     "img": "c1-p09-bd77a25d",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Oh, this is wrong.",
+     "img": "c1-p10-4b828cf0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that my key?",
+     "img": "c1-p11-ecdf42e3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We have the same room!",
+     "img": "c1-p12-a8d23ff6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "room",
+    "name",
+    "key",
+    "wrong",
+    "card"
+   ],
+   "quiz": [
+    {
+     "q": "Who arrives first?",
+     "options": [
+      "Victor",
+      "Emma",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Emma\"."
+    },
+    {
+     "q": "What do they both have?",
+     "options": [
+      "A flower",
+      "A cake",
+      "A room key"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A room key\"."
+    },
+    {
+     "q": "What is wrong?",
+     "options": [
+      "Same room",
+      "Lost bag",
+      "Closed hotel"
+     ],
+     "answer": 0,
+     "explain": "James says, \"We have the same room!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask for your room.",
+    "a": [
+     "I have a room.",
+     "Can I have my room key?"
+    ]
+   }
+  },
+  {
+   "title": "A Small Surprise",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "My bag is very heavy.",
+     "img": "c2-p01-3d8ee421",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I help you?",
+     "img": "c2-p02-682a6d23",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, please help me.",
+     "img": "c2-p03-278df142",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this the wrong door?",
+     "img": "c2-p04-0c82a8a5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This is the door.",
+     "img": "c2-p05-ac36c0a7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Does your key work?",
+     "img": "c2-p06-8f47c1ea",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The key works.",
+     "img": "c2-p07-9e28fe4d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My key works too.",
+     "img": "c2-p08-b567f9e7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is one bed.",
+     "img": "c2-p09-5002e21c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That is the wrong bed!",
+     "img": "c2-p10-d015b57f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait here, please.",
+     "img": "c2-p11-adfd511b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "What is under the bed?",
+     "img": "c2-p12-abd28e0a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "bag",
+    "help",
+    "door",
+    "wrong",
+    "key",
+    "bed",
+    "wait"
+   ],
+   "quiz": [
+    {
+     "q": "What does James offer?",
+     "options": [
+      "Tea",
+      "Money",
+      "Help"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Help\"."
+    },
+    {
+     "q": "How many beds are there?",
+     "options": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"There is one bed.\""
+    },
+    {
+     "q": "What is under the bed?",
+     "options": [
+      "A book",
+      "A bell",
+      "A shoe"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A bell\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Offer help with a bag.",
+    "a": [
+     "Can I help you?",
+     "Let me help you."
+    ]
+   }
+  },
+  {
+   "title": "A New Lead",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Look at this old bell.",
+     "img": "c3-p01-605b75c7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Put it on the desk.",
+     "img": "c3-p02-22478bd0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The desk is very small.",
+     "img": "c3-p03-c3e40ca0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My bag can wait here.",
+     "img": "c3-p04-5fac2df7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can the desk help us?",
+     "img": "c3-p05-da7a9ad7",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "I am sorry about your room.",
+     "img": "c3-p06-b9bba721",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we book another room?",
+     "img": "c3-p07-78bf38d0",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Can you book it now?",
+     "img": "c3-p08-5f764a26",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please check my name.",
+     "img": "c3-p09-ef318d0d",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Your name is here.",
+     "img": "c3-p10-5e25759f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the card wrong?",
+     "img": "c3-p11-6b62e946",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Wait, I have good news!",
+     "img": "c3-p12-736a355b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "desk",
+    "bag",
+    "wait",
+    "help",
+    "room",
+    "book",
+    "name",
+    "card",
+    "wrong",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the bell?",
+     "options": [
+      "On the desk",
+      "In a bag",
+      "Outside"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"On the desk\"."
+    },
+    {
+     "q": "Who checks the booking?",
+     "options": [
+      "Victor",
+      "Olivia",
+      "Nora"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Olivia\"."
+    },
+    {
+     "q": "What does Olivia find?",
+     "options": [
+      "A cake",
+      "A map",
+      "A cancellation"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A cancellation\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask for another room.",
+    "a": [
+     "Can we book another room?",
+     "Can I have another room?"
+    ]
+   }
+  },
+  {
+   "title": "One More Question",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "You can book this room.",
+     "img": "c4-p01-5a666751",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is there a bed?",
+     "img": "c4-p02-2112188a",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, a big bed.",
+     "img": "c4-p03-9b4df51b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your bag is upstairs.",
+     "img": "c4-p04-c8876a1b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Thank you for your help.",
+     "img": "c4-p05-2c70d505",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Who has the old bell?",
+     "img": "c4-p06-cccb35be",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It is on the desk.",
+     "img": "c4-p07-4e458456",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Please keep that door closed.",
+     "img": "c4-p08-414c3360",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is something wrong?",
+     "img": "c4-p09-652b4822",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Please wait until breakfast.",
+     "img": "c4-p10-04eb2e03",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The bell has a flower.",
+     "img": "c4-p11-3aa66bc5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Why is it in your room?",
+     "img": "c4-p12-ba828d0e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "room",
+    "book",
+    "bed",
+    "bag",
+    "help",
+    "desk",
+    "door",
+    "wrong",
+    "wait",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "Who gets another room?",
+     "options": [
+      "Emma",
+      "James",
+      "Victor"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"James\"."
+    },
+    {
+     "q": "Who asks about the bell?",
+     "options": [
+      "Leo",
+      "Olivia",
+      "Victor"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "What is on the bell?",
+     "options": [
+      "A flower",
+      "A bird",
+      "A star"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The bell has a flower.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Thank someone for help.",
+    "a": [
+     "Thank you for your help.",
+     "Thanks for your help."
+    ]
+   }
+  }
+ ]
+}

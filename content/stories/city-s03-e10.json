@@ -1,0 +1,556 @@
+{
+ "id": "city-s03-e10",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 10,
+ "level": "B1",
+ "title": "The Hidden Folder",
+ "summary": "A hidden folder reveals the history of the guest tradition and why it was forgotten.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-988f04a7",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Victor": "carlos",
+  "James": "carlos",
+  "Olivia": "ama",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Closed Folder",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could you explain why you have our key card?",
+     "img": "c1-p01-9960fabc",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I need permission to show you the rest.",
+     "img": "c1-p02-851c7678",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is there evidence of another reservation?",
+     "img": "c1-p03-e6782888",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We should investigate this with Olivia.",
+     "img": "c1-p04-0b2b4128",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Let me confirm which card belongs to you.",
+     "img": "c1-p05-6c10656b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could someone duplicate a card by mistake?",
+     "img": "c1-p06-0f244305",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The manager gave me permission to check the archive.",
+     "img": "c1-p07-60285b09",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you explain what the archive contains?",
+     "img": "c1-p08-9d169426",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Mostly old reservations from before the migration.",
+     "img": "c1-p09-a5677ce5",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I must apologize for keeping this folder hidden.",
+     "img": "c1-p10-766de7f9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Does this evidence connect to the sunflower club?",
+     "img": "c1-p11-df49ccf7",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Look, this original card has the same design.",
+     "img": "c1-p12-2ae45f7a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "explain",
+    "permission",
+    "evidence",
+    "investigate",
+    "confirm",
+    "duplicate",
+    "mistake",
+    "archive",
+    "migration",
+    "apologize"
+   ],
+   "quiz": [
+    {
+     "q": "What is hidden in the folder?",
+     "options": [
+      "A bus ticket",
+      "A matching key card",
+      "A cake"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A matching key card\"."
+    },
+    {
+     "q": "Who checks the archive?",
+     "options": [
+      "Nora",
+      "Leo",
+      "Olivia"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Olivia\"."
+    },
+    {
+     "q": "What emblem is on the old card?",
+     "options": [
+      "A sunflower",
+      "A moon",
+      "A fish"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A sunflower\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What matches on both cards?"
+   },
+   "say": {
+    "q": "Ask politely why a booking is duplicated.",
+    "a": [
+     "Could you explain why my booking appears twice?",
+     "Can you tell me why there are two reservations?"
+    ]
+   }
+  },
+  {
+   "title": "The Test Reservation",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "We can investigate the booking history on this computer.",
+     "img": "c2-p01-c1f9f444",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you confirm the dates of both bookings?",
+     "img": "c2-p02-b3ace378",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "One came from an old test account.",
+     "img": "c2-p03-d77d4808",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why did the system duplicate that reservation?",
+     "img": "c2-p04-23ab42c3",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The migration brought an inactive booking back.",
+     "img": "c2-p05-418b1909",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I asked them to restore the club's records.",
+     "img": "c2-p06-2c3e90a2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It turned out that nobody intended this mistake.",
+     "img": "c2-p07-10bc7c5a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "If we had the original record, we could compare them.",
+     "img": "c2-p08-306e948d",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll make a copy for our investigation.",
+     "img": "c2-p09-5d34d04c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I used that account to test our welcome ceremony.",
+     "img": "c2-p10-20051a66",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This evidence finally connects the bell and the booking.",
+     "img": "c2-p11-d27d3b8c",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "But we still need to resolve the active reservation.",
+     "img": "c2-p12-728bb48e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "investigate",
+    "confirm",
+    "account",
+    "duplicate",
+    "migration",
+    "mistake",
+    "evidence",
+    "resolve"
+   ],
+   "quiz": [
+    {
+     "q": "What caused the old booking to return?",
+     "options": [
+      "A lost key",
+      "A late bus",
+      "A software migration"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A software migration\"."
+    },
+    {
+     "q": "What was the old account used for?",
+     "options": [
+      "Testing the welcome ceremony",
+      "Ordering breakfast",
+      "Buying flowers"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Testing the welcome ceremony\"."
+    },
+    {
+     "q": "What still needs fixing?",
+     "options": [
+      "The photograph",
+      "The active reservation",
+      "The garden gate"
+     ],
+     "answer": 1,
+     "explain": "Olivia says, \"But we still need to resolve the active reservation.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Which object links the booking to the club?"
+   },
+   "say": {
+    "q": "Explain the cause of a booking error.",
+    "a": [
+     "It turned out that an old booking returned.",
+     "The migration restored an inactive reservation."
+    ]
+   }
+  },
+  {
+   "title": "One Real Booking",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "We should have checked every account before reopening bookings.",
+     "img": "c3-p01-38a4ca26",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You don't need to apologize for everything.",
+     "img": "c3-p02-30a12d3e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's resolve the duplicate booking before another guest arrives.",
+     "img": "c3-p03-154b3299",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I have permission to close the old test booking.",
+     "img": "c3-p04-854ffd54",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Please confirm that the real reservation stays active.",
+     "img": "c3-p05-0f36e65b",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll investigate any other bookings from the migration.",
+     "img": "c3-p06-11526255",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should keep the archive separate from live reservations.",
+     "img": "c3-p07-8bc0b086",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That would prevent another mistake like ours.",
+     "img": "c3-p08-e62692c2",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The test booking is now closed.",
+     "img": "c3-p09-a85ce213",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Let me explain why the club matters so much.",
+     "img": "c3-p10-0b54d882",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "These people look like they were close friends.",
+     "img": "c3-p11-cc2f2303",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We always rang the bell when someone returned.",
+     "img": "c3-p12-87821fc9",
+     "h": 810
+    }
+   ],
+   "words": [
+    "account",
+    "apologize",
+    "duplicate",
+    "resolve",
+    "permission",
+    "confirm",
+    "migration",
+    "investigate",
+    "archive",
+    "mistake",
+    "explain"
+   ],
+   "quiz": [
+    {
+     "q": "Which booking does Olivia close?",
+     "options": [
+      "The old test booking",
+      "The real reservation",
+      "Both bookings"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"I have permission to close the old test booking.\""
+    },
+    {
+     "q": "What should stay separate?",
+     "options": [
+      "Tea and coffee",
+      "Archived and live reservations",
+      "Chairs and tables"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Archived and live reservations\"."
+    },
+    {
+     "q": "When did the club ring the bell?",
+     "options": [
+      "At breakfast",
+      "At midnight",
+      "When someone returned"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"We always rang the bell when someone returned.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "How many active booking blocks remain?"
+   },
+   "say": {
+    "q": "Suggest how to prevent another error.",
+    "a": [
+     "We should check the old records first.",
+     "We should keep test bookings separate."
+    ]
+   }
+  },
+  {
+   "title": "The Empty Stand",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "I wanted to bring everyone together again.",
+     "img": "c4-p01-ebcc2ed3",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "You could have told me about your plan.",
+     "img": "c4-p02-0581ecad",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I wanted the reunion to be a surprise.",
+     "img": "c4-p03-2945f5b0",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "You can apologize by helping me move those chairs.",
+     "img": "c4-p04-0ef47e82",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I think we can resolve that problem too.",
+     "img": "c4-p05-4bc8d1ff",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the empty chair still for your sister?",
+     "img": "c4-p06-c76dfd7a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, but I haven't heard from her yet.",
+     "img": "c4-p07-2e613ed5",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The invitation went out with the others.",
+     "img": "c4-p08-c929fcc7",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I hope she remembers our little ceremony.",
+     "img": "c4-p09-51d33547",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The ballroom is ready for us to decorate.",
+     "img": "c4-p10-b86298d7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Then why is the bell stand empty?",
+     "img": "c4-p11-7365e214",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, where did we leave the bell?",
+     "img": "c4-p12-73052542",
+     "h": 810
+    }
+   ],
+   "words": [
+    "apologize",
+    "resolve"
+   ],
+   "quiz": [
+    {
+     "q": "Who is the empty chair for?",
+     "options": [
+      "James",
+      "Nora’s sister",
+      "Olivia"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Nora’s sister\"."
+    },
+    {
+     "q": "What does Olivia bring?",
+     "options": [
+      "A cake",
+      "A jacket",
+      "Golden ribbons"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Golden ribbons\"."
+    },
+    {
+     "q": "What is missing from the stand?",
+     "options": [
+      "The bell",
+      "A key card",
+      "A photograph"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Then why is the bell stand empty?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is missing from the stand?"
+   },
+   "say": {
+    "q": "Offer help preparing a reunion.",
+    "a": [
+     "I can help arrange the chairs.",
+     "Would you like me to decorate the ballroom?"
+    ]
+   }
+  }
+ ]
+}
