@@ -21,7 +21,10 @@ const cards = S.series.flatMap(s => s.items).map(it => { const r = lex.get(it.ke
 const SL = fs.existsSync(ROOT + 'content/say-native/slang.json') ? JSON.parse(fs.readFileSync(ROOT + 'content/say-native/slang.json', 'utf8')).items : [];
 const seenK = new Set(cards.map(x => x.k));
 const items = [...cards, ...SL.filter(it => !seenK.has(it.key.toLowerCase())).map(it => ({ k: it.key.toLowerCase(), w: it.key, pos: it.pos, def: `${it.mean} (${it.def}) – informal slang`, ex: it.example.text }))];
-const score = (r, k) => +((r && r.out && r.out[k]) ?? 0);
+// 14/12: giám khảo Llama 3.3 trả điểm dạng {"score":4} / "4/5" / "5 – tự nhiên" → +x = NaN → bản dịch tốt bị loại mãi (hi "ratio'd" kẹt từ 11/12, job đỏ vì "không giữ được gì"). Đọc số một cách chịu lỗi dạng; KHÔNG đổi ngưỡng (≥ 4 cả hai giám khảo).
+const num = v => { if (v == null) return 0; if (typeof v === 'number') return v; if (typeof v === 'object') return num(v.score ?? v.rating ?? v.s ?? v.value ?? 0); const m = String(v).match(/\d+(?:\.\d+)?/); return m ? +m[0] : 0; };
+const nk = x => String(x).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+const score = (r, k) => { const o = r && r.out; if (!o || typeof o !== 'object') return 0; let v = o[k]; if (v === undefined) { const h = Object.keys(o).find(x => nk(x) === nk(k)); v = h === undefined ? undefined : o[h]; } const n = num(v); if (v !== undefined && typeof v !== 'number') console.log(`  · giám khảo ${r.model} trả điểm dạng ${JSON.stringify(v).slice(0, 60)} → ${n}`); return n; };
 // time budget (job timeout 40 min): stop cleanly before it and save after every language – a cancelled job used to lose every judged line (run 45029502257)
 const T0 = Date.now(), MAX_MS = +arg('--max-min', 32) * 60e3, late = () => Date.now() - T0 > MAX_MS;
 const sortOut = O => Object.fromEntries(Object.keys(O).sort().map(k => [k, Object.fromEntries(LANGS.filter(l => O[k][l]).map(l => [l, O[k][l]]))]));
@@ -30,6 +33,7 @@ let kept = 0, empty = 0;
 const HINT = ' | Previous rendering REJECTED by native reviewers – do NOT repeat: %s. Give a different natural native-speaker rendering (a short natural paraphrase if there is no equivalent; in a sentence keep the English slang term in parentheses after the native equivalent, fully grammatical).';
 const withAvoid = (x, lang) => { const r = REJ[lang + '|' + x.k]; return r && r.length ? { ...x, def: (x.def || '').slice(0, 100) + HINT.replace('%s', r.slice(-2).join(' / ').slice(0, 70)), odef: x.def } : x; };   // gửi qua `def` (lexai đã triển khai bỏ trường lạ)
 const unAvoid = x => (x.odef !== undefined ? { ...x, def: x.odef, odef: undefined } : x);
+const SEED = fs.existsSync(ROOT + 'content/say-native/seed.json') ? JSON.parse(fs.readFileSync(ROOT + 'content/say-native/seed.json', 'utf8')) : {};   // k → lang → bản viết tay (chuỗi hoặc mảng)
 const REJ = {};   // 'lang|k' → bản dịch đã bị loại trong lượt này (gửi lại làm avoid)
 // --lines N: Slang Card L1 clips (gen.py --slang-l1) also show the hook + the example in the page language. The first N slang episodes of the batch
 // (auto.json t2s_* order) get both lines translated into all 14 languages (vi included – the card's vi is only the gloss), sense-locked by the card,
@@ -37,6 +41,15 @@ const REJ = {};   // 'lang|k' → bản dịch đã bị loại trong lượt n�
 const NL = +arg('--lines', 0), LF = ROOT + 'content/say-native/slang-lines.json', LN = fs.existsSync(LF) ? JSON.parse(fs.readFileSync(LF, 'utf8')) : {};
 for (const lang of (process.argv.includes('--lines-only') ? [] : want)) {
   if (late()) { console.log(`meanings: time budget reached before ${lang} – the next run continues`); break; }
+  // 14/12: bản dịch viết tay (seed.json) cho ô mà máy dịch mãi không đạt – VẪN qua đúng 2 giám khảo, ngưỡng ≥ 4 cả hai (không bỏ qua cổng); trượt → để trống như cũ
+  for (const x of items.filter(x => !(M[x.k] && M[x.k][lang]) && SEED[x.k] && SEED[x.k][lang])) {
+    for (const tr of [].concat(SEED[x.k][lang])) {
+      if (M[x.k] && M[x.k][lang]) break;
+      const { a, b } = await AI.judgePair({ mode: 'judge', lang, items: [{ ...x, tr }] }), ok = score(a, x.k) >= 4 && score(b, x.k) >= 4;
+      if (ok) { (M[x.k] = M[x.k] || {})[lang] = tr; kept++; }
+      console.log(`${lang} ${ok ? '✓' : '✗'} ${x.w} → ${tr} (seed)  [${a && a.model}:${score(a, x.k)} ${b && b.model}:${score(b, x.k)}]`);
+    }
+  }
   for (let round = 0; round < 3 && !late(); round++) {   // 3 vòng: từ vòng 2 gửi kèm các bản đã bị giám khảo loại (avoid) để dịch cách khác
     const todo = items.filter(x => REDO && round === 0 || !(M[x.k] && M[x.k][lang]));
     if (!todo.length) break;
