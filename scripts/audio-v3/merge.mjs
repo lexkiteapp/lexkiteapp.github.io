@@ -6,12 +6,12 @@ const A = process.argv.slice(2), si = A.indexOf('--src'), SRC = si >= 0 ? A[si +
 const res = Object.assign({}, ...files.filter(f => fs.existsSync(f)).map(f => JSON.parse(fs.readFileSync(f, 'utf8'))));
 const done = readS3(), fails = new Map((fs.existsSync(FAIL) ? fs.readFileSync(FAIL, 'utf8') : '').split('\n').slice(1).filter(Boolean).map(l => [l.split('\t')[0], l]));
 // Cổng THEO LÔ-TẦNG (chủ 14/12): mỗi tầng trong lượt này phải có TB WER ≤ LX_WER_AVG (0,03) và TB UTMOS ≥ LX_MOS_AVG (4,0) mới vào chỉ mục (app mới đổi giọng); trượt → giữ bản cũ, ghi sổ để thử lại.
-const WER_AVG = +(process.env.LX_WER_AVG || 0.03), MOS_AVG = +(process.env.LX_MOS_AVG || 4.0), agg = {};
-for (const v of Object.values(res)) { const m = /^ok\|([\d.]+)\|([\d.]+)\|(\d)$/.exec(String(v)); if (m) { const a = agg[m[3]] ||= { n: 0, mos: 0, wer: 0 }; a.n++; a.mos += +m[1]; a.wer += +m[2]; } }
+const WER_AVG = +(process.env.LX_WER_AVG || 0.03), MOS_AVG = +(process.env.LX_MOS_AVG || 4.0), agg = {};   // tầng 'M' = bản thu Muse (hồ sơ người, đã qua cổng từng clip ở scripts/muse/ingest.py) → không tính vào cổng TB-lô của TTS
+for (const v of Object.values(res)) { const m = /^ok\|([\d.]+)\|([\d.]+)\|(\d|M)$/.exec(String(v)); if (m && m[3] !== 'M') { const a = agg[m[3]] ||= { n: 0, mos: 0, wer: 0 }; a.n++; a.mos += +m[1]; a.wer += +m[2]; } }
 const hold = new Set(Object.entries(agg).filter(([, a]) => a.wer / a.n > WER_AVG || a.mos / a.n < MOS_AVG).map(([t]) => t));
 let ok = 0, bad = 0, held = 0;
 for (const [k, v] of Object.entries(res)) {
-  const m = /^ok\|[\d.]+\|[\d.]+\|(\d)$/.exec(String(v));
+  const m = /^ok\|[\d.]+\|[\d.]+\|(\d|M)$/.exec(String(v));
   if (m && hold.has(m[1])) { fails.set(k, `${k}\tlô tầng ${m[1]} trượt trung bình (WER ${(agg[m[1]].wer / agg[m[1]].n).toFixed(3)}, MOS ${(agg[m[1]].mos / agg[m[1]].n).toFixed(2)})`); held++; }
   else if ((v === 'ok' || m) && fs.existsSync(`${SRC}/${k}-s3.mp3`)) { done.add(k); fails.delete(k); ok++; }
   else if (String(v).startsWith('fail:')) { fails.set(k, `${k}\t${v.slice(5).replace(/[\t\n]+/g, ' ').slice(0, 120)}`); bad++; }

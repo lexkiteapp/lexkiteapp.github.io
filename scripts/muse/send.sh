@@ -4,7 +4,7 @@
 # Mỗi zip tên <lô>.zip chứa emma/*.mp3 + james/*.mp3; CSV <lô>.csv lấy từ $MUSE_CSV_DIR (mặc định: sinh lại bằng batches.mjs).
 set -euo pipefail
 [ $# -ge 1 ] || { echo "dùng: $0 lô1.zip [lô2.zip …]"; exit 1; }
-R=$(cd "$(dirname "$0")/../.." && pwd); W=$(mktemp -d); B="muse-in/$(date +%Y%m%d-%H%M%S)"
+R=$(cd "$(dirname "$0")/../.." && pwd); W=$(mktemp -d "${TMPDIR:-/tmp}/muse.XXXXXX"); B="muse-in/$(date +%Y%m%d-%H%M%S)"
 CD=${MUSE_CSV_DIR:-$W/csv}; [ -d "$CD" ] || (cd "$R" && node scripts/muse/batches.mjs --out "$CD" >/dev/null)
 mkdir -p "$W/s/emma" "$W/s/james" "$W/s/csv"
 for z in "$@"; do n=$(basename "$z" .zip); unzip -qo "$z" -d "$W/s"; cp "$CD/$n.csv" "$W/s/csv/" || { echo "thiếu CSV $n.csv"; exit 1; }; done

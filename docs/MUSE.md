@@ -18,3 +18,9 @@
 
 ## Nạp lô Muse trả về (một lệnh)
 `bash scripts/muse/send.sh ~/Downloads/F-loigiaovien-001.zip [~/Downloads/T0-001.zip …]` → giải nén, đẩy nhánh trung chuyển `muse-in/<giờ>`, dispatch `audio-v3.yml` (`muse_branch`, `muse_csv` trống = quét mọi `csv/*.csv` của nhánh). Nhiều zip = MỘT lần publish. ≤ ~1000 tệp/lần (cổng ASR+UTMOS CPU ≈ 2 s/tệp). Xong thì xoá nhánh `muse-in/*`. Muse làm tầng nào thì không chạy `tier` đó trên CI.
+
+## Hồ sơ cổng cho bản thu NGƯỜI (14/12, coordinator duyệt)
+Cổng TTS (UTMOS ≥ 3,5; TB-lô tầng WER ≤ 0,03 / UTMOS ≥ 4,0) **giữ nguyên cho TTS**. Bản Muse đi hồ sơ riêng (`av3lib.gate(human=True)`, `ingest.py`), vì UTMOS là thước TTS và vô nghĩa với clip < 1 s (lô F-001: 20 cảm thán "Great!" MOS 1,8–3,4 dù thu tốt):
+- **Bỏ**: UTMOS và cổng TB-lô (kết quả đánh dấu tầng `M`, `merge.mjs` không tính). **Thay bằng kiểm khách quan từng clip**: độ to **chuẩn hoá về −16 LUFS ±0,6 (nén nhẹ + limiter đỉnh) rồi mới đo** — chỉ loại khi sau chuẩn hoá vẫn lệch; clipping; nhiễu nền (SNR lời/nền ≥ 25 dB); độ dài 0,2–15 s; lặng mép ≤ 0,35 s; nghỉ giữa câu ≤ 0,8 s; tốc độ chữ/giây; **WER ≤ 10 % giữ hard**.
+- **WER trượt**: nếu toàn chữ cái rời → đánh vần → thu lại. Còn lại chạy ASR thứ hai (Whisper medium.en) + so dạng nói (số, ký hiệu, viết tắt như LA-10C): khớp → qua, ghi lý do trong `muse-report.json` mục `asr2`; không khớp → mục `rerecord` (id + câu chữ + nghe được) để owner thu lại (Muse thu nhanh, rẻ hơn hạ chuẩn).
+- Clip trượt không vào chỉ mục (app giữ giọng cũ). Báo cáo `rerecord` in cuối log `publish` (dòng `THU LẠI`).
