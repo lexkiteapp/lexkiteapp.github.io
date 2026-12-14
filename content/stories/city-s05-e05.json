@@ -1,0 +1,558 @@
+{
+ "id": "city-s05-e05",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 5,
+ "level": "A2",
+ "title": "Across the River",
+ "summary": "At a bus stop by the river, the friends go the wrong way and ask for clear directions.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-6fbeab5d",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Wrong Direction",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this the right direction for the market?",
+     "img": "c1-p01-e65e3905",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The route on this map crosses the river.",
+     "img": "c1-p02-26977b14",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can cross the bridge on that bus.",
+     "img": "c1-p03-1707348b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Wait! That bus goes in the opposite direction.",
+     "img": "c1-p04-da11fb2c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "How can you tell which direction it goes?",
+     "img": "c1-p05-b2f33ded",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Look at the arrow on the opposite shelter.",
+     "img": "c1-p06-30986a57",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "So we need to cross the road first.",
+     "img": "c1-p07-627bee5b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I nearly paid the fare for a tour of nowhere.",
+     "img": "c1-p08-821112d9",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "The fare is the same on either bus.",
+     "img": "c1-p09-fa08e81b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Does this route stop near the market?",
+     "img": "c1-p10-a89de1d2",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, the market is just beyond the bridge.",
+     "img": "c1-p11-999a21c4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Oh no, our bus is already coming!",
+     "img": "c1-p12-e00d5c99",
+     "h": 720
+    }
+   ],
+   "words": [
+    "direction",
+    "market",
+    "river",
+    "route",
+    "cross",
+    "bridge",
+    "opposite",
+    "fare",
+    "beyond",
+    "arrow",
+    "shelter"
+   ],
+   "quiz": [
+    {
+     "q": "Which way is the first bus going?",
+     "options": [
+      "The right way",
+      "The opposite direction",
+      "Across the market"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Wait! That bus goes in the opposite direction.\""
+    },
+    {
+     "q": "Who stops Emma?",
+     "options": [
+      "Leo",
+      "Maya",
+      "Olivia"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What is on the token?",
+     "options": [
+      "A flower",
+      "A train",
+      "A red bus"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A red bus\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What picture is on the brass token?"
+   },
+   "say": {
+    "q": "Ask whether a bus goes to the market.",
+    "a": [
+     "Does this bus go to the market?",
+     "Does this route stop near the market?"
+    ]
+   }
+  },
+  {
+   "title": "A Ride Across London",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We must wait until we can cross safely.",
+     "img": "c2-p01-a404ee53",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "The next bus follows the same route.",
+     "img": "c2-p02-94ed30c3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "How long does the journey take?",
+     "img": "c2-p03-d1a4c742",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "The journey takes about twenty minutes.",
+     "img": "c2-p04-94921c15",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I pay the fare with this card?",
+     "img": "c2-p05-8229a0b7",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Ask the driver before you get on.",
+     "img": "c2-p06-aab94158",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The driver is waiting for us.",
+     "img": "c2-p07-913350f6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Every passenger needs to pay, right?",
+     "img": "c2-p08-3528c929",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, each passenger needs a valid ticket.",
+     "img": "c2-p09-a613a07a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I'm finally a passenger going somewhere useful.",
+     "img": "c2-p10-7fcef065",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This bridge looks beautiful from here.",
+     "img": "c2-p11-f7f072a8",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait, why are we leaving the river behind?",
+     "img": "c2-p12-7966b665",
+     "h": 810
+    }
+   ],
+   "words": [
+    "cross",
+    "route",
+    "journey",
+    "fare",
+    "driver",
+    "passenger",
+    "bridge",
+    "river",
+    "valid"
+   ],
+   "quiz": [
+    {
+     "q": "Why do they wait?",
+     "options": [
+      "To cross safely",
+      "To buy food",
+      "To find a wallet"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"We must wait until we can cross safely.\""
+    },
+    {
+     "q": "How long is the journey?",
+     "options": [
+      "Five minutes",
+      "Twenty minutes",
+      "Two hours"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"The journey takes about twenty minutes.\""
+    },
+    {
+     "q": "What worries James?",
+     "options": [
+      "The fare",
+      "His seat",
+      "The bus leaving the river"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The bus leaving the river\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What is Emma holding?"
+   },
+   "say": {
+    "q": "Ask about journey time.",
+    "a": [
+     "How long does the journey take?",
+     "How long is the journey?"
+    ]
+   }
+  },
+  {
+   "title": "The Riverside Market",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "The driver takes this route around the roadworks.",
+     "img": "c3-p01-c150b426",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "So our journey isn't going in the wrong direction?",
+     "img": "c3-p02-aed2bf3c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No, we'll cross the river at the next bridge.",
+     "img": "c3-p03-aabdc5ef",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There's another bridge in the opposite direction.",
+     "img": "c3-p04-e1a62e09",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, the river is right below us now.",
+     "img": "c3-p05-e2c3318b",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Our stop is beside the market entrance.",
+     "img": "c3-p06-b80e57b4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That stall has a blue umbrella!",
+     "img": "c3-p07-e1664d43",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's get off before we miss the stop.",
+     "img": "c3-p08-b2326146",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "The driver has opened the rear door.",
+     "img": "c3-p09-0f88a07b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That was quite a journey for one little token.",
+     "img": "c3-p10-7d2f6008",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Which stall did you see from the bus?",
+     "img": "c3-p11-9fa1e6a2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The stall opposite the flower stand.",
+     "img": "c3-p12-38900632",
+     "h": 810
+    }
+   ],
+   "words": [
+    "driver",
+    "route",
+    "direction",
+    "journey",
+    "cross",
+    "bridge",
+    "river",
+    "opposite",
+    "market",
+    "stall",
+    "beside",
+    "rear"
+   ],
+   "quiz": [
+    {
+     "q": "Why does the bus turn?",
+     "options": [
+      "Roadworks",
+      "A lost passenger",
+      "A broken door"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Roadworks\"."
+    },
+    {
+     "q": "What does James spot?",
+     "options": [
+      "A red coat",
+      "A blue umbrella",
+      "A yellow suitcase"
+     ],
+     "answer": 1,
+     "explain": "James says, \"That stall has a blue umbrella!\""
+    },
+    {
+     "q": "Where do they get off?",
+     "options": [
+      "The airport",
+      "The hotel",
+      "The market"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The market\"."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What color is the umbrella?"
+   },
+   "say": {
+    "q": "Ask where to get off.",
+    "a": [
+     "Where should we get off?",
+     "Which stop is near the market?"
+    ]
+   }
+  },
+  {
+   "title": "A Familiar Umbrella",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This umbrella is exactly like the picture.",
+     "img": "c4-p01-34cd6753",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "But the stall is closed for lunch.",
+     "img": "c4-p02-61049fbb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We came all this way for an empty chair.",
+     "img": "c4-p03-80f59860",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look closely at the handle of that umbrella.",
+     "img": "c4-p04-a06ffba5",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "There's a little brass bus hanging from it.",
+     "img": "c4-p05-fc977172",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "It matches the token from the office.",
+     "img": "c4-p06-52d12f24",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Maybe the owner knows where our wallet went.",
+     "img": "c4-p07-ffa790f4",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Let's wait here until the owner comes back.",
+     "img": "c4-p08-1c7f3bd7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "At least we can eat something while we wait.",
+     "img": "c4-p09-17778193",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Someone has left a bag behind the counter.",
+     "img": "c4-p10-62270c1c",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Don't touch it; we should ask the owner.",
+     "img": "c4-p11-be91b799",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look, someone is unlocking the stall!",
+     "img": "c4-p12-85dc4ce6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "stall",
+    "handle",
+    "counter"
+   ],
+   "quiz": [
+    {
+     "q": "Why is the stall closed?",
+     "options": [
+      "For lunch",
+      "For repairs",
+      "For winter"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"But the stall is closed for lunch.\""
+    },
+    {
+     "q": "What hangs from the umbrella?",
+     "options": [
+      "A key",
+      "A brass bus",
+      "A flower"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"There's a little brass bus hanging from it.\""
+    },
+    {
+     "q": "What happens at the end?",
+     "options": [
+      "They find the wallet",
+      "They go home",
+      "Someone unlocks the stall"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Someone unlocks the stall\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What hangs from the umbrella handle?"
+   },
+   "say": {
+    "q": "Ask when the stall opens.",
+    "a": [
+     "When does the stall open?",
+     "What time does the stall open?"
+    ]
+   }
+  }
+ ]
+}

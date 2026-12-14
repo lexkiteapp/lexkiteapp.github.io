@@ -1,0 +1,553 @@
+{
+ "id": "city-s05-e06",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 6,
+ "level": "A2",
+ "title": "The Market Stall",
+ "summary": "At a busy market, Emma and James look for the owner of a blue umbrella.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-9bdae655",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Seller": "carlos",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Owner Returns",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Are you the owner of this umbrella?",
+     "img": "c1-p01-0f2324b7",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "Yes, but its handle is broken.",
+     "img": "c1-p02-e72367c5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you repair it here?",
+     "img": "c1-p03-d149257f",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "No, a repair shop does that for me.",
+     "img": "c1-p04-798bac9d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did you buy that little bus charm?",
+     "img": "c1-p05-bb7db766",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "The previous owner gave it to me.",
+     "img": "c1-p06-24074c03",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Do you sell umbrellas too?",
+     "img": "c1-p07-a6b1046b",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "I sell them when the weather changes.",
+     "img": "c1-p08-38beef8c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "What is the price of this small one?",
+     "img": "c1-p09-6c4beef7",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "Five pounds, but I only take cash.",
+     "img": "c1-p10-2484684b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our cash is in a missing wallet.",
+     "img": "c1-p11-8d3ca88c",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "Wait, did you lose a brown wallet?",
+     "img": "c1-p12-747416dd",
+     "h": 720
+    }
+   ],
+   "words": [
+    "owner",
+    "handle",
+    "repair",
+    "shop",
+    "buy",
+    "sell",
+    "price",
+    "cash",
+    "charm"
+   ],
+   "quiz": [
+    {
+     "q": "What is broken?",
+     "options": [
+      "The umbrella handle",
+      "The counter",
+      "The token"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The umbrella handle\"."
+    },
+    {
+     "q": "What does the seller accept?",
+     "options": [
+      "Cards",
+      "Cash",
+      "Tickets"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Cash\"."
+    },
+    {
+     "q": "What does he ask about?",
+     "options": [
+      "A suitcase",
+      "A passport",
+      "A brown wallet"
+     ],
+     "answer": 2,
+     "explain": "Seller says, \"Wait, did you lose a brown wallet?\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "What part is cracked?"
+   },
+   "say": {
+    "q": "Ask the price of an umbrella.",
+    "a": [
+     "What is the price of this umbrella?",
+     "How much is this umbrella?"
+    ]
+   }
+  },
+  {
+   "title": "A Bag of Surprises",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Yes! Is that bag yours?",
+     "img": "c2-p01-6f0d8fb7",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "The owner left it here this morning.",
+     "img": "c2-p02-ba98dc40",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could you check the bag, please?",
+     "img": "c2-p03-c4a7f6eb",
+     "h": 810
+    },
+    {
+     "who": "Seller",
+     "text": "It's full of broken umbrella parts.",
+     "img": "c2-p04-3cd4f4b6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That handle looks like a banana.",
+     "img": "c2-p05-b16952d8",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Please don't buy me a banana umbrella.",
+     "img": "c2-p06-46910493",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "I need a receipt before I return anything.",
+     "img": "c2-p07-6b7a2fd3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Do you have a receipt for the blue umbrella?",
+     "img": "c2-p08-a0d85a34",
+     "h": 810
+    },
+    {
+     "who": "Seller",
+     "text": "The repair receipt should be in this box.",
+     "img": "c2-p09-2e783d2a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is there an address on it?",
+     "img": "c2-p10-3883724b",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "Yes, but this receipt belongs to another customer.",
+     "img": "c2-p11-4a774a6c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, there's a blue one underneath!",
+     "img": "c2-p12-85d19cc0",
+     "h": 720
+    }
+   ],
+   "words": [
+    "owner",
+    "handle",
+    "buy",
+    "receipt",
+    "repair",
+    "address",
+    "underneath"
+   ],
+   "quiz": [
+    {
+     "q": "What is inside the bag?",
+     "options": [
+      "Money",
+      "Umbrella parts",
+      "Books"
+     ],
+     "answer": 1,
+     "explain": "Seller says, \"It's full of broken umbrella parts.\""
+    },
+    {
+     "q": "What does the yellow handle resemble?",
+     "options": [
+      "A banana",
+      "A bus",
+      "A flower"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"That handle looks like a banana.\""
+    },
+    {
+     "q": "What is under the first receipt?",
+     "options": [
+      "A coin",
+      "A key",
+      "A blue umbrella picture"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A blue umbrella picture\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What color is the umbrella picture?"
+   },
+   "say": {
+    "q": "Ask to check a bag.",
+    "a": [
+     "Could you check the bag, please?",
+     "Can you check the bag?"
+    ]
+   }
+  },
+  {
+   "title": "The Blue Receipt",
+   "sentences": [
+    {
+     "who": "Seller",
+     "text": "Here is the receipt for the blue umbrella.",
+     "img": "c3-p01-7fc9c17a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Does the address match our map?",
+     "img": "c3-p02-89ff2aa7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The shop is near the old clock tower.",
+     "img": "c3-p03-a92266fc",
+     "h": 810
+    },
+    {
+     "who": "Seller",
+     "text": "You can buy a new handle there too.",
+     "img": "c3-p04-1d0c27f0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did the owner leave anything else?",
+     "img": "c3-p05-3211cf30",
+     "h": 810
+    },
+    {
+     "who": "Seller",
+     "text": "He found something during his airport shuttle journey.",
+     "img": "c3-p06-d89c7494",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Was it a wallet or a suitcase?",
+     "img": "c3-p07-39913c69",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "I don't know; ask him at the shop.",
+     "img": "c3-p08-5bff924b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we take a photo of the address?",
+     "img": "c3-p09-11758170",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "Of course, and keep this copy.",
+     "img": "c3-p10-f3b95bee",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "What's the price of that umbrella?",
+     "img": "c3-p11-13e3b41d",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "Same price, but you can borrow it today.",
+     "img": "c3-p12-0fade731",
+     "h": 720
+    }
+   ],
+   "words": [
+    "receipt",
+    "address",
+    "shop",
+    "buy",
+    "handle",
+    "owner",
+    "price"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the shop?",
+     "options": [
+      "Near the airport",
+      "Near the clock tower",
+      "Near the hotel"
+     ],
+     "answer": 1,
+     "explain": "James says, \"The shop is near the old clock tower.\""
+    },
+    {
+     "q": "What does Emma photograph?",
+     "options": [
+      "The address",
+      "The seller",
+      "The bus"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The address\"."
+    },
+    {
+     "q": "What can they borrow?",
+     "options": [
+      "A bag",
+      "A phone",
+      "A yellow umbrella"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A yellow umbrella\"."
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What object marks the shop area on the map?"
+   },
+   "say": {
+    "q": "Ask to photograph an address.",
+    "a": [
+     "Can I take a photo of the address?",
+     "May I photograph the address?"
+    ]
+   }
+  },
+  {
+   "title": "A Dead Phone",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Thank you! We'll bring it back tomorrow.",
+     "img": "c4-p01-f691f0a4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I found some cash in my backpack.",
+     "img": "c4-p02-09e2f637",
+     "h": 810
+    },
+    {
+     "who": "Seller",
+     "text": "Keep your cash for the journey.",
+     "img": "c4-p03-eadab4df",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Do you have change for a ten-pound note?",
+     "img": "c4-p04-c0bbb419",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "No change today, but don't worry about it.",
+     "img": "c4-p05-04ee0b2f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Do you sell anything besides umbrellas?",
+     "img": "c4-p06-14e86b8b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The broken umbrella can wait here, right?",
+     "img": "c4-p07-d02a174f",
+     "h": 720
+    },
+    {
+     "who": "Seller",
+     "text": "Yes, he will repair it when he returns.",
+     "img": "c4-p08-ae54c9f4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's change our route and find the shop.",
+     "img": "c4-p09-726c9028",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I'll call first to check the address.",
+     "img": "c4-p10-a256dd8c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Your screen just went black.",
+     "img": "c4-p11-f7b0cf82",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Oh no! How can we call him now?",
+     "img": "c4-p12-fe20b09e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "cash",
+    "change",
+    "sell",
+    "repair",
+    "shop",
+    "address",
+    "besides"
+   ],
+   "quiz": [
+    {
+     "q": "Where does James find cash?",
+     "options": [
+      "His backpack",
+      "The counter",
+      "His shoe"
+     ],
+     "answer": 0,
+     "explain": "James says, \"I found some cash in my backpack.\""
+    },
+    {
+     "q": "When will they return the umbrella?",
+     "options": [
+      "Tonight",
+      "Tomorrow",
+      "Next week"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Tomorrow\"."
+    },
+    {
+     "q": "What happens to the phone?",
+     "options": [
+      "It rings",
+      "It falls",
+      "The screen goes black"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The screen goes black\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What does the phone screen look like?"
+   },
+   "say": {
+    "q": "Ask for change.",
+    "a": [
+     "Do you have change for ten pounds?",
+     "Can you change this note?"
+    ]
+   }
+  }
+ ]
+}

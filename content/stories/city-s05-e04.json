@@ -1,0 +1,553 @@
+{
+ "id": "city-s05-e04",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 4,
+ "level": "A1",
+ "title": "The Missing Wallet",
+ "summary": "Emma and James search the lost property office for the missing wallet.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-c5b4e4bf",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Olivia": "ama",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Spoon for Breakfast",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is your wallet in the bag?",
+     "img": "c1-p01-14c0a83d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "No, my wallet is not here.",
+     "img": "c1-p02-bda0b8f4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Check your coat and your bag.",
+     "img": "c1-p03-d8fedbe9",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Here is a spoon, not money.",
+     "img": "c1-p04-3275cd09",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is your card in your pocket?",
+     "img": "c1-p05-6e1d9a54",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My card is in the wallet.",
+     "img": "c1-p06-e4d5360d",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The office is near the station.",
+     "img": "c1-p07-761dcf21",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we take this receipt?",
+     "img": "c1-p08-e61712e6",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, show the receipt there.",
+     "img": "c1-p09-b1cf52ba",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I need my money today.",
+     "img": "c1-p10-80a3c537",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can ask for help.",
+     "img": "c1-p11-40ff4b4c",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Wait, take this card too.",
+     "img": "c1-p12-f1efecbc",
+     "h": 720
+    }
+   ],
+   "words": [
+    "wallet",
+    "bag",
+    "money",
+    "card",
+    "office",
+    "receipt",
+    "help"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A spoon",
+      "A wallet",
+      "A coat"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A wallet\"."
+    },
+    {
+     "q": "What does James find?",
+     "options": [
+      "A spoon",
+      "A card",
+      "Money"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A spoon\"."
+    },
+    {
+     "q": "Where is the office?",
+     "options": [
+      "At the hotel",
+      "At the airport",
+      "Near the station"
+     ],
+     "answer": 2,
+     "explain": "Olivia says, \"The office is near the station.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What does James find in his pocket?"
+   },
+   "say": {
+    "q": "Ask where the office is.",
+    "a": [
+     "Where is the office?",
+     "Is the office near the station?"
+    ]
+   }
+  },
+  {
+   "title": "The Brown Case",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Is this the lost property office?",
+     "img": "c2-p01-b3ebb5d5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, let's ask inside.",
+     "img": "c2-p02-632ba64c",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Hello, what have you lost?",
+     "img": "c2-p03-8df3408d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I lost my brown wallet.",
+     "img": "c2-p04-7e44f79b",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "What is inside your wallet?",
+     "img": "c2-p05-bd5efeec",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "My money and a bank card.",
+     "img": "c2-p06-ba472efc",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Can I see your passport?",
+     "img": "c2-p07-318c21fe",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is my passport.",
+     "img": "c2-p08-42930bf6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Here is our receipt too.",
+     "img": "c2-p09-016f346c",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "I can check the box.",
+     "img": "c2-p10-64fbef97",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is that my wallet?",
+     "img": "c2-p11-f9b74052",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "No, that is a glasses case.",
+     "img": "c2-p12-3c5d50db",
+     "h": 720
+    }
+   ],
+   "words": [
+    "office",
+    "wallet",
+    "money",
+    "card",
+    "passport",
+    "receipt",
+    "box",
+    "property"
+   ],
+   "quiz": [
+    {
+     "q": "Who helps them?",
+     "options": [
+      "Leo",
+      "Olivia",
+      "Maya"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "What color is the wallet?",
+     "options": [
+      "Brown",
+      "Blue",
+      "Green"
+     ],
+     "answer": 0,
+     "explain": "James says, \"I lost my brown wallet.\""
+    },
+    {
+     "q": "What is in the case?",
+     "options": [
+      "Money",
+      "Glasses",
+      "A card"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"No, that is a glasses case.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is inside the brown case?"
+   },
+   "say": {
+    "q": "Describe a lost wallet.",
+    "a": [
+     "I lost my brown wallet.",
+     "My wallet is brown."
+    ]
+   }
+  },
+  {
+   "title": "The Driver’s Clue",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can we look in another box?",
+     "img": "c3-p01-35b308c6",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, this box is from a bus.",
+     "img": "c3-p02-81e7c9d2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is my name on that bag?",
+     "img": "c3-p03-26fd76a0",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "No, this bag is not yours.",
+     "img": "c3-p04-ec8d35b3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you check this number?",
+     "img": "c3-p05-e91b7883",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "The number is for a shuttle.",
+     "img": "c3-p06-5898905b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is my wallet on the shuttle?",
+     "img": "c3-p07-2540bbaf",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I can call the driver.",
+     "img": "c3-p08-e9b95c41",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please ask about the brown wallet.",
+     "img": "c3-p09-3ddb8112",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "The driver has a blue card.",
+     "img": "c3-p10-bb01d0fd",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is my passport name on it?",
+     "img": "c3-p11-748d291b",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "No, but it has an umbrella.",
+     "img": "c3-p12-6b352b26",
+     "h": 720
+    }
+   ],
+   "words": [
+    "box",
+    "bus",
+    "bag",
+    "number",
+    "wallet",
+    "card",
+    "passport",
+    "shuttle"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the second box from?",
+     "options": [
+      "A bus",
+      "A hotel",
+      "A train"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"Yes, this box is from a bus.\""
+    },
+    {
+     "q": "Who does Maya call?",
+     "options": [
+      "Olivia",
+      "The driver",
+      "Emma"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"I can call the driver.\""
+    },
+    {
+     "q": "What picture is on the card?",
+     "options": [
+      "A key",
+      "A star",
+      "An umbrella"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"An umbrella\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Which picture does Maya point at?"
+   },
+   "say": {
+    "q": "Ask someone to check a number.",
+    "a": [
+     "Can you check this number?",
+     "Please check this number."
+    ]
+   }
+  },
+  {
+   "title": "Across the River",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Look, the same blue umbrella!",
+     "img": "c4-p01-5cfef2cd",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "The driver has no wallet.",
+     "img": "c4-p02-9471d41e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can I leave my phone number?",
+     "img": "c4-p03-87710b8e",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, write your number here.",
+     "img": "c4-p04-b1ed98b6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we have the office phone number?",
+     "img": "c4-p05-4800fa2a",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Here is our office card.",
+     "img": "c4-p06-46d18a71",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Thank you for your help.",
+     "img": "c4-p07-045358de",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Look, the driver left this token.",
+     "img": "c4-p08-7d5585c6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is it for the red bus?",
+     "img": "c4-p09-0712bcc6",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, take the bus across the river.",
+     "img": "c4-p10-4bb8a020",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can we find help there?",
+     "img": "c4-p11-28032b07",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's go before the bus leaves.",
+     "img": "c4-p12-57cabbf5",
+     "h": 720
+    }
+   ],
+   "words": [
+    "wallet",
+    "number",
+    "office",
+    "card",
+    "help",
+    "bus"
+   ],
+   "quiz": [
+    {
+     "q": "What does James leave?",
+     "options": [
+      "His passport",
+      "His phone number",
+      "His wallet"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Can I leave my phone number?\""
+    },
+    {
+     "q": "What does Maya find?",
+     "options": [
+      "A brass token",
+      "A spoon",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A brass token\"."
+    },
+    {
+     "q": "Where should they go?",
+     "options": [
+      "To the hotel",
+      "To the airport",
+      "Across the river"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Yes, take the bus across the river.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What picture is on the token?"
+   },
+   "say": {
+    "q": "Ask for a phone number.",
+    "a": [
+     "Can I have your phone number?",
+     "What is your phone number?"
+    ]
+   }
+  }
+ ]
+}
