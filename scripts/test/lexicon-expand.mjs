@@ -228,7 +228,7 @@ if (REG.todo && Object.keys(REG.todo).length) console.log('⚠ lexicon-expand vi
 ok(!inflRe('demography').test('the demographers met') && inflRe('demography').test('Demography matters.') && inflRe('stop').test('stopped') && inflRe('bake').test('baking') && inflRe('happy').test('happier') && inflRe('peel').test('peels'), 'ví dụ: chỉ biến tố, không phái sinh');
 ok(arpaToIpa('L IH2 B ER0 EY1 SH AH0 N') === 'ˌlɪbəˈreɪʃn' && arpaToIpa('ER0 IH1 TH M AH0 T IH0 K') === 'əˈrɪθmətɪk' && arpaToIpa('P ER0 M IH1 T') === 'pərˈmɪt' && arpaToIpa('D IH0 F TH IH1 R IY0 AA0') === 'dɪfˈθɪriə' && arpaToIpa('S AH1 K Y AH0 L IH0 N T') === 'ˈsʌkjələnt', 'IPA Mỹ: ER0 trước nguyên âm nhấn; đuôi -ia /iə/, -lent /lənt/');
 { const J = fs.readFileSync(path.join(ROOT, 'scripts/lexicon/expand/job.mjs'), 'utf8'); ok(!/call\('lxex'/.test(J) && /exFail = 'ví dụ: không đủ 2 câu NGƯỜI VIẾT/.test(J), 'ví dụ chỉ từ nguồn người viết (pilot 4: AI gây 3/5 lỗi LÕI)'); }
-{ const J = fs.readFileSync(path.join(ROOT, 'scripts/lexicon/expand/job.mjs'), 'utf8'), P = fs.readFileSync(path.join(ROOT, 'functions/api/lexai.js'), 'utf8');
+{ const J = fs.readFileSync(path.join(ROOT, 'scripts/lexicon/expand/job.mjs'), 'utf8'), P = fs.readFileSync(path.join(ROOT, 'functions/api/_lexprompt.js'), 'utf8');
   ok(/e\._wk = /.test(J) && /wk: e\._wk/.test(J) && /use "wk" as the main model/.test(P) && /\.\.\.\(x\.wk \? \{ wk: cut\(x\.wk/.test(P), 'def: định nghĩa Wiktionary của nghĩa khoá vào lxdef/lxsrc'); }
 if (fail) { console.error(`✗ lexicon-expand: ${fail} lỗi`); process.exit(1); }
 console.log(`✓ lexicon-expand: cổng mục + dịch ngược + ${Object.keys(REG.consumers).length} việc hạ nguồn · ${pub.length} mục đã xuất`);
@@ -380,11 +380,11 @@ ok(sourceGap(gateEntry(Object.assign(g2(), { ipa: '' }))) && !sourceGap(gateEntr
     ok(y.fresh.yield === 0.2 && y.fresh.judged === 450 && y.retry.pass === 3 && y.retry.judged === 140, 'yieldSplit: sản lượng tách mục mới vs retry, bỏ mục hạ tầng/lỗ nguồn khỏi mẫu số'); } 
   { const Y2 = fs.readFileSync('.github/workflows/lexicon-expand.yml', 'utf8'); ok(/yy=\(r\.nFresh\|\|0\)>=50\?r\.yieldFresh:r\.yield/.test(Y2) && /low=py&&\(r\.n-inf\)>=50&&yy<py\/2/.test(Y2), 'workflow: cầu dao chuỗi đo yieldFresh (mục mới) khi ≥ 50 mục mới, ngưỡng nửa pilot giữ nguyên'); }
   ok(m && n && +n[1] * 14 / 60 <= +m[1] * 0.8, `N mặc định ${n && n[1]} × 14 s/từ vừa 80 % timeout ${m && m[1]} phút`); }
-// hạ tầng (30/10 lượt 41065198770): kho Gemini cạn → dừng ngay (không đốt 166 phút ra 2.175 mục hạ tầng); dispatch không đè LX_N
+// hạ tầng (30/10 lượt 41065198770, 14/12/2026 Gemini bỏ hẳn): kho AI cạn → cầu dao giữa lượt dừng NGAY (không đốt 166 phút ra 2.175 mục hạ tầng); dispatch không đè LX_N
 { const J = fs.readFileSync('scripts/lexicon/expand/job.mjs', 'utf8'), Y = fs.readFileSync('.github/workflows/lexicon-expand.yml', 'utf8'), P = fs.readFileSync('scripts/lib/ai-pool.mjs', 'utf8');
-  ok(/g\.live < g\.size \/ 4/.test(J) && /pr\.day \/ pr\.n >= 0\.75/.test(J) && /probeGem: !WORDS/.test(J) && /pool: 'low'/.test(J), 'job: dừng sớm khi kho Gemini cạn (khoá sống / thăm dò hạn mức ngày)');
+  ok(/stat\.lock\.infra >= pool\.length \/ 2/.test(J) && /pool: 'low'/.test(J) && !/probeGem|K\.gem|g\.live/.test(J) && !/GEMINI|lexai/i.test(Y.replace(/#.*$/gm, '')), 'job: dừng sớm khi kho AI cạn giữa lượt (khoá nghĩa thiếu giám khảo ≥ ½); không còn nhánh/khai báo Gemini');
   ok(/n: \{[^}]*default: '' \}/.test(Y), "workflow: input n mặc định '' (dùng LX_N)");
-  ok(/GEM_PAR = \d/.test(P) && /w >= 8/.test(P), 'ai-pool: xếp hàng Gemini + chờ khoá nghỉ theo phút'); }
+  ok(/w >= 8/.test(P) && !/GEM_PAR|R\.gem\b|R\.lexai|R\.studio/.test(P), 'ai-pool: chờ tuyến nghỉ theo phút (w >= 8); không còn tuyến gem/lexai/studio'); }
 // mục đã lưu (qa.trKeep): xét lại theo ngôn ngữ còn giữ – vẫn chặn bản dịch hỏng / ngôn ngữ ngoài trKeep (lô xuất đầu tiên 30/10 lộ lỗi cổng không lũy đẳng)
 { const pubE = loadExpand(); if (pubE.length) { const e0 = JSON.parse(JSON.stringify(pubE[0].e)), l = e0.qa.trKeep.find(x => e0.m[x]);
   ok(gateEntry(e0).ok, 'mục đã lưu qua lại cổng');

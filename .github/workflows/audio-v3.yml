@@ -15,6 +15,8 @@ on:
       limit: { description: 'Số câu mỗi shard', default: '120' }
       shards: { description: 'Trần số shard mỗi lượt (≤ 30; chạy song song ≤ 10)', default: '30' }
       rollback_tier: { description: 'Hoàn tác MỘT tầng (0–3): gỡ khỏi chỉ mục -s3, app về giọng cũ; trống = chạy sinh bình thường', default: '' }
+      muse_branch: { description: 'Nạp bản thu Muse: nhánh trung chuyển chứa emma|james/<id>.mp3 (docs/MUSE.md); trống = chạy sinh/hoàn tác bình thường', default: '' }
+      muse_csv: { description: 'CSV trong repo (vd docs/muse/lo-01.csv); trống = quét mọi *.csv trong nhánh trung chuyển (nhiều lô một lần)', default: '' }
       retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
 permissions:
   contents: read
@@ -23,7 +25,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   plan:
-    if: (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier == '') || (github.event_name == 'schedule' && vars.AUDIO_V3_AUTO == '1')
+    if: (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier == '' && github.event.inputs.muse_branch == '') || (github.event_name == 'schedule' && vars.AUDIO_V3_AUTO == '1')
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 10
     permissions: { contents: read, actions: read }   # shards.mjs đếm job đang chạy
@@ -95,19 +97,44 @@ jobs:
         with: { name: 'av3-${{ matrix.shard }}', path: .media-out/, retention-days: 3, include-hidden-files: true }
   publish:
     needs: [plan, gen]
-    if: always() && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
+    if: always() && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.muse_branch != '') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - if: github.event.inputs.rollback_tier == ''
+      - if: github.event.inputs.rollback_tier == '' && github.event.inputs.muse_branch == ''
         uses: actions/download-artifact@v4
         with: { pattern: 'av3-*', merge-multiple: true, path: .media-out }
       - if: github.event.inputs.rollback_tier == ''
         uses: ./.github/actions/setup-ffmpeg
+      - name: Muse – nhánh trung chuyển (repo công khai, không cần khoá)
+        if: github.event.inputs.muse_branch != ''
+        env: { BR: '${{ github.event.inputs.muse_branch }}', CSV: '${{ github.event.inputs.muse_csv }}' }
+        run: |
+          [[ "$BR" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "tên nhánh không hợp lệ"; exit 1; }
+          [ -z "$CSV" ] || [[ "$CSV" =~ ^docs/muse/[A-Za-z0-9_-]+\.csv$ ]] || { echo "CSV không hợp lệ"; exit 1; }
+          git fetch -q --depth 1 origin "$BR" && mkdir .muse-in && git archive FETCH_HEAD | tar -x -C .muse-in && ls .muse-in
+          if [ -n "$CSV" ]; then node scripts/muse/plan.mjs "$CSV"; else node scripts/muse/plan.mjs --scan .muse-in; fi
+      - if: github.event.inputs.muse_branch != ''
+        uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - if: github.event.inputs.muse_branch != ''
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: audio-v3-hf-muse-v1 }
+      - name: Muse – cài Whisper + UTMOS (CPU)
+        if: github.event.inputs.muse_branch != ''
+        timeout-minutes: 15
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
+      - name: Muse – nạp (cắt lặng · −16 LUFS · cổng chất lượng)
+        if: github.event.inputs.muse_branch != ''
+        timeout-minutes: 25
+        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub (UTMOS) gọi API GitHub
+        run: python3 scripts/muse/ingest.py --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res .media-out/.v3/res-muse.json
       - name: Kiểm độ to (−16 LUFS ±1 LU, đỉnh ≤ −1 dBTP) trước khi đẩy
         if: github.event.inputs.rollback_tier == ''
         timeout-minutes: 10

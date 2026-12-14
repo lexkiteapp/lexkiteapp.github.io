@@ -37,7 +37,7 @@ for (const c of SC) {
 }
 // ---------- 3) runChain: sai lược đồ → hết chuỗi → no-model (→ 429 busy → máy khách rơi về kịch bản) ----------
 { const mk = raw => ({ AI: { run: async () => ({ response: raw }) } });
-  const run = (raw, fit) => C.runChain(mk(raw), 'sys', 'x JSON: {"reply": string (…)}', { rp: true, use: { gemini: false, groq: false, wai: true }, allowWeak: true, fit }).then(r => r, e => e);
+  const run = (raw, fit) => C.runChain(mk(raw), 'sys', 'x JSON: {"reply": string (…)}', { rp: true, use: { wai: true }, allowWeak: true, fit }).then(r => r, e => e);
   const log = console.log; console.log = () => {};
   const bad = await run('{"reply":"You are role-playing a workplace English conversation"}', S.fitFor('rp', { lv: 'B1' }));
   const good = await run('{"reply":"Hello there","advance":true,"pronunciation_score":9}', S.fitFor('rp', { lv: 'B1' }));
@@ -55,7 +55,7 @@ for (const c of SC) {
 }
 { const ai = rd('functions/api/ai.js'), q = rd('functions/api/_quota.js'), rp = rd('web/js/roleplay.js');
   ok(/rp \? 'chat'/.test(ai) && /fit: fitFor\(pick\.task, body\.rp\)/.test(ai) && /if \(e\.message !== 'no-model'\) throw e;[\s\S]{0,300}q\.busy\(\)/.test(ai), 'ai.js: rp → hạn mức chat · fit gắn vào runChain · no-model → q.busy()');
-  ok(/chat:\s+\{ anon: \[10, 20\],\s+free: \[20, 60\],\s+ipx: 3,\s+store: 'd1',\s+providers: \['ai', 'gemini'\], cost: 8 \}/.test(q), '_quota.js: hạn mức chat không đổi (10/20 · 20/60 · ipx 3 · cost 8)');
+  ok(/chat:\s+\{ anon: \[10, 20\],\s+free: \[20, 60\],\s+ipx: 3,\s+store: 'd1',\s+providers: \['ai'\], cost: 25 \}/.test(q), '_quota.js: hạn mức chat không đổi (10/20 · 20/60 · ipx 3 · cost 25; Gemini đã bỏ 14/12)');
   ok(/r\.status === 429\) \{ UI\.quota\(j\); throw new Error\('QUOTA'\)/.test(rp) && /downgrade\(e\.message === 'QUOTA'/.test(rp) && /return scripted\(s, L, i, reply, retried\)/.test(rp), 'roleplay.js: 429 (kể cả busy) → hạ cấp về kịch bản soạn sẵn');
   ok(!/pronunciation_score|pronunc.*score/i.test(ai), 'ai.js không tự thêm điểm phát âm');
 }

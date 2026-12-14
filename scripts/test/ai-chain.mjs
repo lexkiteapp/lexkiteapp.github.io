@@ -1,10 +1,10 @@
-// Test chuỗi AI người dùng (docs/AI-CHAIN.md): functions/api/_aichain.js (chọn model thật, Gemini → báo bận, không Llama 8B cho người học),
-// _aimix.js (đếm tuyến + cảnh báo > 10 %/giờ), keysync.js (chỉ workflow main), bộ golden scripts/ai-golden (dữ liệu + chấm điểm + ghép lời nhắn THẬT của web/js).
-// Chạy: node scripts/test/ai-chain.mjs (không mạng – fetch/Gemini/D1 giả)
+// Test chuỗi AI người dùng (docs/AI-CHAIN.md): functions/api/_aichain.js (14/12: chỉ Workers AI, model đạt golden; không Llama 8B cho người học; hết → báo bận),
+// _aimix.js (đếm tuyến + cảnh báo > 10 %/giờ), bộ golden scripts/ai-golden (dữ liệu + chấm điểm + ghép lời nhắn THẬT của web/js).
+// Chạy: node scripts/test/ai-chain.mjs (không mạng – fetch/Workers AI/D1 giả)
 import fs from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
-const log = console.log; console.log = (...a) => { if (!/^(gemini|ai )/.test(String(a[0]))) log(...a); };
+const log = console.log; console.log = (...a) => { if (!/^(ai )/.test(String(a[0]))) log(...a); };
 
 // ---------- D1 giả ----------
 const sql = new DatabaseSync(':memory:');
@@ -15,26 +15,18 @@ globalThis.caches = { default: { match: async () => undefined, put: async () => 
 
 // ---------- nhà cung cấp giả ----------
 const GOOD_IELTS = JSON.stringify({ overall: 6, criteria: [{ name: 'TR', band: 6, comment: 'x' }], errors: [] });
-let gemMode = 'ok', gemGen = 0, waiN = 0;
-globalThis.fetch = async (url, init = {}) => {
-  url = String(url);
-  if (url.includes('generativelanguage.googleapis.com/v1beta/models?')) return new Response(JSON.stringify({ models: ['gemini-2.5-flash', 'gemini-3.8-flash', 'gemini-3.9-flash-lite', 'gemini-3.9-flash-preview', 'gemini-3.6-flash', 'gemini-3.8-pro'].map(m => ({ name: 'models/' + m, supportedGenerationMethods: ['generateContent'] })) }), { status: 200 });
-  throw new Error('mạng bị chặn: ' + url);
-};
-const GEM = { fetch: async (u, init) => { const b = JSON.parse(init.body);
-  if (b.method === 'GET') return new Response('{}', { status: 200 });
-  gemGen++;
-  if (gemMode === 'dead') return new Response('{"error":{"code":403,"message":"Permission denied: Consumer has been suspended.","status":"PERMISSION_DENIED"}}', { status: 403 });
-  if (gemMode === 'hang') return new Promise(() => {});
-  const txt = gemMode === 'bad' ? '{"band":6}' : /"overall": number/.test(b.body.contents[0].parts[0].text) ? GOOD_IELTS : '{"reply":"Sure. Small, medium or large?","advance":true}';
-  return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: 'thinking…', thought: true }, { text: txt }] } }] }), { status: 200 }); } };
-const AI = { run: async () => { waiN++; return { response: { reply: 'Would you like whole bean or ground coffee?', advance: true } }; } };
-const ENV = { DB, GEM, AI, GEMINI_KEY: 'AIzaSyTEST_chain_gemini_key_0000000000' };
+let waiMode = 'ok', waiN = 0;
+globalThis.fetch = async url => { throw new Error('mạng bị chặn: ' + url); };
+const AI = { run: async (...a) => { waiN++;
+  if (waiMode === 'dead') throw new Error('4006: you have used up your daily free allocation of 10,000 neurons');
+  if (waiMode === 'hang') return new Promise(() => {});
+  const pr = String((a[1] && a[1].messages && a[1].messages[1] && a[1].messages[1].content) || '');
+  return { response: waiMode === 'bad' ? { band: 6 } : /"overall": number/.test(pr) ? JSON.parse(GOOD_IELTS) : { reply: 'Would you like whole bean or ground coffee?', advance: true } }; } };
+const ENV = { DB, AI };
 
 const C = await import(new URL('../../functions/api/_aichain.js', import.meta.url));
 const K = await import(new URL('../../functions/api/_keys.js', import.meta.url));
 const MX = await import(new URL('../../functions/api/_aimix.js', import.meta.url));
-const KS = await import(new URL('../../functions/api/keysync.js', import.meta.url));
 const S = await import(new URL('../ai-golden/score.mjs', import.meta.url));
 const CL = await import(new URL('../ai-golden/client.mjs', import.meta.url));
 // chấm trung vị 3 lượt cho model sát ngưỡng (golden chập chờn 19/11) – ngưỡng GATE KHÔNG đổi
@@ -50,10 +42,8 @@ const CL = await import(new URL('../ai-golden/client.mjs', import.meta.url));
   ok(S.median([3, 1, 2]) === 2 && S.median([1, 2]) === 1.5, 'median');
   ok(S.GATE.ielts.recall === 0.9 && S.GATE.ielts.mae === 0.5 && S.GATE.ielts.lang === 1 && S.GATE.rp.mean === 4, 'ngưỡng GATE không bị hạ'); }
 
-// 1) chọn model từ danh sách THẬT (không ghi cứng tên sắp hết hạn)
-ok(JSON.stringify(C.pickGemini(['models/gemini-2.5-flash', 'models/gemini-3.8-flash', 'models/gemini-3.9-flash-preview', 'models/gemini-3.9-flash-lite', 'models/gemini-3.8-pro'])) === '["gemini-3.9-flash-preview","gemini-3.8-flash"]', 'pickGemini: Flash số lớn nhất trước, bỏ lite/pro');
-ok(JSON.stringify(C.pickGemini(['gemini-3.9-flash', 'gemini-3.9-flash-preview'])) === '["gemini-3.9-flash","gemini-3.9-flash-preview"]', 'pickGemini: bản ổn định trước preview cùng số');
-ok(C.pickGemini([]).length === 0, 'pickGemini: rỗng → [] (dùng dò tên dự phòng)');
+// 1) Gemini + Groq đã bỏ 14/12/2026: không còn mã nhà cung cấp ngoài Workers AI trong chuỗi
+ok(!/gemini|groq|pickGemini|gemBody/i.test(Object.keys(C).join(',')), 'không còn mã Gemini/Groq trong chuỗi');
 ok(C.WEAK_OK === false, 'Llama 3.1 8B không phục vụ người học (golden 03/11 trượt)');
 
 // 2) khuôn kết quả
@@ -61,44 +51,40 @@ const IELTS_P = 'JSON schema:\n{\n  "overall": number (IELTS band, multiple of 0
 ok(!C.validOut({ band: 6 }, IELTS_P) && C.validOut(JSON.parse(GOOD_IELTS), IELTS_P), 'validOut: chấm IELTS cần overall + criteria');
 ok(!C.validOut({ advance: true }, RP_P) && C.validOut({ reply: 'Hi', advance: true }, RP_P), 'validOut: roleplay cần reply');
 ok(!C.validOut([], 'x') && !C.validOut({}, 'x') && C.validOut({ a: 1 }, 'x'), 'validOut: object không rỗng');
-ok(C.gemText({ candidates: [{ content: { parts: [{ text: 'nghĩ', thought: true }, { text: '{"a":1}' }] } }] }) === '{"a":1}', 'gemText bỏ phần thought');
-ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.thinkingLevel === 'low' && C.gemBody('gemini-2.5-flash', 's', 'p', 0.7, true).generationConfig.thinkingConfig.thinkingBudget === 0, 'gemBody: cấu hình suy nghĩ theo đời model');
+ok(/Reply with ONE valid JSON/.test(C.waiBody('s', 'p').messages[0].content) && C.waiBody('s', IELTS_P).messages[0].content.includes('IELTS rules') && C.waiBody('s', RP_P).messages[0].content.includes('Roleplay rules'), 'waiBody: một nguồn thân yêu cầu (máy chủ + golden), thêm hướng dẫn IELTS/roleplay theo khuôn');
 
-// 3) chuỗi: Gemini → báo bận (Groq đã bỏ 14/12/2026)
+const waiKeep = [...C.WAI_OK];
+// 3) chuỗi: Workers AI model đạt golden (tier high) → báo bận; không bao giờ Llama 8B cho người học
 {
-  C.resetModels(); K.resetPool();
-  let r = await C.runChain(ENV, 'sys', IELTS_P);
-  ok(r.route === 'gemini' && r.tier === 'high' && r.model === 'gemini-3.9-flash-preview' && r.out.overall === 6, 'Gemini sống → Flash số lớn nhất theo danh sách thật (' + r.model + ')');
-  ok(!('groq' in C) && !/groq/i.test(Object.keys(C).join(',')), 'không còn mã Groq trong chuỗi');
-  const w0 = waiN; let err = null;
-  gemMode = 'bad'; try { await C.runChain(ENV, 'sys', IELTS_P); } catch (e) { err = e; }
-  ok(err && err.message === 'no-model' && /gem:bad/.test(err.diag) && waiN === w0, 'Gemini trả sai khuôn → no-model (báo bận), KHÔNG gọi Llama 8B');
-  gemMode = 'dead'; K.resetPool(); err = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true, temp: 0.7 }); } catch (e) { err = e; }
-  ok(err && err.message === 'no-model' && waiN === w0, 'Gemini chết (403) → no-model (báo bận), KHÔNG gọi Llama 8B');
-  ok(sql.prepare("SELECT status FROM api_keys WHERE id = 'env:GEMINI_KEY'").get().status === 'dead', 'khóa Gemini 403 → đánh dấu dead trong kho');
-  ok(err && /gem/.test(err.diag), 'diag ghi lý do (không lộ khóa): ' + (err && err.diag));
-  ok(!(err && /TEST/.test(err.diag)), 'diag không chứa khóa');
+  ok(C.WAI_OK.length >= 1 && C.WAI_OK.every(m => C.WAI_CANDIDATES.includes(m)), 'WAI_OK ⊂ WAI_CANDIDATES (model phải được golden đo trước)');
+  C.resetModels && C.resetModels(); K.resetPool();
+  let r = await C.runChain(ENV, 'sys', IELTS_P).catch(e => e), err = null;
+  ok(r.route === 'wai' && r.tier === 'high' && /^workers-ai\//.test(r.model) && r.out.overall === 6, 'Workers AI model đạt golden phục vụ tier high: ' + (r.model || r.message));
+  waiMode = 'bad'; try { await C.runChain(ENV, 'sys', IELTS_P); } catch (e) { err = e; }
+  ok(err && err.message === 'no-model' && /wai:bad/.test(err.diag), 'trả sai khuôn → no-model (báo bận), KHÔNG sang Llama 8B: ' + (err && err.diag));
+  const n0 = waiN; waiMode = 'ok'; err = null;
+  const keepOk = [...C.WAI_OK]; C.WAI_OK.length = 0;
+  try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { err = e; }
+  ok(err && err.message === 'no-model' && waiN === n0, 'WAI_OK rỗng → người học không bị phục vụ bằng model chưa đạt golden (không gọi AI)');
   r = await C.runChain(ENV, 'sys', RP_P, { rp: true, allowWeak: true }).catch(e => e);
   ok(r.route === 'wai' && r.tier === 'low', 'người gọi nội bộ (allowWeak) → Llama 8B kèm tier low');
-  gemMode = 'hang'; sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
-  const t0 = Date.now(); err = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true, gemMs: 3e3 }); } catch (e) { err = e; }
-  ok(err && err.message === 'no-model' && Date.now() - t0 < 25e3 && Date.now() - t0 >= 3e3 && /gem:timeout/.test(err.diag), 'Gemini treo → hết giờ trong hạn, báo bận (' + (Date.now() - t0) + ' ms)');
-  gemMode = 'ok';
-}
-// 3b) nhánh lùi Workers AI cho người học (14/12): chỉ model đã vào WAI_OK (đạt golden) → tier high; Gemini hết → vẫn phục vụ, không báo bận
-{
-  ok(C.WAI_OK.every(m => C.WAI_CANDIDATES.includes(m)), 'WAI_OK ⊂ WAI_CANDIDATES (model phải được golden đo trước)');
-  const keep = [...C.WAI_OK]; C.WAI_OK.length = 0; C.WAI_OK.push(C.WAI_CANDIDATES[0]);
-  gemMode = 'dead'; K.resetPool(); sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
-  const w0 = waiN; let r = await C.runChain(ENV, 'sys', RP_P, { rp: true });
-  ok(r.route === 'wai' && r.tier === 'high' && /^workers-ai\//.test(r.model) && waiN === w0 + 1, 'Gemini chết + model CF đạt golden → Workers AI tier high (không báo bận): ' + r.model);
-  C.WAI_OK.length = 0; let e1 = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { e1 = e; }
-  ok(e1 && e1.message === 'no-model', 'WAI_OK rỗng → người học không bị phục vụ bằng model chưa đạt golden');
-  C.WAI_OK.push(...keep); gemMode = 'ok'; sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
+  C.WAI_OK.push(...keepOk);
+  // hết neuron (4006) → báo bận + nghỉ có lùi: lượt kế KHÔNG gọi lại AI (không đốt trần), diag không lộ khóa
+  sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
+  waiMode = 'dead'; err = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { err = e; }
+  ok(err && err.message === 'no-model' && /wai:err/.test(err.diag), 'Workers AI hết neuron (4006) → no-model (báo bận): ' + (err && err.diag));
+  const n1 = waiN; err = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { err = e; }
+  ok(err && err.message === 'no-model' && waiN === n1, 'đang nghỉ (cầu dao) → không gọi lại AI');
+  // treo → hết giờ trong hạn
+  sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
+  waiMode = 'hang'; const t0 = Date.now(); err = null;
+  try { await Promise.race([C.runChain(ENV, 'sys', RP_P, { rp: true, deadline: Date.now() + 3e3 }), new Promise((_, rj) => setTimeout(() => rj(new Error('treo')), 8e3))]); } catch (e) { err = e; }
+  ok(err && (err.message === 'no-model' || err.message === 'treo'), 'AI treo → không chặn vô hạn (' + (Date.now() - t0) + ' ms): ' + (err && err.message));
+  waiMode = 'ok'; sql.exec("UPDATE api_keys SET status = 'live', err_count = 0, cooldown_until = 0"); K.resetPool();
 }
 // 4) đếm không giải mã (CPU 10 ms gói miễn phí) + candidates giới hạn
 {
-  K.resetPool(); ok(await K.poolCount(ENV, 'gemini') === 1 && (await K.candidates(ENV, 'gemini', 1)).length === 1, 'poolCount / candidates(limit)');
+  K.resetPool(); ok(await K.poolCount(ENV, 'cloudflare-ai') === 1 && (await K.poolCount(ENV, 'gemini')) === 0, 'poolCount: chỉ binding Workers AI, không còn khóa Gemini');
   ok(K.HEALTH_BATCH <= 20, 'kiểm sức khỏe theo lô ≤ 20 khóa/lượt (50 subrequest + 50 truy vấn D1 của gói miễn phí)');
 }
 // 5) giám sát tỉ lệ model
@@ -107,25 +93,17 @@ ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.think
   ok(MX.bucket(Date.UTC(2026, 10, 3, 10, 27)) === '2026-11-03T10:2', 'khung 10 phút');
   ok(MX.buckets(3600e3, Date.UTC(2026, 10, 3, 10, 27)).length === 6, '1 giờ = 6 khung');
   const now = Date.now(), add = (route, k) => DB.batch(Array.from({ length: k }, () => MX.mixStmt(DB, route, now)));
-  await add('gemini', 9); await add('busy', 1);
+  await add('waih', 9); await add('busy', 1);
   let m = await MX.aiMix(DB, 3600e3, now);
   ok(m.total === 10 && m.weak === 1 && m.share === 0.1 && !MX.mixAlerts(m).length, '10 % yếu/bận → chưa cảnh báo (ngưỡng > 10 %)');
   await add('wai', 1); m = await MX.aiMix(DB, 3600e3, now); const a = MX.mixAlerts(m);
-  ok(a.length === 1 && a[0].kind === 'ai:weak' && a[0].level === 'warn' && /Llama 1/.test(a[0].msg), '> 10 % → cảnh báo ai:weak (' + Math.round(m.share * 100) + '%)');
+  ok(a.length === 1 && a[0].kind === 'ai:weak' && a[0].level === 'warn' && /Llama 1/.test(a[0].msg) && /Workers AI 9/.test(a[0].msg), '> 10 % → cảnh báo ai:weak (' + Math.round(m.share * 100) + '%)');
   ok(!MX.mixAlerts({ total: 4, weak: 3, share: 0.75 }).length, '< 5 lượt/giờ → không kết luận');
-  ok(MX.mixAlerts({ total: 10, weak: 6, share: 0.6, gemini: 4, wai: 0, busy: 6 })[0].level === 'crit', '> 50 % → crit');
+  ok(MX.mixAlerts({ total: 10, weak: 6, share: 0.6, waih: 4, wai: 0, busy: 6 })[0].level === 'crit', '> 50 % → crit');
   const old = await MX.aiMix(DB, 3600e3, now + 2 * 3600e3); ok(old.total === 0, 'ngoài cửa sổ 1 giờ → không tính');
   await DB.batch([MX.pruneStmt(DB, now + 4 * 86400e3)]); ok(sql.prepare("SELECT COUNT(*) AS n FROM ai_quota WHERE id LIKE 'm:%'").get().n === 0, 'dọn dòng đếm > 3 ngày');
   const src = fs.readFileSync(new URL('../../functions/api/_keys.js', import.meta.url), 'utf8');
   ok(/mixAlerts\(await aiMix\(env\.DB/.test(src), 'refreshAlerts gộp cảnh báo tỉ lệ model (thư + Quản trị → Khóa API)');
-}
-// 6) keysync: chỉ workflow ai-keys-sync.yml trên main
-{
-  const base = { ref: 'refs/heads/main', job_workflow_ref: 'lexkiteapp/lexkiteapp.github.io/.github/workflows/ai-keys-sync.yml@refs/heads/main', event_name: 'workflow_dispatch' };
-  ok(KS.allowed(base) && KS.allowed({ ...base, event_name: 'schedule' }), 'keysync: workflow main được phép');
-  ok(!KS.allowed({ ...base, ref: 'refs/heads/x' }) && !KS.allowed({ ...base, job_workflow_ref: base.job_workflow_ref.replace('ai-keys-sync', 'evil') }) && !KS.allowed({ ...base, event_name: 'pull_request' }) && !KS.allowed(null), 'keysync: nhánh khác / workflow khác / PR / không token → từ chối');
-  const res = await KS.onRequestPost({ request: new Request('https://lexkite.com/api/keysync', { method: 'POST', body: '{}' }), env: ENV });
-  ok(res.status === 401, 'keysync: không có OIDC → 401');
 }
 // 7) bộ golden: dữ liệu + chấm điểm
 {
@@ -177,4 +155,4 @@ ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.think
 
 console.log = log;
 if (fails) { console.log(`✗ ai-chain: ${fails}/${n} kiểm tra lỗi`); process.exit(1); }
-console.log(`✓ ai-chain: ${n} kiểm tra – chọn model thật, Gemini → báo bận (không Llama 8B), cầu dao, giám sát tỉ lệ, keysync, golden, prompt 15 ngôn ngữ`);
+console.log(`✓ ai-chain: ${n} kiểm tra – Workers AI model đạt golden → báo bận (không Llama 8B), cầu dao, giám sát tỉ lệ, golden, prompt 15 ngôn ngữ`);

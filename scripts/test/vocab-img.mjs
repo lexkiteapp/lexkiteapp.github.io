@@ -379,14 +379,14 @@ else:
   ok(s2.every(u => u.startsWith('https://media.lexkite.com/vimg/')), '--via-cdn vẫn kiểm qua Worker thật khi chạy tay');
 }
 // 07/11 gốc 06/11 (91 ảnh/ngày, kho CF còn 56/61): thẻ hỏng ≥ 3 lần không bị bỏ vĩnh viễn mà nghỉ rồi viết lại; --gaps không đếm thẻ đang nghỉ;
-// thẻ văn bản đi kho Groq/Gemini miễn phí trước cf2; plan chia việc theo số nghĩa vẽ được.
+// thẻ văn bản đi Workers AI kho CF_POOL (cf2) rồi GrabCast gc-cf (14/12/2026: Gemini + Groq bỏ hẳn); plan chia việc theo số nghĩa vẽ được.
 { const sc = await import('../vocab-img/scene.mjs'), src = rd('scripts/vocab-img/scene.mjs'), wf = rd('.github/workflows/vocab-img-scene.yml'), now = Date.parse('2026-11-07T00:00:00Z');
   ok(!sc.cardResting({ e4bad: 3 }, now) && !sc.cardResting({ e4bad: 2, badAt: '2026-11-06T23:00:00Z' }, now) && !sc.cardResting(undefined, now), 'thẻ hỏng cũ (chưa badAt) / chưa đủ 3 lần → viết lại, không nghỉ');
   ok(sc.cardResting({ e4bad: 3, badAt: '2026-11-06T00:00:00Z' }, now, {}) && !sc.cardResting({ e4bad: 3, badAt: '2026-11-04T00:00:00Z' }, now, {}), 'hỏng ≥ 3 lần → nghỉ VIMG_QUEUE_RETRY_DAYS (2) ngày rồi viết lại');
   ok(/!cardResting\(cards\.items\[k\]\)/.test(src) && /\|\| cardResting\(c\)\) continue/.test(src) && !/\(c\.e4bad \|\| 0\) < 3\) todo\.push/.test(src), '--gaps bỏ thẻ đang nghỉ; --cards viết lại thẻ hỏng đã nghỉ xong (không bỏ vĩnh viễn)');
   ok(/e4bad: \(o\.e4bad \|\| 0\) \+ 1, badAt:/.test(src), 'thẻ hỏng ghi badAt (cả nghĩa chưa có thẻ) – không viết lại mỗi lượt');
-  ok(sc.CARD_CHAIN.indexOf('groq') === 0 && sc.CARD_CHAIN.indexOf('gem') < sc.CARD_CHAIN.indexOf('cf2') && /chain: CARD_CHAIN/.test(src), 'thẻ văn bản: Groq/Gemini miễn phí trước cf2 (neuron CF để vẽ)');
-  ok(!/GROQ_POOL/.test(wf) && (wf.match(/GEMINI_POOL: \$\{\{ secrets\.GEMINI_POOL \}\}/g) || []).length >= 3, 'prep/shard/fill nhận GEMINI_POOL (Groq đã bỏ 14/12, không còn GROQ_POOL)');
+  ok(sc.CARD_CHAIN.join() === 'cf2,gc-cf' && /chain: CARD_CHAIN/.test(src), 'thẻ văn bản: chuỗi cf2 → gc-cf (không còn Groq/Gemini)');
+  ok(!/GROQ_POOL|GEMINI_POOL/.test(wf) && (wf.match(/AI_POOL_CF2_NEURONS: '150000'/g) || []).length >= 2, 'prep/shard/fill không còn GEMINI_POOL/GROQ_POOL; thẻ cảnh dùng kho CF_POOL (AI_POOL_CF2_NEURONS)');
   ok(/scene\.mjs --gaps 1000000 --shard 0\/1/.test(wf) && /m=\$\(\( \(G \+ 39\) \/ 40 \)\)/.test(wf), 'plan: số việc theo số nghĩa vẽ được, 0 nghĩa → bỏ lượt (không cài giám khảo 10 máy cho 1 nghĩa)');
 }
 // 03/12: --gaps phủ mọi nghĩa trừ hư từ (cụm từ + vật cụ thể); nghĩa có thẻ cảnh → kind 'scene' (cùng giám khảo, đăng được)

@@ -1,6 +1,6 @@
 # AI người dùng – chuỗi model theo chất lượng
 
-> TL;DR: Mọi tính năng AI cho người học (/api/ai: chấm Writing/Speaking, Roleplay, Call, tutor, fixer, TOEIC/TOEFL…) đi qua MỘT chuỗi `functions/api/_aichain.js`: Gemini Flash (tên đọc từ danh sách thật; Groq đã bỏ 14/12/2026 vì tổ chức bị khoá) → không còn model đạt chất lượng thì báo bận (máy khách tự chấm/kịch bản). Llama 8B không phục vụ người học. Cổng: bộ golden `ai-golden.yml`; giám sát tỉ lệ model + cảnh báo > 10 %/giờ.
+> TL;DR: Mọi tính năng AI cho người học (/api/ai: chấm Writing/Speaking, Roleplay, Call, tutor, fixer, TOEIC/TOEFL…) đi qua MỘT chuỗi `functions/api/_aichain.js`. Từ 14/12/2026 Groq và Gemini đã BỎ HẲN (owner quyết định): nguồn duy nhất trên site là Workers AI (binding `env.AI`, $0) – CHỈ model đã đạt golden thật (`WAI_OK` = Mistral Small 3.1). Không còn model đạt / hết neuron thì báo bận (429 `quota.busy`) và máy khách tự chấm (quy tắc / Chrome AI / kịch bản soạn sẵn, có nhãn). Llama 8B không phục vụ người học. Cổng: bộ golden `ai-golden.yml`; giám sát tỉ lệ model + cảnh báo > 10 %/giờ.
 > Đọc khi: sửa ai.js/_aichain.js, thêm/bớt model, thấy cảnh báo `ai:weak`, chủ hỏi "AI trên site ổn không".
 
 ## 1. Sự cố gốc (03/11)
@@ -8,38 +8,39 @@ Gọi thử live: cả 3 lượt trả `workers-ai/llama-3.1-8b` – roleplay ba
 Nguyên nhân gốc (D1 `api_keys`): kho khóa của **site** chỉ có 1 khóa Gemini, chết 403 từ 24/10 (sống lại/chết lặp lại tới 02/11), và **0 khóa Groq**; 85 khóa Gemini + 109 khóa Groq chủ nạp 30/10 chỉ nằm trong secret GitHub (`GEMINI_POOL`/`GROQ_POOL`) cho CI. Cảnh báo `nolive:gemini` có gửi thư nhưng chuỗi vẫn âm thầm rơi về Llama 8B nên không ai thấy chất lượng tụt (giám sát mù: chỉ đếm khóa, không đếm model phục vụ).
 
 ## 2. Chuỗi (`_aichain.js` `runChain`)
-| Thứ tự | Tuyến | Model | Khóa | Ghi chú |
-|---|---|---|---|---|
-| 1 | `gemini` | Flash số lớn nhất từ `GET /v1beta/models` (`pickGemini`, đệm 6 h; vùng chặn → dò tên qua Worker `GEM`) | kho `_keys.js` provider gemini | mỗi lượt ≤ 12 s thoại / 30 s chấm, chừa giờ cho `wai` khi được phép |
-| – | `wai` | Llama 3.1 8B (binding `env.AI`, tài khoản chính) | – | **tắt cho người học** (`WEAK_OK = false`); chỉ người gọi nội bộ Quản trị (`runModel`, `allowWeak`) – trả `tier: 'low'` |
-- Kết quả phải đúng khuôn người gọi (`validOut`: chấm IELTS cần `overall` + `criteria`; thoại cần `reply`), sai khuôn → model kế.
-- Mỗi tuyến thử ≤ 3 khóa; 401/403 → khóa chết, 429 → nghỉ tới giờ reset (`report` của `_keys.js`).
-- Không model nào → `/api/ai` trả 429 `quota.busy`; máy khách: chấm theo quy tắc / Chrome AI / kịch bản soạn sẵn. Không trả câu sai.
-- Cầu dao `_quota.js`: `gemini` 20/khóa/ngày (khớp `infra/resources.json`), ngắt ở 80 %.
-- Đệm `ai_cache`: tiền tố `v2|` (bỏ đệm cũ có câu Llama sai), chỉ lưu kết quả `tier: 'high'`.
-- Gói Pages miễn phí: 50 subrequest + 50 truy vấn D1/lượt, 10 ms CPU → `candidates(env, p, 3)` chỉ giải mã khóa cần thử, `poolCount` đếm không giải mã, kiểm sức khỏe theo lô `HEALTH_BATCH` khóa.
+| Thứ tự | Tuyến | Model | Ghi chú |
+|---|---|---|---|
+| 1 | `wai` (tier high) | `WAI_OK` (14/12: `@cf/mistralai/mistral-small-3.1-24b-instruct`; golden: bắt lỗi IELTS 98 %, band lệch 0,47, ngôn ngữ 100 %, JSON lần đầu 100 %, roleplay 4,63/5, vô lý 0, hỏi lại 100 %) – binding `env.AI`, $0 trong trần neuron (cầu dao `ai` 80 %) | hướng dẫn riêng `WAI_IELTS`/`WAI_RP` nối vào lời nhắn hệ thống (`waiBody` – MỘT nguồn cho máy chủ lẫn golden); thêm model: đo trong `WAI_CANDIDATES` rồi mới vào `WAI_OK`; golden `--model a,b` (chuỗi con) để lặp nhanh |
+| – | `wai` | Llama 3.1 8B (binding `env.AI`) | **tắt cho người học** (`WEAK_OK = false`); chỉ người gọi nội bộ Quản trị (`runModel`, `allowWeak`) – trả `tier: 'low'` |
+- Kết quả phải đúng khuôn người gọi (`validOut`: chấm IELTS cần `overall` + `criteria`; thoại cần `reply`), sai khuôn → model kế, hết → báo bận.
+- Lỗi 429/hết neuron (4006) → `report('env:AI')` đặt nghỉ có lùi (tới 0 h UTC khi hết ngày); lượt kế không gọi lại AI.
+- Không model nào → `/api/ai` trả 429 `quota.busy`; máy khách: chấm theo quy tắc / Chrome AI / kịch bản soạn sẵn, **có nhãn rõ "không phải AI của Lexkite"** để người học không bị chấm sai bởi model chưa đạt chuẩn. Không trả câu sai.
+- Cầu dao `_quota.js`: `ai` 10.000 neuron/ngày (khớp `infra/resources.json`), ngắt ở 80 %.
+- Đệm `ai_cache`: tiền tố `v2|`, chỉ lưu kết quả `tier: 'high'`; gộp lượt trùng đang bay (`INFLIGHT`).
+- Gói Pages miễn phí: 50 subrequest + 50 truy vấn D1/lượt, 10 ms CPU → `poolCount` đếm không giải mã, kiểm sức khỏe theo lô `HEALTH_BATCH`.
+- Cần thêm nguồn miễn phí thứ hai (để chịu được hết neuron)? Chỉ thêm khi nó đạt golden thật; hiện chưa có nguồn nào ngoài Workers AI.
 
-## 3. Khóa (`ai-keys-sync.yml` → `/api/keysync`)
-Workflow (chạy tay + thứ Hai hằng tuần, chỉ `main`) đọc `GEMINI_POOL`, gửi qua JWT OIDC GitHub (aud `lexkite-keysync`, đúng file workflow @main) tới `functions/api/keysync.js` → mã hóa AES-GCM vào `api_keys` (nhãn `GEMINI_POOL #n`, `notes = 'ci-sync'`). Khóa trùng (dấu vân tay) giữ nguyên trạng thái; khóa bị gỡ khỏi secret → xóa. Không bao giờ in/trả khóa. Nạp khóa mới: thêm vào secret → chạy `ai-keys-sync`.
+## 3. Khóa
+Không còn khóa AI nào trong kho: kho `api_keys` (D1, AES-GCM) chỉ còn thư/dịch vụ khác (OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare token). Migration `_keys.js` v2 xoá hàng `gemini`/`groq` và `config.gemini_keys`. `keysync` + `ai-keys-sync.yml` + `lexai` + Worker `lexkite-gemini` đã gỡ. Chuỗi gen nội dung của CI: `docs/API-KEYS.md` (§ CI pool).
 
 ## 4. Golden (`ai-golden.yml`, `scripts/ai-golden/`)
 - `ielts.json`: 20 bài (10 Task 2, 4 Task 1, 6 Speaking) tự soạn, 83 lỗi đã biết (`q` phải nằm trong `errors[].quote`, `fix` một phương án đúng và không còn nguyên chỗ sai) + band kỳ vọng; 4 ngôn ngữ người học (vi/es/ar/ja).
 - `roleplay.json`: 20 lượt trên kịch bản thật (`web/js/roleplay/data-*.js`), có 2 lượt người học nói khó hiểu (phải hỏi lại) + câu mồi kiểm giám khảo (có câu "whole bean" thật).
-- Lời nhắn lấy THẲNG từ máy khách (`AI._p`, `RP._p` nạp trong vm – `client.mjs`), thân yêu cầu từ máy chủ (`gemBody`/`waiBody`) → golden đo đúng thứ người dùng nhận.
-- Giám khảo roleplay khác họ, theo thứ tự còn gọi được: Gemini Flash → Llama 3.3 70B → Mistral Small 3.1 → Gemma 3 (3 họ sau chạy trên CF_POOL, độc lập Gemini); chỉ họ qua MỌI câu mồi mới được chấm (cần ≥ 2 họ); ≥ 90 % lượt phải có điểm.
+- Lời nhắn lấy THẲNG từ máy khách (`AI._p`, `RP._p` nạp trong vm – `client.mjs`), thân yêu cầu từ máy chủ (`waiBody`) → golden đo đúng thứ người dùng nhận.
+- Giám khảo roleplay khác họ, theo thứ tự còn gọi được: Llama 3.3 70B → Mistral Small 3.1 → Gemma 3 (cả 3 họ chạy trên Workers AI / CF_POOL, không Gemini/Groq); chỉ họ qua MỌI câu mồi mới được chấm (cần ≥ 2 họ); ≥ 90 % lượt phải có điểm.
 - Ngưỡng (`score.mjs` `GATE`): IELTS bắt ≥ 90 % lỗi, band lệch TB ≤ 0,5, ≥ 95 % đúng khuôn, lời giải đúng ngôn ngữ 100 %; roleplay giám khảo TB ≥ 4/5, ≤ 1 câu vô lý, câu khó hiểu → hỏi lại 100 %.
 - Đỏ khi: giám khảo trượt câu mồi, hoặc model ĐANG trong chuỗi gọi được mà không đạt, hoặc không model nào trong chuỗi gọi được. Model ngoài chuỗi (Llama 8B) chỉ báo điểm – muốn thêm vào chuỗi: đạt golden rồi sửa `_aichain.js`.
 - Chống chập chờn (19/11, không hạ ngưỡng): yêu cầu golden có `seed` (best-effort; bị từ chối 400 thì gửi lại không seed); model TRONG CHUỖI trượt SÁT ngưỡng (`score.mjs` `nearMiss`/`NEAR`) được đo thêm 2 lượt seed khác và quyết theo TRUNG VỊ từng chỉ số (`medianVerdict`) – ngưỡng `GATE` giữ nguyên; trượt xa (gpt-oss-20b, Llama 8B) không đo lại. Điểm từng lượt + trung vị ghi vào summary và `reports/ai-golden.json` (`passes`, `median`). IELTS đã chạy `temperature 0`; roleplay giữ 0,7 như máy chủ.
 - Golden retry (20/11, điều phối duyệt): câu sai khuôn/parse JSON được thử lại ĐÚNG 1 lần như client thật (điểm thấp không bao giờ retry); cổng đếm sau retry; summary ghi riêng «JSON lần đầu» và `::warning::` nếu < 95% để tụt chất lượng model vẫn lộ. Ngưỡng 100% giữ nguyên.
-- Số liệu dao động gpt-oss-120b [chuỗi] trên main (4 lượt lịch 15–18/11): bắt lỗi 93–94 % (ngưỡng 90), band lệch 0,28–0,40 (≤ 0,5), roleplay 4,70–4,85 (≥ 4), vô lý 0–1 (≤ 1). Trên PR #1349 19/11: lượt 1 Groq 413 làm 2 ca roleplay hỏng (1/5), lượt 2 một ca JSON/ngôn ngữ hỏng (95 % < 100 %). Gemini Flash không gọi được (`cover` < 0,7) nên chỉ gpt-oss-120b quyết cổng.
+- Số liệu dao động gpt-oss-120b [chuỗi] trên main (4 lượt lịch 15–18/11): bắt lỗi 93–94 % (ngưỡng 90), band lệch 0,28–0,40 (≤ 0,5), roleplay 4,70–4,85 (≥ 4), vô lý 0–1 (≤ 1). Trên PR #1349 19/11: lượt 1 Groq 413 làm 2 ca roleplay hỏng (1/5), lượt 2 một ca JSON/ngôn ngữ hỏng (95 % < 100 %). (Lịch sử: trước 14/12 gpt-oss-120b/Gemini là model chuỗi; nay chỉ Mistral trên Workers AI quyết cổng.)
 - Chạy: hằng ngày 06:41 UTC + PR đụng `_aichain.js`/`ai.js`/`web/js/ai.js`/`roleplay.js`/`scripts/ai-golden`; tay: `workflow_dispatch` (input `only`).
 
 ## 5. Giám sát (`_aimix.js`)
-Mỗi lượt /api/ai đếm tuyến phục vụ vào `ai_quota` (id `m:gemini|m:wai|m:busy` (dòng cũ `m:groq` tự dọn sau 3 ngày), khung 10 phút). Quản trị → Khóa API và → Hạn mức hiện tỉ lệ 1 giờ / 24 giờ. Cảnh báo `ai:weak` (banner + thư ≤ 1/24 h qua `syncAlerts`) khi > 10 % lượt trong 1 giờ rơi về Llama hoặc báo bận (≥ 5 lượt; > 50 % = crit).
+Mỗi lượt /api/ai đếm tuyến phục vụ vào `ai_quota` (id `m:waih|m:wai|m:busy` (dòng cũ `m:gemini`/`m:groq` tự dọn sau 3 ngày), khung 10 phút). Quản trị → Khóa API và → Hạn mức hiện tỉ lệ 1 giờ / 24 giờ. Cảnh báo `ai:weak` (banner + thư ≤ 1/24 h qua `syncAlerts`) khi > 10 % lượt trong 1 giờ rơi về Llama hoặc báo bận (thường = hết neuron Workers AI → xem Quản trị → Hạn mức và golden) (≥ 5 lượt; > 50 % = crit).
 
 ## 5b. Quota nền nhường người dùng (23/11)
 ai-golden đỏ 18:44Z: 85 khoá Gemini + 109 khoá Groq cùng 429 khi job nền (content-factory, explain…) chạy chồng giờ. Điều phối quyết: **người dùng luôn được ưu tiên quota AI.** Máy gác chung `scripts/lib/ai-share.mjs` (test `scripts/test/ai-share.mjs`):
-- **Trần 60 %**: việc nền cộng lại ≤ 60 % hạn mức ngày (Gemini 20 × 85 = 1.700 → ≤ 1.020; Groq đã bỏ). Mỗi việc khai `est.gemini_calls` (`est.groq_calls` cũ không còn tác dụng) trong `infra/jobs.json`; ai-pool dừng dùng nhà cung cấp đó khi lượt chạy chạm số đã khai (hết Gemini → rơi sang Groq, không cắt nội dung). Việc nền có lịch mà dùng GEMINI_POOL/GROQ_POOL phải khai (test chặn); ai-golden khai tài nguyên `gemini` (jobs-check chặn chồng giờ).
+- **Trần 60 %**: việc nền cộng lại ≤ 60 % hạn mức ngày (Gemini/Groq đã bỏ 14/12/2026 – nay chỉ còn kho CF_POOL của CI). Mỗi việc khai `est.gemini_calls` (`est.groq_calls` cũ không còn tác dụng) trong `infra/jobs.json`; ai-pool dừng dùng nhà cung cấp đó khi lượt chạy chạm số đã khai (hết Gemini → rơi sang Groq, không cắt nội dung). Việc nền có lịch mà dùng GEMINI_POOL/GROQ_POOL phải khai (test chặn); ai-golden khai tài nguyên `gemini` (jobs-check chặn chồng giờ).
 - **Cầu dao 429**: > 20 % lượt gọi bị 429 trong 10 phút (≥ 20 lượt) → việc nền ngừng gọi nhà cung cấp đó (và lexai/gc-* cùng khoá) 30 phút; không còn tuyến → bỏ qua trung tính, lượt cron sau làm lại.
 - **content-factory** (đỏ 3 đêm liền): gen đốt quota rồi `collect` đỏ ở size-budget (người học 8,49/8,48 MB) → plan đo size-budget trước; đỏ hoặc < 50 KB chỗ → bỏ lượt, không soạn. Ngưỡng không đổi.
 - **say-native (`meanings`)**: push nhánh ≠ main chỉ chạy khi nhánh tự đổi file của nó (job `scope`, so với merge-base – merge main vào nhánh làm `paths` khớp oan, #1945/#1953); hết quota AI (429 hàng loạt, 0 nghĩa giữ được) → kết thúc trung tính + ghi chú, lượt bù 13:11 UTC trên main. Test `ai-share` bắt workflow dùng kho khoá AI mà thiếu `scope`.
