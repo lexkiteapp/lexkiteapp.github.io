@@ -1,123 +1,123 @@
 {
  "ser-identity": {
-  "t": "Ser: bạn là ai",
-  "x": "Dùng \"ser\" để nói ai đó là ai, đến từ đâu và làm nghề gì. Ví dụ: \"soy\", \"es\"."
+  "t": "Ser: danh tính, nguồn gốc, nghề nghiệp",
+  "x": "Dùng \"ser\" để nói ai đó là ai, đến từ đâu, làm nghề gì và có tính cách thế nào. Nó nêu danh tính, không phải tâm trạng nhất thời. Công thức: \"soy\", \"eres\", \"es\", \"somos\", \"son\" + tên, quốc tịch hoặc danh từ, không có mạo từ trước nghề nghiệp. Lỗi thường gặp: \"Yo estoy ingeniero.\"; phải nói \"Yo soy ingeniero.\" Mẹo: coi \"ser\" như dấu bằng: Ana = người đến từ Mexico. Ví dụ: \"Soy Ana y soy de México.\", \"Mi papá es ingeniero.\", \"Nosotros somos de Colombia.\""
  },
  "estar-location": {
-  "t": "Estar: chỉ vị trí",
-  "x": "Dùng \"estar\" để nói người, nơi chốn hoặc đồ vật ở đâu. Ví dụ: \"está\", \"están\"."
+  "t": "Estar: người và vật ở đâu",
+  "x": "Dùng \"estar\" để nói người, nơi chốn hay vật ở đâu, kể cả khi nơi đó không bao giờ đổi, như một thành phố hay tòa nhà. Công thức: \"estoy\", \"estás\", \"está\", \"estamos\", \"están\" + \"en\", \"cerca de\" hoặc \"lejos de\" + nơi chốn. Lỗi thường gặp: \"Mi casa es cerca del parque.\"; phải nói \"Mi casa está cerca del parque.\" Mẹo: khi câu hỏi là \"¿Dónde?\" ('ở đâu'), hãy trả lời bằng \"estar\". Ví dụ: \"Mi casa está cerca del parque.\", \"Mis padres están en casa ahora.\", \"¿Dónde está el baño, por favor?\""
  },
  "estar-feelings": {
   "t": "Estar: trạng thái và cảm xúc",
-  "x": "Dùng \"estar\" để nói ai đó cảm thấy thế nào hoặc để diễn tả trạng thái tạm thời. Ví dụ: \"estoy cansado\", \"está contenta\"."
+  "x": "Dùng \"estar\" cho cảm giác của ai đó hoặc trạng thái có thể thay đổi, như mệt, vui, ốm hay sẵn sàng. Công thức: \"estoy\", \"estás\", \"está\", \"estamos\", \"están\" + tính từ hòa hợp với chủ ngữ (\"cansado\", \"cansada\", \"cansados\"). Lỗi thường gặp: \"Hoy soy cansado.\"; phải nói \"Hoy estoy cansado.\" Mẹo: nếu thêm được 'hôm nay' hoặc 'ngay lúc này' vào câu, hãy chọn \"estar\". Ví dụ: \"Hoy estoy cansado, pero estoy contento.\", \"Mi mamá está enferma hoy.\", \"Ustedes están muy cansados.\""
  },
  "ser-estar-intro": {
-  "t": "Ser hay estar?",
-  "x": "Dùng \"ser\" cho đặc điểm lâu dài như quê quán, nghề nghiệp và danh tính. Dùng \"estar\" cho trạng thái tạm thời và vị trí. Ví dụ: \"es mexicano\", \"está enferma\"."
+  "t": "Ser hay estar? Lâu dài và tạm thời",
+  "x": "\"Ser\" mô tả bản chất lâu dài của người hay vật: nguồn gốc, nghề nghiệp, danh tính, đặc điểm cơ bản. \"Estar\" mô tả trạng thái có thể thay đổi, hoặc nơi chốn. Công thức: \"es alto\" (đặc điểm lâu dài) nhưng \"está enfermo\" (trạng thái lúc này). Lỗi thường gặp: \"Mi tía es enferma hoy.\"; phải nói \"Mi tía está enferma hoy.\" Mẹo: hỏi 'Sang năm điều này còn đúng không?' Nếu còn, dùng \"ser\"; nếu không, dùng \"estar\". Ví dụ: \"Mi hermano es alto, pero hoy está enfermo.\", \"Pedro es mexicano, pero vive en Chile.\""
  },
  "hay-existence": {
   "t": "Hay: có (tồn tại)",
-  "x": "Dùng \"hay\" để nói rằng ở một nơi nào đó có người hoặc vật gì. Dạng này không đổi dù nói đến một hay nhiều đối tượng. Ví dụ: \"Hay un parque.\""
+  "x": "Dùng \"hay\" để nói có cái gì tồn tại hoặc có ở một nơi, dù là một hay nhiều. Từ này không đổi dạng và không có chủ ngữ. Công thức: \"hay\" + \"un\", \"una\", \"dos\" hoặc \"muchos\" + danh từ; phủ định: \"no hay\". Lỗi thường gặp: \"En mi ciudad es un parque grande.\"; phải nói \"En mi ciudad hay un parque grande.\" Mẹo: \"hay\" vừa là 'có một' vừa là 'có nhiều', nên đừng thêm -n. Ví dụ: \"Hay un banco en la esquina y hay dos tiendas.\", \"No hay leche en el refrigerador.\""
  },
  "present-ar": {
-  "t": "Thì hiện tại: động từ -ar",
-  "x": "Động từ -ar có quy tắc dùng các đuôi: -o, -as, -a, -amos, -an. Ví dụ: \"hablo\", \"trabaja\"."
+  "t": "Thì hiện tại: động từ -ar có quy tắc",
+  "x": "Động từ có quy tắc tận cùng -ar dùng thì hiện tại cho việc làm thường xuyên hoặc đang làm. Bỏ -ar và thêm đuôi hợp với chủ ngữ. Công thức: -o, -as, -a, -amos, -an, như \"hablo\", \"hablas\", \"habla\", \"hablamos\", \"hablan\". Lỗi thường gặp: \"Yo hablas español.\"; phải nói \"Yo hablo español.\" Mẹo: \"ustedes\" và \"ellos\" đều dùng -an, còn \"tú\" luôn kết thúc bằng -as. Ví dụ: \"Hablo español y trabajo en una tienda.\", \"Mi hermana trabaja en un banco.\", \"Ustedes cantan muy bien en el coro.\""
  },
  "present-er-ir": {
-  "t": "Thì hiện tại: động từ -er và -ir",
-  "x": "Động từ có quy tắc kết thúc bằng -er và -ir có các đuôi -o, -es, -e, -en. Ở ngôi \"nosotros\", dùng -emos hoặc -imos tương ứng. Ví dụ: \"como\", \"escribe\"."
+  "t": "Thì hiện tại: động từ -er và -ir có quy tắc",
+  "x": "Động từ -er và -ir có quy tắc có đuôi hiện tại gần như giống nhau. Bỏ -er hoặc -ir và thêm đuôi theo chủ ngữ. Công thức: -o, -es, -e, -emos hoặc -imos, -en, như \"como\", \"comes\", \"come\", \"comemos\", \"comen\" và \"vivimos\". Lỗi thường gặp: \"Yo comes pan.\"; phải nói \"Yo como pan.\" Mẹo: động từ -er và -ir chỉ khác nhau ở dạng \"nosotros\" (-emos hoặc -imos); các dạng khác đều giống nhau. Ví dụ: \"Como pan y escribo una carta.\", \"Tú bebes mucha agua.\", \"Mis amigos viven en un apartamento.\""
  },
  "present-irregular-yo": {
-  "t": "Động từ bất quy tắc ở ngôi yo",
-  "x": "Một số động từ chỉ biến đổi bất quy tắc ở ngôi \"yo\". Hacer thành \"hago\", salir thành \"salgo\", poner thành \"pongo\". Ở các ngôi khác, chúng vẫn được chia theo quy tắc."
+  "t": "Động từ có dạng yo bất quy tắc",
+  "x": "Một số động từ rất thông dụng có quy tắc ở mọi dạng trừ \"yo\", dạng này có đuôi bất quy tắc. Công thức: \"hacer\" thành \"hago\", \"salir\" thành \"salgo\", \"poner\" thành \"pongo\", \"traer\" thành \"traigo\"; các dạng còn lại có quy tắc (\"haces\", \"sales\", \"pone\"). Lỗi thường gặp: \"Yo hazo la tarea.\"; phải nói \"Yo hago la tarea.\" Mẹo: hãy tìm -go ở ngôi thứ nhất; chỉ dạng đó là lạ. Ví dụ: \"Hago la tarea y salgo a las ocho.\", \"Yo pongo la mesa.\", \"Traigo pan para el desayuno.\""
  },
  "tener-present": {
   "t": "Tener: tuổi và sở hữu",
-  "x": "Dùng \"tener\" để nói tuổi và những gì bạn có. Các dạng: tengo, tienes, tiene, tenemos, tienen. Ví dụ: \"Tengo veinte años.\""
+  "x": "Dùng \"tener\" để nói bạn bao nhiêu tuổi, bạn có gì và gia đình có bao nhiêu người. Tiếng Tây Ban Nha nói 'tôi có hai mươi năm', không phải 'tôi là hai mươi'. Công thức: \"tengo\", \"tienes\", \"tiene\", \"tenemos\", \"tienen\" + số + \"años\", hoặc + danh từ. Lỗi thường gặp: \"Soy veinte años.\"; phải nói \"Tengo veinte años.\" Mẹo: nói về tuổi thì luôn nghĩ 'có', đừng nghĩ 'là'. \"Tener\" bất quy tắc: \"yo\" là \"tengo\", và e đổi thành ie ở \"tienes\", \"tiene\", \"tienen\". Ví dụ: \"Tengo veinte años y dos hermanos.\", \"¿Cuántos años tienes?\", \"Nosotros tenemos una casa nueva.\""
  },
  "ir-present": {
-  "t": "Ir: đi đến một nơi",
-  "x": "Dùng \"ir\" với \"a\" để nói bạn đi đâu. Các dạng: voy, vas, va, vamos, van. Ví dụ: \"Voy a la escuela.\""
+  "t": "Ir a + nơi chốn: bạn đi đâu",
+  "x": "Dùng \"ir\" với \"a\" để nói bạn đang đi đâu. \"Ir\" bất quy tắc nên hãy học thuộc các dạng. Công thức: \"voy\", \"vas\", \"va\", \"vamos\", \"van\" + \"a\" + nơi chốn, như \"a la escuela\" hoặc \"al mercado\". Lỗi thường gặp: \"Yo va a la escuela.\"; phải nói \"Yo voy a la escuela.\" Mẹo: sau \"ir\" luôn có \"a\"; trước \"el\" nó thành \"al\". Để hỏi nơi đến, dùng \"¿Adónde?\". Ví dụ: \"Voy al mercado con mi mamá.\", \"Mis padres van al trabajo.\", \"¿Adónde van ustedes hoy?\""
  },
  "stem-change-e-ie": {
-  "t": "Động từ: e đổi thành ie",
-  "x": "Ở một số động từ, nguyên âm e trong gốc từ đổi thành ie ở mọi ngôi trừ \"nosotros\". Ví dụ: \"quiero\", \"empieza\", nhưng \"queremos\"."
+  "t": "Động từ đổi thân: e đổi thành ie",
+  "x": "Ở một số động từ, nguyên âm e của thân đổi thành ie khi mang trọng âm, tức là mọi dạng hiện tại trừ \"nosotros\". Công thức: \"querer\" thành \"quiero\", \"quieres\", \"quiere\", \"queremos\", \"quieren\"; \"empezar\" và \"pensar\" cũng tương tự. Lỗi thường gặp: \"Yo quero un café.\"; phải nói \"Yo quiero un café.\" Mẹo: hình dung một chiếc ủng bao quanh các dạng yo, tú, él và ellos; \"nosotros\" nằm ngoài ủng và giữ nguyên e. Ví dụ: \"Quiero un café y empiezo a las nueve.\", \"La clase empieza a las ocho.\", \"Queremos ir al cine.\""
  },
  "stem-change-o-ue": {
-  "t": "Động từ: o đổi thành ue",
-  "x": "Ở một số động từ, nguyên âm o trong gốc từ đổi thành ue ở mọi ngôi trừ \"nosotros\". Ví dụ: \"puedo\", \"duerme\", nhưng \"podemos\"."
+  "t": "Động từ đổi thân: o đổi thành ue",
+  "x": "Ở một số động từ, nguyên âm o của thân đổi thành ue khi mang trọng âm, tức là mọi dạng hiện tại trừ \"nosotros\". Công thức: \"poder\" thành \"puedo\", \"puedes\", \"puede\", \"podemos\", \"pueden\"; \"dormir\" thành \"duermo\", \"duermes\", \"duerme\". Lỗi thường gặp: \"Yo podo hablar con mi jefa.\"; phải nói \"Yo puedo hablar con mi jefa.\" Mẹo: dùng cùng hình chiếc ủng như e thành ie: \"nosotros\" giữ nguyên o. Sau \"Poder\" là động từ nguyên thể. Ví dụ: \"Duermo ocho horas y puedo estudiar por la tarde.\", \"Mi hijo duerme nueve horas.\", \"Podemos comer aquí.\""
  },
  "reflexive-daily": {
-  "t": "Động từ phản thân trong sinh hoạt hằng ngày",
-  "x": "Động từ phản thân dùng đại từ đứng trước động từ: me, te, se, nos. Đại từ phản thân phù hợp với chủ ngữ. Ví dụ: \"Yo me levanto.\""
+  "t": "Động từ phản thân cho thói quen hằng ngày",
+  "x": "Động từ phản thân cho thấy hành động quay lại chủ ngữ, rất hay gặp trong thói quen: dậy, tắm, đi ngủ. Đặt đại từ trước động từ đã chia. Công thức: \"me\", \"te\", \"se\", \"nos\" + động từ, như \"me levanto\", \"te levantas\", \"se levanta\", \"nos levantamos\". Lỗi thường gặp: \"Yo levanto a las seis.\"; phải nói \"Yo me levanto a las seis.\" Mẹo: đại từ hợp với chủ ngữ, và tiếng Anh thường không có từ tương ứng. Ví dụ: \"Me levanto a las seis y me ducho.\", \"Mi hermano se ducha por la noche.\", \"Nos acostamos a las diez.\""
  },
  "gustar-basic": {
-  "t": "Gustar: nói điều bạn thích",
-  "x": "Dùng \"gusta\" cho một thứ hoặc một hành động và \"gustan\" cho nhiều thứ. Đặt đại từ chỉ người thích trước động từ: me, te, le, nos, les. Ví dụ: \"Me gustan los gatos.\""
+  "t": "Gustar: nói bạn thích gì",
+  "x": "\"Gustar\" hoạt động như 'làm hài lòng': thứ bạn thích là chủ ngữ, nên động từ hợp với nó chứ không hợp với người. Công thức: \"me\", \"te\", \"le\", \"nos\", \"les\" + \"gusta\" (một thứ hoặc một hành động) hoặc \"gustan\" (nhiều thứ). Lỗi thường gặp: \"Yo gusto el chocolate.\"; phải nói \"Me gusta el chocolate.\" Mẹo: dịch là 'sô-cô-la làm tôi hài lòng' và đếm thứ bạn thích, không phải người thích. Ví dụ: \"Me gusta el chocolate y me gustan los gatos.\", \"A mi mamá le gusta el té.\", \"¿Te gusta la música clásica?\""
  },
  "noun-gender": {
   "t": "Danh từ giống đực và giống cái",
-  "x": "Mọi danh từ tiếng Tây Ban Nha đều thuộc giống đực hoặc giống cái. Nhiều danh từ kết thúc bằng -o thuộc giống đực, còn nhiều danh từ kết thúc bằng -a thuộc giống cái. Mạo từ và tính từ phải hòa hợp với danh từ. Ví dụ: \"el libro rojo\"."
+  "x": "Mọi danh từ tiếng Tây Ban Nha đều giống đực hoặc giống cái, và mạo từ, tính từ phải hợp với nó. Công thức: danh từ tận cùng -o thường là giống đực (\"el libro\"), tận cùng -a thường là giống cái (\"la mesa\"); tính từ theo sau: \"rojo\" hoặc \"roja\". Lỗi thường gặp: \"La libro es roja.\"; phải nói \"El libro es rojo.\" Mẹo: hãy học mỗi danh từ kèm mạo từ, vì có từ không theo quy luật: \"el día\" và \"el mapa\" giống đực, \"la mano\" giống cái. Ví dụ: \"El libro es rojo y la mesa es blanca.\", \"La casa de mi tía es grande.\""
  },
  "noun-plural": {
   "t": "Số nhiều của danh từ",
-  "x": "Thêm -s vào danh từ tận cùng bằng nguyên âm và -es vào danh từ tận cùng bằng phụ âm. Chữ z cuối từ đổi thành c trước -es. Ví dụ: \"libros\", \"lápices\"."
+  "x": "Tạo số nhiều bằng cách thêm -s vào danh từ tận cùng bằng nguyên âm và -es vào danh từ tận cùng bằng phụ âm. Chữ z cuối đổi thành c trước -es. Công thức: \"libro\" thành \"libros\", \"profesor\" thành \"profesores\", \"lápiz\" thành \"lápices\". Lỗi thường gặp: \"dos lápizes\"; phải nói \"dos lápices\". Mẹo: chính tả tiếng Tây Ban Nha tránh ze, nên khi thêm -es thì z luôn thành c. Ví dụ: \"Tengo dos lápices y tres libros.\", \"Los profesores de mi escuela son amables.\", \"Hay cuatro libros en la mesa.\""
  },
  "definite-articles": {
   "t": "Mạo từ xác định: el, la, los, las",
-  "x": "Dùng el và la trước danh từ giống đực và giống cái ở số ít tương ứng; dùng los và las ở số nhiều. Mạo từ hòa hợp với danh từ. Ví dụ: \"el niño\", \"las casas\"."
+  "x": "Dùng mạo từ xác định cho vật cụ thể mà cả hai người đều biết, và cho điều nói chung như sở thích. Nó hợp với danh từ về giống và số. Công thức: \"el\" (giống đực số ít), \"la\" (giống cái số ít), \"los\" (giống đực số nhiều), \"las\" (giống cái số nhiều). Lỗi thường gặp: \"La niños juegan en el parque.\"; phải nói \"Los niños juegan en el parque.\" Mẹo: tiếng Tây Ban Nha giữ mạo từ trong câu nói chung, nơi tiếng Anh bỏ đi: \"Me gusta la música.\" Ví dụ: \"La niña tiene el balón.\", \"Los niños juegan en el parque.\", \"Las ventanas están abiertas.\""
  },
  "indefinite-articles": {
-  "t": "Mạo từ bất định: un, una",
-  "x": "Dùng un và una khi nhắc đến một đối tượng mới trong cuộc trò chuyện, và unos và unas khi nói đến một vài đối tượng. Mạo từ hòa hợp với danh từ. Ví dụ: \"un jardín\", \"unas flores\"."
+  "t": "Mạo từ không xác định: un, una, unos, unas",
+  "x": "Dùng mạo từ không xác định để giới thiệu điều mới hoặc không cụ thể, như 'a', 'an' hay 'some' trong tiếng Anh. Nó hợp với danh từ về giống và số. Công thức: \"un\" (giống đực số ít), \"una\" (giống cái số ít), \"unos\" (giống đực số nhiều), \"unas\" (giống cái số nhiều). Lỗi thường gặp: \"Tengo un hermana.\"; phải nói \"Tengo una hermana.\" Mẹo: \"unos\" và \"unas\" nghĩa là 'một vài' hay 'vài', và là số nhiều của 'một'. Ví dụ: \"Tengo un perro y una gata.\", \"Necesito unos lápices para la clase de arte.\", \"En la casa hay un jardín bonito.\""
  },
  "adjective-agreement": {
   "t": "Sự hòa hợp của tính từ",
-  "x": "Tính từ hòa hợp với danh từ về giống và số. Đổi -o thành -a cho giống cái và thêm -s cho số nhiều. Ví dụ: \"casa pequeña\", \"carros rápidos\"."
+  "x": "Tính từ phải hòa hợp với danh từ nó miêu tả về giống và số. Công thức: giống đực tận cùng -o, giống cái -a, và số nhiều thêm -s, như \"rápido\", \"rápida\", \"rápidos\", \"rápidas\". Tính từ tận cùng -e, như \"grande\", chỉ thêm -s. Lỗi thường gặp: \"Las casas pequeños son bonitas.\"; phải nói \"Las casas pequeñas son bonitas.\" Mẹo: hầu hết tính từ đứng sau danh từ, ngược với tiếng Anh: \"una casa pequeña\". Ví dụ: \"Las casas pequeñas son bonitas.\", \"Mi madre es muy simpática.\", \"Tengo dos amigas mexicanas.\""
  },
  "possessive-short": {
-  "t": "Tính từ sở hữu dạng ngắn",
-  "x": "Các tính từ sở hữu dạng ngắn là mi, tu, su, nuestro. Chúng hòa hợp với đối tượng được sở hữu, không phải người sở hữu. Thêm -s khi đối tượng được sở hữu ở số nhiều. Ví dụ: \"mi casa\", \"mis libros\"."
+  "t": "Sở hữu: mi, tu, su, nuestro",
+  "x": "Từ sở hữu ngắn đứng trước danh từ và hợp với vật được sở hữu, không hợp với người sở hữu. Công thức: \"mi\", \"tu\", \"su\" và \"nuestro\" cho một vật; thêm -s cho nhiều vật: \"mis\", \"tus\", \"sus\", \"nuestros\"; \"nuestro\" thành \"nuestra\" với danh từ giống cái. Lỗi thường gặp: \"Yo vivo con mi padres.\"; phải nói \"Yo vivo con mis padres.\" Mẹo: \"tu\" ('của bạn') không có dấu, còn \"tú\" ('bạn') thì có. Ví dụ: \"Mi hermana y tu hermano son amigos.\", \"Sofía, ¿dónde está tu mochila?\", \"Nosotros vivimos con nuestra abuela.\""
  },
  "demonstratives": {
   "t": "Này, đó, kia",
-  "x": "Este nghĩa là này, gần tôi. Ese nghĩa là đó, gần bạn. Aquel nghĩa là kia, xa cả hai. Chúng hòa hợp với danh từ. Ví dụ: \"esta casa\", \"aquel parque\"."
+  "x": "Từ chỉ định chỉ vật theo khoảng cách, và hợp với danh từ. Công thức: \"este\" (gần tôi), \"ese\" (gần bạn), \"aquel\" (xa cả hai); giống cái \"esta\", \"esa\", \"aquella\"; số nhiều \"estos\", \"esos\", \"aquellos\". Lỗi thường gặp: \"Quiero esta zapatos.\"; phải nói \"Quiero estos zapatos.\" Mẹo: gắn mỗi từ với một từ chỉ nơi: \"aquí\" đi với \"este\", \"ahí\" đi với \"ese\", \"allí\" đi với \"aquel\". Ví dụ: \"Esta casa es grande y aquel parque es bonito.\", \"Quiero estos zapatos.\", \"Me gusta esa camisa.\""
  },
  "subject-pronouns": {
   "t": "Đại từ chủ ngữ",
-  "x": "Các đại từ chủ ngữ là yo, tú, él, ella, usted, nosotros, ustedes, ellos. Dùng chúng để làm rõ chủ ngữ hoặc nhấn mạnh sự đối lập giữa những người được nhắc đến. Ví dụ: \"Yo trabajo y ella estudia.\""
+  "x": "Đại từ chủ ngữ cho biết ai thực hiện hành động. Đuôi động từ đã cho thấy chủ ngữ, nên chỉ dùng đại từ để rõ nghĩa hoặc để đối chiếu người. Công thức: \"yo\", \"tú\", \"él\", \"ella\", \"usted\", \"nosotros\", \"ustedes\", \"ellos\". Lỗi thường gặp: \"Ellos vivo en Quito.\"; phải nói \"Ellos viven en Quito.\" Mẹo: \"usted\" ('bạn', trang trọng) dùng cùng dạng động từ với \"él\" và \"ella\", còn \"ustedes\" cùng dạng với \"ellos\". Ví dụ: \"Yo trabajo y ella estudia.\", \"¿Tú eres estudiante de medicina?\", \"Ellos viven en Quito, pero yo vivo en Lima.\""
  },
  "question-words": {
   "t": "Từ để hỏi",
-  "x": "Từ để hỏi có dấu trọng âm và đứng đầu câu hỏi. Qué là gì, quién là ai, dónde là ở đâu, cuándo là khi nào, cómo là như thế nào, cuántos là bao nhiêu. Ví dụ: \"¿Dónde vives?\""
+  "x": "Từ để hỏi dùng để hỏi thông tin. Chúng đứng đầu câu hỏi, luôn có dấu viết, và có ¿ ở đầu câu. Công thức: \"¿Qué?\" cái gì, \"¿Quién?\" ai, \"¿Dónde?\" ở đâu, \"¿Cuándo?\" khi nào, \"¿Cómo?\" như thế nào, \"¿Cuántos?\" bao nhiêu + động từ + chủ ngữ. Lỗi thường gặp: \"¿Cuántos años eres?\"; phải nói \"¿Cuántos años tienes?\" Mẹo: \"cuántos\" đổi thành \"cuántas\" trước danh từ giống cái: \"¿Cuántas hermanas tienes?\" Ví dụ: \"¿Dónde vives?\", \"¿Cuántos años tienes?\", \"¿Cómo te llamas?\""
  },
  "yes-no-questions": {
   "t": "Câu hỏi có/không",
-  "x": "Để đặt câu hỏi có/không, giữ nguyên trật tự từ và lên giọng. Khi viết, dùng ¿ và ?. Trả lời bằng \"sí\" hoặc \"no\". Ví dụ: \"¿Hablas inglés?\""
+  "x": "Để hỏi câu có/không, giữ nguyên trật tự từ của câu khẳng định và lên giọng ở cuối. Khi viết, thêm ¿ ở đầu và ? ở cuối. Không có trợ động từ như 'do' trong tiếng Anh. Công thức: \"¿Hablas inglés?\" dùng đúng những từ như \"Hablas inglés.\" Lỗi thường gặp: \"Hablas inglés?\"; phải nói \"¿Hablas inglés?\" Mẹo: trả lời bằng \"sí\" (có dấu) hoặc \"no\", rồi lặp lại động từ: \"Sí, hablo un poco.\" Ví dụ: \"¿Hablas inglés?\", \"¿Vives en Bogotá?\", \"Sí, vivo en Bogotá.\""
  },
  "negation-no": {
-  "t": "Cách đặt câu phủ định",
-  "x": "Đặt \"no\" trước động từ để tạo câu phủ định. Đừng thêm từ nào giống như \"do\" trong tiếng Anh. Ví dụ: \"No tengo hermanos.\", \"No me gusta el café.\""
+  "t": "Cách tạo câu phủ định",
+  "x": "Để tạo câu phủ định, đặt \"no\" ngay trước động từ. Tiếng Tây Ban Nha không có trợ động từ như 'do not' trong tiếng Anh. Công thức: \"no\" + động từ, như \"No tengo hermanos.\"; đại từ nằm giữa \"no\" và động từ: \"No me gusta el café.\" Lỗi thường gặp: \"Yo tengo no hermanos.\"; phải nói \"No tengo hermanos.\" Mẹo: \"no\" vừa là câu trả lời 'không' vừa là từ phủ định, nên 'Không, tôi không có' thành \"No, no tengo.\" Ví dụ: \"No tengo hermanos.\", \"No me gusta el café.\", \"Mi hermana no trabaja hoy.\""
  },
  "prep-a-de-en": {
   "t": "Giới từ: a, de, en",
-  "x": "Dùng \"a\" chỉ hướng đi, \"de\" chỉ nguồn gốc hoặc sở hữu, và \"en\" chỉ nơi chốn. Ví dụ: \"Voy a Lima.\", \"Soy de Chile.\", \"Vivo en Quito.\""
+  "x": "Ba từ nhỏ chỉ hướng, nguồn gốc và nơi chốn. Dùng \"a\" cho chuyển động tới một nơi, \"de\" cho nguồn gốc hoặc sở hữu, và \"en\" cho nơi vật ở hoặc việc diễn ra. Công thức: \"ir\" + \"a\" + nơi chốn; \"ser\" + \"de\" + nơi chốn; \"vivir\" hoặc \"estar\" + \"en\" + nơi chốn. Lỗi thường gặp: \"Vivo a Lima.\"; phải nói \"Vivo en Lima.\" Mẹo: \"en\" là đứng yên, \"a\" là di chuyển. Ví dụ: \"Vivo en Lima y trabajo en el centro.\", \"Mi amiga es de Argentina.\", \"Voy a la playa el sábado.\""
  },
  "contractions-al-del": {
-  "t": "Dạng rút gọn: al và del",
-  "x": "Tiếng Tây Ban Nha ghép \"a\" và \"el\" thành \"al\", và \"de\" và \"el\" thành \"del\". Điều này chỉ xảy ra với \"el\". Ví dụ: \"al banco\", \"del trabajo\"."
+  "t": "Rút gọn: al và del",
+  "x": "Khi sau \"a\" hoặc \"de\" là \"el\", hai từ phải hợp lại: \"a\" + \"el\" thành \"al\", và \"de\" + \"el\" thành \"del\". Công thức: \"al\" và \"del\" chỉ xuất hiện trước \"el\"; với \"la\", \"los\" và \"las\" thì không rút gọn: \"a la\", \"de los\". Lỗi thường gặp: \"Voy a el cine.\"; phải nói \"Voy al cine.\" Mẹo: đại từ \"él\" (có dấu) không bao giờ rút gọn: \"Hablo de él.\" Ví dụ: \"Voy al cine después del trabajo.\", \"El perro del vecino es grande.\", \"La oficina está lejos del centro.\""
  },
  "numbers-0-100": {
-  "t": "Số đếm từ 0 đến 100",
-  "x": "Học các số từ cero đến cien. Từ 31 đến 99, nối hàng chục và hàng đơn vị bằng \"y\". Ví dụ: \"treinta y cinco\", \"noventa y ocho\"."
+  "t": "Số từ 0 đến 100",
+  "x": "Hãy học các số từ \"cero\" đến \"cien\". Từ không đến mười lăm là những từ khác nhau, 16 đến 29 viết liền thành một từ, và từ 31 đến 99 nối hàng chục với hàng đơn vị bằng \"y\". Công thức: \"dieciséis\", \"veintiuno\", \"treinta y cinco\", \"noventa y ocho\". Lỗi thường gặp: \"cincuenta y cincuenta son ciento\"; phải nói \"cincuenta y cincuenta son cien\". Mẹo: đúng 100 là \"cien\"; \"ciento\" chỉ dùng trước các số khác. Ví dụ: \"Tengo treinta y cinco años.\", \"Dos más dos son cuatro.\", \"Hay cien estudiantes.\""
  },
  "time-clock": {
   "t": "Nói giờ",
-  "x": "Dùng \"es la\" để nói một giờ đúng và \"son las\" cho các giờ khác. Thêm \"y media\" để nói giờ rưỡi. Ví dụ: \"Es la una.\", \"Son las tres y media.\""
+  "x": "Để nói giờ, dùng \"es la\" cho một giờ và \"son las\" cho mọi giờ khác, vì 'giờ' là giống cái và số nhiều từ hai giờ trở đi. Công thức: \"Es la una\" hoặc \"Son las\" + số, rồi thêm \"y media\" cho rưỡi, \"y cuarto\" cho mười lăm phút và \"menos cuarto\" cho kém mười lăm. Lỗi thường gặp: \"Es las tres.\"; phải nói \"Son las tres.\" Mẹo: chỉ một giờ là số ít. Ví dụ: \"Es la una.\", \"Son las tres y media.\", \"Son las ocho de la noche.\""
  },
  "days-months-dates": {
-  "t": "Thứ, tháng và ngày",
-  "x": "Các thứ là lunes, martes, miércoles, jueves, viernes, sábado, domingo. Nói ngày bằng một số và \"de\" trước tên tháng. Ví dụ: \"el cinco de mayo\"."
+  "t": "Thứ, tháng và ngày tháng",
+  "x": "Thứ và tháng viết thường, còn ngày tháng dùng số, rồi \"de\", rồi tháng. Công thức: \"el\" + số + \"de\" + tháng, như \"el cinco de mayo\". Các thứ là \"lunes\", \"martes\", \"miércoles\", \"jueves\", \"viernes\", \"sábado\" và \"domingo\". Lỗi thường gặp: \"Mi cumpleaños es el cinco en mayo.\"; phải nói \"Mi cumpleaños es el cinco de mayo.\" Mẹo: \"el\" + một thứ nghĩa là 'vào' ngày đó: \"el lunes\". Ví dụ: \"Mi cumpleaños es el cinco de mayo.\", \"El martes voy al banco.\", \"Después de marzo viene abril.\""
  },
  "weather-hacer": {
   "t": "Nói về thời tiết",
