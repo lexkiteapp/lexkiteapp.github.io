@@ -54,6 +54,7 @@ Nguồn duy nhất: `infra/jobs.json`. Sinh lại: `node scripts/jobs/gen.mjs --
 | 00:23 | `pages-deploy` | `23 */3 * * *` | publishing | gh_minutes | 2 | — | — |
 | 00:23 | `pr-unconflict` | `23,53 * * * *` | reports | gh_minutes | 2 | — | — |
 | 00:23 | `ai-canary` | `23 */3 * * *` | reports | gh_minutes | 2 | — | — |
+| 00:41 | `audio-v3` | `41 */4 * * *` | render | gh_minutes | 200 | — | — |
 | 00:41 | `main-red-sweep` | `41 * * * *` | reports | gh_minutes | 1 | — | — |
 | 00:41 | `ads-revenue-hourly` | `41 * * * *` | reports | gh_minutes, d1_main | 1 | d1_main_reads≈1100, d1_main_writes≈500 | — |
 | 00:47 | `cdn-mirror` | `47 * * * *` | reports | gh_minutes | 3 | — | — |

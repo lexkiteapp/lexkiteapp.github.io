@@ -109,6 +109,21 @@ export const REG = {
    "lease": false
   },
   {
+   "id": "audio-v3",
+   "workflow": "audio-v3.yml",
+   "cron": [
+    "41 */4 * * *"
+   ],
+   "priority": "render",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 200,
+   "est": {},
+   "lease": false,
+   "_note": "Giọng chatterbox-clone hàng loạt (LX-1016): ≤10 shard song song; chỉ chạy khi biến repo AUDIO_V3_AUTO=1 (docs/TTS-BENCH.md)"
+  },
+  {
    "id": "web-merge-daily",
    "workflow": "web-merge-daily.yml",
    "cron": [

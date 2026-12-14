@@ -8,7 +8,7 @@
 name: Âm thanh giọng tự nhiên (audio-v3)
 on:
   schedule:
-    - cron: '23 */4 * * *'
+    - cron: '41 */4 * * *'
   workflow_dispatch:
     inputs:
       tier: { description: 'Tầng ưu tiên 0–3 (trống = lần lượt từ tầng thấp nhất còn việc)', default: '' }
@@ -93,7 +93,7 @@ jobs:
         with: { name: 'av3-${{ matrix.shard }}', path: .media-out/, retention-days: 3, include-hidden-files: true }
   publish:
     needs: [plan, gen]
-    if: always() && needs.plan.outputs.left != '0' && needs.gen.result != 'skipped'
+    if: always() && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 30
     steps:
@@ -101,25 +101,30 @@ jobs:
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - uses: actions/download-artifact@v4
+      - if: github.event.inputs.rollback_tier == ''
+        uses: actions/download-artifact@v4
         with: { pattern: 'av3-*', merge-multiple: true, path: .media-out }
-      - uses: ./.github/actions/setup-ffmpeg
+      - if: github.event.inputs.rollback_tier == ''
+        uses: ./.github/actions/setup-ffmpeg
       - name: Kiểm độ to (−16 LUFS ±1 LU, đỉnh ≤ −1 dBTP) trước khi đẩy
+        if: github.event.inputs.rollback_tier == ''
         run: |
           [ -d .media-out/audio/l ] || { echo "không có file mới"; exit 0; }
           node scripts/audio/loudness.mjs measure .media-out/audio/l --out "$RUNNER_TEMP/l.json" && node scripts/audio/loudness.mjs gate "$RUNNER_TEMP/l.json"
       - name: Khoá deploy kho media
+        if: github.event.inputs.rollback_tier == ''
         env: { K: '${{ secrets.MEDIA2_DEPLOY_KEY }}' }
         run: |
           mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
           printf '%s\n' "$K" > ~/.ssh/m2 && chmod 600 ~/.ssh/m2 && echo "MEDIA_KEY_M2=$HOME/.ssh/m2" >> "$GITHUB_ENV"
       - name: Đẩy mp3 -s3 lên kho media
+        if: github.event.inputs.rollback_tier == ''
         env: { RUN_ID: '${{ github.run_id }}' }
         run: |
           [ -d .media-out/audio/l ] && ls .media-out/audio/l | head -1 | grep -q . || { echo "không có file mới"; exit 0; }
           node scripts/media/push.mjs --src .media-out --kind audio --msg "audio/l: giọng tự nhiên -s3 (run $RUN_ID)"
       - name: Gộp chỉ mục -s3 + sổ trượt → main
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && github.event.inputs.rollback_tier == ''
         env: { LEFT: '${{ needs.plan.outputs.left }}' }
         run: |
           rm -f ~/.ssh/m2
@@ -127,28 +132,17 @@ jobs:
             'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json' \
             web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js
       - name: Chỉ mục → chính nhánh PR (dispatch ref=nhánh)
-        if: github.ref != 'refs/heads/main'
+        if: github.ref != 'refs/heads/main' && github.event.inputs.rollback_tier == ''
         env: { BR: '${{ github.ref_name }}', LEFT: '${{ needs.plan.outputs.left }}' }
         run: |
           rm -f ~/.ssh/m2
           bash scripts/ci/commit-regen-pr.sh "Âm thanh: giọng tự nhiên -s3 cho nhánh (còn $LEFT câu trước lượt này)" \
             'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json' \
             web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js
-  rollback:
-    if: github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'
-    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v4
-        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}', persist-credentials: false }   # khoá chỉ nằm trong bước đẩy (zizmor artipacked), không lưu lại trong .git
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - name: Gỡ tầng khỏi chỉ mục -s3 → main
-        env: { TIER: '${{ github.event.inputs.rollback_tier }}', K: '${{ secrets.BOT_DEPLOY_KEY }}' }
+      - name: Hoàn tác một tầng (rollback_tier) → gỡ khỏi chỉ mục -s3 → main
+        if: github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'
+        env: { TIER: '${{ github.event.inputs.rollback_tier }}' }
         run: |
-          mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
-          printf '%s\n' "$K" > ~/.ssh/bot && chmod 600 ~/.ssh/bot; export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/bot -o IdentitiesOnly=yes"
-          git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
           [[ "$TIER" =~ ^[0-3]$ ]] || { echo "tầng không hợp lệ"; exit 1; }
           bash scripts/ci/commit-regen.sh "Âm thanh: hoàn tác tầng $TIER của giọng -s3 [CF-Pages-Skip]" \
             "node scripts/audio-v3/rollback.mjs --tier $TIER" \
