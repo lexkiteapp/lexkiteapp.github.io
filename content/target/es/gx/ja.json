@@ -720,124 +720,124 @@
   "x": "接尾辞は動詞や形容詞を名詞に変えます。\"-ción\" と \"-miento\" は動作や結果、\"-eza\" と \"-dad\" は性質を表します。語尾が性を決め、\"-ción\"、\"-eza\"、\"-dad\" は女性、\"-miento\" は男性です。形：construir から \"construcción\"、crecer から \"crecimiento\"、bello から \"belleza\"、bueno から \"bondad\"。よくある間違い：\"El belleza del paisaje\"；正しくは \"La belleza del paisaje.\" ヒント：まず語尾を確認してから \"el\" か \"la\" を選びます。例文：\"La construcción del puente mostró la belleza del diseño.\"、\"El crecimiento de la economía fue lento.\""
  },
  "relative-formal-quienes": {
-  "t": "改まった関係詞",
-  "x": "コンマの後の\"quienes\"は人を指します。数量を表す語の後では\"los cuales / las cuales\"を使います：\"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\""
+  "t": "改まった関係詞：コンマの後の quienes",
+  "x": "改まった書き言葉では 'que' の繰り返しを避け、コンマの後で人には 'quienes'、数量詞や前置詞の後では 'los cuales / las cuales' を使う。公式：数量詞 + 'de los cuales'；コンマ + 'quienes'（複数の人）。よくある間違い：\"muchos de los cual\"、正しくは \"muchos de los cuales\"。コツ：'cuales' は置き換える複数名詞に必ず一致する。英語の 'of whom/of which' と同じ。例文：\"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\", \"Mis abuelos, quienes vivieron en Lima, me contaron esa historia.\""
  },
  "relative-preposition-article": {
-  "t": "前置詞+冠詞+que",
-  "x": "前置詞は冠詞の前に置き、冠詞は名詞に一致します：\"El motivo por el que vine es claro.\" 前置詞を文末に残すことはできません。"
+  "t": "前置詞 + 冠詞 + que",
+  "x": "丁寧なスペイン語では、前置詞は関係詞の前に置き、節の終わりには残さない。その後には 'el que, la que, los que, las que'（または 'el cual'）を使い、冠詞は指す名詞に一致させる。公式：前置詞 + 冠詞 + 'que'。よくある間違い：\"La empresa que trabajo para\"、正しくは \"La empresa para la que trabajo\"。コツ：英語の 'the company I work for' は 'for' で終わるが、スペイン語では前置詞を前へ出す。例文：\"El motivo por el que vine es claro.\", \"Ese es el amigo con el que viajé a Cusco.\""
  },
  "concessive-por-muy": {
-  "t": "por muy ... que",
-  "x": "\"por muy\"+形容詞・副詞+\"que\"+接続法で「どんなに〜でも」を表します：\"Por muy difícil que sea, lo lograremos.\" 形容詞は一致させます。"
+  "t": "por muy ... que + 接続法",
+  "x": "この型は「どんなに〜でも」の意味で、ある性質を認めても結果は変わらない。公式：por muy + 形容詞または副詞 + que + 接続法（現在・未来には現在、過去や可能性の低い場合には不完全過去）；形容詞は主語に一致する。よくある間違い：\"Por mucho difícil que sea\"、正しくは \"Por muy difícil que sea\"。コツ：'muy' は形容詞の前、'mucho' は動詞の前に置く：\"por mucho que estudies\"。例文：\"Por muy difícil que sea, lo lograremos.\", \"Por muy cansados que estuvieran, siempre nos ayudaban.\""
  },
  "gerund-absolute": {
-  "t": "独立分詞構文のgerundio",
-  "x": "gerundio句は理由や先行する動作を表します：\"Habiendo terminado el trabajo, nos fuimos.\" 独自の主語を持つこともあります：\"siendo él el jefe\"。"
+  "t": "独立ジェルンディオ節",
+  "x": "文頭にある 'que' のないジェルンディオ節は、原因、または主節より先に終わった動作を表す。公式：'habiendo' + 過去分詞（先の動作）；'siendo' または 'estando' + 補語（原因）。よくある間違い：\"Haber terminado el trabajo, nos fuimos\"、正しくは \"Habiendo terminado el trabajo, nos fuimos\"。コツ：'Having finished' = 'habiendo terminado'；ジェルンディオは性数で変化しない。例文：\"Habiendo terminado el trabajo, nos fuimos a casa.\", \"Siendo él el jefe, nadie se atrevía a contradecirlo.\""
  },
  "aspectual-periphrases": {
-  "t": "echar a・ponerse a・llegar a",
-  "x": "\"ponerse a\"と\"echar a\"+不定詞は開始を表します（\"Se puso a llorar\"）。\"echar a\"は主に移動や泣き笑いに使います。\"llegar a\"は到達を表します。"
+  "t": "echar a, ponerse a, llegar a",
+  "x": "これらの動詞連語は動作の始まり方や進み方を表す。'Ponerse a' + 不定詞は「始める」で、しばしば突然。'echar a' + 不定詞は「急に〜し出す」で、多くは 'correr'、'llorar'、'reír' と使う。'llegar a' + 不定詞または 'ser' は、努力の末にある段階に達することを表す。公式：ponerse a / echar a / llegar a + 不定詞。よくある間違い：\"Se puso en llorar\"、正しくは \"Se puso a llorar\"。コツ：前置詞は常に 'a' で、新しい動作に向かう。例文：\"Se puso a llorar y luego echó a correr.\", \"Con mucho esfuerzo, llegó a ser directora del hospital.\""
  },
  "probability-periphrases": {
-  "t": "推量のdeber de・haber de・tener que",
-  "x": "強い推量を表します：\"Ha de ser difícil.\" \"Tiene que haberlo olvidado.\" \"deber de\"は推量、\"haber de\"は改まった言い方です。"
+  "t": "推量：deber de, haber de, tener que",
+  "x": "これらの連語は英語の 'must' のような強い推測を表す。'Deber de' + 不定詞は推量、'tener que' + 不定詞は日常的な推論、'haber de' は改まった感じだが、メキシコでは 'ha de ser' がよく使われる。過去の推測には 'haber' + 過去分詞を加える。公式：deber de / tener que / haber de + 不定詞（現在）；+ haber + 過去分詞（以前）。よくある間違い：\"Tiene haberlo olvidado\"、正しくは \"Tiene que haberlo olvidado\"。コツ：不定詞は現在、'haber' + 過去分詞はそれ以前を表す。例文：\"Ha de ser difícil.\", \"Los vecinos deben de haber salido.\", \"Tiene que haberlo olvidado.\""
  },
  "haber-impersonal-tenses": {
-  "t": "各時制の非人称haber",
-  "x": "存在を表す\"haber\"は、名詞が複数でもすべての時制で単数です：\"Hubo muchos problemas.\" \"Habrá que esperar.\""
+  "t": "あらゆる時制の無人称 haber",
+  "x": "'haber' が「ある・いる」の意味のときは無人称で、どの時制でも、後ろが複数名詞でも三人称単数しかない。公式：'hay'、'hubo'（点過去）、'había'（線過去）、'habrá'（未来）、'haya'（接続法）；'hay que' や 'habrá que' + 不定詞は「〜しなければならない」。よくある間違い：\"Hubieron muchos problemas\"、正しくは \"Hubo muchos problemas\"。コツ：名詞は主語ではなく目的語なので、'haber' は決して複数にしない。例文：\"Hubo muchos problemas.\", \"Habrá que esperar hasta el lunes.\", \"Antes había tres cines en este barrio.\""
  },
  "ser-estar-set-phrases": {
-  "t": "ser de・estar para・estar por",
-  "x": "\"ser de\"は持ち主・出身・材料。\"estar para\"は準備ができた、その気分だ。\"estar por\"は今にも〜しようとしている：\"Estoy por irme.\""
+  "t": "ser de, estar para, estar por",
+  "x": "'ser' と 'estar' を使った決まり文句には、それぞれ独自の意味がある。'Ser de' は持ち主・出身・材料を表し、'estar para' は準備ができている、または〜する気分であること、'estar por' は〜したい気持ちがある、またはまさに〜しようとしていることを表す。公式：ser de + 名詞；estar para + 名詞；estar por + 不定詞。よくある間違い：\"Estoy a irme\"、正しくは \"Estoy por irme\"。コツ：'para' は気分や準備に、'por' はある行動へ傾く気持ちに使う（\"estoy para bromas\"）。例文：\"Ese reloj antiguo es de mi abuela.\", \"Hoy no estoy para bromas.\", \"Estoy por irme.\""
  },
  "clitic-redundancy": {
-  "t": "代名詞による目的語の反復",
-  "x": "目的語を前に出すと代名詞で繰り返します：\"A Pedro le di el libro.\" \"El informe ya lo envié.\" 直接目的語はlo・la、間接はleです。"
+  "t": "代名詞による目的語の重複",
+  "x": "目的語がトピックや強調のために文頭に来ると、スペイン語は動詞の前で代名詞を使ってそれを繰り返す。公式：目的語 + 代名詞 + 動詞；直接目的語の代名詞は 'lo, la, los, las'、間接目的語は 'le, les'。よくある間違い：\"El informe ya envié\"、正しくは \"El informe ya lo envié\"。コツ：英語は繰り返しを省く（'the report I already sent'）が、スペイン語では定の目的語が文頭に来るたびに代名詞が必要。例文：\"A Pedro le di el libro.\", \"El informe ya lo envié.\", \"Las llaves las dejé sobre la mesa.\""
  },
  "leismo-recognition": {
-  "t": "leísmo（理解用）",
-  "x": "スペインの一部では男性を指して\"lo\"の代わりに\"le\"を使います：\"Le vi ayer.\" 中南米の多くでは\"Lo vi ayer en la oficina.\"が普通です。"
+  "t": "レイスモ：見て分かればよい、使わない",
+  "x": "'Leísmo' とは、男性の直接目的語に 'lo' ではなく 'le' を使うこと。スペインではよくあり容認されるが、中南米の大半は 'lo' を使う。学習者は読むときに理解できればよく、自分では中立的な形を使う。公式：スペイン \"Le vi ayer\"；中立 \"Lo vi ayer\"。よくある間違い：\"El libro le compré\"、正しくは \"El libro lo compré\"。コツ：leísmo は男性の人にだけ起こり、物には使わない。例文：\"Lo vi ayer en la oficina.\", \"A Pedro lo llamé esta mañana.\", \"Lo conozco desde niño.\""
  },
  "ethical-dative": {
-  "t": "利害の与格",
-  "x": "\"me, te, le\"は影響を受ける人を示します：\"Se me durmió el niño en el carro.\" 動詞は影響を受ける人ではなく主語に一致します。"
+  "t": "利害の与格：se me, se le",
+  "x": "'me'、'te'、'le' などの代名詞を 'se' と並べて、何かが起きたことで誰が影響を受けるかを示す。多くは不意の出来事。起きた事柄が主語なので、動詞はそれに一致する。公式：se + me/te/le/nos/les + 動詞（事柄に一致）。よくある間違い：\"Se me olvidó las llaves\"、正しくは \"Se me olvidaron las llaves\"。コツ：スペイン語は「鍵が私にとって勝手に忘れられた」と言うので、私は主語ではない。例文：\"Se me durmió el niño en el carro.\", \"A la señora se le escapó el perro esta mañana.\", \"No te me vayas a enfermar justo antes del viaje.\""
  },
  "speech-verbs-reporting": {
-  "t": "多彩な伝達動詞",
-  "x": "\"asegurar\"、\"admitir\"、\"advertir\"は話し手の態度を示します：\"Aseguró que no había visto nada.\" 主語が同じなら\"admitió haberse equivocado.\"です。"
+  "t": "より豊かな報告動詞",
+  "x": "'decir' 以外にも、報告動詞は話し手の態度を表す：'asegurar'（断言する）、'admitir'（認める）、'negar'（否定する）、'prometer'（約束する）、'advertir'（警告する）。公式：動詞 + 'que' + 節；主語が同じなら動詞 + 不定詞；警告には 'advertir de que'。よくある間違い：\"Admitió haber equivocado\"、正しくは \"Admitió haberse equivocado\"。コツ：主語が同じときは、不定詞のほうが 'que' より短く、改まった言い方になる。例文：\"Aseguró que no había visto nada.\", \"Admitió haberse equivocado.\", \"La vecina nos advirtió de que el piso estaba mojado.\""
  },
  "formal-connectors": {
-  "t": "改まった接続表現",
-  "x": "文章では対比に\"no obstante\"や\"sin embargo\"、結果に\"en consecuencia\"を使います：\"No obstante, los resultados fueron buenos.\""
+  "t": "書き言葉の改まった接続表現",
+  "x": "改まった書き言葉では、決まった接続表現で考えをつなぐ。'No obstante' と 'sin embargo' は「しかし」、'en consecuencia' と 'por consiguiente' は「その結果」を表す。公式：接続表現を節の初めに置き、その後にコンマを打つ。よくある間違い：\"sin obstante\"、正しくは \"no obstante\"。コツ：前半と後半を混ぜない。'no obstante' と 'sin embargo' が正しく、'sin obstante' や 'no embargo' は誤り。例文：\"No obstante, los resultados fueron buenos y, en consecuencia, seguiremos.\", \"El plan es caro; sin embargo, resulta necesario.\""
  },
  "hedging-stance": {
-  "t": "断定を和らげる表現",
-  "x": "\"cabe señalar que\"、\"en mi opinión\"、\"es posible que\"+接続法で主張を和らげます：\"Cabe señalar que, en mi opinión, el plan es viable.\""
+  "t": "ぼかし表現と立場の示し方",
+  "x": "慎重に聞こえるよう、決まった表現で主張を和らげる：'parece que'（直説法）、'cabe señalar que'（「〜と指摘しておくべきだ」）、'en mi opinión'、'es posible que' + 接続法。公式：ぼかし表現 + 'que' + 節；'es posible que' + 接続法。よくある間違い：\"Es posible que tiene efectos\"、正しくは \"Es posible que tenga efectos\"。コツ：'es posible que' は疑いを表すので接続法が必要。例文：\"Cabe señalar que, en mi opinión, el plan es viable.\", \"Es posible que la medida tenga efectos no deseados.\""
  },
  "formal-letter-register": {
-  "t": "改まった手紙の文体",
-  "x": "改まった手紙では\"usted\"、\"le\"、\"su\"と定型句を使います：\"Estimado señor Pérez: Le escribo para solicitar información.\" 宛名の後はコロンです。"
+  "t": "改まった文体とくだけた文体",
+  "x": "改まった手紙では 'usted' の形（'le'、'su'）と決まった書き出し・結びを使い、くだけたメッセージでは 'tú'、'te'、'tu' と 'Hola' を使う。公式：'Estimado/a' + 肩書き + 姓 + コロン；'Le escribo para' + 不定詞；'Le agradecería que' + 接続法不完全過去。よくある間違い：\"Hola señora Ramírez, te escribo\"、正しくは \"Estimada señora Ramírez: Le escribo\"。コツ：スペイン語の手紙の挨拶はコンマではなくコロンで終わる。例文：\"Estimado señor Pérez: Le escribo para solicitar información.\", \"Le agradecería que me enviara los requisitos.\", \"Quedo atento a su respuesta.\""
  },
  "cleft-sentences": {
-  "t": "serを使う強調構文",
-  "x": "強調するには\"ser\"+その要素+対応する関係詞を使います：\"Es en esta ciudad donde nací.\" 場所は\"donde\"、人は\"quien\"です。"
+  "t": "ser を使った分裂文",
+  "x": "分裂文は、ある要素に焦点を当てる：'ser' + 焦点の部分 + それに合う関係詞。公式：'es/fue' + 焦点 + 'donde'（場所）、'quien'（人）、'cuando'（時）；または 'lo que' + 節 + 'es' + 名詞または不定詞。よくある間違い：\"Lo que más me gusta está viajar\"、正しくは \"Lo que más me gusta es viajar\"。コツ：'ser' の時制はたいてい主動詞に合わせる：\"Fue mi tía quien me enseñó\"。例文：\"Lo que más me gusta es viajar.\", \"Es en esta ciudad donde nací.\", \"Fue mi tía quien me enseñó a cocinar.\""
  },
  "punctuation-spanish": {
-  "t": "スペイン語の句読法",
-  "x": "疑問文と感嘆文には始めと終わりの記号が必要です：\"¿Qué dices?\" \"¡No puede ser!\" 開きの記号は疑問が始まる位置に置きます。"
+  "t": "スペイン語の句読点：¿ ? ¡ !",
+  "x": "スペイン語は疑問文と感嘆文の両端に記号を付ける。始まりの記号は、文の途中であっても、疑問や感嘆が始まる位置に置く。公式：¿ ... ? と ¡ ... !；コロンは引用や会話を導き、ギユメ « » やダッシュで発言を示すこともできる。よくある間違い：\"Qué dices?\"、正しくは \"¿Qué dices?\"。コツ：逆さの記号は、読み手に早めにイントネーションを変えるよう知らせる道しるべ。例文：\"¿Qué dices?\", \"¡No puede ser!\", \"Si no te molesta, ¿puedes abrir la ventana?\""
  },
  "absolute-superlative": {
-  "t": "-ísimoなどの強調",
-  "x": "\"-ísimo\"は「非常に」を表し、性数一致します：\"Es riquísimo y facilísimo de preparar.\" \"muy\"や\"más\"は付けません。綴りが変わることがあります：\"rico, riquísimo\"。"
+  "t": "絶対最上級：-ísimo",
+  "x": "語尾 '-ísimo' は「きわめて」を意味し、性数に一致する。公式：語末の母音を落として '-ísimo, -ísima, -ísimos, -ísimas' を付ける；綴りが変わることもある（rico, riquísimo；largo, larguísimo；fácil, facilísimo）。よくある間違い：\"muy riquísimo\"、正しくは \"riquísimo\"。コツ：'-ísimo' にはすでに「とても」が入っているので、'muy' や 'más' は付けない。別の言い方として、'sumamente' + 形容詞は改まった表現、メキシコの 'rete' + 形容詞はくだけた表現。例文：\"Es riquísimo y facilísimo de preparar.\", \"Mis hermanos quedaron cansadísimos.\", \"El examen fue sumamente difícil.\""
  },
  "discourse-adverbs": {
-  "t": "態度を示す副詞",
-  "x": "\"efectivamente\"、\"lamentablemente\"、\"técnicamente hablando\"などは文全体にかかります：\"Efectivamente, eso es lo que dije.\""
+  "t": "態度を表す副詞：efectivamente など",
+  "x": "'-mente' で終わる副詞は文全体を枠づけられる：'efectivamente' は確認、'precisamente' はまさにそれだと指摘、'lamentablemente' は残念な気持ち、'técnicamente' は見方を限定する。公式：副詞 + コンマ + 節；副詞 = 女性形の形容詞 + '-mente'。よくある間違い：\"Lamentable, nadie se hizo responsable\"、正しくは \"Lamentablemente, nadie se hizo responsable\"。コツ：副詞は文全体へのコメントなので、形容詞だけではなく '-mente' が必要。例文：\"Efectivamente, eso es lo que dije.\", \"Lamentablemente, el vuelo se canceló.\""
  },
  "comparatives-proportional": {
-  "t": "cuanto más ... másとde lo que",
-  "x": "比例：「〜すればするほど」：\"Cuanto más estudio, más aprendo.\" 節の前の「〜より」は\"de lo que\"です：\"más largo de lo que pensaba.\""
+  "t": "cuanto más ... más；de lo que",
+  "x": "'Cuanto más ... más' は「〜すればするほど…」の意味。比較のあとに節全体が続くとき、'de lo que' は「〜よりも」を表す。公式：cuanto + más/menos + 節、+ más/menos/mejor/peor + 節；más + 形容詞 + 'de lo que' + 動詞。よくある間違い：\"más largo que esperábamos\"、正しくは \"más largo de lo que esperábamos\"。コツ：前半と後半は対応していて、英語の 'the more ..., the more ...' と同じ。例文：\"Cuanto más estudio, más aprendo.\", \"Cuanto menos duermo, peor me concentro.\", \"El viaje fue más largo de lo que esperábamos.\""
  },
  "subj-fixed-expressions": {
   "t": "接続法の決まり文句",
-  "x": "願いや定型句は主動詞なしで接続法を使います：\"¡Que descanses!\" \"¡Viva la libertad!\" \"que yo sepa\"（私の知る限り）もあります。"
+  "x": "願望や決まり文句は、主動詞なしで接続法を使う。口に出さない「〜を願う」「〜だといいが」が含意されているためであることが多い。公式：'que' + 接続法で相手への願い；'viva / vivan' で「万歳」；'que yo sepa'（「私の知る限り」）；'sea como fuere'（「とにかく」、古い 'fuere' を含む）。よくある間違い：\"¡Que descansas!\"、正しくは \"¡Que descanses!\"。コツ：各フレーズは出来合いのかたまりとして丸ごと覚える。例文：\"¡Que descanses!\", \"¡Viva la libertad!\", \"Que yo sepa, nadie ha llamado esta tarde.\""
  },
  "future-subjunctive-recognition": {
-  "t": "接続法未来（理解用）",
-  "x": "\"-re\"で終わる古い形で、ことわざや法律に現れます：\"Adonde fueres, haz lo que vieres.\" 現代では接続法現在を使います。"
+  "t": "未来接続法：読めればよい、使わない",
+  "x": "この古い時制は '-re' で終わり、ことわざや法律文に残っている。学習者は認識できればよく、使わない。今日では現在接続法か直説法が代わりに使われる。公式：点過去の語幹 + '-re, -res, -re'（fuere, vieres, incumpliere, hubiere）。よくある間違い：\"Si tuvieres tiempo, llámame\"、正しくは \"Si tienes tiempo, llámame\"。コツ：法律やことわざで '-re' を見たら、現在接続法として読む。例文：\"Adonde fueres, haz lo que vieres.\", \"Quien incumpliere el contrato pagará una multa.\", \"Quien incumpla el contrato pagará una multa.\""
  },
  "si-concessive": {
-  "t": "si bien・aun si・y si",
-  "x": "\"si bien\"は事実を認めます（直説法）。\"aun si\"は仮定の譲歩：\"aun si fuera falso\"。\"y si\"は可能性の提示、\"pero si\"は抗議です。"
+  "t": "si bien, aun si, y si",
+  "x": "'Si bien' + 直説法は、事実を認める（「〜ではあるが」）。'Aun si' + 接続法不完全過去は、仮定を認める（「たとえ〜でも」）。'Y si' は可能性を持ち出し、'¡Pero si ...!' は抗議を表す。公式：si bien + 直説法；aun si + 接続法不完全過去。よくある間違い：\"Si bien fuera cierto\"、正しくは \"Si bien es cierto\"。コツ：'si' がついていても、'si bien' は「もし」ではなく、事実を導く。例文：\"Si bien es cierto que mejoró, todavía falta mucho.\", \"Aun si fuera falso, no cambiaría nada.\", \"¡Pero si te lo dije ayer!\""
  },
  "imperfect-courtesy": {
   "t": "丁寧さと語りの線過去",
-  "x": "線過去は依頼を和らげます：\"Perdone, quería preguntarle algo.\" 出来事を生き生きと語るのにも使います。"
+  "x": "線過去は、英語の 'I was wondering' のように、依頼や質問を和らげる。書き手は生き生きとした語りにも使う。公式：'quería / deseaba / venía a' + 不定詞；語りでは、日付 + 線過去。よくある間違い：\"Perdone, quise preguntarle algo\"、正しくは \"Perdone, quería preguntarle algo\"。コツ：点過去の 'quise' は過去の一度の試みのように聞こえるので、丁寧さには線過去を使う。例文：\"Perdone, quería preguntarle algo.\", \"Buenas tardes, ¿qué deseaba la señora?\", \"En 1969, el ser humano pisaba por primera vez la Luna.\""
  },
  "historic-present": {
   "t": "歴史的現在",
-  "x": "歴史や体験談では、現在形で過去を生き生きと語れます：\"En 1492, Colón llega a América.\""
+  "x": "現在形は、歴史、見出し、逸話などで、過去の出来事を生き生きと語るために使える。過去の日付が、出来事が過去であることを示す。公式：過去の時を表す語 + 現在形、そして話は一つの時制で通す。よくある間違い：\"En 1492, Colón llegue a América\"、正しくは \"En 1492, Colón llega a América\"。コツ：英語でも同じことをする：'So I'm standing there...'。例文：\"En 1492, Colón llega a América.\", \"En 1810 comienzan las primeras luchas por la independencia.\", \"Estoy tranquilo en la fila y, de repente, un señor se me adelanta.\""
  },
  "pret-anterior-recognition": {
-  "t": "直前過去（理解用）",
-  "x": "\"hubo\"+過去分詞の文語時制で、直前に起きた動作を表します：\"Apenas hubo terminado, salió corriendo.\" 話し言葉では点過去を使います。"
+  "t": "前過去：読めればよい、使わない",
+  "x": "この文語的な時制は 'hubo' + 過去分詞を使い、'apenas'、'cuando'、'en cuanto'、'después que' の後で、別の過去の動作の直前に完了した動作を表す。話し言葉では点過去を使う。公式：hube, hubiste, hubo, hubimos, hubieron + 過去分詞。よくある間違い：\"Apenas hubo terminó\"、正しくは \"Apenas hubo terminado\"。コツ：過去分詞は変化せず、日常会話では \"Apenas terminó, salió\" が同じ働きをする。例文：\"Apenas hubo terminado, salió corriendo.\", \"Cuando hubo llegado, todos se levantaron.\", \"Apenas terminó, salió corriendo.\""
  },
  "conditional-rumour": {
-  "t": "伝聞の過去未来",
-  "x": "報道は未確認の情報に過去未来形を使います：\"Según el diario, el presidente habría renunciado.\" 「〜とされる」の意味です。"
+  "t": "ニュースの伝聞の条件法",
+  "x": "ニュースでは、未確認の情報に条件法を使い、英語の 'reportedly' や 'allegedly' のような意味になる。公式：単純条件法（'estaría planeando'）は現在、複合条件法 'habría' + 過去分詞は以前を表し、しばしば 'según' を伴う。よくある間違い：\"Según fuentes, el ministro haya renunciado\"、正しくは \"Según fuentes, el ministro habría renunciado\"。コツ：ニュースでは「〜だろう」ではなく「〜と伝えられている」と読む。例文：\"Según el diario, el presidente habría renunciado.\", \"La empresa estaría planeando cerrar dos plantas.\", \"Los ladrones habrían entrado por una ventana.\""
  },
  "passive-progressive": {
-  "t": "進行形の受け身",
-  "x": "\"estar siendo\"+過去分詞は進行中の受け身です：\"El proyecto está siendo evaluado por expertos.\" 分詞は性数一致します。硬い表現です。"
+  "t": "進行中の受動：estar siendo",
+  "x": "'Estar siendo' + 過去分詞は、英語の 'is being evaluated' のように、進行中の受動の動作を表す。改まった表現で、話し言葉ではむしろ 'se está' + ジェルンディオが好まれる。公式：estar（活用）+ 'siendo' + 過去分詞（主語に一致）。よくある間違い：\"Las denuncias están siendo investigados\"、正しくは \"Las denuncias están siendo investigadas\"。コツ：'is being + 過去分詞' に一語ずつ対応する。例文：\"El proyecto está siendo evaluado por expertos.\", \"Las denuncias están siendo investigadas por un juez.\", \"Se está construyendo un puente.\""
  },
  "clitics-gerund-infinitive": {
-  "t": "不定詞・gerundioと二つの代名詞",
-  "x": "順序は間接→直接で、\"lo/la\"の前の\"le\"は\"se\"になります。後ろに付けるとアクセントが必要です：\"Estaba dándoselo cuando entró él.\""
+  "t": "連なる代名詞の接語",
+  "x": "不定詞、ジェルンディオ、命令形では、代名詞は動詞の末尾に付く。代名詞が二つのときは間接目的語、直接目的語の順で、'le/les' は 'lo/la/los/las' の前で 'se' になる。公式：動詞 + 間接 + 直接、強勢を保つためにアクセント符号を付ける：'dándoselo'、'devolvérselo'、'dímelo'。よくある間違い：\"darlelo\"、正しくは \"dárselo\"。コツ：'le lo' は決して使わない。衝突を避けるため 'se' が 'le' の代わりをする。例文：\"Estaba dándoselo cuando entró él.\", \"El libro es de Ana; tengo que devolvérselo hoy.\", \"Cuéntamelo todo.\""
  },
  "laismo-loismo-recognition": {
-  "t": "laísmoとloísmo（理解用）",
-  "x": "スペインの一部の話者は間接目的語に\"la\"や\"lo\"を使います。標準および中南米では\"le\"です：\"La vi ayer y le di el libro.\""
+  "t": "ライスモとロイスモ：見分けるだけ",
+  "x": "'Laísmo' と 'loísmo' は、間接目的語に 'la' や 'lo' を使うこと。スペインの一部の話者に見られるが、標準的ではなく、アメリカ大陸では使われない。学習者は見分けられればよく、自分では 'le' を使う。公式：直接目的語には 'lo, la'、間接目的語には男女とも 'le'。よくある間違い：\"La di el libro a María\"、正しくは \"Le di el libro a María\"。コツ：「誰に？」と問い、代名詞がそれに答えるなら 'le' になる。例文：\"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
  },
  "voseo-recognition": {
   "t": "voseo（理解用）",
