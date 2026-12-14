@@ -78,11 +78,23 @@ def synth(text, voice):
 def render(text, voice):
     t = normalize(spoken(text)); cs = chunks(t, whole_up_to=22)
     return assemble([(synth(c, voice), g) for c, _, g in cs], 24000)
+def _measure(raw, chain):
+    """loudnorm (chỉ đo) sau chuỗi lọc `chain` → (I, TP) của kết quả."""
+    F = ['ffmpeg', '-v', 'info', '-hide_banner', '-nostats', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', (chain + ',' if chain else '') + 'loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-']
+    m = subprocess.run(F, input=raw, capture_output=True).stderr.decode(); j = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
+    return float(j['input_i']), float(j['input_tp']), j
 def encode(pcm, dst):
-    raw = np.asarray(pcm, np.float32).tobytes(); F = ['ffmpeg', '-v', 'info', '-hide_banner', '-nostats', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-']
-    m = subprocess.run(F + ['-af', 'loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], input=raw, capture_output=True).stderr.decode()
-    j = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
-    af = f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
+    raw = np.asarray(pcm, np.float32).tobytes(); I, TP, j = _measure(raw, '')
+    g = -16 - I
+    if TP + g > -1.6:
+        # đỉnh nhọn (chatterbox: crest > 14 dB): loudnorm tuyến tính không đạt −16 LUFS mà vẫn giữ đỉnh ≤ −1,5 dBTP (thử CI 14/12: 14/22 clip −17…−22 LUFS) → tăng gain rồi limiter, đo lại, chỉnh gain ≤ 3 lượt
+        for _ in range(3):
+            chain = f'volume={g:.2f}dB,alimiter=limit=0.8:attack=2:release=50:level=false'; Io, _, _ = _measure(raw, chain)
+            if abs(Io + 16) < 0.3: break
+            g += -16 - Io
+        af = chain
+    else:
+        af = f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', af, '-ac', '1', '-ar', '24000', '-b:a', '64k', dst], input=raw, check=True)
 def pcm16(f):
     return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-']), np.float32).copy()
