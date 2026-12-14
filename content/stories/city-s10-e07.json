@@ -1,0 +1,555 @@
+{
+ "id": "city-s10-e07",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 7,
+ "level": "A2",
+ "title": "The Memory Room",
+ "summary": "In the memory room, Kit learns to describe a memory with simple words.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-adb4e9cb",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Victor": "carlos",
+  "Kit": "carlos",
+  "Emma": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Memory Room",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Welcome to the memory room.",
+     "img": "c1-p01-85869731",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I remember this star.",
+     "img": "c1-p02-ee19cbac",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Put the disk beside the screen.",
+     "img": "c1-p03-58f482d8",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I save a memory here?",
+     "img": "c1-p04-28d7d0ea",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, with permission from everyone.",
+     "img": "c1-p05-64c0ab4c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Some memories are private.",
+     "img": "c1-p06-a5cda2a3",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "What does private mean?",
+     "img": "c1-p07-a703ba22",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You choose who can see them.",
+     "img": "c1-p08-0b703118",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "May I share our rain memory?",
+     "img": "c1-p09-dcd6102d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You have my permission.",
+     "img": "c1-p10-8f3b6a51",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I remember the yellow umbrella.",
+     "img": "c1-p11-c82e4399",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Let us look at the photo.",
+     "img": "c1-p12-7b2b21ff",
+     "h": 810
+    }
+   ],
+   "words": [
+    "memory",
+    "remember",
+    "screen",
+    "save",
+    "permission",
+    "private",
+    "share",
+    "photo",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What marks the door?",
+     "options": [
+      "Blue moon",
+      "Violet star",
+      "Red circle"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Violet star\"."
+    },
+    {
+     "q": "What is needed to share?",
+     "options": [
+      "Money",
+      "A chair",
+      "Permission"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Permission\"."
+    },
+    {
+     "q": "What does Kit remember?",
+     "options": [
+      "Umbrella",
+      "Train",
+      "Cake"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"I remember the yellow umbrella.\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "What symbol is on the door?"
+   },
+   "say": {
+    "q": "Describe a memory.",
+    "a": [
+     "I remember the yellow umbrella."
+    ]
+   }
+  },
+  {
+   "title": "A Funny Photo",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "That photo shows my umbrella.",
+     "img": "c2-p01-ba16388c",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I remember your umbrella, Leo.",
+     "img": "c2-p02-52cca32b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Please do not forget its owner.",
+     "img": "c2-p03-f95cc902",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "May I share this photo?",
+     "img": "c2-p04-66f8cf59",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, you have my permission.",
+     "img": "c2-p05-50197ae8",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can save this memory.",
+     "img": "c2-p06-e3f23bd7",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Wait, that photo shows my shoe!",
+     "img": "c2-p07-cb2c1762",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I remember your wet shoe.",
+     "img": "c2-p08-fc1515b6",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That memory can stay private.",
+     "img": "c2-p09-13b19fab",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I will not share it.",
+     "img": "c2-p10-2a29a552",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Please delete that photo.",
+     "img": "c2-p11-43d58e44",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "You can delete it here.",
+     "img": "c2-p12-31ec1135",
+     "h": 810
+    }
+   ],
+   "words": [
+    "photo",
+    "remember",
+    "forget",
+    "share",
+    "permission",
+    "memory",
+    "save",
+    "private",
+    "delete"
+   ],
+   "quiz": [
+    {
+     "q": "Whose umbrella is it?",
+     "options": [
+      "Kit",
+      "Victor",
+      "Leo"
+     ],
+     "answer": 2,
+     "explain": "Kit says, \"I remember your umbrella, Leo.\""
+    },
+    {
+     "q": "What funny photo appears?",
+     "options": [
+      "Shoe",
+      "Hat",
+      "Cup"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Wait, that photo shows my shoe!\""
+    },
+    {
+     "q": "What does Leo want?",
+     "options": [
+      "Buy shoes",
+      "Delete photo",
+      "Print photo"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Please delete that photo.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What object appears on the screen?"
+   },
+   "say": {
+    "q": "Ask permission to share a photo.",
+    "a": [
+     "May I share this photo?"
+    ]
+   }
+  },
+  {
+   "title": "Keep or Delete",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Did you delete the shoe photo?",
+     "img": "c3-p01-d5996acd",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Yes, I did not forget.",
+     "img": "c3-p02-8fb8501f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should keep private things safe.",
+     "img": "c3-p03-2d8277cb",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I save our rain lesson?",
+     "img": "c3-p04-f58ab8a2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, remember how Maya helped.",
+     "img": "c3-p05-27f2293b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I will save that lesson.",
+     "img": "c3-p06-1dfbda83",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Do not forget to check power.",
+     "img": "c3-p07-76f23ac3",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The battery looks low.",
+     "img": "c3-p08-dd349464",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "This screen needs power.",
+     "img": "c3-p09-d56e2fd8",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we share the lesson later?",
+     "img": "c3-p10-a25176b0",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, the disk has a copy.",
+     "img": "c3-p11-619312c2",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "We should charge the battery.",
+     "img": "c3-p12-c2ebf3ce",
+     "h": 810
+    }
+   ],
+   "words": [
+    "photo",
+    "delete",
+    "forget",
+    "private",
+    "save",
+    "remember",
+    "power",
+    "battery",
+    "screen",
+    "share"
+   ],
+   "quiz": [
+    {
+     "q": "What was deleted?",
+     "options": [
+      "Shoe photo",
+      "Rain lesson",
+      "Disk"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Did you delete the shoe photo?\""
+    },
+    {
+     "q": "What looks low?",
+     "options": [
+      "Door",
+      "Battery",
+      "Table"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"The battery looks low.\""
+    },
+    {
+     "q": "Where is a copy?",
+     "options": [
+      "Shoe",
+      "Umbrella",
+      "Disk"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Yes, the disk has a copy.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Is the battery icon full or low?"
+   },
+   "say": {
+    "q": "Suggest charging a battery.",
+    "a": [
+     "We should charge the battery."
+    ]
+   }
+  },
+  {
+   "title": "The Lights Go Out",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "The power is getting weak.",
+     "img": "c4-p01-d8cc389b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My battery is still full.",
+     "img": "c4-p02-752628cc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you save the disk safely?",
+     "img": "c4-p03-e58653c7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I will save it here.",
+     "img": "c4-p04-6093a275",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Do not delete the saved lesson.",
+     "img": "c4-p05-bf86f31d",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I will not forget.",
+     "img": "c4-p06-f41c8ea7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The screen is dark now.",
+     "img": "c4-p07-fd80d28e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The building has lost power.",
+     "img": "c4-p08-1fd8b5ee",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can my battery help us?",
+     "img": "c4-p09-1af94f3b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should find a safe route.",
+     "img": "c4-p10-db6949a3",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I remember the garden route.",
+     "img": "c4-p11-7b22ff7b",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Let us check the corridor first.",
+     "img": "c4-p12-60e6f3c1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "power",
+    "battery",
+    "save",
+    "delete",
+    "forget",
+    "screen",
+    "remember"
+   ],
+   "quiz": [
+    {
+     "q": "What has stopped?",
+     "options": [
+      "Friendship",
+      "Building power",
+      "Rain"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"The building has lost power.\""
+    },
+    {
+     "q": "Where is the disk?",
+     "options": [
+      "Garden",
+      "Lift",
+      "Storage tray"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Storage tray\"."
+    },
+    {
+     "q": "What will they check?",
+     "options": [
+      "Corridor",
+      "Shoe",
+      "Photo"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Let us check the corridor first.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What appears beside the violet star?"
+   },
+   "say": {
+    "q": "Explain how to delete a photo.",
+    "a": [
+     "You can delete it here."
+    ]
+   }
+  }
+ ]
+}

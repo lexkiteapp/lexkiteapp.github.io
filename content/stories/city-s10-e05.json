@@ -1,0 +1,553 @@
+{
+ "id": "city-s10-e05",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 5,
+ "level": "A2",
+ "title": "A Better Choice",
+ "summary": "Emma and Kit compare possible solutions and learn how to make a better choice.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-62d155dc",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Kit": "carlos",
+  "Victor": "carlos",
+  "Emma": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Two Arrows",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "Which route is better?",
+     "img": "c1-p01-0ba4ffe1",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "One route leads to the garden.",
+     "img": "c1-p02-d7ac1910",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The other leads to the lift.",
+     "img": "c1-p03-c8102c5a",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The lift looks faster.",
+     "img": "c1-p04-08943e0c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We should compare both routes.",
+     "img": "c1-p05-93840a7c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The garden route is longer.",
+     "img": "c1-p06-43659802",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Is the garden quiet?",
+     "img": "c1-p07-16dcb959",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Usually, but look outside first.",
+     "img": "c1-p08-a652498e",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "How do we decide?",
+     "img": "c1-p09-f6c039bd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can compare the paths.",
+     "img": "c1-p10-041936a7",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "A good choice depends on people.",
+     "img": "c1-p11-5c277741",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Let us check the lift.",
+     "img": "c1-p12-ff647314",
+     "h": 810
+    }
+   ],
+   "words": [
+    "route",
+    "garden",
+    "lift",
+    "compare",
+    "quiet",
+    "decide",
+    "choice"
+   ],
+   "quiz": [
+    {
+     "q": "Where does the leaf arrow lead?",
+     "options": [
+      "Garden",
+      "Lift",
+      "Workshop"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Garden\"."
+    },
+    {
+     "q": "Which route is longer?",
+     "options": [
+      "Lift",
+      "Garden",
+      "Neither"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"One route leads to the garden.\""
+    },
+    {
+     "q": "What should they compare?",
+     "options": [
+      "Cups",
+      "Cards",
+      "Routes"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"We should compare both routes.\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "Which icon marks the garden?"
+   },
+   "say": {
+    "q": "Ask which route is better.",
+    "a": [
+     "Which route is better?"
+    ]
+   }
+  },
+  {
+   "title": "The Busy Lift",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "The lift is crowded.",
+     "img": "c2-p01-55c572d4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Leo needs to carry that box.",
+     "img": "c2-p02-887c7264",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I cannot carry it through there.",
+     "img": "c2-p03-fb2c8cb2",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The lift is faster than walking.",
+     "img": "c2-p04-97802c9b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Not when it is crowded!",
+     "img": "c2-p05-681ba4f0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A quiet route may be better.",
+     "img": "c2-p06-58754d1d",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we compare the waiting times?",
+     "img": "c2-p07-bc290355",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My box needs more space.",
+     "img": "c2-p08-80282f15",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The garden is safer for this box.",
+     "img": "c2-p09-7d57177b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I must decide carefully.",
+     "img": "c2-p10-d160631c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can you carry my umbrella?",
+     "img": "c2-p11-9d2ca6d1",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Yes, that is an easy choice.",
+     "img": "c2-p12-6e5fbb43",
+     "h": 810
+    }
+   ],
+   "words": [
+    "lift",
+    "carry",
+    "route",
+    "quiet",
+    "compare",
+    "garden",
+    "decide",
+    "umbrella",
+    "choice"
+   ],
+   "quiz": [
+    {
+     "q": "Who has a parcel?",
+     "options": [
+      "Victor",
+      "Leo",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "Why avoid the lift?",
+     "options": [
+      "It is crowded",
+      "It is broken",
+      "It is dark"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"The lift is crowded.\""
+    },
+    {
+     "q": "What does Kit carry?",
+     "options": [
+      "A chair",
+      "A cup",
+      "An umbrella"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Can you carry my umbrella?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What color is the umbrella?"
+   },
+   "say": {
+    "q": "Compare the lift and walking.",
+    "a": [
+     "The lift is faster than walking."
+    ]
+   }
+  },
+  {
+   "title": "The Garden Path",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This garden route is quiet.",
+     "img": "c3-p01-c98b2634",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can carry the box easily here.",
+     "img": "c3-p02-0a257d66",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This choice feels better.",
+     "img": "c3-p03-9222e0fe",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The wide path is safer than the lift.",
+     "img": "c3-p04-a74b927f",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "But is it faster now?",
+     "img": "c3-p05-f7914abd",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We are already moving.",
+     "img": "c3-p06-9d42e9df",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The lift was crowded.",
+     "img": "c3-p07-94235e64",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You can decide using new information.",
+     "img": "c3-p08-be81c4ad",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Keep the umbrella close, please.",
+     "img": "c3-p09-400142a5",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I am carrying it with two hands!",
+     "img": "c3-p10-32db7e44",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Keep it folded and low, please.",
+     "img": "c3-p11-c048a1c1",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "A safer choice for everyone.",
+     "img": "c3-p12-f74cb390",
+     "h": 810
+    }
+   ],
+   "words": [
+    "route",
+    "garden",
+    "quiet",
+    "carry",
+    "choice",
+    "lift",
+    "decide",
+    "umbrella",
+    "hand"
+   ],
+   "quiz": [
+    {
+     "q": "How is the garden path?",
+     "options": [
+      "Crowded",
+      "Quiet",
+      "Closed"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"This garden route is quiet.\""
+    },
+    {
+     "q": "Why is the path safer?",
+     "options": [
+      "It is wide",
+      "It is dark",
+      "It is steep"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The wide path is safer than the lift.\""
+    },
+    {
+     "q": "How should Kit hold the umbrella?",
+     "options": [
+      "Open",
+      "High",
+      "Low"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Low\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Is the umbrella open or folded?"
+   },
+   "say": {
+    "q": "Compare the safety of two paths.",
+    "a": [
+     "The wide path is safer than the lift."
+    ]
+   }
+  },
+  {
+   "title": "The Rain Symbol",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "We made a good choice.",
+     "img": "c4-p01-e664efc5",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The quiet route helped us.",
+     "img": "c4-p02-7159c790",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You did not choose only the faster path.",
+     "img": "c4-p03-04a641cf",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can compare and decide now.",
+     "img": "c4-p04-033eb409",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Look at that violet star.",
+     "img": "c4-p05-889c182e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a cloud beside it.",
+     "img": "c4-p06-2d27e405",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "And an umbrella below it!",
+     "img": "c4-p07-405bd452",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We should keep this umbrella.",
+     "img": "c4-p08-fa3305de",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Rain is coming toward the garden.",
+     "img": "c4-p09-026efb21",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Is the covered route safer?",
+     "img": "c4-p10-aafc60a5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, we should stay under cover.",
+     "img": "c4-p11-6c812c03",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can a robot learn about rain?",
+     "img": "c4-p12-c439cef6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "choice",
+    "route",
+    "quiet",
+    "compare",
+    "decide",
+    "umbrella",
+    "garden",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What is beside the star?",
+     "options": [
+      "A cloud",
+      "A chair",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"There is a cloud beside it.\""
+    },
+    {
+     "q": "What is coming?",
+     "options": [
+      "Snow",
+      "Rain",
+      "A bus"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Rain is coming toward the garden.\""
+    },
+    {
+     "q": "Where should they stay?",
+     "options": [
+      "Outside",
+      "In the lift",
+      "Under cover"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Yes, we should stay under cover.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "Which object appears below the star and cloud?"
+   },
+   "say": {
+    "q": "Suggest staying under cover.",
+    "a": [
+     "We should stay under cover."
+    ]
+   }
+  }
+ ]
+}

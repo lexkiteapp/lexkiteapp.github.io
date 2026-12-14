@@ -1,0 +1,557 @@
+{
+ "id": "city-s10-e06",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 6,
+ "level": "A2",
+ "title": "The Rain Test",
+ "summary": "In the rain, Kit learns to ask for permission and help.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-52d8bc05",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Kit": "carlos",
+  "Emma": "ama",
+  "Leo": "carlos",
+  "Maya": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Under the Glass",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "The rain is getting heavier.",
+     "img": "c1-p01-17ef429f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This shelter keeps everyone dry.",
+     "img": "c1-p02-c0b15ec5",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My umbrella is ready.",
+     "img": "c1-p03-1430949b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "May I borrow your umbrella?",
+     "img": "c1-p04-7cb60d00",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Of course, you have my permission.",
+     "img": "c1-p05-55ec2b2b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I protect the box with it?",
+     "img": "c1-p06-96a9bb6f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Be careful near the wet floor.",
+     "img": "c1-p07-16d6f7f5",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This shelter keeps us dry.",
+     "img": "c1-p08-2f6bf30d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The rain might stop soon.",
+     "img": "c1-p09-723ecefc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can wait in this shelter.",
+     "img": "c1-p10-ac79cf20",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I will protect my new umbrella!",
+     "img": "c1-p11-0cce17c6",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "It is still my umbrella, Kit.",
+     "img": "c1-p12-601219a9",
+     "h": 810
+    }
+   ],
+   "words": [
+    "rain",
+    "dry",
+    "shelter",
+    "umbrella",
+    "borrow",
+    "permission",
+    "protect",
+    "wet",
+    "careful",
+    "kit"
+   ],
+   "quiz": [
+    {
+     "q": "What is falling?",
+     "options": [
+      "Rain",
+      "Snow",
+      "Leaves"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Rain\"."
+    },
+    {
+     "q": "Who owns the umbrella?",
+     "options": [
+      "Emma",
+      "Leo",
+      "Kit"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "Where do they wait?",
+     "options": [
+      "Street",
+      "Lift",
+      "Shelter"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"We can wait in this shelter.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What color is the umbrella?"
+   },
+   "say": {
+    "q": "Ask to borrow an umbrella.",
+    "a": [
+     "May I borrow your umbrella?"
+    ]
+   }
+  },
+  {
+   "title": "A Wet Parcel",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Could you help me find a towel?",
+     "img": "c2-p01-58539c65",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your box looks wet.",
+     "img": "c2-p02-f2aa4c68",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The rain caught me outside.",
+     "img": "c2-p03-871315dc",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "May I borrow a towel?",
+     "img": "c2-p04-630229b5",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, you have my permission.",
+     "img": "c2-p05-c27bc9a4",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "We should protect the parcel.",
+     "img": "c2-p06-f1278f6f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Be careful with the damp corner.",
+     "img": "c2-p07-9dad3880",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This towel will keep it dry.",
+     "img": "c2-p08-6c3c4df8",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Thank you for your help.",
+     "img": "c2-p09-c5f03ea8",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Is the wet box safe now?",
+     "img": "c2-p10-3c26b948",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should check inside later.",
+     "img": "c2-p11-04f36451",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Let us take it to the workshop.",
+     "img": "c2-p12-80c8a446",
+     "h": 810
+    }
+   ],
+   "words": [
+    "towel",
+    "wet",
+    "rain",
+    "borrow",
+    "permission",
+    "protect",
+    "careful",
+    "dry",
+    "damp",
+    "workshop"
+   ],
+   "quiz": [
+    {
+     "q": "What does Maya need?",
+     "options": [
+      "A map",
+      "A towel",
+      "A chair"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A towel\"."
+    },
+    {
+     "q": "What is damp?",
+     "options": [
+      "The shelf",
+      "The screen",
+      "The parcel"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The parcel\"."
+    },
+    {
+     "q": "Where will they go?",
+     "options": [
+      "Workshop",
+      "Street",
+      "Lift"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Workshop\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What is on the shelf?"
+   },
+   "say": {
+    "q": "Ask for help finding a towel.",
+    "a": [
+     "Could you help me find a towel?"
+    ]
+   }
+  },
+  {
+   "title": "The Dry Workshop",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Put the wet parcel here, please.",
+     "img": "c3-p01-e735f19b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "May I borrow the scissors?",
+     "img": "c3-p02-6aa55580",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, you have my permission.",
+     "img": "c3-p03-f0c057dd",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Be careful with the lid.",
+     "img": "c3-p04-28a7fd6b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The inside is dry!",
+     "img": "c3-p05-3be16410",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Did the towel protect it?",
+     "img": "c3-p06-83cfd12a",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The inner case protected it.",
+     "img": "c3-p07-27b30316",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can we record this lesson?",
+     "img": "c3-p08-22d0bb9e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We can save a memory.",
+     "img": "c3-p09-f0475bde",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "A memory of helping someone.",
+     "img": "c3-p10-e9cbd1e5",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I want to record our teamwork.",
+     "img": "c3-p11-ae8cb014",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Then look at this disk.",
+     "img": "c3-p12-397195f7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "wet",
+    "borrow",
+    "permission",
+    "careful",
+    "dry",
+    "protect",
+    "towel",
+    "record",
+    "memory",
+    "inner"
+   ],
+   "quiz": [
+    {
+     "q": "What is inside the parcel?",
+     "options": [
+      "A shoe",
+      "A cup",
+      "A star disk"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A star disk\"."
+    },
+    {
+     "q": "What protected the disk?",
+     "options": [
+      "Inner case",
+      "Umbrella",
+      "Chair"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"The inner case protected it.\""
+    },
+    {
+     "q": "What does Kit want to record?",
+     "options": [
+      "A song",
+      "Teamwork",
+      "Weather only"
+     ],
+     "answer": 1,
+     "explain": "Kit says, \"I want to record our teamwork.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What symbol is inside the clear case?"
+   },
+   "say": {
+    "q": "Suggest protecting a parcel.",
+    "a": [
+     "We should protect the parcel."
+    ]
+   }
+  },
+  {
+   "title": "A Memory to Keep",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "This disk can record a memory.",
+     "img": "c4-p01-7c440e9c",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I record the rain test?",
+     "img": "c4-p02-16874e1b",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, but ask everyone first.",
+     "img": "c4-p03-35050edb",
+     "h": 720
+    },
+    {
+     "who": "Kit",
+     "text": "May I save our memory, Maya?",
+     "img": "c4-p04-d655a5f3",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, I give you permission.",
+     "img": "c4-p05-76868e71",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Would you like to see it?",
+     "img": "c4-p06-857bbdeb",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, that was a kind choice.",
+     "img": "c4-p07-5df8b173",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The memory room is nearby.",
+     "img": "c4-p08-8be654d5",
+     "h": 720
+    },
+    {
+     "who": "Kit",
+     "text": "Can we visit the memory room?",
+     "img": "c4-p09-70cc5d65",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Tomorrow, we can explore it together.",
+     "img": "c4-p10-3566cbff",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Would you like your umbrella back, Leo?",
+     "img": "c4-p11-60e1019a",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, before you record it as yours!",
+     "img": "c4-p12-47f0ea51",
+     "h": 810
+    }
+   ],
+   "words": [
+    "memory",
+    "record",
+    "rain",
+    "permission",
+    "umbrella",
+    "nearby"
+   ],
+   "quiz": [
+    {
+     "q": "What can the disk record?",
+     "options": [
+      "A memory",
+      "A meal",
+      "A seat"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"This disk can record a memory.\""
+    },
+    {
+     "q": "Whose permission does Kit ask?",
+     "options": [
+      "Nobody",
+      "Maya",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "Where will they visit tomorrow?",
+     "options": [
+      "Lift",
+      "Garden",
+      "Memory room"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"The memory room is nearby.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Which symbol marks the doorway?"
+   },
+   "say": {
+    "q": "Offer to show someone a memory.",
+    "a": [
+     "Would you like to see it?"
+    ]
+   }
+  }
+ ]
+}

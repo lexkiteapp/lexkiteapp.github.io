@@ -17,6 +17,7 @@ const PACK = {
   'city-s07': 'city-s07',
   'city-s08': 'city-s08',
   'city-s09': 'city-s09',
+  'city-s10': 'city-s10',
 }, KEYS = {
   city_s02: '1',
   city_s03: '1',
@@ -26,6 +27,7 @@ const PACK = {
   city_s07: '1',
   city_s08: '1',
   city_s09: '1',
+  city_s10: '1',
 }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
 const WAIT = {
   'city-s02': [2, 4, 6],
@@ -141,6 +143,7 @@ for (const [cfg, ls, on] of [[{ city: '1', city_s04: '1', city_kill: '1' }, { 'l
   const A = await app({ hash: '#/stories', cfg: { city: '1', city_s04: '1' } }); await A.go(); ok(/24/.test(A.$('.cm-entry').textContent), 'lối vào đếm đủ tập hai seri');
   await A.go('#/stories/city'); ok(A.$$('.cm-ses [role=radio]').length === 2 && A.$('.cm-ses [aria-checked="true"]').textContent === 'The Last Envelope' && A.log.need.join() === 'city,city1', 'hai seri: nút chọn, mở S01 trước, chưa tải S04');
   { const B = await app({ hash: '#/stories/city-s02-e01/0/0', cfg: { city: '1', city_s02: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s02/e01/c1-p01-') && B.log.need.join() === 'city,city2', 'S02: công tắc riêng, chỉ tải gói S02'); const D = await app({ hash: '#/stories/city-s02-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S02'); }
+  { const B = await app({ hash: '#/stories/city-s10-e01/0/0', cfg: { city: '1', city_s10: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s10/e01/c1-p01-') && B.log.need.join() === 'city,city10', 'S10: công tắc riêng, chỉ tải gói S10'); const D = await app({ hash: '#/stories/city-s10-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S10'); }
   { const B = await app({ hash: '#/stories/city-s05-e01/0/0', cfg: { city: '1', city_s05: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s05/e01/c1-p01-') && B.log.need.join() === 'city,city5', 'S05: công tắc riêng, chỉ tải gói S05'); const D = await app({ hash: '#/stories/city-s05-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S05'); }
   { const B = await app({ hash: '#/stories/city-s03-e01/0/0', cfg: { city: '1', city_s03: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s03/e01/c1-p01-') && B.log.need.join() === 'city,city3', 'S03: công tắc riêng, chỉ tải gói S03'); const D = await app({ hash: '#/stories/city-s03-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S03'); }
   { const B = await app({ hash: '#/stories/city-s08-e01/0/0', cfg: { city: '1', city_s08: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s08/e01/c1-p01-') && B.log.need.join() === 'city,city8', 'S08: công tắc riêng, chỉ tải gói S08'); const D = await app({ hash: '#/stories/city-s08-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S08'); }

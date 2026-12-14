@@ -1,0 +1,563 @@
+{
+ "id": "city-s10-e02",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 2,
+ "level": "A1",
+ "title": "The Wrong Delivery",
+ "summary": "Kit delivers a parcel to the wrong place, and the friends work out how to fix the mistake.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-6978d3c5",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Kit": "carlos",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Parcel",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Where is that box from?",
+     "img": "c1-p01-e1826d6f",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "This box is for Maya.",
+     "img": "c1-p02-2291ee89",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you check the address?",
+     "img": "c1-p03-48bd17c2",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The address is here.",
+     "img": "c1-p04-295c7ffb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please take the box to Maya.",
+     "img": "c1-p05-8c3d46d6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can bring it to Maya.",
+     "img": "c1-p06-37def91c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The lift is on the left.",
+     "img": "c1-p07-16d12fbe",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Left, not right.",
+     "img": "c1-p08-14c00cd4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Check the floor, too.",
+     "img": "c1-p09-f4bcc13b",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a bag.",
+     "img": "c1-p10-94d022e9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That bag is mine.",
+     "img": "c1-p11-026fa13d",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Thank you, James.",
+     "img": "c1-p12-9da1606a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "box",
+    "address",
+    "check",
+    "take",
+    "bring",
+    "lift",
+    "left",
+    "right",
+    "floor",
+    "bag",
+    "thank"
+   ],
+   "quiz": [
+    {
+     "q": "Who needs the parcel?",
+     "options": [
+      "Maya",
+      "James",
+      "Emma"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "Where is the lift?",
+     "options": [
+      "Right",
+      "Left",
+      "Outside"
+     ],
+     "answer": 1,
+     "explain": "James says, \"The lift is on the left.\""
+    },
+    {
+     "q": "Whose bag is blue?",
+     "options": [
+      "Kit",
+      "Maya",
+      "James"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"James\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What symbol is on the parcel?"
+   },
+   "say": {
+    "q": "Ask someone to check an address.",
+    "a": [
+     "Can you check the address?"
+    ]
+   }
+  },
+  {
+   "title": "The Wrong Floor",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "Is this the right floor?",
+     "img": "c2-p01-3e7b44f7",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Hello, Kit. Nice box!",
+     "img": "c2-p02-6b799637",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I bring this to you?",
+     "img": "c2-p03-26357404",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Is that my address?",
+     "img": "c2-p04-e5d5638e",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "You have a bag, too.",
+     "img": "c2-p05-7cc18a93",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, but this box is wrong.",
+     "img": "c2-p06-8ebd5bab",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Wrong box or wrong floor?",
+     "img": "c2-p07-643262bc",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Wrong floor, little friend.",
+     "img": "c2-p08-20aebd99",
+     "h": 720
+    },
+    {
+     "who": "Kit",
+     "text": "Where is the lift?",
+     "img": "c2-p09-ed130361",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Go right, then turn left.",
+     "img": "c2-p10-a3bc90ab",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Please check my bag.",
+     "img": "c2-p11-a6079bf9",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "You have no bag, Kit!",
+     "img": "c2-p12-ffa7d40b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "floor",
+    "right",
+    "box",
+    "bring",
+    "address",
+    "bag",
+    "wrong",
+    "lift",
+    "left",
+    "check",
+    "kit"
+   ],
+   "quiz": [
+    {
+     "q": "Who is on this floor?",
+     "options": [
+      "Maya",
+      "Leo",
+      "Emma"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What is wrong?",
+     "options": [
+      "The floor",
+      "The parcel color",
+      "The lift"
+     ],
+     "answer": 0,
+     "explain": "Kit says, \"Wrong box or wrong floor?\""
+    },
+    {
+     "q": "Does Kit have a bag?",
+     "options": [
+      "Yes",
+      "Two",
+      "No"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"No\"."
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "What symbol is beside Leo’s desk?"
+   },
+   "say": {
+    "q": "Ask about the floor.",
+    "a": [
+     "Is this the right floor?"
+    ]
+   }
+  },
+  {
+   "title": "Look at the Picture",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Kit, where is the box?",
+     "img": "c3-p01-fe508bb8",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I take it to Maya.",
+     "img": "c3-p02-49e19d15",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let us check the address.",
+     "img": "c3-p03-36cc7496",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I see a flower.",
+     "img": "c3-p04-fef4fbcc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Maya has a flower door.",
+     "img": "c3-p05-e4c7b0a7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "The lift goes up.",
+     "img": "c3-p06-faed11b4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This is the right floor.",
+     "img": "c3-p07-11e15925",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Left or right now?",
+     "img": "c3-p08-7d0e52f6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Turn left at the plant.",
+     "img": "c3-p09-eb1ca820",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can bring it there.",
+     "img": "c3-p10-f338200b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please take it inside.",
+     "img": "c3-p11-837313e6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Thank you for your help.",
+     "img": "c3-p12-9c7efc43",
+     "h": 810
+    }
+   ],
+   "words": [
+    "box",
+    "take",
+    "address",
+    "check",
+    "lift",
+    "floor",
+    "right",
+    "left",
+    "bring",
+    "thank",
+    "kit"
+   ],
+   "quiz": [
+    {
+     "q": "What marks Maya’s door?",
+     "options": [
+      "Gear",
+      "Flower",
+      "Moon"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Maya has a flower door.\""
+    },
+    {
+     "q": "Where does the lift go?",
+     "options": [
+      "Up",
+      "Outside",
+      "Down"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Up\"."
+    },
+    {
+     "q": "Where should Kit turn?",
+     "options": [
+      "At the desk",
+      "At the window",
+      "At the plant"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Turn left at the plant.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What stands at the corner?"
+   },
+   "say": {
+    "q": "Ask for a location.",
+    "a": [
+     "Where is the lift?"
+    ]
+   }
+  },
+  {
+   "title": "A Little Star",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Is this my box?",
+     "img": "c4-p01-fde22570",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Yes, here is your box.",
+     "img": "c4-p02-7d33f133",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Thank you for the delivery.",
+     "img": "c4-p03-8d7dec78",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I went to the wrong floor.",
+     "img": "c4-p04-0fa79849",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Always check the address first.",
+     "img": "c4-p05-0e657686",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can take a picture.",
+     "img": "c4-p06-f63023bd",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "You can bring this card back.",
+     "img": "c4-p07-718f040a",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Is that a star?",
+     "img": "c4-p08-0ed225bf",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, look at the back.",
+     "img": "c4-p09-847b083c",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Where is this chair?",
+     "img": "c4-p10-c40509b7",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "James can help you find it.",
+     "img": "c4-p11-3c829eb3",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I have a new job!",
+     "img": "c4-p12-bae87404",
+     "h": 810
+    }
+   ],
+   "words": [
+    "box",
+    "thank",
+    "floor",
+    "wrong",
+    "address",
+    "check",
+    "take",
+    "bring",
+    "delivery"
+   ],
+   "quiz": [
+    {
+     "q": "Who gets the parcel?",
+     "options": [
+      "Leo",
+      "Maya",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "What should Kit check first?",
+     "options": [
+      "Address",
+      "Water",
+      "Shoes"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"Always check the address first.\""
+    },
+    {
+     "q": "What is behind the star card?",
+     "options": [
+      "Flower",
+      "Gear",
+      "Chair"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Chair\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What picture is behind the star?"
+   },
+   "say": {
+    "q": "Give a polite instruction.",
+    "a": [
+     "Please take this card back."
+    ]
+   }
+  }
+ ]
+}
