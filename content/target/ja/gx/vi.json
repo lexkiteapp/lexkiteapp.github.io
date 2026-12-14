@@ -50,7 +50,6 @@
    "を": "を chỉ đánh dấu tân ngữ; nó không thêm nghĩa 'cũng'.",
    "に": "に chỉ thời gian hoặc nơi chốn; nó không có nghĩa 'cũng'.",
    "で": "で chỉ nơi chốn hoặc phương tiện, không có nghĩa 'cũng'.",
-   "が": "が đánh dấu chủ ngữ và không thêm nghĩa 'cũng'.",
    "へ": "へ chỉ hướng; nó không có nghĩa 'cũng'."
   }
  },
@@ -69,8 +68,7 @@
    "を": "を đánh dấu tân ngữ của động từ hành động; chủ ngữ, hoặc đối tượng của 好き, 上手 hay 怖い, đi với が.",
    "に": "に chỉ thời gian hoặc điểm đến, không chỉ chủ ngữ hay đối tượng của cảm xúc.",
    "で": "で chỉ nơi chốn hoặc phương tiện của hành động, không chỉ chủ ngữ.",
-   "へ": "へ chỉ hướng di chuyển, không chỉ chủ ngữ.",
-   "と": "と nghĩa là 'và' hoặc 'cùng với'; nó không đánh dấu chủ ngữ được."
+   "へ": "へ chỉ hướng di chuyển, không chỉ chủ ngữ."
   }
  },
  "wo-object": {
@@ -115,7 +113,6 @@
   "ow": {
    "を": "を đánh dấu tân ngữ của động từ; nơi hành động diễn ra đi với で.",
    "が": "が đánh dấu chủ ngữ; nơi diễn ra hành động dùng で.",
-   "は": "は biến nơi chốn thành chủ đề và mất nghĩa 'ở'; ở đây cần で.",
    "へ": "へ chỉ hướng di chuyển; ăn, chơi hay mua diễn ra ở một nơi, nên dùng で."
   }
  },
@@ -160,7 +157,8 @@
    "します": "します nghĩa là 'làm'; nó không nói rằng có cái gì ở đó.",
    "います": "います dành cho người và động vật; đồ vật như sách dùng あります.",
    "きます": "きます nghĩa là 'đến'; nó không diễn tả sự tồn tại.",
-   "ききます": "ききます nghĩa là 'nghe' hoặc 'hỏi'; nó không diễn tả sự tồn tại."
+   "ききます": "ききます nghĩa là 'nghe' hoặc 'hỏi'; nó không diễn tả sự tồn tại.",
+   "できます": "できます nghĩa là 'có thể làm được'; nó không diễn tả sự tồn tại."
   }
  },
  "location-ni-aru": {

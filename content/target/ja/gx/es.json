@@ -50,7 +50,6 @@
    "を": "を solo marca un objeto; no añade el sentido de 'también'.",
    "に": "に marca un momento o un lugar; no significa 'también'.",
    "で": "で marca un lugar o un medio, no 'también'.",
-   "が": "が marca un sujeto y no añade el sentido de 'también'.",
    "へ": "へ marca una dirección; no significa 'también'."
   }
  },
@@ -69,8 +68,7 @@
    "を": "を marca el objeto de un verbo de acción; el sujeto, o el objeto de 好き, 上手 o 怖い, lleva が.",
    "に": "に marca un momento o un destino, no el sujeto ni el objeto de un sentimiento.",
    "で": "で marca el lugar o el medio de una acción, no el sujeto.",
-   "へ": "へ marca la dirección de un movimiento, no el sujeto.",
-   "と": "と significa 'y' o 'con'; no puede marcar el sujeto."
+   "へ": "へ marca la dirección de un movimiento, no el sujeto."
   }
  },
  "wo-object": {
@@ -115,7 +113,6 @@
   "ow": {
    "を": "を marca el objeto del verbo; el lugar donde ocurre la acción lleva で.",
    "が": "が marca el sujeto; el lugar de una acción se marca con で.",
-   "は": "は convierte el lugar en tema y pierde el sentido de 'en'; aquí necesitas で.",
    "へ": "へ marca la dirección de un movimiento; comer, jugar o comprar ocurre en un lugar, con で."
   }
  },
@@ -160,7 +157,8 @@
    "します": "します significa 'hacer'; no dice que algo esté allí.",
    "います": "います es para personas y animales; cosas como los libros llevan あります.",
    "きます": "きます significa 'venir'; no expresa existencia.",
-   "ききます": "ききます significa 'escuchar' o 'preguntar'; no expresa existencia."
+   "ききます": "ききます significa 'escuchar' o 'preguntar'; no expresa existencia.",
+   "できます": "できます significa 'poder hacer'; no expresa existencia."
   }
  },
  "location-ni-aru": {

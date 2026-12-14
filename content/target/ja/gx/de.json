@@ -50,7 +50,6 @@
    "を": "を markiert nur ein Objekt; es fügt nicht die Bedeutung „auch“ hinzu.",
    "に": "に markiert einen Zeitpunkt oder Ort; es bedeutet nicht „auch“.",
    "で": "で markiert einen Ort oder ein Mittel, nicht „auch“.",
-   "が": "が markiert ein Subjekt und fügt nicht die Bedeutung „auch“ hinzu.",
    "へ": "へ markiert eine Richtung; es bedeutet nicht „auch“."
   }
  },
@@ -69,8 +68,7 @@
    "を": "を markiert das Objekt eines Handlungsverbs; das Subjekt oder der Gegenstand von 好き, 上手 oder 怖い nimmt が.",
    "に": "に markiert einen Zeitpunkt oder ein Ziel, nicht das Subjekt oder den Gegenstand eines Gefühls.",
    "で": "で markiert den Ort oder das Mittel einer Handlung, nicht das Subjekt.",
-   "へ": "へ markiert die Richtung einer Bewegung, nicht das Subjekt.",
-   "と": "と bedeutet „und“ oder „mit“; es kann nicht das Subjekt markieren."
+   "へ": "へ markiert die Richtung einer Bewegung, nicht das Subjekt."
   }
  },
  "wo-object": {
@@ -115,7 +113,6 @@
   "ow": {
    "を": "を markiert das Objekt des Verbs; der Ort der Handlung nimmt で.",
    "が": "が markiert das Subjekt; der Ort einer Handlung wird mit で markiert.",
-   "は": "は macht den Ort zum Thema und verliert die Bedeutung „an/in“; hier brauchst du で.",
    "へ": "へ markiert die Richtung einer Bewegung; essen, spielen oder kaufen geschieht an einem Ort, mit で."
   }
  },
@@ -160,7 +157,8 @@
    "します": "します bedeutet „tun“; es sagt nicht, dass etwas da ist.",
    "います": "います gilt für Menschen und Tiere; Dinge wie Bücher nehmen あります.",
    "きます": "きます bedeutet „kommen“; es drückt keine Existenz aus.",
-   "ききます": "ききます bedeutet „hören“ oder „fragen“; es drückt keine Existenz aus."
+   "ききます": "ききます bedeutet „hören“ oder „fragen“; es drückt keine Existenz aus.",
+   "できます": "できます bedeutet „können“; es drückt keine Existenz aus."
   }
  },
  "location-ni-aru": {
