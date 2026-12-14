@@ -115,7 +115,7 @@ jobs:
         run: node scripts/target/calls-check.mjs --tl fr --lt
       - name: Truyện ngắn fr – lược đồ + 15 ngôn ngữ + người nói khớp câu hỏi, LanguageTool 0 lỗi (docs/specs/target-stories.md)
         if: ${{ matrix.tl == 'fr' }}
-        run: node scripts/target/stories-check.mjs --tl fr --lt --min 24 && node scripts/target/stories-pack.mjs fr --check
+        run: node scripts/target/stories-check.mjs --tl fr --lt --min 30 && node scripts/target/stories-pack.mjs fr --check
       - name: Truyện ngắn pt – cùng cổng (docs/specs/target-stories.md)
         if: ${{ matrix.tl == 'pt' }}
         run: node scripts/target/stories-check.mjs --tl pt --lt --min 8 && node scripts/target/stories-pack.mjs pt --check
