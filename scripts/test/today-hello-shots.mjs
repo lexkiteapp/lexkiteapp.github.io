@@ -26,7 +26,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
     await ctx.addInitScript(probe); await serve(ctx, ROOT);
     const page = await ctx.newPage(), reqs = [];
     page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`)); page.on('requestfinished', async r => { if (/hello-today/.test(r.url())) { let sz = 0; try { sz = (await r.sizes()).responseBodySize; } catch (e) { /* */ } reqs.push([r.url().split('/').pop(), sz]); } });
-    await page.goto('https://lk.test/app/?sandbox=1&ux1=1&ret=1&hl=en#/', { waitUntil: 'load' }).catch(e => errs.push(`${tag}/${phase}: ${e.message}`));
+    await page.goto('https://lk.test/app/?sandbox=1&ux1=1&ret=1&hl=en#/home', { waitUntil: 'load' }).catch(e => errs.push(`${tag}/${phase}: ${e.message}`));
     await page.waitForTimeout(phase === 'truoc' ? 4500 : 1500);
     if (phase === 'truoc') {
       await page.screenshot({ path: `${OUT}/${tag}-truoc.png` });
