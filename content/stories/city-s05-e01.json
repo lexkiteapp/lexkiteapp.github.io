@@ -1,0 +1,554 @@
+{
+ "id": "city-s05-e01",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 1,
+ "level": "A1",
+ "title": "Lost in London",
+ "summary": "Emma and James lose a suitcase and a wallet at a London airport, and they have only three days to get home.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-d3c1b1c3",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Olivia": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Belt",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We are at the airport.",
+     "img": "c1-p01-6d179438",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our flight is over.",
+     "img": "c1-p02-215b4f4a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the baggage belt?",
+     "img": "c1-p03-3714495b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I have my passport.",
+     "img": "c1-p04-eb8c5168",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My suitcase is blue.",
+     "img": "c1-p05-d19fa569",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My bag is here.",
+     "img": "c1-p06-76305564",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That suitcase is not mine.",
+     "img": "c1-p07-0f873e7d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The belt is empty now.",
+     "img": "c1-p08-3b26d691",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is my suitcase lost?",
+     "img": "c1-p09-2a749008",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need help.",
+     "img": "c1-p10-ef38da69",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the help desk?",
+     "img": "c1-p11-14888423",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The desk is over there.",
+     "img": "c1-p12-f56d97ac",
+     "h": 810
+    }
+   ],
+   "words": [
+    "airport",
+    "flight",
+    "belt",
+    "passport",
+    "suitcase",
+    "bag",
+    "help",
+    "desk"
+   ],
+   "quiz": [
+    {
+     "q": "Where are Emma and James?",
+     "options": [
+      "At a hotel",
+      "At the airport",
+      "At home"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"At the airport\"."
+    },
+    {
+     "q": "What color is her suitcase?",
+     "options": [
+      "Blue",
+      "Red",
+      "Green"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"My suitcase is blue.\""
+    },
+    {
+     "q": "What is empty?",
+     "options": [
+      "Her passport",
+      "The desk",
+      "The belt"
+     ],
+     "answer": 2,
+     "explain": "James says, \"The belt is empty now.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What color is the suitcase on the belt?"
+   },
+   "say": {
+    "q": "Ask where the baggage belt is.",
+    "a": [
+     "Where is the baggage belt?",
+     "Where is the belt?"
+    ]
+   }
+  },
+  {
+   "title": "At the Help Desk",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "Can I see your ticket?",
+     "img": "c2-p01-d700c0e7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Here is my flight ticket.",
+     "img": "c2-p02-7a014a52",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "What is your name?",
+     "img": "c2-p03-d4519e95",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My name is Emma Carter.",
+     "img": "c2-p04-ede2dfe3",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Can I see your passport?",
+     "img": "c2-p05-5103c8ef",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Here is my passport.",
+     "img": "c2-p06-50bea2a8",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Is your bag big?",
+     "img": "c2-p07-4782b5d9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My suitcase has a yellow ribbon.",
+     "img": "c2-p08-8bd2158b",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Your flight has two belts.",
+     "img": "c2-p09-5781a094",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the other belt near here?",
+     "img": "c2-p10-93be782f",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, I can help.",
+     "img": "c2-p11-faf5fcca",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, a blue suitcase!",
+     "img": "c2-p12-7f7d9e8a",
+     "h": 720
+    }
+   ],
+   "words": [
+    "ticket",
+    "flight",
+    "name",
+    "passport",
+    "bag",
+    "suitcase",
+    "belt",
+    "help"
+   ],
+   "quiz": [
+    {
+     "q": "Who helps Emma?",
+     "options": [
+      "James",
+      "Victor",
+      "Olivia"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Olivia\"."
+    },
+    {
+     "q": "What is on the suitcase?",
+     "options": [
+      "A yellow ribbon",
+      "A red hat",
+      "A blue cup"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"My suitcase has a yellow ribbon.\""
+    },
+    {
+     "q": "How many belts are there?",
+     "options": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "answer": 1,
+     "explain": "Olivia says, \"Your flight has two belts.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is on the suitcase handle?"
+   },
+   "say": {
+    "q": "Ask for help.",
+    "a": [
+     "Can you help me?",
+     "I need help."
+    ]
+   }
+  },
+  {
+   "title": "The Wrong Suitcase",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "That bag has no ribbon.",
+     "img": "c3-p01-0a41f97b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "It is not my bag.",
+     "img": "c3-p02-dea3f8a3",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The lost bags are here.",
+     "img": "c3-p03-1fb0ab8b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is my name on this tag?",
+     "img": "c3-p04-742784e3",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "No, this is another name.",
+     "img": "c3-p05-f4a67b30",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is your ticket, Emma?",
+     "img": "c3-p06-ead1fd62",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The ticket is in my pocket.",
+     "img": "c3-p07-22c393af",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Your suitcase is at another airport.",
+     "img": "c3-p08-72a4b894",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you send it to my hotel?",
+     "img": "c3-p09-77844d85",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, give me your hotel address.",
+     "img": "c3-p10-9dba04d1",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can take our bag to the hotel.",
+     "img": "c3-p11-4f81d7fa",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, my wallet is lost too!",
+     "img": "c3-p12-4eda6f3d",
+     "h": 720
+    }
+   ],
+   "words": [
+    "bag",
+    "name",
+    "ticket",
+    "airport",
+    "suitcase",
+    "hotel",
+    "tag"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the suitcase?",
+     "options": [
+      "At another airport",
+      "At the hotel",
+      "On the bench"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"Your suitcase is at another airport.\""
+    },
+    {
+     "q": "Where can it be sent?",
+     "options": [
+      "A shop",
+      "A station",
+      "The hotel"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The hotel\"."
+    },
+    {
+     "q": "What else is lost?",
+     "options": [
+      "A coat",
+      "A wallet",
+      "A phone"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Wait, my wallet is lost too!\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is shown on the tablet?"
+   },
+   "say": {
+    "q": "Ask to send your bag to the hotel.",
+    "a": [
+     "Can you send it to my hotel?",
+     "Can you send my bag to the hotel?"
+    ]
+   }
+  },
+  {
+   "title": "The Blue Umbrella",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Is it in your bag?",
+     "img": "c4-p01-ae46e5af",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "No, but my passport is here.",
+     "img": "c4-p02-4067a5fe",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Check the seat near the desk.",
+     "img": "c4-p03-07111ce5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My wallet is not here.",
+     "img": "c4-p04-2e0a07a7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can the airport staff help?",
+     "img": "c4-p05-1233f1b9",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The lost property desk is here.",
+     "img": "c4-p06-43c48737",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this my wallet?",
+     "img": "c4-p07-4d7fc512",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "No, look at this small card.",
+     "img": "c4-p08-f5fc5195",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I know that blue umbrella.",
+     "img": "c4-p09-ba2d6f5e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Our flight leaves in three days.",
+     "img": "c4-p10-21ad7677",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We have time to find it.",
+     "img": "c4-p11-0a5cde21",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's find the blue umbrella.",
+     "img": "c4-p12-8c581432",
+     "h": 810
+    }
+   ],
+   "words": [
+    "bag",
+    "passport",
+    "desk",
+    "airport",
+    "help",
+    "flight",
+    "staff",
+    "property"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma still have?",
+     "options": [
+      "Her wallet",
+      "Her suitcase",
+      "Her passport"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Her passport\"."
+    },
+    {
+     "q": "What is on the card?",
+     "options": [
+      "A blue umbrella",
+      "A yellow star",
+      "A red bus"
+     ],
+     "answer": 0,
+     "explain": "James says, \"I know that blue umbrella.\""
+    },
+    {
+     "q": "When does their flight leave?",
+     "options": [
+      "Today",
+      "In three days",
+      "Tomorrow"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Our flight leaves in three days.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What symbol is on the card?"
+   },
+   "say": {
+    "q": "Say your wallet is missing.",
+    "a": [
+     "My wallet is lost.",
+     "I cannot find my wallet."
+    ]
+   }
+  }
+ ]
+}
