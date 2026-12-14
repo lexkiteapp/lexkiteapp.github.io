@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { serve } from './ux-guard-lib.mjs';
+import { seedUser } from './user-seed.mjs';
 
 const [ROOT = 'web', OUT = 'out/today-hello'] = process.argv.slice(2).filter(a => !a.startsWith('--'));
 fs.mkdirSync(OUT, { recursive: true });
@@ -22,15 +23,12 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
   for (const phase of ['truoc', 'sau']) {
     const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme: scheme, serviceWorkers: 'block',
       ...(phase === 'sau' ? { recordVideo: { dir: `${OUT}/rec-${tag}`, size: { width: 390, height: 844 } } } : {}) });
-    await ctx.addInitScript(([w, d, ph]) => { try { localStorage.setItem('lk.ux1', '1'); localStorage.setItem('lk.ret', '1'); localStorage.setItem('lk.tphoto', '1'); localStorage.setItem('lk.tmotion', '1'); localStorage.setItem('lk.tpw', w); localStorage.setItem('lk.lsn.path', '4'); localStorage.setItem('lk.ux1.pk', 'ielts'); if (ph === 'truoc') localStorage.setItem('lk.thello', d); else localStorage.removeItem('lk.thello'); } catch (e) { /* */ } }, [who, day, phase]);
+    await seedUser(ctx, { who, helloDay: phase === 'truoc' ? day : '' });
     await ctx.addInitScript(probe); await serve(ctx, ROOT);
     const page = await ctx.newPage(), reqs = [];
     page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`)); page.on('requestfinished', async r => { if (/hello-today/.test(r.url())) { let sz = 0; try { sz = (await r.sizes()).responseBodySize; } catch (e) { /* */ } reqs.push([r.url().split('/').pop(), sz]); } });
     // người đã thiết lập (settings.onboarded) mới vào thẻ Hôm nay; người mới thấy màn chào (docs/specs/welcome.md)
-    await page.goto('https://lk.test/app/?sandbox=1&ux1=1&ret=1&hl=en#/welcome', { waitUntil: 'load' }).catch(e => errs.push(`${tag}/${phase}: ${e.message}`));
-    await page.waitForFunction(() => window.App && App.state && App.state.settings && App.saveSettings, null, { timeout: 15000 }).catch(() => errs.push(`${tag}/${phase}: App chưa sẵn sàng`));
-    await page.evaluate(async () => { App.state.settings.onboarded = true; Object.assign(App.state.settings, { exam: 'ielts', examTarget: '6.5', goalPick: { exam: 'ielts', target: 6.5, at: Date.now() } }); await App.saveSettings(); location.hash = '#/home'; location.reload(); }).catch(() => {});
-    await page.waitForLoadState('load').catch(() => {});
+    await page.goto('https://lk.test/app/?sandbox=1&ux1=1&ret=1&hl=en#/home', { waitUntil: 'load' }).catch(e => errs.push(`${tag}/${phase}: ${e.message}`));
     await page.waitForTimeout(phase === 'truoc' ? 4500 : 1500);
     if (phase === 'truoc') {
       await page.screenshot({ path: `${OUT}/${tag}-truoc.png` });
