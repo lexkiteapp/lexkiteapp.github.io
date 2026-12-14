@@ -102,8 +102,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
-      - uses: actions/checkout@v4
-        with: { ref: '${{ github.event.inputs.muse_branch }}', path: .muse-in, persist-credentials: false }
+      - name: Lấy nhánh trung chuyển Muse (repo công khai, không cần khoá)
+        env: { BR: '${{ github.event.inputs.muse_branch }}' }
+        run: |
+          [[ "$BR" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "tên nhánh không hợp lệ"; exit 1; }
+          git fetch -q --depth 1 origin "$BR" && mkdir .muse-in && git archive FETCH_HEAD | tar -x -C .muse-in && ls .muse-in
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - uses: actions/setup-python@v5
