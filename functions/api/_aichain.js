@@ -32,6 +32,8 @@ export function validOut(out, prompt) {
 export async function runChain(env, sys, prompt, o = {}) {
   const temp = o.temp ?? 0.2, rp = !!o.rp, use = { wai: true, ...(o.use || {}) }, end = o.deadline || Date.now() + (rp ? 25e3 : 55e3);
   const left = () => end - Date.now(), diag = [];
+  // o.fit (functions/api/_aischema.js): chuẩn hoá theo lược đồ tác vụ; null = sai lược đồ → coi như model trả sai khuôn (thử model kế)
+  const fit = out => (validOut(out, prompt) ? (o.fit ? o.fit(out) : out) : null);
   const done = (out, model, route, tier) => ({ out, model, route, tier, diag: diag.join(' ') });
 
   // Workers AI: model đạt golden (WAI_OK, tier high) trước; Llama 8B (tier low) chỉ khi WEAK_OK/allowWeak. Lỗi 429/hết neuron → nghỉ có lùi (report → isUsable), không thử tiếp model khác cùng tài khoản.
@@ -43,7 +45,7 @@ export async function runChain(env, sys, prompt, o = {}) {
         const res = await env.AI.run(m, waiBody(sys, prompt, temp));
         await report(env, 'env:AI', 'ok');
         const raw = res && (res.response ?? (res.result && res.result.response)), out = raw && typeof raw === 'object' ? raw : parseJSON(raw);
-        if (validOut(out, prompt)) return done(out, 'workers-ai/' + m.replace(/^@cf\//, ''), 'wai', tier);
+        const ok = fit(out); if (ok) return done(ok, 'workers-ai/' + m.replace(/^@cf\//, ''), 'wai', tier);
         diag.push('wai:bad');
       } catch (e) { const t = String((e && e.message) || e); diag.push('wai:err'); await report(env, 'env:AI', 'err', /4006|neuron|daily free allocation|3040|capacity|rate|429|503/i.test(t) ? 429 : 'net', { text: /4006|neuron|daily/i.test(t) ? 'PerDay' : '' }); if (!isUsable('env:AI')) break; }
     }
