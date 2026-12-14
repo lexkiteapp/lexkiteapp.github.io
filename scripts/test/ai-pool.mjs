@@ -4,7 +4,7 @@ import fs from 'fs';
 import { createPool, allowed, familyOf, judgeKey, modelInfo, CHAINS, JUDGE_B_SYS, sameFamOk, cfTextOn, normOut } from '../lib/ai-pool.mjs';
 import { agree } from '../content-qa/lib.mjs';
 import { keyRing } from '../lib/key-pool.mjs';
-const { build } = await import('../../functions/api/_lexprompt.js').catch(() => import('../../functions/api/lexai.js')); // chuyển tiếp lexai.js → _lexprompt.js (bỏ nhánh catch sau khi PR site gộp)
+const { build } = await import('../../functions/api/_lexprompt.js');
 
 let n = 0; const ok = (c, m) => { if (!c) { console.error('✗ ' + m); process.exit(1); } n++; };
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'Content-Type': 'application/json' } });

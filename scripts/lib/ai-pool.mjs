@@ -176,7 +176,7 @@ export function createPool(opts = {}) {
   async function promptFor(req) {
     if (opts.prompt) return opts.prompt(req);
     // mặc định: dựng prompt TẠI CHỖ từ cùng nguồn (functions/api/_lexprompt.js build) – không phụ thuộc mạng
-    try { const { build } = await import('../../functions/api/_lexprompt.js').catch(() => import('../../functions/api/lexai.js')); /* chuyển tiếp: lexai.js → _lexprompt.js (PR site Gemini-removal); bỏ nhánh catch sau khi gộp */ const p = build(req); if (p) return { sys: p.sys + '\nReply with ONE valid JSON object only, no markdown.', user: p.user, temp: p.temp }; } catch { /* rơi về máy chủ */ }
+    try { const { build } = await import('../../functions/api/_lexprompt.js'); const p = build(req); if (p) return { sys: p.sys + '\nReply with ONE valid JSON object only, no markdown.', user: p.user, temp: p.temp }; } catch { /* rơi về máy chủ */ }
     throw new PoolErr('bad', 'không dựng được prompt cho ' + req.mode);
   }
 

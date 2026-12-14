@@ -188,6 +188,20 @@
       "match": []
     },
     {
+      "key": "user-own-ai-key",
+      "name": "Khóa AI riêng của người dùng (tùy chọn, trình duyệt gọi trực tiếp)",
+      "kind": "ai",
+      "purpose": "Người học tự dán khóa Gemini của họ (chỉ lưu trên máy, web/js/ai.js + extension) để chấm chi tiết hơn – Lexkite KHÔNG giữ khóa nào, không tốn hạn mức site; Gemini + Groq của Lexkite đã bỏ 14/12/2026 (docs/AI-CHAIN.md)",
+      "console": "https://aistudio.google.com/apikey",
+      "free": "Do người dùng tự quản (khóa miễn phí của Google)",
+      "upgrade": "Không cần",
+      "status": "Miễn phí",
+      "match": [
+        "generativelanguage.googleapis.com",
+        "aistudio.google.com"
+      ]
+    },
+    {
       "key": "push-worker",
       "name": "Cloudflare Worker lexkite-push",
       "kind": "worker",
