@@ -93,7 +93,7 @@ def _enc(raw, dst, ceil):
     if ceil < 1 or TP + g > -1.6:
         # đỉnh nhọn (chatterbox: crest > 14 dB): loudnorm tuyến tính không đạt −16 LUFS mà vẫn giữ đỉnh ≤ −1,5 dBTP → tăng gain rồi limiter (trần tuyến tính), đo theo cổng, chỉnh gain ≤ 4 lượt
         g = -16 - _gm(raw)[0]
-        for _ in range(4):
+        for _ in range(6):
             chain = f'volume={g:.2f}dB,alimiter=limit={ceil if ceil < 1 else 0.8}:attack=2:release=50:level=false'; Io, _tp = _gm(raw, chain)
             if abs(Io + 16) < 0.25: break
             g += -16 - Io
@@ -106,7 +106,8 @@ def encode(pcm, dst):
     raw = np.asarray(pcm, np.float32).tobytes()
     for ceil in (1, 0.8, 0.7, 0.6, 0.5):
         _enc(raw, dst, ceil); I, TP = _gm(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', dst, '-f', 'f32le', '-ac', '1', '-ar', '24000', '-']))
-        if TP <= -1.3 and abs(I + 16) <= 0.6: return
+        if TP <= -1.3 and abs(I + 16) <= 0.6: return True
+    return False   # clip quá nhọn: không đạt −16 LUFS ±1 mà vẫn đỉnh ≤ −1 dBTP → render.py loại (giữ bản cũ), không xuất bản clip lệch
 def pcm16(f):
     return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-']), np.float32).copy()
 todo = json.load(open(a.todo)); os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True)
@@ -118,7 +119,8 @@ for it in todo:
     dst = f'{a.out}/{k}-s3.mp3'
     try:
         torch.manual_seed(int(re.sub(r'\D', '', k)[:9] or 1))   # cùng khóa → cùng bản (chạy lại ổn định)
-        encode(render(it['text'], it['voice']), dst); x = pcm16(dst)
+        if not encode(render(it['text'], it['voice']), dst): raise ValueError('độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP')
+        x = pcm16(dst)
         with torch.no_grad(): mos = float(utmos(torch.from_numpy(x)[None], 16000)[0])
         heard = hear(dst); why = gate(normalize(spoken(it['text'])), heard, mos, x, orig=spoken(it['text']))
         wer = min(_wer(r_, heard)[0] for r_ in (normalize(spoken(it['text'])), spoken(it['text'])))
