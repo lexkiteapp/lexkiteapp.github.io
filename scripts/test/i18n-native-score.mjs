@@ -75,10 +75,10 @@ ok(gate(summarize(items, {})).ok && summarize(items, {}).n === 0, 'chưa chấm 
 
 // fix: soạn lại từ en, B khác họ người soạn
 calls.length = 0;
-const fx = await fixBatch(fake(x => (x.l1.startsWith('native') ? 5 : 2), 'groq'), 'ja', ja, Object.fromEntries(ja.map(x => [x.vi, 2])));
+const fx = await fixBatch(fake(x => (x.l1.startsWith('native') ? 5 : 2), 'llama'), 'ja', ja, Object.fromEntries(ja.map(x => [x.vi, 2])));
 ok(Object.keys(fx).length === ja.length && Object.values(fx).every(v => v.l1.startsWith('native ') && v.s === 5), '--fix nhận bản viết lại ≥ 4 và hơn bản cũ');
 ok(calls.filter(c => c.mode === 'nsjudge').every(c => c.exclude.includes('gem')), '--fix: giám khảo loại họ của mô hình soạn');
-const fx2 = await fixBatch(fake(() => 3, 'groq'), 'ja', ja, {});
+const fx2 = await fixBatch(fake(() => 3, 'llama'), 'ja', ja, {});
 ok(!Object.keys(fx2).length, '--fix không nhận bản < 4');
 ok(!sameMarks('Phần (A) sai', 'Part A is wrong') && sameMarks('(A) → is', '(A) → là'), 'giữ dấu (A)/→ khi viết lại');
 

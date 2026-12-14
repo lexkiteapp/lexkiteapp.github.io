@@ -1,9 +1,9 @@
-// Kho khoá API miễn phí nhiều tài khoản (secret GEMINI_POOL, GROQ_POOL – chủ nạp 30/10; mỗi dòng một khoá) – ai-pool tuyến 'gem' và 'groq'.
+// Kho khoá API miễn phí nhiều tài khoản (secret GEMINI_POOL – chủ nạp 30/10; mỗi dòng một khoá) – ai-pool tuyến 'gem'.
 // Xoay vòng từng lần gọi; 429 theo phút → khoá đó nghỉ Retry-After; hết hạn mức NGÀY → nghỉ tới lượt đặt lại; 401/403 → bỏ 6 giờ.
 // KHÔNG BAO GIỜ in khoá: nhật ký chỉ ghi nhãn k<số thứ tự>.
-/** đọc kho → danh sách khoá (bỏ dòng trống/tiêu đề/khoá loại khác, bỏ trùng). kind: 'gemini' (AIza… / AQ.…) | 'groq' (gsk_…) */
+/** đọc kho → danh sách khoá (bỏ dòng trống/tiêu đề/khoá loại khác, bỏ trùng). kind: 'gemini' (AIza… / AQ.…) */
 export function parseKeys(raw, kind) {
-  const re = kind === 'gemini' ? /^(AIza[\w-]{30,}|AQ\.[\w.-]{20,})$/ : kind === 'groq' ? /^gsk_[\w]{20,}$/ : /^\S{20,}$/;
+  const re = kind === 'gemini' ? /^(AIza[\w-]{30,}|AQ\.[\w.-]{20,})$/ : /^\S{20,}$/;
   const seen = new Set(), out = [];
   for (const line of String(raw || '').split(/[\n,;\s]+/)) { const k = line.trim().replace(/^["']|["']$/g, ''); if (re.test(k) && !seen.has(k)) { seen.add(k); out.push(k); } }
   return out;
