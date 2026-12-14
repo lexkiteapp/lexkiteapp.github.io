@@ -5,7 +5,7 @@
 | Seri | Tên | Trạng thái |
 |---|---|---|
 | S01 | The Last Envelope | **bật 100%** (owner duyệt 11/12/2026); tắt: `city='0'` hoặc `city_kill='1'` |
-| S02 | First Week at Work | 9/12 tập – tập 2, 4, 6 chờ ảnh đúng (`WAIT` trong `stories-city.mjs`), chưa được bật; công tắc riêng `city_s02`, mặc định TẮT |
+| S02 | First Week at Work | 9/12 tập – tập 2, 4, 6 chờ ảnh đúng (`WAIT` trong `stories-city.mjs`, các tập đó chưa có trong app); **bật 100%** theo duyệt của owner 14/12/2026 (`PARTIAL` trong `stories-city.mjs`); tắt riêng: `city_s02='0'` |
 | S03 | Room 407 | đủ 12 tập, **bật 100%** (coordinator tự duyệt 14/12/2026, memory self-approve-all-1112); tắt riêng: `city_s03='0'` |
 | S04 | The Midnight Café | **bật 100%** (coordinator duyệt ảnh chụp 11/12/2026); tắt riêng: `city_s04='0'` |
 | S06 | The Neighbour’s Dog | đủ 12 tập, **bật 100%** (coordinator tự duyệt 13/12/2026, memory self-approve-all-1112); tắt riêng: `city_s06='0'` |
@@ -39,7 +39,7 @@ Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm 
 | `city` | `1` bật cho mọi người, `0` tắt |
 | `city_pct` | % thiết bị khi `city` trống |
 | `city_kill` | `1` tắt khẩn mọi seri, thắng mọi cờ và cả ghim máy |
-| `city_s02` | `1` mở seri 02; trống hoặc `0` = ẩn (mặc định). Thử một máy: `?city_s02=1` |
+| `city_s02` | trống hoặc `1` = mở seri 02 (mặc định, 9/12 tập); `0` = ẩn. Thử một máy: `?city_s02=0` |
 | `city_s03` | trống hoặc `1` = mở seri 03 (mặc định); `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s03=0` |
 | `city_s04` | trống hoặc `1` = mở seri 04 (mặc định); `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s04=0` |
 | `city_s06` | trống hoặc `1` = mở seri 06 (mặc định); `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s06=0` |
