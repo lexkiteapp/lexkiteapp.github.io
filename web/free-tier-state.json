@@ -1,9 +1,14 @@
 {
- "mode": "normal",
- "since": "2026-12-14T00:02:43.662Z",
- "level": "ok",
+ "mode": "shed",
+ "since": "2026-12-14T04:01:48.880Z",
+ "level": "alert",
  "day": "2026-12-14",
- "paused": [],
+ "paused": [
+  "ci-filler.yml",
+  "vocab-img-scene.yml",
+  "i18n.yml",
+  "lighthouse.yml"
+ ],
  "r2": "frozen",
  "doc": "docs/FREE-TIER.md §3"
 }
