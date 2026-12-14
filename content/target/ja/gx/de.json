@@ -3688,210 +3688,1338 @@
  },
  "kanji-reading": {
   "t": "On'yomi und Kun'yomi",
-  "x": "Die meisten Kanji haben eine On'yomi-Lesung (chinesischen Ursprungs, in Komposita) und eine Kun'yomi-Lesung (japanisch, allein stehend). \"山の上に、山頂があります\" (Oben auf dem Berg liegt ein Gipfel). 山 liest man allein やま, in Komposita wie 山頂 aber さん. Lernen Sie Wörter, nicht nur Kanji."
+  "x": "Die meisten Kanji haben zwei Arten von Lesungen. Die On'yomi ist chinesischen Ursprungs und erscheint meist in Komposita; die Kun'yomi ist einheimisch japanisch und erscheint meist, wenn das Kanji allein steht. So ist \"山\" allein \"やま\", aber \"さん\" in \"山頂\" (Gipfel), und \"火\" allein \"ひ\", aber \"か\" in \"火山\" (Vulkan). Laute können sich verschieben: \"青空\" (blauer Himmel) ist \"あおぞら\", wobei \"空\" zu \"ぞら\" stimmhaft wird, und \"花火\" (Feuerwerk) ist \"はなび\". Vergleiche: \"学生\" (Student) nutzt \"がく\", nicht die Kun-Lesung \"まな\". Lerne ganze Wörter, nicht nur Kanji.",
+  "mw": [
+   "In 山頂 steht das Kanji in einem Kompositum chinesischer Art, daher nimmt es die On'yomi さん, nicht die allein stehende Kun'yomi やま.",
+   "In 花火 steht das Kanji 花 in einem einheimischen Kompositum an erster Stelle und behält seine Kun'yomi はな; das stimmhafte ばな erscheint nur an zweiter Stelle.",
+   "In 青空 ist das Kanji 空 das zweite Element eines einheimischen Kompositums und wird daher zu ぞら stimmhaft; die allein stehende Lesung から gilt hier nicht."
+  ],
+  "ow": {
+   "あき": "あき ist die Kun-Lesung von 秋 (Herbst), nicht von 空, daher kann es nicht das zweite Kanji von 青空 sein, das あおぞら gelesen wird.",
+   "から": "から ist eine Kun-Lesung von 空 in Wörtern wie 空っぽ (leer), doch in 青空 wird das zweite Element zu ぞら stimmhaft, daher ist から hier falsch.",
+   "かわ": "かわ ist für 川 allein im zweiten Satz richtig, aber es ist die Lesung von 川, daher kann es nicht die On'yomi von 山 in 山頂 sein.",
+   "がわ": "がわ ist die stimmhafte Form von 川 nach einem anderen Element, wie in 北川; in dem Satz, in dem 川 allein steht, behält es das einfache かわ.",
+   "くう": "くう ist die On'yomi von 空 in Wörtern wie 空気, doch 青空 ist ein einheimisches Kompositum, daher wird das zweite Kanji ぞら gelesen, nicht くう.",
+   "くさ": "くさ ist die Kun-Lesung von 草 (Gras), einem anderen Kanji; das erste Kanji von 花火 ist 花, das はな gelesen wird.",
+   "さん": "さん ist die On'yomi von 山 und passt zu 山頂, doch 川 allein braucht eine Kun-Lesung, und es ist keine Lesung von 学 oder 花.",
+   "せん": "せん ist eine On'yomi von 川 wie in 河川, doch die Frage verlangt die Lesung von 川 allein, und 山 in 山頂 ist さん, nicht せん.",
+   "ばな": "ばな ist die stimmhafte Form von はな, wenn 花 an zweiter Stelle steht, wie in 生け花; in 花火 steht es an erster Stelle, daher bleibt es はな.",
+   "ひ": "ひ ist die Kun-Lesung von 火 allein, doch in 火山 nimmt das erste Kanji die On'yomi か, und in 花火 ist das gefragte Kanji 花, nicht 火.",
+   "び": "び ist die stimmhafte Lesung von 火 als zweites Element von 花火, doch in 火山 wird das erste Kanji か gelesen, und 花 selbst ist はな.",
+   "ほ": "ほ ist eine seltene Kun-Lesung von 火, die in 火照る vorkommt, und wird im Kompositum 火山 nicht verwendet, wo 火 die On'yomi か nimmt.",
+   "ま": "ま allein ist keine Lesung von 学; der Kun-Stamm ist まな von 学ぶ, und im Kompositum 学生 wird die On'yomi がく verwendet.",
+   "まな": "まな ist der Kun-Stamm von 学ぶ (lernen), doch im Kompositum 学生 chinesischer Art nimmt das erste Kanji die On'yomi がく.",
+   "もの": "もの ist die Kun-Lesung von 物 (Ding), einem anderen Kanji; 学 in 学生 wird がく gelesen.",
+   "やま": "やま ist die allein stehende Kun-Lesung von 山, doch innerhalb des Kompositums 山頂 wird die On'yomi さん verwendet, daher passt やま nicht."
+  }
  },
  "jukugo-structure": {
   "t": "Aufbau von Kanji-Komposita",
-  "x": "Zweizeichige Komposita folgen Mustern: ähnliche Bedeutung (Produktion 生産), gegensätzlich (大小), Bestimmungswort + Nomen (高山), Verb + Objekt (読書). \"経済が発展しています\" (Die Wirtschaft entwickelt sich). Das Muster zu erkennen hilft beim Erraten neuer Wörter."
+  "x": "Viele Komposita aus zwei Kanji, \"熟語\" genannt, folgen einem ablesbaren Muster. Ähnliche Bedeutung: \"岩石\" (Fels und Stein). Gegensätzliche Bedeutung: \"大小\" (groß und klein) und \"寒暖\" (kalt und warm). Bestimmungswort plus Nomen: \"高山\" (ein hoher Berg). Verb plus Objekt: \"読書\" (Lesen, von 本を読む) und \"登山\" (Bergsteigen, von 山に登る), wobei das zweite Kanji das Ziel der Handlung ist. Häufig verwechselt man Paare ähnlicher mit Paaren gegensätzlicher Bedeutung; frage also, ob die beiden Kanji übereinstimmen oder sich gegenüberstehen. Das Muster hilft beim Erraten neuer Wörter wie \"経済\" und \"発展\".",
+  "mw": [
+   "大小 stellt groß und klein gegenüber, seine Kanji sind also gegensätzlich; es als Paar ähnlicher Bedeutung zu bezeichnen, übersieht, dass die beiden Kanji Gegensätze sind.",
+   "読書 stammt von 本を読む, also ist 読 das Verb und 書 das Objekt; 読 beschreibt 書 nicht, also ist es nicht Bestimmungswort plus Nomen.",
+   "岩 und 石 bedeuten beide Fels, daher ist 岩石 ein Paar ähnlicher Bedeutung; der gegensätzliche Typ braucht Kanji, die sich gegenüberstehen, wie 大小."
+  ],
+  "ow": {
+   "ない": "ない heißt 'nicht vorhanden' und kann die Lücke in 意味の___二つの漢字 nicht füllen; 岩 und 石 tragen beide die Bedeutung Fels.",
+   "仮名": "仮名 bedeutet Hiragana und Katakana; 寒暖 wird mit zwei Kanji geschrieben, daher braucht die Lücke 漢字, nicht 仮名.",
+   "副詞": "副詞 (Adverb) ist eine Wortart, kein Kompositumtyp; 大小 ist ein Kompositum aus zwei Kanji, daher braucht die Lücke 熟語.",
+   "助詞": "助詞 (Partikeln) wie を kommen in Komposita wie 読書 oder 高山 nicht vor und können hier also weder Objekt noch Nomen-Position benennen.",
+   "動詞": "動詞 (Verb) passt nicht: 大小 ist ein Kompositum, kein Verb, und in 高山 ist der mit dem Bestimmungswort verbundene Teil das Nomen 山, kein Verb.",
+   "反対語": "反対語 heißt Antonym; 読書 ist Verb plus Objekt und 高山 Bestimmungswort plus Nomen, keines von beiden ist ein Gegensatzpaar.",
+   "同義語": "同義語 heißt Synonym; 読書 ist ein Verb mit seinem Objekt, 本を読む, nicht zwei Kanji gleicher Bedeutung, daher passt es nicht.",
+   "数字": "数字 heißt Ziffern; 寒暖 verbindet die Kanji für kalt und warm, daher braucht die Lücke 漢字, nicht 数字.",
+   "数量": "数量 heißt Menge; in 登山 ist das Kanji 山 der Berg, der bestiegen wird, das Ziel der Handlung, keine Menge.",
+   "時間": "時間 heißt Zeit; 山 in 登山 benennt, wo man steigt, also das Ziel der Handlung, keine Zeit.",
+   "理由": "理由 heißt Grund; 山 in 登山 ist das, was man besteigt, nicht warum man steigt, daher braucht die Lücke 対象 (Ziel).",
+   "記号": "記号 heißt Symbol; 寒暖 besteht aus zwei Kanji-Zeichen mit Bedeutung, daher braucht die Lücke 漢字, nicht 記号.",
+   "逆の": "逆の heißt gegensätzlich und beschreibt Paare wie 大小 oder 寒暖; 岩 und 石 bedeuten beide Fels, daher ist 岩石 kein Gegensatzpaar.",
+   "長い": "長い heißt lang; es sagt nichts darüber, wie zwei Kanji zueinander stehen, daher ist 意味の長い二つの漢字 keine sinnvolle Beschreibung von 岩石."
+  }
  },
  "keiyoushi-sa-mi": {
   "t": "〜さ・〜み: Adjektive substantivieren",
-  "x": "Mit \"さ\" am Adjektivstamm bildet man ein Nomen des Grades: \"この橋の長さは百メートルです\" (Die Länge dieser Brücke beträgt 100 m). \"み\" ergibt eine empfundene Eigenschaft: \"甘み\", \"悲しみ\". さ ist produktiv; み ist auf bestimmte Wörter beschränkt."
+  "x": "Um ein Adjektiv in ein Nomen zu verwandeln, streiche das letzte い eines い-Adjektivs oder nimm den Stamm eines な-Adjektivs und füge \"さ\" oder \"み\" hinzu. \"さ\" benennt einen Grad oder ein messbares Maß und ist sehr produktiv: \"長さ\" (Länge), \"広さ\" (Größe), \"美しさ\" (Schönheit), \"親切さ\" (Freundlichkeit). \"み\" benennt eine gefühlte Eigenschaft oder einen Geschmack und ist auf feste Wörter beschränkt: \"深み\" (Tiefe), \"温かみ\" (Wärme), \"甘み\" (Süße).Fehler: \"み\" an jedes Adjektiv hängen, wie \"広み\", oder das い behalten, wie \"温かいみ\". Vergleiche \"重さ\" (Gewicht, etwas Messbares) mit \"重み\" (gefühlte Schwere oder Bedeutung).",
+  "mw": [
+   "み ist auf feste Wörter wie 深み und 温かみ beschränkt; 広い ist eine messbare Größe, daher nimmt es さ und ergibt 広さ.",
+   "美しい ist eine Eigenschaft, die man schätzt, aber kein festes Wort mit み; das produktive Suffix さ ergibt 美しさ.",
+   "Das Suffix tritt an den Stamm, daher muss das letzte い von 温かい wegfallen; 温かいみ ist kein Wort, 温かみ dagegen schon."
+  ],
+  "ow": {
+   "く": "く ist die Adverbendung von い-Adjektiven, wie in 広く, und kann kein Nomen bilden, daher kann es in diesen Sätzen die Lücke nach 親切 oder 深 nicht füllen.",
+   "け": "け bildet nur wenige feste Nomen wie 寒け (Frösteln); es ist nicht produktiv, und 美しけ oder 広け sind in diesen Sätzen keine Wörter.",
+   "げ": "げ bildet ein Adjektiv mit der Bedeutung 'scheinend', wie in 悲しげ; es bildet kein Gradnomen, daher ist 深げがある oder 温かげが感じられる falsch.",
+   "そう": "そう tritt an einen Stamm und heißt 'sieht aus wie', wie in 重そう; es gibt ein Aussehen an, kein messbares Maß, daher ergibt 重そうを量る keinen Sinn.",
+   "な": "な verbindet ein な-Adjektiv mit einem folgenden Nomen, daher kann 親切な に oder 広な を nicht funktionieren; hier ist ein Nomensuffix vor に oder を nötig.",
+   "み": "み ist nur bei den gefühlten Eigenschaften 深み und 温かみ richtig; für messbare Grade, wie bei 親切, 美し, 広 und 重, brauchen die Sätze さ.",
+   "め": "め gibt den Sinn von 'eher' oder 'auf der ...-Seite', wie in 重め; es ist kein Nomensuffix, daher ist 重めを量って oder 深めがある falsch."
+  }
  },
  "mei-kanji-prefix": {
   "t": "Präfixe 不・無・非・未",
-  "x": "Diese Präfixe verneinen ein Nomen: 不 (不便 unbequem), 無 (無料 kostenlos), 非 (非常識 gegen den gesunden Menschenverstand), 未 (未成年 minderjährig). \"不便な所に住んでいます\" (Ich wohne an einem unbequemen Ort). Jedes verbindet sich mit festen Wörtern; lernen Sie sie als Bausteine."
+  "x": "Diese vier Präfixe verneinen ein sinojapanisches Nomen, doch jedes hat seine eigenen festen Wörter. 不 heißt Fehlen einer guten Eigenschaft: \"不便\" (unbequem). 無 heißt nichts haben: \"無料\" (kostenlos), \"無関係\" (ohne Bezug). 非 heißt gegen einen Maßstab: \"非常識\" (ohne gesunden Menschenverstand). 未 heißt noch nicht: \"未成年\" (minderjährig), \"未解決\" (ungelöst). Lernende vertauschen sie oft, etwa \"不料\" statt \"無料\". Ein Präfix lässt sich nicht allein nach der Bedeutung wählen, lerne also jedes Wort als Block. Beachte: 否 sieht ähnlich aus, ist hier aber kein Präfix.",
+  "mw": [
+   "無 ist das Präfix für 'nichts von etwas haben', daher heißt ein kostenloser Service \"無料\"; \"不料\" ist kein japanisches Wort.",
+   "未 heißt noch nicht, und eine Person, die das Erwachsenenalter noch nicht erreicht hat, ist \"未成年\"; \"無成年\" gibt es als Wort nicht.",
+   "Gegen den gesunden Menschenverstand zu sein heißt \"非常識\" mit 非, weil es einen Maßstab verletzt; \"不常識\" ist kein anerkanntes Wort."
+  ],
+  "ow": {
+   "不": "不 ist nur in festen Wörtern wie 不便 richtig; in diesen Sätzen lauten die Wörter 無料, 未成年, 非常識, 未解決 und 無関係, daher ergibt 不 nicht existierende Wörter.",
+   "否": "否 bildet Wörter wie 否定 und 否決 als Wurzel, nicht als Präfix vor 便, 料 oder 常識; es ergibt in keinem dieser Sätze ein echtes Wort.",
+   "未": "未 heißt noch nicht und passt zu 未成年 und 未解決, doch in den Sätzen über den kostenlosen Service, unbequem, gesunden Menschenverstand und ohne Bezug wartet nichts darauf, zu geschehen.",
+   "無": "無 heißt nichts haben und passt zu 無料 und 無関係, doch bei 便, 成年, 常識 und 解決 bildet es kein echtes Wort und ist dort daher falsch.",
+   "非": "非 bildet 非常識 durch den Verstoß gegen einen Maßstab, doch mit 便, 料, 成年, 解決 und 関係 entsteht kein Wort, daher passt es nicht in diese Sätze."
+  }
  },
  "katakana-gairaigo": {
   "t": "Lehnwörter und Abkürzungen",
-  "x": "Katakana schreibt Lehnwörter und Kurzformen: スマートフォン→スマホ, パーソナルコンピューター→パソコン. \"スマホでアプリを使います\" (Ich benutze Apps auf dem Smartphone). Lautveränderungen können vom Englischen abweichen; lernen Sie jedes Wort einzeln."
+  "x": "Katakana schreibt Lehnwörter, und lange werden oft auf vier Laute gekürzt. Die Kurzform behält meist den Anfang jedes Elements: \"スマホ\" (Smartphone) von スマートフォン, \"パソコン\" (Personal Computer), \"コンビニ\" (Supermarkt rund um die Uhr), \"リモコン\" (Fernbedienung). Lernende verwechseln oft die Kurzformen oder schreiben das volle Wort, wo das Japanische die kurze Form nutzt, wie in \"コンビニエンスで\". Auch die Laute weichen vom Englischen ab, also schreibe jedes Wort wie das Japanische. Vergleiche \"テレビ\", das selbst eine Abkürzung von Television ist und im Alltag schon kurz ist.",
+  "mw": [
+   "Die übliche Schreibung des Telefons ist \"スマホ\" mit ホ; \"スマフォ\" ist eine fehlerhafte Mischung mit dem englischen Laut, lerne also das gekürzte Wort so, wie es ist.",
+   "Die Kurzform von Personal Computer ist \"パソコン\"; ein Dehnungsvokal wie in \"パーソコン\" ergibt eine Form, die Japaner nicht benutzen.",
+   "Die Alltagssprache nutzt das kurze Wort \"コンビニ\"; allein \"コンビニエンス\" zu sagen ist unvollständig und klingt für ein Geschäft seltsam."
+  ],
+  "ow": {
+   "アプリ": "アプリ ist die Kurzform von Application, doch keiner dieser sechs Sätze fragt danach; die Lücken verlangen die Kurzformen von Computer-, Telefon- und Geschäftswörtern.",
+   "エアコン": "エアコン ist die Kurzform von Air Conditioner und passt nur in diesen Satz; für Computer, Telefon, Geschäft, Fernbedienung und Kamera benennt es den falschen Gegenstand.",
+   "コンビニ": "コンビニ ist die Kurzform von Convenience Store und passt nur in den Geschäftssatz; für die anderen fünf Ausgangswörter ist es die falsche Kürzung.",
+   "スマホ": "スマホ stammt von Smartphone und passt nur in den Smartphone-Satz; in den anderen Sätzen werden die langen Ausgangswörter zu anderen Kurzformen gekürzt.",
+   "テレビ": "テレビ ist ein gekürztes Wort für Television, doch keines der sechs langen Wörter hier wird zu ihm gekürzt, daher passt es zu keinem Ausgangswort in diesen Sätzen.",
+   "パソコン": "パソコン stammt von Personal Computer und passt nur in diesen Satz; für Smartphone, Geschäft, Klimaanlage, Fernbedienung und Kamera ist es falsch.",
+   "リモコン": "リモコン stammt von Remote Controller und passt nur in den Fernbedienungs-Satz; für Computer, Telefon, Geschäft, Klimaanlage und Kamera ist es falsch."
+  }
  },
  "numbers-writing": {
   "t": "Kanji-Zahlen und große Zahlen",
-  "x": "Japanisch zählt große Zahlen in Einheiten von 万 (zehntausend) und 億 (hundert Millionen): 三千二百万 = 32.000.000. \"売り上げは三千二百万円でした\" (Der Umsatz betrug 32 Millionen Yen). Man gruppiert nach vier Stellen, nicht nach drei."
+  "x": "Das Japanische zählt große Zahlen in Vierergruppen, nicht in Dreiergruppen. Nach \"千\" (1.000) kommt \"万\" (10.000), dann \"億\" (100.000.000) und \"兆\" (eine Billion). So liest man \"三千二百万\" (32.000.000) als 3.200 Gruppen von 万, und hundert mal eine Million ist \"一億\". Lernende übernehmen oft die Dreierpunkt-Gewohnheit und verschätzen sich in der Größe, etwa mit \"3,200,000\". Zahlen addiert man über die Kanji, \"三千万\" plus \"二百万\", und für zehn Gruppen von 万 sagt man \"十万\" (100.000). Stapele keine Einheiten wie \"十千\".",
+  "mw": [
+   "Die Zahl wird in Vierergruppen gelesen: 三千二百万 bedeutet 3.200 mal 10.000, also 32.000.000, nicht 3.200.000.",
+   "Zehntausend mal Zehntausend ist hundert Millionen, daher ist die Einheit nach 万 die 億; \"一千万\" ist nur zehn Millionen.",
+   "Hundert mal zehn ist eintausend, daher nimmt man das einzelne Kanji 千; gestapelte Einheiten wie \"十千\" sind keine japanische Zahlform."
+  ],
+  "ow": {
+   "一万": "一万 ist zehntausend und nur für den Satz mit 一億 die richtige Antwort; in den anderen hat es die falsche Größe für die verlangte Multiplikation oder Subtraktion.",
+   "一億": "一億 ist einhundert Millionen; es passt nur zum Satz 'hundert mal eine Million' und ist für die Sätze mit Tausend, Zehntausend oder Subtraktion viel zu groß.",
+   "一兆": "一兆 ist eine Billion, also zehntausend mal 一億; kein Satz hier erreicht diese Größe, daher ist es in jedem viel zu groß.",
+   "一千万": "一千万 ist zehn Millionen, also nur hundert mal 十万; es ist für den Satz 'hundert mal eine Million' falsch, wo hundert Millionen nötig sind.",
+   "万": "万 ist die bloße Einheit für zehntausend und keine vollständige Zahl als Antwort auf eine Multiplikation; die Sätze brauchen eine gezählte Zahl wie 十万.",
+   "二十万": "二十万 ist 200.000, was kein Satz hier ergibt; die Subtraktion ergibt 二万 und die Multiplikation 十万, daher ist dieser Wert falsch.",
+   "二千": "二千 ist 2.000, ein Wert im Tausenderbereich; zieht man 五千 von 二万五千 ab, bleiben zwanzigtausend, daher ist 二千 hier ein Fehler bei der Stellengruppe.",
+   "五万": "五万 ist 50.000; die Subtraktion lässt 二万 übrig statt 五万, da die 五 zur Stelle von 千 gehört, daher ist 五万 hier falsch.",
+   "割った": "割った bedeutet geteilt; 三千二百万 entsteht durch Addition von 三千万 und 二百万, und eine Division ergäbe eine kleinere, unzusammenhängende Zahl.",
+   "十": "十 ist nur 10; hundert mal zehn ist eintausend, daher ist zehn zu klein, und für die anderen Sätze hat es ebenfalls die falsche Größe.",
+   "十億": "十億 ist eine Milliarde, zehn mal 一億; hundert mal eine Million ist nur hundert Millionen, daher ist diese Antwort zu groß.",
+   "千": "千 ist 1.000; es stimmt nur für zehn mal hundert. In den Sätzen 'tausend mal hundert' und den anderen hat es die falsche Größe.",
+   "引いた": "引いた bedeutet abgezogen; die Summe 三千二百万 entsteht durch Addition zweier Teile, ein Abziehen ergäbe stattdessen 二千八百万.",
+   "掛けた": "掛けた bedeutet multipliziert; 三千万 mal 二百万 wäre eine riesige Zahl, nicht 三千二百万, daher passt die Multiplikation nicht.",
+   "百": "百 ist 100 und die Ausgangszahl im ersten Satz; zehn mal hundert ist nicht hundert, daher ist es hier und in den anderen falsch.",
+   "百万": "百万 ist eine Million; tausend mal hundert ist einhunderttausend, also zehnmal kleiner, daher hat 百万 die falsche Größe."
+  }
  },
  "passive-written": {
   "t": "Passiv im Nachrichtenstil",
-  "x": "Nachrichtentexte bevorzugen das Passiv, um das Ereignis in den Mittelpunkt zu stellen: \"新しい法律が発表されました\" (Ein neues Gesetz wurde bekannt gegeben). Der Handelnde entfällt oft. Bei gewöhnlichen Verben V-あれる／られる, bei する-Verben される. Wird der Handelnde genannt, steht に."
+  "x": "Nachrichtentexte bevorzugen das Passiv, um das Ereignis voranzustellen: \"新しい法律が発表されました\" (Ein neues Gesetz wurde bekannt gegeben). Der Handelnde entfällt oft; wird er genannt, steht er mit に oder によって. Verben der Gruppe 1 nehmen \"〜れる\" (\"行われる\", 'wird abgehalten'), Verben der Gruppe 2 \"〜られる\" (\"建てられる\", 'wird gebaut'), und する-Verben werden zu \"される\" (\"決定される\", 'wird beschlossen'). Häufige Fehler sind das Aktiv \"発表しました\" für ein Ereignis ohne genannten Handelnden oder das Kausativ \"させる\", das 'jemanden etwas tun lassen' heißt. Vergleiche das neutrale \"〜ています\" für andauernde Zustände.",
+  "mw": [
+   "Für ein Ereignis ohne genannten Handelnden braucht der Nachrichtenstil das Passiv 'wird bekannt gegeben', nicht die Aktivform.",
+   "Verben der Gruppe 2 nehmen 'rareru'; Stamm plus 'reru' allein ist falsch und klingt nach einer Potentialform.",
+   "Das Kausativ 'saseru' bedeutet, jemanden handeln zu lassen, und kann daher keine Entscheidung ausdrücken, die einfach getroffen wurde."
+  ],
+  "ow": {
+   "させて": "させて ist ein Kausativ (jemanden etwas tun lassen) und kann daher nicht sagen, dass eine Anlage gebaut wird; das Passiv される ist nötig.",
+   "させました": "させました bedeutet, dass jemand eine andere Person etwas tun ließ; die Sätze hier berichten nur, dass ein Veranstaltungsort beschlossen oder etwas getan wurde.",
+   "して": "して ist die Aktivform, daher hieße 建設して いる, dass jemand es baut; das Nachrichtenpassiv 建設されて ist für die Anlage nötig.",
+   "しました": "しました ist aktiv und braucht einen Handelnden; 発表しました ohne Agens passt nicht zu einem Satz, in dem das Gesetz das Subjekt ist.",
+   "せられました": "せられました ist eine altertümliche, steife Passivform; moderne Nachrichten und dieser Brückensatz verwenden das einfache られました nach 建て.",
+   "たがりました": "たがりました bedeutet, dass jemand zeigte, etwas tun zu wollen, was bei einer Entscheidung über einen Konferenzort sinnlos ist.",
+   "たられました": "たられました ist keine gültige Verbendung; es vermischt das Konditional たら mit られる und kann daher nicht auf 建て folgen.",
+   "てれました": "てれました ist kein Passiv; 建てる ist ein Verb der Gruppe 2 und braucht 建て+られました, nicht eine て-Form plus れる.",
+   "でき": "でき ist der Stamm von できる (können) und kann 翻訳___います nicht vervollständigen; für den Roman ist das Passiv 翻訳されて nötig.",
+   "できました": "できました bedeutet 'konnte' oder 'wurde fertig', nicht 'wurde bekannt gegeben'; es macht aus 法律が発表 keinen Passivsatz.",
+   "なさいました": "なさいました ist die Ehrform für die eigene Handlung des Handelnden und kollidiert mit 決定されました, das ein unpersönliches Subjekt hat, den Veranstaltungsort.",
+   "なさって": "なさって ist ehrendes Aktiv (eine geehrte Person tut es), was nicht zu einer Anlage passt, die von keiner genannten Person gebaut wird.",
+   "ります": "ります tritt fälschlich als Gruppe-1-Stamm an 行わ; das Passiv von 行う ist 行われます, daher ist れます nötig.",
+   "れたい": "れたい fügt den Wunsch hinzu, getan zu werden, daher hieße 行われたい, abgehalten werden zu wollen; der Festival-Satz berichtet eine Tatsache.",
+   "れろ": "れろ ist eine umgangssprachliche Befehlsform, was für einen Nachrichtensatz, der besagt, dass ein Festival stattfindet, das falsche Register ist."
+  }
  },
  "nominal-style": {
   "t": "Nominalstil in der Schriftsprache",
-  "x": "Förmliche Mitteilungen verdichten Verben zu Nomen: \"会議の開催は来週の予定です\" (Die Sitzung ist für nächste Woche geplant). Statt 会議を開きます sagt man 会議の開催. Typische Ausgänge: 予定です, を実施, の見込み. Es klingt sachlich."
+  "x": "Formelle Mitteilungen machen Verben zu Nomen, um sachlich zu klingen: \"会議の開催は来週の予定です\" (Die Sitzung ist für nächste Woche geplant) statt \"会議を開きます\". Das Muster lautet N の + sinojapanisches Nomen + は + 予定／見込み. Beispiele: \"新製品の発売は来月です\" (Das neue Produkt kommt nächsten Monat in den Handel), \"工事の完了は三月末の見込みです\" (Die Fertigstellung wird Ende März erwartet). Typische Fehler sind ein einfaches Verb wie \"開く\" vor は oder が mit dem Nomen, sodass die Partikeln kollidieren. Wähle das genaue Wort: \"開館\" eröffnet ein Gebäude, \"開催\" veranstaltet ein Ereignis, \"改定\" überarbeitet.",
+  "mw": [
+   "Ein einfaches Verb kann den Nomenplatz nicht füllen; der Nominalstil braucht das sinojapanische Nomen wie kaisai.",
+   "Verwende vor der Themapartikel das Verb in Nomenform 'hatsubai' statt einer einfachen Verbform.",
+   "Schreibe N no N, nicht N ga N, weil das erste Nomen in diesem Stil das Handlungsnomen näher bestimmt."
+  ],
+  "ow": {
+   "中心": "中心 bedeutet Mitte oder Kern und hat keine Ereignisbedeutung, daher kann es nicht sagen, dass ein Spiel wegen Regen abgesagt wird.",
+   "中立": "中立 bedeutet neutral und ist ein anderes Wort als 中止; ein Satz über ein wegen Starkregens abgesagtes Spiel braucht 中止.",
+   "会館": "会館 ist eine Halle oder ein Gebäude; es klingt wie 開館, aber der Satz braucht die Handlung des Öffnens, daher passt 会館の予定 nicht.",
+   "回転": "回転 bedeutet Drehung und ergibt daher bei einer Gebührenänderung keinen Sinn; die Mitteilung braucht 改定 für die Gebührenrevision.",
+   "売った": "売った ist ein einfaches Verb in der Vergangenheit und kann in 新製品の___は来月です nicht das Nomen nach の sein; 発売 ist nötig.",
+   "売って": "売って ist eine て-Form und kann als Nomen nicht auf の folgen; die Mitteilung verlangt das Handlungsnomen 発売 für die Produkteinführung.",
+   "売る": "売る ist ein Verb in Grundform; der Nominalstil ersetzt es durch 発売, und 売る hat auch nicht den Sinn 'in den Verkauf bringen'.",
+   "快感": "快感 bedeutet angenehmes Gefühl und klingt nur wie 開館; es kann nicht sagen, dass eine neue Bibliothek im April eröffnet.",
+   "改札": "改札 ist eine Fahrkartensperre im Bahnhof und hat nichts mit der Überarbeitung einer Gebühr zu tun, auch wenn der Klang 改定 nahekommt.",
+   "注意": "注意 bedeutet Vorsicht oder Aufmerksamkeit; dass ein Spiel wegen Starkregens 注意 ist, heißt nicht, dass es abgesagt wird, daher braucht man 中止.",
+   "終わった": "終わった ist ein einfaches Verb in der Vergangenheit und kein Nomen, daher kann es 工事の___は nicht füllen; das formelle Nomen 完了 ist nötig.",
+   "終わって": "終わって ist eine て-Form und kann nicht auf の folgen; der Nominalstil erwartet das Nomen 完了 für die Fertigstellung der Arbeiten.",
+   "終わる": "終わる ist ein einfaches Verb und klingt in einer Mitteilung umgangssprachlich; 工事の終わるは ist ungrammatisch, daher braucht man 完了.",
+   "開いた": "開いた ist ein einfaches Verb in der Vergangenheit und kann nicht als Nomen auf の folgen, daher ist 会議の開いたは falsch; 開催 ist das formelle Nomen.",
+   "開いて": "開いて ist eine て-Form und kann nach の nicht von は gefolgt werden; die Mitteilung braucht das Nomen 開催 für die Abhaltung der Sitzung.",
+   "開く": "開く ist ein Verb; 会議の開くは sprengt den Nomenplatz, und der Nominalstil braucht 開催 als formelles Nomen.",
+   "開拓": "開拓 bedeutet Neuland oder neue Märkte erschließen, nicht eine Gebühr überarbeiten, daher ist 料金の開拓 Unsinn; 改定 ist richtig.",
+   "開眼": "開眼 bedeutet geistiges Erwachen oder das Öffnen der Augen und kann daher nicht die Eröffnung einer Bibliothek meinen; 開館 ist das Wort für das Gebäude."
+  }
  },
  "da-dearu": {
   "t": "だ・である-Stil in der Schriftsprache",
-  "x": "Aufsätze und Berichte verwenden die einfache Form \"だ・である\" statt です・ます: \"これは重要な問題である\" (Dies ist ein wichtiges Problem). Nicht mit です・ます in einem Text mischen. Verneinung: ではない, Vergangenheit: であった."
+  "x": "Aufsätze und Berichte verwenden statt です・ます den schlichten Schriftstil: \"これは重要な問題である\" (Dies ist ein wichtiges Problem). Nomen enden auf \"だ\" oder das formellere \"である\"; Verben bleiben in der Grundform, etwa \"続いている\" (dauert an). Verneinung: \"ではない\"; Vergangenheit: \"であった\" oder \"いた\". Mische die Stile nie in einem Text und meide höfliche oder bescheidene Formen wie \"おります\" oder \"ございます\". Häufige Fehler sind \"でいる\" statt \"である\" und ein übrig gebliebenes \"です\". Auch Partikeln gelten weiter: \"知ること\" (Wissen) nimmt に in \"目的は〜ことにあった\".",
+  "mw": [
+   "Wechsle in einem Text im schlichten Stil nicht mitten drin zu desu; behalte den ganzen Text im selben Stil.",
+   "Verwende nach der te-Form in einem Bericht iru, nicht imasu; die höfliche Endung bricht den schlichten Schriftstil.",
+   "Die Kopula im Schriftlichen ist de aru, nicht de iru; de iru ist hier keine grammatische Form."
+  ],
+  "ow": {
+   "います": "います ist die höfliche です・ます-Form und würde den schlichten Stil einer Arbeit brechen; nötig ist 続いている oder 異なっていた.",
+   "いらっしゃった": "いらっしゃった ist honorativ und setzt eine zu ehrende handelnde Person voraus, doch Ergebnisse und Experimente sind unpersönlich; schlichtes いた passt.",
+   "おりました": "おりました ist bescheiden-höflich und passt nicht zum sachlichen schlichten Stil; das Ergebnis 'wich ab' heißt einfach 異なっていた.",
+   "おります": "おります ist bescheiden und höflich und kollidiert mit dem schlichten Schreibstil; 続いて___ sollte auf schlichtes いる enden.",
+   "が": "が markiert ein Subjekt; 目的は〜ことがあった ist keine natürliche Wendung, während ことにあった besagt, dass der Zweck im Kennenlernen der Haltungen lag.",
+   "ございます": "ございます ist sehr höflich und gehört zur Sprech- oder Servicesprache; ein Satz in einer Abschlussarbeit über Forschung verwendet schlichtes いる.",
+   "だ": "だ kann nicht auf das verneinte いない-Muster folgen; 残って___ braucht das schlichte Negativ いない, da die Aufzeichnungen nicht erhalten blieben.",
+   "であり": "であり ist eine Verbindungsform, die den Satz offen lässt; der erste und der vierte Satz brauchen das abschließende である.",
+   "でいる": "でいる ist keine gültige Kopula; die schriftliche Kopula ist である, daher sind 問題でいる und ものでいる falsch.",
+   "でした": "でした ist die höfliche Vergangenheit, der Satz handelt aber von einem gegenwärtigen Problem; nötig ist die schlichte schriftliche Kopula である.",
+   "ですか": "ですか ist eine höfliche Frage und kann daher keinen Aussagesatz einer Arbeit über ein Problem beenden; nötig ist である.",
+   "でない": "でない ist eine steife, unvollständige Form der Verneinung; die übliche schriftliche Verneinung ist ではない, und 残って braucht いない.",
+   "ではない": "ではない verneint ein Nomen oder Adjektiv; nach 残って braucht es die Verbverneinung いない, daher ist 残ってではない falsch.",
+   "にある": "にある bedeutet 'sich an einem Ort befinden' und kann die Gleichsetzung ものである nicht vervollständigen; 欠かせないものにある ist nicht grammatisch.",
+   "へ": "へ markiert eine Richtung, aber 知ること___あった braucht に für 'der Zweck lag im Wissen'; へあった ergibt keinen Sinn.",
+   "を": "を markiert ein Objekt, aber ある hat hier kein Objekt; der Zweck lag im Wissen, daher ist に die Partikel in 知ることにあった."
+  }
  },
  "hedges-softeners": {
   "t": "Abschwächungen und Heckenausdrücke",
-  "x": "Abschwächungen mildern eine Aussage und vermeiden harte Behauptungen: \"それはちょっと難しいですね\" (Das ist leider ein bisschen schwierig). ちょっと, なかなか, ～かもしれません, ～ではないでしょうか nehmen alle Schärfe. Eine glatte Absage wie 無理です klingt schroff."
+  "x": "Abschwächer mildern eine Aussage, damit sie nicht wie eine harte Behauptung klingt: \"それはちょっと難しいですね\" (Das ist leider ein bisschen schwierig). \"ちょっと\" und \"少々\" polstern eine Bitte oder Absage, \"なかなか\" fügt einer schwierigen oder negativen Idee 'ziemlich' hinzu, und Endungen wie \"〜かもしれません\" (es könnte sein), \"〜ではないでしょうか\" (ist es nicht so?) und \"〜かと思います\" (ich denke) nehmen Schärfe. Häufiger Fehler: \"なかなか\" mit einer positiven, leichten Idee. Ein nacktes \"無理です\" klingt schroff, also erst abfedern. Vergleiche \"〜と思います\", das eine Meinung äußert statt abzuschwächen.",
+  "mw": [
+   "なかなか passt zu schwierigen oder negativen Ideen wie 難しい; mit 簡単 verbindet es sich in einem Abschwächer nicht natürlich.",
+   "Das Muster ist ではないでしょうか mit der Partikel は; が oder を können sie in der Endung nicht ersetzen.",
+   "Ein nacktes 無理です ist eine schroffe Absage; füge ちょっと und かもしれません hinzu, um sie höflich und indirekt zu machen."
+  ],
+  "ow": {
+   "あまり": "あまり braucht eine verneinte Endung; im zweiten Satz kollidiert es mit かもしれません und heißt nicht 'ziemlich' wie なかなか.",
+   "あろう": "あろう ist eine steife Volitivform von ある; sie kann nicht an 遠慮して treten, das おこう (〜ておこう) braucht, um 'ich verzichte' zu bilden.",
+   "いろう": "いろう ist nach 遠慮して keine gültige Form; das feste Muster hier ist 〜ておこう, daher macht いろう den Satz ungrammatisch.",
+   "が": "が kann die Lücke in の＿ないでしょうか nicht füllen; der Abschwächer ist のではないでしょうか, also braucht es では, nicht die Subjektpartikel.",
+   "くれよう": "くれよう hieße 'lass mich mir geben'; es verbindet sich nicht mit 遠慮して, um den Entschluss zu höflicher Ablehnung auszudrücken.",
+   "ぜひ": "ぜひ heißt 'unbedingt' und drückt starken Wunsch aus; in einem Abschwächer über Schwierigkeit mildert es nichts und wirkt widersprüchlich.",
+   "たくさん": "たくさん heißt 'viel' und beschreibt eine Menge; es kann 無理 nicht als Abschwächer modifizieren, anders als ちょっと im ersten Satz.",
+   "たびたび": "たびたび heißt 'oft'; es ist ein Häufigkeitswort und ergibt vor 無理かもしれません als höfliche Polsterung keinen Sinn.",
+   "と": "と passt nicht zu かもしれません; die feste Form ist か＋も＋しれません, daher zerbricht と den Ausdruck im letzten Satz.",
+   "な": "な kann か in かもしれません nicht ersetzen; なもしれません ist keine Wendung, daher scheitert die abschwächende Endung hier.",
+   "に": "に passt nicht zu のではないでしょうか; die Struktur braucht のでは, daher macht に die Endung ungrammatisch.",
+   "よ": "よ ist eine satzschließende Partikel und kann nicht in かもしれません stehen; sie würde zudem Bestimmtheit statt Milderung hinzufügen.",
+   "を": "を markiert ein Objekt und kann 都合が悪い nicht mit ないでしょうか verbinden; der Abschwächer verlangt では, nicht を.",
+   "多々": "多々 heißt 'viele Male' im formellen Schriftgebrauch; es ist kein Bitt-Abschwächer und kann 少々 vor 待っていただけますか nicht ersetzen.",
+   "決して": "決して heißt 'niemals' und braucht eine verneinte Endung; es ist für einen höflichen Abschwächer viel zu stark und passt nicht zu 待っていただけますか.",
+   "近々": "近々 heißt 'bald' und betrifft Zeit, nicht Grad; es mildert die Bitte zu warten nicht so ab wie 少々."
+  }
  },
  "opinion-phrases": {
   "t": "Meinungen äußern",
-  "x": "Leiten Sie Ihre Ansicht mit festen Wendungen ein: \"私の考えでは、この計画は無理だと思います\" (Meiner Ansicht nach ist dieser Plan unmöglich). Weitere: ～と思います, ～ではないでしょうか, ～と考えられます. Fügen Sie danach eine Begründung an. Mit と思います abmildern."
+  "x": "Leite deine Meinung mit festen Wendungen ein: \"私の考えでは、この計画は無理だと思います\" (Meiner Ansicht nach ist dieser Plan unmöglich). Weitere Einleitungen sind \"個人的には\" (Persönlich), \"私に言わせれば\" (Wenn du mich fragst) und \"私としては\" (Von meiner Seite aus). Schließe mit \"〜と思います\", \"〜と考えます\" oder dem bescheidenen \"〜と考えております\". Jede Einleitung braucht genau ihre Partikel: では, には, に, として. Füge einen Grund hinzu und schwäche mit と思います ab. Häufiger Fehler: \"私の考えが\" oder \"私を言わせれば\". Vergleiche \"〜ではないでしょうか\", das indirekter abschwächt.",
+  "mw": [
+   "Die Einleitung ist 私の考えでは; die Partikel nach 考え ist で plus は, nicht が, daher lässt sich die Wendung nicht mit が bilden.",
+   "Um einen Gedanken zu zitieren, braucht 考えます davor と; を markiert ein Objekt und kann den Inhalt einer Meinung nicht einleiten.",
+   "Die Redewendung lautet 私に言わせれば mit に; を oder が verändern die Bedeutung und sind keine feste Wendung."
+  ],
+  "ow": {
+   "あって": "あって kann 私と nicht folgen; die feste Wendung ist 私としては, die して braucht, daher ergibt あって hier einen sinnlosen Ausdruck.",
+   "あります": "あります ist das einfach höfliche 'es gibt' und passt nicht zu einer bescheidenen Meinungsäußerung einer Firma; mit 私ども ist おります nötig.",
+   "いらっしゃいます": "いらっしゃいます ist die Ehrform für die Handlung eines anderen; mit 私どもは würde es den Sprecher erhöhen, was falsch ist.",
+   "が": "が markiert das Subjekt und kann die festen Einleitungen nicht bilden; 私の考えが oder この方法が考えます funktionieren in diesen Sätzen nicht.",
+   "きて": "きて kommt von くる und bildet kein 私としては; die Wendung 私ときては gibt es, aber mit einer anderen, klagenden Nuance, nicht als neutrale Meinung.",
+   "ございます": "ございます ist das höfliche 'es gibt' und kann 考えて nicht zu 'wir glauben' folgen; die bescheidene Verlaufsform おります ist nötig.",
+   "で": "で funktioniert nur in 私の考えでは; in den anderen Lücken kann es に, は oder と nicht ersetzen, sodass die festen Wendungen zerbrechen.",
+   "なって": "なって bedeutet 'werden' und kann 私と nicht mit は verbinden; die Redewendung braucht して, daher ergibt なって im fünften Satz einen falschen Sinn.",
+   "に": "に passt nur zu 私に言わせれば; in 私の考え＿は oder 個人的に＿は ergäbe es eine unnatürliche Wendung.",
+   "の": "の verbindet Nomen und kann は nach 個人的に nicht ersetzen; 個人的には ist die übliche Einleitung, daher bleibt der Satz mit の unvollständig.",
+   "も": "も bedeutet 'auch' und würde ein zusätzliches Thema hinzufügen; es bildet nicht die hier verwendeten festen Einleitungen 私の考えでは oder 個人的には.",
+   "を": "を markiert ein direktes Objekt; es kann mit 考えます keinen Inhalt zitieren, 私に言わせれば nicht markieren und では in diesen festen Wendungen nicht ersetzen."
+  }
  },
  "shidai-depends": {
   "t": "次第だ・によって決まる",
-  "x": "\"N 次第だ\" bedeutet „es hängt von N ab“: \"成功するかどうかは、努力次第です\" (Ob man Erfolg hat, hängt vom Einsatz ab). \"N によって決まる\" ist die Verbform: \"料金は時間によって決まる\". \"V-stem 次第\" ist eine weitere Verwendung: „sobald“."
+  "x": "\"N 次第だ\" bedeutet 'es hängt von N ab': \"成功するかどうかは、努力次第です\" (Ob du Erfolg hast, hängt vom Einsatz ab). Es steht direkt nach einem Nomen; \"天気次第で変わります\" (Es ändert sich je nach Wetter) verwendet die Form mit で. \"N によって決まる\" ist die Verbform: \"料金は時間によって決まる\" (Die Gebühr richtet sich nach der Zeit), und \"地域によって異なる\" heißt 'unterscheidet sich je nach Region'. Häufiger Fehler: おかげ oder せい, die Verdienst oder Schuld zuweisen, oder にとって, das 'für' heißt. Eine weitere Verwendung, \"V-stem 次第\", bedeutet 'sobald'. Vergleiche 〜による, die nomenbestimmende Form.",
+  "mw": [
+   "次第 drückt Abhängigkeit aus; おかげ bedeutet 'dank' und schreibt Verdienst zu, daher kann es 次第 in 努力次第です nicht ersetzen.",
+   "によって zeigt, was entscheidet oder variiert; にとって bedeutet 'für jemanden' und kann keine Ursache für Veränderung ausdrücken.",
+   "Das Muster ist 地域によって; ein について vor よって ist falsch, weil によって bereits eine einzige feste Wendung ist."
+  ],
+  "ow": {
+   "おいて": "おいて gehört zu に＋おいて und bedeutet 'in' oder 'an' einem Ort oder einer Lage; in 地域に＿異なります bedeutet es nicht 'abhängig von'.",
+   "おかげ": "おかげ bedeutet 'dank' und schreibt einem guten Ergebnis Verdienst zu; es kann nicht wie 次第 in 天気＿で変わります 'hängt ab von' ausdrücken.",
+   "おき": "おき bedeutet 'jeden zweiten', wie in 一日おき; es tritt an Zähleinheiten und kann nach 努力 keine Abhängigkeit ausdrücken.",
+   "ぎり": "ぎり ist ein Grenzsuffix wie in 〜したぎり; nach 努力 bildet es keinen erkennbaren Ausdruck der Abhängigkeit.",
+   "ごと": "ごと bedeutet 'samt' oder 'jeweils', wie in 皮ごと; nach 努力 bedeutet es nicht 'hängt ab von' und ist hier falsch.",
+   "せい": "せい weist bei einem schlechten Ergebnis Schuld zu; es kann keine Abhängigkeit ausdrücken, daher ist 天気せいで変わります falsch, wo 次第で nötig ist.",
+   "ついて": "ついて stammt von について, 'über', und kann nicht 'abhängig von' bedeuten; 地域についてよって ist ungültig, und 地域に＿異なります braucht よって.",
+   "ところ": "ところ bedeutet 'Ort' oder 'im Begriff zu', und es verbindet sich mit 天気 nicht zu 'hängt ab von'; dort ist 次第 nötig.",
+   "とって": "とって stammt von にとって, 'für jemanden'; es passt zur Sicht einer Person, nicht zu einem wechselnden Faktor wie 地域, daher kann es よって nicht ersetzen.",
+   "につれて": "につれて bedeutet 'in dem Maße, wie sich etwas ändert, ändert sich auch ein anderes'; es nennt nicht den entscheidenden Faktor und ist daher für 利用時間＿決まります falsch.",
+   "にとって": "にとって bedeutet 'für' aus Sicht einer Person; 利用時間 ist ein Faktor, kein Standpunkt, daher kann es nicht 'bestimmt durch' bedeuten.",
+   "に対して": "に対して bedeutet 'gegenüber' oder 'im Gegensatz zu'; es drückt ein Ziel oder einen Gegensatz aus, nicht den Faktor, der die Gebühr bestimmt.",
+   "以来": "以来 bedeutet 'seit' und folgt auf ein vergangenes Ereignis; nach 仕事の都合 kann es nicht wie 次第 'hängt ab von' ausdrücken.",
+   "最中": "最中 bedeutet 'mitten in' einer Handlung; es folgt auf Verben oder Ereignisnomen, und 仕事の都合最中です drückt keine Abhängigkeit aus.",
+   "途中": "途中 bedeutet 'unterwegs' oder 'mittendrin'; es beschreibt einen Fortschritt, daher ist 仕事の都合途中です sinnlos, wo 次第 nötig ist."
+  }
  },
  "ni-oujite": {
   "t": "に応じて・に従って",
-  "x": "\"N に応じて\" bedeutet „entsprechend N“: \"収入に応じて、税金が決まります\" (Die Steuern richten sich nach dem Einkommen). \"N に従って\" bedeutet „nach Regeln oder Anweisungen“: \"規則に従って、行動してください\". Das erste passt sich an, das zweite gehorcht."
+  "x": "Verwende \"N に応じて\", wenn sich etwas an N anpasst, z. B. Einkommen, Alter oder Lage: \"年齢に応じて、参加費が変わります\" (Die Gebühr ändert sich je nach Alter). Verwende \"N に従って\", wenn man N befolgt, etwa Regeln oder Anweisungen: \"係員の指示に従って、避難してください\" (Bitte evakuieren Sie gemäß den Anweisungen des Personals). Die Partikel ist in beiden \"に\", das Verb steht in der te-Form, \"応じて\" oder \"従って\". Typischer Fehler: \"従って\" für die Anpassung an eine Lage oder \"応じて\" für das Befolgen einer Regel. Die übrigen Optionen sind andere Muster: \"に対して\" 'gegenüber', \"について\" 'über', \"に反して\" 'entgegen'.",
+  "mw": [
+   "Das Verb ist 応じる, also lautet die te-Form 応じて; 応じるて mischt Wörterbuchform und て und ist keine echte Form.",
+   "応じて bedeutet Anpassung an eine sich ändernde Bedingung, Regeln dagegen befolgt man; deshalb ist für 規則 das 従って richtig.",
+   "Die Partikel vor 応じて muss に sein, nicht を, weil das Muster N に応じて lautet; を markiert nicht, worauf man reagiert."
+  ],
+  "ow": {
+   "かけて": "かけて ist die te-Form von かける und bedeutet nicht \"entsprechend\"; 状況にかけて計画を変えます ist kein natürlicher Satz.",
+   "にかけて": "にかけて bedeutet \"von ... bis\" in einem Zeitraum oder \"bei meiner Ehre\"; es kann das Befolgen von Regeln nicht ausdrücken, daher passt 規則にかけて行動 nicht.",
+   "について": "について bedeutet \"über\" ein Thema; 収入について würde sagen, die Steuern werden über das Einkommen entschieden, nicht nach dessen Höhe gestaffelt.",
+   "にとって": "にとって bedeutet \"für\" aus Sicht von jemandem, wie in 私にとって; es passt nicht zu einem Betrag wie 収入 oder zu Regeln, die man befolgt.",
+   "にわたって": "にわたって bedeutet \"über einen Bereich\" von Zeit oder Raum; 収入にわたって würde also nicht sagen, dass Steuern mit dem Einkommen variieren.",
+   "に対して": "に対して bedeutet \"gegenüber/gegen\" eine Person oder Sache; in 規則に対して行動してください hieße es, gegenüber den Regeln zu handeln, nicht sie zu befolgen.",
+   "わたって": "わたって allein ist nur ein Teil von にわたって und braucht davor に; 状況にわたって bedeutet \"sich erstrecken\", nicht \"sich der Lage anpassen\".",
+   "先立って": "先立って bedeutet \"vor\" einem Ereignis, wie in 出発に先立って; 年齢に先立って ergibt keinen Sinn für eine Gebühr, die sich nach dem Alter ändert.",
+   "反して": "に反して bedeutet \"entgegen\"; 予算に反して würde sagen, Pläne werden gegen das Budget vorgelegt, das Gegenteil von Anpassung.",
+   "対して": "対して bedeutet \"gegenüber/im Gegensatz zu\"; 状況に対して hieße, der Lage gegenüberzustehen, nicht den Plan an sie anzupassen.",
+   "際して": "に際して bedeutet \"bei Gelegenheit\" eines Ereignisses; 指示に際して避難 hieße, zur Zeit der Anweisungen zu evakuieren, nicht ihnen zu folgen."
+  }
  },
  "ni-hokanaranai": {
   "t": "にほかならない: nichts anderes als",
-  "x": "Setze にほかならない hinter ein Nomen oder hinter einen Grund mit から, um fest zu sagen, dass etwas genau dies ist und nichts anderes. Es ist förmlich und passt zu Reden, Aufsätzen und Schlussfolgerungen; höflich: にほかなりません. \"彼の合格は毎日の努力の成果にほかなりません\" (Sein Bestehen ist nichts anderes als die Frucht täglicher Mühe). \"厳しく言うのは君を心配しているからにほかならない\" (Ich bin streng, gerade weil ich mir Sorgen um dich mache). Nicht für bloße Vermutungen; es klingt wie ein festes Urteil."
+  "x": "Hänge \"にほかならない\" an ein Nomen oder an einen Satz, der auf \"から\" oder \"ため\" endet, um bestimmt zu sagen, dass etwas genau dies und nichts anderes ist. Die höfliche Form ist \"にほかなりません\", die Vergangenheit \"にほかならなかった\". \"この成功は努力の結果にほかなりません\" (Dieser Erfolg ist nichts anderes als das Ergebnis von Anstrengung). \"私が提案するのは、成功させたいからにほかなりません\" (Ich schlage es nur vor, weil ich will, dass es gelingt). Die Partikel muss \"に\" sein; \"を\" oder \"で\" an ihrer Stelle ist falsch, und \"ほかありません\" ist eine andere Wendung. Es ist formell und klingt nach einem festen Urteil, nicht nach einer Vermutung. Vgl. \"にすぎない\".",
+  "mw": [
+   "ありません gehört nicht zu diesem Idiom; die feste Wendung nutzt ならない, daher ist にほかありません hier keine korrekte Form.",
+   "Nach einem から-Satz muss die Partikel に sein und からにほかならない bilden; で wird in diesem Idiom nicht verwendet und klingt unnatürlich.",
+   "Das Idiom braucht に vor ほか; を ist der Objektmarker und kann in diesem Ausdruck nicht an das Nomen 言い訳 treten."
+  ],
+  "ow": {
+   "いけなかった": "いけなかった heißt \"war nicht erlaubt\"; ほかいけなかった ist keine Wendung, und das Idiom braucht in diesem Satz nach ほか ならなかった.",
+   "かまわなかった": "かまわなかった heißt \"störte nicht\"; ほかかまわなかった ist kein Ausdruck und kann nicht sagen, ihr Schweigen habe nur einer Freundin zum Schutz gedient.",
+   "からが": "からが ist eine Form der Themenbetonung; nach dem Satz kann sie nicht zu ほかなりません überleiten, da der zweite Satz からに braucht.",
+   "からで": "からで gehört zu からです (\"es ist, weil\") und verbindet sich nicht mit ほかなりません; das Idiom braucht im zweiten Satz からに.",
+   "たまらなかった": "たまらなかった heißt \"konnte es nicht ertragen\"; es folgt nicht auf ほか, daher kann es nicht sagen, ihr Schweigen habe nur einer Freundin zum Schutz gedient.",
+   "で": "で markiert Mittel oder Ort; nach 日々の練習のたまもの kann es sich nicht mit ほかならない verbinden, das im vierten Satz に verlangt.",
+   "でほかなりません": "でほかなりません setzt で vor das Idiom; der erste Satz braucht に, daher ist 結果でほかなりません eine falsche Form.",
+   "にほかありません": "ありません ersetzt なりません und zerstört die feste Wendung; der erste Satz braucht にほかなりません, um \"nichts als das Ergebnis\" zu sagen.",
+   "ので": "ので heißt \"weil\" und ist eine vollständige Konjunktion; es kann nicht vor ほかなりません stehen, das im zweiten Satz から plus に braucht.",
+   "へ": "へ markiert die Bewegungsrichtung; es kann im vierten Satz nicht vor ほかならない treten, wo に verlangt wird.",
+   "ほかあり": "ほかあり ist kein Stamm des Idioms; der fünfte Satz braucht ほかなり vor ません, um ほかなりません zu bilden.",
+   "ほかありません": "ほかありません fehlt なり; der dritte Satz braucht nach 心に ほかなりません, daher ist diese Option nicht das Idiom.",
+   "ほかおり": "おり ist der bescheidene Stamm von いる; ほかおりません ist keine Wendung und kann 言い訳にほか___ません nicht beenden.",
+   "ほかなりました": "ほかなりました setzt なる in die Vergangenheit, was für eine Definition wie diese keinen Sinn ergibt; das gegenwärtige ほかなりません ist nötig.",
+   "ほかなりますか": "ほかなりますか macht den Satz zur Frage; der Satz definiert Liebe als Aussage, daher passt eine Frageendung nicht.",
+   "を": "を markiert ein Objekt; vor ほかならない verlangt das Idiom im vierten Satz に, daher ist を falsch.",
+   "をほかなりません": "をほかなりません verwendet を, wo に nötig ist; der erste Satz braucht 結果にほかなりません, daher ist dies nicht das Idiom."
+  }
  },
  "wo-yogi-naku": {
   "t": "を余儀なくされる: gezwungen sein zu",
-  "x": "Nomen ＋を余儀なくされる besagt, dass äußere Umstände keine Wahl ließen und man etwas Unerwünschtes tun musste: absagen, zurücktreten, umziehen, Pläne ändern. Förmlich und schriftlich, häufig in Nachrichten. Die aktive Form を余儀なくさせる macht die Ursache zum Subjekt. \"大雨のため、試合は中止を余儀なくされました\" (Wegen starken Regens musste das Spiel abgesagt werden). \"病気が彼に引退を余儀なくさせました\" (Die Krankheit zwang ihn zum Rücktritt). Das Nomen ist meist ein Handlungsnomen wie 中止, 変更 oder 撤退."
+  "x": "Setze ein Handlungsnomen vor \"を余儀なくされる\", um zu sagen, dass die Umstände keine Wahl ließen und jemand etwas Unerwünschtes tun musste. Es ist formell und in den Nachrichten häufig: \"大雨のため、試合は中止を余儀なくされました\" (Wegen des Starkregens musste das Spiel abgesagt werden). Das Passiv \"余儀なくされる\" hat die betroffene Person als Subjekt; das Kausativ \"余儀なくさせる\" hat die Ursache als Subjekt: \"病気が彼に引退を余儀なくさせました\" (Die Krankheit zwang ihn zum Rücktritt). Davor steht die Partikel \"を\", nicht \"に\". Lernende sagen oft \"余儀なくした\" oder lassen das Passiv weg. Vergleiche \"せざるを得ない\", das 'nicht umhinkönnen zu tun' heißt.",
+  "mw": [
+   "Das Nomen ist das Objekt von 余儀なくされる und nimmt daher を; に ließe den Satz so lesen, als wäre das Nomen ein Ziel oder Ort.",
+   "余儀なくする wird nicht als aktives Verb verwendet; die Bedeutung \"gezwungen werden\" braucht das Passiv 余儀なくされる, daher ist 余儀なくしました falsch.",
+   "Die Adverbform ist 余儀なく und muss direkt von される gefolgt werden; 余儀なしに ist ein anderes Wort und zerstört den Ausdruck."
+  ],
+  "ow": {
+   "ありました": "ありました ist die Vergangenheit von ある; 余儀なくありました ist keine echte Wendung, daher kann es nicht sagen, dass die Firma schließen musste.",
+   "から": "から bedeutet \"von\" oder \"weil\" und kann das Objekt 削減 vor 余儀なくされた nicht markieren; das Verb braucht hier を.",
+   "させた": "させた ist ein Kausativ, \"jemanden etwas tun lassen\"; die Schulen waren die Gezwungenen, daher ist das Passiv された nötig, nicht させた.",
+   "されました": "されました ist ein Passiv und passt, wenn die betroffene Partei das Subjekt ist, aber im dritten Satz ist die Ursache 経営難 das Subjekt, daher passt es nicht.",
+   "した": "した ist die einfache aktive Vergangenheit; 余儀なくした hieße, jemand habe etwas erzwungen, nicht dass die Schulen gezwungen wurden, daher ist das Passiv nötig.",
+   "で": "で markiert Mittel oder Ursache; vor 余儀なくされた kann es 変更 oder 削減 nicht markieren, die die erzwungenen Handlungen sind und を brauchen.",
+   "できた": "できた bedeutet \"konnte\"; 余儀なくできた ist keine Wendung und widerspricht der Vorstellung, dass die Schulen keine Wahl hatten.",
+   "と": "と bedeutet \"und\" oder zitiert; 変更と余儀なくされました ist ungrammatisch, weil das Nomen mit を als Objekt markiert werden muss.",
+   "ない": "ない nach 余儀 ergibt nicht das vor される nötige Adverb; 余儀ないされた ist falsch, weil die Form 余儀なく lauten muss.",
+   "なき": "なき ist die literarische attributive Form von ない und bestimmt ein Nomen; 余儀なきされた kann in diesem Satz nicht von される gefolgt werden.",
+   "なしに": "なしに bedeutet \"ohne\"; 余儀なしにされた ist keine Form der Redewendung, die 余儀なくされた braucht.",
+   "なりました": "なりました ist die Vergangenheit von なる; 余儀なくなりました ist nicht die Standardweise, \"gezwungen werden\" zu sagen, was das Passiv oder Kausativ braucht.",
+   "に": "に markiert ein Ziel oder einen Ort; 変更に余儀なくされました macht das Nomen fälschlich zum Ziel, während die Redewendung für die erzwungene Handlung を nimmt.",
+   "余儀なくさせました": "Dieses Kausativ macht die Fluggesellschaft zur Erzwingenden; der Satz sagt, dass die Fluggesellschaft vom Taifun gezwungen wurde, daher ist das Passiv nötig.",
+   "余儀なくしました": "余儀なくしました ist ein aktives Verb; es hieße, die Fluggesellschaft habe etwas erzwungen, nicht dass sie gezwungen wurde, und ist nicht die Standardredewendung.",
+   "余儀なくなりました": "余儀なくなりました vermischt 余儀なく mit なる; es wird nicht für \"gezwungen werden\" verwendet, was das Passiv 余儀なくされました braucht."
+  }
  },
  "ni-taeru": {
   "t": "にたえる・にたえない: lohnend oder unerträglich",
-  "x": "Nomen ＋にたえる heißt, etwas hält einer Prüfung stand: 鑑賞にたえる (sehenswert), 批判にたえる (hält Kritik stand). Wörterbuchform ＋にたえない heißt, es ist zu schlecht dafür: 見るにたえない, 聞くにたえない. Feste Wendungen wie 感謝の念にたえない drücken Gefühle aus, die zu stark für Worte sind. \"この絵本は大人の鑑賞にもたえる作品です\" (Dieses Bilderbuch lohnt sich auch für Erwachsene). \"その番組は内容がひどく、見るにたえませんでした\" (Die Sendung war so schlecht, dass man sie kaum ansehen konnte). Alles klingt förmlich."
+  "x": "\"にたえる\" bedeutet, dass etwas gut genug ist, eine Prüfung auszuhalten: Nomen + \"にたえる\", wie in \"鑑賞にたえる\" (sehenswert) und \"批判にたえる\" (hält Kritik stand). \"にたえない\" nach einem Verb in Grundform heißt zu schlimm zum Ertragen: \"聞くにたえない\" (unerträglich anzuhören). Immer die Partikel \"に\", nie \"を\" oder \"で\", und \"たえない\" nicht zu \"たえる\" ändern, wenn man unerträglich meint. Feste Wendungen wie \"感謝の念にたえない\" (ich kann meine Dankbarkeit nicht genug ausdrücken) zeigen Gefühle, die zu stark für Worte sind. Alles klingt formell.",
+  "mw": [
+   "Die Partikel muss \"に\" sein, also ist \"聞くにたえない\" richtig und \"聞くをたえない\" oder \"聞くでたえない\" falsch.",
+   "\"にたえる\" und \"にたえない\" sind Gegensätze, daher heißt es bei einem schlechten Programm \"見るにたえない\", nicht \"見るにたえる\".",
+   "Das Verb bleibt vor \"にたえない\" in der Grundform; vor \"にたえる\" kann auch ein Nomen für Dinge stehen, die eine Prüfung bestehen."
+  ],
+  "ow": {
+   "あります": "\"あります\" passt nicht hinter \"鑑賞にたえ\"; hier braucht man eine Konjugation von \"たえる\", und \"にたえあります\" ist kein japanisches Muster.",
+   "かわらない": "\"かわらない\" bedeutet unverändert und ist ein anderes Verb; \"見るにかわらない\" sagt nicht, dass das Programm unansehnlich war.",
+   "が": "\"が\" kann \"に\" in \"聞くが\" nicht ersetzen, weil das feste Muster \"聞くにたえない\" vor \"たえない\" ein \"に\" verlangt.",
+   "すぎない": "\"にすぎない\" bedeutet nicht mehr als, ein anderes Muster; \"見るにすぎない\" würde nicht ausdrücken, dass die Sendung unerträglich anzusehen war.",
+   "そむく": "\"そむく\" bedeutet zuwiderhandeln und passt nicht zu \"批評に十分\"; der Satz braucht \"たえる\", also der Kritik standhalten.",
+   "で": "\"で\" markiert Mittel oder Ort, daher sind \"聞くでたえません\" und \"聞くでたえない\" unmöglich; das feste Muster braucht \"に\".",
+   "です": "\"です\" kann dem Stamm \"鑑賞にたえ\" nicht folgen; das Verb muss als \"たえます\" konjugiert werden, daher ist \"たえです\" ungrammatisch.",
+   "でたえない": "\"でたえない\" ist ein erfundenes Muster; in \"見る___ありさま\" ist die richtige Form \"見るにたえない\" mit \"に\".",
+   "なります": "\"たえなります\" ist keine mögliche Verbform; \"鑑賞にたえ\" muss mit \"ます\" enden und \"たえます\" (ist sehenswert) ergeben.",
+   "にたえる": "\"にたえる\" ist ein echtes Muster, bedeutet aber standhalten; in \"見る___ありさま\" ist die Szene furchtbar, daher braucht man die Verneinung \"にたえない\".",
+   "へ": "\"へ\" markiert eine Richtung, daher ergibt \"聞くへたえない\" keinen Sinn; das Muster für unerträglich verwendet \"に\" vor \"たえない\".",
+   "ほかならない": "\"にほかならない\" bedeutet nichts anderes als und hat eine andere Bedeutung; \"見るにほかならない\" würde nicht sagen, dass das Programm unansehnlich war.",
+   "を": "\"を\" markiert ein Objekt, aber \"たえる\" wird hier nicht mit \"を\" verwendet; \"聞くをたえない\" ist falsch und braucht \"聞くにたえない\".",
+   "をたえない": "\"をたえない\" ist kein existierendes Muster; im Satz über die Szene muss \"見るにたえない\" \"に\" verwenden.",
+   "反する": "\"反する\" bedeutet zuwiderlaufen und passt nicht vor \"だけの価値がある\"; \"批評に反する\" hieße, der Kritik zu widersprechen.",
+   "至る": "\"至る\" bedeutet erreichen, daher heißt \"批評に至る\" nicht, der Kritik standzuhalten; \"たえる\" ist das Verb für standhalten."
+  }
  },
  "ni-kakawarazu": {
   "t": "にかかわらず・を問わず: unabhängig von",
-  "x": "Nomen ＋にかかわらず und Nomen ＋を問わず bedeuten, dass etwas nicht von einem Faktor abhängt: Alter, Wetter, Geschlecht, Erfahrung. Oft folgen sie Gegensatzpaaren wie 晴雨, 大小 oder 行く行かない. Nicht mit にもかかわらず (trotz) verwechseln. \"天候にかかわらず、試合は行われます\" (Das Spiel findet bei jedem Wetter statt). \"経験の有無を問わず、どなたでも応募できます\" (Jeder kann sich bewerben, mit oder ohne Erfahrung). Beide sind in Aushängen und Stellenanzeigen häufig."
+  "x": "\"にかかわらず\" und \"を問わず\" heißen, dass etwas nicht von einem Faktor abhängt. Beide folgen einem Nomen, oft einem Gegensatzpaar: \"大小にかかわらず\" (groß oder klein), \"経験の有無を問わず\" (mit oder ohne Erfahrung). \"にかかわらず\" kann auch einem schlichten Verb oder Adjektiv plus \"かどうか\" folgen: \"行くかどうかにかかわらず\" (ob du gehst oder nicht). Merke dir die Partikeln: \"に\" bei \"かかわらず\" und \"を\" bei \"問わず\"; vermische sie nicht. Verwechsle \"にかかわらず\" nicht mit \"にもかかわらず\", das 'trotz' heißt. Beide sind in Bekanntmachungen üblich.",
+  "mw": [
+   "\"かかわらず\" nimmt \"に\" und \"問わず\" nimmt \"を\", daher ist \"天候をかかわらず\" falsch und \"天候にかかわらず\" richtig.",
+   "\"問わず\" ist die feste verneinte Verbindungsform und nimmt \"を\"; \"年齢にも問わず\" vermischt die beiden Muster.",
+   "\"にもかかわらず\" heißt trotz und widerspricht Erwartungen, \"にかかわらず\" dagegen heißt unabhängig von; das zusätzliche \"も\" ändert die Bedeutung."
+  ],
+  "ow": {
+   "かかわった": "\"かかわった\" ist die schlichte Vergangenheit von \"かかわる\" (beteiligt sein) und kann eine Unabhängig-von-Wendung nicht beenden; die feste Form ist \"かかわらず\".",
+   "かかわらない": "\"かかわらない\" ist eine schlichte Verneinung, die den Satz beenden würde; vor einem Komma braucht es die feste Form \"かかわらず\" für 'unabhängig von'.",
+   "かかわらぬ": "\"かかわらぬ\" ist eine archaische Verneinung, die nur ein Nomen modifizieren würde; die Wendung vor einem Komma muss \"かかわらず\" lauten.",
+   "が": "\"が\" kann in \"問わず\"-Wendungen nicht verwendet werden; das feste Muster ist \"を問わず\", daher ist \"性別が問わず\" ungrammatisch.",
+   "で": "\"で\" markiert Mittel oder Ort, daher sind \"性別で問わず\" und \"天候でかかわらず\" nicht gültig; \"を問わず\" und \"にかかわらず\" sind fest.",
+   "に": "\"に\" ist vor \"かかわらず\" richtig, aber vor \"問わず\" falsch; \"性別に問わず\" ist ein häufiger Fehler, weil \"問わず\" \"を\" braucht.",
+   "にかかわって": "\"にかかわって\" heißt an etwas beteiligt sein und ist kein Unabhängig-von-Muster; nach \"かどうか\" braucht es \"にかかわらず\".",
+   "にかかわれば": "\"にかかわれば\" ist ein Konditional (wenn beteiligt) und heißt nicht unabhängig von; nach \"かどうか\" braucht es \"にかかわらず\".",
+   "へ": "\"へ\" markiert eine Richtung, daher ist \"天候へかかわらず\" bedeutungslos; das feste Muster nutzt \"に\" vor \"かかわらず\".",
+   "を": "\"を\" ist vor \"問わず\" richtig, doch \"天候をかかわらず\" ist falsch, weil \"かかわらず\" davor \"に\" braucht.",
+   "をかかわらず": "\"をかかわらず\" vermischt \"を問わず\" und \"にかかわらず\"; in \"参加するかどうか___\" ist die korrekte Form \"にかかわらず\".",
+   "問いて": "\"問いて\" ist eine altmodische te-Form von \"問う\" und bildet nicht die feste Wendung; die korrekte Form ist \"問わず\".",
+   "問って": "\"問って\" ist keine gültige Form von \"問う\"; das Verb \"問う\" steht in der festen Wendung \"を問わず\", daher ist \"国籍を問って\" falsch.",
+   "問わず": "\"問わず\" ist nach \"を\" richtig, doch \"大小に問わず\" und \"有無に問わず\" sind falsch; nach \"に\" braucht das Verb \"かかわらず\".",
+   "問わない": "\"問わない\" ist eine schlichte Verneinung, die einen Satz beenden würde; vor einem Komma ist \"国籍を問わず\" das feste Muster für 'unabhängig von'."
+  }
  },
  "wo-fumaete": {
   "t": "を踏まえて: auf Grundlage von",
-  "x": "Nomen ＋を踏まえて heißt, frühere Fakten, Ergebnisse oder Meinungen als Grundlage für den nächsten Schritt zu nutzen. Vor einem Nomen wird es zu を踏まえた; schriftlich auch を踏まえ. Typisch für Sitzungen, Berichte und Politik. \"アンケートの結果を踏まえて、商品を改良しました\" (Auf Grundlage der Umfrage haben wir das Produkt verbessert). \"これまでの経験を踏まえた提案です\" (Ein Vorschlag, der auf unserer bisherigen Erfahrung beruht). Das Nomen ist meist etwas Bekanntes: 結果, 議論, 反省, 意見, 現状."
+  "x": "\"を踏まえて\" bedeutet, frühere Fakten, Ergebnisse oder Meinungen als Grundlage für den nächsten Schritt zu nehmen: \"アンケートの結果を踏まえて、商品を改良しました\" (Wir haben das Produkt auf Grundlage der Umfrageergebnisse verbessert). Die Partikel ist immer \"を\". Vor einem Nomen wird es zu \"を踏まえた\", wie in \"経験を踏まえた提案\" (ein auf Erfahrung gegründeter Vorschlag), und \"を踏まえた上で\" (nach Berücksichtigung von) ist eine feste Wendung. Schriftlich wird auch \"を踏まえ\" verwendet. Das Nomen ist meist bereits Bekanntes wie \"結果\", \"議論\", \"反省\" oder \"意見\". Es klingt formell, typisch für Besprechungen und Berichte.",
+  "mw": [
+   "Die Partikel ist \"を\", nicht \"に\": \"反省を踏まえて\" ist richtig, \"反省に踏まえて\" dagegen ein häufiger Fehler.",
+   "Vor \"上で\" verwendet man die bestimmende Form \"踏まえた\", nicht \"踏まえて\"; \"踏まえた上で\" bedeutet nach Berücksichtigung dessen.",
+   "Zur Verbindung zweier Satzteile verwendet man \"踏まえて\", nicht die Grundform \"踏まえる\" plus \"ので\", was unnatürlich klingt."
+  ],
+  "ow": {
+   "が": "\"が\" markiert ein Subjekt, aber \"反省\" ist das, was berücksichtigt wird; \"踏まえる\" braucht die Objektpartikel \"を\".",
+   "で": "\"で\" markiert Mittel oder Ort, daher ist \"状況で踏まえて\" kein gültiges Muster; das Nomen der Grundlage nimmt vor \"踏まえて\" \"を\".",
+   "に": "\"に\" ist ein sehr häufiger Lernerfehler, aber \"反省に踏まえて\" ist falsch, weil \"踏まえる\" die Objektpartikel \"を\" nimmt.",
+   "へ": "\"へ\" markiert eine Richtung, und hier bewegt sich nichts; \"状況へ踏まえて\" ist nicht grammatisch, und das Nomen braucht \"を\".",
+   "問わず": "\"問わず\" gehört zu \"を問わず\" und bedeutet unabhängig von, das Gegenteil davon, Rückmeldungen als Grundlage zu nehmen; es passt nicht zu \"声を___、改善しました\".",
+   "巡って": "\"巡って\" bedeutet bezüglich eines Streits und wird als \"をめぐって\" verwendet; es sagt nicht, dass der Dienst auf Grundlage der Stimmen der Nutzer verbessert wurde.",
+   "踏まえ": "\"踏まえ\" ist der Schriftstamm und allein vor einem Komma verwendbar, aber \"踏まえ上で\" ist falsch; vor \"上で\" braucht man \"踏まえた\".",
+   "踏まえたの": "\"踏まえたの\" ist kein mögliches Muster; vor \"上で\" tritt die bestimmende Form \"踏まえた\" direkt an, ohne \"の\".",
+   "踏まえて": "\"踏まえて\" ist zur Verbindung von Satzteilen richtig, aber \"踏まえて上で\" ist falsch; vor \"上で\" verwendet man die einfache Vergangenheit \"踏まえた\".",
+   "踏まえに": "\"踏まえに\" ist keine gültige Form; \"踏まえる\" ist ein Verb und kann nicht direkt \"に\" nehmen, daher ist \"意見を踏まえに\" falsch.",
+   "踏まえよう": "\"踏まえよう\" ist die Willensform mit der Bedeutung 'lass uns berücksichtigen' und kann in diesen Sätzen weder \"上で\" bestimmen noch einen Satzteil verbinden.",
+   "踏まえる": "\"踏まえる\" ist die Grundform und verbindet vor einem Komma keine Satzteile; \"意見を踏まえて\" ist nötig, um die Grundlage für den nächsten Schritt zu zeigen.",
+   "限って": "\"限って\" bedeutet nur oder gerade, wie in \"今日に限って\"; es heißt nicht, die Stimmen der Nutzer zu berücksichtigen, daher ist \"声を限って\" hier falsch."
+  }
  },
  "ni-sai-shite": {
   "t": "に際して・にあたって: anlässlich, bei",
-  "x": "Nomen oder Wörterbuchform ＋に際して bzw. ＋にあたって markieren einen besonderen, einmaligen Moment wie Beginn, Eintritt, Abschied oder Unterzeichnung und leiten ein, was dann getan wird. Beide sind förmlich; に際し und にあたり noch steifer. にあたって deutet oft einen positiven Start mit Vorbereitung an. \"出発に際して、注意事項を説明します\" (Vor der Abfahrt erkläre ich die Hinweise). \"新しい事業を始めるにあたって、準備を重ねました\" (Vor dem neuen Geschäft haben wir uns gründlich vorbereitet). Nicht für Alltagsroutinen."
+  "x": "Nomen oder Verb in Grundform ＋\"に際して\" oder ＋\"にあたって\" markiert einen besonderen, einmaligen Moment wie Beginn, Eintritt, Abschied oder Unterzeichnung und leitet ein, was dann geschieht. Beide sind formell; \"に際し\" und \"にあたり\" sind steifere Schriftformen, \"にあたって\" klingt oft nach positivem Start. \"出発に際して、注意事項を説明します\" (Vor der Abreise erkläre ich die Hinweise). \"新しい事業を始めるにあたって、準備を重ねました\" (Vor dem Start des neuen Geschäfts haben wir sorgfältig vorbereitet). Nie für Alltägliches verwenden. Nicht durch \"対して\" ersetzen, das sich auf eine Person richtet.",
+  "mw": [
+   "Die verbindende Form ist die te-Form \"際して\"; die Vergangenheit \"際した\" kann keinen Satzteil eröffnen, der in die Bitte überleitet.",
+   "\"にあたって\" braucht die Partikel \"に\" vor \"あたって\"; mit \"を\" entsteht eine andere Verbalphrase, die nicht grammatisch ist.",
+   "Diese Muster gelten nur für besondere, einmalige Momente; für eine tägliche Routine wie das Waschen des Gesichts nimmt man stattdessen \"たら\"."
+  ],
+  "ow": {
+   "が": "In \"留学するがあたって\" kann der Subjektmarker が nicht vor あたって stehen; die feste Wendung braucht に, daher passt が nicht in diesen Satz.",
+   "で": "で markiert Ort oder Mittel und kann \"にあたって\" nicht bilden; \"留学するであたって\" ist keine Wendung, die Lücke braucht に.",
+   "にあたった": "Die Vergangenheit \"にあたった\" ist einfach und kann \"式典を始める\" nicht mit der folgenden Bitte verbinden; die te-Form \"にあたって\" ist nötig.",
+   "にあたる": "Die Grundform \"にあたる\" beendet einen Satzteil und ergibt kein \"vor dem Beginn\"; der Satz braucht die te-Form \"にあたって\".",
+   "を": "を markiert ein Objekt, aber \"留学するをあたって\" hat keines; das feste Muster verwendet に, daher ist を in diesem Satz falsch.",
+   "をあたって": "\"をあたって\" ist kein Muster; es würde \"etwas prüfen\" bedeuten und kann hier nicht \"bevor wir die Zeremonie beginnen\" sagen.",
+   "反して": "\"反して\" bedeutet \"entgegen\", wie in 予想に反して; es kann keinen Anlass ausdrücken, daher ist \"新生活を始めるに反して\" falsch.",
+   "対して": "\"対して\" bedeutet \"gegenüber oder im Gegensatz zu\" einer Person oder Sache und kann daher nicht den Moment der Abreise, des Beginns oder der Nutzung eines Dienstes ausdrücken.",
+   "比べて": "\"比べて\" bedeutet \"im Vergleich zu\" und braucht zwei Dinge zum Vergleichen; es sagt nichts über den Anlass einer Abreise oder eines Beginns.",
+   "際した": "\"際した\" ist die einfache Vergangenheit und kann \"契約に\" nicht mit der Bitte \"印鑑をご用意ください\" verbinden; hier ist die te-Form nötig.",
+   "際する": "\"際する\" ist die einfache Grundform und kann die Unterzeichnung nicht mit der folgenden Bitte verbinden; in diesem Satz ist \"際して\" nötig."
+  }
  },
  "wo-motte": {
   "t": "をもって: mittels; mit Wirkung zum",
-  "x": "Nomen ＋をもって hat zwei förmliche Verwendungen: ein Mittel oder eine Grundlage (書面をもって, schriftlich) oder ein zeitlicher Schlusspunkt (本日をもって, mit dem heutigen Tag). Die sehr höfliche Form をもちまして hört man in Abschlussansagen. \"これをもちまして、本日の会議を終わります\" (Hiermit beenden wir die heutige Sitzung). \"結果は書面をもってお知らせします\" (Das Ergebnis teilen wir Ihnen schriftlich mit). Im Alltag sagt man で; をもって klingt amtlich."
+  "x": "Nomen ＋\"をもって\" hat zwei formelle Verwendungen. Es markiert ein Mittel oder eine Grundlage (\"書面をもって\", per Brief) oder einen zeitlichen Stichtag (\"本日をもって\", mit Wirkung von heute). Die sehr höfliche Form \"をもちまして\" hört man in Schlussansagen, und \"をもって\" ist die te-Form von \"もつ\". \"これをもちまして、本日の会議を終わります\" (Hiermit schließen wir die heutige Sitzung). \"結果は書面をもってお知らせします\" (Wir teilen Ihnen das Ergebnis schriftlich mit). In der Alltagssprache nimmt man stattdessen \"で\"; \"をもって\" klingt amtlich. Lernende schreiben oft \"にもって\" oder fügen an \"もちまして\" ein \"て\" an.",
+  "mw": [
+   "Die Partikel muss \"を\" sein, nicht \"に\"; \"本日にもって\" ist kein Muster, daher nimmt der Stichtag \"をもって\".",
+   "Die höfliche Form ist \"もちまして\", der ます-Stamm plus \"まして\"; \"もってまして\" vermischt zwei Formen und wird in Schlussansagen nicht verwendet.",
+   "In der Alltagssprache nimmt man ein Auto mit \"で\"; \"をもって\" ist eine formelle amtliche Wendung und klingt für gewöhnliche Fortbewegungsmittel merkwürdig."
+  ],
+  "ow": {
+   "おいて": "\"おいて\" gehört zu \"において\" (an, in einem Ort oder einer Lage), daher ergibt \"発送をおいて\" keinen Sinn; es kann nicht bedeuten, als Benachrichtigung zu dienen.",
+   "が": "が markiert ein Subjekt; die Lücke vor \"もって\" braucht を, und \"三月末日がもって\" ist keine Wendung für einen Stichtag.",
+   "ついて": "\"ついて\" stammt von \"について\" (über) und braucht に; \"午後五時をついて\" ist nicht grammatisch und kann keine Schlusszeit festlegen.",
+   "で": "で funktioniert in der Alltagssprache für den Stichtag, aber der Satz ist eine amtliche Mitteilung auf Grundlage des festen Musters \"をもって\", daher passt で hier nicht.",
+   "とって": "\"とって\" stammt von \"にとって\" (für jemanden) und nimmt に; \"五時をとって\" kann nicht 'ab fünf Uhr nachmittags' bedeuten und ist daher hier falsch.",
+   "に": "に kann を in \"末日にもって\" nicht ersetzen; das feste Muster für einen Stichtag ist \"をもって\", daher ist に in diesem Satz nicht grammatisch.",
+   "ますと": "\"ますと\" würde das Ende zu einem Konditionalsatz machen, daher ist \"これをもちますと、閉会\" keine Schlussformel; \"もちまして\" ist nötig.",
+   "ませぬ": "\"ませぬ\" ist eine archaische Verneinungsendung; \"これをもちませぬ\" würde bedeuten, dies nicht zu haben, nicht die Schlussansage einer Sitzung.",
+   "ませば": "\"ませば\" ist eine seltene literarische Konditionalform und kann \"これをもち\" nicht als höflichen Abschluss beenden; die Standardform ist \"もちまして\".",
+   "めぐって": "\"めぐって\" bedeutet bezüglich oder um einen Streit und nimmt を; \"発送をめぐって\" würde einen Streit über den Versand sagen, nicht als Mitteilung dienen.",
+   "もたれまして": "\"もたれまして\" ist das Passiv oder die Ehrform von もつ mit der Bedeutung 'abgehalten werden'; es ist nicht die feste Schlusswendung \"これをもちまして\".",
+   "もちて": "\"もちて\" ist eine altmodische klassische Form der te-Form; moderne Mitteilungen verwenden \"もって\", daher klingt \"書面をもちて\" in diesem Satz falsch.",
+   "もちますて": "\"もちますて\" ist keine echte Form, weil ます nicht direkt て nehmen kann; die höfliche Form in einer Schlussansage ist \"もちまして\".",
+   "もった": "\"もった\" ist die einfache Vergangenheit von もつ, aber der Satz braucht die te-Form \"もって\", um 'mittels Schrift' zu sagen, daher ist \"もった\" falsch.",
+   "もってまして": "\"もってまして\" vermischt die te-Form mit dem umgangssprachlichen \"てまして\"; für eine formelle Schlussansage ist die richtige feste Wendung \"もちまして\".",
+   "もつて": "\"もつて\" ist ein Schreibfehler mit großem つ, und die schriftliche Standardform für die te-Form von もつ ist \"もって\".",
+   "よって": "\"よって\" bedeutet aufgrund von oder durch; \"午後五時をよって\" ist falsch, weil es に nimmt, und es kann nicht wie \"をもって\" eine Schlusszeit festlegen."
+  }
  },
  "ni-kagiru": {
   "t": "に限る・に限って: das Beste; ausgerechnet dann",
-  "x": "Nomen oder Wörterbuchform ＋に限る sagt, dass etwas die beste Wahl ist: 疲れた時は寝るに限る. Nomen ＋に限って heißt ausgerechnet dann oder bei dieser Person, meist mit unglücklichem Ergebnis, und verteidigt auch jemanden (うちの子に限って). Nomen ＋に限り heißt beschränkt auf. \"疲れた時は早く寝るに限ります\" (Wenn man müde ist, geht nichts über frühes Schlafen). \"急いでいる日に限って、電車が遅れます\" (Ausgerechnet wenn ich es eilig habe, hat der Zug Verspätung). に限る beendet einen Satz; に限って und に限り verbinden Satzteile."
+  "x": "Nomen oder Verb in Grundform ＋\"に限る\" sagt, dass etwas die beste Wahl ist, und beendet den Satz: \"疲れた時は寝るに限る\". Nomen ＋\"に限って\" heißt gerade bei dieser Zeit oder Person, meist mit unglücklichem oder unerwartetem Ergebnis, und verteidigt auch jemanden (\"うちの子に限って\"). Nomen ＋\"に限り\" heißt beschränkt auf und verbindet zwei Teilsätze. \"疲れた時は早く寝るに限ります\" (Wenn man müde ist, geht nichts über frühes Zubettgehen). \"急いでいる日に限って、電車が遅れます\" (Ausgerechnet an Tagen, an denen ich es eilig habe, hat der Zug Verspätung). Verwende kein \"を限る\" und vertausche \"限って\" und \"限り\" nicht.",
+  "mw": [
+   "Das Muster der besten Wahl nimmt die Partikel \"に\", nicht \"を\"; \"ビールを限る\" ist keine Wendung, schreibe also \"ビールに限る\".",
+   "Für einen unglücklichen Zufall braucht es \"限って\"; \"限り\" heißt nur oder beschränkt auf und verliert hier den Sinn des schlechten Timings.",
+   "Um zu sagen, ein Angebot sei auf eine Gruppe beschränkt, nimm \"限り\"; \"限って\" heißt 'gerade bei' und fügt einen falschen Ton des Pechs oder der Überraschung hinzu."
+  ],
+  "ow": {
+   "が": "が markiert ein Subjekt und kann \"に\" in \"日に限って\" nicht ersetzen; das Muster ist Nomen + に + 限って, daher ist が in diesem Satz falsch.",
+   "で": "で markiert einen Ort oder ein Mittel; \"傘を持っていない日で限って\" ist nicht grammatisch, weil das Muster vor 限って に braucht.",
+   "に限って": "Im ersten Satz folgt die Lücke bereits auf \"飲む\" und beendet den Satz, daher kann \"に限って\" ihn nicht schließen; nimm \"に限ります\", um 'am besten' zu sagen.",
+   "に限りです": "\"に限りです\" ist keine Form; \"限り\" ist hier kein Nomen, das です nimmt, daher braucht ein Satz der besten Wahl stattdessen \"に限ります\".",
+   "を": "を markiert ein Objekt, doch \"日を限って\" würde die Bedeutung zu 'eine Grenze für den Tag setzen' ändern; das Pech-Muster braucht に.",
+   "を限ります": "\"を限ります\" heißt, einer Sache Grenzen zu setzen, und nicht die beste Wahl; \"飲むを限ります\" ist in diesem Satz nicht grammatisch.",
+   "先立って": "\"先立って\" heißt 'vor', wie in 開会に先立って; es kann nicht sagen, dass die Ampel rot wird, gerade wenn ich es eilig habe.",
+   "反して": "\"反して\" heißt 'entgegen den Erwartungen'; \"急いでいる時に反して\" drückt das unglückliche Timing nicht aus, daher passt es hier nicht.",
+   "比べて": "\"比べて\" heißt 'im Vergleich zu' und braucht zwei Dinge; es kann Pech genau dann, wenn man in Eile ist, nicht ausdrücken und ist hier daher falsch.",
+   "限った": "\"限った\" ist die schlichte Vergangenheit und würde den Satz \"先着百名様に限った、記念品\" zerstören; der Teilsatz braucht \"限り\", um 'nur für die ersten hundert' zu sagen.",
+   "限って": "In \"早く寝るに限って\" würde das Muster ein unglückliches Timing nahelegen, doch der Satz nennt, was das Beste ist, daher muss die Endung \"限る\" lauten.",
+   "限らず": "\"限らず\" heißt 'nicht beschränkt auf', das Gegenteil der nötigen Bedeutung; der Satz sagt, der Service sei nur für Mitglieder, daher ist es falsch.",
+   "限らない": "\"限らない\" heißt 'nicht unbedingt', daher würde \"会員の方に限らない\" sagen, auch andere könnten ihn nutzen, was dem nächsten Satz widerspricht.",
+   "限り": "\"限り\" verbindet Teilsätze und heißt 'beschränkt auf', daher ist \"早く寝るに限り\" unvollständig; der Satz braucht die Schlussform \"限る\" für die beste Wahl.",
+   "限ります": "In \"百名様に限ります、記念品\" würde die höfliche Satzendung den Satz zu früh beenden; der Teilsatz, der zum Geschenk überleitet, braucht \"限り\".",
+   "限る": "In \"百名様に限る、記念品を\" würde die Grundform die beste Wahl behaupten statt 'nur für sie'; das Angebot braucht \"限り\".",
+   "限るが": "\"限るが\" fügt einen Kontrast hinzu, doch der Satz sagt weiter, andere könnten ihn nicht nutzen; die korrekte Beschränkungswendung ist \"限り\", nicht \"限るが\".",
+   "限れ": "\"限れ\" ist ein Konditional- oder Imperativstamm und kann den Satz \"早く寝るに限れ\" nicht beenden; die übliche Endung der besten Wahl ist \"限る\"."
+  }
  },
  "ni-hanshite": {
   "t": "に反して・にそむいて: entgegen, gegen",
-  "x": "Nomen ＋に反して heißt, das Ergebnis widerspricht einer Erwartung, einem Plan oder einer Regel: 予想に反して, 期待に反して, 法律に反する. Vor einem Nomen: に反する oder に反した. にそむいて bedeutet, gegen Wünsche oder Lehren anderer zu handeln, oft moralisch gefärbt: 親の期待にそむいて. \"大方の予想に反して、新人が優勝しました\" (Entgegen den meisten Prognosen gewann ein Neuling). \"本人の意思に反する決定は認められません\" (Eine Entscheidung gegen den Willen der Person ist unzulässig). Beide sind förmlich und häufig in Nachrichten."
+  "x": "Nomen ＋\"に反して\" bedeutet 'entgegen' einer Erwartung, einem Plan oder einer Regel: \"予想に反して\", \"期待に反して\", \"法律に反する\". Verwende \"に反して\", um einen Satz zu modifizieren, und \"に反する\" oder \"に反した\" vor einem Nomen: \"予想に反する結果\" (ein Ergebnis entgegen den Prognosen). \"にそむいて\" heißt gegen jemandes Wünsche oder Lehren handeln, mit moralischem Ton: \"親の期待にそむいて\" (gegen die Hoffnungen seiner Eltern). Lernende schreiben oft \"法律を反する\"; die Partikel muss \"に\" sein. Nicht für einen einfachen Kontrast zweier Tatsachen verwenden; dafür braucht es \"一方\". Beide sind formell und in Nachrichten üblich.",
+  "mw": [
+   "Die Partikel vor 反する muss に sein, nicht を: es heißt 法律に反する, nie 法律を反する.",
+   "Vor einem Nomen verwende 反する oder 反した, nicht die te-Form 反して; に反しての wird vor einem Nomen nicht verwendet.",
+   "に反して braucht eine Erwartung, Regel oder einen Wunsch, gegen den man geht; eine einfache Handlung wie die Teilnahme an einer Besprechung passt nicht."
+  ],
+  "ow": {
+   "が": "が markiert ein Subjekt, doch 反する braucht に, um das Entgegenstehende zu markieren; 法律が反する ist in diesem Satz nicht grammatisch.",
+   "そって": "そって heißt 'entlang, im Einklang mit', das Gegenteil von dagegen gehen; im Satz über die Lehre des Lehrers kehrt es die Bedeutung um.",
+   "そむいた": "そむいた ist eine Vergangenheits- oder attributive Form; der Satz braucht die te-Form そむいて, um den Teilsatz mit dem Komma zu verbinden.",
+   "そむく": "そむく ist die schlichte Grundform und kann hier nicht von einem Komma gefolgt werden, um Sätze zu verbinden; 親の期待にそむいて ist nötig.",
+   "そむけば": "そむけば ist konditional ('wenn er dagegen geht'), doch der Satz nennt eine bereits geschehene Tatsache.",
+   "で": "で markiert Ort oder Mittel, nicht das Entgegenstehende; 法律で反する würde sich nicht mit 行為 verbinden und zerstört das Muster.",
+   "を": "を machte 法律 zum Objekt, doch 反する nimmt für sein Ziel に; 法律を反する ist ein typischer Lernerfehler.",
+   "反し": "反し ist der Stamm und klingt literarisch; vor 行動 im Satz über die Schulregeln ist ein Modifikator wie 反する nötig.",
+   "反した": "反した ist Vergangenheit; im ersten Satz braucht es eine te-Form, um den Teilsatz zu verbinden, daher passt es vor dem Komma nicht.",
+   "反して": "反して ist vor einem Komma richtig, doch vor dem Nomen 行動 im Satz über die Schulregeln kann es nicht modifizieren; 反する ist nötig.",
+   "反しで": "反しで ist eine Fehlschreibung, die 反し mit で mischt; es ist überhaupt keine Form von 反する.",
+   "反する": "反する modifiziert ein Nomen, doch im ersten Satz folgt ihm ein Komma, kein Nomen, daher ist es dort falsch.",
+   "反すれば": "反すれば heißt 'wenn es dagegen geht', eine Bedingung; der Satz über die Schulregeln braucht einen Nomenmodifikator, keinen Konditional.",
+   "基づいて": "基づいて heißt 'auf der Grundlage von'; der Satz sagt, er habe der Lehre entgegengesetzt gehandelt, daher ist eine Bedeutung der Grundlage falsch.",
+   "応じて": "応じて heißt 'als Antwort auf, entsprechend', eine Entsprechungsbeziehung; es kann nicht ausdrücken, dass man gegen Erwartungen oder Lehren geht.",
+   "際して": "際して heißt 'anlässlich' und wird mit Ereignissen verwendet; es drückt keinen Kontrast zu einer Erwartung aus."
+  }
  },
  "wo-megutte": {
   "t": "をめぐって・をめぐる: um, im Streit über",
-  "x": "Nomen ＋をめぐって zeigt den Kern einer Debatte, eines Konflikts oder Wettbewerbs; danach folgt meist 争う, 対立する, 議論する oder 意見が分かれる. Vor einem Nomen: をめぐる. Nicht für neutrale Themen wie einen Vortrag über Geschichte; dafür nimmt man について. \"遺産をめぐって、兄弟が争っています\" (Die Brüder streiten um das Erbe). \"新しい空港の建設をめぐる議論が続いています\" (Die Debatte um den Bau eines neuen Flughafens hält an). Typisch für Zeitungen und Berichte."
+  "x": "Nomen ＋\"をめぐって\" zeigt den Mittelpunkt einer Debatte, eines Konflikts oder Wettbewerbs; das Prädikat ist meist \"争う\", \"対立する\", \"議論する\" oder \"意見が分かれる\". Vor einem Nomen verwendet man \"をめぐる\": \"空港の建設をめぐる議論\" (die Debatte über den Bau des Flughafens). Die Partikel ist immer \"を\": \"ダムの建設をめぐって、住民の意見が対立しています\" (Die Anwohner sind über den Damm gespalten). Es passt nicht zu neutralen Themen wie einem Vortrag; dafür nimmt man \"について\". Ein typischer Fehler ist, das Nomen direkt an die te-Form zu hängen: \"めぐって話\". Es ist typisch für Zeitungen und Berichte und kommt in der Umgangssprache selten vor.",
+  "mw": [
+   "Die Partikel ist を, nie に oder で: schreibe 建設をめぐって.",
+   "Vor einem Nomen verwendet man めぐる, nicht めぐって: 〜をめぐる議論, nicht 〜をめぐって議論.",
+   "めぐって braucht einen Streit oder Wettbewerb; für ein neutrales Thema wie eine Unterrichtsstunde nimmt man について."
+  ],
+  "ow": {
+   "が": "が markiert ein Subjekt, aber めぐって braucht を für den strittigen Punkt; ダムの建設がめぐって ist ungrammatisch.",
+   "で": "で markiert Ort oder Mittel; es kann den Streitpunkt nicht markieren, daher bricht das Muster 〜をめぐって mit で.",
+   "に": "に ist hier ein häufiger Lernerfehler, aber めぐる nimmt を für das Umstrittene, nicht に.",
+   "へ": "へ markiert eine Richtung; hier bewegt sich nichts auf ein Ziel zu, und es kann を in 記述をめぐって nicht ersetzen.",
+   "めぐって": "めぐって ist eine te-Form, die zu einem folgenden Satzteil überleitet; vor dem Nomen 事件 oder 議論 braucht man die Form めぐる.",
+   "めぐら": "めぐら ist ein Stamm von めぐらす und keine Form von めぐる; er kann den Satzteil vor dem Komma in diesen Sätzen nicht verbinden.",
+   "めぐり": "めぐり ist eine literarische Stammform und bestimmt kein Nomen; vor 議論 braucht man die Form めぐる.",
+   "めぐる": "めぐる bestimmt Nomen; in den Sätzen mit Komma und folgendem Satzteil ist stattdessen die te-Form めぐって nötig.",
+   "めぐれ": "めぐれ ist ein Imperativ- oder Konditionalstamm und gibt einen Befehl oder eine Bedingung; es passt nicht zu diesen sachlichen Aussagen.",
+   "めぐろう": "めぐろう ist eine Willensform ('lass uns herumgehen'); die Sätze beschreiben einen bestehenden Streit, daher passt es nicht."
+  }
  },
  "ni-itaru": {
   "t": "に至る・に至っては・に至るまで: erreichen, bis hin zu",
-  "x": "Nomen oder Verb ＋に至る heißt, eine Lage erreicht schließlich einen ernsten oder endgültigen Punkt: 合意に至る, 死に至る. に至るまで betont, dass der Umfang bis zu einem Extrem reicht, etwa von Kindern bis zu Senioren. Nomen ＋に至っては greift das extremste, meist negative Beispiel heraus. \"話し合いの結果、合意に至りました\" (Nach den Gesprächen kam man zu einer Einigung). \"子供からお年寄りに至るまで、皆がこの歌を知っています\" (Von Kindern bis zu Senioren kennt jeder dieses Lied). Alle drei sind förmlich und schriftlich."
+  "x": "\"に至る\" heißt, dass eine Lage schließlich einen ernsten oder letzten Punkt erreicht; es nimmt ein Nomen oder ein schlichtes Verb: \"合意に至る\" (zu einer Einigung kommen), \"倒産するに至った\" (endete in der Pleite). \"に至るまで\" betont eine Spanne bis zum Äußersten: \"社長から新入社員に至るまで\" (vom Präsidenten bis zu den neuen Mitarbeitern). \"に至っては\" hebt das extremste Beispiel heraus, meist negativ: \"弟に至っては口もききません\" (mein Bruder redet nicht einmal). Lernende schreiben oft \"合意を至る\"; die Partikel ist \"に\". Es ist formell und schriftsprachlich und wird nicht für die einfache Ankunft an einem Ort verwendet.",
+  "mw": [
+   "Die Partikel vor 至る ist に, nicht を: 合意に至る, nie 合意を至る.",
+   "Verwende に至るまで für 'bis hin zu'; から〜に至るから ist falsch, weil es kein Grund ist.",
+   "Nach に至る lautet die höfliche Vergangenheit 至りました, nicht 至るました; 至る ist ein Verb und wird konjugiert."
+  ],
+  "ow": {
+   "から": "から ist ein Ausgangsmarker, doch 〜に至る___ braucht まで für die Grenze der Spanne; 新入社員に至るから ergibt hier keinen Sinn.",
+   "が": "が markiert ein Subjekt und kann den Platz von 合意に nicht füllen; das Verb 至る braucht das mit に markierte Ziel.",
+   "ずに": "ずに heißt 'ohne zu tun'; nach に至っ ergibt es eine ungrammatische Zeichenfolge statt des Kontrastmarkers ては.",
+   "たり": "たり zählt Handlungen auf, doch 昨日に至っ___ braucht das themenartige ては, um ein extremes Beispiel herauszuheben.",
+   "で": "で markiert Ort oder Mittel; es kann das mit 至る erreichte Ziel nicht markieren, das に braucht.",
+   "ほど": "ほど heißt 'ungefähr, in dem Maße' und passt nicht zu 〜に至る___, wo まで die Grenze der Spanne angibt.",
+   "よう": "よう heißt 'wie, damit'; nach に至っ bildet es kein gültiges Muster, während ては nötig ist.",
+   "より": "より heißt 'als' oder 'von'; es markiert nicht das Ende einer Spanne in 新入社員に至る___, wo まで korrekt ist.",
+   "を": "を ist ein häufiger Fehler: 至る ist intransitiv und nimmt das Ziel mit に, daher ist 合意を至る falsch.",
+   "反した": "反した heißt 'ging dagegen'; die Pleite der Firma ist ein erreichtes Ergebnis, keine Handlung gegen etwas.",
+   "対する": "対する heißt 'gegenüber, gegen'; 事態がここに対する ist bedeutungslos, der Satz braucht 至る für 'diesen Punkt erreichen'.",
+   "当たった": "当たった heißt 'traf oder entsprach'; es heißt nicht, dass eine Lage schließlich in der Pleite endete.",
+   "当たる": "当たる heißt 'treffen, entsprechen'; es kann nicht ausdrücken, dass eine Lage den Punkt ここ vor まで erreicht.",
+   "至った": "至った ist im Pleite-Satz richtig, doch im Satz vor まで ist die schlichte Form 至る nötig.",
+   "至る": "至る ist die schlichte Form; nach 弟に braucht das Themenkontrast-Muster 至っては, daher passt 至る allein nicht.",
+   "至れば": "至れば ist konditional ('wenn es erreicht'); der Satz nennt, was tatsächlich geschah, daher passt es nicht.",
+   "足りた": "足りた heißt 'war genug'; es sieht aus wie 至った, bedeutet aber nicht, in einem Zustand zu enden.",
+   "関する": "関する heißt 'betreffen, sich beziehen auf'; es kann nicht ausdrücken, dass ein Problem schließlich einen Punkt erreichte."
+  }
  },
  "towa-iu-mono-no": {
   "t": "とはいうものの・とはいえ: obwohl, trotzdem",
-  "x": "Setze とはいうものの oder とはいえ hinter eine Aussage, um sie als wahr zuzugeben und zu sagen, dass die Folge anders ist als erwartet. Beide folgen Nomen, Adjektiven oder Verben in schlichter Form; とはいえ steht auch am Satzanfang im Sinne von allerdings. Sie sind förmlicher als けれども. \"春とはいえ、まだ寒い日が続いています\" (Es ist zwar Frühling, aber es bleibt kalt). \"料理を習い始めたとはいうものの、まだ卵焼きしか作れません\" (Obwohl ich einen Kochkurs begonnen habe, kann ich nur gerolltes Omelett machen)."
+  "x": "Verwende \"とはいえ\" oder \"とはいうものの\", um eine Tatsache einzuräumen und dann zu sagen, dass das Ergebnis dem widerspricht, was sie nahelegt. Es tritt an die einfache Form eines Nomens, Adjektivs oder Verbs: \"春とはいえ、まだ寒い\" (Obwohl es Frühling ist, ist es noch kalt), \"便利になったとはいえ、問題は残っている\" (Obwohl es praktischer geworden ist, bleiben Probleme). \"とはいえ\" kann auch allein einen Satz eröffnen und bedeutet dann 'allerdings'. Beide sind formelle, schriftsprachliche Wörter für 'obwohl'. Häufiger Fehler: \"です\" davor zu setzen oder \"とはいえば\" zu schreiben; die Form ist fest.",
+  "mw": [
+   "Hänge とはいえ direkt an die einfache Form; ein です oder ます davor ist kein Standardjapanisch.",
+   "Der Ausdruck ist fest als とはいえ; wird die Endung zu とはいえば geändert, entsteht eine andere, falsche Form.",
+   "Die zweite Wendung muss auf とはいうものの enden; fehlt das abschließende の, entsteht eine kaputte, unvollständige Wendung."
+  ],
+  "ow": {
+   "いうより": "いうより bedeutet 'eher als zu sagen' und vergleicht zwei Beschreibungen; im Wirtschaftssatz würde es keine Tatsache einräumen.",
+   "からには": "からには bedeutet 'da nun einmal' und gibt einen Grund für eine Pflicht; der Satz über das Englischlernen braucht ein Zugeständnis, keinen Grund.",
+   "ことに": "ことに folgt auf ein Gefühlswort, wie in 'zu meiner Überraschung'; nach 退院したとはいう steht kein solches Wort, daher scheitert es hier.",
+   "ためか": "ためか bedeutet 'vielleicht wegen' und vermutet eine Ursache; der Hausaufgaben-Satz nennt einen Gegensatz, keine Ursache.",
+   "だけあって": "だけあって bedeutet 'wie man es erwarten würde von' und lobt ein Ergebnis; der Satz sagt, das Sprechen sei schlecht, was damit kollidiert.",
+   "といえば": "といえば bedeutet 'apropos' und bringt ein Thema auf; der Frühlingssatz räumt eine Tatsache ein, statt ein Thema einzuführen.",
+   "として": "として bedeutet 'als, in der Rolle von'; 春 ist keine Rolle, daher kann es nicht an den Satzteil mit dem Schneefall anschließen.",
+   "とすれば": "とすれば bedeutet 'wenn wir annehmen' und stellt eine Hypothese auf; der Frühlingssatz nennt eine reale Tatsache im Kalender.",
+   "とはいい": "とはいい ist keine echte Form; der Satz über Bequemlichkeit braucht das vollständige とはいえ, um die beiden Satzteile zu verbinden.",
+   "とはいえば": "とはいえば ist keine Standardform; der Satzteil muss mit とはいえ enden, daher ist es im Satz über Bequemlichkeit falsch.",
+   "とはいえる": "とはいえる bedeutet 'kann man sagen' und beendet den Gedanken; es kann das im Satz über Bequemlichkeit nötige 'aber' nicht liefern.",
+   "はいえば": "はいえば ist kein Wort; nach dem zitierenden と im Wirtschaftssatz vervollständigt nur はいえ das Zugeständnis.",
+   "はいった": "はいった ist eine Vergangenheitsform von Verben wie 入る oder 言う und bricht das Muster; der Wirtschaftssatz braucht はいえ.",
+   "ばかりに": "ばかりに bedeutet 'nur deshalb' und gibt einer Ursache die Schuld; der Satz über das Englischlernen hat einen Gegensatz, daher passt es nicht.",
+   "ものなら": "ものなら bedeutet 'wenn man könnte' und ist hypothetisch; die Sätze über Krankenhaus und Hausaufgaben nennen reale Tatsachen, die ein Zugeständnis brauchen."
+  }
  },
  "tokoro-wo": {
   "t": "ところを・ところに: genau in dem Moment",
-  "x": "Verb ＋ているところを sagt, dass jemand mitten in einer Handlung ertappt wurde oder dabei etwas geschah, mit Verben wie 見られる, 助けられる oder 捕まる. Die feste Wendung お忙しいところを dankt oder entschuldigt sich für die beanspruchte Zeit. Verb ＋ところに oder ところへ heißt: gerade als, kam jemand oder etwas dazu. \"授業中に寝ているところを先生に見られました\" (Der Lehrer sah mich im Unterricht schlafen). \"出かけようとしたところに、友人から電話がありました\" (Gerade als ich gehen wollte, rief ein Freund an). Beide klingen gepflegt und leicht förmlich."
+  "x": "Verwende \"ところを\", wenn jemand mitten in einer Tätigkeit ertappt, gesehen oder unterstützt wird, sodass das nächste Verb auf ihn wirkt: \"授業中に寝ているところを先生に見られました\" (Der Lehrer sah mich im Unterricht schlafen). Verwende \"ところに\" oder \"ところへ\", wenn genau in diesem Moment etwas eintrifft: \"出かけようとしたところに、友人から電話がありました\" (Gerade als ich gehen wollte, rief ein Freund an). Die feste Wendung \"お忙しいところを\" bedankt sich für die Zeit oder entschuldigt sich dafür. Das Vertauschen beider Partikeln ist der klassische Fehler. Beide klingen gepflegt und leicht formell.",
+  "mw": [
+   "Verwende を, wenn das nächste Verb auf die ertappte oder unterstützte Person wirkt; に würde nahelegen, dass etwas eintrifft, nicht dass jemand ertappt wird.",
+   "Verwende に oder へ, wenn in diesem Moment ein neues Ereignis eintrifft; を gilt nur für die Person, auf die gewirkt wird.",
+   "Die feste Wendung für Dank oder Entschuldigung ist お忙しいところを; が macht den beschäftigten Moment fälschlich zum Subjekt."
+  ],
+  "ow": {
+   "が": "が ließe die Entschuldigung das Ausruhen als Subjekt meinen; im Störungssatz braucht die feste Wendung を.",
+   "ところから": "ところから bedeutet 'von dem Punkt, an dem' oder 'von dem Ort'; die Sätze mit dem Wächter und dem Besuch zu einer geschäftigen Zeit brauchen ところを.",
+   "ところが": "ところが bedeutet 'aber, unerwartet' und eröffnet einen Gegensatz; in den Sätzen mit Dieb und geschäftigem Besuch kann es die Person, auf die gewirkt wird, nicht markieren.",
+   "ところだ": "ところだ beendet einen Satzteil, indem es eine Handlungsphase nennt; der Satz mit dem Chef braucht eine Partikel, die ihn mit dem nächsten Ereignis verbindet.",
+   "ところの": "ところの ist ein formelles 'das, was' zwischen Nomen; es kann die beiden Ereignisse im Satz über das Weggehen nicht verbinden.",
+   "ところまで": "ところまで bedeutet 'bis zum Punkt von' und zeigt Ausmaß; die Sätze mit Dieb und geschäftigem Besuch brauchen stattdessen ところを.",
+   "ところも": "ところも bedeutet 'auch der Ort' und fügt ein weiteres Element hinzu; es verbindet eine unterbrochene Handlung nicht mit dem Folgenden.",
+   "ばかり": "ばかり bedeutet 'nur' oder 'gerade getan'; im Paket-Satz hieße ばかりに 'nur weil', nicht 'gerade als'.",
+   "へ": "へ markiert eine Richtung; im Störungssatz verwendet die Entschuldigung die feste Wendung お休みのところを, kein Eintreffen.",
+   "ほど": "ほど zeigt Ausmaß oder Grad; 危ないほどを ist im Rettungssatz nicht grammatisch.",
+   "まま": "まま bedeutet 'so wie es ist' und erhält einen Zustand unverändert; 危ないままを ergibt im Rettungssatz keinen Sinn.",
+   "より": "より bedeutet 'als' oder 'von' und markiert einen Vergleich; der Störungssatz hat nichts zu vergleichen."
+  }
  },
  "ga-hayai-ka": {
   "t": "が早いか・なり: kaum dass, sobald",
-  "x": "Wörterbuchform ＋が早いか und ＋なり beschreiben eine zweite Handlung, die fast im selben Moment wie die erste geschieht, oft zur Überraschung des Sprechers. Beide schildern Vergangenes, keine Pläne oder Bitten, daher folgt kein Befehl oder Wunsch. なり steht, wenn dieselbe Person beide Handlungen ausführt. \"ベルが鳴るが早いか、生徒たちは教室を飛び出しました\" (Kaum klingelte es, stürmten die Schüler aus dem Klassenzimmer). \"彼は部屋に入るなり、ソファに倒れ込みました\" (Kaum war er im Zimmer, ließ er sich aufs Sofa fallen)."
+  "x": "Verwende ein Verb in der Grundform plus \"が早いか\" oder \"なり\" für eine zweite Handlung, die fast sofort auf die erste folgt: \"ベルが鳴るが早いか、生徒たちは教室を飛び出しました\" (Kaum hatte die Glocke geläutet, stürmten die Schüler aus dem Klassenzimmer). \"なり\" verlangt dieselbe Person für beide Handlungen: \"彼は部屋に入るなり、ソファに倒れ込みました\" (Kaum war er eingetreten, sank er aufs Sofa). Beide beschreiben reale Ereignisse, danach folgen keine Befehle oder Pläne. Lernende setzen das erste Verb oft in die Vergangenheit oder schreiben \"を早いか\"; das Muster ist fest. Vergleiche \"たとたん\": lockerer, andere Subjekte erlaubt.",
+  "mw": [
+   "Das erste Verb bleibt in der Grundform, obwohl das Ereignis vergangen ist; ein Verb in der Vergangenheit vor が早いか ist falsch.",
+   "Bei なり brauchen beide Handlungen dasselbe Subjekt; ein neues Subjekt im zweiten Satz ist nicht erlaubt.",
+   "Die Partikel ist が, nicht を: die feste Wendung ist が早いか, daher ist を早いか kein echtes Muster."
+  ],
+  "ow": {
+   "が早く": "が早く ist eine Verbindungsform von 早い und zerreißt die feste Wendung; der Ladensatz braucht das vollständige が早いか.",
+   "が早ければ": "が早ければ heißt 'wenn es früh ist' und ist ein Konditional; der Ladensatz braucht die feste Wendung が早いか für 'sobald'.",
+   "きり": "きり heißt 'nur das, nie wieder'; nach 読む ergäbe es im Briefsatz nicht den Sinn 'sobald'.",
+   "で": "で markiert einen Ort oder ein Mittel; im Kindersatz zerreißt 帰るで早いか die feste Wendung が早いか.",
+   "と": "と ist eine Konditional- oder Zitatpartikel; 鳴ると早いか ist nicht das feste Muster, das im Signalsatz nötig ist.",
+   "とも": "とも heißt 'selbst wenn' oder 'beide'; es kann なり im Brief- und im Sitzplatzsatz nicht ersetzen.",
+   "に": "に markiert ein Ziel oder eine Zeit; 帰るに早いか ist kein echtes Muster, daher scheitert der Kindersatz.",
+   "ばかり": "ばかり heißt 'nur' oder 'gerade getan'; es ergibt im Briefsatz nicht den Sinn 'in dem Augenblick'.",
+   "まま": "まま heißt 'so wie es ist' und behält einen Zustand bei; im Sitzplatzsatz kann es keine unmittelbar folgende Handlung ausdrücken.",
+   "も": "も heißt 'auch' oder 'sogar'; 鳴るも早いか ist kein Muster, daher ist der Signalsatz falsch.",
+   "を": "を markiert ein Objekt; die feste Wendung ist が早いか, daher ist 帰るを早いか im Kindersatz falsch.",
+   "を早いか": "を早いか ist kein echtes Muster; im Ladensatz muss die Partikel vor 早いか が sein.",
+   "早くて": "早くて ist die て-Form von 早い und verbindet Sätze nur lose; der Lehrersatz braucht das feste 早いか.",
+   "早ければ": "早ければ heißt 'wenn es früh ist' und setzt eine Bedingung; der Lehrersatz braucht 早いか für 'kaum dass'.",
+   "早さで": "早さで heißt 'mit der Geschwindigkeit von' und behandelt Geschwindigkeit als Nomen; der Lehrersatz braucht das feste 早いか."
+  }
  },
  "ba-koso": {
   "t": "ばこそ: gerade weil",
-  "x": "Setze こそ hinter die ば-Form, um zu betonen, dass ein Grund der wahre und einzige ist: 思えばこそ, あればこそ. Das Ergebnis wirkt von außen oft hart oder überraschend. Es ist förmlich und gefühlsbetont; gesprochen ist からこそ häufiger. \"あなたのことを思えばこそ、厳しく言うのです\" (Gerade weil ich an dich denke, spreche ich streng). \"健康であればこそ、好きな仕事が続けられます\" (Nur weil ich gesund bin, kann ich meine Lieblingsarbeit weitermachen). Der Satz endet oft auf のです."
+  "x": "Hänge こそ an die ば-Form eines Verbs oder Adjektivs, um einen Grund als den wahren und einzigen zu betonen: \"思えばこそ\" (gerade weil es mir am Herzen liegt), \"あればこそ\" (nur weil es gibt). Reihenfolge: Konditional ば, dann こそ, ein Komma und das Ergebnis: \"仲間を信じていればこそ、仕事を任せられます\" (Gerade weil ich meinen Kollegen vertraue, kann ich ihnen Arbeit anvertrauen). Das Ergebnis wirkt von außen oft hart oder überraschend; der Satz endet häufig auf \"のだ\" oder \"のです\". Formell und emotional; gesprochen ist \"からこそ\" üblicher. Lernende setzen oft die Grundform oder たら vor こそ, was falsch ist.",
+  "mw": [
+   "こそ muss auf die ば-Form folgen, also wird aus 思う vor こそ 思えば.",
+   "Verwendet wird das Konditional ば, nie たら; schreibe also であれば vor こそ.",
+   "Der Schluss soll den Grund des Sprechers mit のだ erklären, nicht mit はずだ etwas vermuten."
+  ],
+  "ow": {
+   "いたらこそ": "Die たら-Form kann in diesem festen Muster nicht こそ annehmen; im Lückensatz über das Vertrauen zu Kollegen ist nur いればこそ richtig.",
+   "いるこそ": "Die Grundform いる kann nicht direkt von こそ gefolgt werden; das Muster braucht zuerst die ば-Form いれば.",
+   "いればさえ": "さえ bedeutet 'sogar' oder 'nur', und いればさえ ist keine feste Wendung; der Satz braucht こそ, um den Grund zu betonen.",
+   "たら": "たら ist ein anderer Konditional und passt nicht zwischen あれ und こそ; die Lücke braucht die ば-Endung von あれば.",
+   "て": "て kann nicht an den Stamm あれ treten; der Satz braucht das ば, das あれば vor こそ bildet.",
+   "ても": "ても bedeutet 'selbst wenn' und kollidiert mit こそ, kann also den Sinn des einzig wahren Grundes nicht ausdrücken.",
+   "と": "と ist ein weiterer Konditional, kann aber in あれ___こそ nicht auf あれ folgen; nur ば vervollständigt das Muster.",
+   "ど": "ど ist eine alte konzessive Endung ('obwohl') und das Gegenteil des Grundsinns, der nach あれ gebraucht wird.",
+   "どこそ": "どこそ ist keine echte Endung; nach 思え braucht die Lücke ばこそ für den Sinn 'gerade weil'.",
+   "はずだ": "はずだ drückt Erwartung aus, doch der Sprecher nennt hier seinen eigenen Grund für den Rat; natürlich ist のだ.",
+   "ばかり": "ばかり bedeutet 'nur' oder 'nichts als' und ergibt keinen Grundsinn; nach 思え braucht das Muster ばこそ.",
+   "ばさえ": "ばさえ ist kein gültiges Muster; さえ kann こそ nicht ersetzen, das allein den wahren Grund im Satz über die Vorbereitung betont.",
+   "ばしか": "しか braucht ein verneintes Verb, der Satz ist aber positiv; ばしか kann also nach あれ keinen Grund ausdrücken.",
+   "ばまで": "まで bedeutet 'sogar' oder 'bis', daher markiert ばまで keinen Grund; der Satz über die Vorbereitung braucht ばこそ.",
+   "まい": "まい ist ein negativer Wille und nennt keinen Grund; nach dem ratgebenden Nebensatz passt nur のだ.",
+   "ものか": "ものか ist eine starke rhetorische Verneinung und passt nicht zum fürsorglichen Ton des Ratsatzes.",
+   "るこそ": "Die Grundform kann hier こそ nicht annehmen; 思う muss vor こそ zur ば-Form 思えば werden."
+  }
  },
  "kara-ni-wa": {
   "t": "からには・以上は: da nun einmal, wenn schon",
-  "x": "Schlichte Verbform ＋からには oder ＋以上は heißt: Weil die Lage so ist, muss oder will der Sprecher etwas bis zum Ende tun. Der zweite Teil drückt starken Willen, Pflicht, Rat oder Urteil aus, etwa つもりだ, べきだ, なければならない. \"約束したからには、必ず守ります\" (Da ich es versprochen habe, halte ich mein Wort). \"試合に出る以上は、優勝を目指します\" (Wenn ich schon antrete, will ich auch gewinnen). Nicht für einfache Ursachen wie Regen oder Stau."
+  "x": "Hänge からには oder 以上は an ein Verb in der Grundform, um zu sagen, dass der Sprecher wegen dieser Lage etwas durchziehen muss oder wird. Die zweite Hälfte ist ein starker Wille, eine Pflicht, ein Rat oder ein Urteil wie \"つもりだ\", \"べきだ\" oder \"なければならない\". \"約束したからには、必ず守ります\" (Nachdem ich es versprochen habe, werde ich mein Wort halten). \"試合に出る以上は、優勝を目指します\" (Da ich am Wettkampf teilnehme, strebe ich den Sieg an). Für bloße Ursachen wie Regen nimm \"ので\" oder \"から\". 以上 wird mit dem Kanji für 'oberhalb' geschrieben, tausche es also nicht gegen ähnliche wie 以内 oder 以下.",
+  "mw": [
+   "Eine bloße Ursache wie Regen passt nicht zu からには; verwende dort ので.",
+   "Das Wort ist 以上 (da, weil), nicht 以内, das 'innerhalb' bedeutet.",
+   "Nach からには braucht der Hauptsatz Pflicht oder Entschlossenheit, daher kollidiert eine erlaubende Endung wie いいです."
+  ],
+  "ow": {
+   "からでは": "からでは gibt es nicht als festes Muster; um 'da du in Japan lebst' zu sagen, braucht die Lücke からには.",
+   "からとは": "からとは ist kein Muster für 'nachdem'; im Japan-Satz verbindet nur からには die Voraussetzung mit dem Rat.",
+   "からまで": "からまで heißt 'von ... bis ...' für Spannen und trägt im Japan-Satz nicht die Bedeutung 'nachdem'.",
+   "さえ": "さえ heißt 'sogar', daher ist 受けるさえには ungrammatisch; der Prüfungssatz braucht から vor には.",
+   "ため": "ため vor には ergibt einen Zweck oder eine Ursache, die die feste Wendung 引き受けたからには zerstört, daher braucht die Lücke から.",
+   "でも": "でも heißt 'sogar' oder 'oder so', und 選ばれたからでも heißt nicht 'nachdem ich gewählt wurde'; die Lücke braucht には.",
+   "とて": "とて ist eine archaische Partikel mit der Bedeutung 'selbst wenn'; sie kann からには im Satz über die Wahl nicht vervollständigen.",
+   "にも": "にも fügt 'auch' hinzu und zerstört die feste Form; der Satz braucht からには für 'nachdem ich gewählt wurde'.",
+   "ので": "ので ist ein schlichter Ursachenmarker; seine Verbindung mit には ergibt 引き受けたのでには, was ungültig ist, daher braucht die Lücke から.",
+   "ほど": "ほど heißt 'in dem Maße von' und kann からには nicht bilden; der Prüfungssatz braucht から für 'da ich es übernehme'.",
+   "まで": "まで heißt 'bis' oder 'sogar', daher heißt 引き受けたまでには nicht 'nachdem ich es übernommen habe'.",
+   "より": "より heißt 'als' oder 'von', daher ergibt 受けるよりには keinen Sinn; die Lücke braucht から, um からには zu vervollständigen.",
+   "以下": "以下 heißt 'unterhalb' oder 'das Folgende', daher kann 決めた以下は nicht 'da ich es selbst entschieden habe' bedeuten; der Satz braucht 以上.",
+   "以内": "以内 heißt 'innerhalb' einer Grenze, daher kann 決めた以内は nicht 'da ich entschieden habe' ausdrücken; der Satz braucht 以上.",
+   "以外": "以外 heißt 'außer', daher hieße 約束した以外は 'außer dem, was du versprochen hast', nicht 'da du es versprochen hast'.",
+   "以来": "以来 heißt 'seit' einem Zeitpunkt, wie in 'seitdem', daher ergibt 決めた以来は nicht den nötigen Pflichtsinn; nimm dort 以上."
+  }
  },
  "goto-ni": {
   "t": "ごとに・たびに: alle, jedes Mal",
-  "x": "Nomen ＋ごとに heißt bei jeder Einheit von Zeit, Strecke oder Gruppe: 一時間ごとに, 一駅ごとに. Verb ＋ごとに kann auch allmähliche Veränderung zeigen: 一雨ごとに暖かくなる. Wörterbuchform ＋たびに heißt jedes Mal, wenn etwas geschieht; die Folge ist meist dasselbe Gefühl oder dieselbe Gewohnheit. \"このバスは十五分ごとに出ます\" (Dieser Bus fährt alle fünfzehn Minuten). \"この写真を見るたびに、子供の頃を思い出します\" (Jedes Mal, wenn ich dieses Foto sehe, denke ich an meine Kindheit). たびに folgt keinen Zahlen."
+  "x": "Nomen plus \"ごとに\" bedeutet bei jeder Einheit von Zeit, Strecke oder Gruppe: \"一時間ごとに\" (jede Stunde), \"一駅ごとに\" (an jeder Station), \"クラスごとに\" (Klasse für Klasse). Verb in Grundform plus \"たびに\" heißt jedes Mal, wenn ein Ereignis eintritt: \"この写真を見るたびに、子供の頃を思い出します\" (Jedes Mal, wenn ich dieses Foto ansehe, erinnere ich mich an meine Kindheit). \"たびに\" folgt nicht auf Zahlen, also \"四年ごとに\", nicht 四年たびに. Beide enden hier auf に, nie auf で oder を. \"ずつ\" heißt 'je' (Menge), kein Intervall. \"おき\" lässt eins aus, wie 'jeden zweiten Tag'.",
+  "mw": [
+   "Zahlen und Einheiten nehmen ごとに, nicht たびに, das nur auf Verben oder Ereignis-Nomen folgt.",
+   "Nach たび ist die Partikel に, daher ist たびで für 'jedes Mal, wenn ich treffe' falsch.",
+   "ずつ gibt eine Menge je Einheit an, kein wiederkehrendes Intervall; für 'jede Stunde' nimm ごとに."
+  ],
+  "ow": {
+   "おき": "おき lässt eine Einheit aus, wie in 一日おき, und kann nicht auf ein Verb folgen; im Liedsatz braucht 聞く___に たび.",
+   "がち": "がち heißt 'neigt zu' und tritt an Verbstämme, doch der Satz 'Klasse für Klasse' braucht ごと für 'für jede Klasse'.",
+   "ごとで": "Nach ごと muss die Partikel に stehen, daher ist 会うごとで ungrammatisch; der Mutter-Satz braucht たびに.",
+   "ごとを": "ごとを ist keine gültige Kombination; für jeden Halt des Zuges muss die Partikel に sein, also ist ごとに richtig.",
+   "ごろ": "ごろ heißt 'ungefähr' bei einem Zeitpunkt, daher kann 聞くごろに nicht 'jedes Mal, wenn ich höre' bedeuten; die Lücke braucht たび.",
+   "ずつ": "ずつ heißt 'je' einer Menge; es gibt keinen Sinn von Wiederholung, wenn ich Mutter treffe, bei 六十分 oder an jeder Station.",
+   "ずつに": "ずつに ist eine merkwürdige Kombination; 四年ずつに hieße 'je vier Jahre', nicht 'alle vier Jahre', daher ist ごとに richtig.",
+   "たび": "たび ist bei einem Verb richtig, wie in 聞くたびに, aber bei 六十分 und bei クラス, die keine Ereignisse sind, braucht man ごと.",
+   "たびで": "たびで ist nicht grammatisch; nach たび steht die Partikel に, daher lautet der Mutter-Satz 会うたびに.",
+   "たびに": "たびに folgt auf Ereignisse, nicht auf Zahlen oder Gruppen; bei 四年 ist die richtige Form 四年ごとに für 'alle vier Jahre'.",
+   "っぱなし": "っぱなし heißt 'so liegen lassen' und kann keine Gruppe aufteilen; für 'Klasse für Klasse' braucht die Lücke ごと.",
+   "つど": "つど heißt 'jedes Mal' und nimmt の, wie in そのつど; es folgt nicht auf 六十分 und passt nicht in den Busfahrplan-Satz.",
+   "ばかりに": "ばかりに heißt 'nur weil', ein negativer Grund, und ergibt im Satz 'alle vier Jahre' nicht den Intervallsinn.",
+   "ぶり": "ぶり heißt 'nach einer Pause von', wie in 五年ぶり, daher passen 聞くぶりに oder クラスぶりに nicht; dort nimm たび oder ごと.",
+   "ほどを": "ほどを ist ungrammatisch; um einen Wechsel an jedem Halt zu zeigen, braucht der Satz ごとに, nicht ほど plus Objektpartikel."
+  }
  },
  "ni-ataru": {
   "t": "にあたる: entsprechen, fallen auf",
-  "x": "Nomen ＋にあたる sagt, dass eine Sache einer anderen entspricht: ein Wort in einer anderen Sprache, ein Verwandtschaftsverhältnis, ein Datum, das auf einen Tag fällt. Es unterscheidet sich von にあたって (anlässlich). \"この言葉は英語の何にあたりますか\" (Was entspricht diesem Wort im Englischen?). \"今年の元日は日曜日にあたります\" (Neujahr fällt dieses Jahr auf einen Sonntag). Vor einem Nomen bleibt es にあたる: 叔父にあたる人, eine Person, die mein Onkel ist. Förmlich heißt にあたり auch beim Beginn von etwas."
+  "x": "Nomen + \"にあたる\" sagt, dass eine Sache einer anderen entspricht oder gleichkommt: ein Datum an einem Wochentag, eine Verwandtschaft, ein Wort in einer anderen Sprache. \"今年の元日は日曜日にあたります\" (Neujahr fällt dieses Jahr auf einen Sonntag). Vor einem Nomen bleibt es in der Grundform: \"叔父にあたる人\" (eine Person, die mein Onkel ist). Die Partikel ist immer \"に\", nie \"で\" oder \"を\". Eine andere Verwendung ist das formelle \"にあたり\" oder \"にあたって\" mit der Bedeutung 'anlässlich', an ein Verb gehängt: \"開業するにあたり\" (bei der Geschäftseröffnung).",
+  "mw": [
+   "Die Partikel muss \"に\" sein; mit \"で\" oder \"が\" wird der Satz zu etwas, das keine Entsprechung bedeutet.",
+   "Das Anlass-Muster braucht \"あたり\" oder \"あたって\", nicht die schlichte Grundform \"あたる\", vor einem Komma.",
+   "Eine Frage nach Entsprechungen nimmt \"に\", wie in \"何にあたりますか\", nicht den Subjektmarker \"が\"."
+  ],
+  "ow": {
+   "あたえます": "\"あたえます\" heißt geben oder gewähren, daher kann es in der Lücke nicht sagen, dass der 5. Mai auf den Kindertag fällt.",
+   "あたえる": "\"あたえる\" heißt geben; nach einem englischen Ausdruck zu fragen, der arigatou \"gibt\", ergibt in diesem Satz keinen Sinn.",
+   "あたった": "Die Vergangenheitsform \"あたった\" kann im formellen Anlass-Muster nicht vor einem Komma auf \"に\" folgen; die Lücke braucht den Stamm \"あたり\".",
+   "あたら": "\"あたら\" ist nur ein Verneinungsstamm und kein eigenständiges Wort, daher kann es diese Lückensätze weder beenden noch verbinden.",
+   "あたる": "\"あたる\" ist für eine Verwandtschaft oder Entsprechung richtig, doch in den Sätzen über Abschluss und Geschäftseröffnung braucht es die Form \"あたり\", um Satzteile zu verbinden.",
+   "あてる": "\"あてる\" heißt treffen oder zuweisen, ein transitives Verb, daher kann es nicht ausdrücken, dass ein Datum oder Wort einem anderen entspricht.",
+   "あまります": "\"あまります\" heißt übrig bleiben, was nicht aussagt, dass der 5. Mai mit dem Kindertag zusammenfällt.",
+   "あまる": "\"あまる\" heißt übrig bleiben oder überschreiten; es heißt nicht, dass ein Wort im Englischen \"ありがとう\" entspricht.",
+   "あらたまります": "\"あらたまります\" heißt erneuert werden oder förmlich werden und hat mit einem Kalenderdatum, das in der Lücke auf einen Feiertag fällt, nichts zu tun.",
+   "が": "\"が\" würde das Datum als Subjekt markieren, doch \"あたる\" braucht \"に\", um zu sagen, dass der Geburtstag auf einen Samstag fällt.",
+   "つけ": "\"つけ\" kann in \"するに___\" nicht auf \"に\" folgen, um \"anlässlich\" zu ergeben; die feste Form braucht \"あたり\".",
+   "で": "\"で\" markiert einen Ort oder ein Mittel, daher ist \"土曜日であたります\" nicht grammatisch; das Verb braucht \"に\" für das Fallen auf einen Tag.",
+   "であたる": "\"であたる\" ist kein Muster; \"いとこ\" und die entsprechende Person müssen in der Lücke mit \"にあたる\" verbunden werden.",
+   "とり": "\"とり\" bildet nach \"するに\" kein Muster, daher kann es nicht die formelle Bedeutung für die Geschäftseröffnung liefern.",
+   "にあたって": "\"にあたって\" ist die Anlassform, und vor dem Nomen \"人\" braucht der Relativsatz die Grundform \"にあたる\".",
+   "より": "\"より\" heißt von oder als; \"するに___\" danach ergibt keinen natürlichen, festen Ausdruck für die Geschäftseröffnung.",
+   "を": "\"を\" markiert ein Objekt, doch \"あたる\" ist hier intransitiv, daher ist \"土曜日をあたります\" für ein auf einen Tag fallendes Datum falsch.",
+   "をあたる": "\"をあたる\" ist kein Entsprechungsmuster; die Beziehung zu \"いとこ\" braucht vor dem Nomen \"人\" \"にあたる\"."
+  }
  },
  "ta-ga-saigo": {
   "t": "たが最後: einmal geschehen, kein Zurück",
-  "x": "Vergangenheitsform ＋が最後 oder たら最後 sagt, dass nach einem Ereignis sicher eine schlimme, unaufhaltsame Folge eintritt. Der zweite Teil enthält oft 絶対に, 二度と oder もう. Es ist emotional, etwas dramatisch und kommt in Rede und Erzählungen vor. \"あの人に話したが最後、町中に知られてしまいます\" (Erzählst du es ihm einmal, weiß es die ganze Stadt). \"この犬は一度かみついたら最後、絶対に離しません\" (Hat dieser Hund einmal zugebissen, lässt er nie wieder los). Nicht für gute oder neutrale Folgen."
+  "x": "Verb in der Vergangenheit + \"が最後\" (oder \"たら最後\") besagt, dass, sobald etwas geschieht, ein schlimmes, nicht aufzuhaltendes Ergebnis folgt. Die zweite Hälfte ist meist negativ: oft stehen \"二度と\", \"絶対に\" oder \"もう\" dabei. \"あの人に話したが最後、町中に知られます\" (Sobald du es ihm erzählst, weiß es die ganze Stadt). Das Verb muss in der einfachen Vergangenheit mit \"た\" stehen, dann \"が最後\". Ersetze \"最後\" nicht durch \"最初\" (erst), \"最近\" (kürzlich) oder \"最中\" (mittendrin), die etwas anderes bedeuten. Dramatisch: nur für Geschichten oder Warnungen, nicht mit dem höflichen \"ました\".",
+  "mw": [
+   "Die Verbindung zwischen \"た\" und \"最後\" ist \"が\", nicht \"の\" oder \"に\".",
+   "Das Verb muss vor \"が最後\" in der einfachen Vergangenheit \"た\" stehen, nicht in der Grundform \"貸す\".",
+   "\"最初\" bedeutet erst, daher bricht \"入ったが最初\" die Idee eines endgültigen, unumkehrbaren Punktes."
+  ],
+  "ow": {
+   "てが": "\"てが\" ist keine Verbindung; \"貸して\" kann \"が最後\" nicht anschließen, das die einfache Vergangenheit \"貸した\" braucht.",
+   "で": "\"で\" kann nicht zwischen \"食べた\" und \"最後\" stehen; das feste Muster braucht in diesen Lückensätzen \"が\".",
+   "ないが": "\"ないが\" ist eine Verneinungsform mit der Bedeutung \"aber nicht\"; die Lücke braucht ein vergangenes Ereignis, daher passt \"貸したが\".",
+   "に": "\"に\" kann hier ein Verb in der Vergangenheit nicht mit \"最後\" verbinden; \"食べたに最後\" ist kein Muster, \"が\" dagegen schon.",
+   "に最後": "\"に最後\" ist kein Muster; nach \"言い出した\" braucht die Lücke \"が最後\", um zu sagen, dass sich nichts mehr ändert, sobald er spricht.",
+   "の": "\"の\" macht den Satzteil zum Nomen, aber \"読み始めたの最後\" ist keine feste Wendung; \"が\" ergibt \"たが最後\".",
+   "の最後": "\"の最後\" würde das Ende von etwas bedeuten, nicht \"sobald es geschieht\", daher scheitert \"言い出したの最後\" in der Lücke.",
+   "るが": "\"るが\" tritt an die Grundform und bedeutet \"obwohl\", aber \"が最後\" braucht die Vergangenheitsform \"貸したが\".",
+   "を": "\"を\" markiert ein Objekt und kann ein Verb in der Vergangenheit nicht mit \"最後\" verbinden; die Lückensätze brauchen \"が\".",
+   "を最後": "\"を最後\" bedeutet \"mit X als dem Letzten\", daher ergibt \"言い出したを最後\" nicht den nötigen Sinn von \"sobald es geschieht\".",
+   "最中": "\"最中\" bedeutet mittendrin, daher ist \"入ったが最中\" falsch; die Sätze mit Sumpf und Geisterzimmer brauchen einen Endpunkt, \"最後\".",
+   "最初": "\"最初\" bedeutet erst, die gegenteilige Idee, daher heißt \"踏み入れたが最初\" nicht, dass man nie wieder herauskommt.",
+   "最近": "\"最近\" bedeutet kürzlich; \"入ったが最近\" warnt in der Geisterlücke nicht vor einem unumkehrbaren Ergebnis."
+  }
  },
  "you-mono-nara": {
   "t": "ようものなら: sollte man je ... (dann Unheil)",
-  "x": "Volitionalform ＋ものなら stellt sich eine Handlung vor und warnt, dass Schlimmes folgen würde: Tadel, ein schwerer Unfall, Jobverlust. Es ist stärker und emotionaler als たら. Die Folge ist ernst und meist übertrieben. \"少しでも遅刻しようものなら、部長に怒鳴られます\" (Käme ich auch nur etwas zu spät, würde mich der Abteilungsleiter anschreien). \"あの先生に口答えしようものなら、大変なことになります\" (Wer diesem Lehrer widerspricht, bekommt großen Ärger). Häufig in Gesprächen und Aufsätzen."
+  "x": "Willensform des Verbs + \"ものなら\" malt sich eine Handlung aus und warnt, dass etwas Schreckliches folgen würde. Die Willensform ist \"よう\" bei ru-Verben und \"おう\" bei u-Verben, und \"する\" wird zu \"しようものなら\". \"少しでも遅刻しようものなら、部長に怒鳴られます\" (Käme ich auch nur ein bisschen zu spät, würde mich der Abteilungsleiter anschreien). \"この坂で転ぼうものなら、大けがをします\" (Wenn du auf diesem Hang stürztest, würdest du dich schwer verletzen). Es ist stärker und emotionaler als das einfache \"たら\", und das Ergebnis ist ein ernster, übertriebener Ausgang. Nicht für gute Ergebnisse verwenden und \"もの\" nicht durch \"こと\" oder \"わけ\" ersetzen.",
+  "mw": [
+   "Das Verb muss in der Willensform stehen, daher sollte \"割るものなら\" \"割ろうものなら\" lauten.",
+   "Das Nomen muss \"もの\" sein, nicht \"こと\", um das feste Muster \"ものなら\" zu bilden.",
+   "Die Endung ist \"なら\", und \"まで\" oder \"さえ\" können sie in diesem Konditionalmuster nicht ersetzen."
+  ],
+  "ow": {
+   "かも": "\"かも\" bedeutet 'vielleicht' und kann \"なら\" nach \"転ぼうもの\" nicht ersetzen; die konditionale Verbindung geht verloren.",
+   "こと": "\"こと\" macht einen Satzteil zum Nomen, aber das Muster braucht \"もの\" in \"近づこうものなら\", um eine feste Warnung zu ergeben.",
+   "さえ": "\"さえ\" bedeutet 'sogar', aber \"転ぼうものさえ\" ist kein Muster; die konditionale Endung \"なら\" ist erforderlich.",
+   "した": "\"した\" ist die einfache Vergangenheit, aber \"ものなら\" braucht nach \"不用意な発言でも\" die Willensform \"しよう\", um eine mögliche Handlung auszumalen.",
+   "して": "\"して\" ist die te-Form und kann \"ものなら\" nicht vorangehen; die Lücke braucht davor \"しよう\".",
+   "しまい": "\"しまい\" ist eine verneinte Willensform (\"werde nicht tun\"), die \"ものなら\" nicht anschließen kann, um vor einer möglichen unvorsichtigen Handlung zu warnen.",
+   "しよ": "\"しよ\" ist eine verkürzte Form, die nicht Standard ist; das Muster braucht vor \"ものなら\" das vollständige \"しよう\".",
+   "しろう": "\"しろう\" ist keine gültige Willensform von \"する\"; die richtige Form im Fahr-Satz ist \"しよう\".",
+   "するの": "\"するの\" nominalisiert das Verb und gibt keinen ausgemalten, Willens-Sinn, daher kann \"ものなら\" in der Lücke nicht folgen.",
+   "ところ": "\"ところ\" bedeutet Ort oder Moment und kann \"もの\" in \"近づこうものなら\" nicht ersetzen; es zerstört das feste Muster.",
+   "まで": "\"まで\" bedeutet bis oder sogar, daher ergibt \"転ぼうものまで\" keinen Konditional; die Lücke endet mit \"なら\".",
+   "ものか": "\"ものか\" ist eine starke rhetorische Verneinung (\"als ob ich das täte\"), keine ausgemalte Bedingung, daher passt es nicht zum Satz mit dem zerbrochenen Teller.",
+   "もので": "\"もので\" bedeutet 'weil' und gibt einen Grund, aber der Teller-Satz braucht eine Warnung mit \"ものなら\" vor dem schlimmen Ergebnis.",
+   "ものの": "\"ものの\" bedeutet 'obwohl', was dem Ergebnis \"ひどく叱られます\" widerspricht; die Lücke braucht \"ものなら\".",
+   "わけ": "\"わけ\" bedeutet Grund oder Sinn und kann \"もの\" in \"近づこうわけなら\" nicht ersetzen; das feste Muster ist \"ようものなら\"."
+  }
  },
  "to-iedomo": {
   "t": "といえども: selbst, obwohl",
-  "x": "Nomen ＋といえども heißt, dass selbst jemand oder etwas mit hohem Rang oder besonderer Eigenschaft keine Ausnahme ist. Der zweite Teil nennt meist eine Regel, Grenze oder Pflicht. Förmlich und schriftlich; gesprochen sagt man でも. \"子供といえども、ルールは守らなければなりません\" (Selbst Kinder müssen die Regeln einhalten). \"どんな天才といえども、努力なしには成功できません\" (Kein noch so großes Genie hat ohne Mühe Erfolg). Bei kleinen Mengen betont es, dass selbst so wenig zählt: 一円といえども."
+  "x": "Hänge \"といえども\" an ein Nomen, um zu sagen, dass selbst jemand oder etwas mit hohem Status oder besonderer Eigenschaft keine Ausnahme ist. Die zweite Hälfte nennt meist eine Regel, eine Grenze oder eine Pflicht. Die Form ist formell und schriftlich; gesprochen nimmt man \"でも\". Die Endung ist fest: \"子供といえども、ルールは守らなければなりません\" (Auch Kinder müssen die Regeln einhalten). Nicht mit \"といえば\" ('apropos') oder \"というより\" ('eher als') verwechseln. \"とはいえ\" ist ähnlich, beginnt aber einen neuen Satz mit dem Sinn 'allerdings'.",
+  "mw": [
+   "Die Endung ist fest als いえども; いえでも ist keine gültige Form, daher lässt sich das formelle Zugeständnis so nicht bilden.",
+   "というより bedeutet 'eher als' und kann daher nicht zugestehen, dass eine Grenze für alle gilt; für 'selbst' nimmt man といえども.",
+   "といえば führt nur ein Thema ein ('apropos'), daher kann es nicht den konzessiven Sinn 'selbst ein Yen' bilden."
+  ],
+  "ow": {
+   "いい": "いい ist ein anderes Wort ('gut'); das feste Zugeständnis ist いえども, daher kann いい die Lücke いえ in いかに名人と___ども nicht füllen.",
+   "いう": "いう ist die Grundform, aber dieses Muster braucht die alte Form いえ vor ども, daher funktioniert いうども im Meister-Satz nicht.",
+   "いうなり": "いうなり bedeutet 'sobald man sagt' oder 'genau wie gesagt' und nicht 'selbst', daher kann es im Eltern-Kind-Satz nicht auf 親子と folgen.",
+   "いえば": "いえば ist der Konditional 'wenn man sagt', daher hieße 親子といえば 'apropos Eltern und Kinder', nicht das hier nötige 'selbst zwischen'.",
+   "いお": "いお ist überhaupt keine Form von いう; die Form vor ども muss いえ sein, daher ist いおども im Meister-Satz bedeutungslos.",
+   "いったの": "いったの ist die Vergangenheit 'sagte' plus の und kann daher nicht als Zugeständnis dienen; 親子といったの ist in diesem Satz keine mögliche Wendung.",
+   "が": "が markiert ein Subjekt und kann nicht zwischen 一円 und いえども stehen; das zitierende と ist nötig, daher ist 一日が いえども falsch.",
+   "というより": "というより bedeutet 'eher als', daher würde 大臣というより 'eher ein Minister als ...' sagen, nicht 'selbst ein Minister', und der Gesetzessatz ergäbe keinen Sinn.",
+   "といえば": "といえば bedeutet 'apropos', daher führt 大臣といえば ein Thema ein; der Satz braucht das konzessive 'selbst ein Minister', daher passt es nicht.",
+   "といっては": "といっては dient für 'zu sagen, dass ... (ist zu viel)' und ist kein Zugeständnis, daher klingt 大臣といっては、法律を... unnatürlich und falsch.",
+   "どもが": "ども ist eine feste Endung, und が kann ihr nicht folgen; 経験豊かな医者といえどもが ist ungrammatisch, daher muss der Satzteil bei ども enden.",
+   "どもに": "ども ist eine feste Endung und nimmt keine Partikel; 医者といえどもに ist ungrammatisch, daher muss die Wendung vor dem Komma einfach bei ども enden.",
+   "どもを": "ども kann を nicht nehmen, weil es kein Verb gibt, das ein Objekt nimmt; 医者といえどもを ist ungrammatisch, daher steht ども vor dem Komma allein.",
+   "に": "に kann das zitierende と vor いえども nicht ersetzen; 一円にいえども ist keine gültige Wendung, daher muss die Partikel in den gegebenen Sätzen と sein.",
+   "を": "を markiert ein Objekt und kann ein Nomen nicht mit いえども verbinden; 一日をいえども ist ungrammatisch, daher ist die Zitierpartikel と nötig."
+  }
  },
  "nai-mono-ka": {
   "t": "ないものか: gäbe es doch einen Weg",
-  "x": "Verneintes Verb ＋ものか, oder weicher ないものだろうか und ないものでしょうか, drückt den starken Wunsch aus, dass sich etwas irgendwie machen ließe. Oft mit 何とか, どうにか oder もう少し; das Verb steht häufig in der Potentialform. \"もっと楽に覚える方法はないものでしょうか\" (Gibt es nicht einen leichteren Weg, sich das zu merken?). \"何とか彼女を説得できないものか\" (Könnte ich sie doch irgendwie überzeugen). Nicht mit ものか nach bejahtem Verb verwechseln, das eine schroffe Ablehnung ist."
+  "x": "Verneintes Verb ＋ \"ものか\" oder das weichere \"ないものだろうか\" und \"ないものでしょうか\" drückt einen starken Wunsch aus, dass sich etwas irgendwie machen ließe. Es steht oft mit \"何とか\", \"どうにか\" oder \"もう少し\", und das Verb steht oft in der Potentialform: \"もっと楽に覚える方法はないものでしょうか\" (Gibt es nicht eine leichtere Methode, es sich zu merken?). \"何とか彼女を説得できないものか\" (Könnte ich sie doch irgendwie überzeugen). Das Verb muss das schlichte ない direkt vor もの sein; Formen wie \"なく\" oder \"ず\" verbinden sich nicht. Verwechsle es nicht mit \"ものか\" nach einem positiven Verb, wie in \"できるものか\", einer starken Ablehnung ('niemals kann ich').",
+  "mw": [
+   "ないこと kann den Wunsch nicht tragen; die feste Wendung braucht ない direkt vor もの, daher klingt ないことか wie ein anderer, unnatürlicher Satz.",
+   "Ein positives Verb plus ものか ist eine starke Verneinung, daher heißt できるものか 'niemals kann ich'; der Wunsch braucht das verneinte できないものか.",
+   "ものだか ist keine echte Endung; um den Wunsch abzumildern, nimm ものだろうか (oder ものでしょうか), das die Frageform beibehält."
+  ],
+  "ow": {
+   "か": "か kann nicht direkt vor ろうか auf ものだ folgen; ものかろうか ist keine Form, daher braucht der letzte Satz die Kopula だ, um だろうか zu bilden.",
+   "こと": "こと ist ein anderes Nomen; die Wunschform ist fest als ないものか, daher funktioniert どうにかならないことか in den Lückensätzen über Züge oder Lärm nicht.",
+   "ず": "ず ist die alte Verneinung und kann sich nicht mit ものか verbinden; 見つけられずものか ist nicht grammatisch, daher braucht der Problemsatz das schlichte ない.",
+   "で": "で kann sich nicht mit もの und ろうか verbinden; ものでろうか ist keine Form, da die höfliche Version ものでしょうか und die schlichte ものだろうか lautet.",
+   "ところ": "ところ heißt Ort oder Moment; どうにかならないところか ist nicht die feste Wendung, daher braucht es in den Sätzen über Züge und Lärm もの.",
+   "な": "な verbindet もの nicht mit ろうか; ものなろうか ist ungültig, da die Kopula im letzten Satz als だ in ものだろうか erscheinen muss.",
+   "なかったら": "なかったら ist ein Konditional ('wenn nicht') und zerstört den Wunsch; 見つけられなかったらものか ist ungrammatisch, und direkt vor ものか braucht es ない.",
+   "なかろ": "なかろ ist das alte Volitiv von ない und kann diesen Wunsch nicht bilden, daher ist できなかろものでしょうか ungrammatisch; vor ものでしょうか braucht es das schlichte ない.",
+   "なく": "なく ist die adverbiale Form vor einem Verb, daher ist 見つけられなくものか ungrammatisch; das Wunschmuster braucht in der Lücke ない vor もの.",
+   "なけれ": "なけれ ist der Konditionalstamm und braucht ば; できなければものでしょうか ist kein Wunsch, daher muss das Wort vor ものでしょうか ない sein.",
+   "はず": "はず heißt 'sollte sein' (Erwartung), daher drückt どうにかならないはずか keinen Wunsch aus; die feste Wendung braucht im Lärmsatz もの.",
+   "ほど": "ほど heißt 'in dem Maße von', daher bildet ならないほどか keinen Wunsch; der feste Ausdruck braucht im Satz vom überfüllten Zug もの.",
+   "もので": "もので heißt 'weil', daher ist 見られないもので でしょうか ungrammatisch; der Wunsch braucht in diesem Satz das schlichte もの vor でしょうか.",
+   "ものの": "ものの heißt 'obwohl', daher bildet 見られないものの でしょうか keinen Wunsch; im Landschaftssatz muss es das bloße もの vor でしょうか sein.",
+   "ものを": "ものを drückt Bedauern oder Kontrast aus ('obwohl'), daher ist 見られないものを でしょうか ungrammatisch; die Wunschfrage braucht das bloße もの vor でしょうか."
+  }
  },
  "zu-ni-sumu": {
   "t": "ずにすむ・ないですむ: ohne etwas auskommen",
-  "x": "Verneinungsstamm ＋ずにすむ, ないですむ oder なくてすむ heißt, man konnte etwas Lästiges oder Teures vermeiden, oft durch Glück oder Hilfe. Das unregelmäßige する wird zu せずにすむ. Meist in der Vergangenheit: すみました. \"友達が車で送ってくれたので、タクシー代を払わずにすみました\" (Ein Freund fuhr mich, also musste ich kein Taxi bezahlen). \"早めに予約したおかげで、並ばないですみました\" (Dank früher Reservierung musste ich nicht anstehen). Es zeigt Erleichterung, keine Regel."
+  "x": "Verneinungsstamm ＋ \"ずにすむ\", \"ないですむ\" oder \"なくてすむ\" bedeutet, dass man etwas Lästiges oder Teures vermeiden konnte, oft dank Glück oder Hilfe. Die drei Formen sind austauschbar; \"ずに\" ist etwas formeller. Das unregelmäßige する wird zu \"せずに\", nie zu \"しずに\". Meist steht es in der Vergangenheit: \"友達が車で送ってくれたので、タクシー代を払わずにすみました\" (Ein Freund hat mich gefahren, daher musste ich kein Taxi bezahlen). \"早めに予約したおかげで、並ばないですみました\" (Dank früher Buchung musste ich nicht anstehen). Es zeigt Erleichterung, keine Regel. \"すむ\" nicht mit \"なる\" oder einem anderen Verb verwechseln.",
+  "mw": [
+   "Das Verb する braucht den alten Stamm せ, daher ist せずに richtig; しずに ist keine gültige Verneinungsform, und 質問しずに kann nicht verwendet werden.",
+   "Vermische die Verneinungsformen nicht: ずに und ないで treten ans Verb, aber なくに ist keine Form; verwende ぬれずに oder ぬれないで.",
+   "Das Muster endet auf すむ, 'ohne etwas auskommen'; なる bedeutet 'werden', daher kann 行かなくてなりました nicht ausdrücken, eine Reise vermieden zu haben."
+  ],
+  "ow": {
+   "いました": "いました ist die höfliche Vergangenheit von いる ('war da'), daher bedeutet 行かなくていました nicht, etwas zu vermeiden; hier ist すみました als Ende nötig.",
+   "きました": "きました bedeutet 'kam', daher ist 窓口に行かなくてきました kein möglicher Satz; die Bedeutung des Vermeidens braucht すみました als Ende.",
+   "くんだ": "くんだ ist die Vergangenheit von くむ ('Wasser schöpfte'), ein anderes Verb, daher ist タクシーに乗らないでくんだ bedeutungslos; in diesem Satz ist すんだ nötig.",
+   "さずに": "さずに stammt vom Verb さす ('zeigen', 'auftragen'), nicht von する; 質問さずに ist falsch, daher ist in diesem Satz der Verneinungsstamm せずに von する nötig.",
+   "ざる": "ざる ist eine klassische Verneinung, die an Nomen tritt, nicht an すむ; 払わざるにすんだ ist ungrammatisch, daher ist vor にすんだ ein ず nötig.",
+   "しずに": "しずに sieht aus wie する plus ずに, aber する nimmt den alten Stamm せ, daher ist 質問しずに ein häufiger Lernerfehler und hier nicht richtig.",
+   "すずに": "すずに ist keine echte Form; das Verb する braucht せずに, daher ist 質問すずにすみました Unsinn, da im Japanischen nichts an すず tritt.",
+   "ずで": "ずで ist keine gültige Verbindung; das Muster braucht ずに vor すむ, daher ist 行かずですむようになりました falsch und wird im Laden-Satz nicht verwendet.",
+   "な": "な ist eine einfache Verbotsendung (nicht tun) und kann nicht mit にすんだ verbunden werden; 払わなにすんだ ist keine Form, und die Verneinung ず ist hier nötig.",
+   "ないに": "ないに ist keine echte Form; ない kann sich mit で verbinden (ないで), aber nicht mit に, daher ist 行かないにすむ im Laden-Satz ungrammatisch.",
+   "なくに": "なくに ist keine gültige Form; die Optionen sind なくて, ないで und ずに, daher ist ぬれなくにすんだ im Regenschirm-Satz falsch, der ずに braucht.",
+   "なりました": "なりました bedeutet 'wurde', daher heißt 行かなくてなりました nicht 'musste nicht gehen'; die Idee, etwas zu vermeiden, braucht すみました als Ende.",
+   "ぬ": "ぬ ist die alte Verneinungsendung und kann ein Wort beenden oder bestimmen, aber ぬにすんだ ist keine Form; der Satz braucht vor に ein ず, nicht ぬ.",
+   "ぬに": "ぬに ist im modernen Japanisch keine gültige Form, daher ist ぬれぬにすんだ ungrammatisch; ぬれ nimmt im Regenschirm-Satz ずに (ぬれずに).",
+   "のんだ": "のんだ ist die Vergangenheit von のむ ('trank'), daher hat タクシーに乗らないでのんだ nichts mit dem Vermeiden des Fahrpreises zu tun; hier ist das Verb すんだ nötig.",
+   "やんだ": "やんだ ist die Vergangenheit von やむ ('aufhören', etwa Regen), daher heißt タクシーに乗らないでやんだ nicht 'brauchte kein Taxi'; すんだ ist richtig."
+  }
  },
  "kanenai": {
   "t": "かねない・かねる: könnte durchaus; kann nicht",
-  "x": "Verbstamm ＋かねない warnt, dass leicht eine schlechte Folge eintreten könnte: 事故になりかねない. Nur für unerwünschte Ergebnisse. Verbstamm ＋かねる heißt, der Sprecher kann etwas wegen seiner Stellung oder Gefühle nicht tun; im Geschäftsleben eine höfliche Ablehnung. Beide sehen ähnlich aus, bedeuten aber fast das Gegenteil. \"睡眠不足は事故につながりかねません\" (Schlafmangel kann leicht zu einem Unfall führen). \"そのご質問にはお答えしかねます\" (Diese Frage kann ich leider nicht beantworten)."
+  "x": "Verbstamm + \"かねない\" warnt, dass ein unerwünschtes Ergebnis leicht eintreten könnte; für gute Ergebnisse wird es nie verwendet: \"事故を起こしかねない\" (könnte einen Unfall verursachen). Höflich: \"かねません\". Das positive \"かねる\" ist eine andere Verwendung: Der Sprecher kann etwas nicht tun, eine höfliche geschäftliche Absage: \"お答えしかねます\" (Ich kann leider nicht antworten). Sie tritt an den Stamm, nie an die Grundform: \"言いかねない\" (könnte durchaus sagen). Vgl. \"がちだ\" und \"おそれがある\".",
+  "mw": [
+   "Hänge \"かねない\" an den Verbstamm (\"つきかねない\"), nicht an die Grundform, und nie an ein angenehmes Ergebnis.",
+   "\"かねる\" heißt nicht können, daher lehnt \"かねます\" ab; \"かねません\" würde dagegen vor einem Risiko warnen und ändert die Bedeutung.",
+   "Um höflich abzulehnen, verwende \"しかねます\" mit dem Verbstamm; \"かねません\" würde fälschlich sagen, die Bitte werde durchaus angenommen."
+  ],
+  "ow": {
+   "かねて": "\"かねて\" ist ein Adverb mit der Bedeutung 'im Voraus', keine Verbendung; hier muss auf \"かね\" \"ません\" folgen, um eine Möglichkeit auszudrücken.",
+   "かねました": "\"かねました\" ist Vergangenheit, doch die erste Lücke braucht eine gegenwärtige Warnung vor einem möglichen Problem, daher passt es nicht.",
+   "かねます": "\"かねます\" heißt kann nicht, was die Warnung in eine Absage verwandeln würde; der Kontext braucht eine Möglichkeit, daher passt \"かねません\".",
+   "かねません": "\"かねません\" warnt vor einem Risiko, doch die Absage in diesen Sätzen braucht \"かねます\"; die Verneinung ändert die Bedeutung völlig.",
+   "かねり": "\"かねり\" ist keine echte Konjugation; das Verb ist \"かねる\", und sein Stamm \"かね\" nimmt in diesem Satz \"ません\".",
+   "かねりません": "\"かねりません\" ist keine gültige Form; \"かねる\" ist ein unterer einstufiger Verbtyp, daher wird es zu \"かねません\", nicht zu \"かねりません\".",
+   "かねる": "\"かねる\" ist die schlichte Grundform, doch der Satz enthält bereits \"ません\", daher muss der Stamm \"かね\" davor unverändert bleiben.",
+   "かねるません": "\"かねるません\" fügt der Grundform fälschlich \"ます\" hinzu; höfliche Formen treten an den Stamm und ergeben \"かねません\".",
+   "がたい": "\"がたい\" heißt schwer zu tun und tritt an einen Verbstamm für Gefühle, kann aber das Unfallrisiko hier nicht ausdrücken.",
+   "がたいです": "\"がたいです\" heißt es ist schwer zu tun, was nicht aussagt, dass das Geschäft seinen Ruf verlieren könnte; das Risiko braucht \"かねません\".",
+   "がちです": "\"がちです\" heißt neigt zu, eine gewohnheitsmäßige Tendenz; die Absage zu antworten braucht \"かねます\", daher passt \"がちです\" nicht.",
+   "されかねます": "\"されかねます\" fügt ein nicht passendes Passiv hinzu; um höflich abzulehnen, tritt \"かねます\" an \"し\" und ergibt \"しかねます\".",
+   "しかねでございます": "\"しかねでございます\" ist verstümmelt; auf \"かね\" kann \"でございます\" nicht folgen, und die korrekte höfliche Absage ist \"しかねます\".",
+   "しかねません": "\"しかねません\" sagt, der Sprecher könnte durchaus zustimmen, das Gegenteil der beabsichtigten Absage; es muss \"しかねます\" heißen.",
+   "すぎます": "\"すぎます\" heißt zu viel; \"お答えしすぎます\" würde sagen, man antworte zu viel, nicht dass der Sprecher nicht antworten kann.",
+   "ようがありません": "\"ようがありません\" heißt es gibt keine Möglichkeit, was nahe liegt, aber keine Risikowarnung ist, daher passt es nicht zur Möglichkeit, Vertrauen zu verlieren.",
+   "得ない": "\"得ない\" (えない) heißt kann nicht geschehen oder nicht sein, das Gegenteil der Warnung, dass ein Raser-Unfall passieren könnte."
+  }
  },
  "you-ga-nai": {
   "t": "ようがない: es gibt keine Möglichkeit",
-  "x": "Verbstamm ＋ようがない heißt, es gibt keine Methode und kein Mittel, etwas zu tun, so sehr man auch will. Höflich: ようがありません. Mit も stärker: どうしようもない. \"住所が分からないので、手紙の送りようがありません\" (Ich kenne die Adresse nicht, also kann ich den Brief nicht schicken). \"壊れてしまった時計は、もう直しようがないそうです\" (Die kaputte Uhr lässt sich angeblich nicht mehr reparieren). Bei Nomen mit する: 連絡しようがない."
+  "x": "Verbstamm + \"ようがない\" bedeutet, dass es keine Methode oder Möglichkeit gibt, etwas zu tun, so sehr man es auch möchte: \"直しようがない\" (es gibt keine Möglichkeit, es zu reparieren). Höflich: \"ようがありません\". Die Partikel ist immer \"が\", und das Verb nimmt seinen Stamm, daher wird \"する\" zu \"し\": \"連絡しようがありません\" (es gibt keine Möglichkeit, sie zu kontaktieren). Nicht mit \"ならない\" (nicht umhinkönnen zu empfinden) oder \"わけにはいかない\" (darf aus sozialen Gründen nicht) vermischen. Gegenteil: \"ようがある\" (es gibt einen Weg), \"やりようはある\".",
+  "mw": [
+   "Verwende den Verbstamm: \"連絡しようがない\", nicht \"連絡するようがない\"; \"する\" wird vor \"ようがない\" zu \"し\".",
+   "Die Partikel nach \"よう\" muss \"が\" sein (\"怒りようがない\"), und \"を\" verbindet sich auf diese Weise nicht mit \"ありません\".",
+   "\"ない\" muss \"ようが\" als Adjektiv folgen; \"ようがいない\" ist falsch, weil \"いない\" für Lebewesen verwendet wird."
+  ],
+  "ow": {
+   "いない": "\"いない\" ist die Verneinung von \"いる\" für Lebewesen; \"送りようがいない\" ist falsch, weil \"ようが\" \"ない\" oder \"ありません\" braucht.",
+   "こと": "\"こと\" macht ein Verb zum Nomen, aber \"修理しことがありません\" ist kein Muster, und der Satz braucht \"ようがありません\".",
+   "すまない": "\"すまない\" bedeutet 'Entschuldigung' oder 'unerledigt'; es hat nichts damit zu tun, keine Möglichkeit zu haben, einen Brief zu schicken, daher ist \"ようがすまない\" bedeutungslos.",
+   "だけ": "\"だけ\" bedeutet 'nur', daher sagt \"直しだけがない\" nicht, dass eine Reparatur unmöglich ist; das Muster braucht \"よう\" vor \"がない\".",
+   "で": "\"で\" markiert Ort oder Mittel, daher ist \"疑いようでない\" falsch, weil \"ようが\" vor \"ない\" \"が\" tragen muss.",
+   "ならない": "\"ならない\" bedeutet 'nicht umhinkönnen, etwas zu tun', daher ergibt \"送りようがならない\" hier keinen Sinn, und der Satz braucht \"ない\".",
+   "に": "\"に\" markiert ein Ziel oder einen Ort, daher ist \"疑いようにない\" nicht grammatisch; die feste Form braucht \"が\" nach \"よう\".",
+   "へ": "\"へ\" markiert eine Richtung, nicht ein Thema oder Subjekt, daher sagt \"怒りようへありません\" hier nicht, dass Ärger unmöglich ist.",
+   "ほう": "\"ほう\" bedeutet Seite oder Richtung; \"直しほうがない\" hieße, es gebe keine Seite zu reparieren, nicht dass es keine Möglichkeit gibt.",
+   "ほど": "\"ほど\" bedeutet Ausmaß, daher würde \"直しほどがない\" sagen, es gebe kein Ausmaß, was nicht sagt, dass eine Reparatur unmöglich ist.",
+   "まで": "\"まで\" bedeutet bis, daher ist \"直しまでがない\" kein Muster; das Nomen \"よう\" ist vor \"がない\" erforderlich.",
+   "もの": "\"もの\" bedeutet ein Ding, daher würde \"修理しものがありません\" behaupten, es gebe kein Objekt, nicht dass eine Reparatur unmöglich ist.",
+   "ようがあります": "\"ようがあります\" sagt, dass es einen Weg gibt, das Gegenteil der gemeinten Bedeutung, dass nichts getan werden kann, um sie zu kontaktieren.",
+   "ようでありません": "\"ようでありません\" ist nicht grammatisch; \"ようである\" hat eine andere Bedeutung, und das Muster braucht \"ようがありません\".",
+   "ようにありません": "\"ようにありません\" ist kein festes Muster; \"に\" kann \"が\" nicht ersetzen, daher sagt es nicht, dass es keine Möglichkeit gibt, sie zu informieren.",
+   "を": "\"を\" markiert ein Objekt, daher ist \"怒りようをありません\" falsch; \"ある\" nimmt hier \"が\", und \"ようが\" muss geschrieben werden."
+  }
  },
  "nu-bekarazu": {
   "t": "べからず・まじき: darf nicht; unwürdig",
-  "x": "Klassische Formen, die noch auf Schildern und in förmlichen Texten vorkommen. Wörterbuchform ＋べからず ist ein strenges Verbot wie auf alten Aushängen: 立ち入るべからず. べからざる steht vor einem Nomen: 欠くべからざる, unverzichtbar. ＋にあるまじき beschreibt Verhalten, das für eine Rolle unannehmbar ist. \"芝生に入るべからず\" (Rasen nicht betreten). \"それは政治家としてあるまじき発言です\" (Diese Äußerung ist eines Politikers unwürdig). Sie klingen steif und sind im Gespräch selten."
+  "x": "Dies sind klassische Formen, die man noch auf Schildern und in formellen Texten sieht. Verb in Grundform + \"べからず\" ist ein strenges Verbot: \"立ち入るべからず\" (Zutritt verboten). Vor einem Nomen wird es zu \"べからざる\": \"欠くべからざる人材\" (eine unverzichtbare Person). \"あるまじき\" folgt auf \"にあるまじき\" und beschreibt Verhalten, das für eine Rolle inakzeptabel ist: \"教師にあるまじき行為\" (eines Lehrers unwürdiges Verhalten). \"べからず\" nur als Satzende verwenden, nicht vor Nomen. Verben wie \"する\" erscheinen als \"すべからず\". Sie klingen steif und sind im Alltag selten.",
+  "mw": [
+   "\"べからず\" tritt an die Grundform (\"入るべからず\"), nicht an den Verneinungsstamm; \"入らべからず\" ist falsch.",
+   "Vor einem Nomen verwendet man \"べからざる\", nicht \"べからず\"; \"欠くべからざるもの\" ist die richtige feste Form.",
+   "\"あるまじき\" ist die feste klassische Adjektivform; \"あるまじい\" wird in der Standardschrift nicht verwendet."
+  ],
+  "ow": {
+   "ざる": "\"ざる\" allein ist eine klassische Verneinungsendung; es kann \"まじき\" nach \"ある\" nicht ersetzen und nicht ohne den Stamm auf \"べから\" folgen.",
+   "ざるを": "\"ざるを\" gehört zu \"〜せざるを得ない\"; es vervollständigt \"忘る\" nicht als Verbot, daher ist \"忘るざるを\" kein Satz.",
+   "ざれ": "\"ざれ\" ist ein flektierter klassischer Verneinungsstamm und tritt nicht als attributive Form vor \"人材\" an \"べから\".",
+   "ず": "\"ず\" beendet \"べからず\", kann aber nicht nach \"べから\" vor dem Nomen \"人材\" stehen; die Nomenform braucht \"ざる\".",
+   "ずに": "\"ずに\" bedeutet \"ohne zu tun\", daher passt \"べからずに\" nicht vor ein Nomen und würde keine unverzichtbare Person beschreiben.",
+   "ない": "\"ない\" ist die einfache Verneinung und erzeugt nicht das klassische Muster \"あるまじき\"; \"作家にあるない行為\" ist nicht grammatisch.",
+   "べからざる": "\"べからざる\" steht vor einem Nomen, aber in \"立ち入る___\" und \"初心忘る___\" endet der Satz, daher ist \"べからず\" nötig.",
+   "べからず": "\"べからず\" beendet einen Satz als Verbot und kann daher \"ものです\" oder \"行為\" nicht bestimmen; nötig ist das nomenbestimmende \"べからざる\" oder \"まじき\".",
+   "べく": "\"べく\" bedeutet \"um zu\" oder \"sollte\" und bildet kein Verbot; \"立ち入るべく\" ließe den Satz unvollendet.",
+   "べくして": "\"べくして\" bedeutet \"wie zu erwarten geschehen\", daher sagt \"初心忘るべくして\" kein Verbot und klingt unvollendet.",
+   "まいと": "\"まいと\" ist eine verneinte Willensform mit der Bedeutung \"nicht tun wollen\"; es beschreibt keine verzeihlichen Taten und kann \"行為\" nicht bestimmen.",
+   "まじき": "\"まじき\" bestimmt Nomen wie \"行為\" nach \"にある\", kann aber kein Schild oder Verbot beenden; für \"立ち入る\" nimmt man \"べからず\".",
+   "まじく": "\"まじく\" ist die Adverbform von \"まじき\" und kann \"行為\" nicht bestimmen; vor einem Nomen braucht man das attributive \"まじき\"."
+  }
  },
  "passive-on-causes": {
   "t": "と言われる・と考えられる: unpersönliches Passiv",
-  "x": "Passive Verben des Sagens und Denkens geben eine allgemeine Ansicht wieder, ohne zu nennen, wer sie vertritt: と言われている, と考えられている, と見られている, 知られている. Sie lassen Texte sachlich wirken und sind in Nachrichten und Berichten häufig. \"この寺は千年前に建てられたと言われています\" (Dieser Tempel soll vor tausend Jahren erbaut worden sein). \"景気は回復に向かっていると見られています\" (Die Wirtschaft scheint sich zu erholen). とされる ist eine förmliche Variante: 名作とされる, gilt als Meisterwerk."
+  "x": "Passivformen von Sagen und Denken geben eine allgemeine Ansicht wieder, ohne zu nennen, wer sie vertritt, und sind in Nachrichten und Berichten häufig. Hänge れる an Godan-Verben und られる an Ichidan-Verben: \"言われている\" (wird gesagt), \"考えられている\" (wird angenommen), \"思われている\", \"知られている\"; する wird zu \"される\". Beispiele: \"この城は十六世紀に建てられたと言われています\" (Diese Burg soll im sechzehnten Jahrhundert erbaut worden sein); \"彼の研究は高く評価されている\" (Seine Forschung wird hoch geschätzt). \"とされる\" ist eine formelle Variante mit der Bedeutung 'gilt als'. Typische Fehler: das わ weglassen (言れて) oder Endungen stapeln (言わられて).",
+  "mw": [
+   "言う ist ein Godan-Verb auf う, daher lautet das Passiv 言われる; 言れる lässt das わ aus und ist kein Wort.",
+   "考える ist Ichidan, daher braucht das Passiv られる und ergibt 考えられる; 考えれる ist ein anderer, potentialartiger Fehler und hier falsch.",
+   "Das Passiv von する ist される, nicht すられる; der する-Teil kann in dieser Bedeutung nicht direkt られる nehmen."
+  ],
+  "ow": {
+   "かれて": "かれて ist eine verirrte Endung, die nicht als Passiv an 評価 tritt; in 評価___いる braucht das Verb 評価する sein Passiv される.",
+   "さしています": "さしています ist eine Aktivform (さす), kein Passiv; der Satz sagt, das Gemälde 'gilt als', daher ist das Passiv されています nötig.",
+   "させれています": "させれています vermischt das Kausativ させ mit れ und ist keine echte Form; hier wird das Gemälde eingeschätzt, was されています braucht.",
+   "すられています": "すられています fügt す fälschlich られ hinzu; das Passiv von する ist され, daher ist 美しい作品の一つとされています richtig.",
+   "らて": "らて ist eine kaputte Endung ohne Passivbedeutung; nach 知 braucht das Passiv られて, um im Fuji-Satz 知られています zu ergeben.",
+   "られて": "られて ist nach Ichidan-Stämmen wie 知 richtig, passt hier aber nicht: 評価 braucht das する-Passiv され, und 評価られて ist kein Wort.",
+   "りて": "りて ist keine Passivendung; das Passiv von 知る ist 知られる, daher kann 知りて nicht sagen, dass der Fuji weithin bekannt ist.",
+   "れて": "れて allein genügt nach 評価 nicht; das Passiv von 評価する ist 評価される, daher kann 評価れて nicht 'hoch geschätzt' bedeuten.",
+   "ろて": "ろて ist weder ein Verb noch eine Passivendung im Japanischen und kann daher 知___います im Fuji-Satz nicht vervollständigen.",
+   "思えられて": "思えられて vermischt fälschlich 思える (kann gedacht werden) mit られる; das Passiv von 思う ist 思われる und ergibt 思われています für den Ortsnamen.",
+   "思りて": "思りて ist kein Wort; 思う ist ein Godan-Verb auf う, daher lautet sein Passiv 思われて, das zu 由来するものだと思われています passt.",
+   "思れて": "思れて lässt das わ aus; Godan-Verben auf う nehmen im Passiv われ, daher ist 思われて die richtige Form, nicht 思れて.",
+   "考えらて": "考えらて verliert das れ von られて und ist daher kein gültiges Passiv; 設定ミスだと考えられて ist die Form, die dieser Satz braucht.",
+   "考えりて": "考えりて ist kein Wort; das Ichidan-Verb 考える braucht für das Passiv られて, daher ist 考えられて im Satz über die Fehlerursache richtig.",
+   "考えれて": "考えれて verwendet れて, das für Godan-Verben gilt; das Ichidan-Verb 考える nimmt られて, daher lautet das Passiv 考えられて, nicht 考えれて.",
+   "言いられて": "言いられて hängt られて an den い-Stamm; 言う ist Godan, daher lautet das Passiv 言われて, wie in 建てられたと言われています.",
+   "言れて": "言れて lässt わ aus; das Passiv von 言う ist 言われて, daher ist 十六世紀に建てられたと言れています falsch.",
+   "言わられて": "言わられて stapelt られ auf 言わ; eine Endung genügt, daher ist im Burg-Satz 言われて das richtige Passiv."
+  }
  },
  "causative-reflection": {
   "t": "させられる: zum Nachdenken gebracht werden",
-  "x": "Das kausative Passiv kann ein Gefühl beschreiben, das etwas in einem auslöste, ohne dass jemand zwingt: 考えさせられる (zum Nachdenken gebracht), 感心させられる (tief beeindruckt), 驚かされる (erstaunt). Es zeigt, dass ein Ereignis oder eine Person einen stark bewegt hat. \"彼の努力には感心させられました\" (Seine Mühe hat mich tief beeindruckt). \"子供の素直な質問に、はっとさせられることがあります\" (Die ehrlichen Fragen von Kindern lassen mich manchmal innehalten). Bei Verben auf u-Laut ist die Kurzform üblich: 驚かされる, 泣かされる."
+  "x": "Das Kausativ-Passiv kann ein Gefühl oder einen Gedanken beschreiben, den ein Ereignis in dir weckt, ohne dass jemand dich zwingt: \"考えさせられる\" (zum Nachdenken gebracht werden), \"感心させられる\" (tief beeindruckt sein), \"驚かされる\" (überrascht werden). Bilde es mit させられる oder, bei Godan-Verben, kurz mit される. Beispiel: \"彼の努力には感心させられました\" (Sein Einsatz beeindruckte mich tief); \"子供の一言に、はっとさせられました\" (Die Bemerkung eines Kindes ließ mich aufhorchen). Der Auslöser steht mit に oder には. Lernende bleiben oft bei \"考えさせました\" (ich ließ jemanden nachdenken) stehen, was den Sinn umkehrt.",
+  "mw": [
+   "考えさせました ist das einfache Kausativ, 'ich ließ jemanden nachdenken'; um zu sagen, dass du zum Nachdenken gebracht wurdest, füge られ hinzu: 考えさせられました.",
+   "Das kurze Passiv von 驚く ist 驚かされる; 驚かさられる mischt lange und kurze Form und ist kein echtes Wort.",
+   "感心させます hieße, dass du jemanden beeindruckst; für dein eigenes, durch die Großmutter geweckte Gefühl nimm 感心させられます."
+  ],
+  "ow": {
+   "させたいです": "させたいです heißt 'jemanden etwas tun lassen wollen', ein Wunsch ohne Passivgefühl; 痛感___ muss hier sagen, dass man es zu spüren bekam.",
+   "させてあげます": "させてあげます heißt 'jemandem als Gefallen erlauben', was mit der eigenen Reaktion nichts zu tun hat; 感心___ braucht させられます.",
+   "させました": "させました ist das aktive Kausativ, 'jemanden etwas tun lassen'; der Satz handelt davon, dass der Sprecher bewegt wird, also braucht er させられました.",
+   "させます": "させます ist das aktive Kausativ 'lässt tun'; die Lebensweise der Großmutter bewegt mich, daher braucht es 感心させられます.",
+   "させれました": "させれました ist eine fehlerhafte Form, die させ und れ verschmilzt; das korrekte Kausativ-Passiv ist させられました wie in 考えさせられました.",
+   "させれる": "させれる fehlt das ら von させられる und ist keine gültige Form; 子供の一言に、はっと___ braucht させられる.",
+   "さられました": "さられました verstümmelt die Endung; das kurze Passiv von 驚く ist 驚かされました, die lange Form させられました, nie さられました.",
+   "さられる": "さられる ist keine echte Form; für はっとする ist das richtige Kausativ-Passiv はっとさせられる im Satz über die Bemerkung des Kindes.",
+   "してあげました": "してあげました heißt 'als Gefallen für jemanden getan'; es hat nichts vom Bewegtsein, daher braucht 痛感___ させられました.",
+   "してあげます": "してあげます heißt 'für jemanden etwas tun' und beschreibt nicht das eigene Gefühl; 感心___ braucht stattdessen させられます.",
+   "しました": "しました ist die einfache aktive Vergangenheit, 'tat'; 自分の甘さに気づか___ verlangt das Passiv され, um zu sagen, dass die Bemerkung mir die Augen öffnete.",
+   "しれました": "しれました ist kein Passiv von 驚く; nach 驚か muss die Passivendung されました stehen, also 驚かされました für 'überrascht werden'.",
+   "せさました": "せさました vertauscht せ und さ und ist kein Wort; nach 驚か lautet die richtige Form されました, 'ich wurde überrascht'.",
+   "せてあげました": "せてあげました heißt 'jemandem als Gefallen erlauben' und hat mit dem Erkennen nichts zu tun; nötig ist 気づかされました.",
+   "ませんでした": "ませんでした ist eine bloße verneinte Vergangenheit ohne Verb, daher kann 気づか___ sie nicht annehmen; der Satz sagt, dass die Bemerkung mir etwas bewusst machte.",
+   "られさせました": "られさせました kehrt die Reihenfolge um; das Kausativ-Passiv ist させられました mit させ vor られ wie in 考えさせられました.",
+   "られさせる": "られさせる kehrt させられる um; richtig ist させ, dann られ, also braucht はっと___ことがあります させられる."
+  }
  },
  "keigo-mixed": {
   "t": "Doppelte Ehrformen vermeiden",
-  "x": "Zwei Ehrformen an einem Verb sind ein häufiger Fehler: おっしゃられる setzt られる auf おっしゃる, お帰りになられる setzt られる auf お帰りになる. Eine Ehrform genügt und klingt natürlicher. Auch keine Bescheidenheitsverben für eine respektierte Person. \"社長がそうおっしゃいました\" (Der Firmenchef hat das gesagt). \"先生はもうお帰りになりました\" (Der Lehrer ist schon nach Hause gegangen). Feste Wendungen wie お召し上がりください sind Ausnahmen, doch im Zweifel nur eine Form verwenden."
+  "x": "Zwei Ehrformen an einem Verb zu stapeln ist ein häufiger Fehler: \"おっしゃられる\" stapelt られる auf おっしゃる, und \"お帰りになられる\" stapelt られる auf お帰りになる. Eine Ehrform genügt und klingt natürlicher. Meide auch bescheidene Verben für eine zu ehrende Person. \"社長がそうおっしゃいました\" (Der Präsident hat das gesagt); \"先生はもうお帰りになりました\" (Der Lehrer ist schon nach Hause gegangen). Nutze お〜になる oder ein Sonderverb wie \"召し上がる\" (essen) und \"ご覧になる\" (sehen). Feste Wendungen wie \"お召し上がりください\" sind akzeptierte Ausnahmen; im Zweifel nimm nur eine Form.",
+  "mw": [
+   "おっしゃる ist bereits ehrend, daher entsteht durch Hinzufügen von られる eine doppelte Ehrform; die saubere Form ist おっしゃいました.",
+   "お帰りになる ist bereits ehrend, und das Hinzufügen von られる ist überflüssig; お帰りになりました genügt für einen zu ehrenden Kunden.",
+   "ご覧になる ist für sich vollständig, daher häuft ご覧になられる eine zweite Ehrform an; ご覧になりましたか ist korrekt."
+  ],
+  "ow": {
+   "いたしました": "いたしました ist bescheiden (いたす) und beschreibt deine eigene Handlung; der Weggang des Kunden braucht das ehrende お帰りになりました.",
+   "いただいて": "いただいて ist bescheiden und heißt 'empfangen'; dem Lehrer zu sagen, er solle essen, braucht das ehrende 召し上がって, kein bescheidenes Verb.",
+   "おられになって": "おられになって mischt fälschlich おる (bescheiden oder schlicht) mit になる; für einen Kunden am Schalter ist いらっしゃって das übliche Ehrverb.",
+   "お召し上がられて": "お召し上がられて stapelt お〜られる auf das bereits ehrende 召し上がる, eine doppelte Ehrform; 召し上がってください genügt hier.",
+   "ご覧され": "ご覧され ist keine korrekte Form; ご覧 verbindet sich mit なる, daher ist ご覧になりましたか richtig, um zu fragen, ob der Manager es gesehen hat.",
+   "ご覧になられ": "ご覧になられ fügt ご覧になる られる hinzu, eine doppelte Ehrform; in ご覧___になりましたか will die Lücke nur ご覧.",
+   "しました": "しました ist die schlichte Höflichkeitsform für deine eigene Handlung und zeigt keinen Respekt; お帰りに___ braucht なりました, um den Kunden zu ehren.",
+   "伺いました": "伺いました ist bescheiden, 'ich besuchte/fragte'; der Präsident, der über seine eigenen Worte spricht, braucht das ehrende おっしゃいました.",
+   "伺って": "伺って ist bescheiden, 'besuchend', und kann einen am Schalter wartenden Kunden nicht beschreiben; verwende das ehrende いらっしゃって.",
+   "参られて": "参られて ist ein bescheidenes 参る mit られる und ist falsch für die Beschreibung eines Kunden; いらっしゃって ist hier das zu verwendende Ehrverb.",
+   "参りました": "参りました ist bescheiden, 'ich kam/ging', für die eigene Bewegung gebraucht; es kann nicht beschreiben, dass der Kunde nach Hause geht, was なりました braucht.",
+   "召し上がられまして": "召し上がられまして ist eine doppelte Ehrform (召し上がる plus られる); einfach 召し上がって ください ist die natürliche Bitte.",
+   "拝見": "拝見 ist bescheiden, 'sehen', und kann nicht für den Manager verwendet werden; ご覧になりましたか braucht ご覧 in der Lücke.",
+   "申しました": "申しました ist bescheiden und wird für die eigene Rede verwendet; der Präsident sagte es, daher ist das ehrende おっしゃいました nötig.",
+   "申し上げました": "申し上げました ist bescheiden, 'ich sagte demütig', für die eigenen Worte an einen Vorgesetzten; es ist falsch, wenn der Präsident der Sprecher ist.",
+   "考えて": "考えて ist eine て-Form und kann sich nicht mit お___になりました verbinden; das お〜になる-Muster braucht den bloßen Stamm お考えになりました.",
+   "考えられ": "考えられ ist der Passivstamm und ergibt お考えられになりました, eine doppelte Form; das Muster will den schlichten Stamm 考え.",
+   "考える": "考える ist die Grundform, die nicht in お___になりました stehen kann; das Ehrmuster braucht den Stamm お考えになりました."
+  }
  },
  "keigo-business-calls": {
   "t": "Keigo am Telefon und bei Besuchen",
-  "x": "Gegenüber Firmenfremden nennt man eigene Kollegen ohne Ehrform, selbst den Chef: 田中はただいま外出しております. Für die eigene Seite gelten Bescheidenheitsformen: 申し伝える, 伺う, おる. Wichtige Wendungen sind 席を外しております, 少々お待ちください und 折り返しお電話いたします. \"あいにく田中はただいま外出しております\" (Leider ist Tanaka gerade außer Haus). \"戻りましたら、折り返しお電話するよう申し伝えます\" (Sobald er zurück ist, richte ich ihm aus, Sie zurückzurufen)."
+  "x": "Wenn du mit jemandem außerhalb der Firma sprichst, zählen deine eigenen Kollegen, sogar dein Chef, als 'innen'; verwende für sie also bescheidene Formen und lasse Ehrerbietung weg: \"山田はただいま席を外しております\" (Yamada ist gerade nicht am Platz). Nutze \"おります\", \"申し伝える\" und \"伺う\" für deine Seite und ehrende Verben wie \"おっしゃる\" nur für den Anrufer: \"もう一度おっしゃっていただけますか\" (Könnten Sie das bitte noch einmal sagen?). Häufige Fehler sind \"いらっしゃいます\" für das eigene Personal oder \"申す\" für den Anrufer. Schlichtes \"います\" ist korrekt, aber hier zu salopp.",
+  "mw": [
+   "いらっしゃる erhöht die beschriebene Person, daher ist es bei einem Außenanruf für den eigenen Kollegen ein schwerer Fehler; verwende おります.",
+   "いらっしゃる ist ehrend und beschreibt die andere Seite, doch du bist es, der zu Besuch kommt, daher ist das bescheidene Verb 伺う nötig.",
+   "申す ist bescheiden und erniedrigt den Sprecher, daher kann es nicht für den Anrufer verwendet werden; das ehrende おっしゃる ist richtig."
+  ],
+  "ow": {
+   "いらっしゃいます": "Es ist ehrend und würde deinen eigenen Kollegen (oder dich selbst) gegenüber einem externen Anrufer erhöhen; in diesen Lückensätzen braucht der Sprecher eine bescheidene Form, nicht diese.",
+   "いらっしゃって": "Dies ist die ehrende te-Form von いらっしゃる, für die andere Person verwendet; um nach dem Namen des Anrufers zu fragen, braucht es das bescheidene 伺って, daher passt es hier nicht.",
+   "おいでです": "おいでです ist ehrend und beschreibt den Zustand eines anderen; Sato ist ein Kollege des Sprechers bei einem Außenanruf, daher ist das bescheidene おります nötig.",
+   "おいでになります": "おいでになる ist ein Ehrausdruck, der Yamada vor einem Außenstehenden erhöhen würde; das bescheidene おります ist nötig, um zu sagen, dass Yamada abwesend ist oder dass du zu Besuch kommst.",
+   "おっしゃいます": "おっしゃる ist ehrend und gilt für die Worte des Anrufers; hier gibt der Sprecher eine Nachricht weiter, daher ist stattdessen das bescheidene 申し伝えます richtig.",
+   "お伝えになります": "お〜になる ist ehrend und würde die eigene Handlung des Sprechers, die Nachricht weiterzugeben, erhöhen; das bescheidene 申し伝えます passt zu diesem Anruf.",
+   "お越しになります": "お越しになる ist ehrend für den Besuch der Gegenseite; der Sprecher ist derjenige, der zum Büro des Kunden geht, daher ist das bescheidene 伺います nötig.",
+   "ご覧になって": "ご覧になる ist ehrend für 'sehen' und kann nicht 'fragen' bedeuten; um nach dem Namen des Anrufers zu fragen, braucht der Sprecher das bescheidene 伺って.",
+   "なさいます": "なさる ist das Ehrverb von する und würde Yamada oder Sato erhöhen; bei einem Außenanruf ist die bescheidene Endung おります korrekt.",
+   "伝えなさいます": "伝えなさる ist ehrend und würde die eigene Handlung des Sprechers erhöhen, die Nachricht weiterzugeben; das bescheidene 申し伝えます ist korrekt.",
+   "伺っていただけ": "伺う ist bescheiden, daher kann es nicht beschreiben, was der Anrufer tut; du bittest den Anrufer zu sprechen, was das ehrende おっしゃって braucht.",
+   "参っていただけ": "参る ist bescheiden und heißt gehen oder kommen; es kann nicht für die Handlung des Anrufers verwendet werden, etwas noch einmal zu sagen, daher passt es nicht.",
+   "召し上がって": "召し上がる ist das Ehrverb für essen oder trinken und hat daher beim Erfragen des Anrufernamens die falsche Bedeutung; 伺って ist korrekt.",
+   "申していただけ": "申す ist bescheiden, daher erniedrigt die Bitte an den Anrufer, zu 申す, ihn; für die Rede des Anrufers ist das ehrende おっしゃる nötig."
+  }
  },
  "sonkei-adjective": {
   "t": "お und ご bei Adjektiven und Nomen",
-  "x": "Um Respekt vor Zustand oder Besitz anderer zu zeigen, setzt man お vor die meisten japanischen Wörter (お忙しい, お元気, お名前) und ご vor die meisten sinojapanischen (ご多忙, ご意見, ご家族). Das gilt für das Gegenüber, nicht für einen selbst. \"先生はいつもお忙しそうですね\" (Sie scheinen immer sehr beschäftigt zu sein). \"ご親切に教えていただき、ありがとうございました\" (Vielen Dank für Ihre freundliche Auskunft). Einige Wörter sind Ausnahmen, daher die häufigen Paare als feste Formen lernen."
+  "x": "Um Respekt vor dem Zustand oder Besitz einer anderen Person zu zeigen, setzt man vor die meisten japanischen Wörter お und vor die meisten sinojapanischen Wörter ご. \"お忙しい中、ご出席いただき\" (Danke für Ihr Kommen trotz Ihres Termindrucks) zeigt beides: お忙しい ist ein Adjektiv und ご出席 ein Nomen. Weitere Paare: \"お優しい方\" (ein freundlicher Mensch), \"ご多忙\" (sehr beschäftigt), \"ご結婚\" (Heirat). Nur für die Gegenseite verwenden, nie für sich selbst: \"私のご都合\" ist falsch. Das Adjektiv behält seine normale Endung, daher bleibt \"お忙しい\" vor 中 einfach.",
+  "mw": [
+   "ご steht bei sinojapanischen Wörtern, aber 忙しい ist ein einheimisch japanisches Adjektiv und nimmt daher お; die Standardform ist お忙しい.",
+   "多忙 ist ein sinojapanisches Wort und nimmt daher ご, nicht お; die feste Standardform für einen vollen Terminkalender ist ご多忙.",
+   "お und ご zeigen Respekt vor anderen, daher ist ein ご vor der eigenen Gelegenheit falsch; sprich über die eigene Seite ohne ehrendes Präfix."
+  ],
+  "ow": {
+   "お": "お ist das Präfix für einheimisch japanische Wörter, aber 多忙 und 都合 sind sinojapanische Wörter, die ご nehmen, daher passt お in die Lücken dieser beiden Sätze nicht.",
+   "が": "が ist eine Subjektpartikel und kann nicht dort stehen, wo ein Respektpräfix nötig ist; ご多忙 und 先生のご都合 brauchen das Präfix ご vor dem Nomen.",
+   "に": "に ist eine Partikel für Ort oder Ziel und kann nicht vor 多忙 oder 都合 treten, um eine Ehrform zu bilden, daher scheitert es in beiden Lücken.",
+   "を": "を markiert ein Objekt, aber vor 多忙 oder 都合 steht kein Verb; die Lücke braucht das Präfix ご, daher macht eine Partikel den Satz ungrammatisch.",
+   "優しく": "優しく ist die Adverbform und kann das Nomen 方 nicht bestimmen; der Satz braucht die einfache Form 優しい, damit お優しい方 natürlich klingt.",
+   "優しくて": "優しくて ist eine Verbindungsform und lässt 方 in der Luft hängen; um das Nomen direkt zu bestimmen, braucht der Satz die Grundform 優しい.",
+   "優しさ": "優しさ ist ein Nomen mit der Bedeutung Freundlichkeit, daher ist お優しさ方 nicht grammatisch; der Satz braucht das Adjektiv 優しい, um die Person zu beschreiben.",
+   "忙しく": "忙しく ist die Adverbform, aber da das Nomen 中 folgt, braucht man die einfache Form 忙しい; お忙しく中 ist kein Standardjapanisch.",
+   "忙しくて": "忙しくて ist eine Verbindungsform und kann nicht vor dem Nomen 中 stehen; der Satz braucht die Grundform 忙しい, um お忙しい中 zu bilden.",
+   "忙しさ": "忙しさ ist ein Nomen mit der Bedeutung Geschäftigkeit, und お忙しさ中 ist keine natürliche Wendung; der feste Ausdruck nimmt die Adjektivform お忙しい中.",
+   "結婚し": "結婚し ist eine Stammform und kann nicht als Nomen auf ご folgen; der feste Ausdruck ご結婚 verwendet das bloße Nomen 結婚 vor は.",
+   "結婚して": "結婚して ist eine Verb-te-Form, daher ist ご結婚しては kein natürlicher Glückwunsch; die Lücke braucht das bloße Nomen 結婚 nach ご.",
+   "結婚する": "結婚する ist ein Verb in Grundform, und ご結婚するは ist ungrammatisch; das ehrende ご tritt nur an das Nomen 結婚.",
+   "若く": "若く ist die Adverbform und kann den Satz vor ですね nicht beenden; die Lücke braucht das einfache Adjektiv 若い, um お若いですね zu bilden.",
+   "若くて": "若くて ist eine te-Form, nach der ein Satzteil folgen müsste; vor ですね braucht der Satz das einfache Adjektiv 若い und ergibt お若いですね.",
+   "若さ": "若さ ist ein Nomen, und お若さですね bedeutet nicht, dass man jung aussieht; das natürliche Kompliment verwendet das Adjektiv お若い mit ですね."
+  }
  },
  "written-style-na": {
   "t": "Schriftsprache: ごとし und なり",
-  "x": "ごとし ist eine klassische Art, wie zu sagen: ごとく vor einem Verb, ごとき vor einem Nomen, ごとし am Satzende. なり in なり〜なり zählt Möglichkeiten auf: A oder B oder Ähnliches. Beides ist schriftlich und förmlich, oft in Sprichwörtern und Reden. \"光陰矢のごとし\" (Die Zeit fliegt wie ein Pfeil). \"彼は風のごとく走り去りました\" (Er rannte davon wie der Wind). \"電話なり手紙なりで連絡してください\" (Bitte melden Sie sich per Telefon, Brief oder auf ähnlichem Weg)."
+  "x": "\"ごとし\" ist eine klassische Art, 'wie' oder 'als' zu sagen, zu finden in Sprichwörtern und Reden. Es ändert seine Form: \"ごとく\" vor einem Verb, \"ごとき\" vor einem Nomen und \"ごとし\" am Satzende. \"彼は風のごとく走り去りました\" (Er rannte wie der Wind davon) verwendet ごとく; \"夢のごとき出来事\" (ein Ereignis wie ein Traum) verwendet ごとき. Ein weiteres Muster ist \"なり〜なり\", das 'A oder B oder Ähnliches' bedeutet: \"電話なり手紙なりで連絡してください\" (Bitte melden Sie sich per Telefon, Brief oder Ähnlichem). Lernende verwechseln oft die Formen oder schreiben なら statt なり. Vergleiche das alltägliche \"ように\" und \"ような\".",
+  "mw": [
+   "ごとし beendet nur einen Satz; vor dem Nomen 出来事 ist die attributive Form ごとき nötig.",
+   "Vor einem Verb wie 走り去る braucht man das adverbiale ごとく; ごとき tritt nur an Nomen und kann kein Verb bestimmen.",
+   "In diesem Muster wird なり nach jeder Wahlmöglichkeit wiederholt; なら ist ein Konditional und zählt keine Alternativen auf, daher nimmt man なり〜なり."
+  ],
+  "ow": {
+   "が": "が markiert ein Subjekt und kann ごと nicht folgen; der Satz braucht die Adverbendung く vor 振る舞った, um ごとく zu bilden, daher ist が hier ungrammatisch.",
+   "き": "ごとき ist die attributive Form, der ein Nomen folgen muss, aber 振る舞った ist hier ein Verb, daher ist das adverbiale ごとく nötig.",
+   "ごとき": "ごとき ist die Form vor einem Nomen; im Pfeil-Satz folgt ein Verb 過ぎ去る, daher ist das adverbiale ごとく nötig, und ごとき ist nur im Traum-Satz richtig.",
+   "ごとく": "ごとく bestimmt ein Verb, aber der Traum-Satz geht mit dem Nomen 出来事 weiter, das ごとき braucht; ごとく passte nur vor ein Verb wie 過ぎ去る.",
+   "ごとし": "ごとし ist die Satzschlussform und kann daher nicht mitten im Satz vor 過ぎ去る oder 出来事 stehen; diese Sätze brauchen ごとく bzw. ごとき.",
+   "ごとに": "ごとに bedeutet jeder oder jedes Mal, wie in 日ごとに, und ändert damit die Bedeutung eines Vergleichs; es kann nicht ausdrücken, dass die Zeit wie ein Pfeil oder ein Traum verfliegt.",
+   "し": "し ergäbe ごとし, die Satzschlussform, der das Verb 振る舞った nicht folgen kann; die Adverbendung く ist nötig.",
+   "ず": "ず ist die klassische Verneinungsendung und ergibt ごとず, was kein Wort ist; der Vergleich vor einem Verb braucht ごとく mit der Endung く.",
+   "だの": "だの zählt umgangssprachlich Beispiele auf (AだのBだの) und passt nicht zu 大 und 小 in der festen Wendung 大なり小なり, die なり braucht.",
+   "で": "で markiert Mittel oder Ursache, aber die feste Wendung hier ist による, daher ist 理由でよる ungrammatisch; vor よる ist die Partikel に nötig.",
+   "とか": "とか ist eine umgangssprachliche Aufzählungspartikel und bildet nicht die feste Wendung 大なり小なり; der Schriftstil braucht なり nach 大 und 小.",
+   "なら": "なら ist ein Konditional mit der Bedeutung 'wenn' und kann in 電話なら手紙なり keine Alternativen aufzählen; das gepaarte Muster なり〜なり braucht hier なり.",
+   "ならば": "ならば ist ein formeller Konditional mit der Bedeutung 'wenn' und bietet keine Wahl zwischen Telefon und Brief; der Satz braucht なり vor 手紙なり.",
+   "なる": "なる bedeutet 'werden', daher ergibt 電話なる手紙なり als Liste von Möglichkeiten keinen Sinn; der Satz braucht die Partikel なり.",
+   "やら": "やら zählt ebenfalls Dinge auf, wie in AやらBやら, wird aber in der festen Wendung 大なり小なり nicht verwendet, daher passt es nicht in diese Lücke.",
+   "を": "を markiert ein direktes Objekt, aber das Verb よる nimmt kein を, daher ist 理由をよる ungrammatisch; die Ursache wird mit に markiert."
+  }
  },
  "noun-clause-kotogara": {
   "t": "こと und もの unterscheiden",
-  "x": "Beide machen einen Satz zum Nomen, doch こと bezeichnet ein Ereignis, eine Tatsache oder Handlung (読むこと, 大切なこと), もの ein konkretes Ding oder steht in festen Mustern. Vergangenheit ＋ものだ erinnert wehmütig an eine frühere Gewohnheit; Wörterbuchform ＋ものだ nennt, was natürlich oder zu erwarten ist. \"私の夢は世界中を旅することです\" (Mein Traum ist es, um die Welt zu reisen). \"子供のころは、よくこの川で泳いだものです\" (Als Kind bin ich oft in diesem Fluss geschwommen). Fähigkeiten und Erfahrungen nehmen こと: ことができる, ことがある."
+  "x": "Sowohl \"こと\" als auch \"もの\" machen einen Satz zum Nomen. \"こと\" benennt eine Handlung, Tatsache oder ein Ereignis: \"写真を撮ることです\" (Es ist das Fotografieren), und es steht auch in \"ことができる\" und \"ことがある\". \"もの\" nach einem Verb in der Vergangenheit erinnert nostalgisch an eine Gewohnheit: \"よく遊んだものです\" (Ich habe oft gespielt), nach einem Verb in Grundform nennt es eine allgemeine Wahrheit: \"人は失敗するものだ\" (Menschen machen eben Fehler). Typischer Fehler: \"こと\" für Nostalgie, \"もの\" für bloßes Tun. Nach Wahrnehmungsverben ersetzt \"の\" beide, wie in \"歌うのを聞く\".",
+  "mw": [
+   "Ein Hobby ist eine Tätigkeit, daher muss der Nominalisierer こと sein; もの ließe es wie einen konkreten Gegenstand klingen.",
+   "Die Erinnerung an eine Kindheitsgewohnheit braucht Vergangenheitsverb plus ものだ; こと benennt nur eine Handlung und hat keine Nostalgie.",
+   "Eine allgemeine Wahrheit über Menschen wird mit Verb in Grundform plus ものだ ausgedrückt; こと würde nur die Handlung des Scheiterns benennen."
+  ],
+  "ow": {
+   "から": "から bedeutet 'von' oder 'weil' und kann keinen Satz nominalisieren, daher passt es in keinen der Lückensätze, z. B. würde 撮るからです kein Hobby bedeuten.",
+   "こと": "こと benennt eine Handlung oder Tatsache und passt daher in den Hobby- und den Zuhör-Satz; in den Sätzen über die Kindheitsgewohnheit und 'jeder macht Fehler' fehlt der nostalgische oder allgemeingültige Sinn, den もの trägt.",
+   "ため": "ため bedeutet 'um ... willen' oder 'weil'; es kann keinen Nominalsatz bilden, daher ergibt 'wichtig ist, nicht aufzugeben' mit ないため den falschen Sinn.",
+   "ところ": "ところ bezeichnet einen Ort oder den Moment einer Handlung; es kann kein Hobby, keine vergangene Gewohnheit und keine allgemeine Wahrheit ausdrücken und scheitert daher im Hobby- und Kindheitssatz.",
+   "に": "に ist eine Partikel für Ort, Zeit oder Ziel; im Satz, in dem man ihn singen hört, braucht das Verb 聞く nach 歌うの die Objektpartikel を, daher ist に dort falsch.",
+   "ばかり": "ばかり bedeutet 'nur' oder 'gerade eben'; nach 聞く würde es nur Zuhören sagen, was 'anderen zuzuhören ist wichtig' bricht und den Satz nicht nominalisiert.",
+   "へ": "へ markiert eine Bewegungsrichtung; nach 歌うの nimmt das Verb 聞く ein Objekt, daher kann へ beide im Satz 'ihn singen hören' nicht verbinden.",
+   "ほど": "ほど bedeutet 'in dem Maße wie'; es fügt einen Grad hinzu und kann nicht nominalisieren, daher hieße 撮るほどです 'bis zum Grad des Fotografierens', nicht ein Hobby.",
+   "まで": "まで bedeutet 'bis' oder 'sogar'; nach 聞く hieße es 'sogar zuhören', was keinen Nominalsatz bildet und den Satz bricht.",
+   "もの": "もの passt in die Sätze über die Kindheitsgewohnheit und die allgemeine Wahrheit; im Hobby-, Zuhör- und 'worauf es ankommt'-Satz benennt der Satz eine Handlung, daher klänge もの fälschlich wie ein konkreter Gegenstand."
+  }
  },
  "ni-sasete": {
   "t": "Abschwächen und Betonen in Diskussionen",
-  "x": "In förmlichen Diskussionen schwächt man Aussagen oft ab: と考えられます, と言えるでしょう, 断言はできませんが. Zur Betonung dienen starke Rahmen wie と言っても過言ではない (es ist nicht übertrieben zu sagen). Beides ausgewogen einsetzen, um vorsichtig und doch klar zu wirken. \"この結果は偶然とは言い切れないと思います\" (Ich glaube nicht, dass man dieses Ergebnis bloßen Zufall nennen kann). \"これは歴史的な発見と言っても過言ではありません\" (Es ist nicht übertrieben, dies eine historische Entdeckung zu nennen)."
+  "x": "Formelles Japanisch schwächt Aussagen ab und betont dann Kernpunkte. Zum Abschwächen dienen \"断言はできませんが\" (Ich kann es nicht sicher sagen, aber ...), \"と考えられます\" (es wird angenommen, dass ...) oder \"と言えるでしょう\" (man kann sagen, dass ...). Zur Betonung dient \"と言っても過言ではありません\" (es ist nicht übertrieben zu sagen), wobei \"も\" Pflicht ist und \"過言\" Übertreibung heißt. Eine starke Gleichsetzung wie \"これこそ…にほかならない\" (das ist nichts anderes als ...) nimmt \"に\" vor \"ほかならない\". Das Zugeständnis koppelt \"ではある\" mit \"が\", wie in \"便利ではあるが\" (es ist praktisch, aber). \"過言\" nicht mit \"方言\" (Dialekt) verwechseln.",
+  "mw": [
+   "Das も in と言っても ist Pflicht; ohne es geht das Zugeständnis verloren und die feste Wendung 'keine Übertreibung' zerbricht.",
+   "過言 bedeutet Übertreibung, 無言 dagegen Schweigen; verwechselt man beide, ändert sich die Bedeutung völlig.",
+   "ほかならない braucht davor に; を markiert ein Objekt und kann das Nomen nicht mit dieser festen Wendung verbinden."
+  ],
+  "ow": {
+   "が": "が ist im Satz 'praktisch, aber' richtig, ersetzt aber im Satz 言って___過言 das nötige も; daher ist 言ってが過言ではありません ungrammatisch.",
+   "て": "て kann der Potentialform 言え vor でしょう nicht folgen; 言えてでしょう ist keine gültige Abschwächung, nur die einfache Form 言える verbindet sich mit でしょう.",
+   "で": "で markiert Mittel oder Ort; vor ほかならない braucht das feste Muster に, daher ist ものでほかならない keine echte Wendung.",
+   "に": "に ist vor ほかならない nötig, aber im Satz 言って___過言 ist 言ってに ungrammatisch, weil das Zugeständnis も verlangt.",
+   "にして": "にして bedeutet 'als' oder 'schon bei'; es kann die zwei Satzteile von 'praktisch, aber' nicht verbinden, denn dafür braucht es das Gegensatz-が.",
+   "にも": "にも bedeutet 'auch bei' oder 'sogar zu'; es kann nach ではある keinen Gegensatz ausdrücken, daher ist 便利ではあるにも keine natürliche Art, 'aber' zu sagen.",
+   "のを": "のを nominalisiert und markiert ein Objekt; nach ではある kann es nicht den Sinn von 'aber' geben, daher stünde der Satz über Probleme nicht mehr im Gegensatz.",
+   "ば": "ば bildet einen Konditional; 言えばでしょう ist ungrammatisch, weil でしょう zum Abschwächen die einfache Form 言える braucht.",
+   "へ": "へ markiert eine Bewegungsrichtung und kann das Nomen daher nicht mit ほかならない verbinden, das in 'nichts anderes als das, was ich gesucht habe' に braucht.",
+   "まして": "まして ist eine merkwürdige Fortsetzungsform von ます; vor が braucht die Abschwächung die Verneinung ません, daher sagt できましてが nicht 'ich kann es nicht sicher sagen'.",
+   "ますれ": "ますれ ist der Stamm des seltenen Konditionals ますれば und kann nicht vor が stehen, daher ist できますれが keine gültige höfliche Verneinung.",
+   "ませる": "ませる ist hier keine höfliche Form; die Abschwächung braucht ません, daher ist できませるが ungrammatisch und sagt nicht 'ich kann es nicht sicher sagen'.",
+   "よ": "よ ist eine Satzschlusspartikel; nach 言え und vor でしょう ist sie fehl am Platz, daher ist 言えよでしょう nicht grammatisch, anders als die einfache Form 言える.",
+   "を": "を markiert ein direktes Objekt; weder 言ってを過言 noch ものをほかならない ist grammatisch, denn der erste Satz braucht も und der zweite に.",
+   "伝言": "伝言 bedeutet eine mündliche Nachricht; 言っても伝言ではない heißt nicht 'keine Übertreibung', weil die feste Wendung 過言 verlangt.",
+   "方言": "方言 bedeutet Dialekt; 言っても方言ではない sagt 'es ist kein Dialekt' und verfehlt damit den Sinn 'keine Übertreibung', der 過言 braucht.",
+   "無言": "無言 bedeutet Schweigen; 天才と言っても無言ではない ergibt als Aussage über ein Genie keinen Sinn, weil die feste Wendung 過言 verlangt."
+  }
  },
  "dialects-kansai": {
   "t": "Grundlagen des Kansai-Dialekts",
-  "x": "Der Kansai-Dialekt aus Osaka und Kyoto hat eigene häufige Formen: あかん (geht nicht), ほんま (wirklich), おおきに (danke), や statt だ und へん für die Verneinung ない, wie in 行かへん. In Kyoto dient はる als leichte Ehrform: 先生が来はる. Man hört sie im Fernsehen und in Comedy, daher hilft es, sie zu erkennen. \"ほんまにおおきに\" (Vielen, vielen Dank). \"今日は雨やから、行かへんわ\" (Heute regnet es, also gehe ich nicht)."
+  "x": "Kansai-ben, gesprochen um Osaka und Kyoto, hört man oft im Fernsehen. Wichtige Formen: \"あかん\" (nicht gut), wie in \"それはあかんで\" (Das geht nicht), \"ほんま\" (wirklich) und \"ほんまに\" (wahrhaftig), \"おおきに\" (danke), \"めっちゃ\" (sehr, wie in \"めっちゃうまい\") und \"へん\" für die Verneinung, wie in \"行かへん\" (ich gehe nicht). Endungen wie \"で\" und \"わ\" betonen. Verwechsle \"おおきに\" (danke) nicht mit \"ほんまに\" (wirklich), und benutze \"全然\" oder \"あまり\" nicht in einer bejahten Aussage. Erkenne diese Formen, aber sprich in formellen Situationen oder mit Fremden Standardjapanisch.",
+  "mw": [
+   "へん ist die lockere Kansai-Verneinung und lässt sich nicht mit dem höflichen です verbinden; die höfliche Standardverneinung ist ません.",
+   "おおきに heißt danke, ほんまに dagegen wirklich; wer beide mischt, bekommt für das Wort 'wirklich' die falsche Bedeutung.",
+   "全然 und ähnliche Wörter gehen mit Verneinung; ein bejahter Satz über köstliches Essen braucht とても oder めっちゃ."
+  ],
+  "ow": {
+   "あかん": "あかん bedeutet 'nicht gut' oder 'darf nicht'; es passt zur Warnung 'Fass das nicht an', ergibt aber in den Sätzen über echt lecker, Gehen oder Nichtgehen und das Wort für 'wirklich' die falsche Bedeutung.",
+   "あまり": "あまり heißt 'nicht sehr' und braucht ein verneintes Verb; in 'Das Takoyaki ist wirklich lecker' widerspricht es der positiven Aussage und kann めっちゃ nicht ersetzen.",
+   "ええ": "ええ heißt 'gut' oder 'in Ordnung'; im Warnsatz würde 触ったらええで 'Anfassen ist in Ordnung' sagen, das Gegenteil, und es kann nach 行か keine Verneinung bilden.",
+   "おおきに": "おおきに heißt danke; es passt nur in den Ladensatz, und in den Sätzen über 'wirklich lecker' oder das Wort für 'wirklich' ergibt es eine falsche Bedeutung.",
+   "しんどい": "しんどい heißt 'müde' oder 'anstrengend'; als Kansai-Wort für 'wirklich' ist es falsch, da dieses Wort ほんまに ist und 'müde' nicht in den Satz passt.",
+   "ちっとも": "ちっとも heißt 'überhaupt nicht' und braucht eine Verneinung; im positiven Takoyaki-Satz widerspricht es うまい und taugt nicht als Verstärker.",
+   "ちゃう": "ちゃう heißt 'ist anders' oder 'nein'; es ist nicht das Wort für 'danke' im Ladensatz, das ist おおきに.",
+   "とても": "とても ist Standardjapanisch für 'sehr', doch der Satz braucht eine Kansai-Form, und 'とてもにおいしい' ist falsch, weil とても vor おいしい kein に nimmt.",
+   "なんでや": "なんでや heißt 'warum?'; ein Verkäufer würde es nicht sagen, um Dank auszudrücken, daher scheitert es im Satz, der 'danke' bedeuten soll.",
+   "ねん": "ねん ist eine Kansai-Satzendung mit erklärendem Ton; nach 行か kann es die Verneinung nicht bilden, die へん braucht, wie in 行かへん.",
+   "ほんま": "ほんま heißt 'wirklich' und passt in den Satz über das Lecker-Sein; in der Warnung, im Satz über Gehen oder Nichtgehen und im Satz über das Wort für 'wirklich' ist es falsch, da das zitierte Wort die Form ほんまに braucht.",
+   "めっちゃ": "めっちゃ heißt 'sehr' und passt in den Takoyaki-Satz; vor に wie in 'これ、___においしいわ' ist es falsch, da めっちゃ direkt ohne に steht.",
+   "やで": "やで ist eine betonende Satzendung; nach 行か kann sie keine Verneinung bilden, daher ist 行かやで ungrammatisch.",
+   "全然": "全然 steht normalerweise mit Verneinung; in den positiven Sätzen 'wirklich lecker' und 'wirklich schmackhaft' kollidiert es und klingt falsch.",
+   "決して": "決して heißt 'niemals' und braucht eine Verneinung; im Takoyaki-Satz widerspricht es うまい und kann kein positiver Verstärker sein."
+  }
  },
  "idioms-yojijukugo": {
   "t": "Vier-Zeichen-Redewendungen",
-  "x": "四字熟語 sind Redewendungen aus vier Kanji, die eine ganze Idee in ein Wort packen. Häufig sind 一石二鳥 (zwei Fliegen mit einer Klappe), 十人十色 (jeder ist anders), 自業自得 (selbst schuld), 一期一会 (eine einmalige Begegnung) und 異口同音 (alle sagen dasselbe). Man verwendet sie wie Nomen, oft mit です oder に. \"人の好みは十人十色です\" (Geschmäcker sind verschieden). \"この出会いを一期一会と思って大切にしています\" (Ich schätze diese Begegnung als einmalige Gelegenheit)."
+  "x": "四字熟語 sind Idiome aus vier Kanji, die einen ganzen Gedanken in einem Kompositum bündeln. Häufig sind \"一石二鳥\" (zwei Fliegen mit einer Klappe), \"十人十色\" (jeder ist anders), \"自業自得\" (wie man sich bettet, so liegt man), \"一期一会\" (eine einmalige Begegnung im Leben) und \"異口同音\" (alle sagen dasselbe). Sie verhalten sich wie Nomen: füge \"です\" oder \"だ\" an, wie in \"人の好みは十人十色です\" (Geschmäcker sind verschieden), oder \"に\", um ein Verb zu modifizieren, wie in \"皆が異口同音に賛成した\" (Alle stimmten einmütig zu). Lernende raten oft aus einzelnen Kanji, doch jedes Idiom muss als Einheit gelernt werden.",
+  "mw": [
+   "異口同音 funktioniert als Adverb mit に, nicht mit で, wenn es ein Verb wie zustimmen modifiziert.",
+   "一期一会 wird mit と思う oder と言う zitiert; es ist kein Verb, das をする nimmt.",
+   "Ein vierzeichiges Idiom ist ein Nomen, daher schließt es den Satz mit です, nie mit にです."
+  ],
+  "ow": {
+   "一期一会": "Es bedeutet eine einmalige Begegnung im Leben, doch keiner dieser Lückensätze handelt von einer Begegnung, daher passt es in keine Lücke.",
+   "一目瞭然": "Es bedeutet auf einen Blick klar; in den Sätzen über Farben oder ein erstmals gekochtes Gericht geht es nicht um sofortige Klarheit.",
+   "一石二鳥": "Es bedeutet zwei Gewinne mit einer Handlung. Es passt zum Radfahr-Satz, doch Verschlafen ist ein Verlust und ein Kurswechsel der Politik kein Gewinn.",
+   "以心伝心": "Es bedeutet Verständigung ohne Worte; beim Ringen mit einem neuen Gericht gibt es keine stumme Verständigung zwischen Menschen.",
+   "十人十色": "Es bedeutet, jeder ist anders. Es ist nur für Lieblingsfarben richtig; es beschreibt weder einen Kurswechsel noch ein mühsam gelungenes Gericht.",
+   "半信半疑": "Es bedeutet halb glauben, halb zweifeln; der Koch im Satz mühte sich und wurde fertig, und Zweifel ist nicht der Punkt.",
+   "四苦八苦": "Es bedeutet große Qual; im Satz über verschiedene Lieblingsfarben je nach Person geht es überhaupt nicht um Not.",
+   "温故知新": "Es bedeutet, aus der Vergangenheit Neues lernen; ein Chef, der abends die Anweisungen ändert, gewinnt keine Einsicht aus der Geschichte.",
+   "異口同音": "Es bedeutet, im Chor dasselbe sagen. Es passt zur Besprechung, aber nicht zu Radfahr-Vorteilen, Verschlafen oder Lieblingsfarben.",
+   "自業自得": "Es bedeutet, die Folgen des eigenen Tuns zu tragen. Verschlafen passt, doch Radfahren bringt gute Ergebnisse, keine selbstverschuldeten Probleme.",
+   "自画自賛": "Es bedeutet, das eigene Werk zu loben; in den Sätzen über Lieblingsfarbe oder Kurswechsel lobt sich niemand selbst."
+  }
  },
  "idioms-kotowaza": {
   "t": "Häufige Sprichwörter",
-  "x": "ことわざ sind kurze Sprüche mit einer Lehre. Lerne die häufigen: 急がば回れ (Eile mit Weile), 猿も木から落ちる (auch Meister irren), 石の上にも三年 (Geduld zahlt sich aus), 百聞は一見にしかず (Sehen geht über Hören). Man zitiert sie oft mit と言います oder と言うように. \"猿も木から落ちると言いますから、名人でも失敗はあります\" (Wie man sagt, fallen auch Affen vom Baum, also irren selbst Meister). \"百聞は一見にしかずで、実際に行ってみると印象が変わりました\" (Sehen geht über Hören: Vor Ort änderte sich mein Eindruck)."
+  "x": "ことわざ sind kurze Sprichwörter mit einer Lehre, und ihr Wortlaut ist fest, daher kannst du keine Wörter austauschen. Lerne die gängigen: \"急がば回れ\" (Eile mit Weile), \"猿も木から落ちる\" (auch Experten machen Fehler), \"石の上にも三年\" (Geduld führt am Ende zum Ziel), \"百聞は一見にしかず\" (Sehen ist glauben). Sie werden oft mit \"と言います\" oder \"と言うように\" zitiert. \"猿も木から落ちると言いますから、名人でも失敗はあります\" (Man sagt, auch Affen fallen vom Baum, also scheitern selbst Meister). Ein häufiger Fehler ist, eine Partikel oder Zahl zu ändern, etwa \"木に\" statt \"木から\". Behandle jedes Sprichwort als eine Einheit.",
+  "mw": [
+   "Das Sprichwort ist fest: es heißt 木から落ちる (vom Baum fallen), daher zerstört die Änderung von から zu に es.",
+   "急がば heißt 'wenn du es eilig hast', also muss die zweite Hälfte 回れ (nimm den Umweg) lauten, nicht 走れ.",
+   "Die feste Zahl ist 三年 (drei Jahre); 三日 verändert die Bedeutung zu schnellem Aufgeben."
+  ],
+  "ow": {
+   "七": "In 七転び八起き ist die erste Zahl bereits 七, daher ergibt 七 an der zweiten Stelle Unsinn statt siebenmal fallen und achtmal aufstehen.",
+   "三日": "三日 erinnert an schnelles Aufgeben, das Gegenteil von Geduld; das Sprichwort über das Sitzen auf einem Stein braucht im zweiten Satz 三年.",
+   "九": "九 gehört nicht zum Sprichwort; 七転び八起き stellt sieben Stürze acht Aufstehen gegenüber, daher bricht neun den festen Wortlaut.",
+   "六": "六 ergäbe sechs Aufstehen nach sieben Stürzen und ginge der Pointe verlustig, dass man einmal öfter aufsteht, als man fällt.",
+   "十年": "十年 ist nicht der feste Wortlaut; das Sprichwort sagt drei Jahre, daher wirkt 十年 in diesem Satz wie eine erfundene Variante.",
+   "心": "心 heißt Herz; das Sprichwort sagt, der Boden (地) wird nach Regen fest, und 雨降って心固まる ist kein existierendes Sprichwort.",
+   "急": "急 steht in 急がば回れ, aber 急より証拠 bedeutet nichts; das Sprichwort braucht 論 (Argument) im Gegensatz zum Beweis.",
+   "案": "案 steht in anderen Sprichwörtern wie 案ずるより産むが易し, aber 案より証拠 ist nicht das Sprichwort für Beweis vor Argument.",
+   "止まれ": "急がば止まれ klingt plausibel, doch das echte Sprichwort rät zum Umweg, 回れ, nicht zum Anhalten.",
+   "水": "水 passt nicht zu 雨降って___固まる; Wasser wird nicht hart, und das Sprichwort handelt davon, dass der Boden (地) fest wird.",
+   "犬": "犬 steht in 犬も歩けば棒に当たる, einem anderen Sprichwort; Hunde klettern nicht, daher ergibt 犬も木から落ちる für scheiternde Experten keinen Sinn.",
+   "猫": "猫 ist hier falsch; Katzen sind gute Kletterer, und das Sprichwort handelt vom Affen (猿), einem berühmten Baumkletterer, der trotzdem fällt.",
+   "百年": "百年 ist viel zu lang; das Sprichwort verlangt drei Jahre Geduld, daher vervollständigt 百年 das Stein-Sprichwort nicht.",
+   "空": "空 heißt Himmel; das Sprichwort sagt, der Boden wird nach Regen fest, daher ist 雨降って空固まる sinnlos.",
+   "花": "花 steht in 花より団子 (Essen vor Schönheit), aber 花より証拠 ist kein Sprichwort; das Beweis-Sprichwort verwendet 論.",
+   "走れ": "急がば走れ widerspricht der Lehre; Rennen ist die hastige Option, und das Sprichwort rät zum sicheren Umweg 回れ.",
+   "進め": "急がば進め ist das Gegenteil des Rates; der Satz über die Wahl eines sicheren Weges braucht 回れ, nicht Vorwärtsdrängen.",
+   "鳥": "鳥 ist falsch; Vögel fliegen, daher passt 鳥も木から落ちる nicht zum Sprichwort über einen Meister, der trotzdem ausrutscht, das 猿 verwendet."
+  }
  },
  "idioms-kanyouku": {
   "t": "Redewendungen mit Körperteilen",
-  "x": "Viele Redewendungen nutzen Körperteile. 顔が広い heißt viele Leute kennen; 口が堅い heißt verschwiegen sein; 鼻が高い heißt stolz sein; 耳が痛い heißt, eine Bemerkung trifft ins Schwarze; 手が足りない heißt, es fehlen Helfer. Die Bedeutung lässt sich nicht Wort für Wort erschließen, also als Einheit lernen. \"彼は顔が広いので、誰にでも紹介してくれます\" (Er kennt viele Leute und kann dich jedem vorstellen). \"息子が賞を取って、私も鼻が高いです\" (Mein Sohn hat einen Preis gewonnen, ich bin sehr stolz)."
+  "x": "Viele Redewendungen verwenden Körperteile, und die Bedeutung lässt sich nicht Wort für Wort erraten. \"顔が広い\" heißt viele Leute kennen; \"口が堅い\" heißt Geheimnisse bewahren; \"鼻が高い\" heißt stolz sein; \"耳が痛い\" heißt, eine Bemerkung trifft einen wunden Punkt; \"手が足りない\" heißt, es fehlt an Hilfe. Körperteil und Verb oder Adjektiv sind fest, daher ist \"足が広い\" falsch. \"彼は顔が広いので、誰にでも紹介してくれます\" (Er kennt viele Leute und kann dich daher jedem vorstellen). Verwechsle \"口が堅い\" nicht mit \"口が軽い\", was ein loses Mundwerk bedeutet. Lerne jede Redewendung als Einheit.",
+  "mw": [
+   "Das Körperteil ist fest: viele Leute kennen heißt 顔が広い (breites Gesicht), nicht 足が広い.",
+   "口が重い heißt schweigsam oder zurückhaltend beim Sprechen, nicht vertrauenswürdig; Geheimnisse bewahren heißt 口が堅い.",
+   "Zu wenig Arbeitskräfte heißt 手が足りない (Hände); 足が足りない hieße wörtlich, dass Beine fehlen."
+  ],
+  "ow": {
+   "口": "口 ist der richtige Teil für 口が堅い, doch 口が広い ist keine Redewendung, und im Preissatz kann kein Mund herausspringen.",
+   "太く": "太く (dick) ergibt keine Redewendung; sehnsüchtig warten heißt 首を長くする, den Hals strecken wie jemand, der nach Nachrichten Ausschau hält.",
+   "広い": "広い ist nicht die Antwort für 口が___; es steht in 顔が広い, und 口が広い ist keine feste Wendung über Geheimnisse.",
+   "広く": "広く (weit) kann nicht auf 首を folgen; die feste Wendung für sehnsüchtiges Warten ist 首を長くして, nicht 首を広くして.",
+   "歯": "歯 heißt Zahn; 歯が飛び出る ist keine Redewendung, während die Überraschung über einen hohen Preis 目が飛び出る heißt.",
+   "目": "目 ist nur bei 目が飛び出る mit einem schockierenden Preis richtig; 目が広い oder 目が足りない gibt es nicht, und 目にたこ ist falsch.",
+   "耳": "耳 ist nur bei 耳にたこができる (es satt haben, etwas zu hören) richtig; 耳が広い ist keine Redewendung, und Ohren springen bei einem Preis nicht heraus.",
+   "足": "足 heißt Bein; 足が足りない ist nicht die Redewendung für fehlende Hilfe, das ist 手が足りない, daher braucht der Satz 手.",
+   "軽い": "口が軽い heißt geschwätzig, das Gegenteil von 口が堅い; wählst du es, wäre ihr kein Geheimnis anzuvertrauen.",
+   "首": "首 heißt Hals; es steht in 首を長くする, aber 首が広い und 首が足りない sind in diesen Sätzen keine Redewendungen.",
+   "高い": "高い steht in 鼻が高い (stolz), aber 口が高い ist keine Redewendung und kann daher niemanden beschreiben, der Geheimnisse bewahrt.",
+   "高く": "高く passt nicht zu 首を___して; 首を高くして ist nicht die Redewendung, und die Wendung für sehnsüchtiges Warten braucht 長く.",
+   "鼻": "鼻 erscheint in 鼻が高い (stolz), aber 鼻が広い, 鼻にたこ und 鼻が飛び出る sind in diesen Sätzen keine Redewendungen."
+  }
  },
  "reading-literary": {
   "t": "Zeitungs- und Aufsatzstil",
-  "x": "Geschriebenes Japanisch in Nachrichten und Aufsätzen nutzt den schlichten Stil: だ oder である statt です, schlichte Vergangenheit statt ました. Satzteile werden mit dem Verbstamm statt der te-Form verbunden: 会見を開き、. Häufige Wendungen sind とみられる (es wird angenommen), を受け (als Reaktion auf) und となった (wurde zu). \"首相は来月、海外を訪問する予定である\" (Der Premierminister plant nächsten Monat eine Auslandsreise). \"大雨の影響で、多くの便が欠航となった\" (Wegen des Starkregens fielen viele Flüge aus)."
+  "x": "Nachrichten und Essays verwenden den einfachen Stil: \"だ\" oder \"である\" statt \"です\" und die einfache Vergangenheit statt \"ました\". Satzteile werden mit dem Verbstamm verkettet, nicht mit der te-Form: \"会見を開き、辞任を表明した\" (hielt eine Pressekonferenz ab und kündigte den Rücktritt an). Feste Wendungen: \"とみられる\" (wird angenommen), \"を受け\" (als Reaktion auf), \"見通しだ\" (wird erwartet). \"首相は来月、海外を訪問する予定である\" (Der Premierminister plant nächsten Monat eine Auslandsreise). Lernende behalten oft \"です\" oder die te-Form, was gesprochen statt geschrieben klingt.",
+  "mw": [
+   "Die te-Form \"開いて\" im Nachrichtenstil klingt umgangssprachlich; der Stamm \"開き\" ist die schriftliche Verbindung.",
+   "Das höfliche \"みられます\" passt nicht in Nachrichtenprosa; verwende das einfache \"みられる\".",
+   "\"影響を受け\" braucht die Objektpartikel \"を\"; \"で\" kann sich hier nicht mit dem Verb \"受ける\" verbinden."
+  ],
+  "ow": {
+   "ある": "\"見通しある\" ist hier ungrammatisch; das Nomen \"見通し\" nimmt \"だ\" oder \"である\", nicht ein bloßes \"ある\".",
+   "います": "\"います\" ist höflich und gesprochen und tritt nicht an \"見通し\"; Nachrichtenprosa endet mit dem einfachen \"だ\".",
+   "が": "\"影響が受け\" ist falsch: Das Verb \"受ける\" nimmt in dieser festen Wendung die Objektpartikel \"を\", nicht \"が\".",
+   "する": "\"見通しする\" ist keine Wendung; \"見通し\" ist ein Nomen, das mit \"だ\" oder \"である\" verwendet wird, um Erwartung auszudrücken.",
+   "で": "\"影響で受け\" ist falsch, weil \"受ける\" sein Objekt mit \"を\" markiert haben muss; \"で\" markiert Ursache oder Ort.",
+   "に": "\"影響に受け\" ist falsch; \"受ける\" nimmt \"影響\" als Objekt mit \"を\", nicht mit der Partikel \"に\".",
+   "みさせた": "\"みさせた\" ist ein Kausativ der Vergangenheit und heißt, jemand ließ eine andere Person schauen; es kann nicht den Passivsinn 'wird angenommen' geben.",
+   "みさせる": "\"みさせる\" ist ein Kausativ, 'jemanden betrachten lassen'; der Satz braucht das Passiv \"みられる\" für 'wird angenommen'.",
+   "みたがる": "\"みたがる\" bedeutet, dass eine dritte Person etwas sehen will; es kann in den Nachrichten keine vermutete Ursache ausdrücken.",
+   "入": "\"打ち入れ\" ist nicht die feste Wendung; das Kompositum \"打ち出す\" bedeutet, eine Politik vorzulegen.",
+   "切": "\"打ち切\" ergäbe \"打ち切る\" (abbrechen), was der Ankündigung einer neuen Politik widerspricht.",
+   "折って": "\"折って\" bedeutet falten oder brechen; die Polizei verfolgt einen Mann, wofür man \"追って\" (verfolgen) braucht.",
+   "織って": "\"織って\" bedeutet Stoff weben; es ergibt mit dem Aufenthaltsort eines Mannes keinen Sinn, dem die Polizei mit \"追って\" nachgeht.",
+   "負って": "\"負って\" bedeutet tragen oder auf sich nehmen; man \"追う\" den Aufenthaltsort einer Person, daher passt \"負って\" nicht.",
+   "込": "\"打ち込\" verweist auf \"打ち込む\" (einschlagen oder sich widmen), nicht auf das Vorlegen einer neuen Politik.",
+   "開か": "\"開か\" ist der Verneinungsstamm und kann daher keine Satzteile verbinden; die schriftliche Verbindung braucht den Stamm \"開き\".",
+   "開く": "\"開く\" ist die Grundform; sie würde den Satzteil beenden, sodass \"、\" und ein zweites Verb nicht verbinden; verwende \"開き\".",
+   "開こ": "\"開こ\" ist der Willensstamm, wie in \"開こう\"; er kann zwei Satzteile nicht verbinden, was den Stamm \"開き\" braucht."
+  }
  }
 }
