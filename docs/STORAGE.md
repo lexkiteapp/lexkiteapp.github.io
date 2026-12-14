@@ -86,7 +86,7 @@ Thay thế ít rủi ro hơn: repo mới từ ảnh chụp cây (không lịch s
 ## 7. Cảnh báo kho media (rà 11/12/2026) – chưa dời
 - GitHub khuyến nghị ≤ 1 GB/kho Pages: **lexkite-media ≈ 1,8 GB, lexkite-media-2 ≈ 2,3 GB** đã vượt (media-4 ≈ 0,2 GB). Chỉ là khuyến nghị; đừng thêm tệp lớn vào m1/m2, mở kho mới trước khi dời.
 - Rà cây tệp m1/m2/m4: không thấy khoá/bí mật; mỗi khoá deploy ghi chỉ thuộc một kho. Nhánh `main` **chưa** chặn force-push/xoá (miễn phí cho repo public, chờ chủ cho phép).
-- Ảnh gốc (release nháp `city-s01-originals`, `city-s02-originals`, `city-s04-originals`, `city-s06-originals`, `vimg-muse-originals`) chép sang Hugging Face private `originals/<tag>/` (`offsite-sync`, không bao giờ xoá; hạn mức private miễn phí 100 GB).
+- Ảnh gốc (release nháp `city-s01-originals`, `city-s02-originals`, `city-s04-originals`, `city-s06-originals`, `vimg-muse-originals`, `vimg-chatgpt-originals`) chép sang Hugging Face private `originals/<tag>/` (`offsite-sync`, không bao giờ xoá; hạn mức private miễn phí 100 GB).
 
 ## 2c. Hình khẩu hình 44 âm IPA (13/12/2026)
 - Gốc 1024 px (PNG, ~40 MB) + prompt: `lexkiteapp/lexkite-native-snapshots/pron-mouth/` (ipa-01…44.png; đánh số theo prompt: aʊ=16, əʊ=17, h=35, tʃ=36, dʒ=37 – khác thứ tự `cpack/pron/sounds.js`, tra theo id ở `MOUTH_NN` trong `web/js/pron.js`).
