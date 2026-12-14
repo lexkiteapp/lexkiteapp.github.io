@@ -15,6 +15,8 @@ on:
       limit: { description: 'Số câu mỗi shard', default: '120' }
       shards: { description: 'Trần số shard mỗi lượt (≤ 30; chạy song song ≤ 10)', default: '30' }
       rollback_tier: { description: 'Hoàn tác MỘT tầng (0–3): gỡ khỏi chỉ mục -s3, app về giọng cũ; trống = chạy sinh bình thường', default: '' }
+      muse_branch: { description: 'Nạp bản thu Muse: nhánh trung chuyển chứa emma|james/<id>.mp3 (docs/MUSE.md); trống = chạy sinh/hoàn tác bình thường', default: '' }
+      muse_csv: { description: 'CSV kịch bản của lô Muse', default: 'docs/muse/lo-01.csv' }
       retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
 permissions:
   contents: read
@@ -23,7 +25,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   plan:
-    if: (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier == '') || (github.event_name == 'schedule' && vars.AUDIO_V3_AUTO == '1')
+    if: (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier == '' && github.event.inputs.muse_branch == '') || (github.event_name == 'schedule' && vars.AUDIO_V3_AUTO == '1')
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 10
     permissions: { contents: read, actions: read }   # shards.mjs đếm job đang chạy
@@ -93,9 +95,41 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'av3-${{ matrix.shard }}', path: .media-out/, retention-days: 3, include-hidden-files: true }
+  muse:
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.muse_branch != ''
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.event.inputs.muse_branch }}', path: .muse-in, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: ./.github/actions/setup-ffmpeg
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: audio-v3-hf-muse-v1 }
+      - name: Cài Whisper + UTMOS (CPU)
+        timeout-minutes: 15
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
+      - name: Kế hoạch (CSV → khóa)
+        env: { CSV: '${{ github.event.inputs.muse_csv }}' }
+        run: |
+          [[ "$CSV" =~ ^docs/muse/[a-z0-9_-]+\.csv$ ]] || { echo "CSV không hợp lệ"; exit 1; }
+          node scripts/muse/plan.mjs "$CSV"
+      - name: Nạp (cắt lặng · −16 LUFS · cổng chất lượng)
+        timeout-minutes: 25
+        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub (UTMOS) gọi API GitHub
+        run: python3 scripts/muse/ingest.py --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res .media-out/.v3/res-muse.json
+      - uses: actions/upload-artifact@v4
+        with: { name: av3-muse, path: .media-out/, retention-days: 3, include-hidden-files: true }
   publish:
-    needs: [plan, gen]
-    if: always() && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
+    needs: [plan, gen, muse]
+    if: always() && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || needs.muse.result == 'success' || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 30
     steps:
