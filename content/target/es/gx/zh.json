@@ -120,244 +120,244 @@
   "x": "星期和月份用小写书写，日期按数字、\"de\"、月份的顺序。公式：\"el\" + 数字 + \"de\" + 月份，如 \"el cinco de mayo\"。星期有 \"lunes\"，\"martes\"，\"miércoles\"，\"jueves\"，\"viernes\"，\"sábado\" 和 \"domingo\"。常见错误：\"Mi cumpleaños es el cinco en mayo.\"；应说 \"Mi cumpleaños es el cinco de mayo.\" 提示：\"el\" 加星期表示「在」那一天：\"el lunes\"。例句：\"Mi cumpleaños es el cinco de mayo.\"，\"El martes voy al banco.\"，\"Después de marzo viene abril.\""
  },
  "weather-hacer": {
-  "t": "谈论天气",
-  "x": "大多数天气用 \"hace\"，如 \"hace calor\" 和 \"hace frío\"。有些名词搭配 \"hay\"，如 \"hay lluvia\"。下雨用 \"llueve\"。"
+  "t": "天气：hacer、hay 与 llover",
+  "x": "西班牙语描述天气只用第三人称单数动词。说气温和天气状况用 \"hace\"（字面是「它做出冷」），说天空或空气中存在某物用 \"hay\"（「有」），下雨用 \"llover\"，其中 o 变 ue。公式：\"hace\" + calor/frío/sol/viento；\"hay\" + niebla/nubes/tormenta；\"llueve\"。常见错误：\"Es calor\"，应说 \"Hace calor\"。小提示：英语说「天气是热的」，西班牙语却说「它做出热」，所以 \"calor\" 和 \"frío\" 前不要用 \"ser\" 和 \"estar\"。例句：\"Hoy hace frío y llueve.\"、\"Hay mucho viento.\""
  },
  "muy-mucho": {
-  "t": "Muy 和 mucho",
-  "x": "\"muy\" 放在形容词或副词前，\"mucho\" 放在动词后。例如：\"muy rico\"、\"como mucho\"。"
+  "t": "Muy 与 mucho：很与很多",
+  "x": "两个词都表示程度，但位置不同。\"Muy\"（「很」）放在形容词或其他副词前，形式不变。\"Mucho\"（「很多、非常」）放在动词后，同样不变；放在名词前则成为形容词，要一致变化，如 \"muchos libros\"。公式：\"muy\" + 形容词/副词；动词 + \"mucho\"。常见错误：\"Es mucho rico\"，应说 \"Es muy rico\"。小提示：看后面的词：描述性的词用 \"muy\"，动作用 \"mucho\"。例句：\"La sopa está muy rica.\"、\"Mi hermano duerme mucho.\"、\"Ella camina muy rápido.\""
  },
  "tambien-tampoco": {
-  "t": "También 和 tampoco",
-  "x": "赞同肯定句用 \"también\"，赞同否定句用 \"tampoco\"。例如：\"Yo también trabajo.\"、\"Ella tampoco come carne.\""
+  "t": "También 与 tampoco：也与也不",
+  "x": "肯定句表示赞同用 \"también\"（「也」），否定句表示赞同用 \"tampoco\"（「也不」）。两者都可在主语代词后单独回答。公式：肯定内容 + \"también\"；否定内容 + \"tampoco\"，如 \"Yo tampoco\"。常见错误：\"Yo no como carne también\"，应说 \"Yo tampoco como carne\"。小提示：\"tampoco\" 本身已带否定，所以放在动词前时不再加 \"no\"：「她也不」是 \"Ella tampoco come\"。例句：\"Yo también trabajo.\"、\"Ella tampoco come carne.\"、\"A mí también me gusta el helado.\""
  },
  "formal-usted": {
-  "t": "Tú 和 usted",
-  "x": "对朋友、家人和孩子用 \"tú\"。对长辈或不熟悉的人，用 \"usted\" 表示礼貌。Usted 的动词形式与 él 和 ella 相同。例如：\"¿Cómo está usted?\""
+  "t": "Tú 与 usted：非正式与正式的「你」",
+  "x": "西班牙语对单个人说「你」有两种方式。对朋友、家人、孩子和同龄人用 \"tú\"；对长辈、陌生人以及礼貌或职场场合用 \"usted\"。公式：\"tú\" + 第二人称动词（\"estás\"）；\"usted\" + 第三人称单数动词（\"está\"），与 \"él\" 和 \"ella\" 的形式相同。常见错误：\"¿Cómo estás usted?\"，应说 \"¿Cómo está usted?\"。小提示：\"usted\" 借用了「他/她」的动词，所以听起来有礼貌且保持距离。例句：\"¿Cómo está usted, señora López?\"、\"Abuela, ¿cómo estás hoy?\""
  },
  "basic-connectors": {
-  "t": "连接词：y, pero, o",
-  "x": "\"y\" 表示并列，\"pero\" 表示转折，\"o\" 表示选择，\"porque\" 表示原因。例如：\"Estudio español porque me gusta.\""
+  "t": "连接想法：y、pero、porque、o",
+  "x": "四个小词可连接简短的想法。\"Y\" 表示添加（「和」），\"pero\" 表示转折（「但是」），\"porque\" 说明原因（「因为」），\"o\" 提供选择（「或者」）。公式：想法一 + 连接词 + 想法二，\"pero\" 前加逗号。常见错误：\"Estudio español pero me gusta\"，应说 \"Estudio español porque me gusta\"，因为第二个想法是原因而不是转折。小提示：\"porque\" 是一个词，用来回答 \"¿Por qué?\"；两个词的 \"por qué\" 只用来提问。例句：\"Estudio español porque me gusta, pero es difícil.\"、\"¿Quieres té o café con el desayuno?\""
  },
  "ir-a-near-future": {
-  "t": "Ir a + 动词原形",
-  "x": "用 \"ir\" 的变位形式加 \"a\" 再加动词原形，表示你打算做什么。例如：\"Voy a comer.\""
+  "t": "Ir a + 动词原形：计划与近期将来",
+  "x": "用 \"ir a\" 加动词原形来谈论计划和即将发生的事。这是日常西班牙语中谈论近期将来最常见的方式。公式：变位的 \"ir\"（\"voy, vas, va, vamos, van\"）+ \"a\" + 动词原形。常见错误：\"Voy comer\"，应说 \"Voy a comer\"。小提示：它和英语的 'I am going to eat' 一样：只有 \"ir\" 随人称变化，小小的 \"a\" 永远不能省，第二个动词始终保持原形。例句：\"Esta tarde voy a comer con mi tía.\"、\"Mis amigos van a viajar en diciembre.\"、\"Vamos a cenar en casa.\""
  },
  "pret-regular": {
-  "t": "规则动词的过去时",
-  "x": "简单过去时用于已完成的动作。-ar 动词加 -é、-aste、-ó、-amos、-aron。-er 和 -ir 动词加 -í、-iste、-ió、-imos、-ieron，如 \"hablé\" 和 \"comí\"。"
+  "t": "规则动词的简单过去时",
+  "x": "简单过去时表示在过去某个特定时间已经完成的动作。去掉 -ar、-er 或 -ir，再加词尾。公式：-ar 动词：-é, -aste, -ó, -amos, -aron；-er 和 -ir 动词：-í, -iste, -ió, -imos, -ieron。常见错误：\"Ayer yo hablo con Luis\"，应说 \"Ayer hablé con Luis\"。小提示：重音符号很重要，因为 \"hablo\" 是现在时而 \"habló\" 是过去时；-ar 动词的 \"nosotros\" 形式如 \"hablamos\" 在现在时和过去时相同。例句：\"Ayer comí tacos y hablé con Luis.\"、\"Ella escribió un correo a su jefe.\"、\"Ustedes bailaron mucho.\""
  },
  "pret-ser-ir": {
-  "t": "ser 和 ir 的过去时",
-  "x": "动词 \"ser\" 和 \"ir\" 的简单过去时形式相同：fui、fuiste、fue、fuimos、fueron。要根据语境判断是“是”还是“去”。"
+  "t": "ser 与 ir 的简单过去时：fui, fue",
+  "x": "在简单过去时中，\"ser\"（「是」）和 \"ir\"（「去」）的变位完全相同，所以要靠上下文判断是「是」还是「去了」。它们用于已完成的事件：一次出行，或一件已结束的好事或坏事。公式：\"fui, fuiste, fue, fuimos, fueron\"。常见错误：\"Ayer yo fue al cine\"，应说 \"Ayer yo fui al cine\"。小提示：\"a\" 之后动词表示「去了」（\"fui a\"）；形容词或名词之前表示「是」（\"fue buena\"）。例句：\"Fui al cine y la película fue buena.\"、\"El año pasado fuimos a México.\""
  },
  "pret-irregular-common": {
-  "t": "常见的不规则过去时",
-  "x": "一些常用动词在简单过去时中有不规则词干，如 \"hacer\"（hic-）、\"tener\"（tuv-）和 \"dar\"（di-）。它们的词尾不带重音符号，如 \"hice\" 和 \"tuvo\"。"
+  "t": "常见的不规则简单过去时",
+  "x": "许多很常用的动词在简单过去时中有不规则词干，并使用同一套不带重音符号的词尾。公式：词干 + -e, -iste, -o, -imos, -ieron。词干：\"hacer\" 为 hic-（\"hizo\" 对应 él），\"tener\" 为 tuv-，\"estar\" 为 estuv-，\"poder\" 为 pud-，\"decir\" 为 dij-（词尾用 -eron：\"dijeron\"）。动词 \"dar\" 有自己的形式 \"di\" 和 \"dio\"。常见错误：\"Yo hací la tarea\"，应说 \"Yo hice la tarea\"。小提示：\"hice\" 和 \"tuvo\" 没有重音符号，不同于规则动词的 \"hablé\" 和 \"habló\"。例句：\"Hice la cena y tuve una llamada.\"、\"Mi mamá me dio un regalo.\""
  },
  "pret-stem-change-3rd": {
-  "t": "过去时词干 e 变 i",
-  "x": "在简单过去时中，现在时有词干变化的 -ir 动词，只在第三人称把 e 变成 i 或把 o 变成 u：\"pidió\"、\"durmió\"、\"pidieron\"、\"durmieron\"。"
+  "t": "简单过去时的词干变化：pidió, durmió",
+  "x": "现在时有词干变化的 -ir 动词，在简单过去时中会再次变化，但只限第三人称单数和复数：e 变 i，o 变 u。公式：规则词尾加新元音：\"pedir\" 变为 \"pidió, pidieron\"；\"dormir\" 变为 \"durmió, durmieron\"；\"servir\" 变为 \"sirvieron\"。常见错误：\"Ella dormió poco\"，应说 \"Ella durmió poco\"。小提示：只有 -ir 动词这样变；\"pensar\" 和 \"volver\" 在简单过去时中不变。例句：\"Ella durmió poco y pidió un café.\"、\"Los meseros sirvieron la sopa.\""
  },
  "pret-spelling-changes": {
-  "t": "过去时的拼写变化",
-  "x": "在简单过去时中，有些动词为了保持读音而改变拼写。yo 形式中，-car 变成 -qué，-gar 变成 -gué，-zar 变成 -cé，如 \"busqué\" 和 \"llegué\"。"
+  "t": "简单过去时的拼写变化：llegué, busqué",
+  "x": "有些动词在简单过去时的 \"yo\" 形式中改变拼写，使词尾辅音在 -é 前保持原来的发音。公式：-car 变 -qué（\"buscar\"：\"busqué\"），-gar 变 -gué（\"llegar\"：\"llegué\"），-zar 变 -cé（\"empezar\"：\"empecé\"）。另外，两个元音之间不重读的 i 变成 y：\"leer\" 变为 \"leyó\" 和 \"leyeron\"。常见错误：\"Llegé temprano\"，应说 \"Llegué temprano\"。小提示：-car、-gar、-zar 动词只有 \"yo\" 会变；\"llegaste\" 和 \"llegó\" 照常书写。例句：\"Llegué temprano y busqué la llave.\"、\"Empecé a trabajar ayer.\"、\"Ella leyó el periódico.\""
  },
  "imperfect-regular": {
   "t": "规则动词的未完成过去时",
-  "x": "未完成过去时用来描述过去的习惯和持续的情况。-ar 动词加 -aba、-abas、-aba、-ábamos、-aban，-er 和 -ir 动词加 -ía、-ías、-ía、-íamos、-ían。"
+  "x": "未完成过去时描述过去的习惯、反复的动作和进行中的场景，即事物过去的样子，而不说明何时结束。公式：-ar 动词：-aba, -abas, -aba, -ábamos, -aban；-er 和 -ir 动词：-ía, -ías, -ía, -íamos, -ían。常见错误：\"Nosotros jugabamos\"，应说 \"Nosotros jugábamos\"。小提示：可译为「过去常常」或「当时正在……」；-ar 动词的重音符号落在 -ábamos 上，而 -er/-ir 动词的每个形式都落在 í 上。例句：\"De niño jugaba en el parque y comía helado.\"、\"Mi abuela hacía pan.\"、\"Tú caminabas mucho en Lima.\""
  },
  "imperfect-irregular": {
-  "t": "ser, ir, ver 的未完成过去时",
-  "x": "未完成过去时中只有三个动词不规则：\"ser\"（era, eras, era, éramos, eran）、\"ir\"（iba, ibas, iba, íbamos, iban）和 \"ver\"（veía, veías, veía, veíamos, veían）。"
+  "t": "ser、ir 和 ver 的未完成过去时",
+  "x": "未完成过去时中只有三个动词不规则：\"ser\"、\"ir\" 和 \"ver\"。用法与其他未完成过去时相同，用于描述、习惯和过去的状态。公式：\"ser\"：\"era, eras, era, éramos, eran\"；\"ir\"：\"iba, ibas, iba, íbamos, iban\"；\"ver\"：\"veía, veías, veía, veíamos, veían\"。常见错误：\"Antes yo soy tímido\"，应说 \"Antes yo era tímido\"。小提示：与简单过去时中 \"ser\" 和 \"ir\" 共用 \"fui\" 不同，未完成过去时中它们各不相同：\"era\" 是「曾是」，\"iba\" 是「过去常去」。例句：\"Antes era tímido.\"、\"Íbamos a la playa.\"、\"Veíamos películas los sábados.\""
  },
  "pret-vs-imperfect-intro": {
-  "t": "简单过去时还是未完成过去时",
-  "x": "正在进行的背景动作或习惯用未完成过去时。已完成的动作或突发事件用简单过去时，如 \"Dormía cuando sonó el teléfono.\""
+  "t": "简单过去时与未完成过去时：初次对比",
+  "x": "未完成过去时用于背景：正在进行的事、习惯或描述。简单过去时用于发生的事件：被打断的或已完成的事。公式：未完成过去时（场景）+ \"cuando\" + 简单过去时（事件）。常见错误：\"Dormí cuando sonó el teléfono\"，应说 \"Dormía cuando sonó el teléfono\"。小提示：想象一部电影：未完成过去时是持续展开的布景，简单过去时是突然闯入的动作。例句：\"Cuando llegué, mi hermana dormía.\"、\"Mientras preparaba la cena, sonó el teléfono.\"、\"Hacía sol cuando vi a mi tía en el mercado.\""
  },
  "present-progressive": {
-  "t": "正在做某事",
-  "x": "表示此刻正在发生的事，用 \"estar\" 加副动词。-ar 动词的副动词以 -ando 结尾，-er 和 -ir 动词的副动词以 -iendo 结尾，如 \"estoy cocinando\"。"
+  "t": "Estar + 现在分词：此刻正在发生的事",
+  "x": "用 \"estar\" 加现在分词（-ando/-iendo 形式）表示动作此刻正在进行。公式：\"estoy, estás, está, estamos, están\" + 词干 + -ando（-ar 动词），-iendo（-er 和 -ir 动词）。常见错误：\"Estoy cocinado\"，应说 \"Estoy cocinando\"。小提示：现在分词不随性数变化，只有 \"estar\" 变位。少数是不规则的：\"leer\" 变为 \"leyendo\"，\"dormir\" 变为 \"durmiendo\"。例句：\"Estoy cocinando y mi hermano está leyendo.\"、\"¿Qué están haciendo ustedes?\""
  },
  "present-perfect-intro": {
-  "t": "现在完成时",
-  "x": "谈论近期的经历，用现在时的 \"haber\" 加过去分词：he、has、ha、hemos、han + hablado 或 comido。例如：\"he comido\"。"
+  "t": "现在完成时：he comido, has visto",
+  "x": "现在完成时把过去和现在联系起来。它描述最近的经历、尚未结束的时间段内的动作（\"hoy\"、\"esta semana\"），以及某事是否已经发生。公式：\"he, has, ha, hemos, han\" + 过去分词（-ar 动词用 -ado，-er 和 -ir 动词用 -ido）。常见错误：\"Yo ha comido\"，应说 \"Yo he comido\"。小提示：\"haber\" 与过去分词之间不能插入任何词，所以 \"no\" 和 \"ya\" 放在 \"he\" 之前：\"Ya he comido\"。例句：\"Hoy he comido muy bien.\"、\"¿Ya has visto la película?\"、\"Esta semana hemos trabajado mucho.\""
  },
  "participle-irregular": {
   "t": "不规则过去分词",
-  "x": "有些动词的过去分词是不规则的，例如 \"hacer\" 变成 \"hecho\"，\"ver\" 变成 \"visto\"，\"abrir\" 变成 \"abierto\"，\"escribir\" 变成 \"escrito\"。"
+  "x": "一些常用动词的过去分词不以 -ado 或 -ido 结尾。它们用于完成时态（\"he hecho\"）和作形容词（\"la puerta abierta\"）。公式：\"hacer\" 变为 \"hecho\"，\"escribir\" 变为 \"escrito\"，\"decir\" 变为 \"dicho\"，\"ver\" 变为 \"visto\"，\"poner\" 变为 \"puesto\"，\"abrir\" 变为 \"abierto\"。常见错误：\"He hacido la cena\"，应说 \"He hecho la cena\"。小提示：在 \"haber\" 之后，过去分词始终以 -o 结尾，不作一致变化。例句：\"He escrito el correo y he hecho la cena.\"、\"Mi papá ha abierto la puerta.\""
  },
  "imperative-tu-affirmative": {
-  "t": "tú 的命令式：肯定",
-  "x": "对称 \"tú\" 的人下肯定命令时，用现在时的第三人称形式：\"abre\"、\"cierra\"。有八个动词是不规则的，如 \"ven\"、\"di\"、\"haz\"、\"ve\"。"
+  "t": "肯定的 tú 命令式",
+  "x": "要告诉朋友该做什么，用肯定的 \"tú\" 命令式。规则动词的形式与 \"él\" 的现在时相同。公式：\"abrir\" 变为 \"abre\"，\"cerrar\" 变为 \"cierra\"。有八个不规则动词：\"di, haz, ve, pon, sal, sé, ten, ven\"。常见错误：\"Cierres la puerta\"，应说 \"Cierra la puerta\"。小提示：\"cierres\" 是否定命令式的形式，只在 \"no\" 之后使用。代词接在末尾：\"Dime\"、\"Siéntate\"。例句：\"Abre la ventana y ven aquí.\"、\"Sofía, di la verdad, por favor.\""
  },
  "imperative-tu-negative": {
-  "t": "tú 的命令式：否定",
-  "x": "对 \"tú\" 下否定命令时，用 \"no\" 加虚拟式现在时形式：\"no abras\"、\"no hables\"。-ar 动词词尾为 -es，-er 和 -ir 动词词尾为 -as。"
+  "t": "否定的 tú 命令式",
+  "x": "要告诉朋友不要做什么，用 \"no\" 加 \"tú\" 的现在时虚拟式形式（一种用于命令和愿望的动词语气）。公式：\"no\" + 动词：-ar 动词加 -es，-er 和 -ir 动词加 -as，由去掉 -o 的 \"yo\" 形式构成：\"no hables\"、\"no abras\"、\"no digas\"。常见错误：\"No abre la ventana\"，应说 \"No abras la ventana\"。小提示：元音与肯定式相反：\"habla\" 变为 \"no hables\"，\"abre\" 变为 \"no abras\"。代词放在前面：\"No me digas\"。例句：\"No abras la puerta ni hables fuerte.\"、\"Luis, no manejes tan rápido.\""
  },
  "imperative-usted": {
   "t": "usted 的命令式",
-  "x": "对称 \"usted\" 的人下礼貌的命令时，用虚拟式现在时形式：\"pase\"、\"escriba\"。肯定命令中，自反代词要加在动词后面：\"siéntese\"。"
+  "x": "对称 \"usted\" 的人下礼貌的命令时，用 \"usted\" 的现在时虚拟式形式，它把现在时的元音互换：-ar 动词加 -e，-er 和 -ir 动词加 -a。公式：\"pasar\" 变为 \"pase\"，\"escribir\" 变为 \"escriba\"；否定：\"no\" + 同样的形式，\"no toque\"。常见错误：\"Pasa por aquí, señor\"，应说 \"Pase por aquí, señor\"。小提示：肯定命令的代词接在末尾（\"siéntese\"），否定命令的代词放在前面：\"no se siente\"。例句：\"Pase, por favor, y siéntese.\"、\"Escriba su nombre aquí.\""
  },
  "reflexive-more-verbs": {
-  "t": "过去时中的自反动词",
-  "x": "自反动词在每个时态中都保留代词。把 me、te、se、nos 或 se 放在变位动词前，如 \"me desperté\" 和 \"nos vestimos\"。"
+  "t": "过去时中的反身动词",
+  "x": "反身动词在每个时态中都保留代词，包括简单过去时，而且代词始终与主语一致。许多日常作息动词是反身的，有些还会改变意义：\"dormir\" 是「睡」，而 \"dormirse\" 是「睡着」。公式：\"me, te, se, nos, se\" + 变位动词，如 \"me desperté\"、\"se bañaron\"、\"nos vestimos\"。常见错误：\"Desperté tarde\"，应说 \"Me desperté tarde\"。例句：\"Me desperté tarde y me vestí rápido.\"、\"Mis hijos se bañaron antes de la cena.\""
  },
  "reciprocal-nos": {
-  "t": "彼此之间的动作",
-  "x": "表示人们互相做某事，动词前用复数代词 \"nos\" 或 \"se\"，如 \"nos vemos\" 和 \"se escriben\"。"
+  "t": "相互动作：nos vemos, se quieren",
+  "x": "复数反身代词可以表示相互动作：两个或更多人彼此做某事（「彼此」）。只有复数代词可用：\"nos\" 表示「我们」，\"se\" 表示「他们」或「你们」。公式：\"nos\" 或 \"se\" + 复数动词。常见错误：\"Nosotros llamamos todos los días\"，应说 \"Nos llamamos todos los días\"。小提示：如果意思可能是「他们自己」，加上 \"el uno al otro\" 就能明确表示「彼此」。例句：\"Nos vemos los lunes y nos escribimos mucho.\"、\"Ana y Pablo se quieren mucho.\"、\"Ustedes se escriben cartas desde hace años.\""
  },
  "gustar-type-verbs": {
-  "t": "类似 gustar 的动词",
-  "x": "\"gustar\"、\"encantar\" 和 \"interesar\" 的动词要与被喜欢的事物一致，而不是与人一致。一件事物用 \"le gusta\"，几件事物用 \"le gustan\"。"
+  "t": "类似 gustar 的动词：encantar, interesar, doler",
+  "x": "对于 \"gustar\"、\"encantar\"、\"interesar\"、\"molestar\" 和 \"doler\"，有感受的人是间接宾语，引起感受的事物是主语，所以动词与该事物一致。公式：\"me, te, le, nos, les\" + 单数或复数动词 + 事物：\"me gusta el gato\"、\"me gustan los gatos\"。常见错误：\"Me gustan bailar\"，应说 \"Me gusta bailar\"，因为动词原形算作单数。\"Doler\" 中 o 变 ue：\"me duele la cabeza\"。例句：\"A ella le encantan los museos y le interesa el arte.\"、\"A nosotros nos gusta bailar.\""
  },
  "indirect-object-pronouns": {
-  "t": "间接宾语代词",
-  "x": "间接宾语代词表示谁接受某物：me、te、le、nos、les。它们放在变位动词前，如 \"Le doy un regalo\"。"
+  "t": "间接宾语代词：me, te, le, nos, les",
+  "x": "间接宾语代词表示谁接受、受益于或受到动作影响（「给」或「为」某人）。公式：\"me, te, le, nos, les\" 放在变位动词之前；带动词原形时可以接在后面：\"voy a escribirte\"。常见错误：\"La doy un regalo\"，应说 \"Le doy un regalo\"。小提示：\"le\" 和 \"les\" 不分性别，西班牙语常用 \"a\" 重复指出这个人：\"Le doy un regalo a mi hermano\" 很正常，并不多余。例句：\"Le doy un regalo a mi hermano.\"、\"Te escribo mañana.\"、\"Les envío un mensaje a mis padres.\""
  },
  "direct-object-pronouns": {
-  "t": "直接宾语代词",
-  "x": "直接宾语代词代替承受动作的事物或人：lo、la、los、las。它们的性和数与该名词一致，并放在动词前。"
+  "t": "直接宾语代词：lo, la, los, las",
+  "x": "直接宾语代词代替接受动作的人或事物，避免重复已知的名词。公式：\"lo\"（阳性单数）、\"la\"（阴性单数）、\"los\"（阳性复数）、\"las\"（阴性复数），放在变位动词之前。常见错误：\"Veo a María y lo saludo\"，应说 \"Veo a María y la saludo\"。小提示：代词与它所代替的名词一致，而不是与主语一致；\"no\" 放在它前面：\"No las encuentro\"。例句：\"¿El libro? Lo tengo yo.\"、\"A Marta la veo mañana.\"、\"¿Las llaves? No las encuentro.\""
  },
  "pronoun-position-infinitive": {
-  "t": "动词原形旁的代词",
-  "x": "动词原形或副动词后面，宾语代词可以连在动词末尾。副动词连上代词后要加重音符号，如 \"verla\" 和 \"leyéndola\"。"
+  "t": "代词与动词原形、现在分词",
+  "x": "变位动词后面跟动词原形或现在分词时，宾语代词既可放在变位动词之前，也可接在动词原形或现在分词的末尾，两种都正确。公式：\"La quiero ver\" 等于 \"Quiero verla\"；\"La estoy leyendo\" 等于 \"Estoy leyéndola\"。接在现在分词上时要加重音符号：\"leyéndola\"、\"dándole\"。常见错误：\"Quiero la ver\"，应说 \"Quiero verla\"。小提示：代词绝不能放在两个动词之间。例句：\"Quiero verla y voy a llamarte.\"、\"Estoy leyéndola ahora.\"、\"Mis padres quieren verme en Navidad.\""
  },
  "prepositional-pronouns": {
-  "t": "介词后的代词",
-  "x": "大多数介词后用这些代词：mí、ti、él、ella、usted、nosotros、ellos。与 \"con\" 连用时，\"mí\" 和 \"ti\" 变成 \"conmigo\" 和 \"contigo\"。"
+  "t": "介词后的代词：mí, ti, conmigo",
+  "x": "大多数介词之后，西班牙语使用主格代词，但 \"yo\" 和 \"tú\" 要变成 \"mí\" 和 \"ti\"。公式：\"para mí, para ti, para él, para ella, para usted, para nosotros, para ellos\"。与 \"con\" 连用时有特殊形式 \"conmigo\" 和 \"contigo\"。常见错误：\"Este regalo es para tú\"，应说 \"Este regalo es para ti\"。小提示：\"mí\" 带重音符号，以区别于 \"mi\"（「我的」），而 \"ti\" 从不带重音符号。例句：\"Este regalo es para ti.\"、\"¿Vienes conmigo?\"、\"Ese carro es para mí, no para ti.\""
  },
  "personal-a": {
-  "t": "人称 a",
-  "x": "直接宾语是特定的人或宠物时，前面要加 \"a\"。事物前不用，如 \"Veo a mi tío\"，但 \"Veo la casa\"。"
+  "t": "指人的个人 a",
+  "x": "当直接宾语是特定的人或宠物时，在前面加 \"a\"。它没有对应的英语翻译，只是标明这个人是宾语。事物前不要用。公式：动词 + \"a\" + 人，如 \"Veo a mi tío\"，但动词 + 事物，如 \"Veo la casa\"。常见错误：\"Conozco tu hermano\"，应说 \"Conozco a tu hermano\"。小提示：如果宾语回答「谁？」就加 \"a\"；如果回答「什么？」就不加。记住 \"a\" + \"el\" 变成 \"al\"：\"Visito al doctor\"。例句：\"Conozco a tu hermano, pero no conozco su casa.\"、\"Busco a mi perro por todas partes.\""
  },
  "saber-conocer": {
-  "t": "saber 还是 conocer",
-  "x": "知识和技能用 \"saber\"：\"sé nadar\"。你熟悉的人和地方用 \"conocer\"：\"conozco a Ana\"。"
+  "t": "Saber 与 conocer：两种「知道」",
+  "x": "两个动词都表示「知道」，但用法不同。\"saber\" 用于事实、信息和学会的技能（后接动词原形表示「会」）。\"conocer\" 用于熟悉人、地方和事物。公式：\"saber\"：\"sé, sabes, sabe\"；\"conocer\"：\"conozco, conoces, conoce\"，对人时前面加 \"a\"。常见错误：\"Sé a tu hermano\"，应说 \"Conozco a tu hermano\"。小提示：如果你能与之见面或参观，用 \"conocer\"；如果你能学习或解释，用 \"saber\"。例句：\"Sé cocinar, pero no conozco este restaurante.\"、\"Mi abuela sabe tejer.\""
  },
  "ser-estar-contrast": {
-  "t": "ser 还是 estar",
-  "x": "持久的特征用 \"ser\"，如 \"es alta\"。会变化的状态用 \"estar\"，如 \"está enfermo\"。"
+  "t": "形容词前的 ser 与 estar",
+  "x": "两个动词都表示「是」。\"ser\" 用于某人或某物本身的样子：持久的特征、身份和性格。\"estar\" 用于现在的样子：状态、情况或结果。公式：\"ser\" + 形容词表示特征（\"es alta\"）；\"estar\" + 形容词表示状况（\"está enfermo\"）。常见错误：\"Mi hermano es enfermo\"，应说 \"Mi hermano está enfermo\"。小提示：问自己「这今天会变吗？」如果会，就用 \"estar\"。有些词意思会变：\"es aburrido\" 是「无聊的」，\"está aburrido\" 是「感到无聊」。例句：\"La sopa es buena, pero hoy está fría.\"、\"Mi casa es grande.\""
  },
  "tener-que-hay-que": {
-  "t": "Tener que 和 hay que",
-  "x": "个人的义务用 \"tener que\" 加动词原形：\"tengo que\"。一般性的规则用 \"hay que\" 加动词原形，不需要主语。"
+  "t": "Tener que 与 hay que：义务与必要",
+  "x": "表示个人义务，用 \"tener que\" 加动词原形：主语很重要，\"tener\" 随主语变化。表示对所有人都适用的一般必要性，用 \"hay que\" 加动词原形；\"hay\" 永不变化。公式：\"tengo\"、\"tienes\"、\"tiene\"、\"tenemos\"、\"tienen\" + \"que\" + 动词原形；\"hay que\" + 动词原形。常见错误：\"Yo hay que estudiar\"；应说 \"Tengo que estudiar\"。提示：\"hay que\" 意为'必须'，不分人称。例句：\"Tengo que ir al dentista.\"、\"Hay que llegar temprano.\"、\"Ustedes tienen que traer sus documentos.\""
  },
  "poder-querer-infinitive": {
-  "t": "Poder 和 querer",
-  "x": "\"poder\" 和 \"querer\" 后面直接接动词原形，不加介词：\"puedo ayudar\"、\"quiero comer\"。这两个动词的词干都有变化：e 变 ie，o 变 ue。"
+  "t": "Poder 和 querer + 动词原形",
+  "x": "\"poder\"（'能'）和 \"querer\"（'想要'）后面直接接动词原形，不加介词，用来提问、提供帮助和表达愿望。两者在现在时都会变词干，\"nosotros\" 除外：\"poder\" 是 o 变 ue，\"querer\" 是 e 变 ie。公式：\"puedo\"、\"puedes\"、\"puede\"、\"podemos\"、\"pueden\" + 动词原形；\"quiero\"、\"quieres\"、\"quiere\"、\"queremos\"、\"quieren\" + 动词原形。常见错误：\"Quiero a comer\"；应说 \"Quiero comer\"。提示：只变位第一个动词。例句：\"¿Puedes ayudarme?\"、\"Quiero aprender más.\"、\"Ellos no pueden venir.\""
  },
  "acabar-de": {
-  "t": "刚刚做了某事",
-  "x": "用 \"acabar de\" 加动词原形，表示某事刚刚发生。只有 \"acabar\" 用现在时变位：\"acabo de llegar\"。"
+  "t": "Acabar de + 动词原形：刚刚发生",
+  "x": "用 \"acabar de\" 加动词原形，表示某事刚刚发生。现在时中只有 \"acabar\" 变位，第二个动词保持原形。公式：\"acabo\"、\"acabas\"、\"acaba\"、\"acabamos\"、\"acaban\" + \"de\" + 动词原形。常见错误：想表达'我刚到'却说 \"Acabé de llegar\"；应说 \"Acabo de llegar\"。提示：英语用 'just' 加过去式，而西班牙语用 \"acabar\" 的现在时。例句：\"Acabo de llegar a casa.\"、\"Mis padres acaban de salir.\"、\"Ella acaba de comprar una bicicleta.\""
  },
  "por-para-basics": {
-  "t": "Por 和 para",
-  "x": "目的、目标或截止时间用 \"para\"，如 \"para el viernes\"。经过的地点或原因用 \"por\"，如 \"por el parque\" 和 \"gracias por\"。"
+  "t": "Por 和 para：初步用法",
+  "x": "目的、目标、接收者或截止时间用 \"para\"。经过某地以及原因（例如道谢时）用 \"por\"。公式：\"para\" + 动词原形、名词或日期；\"por\" + 地点或原因。常见错误：\"Gracias para tu ayuda\"；应说 \"Gracias por tu ayuda\"。提示：\"para\" 指向前方的目标，如'为了'；\"por\" 着眼于经过的路径或背后的原因。例句：\"Estudio para ser médico.\"、\"Camino por el parque.\"、\"Necesito el informe para el viernes.\""
  },
  "comparatives-regular": {
-  "t": "用 más 和 menos 比较",
-  "x": "比较两个事物时，用 \"más\" 或 \"menos\" 加形容词，再加 \"que\"：\"Mi casa es más grande que la tuya\"。"
+  "t": "用 más / menos ... que 比较",
+  "x": "比较两个不同的事物时，在形容词前用 \"más\"（'更多'）或 \"menos\"（'更少'），再用 \"que\" 表示'比'。形容词要与第一个名词保持一致。公式：A + \"ser\" + \"más\" 或 \"menos\" + 形容词 + \"que\" + B。常见错误：\"Mi casa es más grande de la tuya\"；应说 \"Mi casa es más grande que la tuya\"。提示：英语的 '-er' 词尾和 'more' 在西班牙语中都是 \"más\"；它也可用于名词，如 \"más verduras que\"。例句：\"Mi hermano es más alto que yo.\"、\"Una bicicleta es menos rápida que un tren.\"、\"Ella come más verduras que su hermano.\""
  },
  "superlatives": {
-  "t": "最……和最好的",
-  "x": "最高级用冠词加 \"más\" 或 \"menos\" 再加形容词，然后加 \"de\"：\"el más alto de la clase\"。不规则形式是 \"mejor\" 和 \"peor\"。"
+  "t": "最高级：el más、el mejor",
+  "x": "表示最……或最不……，用冠词加 \"más\" 或 \"menos\" 加形容词，范围用 \"de\"。不规则的 \"mejor\"（'最好'）和 \"peor\"（'最差'）本身已含'最'的意思，因此不加 \"más\"。公式：\"el\"、\"la\"、\"los\" 或 \"las\" + 名词 + \"más\" 或 \"menos\" + 形容词 + \"de\" + 范围；\"el mejor\"、\"la peor\"。常见错误：\"el más mejor\"；应说 \"el mejor\"。提示：'在城市里'是 \"de la ciudad\"，不用 \"en\"。例句：\"Es el mejor restaurante de la ciudad.\"、\"Este es el edificio más alto de la ciudad.\"、\"Julia es la persona más simpática de mi familia.\""
  },
  "tan-como": {
-  "t": "同样多",
-  "x": "表示两者相等，用 \"tan\" 加形容词再加 \"como\"。与名词连用时，用 \"tanto\" 并与名词一致：\"tantos libros como tú\"。"
+  "t": "Tan / tanto ... como：同等比较",
+  "x": "表示两者相等，用 \"tan\" 加形容词或副词再加 \"como\"。与名词连用时，用 \"tanto\" 加名词再加 \"como\"，且 \"tanto\" 要与名词一致。公式：\"tan\" + 形容词 + \"como\"；\"tanto\"、\"tanta\"、\"tantos\" 或 \"tantas\" + 名词 + \"como\"。常见错误：\"Mi casa es tan grande que la tuya\"；应说 \"Mi casa es tan grande como la tuya\"。提示：\"tan\" 永不变化，而 \"tanto\" 要与名词一致。例句：\"Mi casa es tan grande como la tuya.\"、\"Tengo tantos amigos como tú.\"、\"Ella no es tan rápida como su hermano.\""
  },
  "adverbs-mente": {
   "t": "以 -mente 结尾的副词",
-  "x": "许多副词由形容词的阴性形式加 \"-mente\" 构成：\"rápida\" 变成 \"rápidamente\"。保留形容词原有的重音符号，如 \"fácilmente\"。"
+  "x": "许多方式副词由形容词变来，回答'怎么样？'的问题。在形容词的阴性单数形式后加 \"-mente\"。如果形容词带书写重音，副词保留该重音；以 -e 或辅音结尾的形容词不变。公式：\"lenta\" 变成 \"lentamente\"；\"fácil\" 变成 \"fácilmente\"。常见错误：\"lentomente\"；应说 \"lentamente\"。提示：\"-mente\" 的作用类似英语的 '-ly'；要加在阴性形式后面。例句：\"Mi abuelo camina lentamente.\"、\"Ella habla claramente.\"、\"Resolvió el problema fácilmente.\""
  },
  "frequency-adverbs": {
-  "t": "频率副词",
-  "x": "频率副词表示你做某事的频繁程度：\"siempre\" 总是，\"a veces\" 有时，\"nunca\" 从不。\"nunca\" 放在动词前时，不要再加 \"no\"。"
+  "t": "频率副词：siempre、a veces、nunca",
+  "x": "频率副词表示做某事的频繁程度：\"siempre\"（'总是'）、\"casi siempre\"（'几乎总是'）、\"a veces\"（'有时'）、\"casi nunca\"（'几乎从不'）和 \"nunca\"（'从不'）。它们通常放在动词前。公式：副词 + 动词；\"no\" + 动词 + \"nunca\"。常见错误：\"Yo no nunca como carne\"；应说 \"Nunca como carne\"。提示：西班牙语允许双重否定：\"nunca\" 在动词后时，动词前要加 \"no\"；\"nunca\" 在前时，则不加 \"no\"。例句：\"Siempre desayuno temprano.\"、\"A veces voy al cine.\"、\"Nunca tomo café por la noche.\""
  },
  "ya-todavia": {
-  "t": "Ya 和 todavía",
-  "x": "用 \"ya\" 表示某事已经发生。用 \"todavía\" 表示某事仍然如此或尚未发生，如 \"todavía no\"。"
+  "t": "Ya 和 todavía：已经、仍然、还没",
+  "x": "事情已发生时，\"ya\" 表示'已经'，在疑问句中表示'……了吗'。\"todavía\" 表示'仍然'，与 \"no\" 连用则表示'还没'。两者通常放在动词前。公式：\"ya\" + 动词；\"todavía\" + 动词；\"todavía no\" + 动词。常见错误：想说'我还没吃晚饭'却说 \"Ya no he cenado\"；应说 \"Todavía no he cenado\"。提示：\"ya no\" 意为'不再'，是另一个概念，所以'还没'要用 \"todavía no\"。例句：\"Ya terminé.\"、\"Todavía no he cenado.\"、\"¿Ya terminaste la tarea?\""
  },
  "numbers-100-plus": {
-  "t": "一百以上的数字",
-  "x": "百位数要与名词的性一致：\"doscientos pesos\"、\"doscientas casas\"。单独使用 \"cien\"，后面还有其他数字时用 \"ciento\"，如 \"ciento veinte\"。"
+  "t": "100 以上的数字：百与千",
+  "x": "百位数要与所数的名词在性上一致：\"doscientos pesos\"、\"doscientas casas\"。正好 100 以及在 \"mil\" 或 \"millones\" 前用 \"cien\"；在十位数和个位数前用 \"ciento\"。\"Mil\"（'千'）永不变化。不规则的百位数有 \"quinientos\"、\"setecientos\" 和 \"novecientos\"。公式：\"ciento\" + 数字；\"mil\" + 百位 + 十位。常见错误：\"cien veinte\"；应说 \"ciento veinte\"。提示：\"cien\" 绝不放在十位数或个位数前：\"ciento uno\"。例句：\"Cuesta mil doscientos pesos.\"、\"Hay setecientas sillas.\"、\"Mi ciudad tiene ciento veinte mil habitantes.\""
  },
  "ordinal-numbers": {
-  "t": "序数词",
-  "x": "序数词如 \"primero\"、\"segundo\" 和 \"tercero\" 要与名词一致。\"Primero\" 和 \"tercero\" 在阳性名词前变成 \"primer\" 和 \"tercer\"。"
+  "t": "序数词：primero 到 décimo",
+  "x": "序数词表示位置：楼层、日期和顺序。它们在性和数上与名词一致，如 \"primero\" 和 \"primera\"。\"Primero\" 和 \"tercero\" 在阳性单数名词前要去掉词尾的 -o。公式：\"primero\"、\"segundo\"、\"tercero\"、\"cuarto\"、\"quinto\"、\"sexto\"、\"séptimo\"、\"octavo\"、\"noveno\"、\"décimo\"。常见错误：\"el tercero piso\"；应说 \"el tercer piso\"。提示：第十以后，人们通常用普通数字，如 \"el piso doce\"。例句：\"Vivo en el tercer piso.\"、\"Es la primera vez que viajo a Chile.\"、\"Febrero es el segundo mes del año.\""
  },
  "place-prepositions": {
-  "t": "方位介词",
-  "x": "\"debajo de\"、\"enfrente de\" 和 \"cerca de\" 等短语表示某物的位置。在 \"el\" 前，\"de\" 变成 \"del\"：\"enfrente del banco\"。"
+  "t": "表示位置的介词",
+  "x": "\"al lado de\"、\"enfrente de\"、\"cerca de\"、\"lejos de\"、\"debajo de\" 等短语，加上 \"entre\" 一词，用来说明事物所在的位置，通常与 \"estar\" 连用。它们大多以 \"de\" 结尾，而 \"de\" 在 \"el\" 前要缩合为 \"del\"。公式：\"estar\" + 位置短语如 \"cerca de\" + 名词；\"de\" + \"el\" 变成 \"del\"。常见错误：\"enfrente de el banco\"；应说 \"enfrente del banco\"。提示：\"entre\" 后不加 \"de\"，它直接连接两个事物。例句：\"El banco está al lado del parque.\"、\"La farmacia está enfrente del banco.\"、\"Mi casa está cerca de la escuela.\""
  },
  "time-hace": {
-  "t": "用 hace 表示多久以前",
-  "x": "在过去时动词后用 \"hace\" 加一段时间，表示某事发生在多久以前：\"Llegué hace una semana\"。用 \"desde hace\" 表示持续到现在的事。"
+  "t": "Hace + 时间：多久以前",
+  "x": "用 \"hace\" 加一段时间，再配合过去时动词，表示某事发生在多久以前。用 \"desde hace\" 加一段时间，再配合现在时动词，表示从过去开始并持续到现在的事。公式：过去时动词 + \"hace\" + 时间；现在时动词 + \"desde hace\" + 时间。常见错误：\"Llegué desde hace tres días\"；应说 \"Llegué hace tres días\"。提示：英语把 'ago' 放在末尾，而西班牙语把 \"hace\" 放在前面，且它永不变化：\"hace un año\"、\"hace tres años\"。例句：\"Llegué hace tres días.\"、\"Mi tía se mudó hace cinco meses.\"、\"Vivo aquí desde hace dos años.\""
  },
  "question-por-que": {
-  "t": "Por qué 和 porque",
-  "x": "提问时把 \"por qué\" 写成两个词并带重音符号。回答时把 \"porque\" 写成一个词，不带重音符号：\"¿Por qué estudias? Porque me gusta\"。"
+  "t": "Por qué 与 porque：提问与回答",
+  "x": "在直接和间接疑问句中，问'为什么'要把 \"por qué\" 写成两个词并带重音。给出原因、表示'因为'时，把 \"porque\" 写成一个词且不带重音。公式：疑问用 \"por qué\"；回答用 \"porque\"。常见错误：\"¿Porque estás triste?\"；应说 \"¿Por qué estás triste?\"。提示：疑问词带重音，回答词不带，所以'为什么'是两个词，'因为'是一个词。例句：\"¿Por qué estudias español?\"、\"Porque me encanta.\"、\"Dime por qué llegaste tarde.\""
  },
  "cause-consequence-simple": {
-  "t": "因为和所以",
-  "x": "用 \"porque\" 说明原因。用 \"así que\" 或 \"por eso\" 说明结果：\"Llovía, así que me quedé en casa\"。"
+  "t": "Porque、por eso、así que：原因与结果",
+  "x": "连接原因和结果时，原因用 \"porque\"，结果用 \"por eso\" 或 \"así que\"。\"Porque\" 引出原因；\"por eso\" 和 \"así que\" 引出结果，所以用它们时原因在前。公式：结果 + \"porque\" + 原因；原因 + \"así que\" 或 \"por eso\" + 结果。常见错误：\"Llovía, porque me quedé en casa\"；应说 \"Llovía, así que me quedé en casa\"。提示：\"así que\" 意为'所以'，\"por eso\" 意为'这就是为什么'。例句：\"No salí porque llovía.\"、\"Llovía, así que me quedé en casa.\"、\"Tengo hambre; por eso voy a comer algo.\""
  },
  "relative-que-simple": {
-  "t": "用 que 引导的关系从句",
-  "x": "用 \"que\" 把名词与关于它的更多信息连接起来。它可以指人，也可以指物：\"el libro que compré\"。"
+  "t": "带 que 的关系从句",
+  "x": "用 \"que\" 把名词与关于它的更多信息连接起来。它既可指人也可指物，新的从句紧跟在名词后面。公式：名词 + \"que\" + 动词，或名词 + \"que\" + 主语 + 动词。常见错误：\"El libro que lo compré es bueno\"；应说 \"El libro que compré es bueno\"。提示：英语常省略 'that'，如 'the book I bought'，但西班牙语从不省略 \"que\"，也不用 \"lo\" 或 \"la\" 重复名词。例句：\"La casa que vendieron es muy grande.\"、\"Tengo un amigo que vive en Canadá.\"、\"El libro que me prestaste es muy interesante.\""
  },
  "future-simple-regular": {
   "t": "简单将来时：规则动词",
-  "x": "谈论将来时，在完整的动词原形后加词尾：-é、-ás、-á、-emos、-án。例如：\"hablaré\"、\"comerán\"。"
+  "x": "简单将来时用来谈论计划、预测和承诺。把词尾加在整个动词原形上，不变词干，-ar、-er、-ir 动词都一样。公式：动词原形 + \"-é\"、\"-ás\"、\"-á\"、\"-emos\"、\"-án\"。常见错误：\"Ustedes comerás\"；应说 \"Ustedes comerán\"。提示：三类动词的词尾相同，且除 \"-emos\" 外都有书写重音。例句：\"Mañana llamaré a mi tía.\"、\"Te escribiré pronto.\"、\"Ustedes estarán muy contentos con el resultado.\""
  },
  "future-irregular": {
   "t": "不规则的将来时词干",
-  "x": "有些动词在将来时中词干会变，但词尾不变：\"tendr-\"、\"har-\"、\"podr-\"、\"dir-\"、\"saldr-\"、\"vendr-\"。"
+  "x": "少数常用动词在将来时中会改变词干，但词尾与规则动词相同，因此不使用完整的动词原形。公式：词干 + \"-é\"、\"-ás\"、\"-á\"、\"-emos\"、\"-án\"。词干：\"tendr-\"、\"har-\"、\"podr-\"、\"dir-\"、\"saldr-\"、\"vendr-\"、\"sabr-\"、\"querr-\"、\"pondr-\"。常见错误：\"tenerá\"；应说 \"tendrá\"。提示：多数动词去掉词尾元音，如 \"podr-\"；有些则改加 d，如 \"salir\" 变成 \"saldr-\"；\"har-\" 和 \"dir-\" 少了一个音节。例句：\"Tendré tiempo el sábado.\"、\"Haré las compras mañana.\"、\"Ellos me dirán la verdad.\""
  },
  "future-probability": {
-  "t": "用将来时表示猜测",
-  "x": "将来时可以用来猜测现在的情况，意思是“大概”。例如：\"Estará en casa\" 的意思是他大概在家。"
+  "t": "表推测的将来时：猜测现在",
+  "x": "西班牙语用将来时来猜测现在的情况，类似英语的 'must be' 或 'probably'。动作发生在现在而非以后，语境表明这是一种猜测。公式：将来时形式 = '大概' + 现在时含义。常见错误：\"Pedro estaré en la oficina\"；应说 \"Pedro estará en la oficina\"。提示：用于猜测，以及大约的时间或价格；对已知的事实则用现在时。例句：\"Ya serán las diez.\"、\"Estará en casa.\"、\"Ese abrigo será muy caro porque es de cuero.\""
  },
  "conditional-polite": {
-  "t": "用条件式礼貌地请求",
-  "x": "条件式让请求听起来更委婉、更礼貌。常用 \"podría\"、\"querría\" 和 \"me gustaría\"。例如：\"¿Podría ayudarme?\""
+  "t": "表示礼貌请求的条件式",
+  "x": "条件式让请求、提议和愿望听起来比现在时更委婉、更礼貌。它由动词原形，或 \"podr-\"、\"querr-\" 这样的词干，加上 \"-ía\"、\"-ías\"、\"-ía\"、\"-íamos\"、\"-ían\" 构成。最常用的形式是 \"podría\"（'可以'）、\"querría\"（'我想要'）和 \"me gustaría\"（'我想要'）。常见错误：\"Me gustarías un té\"；应说 \"Me gustaría un té\"。提示：配合 \"usted\" 使用时，条件式在商店、酒店和办公室里听起来很礼貌。例句：\"¿Podría abrir la ventana?\"、\"Me gustaría un té.\"、\"Buenas tardes, querría una habitación doble.\""
  },
  "conditional-advice": {
-  "t": "提出建议",
-  "x": "提建议时，用 \"deber\" 的条件式，或者用 \"yo que tú\" 加条件式。例如：\"Deberías descansar\"。"
+  "t": "表示建议的条件式",
+  "x": "提建议时，用 \"deber\" 的条件式，或 \"yo que tú\" 加条件式，意为'如果我是你'。两者都比命令更委婉。公式：\"debería\"、\"deberías\"、\"deberían\"；\"yo que tú\" + 条件式。常见错误：\"Yo que tú, hablaré con ella\"；应说 \"Yo que tú, hablaría con ella\"。提示：\"debes\" 听起来像命令，而 \"deberías\" 听起来像英语的 'should'。例句：\"Deberías descansar.\"、\"Yo que tú, hablaría con ella.\"、\"Ustedes deberían comer menos azúcar.\""
  },
  "past-perfect": {
-  "t": "过去完成时",
-  "x": "用 \"había\" 加过去分词，表示发生在另一个过去动作之前的动作。例如：\"Ya había salido\" 的意思是他已经离开了。"
+  "t": "过去完成时：pluscuamperfecto",
+  "x": "过去完成时表示一个过去的动作发生在另一个过去的动作或时刻之前。公式：\"había\"、\"habías\"、\"había\"、\"habíamos\"、\"habían\" + 过去分词（\"-ado\" 或 \"-ido\"）。常见错误：\"La película ya ha empezado cuando llegamos\"；应说 \"La película ya había empezado cuando llegamos\"。提示：\"había\" 相当于英语的 'had'，分词永不变化；不规则的有 \"visto\"、\"hecho\" 和 \"dicho\"。例句：\"Cuando llegamos, la película ya había empezado.\"、\"Nunca había visto el mar.\"、\"Ellos ya habían salido.\""
  },
  "pret-vs-imperfect-narrative": {
-  "t": "故事中的两种过去时",
-  "x": "讲故事时，背景和反复发生的动作用未完成过去时。发生并结束的事件用简单过去时。例如：\"Dormía cuando sonó el teléfono\"。"
+  "t": "故事中的简单过去时与未完成过去时",
+  "x": "在故事里，未完成过去时用来铺设场景：背景、天气、感受和反复的动作。简单过去时推动情节，表示开始、发生或结束的事件。简单过去时的事件常常打断未完成过去时的动作。公式：未完成过去时（\"-aba\"、\"-ía\"）表场景 + 简单过去时（\"-é\"、\"-ó\"、\"-ió\"）表事件。常见错误：\"Dormí cuando sonó el teléfono\"；应说 \"Dormía cuando sonó el teléfono\"。提示：未完成过去时是舞台，简单过去时是动作。例句：\"Era de noche y llovía cuando sonó el teléfono.\"、\"Cuando era niña, jugaba con mis primos.\""
  },
  "pret-meaning-change": {
-  "t": "过去时中词义改变的动词",
-  "x": "有些动词在简单过去时中意思会变。\"Supe\" 的意思是“我得知了”，\"conocí\" 的意思是“我认识了”，\"pude\" 的意思是“我成功做到了”。"
+  "t": "在简单过去时中改变含义的动词",
+  "x": "有些动词在未完成过去时和简单过去时中含义不同，后者带有事件的意味。\"saber\" 的 \"sabía\" 是'我知道（过去）'，\"supe\" 是'我得知'。\"conocer\" 的 \"conocí\" 是'我认识了'。\"poder\" 的 \"pude\" 是'我成功做到了'，\"no pude\" 是'我没能做到'。\"querer\" 的 \"quise\" 是'我试过'。常见错误：想说'我得知'却说 \"Ayer sabía la verdad\"；应说 \"Ayer supe la verdad\"。提示：简单过去时标示的是单一时刻。例句：\"Ayer supe la verdad.\"、\"Conocí a su hermano en la fiesta.\"、\"Por fin pude abrir la puerta.\""
  },
  "perfect-vs-preterite": {
-  "t": "现在完成时还是简单过去时",
-  "x": "到现在为止的经历或尚未结束的时间段用现在完成时。已经结束的时间用简单过去时。例如：\"Esta semana he trabajado\" 和 \"Ayer trabajé\"。"
+  "t": "现在完成时与简单过去时",
+  "x": "现在完成时用于截至目前的经历，或尚未结束的时段，如'今年'或'这周'。简单过去时用于已结束时间内的动作，如'昨天'或'去年'。公式：\"he\"、\"has\"、\"ha\"、\"hemos\"、\"han\" + 分词；已结束的时间用简单过去时。常见错误：\"Ayer he ido al mercado\"；应说 \"Ayer fui al mercado\"。提示：时间词可以作为指引，不过许多拉丁美洲人更多使用简单过去时。例句：\"Este año he viajado mucho.\"、\"El año pasado viajé poco.\"、\"Hasta ahora nunca he probado sushi.\""
  },
  "past-progressive": {
-  "t": "过去正在进行的动作",
-  "x": "用 \"estaba\" 加副动词，描述过去正在进行的动作。例如：\"Estaba cocinando cuando llegaste\"。"
+  "t": "未完成过去时的 estar + 现在分词",
+  "x": "用 \"estaba\" 加现在分词，描述过去某一时刻正在进行的动作，这个动作常被另一个事件打断。公式：\"estaba\"、\"estabas\"、\"estaba\"、\"estábamos\"、\"estaban\" + 现在分词（\"-ando\" 或 \"-iendo\"）。常见错误：\"Estaba cocinado cuando llegaste\"；应说 \"Estaba cocinando cuando llegaste\"。提示：只有 \"estar\" 变位；现在分词永不变化，就像英语的 '-ing'。例句：\"Estaba cocinando cuando llegaste.\"、\"Mis hijos estaban jugando en el parque.\"、\"Nosotros estábamos viendo una película.\""
  },
  "subj-present-forms": {
-  "t": "虚拟式现在时的形式",
-  "x": "构成虚拟式现在时：取现在时的 \"yo\" 形式，去掉 -o，再加相反的元音：-ar 动词加 -e，-er 和 -ir 动词加 -a。例如：\"tenga\"、\"cierres\"。"
+  "t": "虚拟式现在时的变位",
+  "x": "虚拟式现在时用在某些表达之后，例如愿望和希望。构成方法：取直陈式现在时的 \"yo\" 形式，去掉 \"-o\"，再加相反的元音：-ar 动词加 \"-e\" 词尾，-er 和 -ir 动词加 \"-a\" 词尾。公式：\"hablo\" 变成 \"hable\"；\"tengo\" 变成 \"tenga\"；\"cierro\" 变成 \"cierre\"。常见错误：\"Espero que tienes un buen viaje\"；应说 \"Espero que tengas un buen viaje\"。提示：-ar 动词换成 e，-er 和 -ir 动词换成 a。例句：\"Espero que tengas un buen viaje.\"、\"Ojalá que Marta vuelva pronto.\""
  },
  "subj-wishes": {
-  "t": "表示愿望后用虚拟式",
-  "x": "在表示想要、请求和偏好的动词后，如果主语不同，就用 \"que\" 加虚拟式。例如：\"Quiero que vengas\"。"
+  "t": "愿望和请求之后的虚拟式",
+  "x": "在表示想要、请求和偏好的动词之后，当主语改变时（我想要，你去做），用 \"que\" 加虚拟式。如果主语不变，则改用动词原形。公式：\"querer\"、\"pedir\" 或 \"preferir\" + \"que\" + 虚拟式。常见错误：\"Quiero que vienes a mi fiesta\"；应说 \"Quiero que vengas a mi fiesta\"。提示：一个主语用动词原形：\"Quiero comer\"；两个主语用虚拟式：\"Quiero que comas\"。例句：\"Quiero que vengas a mi fiesta.\"、\"Te pido que me ayudes con la tarea.\"、\"El profesor prefiere que trabajemos en silencio.\""
  },
  "subj-emotion": {
-  "t": "表示情感后用虚拟式",
-  "x": "在 \"me alegra que\" 和 \"lamento que\" 等表达感受的短语后，如果主语不同，就用虚拟式。例如：\"Me alegra que estés aquí\"。"
+  "t": "情感表达之后的虚拟式",
+  "x": "在表示感受的表达之后，如 \"me alegra que\"、\"lamento que\"、\"siento que\" 和 \"me molesta que\"，当主语改变时要用虚拟式。感受在主句中，虚拟式动词说明原因。公式：感受表达 + \"que\" + 虚拟式。常见错误：\"Me alegra que estás aquí\"；应说 \"Me alegra que estés aquí\"。提示：主语相同时，用动词原形：\"Me alegra estar aquí\"。例句：\"Me alegra que estés aquí.\"、\"Lamento que ustedes no puedan venir a la boda.\"、\"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
   "t": "表示怀疑后用虚拟式",

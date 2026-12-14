@@ -120,244 +120,244 @@
   "x": "曜日と月は小文字で書き、日付は数字、\"de\"、月の順に並べます。公式：\"el\" + 数字 + \"de\" + 月。例：\"el cinco de mayo\"。曜日は \"lunes\"、\"martes\"、\"miércoles\"、\"jueves\"、\"viernes\"、\"sábado\"、\"domingo\" です。よくある間違い：\"Mi cumpleaños es el cinco en mayo.\"　正しくは \"Mi cumpleaños es el cinco de mayo.\" ポイント：\"el\" + 曜日は、その日「に」を表します：\"el lunes\"。例文：\"Mi cumpleaños es el cinco de mayo.\"、\"El martes voy al banco.\"、\"Después de marzo viene abril.\""
  },
  "weather-hacer": {
-  "t": "天気の言い方",
-  "x": "ほとんどの天気には\"hace\"を使います。例:\"hace calor\"、\"hace frío\"。一部の名詞には\"hay\"を使います。例:\"hay lluvia\"。雨には\"llueve\"を使います。"
+  "t": "天気：hacer・hay・llover",
+  "x": "スペイン語の天気表現は三人称単数の動詞だけを使います。気温や天候には \"hace\"（「寒さを作る」）、空や空気中にあるものには \"hay\"（「ある」）、雨には \"llover\" を使い、o が ue に変わります。公式：\"hace\" + calor/frío/sol/viento；\"hay\" + niebla/nubes/tormenta；\"llueve\"。よくある間違い：\"Es calor\" ではなく \"Hace calor\" と言います。ヒント：英語は「暑い」という形ですが、スペイン語は「暑さを作る」と言うので、\"calor\" や \"frío\" には \"ser\" も \"estar\" も使いません。例文：\"Hoy hace frío y llueve.\"、\"Hay mucho viento.\""
  },
  "muy-mucho": {
-  "t": "muyとmucho",
-  "x": "\"muy\"は形容詞や副詞の前に置き、\"mucho\"は動詞の後ろに置きます。例:\"muy rico\"、\"como mucho\"。"
+  "t": "Muy と mucho：とても・たくさん",
+  "x": "どちらも程度を表しますが、置く位置が違います。\"Muy\"（「とても」）は形容詞や他の副詞の前に置き、形は変わりません。\"Mucho\"（「たくさん」）は動詞の後に置き、これも変わりません。名詞の前では形容詞になり、\"muchos libros\" のように一致します。公式：\"muy\" + 形容詞/副詞；動詞 + \"mucho\"。よくある間違い：\"Es mucho rico\" ではなく \"Es muy rico\" と言います。ヒント：後ろの語を見ます。状態を表す語には \"muy\"、動作には \"mucho\" です。例文：\"La sopa está muy rica.\"、\"Mi hermano duerme mucho.\"、\"Ella camina muy rápido.\""
  },
  "tambien-tampoco": {
-  "t": "tambiénとtampoco",
-  "x": "肯定文に同意するときは\"también\"、否定文に同意するときは\"tampoco\"を使います。例:\"Yo también trabajo.\"、\"Ella tampoco come carne.\""
+  "t": "También と tampoco：〜も・〜もない",
+  "x": "肯定文に同意するときは \"también\"（「〜も」）、否定文に同意するときは \"tampoco\"（「〜も…ない」）を使います。どちらも主語代名詞の後で単独の返事にできます。公式：肯定の内容 + \"también\"；否定の内容 + \"tampoco\"（例：\"Yo tampoco\"）。よくある間違い：\"Yo no como carne también\" ではなく \"Yo tampoco como carne\" と言います。ヒント：\"tampoco\" 自体に否定の意味があるので、動詞の前では \"no\" を足しません。「彼女も食べない」は \"Ella tampoco come\" です。例文：\"Yo también trabajo.\"、\"Ella tampoco come carne.\"、\"A mí también me gusta el helado.\""
  },
  "formal-usted": {
-  "t": "túとusted",
-  "x": "友達・家族・子どもには\"tú\"を使います。年上の人や知らない人には、丁寧な\"usted\"を使います。ustedの動詞の形はélやellaと同じです。例:\"¿Cómo está usted?\""
+  "t": "Tú と usted：くだけた「あなた」と丁寧な「あなた」",
+  "x": "スペイン語には、一人の相手に「あなた」と言う方法が二つあります。友人・家族・子ども・同年代には \"tú\"、年上の人・初対面の人・丁寧な場面や仕事の場面では \"usted\" を使います。公式：\"tú\" + 二人称の動詞（\"estás\"）；\"usted\" + 三人称単数の動詞（\"está\"）で、\"él\" や \"ella\" と同じ形です。よくある間違い：\"¿Cómo estás usted?\" ではなく \"¿Cómo está usted?\" と言います。ヒント：\"usted\" は「彼・彼女」の動詞を借りているので、敬意と距離を感じさせます。例文：\"¿Cómo está usted, señora López?\"、\"Abuela, ¿cómo estás hoy?\""
  },
  "basic-connectors": {
-  "t": "つなぎ言葉:y, pero, o",
-  "x": "\"y\"は追加、\"pero\"は対比、\"o\"は選択、\"porque\"は理由を表します。例:\"Estudio español porque me gusta.\""
+  "t": "考えをつなぐ：y・pero・porque・o",
+  "x": "四つの小さな語で短い考えをつなぎます。\"Y\" は追加（「そして」）、\"pero\" は対比（「しかし」）、\"porque\" は理由（「なぜなら」）、\"o\" は選択（「または」）を表します。公式：考え1 + 接続詞 + 考え2。\"pero\" の前にはコンマを置きます。よくある間違い：\"Estudio español pero me gusta\" ではなく \"Estudio español porque me gusta\" と言います。二つ目の考えは対比ではなく理由だからです。ヒント：\"porque\" は一語で \"¿Por qué?\" への答えになり、二語の \"por qué\" は質問するときだけ使います。例文：\"Estudio español porque me gusta, pero es difícil.\"、\"¿Quieres té o café con el desayuno?\""
  },
  "ir-a-near-future": {
-  "t": "Ir a + 不定詞",
-  "x": "\"ir\"の活用形、\"a\"、不定詞の順に並べて、これからすることを言います。例:\"Voy a comer.\""
+  "t": "Ir a + 不定詞：予定と近い未来",
+  "x": "\"ir a\" に不定詞を続けて、予定やもうすぐ起こることを表します。日常のスペイン語で近い未来を言う最も一般的な方法です。公式：活用した \"ir\"（\"voy, vas, va, vamos, van\"）+ \"a\" + 不定詞。よくある間違い：\"Voy comer\" ではなく \"Voy a comer\" と言います。ヒント：英語の 'I am going to eat' と同じ働きで、人称で変わるのは \"ir\" だけです。小さな \"a\" は省けず、二つ目の動詞はいつも不定詞のままです。例文：\"Esta tarde voy a comer con mi tía.\"、\"Mis amigos van a viajar en diciembre.\"、\"Vamos a cenar en casa.\""
  },
  "pret-regular": {
   "t": "規則動詞の点過去",
-  "x": "点過去は終わった動作に使います。-ar動詞は -é, -aste, -ó, -amos, -aron、-er・-ir動詞は -í, -iste, -ió, -imos, -ieron を付けます。例:\"hablé\"、\"comí\"。"
+  "x": "点過去は、過去の特定の時点で終わった完結した動作を表します。-ar、-er、-ir を取って語尾を付けます。公式：-ar 動詞：-é, -aste, -ó, -amos, -aron；-er と -ir 動詞：-í, -iste, -ió, -imos, -ieron。よくある間違い：\"Ayer yo hablo con Luis\" ではなく \"Ayer hablé con Luis\" と言います。ヒント：アクセント記号が大切で、\"hablo\" は現在、\"habló\" は過去です。-ar 動詞の \"nosotros\" の形 \"hablamos\" は現在と過去で同じです。例文：\"Ayer comí tacos y hablé con Luis.\"、\"Ella escribió un correo a su jefe.\"、\"Ustedes bailaron mucho.\""
  },
  "pret-ser-ir": {
-  "t": "serとirの点過去",
-  "x": "\"ser\"と\"ir\"の点過去は同じ形です:fui, fuiste, fue, fuimos, fueron。「だった」か「行った」かは文脈で判断します。"
+  "t": "ser と ir の点過去：fui, fue",
+  "x": "点過去では、\"ser\"（「である」）と \"ir\"（「行く」）の活用がまったく同じなので、「だった」なのか「行った」なのかは文脈で判断します。終わった出来事に使います。出かけた旅行や、終わった良い出来事・悪い出来事などです。公式：\"fui, fuiste, fue, fuimos, fueron\"。よくある間違い：\"Ayer yo fue al cine\" ではなく \"Ayer yo fui al cine\" と言います。ヒント：\"a\" の後なら「行った」（\"fui a\"）、形容詞や名詞の前なら「だった」（\"fue buena\"）の意味です。例文：\"Fui al cine y la película fue buena.\"、\"El año pasado fuimos a México.\""
  },
  "pret-irregular-common": {
   "t": "よく使う不規則な点過去",
-  "x": "よく使う動詞の中には、点過去で語幹が不規則になるものがあります。例:\"hacer\"(hic-)、\"tener\"(tuv-)、\"dar\"(di-)。語尾にはアクセント記号が付きません。例:\"hice\"、\"tuvo\"。"
+  "x": "とてもよく使う多くの動詞は、点過去で不規則な語幹を持ち、アクセント記号のない一組の語尾を取ります。公式：語幹 + -e, -iste, -o, -imos, -ieron。語幹：\"hacer\" は hic-（él は \"hizo\"）、\"tener\" は tuv-、\"estar\" は estuv-、\"poder\" は pud-、\"decir\" は dij-（語尾は -eron：\"dijeron\"）。動詞 \"dar\" は独自の形 \"di\" と \"dio\" を持ちます。よくある間違い：\"Yo hací la tarea\" ではなく \"Yo hice la tarea\" と言います。ヒント：\"hice\" や \"tuvo\" にはアクセント記号がありません。規則動詞の \"hablé\" や \"habló\" とは違います。例文：\"Hice la cena y tuve una llamada.\"、\"Mi mamá me dio un regalo.\""
  },
  "pret-stem-change-3rd": {
-  "t": "点過去の語幹変化:e→i",
-  "x": "現在形で語幹変化をする-ir動詞は、点過去では三人称だけ、eがiに、oがuに変わります。例:\"pidió\"、\"durmió\"、\"pidieron\"、\"durmieron\"。"
+  "t": "点過去の語幹変化：pidió, durmió",
+  "x": "現在形で語幹が変わる -ir 動詞は、点過去でもう一度変わりますが、三人称の単数と複数だけです。e は i に、o は u になります。公式：規則的な語尾に新しい母音：\"pedir\"は \"pidió, pidieron\"、\"dormir\"は \"durmió, durmieron\"、\"servir\"は \"sirvieron\" になります。よくある間違い：\"Ella dormió poco\" ではなく \"Ella durmió poco\" と言います。ヒント：これは -ir 動詞だけです。\"pensar\" や \"volver\" は点過去では変わりません。例文：\"Ella durmió poco y pidió un café.\"、\"Los meseros sirvieron la sopa.\""
  },
  "pret-spelling-changes": {
-  "t": "点過去の綴りの変化",
-  "x": "点過去では、音を保つために綴りが変わる動詞があります。yoの形で、-carは-qué、-garは-gué、-zarは-céになります。例:\"busqué\"、\"llegué\"。"
+  "t": "点過去の綴り変化：llegué, busqué",
+  "x": "一部の動詞は、点過去の \"yo\" の形で綴りが変わり、語末の子音が -é の前でも同じ音を保ちます。公式：-car は -qué（\"buscar\"：\"busqué\"）、-gar は -gué（\"llegar\"：\"llegué\"）、-zar は -cé（\"empezar\"：\"empecé\"）になります。また、母音に挟まれたアクセントのない i は y になります：\"leer\" は \"leyó\" と \"leyeron\" です。よくある間違い：\"Llegé temprano\" ではなく \"Llegué temprano\" と言います。ヒント：-car、-gar、-zar 動詞で変わるのは \"yo\" だけで、\"llegaste\" や \"llegó\" は普通に綴ります。例文：\"Llegué temprano y busqué la llave.\"、\"Empecé a trabajar ayer.\"、\"Ella leyó el periódico.\""
  },
  "imperfect-regular": {
   "t": "規則動詞の線過去",
-  "x": "線過去は、過去の習慣や継続中の状況を表します。-ar動詞には -aba, -abas, -aba, -ábamos, -aban、-er・-ir動詞には -ía, -ías, -ía, -íamos, -ían を付けます。"
+  "x": "線過去は、過去の習慣、繰り返された動作、進行中の場面、つまり当時のありさまを、いつ終わったかを言わずに表します。公式：-ar 動詞：-aba, -abas, -aba, -ábamos, -aban；-er と -ir 動詞：-ía, -ías, -ía, -íamos, -ían。よくある間違い：\"Nosotros jugabamos\" ではなく \"Nosotros jugábamos\" と言います。ヒント：「よく〜したものだ」や「〜していた」と訳せます。アクセント記号は -ar 動詞では -ábamos に、-er/-ir 動詞ではすべての形の í に付きます。例文：\"De niño jugaba en el parque y comía helado.\"、\"Mi abuela hacía pan.\"、\"Tú caminabas mucho en Lima.\""
  },
  "imperfect-irregular": {
-  "t": "serとirとverの線過去",
-  "x": "線過去で不規則なのは3つの動詞だけです。\"ser\"(era, eras, era, éramos, eran)、\"ir\"(iba, ibas, iba, íbamos, iban)、\"ver\"(veía, veías, veía, veíamos, veían)。"
+  "t": "ser・ir・ver の線過去",
+  "x": "線過去で不規則なのは \"ser\"、\"ir\"、\"ver\" の三つだけです。他の線過去と同じように、描写、習慣、過去の状態に使います。公式：\"ser\"：\"era, eras, era, éramos, eran\"；\"ir\"：\"iba, ibas, iba, íbamos, iban\"；\"ver\"：\"veía, veías, veía, veíamos, veían\"。よくある間違い：\"Antes yo soy tímido\" ではなく \"Antes yo era tímido\" と言います。ヒント：点過去では \"ser\" と \"ir\" が \"fui\" を共有しますが、線過去では別の形です。\"era\" は「だった」、\"iba\" は「よく行っていた」です。例文：\"Antes era tímido.\"、\"Íbamos a la playa.\"、\"Veíamos películas los sábados.\""
  },
  "pret-vs-imperfect-intro": {
-  "t": "点過去と線過去",
-  "x": "進行中の背景の動作や習慣には線過去、終わった動作や突然の出来事には点過去を使います。例:\"Dormía cuando sonó el teléfono.\""
+  "t": "点過去と線過去：最初の対比",
+  "x": "線過去は背景に使います。進行中だったこと、習慣、描写です。点過去は、起こった出来事、割り込んだ出来事、終わった出来事に使います。公式：線過去（場面）+ \"cuando\" + 点過去（出来事）。よくある間違い：\"Dormí cuando sonó el teléfono\" ではなく \"Dormía cuando sonó el teléfono\" と言います。ヒント：映画を思い浮かべましょう。線過去は流れ続ける背景の景色、点過去はそこに突然割り込む動作です。例文：\"Cuando llegué, mi hermana dormía.\"、\"Mientras preparaba la cena, sonó el teléfono.\"、\"Hacía sol cuando vi a mi tía en el mercado.\""
  },
  "present-progressive": {
-  "t": "今していること",
-  "x": "今起きていることは、\"estar\"と現在分詞(ジェルンディオ)で表します。現在分詞は、-ar動詞は-ando、-er・-ir動詞は-iendoで終わります。例:\"estoy cocinando\"。"
+  "t": "Estar + 現在分詞：今起きていること",
+  "x": "\"estar\" に現在分詞（-ando/-iendo の形）を付けて、動作がまさに今進行中であることを表します。公式：\"estoy, estás, está, estamos, están\" + 語幹 + -ando（-ar 動詞）、-iendo（-er と -ir 動詞）。よくある間違い：\"Estoy cocinado\" ではなく \"Estoy cocinando\" と言います。ヒント：現在分詞は性・数で変わらず、変わるのは \"estar\" だけです。一部は不規則で、\"leer\" は \"leyendo\"、\"dormir\" は \"durmiendo\" になります。例文：\"Estoy cocinando y mi hermano está leyendo.\"、\"¿Qué están haciendo ustedes?\""
  },
  "present-perfect-intro": {
-  "t": "現在完了",
-  "x": "最近の経験を話すには、現在形の\"haber\"と過去分詞を使います:he, has, ha, hemos, han + hablado や comido。例:\"he comido\"。"
+  "t": "現在完了：he comido, has visto",
+  "x": "現在完了は過去と今をつなぎます。最近の経験、まだ終わっていない期間内の動作（\"hoy\"、\"esta semana\"）、そしてすでに起こったかどうかを表します。公式：\"he, has, ha, hemos, han\" + 過去分詞（-ar 動詞は -ado、-er と -ir 動詞は -ido）。よくある間違い：\"Yo ha comido\" ではなく \"Yo he comido\" と言います。ヒント：\"haber\" と過去分詞の間には何も入らないので、\"no\" や \"ya\" は \"he\" の前に置きます：\"Ya he comido\"。例文：\"Hoy he comido muy bien.\"、\"¿Ya has visto la película?\"、\"Esta semana hemos trabajado mucho.\""
  },
  "participle-irregular": {
   "t": "不規則な過去分詞",
-  "x": "不規則な過去分詞を持つ動詞があります。例えば\"hacer\"は\"hecho\"、\"ver\"は\"visto\"、\"abrir\"は\"abierto\"、\"escribir\"は\"escrito\"になります。"
+  "x": "よく使う一部の動詞の過去分詞は、-ado や -ido で終わりません。完了時制（\"he hecho\"）や形容詞（\"la puerta abierta\"）として使います。公式：\"hacer\"は \"hecho\"、\"escribir\"は \"escrito\"、\"decir\"は \"dicho\"、\"ver\"は \"visto\"、\"poner\"は \"puesto\"、\"abrir\"は \"abierto\" になります。よくある間違い：\"He hacido la cena\" ではなく \"He hecho la cena\" と言います。ヒント：\"haber\" の後では、過去分詞はいつも -o で終わり、一致しません。例文：\"He escrito el correo y he hecho la cena.\"、\"Mi papá ha abierto la puerta.\""
  },
  "imperative-tu-affirmative": {
-  "t": "túへの命令:肯定",
-  "x": "\"tú\"で呼ぶ相手への肯定命令は、三人称単数の現在形を使います。例:\"abre\"、\"cierra\"。8つの動詞は不規則です。例:\"ven\"、\"di\"、\"haz\"、\"ve\"。"
+  "t": "肯定の tú 命令形",
+  "x": "友人に何をすべきか言うときは、肯定の \"tú\" 命令形を使います。規則動詞では \"él\" の現在形と同じです。公式：\"abrir\"は \"abre\"、\"cerrar\"は \"cierra\" になります。不規則な動詞が八つあります：\"di, haz, ve, pon, sal, sé, ten, ven\"。よくある間違い：\"Cierres la puerta\" ではなく \"Cierra la puerta\" と言います。ヒント：\"cierres\" は否定命令の形で、\"no\" の後でだけ使います。代名詞は語末に付けます：\"Dime\"、\"Siéntate\"。例文：\"Abre la ventana y ven aquí.\"、\"Sofía, di la verdad, por favor.\""
  },
  "imperative-tu-negative": {
-  "t": "túへの命令:否定",
-  "x": "\"tú\"への否定命令は、\"no\"と接続法現在の形を使います。例:\"no abras\"、\"no hables\"。-ar動詞は-es、-er・-ir動詞は-asになります。"
+  "t": "否定の tú 命令形",
+  "x": "友人に何をしてはいけないか言うときは、\"no\" に \"tú\" の接続法現在形（命令や願望に使う動詞の法）を続けます。公式：\"no\" + 動詞：-ar 動詞は -es、-er と -ir 動詞は -as を取り、語尾 -o を除いた \"yo\" の形から作ります：\"no hables\"、\"no abras\"、\"no digas\"。よくある間違い：\"No abre la ventana\" ではなく \"No abras la ventana\" と言います。ヒント：肯定形とは母音が入れ替わります。\"habla\" は \"no hables\"、\"abre\" は \"no abras\" になります。代名詞は前に置きます：\"No me digas\"。例文：\"No abras la puerta ni hables fuerte.\"、\"Luis, no manejes tan rápido.\""
  },
  "imperative-usted": {
-  "t": "ustedへの命令",
-  "x": "\"usted\"で呼ぶ相手への丁寧な命令は、接続法現在の形を使います。例:\"pase\"、\"escriba\"。肯定命令では、再帰代名詞を動詞の後ろに付けます。例:\"siéntese\"。"
+  "t": "usted の命令形",
+  "x": "\"usted\" で呼ぶ相手に丁寧な命令をするときは、\"usted\" の接続法現在形を使います。現在形の母音が入れ替わり、-ar 動詞は -e、-er と -ir 動詞は -a を取ります。公式：\"pasar\"は \"pase\"、\"escribir\"は \"escriba\"；否定は \"no\" + 同じ形で、\"no toque\" です。よくある間違い：\"Pasa por aquí, señor\" ではなく \"Pase por aquí, señor\" と言います。ヒント：肯定命令では代名詞を語末に付け（\"siéntese\"）、否定命令では前に置きます：\"no se siente\"。例文：\"Pase, por favor, y siéntese.\"、\"Escriba su nombre aquí.\""
  },
  "reflexive-more-verbs": {
-  "t": "過去の再帰動詞",
-  "x": "再帰動詞は、どの時制でも再帰代名詞が付きます。me, te, se, nos, se を活用した動詞の前に置きます。例:\"me desperté\"、\"nos vestimos\"。"
+  "t": "過去形の再帰動詞",
+  "x": "再帰動詞は、点過去を含むすべての時制で代名詞を保ち、代名詞は常に主語に合います。日常の習慣を表す動詞の多くは再帰動詞で、意味が変わるものもあります。\"dormir\"は「眠る」ですが、\"dormirse\"は「寝入る」です。公式：\"me, te, se, nos, se\" + 活用した動詞。例：\"me desperté\"、\"se bañaron\"、\"nos vestimos\"。よくある間違い：\"Desperté tarde\" ではなく \"Me desperté tarde\" と言います。例文：\"Me desperté tarde y me vestí rápido.\"、\"Mis hijos se bañaron antes de la cena.\""
  },
  "reciprocal-nos": {
-  "t": "お互いにする動作",
-  "x": "人が互いに何かをすると言うには、複数の代名詞\"nos\"か\"se\"を動詞と一緒に使います。例:\"nos vemos\"、\"se escriben\"。"
+  "t": "相互動作：nos vemos, se quieren",
+  "x": "複数の再帰代名詞で相互動作を表せます。二人以上が互いに何かをし合うことです（「お互い」）。使えるのは複数の代名詞だけで、\"nos\" は「私たち」、\"se\" は「彼ら」または「あなたたち」です。公式：\"nos\" または \"se\" + 複数形の動詞。よくある間違い：\"Nosotros llamamos todos los días\" ではなく \"Nos llamamos todos los días\" と言います。ヒント：「自分自身」とも取れる場合は、\"el uno al otro\" を加えると「お互い」の意味がはっきりします。例文：\"Nos vemos los lunes y nos escribimos mucho.\"、\"Ana y Pablo se quieren mucho.\"、\"Ustedes se escriben cartas desde hace años.\""
  },
  "gustar-type-verbs": {
-  "t": "gustarと同じタイプの動詞",
-  "x": "\"gustar\"、\"encantar\"、\"interesar\"では、動詞は人ではなく、好きなものに一致します。ひとつなら\"le gusta\"、複数なら\"le gustan\"を使います。"
+  "t": "gustar 型の動詞：encantar, interesar, doler",
+  "x": "\"gustar\"、\"encantar\"、\"interesar\"、\"molestar\"、\"doler\" では、感じる人が間接目的語、その気持ちを引き起こす物が主語なので、動詞はその物に一致します。公式：\"me, te, le, nos, les\" + 単数または複数の動詞 + 物：\"me gusta el gato\"、\"me gustan los gatos\"。よくある間違い：\"Me gustan bailar\" ではなく \"Me gusta bailar\" と言います。不定詞は単数として扱うからです。\"Doler\" は o が ue に変わります：\"me duele la cabeza\"。例文：\"A ella le encantan los museos y le interesa el arte.\"、\"A nosotros nos gusta bailar.\""
  },
  "indirect-object-pronouns": {
-  "t": "間接目的語代名詞",
-  "x": "間接目的語代名詞は、何かを受け取る人を表します:me, te, le, nos, les。活用した動詞の前に置きます。例:\"Le doy un regalo\"。"
+  "t": "間接目的語代名詞：me, te, le, nos, les",
+  "x": "間接目的語代名詞は、動作を誰が受け取るか、誰の利益になるか、誰に影響が及ぶかを表します（誰か「に」「のために」）。公式：\"me, te, le, nos, les\" を活用した動詞の前に置きます。不定詞の場合は後ろに付けることもできます：\"voy a escribirte\"。よくある間違い：\"La doy un regalo\" ではなく \"Le doy un regalo\" と言います。ヒント：\"le\" と \"les\" は性を示さず、スペイン語では \"a\" で人を繰り返すことがよくあります。\"Le doy un regalo a mi hermano\" は普通の言い方で、余計ではありません。例文：\"Le doy un regalo a mi hermano.\"、\"Te escribo mañana.\"、\"Les envío un mensaje a mis padres.\""
  },
  "direct-object-pronouns": {
-  "t": "直接目的語代名詞",
-  "x": "直接目的語代名詞は、動作を受けるものや人の代わりをします:lo, la, los, las。その名詞の性と数に一致し、動詞の前に置きます。"
+  "t": "直接目的語代名詞：lo, la, los, las",
+  "x": "直接目的語代名詞は、動作を受ける人や物の代わりになり、すでに分かっている名詞の繰り返しを避けます。公式：\"lo\"（男性単数）、\"la\"（女性単数）、\"los\"（男性複数）、\"las\"（女性複数）を、活用した動詞の前に置きます。よくある間違い：\"Veo a María y lo saludo\" ではなく \"Veo a María y la saludo\" と言います。ヒント：代名詞は主語ではなく、置き換える名詞に一致します。\"no\" はその前に置きます：\"No las encuentro\"。例文：\"¿El libro? Lo tengo yo.\"、\"A Marta la veo mañana.\"、\"¿Las llaves? No las encuentro.\""
  },
  "pronoun-position-infinitive": {
-  "t": "不定詞と代名詞",
-  "x": "不定詞や現在分詞があるときは、目的語代名詞を動詞の末尾に付けることもできます。現在分詞にはアクセント記号を付けます。例:\"verla\"、\"leyéndola\"。"
+  "t": "不定詞・現在分詞と代名詞",
+  "x": "活用した動詞の後に不定詞や現在分詞が続くとき、目的語代名詞は活用した動詞の前に置いても、不定詞や現在分詞の語末に付けてもかまいません。どちらも正しいです。公式：\"La quiero ver\" は \"Quiero verla\" と同じ、\"La estoy leyendo\" は \"Estoy leyéndola\" と同じです。現在分詞に付けるときはアクセント記号を加えます：\"leyéndola\"、\"dándole\"。よくある間違い：\"Quiero la ver\" ではなく \"Quiero verla\" と言います。ヒント：代名詞を二つの動詞の間に置くことはありません。例文：\"Quiero verla y voy a llamarte.\"、\"Estoy leyéndola ahora.\"、\"Mis padres quieren verme en Navidad.\""
  },
  "prepositional-pronouns": {
-  "t": "前置詞のあとの代名詞",
-  "x": "ほとんどの前置詞のあとでは、mí, ti, él, ella, usted, nosotros, ellos を使います。\"con\"のあとでは、\"mí\"と\"ti\"は\"conmigo\"と\"contigo\"になります。"
+  "t": "前置詞の後の代名詞：mí, ti, conmigo",
+  "x": "ほとんどの前置詞の後では、スペイン語は主語の代名詞を使いますが、\"yo\" と \"tú\" だけは \"mí\" と \"ti\" になります。公式：\"para mí, para ti, para él, para ella, para usted, para nosotros, para ellos\"。\"con\" と一緒のときは、特別な形 \"conmigo\" と \"contigo\" になります。よくある間違い：\"Este regalo es para tú\" ではなく \"Este regalo es para ti\" と言います。ヒント：\"mí\" は \"mi\"（「私の」）と区別するためにアクセント記号が付き、\"ti\" には付きません。例文：\"Este regalo es para ti.\"、\"¿Vienes conmigo?\"、\"Ese carro es para mí, no para ti.\""
  },
  "personal-a": {
-  "t": "人を表す a",
-  "x": "特定の人やペットが直接目的語のとき、その前に\"a\"を置きます。ものには使いません。例:\"Veo a mi tío\"、\"Veo la casa\"。"
+  "t": "人の前の個人の a",
+  "x": "直接目的語が特定の人やペットのときは、その前に \"a\" を置きます。英語に訳す語はなく、その人が目的語であることを示すだけです。物の前には使いません。公式：動詞 + \"a\" + 人（例：\"Veo a mi tío\"）、動詞 + 物（例：\"Veo la casa\"）。よくある間違い：\"Conozco tu hermano\" ではなく \"Conozco a tu hermano\" と言います。ヒント：目的語が「誰？」に答えるなら \"a\" を付け、「何？」に答えるなら付けません。\"a\" + \"el\" は \"al\" になることも覚えましょう：\"Visito al doctor\"。例文：\"Conozco a tu hermano, pero no conozco su casa.\"、\"Busco a mi perro por todas partes.\""
  },
  "saber-conocer": {
-  "t": "saberとconocer",
-  "x": "\"saber\"は事実や技能に使います。例:\"sé nadar\"。\"conocer\"は知り合いの人や、なじみのある場所に使います。例:\"conozco a Ana\"。"
+  "t": "Saber と conocer：「知っている」の二つの言い方",
+  "x": "どちらの動詞も「知っている」を意味しますが、働きが違います。\"saber\" は事実、情報、身につけた技能に使います（不定詞が続くと「〜できる」の意味です）。\"conocer\" は人、場所、物に馴染みがあることに使います。公式：\"saber\"：\"sé, sabes, sabe\"；\"conocer\"：\"conozco, conoces, conoce\"で、人の前には \"a\" を付けます。よくある間違い：\"Sé a tu hermano\" ではなく \"Conozco a tu hermano\" と言います。ヒント：会ったり訪ねたりできるものなら \"conocer\"、学んだり説明したりできるものなら \"saber\" を使います。例文：\"Sé cocinar, pero no conozco este restaurante.\"、\"Mi abuela sabe tejer.\""
  },
  "ser-estar-contrast": {
-  "t": "serとestar",
-  "x": "\"ser\"は変わらない特徴に使います。例:\"es alta\"。\"estar\"は変わりうる状態や状況に使います。例:\"está enfermo\"。"
+  "t": "形容詞と一緒の ser と estar",
+  "x": "どちらの動詞も「である・いる」を意味します。\"ser\" は人や物がどんなものかを表すときに使います。続く特徴、身元、性格です。\"estar\" は今どうであるかを表すときに使います。状態、状況、結果です。公式：特徴には \"ser\" + 形容詞（\"es alta\"）、状況には \"estar\" + 形容詞（\"está enfermo\"）。よくある間違い：\"Mi hermano es enfermo\" ではなく \"Mi hermano está enfermo\" と言います。ヒント：「これは今日中に変わりうるか」と考え、変わるなら \"estar\" を使います。意味が変わるものもあります。\"es aburrido\" は「退屈な（人）」、\"está aburrido\" は「退屈している」です。例文：\"La sopa es buena, pero hoy está fría.\"、\"Mi casa es grande.\""
  },
  "tener-que-hay-que": {
-  "t": "tener queとhay que",
-  "x": "\"tener que\"と不定詞は、個人の義務を表します。例:\"tengo que\"。\"hay que\"と不定詞は、主語のない一般的なルールを表します。"
+  "t": "Tener que と hay que：義務と必要",
+  "x": "個人的な義務には \"tener que\" ＋不定詞を使います。主語が重要で、\"tener\" は主語に合わせて変化します。誰にでも当てはまる一般的な必要性には \"hay que\" ＋不定詞を使い、\"hay\" は変化しません。公式：\"tengo\"、\"tienes\"、\"tiene\"、\"tenemos\"、\"tienen\" + \"que\" + 不定詞；\"hay que\" + 不定詞。よくある間違い：\"Yo hay que estudiar\"。正しくは \"Tengo que estudiar\"。ヒント：\"hay que\" は'〜しなければならない'という意味で、人称がありません。例文：\"Tengo que ir al dentista.\"、\"Hay que llegar temprano.\"、\"Ustedes tienen que traer sus documentos.\""
  },
  "poder-querer-infinitive": {
-  "t": "poderとquerer",
-  "x": "\"poder\"と\"querer\"のあとは、前置詞なしで不定詞をそのまま使います。例:\"puedo ayudar\"、\"quiero comer\"。どちらの動詞も語幹がeからieに、oからueに変わります。"
+  "t": "Poder と querer ＋不定詞",
+  "x": "\"poder\"（'できる'）と \"querer\"（'〜したい'）の後には前置詞なしで直接不定詞を置き、依頼・申し出・希望を表します。どちらも現在形で語幹が変化しますが、\"nosotros\" だけは例外です。\"poder\" は o が ue に、\"querer\" は e が ie になります。公式：\"puedo\"、\"puedes\"、\"puede\"、\"podemos\"、\"pueden\" + 不定詞；\"quiero\"、\"quieres\"、\"quiere\"、\"queremos\"、\"quieren\" + 不定詞。よくある間違い：\"Quiero a comer\"。正しくは \"Quiero comer\"。ヒント：活用させるのは最初の動詞だけです。例文：\"¿Puedes ayudarme?\"、\"Quiero aprender más.\"、\"Ellos no pueden venir.\""
  },
  "acabar-de": {
-  "t": "〜したばかり",
-  "x": "\"acabar de\"と不定詞で、ついさっき起きたことを表します。活用するのは現在形の\"acabar\"だけです。例:\"acabo de llegar\"。"
+  "t": "Acabar de ＋不定詞：たった今〜した",
+  "x": "\"acabar de\" ＋不定詞は、ほんの少し前に何かが起きたことを表します。現在形では \"acabar\" だけが活用し、2つ目の動詞は不定詞のままです。公式：\"acabo\"、\"acabas\"、\"acaba\"、\"acabamos\"、\"acaban\" + \"de\" + 不定詞。よくある間違い：'今着いたところだ'の意味で \"Acabé de llegar\" と言う。正しくは \"Acabo de llegar\"。ヒント：英語は 'just' ＋過去形ですが、スペイン語は \"acabar\" の現在形を使います。例文：\"Acabo de llegar a casa.\"、\"Mis padres acaban de salir.\"、\"Ella acaba de comprar una bicicleta.\""
  },
  "por-para-basics": {
-  "t": "porとpara",
-  "x": "\"para\"は目的・目標・期限に使います。例:\"para el viernes\"。\"por\"は通過する場所や理由に使います。例:\"por el parque\"、\"gracias por\"。"
+  "t": "Por と para：基本の使い方",
+  "x": "目的、目標、受け取る人、期限には \"para\" を使います。場所を通ることや理由（感謝を伝えるときなど）には \"por\" を使います。公式：\"para\" + 不定詞・名詞・日付；\"por\" + 場所または理由。よくある間違い：\"Gracias para tu ayuda\"。正しくは \"Gracias por tu ayuda\"。ヒント：\"para\" は'〜するために'のように目標へ向かい、\"por\" は通る道筋やその背後にある原因に目を向けます。例文：\"Estudio para ser médico.\"、\"Camino por el parque.\"、\"Necesito el informe para el viernes.\""
  },
  "comparatives-regular": {
-  "t": "másとmenosで比べる",
-  "x": "2つのものを比べるには、\"más\"か\"menos\"と形容詞を使い、そのあとに\"que\"を置きます。例:\"Mi casa es más grande que la tuya\"。"
+  "t": "más / menos ... que で比べる",
+  "x": "2つの異なるものを比べるときは、形容詞の前に \"más\"（'より多く'）または \"menos\"（'より少なく'）を置き、'〜より'には \"que\" を使います。形容詞は最初の名詞に一致させます。公式：A + \"ser\" + \"más\" または \"menos\" + 形容詞 + \"que\" + B。よくある間違い：\"Mi casa es más grande de la tuya\"。正しくは \"Mi casa es más grande que la tuya\"。ヒント：英語の '-er' 語尾も 'more' も、スペイン語ではどちらも \"más\" です。\"más verduras que\" のように名詞にも使えます。例文：\"Mi hermano es más alto que yo.\"、\"Una bicicleta es menos rápida que un tren.\"、\"Ella come más verduras que su hermano.\""
  },
  "superlatives": {
-  "t": "いちばん〜・最高の",
-  "x": "最上級は、定冠詞、\"más\"か\"menos\"、形容詞の順に並べ、そのあとに\"de\"を置きます。例:\"el más alto de la clase\"。不規則な形は\"mejor\"と\"peor\"です。"
+  "t": "最上級：el más、el mejor",
+  "x": "'最も〜'や'最も〜でない'と言うには、冠詞＋ \"más\" または \"menos\" ＋形容詞を使い、範囲には \"de\" を使います。不規則な \"mejor\"（'最良の'）と \"peor\"（'最悪の'）はそれ自体に'最も'の意味があるため、\"más\" は付けません。公式：\"el\"、\"la\"、\"los\" または \"las\" + 名詞 + \"más\" または \"menos\" + 形容詞 + \"de\" + 範囲；\"el mejor\"、\"la peor\"。よくある間違い：\"el más mejor\"。正しくは \"el mejor\"。ヒント：'町で'は \"en\" ではなく \"de la ciudad\" です。例文：\"Es el mejor restaurante de la ciudad.\"、\"Este es el edificio más alto de la ciudad.\"、\"Julia es la persona más simpática de mi familia.\""
  },
  "tan-como": {
-  "t": "同じくらい〜",
-  "x": "2つのものが同じだと言うには、\"tan\"、形容詞、\"como\"の順に使います。名詞には\"tanto\"を使い、名詞に一致させます。例:\"tantos libros como tú\"。"
+  "t": "Tan / tanto ... como：同等比較",
+  "x": "2つが同じだと言うには、\"tan\" ＋形容詞または副詞＋ \"como\" を使います。名詞の場合は \"tanto\" ＋名詞＋ \"como\" を使い、\"tanto\" は名詞に一致させます。公式：\"tan\" + 形容詞 + \"como\"；\"tanto\"、\"tanta\"、\"tantos\" または \"tantas\" + 名詞 + \"como\"。よくある間違い：\"Mi casa es tan grande que la tuya\"。正しくは \"Mi casa es tan grande como la tuya\"。ヒント：\"tan\" は変化しませんが、\"tanto\" は名詞に合わせて変化します。例文：\"Mi casa es tan grande como la tuya.\"、\"Tengo tantos amigos como tú.\"、\"Ella no es tan rápida como su hermano.\""
  },
  "adverbs-mente": {
-  "t": "-menteで終わる副詞",
-  "x": "多くの副詞は、形容詞の女性形に\"-mente\"を付けて作ります。\"rápida\"は\"rápidamente\"になります。形容詞のアクセント記号はそのまま残ります。例:\"fácilmente\"。"
+  "t": "-mente で終わる副詞",
+  "x": "様態の副詞の多くは形容詞から作られ、'どのように？'という問いに答えます。形容詞の女性単数形に \"-mente\" を付けます。形容詞にアクセント記号があれば副詞にもそのまま残り、-e や子音で終わる形容詞は形が変わりません。公式：\"lenta\" は \"lentamente\" になる；\"fácil\" は \"fácilmente\" になる。よくある間違い：\"lentomente\"。正しくは \"lentamente\"。ヒント：\"-mente\" は英語の '-ly' のように働きます。女性形に付けましょう。例文：\"Mi abuelo camina lentamente.\"、\"Ella habla claramente.\"、\"Resolvió el problema fácilmente.\""
  },
  "frequency-adverbs": {
-  "t": "頻度の副詞",
-  "x": "頻度の副詞は、どのくらいの頻度かを表します。\"siempre\"は「いつも」、\"a veces\"は「ときどき」、\"nunca\"は「決して〜ない」です。\"nunca\"を動詞の前に置くときは\"no\"を加えません。"
+  "t": "頻度の副詞：siempre、a veces、nunca",
+  "x": "頻度の副詞は、どのくらいの頻度で何かをするかを表します：\"siempre\"（'いつも'）、\"casi siempre\"（'ほとんどいつも'）、\"a veces\"（'ときどき'）、\"casi nunca\"（'ほとんど〜ない'）、\"nunca\"（'決して〜ない'）。通常は動詞の前に置きます。公式：副詞 + 動詞；\"no\" + 動詞 + \"nunca\"。よくある間違い：\"Yo no nunca como carne\"。正しくは \"Nunca como carne\"。ヒント：スペイン語は二重否定を認めます。\"nunca\" が動詞の後なら動詞の前に \"no\" を置き、\"nunca\" が先なら \"no\" は付けません。例文：\"Siempre desayuno temprano.\"、\"A veces voy al cine.\"、\"Nunca tomo café por la noche.\""
  },
  "ya-todavia": {
-  "t": "yaとtodavía",
-  "x": "\"ya\"は、すでに起きたことを表します。\"todavía\"は、今も続いていることや、まだ起きていないことを表します。例:\"todavía no\"。"
+  "t": "Ya と todavía：すでに、まだ、まだ〜ない",
+  "x": "何かが起きたときの'すでに'には \"ya\" を使い、疑問文では'もう'の意味になります。'まだ'には \"todavía\" を使い、\"no\" と合わせると'まだ〜ない'になります。どちらも通常は動詞の前に置きます。公式：\"ya\" + 動詞；\"todavía\" + 動詞；\"todavía no\" + 動詞。よくある間違い：'まだ夕食を食べていない'の意味で \"Ya no he cenado\" と言う。正しくは \"Todavía no he cenado\"。ヒント：\"ya no\" は'もう〜ない'という別の意味なので、'まだ〜ない'には \"todavía no\" を使いましょう。例文：\"Ya terminé.\"、\"Todavía no he cenado.\"、\"¿Ya terminaste la tarea?\""
  },
  "numbers-100-plus": {
-  "t": "100より大きい数",
-  "x": "百の位は名詞の性に一致します。例:\"doscientos pesos\"、\"doscientas casas\"。\"cien\"は単独で使い、ほかの数の前では\"ciento\"を使います。例:\"ciento veinte\"。"
+  "t": "100 より大きい数：百と千",
+  "x": "百の位は、数える名詞と性が一致します：\"doscientos pesos\"、\"doscientas casas\"。ちょうど 100 のときと \"mil\" や \"millones\" の前では \"cien\" を使い、十の位や一の位の前では \"ciento\" を使います。\"Mil\"（'千'）は変化しません。不規則な百の位は \"quinientos\"、\"setecientos\"、\"novecientos\" です。公式：\"ciento\" + 数；\"mil\" + 百の位 + 十の位。よくある間違い：\"cien veinte\"。正しくは \"ciento veinte\"。ヒント：\"cien\" は十の位や一の位の前には置きません：\"ciento uno\"。例文：\"Cuesta mil doscientos pesos.\"、\"Hay setecientas sillas.\"、\"Mi ciudad tiene ciento veinte mil habitantes.\""
  },
  "ordinal-numbers": {
-  "t": "序数",
-  "x": "\"primero\"、\"segundo\"、\"tercero\"などの序数は、名詞に一致します。男性名詞の前では、\"Primero\"と\"tercero\"は\"primer\"と\"tercer\"になります。"
+  "t": "序数：primero から décimo",
+  "x": "序数は楼層、日付、順番などの位置を表します。\"primero\" と \"primera\" のように、名詞と性・数が一致します。\"Primero\" と \"tercero\" は、男性単数名詞の前では語尾の -o が落ちます。公式：\"primero\"、\"segundo\"、\"tercero\"、\"cuarto\"、\"quinto\"、\"sexto\"、\"séptimo\"、\"octavo\"、\"noveno\"、\"décimo\"。よくある間違い：\"el tercero piso\"。正しくは \"el tercer piso\"。ヒント：10番目より先は、\"el piso doce\" のように普通の数を使うのが一般的です。例文：\"Vivo en el tercer piso.\"、\"Es la primera vez que viajo a Chile.\"、\"Febrero es el segundo mes del año.\""
  },
  "place-prepositions": {
   "t": "場所を表す前置詞",
-  "x": "\"debajo de\"、\"enfrente de\"、\"cerca de\"などの表現で、ものの位置を言います。\"el\"の前では\"de\"が\"del\"になります。例:\"enfrente del banco\"。"
+  "x": "\"al lado de\"、\"enfrente de\"、\"cerca de\"、\"lejos de\"、\"debajo de\" といった句と \"entre\" という語は、ものがどこにあるかを表し、通常 \"estar\" と一緒に使います。ほとんどが \"de\" で終わり、\"de\" は \"el\" の前で \"del\" に縮約されます。公式：\"estar\" + \"cerca de\" などの場所句 + 名詞；\"de\" + \"el\" は \"del\" になる。よくある間違い：\"enfrente de el banco\"。正しくは \"enfrente del banco\"。ヒント：\"entre\" には \"de\" が付かず、2つのものを直接結びます。例文：\"El banco está al lado del parque.\"、\"La farmacia está enfrente del banco.\"、\"Mi casa está cerca de la escuela.\""
  },
  "time-hace": {
-  "t": "haceで〜前",
-  "x": "過去形の動詞のあとに\"hace\"と期間を置くと、どのくらい前のことかを表します。例:\"Llegué hace una semana\"。今も続くことには\"desde hace\"を使います。"
+  "t": "Hace ＋時間：どれくらい前か",
+  "x": "\"hace\" ＋期間を過去形の動詞と組み合わせて、どれくらい前に起きたかを表します。\"desde hace\" ＋期間を現在形の動詞と組み合わせると、過去に始まって今も続いていることを表します。公式：過去形の動詞 + \"hace\" + 時間；現在形の動詞 + \"desde hace\" + 時間。よくある間違い：\"Llegué desde hace tres días\"。正しくは \"Llegué hace tres días\"。ヒント：英語は 'ago' を最後に置きますが、スペイン語は \"hace\" を先頭に置き、しかも変化しません：\"hace un año\"、\"hace tres años\"。例文：\"Llegué hace tres días.\"、\"Mi tía se mudó hace cinco meses.\"、\"Vivo aquí desde hace dos años.\""
  },
  "question-por-que": {
-  "t": "por quéとporque",
-  "x": "質問では、\"por qué\"をアクセント記号付きで2語に書きます。答えでは、\"porque\"をアクセント記号なしで1語に書きます。例:\"¿Por qué estudias? Porque me gusta\"。"
+  "t": "Por qué と porque：尋ねると答える",
+  "x": "直接疑問文でも間接疑問文でも、'なぜ'と尋ねるには \"por qué\" をアクセント付きで2語に分けて書きます。理由を述べて'なぜなら'と言うには、\"porque\" をアクセントなしの1語で書きます。公式：疑問には \"por qué\"；答えには \"porque\"。よくある間違い：\"¿Porque estás triste?\"。正しくは \"¿Por qué estás triste?\"。ヒント：疑問詞にはアクセントがあり、答えの語にはありません。'なぜ'は2語、'なぜなら'は1語です。例文：\"¿Por qué estudias español?\"、\"Porque me encanta.\"、\"Dime por qué llegaste tarde.\""
  },
  "cause-consequence-simple": {
-  "t": "だから・なぜなら",
-  "x": "理由には\"porque\"を使います。結果には\"así que\"か\"por eso\"を使います。例:\"Llovía, así que me quedé en casa\"。"
+  "t": "Porque、por eso、así que：理由と結果",
+  "x": "理由と結果をつなぐには、理由に \"porque\"、結果に \"por eso\" または \"así que\" を使います。\"Porque\" は原因を導き、\"por eso\" と \"así que\" は結果を導くので、これらを使うときは原因が先に来ます。公式：結果 + \"porque\" + 理由；理由 + \"así que\" または \"por eso\" + 結果。よくある間違い：\"Llovía, porque me quedé en casa\"。正しくは \"Llovía, así que me quedé en casa\"。ヒント：\"así que\" は'だから'、\"por eso\" は'そういうわけで'という意味です。例文：\"No salí porque llovía.\"、\"Llovía, así que me quedé en casa.\"、\"Tengo hambre; por eso voy a comer algo.\""
  },
  "relative-que-simple": {
-  "t": "queを使う関係節",
-  "x": "\"que\"は、名詞にその説明を加えるときにつなぎます。人にもものにも使えます。例:\"el libro que compré\"。"
+  "t": "que を使う関係節",
+  "x": "\"que\" は、名詞とそれについての補足情報をつなぎます。人にもものにも使え、新しい節は名詞のすぐ後に続きます。公式：名詞 + \"que\" + 動詞、または名詞 + \"que\" + 主語 + 動詞。よくある間違い：\"El libro que lo compré es bueno\"。正しくは \"El libro que compré es bueno\"。ヒント：英語では 'the book I bought' のように 'that' を省くことがよくありますが、スペイン語では \"que\" を省略せず、\"lo\" や \"la\" で名詞を繰り返すこともしません。例文：\"La casa que vendieron es muy grande.\"、\"Tengo un amigo que vive en Canadá.\"、\"El libro que me prestaste es muy interesante.\""
  },
  "future-simple-regular": {
-  "t": "単純未来:規則動詞",
-  "x": "未来のことは、不定詞全体に語尾を付けて表します:-é, -ás, -á, -emos, -án。例:\"hablaré\"、\"comerán\"。"
+  "t": "単純未来：規則動詞",
+  "x": "単純未来は、計画、予測、約束について話すときに使います。語尾は語幹を変えずに不定詞全体に付け、-ar、-er、-ir のどの動詞でも同じです。公式：不定詞 + \"-é\"、\"-ás\"、\"-á\"、\"-emos\"、\"-án\"。よくある間違い：\"Ustedes comerás\"。正しくは \"Ustedes comerán\"。ヒント：3種類の動詞で語尾は共通で、\"-emos\" 以外はすべてアクセント記号が付きます。例文：\"Mañana llamaré a mi tía.\"、\"Te escribiré pronto.\"、\"Ustedes estarán muy contentos con el resultado.\""
  },
  "future-irregular": {
   "t": "不規則な未来語幹",
-  "x": "未来形で語幹が変わる動詞がありますが、語尾は同じです。\"tendr-\"、\"har-\"、\"podr-\"、\"dir-\"、\"saldr-\"、\"vendr-\"。"
+  "x": "いくつかのよく使う動詞は未来形で語幹が変わりますが、語尾は規則動詞と同じなので、不定詞全体は使いません。公式：語幹 + \"-é\"、\"-ás\"、\"-á\"、\"-emos\"、\"-án\"。語幹：\"tendr-\"、\"har-\"、\"podr-\"、\"dir-\"、\"saldr-\"、\"vendr-\"、\"sabr-\"、\"querr-\"、\"pondr-\"。よくある間違い：\"tenerá\"。正しくは \"tendrá\"。ヒント：多くは \"podr-\" のように語尾の母音が落ち、\"salir\" が \"saldr-\" になるように d が入るものもあります。\"har-\" と \"dir-\" は音節が1つ減ります。例文：\"Tendré tiempo el sábado.\"、\"Haré las compras mañana.\"、\"Ellos me dirán la verdad.\""
  },
  "future-probability": {
-  "t": "推量を表す未来形",
-  "x": "未来形は、現在のことを推量するときにも使えます。「たぶん〜だろう」という意味です。例:\"Estará en casa\"は「たぶん家にいるだろう」という意味です。"
+  "t": "推量の未来：今について推測する",
+  "x": "スペイン語では、英語の 'must be' や 'probably' のように、現在についての推測に未来形を使います。動作は後ではなく今起きていることで、文脈からそれが推測だとわかります。公式：未来形 = 'たぶん' + 現在の意味。よくある間違い：\"Pedro estaré en la oficina\"。正しくは \"Pedro estará en la oficina\"。ヒント：推測や、おおよその時刻・値段に使い、わかっている事実には現在形を使います。例文：\"Ya serán las diez.\"、\"Estará en casa.\"、\"Ese abrigo será muy caro porque es de cuero.\""
  },
  "conditional-polite": {
-  "t": "条件法で丁寧な依頼",
-  "x": "条件法を使うと、依頼がやわらかく丁寧になります。\"podría\"、\"querría\"、\"me gustaría\"を使います。例:\"¿Podría ayudarme?\""
+  "t": "丁寧な依頼の条件法",
+  "x": "条件法を使うと、依頼、申し出、希望が現在形よりもやわらかく丁寧に聞こえます。不定詞、または \"podr-\"、\"querr-\" のような語幹に \"-ía\"、\"-ías\"、\"-ía\"、\"-íamos\"、\"-ían\" を付けて作ります。特によく使う形は \"podría\"（'できるでしょうか'）、\"querría\"（'〜したいのですが'）、\"me gustaría\"（'〜したいのですが'）です。よくある間違い：\"Me gustarías un té\"。正しくは \"Me gustaría un té\"。ヒント：\"usted\" と合わせると、条件法は店、ホテル、オフィスで丁寧な印象を与えます。例文：\"¿Podría abrir la ventana?\"、\"Me gustaría un té.\"、\"Buenas tardes, querría una habitación doble.\""
  },
  "conditional-advice": {
-  "t": "アドバイスをする",
-  "x": "アドバイスには、\"deber\"の条件法か、\"yo que tú\"と条件法を使います。例:\"Deberías descansar\"。"
+  "t": "助言の条件法",
+  "x": "助言するときは、\"deber\" の条件法、または\"yo que tú\" ＋条件法を使います。後者は'私があなたなら'という意味です。どちらも命令よりやわらかく聞こえます。公式：\"debería\"、\"deberías\"、\"deberían\"；\"yo que tú\" + 条件法。よくある間違い：\"Yo que tú, hablaré con ella\"。正しくは \"Yo que tú, hablaría con ella\"。ヒント：\"debes\" は命令のように聞こえますが、\"deberías\" は英語の 'should' のように聞こえます。例文：\"Deberías descansar.\"、\"Yo que tú, hablaría con ella.\"、\"Ustedes deberían comer menos azúcar.\""
  },
  "past-perfect": {
-  "t": "過去完了",
-  "x": "\"había\"と過去分詞で、別の過去の出来事より前に起きたことを表します。例:\"Ya había salido\"は「彼はもう出かけていた」という意味です。"
+  "t": "過去完了：pluscuamperfecto",
+  "x": "過去完了は、ある過去の動作が、別の過去の動作や時点より前に起きたことを表します。公式：\"había\"、\"habías\"、\"había\"、\"habíamos\"、\"habían\" + 過去分詞（\"-ado\" または \"-ido\"）。よくある間違い：\"La película ya ha empezado cuando llegamos\"。正しくは \"La película ya había empezado cuando llegamos\"。ヒント：\"había\" は英語の 'had' にあたり、分詞は変化しません。不規則なものに \"visto\"、\"hecho\"、\"dicho\" があります。例文：\"Cuando llegamos, la película ya había empezado.\"、\"Nunca había visto el mar.\"、\"Ellos ya habían salido.\""
  },
  "pret-vs-imperfect-narrative": {
   "t": "物語での点過去と線過去",
-  "x": "物語では、背景や繰り返しの動作に線過去を使い、起きて終わった出来事に点過去を使います。例:\"Dormía cuando sonó el teléfono\"。"
+  "x": "物語では、線過去（未完了過去）が場面を設定します。背景、天気、気持ち、繰り返される動作などです。点過去は、始まる・起こる・終わる出来事で筋を進めます。点過去の出来事が線過去の動作をさえぎることもよくあります。公式：場面には線過去（\"-aba\"、\"-ía\"）+ 出来事には点過去（\"-é\"、\"-ó\"、\"-ió\"）。よくある間違い：\"Dormí cuando sonó el teléfono\"。正しくは \"Dormía cuando sonó el teléfono\"。ヒント：線過去は舞台、点過去は動きです。例文：\"Era de noche y llovía cuando sonó el teléfono.\"、\"Cuando era niña, jugaba con mis primos.\""
  },
  "pret-meaning-change": {
   "t": "点過去で意味が変わる動詞",
-  "x": "点過去になると意味が変わる動詞があります。\"Supe\"は「知った」、\"conocí\"は「知り合った」、\"pude\"は「やり遂げた」という意味です。"
+  "x": "動詞によっては、線過去と点過去で意味が異なり、点過去では出来事らしい意味になります。\"saber\" では \"sabía\" が'知っていた'、\"supe\" が'知った'。\"conocer\" では \"conocí\" が'知り合った'。\"poder\" では \"pude\" が'なんとかできた'、\"no pude\" が'できなかった'。\"querer\" では \"quise\" が'試みた'。よくある間違い：'知った'の意味で \"Ayer sabía la verdad\" と言う。正しくは \"Ayer supe la verdad\"。ヒント：点過去は一瞬の出来事を示します。例文：\"Ayer supe la verdad.\"、\"Conocí a su hermano en la fiesta.\"、\"Por fin pude abrir la puerta.\""
  },
  "perfect-vs-preterite": {
   "t": "現在完了と点過去",
-  "x": "今までの経験や、まだ終わっていない期間には現在完了を使います。終わった時間には点過去を使います。例:\"Esta semana he trabajado\"、\"Ayer trabajé\"。"
+  "x": "現在完了は、今までの経験や、'今年'や'今週'のようにまだ終わっていない期間に使います。点過去は、'昨日'や'去年'のように終わった時間の動作に使います。公式：\"he\"、\"has\"、\"ha\"、\"hemos\"、\"han\" + 分詞；終わった時間には点過去。よくある間違い：\"Ayer he ido al mercado\"。正しくは \"Ayer fui al mercado\"。ヒント：時を表す語が手がかりになりますが、ラテンアメリカでは点過去をより多く使う話者が大勢います。例文：\"Este año he viajado mucho.\"、\"El año pasado viajé poco.\"、\"Hasta ahora nunca he probado sushi.\""
  },
  "past-progressive": {
-  "t": "過去の進行中の動作",
-  "x": "\"estaba\"と現在分詞で、過去に進行中だった動作を表します。例:\"Estaba cocinando cuando llegaste\"。"
+  "t": "線過去の estar ＋現在分詞",
+  "x": "\"estaba\" ＋現在分詞は、過去のある時点で進行中だった動作を表し、別の出来事にさえぎられることがよくあります。公式：\"estaba\"、\"estabas\"、\"estaba\"、\"estábamos\"、\"estaban\" + 現在分詞（\"-ando\" または \"-iendo\"）。よくある間違い：\"Estaba cocinado cuando llegaste\"。正しくは \"Estaba cocinando cuando llegaste\"。ヒント：活用するのは \"estar\" だけで、現在分詞は英語の '-ing' と同じく変化しません。例文：\"Estaba cocinando cuando llegaste.\"、\"Mis hijos estaban jugando en el parque.\"、\"Nosotros estábamos viendo una película.\""
  },
  "subj-present-forms": {
-  "t": "接続法現在の活用",
-  "x": "接続法現在は、現在形の\"yo\"の形から-oを取り、反対の母音を付けて作ります。-ar動詞は-e、-er・-ir動詞は-aです。例:\"tenga\"、\"cierres\"。"
+  "t": "接続法現在の活用形",
+  "x": "接続法現在は、願望や希望などの特定の表現の後で使います。作り方は、直説法現在の \"yo\" の形から \"-o\" を取り、反対の母音を付けます：-ar 動詞は \"-e\" の語尾、-er と -ir 動詞は \"-a\" の語尾です。公式：\"hablo\" は \"hable\" になる；\"tengo\" は \"tenga\" になる；\"cierro\" は \"cierre\" になる。よくある間違い：\"Espero que tienes un buen viaje\"。正しくは \"Espero que tengas un buen viaje\"。ヒント：-ar 動詞は e に、-er と -ir 動詞は a に切り替わります。例文：\"Espero que tengas un buen viaje.\"、\"Ojalá que Marta vuelva pronto.\""
  },
  "subj-wishes": {
-  "t": "願望のあとの接続法",
-  "x": "望む・頼む・好むなどの動詞のあと、主語が変わるときは\"que\"と接続法を使います。例:\"Quiero que vengas\"。"
+  "t": "願望・依頼の後の接続法",
+  "x": "望む、頼む、好むといった動詞の後で、主語が変わるとき（私が望み、あなたがする）は、\"que\" ＋接続法を使います。主語が同じなら、代わりに不定詞を使います。公式：\"querer\"、\"pedir\" または \"preferir\" + \"que\" + 接続法。よくある間違い：\"Quiero que vienes a mi fiesta\"。正しくは \"Quiero que vengas a mi fiesta\"。ヒント：主語が1つなら不定詞：\"Quiero comer\"。主語が2つなら接続法：\"Quiero que comas\"。例文：\"Quiero que vengas a mi fiesta.\"、\"Te pido que me ayudes con la tarea.\"、\"El profesor prefiere que trabajemos en silencio.\""
  },
  "subj-emotion": {
-  "t": "感情のあとの接続法",
-  "x": "\"me alegra que\"や\"lamento que\"など感情を表す表現のあと、主語が変わるときは接続法を使います。例:\"Me alegra que estés aquí\"。"
+  "t": "感情表現の後の接続法",
+  "x": "\"me alegra que\"、\"lamento que\"、\"siento que\"、\"me molesta que\" のような感情を表す表現の後では、主語が変わるときに接続法を使います。感情は主節にあり、接続法の動詞はその原因を表します。公式：感情表現 + \"que\" + 接続法。よくある間違い：\"Me alegra que estás aquí\"。正しくは \"Me alegra que estés aquí\"。ヒント：主語が同じなら不定詞を使います：\"Me alegra estar aquí\"。例文：\"Me alegra que estés aquí.\"、\"Lamento que ustedes no puedan venir a la boda.\"、\"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
   "t": "疑いのあとの接続法",

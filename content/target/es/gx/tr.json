@@ -120,244 +120,244 @@
   "x": "Günler ve aylar küçük harfle yazılır; tarihte önce sayı, sonra \"de\", sonra ay gelir. Formül: \"el\" + sayı + \"de\" + ay; \"el cinco de mayo\" gibi. Günler \"lunes\", \"martes\", \"miércoles\", \"jueves\", \"viernes\", \"sábado\" ve \"domingo\"dur. Sık yapılan hata: \"Mi cumpleaños es el cinco en mayo.\"; doğrusu \"Mi cumpleaños es el cinco de mayo.\" İpucu: \"el\" artı gün, o günde demektir: \"el lunes\". Örnekler: \"Mi cumpleaños es el cinco de mayo.\", \"El martes voy al banco.\", \"Después de marzo viene abril.\""
  },
  "weather-hacer": {
-  "t": "Hava durumundan söz etme",
-  "x": "Çoğu hava durumu için \"hace\" kullanılır; \"hace calor\" ve \"hace frío\" gibi. Bazı isimlerle \"hay\" kullanılır; \"hay lluvia\" gibi. Yağmur için \"llueve\" kullanılır."
+  "t": "Hava durumu: hacer, hay ve llover",
+  "x": "İspanyolca havayı yalnızca üçüncü tekil kişi fiilleriyle anlatır. Sıcaklık ve hava koşulları için \"hace\" ('soğuk yapar'), gökyüzünde veya havada bulunan şeyler için \"hay\" ('var'), yağmur için \"llover\" kullanılır; bu fiilde o, ue olur. Formül: \"hace\" + calor/frío/sol/viento; \"hay\" + niebla/nubes/tormenta; \"llueve\". Sık hata: \"Es calor\"; doğrusu \"Hace calor\". İpucu: İngilizce 'it is hot' der, İspanyolca ise 'sıcak yapar' der; bu yüzden \"calor\" ve \"frío\" ile \"ser\" ve \"estar\" kullanmayın. Örnekler: \"Hoy hace frío y llueve.\", \"Hay mucho viento.\""
  },
  "muy-mucho": {
-  "t": "Muy ve mucho",
-  "x": "Sıfat veya zarftan önce \"muy\" kullanılır. Fiilden sonra \"mucho\" kullanılır. Örnekler: \"muy rico\", \"como mucho\"."
+  "t": "Muy ve mucho: çok ve fazla",
+  "x": "İki sözcük de derece bildirir, ama yerleri farklıdır. \"Muy\" ('çok') sıfatın veya başka bir zarfın önüne gelir ve hiç değişmez. \"Mucho\" ('çok, fazla') fiilden sonra gelir ve o da değişmez; ismin önünde sıfat olur ve uyum sağlar, \"muchos libros\" gibi. Formül: \"muy\" + sıfat/zarf; fiil + \"mucho\". Sık hata: \"Es mucho rico\"; doğrusu \"Es muy rico\". İpucu: Sonraki sözcüğe bakın: niteleyen sözcük \"muy\", eylem \"mucho\" ister. Örnekler: \"La sopa está muy rica.\", \"Mi hermano duerme mucho.\", \"Ella camina muy rápido.\""
  },
  "tambien-tampoco": {
-  "t": "También ve tampoco",
-  "x": "Olumlu bir cümleye katılmak için \"también\" kullanılır. Olumsuz bir cümleye katılmak için \"tampoco\" kullanılır. Örnekler: \"Yo también trabajo.\", \"Ella tampoco come carne.\""
+  "t": "También ve tampoco: de ve de değil",
+  "x": "Olumlu bir cümleye katılmak için \"también\" ('de, ayrıca'), olumsuz bir cümleye katılmak için \"tampoco\" ('de değil') kullanılır. İkisi de özne zamirinden sonra tek başına cevap olabilir. Formül: olumlu düşünce + \"también\"; olumsuz düşünce + \"tampoco\", \"Yo tampoco\" gibi. Sık hata: \"Yo no como carne también\"; doğrusu \"Yo tampoco como carne\". İpucu: \"tampoco\" olumsuzluğu zaten taşır, bu yüzden fiilden önce \"no\" eklenmez: 'o da yemez' için \"Ella tampoco come\" denir. Örnekler: \"Yo también trabajo.\", \"Ella tampoco come carne.\", \"A mí también me gusta el helado.\""
  },
  "formal-usted": {
-  "t": "Tú ve usted",
-  "x": "Arkadaşlar, aile ve çocuklarla \"tú\" kullanılır. Yaşlı ya da tanımadığın kişilere nazik hitap için \"usted\" kullanılır. Usted, él ve ella ile aynı fiil biçimini alır. Örnek: \"¿Cómo está usted?\""
+  "t": "Tú ve usted: samimi ve resmi sen/siz",
+  "x": "İspanyolcada tek bir kişiye 'sen/siz' demenin iki yolu vardır. Arkadaşlar, aile, çocuklar ve yaşıtlar için \"tú\"; yaşlılar, yabancılar ve nazik ya da profesyonel durumlar için \"usted\" kullanılır. Formül: \"tú\" + ikinci kişi fiili (\"estás\"); \"usted\" + üçüncü tekil kişi fiili (\"está\"), yani \"él\" ve \"ella\" ile aynı biçim. Sık hata: \"¿Cómo estás usted?\"; doğrusu \"¿Cómo está usted?\". İpucu: \"usted\", 'o' sözcüğünün fiilini ödünç alır; bu yüzden saygılı ve mesafeli duyulur. Örnekler: \"¿Cómo está usted, señora López?\", \"Abuela, ¿cómo estás hoy?\""
  },
  "basic-connectors": {
-  "t": "Bağlaçlar: y, pero, o",
-  "x": "Eklemek için \"y\", karşıtlık için \"pero\", seçenek için \"o\", neden için \"porque\" kullanılır. Örnek: \"Estudio español porque me gusta.\""
+  "t": "Düşünceleri bağlama: y, pero, porque, o",
+  "x": "Dört küçük sözcük düşünceleri bağlar. \"Y\" ekler ('ve'), \"pero\" karşıtlık gösterir ('ama'), \"porque\" neden bildirir ('çünkü') ve \"o\" seçenek sunar ('veya'). Formül: düşünce 1 + bağlaç + düşünce 2; \"pero\" öncesinde virgül konur. Sık hata: \"Estudio español pero me gusta\"; doğrusu \"Estudio español porque me gusta\", çünkü ikinci düşünce karşıtlık değil, nedendir. İpucu: \"porque\" tek sözcüktür ve \"¿Por qué?\" sorusuna cevap verir; iki sözcüklü \"por qué\" yalnızca soruyu sorar. Örnekler: \"Estudio español porque me gusta, pero es difícil.\", \"¿Quieres té o café con el desayuno?\""
  },
  "ir-a-near-future": {
-  "t": "Ir a + mastar",
-  "x": "Ne yapacağını söylemek için \"ir\" fiilinin bir biçimi, sonra \"a\", sonra bir mastar kullanılır. Örnek: \"Voy a comer.\""
+  "t": "Ir a + mastar: planlar ve yakın gelecek",
+  "x": "Planlardan ve yakında olacak şeylerden söz etmek için \"ir a\" artı mastar kullanılır. Günlük İspanyolcada yakın geleceği anlatmanın en yaygın yoludur. Formül: çekimli \"ir\" (\"voy, vas, va, vamos, van\") + \"a\" + mastar. Sık hata: \"Voy comer\"; doğrusu \"Voy a comer\". İpucu: İngilizcedeki 'I am going to eat' gibi çalışır: kişiye göre yalnızca \"ir\" değişir, küçük \"a\" asla atılmaz ve ikinci fiil her zaman mastar kalır. Örnekler: \"Esta tarde voy a comer con mi tía.\", \"Mis amigos van a viajar en diciembre.\", \"Vamos a cenar en casa.\""
  },
  "pret-regular": {
-  "t": "Düzenli fiillerde geçmiş zaman",
-  "x": "Bitmiş eylemler için pretérito kullanılır. -ar fiillerine -é, -aste, -ó, -amos, -aron eklenir. -er ve -ir fiillerine -í, -iste, -ió, -imos, -ieron eklenir; \"hablé\" ve \"comí\" gibi."
+  "t": "Düzenli fiillerin pretérito zamanı",
+  "x": "Pretérito, geçmişte belirli bir zamanda bitmiş, tamamlanmış eylemleri anlatır. -ar, -er veya -ir atılır ve ekler eklenir. Formül: -ar fiilleri: -é, -aste, -ó, -amos, -aron; -er ve -ir fiilleri: -í, -iste, -ió, -imos, -ieron. Sık hata: \"Ayer yo hablo con Luis\"; doğrusu \"Ayer hablé con Luis\". İpucu: yazılı vurgular önemlidir; \"hablo\" şimdiki, \"habló\" geçmiş zamandır; -ar fiillerinde \"nosotros\" biçimi olan \"hablamos\" ise şimdiki ve geçmişte aynıdır. Örnekler: \"Ayer comí tacos y hablé con Luis.\", \"Ella escribió un correo a su jefe.\", \"Ustedes bailaron mucho.\""
  },
  "pret-ser-ir": {
-  "t": "Ser ve ir fiillerinde geçmiş zaman",
-  "x": "\"ser\" ve \"ir\" fiillerinin pretérito biçimleri aynıdır: fui, fuiste, fue, fuimos, fueron. Anlamın ‘idi’ mi ‘gitti’ mi olduğunu bağlam gösterir."
+  "t": "Ser ve ir fiillerinin pretéritosu: fui, fue",
+  "x": "Pretéritoda \"ser\" ('olmak') ve \"ir\" ('gitmek') tamamen aynı biçimlere sahiptir; anlamın 'idi' mi 'gitti' mi olduğunu bağlam gösterir. Bitmiş olaylar için kullanılır: yapılmış bir gezi ya da tamamlanmış iyi veya kötü bir olay. Formül: \"fui, fuiste, fue, fuimos, fueron\". Sık hata: \"Ayer yo fue al cine\"; doğrusu \"Ayer yo fui al cine\". İpucu: \"a\" sonrasında fiil 'gitti' anlamına gelir (\"fui a\"); sıfat ya da isimden önce 'idi' anlamına gelir (\"fue buena\"). Örnekler: \"Fui al cine y la película fue buena.\", \"El año pasado fuimos a México.\""
  },
  "pret-irregular-common": {
-  "t": "Yaygın düzensiz geçmiş biçimler",
-  "x": "Bazı yaygın fiillerin pretéritoda düzensiz kökü vardır; \"hacer\" (hic-), \"tener\" (tuv-) ve \"dar\" (di-) gibi. Eklerinde yazılı vurgu yoktur; \"hice\" ve \"tuvo\" gibi."
+  "t": "Yaygın düzensiz pretérito biçimleri",
+  "x": "Çok yaygın fiillerin birçoğu pretéritoda düzensiz bir gövdeye sahiptir ve vurgu işareti olmayan tek bir ek takımı alır. Formül: gövde + -e, -iste, -o, -imos, -ieron. Gövdeler: \"hacer\" hic- (\"hizo\", él için), \"tener\" tuv-, \"estar\" estuv-, \"poder\" pud- ve \"decir\" dij- (-eron ile: \"dijeron\"). \"dar\" fiilinin kendine özgü biçimleri vardır: \"di\" ve \"dio\". Sık hata: \"Yo hací la tarea\"; doğrusu \"Yo hice la tarea\". İpucu: düzenli \"hablé\" ve \"habló\" fiillerinin aksine \"hice\" ve \"tuvo\" üzerinde vurgu işareti yoktur. Örnekler: \"Hice la cena y tuve una llamada.\", \"Mi mamá me dio un regalo.\""
  },
  "pret-stem-change-3rd": {
-  "t": "Geçmişte kök değişimi: e, i olur",
-  "x": "Pretéritoda, şimdiki zamanda kök değiştiren -ir fiillerinde e, i; o, u olur. Bu yalnızca üçüncü kişide görülür: \"pidió\", \"durmió\", \"pidieron\", \"durmieron\"."
+  "t": "Pretéritoda gövde değişimi: pidió, durmió",
+  "x": "Şimdiki zamanda gövdesi değişen -ir fiilleri pretéritoda yeniden değişir, ama yalnızca üçüncü kişide, tekilde ve çoğulda: e, i olur; o, u olur. Formül: yeni ünlüyle düzenli ekler: \"pedir\" fiilinden \"pidió, pidieron\"; \"dormir\" fiilinden \"durmió, durmieron\"; \"servir\" fiilinden \"sirvieron\". Sık hata: \"Ella dormió poco\"; doğrusu \"Ella durmió poco\". İpucu: bunu yalnızca -ir fiilleri yapar; \"pensar\" ve \"volver\" pretéritoda değişmez. Örnekler: \"Ella durmió poco y pidió un café.\", \"Los meseros sirvieron la sopa.\""
  },
  "pret-spelling-changes": {
-  "t": "Geçmişte yazım değişiklikleri",
-  "x": "Pretéritoda bazı fiiller sesi korumak için yazımını değiştirir. Yo biçiminde -car, -qué; -gar, -gué; -zar, -cé olur; \"busqué\" ve \"llegué\" gibi."
+  "t": "Pretéritoda yazım değişimi: llegué, busqué",
+  "x": "Bazı fiiller, son ünsüz sesini -é öncesinde koruyabilsin diye pretéritonun \"yo\" biçiminde yazımı değiştirir. Formül: -car, -qué olur (\"buscar\": \"busqué\"), -gar, -gué olur (\"llegar\": \"llegué\"), -zar, -cé olur (\"empezar\": \"empecé\"). Ayrıca ünlüler arasındaki vurgusuz i, y olur: \"leer\" fiilinden \"leyó\" ve \"leyeron\". Sık hata: \"Llegé temprano\"; doğrusu \"Llegué temprano\". İpucu: -car, -gar ve -zar fiillerinde yalnızca \"yo\" değişir; \"llegaste\" ve \"llegó\" normal yazılır. Örnekler: \"Llegué temprano y busqué la llave.\", \"Empecé a trabajar ayer.\", \"Ella leyó el periódico.\""
  },
  "imperfect-regular": {
-  "t": "Düzenli fiillerde imperfecto",
-  "x": "Geçmişteki alışkanlıkları ve süren durumları anlatmak için imperfecto kullanılır. -ar fiillerine -aba, -abas, -aba, -ábamos, -aban; -er ve -ir fiillerine -ía, -ías, -ía, -íamos, -ían eklenir."
+  "t": "Düzenli fiillerin imperfecto zamanı",
+  "x": "Imperfecto, geçmişteki alışkanlıkları, tekrarlanan eylemleri ve süren sahneleri, ne zaman bittiğini söylemeden anlatır. Formül: -ar fiilleri: -aba, -abas, -aba, -ábamos, -aban; -er ve -ir fiilleri: -ía, -ías, -ía, -íamos, -ían. Sık hata: \"Nosotros jugabamos\"; doğrusu \"Nosotros jugábamos\". İpucu: 'eskiden ...rdı' veya '...yordu' olarak çevirin; vurgu işareti -ar fiillerinde -ábamos üzerinde, her -er/-ir biçiminde ise í üzerindedir. Örnekler: \"De niño jugaba en el parque y comía helado.\", \"Mi abuela hacía pan.\", \"Tú caminabas mucho en Lima.\""
  },
  "imperfect-irregular": {
-  "t": "Ser, ir, ver fiillerinde imperfecto",
-  "x": "İmperfectoda yalnızca üç fiil düzensizdir: \"ser\" (era, eras, era, éramos, eran), \"ir\" (iba, ibas, iba, íbamos, iban) ve \"ver\" (veía, veías, veía, veíamos, veían)."
+  "t": "Ser, ir ve ver fiillerinin imperfectosu",
+  "x": "Imperfectoda yalnızca üç fiil düzensizdir: \"ser\", \"ir\" ve \"ver\". Diğer imperfectolar gibi betimleme, alışkanlık ve eskiden olanlar için kullanılır. Formül: \"ser\": \"era, eras, era, éramos, eran\"; \"ir\": \"iba, ibas, iba, íbamos, iban\"; \"ver\": \"veía, veías, veía, veíamos, veían\". Sık hata: \"Antes yo soy tímido\"; doğrusu \"Antes yo era tímido\". İpucu: \"ser\" ve \"ir\" fiillerinin pretéritoda ikisi de \"fui\" olmasının aksine, imperfectoda farklıdırlar: \"era\" 'idi', \"iba\" 'eskiden giderdi' demektir. Örnekler: \"Antes era tímido.\", \"Íbamos a la playa.\", \"Veíamos películas los sábados.\""
  },
  "pret-vs-imperfect-intro": {
-  "t": "Pretérito mu imperfecto mu?",
-  "x": "Süren bir arka plan eylemi ya da alışkanlık için imperfecto kullanılır. Bitmiş bir eylem ya da ani bir olay için pretérito kullanılır: \"Dormía cuando sonó el teléfono.\""
+  "t": "Pretérito ve imperfecto: ilk karşılaştırma",
+  "x": "Imperfecto arka plan için kullanılır: süren bir durum, alışkanlık veya betimleme. Pretérito ise gerçekleşen, kesen veya biten olay içindir. Formül: imperfecto (sahne) + \"cuando\" + pretérito (olay). Sık hata: \"Dormí cuando sonó el teléfono\"; doğrusu \"Dormía cuando sonó el teléfono\". İpucu: bir film düşünün: imperfecto akmaya devam eden dekordur, pretérito ise araya giren ani eylemdir. Örnekler: \"Cuando llegué, mi hermana dormía.\", \"Mientras preparaba la cena, sonó el teléfono.\", \"Hacía sol cuando vi a mi tía en el mercado.\""
  },
  "present-progressive": {
-  "t": "Şu anda bir şey yapmak",
-  "x": "Şu anda olanı anlatmak için \"estar\" ve bir ulaç kullanılır. Ulaç, -ar fiillerinde -ando, -er ve -ir fiillerinde -iendo ile biter; \"estoy cocinando\" gibi."
+  "t": "Estar + gerundio: şu anda olan şey",
+  "x": "Bir eylemin tam şu anda sürdüğünü söylemek için \"estar\" artı gerundio (-ando/-iendo biçimi) kullanılır. Formül: \"estoy, estás, está, estamos, están\" + gövde + -ar fiillerinde -ando, -er ve -ir fiillerinde -iendo. Sık hata: \"Estoy cocinado\"; doğrusu \"Estoy cocinando\". İpucu: gerundio cinsiyete veya sayıya göre hiç değişmez; yalnızca \"estar\" değişir. Birkaçı düzensizdir: \"leer\" fiilinden \"leyendo\", \"dormir\" fiilinden \"durmiendo\". Örnekler: \"Estoy cocinando y mi hermano está leyendo.\", \"¿Qué están haciendo ustedes?\""
  },
  "present-perfect-intro": {
-  "t": "Yakın geçmiş (pretérito perfecto)",
-  "x": "Yakın zamandaki deneyimleri anlatmak için şimdiki zamanda \"haber\" ve bir ortaç kullanılır: he, has, ha, hemos, han + hablado veya comido. Örnek: \"he comido\"."
+  "t": "Yakın geçmiş (perfecto): he comido, has visto",
+  "x": "Present perfect, geçmişi şimdiyle bağlar. Yakın zamanlı deneyimleri, bitmemiş bir zaman diliminde olan eylemleri (\"hoy\", \"esta semana\") ve bir şeyin olup olmadığını anlatır. Formül: \"he, has, ha, hemos, han\" + geçmiş zaman ortacı (-ar fiillerinde -ado, -er ve -ir fiillerinde -ido). Sık hata: \"Yo ha comido\"; doğrusu \"Yo he comido\". İpucu: \"haber\" ile ortaç arasına hiçbir şey girmez; bu yüzden \"no\" ve \"ya\", \"he\" öncesine gelir: \"Ya he comido\". Örnekler: \"Hoy he comido muy bien.\", \"¿Ya has visto la película?\", \"Esta semana hemos trabajado mucho.\""
  },
  "participle-irregular": {
-  "t": "Düzensiz ortaçlar",
-  "x": "Bazı fiillerin ortacı düzensizdir; örneğin \"hacer\" için \"hecho\", \"ver\" için \"visto\", \"abrir\" için \"abierto\" ve \"escribir\" için \"escrito\"."
+  "t": "Düzensiz geçmiş zaman ortaçları",
+  "x": "Bazı yaygın fiillerin ortaçları -ado veya -ido ile bitmez. Bileşik zamanlarda (\"he hecho\") ve sıfat olarak (\"la puerta abierta\") kullanılırlar. Formül: \"hacer\" fiilinden \"hecho\", \"escribir\" fiilinden \"escrito\", \"decir\" fiilinden \"dicho\", \"ver\" fiilinden \"visto\", \"poner\" fiilinden \"puesto\", \"abrir\" fiilinden \"abierto\". Sık hata: \"He hacido la cena\"; doğrusu \"He hecho la cena\". İpucu: \"haber\" sonrasında ortaç her zaman -o ile biter ve asla uyum sağlamaz. Örnekler: \"He escrito el correo y he hecho la cena.\", \"Mi papá ha abierto la puerta.\""
  },
  "imperative-tu-affirmative": {
-  "t": "Tú ile emir: olumlu",
-  "x": "\"tú\" dediğin birine olumlu emir vermek için şimdiki zamanın üçüncü kişi biçimi kullanılır: \"abre\", \"cierra\". Sekiz fiil düzensizdir; \"ven\", \"di\", \"haz\", \"ve\" gibi."
+  "t": "Olumlu tú emirleri",
+  "x": "Bir arkadaşa ne yapacağını söylemek için olumlu \"tú\" emri kullanılır. Düzenli fiillerde \"él\" için şimdiki zaman biçimiyle aynıdır. Formül: \"abrir\" fiilinden \"abre\", \"cerrar\" fiilinden \"cierra\". Sekiz fiil düzensizdir: \"di, haz, ve, pon, sal, sé, ten, ven\". Sık hata: \"Cierres la puerta\"; doğrusu \"Cierra la puerta\". İpucu: \"cierres\" olumsuz emir biçimidir ve yalnızca \"no\" sonrasında kullanılır. Zamirler sona eklenir: \"Dime\", \"Siéntate\". Örnekler: \"Abre la ventana y ven aquí.\", \"Sofía, di la verdad, por favor.\""
  },
  "imperative-tu-negative": {
-  "t": "Tú ile emir: olumsuz",
-  "x": "\"tú\" ile olumsuz emir için \"no\" ve şimdiki zaman subjuntivo biçimi kullanılır: \"no abras\", \"no hables\". -ar fiilleri -es, -er ve -ir fiilleri -as alır."
+  "t": "Olumsuz tú emirleri",
+  "x": "Bir arkadaşa yasak koymak için \"no\" artı \"tú\" için şimdiki zaman subjuntivo biçimi (emir ve dilekler için kullanılan bir fiil kipi) kullanılır. Formül: \"no\" + fiil: -ar fiilleri -es, -er ve -ir fiilleri -as alır; \"yo\" biçiminden -o atılarak kurulur: \"no hables\", \"no abras\", \"no digas\". Sık hata: \"No abre la ventana\"; doğrusu \"No abras la ventana\". İpucu: ünlü, olumluya göre yer değiştirir: \"habla\" fiili \"no hables\", \"abre\" fiili \"no abras\" olur. Zamirler öne gelir: \"No me digas\". Örnekler: \"No abras la puerta ni hables fuerte.\", \"Luis, no manejes tan rápido.\""
  },
  "imperative-usted": {
-  "t": "Usted ile emir",
-  "x": "\"usted\" dediğin birine nazik emir vermek için şimdiki zaman subjuntivo biçimi kullanılır: \"pase\", \"escriba\". Olumlu emirde dönüşlü zamir sona eklenir: \"siéntese\"."
+  "t": "Usted ile emirler",
+  "x": "\"Usted\" dediğiniz birine nazik bir emir vermek için, şimdiki zamanın ünlüsünü değiştiren şimdiki zaman subjuntivo \"usted\" biçimi kullanılır: -ar fiilleri -e, -er ve -ir fiilleri -a alır. Formül: \"pasar\" fiilinden \"pase\", \"escribir\" fiilinden \"escriba\"; olumsuz: \"no\" + aynı biçim, \"no toque\". Sık hata: \"Pasa por aquí, señor\"; doğrusu \"Pase por aquí, señor\". İpucu: olumlu emirde zamirler sona eklenir (\"siéntese\"), olumsuzda öne gelir: \"no se siente\". Örnekler: \"Pase, por favor, y siéntese.\", \"Escriba su nombre aquí.\""
  },
  "reflexive-more-verbs": {
   "t": "Geçmişte dönüşlü fiiller",
-  "x": "Dönüşlü fiiller her zamanda zamirini korur. me, te, se, nos veya se, çekimli fiilin önüne konur; \"me desperté\" ve \"nos vestimos\" gibi."
+  "x": "Dönüşlü fiiller zamirini her zamanda, pretérito dahil, korur ve zamir her zaman özneyle uyumludur. Günlük rutin fiillerinin çoğu dönüşlüdür ve bazıları anlam değiştirir: \"dormir\" 'uyumak', \"dormirse\" ise 'uykuya dalmak' demektir. Formül: \"me, te, se, nos, se\" + çekimli fiil, \"me desperté\", \"se bañaron\", \"nos vestimos\" gibi. Sık hata: \"Desperté tarde\"; doğrusu \"Me desperté tarde\". Örnekler: \"Me desperté tarde y me vestí rápido.\", \"Mis hijos se bañaron antes de la cena.\""
  },
  "reciprocal-nos": {
-  "t": "Birbirine yapılan eylemler",
-  "x": "İnsanların birbirine bir şey yaptığını söylemek için fiille birlikte çoğul \"nos\" veya \"se\" zamirleri kullanılır; \"nos vemos\" ve \"se escriben\" gibi."
+  "t": "Karşılıklı eylemler: nos vemos, se quieren",
+  "x": "Çoğul dönüşlü zamirler karşılıklı bir eylemi gösterebilir: iki ya da daha çok kişi birbirine bir şey yapar ('birbirini'). Yalnızca çoğul zamirler işe yarar: 'biz' için \"nos\", 'onlar' veya 'sizler' için \"se\". Formül: \"nos\" veya \"se\" + çoğul fiil. Sık hata: \"Nosotros llamamos todos los días\"; doğrusu \"Nos llamamos todos los días\". İpucu: anlam 'kendilerini' de olabiliyorsa, 'birbirini' anlamını netleştirmek için \"el uno al otro\" ekleyin. Örnekler: \"Nos vemos los lunes y nos escribimos mucho.\", \"Ana y Pablo se quieren mucho.\", \"Ustedes se escriben cartas desde hace años.\""
  },
  "gustar-type-verbs": {
-  "t": "Gustar gibi fiiller",
-  "x": "\"gustar\", \"encantar\" ve \"interesar\" ile fiil, kişiye değil, sevilen şeye uyar. Tek şey için \"le gusta\", birkaç şey için \"le gustan\" kullanılır."
+  "t": "Gustar türü fiiller: encantar, interesar, doler",
+  "x": "\"gustar\", \"encantar\", \"interesar\", \"molestar\" ve \"doler\" ile hisseden kişi dolaylı tümleçtir, duyguya yol açan şey ise öznedir; bu yüzden fiil o şeye uyar. Formül: \"me, te, le, nos, les\" + tekil veya çoğul fiil + şey: \"me gusta el gato\", \"me gustan los gatos\". Sık hata: \"Me gustan bailar\"; doğrusu \"Me gusta bailar\", çünkü mastar tekil sayılır. \"Doler\" fiilinde o, ue olur: \"me duele la cabeza\". Örnekler: \"A ella le encantan los museos y le interesa el arte.\", \"A nosotros nos gusta bailar.\""
  },
  "indirect-object-pronouns": {
-  "t": "Dolaylı nesne zamirleri",
-  "x": "Dolaylı nesne zamirleri bir şeyi kimin aldığını gösterir: me, te, le, nos, les. Çekimli fiilin önüne gelir; \"Le doy un regalo\" gibi."
+  "t": "Dolaylı tümleç zamirleri: me, te, le, nos, les",
+  "x": "Dolaylı tümleç zamiri, eylemi kimin aldığını, kimin yararlandığını veya kimi etkilediğini ('birine' ya da 'biri için') söyler. Formül: çekimli fiilden önce \"me, te, le, nos, les\"; mastarla birlikte eklenebilir: \"voy a escribirte\". Sık hata: \"La doy un regalo\"; doğrusu \"Le doy un regalo\". İpucu: \"le\" ve \"les\" cinsiyet göstermez ve İspanyolca kişiyi çoğu kez \"a\" ile yineler: \"Le doy un regalo a mi hermano\" normaldir, gereksiz değildir. Örnekler: \"Le doy un regalo a mi hermano.\", \"Te escribo mañana.\", \"Les envío un mensaje a mis padres.\""
  },
  "direct-object-pronouns": {
-  "t": "Doğrudan nesne zamirleri",
-  "x": "Doğrudan nesne zamirleri eylemi alan şeyin ya da kişinin yerini tutar: lo, la, los, las. Bu isimle cins ve sayıda uyar ve fiilin önüne gelir."
+  "t": "Belirtili nesne zamirleri: lo, la, los, las",
+  "x": "Belirtili nesne zamiri, eylemi alan kişi ya da şeyin yerini tutar; böylece zaten bilinen bir ismi yinelemezsiniz. Formül: \"lo\" (eril tekil), \"la\" (dişil tekil), \"los\" (eril çoğul), \"las\" (dişil çoğul); çekimli fiilden önce gelir. Sık hata: \"Veo a María y lo saludo\"; doğrusu \"Veo a María y la saludo\". İpucu: zamir özneye değil, yerini tuttuğu isme uyar ve \"no\" onun önüne gelir: \"No las encuentro\". Örnekler: \"¿El libro? Lo tengo yo.\", \"A Marta la veo mañana.\", \"¿Las llaves? No las encuentro.\""
  },
  "pronoun-position-infinitive": {
-  "t": "Mastarlarla zamirler",
-  "x": "Mastar ya da ulaçla birlikte nesne zamiri fiilin sonuna eklenebilir. Ulaçta vurgu işareti eklenir; \"verla\" ve \"leyéndola\" gibi."
+  "t": "Mastar ve gerundio ile zamirler",
+  "x": "Çekimli bir fiilin ardından mastar ya da gerundio geldiğinde, nesne zamiri çekimli fiilden önce gelebilir veya mastarın ya da gerundionun sonuna eklenebilir. İkisi de doğrudur. Formül: \"La quiero ver\" ile \"Quiero verla\" aynıdır; \"La estoy leyendo\" ile \"Estoy leyéndola\" aynıdır. Gerundioya eklenince yazılı vurgu konur: \"leyéndola\", \"dándole\". Sık hata: \"Quiero la ver\"; doğrusu \"Quiero verla\". İpucu: zamiri asla iki fiilin arasına koymayın. Örnekler: \"Quiero verla y voy a llamarte.\", \"Estoy leyéndola ahora.\", \"Mis padres quieren verme en Navidad.\""
  },
  "prepositional-pronouns": {
-  "t": "Edattan sonra gelen zamirler",
-  "x": "Çoğu edattan sonra şu zamirler kullanılır: mí, ti, él, ella, usted, nosotros, ellos. \"con\" ile \"mí\" ve \"ti\", \"conmigo\" ve \"contigo\" olur."
+  "t": "Edatlardan sonra zamirler: mí, ti, conmigo",
+  "x": "Çoğu edattan sonra İspanyolca özne zamirlerini kullanır; \"yo\" ve \"tú\" ise \"mí\" ve \"ti\" olur. Formül: \"para mí, para ti, para él, para ella, para usted, para nosotros, para ellos\". \"con\" ile özel biçimler \"conmigo\" ve \"contigo\" kullanılır. Sık hata: \"Este regalo es para tú\"; doğrusu \"Este regalo es para ti\". İpucu: \"mí\", \"mi\" ('benim') sözcüğünden ayırt edilsin diye vurgu işareti taşır; \"ti\" ise hiç taşımaz. Örnekler: \"Este regalo es para ti.\", \"¿Vienes conmigo?\", \"Ese carro es para mí, no para ti.\""
  },
  "personal-a": {
-  "t": "Kişisel a",
-  "x": "Belirli bir kişi ya da evcil hayvan olan doğrudan nesnenin önüne \"a\" konur. Eşyalarla kullanılmaz; \"Veo a mi tío\" ama \"Veo la casa\" gibi."
+  "t": "Kişilerden önce kişisel a",
+  "x": "Belirli bir kişi ya da evcil hayvan olan belirtili nesnenin önüne \"a\" koyun. Türkçede karşılığı yoktur; yalnızca kişiyi nesne olarak işaretler. Nesnelerin önünde kullanılmaz. Formül: fiil + \"a\" + kişi, \"Veo a mi tío\" gibi; ama fiil + nesne, \"Veo la casa\" gibi. Sık hata: \"Conozco tu hermano\"; doğrusu \"Conozco a tu hermano\". İpucu: nesne 'kimi?' sorusunu yanıtlıyorsa \"a\" ekleyin; 'neyi?' sorusunu yanıtlıyorsa eklemeyin. \"A\" + \"el\" birleşip \"al\" olur: \"Visito al doctor\". Örnekler: \"Conozco a tu hermano, pero no conozco su casa.\", \"Busco a mi perro por todas partes.\""
  },
  "saber-conocer": {
-  "t": "Saber mi conocer mi?",
-  "x": "Bilgiler ve beceriler için \"saber\" kullanılır: \"sé nadar\". Tanıdığın kişiler ve yerler için \"conocer\" kullanılır: \"conozco a Ana\"."
+  "t": "Saber ve conocer: bilmenin iki yolu",
+  "x": "İki fiil de 'bilmek' demektir, ama farklı işler. Gerçekler, bilgiler ve öğrenilmiş beceriler için \"saber\" kullanılır (mastarla 'nasıl yapılacağını bilmek' demektir). Kişileri, yerleri ve şeyleri tanımak için \"conocer\" kullanılır. Formül: \"saber\": \"sé, sabes, sabe\"; \"conocer\": \"conozco, conoces, conoce\"; kişiden önce \"a\" gelir. Sık hata: \"Sé a tu hermano\"; doğrusu \"Conozco a tu hermano\". İpucu: tanışılır veya ziyaret edilirse \"conocer\", öğrenilir veya açıklanırsa \"saber\". Örnekler: \"Sé cocinar, pero no conozco este restaurante.\", \"Mi abuela sabe tejer.\""
  },
  "ser-estar-contrast": {
-  "t": "Ser mi estar mı?",
-  "x": "\"es alta\" gibi kalıcı özellikler için \"ser\" kullanılır. \"está enfermo\" gibi değişebilen durum için \"estar\" kullanılır."
+  "t": "Sıfatlarla ser ve estar",
+  "x": "İki fiil de 'olmak' demektir. Kalıcı özellikler, kimlik ve karakter için \"ser\", şu anki durum ya da sonuç için \"estar\" kullanılır. Formül: özellikler için \"ser\" + sıfat (\"es alta\"); durumlar için \"estar\" + sıfat (\"está enfermo\"). Sık hata: \"Mi hermano es enfermo\"; doğrusu \"Mi hermano está enfermo\". İpucu: 'Bu bugün değişebilir mi?' diye sorun; evetse \"estar\" kullanın. Bazıları anlam değiştirir: \"es aburrido\" 'sıkıcı', \"está aburrido\" 'canı sıkkın' demektir. Örnekler: \"La sopa es buena, pero hoy está fría.\", \"Mi casa es grande.\""
  },
  "tener-que-hay-que": {
-  "t": "Tener que ve hay que",
-  "x": "Kişisel zorunluluk için \"tener que\" ve bir mastar kullanılır: \"tengo que\". Genel kural için, öznesiz \"hay que\" ve bir mastar kullanılır."
+  "t": "Tener que ve hay que: zorunluluk ve gereklilik",
+  "x": "Kişisel zorunluluk için \"tener que\" + mastar kullan: özne önemlidir ve \"tener\" onunla değişir. Herkes için geçerli genel gereklilik için \"hay que\" + mastar kullan; \"hay\" asla değişmez. Formül: \"tengo\", \"tienes\", \"tiene\", \"tenemos\", \"tienen\" + \"que\" + mastar; \"hay que\" + mastar. Sık hata: \"Yo hay que estudiar\"; doğrusu \"Tengo que estudiar\". İpucu: \"hay que\" 'insan şunu yapmalı' demektir ve kişisi yoktur. Örnekler: \"Tengo que ir al dentista.\", \"Hay que llegar temprano.\", \"Ustedes tienen que traer sus documentos.\""
  },
  "poder-querer-infinitive": {
-  "t": "Poder ve querer",
-  "x": "\"poder\" ve \"querer\" fiillerinden sonra mastar, edatsız kullanılır: \"puedo ayudar\", \"quiero comer\". Her iki fiilde de kök ünlüsü e, ie ya da o, ue olur."
+  "t": "Poder ve querer + mastar",
+  "x": "\"poder\" ('-ebilmek') ve \"querer\" ('istemek') ardından edatsız doğrudan mastar gelir; rica etmek, teklif sunmak ve isteğini söylemek için kullanılır. İkisi de şimdiki zamanda kök değiştirir, \"nosotros\" hariç: \"poder\"de o ue olur, \"querer\"de e ie olur. Formül: \"puedo\", \"puedes\", \"puede\", \"podemos\", \"pueden\" + mastar; \"quiero\", \"quieres\", \"quiere\", \"queremos\", \"quieren\" + mastar. Sık hata: \"Quiero a comer\"; doğrusu \"Quiero comer\". İpucu: yalnızca ilk fiili çekimle. Örnekler: \"¿Puedes ayudarme?\", \"Quiero aprender más.\", \"Ellos no pueden venir.\""
  },
  "acabar-de": {
-  "t": "Yeni yaptım",
-  "x": "Bir şeyin az önce olduğunu söylemek için \"acabar de\" ve bir mastar kullanılır. Şimdiki zamanda yalnızca \"acabar\" çekilir: \"acabo de llegar\"."
+  "t": "Acabar de + mastar: şimdi oldu",
+  "x": "Bir şeyin az önce olduğunu söylemek için \"acabar de\" + mastar kullan. Yalnızca \"acabar\" şimdiki zamanda çekimlenir; ikinci fiil mastar kalır. Formül: \"acabo\", \"acabas\", \"acaba\", \"acabamos\", \"acaban\" + \"de\" + mastar. Sık hata: 'Yeni geldim' için \"Acabé de llegar\"; doğrusu \"Acabo de llegar\". İpucu: İngilizce 'just' + geçmiş biçim der, İspanyolca ise \"acabar\"'ın şimdiki zamanını kullanır. Örnekler: \"Acabo de llegar a casa.\", \"Mis padres acaban de salir.\", \"Ella acaba de comprar una bicicleta.\""
  },
  "por-para-basics": {
-  "t": "Por ve para",
-  "x": "Amaç, hedef ya da son tarih için \"para\" kullanılır; \"para el viernes\" gibi. Geçtiğin bir yer ya da neden için \"por\" kullanılır; \"por el parque\" ve \"gracias por\" gibi."
+  "t": "Por ve para: ilk kullanımlar",
+  "x": "Amaç, hedef, alıcı veya son tarih için \"para\" kullan. Bir yerden geçiş ve neden için \"por\" kullan; örneğin teşekkür ederken. Formül: \"para\" + mastar, isim veya tarih; \"por\" + yer veya neden. Sık hata: \"Gracias para tu ayuda\"; doğrusu \"Gracias por tu ayuda\". İpucu: \"para\" 'için' gibi ileride bir hedefe işaret eder; \"por\" geçtiğin yola veya arkadaki nedene bakar. Örnekler: \"Estudio para ser médico.\", \"Camino por el parque.\", \"Necesito el informe para el viernes.\""
  },
  "comparatives-regular": {
-  "t": "Más ve menos ile karşılaştırma",
-  "x": "İki şeyi karşılaştırmak için \"más\" veya \"menos\", bir sıfat, sonra \"que\" kullanılır: \"Mi casa es más grande que la tuya\"."
+  "t": "más / menos ... que ile karşılaştırma",
+  "x": "İki farklı şeyi karşılaştırmak için sıfattan önce \"más\" ('daha') veya \"menos\" ('daha az') kullan, sonra 'den' anlamında \"que\" getir. Sıfat ilk isme uyar. Formül: A + \"ser\" + \"más\" veya \"menos\" + sıfat + \"que\" + B. Sık hata: \"Mi casa es más grande de la tuya\"; doğrusu \"Mi casa es más grande que la tuya\". İpucu: Türkçe 'daha' İspanyolcada \"más\"dır; isimlerle de olur: \"más verduras que\". Örnekler: \"Mi hermano es más alto que yo.\", \"Una bicicleta es menos rápida que un tren.\", \"Ella come más verduras que su hermano.\""
  },
  "superlatives": {
-  "t": "En çok ve en iyi",
-  "x": "Üstünlük derecesi için artikel, \"más\" veya \"menos\" ve bir sıfat, sonra \"de\" kullanılır: \"el más alto de la clase\". Düzensiz biçimler \"mejor\" ve \"peor\"dur."
+  "t": "Üstünlük derecesi: el más, el mejor",
+  "x": "Bir şeyin en çok veya en az olduğunu söylemek için artikel + \"más\" veya \"menos\" + sıfat kullan, grup için \"de\" ekle. Düzensiz \"mejor\" ('en iyi') ve \"peor\" ('en kötü') zaten 'en' anlamı taşır, bu yüzden \"más\" almaz. Formül: \"el\", \"la\", \"los\" veya \"las\" + isim + \"más\" veya \"menos\" + sıfat + \"de\" + grup; \"el mejor\", \"la peor\". Sık hata: \"el más mejor\"; doğrusu \"el mejor\". İpucu: 'şehirde' \"de la ciudad\"dır, \"en\" değil. Örnekler: \"Es el mejor restaurante de la ciudad.\", \"Este es el edificio más alto de la ciudad.\", \"Julia es la persona más simpática de mi familia.\""
  },
  "tan-como": {
-  "t": "Kadar, aynı sayıda",
-  "x": "İki şeyin eşit olduğunu söylemek için \"tan\", bir sıfat ve \"como\" kullanılır. İsimlerle \"tanto\" kullanılır ve isme uyar: \"tantos libros como tú\"."
+  "t": "Tan / tanto ... como: eşitlik",
+  "x": "İki şeyin eşit olduğunu söylemek için \"tan\" + sıfat veya zarf + \"como\" kullan. İsimlerle \"tanto\" + isim + \"como\" kullan ve \"tanto\" isme uysun. Formül: \"tan\" + sıfat + \"como\"; \"tanto\", \"tanta\", \"tantos\" veya \"tantas\" + isim + \"como\". Sık hata: \"Mi casa es tan grande que la tuya\"; doğrusu \"Mi casa es tan grande como la tuya\". İpucu: \"tan\" asla değişmez, ama \"tanto\" isme uyar. Örnekler: \"Mi casa es tan grande como la tuya.\", \"Tengo tantos amigos como tú.\", \"Ella no es tan rápida como su hermano.\""
  },
  "adverbs-mente": {
   "t": "-mente ile biten zarflar",
-  "x": "Birçok zarf yapmak için sıfatın dişil biçimine \"-mente\" eklenir: \"rápida\", \"rápidamente\" olur. Sıfatın vurgusu korunur; \"fácilmente\" gibi."
+  "x": "Birçok durum zarfı sıfattan gelir ve 'nasıl?' sorusunu yanıtlar. Sıfatın dişil tekil biçimine \"-mente\" ekle. Sıfatta yazılı vurgu varsa zarf onu korur; -e veya ünsüzle biten sıfatlar değişmez. Formül: \"lenta\" olur \"lentamente\"; \"fácil\" olur \"fácilmente\". Sık hata: \"lentomente\"; doğrusu \"lentamente\". İpucu: \"-mente\" İngilizce '-ly' gibi çalışır; dişil biçime ekle. Örnekler: \"Mi abuelo camina lentamente.\", \"Ella habla claramente.\", \"Resolvió el problema fácilmente.\""
  },
  "frequency-adverbs": {
-  "t": "Sıklık zarfları",
-  "x": "Sıklık zarfları bir şeyi ne kadar sık yaptığını söyler: \"siempre\" her zaman, \"a veces\" bazen, \"nunca\" asla. \"nunca\" fiilden önce gelirse \"no\" eklenmez."
+  "t": "Sıklık zarfları: siempre, a veces, nunca",
+  "x": "Sıklık zarfları bir şeyi ne sıklıkla yaptığını söyler: \"siempre\" ('her zaman'), \"casi siempre\" ('neredeyse her zaman'), \"a veces\" ('bazen'), \"casi nunca\" ('neredeyse hiç') ve \"nunca\" ('asla'). Genellikle fiilden önce gelir. Formül: zarf + fiil; \"no\" + fiil + \"nunca\". Sık hata: \"Yo no nunca como carne\"; doğrusu \"Nunca como carne\". İpucu: İspanyolca çifte olumsuzu kabul eder: \"nunca\" fiilden sonra gelirse fiilden önce \"no\" koy; \"nunca\" başta gelirse \"no\" ekleme. Örnekler: \"Siempre desayuno temprano.\", \"A veces voy al cine.\", \"Nunca tomo café por la noche.\""
  },
  "ya-todavia": {
-  "t": "Ya ve todavía",
-  "x": "Bir şeyin zaten olduğunu söylemek için \"ya\" kullanılır. Bir şeyin hâlâ geçerli olduğunu ya da henüz olmadığını söylemek için \"todavía\" kullanılır; \"todavía no\" gibi."
+  "t": "Ya ve todavía: zaten, hâlâ, henüz değil",
+  "x": "Bir şey olmuşsa 'zaten' için, sorularda ise 'artık/henüz' için \"ya\" kullan. 'Hâlâ' için \"todavía\" kullan, \"no\" ile birlikte 'henüz değil' olur. İkisi de genellikle fiilden önce gelir. Formül: \"ya\" + fiil; \"todavía\" + fiil; \"todavía no\" + fiil. Sık hata: 'Henüz akşam yemeği yemedim' için \"Ya no he cenado\"; doğrusu \"Todavía no he cenado\". İpucu: \"ya no\" 'artık değil' demektir, başka bir fikirdir; 'henüz değil' için \"todavía no\" kullan. Örnekler: \"Ya terminé.\", \"Todavía no he cenado.\", \"¿Ya terminaste la tarea?\""
  },
  "numbers-100-plus": {
-  "t": "Yüzün üzerindeki sayılar",
-  "x": "Yüzlükler isimle cinste uyar: \"doscientos pesos\", \"doscientas casas\". Tek başına \"cien\", başka sayılardan önce \"ciento\" kullanılır; \"ciento veinte\" gibi."
+  "t": "100 üstü sayılar: yüzler ve binler",
+  "x": "Yüzler saydıkları ismin cinsiyetine uyar: \"doscientos pesos\", \"doscientas casas\". Tam 100 için ve \"mil\" veya \"millones\" öncesinde \"cien\", onluk ve birlik öncesinde \"ciento\" kullan. \"Mil\" ('bin') asla değişmez. Düzensiz yüzler: \"quinientos\", \"setecientos\" ve \"novecientos\". Formül: \"ciento\" + sayı; \"mil\" + yüzler + onlar. Sık hata: \"cien veinte\"; doğrusu \"ciento veinte\". İpucu: \"cien\" onluk ya da birlik öncesinde gelmez: \"ciento uno\". Örnekler: \"Cuesta mil doscientos pesos.\", \"Hay setecientas sillas.\", \"Mi ciudad tiene ciento veinte mil habitantes.\""
  },
  "ordinal-numbers": {
-  "t": "Sıra sayıları",
-  "x": "\"primero\", \"segundo\" ve \"tercero\" gibi sıra sayıları isme uyar. \"Primero\" ve \"tercero\", eril isimden önce \"primer\" ve \"tercer\" olur."
+  "t": "Sıra sayıları: primero'dan décimo'ya",
+  "x": "Sıra sayıları bir konum belirtir: katlar, tarihler, sıralar. İsme cinsiyet ve sayıda uyarlar: \"primero\", \"primera\". \"Primero\" ve \"tercero\" eril tekil isimden önce son -o'yu atar. Formül: \"primero\", \"segundo\", \"tercero\", \"cuarto\", \"quinto\", \"sexto\", \"séptimo\", \"octavo\", \"noveno\", \"décimo\". Sık hata: \"el tercero piso\"; doğrusu \"el tercer piso\". İpucu: onuncudan sonra genelde normal sayılar kullanılır: \"el piso doce\". Örnekler: \"Vivo en el tercer piso.\", \"Es la primera vez que viajo a Chile.\", \"Febrero es el segundo mes del año.\""
  },
  "place-prepositions": {
   "t": "Yer edatları",
-  "x": "\"debajo de\", \"enfrente de\" ve \"cerca de\" gibi kalıplar bir şeyin nerede olduğunu söyler. \"el\" öncesinde \"de\", \"del\" olur: \"enfrente del banco\"."
+  "x": "\"al lado de\", \"enfrente de\", \"cerca de\", \"lejos de\", \"debajo de\" gibi kalıplar ve \"entre\" sözcüğü bir şeyin nerede olduğunu söyler, çoğunlukla \"estar\" ile. Çoğu \"de\" ile biter ve \"el\" öncesinde \"de\" kaynaşarak \"del\" olur. Formül: \"estar\" + \"cerca de\" gibi yer kalıbı + isim; \"de\" + \"el\" olur \"del\". Sık hata: \"enfrente de el banco\"; doğrusu \"enfrente del banco\". İpucu: \"entre\" asla \"de\" almaz; iki şeyi doğrudan bağlar. Örnekler: \"El banco está al lado del parque.\", \"La farmacia está enfrente del banco.\", \"Mi casa está cerca de la escuela.\""
  },
  "time-hace": {
-  "t": "Hace ile önce",
-  "x": "Bir şeyin ne kadar önce olduğunu söylemek için geçmiş zamanlı fiilden sonra \"hace\" ve bir süre kullanılır: \"Llegué hace una semana\". Hâlâ süren şey için \"desde hace\" kullanılır."
+  "t": "Hace + zaman: ne kadar önce",
+  "x": "Bir şeyin ne kadar önce olduğunu söylemek için geçmiş fiille \"hace\" + süre kullan. Geçmişte başlayıp şimdi süren bir şey için şimdiki zaman fiille \"desde hace\" + süre kullan. Formül: geçmiş fiil + \"hace\" + zaman; şimdiki fiil + \"desde hace\" + zaman. Sık hata: \"Llegué desde hace tres días\"; doğrusu \"Llegué hace tres días\". İpucu: Türkçe 'önce' sona gelir, İspanyolcada \"hace\" başa gelir ve asla değişmez: \"hace un año\", \"hace tres años\". Örnekler: \"Llegué hace tres días.\", \"Mi tía se mudó hace cinco meses.\", \"Vivo aquí desde hace dos años.\""
  },
  "question-por-que": {
-  "t": "Por qué ve porque",
-  "x": "Sorularda \"por qué\" iki sözcük ve vurgulu yazılır. Cevaplarda \"porque\" tek sözcük ve vurgusuz yazılır: \"¿Por qué estudias? Porque me gusta\"."
+  "t": "Por qué ve porque: sormak ve yanıtlamak",
+  "x": "'Neden' diye sormak için \"por qué\" iki sözcük ve vurgulu yazılır; doğrudan ve dolaylı sorularda geçerlidir. Sebep bildirmek için \"porque\" tek sözcük ve vurgusuz yazılır; 'çünkü' demektir. Formül: sorular için \"por qué\"; yanıtlar için \"porque\". Sık hata: \"¿Porque estás triste?\"; doğrusu \"¿Por qué estás triste?\". İpucu: soru sözcükleri vurgulu, yanıt sözcüğü vurgusuzdur; 'neden' iki sözcük, 'çünkü' tek sözcüktür. Örnekler: \"¿Por qué estudias español?\", \"Porque me encanta.\", \"Dime por qué llegaste tarde.\""
  },
  "cause-consequence-simple": {
-  "t": "Çünkü ve bu yüzden",
-  "x": "Neden belirtmek için \"porque\" kullanılır. Sonucu belirtmek için \"así que\" veya \"por eso\" kullanılır: \"Llovía, así que me quedé en casa\"."
+  "t": "Porque, por eso, así que: neden ve sonuç",
+  "x": "Neden ile sonucu bağlamak için nedene \"porque\", sonuca \"por eso\" veya \"así que\" kullan. \"Porque\" nedeni getirir; \"por eso\" ve \"así que\" sonucu getirir, bu yüzden bunlarla önce neden gelir. Formül: sonuç + \"porque\" + neden; neden + \"así que\" veya \"por eso\" + sonuç. Sık hata: \"Llovía, porque me quedé en casa\"; doğrusu \"Llovía, así que me quedé en casa\". İpucu: \"así que\" 'bu yüzden', \"por eso\" 'işte bu yüzden' demektir. Örnekler: \"No salí porque llovía.\", \"Llovía, así que me quedé en casa.\", \"Tengo hambre; por eso voy a comer algo.\""
  },
  "relative-que-simple": {
-  "t": "Que ile ilgi cümleleri",
-  "x": "Bir isme onunla ilgili ek bilgi bağlamak için \"que\" kullanılır. Kişiler ve şeyler için kullanılabilir: \"el libro que compré\"."
+  "t": "que ile ilgi cümleleri",
+  "x": "Bir ismi hakkındaki ek bilgiyle bağlamak için \"que\" kullan. Kişiler ve nesneler için geçerlidir; yeni yan cümle ismin hemen ardından gelir. Formül: isim + \"que\" + fiil, veya isim + \"que\" + özne + fiil. Sık hata: \"El libro que lo compré es bueno\"; doğrusu \"El libro que compré es bueno\". İpucu: İngilizce çoğu zaman 'that'i atar, İspanyolca \"que\"yi asla atmaz ve ismi \"lo\" ya da \"la\" ile tekrarlamaz. Örnekler: \"La casa que vendieron es muy grande.\", \"Tengo un amigo que vive en Canadá.\", \"El libro que me prestaste es muy interesante.\""
  },
  "future-simple-regular": {
-  "t": "Basit gelecek, düzenli fiiller",
-  "x": "Gelecekten söz etmek için mastarın tamamına şu ekler eklenir: -é, -ás, -á, -emos, -án. Örnek: \"hablaré\", \"comerán\"."
+  "t": "Basit gelecek zaman: düzenli fiiller",
+  "x": "Basit gelecek planlar, tahminler ve sözlerden bahseder. Ekleri mastarın tamamına ekle; kök değişmez, -ar, -er ve -ir fiillerinde aynıdır. Formül: mastar + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\". Sık hata: \"Ustedes comerás\"; doğrusu \"Ustedes comerán\". İpucu: ekler üç fiil türünde de aynıdır ve \"-emos\" dışındakilerde yazılı vurgu vardır. Örnekler: \"Mañana llamaré a mi tía.\", \"Te escribiré pronto.\", \"Ustedes estarán muy contentos con el resultado.\""
  },
  "future-irregular": {
   "t": "Düzensiz gelecek kökleri",
-  "x": "Bazı fiiller gelecek zamanda kök değiştirir ama aynı ekleri korur: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\"."
+  "x": "Bazı yaygın fiiller gelecekte kök değiştirir ama düzenli fiillerle aynı ekleri alır; yani mastarın tamamı kullanılmaz. Formül: kök + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\". Kökler: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\", \"sabr-\", \"querr-\", \"pondr-\". Sık hata: \"tenerá\"; doğrusu \"tendrá\". İpucu: çoğu ek ünlüsünü düşürür, \"podr-\" gibi; bazıları yerine d koyar, \"salir\" \"saldr-\" olur; \"har-\" ve \"dir-\" bir hece kaybeder. Örnekler: \"Tendré tiempo el sábado.\", \"Haré las compras mañana.\", \"Ellos me dirán la verdad.\""
  },
  "future-probability": {
-  "t": "Tahmin için gelecek zaman",
-  "x": "Gelecek zaman, şimdiki zaman hakkında tahmin yürütmek için kullanılabilir. ‘Muhtemelen’ anlamına gelir. Örnek: \"Estará en casa\" ‘Muhtemelen evde’ demektir."
+  "t": "Olasılık için gelecek: şimdi hakkında tahmin",
+  "x": "İspanyolca, İngilizce 'must be' veya 'probably' gibi, şimdiki zaman hakkında tahmin yürütmek için gelecek zamanı kullanır. Eylem sonra değil şimdi olur ve bağlam bunun tahmin olduğunu gösterir. Formül: gelecek biçim = 'muhtemelen' + şimdiki anlam. Sık hata: \"Pedro estaré en la oficina\"; doğrusu \"Pedro estará en la oficina\". İpucu: tahminlerde ve yaklaşık saat ya da fiyatlarda kullan; bildiğin gerçekler için şimdiki zamanı kullan. Örnekler: \"Ya serán las diez.\", \"Estará en casa.\", \"Ese abrigo será muy caro porque es de cuero.\""
  },
  "conditional-polite": {
-  "t": "Condicional ile kibar rica",
-  "x": "Condicional, rica cümlelerini yumuşatır ve nezaketli yapar. \"podría\", \"querría\" ve \"me gustaría\" kullanılır. Örnek: \"¿Podría ayudarme?\""
+  "t": "Kibar rica için koşul kipi",
+  "x": "Koşul kipi rica, teklif ve dilekleri şimdiki zamandan daha yumuşak ve kibar yapar. Mastarla ya da \"podr-\", \"querr-\" gibi bir kökle \"-ía\", \"-ías\", \"-ía\", \"-íamos\", \"-ían\" eklenerek kurulur. En yararlı biçimler \"podría\" ('-ebilirdi'), \"querría\" ('isterdim') ve \"me gustaría\" ('isterdim'). Sık hata: \"Me gustarías un té\"; doğrusu \"Me gustaría un té\". İpucu: \"usted\" ile koşul kipi mağazalarda, otellerde ve ofislerde kibar durur. Örnekler: \"¿Podría abrir la ventana?\", \"Me gustaría un té.\", \"Buenas tardes, querría una habitación doble.\""
  },
  "conditional-advice": {
-  "t": "Tavsiye verme",
-  "x": "Tavsiye vermek için \"deber\" fiilinin condicional biçimi ya da \"yo que tú\" kalıbı ve condicional kullanılır. Örnek: \"Deberías descansar\"."
+  "t": "Öğüt için koşul kipi",
+  "x": "Öğüt vermek için \"deber\"in koşul kipini ya da 'senin yerinde olsam' anlamına gelen \"yo que tú\" + koşul kipini kullan. İkisi de emirden daha yumuşak durur. Formül: \"debería\", \"deberías\", \"deberían\"; \"yo que tú\" + koşul kipi. Sık hata: \"Yo que tú, hablaré con ella\"; doğrusu \"Yo que tú, hablaría con ella\". İpucu: \"debes\" emir gibi, \"deberías\" 'meli' gibi durur. Örnekler: \"Deberías descansar.\", \"Yo que tú, hablaría con ella.\", \"Ustedes deberían comer menos azúcar.\""
  },
  "past-perfect": {
-  "t": "Mücahhez geçmiş (pluscuamperfecto)",
-  "x": "Başka bir geçmiş eylemden önce olmuş geçmiş eylem için \"había\" ve bir ortaç kullanılır. Örnek: \"Ya había salido\" ‘Zaten çıkmıştı’ demektir."
+  "t": "Geçmişte tamamlanmış zaman: pluscuamperfecto",
+  "x": "Pluscuamperfecto, bir geçmiş eylemin başka bir geçmiş eylemden ya da andan önce olduğunu söyler. Formül: \"había\", \"habías\", \"había\", \"habíamos\", \"habían\" + ortaç (\"-ado\" veya \"-ido\"). Sık hata: \"La película ya ha empezado cuando llegamos\"; doğrusu \"La película ya había empezado cuando llegamos\". İpucu: \"había\" İngilizce 'had' gibidir ve ortaç asla değişmez; düzensizler arasında \"visto\", \"hecho\" ve \"dicho\" var. Örnekler: \"Cuando llegamos, la película ya había empezado.\", \"Nunca había visto el mar.\", \"Ellos ya habían salido.\""
  },
  "pret-vs-imperfect-narrative": {
   "t": "Hikâyelerde pretérito ve imperfecto",
-  "x": "Bir hikâyede arka plan ve tekrarlanan eylemler için imperfecto kullanılır. Olan ve biten olaylar için pretérito kullanılır. Örnek: \"Dormía cuando sonó el teléfono\"."
+  "x": "Hikâyede imperfecto sahneyi kurar: arka plan, hava, duygular ve tekrarlanan eylemler. Pretérito, başlayan, gerçekleşen veya biten olaylarla hikâyeyi ilerletir. Pretérito olayı çoğu kez bir imperfecto eylemini keser. Formül: sahne için imperfecto (\"-aba\", \"-ía\") + olaylar için pretérito (\"-é\", \"-ó\", \"-ió\"). Sık hata: \"Dormí cuando sonó el teléfono\"; doğrusu \"Dormía cuando sonó el teléfono\". İpucu: imperfecto sahnedir, pretérito aksiyondur. Örnekler: \"Era de noche y llovía cuando sonó el teléfono.\", \"Cuando era niña, jugaba con mis primos.\""
  },
  "pret-meaning-change": {
-  "t": "Pretéritoda anlamı değişen fiiller",
-  "x": "Bazı fiiller pretéritoda anlam değiştirir. \"Supe\" ‘öğrendim’, \"conocí\" ‘tanıştım’, \"pude\" ‘başardım’ demektir."
+  "t": "Pretéritoda anlam değiştiren fiiller",
+  "x": "Bazı fiillerin imperfectoda bir anlamı, pretéritoda olay niteliğinde başka bir anlamı vardır. \"saber\"de \"sabía\" 'biliyordum', \"supe\" 'öğrendim'dir. \"conocer\"de \"conocí\" 'tanıştım'dır. \"poder\"de \"pude\" 'başardım', \"no pude\" 'başaramadım'dır. \"querer\"de \"quise\" 'denedim'dir. Sık hata: 'Öğrendim' için \"Ayer sabía la verdad\"; doğrusu \"Ayer supe la verdad\". İpucu: pretérito tek bir anı işaretler. Örnekler: \"Ayer supe la verdad.\", \"Conocí a su hermano en la fiesta.\", \"Por fin pude abrir la puerta.\""
  },
  "perfect-vs-preterite": {
-  "t": "Pretérito perfecto mu pretérito mu?",
-  "x": "Şimdiye kadarki deneyim ya da bitmemiş bir dönem için pretérito perfecto kullanılır. Bitmiş bir zaman için pretérito kullanılır. Örnek: \"Esta semana he trabajado\" ve \"Ayer trabajé\"."
+  "t": "Yakın geçmiş (perfecto) ve pretérito",
+  "x": "Şimdiye kadarki deneyimler ya da 'bu yıl', 'bu hafta' gibi bitmemiş bir dönem için perfecto kullan. 'Dün' ya da 'geçen yıl' gibi bitmiş bir zamandaki eylem için pretérito kullan. Formül: \"he\", \"has\", \"ha\", \"hemos\", \"han\" + ortaç; kapalı zaman için pretérito. Sık hata: \"Ayer he ido al mercado\"; doğrusu \"Ayer fui al mercado\". İpucu: zaman sözcükleri yol gösterir, ancak birçok Latin Amerikalı pretéritoyu daha çok kullanır. Örnekler: \"Este año he viajado mucho.\", \"El año pasado viajé poco.\", \"Hasta ahora nunca he probado sushi.\""
  },
  "past-progressive": {
-  "t": "Geçmişte süren eylemler",
-  "x": "Geçmişte süren bir eylemi anlatmak için \"estaba\" ve bir ulaç kullanılır. Örnek: \"Estaba cocinando cuando llegaste\"."
+  "t": "Imperfectoda estar + gerundio",
+  "x": "Geçmişte bir anda süren, çoğu kez başka bir olayla kesilen eylemi anlatmak için \"estaba\" + gerundio kullan. Formül: \"estaba\", \"estabas\", \"estaba\", \"estábamos\", \"estaban\" + gerundio (\"-ando\" veya \"-iendo\"). Sık hata: \"Estaba cocinado cuando llegaste\"; doğrusu \"Estaba cocinando cuando llegaste\". İpucu: yalnızca \"estar\" değişir; gerundio, İngilizce '-ing' gibi asla değişmez. Örnekler: \"Estaba cocinando cuando llegaste.\", \"Mis hijos estaban jugando en el parque.\", \"Nosotros estábamos viendo una película.\""
  },
  "subj-present-forms": {
-  "t": "Şimdiki zaman subjuntivo biçimleri",
-  "x": "Şimdiki zaman subjuntivo için şimdiki zamanın \"yo\" biçiminden -o atılır ve karşıt ünlü eklenir: -ar fiillerinde -e, -er ve -ir fiillerinde -a. Örnek: \"tenga\", \"cierres\"."
+  "t": "Subjuntivo şimdiki zaman biçimleri",
+  "x": "Subjuntivo presente dilek ve umut gibi belirli ifadelerden sonra kullanılır. Oluşturmak için şimdiki zamanın \"yo\" biçimini al, \"-o\"yu at ve ters ünlüyü ekle: -ar fiillerinde \"-e\", -er ve -ir fiillerinde \"-a\" ekleri. Formül: \"hablo\" olur \"hable\"; \"tengo\" olur \"tenga\"; \"cierro\" olur \"cierre\". Sık hata: \"Espero que tienes un buen viaje\"; doğrusu \"Espero que tengas un buen viaje\". İpucu: -ar fiilleri e'ye, -er ve -ir fiilleri a'ya geçer. Örnekler: \"Espero que tengas un buen viaje.\", \"Ojalá que Marta vuelva pronto.\""
  },
  "subj-wishes": {
-  "t": "Dilekten sonra subjuntivo",
-  "x": "İstemek, rica etmek ve tercih etmek fiillerinden sonra özne değişiyorsa \"que\" ve subjuntivo kullanılır. Örnek: \"Quiero que vengas\"."
+  "t": "Dilek ve rica sonrası subjuntivo",
+  "x": "İstemek, rica etmek ve tercih etmek fiillerinden sonra özne değişince \"que\" + subjuntivo kullan: ben istiyorum, sen yap. Özne aynı kalırsa mastar kullan. Formül: \"querer\", \"pedir\" veya \"preferir\" + \"que\" + subjuntivo. Sık hata: \"Quiero que vienes a mi fiesta\"; doğrusu \"Quiero que vengas a mi fiesta\". İpucu: tek özne mastar alır: \"Quiero comer\"; iki özne subjuntivo alır: \"Quiero que comas\". Örnekler: \"Quiero que vengas a mi fiesta.\", \"Te pido que me ayudes con la tarea.\", \"El profesor prefiere que trabajemos en silencio.\""
  },
  "subj-emotion": {
-  "t": "Duygulardan sonra subjuntivo",
-  "x": "\"me alegra que\" ve \"lamento que\" gibi duygu ifadelerinden sonra özne değişiyorsa subjuntivo kullanılır. Örnek: \"Me alegra que estés aquí\"."
+  "t": "Duygu sonrası subjuntivo",
+  "x": "\"me alegra que\", \"lamento que\", \"siento que\" ve \"me molesta que\" gibi duygu ifadelerinden sonra özne değişince subjuntivo kullan. Duygu ana cümlededir, subjuntivo fiil nedeni belirtir. Formül: duygu ifadesi + \"que\" + subjuntivo. Sık hata: \"Me alegra que estás aquí\"; doğrusu \"Me alegra que estés aquí\". İpucu: özne aynıysa mastar kullan: \"Me alegra estar aquí\". Örnekler: \"Me alegra que estés aquí.\", \"Lamento que ustedes no puedan venir a la boda.\", \"Nos molesta que los vecinos pongan música tan tarde.\""
  },
  "subj-doubt": {
   "t": "Şüpheden sonra subjuntivo",
