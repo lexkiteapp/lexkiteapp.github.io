@@ -1,0 +1,1264 @@
+{
+ "v": 1,
+ "tl": "es",
+ "variant": "es-419",
+ "status": "reviewed",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 es_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "porque",
+   "pos": "conj",
+   "ipa": "ˈpoɾke",
+   "gl": {
+    "vi": "bởi vì",
+    "en": "because",
+    "es": "porque",
+    "pt": "porque",
+    "fr": "parce que",
+    "de": "weil",
+    "id": "karena",
+    "th": "เพราะว่า",
+    "zh": "因为",
+    "ja": "なぜなら",
+    "ko": "왜냐하면",
+    "hi": "क्योंकि",
+    "ar": "لأن",
+    "ru": "потому что",
+    "tr": "çünkü"
+   },
+   "ex": {
+    "es": "No salgo porque llueve.",
+    "en": "I'm not going out because it's raining."
+   },
+   "rank": 76,
+   "cefr": "A1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "hecho",
+   "pos": "n",
+   "gender": "m",
+   "plural": "hechos",
+   "ipa": "ˈetʃo",
+   "gl": {
+    "vi": "sự việc, sự thật",
+    "en": "fact, event",
+    "es": "hecho",
+    "pt": "fato",
+    "fr": "fait",
+    "de": "Tatsache",
+    "id": "fakta",
+    "th": "ข้อเท็จจริง",
+    "zh": "事实",
+    "ja": "事実",
+    "ko": "사실",
+    "hi": "तथ्य",
+    "ar": "حقيقة، واقعة",
+    "ru": "факт",
+    "tr": "gerçek, olgu"
+   },
+   "ex": {
+    "es": "Es un hecho muy importante.",
+    "en": "It is a very important fact."
+   },
+   "rank": 137,
+   "cefr": "A1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "ˈeʧo"
+   }
+  },
+  {
+   "word": "mejorar",
+   "pos": "v",
+   "ipa": "mexoˈɾaɾ",
+   "gl": {
+    "vi": "cải thiện",
+    "en": "to improve",
+    "es": "mejorar",
+    "pt": "melhorar",
+    "fr": "améliorer",
+    "de": "verbessern",
+    "id": "memperbaiki",
+    "th": "ปรับปรุงให้ดีขึ้น",
+    "zh": "改善",
+    "ja": "改善する",
+    "ko": "개선하다",
+    "hi": "सुधारना",
+    "ar": "يحسّن",
+    "ru": "улучшать",
+    "tr": "geliştirmek"
+   },
+   "ex": {
+    "es": "Quiero mejorar mi español.",
+    "en": "I want to improve my Spanish."
+   },
+   "rank": 795,
+   "cefr": "A1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "sentado",
+   "pos": "adj",
+   "ipa": "senˈtaðo",
+   "gl": {
+    "vi": "đang ngồi",
+    "en": "seated, sitting",
+    "es": "sentado",
+    "pt": "sentado",
+    "fr": "assis",
+    "de": "sitzend",
+    "id": "duduk",
+    "th": "นั่งอยู่",
+    "zh": "坐着的",
+    "ja": "座っている",
+    "ko": "앉아 있는",
+    "hi": "बैठा हुआ",
+    "ar": "جالس",
+    "ru": "сидящий",
+    "tr": "oturan"
+   },
+   "ex": {
+    "es": "Mi hermano está sentado en el sofá.",
+    "en": "My brother is sitting on the sofa."
+   },
+   "rank": 1584,
+   "cefr": "A2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "gira",
+   "pos": "n",
+   "gender": "f",
+   "plural": "giras",
+   "ipa": "ˈxiɾa",
+   "gl": {
+    "vi": "chuyến lưu diễn",
+    "en": "tour",
+    "es": "gira",
+    "pt": "turnê",
+    "fr": "tournée",
+    "de": "Tournee",
+    "id": "tur",
+    "th": "ทัวร์คอนเสิร์ต",
+    "zh": "巡演",
+    "ja": "ツアー",
+    "ko": "순회공연",
+    "hi": "दौरा",
+    "ar": "جولة فنية",
+    "ru": "гастроли",
+    "tr": "turne"
+   },
+   "ex": {
+    "es": "La banda hace una gira por México.",
+    "en": "The band is doing a tour of Mexico."
+   },
+   "rank": 2305,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "rastro",
+   "pos": "n",
+   "gender": "m",
+   "plural": "rastros",
+   "ipa": "ˈrastɾo",
+   "gl": {
+    "vi": "dấu vết",
+    "en": "trace, trail",
+    "es": "rastro",
+    "pt": "rastro",
+    "fr": "trace",
+    "de": "Spur",
+    "id": "jejak",
+    "th": "ร่องรอย",
+    "zh": "痕迹",
+    "ja": "跡",
+    "ko": "흔적",
+    "hi": "निशान",
+    "ar": "أثر",
+    "ru": "след",
+    "tr": "iz"
+   },
+   "ex": {
+    "es": "El perro sigue el rastro del gato.",
+    "en": "The dog follows the cat's trail."
+   },
+   "rank": 2819,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "actor",
+   "pos": "n",
+   "gender": "m",
+   "plural": "actores",
+   "ipa": "akˈtoɾ",
+   "gl": {
+    "vi": "diễn viên nam",
+    "en": "actor",
+    "es": "actor",
+    "pt": "ator",
+    "fr": "acteur",
+    "de": "Schauspieler",
+    "id": "aktor",
+    "th": "นักแสดงชาย",
+    "zh": "男演员",
+    "ja": "俳優",
+    "ko": "남자 배우",
+    "hi": "अभिनेता",
+    "ar": "ممثل",
+    "ru": "актёр",
+    "tr": "erkek oyuncu"
+   },
+   "ex": {
+    "es": "Mi tío es actor de teatro.",
+    "en": "My uncle is a theater actor."
+   },
+   "rank": 2828,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "guarda",
+   "pos": "n",
+   "gender": "mf",
+   "plural": "guardas",
+   "ipa": "ˈɡwaɾða",
+   "gl": {
+    "vi": "người bảo vệ",
+    "en": "guard",
+    "es": "guarda",
+    "pt": "guarda",
+    "fr": "garde",
+    "de": "Wächter",
+    "id": "penjaga",
+    "th": "ยาม",
+    "zh": "警卫",
+    "ja": "警備員",
+    "ko": "경비원",
+    "hi": "पहरेदार",
+    "ar": "حارس",
+    "ru": "охранник",
+    "tr": "bekçi"
+   },
+   "ex": {
+    "es": "El guarda abre la puerta del parque.",
+    "en": "The guard opens the park gate."
+   },
+   "rank": 2857,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ],
+    "ipaAi": "ˈgwaɾða"
+   }
+  },
+  {
+   "word": "celda",
+   "pos": "n",
+   "gender": "f",
+   "plural": "celdas",
+   "ipa": "ˈselda",
+   "gl": {
+    "vi": "phòng giam",
+    "en": "cell (prison)",
+    "es": "celda",
+    "pt": "cela",
+    "fr": "cellule",
+    "de": "Zelle",
+    "id": "sel penjara",
+    "th": "ห้องขัง",
+    "zh": "牢房",
+    "ja": "独房",
+    "ko": "감방",
+    "hi": "कोठरी",
+    "ar": "زنزانة",
+    "ru": "камера",
+    "tr": "hücre"
+   },
+   "ex": {
+    "es": "El preso está en su celda.",
+    "en": "The prisoner is in his cell."
+   },
+   "rank": 2878,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "ˈselda",
+    "ipaEs": "ˈselða"
+   }
+  },
+  {
+   "word": "imaginación",
+   "pos": "n",
+   "gender": "f",
+   "plural": "imaginaciones",
+   "ipa": "imaxinaˈsjon",
+   "gl": {
+    "vi": "trí tưởng tượng",
+    "en": "imagination",
+    "es": "imaginación",
+    "pt": "imaginação",
+    "fr": "imagination",
+    "de": "Fantasie",
+    "id": "imajinasi",
+    "th": "จินตนาการ",
+    "zh": "想象力",
+    "ja": "想像力",
+    "ko": "상상력",
+    "hi": "कल्पना",
+    "ar": "خيال",
+    "ru": "воображение",
+    "tr": "hayal gücü"
+   },
+   "ex": {
+    "es": "Los niños tienen mucha imaginación.",
+    "en": "Children have a lot of imagination."
+   },
+   "rank": 3396,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "almacén",
+   "pos": "n",
+   "gender": "m",
+   "plural": "almacenes",
+   "ipa": "almaˈsen",
+   "gl": {
+    "vi": "kho hàng",
+    "en": "warehouse, store",
+    "es": "almacén",
+    "pt": "armazém",
+    "fr": "entrepôt",
+    "de": "Lager",
+    "id": "gudang",
+    "th": "โกดัง",
+    "zh": "仓库",
+    "ja": "倉庫",
+    "ko": "창고",
+    "hi": "गोदाम",
+    "ar": "مستودع",
+    "ru": "склад",
+    "tr": "depo"
+   },
+   "ex": {
+    "es": "Los productos están en el almacén.",
+    "en": "The products are in the warehouse."
+   },
+   "rank": 3399,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "miserable",
+   "pos": "adj",
+   "ipa": "miseˈɾaβle",
+   "gl": {
+    "vi": "khốn khổ, nghèo khổ",
+    "en": "miserable, wretched",
+    "es": "miserable",
+    "pt": "miserável",
+    "fr": "misérable",
+    "de": "elend",
+    "id": "sengsara",
+    "th": "น่าสังเวช",
+    "zh": "悲惨的",
+    "ja": "惨めな",
+    "ko": "비참한",
+    "hi": "दुखी, अभागा",
+    "ar": "بائس",
+    "ru": "несчастный",
+    "tr": "sefil"
+   },
+   "ex": {
+    "es": "Vivían en una casa miserable.",
+    "en": "They lived in a wretched house."
+   },
+   "rank": 3801,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "word": "hierro",
+   "pos": "n",
+   "gender": "m",
+   "plural": "hierros",
+   "ipa": "ˈjero",
+   "gl": {
+    "vi": "sắt",
+    "en": "iron (metal)",
+    "es": "hierro",
+    "pt": "ferro",
+    "fr": "fer",
+    "de": "Eisen",
+    "id": "besi",
+    "th": "เหล็ก",
+    "zh": "铁",
+    "ja": "鉄",
+    "ko": "철",
+    "hi": "लोहा",
+    "ar": "حديد",
+    "ru": "железо",
+    "tr": "demir"
+   },
+   "ex": {
+    "es": "Esta puerta es de hierro.",
+    "en": "This door is made of iron."
+   },
+   "rank": 3802,
+   "cefr": "B1",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "risa",
+   "pos": "n",
+   "gender": "f",
+   "plural": "risas",
+   "ipa": "ˈrisa",
+   "gl": {
+    "vi": "tiếng cười",
+    "en": "laughter, laugh",
+    "es": "risa",
+    "pt": "riso",
+    "fr": "rire",
+    "de": "Lachen",
+    "id": "tawa",
+    "th": "เสียงหัวเราะ",
+    "zh": "笑声",
+    "ja": "笑い",
+    "ko": "웃음",
+    "hi": "हँसी",
+    "ar": "ضحك",
+    "ru": "смех",
+    "tr": "kahkaha"
+   },
+   "ex": {
+    "es": "Su risa es muy contagiosa.",
+    "en": "Her laughter is very contagious."
+   },
+   "rank": 4014,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "word": "novela",
+   "pos": "n",
+   "gender": "f",
+   "plural": "novelas",
+   "ipa": "noˈβela",
+   "gl": {
+    "vi": "tiểu thuyết",
+    "en": "novel",
+    "es": "novela",
+    "pt": "romance",
+    "fr": "roman",
+    "de": "Roman",
+    "id": "novel",
+    "th": "นวนิยาย",
+    "zh": "小说",
+    "ja": "小説",
+    "ko": "소설",
+    "hi": "उपन्यास",
+    "ar": "رواية",
+    "ru": "роман",
+    "tr": "roman"
+   },
+   "ex": {
+    "es": "Estoy leyendo una novela muy buena.",
+    "en": "I am reading a very good novel."
+   },
+   "rank": 4210,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "importe",
+   "pos": "n",
+   "gender": "m",
+   "plural": "importes",
+   "ipa": "imˈpoɾte",
+   "gl": {
+    "vi": "số tiền",
+    "en": "amount",
+    "es": "importe",
+    "pt": "valor",
+    "fr": "montant",
+    "de": "Betrag",
+    "id": "jumlah",
+    "th": "จำนวนเงิน",
+    "zh": "金额",
+    "ja": "金額",
+    "ko": "금액",
+    "hi": "राशि",
+    "ar": "مبلغ",
+    "ru": "сумма",
+    "tr": "tutar"
+   },
+   "ex": {
+    "es": "El importe total es de veinte dólares.",
+    "en": "The total amount is twenty dollars."
+   },
+   "rank": 4419,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "word": "lata",
+   "pos": "n",
+   "gender": "f",
+   "plural": "latas",
+   "ipa": "ˈlata",
+   "gl": {
+    "vi": "lon, hộp thiếc",
+    "en": "can, tin",
+    "es": "lata",
+    "pt": "lata",
+    "fr": "boîte de conserve",
+    "de": "Dose",
+    "id": "kaleng",
+    "th": "กระป๋อง",
+    "zh": "罐头",
+    "ja": "缶",
+    "ko": "캔",
+    "hi": "डिब्बा",
+    "ar": "علبة معدنية",
+    "ru": "консервная банка",
+    "tr": "konserve kutusu"
+   },
+   "ex": {
+    "es": "Abre una lata de atún, por favor.",
+    "en": "Open a can of tuna, please."
+   },
+   "rank": 4420,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "vendedor",
+   "pos": "n",
+   "gender": "m",
+   "plural": "vendedores",
+   "ipa": "bendeˈðoɾ",
+   "gl": {
+    "vi": "người bán hàng",
+    "en": "seller, salesperson",
+    "es": "vendedor",
+    "pt": "vendedor",
+    "fr": "vendeur",
+    "de": "Verkäufer",
+    "id": "penjual",
+    "th": "พนักงานขาย",
+    "zh": "售货员",
+    "ja": "販売員",
+    "ko": "판매원",
+    "hi": "विक्रेता",
+    "ar": "بائع",
+    "ru": "продавец",
+    "tr": "satıcı"
+   },
+   "ex": {
+    "es": "El vendedor me mostró un celular nuevo.",
+    "en": "The salesperson showed me a new cell phone."
+   },
+   "rank": 4438,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "estrés",
+   "pos": "n",
+   "gender": "m",
+   "plural": "estreses",
+   "ipa": "esˈtɾes",
+   "gl": {
+    "vi": "căng thẳng",
+    "en": "stress",
+    "es": "estrés",
+    "pt": "estresse",
+    "fr": "stress",
+    "de": "Stress",
+    "id": "stres",
+    "th": "ความเครียด",
+    "zh": "压力",
+    "ja": "ストレス",
+    "ko": "스트레스",
+    "hi": "तनाव",
+    "ar": "إجهاد",
+    "ru": "стресс",
+    "tr": "stres"
+   },
+   "ex": {
+    "es": "Tengo mucho estrés en el trabajo.",
+    "en": "I have a lot of stress at work."
+   },
+   "rank": 4442,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "word": "disfraz",
+   "pos": "n",
+   "gender": "m",
+   "plural": "disfraces",
+   "ipa": "disˈfɾas",
+   "gl": {
+    "vi": "trang phục hóa trang",
+    "en": "costume",
+    "es": "disfraz",
+    "pt": "fantasia",
+    "fr": "déguisement",
+    "de": "Kostüm",
+    "id": "kostum",
+    "th": "ชุดแฟนซี",
+    "zh": "化装服",
+    "ja": "仮装",
+    "ko": "분장 의상",
+    "hi": "वेशभूषा",
+    "ar": "زي تنكري",
+    "ru": "костюм",
+    "tr": "kostüm"
+   },
+   "ex": {
+    "es": "Mi hijo quiere un disfraz de pirata.",
+    "en": "My son wants a pirate costume."
+   },
+   "rank": 4724,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "desesperado",
+   "pos": "adj",
+   "ipa": "desespeˈɾaðo",
+   "gl": {
+    "vi": "tuyệt vọng",
+    "en": "desperate",
+    "es": "desesperado",
+    "pt": "desesperado",
+    "fr": "désespéré",
+    "de": "verzweifelt",
+    "id": "putus asa",
+    "th": "สิ้นหวัง",
+    "zh": "绝望的",
+    "ja": "絶望した",
+    "ko": "절망한",
+    "hi": "हताश",
+    "ar": "يائس",
+    "ru": "отчаявшийся",
+    "tr": "umutsuz"
+   },
+   "ex": {
+    "es": "Estaba desesperado por encontrar trabajo.",
+    "en": "He was desperate to find a job."
+   },
+   "rank": 4748,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "autopsia",
+   "pos": "n",
+   "gender": "f",
+   "plural": "autopsias",
+   "ipa": "awˈtopsja",
+   "gl": {
+    "vi": "khám nghiệm tử thi",
+    "en": "autopsy",
+    "es": "autopsia",
+    "pt": "autópsia",
+    "fr": "autopsie",
+    "de": "Autopsie",
+    "id": "autopsi",
+    "th": "การชันสูตรศพ",
+    "zh": "尸检",
+    "ja": "検死",
+    "ko": "부검",
+    "hi": "शव परीक्षा",
+    "ar": "تشريح الجثة",
+    "ru": "вскрытие",
+    "tr": "otopsi"
+   },
+   "ex": {
+    "es": "La autopsia mostró la causa de la muerte.",
+    "en": "The autopsy showed the cause of death."
+   },
+   "rank": 4774,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ],
+    "ipaAi": "auˈtopsja"
+   }
+  },
+  {
+   "word": "agosto",
+   "pos": "n",
+   "gender": "m",
+   "plural": "agostos",
+   "ipa": "aˈɣosto",
+   "gl": {
+    "vi": "tháng Tám",
+    "en": "August",
+    "es": "agosto",
+    "pt": "agosto",
+    "fr": "août",
+    "de": "August",
+    "id": "Agustus",
+    "th": "เดือนสิงหาคม",
+    "zh": "八月",
+    "ja": "8月",
+    "ko": "8월",
+    "hi": "अगस्त",
+    "ar": "أغسطس",
+    "ru": "август",
+    "tr": "Ağustos"
+   },
+   "ex": {
+    "es": "Mi cumpleaños es en agosto.",
+    "en": "My birthday is in August."
+   },
+   "rank": 4790,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "estable",
+   "pos": "adj",
+   "ipa": "esˈtaβle",
+   "gl": {
+    "vi": "ổn định",
+    "en": "stable",
+    "es": "estable",
+    "pt": "estável",
+    "fr": "stable",
+    "de": "stabil",
+    "id": "stabil",
+    "th": "มั่นคง",
+    "zh": "稳定的",
+    "ja": "安定した",
+    "ko": "안정적인",
+    "hi": "स्थिर",
+    "ar": "مستقر",
+    "ru": "стабильный",
+    "tr": "istikrarlı"
+   },
+   "ex": {
+    "es": "El precio del pan está estable.",
+    "en": "The price of bread is stable."
+   },
+   "rank": 4818,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "word": "negociar",
+   "pos": "v",
+   "ipa": "neɣoˈsjaɾ",
+   "gl": {
+    "vi": "đàm phán",
+    "en": "to negotiate",
+    "es": "negociar",
+    "pt": "negociar",
+    "fr": "négocier",
+    "de": "verhandeln",
+    "id": "bernegosiasi",
+    "th": "เจรจา",
+    "zh": "谈判",
+    "ja": "交渉する",
+    "ko": "협상하다",
+    "hi": "बातचीत करना",
+    "ar": "يتفاوض",
+    "ru": "вести переговоры",
+    "tr": "müzakere etmek"
+   },
+   "ex": {
+    "es": "Quiero negociar el precio con el vendedor.",
+    "en": "I want to negotiate the price with the seller."
+   },
+   "rank": 4847,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "retraso",
+   "pos": "n",
+   "gender": "m",
+   "plural": "retrasos",
+   "ipa": "reˈtɾaso",
+   "gl": {
+    "vi": "sự chậm trễ",
+    "en": "delay",
+    "es": "retraso",
+    "pt": "atraso",
+    "fr": "retard",
+    "de": "Verspätung",
+    "id": "keterlambatan",
+    "th": "ความล่าช้า",
+    "zh": "延误",
+    "ja": "遅れ",
+    "ko": "지연",
+    "hi": "देरी",
+    "ar": "تأخير",
+    "ru": "задержка",
+    "tr": "gecikme"
+   },
+   "ex": {
+    "es": "El tren llegó con una hora de retraso.",
+    "en": "The train arrived one hour late."
+   },
+   "rank": 4878,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "word": "solicitud",
+   "pos": "n",
+   "gender": "f",
+   "plural": "solicitudes",
+   "ipa": "solisiˈtud",
+   "gl": {
+    "vi": "đơn xin",
+    "en": "application, request",
+    "es": "solicitud",
+    "pt": "solicitação",
+    "fr": "demande",
+    "de": "Antrag",
+    "id": "permohonan",
+    "th": "คำร้อง",
+    "zh": "申请",
+    "ja": "申請",
+    "ko": "신청서",
+    "hi": "आवेदन",
+    "ar": "طلب",
+    "ru": "заявка",
+    "tr": "başvuru"
+   },
+   "ex": {
+    "es": "Envié mi solicitud ayer por la tarde.",
+    "en": "I sent my application yesterday afternoon."
+   },
+   "rank": 4885,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "ipaAi": "soliˈsituð"
+   }
+  },
+  {
+   "word": "dibujo",
+   "pos": "n",
+   "gender": "m",
+   "plural": "dibujos",
+   "ipa": "diˈβuxo",
+   "gl": {
+    "vi": "bức vẽ",
+    "en": "drawing",
+    "es": "dibujo",
+    "pt": "desenho",
+    "fr": "dessin",
+    "de": "Zeichnung",
+    "id": "gambar",
+    "th": "ภาพวาด",
+    "zh": "图画",
+    "ja": "絵",
+    "ko": "그림",
+    "hi": "चित्र",
+    "ar": "رسم",
+    "ru": "рисунок",
+    "tr": "çizim"
+   },
+   "ex": {
+    "es": "Mi niña hizo un dibujo de su familia.",
+    "en": "My little girl made a drawing of her family."
+   },
+   "rank": 4896,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "invisible",
+   "pos": "adj",
+   "ipa": "inbiˈsiβle",
+   "gl": {
+    "vi": "vô hình",
+    "en": "invisible",
+    "es": "invisible",
+    "pt": "invisível",
+    "fr": "invisible",
+    "de": "unsichtbar",
+    "id": "tak terlihat",
+    "th": "มองไม่เห็น",
+    "zh": "看不见的",
+    "ja": "目に見えない",
+    "ko": "보이지 않는",
+    "hi": "अदृश्य",
+    "ar": "غير مرئي",
+    "ru": "невидимый",
+    "tr": "görünmez"
+   },
+   "ex": {
+    "es": "El aire es invisible, pero lo necesitamos.",
+    "en": "Air is invisible, but we need it."
+   },
+   "rank": 4925,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaEs": "imbiˈsiβle"
+   }
+  },
+  {
+   "word": "constantemente",
+   "pos": "adv",
+   "ipa": "konstanteˈmente",
+   "gl": {
+    "vi": "liên tục",
+    "en": "constantly",
+    "es": "constantemente",
+    "pt": "constantemente",
+    "fr": "constamment",
+    "de": "ständig",
+    "id": "terus-menerus",
+    "th": "อย่างต่อเนื่อง",
+    "zh": "不断地",
+    "ja": "絶えず",
+    "ko": "끊임없이",
+    "hi": "लगातार",
+    "ar": "باستمرار",
+    "ru": "постоянно",
+    "tr": "sürekli"
+   },
+   "ex": {
+    "es": "Mi teléfono suena constantemente.",
+    "en": "My phone rings constantly."
+   },
+   "rank": 4835,
+   "cefr": "B2",
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}
