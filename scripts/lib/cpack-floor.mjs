@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 export const FLOOR = 'scripts/test/cpack-floor.json', NOTES = 'scripts/test/cpack-notes';
+export const DRIFT_ISSUE = 1000 * 1000; // mốc đổi > ~1 MB trong MỘT lần ghi (≈ 2–3 PR nội dung gộp mà bot bỏ sót) → issue (cpack-ratchet.mjs)
 export const ALLOWANCE = 400 * 1000; // mỗi PR được thêm tối đa ~400 KB dữ liệu lười; hơn thì khai lý do trong NOTES (không nâng tay số chung)
 export const cpackFiles = (d = 'web/cpack') => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap(e => { const p = path.join(d, e.name); return e.isDirectory() ? cpackFiles(p) : p.endsWith('.js') ? [p] : []; }) : [];
 export const cpackBytes = () => cpackFiles().reduce((n, p) => n + fs.statSync(p).size, 0);
