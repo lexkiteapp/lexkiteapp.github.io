@@ -18,14 +18,12 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - uses: ./.github/actions/playwright-cache
-        with: { browsers: '--with-deps chromium' }
       - name: Chụp + đo
         run: |
-          npm i --no-save --no-audit --no-fund playwright@1.50.1
-          bash scripts/ci/pw-install.sh --with-deps chromium
+          bash scripts/ci/pw-shots-setup.sh
           node scripts/test/today-hello-shots.mjs web out/today-hello | tee -a "$GITHUB_STEP_SUMMARY"
       - if: always()
         uses: actions/upload-artifact@v4
