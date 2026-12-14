@@ -80,6 +80,10 @@ jobs:
       - name: Sitemap (mọi URL – không noindex, canonical = chính nó, hreflang có chính nó)
         if: ${{ !cancelled() }}
         run: node scripts/test/seo-sitemap.mjs dist
+      # links-js đọc extension/app/index.html (kiểm link Blog của bản add-on); #4065 gỡ bản sinh khỏi git → dựng lúc dùng
+      - name: Build add-on app (extension/app, bản sinh không commit)
+        if: ${{ !cancelled() }}
+        run: bash scripts/build-extension.sh >/dev/null
       - name: Internal links (incl. JS-generated)
         if: ${{ !cancelled() }}
         run: node scripts/test/links-js.mjs dist
