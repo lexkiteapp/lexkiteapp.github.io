@@ -1,13 +1,13 @@
 {
  "tl": "ja",
  "points": 302,
- "migrated": 10,
- "passing": 10,
- "notMigrated": 292,
+ "migrated": 40,
+ "passing": 40,
+ "notMigrated": 262,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ja mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 10,
+  "ofMigrated": 40,
   "typesAvailable": [
    "cloze"
   ]
@@ -22,7 +22,37 @@
   "de-place",
   "aru-iru",
   "mashita-past",
-  "tai-want"
+  "tai-want",
+  "time-clock",
+  "dates-days",
+  "counter-tsu",
+  "counter-people",
+  "counter-basic",
+  "suki-kirai",
+  "greetings-set",
+  "sentence-order",
+  "frequency-adverbs",
+  "degree-adverbs",
+  "motion-ni-iku",
+  "polite-style-intro",
+  "te-form-request",
+  "te-iru-progress",
+  "te-iru-state",
+  "te-mo-ii",
+  "te-wa-ikenai",
+  "nai-form",
+  "nai-de-kudasai",
+  "nakereba-naranai",
+  "nakute-mo-ii",
+  "ta-form",
+  "dictionary-form",
+  "koto-ga-dekiru",
+  "koto-ga-aru",
+  "tsumori-plan",
+  "mae-ni",
+  "ato-de",
+  "nagara",
+  "te-connect"
  ],
  "errors": 0
 }
