@@ -1264,123 +1264,520 @@
  },
  "kara-because": {
   "t": "から: karena",
-  "x": "\"Sentence + から\" menyatakan alasan: \"雨ですから、家にいます\" (Karena hujan, saya di rumah). Alasan di depan, akibat di belakang. Kedua bagian boleh ragam biasa atau sopan; dengan です/ます terdengar lebih jelas. Jangan tertukar dengan から yang berarti 'dari'. Contoh: \"忙しいから行けません\", \"寒いですから、コートを着ます\"."
+  "x": "Taruh \"から\" setelah klausa lengkap untuk menyatakan alasan, lalu sebutkan hasilnya: \"雨ですから、家にいます\" (Karena hujan, saya di rumah). Ia menempel pada akhiran biasa atau sopan, tetapi tidak pernah pada だ plus です: \"忙しいから行けません\" (Saya sibuk, jadi tidak bisa pergi). Ia menyuarakan alasan pembicara sendiri, jadi cocok untuk permintaan dan ajakan: \"危ないですから、入らないでください\" (Berbahaya, jadi tolong jangan masuk). Jangan bingung dengan \"から\" yang berarti 'dari'. Bandingkan \"ので\", yang terdengar lebih lembut dan objektif.",
+  "mw": [
+   "Setelah kata benda bentuk sopannya hanya です; だです tidak pernah benar sebelum から.",
+   "Jangan tambahkan でも atau penghubung lain setelah から; klausa itu sudah membawa hubungan sebab-akibat."
+  ],
+  "ow": {
+   "ても": "ても berarti 'meskipun', suatu konsesi. Klausa-klausa ini menyatakan alasan nyata untuk hasilnya, jadi yang dibutuhkan から, bukan ても.",
+   "のに": "のに berarti 'padahal' dan mengharapkan hasil yang tak diinginkan; ia juga tidak bisa mendahului ましょう atau ください, yang dipakai kalimat-kalimat ini.",
+   "まで": "まで berarti 'sampai' dan menandai batas waktu. Ia tidak menghubungkan sebab dan hasil, jadi tidak bisa memberi alasan di kalimat-kalimat ini."
+  }
  },
  "ga-but": {
   "t": "が・けど: tetapi",
-  "x": "\"が\" dan \"けど\" menghubungkan dua klausa yang bertentangan: \"高いですが、おいしいです\" (Mahal, tetapi enak). \"けど\" lebih santai: \"高いけど、おいしい\". Klausa yang berakhir dengan が/けど juga bisa memperhalus permintaan. Contoh: \"行きたいですが、忙しいです\", \"好きだけど、高い\"."
+  "x": "\"が\" dan \"けど\" menghubungkan dua klausa yang berkontras: \"高いですが、おいしいです\" (Mahal, tetapi enak). \"けど\" lebih santai dan umum dalam percakapan: \"行きたいけど、時間がありません\" (Saya ingin pergi, tetapi tidak punya waktu). Pakai salah satunya saja, jangan keduanya. Klausa sebelumnya boleh sopan atau biasa. Jangan pakai \"から\" atau \"ので\" untuk kontras, karena keduanya memberi alasan. Klausa berakhiran が juga bisa memperhalus permintaan. Bandingkan \"のに\" yang menambah rasa heran.",
+  "mw": [
+   "から memberi alasan, bukan kontras. Pakai が atau けど saat dua klausa saling berlawanan.",
+   "が dan けど berfungsi sama, jadi menumpuknya sebagai がけど salah; pilih satu."
+  ],
+  "ow": {
+   "から": "から memberi alasan ('jadi'). Kalimat-kalimat ini mempertentangkan dua gagasan, jadi penanda alasan membuatnya tidak logis.",
+   "ため": "ため berarti 'karena' atau 'demi'. Belajar lalu gagal ujian adalah kontras, jadi ため tidak cocok di sini.",
+   "ても": "ても berarti 'meskipun' dan menempel pada batang kata kerja, bukan klausa jadi seperti 行きたい, jadi merusak kalimat kontras ini.",
+   "に": "に adalah partikel untuk tujuan, waktu atau tempat, dan tidak bisa menghubungkan dua klausa. Setelah です atau kata kerja ia tak masuk akal di kalimat-kalimat ini.",
+   "ので": "ので memberi alasan, bukan kontras. Murah, sulit atau sudah dipelajari tidak menyebabkan klausa kedua, jadi ので tidak cocok.",
+   "ばかり": "ばかり berarti 'hanya' atau 'baru saja'. Ia tidak bisa menghubungkan klausa 行きたい dengan 時間がありません sebagai kontras.",
+   "へ": "へ menandai arah gerakan. Ia tidak bisa mengikuti です atau kata kerja untuk menghubungkan klausa, jadi tidak gramatikal di kalimat-kalimat ini.",
+   "まで": "まで berarti 'sampai' atau 'hingga'. Ia menandai batas, bukan kontras antara dua klausa di kalimat-kalimat ini."
+  }
  },
  "node-because": {
   "t": "ので: karena (lebih halus)",
-  "x": "\"ので\" menyatakan alasan yang lebih halus dan objektif daripada から: \"熱があるので、休みます\" (Karena demam, saya istirahat). Terdengar sopan dan umum dalam penjelasan dan permintaan maaf. Sebelum ので, kata benda dan kata sifat-な memakai \"なので\": \"雨なので\". Contoh: \"忙しいので行けません\", \"静かなので好きです\"."
+  "x": "\"ので\" memberi alasan yang lebih lembut dan objektif daripada から: \"熱があるので、休みます\" (Karena demam, saya istirahat). Ia umum dalam penjelasan dan permintaan maaf. Setelah kata kerja dan kata sifat-い ia langsung mengikuti bentuk biasa. Setelah kata benda dan kata sifat-な ia menjadi \"なので\": \"日曜日なので\" (karena hari Minggu). Bentuk seperti \"日曜日ので\" atau \"静かだので\" salah. Contoh: \"忙しいので行けません\" (Saya sibuk, jadi tidak bisa pergi). Ia kurang cocok untuk perintah atau ajakan.",
+  "mw": [
+   "Kata benda tidak bisa memakai ので langsung atau dengan の; ia butuh なので, seperti 日曜日なので.",
+   "だ tidak pernah bersambung dengan ので; kata sifat-な memakai な, seperti 静かなので."
+  ],
+  "ow": {
+   "だので": "だので bukan bentuk yang nyata; だ berubah menjadi な sebelum ので. Ia salah baik setelah 日曜日 maupun setelah 静か di sini.",
+   "ても": "ても berarti 'meskipun'. Kalimat ini menyatakan sebab nyata, jadi penanda konsesi seperti ても akan membalik logikanya.",
+   "ので": "ので benar setelah kata kerja dan kata sifat-い, tetapi setelah kata benda 日曜日 dan kata sifat-な 静か harus なので, jadi ia gagal di sana.",
+   "のに": "のに berarti 'padahal' dan mengharapkan hasil yang berlawanan. Di sini klausa kedua mengikuti klausa pertama secara wajar, jadi tidak cocok.",
+   "まで": "まで berarti 'sampai' dan menandai batas waktu atau tempat. Ia tidak bisa menyatakan sebab hasil di kalimat-kalimat ini."
+  }
  },
  "deshou-guess": {
   "t": "でしょう: mungkin",
-  "x": "\"でしょう\" adalah 'mungkin' yang sopan: \"明日は雨でしょう\" (Besok mungkin hujan). Mengikuti kata kerja, kata sifat, atau kata benda. Dengan nada naik, \"でしょう?\" meminta persetujuan: \"いい天気でしょう?\". Bentuk biasanya \"だろう\". Contoh: \"来るでしょう\", \"高いでしょう\"."
+  "x": "\"でしょう\" adalah cara sopan untuk berkata 'mungkin'. Pasang pada bentuk biasa kata kerja atau kata sifat-i, atau langsung pada kata benda atau kata sifat-na: \"午後は晴れるでしょう\" (Sore ini mungkin cerah), \"彼はもう着いたでしょう\" (Dia mungkin sudah tiba). Jangan menambah \"だ\" sebelumnya, dan jangan pakai \"ました\" atau \"ます\" sebelumnya. Ia untuk orang lain atau cuaca, bukan rencana sendiri. Dengan nada naik, \"いい天気でしょう?\" meminta persetujuan. Bentuk biasanya adalah \"だろう\".",
+  "mw": [
+   "Setelah kata benda, \"でしょう\" menggantikan \"だ\" dan tidak pernah mengikutinya, jadi \"雨だでしょう\" salah; katakan \"雨でしょう\".",
+   "Sebelum \"でしょう\" pakai bentuk biasa, jadi lampaunya \"着いた\", bukan \"着きました\"; \"ました\" sopan tidak bisa digabung dengannya.",
+   "\"でしょう\" menebak; ia tidak bisa menyatakan keputusan sendiri, jadi rencana pribadi memakai \"行きます\"."
+  ],
+  "ow": {
+   "でした": "\"でした\" adalah lampau sopan です dan menyatakan fakta masa lalu; kalimat rumpang menyatakan dugaan tentang masa kini atau masa depan (\"たぶん\", \"明日\"), jadi tidak cocok.",
+   "ました": "\"ました\" adalah akhiran lampau sopan kata kerja yang tidak bisa menempel pada kata benda atau kata sifat-i seperti \"寒い\" atau \"おいしい\"; ia juga menyatakan fakta, bukan dugaan, jadi gagal di kalimat ini.",
+   "ます": "\"ます\" adalah akhiran kata kerja sopan yang tidak bisa mengikuti kata benda atau kata sifat-i seperti \"寒い\" dan memberi pernyataan biasa, bukan dugaan; kalimat dengan \"たぶん\" dan \"でしょう\" butuh dugaan.",
+   "ません": "\"ません\" adalah akhiran negatif sopan kata kerja; \"晴れる\" di sini sudah bentuk biasa dan kalimatnya meramalkan cuaca cerah, bukan negatif, jadi ia tidak membentuk dugaan."
+  }
  },
  "kamoshirenai": {
   "t": "かもしれない: mungkin saja",
-  "x": "\"かもしれない\" (sopan \"かもしれません\") menyatakan sesuatu mungkin tetapi tidak pasti: \"彼は来ないかもしれません\" (Dia mungkin tidak datang). Dipasang pada bentuk biasa; dengan kata benda dan kata sifat-な buang だ: \"雨かもしれない\". Contoh: \"遅れるかもしれません\", \"本当かもしれない\"."
+  "x": "\"かもしれない\" (sopan \"かもしれません\") menyatakan sesuatu mungkin tetapi tidak pasti, sekitar 50 persen atau kurang. Ia menempel pada bentuk biasa: \"午後は雨が降るかもしれません\" (Sore ini mungkin hujan), \"この道は危ないかもしれない\" (Jalan ini mungkin berbahaya). Pada kata benda dan kata sifat-na, buang \"だ\": \"本当かもしれない\". Jangan taruh \"ません\" sopan sebelumnya; pakai \"来ない\". Ia lebih lemah daripada \"でしょう\" dan juga cocok saat pembicara tak punya bukti jelas, seperti \"遅れるかもしれません\" (Saya mungkin terlambat).",
+  "mw": [
+   "Kata benda dan kata sifat-na membuang \"だ\" sebelum \"かもしれません\", jadi \"雨だかもしれません\" salah; katakan \"雨かもしれません\".",
+   "\"かもしれません\" butuh negatif biasa \"来ない\" sebelumnya; \"来ません\" sopan tidak bisa disisipkan dalam pola.",
+   "Pada kata sifat-na seperti \"静か\" batangnya langsung masuk ke \"かもしれない\" tanpa \"だ\", jadi \"静かだかもしれない\" adalah kesalahan khas."
+  ],
+  "ow": {
+   "ありません": "\"ありません\" adalah negatif sopan \"ある\" dan berkata sesuatu tidak ada; kalimat rumpang butuh 'mungkin', jadi di sini ia keliru menyangkal keberadaan, bukan menebak.",
+   "ください": "\"ください\" membuat permintaan sopan setelah bentuk-te; kalimat rumpang ini menyatakan kemungkinan tentang cuaca, jalan atau toko, jadi permintaan tak masuk akal.",
+   "たいです": "\"たいです\" menyatakan keinginan pembicara dan menempel pada batang kata kerja; kalimat ini memberi tebakan tak pasti tentang pihak ketiga atau keadaan, jadi tidak cocok.",
+   "ましょう": "\"ましょう\" adalah ajakan sopan 'mari' yang menempel pada batang kata kerja; kalimat ini menyatakan tebakan, bukan usul, jadi tidak cocok.",
+   "ませんか": "\"ませんか\" adalah ajakan atau pertanyaan sopan 'maukah Anda'; kalimat ini menyatakan kemungkinan, jadi tak masuk akal setelah \"危ない\" atau \"忙しい\".",
+   "ませんでした": "\"ませんでした\" adalah lampau negatif sopan dan menyatakan fakta yang tidak terjadi; kalimat ini menyatakan kemungkinan masa kini atau depan, jadi tidak cocok."
+  }
  },
  "hou-ga-ii": {
   "t": "ほうがいい: sebaiknya",
-  "x": "\"た form + ほうがいい\" memberi saran: \"早く寝たほうがいいですよ\" (Sebaiknya Anda tidur lebih awal). Untuk saran agar tidak melakukan sesuatu, pakai \"ない form + ほうがいい\": \"食べないほうがいい\". Lebih kuat daripada てください. Contoh: \"薬を飲んだほうがいい\", \"行かないほうがいいです\"."
+  "x": "\"ほうがいい\" memberi saran: pasang pada bentuk lampau biasa untuk 'lakukan', dan pada bentuk negatif biasa untuk 'jangan lakukan'. \"早く寝たほうがいいですよ\" (Sebaiknya tidur lebih awal), \"無理をしないほうがいいです\" (Sebaiknya jangan memaksakan diri). Partikelnya \"が\", jadi \"ほうが\" tetap. Jangan mencampur \"た\" dengan \"ない\" seperti \"食べないた\". Ia lebih kuat daripada \"てください\" dan bisa terdengar memaksa kepada atasan; \"ほうがいいですよ\" melunakkannya. Pada saran umum, \"たほうがいい\" lebih lazim daripada bentuk kamus.",
+  "mw": [
+   "Untuk negatif, pakai bentuk negatif biasa \"飲まない\" langsung sebelum \"ほうがいい\"; menambah \"た\" setelah \"ない\" salah.",
+   "\"ほうがいい\" butuh bentuk biasa; \"食べません\" sopan tidak bisa mendahuluinya, jadi pakai \"食べない\".",
+   "Jangan menyisipkan \"の\" antara kata kerja dan \"ほうが\"; bentuk kata kerja langsung tersambung ke \"ほうがいい\"."
+  ],
+  "ow": {
+   "ために": "\"ために\" berarti 'agar' atau 'karena' dan tidak berarti saran; setelah \"寝た\" ia merusak pola, jadi kalimat saran ini tidak bisa memakainya.",
+   "ばかり": "\"ばかり\" berarti 'hanya' atau 'baru saja'; di kalimat saran dengan \"いいです\" ia merusak pola tetap \"ほうがいい\" dan tidak bermakna.",
+   "ほうに": "\"ほうに\" menandai arah, seperti 'ke sisi itu'; pola saran butuh partikel subjek \"が\" dengan \"いいです\", jadi \"ほうに\" tidak gramatikal di kalimat-kalimat ini.",
+   "ほうの": "\"ほうの\" akan menerangkan kata benda berikutnya, seperti 'yang mana'; pola saran butuh \"ほうがいい\", jadi \"の\" tidak bisa menyambung ke \"いいです\" di sini.",
+   "ほうを": "\"ほうを\" menandai objek langsung, tetapi \"いい\" adalah kata sifat yang butuh partikel subjek \"が\"; di kalimat saran ini \"ほうを\" tidak gramatikal."
+  }
  },
  "plain-style": {
   "t": "ragam biasa dalam percakapan santai",
-  "x": "Antarteman dan keluarga, orang memakai bentuk biasa, bukan です/ます: \"明日、一緒に行く?\" (Besok kita pergi bersama?). Pertanyaan menghilangkan か dan nadanya naik. Kalimat berita memakai bentuk kamus, ない, た. Pakai ragam biasa hanya dengan orang dekat; dengan orang lain dianggap kasar. Contoh: \"食べる\", \"行かない\", \"おいしかった\"."
+  "x": "Di antara teman dan keluarga, penutur membuang です/ます dan memakai bentuk biasa: bentuk kamus untuk masa kini (\"飲む\"), ない untuk negatif (\"行かない\"), た untuk lampau (\"面白かった\"). Pertanyaan cukup dengan nada naik, か biasanya dibuang: \"コーヒー、飲む?\" (Mau kopi?). Partikel akhir seperti よ dan ね melunakkan nada. Kesalahan umum adalah mencampur gaya, seperti \"行くます\", atau menambah だ pada kata sifat-い, seperti \"面白いだった\". Pakai gaya biasa hanya dengan orang dekat; dengan guru atau orang asing tetap pakai です/ます.",
+  "mw": [
+   "ます hanya menempel pada batang (\"行きます\"); ia tidak pernah mengikuti bentuk kamus, jadi pilih \"行く\" atau \"行きます\".",
+   "Kata sifat-い membentuk lampaunya sendiri (\"面白かった\"); menambah だ atau kopula pada bentuk biasa tidak diperbolehkan.",
+   "Gaya biasa untuk teman dan keluarga; dengan guru atau orang asing terdengar kasar, jadi beralihlah ke bahasa sopan atau hormat."
+  ],
+  "ow": {
+   "た": "た adalah lampau biasa, jadi cocok untuk pertanyaan tentang kemarin, tetapi tidak untuk ajakan masa kini, kalimat negatif, atau pertanyaan \"飲む\" masa kini di sini.",
+   "った": "った adalah lampau kata kerja seperti \"行った\", tetapi bagian kosong butuh bentuk masa kini \"行く\", jadi menambah った mengubah ajakan untuk besok menjadi peristiwa lampau.",
+   "です": "です adalah gaya sopan; tujuannya di sini bicara santai dengan teman, dan です tidak bisa menempel langsung pada kata kerja atau batang lampau di bagian kosong ini.",
+   "ない": "ない adalah negatif biasa, cocok untuk \"買わない\" dan \"行けない\", tetapi di ajakan dan pertanyaan tentang kopi atau kesan lampau ia membalik maknanya.",
+   "ないだ": "ないだ bukan bentuk yang nyata; negatif biasa cukup ない, dan だ tidak bisa ditambahkan setelahnya di \"行けない\".",
+   "なかっ": "なかっ adalah batang lampau negatif (なかった), jadi \"行けなかよ\" rusak; pembicara bermaksud 'tidak bisa' masa kini, yang butuh ない.",
+   "なく": "なく adalah bentuk keterangan untuk menghubungkan klausa, seperti \"行けなくて\"; ia tidak bisa mengakhiri kalimat santai sebelum よ di sini.",
+   "べ": "べ adalah batang kata kerja seperti \"食べる\", bukan \"飲む\"; bagian kosong butuh akhiran kamus む, jadi \"飲べ\" bukan kata.",
+   "ま": "ま adalah separuh pertama ます, jadi \"飲ま?\" tidak lengkap; pertanyaan biasa butuh bentuk kamus \"飲む\".",
+   "ました": "ました adalah lampau sopan; ia bertabrakan dengan gaya santai bersama teman dan tidak bisa menempel pada batang negatif \"買わ\" di kalimat ini.",
+   "ます": "ます adalah gaya sopan dan juga butuh batang (\"行き\"), jadi \"行くます\" dan \"面白かったます\" tidak gramatikal dan merusak nada santai.",
+   "み": "み adalah akhiran batang kata kerja seperti \"飲み\" sebelum ます; \"飲み?\" sendiri bukan pertanyaan biasa, yang butuh \"飲む\"."
+  }
  },
  "to-omou": {
   "t": "と思う: saya kira bahwa",
-  "x": "\"Plain form + と思う\" menyampaikan pendapat atau dugaan: \"明日は雨が降ると思います\" (Saya kira besok akan hujan). Bagian sebelum と berbentuk biasa; dengan kata benda atau kata sifat-な pakai だ sebelum と. Pendapat negatif: \"ないと思う\". Contoh: \"彼は来ると思います\", \"おいしいと思う\"."
+  "x": "Untuk menyatakan pendapat atau dugaan, taruh bentuk biasa sebelum \"と思う\": \"父はもう寝たと思います\" (Saya kira ayah sudah tidur). Pada kata benda atau kata sifat-な tambahkan だ: \"あの人は親切だと思います\" (Saya kira orang itu baik). Untuk menyangkal pikiran, negasikan klausanya: \"彼は来ないと思います\" (Saya kira dia tidak datang), bukan kata kerja 思う. Partikelnya harus \"と\", bukan に atau を, dan です/ます sopan tidak boleh ada dalam klausa. Pakai \"と思っています\" untuk pandangan yang sudah mantap.",
+  "mw": [
+   "Klausa kutipan ditandai dengan と, bukan に; \"降るに思います\" salah karena に tidak bisa menandai apa yang dipikirkan.",
+   "Kata benda atau kata sifat-な butuh だ sebelum と, jadi katakan \"親切だと思います\", bukan \"親切と思います\".",
+   "Di dalam klausa pakai bentuk biasa; \"面白いですと\" salah, jadi tulis \"面白いと思います\" dan pertahankan kesopanan pada 思います."
+  ],
+  "ow": {
+   "で": "で menandai tempat atau cara, jadi \"降るで思います\" tidak bisa menyatakan apa yang dipikirkan; di sini klausa pikiran butuh partikel kutipan と.",
+   "に": "に menandai tujuan atau waktu, bukan isi pikiran; \"面白いに思います\" dan \"寝たに思います\" tidak gramatikal, jadi bagian kosong butuh と.",
+   "へ": "へ menandai arah gerakan, jadi \"やさしいへ思います\" tak bermakna; pendapat di kalimat ini harus diperkenalkan dengan と.",
+   "を": "を menandai objek langsung setelah kata benda, tetapi klausa \"来ない\" atau \"寝た\" adalah kalimat utuh, bukan kata benda; 思う butuh と untuk mengutipnya."
+  }
  },
  "to-iu": {
   "t": "と言う: mengutip ucapan",
-  "x": "\"と言う\" melaporkan apa yang dikatakan seseorang. Kutipan langsung diletakkan dalam 「」 sebelum と; kutipan tak langsung memakai bentuk biasa: \"先生は明日休みだと言いました\" (Guru bilang besok libur). Untuk lampau pakai 言いました. Contoh: \"「ありがとう」と言いました\", \"来ないと言っていました\"."
+  "x": "\"と言う\" melaporkan ucapan. Kutipan langsung berada dalam 「」 sebelum と: \"彼女は「ありがとう」と言いました\" (Dia bilang terima kasih). Laporan tak langsung memakai bentuk biasa: \"田中さんは来ないと言っていました\" (Tanaka bilang dia tidak datang). Kata benda atau kata sifat-な memakai だ: \"休みだと言いました\". Pakai \"と言っています\" untuk apa yang dikatakan seseorang sekarang. Partikel kutipan selalu と; に menandai pendengar, seperti \"先生に言いました\". Hindari を, から, で, へ, yang membuat kutipan tak bermakna atau menjadi alasan.",
+  "mw": [
+   "Kutipan butuh と, bukan に; に menandai pendengar, jadi \"休みだに言いました\" salah dan kalimatnya harus \"休みだと言いました\".",
+   "Isi kutipan bukan objek, jadi を tidak bisa menggantikan と; katakan \"来ないと言っていました\" untuk melaporkan ucapan Tanaka.",
+   "から berarti dari atau karena dan tidak bisa menutup kutipan; setelah 「…」 partikelnya harus と untuk menunjukkan itu yang dikatakan ibu."
+  ],
+  "ow": {
+   "から": "から berarti dari atau karena, jadi \"帰りなさいから言いました\" mengubah kutipan menjadi alasan; di sini partikel kutipan と dibutuhkan setelah 「…」.",
+   "で": "で menandai tempat atau cara; \"休みだで言いました\" dan \"「ありがとう」で言いました\" tidak menandai apa yang dikatakan, jadi kutipan butuh と.",
+   "に": "に menandai pendengar, seperti \"先生に言いました\", tetapi tidak bisa menutup kutipan itu sendiri; kata-kata yang dikutip harus berakhir dengan と.",
+   "へ": "へ menandai arah, jadi \"「…」へ言いました\" berarti menuju kutipan; klausa yang dilaporkan harus ditutup dengan と di sini.",
+   "を": "を menandai kata benda objek, tetapi klausa kutipan (\"来ない\", \"おなかがすいた\") adalah kalimat; 言う menerimanya dengan と, bukan を."
+  }
  },
  "koto-nominalizer": {
   "t": "こと: mengubah kata kerja jadi kata benda",
-  "x": "\"Dictionary form + こと\" mengubah kata kerja menjadi kata benda: \"私の趣味は本を読むことです\" (Hobi saya membaca buku). Cocok untuk hobi, kemampuan, dan aturan. Bandingkan dengan \"の\": こと lebih abstrak dan formal. Contoh: \"泳ぐことが好きです\", \"話すことが苦手です\"."
+  "x": "Bentuk biasa + \"こと\" mengubah kata kerja menjadi kata benda: \"私の趣味は本を読むことです\" (Hobi saya membaca buku). Cocok untuk hobi, tujuan, pekerjaan dan aturan: \"夢は医者になることです\" (Impian saya menjadi dokter). Kata kerja negatif dan lampau juga bisa: \"食べないこと\". Ia terdengar lebih abstrak dan formal daripada \"の\", dan wajib dalam pola tetap seperti \"ことができる\". Kesalahan umum: memilih \"もの\", yang berarti benda fisik, atau \"ところ\", yang berarti tempat atau saat, untuk suatu tindakan.",
+  "mw": [
+   "\"もの\" berarti benda nyata, jadi tidak bisa menamai suatu kegiatan; setelah kata kerja seperti \"読む\" butuh \"こと\" untuk hobi.",
+   "\"ところ\" menunjuk tempat atau saat, bukan pekerjaan; kata benda untuk tindakan di sini adalah \"こと\".",
+   "\"ほど\" menyatakan tingkat, jadi tidak bisa menyatakan tujuan; tujuan setelah \"です\" butuh \"こと\"."
+  ],
+  "ow": {
+   "ところ": "Di kalimat ini ia berarti tempat atau saat, tetapi bagian kosong harus mengubah tindakan seperti membaca atau mengajar menjadi kata benda, yang butuh \"こと\".",
+   "ほど": "Ia menandai tingkat atau batas, seperti 'banyak', jadi tidak bisa melengkapi 'hobi saya', 'impian saya' atau 'tujuan saya' dengan tindakan; \"こと\" adalah penominal di sini.",
+   "もの": "Ia menamai benda konkret, tetapi hobi, pekerjaan, impian atau tujuan adalah tindakan, jadi \"もの\" terdengar salah di keenam kalimat; pakai \"こと\"."
+  }
  },
  "no-nominalizer": {
   "t": "の: mengubah kata kerja jadi kata benda",
-  "x": "\"Plain form + の\" juga membuat frasa benda, lebih santai dan konkret daripada こと: \"歌うのが好きです\" (Saya suka menyanyi). Dipakai dengan 好き, 嫌い, 上手, 下手, 見る, 聞く, 手伝う. Contoh: \"走るのが速いです\", \"料理を作るのが上手です\"."
+  "x": "Bentuk biasa + \"の\" membuat frasa kata kerja berfungsi seperti kata benda, lebih konkret dan akrab daripada \"こと\": \"歌うのが好きです\" (Saya suka menyanyi). Khas dengan \"好き\", \"上手\", \"苦手\", \"速い\" dan kata kerja persepsi: \"星を見るのが好きです\" (Saya suka memandang bintang). Jangan dibuang: \"歌うが好きです\" salah. Pakai \"の\" untuk sesuatu yang bisa Anda lihat atau rasakan terjadi; \"こと\" untuk tujuan abstrak. Perhatikan juga \"かぎをかけるのを忘れました\" (Saya lupa mengunci).",
+  "mw": [
+   "Kata kerja polos tidak bisa langsung memakai \"が\"; Anda harus menambah \"の\" setelah \"歌う\" agar frasa itu berfungsi sebagai kata benda.",
+   "Kata sifat seperti \"上手\" memakai \"が\", bukan \"を\"; sambungan yang benar adalah \"作るのが上手です\".",
+   "\"苦手\" juga berpasangan dengan \"が\", jadi versi \"のを\" adalah kesalahan partikel; katakan \"起きるのが苦手\"."
+  ],
+  "ow": {
+   "ため": "Ia berarti tujuan atau alasan, seperti 'demi', jadi di kalimat ini ia tidak menominalkan kata kerja sebelum \"が\" atau \"を\"; bagian kosong butuh \"の\".",
+   "ほど": "Ia menandai tingkat atau batas, jadi tidak bisa mengubah \"歌う\" atau \"走る\" menjadi kata benda di kalimat ini; penominal \"の\" dibutuhkan sebelum \"が\" dan \"を\".",
+   "まま": "Ia berarti tetap dalam keadaan yang sama, seperti 'dibiarkan apa adanya', yang tidak cocok untuk suka, mahir atau lupa; di sini bagian kosong harus \"の\"."
+  }
  },
  "relative-clause": {
   "t": "klausa penerang kata benda",
-  "x": "Klausa berbentuk biasa dapat menerangkan kata benda dan diletakkan di depannya: \"昨日買った本は面白いです\" (Buku yang saya beli kemarin menarik). Subjek di dalam klausa memakai \"が\" atau \"の\": \"母が作った料理\". Klausanya bisa kata kerja, kata sifat, atau kata benda + の/な. Contoh: \"友達が住んでいる町\", \"私が好きな歌\"."
+  "x": "Klausa bentuk biasa yang diletakkan langsung sebelum kata benda menerangkannya: \"昨日買った本は面白いです\" (Buku yang saya beli kemarin menarik). Subjek klausa memakai \"が\" atau \"の\", bukan \"は\": \"母が作った料理\" (hidangan yang dibuat ibu saya). Klausa berakhir dengan bentuk biasa, tidak pernah \"ます\" atau \"です\", dan tak ada \"の\" atau \"こと\" di antara klausa dan kata benda. Bahasa Indonesia menaruh klausa setelah kata benda, bahasa Jepang sebelumnya: \"友達が住んでいる町\" (kota tempat teman saya tinggal).",
+  "mw": [
+   "Klausa harus berakhir dengan bentuk biasa, jadi \"買いました\" sebelum kata benda salah; pakai lampau biasa \"買った\".",
+   "Di dalam klausa subjek memakai \"が\", bukan \"は\", karena \"は\" akan merusak penerang itu.",
+   "Jangan menyisipkan \"の\" antara klausa dan kata benda; kata kerja bentuk biasa langsung menempel pada \"町\"."
+  ],
+  "ow": {
+   "いつも": "Ia adalah kata keterangan dan tidak bisa menjadi kata benda yang diterangkan klausa; bagian kosong setelah \"行く\" harus kata benda, di sini \"店\".",
+   "たです": "Ia bukan bentuk yang sah, karena klausa harus berakhir dengan \"た\" biasa tanpa \"です\" di dalam penerang, seperti pada \"見た映画\".",
+   "て": "Bentuk-te menghubungkan klausa, bukan menerangkan kata benda, jadi \"見て映画\" atau \"送ってくれてりんご\" tidak gramatikal; pakai \"た\" biasa.",
+   "とても": "Ia kata keterangan yang berarti sangat, dan tidak bisa menjadi kata benda inti setelah \"行く\"; kalimat butuh kata benda seperti \"店\" untuk diterangkan klausa.",
+   "ない": "Negatif biasa akan berarti \"tidak melihat\" atau \"tidak membuat\", yang bertentangan dengan arti bahasa Indonesia tiap kalimat lampau; penerang butuh lampau \"た\".",
+   "ます": "Bentuk sopan tidak bisa muncul dalam klausa penerang kata benda, jadi \"買います本\" tidak gramatikal; pakai \"た\" biasa sebelum kata benda.",
+   "乗る": "Ia sudah menjadi kata kerja di dalam klausa, dan kalimat butuh kata benda yang diterangkan; \"電車\" adalah benda yang dinaiki.",
+   "九時": "Ia kata waktu yang milik kalimat utama, bukan kata benda yang diterangkan \"乗る\"; kata benda yang hilang adalah \"電車\".",
+   "毎日": "Ia kata keterangan frekuensi yang dipakai di dalam klausa, bukan kata benda yang bisa diterangkan klausa; kata benda yang dibutuhkan adalah \"電車\".",
+   "行く": "Ia sudah menjadi kata kerja di dalam klausa, jadi mengulanginya tak menyisakan kata benda yang diterangkan; \"店\" diperlukan."
+  }
  },
  "adj-ku-naru": {
   "t": "くなる・になる: menjadi",
-  "x": "Untuk mengatakan 'menjadi', pakai \"くなる\" untuk kata sifat-い dan \"になる\" untuk kata sifat-な dan kata benda: \"だんだん寒くなります\" (Lama-lama makin dingin). Bandingkan: 静かになる, 先生になる. Contoh: \"大きくなりました\", \"元気になりました\"."
+  "x": "\"くなる\" dipasang pada kata sifat-い (buang い terakhir, tambah く) dan \"になる\" pada kata sifat-な dan kata benda: \"だんだん寒くなります\" (Lama-lama menjadi dingin), \"姉は看護師になりました\" (Kakak perempuan saya menjadi perawat). Pola ini menyatakan perubahan keadaan yang terjadi dengan sendirinya, bukan karena seseorang. Tak beraturan: \"いい\" menjadi \"よくなる\", bukan \"いくなる\". Pelajar sering mengatakan \"きれいくなる\" atau \"寒いになる\"; yang benar \"きれいになる\" dan \"寒くなる\". Bandingkan \"くする\" dan \"にする\", saat seseorang sengaja mengubahnya.",
+  "mw": [
+   "Kata sifat-な atau kata benda memakai に, bukan く: katakan 元気になる, jangan 元気くなる.",
+   "Kata sifat-い harus mengubah い menjadi く sebelum なる; mempertahankan い dan menambah に itu salah.",
+   "Kata sifat いい berubah menjadi よく, jadi hasilnya よくなる, bukan いくなる."
+  ],
+  "ow": {
+   "い": "い adalah akhiran dasar kata sifat; sebelum なる akhiran itu harus menjadi く, dan kata benda atau kata sifat-な memakai に, jadi い tidak cocok di kalimat mana pun.",
+   "く": "く hanya benar setelah kata sifat-い seperti 寒い, 大きい, 強い; setelah 春, 看護師 atau 元気 itu salah, karena kata-kata itu memakai に.",
+   "で": "で menandai tempat atau cara, atau menghubungkan keadaan dalam daftar; ia tidak bisa menyatakan perubahan keadaan, jadi tidak pernah cocok sebelum なります di sini.",
+   "な": "な menghubungkan kata sifat-な dengan kata benda, seperti 元気な人, tetapi sebelum なります bentuknya harus に atau く, jadi な tidak cocok di kalimat mana pun.",
+   "に": "に benar setelah kata benda dan kata sifat-な (春, 看護師, 元気), tetapi setelah kata sifat-い seperti 寒い, 大きい atau 強い bentuknya harus く, jadi に salah di sana.",
+   "を": "を menandai objek kata kerja yang mengenai sesuatu; なる adalah kata kerja perubahan tanpa objek, jadi を tidak bisa mengisi bagian kosong setelah 看護師 atau di tempat lain."
+  }
  },
  "adj-ku-suru": {
   "t": "くする・にする: membuat jadi",
-  "x": "\"くする\" dan \"にする\" berarti 'membuat sesuatu menjadi': \"音を小さくしてください\" (Tolong kecilkan suaranya). Kata sifat-い membuang い dan menambah く; kata sifat-な dan kata benda memakai に. \"にする\" juga berarti 'memutuskan memilih': \"コーヒーにします\". Contoh: \"部屋をきれいにする\", \"明るくします\"."
+  "x": "\"くする\" dan \"にする\" berarti 'membuat sesuatu menjadi begitu'. Kata sifat-い membuang い dan menambah く; kata sifat-な atau kata benda memakai に: \"音を小さくしてください\" (Tolong kecilkan suaranya), \"部屋をきれいにします\" (Saya akan merapikan kamar). Benda yang diubah memakai を, dan orang melakukannya dengan sengaja. \"にする\" juga berarti 'memutuskan memilih': \"コーヒーにします\" (Saya pilih kopi). Kesalahan umum adalah \"小さいにする\" dan \"きれいくする\". Bandingkan \"くなる\" dan \"になる\", yang perubahannya terjadi sendiri.",
+  "mw": [
+   "Kata sifat-い butuh く sebelum する; 小さいにする salah, katakan 小さくする.",
+   "Kata sifat-な memakai に, jadi きれいくする salah; katakan きれいにする.",
+   "Untuk memilih sesuatu, pakai に, bukan を: コーヒーにします berarti saya pilih kopi."
+  ],
+  "ow": {
+   "い": "い adalah akhiran dasar kata sifat; sebelum します kata sifat-い harus menjadi く, dan kata sifat-な memakai に, jadi い tidak cocok di kalimat mana pun.",
+   "が": "が menandai subjek; pilihan atau hasil sebelum します butuh に atau く, jadi が tidak cocok di コーヒー___します, di mana に menandai benda yang dipilih.",
+   "く": "く hanya benar setelah kata sifat-い seperti 小さい, 短い atau 大きい; setelah きれい, 静か atau コーヒー itu salah, karena butuh に.",
+   "で": "で menandai tempat atau cara dan tidak membentuk hasil dari membuat sesuatu; ia tidak bisa menggantikan く atau に sebelum します di kalimat-kalimat ini.",
+   "な": "な menghubungkan kata sifat-な dengan kata benda, seperti 静かな部屋; sebelum します bentuk hasil butuh に, jadi な salah di 静か___してください.",
+   "に": "に benar setelah kata sifat-な dan kata benda (きれい, 静か, コーヒー), tetapi setelah kata sifat-い seperti 小さい atau 短い harus く, jadi に salah di sana.",
+   "へ": "へ menandai arah gerakan; ia tidak bisa menandai benda pilihan di コーヒー___します, yang butuh に untuk berarti memutuskan memilih.",
+   "を": "を menandai apa yang diubah, seperti 音を, tetapi tidak bisa menggantikan に atau く sebelum します; コーヒーをします berarti membuat kopi, bukan memilihnya."
+  }
  },
  "compare-yori": {
   "t": "より・のほうが: membandingkan dua hal",
-  "x": "Untuk membandingkan dua hal: \"AはBより〜\" atau \"AのほうがBより〜\": \"電車のほうがバスより速いです\" (Kereta lebih cepat daripada bus). Pertanyaannya \"AとBとどちらが〜ですか\". Jawab \"Aのほうが〜です\". Contoh: \"犬より猫が好きです\", \"どちらが高いですか\"."
+  "x": "Untuk membandingkan dua hal, taruh \"より\" setelah pembanding: \"AはBより〜\", atau tekankan pemenangnya dengan \"AのほうがBより〜\": \"電車のほうがバスより速いです\" (Kereta lebih cepat daripada bus). Pertanyaannya \"AとBとどちらが〜ですか\" (Mana yang lebih ...?), dijawab \"Aのほうが〜です\". Juga \"犬より猫が好きです\" (Saya lebih suka kucing daripada anjing). Kata sebelum \"より\" adalah yang kalah; pelajar sering membaliknya. \"ほど\" hanya berpasangan dengan bentuk negatif: \"AはBほど〜ない\" (A tidak sebegitu ... seperti B).",
+  "mw": [
+   "Kata benda sebelum より adalah yang kurang; membalik urutannya membalik maknanya.",
+   "のほう diikuti が, seperti 電車のほうが; を atau に di sana salah.",
+   "ほど untuk bentuk negatif (tidak sebegitu ... seperti); perbandingan positif butuh より."
+  ],
+  "ow": {
+   "から": "から berarti 'dari' titik awal atau 'karena'; ia tidak bisa menyatakan 'daripada', jadi 犬から猫のほうが好きです salah di tempat yang butuh より.",
+   "で": "で menandai tempat atau cara; ia tidak menandai standar perbandingan, jadi tidak bisa menggantikan が di 夏より冬のほう___好きです.",
+   "と": "と berarti 'dan' atau 'dengan'; ia menggabungkan dua hal dalam 'AとBとどちら', tetapi setelah のほう yang dibutuhkan penanda subjek が, bukan と.",
+   "に": "に menandai tujuan, waktu atau tempat dan tidak bisa mengikuti のほう di sini; 電車のほうにバスより速いです tidak gramatikal, jadi butuh が.",
+   "へ": "へ menandai arah gerak; dalam perbandingan ini tak ada yang bergerak, jadi ia tidak cocok setelah のほう maupun menggantikan より.",
+   "ほど": "ほど untuk perbandingan negatif, 'tidak sebegitu ... seperti', seperti 東京は大阪ほど大きくない; di kalimat positif ini ia salah dan より diperlukan.",
+   "まで": "まで berarti 'sampai' atau 'hingga' suatu batas; ia tidak membandingkan, jadi 東京は大阪まで大きいです tidak masuk akal di tempat yang butuh より.",
+   "を": "を menandai objek kata kerja; kalimat のほう___ dan より memakai kata sifat atau が untuk pemenang, jadi を salah di 電車のほうを速いです."
+  }
  },
  "compare-ichiban": {
   "t": "一番: paling",
-  "x": "\"一番\" sebelum kata sifat atau kata kerja berarti 'paling': \"果物の中でりんごが一番好きです\" (Di antara buah-buahan saya paling suka apel). Cakupannya ditunjukkan dengan \"の中で\" atau \"で\": \"クラスで一番背が高い\". Contoh: \"一番高い山\", \"何が一番おいしいですか\"."
+  "x": "\"一番\" sebelum kata sifat atau kata kerja berarti 'paling': \"果物の中でりんごが一番好きです\" (Di antara buah, saya paling suka apel). Tandai cakupan dengan \"の中で\" atau \"で\": \"クラスで一番背が高い\" (Dia paling tinggi di kelas). Dengan kata tanya, ia menanyakan yang teratas: \"何が一番おいしいですか\" (Apa yang paling enak?). Pelajar sering memakai penggolong seperti \"一つ\" atau \"一人\", padahal hanya \"一番\" yang berarti 'paling'. Untuk dua hal, pakai \"のほうが\", seperti \"犬のほうが好きです\" (Saya lebih suka anjing).",
+  "mw": [
+   "\"一つ\" menghitung benda; untuk berkata 'paling' butuh \"一番\" sebelum kata sifat atau kata kerja.",
+   "\"一人\" menghitung orang, jadi tidak bisa berarti 'paling'; pakai \"一番\" sebelum \"高い\".",
+   "\"一回\" berarti 'satu kali', bukan superlatif; pakai \"一番\" untuk berkata 'paling tinggi'."
+  ],
+  "ow": {
+   "一つ": "\"一つ\" adalah penggolong 'satu benda'; di kalimat-kalimat ini tak ada yang dihitung, dan 'paling' butuh \"一番\" sebelum 好き, 高い, 暑い atau 早く.",
+   "一人": "\"一人\" berarti 'satu orang'; bahkan saat orang menjadi subjek (Tanaka, siapa), ia tidak membentuk superlatif, jadi di sini butuh \"一番\".",
+   "一回": "\"一回\" berarti 'satu kali'; kalimat rumpang membandingkan dalam satu kelompok (buah, keluarga, olahraga), yang butuh \"一番\", bukan jumlah kali.",
+   "一本": "\"一本\" menghitung benda panjang dan tipis seperti pena atau botol; kalimat olahraga dan buah tak punya objek semacam itu dan butuh \"一番\" untuk 'terbaik'.",
+   "一枚": "\"一枚\" menghitung benda datar seperti kertas atau tiket; di kalimat keluarga 'siapa bangun paling pagi' ia tak masuk akal dan \"一番\" diperlukan."
+  }
  },
  "sou-desu-look": {
   "t": "そうです: tampaknya",
-  "x": "\"Stem + そうです\" menyatakan bagaimana sesuatu tampak, berdasarkan yang Anda lihat: \"このケーキはおいしそうです\" (Kue ini tampak enak). Pada kata sifat-い buang い: \"高そう\", \"おいしそう\". Pengecualiannya \"よさそう\" dan \"なさそう\". Contoh: \"雨が降りそうです\", \"楽しそうです\"."
+  "x": "\"Stem + そうです\" menyatakan bagaimana sesuatu tampak, berdasarkan yang Anda lihat: \"このケーキはおいしそうです\" (Kue ini tampak enak). Pada kata sifat-い buang い: \"高そう\", \"楽しそう\". Pengecualiannya \"よさそう\" dan \"なさそう\". Pada kata kerja artinya 'akan segera': \"雨が降りそうです\" (Sepertinya akan hujan). Jangan pertahankan bentuk lengkap: \"おいしいそう\" salah. \"そうです\" setelah bentuk biasa (\"降るそうです\") berarti 'saya dengar', hal yang berbeda. Sebelum kata benda pakai \"そうな\".",
+  "mw": [
+   "Pertahankan batangnya saja: buang い terakhir kata sifat, jadi katakan \"おいしそう\", jangan \"おいしいそう\".",
+   "Pada kata kerja, pakai batang ます: \"降りそう\" berarti 'akan segera hujan', sedangkan \"降るそう\" berarti 'saya dengar hujan'.",
+   "Kata sifat いい menjadi \"よさそう\" sebelum そう; \"よそう\" di sini bukan kata."
+  ],
+  "ow": {
+   "そうな": "\"そうな\" menempel sebelum kata benda (\"おいしそうなケーキ\"); di kalimat ini ia berada sebelum ですね atau です, jadi \"そう\" polos yang dibutuhkan.",
+   "そうに": "\"そうに\" adalah bentuk keterangan ('tampak ... sekali', seperti 楽しそうに話す); di sini diikuti です, yang membutuhkan \"そう\" polos.",
+   "みたく": "\"みたく\" adalah bentuk lisan santai dari みたい; ia tidak bisa menempel pada batang untuk menggambarkan tampilan, dan tidak baku dalam kalimat sopan ini.",
+   "よう": "\"よう\" menempel pada bentuk biasa atau kata benda (\"雨が降るよう\"), bukan batang polos (\"降り\", \"重\", \"甘\"), jadi tidak cocok di bagian kosong ini.",
+   "ように": "\"ように\" berarti 'agar' atau 'seperti', dan mengikuti bentuk biasa; ia tidak bisa menyambung batang polos dan mengakhiri kalimat dengan です.",
+   "らしい": "\"らしい\" berarti 'tampaknya, kabarnya' dan mengikuti bentuk biasa; ia tidak bisa menempel pada batang polos \"おいし\" atau \"甘\" untuk menyatakan tampilan sesuatu.",
+   "らしく": "\"らしく\" adalah bentuk keterangan らしい dan butuh bentuk biasa sebelumnya; batang polos sebelum です membutuhkan \"そう\"."
+  }
  },
  "sugiru": {
   "t": "すぎる: terlalu",
-  "x": "\"Stem + すぎる\" berarti 'terlalu': \"昨日はお酒を飲みすぎました\" (Kemarin saya terlalu banyak minum alkohol). Pada kata sifat, buang い atau pakai bentuk dasarnya: \"高すぎる\", \"静かすぎる\". Biasanya bernuansa negatif. Contoh: \"食べすぎました\", \"このかばんは重すぎます\"."
+  "x": "\"Stem + すぎる\" berarti 'terlalu': \"昨日はお酒を飲みすぎました\" (Kemarin saya terlalu banyak minum). Pada kata sifat-い buang い: \"重すぎる\"; pada kata sifat-な tambahkan langsung: \"静かすぎる\" (terlalu sepi). Ia dikonjugasikan seperti kata kerja ichidan: \"すぎます\", \"すぎて\", \"すぎない\". Jangan pertahankan bentuk biasa atau menambah く: \"重いすぎる\" dan \"重くすぎる\" salah. Biasanya bermakna negatif, jadi \"食べすぎて、おなかが痛い\" (Saya makan terlalu banyak dan perut sakit) terdengar wajar. Untuk terlalu sedikit, pakai \"少なすぎる\".",
+  "mw": [
+   "Buang い terakhir kata sifat sebelum すぎる: katakan \"重すぎます\", bukan \"重いすぎます\".",
+   "Jangan menambah く pada kata sifat-な; sambungkan langsung, seperti \"静かすぎます\".",
+   "Pakai batang ます kata kerja sebelum すぎる: \"作りすぎました\", bukan bentuk kamus \"作るすぎました\"."
+  ],
+  "ow": {
+   "くすぎ": "\"くすぎ\" keliru menambah く pada batang kata sifat; bagian kosong di 重___ます dan 大き___ます butuh \"すぎ\" polos, jadi bentuknya \"重すぎ\" dan \"大きすぎ\".",
+   "すぎた": "\"すぎた\" sudah lampau; kalimat ini menambah ます, て atau ない setelah bagian kosong, jadi batang \"すぎ\" harus polos untuk menerima akhiran.",
+   "すぎて": "\"すぎて\" adalah bentuk-te, yang akan berganda dengan ます atau ない setelah bagian kosong di kalimat ini; hanya batang \"すぎ\" yang cocok.",
+   "すぎない": "\"すぎない\" adalah negatif yang sudah jadi; di sini ます atau て mengikuti bagian kosong, jadi ia tidak bisa ditambahkan lagi, dan batang polos \"すぎ\" yang benar.",
+   "すぎる": "\"すぎる\" adalah bentuk kamus; bagian kosong diikuti ます, て atau ない, yang menempel pada batang \"すぎ\", bukan kata kerja yang sudah jadi."
+  }
  },
  "ageru-kureru-morau": {
   "t": "あげる・くれる・もらう",
-  "x": "Tiga kata kerja memberi: \"あげる\" (saya memberi kepada orang lain), \"くれる\" (orang lain memberi kepada saya atau kelompok saya), \"もらう\" (saya menerima). \"友達が私に本をくれました\" (Teman memberi saya buku). \"私は友達に本をもらいました\" artinya sama dari sisi saya. Contoh: \"プレゼントをあげました\", \"兄がお金をくれました\"."
+  "x": "Bahasa Jepang punya tiga kata kerja memberi, dipilih menurut siapa yang memberi dan siapa yang menerima. \"あげる\" untuk memberi kepada orang lain (\"弟に花をあげました\", Saya memberi adik bunga). \"くれる\" untuk orang lain yang memberi kepada saya atau kelompok saya (\"友達が私に本をくれました\", Seorang teman memberi saya buku). \"もらう\" berarti menerima, dan pemberi memakai \"に\" atau \"から\" (\"母から時計をもらいました\", Saya dapat jam tangan dari ibu). Kesalahan umum: memakai \"あげる\" saat orang memberi kepada Anda; pada \"くれる\" sayalah tidak pernah pemberinya. \"くださる\" adalah bentuk hormat dari \"くれる\" untuk atasan.",
+  "mw": [
+   "Di sini teman memberi kepada saya, jadi kata kerjanya harus \"くれる\"; \"あげる\" berarti teman menerima dari seseorang.",
+   "Saya pemberi dan ibu saya penerima, jadi butuh \"あげる\"; \"くれる\" hanya cocok jika pemberi bertindak ke arah saya.",
+   "Pemberi harus ditandai dengan \"に\" atau \"から\", bukan \"を\"; \"を\" sudah dipakai untuk benda yang diterima."
+  ],
+  "ow": {
+   "あげました": "Bentuk lampau \"あげる\", hanya benar bila saya pemberinya. Di kalimat rumpang saat teman, adik atau ibu memberi kepada saya atau saya menerima hadiah, ia membalik arahnya.",
+   "あげます": "Bentuk non-lampau \"あげる\", jadi salah dua kali: kalimatnya lampau, dan yang saya menerima atau diberi butuh \"くれる\" atau \"もらう\".",
+   "ください": "Ini bentuk permintaan 'tolong beri saya', bukan pernyataan lampau. Di kalimat rumpang yang menggambarkan sesuatu yang sudah diberikan atau diterima, ia tidak cocok sebagai akhiran.",
+   "くださいました": "Lampau hormat \"くださる\", dipakai saat atasan memberi kepada saya. Di sini pemberinya teman dekat, adik laki-laki atau saya sendiri, jadi bentuk hormat ini terlalu formal dan arahnya salah.",
+   "くれました": "Bentuk lampau yang benar saat seseorang memberi kepada saya, tetapi salah di kalimat saat saya memberi kepada teman atau adik, atau menerima dari ibu atau kakek dengan \"もらう\".",
+   "くれます": "Bentuk non-lampau \"くれる\". Meski 'memberi kepada saya' benar, kalimat-kalimat ini lampau, dan dengan \"から\" atau saat saya sendiri memberi, ia tidak cocok.",
+   "もらいました": "Lampau \"もらう\", benar saat saya menerima. Salah saat teman atau adik menjadi subjek yang memberi kepada saya, dan saat saya memberi bunga atau makan siang kepada orang lain."
+  }
  },
  "te-ageru": {
   "t": "てあげる・てくれる・てもらう",
-  "x": "Tambahkan あげる, くれる, もらう pada bentuk て untuk menyatakan seseorang melakukan kebaikan: \"母が料理を作ってくれました\" (Ibu memasakkan untuk saya). \"友達に手伝ってもらいました\" (Saya dibantu teman). Pakai くれる dan もらう untuk kebaikan kepada Anda, あげる untuk kebaikan yang Anda lakukan bagi orang lain. Contoh: \"教えてあげます\", \"貸してくれました\"."
+  "x": "Tambahkan \"あげる\", \"くれる\" atau \"もらう\" pada bentuk-て untuk menyatakan seseorang melakukan kebaikan. \"あげる\" adalah kebaikan yang saya lakukan untuk orang lain (\"弟の荷物を持ってあげました\", Saya membawakan tas adik). \"くれる\" adalah kebaikan yang dilakukan untuk saya (\"母が料理を作ってくれました\", Ibu memasakkan untuk saya). \"もらう\" berarti saya mendapat kebaikan, dengan pelaku ditandai \"に\" (\"先生に直してもらいました\", Guru memperbaikinya untuk saya). Kesalahan sering: memakai \"あげる\" untuk kebaikan yang dilakukan kepada saya. Jangan pakai \"てあげる\" kepada atasan, karena terdengar merendahkan.",
+  "mw": [
+   "Kebaikan itu dilakukan untuk saya, jadi butuh \"てくれる\"; \"てあげる\" berarti ibu saya menerima kebaikan dari orang lain.",
+   "Pada \"てもらう\" orang yang berbuat baik ditandai dengan \"に\", bukan \"が\"; \"が\" adalah subjek untuk \"てくれる\".",
+   "Sayalah yang berbuat baik, jadi \"てあげる\" benar; \"てくれる\" berarti adik saya yang meminjamkan untuk saya."
+  ],
+  "ow": {
+   "てあげました": "Lampau \"てあげる\", benar saat saya melakukan kebaikan untuk seseorang. Di kalimat saat ibu saya, orang asing atau guru menolong saya, ia membalik arah dan menjadikan saya penolong.",
+   "てください": "Ini permintaan sopan 'tolong lakukan', bukan kebaikan yang sudah dilakukan. Semua kalimat rumpang ini menggambarkan peristiwa lampau, jadi \"てください\" tidak bisa mengakhirinya.",
+   "てくれました": "Benar saat seseorang berbuat baik untuk saya, tetapi salah saat saya meminjamkan sepeda atau membawakan bagasi untuk adik, dan saat saya meminta teman atau guru, yang butuh \"てもらう\".",
+   "てもらいました": "Lampau \"てもらう\", benar saat saya meminta seseorang dan orangnya ditandai \"に\". Salah saat ibu saya atau orang asing yang baik menolong tanpa diminta, atau saat saya menolong adik."
+  }
  },
  "te-miru": {
   "t": "てみる: mencoba melakukan",
-  "x": "\"て-form + みる\" berarti 'mencoba melakukan untuk melihat hasilnya': \"この服を着てみてもいいですか\" (Boleh saya mencoba baju ini?). Untuk menguji sesuatu. Wajar dipakai untuk pengalaman pertama: \"食べてみたい\". Contoh: \"行ってみます\", \"見てみてください\"."
+  "x": "\"て-form + みる\" berarti melakukan sesuatu untuk melihat seperti apa rasanya: \"この服を着てみてもいいですか\" (Bolehkah saya mencoba baju ini?). Cocok untuk pengalaman pertama dan uji coba. Konjugasikan \"みる\" seperti biasa: \"食べてみたい\" (Saya ingin mencoba makan), \"読んでみてください\" (Cobalah membacanya), \"行ってみました\" (Saya mencoba pergi). Pertahankan pelafalan bersuara bentuk-て: kata kerja berakhiran む, ぶ, ぬ menjadi \"で\" (\"読んでみて\"). Jangan pakai untuk tindakan biasa, dan jangan bingung dengan \"ている\".",
+  "mw": [
+   "Kata kerja seperti 読む memakai \"ん\" dan \"で\", jadi harus \"読んで\"; \"読で\" polos bukan bentuk-て yang sah.",
+   "Sebelum \"たい\" batang みる adalah \"み\", jadi \"みたい\"; \"みる\" tidak bisa diikuti \"たい\".",
+   "\"てもいいですか\" butuh bentuk-て \"みて\" sebelum \"も\"; batang \"み\" sendiri tidak bisa memakai \"も\" di sini."
+  ],
+  "ow": {
+   "たみて": "Bukan bentuk yang nyata: \"た\" adalah akhiran lampau, dan tidak bisa berada sebelum \"みて\". Di kalimat rumpang ini kata kerja butuh bentuk-て biasa seperti \"着て\" atau \"食べて\" sebelum \"みて\".",
+   "ていて": "Ini bentuk-て plus \"いて\" (progresif), bukan \"みる\". Sebelum \"たい\" di kalimat tentang mencoba makanan Jepang, ia tak memberi makna 'mencoba' dan tidak tersambung ke \"たい\".",
+   "てみた": "Lampau biasa 'mencoba'. Kalimat rumpang butuh bentuk penghubung sebelum \"もいいですか\" atau \"ください\", dan \"てみた\" tidak bisa diikuti akhiran itu.",
+   "てみて": "Bentuk penghubung yang benar sebelum \"ください\" atau \"もいいですか\", tetapi salah sebelum \"たい\" di kalimat tentang mencoba makanan atau kimono, yang butuh batang \"てみ\".",
+   "てみる": "Bentuk kamus, yang tidak bisa diikuti \"もいいですか\" atau \"ください\", maupun \"たい\", yang butuh batang \"みたい\" di kalimat ini.",
+   "でみ": "Pelafalan bersuara yang salah: \"で\" hanya mengikuti kata kerja berakhiran む, ぶ, ぬ, ぐ. \"食べる\" dan \"着る\" memakai \"て\" biasa, jadi \"でみたい\" tidak sah di kalimat ini.",
+   "でみた": "Salah dua kali: \"で\" tidak mengikuti \"着る\" atau \"履く\", dan lampau biasa tidak bisa mendahului \"もいいですか\" atau \"ください\" di kalimat ini.",
+   "でみて": "Hanya benar setelah kata kerja berakhiran む, ぶ, ぬ seperti \"読む\". Dengan \"着る\", \"食べる\" atau \"履く\" \"で\" bersuara itu salah; \"履く\" menjadi \"履いて\", bukan \"履いで\".",
+   "でみる": "Menggabungkan \"で\" bersuara yang salah untuk kata kerja ini dengan bentuk kamus, yang tidak bisa berada sebelum \"ください\" atau \"もいいですか\" di kalimat ini.",
+   "るみ": "Mempertahankan \"る\" bentuk kamus alih-alih bentuk-て. Pada \"着る\" atau \"食べる\", bentuk-て membuang \"る\", jadi \"るみたい\" tidak gramatikal di sini.",
+   "るみて": "Meninggalkan \"る\" bentuk kamus sebelum \"みて\"; kata kerja seperti \"食べる\", \"着る\" butuh \"て\", dan \"履く\" butuh \"いて\", jadi \"るみて\" tidak pernah terbentuk."
+  }
  },
  "te-shimau": {
   "t": "てしまう: tuntas, menyesal",
-  "x": "\"て-form + しまう\" berarti 'menyelesaikan sepenuhnya' atau 'tak sengaja melakukan, dengan penyesalan': \"宿題を忘れてしまいました\" (Sayang sekali, saya lupa PR saya). Singkatan santai: \"忘れちゃった\". Sering menyiratkan rasa 'aduh'. Contoh: \"食べてしまいました\", \"財布を落としてしまった\"."
+  "x": "\"て-form + しまう\" menunjukkan tindakan sudah selesai sepenuhnya, atau terjadi tanpa sengaja, sering dengan penyesalan ('aduh'): \"宿題を忘れてしまいました\" (Sayangnya saya lupa PR). Tempelkan pada bentuk-て; setelah kata kerja berakhiran む, ぶ, ぬ atau ぐ, て menjadi で: \"読んでしまいました\" (Saya sudah membacanya sampai habis). Dalam ujaran santai disingkat: \"忘れちゃった\". Pelajar sering membuang suara berat atau menulis \"たしまう\". Bandingkan \"ておく\" (bersiap lebih dahulu) dan \"てみる\" (mencoba): keduanya tak pernah membawa rasa 'selesai atau menyesal'.",
+  "mw": [
+   "Untuk kata kerja berakhiran ん bentuk-て adalah で, jadi 読む menjadi \"読んでしまいました\", bukan て biasa.",
+   "Saat sesuatu salah tanpa sengaja, pakai てしまう, bukan ておく, yang berarti melakukannya dengan sengaja lebih dahulu.",
+   "Pola ini menyambung bentuk-て, bukan bentuk-た, jadi tulis \"食べてしまいました\" dan bukan \"たしまいました\"."
+  ],
+  "ow": {
+   "たしまいました": "Ini keliru menempelkan しまう pada bentuk-た; pola butuh bentuk-て, jadi \"食べて\" diperlukan di kalimat kue.",
+   "てあげました": "\"てあげる\" berarti melakukan sesuatu untuk orang lain; tak satu pun kalimat ini tentang kebaikan, semuanya kecelakaan atau tindakan yang selesai.",
+   "てあります": "\"てあります\" menggambarkan keadaan yang ditinggalkan oleh tindakan yang disengaja dan tidak punya rasa menyesal atau selesai, jadi tidak cocok di kalimat kue.",
+   "ていきました": "\"ていく\" menunjukkan gerak menjauh atau perubahan yang berlanjut dari sekarang, yang di sini tidak menyatakan peristiwa yang selesai atau disesali.",
+   "ておきました": "\"ておく\" berarti melakukan sesuatu lebih dahulu dengan sengaja, tetapi lupa PR atau ketinggalan bus tidak disengaja, jadi salah.",
+   "てください": "\"てください\" adalah permintaan kepada pendengar, tetapi kalimat ini melaporkan peristiwa lampau, jadi permintaan tak masuk akal.",
+   "てしまいました": "Ini benar di sebagian besar kalimat, tetapi setelah 読ん di kalimat buku dibutuhkan bentuk bersuara, jadi て biasa salah di sana.",
+   "てみました": "\"てみる\" berarti mencoba untuk melihat, tetapi kehilangan dompet atau memecahkan cangkir bukan percobaan, jadi tidak cocok.",
+   "でありました": "\"であります\" adalah bentuk kopula yang kaku dan tidak menempel pada kata kerja untuk menunjukkan selesai, jadi tidak bisa mengakhiri kalimat buku.",
+   "でおきる": "\"おきる\" berarti bangun, bukan pembantu おく, dan berbentuk kini biasa, jadi tidak bisa menunjukkan peristiwa lampau yang selesai di kalimat buku."
+  }
  },
  "te-oku": {
   "t": "ておく: melakukan lebih dulu",
-  "x": "\"て-form + おく\" berarti 'melakukan sesuatu terlebih dahulu' atau 'membiarkannya demikian': \"旅行の前にホテルを予約しておきます\" (Sebelum bepergian, saya memesan hotel lebih dulu). Santai: \"予約しとく\". Menunjukkan persiapan. Contoh: \"食べておきます\", \"窓を開けておいてください\"."
+  "x": "\"て-form + おく\" berarti melakukan sesuatu lebih dahulu untuk tujuan nanti, atau membiarkan sesuatu apa adanya: \"旅行の前にホテルを予約しておきます\" (Saya memesan hotel sebelum perjalanan). Konjugasikan おく seperti biasa: \"ておきます\", \"ておきました\", dan \"ておいてください\" (tolong lakukan lebih dahulu). Dalam ujaran santai dipendekkan: \"予約しとく\". Pelajar mencampurnya dengan bentuk-て biasa atau menulis \"おくます\". Bandingkan \"てしまう\" (menyelesaikan atau menyesal) dan \"てある\" (keadaan yang ditinggalkan): \"窓を開けておく\" menekankan orang yang bersiap.",
+  "mw": [
+   "Bentuk-て 買う adalah 買って, bukan 買いて; batang 買い tidak bisa langsung digabung dengan ておく.",
+   "Kata kerja おく memakai batang ます biasa, jadi bentuk sopannya \"ておきます\", bukan \"おくます\".",
+   "開ける berakhiran る, jadi bentuk-て-nya 開けて; hanya kata kerja berakhiran む, ぶ, ぬ, ぐ yang memakai で."
+  ],
+  "ow": {
+   "ていきます": "\"ていく\" berarti terus pergi dan menjauh atau berlanjut dari sekarang; ia tidak menyatakan persiapan lebih dahulu, jadi tidak cocok di kalimat membersihkan kamar.",
+   "ていって": "\"ていって\" adalah bentuk-て dari ていく, bermakna gerak atau perubahan, yang tidak berarti belajar kanji lebih dahulu.",
+   "ておき": "\"おき\" hanya batang ます, jadi tidak bisa menyambung ke ください; sebelum ください di kalimat ini dibutuhkan bentuk-て \"ておいて\".",
+   "ておきました": "Ini bentuk lampau, tetapi kalimat hotel dan pesta berbicara tentang persiapan sekarang untuk masa depan, jadi lampau salah.",
+   "ておきません": "Negatif ini berkata tidak akan bersiap, yang bertentangan dengan kalimat tentang menaruh minuman di kulkas untuk pesta.",
+   "ておく": "Ini bentuk kamus biasa, yang tidak bisa berada sebelum ください, jadi salah di kalimat permintaan tentang kursi dan kanji.",
+   "ておくます": "Ini keliru menambah ます pada bentuk kamus おく; bahasa sopan butuh batang, jadi bentuk yang benar \"ておきます\".",
+   "てしまって": "\"てしまう\" berarti menyelesaikan seluruhnya atau menyesal, yang tidak cocok dengan meminta seseorang bertanya kepada guru lebih dahulu atau membiarkan kursi.",
+   "てみます": "\"てみる\" berarti mencoba sesuatu untuk melihat, yang tidak menyatakan menyiapkan ruangan sebelum tamu datang di kalimat membersihkan.",
+   "でおいて": "で hanya dipakai setelah kata kerja berakhiran む, ぶ, ぬ, ぐ; 覚える berakhiran る, jadi bentuk-て-nya \"覚えて\" dan で salah di kalimat kanji.",
+   "でおきます": "で hanya dipakai setelah kata kerja む, ぶ, ぬ, ぐ; 予約する, 入れる dan 掃除する memakai て, jadi で salah di kalimat-kalimat ini."
+  }
  },
  "tara-conditional-basic": {
   "t": "たら: jika / kalau",
-  "x": "\"た form + ら\" berarti 'jika' atau 'kalau (setelah)': \"雨が降ったら、行きません\" (Kalau hujan, saya tidak pergi). Berlaku untuk peristiwa pengandaian atau masa depan dan sangat umum. Akibatnya bisa berupa permintaan, harapan, atau pendapat. Contoh: \"安かったら買います\", \"時間があったら、来てください\"."
+  "x": "\"た form + ら\" berarti 'kalau' atau 'ketika (setelah)': \"雨が降ったら、行きません\" (Kalau hujan, saya tidak pergi). Buat bentuk-た dulu, lalu tambah ら; kata sifat memakai bentuk lampau: \"安かったら買います\" (Kalau murah, saya beli). Hasilnya bisa berupa permintaan, harapan atau pendapat, dan berlaku untuk peristiwa hipotetis atau mendatang. Pelajar sering menambah たら pada bentuk kamus. Dengan 'ketika', tindakan pertama selesai sebelum yang kedua: \"駅に着いたら、電話してください\" (Kalau sudah sampai di stasiun, telepon saya). Bandingkan \"と\" dan \"ば\".",
+  "mw": [
+   "たら butuh bentuk-た lampau, jadi 降る menjadi \"降ったら\", bukan \"降るたら\".",
+   "Untuk kata sifat-い pakai bentuk lampau: 安い menjadi \"安かったら\", bukan \"安いたら\".",
+   "Kata kerja kedatangan juga memakai bentuk-た: 着く menjadi \"着いたら\", dan tindakan pertama harus selesai sebelum permintaan."
+  ],
+  "ow": {
+   "たり": "\"たり\" menyebut contoh tindakan, seperti 'melakukan ini dan itu', dan tidak bisa menghubungkan syarat dengan hasil, jadi gagal di semua kalimat ini.",
+   "ては": "\"ては\" biasanya menghubungkan hasil negatif atau berulang, dan tidak memberi makna sederhana 'ketika saya tiba' atau 'ketika kerja selesai'.",
+   "ので": "\"ので\" memberi alasan ('karena'), tetapi kalimat ini menyatakan syarat yang mungkin dengan もし, jadi bukan alasan yang dimaksud.",
+   "のに": "\"のに\" berarti 'padahal' dan menyatakan kontras atau penyesalan, yang bertabrakan dengan syarat sederhana 'kalau hujan' atau 'kalau murah'."
+  }
  },
  "to-conditional-basic": {
   "t": "と: jika (hasil alami)",
-  "x": "\"Dictionary form + と\" berarti 'bila X, Y selalu terjadi', untuk hasil yang alami atau otomatis: \"春になると、桜が咲きます\" (Bila musim semi tiba, sakura bermekaran). Hasilnya tidak boleh berupa permintaan atau perintah. Contoh: \"押すと開きます\", \"右へ曲がると駅があります\"."
+  "x": "\"Dictionary form + と\" berarti 'bila X, Y selalu terjadi', untuk hasil yang alami, otomatis atau kebiasaan: \"春になると、桜が咲きます\" (Bila musim semi tiba, sakura mekar). Ia juga dipakai untuk petunjuk arah: \"まっすぐ行くと、右に銀行があります\" (Kalau Anda lurus, ada bank di kanan). Hasilnya tidak boleh berupa permintaan, perintah atau harapan, jadi \"時間があると、手伝ってください\" salah; pakai \"たら\". Dibanding \"ば\" dan \"たら\", \"と\" paling otomatis. Contoh: \"押すと開きます\", \"雨が降ると、庭がぬれます\".",
+  "mw": [
+   "Permintaan seperti ください tidak bisa menjadi hasil と; beralihlah ke たら saat meminta seseorang melakukan sesuatu.",
+   "Jangan pakai と untuk usul seperti 買いましょう; と hasil alami butuh fakta biasa, dan kata sifat-い butuh たら atau ば di sana.",
+   "Pengandaian adalah bentuk kamus biasa plus と; ば adalah akhiran lain dan tidak bisa menggantikan akhiran kata kerja."
+  ],
+  "ow": {
+   "たら": "たら cocok untuk peristiwa sekali atau permintaan, tetapi kalimat ini menyatakan hasil otomatis yang selalu benar (musim, tombol, petunjuk arah), di mana と biasa adalah pola yang wajar.",
+   "ながら": "ながら berarti 'sambil melakukan' dua tindakan sekaligus oleh orang yang sama; ia tidak bisa menyatakan 'bila X, maka Y terjadi' seperti yang dibutuhkan kalimat ini.",
+   "ば": "ば adalah pengandaian sungguhan, tetapi menempel pada bentuk deret-e (行けば), dan kalimat ini memakai bentuk kamus biasa dengan と untuk hasil alami; ば akan mengubah maknanya."
+  }
  },
  "ba-conditional-basic": {
   "t": "ば: jika (syarat)",
-  "x": "\"ば\" adalah bentuk pengandaian yang menghubungkan syarat dengan hasil. Pada kata sifat-い: \"安ければ\" (kalau murah). Pada kata kerja, ubah bunyi う akhir menjadi bunyi え dan tambah ば: \"行けば\", \"食べれば\". Umum dalam saran dan frasa tetap seperti \"よければ\". Contoh: \"安ければ買います\", \"急げば間に合います\"."
+  "x": "\"ば\" menghubungkan syarat dengan hasil. Pada kata sifat-い, buang い terakhir dan tambah \"ければ\": \"安ければ、買います\" (Kalau murah, saya beli). Pada kata kerja, ubah bunyi u akhir menjadi bunyi e lalu tambah ば: \"急げば間に合います\" (Kalau bergegas, Anda akan sempat), \"あれば\", \"すれば\". Kata sifat \"いい\" menjadi \"よければ\": \"よければ、一緒に行きましょう\" (Kalau berkenan, mari pergi bersama). Kesalahan umum: \"安いければ\" atau \"急ぐば\". Pola ini khas untuk nasihat dan ungkapan tetap, berbeda dari \"たら\" yang lebih santai.",
+  "mw": [
+   "Akhiran kata sifat-い dibuang dan diganti: 安い menjadi 安ければ, bukan 安いければ.",
+   "Kata kerja memakai bentuk deret-e sebelum ば: 急ぐ menjadi 急げば, bukan 急ぐば.",
+   "いい tidak beraturan dalam pola ini dan menjadi よければ, jadi 天気がいいければ salah."
+  ],
+  "ow": {
+   "いければ": "いければ keliru mempertahankan い dari 安い; di kalimat pertama batang 安 harus langsung memakai ければ, jadi いければ tidak membentuk kata yang nyata.",
+   "いば": "いば sama sekali bukan akhiran pengandaian; kata sifat-い butuh ければ, jadi いば setelah 安 adalah bentuk karangan yang kadang ditulis pelajar.",
+   "くれば": "くれば adalah bentuk ば dari kata kerja 来る ('kalau seseorang datang'); itu bukan akhiran kata sifat, jadi tidak bisa mengikuti 安 di sini.",
+   "ても": "ても berarti 'meskipun', yang membalik logikanya; kalimat-kalimat ini menyatakan syarat biasa yang menghasilkan sesuatu, jadi ても memberi makna yang salah.",
+   "ので": "ので menyatakan alasan ('karena'), bukan syarat, dan tidak bisa menempel pada bentuk deret-e seperti 急げ atau よけれ; ia tidak berfungsi di kalimat-kalimat ini.",
+   "のに": "のに berarti 'padahal' atau 'meskipun', kontras yang tak terduga; kalimat-kalimat ini menyatakan syarat dan hasil yang wajar, jadi のに tidak cocok."
+  }
  },
  "potential-basic": {
   "t": "bentuk potensial: bisa melakukan",
-  "x": "Bentuk potensial menyatakan 'bisa melakukan'. Ichidan: ubah る menjadi \"られる\": \"食べられる\". Godan: ubah bunyi akhir ke deretan え dan tambah る: \"読む → 読める\", \"書く → 書ける\". Tak beraturan: する → できる, 来る → 来られる. Objek sering memakai が: \"漢字が読めます\". Contoh: \"泳げます\", \"話せます\"."
+  "x": "Bentuk potensial berarti 'bisa melakukan'. Ichidan: ubah る menjadi \"られる\": \"食べられる\" (bisa makan). Godan: ubah bunyi akhir ke deret-e lalu tambah る: \"読む → 読める\", \"書く → 書ける\". Tak beraturan: する → できる, 来る → 来られる. Objeknya biasanya memakai が: \"漢字が読めます\" (Saya bisa membaca kanji). Akhiran sopan mengikutinya: \"泳げます\" (bisa berenang), \"食べられません\" (tidak bisa makan). Kesalahan umum: menambah akhiran sopan pada bentuk kamus. Ia menyatakan kemampuan, bukan rencana atau ajakan.",
+  "mw": [
+   "Objek kata kerja potensial biasanya memakai が: tulis 漢字が読めます, bukan 漢字を読めます.",
+   "Buat kata kerja potensial dulu, lalu tambah akhiran sopan: 食べられません, jangan 食べるません.",
+   "Kata kerja godan berubah ke deret-e: 使う menjadi 使える, jadi 使うます bukan bentuk potensial yang sah."
+  ],
+  "ow": {
+   "です": "です mengikuti kata benda atau kata sifat, tetapi 読め, 泳げ dan 使え adalah batang kata kerja yang butuh ます atau ません, jadi です tidak bisa mengakhiri kalimat ini.",
+   "ました": "ました adalah lampau, tetapi kalimat ini menggambarkan kemampuan atau keadaan masa kini, seperti sekarang bisa membaca kanji, jadi akhiran lampau mengubah maknanya.",
+   "ましょう": "ましょう adalah ajakan atau usul ('mari...'); kalimat ini menyatakan apa yang bisa atau tidak bisa dilakukan seseorang, jadi tidak cocok dengan konteksnya.",
+   "ます": "ます bersifat afirmatif, tetapi kalimat seperti hidangan telur dan kacamata menggambarkan ketidakmampuan dan butuh ません; di sini ia akan membalik maknanya.",
+   "ません": "ません bersifat negatif, tetapi kalimat seperti membaca kanji setelah belajar atau mesin yang sudah diperbaiki menggambarkan kemampuan dan butuh ます; di sini maknanya salah."
+  }
  },
  "volitional-basic": {
   "t": "bentuk volisional: ayo, saya akan",
-  "x": "Bentuk volisional menyatakan 'ayo' atau 'saya akan': \"一緒に帰ろう\" (Ayo pulang bersama). Ichidan: ganti る dengan \"よう\": \"食べよう\". Godan: ubah bunyi akhir ke deretan お dan tambah う: \"行こう\", \"飲もう\". Tak beraturan: しよう, 来よう. Dengan \"と思う\" berarti 'saya berencana': \"行こうと思います\". Contoh: \"始めよう\", \"帰ろうと思います\"."
+  "x": "Bentuk volisional menyatakan 'mari' atau 'saya akan': \"一緒に帰ろう\" (Ayo pulang bersama). Kata kerja ichidan mengganti る dengan \"よう\": \"食べよう\", \"寝よう\". Kata kerja godan mengubah bunyi akhir ke deret-o dan menambah \"う\": \"行こう\", \"歩こう\", \"泳ごう\". Tak beraturan: \"しよう\", \"来よう\". Menambah \"と思う\" berarti 'saya sedang berpikir untuk melakukan': \"行こうと思っています\" (Saya berpikir untuk pergi). Kesalahan umum: mencampur kedua akhiran, seperti \"食べろう\" atau \"帰よう\". Ia santai; pakai \"ましょう\" agar sopan.",
+  "mw": [
+   "Kata kerja ichidan seperti 食べる memakai よう, bukan ろう; ろう milik kata kerja godan seperti 帰る.",
+   "Pola pikiran butuh akhiran volisional lengkap う sebelum と; membuangnya meninggalkan bentuk yang tak lengkap.",
+   "Godan 帰る berakhiran deret-ra, jadi menjadi 帰ろう; menempelkan よう adalah pola ichidan."
+  ],
+  "ow": {
+   "い": "Akhiran い tidak bisa mengikuti batang kata kerja untuk membentuk 'mari'; di kalimat ini volisional butuh う, ろう atau よう.",
+   "が": "Partikel が menandai subjek atau kontras; ia tidak bisa melengkapi 'mari' atau 'saya akan' di kalimat ini, dan と dibutuhkan sebelum 思っています.",
+   "ず": "ず adalah negatif sastra ('tanpa melakukan'), jadi akan berarti 'tidak pulang' atau 'tanpa tidur', bukan mengusulkan tindakan.",
+   "た": "た adalah lampau biasa, jadi 歩こた atau 歩いた berarti 'berjalan', bukan 'mari berjalan'; ajakan butuh volisional う.",
+   "った": "った adalah akhiran lampau untuk kata kerja seperti 帰る, tetapi kalimat ini mengajak orang bertindak sekarang, jadi lampau memberi makna yang salah.",
+   "て": "て menghubungkan klausa atau membuat permintaan; 帰って sendiri akan menggantung, padahal kalimat butuh volisional penutup ろう.",
+   "ない": "ない membuat negatif, jadi 帰らない berarti 'kita tidak akan pulang', kebalikan dari ajakan 'mari pulang bersama'.",
+   "に": "に adalah partikel arah atau tujuan; ia tidak bisa mengikuti batang kata kerja untuk membentuk 'mari' pada 寝 atau 泳ご, jadi tidak cocok.",
+   "ます": "ます menempel pada batang (歩きます), bukan 歩こ; 歩こます bukan kata, ajakan sopannya adalah ましょう.",
+   "よう": "よう benar untuk kata kerja ichidan (食べよう, 寝よう), tetapi 帰 dan 泳ご adalah godan, di mana bentuknya harus berakhir ろう atau う.",
+   "ろう": "ろう cocok untuk godan 帰る, tetapi 食べ dan 寝 adalah kata kerja ichidan yang memakai よう; 食べろう adalah bentuk salah, bukan volisional.",
+   "を": "Partikel objek を tidak bisa menempel pada bentuk kata kerja untuk menyatakan 'mari' atau 'saya akan'; sebelum 思っています dibutuhkan と kutipan."
+  }
  },
  "you-ni-naru": {
   "t": "ようになる: menjadi bisa",
-  "x": "\"Dictionary or potential form + ようになる\" menyatakan sesuatu berangsur menjadi mungkin atau menjadi kebiasaan: \"日本語が話せるようになりました\" (Saya sudah jadi bisa berbicara bahasa Jepang). Negatifnya \"なくなる\". Contoh: \"泳げるようになった\", \"毎朝走るようになりました\"."
+  "x": "\"Dictionary or potential form + ようになる\" menyatakan keadaan berubah perlahan sehingga sesuatu menjadi mungkin atau menjadi kebiasaan: \"日本語が話せるようになりました\" (Saya sudah bisa berbicara bahasa Jepang). Dengan kata kerja biasa artinya 'mulai melakukan': \"野菜を食べるようになりました\" (Saya mulai makan sayur). Negatifnya \"なくなる\": \"食べなくなった\" (Saya berhenti makan). Ia selalu menggambarkan perubahan, jadi tidak bisa dipakai untuk keadaan yang tak pernah berubah. Jangan bingung dengan \"ようにする\", yang berarti 'berusaha memastikan'.",
+  "mw": [
+   "ことが tidak bisa berada sebelum なる di sini; pola perubahan butuh ようになる yang tetap, jadi 話せることがなりました tidak gramatikal.",
+   "ために menyatakan tujuan atau sebab, jadi 泳げるために tidak berarti 'menjadi bisa'; perubahan butuh ように plus に sebelum なる.",
+   "ほど berarti 'sampai sejauh', jadi 食べるほどなりました tidak lengkap; perubahan kebiasaan butuh ようになる."
+  ],
+  "ow": {
+   "ことが": "ことが menominalkan kata kerja sebagai subjek ('bisa ... adalah'), jadi ia tidak menyatakan bahwa kemampuan atau kebiasaan berubah seiring waktu di kalimat ini.",
+   "ために": "ために menyatakan tujuan atau alasan ('agar'), jadi ia tidak berarti 'sudah bisa berbicara, berenang atau makan' di kalimat perubahan ini.",
+   "ばかりに": "ばかりに berarti 'hanya karena' dan memperkenalkan hasil yang malang, yang bertabrakan dengan laporan gembira tentang kemajuan atau kebiasaan baru ini.",
+   "ほど": "ほど menandai tingkat atau batas ('sebanyak'), jadi ia tidak menyatakan bahwa pembicara sudah bisa naik sepeda atau makan ikan.",
+   "まで": "まで berarti 'sampai' atau 'bahkan', jadi tidak bisa menyatakan perubahan kemampuan yang bertahap, seperti 食べるまでなりました yang tak masuk akal."
+  }
  },
  "counter-more": {
   "t": "〜回・〜冊・〜台・〜杯",
-  "x": "Penggolong lain: \"回\" (kali), \"冊\" (buku, buku tulis), \"台\" (mesin, mobil), \"杯\" (cangkir, gelas minuman). Beberapa berubah bunyi: 一回 いっかい, 一冊 いっさつ, 一杯 いっぱい, 三杯 さんばい. \"一日に三回薬を飲みます\" (Saya minum obat tiga kali sehari). Contoh: \"本を二冊\", \"車が三台\"."
+  "x": "Penggolong lainnya: \"回\" (kali), \"冊\" (buku, buku tulis), \"台\" (mesin, mobil), \"杯\" (cangkir, gelas minuman). Beberapa berubah bunyi: \"一回\" いっかい, \"一冊\" いっさつ, \"一杯\" いっぱい, \"三杯\" さんばい. \"一日に三回薬を飲みます\" (Saya minum obat tiga kali sehari). Taruh angka dan penggolong setelah kata benda dan partikel: \"本を二冊\", \"車が三台\". Kesalahan khas: memilih penggolong karena kebiasaan, bukan menurut bendanya: buku \"冊\", mesin \"台\", minuman \"杯\", peristiwa \"回\".",
+  "mw": [
+   "台 untuk mesin dan kendaraan, bukan buku; buku dan buku tulis memakai 冊, jadi 本が二台 salah.",
+   "Mengunjungi Kyoto adalah peristiwa yang dihitung dengan kali, jadi butuh 回; 冊 menghitung jilid buku, bukan kesempatan.",
+   "杯 menghitung cangkir dan gelas minuman; mobil adalah mesin dan memakai 台, jadi 車が五杯 salah."
+  ],
+  "ow": {
+   "冊": "冊 menghitung buku dan buku tulis, tetapi di kalimat-kalimat ini bendanya adalah kesempatan, kendaraan atau minuman, jadi tidak cocok.",
+   "台": "台 menghitung mesin dan kendaraan. Ia cocok untuk 車 di tempat parkir, tetapi di sini akan keliru menghitung kali, buku atau cangkir.",
+   "回": "回 menghitung seberapa sering sesuatu terjadi. Ia cocok untuk memeriksa surel dan kunjungan, tetapi tidak untuk buku, mobil atau gelas air dan teh.",
+   "杯": "杯 menghitung cangkir dan gelas minuman. Ia cocok untuk air dan teh, tetapi terdengar aneh untuk kali, buku atau mobil di kalimat ini.",
+   "足": "足 menghitung pasang sepatu atau kaus kaki, jadi tidak bisa menghitung kali, buku, mobil atau cangkir; tak satu pun kalimat ini tentang alas kaki."
+  }
  },
  "duration-kan": {
   "t": "〜時間・〜日・〜週間",
