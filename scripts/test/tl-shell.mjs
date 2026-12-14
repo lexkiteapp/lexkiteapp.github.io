@@ -17,7 +17,8 @@ ok(['es', 'fr'].every(tl => L15.every(l => cnt(`web/cpack/${tl}/dy-${l}.js`) ===
 ok(L15.every(l => cnt(`web/packs/tl/pt/drill/dy-${l}.js`) === DAY_UI.length), `dy-*.js pt: đúng ${DAY_UI.length} nhãn`);
 ok(L15.every(l => cnt(`web/packs/tl/ko/drill/dy-${l}.js`) === DAY_UI.length + SHELL_UI.length), `dy-*.js ko: ${DAY_UI.length + SHELL_UI.length} nhãn (có khung bài)`);
 const { pts, files } = build('ko'), P = buildPath(pts, [], TLP.ko);
-ok(Object.entries(files).every(([f, s]) => fs.existsSync('web/packs/tl/ko/drill/' + f) && fs.readFileSync('web/packs/tl/ko/drill/' + f, 'utf8') === s) && !Object.keys(files).some(f => f.startsWith('@packs/')), 'gói web/packs/tl/ko/drill khớp nguồn (dy, dr, đề TOPIK); wd/cd chưa vào (A1)');
+const koDest = f => f.startsWith('@packs/') ? 'web/packs/ko/' + f.slice(7) : 'web/packs/tl/ko/drill/' + f;
+ok(Object.entries(files).every(([f, s]) => fs.existsSync(koDest(f)) && fs.readFileSync(koDest(f), 'utf8') === s) && Object.keys(files).some(f => f.startsWith('@packs/')) && Object.keys(files).some(f => /^gx-/.test(f)), 'gói web/packs/tl/ko/drill + web/packs/ko khớp nguồn (dy, dr, gx, đề TOPIK, wd/cd)');
 ok(P.days.length === pts.length && P.plan.t.length === 1 && P.plan.t[0][0] === '', `ko: ${P.days.length} ngày = ${pts.length} điểm ngữ pháp, chưa có phát âm → bỏ bước p`);
 
 // (b) jsdom
