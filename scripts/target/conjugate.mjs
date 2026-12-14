@@ -180,6 +180,7 @@ export function conjugate(input) {
   o.subjFut = ['re', 'res', 're', 'remos', 'ren'].map((e, i) => (i === 3 ? accLastVowel(ss) : ss) + e); // chỉ để nhận diện (văn luật, thành ngữ)
   o.ger = R.ger || (cls === 'ar' ? s + 'ando' : (vowelStem || uir) ? (small ? sm : s) + 'yendo' : soft ? (small ? sm : s) + 'endo' : (small ? sm : s) + 'iendo');
   o.part = R.part || (cls === 'ar' ? s + 'ado' : vowelStem ? s + 'ído' : s + 'ido');
+  o.pret = o.pret.map(f => f.replace(/^([^aeiouáéíóúü]+)uí$/, '$1ui')); // RAE 2010: ui/iu là một âm tiết chính tả → đơn âm tiết không dấu (huí→hui, fluí→flui)
   o.imp = { tu: R.impTu || o.pres[2], usted: o.subj[2], nos: R.impNos || o.subj[3], ustedes: o.subj[4] };
   o.impNeg = { tu: o.subj[1], usted: o.subj[2], nos: o.subj[3], ustedes: o.subj[4] };
   return o;
