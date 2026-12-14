@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Nạp ảnh nghĩa từ do CHỦ gửi (ChatGPT, gói vimgpack: PNG đặt tên theo `n` trong part-N.json) – cùng khung nén với scene_final.py, KHÔNG R2.
+"""Nạp ảnh nghĩa từ do CHỦ gửi (ChatGPT gói vimgpack: PNG tên theo `n`; Muse gói muse-pack.mjs: tên `<từ>__<loại>.png`, `n` = tên không đuôi) trong part-N.json – cùng khung nén với scene_final.py, KHÔNG R2.
   python3 scripts/vocab-img/owner_import.py stage --src <thư mục PNG> --pack <thư mục vimgpack> --out m [--drop 062,113]
       → m/final/<h>.webp|.avif (nền kem → alpha, ≤ 6 KB), m/entries.json {khoá: {h, n, ...}}, m/stage/vimg/ (cho scripts/media/push.mjs --kind img)
   python3 scripts/vocab-img/owner_import.py index --out m
@@ -42,8 +42,8 @@ def stage(a):
     for n, e in sorted(M.items()):
         if n in done: continue
         if n in drop: bad[n] = 'bỏ (soát tay)'; continue
-        p = os.path.join(a.src, n + '.png')
-        if not os.path.exists(p): bad[n] = 'thiếu tệp'; continue
+        p = next((q for q in (os.path.join(a.src, n + x) for x in ('.png', '.jpg', '.jpeg', '.webp')) if os.path.exists(q)), None)
+        if not p: bad[n] = 'thiếu tệp'; continue
         im = Image.open(p)
         if im.width != im.height or im.width < 384: bad[n] = f'khung {im.size}'; continue
         k, alpha = SF.keyed(im.convert('RGB'))
