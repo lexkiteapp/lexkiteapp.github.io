@@ -31,19 +31,19 @@ os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', ex
 for it in json.load(open(a.plan)):
     src = os.path.join(a.__dict__['in'], it['file'])
     if not os.path.exists(src): print('thiếu', it['file']); continue
-    ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(it['text']); t = normalize(txt); alt = re.sub(r'(?<=[A-Za-z])-(?=[A-Za-z])', '', it['text']).lower() if re.fullmatch(r"[A-Za-z]+(?:-[A-Za-z]+)+", it['text'].strip()) else None   # chữ ghi theo âm tiết (BI-cy-cle): người thu đọc TỪ → so với từ ghép lại (bicycle)
+    ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(it['text']); t = normalize(txt)
     try:
         raw16 = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', src, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-']), np.float32); snr = noise_snr(raw16)   # nền đo trên bản GỐC (chưa cắt lặng)
         if snr is not None and snr < SNR_MIN: raise ValueError(f'nhiễu nền SNR {snr:.0f} dB')
         pcm = load(src)
         if not len(pcm): raise ValueError('im lặng sau khi cắt')
         if not encode(pcm, dst): raise ValueError('độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP')
-        x = pcm16(dst); heard = hear(dst); why = gate(t, heard, 5.0, x, orig=alt or txt, human=True)
-        wer = min(_wer(r_, heard)[0] for r_ in (t, alt or txt))
+        x = pcm16(dst); heard = hear(dst); why = gate(t, heard, 5.0, x, orig=txt, human=True)
+        wer = min(_wer(r_, heard)[0] for r_ in (t, txt))
         if why.startswith('WER'):
             if spelled(heard): rep['rerecord'].append(dict(file=it['file'], text=it['text'], heard=heard, why='đánh vần thay vì đọc từ'))
             else:
-                h2 = hear2(dst); w2 = min(_wer(r_, h2)[0] for r_ in (t, alt or txt)); why2 = gate(t, h2, 5.0, x, orig=alt or txt, human=True)
+                h2 = hear2(dst); w2 = min(_wer(r_, h2)[0] for r_ in (t, txt)); why2 = gate(t, h2, 5.0, x, orig=txt, human=True)
                 if not why2: rep['asr2'].append(dict(file=it['file'], text=it['text'], heard1=heard, heard2=h2, wer1=round(wer, 3), wer2=round(w2, 3))); why, wer = '', w2
                 else: rep['rerecord'].append(dict(file=it['file'], text=it['text'], heard=heard, heard2=h2, why='ASR thứ hai cũng không khớp: ' + why2))
         elif why: rep['other'].append(dict(file=it['file'], text=it['text'], why=why))
