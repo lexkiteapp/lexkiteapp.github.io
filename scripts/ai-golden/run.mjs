@@ -39,6 +39,7 @@ async function keyed(ring, f, name = '') {
   return null;
 }
 const T = ms => AbortSignal.timeout(Math.min(ms, 60e3));
+const MODEL_MS_CHAIN = +(env.AI_GOLDEN_MODEL_MS_CHAIN || 16 * 60e3); // model TRONG chuỗi phải đo đủ (14/12: Mistral 24B bị cắt giờ → '⏸ không gọi được' → cổng không gác) → trần riêng, dài hơn
 const MODEL_MS = +(env.AI_GOLDEN_MODEL_MS || 8 * 60e3); // trần thời gian mỗi model – ca chưa chạy kịp = bỏ qua (không tính), > 30 % bỏ qua → model 'không gọi được'
 const call = {
   async gem(model, q) { const r = await keyed(GEM, key => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', signal: T(90e3), headers: { 'x-goog-api-key': key, 'Content-Type': 'application/json' }, body: JSON.stringify(withSeed(gemBody(model, q.sys, q.prompt, q.temp, q.rp), 'gem')) }), 'gem');
@@ -57,6 +58,7 @@ async function listModels() {
     for (let t = 0; t < 3 && !ids.length; t++) { const k = GEM.peek(t); if (!k) break; const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { headers: { 'x-goog-api-key': k.key } }).catch(() => null); if (r && r.ok) ids = ((await r.json()).models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent')).map(m => m.name); }
     const g = pickGemini(ids); console.log(`· Gemini: ${ids.length} model, Flash mới nhất ${JSON.stringify(g)}`); if (g[0]) M.push({ route: 'gem', model: g[0], chain: true }); }
   if (ONLY.has('wai') && CF.length) { M.push({ route: 'wai', model: WAI_MODEL, chain: WEAK_OK }); for (const m of WAI_CANDIDATES) M.push({ route: 'wai', model: m, chain: WAI_OK.includes(m) }); } // ứng viên chưa vào WAI_OK chỉ báo điểm
+  const only = String(arg('model', '')).split(',').map(x => x.trim().toLowerCase()).filter(Boolean); if (only.length) return M.filter(m => only.some(x => m.model.toLowerCase().includes(x))); // --model a,b: chỉ đo model có tên chứa chuỗi (không dùng regex – CodeQL js/regex-injection) (lặp nhanh khi tinh chỉnh một model; vẫn kiểm giám khảo bằng câu mồi)
   return M.sort((a, b) => 'gem wai'.indexOf(a.route) - 'gem wai'.indexOf(b.route));
 }
 const pmap = async (xs, n, f) => { const out = new Array(xs.length); let i = 0; await Promise.all(Array.from({ length: Math.min(n, xs.length) }, async () => { while (i < xs.length) { const k = i++; out[k] = await f(xs[k], k); } })); return out; };
@@ -65,7 +67,7 @@ let gemJudge = null;
 let judgeFams = null; // judgeFams: chỉ họ giám khảo đã qua MỌI câu mồi mới được chấm
 const JUDGES = () => [['gem', gemJudge, 'gemini'], ['cf', '@cf/meta/llama-3.3-70b-instruct-fp8-fast', 'llama'],
   // 14/12: Groq khoá + Gemini 429 → chỉ còn Llama → giám khảo < 2 họ → golden đỏ oan. Họ Mistral/Gemma chạy trên Workers AI (CF_POOL, độc lập Gemini); mỗi họ vẫn phải qua MỌI câu mồi mới được chấm (judgeFams) nên họ yếu tự bị loại.
-  ['cf', '@cf/mistralai/mistral-small-3.1-24b-instruct', 'mistral'], ['cf', '@cf/google/gemma-3-12b-it', 'gemma']].filter(j => j[1]);
+  ['cf', '@cf/mistralai/mistral-small-3.1-24b-instruct', 'mistral']].filter(j => j[1]);
 const famOf = m => /gemini/.test(m) ? 'gemini' : /llama/.test(m) ? 'llama' : /mistral/.test(m) ? 'mistral' : /gemma/.test(m) ? 'gemma' : 'other';
 async function judge(cand, x, only = null) {
   const q = { sys: JUDGE_SYS, prompt: judgePrompt(x), temp: 0, rp: false };
@@ -93,7 +95,7 @@ const report = { at: new Date().toISOString(), gate: GATE, judge: { ok: judgeOk,
 async function callOnce(m, req, ok) { let r = await call[m.route](m.model, req); const first = ok(r.out); if (!first && !/no-key|no-account|^0 |^5\d\d/.test(r.err || '')) { seed++; r = await call[m.route](m.model, req); } return { r, first }; }
 const okIelts = o => !!o && Number.isFinite(+o.overall) && Array.isArray(o.criteria) && o.criteria.length >= 3 && Array.isArray(o.errors), okRp = o => !!o && typeof o.reply === 'string';
 async function runPass(m) {
-  const t0 = Date.now(), par = m.route === 'gem' ? 3 : 4, late = () => Date.now() - t0 > MODEL_MS, tag = `${m.route} ${m.model}`;
+  const t0 = Date.now(), par = m.route === 'gem' ? 3 : 4, late = () => Date.now() - t0 > (m.chain ? MODEL_MS_CHAIN : MODEL_MS), tag = `${m.route} ${m.model}`;
   // ca không gọi được (hết khóa/hết giờ) = bỏ qua, không tính là sai; ca gọi được mà trả sai khuôn vẫn tính
   const ielts = (await pmap(IE, par, async c => { if (late()) return null; const { r, first } = await callOnce(m, ieltsReq(c), okIelts); if (!r.out && /no-key|no-account|^0 |^5\d\d/.test(r.err || '')) { console.log(`    · ${tag} ielts ${c.id}: bỏ qua (${r.err})`); return null; }
     const s = { ...scoreIelts(c, r.out), got: ((r.out && r.out.errors) || []).slice(0, 12).map(e => [e && e.quote, e && e.fix]) }; console.log(`    ${tag} ielts ${c.id}: ${s.valid ? `band ${s.band} (${s.want}) · bắt ${s.found}/${s.total}` : 'sai khuôn ' + (r.err || '')} · ${Math.round((Date.now() - t0) / 1000)}s`); return { ...s, langCase: true, firstOk: first, err: r.err || null }; })).filter(Boolean);

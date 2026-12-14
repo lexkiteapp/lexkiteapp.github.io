@@ -18,11 +18,11 @@ import { claims, limit } from './sync.js';
 import { once } from './_schema.js';
 
 const DAY = 86400e3;
-// [mỗi phút, mỗi ngày] · ipx = trần theo IP = ipx × mức cao nhất của các bậc · providers = cầu dao cần đọc · cost = đơn vị tính cho provider 'ai' (neuron/lượt)
+// [mỗi phút, mỗi ngày] · ipx = trần theo IP = ipx × mức cao nhất của các bậc · providers = cầu dao cần đọc · cost = đơn vị tính cho provider 'ai' (neuron/lượt; 14/12: Mistral Small 3.1 24B ≈ 32k neuron/triệu token vào + 50k/triệu ra → chấm ≈ 120, lượt thoại ≈ 25)
 export const DEFAULTS = {
-  ai:        { anon: [5, 10],    free: [5, 30],    ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 50 }, // chấm Writing/Speaking
-  chat:      { anon: [10, 20],   free: [20, 60],   ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 8 },  // Roleplay for Work (lượt thoại)
-  import:    { anon: [0, 0],     free: [20, 120],  ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 40 }, // Nhập tài liệu: AI điền nghĩa (cần đăng nhập; đếm THEO TỪ, ≤ 20 từ/lời gọi) – docs/specs/import-to-deck.md
+  ai:        { anon: [5, 10],    free: [5, 30],    ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 120 }, // chấm Writing/Speaking
+  chat:      { anon: [10, 20],   free: [20, 60],   ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 25 },  // Roleplay for Work (lượt thoại)
+  import:    { anon: [0, 0],     free: [20, 120],  ipx: 3,  store: 'd1',   providers: ['ai', 'gemini'], cost: 100 }, // Nhập tài liệu: AI điền nghĩa (cần đăng nhập; đếm THEO TỪ, ≤ 20 từ/lời gọi) – docs/specs/import-to-deck.md
   readable:  { anon: [3, 20],    free: [6, 60],    ipx: 3,  store: 'edge' },                                        // /api/readable: đọc bài từ liên kết (Nhập tài liệu)
   handoff:   { anon: [3, 10],    free: [3, 10],    ipx: 3,  store: 'd1' },                                          // chuyển máy bằng QR (lượt tạo mã)
   contact:   { anon: [2, 5],     free: [2, 5],     ipx: 2,  store: 'd1',   providers: ['mail'] },                   // form liên hệ → thư
