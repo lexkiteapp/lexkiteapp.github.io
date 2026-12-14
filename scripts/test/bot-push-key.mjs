@@ -49,7 +49,7 @@ export function scanPrBranch(f, s) {
 }
 // đẩy vào kho KHÁC (media/footage/shorts) hoặc chạy tay trên máy → không thuộc ruleset main
 const EXTERNAL = new Set(['scripts/media/push.mjs', 'scripts/ops/gitlab-mirror.mjs' /* đẩy gương GitLab private (docs/BACKUP.md) */, 'scripts/native/pull-baselines.mjs' /* đẩy kho lexkite-native-snapshots */, 'scripts/media/offrepo.mjs' /* đẩy bộ cinema-bg/stitch-v3 sang lexkite-native-snapshots (infra/offrepo.lock.json) */, 'scripts/lib/media-store.mjs', 'scripts/blog-media.mjs', 'scripts/video/library.mjs',
-  'scripts/video/bank3d/upload.sh', 'scripts/cine/shorts_migrate.py', 'scripts/mergecheck.sh' /* người chạy, gộp nhánh cục bộ */, 'scripts/deploy-github.sh' /* cũ */]);
+  'scripts/video/bank3d/upload.sh', 'scripts/cine/shorts_migrate.py', 'scripts/mergecheck.sh' /* người chạy, gộp nhánh cục bộ */, 'scripts/muse/send.sh' /* người chạy tay: đẩy nhánh trung chuyển muse-in/* (không phải main) */, 'scripts/deploy-github.sh' /* cũ */]);
 
 const isComment = l => /^\s*#/.test(l);
 const STEP = /^\s*- (?:name|uses|run|id|if|env|with|shell|timeout-minutes|continue-on-error|working-directory)\b/;
