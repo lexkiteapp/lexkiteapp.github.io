@@ -5,6 +5,8 @@ import { createPool } from '../lib/ai-pool.mjs';
 import { starts } from './jobs-check.mjs';
 import { classify, verdict, shouldOpen } from '../ci/ai-canary.mjs';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
+// push: … branches-ignore: [main…] (quét từng dòng, không regex nhiều tầng)
+const pushIgnoresMain = y => { const L = y.split('\n'), i = L.findIndex(l => /^  push:\s*$/.test(l)); if (i < 0) return false; for (let k = i + 1; k < L.length && /^\s/.test(L[k]); k++) if (/^\s+branches-ignore:\s*\[?\s*main/.test(L[k])) return true; return false; };
 const reg = JSON.parse(fs.readFileSync('infra/jobs.json', 'utf8'));
 
 // ---- 1) trần ngày: việc nền cộng lại ≤ 60 %
@@ -62,7 +64,7 @@ ok(/size-budget\.mjs > sb\.log/.test(cf) && /\{"include":\[\],"parallel":1\}/.te
 // ---- 6) workflow dùng kho khoá AI trên push nhánh ≠ main phải có cổng phạm vi (merge main vào nhánh làm `paths` khớp oan → PR nào cũng đốt quota – 23/11 say-native #1945/#1953)
 for (const f of fs.readdirSync('.github/workflows').filter(f => f.endsWith('.yml'))) {
   const y = fs.readFileSync(path.join('.github/workflows', f), 'utf8');
-  if (!/GEMINI_POOL/.test(y) || !/^  push:\s*\n(?:\s+.*\n)*?\s+branches-ignore:\s*\[?\s*main/m.test(y)) continue;
+  if (!/GEMINI_POOL/.test(y) || !pushIgnoresMain(y)) continue;
   ok(/needs:\s*scope/.test(y) && /merge-base/.test(y) && /needs\.scope\.outputs\.run\s*==\s*'1'/.test(y), `${f}: dùng kho khoá AI trên push nhánh ≠ main → phải có job \`scope\` (đổi file của nó so với merge-base với main) – không thì mọi PR đốt quota`);
 }
 { const sn = fs.readFileSync('.github/workflows/say-native.yml', 'utf8');
