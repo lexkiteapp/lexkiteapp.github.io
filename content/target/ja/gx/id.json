@@ -50,7 +50,6 @@
    "を": "を hanya menandai objek; ia tidak menambahkan arti 'juga'.",
    "に": "に menandai waktu atau tempat; artinya bukan 'juga'.",
    "で": "で menandai tempat atau sarana, bukan 'juga'.",
-   "が": "が menandai subjek dan tidak menambahkan arti 'juga'.",
    "へ": "へ menandai arah; artinya bukan 'juga'."
   }
  },
@@ -69,8 +68,7 @@
    "を": "を menandai objek kata kerja tindakan; subjek, atau objek dari 好き, 上手, atau 怖い, memakai が.",
    "に": "に menandai waktu atau tujuan, bukan subjek atau objek perasaan.",
    "で": "で menandai tempat atau sarana tindakan, bukan subjek.",
-   "へ": "へ menandai arah gerakan, bukan subjek.",
-   "と": "と berarti 'dan' atau 'dengan'; ia tidak bisa menandai subjek."
+   "へ": "へ menandai arah gerakan, bukan subjek."
   }
  },
  "wo-object": {
@@ -115,7 +113,6 @@
   "ow": {
    "を": "を menandai objek kata kerja; tempat terjadinya tindakan memakai で.",
    "が": "が menandai subjek; tempat tindakan ditandai dengan で.",
-   "は": "は menjadikan tempat sebagai topik dan kehilangan arti 'di'; di sini perlu で.",
    "へ": "へ menandai arah gerakan; makan, bermain, atau membeli terjadi di suatu tempat, dengan で."
   }
  },
@@ -160,7 +157,8 @@
    "します": "します berarti 'melakukan'; ia tidak menyatakan bahwa sesuatu ada di sana.",
    "います": "います untuk manusia dan hewan; benda seperti buku memakai あります.",
    "きます": "きます berarti 'datang'; ia tidak menyatakan keberadaan.",
-   "ききます": "ききます berarti 'mendengar' atau 'bertanya'; ia tidak menyatakan keberadaan."
+   "ききます": "ききます berarti 'mendengar' atau 'bertanya'; ia tidak menyatakan keberadaan.",
+   "できます": "できます berarti 'dapat melakukan'; ia tidak menyatakan keberadaan."
   }
  },
  "location-ni-aru": {
