@@ -662,3 +662,4 @@ node scripts/lint-gate/run.mjs --self
 node scripts/test/page-undeclared.mjs
 node scripts/test/tree-growth.mjs
 node scripts/test/ext-app-untracked.mjs
+node scripts/test/muse-lines.mjs

@@ -610,7 +610,8 @@
     if (el) { el.classList.remove('nod', 'shake'); requestAnimationFrame(() => el.classList.add(ok ? 'nod' : 'shake')); } // khởi động lại animation ở khung kế, không ép layout ngay trong lượt chạm
     if (pop) { pop.textContent = ok ? (combo >= 3 ? '🔥' : '✓') : '↺'; pop.classList.remove('on'); requestAnimationFrame(() => pop.classList.add('on')); } // ký hiệu, KHÔNG emoji nhân vật (luật: chỉ Ama/Carlos bank v2)
     const lines = ok ? OK_LINES : NO_LINES;
-    if (L.teacher) L.teacher.say(lines[(L.sess.n + (combo || 0)) % lines.length], { rate: 1, voice: VOICE(L.who) });
+    const mt = window.KVoice && KVoice.teacherLine ? KVoice.teacherLine(ok ? 'praise' : 'fix', L.who, L.sess.n + (combo || 0)) : null; // lời Muse (đã có bản thu) → ưu tiên; chưa có → lời cũ
+    if (L.teacher) L.teacher.say(mt ? mt.text : lines[(L.sess.n + (combo || 0)) % lines.length], { rate: 1, voice: VOICE(L.who) });
     const b = $('.lsn-bar'); if (b && ok) { b.classList.remove('glow'); requestAnimationFrame(() => b.classList.add('glow')); }
   }
 
