@@ -39,6 +39,7 @@
     city2: ['cpack/stories/city-s02.js'],
     city3: ['cpack/stories/city-s03.js'],
     city4: ['cpack/stories/city-s04.js'],
+    city5: ['cpack/stories/city-s05.js'],
     city6: ['cpack/stories/city-s06.js'],
     city7: ['cpack/stories/city-s07.js'],
     city8: ['cpack/stories/city-s08.js'],

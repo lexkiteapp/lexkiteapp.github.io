@@ -1,0 +1,557 @@
+{
+ "id": "city-s05-e08",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 8,
+ "level": "A2",
+ "title": "The Blue Umbrella",
+ "summary": "At a repair shop, Victor explains what the mysterious card is for.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-cf6f061e",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "James": "carlos",
+  "Victor": "carlos",
+  "Emma": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Wrong Wallet",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Victor, where did you find that wallet?",
+     "img": "c1-p01-2b120ca0",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Come inside before your umbrella blows away.",
+     "img": "c1-p02-1b425464",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Does that wallet belong to me?",
+     "img": "c1-p03-41fcf496",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "This wallet is mine, I'm afraid.",
+     "img": "c1-p04-561546ea",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "At least we know who these things belong to.",
+     "img": "c1-p05-6b4671c3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We followed a blue umbrella picture here.",
+     "img": "c1-p06-47195ffb",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "That's the symbol of my repair shop.",
+     "img": "c1-p07-3ccf1a92",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Do you repair every umbrella yourself?",
+     "img": "c1-p08-92a6fa9b",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Usually, but this one has a difficult spring.",
+     "img": "c1-p09-f6456dec",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Does it belong to the market owner?",
+     "img": "c1-p10-507d55a2",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "No, the owner is an airport shuttle driver.",
+     "img": "c1-p11-e00ebed8",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "An airport shuttle? That's where we started!",
+     "img": "c1-p12-fe7e6d2b",
+     "h": 720
+    }
+   ],
+   "words": [
+    "wallet",
+    "umbrella",
+    "belong",
+    "repair",
+    "owner",
+    "shuttle",
+    "driver"
+   ],
+   "quiz": [
+    {
+     "q": "Whose wallet is Victor holding?",
+     "options": [
+      "Victor’s",
+      "Emma’s",
+      "James’s"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Victor’s\"."
+    },
+    {
+     "q": "What does Victor repair?",
+     "options": [
+      "Phones",
+      "Umbrellas",
+      "Shoes"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Umbrellas\"."
+    },
+    {
+     "q": "Who owns the blue umbrella?",
+     "options": [
+      "Emma",
+      "Leo",
+      "A shuttle driver"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"No, the owner is an airport shuttle driver.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What vehicle is pictured on the card?"
+   },
+   "say": {
+    "q": "Ask whether a wallet belongs to you.",
+    "a": [
+     "Does this wallet belong to me?",
+     "Is this my wallet?"
+    ]
+   }
+  },
+  {
+   "title": "A Picture from the Shuttle",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "The driver brought this umbrella here yesterday.",
+     "img": "c2-p01-4de00799",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did the driver find anything on the shuttle?",
+     "img": "c2-p02-ecadf0ee",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, something fell under a passenger seat.",
+     "img": "c2-p03-4a787afb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Was it a wallet with a front pocket?",
+     "img": "c2-p04-650758e7",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "He showed me a photo before leaving.",
+     "img": "c2-p05-f087cb11",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I see the photo, please?",
+     "img": "c2-p06-c19879bc",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Here it is, beside the driver's keys.",
+     "img": "c2-p07-a971583f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That little flower is on my wallet!",
+     "img": "c2-p08-e4be61bb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Yes, the flower is on the front pocket.",
+     "img": "c2-p09-26b9c5ae",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The driver took it to the lost property office.",
+     "img": "c2-p10-0fe154c1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we collect it today?",
+     "img": "c2-p11-86455272",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Not without proof that you are the owner.",
+     "img": "c2-p12-93b6af76",
+     "h": 720
+    }
+   ],
+   "words": [
+    "umbrella",
+    "driver",
+    "shuttle",
+    "wallet",
+    "pocket",
+    "office",
+    "collect",
+    "owner",
+    "proof",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "Where was the wallet found?",
+     "options": [
+      "In a hotel",
+      "Under a shuttle seat",
+      "At a market"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Under a shuttle seat\"."
+    },
+    {
+     "q": "What is on the wallet pocket?",
+     "options": [
+      "A flower",
+      "A star",
+      "A bus"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"That little flower is on my wallet!\""
+    },
+    {
+     "q": "Where is the wallet now?",
+     "options": [
+      "At the shop",
+      "On the shuttle",
+      "At lost property"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"The driver took it to the lost property office.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What shape is stitched on the wallet pocket?"
+   },
+   "say": {
+    "q": "Ask to see a photo.",
+    "a": [
+     "Can I see the photo, please?",
+     "Could I see the photo?"
+    ]
+   }
+  },
+  {
+   "title": "Proof of Ownership",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "What proof does the office need?",
+     "img": "c3-p01-dd214eaa",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Describe something inside the wallet that only you know.",
+     "img": "c3-p02-30f5b3b0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What did you keep in the little pocket?",
+     "img": "c3-p03-9c1e07cc",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "A tiny photo of my childhood dog.",
+     "img": "c3-p04-173f1b26",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "That might help prove you are the owner.",
+     "img": "c3-p05-7804ae29",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I also have proof of my identity.",
+     "img": "c3-p06-208cf8a5",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can we call the office before we leave?",
+     "img": "c3-p07-754b0bbe",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, use this number from the shuttle card.",
+     "img": "c3-p08-68530b84",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Hello, we'd like to collect a lost wallet.",
+     "img": "c3-p09-eb1f9cc7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Tell them about the flower and the photo.",
+     "img": "c3-p10-df63f46d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "They can check our proof tomorrow morning.",
+     "img": "c3-p11-098d751f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Tomorrow? Our flight is getting close!",
+     "img": "c3-p12-cc5d18d4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "proof",
+    "office",
+    "wallet",
+    "pocket",
+    "owner",
+    "shuttle",
+    "collect",
+    "tomorrow"
+   ],
+   "quiz": [
+    {
+     "q": "What is inside Emma’s wallet?",
+     "options": [
+      "A ticket",
+      "A dog photo",
+      "A key"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"A tiny photo of my childhood dog.\""
+    },
+    {
+     "q": "What identity document does Emma have?",
+     "options": [
+      "A passport",
+      "A receipt",
+      "A map"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A passport\"."
+    },
+    {
+     "q": "When can the office check the proof?",
+     "options": [
+      "Tonight",
+      "Next week",
+      "Tomorrow morning"
+     ],
+     "answer": 2,
+     "explain": "James says, \"They can check our proof tomorrow morning.\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What document does Emma hold?"
+   },
+   "say": {
+    "q": "Ask what proof is needed.",
+    "a": [
+     "What proof do you need?",
+     "What proof does the office need?"
+    ]
+   }
+  },
+  {
+   "title": "One More Surprise",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "You can collect it tomorrow morning.",
+     "img": "c4-p01-0a1f489a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should plan our journey tonight.",
+     "img": "c4-p02-cc34bb1a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "First, can you finish the umbrella repair?",
+     "img": "c4-p03-d4531362",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, the repair is nearly finished now.",
+     "img": "c4-p04-90aad081",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I hope the driver remembers us tomorrow.",
+     "img": "c4-p05-3c53c5a3",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The office has the record, so don't worry.",
+     "img": "c4-p06-ea29f2e1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for helping us find my wallet.",
+     "img": "c4-p07-912eb2be",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The office still needs to check your proof.",
+     "img": "c4-p08-27212a57",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "And I'm the owner of very tired feet.",
+     "img": "c4-p09-9c174f2c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, there's a message from the hotel.",
+     "img": "c4-p10-a3d7fe37",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is our luggage finally there?",
+     "img": "c4-p11-77f44fdd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "They sent a photo, but the ribbon is missing!",
+     "img": "c4-p12-73044ea5",
+     "h": 720
+    }
+   ],
+   "words": [
+    "collect",
+    "tomorrow",
+    "umbrella",
+    "repair",
+    "driver",
+    "office",
+    "wallet",
+    "proof",
+    "owner"
+   ],
+   "quiz": [
+    {
+     "q": "What does Victor finish repairing?",
+     "options": [
+      "The umbrella",
+      "A phone",
+      "A suitcase"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"First, can you finish the umbrella repair?\""
+    },
+    {
+     "q": "Who has tired feet?",
+     "options": [
+      "Victor",
+      "James",
+      "Emma"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"James\"."
+    },
+    {
+     "q": "What is missing from the suitcase photo?",
+     "options": [
+      "A handle",
+      "A wheel",
+      "A yellow ribbon"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A yellow ribbon\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What colour is the suitcase in the photo?"
+   },
+   "say": {
+    "q": "Ask when you can collect your wallet.",
+    "a": [
+     "When can I collect my wallet?",
+     "Can I collect my wallet tomorrow?"
+    ]
+   }
+  }
+ ]
+}

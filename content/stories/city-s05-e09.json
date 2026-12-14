@@ -1,0 +1,556 @@
+{
+ "id": "city-s05-e09",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 9,
+ "level": "B1",
+ "title": "The Unexpected Delivery",
+ "summary": "An unexpected delivery turns out to be a suitcase mix-up that the friends must solve.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-c2e9b6bb",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Olivia": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Two Blue Suitcases",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "That delivery photo looks right, except for the missing ribbon.",
+     "img": "c1-p01-32ad06fa",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I'm afraid the delivery arrived without a ribbon.",
+     "img": "c1-p02-0f150089",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Perhaps the ribbon decided to take a separate holiday.",
+     "img": "c1-p03-76f99fc3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can identify my suitcase by a scratch near the handle.",
+     "img": "c1-p04-001cf859",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Does the label match your luggage receipt?",
+     "img": "c1-p05-ad839115",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "No, the label belongs to someone else.",
+     "img": "c1-p06-ee88e0e0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Then opening it would be a serious mistake.",
+     "img": "c1-p07-d9fac2ff",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll confirm the delivery details with the courier.",
+     "img": "c1-p08-8b78d07f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could we arrange another delivery before our flight?",
+     "img": "c1-p09-9d1e0b53",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "First, we need to identify where the mistake happened.",
+     "img": "c1-p10-b7c37a73",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "At least this suitcase has no damage.",
+     "img": "c1-p11-d598429b",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Wait, there's another blue suitcase in the storage room.",
+     "img": "c1-p12-2d57e840",
+     "h": 810
+    }
+   ],
+   "words": [
+    "delivery",
+    "identify",
+    "handle",
+    "label",
+    "receipt",
+    "mistake",
+    "confirm",
+    "arrange",
+    "damage",
+    "storage"
+   ],
+   "quiz": [
+    {
+     "q": "Why does Emma doubt the first suitcase?",
+     "options": [
+      "It has no wheels",
+      "Its label is wrong",
+      "It is red"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Its label is wrong\"."
+    },
+    {
+     "q": "What does James avoid doing?",
+     "options": [
+      "Opening the case",
+      "Calling the hotel",
+      "Checking the handle"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Opening the case\"."
+    },
+    {
+     "q": "Where is the second case?",
+     "options": [
+      "At the airport",
+      "On a bus",
+      "In storage"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"In storage\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "Is the first handle scratched or smooth?"
+   },
+   "say": {
+    "q": "Politely ask to arrange another delivery.",
+    "a": [
+     "Could we arrange another delivery?",
+     "Could you arrange another delivery, please?"
+    ]
+   }
+  },
+  {
+   "title": "The Scratch",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "The second delivery came while I was helping another guest.",
+     "img": "c2-p01-2a56a71e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That handle looks familiar, but the ribbon is gone.",
+     "img": "c2-p02-0257177d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look at the damage beside the handle.",
+     "img": "c2-p03-3df17a22",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That scratch happened when I dropped it last summer.",
+     "img": "c2-p04-7de0da4d",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Can you identify it using the original receipt as well?",
+     "img": "c2-p05-aec332f3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The label is folded underneath the handle.",
+     "img": "c2-p06-9a2999a3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The receipt and label seem to match.",
+     "img": "c2-p07-4c94800e",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Let me confirm the details before you claim it.",
+     "img": "c2-p08-48437ace",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could the missing ribbon be inside the outer pocket?",
+     "img": "c2-p09-ea53a07e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We shouldn't open anything until Olivia confirms the claim.",
+     "img": "c2-p10-717497ea",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The courier has reported damage to a luggage strap.",
+     "img": "c2-p11-1f11e50d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "What if the delay happened because our bags got mixed up?",
+     "img": "c2-p12-f00fd9a4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "delivery",
+    "handle",
+    "damage",
+    "identify",
+    "receipt",
+    "label",
+    "claim",
+    "confirm",
+    "delay",
+    "underneath"
+   ],
+   "quiz": [
+    {
+     "q": "What helps Emma recognize her case?",
+     "options": [
+      "A flower",
+      "A crescent scratch",
+      "A green lock"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A crescent scratch\"."
+    },
+    {
+     "q": "Where is the label folded?",
+     "options": [
+      "Under the handle",
+      "Inside the passport",
+      "Under the desk"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Under the handle\"."
+    },
+    {
+     "q": "What does Olivia check before releasing it?",
+     "options": [
+      "The weather",
+      "The room key",
+      "The receipt and label"
+     ],
+     "answer": 2,
+     "explain": "James says, \"The receipt and label seem to match.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What shape is the scratch?"
+   },
+   "say": {
+    "q": "Explain how you recognize your suitcase.",
+    "a": [
+     "I can identify it by the scratch.",
+     "There is a scratch beside the handle."
+    ]
+   }
+  },
+  {
+   "title": "The Ribbon Returns",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "The courier has confirmed that both cases arrived together.",
+     "img": "c3-p01-8e829e0e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "So the mistake was in the photo, not the delivery.",
+     "img": "c3-p02-c24989ff",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Exactly, and we can arrange collection for the other guest.",
+     "img": "c3-p03-514fb699",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I claim mine now that the details match?",
+     "img": "c3-p04-89a07aef",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, please check the damage before accepting it.",
+     "img": "c3-p05-d2e07523",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There's no new damage, just my old scratch.",
+     "img": "c3-p06-a9ea269b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's check that outer pocket for the ribbon.",
+     "img": "c3-p07-3202a207",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Here it is, neatly folded inside!",
+     "img": "c3-p08-3ad32911",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The courier removed it because it was caught in a strap.",
+     "img": "c3-p09-4290b261",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That explains the delay, but not my missing clean socks.",
+     "img": "c3-p10-336333b6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Your socks are not part of my luggage claim.",
+     "img": "c3-p11-e10f6fd8",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll arrange a safe place for the other suitcase tonight.",
+     "img": "c3-p12-b0b5531e",
+     "h": 720
+    }
+   ],
+   "words": [
+    "delivery",
+    "mistake",
+    "arrange",
+    "claim",
+    "damage",
+    "delay"
+   ],
+   "quiz": [
+    {
+     "q": "What was mixed up?",
+     "options": [
+      "The photo",
+      "The passports",
+      "The train tickets"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The photo\"."
+    },
+    {
+     "q": "Where is the ribbon?",
+     "options": [
+      "On the floor",
+      "In the outer pocket",
+      "In James’s bag"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Let's check that outer pocket for the ribbon.\""
+    },
+    {
+     "q": "What does Olivia do with the other case?",
+     "options": [
+      "Opens it",
+      "Gives it to Emma",
+      "Stores it safely"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Stores it safely\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What colour is the recovered ribbon?"
+   },
+   "say": {
+    "q": "Ask whether you can claim your luggage.",
+    "a": [
+     "Can I claim my luggage now?",
+     "May I collect my suitcase now?"
+    ]
+   }
+  },
+  {
+   "title": "A Route in Trouble",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Now we only need to collect my wallet tomorrow.",
+     "img": "c4-p01-a1502818",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should confirm the route to the airport tonight.",
+     "img": "c4-p02-caa989d7",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "There's a direct train, unless another delay has been announced.",
+     "img": "c4-p03-8615cc5d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could we arrange an earlier departure to avoid the rush?",
+     "img": "c4-p04-c1e74411",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "An early start sounds sensible after today's delivery mistake.",
+     "img": "c4-p05-4b8efc7b",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Keep the luggage receipt until you get home safely.",
+     "img": "c4-p06-5f7b4173",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'll keep it with my passport, not in my wallet.",
+     "img": "c4-p07-7e258f6a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "And I'll identify our suitcase by the very famous ribbon.",
+     "img": "c4-p08-ae7aa1c6",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Let me confirm whether the morning train is running.",
+     "img": "c4-p09-5f99bb85",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is there a delay already?",
+     "img": "c4-p10-299b024d",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The direct route is closed tomorrow for emergency repairs.",
+     "img": "c4-p11-5f3254f3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Then we need another route before we run out of time.",
+     "img": "c4-p12-cf45e372",
+     "h": 720
+    }
+   ],
+   "words": [
+    "confirm",
+    "delay",
+    "arrange",
+    "delivery",
+    "mistake",
+    "receipt",
+    "identify"
+   ],
+   "quiz": [
+    {
+     "q": "What must Emma collect tomorrow?",
+     "options": [
+      "Her wallet",
+      "Her umbrella",
+      "Her room key"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Now we only need to collect my wallet tomorrow.\""
+    },
+    {
+     "q": "Where does she keep the receipt?",
+     "options": [
+      "In the suitcase",
+      "With her passport",
+      "In the wallet"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I'll keep it with my passport, not in my wallet.\""
+    },
+    {
+     "q": "Why do they need another route?",
+     "options": [
+      "They lost a map",
+      "They missed breakfast",
+      "The direct route is closed"
+     ],
+     "answer": 2,
+     "explain": "Olivia says, \"The direct route is closed tomorrow for emergency repairs.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What symbol covers the rail pictogram?"
+   },
+   "say": {
+    "q": "Ask about a different route.",
+    "a": [
+     "Is there another route to the airport?",
+     "Could we take another route?"
+    ]
+   }
+  }
+ ]
+}
