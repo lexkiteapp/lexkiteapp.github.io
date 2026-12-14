@@ -1,4 +1,4 @@
-// Hook truth judge for template-1b lessons (docs/VIDEO-TEMPLATES.md §9) – Workers AI via scripts/lib/ai-pool.mjs (Gemini + Groq removed 14/12/2026).
+// Hook truth judge for template-1b lessons (docs/VIDEO-TEMPLATES.md §9) – Gemini → Workers AI via scripts/lib/ai-pool.mjs (Groq removed 14/12/2026).
 //   node scripts/video/tpl/hook-judge.mjs [--dir content/video/cine/news/tpl1b] [--ids a,b] [--force] [--dry-run] [--reviewed <file>]
 // --reviewed <file>: NO network call – verdicts come from a human/teacher-reviewed JSON
 //   {"verdicts": {"<lesson id>": {"wrong": "<learner line>", "right": "<correction>", "wrong_is_error": bool, "right_ok": bool,
@@ -9,7 +9,7 @@
 //   right_ok       – is the correction natural, correct US English?
 // Then: strong hook ('Stop saying / Never say …') stays ONLY when wrong_is_error; otherwise the hook is rewritten to the soft family
 // ('Americans usually say this.' / 'Sound more natural.'), the guess line follows, and the soft hook is judged again. right_ok = false →
-// lesson.reject (never rendered, listed in the batch report). No answer from the pool = no verdict = the lesson is not rendered (fail closed).
+// lesson.reject (never rendered, listed in the batch report). No answer from Groq = no verdict = the lesson is not rendered (fail closed).
 // Env: GRABCAST_AI_KEY (or ~/.config/lexkite/grabcast-ai-key locally).
 import fs from 'node:fs';
 import os from 'node:os';
@@ -39,7 +39,7 @@ const SYS = 'You are a strict American English teacher reviewing short social-me
   '- note: max 15 words, why.\n' +
   'Reply with ONE JSON object only: {"<k>": {"wrong_is_error": bool, "right_ok": bool, "hook_true": bool, "note": "..."}, ...} for every k.';
 
-const pool = REVIEWED ? null : createPool({ budget: { gc: +(process.env.AI_POOL_GC_MAX || 600) },
+const pool = REVIEWED ? null : createPool({ budget: { lexai: 0, cf2: 0, gc: +(process.env.AI_POOL_GC_MAX || 600) },
   prompt: req => ({ sys: SYS, user: JSON.stringify(req.items), temp: 0 }) });
 
 function load() {
@@ -50,7 +50,7 @@ function load() {
 const item = (x, byId) => ({ k: x.d.id, wrong: x.d.wrong_line, right: x.d.key_line, why: (x.d.beats.find(b => b.kind === 'y') || {}).card?.text || '', hook: byId[x.d.hook.line].text });
 
 const RV = REVIEWED ? JSON.parse(fs.readFileSync(REVIEWED, 'utf8')).verdicts || {} : null;
-function reviewed(batch, byId) {   // pre-reviewed verdicts (no AI call); soft pass → soft_hook_true (default right_ok)
+function reviewed(batch, byId) {   // pre-reviewed verdicts (no GrabCast/Groq call); soft pass → soft_hook_true (default right_ok)
   const out = {};
   for (const x of batch) {
     const v = RV[x.d.id];
@@ -68,8 +68,8 @@ async function judge(batch, byId) {
   const out = {};
   for (let i = 0; i < batch.length; i += 8) {
     const items = batch.slice(i, i + 8).map(x => item(x, byId));
-    const r = await pool.judge({ mode: 'judge', items }, { chain: ['cf2', 'gc-cf'] });
-    if (!r) { console.error('✗ hook judge gave no answer for', items.map(x => x.k).join(',')); continue; }
+    const r = await pool.judge({ mode: 'judge', items }, { chain: ['gem', 'cf2', 'gc-gemini'] });
+    if (!r) { console.error('✗ Groq judge gave no answer for', items.map(x => x.k).join(',')); continue; }
     for (const it of items) if (r.out[it.k]) out[it.k] = { ...r.out[it.k], model: r.model };
   }
   return out;

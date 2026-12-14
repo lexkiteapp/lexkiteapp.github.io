@@ -41,7 +41,7 @@ const ADS = (() => {
 })();
 const GROW = { events: Array.from({ length: 30 }, (_, i) => ({ day: iso(i - 29).slice(0, 10), install: 3 + (i % 6), uninstall: i % 3 })), daily: Array.from({ length: 14 }, (_, i) => ({ day: iso(i - 13).slice(0, 10), dau: 40 + i * 3, lookup: 120 + i * 9, save: 30 + i, popup: 50, newtab: 12 })) };
 // Hạn mức (/api/quota): đủ trường admin-quota.js đọc (nhà cung cấp, top, chặn, cờ, cho phép, tính năng, nhật ký)
-const QUOTA = { day: iso(0).slice(0, 10), breaker: 0.8, providers: [{ p: 'ai', unit: 'neuron', used: 640, cap: 1000, pct: 64 }, { p: 'cf-ai', unit: 'neurons', used: 2100, cap: 10000, pct: 21 }],
+const QUOTA = { day: iso(0).slice(0, 10), breaker: 0.8, providers: [{ p: 'gemini', unit: 'req', used: 640, cap: 1000, pct: 64 }, { p: 'cf-ai', unit: 'neurons', used: 2100, cap: 10000, pct: 21 }],
   top: { lookup: [{ id: 'u1', email: 'learner@example.com', n: 42 }, { id: 'ip:ab12', n: 17 }] }, blocks: [{ id: 'ip:ff00', until: NOW + 864e5, reason: 'abuse', by: 'admin@example.com' }],
   flags: [{ id: 'u9', feature: 'explain', strikes: 2, last: NOW }], allow: [{ id: 'u1', note: 'tester', by: 'admin@example.com', at: NOW }],
   features: [{ feature: 'explain', free: 20, anon: 5, store: 'kv', custom: false, ipx: 3, bans: 0 }, { feature: 'tts', free: 50, anon: 10, store: 'kv', custom: true, ipx: 2, bans: 1 }],

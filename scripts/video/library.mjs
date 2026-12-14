@@ -153,10 +153,33 @@ export function runCheck(file, entry, m, { sheet, kind, aiSheet, headSheet, aiRe
   return JSON.parse(line);
 }
 
+let geminiKeys = null;
+/** Khoá Gemini xoay vòng của dự án: env GEMINI_KEYS (phẩy) hoặc D1 config 'gemini_keys' qua wrangler + ~/.config/lexkite/cf-token. Chỉ giữ trong bộ nhớ. */
+export function loadGeminiKeys() {
+  if (geminiKeys) return geminiKeys;
+  geminiKeys = (process.env.GEMINI_KEYS || '').split(',').map(s => s.trim()).filter(Boolean);
+  const tokFile = path.join(os.homedir(), '.config/lexkite/cf-token');
+  if (!geminiKeys.length && fs.existsSync(tokFile)) {
+    try {
+      const npx = path.join(os.homedir(), '.npm/_npx'), found = fs.existsSync(npx) ? fs.readdirSync(npx).map(d => path.join(npx, d, 'node_modules/.bin/wrangler')).find(f => fs.existsSync(f)) : null;
+      const wr = process.env.WRANGLER_BIN || found || 'wrangler';
+      const out = execFileSync(wr, ['d1', 'execute', 'lexkite-sync', '--remote', '--json', '--command', "SELECT k, v FROM config WHERE k IN ('gemini_keys','gemini_key')"], {
+        cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'],
+        env: { ...process.env, CLOUDFLARE_API_TOKEN: fs.readFileSync(tokFile, 'utf8').trim(), CLOUDFLARE_ACCOUNT_ID: process.env.CLOUDFLARE_ACCOUNT_ID || 'e34e14b7ab35eaf2b3d9d84fcce011f7', WRANGLER_LOG_PATH: path.join(os.tmpdir(), 'wlogs') },
+      });
+      for (const r of JSON.parse(out)[0].results || []) {
+        if (r.k === 'gemini_keys') { try { geminiKeys.push(...JSON.parse(r.v).map(x => x.k).filter(Boolean)); } catch { /* bỏ qua */ } } else if (r.v) geminiKeys.push(r.v);
+      }
+    } catch { /* không lấy được khoá → bỏ qua bước AI */ }
+  }
+  geminiKeys = [...new Set(geminiKeys)];
+  secrets.push(...geminiKeys);
+  return geminiKeys;
+}
 // ---------- AI thị giác: chuỗi nhà cung cấp miễn phí trước (docs/ASSET-LIBRARY.md §7.1) ----------
 // HAI GIÁM KHẢO, cả hai PASS mới PASS; một bên FAIL → FAIL; thiếu một bên → "cần duyệt tay":
-//   chính  = Workers AI @cf/meta/llama-4-scout-17b-16e-instruct → dự phòng GrabCast vision (chỉ khi có env GRABCAST_AI_VISION_URL)
-//   kiểm chéo = Workers AI @cf/meta/llama-3.2-11b-vision-instruct (cần chấp nhận giấy phép Meta 1 lần – lỗi 5016) → @cf/google/gemma-3-12b-it (nếu tài khoản được dùng)
+//   chính  = Workers AI @cf/meta/llama-4-scout-17b-16e-instruct → dự phòng GrabCast vision (chỉ khi có env GRABCAST_AI_VISION_URL) → Gemini
+//   kiểm chéo = Workers AI @cf/meta/llama-3.2-11b-vision-instruct (cần chấp nhận giấy phép Meta 1 lần – lỗi 5016) → @cf/google/gemma-3-12b-it (nếu tài khoản được dùng) → Gemini
 // (giám khảo kiểm chéo không dùng lại nhà cung cấp của giám khảo chính). Token Cloudflare: ~/.config/lexkite/cf-token hoặc CLOUDFLARE_API_TOKEN (CI).
 // Gửi 1 ảnh ≤ 768 px (ô 1 = DNA viền xanh lá + 5 khung), JSON chặt, kiểm schema; không parse được = "cần duyệt tay" (không bao giờ tự PASS). Cache theo sha256 ảnh.
 export const VISION_PROMPT_VER = 'v6';
@@ -264,8 +287,18 @@ export const grabcastVisionProvider = {
     return j.text ?? j.output ?? j.result ?? null;
   },
 };
-export const PRIMARY_CHAIN = [cfVisionProvider(CF_VISION.scout), grabcastVisionProvider];
-export const CROSS_CHAIN = [cfVisionProvider(CF_VISION.llama32), cfVisionProvider(CF_VISION.gemma)];
+export const geminiVisionProvider = {
+  name: 'gemini',
+  async run({ prompt, b64 }, deps) {
+    const keys = deps.geminiKeys ? deps.geminiKeys() : [];
+    if (!keys.length) throw visionErr('gemini', 0, 'không có khoá', 'no-key');
+    const v = await gemini([{ text: prompt }, { inline_data: { mime_type: 'image/jpeg', data: b64 } }], keys, deps.fetch);
+    if (v == null) throw visionErr('gemini', 429, 'hết hạn mức mọi khoá', 'quota');
+    return v;
+  },
+};
+export const PRIMARY_CHAIN = [cfVisionProvider(CF_VISION.scout), grabcastVisionProvider, geminiVisionProvider];
+export const CROSS_CHAIN = [cfVisionProvider(CF_VISION.llama32), cfVisionProvider(CF_VISION.gemma), geminiVisionProvider];
 /** Chạy chuỗi dự phòng: nhà cung cấp lỗi / trả JSON sai schema → thử nhà kế tiếp. → {v, provider, tried[], license?}. v = null nếu tất cả hỏng. Exported để test. */
 /** 1 giám khảo = 2 lượt cùng nhà cung cấp: bảng toàn thân (giải phẫu/trang phục) + bảng cận đầu (nhận diện, code tự so). → v gộp hoặc null. */
 export async function judgeWith(p, input, deps) {
@@ -296,6 +329,25 @@ export async function runVisionChain(input, deps, chain = PRIMARY_CHAIN, skip = 
 }
 const VCACHE = path.join(LIB, '_cache/vision.json');
 const loadVCache = () => { try { return JSON.parse(fs.readFileSync(VCACHE, 'utf8')); } catch { return {}; } };
+export async function gemini(parts, keys, fetcher = fetch) {
+  for (let n = 0; n < keys.length; n++) {
+    const k = keys[(Math.floor(Math.random() * keys.length) + n) % keys.length];
+    const r = await fetcher('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': k },
+      body: JSON.stringify({ contents: [{ parts }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }),
+    }).catch(e => ({ ok: false, status: 0, text: async () => String(e) }));
+    if (r.ok) { const j = await r.json(); return ((j.candidates || [])[0]?.content?.parts || []).map(p => p.text || '').join('') || null; }
+    if (![429, 403, 503, 500].includes(r.status)) throw new Error('Gemini ' + r.status + ' ' + scrub((await r.text()).slice(0, 160)));
+    if (r.status === 429 || r.status === 503) {
+      // hạn mức theo phút → chờ & thử lại; hết hạn mức ngày (gói miễn phí 20 lượt/ngày, "retry in 41m") → bỏ khoá này cho cả lượt chạy
+      const t = await r.text(), mm = t.match(/retry in (?:(\d+)h)?(?:(\d+)m)?([\d.]+)s/i);
+      const sec = mm ? (+(mm[1] || 0)) * 3600 + (+(mm[2] || 0)) * 60 + +mm[3] : +(r.headers.get('Retry-After') || 20);
+      if (sec <= 90 && (gemini.waits = (gemini.waits || 0) + 1) <= 20) { await new Promise(res => setTimeout(res, sec * 1000 + 500)); n--; continue; }
+      keys.splice(keys.indexOf(k), 1); n--; if (!keys.length) return null;
+    }
+  }
+  return null; // hết hạn mức mọi khoá
+}
 /** Đánh giá kết quả AI thị giác → {status, reasons}. Lỗi nào cũng FAIL; null (không có kết quả hợp lệ) = SKIP "cần duyệt tay". Exported để test. */
 export function visionVerdict(v) {
   if (!v) return { status: 'SKIP', reasons: ['AI thị giác không trả kết quả hợp lệ – cần duyệt tay'] };
@@ -327,7 +379,7 @@ async function visionCheck(entry, aiSheet, headSheet, m, deps = {}) {
 export async function judgeSheet(who, buf, head, deps = {}, { cache = true } = {}) {
   const key = `${VISION_PROMPT_VER}:${who}:${sha256(buf)}:${head ? sha256(head) : '-'}`, store = cache ? loadVCache() : {};
   if (store[key]) return { ...combineVision(store[key].a, store[key].b), providers: [store[key].a.provider, store[key].b.provider].filter(Boolean).map(x => x + ' (cache)') };
-  const D = { fetch, cfToken: cfToken(), cfAccount: CF_ACCOUNT, gcVisionUrl: process.env.GRABCAST_AI_VISION_URL, gcAiKey: process.env.GRABCAST_AI_KEY || (() => { try { const k = fs.readFileSync(path.join(os.homedir(), '.config/lexkite/grabcast-ai-key'), 'utf8').trim(); secrets.push(k); return k; } catch { return ''; } })(), ...deps };
+  const D = { fetch, cfToken: cfToken(), cfAccount: CF_ACCOUNT, gcVisionUrl: process.env.GRABCAST_AI_VISION_URL, gcAiKey: process.env.GRABCAST_AI_KEY || (() => { try { const k = fs.readFileSync(path.join(os.homedir(), '.config/lexkite/grabcast-ai-key'), 'utf8').trim(); secrets.push(k); return k; } catch { return ''; } })(), geminiKeys: loadGeminiKeys, ...deps };
   const input = { who, body: { prompt: VISION_PROMPT(who), b64: buf.toString('base64') }, head: head ? { prompt: IDENTITY_PROMPT(who), b64: head.toString('base64') } : null };
   const a = await runVisionChain(input, D, deps.primary || PRIMARY_CHAIN);
   const b = await runVisionChain(input, D, deps.cross || CROSS_CHAIN, a.provider ? [a.provider] : []);
@@ -347,7 +399,7 @@ async function gate(file, entry, m, { vision = true } = {}) {
   let vis = null;
   if (wantAi && res.aiSheet) vis = await visionCheck(entry, res.aiSheet, res.headSheet, m);
   for (const f of [aiSheet, headSheet]) if (fs.existsSync(f)) fs.unlinkSync(f); // kết luận đã cache theo sha256 bảng
-  // AI hết hạn mức → dùng lại kết luận AI lần trước nếu file không đổi
+  // Gemini hết hạn mức → dùng lại kết luận AI lần trước nếu file không đổi
   const prevVis = entry.check && entry.check.vision;
   if ((!vis || vis.status === 'SKIP') && prevVis && prevVis.status !== 'SKIP' && (!prevVis.sha || prevVis.sha === entry.sha256)) vis = { status: prevVis.status, reasons: prevVis.reasons, reused: prevVis.at || true };
   if (!vis && entry.who && (entry.kind === 'char' || entry.kind === 'clip')) vis = visionVerdict(null);

@@ -81,21 +81,24 @@ const SYS = {
   lxfix: `You are the senior editor of a ${G.lang} learner deck. Each item k is a draft entry that FAILED review, with the reviewers' problems (and literal back-translations of glosses when they drifted). Fix ONLY what the problems point at, keeping the same headword and its single most frequent sense: correct pos/gender/plural/IPA (${G.ipa}), rewrite any gloss whose back-translation drifted so it means exactly the English gloss, written natively; rewrite the example if it is unnatural, not ${G.variant} or flagged by the grammar checker. Return ONE JSON object keyed by k with the FULL corrected entry in the same shape as the input (word, pos, gender/plural for nouns, ipa, gl, ex, exForm), or {"skip": "reason"} if the headword is not a good ${G.level} learner word.${G.rules ? ' ' + G.rules : ''}`,
   lxjudge: `Back-translation check. For each item k you get a ${G.short} word with its English gloss and glosses in other languages. Translate EACH non-English gloss back to English literally, then decide if it means the same as the English gloss for that sense. Return ONE JSON object keyed by each item's k: {"<k>": {"bt": {lang: english}, "same": {lang: true|false}}, …}.`,
 };
-// prompt riêng của lô (không dùng build() của kho tiếng Anh, như scripts/factory/lib.mjs)
-const AI = createPool({ budget: { cf2: +(process.env.AI_POOL_CF2_NEURONS || 0) }, prompt: req => ({ sys: (req.sys || SYS[req.mode]) + '\nReply with ONE valid JSON object only, no markdown.', user: JSON.stringify(req.items), temp: 0.1 }) });
+// lexai: 0 – /api/lexai có chế độ CÙNG TÊN (lxgen/lxjudge/lxaudit) với lời nhắc kho tiếng Anh ở máy chủ → không bao giờ đi tuyến đó (như scripts/factory/lib.mjs)
+const AI = createPool({ budget: { lexai: 0, cf2: +(process.env.AI_POOL_CF2_NEURONS || 0) }, prompt: req => ({ sys: (req.sys || SYS[req.mode]) + '\nReply with ONE valid JSON object only, no markdown.', user: JSON.stringify(req.items), temp: 0.1 }) });
 const EXT = EXTIN ? JSON.parse(fs.readFileSync(path.resolve(ROOT, EXTIN), 'utf8')) : null;
 let poolStop = ''; // lý do dừng vì ai-pool (đo yield/lượt)
 const accepted = [...prev], rejected = [], seen = new Set(have); let fixedN = 0;
 if (EXTOUT) { const items = await fillQ(N); fs.mkdirSync(path.dirname(path.resolve(EXTOUT)), { recursive: true });
   fs.writeFileSync(path.resolve(EXTOUT), JSON.stringify({ v: 1, tl: TL, prompts: { gen: SYS.lxgen, audit: SYS.lxaudit, backTranslate: SYS.lxjudge }, items }, null, 1) + '\n'); console.log(`✓ ${items.length} ứng viên → ${EXTOUT}`); process.exit(items.length ? 0 : 1); }
-const AIJ = EXT ? { // phiếu chấm có trong tệp → dùng; thiếu → ai-pool chấm (giám khảo khác họ với người soạn 'claude': cf2)
+const AIJ = EXT ? { // phiếu chấm có trong tệp → dùng; thiếu → ai-pool chấm (giám khảo khác họ với người soạn 'claude': cf2/gemini)
   judgePair: (req, o) => EXT.auditA && EXT.auditB ? Promise.resolve({ a: { out: EXT.auditA, model: EXT.models.A }, b: { out: EXT.auditB, model: EXT.models.B } }) : AI.judgePair(req, o),
   judge: (req, o) => EXT.bt ? Promise.resolve({ out: EXT.bt, model: EXT.models.bt }) : AI.judge(req, o) } : AI;
-// Hạn mức miễn phí theo PHÚT (429 khi nhiều shard cùng chạy – run 44982384784: shard dừng sau 40/300) → chờ rồi thử lại
+// Hạn mức miễn phí theo PHÚT (Gemini 429 cả 16 khoá khi nhiều shard cùng chạy – run 44982384784: shard dừng sau 40/300) → chờ rồi thử lại
 // thay vì bỏ cả lượt; vẫn không tuyến nào sau ~15 phút = hết hạn mức ngày → dừng, lượt sau nối tiếp. Không đổi cổng/ngưỡng.
 const WAITS = (process.env.GEN_WAITS || '60,120,240,480,900').split(',').map(Number);
-// SOẠN/sửa: Workers AI kho CF_POOL (cf2; 14/12/2026 Gemini + Groq đã bỏ hẳn). Không có neuron cf2 → ai-pool tự dùng gc-cf nếu AI_POOL_CF_TEXT=1.
-const GEN_CHAIN = ["cf2", "gc-cf"];
+// Chia hạn mức ai-pool với phiên fr/ja (điều phối 22/11): SOẠN/sửa ưu tiên Workers AI kho CF_POOL (cf2) rồi Gemini (14/12/2026: Groq đã bỏ); mỗi lượt dùng ≤ GEM_MAX lượt gọi
+// Gemini (chia đều theo shard; mặc định 150 ≈ ½ phần còn lại sau mốc đặt lại 08:00 UTC) – hết phần → ghi lô đã nhận, lượt sau nối tiếp.
+const GEN_CHAIN = [...(+(process.env.AI_POOL_CF2_NEURONS || 0) > 0 ? ['cf2'] : []), 'gem'], // cf2 = Workers AI kho CF_POOL (30/10 gpt-oss-120b/llama-3.3) trước, Gemini sau (run 45574279256: 6/300 từ khi chỉ một tuyến)
+   GEM_MAX = Math.floor((+process.env.AI_GEM_MAX || 150) / SN);
+const gemUsed = () => { const by = (AI.stats ? AI.stats().by : {}) || {}; return Object.entries(by).filter(([k]) => k.startsWith('gem|')).reduce((n, [, v]) => n + v.ok + v.fail + v.bad, 0); };
 // chờ không vượt hạn giờ lượt (run 45004140024: shard bị huỷ ở 150 phút vì chờ)
 // hạn CỨNG (run 45806571042 lô fr 3: shard 0/2 quá phút 113 vẫn kẹt trong một lượt soạn/chấm bắt đầu trước phút 100 – job hủy ở 150 = mất cả lô):
 // mỗi lượt AI đua với hạn T0 + MAX_MS + GEN_GRACE_MIN (mặc định 20 phút) – quá hạn → coi như ai-pool không trả lời, vòng lặp dừng và ghi lô đã nhận.
@@ -111,6 +114,7 @@ for (let i = 0; accepted.length - prev.length < N; i += BATCH) {
   if (Date.now() - T0 > MAX_MS) { console.log('hết giờ lượt → ghi lô đã nhận (lượt sau nối tiếp)'); break; }
   if (EXT && i) break; // tuyến Claude: một vòng duy nhất
   const items = EXT ? EXT.items : await fillQ(BATCH); if (!items.length) { console.log('hết ứng viên'); break; }
+  if (!EXT && gemUsed() >= GEM_MAX) { poolStop = 'phần Gemini'; console.log(`ai-pool: đã dùng ${gemUsed()}/${GEM_MAX} lượt Gemini phần es → ghi lô (chừa hạn mức cho fr/ja)`); break; }
   const g = EXT ? { out: EXT.drafts, model: EXT.models.gen, fam: 'claude' } : await cut(patient(() => AI.gen({ mode: 'lxgen', items }, { chain: GEN_CHAIN }), 'soạn')); if (!g) { poolStop = 'soạn'; console.log('ai-pool: hết tuyến soạn sau khi chờ → dừng (lượt sau làm tiếp)'); break; }
   const draft = items.map(it => ({ it, e: g.out[it.k] })).filter(({ it, e }) => { if (!e || e.skip) { rejected.push({ form: it.form, why: e ? 'skip: ' + e.skip : 'không trả' }); return false; } return true; })
     .map(({ it, e }) => ({ k: it.k, hint: it.hint, e: { ...pick(e, it.hint), rank: it.rank, ...(CEFR_TLS.has(TL) ? { cefr: cefrOfRank(it.rank) } : {}) } }));
@@ -174,6 +178,6 @@ if (!fresh.length && poolStop) { fs.mkdirSync(OUT, { recursive: true }); writeRe
 const err = validate(deck); if (err.length) { console.error('✗ cổng cả bộ:', err.slice(0, 10)); process.exit(1); }
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(outFile, JSON.stringify(deck, null, 1) + '\n');
-writeReport(outFile, { at: new Date().toISOString(), accepted: fresh.length, rejected, tried: [...tried], spot: fresh.filter(w => w.qa.spot).map(w => w.word), fixed: fixedN, yield: yld, skipped, stats: AI.stats ? AI.stats() : null });
+writeReport(outFile, { at: new Date().toISOString(), accepted: fresh.length, rejected, tried: [...tried], spot: fresh.filter(w => w.qa.spot).map(w => w.word), fixed: fixedN, yield: yld, skipped, gem: gemUsed(), stats: AI.stats ? AI.stats() : null });
 console.log(`✓ ${fresh.length} mục mới (tổng ${accepted.length}; ${fixedN} qua vòng sửa), loại ${rejected.length}, bỏ trước AI ${skipped.dup} dạng trùng lemma + ${skipped.name} tên riêng, mẫu soát ${spotN} → ${path.relative(ROOT, outFile)}`);
 process.exit(fresh.length ? 0 : 1); // 0 mục → đỏ (việc nền phải tự đỏ); lượt AI bị hạn cứng cắt vẫn treo timer/socket → thoát dứt khoát sau khi ghi

@@ -9,13 +9,14 @@ import { createPool, judgeKey, allowed } from '../lib/ai-pool.mjs';
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
 const SET = arg('--set', 'usage'), CALLS = +arg('--calls', 200), DRY = process.argv.includes('--dry');
 const ONLY = (arg('--langs', '') || LANGS.join(',')).split(',').filter(l => LANGS.includes(l));
+const API = process.env.LEXAI_URL || 'https://lexkite.com/api/lexai';
 const FILE = new URL(`../../content/explain/${SET}.json`, import.meta.url);
 const DB = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : {};
 const save = () => { if (!DRY) { fs.mkdirSync(new URL('.', FILE), { recursive: true }); fs.writeFileSync(FILE, JSON.stringify(Object.fromEntries(Object.entries(DB).sort(([a], [b]) => (a < b ? -1 : 1))), null, 0).replace(/\},"/g, '},\n"')); } };
 const sig = x => [x.s, x.ans, x.alts.join('/')].join('#');
 
 // AI qua ai-pool (scripts/lib/ai-pool.mjs): soạn/viết lại CHỈ mô hình hạng L đủ chuẩn (Llama 70B cấm: soát 22/10 sai ~13/30); chấm = 2 giám khảo khác họ.
-const AI = createPool({});
+const AI = createPool({ budget: { lexai: CALLS * 2 } });
 let calls = 0, fails = 0, shown = 0, lastModel = '';
 const stat = { gen: 0, tr: 0, judged: 0, low: 0, skip: 0 };
 async function call(mode, lang, list) {

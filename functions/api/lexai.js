@@ -1,7 +1,50 @@
-/* Lời nhắn (prompt) chuẩn cho các việc nền CI – MỘT nguồn: scripts/lib/ai-pool.mjs import build() trực tiếp (không còn endpoint /api/lexai, OIDC, hay Gemini – 14/12/2026).
- * Không phải route (không export onRequest…). Các mode: 'translate'|'judge' (dịch/duyệt nghĩa 13 ngôn ngữ), 'xgen'|'xtr'|'xjudge' (lời giải bài luyện, docs/EXPLAIN.md),
- * 'vgen'|'vjudge' (kho kịch bản video ngắn), 'lx*' (mở rộng kho từ 20k, docs/LEXICON.md). build(b) → { sys, user, temp } | null (yêu cầu sai). */
+/* Dịch nghĩa từ vựng theo NGHĨA + TỪ LOẠI và duyệt AI cho 13 ngôn ngữ – CHỈ cho CI (workflow lexicon-i18n.yml).
+ * Xác thực: JWT OIDC của GitHub Actions (repo lexkiteapp/lexkiteapp.github.io, aud "lexkite-lexai") – không cần secret, người lạ 401.
+ * Mô hình: kho khóa Gemini miễn phí (xoay khóa, functions/api/ai.js) → dự phòng Workers AI. Mỗi lần ≤ 30 mục.
+ * POST { mode: 'translate'|'judge', lang, items: [{ k, w, pos, def, ex, tr? }] } → { out: { k: "bản dịch" | điểm 1–5 }, model }
+ * Lời giải bài luyện (scripts/explain/job.mjs, docs/EXPLAIN.md): mode 'xgen' (lang en: soạn mẫu + vì sao + vì sao sai + mẹo + ví dụ),
+ *   'xtr' (viết lại phần giải thích cho người nói <lang>, kể cả vi), 'xjudge' (chấm đúng/sư phạm 1–5). Mỗi lần ≤ 15 mục. */
+import { candidates, report, gemFetch } from './_keys.js';
+
+import { stripBackgroundAI } from './_d1guard.js';
+import { readJSON, BodyError } from './_body.js';
+const ISS = 'https://token.actions.githubusercontent.com', AUD = 'lexkite-lexai', REPO = 'lexkiteapp/lexkiteapp.github.io';
 const NAMES = { en: 'English', vi: 'Vietnamese', es: 'Spanish', pt: 'Brazilian Portuguese', fr: 'French', de: 'German', id: 'Indonesian', th: 'Thai', zh: 'Simplified Chinese', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', ar: 'Arabic', ru: 'Russian', tr: 'Turkish' };
+const b64u = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4)), c => c.charCodeAt(0));
+let JWKS = null, JWKS_AT = 0;
+// Ghim danh tính (02/11 bảo mật): id số của repo (tên repo có thể bị chiếm lại sau khi đổi tên/xóa), thời hạn token, và – riêng /api/lexai – đúng workflow + nhánh.
+export const REPO_ID = '1420013187', MAIN_REF = 'refs/heads/main', SKEW = 60;
+export const WORKFLOWS = ['explain', 'lexicon-i18n', 'lexicon-expand', 'script-bank', 'say-native', 'vocab-img-scene', 'content-factory', 'content-judge', 'target-content', 'i18n-native-score'];
+// Nhánh khác main CHỈ cho workflow có nhánh thử/pilot hợp lệ; lượt thử PR (refs/pull/N/merge, cùng repo – fork không có id-token) CHỈ cho 3 workflow lô thử.
+export const BRANCH_OK = ['say-native', 'lexicon-expand'], PR_OK = ['content-factory', 'content-judge', 'target-content'];
+const WF_RE = /^lexkiteapp\/lexkiteapp\.github\.io\/\.github\/workflows\/([a-z0-9-]+)\.yml@(refs\/.+)$/;
+/** Claims chung cho MỌI audience: iss/aud/repo/repository_id + exp/iat/nbf (lệch đồng hồ ≤ SKEW giây). Thuần – test được. */
+export function oidcClaimsOk(body, now = Date.now(), aud = AUD) {
+  const t = now / 1000;
+  if (!body || body.iss !== ISS || body.aud !== aud || body.repository !== REPO || String(body.repository_id) !== REPO_ID) return false;
+  return body.exp > t - SKEW && body.iat <= t + SKEW && (body.nbf == null || body.nbf <= t + SKEW);
+}
+/** Claims đủ điều kiện gọi /api/lexai: đúng workflow trong WORKFLOWS, ref khớp ref của token; main, hoặc nhánh/PR theo BRANCH_OK/PR_OK. */
+export function lexaiAllowed(c) {
+  if (!c) return false;
+  const ref = String(c.ref || ''), m = WF_RE.exec(String(c.job_workflow_ref || ''));
+  if (!m || m[2] !== ref || !WORKFLOWS.includes(m[1])) return false;
+  if (ref === MAIN_REF) return true;
+  if (BRANCH_OK.includes(m[1]) && /^refs\/heads\/[\w./-]+$/.test(ref)) return true;
+  return PR_OK.includes(m[1]) && c.event_name === 'pull_request' && /^refs\/pull\/\d+\/merge$/.test(ref);
+}
+export async function verifyOidc(token, now = Date.now(), aud = AUD, getKeys) {
+  const [h, p, s] = String(token || '').split('.'); if (!s) return null;
+  let head, body; try { head = JSON.parse(new TextDecoder().decode(b64u(h))); body = JSON.parse(new TextDecoder().decode(b64u(p))); } catch (e) { return null; }
+  if (head.alg !== 'RS256' || !oidcClaimsOk(body, now, aud)) return null;
+  let keys;
+  if (getKeys) keys = await getKeys();
+  else { if (!JWKS || now - JWKS_AT > 3600e3) { JWKS = (await (await fetch(ISS + '/.well-known/jwks')).json()).keys || []; JWKS_AT = now; } keys = JWKS; }
+  const jwk = keys.find(k => k.kid === head.kid); if (!jwk) return null;
+  const key = await crypto.subtle.importKey('jwk', jwk, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
+  return (await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64u(s), new TextEncoder().encode(h + '.' + p))) ? body : null;
+}
+
 const SYS_TR = L => `You are a senior bilingual lexicographer writing an English–${L} learner's dictionary (like Oxford/Cambridge bilingual editions).
 For EACH item translate the English headword into ${L} in EXACTLY the sense shown by its part of speech, definition and example.
 Rules: 1–3 short ${L} equivalents separated by "; " (most common first); keep the part of speech (verb → verb, adjective → adjective);
@@ -31,8 +74,9 @@ Rate 1–5: 5 = fully correct English grammar/usage facts, natural ${L}, every w
 Return ONE JSON object mapping each item's "k" to an integer 1–5.`;
 
 // ---------- Kho kịch bản video ngắn (scripts/scriptbank/job.mjs, docs/VIDEO-SCALE-PLAN.md §16) ----------
-// 'vgen': soạn ≤ 20 kịch bản/lần.
+// 'vgen': Gemini (mô hình chọn trong VMODELS – mỗi mô hình 1 hạn mức ngày riêng của CÙNG dự án) soạn ≤ 20 kịch bản/lần.
 // 'vjudge': Llama 3.3 70B (Workers AI) CHỈ chấm điểm – không viết lại. 429 theo mô hình KHÔNG làm khóa nghỉ (kho lời giải vẫn dùng mô hình khác).
+export const VMODELS = ['gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-3.8-flash'];
 const VGEN = `You are a senior American EFL teacher and short-video scriptwriter. Two US English teachers, Ama and Carlos, teach ONE point per 20-second video to learners worldwide.
 Each input item is one teaching point: "k" id, "type", "point" (what to teach), "cefr" (target level), "diff", "hook_type", "topic", and "facts" (dictionary/usage facts – the ONLY source of truth; never contradict them).
 For EACH item return an object:
@@ -55,9 +99,27 @@ const VJUDGE = `You are a strict senior American English teacher reviewing 20-se
 Return ONE JSON object mapping each "k" to {"s": score, "f": "≤ 12-word reason when score ≤ 3, else empty"}.`;
 const cutV = x => ({ k: cut(x.k, 80), type: cut(x.type, 30), point: cut(x.point, 300), cefr: cut(x.cefr, 4), diff: cut(x.diff, 8), hook_type: cut(x.hook_type, 20), topic: cut(x.topic, 20), facts: cut(JSON.stringify(x.facts || {}), 900) });
 const cutJ = x => ({ k: cut(x.k, 80), type: cut(x.type, 30), point: cut(x.point, 200), facts: cut(x.facts, 400), hook: cut(x.hook, 60), wrong: cut(x.wrong, 160), right: cut(x.right, 160), why: cut(x.why, 120), ex: (Array.isArray(x.ex) ? x.ex : []).slice(0, 2).map(e => cut(e, 140)), memory: cut(x.memory, 120), quiz: { q: cut(x.quiz && x.quiz.q, 160), options: ((x.quiz && x.quiz.options) || []).slice(0, 4).map(o => cut(o, 60)), answer: +(x.quiz && x.quiz.answer) || 0, explain: cut(x.quiz && x.quiz.explain, 140) }, lines: cut((x.lines || []).map(l => l.say || l).join(' / '), 700) });
+async function vgen(env, items, model) {
+  const body = { systemInstruction: { parts: [{ text: VGEN }] }, contents: [{ role: 'user', parts: [{ text: JSON.stringify(items) }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.5 } };
+  const list = await candidates(env, 'gemini'); let diag = `keys=${list.length}`;
+  for (const c of list) {
+    let r; try { r = await gemFetch(env, `models/${model}:generateContent`, c.key, body); } catch (e) { diag += ' net'; continue; }
+    if (!r.ok) {
+      const t = (await r.text().catch(() => '')).replace(/\s+/g, ' ');
+      diag += ` ${r.status}:${(/PerDay/.test(t) ? 'PerDay ' : /PerMinute/.test(t) ? 'PerMinute ' : '') + t.replace(/AIza[\w-]+|AQ\.[\w.-]+/g, '').slice(0, 160)}`;
+      if (r.status !== 429 && r.status !== 503) await report(env, c.id, 'err', r.status, { text: t }); // 429/503 theo mô hình: không cho cả khóa nghỉ
+      continue;
+    }
+    const j = await r.json().catch(() => null), text = j && (((j.candidates || [])[0] || {}).content || { parts: [] }).parts.map(p => p.text || '').join('');
+    const out = parseJSON(text); if (out) { await report(env, c.id, 'ok'); return { out, model, usage: j.usageMetadata || null }; }
+    diag += ' bad-json';
+  }
+  return { error: 'no-model', diag };
+}
 
 // ---------- Mở rộng kho từ 20k (scripts/lexicon/expand/job.mjs, docs/LEXICON.md §Mở rộng) ----------
-// 'lxgen': soạn mục từ từ nghĩa WordNet · 'lxtr': dịch ≤ 10 mục × 13 ngôn ngữ · 'lxjudge': duyệt (CI chọn model qua scripts/lib/ai-pool.mjs).
+// 'lxgen' (Gemini, ≤ 10 mục): soạn mục từ từ nghĩa WordNet · 'lxtr' (Gemini, ≤ 10 mục × 13 ngôn ngữ) · 'lxjudge' (model = gemini-* HOẶC gemma-* – 2 họ khác nhau, ≤ 10 mục): chấm + dịch ngược.
+export const LX_GEN = ['gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-3.8-flash'], LX_JUDGE = ['gemini-3.5-flash', 'gemini-3.6-flash', 'gemini-3-flash-preview', 'gemma-3-27b-it'];
 export const LX_LANGS = ['es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 // Prompt v3 (pilot 7 run 40080605181 soát tay 19/25: lệch nghĩa prop/tweet, vi sai palm, viết tắt sec, CEFR assault): KHÓA NGHĨA + câu hỏi giám khảo sense/cefr/vi/bad.
 // Prompt v2 (pilot 40077853589: 104/500 đạt; ~100 trượt dịch/dịch ngược, 32 trượt giám khảo – xem docs/LEXICON.md §Mở rộng 20k / Pilot 5).
@@ -133,40 +195,70 @@ OUTPUT SHAPE: ONE JSON object whose KEYS are the items' "k" values, e.g. {"<k1>"
 - "bad": ONLY languages whose translation is (a) "translit": a sound-alike transliteration of the English word (e.g. hi सेकंड for "second") when the language has a common native word, or (b) "pos": a different part of speech or a different word (trump → "trumpet"). {} if none.
 - "vi" (only when "vi_wikt" is given): "ok" if the entry's vi is a correct standard equivalent in the gloss sense; "alt" if it is wrong or unnatural but one of vi_wikt is right for the gloss sense – then "vi_fix" = that vi_wikt equivalent exactly as written (without the bracket); "unsure" otherwise.
 Return ONE JSON object mapping each "k" to its object.`;
+async function gemCall(env, model, sys, user, temp) {
+  const gemma = /^gemma/.test(model); // Gemma: không có systemInstruction / JSON mime → ghép vào lời nhắn
+  const body = gemma ? { contents: [{ role: 'user', parts: [{ text: sys + '\nReply with ONE valid JSON object only, no markdown.\n\nINPUT:\n' + user }] }], generationConfig: { temperature: temp } }
+    : { systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { responseMimeType: 'application/json', temperature: temp } };
+  const list = await candidates(env, 'gemini'); let diag = `keys=${list.length}`;
+  for (const c of list) {
+    let r; try { r = await gemFetch(env, `models/${model}:generateContent`, c.key, body); } catch (e) { diag += ' net'; continue; }
+    if (!r.ok) { const t = (await r.text().catch(() => '')).replace(/\s+/g, ' '); diag += ` ${r.status}:${(/PerDay/.test(t) ? 'PerDay ' : /PerMinute/.test(t) ? 'PerMinute ' : '') + t.replace(/AIza[\w-]+|AQ\.[\w.-]+/g, '').slice(0, 120)}`; if (r.status !== 429 && r.status !== 503) await report(env, c.id, 'err', r.status, { text: t }); continue; }
+    const j = await r.json().catch(() => null), text = j && (((j.candidates || [])[0] || {}).content || { parts: [] }).parts.map(p => p.text || '').join('');
+    const out = parseJSON(text); if (out) { await report(env, c.id, 'ok'); return { out, model, usage: j.usageMetadata || null }; }
+    diag += ' bad-json';
+  }
+  return { error: 'no-model', diag };
+}
 const arr = (a, n, m) => (Array.isArray(a) ? a : []).slice(0, n).map(e => cut(e, m));
 const cutL = x => ({ ...(Array.isArray(x.senses) ? { senses: arr(x.senses, 12, 260) } : {}), ...(x.probes && typeof x.probes === 'object' ? { probes: Object.fromEntries(Object.entries(x.probes).slice(0, 24).map(([i, t]) => [cut(i, 12), cut(t, 220)])) } : {}), ...(x.wk ? { wk: cut(x.wk, 300) } : {}), k: cut(x.k, 60), w: cut(x.w, 60), pos: cut(x.pos, 8), gloss: cut(x.gloss, 300), lemmas: arr(x.lemmas, 4, 40), wnex: arr(x.wnex, 2, 160), cefr: cut(x.cefr, 3), lex: cut(x.lex, 30), ...(Array.isArray(x.vi_wikt) && x.vi_wikt.length ? { vi_wikt: arr(x.vi_wikt, 8, 90) } : {}), topics: (Array.isArray(x.topics) ? x.topics : []).slice(0, 60).map(t => cut(t, 24)),
   def: cut(x.def, 200), ex: (Array.isArray(x.ex) ? x.ex : []).slice(0, 2).map(e => cut(e, 200)), col: (Array.isArray(x.col) ? x.col : []).slice(0, 3).map(e => cut(e, 60)), syn: (Array.isArray(x.syn) ? x.syn : []).slice(0, 3).map(e => cut(e, 40)),
   vi: cut(x.vi, 120), note_vi: cut(x.note_vi, 200), cand: arr(x.cand, 10, 220), ts: arr(x.ts, 8, 120), cols: arr(x.cols, 8, 60), fix: cut(x.fix, 200), need: arr(x.need, 14, 3).filter(l => l === 'vi' || LX_LANGS.includes(l)), n: Math.max(1, Math.min(2, +x.n || 2)), avoid: arr(x.avoid, 2, 220), tr: Object.fromEntries(Object.entries(x.tr && typeof x.tr === 'object' ? x.tr : {}).filter(([l]) => LX_LANGS.includes(l)).map(([l, v]) => [l, cut(v, 100)])) });
+const parseJSON = t => { try { const m = String(t || '').match(/\{[\s\S]*\}/); return m ? JSON.parse(m[0]) : null; } catch (e) { return null; } };
 const cut = (v, n) => String(v == null ? '' : v).slice(0, n);
 const cleanX = x => ({ k: cut(x.k, 120), type: cut(x.type, 40), s: cut(x.s, 300), ans: cut(x.ans, 80), alts: (Array.isArray(x.alts) ? x.alts : []).slice(0, 8).map(a => cut(a, 160)), ctx: cut(x.ctx, 600),
   ...(x.p ? { p: cut(x.p, 120) } : {}), ...(x.why ? { why: cut(x.why, 400), hook: cut(x.hook, 300), wrong: Object.fromEntries(Object.entries(x.wrong || {}).slice(0, 8).map(([a, v]) => [cut(a, 160), cut(v, 300)])) } : {}), ...(Array.isArray(x.ex) ? { ex: x.ex.slice(0, 2).map(e => cut(e, 200)) } : {}) });
 
-export const JSON_ONLY = '\nReply with ONE valid JSON object only, no markdown.';
-/** Lời nhắn chuẩn cho mỗi mode (cắt/lọc đầu vào) – nguồn DUY NHẤT của prompt cho mọi nhà cung cấp (scripts/lib/ai-pool.mjs). null = yêu cầu sai. */
+const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+const JSON_ONLY = '\nReply with ONE valid JSON object only, no markdown.';
+/** Lời nhắn chuẩn cho mỗi mode (cùng cắt/lọc như khi gọi Gemini) – nguồn DUY NHẤT của prompt cho mọi nhà cung cấp (scripts/lib/ai-pool.mjs):
+ *  Gemini đi thẳng ở đây; GrabCast / Workers AI tài khoản 2 lấy { sys, user, temp } qua `prompt: true` rồi tự gọi. null = yêu cầu sai. */
 export function build(b) {
-  if (b.mode === 'vgen') { const items = Array.isArray(b.items) ? b.items.slice(0, 20).map(cutV) : []; return items.length ? { sys: VGEN, user: JSON.stringify(items), temp: 0.5 } : null; }
-  if (b.mode === 'vjudge') { const items = Array.isArray(b.items) ? b.items.slice(0, 25).map(cutJ) : []; return items.length ? { sys: VJUDGE, user: JSON.stringify(items), temp: 0.1 } : null; }
+  if (b.mode === 'vgen') { const items = Array.isArray(b.items) ? b.items.slice(0, 20).map(cutV) : []; return items.length ? { sys: VGEN, user: JSON.stringify(items), temp: 0.5, models: VMODELS } : null; }
+  if (b.mode === 'vjudge') { const items = Array.isArray(b.items) ? b.items.slice(0, 25).map(cutJ) : []; return items.length ? { sys: VJUDGE, user: JSON.stringify(items), temp: 0.1, models: LX_JUDGE } : null; }
   if (['lxgen', 'lxtr', 'lxjudge', 'lxdef', 'lxsrc', 'lxex', 'lxwsd', 'lxvi'].includes(b.mode)) {
     const items = Array.isArray(b.items) ? b.items.slice(0, 10).map(cutL) : []; if (!items.length) return null;
     const strip = b.mode === 'lxgen' ? items.map(({ k, w, pos, gloss, lemmas, wnex, cefr, lex, topics }) => ({ k, w, pos, gloss, lemmas, wnex, cefr, lex, topics })) : b.mode === 'lxtr' ? items.map(({ k, w, pos, gloss, lemmas, def, ex }) => ({ k, w, pos, gloss, lemmas, def, ex })) : items.map(({ topics, lex, ...x }) => x);
-    if (b.mode === 'lxwsd') return { sys: LXWSD, user: JSON.stringify(items.map(({ k, w, pos, senses, probes }) => ({ k, w, pos, senses, probes }))), temp: 0 };
-    if (b.mode === 'lxvi') return { sys: LXVI, user: JSON.stringify(items.map(({ k, w, pos, gloss, lemmas, def }) => ({ k, w, pos, gloss, lemmas, def }))), temp: 0.1 };
-    if (b.mode === 'lxdef') return { sys: LXDEF, user: JSON.stringify(items.map(({ k, w, pos, gloss, wk, lemmas, wnex, topics, fix }) => ({ k, w, pos, gloss, ...(wk ? { wk } : {}), lemmas, wnex, topics, ...(fix ? { fix } : {}) }))), temp: 0.1 };
-    if (b.mode === 'lxsrc') return { sys: LXSRC, user: JSON.stringify(items.map(({ k, w, pos, gloss, wk, lemmas, def, cand, cols, ts }) => ({ k, w, pos, gloss, ...(wk ? { wk } : {}), lemmas, def, ex: cand, cols, ts }))), temp: 0.1 };
-    if (b.mode === 'lxex') return { sys: LXEX, user: JSON.stringify(items.map(({ k, w, pos, gloss, def, lemmas, wnex, n, avoid }) => ({ k, w, pos, gloss, def, lemmas, wnex, n, avoid }))), temp: 0.3 };
-    if (b.mode === 'lxtr') return { sys: LXTR, user: JSON.stringify(items.map(({ k, w, pos, gloss, lemmas, def, ex, need, fix }) => ({ k, w, pos, gloss, lemmas, def, ex, ...(need && need.length ? { need } : {}), ...(fix ? { fix } : {}) }))), temp: 0.2 };
-    return { sys: b.mode === 'lxgen' ? LXGEN : b.mode === 'lxtr' ? LXTR : LXJUDGE, user: JSON.stringify(strip), temp: b.mode === 'lxjudge' ? 0.1 : 0.3 };
+    if (b.mode === 'lxwsd') return { sys: LXWSD, user: JSON.stringify(items.map(({ k, w, pos, senses, probes }) => ({ k, w, pos, senses, probes }))), temp: 0, models: LX_JUDGE };
+    if (b.mode === 'lxvi') return { sys: LXVI, user: JSON.stringify(items.map(({ k, w, pos, gloss, lemmas, def }) => ({ k, w, pos, gloss, lemmas, def }))), temp: 0.1, models: LX_JUDGE };
+    if (b.mode === 'lxdef') return { sys: LXDEF, user: JSON.stringify(items.map(({ k, w, pos, gloss, wk, lemmas, wnex, topics, fix }) => ({ k, w, pos, gloss, ...(wk ? { wk } : {}), lemmas, wnex, topics, ...(fix ? { fix } : {}) }))), temp: 0.1, models: LX_GEN };
+    if (b.mode === 'lxsrc') return { sys: LXSRC, user: JSON.stringify(items.map(({ k, w, pos, gloss, wk, lemmas, def, cand, cols, ts }) => ({ k, w, pos, gloss, ...(wk ? { wk } : {}), lemmas, def, ex: cand, cols, ts }))), temp: 0.1, models: LX_JUDGE };
+    if (b.mode === 'lxex') return { sys: LXEX, user: JSON.stringify(items.map(({ k, w, pos, gloss, def, lemmas, wnex, n, avoid }) => ({ k, w, pos, gloss, def, lemmas, wnex, n, avoid }))), temp: 0.3, models: LX_GEN };
+    if (b.mode === 'lxtr') return { sys: LXTR, user: JSON.stringify(items.map(({ k, w, pos, gloss, lemmas, def, ex, need, fix }) => ({ k, w, pos, gloss, lemmas, def, ex, ...(need && need.length ? { need } : {}), ...(fix ? { fix } : {}) }))), temp: 0.2, models: LX_GEN };
+    return { sys: b.mode === 'lxgen' ? LXGEN : b.mode === 'lxtr' ? LXTR : LXJUDGE, user: JSON.stringify(strip), temp: b.mode === 'lxjudge' ? 0.1 : 0.3, models: b.mode === 'lxjudge' ? LX_JUDGE : LX_GEN };
   }
   if (['xgen', 'xtr', 'xjudge'].includes(b.mode)) {
     const L = NAMES[b.lang], items = Array.isArray(b.items) ? b.items.slice(0, 15).map(cleanX) : [];
     if (!L || !items.length || (b.mode === 'xgen' && b.lang !== 'en')) return null;
-    return { sys: b.mode === 'xgen' ? XGEN : b.mode === 'xtr' ? XTR(L) : XJUDGE(L), user: JSON.stringify(items), temp: b.mode === 'xjudge' ? 0.1 : 0.3 };
+    return { sys: b.mode === 'xgen' ? XGEN : b.mode === 'xtr' ? XTR(L) : XJUDGE(L), user: JSON.stringify(items), temp: b.mode === 'xjudge' ? 0.1 : 0.3, models: b.mode === 'xjudge' ? LX_JUDGE : LX_GEN };
   }
   if (['translate', 'judge'].includes(b.mode)) {
     const L = b.lang !== 'en' && b.lang !== 'vi' && NAMES[b.lang], items = Array.isArray(b.items) ? b.items.slice(0, 30) : [];
     if (!L || !items.length) return null;
     const clean = items.map(x => ({ k: String(x.k).slice(0, 80), w: String(x.w).slice(0, 80), pos: String(x.pos || '').slice(0, 20), def: String(x.def || '').slice(0, 240), ex: String(x.ex || '').slice(0, 240), ...(b.mode === 'judge' ? { tr: String(x.tr || '').slice(0, 120) } : {}) }));
-    return { sys: b.mode === 'judge' ? SYS_JUDGE(L) : SYS_TR(L), user: JSON.stringify(clean), temp: 0.1 };
+    return { sys: b.mode === 'judge' ? SYS_JUDGE(L) : SYS_TR(L), user: JSON.stringify(clean), temp: 0.1, models: LX_GEN };
   }
   return null;
+}
+export async function onRequestPost({ request, env }) {
+  const claims = await verifyOidc((request.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '')).catch(() => null);
+  if (!lexaiAllowed(claims)) return J({ error: 'unauthorized' }, 401);
+  env = stripBackgroundAI(env); // lexai chỉ dành cho CI (OIDC) = việc nền: KHÔNG bao giờ tiêu Workers AI tài khoản chính (đặt chỗ cho người dùng)
+  let b; try { b = (await readJSON(request, 1_000_000)) || {}; } catch (e) { if (e instanceof BodyError && e.status === 413) return J({ error: 'too-large' }, 413); b = {}; }
+  if (b.mode === 'ping') { const list = await candidates(env, 'gemini').catch(() => []); return J({ gemini: list.length }); } // sức khỏe kho Gemini – không gọi mô hình
+  const p = build(b); if (!p) return J({ error: 'bad-request' }, 400);
+  if (b.prompt === true) return J({ sys: p.sys + JSON_ONLY, user: p.user, temp: p.temp }); // cho nhà cung cấp khác (ai-pool) – không gọi mô hình
+  // Gemini/Gemma kho khóa Lexkite (xoay khóa; 429/503 theo mô hình không cho cả khóa nghỉ). Không còn dự phòng Workers AI ở đây: chuỗi dự phòng nằm ở ai-pool (CI).
+  const model = p.models.includes(b.model) ? b.model : p.models[0];
+  const r = b.mode === 'vgen' ? await vgen(env, JSON.parse(p.user), model) : await gemCall(env, model, p.sys, p.user, p.temp);
+  return r.out ? J(r) : J(r, 503);
 }

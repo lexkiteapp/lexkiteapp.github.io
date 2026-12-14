@@ -15,7 +15,7 @@ const S = JSON.parse(fs.readFileSync(ROOT + 'content/say-native/series.json', 'u
 const M = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : {};
 const { sources } = await import(ROOT + 'scripts/scriptbank/lib.mjs');
 const lex = new Map(); for (const [, r] of sources().byWord) lex.set(r[0].toLowerCase(), r);
-const AI = createPool({});
+const AI = createPool({ budget: { lexai: 400 } });
 const cards = S.series.flatMap(s => s.items).map(it => { const r = lex.get(it.key.toLowerCase()) || []; return { k: it.key.toLowerCase(), w: it.key, pos: r[2] || 'phrase', def: `${it.mean} (${r[4] || ''})`, ex: it.say }; });
 // Slang Card bank (content/say-native/slang.json): same meanings.json, sense-locked by the card's spoken meaning + definition + its own example
 const SL = fs.existsSync(ROOT + 'content/say-native/slang.json') ? JSON.parse(fs.readFileSync(ROOT + 'content/say-native/slang.json', 'utf8')).items : [];

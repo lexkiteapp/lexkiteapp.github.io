@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """vision_gate.py <pre_dir> - AI vision gate for composited news frames (owner 22/10, VIDEO-SCALE-PLAN §11). 0 credits.
-Sends the 3 preflight frames (news.py NEWS_PREFLIGHT=1 -> <pre_dir>/*.jpg) to the Lexkite studio endpoint (op visionCheck: Workers AI
+Sends the 3 preflight frames (news.py NEWS_PREFLIGHT=1 -> <pre_dir>/*.jpg) to the Lexkite studio endpoint (op visionCheck: Workers AI, then Gemini
 vision from the free key pool, else neutral skip) with header X-Studio-Secret (= CI secret STUDIO_CALLBACK_SECRET). Writes <pre_dir>/vision.json.
 Exit 0 = every frame natural, 1 = a problem was reported (caller retries another background / position), 2 = gate unavailable (counts as FAIL in qa)."""
 import base64, glob, json, os, sys, urllib.request
@@ -15,7 +15,7 @@ def main():
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ai_gate
     if not ims: out['error'] = 'no frames'; json.dump(out, open(f'{d}/vision.json', 'w')); print('vision gate unavailable: no frames'); sys.exit(2)
     if ai_gate.MOCK: r, st = dict(provider='mock', text=json.dumps(dict(frames=[dict(natural=True, problem='')] * len(ims)))), 'ok'
-    else: r, st = ai_gate.studio('visionCheck', dict(question=Q, images=[base64.b64encode(open(x, 'rb').read()).decode() for x in ims]), timeout=60)   # Workers AI -> skip
+    else: r, st = ai_gate.studio('visionCheck', dict(question=Q, images=[base64.b64encode(open(x, 'rb').read()).decode() for x in ims]), timeout=60)   # Workers AI -> Gemini -> skip
     if st != 'ok':
         out['ok'] = None; out['error'] = st; out['tried'] = (r or {}).get('tried'); json.dump(out, open(f'{d}/vision.json', 'w')); print('vision gate unavailable (neutral skip):', st); sys.exit(2)
     out['tried'] = r.get('tried')

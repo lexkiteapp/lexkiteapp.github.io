@@ -3,8 +3,8 @@ import { fileURLToPath } from 'node:url';
 // Mở rộng kho từ tới 20k (docs/LEXICON.md §Mở rộng 20k) – việc nền `lexicon-expand` (infra/jobs.json), chạy trên CI, tiếp tục được, idempotent.
 //   node scripts/lexicon/expand/job.mjs --candidates <candidates.json> --cmu <cmudict.dict> [--britfone <britfone.main.csv>] [--n 400] [--pilot] [--calls 400] [--batch <id>] [--dry] [--no-retry]
 // Mỗi từ: IPA Mỹ CMUdict (BSD-2) · IPA Anh Wiktionary qua kaikki.org (CC BY-SA 4.0, ghi công) · nghĩa WordNet làm khung
-//   → lxgen (Workers AI: định nghĩa ≤ B1, 2 ví dụ, cụm, đồng nghĩa, CEFR, chủ đề, vi, lỗi hay gặp vi) → lxtr (13 ngôn ngữ)
-//   → 2 giám khảo KHÁC HỌ (gpt-oss + llama/mistral) chấm mục + từng bản dịch + dịch ngược → cổng (scripts/lexicon/expand/lib.mjs gateEntry).
+//   → /api/lexai lxgen (Gemini: định nghĩa ≤ B1, 2 ví dụ, cụm, đồng nghĩa, CEFR, chủ đề, vi, lỗi hay gặp vi) → lxtr (13 ngôn ngữ)
+//   → 2 giám khảo KHÁC HỌ (gemini + gemma) chấm mục + từng bản dịch + dịch ngược → cổng (scripts/lexicon/expand/lib.mjs gateEntry).
 // Đạt → content/lexicon/expand/pending/<lô>.json (CHƯA xuất). Trượt → content/qa/review-queue/<lô>.json.gz (src lexicon-expand). Không bao giờ xuất thẳng:
 // xuất = `promote.mjs` sau khi soát mẫu ≥ 5 % (docs/CONTENT-QA.md lớp 6) → content/lexicon/expand/<lô>.json + content/qa/batches/lx-<lô>.json.
 import fs from 'fs';
@@ -23,7 +23,8 @@ const EX_SRC = [[/^\d+$/, 'tatoeba'], [/^cv/, 'commonvoice'], [/^wv\d/, 'wikivoy
 const exSrc = id => (EX_SRC.find(([r]) => r.test(String(id))) || [0, 'simplewiki'])[1];
 const VI_AI3 = process.env.LX_VI_AI3 === '1';   // làn vi-AI3 (xem HUM bên dưới)
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
-const N = +arg('--n', 400), PILOT = process.argv.includes('--pilot'), DRY = process.argv.includes('--dry'), NORETRY = process.argv.includes('--no-retry'); // --no-retry: lượt kiểm nhỏ, không đụng danh sách làm lại
+const N = +arg('--n', 400), CALLS = +arg('--calls', 400), PILOT = process.argv.includes('--pilot'), DRY = process.argv.includes('--dry'), NORETRY = process.argv.includes('--no-retry'); // --no-retry: lượt kiểm nhỏ, không đụng danh sách làm lại
+const API = process.env.LEXAI_URL || 'https://lexkite.com/api/lexai';
 // --words <tệp>: MẪU PILOT CỐ ĐỊNH (content/lexicon/expand/pilot/hard.json – mọi từ đã soát + mọi từ từng lỗi, QUALITY-PIPELINE bước 3): xử lý đúng các từ đó
 // (kể cả đã làm), KHÔNG ghi lô chờ/hàng duyệt/retry – chỉ reports/pilot-hard-out.json để grade.mjs chấm theo content/lexicon/expand/pilot/labels.json.
 const WORDS = arg('--words');
@@ -130,12 +131,19 @@ stat.heteronym = ipa.filter(x => x.het).length;
 // viNorm: lib.mjs (chung với viAgreeSources)
 const viAgree = (vi, wk) => { const A = new Set(viNorm(vi)); return wk.some(x => viNorm(x.w).some(y => A.has(y))); };
 
-// ---- AI qua ai-pool (scripts/lib/ai-pool.mjs): Workers AI kho CF_POOL (cf2) → GrabCast Cloudflare (gc-cf, khi AI_POOL_CF_TEXT=1); Gemini/Groq đã bỏ 14/12/2026;
+// ---- AI qua ai-pool (scripts/lib/ai-pool.mjs): Gemini kho Lexkite → GrabCast Cloudflare → Workers AI tài khoản 2 → GrabCast Groq;
 // soạn chỉ mô hình hạng L (lxtr cấm Llama), 2 giám khảo KHÁC HỌ; mọi tuyến hỏng → null = bỏ qua trung tính (không vào hàng duyệt, lượt sau làm lại).
-const AI = createPool({}), callOk = new Map();
+const AI = createPool({ budget: { lexai: CALLS } }), callOk = new Map();
 const used = new Set();
 async function call(mode, items) { stat.calls++; const r = await AI.gen({ mode, items }); if (!r) { stat.fail++; stat.pool = 'empty'; } else used.add(r.route + ':' + r.model); return r; }
-await AI.health(); // kênh GrabCast chết → tuyến nghỉ ngay (không tốn lượt soạn)
+const H0 = await AI.health({ probeGem: !WORDS });
+// kho khoá cạn (30/10 lượt 41065198770: Gemini ~20 lượt/khoá/ngày đã dùng hết cho pilot → 2.175/2.400 mục "hạ tầng" sau 166 phút) → dừng NGAY, không ghi gì;
+// giám khảo B/C cần họ Gemini hoặc llama (kho CF chung với ảnh). Ngưỡng: ≥ 25 % khoá Gemini sống. --words (pilot) vẫn chạy để thấy lỗi.
+{ const K = AI.stats().keys || {}, g = K.gem || { size: 0, live: 0 };
+  const pr = (H0.gem || {}).probe; // ≥ 6/8 khoá thăm dò cạn hạn mức ngày ≈ cả kho cạn
+  if (!WORDS && g.size && (g.live < g.size / 4 || (pr && pr.n >= 4 && pr.day / pr.n >= 0.75))) { const r = { batch: BATCH, n: 0, pass: 0, yield: 0, why: { infra: 0 }, pool: 'low', keys: K };
+    fs.mkdirSync(new URL('reports/', ROOT), { recursive: true }); fs.writeFileSync(new URL('reports/lexicon-expand.json', ROOT), JSON.stringify(r));
+    console.log(`⏹ kho khoá Gemini cạn (${g.live}/${g.size} sống, thăm dò ${pr ? pr.day + '/' + pr.n + ' cạn ngày' : '–'}) – dừng lượt, không ghi lô (lượt cron sau làm tiếp)`); process.exit(0); } }
 // CW / ov: lib.mjs (chung với trTableAmbiguous)
 const chunks = (a, n) => Array.from({ length: Math.ceil(a.length / n) }, (_, i) => a.slice(i * n, i * n + n));
 const strip = x => { const { _c, _ipa, ...r } = x; return r; };
@@ -168,9 +176,9 @@ if (DRY) for (const e of pool) e._lock = 'dry'; else { const req = [];
     if (!got) { e._lock = false; e._lockVotes = v; stat.lock.fail++; continue; }
     const t = L[got.idx - 1]; if (t.syn !== e.syn) { Object.assign(e, { syn: t.syn, gloss: t.gloss, lemmas: t.lemmas, wnex: t.wnex, syns: t.syns, lex: t.lex }); stat.resense++; }
     e._lock = got.by; stat.lock[got.by]++; e._wk = (KK[r.k].g1 || [])[got.by === 'wiktionary-2+semcor' ? 1 : 0] || ''; } } // e._wk: định nghĩa Wiktionary CỦA ĐÚNG nghĩa khoá (3 giám khảo đã xác nhận)
-// cầu dao giữa lượt (31/10 run 41172371298: thăm dò đầu lượt qua – kho chưa cạn hẳn trước giờ đặt lại – rồi 2 giờ ra 600/600 "hạ tầng", 0 đạt):
+// cầu dao giữa lượt (31/10 run 41172371298: thăm dò đầu lượt qua – Gemini chưa cạn hẳn trước giờ đặt lại 07:00 UTC – rồi 2 giờ ra 600/600 "hạ tầng", 0 đạt):
 // ≥ ½ mục thiếu phiếu khoá nghĩa = kho AI cạn → dừng NGAY, không ghi gì (retry giữ nguyên, lượt cron sau làm lại); --words (pilot) vẫn chạy để thấy lỗi.
-if (!WORDS && pool.length >= 20 && stat.lock.infra >= pool.length / 2) { const r = { batch: BATCH, n: 0, pass: 0, yield: 0, why: { infra: 0 }, pool: 'low', lock: stat.lock };
+if (!WORDS && pool.length >= 20 && stat.lock.infra >= pool.length / 2) { const r = { batch: BATCH, n: 0, pass: 0, yield: 0, why: { infra: 0 }, pool: 'low', lock: stat.lock, keys: AI.stats().keys || {} };
   fs.mkdirSync(new URL('reports/', ROOT), { recursive: true }); fs.writeFileSync(new URL('reports/lexicon-expand.json', ROOT), JSON.stringify(r));
   console.log(`⏹ khoá nghĩa thiếu giám khảo ${stat.lock.infra}/${pool.length} – kho AI cạn giữa lượt, dừng, không ghi lô (lượt cron sau làm tiếp)`); process.exit(0); }
 const items = pool.map((e, i) => ({ k: e.w + '#' + e.pos, w: e.w, pos: e.pos, gloss: e.gloss, ...(e._wk ? { wk: e._wk } : {}), lemmas: e.lemmas || [], wnex: e.wnex || [], cefr: e.cefr, lex: e.lex, topics: TOPIC_CHOICES, _c: e, _ipa: ipa[i] }));
@@ -196,7 +204,7 @@ async function pairWait(req) { let { a, b } = await AI.judgePair(req);
   for (let i = 0; a && !b && i < 5; i++) { await new Promise(r => setTimeout(r, 70e3)); b = await AI.judge(req, { exclude: [a.fam] }); stat.pairWait = (stat.pairWait || 0) + 1; }
   // ĐỒNG THUẬN 3 GIÁM KHẢO (chủ 27/10, soát pilot 2: ~9/50 sai qua 2 giám khảo): C = họ thứ ba (mistral/qwen trên kho CF), lời nhắn soát đối nghịch như B.
   // Thiếu C = bỏ qua trung tính (hạ tầng, lượt sau làm lại) – không bao giờ nhận với 2 giám khảo.
-  let c = null; if (a && b) { c = await AI.judge(req, { chain: ['cf2'], slot: 'C', exclude: [a.fam, b.fam], excludeModels: [a.model, b.model] }); if (!c) stat.judgeCMiss = (stat.judgeCMiss || 0) + 1; }
+  let c = null; if (a && b) { c = await AI.judge(req, { chain: ['gem', 'cf2'], slot: 'C', exclude: [a.fam, b.fam], excludeModels: [a.model, b.model] }); if (!c) stat.judgeCMiss = (stat.judgeCMiss || 0) + 1; }
   return { a, b, c }; }
 const D = {}, S = {}, X = {}, T = {}, JA = {}, JB = {}, JC = {}; let mGen = '', mA = '', mB = ''; const GM = {};
 // 1. định nghĩa: viết lại gloss
@@ -248,7 +256,7 @@ await pmap(chunks(okDef, 10), 8, async ch => { const r = await call('lxtr', ch.m
 // lxvi: HAI họ khác (llama + mistral) – vi nhận khi ≥ 2 trong 4 nguồn trùng (Wiktionary · A · B · C)
 const viReq = ch => ({ mode: 'lxvi', items: ch.map(x => ({ k: x.k, w: x.w, pos: x.pos, gloss: x.gloss, lemmas: x.lemmas, def: D[x.k].def })) });
 await pmap(chunks(okDef, 10), 6, async ch => { const fa = ch.map(x => FA[x.k]).find(Boolean) || 'gpt-oss'; stat.calls += 2;
-  /* B = họ khác bản lxtr (llama/mistral trên Workers AI) */ const b = await AI.judge(viReq(ch), { chain: ['cf2'], exclude: [fa] }), c = b && await AI.judge(viReq(ch), { chain: ['cf2'], slot: 'C', exclude: [fa, b.fam], excludeModels: [b.model] });
+  /* B = Gemini (chủ 30/10: Gemini dịch vi), họ khác bản lxtr */ const b = await AI.judge(viReq(ch), { chain: ['gem', 'cf2'], exclude: [fa] }), c = b && await AI.judge(viReq(ch), { chain: ['gem', 'cf2'], slot: 'C', exclude: [fa, b.fam], excludeModels: [b.model] });
   for (const [slot, r, V] of [['b', b, VB], ['c', c, VC]]) if (r) { used.add(r.route + ':' + r.model); let got = 0; for (const x of ch) { const v = viAnswer(r.out[x.k]); if (v) { V[x.k] = v; got++; } }
     const S = (stat.viSlot ||= {}), m = (S[slot + ':' + r.model] ||= { items: 0, got: 0 }); m.items += ch.length; m.got += got; if (got < ch.length && !m.sample) m.sample = JSON.stringify(r.out).slice(0, 400); } });
 const OMWL = ['ja', 'zh', 'th', 'id', 'fr', 'es', 'pt', 'ar'];

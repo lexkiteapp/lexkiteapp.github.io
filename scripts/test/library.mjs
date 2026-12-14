@@ -146,11 +146,11 @@ if (fs.existsSync(mf)) {
   const bad = P('grabcast', async () => { calls.push('gc'); return 'xin lỗi tôi không thể'; });
   const good = (name, body = BODY, head = leoCells(Array(6).fill('short'))) => P(name, async inp => { calls.push(name); return inp.prompt.includes('Choose one of') ? JSON.stringify(head) : JSON.stringify(body); });
   const input = { who: 'leo', body: { prompt: 'body', b64: 'AA' }, head: { prompt: IDENTITY_PROMPT('leo'), b64: 'BB' } };
-  let r = await runVisionChain(input, {}, [lic, bad, good('cross2')]);
-  assert.ok(r.v && r.provider === 'cross2' && r.license === true && r.tried.length === 2, 'giấy phép 5016 → bỏ qua, JSON sai → nhà kế tiếp');
-  assert.deepEqual(calls, ['l32', 'gc', 'cross2', 'cross2']);
+  let r = await runVisionChain(input, {}, [lic, bad, good('gemini')]);
+  assert.ok(r.v && r.provider === 'gemini' && r.license === true && r.tried.length === 2, 'giấy phép 5016 → bỏ qua, JSON sai → nhà kế tiếp');
+  assert.deepEqual(calls, ['l32', 'gc', 'gemini', 'gemini']);
   r = await runVisionChain(input, {}, [lic, bad]); assert.equal(r.v, null, 'mọi nhà cung cấp hỏng → null');
-  r = await runVisionChain(input, {}, [good('scout'), good('cross2')], ['scout']); assert.equal(r.provider, 'cross2', 'kiểm chéo bỏ nhà cung cấp đã chấm chính');
+  r = await runVisionChain(input, {}, [good('scout'), good('gemini')], ['scout']); assert.equal(r.provider, 'gemini', 'kiểm chéo bỏ nhà cung cấp đã chấm chính');
   const pass = { v: { ...BODY, identity_consistent: true }, provider: 'a' }, fail = { v: { ...BODY, identity_consistent: false, drift: ['x'] }, provider: 'b' };
   assert.equal(combineVision(pass, pass).status, 'PASS');
   assert.equal(combineVision(pass, fail).status, 'FAIL', 'một giám khảo FAIL → FAIL');
@@ -158,9 +158,9 @@ if (fs.existsSync(mf)) {
   assert.equal(combineVision({ v: null }, fail).status, 'FAIL');
   // judgeSheet đầu-cuối: chính PASS + kiểm chéo thấy buộc đuôi → FAIL; cả hai PASS → PASS; chéo hỏng → SKIP
   const hb = Buffer.from('body'), hh = Buffer.from('head');
-  let j = await judgeSheet('leo', hb, hh, { primary: [good('scout')], cross: [lic, good('cross2', BODY, leoCells(['short', 'short', 'long hanging', 'short', 'short', 'short']))], cfToken: '' }, { cache: false });
-  assert.ok(j.status === 'FAIL' && j.reasons.some(x => /\[cross2\].*buộc đuôi/.test(x)), 'kiểm chéo bắt buộc đuôi 1 khung → FAIL');
-  j = await judgeSheet('leo', hb, hh, { primary: [good('scout')], cross: [good('cross2')] }, { cache: false }); assert.equal(j.status, 'PASS');
+  let j = await judgeSheet('leo', hb, hh, { primary: [good('scout')], cross: [lic, good('gemini', BODY, leoCells(['short', 'short', 'long hanging', 'short', 'short', 'short']))], cfToken: '', geminiKeys: () => [] }, { cache: false });
+  assert.ok(j.status === 'FAIL' && j.reasons.some(x => /\[gemini\].*buộc đuôi/.test(x)), 'kiểm chéo bắt buộc đuôi 1 khung → FAIL');
+  j = await judgeSheet('leo', hb, hh, { primary: [good('scout')], cross: [good('gemini')] }, { cache: false }); assert.equal(j.status, 'PASS');
   j = await judgeSheet('leo', hb, hh, { primary: [good('scout')], cross: [lic, bad] }, { cache: false }); assert.ok(j.status === 'SKIP' && /duyệt tay/.test(j.reasons[0]), 'chéo hỏng → cần duyệt tay');
   // Cloudflare REST: định dạng thân + lỗi giấy phép, token không lọt vào lỗi
   const sent = [];

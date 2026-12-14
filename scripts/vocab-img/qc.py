@@ -3,7 +3,7 @@
   python3 scripts/vocab-img/qc.py <out_dir> --attempt N          chấm mọi raw/*.aN.jpg → <out_dir>/qc.aN.json (+ webp/<slug>.aN.webp)
   python3 scripts/vocab-img/qc.py <out_dir> --final [--sheet p]  gộp lần 1+2 → result.json (đạt/không), review.json (5 % cho Quản trị), tờ ảnh ghép
 Cổng (trượt 1 = trượt; lần 1 trượt → vẽ lại 1 lần (gen --attempt 2), trượt nữa → KHÔNG có ảnh):
-  sense   chuỗi thị giác có sẵn của repo: /api/studio op visionCheck (Workers AI Llama 3.2 Vision → bỏ qua trung tính, scripts/cine/ai_gate.py)
+  sense   chuỗi thị giác có sẵn của repo: /api/studio op visionCheck (Workers AI Llama 3.2 Vision → Gemini key pool → bỏ qua trung tính, scripts/cine/ai_gate.py)
           + CLIP ViT-B-32 (open_clip) xếp hạng nghĩa đúng giữa 40 nghĩa khác cùng loại; thị giác không có → chỉ CLIP (hạng ≤ 3, p ≥ 0,2)
   text    OCR RapidOCR: không được có chữ/số (ô tin cậy ≥ 0,6, ≥ 2 ký tự chữ-số)
   safe    CLIP zero-shot an toàn cho trẻ (khoả thân / máu / bạo lực / kinh dị) + câu hỏi thị giác

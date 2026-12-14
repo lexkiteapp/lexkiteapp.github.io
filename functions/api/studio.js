@@ -9,7 +9,7 @@
 import { adminGate, adminAudit, adminCors } from './admin.js';
 import { guardBg, stripBackgroundAI } from './_d1guard.js';
 import { allowed as gcAllowed } from './social.js';
-import { runModel } from './ai.js';
+import { geminiCall, runModel } from './ai.js';
 import { limit } from './sync.js';
 import { readJSON, bodyFail } from './_body.js';
 
@@ -140,6 +140,7 @@ Structure, one line per beat in this order: hook (≤ 6 words, curiosity or conf
 Rules: total ≤ 60 seconds spoken (about 130 words max); never invent statistics or percentages ("Most learners…" instead); never mention other apps or brands; no song lyrics or copyrighted quotes; CEFR-appropriate.
 Reply with ONE JSON object: {"title","hook","lines":[{"who","beat","text","expr","gesture"}],"keywords":[],"caption","hashtags":[],"link"}.
 expr is one of: happy smile, big laugh, surprised, thinking, confused, proud, embarrassed smile, agreeing nod, worried, annoyed, excited, deadpan. gesture is empty or one of: waving hello, pointing, thumbs up, arms crossed, facepalm, clapping, shrugging, explaining with hands, holding phone, thinking pose.`;
+const parseJSON = t => { const s = String(t || '').replace(/^```(json)?|```$/g, '').trim(); try { return JSON.parse(s); } catch (e) { const m = s.match(/\{[\s\S]*\}/); try { return m ? JSON.parse(m[0]) : null; } catch (e2) { return null; } } };
 
 // ---------- Khung giờ đăng ở Mỹ (giờ New York, tự xử lý EST/EDT) ----------
 export const SLOTS = [7, 8, 12, 19, 20];
@@ -319,8 +320,8 @@ const OPS = {
   async scriptGen(env, db, b) {
     const j = await getJob(db, b.id); if (!j) throw new Bad(404, 'not-found');
     if (!canMove(j.status, 'script')) throw new Bad(409, 'bad-transition', { from: j.status, to: 'script' });
-    const g = await runModel(env, PROMPT_SYS, `Format: ${j.format === 'lesson' ? 'YouTube lesson 16:9 (5–8 min, 6–8 situations)' : 'Short 9:16 (20–45 s)'}\nTopic: ${j.topic}${b.hint ? '\nEditor note: ' + String(b.hint).slice(0, 300) : ''}`, 0.8).catch(() => null); // Workers AI (Gemini bỏ 14/12/2026)
-    const raw = g && g.out, ai = !!(raw && Array.isArray(raw.lines) && raw.lines.length);
+    const g = await geminiCall(env, { systemInstruction: { parts: [{ text: PROMPT_SYS }] }, contents: [{ role: 'user', parts: [{ text: `Format: ${j.format === 'lesson' ? 'YouTube lesson 16:9 (5–8 min, 6–8 situations)' : 'Short 9:16 (20–45 s)'}\nTopic: ${j.topic}${b.hint ? '\nEditor note: ' + String(b.hint).slice(0, 300) : ''}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.8 } }).catch(() => null);
+    const raw = g && parseJSON(g.text), ai = !!(raw && Array.isArray(raw.lines) && raw.lines.length);
     const script = ai ? normScript(raw, j) : skeleton(j), check = checkScript(script, j.format);
     let job = await save(db, j, { status: 'script', script, error: ai ? null : 'ai-unavailable: dùng khung mẫu, sửa tay' });
     const st = await getSettings(db);
@@ -383,10 +384,10 @@ async function secretOk(env, given) {
 const NO_DB = new Set(['visionCheck', 'judgeScript', 'imageGen']);
 const CI = {
   // cine-render (news, owner 22/10 VIDEO-SCALE-PLAN §11): AI vision gate on 3 composited frames - does the presenter stand naturally in the scene?
-  // Workers AI llava vision (one image at a time; Gemini removed 14/12/2026). Images: base64 JPEG <= 180 KB each, max 4.
+  // Gemini vision from the key pool; fallback Workers AI llava (one image at a time). Images: base64 JPEG <= 180 KB each, max 4.
   // cine-render (news, owner 22/10 VIDEO-SCALE-PLAN §9/§12-14): AI judge of a lesson script - clarity at A2-B1, one idea, correct wrong->right logic,
   // short why, culturally neutral, simple English. Returns the model's JSON (scores 1-5 + issues); CI scripts/cine/script_judge.py decides.
-  async judgeScript(env, db, b) {   // Workers AI -> provider 'none' (CI skips, never rejects; Gemini removed 14/12/2026)
+  async judgeScript(env, db, b) {   // owner 23/10 fallback order: Workers AI -> Gemini (Lexkite key pool, reads D1) -> provider 'none' (CI skips, never rejects)
     const script = String(b.script || '').slice(0, 6000); if (!script) throw new Bad(400, 'script');
     const sys = 'You are a strict ESL teacher-editor reviewing a short English lesson video script for a GLOBAL audience of A2-B1 learners. Lines are spoken by two teachers; brackets describe on-screen cards. ' +
       'Score 1-5 each: clarity (easy to follow for A2-B1, short sentences, no word harder than the thing it explains), correctness (the marked-wrong line is really wrong or unnatural in this situation AND the marked-right line is natural American English here; the why is true), ' +
@@ -402,6 +403,10 @@ const CI = {
         tried.push('workers-ai:unparsed');
       } catch (e) { tried.push('workers-ai:' + String(e && e.message || e).slice(0, 80)); }
     } else tried.push('workers-ai:none');
+    if (b.gemini !== 0) {
+      const g = await geminiCall(env, { systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: script }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }).catch(e => { tried.push('gemini:' + String(e && e.message || e).slice(0, 60)); return null; });
+      if (g && g.text) { try { return { provider: 'gemini', out: JSON.parse(g.text.replace(/^```(json)?|```$/g, '')), tried }; } catch (e) { tried.push('gemini:unparsed'); } } else tried.push('gemini:no-answer');
+    }
     return { provider: 'none', out: null, tried, quota: tried.some(t => /4006|quota|429|exceeded|neuron/i.test(t)) };
   },
   // vocab-img (scripts/vocab-img/gen.mjs, việc nền ưu tiên thấp nhất): 1 ảnh FLUX-1-schnell bằng binding AI (tài khoản chính, neuron miễn phí).
@@ -414,11 +419,11 @@ const CI = {
       return r && r.image ? { provider: 'workers-ai-main', image: r.image } : { provider: 'none', error: 'empty' };
     } catch (e) { const m = String(e && e.message || e).slice(0, 120); if (/4006|daily free allocation|quota/i.test(m)) throw new Bad(429, 'quota'); return { provider: 'none', error: m }; }   // 3040 capacity = tạm thời → CI chuyển nhà khác
   },
-  async visionCheck(env, db, b) {   // Workers AI (Llama 3.2 Vision, one image at a time) -> 'none'
+  async visionCheck(env, db, b) {   // Workers AI (Llama 3.2 Vision, one image at a time) -> Gemini vision (key pool) -> 'none'
     const imgs = (Array.isArray(b.images) ? b.images : []).slice(0, 4).filter(x => typeof x === 'string' && x.length < 250000 && /^[A-Za-z0-9+/=]+$/.test(x));
     if (!imgs.length) throw new Bad(400, 'images');
     const q = String(b.question || '').slice(0, 2000); const tried = [];
-    if (env.AI && b.wai !== 0) {   // wai:0 (vocab-img giám khảo GỌI TÊN, JSON tự do) → bỏ Llama YES/NO; không còn Gemini nên trả 'none' (CI bỏ qua trung tính)
+    if (env.AI && b.wai !== 0) {   // wai:0 (vocab-img giám khảo GỌI TÊN, JSON tự do) → bỏ Llama YES/NO, đi thẳng Gemini
       const M = '@cf/meta/llama-3.2-11b-vision-instruct', frames = []; let err = '';
       // b.ask (≤ 400 ký tự, vocab-img QC): câu hỏi YES/NO riêng cho từng ảnh – NO = đạt; mặc định = câu hỏi người dẫn đứng tự nhiên (cine)
       const wq = typeof b.ask === 'string' && b.ask.trim() ? b.ask.slice(0, 400) : 'Look at the cartoon presenter. Does the presenter look like they stand ON or IN a table, desk, bed, sofa, water or a vehicle, or float, or have a clearly wrong size for the room? Answer only YES or NO, then one short reason.';
@@ -432,6 +437,11 @@ const CI = {
       if (frames.some(f => f.problem !== 'no answer')) return { provider: 'workers-ai-llama3.2-vision', text: JSON.stringify({ frames }), tried };
       tried.push('workers-ai:' + (err.slice(0, 80) || 'no answer'));
     } else tried.push('workers-ai:none');
+    if (b.gemini !== 0) {
+      const g = await geminiCall(env, { contents: [{ role: 'user', parts: [{ text: q }, ...imgs.map(d => ({ inline_data: { mime_type: 'image/jpeg', data: d } }))] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }).catch(e => { tried.push('gemini:' + String(e && e.message || e).slice(0, 60)); return null; });
+      if (g && g.text) return { provider: 'gemini', text: g.text, tried };
+      tried.push('gemini:no-answer');
+    }
     return { provider: 'none', text: null, tried, quota: tried.some(t => /4006|quota|429|exceeded|neuron/i.test(t)) };
   },
 

@@ -47,10 +47,10 @@ t('row: hạn mức theo pct (một nguồn), hộp thư/backlink tối đa warn
   assert.equal(M.row({ kind: 'copy', ok: false }), 'info'); assert.equal(M.row({ kind: 'mail', ok: true }), 'ok');
   assert.equal(M.row({ kind: 'errors', ok: false, n: 99 }), 'crit');
 });
-t('reports/stick/drive', () => {
+t('reports/stick/keys/drive', () => {
   assert.deepEqual([0, 1, 9, 10].map(M.reports), [null, 'info', 'info', 'warn']);
   assert.deepEqual([24, 25].map(M.stick), ['warn', 'ok']);
-  assert.equal(M.keys, undefined); // 14/12: khóa Gemini bỏ → không còn thẻ "khóa AI sẵn sàng"
+  assert.equal(M.keys({ set: false }), 'warn'); assert.equal(M.keys({ set: true, keys: [{ cooling: true }] }), 'crit'); assert.equal(M.keys({ set: true, keys: [{}] }), 'ok');
   assert.equal(M.drive([]), 'ok'); assert.equal(M.drive([{ level: 'warn' }]), 'warn'); assert.equal(M.drive([{ level: 'crit' }]), 'crit');
 });
 t('lvc: mức → class chip Kit', () => { assert.deepEqual(['crit', 'warn', 'info', 'ok', null].map(lvc), ['bad', 'warn', 'info', 'ok', '']); });
@@ -75,7 +75,7 @@ t('máy chủ: QUOTA_WARN/QUOTA_CRIT khớp máy khách, hàng capacity có pct,
   assert.ok(!/m\.pct (<|>=) (70|90)/.test(api), 'máy chủ còn số 70/90 viết tay');
 });
 t('mọi tab dùng METRICS: signals, Tổng quan, Sức khỏe, Dịch vụ', () => {
-  for (const re of [/add\(METRICS\.row\(r\)/, /METRICS\.reports\(rc\.new\)/, /METRICS\.quality\(q\)/, /METRICS\.stick\(stick\)/, /METRICS\.inbox\(inRow/, /METRICS\.ci\(rows\)/, /METRICS\.drive\(dl\)/, /meters\.filter\(m => [^\n]*METRICS\.quota/])
+  for (const re of [/add\(METRICS\.row\(r\)/, /METRICS\.reports\(rc\.new\)/, /METRICS\.quality\(q\)/, /METRICS\.stick\(stick\)/, /METRICS\.inbox\(inRow/, /METRICS\.ci\(rows\)/, /METRICS\.drive\(dl\)/, /METRICS\.keys\(gk\)/, /meters\.filter\(m => [^\n]*METRICS\.quota/])
     assert.ok(re.test(src), 'thiếu ' + re);
 });
 

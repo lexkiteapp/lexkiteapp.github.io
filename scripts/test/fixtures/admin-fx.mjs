@@ -9,6 +9,7 @@ const FX = {
   overview: { users: { total: 120, new7: 8, act1: 14, act7: 40, act30: 70 }, sessions: { today: 30, s7: 200, v7: 90, dur7: 180, pages7: 3.2 }, inbox: { open: 2 }, errors24: { kinds: 1, hits: 3 }, humans: { d1: 25, p1: 20, d7: 90, p7: 80, d30: 300, p30: 310 }, online: 4, excluded: 12, series: Array.from({ length: 14 }, (_, i) => ({ day: vday(NOW - (13 - i) * DAY), v: i * 2 })) },
   alerts: { rows: [{ name: 'Translate', ok: true, conclusion: 'success', at: NOW }, { name: 'Android build', ok: false, conclusion: 'failure', at: NOW - 3600e3, url: 'https://github.com/x' }] },
   quality: { score: 100, standard: 100, at: NOW, url: 'https://github.com/run', checks: [{ name: 'Unit tests', ok: true }, { name: 'Live site', ok: true }], history: [{ at: NOW, ok: true, url: 'https://github.com/r1' }, { at: NOW - DAY, ok: false, url: 'https://github.com/r2' }] },
+  geminiStatus: { set: true, keys: [{ last4: 'abcd', at: NOW - DAY, by: 'admin@example.com' }] },
   usage: { meters: [{ name: 'D1 storage', pct: 12, used: 60 * 1048576, cap: 500 * 1048576, unit: 'bytes' }] },
   config: { keys: CONFIG_KEYS, values: { banner: { k: 'banner', v: 'Maintenance tonight', at: NOW - 3600e3, by: 'admin@example.com' }, ai_user: { k: 'ai_user', v: '8', at: NOW - DAY, by: 'admin@example.com' }, hit_rate: { k: 'hit_rate', v: '', at: NOW - DAY, by: 'admin@example.com' } } },
   configSet: { ok: true, n: 3 },

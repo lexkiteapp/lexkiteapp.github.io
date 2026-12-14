@@ -625,7 +625,7 @@ def main():
     # (b) vòng 2: trượt giám khảo (không phải hàng chờ/trùng) mà chưa có ứng viên kế → vẽ ứng viên 2 rồi --recand trước khi vẽ lại thẻ mới
     json.dump({'items': [k for k in fails if res[k]['kind'] == 'scene' and not res[k].get('cands') and not any(str(x).startswith(('queue:', 'duplicate')) for x in res[k]['reasons'])]}, open(rcf, 'w'))
     if a.attempt == 1: json.dump({'items': fails}, open(os.path.join(a.dir, 'retry.json'), 'w'))
-    else: json.dump({'items': fails, '_note': 'trượt 2 lần → hàng chờ; giám khảo API (GrabCast vision) tuỳ chọn chỉ chấm hàng này'}, open(os.path.join(a.dir, 'queue.json'), 'w'))
+    else: json.dump({'items': fails, '_note': 'trượt 2 lần → hàng chờ; giám khảo API (GrabCast vision / Gemini) tuỳ chọn chỉ chấm hàng này'}, open(os.path.join(a.dir, 'queue.json'), 'w'))
     print(f'giám khảo cục bộ lần {a.attempt}: {sum(v["pass"] for v in res.values())}/{len(res)} đạt · {n} ảnh trong {mins:.1f} phút = {n / max(mins, 1e-3):.1f} ảnh/phút')
 
 if __name__ == '__main__':
