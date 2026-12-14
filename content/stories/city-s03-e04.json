@@ -1,0 +1,560 @@
+{
+ "id": "city-s03-e04",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 4,
+ "level": "A1",
+ "title": "The Locked Garden",
+ "summary": "A locked garden hides a clue, and clear requests help Emma and James find the way in.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-84c81ff7",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Olivia": "ama",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Locked Gate",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Where is the garden?",
+     "img": "c1-p01-16fe7a76",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I walk with you?",
+     "img": "c1-p02-68f449b3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at that green gate.",
+     "img": "c1-p03-3aab55eb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is the key.",
+     "img": "c1-p04-4d4c81e8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you open the gate?",
+     "img": "c1-p05-056bba74",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This key is wrong.",
+     "img": "c1-p06-97734052",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this flower real?",
+     "img": "c1-p07-4d327bb2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "No, but that tree is real.",
+     "img": "c1-p08-287f82e5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can see a bench.",
+     "img": "c1-p09-29465a2c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can walk around.",
+     "img": "c1-p10-9e2dead2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The garden wall is high.",
+     "img": "c1-p11-49747a55",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Why is that jacket there?",
+     "img": "c1-p12-358b6eb1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "garden",
+    "walk",
+    "gate",
+    "green",
+    "key",
+    "open",
+    "flower",
+    "tree",
+    "bench"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the gate?",
+     "options": [
+      "Green",
+      "Red",
+      "White"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Look at that green gate.\""
+    },
+    {
+     "q": "Does the first key work?",
+     "options": [
+      "Yes",
+      "No",
+      "It breaks"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"No\"."
+    },
+    {
+     "q": "What is on the bench?",
+     "options": [
+      "A cup",
+      "A bag",
+      "A jacket"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A jacket\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is on the bench?"
+   },
+   "say": {
+    "q": "Ask where the garden is.",
+    "a": [
+     "Where is the garden?",
+     "Where can I find the garden?"
+    ]
+   }
+  },
+  {
+   "title": "The Spare Key",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "I can open the garden.",
+     "img": "c2-p01-90181a5b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the garden key?",
+     "img": "c2-p02-64be9e84",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "No, that key is for storage.",
+     "img": "c2-p03-1c6dbbb5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I close this window?",
+     "img": "c2-p04-38f5070e",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, please close it.",
+     "img": "c2-p05-8c8ec094",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That plant needs water.",
+     "img": "c2-p06-c0eba624",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Here is some water.",
+     "img": "c2-p07-6ef8115e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I water the plant?",
+     "img": "c2-p08-0c5eb5bb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look under the green pot.",
+     "img": "c2-p09-9cdc6e3a",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Here is the spare key.",
+     "img": "c2-p10-05789569",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we open it now?",
+     "img": "c2-p11-18423d01",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "This flowerpot looks like a bell.",
+     "img": "c2-p12-543967fc",
+     "h": 810
+    }
+   ],
+   "words": [
+    "garden",
+    "open",
+    "key",
+    "close",
+    "plant",
+    "water",
+    "green",
+    "storage",
+    "pot",
+    "spare",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "What needs water?",
+     "options": [
+      "A plant",
+      "A chair",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"That plant needs water.\""
+    },
+    {
+     "q": "Where is the spare key?",
+     "options": [
+      "In a bag",
+      "Under a pot",
+      "On a bench"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Look under the green pot.\""
+    },
+    {
+     "q": "What shape is the flowerpot?",
+     "options": [
+      "A star",
+      "A cup",
+      "A bell"
+     ],
+     "answer": 2,
+     "explain": "Olivia says, \"This flowerpot looks like a bell.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What shape is the pot?"
+   },
+   "say": {
+    "q": "Ask to water a plant.",
+    "a": [
+     "Can I water the plant?",
+     "May I water the plant?"
+    ]
+   }
+  },
+  {
+   "title": "Under the Tree",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can we walk inside?",
+     "img": "c3-p01-e7dd64f7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The garden is beautiful.",
+     "img": "c3-p02-731e415a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this your jacket?",
+     "img": "c3-p03-a4996e72",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, my jacket is clean now.",
+     "img": "c3-p04-d693f043",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I sit on this bench?",
+     "img": "c3-p05-ef83f4cf",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, under the tree.",
+     "img": "c3-p06-ec2dc1de",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This flower is yellow.",
+     "img": "c3-p07-88315bfe",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I plant flowers every spring.",
+     "img": "c3-p08-a5bb344f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Do you water them daily?",
+     "img": "c3-p09-84b8d0b7",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, when the ground is dry.",
+     "img": "c3-p10-fcba8e69",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Here is your green bag.",
+     "img": "c3-p11-6387cd69",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Look at this old flowerpot.",
+     "img": "c3-p12-0e36ed5d",
+     "h": 810
+    }
+   ],
+   "words": [
+    "walk",
+    "garden",
+    "bench",
+    "tree",
+    "flower",
+    "plant",
+    "water",
+    "green"
+   ],
+   "quiz": [
+    {
+     "q": "Who owns the jacket?",
+     "options": [
+      "Nora",
+      "Emma",
+      "Olivia"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "Where can James sit?",
+     "options": [
+      "In the lobby",
+      "Under the tree",
+      "At the gate"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Yes, under the tree.\""
+    },
+    {
+     "q": "When does Nora plant flowers?",
+     "options": [
+      "Winter",
+      "Autumn",
+      "Spring"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"I plant flowers every spring.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is on the pot?"
+   },
+   "say": {
+    "q": "Ask to sit on a bench.",
+    "a": [
+     "Can I sit on this bench?",
+     "May I sit here?"
+    ]
+   }
+  },
+  {
+   "title": "The Familiar Bell",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Is this flower on your shirt?",
+     "img": "c4-p01-4bf1f70c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, it is our old flower.",
+     "img": "c4-p02-3d187e52",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I plant one here?",
+     "img": "c4-p03-2527abf4",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, near the tree.",
+     "img": "c4-p04-18a9654e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My hands are dirty now.",
+     "img": "c4-p05-18b8a1d9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Here is a clean cloth.",
+     "img": "c4-p06-b6923bea",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Please close the gate later.",
+     "img": "c4-p07-dc975e25",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this bench for everyone?",
+     "img": "c4-p08-deb6ca2c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, everyone can sit here.",
+     "img": "c4-p09-7d8ecb62",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Do you know this bell?",
+     "img": "c4-p10-eddd7ee6",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I know that bell.",
+     "img": "c4-p11-d0bf7be6",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Ask Olivia about the old room.",
+     "img": "c4-p12-b0b4569c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "flower",
+    "plant",
+    "tree",
+    "gate",
+    "close",
+    "bench",
+    "cloth",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "What is dirty?",
+     "options": [
+      "James’s hands",
+      "The bell",
+      "The jacket"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"James’s hands\"."
+    },
+    {
+     "q": "Who knows the bell?",
+     "options": [
+      "Emma",
+      "Nora",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "Who should Emma ask?",
+     "options": [
+      "Victor",
+      "Leo",
+      "Olivia"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Ask Olivia about the old room.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is Nora holding?"
+   },
+   "say": {
+    "q": "Ask someone about a bell.",
+    "a": [
+     "Do you know this bell?",
+     "Is this your bell?"
+    ]
+   }
+  }
+ ]
+}

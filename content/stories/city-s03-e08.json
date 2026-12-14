@@ -1,0 +1,561 @@
+{
+ "id": "city-s03-e08",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 8,
+ "level": "A2",
+ "title": "The Double-Booked Reunion",
+ "summary": "A double-booked reunion needs careful planning so that a surprise can still happen.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-3df197c3",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Olivia": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Nora": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Two Events, One Room",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "Could you check the meeting schedule?",
+     "img": "c1-p01-5915c2bd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Our group needs space for twelve people.",
+     "img": "c1-p02-8c654488",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Who will attend the meeting before ours?",
+     "img": "c1-p03-35443bad",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I can invite their leader to discuss this.",
+     "img": "c1-p04-0b2ef8e0",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Every member helped organize our first party.",
+     "img": "c1-p05-9390cef9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I would like to offer them another room.",
+     "img": "c1-p06-df48e294",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we agree on a later time?",
+     "img": "c1-p07-f93f22d7",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The cake recipe brings back happy memories.",
+     "img": "c1-p08-c2b94291",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Their meeting is running late.",
+     "img": "c1-p09-55a60cce",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What happened to our original schedule?",
+     "img": "c1-p10-98a51fd7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to protect the cake from heat.",
+     "img": "c1-p11-164c60fb",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Victor has a photo of the old room.",
+     "img": "c1-p12-48de7b27",
+     "h": 810
+    }
+   ],
+   "words": [
+    "schedule",
+    "space",
+    "group",
+    "attend",
+    "invite",
+    "discuss",
+    "organize",
+    "member",
+    "offer",
+    "agree",
+    "photo"
+   ],
+   "quiz": [
+    {
+     "q": "How many people need space?",
+     "options": [
+      "Six",
+      "Two",
+      "Twelve"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Our group needs space for twelve people.\""
+    },
+    {
+     "q": "Why is the room unavailable?",
+     "options": [
+      "A meeting runs late",
+      "It is closed forever",
+      "The cake is missing"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A meeting runs late\"."
+    },
+    {
+     "q": "Who has an old photograph?",
+     "options": [
+      "Olivia",
+      "Victor",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Olivia says, \"Victor has a photo of the old room.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is inside the drawer?"
+   },
+   "say": {
+    "q": "Ask someone to check the meeting schedule.",
+    "a": [
+     "Could you check the meeting schedule?",
+     "Can you check the schedule, please?"
+    ]
+   }
+  },
+  {
+   "title": "The Temporary Lounge",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "This group used to meet beside the garden.",
+     "img": "c2-p01-776a2ba1",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I remember every member except this one.",
+     "img": "c2-p02-cd3a0977",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we invite everyone in the photo?",
+     "img": "c2-p03-c17c4621",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Some people cannot attend until this evening.",
+     "img": "c2-p04-746296f0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We could organize a smaller welcome first.",
+     "img": "c2-p05-a164c2d8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's discuss that idea with Olivia.",
+     "img": "c2-p06-8d1be281",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I can offer the lounge until six.",
+     "img": "c2-p07-68d84bab",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is enough space for the cake.",
+     "img": "c2-p08-df85919b",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I agree, but we need more chairs.",
+     "img": "c2-p09-efc3dd7f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The baker used a special ingredient.",
+     "img": "c2-p10-66067ca1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "At least the sugar survived our journey.",
+     "img": "c2-p11-1a47148b",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Why is this chair facing the wall?",
+     "img": "c2-p12-ce3fe21e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "group",
+    "member",
+    "invite",
+    "photo",
+    "attend",
+    "organize",
+    "discuss",
+    "offer",
+    "space",
+    "agree",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "When is the lounge available until?",
+     "options": [
+      "Six",
+      "Nine",
+      "Twelve"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"I can offer the lounge until six.\""
+    },
+    {
+     "q": "What does Nora need?",
+     "options": [
+      "More keys",
+      "More chairs",
+      "More flour"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"I agree, but we need more chairs.\""
+    },
+    {
+     "q": "What is unusual about one chair?",
+     "options": [
+      "It is broken",
+      "It is pink",
+      "It faces the wall"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"It faces the wall\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Which way does the lone chair face?"
+   },
+   "say": {
+    "q": "Ask for another room.",
+    "a": [
+     "Could we use another room?",
+     "I would like to book another room."
+    ]
+   }
+  },
+  {
+   "title": "A Circle of Chairs",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "We can organize the chairs in a circle.",
+     "img": "c3-p01-18a17880",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This space feels much more welcoming now.",
+     "img": "c3-p02-9cada577",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can offer my chair to Nora.",
+     "img": "c3-p03-aa8f65f5",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Let's invite the others when everything is ready.",
+     "img": "c3-p04-37aeb0fa",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The other group will finish at six.",
+     "img": "c3-p05-a3d45d03",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we discuss the new schedule now?",
+     "img": "c3-p06-35d1c531",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "One member always brought the brass bell.",
+     "img": "c3-p07-cf60e2d8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Will that person attend tonight?",
+     "img": "c3-p08-8f46dd28",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I agree that we should wait for everyone.",
+     "img": "c3-p09-24f0f89a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We still have flour on this bag.",
+     "img": "c3-p10-d8b167e5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I thought that was my new decoration.",
+     "img": "c3-p11-c6270152",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "There is something behind this photo.",
+     "img": "c3-p12-22586e5a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "organize",
+    "space",
+    "offer",
+    "invite",
+    "group",
+    "schedule",
+    "discuss",
+    "member",
+    "attend",
+    "agree",
+    "photo",
+    "decoration"
+   ],
+   "quiz": [
+    {
+     "q": "How are the chairs arranged?",
+     "options": [
+      "Outside",
+      "In a circle",
+      "In a line"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"We can organize the chairs in a circle.\""
+    },
+    {
+     "q": "What did a member bring?",
+     "options": [
+      "A bus ticket",
+      "A jacket",
+      "A brass bell"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"One member always brought the brass bell.\""
+    },
+    {
+     "q": "What does Victor find?",
+     "options": [
+      "Something behind the photo",
+      "A new cake",
+      "A lost phone"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"There is something behind this photo.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is Victor lifting?"
+   },
+   "say": {
+    "q": "Suggest a new time.",
+    "a": [
+     "Could we meet at six?",
+     "How about meeting at six?"
+    ]
+   }
+  },
+  {
+   "title": "The Missing Face",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "This little flower belongs to our old club.",
+     "img": "c4-p01-7488d7a2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you check the back of the frame?",
+     "img": "c4-p02-cd2b1b57",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The picture has faded near the corner.",
+     "img": "c4-p03-ffef08ab",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A print shop might help us tomorrow.",
+     "img": "c4-p04-5a79066f",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The large room is ready at last.",
+     "img": "c4-p05-d5abed4c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We can move the cake together.",
+     "img": "c4-p06-236f439b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I would like to keep this flower safe.",
+     "img": "c4-p07-a9d79592",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We finally have a table for everyone.",
+     "img": "c4-p08-937096c3",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The tea is ready for our guests.",
+     "img": "c4-p09-05eb4c24",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Please leave one chair beside the window.",
+     "img": "c4-p10-e43c2bf8",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Someone important used to sit there.",
+     "img": "c4-p11-9f3eef71",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who is the missing face in this picture?",
+     "img": "c4-p12-ee1ab064",
+     "h": 810
+    }
+   ],
+   "words": [
+    "beside",
+    "fade"
+   ],
+   "quiz": [
+    {
+     "q": "What was behind the frame?",
+     "options": [
+      "A key",
+      "A coin",
+      "A pressed sunflower"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A pressed sunflower\"."
+    },
+    {
+     "q": "Where might they get help?",
+     "options": [
+      "A print shop",
+      "A bank",
+      "A station"
+     ],
+     "answer": 0,
+     "explain": "James says, \"A print shop might help us tomorrow.\""
+    },
+    {
+     "q": "Which chair stays empty?",
+     "options": [
+      "The one in the kitchen",
+      "The one by the window",
+      "The one by the door"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"Please leave one chair beside the window.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is faded in the picture?"
+   },
+   "say": {
+    "q": "Ask for help with a faded photograph.",
+    "a": [
+     "Could you help me with this photo?",
+     "Can you restore this picture?"
+    ]
+   }
+  }
+ ]
+}

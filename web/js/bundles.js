@@ -37,6 +37,7 @@
     city: ['cpack/stories/comic.js'], // 🏙️ truyện tranh LexKite City – nạp trong stories/ui.js khi cờ city bật (docs/specs/lexkite-city.md)
     city1: ['cpack/stories/city.js'], // dữ liệu từng seri, chỉ tải seri đang mở
     city2: ['cpack/stories/city-s02.js'],
+    city3: ['cpack/stories/city-s03.js'],
     city4: ['cpack/stories/city-s04.js'],
     city6: ['cpack/stories/city-s06.js'],
     city7: ['cpack/stories/city-s07.js'],
