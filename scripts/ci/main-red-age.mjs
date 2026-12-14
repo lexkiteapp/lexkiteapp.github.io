@@ -3,7 +3,7 @@
 // Hết đỏ → tự đóng issue. Không mở lặp (1 issue mở / workflow). Chạy cùng main-red-retry.yml (nhịp 30 phút).
 //   node scripts/ci/main-red-age.mjs [--dry]     Env: GITHUB_TOKEN, GITHUB_REPOSITORY.   Test thuần: scripts/test/main-guards.mjs (redSince, issueFor).
 import { isMain } from '../lib/is-main.mjs';
-import { ghFetch, yieldToGate } from '../lib/retry5xx.mjs';
+import { ghFetch, yieldToGate } from './gh-api.mjs';
 import { AUTO_EVENTS } from './main-red-sweep.mjs';
 
 export const LABEL = 'main-red', MAX_AGE_H = 24, MIN_REDS = 2, SKIP = new Set(['cancelled', 'skipped']);

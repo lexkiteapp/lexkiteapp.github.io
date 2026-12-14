@@ -8,7 +8,7 @@
 //   yield-streak – workflow XANH mà sản lượng dưới sàn lượt (infra/yield-floors.json minRun) N lượt liền → 1 issue `yield-zero` mỗi workflow (marker yield-streak:<id>), tự đóng khi hồi (health-board.yml gọi hằng ngày)
 //   stale-ci  – issue `ci-failure` mở > 12 giờ mà chưa PR nào liên kết → nhãn `p0` + 1 comment, ghi vào bản tin ci-triage (10/11: issue đỏ
 //               nằm nhiều ngày không ai nhận). ci-triage sweep gọi mỗi giờ (staleCiRun); chạy tay: node scripts/ci/guards.mjs stale-ci
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch, ghList } from './gh-api.mjs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -106,16 +106,17 @@ async function api(p, { method = 'GET', body } = {}) {
   if (!r.ok && r.status !== 204) throw Object.assign(new Error(`${method} ${p} → ${r.status} ${(await r.text()).slice(0, 200)}`), { status: r.status });
   return r.status === 204 ? null : r.json();
 }
+const apiList = (p, key = null) => ghList(`https://api.github.com/repos/${REPO}${p}`, key, { headers: { authorization: `Bearer ${process.env.GITHUB_TOKEN}`, accept: 'application/vnd.github+json' } });   // R3: luôn mảng hoặc GhError
 async function syncIssue({ label, title, body, needed }) {
   if (needed === null) return 'giữ nguyên';
-  const ex = ((await api(`/issues?state=open&labels=${label}&per_page=1`)) || [])[0];
+  const ex = (await apiList(`/issues?state=open&labels=${label}&per_page=1`))[0];
   const act = issueAction(needed, ex);
   if (act === 'create') await api('/issues', { method: 'POST', body: { title, body, labels: [label] } });
   if (act === 'update') await api(`/issues/${ex.number}`, { method: 'PATCH', body: { title, body } });
   if (act === 'close') { await api(`/issues/${ex.number}/comments`, { method: 'POST', body: { body: 'Đã xanh lại – tự đóng.' } }); await api(`/issues/${ex.number}`, { method: 'PATCH', body: { state: 'closed' } }); }
   return act;
 }
-async function prFiles(n) { const f = await api(`/pulls/${n}/files?per_page=100`); return f.map(x => x.filename); }
+async function prFiles(n) { const f = await apiList(`/pulls/${n}/files?per_page=100`); return f.map(x => x.filename); }
 const arg = (k, d = '') => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 
 async function main() {
@@ -141,7 +142,7 @@ async function main() {
     console.log('budget:', low.length, await syncIssue({ label: 'budget-low', needed: low.length > 0, title: `Ngân sách sắp hết: ${low.map(h => h.name).join(', ')}`, body: `Dùng ≥ 95 % trần: dư < 5 KB hoặc < 5 % (vàng, chưa đỏ; mục tiêu main chừa ≥ 3 %):\n\n${low.map(h => `- **${h.name}**: ${kb(h.used)} / ${kb(h.cap)} – còn ${kb(h.free)}`).join('\n')}\n\nKhông nâng ngân sách: rà dữ liệu trùng/thừa, chuyển sang tải lười. PR thêm byte nên chờ tới khi có chỗ (hai PR xanh riêng cộng lại có thể vượt – 05/11 374/374 KB).` }));
   } else if (cmd === 'wip') {
     const n = +arg('pr'); let pr, open;
-    try { pr = await api(`/pulls/${n}`); open = (await api('/pulls?state=open&per_page=100')).filter(p => p.number !== n).length; }
+    try { pr = await api(`/pulls/${n}`); open = (await apiList('/pulls?state=open&per_page=100')).filter(p => p.number !== n).length; }
     catch (e) { if (e.status === 403 || e.status === 429) { console.log(`::warning::wip-guard: không đọc được PR (${e.message.slice(0, 80)}) – hạn mức/quyền token, không xác định → không đóng băng, job không đỏ`); return; } throw e; } // 26/11: 403 làm đỏ cứng #2165
     const labels = pr.labels.map(l => l.name);
     const v = wipVerdict({ openCount: open, labels });
@@ -154,8 +155,8 @@ async function main() {
     }
   } else if (cmd === 'web-daily') {
     const since = Date.now() - 864e5;
-    const closed = (await api('/pulls?state=closed&sort=updated&direction=desc&per_page=100')).filter(p => p.merged_at && Date.parse(p.merged_at) > since);
-    const open = await api('/pulls?state=open&per_page=100');
+    const closed = (await apiList('/pulls?state=closed&sort=updated&direction=desc&per_page=100')).filter(p => p.merged_at && Date.parse(p.merged_at) > since);
+    const open = await apiList('/pulls?state=open&per_page=100');
     let merged = 0, openWeb = 0;
     for (const p of closed) if (touchesWeb(await prFiles(p.number))) merged++;
     for (const p of open) if (touchesWeb(await prFiles(p.number))) openWeb++;

@@ -1,7 +1,7 @@
 // Số shard động cho việc nền nặng CPU (audio.yml – Kokoro): dùng hết runner rảnh nhưng luôn chừa RESERVE cho check PR (docs/CI-RUNNERS.md).
 //   shards = max(1, min(CAP, TOTAL − job đang chạy − RESERVE, ⌈việc / PER⌉))
 //   GITHUB_TOKEN=… node scripts/ci/shards.mjs --left N [--per 1500] [--cap 24] [--min 1: sàn khi CI đầy]   → in JSON mảng [0..shards-1]; lỗi API → coi như bận hết (1 shard)
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch } from './gh-api.mjs';
 export const TOTAL = 40, RESERVE = 8;
 // min (mặc định 1): sàn shard khi CI đầy – việc dài (audio: 1 shard = 1 giờ+) thà xếp hàng vài shard nhỏ còn hơn 1 shard khổng lồ; không bao giờ quá ⌈việc/per⌉ hay cap.
 export const shardCount = ({ left, busy, per = 1500, cap = 24, min = 1 }) => { const need = Math.max(1, Math.min(cap, Math.ceil(left / per))); return Math.max(Math.min(min, need), Math.min(need, TOTAL - busy - RESERVE)); };

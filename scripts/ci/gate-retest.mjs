@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
+import { ghFetch } from './gh-api.mjs';   // R3: một client (chạy từ cây scripts/{ci,lib} chép từ main – gate-retest.yml)
 
 export const CONTEXT = 'gate-retest';
 export const WORKFLOW = 'gate-retest.yml';
@@ -99,7 +100,7 @@ async function main() {
       state = bad.length ? 'failure' : 'success';
       description = (bad.length ? `main@${tagOf(main)}: ${bad.length}/${R.results.length} test cổng đỏ trên head PR: ${bad.map(x => x.cmd.split(/\s+/)[1].replace('scripts/test/', '')).join(', ')}` : `main@${tagOf(main)}: ${R.results.length} test cổng đổi đạt trên head PR – không cần gộp main`).slice(0, 140);
     } catch (e) { /* giữ failure = bất định */ }
-    const r = await fetch(`https://api.github.com/repos/${repo}/statuses/${sha}`, { method: 'POST', headers: { Authorization: `Bearer ${tok}`, Accept: 'application/vnd.github+json' }, body: JSON.stringify({ state, context: CONTEXT, description }) });
+    const r = await ghFetch(`https://api.github.com/repos/${repo}/statuses/${sha}`, { method: 'POST', headers: { Authorization: `Bearer ${tok}`, Accept: 'application/vnd.github+json' }, body: JSON.stringify({ state, context: CONTEXT, description }) });
     console.log(`status ${CONTEXT} → ${state} (${r.status}): ${description}`);
   }
 }

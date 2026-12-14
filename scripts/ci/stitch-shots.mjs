@@ -11,7 +11,7 @@ import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node
 import { isMain } from '../lib/is-main.mjs';
 import { r2Config, r2Put, r2List, r2Delete, sha256hex } from '../lib/media-store.mjs';
 import { s3Secret, tokenId } from '../cdn/creds.mjs';
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch } from './gh-api.mjs';
 
 export const MARKER = '<!-- stitch-shots -->', BUCKET = 'lexkite-report-shots', PREFIX = 'ci-shots/', TTL_DAYS = 14, LINK_SECS = 7 * 86400, MAX_FILES = 120;
 // cột → [thư mục, mẫu tên tệp (nhóm 1 = tên màn), nhãn]. Bản nhỏ (sm-*) trước: nhẹ, đủ đọc.
