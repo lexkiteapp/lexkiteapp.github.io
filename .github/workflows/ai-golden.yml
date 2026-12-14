@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       only: { description: 'Tuyến: gem,wai', default: 'gem,wai' }
+      model: { description: 'Chỉ đo model khớp regex (vd mistral) – lặp nhanh khi tinh chỉnh; rỗng = tất cả', default: '' }
   pull_request:
     paths:
       - 'functions/api/_aichain.js'
@@ -28,9 +29,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node scripts/ai-golden/run.mjs --only "$LX_IN1" --out reports/ai-golden.json
+      - run: node scripts/ai-golden/run.mjs --only "$LX_IN1" --model "$LX_IN2" --out reports/ai-golden.json
         env:
           LX_IN1: ${{ github.event.inputs.only || 'gem,wai' }}
+          LX_IN2: ${{ github.event.inputs.model || '' }}
           GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
           CF_POOL: ${{ secrets.CF_POOL }}
           CF_POOL_HOLD: ${{ vars.CF_POOL_HOLD }}
