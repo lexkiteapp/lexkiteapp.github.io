@@ -1,13 +1,13 @@
 {
  "tl": "ko",
- "points": 250,
- "migrated": 250,
- "passing": 250,
+ "points": 260,
+ "migrated": 260,
+ "passing": 260,
  "notMigrated": 0,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 250,
+  "ofMigrated": 260,
   "typesAvailable": [
    "cloze"
   ]
@@ -262,7 +262,17 @@
   "guess-eul-georyo",
   "hope-gi-barada",
   "just-need-myeon-doeda",
-  "tends-gi-ilssuida"
+  "tends-gi-ilssuida",
+  "according-e-uihamyeon",
+  "after-eun-daeume",
+  "even-if-eulji-ra-do",
+  "insist-danikka",
+  "manage-eo-naeda",
+  "no-way-eul-ri-manmuhada",
+  "not-gonna-eul-ge-anira",
+  "recall-deonde",
+  "resolve-eoyaji",
+  "seems-eul-moyangida"
  ],
  "errors": 0
 }

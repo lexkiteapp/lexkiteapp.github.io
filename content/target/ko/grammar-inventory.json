@@ -8511,6 +8511,406 @@
      "en": "When I was a university student, I would often stay up all night before exams."
     }
    ]
+  },
+  {
+   "id": "according-e-uihamyeon",
+   "level": "B1",
+   "area": "report",
+   "name": "-에 의하면 (according to)",
+   "can_do_en": "Can report news or information by naming its source, such as 'According to the weather forecast, it will rain tomorrow', in a polite sentence.",
+   "example": "일기예보에 의하면 내일 비가 온대요.",
+   "example_en": "According to the weather forecast, it will rain tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 에 의하면 + 전달하는 말(-ㄴ/는다고 해요 · -대요) · 정보의 출처만 · 내 의견 ✗ · 에 따르면과 비슷",
+   "mistakes": [
+    {
+     "wrong": "뉴스에 의해서 내일 비가 온대요.",
+     "right": "뉴스에 의하면 내일 비가 온대요."
+    },
+    {
+     "wrong": "제 생각에 의하면 이 영화는 재미있대요.",
+     "right": "제 생각에는 이 영화가 재미있어요."
+    },
+    {
+     "wrong": "통계를 의하면 1인 가구가 늘고 있대요.",
+     "right": "통계에 의하면 1인 가구가 늘고 있대요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "일기예보에 의하면 내일 비가 온대요.",
+     "en": "According to the weather forecast, it will rain tomorrow."
+    },
+    {
+     "s": "선생님 말씀에 의하면 이번 시험은 어렵대요.",
+     "en": "According to the teacher, this exam is difficult."
+    },
+    {
+     "s": "통계에 의하면 한국의 1인 가구가 계속 늘고 있대요.",
+     "en": "According to statistics, one-person households in Korea keep increasing."
+    }
+   ]
+  },
+  {
+   "id": "after-eun-daeume",
+   "level": "B1",
+   "area": "conn",
+   "name": "-(으)ㄴ 다음에 (after doing)",
+   "can_do_en": "Can say what happens after finishing an action, such as 'After I eat, I take medicine', in a polite sentence.",
+   "example": "밥을 먹은 다음에 약을 드세요.",
+   "example_en": "Please take the medicine after you eat.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간(받침○) + 은 다음에 · 어간(받침×/ㄹ) + ㄴ 다음에 · 동작동사만 · 뒤 문장 시제는 자유",
+   "mistakes": [
+    {
+     "wrong": "밥을 먹는 다음에 약을 드세요.",
+     "right": "밥을 먹은 다음에 약을 드세요."
+    },
+    {
+     "wrong": "케이크를 만들은 다음에 촛불을 켰어요.",
+     "right": "케이크를 만든 다음에 촛불을 켰어요."
+    },
+    {
+     "wrong": "집에 가기 다음에 전화할게요.",
+     "right": "집에 간 다음에 전화할게요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "밥을 먹은 다음에 약을 드세요.",
+     "en": "Please take the medicine after you eat."
+    },
+    {
+     "s": "수업이 끝난 다음에 친구를 만나요.",
+     "en": "I meet my friend after class ends."
+    },
+    {
+     "s": "이 일을 마친 다음에 쉬겠습니다.",
+     "en": "After I finish this work, I will rest."
+    }
+   ]
+  },
+  {
+   "id": "even-if-eulji-ra-do",
+   "level": "C1",
+   "area": "contrast",
+   "name": "-(으)ㄹ지라도 (even if, formal)",
+   "can_do_en": "Can concede a possible difficulty in formal speech or writing, such as 'Even if we fail, we will not give up', and state a firm resolve.",
+   "example": "실패할지라도 포기하지 않겠습니다.",
+   "example_en": "Even if I fail, I will not give up.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "어간(받침×·ㄹ) + ㄹ지라도 · 받침○ + 을지라도 · 명사 + 일지라도 · 문어체 · 뒤에 의지·결과 대비",
+   "mistakes": [
+    {
+     "wrong": "비록 어려운지라도 포기하지 않겠습니다.",
+     "right": "비록 어려울지라도 포기하지 않겠습니다."
+    },
+    {
+     "wrong": "비록 학생이지라도 책임감이 강합니다.",
+     "right": "비록 학생일지라도 책임감이 강합니다."
+    },
+    {
+     "wrong": "아무리 일이 힘들을지라도 최선을 다하겠습니다.",
+     "right": "아무리 일이 힘들지라도 최선을 다하겠습니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "실패할지라도 포기하지 않겠습니다.",
+     "en": "Even if I fail, I will not give up."
+    },
+    {
+     "s": "비록 가난할지라도 그들은 행복하게 살았다.",
+     "en": "Even though they were poor, they lived happily."
+    },
+    {
+     "s": "아무리 어려울지라도 끝까지 해냅니다.",
+     "en": "However difficult it may be, I will see it through."
+    }
+   ]
+  },
+  {
+   "id": "insist-danikka",
+   "level": "B2",
+   "area": "disc",
+   "name": "-(ㄴ/는)다니까(요) (I'm telling you)",
+   "can_do_en": "Can insist on something already said, such as 'I'm telling you, this is the right way', by repeating it with emphasis in a casual or polite sentence.",
+   "example": "이 길이 맞다니까요.",
+   "example_en": "I'm telling you, this is the right way.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + ㄴ/는다니까(요) · 형용사 + 다니까(요) · 명사 + (이)라니까(요) · 과거 -았/었다니까(요)",
+   "mistakes": [
+    {
+     "wrong": "저는 정말 아무거나 잘 먹다니까요.",
+     "right": "저는 정말 아무거나 잘 먹는다니까요."
+    },
+    {
+     "wrong": "이 가방은 진짜 가죽라니까요.",
+     "right": "이 가방은 진짜 가죽이라니까요."
+    },
+    {
+     "wrong": "제가 직접 만드는다니까요.",
+     "right": "제가 직접 만든다니까요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 길이 맞다니까요. 저를 믿으세요.",
+     "en": "I'm telling you, this is the right way. Trust me."
+    },
+    {
+     "s": "내가 간다니까 왜 못 믿어요?",
+     "en": "I said I'm going, so why don't you believe me?"
+    },
+    {
+     "s": "어제 분명히 제가 먼저 도착했다니까요.",
+     "en": "I'm telling you, I definitely arrived first yesterday."
+    }
+   ]
+  },
+  {
+   "id": "manage-eo-naeda",
+   "level": "B2",
+   "area": "verb",
+   "name": "-아/어 내다 (manage to finish / carry through)",
+   "can_do_en": "Can say that someone managed to get through something difficult and succeeded, such as 'I managed to endure the hard training', in a polite sentence.",
+   "example": "힘든 훈련을 끝까지 견뎌 냈어요.",
+   "example_en": "I managed to endure the hard training to the end.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + 아/어 + 내다 · 어려움을 이기고 끝내 해냄 · 보통 과거 냈어요 · 힘든 일에만 사용",
+   "mistakes": [
+    {
+     "wrong": "어제 밥을 먹어 냈어요.",
+     "right": "어제 힘든 일을 끝까지 해 냈어요."
+    },
+    {
+     "wrong": "그는 어려운 시험을 합격해서 냈어요.",
+     "right": "그는 어려운 시험에 합격해 냈어요."
+    },
+    {
+     "wrong": "너무 힘들어서 중간에 포기해 냈어요.",
+     "right": "너무 힘들어서 중간에 포기해 버렸어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "힘든 훈련을 끝까지 견뎌 냈어요.",
+     "en": "I managed to endure the hard training to the end."
+    },
+    {
+     "s": "어려운 수학 문제를 혼자서 풀어 냈습니다.",
+     "en": "I managed to solve the difficult maths problem by myself."
+    },
+    {
+     "s": "회의 전날 밤에 새로운 아이디어를 짜 냈어요.",
+     "en": "The night before the meeting, I managed to come up with a new idea."
+    }
+   ]
+  },
+  {
+   "id": "no-way-eul-ri-manmuhada",
+   "level": "C1",
+   "area": "guess",
+   "name": "-(으)ㄹ 리(가) 만무하다 (there's no way that)",
+   "can_do_en": "Can firmly state that something is certainly impossible, such as 'There is no way he would lie', in a polite sentence.",
+   "example": "그가 거짓말을 할 리가 만무해요.",
+   "example_en": "There is no way he would lie.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + (으)ㄹ 리(가) 만무하다 · N + 일 리 · 과거 -았/었을 리 · ㄹ 받침은 그대로(살 리) · 확신 · 격식·문어",
+   "mistakes": [
+    {
+     "wrong": "그가 거짓말을 한 리가 만무해요.",
+     "right": "그가 거짓말을 할 리가 만무해요."
+    },
+    {
+     "wrong": "그가 약속을 어길 수가 만무해요.",
+     "right": "그가 약속을 어길 리가 만무해요."
+    },
+    {
+     "wrong": "그 사람이 이 동네에서 살을 리가 만무해요.",
+     "right": "그 사람이 이 동네에서 살 리가 만무해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그렇게 성실한 사람이 약속을 어길 리가 만무해요.",
+     "en": "There is no way such a diligent person would break a promise."
+    },
+    {
+     "s": "그 시간에 도서관이 열려 있었을 리 만무합니다.",
+     "en": "There is no way the library was open at that time."
+    },
+    {
+     "s": "처음 배운 아이가 이 곡을 완벽하게 칠 리가 만무해요.",
+     "en": "There is no way a child who just learned it could play this piece perfectly."
+    }
+   ]
+  },
+  {
+   "id": "not-gonna-eul-ge-anira",
+   "level": "B2",
+   "area": "contrast",
+   "name": "-(으)ㄹ 게 아니라 (instead of …ing / rather than)",
+   "can_do_en": "Can suggest a better action in place of the one being done or considered, such as 'Instead of just waiting, let's go ourselves', in a polite sentence.",
+   "example": "고민할 게 아니라 지금 바로 시작하세요.",
+   "example_en": "Instead of agonizing over it, start right now.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + (으)ㄹ 게 아니라 + 다른 행동 (ㄹ 받침 어간은 그대로: 살 게·만들 게) · 시제 없음 · 뒤에는 권유·명령",
+   "mistakes": [
+    {
+     "wrong": "그냥 기다린 게 아니라 직접 가 보세요.",
+     "right": "그냥 기다릴 게 아니라 직접 가 보세요."
+    },
+    {
+     "wrong": "여기서 살을 게 아니라 이사를 가 보세요.",
+     "right": "여기서 살 게 아니라 이사를 가 보세요."
+    },
+    {
+     "wrong": "고민만 해 게 아니라 바로 시작하세요.",
+     "right": "고민만 할 게 아니라 바로 시작하세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "걱정만 할 게 아니라 방법을 찾아야 해요.",
+     "en": "Instead of just worrying, you need to find a way."
+    },
+    {
+     "s": "기다릴 게 아니라 직접 가 보자.",
+     "en": "Instead of waiting, let's go ourselves."
+    },
+    {
+     "s": "혼자 끙끙 앓을 게 아니라 의사를 만나 보세요.",
+     "en": "Instead of suffering alone, go and see a doctor."
+    }
+   ]
+  },
+  {
+   "id": "recall-deonde",
+   "level": "B2",
+   "area": "conn",
+   "name": "-던데(요) (I remember seeing that…, and…)",
+   "can_do_en": "Can share something I saw or experienced myself as background for a comment, contrast or suggestion, such as 'Seoul is already cold, you know', in a polite sentence.",
+   "example": "서울은 벌써 춥던데요.",
+   "example_en": "Seoul is already cold, I saw (so bring warm clothes).",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + 던데(요) (받침 상관없음 · ㄹ·ㅂ 그대로: 놀던데·춥던데) · 끝난 일 = 았/었던데 · 명사 + (이)던데",
+   "mistakes": [
+    {
+     "wrong": "서울은 벌써 추우던데요.",
+     "right": "서울은 벌써 춥던데요."
+    },
+    {
+     "wrong": "어제 제가 도서관에서 공부하던데요.",
+     "right": "어제 저는 도서관에서 공부했는데요."
+    },
+    {
+     "wrong": "어제 비가 많이 오았던데요.",
+     "right": "어제 비가 많이 왔던데요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 식당은 점심시간에 가 보니 줄이 길던데요.",
+     "en": "I went to that restaurant at lunchtime and the line was long."
+    },
+    {
+     "s": "민수 씨가 요즘 운동을 열심히 하던데요.",
+     "en": "I see that Minsu has been exercising hard lately."
+    },
+    {
+     "s": "그 가게 케이크가 정말 맛있던데 한번 가 보세요.",
+     "en": "The cake at that shop was really good, so try going once."
+    }
+   ]
+  },
+  {
+   "id": "resolve-eoyaji",
+   "level": "B1",
+   "area": "modal",
+   "name": "-어야지 (I must / I should (resolve))",
+   "can_do_en": "Can voice a personal resolve or remind yourself of something you ought to do, such as 'I really must exercise from now on', in casual speech.",
+   "example": "내일부터는 일찍 일어나야지.",
+   "example_en": "From tomorrow I must get up early.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + 아/어야지(요) · 양성모음 아야지 / 음성모음 어야지 / 하다 → 해야지 · 혼잣말·가벼운 다짐 · 반말·해요체",
+   "mistakes": [
+    {
+     "wrong": "이제부터 운동하야지.",
+     "right": "이제부터 운동해야지."
+    },
+    {
+     "wrong": "매일 한 시간씩 걷어야지.",
+     "right": "매일 한 시간씩 걸어야지."
+    },
+    {
+     "wrong": "저녁에는 채소를 먹아야지.",
+     "right": "저녁에는 채소를 먹어야지."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일부터는 일찍 일어나야지.",
+     "en": "From tomorrow I must get up early."
+    },
+    {
+     "s": "방이 너무 지저분하네. 청소를 해야지.",
+     "en": "This room is so messy. I really should clean it."
+    },
+    {
+     "s": "엄마한테 전화를 드려야지요.",
+     "en": "I should call my mother."
+    }
+   ]
+  },
+  {
+   "id": "seems-eul-moyangida",
+   "level": "B2",
+   "area": "guess",
+   "name": "-(으)ㄹ 모양이다 (it looks like)",
+   "can_do_en": "Can guess what happened or is happening from clues you can see or hear, such as 'It looks like everyone has left work', in a polite sentence.",
+   "example": "불이 꺼진 걸 보니 사람들이 모두 퇴근한 모양이에요.",
+   "example_en": "Judging by the lights being off, it looks like everyone has left work.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 + 는/(으)ㄴ/(으)ㄹ 모양이다 · 형용사 + (으)ㄴ 모양이다 · 명사 + 인 모양이다 · 보이는 증거로 추측",
+   "mistakes": [
+    {
+     "wrong": "길이 젖은 걸 보니 어젯밤에 비가 오는 모양이에요.",
+     "right": "길이 젖은 걸 보니 어젯밤에 비가 온 모양이에요."
+    },
+    {
+     "wrong": "저 사람은 외국인는 모양이에요.",
+     "right": "저 사람은 외국인인 모양이에요."
+    },
+    {
+     "wrong": "옆집 사람이 케이크를 만들는 모양이에요.",
+     "right": "옆집 사람이 케이크를 만드는 모양이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "하늘이 어두워진 걸 보니 곧 눈이 올 모양이에요.",
+     "en": "Judging by the darkening sky, it looks like it will snow soon."
+    },
+    {
+     "s": "친구가 계속 웃는 걸 보니 기분이 좋은 모양이에요.",
+     "en": "My friend keeps smiling, so he seems to be in a good mood."
+    },
+    {
+     "s": "신발이 현관에 있는 걸 보니 동생이 집에 있는 모양입니다.",
+     "en": "Judging by the shoes at the entrance, my younger brother seems to be at home."
+    }
+   ]
   }
  ]
 }
