@@ -1,5 +1,7 @@
 # Spec (1 trang): Màn bài Hangul cho khóa ko (W1a)
 
+> TL;DR: 3 màn trong một bundle lười `kohangul` (bảng jamo + bài · ghép khối âm tiết · bàn phím 2 hàng + cặp dễ lẫn), dữ liệu `hangul.json` có sẵn, nét 40 jamo tự soạn, âm thanh Supertonic trên CI, 4 lô ≤ 2 PR mở; cần owner duyệt ảnh Stitch trước khi gộp.
+
 Duyệt trước khi code (CLAUDE.md #8: ≥3 màn). Liên quan: `korean-course.md` §2/§4 (W1a, W7), `korean-ui-shell.md`, `docs/DESIGN-SYSTEM.md` §5d. Mẫu đối chiếu: bài kana ja (`web/packs/tl/ja/kana-ui.js`, bundle `jakana`).
 
 ## 1. Vấn đề
