@@ -7,11 +7,12 @@ import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { serve } from './ux-guard-lib.mjs';
 import { seedUser } from './user-seed.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 
 const [ROOT = 'web', OUT = 'out/today-hello'] = process.argv.slice(2).filter(a => !a.startsWith('--'));
 fs.mkdirSync(OUT, { recursive: true });
 const day = new Date().toISOString().slice(0, 10), errs = [], rows = [];
-const browser = await chromium.launch({ channel: 'chrome' }).catch(() => chromium.launch());   // Chrome thật có H.264 (Chromium của Playwright thì không → clip mp4 không phát)
+const browser = apiOffline(await chromium.launch({ channel: 'chrome' }).catch(() => chromium.launch()));   // Chrome thật có H.264 (Chromium của Playwright thì không → clip mp4 không phát)
 const probe = () => {   // cài trước khi trang chạy: LCP, CLS, tác vụ dài
   window.__m = { lcp: 0, cls: 0, long: 0 };
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.lcp = Math.max(window.__m.lcp, e.startTime); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) { /* */ }
@@ -25,8 +26,8 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
       ...(phase === 'sau' ? { recordVideo: { dir: `${OUT}/rec-${tag}`, size: { width: 390, height: 844 } } } : {}) });
     await seedUser(ctx, { who, helloDay: phase === 'truoc' ? day : '' });
     await ctx.addInitScript(probe); await serve(ctx, ROOT);
-    const page = await ctx.newPage(), reqs = [];
-    page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`)); page.on('requestfinished', async r => { if (/hello-today/.test(r.url())) { let sz = 0; try { sz = (await r.sizes()).responseBodySize; } catch (e) { /* */ } reqs.push([r.url().split('/').pop(), sz]); } });
+    const page = await ctx.newPage(), reqs = [], cons = [];
+    page.on('console', m => { if (/error|warn/.test(m.type())) cons.push(`${m.type()}: ${m.text().slice(0, 160)}`); }); page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`)); page.on('requestfinished', async r => { if (/hello-today/.test(r.url())) { let sz = 0; try { sz = (await r.sizes()).responseBodySize; } catch (e) { /* */ } reqs.push([r.url().split('/').pop(), sz]); } });
     // người đã thiết lập (settings.onboarded) mới vào thẻ Hôm nay; người mới thấy màn chào (docs/specs/welcome.md)
     await page.goto('https://lk.test/app/?sandbox=1&ux1=1&ret=1&hl=en#/home', { waitUntil: 'load' }).catch(e => errs.push(`${tag}/${phase}: ${e.message}`));
     await page.waitForTimeout(phase === 'truoc' ? 4500 : 1500);
@@ -34,6 +35,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
       await page.screenshot({ path: `${OUT}/${tag}-truoc.png` });
       const m = await page.evaluate(() => window.__m); res.truoc = { lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), long: Math.round(m.long), hello_req: reqs.length };
     } else {
+      await page.evaluate(() => { const t = document.querySelector('[data-tch] .tslot'); if (t) t.scrollIntoView({ block: 'center' }); }).catch(() => {});
       const t0 = Date.now(); let playing = false;
       for (let i = 0; i < 40 && !playing; i++) { playing = await page.evaluate(() => { const v = document.querySelector('video.tph-today'); return !!(v && !v.paused && v.currentTime > 0.05); }); if (!playing) await page.waitForTimeout(250); }
       res.sau = { played: playing, t_play_ms: Date.now() - t0 };
@@ -44,7 +46,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
         await page.waitForFunction(() => !document.querySelector('video.tph-today'), null, { timeout: 12000 }).catch(() => errs.push(`${tag}: clip không kết thúc/gỡ`));
         await page.waitForTimeout(600); await page.screenshot({ path: `${OUT}/${tag}-sau.png` });
         res.sau.day_marked = await page.evaluate(d => localStorage.getItem('lk.thello') === d, day);
-      } else { const dg = await page.evaluate(() => { const v = document.querySelector('video.tph-today'); return { h264: document.createElement('video').canPlayType('video/mp4; codecs="avc1.42E01E"'), has: !!v, err: v && v.error && v.error.code, tph: !!(window.TPhoto && TPhoto.on()), slot: !!document.querySelector('[data-tch] .tslot'), loaded: !!window.TeacherHello }; }); errs.push(`${tag}: clip KHÔNG phát trong 10 s ${JSON.stringify(dg)}`); }
+      } else { const dg = await page.evaluate(() => { const v = document.querySelector('video.tph-today'); const cs = v && getComputedStyle(v); return { rs: v && v.readyState, paused: v && v.paused, ct: v && v.currentTime, disp: cs && cs.display, vis: cs && cs.visibility, op: cs && cs.opacity, h264: document.createElement('video').canPlayType('video/mp4; codecs="avc1.42E01E"'), has: !!v, err: v && v.error && v.error.code, tph: !!(window.TPhoto && TPhoto.on()), slot: !!document.querySelector('[data-tch] .tslot'), loaded: !!window.TeacherHello }; }); errs.push(`${tag}: clip KHÔNG phát trong 10 s ${JSON.stringify(dg)} console=${JSON.stringify(cons.slice(0, 8))}`); }
       const m = await page.evaluate(() => window.__m); Object.assign(res.sau, { lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), long: Math.round(m.long), hello_req: reqs });
     }
     await ctx.close();
