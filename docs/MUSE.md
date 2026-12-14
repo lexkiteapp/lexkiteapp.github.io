@@ -1,6 +1,6 @@
 # Muse thu âm – giọng giáo viên Emma/James cho phần CỐ ĐỊNH
 
-> TL;DR (kế hoạch 14/12, chủ: Muse thu nhanh và hay): Muse thu TRƯỚC theo tầng ưu tiên (lời giáo viên cố định → ví dụ từ điển → bài/phát âm → hội thoại → còn lại), mỗi lô ~200 câu/CSV (`scripts/muse/batches.mjs`, mục lục + số câu từng tầng bên dưới); phần chưa thu chạy trên CI bằng chatterbox-clone (miễn phí, docs/TTS-BENCH.md) dùng CHÍNH mp3 Emma/James của Muse làm mẫu giọng → một giọng nhất quán. Bản thu nạp thành `<khóa>-s3.mp3` → dùng lại nguyên cơ chế -s3 (lười, lùi về giọng cũ, kill switch, hoàn tác tầng).
+> TL;DR: (kế hoạch 14/12, Muse thu nhanh và hay) Muse thu TRƯỚC theo tầng ưu tiên (lời giáo viên cố định → ví dụ từ điển → bài/phát âm → hội thoại → còn lại), mỗi lô ~200 câu/CSV (`scripts/muse/batches.mjs`, mục lục + số câu từng tầng bên dưới); phần chưa thu chạy trên CI bằng chatterbox-clone (miễn phí, docs/TTS-BENCH.md) dùng CHÍNH mp3 Emma/James của Muse làm mẫu giọng → một giọng nhất quán. Bản thu nạp thành `<khóa>-s3.mp3` → dùng lại nguyên cơ chế -s3 (lười, lùi về giọng cũ, kill switch, hoàn tác tầng).
 > Đọc khi: gửi lô mới cho người thu, nạp zip trả về, nối thêm câu vào app.
 
 ## Quy trình
