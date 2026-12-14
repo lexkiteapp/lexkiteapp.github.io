@@ -10543,7 +10543,7 @@
      "options": [
       "lundi",
       "vendredi",
-      "demain soir"
+      "mardi soir"
      ],
      "answer": 0,
      "why": "Carlos : « Tu as raison, je lui en parlerai lundi. » → lundi",
@@ -11360,12 +11360,12 @@
      "type": "q",
      "q": "Que montre le voyant de la box ?",
      "options": [
-      "Il est vert",
-      "Il est rouge",
-      "Il est éteint"
+      "Vert",
+      "Rouge",
+      "Éteint"
      ],
      "answer": 1,
-     "why": "Ama : « Oui, mais le voyant rouge reste allumé. » → Il est rouge",
+     "why": "Ama : « Oui, mais le voyant rouge reste allumé. » → Rouge",
      "qTr": {
       "en": "What does the light on the router show?",
       "vi": "Đèn trên modem báo gì?",
