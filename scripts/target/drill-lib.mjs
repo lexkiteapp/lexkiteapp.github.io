@@ -44,7 +44,7 @@ export const TLP = {
   // zh/fi (chinese-course.md, finnish-course.md): chỉ câu điền từ + giải thích sâu gx 15 ngôn ngữ (dr/gx-<ngôn ngữ> ở web/packs/tl/<tl>/drill, ngoài cpack, tải lười); chưa có lộ trình ngày/phát âm/cuộc gọi/đề (PR sau)
   zh: { tl: 'zh', D: 'content/target/zh/', OUT: 'web/packs/tl/zh/drill/', G: 'ZHX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true },
   fi: { tl: 'fi', D: 'content/target/fi/', OUT: 'web/packs/tl/fi/drill/', G: 'FIX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true },
-  ko: { tl: 'ko', path: true, shell: true, D: 'content/target/ko/', OUT: 'web/packs/tl/ko/drill/', G: 'KOX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true, noGx: true, noWd: true, kox: true },
+  ko: { tl: 'ko', path: true, shell: true, D: 'content/target/ko/', OUT: 'web/packs/tl/ko/drill/', G: 'KOX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true, kox: true },
 };
 
 function conjItems(pts, T = TLP.es, lvs = LV) {
