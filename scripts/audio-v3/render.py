@@ -1,16 +1,16 @@
-# Render lại câu bằng Kokoro-82M (Python, CÙNG giọng như sản xuất) + xử lý prosody + cổng chất lượng (chỉ CI – audio-v3.yml, docs/TTS-BENCH.md).
+# Render lại câu bằng Kokoro-82M (mặc định) hoặc chatterbox-clone (--engine; giọng nhân bản từ clip Kokoro; chủ chọn 14/12) + xử lý prosody + cổng chất lượng (chỉ CI – audio-v3.yml, docs/TTS-BENCH.md).
 #   python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .media-out/audio/l --res .v3/res.json [--minutes 150]
 # Mỗi câu: spoken() → normalize() (số/tiền/giờ/viết tắt thành chữ) → câu ≤ 22 chữ đọc NGUYÊN khối, câu dài tách cụm ý + nghỉ theo dấu câu (bench: tách mọi câu làm hẹp ngữ điệu)
 # → gọt lặng mép → chuẩn hoá −16 LUFS 2 lượt (đỉnh ≤ −1,5 dBTP) → mp3 mono 24 kHz 64 kbps `<khóa>-s3.mp3`.
 # Cổng (KHÔNG nới): UTMOS ≥ 3,5 · WER ≤ 10 % (cùng chuẩn hoá bench; câu ≤ 3 chữ: đúng từ) · lặng đầu/cuối ≤ 0,35 s · nghỉ giữa câu ≤ 0,8 s · không clip · tốc độ 0,9–5 chữ/s (không cắt cụt).
-# Trượt → file bị xoá, KHÔNG xuất bản (giữ bản cũ). Kết quả cuối từng khóa: ok | fail:<lý do> trong --res.
+# Trượt → file bị xoá, KHÔNG xuất bản (giữ bản cũ). Kết quả cuối từng khóa: ok|mos|wer|tầng | fail:<lý do> trong --res.
 import argparse, json, os, re, subprocess, sys, time
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'scripts', 'tts-bench')); sys.path.insert(0, os.path.join(ROOT, 'scripts', 'word-audio'))
 from prosody import normalize, chunks, assemble, spoken, trim
 ap = argparse.ArgumentParser(); ap.add_argument('--todo', required=True); ap.add_argument('--out', default='.media-out/audio/l'); ap.add_argument('--res', default='.v3/res.json')
-ap.add_argument('--minutes', type=float, default=150); ap.add_argument('--selftest', action='store_true'); a = ap.parse_args()
+ap.add_argument('--minutes', type=float, default=150); ap.add_argument('--engine', default='kokoro', choices=['kokoro', 'chatterbox-clone']); ap.add_argument('--selftest', action='store_true'); a = ap.parse_args()
 MOS_MIN, WER_MAX, EDGE_MAX, GAP_MAX, WPS = 3.5, 0.10, 0.35, 0.8, (0.9, 5.0)
 from whisper_normalizer.english import EnglishTextNormalizer
 N = EnglishTextNormalizer()
@@ -55,8 +55,26 @@ def pipe(voice):
     L = 'b' if voice[0] == 'b' else 'a'
     if L not in P: P[L] = KPipeline(lang_code=L, repo_id='hexgrad/Kokoro-82M')
     return P[L]
-def synth(text, voice):
+REFTXT = 'Hello, my name is here to help you learn English. Speak slowly, listen carefully, and practise every single day, because small steps lead to big progress.'
+CB = {}; CONDS = {}
+def kokoro_synth(text, voice):
     return np.concatenate([np.asarray(au.detach().cpu().numpy() if hasattr(au, 'detach') else au, np.float32).reshape(-1) for _, _, au in pipe(voice)(text, voice=voice, speed=1.0) if au is not None])
+def synth(text, voice):
+    if a.engine == 'kokoro': return kokoro_synth(text, voice)
+    # chatterbox-clone (LX-1016, chủ chọn 14/12): nhân bản từ clip tham chiếu do chính Kokoro đọc bằng giọng đó → Ama/Carlos (và giọng Anh) nhất quán, ngữ điệu tự nhiên hơn
+    if 'm' not in CB:
+        from chatterbox.tts import ChatterboxTTS
+        CB['m'] = ChatterboxTTS.from_pretrained(device='cpu')
+    m = CB['m']
+    if voice not in CONDS:
+        import soundfile as sf, tempfile
+        ref = os.path.join(tempfile.gettempdir(), f'ref-{voice}.wav'); sf.write(ref, kokoro_synth(REFTXT, voice), 24000)
+        m.prepare_conditionals(ref, exaggeration=0.5); CONDS[voice] = m.conds
+    m.conds = CONDS[voice]
+    with torch.no_grad(): w = m.generate(text, cfg_weight=0.4)
+    w = np.asarray(w.detach().cpu().numpy() if hasattr(w, 'detach') else w, np.float32).reshape(-1)
+    if m.sr == 24000: return w
+    return np.interp(np.linspace(0, len(w) - 1, int(len(w) * 24000 / m.sr)), np.arange(len(w)), w).astype(np.float32)
 def render(text, voice):
     t = normalize(spoken(text)); cs = chunks(t, whole_up_to=22)
     return assemble([(synth(c, voice), g) for c, _, g in cs], 24000)
@@ -76,14 +94,16 @@ for it in todo:
     if time.time() > deadline: break                       # chưa làm → không có kết quả → lượt sau làm lại
     dst = f'{a.out}/{k}-s3.mp3'
     try:
+        torch.manual_seed(int(re.sub(r'\D', '', k)[:9] or 1))   # cùng khóa → cùng bản (chạy lại ổn định)
         encode(render(it['text'], it['voice']), dst); x = pcm16(dst)
         with torch.no_grad(): mos = float(utmos(torch.from_numpy(x)[None], 16000)[0])
-        why = gate(normalize(spoken(it['text'])), hear(dst), mos, x, orig=spoken(it['text']))
+        heard = hear(dst); why = gate(normalize(spoken(it['text'])), heard, mos, x, orig=spoken(it['text']))
+        wer = min(_wer(r_, heard)[0] for r_ in (normalize(spoken(it['text'])), spoken(it['text'])))
     except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'
     if why:
         if os.path.exists(dst): os.remove(dst)
         res[k] = 'fail:' + why
-    else: res[k] = 'ok'; ok += 1
+    else: res[k] = f"ok|{mos:.2f}|{wer:.3f}|{it.get('tier', 3)}"; ok += 1
     n += 1
     if n % 25 == 0: json.dump(res, open(a.res, 'w')); print(f'{n}/{len(todo)} · đạt {ok}', flush=True)
 json.dump(res, open(a.res, 'w')); print(f'✓ {n} câu · đạt {ok} · trượt {n - ok}')

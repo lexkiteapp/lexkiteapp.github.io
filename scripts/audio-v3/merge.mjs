@@ -5,11 +5,18 @@ import fs from 'node:fs'; import { readS3, writeS3, FAIL } from './s3.mjs';
 const A = process.argv.slice(2), si = A.indexOf('--src'), SRC = si >= 0 ? A[si + 1] : '.media-out/audio/l', files = A.filter((f, i) => f.endsWith('.json') && i !== si + 1);
 const res = Object.assign({}, ...files.filter(f => fs.existsSync(f)).map(f => JSON.parse(fs.readFileSync(f, 'utf8'))));
 const done = readS3(), fails = new Map((fs.existsSync(FAIL) ? fs.readFileSync(FAIL, 'utf8') : '').split('\n').slice(1).filter(Boolean).map(l => [l.split('\t')[0], l]));
-let ok = 0, bad = 0;
+// Cổng THEO LÔ-TẦNG (chủ 14/12): mỗi tầng trong lượt này phải có TB WER ≤ LX_WER_AVG (0,03) và TB UTMOS ≥ LX_MOS_AVG (4,0) mới vào chỉ mục (app mới đổi giọng); trượt → giữ bản cũ, ghi sổ để thử lại.
+const WER_AVG = +(process.env.LX_WER_AVG || 0.03), MOS_AVG = +(process.env.LX_MOS_AVG || 4.0), agg = {};
+for (const v of Object.values(res)) { const m = /^ok\|([\d.]+)\|([\d.]+)\|(\d)$/.exec(String(v)); if (m) { const a = agg[m[3]] ||= { n: 0, mos: 0, wer: 0 }; a.n++; a.mos += +m[1]; a.wer += +m[2]; } }
+const hold = new Set(Object.entries(agg).filter(([, a]) => a.wer / a.n > WER_AVG || a.mos / a.n < MOS_AVG).map(([t]) => t));
+let ok = 0, bad = 0, held = 0;
 for (const [k, v] of Object.entries(res)) {
-  if (v === 'ok' && fs.existsSync(`${SRC}/${k}-s3.mp3`)) { done.add(k); fails.delete(k); ok++; }
+  const m = /^ok\|[\d.]+\|[\d.]+\|(\d)$/.exec(String(v));
+  if (m && hold.has(m[1])) { fails.set(k, `${k}\tlô tầng ${m[1]} trượt trung bình (WER ${(agg[m[1]].wer / agg[m[1]].n).toFixed(3)}, MOS ${(agg[m[1]].mos / agg[m[1]].n).toFixed(2)})`); held++; }
+  else if ((v === 'ok' || m) && fs.existsSync(`${SRC}/${k}-s3.mp3`)) { done.add(k); fails.delete(k); ok++; }
   else if (String(v).startsWith('fail:')) { fails.set(k, `${k}\t${v.slice(5).replace(/[\t\n]+/g, ' ').slice(0, 120)}`); bad++; }
 }
 writeS3(done); fs.writeFileSync(FAIL, 'khóa\tlý do trượt cổng audio-v3\n' + [...fails.keys()].sort().map(k => fails.get(k)).join('\n') + (fails.size ? '\n' : ''));
-const md = `## audio-v3 (-s3): +${ok} đạt · +${bad} trượt (giữ bản cũ) · tổng -s3 ${done.size}`; console.log(md);
+console.log('tầng:', JSON.stringify(Object.fromEntries(Object.entries(agg).map(([t, a]) => [t, { n: a.n, mos: +(a.mos / a.n).toFixed(2), wer: +(a.wer / a.n).toFixed(3) }]))));
+const md = `## audio-v3 (-s3): +${ok} đạt · +${bad} trượt · ${held} giữ lại do lô tầng trượt TB (giữ bản cũ) · tổng -s3 ${done.size}`; console.log(md);
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md + '\n');
