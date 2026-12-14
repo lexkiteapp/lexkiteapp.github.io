@@ -11,6 +11,10 @@ import { candidates, report, gemFetch, isUsable } from './_keys.js';
 export const GEM_RE = /^gemini-(\d+(?:\.\d+)?)-flash(-preview)?$/; // Flash (không lite/image/tts/live)
 export const GEM_FALLBACK = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-2.5-flash'];
 export const WAI_MODEL = '@cf/meta/llama-3.1-8b-instruct-fast';
+// 14/12: nhánh lùi THẬT khi Gemini cạn hạn mức – Workers AI (binding env.AI, $0, trong trần neuron của free-tier guard). Mỗi model ỨNG VIÊN được golden đo (báo cáo);
+// chỉ model đã đạt golden mới được vào WAI_OK (rồi golden gác như Gemini: trượt → CI đỏ). Thứ tự = chất lượng đo được.
+export const WAI_CANDIDATES = ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/mistralai/mistral-small-3.1-24b-instruct', '@cf/google/gemma-3-12b-it'];
+export const WAI_OK = [];
 export const WEAK_OK = false; // golden 03/11: Llama 3.1 8B trượt (bắt lỗi IELTS < 90 %, roleplay hỏi vô lý) → không phục vụ người dùng
 const KEY_TRIES = 3, MODEL_TTL = 6 * 3600e3;
 
@@ -63,7 +67,7 @@ export async function runChain(env, sys, prompt, o = {}) {
       const models = await gemModels(env, list[0].key);
       const body = m => gemBody(m, sys, prompt, temp, rp);
       // mỗi lượt Gemini ≤ gemMs và luôn chừa thời gian cho Workers AI (Gemini treo không được ăn hết hạn giờ của máy khách)
-      const reserve = use.wai && (WEAK_OK || o.allowWeak) ? (rp ? 8e3 : 20e3) : 2e3, cap = o.gemMs || (rp ? 12e3 : 30e3);
+      const reserve = use.wai && (WAI_OK.length || WEAK_OK || o.allowWeak) ? (rp ? 8e3 : 20e3) : 2e3, cap = o.gemMs || (rp ? 12e3 : 30e3);
       for (const c of list) {
         if (left() < reserve + 3e3) break;
         let r = null, used = '';
@@ -79,14 +83,19 @@ export async function runChain(env, sys, prompt, o = {}) {
     }
   }
 
-  if (use.wai && (WEAK_OK || o.allowWeak) && env.AI && isUsable('env:AI') && left() > 3e3) {
-    try {
-      const res = await env.AI.run(WAI_MODEL, waiBody(sys, prompt, temp));
-      await report(env, 'env:AI', 'ok');
-      const raw = res && (res.response ?? (res.result && res.result.response)), out = raw && typeof raw === 'object' ? raw : parseJSON(raw);
-      if (validOut(out, prompt)) return done(out, 'workers-ai/llama-3.1-8b', 'wai', 'low');
-      diag.push('wai:bad');
-    } catch (e) { const m = String((e && e.message) || e); diag.push('wai:err'); await report(env, 'env:AI', 'err', /4006|neuron|daily free allocation|3040|capacity|rate/i.test(m) ? 429 : 'net', { text: /4006|neuron|daily/i.test(m) ? 'PerDay' : '' }); }
+  // Workers AI: model đạt golden (WAI_OK, tier high) trước; Llama 8B (tier low) chỉ khi WEAK_OK/allowWeak. Lỗi 429/hết neuron → nghỉ có lùi (report → isUsable), không thử tiếp model khác cùng tài khoản.
+  const waiList = [...WAI_OK.map(m => [m, 'high']), ...((WEAK_OK || o.allowWeak) ? [[WAI_MODEL, 'low']] : [])];
+  if (use.wai && waiList.length && env.AI && isUsable('env:AI')) {
+    for (const [m, tier] of waiList) {
+      if (left() < 3e3) break;
+      try {
+        const res = await env.AI.run(m, waiBody(sys, prompt, temp));
+        await report(env, 'env:AI', 'ok');
+        const raw = res && (res.response ?? (res.result && res.result.response)), out = raw && typeof raw === 'object' ? raw : parseJSON(raw);
+        if (validOut(out, prompt)) return done(out, 'workers-ai/' + m.replace(/^@cf\//, ''), 'wai', tier);
+        diag.push('wai:bad');
+      } catch (e) { const t = String((e && e.message) || e); diag.push('wai:err'); await report(env, 'env:AI', 'err', /4006|neuron|daily free allocation|3040|capacity|rate|429|503/i.test(t) ? 429 : 'net', { text: /4006|neuron|daily/i.test(t) ? 'PerDay' : '' }); if (!isUsable('env:AI')) break; }
+    }
   }
   throw Object.assign(new Error('no-model'), { diag: diag.join(' ') });
 }

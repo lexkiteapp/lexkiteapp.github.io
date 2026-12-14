@@ -18,6 +18,7 @@ import { readJSON, bodyFail } from './_body.js';
 import { humanGate } from './_human.js';
 import { pickSys, enforceHuman } from './_aitask.js';
 
+const INFLIGHT = new Map(); // h → Promise<runChain> đang chạy (trong một isolate) – gộp request trùng
 const MAX_PROMPT = 14000;
 const CACHE_V = 'v2|'; // 03/11: đổi chuỗi model → bỏ đệm cũ (có câu chấm sai của Llama 8B)
 const ORIGINS = /^(https:\/\/((www\.)?lexkite\.com|([a-z0-9-]+\.)?lexkite\.pages\.dev)|https?:\/\/localhost(:\d+)?|capacitor:\/\/localhost|chrome-extension:\/\/[a-z]{32})$/;
@@ -103,7 +104,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const weakSeen = () => { if (waitUntil && Date.now() - alertAt > 600e3) { alertAt = Date.now(); waitUntil(refreshAlerts(env).catch(() => {})); } };
     let r;
     // chấm: nhiệt độ 0 – cùng bài ra cùng band (golden 03/11: 0,2 dao động ±0,5)
-    try { r = await runChain(env, sys, prompt, { temp: rp ? 0.7 : 0, rp, use }); }
+    // 14/12: gộp request trùng – cùng lúc nhiều người gửi CÙNG đề (cùng hash) → một lượt gọi nhà cung cấp, mọi người nhận chung kết quả (giảm lượt/neuron; đệm ai_cache chỉ có sau khi lượt đầu xong)
+    try { let pr = INFLIGHT.get(h), lead = !pr; if (lead) { pr = runChain(env, sys, prompt, { temp: rp ? 0.7 : 0, rp, use }); INFLIGHT.set(h, pr); pr.then(() => INFLIGHT.delete(h), () => INFLIGHT.delete(h)); } r = await pr; if (!lead) r = { ...r, shared: true }; }
     catch (e) {
       if (e.message !== 'no-model') throw e;
       console.log('ai busy', e.diag || ''); // xem bằng wrangler pages deployment tail – không trả về công khai
@@ -111,11 +113,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
       return (await q.busy()).res;
     }
     const { out, model, route, tier, diag } = r, wai = route === 'wai';
-    const stm = [q.use(wai ? 'ai' : 'gemini', wai ? q.cost : 1), env.DB.prepare(up).bind(rp ? '*rp' : '*', day), mixStmt(env.DB, route)];
+    const stm = [...(r.shared ? [] : [q.use(wai ? 'ai' : 'gemini', wai ? q.cost : 1)]) /* request gộp: không tính lượt nhà cung cấp lần nữa */, env.DB.prepare(up).bind(rp ? '*rp' : '*', day), mixStmt(env.DB, wai && tier === 'high' ? 'waih' : route)];
     if (tier === 'high') stm.push(env.DB.prepare('INSERT OR IGNORE INTO ai_cache (h, out, at) VALUES (?, ?, ?)') /* OR IGNORE: 1 dòng ghi (REPLACE = xoá + chèn = 2); chỉ chạy khi chưa có trong đệm */.bind(h, JSON.stringify(out), Date.now()));
     if (Math.random() < 0.01) stm.push(pruneStmt(env.DB));
     await env.DB.batch(stm);
-    if (WEAK.has(route)) weakSeen();
+    if (WEAK.has(wai && tier === 'high' ? 'waih' : route)) weakSeen();
     out._model = model;
     if (diag && route !== 'gemini') console.log('ai fallback', route, diag); // xem bằng wrangler tail – không trả về công khai
     return json(request, 200, { out, left: q.left, model, tier });

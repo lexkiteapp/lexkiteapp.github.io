@@ -6,7 +6,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 import { parseKeys, keyRing } from '../lib/key-pool.mjs';
 import { poolAccounts } from '../lib/cf-pool.mjs';
-import { gemBody, waiBody, gemText, parseJSON, pickGemini, WAI_MODEL, WEAK_OK } from '../../functions/api/_aichain.js';
+import { gemBody, waiBody, gemText, parseJSON, pickGemini, WAI_MODEL, WAI_CANDIDATES, WAI_OK, WEAK_OK } from '../../functions/api/_aichain.js';
 import { scoreIelts, sumIelts, scoreRp, sumRp, JUDGE_SYS, judgePrompt, GATE, passMetrics, nearMiss, medianVerdict } from './score.mjs';
 import { ieltsReq, rpCase } from './client.mjs';
 
@@ -56,7 +56,7 @@ async function listModels() {
   if (ONLY.has('gem') && GEM.size) { let ids = [];
     for (let t = 0; t < 3 && !ids.length; t++) { const k = GEM.peek(t); if (!k) break; const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { headers: { 'x-goog-api-key': k.key } }).catch(() => null); if (r && r.ok) ids = ((await r.json()).models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent')).map(m => m.name); }
     const g = pickGemini(ids); console.log(`· Gemini: ${ids.length} model, Flash mới nhất ${JSON.stringify(g)}`); if (g[0]) M.push({ route: 'gem', model: g[0], chain: true }); }
-  if (ONLY.has('wai') && CF.length) M.push({ route: 'wai', model: WAI_MODEL, chain: WEAK_OK });
+  if (ONLY.has('wai') && CF.length) { M.push({ route: 'wai', model: WAI_MODEL, chain: WEAK_OK }); for (const m of WAI_CANDIDATES) M.push({ route: 'wai', model: m, chain: WAI_OK.includes(m) }); } // ứng viên chưa vào WAI_OK chỉ báo điểm
   return M.sort((a, b) => 'gem wai'.indexOf(a.route) - 'gem wai'.indexOf(b.route));
 }
 const pmap = async (xs, n, f) => { const out = new Array(xs.length); let i = 0; await Promise.all(Array.from({ length: Math.min(n, xs.length) }, async () => { while (i < xs.length) { const k = i++; out[k] = await f(xs[k], k); } })); return out; };
