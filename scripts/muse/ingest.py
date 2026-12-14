@@ -1,7 +1,7 @@
-# Nạp bản thu Muse (docs/MUSE.md; CI – audio-v3.yml job muse): mp3 người thu → cắt lặng mép → −16 LUFS ±0,6 (CÙNG hàm với audio-v3: av3lib.encode) → mp3 mono 24 kHz 64 kbps
+# Nạp bản thu Muse (docs/MUSE.md; CI – audio-v3.yml job muse; lô CSV: scripts/muse/batches.mjs): mp3 người thu → cắt lặng mép → −16 LUFS ±0,6 (CÙNG hàm với audio-v3: av3lib.encode) → mp3 mono 24 kHz 64 kbps
 # `<khóa>-s3.mp3` + cổng chất lượng như câu TTS (UTMOS ≥ 3,5, WER ≤ 10 %, lặng mép, độ to). Trượt → không xuất bản (app giữ giọng cũ). Kết quả: res-muse.json (ok|mos|wer|1 | fail:…).
 #   python3 scripts/muse/ingest.py --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res .media-out/.v3/res-muse.json
-import argparse, json, os, re, subprocess, sys
+import argparse, json, os, shutil, subprocess, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 for p in ('scripts/tts-bench', 'scripts/word-audio', 'scripts/audio-v3'): sys.path.insert(0, os.path.join(ROOT, p))
@@ -18,7 +18,7 @@ os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', ex
 for it in json.load(open(a.plan)):
     src = os.path.join(a.__dict__['in'], it['file'])
     if not os.path.exists(src): print('thiếu', it['file']); continue
-    k, dst = it['key'], f"{a.out}/{it['key']}-s3.mp3"; n += 1
+    ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1
     try:
         pcm = load(src)
         if not len(pcm): raise ValueError('im lặng sau khi cắt')
@@ -30,6 +30,11 @@ for it in json.load(open(a.plan)):
     except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'
     if why:
         if os.path.exists(dst): os.remove(dst)
-        res[k] = 'fail:' + why; print('✗', it['file'], why)
-    else: res[k] = f'ok|{mos:.2f}|{wer:.3f}|1'; ok += 1
+        for k in ks: res[k] = 'fail:' + why
+        print('✗', it['file'], why)
+    else:
+        for k in ks:
+            res[k] = f'ok|{mos:.2f}|{wer:.3f}|1'
+            if k != ks[0]: shutil.copyfile(dst, f'{a.out}/{k}-s3.mp3')   # cùng chữ, khóa khác (Anh/Mỹ…) → cùng bản thu
+        ok += 1
 json.dump(res, open(a.res, 'w')); print(f'✓ Muse: {n} tệp · đạt {ok} · trượt {n - ok}')

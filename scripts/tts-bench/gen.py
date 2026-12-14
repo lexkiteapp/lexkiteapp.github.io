@@ -1,5 +1,5 @@
 # Sinh bộ 12 câu thử bằng MỘT engine TTS miễn phí (chỉ CI – .github/workflows/tts-bench.yml, docs/TTS-BENCH.md).
-#   python3 scripts/tts-bench/gen.py --engine kokoro|piper|kitten|styletts2|chatterbox|melo|pocket|chatterbox-clone [--out .tts-bench/audio] [--modes plain,prosody]
+#   python3 scripts/tts-bench/gen.py --engine kokoro|piper|kitten|styletts2|chatterbox|melo|pocket|chatterbox-clone|chatterbox-muse [--out .tts-bench/audio] [--modes plain,prosody]
 # plain = nguyên câu đưa thẳng engine; prosody = normalize + tách cụm ý + nghỉ theo dấu câu (prosody.py). Mỗi bản: loudnorm −16 LUFS rồi mp3 64 kbps mono
 # (đúng cách sản xuất lưu) → <out>/<cfg>/<id>.mp3 + <id>.json (rtf, giọng). Engine lỗi không làm hỏng các engine khác (mỗi engine một job).
 import argparse, json, os, subprocess, sys, time, wave
@@ -83,6 +83,22 @@ elif a.engine in ('pocket', 'chatterbox-clone'):
         from chatterbox.tts import ChatterboxTTS
         m = ChatterboxTTS.from_pretrained(device='cpu')
         CFGS = {'chatterbox-clone': lambda who: (lambda t, sp=1.0: (to_np(m.generate(t, audio_prompt_path=f'{REF}/{who}.wav', exaggeration=0.5, cfg_weight=0.4)), m.sr))}
+elif a.engine == 'chatterbox-muse':
+    # chatterbox nhân bản từ CHÍNH bản thu Muse Emma/James (scripts/audio-v3/ref/): thử giọng Muse làm tham chiếu (LX-1016, docs/MUSE.md). Thêm các câu Muse đã thu (không nằm trong mẫu tham chiếu) để nghe so với bản thật.
+    import torch, subprocess
+    from chatterbox.tts import ChatterboxTTS
+    R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'audio-v3', 'ref'); m = ChatterboxTTS.from_pretrained(device='cpu'); CD = {}
+    for w in ('emma', 'james'):
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{R}/{w}.mp3', '-ac', '1', '-ar', '24000', f'/tmp/mref-{w}.wav'], check=True); m.prepare_conditionals(f'/tmp/mref-{w}.wav', exaggeration=0.5); CD[w] = m.conds
+    MUSE = [('pr01', 'Nice!'), ('pr04', 'Perfect!'), ('pr05', 'Well done!'), ('pr07', 'Good work. Keep going!'), ('co01', 'Almost!'), ('co03', "Let's try again."), ('ph01', 'Listen first, then say it after me.'), ('ph02', 'Try it once more, a little slower.'), ('ph03', 'Watch my mouth, and say it with me.'), ('ob03', "Welcome back! Ready for today's lesson?"), ('st01', 'Another day, another win. See you tomorrow!')]
+    S += [dict(id=f'mu_{i}_{w}', cat='muse', who={'emma': 'ama', 'james': 'carlos'}[w], yn=False, text=t) for i, t in MUSE for w in ('emma', 'james')]
+    def cm(who):
+        w = {'ama': 'emma', 'carlos': 'james'}[who]
+        def f(t, sp=1.0):
+            m.conds = CD[w]
+            with torch.no_grad(): return to_np(m.generate(t, cfg_weight=0.4)), m.sr
+        return f
+    CFGS = {'chatterbox-muse': cm}
 elif a.engine == 'melo':
     from melo.api import TTS
     m = TTS(language='EN', device='cpu'); ids = m.hps.data.spk2id

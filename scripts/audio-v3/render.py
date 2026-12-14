@@ -40,7 +40,9 @@ def synth(text, voice):
     m = CB['m']
     if voice not in CONDS:
         import soundfile as sf, tempfile
-        ref = os.path.join(tempfile.gettempdir(), f'ref-{voice}.wav'); sf.write(ref, kokoro_synth(REFTXT, voice), 24000)
+        ref = os.path.join(tempfile.gettempdir(), f'ref-{voice}.wav'); mref = os.path.join(HERE, 'ref', ('emma' if voice[1] == 'f' else 'james') + '.mp3')
+        if os.environ.get('LX_MUSE_REF') == '1' and voice[0] == 'a' and os.path.exists(mref): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mref, '-ac', '1', '-ar', '24000', ref], check=True)   # giọng Mỹ: mẫu = bản Muse Emma/James (ref/)
+        else: sf.write(ref, kokoro_synth(REFTXT, voice), 24000)
         m.prepare_conditionals(ref, exaggeration=0.5); CONDS[voice] = m.conds
     m.conds = CONDS[voice]
     with torch.no_grad(): w = m.generate(text, cfg_weight=0.4)

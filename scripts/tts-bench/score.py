@@ -40,7 +40,7 @@ for cfg in sorted(os.listdir(a.audio)):
     if not os.path.isdir(d): continue
     for fn in sorted(os.listdir(d)):
         if not fn.endswith('.mp3'): continue
-        iid = fn[:-4]; f = os.path.join(d, fn); it = S[iid]; meta = json.load(open(os.path.join(d, iid + '.json'))); x16 = pcm(f, 16000)
+        iid = fn[:-4]; f = os.path.join(d, fn); meta = json.load(open(os.path.join(d, iid + '.json'))); it = S.get(iid) or dict(text=meta['text'], cat='muse'); x16 = pcm(f, 16000)
         with torch.no_grad(): mos = float(utmos(torch.from_numpy(x16)[None], 16000)[0])
         heard = hear(f); w = wer(it['text'], heard)
         e = librosa.feature.rms(y=x16, frame_length=320, hop_length=160)[0]; db = 20 * np.log10(e + 1e-9) - 20 * np.log10(e.max() + 1e-9)
