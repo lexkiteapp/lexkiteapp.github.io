@@ -20,7 +20,7 @@ _m2 = None
 def hear2(dst):   # ASR thứ hai: Whisper medium.en (lớn hơn small.en của cổng chính), cùng đệm lặng
     global _m2
     if _m2 is None:
-        from faster_whisper import WhisperModel; _m2 = WhisperModel('medium.en', device='cpu', compute_type='int8')
+        sys.path.insert(0, os.path.join(ROOT, 'scripts/cine')); from whisper_det import load; _m2 = load('medium.en')   # bộ nạp chung (kết quả y hệt giữa các runner)
     w = dst + '.pad.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', dst, '-af', 'adelay=600:all=1,apad=pad_dur=0.6', '-ar', '16000', '-ac', '1', w], check=True)
     seg, _ = _m2.transcribe(w, language='en', beam_size=5, temperature=0.0, without_timestamps=True, condition_on_previous_text=False); os.remove(w)
     return ''.join(s.text for s in seg).strip()
