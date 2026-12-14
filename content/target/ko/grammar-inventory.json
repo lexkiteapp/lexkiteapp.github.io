@@ -8911,6 +8911,406 @@
      "en": "Judging by the shoes at the entrance, my younger brother seems to be at home."
     }
    ]
+  },
+  {
+   "id": "about-to-eulyeodeon-chami",
+   "level": "B1",
+   "area": "plan",
+   "name": "-(으)려던 참이다 (was just about to)",
+   "can_do_en": "Can say you were just about to do something when someone else spoke or acted, such as 'I was just about to call you', in a polite sentence.",
+   "example": "지금 막 전화하려던 참이었어요.",
+   "example_en": "I was just about to call you.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간(받침○) + 으려던 참이다 · (받침×/ㄹ받침) + 려던 참이다 · 보통 과거 참이었어요 · 형용사 ✗",
+   "mistakes": [
+    {
+     "wrong": "지금 막 밥을 먹려던 참이에요.",
+     "right": "지금 막 밥을 먹으려던 참이에요."
+    },
+    {
+     "wrong": "케이크를 만드려던 참이었어요.",
+     "right": "케이크를 만들려던 참이었어요."
+    },
+    {
+     "wrong": "막 나갈려던 참에 비가 왔어요.",
+     "right": "막 나가려던 참에 비가 왔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 막 전화하려던 참이었어요.",
+     "en": "I was just about to call you."
+    },
+    {
+     "s": "자려던 참에 친구에게서 문자가 왔어요.",
+     "en": "Just as I was about to go to bed, a text came from a friend."
+    },
+    {
+     "s": "마침 점심을 먹으려던 참인데 같이 가요.",
+     "en": "I was just about to have lunch, so let's go together."
+    }
+   ]
+  },
+  {
+   "id": "even-man-haedo",
+   "level": "B2",
+   "area": "adverb",
+   "name": "-만 해도 (even just; even only)",
+   "can_do_en": "Can show how big or strong something is by naming just a small part of it, such as 'Even just thinking about it scares me', in a polite sentence.",
+   "example": "그 일은 생각만 해도 무서워요.",
+   "example_en": "Even just thinking about that thing scares me.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 만 해도 · 동사 어간 + 기만 해도 · 앞의 작은 예만으로도 뒤의 큰 결과가 나타남 · 뒤에 시제 사용 가능",
+   "mistakes": [
+    {
+     "wrong": "이름만 해도 들으면 누구인지 알아요.",
+     "right": "이름만 들어도 누구인지 알아요."
+    },
+    {
+     "wrong": "작년만 하면 이 동네는 조용했어요.",
+     "right": "작년만 해도 이 동네는 조용했어요."
+    },
+    {
+     "wrong": "그 영화는 생각만 하고 무서워요.",
+     "right": "그 영화는 생각만 해도 무서워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 일은 생각만 해도 무서워요.",
+     "en": "Even just thinking about that thing scares me."
+    },
+    {
+     "s": "한 달만 해도 월세와 식비로 백만 원이 들어요.",
+     "en": "Even just one month costs a million won in rent and food."
+    },
+    {
+     "s": "10년 전만 해도 이 길에는 집이 별로 없었어요.",
+     "en": "Even as recently as ten years ago, there were hardly any houses on this road."
+    }
+   ]
+  },
+  {
+   "id": "indeed-iyamalo",
+   "level": "B2",
+   "area": "part",
+   "name": "(이)야말로 (is exactly / the very … )",
+   "can_do_en": "Can single out the best or truest example of something, such as 'Health is the most precious asset', using an emphatic particle.",
+   "example": "건강이야말로 가장 소중한 재산이에요.",
+   "example_en": "Health, above all, is the most precious asset.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사(받침○) + 이야말로 · 명사(받침×) + 야말로 · 뒤에는 긍정적인 서술 · 의문문에는 부자연스러움",
+   "mistakes": [
+    {
+     "wrong": "여름 바다이야말로 가고 싶은 곳이에요.",
+     "right": "여름 바다야말로 가고 싶은 곳이에요."
+    },
+    {
+     "wrong": "건강야말로 가장 중요한 재산이에요.",
+     "right": "건강이야말로 가장 중요한 재산이에요."
+    },
+    {
+     "wrong": "그 사람이야말로 친구가 아니에요.",
+     "right": "그 사람이야말로 진정한 친구예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "건강이야말로 가장 소중한 재산이에요.",
+     "en": "Health, above all, is the most precious asset."
+    },
+    {
+     "s": "이번 대회야말로 우리가 우승할 기회예요.",
+     "en": "This very tournament is our chance to win."
+    },
+    {
+     "s": "지금이야말로 시작할 때입니다.",
+     "en": "Now is exactly the time to begin."
+    }
+   ]
+  },
+  {
+   "id": "just-because-nda-go-haeseo",
+   "level": "B2",
+   "area": "conn",
+   "name": "-(ㄴ/는)다고 해서 (just because)",
+   "can_do_en": "Can reject an automatic conclusion, such as 'Just because something is expensive, it is not necessarily good', in a natural sentence.",
+   "example": "비싸다고 해서 다 좋은 물건은 아니에요.",
+   "example_en": "Just because something is expensive, it is not necessarily a good product.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + ㄴ/는다고 해서 · 형용사 어간 + 다고 해서 · 명사 + (이)라고 해서 · 뒤에는 보통 부정·반대 내용 (-는 것은 아니다, -면 안 되다)",
+   "mistakes": [
+    {
+     "wrong": "많이 먹다고 해서 건강해지는 것은 아니에요.",
+     "right": "많이 먹는다고 해서 건강해지는 것은 아니에요."
+    },
+    {
+     "wrong": "부자이라고 해서 모두 행복한 것은 아니에요.",
+     "right": "부자라고 해서 모두 행복한 것은 아니에요."
+    },
+    {
+     "wrong": "어렵다고 해서 포기해요.",
+     "right": "어렵다고 해서 포기하면 안 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국 사람이라고 해서 다 김치를 좋아하지는 않아요.",
+     "en": "Just because someone is Korean, it does not mean they all like kimchi."
+    },
+    {
+     "s": "돈이 많다고 해서 꼭 행복한 것은 아니에요.",
+     "en": "Just because you have a lot of money, you are not necessarily happy."
+    },
+    {
+     "s": "일이 힘들다고 해서 그만두면 안 돼요.",
+     "en": "Just because the work is hard, you should not quit."
+    }
+   ]
+  },
+  {
+   "id": "looks-eo-boida",
+   "level": "B1",
+   "area": "verb",
+   "name": "-아/어 보이다 (look / seem (visually))",
+   "can_do_en": "Can say how someone or something looks from its appearance, such as 'You look tired', in a polite sentence.",
+   "example": "오늘 많이 피곤해 보여요.",
+   "example_en": "You look very tired today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "형용사 어간 + 아/어 보이다 (피곤해 보여요) · 관형형 아/어 보이는 + 명사 · 동사에는 ✗",
+   "mistakes": [
+    {
+     "wrong": "오늘 피곤하 보여요.",
+     "right": "오늘 피곤해 보여요."
+    },
+    {
+     "wrong": "그 옷이 비싼 보여요.",
+     "right": "그 옷이 비싸 보여요."
+    },
+    {
+     "wrong": "아이가 밥을 먹어 보여요.",
+     "right": "아이가 밥을 맛있게 먹는 것 같아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "오늘 많이 피곤해 보여요.",
+     "en": "You look very tired today."
+    },
+    {
+     "s": "맛있어 보이는 케이크를 샀어요.",
+     "en": "I bought a cake that looks delicious."
+    },
+    {
+     "s": "선생님은 나이보다 훨씬 어려 보이세요.",
+     "en": "The teacher looks much younger than their age."
+    }
+   ]
+  },
+  {
+   "id": "no-use-eu-na-ma-na",
+   "level": "B2",
+   "area": "verb",
+   "name": "-(으)나 마나 (no use … ing, pointless)",
+   "can_do_en": "Can say that doing something is pointless because the result is obvious, such as 'It is no use asking; they will say no', in a polite sentence.",
+   "example": "물어보나 마나 안 된다고 할 거예요.",
+   "example_en": "There is no use asking; they will say it is not allowed.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간(받침×) + 나 마나 · 어간(받침○) + 으나 마나 · 시제 없음 · 뒤에는 뻔한 결과 · 형용사 ✗",
+   "mistakes": [
+    {
+     "wrong": "이 책은 읽나 마나 이해가 안 돼요.",
+     "right": "이 책은 읽으나 마나 이해가 안 돼요."
+    },
+    {
+     "wrong": "그 강의는 듣으나 마나 뻔해요.",
+     "right": "그 강의는 들으나 마나 뻔해요."
+    },
+    {
+     "wrong": "그 약은 먹었나 마나 소용없어요.",
+     "right": "그 약은 먹으나 마나 소용없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "물어보나 마나 안 된다고 할 거예요.",
+     "en": "There is no use asking; they will say it is not allowed."
+    },
+    {
+     "s": "지금 가 봤자 문이 닫혀 있을 테니 가나 마나예요.",
+     "en": "The door will be closed if we go now, so going is pointless."
+    },
+    {
+     "s": "이 국은 양이 적어서 먹으나 마나 배가 고플 거예요.",
+     "en": "This soup is such a small portion that eating it is pointless; I will still be hungry."
+    }
+   ]
+  },
+  {
+   "id": "nothing-lacking-eul-nawi-eopda",
+   "level": "C1",
+   "area": "adverb",
+   "name": "-(으)ㄹ 나위(가) 없다 (nothing more to be desired)",
+   "can_do_en": "Can praise something as perfect, such as 'The trip was as enjoyable as could be', in a formal, fixed expression.",
+   "example": "이번 여행은 더할 나위 없이 즐거웠습니다.",
+   "example_en": "This trip was as enjoyable as it could possibly be.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사·형용사 어간 + -(으)ㄹ 나위(가/도) 없다 · 더할 나위 없이 + 서술어 · 두말할 나위도 없다 · 격식체·칭찬",
+   "mistakes": [
+    {
+     "wrong": "더하는 나위 없이 행복했어요.",
+     "right": "더할 나위 없이 행복했어요."
+    },
+    {
+     "wrong": "그의 연주는 흠잡은 나위가 없어요.",
+     "right": "그의 연주는 흠잡을 나위가 없어요."
+    },
+    {
+     "wrong": "내일은 일찍 올 나위가 없어요.",
+     "right": "내일은 일찍 올 필요가 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "호텔의 서비스는 흠잡을 나위가 없었습니다.",
+     "en": "The hotel's service was beyond reproach."
+    },
+    {
+     "s": "부모님 덕분에 더할 나위 없이 행복하게 자랐습니다.",
+     "en": "Thanks to my parents, I grew up as happy as could be."
+    },
+    {
+     "s": "그 선수가 최고라는 것은 두말할 나위도 없습니다.",
+     "en": "It goes without saying that the player is the best."
+    }
+   ]
+  },
+  {
+   "id": "only-if-eoyaman",
+   "level": "B2",
+   "area": "cond",
+   "name": "-아/어야(만) (only if / must (condition))",
+   "can_do_en": "Can state a necessary condition for a result, such as 'Only if you study hard can you pass', in a polite sentence.",
+   "example": "열심히 공부해야만 합격할 수 있어요.",
+   "example_en": "Only if you study hard can you pass.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + 아/어야(만) + V/A · ㅏ·ㅗ → 아야, 그 외 → 어야, 하다 → 해야 · ㄷ·ㅂ 불규칙 적용 (들어야·도와야) · 뒤에는 -(으)ㄹ 수 있다/-(으)ㄹ 거예요",
+   "mistakes": [
+    {
+     "wrong": "열심히 공부하야만 합격할 수 있어요.",
+     "right": "열심히 공부해야만 합격할 수 있어요."
+    },
+    {
+     "wrong": "그 사람을 만나야면 알 수 있어요.",
+     "right": "그 사람을 만나야 알 수 있어요."
+    },
+    {
+     "wrong": "잘 듣아야 이해할 수 있어요.",
+     "right": "잘 들어야 이해할 수 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "열심히 공부해야만 합격할 수 있어요.",
+     "en": "Only if you study hard can you pass."
+    },
+    {
+     "s": "문제를 해결해야 다음 단계로 갈 수 있어요.",
+     "en": "Only when you solve the problem can you move on to the next step."
+    },
+    {
+     "s": "직접 봐야만 믿겠어요.",
+     "en": "I will believe it only if I see it myself."
+    }
+   ]
+  },
+  {
+   "id": "rather-gi-boda",
+   "level": "B2",
+   "area": "compare",
+   "name": "-기보다(는) (rather than …ing)",
+   "can_do_en": "Can say you prefer one action or state over another, such as 'I would rather exercise than rest at home', in a polite sentence.",
+   "example": "집에서 쉬기보다 운동하는 게 좋아요.",
+   "example_en": "I would rather exercise than rest at home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + 기보다(는) + 더 나은 쪽 (더 좋다·낫다·빠르다) · 시제 없음 · ㄹ·ㅂ 그대로: 놀기보다·덥기보다",
+   "mistakes": [
+    {
+     "wrong": "집에서 쉬었기보다 운동하는 게 좋아요.",
+     "right": "집에서 쉬기보다 운동하는 게 좋아요."
+    },
+    {
+     "wrong": "참기보다 말하는 게 낫아요.",
+     "right": "참기보다 말하는 게 나아요."
+    },
+    {
+     "wrong": "친구를 만나기보다 집에서 쉴 게 좋아요.",
+     "right": "친구를 만나기보다 집에서 쉬는 게 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "집에서 쉬기보다 운동하는 게 좋아요.",
+     "en": "I would rather exercise than rest at home."
+    },
+    {
+     "s": "혼자 고민하기보다는 같이 해결해 봅시다.",
+     "en": "Rather than worrying alone, let's solve it together."
+    },
+    {
+     "s": "참기보다 솔직하게 말하는 게 나아요.",
+     "en": "Speaking honestly is better than holding it in."
+    }
+   ]
+  },
+  {
+   "id": "rather-than-neun-dagi-boda",
+   "level": "C1",
+   "area": "compare",
+   "name": "-(ㄴ/는)다기보다(는) (rather than saying that)",
+   "can_do_en": "Can correct a first description with a more fitting one, such as 'He is not so much smart as diligent', in a polite sentence.",
+   "example": "그 사람은 똑똑하다기보다 성실한 사람이에요.",
+   "example_en": "He is not so much smart as diligent.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + ㄴ/는다기보다(는) · 형용사 어간 + 다기보다 · 명사 + (이)라기보다 · 과거 았/었다기보다 · 뒤에 더 알맞은 설명",
+   "mistakes": [
+    {
+     "wrong": "그 사람은 똑똑한다기보다 성실해요.",
+     "right": "그 사람은 똑똑하다기보다 성실해요."
+    },
+    {
+     "wrong": "민수는 친구이라기보다 가족 같아요.",
+     "right": "민수는 친구라기보다 가족 같아요."
+    },
+    {
+     "wrong": "도서관에서 공부하다기보다 놀고 있었어요.",
+     "right": "도서관에서 공부한다기보다 놀고 있었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "민수는 친구라기보다 가족 같은 사이예요.",
+     "en": "Minsu is less a friend than something like family."
+    },
+    {
+     "s": "주말에 집에서 쉰다기보다 거의 잠만 잤어요.",
+     "en": "I did not so much rest at home on the weekend as just sleep."
+    },
+    {
+     "s": "이 국은 맵다기보다 너무 짜서 먹기 힘들어요.",
+     "en": "This soup is not so much spicy as too salty, so it is hard to eat."
+    }
+   ]
   }
  ]
 }
