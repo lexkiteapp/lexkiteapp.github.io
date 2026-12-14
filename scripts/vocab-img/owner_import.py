@@ -69,7 +69,7 @@ def index(a):
                          **({'bg': 'alpha'} if v['alpha'] else {}), 'src': {'tier': 'ai', 'lic': 'own', 'by': 'ChatGPT'}, 'q': {'score': 0, 'by': 'owner'}, 'at': now, 'repo': repo,
                          **({'photo': prev['photo']} if prev.get('photo') else {})}
         n += 1
-    d['items'] = dict(sorted(d['items'].items()))
+    # giữ nguyên thứ tự khoá sẵn có (thay tại chỗ); khoá mới nối cuối – lượt scene-publish sau sẽ sắp lại như cũ
     open(IMG, 'w').write(json.dumps(d, indent=1, ensure_ascii=False) + '\n'); print(f'✓ img.json: {n} nghĩa')
 
 if __name__ == '__main__':
