@@ -83,24 +83,30 @@ def _measure(raw, chain):
     F = ['ffmpeg', '-v', 'info', '-hide_banner', '-nostats', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', (chain + ',' if chain else '') + 'loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-']
     m = subprocess.run(F, input=raw, capture_output=True).stderr.decode(); j = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
     return float(j['input_i']), float(j['input_tp']), j
+def _gm(raw, chain=''):
+    """ĐÚNG phép đo của cổng publish (scripts/audio/norm.mjs MEASURE_AF: apad 0,5 s + ebur128 peak=true) → (I LUFS, đỉnh thật dBTP) của kết quả sau `chain`. loudnorm đo lệch ≤ 1 LU với clip ngắn/đỉnh nhọn (CI 14/12)."""
+    F = ['ffmpeg', '-hide_banner', '-nostats', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', (chain + ',' if chain else '') + 'apad=whole_dur=0.5,ebur128=peak=true', '-f', 'null', '-']
+    e = subprocess.run(F, input=raw, capture_output=True).stderr.decode(); sm = e[e.rindex('Summary:'):]
+    return float(re.search(r'I:\s+(-?[\d.]+) LUFS', sm).group(1)), float(re.search(r'Peak:\s+(-?[\d.]+) dBFS', sm).group(1))
 def _enc(raw, dst, ceil):
     I, TP, j = _measure(raw, ''); g = -16 - I
     if ceil < 1 or TP + g > -1.6:
-        # đỉnh nhọn (chatterbox: crest > 14 dB): loudnorm tuyến tính không đạt −16 LUFS mà vẫn giữ đỉnh ≤ −1,5 dBTP (CI 14/12: 14/22 clip −17…−22 LUFS) → tăng gain rồi limiter (trần tuyến tính), đo lại, chỉnh gain ≤ 3 lượt
-        for _ in range(3):
-            chain = f'volume={g:.2f}dB,alimiter=limit={ceil if ceil < 1 else 0.8}:attack=2:release=50:level=false'; Io, _, _ = _measure(raw, chain)
-            if abs(Io + 16) < 0.3: break
+        # đỉnh nhọn (chatterbox: crest > 14 dB): loudnorm tuyến tính không đạt −16 LUFS mà vẫn giữ đỉnh ≤ −1,5 dBTP → tăng gain rồi limiter (trần tuyến tính), đo theo cổng, chỉnh gain ≤ 4 lượt
+        g = -16 - _gm(raw)[0]
+        for _ in range(4):
+            chain = f'volume={g:.2f}dB,alimiter=limit={ceil if ceil < 1 else 0.8}:attack=2:release=50:level=false'; Io, _tp = _gm(raw, chain)
+            if abs(Io + 16) < 0.25: break
             g += -16 - Io
         af = chain
     else:
         af = f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', af, '-ac', '1', '-ar', '24000', '-b:a', '64k', dst], input=raw, check=True)
 def encode(pcm, dst):
-    """Mã hoá rồi ĐO LẠI chính file mp3 (mp3 thêm đỉnh liên mẫu): đỉnh thật > −1,3 dBTP hoặc lệch > 0,5 LU → hạ trần limiter 0,7 → 0,6 → 0,5 (cổng publish −1 dBTP ±1 LU không đổi)."""
+    """Mã hoá rồi ĐO LẠI chính file mp3 bằng phép đo của cổng (mp3 thêm đỉnh liên mẫu): đỉnh thật > −1,3 dBTP hoặc lệch > 0,6 LU → thử lại với limiter, trần 0,8 → 0,7 → 0,6 → 0,5 (cổng publish −1 dBTP ±1 LU không đổi)."""
     raw = np.asarray(pcm, np.float32).tobytes()
-    for ceil in (1, 0.7, 0.6, 0.5):
-        _enc(raw, dst, ceil); I, TP, _ = _measure(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', dst, '-f', 'f32le', '-ac', '1', '-ar', '24000', '-']), '')
-        if TP <= -1.3 and abs(I + 16) <= 0.5: return
+    for ceil in (1, 0.8, 0.7, 0.6, 0.5):
+        _enc(raw, dst, ceil); I, TP = _gm(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', dst, '-f', 'f32le', '-ac', '1', '-ar', '24000', '-']))
+        if TP <= -1.3 and abs(I + 16) <= 0.6: return
 def pcm16(f):
     return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-']), np.float32).copy()
 todo = json.load(open(a.todo)); os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True)
