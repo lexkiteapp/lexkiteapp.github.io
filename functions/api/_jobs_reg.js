@@ -465,8 +465,7 @@ export const REG = {
    ],
    "minutes": 40,
    "est": {
-    "gemini_calls": 0,
-    "groq_calls": 300
+    "gemini_calls": 0
    },
    "lease": false
   },
@@ -1244,8 +1243,7 @@ export const REG = {
    ],
    "minutes": 15,
    "est": {
-    "gemini_calls": 90,
-    "groq_calls": 600
+    "gemini_calls": 90
    },
    "lease": false,
    "paused": false,
@@ -1285,8 +1283,7 @@ export const REG = {
     "per_shard_images": "max_gc / shards",
     "judge": "local CPU (0 token)",
     "grabcast_vision": 6000,
-    "gemini_calls": 3,
-    "groq_calls": 500
+    "gemini_calls": 3
    },
    "lease": true,
    "paused": false,
