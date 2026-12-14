@@ -32,6 +32,7 @@ import { pickNext } from '../../functions/api/youtube.js';
 const { metaFromItem } = await import('../video/yt-upload.mjs');
 const mi = metaFromItem({ id: 't2-l1-de-since', lang: 'de', point: 'since', publish: { title: 'Since oder for?', value: 'Seit = since.', keyword: 'since', hashtags: ['#learnenglish', 'Deutsch'] }, link: 'https://lexkite.com/de/' });
 ok(mi && mi.title === 'Since oder for?' && mi.lang === 'de' && /#shorts/.test(mi.description) && /#learnenglish/.test(mi.description) && /lexkite\.com\/de\//.test(mi.description) && /AI-generated/.test(mi.description) && mi.tags[0] === 'since', 'metaFromItem: tiêu đề/mô tả/hashtag/ngôn ngữ từ publish của manifest');
+ok(mi.description.includes('https://lexkite.com/api/go/yt/bio?l=de'), 'metaFromItem: link kênh → /api/go/yt/bio?l=<lang> (đếm click, đích /go/<lang>/ + UTM)');
 ok(metaFromItem({ id: 'x' }) === null && metaFromItem({ id: 'x', title: 'Só título' }).title === 'Só título', 'không có tiêu đề → null (uploader nêu lý do), có it.title thì dùng');
 const ytsrc = fs.readFileSync('scripts/video/yt-upload.mjs', 'utf8');
 ok(/Hàng đợi tải trống/.test(ytsrc) && /bỏ qua \$\{q\.id\}/.test(ytsrc), 'uploader in lý do khi hàng đợi trống / bỏ qua từng clip (không im 0)');

@@ -91,6 +91,8 @@ Three things make it hard:
 
 {{diagram: d2 | The distractor is usually true for one sentence; the right heading is true for the whole paragraph}}
 
+Judging the writer's view is a different skill, practised in [IELTS Reading Yes/No/Not Given](/en/blog/ielts-reading-yes-no-not-given/).
+
 Imagine a paragraph that discusses why cities are planting more trees. It mentions that one city planted 10,000 trees last year, then explains the main reasons: shade, lower temperatures and cleaner air. Consider two headings:
 
 - *A record-breaking planting programme* → a detail (one city, one number).

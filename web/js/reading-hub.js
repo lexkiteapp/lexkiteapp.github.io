@@ -10,7 +10,7 @@
     const teacher = self.Chars ? Chars.slot('ama', { pose: 'point', size: 's', lazy: false, hip: true }) : '';
     ST2.mount(App.view, 'reading-list', {
       sub: t('Đọc bài theo phong cách IELTS Academic · chạm vào bất kỳ từ nào để tra nghĩa và lưu kèm câu gốc làm ngữ cảnh.'),
-      lvL: t('Trình độ'), teacher, coachName: 'Ama', note: t('Chạm vào bất kỳ từ nào trong bài để tra nghĩa và lưu kèm câu gốc.'),
+      lvL: t('Trình độ'), teacher, coachName: self.Chars ? Chars.name('ama', 1) : '', note: t('Chạm vào bất kỳ từ nào trong bài để tra nghĩa và lưu kèm câu gốc.'),
       tabs: lvs.length > 1 ? [tab('all', t('Tất cả'), all.length), ...lvs.map(k => tab(k, k, all.filter(r => r.level === k).length))] : [],
       cards: list.map(r => ({
         done: !!done[r.id], emoji: r.emoji || '📖', level: r.level || '', score: String(done[r.id] || ''), newL: t('Mới'), title: r.title,

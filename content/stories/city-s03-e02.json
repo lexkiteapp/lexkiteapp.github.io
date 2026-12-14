@@ -1,0 +1,558 @@
+{
+ "id": "city-s03-e02",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 2,
+ "level": "A1",
+ "title": "The Extra Breakfast",
+ "summary": "Two identical breakfast trays arrive, and a cook remembers a forgotten guest club.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-96b3bd22",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Olivia": "ama",
+  "Cook": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Two Trays",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Where is the breakfast room?",
+     "img": "c1-p01-1e84ba65",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is our table.",
+     "img": "c1-p02-b61cd531",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I have tea and bread?",
+     "img": "c1-p03-2ea8fbf5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My order is coffee and an egg.",
+     "img": "c1-p04-84a19f6b",
+     "h": 711
+    },
+    {
+     "who": "Olivia",
+     "text": "Is this your breakfast?",
+     "img": "c1-p05-adee6055",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This plate has an egg.",
+     "img": "c1-p06-ecb77dd6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My coffee is cold.",
+     "img": "c1-p07-69ac5ace",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My tea is cold too.",
+     "img": "c1-p08-dd896b33",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Here is some hot milk.",
+     "img": "c1-p09-a6eaf150",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I have juice instead?",
+     "img": "c1-p10-cd80f092",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is juice on both trays.",
+     "img": "c1-p11-642bb2da",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Oh, this order is wrong!",
+     "img": "c1-p12-dd6e1d36",
+     "h": 810
+    }
+   ],
+   "words": [
+    "breakfast",
+    "table",
+    "bread",
+    "tea",
+    "egg",
+    "coffee",
+    "order",
+    "plate",
+    "cold",
+    "milk",
+    "hot",
+    "juice",
+    "tray"
+   ],
+   "quiz": [
+    {
+     "q": "What is cold?",
+     "options": [
+      "Bread",
+      "Egg",
+      "Coffee and tea"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Coffee and tea\"."
+    },
+    {
+     "q": "What does James want instead?",
+     "options": [
+      "Juice",
+      "Water",
+      "Milk"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Can I have juice instead?\""
+    },
+    {
+     "q": "What is wrong?",
+     "options": [
+      "The door",
+      "The order",
+      "The key"
+     ],
+     "answer": 1,
+     "explain": "Olivia says, \"Oh, this order is wrong!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask for a drink.",
+    "a": [
+     "Can I have tea?",
+     "Can I have coffee?"
+    ]
+   }
+  },
+  {
+   "title": "The Empty Place",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this your plate?",
+     "img": "c2-p01-4467db9e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Yes, but where is my bread?",
+     "img": "c2-p02-8e4317a8",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Here is your hot bread.",
+     "img": "c2-p03-88b73259",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I have milk with tea?",
+     "img": "c2-p04-d2d450ae",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This milk is cold now.",
+     "img": "c2-p05-84c64f8c",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I can bring hot coffee.",
+     "img": "c2-p06-86d5742e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please put it on the table.",
+     "img": "c2-p07-d83ee010",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is that egg for me?",
+     "img": "c2-p08-752f2af6",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, that is your order.",
+     "img": "c2-p09-dc1eb826",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My breakfast is here too.",
+     "img": "c2-p10-95a4247e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We have one extra plate.",
+     "img": "c2-p11-ccde65f4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who is at that empty table?",
+     "img": "c2-p12-1726f66f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "plate",
+    "bread",
+    "hot",
+    "tea",
+    "milk",
+    "cold",
+    "coffee",
+    "table",
+    "egg",
+    "order",
+    "breakfast"
+   ],
+   "quiz": [
+    {
+     "q": "What does Olivia bring?",
+     "options": [
+      "Hot bread",
+      "A bag",
+      "A bell"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"Here is your hot bread.\""
+    },
+    {
+     "q": "What is extra?",
+     "options": [
+      "A key",
+      "A plate",
+      "A bed"
+     ],
+     "answer": 1,
+     "explain": "James says, \"We have one extra plate.\""
+    },
+    {
+     "q": "What is empty?",
+     "options": [
+      "The kitchen",
+      "The cup",
+      "A table"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Who is at that empty table?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask for bread.",
+    "a": [
+     "Can I have bread?",
+     "Where is my bread?"
+    ]
+   }
+  },
+  {
+   "title": "The Old Club",
+   "sentences": [
+    {
+     "who": "Cook",
+     "text": "That tray is very old.",
+     "img": "c3-p01-8d584f62",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this flower on my bell?",
+     "img": "c3-p02-22b60443",
+     "h": 810
+    },
+    {
+     "who": "Cook",
+     "text": "Yes, I know that bell.",
+     "img": "c3-p03-690d243c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the bell for breakfast?",
+     "img": "c3-p04-34594013",
+     "h": 810
+    },
+    {
+     "who": "Cook",
+     "text": "It is for our old club.",
+     "img": "c3-p05-30c61045",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I see the photo?",
+     "img": "c3-p06-558d2752",
+     "h": 810
+    },
+    {
+     "who": "Cook",
+     "text": "Here is the photo.",
+     "img": "c3-p07-bf609f4b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "They have bread and an egg.",
+     "img": "c3-p08-499d5ea1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "They look very happy.",
+     "img": "c3-p09-43f4d420",
+     "h": 810
+    },
+    {
+     "who": "Cook",
+     "text": "The bell is for our guests.",
+     "img": "c3-p10-8745ee0b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is the bell now?",
+     "img": "c3-p11-8d0b6226",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It is in my room.",
+     "img": "c3-p12-99abbe15",
+     "h": 810
+    }
+   ],
+   "words": [
+    "breakfast",
+    "egg",
+    "bread",
+    "tray",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "Who knows the bell?",
+     "options": [
+      "The cook",
+      "James",
+      "Olivia"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The cook\"."
+    },
+    {
+     "q": "What does Emma show?",
+     "options": [
+      "A card",
+      "A photo",
+      "A ticket"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A photo\"."
+    },
+    {
+     "q": "Where is the bell?",
+     "options": [
+      "In the garden",
+      "In the kitchen",
+      "In Emma’s room"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"In Emma’s room\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask to see a photo.",
+    "a": [
+     "Can I see the photo?",
+     "Can I look at the photo?"
+    ]
+   }
+  },
+  {
+   "title": "The Extra Guest",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "Here is the extra juice.",
+     "img": "c4-p01-7885f4bb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this for the cook?",
+     "img": "c4-p02-0fdbf74f",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "No, that plate is for a guest.",
+     "img": "c4-p03-99853cb8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I sit here?",
+     "img": "c4-p04-bc12c6d0",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Please wait, James.",
+     "img": "c4-p05-7a53fa06",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that Victor's bag?",
+     "img": "c4-p06-51b6cef7",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Good morning, Emma.",
+     "img": "c4-p07-ff4dbbc5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this your breakfast, Victor?",
+     "img": "c4-p08-cc874ab7",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "No, my breakfast is in my room.",
+     "img": "c4-p09-80033f8b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who is this tray for?",
+     "img": "c4-p10-b944ac89",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Look at the chair.",
+     "img": "c4-p11-d548b3d1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Who has this jacket?",
+     "img": "c4-p12-a97be0e2",
+     "h": 810
+    }
+   ],
+   "words": [
+    "juice",
+    "plate",
+    "breakfast",
+    "tray"
+   ],
+   "quiz": [
+    {
+     "q": "Who arrives?",
+     "options": [
+      "Maya",
+      "Nora",
+      "Victor"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "Is the tray for Victor?",
+     "options": [
+      "No",
+      "We do not know",
+      "Yes"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"No\"."
+    },
+    {
+     "q": "What is on the chair?",
+     "options": [
+      "A bell",
+      "A jacket",
+      "A suitcase"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A jacket\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask who a tray is for.",
+    "a": [
+     "Who is this tray for?",
+     "Is this your tray?"
+    ]
+   }
+  }
+ ]
+}

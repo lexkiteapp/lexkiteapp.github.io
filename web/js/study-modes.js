@@ -5,12 +5,18 @@
 (function (g) {
   const MODES = ['auto', 'flip', 'type', 'audio'];
   const LB = () => ({ auto: t('Tự động'), flip: t('Lật thẻ'), type: t('Gõ từ'), audio: t('Nghe chọn nghĩa') });
-  // Khoảng cách Levenshtein (gõ sai nhỏ)
-  const dist = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
+  // Khoảng cách sửa (gõ sai nhỏ; đổi chỗ 2 chữ liền nhau = 1 lỗi: recieve)
+  const dist = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1), i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1] ? d[i - 2][j - 2] + 1 : 99); return d[a.length][b.length]; };
   // Chuẩn hóa trước khi so: hoa/thường, dấu (café = cafe, naïve = naive), nháy cong, gạch nối/gạch dưới = khoảng trắng (well-known = well known), dấu câu thừa, khoảng trắng
   const norm = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’‘`´]/g, "'").replace(/[-‐‑–—_/]+/g, ' ').replace(/[.,!?;:"“”()]+/g, '').replace(/\s+/g, ' ').trim();
   const tolOf = n => (n >= 8 ? 2 : n >= 4 ? 1 : 0); // từ ngắn phải đúng hẳn
 
+  // Số lỗi gõ; gõ ra MỘT TỪ KHÁC có thật (affect → effect, shop → ship) = nhớ nhầm từ → 99 (Again); chính tả Anh/Mỹ (colour = color) = đúng
+  function typeDist(v, word) {
+    const w = norm(word), d = dist(v, w); if (!d) return 0;
+    if (g.Lex && g.Lex.variants && g.Lex.variants(w).includes(v) && (v.length !== w.length || /[sz]/.test(w))) return 0;
+    return ((g.IELTS_DATA || {}).INDEX || {})[v]?.word ? 99 : d;
+  }
   // Gõ phản xạ → mức chấm. dist: số lỗi gõ · len: độ dài từ · hints: số gợi ý đã dùng · ms: thời gian · gaveUp: bấm "Không nhớ"
   function gradeType(r) {
     if (r.gaveUp || r.dist > tolOf(r.len)) return 0; // Again
@@ -29,7 +35,8 @@
   // Phương án nhiễu: nghĩa của thẻ khác (ưu tiên cùng từ loại), rồi từ vựng thư viện; trùng nghĩa bị loại
   function options(c) {
     const mean = x => App.meanOf(x), right = mean(c), seen = new Set([norm(right)]), out = [];
-    const take = list => { for (const x of list) { if (out.length >= 3) break; const m = x && x.word !== c.word && mean(x); if (m && !seen.has(norm(m))) { seen.add(norm(m)); out.push(m); } } };
+    const near = x => !!g.Distract && g.Distract.nearSynonym(c, x, mean); // đồng nghĩa / chồng nghĩa với đáp án → loại (tránh 2 đáp án cùng đúng)
+    const take = list => { for (const x of list) { if (out.length >= 3) break; const m = x && x.word !== c.word && mean(x); if (m && !seen.has(norm(m)) && !near(x)) { seen.add(norm(m)); out.push(m); } } };
     const cards = Object.values(App.state.cards || {}), mix = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
     take(mix(cards.filter(x => x.pos && x.pos === c.pos))); take(mix(cards));
     if (out.length < 3 && g.IELTS_DATA && IELTS_DATA.TOPICS) take(mix([].concat(...IELTS_DATA.TOPICS.map(tp => tp.words || [])).slice(0, 400)));
@@ -51,7 +58,8 @@
     if (rev || (s.reps === 0 && !s.last)) return 'flip'; // thẻ mới / chiều ngược: luôn lật
     let m = want && want !== 'auto' ? want : auto(c);
     if (m === 'type' && !canType(c)) m = 'audio';
-    if (m === 'audio' && !(c._opt = options(c))) m = 'flip';
+    // _opt chỉ sống trong phiên: không enumerable → không bị lưu/đồng bộ theo thẻ
+    if (m === 'audio') { const o = options(c); Object.defineProperty(c, '_opt', { value: o, writable: true, configurable: true, enumerable: false }); if (!o) m = 'flip'; }
     return m;
   }
 
@@ -116,7 +124,7 @@
       const finish = gaveUp => {
         if (done) return; const v = norm(inp.value); if (!v && !gaveUp) return;
         done = true; inp.disabled = true;
-        const dd = gaveUp ? 99 : dist(v, norm(w)), gr = gradeType({ dist: dd, len: w.length, hints: hints + (heard ? 1 : 0), ms: Date.now() - t0, gaveUp });
+        const dd = gaveUp ? 99 : typeDist(v, w), gr = gradeType({ dist: dd, len: w.length, hints: hints + (heard ? 1 : 0), ms: Date.now() - t0, gaveUp });
         inp.classList.add(dd === 0 ? 'ok' : gr ? 'near' : 'bad', dd === 0 ? 'ans-bounce' : 'ans-shake');
         res.innerHTML = dd === 0 ? `✅ ${t('Chính xác!')}` : `${gr ? '🟡 ' + (dd === 1 ? t('Gần đúng – sai 1 chữ') : t('Gần đúng rồi! Kiểm tra lại chính tả')) : '❌ ' + t('Chưa đúng')}: <b lang="en">${UI.esc(w)}</b>`;
         fb(gr > 0); settle(o, gr);
@@ -175,5 +183,5 @@
   const CSS = `.grades .btn.suggest{position:relative;inset:auto;z-index:auto;overflow:visible}.rctx{margin:1rem auto 0;max-width:540px;text-align:start;background:var(--surface-2);border:1px solid var(--line);border-inline-start:4px solid var(--primary);border-radius:var(--radius-sm,12px);padding:.7rem .9rem .6rem}.rctx-hd{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-bottom:.35rem;font-size:.8rem}.rctx-lb{font-weight:700;color:var(--text)}.rctx-src{margin-inline-start:auto;padding:.1rem .55rem;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--muted);max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rctx-tx{margin:0;font-size:1rem;line-height:1.5;color:var(--text);overflow-wrap:anywhere;text-align:left}.rctx-tx mark{background:var(--gold-soft,#FFE7C2);color:inherit;font-weight:700;border-radius:4px;padding:0 .15em;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.rctx-act{display:flex;gap:.35rem;margin-top:.45rem;justify-content:flex-end}.rctx:not(.own){border-inline-start-color:var(--muted)}.rm-tag{font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}.rm-btns{gap:.4rem;margin-top:.5rem;flex-wrap:wrap}.rm-btns kbd,.rm-opt kbd{font-size:.7rem;opacity:.7;border:1px solid var(--line);border-radius:4px;padding:0 .3rem}.rm-opts{display:grid;gap:.5rem;margin:1rem auto 0;max-width:480px}.rm-opt{display:flex;align-items:center;gap:.6rem;text-align:start;white-space:normal;justify-content:flex-start;min-height:48px}.rm-opt.ok{border-color:var(--good);background:var(--good-soft)}.rm-opt.bad{border-color:var(--again);background:var(--again-soft)}.rm-opt:disabled{opacity:1}.listen-big.rm-busy{animation:rmPulse 1s ease-in-out infinite}@keyframes rmPulse{50%{opacity:.55;transform:scale(.95)}}@media (prefers-reduced-motion:reduce){.listen-big.rm-busy{animation:none;opacity:.7}}.rm-word{margin-top:.4rem}.rm-sw select{font:inherit;font-size:.8rem;padding:.25rem .5rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text)}`;
   if (typeof document !== 'undefined' && !document.getElementById('rmCss')) { const s = document.createElement('style'); s.id = 'rmCss'; s.textContent = CSS; document.head.appendChild(s); }
 
-  g.StudyModes = { MODES, pick, auto, front, bind, ctx, trim, host, switcher, options, gradeType, gradeAudio, dist, norm };
+  g.StudyModes = { typeDist, MODES, pick, auto, front, bind, ctx, trim, host, switcher, options, gradeType, gradeAudio, dist, norm };
 })(typeof self !== 'undefined' ? self : this);

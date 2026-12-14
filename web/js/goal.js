@@ -77,7 +77,7 @@
   const FOCUS = () => ({ listening: t('Phần 3–4: bám ý người nói'), reading: t('Đọc lướt tìm ý nhanh'), writing: t('Task 2: liên kết ý'), speaking: t('Trôi chảy & từ nối') });
   // Bố cục bám mẫu Stitch "band_score_exam_readiness" (brand/stitch/readiness-*.jpg, cổng scripts/test/stitch-diff.mjs)
   async function readiness(g, cur, wl, hrs, next) {
-    const ex = g.exam, [, mn, mx] = SCALE[ex], lab = v => App.goalLabel({ exam: ex, target: v }), who = new Date().getDate() % 2 ? 'ama' : 'carlos', WHO = who === 'ama' ? 'Ama' : 'Carlos';
+    const ex = g.exam, [, mn, mx] = SCALE[ex], lab = v => App.goalLabel({ exam: ex, target: v }), who = new Date().getDate() % 2 ? 'ama' : 'carlos', WHO = Chars.name(who);
     const img = w => ST.tImg(w);
     let real = false, bands = null, hist = [];
     if (ex === 'ielts' || ex === 'ieltsgt') { hist = (await Core.Store.get('mocks', [])) || []; const m = hist[0]; if (m && m.overall) { real = true; bands = m.bands || null; } else real = !!(state.settings.placement || {}).band; }
@@ -155,7 +155,7 @@
     $('#gExam').onchange = e => { const ex = e.target.value, t2 = $('#gTarget'), [, mn, mx, df] = SCALE[ex], v = +t2.value >= mn && +t2.value <= mx && (ex === 'general') === (t2.tagName === 'SELECT') ? +t2.value : df; t2.outerHTML = targetField(ex, v, t2.className); };
     $('#gSave').onclick = async () => {
       const exam = $('#gExam').value, target = +$('#gTarget').value, date = $('#gDate').value;
-      if (!date || new Date(date) < Date.now()) return toast(t('Chọn ngày thi trong tương lai'));
+      if (!date || date <= Core.todayKey()) return toast(t('Chọn ngày thi trong tương lai'));
       const [, mn, mx] = SCALE[exam];
       if (!(target >= mn && target <= mx)) return toast(t('Điểm {exam} từ {a} đến {b}', { exam: NAME[exam], a: App.goalLabel({ exam, target: mn }), b: App.goalLabel({ exam, target: mx }) }));
       state.settings.goal = { exam, target, date, at: Date.now() }; state.settings.exam = exam; state.settings.examTarget = App.goalLabel({ exam, target }); await App.saveSettings();

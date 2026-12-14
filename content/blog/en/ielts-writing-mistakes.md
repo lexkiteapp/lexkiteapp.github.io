@@ -25,7 +25,7 @@ diagrams: [
 ---
 The most common **IELTS Writing mistakes** are not exotic. Most lost marks come from a handful of habits: answering part of the question, writing a position that disappears halfway through, linking words used mechanically, and small grammar slips that repeat across the whole essay. Each of these is fixable once you can name it. This guide sorts the mistakes by marking criterion, shows wrong and corrected examples for many of them, and ends with a short self-edit routine you can adapt to the time you have in the exam.
 
-(IELTS is a trademark of its respective owners. Lexkite is independent, and every example on this page was written by us.)
+(IELTS is a trademark of its respective owners. Lexkite is independent, and every example on this page was written by us.) A frequent slip in Task 2 essays is a verb that does not match its subject, which our [subject-verb agreement guide](/en/blog/subject-verb-agreement/) explains.
 
 ## How IELTS writing mistakes map to the four criteria
 
@@ -50,6 +50,8 @@ Writing is marked on task achievement or response, coherence and cohesion, lexic
 ## Coherence and cohesion mistakes
 
 **7. Mechanical linking.** *Firstly... Secondly... Moreover... In addition... Furthermore...* in every sentence makes writing sound like a list. Wrong: *Cars are expensive. Moreover, they pollute. Furthermore, they cause traffic. In addition, they are dangerous.* Better: *Cars are expensive to run and, because they add to congestion and pollution, they impose costs on everyone.* For correct use, see [linking words for IELTS writing](/en/blog/linking-words-for-ielts-writing/).
+
+A common slip here is mixing up contrast words, which the lesson on [although, despite, in spite of and however](/en/blog/although-despite-in-spite-of-however/) clears up.
 
 **8. Overusing "However".** Use contrast words where there is a real contrast.
 

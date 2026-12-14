@@ -1,5 +1,6 @@
 // 🪟 Màn học mở thẳng từ link: script đầu trang (web/app/index.html, data-lkf) phải khớp ExitGuard, nếu không sidebar vẽ rồi mới ẩn = nhảy bố cục (CLS). Add-on không có script nội tuyến.
 import fs from 'node:fs'; import { JSDOM } from 'jsdom';
+import { appSrc } from './lib/app-src.mjs';
 let fails = 0; const ok = (c, m) => { if (c) return; fails++; console.error('✗ ' + m); };
 const html = fs.readFileSync('web/app/index.html', 'utf8'), code = /<script data-lkf>([\s\S]*?)<\/script>/.exec(html);
 ok(code && html.indexOf('data-lkf') < html.indexOf('</head>'), 'script nằm trong <head>, trước khung vẽ đầu');
@@ -21,6 +22,6 @@ const phRun = (fo, lang) => { const pw = new JSDOM(`<!doctype html><html${fo ? '
 ok(!phRun(false).firstChild, 'không phải màn học → không vẽ khung chờ');
 ok(phRun(true, 'zz').querySelector('a.lk-exit-x').getAttribute('aria-label') === 'Exit', 'ngôn ngữ lạ → tiếng Anh');
 ok(fs.readFileSync('scripts/build-extension.sh', 'utf8').includes('<script data-lkph>'), 'add-on bỏ khung chờ nội tuyến (CSP MV3)');
-const app = fs.readFileSync('web/js/app.js', 'utf8'); ok(/ExitGuard\.focusFor\(name, arg, query\.toString\(\)\)\)\)\); document\.documentElement\.classList\.remove\('lk-fo'\)/.test(app), 'route() giữ focus cho màn học và gỡ lk-fo');
+const app = appSrc(); ok(/ExitGuard\.focusFor\(name, arg, query\.toString\(\)\)\)\)\); document\.documentElement\.classList\.remove\('lk-fo'\)/.test(app), 'route() giữ focus cho màn học và gỡ lk-fo');
 ok(fs.readFileSync('scripts/build-extension.sh', 'utf8').includes('data-lkf') && !fs.readFileSync('extension/app/index.html', 'utf8').includes('data-lkf'), 'add-on bỏ script nội tuyến (CSP MV3)');
 if (fails) { console.error(fails + ' lỗi'); process.exit(1); } console.log('✓ focus-early: script đầu trang khớp ExitGuard'); process.exit(0);

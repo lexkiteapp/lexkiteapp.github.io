@@ -1,0 +1,556 @@
+{
+ "id": "city-s06-e10",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 10,
+ "level": "B1",
+ "title": "The Long Way Home",
+ "summary": "Buddy is back, but the gate will not stay shut, and the friends take the longer path home.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-3ca1e5f4",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "James": "carlos",
+  "Emma": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Gate That Stays Shut",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "We need to repair the gate before Buddy comes home.",
+     "img": "c1-p01-99250a1d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This new latch looks much stronger.",
+     "img": "c1-p02-bb9e59ba",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you hold it steady while I tighten the screws?",
+     "img": "c1-p03-6ef881e8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I will tighten this one while you hold the plate.",
+     "img": "c1-p04-44eba596",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's test the latch from both sides.",
+     "img": "c1-p05-c193f1c1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "It feels secure, but we should test it again.",
+     "img": "c1-p06-8d992225",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The repair is finished; the gate stays shut.",
+     "img": "c1-p07-4e00217f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What a relief to see it working properly.",
+     "img": "c1-p08-9a4dc7e1",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We must avoid leaving tools where Buddy can reach them.",
+     "img": "c1-p09-2c73815e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I'll make checking the gate part of our daily routine.",
+     "img": "c1-p10-412ac3b0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our progress deserves a cup of tea.",
+     "img": "c1-p11-063032f0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "First Buddy, then your reward.",
+     "img": "c1-p12-ac59ba62",
+     "h": 720
+    }
+   ],
+   "words": [
+    "repair",
+    "tighten",
+    "test",
+    "secure",
+    "relief",
+    "avoid",
+    "routine",
+    "progress",
+    "reward"
+   ],
+   "quiz": [
+    {
+     "q": "What do they replace?",
+     "options": [
+      "The latch",
+      "The bell",
+      "The bench"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"This new latch looks much stronger.\" They replace the old latch on the gate."
+    },
+    {
+     "q": "Why do they pack the tools?",
+     "options": [
+      "To sell them",
+      "To keep Buddy safe",
+      "To paint them"
+     ],
+     "answer": 1,
+     "explain": "James says, \"We must avoid leaving tools where Buddy can reach them.\" They pack the tools away to keep Buddy safe."
+    },
+    {
+     "q": "What becomes a daily routine?",
+     "options": [
+      "Buying tea",
+      "Taking photos",
+      "Checking the gate"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I'll make checking the gate part of our daily routine.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What tool does Emma use?"
+   },
+   "say": {
+    "q": "Explain how you would check a repaired gate.",
+    "a": [
+     "I would test the latch twice.",
+     "I would check that the gate is secure."
+    ]
+   }
+  },
+  {
+   "title": "Back to Buddy",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Buddy has been patient while you were away.",
+     "img": "c2-p01-9015272c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for keeping him safe during the repair.",
+     "img": "c2-p02-db5f743b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The latch is fixed, and the gate is secure.",
+     "img": "c2-p03-9b3b5475",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Did you test it before coming here?",
+     "img": "c2-p04-0518498f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Yes, we had to tighten two screws again.",
+     "img": "c2-p05-3e495c06",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What a relief to see Buddy looking so relaxed.",
+     "img": "c2-p06-d7850ba9",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Keep the lead secure on his harness throughout the walk.",
+     "img": "c2-p07-f158dd1d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "A small reward might help him settle before we leave.",
+     "img": "c2-p08-f95e40f5",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Be patient and let him finish eating first.",
+     "img": "c2-p09-5284709c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Which route would you recommend for the walk home?",
+     "img": "c2-p10-b814991d",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Take the park route to avoid the busy road.",
+     "img": "c2-p11-7cd475b5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can follow his usual routine from here.",
+     "img": "c2-p12-93e2ac38",
+     "h": 810
+    }
+   ],
+   "words": [
+    "patient",
+    "repair",
+    "secure",
+    "test",
+    "tighten",
+    "relief",
+    "reward",
+    "route",
+    "avoid",
+    "routine"
+   ],
+   "quiz": [
+    {
+     "q": "Who watched Buddy?",
+     "options": [
+      "Leo",
+      "Victor",
+      "Nora"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"Buddy has been patient while you were away.\" Victor is the person who watched Buddy."
+    },
+    {
+     "q": "What is attached to Buddy?",
+     "options": [
+      "A red ribbon",
+      "A bell",
+      "A teal lead"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Keep the lead secure on his harness throughout the walk.\" In the panel the lead attached to Buddy is teal."
+    },
+    {
+     "q": "Which way does Victor recommend?",
+     "options": [
+      "The park path",
+      "The busy road",
+      "The station"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Take the park route to avoid the busy road.\" He recommends the park path."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What color is Buddy’s harness?"
+   },
+   "say": {
+    "q": "Ask someone to recommend a safe route.",
+    "a": [
+     "Which route would you recommend?",
+     "Could you suggest a safe route?"
+    ]
+   }
+  },
+  {
+   "title": "The Longer Path",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This route is longer, but it feels much safer.",
+     "img": "c3-p01-629080fa",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can avoid the traffic by staying inside the park.",
+     "img": "c3-p02-9ef02e85",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Buddy remembers this corner from his usual routine.",
+     "img": "c3-p03-b49d72f5",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's be patient while he explores the grass.",
+     "img": "c3-p04-c31f4c99",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "He deserves a reward for walking calmly beside us.",
+     "img": "c3-p05-1e6fb280",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look at his progress; he is barely pulling now.",
+     "img": "c3-p06-db73c7c6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That familiar bell still makes his ears move.",
+     "img": "c3-p07-ffdc12fe",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should keep walking rather than follow every sound.",
+     "img": "c3-p08-d29502a4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This puddle is enormous; shall we avoid it?",
+     "img": "c3-p09-cebc4244",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Too late for my shoes, apparently.",
+     "img": "c3-p10-dbc5ec42",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Your progress is impressive, except for the wet shoe.",
+     "img": "c3-p11-fbe88080",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "At least Buddy stayed dry; that is a relief.",
+     "img": "c3-p12-1c831a53",
+     "h": 720
+    }
+   ],
+   "words": [
+    "route",
+    "avoid",
+    "routine",
+    "patient",
+    "reward",
+    "progress",
+    "relief"
+   ],
+   "quiz": [
+    {
+     "q": "Why take the longer route?",
+     "options": [
+      "It is safer",
+      "It has shops",
+      "It is shorter"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"This route is longer, but it feels much safer.\""
+    },
+    {
+     "q": "What makes Buddy move his ears?",
+     "options": [
+      "A car",
+      "The bell",
+      "A phone"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"That familiar bell still makes his ears move.\""
+    },
+    {
+     "q": "What gets wet?",
+     "options": [
+      "Buddy’s harness",
+      "Emma’s bag",
+      "James’s shoe"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Your progress is impressive, except for the wet shoe,\" and James says, \"Too late for my shoes.\" James's shoe gets wet in the puddle."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What is wet on James?"
+   },
+   "say": {
+    "q": "Explain why you prefer a longer route.",
+    "a": [
+     "I prefer this route because it is safer.",
+     "I would avoid the busy road."
+    ]
+   }
+  },
+  {
+   "title": "Home Again",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Before we enter, let's test the gate once more.",
+     "img": "c4-p01-0f2e3e0e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The latch is secure; we can bring him inside.",
+     "img": "c4-p02-f5f80401",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Close it behind us before removing his lead.",
+     "img": "c4-p03-3300f64b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can tighten the screws later if they become loose.",
+     "img": "c4-p04-b7359f7d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Now he can enjoy his garden again.",
+     "img": "c4-p05-5e0b2e4e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "His red ball has been waiting for him all day.",
+     "img": "c4-p06-8f290f2b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Playing with him is the best reward for us both.",
+     "img": "c4-p07-0d9f0939",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's keep his water and feeding routine unchanged.",
+     "img": "c4-p08-8c482f30",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We made real progress today, thanks to our neighbors.",
+     "img": "c4-p09-6312b6b0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Nora will be pleased to see the completed repair.",
+     "img": "c4-p10-9803fe99",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "She has sent us a picture of a new lead.",
+     "img": "c4-p11-17678fe6",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Perhaps her next message will tell us when she's returning.",
+     "img": "c4-p12-1db8fb10",
+     "h": 810
+    }
+   ],
+   "words": [
+    "test",
+    "secure",
+    "tighten",
+    "reward",
+    "routine",
+    "progress",
+    "repair"
+   ],
+   "quiz": [
+    {
+     "q": "When is the lead removed?",
+     "options": [
+      "On the road",
+      "Inside the closed garden",
+      "At the park entrance"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Close it behind us before removing his lead.\" They take the lead off only inside the closed garden."
+    },
+    {
+     "q": "What toy was waiting?",
+     "options": [
+      "A blue rope",
+      "A yellow duck",
+      "A red ball"
+     ],
+     "answer": 2,
+     "explain": "James says, \"His red ball has been waiting for him all day.\""
+    },
+    {
+     "q": "What does Nora send?",
+     "options": [
+      "A picture of a new lead",
+      "A recipe",
+      "A map"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"She has sent us a picture of a new lead.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What toy does Buddy get back?"
+   },
+   "say": {
+    "q": "Describe a safe daily routine for a dog.",
+    "a": [
+     "I check the gate before removing the lead.",
+     "I keep fresh water available every day."
+    ]
+   }
+  }
+ ]
+}

@@ -28,6 +28,7 @@
 "Dừng nghe":"หยุดฟัง",
 "Gõ câu trả lời":"พิมพ์คำตอบ",
 "Gọi cho Ama & Carlos":"โทรหา Ama และ Carlos",
+"Gọi cho {a} & {b}":"โทรหา {a} และ {b}",
 "Gọi hỏi thuê căn hộ":"โทรถามเช่าอพาร์ตเมนต์",
 "Gọi ngay":"โทรเลย",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"คำแนะนำเพิ่มเติมจากตัวตรวจไวยากรณ์บนอุปกรณ์ (Harper)",

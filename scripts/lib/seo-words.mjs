@@ -1,6 +1,6 @@
 // Trang từ /<lang>/words/<slug> – MỘT nguồn chọn trang + dựng nội dung (docs/specs/seo-words-depth.md), dùng chung bởi:
 //   scripts/build-seo-pages.mjs (sinh trang, sitemap, hreflang) và scripts/build-blog.mjs (hộp "từ trong bài" → /<lang>/words/, chạy TRƯỚC build-seo-pages).
-// Chỉ đọc nguồn (kho từ, web/packs, web/js/notes, web/js/usage, WordNet, bài mẫu Writing/Speaking); không ghi file. N: SEO_N_MAIN (1500), SEO_N_PRIORITY (650: ngôn ngữ thị trường CPM cao, functions/api/_cpm.js), SEO_N_OTHER (400).
+// Chỉ đọc nguồn (kho từ, web/packs, web/js/notes, web/cpack/usage, WordNet, bài mẫu Writing/Speaking); không ghi file. N: SEO_N_MAIN (1500), SEO_N_PRIORITY (650: ngôn ngữ thị trường CPM cao, functions/api/_cpm.js), SEO_N_OTHER (400).
 // indexable(l, e) = đúng điều kiện build-seo-pages dùng cho robots: trong tập idxW (không mỏng, không trùng trang từ điển) VÀ đạt DEPTH_MIN.
 import fs from 'node:fs'; import vm from 'node:vm';
 import { loadBrowserIndex } from '../lexicon/shards.mjs';

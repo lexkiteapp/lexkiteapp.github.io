@@ -19,7 +19,7 @@ The core **a, an, the rules** fit into two questions. First, does your listener 
 
 ## Why articles are hard for so many learners
 
-Articles are among the most frequent words in English, and among the most frequently misused by learners. The reason is usually the first language.
+Articles are among the most frequent words in English, and among the most frequently misused by learners. The reason is usually the first language. Choosing the right article depends on whether the noun is countable, so learn the difference with our [countable and uncountable nouns guide](/en/blog/countable-and-uncountable-nouns/).
 
 - **Languages with no articles at all**, including Chinese, Japanese, Korean, Russian, Polish, Hindi, Urdu, Thai, Vietnamese and Indonesian, show "known or unknown" through context, word order or demonstratives such as *this* and *that*. Speakers of these languages tend to **drop articles**: *I bought new laptop. Laptop is very fast.*
 - **Languages with articles used differently**, such as Spanish, French, Portuguese, Italian and Arabic, often use the definite article for general statements. Their speakers tend to **add "the" where English uses none**: *The life is difficult. The children need the love.*

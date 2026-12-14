@@ -16,7 +16,7 @@ status: ready
 ---
 "Em nên thi IELTS hay TOEIC?" là câu hỏi mà gần như giáo viên tiếng Anh nào ở Việt Nam cũng nghe mỗi tuần. Câu trả lời ngắn gọn là: tùy bạn cần chứng chỉ để làm gì. Câu trả lời dài hơn, và hữu ích hơn, nằm ở việc hiểu mỗi kỳ thi được thiết kế cho ai, đo kỹ năng gì và được chấp nhận ở đâu. Chọn sai kỳ thi có thể khiến bạn mất vài tháng ôn luyện và một khoản lệ phí không nhỏ, chỉ để nhận về tờ chứng chỉ mà nơi bạn nộp hồ sơ không yêu cầu. Ngoài ba kỳ thi này còn có bài thi trực tuyến [Duolingo English Test](/vi/blog/duolingo-english-test-la-gi/). Nếu cần cả kỹ năng nói và viết, xem [TOEIC 4 kỹ năng: Speaking & Writing](/vi/blog/toeic-4-ky-nang-speaking-writing/).
 
-Dưới đây là phần so sánh ba kỳ thi phổ biến nhất (IELTS, TOEIC Listening & Reading, TOEFL iBT), kèm cách tự trả lời câu hỏi "nên thi gì" chỉ trong vài phút.
+Dưới đây là phần so sánh ba kỳ thi phổ biến nhất (IELTS, TOEIC Listening & Reading, TOEFL iBT), kèm cách tự trả lời câu hỏi "nên thi gì" chỉ trong vài phút. Nếu đang cân nhắc TOEFL, anh/chị nên xem phần nói được thi thế nào trong bài [TOEFL Speaking 2026: cấu trúc và cách ôn](/vi/blog/toefl-speaking-2026-cau-truc-va-cach-on/).
 
 ## Ba kỳ thi khác nhau ở mục đích
 

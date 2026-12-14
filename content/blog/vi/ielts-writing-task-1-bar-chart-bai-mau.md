@@ -51,6 +51,8 @@ quiz: [
 
 Task 1 bản Academic được chấm theo bốn tiêu chí: Task Achievement, Coherence and Cohesion, Lexical Resource và Grammatical Range and Accuracy. Riêng với biểu đồ, "Task Achievement" nghĩa là ba việc: bạn nêu được những đặc điểm quan trọng nhất, bạn có overview, và bạn báo cáo số liệu đúng. Điểm Task 1 chiếm một phần ba tổng điểm Writing, Task 2 chiếm hai phần ba, nên đừng dành quá 20 phút cho Task 1. Nếu bạn đang luyện cả dạng đường kẻ theo thời gian, hãy xem thêm [cách viết biểu đồ đường IELTS Task 1](/vi/blog/ielts-writing-task-1-line-graph/); hai dạng này dùng chung phần lớn từ vựng.
 
+Với dữ liệu dạng phần trăm của một tổng thể, xem thêm hướng dẫn [IELTS Writing Task 1 biểu đồ tròn](/vi/blog/ielts-writing-task-1-bieu-do-tron/).
+
 Một điều người Việt hay thắc mắc là nên viết nhiều câu ngắn hay ít câu dài. Bạn cần cả hai: câu quá ngắn, lặp đi lặp lại làm điểm ngữ pháp thấp, còn câu quá dài dễ sai chủ ngữ và dấu câu. Cứ viết rõ, đúng và có so sánh.
 
 ## Cách viết IELTS Writing Task 1 bar chart trong 4 bước

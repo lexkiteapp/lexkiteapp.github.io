@@ -13,6 +13,8 @@ enum class Clip { PLAYED, MISSING, FAILED, FAILED_AFTER_START, BLOCKED }
 
 /** The platform side of the player: clips (LkAudio), device speech (TextToSpeech / AVSpeech) and timers. Every call that takes time suspends until it is finished or cancelled. */
 interface PlayerIO {
+    /** true when one [playClip] already walks every CDN origin itself (LkAudio.resolve): the player then does not retry a failed clip on the next origin. */
+    val failsOverItself: Boolean get() = false
     /** Can anything be played at all (device speech or clips)? false -> the "not supported" toast. */
     val canPlay: Boolean
     /** Is device speech available (else a line is skipped after 300 ms, like the web). */
@@ -50,6 +52,8 @@ class ListenPlayer(
     private val kv = KVoice.voices(p)
     private var pos = 0; private var playing = false; private var seq = 0; private var job: Job? = null
     private var heard = false; private var audioDown = 0
+    /** web `cdnFail`: +2 per origin that failed a line, +1 per line that fell back to the voice; every 2 = the next origin first. */
+    private var cdnFails = 0
     val position get() = pos
     val isPlaying get() = playing
     fun speakerOf(l: Line) = if (l.say != null) cast["_narrator"] else cast[l.s] ?: cast["_narrator"]
@@ -63,6 +67,7 @@ class ListenPlayer(
         if (!io.canPlay) { io.toast(NO_SUPPORT); return }
         stopNow()
         if (from != null) pos = maxOf(0, p.script.indexOfFirst { it.i == from })
+        heard = false   // web: `sound` fires once per play (a resume or a retry too)
         playing = true; ev.onState(true); start()
     }
     fun pause() { stopNow(); playing = false; ev.onState(false) }
@@ -94,12 +99,20 @@ class ListenPlayer(
     private suspend fun playLine(my: Int, l: Line): Boolean {
         val k = key(l)
         if (k != null) {
-            val r = io.playClip(k, if (l.say != null) 1.0 else (rate() / 0.95).coerceIn(0.6, 1.3)) { audioDown = 0; sound() }.also { if (it != Clip.MISSING) preloadNext() }
-            if (my != seq) return true
+            // web: a clip that cannot start tries the next origin before the device voice
+            val origins = AudioLogic.BASES.size - minOf(AudioLogic.BASES.size - 1, cdnFails shr 1)
+            var bi = 0
+            var r: Clip
+            while (true) {
+                r = io.playClip(k, if (l.say != null) 1.0 else (rate() / 0.95).coerceIn(0.6, 1.3)) { audioDown = 0; sound() }.also { if (it != Clip.MISSING) preloadNext() }
+                if (my != seq) return true
+                if (r == Clip.FAILED && !io.failsOverItself && bi + 1 < origins) { cdnFails += 2; bi++; continue }
+                break
+            }
             when (r) {
                 Clip.PLAYED -> { io.delay(if (l.say != null) NARRATOR_GAP else SPEECH_GAP); return true }
                 Clip.BLOCKED -> { blocked(); return false }
-                Clip.FAILED -> { audioDown++; onClipFailed() }
+                Clip.FAILED -> { audioDown++; cdnFails++; onClipFailed() }
                 Clip.FAILED_AFTER_START, Clip.MISSING -> {}
             }
             if (my != seq) return true

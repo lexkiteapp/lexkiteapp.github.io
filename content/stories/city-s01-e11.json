@@ -1,0 +1,558 @@
+{
+ "id": "city-s01-e11",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 11,
+ "level": "B1",
+ "title": "The Final Train",
+ "summary": "The friends race to catch the final train to the airport.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-4e3080bc",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Agent": "carlos",
+  "Nora": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Wrong Train",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Which platform does the airport train leave from?",
+     "img": "c1-p01-9c708519",
+     "h": 810
+    },
+    {
+     "who": "Agent",
+     "text": "The timetable shows a departure in twelve minutes.",
+     "img": "c1-p02-08ca8688",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Was that our airport connection leaving just now?",
+     "img": "c1-p03-b18e9a8a",
+     "h": 574
+    },
+    {
+     "who": "Agent",
+     "text": "That carriage belongs to a local train.",
+     "img": "c1-p04-e5a2ea20",
+     "h": 646
+    },
+    {
+     "who": "James",
+     "text": "Does the fare include the airport transfer?",
+     "img": "c1-p05-6028255c",
+     "h": 810
+    },
+    {
+     "who": "Agent",
+     "text": "Yes, your fare covers the whole journey.",
+     "img": "c1-p06-44f6c453",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should board as soon as the doors open.",
+     "img": "c1-p07-c6777123",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "My luggage feels heavier every time we stop.",
+     "img": "c1-p08-41957975",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps the parcel contained a small elephant.",
+     "img": "c1-p09-8696e5d7",
+     "h": 810
+    },
+    {
+     "who": "Agent",
+     "text": "They will announce any delay over the speakers.",
+     "img": "c1-p10-45066d4a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The arrival time still gives us enough time.",
+     "img": "c1-p11-c7e10d16",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Why is everyone suddenly leaving this platform?",
+     "img": "c1-p12-901dd785",
+     "h": 720
+    }
+   ],
+   "words": [
+    "platform",
+    "timetable",
+    "departure",
+    "connection",
+    "transfer",
+    "fare",
+    "board",
+    "luggage",
+    "delay",
+    "announce",
+    "arrival"
+   ],
+   "quiz": [
+    {
+     "q": "Where are they going?",
+     "options": [
+      "The hotel",
+      "The library",
+      "The airport"
+     ],
+     "answer": 2,
+     "explain": "Emma asks which platform the airport train leaves from."
+    },
+    {
+     "q": "What train has just left?",
+     "options": [
+      "A local train",
+      "An airport train",
+      "A freight train"
+     ],
+     "answer": 0,
+     "explain": "Agent says, \"That carriage belongs to a local train.\""
+    },
+    {
+     "q": "What makes Nora laugh?",
+     "options": [
+      "A clock",
+      "James's elephant joke",
+      "A ticket"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Perhaps the parcel contained a small elephant.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the two travelers with backpacks."
+   },
+   "say": {
+    "q": "Ask which platform the airport train leaves from.",
+    "a": [
+     "Which platform does the airport train leave from?",
+     "Which platform is the airport train on?"
+    ]
+   }
+  },
+  {
+   "title": "Across the Tracks",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Did they announce a change of platform?",
+     "img": "c2-p01-8ab9c923",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The departure has moved to the opposite side.",
+     "img": "c2-p02-8aa27db5",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "We might miss our connection if we walk slowly.",
+     "img": "c2-p03-a41df600",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a lift beside the timetable.",
+     "img": "c2-p04-4bd7d9c7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I'll carry the luggage while you take the lift.",
+     "img": "c2-p05-31c742a1",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Please don't leave my parcel behind.",
+     "img": "c2-p06-9b9b4fe2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can transfer without using the stairs.",
+     "img": "c2-p07-2ef3590f",
+     "h": 653
+    },
+    {
+     "who": "James",
+     "text": "I'll board the same carriage as you.",
+     "img": "c2-p08-37096fbd",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Has the train been delayed again?",
+     "img": "c2-p09-1418930a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A short delay would actually help us.",
+     "img": "c2-p10-7befeab1",
+     "h": 657
+    },
+    {
+     "who": "James",
+     "text": "I hope this lift gets here soon.",
+     "img": "c2-p11-bfdb08bb",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Is that Victor beside our luggage?",
+     "img": "c2-p12-647764bc",
+     "h": 701
+    }
+   ],
+   "words": [
+    "platform",
+    "announce",
+    "departure",
+    "connection",
+    "timetable",
+    "luggage",
+    "transfer",
+    "board",
+    "delay"
+   ],
+   "quiz": [
+    {
+     "q": "Where has departure moved?",
+     "options": [
+      "Across the tracks",
+      "Outside the station",
+      "Back to the hotel"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The departure has moved to the opposite side.\""
+    },
+    {
+     "q": "How does Nora cross?",
+     "options": [
+      "By bus",
+      "By lift",
+      "By taxi"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"There is a lift beside the timetable.\""
+    },
+    {
+     "q": "Who appears with her bag?",
+     "options": [
+      "Iris",
+      "Maya",
+      "Victor"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Is that Victor beside our luggage?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find Victor holding Nora's handbag."
+   },
+   "say": {
+    "q": "Explain that you might miss your connection.",
+    "a": [
+     "We might miss our connection.",
+     "I think we might miss our connection."
+    ]
+   }
+  },
+  {
+   "title": "Victor Returns",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "I came to check the departure myself.",
+     "img": "c3-p01-cc948b27",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you find the correct platform?",
+     "img": "c3-p02-781e3f5e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The timetable changed while you were buying tickets.",
+     "img": "c3-p03-407fd0ce",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Do we need another fare for this train?",
+     "img": "c3-p04-854556cb",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "No, you can board with those tickets.",
+     "img": "c3-p05-dc7de799",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Which carriage has room for my bag?",
+     "img": "c3-p06-fe0f3b25",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "This carriage has a wide luggage rack.",
+     "img": "c3-p07-7c4fcd7e",
+     "h": 672
+    },
+    {
+     "who": "Emma",
+     "text": "Will they announce our arrival at the airport?",
+     "img": "c3-p08-d09fc48d",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, there is no further transfer after this.",
+     "img": "c3-p09-3c2f2d46",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Thank you for helping me find my sister.",
+     "img": "c3-p10-dd53e3a5",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our connection is finally safe, I think.",
+     "img": "c3-p11-71071a29",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Why is my phone vibrating now?",
+     "img": "c3-p12-3d0e406c",
+     "h": 720
+    }
+   ],
+   "words": [
+    "departure",
+    "platform",
+    "timetable",
+    "fare",
+    "board",
+    "luggage",
+    "arrival",
+    "announce",
+    "transfer",
+    "connection"
+   ],
+   "quiz": [
+    {
+     "q": "Who checked the departure?",
+     "options": [
+      "Iris",
+      "Victor",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"I came to check the departure myself.\""
+    },
+    {
+     "q": "Do they need another fare?",
+     "options": [
+      "Yes",
+      "Only Nora does",
+      "No"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"No, you can board with those tickets.\""
+    },
+    {
+     "q": "What vibrates?",
+     "options": [
+      "Nora's phone",
+      "A ticket machine",
+      "A clock"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"Why is my phone vibrating now?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the glowing phone in Nora's hand."
+   },
+   "say": {
+    "q": "Ask whether you need another fare.",
+    "a": [
+     "Do we need another fare?",
+     "Do we have to pay another fare?"
+    ]
+   }
+  },
+  {
+   "title": "The Yellow Clock",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "The sender is Iris, and she sounds worried.",
+     "img": "c4-p01-0fc705c7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "What does she say about the delay?",
+     "img": "c4-p02-f075f55f",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "She wants us to meet before her flight.",
+     "img": "c4-p03-cd99fd5f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our arrival should be early enough for that.",
+     "img": "c4-p04-c47a00de",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "As soon as we arrive, we'll find that clock.",
+     "img": "c4-p05-9ccc01fa",
+     "h": 597
+    },
+    {
+     "who": "Nora",
+     "text": "The recipient of that parcel was always meant to be me.",
+     "img": "c4-p06-d1974463",
+     "h": 693
+    },
+    {
+     "who": "James",
+     "text": "And the postage bought us quite an adventure.",
+     "img": "c4-p07-36e6d5c1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Keep the key ready for Iris.",
+     "img": "c4-p08-7217d070",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I hope she still remembers our little box.",
+     "img": "c4-p09-fa95e08b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The airport is just beyond those buildings.",
+     "img": "c4-p10-f51f02a9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That yellow clock looks familiar from the map.",
+     "img": "c4-p11-349a257a",
+     "h": 673
+    },
+    {
+     "who": "Nora",
+     "text": "But which yellow clock is she waiting beside?",
+     "img": "c4-p12-8ac2cd3e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "delay",
+    "arrival",
+    "recipient"
+   ],
+   "quiz": [
+    {
+     "q": "Who sends the message?",
+     "options": [
+      "Maya",
+      "Victor",
+      "Iris"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"The sender is Iris, and she sounds worried.\""
+    },
+    {
+     "q": "What is in the photo?",
+     "options": [
+      "A yellow clock",
+      "A blue cup",
+      "A red bus"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"That yellow clock looks familiar from the map.\""
+    },
+    {
+     "q": "What does Nora see at the end?",
+     "options": [
+      "One clock",
+      "Two clocks",
+      "Three clocks"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"But which yellow clock is she waiting beside?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the two yellow clocks beyond the window."
+   },
+   "say": {
+    "q": "Say what you will do immediately after arriving.",
+    "a": [
+     "As soon as we arrive, we will find the clock.",
+     "We will find the clock as soon as we arrive."
+    ]
+   }
+  }
+ ]
+}

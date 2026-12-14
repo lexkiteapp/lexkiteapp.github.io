@@ -31,7 +31,7 @@
 "Chào buổi chiều!":"¡Buenas tardes!",
 "Chào buổi sáng!":"¡Buenos días!",
 "Chào buổi tối!":"¡Buenas noches!",
-"Chào bạn, mình là Ama! Cùng sẵn sàng qua 3 bước nhỏ nhé.":"¡Hola, soy Ama! Prepárate en 3 pasos sencillos.",
+"Chào bạn, mình là {n}! Cùng sẵn sàng qua 3 bước nhỏ nhé.":"¡Hola, soy {n}! Prepárate en 3 pasos sencillos.",
 "Chưa có điểm":"Aún sin nota",
 "Chưa có điểm dự đoán":"Aún sin puntuación estimada",
 "Chưa luyện":"Sin practicar",

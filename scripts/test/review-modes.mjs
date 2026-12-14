@@ -19,7 +19,7 @@ ok(T({ dist: 2, len: 9 }) === 1, 'từ ≥8 chữ: sai 2 chữ vẫn là Hard');
 ok(T({ dist: 3, len: 9 }) === 0, 'sai 3 chữ → Again');
 ok(T({ dist: 1, len: 3 }) === 0, 'từ ngắn (<4) sai 1 chữ → Again');
 ok(T({ gaveUp: true }) === 0, 'bấm "Không nhớ" → Again');
-ok(M.dist('recieve', 'receive') === 2 && M.dist('cat', 'cat') === 0, 'khoảng cách Levenshtein');
+ok(M.dist('recieve', 'receive') === 1 && M.dist('abc', 'cab') === 2 && M.dist('cat', 'cat') === 0, 'khoảng cách Levenshtein');
 // --- Chuẩn hoá khi gõ: hoa/thường, dấu, nháy cong, gạch nối, dấu câu, khoảng trắng ---
 const N = (a, b) => M.dist(M.norm(a), M.norm(b));
 ok(N('Café', 'cafe') === 0 && N('NAÏVE', 'naive') === 0, 'bỏ dấu & hoa/thường (café = cafe)');

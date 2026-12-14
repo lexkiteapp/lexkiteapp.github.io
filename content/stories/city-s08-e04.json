@@ -1,0 +1,541 @@
+{
+ "id": "city-s08-e04",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 4,
+ "level": "A1",
+ "title": "Meet the Interviewer",
+ "summary": "Emma meets the interviewer, Helen, and answers the first simple questions about herself.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-ac75efeb",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Helen": "ama",
+  "Emma": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Warm Welcome",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Welcome to your interview.",
+     "img": "c1-p01-7c70239a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for the welcome.",
+     "img": "c1-p02-82fd75c7",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Please sit here.",
+     "img": "c1-p03-dc994a31",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I sit here?",
+     "img": "c1-p04-20c71d5f",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Yes. Would you like water?",
+     "img": "c1-p05-d18e5bdf",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Water, please. Thank you.",
+     "img": "c1-p06-51d15941",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Here is your glass.",
+     "img": "c1-p07-931f1d56",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This glass is very big.",
+     "img": "c1-p08-012df042",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "You can drink slowly.",
+     "img": "c1-p09-b5d337e5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can drink all day.",
+     "img": "c1-p10-04131e4e",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Please sit back and relax.",
+     "img": "c1-p11-f6819d43",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I am ready for the interview.",
+     "img": "c1-p12-66b1b218",
+     "h": 810
+    }
+   ],
+   "words": [
+    "interview",
+    "welcome",
+    "thank",
+    "sit",
+    "water",
+    "glass",
+    "drink",
+    "slowly"
+   ],
+   "quiz": [
+    {
+     "q": "Who welcomes Emma?",
+     "options": [
+      "Helen",
+      "James",
+      "Leo"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Helen\"."
+    },
+    {
+     "q": "What does Emma drink?",
+     "options": [
+      "Tea",
+      "Water",
+      "Coffee"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Water\"."
+    },
+    {
+     "q": "What is big?",
+     "options": [
+      "The bag",
+      "The chair",
+      "The glass"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"This glass is very big.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is unusually large?"
+   },
+   "say": {
+    "q": "Say this in English: Would you like water?",
+    "a": [
+     "Would you like water?"
+    ]
+   }
+  },
+  {
+   "title": "A Small Spill",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Here is some paper.",
+     "img": "c2-p01-9d238092",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Do I need a pen?",
+     "img": "c2-p02-46a6ee3d",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Yes. Please take this pen.",
+     "img": "c2-p03-08d470a4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh! My glass!",
+     "img": "c2-p04-4df8908f",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "The water is on the paper.",
+     "img": "c2-p05-25ad7bfa",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Sorry! Is the pen wet?",
+     "img": "c2-p06-2490392f",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "No. Here is a dry paper towel.",
+     "img": "c2-p07-23731599",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your help.",
+     "img": "c2-p08-7010238f",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Please move your drink.",
+     "img": "c2-p09-e53bb511",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can move it.",
+     "img": "c2-p10-3a7f72c2",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Here is more paper.",
+     "img": "c2-p11-ff9daa35",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Now I can write.",
+     "img": "c2-p12-428e8866",
+     "h": 720
+    }
+   ],
+   "words": [
+    "paper",
+    "pen",
+    "glass",
+    "water",
+    "thank",
+    "drink"
+   ],
+   "quiz": [
+    {
+     "q": "What falls on the paper?",
+     "options": [
+      "A pen",
+      "Water",
+      "A card"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"The water is on the paper.\""
+    },
+    {
+     "q": "What does Helen give Emma?",
+     "options": [
+      "A towel",
+      "A phone",
+      "A map"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A towel\"."
+    },
+    {
+     "q": "Where does Emma move the glass?",
+     "options": [
+      "Under the chair",
+      "Into her bag",
+      "To the far corner"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"To the far corner\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What is wet?"
+   },
+   "say": {
+    "q": "Say this in English: Thank you for your help.",
+    "a": [
+     "Thank you for your help."
+    ]
+   }
+  },
+  {
+   "title": "One Question at a Time",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Please speak slowly.",
+     "img": "c3-p01-3e4280c6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can speak slowly.",
+     "img": "c3-p02-55813dab",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Why do you want this job?",
+     "img": "c3-p03-efe4bad6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I like to help people.",
+     "img": "c3-p04-058506dd",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Can you speak to customers?",
+     "img": "c3-p05-ef53720c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. I can listen and speak.",
+     "img": "c3-p06-cc0a5f22",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Good. Can you finish a task?",
+     "img": "c3-p07-b7cf45b2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. I can finish it.",
+     "img": "c3-p08-49077e71",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Would you like a short break?",
+     "img": "c3-p09-93c98f36",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "No, thank you. I feel ready.",
+     "img": "c3-p10-b368ac4e",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "We can finish this part now.",
+     "img": "c3-p11-2f86d3d3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That was a nice interview.",
+     "img": "c3-p12-66c4539c",
+     "h": 720
+    }
+   ],
+   "words": [
+    "speak",
+    "slowly",
+    "finish",
+    "thank",
+    "interview"
+   ],
+   "quiz": [
+    {
+     "q": "How should Emma speak?",
+     "options": [
+      "Quickly",
+      "Loudly",
+      "Slowly"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"Please speak slowly.\""
+    },
+    {
+     "q": "Who does Emma like to help?",
+     "options": [
+      "People",
+      "Dogs",
+      "Nobody"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I like to help people.\""
+    },
+    {
+     "q": "Does Emma want a break?",
+     "options": [
+      "Yes",
+      "No",
+      "She leaves"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"No\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What does Emma straighten?"
+   },
+   "say": {
+    "q": "Say this in English: I can speak slowly.",
+    "a": [
+     "I can speak slowly."
+    ]
+   }
+  },
+  {
+   "title": "The Yellow Folder",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is the interview over?",
+     "img": "c4-p01-e27e8de6",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Not yet. Welcome to part two.",
+     "img": "c4-p02-8f881cd6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I finish it today?",
+     "img": "c4-p03-9ee41619",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "First, look at this picture.",
+     "img": "c4-p04-eeb0c47d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Two people and one table.",
+     "img": "c4-p05-7ed21e0f",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Yes. People work together here.",
+     "img": "c4-p06-5a96a8bb",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I meet them?",
+     "img": "c4-p07-9545ebc4",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Soon. Please keep this card.",
+     "img": "c4-p08-bd0bddc9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for the card.",
+     "img": "c4-p09-bc994141",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Please come back tomorrow.",
+     "img": "c4-p10-c7ce5f52",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can come back early.",
+     "img": "c4-p11-1ed3afdc",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "We will talk about your skills.",
+     "img": "c4-p12-198c3725",
+     "h": 720
+    }
+   ],
+   "words": [
+    "interview",
+    "welcome",
+    "finish",
+    "thank"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the card?",
+     "options": [
+      "A bus",
+      "Two people at a table",
+      "A dog"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Two people and one table.\""
+    },
+    {
+     "q": "When should Emma return?",
+     "options": [
+      "Tomorrow",
+      "Next month",
+      "Tonight"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Tomorrow\"."
+    },
+    {
+     "q": "Is the yellow folder open?",
+     "options": [
+      "Yes",
+      "It is missing",
+      "No"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"No\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "How many people are on the card?"
+   },
+   "say": {
+    "q": "Say this in English: I can come back early.",
+    "a": [
+     "I can come back early."
+    ]
+   }
+  }
+ ]
+}

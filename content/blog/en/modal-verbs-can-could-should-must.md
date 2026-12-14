@@ -49,7 +49,7 @@ publishAt: 2026-11-28T07:46:00+05:30
 
 ## What modal verbs are and the grammar they share
 
-The core modal verbs are **can, could, may, might, must, shall, should, will** and **would**. Several "semi-modals" behave similarly in meaning: **have to, ought to, need to** and **be able to**.
+The core modal verbs are **can, could, may, might, must, shall, should, will** and **would**. Several "semi-modals" behave similarly in meaning: **have to, ought to, need to** and **be able to**. For past habits, *would* and *used to* overlap but are not always interchangeable; see [used to, would and be used to explained](/en/blog/used-to-would-be-used-to/).
 
 All core modals follow four rules that never change:
 
@@ -139,6 +139,8 @@ Add **have + past participle**:
 - *He **can't have seen** the email; he would have replied.*
 
 ![](media:@s2 "The deduction lesson moves from must be and can't be to must have and might have, the forms used for conclusions about the past")
+
+For a fuller drill on must have, might have and can't have, with clues for choosing the right certainty level, read [modals of deduction](/en/blog/modals-of-deduction/).
 
 ## Modal verbs in writing and exams
 

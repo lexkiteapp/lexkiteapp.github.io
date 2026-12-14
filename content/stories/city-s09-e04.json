@@ -1,0 +1,545 @@
+{
+ "id": "city-s09-e04",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 4,
+ "level": "A1",
+ "title": "The Lost Compass",
+ "summary": "A missing compass sends Emma and James to a small hut, where a clear description leads to the next gate.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-e78a3336",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Box",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The compass is missing.",
+     "img": "c1-p01-d8285b2c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is it on the shelf?",
+     "img": "c1-p02-af92b9d8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The shelf is empty.",
+     "img": "c1-p03-d599128a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to find it.",
+     "img": "c1-p04-7fd392f9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It is round, like this hole.",
+     "img": "c1-p05-5d42392c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is it gold?",
+     "img": "c1-p06-7e839d71",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at this gold picture.",
+     "img": "c1-p07-4c049c78",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It has a red needle.",
+     "img": "c1-p08-eb0aa1c2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The needle points north.",
+     "img": "c1-p09-bc0f8a87",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is the missing compass?",
+     "img": "c1-p10-0062d640",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you check your pocket?",
+     "img": "c1-p11-d2de9cae",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My pocket has a sandwich.",
+     "img": "c1-p12-cfbded61",
+     "h": 810
+    }
+   ],
+   "words": [
+    "shelf",
+    "find",
+    "round",
+    "gold",
+    "north",
+    "pocket"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A compass",
+      "A cup",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The compass is missing.\""
+    },
+    {
+     "q": "What color is the pictured needle?",
+     "options": [
+      "Blue",
+      "Red",
+      "Green"
+     ],
+     "answer": 1,
+     "explain": "James says, \"It has a red needle.\""
+    },
+    {
+     "q": "What is in James’s pocket?",
+     "options": [
+      "A map",
+      "A coin",
+      "A sandwich"
+     ],
+     "answer": 2,
+     "explain": "James says, \"My pocket has a sandwich.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What color is the pictured needle?"
+   },
+   "say": {
+    "q": "Describe the compass shape.",
+    "a": [
+     "It is round."
+    ]
+   }
+  },
+  {
+   "title": "Four Directions",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Here is a map of the hut.",
+     "img": "c2-p01-dbfcf459",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "North is at the top.",
+     "img": "c2-p02-d8fd4ac2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "South is at the bottom.",
+     "img": "c2-p03-34b62594",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "East is on the right.",
+     "img": "c2-p04-12378667",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "West is on the left.",
+     "img": "c2-p05-cc4456b2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The window faces east.",
+     "img": "c2-p06-f9c6dbda",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The door faces south.",
+     "img": "c2-p07-9af80087",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a round mark here.",
+     "img": "c2-p08-f037a400",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The rock is west of us.",
+     "img": "c2-p09-5c3cf1fe",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can we find the rock?",
+     "img": "c2-p10-fee4711f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, it is near the hut.",
+     "img": "c2-p11-8cf3d2ca",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's look behind it.",
+     "img": "c2-p12-d7410fd8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "north",
+    "south",
+    "east",
+    "west",
+    "round",
+    "find"
+   ],
+   "quiz": [
+    {
+     "q": "Where is east on the map?",
+     "options": [
+      "Left",
+      "Right",
+      "Bottom"
+     ],
+     "answer": 1,
+     "explain": "James says, \"East is on the right.\""
+    },
+    {
+     "q": "What is beside the hut?",
+     "options": [
+      "A boat",
+      "A fountain",
+      "A rock"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A rock\"."
+    },
+    {
+     "q": "Which way is west on the map?",
+     "options": [
+      "Left",
+      "Right",
+      "Top"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"West is on the left.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What shape is the mark beside the rock?"
+   },
+   "say": {
+    "q": "Say where west is.",
+    "a": [
+     "West is on the left."
+    ]
+   }
+  },
+  {
+   "title": "Behind the Rock",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I can see something gold.",
+     "img": "c3-p01-91f00eda",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is that our missing compass?",
+     "img": "c3-p02-fcd5c274",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It is round, with a lid.",
+     "img": "c3-p03-9a647fb6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Open it, please.",
+     "img": "c3-p04-a11ff708",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The red needle is inside.",
+     "img": "c3-p05-038f536b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The needle points north.",
+     "img": "c3-p06-bc65e83f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Now we can find our way.",
+     "img": "c3-p07-40d15753",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "South is behind us.",
+     "img": "c3-p08-83c8909d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the back.",
+     "img": "c3-p09-9f785eb8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a little leaf.",
+     "img": "c3-p10-232ca258",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who made this compass?",
+     "img": "c3-p11-37bd4fc9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's take it to the box.",
+     "img": "c3-p12-46a5ac2f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "gold",
+    "round",
+    "north",
+    "find",
+    "south",
+    "leaf"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the compass?",
+     "options": [
+      "In the stream",
+      "In a pocket",
+      "On a bench"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"On a bench\"."
+    },
+    {
+     "q": "What is on its back?",
+     "options": [
+      "A leaf emblem",
+      "A star",
+      "A number"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A leaf emblem\"."
+    },
+    {
+     "q": "What color is the needle?",
+     "options": [
+      "Black",
+      "Red",
+      "White"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"The red needle is inside.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What emblem is engraved on the back?"
+   },
+   "say": {
+    "q": "Describe what the compass has.",
+    "a": [
+     "It has a red needle."
+    ]
+   }
+  },
+  {
+   "title": "The Garden Gate",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Put it on the shelf first.",
+     "img": "c4-p01-9b704e8c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The compass fits the hole.",
+     "img": "c4-p02-20087e97",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The gold light is on.",
+     "img": "c4-p03-fa37a62d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The needle points north.",
+     "img": "c4-p04-f499d5fe",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The compass is round and gold.",
+     "img": "c4-p05-025c6d0d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look! The gate is open.",
+     "img": "c4-p06-c845ec4c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The garden is east of here.",
+     "img": "c4-p07-d9211d37",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "West takes us back.",
+     "img": "c4-p08-42f7b78b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Keep the map in your pocket.",
+     "img": "c4-p09-dad28bc0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Not with my sandwich!",
+     "img": "c4-p10-430324ca",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There are three paths ahead.",
+     "img": "c4-p11-66d88427",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Which path goes to the garden?",
+     "img": "c4-p12-888a592f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "shelf",
+    "gold",
+    "north",
+    "round",
+    "east",
+    "west",
+    "pocket",
+    "path",
+    "ahead"
+   ],
+   "quiz": [
+    {
+     "q": "What lights up?",
+     "options": [
+      "The compass pictogram",
+      "The sandwich",
+      "The bridge"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The compass pictogram\"."
+    },
+    {
+     "q": "Where is the garden?",
+     "options": [
+      "West",
+      "East",
+      "South"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"The garden is east of here.\""
+    },
+    {
+     "q": "How many paths are ahead?",
+     "options": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"There are three paths ahead.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "How many paths can you see?"
+   },
+   "say": {
+    "q": "Describe the compass color and shape.",
+    "a": [
+     "The compass is round and gold."
+    ]
+   }
+  }
+ ]
+}

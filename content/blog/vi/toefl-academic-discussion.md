@@ -53,7 +53,7 @@ Màn hình chia làm hai phần:
 - **Bên trái:** giảng viên giới thiệu chủ đề và đặt một câu hỏi mở. Ví dụ: *Some people believe universities should require all students to complete an internship before graduating. Others think this should be optional. What is your view?*
 - **Bên phải:** hai sinh viên (có tên, ví dụ Lena và Marcus) đã trả lời, mỗi người vài câu, thường theo hai hướng khác nhau.
 
-Bạn có **10 phút** để viết câu trả lời. Đề khuyến nghị ít nhất **100 từ**; bài hiệu quả thường nằm khoảng 120–150 từ. Viết dài hơn nhiều không được cộng điểm mà còn tăng nguy cơ sai.
+Bạn có **10 phút** để viết câu trả lời. Đề khuyến nghị ít nhất **100 từ**; bài hiệu quả thường nằm khoảng 120–150 từ. Viết dài hơn nhiều không được cộng điểm mà còn tăng nguy cơ sai. Sau khi luyện viết, anh/chị hãy chuyển sang bài [TOEFL Speaking 2026: cấu trúc và cách ôn](/vi/blog/toefl-speaking-2026-cau-truc-va-cach-on/) để luyện phần nói theo cách tương tự.
 
 Từ ngày 21/01/2026, TOEFL iBT áp dụng định dạng mới ngắn hơn và báo điểm theo thang band 1–6. Phần viết gồm nhiều dạng ngắn, trong đó Academic Discussion vẫn là dạng thể hiện lập luận rõ nhất. Tổng quan định dạng mới có trong [bài TOEFL iBT 2026](/vi/blog/toefl-ibt-dinh-dang-moi-2026/).
 

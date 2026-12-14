@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"通話で会話練習",
 "Các hoạt động của ngày":"今日のアクティビティ",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"試験形式の問題・すぐに解説",
-"Cô Ama":"Ama 先生",
 "Dùng từ trong câu":"文の中で使う",
 "Dùng từ vừa học trong tình huống thật":"新しい単語を実際の場面で使う",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"やさしい順に：見て覚える → 組み合わせる → 聞く → 文で使う → 話す。",

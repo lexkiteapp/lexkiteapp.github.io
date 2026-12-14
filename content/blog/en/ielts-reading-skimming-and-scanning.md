@@ -18,7 +18,7 @@ qualityScore: 94
 
 Many test takers enter the examination room believing they must read every single word of all three passages to achieve a high score. With roughly 2,700 words of dense academic prose and 40 questions to answer in just 60 minutes, detailed word-by-word reading is a guaranteed recipe for running out of time. Mastering **skimming and scanning in ielts reading** is the single most decisive skill that differentiates band 6.0 candidates from those who secure band 7.5 and above.
 
-Skimming and scanning are not interchangeable shortcuts; they are two distinct reading speeds designed for two different objectives. Skimming gives you the macro structure and central thesis of a passage in under two minutes, whereas scanning lets your eyes dart across paragraphs like a search engine to locate specific numbers, technical names, and dates. 
+Skimming and scanning are not interchangeable shortcuts; they are two distinct reading speeds designed for two different objectives. Skimming gives you the macro structure and central thesis of a passage in under two minutes, whereas scanning lets your eyes dart across paragraphs like a search engine to locate specific numbers, technical names, and dates. Once you know where the answer sits, a method for [IELTS Reading multiple choice questions](/en/blog/ielts-reading-multiple-choice-questions/) shows how to compare the options against that exact passage.
 
 When combined with systematic keyword identification and active pacing, these techniques allow you to answer questions with precision while conserving mental energy for the most challenging inference items.
 

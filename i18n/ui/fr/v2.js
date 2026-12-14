@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"Groupes de séries",
 "Nhập bộ thẻ Anki":"Importer un paquet Anki",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Importez votre paquet Anki (.apkg) comme une série à apprendre et à réviser.",
-"Nhập vai với Carlos":"Jeu de rôle avec Carlos",
 "Nhớ lâu":"Mémoire durable",
 "Nên luyện tiếp":"À travailler ensuite",
 "Nên ôn ngay":"RECOMMANDÉ MAINTENANT",

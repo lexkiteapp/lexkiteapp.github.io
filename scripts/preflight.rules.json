@@ -1,0 +1,38 @@
+{
+  "note": "Bảng cho scripts/preflight.mjs (docs/plans/ci-repeat-fail.md §2-3): thêm cổng mới = thêm MỘT dòng. when = mẫu đường dẫn (** và *) hoặc \"always\"; cmd = argv (chỗ {PF}=thư mục scripts/, {BASE}=nhánh gốc, {MB}=điểm rẽ nhánh); fallback = lệnh thay khi thiếu công cụ (needs); rest = chiếm hết thời gian còn lại.",
+  "stepTimeout": 20,
+  "total": 90,
+  "sensitive": [
+    { "file": "scripts/test/budget.json", "gate": "size-budget", "with": ["web/**", "scripts/test/**"] },
+    { "file": "scripts/test/cpack-floor.json", "gate": "size-budget", "with": ["web/**"] },
+    { "file": "scripts/test/suite.txt", "gate": "suite", "with": ["scripts/test/**"] },
+    { "file": "docs/INDEX.md", "gate": "docs-budget", "with": ["docs/**"] },
+    { "file": "docs/INDEX-ARCHIVE.md", "gate": "docs-budget", "with": ["docs/**"] },
+    { "file": "web/js/bundles.js", "gate": "size-budget", "with": ["web/**"] }
+  ],
+  "rules": [
+    { "id": "stale-main", "builtin": "stale-main", "when": ["always"] },
+    { "id": "no-conflict-markers", "when": ["always"], "cmd": ["node", "scripts/test/no-conflict-markers.mjs"] },
+    { "id": "json-dupkeys", "when": ["always"], "cmd": ["node", "scripts/test/json-dupkeys.mjs"] },
+    { "id": "gen-pr-clean", "when": ["always"], "cmd": ["node", "scripts/test/gen-pr-clean.mjs"] },
+    { "id": "workflow-yaml", "when": [".github/**"], "cmd": ["node", "scripts/test/workflow-yaml.mjs"] },
+    { "id": "ci-policy", "when": [".github/**"], "cmd": ["node", "scripts/test/ci-policy.mjs"] },
+    { "id": "required-gate", "when": [".github/**"], "cmd": ["node", "scripts/ci/required-gate.mjs", "--check"] },
+    { "id": "zizmor", "when": [".github/**"], "needs": "zizmor", "cmd": ["node", "scripts/ci/zizmor-ratchet.mjs"], "fallback": ["node", "{PF}/ci/zizmor-lite.mjs", "--base", "{MB}"] },
+    { "id": "size-budget", "when": ["web/**", "scripts/test/budget.json"], "cmd": ["node", "scripts/test/size-budget.mjs"] },
+    { "id": "budget-shape", "when": ["web/**", "scripts/test/budget.json"], "cmd": ["node", "scripts/test/budget-shape.mjs"] },
+    { "id": "cpack-pr-clean", "when": ["web/**", "scripts/test/budget.json"], "cmd": ["node", "scripts/test/cpack-pr-clean.mjs"] },
+    { "id": "js-budget", "when": ["web/**", "scripts/test/budget.json"], "cmd": ["node", "scripts/test/js-budget.mjs"] },
+    { "id": "big-data", "when": ["web/**", "scripts/test/budget.json"], "cmd": ["node", "scripts/test/big-data.mjs"] },
+    { "id": "token-drift", "when": ["brand/**", "web/css/**"], "cmd": ["node", "scripts/test/token-drift.mjs"] },
+    { "id": "token-contrast", "when": ["brand/**", "web/css/**"], "cmd": ["node", "scripts/test/token-contrast.mjs"] },
+    { "id": "docs-budget", "when": ["docs/**"], "cmd": ["node", "scripts/test/docs-budget.mjs"] },
+    { "id": "vi-lint", "when": ["**/*.js", "**/*.mjs", "**/*.md", "content/**", "i18n/**"], "cmd": ["node", "scripts/vi-lint.mjs"] },
+    { "id": "syntax-check", "when": ["**/*.js", "**/*.mjs"], "cmd": ["node", "scripts/test/syntax-check.mjs"] },
+    { "id": "is-main-guard", "when": ["**/*.js", "**/*.mjs"], "cmd": ["node", "scripts/test/is-main-guard.mjs"] },
+    { "id": "content-qa-gate", "when": ["content/**"], "cmd": ["node", "scripts/content-qa/gate.mjs"] },
+    { "id": "content-check", "when": ["content/**"], "cmd": ["node", "scripts/test/content-check.mjs"] },
+    { "id": "factory-test", "when": ["scripts/factory/**", ".github/workflows/content-factory.yml"], "cmd": ["node", "scripts/test/content-factory.mjs"] },
+    { "id": "affected-tests", "when": ["always"], "rest": true, "cmd": ["node", "scripts/test/run-suite.mjs", "--affected"] }
+  ]
+}

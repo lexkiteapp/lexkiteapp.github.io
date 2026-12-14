@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import jsdom from 'jsdom';
+import { appSrc } from './lib/app-src.mjs';
 process.on('unhandledRejection', () => {}); // mất mạng giả: beacon/sync của app ném lỗi fetch (trình duyệt chỉ ghi log)
 const require = createRequire(import.meta.url);
 const WEB = 'web';
@@ -137,7 +138,7 @@ for (const lang of ['es', 'ja', 'ar']) {
 }
 // ===== 4) Tĩnh: tải lười, mobile, add-on =====
 {
-  const sw = fs.readFileSync('web/sw.js', 'utf8'), app = fs.readFileSync('web/js/app.js', 'utf8'), js = fs.readFileSync('web/js/confidence.js', 'utf8');
+  const sw = fs.readFileSync('web/sw.js', 'utf8'), app = appSrc(), js = fs.readFileSync('web/js/confidence.js', 'utf8');
   ok(!/confidence/.test((sw.match(/const SHELL = \[([\s\S]*?)\];/) || [])[1] || ''), 'khung app không chứa file Giao tiếp tự tin (tải lười)');
   ok(/confidence: \['js\/i18n\/en\/confidence\.js', 'cpack\/confidence\/data\.js', 'js\/speech-session\.js', 'js\/confidence\.js'\]/.test(fs.readFileSync('web/js/bundles.js', 'utf8')), 'bundle confidence trong BUNDLES (prefetch → dùng offline)');
   ok(!/(?<!max-)width:\s*\d{3,}px/.test(js) && /min\(100%/.test(js), 'mobile: không bề rộng cố định, lưới co theo màn hình');

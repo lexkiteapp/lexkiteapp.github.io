@@ -64,4 +64,14 @@ const cut = fs.readFileSync('scripts/cdn/cutover.mjs', 'utf8'); assert.match(cut
 // 12) đo cache bằng GET: HIT/STALE/REVALIDATED đạt; DYNAMIC (HEAD/không cache), MISS, BYPASS, thiếu header → không đạt
 assert.ok(cacheHit('HIT') && cacheHit('REVALIDATED') && cacheHit('STALE')); assert.ok(!cacheHit('DYNAMIC') && !cacheHit('MISS') && !cacheHit('BYPASS') && !cacheHit(null));
 { const cut = fs.readFileSync('scripts/cdn/cutover.mjs', 'utf8'); assert.doesNotMatch(cut, /method: 'HEAD'/); assert.match(cut, /r3 = await get\(\)/); }
+// 13) Worker lexkite-audio (đang phục vụ audio.lexkite.com): yêu cầu Range → 206 đúng đoạn (iOS/Safari không phát nếu nhận 200)
+{ const W = (await import('data:text/javascript,' + encodeURIComponent(fs.readFileSync('workers/audio/index.js', 'utf8')))).default, real = globalThis.fetch; // repo không "type": "module"
+  globalThis.fetch = async () => new Response(new Uint8Array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9]), { headers: { 'content-type': 'audio/mpeg' } });
+  try {
+    const get = range => W.fetch(new Request('https://audio.lexkite.com/audio/l/a.mp3', range ? { headers: { range } } : {}));
+    for (const [range, status, cr, bytes] of [['bytes=0-1', 206, 'bytes 0-1/10', '0,1'], ['bytes=8-', 206, 'bytes 8-9/10', '8,9'], ['bytes=-3', 206, 'bytes 7-9/10', '7,8,9'], ['bytes=5-99', 206, 'bytes 5-9/10', '5,6,7,8,9'], ['bytes=10-', 416, 'bytes */10', ''], [null, 200, null, '0,1,2,3,4,5,6,7,8,9']]) {
+      const r = await get(range);
+      assert.deepEqual([r.status, r.headers.get('content-range'), new Uint8Array(await r.arrayBuffer()).join()], [status, cr, bytes], String(range));
+    }
+  } finally { globalThis.fetch = real; } }
 console.log('cdn-r2: OK');

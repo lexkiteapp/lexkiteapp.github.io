@@ -311,7 +311,7 @@
       $$('[data-v]', $('#lRes')).forEach(b => b.onclick = async () => {
         b.disabled = true; const v = p.vocab[+b.dataset.v];
         const line = (p.script.find(l => l.t && l.t.toLowerCase().includes(v.w.toLowerCase())) || {}).t || '';
-        const d = (await Dict.quick(v.w)) || { word: v.w, vi: v.vi, found: true };
+        const d = Dict.asForm(await Dict.quick(v.w), v.w) || { word: v.w, vi: v.vi, found: true };
         const L = I18N.learnLang();
         const trLine = line ? (L === 'vi' ? await Dict.translateVi(line) : await Dict.translateTo(line, L)) : '';
         await App.addWord({ ...d, word: v.w, vi: App.meanOf ? App.meanOf(d) || v.vi : (d.vi || v.vi) }, line ? { text: line, vi: trLine, title: '🎧 ' + p.title } : null); b.textContent = '✓';

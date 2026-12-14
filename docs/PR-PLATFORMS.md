@@ -37,7 +37,25 @@ Quy ước cột:
 | 16 | OER Commons | ⛔ Đã gỡ | 26/10/2026 | https://oercommons.org/courses/commonly-confused-english-words-open-dataset-and-free-classroom-widget | listing | Submitted from web (librarian review). CC BY, English Language Arts, HS/CC/Adult, Data Set. REJECTED 26/10 by OER Commons review (generic reasons: duplicate/out of scope/quality/copyright). Retry later via Open Author as an instructional worksheet (CC BY), not a link to the dataset page. |
 | 17 | OER Commons (Open Author) | ⛔ Đã gỡ | 26/10/2026 | https://oercommons.org/courseware/lesson/148864/overview | listing | CC BY worksheet (10 pairs + answer key) adapted from the dataset; source line links the Zenodo DOI. Published by owner after the form bug; anonymous curl gets 403 (bot protection or under review). APPROVED by OER Commons 27/10 (catalogued, shared site-wide). REMOVED: lesson returns HTTP 404 (owner confirmed in browser 04/12/2026). Replacement kit: content/pr/oer-worksheet-replacement.md (MERLOT / Tes, owner posts). |
 | 18 | GitHub awesome-language-learning (IgnacioLD) | ⏳ Chờ duyệt | 27/11/2026 | https://github.com/IgnacioLD/awesome-language-learning/pull/54 | pr · @lexkiteapp | PR #54: 1 dòng ở languages/english/README.md › Vocabulary › B2-C2 (cạnh Anki), có công bố liên kết. Repo đang merge PR quảng bá hằng ngày (26/11). Chờ maintainer; đóng/không merge → ghi removed. |
+| 19 | MERLOT | ✍️ Nháp | 06/12/2026 | — | listing | READY-FOR-OWNER. Kit sẵn: content/pr/kit-merlot.md – chờ owner bấm Submit; chưa live. |
+| 20 | Tes Resources | ✍️ Nháp | 06/12/2026 | — | listing | READY-FOR-OWNER. Kit sẵn: content/pr/kit-tes.md – chờ owner bấm Submit; chưa live. |
+| 21 | ISLCollective | ✍️ Nháp | 06/12/2026 | — | listing | READY-FOR-OWNER. Kit sẵn: content/pr/kit-islcollective.md – chờ owner bấm Submit; chưa live. |
+| 22 | All Language Resources | ✍️ Nháp | 06/12/2026 | — | directory | READY-FOR-OWNER. Kit sẵn: content/pr/kit-alllanguageresources.md – chờ owner bấm Submit; chưa live. |
 <!-- pr-table:end -->
+
+### Gói S6 – sẵn cho owner bấm Submit (6/12/2026)
+Trạng thái "Nháp" ở bảng trên = kit đã soạn, chờ owner (chưa live). Chữ dán nằm ở kit, không lặp ở đây; mô tả chung: `content/pr/kit.md`.
+
+| Nền tảng | Kit | Tài khoản | Owner bấm | Loại link |
+|---|---|---|---|---|
+| Product Hunt | `content/pr/kit-producthunt.md` | PH cá nhân ≥1 tuần | 1 Đăng nhập · 2 Post a product · 3 dán kit + ảnh · 4 Schedule/Launch · 5 dán maker comment | ugc (PH docs) |
+| AlternativeTo | `content/pr/kit-alternativeto.md` | AlternativeTo free | 1 Đăng nhập · 2 My submissions (kiểm bản đã gửi) · 3 bổ sung theo kit · 4 Submit | unverified |
+| MERLOT | `content/pr/kit-merlot.md` | MERLOT free | 1 Đăng ký · 2 Contribute > Add Material · 3 dán kit · 4 Submit | unverified |
+| Tes | `content/pr/kit-tes.md` | Tes free | 1 Đăng ký · 2 Upload resource (PDF từ `oer-worksheet-replacement.md`) · 3 dán kit, Free · 4 Publish | unverified |
+| ISLCollective | `content/pr/kit-islcollective.md` | ISL free | 1 Đăng ký · 2 Upload worksheet (cùng PDF) · 3 dán kit · 4 Publish | unverified |
+| All Language Resources | `content/pr/kit-alllanguageresources.md` | không rõ | 1 Mở form Suggest a resource (kiểm miễn phí) · 2 dán kit · 3 Submit | unverified |
+
+Sau khi live: sửa `content/pr/placements.json` (status `live` + url) rồi `node scripts/pr-check.mjs --table`. Hướng dẫn owner từng bước: `~/.config/lexkite/handoffs/s6-owner-steps.md`.
 
 Tiếp theo (miễn phí, chưa làm – chỉ trang ỔN ĐỊNH, mình làm chủ hồ sơ/bài): Peerlist, Indie Hackers (trang Product), Hashnode (blog riêng, canonical về dev.to), Medium (import, canonical), LinkedIn Company Page, Viblo (bài thuần kỹ thuật), Microsoft Edge Add-ons, Firefox Add-ons, Educational App Store, TinyLaunch, HackerNoon, GitHub (repo/README giới thiệu), Wellfound (hồ sơ công ty).
 

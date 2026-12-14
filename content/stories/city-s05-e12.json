@@ -1,0 +1,549 @@
+{
+ "id": "city-s05-e12",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 12,
+ "level": "B1",
+ "title": "Home at Last",
+ "summary": "At the airport, the friends finally board the flight home.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-46ead2b0",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Just in Time",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this the boarding queue for our destination?",
+     "img": "c1-p01-d993cb45",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Yes, and our boarding passes are finally ready.",
+     "img": "c1-p02-46de62e0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I feel grateful that Maya found my wallet.",
+     "img": "c1-p03-6844052b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our journey would have been much harder without her.",
+     "img": "c1-p04-8d78169a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I promise to keep my wallet in this zipped pocket.",
+     "img": "c1-p05-61c86c8f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "And I promise not to collect any more mysterious spoons.",
+     "img": "c1-p06-3ad760b6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The boarding queue is moving much faster now.",
+     "img": "c1-p07-44128488",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our destination is only a short flight away.",
+     "img": "c1-p08-4684a8c0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I'll be grateful for a seat after all that walking.",
+     "img": "c1-p09-b9ce52ff",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's return these passes to your pocket after scanning.",
+     "img": "c1-p10-0c51307c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What a journey! We actually made it.",
+     "img": "c1-p11-fff6d4bc",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait, do you have the window seat or the aisle?",
+     "img": "c1-p12-0bbd63cb",
+     "h": 810
+    }
+   ],
+   "words": [
+    "destination",
+    "grateful",
+    "journey",
+    "promise",
+    "return",
+    "aisle"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma put in her zipped pocket?",
+     "options": [
+      "Her wallet",
+      "A spoon",
+      "A scarf"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I promise to keep my wallet in this zipped pocket.\""
+    },
+    {
+     "q": "Who found the wallet?",
+     "options": [
+      "Leo",
+      "Maya",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I feel grateful that Maya found my wallet.\""
+    },
+    {
+     "q": "Where are they going?",
+     "options": [
+      "The hotel",
+      "The market",
+      "The aircraft"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The aircraft\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "Where does Emma put her wallet?"
+   },
+   "say": {
+    "q": "Ask about boarding.",
+    "a": [
+     "Is this the boarding queue for our destination?",
+     "Has boarding started for our flight?"
+    ]
+   }
+  },
+  {
+   "title": "Above the Clouds",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I have the window seat; you're beside the aisle.",
+     "img": "c2-p01-0fa0318a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I'll put your bag in the overhead compartment.",
+     "img": "c2-p02-afe73a2a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Please keep your backpack under the seat, not overhead.",
+     "img": "c2-p03-5d59326e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The aisle is clear now, so we can sit down.",
+     "img": "c2-p04-24ba5e69",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can recognize the river from up here.",
+     "img": "c2-p05-9053f40d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our journey looks much shorter from the sky.",
+     "img": "c2-p06-8476337e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I wonder whether our baggage is travelling with us.",
+     "img": "c2-p07-b1090c46",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can check the baggage carousel after arrival.",
+     "img": "c2-p08-3f7eb03c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I promise not to panic before we get there.",
+     "img": "c2-p09-9853f39d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our destination looks sunny through those clouds.",
+     "img": "c2-p10-8c0a0349",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The overhead light has come on again.",
+     "img": "c2-p11-3a9492ed",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We're preparing for arrival; let's fasten our seat belts.",
+     "img": "c2-p12-e262f2d3",
+     "h": 810
+    }
+   ],
+   "words": [
+    "aisle",
+    "overhead",
+    "recognize",
+    "journey",
+    "baggage",
+    "arrival",
+    "promise",
+    "destination"
+   ],
+   "quiz": [
+    {
+     "q": "Who has the window seat?",
+     "options": [
+      "James",
+      "Emma",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Emma\"."
+    },
+    {
+     "q": "Where is the teal bag?",
+     "options": [
+      "Overhead compartment",
+      "On the wing",
+      "In the aisle"
+     ],
+     "answer": 0,
+     "explain": "James says, \"I'll put your bag in the overhead compartment.\""
+    },
+    {
+     "q": "What do they fasten before arrival?",
+     "options": [
+      "Their ribbons",
+      "Their pockets",
+      "Their seat belts"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Their seat belts\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What can Emma see below the aircraft?"
+   },
+   "say": {
+    "q": "Ask about your seat.",
+    "a": [
+     "Do I have the window seat or the aisle?",
+     "Is my seat beside the aisle?"
+    ]
+   }
+  },
+  {
+   "title": "The Yellow Ribbon",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "That was a smooth arrival, for once!",
+     "img": "c3-p01-737775fd",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Which carousel should we use for our baggage?",
+     "img": "c3-p02-7bfeeed6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The suitcase pictogram leads toward the carousel on our left.",
+     "img": "c3-p03-d2363ffb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I can recognize our suitcase by its yellow ribbon.",
+     "img": "c3-p04-1ccaf5d5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That blue bag has a ribbon, but it's red.",
+     "img": "c3-p05-f3b23513",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should recognize the crescent scratch as well.",
+     "img": "c3-p06-830a4ba2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There's our baggage, coming around the corner!",
+     "img": "c3-p07-19bca826",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's wait until it reaches this side of the carousel.",
+     "img": "c3-p08-adba7c52",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The yellow ribbon and scratch both match.",
+     "img": "c3-p09-a446c85c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I'm grateful we can leave with everything this time.",
+     "img": "c3-p10-c68ff469",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I hope we can return to London someday.",
+     "img": "c3-p11-d1298a3c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look who's waiting beyond the arrivals doors!",
+     "img": "c3-p12-cb032505",
+     "h": 720
+    }
+   ],
+   "words": [
+    "arrival",
+    "baggage",
+    "recognize",
+    "grateful",
+    "return"
+   ],
+   "quiz": [
+    {
+     "q": "What colour is their ribbon?",
+     "options": [
+      "Yellow",
+      "Red",
+      "Blue"
+     ],
+     "answer": 0,
+     "explain": "James says, \"I can recognize our suitcase by its yellow ribbon.\""
+    },
+    {
+     "q": "What shape is the scratch?",
+     "options": [
+      "A star",
+      "A crescent",
+      "A square"
+     ],
+     "answer": 1,
+     "explain": "James says, \"We should recognize the crescent scratch as well.\""
+    },
+    {
+     "q": "Who is waiting beyond the doors?",
+     "options": [
+      "Victor",
+      "Maya",
+      "Leo"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Leo\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What two features identify the suitcase?"
+   },
+   "say": {
+    "q": "Describe your baggage.",
+    "a": [
+     "My suitcase has a yellow ribbon and a crescent scratch.",
+     "It is blue with a yellow ribbon."
+    ]
+   }
+  },
+  {
+   "title": "Home at Last",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Welcome home! How was your journey?",
+     "img": "c4-p01-156ff82c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We're grateful to be home with both bags.",
+     "img": "c4-p02-7680ba49",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did you return before us, Leo?",
+     "img": "c4-p03-e88e3480",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, my earlier flight had a much simpler route.",
+     "img": "c4-p04-d0bfe03e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I have a promise to keep before we leave.",
+     "img": "c4-p05-ad2d4e30",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Are you sending a thank-you message to everyone?",
+     "img": "c4-p06-1496058c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, they made a difficult journey feel less lonely.",
+     "img": "c4-p07-8a1b378b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Next time, choose a destination with fewer umbrellas!",
+     "img": "c4-p08-d0c95854",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We'll return to London, but with a better luggage plan.",
+     "img": "c4-p09-8681f55b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can recognize kindness much more easily now.",
+     "img": "c4-p10-738781b1",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Shall we celebrate your arrival with a cup of tea?",
+     "img": "c4-p11-97cd1c37",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Only if James can promise to leave the spoons there!",
+     "img": "c4-p12-f3fd5800",
+     "h": 810
+    }
+   ],
+   "words": [
+    "journey",
+    "grateful",
+    "return",
+    "promise",
+    "destination",
+    "recognize",
+    "arrival"
+   ],
+   "quiz": [
+    {
+     "q": "Why does Emma use her phone?",
+     "options": [
+      "To buy a ticket",
+      "To thank their helpers",
+      "To report another loss"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"To thank their helpers\"."
+    },
+    {
+     "q": "Where would they like to return?",
+     "options": [
+      "London",
+      "The baggage hall",
+      "The repair counter"
+     ],
+     "answer": 0,
+     "explain": "James says, \"We'll return to London, but with a better luggage plan.\""
+    },
+    {
+     "q": "What does Leo suggest?",
+     "options": [
+      "A train ride",
+      "A new suitcase",
+      "A cup of tea"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Shall we celebrate your arrival with a cup of tea?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "How many cups are on the table?"
+   },
+   "say": {
+    "q": "Thank someone for helping you.",
+    "a": [
+     "I am grateful for your help.",
+     "Thank you for making our journey easier."
+    ]
+   }
+  }
+ ]
+}

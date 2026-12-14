@@ -48,6 +48,22 @@
   "s-z-sound": {
    "t": "s, ss, ç, z, x",
    "x": "Ünlüler arasındaki s, z gibi okunur: “casa”, “asa”. Çift ss ve ç, s gibi okunur: “assa”, “caça”. Bu yüzden “casa” (ev) ve “caça” (av) farklıdır. Sözcük başında s, /s/ sesidir ve x, “exame”de olduğu gibi z gibi okunabilir. Yazım, hangi sesin kullanılacağını gösterir."
+  },
+  "ch-j": {
+   "t": "ch ve j",
+   "x": "“ch” ve “x”, Türkçedeki ş gibi okunur: “chá” (çay), “chave” (anahtar), “chato” (sıkıcı). e veya i’den önce gelen “j” ve “g”, Türkçedeki j gibi (jüri, ajans) okunur: “já” (zaten), “jogo” (oyun), “jato” (jet). j’yi İngilizce j gibi (c) söylemeyin. Bu yüzden “chato” ve “jato” yalnızca bu tek sesle ayrılır."
+  },
+  "final-r": {
+   "t": "Sondaki r",
+   "x": "Fiilin sonunda r kısa ve hafiftir, hatta İngilizce h gibi yumuşak da olabilir: “casar” (evlenmek), “falar” (konuşmak), “comer” (yemek), “partir” (ayrılmak). Titretmeyin. “casar” ile “casa”yı, “caçar” (avlamak) ile “caça”yı karşılaştırın: sondaki r kelimeyi değiştirir ve vurgu son heceye kayar."
+  },
+  "final-e-o": {
+   "t": "Sondaki e ve o",
+   "x": "Kelime sonunda vurgusuz e, ı/i gibi; vurgusuz o ise u gibi duyulur: “ele”, “pode”, “tarde”, “cidade”, “tudo”, “tipo”. Sonda net bir e veya o söylemeyin. Böylece “pode” (yapabilir) “podi” gibi, “tipo” (tür) ise “tipu” gibi biter. “pode” ile “pó” (toz) kelimesini karşılaştırın."
+  },
+  "diphthongs": {
+   "t": "Çift ünlüler ai, au, eu, oi",
+   "x": "Bir ünlünün ardından i veya u geldiğinde, ünlü tek hecede ona doğru kayar: “pai” (baba), “pau” (sopa), “meu” (benim), “boi” (öküz), “vou” (gidiyorum). Bunları iki heceye bölmeyin. Bu kayma kelimeyi değiştirir: “pai” ile “pau” yalnızca son sesle ayrılır, “meu” ise “mel” (bal) kelimesinden farklıdır; “mel”de l, u gibi duyulur."
   }
  }
 }

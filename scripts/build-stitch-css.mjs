@@ -71,10 +71,13 @@ const V2DATA = {
   'vocab-hub': ['web/js/vocab-hub.js'],
   welcome: ['web/js/welcome.js'],
   'welcome-desk': ['web/js/welcome.js'],
+  'word-intro': ['web/cpack/wordintro/wi.js'],
 }; // file JS dựng dữ liệu d cho khung (class viết nguyên văn trong đó cũng được biên dịch)
 for (const k of V2) GROUPS['v2-' + k] = ['web/js/st/v2/runtime.js', 'web/js/st/v2/shell.js', V2OUT[k] || v2file(k), ...(V2DATA[k] || [])].filter(f => fs.existsSync(f));
 GROUPS['v2-irregular'] = ['web/js/st/v2/runtime.js', 'web/js/st/v2/shell.js', 'web/cpack/irregular/table.js']; // 🔤 Động từ bất quy tắc: giao diện port tay từ Stitch brand/stitch/v2/irv-*
 GROUPS['v2-irregular-drill'] = ['web/js/st/v2/runtime.js', 'web/js/st/v2/shell.js', 'web/cpack/irregular/drill.js'];
+GROUPS['v2-verb'] = ['web/js/st/v2/runtime.js', 'web/js/st/v2/shell.js', 'web/cpack/verbs/page.js']; // 🔤 Chia động từ #/verb: port tay từ Stitch brand/stitch/v2/verb-*.html
+for (const k of ['usage', 'letters', 'path']) GROUPS['v2-learn-' + k] = ['web/cpack/learn/kit.js', `web/cpack/learn/${k}.js`]; // 🧩 Màn học lô A2 (#/usage · #/letters · #/path + #/tracks): port tay từ Stitch brand/stitch/v2/{usage,letters,path}-*.html + v2q gap-* – mỗi màn 1 file (≤ 10 KB gz), khung chung kit.js
 // Trang web tĩnh Stitch (lexkite.com – khung TỰ SINH brand/stitch/web/gen/<trang>.js – chỉ dùng lúc build, không triển khai trong web/ (size-budget), `stitch-v2-convert.mjs --web`): mỗi trang 1 nhóm w-<trang>, CSS được generator NHÚNG vào <style> (scripts/lib/st-web.mjs).
 //   Nhóm w-* nạp cả file dựng dữ liệu (generator) vì nó có thể chèn class Tailwind viết tay; vỏ chung (đầu trang + chân trang) nằm trong brand/stitch/web/gen/chrome.js.
 const WEB = fs.existsSync('brand/stitch/web/gen') ? fs.readdirSync('brand/stitch/web/gen').filter(f => f.endsWith('.js') && f !== 'chrome.js').map(f => f.slice(0, -3)) : [];

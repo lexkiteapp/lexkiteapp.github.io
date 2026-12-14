@@ -76,11 +76,11 @@
     const go = () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(w); u.lang = acc || settings.accent || 'en-GB'; u.rate = settings.ttsRate || .92; const v = bestVoice(u.lang); if (v) u.voice = v; speechSynthesis.speak(u); };
     if (speechSynthesis.getVoices().length) go(); else { let d = false; const f = () => { if (!d) { d = true; go(); } }; speechSynthesis.addEventListener('voiceschanged', f, { once: true }); setTimeout(f, 600); }
   };
-  const [cards, stats] = await Promise.all([Cards.all(), Stats.get()]);
+  const [cards, stats, game] = await Promise.all([Cards.all(), Stats.get(), Store.get('game', null)]);
   const { total } = Cards.dueCount(cards, settings, stats);
   const done = stats.days[todayKey()] || 0;
   $('#due').textContent = total;
-  $('#streak').textContent = `🔥 ${Stats.streak(stats)}`;
+  $('#streak').textContent = `🔥 ${Core.Streak.count(Core.Streak.active(stats, game))}`;
   $('#goalTxt').textContent = `${done}/${settings.dailyGoal}`;
   $('#goalBar').style.width = Math.min(100, done / settings.dailyGoal * 100) + '%';
   $('#review').onclick = () => open(total ? '#/review' : '#/library');
@@ -106,7 +106,7 @@
     draw();
   }
   // Từ vừa lưu gần đây: nhìn lại nhanh, bấm để xem chi tiết
-  const recent = Object.values(cards).filter(c => c.added).sort((a, b) => b.added - a.added).slice(0, 5);
+  const recent = Object.values(cards).filter(c => c.added).sort((a, b) => b.added - a.added).slice(0, 3);
   if (recent.length) {
     // Chấm độ nhớ (FSRS): xanh = đã thuộc (khả năng nhớ ≥ 90%), vàng = sắp/đã đến hạn ôn, xám = mới lưu chưa ôn
     const dot = c => { const st = c.srs || {}; if (!st.reps && !st.last) return ['new', tx('Mới lưu')]; const r = Core.SRS.retention ? Core.SRS.retention(st) : 0; return r >= 0.9 && st.due > Date.now() + 864e5 ? ['ok', tx('Đã thuộc')] : ['due', tx('Sắp đến hạn ôn')]; };

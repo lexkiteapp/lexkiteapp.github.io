@@ -4,12 +4,12 @@
   "x": "Dùng \"ser\" để nói ai đó là ai, đến từ đâu và làm nghề gì. Ví dụ: \"soy\", \"es\"."
  },
  "estar-location": {
-  "t": "Estar: vị trí của vật",
+  "t": "Estar: chỉ vị trí",
   "x": "Dùng \"estar\" để nói người, nơi chốn hoặc đồ vật ở đâu. Ví dụ: \"está\", \"están\"."
  },
  "estar-feelings": {
   "t": "Estar: trạng thái và cảm xúc",
-  "x": "Dùng \"estar\" để nói ai đó cảm thấy thế nào hoặc một trạng thái tạm thời. Ví dụ: \"estoy cansado\", \"está contenta\"."
+  "x": "Dùng \"estar\" để nói ai đó cảm thấy thế nào hoặc để diễn tả trạng thái tạm thời. Ví dụ: \"estoy cansado\", \"está contenta\"."
  },
  "ser-estar-intro": {
   "t": "Ser hay estar?",
@@ -17,7 +17,7 @@
  },
  "hay-existence": {
   "t": "Hay: có (tồn tại)",
-  "x": "Dùng \"hay\" để nói có một thứ gì đó tồn tại ở một nơi. Từ này không đổi dù có một hay nhiều vật. Ví dụ: \"Hay un parque.\""
+  "x": "Dùng \"hay\" để nói rằng ở một nơi nào đó có người hoặc vật gì. Dạng này không đổi dù nói đến một hay nhiều đối tượng. Ví dụ: \"Hay un parque.\""
  },
  "present-ar": {
   "t": "Thì hiện tại: động từ -ar",
@@ -25,11 +25,11 @@
  },
  "present-er-ir": {
   "t": "Thì hiện tại: động từ -er và -ir",
-  "x": "Động từ -er và -ir có quy tắc dùng đuôi -o, -es, -e, -en. Ở ngôi \"nosotros\" thì dùng -emos hoặc -imos. Ví dụ: \"como\", \"escribe\"."
+  "x": "Động từ có quy tắc kết thúc bằng -er và -ir có các đuôi -o, -es, -e, -en. Ở ngôi \"nosotros\", dùng -emos hoặc -imos tương ứng. Ví dụ: \"como\", \"escribe\"."
  },
  "present-irregular-yo": {
   "t": "Động từ bất quy tắc ở ngôi yo",
-  "x": "Một số động từ chỉ đổi ở ngôi \"yo\". Hacer thành \"hago\", salir thành \"salgo\", poner thành \"pongo\". Các ngôi khác vẫn theo quy tắc."
+  "x": "Một số động từ chỉ biến đổi bất quy tắc ở ngôi \"yo\". Hacer thành \"hago\", salir thành \"salgo\", poner thành \"pongo\". Ở các ngôi khác, chúng vẫn được chia theo quy tắc."
  },
  "tener-present": {
   "t": "Tener: tuổi và sở hữu",
@@ -48,16 +48,16 @@
   "x": "Ở một số động từ, nguyên âm o trong gốc từ đổi thành ue ở mọi ngôi trừ \"nosotros\". Ví dụ: \"puedo\", \"duerme\", nhưng \"podemos\"."
  },
  "reflexive-daily": {
-  "t": "Động từ phản thân cho thói quen",
-  "x": "Động từ phản thân dùng một đại từ đứng trước động từ: me, te, se, nos. Đại từ này phải khớp với chủ ngữ. Ví dụ: \"Yo me levanto.\""
+  "t": "Động từ phản thân trong sinh hoạt hằng ngày",
+  "x": "Động từ phản thân dùng đại từ đứng trước động từ: me, te, se, nos. Đại từ phản thân phù hợp với chủ ngữ. Ví dụ: \"Yo me levanto.\""
  },
  "gustar-basic": {
   "t": "Gustar: nói điều bạn thích",
-  "x": "Dùng \"gusta\" cho một vật hoặc một hành động, và \"gustan\" cho nhiều vật. Người thích đứng trước: me, te, le, nos, les. Ví dụ: \"Me gustan los gatos.\""
+  "x": "Dùng \"gusta\" cho một thứ hoặc một hành động và \"gustan\" cho nhiều thứ. Đặt đại từ chỉ người thích trước động từ: me, te, le, nos, les. Ví dụ: \"Me gustan los gatos.\""
  },
  "noun-gender": {
   "t": "Danh từ giống đực và giống cái",
-  "x": "Mọi danh từ tiếng Tây Ban Nha đều là giống đực hoặc giống cái. Nhiều danh từ tận cùng -o là giống đực và nhiều danh từ tận cùng -a là giống cái. Mạo từ và tính từ phải khớp theo. Ví dụ: \"el libro rojo\"."
+  "x": "Mọi danh từ tiếng Tây Ban Nha đều thuộc giống đực hoặc giống cái. Nhiều danh từ kết thúc bằng -o thuộc giống đực, còn nhiều danh từ kết thúc bằng -a thuộc giống cái. Mạo từ và tính từ phải hòa hợp với danh từ. Ví dụ: \"el libro rojo\"."
  },
  "noun-plural": {
   "t": "Số nhiều của danh từ",
@@ -65,35 +65,35 @@
  },
  "definite-articles": {
   "t": "Mạo từ xác định: el, la, los, las",
-  "x": "Dùng el và la cho một danh từ giống đực hoặc giống cái, và los và las cho nhiều danh từ. Chúng khớp với danh từ. Ví dụ: \"el niño\", \"las casas\"."
+  "x": "Dùng el và la trước danh từ giống đực và giống cái ở số ít tương ứng; dùng los và las ở số nhiều. Mạo từ hòa hợp với danh từ. Ví dụ: \"el niño\", \"las casas\"."
  },
  "indefinite-articles": {
   "t": "Mạo từ bất định: un, una",
-  "x": "Dùng un và una cho một vật mới được nhắc đến, và unos và unas cho một vài vật. Chúng khớp với danh từ. Ví dụ: \"un jardín\", \"unas flores\"."
+  "x": "Dùng un và una khi nhắc đến một đối tượng mới trong cuộc trò chuyện, và unos và unas khi nói đến một vài đối tượng. Mạo từ hòa hợp với danh từ. Ví dụ: \"un jardín\", \"unas flores\"."
  },
  "adjective-agreement": {
   "t": "Sự hòa hợp của tính từ",
-  "x": "Tính từ khớp với danh từ về giống và số. Đổi -o thành -a cho giống cái và thêm -s cho số nhiều. Ví dụ: \"casa pequeña\", \"carros rápidos\"."
+  "x": "Tính từ hòa hợp với danh từ về giống và số. Đổi -o thành -a cho giống cái và thêm -s cho số nhiều. Ví dụ: \"casa pequeña\", \"carros rápidos\"."
  },
  "possessive-short": {
   "t": "Tính từ sở hữu dạng ngắn",
-  "x": "Các tính từ sở hữu dạng ngắn là mi, tu, su, nuestro. Chúng khớp với vật được sở hữu, không phải người sở hữu. Thêm -s cho số nhiều. Ví dụ: \"mi casa\", \"mis libros\"."
+  "x": "Các tính từ sở hữu dạng ngắn là mi, tu, su, nuestro. Chúng hòa hợp với đối tượng được sở hữu, không phải người sở hữu. Thêm -s khi đối tượng được sở hữu ở số nhiều. Ví dụ: \"mi casa\", \"mis libros\"."
  },
  "demonstratives": {
   "t": "Này, đó, kia",
-  "x": "Este nghĩa là này, gần tôi. Ese nghĩa là đó, gần bạn. Aquel nghĩa là kia, xa cả hai. Chúng khớp với danh từ. Ví dụ: \"esta casa\", \"aquel parque\"."
+  "x": "Este nghĩa là này, gần tôi. Ese nghĩa là đó, gần bạn. Aquel nghĩa là kia, xa cả hai. Chúng hòa hợp với danh từ. Ví dụ: \"esta casa\", \"aquel parque\"."
  },
  "subject-pronouns": {
   "t": "Đại từ chủ ngữ",
-  "x": "Các đại từ chủ ngữ là yo, tú, él, ella, usted, nosotros, ustedes, ellos. Dùng chúng để làm rõ chủ ngữ hoặc để đối chiếu giữa các người. Ví dụ: \"Yo trabajo y ella estudia.\""
+  "x": "Các đại từ chủ ngữ là yo, tú, él, ella, usted, nosotros, ustedes, ellos. Dùng chúng để làm rõ chủ ngữ hoặc nhấn mạnh sự đối lập giữa những người được nhắc đến. Ví dụ: \"Yo trabajo y ella estudia.\""
  },
  "question-words": {
   "t": "Từ để hỏi",
-  "x": "Từ để hỏi có dấu sắc và đứng đầu câu hỏi. Qué là gì, quién là ai, dónde là ở đâu, cuándo là khi nào, cómo là như thế nào, cuántos là bao nhiêu. Ví dụ: \"¿Dónde vives?\""
+  "x": "Từ để hỏi có dấu trọng âm và đứng đầu câu hỏi. Qué là gì, quién là ai, dónde là ở đâu, cuándo là khi nào, cómo là như thế nào, cuántos là bao nhiêu. Ví dụ: \"¿Dónde vives?\""
  },
  "yes-no-questions": {
-  "t": "Câu hỏi có hoặc không",
-  "x": "Để hỏi câu có hoặc không, giữ nguyên trật tự từ và lên giọng. Khi viết, dùng ¿ và ?. Trả lời bằng \"sí\" hoặc \"no\". Ví dụ: \"¿Hablas inglés?\""
+  "t": "Câu hỏi có/không",
+  "x": "Để đặt câu hỏi có/không, giữ nguyên trật tự từ và lên giọng. Khi viết, dùng ¿ và ?. Trả lời bằng \"sí\" hoặc \"no\". Ví dụ: \"¿Hablas inglés?\""
  },
  "negation-no": {
   "t": "Cách đặt câu phủ định",
@@ -113,7 +113,7 @@
  },
  "time-clock": {
   "t": "Nói giờ",
-  "x": "Dùng \"es la\" cho một giờ và \"son las\" cho các giờ khác. Thêm \"y media\" cho giờ rưỡi. Ví dụ: \"Es la una.\", \"Son las tres y media.\""
+  "x": "Dùng \"es la\" để nói một giờ đúng và \"son las\" cho các giờ khác. Thêm \"y media\" để nói giờ rưỡi. Ví dụ: \"Es la una.\", \"Son las tres y media.\""
  },
  "days-months-dates": {
   "t": "Thứ, tháng và ngày",
@@ -121,7 +121,7 @@
  },
  "weather-hacer": {
   "t": "Nói về thời tiết",
-  "x": "Dùng \"hace\" cho hầu hết các kiểu thời tiết, như \"hace calor\" và \"hace frío\". Dùng \"hay\" với một số danh từ, như \"hay lluvia\". Dùng \"llueve\" cho mưa."
+  "x": "Dùng \"hace\" trong nhiều cách nói về thời tiết, như \"hace calor\" và \"hace frío\". Dùng \"hay\" với một số danh từ, như \"hay lluvia\". Dùng \"llueve\" để nói trời mưa."
  },
  "muy-mucho": {
   "t": "Muy và mucho",
@@ -140,31 +140,31 @@
   "x": "Dùng \"y\" để thêm ý, \"pero\" để chỉ sự đối lập, \"o\" để chỉ lựa chọn, và \"porque\" để nêu lý do. Ví dụ: \"Estudio español porque me gusta.\""
  },
  "ir-a-near-future": {
-  "t": "Ir a + động từ nguyên mẫu",
-  "x": "Dùng một dạng của \"ir\", rồi \"a\", rồi một động từ nguyên mẫu để nói bạn sắp làm gì. Ví dụ: \"Voy a comer.\""
+  "t": "Ir a + động từ nguyên thể",
+  "x": "Dùng một dạng chia của \"ir\", tiếp theo là \"a\" và một động từ nguyên thể để nói bạn sắp làm gì. Ví dụ: \"Voy a comer.\""
  },
  "pret-regular": {
-  "t": "Quá khứ của động từ có quy tắc",
+  "t": "Thì quá khứ đơn của động từ có quy tắc",
   "x": "Dùng thì quá khứ đơn (preterite) cho hành động đã hoàn tất. Với động từ -ar thêm -é, -aste, -ó, -amos, -aron. Với động từ -er và -ir thêm -í, -iste, -ió, -imos, -ieron, như \"hablé\" và \"comí\"."
  },
  "pret-ser-ir": {
-  "t": "Quá khứ của ser và ir",
-  "x": "Hai động từ \"ser\" và \"ir\" có cùng dạng ở thì quá khứ đơn: fui, fuiste, fue, fuimos, fueron. Ngữ cảnh cho biết nghĩa là \"was\" (đã là) hay \"went\" (đã đi)."
+  "t": "Thì quá khứ đơn của ser và ir",
+  "x": "Hai động từ \"ser\" và \"ir\" có cùng dạng chia ở thì quá khứ đơn: fui, fuiste, fue, fuimos, fueron. Ngữ cảnh cho biết động từ mang nghĩa \"was\" (là, ở quá khứ) hay \"went\" (đã đi)."
  },
  "pret-irregular-common": {
   "t": "Dạng quá khứ bất quy tắc thông dụng",
-  "x": "Một số động từ thông dụng có gốc bất quy tắc ở thì quá khứ đơn, như \"hacer\" (hic-), \"tener\" (tuv-) và \"dar\" (di-). Đuôi của chúng không có dấu viết, như \"hice\" và \"tuvo\"."
+  "x": "Một số động từ thông dụng có thân từ bất quy tắc ở thì quá khứ đơn, như \"hacer\" (hic-), \"tener\" (tuv-) và \"dar\" (di-). Đuôi động từ không mang dấu trọng âm, như \"hice\" và \"tuvo\"."
  },
  "pret-stem-change-3rd": {
-  "t": "Quá khứ: gốc đổi e thành i",
-  "x": "Ở thì quá khứ đơn, động từ -ir có đổi nguyên âm gốc ở thì hiện tại sẽ đổi e thành i hoặc o thành u chỉ ở ngôi thứ ba: \"pidió\", \"durmió\", \"pidieron\", \"durmieron\"."
+  "t": "Quá khứ đơn: đổi e thành i hoặc o thành u",
+  "x": "Ở thì quá khứ đơn, động từ -ir có biến đổi nguyên âm trong thân từ ở thì hiện tại sẽ đổi e thành i hoặc o thành u chỉ ở ngôi thứ ba: \"pidió\", \"durmió\", \"pidieron\", \"durmieron\"."
  },
  "pret-spelling-changes": {
-  "t": "Đổi chính tả ở quá khứ",
-  "x": "Ở thì quá khứ đơn, một số động từ đổi chính tả để giữ nguyên âm. Ở ngôi yo, -car thành -qué, -gar thành -gué và -zar thành -cé, như \"busqué\" và \"llegué\"."
+  "t": "Thì quá khứ đơn: thay đổi chính tả",
+  "x": "Ở thì quá khứ đơn, một số động từ đổi cách viết để giữ nguyên cách phát âm. Ở ngôi yo, -car thành -qué, -gar thành -gué và -zar thành -cé, như \"busqué\" và \"llegué\"."
  },
  "imperfect-regular": {
-  "t": "Quá khứ chưa hoàn thành có quy tắc",
+  "t": "Thì quá khứ chưa hoàn thành của động từ có quy tắc",
   "x": "Dùng thì quá khứ chưa hoàn thành (imperfect) để mô tả thói quen và tình huống đang diễn ra trong quá khứ. Thêm -aba, -abas, -aba, -ábamos, -aban vào động từ -ar và -ía, -ías, -ía, -íamos, -ían vào động từ -er và -ir."
  },
  "imperfect-irregular": {
@@ -173,43 +173,43 @@
  },
  "pret-vs-imperfect-intro": {
   "t": "Quá khứ đơn hay chưa hoàn thành",
-  "x": "Dùng thì chưa hoàn thành cho hành động nền đang diễn ra hoặc một thói quen. Dùng thì quá khứ đơn cho hành động đã hoàn tất hoặc sự việc đột ngột, như \"Dormía cuando sonó el teléfono.\""
+  "x": "Dùng thì quá khứ chưa hoàn thành cho hành động đang diễn ra làm bối cảnh hoặc một thói quen. Dùng thì quá khứ đơn cho hành động đã hoàn tất hoặc sự việc xảy ra đột ngột, như \"Dormía cuando sonó el teléfono.\""
  },
  "present-progressive": {
   "t": "Đang làm gì ngay lúc này",
-  "x": "Để nói điều đang xảy ra lúc này, dùng \"estar\" cộng với gerundio. Gerundio có đuôi -ando với động từ -ar và -iendo với động từ -er và -ir, như \"estoy cocinando\"."
+  "x": "Để nói điều đang xảy ra lúc này, dùng \"estar\" kết hợp với dạng gerundio. Dạng gerundio có đuôi -ando với động từ -ar và -iendo với động từ -er và -ir, như \"estoy cocinando\"."
  },
  "present-perfect-intro": {
   "t": "Hiện tại hoàn thành",
-  "x": "Để nói về những trải nghiệm gần đây, dùng \"haber\" ở thì hiện tại cộng với quá khứ phân từ: he, has, ha, hemos, han + hablado hoặc comido. Ví dụ: \"he comido\"."
+  "x": "Để nói về những trải nghiệm gần đây, dùng \"haber\" ở thì hiện tại kết hợp với phân từ quá khứ: he, has, ha, hemos, han + hablado hoặc comido. Ví dụ: \"he comido\"."
  },
  "participle-irregular": {
-  "t": "Quá khứ phân từ bất quy tắc",
-  "x": "Một số động từ có quá khứ phân từ bất quy tắc, ví dụ \"hacer\" thành \"hecho\", \"ver\" thành \"visto\", \"abrir\" thành \"abierto\" và \"escribir\" thành \"escrito\"."
+  "t": "Phân từ quá khứ bất quy tắc",
+  "x": "Một số động từ có phân từ quá khứ bất quy tắc, ví dụ \"hacer\" thành \"hecho\", \"ver\" thành \"visto\", \"abrir\" thành \"abierto\" và \"escribir\" thành \"escrito\"."
  },
  "imperative-tu-affirmative": {
-  "t": "Mệnh lệnh với tú: khẳng định",
-  "x": "Để ra lệnh khẳng định với người bạn gọi là \"tú\", dùng dạng hiện tại ngôi thứ ba: \"abre\", \"cierra\". Có tám động từ bất quy tắc, như \"ven\", \"di\", \"haz\", \"ve\"."
+  "t": "Dạng mệnh lệnh khẳng định với tú",
+  "x": "Để đưa ra mệnh lệnh khẳng định với người mà bạn xưng hô bằng \"tú\", dùng dạng động từ ở ngôi thứ ba thì hiện tại: \"abre\", \"cierra\". Có tám động từ bất quy tắc, như \"ven\", \"di\", \"haz\", \"ve\"."
  },
  "imperative-tu-negative": {
-  "t": "Mệnh lệnh với tú: phủ định",
-  "x": "Để ra lệnh phủ định với \"tú\", dùng \"no\" cộng với dạng hiện tại của lối giả định: \"no abras\", \"no hables\". Động từ -ar dùng đuôi -es và động từ -er và -ir dùng đuôi -as."
+  "t": "Dạng mệnh lệnh phủ định với tú",
+  "x": "Để đưa ra mệnh lệnh phủ định với \"tú\", dùng \"no\" kết hợp với dạng hiện tại của thể giả định: \"no abras\", \"no hables\". Động từ -ar dùng đuôi -es, còn động từ -er và -ir dùng đuôi -as."
  },
  "imperative-usted": {
-  "t": "Mệnh lệnh với usted",
-  "x": "Để ra lệnh lịch sự với người bạn gọi là \"usted\", dùng dạng hiện tại của lối giả định: \"pase\", \"escriba\". Thêm đại từ phản thân vào sau mệnh lệnh khẳng định: \"siéntese\"."
+  "t": "Dạng mệnh lệnh với usted",
+  "x": "Để đưa ra mệnh lệnh lịch sự với người mà bạn xưng hô bằng \"usted\", dùng dạng hiện tại của thể giả định: \"pase\", \"escriba\". Gắn đại từ phản thân vào sau động từ ở dạng mệnh lệnh khẳng định: \"siéntese\"."
  },
  "reflexive-more-verbs": {
   "t": "Động từ phản thân ở quá khứ",
-  "x": "Động từ phản thân giữ nguyên đại từ ở mọi thì. Đặt me, te, se, nos hoặc se trước động từ đã chia, như \"me desperté\" và \"nos vestimos\"."
+  "x": "Động từ phản thân vẫn dùng đại từ phản thân ở mọi thì. Đặt me, te, se hoặc nos trước động từ đã chia, như \"me desperté\" và \"nos vestimos\"."
  },
  "reciprocal-nos": {
-  "t": "Hành động qua lại giữa nhau",
+  "t": "Hành động qua lại",
   "x": "Để nói mọi người làm gì đó với nhau, dùng đại từ số nhiều \"nos\" hoặc \"se\" với động từ, như \"nos vemos\" và \"se escriben\"."
  },
  "gustar-type-verbs": {
   "t": "Động từ giống gustar",
-  "x": "Với \"gustar\", \"encantar\" và \"interesar\", động từ khớp với thứ được thích, không phải với người. Dùng \"le gusta\" cho một vật và \"le gustan\" cho nhiều vật."
+  "x": "Với \"gustar\", \"encantar\" và \"interesar\", động từ hòa hợp với điều khiến người ta thích hoặc quan tâm, chứ không phải với người đó. Dùng \"le gusta\" cho một thứ và \"le gustan\" cho nhiều thứ."
  },
  "indirect-object-pronouns": {
   "t": "Đại từ tân ngữ gián tiếp",
@@ -217,23 +217,23 @@
  },
  "direct-object-pronouns": {
   "t": "Đại từ tân ngữ trực tiếp",
-  "x": "Đại từ tân ngữ trực tiếp thay cho vật hoặc người chịu tác động của hành động: lo, la, los, las. Chúng khớp với danh từ đó về giống và số, và đứng trước động từ."
+  "x": "Đại từ tân ngữ trực tiếp thay cho vật hoặc người chịu tác động của hành động: lo, la, los, las. Chúng hòa hợp với danh từ đó về giống và số, và đứng trước động từ."
  },
  "pronoun-position-infinitive": {
-  "t": "Đại từ với động từ nguyên mẫu",
-  "x": "Với động từ nguyên mẫu hoặc gerundio, đại từ tân ngữ có thể gắn vào cuối động từ. Gerundio cần thêm dấu sắc, như \"verla\" và \"leyéndola\"."
+  "t": "Đại từ với động từ nguyên thể và dạng gerundio",
+  "x": "Với động từ nguyên thể hoặc dạng gerundio, đại từ tân ngữ có thể gắn vào cuối động từ. Khi gắn đại từ vào dạng gerundio, cần thêm dấu trọng âm, như \"verla\" và \"leyéndola\"."
  },
  "prepositional-pronouns": {
   "t": "Đại từ sau giới từ",
   "x": "Sau hầu hết giới từ, dùng các đại từ này: mí, ti, él, ella, usted, nosotros, ellos. Với \"con\", \"mí\" và \"ti\" thành \"conmigo\" và \"contigo\"."
  },
  "personal-a": {
-  "t": "A dùng cho người",
+  "t": "Giới từ a trước tân ngữ chỉ người hoặc thú cưng",
   "x": "Đặt \"a\" trước tân ngữ trực tiếp là một người cụ thể hoặc thú cưng. Đừng dùng cho đồ vật, như \"Veo a mi tío\" nhưng \"Veo la casa\"."
  },
  "saber-conocer": {
   "t": "Saber hay conocer",
-  "x": "Dùng \"saber\" cho sự việc và kỹ năng: \"sé nadar\". Dùng \"conocer\" cho người và nơi chốn bạn quen biết: \"conozco a Ana\"."
+  "x": "Dùng \"saber\" khi biết một thông tin hoặc có một kỹ năng: \"sé nadar\". Dùng \"conocer\" khi nói đến người bạn quen hoặc nơi bạn biết rõ: \"conozco a Ana\"."
  },
  "ser-estar-contrast": {
   "t": "Ser hay estar",
@@ -241,15 +241,15 @@
  },
  "tener-que-hay-que": {
   "t": "Tener que và hay que",
-  "x": "Dùng \"tener que\" cộng động từ nguyên mẫu cho nghĩa vụ cá nhân: \"tengo que\". Dùng \"hay que\" cộng động từ nguyên mẫu cho quy tắc chung, không có chủ ngữ."
+  "x": "Dùng \"tener que\" kết hợp với động từ nguyên thể để nói về việc một người phải làm: \"tengo que\". Dùng \"hay que\" kết hợp với động từ nguyên thể để nói về quy tắc chung, không có chủ ngữ."
  },
  "poder-querer-infinitive": {
   "t": "Poder và querer",
-  "x": "Sau \"poder\" và \"querer\", dùng động từ nguyên mẫu trực tiếp, không có giới từ: \"puedo ayudar\", \"quiero comer\". Cả hai động từ đều đổi nguyên âm gốc e thành ie hoặc o thành ue."
+  "x": "Sau \"poder\" và \"querer\", dùng ngay động từ nguyên thể mà không có giới từ: \"puedo ayudar\", \"quiero comer\". Cả hai động từ đều có biến đổi nguyên âm trong thân từ: e thành ie hoặc o thành ue."
  },
  "acabar-de": {
   "t": "Vừa mới làm gì",
-  "x": "Dùng \"acabar de\" cộng động từ nguyên mẫu để nói điều gì đó vừa xảy ra cách đây ít phút. Chỉ chia \"acabar\" ở thì hiện tại: \"acabo de llegar\"."
+  "x": "Dùng \"acabar de\" kết hợp với động từ nguyên thể để nói rằng điều gì đó vừa xảy ra. Chỉ chia \"acabar\" ở thì hiện tại: \"acabo de llegar\"."
  },
  "por-para-basics": {
   "t": "Por và para",
@@ -264,12 +264,12 @@
   "x": "Để tạo so sánh nhất, dùng mạo từ cộng \"más\" hoặc \"menos\" và một tính từ, rồi \"de\": \"el más alto de la clase\". Các dạng bất quy tắc là \"mejor\" và \"peor\"."
  },
  "tan-como": {
-  "t": "Bằng nhau: tan, tanto",
-  "x": "Để nói hai thứ ngang nhau, dùng \"tan\" cộng tính từ cộng \"como\". Với danh từ, dùng \"tanto\" và cho khớp với danh từ: \"tantos libros como tú\"."
+  "t": "So sánh bằng với tan và tanto",
+  "x": "Để diễn đạt sự ngang bằng, dùng \"tan\" + tính từ + \"como\". Với danh từ, dùng \"tanto\" và cho từ này hòa hợp với danh từ: \"tantos libros como tú\"."
  },
  "adverbs-mente": {
   "t": "Trạng từ tận cùng -mente",
-  "x": "Để tạo nhiều trạng từ, thêm \"-mente\" vào dạng giống cái của tính từ: \"rápida\" thành \"rápidamente\". Giữ dấu của tính từ, như \"fácilmente\"."
+  "x": "Để tạo nhiều trạng từ, thêm \"-mente\" vào dạng giống cái của tính từ: \"rápida\" thành \"rápidamente\". Giữ nguyên dấu trọng âm của tính từ, như \"fácilmente\"."
  },
  "frequency-adverbs": {
   "t": "Trạng từ chỉ tần suất",
@@ -277,19 +277,19 @@
  },
  "ya-todavia": {
   "t": "Ya và todavía",
-  "x": "Dùng \"ya\" để nói điều gì đó đã xảy ra rồi. Dùng \"todavía\" để nói điều gì đó vẫn còn đúng hoặc chưa xảy ra, như \"todavía no\"."
+  "x": "Dùng \"ya\" để nói điều gì đó đã xảy ra rồi. Dùng \"todavía\" để nói rằng một trạng thái vẫn tiếp diễn hoặc điều gì đó chưa xảy ra, như \"todavía no\"."
  },
  "numbers-100-plus": {
   "t": "Số trên một trăm",
-  "x": "Số hàng trăm khớp với danh từ về giống: \"doscientos pesos\", \"doscientas casas\". Dùng \"cien\" đứng một mình và \"ciento\" trước các số khác, như \"ciento veinte\"."
+  "x": "Các số hàng trăm hòa hợp với danh từ về giống: \"doscientos pesos\", \"doscientas casas\". Dùng \"cien\" đứng một mình và \"ciento\" trước các số khác, như \"ciento veinte\"."
  },
  "ordinal-numbers": {
   "t": "Số thứ tự",
-  "x": "Số thứ tự như \"primero\", \"segundo\" và \"tercero\" khớp với danh từ. \"Primero\" và \"tercero\" thành \"primer\" và \"tercer\" trước danh từ giống đực."
+  "x": "Số thứ tự như \"primero\", \"segundo\" và \"tercero\" hòa hợp với danh từ. \"Primero\" và \"tercero\" thành \"primer\" và \"tercer\" trước danh từ giống đực."
  },
  "place-prepositions": {
   "t": "Giới từ chỉ nơi chốn",
-  "x": "Các cụm như \"debajo de\", \"enfrente de\" và \"cerca de\" cho biết vật ở đâu. Trước \"el\", \"de\" thành \"del\": \"enfrente del banco\"."
+  "x": "Các cụm như \"debajo de\", \"enfrente de\" và \"cerca de\" cho biết vật ở đâu. Khi \"de\" đứng trước \"el\", hai từ này kết hợp thành \"del\": \"enfrente del banco\"."
  },
  "time-hace": {
   "t": "Hace: cách đây bao lâu",
@@ -297,7 +297,7 @@
  },
  "question-por-que": {
   "t": "Por qué và porque",
-  "x": "Viết \"por qué\" thành hai từ có dấu cho câu hỏi. Viết \"porque\" thành một từ không dấu cho câu trả lời: \"¿Por qué estudias? Porque me gusta\"."
+  "x": "Viết \"por qué\" thành hai từ có dấu trọng âm trong câu hỏi. Viết \"porque\" thành một từ không có dấu trọng âm trong câu trả lời: \"¿Por qué estudias? Porque me gusta\"."
  },
  "cause-consequence-simple": {
   "t": "Bởi vì và vì vậy",
@@ -305,7 +305,7 @@
  },
  "relative-que-simple": {
   "t": "Mệnh đề quan hệ với que",
-  "x": "Dùng \"que\" để nối một danh từ với thông tin thêm về nó. Từ này có thể chỉ người hoặc vật: \"el libro que compré\"."
+  "x": "Dùng \"que\" để bổ sung thông tin về một danh từ. Từ này có thể chỉ người hoặc vật: \"el libro que compré\"."
  },
  "future-simple-regular": {
   "t": "Tương lai đơn, động từ có quy tắc",

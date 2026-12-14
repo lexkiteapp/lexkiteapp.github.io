@@ -36,7 +36,7 @@ quiz: [
 ---
 Chọn giữa gerund và to infinitive (V-ing hay to V) không hoàn toàn là chuyện học thuộc. Có một xu hướng rất rõ: **to V** thường hướng về phía trước – điều chưa xảy ra, một mục tiêu, một ý định (*I want to travel*). **V-ing** thường nói về chính hoạt động đó – điều đang diễn ra, đã trải qua hoặc được nhìn như một sự việc chung (*I enjoy travelling*). Nắm xu hướng này, bạn đoán đúng phần lớn trường hợp và nhớ ngoại lệ dễ hơn.
 
-Bài này giải thích logic đó, những động từ đổi nghĩa theo dạng theo sau (*stop, remember, try, regret*), các vị trí bắt buộc dùng V-ing, cách nhóm động từ để nhớ, và một bài tự kiểm tra có giải thích.
+Bài này giải thích logic đó, những động từ đổi nghĩa theo dạng theo sau (*stop, remember, try, regret*), các vị trí bắt buộc dùng V-ing, cách nhóm động từ để nhớ, và một bài tự kiểm tra có giải thích. Cặp *used to do* và *be used to doing* hay gây nhầm nhất, nên anh/chị có thể xem riêng bài [used to, would và be used to](/vi/blog/used-to-would-va-be-used-to/) để phân biệt.
 
 ## Gerund và to infinitive là gì
 

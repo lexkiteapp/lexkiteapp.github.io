@@ -8,7 +8,9 @@ import { readJSON, coreFiles } from './lib.mjs';
 import { levelsOf } from './drill-lib.mjs';
 
 const ES = { tl: 'es', D: 'content/target/es/', G: 'ESX' }, LANGS = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
-export const DAY_UI = 'ti sub dy w g p c go pr mk fin td sv wk mn ok lk rv rw cl cd sk wt nw xw xa xd sg1 sg2 sg3 sg4 sc1 sc2 sc3 sc4 sd sn sgo sh ob o1 o2 o3 stt stp stk rvn rv0 rvg'.split(' '), CALL_EVERY = 5, WORDS_MAX = 8; // ≤ 8 từ mới/ngày (kho 3.000 không dồn 24 từ/ngày); phần còn lại học qua Ôn tập
+export const DAY_UI = 'ti sub dy w g p c go pr mk fin td sv wk mn ok lk rv rw cl cd sk wt nw xw xa xd sg1 sg2 sg3 sg4 sc1 sc2 sc3 sc4 sd sn sgo sh ob o1 o2 o3 stt stp stk rvn rv0 rvg'.split(' '), CALL_EVERY = 5, WORDS_MAX = 8;
+// Nhãn khung bài 3a–3c (day-ui.js, cờ `shell` ở bảng TLD + TLP): CHỈ ghi vào dy-<ngôn ngữ>.js của tl có T.shell (ko, ja) → gói es/fr/pt giữ nguyên từng byte; day-ui.js LABEL nối đúng thứ tự này sau DAY_UI
+export const SHELL_UI = 'cdq own ownh ck1 ck2 ck3 fq fok fno'.split(' '); // ≤ 8 từ mới/ngày (kho 3.000 không dồn 24 từ/ngày); phần còn lại học qua Ôn tập
 
 /** Từ học theo thứ tự: seed (A1 nền) trước, rồi lô lõi đã duyệt theo rank. Lô chưa duyệt không vào lộ trình. */
 export function pathWords(T = ES) {
@@ -52,7 +54,7 @@ export function buildPath(pts, px, T = ES) {
   for (const l of LANGS) {
     files[`@packs/wd-${l}.json`] = JSON.stringify(words.map(w => w.gl[l] || w.gl.en)) + '\n';
     if (CD) files[`@packs/cd-${l}.json`] = JSON.stringify(pts.map(p => (CD[l] || {})[p.id] || CD.en[p.id])) + '\n'; // mục tiêu theo thứ tự ngày; gói lười ngoài web/cpack (như wd-*.json)
-    files[`dy-${l}.js`] = `self.${X}=self.${X}||{};(${X}.dyl=${X}.dyl||{})[${JSON.stringify(l)}]=${JSON.stringify(DAY_UI.map(k => ui[l][k]))};\n`;
+    files[`dy-${l}.js`] = `self.${X}=self.${X}||{};(${X}.dyl=${X}.dyl||{})[${JSON.stringify(l)}]=${JSON.stringify([...DAY_UI, ...(T.shell ? SHELL_UI : [])].map(k => ui[l][k]))};\n`;
   }
   // gói nhỏ gọn: bỏ kind/tr (không dùng ở màn gọi); tl gắn lúc nạp (call.js lọc theo tl)
   const wdv = createHash('sha1').update(Object.keys(files).filter(f => f.startsWith('@packs/')).sort().map(f => files[f]).join('')).digest('hex').slice(0, 10);

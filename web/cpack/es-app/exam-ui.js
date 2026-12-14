@@ -24,7 +24,7 @@
       score: (d, p, pct) => d.rl ? { n: Math.round(pct * d.rl.partMax / 100), b: '' } : null,
       groups: r => [(r.rd + r.ls + r.wr) / 3, r.sp], pass: () => null }, // Celpe-Bras: phần viết/đọc/nghe tích hợp + phần nói
     // ko (korean-course.md W5): đề tự soạn TOPIK I/II (scripts/target/exam-ko.mjs); đọc trắc nghiệm có lời giải (mc), viết không chấm máy (manual), chưa có audio → không có phần nghe; phần của mỗi cấp nằm trong gói (d.p)
-    ko: { key: 'lk.ko.x', route: '#/practice/kox', G: 'KOX', lang: 'ko', acc: 'ko-KR', XL: {}, LV: ['TOPIK1', 'TOPIK2'], names: { TOPIK1: 'TOPIK I', TOPIK2: 'TOPIK II' }, mc: true, manual: true,
+    ko: { key: 'lk.ko.x', route: '#/practice/kox', G: 'KOX', lang: 'ko', acc: 'ko-KR', XL: {}, LV: ['TOPIK1', 'TOPIK2'], names: { TOPIK1: 'TOPIK I', TOPIK2: 'TOPIK II' }, mc: true, manual: true, dk: true,
       xp: () => ({ lv: { TOPIK1: KO + 'x-TOPIK1.js', TOPIK2: KO + 'x-TOPIK2.js' }, ui: Object.fromEntries('en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ').map(l => [l, `${KO}x-ui-${l}.js`])) }),
       name: () => t('Luyện theo định dạng TOPIK'), score: () => null },
   };
@@ -42,7 +42,7 @@
   const save = (lv, e, p, pct) => { const s = stats(); ((s[lv] = s[lv] || {})[e] = s[lv][e] || {})[p] = pct; ls(KEY(), JSON.stringify(s)); };
   const href = (lv, e, p) => `${C.route}?lv=${lv}&e=${e}&p=${p}`;
   const dat = lv => (X().x || {})[lv];
-  // 読解 (C.dk, japanese-reading.md): gói x-<cấp>-dk.js cạnh x-<cấp>.js khi cấp có cờ dk; đoạn chia vòng theo số đề → câu [q, đoạn, lựa chọn, đáp án, id, notes, ghi công]
+  // 読解/읽기 (C.dk, japanese-reading.md, korean-reading.md): gói x-<cấp>-dk.js cạnh x-<cấp>.js khi cấp có cờ dk; đoạn chia vòng theo số đề → câu [q, đoạn, lựa chọn, đáp án, id, notes, ghi công]
   const DK = () => X().dk || {}, dkload = ls => Promise.all(ls.filter(l => C.dk && (dat(l) || {}).dk && !DK()[l]).map(l => App.loadScript(XP.lv[l].replace(/\.js$/, '-dk.js')).catch(() => {})));
   const dki = (lv, e) => { const k = DK()[lv], n = dat(lv).e.length; return k ? k.e.filter((x, i) => i % n === e - 1).flatMap(([pid, , tx, nt, qs]) => qs.map(([q, o, a, id]) => [q, tx, o, a, id, nt, k.cr[pid]])) : []; };
   const pts = (lv, e) => parts(dat(lv)).concat(C.dk && dki(lv, e).length ? ['dk'] : []);
@@ -62,9 +62,10 @@
     view.innerHTML = `<div class="page-head"><div><h1>${esc(u('ti'))}</h1><p class="muted" dir="auto">${esc(u('sub'))}</p></div></div>` + AV().filter(dat).map(lv => { // chỉ cấp đã nạp gói (nạp lỗi → bỏ cấp đó, không ném)
       const d = dat(lv), sp = d.sp, au = d.p ? '' : [...new Set(d.e.flatMap(e => e.c.map(x => x[4]).concat(e.l.map(x => x[2]))))].join(', '); // đề tự soạn (d.p): không có tác giả Tatoeba
       const fmt = [['rd', 'read'], ['wr', 'write'], ['ls', 'listen'], ['sp', 'speak']].filter(([p]) => parts(d).includes(p)).map(([p, k]) => { const q = sp[k] || {}; return `${u(p)}${q.min ? ' ' + u('mn', { n: q.min }) : ''}${q.tareas ? ' (' + u('tk', { n: q.tareas }) + ')' : ''}`; }).join(' · '); // pt: sp chia written/oral, không có read/… → chỉ tên phần
-      return `<section class="card" id="x-${lv}"><div class="row between"><h3 style="margin:0">${name(lv)}</h3><span class="chip">${esc(u('pr'))}</span></div><p class="small muted" dir="auto">${esc(fmt)}</p>` + d.e.map((ex, i) => {
+      let main = true; // một nút chính mỗi cấp: phần chưa làm đầu tiên
+      return `<section class="card" style="margin-bottom:var(--sp-3)" id="x-${lv}"><div class="row between"><h3 style="margin:0">${name(lv)}</h3><span class="chip">${esc(u('pr'))}</span></div><p class="small muted" dir="auto">${esc(fmt)}</p>` + d.e.map((ex, i) => {
         const r = (st[lv] || {})[i + 1] || {};
-        return `<div style="margin-top:.6rem"><b>${esc(u('ex', { n: i + 1 }))}</b><div class="row">${pts(lv, i + 1).map(p => `<a class="btn ${typeof r[p] === 'number' ? '' : 'primary'}" href="${href(lv, i + 1, p)}">${esc(u(p))}${typeof r[p] === 'number' ? ` · ${r[p]}%` : ''}</a>`).join('')}</div>${summary(lv, i + 1, d)}</div>`;
+        return `<div style="margin-top:.6rem"><b>${esc(u('ex', { n: i + 1 }))}</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-2);margin-top:var(--sp-1)">${pts(lv, i + 1).map(p => `<a class="btn ${typeof r[p] !== 'number' && main ? (main = false, 'primary') : ''}" href="${href(lv, i + 1, p)}">${esc(u(p))}${typeof r[p] === 'number' ? ` · ${r[p]}%` : ''}</a>`).join('')}</div>${summary(lv, i + 1, d)}</div>`;
       }).join('') + `<p class="small muted" dir="auto" style="margin-top:.6rem">${esc(au ? u('cr', { a: au }) : u('nola'))}</p></section>`;
     }).join('');
   }
@@ -98,7 +99,7 @@
     if (S.checked) return; const it = S.items[S.i], mc = S.p === 'dk' || (S.p === 'rd' && C.mc), cl = mc || S.p === 'rd', ans = mc ? it[2][it[3]] : cl ? it[1] : it[0], given = cl ? S.pick : ($('#lsnIn') || {}).value || '';
     let ok, note = '';
     if (cl) ok = given === ans;
-    else { ok = QE.gradeGap({ a: [ans] }, 0, given).ok; if (!ok && fold(given).replace(C.dict, ' ').replace(/\s+/g, ' ').trim() === fold(ans).replace(C.dict, ' ').replace(/\s+/g, ' ').trim()) { ok = true; note = C.note(ans); } }
+    else { ok = QE.gradeGap({ a: [ans], tl: 1 }, 0, given).ok; if (!ok && fold(given).replace(C.dict, ' ').replace(/\s+/g, ' ').trim() === fold(ans).replace(C.dict, ' ').replace(/\s+/g, ' ').trim()) { ok = true; note = C.note(ans); } }
     S.checked = true; if (ok) S.ok++; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run);
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
     try { if (window.Sfx) { (ok ? Sfx.correct : Sfx.wrong)(); Sfx.verdict(ok, ans); } } catch (e) { /* bỏ qua */ } // âm + aria-live đúng/sai

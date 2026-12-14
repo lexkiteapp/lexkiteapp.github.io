@@ -41,8 +41,13 @@
     TOPICS.forEach(tp => opts.push([`topic:${tp.id}`, `${tp.emoji} ${tp.name}`]));
     return opts;
   }
-  function pool(src) {
-    const cards = Object.values(state.cards).filter(c => c.vi);
+  // Nguồn luyện: bỏ and/of/the rồi bù đủ số từ (Distract.drill); learn = giữ nguyên
+  function pool(src, learn) {
+    const l = pool0(src), D = window.Distract;
+    return learn || !D ? l : D.drill(l, () => (/^topic:/.test(src || '') ? Object.values(state.cards).filter(c => c.srs.last && Cards.hasMean(c)).sort((a, b) => b.srs.last - a.srs.last).concat((App.topicOf(src.slice(6).split(/[.~]/)[0]) || {}).words || []).map(norm) : []));
+  }
+  function pool0(src) {
+    const cards = Object.values(state.cards).filter(Cards.hasMean);
     let list = [];
     if (src === 'due') list = Cards.dueList(state.cards, { practicable: true });
     else if (src === 'weak') list = cards.filter(c => c.srs.lapses > 0 || (c.srs.D != null ? c.srs.D >= 7 : c.srs.ef && c.srs.ef < 2.3));
@@ -79,7 +84,7 @@
   addEventListener('lk:soft', () => { if (/^#\/practice\//.test(location.hash)) warmLib(); }); // kho từ về sau lần vẽ: chuẩn hóa theo lát
   // Câu đầu vẽ khi p xong (kho đã làm nóng); giữ thanh "Ngày n" mà path-day.js chèn vào view trong lúc chờ
   // Bỏ khi đã có lượt điều hướng mới (token) – kể cả đi rồi quay lại đúng hash cũ (A→B→A: hash trùng nhưng phiên cũ đã bị thay) – hoặc hash đã đổi
-  const startWhen = (p, next) => { const h0 = location.hash, tok = App.routeToken(); p.then(() => { if (App.routeStale(tok) || location.hash !== h0) return; const bar = view.querySelector('.day-bar'); next(); if (bar && !view.querySelector('.day-bar')) view.prepend(bar); }); };
+  const startWhen = (p, next) => { const h0 = location.hash, tok = App.routeToken(); p.then(() => { if (App.routeStale(tok) || location.hash !== h0) return; const bar = view.querySelector('.day-bar:not(.day-chip)'); next(); if (bar && !view.querySelector('.day-bar')) view.prepend(bar); }); };
   // Phương án nhiễu tính trước theo lát (Distract.pickAsync – cùng thuật toán pick): câu đầu trước khi vẽ, câu sau lúc rảnh sau khi vẽ câu trước.
   // Chưa xong / không đủ 3 → renderQuestion tự tính đồng bộ như cũ.
   const disKey = q => (q.type === 'mcq-vi' ? 'vi' : q.type === 'mcq-en' ? 'word' : null);
@@ -118,7 +123,7 @@
     // Từ thông báo "sắp quên" (checkReminder): ôn đúng nhóm từ sắp quên bằng chế độ học nhanh (nguồn 'forgetting')
     if (query && query.get && query.get('src') === 'forgetting' && App.forgetting().length) { location.hash = '#/practice/learn?src=forgetting'; return; }
     const ahead = Math.min(7, Math.max(0, +((query && query.get && query.get('ahead')) || 0)));
-    // 🎨 Stitch v2 (cờ ux1): vào bằng thanh tab (#/review?hub=1) → màn "Ôn" của Stitch (Ux1.reviewHub); nút Bắt đầu mở phiên ôn này (#/review). Mọi lối cũ (?ahead= ?src= ?w=, #/review trần) vẫn vào thẳng phiên ôn.
+    // Stitch v2 (cờ ux1): #/review?hub=1 → màn Ôn (Ux1.reviewHub); lối cũ vẫn vào thẳng phiên ôn.
     if (query && query.get && query.get('hub') === '1' && window.Ux1 && Ux1.reviewHub && self.ST2 && ST2.review && App.ux1On && App.ux1On()) { Ux1.reviewHub(); return; }
     if (!Object.keys(state.cards).length) {
       document.body.classList.remove('focus'); // chưa có thẻ → không có phiên ôn: giữ thanh tab để người dùng đi tiếp (không kẹt)
@@ -240,7 +245,7 @@
         ${session.last ? `<button class="icon-btn" id="undoBtn" title="${t('Hoàn tác lần chấm vừa rồi (Z)')}" aria-label="${t('Hoàn tác lần chấm vừa rồi (Z)')}" aria-keyshortcuts="Z">↶</button>` : ''}
         <a class="icon-btn" href="#/handsfree/session" title="${t('Chế độ Rảnh tay')}" aria-label="${t('Chế độ Rảnh tay')}">🎧</a>
         <div class="progress" role="progressbar" aria-label="${t('Tiến độ')}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct}%"></i></div>
-        <span class="small muted" style="white-space:nowrap" title="${t('Thẻ đang ở bước học (1–10 phút) sẽ quay lại trong phiên')}">✅ ${session.done} · ${t('<b>{n}</b> thẻ còn lại', { n: new Set(session.queue).size })}</span>
+        <span class="small muted" title="${t('Thẻ đang ở bước học (1–10 phút) sẽ quay lại trong phiên')}">${t('<b>{n}</b> thẻ còn lại', { n: new Set(session.queue).size })}</span>
         <div id="studyKit" class="study-kit-mini" role="img" aria-label="Kit"></div>
       </div>
       <div class="row between small" style="margin-bottom:.6rem">
@@ -257,18 +262,19 @@
             ${c.tl && !c.img ? '' : App.vimg(...App.imgKey(c), mean(c), 'back', (x => [].concat(x || [])[0] || '')(c.ex))}
             ${c.def && mean(c) !== c.def ? `<div class="wi-sec"><span class="wi-lb">📖 ${t('Định nghĩa')}</span><div lang="en">${esc(c.def)}</div></div>` : ''}
             ${c.ex ? `<div class="wi-sec wi-ex"><span class="wi-lb">💬 ${t('Ví dụ')}</span><div class="fi-ex say-line" data-sent="${esc(c.ex)}"><span class="say-tx">${highlight(c.ex, c.word)}</span><button class="icon-btn sm" data-speak-text="${esc(c.ex)}" aria-label="${t('Nghe cả câu')}">🔊</button></div></div>` : ''}
+            <details class="wi-more"><summary>${t('Xem thêm')}</summary>
             ${c.contexts.length ? `<div class="wi-sec"><span class="wi-lb">📌 ${t('Ngữ cảnh của bạn')}</span>${c.contexts.slice(0, 2).map(x => `<div class="ex small" style="margin-top:.3rem" data-sent="${esc(x.text)}">“${highlight(x.text, c.word)}” <button class="ctx-say sm" data-saysent="${esc(x.text)}" title="${t('Nghe cả câu')}">🔊</button>${ytOf(x.source) ? ` <button class="ctx-say sm" data-ytsrc="${esc(x.source)}" title="${t('Xem lại đoạn gốc')}">▶</button>` : ''}${x.title ? ` <span class="muted">— ${esc(ctxTitle(x.title))}</span>` : ''}${x.vi && (I18N.meanLang() === 'vi' || I18N.lang() !== 'en') ? `<div style="font-style:normal">${(I18N && I18N.flag ? I18N.flag(I18N.lang() !== 'en' ? I18N.lang() : 'vi') : '🇻🇳')} ${esc(x.vi)}</div>` : ''}</div>`).join('')}</div>` : ''}
             ${(c.sentences || []).length ? `<div class="wi-sec"><span class="wi-lb">💬 ${t('Câu song ngữ')}</span>${c.sentences.map(x => `<div class="small" style="margin-top:.3rem" data-sent="${esc(x.en)}">${highlight(x.en, c.word)}${I18N.meanLang() === 'vi' && x.vi ? `<div class="muted">${esc(x.vi)}</div>` : ''}</div>`).join('')}</div>` : ''}
             ${(typeof ColX !== 'undefined' ? ColX.of(c) : c.col || []).length || c.syn.length ? `<div class="wi-sec">${App.chipsHtml((typeof ColX !== 'undefined' ? ColX.of(c) : c.col || []), '🔗', t('Hay đi với'))}${App.chipsHtml(c.syn, '≈', t('Đồng nghĩa'))}</div>` : ''}
             ${c.note ? `<div class="wi-sec wi-tip">📝 ${esc(c.note)}</div>` : ''}
             ${App.notesHtml(c.word)}
-            ${SRS.retention(c.srs) != null ? `<div class="tiny muted" style="margin-top:.8rem">🧠 ${t('Khả năng còn nhớ trước lần ôn này: <b>{pct}%</b> · đã quên {n} lần', { pct: Math.round(SRS.retention(c.srs) * 100), n: c.srs.lapses })}</div>` : ''}
+            ${SRS.retention(c.srs) != null ? `<div class="tiny muted">🧠 ${t('Khả năng còn nhớ trước lần ôn này: <b>{pct}%</b> · đã quên {n} lần', { pct: Math.round(SRS.retention(c.srs) * 100), n: c.srs.lapses })}</div>` : ''}</details>
             ${c.srs.lapses >= 3 ? `<div class="leech" data-leech><b>🐛 ${t('Từ khó nhớ – đã quên {n} lần', { n: c.srs.lapses })}</b>
               <div class="tiny muted" style="margin:.2rem 0 .4rem">${t('Học lại theo cách khác thay vì ôn thêm lần nữa: tạo mẹo nhớ, đọc to theo, đặt câu về chính bạn.')}</div>
               <div class="row" style="gap:.4rem"><button class="btn sm" data-mnem>💡 ${t('Tạo mẹo nhớ bằng AI')}</button><button class="btn sm ghost" data-shadow>🗣️ ${t('Đọc to theo 3 lần')}</button></div>
               <div data-mnem-out class="small" style="margin-top:.4rem"></div>
               <input class="input" data-note style="margin-top:.4rem" maxlength="200" placeholder="${t('Mẹo nhớ của riêng bạn (vd. liên tưởng âm thanh, hình ảnh)…')}" value="${esc(c.note || '')}"></div>` : ''}
-            <details style="margin-top:.8rem" data-gen><summary class="small"><b>✍️ ${t('Tự đặt câu với “{word}”', { word: esc(c.word) })}</b> <span class="muted">${t('(+5 XP · giúp nhớ sâu hơn)')}</span></summary>
+            <details class="wi-gen" data-gen><summary class="small"><b>✍️ ${t('Tự đặt câu với “{word}”', { word: esc(c.word) })}</b> <span class="muted">${t('(+5 XP · giúp nhớ sâu hơn)')}</span></summary>
               <textarea class="input" id="genTxt" style="margin-top:.5rem;min-height:60px" placeholder="${t('Viết một câu về bản thân bạn có dùng từ này…')}"></textarea>
               <button class="btn sm" id="genSave" style="margin-top:.4rem">${t('Lưu câu của tôi')}</button></details>
           </div>
@@ -284,7 +290,7 @@
     $$('[data-say-acc]').forEach(b => b.onclick = e => { e.stopPropagation(); const a = b.dataset.sayAcc, u = c.audio || '', us = /-us\.mp3$/.test(u); speak(c.word, a, a === 'en-US' ? (us ? u : '') : (us ? '' : u)); });
     nativeFill($('.back [data-native]'), c.word, c.pos);
     // Tìm sẵn bản ghi giọng người thật cho 3 thẻ kế tiếp (chạy ngầm, lưu vào thẻ) → thay dần giọng máy bằng giọng thật
-    session.queue.slice(1, 4).forEach(k => { const n = state.cards[k]; if (n && !n.tl && !n.audio && !n._aq && navigator.onLine) { n._aq = 1; Dict.lookup(n.word, { image: false, examples: false }).then(e => { if (e && e.found && (e.audio || e.audioUS)) Cards.patch(k, x => { if (!x.audio) x.audio = e.audio || e.audioUS; if (!x.ipaUS && e.ipaUS) x.ipaUS = e.ipaUS; }).then(c2 => { if (c2) state.cards[k] = c2; }); }).catch(() => {}); } });
+    session.queue.slice(1, 4).forEach(k => { const n = state.cards[k]; if (n && !n.tl && !n.audio && !n._aq && navigator.onLine) { Object.defineProperty(n, '_aq', { value: 1, configurable: true }); Dict.lookup(n.word, { image: false, examples: false }).then(e => { if (e && e.found && (e.audio || e.audioUS)) Cards.patch(k, x => { if (!x.audio) x.audio = e.audio || e.audioUS; if (!x.ipaUS && e.ipaUS) x.ipaUS = e.ipaUS; }).then(c2 => { if (c2) state.cards[k] = c2; }); }).catch(() => {}); } });
 
     // 🐦 Kit mini + 👆 vuốt: study-swipe.js (tải lười)
     const updateKit = mood => { if (window.StudySwipe) StudySwipe.kit($('#studyKit'), mood); };
@@ -295,7 +301,7 @@
       $('#flash').classList.add('flipped');
       updateKit('happy');
       const labels = [[t('Quên'), 'g-again'], [t('Khó'), 'g-hard'], [t('Nhớ'), 'g-good'], [t('Dễ'), 'g-easy']];
-      $('#actions').innerHTML = `<div class="grades" role="group" aria-label="${t('Chấm mức độ nhớ')}">${labels.map(([l, cls], i) => { const p = SRS.preview(c.srs, i); return `<button class="btn ${cls}" data-grade="${i}"${i === 2 ? ' data-lk-primary' : ''} aria-keyshortcuts="${i + 1}" aria-label="${esc(l)} · ${esc(p)} (${i + 1})"><b>${l}</b><small>${p}</small><kbd class="g-k" aria-hidden="true">${i + 1}</kbd></button>`; }).join('')}</div>`;
+      $('#actions').innerHTML = `<p class="grade-hint">${t('Chọn mức nhớ – số dưới nút là lần ôn kế tiếp')}</p><div class="grades" role="group" aria-label="${t('Chấm mức độ nhớ')}">${labels.map(([l, cls], i) => { const p = SRS.preview(c.srs, i); return `<button class="btn ${cls}" data-grade="${i}"${i === 2 ? ' data-lk-primary' : ''} aria-keyshortcuts="${i + 1}" aria-label="${esc(l)} · ${esc(p)} (${i + 1})"><b>${l}</b><small>${p}</small><kbd class="g-k" aria-hidden="true">${i + 1}</kbd></button>`; }).join('')}</div>`;
       $$('[data-grade]').forEach(b => b.onclick = () => grade(+b.dataset.grade, b));
       if (rev || state.settings.autoSpeak) say();
     };
@@ -405,6 +411,8 @@
   const runPicmatch = lazyGame('runPicmatch'), runCrossword = lazyGame('runCrossword');
 
   // ================= TRUNG TÂM LUYỆN TẬP =================
+  App.shellOn = tl => { try { return [true, 1, '1', 'true'].includes(JSON.parse(localStorage.getItem('lk.cfg')).v[tl + '_shell']); } catch (e) { return false; } }; // cờ cấu hình <tl>_shell: MẶC ĐỊNH TẮT (khung bài ko ẩn hoàn toàn)
+  const espTL = tl => (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), tl));
   const MODES = {
     learn: { em: '🧠', get name() { return t('Học thông minh'); }, run: runLearn },
     mcq: { em: '🧩', get name() { return t('Trắc nghiệm'); }, run: src => runQuiz(src, 'mcq') },
@@ -417,26 +425,31 @@
     crossword: { em: '🧩', get name() { return t('Ô chữ mỗi ngày'); }, run: runCrossword },
     match: { em: '⚡', get name() { return t('Ghép thẻ'); }, run: runMatch },
     speak: { em: '🎙️', get name() { return t('Luyện phát âm'); }, run: runSpeak },
-    esp: { em: '🇪🇸', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'))) }, // phát âm TBN W3 (js/cpack/es-app/pron-ui.js; danh sách chủ đề khi không có m)
-    esx: { em: '🇪🇸', get name() { return t('Luyện định dạng DELE/SIELE'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'))) }, // luyện định dạng DELE/SIELE W5 (cpack/es-app/exam-ui.js; không có lv → danh sách đề)
+    // <tl> = es|fr|pt|ja|zh|fi…: <tl> luyện (espr.js TLC), <tl>d ngày, <tl>p phát âm, <tl>x thi, <tl>l xếp lớp
+    esp: { em: '🇪🇸', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'))) },
+    esx: { em: '🇪🇸', get name() { return t('Luyện định dạng DELE/SIELE'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'))) },
     esd: { em: '📅', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('esday').then(() => App.esday && App.esday(q.get('d'))) }, esl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('esl').then(() => App.tlpl && App.tlpl('es')) }, frl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('frl').then(() => App.tlpl && App.tlpl('fr')) }, ptl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('ptl').then(() => App.tlpl && App.tlpl('pt')) }, es: { em: '🇪🇸', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'))) },
-    frp: { em: '🇫🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'fr')) }, // phát âm tiếng Pháp W3 (cùng cpack/es-app/pron-ui.js, bảng TLX; danh sách chủ đề khi không có m)
-    frd: { em: '📅', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('frday').then(() => App.frday && App.frday(q.get('d'))) }, // lộ trình ngày tiếng Pháp W4 (cpack/es-app/day-ui.js, cùng engine esd)
-    fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fr')) }, // luyện tiếng Pháp W2 (cùng js/espr.js, cờ fr_course ở lối vào) // phiên luyện TBN W2b (js/espr.js, cờ es_course ở lối vào)
-    ptd: { em: '📅', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('ptday').then(() => App.ptday && App.ptday(q.get('d'))) }, // lộ trình ngày pt-BR (cùng engine esd)
-    pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'pt')) }, // luyện ngữ pháp pt-BR A1–B2 (cùng js/espr.js, bảng TLC.pt; gói web/packs/tl/pt/drill)
-    ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) }, // phát âm pt-BR (cùng cpack/es-app/pron-ui.js, bảng TLX.pt)
-    frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) }, // luyện định dạng DELF/DALF W5 (cùng cpack/es-app/exam-ui.js, bảng TX theo tl)
-    ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) }, // luyện tiếng Nhật W2b (cùng js/espr.js, bảng TLC.ja; cờ ja_course ở lối vào)
-    jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) }, // bài chữ cái W1a (packs/tl/ja/kana-ui.js; không có m → bảng theo hàng)
-    jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) }, // luyện theo định dạng JLPT N5–N1 W5 (cùng cpack/es-app/exam-ui.js, bảng TX.ja)
-    kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) }, // TOPIK I/II W5 (exam-ui.js, bảng TX.ko; cờ ko_course ở lối vào)
+    frp: { em: '🇫🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'fr')) },
+    frd: { em: '📅', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('frday').then(() => App.frday && App.frday(q.get('d'))) },
+    fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: espTL('fr') },
+    ptd: { em: '📅', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('ptday').then(() => App.ptday && App.ptday(q.get('d'))) },
+    pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: espTL('pt') },
+    ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) },
+    frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) },
+    ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: espTL('ja') },
+    zh: { em: '🇨🇳', get name() { return t('Luyện tiếng Trung'); }, run: espTL('zh') },
+    fi: { em: '🇫🇮', get name() { return t('Luyện tiếng Phần Lan'); }, run: espTL('fi') },
+    jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) },
+    jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) },
+    kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) },
+    kod: { em: '📅', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('koday').then(() => App.koday && App.koday(q.get('d'))) }, ko: { em: '🇰🇷', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ko')) }, // ko: sau cờ ko_shell
     ptx: { em: '🇧🇷', get name() { return t('Luyện định dạng Celpe-Bras'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'pt')) }, // luyện định dạng Celpe-Bras pt-BR (cùng exam-ui.js, bảng TX.pt; gói web/packs/tl/pt/drill)
   };
 
   routes.practice = function (mode, query) {
     const src = query.get('src') || 'deck';
-    if (mode && MODES[mode]) return MODES[mode].run(src, query);
+    if (window.Target && Target.hub(mode, query)) return App.need('tlhub').then(() => App.tlhub ? App.tlhub(mode) : App.replaceHash('#/practice/' + mode + '?go=1')); // gói lỗi mạng → vào bài
+    if (mode && MODES[mode] && !(MODES[mode].off && MODES[mode].off())) return MODES[mode].run(src, query);
     view.innerHTML = `
       <div class="page-head"><div><h1>${t('Trò chơi & bài tập')}</h1><p class="muted">${t('Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.')}</p></div>
         <label class="field" style="min-width:260px"><span class="small">${t('Nguồn từ')}</span><select class="input" id="srcSel">${sourceList().map(([v, l]) => `<option value="${esc(v)}" ${v === src ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label></div>
@@ -474,7 +487,7 @@
         <button class="btn lg block sheet-next" id="nextQ">${t('Tiếp tục')}<span class="kbd-hint" aria-hidden="true"> ↵</span></button></div></div>`;
       // chừa đáy đúng chiều cao bảng phản hồi
       const fit = () => { const sh = $('.sheet', fb), wrap = box.closest('.study-wrap'); if (sh && wrap) wrap.style.setProperty('--sheet-h', (sh.offsetHeight || 280) + 'px'); };
-      // INP (mqa 14/11: 200 ms @4×, style 39 + layout 46 ms ép đồng bộ): chèn .sheet (cố định đáy) KHÔNG đổi bố cục trang; chừa đáy (.sheet-up → luật :has trong style.css), đo chiều cao, cuộn, focus đều chạy SAU lần vẽ
+      // INP (mqa 14/11): chèn .sheet không đổi bố cục; chừa đáy, đo, cuộn, focus chạy SAU lần vẽ
       later(() => { const s0 = $('.sheet', fb); if (s0) s0.classList.add('sheet-up'); fit(); $('#nextQ') && $('#nextQ').focus({ preventScroll: true }); const sh = $('.sheet', fb), tg = $('.option.right', box) || $('.q-card', box) || box; if (!sh || !tg) return; const top = sh.getBoundingClientRect().top, r = tg.getBoundingClientRect(); if (r.bottom > top - 12) scrollBy({ top: Math.min(r.bottom - top + 16, Math.max(0, r.top - 72)), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }); // đáp án đúng không bị khung kết quả che
       if (FX && (!ok || (ty && ty.typo))) later(() => FX.explain(fb, w.word, fit)); // 💡 Giải thích: chỉ khi từ có ghi chú "Hiểu sâu"
       const tr = $('[data-tr]', fb); if (tr) tr.onclick = async () => { const t = $('.sheet-tr', fb); if (!t.hidden) { t.hidden = true; return; } t.hidden = false; t.textContent = '…'; const L = I18N.learnLang(); t.textContent = L === 'vi' ? await Dict.translateVi(w.ex) : await Dict.translateTo(w.ex, L); };
@@ -600,6 +613,13 @@
   }
 
   // ---------- Trắc nghiệm / Điền từ / Nghe / Kiểm tra ----------
+  // src=due: câu đầu của mỗi thẻ đến hạn = một lượt ôn → chấm FSRS
+  async function gradeDue(w, ok, run) {
+    const k = w.word.toLowerCase(), c = state.cards[k], seen = run.graded = run.graded || new Set();
+    if (!c || !c.srs || seen.has(k) || (c.srs.due || 0) > Core.endOfToday()) return; seen.add(k);
+    c.srs = SRS.review(c.srs, ok ? 2 : 0); SRS.log(c, ok ? 2 : 0);
+    try { await Cards.update(c); state.stats = await Stats.logReview(false); if (window.Sync) Sync.schedule(); } catch (e) { /* lần sau ôn lại */ }
+  }
   // as: báo bước khác khi chạy thay thế (vd. 'speak' khi tạm tắt micro → trắc nghiệm nghĩa vẫn tính bước nói của lộ trình)
   function runQuiz(src, mode, as) {
     const FX = window.LessonFx;
@@ -628,6 +648,7 @@
       renderQuestion($('#qbox'), q, (ok, el) => {
         const xp = Game.xpFor('answer', { mode: 'type', hard: q.hard });
         if (ok) { run.score++; run.xp += xp; App.reward({ xp }, el); } else { run.wrong.push(q.w); run.wq.push(q); }
+        if (src === 'due' && !run.second) gradeDue(q.w, ok, run);
         if (FX) FX.hit(run.c, ok);
         run.i++; next();
       });
@@ -675,23 +696,23 @@
 
   // ---------- Học thông minh (kiểu Quizlet Learn) ----------
   function runLearn(src) {
-    const list = pool(src);
+    const fl = window.FirstLesson && FirstLesson.plan(src, pool(src, 1), state, picOk, shuffle), list = fl ? fl.items : pool(src, 1);
     // Ưu tiên từ chưa thuộc
     const rank = w => { const c = state.cards[w.word.toLowerCase()]; return c ? SRS.mastery(c.srs) : -1; };
-    const items = shuffle(list).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(8, list.length));
+    const items = fl ? list : shuffle(list).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(8, list.length));
     if (!items.length) return emptySource(src);
     const stage = new Map(items.map(w => [w.word, 0])); // 0: chọn nghĩa, 1: chọn từ, 2: gõ từ, 3: xong
-    const STAGES = ['mcq-vi', 'type-listen', 'type-spell']; // nhận diện → nghe & viết lại → tự nhớ ra cách viết
+    const STAGES = fl ? fl.stages : ['mcq-vi', 'type-listen', 'type-spell'], TOP = STAGES.length; // nhận diện → nghe & viết lại → tự nhớ ra cách viết
     let queue = shuffle(items), mistakes = 0, answered = 0;
     const missBy = new Map(); // từ → số lần sai trong phiên; sai lần 2 → đóng từ này (đã hiện đáp án đúng), không bắt lặp mãi
     const introduced = new Set(), knownSkip = new Set();
     const title = `🧠 ${t('Học thông minh')} · ${esc(srcName(src))}`;
     const next = () => {
-      queue = queue.filter(w => stage.get(w.word) < 3);
+      queue = queue.filter(w => stage.get(w.word) < TOP);
       if (!queue.length) return finish();
       const w = queue.shift();
       const doneSteps = [...stage.values()].reduce((a, b) => a + b, 0);
-      view.innerHTML = `<div class="study-wrap">${head(title, doneSteps, items.length * 3, `🎯 ${t('{done}/{total} từ', { done: [...stage.values()].filter(v => v === 3).length, total: items.length })}`)}<div id="qbox"></div></div>`;
+      view.innerHTML = `<div class="study-wrap">${head(title, doneSteps, items.length * TOP, `🎯 ${t('{done}/{total} từ', { done: [...stage.values()].filter(v => v === TOP).length, total: items.length })}`)}<div id="qbox"></div></div>`;
       guardExit(() => answered > 0 || introduced.size > 1);
       const st = stage.get(w.word);
       // Lần đầu gặp từ chưa thuộc → giới thiệu từ (hình, âm, nghĩa, ví dụ) trước khi kiểm tra
@@ -732,7 +753,7 @@
         // Đã biết → bỏ khỏi phiên học, lưu thẻ với lịch ôn xa (FSRS: độ ổn định ~30 ngày)
         $('#known').onclick = async () => {
           if (went) return; went = true;
-          stage.set(w.word, 3); knownSkip.add(w.word);
+          stage.set(w.word, TOP); knownSkip.add(w.word);
           const entry = INDEX[w.word.toLowerCase()] || w;
           if (!App.inDeck(w.word)) await App.addWord(entry, null, { silent: true });
           const now = Date.now();
@@ -747,24 +768,25 @@
       renderQuestion($('#qbox'), { type: STAGES[st], w, list }, (ok, el) => {
         answered++;
         if (ok) { stage.set(w.word, st + 1); App.reward({ xp: Game.xpFor('step') }, el); }
-        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); const m = (missBy.get(w.word) || 0) + 1; missBy.set(w.word, m); if (m >= 2) stage.set(w.word, 3); }
-        if (stage.get(w.word) < 3) queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, w);
+        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); const m = (missBy.get(w.word) || 0) + 1; missBy.set(w.word, m); if (m >= 2) stage.set(w.word, TOP); }
+        if (stage.get(w.word) < TOP) queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, w);
         next();
       });
     };
     const finish = async () => {
       document.onkeydown = null;
-      const notIn = items.filter(w => !App.inDeck(w.word));
-      App.reward({ quizzes: 1, perfect: mistakes === 0 ? 1 : 0, newWords: notIn.length, xp: Game.xpFor('learn') });
+      const fresh = items.filter(w => !App.inDeck(w.word)), notIn = fresh.filter(w => !(window.Distract && Distract.isFunc(w)));
+      App.reward({ quizzes: 1, perfect: mistakes === 0 ? 1 : 0, newWords: fresh.length, xp: Game.xpFor('learn') });
       Sfx.win(); confetti();
       view.innerHTML = `<div class="study-wrap"><div class="card empty celebrate">
         <div class="em">🧠</div><h2>${t('Bạn đã học xong {n} từ!', { n: items.length })}</h2>
         <p class="muted" id="learnStats">${answered ? t('{answered} câu trả lời · {mistakes} lần sai · +20 XP thưởng', { answered, mistakes }) : t('+{xp} XP thưởng', { xp: Game.xpFor('learn') })}</p>
         <div class="row center" style="margin:1rem 0">${items.map(w => `<a class="chip" href="#/dict/${encodeURIComponent(w.word)}">${esc(w.emoji)} ${esc(w.word)}</a>`).join('')}</div>
-        ${notIn.length ? `<p><button class="btn primary" id="addLearned">+ ${t('Đưa {n} từ vào flashcard để ôn định kỳ', { n: notIn.length })}</button></p>` : `<p class="small muted">${t('Các từ này đã có trong flashcard – hệ thống sẽ nhắc bạn ôn đúng lúc.')}</p>`}
+        ${notIn.length ? `<p><button class="btn primary" id="addLearned">+ ${t('Đưa {n} từ vào flashcard để ôn định kỳ', { n: notIn.length })}</button></p>` : fresh.length ? '' : `<p class="small muted">${t('Các từ này đã có trong flashcard – hệ thống sẽ nhắc bạn ôn đúng lúc.')}</p>`}
         <div class="row center" style="margin-top:.6rem"><button class="btn" id="again">${t('Học 8 từ tiếp theo')}</button><a class="btn" href="#/practice/match?src=${encodeURIComponent(src)}">⚡ ${t('Ghép thẻ')}</a></div>
       </div></div>`;
       $('#again').onclick = () => runLearn(src);
+      if (fl) { state.settings.flDone = 1; App.saveSettings(); }
       practiceDone({ mode: 'learn', src, items });
       const al = $('#addLearned');
       if (al) al.onclick = async () => { for (const w of notIn) await App.addWord(INDEX[w.word.toLowerCase()] || w, null, { silent: true }); al.disabled = true; al.textContent = '✓ ' + t('Đã thêm'); Sfx.win(); };

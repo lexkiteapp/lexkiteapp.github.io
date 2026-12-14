@@ -1,0 +1,554 @@
+{
+ "id": "city-s08-e11",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 11,
+ "level": "B1",
+ "title": "The Phone Call",
+ "summary": "A phone call brings an offer, and Emma decides how to answer.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-bbc5a60f",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Helen": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Waiting for the Call",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I wonder when the offer will come.",
+     "img": "c1-p01-47844119",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Are you available all morning?",
+     "img": "c1-p02-33b01cf6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, I kept my schedule clear.",
+     "img": "c1-p03-cabbc4a2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What position are you hoping for?",
+     "img": "c1-p04-acb80537",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The customer support position sounds right for me.",
+     "img": "c1-p05-b18f470b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Remember to ask about the salary.",
+     "img": "c1-p06-656ae220",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I should also confirm the start date.",
+     "img": "c1-p07-55119746",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "You can review the contract before deciding.",
+     "img": "c1-p08-e699c023",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate your help, James.",
+     "img": "c1-p09-3abd6312",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Your breakfast is available too.",
+     "img": "c1-p10-12ce9c7f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Please keep that sandwich away from my phone.",
+     "img": "c1-p11-67ac7355",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh! That might be the offer.",
+     "img": "c1-p12-35f1a542",
+     "h": 720
+    }
+   ],
+   "words": [
+    "offer",
+    "available",
+    "schedule",
+    "position",
+    "salary",
+    "confirm",
+    "start",
+    "date",
+    "contract",
+    "appreciate"
+   ],
+   "quiz": [
+    {
+     "q": "What role does Emma want?",
+     "options": [
+      "Customer support",
+      "Office cleaning",
+      "Delivery"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The customer support position sounds right for me.\""
+    },
+    {
+     "q": "What does James suggest asking about?",
+     "options": [
+      "The weather",
+      "The salary",
+      "The sandwich recipe"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Remember to ask about the salary.\""
+    },
+    {
+     "q": "What happens at the end?",
+     "options": [
+      "James leaves",
+      "The laptop breaks",
+      "The phone vibrates"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"The phone vibrates\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is beside the vibrating phone?"
+   },
+   "say": {
+    "q": "Say this in English: Could you confirm the start date?",
+    "a": [
+     "Could you confirm the start date?"
+    ]
+   }
+  },
+  {
+   "title": "Good News",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Hello, Emma speaking. Thank you for calling.",
+     "img": "c2-p01-96b9dfb3",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "We would like to offer you the position.",
+     "img": "c2-p02-ffd849a8",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That is wonderful news! I really appreciate it.",
+     "img": "c2-p03-48769ffa",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Are you available to start next Monday?",
+     "img": "c2-p04-dc00ee7f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. Could you confirm the working schedule?",
+     "img": "c2-p05-329027ac",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "The schedule is Monday to Friday, nine to five.",
+     "img": "c2-p06-387e50e6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could you also confirm the salary in writing?",
+     "img": "c2-p07-cdfd0914",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Certainly. The contract will include the salary and conditions.",
+     "img": "c2-p08-5aacb41b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would like to review the conditions first.",
+     "img": "c2-p09-6011cb6a",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Of course. You can accept after reading everything.",
+     "img": "c2-p10-2a67dfb2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Would it be possible to receive the contract today?",
+     "img": "c2-p11-6244a2e8",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Yes, I will send it before lunch.",
+     "img": "c2-p12-71ba7d59",
+     "h": 720
+    }
+   ],
+   "words": [
+    "offer",
+    "position",
+    "appreciate",
+    "available",
+    "start",
+    "schedule",
+    "confirm",
+    "salary",
+    "contract",
+    "accept"
+   ],
+   "quiz": [
+    {
+     "q": "What news does Helen give?",
+     "options": [
+      "A rejection",
+      "A job offer",
+      "A holiday"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A job offer\"."
+    },
+    {
+     "q": "When can Emma begin?",
+     "options": [
+      "Friday",
+      "Tuesday",
+      "Monday"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Monday\"."
+    },
+    {
+     "q": "What will Helen send?",
+     "options": [
+      "The contract",
+      "A sandwich",
+      "A map"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Certainly. The contract will include the salary and conditions.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What color is the folder beside the laptop?"
+   },
+   "say": {
+    "q": "Say this in English: Would it be possible to receive the contract today?",
+    "a": [
+     "Would it be possible to receive the contract today?"
+    ]
+   }
+  },
+  {
+   "title": "Reading Before Signing",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "They offered me the position!",
+     "img": "c3-p01-c8cb7a95",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Congratulations! Did you discuss the conditions?",
+     "img": "c3-p02-72eab211",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, and the contract has just arrived.",
+     "img": "c3-p03-bdd889e2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Check the salary against what you discussed.",
+     "img": "c3-p04-5efadba3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It matches. The schedule looks manageable too.",
+     "img": "c3-p05-7316c098",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the start date clearly stated?",
+     "img": "c3-p06-fdd9e7c5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, Monday is the agreed date.",
+     "img": "c3-p07-e0ded98c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Do you need to clarify anything before you accept?",
+     "img": "c3-p08-3cb5d74e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I have one question about the training period.",
+     "img": "c3-p09-1e9cfc06",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you confirm whether training begins on Monday?",
+     "img": "c3-p10-75beb072",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Helen says training starts immediately. That answers my question.",
+     "img": "c3-p11-1df04a11",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Now your pen is available for something important.",
+     "img": "c3-p12-dd95b6cc",
+     "h": 720
+    }
+   ],
+   "words": [
+    "position",
+    "contract",
+    "salary",
+    "schedule",
+    "start",
+    "date",
+    "accept",
+    "confirm",
+    "available"
+   ],
+   "quiz": [
+    {
+     "q": "What has arrived?",
+     "options": [
+      "A map",
+      "A gift",
+      "The contract"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Yes, and the contract has just arrived.\""
+    },
+    {
+     "q": "What does Emma ask about?",
+     "options": [
+      "Training",
+      "Lunch",
+      "Parking"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I have one question about the training period.\""
+    },
+    {
+     "q": "When does training begin?",
+     "options": [
+      "Next month",
+      "Immediately",
+      "On Friday"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Helen says training starts immediately. That answers my question.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What does James offer Emma?"
+   },
+   "say": {
+    "q": "Say this in English: Could you confirm whether training begins on Monday?",
+    "a": [
+     "Could you confirm whether training begins on Monday?"
+    ]
+   }
+  },
+  {
+   "title": "A New Beginning",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I am ready to accept the offer.",
+     "img": "c4-p01-151a350b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "You have checked everything carefully this time.",
+     "img": "c4-p02-5e8c53d1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate the opportunity and accept the position.",
+     "img": "c4-p03-5a5a1bd6",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Check the attachment before you send it.",
+     "img": "c4-p04-8222a984",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "No sandwich photos. Just the signed document.",
+     "img": "c4-p05-ecf2f578",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That sandwich deserves its own career.",
+     "img": "c4-p06-e1a4df92",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps it could apply for a lunch break.",
+     "img": "c4-p07-ae16dbfb",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Helen has confirmed my start date.",
+     "img": "c4-p08-ee909ba4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "You should prepare your bag for Monday.",
+     "img": "c4-p09-3b4abc39",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I want to make newcomers feel welcome too.",
+     "img": "c4-p10-d10c412c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Then remember how you felt on your first visit.",
+     "img": "c4-p11-4d63bde6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I will bring this guide on my first day.",
+     "img": "c4-p12-a9fc1d25",
+     "h": 810
+    }
+   ],
+   "words": [
+    "offer",
+    "accept",
+    "position",
+    "appreciate",
+    "start",
+    "date"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma decide?",
+     "options": [
+      "Decline the job",
+      "Accept the offer",
+      "Wait a month"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I am ready to accept the offer.\""
+    },
+    {
+     "q": "What does James remind her to check?",
+     "options": [
+      "Her shoes",
+      "The weather",
+      "The attachment"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Check the attachment before you send it.\""
+    },
+    {
+     "q": "What does Emma plan to bring?",
+     "options": [
+      "A guide",
+      "A printer",
+      "A yellow folder"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I will bring this guide on my first day.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What does Emma slip into her notebook?"
+   },
+   "say": {
+    "q": "Say this in English: I appreciate the opportunity and accept the position.",
+    "a": [
+     "I appreciate the opportunity and accept the position."
+    ]
+   }
+  }
+ ]
+}

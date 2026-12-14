@@ -1,6 +1,6 @@
 // 4 máy gác CI (23/11, docs/CI-RUNNERS.md › Máy gác main đỏ): tự revert check rẻ · kiểm lại trên main mới · không đốt runner khi main đỏ · chống dispatch trùng. Thoát 1 nếu sai.
 import assert from 'node:assert/strict'; import fs from 'node:fs'; import path from 'node:path';
-import { CHEAP, firstBad, statusOf, recheckVerdict, TOLERANCE, CONTEXT } from '../ci/cheap.mjs';
+import { CHEAP, firstBad, statusOf, recheckVerdict, TOLERANCE, CONTEXT, meaningful, meaningfulAhead, isBotFile } from '../ci/cheap.mjs';
 import { chain, MAX_BACK, fixForwardOnly } from '../ci/cheap-revert.mjs';
 import { revertNames, duplicate, revertable, openRevertPr } from '../ci/revert-pr.mjs';
 import { mainRed, pickRetry } from '../ci/main-red-retry.mjs';
@@ -49,6 +49,26 @@ const st = (state, main = 'abcdef01') => ({ state, description: `main@${main}: x
 ok(recheckVerdict(null, 0) === 'stale' && recheckVerdict(st('success'), null) === 'stale' && recheckVerdict(st('success'), TOLERANCE + 1) === 'stale', 'chưa đo/không biết/lệch quá nhiều → đo lại');
 ok(recheckVerdict(st('success'), 0) === 'clear' && recheckVerdict(st('success'), TOLERANCE) === 'clear', 'xanh, main đi tiếp ≤ dung sai → đạt');
 ok(recheckVerdict(st('pending'), 1) === 'wait' && recheckVerdict(st('failure'), 1) === 'fail' && recheckVerdict({ state: 'success', description: 'không có main' }, 0) === 'stale', 'pending → chờ; đỏ → chặn; thiếu main@ → đo lại');
+// A1 (06/12): commit bot (sổ sao lưu, CODEMAP, reports…) không làm kết quả merge-recheck hết hạn; commit người vẫn tính đủ, TOLERANCE giữ nguyên
+ok(TOLERANCE === 5, 'TOLERANCE không đổi');
+ok(['infra/backups/code-mirror.json', 'docs/CODEMAP.md', 'docs/codemap.json', 'reports/x.md'].every(isBotFile) && !['scripts/test/cpack-floor.json', 'docs/INDEX.md', 'web/js/app.js', 'infra/resources.json', 'docs/CODEMAP.md.bak'].some(isBotFile), 'danh sách tệp bot đúng, không nuốt tệp thật');
+ok(meaningful(['docs/CODEMAP.md', 'docs/codemap.json']) === false && meaningful(['docs/CODEMAP.md', 'web/js/app.js']) === true && meaningful([]) === true && meaningful(null) === true, 'commit chỉ đụng tệp bot → bỏ; lẫn tệp thật/không rõ → tính');
+{
+  const shas = n => Array.from({ length: n }, (_, i) => ({ sha: 'c' + i })), calls = [];
+  const mk = (n, bot, extra = {}) => ({ ahead_by: n, commits: shas(n), ...extra });
+  const getFiles = map => async sha => { calls.push(sha); return map[sha]; };
+  ok(await meaningfulAhead(null, getFiles({})) === null && await meaningfulAhead({}, getFiles({})) === null, 'không biết → null');
+  ok(await meaningfulAhead(mk(TOLERANCE), getFiles({})) === TOLERANCE && calls.length === 0, '≤ dung sai: khỏi lọc, không gọi API');
+  ok(await meaningfulAhead(mk(41), getFiles({})) === null && calls.length === 0, 'quá 40 commit: null = đo lại, không gọi API');
+  ok(await meaningfulAhead({ ahead_by: 12, commits: shas(10) }, getFiles({})) === null && calls.length === 0, 'compare cắt bớt commit → null = đo lại');
+  ok(await meaningfulAhead(mk(10, 0, { files: [{ filename: 'docs/CODEMAP.md' }, { filename: 'infra/backups/code-mirror.json' }] }), getFiles({})) === 0 && calls.length === 0, 'toàn bộ diff là tệp bot → 0, chỉ 1 lệnh compare');
+  ok(await meaningfulAhead(mk(10, 0, { files: [{ filename: 'scripts/test/cpack-floor.json' }] }), getFiles({})) !== 0, 'main chỉ đổi cpack-floor.json (size-budget đọc làm trần) → vẫn tính, không bỏ qua');
+  const map = {}; for (let i = 0; i < 10; i++) map['c' + i] = i < 7 ? ['infra/backups/code-mirror.json'] : ['web/js/app.js'];
+  ok(await meaningfulAhead(mk(10, 0, { files: [{ filename: 'web/js/app.js' }] }), getFiles(map)) === 3, '10 commit, 7 bot → chỉ 3 commit người');
+  ok(await meaningfulAhead(mk(6, 0, { files: [{ filename: 'web/js/app.js' }] }), async () => { throw new Error('x'); }) === 6, 'lỗi đọc tệp → tính là có ý nghĩa (an toàn)');
+  ok(recheckVerdict(st('success'), await meaningfulAhead(mk(30, 0, { files: [{ filename: 'web/js/app.js' }] }), getFiles(Object.fromEntries(shas(30).map(c => [c.sha, ['infra/backups/code-mirror.json']])))), TOLERANCE) === 'clear', '30 commit bot → vẫn "clear"');
+  ok(recheckVerdict(st('success'), await meaningfulAhead(mk(30, 0, { files: [{ filename: 'web/js/app.js' }] }), getFiles(Object.fromEntries(shas(30).map(c => [c.sha, ['web/js/app.js']])))), TOLERANCE) === 'stale', '30 commit người → vẫn "stale"');
+}
 ok(statusOf([{ id: 'size-budget', ok: false }, { id: 'fmt', ok: true }], 'abcdef0123').state === 'failure' && /size-budget/.test(statusOf([{ id: 'size-budget', ok: false }], 'abcdef0123').description) && statusOf([{ id: 'fmt', ok: true }], 'abcdef0123').state === 'success' && CONTEXT === 'merge-recheck', 'status ghép kết quả');
 { const g = fs.readFileSync('scripts/ci/required-gate.mjs', 'utf8'), w = fs.readFileSync('.github/workflows/merge-recheck.yml', 'utf8');
   ok(/recheck: async sha/.test(g) && /withRecheck/.test(g) && /RECHECK_CONTEXT\) continue/.test(g), 'required-gate gọi merge-recheck và không đếm status của nó như check PR');

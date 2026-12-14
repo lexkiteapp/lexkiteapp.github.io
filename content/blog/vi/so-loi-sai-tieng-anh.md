@@ -16,7 +16,7 @@ status: ready
 ---
 Làm xong một đề Reading, bạn dò đáp án, thấy sai 12 câu, thở dài, rồi... mở đề tiếp theo. Đây là thói quen phổ biến nhất và cũng lãng phí nhất của người tự học. Mười hai câu sai ấy chứa thông tin quý hơn bất kỳ mẹo làm bài nào: chúng chỉ ra chính xác chỗ bạn hổng. Một cuốn sổ lỗi sai là công cụ đơn giản để không bỏ phí thông tin đó.
 
-Bài viết này hướng dẫn cách ghi lỗi sao cho có ích, cách phân loại để thấy được quy luật, và cách ôn lại để lỗi không lặp lần thứ ba.
+Bài viết này hướng dẫn cách ghi lỗi sao cho có ích, cách phân loại để thấy được quy luật, và cách ôn lại để lỗi không lặp lần thứ ba. Nếu sổ lỗi của anh/chị hay có động từ chia sai, hãy đọc bài [sự hòa hợp chủ ngữ - động từ](/vi/blog/su-hoa-hop-chu-ngu-dong-tu/) để nhận ra quy luật.
 
 ## Vì sao làm nhiều đề mà điểm vẫn đứng yên
 

@@ -188,7 +188,7 @@
     if (arg === 'practice') { S.sheet = null; try { await w(App.need('irvdrill')); } catch (e) { return err(view); } return Irv.drill(view, D, query); }
     if (!S.init) { S.init = true; S.cef = lvOf() ? 'my' : ''; } // biết trình độ (bài xếp lớp) → mặc định mọi động từ tới cấp đó
     const r = arg ? D.map[String(arg).toLowerCase()] : null;
-    if (arg && !r) { location.replace('#/irregular'); return; }
+    if (arg && !r) { App.replaceHash('#/irregular'); return; }
     const live = view.querySelector('[data-irv="table"]');
     if (live && S.rows === D) { window.scrollTo(0, S.y || 0); } else { S.rows = D; mount(view, D); if (!r) S.pushed = false; }
     if (r) { if (!S.sheet || S.sheet !== r || $('#modal').hidden) openSheet(D, r); } else { S.pushed = false; if (S.sheet && !$('#modal').hidden) UI.closeModal(); S.sheet = null; sheetCss(false); }

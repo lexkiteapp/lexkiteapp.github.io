@@ -1,0 +1,558 @@
+{
+ "id": "city-s02-e09",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 9,
+ "level": "B1",
+ "title": "A Visitor Too Early",
+ "summary": "The client arrives one day early, and Emma must welcome her.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-c0da919c",
+  "h": 721
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Ruth": "ama",
+  "Emma": "ama",
+  "Clara": "ama",
+  "James": "carlos",
+  "Helen": "ama"
+ },
+ "chapters": [
+  {
+   "title": "An Early Arrival",
+   "sentences": [
+    {
+     "who": "Ruth",
+     "text": "Our visitor is already at reception.",
+     "img": "c1-p01-13fc4d50",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We were expecting her to arrive tomorrow.",
+     "img": "c1-p02-89da7950",
+     "h": 653
+    },
+    {
+     "who": "Ruth",
+     "text": "Reception received a change to her appointment.",
+     "img": "c1-p03-3c2dd0b1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "How can we prepare in ten minutes?",
+     "img": "c1-p04-cccf320e",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "We can welcome her while Helen finishes her call.",
+     "img": "c1-p05-1bbcb63a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Should I introduce myself first?",
+     "img": "c1-p06-d8fcb89f",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Of course, every visitor deserves a warm welcome.",
+     "img": "c1-p07-a51c82c3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Hello, did you have an appointment with Helen?",
+     "img": "c1-p08-dc2ee0fd",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "Yes, I didn't expect to arrive quite so early.",
+     "img": "c1-p09-b7b5a2b0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My colleague is finishing a call upstairs.",
+     "img": "c1-p10-3132295a",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "I hope my arrival won't cause a delay.",
+     "img": "c1-p11-1cc18b70",
+     "h": 664
+    },
+    {
+     "who": "Ruth",
+     "text": "We can accommodate you, but our meeting room is occupied.",
+     "img": "c1-p12-f1eecc44",
+     "h": 663
+    }
+   ],
+   "words": [
+    "visitor",
+    "reception",
+    "arrive",
+    "appointment",
+    "prepare",
+    "welcome",
+    "introduce",
+    "expect",
+    "colleague",
+    "delay",
+    "accommodate"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the visitor?",
+     "options": [
+      "Reception",
+      "Airport",
+      "Home"
+     ],
+     "answer": 0,
+     "explain": "Ruth says, \"Our visitor is already at reception.\""
+    },
+    {
+     "q": "When was she expected?",
+     "options": [
+      "Yesterday",
+      "Tomorrow",
+      "Next week"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"We were expecting her to arrive tomorrow.\""
+    },
+    {
+     "q": "Why is the meeting room unavailable?",
+     "options": [
+      "It is cold",
+      "It is locked",
+      "It is occupied"
+     ],
+     "answer": 2,
+     "explain": "Ruth says, \"We can accommodate you, but our meeting room is occupied.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the occupied meeting room."
+   },
+   "say": {
+    "q": "Greet a visitor with an appointment.",
+    "a": [
+     "Welcome! Do you have an appointment?",
+     "Hello, are you here to see Helen?"
+    ]
+   }
+  },
+  {
+   "title": "The Office Tour",
+   "sentences": [
+    {
+     "who": "Ruth",
+     "text": "Would you mind taking a short tour instead?",
+     "img": "c2-p01-40e61e07",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "A tour sounds much better than waiting alone.",
+     "img": "c2-p02-4b285a67",
+     "h": 669
+    },
+    {
+     "who": "Emma",
+     "text": "Let me introduce my colleague, James.",
+     "img": "c2-p03-d3decf7b",
+     "h": 683
+    },
+    {
+     "who": "James",
+     "text": "Welcome to our little design office.",
+     "img": "c2-p04-cc9227ed",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "Do you expect many guests here today?",
+     "img": "c2-p05-a6b60dad",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Only one visitor, unless Leo counts his rubber ducks.",
+     "img": "c2-p06-885af384",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We usually prepare a small kit for new starters.",
+     "img": "c2-p07-bd1bc569",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "That looks familiar; may I see the folder?",
+     "img": "c2-p08-3de481f3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can arrange a closer look after the tour.",
+     "img": "c2-p09-468d1cf1",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "There's no need to delay the next stop.",
+     "img": "c2-p10-da38ead4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can accommodate everyone around this small table.",
+     "img": "c2-p11-9d3a1894",
+     "h": 657
+    },
+    {
+     "who": "Clara",
+     "text": "Wait, that golden star is on my old training kit!",
+     "img": "c2-p12-f2dc58dd",
+     "h": 703
+    }
+   ],
+   "words": [
+    "tour",
+    "colleague",
+    "introduce",
+    "welcome",
+    "expect",
+    "visitor",
+    "prepare",
+    "delay",
+    "accommodate"
+   ],
+   "quiz": [
+    {
+     "q": "What does Ruth offer?",
+     "options": [
+      "A taxi",
+      "A tour",
+      "A sandwich"
+     ],
+     "answer": 1,
+     "explain": "Ruth says, \"Would you mind taking a short tour instead?\""
+    },
+    {
+     "q": "What is on the shelf?",
+     "options": [
+      "Three cups",
+      "Three clocks",
+      "Three ducks"
+     ],
+     "answer": 2,
+     "explain": "James jokes about Leo's rubber ducks, and there are three ducks on the shelf."
+    },
+    {
+     "q": "What does Clara recognise?",
+     "options": [
+      "The golden star",
+      "A phone",
+      "A chair"
+     ],
+     "answer": 0,
+     "explain": "Clara says, \"Wait, that golden star is on my old training kit!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the golden star on the folder."
+   },
+   "say": {
+    "q": "Offer a short office tour.",
+    "a": [
+     "Would you mind taking a short tour?",
+     "Would you like a tour of our office?"
+    ]
+   }
+  },
+  {
+   "title": "A Familiar Star",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Did you expect to see that design here?",
+     "img": "c3-p01-6dafe5e9",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "My colleague used an early version last year.",
+     "img": "c3-p02-0ed99616",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you introduce me to that colleague sometime?",
+     "img": "c3-p03-ab5d6164",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "Certainly, but first let's compare these two designs.",
+     "img": "c3-p04-8602ce66",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The old version has a duck but no star.",
+     "img": "c3-p05-d2f22f5e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We added the star to help people find the kit.",
+     "img": "c3-p06-84257fcd",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "Although I like the colour, the cards look difficult to use.",
+     "img": "c3-p07-9cbaf70d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can prepare larger cards before the demonstration.",
+     "img": "c3-p08-0b1bd87f",
+     "h": 626
+    },
+    {
+     "who": "James",
+     "text": "The speaker and microphone are ready for the rehearsal.",
+     "img": "c3-p09-0b03f4fb",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "A good connection won't help if nobody understands the cards.",
+     "img": "c3-p10-3ff9b2ad",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'll ask Helen whether we can accommodate that change.",
+     "img": "c3-p11-e40c2ded",
+     "h": 667
+    },
+    {
+     "who": "Helen",
+     "text": "Actually, I'd like you to lead the rehearsal, Emma.",
+     "img": "c3-p12-dc4efecb",
+     "h": 810
+    }
+   ],
+   "words": [
+    "expect",
+    "colleague",
+    "introduce",
+    "prepare",
+    "accommodate"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the old card?",
+     "options": [
+      "A clock",
+      "A star",
+      "A duck"
+     ],
+     "answer": 2,
+     "explain": "James says, \"The old version has a duck but no star.\""
+    },
+    {
+     "q": "What is difficult to use?",
+     "options": [
+      "The cards",
+      "The door",
+      "The phone"
+     ],
+     "answer": 0,
+     "explain": "Clara says, \"Although I like the colour, the cards look difficult to use.\""
+    },
+    {
+     "q": "Who will lead the rehearsal?",
+     "options": [
+      "Ruth",
+      "Emma",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"Actually, I'd like you to lead the rehearsal, Emma.\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "Find the duck on the old card."
+   },
+   "say": {
+    "q": "Ask permission to change the cards.",
+    "a": [
+     "May I change the cards?",
+     "Could we use larger cards?"
+    ]
+   }
+  },
+  {
+   "title": "Emma Takes the Lead",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "But I only started working here this week.",
+     "img": "c4-p01-f6ad8ee6",
+     "h": 655
+    },
+    {
+     "who": "Helen",
+     "text": "You understand what a new visitor needs to feel welcome.",
+     "img": "c4-p02-9513cd0e",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Your next appointment is in the training room.",
+     "img": "c4-p03-3c80d737",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "I can stay longer if there's another delay.",
+     "img": "c4-p04-f59ea955",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Would you mind if I tried the larger cards?",
+     "img": "c4-p05-16a34f6d",
+     "h": 665
+    },
+    {
+     "who": "Helen",
+     "text": "Please prepare them with James before we arrive.",
+     "img": "c4-p06-4b3961e5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should test the microphone and speaker again.",
+     "img": "c4-p07-99aadd46",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'll check the connection while you move the chairs.",
+     "img": "c4-p08-42d35abd",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Reception will call when everyone is ready.",
+     "img": "c4-p09-012ed869",
+     "h": 621
+    },
+    {
+     "who": "Emma",
+     "text": "We can accommodate the whole group in this room.",
+     "img": "c4-p10-a56218bb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The screen was working when I checked it earlier.",
+     "img": "c4-p11-611c10f6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Then why is the screen completely black now?",
+     "img": "c4-p12-7fd14580",
+     "h": 810
+    }
+   ],
+   "words": [
+    "visitor",
+    "welcome",
+    "appointment",
+    "delay",
+    "prepare",
+    "arrive",
+    "reception",
+    "accommodate"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma want to try?",
+     "options": [
+      "Larger cards",
+      "A new phone",
+      "A new desk"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Would you mind if I tried the larger cards?\""
+    },
+    {
+     "q": "What does James move?",
+     "options": [
+      "A printer",
+      "A chair",
+      "A shelf"
+     ],
+     "answer": 1,
+     "explain": "James moves a chair while Emma checks the connection."
+    },
+    {
+     "q": "What is wrong at the end?",
+     "options": [
+      "The door is locked",
+      "The cards are missing",
+      "The screen is black"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Then why is the screen completely black now?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the black screen."
+   },
+   "say": {
+    "q": "Explain a technical problem.",
+    "a": [
+     "The screen is completely black.",
+     "The screen is not working."
+    ]
+   }
+  }
+ ]
+}

@@ -109,7 +109,7 @@ public final class Lexis: @unchecked Sendable {
 
     // MARK: marking
     /// web `markSentence`: tokens split on whitespace; a token that is a word becomes a tappable `.word`, punctuation around it stays text.
-    public func mark(_ s: String, keywords: Set<String> = [], mine: (String) -> Bool = { _ in false }) -> [Piece] {
+    public func mark(_ s: String, keywords: Set<String> = [], mine: (String) -> Bool = { _ in false }, known: (String) -> Bool = { _ in false }) -> [Piece] {
         let ns = s as NSString
         var ranges: [(a: Int, b: Int, type: String, text: String)] = []
         phraseRe?.enumerateMatches(in: s, range: NSRange(location: 0, length: ns.length)) { m, _, _ in
@@ -138,7 +138,7 @@ public final class Lexis: @unchecked Sendable {
             if keywords.contains(w) { cls.append("kw") }
             if let ph { cls.append(ph.type == "link" ? "link" : "col") } else if c.link != nil { cls.append("link") }
             if c.awl != nil { cls.append("awl") }
-            if mine(w) { cls.append("mine") }
+            if mine(w) { cls.append(known(w) ? "known" : "mine") }   // web lexis.js (#3371): in the deck = mine ("Đang học"), SRS mastery 3 (interval ≥ 21 days) = known ("Đã thuộc")
             text(t.substring(with: m.range(at: 1)))
             out.append(.word(shown: shown, w: w, cls: cls.joined(separator: " "), ph: ph?.text))
             text(t.substring(with: m.range(at: 3)))
@@ -167,8 +167,8 @@ public final class Lexis: @unchecked Sendable {
         return out
     }
     /// web `markText`: paragraphs → sentences → tokens
-    public func markText(_ text: String, keywords: Set<String> = [], mine: (String) -> Bool = { _ in false }) -> [[[Piece]]] {
-        Self.paragraphs(of: text).map { p in Self.sentences(of: p).map { mark($0, keywords: keywords, mine: mine) } }
+    public func markText(_ text: String, keywords: Set<String> = [], mine: (String) -> Bool = { _ in false }, known: (String) -> Bool = { _ in false }) -> [[[Piece]]] {
+        Self.paragraphs(of: text).map { p in Self.sentences(of: p).map { mark($0, keywords: keywords, mine: mine, known: known) } }
     }
 
     /// The highlight counters of the reader: distinct words (by phrase when the token has one) per class; `link` counts link + col.

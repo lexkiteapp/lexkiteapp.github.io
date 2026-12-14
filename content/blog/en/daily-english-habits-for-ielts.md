@@ -17,7 +17,7 @@ qualityScore: 94
 ---
 The number one predictor of IELTS test success is not your initial baseline English, your IQ, or the price of your preparation course. It is whether you can establish sustainable daily English habits for IELTS that survive a demanding work schedule, family obligations, and fluctuating motivation.
 
-Most ambitious candidates design heroic study plans that collapse within two weeks. They promise themselves they will study for three hours every evening after a ten-hour workday. By Wednesday, mental exhaustion takes over, they miss a session, feel guilty, skip the weekend, and abandon their study rhythm altogether.
+Most ambitious candidates design heroic study plans that collapse within two weeks. They promise themselves they will study for three hours every evening after a ten-hour workday. By Wednesday, mental exhaustion takes over, they miss a session, feel guilty, skip the weekend, and abandon their study rhythm altogether. Small daily sessions add up, and our guide to [how long it takes to learn English](/en/blog/how-long-does-it-take-to-learn-english/) shows how many hours each level needs.
 
 Building high-performance language skills does not require heroic willpower; it requires behavioral architecture. Drawing on the principles of atomic habit formation and cognitive load management, this guide details four behavioral anchors, explains how to engineer a frictionless learning environment, and provides a sustainable 25-minute daily study blueprint.
 

@@ -8,6 +8,7 @@
 "Cẩn thận dấu (é, è, ç…): {a}":"Aksan işaretlerine dikkat (é, è, ç…): {a}",
 "Không tải được bài. Kiểm tra mạng rồi thử lại.":"Ders yüklenemedi. Bağlantını kontrol edip tekrar dene.",
 "Kiểm tra trình độ {lang}":"{lang} seviye testi",
+"Luyện tiếng Hàn":"Korece alıştırma",
 "Trình độ {lang} ước tính: {cefr}":"Tahmini {lang} seviyesi: {cefr}",
 "{n} câu điền từ từ A1 đến B2. Lexkite xếp bạn vào đúng cấp rồi mở lộ trình {lang} từ cấp đó.":"A1’den B2’ye {n} boşluk doldurma sorusu. Lexkite seni doğru seviyeye yerleştirir ve {lang} yolunu oradan açar.",
 "Điền từ còn thiếu":"Eksik kelimeyi doldur",

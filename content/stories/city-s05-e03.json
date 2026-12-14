@@ -1,0 +1,553 @@
+{
+ "id": "city-s05-e03",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 3,
+ "level": "A1",
+ "title": "A Room for Tonight",
+ "summary": "A booking confusion leaves the friends without a room for tonight, until a kind receptionist helps.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-436cb080",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Olivia": "ama"
+ },
+ "chapters": [
+  {
+   "title": "No Room at the Inn",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this our hotel?",
+     "img": "c1-p01-20d53424",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Yes, one night at this hotel.",
+     "img": "c1-p02-d38f4154",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I need a bed.",
+     "img": "c1-p03-c99f4c22",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our booking is on my phone.",
+     "img": "c1-p04-1d696f70",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Welcome! What is your name?",
+     "img": "c1-p05-861a728e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The booking is under my name.",
+     "img": "c1-p06-2ba5d582",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "I cannot find your booking.",
+     "img": "c1-p07-a1886dc1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we pay for a room?",
+     "img": "c1-p08-002c666d",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Every room is full tonight.",
+     "img": "c1-p09-eab7bf9e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Not even one bed?",
+     "img": "c1-p10-ccb2de77",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Where can we sleep tonight?",
+     "img": "c1-p11-1ecb3b7b",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Wait, is Carter your name?",
+     "img": "c1-p12-b6d00402",
+     "h": 810
+    }
+   ],
+   "words": [
+    "hotel",
+    "night",
+    "bed",
+    "booking",
+    "name",
+    "room",
+    "pay"
+   ],
+   "quiz": [
+    {
+     "q": "What is full?",
+     "options": [
+      "The train",
+      "The hotel",
+      "The shop"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The hotel\"."
+    },
+    {
+     "q": "What does Emma need?",
+     "options": [
+      "A bed",
+      "A map",
+      "A coat"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I need a bed.\""
+    },
+    {
+     "q": "Which name does Olivia find?",
+     "options": [
+      "Miller",
+      "Bell",
+      "Carter"
+     ],
+     "answer": 2,
+     "explain": "Olivia says, \"Wait, is Carter your name?\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "What color is the hotel doorway trim?"
+   },
+   "say": {
+    "q": "Ask for a room.",
+    "a": [
+     "Can we pay for a room?",
+     "Can I have a room?"
+    ]
+   }
+  },
+  {
+   "title": "A Name at Last",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Yes! Is that our room?",
+     "img": "c2-p01-71f18b88",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Your booking is here, Emma.",
+     "img": "c2-p02-7c03ca34",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can we pay now?",
+     "img": "c2-p03-bbbbd452",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "You did pay online.",
+     "img": "c2-p04-3e1e85bd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I have the key?",
+     "img": "c2-p05-5483a5ee",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Here is your key.",
+     "img": "c2-p06-ba88a871",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Which floor is our room on?",
+     "img": "c2-p07-28b20010",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The second floor, near the lift.",
+     "img": "c2-p08-e55d9b07",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is breakfast in the hotel?",
+     "img": "c2-p09-9d716f25",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, breakfast is downstairs.",
+     "img": "c2-p10-4ec174ba",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "One night and a real bed!",
+     "img": "c2-p11-0accac7e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Oh, the lift is not working.",
+     "img": "c2-p12-7765cd6e",
+     "h": 720
+    }
+   ],
+   "words": [
+    "room",
+    "booking",
+    "pay",
+    "key",
+    "floor",
+    "lift",
+    "hotel",
+    "breakfast",
+    "night",
+    "bed"
+   ],
+   "quiz": [
+    {
+     "q": "Who paid online?",
+     "options": [
+      "Olivia",
+      "Leo",
+      "James and Emma"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"James and Emma\"."
+    },
+    {
+     "q": "Which floor?",
+     "options": [
+      "Second",
+      "First",
+      "Third"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"The second floor, near the lift.\""
+    },
+    {
+     "q": "What is not working?",
+     "options": [
+      "The lamp",
+      "The lift",
+      "The key"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Oh, the lift is not working.\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What color is the key fob?"
+   },
+   "say": {
+    "q": "Ask which floor.",
+    "a": [
+     "Which floor is our room on?",
+     "Which floor is it on?"
+    ]
+   }
+  },
+  {
+   "title": "Up the Stairs",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "The stairs go to our floor.",
+     "img": "c3-p01-bbc6672e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My bag can take the lift!",
+     "img": "c3-p02-b9d99214",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "But the lift cannot take us.",
+     "img": "c3-p03-028e43af",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Here is our floor.",
+     "img": "c3-p04-455b4976",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Try the key.",
+     "img": "c3-p05-fd000086",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The key works!",
+     "img": "c3-p06-a9855f81",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look, two beds!",
+     "img": "c3-p07-d7f991a3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This bed is mine.",
+     "img": "c3-p08-49c4ab70",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We need breakfast tomorrow.",
+     "img": "c3-p09-175d3588",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I see the receipt?",
+     "img": "c3-p10-15aa97e2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That receipt is not ours.",
+     "img": "c3-p11-97cb825c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, a blue umbrella!",
+     "img": "c3-p12-a9584a2e",
+     "h": 720
+    }
+   ],
+   "words": [
+    "floor",
+    "lift",
+    "key",
+    "bed",
+    "breakfast",
+    "receipt"
+   ],
+   "quiz": [
+    {
+     "q": "How do they go up?",
+     "options": [
+      "Stairs",
+      "Bus",
+      "Lift"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The stairs go to our floor.\""
+    },
+    {
+     "q": "How many beds?",
+     "options": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Look, two beds!\""
+    },
+    {
+     "q": "What picture is on the receipt?",
+     "options": [
+      "A star",
+      "A train",
+      "An umbrella"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"An umbrella\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What picture is on the receipt?"
+   },
+   "say": {
+    "q": "Ask to see a receipt.",
+    "a": [
+     "Can I see the receipt?",
+     "May I see the receipt?"
+    ]
+   }
+  },
+  {
+   "title": "The Umbrella Receipt",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Let's take the receipt downstairs.",
+     "img": "c4-p01-8aad6484",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is this from the hotel?",
+     "img": "c4-p02-f6666913",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, it is a luggage receipt.",
+     "img": "c4-p03-ff250409",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is my name on it?",
+     "img": "c4-p04-e3ac3b2c",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "No, but look at this picture.",
+     "img": "c4-p05-43947859",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "It matches our card!",
+     "img": "c4-p06-9e2e9f42",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Take it to the lost property office.",
+     "img": "c4-p07-5c597e86",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can we go after breakfast?",
+     "img": "c4-p08-5f26a9a2",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, get some sleep first.",
+     "img": "c4-p09-307243b5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We have a room for tonight.",
+     "img": "c4-p10-175752cd",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "And a clue for tomorrow.",
+     "img": "c4-p11-0221bddc",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "But where is your wallet?",
+     "img": "c4-p12-7887a710",
+     "h": 720
+    }
+   ],
+   "words": [
+    "receipt",
+    "hotel",
+    "name",
+    "breakfast",
+    "room",
+    "property",
+    "clue"
+   ],
+   "quiz": [
+    {
+     "q": "Where should they go?",
+     "options": [
+      "Airport",
+      "Lost property office",
+      "Market"
+     ],
+     "answer": 1,
+     "explain": "Olivia says, \"Take it to the lost property office.\""
+    },
+    {
+     "q": "When will they go?",
+     "options": [
+      "Before sleep",
+      "Tonight",
+      "After breakfast"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Can we go after breakfast?\""
+    },
+    {
+     "q": "What is missing?",
+     "options": [
+      "James’s wallet",
+      "Emma’s key",
+      "Olivia’s phone"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"James’s wallet\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What two objects have matching pictures?"
+   },
+   "say": {
+    "q": "Ask about a wallet.",
+    "a": [
+     "Where is your wallet?",
+     "Is your wallet here?"
+    ]
+   }
+  }
+ ]
+}

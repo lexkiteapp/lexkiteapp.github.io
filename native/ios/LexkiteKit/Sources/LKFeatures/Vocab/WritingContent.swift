@@ -61,7 +61,10 @@ public actor WritingRemoteContent: WritingContentSource {
     public func usage() async -> UsageStore? {
         if let u = usageMemo { return u }
         var srcs: [String: String] = [:]
-        for path in ["js/usage/prep-adj.js", "js/usage/prep-verb.js", "js/usage/prep-noun.js", "js/usage/verb.js", "js/usage/adv.js", "js/usage/struct.js", "js/usage/pair.js"] {
+        // 07/12: dữ liệu Cách dùng từ dời sang cpack/usage (tên theo mã băm → cpack/manifest.json)
+        let manifest: [String: String] = await source.text("cpack/manifest.json").flatMap { try? JSONSerialization.jsonObject(with: Data($0.utf8)) as? [String: String] } ?? [:]
+        for n in ["prep-adj", "prep-verb", "prep-noun", "verb", "adv", "struct", "pair"] {
+            let path = manifest["cpack/usage/\(n).js"] ?? "cpack/usage/\(n).js"
             guard let s = await source.text(path), let u = WritingData.usageSource(s) else { continue }
             srcs[u.kind, default: ""] += u.body
         }

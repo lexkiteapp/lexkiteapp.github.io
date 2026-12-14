@@ -49,7 +49,7 @@ Một **IELTS opinion essay** chỉ hỏi bạn một điều: bạn đồng ý 
 
 ## Đề opinion essay thực sự hỏi gì?
 
-Một đề agree/disagree chứa một nhận định, thường có từ mạnh như *should*, *always*, *must* hay *only*. Hãy gạch chân nó. Việc của bạn là quyết định mình chấp nhận nhận định đó đến đâu và nói rõ ra. Nếu đề ghi *to what extent*, lập trường đồng ý một phần được phép, nhưng vẫn phải cụ thể: nói rõ chỗ nào bạn đồng ý, chỗ nào không.
+Một đề agree/disagree chứa một nhận định, thường có từ mạnh như *should*, *always*, *must* hay *only*. Hãy gạch chân nó. Việc của bạn là quyết định mình chấp nhận nhận định đó đến đâu và nói rõ ra. Nếu đề ghi *to what extent*, lập trường đồng ý một phần được phép, nhưng vẫn phải cụ thể: nói rõ chỗ nào bạn đồng ý, chỗ nào không. Mở bài cần nêu rõ lập trường đó, và bài [mở bài IELTS Writing Task 2](/vi/blog/mo-bai-ielts-writing-task-2/) có mẫu câu giúp anh/chị không chép lại đề.
 
 Opinion là một trong năm dạng Task 2 thường gặp, được mô tả trong bài [cấu trúc IELTS Writing Task 2](/vi/blog/cau-truc-ielts-writing-task-2/). Điểm khác chính so với dạng thảo luận (discussion) là bạn không cần dành chỗ ngang nhau cho cả hai phía; bạn cần bảo vệ phía của mình.
 

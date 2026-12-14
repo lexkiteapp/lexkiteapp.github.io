@@ -4680,6 +4680,678 @@
       }
     },
     {
+      "name": "game: camBest (Cambridge best %) per test = max, keys from both sides",
+      "local": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 4,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camBest": {
+            "a2-t1": 71,
+            "b1-t1": 40
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 3,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camBest": {
+            "a2-t1": 85,
+            "c1-t2": 55
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 4,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camBest": {
+            "a2-t1": 85,
+            "b1-t1": 40,
+            "c1-t2": 55
+          },
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "game: camProg per-cell last-write-wins (newer t), disjoint cells + tests union",
+      "local": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 2,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "a2-t1:rw": {
+              "r:q1": {
+                "v": "B",
+                "t": 1772349120000
+              },
+              "g:q2": {
+                "v": "cat",
+                "t": 1772357760000
+              }
+            }
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 2,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "a2-t1:rw": {
+              "r:q1": {
+                "v": "C",
+                "t": 1772357760000
+              },
+              "w:p1": {
+                "v": "My text",
+                "t": 1772362080000
+              }
+            },
+            "a2-t1:listening": {
+              "r:q9": {
+                "v": "A",
+                "t": 1772340480000
+              }
+            }
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 2,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "a2-t1:rw": {
+              "r:q1": {
+                "v": "C",
+                "t": 1772357760000
+              },
+              "w:p1": {
+                "v": "My text",
+                "t": 1772362080000
+              },
+              "g:q2": {
+                "v": "cat",
+                "t": 1772357760000
+              }
+            },
+            "a2-t1:listening": {
+              "r:q9": {
+                "v": "A",
+                "t": 1772340480000
+              }
+            }
+          },
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "game: camProg tie on t → larger stable string wins (commutative)",
+      "local": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 1,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "b1-t1:rw": {
+              "r:q1": {
+                "v": "A",
+                "t": 1772323200000
+              }
+            }
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 1,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "b1-t1:rw": {
+              "r:q1": {
+                "v": "B",
+                "t": 1772323200000
+              }
+            }
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 1,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "b1-t1:rw": {
+              "r:q1": {
+                "v": "B",
+                "t": 1772323200000
+              }
+            }
+          },
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "game: camProg submit marker \"~\" drops every cell not newer than it, on both sides",
+      "local": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 5,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camBest": {
+            "a2-t1": 90
+          },
+          "camProg": {
+            "a2-t1:rw": {
+              "~": {
+                "t": 1772349120000
+              }
+            }
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 5,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "a2-t1:rw": {
+              "r:q1": {
+                "v": "A",
+                "t": 1772331840000
+              },
+              "r:q2": {
+                "v": "B",
+                "t": 1772357760000
+              }
+            }
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 5,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "a2-t1:rw": {
+              "~": {
+                "t": 1772349120000
+              },
+              "r:q2": {
+                "v": "B",
+                "t": 1772357760000
+              }
+            }
+          },
+          "camBest": {
+            "a2-t1": 90
+          },
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "game: camProg only one side / empty test omitted",
+      "local": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 1,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 1,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "c1-t1:rw": {
+              "r:q1": {
+                "v": "D",
+                "t": 1772357760000
+              }
+            },
+            "c1-t2:rw": {}
+          }
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {},
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 1,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "camProg": {
+            "c1-t1:rw": {
+              "r:q1": {
+                "v": "D",
+                "t": 1772357760000
+              }
+            }
+          },
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
       "name": "unicode words + target-language cards",
       "local": {
         "cards": {

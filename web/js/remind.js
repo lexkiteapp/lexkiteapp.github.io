@@ -357,9 +357,28 @@
     if (NATIVE) { const LN = g.Capacitor.Plugins.LocalNotifications; if (!LN) return false; const p = await LN.checkPermissions().catch(() => ({})); return p.display === 'prompt' || p.display === 'prompt-with-rationale'; }
     return 'Notification' in g && Notification.permission === 'default';
   };
+  // D2 (docs/plans/dispatch-queue.md): nhóm thử "kết bài có lý do quay lại" – lk.d2b ∈ [0,100): [0,p) = on, [50,50+p) = đối chứng (p = cfg d2_pct, mặc định 50 = chia đôi);
+  // cfg d2='0' tắt khẩn · '1' bật cho mọi người (không đo) · lk.d2 / ?d2=0|1 ép tay (test). Nhóm on xin quyền NGAY trên màn kết bài (cpack/d2), nhóm đối chứng giữ hộp hỏi cũ. Sự kiện: ask_*:a<n>o (on) / a<n>c (đối chứng).
+  const d2Cfg = () => ((ls.get('lk.cfg', {}) || {}).v) || {};
+  const d2Arm = () => { try { if (OFF) return ''; const c = d2Cfg(), p = c.d2_pct == null ? 50 : +c.d2_pct; if (c.d2 === '0' || c.d2 === '1' || !(p > 0 && p <= 50)) return ''; let b = raw('lk.d2b'); if (b == null || isNaN(+b) || +b < 0 || +b > 99) { b = String(Math.floor(Math.random() * 100)); localStorage.setItem('lk.d2b', b); } return +b < p ? 'on' : +b >= 50 && +b < 50 + p ? 'off' : ''; } catch (e) { return ''; } };
+  const d2On = () => { try { const q = /[?&]d2=([01])\b/.exec(location.search + location.hash); if (q) localStorage.setItem('lk.d2', q[1]); const f = raw('lk.d2'); if (f === '1' || f === '0') return f === '1'; const c = d2Cfg(); return OFF || c.d2 === '0' ? false : c.d2 === '1' || d2Arm() === 'on'; } catch (e) { return false; } };
+  App.d2Arm = d2Arm; App.d2On = d2On;
+  // Cấp quyền sau khi người học bấm "Có" (hộp hỏi cũ + khối "Ngày mai" của cpack/d2 dùng chung): true = đã cấp
+  const grant = async (n, tag) => {
+    ls.set('lk.reask', { n, at: Date.now(), no: 0 }); ev('ask_yes', tag);
+    if (NATIVE) { g.VBNative.scheduleReminder({ ask: true }); return true; }
+    permNote('default'); const r = await Notification.requestPermission(); permNote(r);
+    if (r !== 'granted') return false;
+    ev('optin', 'web'); syncMeta(build(Date.now(), false, true)).catch(() => {});
+    subscribe().catch(() => {});
+    UI.toast('⏰ ' + tr('Đã bật nhắc học'));
+    return true;
+  };
+  // Điểm xin quyền trên màn kết bài (nhóm on): cùng sổ lk.reask / luật askDue (≥ 7 ngày + ≥ 3 ngày học mới sau lần "Để sau", tối đa 2 lần đời) như hộp hỏi
+  const d2Ask = async () => { if (!(await canAsk())) return null; const n = askRec().n + 1, tag = 'a' + n + 'o'; ls.set('lk.reask', { n, at: Date.now(), no: 1 }); ev('ask_show', tag); return { yes: () => grant(n, tag), no: () => ev('ask_no', tag) }; };
   async function softAsk() {
     if (!(await canAsk()) || !document.getElementById('modal') || !document.getElementById('modal').hidden) return;
-    const rec = askRec(), n = rec.n + 1, tag = 'a' + n; ls.set('lk.reask', { n, at: Date.now(), no: 1 });
+    const rec = askRec(), n = rec.n + 1, tag = 'a' + n + (d2Arm() === 'off' ? 'c' : ''); ls.set('lk.reask', { n, at: Date.now(), no: 1 });
     await nextLoad();
     const pv = build(Date.now(), false, true).find(x => x.d >= 1) || { ...generic(tr).gen }; // xem trước: đúng lời nhắc sẽ nhận (đã dịch, cá nhân hóa)
     const who = n % 2 ? 'ama' : 'carlos', teach = g.Chars && Chars.slot ? Chars.slot(who, { pose: 'encourage', size: 'm', alt: '', cls: 'ra-teach' }) : ''; // đứng sau bệ (teacher-slot.js), không ảnh nửa người đặt trần
@@ -375,13 +394,7 @@
     let ans = false;
     box.querySelector('#raN').addEventListener('click', () => { ans = true; ev('ask_no', tag); });
     box.querySelector('#raY').onclick = async () => {
-      ans = true; ls.set('lk.reask', { n, at: Date.now(), no: 0 }); UI.closeModal(); ev('ask_yes', tag);
-      if (NATIVE) return g.VBNative.scheduleReminder({ ask: true });
-      permNote('default'); const r = await Notification.requestPermission(); permNote(r);
-      if (r !== 'granted') return;
-      ev('optin', 'web'); syncMeta(build(Date.now(), false, true)).catch(() => {});
-      subscribe().catch(() => {});
-      UI.toast('⏰ ' + tr('Đã bật nhắc học'));
+      ans = true; UI.closeModal(); await grant(n, tag);
     };
     // Đóng bằng X/Esc/nền = "để sau" (đếm ask_no để tỉ lệ đồng ý không bị thổi phồng)
     const mo = new MutationObserver(() => { if (document.getElementById('modal').hidden) { mo.disconnect(); if (!ans) ev('ask_no', tag); } });
@@ -397,7 +410,10 @@
   };
   const fwBack = () => { const d = ls.get('lk.fw', ''); if (OFF || !/^\d{4}-\d\d-\d\d$/.test(d)) return; const n = Math.round((dayN(todayKey()) - dayN(d)) / DAY); for (const k of [1, 7]) if (n === k && !ls.get('lk.fw' + k, 0)) { ls.set('lk.fw' + k, 1); hab('fw_d' + k); } };
   let doneOnce = false, mo = null;
-  const lessonDone = () => { if (doneOnce) return; doneOnce = true; if (mo) mo.disconnect(); firstWin(); setTimeout(() => softAsk().catch(() => {}), 1800); };
+  let d2Busy = false;
+  const lessonDone = () => { if (doneOnce) return; doneOnce = true; if (mo) mo.disconnect(); firstWin(); setTimeout(() => { if (!d2Busy) softAsk().catch(() => {}); }, 1800); };
+  // D2: nhóm on – khối "Hôm nay bạn đã / Ngày mai" + xin quyền trên màn kết bài (mỗi bài); không dựng được → hộp hỏi cũ (cùng luật askDue)
+  addEventListener('lexkite:lesson-done', () => { if (!d2On()) return; d2Busy = true; App.need('d2').then(() => g.D2 && g.D2.mount({ ask: d2Ask })).catch(() => false).then(ok => { d2Busy = false; if (!ok) softAsk().catch(() => {}); }); });
   for (const e of ['practice-done', 'test-done', 'lesson-done']) addEventListener('lexkite:' + e, lessonDone); // lesson-done: lesson engine (lesson/ui.js)
   mo = new MutationObserver(() => { if (!doneOnce && document.querySelector('.rev-done') && ((state.stats.days || {})[todayKey()] || 0) > 0) lessonDone(); }); mo.observe(App.view || document.body, { childList: true });
 

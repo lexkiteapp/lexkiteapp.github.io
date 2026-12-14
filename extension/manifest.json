@@ -50,7 +50,8 @@
   "web_accessible_resources": [
     {
       "resources": [
-        "icons/*"
+        "icons/*",
+        "ui/fonts/*"
       ],
       "matches": [
         "http://*/*",

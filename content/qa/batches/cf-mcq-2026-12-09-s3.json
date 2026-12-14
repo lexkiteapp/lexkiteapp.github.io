@@ -1,0 +1,14 @@
+{
+ "id": "cf-mcq-2026-12-09-s3",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 7,
+ "checked": [
+  {
+   "id": "reference-substitution#0",
+   "ok": true,
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "accepted"
+}

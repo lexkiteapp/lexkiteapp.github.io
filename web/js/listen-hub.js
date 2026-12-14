@@ -27,7 +27,7 @@
         spk: Object.values(p.speakers || {}).map(s => ({ flag: ACC[s.accent] || '', name: s.name })),
         pL: t('Luyện tập'), onceL: t('Nghe 1 lần'), dictL: t('Chép chính tả'), href: '#/listen/' + p.id, dict: '#/dictation/' + p.id,
       })),
-      coachName: 'Ama', teacher, coachT: voice ? t('Giọng đọc') : t('Chép chính tả'), coach: voice ? voice.replace(/^🎧\s*/, '') : tips[4],
+      coachName: self.Chars ? Chars.name('ama', 1) : '', teacher, coachT: voice ? t('Giọng đọc') : t('Chép chính tả'), coach: voice ? voice.replace(/^🎧\s*/, '') : tips[4],
       tipsT: t('Mẹo làm bài Listening'), tips,
     }, null);
     document.body.classList.remove('st', 'v2on'); // khung chung inner (như #/pron): giữ thanh trên (Back), thanh 5 tab và lề #view chung

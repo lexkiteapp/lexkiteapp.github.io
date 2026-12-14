@@ -79,4 +79,13 @@
 "Một phút ôn là giữ được rồi.": "One minute of review keeps it going.",
 "Còn kịp ôn nhanh hôm nay nhé?": "Still time for a quick review today?",
 "Chỉ vài thẻ thôi – nhẹ nhàng nhé.": "Just a few cards – nice and easy.",
+"Hôm nay bạn đã làm được": "What you did today",
+"Từ mới đã học: {n}": "New words learned: {n}",
+"Hoàn thành một bài học": "Lesson completed",
+"Trả lời đúng: {a}%": "Correct answers: {a}%",
+"Thời gian học: {m}": "Study time: {m}",
+"Ngày mai": "Tomorrow",
+"Bạn sẽ gặp các từ:": "Words you'll meet:",
+"Nhắc bạn quay lại vào ngày mai?": "Remind you to come back tomorrow?",
+"Tối đa 1 lần mỗi ngày, tắt bất cứ lúc nào.": "At most once a day. Turn it off any time.",
 }); })(typeof self !== 'undefined' ? self : this);

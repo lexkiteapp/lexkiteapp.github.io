@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"Chamada de prática",
 "Các hoạt động của ngày":"Atividades de hoje",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"Perguntas no estilo da prova com explicação na hora",
-"Cô Ama":"Profa. Ama",
 "Dùng từ trong câu":"Use as palavras em frases",
 "Dùng từ vừa học trong tình huống thật":"Use as palavras novas numa situação real",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"Primeiro o fácil, depois o difícil: reconhecer → combinar → ouvir → usar numa frase → falar.",

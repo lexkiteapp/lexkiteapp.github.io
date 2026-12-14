@@ -1,4 +1,4 @@
-/* 👩‍🏫 Nhân vật Lexkite – NGUỒN DUY NHẤT (chủ 28/10): đúng 2 giáo viên 2D, Ama (cô) + Carlos (thầy). Mọi ảnh/clip giáo viên trên mọi màn PHẢI lấy qua Chars.*
+/* 👩‍🏫 Nhân vật Lexkite – NGUỒN DUY NHẤT (chủ 28/10): hai vai ama (cô) + carlos (thầy). Bản ĐANG DÙNG = ảnh Emma/James (cpack/teacher/photo.js bọc Chars.*); bộ 2D ở đây là dự phòng khi tphoto='0'. Mọi ảnh/clip giáo viên trên mọi màn PHẢI lấy qua Chars.*
  * Dữ liệu đầy đủ (nguồn clip, khung, sha256): web/teach/characters.json · dựng: scripts/teach/build.py (CI) · cổng: scripts/test/characters-gate.mjs. */
 (function (g) {
   const NAME = { ama: 'Ama', carlos: 'Carlos' }, POSES = ['talk', 'listen', 'explain', 'happy', 'encourage', 'thinking', 'laugh', 'wave', 'cheer', 'concern', 'surprise', 'point', 'empathy'];
@@ -25,4 +25,5 @@
       return `<img class="${o.cls || 'chr'}" src="${src}"${k === 'still' ? '' : ` srcset="${src} 1x, ${f(w, k + '-2x.webp')} 2x"`} alt="${o.alt == null ? NAME[id(w)] : o.alt}" width="${sz}" height="${sq ? sz : Math.round(sz * 0.87)}" decoding="async"${o.lazy ? ' loading="lazy"' : ''}>`;
     },
   });
+  if (g.TPhoto) g.TPhoto.hook(); // nạp lại → giữ ảnh Emma/James (cpack/teacher/photo.js)
 })(self);

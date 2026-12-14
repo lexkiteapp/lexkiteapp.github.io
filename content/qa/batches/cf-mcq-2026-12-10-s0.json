@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-10-s0",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 6,
+ "checked": [
+  {
+   "id": "as-if-unreal-past#2",
+   "ok": false,
+   "note": "q1: bad distractors: all are plausible · q2: ok",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}

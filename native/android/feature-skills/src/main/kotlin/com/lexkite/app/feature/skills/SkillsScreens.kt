@@ -351,7 +351,7 @@ fun ReadingListScreen(ui: ReadingUi, a: ReadingActions) {
 
 // ---------------------------------------------------------------- #/read/<id>
 data class ReaderUi(
-    val r: com.lexkite.app.core.skills.Reading, val summary: String, val passage: Reader.Passage, val on: Set<String> = Reader.HL.toSet(), val active: String? = null, val popup: PopupUi? = null, val picks: Map<Int, String> = emptyMap(),
+    val r: com.lexkite.app.core.skills.Reading, val summary: String, val passage: Reader.Passage, val on: Set<String> = Reader.HL.filter { it != "new" }.toSet(), val active: String? = null, val popup: PopupUi? = null, val picks: Map<Int, String> = emptyMap(),
     val graded: Reader.Graded? = null, val reading: Int = -1, val saved: Boolean = false, val confirm: Boolean = false, val playing: Boolean = false,
 )
 class ReaderActions(
@@ -367,14 +367,14 @@ fun ReaderScreen(ui: ReaderUi, a: ReaderActions) {
         Body(r.title, style = LKType.headlineMd); Muted(ui.summary)
         Muted(t(L10nKey.skillReadToSang))
         val painted = Reader.painted(ui.passage, ui.on)
-        Flow { for ((k, key) in listOf("kw" to L10nKey.skillReadTuKhoa, "awl" to L10nKey.skillReadHocThuatAwl, "link" to L10nKey.skillReadTuNoiCum, "mine" to L10nKey.skillReadTuCuaToi)) if (Reader.available(ui.passage, k)) Chip(t(key) + " ${painted[k] ?: 0}", k in ui.on, { a.toggle(k) }) }
+        Flow { for ((k, key) in listOf("kw" to L10nKey.skillReadTuKhoa, "awl" to L10nKey.skillReadHocThuatAwl, "link" to L10nKey.skillReadTuNoiCum, "mine" to L10nKey.pathLearning, "known" to L10nKey.vocabMastered, "new" to L10nKey.revNewWords)) if (Reader.available(ui.passage, k)) Chip(t(key) + " ${painted[k] ?: 0}", k in ui.on, { a.toggle(k) }) }
         LKCard(fill = c.surfaceContainerHighest) {
             for ((pi, para) in ui.passage.paras.withIndex()) EnLtr {
                 TokenText(para.mapIndexed { si, s -> TokSent(s, ui.passage.sentenceText(s).replace(Regex("\\s+"), " ").trim(), hot = ui.passage.paras.take(pi).sumOf { it.size } + si == ui.reading) },
                     LKType.bodyLg.toCompose().copy(color = c.onSurface),
                     { tk -> val lay = Reader.layerOf(tk, ui.on) // one style per word, same rule as the web
                         androidx.compose.ui.text.SpanStyle(color = if (lay == "awl") c.secondary else c.onSurface,
-                            background = when { ui.active == tk.w -> c.secondaryContainer; lay == "kw" -> c.tertiaryContainer.copy(alpha = 0.55f); lay == "mine" -> c.surfaceContainerHighest; lay != null -> c.tertiaryContainer.copy(alpha = 0.25f); else -> androidx.compose.ui.graphics.Color.Unspecified },
+                            background = when { ui.active == tk.w -> c.secondaryContainer; lay == "kw" -> c.tertiaryContainer.copy(alpha = 0.55f); lay == "known" -> c.success.copy(alpha = 0.25f); lay == "mine" -> c.surfaceContainerHighest; lay == "new" -> c.star.copy(alpha = 0.25f); lay != null -> c.tertiaryContainer.copy(alpha = 0.25f); else -> androidx.compose.ui.graphics.Color.Unspecified },
                             textDecoration = if (lay == "link") androidx.compose.ui.text.style.TextDecoration.Underline else null) },
                     c.secondaryContainer, { tk, snt -> a.word(tk.w, snt) }) }
             Muted(t(L10nKey.skillReadChamVaoTuDe))

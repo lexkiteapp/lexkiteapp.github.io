@@ -412,19 +412,19 @@
    "gl": {
     "vi": "luận văn; bài nghiên cứu",
     "en": "thesis; academic paper",
-    "es": "tesis",
-    "pt": "tese",
-    "fr": "thèse",
+    "es": "artículo académico",
+    "pt": "artigo acadêmico",
+    "fr": "article scientifique",
     "de": "wissenschaftliche Arbeit",
-    "id": "tesis",
-    "th": "วิทยานิพนธ์",
+    "id": "makalah ilmiah",
+    "th": "บทความวิชาการ",
     "zh": "论文",
     "ja": "論文",
     "ko": "논문",
-    "hi": "प्रबंध",
-    "ar": "رسالة علمية",
-    "ru": "диссертация",
-    "tr": "tez"
+    "hi": "शोध-पत्र",
+    "ar": "بحث علمي",
+    "ru": "научная статья",
+    "tr": "makale"
    },
    "ex": {
     "ko": "그는 새로운 논문을 발표했어요.",
@@ -466,7 +466,7 @@
     "ko": "물체",
     "hi": "वस्तु",
     "ar": "جسم",
-    "ru": "объект",
+    "ru": "предмет",
     "tr": "nesne"
    },
    "ex": {
@@ -502,12 +502,12 @@
     "pt": "perspectiva",
     "fr": "perspective",
     "de": "Aussicht",
-    "id": "pandangan",
-    "th": "มุมมอง",
+    "id": "prospek",
+    "th": "แนวโน้ม",
     "zh": "展望",
     "ja": "展望",
     "ko": "전망",
-    "hi": "दृष्टिकोण",
+    "hi": "संभावना",
     "ar": "آفاق",
     "ru": "перспектива",
     "tr": "görünüm; manzara"

@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/ko/turbo.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.ko=Object.assign(D.ko||{},{_1rze:"{time} 동안 {n}개 단어를 배웠어요",_68m6:"말하기 건너뛰기",_41jp:"잘 들리지 않았어요 – 다시 하거나 건너뛰세요.",_nsh0:"그림이 있는 단어가 아직 부족해요 – 나중에 다시 시도하세요.",_a2cg:"맞는 그림을 고르세요",_syd:"이 단어들은 내일 복습에 다시 나와요.",_grrt:"{n}개 더 배우기",_8edb:"들린 말: {heard} ({score}%)",_4gfg:"내 목소리 듣기",_ujbt:"이 단어를 말해 보세요",_f2lr:"그림 {ok}/{n}개 정답"});})(typeof self!=='undefined'?self:this);

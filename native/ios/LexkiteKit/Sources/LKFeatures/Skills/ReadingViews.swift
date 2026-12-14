@@ -351,7 +351,7 @@ struct ReaderView: View {
         }
     }
     static func chipLabel(_ k: String, _ t: L10n) -> String {
-        switch k { case "kw": return t(.skillReadTuKhoa); case "awl": return t(.skillReadHocThuatAwl); case "link": return t(.skillReadTuNoiCum); default: return t(.skillReadTuCuaToi) }
+        switch k { case "kw": return t(.skillReadTuKhoa); case "awl": return t(.skillReadHocThuatAwl); case "link": return t(.skillReadTuNoiCum); case "known": return t(.vocabMastered); case "new": return t(.revNewWords); default: return t(.pathLearning) }
     }
 
     private var passage: some View {

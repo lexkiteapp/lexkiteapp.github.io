@@ -28,6 +28,7 @@
 "Dừng nghe":"Dinlemeyi durdur",
 "Gõ câu trả lời":"Cevabını yaz",
 "Gọi cho Ama & Carlos":"Ama ve Carlos’u ara",
+"Gọi cho {a} & {b}":"{a} ve {b}’u ara",
 "Gọi hỏi thuê căn hộ":"Kiralık daire için aramak",
 "Gọi ngay":"Şimdi ara",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"Cihazdaki dil bilgisi denetleyicisinden ek öneri (Harper).",

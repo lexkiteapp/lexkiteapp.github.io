@@ -37,7 +37,9 @@ import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.unit.IntSize
 import com.lexkite.app.core.rig.FacePaint
 import com.lexkite.app.core.rig.PaintOp
+import com.lexkite.app.core.generated.TeacherPhoto
 import com.lexkite.app.core.rig.PaintShape
+import com.lexkite.app.core.rig.TeacherPhotoFade
 import com.lexkite.app.core.rig.RigDef
 import com.lexkite.app.core.rig.RigFrame
 import com.lexkite.app.core.rig.RigMachine
@@ -46,9 +48,11 @@ import com.lexkite.app.core.rig.TeacherSignal
 import com.lexkite.app.core.rig.TeachAssets
 import com.lexkite.app.core.audio.AudioLogic
 import com.lexkite.app.design.LocalReduceMotion
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import kotlin.math.min
 
 /** The rig definition (`teach/rig.json`, one source shared with iOS and the vectors) parsed once. */
@@ -57,7 +61,8 @@ object RigAssets {
 }
 
 /**
- * C05 – the 2D teacher drawn live on a Compose Canvas: bare head image + the vector face (eyes, brows, mouth, moustache) from [FacePaint], neck tilt/nod/breath
+ * Photo teachers (default, core TeacherPhoto): the same machine, but the rest / speaking / listening photo replaces the drawn face and the pose's photo is cross-faded
+ * over it; only the breath moves. With the flag teacher_photo_enabled off: C05 – the 2D teacher drawn live on a Compose Canvas: bare head image + the vector face (eyes, brows, mouth, moustache) from [FacePaint], neck tilt/nod/breath
  * from [RigMachine] (a port of the web TeacherRig; same inputs: speak / gesture / emotion), pose stills cross-faded with the additive blend like the web.
  * Everything is bundled → works offline from the first frame. Reduce motion: calm rig (no tilt/nod/glance, keeps blink + mouth) and the loop only runs while
  * the teacher speaks or a pose fades – a still teacher costs no frames.
@@ -70,17 +75,23 @@ fun TeacherView(who: String, signal: TeacherSignal?, modifier: Modifier = Modifi
     val person = def.people.getValue(who)
     val machine = remember(who, reduce) { RigMachine(def, who, reduce, person.seed, person::has) }
     val paint = remember(def) { FacePaint(def) }
-    var headNow by remember(who) { mutableStateOf(TeacherArt.bundledRel(ctx, person.head)?.asImageBitmap()) }
+    val photo = TeacherPhoto.enabled
+    val shots = remember(who) { HashMap<String, ImageBitmap?>() }
+    fun shot(e: String) = shots.getOrPut(e) { TeacherPhotoArt.image(ctx, who, e) }
+    val baseFade = remember(who) { TeacherPhotoFade() }
+    val clock = remember(who, reduce) { doubleArrayOf(0.0) }
+    var headNow by remember(who) { mutableStateOf(if (photo) null else TeacherArt.bundledRel(ctx, person.head)?.asImageBitmap()) }
     val poses = remember(who) { mutableStateMapOf<String, ImageBitmap>() }
     val tick = remember(who, reduce) { mutableLongStateOf(0L) }
     val scope = rememberCoroutineScope()
     val paths = remember { PathCache() }
 
-    LaunchedEffect(who) { if (headNow == null) headNow = TeacherArt.loadRel(ctx, person.head)?.asImageBitmap() }
+    LaunchedEffect(who) { if (!photo && headNow == null) headNow = TeacherArt.loadRel(ctx, person.head)?.asImageBitmap() }
     LaunchedEffect(machine, signal) {
         var t0 = -1L
         var first = true
         suspend fun ensure(pose: String) {
+            if (photo) { withContext(Dispatchers.IO) { TeacherPhotoArt.image(ctx, who, TeacherPhoto.expression(who, pose)) }; return }
             if (pose in poses) return
             val rel = person.still(pose)
             (TeacherArt.bundledRel(ctx, rel) ?: TeacherArt.loadRel(ctx, rel))?.let { poses[pose] = it.asImageBitmap() }
@@ -109,11 +120,12 @@ fun TeacherView(who: String, signal: TeacherSignal?, modifier: Modifier = Modifi
                     TeacherSignal.Cmd.Quiet -> machine.quiet()
                 }
             }
-            val busy = !reduce || machine.speaking || machine.visiblePose() != null || signal?.pending == true
+            val busy = !reduce || machine.speaking || machine.visiblePose() != null || signal?.pending == true ||
+                (photo && (baseFade.previous != null || baseFade.current != TeacherPhoto.base(machine.speaking, machine.emotion)))
             if (first || busy) {
                 val n = androidx.compose.runtime.withFrameNanos { it }
                 if (t0 < 0) t0 = n
-                machine.step((n - t0) / 1e9); tick.longValue++; first = false
+                clock[0] = (n - t0) / 1e9; machine.step(clock[0]); tick.longValue++; first = false
             } else delay(100)
         }
     }
@@ -123,6 +135,17 @@ fun TeacherView(who: String, signal: TeacherSignal?, modifier: Modifier = Modifi
     Canvas(modifier.graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.clearAndSetSemantics { }) {
         tick.longValue // redraw on every rig step (draw phase only, no recomposition)
         val f = machine.last ?: return@Canvas
+        if (photo) {
+            val w = baseFade.update(TeacherPhoto.base(f.talking || machine.speaking, f.emo), clock[0], def.fade, reduce)
+            val pose = if (f.poseW > 0) f.pose?.let { shot(TeacherPhoto.expression(who, it)) } else null
+            val pw = if (pose == null) 0.0 else f.poseW
+            val layers = ArrayList<Pair<ImageBitmap, Float>>(3)
+            fun add(img: ImageBitmap?, k: Double) { if (img != null && k > 0) layers.add(img to k.toFloat()) }
+            baseFade.previous?.let { add(shot(it), (1 - pw) * (1 - w)) }
+            add(shot(baseFade.current), (1 - pw) * w); add(pose, pw)
+            drawTeacherPhotos(layers, who, f.breath.toFloat())
+            return@Canvas
+        }
         val sc = min(size.width / def.canvasW, size.height / def.canvasH).toFloat()
         val ox = (size.width - def.canvasW.toFloat() * sc) / 2f; val oy = size.height - def.canvasH.toFloat() * sc
         RigMatrix.of(def, f, arr)

@@ -10,7 +10,9 @@ const root = f => (fs.existsSync(path.join(D, f)) || !fs.existsSync(path.join(W,
 const rd = f => fs.readFileSync(path.join(root(f), f), 'utf8');
 let files = ['sitemap.xml'], urls = [];
 const ext = []; // sitemap do Worker phục vụ (sitemap-dict-*: dict-pages.mjs + live-audit.mjs kiểm) – không có trong dist
-for (const f of files) { if (!fs.existsSync(path.join(D, f))) { ext.push(f); continue; } const x = rd(f); if (x.includes('<sitemapindex')) files.push(...locs(x).map(u => u.replace(ORIGIN + '/', ''))); else urls.push(...[...x.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1])); }
+// Tầng index (docs/specs/seo-index-tiers.md): index chỉ liệt kê sitemap-tier-*.xml (bản sao một phần) → kiểm MỌI sitemap họ trang (đủ A+B+C), không chỉ tầng mở
+const fam = () => fs.readdirSync(D).filter(f => /^sitemap-[\w-]+\.xml$/.test(f) && !/^sitemap-tier-/.test(f));
+for (const f of files) { if (/^sitemap-tier-/.test(f)) { for (const x of fam()) if (!files.includes(x)) files.push(x); continue; } if (!fs.existsSync(path.join(D, f))) { ext.push(f); continue; } const x = rd(f); if (x.includes('<sitemapindex')) files.push(...locs(x).map(u => u.replace(ORIGIN + '/', ''))); else urls.push(...[...x.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1])); }
 const hdr = fs.existsSync(path.join(D, '_headers')) ? rd('_headers') : '';
 const fileFor = u => { const p = decodeURI(u.replace(ORIGIN, '')).replace(/^\//, ''); return [p + (p && !p.endsWith('/') ? '' : 'index.html'), p + '.html', p + '/index.html'].map(x => x.replace('//', '/')).find(x => x && [D, W].some(r => fs.existsSync(path.join(r, x)) && fs.statSync(path.join(r, x)).isFile())); };
 const bad = []; let n = 0;

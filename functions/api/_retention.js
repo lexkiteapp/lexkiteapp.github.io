@@ -48,3 +48,34 @@ export async function retentionData(db, P, adminVids = [], now = Date.now()) {
   const hab = {}; for (const r of await all(db, "SELECT kind, SUM(n) AS n FROM ext_events WHERE day >= ?1 AND kind >= 'hab:' AND kind < 'hab;' GROUP BY kind", d(6)).catch(() => [])) hab[String(r.kind).slice(4)] = r.n || 0;
   return { at: now, today, days: P, hab, ...shape(rows, weekly) };
 }
+
+/* ---------- D0 · bảng theo nhóm cờ (docs/specs/funnel.md §D0) ----------
+ * Công thức (ngày địa phương của máy): Dn = Σ min(a<n>, r0) ÷ Σ r0 trên các ngày nhóm c đã đủ n ngày tuổi (c ≤ hôm qua − n), cửa sổ 28 ngày nhóm
+ * (kẹp a<n> ≤ r0 theo từng ngày·chiều: beacon r bị mất không đẩy tỉ lệ > 100 %); "học" = ≥ 1 câu được chấm (mở app không tính).
+ * Phút chấm bài/ngày = Σ giây giữa hai lần chấm liền nhau ≤ 90 s ÷ Σ máy·ngày học, 7 ngày (câu đầu phiên và phần đọc/giới thiệu = 0 → thấp hơn "thời gian trong phiên");
+ * phiên/ngày = Σ phiên có trả lời ÷ Σ máy·ngày học. Đơn vị là máy (vid ẩn danh, đa số người học không đăng nhập) – đo theo tài khoản cần M6. 1 câu đọc theo khoá chính bảng d0_day. */
+export function d0Shape(rows, yesterday, win = 28) {
+  const back = k => new Date(Date.parse(yesterday + 'T00:00:00Z') - k * DAY).toISOString().slice(0, 10);
+  const lim = { a1: [back(win), back(1)], a7: [back(win + 6), back(7)], act: [back(6), yesterday] };
+  const g = new Map(), at = k => { if (!g.has(k)) g.set(k, { k, r1: 0, a1: 0, r7: 0, a7: 0, new: 0, u: 0, s: 0, m: 0 }); return g.get(k); };
+  const inR = (d, [a, b]) => d >= a && d <= b, v = x => +x || 0;
+  for (const r of rows) {
+    if (!r || !r.dim) continue;
+    const o = at(r.dim), d = r.day, r0 = v(r.r0);
+    if (inR(d, lim.a1)) { o.r1 += r0; o.a1 += Math.min(v(r.a1), r0); }
+    if (inR(d, lim.a7)) { o.r7 += r0; o.a7 += Math.min(v(r.a7), r0); }
+    if (inR(d, lim.act)) { o.new += r0; o.u += v(r.u); o.s += v(r.s); o.m += v(r.m); }
+  }
+  const pct = (a, b) => (b > 0 ? Math.round((a / b) * 1000) / 10 : null), r2 = x => Math.round(x * 10) / 10;
+  const noS = k => /^(l|w):/.test(k); // s/m không ghi theo ngôn ngữ/tuần (_funnel.js d0Rows) → '–', không phải 0
+  return [...g.values()].map(o => ({ k: o.k, new: o.new, n1: o.r1, d1: pct(o.a1, o.r1), n7: o.r7, d7: pct(o.a7, o.r7), act: o.u, mins: o.u && !noS(o.k) ? r2(o.m / o.u / 60) : null, spd: o.u && !noS(o.k) ? r2(o.s / o.u) : null }));
+}
+/** → { from, yesterday, all, w: [...], p: [...], l: [...], f: [...] } – nhóm theo chiều; cờ xếp theo tên (cặp on/off cạnh nhau) */
+export async function d0Data(db, now = Date.now()) {
+  const yesterday = dayStr(now - DAY), from = dayStr(now - 36 * DAY);
+  const rows = await all(db, 'SELECT day, dim, r0, a1, a7, u, s, m FROM d0_day WHERE day >= ?1', from);
+  const list = d0Shape(rows, yesterday), by = p => list.filter(x => x.k.startsWith(p + ':')).map(x => ({ ...x, k: x.k.slice(p.length + 1) }));
+  const size = x => x.n1 + x.act;
+  return { from, yesterday, all: list.find(x => x.k === 'all') || null,
+    w: by('w').sort((a, b) => (a.k < b.k ? 1 : -1)).slice(0, 5), p: by('p').sort((a, b) => size(b) - size(a)), l: by('l').sort((a, b) => size(b) - size(a)).slice(0, 6), f: by('f').sort((a, b) => (a.k < b.k ? -1 : 1)) };
+}

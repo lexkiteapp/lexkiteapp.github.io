@@ -4,65 +4,65 @@
  "kinds": {
   "android-aab": [
    {
-    "run": 47585816661,
-    "run_number": 1423,
+    "run": 49123587631,
+    "run_number": 1595,
     "version": "1.1.0",
-    "build": 2423,
-    "name": "lexkite-1.1.0-2423.aab",
-    "sha256": "61247a3b72af894c0db59fe197f859cb54800f5342b9394655537b037065ca81",
-    "size": 86330378,
-    "commit": "3883abc29f4a43ee6f2f70ec0aa92cefea79bc7c",
-    "at": "2026-12-06T00:26:56Z",
+    "build": 2595,
+    "name": "lexkite-1.1.0-2595.aab",
+    "sha256": "659752e0cfe343a9807b4831e1b6c0bd8e8a61ee72cf17299d6fd993ee472d12",
+    "size": 90133425,
+    "commit": "d01033f220069096bbbc636e195877d3ebe405b0",
+    "at": "2026-12-13T15:16:09Z",
     "copies": [
-     {
-      "driveId": 17,
-      "fileId": "173g5hryJ460PmFstXdBE6l-7ymUr0iXw"
-     },
-     {
-      "driveId": 36,
-      "fileId": "1NV1Xp2sOoRP7ZFs6QV_DlGVnqrPwbtJx"
-     }
-    ]
-   },
-   {
-    "run": 47578961476,
-    "run_number": 1422,
-    "version": "1.1.0",
-    "build": 2422,
-    "name": "lexkite-1.1.0-2422.aab",
-    "sha256": "2f3956c8268c2bcbc4f18e1f058a1ec4c536628ee9d26f2624452a259dd0518d",
-    "size": 86514664,
-    "commit": "b6aeb72c86da9221aaaf8b10954b80749a3b7bf6",
-    "at": "2026-12-05T23:05:58Z",
-    "copies": [
-     {
-      "driveId": 45,
-      "fileId": "16CAYYaWJtts83B7vux8Ygj-4O6_n9rFR"
-     },
-     {
-      "driveId": 34,
-      "fileId": "1OM5GeAtShNYZs0V8pMv-zE4S25Z2FqHq"
-     }
-    ]
-   },
-   {
-    "run": 47574907275,
-    "run_number": 1421,
-    "version": "1.1.0",
-    "build": 2421,
-    "name": "lexkite-1.1.0-2421.aab",
-    "sha256": "213c9b06fa0cbea9e2c42834568a2d5c1c389667319d76e9d97c3d460327dd8e",
-    "size": 86514687,
-    "commit": "0cde67e356b29487753ede3c50240883f1990b9c",
-    "at": "2026-12-05T22:22:38Z",
-    "copies": [
-     {
-      "driveId": 18,
-      "fileId": "1LEcBDiSi8l_NuaRvxsVwdfaMcw5mb3Mi"
-     },
      {
       "driveId": 43,
-      "fileId": "1HIdMSNZWzXFiz1Sntfd_dYEGcFSdJPp1"
+      "fileId": "1TOx-4cEDar-XmVVBge8_bktYNJ_MDQVd"
+     },
+     {
+      "driveId": 26,
+      "fileId": "1CzC3RGeA7aGuxprGrpg0G9gi1PmvRG8Z"
+     }
+    ]
+   },
+   {
+    "run": 49122843653,
+    "run_number": 1594,
+    "version": "1.1.0",
+    "build": 2594,
+    "name": "lexkite-1.1.0-2594.aab",
+    "sha256": "7444ee80dbdfa8c381e956522b2b66e1779b081ecc7a792411be1feb0a5ad855",
+    "size": 90132657,
+    "commit": "59ecb5a8888e3978e079e9d23d452bd4dfdf3010",
+    "at": "2026-12-13T14:56:50Z",
+    "copies": [
+     {
+      "driveId": 27,
+      "fileId": "17b88rw3pMLOJkkxwxj43qdH85921oJTw"
+     },
+     {
+      "driveId": 41,
+      "fileId": "1vVHWURO2vbYrIHBsDU9CBMGZG3HOFqop"
+     }
+    ]
+   },
+   {
+    "run": 49116116028,
+    "run_number": 1593,
+    "version": "1.1.0",
+    "build": 2593,
+    "name": "lexkite-1.1.0-2593.aab",
+    "sha256": "e82d20b81d5812d1612548a4ad6598d27b78ffb1bf9de93367c9296a24059689",
+    "size": 90132434,
+    "commit": "39ad50243ccd3424859d24f699cf7bce42b9999a",
+    "at": "2026-12-13T14:12:59Z",
+    "copies": [
+     {
+      "driveId": 53,
+      "fileId": "1O-E6XsPA3NVU-iDYf1IjQgIEL5ByRgWb"
+     },
+     {
+      "driveId": 28,
+      "fileId": "1hp50D7AEJBGzqbZ0dHyjzVHiH_H7hXi_"
      }
     ]
    }
@@ -134,6 +134,27 @@
   ],
   "addon-zip": [
    {
+    "run": 48014945929,
+    "run_number": 21,
+    "version": "2.7.1443",
+    "build": 21,
+    "name": "lexkite-addon-2.7.1443-run21.zip",
+    "sha256": "d961e22e84230d980deb02843e00b0c9ab14bbb63c34ee68b8e0845b03525359",
+    "size": 21948509,
+    "commit": "649b94c26c3154bfed135a7d8f8acf90d2a9c478",
+    "at": "2026-12-08T07:57:41Z",
+    "copies": [
+     {
+      "driveId": 22,
+      "fileId": "1A9JRHdCOIOBUMCBLbp-ELRMHEoFaxOZP"
+     },
+     {
+      "driveId": 12,
+      "fileId": "11HAiqYbaUaBZzGA2PtNIh7M367KY4wOX"
+     }
+    ]
+   },
+   {
     "run": 47329575058,
     "run_number": 19,
     "version": "2.7.1330",
@@ -174,29 +195,8 @@
       "fileId": "140KxNFQSQGryZUgW5LD88FM82b8gfVwa"
      }
     ]
-   },
-   {
-    "run": 44976482613,
-    "run_number": 14,
-    "version": "2.7.1085",
-    "build": 14,
-    "name": "lexkite-addon-2.7.1085-run14.zip",
-    "sha256": "5ba2e733ddd56b9df391dce222c0c3eb2d7875d139d818b246b72c1c8f549eea",
-    "size": 18550933,
-    "commit": "2a444eadc1781911cd8e4bae4ccdf01492523715",
-    "at": "2026-11-22T02:41:39Z",
-    "copies": [
-     {
-      "driveId": 37,
-      "fileId": "18OjxPoJMuzpQaiowmOmDR-G-i0WDIx0S"
-     },
-     {
-      "driveId": 28,
-      "fileId": "1Mt9puNYj2qkAyBy0NRQBv06SBtsHIXfs"
-     }
-    ]
    }
   ]
  },
- "updated": "2026-12-06T00:32:45.561Z"
+ "updated": "2026-12-13T15:27:03.596Z"
 }

@@ -29,7 +29,7 @@ To reach **IELTS Speaking band 7**, you do not need perfect English or unusual v
 
 ## What IELTS Speaking band 7 sounds like
 
-The Speaking test lasts 11 to 14 minutes and is recorded, with an examiner marking four equally weighted criteria: fluency and coherence, lexical resource, grammatical range and accuracy, and pronunciation. Text cannot show pronunciation, so the notes below deal with the other three; for sound, read [sentence stress in English](/en/blog/sentence-stress-in-english-speaking-guide/) and [connected speech](/en/blog/connected-speech-in-english/).
+The Speaking test lasts 11 to 14 minutes and is recorded, with an examiner marking four equally weighted criteria: fluency and coherence, lexical resource, grammatical range and accuracy, and pronunciation. Text cannot show pronunciation, so the notes below deal with the other three; for sound, read [sentence stress in English](/en/blog/sentence-stress-in-english-speaking-guide/) and [connected speech](/en/blog/connected-speech-in-english/). The first criterion rewards smooth delivery, so practise the techniques in our [guide to fluency and hesitation in IELTS Speaking](/en/blog/ielts-speaking-fluency-and-hesitation/).
 
 {{diagram: d1 | The step from band 6 to band 7 is mostly development and control, not rare words}}
 

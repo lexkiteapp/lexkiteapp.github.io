@@ -8,7 +8,7 @@ import { loadKokoro, SR } from '../word-audio/kokoro.mjs';
 import { isMain } from '../lib/is-main.mjs';
 export const STATE = 'scripts/stories/audio-state.json', DIR = 'content/stories', MAX_WPM = 150;
 export const SPEED = { A1: 0.8, A2: 0.85, B1: 0.9, B2: 0.95, C1: 1 }, VOICE = { ama: 'af_heart', carlos: 'am_michael', narrator: 'af_heart' };
-export const voiceOf = (x, s) => VOICE[(x.kind === 'podcast' && x.speakers && x.speakers[s.who]) || 'narrator'] || VOICE.narrator;
+export const voiceOf = (x, s) => VOICE[(x.kind !== 'book' && x.speakers && x.speakers[s.who]) || 'narrator'] || VOICE.narrator;
 const txt = s => (typeof s === 'string' ? s : s.text || s.t || '');
 export const chapterKey = (x, ci) => { const c = x.chapters[ci], h = crypto.createHash('sha1').update(JSON.stringify([x.level, c.sentences.map(s => [voiceOf(x, s), txt(s)])])).digest('hex').slice(0, 8); return `st-${x.id}-${ci + 1}-${h}`; };
 export const readState = () => (fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : {});

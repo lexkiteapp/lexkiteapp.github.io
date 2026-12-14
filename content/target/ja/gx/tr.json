@@ -50,7 +50,6 @@
    "を": "を yalnızca nesneyi gösterir; 'de / da' anlamı katmaz.",
    "に": "に zaman veya yer gösterir; 'de / da' anlamına gelmez.",
    "で": "で yer veya araç gösterir, 'de / da' değil.",
-   "が": "が özneyi gösterir ve 'de / da' anlamı katmaz.",
    "へ": "へ yön gösterir; 'de / da' anlamına gelmez."
   }
  },
@@ -69,8 +68,7 @@
    "を": "を eylem fiilinin nesnesini gösterir; özne ya da 好き, 上手 veya 怖い'nın nesnesi が alır.",
    "に": "に zaman veya hedef gösterir, özneyi ya da duygunun nesnesini değil.",
    "で": "で eylemin yerini veya aracını gösterir, özneyi değil.",
-   "へ": "へ hareketin yönünü gösterir, özneyi değil.",
-   "と": "と 've' ya da 'ile' demektir; özneyi gösteremez."
+   "へ": "へ hareketin yönünü gösterir, özneyi değil."
   }
  },
  "wo-object": {
@@ -115,7 +113,6 @@
   "ow": {
    "を": "を fiilin nesnesini gösterir; eylemin yapıldığı yer で alır.",
    "が": "が özneyi gösterir; eylemin yeri で ile gösterilir.",
-   "は": "は yeri konu yapar ve 'de / da' anlamını kaybeder; burada で gerekir.",
    "へ": "へ hareketin yönünü gösterir; yemek, oynamak ya da satın almak bir yerde olur, bu yüzden で."
   }
  },
@@ -160,7 +157,8 @@
    "します": "します 'yapmak' demektir; bir şeyin orada olduğunu söylemez.",
    "います": "います insanlar ve hayvanlar içindir; kitap gibi eşyalar あります alır.",
    "きます": "きます 'gelmek' demektir; varlık bildirmez.",
-   "ききます": "ききます 'dinlemek' ya da 'sormak' demektir; varlık bildirmez."
+   "ききます": "ききます 'dinlemek' ya da 'sormak' demektir; varlık bildirmez.",
+   "できます": "できます 'yapabilmek' demektir; varlık bildirmez."
   }
  },
  "location-ni-aru": {

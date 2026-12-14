@@ -1,0 +1,47 @@
+# 🔎 Cổng rà soát mã (docs/METHODS.md): ESLint lỗi thật + jscpd + knip theo ratchet (scripts/lint-gate/) và CodeQL (repo public). 0 token AI, công cụ ghim bản, không vào bundle người dùng.
+name: code-gate
+on:
+  pull_request:
+    paths: ['**/*.js', '**/*.mjs', '**/*.cjs', 'scripts/lint-gate/**', '.github/workflows/code-gate.yml']
+  push:
+    branches: [main]
+    paths: ['**/*.js', '**/*.mjs', '**/*.cjs', 'scripts/lint-gate/**', '.github/workflows/code-gate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: 'code-gate-${{ github.ref }}', cancel-in-progress: true }
+jobs:
+  ratchet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài công cụ (ghim bản, thư mục riêng)
+        run: |
+          mkdir -p "$RUNNER_TEMP/lint"
+          cp scripts/lint-gate/package.json scripts/lint-gate/package-lock.json "$RUNNER_TEMP/lint/"
+          npm ci --prefix "$RUNNER_TEMP/lint" --no-audit --no-fund --ignore-scripts
+      - name: Ratchet
+        run: |
+          args=; [ -f scripts/lint-gate/baseline.json ] || args=--write
+          LINT_DEPS="$RUNNER_TEMP/lint" node scripts/lint-gate/run.mjs $args
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: lint-gate, path: out/lint-gate/, retention-days: 14, if-no-files-found: ignore }
+  codeql:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: read, security-events: write, actions: read }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: github/codeql-action/init@bd1677e6543e453c6fa94c1e3b3227af5a7d69d6 # v3
+        with:
+          languages: javascript-typescript
+          build-mode: none
+          config: |
+            paths-ignore: [extension/app, web/cpack, web/packs, web/js/vendor, web/js/i18n, content, brand, '**/*.min.js']
+      - uses: github/codeql-action/analyze@bd1677e6543e453c6fa94c1e3b3227af5a7d69d6 # v3

@@ -14,7 +14,7 @@ và người trong danh sách cho phép được dùng không giới hạn.
 
 | Endpoint / Worker | Tốn gì | Trước đây | Bây giờ |
 |---|---|---|---|
-| `/api/ai` (chấm Writing/Speaking) | Gemini Flash (≈20 lượt/ngày/khóa) → Groq gpt-oss-120b (≈1.000/khóa) → báo bận (`docs/AI-CHAIN.md`) | 6/phút; 5/ngày (đăng nhập), 3/ngày (khách, theo IP); trần chung 400/ngày | tính năng `ai` + cầu dao `gemini`/`groq` |
+| `/api/ai` (chấm Writing/Speaking) | Workers AI model đạt golden (Mistral Small 3.1) → báo bận (Gemini + Groq bỏ 14/12/2026) (`docs/AI-CHAIN.md`) | 6/phút; 5/ngày (đăng nhập), 3/ngày (khách, theo IP); trần chung 400/ngày | tính năng `ai` + cầu dao `ai` (neuron) |
 | `/api/ai` kind `rp` (Roleplay for Work) | như trên | 60/ngày, khách 16, trần 1.500 | tính năng `chat` + cầu dao |
 | `/api/handoff` put (chuyển máy QR) | D1 ghi blob ≤ 1,5 MB | 6 lượt/10 phút/IP | giữ + tính năng `handoff` (theo thiết bị + IP) |
 | `/api/handoff` get | D1 đọc | 20/10 phút/IP | giữ nguyên |
@@ -30,7 +30,6 @@ và người trong danh sách cho phép được dùng không giới hạn.
 | `/api/admin`, `/api/social`, `/api/studio` | GrabCast, GitHub | chỉ admin (adminGate 120/phút/IP); GrabCast 55/phút, 2.900/ngày | giữ nguyên (đã chỉ admin) |
 | `/api/watch` (#/watch Học qua video) | info/feed: oEmbed + RSS YouTube (không quota) · search: YouTube Data API 101 đơn vị/lượt | – | info/feed 60/10 phút/IP, đệm biên 7 ngày/6 giờ; search 20/10 phút/IP, đệm biên 24 h + D1 7 ngày, trần `WATCH_SEARCH_UNITS` (9.000/ngày Pacific, D1 `watch_quota`) → hết: link YouTube search (`specs/video-learn.md`) |
 | `/api/config`, `/api/i18nfix` | đọc D1, đệm 5 phút | – | không giới hạn (công khai, rẻ) |
-| Worker `lexkite-gemini` | proxy Gemini | không có URL công khai (chỉ service binding) | được che bởi `/api/ai` |
 | Worker `lexkite-mail` | gửi thư, cron | chỉ service binding + cron | được che bởi `/api/contact` |
 | Worker `lexkite-audio`, `lexkite-media` | CDN tĩnh, cache 1 năm | – | **không giới hạn** (tĩnh) |
 | TTS, Call Mia, Chrome Prompt API; dịch máy/từ điển trong add-on | chạy ở máy người dùng | – | không qua máy chủ → không giới hạn (web/app dịch qua `/api/dictlookup` ở trên) |
@@ -51,9 +50,9 @@ Không đi qua module: file tĩnh, dữ liệu từ điển, bài học, ôn t�
 
 | Tính năng | Khách | Đăng nhập | × IP | Đếm ngày | Cầu dao |
 |---|---|---|---|---|---|
-| `ai` – chấm bài | 5 / 10 | 5 / 30 | 3 | D1 | `gemini`, `ai` (50 neuron/lượt) |
-| `chat` – Roleplay | 10 / 20 | 20 / 60 | 3 | D1 | `gemini`, `ai` (8 neuron/lượt) |
-| `import` – Nhập tài liệu: AI điền nghĩa (đếm theo từ, ≤ 20 từ/lời gọi) | – (cần đăng nhập) | 20 / 120 | 3 | D1 | `gemini`, `ai` (40 neuron/lượt) |
+| `ai` – chấm bài | 5 / 10 | 5 / 30 | 3 | D1 | `ai` (50 neuron/lượt) |
+| `chat` – Roleplay | 10 / 20 | 20 / 60 | 3 | D1 | `ai` (8 neuron/lượt) |
+| `import` – Nhập tài liệu: AI điền nghĩa (đếm theo từ, ≤ 20 từ/lời gọi) | – (cần đăng nhập) | 20 / 120 | 3 | D1 | `ai` (40 neuron/lượt) |
 | `readable` – `/api/readable` (đọc bài từ liên kết) | 3 / 20 | 6 / 60 | 3 | biên | – |
 | `handoff` – tạo mã QR | 3 / 10 | 3 / 10 | 3 | D1 | – |
 | `contact` – form liên hệ | 2 / 5 | 2 / 5 | 2 | D1 | `mail` |
@@ -76,8 +75,6 @@ Không đi qua module: file tĩnh, dữ liệu từ điển, bài học, ôn t�
 
 | Provider | Trần/ngày | Gần trần (≥ 80%) thì |
 |---|---|---|
-| `gemini` | 20 lượt × số khóa | bỏ Gemini, dùng Groq |
-| `groq` | 1.000 lượt × số khóa | bỏ Groq; cả Gemini lẫn Groq gần trần → 429 `quota.busy` (không rơi về Llama 8B – `AI-CHAIN.md`) |
 | `ai` (Workers AI) | 10.000 neuron | chỉ người gọi nội bộ Quản trị; người học: báo bận → máy khách chấm nhanh theo quy tắc / Roleplay chuyển kịch bản soạn sẵn |
 | `mail` | 100 thư | vẫn lưu tin nhắn (Quản trị → Hộp thư), chỉ không chuyển thư |
 
@@ -120,4 +117,4 @@ Bộ nhớ isolate đọc cấu hình/danh sách/khóa tối đa 1 lần/phút (
 ## 9. Hạ tầng
 
 - Biến môi trường mới (tùy chọn, không phải khóa bí mật): `UNLIMITED_EMAILS` trên Cloudflare Pages.
-- `infra/resources.json`: thêm `cap` cho `ai`, `gemini`, `mail`, `pages`, `d1`; `quota.lexkite.internal` (khóa Cache API nội bộ); bảng `quota_*` ghi ở mục D1.
+- `infra/resources.json`: thêm `cap` cho `ai`, `mail`, `pages`, `d1`; `quota.lexkite.internal` (khóa Cache API nội bộ); bảng `quota_*` ghi ở mục D1.

@@ -3,6 +3,7 @@
 // Chạy: node scripts/test/web-vitals.mjs
 import fs from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
+import { appSrc } from './lib/app-src.mjs';
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 const rd = p => fs.readFileSync(p, 'utf8');
 
@@ -15,7 +16,7 @@ ok(/web-vitals - Apache License 2\.0/.test(rd('NOTICE')), 'NOTICE ghi công web-
 ok(rd('extension/app/js/vendor/web-vitals.js') === lib, 'add-on mang cùng bản (build-extension.sh)');
 
 // ---------- 2) Máy khách: nạp lười, chỉ trong mẫu, đi chung beacon phiên ----------
-const app = rd('web/js/app.js');
+const app = appSrc();
 ok(/if \(inSample\) document\.readyState === 'complete' \? wv\(\) : addEventListener\('load', wv\)/.test(app), 'chỉ máy trong mẫu thống kê mới nạp, sau sự kiện load');
 ok(/s\.src = 'js\/vendor\/web-vitals\.js'/.test(app) && !/https?:\/\/[^'"]*web-vitals/.test(app), 'nạp từ máy chủ mình (đường dẫn tương đối), không CDN ngoài');
 ok(/w\.onINP\(m => \{ inp = Math\.round\(m\.value\); \}, o\)/.test(app) && /w\.onCLS\(m => \{ cls = Math\.round\(m\.value \* 1e3\); \}, o\)/.test(app), 'INP ms, CLS × 1000, reportAllChanges');
@@ -27,7 +28,7 @@ ok(!/web-vitals/.test(sw) && !/web-vitals/.test(html), 'web-vitals không vào k
 
 // ---------- 3) Máy chủ: cùng dòng phiên, chặn giá trị hỏng ----------
 const hitSrc = rd('functions/api/hit.js');
-ok(/once\(db, 'hit', 4,/.test(hitSrc) && /ADD COLUMN inp INTEGER/.test(hitSrc) && /ADD COLUMN cls INTEGER/.test(hitSrc), 'lược đồ hit v4 thêm cột inp/cls');
+ok(+((hitSrc.match(/once\(db, 'hit', (\d+),/) || [])[1] || 0) >= 4 && /ADD COLUMN inp INTEGER/.test(hitSrc) && /ADD COLUMN cls INTEGER/.test(hitSrc), 'lược đồ hit ≥ v4 (v4 thêm cột inp/cls; v5 vid_attr fa/sh/ld/org) phải có inp/cls');
 const store = new Map();
 globalThis.caches = { default: { async match() { return undefined; }, async put() {} } };
 const sql = new DatabaseSync(':memory:');

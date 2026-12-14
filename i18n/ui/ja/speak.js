@@ -24,6 +24,8 @@
 "Nghe câu mẫu":"お手本の文を聞く",
 "Nghe rồi nói theo nhé.":"聞いてから、続けて言ってみましょう。",
 "Nhiệm vụ tình huống":"場面のミッション",
+"Nhập vai với Carlos":"Carlos とロールプレイ",
+"Nhập vai với {n}":"{n} とロールプレイ",
 "Nhịp {n}/3":"ビート {n}/3",
 "Nói cùng nhịp với cô nhé.":"私と一緒に、同じリズムで言いましょう。",
 "Nói rất tốt!":"とても上手に言えました！",

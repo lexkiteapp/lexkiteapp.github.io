@@ -48,8 +48,8 @@ export function scanPrBranch(f, s) {
   return e;
 }
 // đẩy vào kho KHÁC (media/footage/shorts) hoặc chạy tay trên máy → không thuộc ruleset main
-const EXTERNAL = new Set(['scripts/media/push.mjs', 'scripts/ops/gitlab-mirror.mjs' /* đẩy gương GitLab private (docs/BACKUP.md) */, 'scripts/native/pull-baselines.mjs' /* đẩy kho lexkite-native-snapshots */, 'scripts/lib/media-store.mjs', 'scripts/blog-media.mjs', 'scripts/video/library.mjs',
-  'scripts/video/bank3d/upload.sh', 'scripts/cine/shorts_migrate.py', 'scripts/mergecheck.sh' /* người chạy, gộp nhánh cục bộ */, 'scripts/deploy-github.sh' /* cũ */]);
+const EXTERNAL = new Set(['scripts/media/push.mjs', 'scripts/ops/gitlab-mirror.mjs' /* đẩy gương GitLab private (docs/BACKUP.md) */, 'scripts/native/pull-baselines.mjs' /* đẩy kho lexkite-native-snapshots */, 'scripts/media/offrepo.mjs' /* đẩy bộ cinema-bg/stitch-v3 sang lexkite-native-snapshots (infra/offrepo.lock.json) */, 'scripts/lib/media-store.mjs', 'scripts/blog-media.mjs', 'scripts/video/library.mjs',
+  'scripts/video/bank3d/upload.sh', 'scripts/cine/shorts_migrate.py', 'scripts/mergecheck.sh' /* người chạy, gộp nhánh cục bộ */, 'scripts/muse/send.sh' /* người chạy tay: đẩy nhánh trung chuyển muse-in/* (không phải main) */, 'scripts/deploy-github.sh' /* cũ */]);
 
 const isComment = l => /^\s*#/.test(l);
 const STEP = /^\s*- (?:name|uses|run|id|if|env|with|shell|timeout-minutes|continue-on-error|working-directory)\b/;
@@ -68,7 +68,7 @@ export function canRunOnMain(src) {
 
 /** Phân tích 1 lệnh push trên dòng → null | { main, url } */
 export function parsePush(line, onMain) {
-  const m = line.match(/\bgit((?:\s+-[cC]\s+(?:\S*"[^"]*"\S*|\S*'[^']*'\S*|\S+))*)\s+push\b([^;&|)\n]*)/); if (!m) return null;
+  const m = line.match(/\bgit((?:\s+-[cC]\s+(?:[^\s"']|"[^"]*"|'[^']*')+)*)\s+push\b([^;&|)\n]*)/); if (!m) return null;
   if (/-C\s/.test(m[1])) return { main: false, external: true };
   const toks = m[2].trim().split(/\s+/).filter(Boolean).map(t => t.replace(/^["']|["']$/g, '')).filter(t => !t.startsWith('-'));
   const url = /^https?:\/\//.test(toks[0] || '');

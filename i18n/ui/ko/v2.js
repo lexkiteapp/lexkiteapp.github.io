@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"세트 그룹",
 "Nhập bộ thẻ Anki":"Anki 덱 가져오기",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Anki 덱(.apkg)을 세트로 가져와 학습하고 복습하세요.",
-"Nhập vai với Carlos":"Carlos와 역할극",
 "Nhớ lâu":"장기 기억",
 "Nên luyện tiếp":"다음 연습",
 "Nên ôn ngay":"지금 추천",

@@ -23,7 +23,9 @@
     }
     return null;
   };
-  const migrate = list => { let ch = 0; for (const x of list) for (const f of LZ) if (typeof x[f] === 'string' && !x[f + 'K']) { const o = unkey(x[f]); if (o) { x[f + 'K'] = o; ch++; } } return ch; };
+  // lỗi game cũ thiếu ref/answer (chỉ có a)
+  const heal = x => { if (!x.a || x.ref) return 0; const k = String(x.a).toLowerCase(), w = state.cards[k] || (window.IELTS_DATA && IELTS_DATA.INDEX[k]), m = w && App.meanOf(w); if (!m) return 0; x.ref = x.a; x.answer = m; delete x.a; return 1; };
+  const migrate = list => { let ch = 0; for (const x of list) ch += heal(x); for (const x of list) for (const f of LZ) if (typeof x[f] === 'string' && !x[f + 'K']) { const o = unkey(x[f]); if (o) { x[f + 'K'] = o; ch++; } } return ch; };
   App.logMistake = m => (mLock = mLock.then(async () => {
     const list = await Store.get('mistakes', []);
     m = { ...m }; for (const f of LZ) if (m[f] && typeof m[f] === 'object') { m[f + 'K'] = m[f]; m[f] = t(m[f].k, m[f].v); }
@@ -74,7 +76,9 @@
   // Thứ tự ưu tiên: Ngày N của lộ trình (gồm ôn nhanh từ đến hạn) → kiểm tra đầu vào (nhảy cóc) → ôn thẻ đến hạn → sửa lỗi sai → 1 bài kỹ năng theo kỳ thi (xoay vòng theo ngày).
   // Không tải gói nặng ở trang chủ: dữ liệu có sẵn thì gợi ý đúng bài, chưa có thì dẫn tới trang danh sách.
   // Đếm ẩn danh vòng thói quen trang chủ (hit.js HAB_EV): mỗi máy 1 lượt/ngày/sự kiện, chỉ số đếm, tôn trọng lk.noTrack
-  App.habTrack = ev => { try { if (/[?&](sandbox|demo)=/.test(location.search) || navigator.webdriver) return; /* demo/sandbox/trình duyệt tự động không đo (tránh beacon 503 trong ext-e2e) */ const k = 'lk.hab.' + ev, d = todayKey(); if (localStorage.getItem('lk.noTrack') === '1' || localStorage.getItem(k) === d) return; localStorage.setItem(k, d); const u = (/(^|\.)lexkite\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://lexkite.com') + '/api/hit', b = JSON.stringify({ t: 'q', ev }); navigator.sendBeacon ? navigator.sendBeacon(u, b) : fetch(u, { method: 'POST', body: b, keepalive: true, mode: 'no-cors' }).catch(() => {}); } catch (e) { /* bỏ qua */ } };
+  const habQ = (ev, add) => { try { const q = JSON.parse(localStorage.getItem('lk.habq') || '[]'); if (add) { if (!q.includes(ev)) q.push(ev); return localStorage.setItem('lk.habq', JSON.stringify(q.slice(-20))); } localStorage.removeItem('lk.habq'); q.forEach(x => { localStorage.removeItem('lk.hab.' + x); App.habTrack(x); }); } catch (e) { /* bỏ qua */ } };
+  addEventListener('online', () => habQ()); // sự kiện đo xảy ra lúc ngoại tuyến (off_done…) → gửi bù
+  App.habTrack = ev => { try { if (/[?&](sandbox|demo)=/.test(location.search) || navigator.webdriver) return; /* demo/sandbox/trình duyệt tự động không đo (tránh beacon 503 trong ext-e2e) */ const k = 'lk.hab.' + ev, d = todayKey(); if (localStorage.getItem('lk.noTrack') === '1' || localStorage.getItem(k) === d) return; localStorage.setItem(k, d); if (navigator.onLine === false) return habQ(ev, 1); /* ngoại tuyến: beacon rơi mất → hàng đợi, gửi khi có mạng (D13) */ const u = (/(^|\.)lexkite\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://lexkite.com') + '/api/hit', b = JSON.stringify({ t: 'q', ev }); navigator.sendBeacon ? navigator.sendBeacon(u, b) : fetch(u, { method: 'POST', body: b, keepalive: true, mode: 'no-cors' }).catch(() => {}); } catch (e) { /* bỏ qua */ } };
   App.todayPlan = async function () {
     const s = state.settings, g = state.game, d = g.days[todayKey()] || {};
     const ex = App.exam ? App.exam() : 'ielts', dow = new Date().getDay();

@@ -72,7 +72,7 @@ for (const r of K.READINGS || []) {
 
 // ---------- Cách dùng từ: cặp ✗/✓ + đối chiếu kho từ + độ phủ ghi chú ----------
 { const g = { console }; g.self = g; g.window = g; vm.createContext(g);
-  for (const f of fs.readdirSync(P('web/js/usage'))) vm.runInContext(fs.readFileSync(P('web/js/usage', f), 'utf8'), g);
+  for (const f of fs.readdirSync(P('web/cpack/usage'))) vm.runInContext(fs.readFileSync(P('web/cpack/usage', f), 'utf8'), g);
   vm.runInContext(fs.readFileSync(P('web/js/usage-core.js'), 'utf8'), g);
   let n = 0, noted = 0;
   for (const [k, src] of Object.entries(g.LK_USAGE_SRC || {})) {
@@ -144,7 +144,7 @@ for (const sub of ex('web/js/explain') ? fs.readdirSync(P('web/js/explain'), { w
       const a = agree(qa); if (!a.ok) H('explain', `${sub}/${l} ${id}: ${a.why} – phải vào hàng duyệt, không xuất`);
       if (queued.has('explain|' + id + '|' + ll)) H('explain', `${sub}/${l} ${id}: đang ở hàng duyệt nhưng đã xuất`);
       if (fb) continue;
-      if (l !== 'en' && d[l] && d.en) { const is = trIssues(d.en.why, d[l].why, l, { bt: qa && qa.bt }); if (is.length) H('explain', `${set}/${l} ${id}: dịch – ${is.join(', ')}`); }
+      if (l !== 'en' && d[l] && d.en) { const is = trIssues(d.en.why, d[l].why, l, { bt: qa && qa.bt }); if (is.length) H('explain', `${sub}/${l} ${id}: dịch – ${is.join(', ')}`); }
     }
   }
 }

@@ -82,6 +82,8 @@ Spend one more minute on three questions. First, are the numbers totals, average
 
 A pie chart shows shares of one whole. The overview should name the largest and smallest shares, and mention any clear majority or near-equal sections. Describe percentages and fractions accurately:
 
+For a full model report and overview formulas, see the dedicated lesson on [describing a pie chart in Task 1](/en/blog/ielts-writing-task-1-pie-chart/).
+
 | Value | Ways to say it |
 |---|---|
 | 25% | a quarter, one in four |

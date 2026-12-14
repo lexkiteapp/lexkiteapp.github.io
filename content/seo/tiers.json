@@ -1,0 +1,22 @@
+{
+  "_": "Tầng index – docs/specs/seo-index-tiers.md. order: lớp ưu tiên cho trang KHÔNG phải trang từ (regex trên '<sitemap họ><đường dẫn>'); trang có hiển thị GSC luôn đứng đầu.",
+  "since": "2026-12-07",
+  "open": 1,
+  "cap": 1500,
+  "words": 600,
+  "minRate": 0.6,
+  "minSample": 30,
+  "reopenDays": 28,
+  "order": [
+    "^sitemap-pages\\.xml/([a-z]{2}/)?$",
+    "^sitemap-pages\\.xml/go/[a-z]{2}/$",
+    "/[a-z]{2}/(words|blog|conversations)/$",
+    "^sitemap-tools\\.xml",
+    "^sitemap-authority\\.xml",
+    "^sitemap-(grammar|pronunciation|ielts-writing|irregular-verbs)\\.xml",
+    "^sitemap-blog-(en|vi)\\.xml",
+    "^sitemap-blog-",
+    "^sitemap-pages\\.xml",
+    "^sitemap-conversations\\.xml"
+  ]
+}

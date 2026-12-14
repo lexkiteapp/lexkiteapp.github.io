@@ -14,6 +14,7 @@ import { loadAllPlus, key } from './lexicon/lib.mjs';
 import { WORD_TARGET } from './lexicon/target.mjs';
 import { auditBank } from './content-qa/bank-audit.mjs';
 import { reviewedCount as jaReading } from './target/exam-ja-reading.mjs';
+import { reviewedCount as koReading } from './target/exam-ko-reading.mjs';
 
 const ARG = process.argv.slice(2), BUDGET = 'content/pipeline/score.budget.json', OUT = 'content/pipeline/SCORE.md';
 const rd = p => fs.readFileSync(p, 'utf8'), ex = p => fs.existsSync(p);
@@ -145,6 +146,8 @@ const AREAS = {
     ...Object.entries(EXAM_STD).map(([k, t]) => [k, S[k] ? n(k) : +T[k]?.have || 0, t, 5]), // loại chưa đếm trong content-check: số đếm tay ở targets.json (như content-queue)
     // JLPT 読解 (japanese-reading.md §5): đoạn reviewed / chuẩn cố định 30 đoạn × 5 cấp; trọng số 0 = chỉ cộng dòng, không đổi trọng số dòng khác (sàn exam đang 100)
     ['JLPT 読解', jaReading(), 150, 0],
+    // TOPIK II 읽기 (korean-reading.md §5): đoạn reviewed / chuẩn cố định 60 đoạn (một cấp TOPIK II); trọng số 0 như dòng JLPT
+    ['TOPIK II 읽기', koReading(), 60, 0],
     ...['a2', 'b1', 'b2', 'c1', 'c2'].map(l => [`Cambridge ${l.toUpperCase()}`, (C.CAMBRIDGE || []).filter(x => x.level === l && x.id === `${l}-t${x.n}`).length, 6, 8, 1])] }, // Cambridge: đề nạp được qua content-load (không đếm file rác); exam-format-check chặn đề lệch spec
   quality: { name: 'Chất lượng đề', err: 0, items: BN, parts: [
     ['đáp án cân bằng vị trí (lệch ≤ 3 %)', pen(bavg('posSkew'), 3, 5), 100, 15], ['đáp án đúng không lộ qua độ dài (≤ 10 %)', pen(bavg('longestIsAnswerPct'), 10, 2.5), 100, 20],

@@ -1,0 +1,23 @@
+{
+ "_doc": "Thẻ giới thiệu từ (D6, cờ wi; web/cpack/wordintro/wi.js) – mẫu Stitch 'word-intro' 2e778aee (key2, brand/stitch/v2/app/session). Chỉ dùng protos: khung là ex-frame của bài học (đầu trang + tiến độ dùng chung mọi bước). Ảnh đúng word#pos hoặc icon lớp từ vào ô hình; câu ví dụ chạm = nghe.",
+ "src": "app/session/word-intro",
+ "unwrap": ":scope > div",
+ "pageCss": true,
+ "keep": ":scope > main > section > div:nth-child(1)",
+ "protos": {
+  "lbl": { "sel": ":scope > main > p", "addClass": { ":scope": "wi-lbl" }, "text": { "New word 1 of 4": "d.t" } },
+  "card": { "sel": ":scope > main > section", "addClass": { ":scope": "wi-card", ":scope > div:nth-child(1)": "wi-pic overflow-hidden flex items-center justify-center", ":scope > p:nth-child(6)": "wi-mean" },
+   "attr": {
+    ":scope > h1": { "lang": "'en'", "id": "'wiW'" },
+    ":scope > p:nth-child(3)": { "dir": "'ltr'", "id": "'wiIpa'" },
+    ":scope > div:nth-child(4) > button:nth-child(1)": { "id": "'wiPlay'", "aria-label": "t('Nghe')" },
+    ":scope > div:nth-child(4) > button:nth-child(2)": { "id": "'wiSlow'", "aria-label": "t('Nghe chậm')" },
+    ":scope > p:nth-child(6)": { "dir": "'auto'", "id": "'wiMean'" },
+    ":scope > p:nth-child(7)": { "lang": "'en'", "id": "'wiEx'", "role": "'button'", "tabindex": "'0'", "aria-label": "t('Nghe câu')" }
+   },
+   "html": { ":scope > div:nth-child(1)": "d.pic", ":scope > p:nth-child(7)": "d.ex" },
+   "text": { "coffee": "d.w", "/ˈkɒfi/": "d.ipa", "Slow": "t('Chậm')", "cà phê": "d.m" } },
+  "coach": { "sel": ":scope > main > div", "addClass": { ":scope": "wi-coach", ":scope > div:nth-child(1)": "overflow-hidden flex items-end justify-center" }, "attr": { ":scope > div:nth-child(1)": { "aria-label": "''", "aria-hidden": "'true'" } }, "html": { ":scope > div:nth-child(1)": "d.tch" }, "text": { "Listen, then say it": "t('Nghe rồi nói theo')" } },
+  "cta": { "sel": ":scope > footer > button", "addClass": { ":scope": "wi-cta" }, "attr": { ":scope": { "id": "'lsnGo'" } }, "text": { "Got it": "t('Đã hiểu')" } }
+ }
+}

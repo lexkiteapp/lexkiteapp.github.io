@@ -1,5 +1,5 @@
 /* 📘 Bộ máy "Cách dùng từ" (thuần JS, không mạng, không chữ giao diện – chạy cả trong Node để test: scripts/test/usage.mjs).
- * Dữ liệu soạn tay theo 5 nhóm, mỗi nhóm 1 file tải lười (web/js/usage/<nhóm>.js → LK_USAGE_SRC[nhóm] = chuỗi):
+ * Dữ liệu soạn tay theo 5 nhóm, mỗi nhóm 1 file tải lười (web/cpack/usage/<nhóm>.js → LK_USAGE_SRC[nhóm] = chuỗi):
  *   p = từ + giới từ đi kèm · v = mẫu động từ (to-V / V-ing / O + to-V…) · a = trạng từ · s = cấu trúc câu · c = cặp từ dễ nhầm
  * Cú pháp mỗi dòng (gọn để soạn nhanh, dễ kiểm):
  *   @<loại> <khóa>          mở mục mới (p: a|v|n = tính/động/danh từ + giới từ; a: irr|freq|deg|time|link|focus|view|man; v/s/c: v|s|c)

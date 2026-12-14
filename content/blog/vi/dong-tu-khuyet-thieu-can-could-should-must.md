@@ -56,7 +56,7 @@ publishAt: 2027-03-14T07:25:00+07:00
 
 {{diagram: d1 | Chủ ngữ + modal + động từ nguyên mẫu không to: công thức đúng với mọi động từ khuyết thiếu}}
 
-*Have to* và *need to* không phải động từ khuyết thiếu "thật" nên vẫn chia theo ngôi và dùng *do/does*: *She **has to** work. Do you **have to** wear a uniform?*
+*Have to* và *need to* không phải động từ khuyết thiếu "thật" nên vẫn chia theo ngôi và dùng *do/does*: *She **has to** work. Do you **have to** wear a uniform?* Với thói quen trong quá khứ, *would* và *used to* gần nghĩa nhưng không thay thế được nhau mọi lúc, xem [cách dùng used to, would và be used to](/vi/blog/used-to-would-va-be-used-to/).
 
 ## Can, could, be able to: khả năng và xin phép
 
@@ -125,6 +125,8 @@ Lưu ý: phủ định của *must* khi suy đoán là ***can't***, không phả
 - ***needn't have + V3*** = lẽ ra không cần (nhưng đã làm): *You needn't have brought a gift.*
 
 Nhóm này kết hợp rất tốt với câu điều kiện loại 3. Ôn lại trong [bài câu điều kiện](/vi/blog/cau-dieu-kien-trong-tieng-anh/).
+
+Muốn luyện sâu cách chọn giữa must have, might have và can't have, anh/chị xem bài [suy đoán với must have, might have, can't have](/vi/blog/suy-doan-voi-must-have-might-have-cant-have/).
 
 ## Động từ khuyết thiếu trong IELTS
 

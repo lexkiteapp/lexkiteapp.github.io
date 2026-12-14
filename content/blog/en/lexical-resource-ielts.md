@@ -46,7 +46,7 @@ publishAt: 2027-06-09T20:55:00+05:30
 ---
 When people say "I need a bigger vocabulary for IELTS," they usually mean a list of difficult words. But **lexical resource IELTS** scoring is more than hard words. It is one of the four marking criteria in both Writing and Speaking, and it measures how well you can use words and phrases to say what you mean. Learning to improve this one criterion can raise your overall band, and it often needs a smarter method, not more hours.
 
-This guide explains what examiners look for, the difference between range and accuracy, common traps and a practical weekly plan.
+This guide explains what examiners look for, the difference between range and accuracy, common traps and a practical weekly plan. For topic-specific range, see our [IELTS vocabulary for work](/en/blog/ielts-vocabulary-for-work/), which covers careers, jobs and the collocations that fit them.
 
 ## What is lexical resource IELTS marking?
 

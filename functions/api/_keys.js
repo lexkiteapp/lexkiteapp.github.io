@@ -1,17 +1,16 @@
 /* Kho khóa API dùng chung (Quản trị → Khóa API · docs/API-KEYS.md). Không phải route (không export onRequest…).
  *
  * Lưu trữ: D1 bảng api_keys – giá trị khóa mã hóa AES-GCM (KEYS_ENC_KEY, 32 byte base64; AAD = "apikey:<id>" → bản mã chép
- *   sang dòng khác không giải được). Trình duyệt chỉ thấy last4. Ngoài ra còn 2 nguồn chỉ đọc:
- *   · env  – biến bí mật Cloudflare (GEMINI_KEY, GROQ_API_KEY…) + binding Workers AI (env.AI): có dòng trạng thái trong api_keys
+ *   sang dòng khác không giải được). Trình duyệt chỉ thấy last4. Ngoài ra còn 1 nguồn chỉ đọc:
+ *   · env  – biến bí mật Cloudflare (OPENROUTER_API_KEY…) + binding Workers AI (env.AI): có dòng trạng thái trong api_keys
  *            (enc_key NULL, source 'env', ref = tên biến) để theo dõi sức khỏe/lượt dùng; giá trị luôn đọc từ env.
- *   · legacy – danh sách cũ D1 config 'gemini_keys'/'gemini_key' (bản rõ, hộp thoại Gemini cũ + scripts/video/library.mjs còn đọc):
- *            có KEYS_ENC_KEY → tự nhập (mã hóa) vào api_keys; không có → hiện dạng chỉ đọc trong bộ nhớ.
+ *   (14/12/2026: Groq + Gemini đã bỏ – người học chỉ được Workers AI phục vụ; kho khóa còn cho thư/dịch vụ khác.)
  * Xoay vòng: candidates(env, p) = khóa dùng được (live, không bị nghỉ, trọng số > 0) xếp theo trọng số × lượt miễn phí còn lại hôm nay,
  *   hòa điểm → xoay vòng. report(env, id, 'ok'|'err', code): 401/403/khóa sai → dead · 429/hết hạn mức → quota + nghỉ tới giờ reset ·
  *   lỗi mạng/5xx → transient (3 lần liên tiếp → nghỉ 15 phút). Kiểm sức khỏe: healthCheck() gọi endpoint rẻ nhất của từng nhà cung cấp
  *   (thủ công, lười khi mở trang quản trị > 6 h, và lười theo lưu lượng /api/ai > 24 h).
  * Không bao giờ ghi log / trả về giá trị khóa. */
-import { PROVIDERS as QP, nextMidnight, dayKey } from './_quota.js';
+import { nextMidnight, dayKey } from './_quota.js';
 import { once } from './_schema.js';
 import { aiMix, mixAlerts } from './_aimix.js';
 
@@ -23,8 +22,6 @@ const enc = new TextEncoder();
 /* Nhà cung cấp: cap = lượt miễn phí/ngày/khóa (ước lượng, null = trả phí/không rõ) · re = định dạng khóa (tự nhận diện, thứ tự quan trọng) ·
  * env = biến bí mật Cloudflare đọc chỉ-đọc · cool = thời gian nghỉ mặc định khi 429 không ghi giờ reset (ms) */
 export const PROVIDERS = {
-  gemini: { name: 'Google Gemini', cap: QP.gemini.day, re: /^(AIza[\w-]{30,}|AQ\.[\w.-]{20,})$/, env: ['GEMINI_KEY'], cool: 3600e3, tz: 'America/Los_Angeles' },
-  groq: { name: 'Groq', cap: 1000, re: /^gsk_[A-Za-z0-9]{20,}$/, env: ['GROQ_API_KEY', 'GROQ_KEY'], cool: 600e3 },
   openrouter: { name: 'OpenRouter', cap: 50, re: /^sk-or-(v1-)?[A-Za-z0-9]{20,}$/, env: ['OPENROUTER_API_KEY'], cool: 600e3 },
   anthropic: { name: 'Anthropic', cap: null, re: /^sk-ant-[\w-]{20,}$/, env: ['ANTHROPIC_API_KEY'], cool: 600e3 },
   openai: { name: 'OpenAI', cap: null, re: /^sk-(proj-|svcacct-)?[\w-]{20,}$/, env: ['OPENAI_API_KEY'], cool: 600e3 },
@@ -33,7 +30,7 @@ export const PROVIDERS = {
   'cloudflare-ai': { name: 'Cloudflare Workers AI', cap: null, re: null, env: ['CF_AI_TOKEN'], cool: 600e3 }, // token API không có tiền tố → chọn tay
 };
 export const PROVIDER_IDS = Object.keys(PROVIDERS);
-const ORDER = ['anthropic', 'openrouter', 'gemini', 'groq', 'resend', 'brevo', 'openai']; // sk-ant-/sk-or- trước sk-
+const ORDER = ['anthropic', 'openrouter', 'resend', 'brevo', 'openai']; // sk-ant-/sk-or- trước sk-
 
 /** Nhận diện nhà cung cấp theo tiền tố ('' = không rõ). Nhận cả dòng "TEN_BIEN=giá trị" và dấu nháy. */
 export function cleanKey(line) {
@@ -72,7 +69,7 @@ const last4 = v => String(v || '').slice(-4);
 let ready = false;
 export async function setupKeys(db) {
   if (ready) return;
-  await once(db, 'keys', 1, async () => { // lược đồ: chỉ chạy khi đổi phiên bản (_schema.js) – sửa CREATE/ALTER ở đây thì TĂNG số 1
+  await once(db, 'keys', 2, async () => { // lược đồ: chỉ chạy khi đổi phiên bản (_schema.js) – sửa CREATE/ALTER ở đây thì TĂNG số 2 (v2 14/12/2026: xóa khóa Groq/Gemini còn lại)
     await db.batch([
       db.prepare("CREATE TABLE IF NOT EXISTS api_keys (id TEXT PRIMARY KEY, provider TEXT NOT NULL, label TEXT, enc_key TEXT, last4 TEXT, status TEXT NOT NULL DEFAULT 'live', weight INTEGER NOT NULL DEFAULT 100, added_by TEXT, created INTEGER NOT NULL, last_ok INTEGER, last_err TEXT, err_count INTEGER NOT NULL DEFAULT 0, uses_today INTEGER NOT NULL DEFAULT 0, quota_day TEXT, cooldown_until INTEGER NOT NULL DEFAULT 0, notes TEXT, source TEXT NOT NULL DEFAULT 'db', ref TEXT, fp TEXT, checked INTEGER) WITHOUT ROWID"),
       db.prepare('CREATE INDEX IF NOT EXISTS api_keys_prov ON api_keys (provider, status)'),
@@ -81,6 +78,8 @@ export async function setupKeys(db) {
       db.prepare('CREATE TABLE IF NOT EXISTS key_alerts (kind TEXT PRIMARY KEY, level TEXT NOT NULL, provider TEXT, msg TEXT, since INTEGER NOT NULL, seen INTEGER NOT NULL, mailed INTEGER) WITHOUT ROWID'),
       db.prepare('CREATE TABLE IF NOT EXISTS key_audit (id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, email TEXT, op TEXT, ok INTEGER, detail TEXT)'),
       db.prepare('CREATE TABLE IF NOT EXISTS config (k TEXT PRIMARY KEY, v TEXT, at INTEGER, by TEXT) WITHOUT ROWID'),
+      db.prepare("DELETE FROM api_keys WHERE provider IN ('gemini', 'groq')"),
+      db.prepare("DELETE FROM config WHERE k IN ('gemini_keys', 'gemini_key')"),
     ]);
   });
   ready = true;
@@ -121,57 +120,16 @@ export async function loadPool(env, { force = false } = {}) {
     }
     const gone = rows.filter(r => r.source === 'env' && !seen.has(r.id)).map(r => r.id);
     for (const id of gone) await run(db, 'DELETE FROM api_keys WHERE id = ?', id);
-    // 2) danh sách Gemini cũ (config) → nhập mã hóa (có KEYS_ENC_KEY) hoặc chỉ đọc trong bộ nhớ
-    const legacy = await legacyList(db), mem = [];
-    if (legacy.length) {
-      rows = await all(db, 'SELECT * FROM api_keys');
-      const fps = new Set(rows.map(r => r.fp));
-      for (const x of legacy) {
-        const fp = await fingerprint(x.k); if (fps.has(fp)) continue; fps.add(fp);
-        if (encReady(env)) {
-          const id = newId();
-          await run(db, "INSERT INTO api_keys (id, provider, label, enc_key, last4, status, weight, added_by, created, source, fp) VALUES (?, 'gemini', 'Gemini (legacy)', ?, ?, 'live', 100, ?, ?, 'db', ?)", id, await encryptKey(env, id, x.k), last4(x.k), String(x.by || 'legacy').slice(0, 120), +x.at || now, fp);
-          vals.set(id, x.k); changed = true;
-        } else {
-          const id = 'legacy:' + fp.slice(0, 10);
-          mem.push({ id, provider: 'gemini', label: 'Gemini (legacy config)', enc_key: null, last4: last4(x.k), status: 'live', weight: 100, added_by: x.by || 'legacy', created: +x.at || 0, last_ok: null, last_err: null, err_count: 0, uses_today: 0, quota_day: null, cooldown_until: 0, notes: null, source: 'legacy', ref: null, fp, checked: null });
-          vals.set(id, x.k);
-        }
-      }
-    }
     if (changed || gone.length) rows = await all(db, 'SELECT * FROM api_keys');
-    // giữ trạng thái bộ nhớ của dòng legacy (không có trong D1) qua các lần nạp
-    const old = new Map(P.rows.filter(r => r.source === 'legacy').map(r => [r.id, r]));
-    rows = [...rows, ...mem.map(r => old.get(r.id) || r)];
     for (const r of rows) if (r.source === 'db' && P.vals.has(r.id) && !vals.has(r.id)) vals.set(r.id, P.vals.get(r.id));
     P = { at: now, rows, vals, health: +(await getMeta(db, 'keys:health')) || 0 };
   } catch (e) { P.at = now; }
   return P;
 }
-async function legacyList(db) {
-  const rows = await all(db, "SELECT k, v, at, by FROM config WHERE k IN ('gemini_keys', 'gemini_key')");
-  let list = []; const many = rows.find(r => r.k === 'gemini_keys'), one = rows.find(r => r.k === 'gemini_key');
-  try { list = many ? JSON.parse(many.v) : []; } catch (e) { list = []; }
-  if (one && one.v) list.unshift({ k: one.v, at: one.at, by: one.by });
-  return list.filter(x => x && typeof x.k === 'string' && x.k.trim()).map(x => ({ ...x, k: x.k.trim() }));
-}
-/** Gỡ khóa khỏi danh sách cũ (config) theo dấu vân tay – để xóa ở trình quản lý không bị nhập lại */
-export async function dropLegacy(db, fps) {
-  const set = new Set(fps); if (!set.size) return 0;
-  const rows = await all(db, "SELECT k, v FROM config WHERE k IN ('gemini_keys', 'gemini_key')"); let n = 0;
-  for (const r of rows) {
-    if (r.k === 'gemini_key') { if (r.v && set.has(await fingerprint(String(r.v).trim()))) { await run(db, "DELETE FROM config WHERE k = 'gemini_key'"); n++; } continue; }
-    let list = []; try { list = JSON.parse(r.v) || []; } catch (e) { continue; }
-    const keep = []; for (const x of list) { if (x && x.k && set.has(await fingerprint(String(x.k).trim()))) n++; else keep.push(x); }
-    if (keep.length !== list.length) await run(db, "UPDATE config SET v = ?, at = ? WHERE k = 'gemini_keys'", JSON.stringify(keep), Date.now());
-  }
-  return n;
-}
-
 // ---------- Chọn khóa ----------
 export const usesToday = (r, now = Date.now()) => (r.quota_day === dayKey(now) ? +r.uses_today || 0 : 0);
 export const capOf = r => (r.id === 'env:AI' ? null : (PROVIDERS[r.provider] || {}).cap ?? null);
-/** Trạng thái hiển thị: quota đã hết giờ nghỉ → live; env/legacy giữ status thật (lọc 'env' theo source) */
+/** Trạng thái hiển thị: quota đã hết giờ nghỉ → live; env giữ status thật (lọc 'env' theo source) */
 export function effStatus(r, now = Date.now()) { if (r.status === 'quota' && !(+r.cooldown_until > now)) return 'live'; return r.status || 'live'; }
 export const usable = (r, now = Date.now()) => r.status !== 'disabled' && r.status !== 'dead' && !(+r.cooldown_until > now) && (+r.weight || 0) > 0;
 const score = (r, now) => { const c = capOf(r); return (+r.weight || 0) * (c ? Math.max(0, c - usesToday(r, now)) : 1); };
@@ -214,19 +172,11 @@ export async function poolCount(env, provider) {
   for (const r of p.rows) if (r.provider === provider && r.status !== 'disabled' && r.status !== 'dead' && (r.id === 'env:AI' || r.source !== 'db' || r.enc_key)) { if (r.fp && fps.has(r.fp)) continue; if (r.fp) fps.add(r.fp); n++; }
   return n;
 }
-/** Khóa (giá trị) đang nghỉ/hỏng theo bộ nhớ isolate – cho hộp thoại Gemini cũ */
-export function coolingValue(v, now = Date.now()) { for (const [id, x] of P.vals) if (x === v) { const r = P.rows.find(y => y.id === id); if (r && !usable(r, now)) return true; } return false; }
 export function isUsable(id, now = Date.now()) { const r = P.rows.find(x => x.id === id); return !r || usable(r, now); }
 
 // ---------- Báo kết quả ----------
-/** Giờ reset hạn mức ngày: Gemini = 0 h giờ Thái Bình Dương; còn lại 0 h UTC */
-export function nextReset(provider, now = Date.now()) {
-  const tz = (PROVIDERS[provider] || {}).tz; if (!tz) return nextMidnight(now);
-  try {
-    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(new Date(now)).map(x => [x.type, x.value]));
-    return now - ((+parts.hour % 24) * 3600 + +parts.minute * 60 + +parts.second) * 1000 - (now % 1000) + DAY;
-  } catch (e) { return nextMidnight(now); }
-}
+/** Giờ reset hạn mức ngày: 0 h UTC (không còn nhà cung cấp theo giờ Thái Bình Dương). */
+export function nextReset(provider, now = Date.now()) { return nextMidnight(now); }
 /** Phân loại lỗi → { kind: ok|dead|quota|transient|error, until? }
  * @param {string} provider @param {any} code @param {string} [text] @param {{ retryAfter?: any, ping?: boolean, now?: number }} [opt] */
 export function classify(provider, code, text = '', opt = {}) {
@@ -254,7 +204,7 @@ export async function report(env, id, outcome, code, extra = {}) {
     const c = outcome === 'ok' ? { kind: 'ok' } : classify(r.provider, code, extra.text, { retryAfter: extra.retryAfter, ping: extra.ping, now });
     if (c.kind === 'ok') {
       Object.assign(r, { uses_today: usesToday(r, now) + (extra.ping ? 0 : 1), quota_day: today, last_ok: now, err_count: 0, cooldown_until: 0, status: r.status === 'disabled' ? 'disabled' : 'live', checked: extra.ping ? now : r.checked });
-      if (r.source !== 'legacy' && db) await run(db, 'UPDATE api_keys SET status = ?, last_ok = ?, err_count = 0, uses_today = ?, quota_day = ?, cooldown_until = 0, checked = ? WHERE id = ?', r.status, now, r.uses_today, today, r.checked || null, id);
+      if (db) await run(db, 'UPDATE api_keys SET status = ?, last_ok = ?, err_count = 0, uses_today = ?, quota_day = ?, cooldown_until = 0, checked = ? WHERE id = ?', r.status, now, r.uses_today, today, r.checked || null, id);
       return { kind: 'ok', status: r.status };
     }
     r.err_count = (+r.err_count || 0) + 1; r.last_err = (String(code || 'net') + ' ' + c.kind).slice(0, 40); // chỉ mã + loại – không lưu thông điệp (có thể chứa dữ liệu nhà cung cấp)
@@ -262,7 +212,7 @@ export async function report(env, id, outcome, code, extra = {}) {
     if (c.kind === 'quota') { if (r.status !== 'disabled') r.status = 'quota'; r.cooldown_until = c.until; }
     if (c.kind === 'transient' && r.err_count >= NET_STRIKES) r.cooldown_until = now + NET_COOL;
     if (extra.ping) r.checked = now;
-    if (r.source !== 'legacy' && db) {
+    if (db) {
       await db.batch([
         db.prepare('UPDATE api_keys SET status = ?, err_count = ?, last_err = ?, cooldown_until = ?, checked = ? WHERE id = ?').bind(r.status, r.err_count, r.last_err, +r.cooldown_until || 0, r.checked || null, id),
         db.prepare('INSERT INTO api_key_events (at, key_id, provider, kind, code) VALUES (?, ?, ?, ?, ?)').bind(now, id, r.provider, c.kind, String(code || 'net').slice(0, 12)),
@@ -276,16 +226,9 @@ export async function report(env, id, outcome, code, extra = {}) {
 }
 
 // ---------- Kiểm sức khỏe ----------
-/** Gọi Gemini qua Worker ghim tại Mỹ (env.GEM) nếu có, không thì gọi thẳng (dùng chung với ai.js) */
-export async function gemFetch(env, path, key, body, method = 'POST') {
-  if (env.GEM) return env.GEM.fetch('https://gem.internal/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ path, method, key, body }) });
-  return fetch('https://generativelanguage.googleapis.com/v1beta/' + path, { method, headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: method === 'GET' ? undefined : JSON.stringify(body) });
-}
 const bearer = k => ({ headers: { Authorization: 'Bearer ' + k } });
 /** Endpoint rẻ nhất (miễn phí, không tốn lượt) của từng nhà cung cấp */
 export const PING = {
-  gemini: (env, k) => gemFetch(env, 'models/gemini-2.5-flash', k, null, 'GET'),
-  groq: (env, k) => fetch('https://api.groq.com/openai/v1/models', bearer(k)),
   openrouter: (env, k) => fetch('https://openrouter.ai/api/v1/key', bearer(k)),
   anthropic: (env, k) => fetch('https://api.anthropic.com/v1/models?limit=1', { headers: { 'x-api-key': k, 'anthropic-version': '2023-06-01' } }),
   openai: (env, k) => fetch('https://api.openai.com/v1/models', bearer(k)),
@@ -295,7 +238,7 @@ export const PING = {
 };
 const timeout = (p, ms) => Promise.race([p, new Promise((y, n) => setTimeout(() => n(new Error('timeout')), ms))]);
 /** Kiểm các khóa (ids hoặc mọi khóa chưa tắt) – song song tối đa 4, tối đa HEALTH_BATCH khóa/lần (kiểm lâu nhất trước).
- *  03/11: kho có ~200 khóa (GEMINI_POOL + GROQ_POOL nhập từ CI) – Pages Functions miễn phí chỉ cho 50 subrequest + 50 truy vấn D1/lượt,
+ *  03/11: kho có ~200 khóa (từng nhập từ CI) – Pages Functions miễn phí chỉ cho 50 subrequest + 50 truy vấn D1/lượt,
  *  nên mỗi lượt kiểm 1 lô; 'keys:health' chỉ cập nhật khi lô đã phủ hết → lần kiểm lười sau (≥ 1 giờ) làm tiếp lô kế. → [{ id, status, kind }] */
 export const HEALTH_BATCH = 16;
 export async function healthCheck(env, { ids = null } = {}) {
@@ -346,7 +289,7 @@ const SORTS = { uses: r => r.uses_today, last_ok: r => r.last_ok || 0, errors: r
 export function filterRows(rows, f = {}) {
   const prov = String(f.provider || ''), st = String(f.status || '').replace(/^die$/, 'dead'), q = String(f.q || '').trim().toLowerCase();
   let out = rows.filter(r => (!prov || prov === 'all' || r.provider === prov)
-    && (!st || st === 'all' || (st === 'env' ? r.source === 'env' || r.source === 'legacy' : r.status === st))
+    && (!st || st === 'all' || (st === 'env' ? r.source === 'env' : r.status === st))
     && (!q || [r.label, r.last4, r.id, r.provider, r.notes].some(x => String(x || '').toLowerCase().includes(q))));
   const key = SORTS[f.sort] || SORTS.created, dir = f.dir === 'asc' ? 1 : -1;
   out = out.sort((a, b) => { const x = key(a), y = key(b); return (x < y ? -1 : x > y ? 1 : 0) * dir || String(a.id).localeCompare(String(b.id)); });

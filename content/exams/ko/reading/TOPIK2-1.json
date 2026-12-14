@@ -1,0 +1,860 @@
+{
+ "v": 1,
+ "exam": "TOPIK II",
+ "lv": "TOPIK2",
+ "batch": 1,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ko-TOPIK2-1-ko2-tteokguk-1",
+   "ko-TOPIK2-1-ko2-kkulbeol-1",
+   "ko-TOPIK2-1-ko2-penguin-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-06"
+ },
+ "passages": [
+  {
+   "pid": "ko2-gimbap",
+   "type": "short",
+   "text": "김밥은 소금과 참기름으로 간한 밥을 구운 김 위에 얇게 펴고 여러 가지 재료를 넣어 돌돌 만 뒤 먹기 좋은 크기로 썰어 낸 음식이다. 속재료로는 일반적으로 단무지, 달걀, 당근, 맛살, 시금치, 어묵, 우엉, 햄 등을 사용하며, 재료와 조리법에 따라 다양한 종류로 만들 수 있다.\n김밥은 휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다. 오늘날에는 분식점과 김밥 전문점, 편의점 등에서도 판매되는 대표적인 한국의 간편식으로 자리 잡았다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "김밥",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EA%B9%80%EB%B0%A5&oldid=42933985",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 42933985,
+    "edit": "trích 4 câu nguyên văn, giữ thứ tự gốc, từ phần: mở đầu; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-gimbap-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "김밥은 식초와 설탕으로 간한 밥을 김 위에 펴서 만든다.",
+      "김밥은 들고 다니며 먹기 편해서 소풍 때 많이 먹는다.",
+      "김밥의 속재료는 정해져 있어서 바꿀 수 없다.",
+      "김밥은 지금은 김밥 전문점에서만 살 수 있다."
+     ],
+     "answer": 1,
+     "evidence": "휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다",
+     "why": {
+      "en": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – gimbap is easy to carry and eat, so people love it for lunch boxes, picnics and trips.",
+      "vi": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – kimbap dễ mang theo và dễ ăn nên hay được dùng khi mang cơm hộp, đi dã ngoại, du lịch.",
+      "es": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – el gimbap es fácil de llevar y comer, por eso se toma mucho en fiambreras, excursiones y viajes.",
+      "pt": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – o gimbap é fácil de levar e comer, por isso é comum em marmitas, piqueniques e viagens.",
+      "fr": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – le gimbap se transporte et se mange facilement : on l’apprécie en pique-nique, en voyage ou en boîte-repas.",
+      "de": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – Gimbap lässt sich leicht mitnehmen und essen, daher ist es beliebt für Lunchboxen, Ausflüge und Reisen.",
+      "id": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – gimbap mudah dibawa dan dimakan, jadi sering dinikmati untuk bekal, piknik, dan perjalanan.",
+      "th": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – คิมบับพกพาและกินง่าย จึงนิยมกินเป็นข้าวกล่อง ตอนปิกนิก และตอนเดินทาง",
+      "zh": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – 紫菜包饭便于携带和食用，所以常在便当、郊游和旅行时吃。",
+      "ja": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – キンパは持ち運びも食べるのも簡単なので、弁当や遠足、旅行のときによく食べます。",
+      "ko": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – 김밥은 들고 다니며 먹기 쉬워서 도시락, 소풍, 여행 때 즐겨 먹어요.",
+      "hi": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – किम्बाप ले जाने और खाने में आसान है, इसलिए टिफ़िन, पिकनिक और यात्रा में खूब खाया जाता है।",
+      "ar": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – الكيمباب سهل الحمل والأكل، لذلك يُؤكل كثيرًا في علب الغداء والنزهات والرحلات.",
+      "ru": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – кимпаб удобно брать с собой и есть, поэтому его любят брать на пикники и в поездки.",
+      "tr": "(2) “휴대와 섭취가 간편하여 도시락이나 소풍, 여행 때 즐겨 먹는 음식이다” – gimbap kolay taşınıp yenir; bu yüzden beslenme çantasında, piknikte ve yolculukta çok yenir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-danpung",
+   "type": "short",
+   "text": "통상 하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다.\n가을에 잎이 노화하면서 엽록소가 분해되면 녹색이 옅어진다. 이때 잎에 남아 있는 카로티노이드 계열 색소가 드러나 노란색을 띤다. 일부 식물의 잎에서는 이 시기에 안토시아닌이 새로 합성되어 붉은색을 띤다. 잎의 색조는 여러 색소의 양과 조합에 따라 달라진다.\n단풍놀이: 중국, 일본, 한국 등 동아시아에서는 단풍이 드는 시기가 되면 산이나 공원 등으로 단풍놀이를 간다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "단풍",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%8B%A8%ED%92%8D&oldid=42854483",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 42854483,
+    "edit": "trích 6 câu nguyên văn, giữ thứ tự gốc, từ phần: mở đầu, 원인, 문화; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-danpung-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "잎이 노란색이 되는 것은 새로운 색소가 만들어지기 때문이다.",
+      "모든 식물의 잎은 가을에 붉은색으로 변한다.",
+      "단풍놀이는 한국에만 있는 문화이다.",
+      "단풍은 하루 최저기온이 5도 이하로 내려가면 들기 시작한다."
+     ],
+     "answer": 3,
+     "evidence": "하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다",
+     "why": {
+      "en": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – leaves start to turn once the daily low falls to 5 °C or below; yellow comes from pigments already in the leaf.",
+      "vi": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – lá bắt đầu đổi màu khi nhiệt độ thấp nhất trong ngày xuống 5 °C trở xuống; màu vàng là do sắc tố vốn có trong lá.",
+      "es": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – las hojas empiezan a cambiar cuando la mínima diaria baja a 5 °C o menos; el amarillo viene de pigmentos que ya estaban.",
+      "pt": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – as folhas começam a mudar quando a mínima diária cai para 5 °C ou menos; o amarelo vem de pigmentos que já existiam.",
+      "fr": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – les feuilles changent de couleur quand la minimale du jour descend à 5 °C ou moins ; le jaune vient de pigments déjà présents.",
+      "de": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – Das Laub färbt sich, sobald das Tagesminimum auf 5 °C oder darunter fällt; Gelb stammt von schon vorhandenen Farbstoffen.",
+      "id": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – daun mulai berubah warna saat suhu terendah harian turun ke 5 °C atau kurang; warna kuning berasal dari pigmen yang sudah ada.",
+      "th": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – ใบไม้เริ่มเปลี่ยนสีเมื่ออุณหภูมิต่ำสุดของวันลดลงถึง 5 °C หรือต่ำกว่า ส่วนสีเหลืองมาจากสารสีที่มีอยู่แล้วในใบ",
+      "zh": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – 日最低气温降到5 °C以下时树叶开始变色；黄色来自叶中原有的色素。",
+      "ja": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – 一日の最低気温が5 °C以下になると紅葉が始まります。黄色はもともと葉にある色素によるものです。",
+      "ko": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – 하루 최저기온이 5도 이하가 되면 단풍이 들기 시작해요. 노란색은 원래 잎에 있던 색소 때문이에요.",
+      "hi": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – दिन का न्यूनतम तापमान 5 °C या कम होने पर पत्ते रंग बदलने लगते हैं; पीला रंग पत्ती में पहले से मौजूद रंजक से आता है।",
+      "ar": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – تبدأ الأوراق بالتلوّن عندما تنخفض الصغرى اليومية إلى 5 °C أو أقل؛ والأصفر يأتي من أصباغ موجودة أصلًا.",
+      "ru": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – листья начинают менять цвет, когда суточный минимум опускается до 5 °C и ниже; жёлтый цвет дают уже имеющиеся пигменты.",
+      "tr": "(4) “하루 최저기온이 5도 이하로 떨어지면 단풍이 물들기 시작한다” – günlük en düşük sıcaklık 5 °C’ye veya altına inince yapraklar renk değiştirmeye başlar; sarı renk zaten var olan pigmentlerden gelir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-tteokguk",
+   "type": "medium",
+   "text": "떡국은 떡을 넣어 끓인 국으로, 한국의 전통 음식이다. 멥쌀가루를 쪄서 떡메로 친 뒤 길게 뽑아 만든 가래떡을 얇고 어슷하게 썰어 장국에 넣고 끓인 음식으로, 주로 쇠고기나 닭고기 육수를 사용하며, 지역에 따라 꿩고기나 해산물 등으로 국물을 내기도 한다. 고기와 알고명, 김, 파 등을 고명으로 올리며, 만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다.\n떡국은 설날 아침에 먹는 대표적인 명절 음식이자 정월의 시식이다. 설날 차례상에 올리기도 하며, 현대에는 양력 새해 첫날에 먹기도 한다. \"떡국을 먹다\"라는 말이 \"설을 쇠어 나이를 한 살 더 먹는다\"는 뜻으로 쓰이기도 한다.\n과거에는 설날을 앞두고 집집마다 쌀을 불려 방앗간에서 가래떡을 만들거나 직접 떡메로 쳐서 준비하였다. 떡메로 친 떡을 손으로 길게 늘여 가래떡을 만드는 과정은 상당한 노동이 필요했으며, 설날을 앞두고 많은 양을 미리 준비하였다. 오늘날에는 기계로 만든 가래떡과 미리 썰어 포장한 떡국떡을 쉽게 구할 수 있다. 현대에 떡국은 설날뿐 아니라 일상적인 식사로도 널리 먹는 음식이 되었다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "떡국",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%96%A1%EA%B5%AD&oldid=42919530",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 42919530,
+    "edit": "trích 10 câu nguyên văn, giữ thứ tự gốc, từ phần: mở đầu, 역사; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-tteokguk-1",
+     "section": "read",
+     "type": "medium",
+     "q": "‘떡국을 먹다’라는 말의 뜻으로 알맞은 것을 고르십시오.",
+     "options": [
+      "나이를 한 살 더 먹다",
+      "설날에 조상께 차례를 지내다",
+      "새해에 떡을 많이 만들다",
+      "아침 식사를 든든하게 하다"
+     ],
+     "answer": 0,
+     "evidence": "설을 쇠어 나이를 한 살 더 먹는다",
+     "why": {
+      "en": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – the phrase means celebrating the Lunar New Year and becoming one year older.",
+      "vi": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – câu này có nghĩa là đón Tết và thêm một tuổi.",
+      "es": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – la expresión significa celebrar el Año Nuevo lunar y cumplir un año más.",
+      "pt": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – a expressão significa celebrar o Ano Novo lunar e ficar um ano mais velho.",
+      "fr": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – l’expression signifie fêter le Nouvel An lunaire et prendre un an de plus.",
+      "de": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – die Wendung bedeutet, das Mondneujahr zu feiern und ein Jahr älter zu werden.",
+      "id": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – ungkapan ini berarti merayakan Tahun Baru Imlek dan bertambah umur satu tahun.",
+      "th": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – สำนวนนี้หมายถึงฉลองวันขึ้นปีใหม่ตามจันทรคติและอายุเพิ่มขึ้นหนึ่งปี",
+      "zh": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – 这句话的意思是过了春节，又长了一岁。",
+      "ja": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – この表現は、旧正月を迎えて一つ年をとるという意味です。",
+      "ko": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – 설을 지내고 나이를 한 살 더 먹는다는 뜻이에요.",
+      "hi": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – इस मुहावरे का अर्थ है नया चंद्र वर्ष मनाना और एक साल बड़ा होना।",
+      "ar": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – تعني العبارة الاحتفال برأس السنة القمرية والتقدّم في العمر سنة.",
+      "ru": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – выражение значит встретить Новый год по лунному календарю и стать на год старше.",
+      "tr": "(1) “설을 쇠어 나이를 한 살 더 먹는다” – deyim, Ay Yeni Yılı’nı kutlayıp bir yaş büyümek anlamına gelir."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-tteokguk-2",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "떡국의 국물은 반드시 쇠고기로만 만든다.",
+      "떡국은 설날에만 먹을 수 있는 음식이다.",
+      "떡국에 만두를 함께 넣어 먹기도 한다.",
+      "떡국은 양력 새해 첫날에는 먹지 않는다."
+     ],
+     "answer": 2,
+     "evidence": "만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다",
+     "why": {
+      "en": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – tteokguk is sometimes cooked with dumplings as tteok-mandutguk; the broth varies by region.",
+      "vi": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – canh bánh gạo đôi khi được nấu cùng bánh xếp thành tteok-mandutguk; nước dùng khác nhau tùy vùng.",
+      "es": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – a veces el tteokguk se cocina con empanadillas (tteok-mandutguk); el caldo cambia según la región.",
+      "pt": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – às vezes o tteokguk é feito com bolinhos (tteok-mandutguk); o caldo varia conforme a região.",
+      "fr": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – on cuisine parfois le tteokguk avec des raviolis (tteok-mandutguk) ; le bouillon varie selon les régions.",
+      "de": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – Tteokguk wird manchmal mit Teigtaschen als Tteok-Mandutguk gekocht; die Brühe ist je nach Region verschieden.",
+      "id": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – tteokguk kadang dimasak bersama pangsit menjadi tteok-mandutguk; kuahnya berbeda menurut daerah.",
+      "th": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – บางครั้งต็อกกุกต้มรวมกับเกี๊ยวเป็นต็อกมันดุกุก ส่วนน้ำซุปต่างกันไปตามท้องถิ่น",
+      "zh": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – 年糕汤有时会加饺子煮成年糕饺子汤；汤底因地区而异。",
+      "ja": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – トックはマンドゥを入れてトッマンドゥックにすることもあります。だしは地域によって違います。",
+      "ko": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – 떡국에 만두를 넣어 떡만둣국으로 먹기도 해요. 국물은 지역마다 달라요.",
+      "hi": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – तोक्कुक को कभी-कभी डम्पलिंग के साथ तोक-मान्दुत्कुक बनाया जाता है; शोरबा क्षेत्र के अनुसार बदलता है।",
+      "ar": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – يُطهى التوكّوك أحيانًا مع الزلابية باسم توك-ماندوتكوك، ويختلف المرق حسب المنطقة.",
+      "ru": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – ттоккук иногда варят с пельменями (ттокманду-ккук); бульон зависит от региона.",
+      "tr": "(3) “만두를 함께 넣어 끓인 떡만둣국으로 먹기도 한다” – tteokguk bazen mantıyla birlikte tteok-mandutguk olarak pişirilir; et suyu bölgeye göre değişir."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-tteokguk-3",
+     "section": "read",
+     "type": "medium",
+     "q": "과거와 오늘날의 떡국 준비에 대한 설명으로 알맞은 것을 고르십시오.",
+     "options": [
+      "과거에는 떡국떡을 가게에서 쉽게 살 수 있었다.",
+      "과거에는 가래떡을 만드는 데 많은 노동이 필요했다.",
+      "오늘날에는 집집마다 떡메로 떡을 친다.",
+      "오늘날에는 떡국을 명절에만 먹는다."
+     ],
+     "answer": 1,
+     "evidence": "가래떡을 만드는 과정은 상당한 노동이 필요했으며",
+     "why": {
+      "en": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – making garaetteok by hand used to take a lot of work; today ready-cut rice cakes are easy to buy.",
+      "vi": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – trước đây làm bánh gạo dài bằng tay rất vất vả; ngày nay dễ mua bánh đã cắt sẵn.",
+      "es": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – antes hacer garaetteok a mano costaba mucho trabajo; hoy es fácil comprarlo ya cortado.",
+      "pt": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – antes fazer garaetteok à mão dava muito trabalho; hoje é fácil comprá-lo já cortado.",
+      "fr": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – autrefois, faire le garaetteok à la main demandait beaucoup de travail ; aujourd’hui on l’achète déjà coupé.",
+      "de": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – früher kostete das Herstellen von Garaetteok von Hand viel Arbeit; heute kauft man es fertig geschnitten.",
+      "id": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – dulu membuat garaetteok dengan tangan butuh banyak tenaga; kini kue beras potong mudah dibeli.",
+      "th": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – สมัยก่อนการทำต็อกแท่งยาวด้วยมือต้องใช้แรงมาก ปัจจุบันซื้อต็อกหั่นสำเร็จได้ง่าย",
+      "zh": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – 过去手工做长条年糕非常费力；如今切好的年糕很容易买到。",
+      "ja": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – 昔はカレトックを手で作るのに大変な労力が必要でしたが、今は切った餅が簡単に買えます。",
+      "ko": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – 예전에는 가래떡을 만드는 데 힘이 많이 들었지만, 지금은 썰어 놓은 떡국떡을 쉽게 사요.",
+      "hi": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – पहले हाथ से गारेत्तोक बनाने में बहुत मेहनत लगती थी; आज कटे हुए राइस केक आसानी से मिलते हैं।",
+      "ar": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – كان صنع الغارايتّوك يدويًا يتطلب جهدًا كبيرًا، أما اليوم فيُشترى مقطّعًا بسهولة.",
+      "ru": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – раньше делать гараэттток вручную было очень трудно; сегодня нарезанные рисовые палочки легко купить.",
+      "tr": "(2) “가래떡을 만드는 과정은 상당한 노동이 필요했으며” – eskiden garaetteok’u elle yapmak çok emek isterdi; bugün dilimlenmiş pirinç keki kolayca alınıyor."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-rainbow",
+   "type": "medium",
+   "text": "완전한 무지개는 보통 두 개의 무지개로 되어 있다. 안쪽에 있는 선명한 무지개를 1차무지개라고 하는데, 1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다. 1차 무지개보다 덜 뚜렷한 2차 무지개는 1차 무지개의 바깥쪽에 나타나는데, 2차 무지개는 햇빛이 물방울 속에서 두 번 반사한 뒤에 생긴다. 그러므로 색깔의 순서가 1차 무지개와는 반대로, 안쪽이 빨간색이고 바깥쪽이 보라색이다. 태양이 높이 뜰수록 무지개의 높이는 낮아진다. 만약 태양의 고도가 40°보다 높으면 무지개는 보이지 않으며, 태양이 수평선 가까이에 있을 때 가장 잘 보인다.\n1차 무지개와 2차 무지개가 함께 뜬 것을 묶어 쌍무지개라고 부른다.\n각 색깔띠의 넓이는 일정하지 않고, 무지개가 생긴 곳의 빗방울 크기에 따라 결정되는데, 빗방울이 클수록 띠가 좁다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "무지개",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%AC%B4%EC%A7%80%EA%B0%9C&oldid=42262992",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 42262992,
+    "edit": "trích 8 câu nguyên văn, giữ thứ tự gốc, từ phần: 종류, 2차 무지개, 띠의 두께; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-rainbow-1",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "2차 무지개는 1차 무지개보다 더 선명하다.",
+      "2차 무지개는 1차 무지개의 안쪽에 나타난다.",
+      "무지개의 색깔띠는 모두 넓이가 같다.",
+      "1차 무지개는 바깥쪽이 빨간색이고 안쪽이 보라색이다."
+     ],
+     "answer": 3,
+     "evidence": "1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다",
+     "why": {
+      "en": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – in the primary rainbow the outer edge is red and the inner edge is violet; the secondary one is fainter and outside.",
+      "vi": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – ở cầu vồng thứ nhất, mép ngoài màu đỏ, mép trong màu tím; cầu vồng thứ hai mờ hơn và nằm bên ngoài.",
+      "es": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – en el arco primario el borde exterior es rojo y el interior violeta; el secundario es más tenue y está por fuera.",
+      "pt": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – no arco primário a borda externa é vermelha e a interna é violeta; o secundário é mais fraco e fica do lado de fora.",
+      "fr": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – dans l’arc primaire, le bord extérieur est rouge et l’intérieur violet ; l’arc secondaire est plus pâle et à l’extérieur.",
+      "de": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – beim Hauptregenbogen ist der äußere Rand rot und der innere violett; der Nebenregenbogen ist blasser und liegt außen.",
+      "id": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – pada pelangi primer tepi luar merah dan tepi dalam ungu; pelangi sekunder lebih samar dan berada di luar.",
+      "th": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – รุ้งปฐมภูมิมีขอบนอกสีแดงและขอบในสีม่วง ส่วนรุ้งทุติยภูมิจางกว่าและอยู่ด้านนอก",
+      "zh": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – 主虹外侧是红色、内侧是紫色；副虹较淡，出现在外侧。",
+      "ja": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – 主虹は外側が赤、内側が紫です。副虹はそれより薄く、外側に現れます。",
+      "ko": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – 1차 무지개는 바깥쪽이 빨간색, 안쪽이 보라색이에요. 2차 무지개는 더 흐리고 바깥쪽에 나타나요.",
+      "hi": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – प्राथमिक इंद्रधनुष का बाहरी किनारा लाल और भीतरी बैंगनी होता है; द्वितीयक फीका होता है और बाहर दिखता है।",
+      "ar": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – في القوس الأول تكون الحافة الخارجية حمراء والداخلية بنفسجية، أما الثاني فأبهت ويظهر خارجه.",
+      "ru": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – у первичной радуги внешний край красный, а внутренний фиолетовый; вторичная бледнее и находится снаружи.",
+      "tr": "(4) “1차 무지개의 가장 바깥쪽은 빨간색이고 안쪽은 보라색이다” – birincil gökkuşağında dış kenar kırmızı, iç kenar mordur; ikincil daha soluktur ve dışta görünür."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-rainbow-2",
+     "section": "read",
+     "type": "medium",
+     "q": "무지개가 잘 보이는 조건으로 알맞은 것을 고르십시오.",
+     "options": [
+      "태양이 수평선 가까이에 있을 때",
+      "태양이 아주 높이 떠 있을 때",
+      "태양의 고도가 40°보다 높을 때",
+      "공기 중에 빗방울이 전혀 없을 때"
+     ],
+     "answer": 0,
+     "evidence": "태양이 수평선 가까이에 있을 때 가장 잘 보인다",
+     "why": {
+      "en": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – a rainbow is seen best when the sun is near the horizon; if the sun is higher than 40° it cannot be seen.",
+      "vi": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – cầu vồng thấy rõ nhất khi mặt trời ở gần đường chân trời; nếu mặt trời cao hơn 40° thì không thấy.",
+      "es": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – el arcoíris se ve mejor con el sol cerca del horizonte; si el sol está a más de 40° no se ve.",
+      "pt": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – o arco-íris é mais visível com o sol perto do horizonte; se o sol estiver acima de 40°, não aparece.",
+      "fr": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – on voit le mieux l’arc-en-ciel quand le soleil est près de l’horizon ; au-dessus de 40°, il est invisible.",
+      "de": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – Ein Regenbogen ist am besten zu sehen, wenn die Sonne nahe am Horizont steht; über 40° sieht man ihn nicht.",
+      "id": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – pelangi paling jelas terlihat saat matahari dekat cakrawala; jika lebih tinggi dari 40°, pelangi tidak terlihat.",
+      "th": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – รุ้งเห็นชัดที่สุดเมื่อดวงอาทิตย์อยู่ใกล้ขอบฟ้า ถ้าดวงอาทิตย์สูงกว่า 40° จะมองไม่เห็น",
+      "zh": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – 太阳接近地平线时彩虹最清楚；太阳高度超过40°就看不到。",
+      "ja": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – 太陽が地平線の近くにあるとき最もよく見え、40°より高いと見えません。",
+      "ko": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – 태양이 수평선 가까이에 있을 때 가장 잘 보이고, 고도가 40°보다 높으면 보이지 않아요.",
+      "hi": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – सूर्य क्षितिज के पास हो तो इंद्रधनुष सबसे अच्छा दिखता है; 40° से ऊँचा हो तो नहीं दिखता।",
+      "ar": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – يُرى قوس قزح أفضل ما يكون والشمس قرب الأفق، ولا يُرى إذا ارتفعت الشمس فوق 40°.",
+      "ru": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – радугу лучше всего видно, когда солнце у горизонта; если солнце выше 40°, её не видно.",
+      "tr": "(1) “태양이 수평선 가까이에 있을 때 가장 잘 보인다” – gökkuşağı en iyi güneş ufka yakınken görülür; güneş 40°’den yüksekse görünmez."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-jangma",
+   "type": "medium",
+   "text": "장마는 6월 하순에서 7월 하순의 여름에 걸쳐 동아시아에서 습한 공기가 전선을 형성하며 남북으로 오르내리면서 많은 비를 내리는 현상을 가리키는 말로, 그 시기를 장마철이라 한다.\n장마전선은 규칙적으로 북쪽으로 올라가는 것이 아니고, 남쪽과 북쪽의 고기압 세력에 따라 남쪽과 북쪽을 오르락내리락하게 된다. 장마 초기에는 보슬비가 계속 내려 저온현상이 나타난다. 그 뒤에 북태평양 고기압의 세력이 커져서 장마전선이 한국에 상륙하면 강한 비가 내리기도 한다. 장마 기간에도 북쪽 고기압의 세력이 한때 커지면 시원하고 맑은 날씨가 된다. 그러나 맑은 날씨는 오래 가지 않는다. 특히 장마전선이 태풍과 만나서 상호작용을 하게 되면, 집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다.\n가을에 북태평양 고기압이 약해지고 대륙의 찬 고기압 세력이 강해지면서 전선이 남하하면서 여름 장마와 비슷한 궂은 날씨를 만들기도 한다. 여름 장마처럼 뚜렷하지는 않다. 특히 이 무렵은 한반도에 태풍이 자주 찾아올 무렵이라 피해를 주기도 한다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "장마",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EC%9E%A5%EB%A7%88&oldid=42539299",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 42539299,
+    "edit": "trích 10 câu nguyên văn, giữ thứ tự gốc, từ phần: mở đầu, 개요, 가을장마; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-jangma-1",
+     "section": "read",
+     "type": "medium",
+     "q": "장마 기간의 날씨에 대한 설명으로 알맞은 것을 고르십시오.",
+     "options": [
+      "장마 초기에는 강한 비가 짧게 내린다.",
+      "장마 기간에는 맑은 날이 하루도 없다.",
+      "장마 기간에 맑은 날씨가 되어도 오래 가지 않는다.",
+      "장마전선은 규칙적으로 북쪽으로만 올라간다."
+     ],
+     "answer": 2,
+     "evidence": "그러나 맑은 날씨는 오래 가지 않는다",
+     "why": {
+      "en": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – even in the rainy season it can turn clear when the northern high pressure grows, but that weather does not last.",
+      "vi": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – ngay trong mùa mưa trời có thể quang khi áp cao phía bắc mạnh lên, nhưng thời tiết đẹp không kéo dài.",
+      "es": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – incluso en la temporada de lluvias puede despejar si crece la alta presión del norte, pero no dura mucho.",
+      "pt": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – mesmo na estação das chuvas o céu pode abrir quando a alta pressão do norte cresce, mas isso não dura.",
+      "fr": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – même pendant la saison des pluies, le ciel peut se dégager quand l’anticyclone du nord se renforce, mais cela ne dure pas.",
+      "de": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – auch in der Regenzeit kann es aufklaren, wenn das nördliche Hoch stärker wird, doch das hält nicht lange an.",
+      "id": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – bahkan di musim hujan cuaca bisa cerah saat tekanan tinggi utara menguat, tetapi tidak berlangsung lama.",
+      "th": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – แม้ในฤดูมรสุมอากาศอาจแจ่มใสเมื่อความกดอากาศสูงทางเหนือแรงขึ้น แต่ก็อยู่ได้ไม่นาน",
+      "zh": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – 梅雨期间北方高压增强时也会转晴，但晴天不会持续太久。",
+      "ja": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – 梅雨の間も北の高気圧が強まると晴れることがありますが、長くは続きません。",
+      "ko": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – 장마 중에도 북쪽 고기압이 커지면 맑아지지만 오래 가지 않아요.",
+      "hi": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – मानसूनी बारिश के दौरान भी उत्तरी उच्च दाब बढ़ने पर मौसम साफ़ हो सकता है, पर वह ज़्यादा देर नहीं टिकता।",
+      "ar": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – حتى في موسم الأمطار قد يصفو الجو إذا قوي الضغط المرتفع الشمالي، لكن ذلك لا يدوم.",
+      "ru": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – даже в сезон дождей может проясниться, если усиливается северный антициклон, но ненадолго.",
+      "tr": "(3) “그러나 맑은 날씨는 오래 가지 않는다” – yağmur mevsiminde bile kuzeydeki yüksek basınç güçlenince hava açabilir ama uzun sürmez."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-jangma-2",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "가을장마는 여름 장마보다 더 뚜렷하다.",
+      "장마전선이 태풍과 만나면 큰 피해가 생길 수 있다.",
+      "장마는 주로 겨울에 동아시아에서 나타난다.",
+      "가을에는 한반도에 태풍이 거의 오지 않는다."
+     ],
+     "answer": 1,
+     "evidence": "집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다",
+     "why": {
+      "en": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – when the rainy front meets a typhoon, torrential rain can cause floods and great damage.",
+      "vi": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – khi frông mưa gặp bão, mưa lớn tập trung có thể gây lũ lụt và thiệt hại nặng.",
+      "es": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – cuando el frente de lluvias se une a un tifón, los aguaceros pueden causar inundaciones y grandes daños.",
+      "pt": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – quando a frente de chuvas encontra um tufão, as chuvas fortes podem causar enchentes e grandes danos.",
+      "fr": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – quand le front pluvieux rencontre un typhon, les pluies torrentielles peuvent causer des crues et de gros dégâts.",
+      "de": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – trifft die Regenfront auf einen Taifun, können Starkregen Überschwemmungen und große Schäden verursachen.",
+      "id": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – saat front hujan bertemu topan, hujan lebat dapat menyebabkan banjir dan kerugian besar.",
+      "th": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – เมื่อแนวปะทะฝนเจอกับพายุไต้ฝุ่น ฝนตกหนักอาจทำให้น้ำท่วมและเสียหายมาก",
+      "zh": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – 梅雨锋与台风相遇时，暴雨可能引发洪水，造成巨大损失。",
+      "ja": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – 梅雨前線が台風と出会うと、集中豪雨で洪水が起き、大きな被害が出ます。",
+      "ko": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – 장마전선이 태풍과 만나면 집중호우로 홍수가 나서 큰 피해가 생겨요.",
+      "hi": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – जब बारिश का मोर्चा तूफ़ान से मिलता है, तो भारी वर्षा से बाढ़ और बड़ा नुकसान हो सकता है।",
+      "ar": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – عندما تلتقي جبهة الأمطار بإعصار، قد تسبب الأمطار الغزيرة فيضانات وأضرارًا كبيرة.",
+      "ru": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – когда фронт дождей встречается с тайфуном, ливни могут вызвать наводнения и большой ущерб.",
+      "tr": "(2) “집중호우가 내려 홍수를 일으키므로 막대한 피해가 발생한다” – yağmur cephesi bir tayfunla karşılaşınca sağanaklar sele ve büyük hasara yol açabilir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-kkulbeol",
+   "type": "medium",
+   "text": "꿀벌은 수많은 육각형 방들이 있는 벌집을 건설하여 군체를 이루어 살며, 한 군체는 대다수의 불임성 암벌인 일벌과 나머지의 생식벌인 수벌, 그리고 유일하게 알을 낳을 수 있는 개체인 여왕벌로 이루어져 있다. 여왕벌이 알을 낳아서 애벌레가 부화하면 일벌은 로열젤리를 먹이로 제공하여 성숙하도록 한다. 이 중에서 여왕벌이 될 예정인 애벌레에게 보다 많은 양의 로열젤리를 장기간 제공한다.\n일벌과 여왕벌은 독침을 가지고 있으나 수벌은 독침이 없다. 일벌의 독침은 천적을 만나면 사용한다. 하지만 거꾸로 된 가시가 있어서 사람 같은 포유류나 조류들에게 침을 박으면 침이 내장과 함께 빠져나가면서 죽는데, 사실 이 거꾸로된 가시는 곤충들에게 침을 박을 때 쉽게 빼려고 있는 것이다. 그런데 포유류나 조류에게는 그게 역효과를 내는 것. 여왕벌의 독침은 다른 여왕벌과 싸울 때만 사용한다. 거꾸로된 가시가 없어서 침을 쏜다고 내장이 빠져나가 죽지 않는다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "꿀벌",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EA%BF%80%EB%B2%8C&oldid=42715092",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 42715092,
+    "edit": "trích 9 câu nguyên văn, giữ thứ tự gốc, từ phần: 종류와 생활, 벌침; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-kkulbeol-1",
+     "section": "read",
+     "type": "medium",
+     "q": "여왕벌에 대한 설명으로 알맞은 것을 고르십시오.",
+     "options": [
+      "여왕벌은 독침을 가지고 있지 않다.",
+      "여왕벌은 천적을 만나면 독침을 사용한다.",
+      "한 군체에는 알을 낳을 수 있는 여왕벌이 여러 마리 살고 있다.",
+      "여왕벌은 애벌레 때 로열젤리를 더 많이, 더 오래 먹는다."
+     ],
+     "answer": 3,
+     "evidence": "보다 많은 양의 로열젤리를 장기간 제공한다",
+     "why": {
+      "en": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – larvae chosen to become queens are fed more royal jelly for a longer time.",
+      "vi": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – ấu trùng được chọn làm ong chúa được cho ăn nhiều sữa ong chúa hơn và lâu hơn.",
+      "es": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – las larvas destinadas a ser reinas reciben más jalea real durante más tiempo.",
+      "pt": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – as larvas que vão virar rainhas recebem mais geleia real por mais tempo.",
+      "fr": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – les larves destinées à devenir reines reçoivent plus de gelée royale, plus longtemps.",
+      "de": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – Larven, die Königinnen werden sollen, bekommen mehr Gelée royale über längere Zeit.",
+      "id": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – larva calon ratu diberi lebih banyak royal jelly dalam waktu lebih lama.",
+      "th": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – ตัวอ่อนที่จะเป็นนางพญาได้รับนมผึ้งมากกว่าและนานกว่า",
+      "zh": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – 将成为蜂王的幼虫会被喂食更多、更长时间的蜂王浆。",
+      "ja": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – 女王蜂になる幼虫には、より多くのローヤルゼリーが長い間与えられます。",
+      "ko": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – 여왕벌이 될 애벌레는 로열젤리를 더 많이, 더 오래 받아요.",
+      "hi": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – रानी बनने वाले लार्वा को ज़्यादा रॉयल जेली, ज़्यादा समय तक दी जाती है।",
+      "ar": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – اليرقات المختارة لتصبح ملكات تُطعَم غذاء ملكات أكثر ولمدة أطول.",
+      "ru": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – личинок будущих маток кормят маточным молочком больше и дольше.",
+      "tr": "(4) “보다 많은 양의 로열젤리를 장기간 제공한다” – kraliçe olacak larvalara daha uzun süre daha çok arı sütü verilir."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-kkulbeol-2",
+     "section": "read",
+     "type": "medium",
+     "q": "일벌이 사람에게 침을 쏘면 죽는 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "독침의 가시 때문에 침과 내장이 함께 빠지기 때문이다.",
+      "사람의 피부가 너무 단단해서 독침이 부러지기 때문이다.",
+      "독침을 쓰면 몸 안의 독이 모두 없어지기 때문이다.",
+      "사람의 체온이 높아서 일벌이 견디지 못하기 때문이다."
+     ],
+     "answer": 0,
+     "evidence": "침이 내장과 함께 빠져나가면서 죽는데",
+     "why": {
+      "en": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – the reverse barbs keep the sting in a mammal, so it tears out with the bee’s organs and the bee dies.",
+      "vi": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – gai ngược giữ kim lại trong da động vật có vú nên kim bị rứt ra cùng nội tạng và con ong chết.",
+      "es": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – las púas invertidas dejan el aguijón clavado, que sale junto con los órganos de la abeja y esta muere.",
+      "pt": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – as farpas invertidas prendem o ferrão, que sai junto com os órgãos da abelha, e ela morre.",
+      "fr": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – les barbes inversées retiennent le dard, qui s’arrache avec les organes de l’abeille : elle meurt.",
+      "de": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – die Widerhaken halten den Stachel fest, er reißt mit den Organen der Biene heraus und sie stirbt.",
+      "id": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – duri terbalik membuat sengat tertinggal, lalu tercabut bersama organ dalam lebah sehingga lebah mati.",
+      "th": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – เงี่ยงย้อนทำให้เหล็กในติดอยู่ เมื่อดึงออกอวัยวะภายในจึงหลุดตามไปและผึ้งตาย",
+      "zh": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – 倒刺使螫针留在哺乳动物体内，拔出时连同内脏一起脱出，蜜蜂因此死亡。",
+      "ja": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – 逆向きのとげで針が抜けず、内臓と一緒にちぎれるため、働き蜂は死にます。",
+      "ko": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – 거꾸로 된 가시 때문에 침이 내장과 함께 빠져서 일벌이 죽어요.",
+      "hi": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – उल्टे काँटों से डंक फँस जाता है और मधुमक्खी के अंगों के साथ निकल जाता है, इसलिए वह मर जाती है।",
+      "ar": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – تُبقي الأشواك المعكوسة اللسعة عالقة فتنخلع مع أحشاء النحلة فتموت.",
+      "ru": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – обратные зазубрины удерживают жало, и оно вырывается вместе с внутренностями пчелы, поэтому она гибнет.",
+      "tr": "(1) “침이 내장과 함께 빠져나가면서 죽는데” – ters dikenler iğneyi tutar, iğne arının iç organlarıyla birlikte kopar ve arı ölür."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-ondol",
+   "type": "medium",
+   "text": "한옥의 아궁이에서 불을 피우고, 아궁이에서 생성된 열기를 머금은 뜨거운 연기가 방바닥에 깔린 구들장 밑을 지나면서 난방이 되고, 그 연기는 구들장 끝 굴뚝으로 빠져나가는 방식의 난방시스템이다.\n서양의 벽난로나 일본의 이로리 등은 열원을 직접 이용하는 난방 장치에 비해, 온돌은 열기로 구들장과 구들장 아래의 고래를 데워 발생하는 '간접 복사열'을 난방에 사용한다는 특징이 있다. 때문에 잘 만든 구들장이라면, 아궁이에서 직접적인 열원을 제거한 이후에도 구들장의 열기가 비교적 장시간 지속된다. 좋은 구들의 조건은 이 '잔류 온기'가 얼마나 오래 가는가에 달려 있다.\n단점은 구들과 방바닥이 갈라지거나 깨지면 연기가 올라와서 일산화 탄소 중독을 일으킬 수 있다는 점이다. 열효율의 문제도 들 수 있는데, 자기 전 불을 지펴서 그 잔류 온기로 온 밤을 지내기 위해서는 필요 이상 과하게 열을 가하게 된다. 또 다른 단점은 온돌의 구조상 아랫목과 윗목에 온도차가 발생한다는 점이다.\n온돌은 열의 전도, 복사와 대류를 적절하게 이용한 장치다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "온돌",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EC%98%A8%EB%8F%8C&oldid=41774923",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 41774923,
+    "edit": "trích 8 câu nguyên văn, giữ thứ tự gốc, từ phần: mở đầu, 장점과 단점, 구조; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-ondol-1",
+     "section": "read",
+     "type": "medium",
+     "q": "온돌의 난방 방식에 대한 설명으로 알맞은 것을 고르십시오.",
+     "options": [
+      "방 안에서 직접 불을 피워 방을 데운다.",
+      "연기를 방 안으로 들여보내 공기를 데운다.",
+      "데워진 구들장의 열로 방을 따뜻하게 한다.",
+      "벽난로처럼 열원을 직접 이용해 난방한다."
+     ],
+     "answer": 2,
+     "evidence": "'간접 복사열'을 난방에 사용한다",
+     "why": {
+      "en": "(3) “'간접 복사열'을 난방에 사용한다” – ondol heats the room with indirect radiant heat from the warmed floor stones, not with a direct heat source.",
+      "vi": "(3) “'간접 복사열'을 난방에 사용한다” – ondol sưởi phòng bằng nhiệt bức xạ gián tiếp từ các phiến đá sàn được làm nóng, không dùng nguồn nhiệt trực tiếp.",
+      "es": "(3) “'간접 복사열'을 난방에 사용한다” – el ondol calienta con calor radiante indirecto de las losas del suelo, no con una fuente directa.",
+      "pt": "(3) “'간접 복사열'을 난방에 사용한다” – o ondol aquece com calor radiante indireto das pedras do piso, não com uma fonte direta.",
+      "fr": "(3) “'간접 복사열'을 난방에 사용한다” – l’ondol chauffe par la chaleur rayonnante indirecte des dalles chauffées, pas par une source directe.",
+      "de": "(3) “'간접 복사열'을 난방에 사용한다” – Ondol heizt mit indirekter Strahlungswärme der erwärmten Bodensteine, nicht mit einer direkten Wärmequelle.",
+      "id": "(3) “'간접 복사열'을 난방에 사용한다” – ondol menghangatkan ruangan dengan panas radiasi tidak langsung dari batu lantai, bukan sumber panas langsung.",
+      "th": "(3) “'간접 복사열'을 난방에 사용한다” – ออนดลให้ความอบอุ่นด้วยความร้อนแผ่รังสีทางอ้อมจากแผ่นหินพื้นที่ร้อนขึ้น ไม่ใช่จากแหล่งความร้อนโดยตรง",
+      "zh": "(3) “'간접 복사열'을 난방에 사용한다” – 温突靠加热后的炕石发出的间接辐射热取暖，而不是直接用热源。",
+      "ja": "(3) “'간접 복사열'을 난방에 사용한다” – オンドルは温めた床石の「間接放射熱」で暖め、熱源を直接使いません。",
+      "ko": "(3) “'간접 복사열'을 난방에 사용한다” – 온돌은 데워진 구들장의 간접 복사열로 난방해요.",
+      "hi": "(3) “'간접 복사열'을 난방에 사용한다” – ओन्दोल गर्म किए गए फ़र्श के पत्थरों की अप्रत्यक्ष विकिरण ऊष्मा से कमरा गर्म करता है, सीधे ताप स्रोत से नहीं।",
+      "ar": "(3) “'간접 복사열'을 난방에 사용한다” – يدفّئ الأوندول الغرفة بحرارة إشعاعية غير مباشرة من حجارة الأرضية المسخّنة، لا بمصدر حرارة مباشر.",
+      "ru": "(3) “'간접 복사열'을 난방에 사용한다” – ондоль обогревает комнату косвенным лучистым теплом нагретых камней пола, а не прямым источником.",
+      "tr": "(3) “'간접 복사열'을 난방에 사용한다” – ondol odayı doğrudan ısı kaynağıyla değil, ısınan taş zeminin dolaylı ışınım ısısıyla ısıtır."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-ondol-2",
+     "section": "read",
+     "type": "medium",
+     "q": "좋은 구들의 조건으로 알맞은 것을 고르십시오.",
+     "options": [
+      "불을 빨리 피울 수 있어야 한다.",
+      "불을 끈 뒤에도 따뜻함이 오래 남아야 한다.",
+      "연기가 방바닥 위로 잘 올라와야 한다.",
+      "방 전체의 온도가 매우 높아야 한다."
+     ],
+     "answer": 1,
+     "evidence": "'잔류 온기'가 얼마나 오래 가는가에 달려 있다",
+     "why": {
+      "en": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – a good gudeul is judged by how long the remaining warmth lasts after the fire is out.",
+      "vi": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – gudeul tốt được đánh giá ở chỗ hơi ấm còn lại giữ được bao lâu sau khi tắt lửa.",
+      "es": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – un buen gudeul se mide por cuánto dura el calor residual tras apagar el fuego.",
+      "pt": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – um bom gudeul é avaliado por quanto tempo o calor residual dura depois que o fogo apaga.",
+      "fr": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – un bon gudeul se juge à la durée de la chaleur résiduelle après l’extinction du feu.",
+      "de": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – ein guter Gudeul zeigt sich daran, wie lange die Restwärme nach dem Feuer anhält.",
+      "id": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – gudeul yang baik dinilai dari berapa lama sisa kehangatan bertahan setelah api padam.",
+      "th": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – กูดึลที่ดีวัดจากว่าความอุ่นที่หลงเหลืออยู่ได้นานแค่ไหนหลังไฟดับ",
+      "zh": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – 好的炕取决于火熄灭后余温能保持多久。",
+      "ja": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – 良いクドゥルかどうかは、火を消した後の残りの温もりがどれだけ続くかで決まります。",
+      "ko": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – 좋은 구들은 불을 끈 뒤 남은 온기가 얼마나 오래 가는지에 달려 있어요.",
+      "hi": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – अच्छा गुदुल इस बात से परखा जाता है कि आग बुझने के बाद बची गर्मी कितनी देर रहती है।",
+      "ar": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – يُقاس الغودول الجيد بمدة بقاء الدفء المتبقي بعد انطفاء النار.",
+      "ru": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – хороший кудыль определяется тем, как долго держится остаточное тепло после того, как огонь погас.",
+      "tr": "(2) “'잔류 온기'가 얼마나 오래 가는가에 달려 있다” – iyi bir gudeul, ateş söndükten sonra kalan sıcaklığın ne kadar sürdüğüyle ölçülür."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-ondol-3",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글에서 말한 온돌의 단점이 아닌 것을 고르십시오.",
+     "options": [
+      "구들이 깨지면 연기 때문에 중독될 수 있다.",
+      "밤새 따뜻하려면 열을 필요 이상 가해야 한다.",
+      "아랫목과 윗목의 온도가 서로 다르다.",
+      "불을 끄면 방이 바로 차가워진다."
+     ],
+     "answer": 3,
+     "evidence": "구들장의 열기가 비교적 장시간 지속된다",
+     "why": {
+      "en": "(4) “구들장의 열기가 비교적 장시간 지속된다” – the text says the heat lasts a long time after the fire is removed, so a room going cold at once is not one of the drawbacks.",
+      "vi": "(4) “구들장의 열기가 비교적 장시간 지속된다” – bài nói hơi nóng còn giữ khá lâu sau khi bỏ lửa, nên “phòng nguội ngay” không phải nhược điểm được nêu.",
+      "es": "(4) “구들장의 열기가 비교적 장시간 지속된다” – el texto dice que el calor dura bastante tras retirar el fuego; enfriarse enseguida no es una desventaja citada.",
+      "pt": "(4) “구들장의 열기가 비교적 장시간 지속된다” – o texto diz que o calor dura bastante depois de tirar o fogo; esfriar logo não é uma desvantagem citada.",
+      "fr": "(4) “구들장의 열기가 비교적 장시간 지속된다” – le texte dit que la chaleur dure longtemps après le feu ; refroidir aussitôt n’est pas un inconvénient cité.",
+      "de": "(4) “구들장의 열기가 비교적 장시간 지속된다” – laut Text hält die Wärme nach dem Feuer lange an; sofortiges Auskühlen ist kein genannter Nachteil.",
+      "id": "(4) “구들장의 열기가 비교적 장시간 지속된다” – teks menyebut panas bertahan cukup lama setelah api diangkat, jadi ruangan langsung dingin bukan kekurangan yang disebut.",
+      "th": "(4) “구들장의 열기가 비교적 장시간 지속된다” – บทความบอกว่าความร้อนอยู่ได้นานหลังเอาไฟออก ห้องเย็นทันทีจึงไม่ใช่ข้อเสียที่กล่าวถึง",
+      "zh": "(4) “구들장의 열기가 비교적 장시간 지속된다” – 文中说撤火后热量能持续较长时间，所以“马上变冷”不是文中提到的缺点。",
+      "ja": "(4) “구들장의 열기가 비교적 장시간 지속된다” – 火を取り除いた後も熱がかなり長く続くとあるので、すぐ冷えるのは挙げられた短所ではありません。",
+      "ko": "(4) “구들장의 열기가 비교적 장시간 지속된다” – 불을 뺀 뒤에도 열기가 오래 간다고 했으니, 방이 바로 차가워지는 것은 단점이 아니에요.",
+      "hi": "(4) “구들장의 열기가 비교적 장시간 지속된다” – पाठ कहता है कि आग हटाने के बाद भी गर्मी देर तक रहती है, इसलिए तुरंत ठंडा होना बताई गई कमी नहीं है।",
+      "ar": "(4) “구들장의 열기가 비교적 장시간 지속된다” – يذكر النص أن الحرارة تدوم طويلًا بعد إزالة النار، فبرودة الغرفة فورًا ليست من العيوب المذكورة.",
+      "ru": "(4) “구들장의 열기가 비교적 장시간 지속된다” – в тексте сказано, что тепло держится долго после огня, так что мгновенное остывание — не названный недостаток.",
+      "tr": "(4) “구들장의 열기가 비교적 장시간 지속된다” – metne göre ısı ateş alındıktan sonra uzun süre kalır; odanın hemen soğuması sayılan dezavantajlardan değildir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-yut",
+   "type": "medium",
+   "text": "놀이 방법은 윷판의 양쪽에 각각 말 4개씩을 놓고 윷을 교대로 던져 결승점(도착지점)을 4개 모두 먼저 통과시키는 편이 이긴다.\n윷가락은 각 참가자가 던지는 소품이다. 단면이 반달 모양인 네개의 가락(막대기) 또는 콩알 반쪽을 사용한다. 현대에 와서는 놀이 상품으로서의 윷은 나무막대기가 일반적이며 콩알을 파는 경우는 흔치 않다. 가락 또는 알의 둥근 면을 '등'(또는 뒤)이라 부르고, 평평한 면을 '배'(또는 앞)라고 부른다. 등이 나온 결과를 '엎어졌다'라고 하고, 배가 나온 결과를 '까졌다'고 부른다.\n윷은 '가락윷'이라고도 하는 '장작윷'과 밤톨처럼 작은 '밤윷'의 두 종류가 있다. 그러나 오늘날에는 시중에서 파는 것을 사서 즐기기도 한다.\n말은 던져진 윷의 결과에 따라서 윷셈과 말길을 따라 이동하게 된다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "윷놀이",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EC%9C%B7%EB%86%80%EC%9D%B4&oldid=41972882",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 41972882,
+    "edit": "trích 9 câu nguyên văn, giữ thứ tự gốc, từ phần: mở đầu, 윷가락, 말; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-yut-1",
+     "section": "read",
+     "type": "medium",
+     "q": "윷놀이에서 이기는 방법으로 알맞은 것을 고르십시오.",
+     "options": [
+      "말 4개를 모두 먼저 결승점을 통과시킨다.",
+      "윷가락을 가장 높이 던진다.",
+      "네 개의 윷가락 중 배가 가장 많이 나오게 던진다.",
+      "상대편 말을 가장 많이 잡는다."
+     ],
+     "answer": 0,
+     "evidence": "4개 모두 먼저 통과시키는 편이 이긴다",
+     "why": {
+      "en": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – the side that first gets all four pieces past the finish point wins.",
+      "vi": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – bên nào đưa cả 4 quân qua đích trước sẽ thắng.",
+      "es": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – gana el equipo que primero hace pasar sus cuatro fichas por la meta.",
+      "pt": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – vence o lado que primeiro faz as quatro peças passarem pela chegada.",
+      "fr": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – gagne le camp qui fait passer le premier ses quatre pions par l’arrivée.",
+      "de": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – es gewinnt die Seite, die zuerst alle vier Figuren über das Ziel bringt.",
+      "id": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – pihak yang lebih dulu membawa keempat bidaknya melewati garis akhir menang.",
+      "th": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – ฝ่ายที่พาหมากทั้ง 4 ตัวผ่านเส้นชัยได้ก่อนเป็นฝ่ายชนะ",
+      "zh": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – 先让4个棋子全部通过终点的一方获胜。",
+      "ja": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – 4つの駒をすべて先にゴールを通過させた側が勝ちです。",
+      "ko": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – 말 4개를 모두 먼저 결승점에 통과시키는 편이 이겨요.",
+      "hi": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – जो पक्ष पहले चारों गोटियाँ अंतिम बिंदु के पार ले जाता है, वही जीतता है।",
+      "ar": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – يفوز الفريق الذي يُمرّر قطعه الأربع من خط النهاية أولًا.",
+      "ru": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – побеждает сторона, которая первой проведёт все четыре фишки через финиш.",
+      "tr": "(1) “4개 모두 먼저 통과시키는 편이 이긴다” – dört taşın hepsini bitişten ilk geçiren taraf kazanır."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-yut-2",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "윷가락의 평평한 면을 ‘등’이라고 부른다.",
+      "요즘 파는 윷은 대부분 콩알로 만든다.",
+      "배가 나온 결과를 ‘까졌다’고 부른다.",
+      "윷은 장작윷 한 종류만 있다."
+     ],
+     "answer": 2,
+     "evidence": "배가 나온 결과를 '까졌다'고 부른다",
+     "why": {
+      "en": "(3) “배가 나온 결과를 '까졌다'고 부른다” – the flat side is the “belly”, and when it faces up the result is called “kkajyeotda”.",
+      "vi": "(3) “배가 나온 결과를 '까졌다'고 부른다” – mặt phẳng gọi là “bụng”, khi mặt này ngửa lên thì gọi là “kkajyeotda”.",
+      "es": "(3) “배가 나온 결과를 '까졌다'고 부른다” – la cara plana es la «barriga» y, cuando queda arriba, el resultado se llama «kkajyeotda».",
+      "pt": "(3) “배가 나온 결과를 '까졌다'고 부른다” – o lado plano é a “barriga”; quando fica para cima, o resultado se chama “kkajyeotda”.",
+      "fr": "(3) “배가 나온 결과를 '까졌다'고 부른다” – la face plate est le « ventre » ; quand elle est dessus, on dit « kkajyeotda ».",
+      "de": "(3) “배가 나온 결과를 '까졌다'고 부른다” – die flache Seite ist der „Bauch“; liegt sie oben, heißt das Ergebnis „kkajyeotda“.",
+      "id": "(3) “배가 나온 결과를 '까졌다'고 부른다” – sisi datar disebut “perut”; bila menghadap ke atas, hasilnya disebut “kkajyeotda”.",
+      "th": "(3) “배가 나온 결과를 '까졌다'고 부른다” – ด้านแบนเรียกว่า “ท้อง” เมื่อหงายขึ้นเรียกผลนั้นว่า “กาจยอดตา”",
+      "zh": "(3) “배가 나온 결과를 '까졌다'고 부른다” – 平的一面叫“肚”，朝上时结果称为“까졌다”。",
+      "ja": "(3) “배가 나온 결과를 '까졌다'고 부른다” – 平らな面は「腹」で、それが上になった結果を「까졌다」と言います。",
+      "ko": "(3) “배가 나온 결과를 '까졌다'고 부른다” – 평평한 면이 배이고, 배가 나온 결과를 ‘까졌다’고 해요.",
+      "hi": "(3) “배가 나온 결과를 '까졌다'고 부른다” – चपटी तरफ़ को “पेट” कहते हैं; वह ऊपर आए तो परिणाम को “ग्गाजोत्ता” कहते हैं।",
+      "ar": "(3) “배가 나온 결과를 '까졌다'고 부른다” – الوجه المسطح هو «البطن»، وإذا ظهر للأعلى سُمّيت النتيجة «كّاجيوتّا».",
+      "ru": "(3) “배가 나온 결과를 '까졌다'고 부른다” – плоская сторона — «живот»; если она сверху, результат называют «ккаджётта».",
+      "tr": "(3) “배가 나온 결과를 '까졌다'고 부른다” – düz yüze “karın” denir; üste gelince sonuca “kkajyeotda” denir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-bandit",
+   "type": "long",
+   "text": "약 1,900종의 곤충이 이 무리에 드는데, 대부분 생물 발광이라는 생리 과정을 통해 배에서 빛을 발한다.\n성충은 아무것도 먹지 않는 종류도 있고, 꽃의 화분이나 꽃꿀을 먹는 종류도 있다. 유충은 다슬기나 달팽이, 다른 곤충을 먹는다. 몸길이는 4~30 밀리미터 정도이고 몸은 약간 긴 타원형이다. 대부분 초저녁에 활동하며, 노란 빛을 내면서 풀밭 위를 조용히 날아다닌다. 날개는 두 쌍이며, 날 때에는 뒷날개만 사용한다. 발광기는 배의 뒤쪽 제2마디 앞뒤에 있다. 발광기에서 일어나는 화학반응을 통해 빛을 내며 열이 없다. 이 빛을 신호로 보내 짝을 찾는데, 종류에 따라 신호가 정해져 있다. 수컷이 암컷을 찾아왔을 때 암컷이 흐린 빛만 내면 수컷은 그대로 날아간다고한다. 성충은 보통 거의 먹지 않고, 암컷은 풀의 뿌리 곁이나 이끼 또는 습한 흙 위나 흙 속 등에 알을 낳는다.\n유충은 일부를 제외하고 육생이며, 낮에는 숲 속의 낙엽 밑이나 돌 밑 등에 숨고 밤에 활동한다. 주로 다슬기, 달팽이 등 조개류를 날카로운 큰 턱으로 물고, 큰 턱의 작은 홈으로 소화액을 주입하여 다슬기나 달팽이 등을 마취시킨 다음, 액체 모양으로 만들어 빨아먹는다. 수생인 반딧불이는 알에서 성충까지 보통 1년, 때로는 2년이 걸린다. 성충 기간은 10~15일 정도이다.\n어른벌레뿐만 아니라 알, 애벌레, 번데기도 빛을 낸다.\n현재 한국에서는 하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어 절멸 위기에 처해 있다. 현재 무주 일원 반딧불이와 그 먹이 서식지가 천연기념물 322호로 지정되어 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "반딧불이과",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%B0%98%EB%94%A7%EB%B6%88%EC%9D%B4%EA%B3%BC&oldid=42762987",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 42762987,
+    "edit": "trích 18 câu nguyên văn, giữ thứ tự gốc, từ phần: mở đầu, 생태; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-bandit-1",
+     "section": "read",
+     "type": "long",
+     "q": "반딧불이의 빛에 대한 설명으로 알맞은 것을 고르십시오.",
+     "options": [
+      "빛을 낼 때 열이 많이 난다.",
+      "빛을 신호로 사용해서 짝을 찾는다.",
+      "어른벌레만 빛을 낼 수 있다.",
+      "모든 종류가 같은 빛 신호를 사용한다."
+     ],
+     "answer": 1,
+     "evidence": "이 빛을 신호로 보내 짝을 찾는데",
+     "why": {
+      "en": "(2) “이 빛을 신호로 보내 짝을 찾는데” – fireflies send their light as a signal to find a mate; the light gives off no heat and eggs and larvae glow too.",
+      "vi": "(2) “이 빛을 신호로 보내 짝을 찾는데” – đom đóm phát ánh sáng làm tín hiệu để tìm bạn tình; ánh sáng không tỏa nhiệt và cả trứng, ấu trùng cũng phát sáng.",
+      "es": "(2) “이 빛을 신호로 보내 짝을 찾는데” – las luciérnagas usan su luz como señal para buscar pareja; la luz no da calor y también brillan huevos y larvas.",
+      "pt": "(2) “이 빛을 신호로 보내 짝을 찾는데” – os vaga-lumes usam a luz como sinal para achar parceiro; a luz não esquenta e ovos e larvas também brilham.",
+      "fr": "(2) “이 빛을 신호로 보내 짝을 찾는데” – les lucioles émettent leur lumière comme signal pour trouver un partenaire ; elle ne chauffe pas et œufs et larves brillent aussi.",
+      "de": "(2) “이 빛을 신호로 보내 짝을 찾는데” – Glühwürmchen senden ihr Licht als Signal zur Partnersuche; es erzeugt keine Wärme, auch Eier und Larven leuchten.",
+      "id": "(2) “이 빛을 신호로 보내 짝을 찾는데” – kunang-kunang memakai cahayanya sebagai sinyal mencari pasangan; cahaya itu tidak panas dan telur serta larva juga bercahaya.",
+      "th": "(2) “이 빛을 신호로 보내 짝을 찾는데” – หิ่งห้อยใช้แสงเป็นสัญญาณหาคู่ แสงไม่มีความร้อน และไข่กับตัวอ่อนก็เรืองแสงได้",
+      "zh": "(2) “이 빛을 신호로 보내 짝을 찾는데” – 萤火虫用光作为信号寻找配偶；这种光不发热，卵和幼虫也会发光。",
+      "ja": "(2) “이 빛을 신호로 보내 짝을 찾는데” – ホタルは光を信号にして相手を探します。光に熱はなく、卵や幼虫も光ります。",
+      "ko": "(2) “이 빛을 신호로 보내 짝을 찾는데” – 반딧불이는 빛을 신호로 보내 짝을 찾아요. 빛에는 열이 없고 알과 애벌레도 빛을 내요.",
+      "hi": "(2) “이 빛을 신호로 보내 짝을 찾는데” – जुगनू साथी ढूँढने के लिए रोशनी को संकेत की तरह भेजते हैं; रोशनी गर्म नहीं होती और अंडे व लार्वा भी चमकते हैं।",
+      "ar": "(2) “이 빛을 신호로 보내 짝을 찾는데” – ترسل اليراعات ضوءها إشارةً للبحث عن شريك، والضوء بلا حرارة، ويتوهج البيض واليرقات أيضًا.",
+      "ru": "(2) “이 빛을 신호로 보내 짝을 찾는데” – светлячки подают свет как сигнал, чтобы найти пару; свет не греет, светятся и яйца, и личинки.",
+      "tr": "(2) “이 빛을 신호로 보내 짝을 찾는데” – ateş böcekleri eş bulmak için ışığı sinyal olarak kullanır; ışık ısı vermez, yumurta ve larvalar da parlar."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-bandit-2",
+     "section": "read",
+     "type": "long",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "반딧불이는 주로 한낮에 풀밭 위를 날아다닌다.",
+      "반딧불이는 날 때 앞날개와 뒷날개를 모두 사용한다.",
+      "반딧불이 성충은 보통 몇 달 동안 산다.",
+      "수생인 반딧불이는 알에서 성충이 되기까지 보통 1년이 걸린다."
+     ],
+     "answer": 3,
+     "evidence": "알에서 성충까지 보통 1년, 때로는 2년이 걸린다",
+     "why": {
+      "en": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – aquatic fireflies usually take one year, sometimes two, to grow from egg to adult; adults live only 10–15 days.",
+      "vi": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – đom đóm sống dưới nước thường mất 1 năm, đôi khi 2 năm, từ trứng đến trưởng thành; con trưởng thành chỉ sống 10–15 ngày.",
+      "es": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – las luciérnagas acuáticas suelen tardar un año, a veces dos, de huevo a adulto; los adultos viven solo 10–15 días.",
+      "pt": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – vaga-lumes aquáticos levam em geral um ano, às vezes dois, do ovo ao adulto; os adultos vivem só 10–15 dias.",
+      "fr": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – les lucioles aquatiques mettent en général un an, parfois deux, de l’œuf à l’adulte ; l’adulte vit 10 à 15 jours.",
+      "de": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – wasserlebende Glühwürmchen brauchen meist ein, manchmal zwei Jahre vom Ei zum Adulten; Adulte leben nur 10–15 Tage.",
+      "id": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – kunang-kunang air biasanya butuh 1 tahun, kadang 2 tahun, dari telur hingga dewasa; dewasa hanya hidup 10–15 hari.",
+      "th": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – หิ่งห้อยน้ำมักใช้เวลา 1 ปี บางครั้ง 2 ปี จากไข่จนโตเต็มวัย ตัวเต็มวัยอยู่ได้เพียง 10–15 วัน",
+      "zh": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – 水生萤火虫从卵到成虫通常要1年，有时2年；成虫只活10到15天。",
+      "ja": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – 水生のホタルは卵から成虫までふつう1年、ときに2年かかり、成虫の期間は10〜15日です。",
+      "ko": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – 수생 반딧불이는 알에서 성충까지 보통 1년이 걸리고, 성충 기간은 10~15일이에요.",
+      "hi": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – जलीय जुगनू को अंडे से वयस्क बनने में आम तौर पर 1 साल, कभी 2 साल लगते हैं; वयस्क सिर्फ़ 10–15 दिन जीते हैं।",
+      "ar": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – تحتاج اليراعات المائية عادةً سنة، وأحيانًا سنتين، من البيضة إلى البلوغ، ويعيش البالغ 10–15 يومًا فقط.",
+      "ru": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – водным светлячкам обычно нужен год, иногда два, от яйца до взрослой особи; взрослые живут лишь 10–15 дней.",
+      "tr": "(4) “알에서 성충까지 보통 1년, 때로는 2년이 걸린다” – suda yaşayan ateş böcekleri yumurtadan erginliğe genelde 1, bazen 2 yılda ulaşır; erginler yalnızca 10–15 gün yaşar."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-bandit-3",
+     "section": "read",
+     "type": "long",
+     "q": "한국에서 반딧불이가 위기에 처한 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "하천 오염과 도시화로 서식지가 파괴되어서",
+      "성충이 먹이를 너무 많이 먹어서 먹이가 부족해져서",
+      "천연기념물로 지정되어서",
+      "날씨가 너무 추워져서"
+     ],
+     "answer": 0,
+     "evidence": "하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어",
+     "why": {
+      "en": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – pesticide pollution of rivers and rapid urbanisation have destroyed their habitat.",
+      "vi": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – ô nhiễm thuốc trừ sâu ở sông suối và đô thị hóa nhanh đã phá hủy nơi sống của chúng.",
+      "es": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – la contaminación de los ríos por pesticidas y la rápida urbanización han destruido su hábitat.",
+      "pt": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – a poluição dos rios por agrotóxicos e a urbanização rápida destruíram seu habitat.",
+      "fr": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – la pollution des rivières par les pesticides et l’urbanisation rapide ont détruit leur habitat.",
+      "de": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – Pestizide in den Flüssen und rasche Verstädterung haben ihren Lebensraum zerstört.",
+      "id": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – pencemaran pestisida di sungai dan urbanisasi cepat telah merusak habitatnya.",
+      "th": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – มลพิษจากยาฆ่าแมลงในแม่น้ำและการขยายเมืองอย่างรวดเร็วทำลายถิ่นที่อยู่ของมัน",
+      "zh": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – 河流农药污染和快速城市化破坏了它们的栖息地。",
+      "ja": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – 川の農薬汚染と急速な都市化で生息地が壊されたからです。",
+      "ko": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – 하천의 농약 오염과 빠른 도시화로 서식지가 파괴되었기 때문이에요.",
+      "hi": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – नदियों में कीटनाशक प्रदूषण और तेज़ शहरीकरण ने उनका आवास नष्ट कर दिया है।",
+      "ar": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – دمّر تلوث الأنهار بالمبيدات والتوسع العمراني السريع موطنها.",
+      "ru": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – загрязнение рек пестицидами и быстрая урбанизация разрушили их среду обитания.",
+      "tr": "(1) “하천의 농약오염과 급속한 도시화 등으로 서식지가 파괴되어” – nehirlerin tarım ilacıyla kirlenmesi ve hızlı kentleşme yaşam alanlarını yok etti."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-penguin",
+   "type": "long",
+   "text": "모든 펭귄 종의 고향이 남반구이기는 하지만, 통념과 달리, 남극과 같이 추운 기후에서만 서식하지는 않는다. 실제로는 몇몇 종만이 극지방에 산다. 3종은 열대 지방에 살며, 그 가운데 갈라파고스 제도에 사는 한 종은 먹이를 찾다가 적도를 건너기도 한다.\n가장 큰 종은 황제펭귄으로, 다 자라면 키가 약 1.1미터, 무게가 약 35킬로그램 이상이다. 가장 작은 종은 쇠푸른펭귄으로, 키는 약 40센티미터에 몸무게가 1킬로그램에 불과하다. 일반적으로 펭귄은 덩치가 클수록 열을 잘 보관해서 추운 지방에 살고, 작은 펭귄들은 온대나 심지어 열대에서 발견된다.\n대부분의 펭귄 종들은 남반구, 특히 남극에 서식한다. 북극은 남극과 기후가 비슷함에도 서식하는 펭귄이 발견된 적이 없다.\n펭귄의 행동 가운데 사람이 가장 이해하기 어려운 것은 어미가 새끼를 잃었을 때에 나타난다. 극지방의 폭풍을 견뎌내지 못하거나 천적인 도둑 갈매기의 공격을 받아 새끼를 잃은 어미는, 아마도 슬픔을 달래기 위해, 다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다. 이것은 자기 유전자를 퍼뜨리기 위한 본능에 기인한 것이 아니라 순수하게 감정적인 이유로 보인다. 이러한 행동을 다른 동물들은 거의 나타내지 않으며, 많은 과학자들을 놀라게 했다. 흥미롭게도, 무리의 다른 암컷들은 어미가 이런 행동을 하면 싫어하고 원래 어미가 제 새끼를 지키도록 도우려 한다.\n펭귄에 대해 또 특이할 만한 사실은 이들이 조류 가운데서는 드물게 사람을 겁내어 피하지 않는 종이라는 것이다. 사실 펭귄은 오래전부터 거리낌 없이 탐험가 무리에 접근해 오는 것으로 알려져 있었다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "펭귄",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%8E%AD%EA%B7%84&oldid=42087775",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 42087775,
+    "edit": "trích 15 câu nguyên văn, giữ thứ tự gốc, từ phần: 종, 분포와 서식지, 감정, 무리생활; bỏ các câu xen giữa (có chữ Hán/Latin hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-1-ko2-penguin-1",
+     "section": "read",
+     "type": "long",
+     "q": "펭귄이 사는 곳에 대한 설명으로 알맞은 것을 고르십시오.",
+     "options": [
+      "모든 펭귄은 남극처럼 추운 곳에서만 산다.",
+      "북극에도 펭귄이 많이 살고 있다.",
+      "열대 지방에 사는 펭귄도 있다.",
+      "펭귄은 대부분 북반구에 산다."
+     ],
+     "answer": 2,
+     "evidence": "3종은 열대 지방에 살며",
+     "why": {
+      "en": "(3) “3종은 열대 지방에 살며” – three species live in the tropics, so not all penguins live in cold places like Antarctica.",
+      "vi": "(3) “3종은 열대 지방에 살며” – có 3 loài sống ở vùng nhiệt đới, nên không phải chim cánh cụt nào cũng sống ở nơi lạnh như Nam Cực.",
+      "es": "(3) “3종은 열대 지방에 살며” – tres especies viven en el trópico, así que no todos los pingüinos viven en lugares fríos como la Antártida.",
+      "pt": "(3) “3종은 열대 지방에 살며” – três espécies vivem nos trópicos, então nem todo pinguim vive em lugares frios como a Antártida.",
+      "fr": "(3) “3종은 열대 지방에 살며” – trois espèces vivent sous les tropiques : tous les manchots ne vivent pas dans le froid comme en Antarctique.",
+      "de": "(3) “3종은 열대 지방에 살며” – drei Arten leben in den Tropen, also leben nicht alle Pinguine an kalten Orten wie der Antarktis.",
+      "id": "(3) “3종은 열대 지방에 살며” – tiga spesies hidup di daerah tropis, jadi tidak semua penguin hidup di tempat dingin seperti Antartika.",
+      "th": "(3) “3종은 열대 지방에 살며” – มี 3 สายพันธุ์อาศัยในเขตร้อน เพนกวินจึงไม่ได้อยู่แต่ในที่หนาวอย่างแอนตาร์กติกา",
+      "zh": "(3) “3종은 열대 지방에 살며” – 有3种企鹅生活在热带，所以并非所有企鹅都住在南极那样寒冷的地方。",
+      "ja": "(3) “3종은 열대 지방에 살며” – 3種は熱帯に住んでいるので、すべてのペンギンが南極のような寒い所に住むわけではありません。",
+      "ko": "(3) “3종은 열대 지방에 살며” – 3종은 열대 지방에 살아서, 모든 펭귄이 추운 곳에만 사는 것은 아니에요.",
+      "hi": "(3) “3종은 열대 지방에 살며” – तीन प्रजातियाँ उष्णकटिबंध में रहती हैं, इसलिए सभी पेंगुइन अंटार्कटिका जैसी ठंडी जगहों में नहीं रहते।",
+      "ar": "(3) “3종은 열대 지방에 살며” – تعيش ثلاثة أنواع في المناطق الاستوائية، فليست كل البطاريق في أماكن باردة مثل القارة القطبية الجنوبية.",
+      "ru": "(3) “3종은 열대 지방에 살며” – три вида живут в тропиках, так что не все пингвины живут в холоде, как в Антарктиде.",
+      "tr": "(3) “3종은 열대 지방에 살며” – üç tür tropiklerde yaşar; yani tüm penguenler Antarktika gibi soğuk yerlerde yaşamaz."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-penguin-2",
+     "section": "read",
+     "type": "long",
+     "q": "펭귄의 크기와 사는 곳의 관계로 알맞은 것을 고르십시오.",
+     "options": [
+      "몸이 작은 펭귄일수록 추운 지방에 산다.",
+      "몸이 큰 펭귄일수록 추운 지방에 산다.",
+      "몸의 크기와 사는 곳은 서로 관계가 없다.",
+      "가장 큰 황제펭귄은 주로 열대 지방에 산다."
+     ],
+     "answer": 1,
+     "evidence": "덩치가 클수록 열을 잘 보관해서 추운 지방에 살고",
+     "why": {
+      "en": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – bigger penguins keep body heat better, so they live in colder regions; small ones are found in warmer areas.",
+      "vi": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – chim cánh cụt càng to càng giữ nhiệt tốt nên sống ở vùng lạnh; loài nhỏ sống ở vùng ấm hơn.",
+      "es": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – los pingüinos más grandes conservan mejor el calor y viven en zonas frías; los pequeños, en zonas templadas.",
+      "pt": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – pinguins maiores retêm melhor o calor e vivem em regiões frias; os pequenos ficam em áreas mais quentes.",
+      "fr": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – plus un manchot est grand, mieux il garde la chaleur : il vit au froid ; les petits vivent dans des zones plus chaudes.",
+      "de": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – größere Pinguine halten Wärme besser und leben in kälteren Gebieten; kleine findet man in wärmeren Regionen.",
+      "id": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – penguin yang lebih besar menyimpan panas lebih baik sehingga hidup di daerah dingin; yang kecil di daerah lebih hangat.",
+      "th": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – เพนกวินตัวใหญ่เก็บความร้อนได้ดีกว่าจึงอยู่ในที่หนาว ส่วนตัวเล็กพบในเขตอบอุ่น",
+      "zh": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – 企鹅体型越大越能保存热量，因此住在寒冷地区；小企鹅则在较温暖的地方。",
+      "ja": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – 体が大きいペンギンほど熱を保ちやすく寒い地方に住み、小さいものは温かい地域にいます。",
+      "ko": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – 덩치가 큰 펭귄일수록 열을 잘 보관해서 추운 지방에 살아요.",
+      "hi": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – बड़े पेंगुइन गर्मी बेहतर बनाए रखते हैं, इसलिए ठंडे इलाकों में रहते हैं; छोटे गर्म इलाकों में मिलते हैं।",
+      "ar": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – البطاريق الأكبر تحفظ الحرارة أفضل فتعيش في المناطق الباردة، والصغيرة في المناطق الأدفأ.",
+      "ru": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – чем крупнее пингвин, тем лучше он сохраняет тепло и живёт в холоде; мелкие встречаются в тёплых местах.",
+      "tr": "(2) “덩치가 클수록 열을 잘 보관해서 추운 지방에 살고” – iri penguenler ısıyı daha iyi korur ve soğuk bölgelerde yaşar; küçükler daha ılık yerlerde bulunur."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-1-ko2-penguin-3",
+     "section": "read",
+     "type": "long",
+     "q": "새끼를 잃은 어미 펭귄에 대한 설명으로 알맞은 것을 고르십시오.",
+     "options": [
+      "무리를 떠나 혼자 생활한다.",
+      "무리의 다른 암컷들이 어미의 행동을 돕는다.",
+      "유전자를 퍼뜨리려는 본능 때문에 새끼를 훔친다.",
+      "다른 어미의 새끼를 훔치려고 한다."
+     ],
+     "answer": 3,
+     "evidence": "다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다",
+     "why": {
+      "en": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – a mother that lost her chick tries to steal another mother’s chick, apparently for emotional reasons; the other females oppose it.",
+      "vi": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – chim mẹ mất con tìm cách cướp con của chim mẹ khác, có vẻ vì cảm xúc; các con cái khác thì phản đối.",
+      "es": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – la madre que pierde a su cría intenta robar la de otra, al parecer por motivos emocionales; las demás hembras se oponen.",
+      "pt": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – a mãe que perde o filhote tenta roubar o de outra, ao que parece por emoção; as outras fêmeas se opõem.",
+      "fr": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – la mère qui a perdu son petit tente de voler celui d’une autre, semble-t-il par émotion ; les autres femelles s’y opposent.",
+      "de": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – eine Mutter, die ihr Küken verlor, versucht ein fremdes Küken zu stehlen, offenbar aus Gefühl; die anderen Weibchen wehren sich.",
+      "id": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – induk yang kehilangan anak mencoba mencuri anak induk lain, tampaknya karena emosi; betina lain menentangnya.",
+      "th": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – แม่เพนกวินที่เสียลูกจะพยายามขโมยลูกของแม่ตัวอื่น ดูเหมือนเพราะอารมณ์ ส่วนตัวเมียอื่นไม่ชอบ",
+      "zh": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – 失去幼崽的企鹅妈妈会试图偷别的妈妈的幼崽，似乎出于情感；其他雌企鹅会反对。",
+      "ja": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – 子を失った母ペンギンは、ほかの母の子を盗もうとします。感情的な理由と見られ、ほかのメスは嫌がります。",
+      "ko": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – 새끼를 잃은 어미는 다른 어미의 새끼를 훔치려고 해요. 다른 암컷들은 이를 싫어해요.",
+      "hi": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – बच्चा खो चुकी माँ दूसरी माँ का बच्चा चुराने की कोशिश करती है, शायद भावनात्मक कारण से; बाकी मादाएँ इसका विरोध करती हैं।",
+      "ar": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – تحاول الأم التي فقدت صغيرها سرقة صغير أمٍّ أخرى، لأسباب عاطفية على ما يبدو، وتعارض ذلك الإناث الأخريات.",
+      "ru": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – мать, потерявшая птенца, пытается украсть чужого, по-видимому из-за чувств; другие самки этому мешают.",
+      "tr": "(4) “다른 어미의 새끼를 도둑질하려 드는 것으로 알려져 있다” – yavrusunu kaybeden anne, başka bir annenin yavrusunu çalmaya çalışır; görünüşe göre duygusal nedenle, diğer dişiler karşı çıkar."
+     }
+    }
+   ]
+  }
+ ]
+}

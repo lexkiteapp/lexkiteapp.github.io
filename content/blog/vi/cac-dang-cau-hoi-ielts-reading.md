@@ -51,7 +51,7 @@ Nếu chỉ nhớ một điều về **các dạng câu hỏi IELTS Reading**, h
 
 {{diagram: d1 | Gom các dạng theo kỹ năng; cách làm dạng này thường dùng được cho dạng bên cạnh}}
 
-Academic và General Training dùng cùng các kiểu nhiệm vụ, chỉ khác bài đọc. Trong một nhóm câu hỏi, thứ tự câu thường đi theo thứ tự thông tin trong bài, trừ Matching Headings và một vài dạng nối, nơi thứ tự có thể khác.
+Academic và General Training dùng cùng các kiểu nhiệm vụ, chỉ khác bài đọc. Trong một nhóm câu hỏi, thứ tự câu thường đi theo thứ tự thông tin trong bài, trừ Matching Headings và một vài dạng nối, nơi thứ tự có thể khác. Riêng nhóm chọn đáp án, anh/chị nên xem cách loại phương án nhiễu trong bài [IELTS Reading trắc nghiệm](/vi/blog/ielts-reading-cau-hoi-trac-nghiem/).
 
 ## Đọc yêu cầu trước khi đọc bài
 
@@ -78,6 +78,8 @@ Bạn chọn một hoặc nhiều đáp án trong danh sách. Đáp án sai thư
 ## True/False/Not Given và Yes/No/Not Given
 
 Hai dạng này kiểm tra khả năng so sánh ý chính xác. Ranh giới quan trọng nhất là False (bài nói ngược lại) và Not Given (bài không đề cập). Phương pháp đầy đủ có trong bài [True False Not Given: cách phân biệt False và Not Given](/vi/blog/ielts-reading-true-false-not-given/). Yes/No/Not Given làm tương tự nhưng hỏi về quan điểm và nhận định của tác giả, không phải sự kiện.
+
+Chiến thuật chi tiết cho phiên bản hỏi ý kiến nằm trong bài [mẹo làm Yes/No/Not Given](/vi/blog/ielts-reading-yes-no-not-given-meo-lam-bai/).
 
 ## Matching Headings
 

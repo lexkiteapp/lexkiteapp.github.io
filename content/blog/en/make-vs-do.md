@@ -62,7 +62,7 @@ publishAt: 2026-12-19T07:21:00+05:30
 - *He **did** his homework before dinner.*
 - *What do you **do**?* (= What is your job?)
 
-One test: ask *"What exists afterwards?"* If the answer is a new thing (a meal, a document, a decision, a phone call), think **make**. If the answer is "the job is finished" (clean dishes, completed exercises), think **do**.
+One test: ask *"What exists afterwards?"* If the answer is a new thing (a meal, a document, a decision, a phone call), think **make**. If the answer is "the job is finished" (clean dishes, completed exercises), think **do**. Choosing between reporting verbs is a common stumbling block, so compare them in our [guide to say, tell, speak and talk](/en/blog/say-tell-speak-talk/) with patterns and examples.
 
 ## When to use make
 

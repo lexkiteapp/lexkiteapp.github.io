@@ -80,7 +80,9 @@
     let coreDone = false;   // file ngôn ngữ đã về (boot() dưới đây chỉ dịch khi đã về – trước đó apply() chạy vô ích: từ điển chưa có → ghi lại đúng chữ cũ)
     if (lang !== 'vi' && g.document) {
       const addScript = src => new Promise(r => { const s = document.createElement('script'); s.src = src; s.async = false; s.onload = () => r(); s.onerror = () => r(); document.head.appendChild(s); });
-      const loaded = Promise.all([addScript('js/i18n/en.js'), lang !== 'en' && addScript(`js/i18n/${lang}.js`)]).then(() => { coreDone = true; if (g.I18N.apply) g.I18N.apply(); if (g.I18N.meta) g.I18N.meta(); });   // dịch MỘT lần khi đủ en + ngôn ngữ (trước: mỗi file một lần + boot → 3 lượt quét DOM ~77 ms CPU 4×, và nháy tiếng Anh trước khi sang ngôn ngữ đích)
+      const files = ['js/i18n/en.js', ...(lang !== 'en' ? [`js/i18n/${lang}.js`] : [])], sw = navigator.serviceWorker;
+      if (sw && !sw.controller) sw.addEventListener('controllerchange', () => files.forEach(f => fetch(f).catch(() => {})), { once: true }); // lần mở đầu (chưa có SW): nạp lại qua SW vừa nắm trang → cất + ghim (web/sw.js I18N_CORE) → mở offline được; en.js không còn cài sẵn trong SHELL (D12-2)
+      const loaded = Promise.all(files.map(addScript)).then(() => { coreDone = true; if (g.I18N.apply) g.I18N.apply(); if (g.I18N.meta) g.I18N.meta(); });   // dịch MỘT lần khi đủ en + ngôn ngữ (trước: mỗi file một lần + boot → 3 lượt quét DOM ~77 ms CPU 4×, và nháy tiếng Anh trước khi sang ngôn ngữ đích)
       // Từ điển nạp bất đồng bộ, có thể SAU các module & DOMContentLoaded → app chờ whenReady() trước lần vẽ đầu (tối đa 6 s),
       // để không chữ nào bị vẽ/đóng băng bằng khóa tiếng Việt
       g.I18N.whenReady = () => (coreDone ? Promise.resolve() : Promise.race([loaded, new Promise(r => setTimeout(r, 6000))]));

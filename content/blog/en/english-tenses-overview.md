@@ -47,11 +47,11 @@ quiz: [
 ---
 The twelve **English tenses with examples** are easier to learn as a grid than as a list: three times (present, past, future) crossed with four aspects (simple, continuous, perfect, perfect continuous). Once you see the grid, each tense is just a time plus a way of looking at the action. This page gives you the form, the meaning, natural examples and the usual time signals for all twelve, then a chooser table and the contrasts that cause most mistakes.
 
-It is an overview, so we link out to longer guides when a point deserves its own page. Read it once from top to bottom, then come back to the tables when you are writing.
+It is an overview, so we link out to longer guides when a point deserves its own page. Read it once from top to bottom, then come back to the tables when you are writing. Once tenses feel natural, check that every verb also matches its subject with this [guide to subject-verb agreement rules](/en/blog/subject-verb-agreement/) and tricky cases. For plans and predictions about the future, our [guide to the future perfect and future continuous](/en/blog/future-perfect-and-future-continuous/) shows both tenses with timelines. For regrets and unreal present wishes, see our [guide to wish and if only](/en/blog/wish-and-if-only/), which shows how the same tense shifts work after wish.
 
 ## English tenses with examples: the grid behind all 12
 
-A tense answers two questions at once. First, **when** is the action: now, before now or after now? Second, **how** do we see it: as a plain fact (simple), as something in progress (continuous), as finished with a link to another moment (perfect), or as an activity that has been going on (perfect continuous)?
+A tense answers two questions at once. First, **when** is the action: now, before now or after now? Second, **how** do we see it: as a plain fact (simple), as something in progress (continuous), as finished with a link to another moment (perfect), or as an activity that has been going on (perfect continuous)? To see one tense choice change the meaning of a very common structure, try our [guide to the have something done causative](/en/blog/have-something-done-causative/).
 
 {{diagram: d2 | Pick a time, pick an aspect, and the verb phrase follows.}}
 
@@ -74,6 +74,8 @@ Three habits will save you a lot of trouble. Check the **subject** (third person
 ## The four past tenses
 
 **Past simple: V2 (or V-ed).** Use it for finished actions at a finished time. *We moved house in March.* *She called me twice yesterday.* *I didn't see the message.* Signals: yesterday, last week, in 2019, two days ago, when I was a child.
+
+Once these past forms feel secure, you can try [mixed conditionals](/en/blog/mixed-conditionals/), where a past tense and a present result share one sentence.
 
 **Past continuous: was/were + V-ing.** Use it for an action in progress at a past moment, or for the background to a shorter event. *At eight o'clock I was cooking.* *The phone rang while we were having dinner.* Signals: while, as, at that time, all morning.
 
@@ -140,6 +142,8 @@ If events are told in the order they happened, the past simple is enough: *She o
 ## Tenses in other structures
 
 Tenses do not live alone. The passive uses the same tenses with *be* plus V3: *The report was finished yesterday; the bridge is being repaired.* Our guide to [the passive voice](/en/blog/passive-voice-in-english/) shows each one. Questions and negatives need the right auxiliary (*do, does, did, have, will*), covered in [how to form questions in English](/en/blog/how-to-form-questions-in-english/). Modal verbs add meaning on top of the base verb: [modal verbs such as can, could, should and must](/en/blog/modal-verbs-can-could-should-must/) rarely change with tense, but their perfect forms look back: *you should have called.* Verbs that follow other verbs choose between -ing and to: see [gerunds and infinitives](/en/blog/gerunds-and-infinitives/).
+
+Speculating about the past without a tense of its own is a separate skill, covered in [modals of deduction](/en/blog/modals-of-deduction/).
 
 ## Common mistakes in one list
 

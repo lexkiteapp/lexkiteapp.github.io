@@ -8,6 +8,7 @@
 // Dùng: node scripts/test/theme-switch.mjs [dist]  (mặc định kiểm web/ + dist/ nếu đã dựng)
 import fs from 'node:fs'; import path from 'node:path'; import { JSDOM } from 'jsdom'; import { manifestOf, plainRefs } from '../build-hash.mjs';
 import { THEME_HEAD, THEME_META, THEME_COLOR, LKT_JS, TSW_JS, LANG_JS, FOOT_JS, SITE_UI_JS, SITE_UI_V, themeCss, themeLabels, themeSwitch, themePill, siteFooter, LANG_NAMES } from '../lib/site-layout.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 const bad = []; let pages = 0;
 const ok = (c, m) => { if (!c) bad.push(m); };
@@ -48,7 +49,7 @@ for (const root of roots) { const f = path.join(root, 'js/site-ui.js'); ok(fs.ex
   ok(fs.existsSync('web/js/lkt.js') && fs.readFileSync('web/js/lkt.js', 'utf8') === LKT_JS(), 'web/js/lkt.js cũ so với THEME_HEAD – chạy node scripts/build-landing.mjs');
   const e = fs.existsSync('extension/app/index.html') ? fs.readFileSync('extension/app/index.html', 'utf8') : '', eh = (e.match(/<head>([\s\S]*?)<\/head>/i) || [, ''])[1];
   ok(!e || (eh.indexOf('<script src="js/lkt.js"></script>') >= 0 && eh.indexOf('<script src="js/lkt.js"></script>') < eh.search(/<link[^>]+rel="?stylesheet/i) && !eh.includes('<script data-lkt>')), 'extension/app/index.html: phải nạp js/lkt.js (không nội tuyến, MV3) trước CSS – chạy bash scripts/build-extension.sh');
-  const A = fs.readFileSync('web/js/app.js', 'utf8');
+  const A = appSrc();
   ok(/localStorage[\s\S]{0,200}'lk\.theme'/.test(A) && /addEventListener\('storage'[^\n]*'lk\.theme'/.test(A) && /lkT\(\)/.test(A), 'web/js/app.js: applyTheme phải ghi lk.theme, nghe storage và khởi động theo lkT() (đồng bộ với trang ngoài)'); }
 
 // Nhãn: đủ 15 ngôn ngữ, khác bản tiếng Việt gốc (đã dịch thật qua pipeline docs/I18N-PIPELINE.md), không rỗng

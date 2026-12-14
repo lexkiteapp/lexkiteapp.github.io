@@ -2,7 +2,7 @@
 // Uy tín / E-E-A-T + tài sản đáng dẫn link (docs/SEO-AUTHORITY.md), 15 ngôn ngữ, 100 % tĩnh (0 D1/Worker/AI):
 //  /<lang>/about/ (+ editorial-team, editorial-policy, corrections, sources) · /<lang>/research/confused-words/ (bộ dữ liệu CC BY + biểu đồ + CSV)
 //  /<lang>/embed/ (widget nhúng) · /embed/pair/ (iframe "cặp từ hôm nay", không cookie/không theo dõi) · /embed/cefr-<cấp>.svg (huy hiệu)
-// Chỉ ĐỌC: content/authority/** (chuỗi + kênh thật), web/js/usage/pair.js + usage-core.js (cặp từ dễ nhầm do đội biên tập soạn – KHÔNG dữ liệu người dùng).
+// Chỉ ĐỌC: content/authority/** (chuỗi + kênh thật), web/cpack/usage/pair.js + usage-core.js (cặp từ dễ nhầm do đội biên tập soạn – KHÔNG dữ liệu người dùng).
 // Ghi: dist/<lang>/{about,research,embed}/**, dist/research/*, dist/embed/*, dist/sitemap-authority.xml. Tắt: AUTHORITY_PAGES=0.
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import { execFileSync } from 'node:child_process';
 import { fitTitle } from './lib/title-fit.mjs';
@@ -25,7 +25,7 @@ const filled = s => String(s || '').replace(/\[([^\]|]+)(\|[^\]]*)?\]/g, '$1');
 const POS1 = s => String(s || '').split(',')[0].split('/')[0].trim(); // "n, không đếm được" / "n/v" → "n" (chỉ từ loại chính, không lẫn ghi chú tiếng Việt)
 export function loadPairs() {
   const ctx = { self: {} };
-  for (const f of ['web/js/usage/pair.js', 'web/js/usage-core.js']) vm.runInNewContext(fs.readFileSync(f, 'utf8'), ctx);
+  for (const f of ['web/cpack/usage/pair.js', 'web/js/usage-core.js']) vm.runInNewContext(fs.readFileSync(f, 'utf8'), ctx);
   return ctx.self.LK_USAGE.load('c').map(e => {
     const words = e.items.map(i => { const m = i.h.match(/^(.*?)\s*\(([^)]+)\)\s*$/); return { w: (m ? m[1] : i.h).trim(), pos: m ? POS1(m[2]) : '', def: i.en, raw: (i.ex || [])[0] || '', ex: filled((i.ex || [])[0]) }; });
     const pos = [...new Set(words.map(w => w.pos).filter(Boolean))].sort();
@@ -98,8 +98,8 @@ export function build() {
   // Bộ dữ liệu tải về (CC BY 4.0) – 1 bản tiếng Anh cho mọi ngôn ngữ
   fs.mkdirSync(path.join(D, 'research'), { recursive: true });
   fs.writeFileSync(path.join(D, DATASET.csv), toCsv(pairs));
-  fs.writeFileSync(path.join(D, DATASET.json), JSON.stringify({ name: 'Commonly confused English words (Lexkite)', license: 'CC BY 4.0', licenseUrl: DATASET.license, creator: 'Lexkite Editorial Team', url: `${SITE}${authPath('en', 'research')}`, version: gitDate('web/js/usage/pair.js'), groups: pairs.map(p => ({ id: p.id, words: p.words, pattern: p.pattern, mistakes: p.mistakes, tip: p.tip, lesson: p.lesson })) }, null, 1));
-  const lmPairs = gitDate('web/js/usage/pair.js', 'content/authority', 'scripts/build-authority.mjs'), lmText = gitDate('content/authority', 'scripts/build-authority.mjs');
+  fs.writeFileSync(path.join(D, DATASET.json), JSON.stringify({ name: 'Commonly confused English words (Lexkite)', license: 'CC BY 4.0', licenseUrl: DATASET.license, creator: 'Lexkite Editorial Team', url: `${SITE}${authPath('en', 'research')}`, version: gitDate('web/cpack/usage/pair.js'), groups: pairs.map(p => ({ id: p.id, words: p.words, pattern: p.pattern, mistakes: p.mistakes, tip: p.tip, lesson: p.lesson })) }, null, 1));
+  const lmPairs = gitDate('web/cpack/usage/pair.js', 'content/authority', 'scripts/build-authority.mjs'), lmText = gitDate('content/authority', 'scripts/build-authority.mjs');
   let n = 0;
   for (const lang of LANGS) {
     const t = S[lang], s = authStrings(lang), home = [t.home, landingHref(lang)], hub = [s.nav.hub, authPath(lang, 'hub')];

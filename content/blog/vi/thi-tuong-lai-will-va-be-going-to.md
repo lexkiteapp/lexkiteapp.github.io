@@ -46,7 +46,7 @@ quiz: [
 ---
 **Will và be going to** đều nói về tương lai, và người học Việt có thể chọn nhầm vì tiếng Việt thường chỉ dùng "sẽ". Quy tắc ngắn gọn nhất: dùng **will** khi anh/chị quyết định ngay lúc nói hoặc đưa ra ý kiến, lời hứa, lời đề nghị; dùng **be going to** khi kế hoạch đã có từ trước hoặc khi dự đoán dựa trên dấu hiệu mà anh/chị đang nhìn thấy.
 
-Bài này đi từng tình huống, kèm các cách nói tương lai khác mà người Việt hay quên (hiện tại tiếp diễn và hiện tại đơn), bảng chọn nhanh, lỗi hay gặp và bài tập có đáp án. Nếu anh/chị muốn thấy bức tranh đầy đủ của mọi thì, hãy đọc thêm [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/).
+Bài này đi từng tình huống, kèm các cách nói tương lai khác mà người Việt hay quên (hiện tại tiếp diễn và hiện tại đơn), bảng chọn nhanh, lỗi hay gặp và bài tập có đáp án. Nếu anh/chị muốn thấy bức tranh đầy đủ của mọi thì, hãy đọc thêm [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/). Với hai thì tương lai ít gặp hơn, anh/chị đọc [tương lai hoàn thành và tương lai tiếp diễn](/vi/blog/tuong-lai-hoan-thanh-va-tuong-lai-tiep-dien/) kèm ví dụ phân biệt. Để diễn đạt điều ước và sự tiếc nuối, anh/chị xem thêm [cấu trúc wish và if only](/vi/blog/cau-uoc-wish-va-if-only/) với các quy tắc lùi thì tương ứng.
 
 ## Vì sao người Việt khó chọn giữa will và be going to?
 

@@ -57,9 +57,9 @@ jobs:
           node scripts/build-lexicon.mjs
       - name: Lưu kết quả (thử lại tối đa 5 lần)
         run: |
-          bash scripts/ci/push-main.sh "Kho từ theo kỳ thi: cập nhật tự động" web/js/lib web/cpack/lib web/js/data.js content/wordlists extension/app/js extension/app/cpack extension/nt
+          bash scripts/ci/push-main.sh "Kho từ theo kỳ thi: cập nhật tự động" web/js/lib web/cpack/lib web/js/data.js content/wordlists extension/nt
       - name: Nhánh khác main – artifact + summary (không đẩy vào nhánh; lấy về bằng bash scripts/ci/bot-output.sh wordlists <nhánh>)
         uses: ./.github/actions/bot-output
         with:
           name: wordlists
-          paths: web/js/lib web/cpack/lib web/js/data.js content/wordlists extension/app/js extension/app/cpack extension/nt
+          paths: web/js/lib web/cpack/lib web/js/data.js content/wordlists extension/nt

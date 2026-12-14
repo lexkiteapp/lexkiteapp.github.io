@@ -35,6 +35,7 @@ if (process.argv[1] && process.argv[1].endsWith('shards.mjs')) {
   const A = process.argv, opt = (k, d) => { const i = A.indexOf('--' + k); return i > 0 ? A[i + 1] : d; };
   let busy = TOTAL, video = 0; try { ({ n: busy, video } = await busySplit(process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io', process.env.GITHUB_TOKEN)); } catch (e) { console.error(`shards: không đọc được số job (${e.message}) → 1 shard`); }
   const args = { left: +opt('left', 0), busy, video, per: +opt('per', 1500), cap: +opt('cap', 24), min: +opt('min', 1) };
+  if (A.includes('--par')) { const par = Math.max(2, Math.min(+opt('par', 10), TOTAL - busy - +opt('reserve', 16))); console.error(`shards: ${busy} job đang chạy → song song tối đa ${par} (chừa ≥ ${opt('reserve', 16)} rảnh)`); console.log(par); process.exit(0); }
   const n = A.includes('--video') ? videoCount(args) : shardCount(args);
   console.error(`shards: ${busy} job đang chạy · còn ${opt('left', 0)} việc → ${n} shard`);
   console.log(JSON.stringify([...Array(n).keys()]));

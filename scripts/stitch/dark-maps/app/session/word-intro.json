@@ -1,0 +1,36 @@
+{
+ "_doc": "Bảng tối cho session/word-intro (S0 nhập ref 06/12, Lexkite Kit Tactile Night, chỉ dùng màu có trong brand/tokens.json): nền #1D2F33, thẻ #162528, viền #33494F, chữ #D7E5E9/#A3B9B7, teal #5FD0C4/#2BA39A, CTA cam đặc #FF7A4D giữ nguyên (chữ #1A0E0B); sinh bằng quy tắc theo vai trò (nền/chữ/viền/bóng) từ bản sáng, kiểm tương phản bằng stitch-refs-qc.",
+ "config": {},
+ "hex": {
+  " background-color: #fff8f5": " background-color: #1D2F33",
+  " color: #0f172a": " color: #D7E5E9",
+  " background-color: #ffffff": " background-color: #162528",
+  " border: 2px solid #e2dcd8": " border: 2px solid #33494F",
+  " box-shadow: 0 5px 0 #d5cdc7": " box-shadow: 0 5px 0 #0E191C",
+  " border: 2px solid #cbd5e1": " border: 2px solid #33494F",
+  " box-shadow: 0 4px 0 #cbd5e1": " box-shadow: 0 4px 0 #0E191C",
+  " box-shadow: 0 2px 0 #cbd5e1": " box-shadow: 0 2px 0 #0E191C",
+  " background-color: #00504b": " background-color: #2BA39A",
+  " border: 2px solid #003733": " border: 2px solid #12514D",
+  " box-shadow: 0 4px 0 #00322e": " box-shadow: 0 4px 0 #12514D",
+  " color: #ffffff": " color: #FFFFFF",
+  " box-shadow: 0 2px 0 #00322e": " box-shadow: 0 2px 0 #12514D",
+  " background-color: #ff7a4d": " background-color: #FF7A4D",
+  " border: 2px solid #b53a22": " border: 2px solid #B53A22",
+  " box-shadow: 0 6px 0 #b53a22": " box-shadow: 0 6px 0 #B53A22",
+  " color: #1a0d00": " color: #1A0E0B",
+  " box-shadow: 0 3px 0 #b53a22": " box-shadow: 0 3px 0 #B53A22",
+  " background-color: #fff3eb": " background-color: #2A3F44",
+  " border: 2px dashed #cbd5e1": " border: 2px dashed #33494F",
+  " background-color: #fef2ea": " background-color: #2A3F44",
+  " border: 2px solid #f5e4d7": " border: 2px solid #33494F",
+  " background-color: #e6ded9": " background-color: #33494F",
+  " color: #3a5a57": " color: #A3B9B7",
+  " color: #00504b": " color: #5FD0C4",
+  " box-shadow: 0 3px 0 #e2dcd8": " box-shadow: 0 3px 0 #0E191C"
+ },
+ "cls": {
+  "bg-[#ECE5D9]": "bg-[#33494F]",
+  "hover:bg-black/5": "hover:bg-white/10"
+ }
+}

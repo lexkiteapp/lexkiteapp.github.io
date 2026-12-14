@@ -31,7 +31,7 @@
 "Chào buổi chiều!":"Selamat siang!",
 "Chào buổi sáng!":"Selamat pagi!",
 "Chào buổi tối!":"Selamat malam!",
-"Chào bạn, mình là Ama! Cùng sẵn sàng qua 3 bước nhỏ nhé.":"Hai, aku Ama! Yuk bersiap dalam 3 langkah kecil.",
+"Chào bạn, mình là {n}! Cùng sẵn sàng qua 3 bước nhỏ nhé.":"Hai, aku {n}! Yuk bersiap dalam 3 langkah kecil.",
 "Chưa có điểm":"Belum ada skor",
 "Chưa có điểm dự đoán":"Belum ada perkiraan skor",
 "Chưa luyện":"Belum berlatih",

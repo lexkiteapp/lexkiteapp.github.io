@@ -16,7 +16,7 @@ status: ready
 ---
 Sáu mươi phút, ba bài đọc dài, bốn mươi câu hỏi. Nếu bạn đọc kỹ từng chữ như đọc sách giáo khoa, chuông hết giờ sẽ reo khi bạn mới đến giữa bài thứ ba. Đó là lý do hai kỹ thuật **skimming scanning IELTS Reading** được nhắc đến nhiều như vậy. Nhưng cũng chính vì được nhắc nhiều, chúng hay bị hiểu sai: nhiều bạn "đọc lướt" theo kiểu lướt mắt cho nhanh rồi chẳng nhớ gì, hoặc "đọc quét" mà không biết mình đang tìm cái gì.
 
-Hai kỹ thuật này thực chất là **hai cách đặt câu hỏi cho văn bản**. Skimming hỏi: "Đoạn này nói về chuyện gì?". Scanning hỏi: "Thông tin X nằm ở đâu?". Bài này giúp bạn tách bạch hai việc đó, rồi ghép chúng vào một kế hoạch thời gian cụ thể.
+Hai kỹ thuật này thực chất là **hai cách đặt câu hỏi cho văn bản**. Skimming hỏi: "Đoạn này nói về chuyện gì?". Scanning hỏi: "Thông tin X nằm ở đâu?". Bài này giúp bạn tách bạch hai việc đó, rồi ghép chúng vào một kế hoạch thời gian cụ thể. Sau khi định vị được đoạn chứa đáp án, hãy áp dụng cách làm câu hỏi nhiều lựa chọn ở bài [IELTS Reading trắc nghiệm](/vi/blog/ielts-reading-cau-hoi-trac-nghiem/).
 
 ## Skimming và scanning khác nhau thế nào?
 

@@ -1,0 +1,553 @@
+{
+ "id": "city-s03-e06",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 6,
+ "level": "A2",
+ "title": "The Missing Address",
+ "summary": "A missing address sends the friends on a search through the hotel to deliver a letter.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-cdd3a435",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Olivia": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Address",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could you check this address?",
+     "img": "c1-p01-9b5abe16",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "We have no current contact details.",
+     "img": "c1-p02-d6415f2c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this the departure point?",
+     "img": "c1-p03-59657aca",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The station moved last year.",
+     "img": "c1-p04-8e7d22c6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we contact the guide?",
+     "img": "c1-p05-e9ebf170",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Our guide is available this morning.",
+     "img": "c1-p06-44e03534",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I know this old route.",
+     "img": "c1-p07-6bb804cc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did the trip start here?",
+     "img": "c1-p08-495bfc11",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The journey began at the hotel.",
+     "img": "c1-p09-f4ec4871",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What happened to the return stop?",
+     "img": "c1-p10-401a06b7",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The new station is across the river.",
+     "img": "c1-p11-9aa6cc7e",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Wait, the address is missing here too.",
+     "img": "c1-p12-3b6aa938",
+     "h": 810
+    }
+   ],
+   "words": [
+    "address",
+    "contact",
+    "departure",
+    "station",
+    "guide",
+    "route",
+    "trip",
+    "journey",
+    "return"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "An address",
+      "A jacket",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"Wait, the address is missing here too.\""
+    },
+    {
+     "q": "Who knows the route?",
+     "options": [
+      "Emma",
+      "Leo",
+      "Nora"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "Where is the new station?",
+     "options": [
+      "Inside the hotel",
+      "In the garden",
+      "Across the river"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"The new station is across the river.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is missing from both records?"
+   },
+   "say": {
+    "q": "Ask someone to check an address.",
+    "a": [
+     "Could you check this address?",
+     "Can you check the address, please?"
+    ]
+   }
+  },
+  {
+   "title": "A Change of Route",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "We need to arrange a short trip.",
+     "img": "c2-p01-a4948df5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I would like to confirm our departure.",
+     "img": "c2-p02-6570fb06",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is there a delay today?",
+     "img": "c2-p03-c3dfd89d",
+     "h": 671
+    },
+    {
+     "who": "Leo",
+     "text": "The delay is only ten minutes.",
+     "img": "c2-p04-384de708",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we change our route?",
+     "img": "c2-p05-4f0b481d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "This route goes past the garden.",
+     "img": "c2-p06-0e5cbc53",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our journey could be a walk.",
+     "img": "c2-p07-33785daa",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The guide needs comfortable shoes too.",
+     "img": "c2-p08-c4b92b5c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's arrange a walk instead.",
+     "img": "c2-p09-3097b4b8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can return before lunch.",
+     "img": "c2-p10-e5073bf1",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The arrival point is near a bakery.",
+     "img": "c2-p11-3a5f1669",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look, the ticket has that same flower.",
+     "img": "c2-p12-4409454c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "arrange",
+    "trip",
+    "departure",
+    "delay",
+    "route",
+    "journey",
+    "guide",
+    "return",
+    "arrival"
+   ],
+   "quiz": [
+    {
+     "q": "How long is the delay?",
+     "options": [
+      "Two days",
+      "Ten minutes",
+      "One hour"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"The delay is only ten minutes.\""
+    },
+    {
+     "q": "How do they travel instead?",
+     "options": [
+      "By taxi",
+      "By train",
+      "On foot"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"On foot\"."
+    },
+    {
+     "q": "What is near the arrival point?",
+     "options": [
+      "A bakery",
+      "A bank",
+      "A library"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"The arrival point is near a bakery.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What symbol appears on both the ticket and map?"
+   },
+   "say": {
+    "q": "Suggest changing a travel plan.",
+    "a": [
+     "Can we change our route?",
+     "Let’s walk instead."
+    ]
+   }
+  },
+  {
+   "title": "The Old Meeting Place",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this the correct address?",
+     "img": "c3-p01-c62b1c39",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The station is just behind us.",
+     "img": "c3-p02-89473d95",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "This was the arrival point for tours.",
+     "img": "c3-p03-d0b14165",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you contact Nora now?",
+     "img": "c3-p04-5070fe27",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Nora remembers every club trip.",
+     "img": "c3-p05-080bc9fc",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I remember our first journey here.",
+     "img": "c3-p06-b9a5bc7c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did you arrange the tours?",
+     "img": "c3-p07-9492a823",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Victor planned the departure each morning.",
+     "img": "c3-p08-ee962510",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Was there ever a delay?",
+     "img": "c3-p09-64a523fd",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Once, we waited for a birthday cake.",
+     "img": "c3-p10-55954ebc",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The arrival was always a celebration.",
+     "img": "c3-p11-7a139695",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "This ticket belongs to our birthday tour.",
+     "img": "c3-p12-7b0ba9f1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "address",
+    "station",
+    "arrival",
+    "contact",
+    "trip",
+    "journey",
+    "arrange",
+    "departure",
+    "delay"
+   ],
+   "quiz": [
+    {
+     "q": "Who remembers the tours?",
+     "options": [
+      "Emma",
+      "Olivia",
+      "Nora"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Nora remembers every club trip.\""
+    },
+    {
+     "q": "Who planned departures?",
+     "options": [
+      "Victor",
+      "James",
+      "Leo"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"Victor planned the departure each morning.\""
+    },
+    {
+     "q": "Why did they once wait?",
+     "options": [
+      "For rain",
+      "For a cake",
+      "For a key"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Once, we waited for a birthday cake.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What picture is on the back of the ticket?"
+   },
+   "say": {
+    "q": "Ask about a past delay.",
+    "a": [
+     "Was there ever a delay?",
+     "Why was the bus late?"
+    ]
+   }
+  },
+  {
+   "title": "Tomorrow’s Tour",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Can we confirm tomorrow's reservation?",
+     "img": "c4-p01-8a5fb7d9",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "The old tour will return tomorrow.",
+     "img": "c4-p02-7b85ea8c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is there room for Nora?",
+     "img": "c4-p03-18e67b1b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, I can save her a seat.",
+     "img": "c4-p04-fad04ed9",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I haven't taken that bus for years.",
+     "img": "c4-p05-f12da229",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should bring something for the club.",
+     "img": "c4-p06-885ab8c9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What about a birthday cake?",
+     "img": "c4-p07-fd9c2265",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Our cake had a sunflower on top.",
+     "img": "c4-p08-933808ee",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Maybe the bakery still makes it.",
+     "img": "c4-p09-ca27e7d1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can help carry the cake.",
+     "img": "c4-p10-37b20d3a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's ask about the old recipe tomorrow.",
+     "img": "c4-p11-fa332e17",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "But does anyone remember the recipe?",
+     "img": "c4-p12-06e3d71e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "return"
+   ],
+   "quiz": [
+    {
+     "q": "When does the tour return?",
+     "options": [
+      "Tomorrow",
+      "Next month",
+      "Today"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"The old tour will return tomorrow.\""
+    },
+    {
+     "q": "What does Leo save for Nora?",
+     "options": [
+      "A room",
+      "A seat",
+      "A jacket"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Yes, I can save her a seat.\""
+    },
+    {
+     "q": "What was on the old cake?",
+     "options": [
+      "A bell",
+      "A bus",
+      "A sunflower"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Our cake had a sunflower on top.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is in Nora’s wallet?"
+   },
+   "say": {
+    "q": "Confirm a future booking.",
+    "a": [
+     "Can we confirm tomorrow’s reservation?",
+     "Is my reservation confirmed?"
+    ]
+   }
+  }
+ ]
+}

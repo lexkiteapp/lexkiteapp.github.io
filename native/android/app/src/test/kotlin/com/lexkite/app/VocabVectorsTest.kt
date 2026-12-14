@@ -116,14 +116,14 @@ class VocabVectorsTest {
         WritingData(w.a("ideas").map { it.jsonObject }, w.a("letters").map { it.jsonObject }, w.a("paraphrase").map { it.jsonArray.let { p -> p[0].s() to p[1].s() } }, w.a("models").map { it.jsonObject },
             w.a("prompts").map { it.jsonObject }, w.a("task1").map { it.jsonObject }) } }
     private val usage: Usage by lazy {
-        val files = File(web, "js/usage").listFiles()!!.sortedBy { it.name }.map { it.readText() }
+        val files = File(web, "cpack/usage").listFiles()!!.sortedBy { it.name }.map { it.readText() }
         Usage.fromScripts(files, File(web, "js/usage-index.js").readText(), verbs)
     }
     private val writing: WritingData by lazy {
         fun t(p: String) = File(web, p).readText()
-        WritingData.fromScripts(t("cpack/write/ideas.js"), t("js/lib/paraphrase-data.js"),
-            listOf("cpack/write/models.js", "cpack/write/models2.js", "cpack/write/models3.js", "cpack/write/models4.js", "cpack/write/models5.js", "js/write/gt-letters.js", "cpack/write/task2-more.js", "cpack/write/task1-more.js", "js/write/task1-more2.js").map { t(it) },
-            t("js/write.js"), listOf(t("cpack/write/task2-more.js")), t("js/task1.js"), listOf(t("cpack/write/task1-more.js"), t("js/write/task1-more2.js")))
+        WritingData.fromScripts(t("cpack/write/ideas.js"), t("cpack/lib/paraphrase-data.js"),
+            listOf("cpack/write/models.js", "cpack/write/models2.js", "cpack/write/models3.js", "cpack/write/models4.js", "cpack/write/models5.js", "cpack/write/gt-letters.js", "cpack/write/task2-more.js", "cpack/write/task1-more.js", "cpack/write/task1-more2.js").map { t(it) },
+            t("js/write.js"), listOf(t("cpack/write/task2-more.js")), t("js/task1.js"), listOf(t("cpack/write/task1-more.js"), t("cpack/write/task1-more2.js")))
     }
     private fun lex() = Lex(IndexLexSource(words.index, verbs.irregularList()))
 

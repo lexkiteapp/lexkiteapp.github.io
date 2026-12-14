@@ -22,6 +22,16 @@ export default {
     h.set('Cache-Control', r.ok ? `public, max-age=${YEAR}, immutable` : 'public, max-age=60');
     if (from) h.set('X-Origin', from === ORIGINS[ORIGINS.length - 1] ? 'legacy' : from.split('/').pop());
     ['x-github-request-id', 'x-fastly-request-id', 'x-served-by', 'x-cache', 'x-cache-hits', 'x-timer', 'via'].forEach(k => h.delete(k));
+    // Range (WebKit/iOS không phát <audio> nếu nhận 200 nguyên tệp): gốc được hỏi cả tệp để đệm → tự cắt đoạn trả 206 (tệp vài chục KB).
+    const range = r.status === 200 && req.method === 'GET' ? /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range') || '') : null;
+    if (r.ok) h.set('Accept-Ranges', 'bytes');
+    if (range && (range[1] || range[2])) {
+      const body = await r.arrayBuffer(), size = body.byteLength;
+      const start = range[1] ? +range[1] : Math.max(0, size - +range[2]), end = range[1] && range[2] ? Math.min(+range[2], size - 1) : size - 1;
+      if (start >= size || end < start) { h.set('Content-Range', `bytes */${size}`); h.delete('Content-Length'); return new Response(null, { status: 416, headers: h }); }
+      h.set('Content-Range', `bytes ${start}-${end}/${size}`); h.set('Content-Length', String(end - start + 1));
+      return new Response(body.slice(start, end + 1), { status: 206, headers: h });
+    }
     return new Response(r.body, { status: r.status, headers: h });
   },
 };

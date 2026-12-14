@@ -2,10 +2,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { appSrc } from './lib/app-src.mjs';
 const SRC = 'content/topic-depth', ids = fs.readdirSync(SRC).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5));
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗ ' + m); } };
 try { execFileSync(process.execPath, ['scripts/build-topic-depth.mjs', '--check'], { stdio: 'inherit' }); } catch { fails++; console.error('✗ build-topic-depth --check'); }
-const B = fs.readFileSync('web/js/bundles.js', 'utf8'), UI = fs.readFileSync('web/cpack/topic/ui.js', 'utf8'), APP = fs.readFileSync('web/js/app.js', 'utf8');
+const B = fs.readFileSync('web/js/bundles.js', 'utf8'), UI = fs.readFileSync('web/cpack/topic/ui.js', 'utf8'), APP = appSrc();
 ok(ids.length >= 1, 'có ít nhất 1 chủ đề sâu');
 for (const id of ids) {
   ok(B.includes(`'topicx-${id}': ['cpack/topic/${id}.js']`), `bundles.js đăng ký topicx-${id}`);

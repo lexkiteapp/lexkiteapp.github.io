@@ -8,7 +8,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
-import { arg, loadJson, saveJson, summary, stamp, sha256File, uploadTwoCopies, pruneOld, alert, downloadCopy, QUOTA } from './lib.mjs';
+import { arg, loadJson, saveJson, summary, stamp, sha256File, uploadTwoCopies, pruneOld, alert, downloadCopy, QUOTA, pausedStale } from './lib.mjs';
 
 // gc/maintenance chạy nền sau fetch còn ghi vào objects/ lúc dọn thư mục (ENOTEMPTY) → tắt cho mọi lệnh git của script.
 const git = (args, o = {}) => execFileSync('git', ['-c', 'gc.auto=0', '-c', 'maintenance.auto=false', ...args], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 28, ...o }).trim();
@@ -98,7 +98,7 @@ async function main() {
     summary(`✓ code-mirror: ${copies.length} bản / ${new Set(copies.map(x => x.driveId)).size} Drive · tải lại khớp sha256 · giữ ${man.items.length} (bỏ ${dropped.length})`);
     return 0;
   } catch (e) {
-    if (QUOTA.test(String(e.code))) { summary('⏸ code-mirror: cầu dao D1 (Kho Drive) – lượt sau tiếp'); return 0; }
+    if (QUOTA.test(String(e.code))) { summary('⏸ code-mirror: cầu dao D1 (Kho Drive) – lượt sau tiếp'); const w = pausedStale('code-mirror', man.items[0] && man.items[0].at, 2); if (w) console.log(w); return 0; }
     return fail(String(e.stderr || e.message).slice(0, 240));
   } finally { fs.rmSync(OUT, { recursive: true, force: true }); }
 }

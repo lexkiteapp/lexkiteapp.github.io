@@ -16,7 +16,7 @@ status: ready
 ---
 Nhiều người đăng ký thi TOEIC vì công ty yêu cầu hoặc vì cần chứng chỉ để tốt nghiệp, rồi mới bắt đầu tìm hiểu đề thi trông ra sao. Nếu bạn đang ở đúng tình huống đó, tin tốt là TOEIC có một cấu trúc rất ổn định và dễ đoán. Nắm vững **cấu trúc đề thi TOEIC** là bước rẻ nhất để tăng điểm: bạn biết mỗi phần có bao nhiêu câu, cần bao nhiêu thời gian và nên luyện theo cách nào. Nếu cần cả kỹ năng nói và viết, xem [TOEIC 4 kỹ năng: Speaking & Writing](/vi/blog/toeic-4-ky-nang-speaking-writing/).
 
-Bài viết tập trung vào bài thi phổ biến nhất ở Việt Nam là TOEIC Listening & Reading. (TOEIC là nhãn hiệu thuộc chủ sở hữu ETS; Lexkite là ứng dụng học độc lập.)
+Bài viết tập trung vào bài thi phổ biến nhất ở Việt Nam là TOEIC Listening & Reading. (TOEIC là nhãn hiệu thuộc chủ sở hữu ETS; Lexkite là ứng dụng học độc lập.) Biết cấu trúc đề rồi, anh/chị nên đặt mục tiêu bằng cách xem [điểm TOEIC bao nhiêu là tốt](/vi/blog/diem-toeic-bao-nhieu-la-tot/) cho nhu cầu của mình.
 
 ## Tổng quan cấu trúc đề thi TOEIC Listening & Reading
 

@@ -220,6 +220,54 @@
       "expectLink": "lexkite.com",
       "expectedRel": "nofollow",
       "notes": "PR #54: 1 dòng ở languages/english/README.md › Vocabulary › B2-C2 (cạnh Anki), có công bố liên kết. Repo đang merge PR quảng bá hằng ngày (26/11). Chờ maintainer; đóng/không merge → ghi removed."
+    },
+    {
+      "id": "merlot",
+      "platform": "MERLOT",
+      "type": "listing",
+      "url": "",
+      "account": "",
+      "submittedAt": "2026-12-06",
+      "status": "draft",
+      "expectLink": "lexkite.com",
+      "expectedRel": "unknown",
+      "notes": "READY-FOR-OWNER. Kit sẵn: content/pr/kit-merlot.md – chờ owner bấm Submit; chưa live."
+    },
+    {
+      "id": "tes",
+      "platform": "Tes Resources",
+      "type": "listing",
+      "url": "",
+      "account": "",
+      "submittedAt": "2026-12-06",
+      "status": "draft",
+      "expectLink": "lexkite.com",
+      "expectedRel": "unknown",
+      "notes": "READY-FOR-OWNER. Kit sẵn: content/pr/kit-tes.md – chờ owner bấm Submit; chưa live."
+    },
+    {
+      "id": "islcollective",
+      "platform": "ISLCollective",
+      "type": "listing",
+      "url": "",
+      "account": "",
+      "submittedAt": "2026-12-06",
+      "status": "draft",
+      "expectLink": "lexkite.com",
+      "expectedRel": "unknown",
+      "notes": "READY-FOR-OWNER. Kit sẵn: content/pr/kit-islcollective.md – chờ owner bấm Submit; chưa live."
+    },
+    {
+      "id": "all-language-resources",
+      "platform": "All Language Resources",
+      "type": "directory",
+      "url": "",
+      "account": "",
+      "submittedAt": "2026-12-06",
+      "status": "draft",
+      "expectLink": "lexkite.com",
+      "expectedRel": "unknown",
+      "notes": "READY-FOR-OWNER. Kit sẵn: content/pr/kit-alllanguageresources.md – chờ owner bấm Submit; chưa live."
     }
   ]
 }

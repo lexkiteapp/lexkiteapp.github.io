@@ -3,7 +3,8 @@
 // IndexedDB 'get records … without an in-progress transaction' (#/welcome 11×, getAll của bộ lưu phiên Firebase trên Safari).
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-const app = fs.readFileSync(fileURLToPath(new URL('../../web/js/app.js', import.meta.url)), 'utf8');
+import { appSrc } from './lib/app-src.mjs';
+const app = appSrc();
 let fail = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} err-noise: ${m}`); if (!c) fail++; };
 const line = (app.match(/const err = \(msg, src, line\) => \{[^\n]+/) || [''])[0];
 ok(line, 'tìm thấy hàm err() trong app.js');

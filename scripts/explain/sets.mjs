@@ -12,7 +12,7 @@ export function usage() {
   if (U) return U;
   globalThis.self = globalThis.self || globalThis;
   require(R('web/js/usage-core.js'));
-  for (const f of fs.readdirSync(R('web/js/usage')).sort()) require(R('web/js/usage/' + f));
+  for (const f of fs.readdirSync(R('web/cpack/usage')).sort()) require(R('web/cpack/usage/' + f));
   return (U = self.LK_USAGE);
 }
 const TYPES = { p: 'dependent preposition / collocation', v: 'verb pattern (to-V / V-ing …)', a: 'adverb form / position', s: 'sentence structure', c: 'confusable word pair' };
@@ -22,7 +22,7 @@ const card = () => { if (!XC) { globalThis.self = globalThis.self || globalThis;
 function grammar() {
   if (G) return G;
   globalThis.self = globalThis.self || globalThis;
-  for (const f of ['tenses', 'verbs', 'sentences', 'foundation', 'starter', 'starter2', 'academic', 'mastery', 'chapters', 'book2', 'c1plus', 'c1plus2', 'drills-a', 'drills-b', 'drills-c', 'drills-own', 'bank-gen', 'check']) require(R(/^(drills-own|drills-c|starter|starter2|mastery|academic|book2|c1plus|c1plus2|tenses|verbs|sentences|foundation|chapters|check)$/.test(f) ? `web/cpack/grammar/${f}.js` : `web/js/grammar/${f}.js`));
+  for (const f of ['tenses', 'verbs', 'sentences', 'foundation', 'starter', 'starter2', 'academic', 'mastery', 'chapters', 'book2', 'c1plus', 'c1plus2', 'lessons-g3', 'lessons-g4', 'drills-a', 'drills-b', 'drills-c', 'drills-own', 'bank-gen', 'check']) require(R(/^(drills-own|drills-[abc]|starter|starter2|mastery|academic|book2|c1plus|c1plus2|lessons-g3|lessons-g4|tenses|verbs|sentences|foundation|chapters|check)$/.test(f) ? `web/cpack/grammar/${f}.js` : `web/js/grammar/${f}.js`));
   return (G = self.GRAMMAR);
 }
 export const SETS = {

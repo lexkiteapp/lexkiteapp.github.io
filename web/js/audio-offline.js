@@ -3,9 +3,9 @@
 (function (g) {
   'use strict';
   const KEY = 'lk.offline';
-  const post = msg => new Promise(res => {
+  const post = (msg, ms = 4000) => new Promise(res => {
     const sw = navigator.serviceWorker; if (!sw || !sw.controller) return res(null);
-    const ch = new MessageChannel(), t = setTimeout(() => res(null), 4000); ch.port1.onmessage = e => { clearTimeout(t); res(e.data); };
+    const ch = new MessageChannel(), t = setTimeout(() => res(null), ms); ch.port1.onmessage = e => { clearTimeout(t); res(e.data); };
     try { sw.controller.postMessage(Object.assign({ type: 'lk-offline' }, msg), [ch.port2]); } catch (e) { clearTimeout(t); res(null); }
   });
   const voiceOf = accent => (accent === 'en-US' ? 'af_heart' : 'bf_emma');
@@ -28,8 +28,27 @@
     if (g.audioUrls) walk(items, '', 0);
     return [...out];
   }
+  // 🌙 Phiên ngoại tuyến (D13, docs/plans/dispatch-queue.md): file của phiên HÔM NAY + NGÀY MAI → SW cất vào 'lk-sess' (web/sw.js sessRun, ≤ 6 MB).
+  // Gọi từ audio.js 1 lần/ngày khi có mạng không phải di động/tiết kiệm dữ liệu; ở đây chặn thêm: còn < 50 MB chỗ lưu → bỏ (không vượt hạn mức).
+  const DAY = 864e5, FREE_MIN = 50 * 1048576;
+  async function sessionUrls(accent) {
+    const A = g.App, st = A && A.state, C = g.Core && g.Core.Cards; if (!st || !st.cards || !C || !A.sessFiles) return [];
+    const end = new Date(); end.setHours(23, 59, 59, 999); const until = +end + DAY;
+    const due = Object.values(st.cards).filter(c => c && c.srs && (c.srs.reps > 0 || c.srs.last) && c.srs.due <= until && c.vi).sort((a, b) => a.srs.due - b.srs.due).slice(0, 300);
+    const fresh = C.newToday(st.cards, Object.assign({}, st.settings, { dailyNew: 2 * ((st.settings && st.settings.dailyNew) || 10) }), {});
+    const cards = due.concat(fresh), files = await A.sessFiles().catch(() => []);
+    const audio = urlsFor(cards.map(c => ({ word: c.word })), accent);
+    const V = g.VImg, imgs = V && V.enabled && V.enabled() ? (await Promise.all(cards.slice(0, 120).map(c => V.get(c.word, c.pos).catch(() => null)))).filter(Boolean).map(x => x.avif || x.url) : [];
+    const base = (g.document && document.baseURI) || location.href; // <base href> = gốc site (app ở /app/, tài nguyên ở /)
+    return files.map(f => new URL(f, base).href).concat(audio, imgs);
+  }
+  async function session(accent) {
+    try { const e = navigator.storage && navigator.storage.estimate && await navigator.storage.estimate(); if (e && e.quota && e.quota - (e.usage || 0) < FREE_MIN) return { skip: 'quota' }; } catch (e) { /* bỏ qua */ }
+    const urls = await sessionUrls(accent || accentNow()); if (!urls.length) return null;
+    return post({ op: 'session', urls }, 120000);
+  }
   const M = g.LKOffline = {
-    urlsFor,
+    urlsFor, session, sessionUrls,
     async enable(accent) {
       try { localStorage.setItem(KEY, '1'); } catch (e) { /* bỏ qua */ }
       try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) { /* bỏ qua */ } // xin giữ dữ liệu (không bị trình duyệt dọn khi đầy)

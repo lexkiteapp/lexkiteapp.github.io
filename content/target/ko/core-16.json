@@ -202,7 +202,7 @@
         "ko": "기관",
         "hi": "संस्था; अंग",
         "ar": "مؤسسة; عضو",
-        "ru": "институт; орган",
+        "ru": "учреждение; орган",
         "tr": "kurum; organ"
       },
       "ex": {
@@ -451,7 +451,7 @@
       "ipa": "kɯmanduda",
       "gl": {
         "en": "to quit",
-        "es": "renunciar",
+        "es": "dejar",
         "pt": "desistir",
         "fr": "arrêter",
         "de": "aufhören",
@@ -590,7 +590,7 @@
         "de": "Folter",
         "id": "penyiksaan",
         "th": "การทรมาน",
-        "zh": "拷問",
+        "zh": "拷问",
         "ja": "拷問",
         "ko": "고문",
         "hi": "यातना",
@@ -633,12 +633,12 @@
         "de": "Wettbewerb",
         "id": "kompetisi",
         "th": "การแข่งขัน",
-        "zh": "競爭",
+        "zh": "竞争",
         "ja": "競争",
         "ko": "경쟁",
         "hi": "प्रतियोगिता",
         "ar": "منافسة",
-        "ru": "конкурс",
+        "ru": "конкуренция",
         "tr": "rekabet"
       },
       "ex": {
@@ -670,19 +670,19 @@
       "gl": {
         "vi": "nghỉ ngơi",
         "en": "to rest",
-        "es": "si descansas",
-        "pt": "se descansar",
-        "fr": "si vous reposez",
-        "de": "wenn du dich ausruhst",
-        "id": "jika istirahat",
-        "th": "ถ้าพักผ่อน",
-        "zh": "如果休息",
-        "ja": "休めば",
-        "ko": "쉬면",
-        "hi": "यदि आराम करो",
-        "ar": "إذا استرحت",
-        "ru": "если отдохнуть",
-        "tr": "dinlenirsen"
+        "es": "descansar",
+        "pt": "descansar",
+        "fr": "se reposer",
+        "de": "sich ausruhen",
+        "id": "beristirahat",
+        "th": "พักผ่อน",
+        "zh": "休息",
+        "ja": "休む",
+        "ko": "쉬다",
+        "hi": "आराम करना",
+        "ar": "يستريح",
+        "ru": "отдыхать",
+        "tr": "dinlenmek"
       },
       "ex": {
         "ko": "집에서 푹 쉬어요.",
@@ -1190,18 +1190,18 @@
       "ipa": "pʰʌdʑida",
       "gl": {
         "en": "to spread",
-        "es": "propagar",
-        "pt": "espalhar",
+        "es": "propagarse",
+        "pt": "espalhar-se",
         "fr": "se propager",
-        "de": "verbreiten",
+        "de": "sich verbreiten",
         "vi": "lan truyền",
         "id": "menyebar",
         "th": "แพร่กระจาย",
         "zh": "传播",
         "ja": "広がる",
         "ko": "퍼지다",
-        "hi": "फ़ैलना",
-        "ar": "انتشار",
+        "hi": "फैलना",
+        "ar": "ينتشر",
         "ru": "распространяться",
         "tr": "yayılmak"
       },
@@ -1286,7 +1286,7 @@
         "zh": "连接",
         "ja": "接続",
         "ko": "접속",
-        "hi": "संपर्क",
+        "hi": "कनेक्शन",
         "ar": "اتصال",
         "ru": "соединение",
         "tr": "bağlantı"
@@ -1323,7 +1323,7 @@
         "es": "poner",
         "pt": "colocar",
         "fr": "mettre",
-        "de": "einsetzen",
+        "de": "hineintun",
         "vi": "đặt vào",
         "id": "menaruh",
         "th": "ใส่",
@@ -1331,8 +1331,8 @@
         "ja": "入れる",
         "ko": "넣다",
         "hi": "डालना",
-        "ar": "وضع",
-        "ru": "вставлять",
+        "ar": "يضع",
+        "ru": "класть",
         "tr": "koymak"
       },
       "ex": {
@@ -1377,7 +1377,7 @@
         "hi": "जापानी व्यक्ति",
         "ar": "ياباني",
         "ru": "японец",
-        "tr": "Japon"
+        "tr": "Japon kişisi"
       },
       "ex": {
         "ko": "그는 일본인이에요.",

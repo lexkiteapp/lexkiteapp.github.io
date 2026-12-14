@@ -4,28 +4,19 @@
 // nhật ký "ai đã trả lời", và bỏ qua trung tính khi mọi tuyến đều hỏng (trả null → việc KHÔNG xuất nội dung chưa chấm, lượt sau làm lại).
 //
 // Tuyến (theo thứ tự ưu tiên mặc định):
-//   lexai     Gemini/Gemma kho khóa Lexkite (xoay khóa, functions/api/_keys.js) qua /api/lexai (OIDC GitHub)
-//   gc-groq   GrabCast /api/owner-ai/generate provider=groq model=openai/gpt-oss-120b (24/10 nâng cấp: 600/phút, 60.000/ngày/khóa) – env GRABCAST_AI_KEY
 //   gc-cf     GrabCast provider=cloudflare: @cf/openai/gpt-oss-120b · @cf/meta/llama-3.3-70b-instruct-fp8-fast
 //             25/10: TẮT mặc định – neuron bể CF GrabCast (~70 tài khoản × 10k/ngày, về 0 lúc 00:00 UTC) dành cho ẢNH; văn bản CF làm cạn bể và chặn lượt ảnh.
-//             Chỉ bật khi AI_POOL_CF_TEXT=1 (dự phòng cuối chuỗi). Câu trả lời GrabCast từ Cloudflare cho yêu cầu groq/gemini cũng bị bỏ + tuyến nghỉ 30 phút.
+//             Chỉ bật khi AI_POOL_CF_TEXT=1 (dự phòng cuối chuỗi).
 //   cf2       Workers AI kho CF_POOL (xoay vòng, 4006 → tài khoản kế) + TÀI KHOẢN 2 (CF_AI_TOKEN_2 + CF_ACCOUNT_2); neuron = phần cấp LEASE_AI_B_NEURONS
-//   gc-gemini GrabCast provider=gemini (2.5-flash/pro; 29 khóa thường hết hạn mức ngày → cuối chuỗi)
-//   gc-vision GrabCast /api/owner-ai/vision (CF Llama 4 Scout → Gemini → Groq) cho giám khảo ảnh
+//   gc-vision GrabCast /api/owner-ai/vision (CF Llama 4 Scout) cho giám khảo ảnh
 // Workers AI TÀI KHOẢN CHÍNH bị CẤM cho việc nền: không có tuyến nào tới nó (test ai-pool khẳng định).
-// Lời nhắn (prompt) có MỘT nguồn: functions/api/lexai.js build(); tuyến không phải Gemini lấy { sys, user } qua `prompt: true`.
+// Lời nhắn (prompt) có MỘT nguồn: functions/api/_lexprompt.js build() (dựng tại chỗ, không qua mạng). 14/12/2026: Gemini + Groq đã bỏ hẳn – chỉ còn Workers AI.
 import fs from 'fs';
 import { poolAccounts } from './cf-pool.mjs';
-import { parseKeys, keyRing } from './key-pool.mjs';
-import { runCap, loadReg, createBreaker } from './ai-share.mjs';
 
 // ---------- mô hình: họ + hạng (chất lượng) ----------
 // L = soạn + chấm · M = CHỈ chấm · S = cấm (quá nhỏ). Mô hình lạ = S (phải thêm vào đây sau khi đo).
 const TIERS = [
-  [/gemini-[\d.]+-flash-lite/i, 'gemini', 'M'],
-  [/gemini-[\d.]+(-flash|-pro)|gemini-3-flash-preview/i, 'gemini', 'L'],
-  [/gemma-3-27b/i, 'gemma', 'M'],
-  [/gemma/i, 'gemma', 'S'],
   [/gpt-oss-120b/i, 'gpt-oss', 'L'],
   [/gpt-oss-20b/i, 'gpt-oss', 'M'],
   [/llama-3\.3-70b|llama-4-maverick/i, 'llama', 'L'],
@@ -36,7 +27,13 @@ const TIERS = [
   [/qwen/i, 'qwen', 'S'],
   [/kimi-k2/i, 'kimi', 'L'],
   [/mistral-small-3|mistral-large/i, 'mistral', 'M'],
-  [/^gemini(:|$)/i, 'gemini', 'M'], // nhãn nhà cung cấp trần ('gemini' từ /api/studio thị giác) – chỉ chấm
+  // DI SẢN (14/12/2026 Gemini bỏ hẳn: không tuyến nào còn sinh ra các mô hình này). Giữ để phiếu chấm đã lưu (qa.j 'gemini:…' / 'gemma:…' trong content/) vẫn được
+  // content-qa/lib.mjs agree() nhận là giám khảo đủ chuẩn – xoá dòng là hàng nghìn mục đã đạt cổng bị coi "giám khảo lạ" và rớt lại hàng duyệt.
+  [/gemini-[\d.]+-flash-lite/i, 'gemini', 'M'],
+  [/gemini-[\d.]+(-flash|-pro)|gemini-3-flash-preview/i, 'gemini', 'L'],
+  [/gemma-3-27b/i, 'gemma', 'M'],
+  [/gemma/i, 'gemma', 'S'],
+  [/^gemini(:|$)/i, 'gemini', 'M'],
 ];
 export function modelInfo(model) {
   const m = String(model || '');
@@ -44,22 +41,6 @@ export function modelInfo(model) {
   return { fam: 'other', tier: 'S' };
 }
 export const familyOf = m => modelInfo(m).fam;
-/** chọn mô hình từ DANH SÁCH THẬT của nhà cung cấp (30/10: gemini-2.5-flash "no longer available to new users", Groq gỡ llama-3.3-70b-versatile/qwen3-32b → không ghi cứng tên).
- * gem: Flash bản số lớn nhất (bản ổn định trước preview, bỏ lite/image/tts) · groq: gen/judge gpt-oss-120b, slot C = họ KHÁC gpt-oss/gemini, hạng L trước M. null = giữ mặc định. */
-export function pickModels(kind, ids) {
-  const I = [...new Set((ids || []).map(x => String(x).replace(/^models\//, '')))];
-  if (kind === 'gem') {
-    const v = m => { const x = /^gemini-(\d+(?:\.\d+)?)-flash(-preview)?$/.exec(m); return x ? +x[1] - (x[2] ? 0.001 : 0) : null; };
-    const f = I.filter(m => v(m) != null).sort((a, b) => v(b) - v(a)); return f.length ? { gen: f.slice(0, 3), judge: f.slice(0, 3) } : null;
-  }
-  if (kind === 'groq') {
-    const big = I.filter(m => !/whisper|guard|tts|compound|prompt-guard|playai|orpheus|safeguard/i.test(m));
-    const oss = big.filter(m => /gpt-oss-120b/.test(m)), C = big.filter(m => !['gpt-oss', 'gemini', 'other'].includes(familyOf(m)) && modelInfo(m).tier !== 'S').sort((a, b) => 'LMS'.indexOf(modelInfo(a).tier) - 'LMS'.indexOf(modelInfo(b).tier));
-    if (!oss.length && !C.length) return null;
-    return { gen: oss.length ? oss : C.slice(0, 1), judge: [...oss, ...C.slice(0, 1)], C: C.slice(0, 2) };
-  }
-  return null;
-}
 /** khóa giám khảo chuẩn cho qa.j: '<họ>:<mô hình>' */
 export const judgeKey = m => familyOf(m) + ':' + String(m || '?').replace(/^@cf\/[^/]+\//, '').replace(/^@cf\//, '');
 
@@ -100,17 +81,16 @@ export function allowed(mode, model) {
 }
 
 // ---------- chuỗi theo loại việc ----------
-// 25/10 (neuron CF → ảnh): soạn = Gemini kho Lexkite → Groq gpt-oss-120b; giám khảo A = Groq gpt-oss-120b; giám khảo B = Groq gpt-oss-20b với LỜI NHẮN KHÁC
+// 14/12/2026: Groq + Gemini đã bỏ hẳn → mọi chuỗi chỉ còn Workers AI (cf2); 2 giám khảo khác HỌ (gpt-oss / llama / mistral / qwen) trong cùng kho, B với LỜI NHẮN KHÁC
 // (người soát thứ hai, tìm lỗi trước – JUDGE_B_SYS). Cùng họ gpt-oss chỉ được phép cho cặp 120b + 20b (SAME_FAM_PAIR, docs/CONTENT-QA.md §2 lớp 3).
-// gc-cf luôn ở CUỐI và chỉ sống khi AI_POOL_CF_TEXT=1. Gemini kho Lexkite vẫn đứng đầu soạn khi có khóa sống; 0 khóa → lexai nghỉ ngay.
-// 30/10 (chủ nạp GEMINI_POOL 85 khoá + GROQ_POOL 109 khoá): 'gem' (Gemini 2.5 Flash – soạn, dịch vi, giám khảo khác họ) và 'groq' (gpt-oss-120b / llama-3.3-70b / qwen3-32b)
+// gc-cf luôn ở CUỐI và chỉ sống khi AI_POOL_CF_TEXT=1; cf2 = Workers AI kho CF_POOL.
 // đứng ĐẦU mọi chuỗi văn bản → văn bản không còn ăn neuron CF của ảnh; chỉ sống khi việc có secret (env) – việc khác giữ nguyên chuỗi cũ.
 export const CHAINS = {
   // 25/11: GrabCast (gc-*) dùng chung ngân sách DB với ĐĂNG BÀI (503 db_budget_guard dừng cả 15 FB + IG + TikTok) → việc nền thử Workers AI kho CF_POOL (cf2) TRƯỚC, GrabCast chỉ là dự phòng sau
-  gen: ['gem', 'groq', 'lexai', 'cf2', 'gc-groq', 'gc-gemini', 'gc-cf'],
-  judgeA: ['groq', 'gem', 'cf2', 'gc-groq', 'lexai', 'gc-gemini', 'gc-cf'],
-  judgeB: ['gem', 'groq', 'cf2', 'gc-groq', 'lexai', 'gc-gemini', 'gc-cf'], // khác MÔ HÌNH của A; khác họ trừ cặp gpt-oss 120b/20b
-  vision: ['gc-vision', 'studio', 'cf2-vision'],
+  gen: ['cf2', 'gc-cf'],
+  judgeA: ['cf2', 'gc-cf'],
+  judgeB: ['cf2', 'gc-cf'], // khác MÔ HÌNH của A; khác họ trừ cặp gpt-oss 120b/20b
+  vision: ['gc-vision', 'cf2-vision'],
 };
 /** văn bản Cloudflare qua GrabCast (bể neuron ảnh) – TẮT trừ khi AI_POOL_CF_TEXT=1 */
 export const cfTextOn = (env = process.env) => /^(1|true|yes|on)$/i.test(String(env.AI_POOL_CF_TEXT || ''));
@@ -125,13 +105,7 @@ export const JUDGE_B_SYS = 'You are the SECOND, independent reviewer; another mo
   'a translation that changes the meaning, a missing target word. Only give 4-5 when you find no such error. Use exactly the same scale and JSON format as below.\n\n';
 // Mô hình GrabCast theo vai (allowlist GrabCast 24/10)
 const GC_MODELS = {
-  groq: { gen: ['openai/gpt-oss-120b'], judge: ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'], judgeB: ['openai/gpt-oss-20b', 'openai/gpt-oss-120b'] },
   cloudflare: { gen: ['@cf/openai/gpt-oss-120b', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'], judge: ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/openai/gpt-oss-120b', '@cf/openai/gpt-oss-20b'] },
-  gemini: { gen: ['gemini-2.5-flash', 'gemini-2.5-pro'], judge: ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.5-pro'] },
-};
-const LEXAI_MODELS = {
-  gen: ['gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-3.8-flash'],
-  judge: ['gemini-3.5-flash', 'gemini-3.6-flash', 'gemini-3-flash-preview', 'gemma-3-27b-it'],
 };
 const CF2_MODELS = ['@cf/openai/gpt-oss-120b', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'];
 // giám khảo C (27/10, chủ chọn đồng thuận 3 giám khảo cho kho từ): họ THỨ BA trên kho CF – khác gpt-oss và llama
@@ -142,11 +116,6 @@ const NEURON = { 'gpt-oss-120b': { in: 31818 / 1e6, out: 68182 / 1e6 }, 'llama-3
 const neuronsOf = (model, u) => { const k = Object.keys(NEURON).find(x => String(model).includes(x)) || 'llama-3.3-70b', r = NEURON[k]; return Math.round((u.in || 3000) * r.in + (u.out || 800) * r.out); };
 
 // ---------- nghỉ ----------
-export function untilPacificMidnight(now = Date.now()) {
-  const f = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' });
-  const [h, m, s] = f.format(new Date(now)).split(':').map(Number);
-  return ((24 - (h % 24)) * 3600 - m * 60 - s) * 1000 + 60e3;
-}
 export const untilUtcMidnight = (now = Date.now()) => { const d = new Date(now); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() + 1) - now + 60e3; };
 
 // mô hình hay trả sai hình: 1 mục trần { k, … } hoặc mảng [{ k, … }] → chuẩn { k: … }
@@ -176,7 +145,6 @@ function normOut0(out, items) {
   return out;
 }
 class PoolErr extends Error { constructor(kind, msg, ms, raw) { super(msg); this.kind = kind; this.ms = ms; this.raw = raw; } }
-const JSON_FAIL = /Failed to (generate|validate) JSON|json_validate_failed/i; // Groq 400: chế độ json_object từ chối câu trả lời → khôi phục từ failed_generation hoặc thử lại không ép JSON
 // kind: model (chỉ mô hình này nghỉ ms) · route (cả tuyến nghỉ: hết khóa/không quyền) · budget (hết ngân sách lượt này) · bad (trả lời hỏng/không đủ chuẩn – thử tuyến kế, không nghỉ) · net (tạm thời)
 const parseJSON = t => { if (t && typeof t === 'object') return t; const s = String(t || '').replace(/```(?:json)?/gi, ' ').trim(), tryP = x => { try { const v = JSON.parse(x); return v && typeof v === 'object' ? v : null; } catch { return null; } };
   let v = tryP(s); if (v) return v; const a = s.search(/[{[]/); if (a < 0) return null; // bóc rào ```json, rồi cắt dần từ khối {…}/[…] cuối (lời dẫn/đuôi chứa dấu ngoặc không làm hỏng)
@@ -186,53 +154,30 @@ const parseJSON = t => { if (t && typeof t === 'object') return t; const s = Str
  * createPool(opts)
  *  opts.env       biến môi trường (mặc định process.env)
  *  opts.fetch     fetch (test mock)
- *  opts.lexaiUrl, opts.oidc() → token, opts.gcBase, opts.studioUrl
- *  opts.budget    { lexai: số lần gọi, gc: số lần gọi GrabCast, cf2: neuron tài khoản 2 } (mặc định từ env: AI_POOL_LEXAI_MAX, AI_POOL_GC_MAX, LEASE_AI_B_NEURONS)
+// opts.gcBase
+ *  opts.budget    { gc: số lần gọi GrabCast, cf2: neuron tài khoản 2 } (mặc định từ env: AI_POOL_GC_MAX, LEASE_AI_B_NEURONS)
  *  opts.log       (line) => void; opts.now() → ms; opts.sleep(ms)
  */
 export function createPool(opts = {}) {
   const env = opts.env || process.env, F = opts.fetch || ((u, o = {}) => globalThis.fetch(u, o.signal ? o : { ...o, signal: AbortSignal.timeout(+env.AI_POOL_FETCH_MS || 120e3) })),   // 24/11: socket treo = không bao giờ lỗi → job say-native chạm 40 phút; mỗi lần gọi có hạn 120 s (lỗi → 'net', pool thử tuyến kế)
        now = opts.now || Date.now, sleep = opts.sleep || (ms => new Promise(r => setTimeout(r, ms)));
   const log = opts.log || (l => console.log(l));
-  const LEXAI = opts.lexaiUrl || env.LEXAI_URL || 'https://lexkite.com/api/lexai';
   const GC = String(opts.gcBase || env.GRABCAST_API_BASE || 'https://grabcast-api-342720596878.us-central1.run.app').replace(/\/+$/, '');
-  const STUDIO = opts.studioUrl || env.STUDIO_API || 'https://lexkite.com/api/studio';
-  const budget = { lexai: +(opts.budget?.lexai ?? env.AI_POOL_LEXAI_MAX ?? 1e9), gc: +(opts.budget?.gc ?? env.AI_POOL_GC_MAX ?? 10000), cf2: +(opts.budget?.cf2 ?? env.AI_POOL_CF2_NEURONS ?? env.LEASE_AI_B_NEURONS ?? 0)   /* AI_POOL_CF2_NEURONS: việc dùng kho CF_POOL tự đặt trần (lease ghi đè LEASE_AI_B_NEURONS=0) */ };
-  const used = { lexai: 0, gc: 0, cf2: 0, cfLeak: 0 };
+  const budget = { gc: +(opts.budget?.gc ?? env.AI_POOL_GC_MAX ?? 10000), cf2: +(opts.budget?.cf2 ?? env.AI_POOL_CF2_NEURONS ?? env.LEASE_AI_B_NEURONS ?? 0)   /* AI_POOL_CF2_NEURONS: việc dùng kho CF_POOL tự đặt trần (lease ghi đè LEASE_AI_B_NEURONS=0) */ };
+  const used = { gc: 0, cf2: 0 };
   const cool = new Map(); // `${route}|${model}` hoặc `${route}|*` → hết nghỉ lúc
   const stats = {}; // route|model → { ok, fail, bad }
-  const promptCache = new Map();
-  let token = '', tokenAt = 0;
 
   const hit = (route, model, k) => { const s = stats[route + '|' + model] = stats[route + '|' + model] || { ok: 0, fail: 0, bad: 0 }; s[k]++; };
   const cooling = (route, model) => (cool.get(route + '|*') || 0) > now() || (cool.get(route + '|' + model) || 0) > now();
   const rest = (route, model, ms, why) => { const k = route + '|' + (model || '*'); cool.set(k, now() + ms); log(`[ai-pool] nghỉ ${k} ${Math.round(ms / 60e3)} phút (${why})`); };
 
-  async function oidc() {
-    if (opts.oidc) return opts.oidc();
-    if (token && now() - tokenAt < 240e3) return token;
-    const u = env.ACTIONS_ID_TOKEN_REQUEST_URL, t = env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
-    if (!u || !t) throw new PoolErr('route', 'thiếu OIDC (permissions: id-token: write)');
-    tokenAt = now(); token = (await (await F(u + '&audience=lexkite-lexai', { headers: { Authorization: 'Bearer ' + t } })).json()).value; return token;
-  }
-  async function lexaiPost(body) {
-    for (let i = 0; i < 2; i++) {
-      const r = await F(LEXAI, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + await oidc(), 'User-Agent': 'lexkite-ci' }, body: JSON.stringify(body) }).catch(() => null);
-      if (!r) throw new PoolErr('net', 'lexai net');
-      if (r.status === 401 && i === 0) { token = ''; continue; }
-      return r;
-    }
-  }
-  /** { sys, user } cho tuyến không phải Gemini – một nguồn prompt (lexai build) */
+  /** { sys, user } – một nguồn prompt (functions/api/_lexprompt.js build) */
   async function promptFor(req) {
     if (opts.prompt) return opts.prompt(req);
-    // mặc định: dựng prompt TẠI CHỖ từ cùng nguồn (functions/api/lexai.js build) – không phụ thuộc mạng (pilot 24/10: /api/lexai prompt 500 khi tải dồn)
-    try { const { build } = await import('../../functions/api/lexai.js'); const p = build(req); if (p) return { sys: p.sys + '\nReply with ONE valid JSON object only, no markdown.', user: p.user, temp: p.temp }; } catch { /* rơi về máy chủ */ }
-    const key = JSON.stringify([req.mode, req.lang, req.items]);
-    if (promptCache.has(key)) return promptCache.get(key);
-    const r = await lexaiPost({ mode: req.mode, lang: req.lang, items: req.items, prompt: true });
-    if (!r.ok) throw new PoolErr('net', 'prompt ' + r.status);
-    const p = await r.json(); promptCache.set(key, p); if (promptCache.size > 200) promptCache.delete(promptCache.keys().next().value); return p;
+    // mặc định: dựng prompt TẠI CHỖ từ cùng nguồn (functions/api/_lexprompt.js build) – không phụ thuộc mạng
+    try { const { build } = await import('../../functions/api/_lexprompt.js'); const p = build(req); if (p) return { sys: p.sys + '\nReply with ONE valid JSON object only, no markdown.', user: p.user, temp: p.temp }; } catch { /* rơi về máy chủ */ }
+    throw new PoolErr('bad', 'không dựng được prompt cho ' + req.mode);
   }
 
   /** sys theo vai: giám khảo B nhận thêm JUDGE_B_SYS (lời nhắn khác A) */
@@ -240,21 +185,6 @@ export function createPool(opts = {}) {
   const CF_TEXT = cfTextOn(env);
   // ---------- tuyến ----------
   const R = {};
-  R.lexai = {
-    ok: () => !shareStop('gem'), models: role => LEXAI_MODELS[role === 'gen' ? 'gen' : 'judge'],
-    async call(model, req) {
-      if (used.lexai >= budget.lexai) throw new PoolErr('budget', 'lexai budget'); used.lexai++;
-      const r = await lexaiPost({ mode: req.mode, lang: req.lang, items: req.items, model }); brk.gem.record(r.status === 429);
-      if (r.ok) { const j = await r.json(); return { out: j.out || {}, model: j.model || model }; }
-      const t = (await r.text().catch(() => '')).replace(/\s+/g, ' ');
-      if (/keys=0\b/.test(t)) throw new PoolErr('route', 'kho Gemini rỗng (keys=0)', 30 * 60e3);
-      if (/PerDay/.test(t)) throw new PoolErr('model', 'hết hạn mức ngày', untilPacificMidnight(now()));
-      if (r.status === 429 || /PerMinute|429/.test(t)) throw new PoolErr('model', 'hạn mức phút', 65e3);
-      if (r.status === 400) throw new PoolErr('bad', 'lexai 400 ' + t.slice(0, 80));
-      if (/ 403:| 401:/.test(t) && !/ 200/.test(t)) throw new PoolErr('model', 'khóa bị từ chối (403) cho mô hình này', 20 * 60e3);
-      throw new PoolErr('net', `lexai ${r.status} ${t.slice(0, 100)}`);
-    },
-  };
   // Nhịp theo xô route GrabCast (theo IP, 24/10 MAX): generate 300/phút · vision 120/phút → chừa ~10 % (270 · 108). Khóa: 1.500/phút, 115.000/ngày.
   const RATE = { generate: +(env.AI_POOL_GC_RPM || 270), vision: +(env.AI_POOL_GC_VISION_RPM || 108) }, nextAt = { generate: 0, vision: 0 };
   async function pace(bucket) { const gap = 60e3 / RATE[bucket], t = Math.max(now(), nextAt[bucket]); nextAt[bucket] = t + gap; if (t > now()) await sleep(t - now()); }
@@ -301,15 +231,12 @@ export function createPool(opts = {}) {
       if (code === 'ai_unavailable') throw new PoolErr('model', 'GrabCast ai_unavailable ' + JSON.stringify((j.detail && j.detail.tried) || []).slice(0, 80), ra || 5 * 60e3);
       const why = j.error && j.error.code || (Array.isArray(j.detail) ? j.detail.map(d => d.msg).join('; ') : j.detail) || '';
       if (!r.ok || !j.text) throw new PoolErr(r.status >= 500 ? 'net' : 'bad', `GrabCast ${r.status} ${String(why).slice(0, 80)}`);
-      // GrabCast có thể tự trả lời yêu cầu groq/gemini bằng Cloudflare (đo 25/10: provider=groq → @cf/meta/llama-3.3-70b, fallback_from rỗng) → tốn neuron bể ẢNH.
-      // Văn bản CF TẮT → bỏ câu trả lời + cả tuyến nghỉ 30 phút (tối đa 1 lượt rò mỗi 30 phút/tuyến); bật cờ thì nhận như cũ.
-      if (!CF_TEXT && (j.provider === 'cloudflare' || /^@cf\//.test(String(j.model || '')))) { used.cfLeak++; throw new PoolErr('route', `GrabCast ${provider} trả lời bằng Cloudflare ${j.model || ''} (neuron dành cho ảnh) – bỏ`, 30 * 60e3); }
       const out = parseJSON(j.text); if (!out) throw new PoolErr('bad', `không phải JSON (${String(j.text).length} ký tự: …${String(j.text).slice(-40).replace(/\s+/g, ' ')})`);
       return { out, model: j.model || model || provider, via: j.provider, fellBack: (!!j.provider && j.provider !== provider) || (!!model && !!j.model && j.model !== model) };
     }
-    return { ok: () => !!env.GRABCAST_AI_KEY && (provider !== 'cloudflare' || CF_TEXT) && !(provider === 'gemini' && shareStop('gem')) && !(provider === 'groq' && shareStop('groq')), models: (role, slot) => (role !== 'gen' && slot === 'B' && GC_MODELS[provider].judgeB) || GC_MODELS[provider][role === 'gen' ? 'gen' : 'judge'], call: (m, req) => one(req, m) };
+    return { ok: () => !!env.GRABCAST_AI_KEY && CF_TEXT, models: (role, slot) => (role !== 'gen' && slot === 'B' && GC_MODELS[provider].judgeB) || GC_MODELS[provider][role === 'gen' ? 'gen' : 'judge'], call: (m, req) => one(req, m) };
   };
-  R['gc-cf'] = gcRoute('cloudflare'); R['gc-gemini'] = gcRoute('gemini'); R['gc-groq'] = gcRoute('groq');
+  R['gc-cf'] = gcRoute('cloudflare');
   // cf2 = kho tài khoản Workers AI (secret CF_POOL, scripts/lib/cf-pool.mjs) + tài khoản 2 cuối; KHÔNG BAO GIỜ tài khoản chính.
   // Xoay vòng từng lần gọi (chia tải); 4006/hết neuron → bỏ tài khoản đó tới 00:00 UTC; 401/403/10000 → bỏ tài khoản đó; hết tài khoản sống → cả tuyến nghỉ.
   const CF2 = poolAccounts(env).map(a => ({ ...a, dead: 0 })); let cf2i = Math.floor(CF2.length * Math.min(1, +(env.AI_POOL_CF_START ?? 0.5))); used.cf2Dead = [];   // 26/10: văn bản bắt đầu sau 50 % đầu kho (phần vẽ ảnh, VIMG_DRAW_SHARE) – vẽ không làm đói kho từ
@@ -349,77 +276,7 @@ export function createPool(opts = {}) {
       return { out: await go(req, 0), model };
     },
   };
-  // ---- kho khoá Gemini / Groq (scripts/lib/key-pool.mjs): xoay khoá mỗi lần gọi; 429 theo phút → khoá nghỉ Retry-After, hết hạn mức NGÀY → nghỉ tới 00:00 UTC
-  // (Gemini đặt lại 00:00 giờ Thái Bình Dương ≈ 07:00–08:00 UTC: thêm 8 giờ), 401/403 → bỏ 6 giờ. Không bao giờ ghi khoá vào nhật ký (chỉ nhãn k<i>).
-  const GEM = keyRing(parseKeys(env.GEMINI_POOL, 'gemini'), { now }), GROQ = keyRing(parseKeys(env.GROQ_POOL, 'groq'), { now });
-  used.gem = 0; used.groq = 0;
-  // người dùng ưu tiên quota (scripts/lib/ai-share.mjs): trần lượt gọi mỗi lượt chạy (theo est trong infra/jobs.json) + cầu dao 429 mỗi nhà cung cấp
-  const reg = opts.reg || loadReg(), cap = { gem: +(opts.budget?.gem ?? env.AI_POOL_GEM_MAX ?? runCap(reg, env.GITHUB_WORKFLOW_REF, 'gem')), groq: +(opts.budget?.groq ?? env.AI_POOL_GROQ_MAX ?? runCap(reg, env.GITHUB_WORKFLOW_REF, 'groq')) };
-  const brk = { gem: createBreaker({ now }), groq: createBreaker({ now }) };
-  const shareStop = name => { const d = brk[name].tripped(); if (d) return `cầu dao 429 ${name} (${Math.ceil(d / 60e3)} phút)`; return (name === 'gem' ? used.gem + used.lexai : used[name]) >= cap[name] ? `trần ${cap[name]} lượt ${name} của việc này (để dành cho người dùng)` : ''; };
-  const redact = t => t.replace(/AIza[\w-]{10,}|AQ\.[\w.-]{10,}|gsk_\w{10,}/g, '[khoá]');
-  async function keyed(ring, name, doFetch) {
-    { const why = shareStop(name); if (why) throw new PoolErr('route', why, Math.max(brk[name].tripped(), 30 * 60e3)); }
-    let busy = 0; // 503 "model overloaded" (Gemini 30/10: phần lớn lượt) = tạm thời phía máy chủ → chờ 8 s / 24 s rồi thử khoá kế, không rơi ngay sang giám khảo yếu hơn
-    for (let t = 0; t < Math.min(ring.size, 16) + busy; t++) {
-      const k = ring.next(); if (!k) throw new PoolErr('route', `${name}: mọi khoá đang nghỉ (${ring.size})`, ring.soonest());
-      const r = await doFetch(k.key).catch(() => null); if (!r) throw new PoolErr('net', name + ' net');
-      brk[name].record(r.status === 429);
-      { const d = brk[name].tripped(); if (d && r.status === 429) { ring.park(k.id, 65e3, 'minute'); throw new PoolErr('route', `cầu dao 429 ${name}: > 20 % lượt bị 429 trong 10 phút → việc nền lùi lại`, d); } }
-      if (r.status === 401 || r.status === 403) { ring.park(k.id, 6 * 3600e3, 'auth'); continue; }
-      if (r.status === 429) { const b = await r.text().catch(() => ''), day = /per ?day|PerDay|daily|\bRPD\b|\bTPD\b/i.test(b) && !/per ?minute|PerMinute|\bRPM\b|\bTPM\b/i.test(b);
-        ring.park(k.id, day ? untilUtcMidnight(now()) + (name === 'gem' ? 8 * 3600e3 : 0) : retryAfter(r), day ? 'day' : 'minute'); continue; }
-      if (r.status === 503 && busy < 2) { busy++; await sleep(Math.round(8e3 * (busy === 1 ? 1 : 3) * (0.75 + Math.random() / 2))); continue; } // jitter ±25 %: nhiều lượt không dồn lại cùng lúc
-      if (r.status >= 500) throw new PoolErr('net', `${name} ${r.status}`);
-      const j = await r.json().catch(() => null);
-      if (!r.ok && j && j.error && JSON_FAIL.test(JSON.stringify(j.error))) throw new PoolErr('bad', `${name} ${r.status} json_validate_failed`, 0, j.error.failed_generation);
-      if (!r.ok || !j) throw new PoolErr('bad', `${name} ${r.status} ${redact(String(j && j.error && [j.error.code || j.error.status, j.error.message].join(' ') || '')).slice(0, 160)}`);
-      used[name]++; return j;
-    }
-    throw new PoolErr('route', `${name}: ${Math.min(ring.size, 16)} khoá liên tiếp 429/từ chối`, 65e3);
-  }
-  // câu trả lời JSON hỏng/cụt → chia đôi lô (tối đa 2 tầng) rồi gộp – như cf2
-  const splitGo = one => { const go = async (r, depth) => { const o = await one(r); if ((o && typeof o === 'object') || depth >= 2 || !Array.isArray(r.items) || r.items.length < 2) return o && typeof o === 'object' ? o : null;
-    const h = Math.ceil(r.items.length / 2), a = await go({ ...r, items: r.items.slice(0, h) }, depth + 1); if (!a) return null; const b = await go({ ...r, items: r.items.slice(h) }, depth + 1); return b ? { ...a, ...b } : null; }; return go; };
-  const GEM_MODELS = { gen: ['gemini-3.8-flash', 'gemini-3.6-flash'], judge: ['gemini-3.8-flash', 'gemini-3.6-flash'] };
-  // đọc danh sách mô hình thật 1 lần (1 khoá, không tốn hạn mức sinh) → thay tên mặc định; lỗi → giữ mặc định
-  const listed = { gem: null, groq: null };
-  async function discover(name) {
-    if (listed[name]) return listed[name];
-    return (listed[name] = (async () => { const ring = name === 'gem' ? GEM : GROQ; let j = null;
-      for (let t = 0; t < 3 && !j; t++) { const k = ring.peek(t); if (!k) break; // 3 khoá đầu (không xoay vòng): khoá hỏng/429 → khoá kế
-        const r = await (name === 'gem' ? F('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { headers: { 'x-goog-api-key': k.key } }) : F('https://api.groq.com/openai/v1/models', { headers: { Authorization: 'Bearer ' + k.key } })).catch(() => null);
-        j = r && r.ok ? await r.json().catch(() => null) : null; }
-      const ids = name === 'gem' ? ((j || {}).models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent')).map(m => m.name) : ((j || {}).data || []).filter(m => m.active !== false).map(m => m.id);
-      const P = pickModels(name, ids), M = name === 'gem' ? GEM_MODELS : GROQ_MODELS; if (P) for (const role of Object.keys(P)) if (P[role].length || role === 'C') M[role] = P[role]; // C rỗng = không đoán tên (tránh 404) → chuỗi rơi sang cf2
-      log(`[ai-pool] mô hình ${name}: ${ids.length} có sẵn${name === 'groq' ? ' ' + JSON.stringify(ids.map(x => String(x).replace(/^models\//, ''))) : ''} → ${JSON.stringify(M)}`); return M; })());
-  }
-  // tối đa GEM_PAR lượt Gemini cùng lúc (30/10: pmap 6–8 lô × nhiều bước dồn 429 theo phút lên cả 85 khoá) – xếp hàng thay vì đốt khoá
-  const GEM_PAR = 4; let gemIn = 0; const gemQ = [];
-  const gemSlot = async fn => { while (gemIn >= GEM_PAR) await new Promise(r => gemQ.push(r)); gemIn++; try { return await fn(); } finally { gemIn--; const n = gemQ.shift(); if (n) n(); } };
-  R.gem = { ok: () => GEM.size > 0 && !shareStop('gem'), models: role => GEM_MODELS[role === 'gen' ? 'gen' : 'judge'],
-    async call(model, req) {
-      await discover('gem'); if (!GEM_MODELS.gen.includes(model) && !GEM_MODELS.judge.includes(model)) throw new PoolErr('model', 'gem: không còn ' + model, 6 * 3600e3);
-      const one = async r => { const p = await promptFor(r);
-        const j = await keyed(GEM, 'gem', key => F(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'x-goog-api-key': key, 'Content-Type': 'application/json' },
-          body: JSON.stringify({ systemInstruction: { parts: [{ text: sysFor(p, r) }] }, contents: [{ role: 'user', parts: [{ text: p.user }] }], generationConfig: { temperature: p.temp ?? 0.2, responseMimeType: 'application/json', maxOutputTokens: 32768, thinkingConfig: /gemini-2\./.test(model) ? { thinkingBudget: 0 } : { thinkingLevel: 'low' } } }) }));
-        const c = (j.candidates || [])[0] || {}; return parseJSON(((c.content || {}).parts || []).map(x => x.text || '').join('')); };
-      const out = await gemSlot(() => splitGo(one)(req, 0)); if (!out) throw new PoolErr('bad', 'gem: không phải JSON'); return { out, model };
-    } };
-  const GROQ_MODELS = { gen: ['openai/gpt-oss-120b'], judge: ['openai/gpt-oss-120b'], C: ['meta-llama/llama-4-maverick-17b-128e-instruct', 'moonshotai/kimi-k2-instruct'] }; // C: mặc định, discover() thay bằng danh sách thật
-  R.groq = { ok: () => GROQ.size > 0 && !shareStop('groq'), models: (role, slot) => (slot === 'C' ? GROQ_MODELS.C : GROQ_MODELS[role === 'gen' ? 'gen' : 'judge']),
-    async call(model, req) {
-      await discover('groq'); if (![...GROQ_MODELS.gen, ...GROQ_MODELS.judge, ...GROQ_MODELS.C].includes(model)) throw new PoolErr('model', 'groq: không còn ' + model, 6 * 3600e3);
-      const one = async r => { const p = await promptFor(r), go = (body, user) => keyed(GROQ, 'groq', key => F('https://api.groq.com/openai/v1/chat/completions', { method: 'POST', headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
-          body: JSON.stringify({ model, messages: [{ role: 'system', content: sysFor(p, r) }, { role: 'user', content: user }], temperature: p.temp ?? 0.2, max_completion_tokens: 16384, ...body, ...(/qwen3/.test(model) ? { reasoning_format: 'hidden' } : {}) }) })), text = j => (((j.choices || [])[0] || {}).message || {}).content || '';
-        try { return parseJSON(text(await go({ response_format: { type: 'json_object' } }, p.user))); }
-        catch (e) { if (!(e instanceof PoolErr) || e.kind !== 'bad' || !/json_validate_failed/.test(e.message)) throw e;
-          const rec = parseJSON(e.raw); if (rec) return rec; // câu trả lời bị từ chối vẫn có JSON dùng được
-          log('[ai-pool] groq json_validate_failed → thử lại 1 lần không ép JSON (nhắc chỉ trả JSON)');
-          return parseJSON(text(await go({}, p.user + '\n\nReturn ONLY one valid JSON object. No prose, no markdown fences.'))); } };
-      const out = await splitGo(one)(req, 0); if (!out) throw new PoolErr('bad', 'groq: không phải JSON'); return { out, model };
-    } };
-  // thị giác (vocab-img giám khảo gọi tên): GrabCast vision (khi có URL) → Gemini kho Lexkite qua /api/studio (wai:0) → tài khoản 2 Llama 4 Scout
+  // thị giác (vocab-img giám khảo gọi tên): GrabCast vision (khi có URL) → tài khoản 2 Llama 4 Scout
   R['gc-vision'] = {
     ok: () => !!env.GRABCAST_AI_KEY, models: () => ['vision'],
     async call(_m, req) {
@@ -432,16 +289,6 @@ export function createPool(opts = {}) {
       if (!r.ok || !j.text) throw new PoolErr(r.status >= 500 ? 'net' : 'bad', 'GrabCast vision ' + r.status + ' ' + code);
       if (/no image provided/i.test(j.text || '')) throw new PoolErr('route', 'endpoint bỏ qua ảnh', 24 * 3600e3);
       return { out: parseJSON(j.text), model: j.model || 'vision', text: j.text };
-    },
-  };
-  R.studio = {
-    ok: () => !!env.STUDIO_CALLBACK_SECRET, models: () => ['gemini-vision'],
-    async call(_m, req) {
-      if (used.lexai >= budget.lexai) throw new PoolErr('budget', 'lexai budget'); used.lexai++;
-      const r = await F(STUDIO, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Studio-Secret': env.STUDIO_CALLBACK_SECRET || '', 'User-Agent': 'lexkite-ci' }, body: JSON.stringify({ op: 'visionCheck', gemini: 1, wai: 0, question: req.question, ask: req.ask, images: [req.image] }) }).catch(() => null);
-      if (!r) throw new PoolErr('net', 'studio net'); if (r.status === 429) throw new PoolErr('model', 'studio 429', 30e3);
-      const j = await r.json().catch(() => ({})); if (!j.text) throw new PoolErr('route', 'Gemini thị giác không trả lời ' + (j.tried || []).join(',').slice(0, 60), 30 * 60e3);
-      return { out: parseJSON(j.text), model: j.provider || 'gemini', text: j.text };
     },
   };
   R['cf2-vision'] = {
@@ -474,7 +321,7 @@ export function createPool(opts = {}) {
   }
   async function runWait(chain, req, o = {}) {
     for (let w = 0; ; w++) {
-      const r = await run1(chain, req, o); if (r || w >= 8) return r; // 30/10: 3 lần chờ không đủ khi 85 khoá Gemini cùng nghỉ theo phút → bỏ qua hàng loạt
+      const r = await run1(chain, req, o); if (r || w >= 8) return r; // 30/10: 3 lần chờ không đủ khi nhiều tuyến cùng nghỉ theo phút → bỏ qua hàng loạt
       // mọi tuyến/mô hình phù hợp đang nghỉ NGẮN (≤ 2 phút) → chờ rồi thử lại thay vì bỏ qua ngay
       const soon = [...cool.entries()].filter(([k, t]) => chain.some(id => k.startsWith(id + '|')) && t > now()).map(([, t]) => t - now()).sort((a, b) => a - b)[0];
       if (!soon || soon > 120e3 || r === undefined) return r ?? null;
@@ -490,7 +337,7 @@ export function createPool(opts = {}) {
       for (const model of route.models(role, slot)) {
         if (cooling(id, model)) { if (id === 'cf2') why.push(`cf2:${model} đang nghỉ`); continue; }
         // lọc trước theo mô hình dự kiến (tuyến GrabCast tự chọn mô hình → lọc theo câu trả lời thật)
-        if (!/^(vision|gemini-vision)$/.test(model) && (!allowed(mode, model) || exclude.includes(familyOf(model)) || sameM(model))) continue;
+        if (!/^vision$/.test(model) && (!allowed(mode, model) || exclude.includes(familyOf(model)) || sameM(model))) continue;
         const t0 = now();
         try {
           const r = await route.call(model, slot ? { ...req, _slot: slot } : req); r.out = normOut(r.out, req.items);
@@ -506,7 +353,7 @@ export function createPool(opts = {}) {
         } catch (e) {
           const k = e instanceof PoolErr ? e.kind : 'net';
           hit(id, model, 'fail'); why.push(`${id}:${model} ${k} ${String(e.message).slice(0, 80)}`);
-          if (k === 'budget') log(`[ai-pool] ℹ ${mode} ${id}: hết ngân sách lượt này (bình thường, không phải lỗi)`); else if (stats[id + '|' + model].fail <= 2) log(`[ai-pool] ✗ ${mode} ${id} ${model} ${k} ${redact(String(e.message)).slice(0, 200)}`); // 2 lỗi đầu mỗi mô hình – thấy lý do mà không ngập nhật ký
+          if (k === 'budget') log(`[ai-pool] ℹ ${mode} ${id}: hết ngân sách lượt này (bình thường, không phải lỗi)`); else if (stats[id + '|' + model].fail <= 2) log(`[ai-pool] ✗ ${mode} ${id} ${model} ${k} ${String(e.message).slice(0, 200)}`); // 2 lỗi đầu mỗi mô hình – thấy lý do mà không ngập nhật ký
           if (k === 'route') { rest(id, null, e.ms || 30 * 60e3, e.message); break; }
           if (k === 'budget') break;
           if (k === 'model') rest(id, model, e.ms || 65e3, e.message);
@@ -540,11 +387,10 @@ export function createPool(opts = {}) {
       return { a, b };
     },
     vision: (req) => run(CHAINS.vision, { mode: 'vision', ...req }, { role: 'judge' }),
-    /** kiểm sức khỏe rẻ: lexai ping (đếm khóa Gemini sống, không gọi mô hình) + 1 lời nhắn nhỏ mỗi tuyến GrabCast/tài khoản 2 */
-    async health({ grabcast = true, probeGem = false } = {}) {
+    /** kiểm sức khỏe rẻ: 1 lời nhắn nhỏ mỗi tuyến GrabCast (khi bật)/tài khoản 2 */
+    async health({ grabcast = true } = {}) {
       const h = {};
-      try { const r = await lexaiPost({ mode: 'ping' }); const j = r.ok ? await r.json() : {}; h.lexai = { ok: r.ok && j.gemini > 0, gemini: j.gemini ?? null }; if (r.ok && !j.gemini) rest('lexai', null, 30 * 60e3, 'kho Gemini rỗng (ping)'); } catch (e) { h.lexai = { ok: false, err: String(e.message).slice(0, 60) }; }
-      if (grabcast && env.GRABCAST_AI_KEY) for (const p of [...(CF_TEXT ? ['cloudflare'] : []), 'groq', 'gemini']) {
+      if (grabcast && env.GRABCAST_AI_KEY) for (const p of CF_TEXT ? ['cloudflare'] : []) {
         const r = await F(GC + '/api/owner-ai/generate', { method: 'POST', headers: { 'X-API-Key': env.GRABCAST_AI_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt: 'Reply with JSON {"ok":1} only.', provider: p, model: GC_MODELS[p].gen[0] }) }).catch(() => null);
         const j = r ? await r.json().catch(() => ({})) : {}; used.gc++;
         const ok = !!(r && r.ok && j.provider === p); h['gc-' + (p === 'cloudflare' ? 'cf' : p)] = { ok, model: j.model || '', fellBack: (j.fallback_from || []).map(f => f.code).slice(0, 3) };
@@ -552,18 +398,11 @@ export function createPool(opts = {}) {
       }
       if (CF2.length) { try { await cf2Run('@cf/meta/llama-3.1-8b-instruct-fast', { messages: [{ role: 'user', content: 'ok' }], max_tokens: 2 }); h.cf2 = { ok: true, accounts: CF2.length }; } catch (e) { h.cf2 = { ok: false, err: e.message, sample: used.cf2Err }; if (e.kind === 'route') rest('cf2', null, e.ms, e.message); } }
       else h.cf2 = { ok: false, err: 'chưa có CF_POOL/CF_AI_TOKEN_2' };
-      for (const n of ['gem', 'groq']) if ((n === 'gem' ? GEM : GROQ).size) { const M = await discover(n).catch(() => null); h[n] = { ok: !!M, models: M }; }
-      // thăm dò hạn mức NGÀY Gemini (trạng thái khoá nghỉ không sống qua lượt CI): 8 khoá rải đều × 1 lời nhắn rất nhỏ → tỉ lệ khoá đã cạn ngày
-      if (GEM.size && h.gem && h.gem.ok && probeGem) { const step = Math.max(1, Math.floor(GEM.size / 8)), m = GEM_MODELS.judge[0]; let n = 0, day = 0;
-        for (let i = 0; i < GEM.size && n < 8; i += step) { const k = GEM.peek(i); if (!k) continue; n++;
-          const r = await F(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'x-goog-api-key': k.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: 'Reply with {"ok":1}' }] }], generationConfig: { maxOutputTokens: 8, responseMimeType: 'application/json' } }) }).catch(() => null);
-          if (r && r.status === 429) { const b = await r.text().catch(() => ''); if (/per ?day|PerDay|daily|RPD/i.test(b) && !/per ?minute|PerMinute|RPM/i.test(b)) day++; } }
-        h.gem.probe = { n, day }; }
       log('[ai-pool] sức khỏe ' + JSON.stringify(h)); return h;
     },
     /** ms tới lúc tuyến nghỉ SỚM NHẤT hết nghỉ (0 = không tuyến nào đang nghỉ) – để việc nền lùi đúng cầu dao/Retry-After thay vì chờ mù */
     nextReadyMs: () => { const t = [...cool.values()].filter(x => x > now()).map(x => x - now()); return t.length ? Math.min(...t) : 0; },
-    stats: () => ({ used: { ...used }, budget: { ...budget }, by: JSON.parse(JSON.stringify(stats)), keys: { gem: GEM.stats(), groq: GROQ.stats() } }),
+    stats: () => ({ used: { ...used }, budget: { ...budget }, by: JSON.parse(JSON.stringify(stats)) }),
     /** ghi nhật ký ai đã trả lời (reports/ai-pool-<job>.json) */
     report(job, file = `reports/ai-pool-${job}.json`) { try { fs.mkdirSync('reports', { recursive: true }); fs.writeFileSync(file, JSON.stringify({ job, at: new Date(now()).toISOString(), ...api.stats() }, null, 1)); } catch { /* bỏ */ } },
   };

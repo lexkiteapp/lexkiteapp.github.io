@@ -20,11 +20,13 @@ Hãy đọc hai đoạn sau và đoán xem đoạn nào được điểm ngữ p
 
 *Đoạn B:* *As cities continue to grow, housing has become so expensive that many young people, who often earn modest salaries, can only afford to rent small flats.*
 
-Cả hai đều không có lỗi. Nhưng đoạn B cho thấy người viết điều khiển được nhiều loại mệnh đề trong một câu, và đó chính là thứ giám khảo tìm kiếm. **Câu phức trong IELTS** là chìa khóa của tiêu chí Grammatical Range & Accuracy, một trong bốn tiêu chí chấm Writing và Speaking.
+Cả hai đều không có lỗi. Nhưng đoạn B cho thấy người viết điều khiển được nhiều loại mệnh đề trong một câu, và đó chính là thứ giám khảo tìm kiếm. **Câu phức trong IELTS** là chìa khóa của tiêu chí Grammatical Range & Accuracy, một trong bốn tiêu chí chấm Writing và Speaking. Ngoài các mệnh đề đầy đủ, anh/chị còn có thể viết câu gọn hơn nhờ [mệnh đề phân từ V-ing và V-ed](/vi/blog/menh-de-phan-tu-ing-ed/).
 
 ## Grammatical Range & Accuracy chấm gì?
 
 Tên tiêu chí đã nói lên hai vế:
+
+Ngoài câu phức, [đảo ngữ trong tiếng Anh](/vi/blog/dao-ngu-trong-tieng-anh/) là cấu trúc trang trọng nên dùng tiết kiệm trong bài viết.
 
 - **Range (độ đa dạng):** bạn có dùng được nhiều cấu trúc, đặc biệt là câu phức, một cách linh hoạt không?
 - **Accuracy (độ chính xác):** tỉ lệ câu không lỗi là bao nhiêu, và lỗi có làm người đọc hiểu sai không?
@@ -63,6 +65,8 @@ Khi đã dùng thuần thục, bạn có thể rút gọn để câu gọn hơn:
 ## Loại 2: Mệnh đề trạng ngữ (adverbial clauses)
 
 Mệnh đề trạng ngữ trả lời câu hỏi *khi nào, vì sao, với điều kiện gì, mặc dù gì*. Đây là loại câu phức dễ học nhất và dùng được ở hầu hết các đoạn. Khi [mô tả biểu đồ đường ở Task 1](/vi/blog/ielts-writing-task-1-line-graph/), mệnh đề mở đầu bằng *while* hay *after* giúp so sánh hai xu hướng trong cùng một câu.
+
+Riêng mệnh đề nhượng bộ được phân tích kỹ trong bài [although, despite và however khác nhau thế nào](/vi/blog/although-despite-however-khac-nhau-the-nao/).
 
 ![Mục Writing Task 1 Academic của Lexkite: biểu đồ đường, cột, tròn, bảng, quy trình và cấu trúc 4 đoạn](media:task1 "Chọn dạng bài để thấy mệnh đề trạng ngữ trong khung bài mẫu")
 

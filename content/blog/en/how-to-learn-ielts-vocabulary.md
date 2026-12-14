@@ -17,11 +17,11 @@ status: ready
 ---
 If you want to know how to learn IELTS vocabulary so that it is still there on test day, the short answer is this: learn 10–15 words a day at your level, learn each one inside a phrase, test yourself instead of rereading, and bring every word back on a spacing schedule until you have used it in your own sentence. Long word lists copied into a notebook feel productive, but most of those words fade within days because they were never retrieved or used.
 
-The rest of this guide turns that answer into seven concrete steps, explains [how to break IELTS plateau](/en/blog/how-to-break-ielts-band-plateau/) when vocabulary gaps stall your band score, and provides a sample 30-minute routine with a short self-check.
+The rest of this guide turns that answer into seven concrete steps, explains [how to break IELTS plateau](/en/blog/how-to-break-ielts-band-plateau/) when vocabulary gaps stall your band score, and provides a sample 30-minute routine with a short self-check. Once you have a method, apply it to a theme such as careers using our [IELTS vocabulary for work](/en/blog/ielts-vocabulary-for-work/) collocations.
 
 ## Why IELTS vocabulary disappears so quickly
 
-Most learners who say "I have a bad memory" actually have a process problem. Three habits cause most of the loss.
+Most learners who say "I have a bad memory" actually have a process problem. Three habits cause most of the loss. For a ready topic list to practise these steps, start with our [IELTS vocabulary for education](/en/blog/ielts-vocabulary-for-education/) words and collocations.
 
 - **Studying words that are too far above your level.** A band 5.5 candidate memorising *quintessential* and *ubiquitous* is spending effort on words they will rarely meet and almost never use correctly. Rare words are also the hardest to remember, because nothing you already know supports them.
 - **Learning a word without its partners.** Knowing that *impact* means "effect" is not enough. You also need *have an impact on*, *a significant impact*, *the impact of X on Y*. Without these, learners produce *impact to* or *make an impact for*, which an examiner notices immediately.
@@ -33,7 +33,7 @@ Learners from different backgrounds lose marks in slightly different places. Spe
 
 ### Step 1: Check your base before chasing "IELTS words"
 
-IELTS texts are built on everyday high-frequency words. If those are shaky, academic words will not save you, because you will still misunderstand the sentences around them. A quick way to check: read a short article on a familiar topic and underline every word you could not explain to a friend. If more than one word in twenty is underlined, spend a few weeks on core vocabulary first. The free [IELTS vocabulary lists by topic](/en/vocabulary/) are a useful map of what comes next.
+IELTS texts are built on everyday high-frequency words. If those are shaky, academic words will not save you, because you will still misunderstand the sentences around them. A quick way to check: read a short article on a familiar topic and underline every word you could not explain to a friend. If more than one word in twenty is underlined, spend a few weeks on core vocabulary first. The free [IELTS vocabulary lists by topic](/en/vocabulary/) are a useful map of what comes next. When you are ready to practise a theme, [IELTS vocabulary for travel and tourism](/en/blog/ielts-vocabulary-for-travel-and-tourism/) is a friendly place to start with words you probably already need.
 
 ### Step 2: Choose 10–15 words a day, not 50
 
@@ -49,6 +49,8 @@ Write every new word inside a phrase and an example sentence you made yourself. 
 | *tackle* = deal with | *tackle a problem / tackle unemployment*; "Governments need long-term plans to tackle youth unemployment." |
 
 The strong entry gives you the preposition, a natural adjective and a ready sentence frame. For a deeper look at word partnerships, read the guide to [IELTS collocations](/en/blog/ielts-collocations/). Learning these chunks directly also trains [how to think in English without translating](/en/blog/how-to-think-in-english-without-translating/), preventing speech hesitation. If a new word has a near-twin that you keep mixing up, study the pair together, as shown in [commonly confused words](/en/blog/commonly-confused-words-in-english/).
+
+You can apply this chunk method to a ready-made topic list such as [IELTS vocabulary for crime and law](/en/blog/ielts-vocabulary-for-crime-and-law/).
 
 ### Step 4: Say every word out loud
 

@@ -50,7 +50,6 @@
    "を": "を only marks an object; it does not add the meaning 'also'.",
    "に": "に marks a time or a place; it does not mean 'also'.",
    "で": "で marks a place or a means, not 'also'.",
-   "が": "が marks a subject and does not add the meaning 'too'.",
    "へ": "へ marks a direction; it does not mean 'also'."
   }
  },
@@ -69,8 +68,7 @@
    "を": "を marks the object of an action verb; the subject, or the object of 好き, 上手 or 怖い, takes が.",
    "に": "に marks a time or a destination, not the subject or the object of a feeling.",
    "で": "で marks the place or the means of an action, not the subject.",
-   "へ": "へ marks the direction of movement, not the subject.",
-   "と": "と means 'and' or 'with'; it cannot mark the subject."
+   "へ": "へ marks the direction of movement, not the subject."
   }
  },
  "wo-object": {
@@ -115,7 +113,6 @@
   "ow": {
    "を": "を marks the object of the verb; the place where the action happens takes で.",
    "が": "が marks the subject; the place of an action is marked with で.",
-   "は": "は makes the place a topic and loses the meaning 'at'; here you need で.",
    "へ": "へ marks the direction of movement; eating, playing or buying happens at a place, with で."
   }
  },
@@ -160,7 +157,8 @@
    "します": "します means 'do'; it does not say that something is there.",
    "います": "います is for people and animals; things such as books take あります.",
    "きます": "きます means 'come'; it does not express existence.",
-   "ききます": "ききます means 'listen' or 'ask'; it does not express existence."
+   "ききます": "ききます means 'listen' or 'ask'; it does not express existence.",
+   "できます": "できます means 'can do'; it does not express existence."
   }
  },
  "location-ni-aru": {

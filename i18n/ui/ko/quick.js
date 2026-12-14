@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"나의 영어 스타일 결과",
 "Luyện TOEIC với từ vựng công sở":"업무 어휘로 TOEIC 연습",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"Ama, Carlos와 영상 통화로 말하기·역할극 연습",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"{a}, {b}와 영상 통화로 말하기·역할극 연습",
 "Luyện phản xạ nghe – nói":"듣기·말하기 순발력 훈련",
 "Làm thêm lượt nữa":"한 판 더",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"핵심만 훑어보고 필요한 만큼 답한 뒤 다른 일로 넘어가요 💼",

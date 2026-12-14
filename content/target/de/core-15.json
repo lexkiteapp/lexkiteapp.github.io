@@ -1,0 +1,979 @@
+{
+ "v": 1,
+ "tl": "de",
+ "variant": "de-DE",
+ "status": "pending-review",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 de_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "gefährlich",
+   "pos": "adj",
+   "ipa": "ɡəˈfɛːɐ̯lɪç",
+   "gl": {
+    "vi": "nguy hiểm",
+    "en": "dangerous",
+    "es": "peligroso",
+    "pt": "perigoso",
+    "fr": "dangereux",
+    "de": "gefährlich",
+    "id": "berbahaya",
+    "th": "อันตราย",
+    "zh": "危险的",
+    "ja": "危険な",
+    "ko": "위험한",
+    "hi": "खतरनाक",
+    "ar": "خطير",
+    "ru": "опасный",
+    "tr": "tehlikeli"
+   },
+   "ex": {
+    "de": "Das ist gefährlich.",
+    "en": "That is dangerous."
+   },
+   "rank": 932,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "Meister",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Meister",
+   "ipa": "ˈmaɪstɐ",
+   "gl": {
+    "vi": "bậc thầy",
+    "en": "master, champion",
+    "es": "maestro",
+    "pt": "mestre",
+    "fr": "maître",
+    "de": "Meister",
+    "id": "master",
+    "th": "อาจารย์",
+    "zh": "大师",
+    "ja": "マスター",
+    "ko": "마스터",
+    "hi": "मास्टर",
+    "ar": "معلم",
+    "ru": "мастер",
+    "tr": "usta"
+   },
+   "ex": {
+    "de": "Er ist ein Meister im Schach.",
+    "en": "He is a master at chess."
+   },
+   "rank": 940,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Antwort",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Antworten",
+   "ipa": "ˈantvɔʁt",
+   "gl": {
+    "vi": "câu trả lời",
+    "en": "answer, reply",
+    "es": "respuesta",
+    "pt": "resposta",
+    "fr": "réponse",
+    "de": "Antwort",
+    "id": "jawaban",
+    "th": "คำตอบ",
+    "zh": "答案",
+    "ja": "答え",
+    "ko": "답변",
+    "hi": "उत्तर",
+    "ar": "إجابة",
+    "ru": "ответ",
+    "tr": "cevap"
+   },
+   "ex": {
+    "de": "Ich habe keine Antwort.",
+    "en": "I have no answer."
+   },
+   "rank": 942,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "geschickt",
+   "pos": "adj",
+   "ipa": "ɡəˈʃɪkt",
+   "gl": {
+    "vi": "khéo léo",
+    "en": "skillful, clever",
+    "es": "hábil",
+    "pt": "habilidoso",
+    "fr": "habile",
+    "de": "geschickt",
+    "id": "cakap",
+    "th": "ชำนาญ",
+    "zh": "熟练的",
+    "ja": "器用な",
+    "ko": "능숙한",
+    "hi": "चतुर",
+    "ar": "ماهر",
+    "ru": "умелый",
+    "tr": "becerikli"
+   },
+   "ex": {
+    "de": "Sie ist sehr geschickt im Umgang mit Computern.",
+    "en": "She is very skillful with computers."
+   },
+   "rank": 944,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "gewinnen",
+   "pos": "v",
+   "ipa": "ɡəˈvɪnən",
+   "gl": {
+    "vi": "chiến thắng",
+    "en": "to win, to gain",
+    "es": "ganar",
+    "pt": "ganhar",
+    "fr": "gagner",
+    "de": "gewinnen",
+    "id": "menang",
+    "th": "ชนะ",
+    "zh": "赢得",
+    "ja": "勝つ",
+    "ko": "이기다",
+    "hi": "जीतना",
+    "ar": "يفوز",
+    "ru": "выигрывать",
+    "tr": "kazanmak"
+   },
+   "ex": {
+    "de": "Wir wollen das Spiel gewinnen.",
+    "en": "We want to win the game."
+   },
+   "rank": 949,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "voller",
+   "pos": "adj",
+   "ipa": "ˈfɔlɐ",
+   "gl": {
+    "vi": "đầy",
+    "en": "full (of)",
+    "es": "lleno de",
+    "pt": "cheio de",
+    "fr": "plein de",
+    "de": "voller",
+    "id": "penuh",
+    "th": "เต็ม",
+    "zh": "充满的",
+    "ja": "満ちた",
+    "ko": "가득한",
+    "hi": "भरा हुआ",
+    "ar": "ممتلئ",
+    "ru": "полный",
+    "tr": "dolu"
+   },
+   "ex": {
+    "de": "Der Becher ist voller Wasser.",
+    "en": "The cup is full of water."
+   },
+   "rank": 953,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "dumm",
+   "pos": "adj",
+   "ipa": "ˈdʊm",
+   "gl": {
+    "vi": "ngu",
+    "en": "stupid",
+    "es": "tonto",
+    "pt": "estúpido",
+    "fr": "stupide",
+    "de": "dumm",
+    "id": "bodoh",
+    "th": "โง่",
+    "zh": "笨",
+    "ja": "愚かな",
+    "ko": "멍청한",
+    "hi": "मूर्ख",
+    "ar": "غبي",
+    "ru": "глупый",
+    "tr": "aptal"
+   },
+   "ex": {
+    "de": "Er ist sehr dumm.",
+    "en": "He is very stupid."
+   },
+   "rank": 955,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Augenblick",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Augenblicke",
+   "ipa": "ˈaʊ̯ɡn̩ˌbɪk",
+   "gl": {
+    "vi": "khoảnh khắc",
+    "en": "moment",
+    "es": "momento",
+    "pt": "momento",
+    "fr": "moment",
+    "de": "Augenblick",
+    "id": "momen",
+    "th": "ช่วงเวลา",
+    "zh": "瞬间",
+    "ja": "瞬間",
+    "ko": "순간",
+    "hi": "क्षण",
+    "ar": "لحظة",
+    "ru": "мгновение",
+    "tr": "an"
+   },
+   "ex": {
+    "de": "Warte einen Augenblick.",
+    "en": "Wait a moment."
+   },
+   "rank": 988,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "welcher",
+   "pos": "pron",
+   "ipa": "ˈvɛlçɐ",
+   "gl": {
+    "vi": "cái nào",
+    "en": "which",
+    "es": "cuál",
+    "pt": "qual",
+    "fr": "quel",
+    "de": "welcher",
+    "id": "yang mana",
+    "th": "อันไหน",
+    "zh": "哪个",
+    "ja": "どれ",
+    "ko": "어느",
+    "hi": "कौन-सा",
+    "ar": "أي",
+    "ru": "какой",
+    "tr": "hangi"
+   },
+   "ex": {
+    "de": "Welcher Zug kommt zuerst?",
+    "en": "Which train arrives first?"
+   },
+   "rank": 1000,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "arm",
+   "pos": "adj",
+   "ipa": "aʁm",
+   "gl": {
+    "vi": "nghèo",
+    "en": "poor",
+    "es": "pobre",
+    "pt": "pobre",
+    "fr": "pauvre",
+    "de": "arm",
+    "id": "miskin",
+    "th": "ยากจน",
+    "zh": "贫穷的",
+    "ja": "貧しい",
+    "ko": "가난한",
+    "hi": "गरीब",
+    "ar": "فقير",
+    "ru": "бедный",
+    "tr": "fakir"
+   },
+   "ex": {
+    "de": "Er ist arm.",
+    "en": "He is poor."
+   },
+   "rank": 1013,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "benutzen",
+   "pos": "v",
+   "ipa": "bəˈnʊt͡sən",
+   "gl": {
+    "vi": "sử dụng",
+    "en": "to use",
+    "es": "usar",
+    "pt": "usar",
+    "fr": "utiliser",
+    "de": "benutzen",
+    "id": "memakai",
+    "th": "ใช้",
+    "zh": "使用",
+    "ja": "使う",
+    "ko": "사용하다",
+    "hi": "उपयोग करना",
+    "ar": "يستخدم",
+    "ru": "использовать",
+    "tr": "kullanmak"
+   },
+   "ex": {
+    "de": "Ich möchte den Computer benutzen.",
+    "en": "I want to use the computer."
+   },
+   "rank": 994,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Anfang",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Anfänge",
+   "ipa": "ˈʔanfɑŋ",
+   "gl": {
+    "vi": "đầu",
+    "en": "beginning",
+    "es": "comienzo",
+    "pt": "início",
+    "fr": "début",
+    "de": "Anfang",
+    "id": "awal",
+    "th": "จุดเริ่มต้น",
+    "zh": "开始",
+    "ja": "始まり",
+    "ko": "시작",
+    "hi": "शुरुआत",
+    "ar": "بداية",
+    "ru": "начало",
+    "tr": "başlangıç"
+   },
+   "ex": {
+    "de": "Am Anfang war es schwer.",
+    "en": "In the beginning it was difficult."
+   },
+   "rank": 1002,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Bier",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Biere",
+   "ipa": "ˈbiːɐ̯",
+   "gl": {
+    "vi": "bia",
+    "en": "beer",
+    "es": "cerveza",
+    "pt": "cerveja",
+    "fr": "bière",
+    "de": "Bier",
+    "id": "bir",
+    "th": "เบียร์",
+    "zh": "啤酒",
+    "ja": "ビール",
+    "ko": "맥주",
+    "hi": "बियर",
+    "ar": "بيرة",
+    "ru": "пиво",
+    "tr": "bira"
+   },
+   "ex": {
+    "de": "Ich trinke ein kaltes Bier.",
+    "en": "I am drinking a cold beer."
+   },
+   "rank": 1014,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Partner",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Partner",
+   "ipa": "ˈpaːrtnaɐ̯",
+   "gl": {
+    "vi": "đối tác",
+    "en": "partner",
+    "es": "pareja",
+    "pt": "parceiro",
+    "fr": "partenaire",
+    "de": "Partner",
+    "id": "pasangan",
+    "th": "คู่",
+    "zh": "伙伴",
+    "ja": "パートナー",
+    "ko": "파트너",
+    "hi": "साथी",
+    "ar": "شريك",
+    "ru": "партнёр",
+    "tr": "partner"
+   },
+   "ex": {
+    "de": "Mein Partner kommt aus Berlin.",
+    "en": "My partner comes from Berlin."
+   },
+   "rank": 1016,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "süß",
+   "pos": "adj",
+   "ipa": "ˈzyːs",
+   "gl": {
+    "vi": "ngọt",
+    "en": "sweet",
+    "es": "dulce",
+    "pt": "doce",
+    "fr": "doux",
+    "de": "süß",
+    "id": "manis",
+    "th": "หวาน",
+    "zh": "甜的",
+    "ja": "甘い",
+    "ko": "달콤한",
+    "hi": "मीठा",
+    "ar": "حلو",
+    "ru": "сладкий",
+    "tr": "tatlı"
+   },
+   "ex": {
+    "de": "Der Kuchen ist sehr süß.",
+    "en": "The cake is very sweet."
+   },
+   "rank": 1020,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Finger",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Finger",
+   "ipa": "ˈfɪŋɐ",
+   "gl": {
+    "vi": "ngón tay",
+    "en": "finger",
+    "es": "dedo",
+    "pt": "dedo",
+    "fr": "doigt",
+    "de": "Finger",
+    "id": "jari",
+    "th": "นิ้วมือ",
+    "zh": "手指",
+    "ja": "指",
+    "ko": "손가락",
+    "hi": "उंगली",
+    "ar": "إصبع",
+    "ru": "палец",
+    "tr": "parmak"
+   },
+   "ex": {
+    "de": "Er hat sich den Finger geschnitten.",
+    "en": "He cut his finger."
+   },
+   "rank": 1022,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "herum",
+   "pos": "adv",
+   "ipa": "hɛˈʁʊm",
+   "gl": {
+    "vi": "xung quanh",
+    "en": "around",
+    "es": "alrededor",
+    "pt": "em volta",
+    "fr": "autour",
+    "de": "herum",
+    "id": "sekitar",
+    "th": "รอบๆ",
+    "zh": "四周",
+    "ja": "周り",
+    "ko": "주위에",
+    "hi": "आसपास",
+    "ar": "حول",
+    "ru": "вокруг",
+    "tr": "etrafında"
+   },
+   "ex": {
+    "de": "Er läuft den ganzen Tag herum.",
+    "en": "He walks around all day."
+   },
+   "rank": 1021,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Ehe",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Ehen",
+   "ipa": "ˈeːə",
+   "gl": {
+    "de": "Ehe",
+    "en": "marriage",
+    "es": "matrimonio",
+    "pt": "casamento",
+    "fr": "mariage",
+    "id": "pernikahan",
+    "th": "การแต่งงาน",
+    "zh": "婚姻",
+    "ja": "結婚",
+    "ko": "결혼",
+    "hi": "विवाह",
+    "ar": "زواج",
+    "ru": "брак",
+    "tr": "evlilik",
+    "vi": "hôn nhân"
+   },
+   "ex": {
+    "de": "Sie haben eine glückliche Ehe.",
+    "en": "They have a happy marriage."
+   },
+   "rank": 1023,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "wach",
+   "pos": "adj",
+   "ipa": "ˈvaχ",
+   "gl": {
+    "vi": "tỉnh",
+    "en": "awake",
+    "es": "despierto",
+    "pt": "acordado",
+    "fr": "éveillé",
+    "de": "wach",
+    "id": "bangun",
+    "th": "ตื่น",
+    "zh": "清醒的",
+    "ja": "目が覚めている",
+    "ko": "깨어 있는",
+    "hi": "जागृत",
+    "ar": "مستيقظ",
+    "ru": "бодрый",
+    "tr": "uyanık"
+   },
+   "ex": {
+    "de": "Ich bin noch wach.",
+    "en": "I am still awake."
+   },
+   "rank": 1032,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.6-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "wozu",
+   "pos": "adv",
+   "ipa": "voˈtsu",
+   "gl": {
+    "vi": "để làm gì",
+    "en": "for what purpose",
+    "es": "para qué",
+    "pt": "para que",
+    "fr": "à quoi",
+    "de": "wozu",
+    "id": "untuk apa",
+    "th": "เพื่ออะไร",
+    "zh": "为了什么",
+    "ja": "何のために",
+    "ko": "무엇을 위해",
+    "hi": "क्या उद्देश्य से",
+    "ar": "لأي غرض",
+    "ru": "зачем",
+    "tr": "ne amaçla"
+   },
+   "ex": {
+    "de": "Wozu brauchst du das?",
+    "en": "What do you need that for?"
+   },
+   "rank": 1033,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.6-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Chef",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Chefs",
+   "ipa": "ˈʃɛf",
+   "gl": {
+    "vi": "sếp",
+    "en": "boss",
+    "es": "jefe",
+    "pt": "chefe",
+    "fr": "chef",
+    "de": "Chef",
+    "id": "bos",
+    "th": "หัวหน้า",
+    "zh": "老板",
+    "ja": "上司",
+    "ko": "상사",
+    "hi": "बॉस",
+    "ar": "رئيس",
+    "ru": "начальник",
+    "tr": "şef"
+   },
+   "ex": {
+    "de": "Mein Chef kommt heute später.",
+    "en": "My boss is coming later today."
+   },
+   "rank": 1036,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.6-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "hoffentlich",
+   "pos": "adv",
+   "ipa": "ˈhɔfntlɪç",
+   "gl": {
+    "vi": "hi vọng",
+    "en": "hopefully",
+    "es": "esperemos",
+    "pt": "esperançosamente",
+    "fr": "espérons",
+    "de": "hoffentlich",
+    "id": "semoga",
+    "th": "หวังว่า",
+    "zh": "希望",
+    "ja": "願わくは",
+    "ko": "희망적으로",
+    "hi": "आशा है",
+    "ar": "نأمل",
+    "ru": "надеемся",
+    "tr": "umarım"
+   },
+   "ex": {
+    "de": "Hoffentlich kommt er bald.",
+    "en": "Hopefully he will come soon."
+   },
+   "rank": 1040,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.6-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tanzen",
+   "pos": "v",
+   "ipa": "ˈtantsən",
+   "gl": {
+    "vi": "nhảy",
+    "en": "to dance",
+    "es": "bailar",
+    "pt": "dançar",
+    "fr": "danser",
+    "de": "tanzen",
+    "id": "menari",
+    "th": "เต้น",
+    "zh": "跳舞",
+    "ja": "踊る",
+    "ko": "춤추다",
+    "hi": "नाचना",
+    "ar": "يرقص",
+    "ru": "танцевать",
+    "tr": "dans etmek"
+   },
+   "ex": {
+    "de": "Wir tanzen gern.",
+    "en": "We like to dance."
+   },
+   "rank": 1043,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.6-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "ansehen",
+   "pos": "v",
+   "ipa": "ˈanˌzeːən",
+   "gl": {
+    "vi": "xem",
+    "en": "to look at",
+    "es": "mirar",
+    "pt": "ver",
+    "fr": "regarder",
+    "de": "ansehen",
+    "id": "melihat",
+    "th": "ดู",
+    "zh": "观看",
+    "ja": "見る",
+    "ko": "보다",
+    "hi": "देखना",
+    "ar": "ينظر إلى",
+    "ru": "смотреть",
+    "tr": "bakmak"
+   },
+   "ex": {
+    "de": "Wir wollen den Film ansehen.",
+    "en": "We want to watch the film."
+   },
+   "rank": 1044,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.6-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}

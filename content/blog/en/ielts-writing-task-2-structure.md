@@ -21,7 +21,7 @@ The most reliable **IELTS Writing Task 2 structure** is four paragraphs: an intr
 
 ## Why structure matters so much in Task 2
 
-Task 2 asks for at least 250 words in about 40 minutes, and it carries twice the weight of Task 1 in your Writing score. Examiners use four criteria: Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. Structure feeds directly into the first two. A clear position that runs from the introduction to the conclusion is part of Task Response; logical paragraphing, with one central idea per paragraph, is part of Coherence and Cohesion.
+Task 2 asks for at least 250 words in about 40 minutes, and it carries twice the weight of Task 1 in your Writing score. Examiners use four criteria: Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. Structure feeds directly into the first two. A clear position that runs from the introduction to the conclusion is part of Task Response; logical paragraphing, with one central idea per paragraph, is part of Coherence and Cohesion. Once the frame is clear, the first paragraph is the quickest to polish, and our [IELTS Writing Task 2 introduction guide](/en/blog/ielts-writing-task-2-introduction/) shows how to write it in two sentences.
 
 Put simply, a good structure will not turn weak English into strong English, but a weak structure can hide good English. Plenty of candidates write accurate sentences and still lose marks because the reader cannot tell what they think, or why one paragraph follows another.
 
@@ -75,6 +75,8 @@ Example (Body 1):
 
 That is about 70 words. Notice that every sentence serves the topic sentence (safety); air quality waits for Body 2. A second explaining sentence or a more detailed example takes it to the 90–100 range.
 
+To build each middle paragraph step by step, with weak and strong versions side by side, see [IELTS Writing Task 2 body paragraphs](/en/blog/ielts-writing-task-2-body-paragraphs/).
+
 ### Conclusion: answer again, add nothing new
 
 The conclusion repeats your answer in fresh words and reminds the reader of the main reasons. New arguments, new examples or a sudden change of opinion at this point damage coherence. Two sentences are plenty:
@@ -88,6 +90,8 @@ The conclusion repeats your answer in fresh words and reminds the reader of the 
 - **Advantages/disadvantages:** Body 1 for advantages, Body 2 for disadvantages; the verdict goes in the introduction and conclusion.
 - **Problem–solution:** Body 1 for problems (or causes), Body 2 for solutions that answer those problems one by one.
 - **Two-part:** Body 1 answers question one, Body 2 answers question two.
+
+Questions that ask two separate things need their own plan, which we cover in [how to answer two-part questions in Task 2](/en/blog/ielts-writing-task-2-two-part-questions/).
 
 ## How to plan in five minutes
 

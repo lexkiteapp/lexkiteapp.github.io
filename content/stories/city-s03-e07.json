@@ -1,0 +1,556 @@
+{
+ "id": "city-s03-e07",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 7,
+ "level": "A2",
+ "title": "The Sunflower Cake",
+ "summary": "A sunflower cake leads Emma and James to the baker and one more piece of the old tradition.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-28f2dbb3",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Baker": "ama",
+  "James": "carlos",
+  "Nora": "ama",
+  "Olivia": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Missing Recipe",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could you check this recipe?",
+     "img": "c1-p01-d561541a",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "I cannot find the old recipe.",
+     "img": "c1-p02-dfbd6c18",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I would like to order this cake.",
+     "img": "c1-p03-ad3597b1",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "We can bake a similar cake.",
+     "img": "c1-p04-2498d670",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Flour was the first ingredient.",
+     "img": "c1-p05-77c31fc6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you use brown sugar?",
+     "img": "c1-p06-b458f696",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "No, we used white sugar.",
+     "img": "c1-p07-d4ef9312",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to prepare the ingredients.",
+     "img": "c1-p08-da415e36",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "The oven is ready now.",
+     "img": "c1-p09-6f800c88",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we decorate it in this way?",
+     "img": "c1-p10-ccacd96a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We used to share this cake.",
+     "img": "c1-p11-a8d64060",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "But one ingredient is missing.",
+     "img": "c1-p12-2cf28a27",
+     "h": 810
+    }
+   ],
+   "words": [
+    "recipe",
+    "order",
+    "bake",
+    "ingredient",
+    "flour",
+    "sugar",
+    "prepare",
+    "oven",
+    "decorate",
+    "share"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A ticket",
+      "A lemon",
+      "A jacket"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A lemon\"."
+    },
+    {
+     "q": "What sugar did Nora use?",
+     "options": [
+      "Pink",
+      "Brown",
+      "White"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"No, we used white sugar.\""
+    },
+    {
+     "q": "What shape is the tin?",
+     "options": [
+      "Round",
+      "Square",
+      "Star"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Round\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is the empty basket for?"
+   },
+   "say": {
+    "q": "Ask to check a recipe.",
+    "a": [
+     "Could you check this recipe?",
+     "Can you check the recipe, please?"
+    ]
+   }
+  },
+  {
+   "title": "A Little Lemon",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Can we collect some lemons nearby?",
+     "img": "c2-p01-def248a3",
+     "h": 685
+    },
+    {
+     "who": "Emma",
+     "text": "I have the shop address.",
+     "img": "c2-p02-69f04167",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I remember this ingredient now.",
+     "img": "c2-p03-64a3a64b",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "We need flour and lemon peel.",
+     "img": "c2-p04-d5f45e72",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "How much sugar should I add?",
+     "img": "c2-p05-e698d628",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "Please prepare the butter first.",
+     "img": "c2-p06-3eec9753",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can bake bread, not cakes.",
+     "img": "c2-p07-d5769faa",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Follow the recipe with me.",
+     "img": "c2-p08-3006b404",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What happened to the oven light?",
+     "img": "c2-p09-78b69119",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "The oven is still working.",
+     "img": "c2-p10-b5eab139",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I share this extra batter?",
+     "img": "c2-p11-5133a719",
+     "h": 708
+    },
+    {
+     "who": "Nora",
+     "text": "Wait, the flower needs twelve petals.",
+     "img": "c2-p12-d1ac5d0d",
+     "h": 810
+    }
+   ],
+   "words": [
+    "collect",
+    "ingredient",
+    "flour",
+    "sugar",
+    "prepare",
+    "bake",
+    "recipe",
+    "oven",
+    "share",
+    "nearby"
+   ],
+   "quiz": [
+    {
+     "q": "What does Nora find?",
+     "options": [
+      "A lemon",
+      "A key",
+      "A bell"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A lemon\"."
+    },
+    {
+     "q": "What is James used to baking?",
+     "options": [
+      "Cake",
+      "Bread",
+      "Cookies"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Bread\"."
+    },
+    {
+     "q": "How many petals does the flower need?",
+     "options": [
+      "Six",
+      "Ten",
+      "Twelve"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Wait, the flower needs twelve petals.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "How many petals are on the photograph?"
+   },
+   "say": {
+    "q": "Ask about an amount.",
+    "a": [
+     "How much sugar should I add?",
+     "How much flour do we need?"
+    ]
+   }
+  },
+  {
+   "title": "Twelve Yellow Petals",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We can decorate it with yellow icing.",
+     "img": "c3-p01-695f8d2a",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "Let the cake cool before we decorate it.",
+     "img": "c3-p02-4974e2a9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we collect the cake this afternoon?",
+     "img": "c3-p03-2a9036eb",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "Your order will be ready by three.",
+     "img": "c3-p04-6cd97e60",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We always celebrate with a sunflower cake.",
+     "img": "c3-p05-5bea5171",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you prepare a small box too?",
+     "img": "c3-p06-b17c415f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should share the cupcakes with Leo.",
+     "img": "c3-p07-0e021f03",
+     "h": 810
+    },
+    {
+     "who": "Baker",
+     "text": "I use flour to stop the dough sticking.",
+     "img": "c3-p08-51d63e0c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We used to bake together every year.",
+     "img": "c3-p09-248161b6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can contact Olivia about the party.",
+     "img": "c3-p10-cb07d90d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our arrival might be a little late.",
+     "img": "c3-p11-6019ecff",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Look, there is a bell in this photo.",
+     "img": "c3-p12-3cd2920a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "decorate",
+    "collect",
+    "order",
+    "celebrate",
+    "prepare",
+    "share",
+    "flour",
+    "bake"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the icing?",
+     "options": [
+      "Yellow",
+      "Green",
+      "Blue"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"We can decorate it with yellow icing.\""
+    },
+    {
+     "q": "Who will get cupcakes?",
+     "options": [
+      "Maya",
+      "Leo",
+      "Victor"
+     ],
+     "answer": 1,
+     "explain": "James says, \"We should share the cupcakes with Leo.\""
+    },
+    {
+     "q": "What is beside the cake in the photo?",
+     "options": [
+      "A bag",
+      "A bus",
+      "A bell"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Look, there is a bell in this photo.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What object appears beside the old cake?"
+   },
+   "say": {
+    "q": "Ask when to pick up a cake.",
+    "a": [
+     "Can we collect the cake this afternoon?",
+     "When can I collect my cake?"
+    ]
+   }
+  },
+  {
+   "title": "A Birthday Surprise",
+   "sentences": [
+    {
+     "who": "Baker",
+     "text": "Here is your order, safely packed.",
+     "img": "c4-p01-3df36870",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I will collect the cupcakes as well.",
+     "img": "c4-p02-6903362d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's celebrate without dropping anything.",
+     "img": "c4-p03-74e10d42",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The departure point is outside the hotel.",
+     "img": "c4-p04-5e0aee39",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We have time before the bus leaves.",
+     "img": "c4-p05-f45b8fc2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This cake smells wonderful.",
+     "img": "c4-p06-494d374e",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "You found the old club cake!",
+     "img": "c4-p07-b05eab5c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where can we keep it cool?",
+     "img": "c4-p08-abaa3471",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I can put it in the kitchen.",
+     "img": "c4-p09-d03a510b",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We should celebrate the club's birthday tomorrow.",
+     "img": "c4-p10-82e102a9",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I will check the meeting room.",
+     "img": "c4-p11-731017f8",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Oh no, another group has booked it.",
+     "img": "c4-p12-90ef7c99",
+     "h": 810
+    }
+   ],
+   "words": [
+    "order",
+    "collect",
+    "celebrate"
+   ],
+   "quiz": [
+    {
+     "q": "Where do they take the cake?",
+     "options": [
+      "Park",
+      "Hotel",
+      "Station"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Hotel\"."
+    },
+    {
+     "q": "Who checks the meeting room?",
+     "options": [
+      "Nora",
+      "James",
+      "Olivia"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Olivia\"."
+    },
+    {
+     "q": "What is the new problem?",
+     "options": [
+      "Double booking",
+      "Broken bus",
+      "Missing cake"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Double booking\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What do the overlapping blocks suggest?"
+   },
+   "say": {
+    "q": "Ask for a cool storage place.",
+    "a": [
+     "Where can we keep it cool?",
+     "Could you keep it in the fridge?"
+    ]
+   }
+  }
+ ]
+}

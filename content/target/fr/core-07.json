@@ -35,6 +35,7 @@
         "en": "I don't know."
       },
       "rank": 17,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -48,6 +49,23 @@
         ],
         "wikt": "từ loại adv ↔ particle",
         "ipaFix": true
+      },
+      "exTr": {
+        "fr": "Je ne sais pas.",
+        "en": "I don't know.",
+        "vi": "Tôi không biết.",
+        "es": "No lo sé.",
+        "pt": "Eu não sei.",
+        "de": "Ich weiß es nicht.",
+        "id": "Saya tidak tahu.",
+        "th": "ฉันไม่รู้",
+        "zh": "我不知道。",
+        "ja": "私は知りません。",
+        "ko": "저는 모릅니다.",
+        "hi": "मुझे नहीं पता।",
+        "ar": "لا أعرف.",
+        "ru": "Я не знаю.",
+        "tr": "Bilmiyorum."
       }
     },
     {
@@ -76,6 +94,7 @@
         "en": "She speaks French well."
       },
       "rank": 37,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -87,6 +106,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Elle parle bien français.",
+        "en": "She speaks French well.",
+        "vi": "Cô ấy nói tiếng Pháp giỏi.",
+        "es": "Ella habla bien francés.",
+        "pt": "Ela fala bem francês.",
+        "de": "Sie spricht gut Französisch.",
+        "id": "Dia berbicara bahasa Prancis dengan baik.",
+        "th": "เธอพูดภาษาฝรั่งเศสได้ดี",
+        "zh": "她法语说得很好。",
+        "ja": "彼女はフランス語を上手に話します。",
+        "ko": "그녀는 프랑스어를 잘합니다.",
+        "hi": "वह फ़्रेंच अच्छी तरह बोलती है।",
+        "ar": "هي تتحدث الفرنسية جيدًا.",
+        "ru": "Она хорошо говорит по-французски.",
+        "tr": "O Fransızca'yı iyi konuşuyor."
       }
     },
     {
@@ -115,6 +151,7 @@
         "en": "He eats more than me."
       },
       "rank": 46,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -126,6 +163,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il mange plus que moi.",
+        "en": "He eats more than me.",
+        "vi": "Anh ấy ăn nhiều hơn tôi.",
+        "es": "Él come más que yo.",
+        "pt": "Ele come mais do que eu.",
+        "de": "Er isst mehr als ich.",
+        "id": "Dia makan lebih banyak daripada saya.",
+        "th": "เขากินมากกว่าฉัน",
+        "zh": "他吃得比我多。",
+        "ja": "彼は私より多く食べます。",
+        "ko": "그는 저보다 더 많이 먹습니다.",
+        "hi": "वह मुझसे ज़्यादा खाता है।",
+        "ar": "هو يأكل أكثر مني.",
+        "ru": "Он ест больше, чем я.",
+        "tr": "O benden daha çok yiyor."
       }
     },
     {
@@ -145,7 +199,7 @@
         "ja": "知っている",
         "ko": "알다",
         "hi": "जानना",
-        "ar": "يعرف",
+        "ar": "عرف",
         "ru": "знать",
         "tr": "bilmek"
       },
@@ -155,6 +209,7 @@
       },
       "exForm": "sais",
       "rank": 64,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -166,6 +221,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Je sais où il habite.",
+        "en": "I know where he lives.",
+        "vi": "Tôi biết anh ấy sống ở đâu.",
+        "es": "Sé dónde vive.",
+        "pt": "Eu sei onde ele mora.",
+        "de": "Ich weiß, wo er wohnt.",
+        "id": "Saya tahu di mana dia tinggal.",
+        "th": "ฉันรู้ว่าเขาอาศัยอยู่ที่ไหน",
+        "zh": "我知道他住在哪里。",
+        "ja": "私は彼がどこに住んでいるか知っています。",
+        "ko": "저는 그가 어디에 사는지 압니다.",
+        "hi": "मुझे पता है कि वह कहाँ रहता है।",
+        "ar": "أعرف أين يسكن.",
+        "ru": "Я знаю, где он живёт.",
+        "tr": "Nerede oturduğunu biliyorum."
       }
     },
     {
@@ -194,6 +266,7 @@
         "en": "When do you go on vacation?"
       },
       "rank": 81,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -205,6 +278,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Quand partez-vous en vacances ?",
+        "en": "When do you go on vacation?",
+        "vi": "Khi nào bạn đi nghỉ?",
+        "es": "¿Cuándo se van de vacaciones?",
+        "pt": "Quando vocês saem de férias?",
+        "de": "Wann fahren Sie in den Urlaub?",
+        "id": "Kapan Anda berangkat liburan?",
+        "th": "คุณจะไปพักร้อนเมื่อไหร่",
+        "zh": "您什么时候去度假?",
+        "ja": "いつ休暇に出かけますか?",
+        "ko": "언제 휴가를 떠나십니까?",
+        "hi": "आप छुट्टियों पर कब जा रहे हैं?",
+        "ar": "متى تذهبون في إجازة؟",
+        "ru": "Когда вы уезжаете в отпуск?",
+        "tr": "Tatile ne zaman çıkıyorsunuz?"
       }
     },
     {
@@ -233,6 +323,7 @@
         "en": "How are you?"
       },
       "rank": 89,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -244,6 +335,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Comment allez-vous ?",
+        "en": "How are you?",
+        "vi": "Bạn có khỏe không?",
+        "es": "¿Cómo está usted?",
+        "pt": "Como vai o senhor?",
+        "de": "Wie geht es Ihnen?",
+        "id": "Apa kabar?",
+        "th": "คุณสบายดีไหม",
+        "zh": "您好吗?",
+        "ja": "お元気ですか?",
+        "ko": "잘 지내십니까?",
+        "hi": "आप कैसे हैं?",
+        "ar": "كيف حالك؟",
+        "ru": "Как вы поживаете?",
+        "tr": "Nasılsınız?"
       }
     },
     {
@@ -264,7 +372,7 @@
         "ko": "어느, 어떤",
         "hi": "कौन सा, क्या",
         "ar": "أي, ما",
-        "ru": "Какой, который",
+        "ru": "какой, который",
         "tr": "hangi, ne"
       },
       "ex": {
@@ -272,6 +380,7 @@
         "en": "What is your name?"
       },
       "rank": 182,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -283,6 +392,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Quel est votre nom ?",
+        "en": "What is your name?",
+        "vi": "Tên của bạn là gì?",
+        "es": "¿Cuál es su nombre?",
+        "pt": "Qual é o seu nome?",
+        "de": "Wie ist Ihr Name?",
+        "id": "Siapa nama Anda?",
+        "th": "คุณชื่ออะไร",
+        "zh": "您叫什么名字?",
+        "ja": "お名前は何ですか?",
+        "ko": "성함이 어떻게 되십니까?",
+        "hi": "आपका नाम क्या है?",
+        "ar": "ما اسمك؟",
+        "ru": "Как вас зовут?",
+        "tr": "Adınız nedir?"
       }
     },
     {
@@ -312,6 +438,7 @@
       },
       "exForm": "autres",
       "rank": 192,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -323,6 +450,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai d'autres questions.",
+        "en": "I have other questions.",
+        "vi": "Tôi có những câu hỏi khác.",
+        "es": "Tengo otras preguntas.",
+        "pt": "Tenho outras perguntas.",
+        "de": "Ich habe weitere Fragen.",
+        "id": "Saya punya pertanyaan lain.",
+        "th": "ฉันมีคำถามอื่น ๆ",
+        "zh": "我还有其他问题。",
+        "ja": "他にも質問があります。",
+        "ko": "저는 다른 질문이 있습니다.",
+        "hi": "मेरे पास और भी सवाल हैं।",
+        "ar": "لدي أسئلة أخرى.",
+        "ru": "У меня есть другие вопросы.",
+        "tr": "Başka sorularım var."
       }
     },
     {
@@ -353,6 +497,7 @@
         "en": "Give me a good reason."
       },
       "rank": 208,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -364,6 +509,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Donnez-moi une bonne raison.",
+        "en": "Give me a good reason.",
+        "vi": "Hãy cho tôi một lý do chính đáng.",
+        "es": "Dame una buena razón.",
+        "pt": "Dê-me uma boa razão.",
+        "de": "Geben Sie mir einen guten Grund.",
+        "id": "Berikan saya satu alasan yang bagus.",
+        "th": "ให้เหตุผลที่ดีกับฉันสักข้อสิ",
+        "zh": "给我一个好的理由。",
+        "ja": "良い理由を一つ教えてください。",
+        "ko": "좋은 이유를 하나 말해 주세요.",
+        "hi": "मुझे कोई अच्छा कारण बताइए।",
+        "ar": "أعطني سببًا وجيهًا.",
+        "ru": "Назовите мне хорошую причину.",
+        "tr": "Bana iyi bir neden verin."
       }
     },
     {
@@ -394,6 +556,7 @@
         "en": "I am afraid of the dark."
       },
       "rank": 224,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -405,6 +568,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai peur du noir.",
+        "en": "I am afraid of the dark.",
+        "vi": "Tôi sợ bóng tối.",
+        "es": "Tengo miedo a la oscuridad.",
+        "pt": "Tenho medo do escuro.",
+        "de": "Ich habe Angst vor der Dunkelheit.",
+        "id": "Saya takut gelap.",
+        "th": "ฉันกลัวความมืด",
+        "zh": "我怕黑。",
+        "ja": "私は暗闇が怖いです。",
+        "ko": "저는 어둠이 무섭습니다.",
+        "hi": "मुझे अँधेरे से डर लगता है।",
+        "ar": "أخاف من الظلام.",
+        "ru": "Я боюсь темноты.",
+        "tr": "Karanlıktan korkuyorum."
       }
     },
     {
@@ -435,6 +615,7 @@
         "en": "My car is red."
       },
       "rank": 257,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -446,6 +627,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Ma voiture est rouge.",
+        "en": "My car is red.",
+        "vi": "Xe hơi của tôi màu đỏ.",
+        "es": "Mi coche es rojo.",
+        "pt": "Meu carro é vermelho.",
+        "de": "Mein Auto ist rot.",
+        "id": "Mobil saya berwarna merah.",
+        "th": "รถของฉันสีแดง",
+        "zh": "我的车是红色的。",
+        "ja": "私の車は赤いです。",
+        "ko": "제 차는 빨간색입니다.",
+        "hi": "मेरी कार लाल है।",
+        "ar": "سيارتي حمراء.",
+        "ru": "Моя машина красная.",
+        "tr": "Arabam kırmızı."
       }
     },
     {
@@ -474,6 +672,7 @@
         "en": "He often arrives late in the evening."
       },
       "rank": 276,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -485,6 +684,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il arrive souvent tard le soir.",
+        "en": "He often arrives late in the evening.",
+        "vi": "Anh ấy thường đến muộn vào buổi tối.",
+        "es": "Él suele llegar tarde por la noche.",
+        "pt": "Ele costuma chegar tarde à noite.",
+        "de": "Er kommt abends oft spät an.",
+        "id": "Dia sering tiba larut malam.",
+        "th": "เขามักจะมาถึงช้าตอนค่ำ",
+        "zh": "他晚上经常很晚才到。",
+        "ja": "彼はよく夜遅くに到着します。",
+        "ko": "그는 저녁에 자주 늦게 도착합니다.",
+        "hi": "वह अक्सर शाम को देर से पहुँचता है।",
+        "ar": "غالبًا ما يصل متأخرًا في المساء.",
+        "ru": "Он часто приходит поздно вечером.",
+        "tr": "O akşamları sık sık geç geliyor."
       }
     },
     {
@@ -515,6 +731,7 @@
         "en": "I am going on vacation next month."
       },
       "rank": 324,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -526,6 +743,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Je pars en vacances le mois prochain.",
+        "en": "I am going on vacation next month.",
+        "vi": "Tháng sau tôi đi nghỉ.",
+        "es": "Me voy de vacaciones el mes que viene.",
+        "pt": "Vou sair de férias no mês que vem.",
+        "de": "Ich fahre nächsten Monat in den Urlaub.",
+        "id": "Saya akan berlibur bulan depan.",
+        "th": "เดือนหน้าฉันจะไปพักร้อน",
+        "zh": "我下个月去度假。",
+        "ja": "私は来月休暇に出かけます。",
+        "ko": "저는 다음 달에 휴가를 떠납니다.",
+        "hi": "मैं अगले महीने छुट्टियों पर जा रहा हूँ।",
+        "ar": "سأذهب في إجازة الشهر القادم.",
+        "ru": "Я уезжаю в отпуск в следующем месяце.",
+        "tr": "Önümüzdeki ay tatile çıkıyorum."
       }
     },
     {
@@ -535,19 +769,19 @@
       "gl": {
         "vi": "đến nơi",
         "en": "to arrive",
-        "es": "llegado",
-        "pt": "chegado",
+        "es": "llegar",
+        "pt": "chegar",
         "fr": "arriver",
-        "de": "angekommen",
+        "de": "ankommen",
         "id": "tiba",
         "th": "มาถึง",
         "zh": "到达",
-        "ja": "到着した",
-        "ko": "도착했다",
-        "hi": "पहुंचा",
+        "ja": "到着する",
+        "ko": "도착하다",
+        "hi": "पहुंचना",
         "ar": "وصل",
-        "ru": "прибыл",
-        "tr": "gelmiş"
+        "ru": "прибывать",
+        "tr": "gelmek, varmak"
       },
       "ex": {
         "fr": "Le train est arrivé à l'heure.",
@@ -555,6 +789,7 @@
       },
       "exForm": "arrivé",
       "rank": 333,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -566,6 +801,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le train est arrivé à l'heure.",
+        "en": "The train arrived on time.",
+        "vi": "Chuyến tàu đã đến đúng giờ.",
+        "es": "El tren llegó a tiempo.",
+        "pt": "O trem chegou na hora.",
+        "de": "Der Zug ist pünktlich angekommen.",
+        "id": "Kereta tiba tepat waktu.",
+        "th": "รถไฟมาถึงตรงเวลา",
+        "zh": "火车准时到达了。",
+        "ja": "電車は定刻に到着しました。",
+        "ko": "기차가 제시간에 도착했습니다.",
+        "hi": "ट्रेन समय पर पहुँची।",
+        "ar": "وصل القطار في الوقت المحدد.",
+        "ru": "Поезд прибыл вовремя.",
+        "tr": "Tren zamanında geldi."
       }
     },
     {
@@ -594,6 +846,7 @@
         "en": "It is the first day of the year."
       },
       "rank": 368,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -605,6 +858,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "C'est le premier jour de l'année.",
+        "en": "It is the first day of the year.",
+        "vi": "Đây là ngày đầu tiên của năm.",
+        "es": "Es el primer día del año.",
+        "pt": "É o primeiro dia do ano.",
+        "de": "Es ist der erste Tag des Jahres.",
+        "id": "Ini adalah hari pertama tahun ini.",
+        "th": "นี่คือวันแรกของปี",
+        "zh": "这是一年的第一天。",
+        "ja": "今日は一年の最初の日です。",
+        "ko": "오늘은 새해 첫날입니다.",
+        "hi": "यह साल का पहला दिन है।",
+        "ar": "إنه اليوم الأول من السنة.",
+        "ru": "Это первый день года.",
+        "tr": "Yılın ilk günü bu."
       }
     },
     {
@@ -624,7 +894,7 @@
         "ja": "望む",
         "ko": "바라다",
         "hi": "आशा करना",
-        "ar": "تأمل",
+        "ar": "أمل",
         "ru": "надеяться",
         "tr": "ummak"
       },
@@ -634,6 +904,7 @@
       },
       "exForm": "espère",
       "rank": 403,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -645,6 +916,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'espère que vous allez bien.",
+        "en": "I hope you are doing well.",
+        "vi": "Tôi hy vọng bạn vẫn khỏe.",
+        "es": "Espero que esté usted bien.",
+        "pt": "Espero que o senhor esteja bem.",
+        "de": "Ich hoffe, es geht Ihnen gut.",
+        "id": "Saya harap Anda baik-baik saja.",
+        "th": "ฉันหวังว่าคุณสบายดี",
+        "zh": "希望您一切都好。",
+        "ja": "お元気でいらっしゃることを願っています。",
+        "ko": "잘 지내시기를 바랍니다.",
+        "hi": "मुझे आशा है कि आप ठीक हैं।",
+        "ar": "آمل أن تكونوا بخير.",
+        "ru": "Надеюсь, у вас всё хорошо.",
+        "tr": "Umarım iyisinizdir."
       }
     },
     {
@@ -673,6 +961,7 @@
         "en": "The flowers will die without water."
       },
       "rank": 420,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -684,6 +973,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Les fleurs vont mourir sans eau.",
+        "en": "The flowers will die without water.",
+        "vi": "Những bông hoa sẽ chết nếu thiếu nước.",
+        "es": "Las flores se van a morir sin agua.",
+        "pt": "As flores vão morrer sem água.",
+        "de": "Die Blumen werden ohne Wasser sterben.",
+        "id": "Bunga-bunga itu akan mati tanpa air.",
+        "th": "ดอกไม้จะตายถ้าไม่มีน้ำ",
+        "zh": "花没有水就会死。",
+        "ja": "花は水がないと枯れてしまいます。",
+        "ko": "꽃은 물이 없으면 죽을 것입니다.",
+        "hi": "फूल पानी के बिना मर जाएँगे।",
+        "ar": "ستموت الزهور بدون ماء.",
+        "ru": "Цветы погибнут без воды.",
+        "tr": "Çiçekler susuz ölecek."
       }
     },
     {
@@ -712,6 +1018,7 @@
         "en": "This young man lives here."
       },
       "rank": 428,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -724,6 +1031,23 @@
           5
         ],
         "ipaAi": "ʒœn"
+      },
+      "exTr": {
+        "fr": "Ce jeune homme habite ici.",
+        "en": "This young man lives here.",
+        "vi": "Chàng trai trẻ này sống ở đây.",
+        "es": "Este joven vive aquí.",
+        "pt": "Este jovem mora aqui.",
+        "de": "Dieser junge Mann wohnt hier.",
+        "id": "Pemuda ini tinggal di sini.",
+        "th": "ชายหนุ่มคนนี้อาศัยอยู่ที่นี่",
+        "zh": "这个年轻人住在这里。",
+        "ja": "この若者はここに住んでいます。",
+        "ko": "이 젊은이는 여기에 삽니다.",
+        "hi": "यह युवक यहाँ रहता है।",
+        "ar": "هذا الشاب يسكن هنا.",
+        "ru": "Этот молодой человек живёт здесь.",
+        "tr": "Bu genç adam burada yaşıyor."
       }
     },
     {
@@ -754,6 +1078,7 @@
         "en": "My boss is very friendly."
       },
       "rank": 438,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -765,6 +1090,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Mon chef est très sympathique.",
+        "en": "My boss is very friendly.",
+        "vi": "Sếp của tôi rất dễ mến.",
+        "es": "Mi jefe es muy simpático.",
+        "pt": "Meu chefe é muito simpático.",
+        "de": "Mein Chef ist sehr sympathisch.",
+        "id": "Atasan saya sangat ramah.",
+        "th": "เจ้านายของฉันเป็นคนใจดีมาก",
+        "zh": "我的老板很和蔼。",
+        "ja": "私の上司はとても感じがいいです。",
+        "ko": "제 상사는 매우 친절합니다.",
+        "hi": "मेरे बॉस बहुत मिलनसार हैं।",
+        "ar": "رئيسي لطيف جدًا.",
+        "ru": "Мой начальник очень приятный человек.",
+        "tr": "Patronum çok sempatik."
       }
     },
     {
@@ -796,6 +1138,7 @@
       },
       "exForm": "mains",
       "rank": 454,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -807,6 +1150,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il se lave les mains avant de manger.",
+        "en": "He washes his hands before eating.",
+        "vi": "Anh ấy rửa tay trước khi ăn.",
+        "es": "Se lava las manos antes de comer.",
+        "pt": "Ele lava as mãos antes de comer.",
+        "de": "Er wäscht sich vor dem Essen die Hände.",
+        "id": "Dia mencuci tangan sebelum makan.",
+        "th": "เขาล้างมือก่อนกินข้าว",
+        "zh": "他吃饭前洗手。",
+        "ja": "彼は食事の前に手を洗います。",
+        "ko": "그는 식사 전에 손을 씻습니다.",
+        "hi": "वह खाने से पहले अपने हाथ धोता है।",
+        "ar": "هو يغسل يديه قبل الأكل.",
+        "ru": "Он моет руки перед едой.",
+        "tr": "O yemekten önce ellerini yıkıyor."
       }
     },
     {
@@ -835,6 +1195,7 @@
         "en": "He worked hard and thus succeeded."
       },
       "rank": 505,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -846,6 +1207,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il a travaillé dur et a ainsi réussi.",
+        "en": "He worked hard and thus succeeded.",
+        "vi": "Anh ấy đã làm việc chăm chỉ và nhờ vậy đã thành công.",
+        "es": "Trabajó duro y así tuvo éxito.",
+        "pt": "Ele trabalhou duro e assim teve sucesso.",
+        "de": "Er hat hart gearbeitet und hatte dadurch Erfolg.",
+        "id": "Dia bekerja keras dan dengan begitu berhasil.",
+        "th": "เขาทำงานหนักและด้วยเหตุนี้จึงประสบความสำเร็จ",
+        "zh": "他努力工作,因此成功了。",
+        "ja": "彼は懸命に働き、こうして成功しました。",
+        "ko": "그는 열심히 일했고 그렇게 해서 성공했습니다.",
+        "hi": "उसने कड़ी मेहनत की और इस तरह सफल हुआ।",
+        "ar": "لقد عمل بجد ونجح بهذه الطريقة.",
+        "ru": "Он усердно работал и таким образом добился успеха.",
+        "tr": "Çok çalıştı ve böylece başarılı oldu."
       }
     },
     {
@@ -876,6 +1254,7 @@
         "en": "Wait a moment, please."
       },
       "rank": 513,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -887,6 +1266,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Attendez un instant, s'il vous plaît.",
+        "en": "Wait a moment, please.",
+        "vi": "Xin hãy đợi một lát.",
+        "es": "Espere un momento, por favor.",
+        "pt": "Aguarde um instante, por favor.",
+        "de": "Warten Sie bitte einen Moment.",
+        "id": "Tunggu sebentar, silakan.",
+        "th": "กรุณารอสักครู่",
+        "zh": "请稍等一下。",
+        "ja": "少々お待ちください。",
+        "ko": "잠시만 기다려 주세요.",
+        "hi": "कृपया एक पल प्रतीक्षा कीजिए।",
+        "ar": "انتظر لحظة من فضلك.",
+        "ru": "Подождите минутку, пожалуйста.",
+        "tr": "Lütfen bir an bekleyin."
       }
     },
     {
@@ -917,6 +1313,7 @@
         "en": "I don't understand this word."
       },
       "rank": 521,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -928,6 +1325,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Je ne comprends pas ce mot.",
+        "en": "I don't understand this word.",
+        "vi": "Tôi không hiểu từ này.",
+        "es": "No entiendo esta palabra.",
+        "pt": "Eu não entendo esta palavra.",
+        "de": "Ich verstehe dieses Wort nicht.",
+        "id": "Saya tidak mengerti kata ini.",
+        "th": "ฉันไม่เข้าใจคำนี้",
+        "zh": "我不明白这个词。",
+        "ja": "私はこの単語が分かりません。",
+        "ko": "저는 이 단어를 이해하지 못합니다.",
+        "hi": "मुझे यह शब्द समझ नहीं आता।",
+        "ar": "لا أفهم هذه الكلمة.",
+        "ru": "Я не понимаю это слово.",
+        "tr": "Bu kelimeyi anlamıyorum."
       }
     },
     {
@@ -958,6 +1372,7 @@
         "en": "It is a pleasure to meet you."
       },
       "rank": 538,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -969,6 +1384,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "C'est un plaisir de vous rencontrer.",
+        "en": "It is a pleasure to meet you.",
+        "vi": "Rất hân hạnh được gặp bạn.",
+        "es": "Es un placer conocerle.",
+        "pt": "É um prazer conhecê-lo.",
+        "de": "Es ist mir ein Vergnügen, Sie kennenzulernen.",
+        "id": "Senang sekali bertemu dengan Anda.",
+        "th": "ยินดีที่ได้พบคุณ",
+        "zh": "很高兴认识您。",
+        "ja": "お会いできて光栄です。",
+        "ko": "만나 뵙게 되어 기쁩니다.",
+        "hi": "आपसे मिलकर खुशी हुई।",
+        "ar": "يسعدني لقاؤك.",
+        "ru": "Приятно с вами познакомиться.",
+        "tr": "Sizinle tanışmak bir zevk."
       }
     },
     {
@@ -997,6 +1429,7 @@
         "en": "This movie is very funny."
       },
       "rank": 565,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1010,6 +1443,23 @@
         ],
         "ipaAi": "dʁol",
         "ipaFix": true
+      },
+      "exTr": {
+        "fr": "Ce film est très drôle.",
+        "en": "This movie is very funny.",
+        "vi": "Bộ phim này rất hài hước.",
+        "es": "Esta película es muy divertida.",
+        "pt": "Este filme é muito engraçado.",
+        "de": "Dieser Film ist sehr lustig.",
+        "id": "Film ini sangat lucu.",
+        "th": "หนังเรื่องนี้ตลกมาก",
+        "zh": "这部电影很搞笑。",
+        "ja": "この映画はとても面白いです。",
+        "ko": "이 영화는 매우 웃깁니다.",
+        "hi": "यह फ़िल्म बहुत मज़ेदार है।",
+        "ar": "هذا الفيلم مضحك جدًا.",
+        "ru": "Этот фильм очень смешной.",
+        "tr": "Bu film çok komik."
       }
     },
     {
@@ -1038,6 +1488,7 @@
         "en": "Read this carefully."
       },
       "rank": 573,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1049,6 +1500,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Lisez ceci attentivement.",
+        "en": "Read this carefully.",
+        "vi": "Hãy đọc kỹ điều này.",
+        "es": "Lea esto con atención.",
+        "pt": "Leia isto com atenção.",
+        "de": "Lesen Sie dies aufmerksam.",
+        "id": "Bacalah ini dengan saksama.",
+        "th": "โปรดอ่านสิ่งนี้อย่างละเอียด",
+        "zh": "请仔细阅读这个。",
+        "ja": "これを注意深く読んでください。",
+        "ko": "이것을 주의 깊게 읽으세요.",
+        "hi": "इसे ध्यान से पढ़िए।",
+        "ar": "اقرأ هذا بعناية.",
+        "ru": "Прочитайте это внимательно.",
+        "tr": "Bunu dikkatlice okuyun."
       }
     },
     {
@@ -1079,6 +1547,7 @@
         "en": "I have a coffee in the morning."
       },
       "rank": 598,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1090,6 +1559,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Je prends un café le matin.",
+        "en": "I have a coffee in the morning.",
+        "vi": "Buổi sáng tôi uống một ly cà phê.",
+        "es": "Tomo un café por la mañana.",
+        "pt": "Eu tomo um café de manhã.",
+        "de": "Morgens trinke ich einen Kaffee.",
+        "id": "Saya minum secangkir kopi di pagi hari.",
+        "th": "ตอนเช้าฉันดื่มกาแฟหนึ่งแก้ว",
+        "zh": "我早上喝一杯咖啡。",
+        "ja": "私は朝にコーヒーを飲みます。",
+        "ko": "저는 아침에 커피를 한 잔 마십니다.",
+        "hi": "मैं सुबह एक कप कॉफ़ी पीता हूँ।",
+        "ar": "أشرب فنجان قهوة في الصباح.",
+        "ru": "Утром я пью кофе.",
+        "tr": "Sabahları bir kahve içerim."
       }
     },
     {
@@ -1120,6 +1606,7 @@
         "en": "I listen to music every day."
       },
       "rank": 614,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1131,6 +1618,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'écoute de la musique tous les jours.",
+        "en": "I listen to music every day.",
+        "vi": "Ngày nào tôi cũng nghe nhạc.",
+        "es": "Escucho música todos los días.",
+        "pt": "Eu escuto música todos os dias.",
+        "de": "Ich höre jeden Tag Musik.",
+        "id": "Saya mendengarkan musik setiap hari.",
+        "th": "ฉันฟังเพลงทุกวัน",
+        "zh": "我每天听音乐。",
+        "ja": "私は毎日音楽を聴きます。",
+        "ko": "저는 매일 음악을 듣습니다.",
+        "hi": "मैं हर दिन संगीत सुनता हूँ।",
+        "ar": "أستمع إلى الموسيقى كل يوم.",
+        "ru": "Я слушаю музыку каждый день.",
+        "tr": "Her gün müzik dinlerim."
       }
     },
     {
@@ -1159,6 +1663,7 @@
         "en": "He is very kind to everyone."
       },
       "rank": 640,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1170,6 +1675,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il est très gentil avec tout le monde.",
+        "en": "He is very kind to everyone.",
+        "vi": "Anh ấy rất tốt bụng với mọi người.",
+        "es": "Es muy amable con todo el mundo.",
+        "pt": "Ele é muito gentil com todo mundo.",
+        "de": "Er ist zu allen sehr nett.",
+        "id": "Dia sangat baik kepada semua orang.",
+        "th": "เขาใจดีกับทุกคนมาก",
+        "zh": "他对每个人都很友善。",
+        "ja": "彼は誰に対してもとても親切です。",
+        "ko": "그는 모든 사람에게 매우 친절합니다.",
+        "hi": "वह सबके साथ बहुत दयालु है।",
+        "ar": "هو لطيف جدًا مع الجميع.",
+        "ru": "Он очень добр ко всем.",
+        "tr": "O herkese karşı çok nazik."
       }
     },
     {
@@ -1200,6 +1722,7 @@
         "en": "He broke his arm."
       },
       "rank": 656,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1211,6 +1734,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il s'est cassé le bras.",
+        "en": "He broke his arm.",
+        "vi": "Anh ấy bị gãy tay.",
+        "es": "Se rompió el brazo.",
+        "pt": "Ele quebrou o braço.",
+        "de": "Er hat sich den Arm gebrochen.",
+        "id": "Dia patah lengan.",
+        "th": "เขาแขนหัก",
+        "zh": "他摔断了胳膊。",
+        "ja": "彼は腕を骨折しました。",
+        "ko": "그는 팔이 부러졌습니다.",
+        "hi": "उसकी बाँह टूट गई।",
+        "ar": "كسر ذراعه.",
+        "ru": "Он сломал руку.",
+        "tr": "Kolunu kırdı."
       }
     },
     {
@@ -1239,6 +1779,7 @@
         "en": "Above all, don't forget your keys."
       },
       "rank": 665,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1250,6 +1791,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "N'oubliez surtout pas vos clés.",
+        "en": "Above all, don't forget your keys.",
+        "vi": "Nhất định đừng quên chìa khóa của bạn.",
+        "es": "Sobre todo, no olvide sus llaves.",
+        "pt": "Principalmente, não se esqueça das suas chaves.",
+        "de": "Vergessen Sie vor allem Ihre Schlüssel nicht.",
+        "id": "Terutama, jangan lupa kunci Anda.",
+        "th": "ที่สำคัญที่สุด อย่าลืมกุญแจของคุณ",
+        "zh": "千万别忘了您的钥匙。",
+        "ja": "とにかく鍵を忘れないでください。",
+        "ko": "무엇보다도 열쇠를 잊지 마세요.",
+        "hi": "सबसे ज़रूरी बात, अपनी चाबियाँ मत भूलिए।",
+        "ar": "لا تنسَ مفاتيحك أبدًا، هذا الأهم.",
+        "ru": "Главное — не забудьте ключи.",
+        "tr": "Anahtarlarınızı sakın unutmayın."
       }
     },
     {
@@ -1281,6 +1839,7 @@
       },
       "exForm": "morts",
       "rank": 675,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1292,6 +1851,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il y a eu deux morts dans l'accident.",
+        "en": "There were two dead in the accident.",
+        "vi": "Có hai người chết trong vụ tai nạn.",
+        "es": "Hubo dos muertos en el accidente.",
+        "pt": "Houve dois mortos no acidente.",
+        "de": "Bei dem Unfall gab es zwei Tote.",
+        "id": "Ada dua orang tewas dalam kecelakaan itu.",
+        "th": "มีผู้เสียชีวิตสองคนในอุบัติเหตุ",
+        "zh": "事故中有两人死亡。",
+        "ja": "その事故で二人が亡くなりました。",
+        "ko": "그 사고로 두 명이 사망했습니다.",
+        "hi": "दुर्घटना में दो लोगों की मौत हुई।",
+        "ar": "وقع قتيلان في الحادث.",
+        "ru": "В аварии погибли два человека.",
+        "tr": "Kazada iki kişi öldü."
       }
     },
     {
@@ -1322,6 +1898,7 @@
         "en": "I kept the receipt of my purchase."
       },
       "rank": 702,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1333,6 +1910,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai gardé le reçu de mon achat.",
+        "en": "I kept the receipt of my purchase.",
+        "vi": "Tôi đã giữ hóa đơn mua hàng.",
+        "es": "Guardé el recibo de mi compra.",
+        "pt": "Guardei o recibo da minha compra.",
+        "de": "Ich habe den Kassenbon meines Einkaufs aufbewahrt.",
+        "id": "Saya menyimpan struk pembelian saya.",
+        "th": "ฉันเก็บใบเสร็จการซื้อของฉันไว้",
+        "zh": "我保留了购物小票。",
+        "ja": "私は購入のレシートを保管しました。",
+        "ko": "저는 구매 영수증을 보관했습니다.",
+        "hi": "मैंने अपनी खरीदारी की रसीद सँभालकर रखी है।",
+        "ar": "احتفظت بإيصال مشترياتي.",
+        "ru": "Я сохранил чек о своей покупке.",
+        "tr": "Satın alma fişimi sakladım."
       }
     },
     {
@@ -1363,6 +1957,7 @@
         "en": "The beginning of the movie is long."
       },
       "rank": 718,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1374,6 +1969,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le début du film est long.",
+        "en": "The beginning of the movie is long.",
+        "vi": "Phần đầu của bộ phim khá dài.",
+        "es": "El comienzo de la película es largo.",
+        "pt": "O começo do filme é longo.",
+        "de": "Der Anfang des Films ist lang.",
+        "id": "Awal film itu terasa panjang.",
+        "th": "ช่วงต้นของหนังยาวนาน",
+        "zh": "电影的开头很长。",
+        "ja": "映画の冒頭は長いです。",
+        "ko": "영화의 도입부가 깁니다.",
+        "hi": "फ़िल्म की शुरुआत लंबी है।",
+        "ar": "بداية الفيلم طويلة.",
+        "ru": "Начало фильма затянуто.",
+        "tr": "Filmin başlangıcı uzun."
       }
     },
     {
@@ -1386,7 +1998,7 @@
         "es": "querido",
         "pt": "querido",
         "fr": "cher",
-        "de": "liebe",
+        "de": "lieb",
         "id": "sayang",
         "th": "ที่รัก",
         "zh": "亲爱的",
@@ -1402,6 +2014,7 @@
         "en": "Dear friend, I am writing to you."
       },
       "rank": 727,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1414,6 +2027,23 @@
           5
         ],
         "spot": true
+      },
+      "exTr": {
+        "fr": "Cher ami, je t'écris.",
+        "en": "Dear friend, I am writing to you.",
+        "vi": "Bạn thân mến, tôi viết thư cho bạn.",
+        "es": "Querido amigo, te escribo.",
+        "pt": "Querido amigo, estou escrevendo para você.",
+        "de": "Lieber Freund, ich schreibe dir.",
+        "id": "Sahabatku yang terkasih, aku menulis kepadamu.",
+        "th": "เพื่อนที่รัก ฉันเขียนถึงเธอ",
+        "zh": "亲爱的朋友,我给你写信。",
+        "ja": "親愛なる友へ、手紙を書いています。",
+        "ko": "친애하는 친구에게, 편지를 씁니다.",
+        "hi": "प्रिय मित्र, मैं तुम्हें लिख रहा हूँ।",
+        "ar": "صديقي العزيز، أكتب إليك.",
+        "ru": "Дорогой друг, пишу тебе.",
+        "tr": "Sevgili dostum, sana yazıyorum."
       }
     },
     {
@@ -1444,6 +2074,7 @@
         "en": "At the end of the street, there is a park."
       },
       "rank": 760,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1455,6 +2086,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Au bout de la rue, il y a un parc.",
+        "en": "At the end of the street, there is a park.",
+        "vi": "Ở cuối con đường có một công viên.",
+        "es": "Al final de la calle hay un parque.",
+        "pt": "No fim da rua há um parque.",
+        "de": "Am Ende der Straße gibt es einen Park.",
+        "id": "Di ujung jalan ada sebuah taman.",
+        "th": "ที่ปลายถนนมีสวนสาธารณะ",
+        "zh": "街道尽头有一座公园。",
+        "ja": "通りの突き当たりに公園があります。",
+        "ko": "길 끝에 공원이 있습니다.",
+        "hi": "सड़क के अंत में एक पार्क है।",
+        "ar": "في نهاية الشارع توجد حديقة.",
+        "ru": "В конце улицы есть парк.",
+        "tr": "Sokağın sonunda bir park var."
       }
     },
     {
@@ -1485,6 +2133,7 @@
         "en": "My trip to France was pleasant."
       },
       "rank": 768,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1496,6 +2145,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Mon voyage en France était agréable.",
+        "en": "My trip to France was pleasant.",
+        "vi": "Chuyến đi của tôi đến Pháp rất thú vị.",
+        "es": "Mi viaje a Francia fue agradable.",
+        "pt": "Minha viagem à França foi agradável.",
+        "de": "Meine Reise nach Frankreich war angenehm.",
+        "id": "Perjalanan saya ke Prancis sangat menyenangkan.",
+        "th": "การเดินทางของฉันไปฝรั่งเศสน่าประทับใจ",
+        "zh": "我的法国之行很愉快。",
+        "ja": "私のフランス旅行は楽しいものでした。",
+        "ko": "제 프랑스 여행은 즐거웠습니다.",
+        "hi": "फ़्रांस की मेरी यात्रा सुखद रही।",
+        "ar": "كانت رحلتي إلى فرنسا ممتعة.",
+        "ru": "Моя поездка во Францию была приятной.",
+        "tr": "Fransa gezim keyifliydi."
       }
     },
     {
@@ -1503,27 +2169,28 @@
       "pos": "v",
       "ipa": "batʁ",
       "gl": {
-        "vi": "đánh",
+        "vi": "phá (kỷ lục)",
         "en": "to beat",
         "es": "batir",
         "pt": "bater",
         "fr": "battre",
         "de": "schlagen",
-        "id": "memukul",
-        "th": "ตี",
-        "zh": "打",
-        "ja": "打つ",
-        "ko": "치다",
-        "hi": "पीटना",
-        "ar": "ضرب",
+        "id": "memecahkan",
+        "th": "ทำลาย (สถิติ)",
+        "zh": "打破",
+        "ja": "破る",
+        "ko": "깨다",
+        "hi": "तोड़ना",
+        "ar": "حطّم",
         "ru": "бить",
-        "tr": "vurmak"
+        "tr": "kırmak"
       },
       "ex": {
         "fr": "Il va battre ce record.",
         "en": "He is going to beat this record."
       },
       "rank": 793,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1535,6 +2202,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il va battre ce record.",
+        "en": "He is going to beat this record.",
+        "vi": "Anh ấy sắp phá kỷ lục này.",
+        "es": "Va a batir este récord.",
+        "pt": "Ele vai bater este recorde.",
+        "de": "Er wird diesen Rekord brechen.",
+        "id": "Dia akan memecahkan rekor ini.",
+        "th": "เขากำลังจะทำลายสถิตินี้",
+        "zh": "他将打破这项纪录。",
+        "ja": "彼はこの記録を破るつもりです。",
+        "ko": "그는 이 기록을 깰 것입니다.",
+        "hi": "वह यह रिकॉर्ड तोड़ने वाला है।",
+        "ar": "سيحطم هذا الرقم القياسي.",
+        "ru": "Он собирается побить этот рекорд.",
+        "tr": "Bu rekoru kıracak."
       }
     },
     {
@@ -1555,7 +2239,7 @@
         "ko": "더러운",
         "hi": "गंदा",
         "ar": "قذر",
-        "ru": "gрязный",
+        "ru": "грязный",
         "tr": "kirli"
       },
       "ex": {
@@ -1564,6 +2248,7 @@
       },
       "exForm": "sales",
       "rank": 802,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1575,6 +2260,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Ses chaussures sont sales.",
+        "en": "His shoes are dirty.",
+        "vi": "Giày của anh ấy bẩn.",
+        "es": "Sus zapatos están sucios.",
+        "pt": "Os sapatos dele estão sujos.",
+        "de": "Seine Schuhe sind schmutzig.",
+        "id": "Sepatunya kotor.",
+        "th": "รองเท้าของเขาสกปรก",
+        "zh": "他的鞋很脏。",
+        "ja": "彼の靴は汚れています。",
+        "ko": "그의 신발은 더럽습니다.",
+        "hi": "उसके जूते गंदे हैं।",
+        "ar": "حذاؤه متسخ.",
+        "ru": "Его ботинки грязные.",
+        "tr": "Ayakkabıları kirli."
       }
     },
     {
@@ -1603,6 +2305,7 @@
         "en": "This teacher is very nice."
       },
       "rank": 818,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1614,6 +2317,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Ce professeur est très sympa.",
+        "en": "This teacher is very nice.",
+        "vi": "Thầy giáo này rất dễ mến.",
+        "es": "Este profesor es muy simpático.",
+        "pt": "Este professor é muito legal.",
+        "de": "Dieser Lehrer ist sehr nett.",
+        "id": "Guru ini sangat ramah.",
+        "th": "ครูคนนี้ใจดีมาก",
+        "zh": "这位老师人很好。",
+        "ja": "この先生はとても感じがいいです。",
+        "ko": "이 선생님은 매우 친절합니다.",
+        "hi": "यह शिक्षक बहुत अच्छे हैं।",
+        "ar": "هذا المعلم لطيف جدًا.",
+        "ru": "Этот учитель очень приятный.",
+        "tr": "Bu öğretmen çok sempatik."
       }
     },
     {
@@ -1642,6 +2362,7 @@
         "en": "Can you explain this rule to me?"
       },
       "rank": 860,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1653,6 +2374,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Pouvez-vous m'expliquer cette règle ?",
+        "en": "Can you explain this rule to me?",
+        "vi": "Bạn có thể giải thích quy tắc này cho tôi không?",
+        "es": "¿Puede explicarme esta regla?",
+        "pt": "O senhor pode me explicar esta regra?",
+        "de": "Können Sie mir diese Regel erklären?",
+        "id": "Bisakah Anda menjelaskan aturan ini kepada saya?",
+        "th": "คุณช่วยอธิบายกฎข้อนี้ให้ฉันได้ไหม",
+        "zh": "您能给我解释一下这条规则吗?",
+        "ja": "このルールを説明していただけますか?",
+        "ko": "이 규칙을 저에게 설명해 주실 수 있나요?",
+        "hi": "क्या आप मुझे यह नियम समझा सकते हैं?",
+        "ar": "هل يمكنك أن تشرح لي هذه القاعدة؟",
+        "ru": "Не могли бы вы объяснить мне это правило?",
+        "tr": "Bu kuralı bana açıklayabilir misiniz?"
       }
     },
     {
@@ -1683,6 +2421,7 @@
         "en": "This bird species is very rare."
       },
       "rank": 887,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1694,6 +2433,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Cette espèce d'oiseau est très rare.",
+        "en": "This bird species is very rare.",
+        "vi": "Loài chim này rất hiếm.",
+        "es": "Esta especie de ave es muy rara.",
+        "pt": "Esta espécie de ave é muito rara.",
+        "de": "Diese Vogelart ist sehr selten.",
+        "id": "Spesies burung ini sangat langka.",
+        "th": "นกสายพันธุ์นี้หายากมาก",
+        "zh": "这种鸟类非常稀有。",
+        "ja": "この鳥の種はとても珍しいです。",
+        "ko": "이 조류 종은 매우 희귀합니다.",
+        "hi": "पक्षी की यह प्रजाति बहुत दुर्लभ है।",
+        "ar": "هذا النوع من الطيور نادر جدًا.",
+        "ru": "Этот вид птиц очень редок.",
+        "tr": "Bu kuş türü çok nadirdir."
       }
     },
     {
@@ -1709,7 +2465,7 @@
         "de": "stellen, legen",
         "id": "meletakkan",
         "th": "วาง",
-        "zh": "放置, 提出",
+        "zh": "放置",
         "ja": "置く",
         "ko": "놓다, 두다",
         "hi": "रखना",
@@ -1722,6 +2478,7 @@
         "en": "Can you put the book on the table?"
       },
       "rank": 921,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1733,6 +2490,23 @@
           4,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Pouvez-vous poser le livre sur la table ?",
+        "en": "Can you put the book on the table?",
+        "vi": "Bạn có thể đặt cuốn sách lên bàn được không?",
+        "es": "¿Puede poner el libro sobre la mesa?",
+        "pt": "O senhor pode colocar o livro na mesa?",
+        "de": "Können Sie das Buch auf den Tisch legen?",
+        "id": "Bisakah Anda meletakkan buku itu di atas meja?",
+        "th": "คุณช่วยวางหนังสือบนโต๊ะได้ไหม",
+        "zh": "您能把书放在桌子上吗?",
+        "ja": "本をテーブルの上に置いていただけますか?",
+        "ko": "책을 탁자 위에 놓아 주시겠어요?",
+        "hi": "क्या आप किताब मेज़ पर रख सकते हैं?",
+        "ar": "هل يمكنك وضع الكتاب على الطاولة؟",
+        "ru": "Не могли бы вы положить книгу на стол?",
+        "tr": "Kitabı masanın üzerine koyabilir misiniz?"
       }
     },
     {
@@ -1763,6 +2537,7 @@
         "en": "I accepted his job offer."
       },
       "rank": 947,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1774,6 +2549,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai accepté son offre de travail.",
+        "en": "I accepted his job offer.",
+        "vi": "Tôi đã chấp nhận lời mời làm việc của anh ấy.",
+        "es": "Acepté su oferta de trabajo.",
+        "pt": "Aceitei a oferta de trabalho dele.",
+        "de": "Ich habe sein Jobangebot angenommen.",
+        "id": "Saya menerima tawaran kerjanya.",
+        "th": "ฉันตอบรับข้อเสนองานของเขาแล้ว",
+        "zh": "我接受了他的工作邀约。",
+        "ja": "私は彼の仕事のオファーを受け入れました。",
+        "ko": "나는 그의 일자리 제안을 받아들였다.",
+        "hi": "मैंने उसका नौकरी का प्रस्ताव स्वीकार कर लिया।",
+        "ar": "لقد قبلت عرض العمل الذي قدّمه.",
+        "ru": "Я принял его предложение о работе.",
+        "tr": "Onun iş teklifini kabul ettim."
       }
     },
     {
@@ -1803,6 +2595,7 @@
       },
       "exForm": "lu",
       "rank": 974,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1814,6 +2607,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai lu ce livre la semaine dernière.",
+        "en": "I read this book last week.",
+        "vi": "Tuần trước tôi đã đọc cuốn sách này.",
+        "es": "Leí este libro la semana pasada.",
+        "pt": "Li este livro na semana passada.",
+        "de": "Ich habe dieses Buch letzte Woche gelesen.",
+        "id": "Saya membaca buku ini minggu lalu.",
+        "th": "ฉันอ่านหนังสือเล่มนี้เมื่อสัปดาห์ที่แล้ว",
+        "zh": "我上周读了这本书。",
+        "ja": "私は先週この本を読みました。",
+        "ko": "나는 지난주에 이 책을 읽었다.",
+        "hi": "मैंने पिछले हफ़्ते यह किताब पढ़ी।",
+        "ar": "قرأت هذا الكتاب الأسبوع الماضي.",
+        "ru": "Я прочитал эту книгу на прошлой неделе.",
+        "tr": "Bu kitabı geçen hafta okudum."
       }
     },
     {
@@ -1842,6 +2652,7 @@
         "en": "It is cold, yet he didn't put on a coat."
       },
       "rank": 983,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1853,6 +2664,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il fait froid, pourtant il n'a pas mis de manteau.",
+        "en": "It is cold, yet he didn't put on a coat.",
+        "vi": "Trời lạnh, vậy mà anh ấy lại không mặc áo khoác.",
+        "es": "Hace frío, y sin embargo no se ha puesto abrigo.",
+        "pt": "Está frio, no entanto ele não vestiu casaco.",
+        "de": "Es ist kalt, trotzdem hat er keinen Mantel angezogen.",
+        "id": "Cuacanya dingin, namun dia tidak memakai mantel.",
+        "th": "อากาศหนาว แต่เขาก็ไม่ได้ใส่เสื้อโค้ท",
+        "zh": "天气很冷,然而他却没有穿外套。",
+        "ja": "寒いのに、彼はコートを着ていません。",
+        "ko": "날씨가 추운데도 그는 코트를 입지 않았다.",
+        "hi": "ठंड है, फिर भी उसने कोट नहीं पहना।",
+        "ar": "الجو بارد، ومع ذلك لم يرتدِ معطفًا.",
+        "ru": "Холодно, но он всё же не надел пальто.",
+        "tr": "Hava soğuk, yine de o mont giymedi."
       }
     },
     {
@@ -1882,6 +2710,7 @@
       },
       "exForm": "signifie",
       "rank": 1001,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1893,6 +2722,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Que signifie ce mot ?",
+        "en": "What does this word mean?",
+        "vi": "Từ này có nghĩa là gì?",
+        "es": "¿Qué significa esta palabra?",
+        "pt": "O que significa esta palavra?",
+        "de": "Was bedeutet dieses Wort?",
+        "id": "Apa arti kata ini?",
+        "th": "คำนี้หมายความว่าอะไร",
+        "zh": "这个词是什么意思?",
+        "ja": "この単語はどういう意味ですか?",
+        "ko": "이 단어는 무슨 뜻입니까?",
+        "hi": "इस शब्द का क्या मतलब है?",
+        "ar": "ماذا تعني هذه الكلمة؟",
+        "ru": "Что означает это слово?",
+        "tr": "Bu sözcük ne anlama geliyor?"
       }
     },
     {
@@ -1909,7 +2755,7 @@
         "id": "terbang",
         "th": "บิน",
         "zh": "飞",
-        "ja": "飞ぶ",
+        "ja": "飛ぶ",
         "ko": "날다",
         "hi": "उड़ना",
         "ar": "طَارَ",
@@ -1921,6 +2767,7 @@
         "en": "Birds like to fly high in the sky."
       },
       "rank": 1009,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1933,6 +2780,23 @@
           5
         ],
         "ipaAi": "vɔle"
+      },
+      "exTr": {
+        "fr": "Les oiseaux aiment voler haut dans le ciel.",
+        "en": "Birds like to fly high in the sky.",
+        "vi": "Loài chim thích bay cao trên bầu trời.",
+        "es": "A los pájaros les gusta volar alto en el cielo.",
+        "pt": "Os pássaros gostam de voar alto no céu.",
+        "de": "Vögel fliegen gern hoch am Himmel.",
+        "id": "Burung suka terbang tinggi di langit.",
+        "th": "นกชอบบินสูงบนท้องฟ้า",
+        "zh": "鸟儿喜欢在天空中高高飞翔。",
+        "ja": "鳥は空高く飛ぶのが好きです。",
+        "ko": "새들은 하늘 높이 나는 것을 좋아한다.",
+        "hi": "पक्षियों को आसमान में ऊँचा उड़ना पसंद है।",
+        "ar": "تحب الطيور أن تحلّق عاليًا في السماء.",
+        "ru": "Птицы любят летать высоко в небе.",
+        "tr": "Kuşlar gökyüzünde yükseklerde uçmayı sever."
       }
     },
     {
@@ -1963,6 +2827,7 @@
         "en": "It is a very important decision."
       },
       "rank": 1017,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1974,6 +2839,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "C'est une décision très importante.",
+        "en": "It is a very important decision.",
+        "vi": "Đây là một quyết định rất quan trọng.",
+        "es": "Es una decisión muy importante.",
+        "pt": "É uma decisão muito importante.",
+        "de": "Das ist eine sehr wichtige Entscheidung.",
+        "id": "Ini adalah keputusan yang sangat penting.",
+        "th": "นี่เป็นการตัดสินใจที่สำคัญมาก",
+        "zh": "这是一个非常重要的决定。",
+        "ja": "これはとても重要な決断です。",
+        "ko": "이것은 매우 중요한 결정이다.",
+        "hi": "यह बहुत महत्त्वपूर्ण निर्णय है।",
+        "ar": "إنه قرار مهم جدًا.",
+        "ru": "Это очень важное решение.",
+        "tr": "Bu çok önemli bir karar."
       }
     },
     {
@@ -2004,6 +2886,7 @@
         "en": "I forgot my key on the table."
       },
       "rank": 1025,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2015,6 +2898,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai oublié ma clé sur la table.",
+        "en": "I forgot my key on the table.",
+        "vi": "Tôi đã để quên chìa khóa trên bàn.",
+        "es": "Olvidé mi llave sobre la mesa.",
+        "pt": "Esqueci minha chave em cima da mesa.",
+        "de": "Ich habe meinen Schlüssel auf dem Tisch vergessen.",
+        "id": "Saya lupa kunci saya di atas meja.",
+        "th": "ฉันลืมกุญแจไว้บนโต๊ะ",
+        "zh": "我把钥匙忘在桌子上了。",
+        "ja": "私は鍵をテーブルの上に忘れました。",
+        "ko": "나는 열쇠를 탁자 위에 두고 왔다.",
+        "hi": "मैं अपनी चाबी मेज़ पर भूल गया।",
+        "ar": "نسيت مفتاحي على الطاولة.",
+        "ru": "Я забыл свой ключ на столе.",
+        "tr": "Anahtarımı masanın üstünde unuttum."
       }
     },
     {
@@ -2044,6 +2944,7 @@
       },
       "exForm": "retourne",
       "rank": 1076,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2056,6 +2957,23 @@
           5
         ],
         "ipaAi": "ʁətuʁn"
+      },
+      "exTr": {
+        "fr": "Elle retourne au bureau après le déjeuner.",
+        "en": "She goes back to the office after lunch.",
+        "vi": "Cô ấy quay lại văn phòng sau bữa trưa.",
+        "es": "Ella vuelve a la oficina después del almuerzo.",
+        "pt": "Ela volta para o escritório depois do almoço.",
+        "de": "Sie geht nach dem Mittagessen ins Büro zurück.",
+        "id": "Dia kembali ke kantor setelah makan siang.",
+        "th": "เธอกลับไปที่สำนักงานหลังมื้อกลางวัน",
+        "zh": "她午饭后回办公室。",
+        "ja": "彼女は昼食の後、オフィスに戻ります。",
+        "ko": "그녀는 점심 식사 후에 사무실로 돌아간다.",
+        "hi": "वह दोपहर के भोजन के बाद दफ़्तर लौट जाती है।",
+        "ar": "تعود إلى المكتب بعد الغداء.",
+        "ru": "Она возвращается в офис после обеда.",
+        "tr": "O, öğle yemeğinden sonra ofise geri dönüyor."
       }
     },
     {
@@ -2071,7 +2989,7 @@
         "de": "verliebt",
         "id": "jatuh cinta",
         "th": "ตกหลุมรัก",
-        "zh": "相爱的",
+        "zh": "恋爱中的",
         "ja": "恋している",
         "ko": "사랑에 빠진",
         "hi": "प्यार में",
@@ -2084,6 +3002,7 @@
         "en": "He is very much in love with her."
       },
       "rank": 1084,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2095,6 +3014,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il est très amoureux d'elle.",
+        "en": "He is very much in love with her.",
+        "vi": "Anh ấy đang yêu cô ấy say đắm.",
+        "es": "Está muy enamorado de ella.",
+        "pt": "Ele está muito apaixonado por ela.",
+        "de": "Er ist sehr in sie verliebt.",
+        "id": "Dia sangat jatuh cinta padanya.",
+        "th": "เขาตกหลุมรักเธออย่างหมดหัวใจ",
+        "zh": "他深深地爱上了她。",
+        "ja": "彼は彼女にぞっこん惚れ込んでいます。",
+        "ko": "그는 그녀를 몹시 사랑하고 있다.",
+        "hi": "वह उससे बहुत प्यार करता है।",
+        "ar": "إنه واقع في حبها جدًا.",
+        "ru": "Он очень сильно в неё влюблён.",
+        "tr": "O ona çok âşık."
       }
     },
     {
@@ -2125,6 +3061,7 @@
         "en": "The government announces a new law."
       },
       "rank": 1094,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2137,6 +3074,23 @@
           5
         ],
         "ipaAi": "guvɛʁnəmɑ̃"
+      },
+      "exTr": {
+        "fr": "Le gouvernement annonce une nouvelle loi.",
+        "en": "The government announces a new law.",
+        "vi": "Chính phủ thông báo một đạo luật mới.",
+        "es": "El gobierno anuncia una nueva ley.",
+        "pt": "O governo anuncia uma nova lei.",
+        "de": "Die Regierung kündigt ein neues Gesetz an.",
+        "id": "Pemerintah mengumumkan undang-undang baru.",
+        "th": "รัฐบาลประกาศกฎหมายฉบับใหม่",
+        "zh": "政府宣布了一项新法律。",
+        "ja": "政府は新しい法律を発表します。",
+        "ko": "정부가 새로운 법을 발표한다.",
+        "hi": "सरकार एक नए कानून की घोषणा करती है।",
+        "ar": "تعلن الحكومة عن قانون جديد.",
+        "ru": "Правительство объявляет о новом законе.",
+        "tr": "Hükûmet yeni bir yasa açıklıyor."
       }
     },
     {
@@ -2149,15 +3103,15 @@
         "es": "tirar",
         "pt": "jogar",
         "fr": "jeter",
-        "de": "werfen",
-        "id": "melempar",
+        "de": "wegwerfen",
+        "id": "membuang",
         "th": "ทิ้ง",
         "zh": "扔",
-        "ja": "投げる",
-        "ko": "던지다",
+        "ja": "捨てる",
+        "ko": "버리다",
         "hi": "फेंकना",
         "ar": "رمى",
-        "ru": "бросать",
+        "ru": "выбрасывать",
         "tr": "atmak"
       },
       "ex": {
@@ -2165,6 +3119,7 @@
         "en": "You need to throw away these old papers in the bin."
       },
       "rank": 1127,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2176,6 +3131,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il faut jeter ces vieux papiers à la poubelle.",
+        "en": "You need to throw away these old papers in the bin.",
+        "vi": "Cần vứt những giấy tờ cũ này vào thùng rác.",
+        "es": "Hay que tirar estos papeles viejos a la basura.",
+        "pt": "É preciso jogar esses papéis velhos no lixo.",
+        "de": "Man muss diese alten Papiere in den Mülleimer werfen.",
+        "id": "Kertas-kertas lama ini perlu dibuang ke tempat sampah.",
+        "th": "ต้องทิ้งกระดาษเก่าเหล่านี้ลงถังขยะ",
+        "zh": "必须把这些旧纸张扔进垃圾桶。",
+        "ja": "この古い書類はごみ箱に捨てなければなりません。",
+        "ko": "이 오래된 종이들은 쓰레기통에 버려야 한다.",
+        "hi": "इन पुराने काग़ज़ों को कूड़ेदान में फेंकना ज़रूरी है।",
+        "ar": "يجب رمي هذه الأوراق القديمة في سلة المهملات.",
+        "ru": "Нужно выбросить эти старые бумаги в мусорное ведро.",
+        "tr": "Bu eski kâğıtları çöp kutusuna atmak gerekiyor."
       }
     },
     {
@@ -2206,6 +3178,7 @@
         "en": "The operation went very well."
       },
       "rank": 1135,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2218,6 +3191,23 @@
           5
         ],
         "ipaAi": "ɔpeʁasjɔ̃"
+      },
+      "exTr": {
+        "fr": "L'opération s'est très bien passée.",
+        "en": "The operation went very well.",
+        "vi": "Ca phẫu thuật diễn ra rất tốt đẹp.",
+        "es": "La operación salió muy bien.",
+        "pt": "A operação correu muito bem.",
+        "de": "Die Operation ist sehr gut verlaufen.",
+        "id": "Operasinya berjalan dengan sangat baik.",
+        "th": "การผ่าตัดผ่านไปได้ด้วยดีมาก",
+        "zh": "手术非常顺利。",
+        "ja": "手術はとてもうまくいきました。",
+        "ko": "수술은 아주 잘 되었다.",
+        "hi": "ऑपरेशन बहुत अच्छी तरह से हो गया।",
+        "ar": "مرّت العملية بشكل جيد جدًا.",
+        "ru": "Операция прошла очень хорошо.",
+        "tr": "Ameliyat çok iyi geçti."
       }
     },
     {
@@ -2246,6 +3236,7 @@
         "en": "Can you check your email address?"
       },
       "rank": 1160,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2257,6 +3248,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Pouvez-vous vérifier votre adresse e-mail ?",
+        "en": "Can you check your email address?",
+        "vi": "Bạn có thể kiểm tra địa chỉ e-mail của mình không?",
+        "es": "¿Puede verificar su dirección de correo electrónico?",
+        "pt": "Você pode verificar o seu endereço de e-mail?",
+        "de": "Können Sie Ihre E-Mail-Adresse überprüfen?",
+        "id": "Bisakah Anda memeriksa alamat email Anda?",
+        "th": "คุณช่วยตรวจสอบที่อยู่อีเมลของคุณได้ไหม",
+        "zh": "您能核对一下您的电子邮件地址吗?",
+        "ja": "メールアドレスを確認していただけますか?",
+        "ko": "이메일 주소를 확인해 주시겠어요?",
+        "hi": "क्या आप अपना ई-मेल पता जाँच सकते हैं?",
+        "ar": "هل يمكنك التحقق من عنوان بريدك الإلكتروني؟",
+        "ru": "Не могли бы вы проверить свой адрес электронной почты?",
+        "tr": "E-posta adresinizi kontrol edebilir misiniz?"
       }
     },
     {
@@ -2285,6 +3293,7 @@
         "en": "The trip takes about thirty minutes."
       },
       "rank": 1168,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2296,6 +3305,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le trajet dure environ trente minutes.",
+        "en": "The trip takes about thirty minutes.",
+        "vi": "Quãng đường đi mất khoảng ba mươi phút.",
+        "es": "El trayecto dura aproximadamente treinta minutos.",
+        "pt": "O trajeto dura cerca de trinta minutos.",
+        "de": "Die Fahrt dauert ungefähr dreißig Minuten.",
+        "id": "Perjalanannya memakan waktu sekitar tiga puluh menit.",
+        "th": "การเดินทางใช้เวลาประมาณสามสิบนาที",
+        "zh": "路程大约需要三十分钟。",
+        "ja": "道のりは約30分かかります。",
+        "ko": "이동에는 약 30분이 걸린다.",
+        "hi": "यह सफ़र लगभग तीस मिनट का है।",
+        "ar": "تستغرق الرحلة حوالي ثلاثين دقيقة.",
+        "ru": "Дорога занимает около тридцати минут.",
+        "tr": "Yolculuk yaklaşık otuz dakika sürüyor."
       }
     },
     {
@@ -2324,6 +3350,7 @@
         "en": "It is better to avoid the city centre during rush hours."
       },
       "rank": 1193,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2335,6 +3362,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il vaut mieux éviter le centre-ville aux heures de pointe.",
+        "en": "It is better to avoid the city centre during rush hours.",
+        "vi": "Tốt hơn là nên tránh trung tâm thành phố vào giờ cao điểm.",
+        "es": "Es mejor evitar el centro de la ciudad en las horas punta.",
+        "pt": "É melhor evitar o centro da cidade nos horários de pico.",
+        "de": "Es ist besser, die Innenstadt zu den Stoßzeiten zu meiden.",
+        "id": "Sebaiknya hindari pusat kota pada jam sibuk.",
+        "th": "ควรหลีกเลี่ยงใจกลางเมืองในช่วงชั่วโมงเร่งด่วน",
+        "zh": "高峰时段最好避开市中心。",
+        "ja": "ラッシュアワーには市の中心部を避けたほうがいいです。",
+        "ko": "출퇴근 시간대에는 도심을 피하는 것이 좋다.",
+        "hi": "व्यस्त समय में शहर के केंद्र से बचना बेहतर है।",
+        "ar": "من الأفضل تجنّب وسط المدينة في ساعات الذروة.",
+        "ru": "В час пик лучше избегать центра города.",
+        "tr": "Yoğun saatlerde şehir merkezinden kaçınmak daha iyi."
       }
     },
     {
@@ -2363,6 +3407,7 @@
         "en": "It's the second time I've come here."
       },
       "rank": 1209,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2374,6 +3419,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "C'est la deuxième fois que je viens ici.",
+        "en": "It's the second time I've come here.",
+        "vi": "Đây là lần thứ hai tôi đến đây.",
+        "es": "Es la segunda vez que vengo aquí.",
+        "pt": "É a segunda vez que venho aqui.",
+        "de": "Das ist das zweite Mal, dass ich hierherkomme.",
+        "id": "Ini kedua kalinya saya datang ke sini.",
+        "th": "นี่เป็นครั้งที่สองที่ฉันมาที่นี่",
+        "zh": "这是我第二次来这里。",
+        "ja": "ここに来るのはこれで2回目です。",
+        "ko": "내가 여기에 오는 것은 이번이 두 번째이다.",
+        "hi": "मैं यहाँ दूसरी बार आया हूँ।",
+        "ar": "هذه ثاني مرة آتي فيها إلى هنا.",
+        "ru": "Я прихожу сюда во второй раз.",
+        "tr": "Buraya ikinci kez geliyorum."
       }
     },
     {
@@ -2402,6 +3464,7 @@
         "en": "The water bottle is empty."
       },
       "rank": 1235,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2413,6 +3476,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "La bouteille d'eau est vide.",
+        "en": "The water bottle is empty.",
+        "vi": "Chai nước đã hết sạch.",
+        "es": "La botella de agua está vacía.",
+        "pt": "A garrafa de água está vazia.",
+        "de": "Die Wasserflasche ist leer.",
+        "id": "Botol air itu kosong.",
+        "th": "ขวดน้ำว่างเปล่า",
+        "zh": "水瓶空了。",
+        "ja": "水のボトルは空です。",
+        "ko": "물병이 비어 있다.",
+        "hi": "पानी की बोतल ख़ाली है।",
+        "ar": "زجاجة الماء فارغة.",
+        "ru": "Бутылка с водой пуста.",
+        "tr": "Su şişesi boş."
       }
     },
     {
@@ -2443,6 +3523,7 @@
         "en": "What is the door code?"
       },
       "rank": 1243,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2454,6 +3535,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Quel est le code de la porte ?",
+        "en": "What is the door code?",
+        "vi": "Mã cửa là gì vậy?",
+        "es": "¿Cuál es el código de la puerta?",
+        "pt": "Qual é o código da porta?",
+        "de": "Wie lautet der Türcode?",
+        "id": "Apa kode pintunya?",
+        "th": "รหัสประตูคืออะไร",
+        "zh": "门的密码是多少?",
+        "ja": "ドアの暗証番号は何ですか?",
+        "ko": "문 비밀번호가 뭐예요?",
+        "hi": "दरवाज़े का कोड क्या है?",
+        "ar": "ما هو رمز الباب؟",
+        "ru": "Какой код от двери?",
+        "tr": "Kapının şifresi nedir?"
       }
     },
     {
@@ -2471,9 +3569,9 @@
         "de": "Verteidigung",
         "id": "pertahanan",
         "th": "การป้องกัน",
-        "zh": "防御 / 禁止",
-        "ja": "防衛 / 禁止",
-        "ko": "방어 / 금지",
+        "zh": "维护, 辩护",
+        "ja": "擁護, 弁護",
+        "ko": "옹호, 방어",
         "hi": "रक्षा",
         "ar": "دفاع",
         "ru": "защита",
@@ -2484,6 +3582,7 @@
         "en": "He comes to his friend's defense."
       },
       "rank": 1251,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2495,6 +3594,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il prend la défense de son ami.",
+        "en": "He comes to his friend's defense.",
+        "vi": "Anh ấy đứng ra bênh vực bạn mình.",
+        "es": "Él sale en defensa de su amigo.",
+        "pt": "Ele sai em defesa do seu amigo.",
+        "de": "Er verteidigt seinen Freund.",
+        "id": "Dia membela temannya.",
+        "th": "เขาออกมาปกป้องเพื่อนของเขา",
+        "zh": "他为朋友辩护。",
+        "ja": "彼は友人をかばいます。",
+        "ko": "그는 친구를 변호한다.",
+        "hi": "वह अपने दोस्त का बचाव करता है।",
+        "ar": "إنه يدافع عن صديقه.",
+        "ru": "Он вступается за своего друга.",
+        "tr": "Arkadaşını savunuyor."
       }
     },
     {
@@ -2511,10 +3627,10 @@
         "id": "suka / cinta",
         "th": "ชอบ / รัก",
         "zh": "喜欢 / 爱",
-        "ja": "好む / 爱する",
+        "ja": "好む / 愛する",
         "ko": "좋아하다 / 사랑하다",
         "hi": "पसंद करना / प्यार करना",
-        "ar": "يحب",
+        "ar": "أحبّ",
         "ru": "любить / нравиться",
         "tr": "sevmek"
       },
@@ -2524,6 +3640,7 @@
       },
       "exForm": "aimais",
       "rank": 1276,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2536,6 +3653,23 @@
           5
         ],
         "ipaAi": "ɛmɛ"
+      },
+      "exTr": {
+        "fr": "J'aimais beaucoup ce jeu quand j'étais petit.",
+        "en": "I really liked this game when I was little.",
+        "vi": "Hồi nhỏ tôi rất thích trò chơi này.",
+        "es": "Cuando era pequeño me gustaba mucho este juego.",
+        "pt": "Quando eu era pequeno, eu gostava muito deste jogo.",
+        "de": "Als ich klein war, mochte ich dieses Spiel sehr.",
+        "id": "Waktu kecil saya sangat menyukai permainan ini.",
+        "th": "ตอนเด็กฉันชอบเกมนี้มาก",
+        "zh": "我小时候很喜欢这个游戏。",
+        "ja": "私は小さい頃、このゲームがとても好きでした。",
+        "ko": "나는 어렸을 때 이 게임을 아주 좋아했다.",
+        "hi": "बचपन में मुझे यह खेल बहुत पसंद था।",
+        "ar": "كنت أحب هذه اللعبة كثيرًا عندما كنت صغيرًا.",
+        "ru": "В детстве мне очень нравилась эта игра.",
+        "tr": "Küçükken bu oyunu çok severdim."
       }
     },
     {
@@ -2566,6 +3700,7 @@
         "en": "Earth is a blue planet."
       },
       "rank": 1286,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2577,6 +3712,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "La Terre est une planète bleue.",
+        "en": "Earth is a blue planet.",
+        "vi": "Trái Đất là một hành tinh xanh.",
+        "es": "La Tierra es un planeta azul.",
+        "pt": "A Terra é um planeta azul.",
+        "de": "Die Erde ist ein blauer Planet.",
+        "id": "Bumi adalah planet biru.",
+        "th": "โลกเป็นดาวเคราะห์สีน้ำเงิน",
+        "zh": "地球是一颗蓝色的行星。",
+        "ja": "地球は青い惑星です。",
+        "ko": "지구는 푸른 행성이다.",
+        "hi": "पृथ्वी एक नीला ग्रह है।",
+        "ar": "الأرض كوكب أزرق.",
+        "ru": "Земля — голубая планета.",
+        "tr": "Dünya mavi bir gezegendir."
       }
     },
     {
@@ -2605,6 +3757,7 @@
         "en": "Do you like to dance?"
       },
       "rank": 1294,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2616,6 +3769,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Est-ce que vous aimez danser ?",
+        "en": "Do you like to dance?",
+        "vi": "Bạn có thích khiêu vũ không?",
+        "es": "¿Les gusta bailar?",
+        "pt": "Vocês gostam de dançar?",
+        "de": "Tanzen Sie gern?",
+        "id": "Apakah Anda suka menari?",
+        "th": "คุณชอบเต้นไหม",
+        "zh": "您喜欢跳舞吗?",
+        "ja": "あなたは踊るのが好きですか?",
+        "ko": "춤추는 것을 좋아하세요?",
+        "hi": "क्या आपको नाचना पसंद है?",
+        "ar": "هل تحب الرقص؟",
+        "ru": "Вы любите танцевать?",
+        "tr": "Dans etmeyi sever misiniz?"
       }
     },
     {
@@ -2645,6 +3815,7 @@
         "en": "He is a very honest man."
       },
       "rank": 1310,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2656,6 +3827,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "C'est un homme très honnête.",
+        "en": "He is a very honest man.",
+        "vi": "Ông ấy là một người đàn ông rất trung thực.",
+        "es": "Es un hombre muy honesto.",
+        "pt": "É um homem muito honesto.",
+        "de": "Er ist ein sehr ehrlicher Mann.",
+        "id": "Dia adalah pria yang sangat jujur.",
+        "th": "เขาเป็นผู้ชายที่ซื่อสัตย์มาก",
+        "zh": "他是一个非常诚实的人。",
+        "ja": "彼はとても正直な男性です。",
+        "ko": "그는 매우 정직한 남자이다.",
+        "hi": "वह बहुत ईमानदार आदमी है।",
+        "ar": "إنه رجل صادق جدًا.",
+        "ru": "Это очень честный человек.",
+        "tr": "O çok dürüst bir adam."
       }
     },
     {
@@ -2686,6 +3874,7 @@
         "en": "He gives a beautiful red rose."
       },
       "rank": 1327,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2698,6 +3887,23 @@
           5
         ],
         "ipaAi": "ʁoz"
+      },
+      "exTr": {
+        "fr": "Il offre une belle rose rouge.",
+        "en": "He gives a beautiful red rose.",
+        "vi": "Anh ấy tặng một bông hồng đỏ đẹp.",
+        "es": "Regala una hermosa rosa roja.",
+        "pt": "Ele oferece uma bela rosa vermelha.",
+        "de": "Er schenkt eine schöne rote Rose.",
+        "id": "Dia memberikan setangkai mawar merah yang indah.",
+        "th": "เขามอบกุหลาบสีแดงที่สวยงามให้",
+        "zh": "他送上一朵漂亮的红玫瑰。",
+        "ja": "彼は美しい赤いバラを贈ります。",
+        "ko": "그는 아름다운 빨간 장미를 선물한다.",
+        "hi": "वह एक सुंदर लाल गुलाब भेंट करता है।",
+        "ar": "إنه يقدّم وردة حمراء جميلة.",
+        "ru": "Он дарит красивую красную розу.",
+        "tr": "Güzel bir kırmızı gül hediye ediyor."
       }
     },
     {
@@ -2728,6 +3934,7 @@
         "en": "Reality is sometimes different from dreams."
       },
       "rank": 1335,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2739,6 +3946,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "La réalité est parfois différente des rêves.",
+        "en": "Reality is sometimes different from dreams.",
+        "vi": "Thực tế đôi khi khác với những giấc mơ.",
+        "es": "La realidad a veces es diferente de los sueños.",
+        "pt": "A realidade às vezes é diferente dos sonhos.",
+        "de": "Die Realität unterscheidet sich manchmal von den Träumen.",
+        "id": "Kenyataan terkadang berbeda dari mimpi.",
+        "th": "บางครั้งความเป็นจริงก็แตกต่างจากความฝัน",
+        "zh": "现实有时和梦想不同。",
+        "ja": "現実は時に夢とは違います。",
+        "ko": "현실은 때때로 꿈과 다르다.",
+        "hi": "हक़ीक़त कभी-कभी सपनों से अलग होती है।",
+        "ar": "الواقع يختلف أحيانًا عن الأحلام.",
+        "ru": "Реальность порой отличается от мечтаний.",
+        "tr": "Gerçeklik bazen hayallerden farklıdır."
       }
     },
     {
@@ -2768,6 +3992,7 @@
       },
       "exForm": "attendais",
       "rank": 1351,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2780,6 +4005,23 @@
           5
         ],
         "ipaAi": "atɑ̃dɛ"
+      },
+      "exTr": {
+        "fr": "Je vous attendais à la gare.",
+        "en": "I was waiting for you at the station.",
+        "vi": "Tôi đã đợi bạn ở nhà ga.",
+        "es": "Te esperaba en la estación.",
+        "pt": "Eu esperava você na estação.",
+        "de": "Ich habe am Bahnhof auf Sie gewartet.",
+        "id": "Saya menunggu Anda di stasiun.",
+        "th": "ฉันรอคุณอยู่ที่สถานีรถไฟ",
+        "zh": "我当时在车站等您。",
+        "ja": "私は駅であなたを待っていました。",
+        "ko": "나는 역에서 당신을 기다리고 있었어요.",
+        "hi": "मैं स्टेशन पर आपका इंतज़ार कर रहा था।",
+        "ar": "كنت أنتظرك في المحطة.",
+        "ru": "Я ждал вас на вокзале.",
+        "tr": "Sizi istasyonda bekliyordum."
       }
     },
     {
@@ -2810,6 +4052,7 @@
         "en": "This house is built of stone."
       },
       "rank": 1359,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2821,6 +4064,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Cette maison est construite en pierre.",
+        "en": "This house is built of stone.",
+        "vi": "Ngôi nhà này được xây bằng đá.",
+        "es": "Esta casa está construida de piedra.",
+        "pt": "Esta casa é construída de pedra.",
+        "de": "Dieses Haus ist aus Stein gebaut.",
+        "id": "Rumah ini dibangun dari batu.",
+        "th": "บ้านหลังนี้สร้างด้วยหิน",
+        "zh": "这座房子是用石头建造的。",
+        "ja": "この家は石で建てられています。",
+        "ko": "이 집은 돌로 지어졌다.",
+        "hi": "यह घर पत्थर का बना हुआ है।",
+        "ar": "هذا المنزل مبني من الحجر.",
+        "ru": "Этот дом построен из камня.",
+        "tr": "Bu ev taştan yapılmış."
       }
     },
     {
@@ -2852,6 +4112,7 @@
       },
       "exForm": "victimes",
       "rank": 1393,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2863,6 +4124,23 @@
           4,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Les victimes ont reçu de l'aide rapidement.",
+        "en": "The victims received help quickly.",
+        "vi": "Các nạn nhân đã nhanh chóng nhận được sự giúp đỡ.",
+        "es": "Las víctimas recibieron ayuda rápidamente.",
+        "pt": "As vítimas receberam ajuda rapidamente.",
+        "de": "Die Opfer haben schnell Hilfe erhalten.",
+        "id": "Para korban dengan cepat menerima bantuan.",
+        "th": "ผู้เสียหายได้รับความช่วยเหลืออย่างรวดเร็ว",
+        "zh": "受害者很快得到了救助。",
+        "ja": "被害者はすぐに助けを受けました。",
+        "ko": "피해자들은 신속하게 도움을 받았다.",
+        "hi": "पीड़ितों को जल्दी ही मदद मिल गई।",
+        "ar": "تلقّى الضحايا المساعدة بسرعة.",
+        "ru": "Пострадавшие быстро получили помощь.",
+        "tr": "Mağdurlar hızla yardım aldı."
       }
     },
     {
@@ -2891,6 +4169,7 @@
         "en": "He is going to marry his girlfriend in summer."
       },
       "rank": 1402,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2902,6 +4181,23 @@
           4,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il va épouser sa petite amie en été.",
+        "en": "He is going to marry his girlfriend in summer.",
+        "vi": "Anh ấy sẽ cưới bạn gái vào mùa hè.",
+        "es": "Él se va a casar con su novia en verano.",
+        "pt": "Ele vai se casar com a namorada no verão.",
+        "de": "Er wird im Sommer seine Freundin heiraten.",
+        "id": "Dia akan menikahi pacarnya pada musim panas.",
+        "th": "เขาจะแต่งงานกับแฟนสาวในฤดูร้อน",
+        "zh": "他打算在夏天和女朋友结婚。",
+        "ja": "彼は夏に恋人と結婚する予定です。",
+        "ko": "그는 여름에 여자친구와 결혼할 것이다.",
+        "hi": "वह गर्मियों में अपनी गर्लफ्रेंड से शादी करने वाला है।",
+        "ar": "سيتزوج من صديقته في الصيف.",
+        "ru": "Он собирается жениться на своей девушке летом.",
+        "tr": "O, yazın kız arkadaşıyla evlenecek."
       }
     },
     {
@@ -2930,6 +4226,7 @@
         "en": "He is a former student of our school."
       },
       "rank": 1410,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2941,6 +4238,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "C'est un ancien élève de notre école.",
+        "en": "He is a former student of our school.",
+        "vi": "Anh ấy là cựu học sinh của trường chúng tôi.",
+        "es": "Es un antiguo alumno de nuestra escuela.",
+        "pt": "Ele é um ex-aluno da nossa escola.",
+        "de": "Er ist ein ehemaliger Schüler unserer Schule.",
+        "id": "Dia adalah mantan siswa sekolah kami.",
+        "th": "เขาเป็นศิษย์เก่าของโรงเรียนเรา",
+        "zh": "他是我们学校的一名毕业生。",
+        "ja": "彼は私たちの学校の元生徒です。",
+        "ko": "그는 우리 학교의 졸업생이다.",
+        "hi": "वह हमारे स्कूल का पूर्व छात्र है।",
+        "ar": "إنه طالب سابق في مدرستنا.",
+        "ru": "Он бывший ученик нашей школы.",
+        "tr": "O, okulumuzun eski bir öğrencisi."
       }
     },
     {
@@ -2972,6 +4286,7 @@
       },
       "exForm": "jambes",
       "rank": 1426,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -2983,6 +4298,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai mal aux jambes après cette marche.",
+        "en": "My legs hurt after this walk.",
+        "vi": "Sau chuyến đi bộ này, chân tôi đau.",
+        "es": "Me duelen las piernas después de esta caminata.",
+        "pt": "Minhas pernas doem depois dessa caminhada.",
+        "de": "Nach diesem Spaziergang tun mir die Beine weh.",
+        "id": "Kaki saya sakit setelah berjalan ini.",
+        "th": "ขาของฉันเจ็บหลังจากเดินครั้งนี้",
+        "zh": "走完这段路后,我的腿很疼。",
+        "ja": "この散歩のあと、足が痛いです。",
+        "ko": "이 걷기 후에 다리가 아프다.",
+        "hi": "इस सैर के बाद मेरी टाँगों में दर्द है।",
+        "ar": "تؤلمني ساقاي بعد هذه المسيرة.",
+        "ru": "После этой прогулки у меня болят ноги.",
+        "tr": "Bu yürüyüşten sonra bacaklarım ağrıyor."
       }
     },
     {
@@ -3013,6 +4345,7 @@
         "en": "The knife is on the table."
       },
       "rank": 1445,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3024,6 +4357,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le couteau est sur la table.",
+        "en": "The knife is on the table.",
+        "vi": "Con dao ở trên bàn.",
+        "es": "El cuchillo está sobre la mesa.",
+        "pt": "A faca está em cima da mesa.",
+        "de": "Das Messer liegt auf dem Tisch.",
+        "id": "Pisau itu ada di atas meja.",
+        "th": "มีดอยู่บนโต๊ะ",
+        "zh": "刀在桌子上。",
+        "ja": "ナイフはテーブルの上にあります。",
+        "ko": "칼은 탁자 위에 있다.",
+        "hi": "चाकू मेज़ पर है।",
+        "ar": "السكين على الطاولة.",
+        "ru": "Нож лежит на столе.",
+        "tr": "Bıçak masanın üstünde."
       }
     },
     {
@@ -3055,6 +4405,7 @@
       },
       "exForm": "sentiments",
       "rank": 1454,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3066,6 +4417,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il exprime ses sentiments avec sincérité.",
+        "en": "He expresses his feelings with sincerity.",
+        "vi": "Anh ấy bày tỏ tình cảm của mình một cách chân thành.",
+        "es": "Expresa sus sentimientos con sinceridad.",
+        "pt": "Ele expressa seus sentimentos com sinceridade.",
+        "de": "Er drückt seine Gefühle aufrichtig aus.",
+        "id": "Dia mengungkapkan perasaannya dengan tulus.",
+        "th": "เขาแสดงความรู้สึกของตนอย่างจริงใจ",
+        "zh": "他真诚地表达自己的感情。",
+        "ja": "彼は誠実に自分の気持ちを表現します。",
+        "ko": "그는 진심을 담아 자신의 감정을 표현한다.",
+        "hi": "वह अपनी भावनाओं को सच्चाई से व्यक्त करता है।",
+        "ar": "إنه يعبّر عن مشاعره بصدق.",
+        "ru": "Он искренне выражает свои чувства.",
+        "tr": "Duygularını içtenlikle ifade ediyor."
       }
     },
     {
@@ -3094,6 +4462,7 @@
         "en": "It is an excellent meal."
       },
       "rank": 1464,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3105,6 +4474,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "C'est un excellent repas.",
+        "en": "It is an excellent meal.",
+        "vi": "Đây là một bữa ăn tuyệt vời.",
+        "es": "Es una comida excelente.",
+        "pt": "É uma refeição excelente.",
+        "de": "Das ist ein ausgezeichnetes Essen.",
+        "id": "Ini adalah hidangan yang luar biasa.",
+        "th": "นี่เป็นมื้ออาหารที่ยอดเยี่ยม",
+        "zh": "这是一顿非常棒的饭。",
+        "ja": "これは素晴らしい食事です。",
+        "ko": "이것은 훌륭한 식사이다.",
+        "hi": "यह एक बेहतरीन भोजन है।",
+        "ar": "إنها وجبة ممتازة.",
+        "ru": "Это отличная еда.",
+        "tr": "Bu mükemmel bir yemek."
       }
     },
     {
@@ -3135,6 +4521,7 @@
         "en": "I took my driving test yesterday."
       },
       "rank": 1473,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3146,6 +4533,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai passé mon permis de conduire hier.",
+        "en": "I took my driving test yesterday.",
+        "vi": "Hôm qua tôi đã thi lấy bằng lái xe.",
+        "es": "Ayer hice el examen de conducir.",
+        "pt": "Ontem eu fiz a prova da carteira de motorista.",
+        "de": "Gestern habe ich meine Führerscheinprüfung gemacht.",
+        "id": "Kemarin saya mengikuti ujian SIM.",
+        "th": "เมื่อวานฉันไปสอบใบขับขี่",
+        "zh": "我昨天考了驾照。",
+        "ja": "私は昨日、運転免許の試験を受けました。",
+        "ko": "나는 어제 운전면허 시험을 봤다.",
+        "hi": "मैंने कल अपना ड्राइविंग लाइसेंस का टेस्ट दिया।",
+        "ar": "أجريت اختبار رخصة القيادة أمس.",
+        "ru": "Вчера я сдавал экзамен на водительские права.",
+        "tr": "Dün ehliyet sınavına girdim."
       }
     },
     {
@@ -3176,6 +4580,7 @@
         "en": "The arrow hit the center of the target."
       },
       "rank": 1481,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3187,6 +4592,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "La flèche a touché le centre de la cible.",
+        "en": "The arrow hit the center of the target.",
+        "vi": "Mũi tên đã trúng giữa hồng tâm.",
+        "es": "La flecha dio en el centro de la diana.",
+        "pt": "A flecha acertou o centro do alvo.",
+        "de": "Der Pfeil hat die Mitte der Zielscheibe getroffen.",
+        "id": "Panah itu mengenai tengah sasaran.",
+        "th": "ลูกธนูถูกกลางเป้า",
+        "zh": "箭射中了靶心。",
+        "ja": "矢は的の中心に当たりました。",
+        "ko": "화살이 과녁의 중앙을 맞혔다.",
+        "hi": "तीर निशाने के बीचोंबीच लगा।",
+        "ar": "أصاب السهم مركز الهدف.",
+        "ru": "Стрела попала в центр мишени.",
+        "tr": "Ok hedefin tam ortasına isabet etti."
       }
     },
     {
@@ -3199,24 +4621,25 @@
         "vi": "dấu vết, đường mòn",
         "en": "trail, track",
         "es": "pista",
-        "pt": "pista",
+        "pt": "trilha",
         "fr": "piste",
         "de": "Spur",
-        "id": "Jalur",
+        "id": "jalur",
         "th": "ร่องรอย",
         "zh": "小路",
-        "ja": "コース",
-        "ko": "트랙",
+        "ja": "小道",
+        "ko": "오솔길",
         "hi": "पगडंडी",
         "ar": "مسار",
-        "ru": "дорожка",
-        "tr": "pist"
+        "ru": "тропа",
+        "tr": "patika, iz"
       },
       "ex": {
         "fr": "Nous suivons une piste dans la forêt.",
         "en": "We are following a trail in the forest."
       },
       "rank": 1497,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3228,6 +4651,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Nous suivons une piste dans la forêt.",
+        "en": "We are following a trail in the forest.",
+        "vi": "Chúng tôi đang lần theo một lối mòn trong rừng.",
+        "es": "Seguimos un sendero en el bosque.",
+        "pt": "Estamos seguindo uma trilha na floresta.",
+        "de": "Wir folgen einem Pfad im Wald.",
+        "id": "Kami mengikuti sebuah jalur setapak di hutan.",
+        "th": "เรากำลังเดินตามเส้นทางในป่า",
+        "zh": "我们沿着森林里的一条小径前行。",
+        "ja": "私たちは森の中の小道をたどっています。",
+        "ko": "우리는 숲속의 길을 따라가고 있다.",
+        "hi": "हम जंगल में एक पगडंडी का अनुसरण कर रहे हैं।",
+        "ar": "نحن نتبع مسارًا في الغابة.",
+        "ru": "Мы идём по тропе в лесу.",
+        "tr": "Ormanda bir patikayı takip ediyoruz."
       }
     },
     {
@@ -3240,7 +4680,7 @@
         "es": "mismo",
         "pt": "mesmo",
         "fr": "même",
-        "de": "gleiche",
+        "de": "gleich",
         "id": "sama",
         "th": "เหมือนกัน",
         "zh": "相同的",
@@ -3257,6 +4697,7 @@
       },
       "exForm": "mêmes",
       "rank": 1531,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3268,6 +4709,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Ils ont les mêmes idées.",
+        "en": "They have the same ideas.",
+        "vi": "Họ có cùng những ý tưởng.",
+        "es": "Tienen las mismas ideas.",
+        "pt": "Eles têm as mesmas ideias.",
+        "de": "Sie haben dieselben Ideen.",
+        "id": "Mereka memiliki ide-ide yang sama.",
+        "th": "พวกเขามีความคิดเหมือนกัน",
+        "zh": "他们的想法相同。",
+        "ja": "彼らは同じ考えを持っています。",
+        "ko": "그들은 같은 생각을 가지고 있다.",
+        "hi": "उनके विचार एक जैसे हैं।",
+        "ar": "لديهم الأفكار نفسها.",
+        "ru": "У них одинаковые идеи.",
+        "tr": "Aynı fikirlere sahipler."
       }
     },
     {
@@ -3296,6 +4754,7 @@
         "en": "The child starts to cry."
       },
       "rank": 1540,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3308,6 +4767,23 @@
           5
         ],
         "ipaAi": "plœʁe"
+      },
+      "exTr": {
+        "fr": "L'enfant commence à pleurer.",
+        "en": "The child starts to cry.",
+        "vi": "Đứa trẻ bắt đầu khóc.",
+        "es": "El niño empieza a llorar.",
+        "pt": "A criança começa a chorar.",
+        "de": "Das Kind fängt an zu weinen.",
+        "id": "Anak itu mulai menangis.",
+        "th": "เด็กเริ่มร้องไห้",
+        "zh": "孩子开始哭了。",
+        "ja": "子供が泣き始めます。",
+        "ko": "아이가 울기 시작한다.",
+        "hi": "बच्चा रोने लगता है।",
+        "ar": "يبدأ الطفل بالبكاء.",
+        "ru": "Ребёнок начинает плакать.",
+        "tr": "Çocuk ağlamaya başlıyor."
       }
     },
     {
@@ -3336,6 +4812,7 @@
         "en": "You must never lie to your friends."
       },
       "rank": 1572,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3347,6 +4824,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il ne faut jamais mentir à ses amis.",
+        "en": "You must never lie to your friends.",
+        "vi": "Không bao giờ được nói dối bạn bè.",
+        "es": "Nunca hay que mentir a los amigos.",
+        "pt": "Nunca se deve mentir para os amigos.",
+        "de": "Man darf seine Freunde niemals belügen.",
+        "id": "Jangan pernah berbohong kepada teman-temanmu.",
+        "th": "ไม่ควรโกหกเพื่อนเลยเด็ดขาด",
+        "zh": "永远不能对朋友撒谎。",
+        "ja": "友達に嘘をついてはいけません。",
+        "ko": "친구에게 절대 거짓말을 해서는 안 된다.",
+        "hi": "अपने दोस्तों से कभी झूठ नहीं बोलना चाहिए।",
+        "ar": "يجب ألا نكذب على أصدقائنا أبدًا.",
+        "ru": "Никогда нельзя лгать своим друзьям.",
+        "tr": "Arkadaşlarına asla yalan söylememelisin."
       }
     },
     {
@@ -3359,7 +4853,7 @@
         "vi": "ý định",
         "en": "intention",
         "es": "intención",
-        "pt": "intencão",
+        "pt": "intenção",
         "fr": "intention",
         "de": "Absicht",
         "id": "niat",
@@ -3377,6 +4871,7 @@
         "en": "I intend to travel this summer."
       },
       "rank": 1598,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3388,6 +4883,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai l'intention de voyager cet été.",
+        "en": "I intend to travel this summer.",
+        "vi": "Tôi có ý định đi du lịch vào mùa hè này.",
+        "es": "Tengo la intención de viajar este verano.",
+        "pt": "Tenho a intenção de viajar neste verão.",
+        "de": "Ich habe vor, diesen Sommer zu reisen.",
+        "id": "Saya berniat bepergian musim panas ini.",
+        "th": "ฉันตั้งใจจะไปเที่ยวในฤดูร้อนนี้",
+        "zh": "我打算今年夏天去旅行。",
+        "ja": "私はこの夏、旅行するつもりです。",
+        "ko": "나는 이번 여름에 여행할 생각이다.",
+        "hi": "मेरा इस गर्मी में यात्रा करने का इरादा है।",
+        "ar": "أنوي السفر هذا الصيف.",
+        "ru": "Я намерен путешествовать этим летом.",
+        "tr": "Bu yaz seyahat etmeyi düşünüyorum."
       }
     },
     {
@@ -3418,6 +4930,7 @@
         "en": "Wait for my signal before leaving."
       },
       "rank": 1608,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3430,6 +4943,23 @@
           5
         ],
         "ipaAi": "siɲal"
+      },
+      "exTr": {
+        "fr": "Attendez mon signal avant de partir.",
+        "en": "Wait for my signal before leaving.",
+        "vi": "Hãy đợi tín hiệu của tôi rồi hãy đi.",
+        "es": "Espere mi señal antes de irse.",
+        "pt": "Espere meu sinal antes de ir embora.",
+        "de": "Warten Sie auf mein Signal, bevor Sie gehen.",
+        "id": "Tunggu isyarat dari saya sebelum pergi.",
+        "th": "รอสัญญาณของฉันก่อนที่จะออกไป",
+        "zh": "请等我的信号再离开。",
+        "ja": "出発する前に私の合図を待ってください。",
+        "ko": "떠나기 전에 내 신호를 기다리세요.",
+        "hi": "जाने से पहले मेरे संकेत का इंतज़ार कीजिए।",
+        "ar": "انتظر إشارتي قبل أن ترحل.",
+        "ru": "Дождитесь моего сигнала, прежде чем уходить.",
+        "tr": "Gitmeden önce işaretimi bekleyin."
       }
     },
     {
@@ -3460,6 +4990,7 @@
         "en": "He is wearing a black suit for work."
       },
       "rank": 1625,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3471,6 +5002,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il porte un costume noir pour le travail.",
+        "en": "He is wearing a black suit for work.",
+        "vi": "Anh ấy mặc một bộ vest đen đi làm.",
+        "es": "Lleva un traje negro para el trabajo.",
+        "pt": "Ele usa um terno preto para o trabalho.",
+        "de": "Er trägt für die Arbeit einen schwarzen Anzug.",
+        "id": "Dia mengenakan jas hitam untuk bekerja.",
+        "th": "เขาสวมสูทสีดำไปทำงาน",
+        "zh": "他穿着一套黑色西装去上班。",
+        "ja": "彼は仕事に黒いスーツを着ています。",
+        "ko": "그는 일할 때 검은색 정장을 입는다.",
+        "hi": "वह काम के लिए काला सूट पहनता है।",
+        "ar": "يرتدي بدلة سوداء للعمل.",
+        "ru": "Он носит чёрный костюм на работу.",
+        "tr": "İşe siyah bir takım elbise giyiyor."
       }
     },
     {
@@ -3480,7 +5028,7 @@
       "plural": "agents",
       "ipa": "aʒɑ̃",
       "gl": {
-        "vi": "đại lý, nhân viên",
+        "vi": "nhân viên",
         "en": "agent",
         "es": "agente",
         "pt": "agente",
@@ -3488,11 +5036,11 @@
         "de": "Agent",
         "id": "agen",
         "th": "ตัวแทน",
-        "zh": "代理",
-        "ja": "代理人",
+        "zh": "工作人员",
+        "ja": "職員",
         "ko": "에이전트",
         "hi": "एजेंट",
-        "ar": "عميل",
+        "ar": "موظف",
         "ru": "агент",
         "tr": "temsilci"
       },
@@ -3502,6 +5050,7 @@
       },
       "exForm": "agents",
       "rank": 1683,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3513,6 +5062,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Les agents travaillent dans ce bureau.",
+        "en": "The agents work in this office.",
+        "vi": "Các nhân viên làm việc trong văn phòng này.",
+        "es": "Los agentes trabajan en esta oficina.",
+        "pt": "Os agentes trabalham neste escritório.",
+        "de": "Die Agenten arbeiten in diesem Büro.",
+        "id": "Para agen bekerja di kantor ini.",
+        "th": "เจ้าหน้าที่ทำงานในสำนักงานแห่งนี้",
+        "zh": "这些工作人员在这间办公室工作。",
+        "ja": "職員たちはこのオフィスで働いています。",
+        "ko": "직원들은 이 사무실에서 일합니다.",
+        "hi": "एजेंट इस कार्यालय में काम करते हैं।",
+        "ar": "يعمل الوكلاء في هذا المكتب.",
+        "ru": "Агенты работают в этом офисе.",
+        "tr": "Görevliler bu ofiste çalışıyor."
       }
     },
     {
@@ -3543,6 +5109,7 @@
         "en": "This danger is a threat to the village."
       },
       "rank": 1691,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3554,6 +5121,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Ce danger est une menace pour le village.",
+        "en": "This danger is a threat to the village.",
+        "vi": "Mối nguy hiểm này là một mối đe dọa đối với ngôi làng.",
+        "es": "Este peligro es una amenaza para el pueblo.",
+        "pt": "Este perigo é uma ameaça para a vila.",
+        "de": "Diese Gefahr ist eine Bedrohung für das Dorf.",
+        "id": "Bahaya ini merupakan ancaman bagi desa.",
+        "th": "อันตรายนี้เป็นภัยคุกคามต่อหมู่บ้าน",
+        "zh": "这种危险对村庄是一种威胁。",
+        "ja": "この危険は村にとって脅威です。",
+        "ko": "이 위험은 마을에 위협이 됩니다.",
+        "hi": "यह खतरा गाँव के लिए एक धमकी है।",
+        "ar": "هذا الخطر تهديد للقرية.",
+        "ru": "Эта опасность — угроза для деревни.",
+        "tr": "Bu tehlike köy için bir tehdittir."
       }
     },
     {
@@ -3582,6 +5166,7 @@
         "en": "This dog is not mean."
       },
       "rank": 1700,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3593,6 +5178,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Ce chien n'est pas méchant.",
+        "en": "This dog is not mean.",
+        "vi": "Con chó này không dữ đâu.",
+        "es": "Este perro no es malo.",
+        "pt": "Este cachorro não é mau.",
+        "de": "Dieser Hund ist nicht bösartig.",
+        "id": "Anjing ini tidak galak.",
+        "th": "สุนัขตัวนี้ไม่ดุ",
+        "zh": "这条狗不凶。",
+        "ja": "この犬は意地悪ではありません。",
+        "ko": "이 개는 사납지 않아요.",
+        "hi": "यह कुत्ता खतरनाक नहीं है।",
+        "ar": "هذا الكلب ليس شرسًا.",
+        "ru": "Эта собака не злая.",
+        "tr": "Bu köpek kötü değil."
       }
     },
     {
@@ -3622,6 +5224,7 @@
       },
       "exForm": "voulons",
       "rank": 1717,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3634,6 +5237,23 @@
           5
         ],
         "ipaAi": "vulɔ̃"
+      },
+      "exTr": {
+        "fr": "Nous voulons une grande maison.",
+        "en": "We want a big house.",
+        "vi": "Chúng tôi muốn một ngôi nhà lớn.",
+        "es": "Queremos una casa grande.",
+        "pt": "Nós queremos uma casa grande.",
+        "de": "Wir wollen ein großes Haus.",
+        "id": "Kami menginginkan rumah yang besar.",
+        "th": "พวกเราต้องการบ้านหลังใหญ่",
+        "zh": "我们想要一栋大房子。",
+        "ja": "私たちは大きな家が欲しいです。",
+        "ko": "우리는 큰 집을 원해요.",
+        "hi": "हम एक बड़ा घर चाहते हैं।",
+        "ar": "نريد منزلًا كبيرًا.",
+        "ru": "Мы хотим большой дом.",
+        "tr": "Biz büyük bir ev istiyoruz."
       }
     },
     {
@@ -3662,6 +5282,7 @@
         "en": "The shop is closed on Sundays."
       },
       "rank": 1734,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3673,6 +5294,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le magasin est fermé le dimanche.",
+        "en": "The shop is closed on Sundays.",
+        "vi": "Cửa hàng đóng cửa vào Chủ nhật.",
+        "es": "La tienda está cerrada los domingos.",
+        "pt": "A loja fica fechada aos domingos.",
+        "de": "Das Geschäft ist sonntags geschlossen.",
+        "id": "Toko itu tutup pada hari Minggu.",
+        "th": "ร้านปิดทุกวันอาทิตย์",
+        "zh": "这家商店星期日不营业。",
+        "ja": "その店は日曜日は閉まっています。",
+        "ko": "그 가게는 일요일에 문을 닫아요.",
+        "hi": "दुकान रविवार को बंद रहती है।",
+        "ar": "المتجر مغلق أيام الأحد.",
+        "ru": "Магазин закрыт по воскресеньям.",
+        "tr": "Dükkân pazar günleri kapalıdır."
       }
     },
     {
@@ -3702,6 +5340,7 @@
       },
       "exForm": "caché",
       "rank": 1744,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3713,6 +5352,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le chat s'est caché sous le lit.",
+        "en": "The cat hid under the bed.",
+        "vi": "Con mèo đã trốn dưới gầm giường.",
+        "es": "El gato se escondió debajo de la cama.",
+        "pt": "O gato se escondeu debaixo da cama.",
+        "de": "Die Katze hat sich unter dem Bett versteckt.",
+        "id": "Kucing itu bersembunyi di bawah tempat tidur.",
+        "th": "แมวซ่อนตัวอยู่ใต้เตียง",
+        "zh": "猫躲到了床底下。",
+        "ja": "猫はベッドの下に隠れました。",
+        "ko": "고양이가 침대 밑에 숨었어요.",
+        "hi": "बिल्ली बिस्तर के नीचे छिप गई।",
+        "ar": "اختبأت القطة تحت السرير.",
+        "ru": "Кошка спряталась под кроватью.",
+        "tr": "Kedi yatağın altına saklandı."
       }
     },
     {
@@ -3743,6 +5399,7 @@
         "en": "The minister is speaking on television."
       },
       "rank": 1753,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3754,6 +5411,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le ministre parle à la télévision.",
+        "en": "The minister is speaking on television.",
+        "vi": "Bộ trưởng đang phát biểu trên truyền hình.",
+        "es": "El ministro habla en la televisión.",
+        "pt": "O ministro fala na televisão.",
+        "de": "Der Minister spricht im Fernsehen.",
+        "id": "Menteri itu berbicara di televisi.",
+        "th": "รัฐมนตรีกำลังพูดทางโทรทัศน์",
+        "zh": "部长正在电视上讲话。",
+        "ja": "大臣はテレビで話しています。",
+        "ko": "장관이 텔레비전에서 말하고 있어요.",
+        "hi": "मंत्री टेलीविज़न पर बोल रहे हैं।",
+        "ar": "يتحدث الوزير على التلفزيون.",
+        "ru": "Министр выступает по телевидению.",
+        "tr": "Bakan televizyonda konuşuyor."
       }
     },
     {
@@ -3784,6 +5458,7 @@
         "en": "I read an interesting article."
       },
       "rank": 1778,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3795,6 +5470,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai lu un article intéressant.",
+        "en": "I read an interesting article.",
+        "vi": "Tôi đã đọc một bài báo thú vị.",
+        "es": "Leí un artículo interesante.",
+        "pt": "Eu li um artigo interessante.",
+        "de": "Ich habe einen interessanten Artikel gelesen.",
+        "id": "Saya membaca artikel yang menarik.",
+        "th": "ฉันอ่านบทความที่น่าสนใจ",
+        "zh": "我读了一篇有趣的文章。",
+        "ja": "私は面白い記事を読みました。",
+        "ko": "나는 흥미로운 기사를 읽었어요.",
+        "hi": "मैंने एक दिलचस्प लेख पढ़ा।",
+        "ar": "قرأتُ مقالًا مثيرًا للاهتمام.",
+        "ru": "Я прочитал интересную статью.",
+        "tr": "İlginç bir makale okudum."
       }
     },
     {
@@ -3825,6 +5517,7 @@
         "en": "The children are playing in the garden."
       },
       "rank": 1812,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3836,6 +5529,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Les enfants jouent dans le jardin.",
+        "en": "The children are playing in the garden.",
+        "vi": "Bọn trẻ đang chơi trong vườn.",
+        "es": "Los niños juegan en el jardín.",
+        "pt": "As crianças brincam no jardim.",
+        "de": "Die Kinder spielen im Garten.",
+        "id": "Anak-anak bermain di kebun.",
+        "th": "เด็ก ๆ กำลังเล่นอยู่ในสวน",
+        "zh": "孩子们在花园里玩耍。",
+        "ja": "子どもたちは庭で遊んでいます。",
+        "ko": "아이들이 정원에서 놀고 있어요.",
+        "hi": "बच्चे बगीचे में खेल रहे हैं।",
+        "ar": "يلعب الأطفال في الحديقة.",
+        "ru": "Дети играют в саду.",
+        "tr": "Çocuklar bahçede oynuyor."
       }
     },
     {
@@ -3867,6 +5577,7 @@
       },
       "exForm": "traces",
       "rank": 1866,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3878,6 +5589,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il y a des traces de pas dans la neige.",
+        "en": "There are footprints in the snow.",
+        "vi": "Có dấu chân trên tuyết.",
+        "es": "Hay huellas de pasos en la nieve.",
+        "pt": "Há pegadas na neve.",
+        "de": "Im Schnee sind Fußspuren.",
+        "id": "Ada jejak kaki di salju.",
+        "th": "มีรอยเท้าอยู่บนหิมะ",
+        "zh": "雪地上有脚印。",
+        "ja": "雪の上に足跡があります。",
+        "ko": "눈 위에 발자국이 있어요.",
+        "hi": "बर्फ़ में पैरों के निशान हैं।",
+        "ar": "توجد آثار أقدام على الثلج.",
+        "ru": "На снегу есть следы.",
+        "tr": "Karda ayak izleri var."
       }
     },
     {
@@ -3896,7 +5624,7 @@
         "id": "gedung",
         "th": "อาคาร",
         "zh": "建筑物",
-        "ja": " me 建物",
+        "ja": "建物",
         "ko": "건물",
         "hi": "इमारत",
         "ar": "مبنى",
@@ -3908,6 +5636,7 @@
         "en": "This building is very old."
       },
       "rank": 1890,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3920,6 +5649,23 @@
           5
         ],
         "spot": true
+      },
+      "exTr": {
+        "fr": "Ce bâtiment est très ancien.",
+        "en": "This building is very old.",
+        "vi": "Tòa nhà này rất cổ.",
+        "es": "Este edificio es muy antiguo.",
+        "pt": "Este prédio é muito antigo.",
+        "de": "Dieses Gebäude ist sehr alt.",
+        "id": "Gedung ini sangat tua.",
+        "th": "อาคารนี้เก่าแก่มาก",
+        "zh": "这座建筑非常古老。",
+        "ja": "この建物はとても古いです。",
+        "ko": "이 건물은 매우 오래되었어요.",
+        "hi": "यह इमारत बहुत पुरानी है।",
+        "ar": "هذا المبنى قديم جدًا.",
+        "ru": "Это здание очень старое.",
+        "tr": "Bu bina çok eski."
       }
     },
     {
@@ -3950,6 +5696,7 @@
       },
       "exForm": "habite",
       "rank": 1899,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -3961,6 +5708,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'habite à Paris depuis trois ans.",
+        "en": "I have been living in Paris for three years.",
+        "vi": "Tôi sống ở Paris đã ba năm.",
+        "es": "Vivo en París desde hace tres años.",
+        "pt": "Moro em Paris há três anos.",
+        "de": "Ich wohne seit drei Jahren in Paris.",
+        "id": "Saya sudah tinggal di Paris selama tiga tahun.",
+        "th": "ฉันอาศัยอยู่ในปารีสมาสามปีแล้ว",
+        "zh": "我在巴黎住了三年了。",
+        "ja": "私は三年前からパリに住んでいます。",
+        "ko": "저는 파리에 산 지 3년 됐어요.",
+        "hi": "मैं तीन साल से पेरिस में रह रहा हूँ।",
+        "ar": "أسكن في باريس منذ ثلاث سنوات.",
+        "ru": "Я живу в Париже уже три года.",
+        "tr": "Üç yıldır Paris'te yaşıyorum."
       }
     },
     {
@@ -3991,6 +5755,7 @@
         "en": "This island is a real paradise."
       },
       "rank": 1907,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4002,13 +5767,30 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Cette île est un vrai paradis.",
+        "en": "This island is a real paradise.",
+        "vi": "Hòn đảo này đúng là một thiên đường.",
+        "es": "Esta isla es un verdadero paraíso.",
+        "pt": "Esta ilha é um verdadeiro paraíso.",
+        "de": "Diese Insel ist ein wahres Paradies.",
+        "id": "Pulau ini benar-benar surga.",
+        "th": "เกาะนี้เป็นสวรรค์อย่างแท้จริง",
+        "zh": "这座岛简直是人间天堂。",
+        "ja": "この島はまさに楽園です。",
+        "ko": "이 섬은 정말 낙원이에요.",
+        "hi": "यह द्वीप सचमुच स्वर्ग है।",
+        "ar": "هذه الجزيرة جنة حقيقية.",
+        "ru": "Этот остров — настоящий рай.",
+        "tr": "Bu ada gerçek bir cennet."
       }
     },
     {
       "word": "conscience",
       "pos": "n",
       "gender": "f",
-      "plural": "consciences",
+      "unc": true,
       "ipa": "kɔ̃sjɑ̃s",
       "gl": {
         "vi": "ý thức, lương tâm",
@@ -4032,6 +5814,7 @@
         "en": "She became aware of her mistake."
       },
       "rank": 1915,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4043,6 +5826,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Elle a pris conscience de son erreur.",
+        "en": "She became aware of her mistake.",
+        "vi": "Cô ấy đã nhận ra lỗi của mình.",
+        "es": "Ella tomó conciencia de su error.",
+        "pt": "Ela tomou consciência do seu erro.",
+        "de": "Sie ist sich ihres Fehlers bewusst geworden.",
+        "id": "Dia menyadari kesalahannya.",
+        "th": "เธอตระหนักถึงความผิดพลาดของตน",
+        "zh": "她意识到了自己的错误。",
+        "ja": "彼女は自分の過ちに気づきました。",
+        "ko": "그녀는 자신의 잘못을 깨달았어요.",
+        "hi": "उसे अपनी गलती का एहसास हो गया।",
+        "ar": "أدركت خطأها.",
+        "ru": "Она осознала свою ошибку.",
+        "tr": "Hatasının farkına vardı."
       }
     },
     {
@@ -4064,13 +5864,14 @@
         "hi": "संपर्क करना, जोड़ना",
         "ar": "اتصل, أرفق",
         "ru": "связываться, прилагать",
-        "tr": "ulasmak, eklemek"
+        "tr": "ulaşmak, eklemek"
       },
       "ex": {
         "fr": "Vous pouvez me joindre par téléphone.",
         "en": "You can reach me by phone."
       },
       "rank": 1940,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4082,6 +5883,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Vous pouvez me joindre par téléphone.",
+        "en": "You can reach me by phone.",
+        "vi": "Bạn có thể liên lạc với tôi qua điện thoại.",
+        "es": "Puede contactarme por teléfono.",
+        "pt": "Você pode me contatar por telefone.",
+        "de": "Sie können mich telefonisch erreichen.",
+        "id": "Anda dapat menghubungi saya lewat telepon.",
+        "th": "คุณสามารถติดต่อฉันทางโทรศัพท์ได้",
+        "zh": "您可以打电话联系我。",
+        "ja": "お電話で私に連絡できます。",
+        "ko": "전화로 저에게 연락하실 수 있어요.",
+        "hi": "आप फ़ोन पर मुझसे संपर्क कर सकते हैं।",
+        "ar": "يمكنك الاتصال بي عبر الهاتف.",
+        "ru": "Вы можете связаться со мной по телефону.",
+        "tr": "Bana telefonla ulaşabilirsiniz."
       }
     },
     {
@@ -4113,6 +5931,7 @@
       },
       "exForm": "invités",
       "rank": 1948,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4125,6 +5944,23 @@
           5
         ],
         "spot": true
+      },
+      "exTr": {
+        "fr": "Les invités arrivent ce soir.",
+        "en": "The guests are arriving tonight.",
+        "vi": "Các vị khách sẽ đến tối nay.",
+        "es": "Los invitados llegan esta noche.",
+        "pt": "Os convidados chegam esta noite.",
+        "de": "Die Gäste kommen heute Abend an.",
+        "id": "Para tamu tiba malam ini.",
+        "th": "แขกจะมาถึงคืนนี้",
+        "zh": "客人们今晚到。",
+        "ja": "招待客は今夜到着します。",
+        "ko": "손님들이 오늘 저녁에 도착해요.",
+        "hi": "मेहमान आज शाम को आ रहे हैं।",
+        "ar": "يصل الضيوف هذا المساء.",
+        "ru": "Гости приезжают сегодня вечером.",
+        "tr": "Misafirler bu akşam geliyor."
       }
     },
     {
@@ -4155,6 +5991,7 @@
         "en": "I take a shower every morning."
       },
       "rank": 1965,
+      "cefr": "B1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -4167,36 +6004,54 @@
           5
         ],
         "spot": true
+      },
+      "exTr": {
+        "fr": "Je prends une douche chaque matin.",
+        "en": "I take a shower every morning.",
+        "vi": "Sáng nào tôi cũng tắm vòi sen.",
+        "es": "Me ducho todas las mañanas.",
+        "pt": "Eu tomo banho todas as manhãs.",
+        "de": "Ich dusche jeden Morgen.",
+        "id": "Saya mandi setiap pagi.",
+        "th": "ฉันอาบน้ำทุกเช้า",
+        "zh": "我每天早上都洗澡。",
+        "ja": "私は毎朝シャワーを浴びます。",
+        "ko": "저는 매일 아침 샤워를 해요.",
+        "hi": "मैं हर सुबह नहाता हूँ।",
+        "ar": "آخذ دشًّا كل صباح.",
+        "ru": "Я принимаю душ каждое утро.",
+        "tr": "Her sabah duş alırım."
       }
     },
     {
       "word": "semblant",
       "pos": "n",
       "gender": "m",
-      "plural": "semblants",
+      "unc": true,
       "ipa": "sɑ̃blɑ̃",
       "gl": {
         "vi": "sự giả vờ (faire semblant)",
         "en": "pretence (faire semblant)",
-        "es": "apariencia",
-        "pt": "aparência",
+        "es": "fingimiento (faire semblant)",
+        "pt": "fingimento (faire semblant)",
         "fr": "semblant",
-        "de": "Erscheinung",
-        "id": "penampilan",
-        "th": "ลักษณะ",
-        "zh": "外表",
-        "ja": "外観",
-        "ko": "외관",
-        "hi": "दिखावट",
-        "ar": "مظهر",
-        "ru": "внешность",
-        "tr": "görünüm"
+        "de": "Vortäuschung (faire semblant)",
+        "id": "pura-pura (faire semblant)",
+        "th": "การแสร้งทำ (faire semblant)",
+        "zh": "假装 (faire semblant)",
+        "ja": "ふり (faire semblant)",
+        "ko": "척 (faire semblant)",
+        "hi": "ढोंग (faire semblant)",
+        "ar": "تظاهر (faire semblant)",
+        "ru": "притворство (faire semblant)",
+        "tr": "numara (faire semblant)"
       },
       "ex": {
         "fr": "Il fait semblant de dormir.",
         "en": "He is pretending to sleep."
       },
       "rank": 1989,
+      "cefr": "B1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -4208,6 +6063,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il fait semblant de dormir.",
+        "en": "He is pretending to sleep.",
+        "vi": "Anh ấy giả vờ ngủ.",
+        "es": "Él finge dormir.",
+        "pt": "Ele finge dormir.",
+        "de": "Er tut so, als ob er schliefe.",
+        "id": "Dia pura-pura tidur.",
+        "th": "เขาแกล้งทำเป็นหลับ",
+        "zh": "他假装在睡觉。",
+        "ja": "彼は寝たふりをしています。",
+        "ko": "그는 자는 척해요.",
+        "hi": "वह सोने का नाटक कर रहा है।",
+        "ar": "إنه يتظاهر بالنوم.",
+        "ru": "Он притворяется спящим.",
+        "tr": "Uyuyormuş gibi yapıyor."
       }
     },
     {
@@ -4238,6 +6110,7 @@
         "en": "This act is illegal."
       },
       "rank": 1997,
+      "cefr": "B1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -4249,6 +6122,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Cet acte est illégal.",
+        "en": "This act is illegal.",
+        "vi": "Hành động này là bất hợp pháp.",
+        "es": "Este acto es ilegal.",
+        "pt": "Este ato é ilegal.",
+        "de": "Diese Handlung ist illegal.",
+        "id": "Tindakan ini ilegal.",
+        "th": "การกระทำนี้ผิดกฎหมาย",
+        "zh": "这一行为是违法的。",
+        "ja": "この行為は違法です。",
+        "ko": "이 행위는 불법이에요.",
+        "hi": "यह कृत्य अवैध है।",
+        "ar": "هذا الفعل غير قانوني.",
+        "ru": "Этот поступок незаконен.",
+        "tr": "Bu eylem yasa dışıdır."
       }
     },
     {
@@ -4279,6 +6169,7 @@
         "en": "The detective investigates the theft."
       },
       "rank": 2005,
+      "cefr": "B1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -4291,6 +6182,23 @@
           5
         ],
         "ipaAi": "detɛktif"
+      },
+      "exTr": {
+        "fr": "Le détective enquête sur le vol.",
+        "en": "The detective investigates the theft.",
+        "vi": "Thám tử đang điều tra vụ trộm.",
+        "es": "El detective investiga el robo.",
+        "pt": "O detetive investiga o roubo.",
+        "de": "Der Detektiv ermittelt im Diebstahl.",
+        "id": "Detektif itu menyelidiki kasus pencurian.",
+        "th": "นักสืบกำลังสืบสวนคดีโจรกรรม",
+        "zh": "侦探正在调查这起盗窃案。",
+        "ja": "探偵は窃盗事件を捜査しています。",
+        "ko": "탐정이 절도 사건을 조사하고 있어요.",
+        "hi": "जासूस चोरी की जाँच कर रहा है।",
+        "ar": "يحقق المحقق في السرقة.",
+        "ru": "Детектив расследует кражу.",
+        "tr": "Dedektif hırsızlığı araştırıyor."
       }
     },
     {
@@ -4310,7 +6218,7 @@
         "ja": "達する",
         "ko": "도달하다",
         "hi": "पहुंचना",
-        "ar": "يصل إلى",
+        "ar": "وصل إلى",
         "ru": "достигать",
         "tr": "ulaşmak"
       },
@@ -4319,6 +6227,7 @@
         "en": "I want to reach my goals."
       },
       "rank": 2029,
+      "cefr": "B1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -4330,6 +6239,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Je veux atteindre mes objectifs.",
+        "en": "I want to reach my goals.",
+        "vi": "Tôi muốn đạt được mục tiêu của mình.",
+        "es": "Quiero alcanzar mis objetivos.",
+        "pt": "Eu quero alcançar meus objetivos.",
+        "de": "Ich möchte meine Ziele erreichen.",
+        "id": "Saya ingin mencapai tujuan saya.",
+        "th": "ฉันอยากบรรลุเป้าหมายของฉัน",
+        "zh": "我想实现我的目标。",
+        "ja": "私は自分の目標を達成したいです。",
+        "ko": "저는 제 목표를 이루고 싶어요.",
+        "hi": "मैं अपने लक्ष्यों तक पहुँचना चाहता हूँ।",
+        "ar": "أريد أن أحقق أهدافي.",
+        "ru": "Я хочу достичь своих целей.",
+        "tr": "Hedeflerime ulaşmak istiyorum."
       }
     },
     {
@@ -4360,6 +6286,7 @@
         "en": "The lesson starts at eight o'clock."
       },
       "rank": 2037,
+      "cefr": "B1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -4371,6 +6298,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "La leçon commence à huit heures.",
+        "en": "The lesson starts at eight o'clock.",
+        "vi": "Buổi học bắt đầu lúc tám giờ.",
+        "es": "La lección empieza a las ocho.",
+        "pt": "A aula começa às oito horas.",
+        "de": "Der Unterricht beginnt um acht Uhr.",
+        "id": "Pelajaran dimulai pukul delapan.",
+        "th": "บทเรียนเริ่มตอนแปดโมง",
+        "zh": "课从八点开始。",
+        "ja": "授業は八時に始まります。",
+        "ko": "수업은 여덟 시에 시작해요.",
+        "hi": "पाठ आठ बजे शुरू होता है।",
+        "ar": "يبدأ الدرس في الساعة الثامنة.",
+        "ru": "Урок начинается в восемь часов.",
+        "tr": "Ders saat sekizde başlıyor."
       }
     },
     {
@@ -4383,7 +6327,7 @@
         "vi": "nhẫn",
         "en": "ring",
         "es": "anillo",
-        "pt": "anél",
+        "pt": "anel",
         "fr": "bague",
         "de": "Ring",
         "id": "cincin",
@@ -4401,6 +6345,7 @@
         "en": "She is wearing a beautiful gold ring."
       },
       "rank": 2069,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4412,6 +6357,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Elle porte une belle bague en or.",
+        "en": "She is wearing a beautiful gold ring.",
+        "vi": "Cô ấy đeo một chiếc nhẫn vàng rất đẹp.",
+        "es": "Lleva un bonito anillo de oro.",
+        "pt": "Ela usa um lindo anel de ouro.",
+        "de": "Sie trägt einen schönen Goldring.",
+        "id": "Dia memakai cincin emas yang indah.",
+        "th": "เธอสวมแหวนทองคำสวย ๆ",
+        "zh": "她戴着一枚漂亮的金戒指。",
+        "ja": "彼女は美しい金の指輪をはめています。",
+        "ko": "그녀는 예쁜 금반지를 끼고 있어요.",
+        "hi": "वह सोने की एक सुंदर अंगूठी पहने हुए है।",
+        "ar": "ترتدي خاتمًا ذهبيًا جميلًا.",
+        "ru": "На ней красивое золотое кольцо.",
+        "tr": "Güzel bir altın yüzük takıyor."
       }
     },
     {
@@ -4443,6 +6405,7 @@
       },
       "exForm": "genoux",
       "rank": 2078,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4454,6 +6417,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il a mal aux genoux après la course.",
+        "en": "His knees hurt after the run.",
+        "vi": "Sau khi chạy xong, anh ấy bị đau đầu gối.",
+        "es": "Le duelen las rodillas después de la carrera.",
+        "pt": "Os joelhos dele doem depois da corrida.",
+        "de": "Nach dem Lauf tun ihm die Knie weh.",
+        "id": "Lututnya sakit setelah berlari.",
+        "th": "หลังวิ่งเสร็จ เขาปวดเข่า",
+        "zh": "跑步之后他的膝盖很疼。",
+        "ja": "走ったあと、彼は膝が痛いです。",
+        "ko": "달리기를 하고 나서 그는 무릎이 아파요.",
+        "hi": "दौड़ के बाद उसके घुटनों में दर्द है।",
+        "ar": "تؤلمه ركبتاه بعد الجري.",
+        "ru": "После бега у него болят колени.",
+        "tr": "Koşudan sonra dizleri ağrıyor."
       }
     },
     {
@@ -4484,6 +6464,7 @@
         "en": "Do you play sports on weekends?"
       },
       "rank": 2094,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4496,13 +6477,30 @@
           5
         ],
         "spot": true
+      },
+      "exTr": {
+        "fr": "Faites-vous du sport le week-end ?",
+        "en": "Do you play sports on weekends?",
+        "vi": "Cuối tuần bạn có chơi thể thao không?",
+        "es": "¿Hacen deporte los fines de semana?",
+        "pt": "Vocês praticam esportes nos fins de semana?",
+        "de": "Treiben Sie am Wochenende Sport?",
+        "id": "Apakah Anda berolahraga pada akhir pekan?",
+        "th": "คุณเล่นกีฬาในวันหยุดสุดสัปดาห์ไหม",
+        "zh": "你们周末做运动吗？",
+        "ja": "週末にスポーツをしますか？",
+        "ko": "주말에 운동하세요?",
+        "hi": "क्या आप सप्ताहांत में खेलकूद करते हैं?",
+        "ar": "هل تمارسون الرياضة في عطلة نهاية الأسبوع؟",
+        "ru": "Вы занимаетесь спортом по выходным?",
+        "tr": "Hafta sonları spor yapıyor musunuz?"
       }
     },
     {
       "word": "sommeil",
       "pos": "n",
       "gender": "m",
-      "plural": "sommeils",
+      "unc": true,
       "ipa": "sɔmɛj",
       "gl": {
         "vi": "giấc ngủ",
@@ -4526,6 +6524,7 @@
         "en": "I have a very heavy sleep."
       },
       "rank": 2152,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4537,13 +6536,30 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'ai un sommeil très lourd.",
+        "en": "I have a very heavy sleep.",
+        "vi": "Tôi ngủ rất say.",
+        "es": "Tengo el sueño muy profundo.",
+        "pt": "Eu tenho o sono muito pesado.",
+        "de": "Ich habe einen sehr tiefen Schlaf.",
+        "id": "Tidur saya sangat nyenyak.",
+        "th": "ฉันหลับลึกมาก",
+        "zh": "我睡得很沉。",
+        "ja": "私は眠りがとても深いです。",
+        "ko": "저는 잠을 아주 깊이 자요.",
+        "hi": "मेरी नींद बहुत गहरी है।",
+        "ar": "نومي ثقيل جدًا.",
+        "ru": "У меня очень крепкий сон.",
+        "tr": "Uykum çok ağırdır."
       }
     },
     {
       "word": "repos",
       "pos": "n",
       "gender": "m",
-      "plural": "repos",
+      "unc": true,
       "ipa": "ʁəpo",
       "gl": {
         "vi": "sự nghỉ ngơi",
@@ -4567,6 +6583,7 @@
         "en": "The doctor advised him to rest."
       },
       "rank": 2160,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4579,6 +6596,23 @@
           5
         ],
         "spot": true
+      },
+      "exTr": {
+        "fr": "Le médecin lui a conseillé du repos.",
+        "en": "The doctor advised him to rest.",
+        "vi": "Bác sĩ khuyên anh ấy nên nghỉ ngơi.",
+        "es": "El médico le aconsejó reposo.",
+        "pt": "O médico aconselhou repouso a ele.",
+        "de": "Der Arzt hat ihm Ruhe empfohlen.",
+        "id": "Dokter menyarankan dia untuk beristirahat.",
+        "th": "หมอแนะนำให้เขาพักผ่อน",
+        "zh": "医生建议他好好休息。",
+        "ja": "医者は彼に休養を勧めました。",
+        "ko": "의사는 그에게 휴식을 권했어요.",
+        "hi": "डॉक्टर ने उसे आराम करने की सलाह दी।",
+        "ar": "نصحه الطبيب بالراحة.",
+        "ru": "Врач посоветовал ему отдых.",
+        "tr": "Doktor ona dinlenmesini tavsiye etti."
       }
     },
     {
@@ -4610,6 +6644,7 @@
       },
       "exForm": "dieux",
       "rank": 2176,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4621,6 +6656,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Les dieux grecs vivaient sur le mont Olympe.",
+        "en": "The Greek gods lived on Mount Olympus.",
+        "vi": "Các vị thần Hy Lạp sống trên đỉnh Olympus.",
+        "es": "Los dioses griegos vivían en el monte Olimpo.",
+        "pt": "Os deuses gregos viviam no monte Olimpo.",
+        "de": "Die griechischen Götter lebten auf dem Berg Olymp.",
+        "id": "Para dewa Yunani tinggal di Gunung Olimpus.",
+        "th": "เทพเจ้ากรีกอาศัยอยู่บนเขาโอลิมปัส",
+        "zh": "希腊众神住在奥林匹斯山上。",
+        "ja": "ギリシャの神々はオリンポス山に住んでいました。",
+        "ko": "그리스 신들은 올림포스산에 살았어요.",
+        "hi": "यूनानी देवता ओलंपस पर्वत पर रहते थे।",
+        "ar": "كانت الآلهة اليونانية تعيش على جبل الأولمب.",
+        "ru": "Греческие боги жили на горе Олимп.",
+        "tr": "Yunan tanrıları Olimpos Dağı'nda yaşıyordu."
       }
     },
     {
@@ -4650,6 +6702,7 @@
       },
       "exForm": "différentes",
       "rank": 2184,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4661,6 +6714,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Nous avons plusieurs idées différentes.",
+        "en": "We have several different ideas.",
+        "vi": "Chúng tôi có nhiều ý tưởng khác nhau.",
+        "es": "Tenemos varias ideas diferentes.",
+        "pt": "Nós temos várias ideias diferentes.",
+        "de": "Wir haben mehrere verschiedene Ideen.",
+        "id": "Kami punya beberapa gagasan yang berbeda.",
+        "th": "พวกเรามีหลายแนวคิดที่แตกต่างกัน",
+        "zh": "我们有几种不同的想法。",
+        "ja": "私たちにはいくつかの異なる考えがあります。",
+        "ko": "우리에게는 여러 가지 다른 생각이 있어요.",
+        "hi": "हमारे पास कई अलग-अलग विचार हैं।",
+        "ar": "لدينا عدة أفكار مختلفة.",
+        "ru": "У нас есть несколько разных идей.",
+        "tr": "Birkaç farklı fikrimiz var."
       }
     },
     {
@@ -4691,6 +6761,7 @@
         "en": "The police officer is holding his pistol."
       },
       "rank": 2209,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4703,6 +6774,23 @@
           5
         ],
         "ipaAi": "pistɔlɛ"
+      },
+      "exTr": {
+        "fr": "Le policier tient son pistolet.",
+        "en": "The police officer is holding his pistol.",
+        "vi": "Viên cảnh sát đang cầm khẩu súng lục.",
+        "es": "El policía sostiene su pistola.",
+        "pt": "O policial segura sua pistola.",
+        "de": "Der Polizist hält seine Pistole.",
+        "id": "Polisi itu memegang pistolnya.",
+        "th": "ตำรวจกำลังถือปืนพกของเขา",
+        "zh": "警察手里拿着手枪。",
+        "ja": "警官は拳銃を持っています。",
+        "ko": "경찰관이 권총을 들고 있어요.",
+        "hi": "पुलिसकर्मी अपनी पिस्तौल पकड़े हुए है।",
+        "ar": "يمسك الشرطي مسدسه.",
+        "ru": "Полицейский держит свой пистолет.",
+        "tr": "Polis tabancasını tutuyor."
       }
     },
     {
@@ -4734,6 +6822,7 @@
       },
       "exForm": "réponses",
       "rank": 2217,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4745,6 +6834,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "J'attends vos réponses avec impatience.",
+        "en": "I am eagerly waiting for your answers.",
+        "vi": "Tôi háo hức chờ câu trả lời của các bạn.",
+        "es": "Espero sus respuestas con impaciencia.",
+        "pt": "Aguardo as suas respostas com impaciência.",
+        "de": "Ich warte ungeduldig auf Ihre Antworten.",
+        "id": "Saya menunggu jawaban Anda dengan tidak sabar.",
+        "th": "ฉันรอคำตอบของพวกคุณอย่างใจจดใจจ่อ",
+        "zh": "我迫不及待地等着你们的回答。",
+        "ja": "皆さんの返事を心待ちにしています。",
+        "ko": "저는 여러분의 답변을 간절히 기다리고 있어요.",
+        "hi": "मैं आपके उत्तरों की बेसब्री से प्रतीक्षा कर रहा हूँ।",
+        "ar": "أنتظر إجاباتكم بفارغ الصبر.",
+        "ru": "Я с нетерпением жду ваших ответов.",
+        "tr": "Cevaplarınızı sabırsızlıkla bekliyorum."
       }
     },
     {
@@ -4774,6 +6880,7 @@
       },
       "exForm": "normale",
       "rank": 2233,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4785,6 +6892,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "C'est une situation normale.",
+        "en": "It is a normal situation.",
+        "vi": "Đó là một tình huống bình thường.",
+        "es": "Es una situación normal.",
+        "pt": "É uma situação normal.",
+        "de": "Das ist eine normale Situation.",
+        "id": "Itu situasi yang normal.",
+        "th": "นี่เป็นสถานการณ์ปกติ",
+        "zh": "这是一种正常的情况。",
+        "ja": "それは普通の状況です。",
+        "ko": "그건 정상적인 상황이에요.",
+        "hi": "यह एक सामान्य स्थिति है।",
+        "ar": "إنه وضع طبيعي.",
+        "ru": "Это нормальная ситуация.",
+        "tr": "Bu normal bir durum."
       }
     },
     {
@@ -4813,6 +6937,7 @@
         "en": "He does regular physical exercise."
       },
       "rank": 2267,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4824,6 +6949,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Il fait de l'exercice physique régulier.",
+        "en": "He does regular physical exercise.",
+        "vi": "Anh ấy tập thể dục thường xuyên.",
+        "es": "Hace ejercicio físico con regularidad.",
+        "pt": "Ele faz exercício físico regularmente.",
+        "de": "Er treibt regelmäßig körperliche Übungen.",
+        "id": "Dia rutin berolahraga fisik.",
+        "th": "เขาออกกำลังกายเป็นประจำ",
+        "zh": "他经常锻炼身体。",
+        "ja": "彼は定期的に運動をしています。",
+        "ko": "그는 규칙적으로 운동을 해요.",
+        "hi": "वह नियमित रूप से शारीरिक व्यायाम करता है।",
+        "ar": "يمارس التمارين البدنية بانتظام.",
+        "ru": "Он регулярно занимается физическими упражнениями.",
+        "tr": "Düzenli olarak fiziksel egzersiz yapıyor."
       }
     },
     {
@@ -4854,6 +6996,7 @@
         "en": "Do you have permission to go out tonight?"
       },
       "rank": 2275,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4865,6 +7008,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "As-tu la permission de sortir ce soir ?",
+        "en": "Do you have permission to go out tonight?",
+        "vi": "Con có được phép ra ngoài tối nay không?",
+        "es": "¿Tienes permiso para salir esta noche?",
+        "pt": "Você tem permissão para sair hoje à noite?",
+        "de": "Hast du die Erlaubnis, heute Abend auszugehen?",
+        "id": "Apakah kamu punya izin untuk keluar malam ini?",
+        "th": "เธอได้รับอนุญาตให้ออกไปข้างนอกคืนนี้ไหม",
+        "zh": "你今晚有出门的许可吗？",
+        "ja": "今夜、外出する許可はもらっているの？",
+        "ko": "오늘 밤에 외출해도 된다는 허락을 받았니?",
+        "hi": "क्या तुम्हें आज रात बाहर जाने की अनुमति है?",
+        "ar": "هل لديك إذن بالخروج هذا المساء؟",
+        "ru": "У тебя есть разрешение выйти сегодня вечером?",
+        "tr": "Bu akşam dışarı çıkmak için iznin var mı?"
       }
     },
     {
@@ -4893,6 +7053,7 @@
         "en": "Be careful not to break this glass."
       },
       "rank": 2283,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4904,6 +7065,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Faites attention à ne pas casser ce verre.",
+        "en": "Be careful not to break this glass.",
+        "vi": "Hãy cẩn thận đừng làm vỡ chiếc ly này.",
+        "es": "Tengan cuidado de no romper este vaso.",
+        "pt": "Tenham cuidado para não quebrar este copo.",
+        "de": "Passen Sie auf, dass Sie dieses Glas nicht zerbrechen.",
+        "id": "Hati-hati jangan sampai memecahkan gelas ini.",
+        "th": "โปรดระวังอย่าทำแก้วใบนี้แตก",
+        "zh": "请小心，别打碎这个杯子。",
+        "ja": "このグラスを割らないように気をつけてください。",
+        "ko": "이 유리잔을 깨뜨리지 않도록 조심하세요.",
+        "hi": "ध्यान रखिए कि यह गिलास न टूटे।",
+        "ar": "احذروا أن تكسروا هذا الكأس.",
+        "ru": "Будьте осторожны, не разбейте этот стакан.",
+        "tr": "Bu bardağı kırmamaya dikkat edin."
       }
     },
     {
@@ -4923,7 +7101,7 @@
         "ja": "思い出す",
         "ko": "기억하다",
         "hi": "याद करना",
-        "ar": "يتذكر",
+        "ar": "تذكر",
         "ru": "помнить",
         "tr": "hatırlamak"
       },
@@ -4933,6 +7111,7 @@
       },
       "exForm": "souvenez",
       "rank": 2299,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4946,6 +7125,23 @@
         ],
         "spot": true,
         "ipaFix": true
+      },
+      "exTr": {
+        "fr": "Vous vous souvenez de cette histoire ?",
+        "en": "Do you remember this story?",
+        "vi": "Bạn có nhớ câu chuyện này không?",
+        "es": "¿Se acuerdan de esta historia?",
+        "pt": "Vocês se lembram desta história?",
+        "de": "Erinnern Sie sich an diese Geschichte?",
+        "id": "Apakah Anda ingat cerita ini?",
+        "th": "คุณจำเรื่องนี้ได้ไหม",
+        "zh": "你们还记得这个故事吗？",
+        "ja": "あなたはこの話を覚えていますか？",
+        "ko": "이 이야기를 기억하세요?",
+        "hi": "क्या आपको यह कहानी याद है?",
+        "ar": "هل تتذكرون هذه القصة؟",
+        "ru": "Вы помните эту историю?",
+        "tr": "Bu hikâyeyi hatırlıyor musunuz?"
       }
     },
     {
@@ -4974,6 +7170,7 @@
         "en": "The cat is sleeping underneath the bed."
       },
       "rank": 2307,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -4985,6 +7182,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le chat dort en dessous du lit.",
+        "en": "The cat is sleeping underneath the bed.",
+        "vi": "Con mèo ngủ ở bên dưới giường.",
+        "es": "El gato duerme debajo de la cama.",
+        "pt": "O gato dorme embaixo da cama.",
+        "de": "Die Katze schläft unter dem Bett.",
+        "id": "Kucing itu tidur di bawah tempat tidur.",
+        "th": "แมวนอนหลับอยู่ข้างใต้เตียง",
+        "zh": "猫睡在床下面。",
+        "ja": "猫はベッドの下で寝ています。",
+        "ko": "고양이가 침대 아래에서 자고 있어요.",
+        "hi": "बिल्ली बिस्तर के नीचे सो रही है।",
+        "ar": "تنام القطة تحت السرير.",
+        "ru": "Кошка спит под кроватью.",
+        "tr": "Kedi yatağın altında uyuyor."
       }
     },
     {
@@ -5013,6 +7227,7 @@
         "en": "This rule applies to whoever enters here."
       },
       "rank": 2323,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -5024,6 +7239,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Cette règle s'applique à quiconque entre ici.",
+        "en": "This rule applies to whoever enters here.",
+        "vi": "Quy tắc này áp dụng cho bất cứ ai vào đây.",
+        "es": "Esta regla se aplica a cualquiera que entre aquí.",
+        "pt": "Esta regra se aplica a quem quer que entre aqui.",
+        "de": "Diese Regel gilt für jeden, der hier eintritt.",
+        "id": "Aturan ini berlaku bagi siapa pun yang masuk ke sini.",
+        "th": "กฎนี้ใช้กับใครก็ตามที่เข้ามาที่นี่",
+        "zh": "这条规定适用于任何进入这里的人。",
+        "ja": "このルールはここに入る人なら誰にでも適用されます。",
+        "ko": "이 규칙은 이곳에 들어오는 누구에게나 적용돼요.",
+        "hi": "यह नियम यहाँ प्रवेश करने वाले किसी भी व्यक्ति पर लागू होता है।",
+        "ar": "تنطبق هذه القاعدة على كل من يدخل هنا.",
+        "ru": "Это правило действует для любого, кто сюда входит.",
+        "tr": "Bu kural buraya giren herkes için geçerlidir."
       }
     },
     {
@@ -5054,6 +7286,7 @@
         "en": "My right ear hurts."
       },
       "rank": 2333,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -5066,6 +7299,23 @@
           5
         ],
         "ipaAi": "ɔʁɛj"
+      },
+      "exTr": {
+        "fr": "J'ai mal à l'oreille droite.",
+        "en": "My right ear hurts.",
+        "vi": "Tôi bị đau tai phải.",
+        "es": "Me duele el oído derecho.",
+        "pt": "Estou com dor no ouvido direito.",
+        "de": "Mein rechtes Ohr tut weh.",
+        "id": "Telinga kanan saya sakit.",
+        "th": "หูขวาของฉันเจ็บ",
+        "zh": "我的右耳很疼。",
+        "ja": "右耳が痛いです。",
+        "ko": "오른쪽 귀가 아파요.",
+        "hi": "मेरे दाएँ कान में दर्द है।",
+        "ar": "أشعر بألم في أذني اليمنى.",
+        "ru": "У меня болит правое ухо.",
+        "tr": "Sağ kulağım ağrıyor."
       }
     },
     {
@@ -5096,6 +7346,7 @@
         "en": "The ship's cannon is very old."
       },
       "rank": 2350,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -5107,6 +7358,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "fr": "Le canon du bateau est très ancien.",
+        "en": "The ship's cannon is very old.",
+        "vi": "Khẩu đại bác của con tàu rất cổ.",
+        "es": "El cañón del barco es muy antiguo.",
+        "pt": "O canhão do navio é muito antigo.",
+        "de": "Die Kanone des Schiffes ist sehr alt.",
+        "id": "Meriam kapal itu sangat tua.",
+        "th": "ปืนใหญ่ของเรือลำนี้เก่าแก่มาก",
+        "zh": "这艘船的大炮非常古老。",
+        "ja": "その船の大砲はとても古いです。",
+        "ko": "그 배의 대포는 매우 오래되었어요.",
+        "hi": "जहाज़ की तोप बहुत पुरानी है।",
+        "ar": "مدفع السفينة قديم جدًا.",
+        "ru": "Пушка корабля очень старая.",
+        "tr": "Geminin topu çok eskidir."
       }
     },
     {
@@ -5135,6 +7403,7 @@
         "en": "The police are investigating this criminal act."
       },
       "rank": 2358,
+      "cefr": "B1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -5147,6 +7416,23 @@
           5
         ],
         "spot": true
+      },
+      "exTr": {
+        "fr": "La police enquête sur cet acte criminel.",
+        "en": "The police are investigating this criminal act.",
+        "vi": "Cảnh sát đang điều tra hành vi phạm tội này.",
+        "es": "La policía investiga este acto criminal.",
+        "pt": "A polícia investiga este ato criminoso.",
+        "de": "Die Polizei ermittelt wegen dieser Straftat.",
+        "id": "Polisi sedang menyelidiki tindakan kriminal ini.",
+        "th": "ตำรวจกำลังสืบสวนการกระทำที่เป็นอาชญากรรมนี้",
+        "zh": "警方正在调查这起犯罪行为。",
+        "ja": "警察はこの犯罪行為を捜査しています。",
+        "ko": "경찰이 이 범죄 행위를 수사하고 있어요.",
+        "hi": "पुलिस इस आपराधिक कृत्य की जाँच कर रही है।",
+        "ar": "تحقق الشرطة في هذا الفعل الإجرامي.",
+        "ru": "Полиция расследует это преступное деяние.",
+        "tr": "Polis bu suç teşkil eden eylemi soruşturuyor."
       }
     }
   ]

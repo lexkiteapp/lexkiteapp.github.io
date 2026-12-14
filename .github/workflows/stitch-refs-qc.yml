@@ -59,6 +59,8 @@ jobs:
         timeout-minutes: 12
       - uses: ./.github/actions/apt
         with: { packages: imagemagick fonts-noto-core fonts-noto-cjk fonts-noto-color-emoji }
+      - name: Tải ảnh Stitch v2 từ kho ngoài (infra/offrepo.lock.json) – lỗi/lệch sha256 = đỏ
+        run: node scripts/media/offrepo.mjs pull stitch-v2-png
       - name: Vẽ + chấm từng mẫu (sáng/tối)
         run: node scripts/test/stitch-refs-qc.mjs brand/stitch/v2 out/stitch-refs-qc
       - if: always()

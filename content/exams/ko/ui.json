@@ -11,7 +11,9 @@
   "wl": "Write {a}–{b} characters",
   "wc": "Characters: {n}",
   "ans": "Show sample answer",
-  "pr": "Exam-style structure"
+  "pr": "Exam-style structure",
+  "dk": "Reading passages (읽기)",
+  "dkq": "Read the passage and choose the best answer"
  },
  "vi": {
   "ti": "Luyện theo định dạng TOPIK",
@@ -25,7 +27,9 @@
   "wl": "Viết {a}–{b} ký tự",
   "wc": "Số ký tự: {n}",
   "ans": "Xem bài mẫu",
-  "pr": "Cấu trúc theo dạng đề"
+  "pr": "Cấu trúc theo dạng đề",
+  "dk": "Đọc hiểu đoạn văn (읽기)",
+  "dkq": "Đọc đoạn văn và chọn đáp án đúng nhất"
  },
  "es": {
   "ti": "Práctica con formato TOPIK",
@@ -39,7 +43,9 @@
   "wl": "Escribe entre {a} y {b} caracteres",
   "wc": "Caracteres: {n}",
   "ans": "Ver respuesta modelo",
-  "pr": "Estructura tipo examen"
+  "pr": "Estructura tipo examen",
+  "dk": "Lectura de textos (읽기)",
+  "dkq": "Lee el texto y elige la mejor respuesta"
  },
  "pt": {
   "ti": "Prática no formato TOPIK",
@@ -53,7 +59,9 @@
   "wl": "Escreva de {a} a {b} caracteres",
   "wc": "Caracteres: {n}",
   "ans": "Ver resposta modelo",
-  "pr": "Estrutura no estilo da prova"
+  "pr": "Estrutura no estilo da prova",
+  "dk": "Leitura de textos (읽기)",
+  "dkq": "Leia o texto e escolha a melhor resposta"
  },
  "fr": {
   "ti": "Entraînement au format TOPIK",
@@ -67,7 +75,9 @@
   "wl": "Écrivez de {a} à {b} caractères",
   "wc": "Caractères : {n}",
   "ans": "Voir le corrigé type",
-  "pr": "Structure type examen"
+  "pr": "Structure type examen",
+  "dk": "Compréhension de textes (읽기)",
+  "dkq": "Lisez le texte et choisissez la meilleure réponse"
  },
  "de": {
   "ti": "Übung im TOPIK-Format",
@@ -81,7 +91,9 @@
   "wl": "Schreibe {a}–{b} Zeichen",
   "wc": "Zeichen: {n}",
   "ans": "Musterlösung anzeigen",
-  "pr": "Aufbau wie in der Prüfung"
+  "pr": "Aufbau wie in der Prüfung",
+  "dk": "Textverständnis (읽기)",
+  "dkq": "Lies den Text und wähle die beste Antwort"
  },
  "id": {
   "ti": "Latihan format TOPIK",
@@ -95,7 +107,9 @@
   "wl": "Tulis {a}–{b} karakter",
   "wc": "Karakter: {n}",
   "ans": "Lihat contoh jawaban",
-  "pr": "Struktur ala ujian"
+  "pr": "Struktur ala ujian",
+  "dk": "Membaca teks (읽기)",
+  "dkq": "Baca teks lalu pilih jawaban yang paling tepat"
  },
  "th": {
   "ti": "ฝึกตามรูปแบบ TOPIK",
@@ -109,7 +123,9 @@
   "wl": "เขียน {a}–{b} ตัวอักษร",
   "wc": "จำนวนตัวอักษร: {n}",
   "ans": "ดูคำตอบตัวอย่าง",
-  "pr": "โครงสร้างแบบข้อสอบ"
+  "pr": "โครงสร้างแบบข้อสอบ",
+  "dk": "การอ่านบทความ (읽기)",
+  "dkq": "อ่านบทความแล้วเลือกคำตอบที่ถูกที่สุด"
  },
  "zh": {
   "ti": "TOPIK 题型练习",
@@ -123,7 +139,9 @@
   "wl": "请写 {a}–{b} 个字符",
   "wc": "字符数：{n}",
   "ans": "查看参考答案",
-  "pr": "仿考试结构"
+  "pr": "仿考试结构",
+  "dk": "阅读理解（읽기）",
+  "dkq": "阅读短文，选出最恰当的答案"
  },
  "ja": {
   "ti": "TOPIK形式の練習",
@@ -137,7 +155,9 @@
   "wl": "{a}～{b}文字で書いてください",
   "wc": "文字数: {n}",
   "ans": "解答例を見る",
-  "pr": "試験形式の構成"
+  "pr": "試験形式の構成",
+  "dk": "文章読解（읽기）",
+  "dkq": "文章を読んで、いちばんよいものを選んでください"
  },
  "ko": {
   "ti": "TOPIK 형식 연습",
@@ -151,7 +171,9 @@
   "wl": "{a}~{b}자로 쓰세요",
   "wc": "글자 수: {n}",
   "ans": "모범 답안 보기",
-  "pr": "시험 형식 구성"
+  "pr": "시험 형식 구성",
+  "dk": "읽기 (지문)",
+  "dkq": "글을 읽고 가장 알맞은 것을 고르십시오"
  },
  "hi": {
   "ti": "TOPIK प्रारूप का अभ्यास",
@@ -165,7 +187,9 @@
   "wl": "{a}–{b} अक्षर लिखें",
   "wc": "अक्षर: {n}",
   "ans": "नमूना उत्तर देखें",
-  "pr": "परीक्षा जैसी संरचना"
+  "pr": "परीक्षा जैसी संरचना",
+  "dk": "पाठ पढ़ना (읽기)",
+  "dkq": "पाठ पढ़ें और सबसे सही उत्तर चुनें"
  },
  "ar": {
   "ti": "تدريب بصيغة TOPIK",
@@ -179,7 +203,9 @@
   "wl": "اكتب من {a} إلى {b} حرفًا",
   "wc": "عدد الأحرف: {n}",
   "ans": "عرض الإجابة النموذجية",
-  "pr": "بنية على نمط الامتحان"
+  "pr": "بنية على نمط الامتحان",
+  "dk": "قراءة النصوص (읽기)",
+  "dkq": "اقرأ النص واختر أفضل إجابة"
  },
  "ru": {
   "ti": "Практика в формате TOPIK",
@@ -193,7 +219,9 @@
   "wl": "Напишите {a}–{b} знаков",
   "wc": "Знаков: {n}",
   "ans": "Показать образец ответа",
-  "pr": "Структура как на экзамене"
+  "pr": "Структура как на экзамене",
+  "dk": "Чтение текстов (읽기)",
+  "dkq": "Прочитайте текст и выберите лучший ответ"
  },
  "tr": {
   "ti": "TOPIK formatında alıştırma",
@@ -207,6 +235,8 @@
   "wl": "{a}–{b} karakter yazın",
   "wc": "Karakter: {n}",
   "ans": "Örnek cevabı göster",
-  "pr": "Sınav tarzı yapı"
+  "pr": "Sınav tarzı yapı",
+  "dk": "Metin okuma (읽기)",
+  "dkq": "Metni okuyun ve en uygun cevabı seçin"
  }
 }

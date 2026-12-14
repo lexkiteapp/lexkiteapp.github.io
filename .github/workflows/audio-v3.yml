@@ -1,0 +1,182 @@
+# Sinh lại âm thanh câu bằng chatterbox-clone (giọng nhân bản từ clip Kokoro; chủ chọn 14/12) + xử lý prosody + cổng chất lượng → <khóa>-s3.mp3 (LX-1016 "Âm thanh dở quá"; docs/TTS-BENCH.md). Cùng giọng/nhân vật như sản xuất.
+# Thứ tự ưu tiên lượt nghe (scripts/audio-v3/todo.mjs): câu ví dụ từ điển → bài luyện/giáo viên → hội thoại/nhập vai → còn lại. Chỉ workflow_dispatch (tier/limit chọn được);
+# ≤ 10 shard song song (chừa ≥ 16 runner cho CI chính – docs/CI-RUNNERS.md); shard NHỎ (~120 câu ≈ 1 giờ) → job chết chỉ mất 1 shard, shard xong đã có artifact, publish `always()` (checkpoint/resume: lượt sau todo.mjs chỉ lấy câu chưa có -s3).
+# Chạy tự động mỗi 4 giờ (cron, chỉ khi repo variable AUDIO_V3_AUTO=1 – công tắc bật/tắt chạy nền) ≈ 3–5 ngày cho 71k câu; tắt: AUDIO_V3_AUTO=0 hoặc free-tier-state paused.
+# Chỉ mục -s3 chỉ nhận lô-tầng có TB WER ≤ 0,03 và TB UTMOS ≥ 4,0 (merge.mjs) trên mỗi câu đã qua cổng; hoàn tác 1 tầng: scripts/audio-v3/rollback.mjs.
+#  đọc web/free-tier-state.json: workflow nằm trong `paused` → không chạy. Cổng KHÔNG nới: UTMOS ≥ 3,5,
+# WER ≤ 10 %, lặng mép ≤ 0,35 s, nghỉ giữa câu ≤ 0,8 s, không clip, không cắt cụt (scripts/audio-v3/render.py). Trượt → giữ bản cũ (v3-fail.tsv). Kill switch ở app: lk.cfg.v.audio_v3 = 0.
+name: Âm thanh giọng tự nhiên (audio-v3)
+on:
+  schedule:
+    - cron: '41 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      tier: { description: 'Tầng ưu tiên 0–3 (trống = lần lượt từ tầng thấp nhất còn việc)', default: '' }
+      limit: { description: 'Số câu mỗi shard', default: '120' }
+      shards: { description: 'Trần số shard mỗi lượt (≤ 30; chạy song song ≤ 10)', default: '30' }
+      rollback_tier: { description: 'Hoàn tác MỘT tầng (0–3): gỡ khỏi chỉ mục -s3, app về giọng cũ; trống = chạy sinh bình thường', default: '' }
+      muse_branch: { description: 'Nạp bản thu Muse: nhánh trung chuyển chứa emma|james/<id>.mp3 (docs/MUSE.md); trống = chạy sinh/hoàn tác bình thường', default: '' }
+      muse_csv: { description: 'CSV trong repo (vd docs/muse/lo-01.csv); trống = quét mọi *.csv trong nhánh trung chuyển (nhiều lô một lần)', default: '' }
+      retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
+permissions:
+  contents: read
+concurrency:
+  group: audio-v3-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier == '' && github.event.inputs.muse_branch == '') || (github.event_name == 'schedule' && vars.AUDIO_V3_AUTO == '1')
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 10
+    permissions: { contents: read, actions: read }   # shards.mjs đếm job đang chạy
+    outputs:
+      left: ${{ steps.c.outputs.left }}
+      shards: ${{ steps.c.outputs.shards }}
+      par: ${{ steps.c.outputs.par }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: c
+        env:
+          GITHUB_TOKEN: '${{ github.token }}'
+          LX_TIER: ${{ github.event.inputs.tier }}
+          LX_LIMIT: ${{ github.event.inputs.limit || '120' }}
+          LX_CAP: ${{ github.event.inputs.shards || '30' }}
+          LX_RETRY: ${{ github.event.inputs.retry_fail }}
+        run: |
+          [[ "$LX_TIER$LX_LIMIT$LX_CAP" =~ ^[0-9]*$ ]] || { echo "input không hợp lệ"; exit 1; }
+          if node -e "const s=require('./web/free-tier-state.json');process.exit((s.paused||[]).includes('audio-v3.yml')?0:1)"; then echo "audio-v3.yml đang tắt theo free-tier-state.json"; echo "left=0" >> "$GITHUB_OUTPUT"; echo "shards=[]" >> "$GITHUB_OUTPUT"; echo "par=2" >> "$GITHUB_OUTPUT"; exit 0; fi
+          A=""; [ -n "$LX_TIER" ] && A="--tier $LX_TIER"; [ "$LX_RETRY" = "true" ] && A="$A --retry-fail"
+          left=$(node scripts/audio-v3/todo.mjs --count $A | grep -o 'left=[0-9]*' | grep -o '[0-9]*')
+          echo "left=$left" >> "$GITHUB_OUTPUT"
+          cap=$(( LX_CAP > 30 ? 30 : LX_CAP ))
+          echo "par=$(node scripts/ci/shards.mjs --par 10 --reserve 16)" >> "$GITHUB_OUTPUT"   # song song = min(10, 40 − job đang chạy − 16): luôn chừa ≥ 16 runner cho CI chính
+          echo "shards=$(node scripts/ci/shards.mjs --left "$left" --per "$LX_LIMIT" --min 10 --cap "$cap")" >> "$GITHUB_OUTPUT"
+  gen:
+    needs: plan
+    if: needs.plan.outputs.left != '0'
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 200
+    strategy: { max-parallel: '${{ fromJSON(needs.plan.outputs.par || 10) }}', fail-fast: false, matrix: { shard: '${{ fromJSON(needs.plan.outputs.shards) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: ./.github/actions/setup-ffmpeg
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: audio-v3-hf-cb-v1 }
+      - name: Cài Kokoro (clip tham chiếu) + chatterbox + Whisper + UTMOS (CPU)
+        timeout-minutes: 20
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q 'kokoro>=0.9.4' chatterbox-tts num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
+      - name: Tự kiểm cổng chất lượng
+        run: python3 scripts/audio-v3/render.py --todo /dev/null --selftest
+      - name: Danh sách câu của shard
+        env:
+          LX_TIER: ${{ github.event.inputs.tier }}
+          LX_LIMIT: ${{ github.event.inputs.limit || '120' }}
+          LX_RETRY: ${{ github.event.inputs.retry_fail }}
+          SHARD: ${{ matrix.shard }}
+          TOTAL: ${{ strategy.job-total }}
+        run: |
+          [[ "$LX_TIER$LX_LIMIT" =~ ^[0-9]*$ ]] || exit 1
+          A=""; [ -n "$LX_TIER" ] && A="--tier $LX_TIER"; [ "$LX_RETRY" = "true" ] && A="$A --retry-fail"
+          node scripts/audio-v3/todo.mjs $A --shard "$SHARD/$TOTAL" --limit "$LX_LIMIT" --out .v3/todo.json
+      - name: Render + cổng chất lượng
+        env: { GITHUB_TOKEN: '${{ github.token }}', SHARD: '${{ matrix.shard }}' }   # torch.hub (UTMOS) gọi API GitHub
+        timeout-minutes: 170
+        run: python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .media-out/audio/l --res ".media-out/.v3/res-$SHARD.json" --engine chatterbox-clone --minutes 150
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'av3-${{ matrix.shard }}', path: .media-out/, retention-days: 3, include-hidden-files: true }
+  publish:
+    needs: [plan, gen]
+    if: always() && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.muse_branch != '') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - if: github.event.inputs.rollback_tier == '' && github.event.inputs.muse_branch == ''
+        uses: actions/download-artifact@v4
+        with: { pattern: 'av3-*', merge-multiple: true, path: .media-out }
+      - if: github.event.inputs.rollback_tier == ''
+        uses: ./.github/actions/setup-ffmpeg
+      - name: Muse – nhánh trung chuyển (repo công khai, không cần khoá)
+        if: github.event.inputs.muse_branch != ''
+        env: { BR: '${{ github.event.inputs.muse_branch }}', CSV: '${{ github.event.inputs.muse_csv }}' }
+        run: |
+          [[ "$BR" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "tên nhánh không hợp lệ"; exit 1; }
+          [ -z "$CSV" ] || [[ "$CSV" =~ ^docs/muse/[A-Za-z0-9_-]+\.csv$ ]] || { echo "CSV không hợp lệ"; exit 1; }
+          git fetch -q --depth 1 origin "$BR" && mkdir .muse-in && git archive FETCH_HEAD | tar -x -C .muse-in && ls .muse-in
+          if [ -n "$CSV" ]; then node scripts/muse/plan.mjs "$CSV"; else node scripts/muse/plan.mjs --scan .muse-in; fi
+      - if: github.event.inputs.muse_branch != ''
+        uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - if: github.event.inputs.muse_branch != ''
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: audio-v3-hf-muse-v1 }
+      - name: Muse – cài Whisper + UTMOS (CPU)
+        if: github.event.inputs.muse_branch != ''
+        timeout-minutes: 15
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
+      - name: Muse – nạp (cắt lặng · −16 LUFS · cổng chất lượng)
+        if: github.event.inputs.muse_branch != ''
+        timeout-minutes: 25
+        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub (UTMOS) gọi API GitHub
+        run: python3 scripts/muse/ingest.py --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res .media-out/.v3/res-muse.json
+      - name: Kiểm độ to (−16 LUFS ±1 LU, đỉnh ≤ −1 dBTP) trước khi đẩy
+        if: github.event.inputs.rollback_tier == ''
+        timeout-minutes: 10
+        run: |
+          [ -d .media-out/audio/l ] || { echo "không có file mới"; exit 0; }
+          node scripts/audio/loudness.mjs measure .media-out/audio/l --out "$RUNNER_TEMP/l.json" && node scripts/audio/loudness.mjs gate "$RUNNER_TEMP/l.json"
+      - name: Khoá deploy kho media
+        if: github.event.inputs.rollback_tier == ''
+        env: { K: '${{ secrets.MEDIA2_DEPLOY_KEY }}' }
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          printf '%s\n' "$K" > ~/.ssh/m2 && chmod 600 ~/.ssh/m2 && echo "MEDIA_KEY_M2=$HOME/.ssh/m2" >> "$GITHUB_ENV"
+      - name: Đẩy mp3 -s3 lên kho media
+        if: github.event.inputs.rollback_tier == ''
+        timeout-minutes: 20
+        env: { RUN_ID: '${{ github.run_id }}' }
+        run: |
+          [ -d .media-out/audio/l ] && ls .media-out/audio/l | head -1 | grep -q . || { echo "không có file mới"; exit 0; }
+          node scripts/media/push.mjs --src .media-out --kind audio --msg "audio/l: giọng tự nhiên -s3 (run $RUN_ID)"
+      - name: Gộp chỉ mục -s3 + sổ trượt → main
+        if: github.ref == 'refs/heads/main' && github.event.inputs.rollback_tier == ''
+        timeout-minutes: 10
+        env: { LEFT: '${{ needs.plan.outputs.left }}' }
+        run: |
+          rm -f ~/.ssh/m2
+          bash scripts/ci/commit-regen.sh "Âm thanh: giọng tự nhiên -s3 (còn $LEFT câu trước lượt này) [CF-Pages-Skip]" \
+            'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json' \
+            web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js
+      - name: Chỉ mục → chính nhánh PR (dispatch ref=nhánh)
+        if: github.ref != 'refs/heads/main' && github.event.inputs.rollback_tier == ''
+        env: { BR: '${{ github.ref_name }}', LEFT: '${{ needs.plan.outputs.left }}' }
+        run: |
+          rm -f ~/.ssh/m2
+          bash scripts/ci/commit-regen-pr.sh "Âm thanh: giọng tự nhiên -s3 cho nhánh (còn $LEFT câu trước lượt này)" \
+            'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json' \
+            web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js
+      - name: Hoàn tác một tầng (rollback_tier) → gỡ khỏi chỉ mục -s3 → main
+        if: github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'
+        timeout-minutes: 10
+        env: { TIER: '${{ github.event.inputs.rollback_tier }}' }
+        run: |
+          [[ "$TIER" =~ ^[0-3]$ ]] || { echo "tầng không hợp lệ"; exit 1; }
+          bash scripts/ci/commit-regen.sh "Âm thanh: hoàn tác tầng $TIER của giọng -s3 [CF-Pages-Skip]" \
+            "node scripts/audio-v3/rollback.mjs --tier $TIER" \
+            web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js

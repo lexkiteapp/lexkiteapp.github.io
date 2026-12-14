@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Soát mẫu + xuất lô chờ TỰ ĐỘNG (31/10: lô 20261031 kẹt ở pending vì soát mẫu chỉ làm tay – docs/CONTENT-QA.md lớp 6, docs/LEXICON.md §Xuất).
 //   node scripts/lexicon/expand/audit.mjs <lô> --out checked.json [--sample 50] [--dry: pilot – chỉ in, không ghi hàng duyệt/lô]
-// Mẫu tất định (cùng thứ tự promote.mjs --sample), max(50, 5 %). 3 giám khảo khác họ (gem · groq · họ thứ ba) soát CẢ MỤC (def/ví dụ/vi/13 ngôn ngữ ↔ nghĩa khoá).
+// Mẫu tất định (cùng thứ tự promote.mjs --sample), max(50, 5 %). 3 giám khảo khác họ (gem · Workers AI · họ thứ ba) soát CẢ MỤC (def/ví dụ/vi/13 ngôn ngữ ↔ nghĩa khoá).
 // Sai = ≥ 2/3 nêu lỗi (đếm vào ngưỡng 2 % của spot → sai > 1/50 loại cả lô); 1/3 nêu lỗi → mục không xuất, về hàng duyệt (thận trọng, không đếm sai).
 // Thiếu giám khảo cho bất kỳ mục mẫu nào = hạ tầng → không ghi gì, exit 3 (lô giữ nguyên, lượt sau soát lại).
 import fs from 'fs';
@@ -29,9 +29,9 @@ const V = {}, chunks = (a, n) => Array.from({ length: Math.ceil(a.length / n) },
 const verdict = (o, k) => { const v = o && o[k]; if (!v || typeof v !== 'object') return null; return v.ok === false || v.ok === 'false' ? { bad: [].concat(v.bad || 'lỗi') } : v.ok === true || v.ok === 'true' ? { bad: [] } : null; };
 for (const ch of chunks(S, 5)) {
   const req = { mode: 'lxaudit', items: ch.map(forAudit) };
-  const a = await AI.judge(req, { chain: ['gem', 'groq', 'cf2'] });
-  const b = a && await AI.judge(req, { chain: ['groq', 'gem', 'cf2'], exclude: [a.fam], excludeModels: [a.model] });
-  const c = b && await AI.judge(req, { chain: ['groq', 'cf2', 'gem'], slot: 'C', exclude: [a.fam, b.fam], excludeModels: [a.model, b.model] });
+  const a = await AI.judge(req, { chain: ['cf2'] });
+  const b = a && await AI.judge(req, { chain: ['cf2'], exclude: [a.fam], excludeModels: [a.model] });
+  const c = b && await AI.judge(req, { chain: ['cf2'], slot: 'C', exclude: [a.fam, b.fam], excludeModels: [a.model, b.model] });
   for (const k of ch) { const vs = [a, b, c].map(j => j && verdict(j.out, k)); if (vs.every(Boolean)) V[k] = { vs, by: [a.model, b.model, c.model] }; }
 }
 const miss = S.filter(k => !V[k]);

@@ -69,6 +69,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.lexkite.app.core.generated.TeacherPhoto
 import com.lexkite.app.core.audio.Segment
 import com.lexkite.app.core.audio.SpeakListener
 import com.lexkite.app.core.call.Call
@@ -174,10 +175,13 @@ private fun PrivacyLine(pack: CallPack, mode: String) { val (icon, tr) = pack.en
 private fun TeacherAvatar(who: String, size: Dp) { val c = LocalLKColors.current
     Box(Modifier.size(size).clip(CircleShape).background(c.cardLow)) { LocalSpeakSlots.current.teacher(who, "happy", Modifier.size(size)) } }
 
+/** "Gọi cho Emma & James" (names from the one registry). */
+fun callTitle() = Tr("Gọi cho {a} & {b}", mapOf("a" to TeacherPhoto.name("ama"), "b" to TeacherPhoto.name("carlos")))
+
 @Composable
 fun CallListScreen(ui: CallListUi, a: CallActions) {
     val e = ui.pack.engine; val c = LocalLKColors.current
-    StudyPage(trs(Tr("Gọi cho Ama & Carlos")), a.exit) {
+    StudyPage(trs(callTitle()), a.exit) {
         SkillCard { Muted(trs(Tr("Cuộc gọi video luyện nói: giáo viên hỏi, bạn trả lời bằng giọng nói. Câu hỏi rẽ nhánh theo câu trả lời, lỗi được sửa nhẹ nhàng, cuối cuộc gọi có tổng kết và luyện lại câu yếu."))) }
         val filterLabel = trs(Tr("Lọc theo kỳ thi"))
         Box(Modifier.semantics { contentDescription = filterLabel }) { Flow { for (g in e.groups) CallChip(trs(e.groupLabel(g)), g == ui.flt) { a.filter(g) } } }

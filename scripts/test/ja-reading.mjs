@@ -22,13 +22,15 @@ broken('1 id sai mẫu', B => { I(B).id = 'x-1'; }, /id sai mẫu/);
 broken('2 thiếu lựa chọn', B => { I(B).options.pop(); }, /4 lựa chọn/);
 broken('2 lựa chọn trùng (NFKC)', B => { I(B).options[1] = I(B).options[0].normalize('NFKD'); }, /4 lựa chọn/);
 broken('2 đáp án ngoài 0–3', B => { I(B).answer = 4; }, /answer/);
-broken('2 vị trí đáp án lệch', B => { for (const p of B.passages) for (const i of p.items) { i.options = [i.options[i.answer], ...i.options.filter((x, k) => k !== i.answer)]; i.answer = 0; for (const l of L15) i.why[l] = '(1)' + i.why[l].slice(3); } }, /vị trí đáp án/);
-broken('2 đáp án dài nhất > 40%', B => { for (const p of B.passages) for (const i of p.items) i.options[i.answer] += 'ということがとても大切である'; }, /dài nhất/);
+broken('2 vị trí đáp án lệch', (B, s) => { for (const X of Object.values(s)) if (X.lv === B.lv) for (const p of X.passages) for (const i of p.items) { i.options = [i.options[i.answer], ...i.options.filter((x, k) => k !== i.answer)]; i.answer = 0; for (const l of L15) i.why[l] = '(1)' + i.why[l].slice(3); } }, /vị trí đáp án/);
+broken('2 đáp án dài nhất > 40%', (B, s) => { for (const X of Object.values(s)) if (X.lv === B.lv) for (const p of X.passages) for (const i of p.items) i.options[i.answer] += 'ということがとても大切である'; }, /dài nhất/);
 broken('3 evidence không có trong đoạn', B => { I(B).evidence = 'これは本文にない文です'; }, /evidence/);
 broken('4 why thiếu ngôn ngữ (--all-langs)', B => { delete I(B).why.tr; }, /15 ngôn ngữ/);
 broken('4 why không mở đầu bằng nhãn đáp án đúng', B => { const i = I(B); i.why.vi = `(${((i.answer + 1) % 4) + 1}) sai nhãn`; }, /nhãn đáp án/);
 broken('4 why > 300 ký tự', B => { I(B).why.en = `(${I(B).answer + 1}) ` + 'x'.repeat(300); }, /300/);
 broken('5 chữ Hán vượt cấp không có notes', B => { P(B, short).text = P(B, short).text.replace('。', '鬱。'); }, /chữ Hán vượt/);
+broken('5 chú thích cắt giữa từ (trợ từ + kana nối tiếp)', B => { for (const p of B.passages) { const m = p.text.match(/[一-鿿][がをはも][ぁ-ゖ]/); if (m) { p.notes = [{ w: m[0], r: 'あ' }]; return; } } }, /chú thích cắt/);
+broken('5 chú thích kết thúc bằng trợ từ', B => { for (const p of B.passages) { const m = p.text.match(/[一-鿿]{2}の/); if (m) { p.notes = [{ w: m[0], r: 'あ' }]; return; } } }, /chú thích cắt/);
 broken('5 notes > 3 mục', B => { P(B).notes = ['あ', 'い', 'う', 'え'].map(r => ({ w: P(B).text.slice(0, 1), r })); }, /notes/);
 { const n1 = [...new Set(deck().filter(w => w.jlpt === 1 && /^[ぁ-ゖァ-ヺー]{3,}$/.test(w.word)).map(w => w.word))].slice(0, 40).join('、');
   broken('5 từ vượt cấp > 5%', B => { P(B, long).text += '\n' + n1 + '。'; }, /từ vượt cấp/);
@@ -52,7 +54,7 @@ broken('8 CREDITS.md cũ', B => {}, /CREDITS/, { credits: 'cũ' });
 // gói: chỉ lô reviewed
 { const s = clone(); for (const n in s) { s[n].status = 'draft'; delete s[n].review; } const p = pack(s); ok(!Object.keys(p.files).length && !Object.keys(p.ui).length, 'lô draft không vào gói'); }
 { const s = clone(); s[N].status = 'draft'; delete s[N].review; const d = pack(s).files['x-N2-dk.js'] || ''; ok(!s[N].passages.some(p => d.includes(JSON.stringify(p.pid))), 'lô draft không vào gói (kể cả khi lô khác cùng cấp reviewed)'); }
-{ const p = pack(all); ok(p.files['x-N2-dk.js'] && p.lv.N2.dk === 1 && L15.every(l => Object.keys(p.ui[l].dkwhy).length === st.N2.items), 'gói N2: x-N2-dk.js + cờ dk + dkwhy 15 ngôn ngữ'); }
+{ const p = pack(all); ok(p.files['x-N2-dk.js'] && p.lv.N2.dk === 1 && L15.every(l => Object.keys(p.ui[l].dkwhy).length === Object.values(st).reduce((n, x) => n + x.items, 0)), 'gói N2: x-N2-dk.js + cờ dk + dkwhy 15 ngôn ngữ'); }
 ok(fs.readFileSync('web/packs/tl/ja/drill/x-N2.js', 'utf8').includes('"dk":1'), 'x-N2.js có cờ dk (UI suy đường dẫn x-N2-dk.js trong cpack, web/js không đổi)');
 
 // jsdom với gói THẬT: #/practice/jax?lv=N2&p=dk → làm hết đề 1 → % lưu lk.ja.x; lời giải theo ngôn ngữ giao diện (vi)

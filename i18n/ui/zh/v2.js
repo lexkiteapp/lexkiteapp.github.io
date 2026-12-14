@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"词集分组",
 "Nhập bộ thẻ Anki":"导入 Anki 牌组",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"将你的 Anki 牌组（.apkg）导入为词集，用来学习和复习。",
-"Nhập vai với Carlos":"与 Carlos 角色扮演",
 "Nhớ lâu":"长期记忆",
 "Nên luyện tiếp":"接下来练习",
 "Nên ôn ngay":"现在推荐",

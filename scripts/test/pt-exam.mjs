@@ -2,12 +2,13 @@
 // (a) App.ptX khớp gói trong thư mục (6 cấp + 15 ngôn ngữ nhãn, ngoài cpack); route #/practice/ptx + ô chế độ chỉ khi Target bật pt;
 // (b) jsdom với gói THẬT: danh sách 6 cấp → Đọc → Nghe (pt-BR, thiếu dấu vẫn đúng + nhắc dấu) → Viết → Nói → tổng hợp chỉ % (quy tắc đạt chưa xác minh → không phán).
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import jsdom from 'jsdom';
+import { appSrc } from './lib/app-src.mjs';
 const require = createRequire(import.meta.url), WEB = 'web', DIR = 'packs/tl/pt/drill/';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], L15 = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 
 // (a) bảng App.ptX + route + ô chế độ
-const app = fs.readFileSync(path.join(WEB, 'js/app.js'), 'utf8'), ptX = (app.match(/^App\.ptX = (\{.*?\});/m) || [])[1];
+const app = appSrc(), ptX = (app.match(/^App\.ptX = (\{.*?\});/m) || [])[1];
 ok(!!ptX, 'app.js có bảng App.ptX');
 const X = new Function('return ' + ptX)();
 ok(Object.keys(X.lv).join() === LV.join() && LV.every(l => X.lv[l] === `${DIR}x-${l}.js`), 'App.ptX.lv = 6 cấp A1–C2 trỏ web/packs/tl/pt/drill');

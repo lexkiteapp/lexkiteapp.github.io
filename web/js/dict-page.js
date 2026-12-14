@@ -84,17 +84,17 @@
             ${I18N.meanLang() === 'en' ? '<div class="vi wi-native" data-dnative></div>' : `<div class="vi">${esc(e.vi)}</div>`}
             ${e.def ? `<div style="margin-top:.4rem" lang="en">${esc(e.def)}</div>` : ''}
           </div>
+          <div class="entry-actions">
+            ${card ? `<span class="btn entry-saved">${UI.icon('circle-check')} ${t('Đã có trong flashcard')}</span>` : `<button class="btn primary" id="quickSave">+ ${t('Lưu flashcard')}</button>`}
+            <a class="btn" href="#/practice/speak?w=${encodeURIComponent(e.word)}">${UI.icon('mic')} ${t('Luyện phát âm')}</a>
+            ${window.LK_VERBS && LK_VERBS.verbOf(e) ? `<a class="btn" href="#/verb/${encodeURIComponent(LK_VERBS.verbOf(e))}">${UI.icon('a-large-small')} ${t('Chia động từ')}</a>` : ''}${window.LK_USAGE_IDX && LK_USAGE_IDX.w[e.word.toLowerCase()] ? `<a class="btn" href="#/usage/${encodeURIComponent(e.word.toLowerCase())}">${UI.icon('book-a')} ${t('Cách dùng')}</a>` : ''}
+          </div>
           ${ex0 ? `<div class="example-box entry-ex">
             <div class="entry-ex-h"><span class="set-h">${UI.icon('book-open')} ${t('Ví dụ')}</span><button class="icon-btn sm" data-speak-text="${esc(ex0)}" title="${t('Nghe cả câu')}" aria-label="${t('Nghe cả câu')}">${UI.icon('volume-2')}</button></div>
             <div lang="en" dir="ltr">${highlight(ex0, e.word)}</div>
             ${exS ? `<div class="muted small" style="margin-top:.25rem">${esc(exS.vi)} <span class="chip">${exS.auto ? t('Oxford · dịch máy') : 'Tatoeba'}</span></div>
             <button class="btn sm ghost" data-use-sent="${esc(exS.en)}" style="margin-top:.35rem">${UI.icon('pin')} ${t('Dùng làm ngữ cảnh')}</button>` : ''}
           </div>` : ''}
-          <div class="entry-actions">
-            ${card ? `<span class="btn entry-saved">${UI.icon('circle-check')} ${t('Đã có trong flashcard')}</span>` : `<button class="btn primary" id="quickSave">+ ${t('Lưu flashcard')}</button>`}
-            <a class="btn" href="#/practice/speak?w=${encodeURIComponent(e.word)}">${UI.icon('mic')} ${t('Luyện phát âm')}</a>
-            ${window.LK_VERBS && LK_VERBS.verbOf(e) ? `<a class="btn" href="#/verb/${encodeURIComponent(LK_VERBS.verbOf(e))}">${UI.icon('a-large-small')} ${t('Chia động từ')}</a>` : ''}${window.LK_USAGE_IDX && LK_USAGE_IDX.w[e.word.toLowerCase()] ? `<a class="btn" href="#/usage/${encodeURIComponent(e.word.toLowerCase())}">${UI.icon('book-a')} ${t('Cách dùng')}</a>` : ''}
-          </div>
           ${ir ? `<a class="chip" href="#/irregular/${encodeURIComponent(ir.base)}" lang="en" translate="no" style="margin-top:.5rem">${esc([ir.base, ir.past.map(x => x.w).join('/'), ir.pp.map(x => x.w).join('/')].join(' · '))}</a>` : ''}
           ${media}
         </div>

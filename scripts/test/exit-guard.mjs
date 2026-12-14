@@ -168,7 +168,7 @@ const popOnly = async (E, h) => { E.w.History.prototype.replaceState.call(E.w.hi
     const hub = '#/practice/' + tl + 'd';
     const mk = async () => {
       const E = await boot(), P = E.App.routes;
-      E.w.Target = { cur: () => tl, homeOf: () => hub };
+      E.w.Target = { cur: () => tl, homeOf: () => hub, hub: () => '' }; // hub(): API Target thật (#3430); bài ?lv=&p= không phải hub
       P.home = () => { E.w.location.replace(hub); return '<p>…</p>'; }; // ux1.map: Hôm nay của tl → đẩy về lộ trình ngày (location.replace)
       P.practice = () => (new RegExp('^#/practice/' + tl + 'd').test(E.w.location.hash)
         ? '<h1>Lộ trình ngày</h1><a href="#/practice/' + tl + '?lv=A1&p=x">Bắt đầu</a>'

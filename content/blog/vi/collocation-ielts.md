@@ -18,7 +18,7 @@ status: ready
 
 ## Collocation là gì?
 
-Collocation (kết hợp từ) là những tổ hợp hai hay nhiều từ thường xuất hiện cùng nhau, đến mức người bản ngữ cảm thấy chúng "đúng", còn những cách kết hợp khác tuy hiểu được nhưng nghe lạ tai.
+Collocation (kết hợp từ) là những tổ hợp hai hay nhiều từ thường xuất hiện cùng nhau, đến mức người bản ngữ cảm thấy chúng "đúng", còn những cách kết hợp khác tuy hiểu được nhưng nghe lạ tai. Để thực hành trên một chủ đề quen thuộc, anh/chị có thể đọc [từ vựng IELTS chủ đề du lịch](/vi/blog/tu-vung-ielts-chu-de-du-lich/) với nhiều cụm từ đi kèm.
 
 Một vài ví dụ dễ thấy:
 

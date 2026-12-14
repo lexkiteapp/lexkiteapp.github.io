@@ -173,12 +173,12 @@ final class ReaderModel {
 
     init(ctx: SkillsContext, reading: JSON) {
         self.ctx = ctx; self.reading = reading
-        page = ReaderPage(reading, lexis: ctx.lexis, inDeck: { ctx.inDeck($0) })
+        page = ReaderPage(reading, lexis: ctx.lexis, inDeck: { ctx.inDeck($0) }, known: { ctx.isKnown($0) })
         highlights = ReaderPage.highlights(ctx.settings)
         picks = Array(repeating: nil, count: reading.list("questions").count)
     }
     func load() async { await ctx.reload(); rebuild(); highlights = ReaderPage.highlights(ctx.settings) }
-    private func rebuild() { page = ReaderPage(reading, lexis: ctx.lexis, inDeck: { [ctx] in ctx.inDeck($0) }) }
+    private func rebuild() { page = ReaderPage(reading, lexis: ctx.lexis, inDeck: { [ctx] in ctx.inDeck($0) }, known: { [ctx] in ctx.isKnown($0) }) }
     func stop() { stopAloud(); popup = nil }
 
     // MARK: highlights

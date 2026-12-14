@@ -4,9 +4,10 @@
 // Chạy: node scripts/test/hit-retry.mjs
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
+import { appSrc } from './lib/app-src.mjs';
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 
-const src = readFileSync(new URL('../../web/js/app.js', import.meta.url), 'utf8');
+const src = appSrc();
 const a = src.indexOf('/* Thống kê ẩn danh'), b = src.indexOf('  // Script nạp kiểu defer', a);
 ok(a > 0 && b > a, 'tìm thấy khối thống kê trong app.js');
 const block = src.slice(a, b);

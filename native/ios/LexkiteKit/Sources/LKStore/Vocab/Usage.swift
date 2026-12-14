@@ -1,7 +1,7 @@
 import Foundation
 import LKSync
 
-/// #/usage – port of web/js/usage-core.js. Data = the DSL text per kind (`web/js/usage/*.js` → `LK_USAGE_SRC[kind]`, loaded like the web does) and
+/// #/usage – port of web/js/usage-core.js. Data = the DSL text per kind (`web/cpack/usage/*.js` → `LK_USAGE_SRC[kind]`, loaded like the web does) and
 /// the index `LK_USAGE_IDX {w, id}` (word → kinds that cover it). Entries are `JSON` shaped like the web objects.
 public struct UsageStore: Sendable {
     public static let kinds = ["p", "v", "a", "s", "c"]

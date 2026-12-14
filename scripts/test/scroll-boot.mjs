@@ -3,9 +3,10 @@
 //  2) content-visibility chỉ trong @supports (overflow-anchor) (Safari không có scroll anchoring → cả trang nhảy khi cuộn)
 //  3) không scroll-behavior:smooth toàn trang; có scrollRestoration thủ công; hiệu ứng vô hạn không animate left/top/width/height
 import fs from 'node:fs';
+import { appSrc } from './lib/app-src.mjs';
 const read = f => fs.readFileSync(new URL('../../' + f, import.meta.url), 'utf8');
 const fails = [], ok = (c, m) => { if (!c) fails.push(m); };
-const html = read('web/app/index.html'), eg = read('web/js/exit-guard.js'), app = read('web/js/app.js'), css = read('web/css/style.css');
+const html = read('web/app/index.html'), eg = read('web/js/exit-guard.js'), app = appSrc(), css = read('web/css/style.css');
 const boot = (html.match(/<body>\s*<script>([\s\S]*?)<\/script>/) || [])[1] || '';
 ok(boot, 'app/index.html: thiếu script khung đặt trước ngay sau <body>');
 const list = n => (eg.match(new RegExp(`const ${n} = \\[([^\\]]*)\\]`)) || [, ''])[1].match(/'[^']+'/g).map(x => x.slice(1, -1));

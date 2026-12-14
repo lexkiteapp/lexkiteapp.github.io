@@ -1,0 +1,562 @@
+{
+ "id": "city-s03-e12",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 12,
+ "level": "B1",
+ "title": "Until Next Spring",
+ "summary": "A returning guest brings the tradition back, and the friends say goodbye until next spring.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-f2212169",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "Iris": "ama",
+  "Emma": "ama",
+  "Victor": "carlos",
+  "James": "carlos",
+  "Olivia": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Returning Guest",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I never thought our journey would bring us here again.",
+     "img": "c1-p01-a8ae2ade",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I remember that jacket from our first club meeting.",
+     "img": "c1-p02-9934979f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It turned out that friendship was the real surprise.",
+     "img": "c1-p03-f8e47048",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Your arrival makes this celebration complete.",
+     "img": "c1-p04-7d2f802d",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I appreciate your invitation more than you know.",
+     "img": "c1-p05-7e5e8441",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I promise we will not lose touch again.",
+     "img": "c1-p06-7adbc66e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you explain why the bell has two handles?",
+     "img": "c1-p07-c62c4b8b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps they wanted everyone to feel they belong.",
+     "img": "c1-p08-e9e54c5f",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Our connection began during a rainy holiday.",
+     "img": "c1-p09-71d6b491",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We should have expressed our gratitude to Victor sooner.",
+     "img": "c1-p10-146e93ad",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "If we had more time, we could decorate the terrace.",
+     "img": "c1-p11-47815cd1",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "We can cooperate, but those clouds threaten our future plans.",
+     "img": "c1-p12-5f707f73",
+     "h": 810
+    }
+   ],
+   "words": [
+    "journey",
+    "remember",
+    "friendship",
+    "celebration",
+    "appreciate",
+    "promise",
+    "belong",
+    "connection",
+    "cooperate",
+    "future"
+   ],
+   "quiz": [
+    {
+     "q": "Who arrives?",
+     "options": [
+      "Iris",
+      "Maya",
+      "Leo"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Iris\"."
+    },
+    {
+     "q": "What does Iris show Nora?",
+     "options": [
+      "A key",
+      "An umbrella photograph",
+      "A receipt"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"An umbrella photograph\"."
+    },
+    {
+     "q": "What threatens the plans?",
+     "options": [
+      "Snow",
+      "A missing cake",
+      "Rain"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Rain\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What is in the old photograph?"
+   },
+   "say": {
+    "q": "Welcome a returning friend.",
+    "a": [
+     "I’m so glad you came.",
+     "Welcome back, my friend."
+    ]
+   }
+  },
+  {
+   "title": "Rain on the Terrace",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We can move the celebration beneath the canopy.",
+     "img": "c2-p01-711d922b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "If we cooperate, the cake will stay dry.",
+     "img": "c2-p02-2bbb5595",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I appreciate your help with these heavy chairs.",
+     "img": "c2-p03-7127a798",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Let’s arrange the tables before the rain gets heavier.",
+     "img": "c2-p04-a2946d60",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Do you remember our first rainy journey together?",
+     "img": "c2-p05-36e1802e",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "That journey was the beginning of our friendship.",
+     "img": "c2-p06-cc78ddb2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I promise the cake is safer than my shoes.",
+     "img": "c2-p07-c0a5c04a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your shoes belong outside until they dry.",
+     "img": "c2-p08-e198a825",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "We should have checked the weather before the ceremony.",
+     "img": "c2-p09-f408ef06",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Our future events will have a backup plan.",
+     "img": "c2-p10-4e51a15b",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "This little shelter deserves our gratitude today.",
+     "img": "c2-p11-7decf886",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Look, the rain has revealed our old connection.",
+     "img": "c2-p12-32295591",
+     "h": 810
+    }
+   ],
+   "words": [
+    "celebration",
+    "cooperate",
+    "appreciate",
+    "remember",
+    "journey",
+    "friendship",
+    "promise",
+    "belong",
+    "future",
+    "connection",
+    "backup",
+    "beneath",
+    "canopy"
+   ],
+   "quiz": [
+    {
+     "q": "Where do they move?",
+     "options": [
+      "Reception",
+      "Under the canopy",
+      "The kitchen"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Under the canopy\"."
+    },
+    {
+     "q": "What gets wet?",
+     "options": [
+      "The cake",
+      "The photograph",
+      "James’s shoes"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"James’s shoes\"."
+    },
+    {
+     "q": "What appears on the floor?",
+     "options": [
+      "A sunflower mosaic",
+      "A key",
+      "A ribbon"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A sunflower mosaic\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What appears on the wet floor?"
+   },
+   "say": {
+    "q": "Suggest a plan when it rains.",
+    "a": [
+     "We can move under the canopy.",
+     "Let’s find a dry place."
+    ]
+   }
+  },
+  {
+   "title": "The Bell Ceremony",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "It turned out that the mosaic marked our club entrance.",
+     "img": "c3-p01-5940b288",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I remember standing there during our first ceremony.",
+     "img": "c3-p02-a2875345",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Our friendship survived even when the club closed.",
+     "img": "c3-p03-85dc11a8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain why they never removed the mosaic?",
+     "img": "c3-p04-10ac5579",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps the hotel wanted the tradition to survive.",
+     "img": "c3-p05-dc01fd23",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We can cooperate to keep this tradition alive.",
+     "img": "c3-p06-1c596412",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Every new guest should feel they belong here.",
+     "img": "c3-p07-0bfdcca5",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Please accept this small gift as a sign of gratitude.",
+     "img": "c3-p08-608e2193",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I appreciate this more than any expensive gift.",
+     "img": "c3-p09-28256988",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Let’s ring the bell before our farewell.",
+     "img": "c3-p10-da972b14",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I promise to visit you again next spring.",
+     "img": "c3-p11-f55a8889",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This celebration has given us something to look forward to.",
+     "img": "c3-p12-2da6a467",
+     "h": 810
+    }
+   ],
+   "words": [
+    "remember",
+    "friendship",
+    "cooperate",
+    "belong",
+    "appreciate",
+    "farewell",
+    "promise",
+    "celebration",
+    "mosaic"
+   ],
+   "quiz": [
+    {
+     "q": "What marked the entrance?",
+     "options": [
+      "A chair",
+      "A clock",
+      "The mosaic"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"It turned out that the mosaic marked our club entrance.\""
+    },
+    {
+     "q": "What gift does Victor receive?",
+     "options": [
+      "A framed photograph",
+      "A jacket",
+      "A cake"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A framed photograph\"."
+    },
+    {
+     "q": "Who rings the bell?",
+     "options": [
+      "Emma and James",
+      "Nora and Iris",
+      "Olivia and Victor"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Nora and Iris\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What fits the stand?"
+   },
+   "say": {
+    "q": "Express gratitude for help.",
+    "a": [
+     "I appreciate your help.",
+     "Thank you for helping us."
+    ]
+   }
+  },
+  {
+   "title": "Until Next Spring",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "Your reservation is ready for any future visit.",
+     "img": "c4-p01-069f48c4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should have thanked you before our farewell.",
+     "img": "c4-p02-deb37eca",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The connection between those bookings finally makes sense.",
+     "img": "c4-p03-952db49d",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "A software mistake brought you both to the same room.",
+     "img": "c4-p04-987cadb5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I’m glad we chose to help instead of complaining.",
+     "img": "c4-p05-c3d967ff",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "A farewell feels easier when another visit is planned.",
+     "img": "c4-p06-ed199b7d",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Next spring, we can bring another sunflower cake.",
+     "img": "c4-p07-01f1192f",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "We can decorate the lobby with their photograph.",
+     "img": "c4-p08-4380c101",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Let’s keep the bell where everyone can see it.",
+     "img": "c4-p09-18356028",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Would you like to plan another trip together?",
+     "img": "c4-p10-8e645caa",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Only if you book two different rooms this time.",
+     "img": "c4-p11-8aab7a33",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "One step at a time, starting with coffee.",
+     "img": "c4-p12-5ab05937",
+     "h": 810
+    }
+   ],
+   "words": [
+    "future",
+    "farewell",
+    "connection",
+    "lobby"
+   ],
+   "quiz": [
+    {
+     "q": "What caused the double booking?",
+     "options": [
+      "A software mistake",
+      "A lost key",
+      "A late train"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"A software mistake brought you both to the same room.\""
+    },
+    {
+     "q": "When will the sisters meet again?",
+     "options": [
+      "Tomorrow",
+      "Next spring",
+      "Next winter"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"Next spring, we can bring another sunflower cake.\""
+    },
+    {
+     "q": "What does Emma request for the next trip?",
+     "options": [
+      "One suitcase",
+      "A bigger cake",
+      "Two different rooms"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Only if you book two different rooms this time.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "Where is the bell now?"
+   },
+   "say": {
+    "q": "Say goodbye and suggest another visit.",
+    "a": [
+     "See you next spring.",
+     "Let’s meet again soon."
+    ]
+   }
+  }
+ ]
+}

@@ -16,7 +16,7 @@ status: ready
 ---
 Nếu bạn ôn TOEFL bằng tài liệu cũ, rất có thể bạn đang chuẩn bị cho một bài thi không còn tồn tại. Từ ngày 21/01/2026, TOEFL iBT chuyển sang định dạng mới với thay đổi khá lớn: thời gian ngắn hơn, đề thích ứng theo năng lực, thang điểm mới và nhiều dạng câu hỏi hoàn toàn khác. Bài này tóm tắt những gì bạn cần biết về **TOEFL iBT 2026** và cách điều chỉnh kế hoạch ôn cho phù hợp.
 
-(Nhãn hiệu TOEFL thuộc về ETS. Lexkite không liên kết với ETS; mọi đề luyện tập trong ứng dụng đều do Lexkite tự soạn.)
+(Nhãn hiệu TOEFL thuộc về ETS. Lexkite không liên kết với ETS; mọi đề luyện tập trong ứng dụng đều do Lexkite tự soạn.) Muốn hiểu kỹ phần nói, anh/chị đọc thêm bài [TOEFL Speaking 2026: cấu trúc và cách ôn](/vi/blog/toefl-speaking-2026-cau-truc-va-cach-on/) với các dạng nhiệm vụ cụ thể.
 
 ## TOEFL iBT 2026 thay đổi những gì?
 

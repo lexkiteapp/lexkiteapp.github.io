@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Xưởng nội dung – CLI cho content-factory.yml (docs/CONTENT-FACTORY.md).
-//   node scripts/factory/run.mjs --plan [--area all|comm|grammar] [--max 4] [--n 25] [--pilot]  → in JSON ma trận {include:[{area,kind,shard,shards}]}
+//   node scripts/factory/run.mjs --plan [--area all|comm|grammar] [--kind k] [--max 4] [--n 25] [--pilot]  → in JSON ma trận {include:[{area,kind,shard,shards}]}
 //   node scripts/factory/run.mjs --area comm --kind functions [--n 25] [--shard 0 --shards 1] [--dry] → out/factory/<area>-<kind>-s<shard>.json
 // Số lô/đêm (kind có thể đặt K.max riêng) = khoảng trống (chuẩn − có) / n, trần --max mỗi kind, và runner rảnh: tổng shard ≤ 40 − job đang chạy − 16 (giữ ≥ 16 trống, docs/CI-RUNNERS.md).
 import { runBatch, wj, OUTDIR, loadState, pick, loadKinds, AREAS } from './lib.mjs';
@@ -13,7 +13,7 @@ if (has('plan')) {
   const areas = opt('area', 'all') === 'all' ? AREAS : [opt('area')], N = +opt('n', 25), MAX = has('pilot') ? 1 : +opt('max', 4), state = loadState();
   let busy = TOTAL; try { busy = await busyJobs(process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io', process.env.GITHUB_TOKEN); } catch (e) { console.error(`plan: không đọc được số job (${e.message}) → coi như bận hết`); }
   const free = Math.max(1, TOTAL - busy - KEEP_FREE), want = [];
-  for (const area of areas) for (const K of Object.values(await loadKinds(area))) {
+  for (const area of areas) for (const K of Object.values(await loadKinds(area)).filter(k => !opt('kind') || k.kind === opt('kind'))) {
     const gap = Math.max(0, K.std - K.have()), left = pick(K, { n: 1e9, state }).length;
     const shards = Math.min(has('pilot') ? 1 : (K.max || MAX), Math.ceil(Math.min(gap, left) / N));
     console.error(`plan ${area}/${K.kind}: có ${K.have()}/${K.std} · hạt giống còn ${left} → ${shards} lô`);

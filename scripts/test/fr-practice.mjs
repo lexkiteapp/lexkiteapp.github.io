@@ -19,7 +19,7 @@ ok(typeof App.espr === 'function', 'App.espr có');
 await App.espr('A1', undefined, 'fr'); await tick(50);
 ok(w.FRX && w.FRX.dr && loaded.some(s => /gx-/.test(s)), 'dữ liệu cpack/fr: câu hỏi (trong gói espr) + giải thích theo ngôn ngữ');
 ok($('#lsn.lsn-v2') && $('#lsnBub') && $('#lsnCheck'), 'khung Stitch lesson-question dựng');
-const DR = w.FRX.dr.A1, find = () => { const txt = $('#lsnBub').textContent.replace(/\s+/g, ' '); return DR.find(it => { const [a, b] = it[2].split('___'); return txt.includes(a.trim()) && txt.includes(b.trim()) && ($('#lsnIn') ? it[0] === 'c' : it[0] === 'g'); }); };
+const DR = w.FRX.dr.A1, find = () => { const txt = $('#lsnBub').textContent.replace(/\s+/g, ' '); const all = DR.filter(it => { const [a, b] = it[2].split('___'); return txt.includes(a.trim()) && txt.includes(b.trim()) && ($('#lsnIn') ? it[0] === 'c' : it[0] === 'g'); }), opts = [...w.document.querySelectorAll('#lsnBody .lsn-opt')].map(o => o.dataset.o); return (opts.length ? all.find(it => opts.includes(it[3])) : null) || all[0]; }; // cùng khung câu có thể khớp nhiều mục → chọn mục có đáp án trong phương án
 // Xếp câu (b, docs/TARGET-PARITY.md P1): tìm câu theo bản dịch + bộ thẻ, xếp đúng (hoặc giữ thứ tự xáo khi cố sai)
 const fullOf = it => it[2].replace('___', it[3]).replace(/\s*\([^)]*\)/, '').trim(), sortT = a => a.slice().sort().join('|');
 const solveBuild = (DR, wrong) => {

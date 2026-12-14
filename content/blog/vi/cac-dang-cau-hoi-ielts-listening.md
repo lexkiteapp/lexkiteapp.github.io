@@ -102,6 +102,8 @@ Khi đề yêu cầu chọn nhiều đáp án, thứ tự các phương án thư
 
 Đây là đoạn băng tự viết: "A lot of visitors take the evening cruise because the sunset is beautiful, but I'd suggest the lunchtime trip. It costs a little less, and you stop at the fish market, which the evening boat skips." Câu hỏi: *Why does the speaker recommend the lunchtime trip?* Các phương án: A the sunset is beautiful, B the boat is faster, C it stops at the market, D it is more crowded. Từ *sunset* xuất hiện, nhưng nó thuộc về chuyến buổi tối nên A là bẫy. Phương án B không được nhắc, D là suy diễn, còn C khớp với *you stop at the fish market*. Bạn chỉ chắc chắn sau khi nghe hết câu.
 
+Phần trắc nghiệm còn nhiều bẫy hơn ví dụ trên, nên anh/chị có thể đọc thêm bài [IELTS Listening câu hỏi trắc nghiệm](/vi/blog/ielts-listening-cau-hoi-trac-nghiem/).
+
 ## Dạng matching
 
 Ở dạng này bạn nối các mục, ví dụ người nói với ý kiến, với một danh sách phương án. Băng thường đi theo thứ tự các mục bên trái, còn phương án bên phải có thể được nhắc theo thứ tự bất kỳ. Hãy đọc trước các phương án để nhận ra cách diễn đạt khác khi nghe. Ở đây kỹ năng diễn đạt lại sẽ phát huy; xem [cách paraphrase trong IELTS](/vi/blog/cach-paraphrase-trong-ielts/).
@@ -115,6 +117,8 @@ Từ vựng cần nắm: *opposite*, *next to*, *beside*, *in front of*, *behind
 ## Dạng điền câu và trả lời ngắn
 
 Các dạng này hỏi về sự kiện. Hãy đoán loại từ cần điền rồi nghe thông tin ở gần từ khóa của câu hỏi. Chú ý số nhiều (*machine* và *machines*) và sự hòa hợp chủ vị. Trước khi đi tiếp, kiểm tra lại giới hạn số từ.
+
+Bài [IELTS Listening điền vào câu](/vi/blog/ielts-listening-dien-vao-cau/) phân tích kỹ dạng này, từ giới hạn số từ đến bẫy diễn đạt lại.
 
 ## Các bẫy chung cho mọi dạng
 

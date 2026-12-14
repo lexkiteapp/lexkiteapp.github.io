@@ -1,0 +1,25 @@
+{
+  "_doc": "Tệp nặng không chạy ở runtime → kho ngoài (docs/STORAGE.md §2c). Tải/kiểm/đẩy bằng scripts/media/offrepo.mjs. Đổi nội dung: sửa thư mục → node scripts/media/offrepo.mjs push <bộ> → commit file này. Kho ngoài = bản sao off-site (docs/BACKUP.md).",
+  "repo": "lexkiteapp/lexkite-native-snapshots",
+  "sets": {
+    "cinema-bg": {
+      "dir": "web/cinema/bg",
+      "commit": "5be155f50610cd2c417a992748de65491796db0c",
+      "count": 59,
+      "sha256": "f8e44591fd1cbd552e35539dd305f2236da621e5b56e55dfeb0a3fa75ffd25be"
+    },
+    "stitch-v3": {
+      "dir": "brand/stitch/v3",
+      "commit": "5be155f50610cd2c417a992748de65491796db0c",
+      "count": 509,
+      "sha256": "7191d9dba1de479f0a302b7e5faa49c90d843d5ad93ca102b5f02fff3e268d2f"
+    },
+    "stitch-v2-png": {
+      "dir": "brand/stitch/v2",
+      "ext": ".png",
+      "commit": "57bfeb56880d6789e3bc58bea0b22470999abee1",
+      "count": 102,
+      "sha256": "13064ffd1f002032f32d516f1c062d0f41db6f751d9638211032629f879e1dcd"
+    }
+  }
+}

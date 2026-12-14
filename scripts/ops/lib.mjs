@@ -1,5 +1,6 @@
 // Dùng chung cho sao lưu/khôi phục (docs/ROLLBACK.md): sổ JSON, tải lên Kho Drive 2 bản, giữ N bản, cảnh báo Quản trị.
 // Không in khoá/token. Mọi gọi D1 đi qua /api/drive (HMAC LEXKITE_DRIVE_CLI_KEY) → cầu dao D1 của máy chủ áp dụng.
+import { execFileSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
@@ -8,8 +9,17 @@ import { distinctDrives } from '../footage/lib.mjs';
 export { arg, sleep, distinctDrives, sha256File, downloadCopy } from '../footage/lib.mjs';
 export const QUOTA = /quota-guard|d1-budget/;
 export const loadJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
+/** Sổ do bot ghi nằm ở nhánh `bot-state` (không làm main đổi – A2 06/12); đọc ở đó trước (cần `git fetch origin bot-state`), không có → bản trong cây làm việc. */
+export const BOT_STATE = 'bot-state', BOT_LEDGERS = ['infra/backups/code-mirror.json'];
+export function loadLedger(f, d, ref = 'refs/remotes/origin/' + BOT_STATE) {
+  const rel = path.relative(process.cwd(), path.resolve(f)).split(path.sep).join('/');
+  if (BOT_LEDGERS.includes(rel)) { try { return JSON.parse(execFileSync('git', ['show', `${ref}:${rel}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 26 })); } catch { /* chưa có nhánh → bản trong cây */ } }
+  return loadJson(f, d);
+}
 export function saveJson(f, o) { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f + '.tmp', JSON.stringify(o, null, 1) + '\n'); fs.renameSync(f + '.tmp', f); }
 export const summary = m => { console.log(m); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, m + '\n'); };
+/** Bỏ qua upload vì cầu dao D1 mà bản mới nhất đã quá hạn tuổi → chuỗi cảnh báo đỏ (`::error::` trên Actions), ngược lại ''. Không đổi hạn tuổi (xem backup-health STALE). */
+export const pausedStale = (label, at, maxDays, now = Date.now()) => { const d = at ? (now - Date.parse(at)) / 864e5 : Infinity; return d > maxDays ? `::error title=${label} quá tuổi::${label}: cầu dao D1 chặn upload nhưng bản mới nhất ${at ? d.toFixed(1) + ' ngày' : 'chưa có'} (hạn ${maxDays}) – chạy tay sau 00:00 UTC` : ''; };
 export const isoWeek = (d = new Date()) => { const t = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())), n = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - n); const y0 = new Date(Date.UTC(t.getUTCFullYear(), 0, 1)); return `${t.getUTCFullYear()}-W${String(Math.ceil(((t - y0) / 864e5 + 1) / 7)).padStart(2, '0')}`; };
 export const stamp = (d = new Date()) => d.toISOString().slice(0, 10).replace(/-/g, '');
 export const sha256Buf = b => crypto.createHash('sha256').update(b).digest('hex');

@@ -3,6 +3,7 @@
 import { rateFor } from './lib/perf-calibrate.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
 import { apiOffline } from './lib/api-offline.mjs';
+import { appSrc } from './lib/app-src.mjs';
 const FPS_MIN = 50; // ngưỡng fps – KHÔNG hạ (scripts/test/ci-policy.mjs chặn); phép đo bền hơn thay vì nới ngưỡng
 const A = process.argv.slice(2), BROWSER = A.includes('--browser'), OUT = A.includes('--out') ? A[A.indexOf('--out') + 1] : 'out/story-stage';
 const errs = [], rd = f => fs.readFileSync(f, 'utf8'), ok = (c, m) => { if (!c) errs.push(m); };
@@ -10,7 +11,7 @@ const errs = [], rd = f => fs.readFileSync(f, 'utf8'), ok = (c, m) => { if (!c) 
 const lum = h => { const v = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(c => (c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4)); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
 export const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
 // ---------- 1) tĩnh ----------
-const css = rd('web/css/story-stage.css'), js = rd('web/js/lesson/story-stage.js'), ui = rd('web/js/lesson/ui.js'), tj = rd('web/js/lesson/teacher.js'), app = rd('web/js/app.js'), sw = rd('web/sw.js');
+const css = rd('web/css/story-stage.css'), js = rd('web/js/lesson/story-stage.js'), ui = rd('web/js/lesson/ui.js'), tj = rd('web/js/lesson/teacher.js'), app = appSrc(), sw = rd('web/sw.js');
 for (const f of ['lesson/story-stage.js', 'lesson/ui.js', 'lesson/teacher.js']) ok(rd('web/js/' + f) === rd('extension/app/js/' + f), `bản sao add-on lệch: ${f}`);
 ok(rd('web/css/story-stage.css') === rd('extension/app/css/story-stage.css'), 'bản sao add-on lệch: css/story-stage.css');
 // tải lười: không vào khung app / SW SHELL / gói bài học
@@ -80,6 +81,12 @@ async function browser() {
       const ov = await page.evaluate(() => { const bs = [...document.querySelectorAll('.lsn-ln button, #lsnGo, header button, header a')].map(e => e.getBoundingClientRect().toJSON()).filter(r => r.width); const o = []; bs.forEach((a, i) => bs.slice(i + 1).forEach(b => { if (!(a.right <= b.left + 1 || b.right <= a.left + 1 || a.bottom <= b.top + 1 || b.bottom <= a.top + 1)) o.push([a, b]); })); return o.length; });
       ok(ov === 0, `${tag}: ${ov} cặp nút chồng nhau`);
       await page.evaluate(() => scrollTo(0, 0)); await page.screenshot({ path: `${OUT}/story-after-${tag}.png` });
+      { // truyện ngôn ngữ đích (docs/specs/target-stories.md): gói storyfr nạp theo ?story=fr-…, câu pháp lang=fr, dòng nghĩa theo ngôn ngữ mẹ đẻ, giọng/accent fr
+        const pf = await ctx.newPage(); pf.on('pageerror', e => jsErr.push(e.message)); await pf.goto(`${base}#/lesson/go?story=fr-cafe`, { waitUntil: 'load' }); await pf.waitForSelector('.ss-stage', { timeout: 15000 }).catch(() => {}); await pf.waitForTimeout(1500);
+        await pf.click('#lsnGo').catch(() => {}); await pf.waitForTimeout(800);
+        const fr = await pf.evaluate(() => { const p = document.querySelector('.lsn-ln p'); return { n: document.querySelectorAll('.lsn-ln').length, lang: p ? p.lang : '', txt: p ? p.textContent : '', gl: (document.querySelector('.lsn-ln .lsn-gl') || {}).textContent || '' }; });
+        ok(fr.n >= 1 && fr.lang === 'fr' && /Bonjour/.test(fr.txt) && fr.gl.length > 3, `${tag}: truyện fr-cafe phải hiện câu pháp (lang=fr) + dòng nghĩa ${JSON.stringify(fr)}`);
+        await pf.screenshot({ path: `${OUT}/story-fr-${tag}.png` }); await pf.close(); }
       await ctx.close();
       // ----- khung bài tập -----
       const c2 = await boot(br, scheme, dev.viewport, eng === 'webkit' ? { userAgent: dev.userAgent, hasTouch: true, isMobile: true } : {}), p2 = await c2.newPage();

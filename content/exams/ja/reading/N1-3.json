@@ -1,0 +1,671 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N1",
+ "batch": 3,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N1-3-n1-a2-1",
+   "ja-N1-3-n1-a3-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n1-a2",
+   "type": "medium",
+   "text": "十七字のパーミュテーション、コンビネーションが有限であるから俳句の数に限りがあるというようなことを言う人もあるが、それはたぶん数学というものを習いそこねたかと思われるような人たちの唱える俗説である。少なくも人間の思想が進化し新しい観念や概念が絶えず導入され、また人間の知恵が進歩して新しい事物が絶えず供給されている間は新しい俳句の種の尽きる心配は決してないであろう。\n話が少し横道にそれてしまったが、ここで言わんとしたことは、俳句が最短の詩形であるがために、その語彙の中に連想と暗示の極度な圧縮が必要であるということ、それからまたそういう圧縮が可能となるための基礎条件として日本人のような特異な自然観が必要であること、なおその上に環境条件として古来の短詩形の伝習によって圧縮が完成され、そうしてできあがった語彙の象徴的効力がそれぞれに分化限定されたこと、それらの条件が具備して、そこではじめて俳句という世界に類のない詩が成立したということである。\n以上は俳句の内容に関することであったがその五七五の定型についてもその成立が決して偶然でないことは次の所説から理解されようかと思う。",
+   "notes": [
+    {
+     "w": "唱える",
+     "r": "となえる"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "俳句の精神",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2513.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 24–26 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、俳句の数に限りがあるという説をどのように考えているか。",
+     "options": [
+      "数学的に正しく、これからの俳句の創作にも大きな制約となる説",
+      "一部の専門家のあいだで広く支持されている、根拠のある有力な説",
+      "数学を理解していない人たちの唱える俗説にすぎないとする",
+      "俳句の形式と語彙が今後もまったく変わらなければ成り立つ説だ"
+     ],
+     "answer": 2,
+     "evidence": "数学というものを習いそこねたかと思われるような人たちの唱える俗説である",
+     "why": {
+      "en": "(3) The author calls the claim that haiku are finite a vulgar belief held by people who failed to learn mathematics: 「習いそこねた人たちの唱える俗説」.",
+      "vi": "(3) Tác giả gọi quan điểm cho rằng số haiku có hạn là một quan niệm phổ biến nhưng thiếu căn cứ, do những người có lẽ chưa hiểu toán học đầy đủ nêu ra: 「習いそこねた人たちの唱える俗説」.",
+      "es": "(3) El autor llama a la idea de que los haiku son limitados una creencia vulgar de quienes no aprendieron bien matemáticas: 「習いそこねた人たちの唱える俗説」.",
+      "pt": "(3) O autor chama a ideia de que os haicais são limitados de crença vulgar de quem não aprendeu bem matemática: 「習いそこねた人たちの唱える俗説」.",
+      "fr": "(3) L'auteur qualifie l'idée que les haïkus sont en nombre limité de croyance populaire de gens qui n'ont pas bien appris les maths : 「習いそこねた人たちの唱える俗説」.",
+      "de": "(3) Der Autor nennt die Behauptung, Haiku seien zahlenmäßig begrenzt, einen Volksglauben von Leuten, die Mathematik nicht richtig gelernt haben: 「習いそこねた人たちの唱える俗説」.",
+      "id": "(3) Penulis menyebut anggapan bahwa jumlah haiku terbatas sebagai keyakinan awam orang yang tidak belajar matematika dengan benar: 「習いそこねた人たちの唱える俗説」.",
+      "th": "(3) ผู้เขียนเรียกความเห็นที่ว่าไฮกุมีจำนวนจำกัดว่าเป็นความเชื่อชาวบ้านของคนที่เรียนคณิตศาสตร์ไม่ถึงแก่น: 「習いそこねた人たちの唱える俗説」.",
+      "zh": "(3) 作者称俳句数量有限的说法是没学好数学的人所倡导的俗说：「習いそこねた人たちの唱える俗説」。",
+      "ja": "(3) 筆者は、俳句の数に限りがあるという説を、数学を習いそこねた人たちの唱える俗説と述べている。「唱える俗説」が根拠。",
+      "ko": "(3) 필자는 하이쿠의 수가 한정되어 있다는 설을 수학을 제대로 배우지 못한 사람들의 속설이라 말한다: 「習いそこねた人たちの唱える俗説」.",
+      "hi": "(3) लेखक हाइकु की संख्या सीमित होने के मत को गणित ठीक से न सीखने वालों की लोकधारणा कहता है: 「習いそこねた人たちの唱える俗説」.",
+      "ar": "(3) يصف الكاتب القول بأن عدد الهايكو محدود بأنه اعتقاد شائع لدى من لم يتعلموا الرياضيات جيدًا: 「習いそこねた人たちの唱える俗説」.",
+      "ru": "(3) Автор называет утверждение о конечности числа хайку расхожим мнением людей, плохо выучивших математику: 「習いそこねた人たちの唱える俗説」.",
+      "tr": "(3) Yazar, haiku sayısının sınırlı olduğu görüşünü matematiği iyi öğrenmemiş kişilerin bayağı bir inancı olarak niteler: 「習いそこねた人たちの唱える俗説」."
+     }
+    },
+    {
+     "id": "ja-N1-3-n1-a2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者によれば、俳句が世界に類のない詩として成立した条件は何か。",
+     "options": [
+      "外国の詩の技法を数多く取り入れて、語彙を急速に増やしてきたこと",
+      "特異な自然観と、短詩形の伝習による圧縮が重なったこと",
+      "五七五の定型を厳しく守る人が、昔から大勢いたということ",
+      "数学的な組み合わせの数が、十分に多かったということ"
+     ],
+     "answer": 1,
+     "evidence": "日本人のような特異な自然観が必要であること",
+     "why": {
+      "en": "(2) The author says haiku arose from a distinctive Japanese view of nature plus compression perfected by the tradition of short forms: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "vi": "(2) Tác giả nói haiku ra đời nhờ cách nhìn thiên nhiên đặc biệt của người Nhật và sự cô đọng được hoàn thiện qua truyền thống thơ ngắn: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "es": "(2) El autor dice que el haiku surgió de una visión japonesa peculiar de la naturaleza y de la compresión perfeccionada por la tradición de formas breves: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "pt": "(2) O autor diz que o haicai surgiu de uma visão japonesa peculiar da natureza e da compressão aperfeiçoada pela tradição das formas curtas: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "fr": "(2) L'auteur explique que le haïku est né d'une vision japonaise singulière de la nature et d'une compression perfectionnée par la tradition des formes brèves : 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "de": "(2) Der Autor sagt, das Haiku entstand aus der besonderen japanischen Naturauffassung und der durch die Tradition kurzer Formen vollendeten Verdichtung: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "id": "(2) Penulis menyatakan haiku lahir dari pandangan alam khas Jepang dan pemadatan yang disempurnakan oleh tradisi bentuk puisi pendek: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "th": "(2) ผู้เขียนกล่าวว่าไฮกุเกิดจากมุมมองธรรมชาติอันเป็นเอกลักษณ์ของญี่ปุ่นและการย่อความที่สมบูรณ์ด้วยธรรมเนียมกวีสั้น: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "zh": "(2) 作者说俳句的成立源于日本人特有的自然观，以及由短诗形传统而完成的压缩：「特異な自然観」「伝習によって圧縮が完成され」。",
+      "ja": "(2) 筆者は、日本人の特異な自然観と、短詩形の伝習による圧縮の完成を俳句成立の条件としている。「特異な自然観」「圧縮が完成され」が根拠。",
+      "ko": "(2) 필자는 하이쿠가 일본인 특유의 자연관과 짧은 시형의 전통으로 완성된 압축에서 성립했다고 말한다: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "hi": "(2) लेखक कहता है कि हाइकु जापानियों के विशिष्ट प्रकृति-दृष्टिकोण और लघु काव्य-परंपरा से पूर्ण हुए संक्षेपण से बना: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "ar": "(2) يقول الكاتب إن الهايكو نشأ من نظرة يابانية فريدة إلى الطبيعة ومن ضغط اكتمل بتقاليد الأشكال الشعرية القصيرة: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "ru": "(2) Автор говорит, что хайку возникло из особого японского взгляда на природу и сжатия, доведённого до совершенства традицией кратких форм: 「特異な自然観」「伝習によって圧縮が完成され」.",
+      "tr": "(2) Yazar, haikunun Japonlara özgü doğa anlayışından ve kısa şiir biçimleri geleneğiyle olgunlaşan sıkıştırmadan doğduğunu söyler: 「特異な自然観」「伝習によって圧縮が完成され」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-a3",
+   "type": "medium",
+   "text": "一階から二階へ人を運ぶためにエスカレーターを運転している時がある。ある人は間違えてこれをライスカレーといった。これはあまり気持ちのいい物ではない。あの手すりの上をすべって行くゴムの帯もなんだか蛇のようで気味が悪いと言った人もある。自分はある日ここで妙な連想を起こした事がある。自分の子供を小学校へ入れてやると、いつのまにか文字を覚える算術を覚える、六年ぐらいはまたたくまにたって、子供はいつのまにかひとかど小さい学者になっている、実にありがたいものだと思わないではいられない。ちょうどエスカレーターの最下段に押して入れてやれば、あとはひとりで、少なくも二階までは持って行ってくれるのと同じようなものである。このごろは中学や高等学校の入学がだいぶ困難になって来たが、それでも一度入学さえすればとにかく無事にせり上がって行くのが通例である。これから見ると、昔の人は、不完全な寺子屋の階段を手を引いてもらってやっと上がると、それから先は自分で階段を刻んだり、蔓にすがって絶壁をよじるような思いをしなければならなかった。それで大概の人は途中で思い切ってしまっただろうが、登りつめた人の腕や足は鉄のようにきたえられたに相違ない。",
+   "notes": [
+    {
+     "w": "蔓",
+     "r": "つる"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "丸善と三越",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2437.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 32–32 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a3-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者がエスカレーターから連想した、子供の教育についての考えとして最も適切なものはどれか。",
+     "options": [
+      "学校に入れば子供は自然に学問を身につけていく点",
+      "エスカレーターの帯が蛇のようで気味が悪いと感じる点",
+      "中学や高等学校の入学が昔よりずっとやさしくなった点",
+      "子供が親の手を借りずに一人で二階まで上がれてしまう点"
+     ],
+     "answer": 0,
+     "evidence": "あとはひとりで、少なくも二階までは持って行ってくれるのと同じようなものである",
+     "why": {
+      "en": "(1) Once the child enters school, learning carries on by itself, like an escalator that takes you upstairs: 'あとはひとりで…持って行ってくれる'.",
+      "vi": "(1) Một khi đã vào trường, việc học tự đưa trẻ đi tiếp như thang cuốn đưa lên lầu: 'あとはひとりで…持って行ってくれる'.",
+      "es": "(1) Una vez en la escuela, el aprendizaje avanza solo, como una escalera mecánica que sube: 'あとはひとりで…持って行ってくれる'.",
+      "pt": "(1) Depois de entrar na escola, o aprendizado segue sozinho, como a escada rolante que leva ao andar de cima: 'あとはひとりで…持って行ってくれる'.",
+      "fr": "(1) Une fois à l'école, l'enfant progresse seul, comme sur un escalator qui monte : 'あとはひとりで…持って行ってくれる'.",
+      "de": "(1) Ist das Kind erst in der Schule, geht das Lernen wie auf einer Rolltreppe von selbst weiter: 'あとはひとりで…持って行ってくれる'.",
+      "id": "(1) Begitu masuk sekolah, belajar berjalan sendiri seperti eskalator yang membawa ke atas: 'あとはひとりで…持って行ってくれる'.",
+      "th": "(1) เมื่อเด็กเข้าโรงเรียนแล้ว การเรียนก็ไปเองเหมือนบันไดเลื่อนที่พาขึ้นไป: 'あとはひとりで…持って行ってくれる'",
+      "zh": "(1) 孩子一旦入学,学业就像自动扶梯一样自行向上:'あとはひとりで…持って行ってくれる'。",
+      "ja": "(1) 入学さえすれば、あとは自動的に学問が進むエスカレーターと同じだと述べている。「あとはひとりで…持って行ってくれる」が根拠。",
+      "ko": "(1) 학교에 들어가면 에스컬레이터처럼 학업이 저절로 이어진다: 'あとはひとりで…持って行ってくれる'.",
+      "hi": "(1) स्कूल में दाखिले के बाद पढ़ाई एस्केलेटर की तरह अपने आप आगे बढ़ती है: 'あとはひとりで…持って行ってくれる'।",
+      "ar": "(1) بعد دخول المدرسة يتقدم التعلم تلقائيا مثل السلم الكهربائي: 'あとはひとりで…持って行ってくれる'.",
+      "ru": "(1) Поступив в школу, ребенок учится как бы сам, словно эскалатор везет вверх: 'あとはひとりで…持って行ってくれる'.",
+      "tr": "(1) Çocuk okula girince öğrenme yürüyen merdiven gibi kendiliğinden ilerler: 'あとはひとりで…持って行ってくれる'."
+     }
+    },
+    {
+     "id": "ja-N1-3-n1-a3-2",
+     "section": "read",
+     "type": "medium",
+     "q": "昔の人について、筆者はどのように考えているか。",
+     "options": [
+      "寺子屋で十分に教わったので、ほとんど苦労せず学問を修めた",
+      "途中で思い切る人がいなかったので、みなが立派な学者になった",
+      "手を引いてもらえなかったために、学問を好きになれなかった",
+      "苦労して登りつめた人は、心身が強く鍛えられたに違いない"
+     ],
+     "answer": 3,
+     "evidence": "登りつめた人の腕や足は鉄のようにきたえられたに相違ない",
+     "why": {
+      "en": "(4) Those who climbed through hardship became strong: 'きたえられたに相違ない' (their arms and legs were forged like iron).",
+      "vi": "(4) Người leo lên bằng gian khổ ắt được tôi luyện cứng cáp: 'きたえられたに相違ない' (tay chân như sắt).",
+      "es": "(4) Quien subió con esfuerzo salió templado: 'きたえられたに相違ない' (brazos y piernas como el hierro).",
+      "pt": "(4) Quem subiu com esforço saiu fortalecido: 'きたえられたに相違ない' (braços e pernas como ferro).",
+      "fr": "(4) Ceux qui ont gravi l'échelle dans l'effort en sont sortis endurcis : 'きたえられたに相違ない'.",
+      "de": "(4) Wer sich unter Mühen hocharbeitete, wurde abgehärtet: 'きたえられたに相違ない' (Arme und Beine wie Eisen).",
+      "id": "(4) Mereka yang mendaki dengan susah payah menjadi tangguh: 'きたえられたに相違ない' (lengan dan kaki sekeras besi).",
+      "th": "(4) ผู้ที่ไต่ขึ้นมาด้วยความยากลำบากย่อมถูกฝึกให้แข็งแกร่ง: 'きたえられたに相違ない'",
+      "zh": "(4) 历经艰辛攀登上去的人必定被锤炼得强健:'きたえられたに相違ない'(手脚如铁)。",
+      "ja": "(4) 苦労して登りつめた人は、腕や足が鉄のようにきたえられたに違いないと述べている。「きたえられたに相違ない」が根拠。",
+      "ko": "(4) 고생하며 끝까지 오른 사람은 단련되어 강해졌다: 'きたえられたに相違ない' (팔다리가 쇠처럼).",
+      "hi": "(4) कठिनाई से ऊपर चढ़ने वाले लोग मजबूत बने: 'きたえられたに相違ない' (हाथ-पैर लोहे जैसे)।",
+      "ar": "(4) من صعد بمشقة صار صلب العود: 'きたえられたに相違ない' (أذرع وأقدام كالحديد).",
+      "ru": "(4) Те, кто поднялся через трудности, закалились: 'きたえられたに相違ない' (руки и ноги как железо).",
+      "tr": "(4) Zorlukla yukarı çıkanlar sertleşmiştir: 'きたえられたに相違ない' (kol ve bacaklar demir gibi)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-a4",
+   "type": "medium",
+   "text": "猫もかわいそうであった。楽寝のできるのは子供らの学校へ行っている間だけである。まもなく休暇になるともう少しの暇もなくなった。大きい子らは小さい子らが三毛をおもちゃにしているのを見ると、かわいそうだから放してやれなどと言っていながら、すぐもう自分でからかっているのである。逃げて縁の下へでも隠れたらいいだろうと思うが、どこまでも従順に、いやいやながら無抵抗に自由にされているのがどうも少し残酷なように思われだした。実際だんだんにやせて来た時とは見違えるように細長くなるようであった。歩くにもなんだかひょろひょろするようだし、すわっている時でもからだがゆらゆらしていた。そして人間がするように居眠りをするのであった。猫が居眠りをするという事実が私には珍しかった。大きな発見でもしたような気がして人に話すと知っている人はみんな笑ったし、たまに知らない人があってもだれもこの事実をおもしろがらないようであった。しかし私は猫のこの挙動に映じた人間の姿態を熟視していると滑稽やら悲哀やらの混合した妙な心持ちになるのである。",
+   "notes": [
+    {
+     "w": "縁の下",
+     "r": "えんのした"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "ねずみと猫",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2335.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 44–44 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a4-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が猫の扱われ方を残酷だと感じ始めたのはなぜか。",
+     "options": [
+      "猫が子供から逃げて縁の下に隠れてばかりいるから",
+      "猫が叱られても全く反応しなくなってしまったから",
+      "猫が嫌がるのに無抵抗で、されるがままだから",
+      "猫が食事をもらえず、次第にやせてしまったから"
+     ],
+     "answer": 2,
+     "evidence": "どこまでも従順に、いやいやながら無抵抗に自由にされているのが",
+     "why": {
+      "en": "(3) The author finds it cruel that the cat is handled freely, unwilling yet without resisting (いやいやながら無抵抗に).",
+      "vi": "(3) Tác giả thấy tàn nhẫn vì con mèo dù không muốn vẫn không chống cự, để mặc bị chơi đùa (いやいやながら無抵抗に).",
+      "es": "(3) El autor lo ve cruel porque el gato, aunque a disgusto, no se resiste y se deja manipular (いやいやながら無抵抗に).",
+      "pt": "(3) O autor acha cruel porque o gato, mesmo contrariado, não resiste e se deixa manusear (いやいやながら無抵抗に).",
+      "fr": "(3) L'auteur trouve cela cruel car le chat, à contrecœur, ne résiste pas et se laisse faire (いやいやながら無抵抗に).",
+      "de": "(3) Der Autor findet es grausam, weil die Katze widerwillig, aber ohne Gegenwehr alles mit sich machen lässt (いやいやながら無抵抗に).",
+      "id": "(3) Penulis merasa kejam karena kucing, meski tidak mau, tidak melawan dan membiarkan dirinya dipermainkan (いやいやながら無抵抗に).",
+      "th": "(3) ผู้เขียนรู้สึกว่าโหดร้าย เพราะแมวไม่เต็มใจแต่ก็ไม่ขัดขืน ปล่อยให้ถูกเล่นตามใจ (いやいやながら無抵抗に)",
+      "zh": "(3) 作者觉得残酷，是因为猫虽然不情愿却毫不反抗，任人摆布（いやいやながら無抵抗に）。",
+      "ja": "(3) 猫は嫌がりながらも抵抗せず、されるがままになっており、筆者はそれを残酷だと感じている（いやいやながら無抵抗に）。",
+      "ko": "(3) 고양이가 싫어하면서도 저항하지 않고 하는 대로 당하는 것을 작가는 잔혹하게 느낀다 (いやいやながら無抵抗に).",
+      "hi": "(3) लेखक को क्रूर लगता है क्योंकि बिल्ली अनिच्छा से भी विरोध नहीं करती और सब सह लेती है (いやいやながら無抵抗に)।",
+      "ar": "(3) يرى الكاتب ذلك قسوة لأن القطة تتحمل كارهةً دون أن تقاوم (いやいやながら無抵抗に).",
+      "ru": "(3) Автор считает это жестоким: кошка неохотно, но без сопротивления позволяет делать с собой что угодно (いやいやながら無抵抗に).",
+      "tr": "(3) Yazar bunu zalimce bulur, çünkü kedi istemeyerek de olsa direnmez ve her şeye boyun eğer (いやいやながら無抵抗に)."
+     }
+    },
+    {
+     "id": "ja-N1-3-n1-a4-2",
+     "section": "read",
+     "type": "medium",
+     "q": "猫の居眠りについて、筆者はどう述べているか。",
+     "options": [
+      "知人が笑ったので、筆者も面白くないと思った",
+      "筆者には珍しかったが、周囲は面白がらなかった",
+      "子供たちから聞いて初めて猫の居眠りを知った",
+      "人間のような居眠りを見て、筆者は不愉快になった"
+     ],
+     "answer": 1,
+     "evidence": "猫が居眠りをするという事実が私には珍しかった",
+     "why": {
+      "en": "(2) The author found a cat dozing rare, but others did not find it interesting (私には珍しかった).",
+      "vi": "(2) Tác giả thấy mèo ngủ gật là điều hiếm lạ, còn người khác không thấy thú vị (私には珍しかった).",
+      "es": "(2) Al autor le parecía raro que un gato dormitara, pero los demás no lo hallaban interesante (私には珍しかった).",
+      "pt": "(2) O autor achava raro um gato cochilar, mas os outros não achavam interessante (私には珍しかった).",
+      "fr": "(2) L'auteur trouvait rare qu'un chat somnole, mais les autres n'y trouvaient aucun intérêt (私には珍しかった).",
+      "de": "(2) Dem Autor war ein dösender Kater neu, die anderen fanden es aber nicht interessant (私には珍しかった).",
+      "id": "(2) Penulis menganggap kucing mengantuk itu langka, tetapi orang lain tidak menganggapnya menarik (私には珍しかった).",
+      "th": "(2) ผู้เขียนรู้สึกว่าแมวสัปหงกเป็นเรื่องแปลก แต่คนอื่นไม่เห็นว่าน่าสนใจ (私には珍しかった)",
+      "zh": "(2) 作者觉得猫打盹很稀奇，但周围的人并不觉得有趣（私には珍しかった）。",
+      "ja": "(2) 筆者には猫の居眠りが珍しかったが、周囲の人は面白がらなかった（私には珍しかった）。",
+      "ko": "(2) 작가에게는 고양이가 조는 것이 신기했지만 주변 사람들은 재미있어하지 않았다 (私には珍しかった).",
+      "hi": "(2) लेखक को बिल्ली का ऊँघना अनोखा लगा, पर दूसरों को यह दिलचस्प नहीं लगा (私には珍しかった)।",
+      "ar": "(2) وجد الكاتب نعاس القطة أمرًا نادرًا، لكن الآخرين لم يجدوه ممتعًا (私には珍しかった).",
+      "ru": "(2) Автору было в новинку, что кошка дремлет, но другие не находили это интересным (私には珍しかった).",
+      "tr": "(2) Yazara kedinin uyuklaması ilginç geldi, ama diğerleri bunu ilginç bulmadı (私には珍しかった)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-a5",
+   "type": "medium",
+   "text": "ただし蟄眠期を終わった僕がどれだけ新しい生活に対してゆくことができるか、あるいはある予期をもって進められる生活が、その予期を思ったとおりに成就してくれるか、それらの点に行くとさらに見当がつかない。これらについても十分の研究なり覚悟なりをしておくのが、事の順序であり、必要であるかもしれないけれども、僕は実にそういう段になると合理的になりえない男だ。未来は未来の手の中にあるとしておこう。来たるべきものをして来たるべきものを処置させよう。\n結局僕の今度の生活の展開なり退縮なりは、全く僕一個に係った問題で、これが周囲に対していいことになるか、悪いことになるかはよくわからない。だけれども僕の人生哲学としては、僕は僕自身を至当に処理していくほかに、周囲に対しての本当に親切なやり方というものを見いだすことができない。僕自身を離れたところに何事かを成就しうると考える軽業のような仕事はできない。僕の従来の経験から割り出されたこの人生哲学がどこまで立証されるかは、僕の経験をさらに続行することによってのみ立証されることで、そのほかには立証のしようがないのだから仕方がない。",
+   "notes": [
+    {
+     "w": "蟄眠期",
+     "r": "ちつみんき"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "片信",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card208.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 4–5 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a5-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が周囲に対する親切について述べている考えとして、最も適切なものはどれか。",
+     "options": [
+      "自分自身をきちんと処理することが、本当の親切だと考えている。",
+      "周囲の人の望みを最優先にして行動することが、親切だと考えている。",
+      "周囲に迷惑をかけないよう、新しい生活を避けることが親切だと考えている。",
+      "自分の生活を後回しにして他人を助けることが、親切だと考えている。"
+     ],
+     "answer": 0,
+     "evidence": "僕は僕自身を至当に処理していくほかに、周囲に対しての本当に親切なやり方というものを見いだすことができない",
+     "why": {
+      "en": "(1) The author says he cannot find a truly kind way toward others apart from handling himself properly (「僕自身を至当に処理していく」).",
+      "vi": "(1) Tác giả nói ngoài việc xử lý bản thân cho thỏa đáng (「僕自身を至当に処理していく」) thì không có cách tử tế thật sự nào với xung quanh.",
+      "es": "(1) El autor dice que, aparte de manejarse a sí mismo como corresponde (「僕自身を至当に処理していく」), no halla otra forma de bondad real hacia los demás.",
+      "pt": "(1) O autor diz que, além de conduzir bem a si mesmo (「僕自身を至当に処理していく」), não encontra outra forma de bondade real com os outros.",
+      "fr": "(1) L'auteur dit qu'hors de bien se conduire lui-même (「僕自身を至当に処理していく」), il ne voit aucune vraie façon d'être bon envers autrui.",
+      "de": "(1) Der Autor sagt, außer sich selbst richtig zu führen (「僕自身を至当に処理していく」) kenne er keine wirklich freundliche Art gegenüber anderen.",
+      "id": "(1) Penulis menyatakan selain mengurus dirinya sendiri dengan semestinya (「僕自身を至当に処理していく」), ia tak menemukan kebaikan sejati bagi sekitarnya.",
+      "th": "(1) ผู้เขียนบอกว่านอกจากจัดการตัวเองให้เหมาะสม (「僕自身を至当に処理していく」) ก็ไม่พบวิธีใจดีต่อคนรอบข้างที่แท้จริง",
+      "zh": "(1) 作者说,除了妥善处理自己(「僕自身を至当に処理していく」),找不到对周围真正亲切的做法。",
+      "ja": "(1) 筆者は「僕自身を至当に処理していく」ほかに、周囲への本当の親切な方法は見いだせないと述べている。",
+      "ko": "(1) 필자는 자기 자신을 마땅히 처리하는 것(「僕自身を至当に処理していく」) 외에 주변에 대한 진정한 친절은 찾을 수 없다고 한다.",
+      "hi": "(1) लेखक कहता है कि खुद को ठीक से संभालने (「僕自身を至当に処理していく」) के सिवा दूसरों के प्रति सच्ची भलाई का तरीका नहीं मिलता।",
+      "ar": "(1) يقول الكاتب إنه لا يجد طريقة لطف حقيقية تجاه المحيطين سوى إدارة نفسه كما ينبغي (「僕自身を至当に処理していく」).",
+      "ru": "(1) Автор говорит, что кроме должного управления собой (「僕自身を至当に処理していく」) он не видит истинно доброго отношения к окружающим.",
+      "tr": "(1) Yazar, kendini yerli yerinde yönetmekten (「僕自身を至当に処理していく」) başka çevreye gerçek bir iyilik yolu bulamadığını söylüyor."
+     }
+    },
+    {
+     "id": "ja-N1-3-n1-a5-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が自分の人生哲学の正しさについて述べていることはどれか。",
+     "options": [
+      "十分な研究と覚悟をすれば、事前にその正しさを確かめられる。",
+      "周囲の人々が認めてくれれば、正しさは自然に証明される。",
+      "過去の経験だけで、すでに正しさは十分に立証されている。",
+      "経験を続けることでしか、正しさは確かめられない。"
+     ],
+     "answer": 3,
+     "evidence": "僕の経験をさらに続行することによってのみ立証されることで",
+     "why": {
+      "en": "(4) The author says it can be proved only by continuing his experience (「経験をさらに続行することによってのみ立証される」), so no other way exists.",
+      "vi": "(4) Tác giả nói chỉ có thể chứng minh bằng cách tiếp tục trải nghiệm (「経験をさらに続行することによってのみ立証される」), không còn cách khác.",
+      "es": "(4) El autor dice que solo se prueba continuando su experiencia (「経験をさらに続行することによってのみ立証される」); no hay otra vía.",
+      "pt": "(4) O autor diz que só se prova prosseguindo a experiência (「経験をさらに続行することによってのみ立証される」); não há outro meio.",
+      "fr": "(4) L'auteur dit que cela ne se prouve qu'en poursuivant l'expérience (「経験をさらに続行することによってのみ立証される」), sans autre moyen.",
+      "de": "(4) Der Autor sagt, es lasse sich nur durch weitere Erfahrung beweisen (「経験をさらに続行することによってのみ立証される」), anders nicht.",
+      "id": "(4) Penulis menyatakan hanya terbukti dengan melanjutkan pengalaman (「経験をさらに続行することによってのみ立証される」), tak ada cara lain.",
+      "th": "(4) ผู้เขียนบอกว่าพิสูจน์ได้ก็ต่อเมื่อดำเนินประสบการณ์ต่อไป (「経験をさらに続行することによってのみ立証される」) ไม่มีทางอื่น",
+      "zh": "(4) 作者说只有继续积累经验才能证明(「経験をさらに続行することによってのみ立証される」),别无他法。",
+      "ja": "(4) 筆者は「経験をさらに続行することによってのみ立証される」と述べ、他に確かめる方法はないとしている。",
+      "ko": "(4) 필자는 경험을 더 계속함으로써만 입증된다(「経験をさらに続行することによってのみ立証される」)고 하며 다른 방법은 없다고 한다.",
+      "hi": "(4) लेखक कहता है कि यह केवल अनुभव जारी रखने से ही सिद्ध होगा (「経験をさらに続行することによってのみ立証される」), और कोई उपाय नहीं।",
+      "ar": "(4) يقول الكاتب إن ذلك لا يثبت إلا بمواصلة تجربته (「経験をさらに続行することによってのみ立証される」) ولا سبيل آخر.",
+      "ru": "(4) Автор говорит, что это доказывается лишь продолжением опыта (「経験をさらに続行することによってのみ立証される」), иного пути нет.",
+      "tr": "(4) Yazar bunun ancak deneyimi sürdürerek kanıtlanabileceğini söylüyor (「経験をさらに続行することによってのみ立証される」), başka yol yok."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-a6",
+   "type": "medium",
+   "text": "街上を往来している人間の数についてある統計を取ってみると、その結果は、個々の人間もあたかも無生のガス分子ででもあると同様な統計的分布を示す事が証明される。もし人間以外のあるものが他の世界からこれら街上の人間についてただこのような統計的分布に関係した事がらのみを観察していたならば、そのものの目には、人間は無生の微分子としか見えないであろう。そうして、その同じ微分子が、一方で有機的な国家社会的の機関を構成しているのを見てその有機体の生命の起原を疑い怪しむに相違ない。\nこのアナロジーから喚起される一つの空想は、もしや生命の究極の種が一つ一つの物質分子の中にすでに備わっているのではないかという事である。物理学者はおそらくただその統計的の現われのみを観察しているのではないだろうか、そうして無生の微粒と思っているものが生物という国家を作り社会を組織しているのに会って驚き怪しんでいるのではないだろうか。\n同一元素の分子の個々のものに個性の可能性を認めようとした人は前にもあった。ついでに原子個々にそれぞれ生命を付与する事によって科学の根本に横たわる生命と物質の二元をひとまとめにする事はできないものだろうか。",
+   "notes": [
+    {
+     "w": "喚起される",
+     "r": "かんきされる"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "備忘録",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2455.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 59–61 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a6-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が、人間の統計的な分布の類推から思いついた空想とは、どのようなものか。",
+     "options": [
+      "生物の数が増えると、統計的な分布が乱れて予測できなくなるという考え",
+      "物理学者が観察を重ねれば、生命の起原はいずれ解明されるという考え",
+      "生命の種が、一つ一つの分子の中にすでにあるかもしれないという考え",
+      "人間の社会は、無生の分子の集まりから偶然に作られたという考え"
+     ],
+     "answer": 2,
+     "evidence": "もしや生命の究極の種が一つ一つの物質分子の中にすでに備わっているのではないかという事である",
+     "why": {
+      "en": "(3) The author imagines that the ultimate seed of life may already exist in each material molecule: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "vi": "(3) Tác giả hình dung hạt giống tối hậu của sự sống có thể đã sẵn có trong từng phân tử vật chất: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "es": "(3) El autor imagina que la semilla última de la vida quizá ya esté en cada molécula de materia: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "pt": "(3) O autor imagina que a semente última da vida talvez já exista em cada molécula de matéria: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "fr": "(3) L'auteur imagine que la graine ultime de la vie est peut-être déjà dans chaque molécule de matière : 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "de": "(3) Der Autor stellt sich vor, dass der letzte Keim des Lebens schon in jedem Stoffmolekül steckt: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "id": "(3) Penulis membayangkan bahwa benih terakhir kehidupan mungkin sudah ada di setiap molekul materi: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "th": "(3) ผู้เขียนจินตนาการว่าเมล็ดพันธุ์สุดท้ายของชีวิตอาจมีอยู่แล้วในโมเลกุลของสสารทุกตัว: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」",
+      "zh": "(3) 作者设想生命的终极种子也许早已存在于每一个物质分子之中:「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」。",
+      "ja": "(3) 筆者は、生命の究極の種がすでに一つ一つの物質分子の中に備わっているのではという空想を述べている。「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」とある。",
+      "ko": "(3) 필자는 생명의 궁극적인 씨앗이 이미 물질 분자 하나하나 안에 있을지 모른다고 상상한다: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "hi": "(3) लेखक कल्पना करता है कि जीवन का अंतिम बीज शायद हर पदार्थ-अणु में पहले से मौजूद है: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」।",
+      "ar": "(3) يتخيل الكاتب أن البذرة الأخيرة للحياة ربما موجودة أصلاً في كل جزيء مادي: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "ru": "(3) Автор допускает, что конечное семя жизни, возможно, уже есть в каждой молекуле вещества: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」.",
+      "tr": "(3) Yazar, yaşamın son tohumunun belki de her madde molekülünde zaten bulunduğunu düşünüyor: 「生命の究極の種が一つ一つの物質分子の中にすでに備わっている」."
+     }
+    },
+    {
+     "id": "ja-N1-3-n1-a6-2",
+     "section": "read",
+     "type": "medium",
+     "q": "この文章の最後で、筆者が問いかけていることは何か。",
+     "options": [
+      "原子の個性を細かく調べて、統計的な分布の法則を新しく見つけること",
+      "原子の一つ一つに生命を認め、生命と物質の二元を一つにすること",
+      "同一元素の分子に個性があることを、実験によって確かめてみること",
+      "国家や社会の仕組みを、物理学の統計の方法で説明し直してみること"
+     ],
+     "answer": 1,
+     "evidence": "原子個々にそれぞれ生命を付与する事によって科学の根本に横たわる生命と物質の二元をひとまとめにする事はできないものだろうか",
+     "why": {
+      "en": "(2) The author asks whether giving life to each atom could unify life and matter: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "vi": "(2) Tác giả hỏi liệu việc gán sự sống cho từng nguyên tử có thể hợp nhất sự sống và vật chất không: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "es": "(2) El autor pregunta si dar vida a cada átomo podría unificar vida y materia: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "pt": "(2) O autor pergunta se dar vida a cada átomo poderia unificar vida e matéria: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "fr": "(2) L'auteur se demande si donner la vie à chaque atome pourrait unifier vie et matière : 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "de": "(2) Der Autor fragt, ob man Leben und Materie vereinen könnte, indem man jedem Atom Leben zuschreibt: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "id": "(2) Penulis bertanya apakah memberi kehidupan pada tiap atom dapat menyatukan kehidupan dan materi: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "th": "(2) ผู้เขียนตั้งคำถามว่าการมอบชีวิตให้อะตอมแต่ละตัวจะรวมชีวิตกับสสารเป็นหนึ่งได้หรือไม่: 「生命と物質の二元をひとまとめにする事はできないものだろうか」",
+      "zh": "(2) 作者提问:赋予每个原子生命,能否把生命与物质的二元合而为一:「生命と物質の二元をひとまとめにする事はできないものだろうか」。",
+      "ja": "(2) 筆者は、原子一つ一つに生命を与えれば生命と物質の二元を一つにできないかと問う。「生命と物質の二元をひとまとめにする事はできないものだろうか」とある。",
+      "ko": "(2) 필자는 원자 하나하나에 생명을 부여하면 생명과 물질의 이원을 하나로 합칠 수 있지 않을까 묻는다: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "hi": "(2) लेखक पूछता है कि क्या हर परमाणु को जीवन देकर जीवन और पदार्थ के द्वैत को एक किया जा सकता है: 「生命と物質の二元をひとまとめにする事はできないものだろうか」।",
+      "ar": "(2) يتساءل الكاتب هل يمكن بمنح كل ذرة حياة أن نوحّد ثنائية الحياة والمادة: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "ru": "(2) Автор спрашивает, нельзя ли, наделив жизнью каждый атом, объединить дуализм жизни и материи: 「生命と物質の二元をひとまとめにする事はできないものだろうか」.",
+      "tr": "(2) Yazar, her atoma yaşam vererek yaşam ile maddenin ikiliğinin birleştirilip birleştirilemeyeceğini soruyor: 「生命と物質の二元をひとまとめにする事はできないものだろうか」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-a7",
+   "type": "medium",
+   "text": "それから、ずっと毎日電線のとんぼのからだの向きを注意して見たが、結局彼らの体向を支配する第一因子は風であるということになった。地上で人体には感じない程度の風でも巻き煙草に点火したのを頭上にかざしてみれば流向がわかる、その程度の風にとんぼは敏感に反応して常に頭を風に面するような態度を取るのである。\nもっとも、地上数メートルの間では風速は地面から上へと急激に増すから、電線の高さでは人間の感ずるよりはいくらか強い気流があるには相違ない。\n谷あいの土地であるから地形により数町はなれると風向がよほどちがう場合が多い。そういう場合に、いつでもまたどこでも、その時その場所の風に頭を向けている。時刻がだいたい同じなら太陽の方向は同じであると考えていいのであるから、太陽の影響は、もしいくらかあるにはあるとしてもそれは第二次的以下のものであるという結論になるのである。\nこの瑣末な経験はいろいろなことを自分に教えてくれた。\n最初気づいた時にはおそらく、微弱な風がちょうど偶然太陽の方向に流れていたであろう、それを考えないで、とんぼの尻をねじ向けたのは太陽だと早のみ込みをしてしまったのであった。",
+   "notes": [
+    {
+     "w": "瑣末",
+     "r": "さまつ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "三斜晶系",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2501.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 27–31 của bản Aozora (5 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a7-1",
+     "section": "read",
+     "type": "medium",
+     "q": "とんぼの体の向きを決める第一の要因について、筆者はどう結論づけたか。",
+     "options": [
+      "その場所の風向き",
+      "太陽が照っている方向",
+      "電線が張られた高さ",
+      "谷あいにある土地の形"
+     ],
+     "answer": 0,
+     "evidence": "結局彼らの体向を支配する第一因子は風であるということになった",
+     "why": {
+      "en": "(1) The author concludes the first factor governing the dragonflies' orientation is the wind: 「第一因子は風である」.",
+      "vi": "(1) Tác giả kết luận nhân tố hàng đầu quyết định hướng thân chuồn chuồn là gió: 「第一因子は風である」.",
+      "es": "(1) El autor concluye que el factor principal que determina la orientación de las libélulas es el viento: 「第一因子は風である」.",
+      "pt": "(1) O autor conclui que o fator principal da orientação das libélulas é o vento: 「第一因子は風である」.",
+      "fr": "(1) L'auteur conclut que le premier facteur de l'orientation des libellules est le vent : 「第一因子は風である」.",
+      "de": "(1) Der Autor schließt, dass der wichtigste Faktor für die Ausrichtung der Libellen der Wind ist: 「第一因子は風である」.",
+      "id": "(1) Penulis menyimpulkan faktor utama arah tubuh capung adalah angin: 「第一因子は風である」.",
+      "th": "(1) ผู้เขียนสรุปว่าปัจจัยหลักที่กำหนดทิศทางลำตัวแมลงปอคือลม: 「第一因子は風である」",
+      "zh": "(1) 作者得出结论：决定蜻蜓身体朝向的第一因素是风，原文「第一因子は風である」。",
+      "ja": "(1) 筆者は「第一因子は風である」と結論づけており、とんぼの体の向きを決める主因は風の向きだとわかる。",
+      "ko": "(1) 필자는 「第一因子は風である」라고 결론지어 잠자리 몸의 방향을 정하는 으뜸 요인이 바람이라고 밝힌다.",
+      "hi": "(1) लेखक निष्कर्ष देता है कि ड्रैगनफ़्लाई की दिशा तय करने वाला पहला कारक हवा है: 「第一因子は風である」।",
+      "ar": "(1) يستنتج الكاتب أن العامل الأول المحدد لاتجاه جسم اليعاسيب هو الريح: 「第一因子は風である」.",
+      "ru": "(1) Автор заключает, что главный фактор ориентации стрекоз — ветер: 「第一因子は風である」.",
+      "tr": "(1) Yazar, yusufçukların yönünü belirleyen ilk etkenin rüzgâr olduğu sonucuna varır: 「第一因子は風である」."
+     }
+    },
+    {
+     "id": "ja-N1-3-n1-a7-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が最初の観察を振り返って反省している点は何か。",
+     "options": [
+      "太陽の影響を最初から全く調べなかったこと",
+      "電線の高さを正確に測らないままだったこと",
+      "谷あいの土地ごとの風向を記録しなかったこと",
+      "風を考えず太陽が原因だと決めつけたこと"
+     ],
+     "answer": 3,
+     "evidence": "とんぼの尻をねじ向けたのは太陽だと早のみ込みをしてしまったのであった",
+     "why": {
+      "en": "(4) He regrets assuming without considering wind that the sun turned the dragonflies: 「太陽だと早のみ込みをしてしまった」.",
+      "vi": "(4) Ông hối tiếc vì không nghĩ đến gió mà đã vội cho rằng mặt trời là nguyên nhân: 「太陽だと早のみ込みをしてしまった」.",
+      "es": "(4) Lamenta haber supuesto sin pensar en el viento que el sol era la causa: 「太陽だと早のみ込みをしてしまった」.",
+      "pt": "(4) Ele lamenta ter presumido, sem considerar o vento, que o sol era a causa: 「太陽だと早のみ込みをしてしまった」.",
+      "fr": "(4) Il regrette d'avoir conclu trop vite, sans penser au vent, que le soleil était la cause : 「太陽だと早のみ込みをしてしまった」.",
+      "de": "(4) Er bedauert, ohne den Wind zu bedenken vorschnell die Sonne als Ursache angenommen zu haben: 「太陽だと早のみ込みをしてしまった」.",
+      "id": "(4) Ia menyesal karena tanpa memikirkan angin langsung menyimpulkan matahari penyebabnya: 「太陽だと早のみ込みをしてしまった」.",
+      "th": "(4) เขาเสียใจที่ไม่คิดถึงลมแล้วด่วนสรุปว่าดวงอาทิตย์เป็นสาเหตุ: 「太陽だと早のみ込みをしてしまった」",
+      "zh": "(4) 他反省自己没考虑风就草率断定是太阳造成的，原文「太陽だと早のみ込みをしてしまった」。",
+      "ja": "(4) 風を考えずに「太陽だと早のみ込みをしてしまった」と述べており、決めつけたことを反省している。",
+      "ko": "(4) 바람을 생각하지 않고 「太陽だと早のみ込みをしてしまった」라고 하여 성급히 태양 탓으로 단정한 것을 반성한다.",
+      "hi": "(4) वह पछताता है कि हवा पर विचार किए बिना जल्दबाज़ी में सूर्य को कारण मान लिया: 「太陽だと早のみ込みをしてしまった」।",
+      "ar": "(4) يندم على أنه افترض دون التفكير في الريح أن الشمس هي السبب: 「太陽だと早のみ込みをしてしまった」.",
+      "ru": "(4) Он сожалеет, что, не подумав о ветре, поспешно решил, что причина в солнце: 「太陽だと早のみ込みをしてしまった」.",
+      "tr": "(4) Rüzgârı düşünmeden güneşin neden olduğunu aceleyle varsaydığı için pişmanlık duyar: 「太陽だと早のみ込みをしてしまった」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-a8",
+   "type": "short",
+   "text": "一八七六―七七年の冬には、やはりフルードの弟子で、また親戚であった前記のマロックを助手として液体力学の実験をした。不思議なことにはこの時やった実験のことをすっかり忘れてしまって、四十一年後になって同様な実験をやることの提案をしている。\nタワーやマロックのような、自分で独立の研究の出来るような人は彼の助手としてはあまり適当でなかった。それで一八八〇年までは全く助手なしで独りで実験していた。しかし後ではやはり助手のなかった事を悔いた。",
+   "src": {
+    "kind": "aozora",
+    "work": "レーリー卿（Lord Rayleigh）",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card43083.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 33–34 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a8-1",
+     "section": "read",
+     "type": "short",
+     "q": "レーリー卿が一八八〇年まで助手を使わずに実験していたのはなぜか。",
+     "options": [
+      "助手を雇うだけの資金が足りなかったから",
+      "実験の内容を弟子に知られたくなかったから",
+      "独立して研究できる人は助手に向いていなかったから",
+      "以前の実験のことをすっかり忘れていたから"
+     ],
+     "answer": 2,
+     "evidence": "自分で独立の研究の出来るような人は彼の助手としてはあまり適当でなかった",
+     "why": {
+      "en": "(3) The text says people who could do independent research, like Tower and Mallock, were 'あまり適当でなかった' as his assistants, so he worked alone until 1880.",
+      "vi": "(3) Bài viết nêu những người có thể tự nghiên cứu độc lập như Tower và Mallock 'あまり適当でなかった' làm trợ lý, nên ông làm một mình đến 1880.",
+      "es": "(3) El texto dice que quienes podían investigar por su cuenta, como Tower y Mallock, 'あまり適当でなかった' como ayudantes, así que trabajó solo hasta 1880.",
+      "pt": "(3) O texto diz que pessoas capazes de pesquisa independente, como Tower e Mallock, 'あまり適当でなかった' como assistentes, por isso ele trabalhou sozinho até 1880.",
+      "fr": "(3) Le texte dit que les gens capables de recherche indépendante, comme Tower et Mallock, 'あまり適当でなかった' comme assistants ; il a donc travaillé seul jusqu'en 1880.",
+      "de": "(3) Der Text sagt, Leute mit eigener Forschungsfähigkeit wie Tower und Mallock seien 'あまり適当でなかった' als Assistenten, daher arbeitete er bis 1880 allein.",
+      "id": "(3) Teks menyatakan orang yang mampu meneliti mandiri seperti Tower dan Mallock 'あまり適当でなかった' sebagai asisten, sehingga ia bekerja sendiri sampai 1880.",
+      "th": "(3) บทความบอกว่าคนที่วิจัยได้เองอย่างทาวเวอร์และมัลล็อก 'あまり適当でなかった' เป็นผู้ช่วย เขาจึงทดลองคนเดียวจนถึงปี 1880",
+      "zh": "(3) 文中说像塔尔和马洛克那样能独立研究的人 'あまり適当でなかった' 当助手,所以他到1880年都独自做实验。",
+      "ja": "(3) 本文に「あまり適当でなかった」とあり、独立して研究できる人は助手に向かないため、一八八〇年まで一人で実験した。",
+      "ko": "(3) 본문에 독립적으로 연구할 수 있는 타워, 마록 같은 사람은 'あまり適当でなかった'고 하여 1880년까지 혼자 실험했다.",
+      "hi": "(3) पाठ कहता है कि स्वतंत्र शोध कर सकने वाले लोग 'あまり適当でなかった' सहायक के रूप में, इसलिए वे 1880 तक अकेले प्रयोग करते रहे।",
+      "ar": "(3) يذكر النص أن من يقدرون على البحث المستقل مثل تاور وماللوك 'あまり適当でなかった' كمساعدين، فعمل وحده حتى 1880.",
+      "ru": "(3) В тексте сказано, что самостоятельные исследователи вроде Тауэра и Маллока 'あまり適当でなかった' как ассистенты, поэтому до 1880 он работал один.",
+      "tr": "(3) Metin, Tower ve Mallock gibi bağımsız araştırma yapabilenlerin asistan olarak 'あまり適当でなかった' olduğunu söyler; bu yüzden 1880'e dek tek başına çalıştı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-a9",
+   "type": "short",
+   "text": "最後に来るお秀に関しては、ただ要領を一口でいう事ができた。お延から見ると、彼女はこの家の構造に最も不向に育て上げられていた。この断案にもう少しもったいをつけ加えて、心理的に翻訳すると、彼女とこの家庭の空気とはいつまで行っても一致しっこなかった。堀の母とお秀、お延は頭の中にこの二人を並べて見るたびに一種の矛盾を強いられた。しかし矛盾の結果が悲劇であるか喜劇であるかは容易に判断ができなかった。\n家と人とをこう組み合せて考えるお延の眼に、不思議と思われる事がただ一つあった。",
+   "src": {
+    "kind": "aozora",
+    "work": "明暗",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card782.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 3191–3192 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a9-1",
+     "section": "read",
+     "type": "short",
+     "q": "お延はお秀についてどのように考えているか。",
+     "options": [
+      "育った家の空気にすぐ馴染み、母とも心が通じ合っている人物だ",
+      "家庭の空気と最後まで合わず、家の造りに不向きな人物である",
+      "悲劇を招くほど強い意志を持ち、家の人々を支配している人物だ",
+      "堀の母とよく似ていて、お延に何の矛盾も感じさせない人物だ"
+     ],
+     "answer": 1,
+     "evidence": "彼女とこの家庭の空気とはいつまで行っても一致しっこなかった",
+     "why": {
+      "en": "(2) いつまで行っても一致しっこなかった: Her temperament never matched the household atmosphere; the text says it would not 'agree' however long it went on.",
+      "vi": "(2) いつまで行っても一致しっこなかった: Văn bản nói cô ấy và không khí gia đình này dù bao lâu cũng không hòa hợp, nên đây là đáp án đúng.",
+      "es": "(2) いつまで行っても一致しっこなかった: El texto dice que ella y el ambiente de esta familia nunca llegarían a encajar, por mucho que pasara el tiempo.",
+      "pt": "(2) いつまで行っても一致しっこなかった: O texto diz que ela e o clima desta família nunca chegariam a combinar, por mais que o tempo passasse.",
+      "fr": "(2) いつまで行っても一致しっこなかった: Le texte dit qu'elle et l'atmosphère de cette famille ne s'accorderaient jamais, quel que soit le temps passé.",
+      "de": "(2) いつまで行っても一致しっこなかった: Der Text sagt, dass sie und die Atmosphäre dieser Familie nie zueinander passen würden, egal wie lange es dauert.",
+      "id": "(2) いつまで行っても一致しっこなかった: Teks menyatakan bahwa dia dan suasana keluarga ini tidak akan pernah cocok, selama apa pun waktu berlalu.",
+      "th": "(2) いつまで行っても一致しっこなかった: ข้อความบอกว่าเธอกับบรรยากาศของบ้านนี้ไม่เคยเข้ากันได้เลย ไม่ว่าเวลาจะผ่านไปนานเท่าใด",
+      "zh": "(2) いつまで行っても一致しっこなかった: 文中说她与这个家庭的气氛无论过多久都无法一致,也就是始终不协调。",
+      "ja": "(2) いつまで行っても一致しっこなかった: 本文に「いつまで行っても一致しっこなかった」とあり、家庭の空気と調和しない人物だと分かる。",
+      "ko": "(2) いつまで行っても一致しっこなかった: 본문에 그녀와 이 가정의 분위기는 아무리 시간이 지나도 일치하지 않았다고 적혀 있다.",
+      "hi": "(2) いつまで行っても一致しっこなかった: पाठ कहता है कि वह और इस घर का माहौल कितना भी समय बीते कभी मेल नहीं खाते थे।",
+      "ar": "(2) いつまで行っても一致しっこなかった: يقول النص إنها وجو هذه الأسرة لن يتفقا مهما مرّ الوقت، فهي لا تنسجم مع البيت.",
+      "ru": "(2) いつまで行っても一致しっこなかった: В тексте сказано, что она и атмосфера этой семьи никогда не совпадут, сколько бы времени ни прошло.",
+      "tr": "(2) いつまで行っても一致しっこなかった: Metin, onunla bu ailenin havasının ne kadar zaman geçerse geçsin asla uyuşmayacağını söylüyor."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-a10",
+   "type": "short",
+   "text": "私の和製の蓄音機は二年ぐらい使った後に歯車の故障が起こって使用に堪えないものになってしまった。近所の時計屋などではどうしても直しきれなかった。もと買った店へ電話で掛け合ったら、取りには行かれないが持って来れば修繕してもいいという返事であった。買う時には店員まで付き添って雨の降る中を届けて来たのに、それでは少しおかしいとは思ったがどうにもならなかった。しかしはるばる持って行くのがおっくうなので長い間納戸のすみに押し込んだままになっていた。子供もおしまいにはあきらめて蓄音機の事は忘れてしまったようであった。",
+   "src": {
+    "kind": "aozora",
+    "work": "蓄音機",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2446.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 36–36 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-3-n1-a10-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が蓄音機を長い間納戸のすみに押し込んだままにしていた理由は何か。",
+     "options": [
+      "遠い店へ運ぶのが面倒だったから",
+      "店が修理を完全に断ってきたから",
+      "子供が蓄音機に興味を失ったから",
+      "近所の時計屋が直してくれたから"
+     ],
+     "answer": 0,
+     "evidence": "しかしはるばる持って行くのがおっくうなので長い間納戸のすみに押し込んだままになっていた",
+     "why": {
+      "en": "(1) The author says carrying it all the way there was a bother (おっくうなので), so it stayed shoved in the closet.",
+      "vi": "(1) Tác giả nói mang đi xa như vậy thật ngại (おっくうなので) nên cứ để nhét trong kho mãi.",
+      "es": "(1) El autor dice que llevarlo hasta allí le daba pereza (おっくうなので), así que quedó arrinconado en el trastero.",
+      "pt": "(1) O autor diz que levá-lo até lá dava preguiça (おっくうなので), por isso ficou largado no depósito.",
+      "fr": "(1) L'auteur dit que l'apporter jusque-là l'ennuyait (おっくうなので), donc il est resté relégué dans le débarras.",
+      "de": "(1) Der Autor sagt, es sei ihm lästig, es so weit zu tragen (おっくうなので), daher blieb es in der Kammer stehen.",
+      "id": "(1) Penulis berkata membawanya jauh-jauh itu merepotkan (おっくうなので), jadi terus disimpan di gudang.",
+      "th": "(1) ผู้เขียนบอกว่าขี้เกียจแบกไปไกล (おっくうなので) จึงเก็บยัดไว้ในห้องเก็บของนาน",
+      "zh": "(1) 作者说特意搬过去嫌麻烦(おっくうなので),所以一直塞在储藏室角落里。",
+      "ja": "(1) 本文に「おっくうなので」とあり、遠くまで持って行くのが面倒で納戸に入れたままにしていた。",
+      "ko": "(1) 본문에 おっくうなので라고 하여 멀리 가져가기가 귀찮아 창고에 넣어 두었다.",
+      "hi": "(1) लेखक कहता है कि इतनी दूर ले जाना झंझट था (おっくうなので), इसलिए वह कोठरी में पड़ा रहा।",
+      "ar": "(1) يقول الكاتب إن حمله إلى هناك كان مزعجًا (おっくうなので) فبقي مكدسًا في المخزن.",
+      "ru": "(1) Автор говорит, что тащить так далеко было лень (おっくうなので), поэтому он лежал в кладовой.",
+      "tr": "(1) Yazar oraya kadar taşımayı üşengeçlik verici buldu (おっくうなので), bu yüzden kilerde bırakıldı."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "_doc": "Bảng tối cho cambridge/hub (S0 nhập ref 06/12, Lexkite Kit Tactile Night, chỉ dùng màu có trong brand/tokens.json): nền #1D2F33, thẻ #162528, viền #33494F, chữ #D7E5E9/#A3B9B7, teal #5FD0C4/#2BA39A, CTA cam đặc #FF7A4D giữ nguyên (chữ #1A0E0B); sinh bằng quy tắc theo vai trò (nền/chữ/viền/bóng) từ bản sáng, kiểm tương phản bằng stitch-refs-qc.",
+ "config": {},
+ "hex": {
+  " background-color: #FFF7EA": " background-color: #1D2F33",
+  " color: #0F3D3E": " color: #D7E5E9"
+ },
+ "cls": {
+  "active:shadow-[0_2px_0_0_#1D7D75]": "active:shadow-[0_2px_0_0_#12514D]",
+  "active:shadow-[0_2px_0_0_#DED4C4]": "active:shadow-[0_2px_0_0_#0E191C]",
+  "bg-[#DDF1EE]": "bg-[#10302F]",
+  "bg-[#E6DCCB]": "bg-[#33494F]",
+  "bg-[#F4FBF8]": "bg-[#122023]",
+  "bg-[#FFF3DA]": "bg-[#3A2E12]",
+  "bg-[#FFF7EA]": "bg-[#1D2F33]",
+  "bg-[#FFF7EA]/95": "bg-[#1D2F33]/95",
+  "bg-[#FFFFFF]": "bg-[#162528]",
+  "border-[#E6DCCB]": "border-[#33494F]",
+  "shadow-[0_4px_0_0_#1D7D75]": "shadow-[0_4px_0_0_#12514D]",
+  "shadow-[0_4px_0_0_#DED4C4]": "shadow-[0_4px_0_0_#0E191C]",
+  "shadow-[0_5px_0_0_#1D7D75]": "shadow-[0_5px_0_0_#12514D]",
+  "shadow-[0_5px_0_0_#DED4C4]": "shadow-[0_5px_0_0_#0E191C]",
+  "text-[#0F3D3E]": "text-[#D7E5E9]",
+  "text-[#45555A]": "text-[#A3B9B7]"
+ },
+ "raw": [
+  [
+   "active:shadow-[0_2px_0_0_#1D7D75]",
+   "active:shadow-[0_2px_0_0_#12514D]"
+  ],
+  [
+   "active:shadow-[0_2px_0_0_#DED4C4]",
+   "active:shadow-[0_2px_0_0_#0E191C]"
+  ],
+  [
+   "shadow-[0_4px_0_0_#1D7D75]",
+   "shadow-[0_4px_0_0_#12514D]"
+  ],
+  [
+   "shadow-[0_4px_0_0_#DED4C4]",
+   "shadow-[0_4px_0_0_#0E191C]"
+  ],
+  [
+   "border-[#E6DCCB]",
+   "border-[#33494F]"
+  ],
+  [
+   "bg-[#DDF1EE]",
+   "bg-[#10302F]"
+  ],
+  [
+   "bg-[#FFFFFF]",
+   "bg-[#162528]"
+  ]
+ ]
+}

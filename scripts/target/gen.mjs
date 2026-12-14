@@ -9,19 +9,22 @@
 // Chạy: node scripts/target/gen.mjs --tl es --n 300 [--dry]   (--dry: chỉ dựng danh sách ứng viên, không gọi AI)
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, MEAN_LANGS, validate, readJSON, seedPath, coreFiles, nextCoreFile, ltErrors as ltErr, kaikki, lemmaFromEntries, lemmaCap, FIELDS, derive, TL_RULES, viUntranslated, readReport, writeReport } from './lib.mjs';
+import { CEFR_TLS, cefrOfRank, ROOT, MEAN_LANGS, validate, readJSON, seedPath, coreFiles, nextCoreFile, ltErrors as ltErr, kaikki, lemmaFromEntries, lemmaCap, FIELDS, derive, TL_RULES, viUntranslated, readReport, writeReport } from './lib.mjs';
 import { TL_GEN } from './tl-gen.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const TL = arg('tl', 'pt'), N = +arg('n', 300), DRY = process.argv.includes('--dry'), BATCH = 10;
-if (!process.env.CI && !DRY) { console.error('Chỉ chạy trên CI (target-content.yml)'); process.exit(75); }
+// Tuyến Claude (docs/TARGET-PARITY.md §7): --ext-out f = chỉ dựng lô ứng viên (lemma qua kaikki) + lời nhắc, KHÔNG gọi AI; --ext-in f = nhận bản soạn + 2 phiếu chấm + dịch ngược do phiên Claude độc lập viết,
+// rồi chạy ĐÚNG cổng cũ (LanguageTool → ngưỡng giám khảo → dịch ngược → validate → trùng lemma). Không vòng sửa; không nới ngưỡng.
+const EXTOUT = arg('ext-out'), EXTIN = arg('ext-in');
+if (!process.env.CI && !DRY && !EXTOUT) { console.error('Chỉ chạy trên CI (target-content.yml)'); process.exit(75); }
 const G = TL_GEN[TL]; if (!G) { console.error(`✗ tl "${TL}" chưa có dòng trong scripts/target/tl-gen.mjs`); process.exit(2); }
 export const SOURCE = G.source;
 // --shard k/K: nhiều job CI song song chia ứng viên theo thứ hạng (i % K = k), mỗi shard 1 tệp core-NN (NN = số lô kế + k); trùng lemma giữa shard → scripts/target/dedupe.mjs
 const [SK, SN] = (arg('shard', '0/1')).split('/').map(Number);
 const T0 = Date.now(), MAX_MS = (+process.env.GEN_MAX_MIN || 100) * 60e3; // job 150 phút (cả kaikki + IPA + Wiktionary sau bước này): ghi lô trước khi hết giờ – hết giờ giữa chừng = mất cả lô
 const OUT = path.join(ROOT, 'content/target', TL), outFile = nextCoreFile(TL, SK);
-const LT = G.lt && process.env.LT_URL; if (G.lt && !DRY && !LT) { console.error('✗ thiếu LT_URL – cổng LanguageTool bắt buộc cho ' + TL); process.exit(2); }
+const LT = G.lt && process.env.LT_URL; if (G.lt && !DRY && !EXTOUT && !LT) { console.error('✗ thiếu LT_URL – cổng LanguageTool bắt buộc cho ' + TL); process.exit(2); }
 const ltErrors = text => ltErr(LT, G.lt, text); // LanguageTool: mọi lỗi = loại (lib.mjs)
 const R = TL_RULES[TL] || {}; // R.derive(mục, gợi ý nguồn): trường SINH từ trường gốc (ja: romaji/IPA từ kana, cách đọc + cấp JLPT theo danh sách nguồn) – trước cổng
 
@@ -78,18 +81,21 @@ const SYS = {
   lxfix: `You are the senior editor of a ${G.lang} learner deck. Each item k is a draft entry that FAILED review, with the reviewers' problems (and literal back-translations of glosses when they drifted). Fix ONLY what the problems point at, keeping the same headword and its single most frequent sense: correct pos/gender/plural/IPA (${G.ipa}), rewrite any gloss whose back-translation drifted so it means exactly the English gloss, written natively; rewrite the example if it is unnatural, not ${G.variant} or flagged by the grammar checker. Return ONE JSON object keyed by k with the FULL corrected entry in the same shape as the input (word, pos, gender/plural for nouns, ipa, gl, ex, exForm), or {"skip": "reason"} if the headword is not a good ${G.level} learner word.${G.rules ? ' ' + G.rules : ''}`,
   lxjudge: `Back-translation check. For each item k you get a ${G.short} word with its English gloss and glosses in other languages. Translate EACH non-English gloss back to English literally, then decide if it means the same as the English gloss for that sense. Return ONE JSON object keyed by each item's k: {"<k>": {"bt": {lang: english}, "same": {lang: true|false}}, …}.`,
 };
-// lexai: 0 – /api/lexai có chế độ CÙNG TÊN (lxgen/lxjudge/lxaudit) với lời nhắc kho tiếng Anh ở máy chủ → không bao giờ đi tuyến đó (như scripts/factory/lib.mjs)
-const AI = createPool({ budget: { lexai: 0, cf2: +(process.env.AI_POOL_CF2_NEURONS || 0) }, prompt: req => ({ sys: (req.sys || SYS[req.mode]) + '\nReply with ONE valid JSON object only, no markdown.', user: JSON.stringify(req.items), temp: 0.1 }) });
+// prompt riêng của lô (không dùng build() của kho tiếng Anh, như scripts/factory/lib.mjs)
+const AI = createPool({ budget: { cf2: +(process.env.AI_POOL_CF2_NEURONS || 0) }, prompt: req => ({ sys: (req.sys || SYS[req.mode]) + '\nReply with ONE valid JSON object only, no markdown.', user: JSON.stringify(req.items), temp: 0.1 }) });
+const EXT = EXTIN ? JSON.parse(fs.readFileSync(path.resolve(ROOT, EXTIN), 'utf8')) : null;
 let poolStop = ''; // lý do dừng vì ai-pool (đo yield/lượt)
 const accepted = [...prev], rejected = [], seen = new Set(have); let fixedN = 0;
-// Hạn mức miễn phí theo PHÚT (Gemini 429 cả 16 khoá khi nhiều shard cùng chạy – run 44982384784: shard dừng sau 40/300) → chờ rồi thử lại
+if (EXTOUT) { const items = await fillQ(N); fs.mkdirSync(path.dirname(path.resolve(EXTOUT)), { recursive: true });
+  fs.writeFileSync(path.resolve(EXTOUT), JSON.stringify({ v: 1, tl: TL, prompts: { gen: SYS.lxgen, audit: SYS.lxaudit, backTranslate: SYS.lxjudge }, items }, null, 1) + '\n'); console.log(`✓ ${items.length} ứng viên → ${EXTOUT}`); process.exit(items.length ? 0 : 1); }
+const AIJ = EXT ? { // phiếu chấm có trong tệp → dùng; thiếu → ai-pool chấm (giám khảo khác họ với người soạn 'claude': cf2)
+  judgePair: (req, o) => EXT.auditA && EXT.auditB ? Promise.resolve({ a: { out: EXT.auditA, model: EXT.models.A }, b: { out: EXT.auditB, model: EXT.models.B } }) : AI.judgePair(req, o),
+  judge: (req, o) => EXT.bt ? Promise.resolve({ out: EXT.bt, model: EXT.models.bt }) : AI.judge(req, o) } : AI;
+// Hạn mức miễn phí theo PHÚT (429 khi nhiều shard cùng chạy – run 44982384784: shard dừng sau 40/300) → chờ rồi thử lại
 // thay vì bỏ cả lượt; vẫn không tuyến nào sau ~15 phút = hết hạn mức ngày → dừng, lượt sau nối tiếp. Không đổi cổng/ngưỡng.
 const WAITS = (process.env.GEN_WAITS || '60,120,240,480,900').split(',').map(Number);
-// Chia hạn mức ai-pool với phiên fr/ja (điều phối 22/11): SOẠN/sửa chỉ qua Groq (groq → gc-groq), Gemini để CHẤM; mỗi lượt dùng ≤ GEM_MAX lượt gọi
-// Gemini (chia đều theo shard; mặc định 150 ≈ ½ phần còn lại sau mốc đặt lại 08:00 UTC) – hết phần → ghi lô đã nhận, lượt sau nối tiếp.
-const GEN_CHAIN = ['groq', 'gc-groq', ...(+(process.env.AI_POOL_CF2_NEURONS || 0) > 0 ? ['cf2'] : [])], // cf2 = Workers AI kho CF_POOL (30/10 gpt-oss-120b/llama-3.3): dự phòng khi Groq/Gemini cùng cầu dao 429 (run 45574279256: 6/300 từ)
-   GEM_MAX = Math.floor((+process.env.AI_GEM_MAX || 150) / SN);
-const gemUsed = () => { const by = (AI.stats ? AI.stats().by : {}) || {}; return Object.entries(by).filter(([k]) => k.startsWith('gem|')).reduce((n, [, v]) => n + v.ok + v.fail + v.bad, 0); };
+// SOẠN/sửa: Workers AI kho CF_POOL (cf2; 14/12/2026 Gemini + Groq đã bỏ hẳn). Không có neuron cf2 → ai-pool tự dùng gc-cf nếu AI_POOL_CF_TEXT=1.
+const GEN_CHAIN = ["cf2", "gc-cf"];
 // chờ không vượt hạn giờ lượt (run 45004140024: shard bị huỷ ở 150 phút vì chờ)
 // hạn CỨNG (run 45806571042 lô fr 3: shard 0/2 quá phút 113 vẫn kẹt trong một lượt soạn/chấm bắt đầu trước phút 100 – job hủy ở 150 = mất cả lô):
 // mỗi lượt AI đua với hạn T0 + MAX_MS + GEN_GRACE_MIN (mặc định 20 phút) – quá hạn → coi như ai-pool không trả lời, vòng lặp dừng và ghi lô đã nhận.
@@ -98,16 +104,16 @@ const cut = p => Promise.race([p, new Promise(z => setTimeout(() => z(null), Mat
 async function patient(fn, what) { for (let t = 0; ; t++) { const r = await fn(); if (r || t >= WAITS.length || Date.now() - T0 + WAITS[t] * 1000 > MAX_MS) return r; const w = Math.min(Math.max(WAITS[t] * 1000, AI.nextReadyMs ? AI.nextReadyMs() + 1000 : 0), 35 * 60e3); /* lùi theo cầu dao/Retry-After thật (≤ 35 phút), không chờ mù */ console.log(`ai-pool: thiếu tuyến ${what} → chờ ${Math.round(w / 1000)} s rồi thử lại (${t + 1}/${WAITS.length})`); await new Promise(z => setTimeout(z, w)); } }
 // lấy trường người soạn trả theo bảng: es/fr/pt giữ đúng hình cũ (gender + plural chỉ danh từ, h); trường riêng tl (ja kana…, ko conj/topik/hanja/pronX) theo FIELDS;
 // trường SINH từ chữ (ko pron/romaja/ipa) do derive() ghi đè – lệch giữ ở qa.<trường>Ai
-const NOG = (TL_RULES[TL] || {}).noGender, XTRA = FIELDS.filter(k => !['word', 'pos', 'gender', 'plural', 'h', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'qa'].includes(k));
+const NOG = (TL_RULES[TL] || {}).noGender, XTRA = FIELDS.filter(k => !['word', 'pos', 'gender', 'plural', 'h', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'exTr', 'rank', 'cefr', 'qa'].includes(k));
 const pick = (e, hint) => { const o = derive({ word: e.word, pos: e.pos, ...(e.pos === 'n' && !NOG ? { gender: e.gender } : {}), ...(e.pos === 'n' && (!NOG || (TL_RULES[TL] || {}).plural) && e.plural ? { plural: e.plural } : {}), ...(e.h ? { h: e.h } : {}),
   ...Object.fromEntries(XTRA.filter(k => e[k] !== undefined && e[k] !== null && !(k === 'conj' && e.pos !== 'v' && e.pos !== 'adj') && !(k === 'vclass' && e.pos !== 'v') && !(k === 'aclass' && e.pos !== 'adj') && !(k === 'hanja' && !e[k])).map(k => [k, e[k]])), ipa: e.ipa, gl: e.gl, ex: e.ex, ...(e.exForm ? { exForm: e.exForm } : {}) }, TL); return R.derive ? R.derive(o, hint) : o; }; // R.derive (ja): romaji/IPA từ kana + cách đọc/cấp JLPT theo danh sách nguồn
 for (let i = 0; accepted.length - prev.length < N; i += BATCH) {
   if (Date.now() - T0 > MAX_MS) { console.log('hết giờ lượt → ghi lô đã nhận (lượt sau nối tiếp)'); break; }
-  const items = await fillQ(BATCH); if (!items.length) { console.log('hết ứng viên'); break; }
-  if (gemUsed() >= GEM_MAX) { poolStop = 'phần Gemini'; console.log(`ai-pool: đã dùng ${gemUsed()}/${GEM_MAX} lượt Gemini phần es → ghi lô (chừa hạn mức cho fr/ja)`); break; }
-  const g = await cut(patient(() => AI.gen({ mode: 'lxgen', items }, { chain: GEN_CHAIN }), 'soạn')); if (!g) { poolStop = 'soạn'; console.log('ai-pool: hết tuyến soạn sau khi chờ → dừng (lượt sau làm tiếp)'); break; }
+  if (EXT && i) break; // tuyến Claude: một vòng duy nhất
+  const items = EXT ? EXT.items : await fillQ(BATCH); if (!items.length) { console.log('hết ứng viên'); break; }
+  const g = EXT ? { out: EXT.drafts, model: EXT.models.gen, fam: 'claude' } : await cut(patient(() => AI.gen({ mode: 'lxgen', items }, { chain: GEN_CHAIN }), 'soạn')); if (!g) { poolStop = 'soạn'; console.log('ai-pool: hết tuyến soạn sau khi chờ → dừng (lượt sau làm tiếp)'); break; }
   const draft = items.map(it => ({ it, e: g.out[it.k] })).filter(({ it, e }) => { if (!e || e.skip) { rejected.push({ form: it.form, why: e ? 'skip: ' + e.skip : 'không trả' }); return false; } return true; })
-    .map(({ it, e }) => ({ k: it.k, hint: it.hint, e: { ...pick(e, it.hint), rank: it.rank } }));
+    .map(({ it, e }) => ({ k: it.k, hint: it.hint, e: { ...pick(e, it.hint), rank: it.rank, ...(CEFR_TLS.has(TL) ? { cefr: cefrOfRank(it.rank) } : {}) } }));
   for (const it of items) tried.add(it.form.toLowerCase());
   for (let x = draft.length - 1; x >= 0; x--) if (seen.has(String(draft[x].e.word || '').toLowerCase())) { rejected.push({ form: draft[x].k, word: draft[x].e.word, why: ['trùng lemma'] }); draft.splice(x, 1); } // trước giám khảo: không tốn lượt
   // Chấm ĐỦ cổng (LanguageTool 0 lỗi → 2 giám khảo khác họ → dịch ngược → validate). null = ai-pool thiếu giám khảo (dừng lượt, không xuất mục chưa chấm).
@@ -119,9 +125,9 @@ for (let i = 0; accepted.length - prev.length < N; i += BATCH) {
       if (m.length) { bad.push({ d: ds[x], why: ['LanguageTool: ' + m.join(' | ')] }); ds.splice(x, 1); }
     }
     if (!ds.length) return { ok, bad };
-    const { a, b } = await AI.judgePair({ mode: 'lxaudit', items: ds.map(d => ({ k: d.k, entry: d.e })) }, { exclude: fams.filter(Boolean) });
+    const { a, b } = await AIJ.judgePair({ mode: 'lxaudit', items: ds.map(d => ({ k: d.k, entry: d.e })) }, { exclude: fams.filter(Boolean) });
     if (!a || !b) return null;
-    const bt = await AI.judge({ mode: 'lxjudge', items: ds.map(d => ({ k: d.k, word: d.e.word, en: d.e.gl && d.e.gl.en, gl: d.e.gl })) }, { exclude: fams.filter(Boolean) });
+    const bt = await AIJ.judge({ mode: 'lxjudge', items: ds.map(d => ({ k: d.k, word: d.e.word, en: d.e.gl && d.e.gl.en, gl: d.e.gl })) }, { exclude: fams.filter(Boolean) });
     for (const d of ds) {
       const ja = a.out[d.k], jb = b.out[d.k], t = bt && bt.out[d.k], key = String(d.e.word || '').toLowerCase();
       const why = [];
@@ -142,11 +148,11 @@ for (let i = 0; accepted.length - prev.length < N; i += BATCH) {
   take(r1.ok);
   // Một vòng SỬA có lý do (như người biên tập đọc phiếu chấm): mục trượt vì nghĩa/IPA/ví dụ/LanguageTool → người soạn sửa đúng chỗ bị chê → chấm LẠI ĐỦ cổng
   // với giám khảo khác họ cả người soạn lẫn người sửa. Không nới ngưỡng; trượt lần 2 = loại. Trùng lemma / chưa chấm (không trả) không sửa.
-  const fixable = r1.bad.filter(x => !x.why.some(w => /trùng lemma|không trả/.test(w)));
+  const fixable = EXT ? [] : r1.bad.filter(x => !x.why.some(w => /trùng lemma|không trả/.test(w)));
   for (const x of r1.bad) if (!fixable.includes(x)) { rejected.push({ form: x.d.k, word: x.d.e.word, why: x.why }); if (x.why.some(w => /không trả/.test(w))) tried.delete(x.d.k.toLowerCase()); } // không trả = chưa chấm → lượt sau thử lại
   if (fixable.length) {
     const f = await cut(AI.gen({ mode: 'lxgen', sys: SYS.lxfix, items: fixable.map(x => ({ k: x.d.k, entry: x.d.e, problems: x.why, ...(x.bt ? { backTranslations: x.bt } : {}) })) }, { chain: GEN_CHAIN }));
-    const fixed = f ? fixable.map(x => { const e = f.out[x.d.k]; return e && !e.skip && e.word ? { k: x.d.k, e: { ...pick(e, x.d.hint), rank: x.d.e.rank } } : null; }).filter(Boolean) : [];
+    const fixed = f ? fixable.map(x => { const e = f.out[x.d.k]; return e && !e.skip && e.word ? { k: x.d.k, e: { ...pick(e, x.d.hint), rank: x.d.e.rank, ...(CEFR_TLS.has(TL) ? { cefr: cefrOfRank(x.d.e.rank) } : {}) } } : null; }).filter(Boolean) : [];
     if (f) fams.push(f.fam);
     const r2 = fixed.length ? await cut(patient(() => grade(fixed.map(x => ({ k: x.k, e: x.e, hint: fixable.find(y => y.d.k === x.k).d.hint }))), 'giám khảo bản sửa')) : { ok: [], bad: [] };
     take((r2 || { ok: [] }).ok, { fixed: f && f.model });
@@ -168,6 +174,6 @@ if (!fresh.length && poolStop) { fs.mkdirSync(OUT, { recursive: true }); writeRe
 const err = validate(deck); if (err.length) { console.error('✗ cổng cả bộ:', err.slice(0, 10)); process.exit(1); }
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(outFile, JSON.stringify(deck, null, 1) + '\n');
-writeReport(outFile, { at: new Date().toISOString(), accepted: fresh.length, rejected, tried: [...tried], spot: fresh.filter(w => w.qa.spot).map(w => w.word), fixed: fixedN, yield: yld, skipped, gem: gemUsed(), stats: AI.stats ? AI.stats() : null });
+writeReport(outFile, { at: new Date().toISOString(), accepted: fresh.length, rejected, tried: [...tried], spot: fresh.filter(w => w.qa.spot).map(w => w.word), fixed: fixedN, yield: yld, skipped, stats: AI.stats ? AI.stats() : null });
 console.log(`✓ ${fresh.length} mục mới (tổng ${accepted.length}; ${fixedN} qua vòng sửa), loại ${rejected.length}, bỏ trước AI ${skipped.dup} dạng trùng lemma + ${skipped.name} tên riêng, mẫu soát ${spotN} → ${path.relative(ROOT, outFile)}`);
 process.exit(fresh.length ? 0 : 1); // 0 mục → đỏ (việc nền phải tự đỏ); lượt AI bị hạn cứng cắt vẫn treo timer/socket → thoát dứt khoát sau khi ghi

@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"Appel d’expression orale",
 "Các hoạt động của ngày":"Activités du jour",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"Questions type examen, avec explications immédiates",
-"Cô Ama":"Prof Ama",
 "Dùng từ trong câu":"Utilisez les mots en contexte",
 "Dùng từ vừa học trong tình huống thật":"Utilisez vos nouveaux mots dans une situation réelle",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"Du plus facile au plus difficile : reconnaître → associer → écouter → employer dans une phrase → parler.",

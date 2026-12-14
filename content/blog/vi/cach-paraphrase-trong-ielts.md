@@ -23,7 +23,7 @@ status: ready
 - **Listening:** đáp án trong bài nghe thường được nói bằng từ khác với câu hỏi. Nghe chờ đúng từ khóa trong đề rất dễ bị lỡ.
 - **Speaking:** khi quên một từ, paraphrase giúp bạn diễn đạt vòng mà không ngắt mạch nói, điều có lợi cho Fluency.
 
-Nói cách khác, paraphrase vừa là kỹ năng **tạo ra** (Writing, Speaking) vừa là kỹ năng **nhận ra** (Reading, Listening). Luyện một chiều sẽ giúp chiều còn lại. Để luyện chiều nhận ra paraphrase, bài [cách đọc hiểu tiếng Anh nhanh mà vẫn hiểu sâu](/vi/blog/cach-doc-hieu-tieng-anh-nhanh/) có thể giúp bạn.
+Nói cách khác, paraphrase vừa là kỹ năng **tạo ra** (Writing, Speaking) vừa là kỹ năng **nhận ra** (Reading, Listening). Luyện một chiều sẽ giúp chiều còn lại. Để luyện chiều nhận ra paraphrase, bài [cách đọc hiểu tiếng Anh nhanh mà vẫn hiểu sâu](/vi/blog/cach-doc-hieu-tieng-anh-nhanh/) có thể giúp bạn. Anh/chị có thể áp dụng ngay vào phần mở đầu bài viết qua hướng dẫn [mở bài IELTS Writing Task 2](/vi/blog/mo-bai-ielts-writing-task-2/).
 
 ![Mục “Phrases & structures” của Lexkite: thêm cụm từ hay, bài mẫu chỉ cấu trúc và gắn nhãn Task hoặc band](media:phrases "Lưu các cách diễn đạt khác nhau cho cùng một ý vào “Phrases & structures”")
 

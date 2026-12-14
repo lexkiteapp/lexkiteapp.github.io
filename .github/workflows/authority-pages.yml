@@ -5,7 +5,7 @@
 name: Uy tín (authority pages)
 on:
   pull_request:
-    paths: ['content/authority/**', 'scripts/build-authority.mjs', 'scripts/lib/authority-links.mjs', 'scripts/test/authority-pages.mjs', 'web/js/usage/pair.js', 'scripts/lib/site-layout.mjs', 'web/_headers', '.github/workflows/authority-pages.yml']
+    paths: ['content/authority/**', 'scripts/build-authority.mjs', 'scripts/lib/authority-links.mjs', 'scripts/test/authority-pages.mjs', 'web/cpack/usage/pair.js', 'scripts/lib/site-layout.mjs', 'web/_headers', '.github/workflows/authority-pages.yml']
   push:
     branches: [main]
     paths: ['content/authority/**', 'scripts/build-authority.mjs', 'scripts/lib/authority-links.mjs', '.github/workflows/authority-pages.yml']

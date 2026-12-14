@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"你的英语风格结果",
 "Luyện TOEIC với từ vựng công sở":"用职场词汇练TOEIC",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"与 Ama 和 Carlos 视频通话，练习口语和情景角色扮演",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"与 {a} 和 {b} 视频通话，练习口语和情景角色扮演",
 "Luyện phản xạ nghe – nói":"听说反应训练",
 "Làm thêm lượt nữa":"再玩一局",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"找出要点，简单回复，然后忙别的 💼",

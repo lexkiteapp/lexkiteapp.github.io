@@ -52,7 +52,7 @@ The **prepositions in, on, at** cause more small errors than almost any other pa
 
 ### IN: longer periods
 
-Use *in* for years, months, seasons, decades, centuries and long periods:
+Use *in* for years, months, seasons, decades, centuries and long periods: Nouns also decide which quantifiers can follow a preposition, so see how [countable and uncountable nouns](/en/blog/countable-and-uncountable-nouns/) behave before you write longer sentences.
 
 - *in 2019*, *in March*, *in (the) summer*, *in the 1990s*, *in the 21st century*
 - Parts of the day: *in the morning*, *in the afternoon*, *in the evening*

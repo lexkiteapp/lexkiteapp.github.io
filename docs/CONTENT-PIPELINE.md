@@ -3,6 +3,8 @@
 > TL;DR: Quy trình sản xuất lô nội dung học: hàng đợi tự động, brief ≤15 dòng, viết, cổng tự động xanh, nghiệm thu. Chất lượng nằm ở CONTENT-RULES.md.
 > Đọc khi: giao/viết một lô nội dung.
 
+**Một lệnh cho nội dung xưởng sinh (giao tiếp, ngữ pháp, …):** `npm run content:ship -- --area <all|comm|grammar> [--kind k] [--max n] [--n m] [--wait]` – bấm `content-factory.yml` với tham số, in link lượt chạy và PR bot (luồng: [CONTENT-FACTORY](CONTENT-FACTORY.md)). Quy trình dưới đây dành cho lô viết tay.
+
 Quy tắc chất lượng: `docs/CONTENT-RULES.md`. File này là **quy trình** để mọi lô nội dung đạt chuẩn mà không phải đọc tay toàn bộ.
 
 ## 0. Vai trò

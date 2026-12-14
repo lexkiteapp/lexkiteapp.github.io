@@ -16,7 +16,7 @@ status: ready
 ---
 Giám khảo đưa bạn một tấm thẻ: *"Describe a time when you helped someone."* Bên dưới là ba, bốn gợi ý nhỏ. Bạn có một phút để chuẩn bị, rồi nói một mình trong một đến hai phút, không ai ngắt lời. Với nhiều người học, đó là hai phút dài nhất của cả buổi thi. Câu trả lời cạn ý sau 40 giây, rồi là khoảng lặng ngượng ngùng.
 
-**IELTS Speaking Part 2** không đòi hỏi bạn có câu chuyện hấp dẫn nhất. Nó đòi hỏi bạn **kể một câu chuyện bình thường một cách mạch lạc**, đủ chi tiết, và đủ dài. Đó là kỹ năng có thể luyện được, và phần lớn bí quyết nằm ở cách dùng một phút chuẩn bị.
+**IELTS Speaking Part 2** không đòi hỏi bạn có câu chuyện hấp dẫn nhất. Nó đòi hỏi bạn **kể một câu chuyện bình thường một cách mạch lạc**, đủ chi tiết, và đủ dài. Đó là kỹ năng có thể luyện được, và phần lớn bí quyết nằm ở cách dùng một phút chuẩn bị. Nếu anh/chị hay khựng giữa chừng, bài [IELTS Speaking lưu loát](/vi/blog/ielts-speaking-luu-loat-va-ngap-ngung/) có các cách xử lý ngập ngừng.
 
 ## IELTS Speaking Part 2 diễn ra thế nào?
 

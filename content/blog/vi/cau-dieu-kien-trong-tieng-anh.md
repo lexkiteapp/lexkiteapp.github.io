@@ -38,7 +38,7 @@ quiz: [
 
 Khi nói về những tình huống giả định, dự định trong tương lai hay tiếc nuối trong quá khứ, người bản ngữ luôn sử dụng các cấu trúc điều kiện để diễn đạt chính xác mức độ khả thi. Nắm vững bản chất của **câu điều kiện trong tiếng anh** không chỉ giúp bạn chấm dứt thói quen học vẹt công thức mà còn giúp nâng cao độ chính xác về ngữ pháp trong bài thi IELTS hay giao tiếp thường nhật. Muốn thấy cả 12 thì trên một trang, xem [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/).
 
-Mỗi câu điều kiện cơ bản gồm hai phần: mệnh đề điều kiện (thường bắt đầu bằng *If*) và mệnh đề kết quả chính. Tùy vào tính xác thực của giả thiết tại thời điểm nói, chúng ta sẽ áp dụng các kiểu câu điều kiện từ loại 0, loại 1, loại 2, loại 3 cho đến câu điều kiện hỗn hợp. Cùng tìm hiểu cấu trúc chi tiết, cách đảo ngữ và bài tập thực hành ngay dưới đây.
+Mỗi câu điều kiện cơ bản gồm hai phần: mệnh đề điều kiện (thường bắt đầu bằng *If*) và mệnh đề kết quả chính. Tùy vào tính xác thực của giả thiết tại thời điểm nói, chúng ta sẽ áp dụng các kiểu câu điều kiện từ loại 0, loại 1, loại 2, loại 3 cho đến câu điều kiện hỗn hợp. Cùng tìm hiểu cấu trúc chi tiết, cách đảo ngữ và bài tập thực hành ngay dưới đây. Câu điều kiện loại 3 dùng quá khứ hoàn thành ở mệnh đề if, vì vậy anh/chị nên đọc thêm bài về [thì quá khứ hoàn thành](/vi/blog/thi-qua-khu-hoan-thanh/) trước.
 
 ## Bản chất và cấu trúc các loại câu điều kiện trong tiếng Anh
 
@@ -64,7 +64,7 @@ Loại 1 dùng để nói về một tình huống có thật hoặc rất có t
 
 ### 3. Câu điều kiện loại 2 (Second Conditional): Giả định trái ngược với hiện tại
 
-Loại 2 dùng để giả định một điều không có thật hoặc không thể xảy ra ở hiện tại hay tương lai. Đây là cách người bản xứ biểu đạt ước muốn hoặc lời khuyên giả định.
+Loại 2 dùng để giả định một điều không có thật hoặc không thể xảy ra ở hiện tại hay tương lai. Đây là cách người bản xứ biểu đạt ước muốn hoặc lời khuyên giả định. Để diễn đạt điều ước và sự tiếc nuối, anh/chị xem thêm [cấu trúc wish và if only](/vi/blog/cau-uoc-wish-va-if-only/) với các quy tắc lùi thì tương ứng.
 
 - **Công thức:** `If + S + V-ed / V2 (quá khứ đơn), S + would / could / might + V-nguyên thể`
 - **Quy tắc to be:** Trong văn phong trang trọng hoặc bài thi học thuật, động từ *to be* trong mệnh đề *If* thường được chia là *were* cho mọi ngôi (I, he, she, it).
@@ -74,6 +74,8 @@ Loại 2 dùng để giả định một điều không có thật hoặc không
 ### 4. Câu điều kiện loại 3 (Third Conditional): Giả định trái ngược với quá khứ
 
 Loại 3 diễn tả một hành động, sự việc đã không diễn ra trong quá khứ và kết quả giả định của nó cũng nằm trong quá khứ. Đây là cấu trúc điển hình để bộc lộ sự tiếc nuối hoặc suy đoán nguyên nhân của một kết quả đã an bài.
+
+Dạng đảo như Had I known còn được giải thích kỹ hơn trong bài [đảo ngữ trong tiếng Anh](/vi/blog/dao-ngu-trong-tieng-anh/).
 
 - **Công thức:** `If + S + had + V3/ed (quá khứ hoàn thành), S + would / could / might + have + V3/ed`
 - **Ví dụ:** *If Sarah had checked the train schedule carefully, she would not have missed the interview.* (Nếu Sarah kiểm tra lịch tàu cẩn thận thì cô ấy đã không lỡ buổi phỏng vấn – trên thực tế cô ấy đã không kiểm tra kỹ và đã lỡ hẹn.)
@@ -90,6 +92,8 @@ Loại 3 diễn tả một hành động, sự việc đã không diễn ra tron
 ## Câu điều kiện hỗn hợp (Mixed Conditionals) thường gặp
 
 Trong thực tế giao tiếp và các bài thi IELTS band cao, thời gian của điều kiện và kết quả không phải lúc nào cũng nằm cùng một khung thời gian. Đó là lúc chúng ta sử dụng câu điều kiện hỗn hợp.
+
+Muốn xem thêm tình huống và cách chọn dạng phù hợp, anh/chị có thể đọc bài riêng về [câu điều kiện hỗn hợp](/vi/blog/cau-dieu-kien-hon-hop/).
 
 ### Hỗn hợp 1: Điều kiện trong quá khứ dẫn đến kết quả ở hiện tại (Type 3 + Type 2)
 

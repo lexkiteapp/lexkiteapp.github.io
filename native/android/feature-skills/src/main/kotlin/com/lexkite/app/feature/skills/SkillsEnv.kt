@@ -96,6 +96,7 @@ class LkPlayerIO(private val audio: LkAudio, private val scope: CoroutineScope, 
     private val pending = ArrayList<CompletableDeferred<Unit>>()
     private var startHook: (() -> Unit)? = null; private var firstStarted = false
 
+    override val failsOverItself get() = true   // LkAudio.resolve tries every origin in one call
     override suspend fun playClip(key: String, rate: Double, onPlaying: () -> Unit): Clip = audio.playKey(key, rate.toFloat(), onPlaying)
     override fun preload(key: String) { scope.launch { audio.resolve(key) } }
     override fun queue(u: Utter) {

@@ -1,0 +1,551 @@
+{
+ "id": "city-s05-e11",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 11,
+ "level": "B1",
+ "title": "Before the Gate Closes",
+ "summary": "Time is running out at the station, and the friends hurry before the gate closes.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-36224442",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Olivia": "ama",
+  "James": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Second Chance",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could we request an extension before the counter closes?",
+     "img": "c1-p01-d9c4137a",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll contact the airport and explain your situation.",
+     "img": "c1-p02-7b544e36",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our connection is tight, but we still have a chance.",
+     "img": "c1-p03-9d8c2853",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "They can arrange collection at the information desk instead.",
+     "img": "c1-p04-b84b53de",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What identification will they require for collection?",
+     "img": "c1-p05-f3274cbd",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Your passport and the reference from your original report.",
+     "img": "c1-p06-56eaa3fe",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's save that reference in case the signal disappears.",
+     "img": "c1-p07-121188a5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I'll keep the identification in my inside pocket.",
+     "img": "c1-p08-6253b2d2",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Please contact me if there is another delay.",
+     "img": "c1-p09-b0bb1dbe",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should leave now to avoid missing the connection.",
+     "img": "c1-p10-05dc1f47",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for helping us arrange everything.",
+     "img": "c1-p11-18f2bea4",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Wait, your carry-on is still beside the counter!",
+     "img": "c1-p12-48b3977c",
+     "h": 720
+    }
+   ],
+   "words": [
+    "contact",
+    "connection",
+    "arrange",
+    "collection",
+    "identification",
+    "reference",
+    "delay"
+   ],
+   "quiz": [
+    {
+     "q": "Where can Emma collect her wallet?",
+     "options": [
+      "Information desk",
+      "Hotel",
+      "Bus"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"They can arrange collection at the information desk instead.\""
+    },
+    {
+     "q": "What does Emma save?",
+     "options": [
+      "A photo of the bus",
+      "The report reference",
+      "A menu"
+     ],
+     "answer": 1,
+     "explain": "Olivia says, \"Your passport and the reference from your original report.\""
+    },
+    {
+     "q": "What does Emma nearly forget?",
+     "options": [
+      "Her passport",
+      "Her wallet",
+      "Her carry-on"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Her carry-on\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What colour is the forgotten carry-on?"
+   },
+   "say": {
+    "q": "Ask about collecting lost property.",
+    "a": [
+     "Where can I collect my wallet?",
+     "Could we arrange collection at another desk?"
+    ]
+   }
+  },
+  {
+   "title": "The Closed Counter",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "We made the connection with only minutes to spare.",
+     "img": "c2-p01-43286624",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I hope there won't be another delay.",
+     "img": "c2-p02-0d91e766",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The driver seems to be taking a different route.",
+     "img": "c2-p03-a79b6901",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could this delay affect our boarding time?",
+     "img": "c2-p04-dbe6fdff",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should contact the airline if necessary.",
+     "img": "c2-p05-36107bf7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The terminal is visible now; what a relief!",
+     "img": "c2-p06-98798cee",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's check the departure information before we collect anything.",
+     "img": "c2-p07-af1e2c79",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Our boarding gate hasn't been announced yet.",
+     "img": "c2-p08-14be5fdb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We have enough time for collection if we hurry.",
+     "img": "c2-p09-de7a7f65",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The reference is ready, and so is my passport.",
+     "img": "c2-p10-0adc6501",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That counter looks closed; perhaps there's another entrance.",
+     "img": "c2-p11-aee5a0f2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, someone has left a blue umbrella beside the desk.",
+     "img": "c2-p12-6c580baf",
+     "h": 720
+    }
+   ],
+   "words": [
+    "connection",
+    "delay",
+    "contact",
+    "relief",
+    "departure",
+    "collection",
+    "reference"
+   ],
+   "quiz": [
+    {
+     "q": "What slows the bus?",
+     "options": [
+      "Traffic",
+      "A missing driver",
+      "A flat tyre"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Traffic\"."
+    },
+    {
+     "q": "What has not been announced?",
+     "options": [
+      "The hotel room",
+      "The boarding gate",
+      "The bus fare"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Our boarding gate hasn't been announced yet.\""
+    },
+    {
+     "q": "What is beside the desk?",
+     "options": [
+      "A red bag",
+      "A yellow hat",
+      "A blue umbrella"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Look, someone has left a blue umbrella beside the desk.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What colour is the umbrella?"
+   },
+   "say": {
+    "q": "Ask about a delay.",
+    "a": [
+     "Could this delay affect our boarding time?",
+     "Will we arrive in time?"
+    ]
+   }
+  },
+  {
+   "title": "The Flower on the Wallet",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Welcome back! I was asked to handle your collection.",
+     "img": "c3-p01-ea7ec5c1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "What a relief! Do you need my identification?",
+     "img": "c3-p02-819980b6",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, and the reference from your lost property report.",
+     "img": "c3-p03-4b3270ca",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We saved it before leaving the hotel.",
+     "img": "c3-p04-9e92ccdb",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Can you describe the wallet before I release it?",
+     "img": "c3-p05-76998c1d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "It's brown, with a small embroidered flower on the front.",
+     "img": "c3-p06-f8703cb4",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Can you confirm what is inside the wallet?",
+     "img": "c3-p07-59a2efd2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A bank card and a photograph of my family.",
+     "img": "c3-p08-f4ae7cba",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "That matches our report, so I can release it.",
+     "img": "c3-p09-bc540b81",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can't believe it! What an enormous relief.",
+     "img": "c3-p10-29d319d7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Please confirm that everything is still inside.",
+     "img": "c3-p11-ad5cd94f",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your gate has just appeared on the departure display.",
+     "img": "c3-p12-9c484e8e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "collection",
+    "identification",
+    "relief",
+    "reference",
+    "release",
+    "confirm",
+    "departure"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the wallet?",
+     "options": [
+      "A star",
+      "An embroidered flower",
+      "A ribbon"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"It's brown, with a small embroidered flower on the front.\""
+    },
+    {
+     "q": "What does Emma show as identification?",
+     "options": [
+      "Her passport",
+      "A ticket",
+      "A hotel card"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Her passport\"."
+    },
+    {
+     "q": "What appears on the display?",
+     "options": [
+      "A bus route",
+      "A hotel address",
+      "Their gate"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Their gate\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What decoration is on the wallet?"
+   },
+   "say": {
+    "q": "Describe your wallet.",
+    "a": [
+     "It is brown with an embroidered flower.",
+     "My wallet is brown with a small flower."
+    ]
+   }
+  },
+  {
+   "title": "Almost Home",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We need to arrange baggage drop before boarding.",
+     "img": "c4-p01-ae8f3045",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Keep your identification ready; I'll handle the suitcase.",
+     "img": "c4-p02-1cf601f4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you confirm which queue we should join?",
+     "img": "c4-p03-5f2d4bf0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The suitcase pictogram marks the correct queue.",
+     "img": "c4-p04-a3906dd7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "There's a delay here too, but the line is moving.",
+     "img": "c4-p05-4501412e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "At least we can finally release this suitcase to the airline.",
+     "img": "c4-p06-92424344",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I hope it reaches the right airport this time.",
+     "img": "c4-p07-eac1c186",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our departure gate is beyond the security checkpoint.",
+     "img": "c4-p08-00f12e61",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should allow enough time to reach it before boarding.",
+     "img": "c4-p09-abe084d7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We've passed security, and the gate is just ahead.",
+     "img": "c4-p10-331200db",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Why is everyone standing up near our gate?",
+     "img": "c4-p11-1cabdd71",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "They're starting boarding already; let's get our documents ready!",
+     "img": "c4-p12-8217bc55",
+     "h": 720
+    }
+   ],
+   "words": [
+    "arrange",
+    "identification",
+    "confirm",
+    "delay",
+    "release",
+    "departure"
+   ],
+   "quiz": [
+    {
+     "q": "What marks the correct queue?",
+     "options": [
+      "A suitcase pictogram",
+      "A flower",
+      "An umbrella"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The suitcase pictogram marks the correct queue.\""
+    },
+    {
+     "q": "Where does the blue suitcase go?",
+     "options": [
+      "Into the teal bag",
+      "Onto the baggage belt",
+      "Back to the hotel"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Onto the baggage belt\"."
+    },
+    {
+     "q": "What starts at the gate?",
+     "options": [
+      "A repair",
+      "A meeting",
+      "Boarding"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Boarding\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What colour is the suitcase ribbon?"
+   },
+   "say": {
+    "q": "Ask which queue to join.",
+    "a": [
+     "Can you confirm which queue we should join?",
+     "Which queue should we join?"
+    ]
+   }
+  }
+ ]
+}

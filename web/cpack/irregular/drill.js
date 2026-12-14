@@ -27,7 +27,7 @@
     const qy = query || new URLSearchParams(), rk = qy.get('retry'), retry = rk ? Object.assign(rk.split(',').filter(Boolean).map(x => x.split(':')[0]), { kind: Object.fromEntries(rk.split(',').filter(Boolean).map(x => x.split(':'))) }) : null;
     const rows = filtered(D, { q: qy.get('q') || '', cef: qy.get('cef') || '', pat: qy.get('pat') || '', sort: qy.get('sort') || 'freq' });
     const base = rows.length ? rows : D.rows, items = makeItems(D, base, retry);
-    if (!items.length) { location.replace('#/irregular'); return; }
+    if (!items.length) { App.replaceHash('#/irregular'); return; }
     const total = items.length, queue = items.slice(), results = [], wrong = []; let idx = 0, state = 'ask', cur = null;
     bodyOn(); App.onCleanup && App.onCleanup(() => UI.stopSpeak());
     const prompt = it => it.kind === 'p' ? t('Điền dạng quá khứ') : t('Điền quá khứ phân từ');

@@ -49,7 +49,7 @@ quiz: [
 
 ## IELTS Speaking band 7 nghe như thế nào?
 
-Bài thi Speaking kéo dài khoảng 11 đến 14 phút và được ghi âm. Giám khảo chấm bốn tiêu chí có trọng số bằng nhau: độ trôi chảy và mạch lạc, vốn từ, ngữ pháp đa dạng và chính xác, và phát âm. Văn bản không thể cho thấy phát âm, nên phần phân tích bên dưới tập trung vào ba tiêu chí còn lại; về âm thanh, hãy đọc [trọng âm câu trong tiếng Anh](/vi/blog/trong-am-cau-trong-tieng-anh-quy-tac-luyen-tap/) và [nối âm trong tiếng Anh](/vi/blog/noi-am-trong-tieng-anh/).
+Bài thi Speaking kéo dài khoảng 11 đến 14 phút và được ghi âm. Giám khảo chấm bốn tiêu chí có trọng số bằng nhau: độ trôi chảy và mạch lạc, vốn từ, ngữ pháp đa dạng và chính xác, và phát âm. Văn bản không thể cho thấy phát âm, nên phần phân tích bên dưới tập trung vào ba tiêu chí còn lại; về âm thanh, hãy đọc [trọng âm câu trong tiếng Anh](/vi/blog/trong-am-cau-trong-tieng-anh-quy-tac-luyen-tap/) và [nối âm trong tiếng Anh](/vi/blog/noi-am-trong-tieng-anh/). Tiêu chí đầu tiên chấm độ trôi chảy, nên anh/chị luyện thêm với bài [IELTS Speaking lưu loát](/vi/blog/ielts-speaking-luu-loat-va-ngap-ngung/).
 
 {{diagram: d1 | Bước từ band 6 lên band 7 chủ yếu là triển khai ý và kiểm soát câu, chứ không phải từ hiếm}}
 

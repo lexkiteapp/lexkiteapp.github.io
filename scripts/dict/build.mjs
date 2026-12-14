@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 📖 Dữ liệu + tầng tĩnh cho trang từ điển Lexkite (docs/SEO-DICT-PAGES.md). Chạy trên CI (.github/workflows/dict-pages.yml), không trong build Pages.
-// CHỈ ĐỌC nguồn của app: kho từ (web/js/data.js + lib, như trình duyệt), ghi chú vi (web/js/notes), "Cách dùng từ" (web/js/usage), âm thanh (audioKey),
+// CHỈ ĐỌC nguồn của app: kho từ (web/js/data.js + lib, như trình duyệt), ghi chú vi (web/js/notes), "Cách dùng từ" (web/cpack/usage), âm thanh (audioKey),
 // bài blog đã đăng (content/blog/<lang>/*.md). Ghi vào DICT_OUT (mặc định dist-dict, gitignore):
 //   data/v1/<lang>/<slug>.json  – JSON từng từ (đẩy lên R2 lexkite-dict-data; Worker dựng trang đuôi dài từ đây)
 //   data/v1/shell.json          – khung chung (CSS/header/footer/JS) cho Worker · data/v1/manifest.json – slug + băm (đẩy R2 chỉ file đổi)
@@ -32,7 +32,7 @@ export function loadSources(blogLangs = ENABLED) {
   const notes = {}; for (const f of fs.readdirSync('web/js/notes').filter(f => f.endsWith('.json'))) Object.assign(notes, J('web/js/notes/' + f));
   const ctx = {}; ctx.self = ctx; vm.createContext(ctx);
   const run = f => vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f });
-  run('web/js/verbs-core.js'); run('web/js/usage-core.js'); for (const f of fs.readdirSync('web/js/usage').filter(f => f.endsWith('.js')).sort()) run('web/js/usage/' + f);
+  run('web/js/verbs-core.js'); run('web/js/usage-core.js'); for (const f of fs.readdirSync('web/cpack/usage').filter(f => f.endsWith('.js')).sort()) run('web/cpack/usage/' + f);
   const U = ctx.LK_USAGE, usage = new Map();
   for (const k of U.KINDS) for (const e of U.load(k)) for (const w of U.words(e)) (usage.get(w) || usage.set(w, []).get(w)).push(e);
   const now = Date.now(), blog = {};
@@ -241,7 +241,7 @@ export function buildShell() {
 }
 
 export function build({ out = 'dist-dict', n = 200, pool = n, staticN = Infinity, index = '', write = true } = {}) {
-  const src = loadSources(), { list, top } = selectPool(src, n, pool), open = parseOpen(index), lastmod = gitDate('web/js/data.js', 'web/js/lib', 'web/cpack/lib', 'web/js/usage', 'web/js/notes', 'scripts/dict', 'workers/dict');
+  const src = loadSources(), { list, top } = selectPool(src, n, pool), open = parseOpen(index), lastmod = gitDate('web/js/data.js', 'web/js/lib', 'web/cpack/lib', 'web/cpack/usage', 'web/js/notes', 'scripts/dict', 'workers/dict');
   const phrases = new Map(); for (const e of Object.values(src.INDEX)) if (e && /\s/.test(e.word)) for (const t of e.word.toLowerCase().split(/\s+/)) { const a = phrases.get(t) || phrases.set(t, []).get(t); if (a.length < 6) a.push(e); }
   const PIN = fs.existsSync('content/dict/open-pin.json') ? J('content/dict/open-pin.json') : {}, pin = (l, d) => ((PIN[l] || []).includes(d.slug) ? 1 : 0); // trang đã mở xếp trước → không rơi index khi điểm đổi
   const ctx = { list, phrases, lastmod, bySlug: new Set(list.map(e => slugOf(e.word))) };

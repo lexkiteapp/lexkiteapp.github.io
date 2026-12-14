@@ -3,7 +3,6 @@
  * op: usage · services · serviceSet · serviceDelete · overview · users · usersStats · usersBulk · usersExport · user · userDelete · inbox · inboxMark · analytics · live · growth · channels · retention · errors · errorsClear · config · configSet · alerts
  * (alerts gồm cả Backlink, PR & Thương hiệu – bảng bw_* do functions/api/backlinks.js ghi) */
 import { claims, limit, userDocs } from './sync.js';
-import { geminiKeys, geminiCall, isCooling, resetGeminiCache, gemFetch } from './ai.js';
 import { setup as hitSetup, dayOf as vday, TZ, hitMode, aeOnline } from './hit.js';
 import { growthData, growthRoll } from './growth.js';
 import { retentionData } from './_retention.js';
@@ -33,7 +32,7 @@ export const ghApi = async (env, u, f = fetch) => {
   return r.json();
 };
 // Quảng cáo (docs/ADS.md): cờ công khai + khóa chỉ quản trị (eCPM ước tính USD/1000 lượt, ngưỡng cổng giữ chân %, cỡ mẫu tối thiểu, checklist sẵn sàng)
-const ADS_KEYS = [...ADS_PUBLIC, 'ads_ecpm_web', 'ads_ecpm_android', 'ads_ecpm_ios', 'ads_guard_pct', 'ads_guard_min', 'ads_ready', 'ads_meta_capi']; // ads_meta_capi = '1' bật chuyển lượt cài/kích hoạt sang Meta CAPI (functions/api/_meta_capi.js; KHÔNG công khai ở /api/config) // ads_ready = JSON trạng thái nhập tay của thẻ "Sẵn sàng bật quảng cáo" (duyệt AdSense/AdMob, IRS, CMP…) – không phải cờ, không tới /api/config
+const ADS_KEYS = [...ADS_PUBLIC, 'ads_ecpm_web', 'ads_ecpm_android', 'ads_ecpm_ios', 'ads_guard_pct', 'ads_guard_min', 'ads_ready', 'ads_meta_capi', 'meta_pixel']; // ads_meta_capi = '1' bật chuyển lượt cài/kích hoạt sang Meta CAPI (functions/api/_meta_capi.js; KHÔNG công khai ở /api/config) // ads_ready = JSON trạng thái nhập tay của thẻ "Sẵn sàng bật quảng cáo" (duyệt AdSense/AdMob, IRS, CMP…) – không phải cờ, không tới /api/config
 const CONFIG_KEYS = ['banner', 'banner_url', 'banner_level', 'ai_user', 'ai_anon', 'ai_global', 'alert_errors', 'note', 'hit_rate', 'vocab_img', 'vocab_img_pct', 'ret', 'ret_pct', 'ux1', 'ux1_pct', 'offline_pack', 'pt_pilot', 'pt_course', 'pt_course_pct', 'pt_kill', 'es_course', 'es_course_pct', 'es_kill', 'fr_course', 'fr_course_pct', 'fr_kill', 'ja_course', 'ja_course_pct', 'ja_kill', 'ko_course', 'ko_course_pct', 'ko_kill', 'de_course', 'de_course_pct', 'de_kill', 'zh_course', 'zh_course_pct', 'zh_kill', 'fi_course', 'fi_course_pct', 'fi_kill', 'importdeck', 'rem_lsn', 'ret_tmr', ...ADS_KEYS];
 const DAY = 86400e3;
 // Ngôn ngữ giao diện quản trị: máy khách gửi ui: 'vi' | 'en' (thiếu = 'vi', tương thích cũ) – chỉ áp cho vài câu hiển thị
@@ -46,6 +45,11 @@ const json = (req, status, data) => new Response(JSON.stringify(data), { status,
 const QUOTA_WARN = 70, QUOTA_CRIT = 90;
 const FREE = { dbBytes: 500 * 1024 * 1024, writesDay: 100000, readsDay: 5000000, authMau: 50000, aiDay: 400 };
 let ready = false;
+CONFIG_KEYS.push('city', 'city_pct', 'city_kill', 'city_s02', 'city_s03', 'city_s04', 'city_s05', 'city_s06', 'city_s07', 'city_s08', 'city_s09'); // 🏙️ LexKite City (functions/api/config.js)
+CONFIG_KEYS.push('tphoto', 'tphoto_pct', 'tmotion'); // 👩‍🏫 giáo viên ảnh: công tắc khẩn/phần trăm (functions/api/config.js)
+CONFIG_KEYS.push('ses', 'ses_pct', 'ses_kill'); // 🕔 Phiên 5 phút (functions/api/config.js)
+CONFIG_KEYS.push('lv2_kill'); // 🧩 công tắc khẩn màn học Stitch lô A2 (functions/api/config.js)
+CONFIG_KEYS.push('sw_kill', 'wi_kill'); // công tắc khẩn Nói/viết câu · Giới thiệu từ (functions/api/config.js)
 CONFIG_KEYS.push('vd_kill'); // 🎙️ công tắc khẩn Nhật ký giọng nói (functions/api/config.js, docs/specs/voice-diary.md) – dòng riêng, không đụng dòng CONFIG_KEYS nhiều PR cùng sửa
 
 // Đếm dòng: bảng nhật ký/lớn dùng MAX(rowid) (đọc 1 dòng, ước lượng) thay COUNT(*) quét cả bảng (23/10: admin_log 27 lượt × 14,5k dòng); cả bản đồ giữ ≥ 10 phút ở bộ nhớ isolate + Cache API biên.
@@ -130,19 +134,6 @@ const webPlat = k => (k == null ? 'web' : k);
 const devSql = c => `SELECT COUNT(*) AS v, COALESCE(SUM(np > 1), 0) AS multi FROM (SELECT vid, COUNT(DISTINCT COALESCE(plat, 'web')) AS np FROM sessions WHERE ${c} GROUP BY vid)`;
 const devPlatsSql = (db, H, day, eq) => one(db, eq ? devSql(`${H} AND day = ?`) : devSql(`${H} AND day >= ?`), day); // đường SQL cũ (LEGACY.live), test admin-rollup đối chiếu
 const devPlats = m => { const by = new Map(); for (const [k, e] of m.dm.plat) for (const v of e.v) (by.get(v) || by.set(v, new Set()).get(v)).add(webPlat(unkey(k))); return { v: m.vids.size, multi: [...by.values()].filter(x => x.size > 1).length }; };
-
-// Danh sách khóa Gemini (gộp khóa đơn cũ 'gemini_key' vào danh sách mới)
-async function gkList(db) {
-  const rows = (await db.prepare("SELECT k, v, at, by FROM config WHERE k IN ('gemini_keys', 'gemini_key')").all()).results || [];
-  let list = []; const many = rows.find(r => r.k === 'gemini_keys'), one = rows.find(r => r.k === 'gemini_key');
-  try { list = many ? JSON.parse(many.v) : []; } catch (e) { list = []; }
-  if (one && one.v && !list.some(x => x.k === one.v)) list.unshift({ k: one.v, at: one.at || 0, by: one.by || '' });
-  return list;
-}
-async function gkSave(db, list) {
-  await db.batch([db.prepare('INSERT OR REPLACE INTO config (k, v, at) VALUES (?, ?, ?)').bind('gemini_keys', JSON.stringify(list), Date.now()), db.prepare("DELETE FROM config WHERE k = 'gemini_key'")]);
-  resetGeminiCache();
-}
 
 const adminList = env => String((env && env.ADMIN_EMAILS) || '').toLowerCase().split(/[,\s]+/).filter(Boolean);
 // Bộ lọc danh sách người dùng (dùng chung cho users & usersExport). Danh sách email quản trị chỉ dùng trong SQL, không trả về máy khách.
@@ -711,10 +702,8 @@ export const OPS = {
     const rows = await all(db, 'SELECT h, ok, note FROM i18n_judge WHERE lang = ?', lang), by = Object.fromEntries(rows.map(r => [r.h, r]));
     return { lang, judged: rows.length, pending: L.flagged.filter(f => !by[f.h]).length, wrong: L.flagged.filter(f => by[f.h] && !by[f.h].ok).map(f => ({ ...f, why: by[f.h].note })) };
   },
-  // ---- Gemini API: khóa dán trong Quản trị (D1 config 'gemini_key', không bao giờ trả về nguyên khóa) ----
   async ping() { return { ok: true }; },
   async auditLog(db) { return { rows: await all(db, 'SELECT at, email, op, ok, ip, country, detail FROM admin_log ORDER BY id DESC LIMIT 100') }; },
-  // ---- Nhiều khóa Gemini xoay vòng (D1 config 'gemini_keys' = [{k, at, by}]) – không bao giờ trả nguyên khóa ----
   // 💰 Quản trị › Quảng cáo (js/admin-ads.js): ext_events 'ad*' 35 ngày – PK (day, kind) → SEARCH theo khoảng ngày, đệm 10 phút;
   // doanh thu THẬT: ads_rev (PK day,src,dim,key – SEARCH khoảng ngày, ≤ ~4.500 dòng/100 ngày) do Action ads-revenue.yml ghi qua /api/ads-report; chưa có bảng → real.connected = false
   async adsStats(db, b, who, env) {
@@ -733,22 +722,6 @@ export const OPS = {
       return { at: now, today, ...adsStatsOf(rows, today, ecpm, 30), guard: guardOf(rows, today, { pct: c.ads_guard_pct, min: c.ads_guard_min, prev: c.ads_guard || 1 }), ecpm, real, reporting: { connected: real.connected, at: real.at || null } };
     });
   },
-  async geminiStatus(db, b, who, env) {
-    const list = await gkList(db), keys = [];
-    for (const x of list) keys.push({ last4: x.k.slice(-4), at: x.at, by: x.by, cooling: await isCooling(x.k) });
-    return { set: keys.length > 0, last4: keys[0] ? keys[0].last4 : '', keys, env: !!(env && env.GEMINI_KEY) };
-  },
-  async geminiSet(db, b, who, env) {
-    const key = String(b.key || '').trim();
-    if (!/^(AIza[\w-]{20,}|AQ\.[\w.-]{20,})$/.test(key)) return { ok: false, error: tx(b, 'Khóa không đúng định dạng (AIza… hoặc AQ.…)', 'Invalid key format (AIza… or AQ.…)') };
-    const list = await gkList(db); if (list.some(x => x.k === key)) return { ok: false, error: tx(b, 'Khóa này đã có trong danh sách', 'This key is already in the list') };
-    if (list.length >= 20) return { ok: false, error: tx(b, 'Tối đa 20 khóa', 'Maximum 20 keys') };
-    let r = await gemFetch(env, 'models/gemini-3.8-flash', key, null, 'GET'); if (r.status === 404) r = await gemFetch(env, 'models/gemini-2.5-flash', key, null, 'GET');
-    if (!r.ok) { const m = ((await r.json().catch(() => ({}))).error || {}).message || ''; return { ok: false, error: tx(b, `Google từ chối khóa (HTTP ${r.status}, khóa nhận được dài ${key.length} ký tự, đuôi …${key.slice(-4)})`, `Google rejected the key (HTTP ${r.status}, received key is ${key.length} characters, ending …${key.slice(-4)})`) + (m ? ': ' + m.slice(0, 160) : '') + (/location/i.test(m) ? tx(b, ' – máy chủ Cloudflare đang ở vùng Gemini chưa hỗ trợ', ' – the Cloudflare server is in a region Gemini does not support yet') : '') }; }
-    list.push({ k: key, at: Date.now(), by: who.email }); await gkSave(db, list);
-    return { ok: true, last4: key.slice(-4), count: list.length };
-  },
-  async geminiRemove(db, b) { const list = (await gkList(db)).filter(x => x.k.slice(-4) !== String(b.last4 || '')); await gkSave(db, list); return { ok: true, count: list.length }; },
   // Duyệt 1 chạm: bản sửa được duyệt lưu D1 → workflow dịch đêm (i18n.yml) tự gộp vào scripts/i18n-fixed.json và áp vào app
   async i18nFixApprove(db, b, who) {
     const lang = String(b.lang || ''), key = String(b.key || ''), val = String(b.val || '').trim();
@@ -756,9 +729,7 @@ export const OPS = {
     await db.prepare('INSERT OR REPLACE INTO i18n_fix (lang, key, val, at, by) VALUES (?, ?, ?, ?, ?)').bind(lang, key, val, Date.now(), who.email).run();
     return { ok: true };
   },
-  async geminiDelete(db) { await db.prepare("DELETE FROM config WHERE k IN ('gemini_key', 'gemini_keys')").run(); resetGeminiCache(); return { ok: true }; },
-  // Gemini duyệt chéo bản dịch giao diện: mọi câu nghi sai (dịch ngược) của 1 ngôn ngữ, lô 40 câu, lưu D1 i18n_judge với khóa 'g:'+h
-  // Duyệt bản dịch bằng AI – 1 nút: Gemini (xoay vòng nhiều khóa) → hết khóa/hết lượt thì tự chuyển Cloudflare Workers AI
+  // Duyệt bản dịch bằng AI – 1 nút: mọi câu nghi sai (dịch ngược) của 1 ngôn ngữ, lô 20 câu, Cloudflare Workers AI (Gemini bỏ 14/12/2026), lưu D1 i18n_judge
   async review(db, b, who, env) {
     const lang = String(b.lang || ''), rep = await (await fetch('https://lexkite.com/i18n/backcheck.json?x=' + Date.now())).json(), L = (rep.langs || {})[lang];
     if (!L) return { error: 'no-lang' };
@@ -768,8 +739,6 @@ export const OPS = {
     for (let i = 0; i < todo.length; i += 20) {
       const part = todo.slice(i, i + 20), list = part.map((f, j) => `${j + 1}. EN: ${f.en.replace(/<[^>]+>/g, '')}\n   ${lang}: ${f.tr}`).join('\n');
       let out = null;
-      const g = await geminiCall(env, { systemInstruction: { parts: [{ text: SYS }] }, contents: [{ role: 'user', parts: [{ text: list }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } });
-      if (g) { try { out = JSON.parse(g.text); used.add('Gemini …' + g.key); } catch (e) { out = null; } }
       if (!out && env.AI) { try { const r = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', { messages: [{ role: 'system', content: SYS }, { role: 'user', content: list }], max_tokens: 900 }); out = JSON.parse(String(r.response || r).match(/\{[\s\S]*\}/)[0]); used.add('Cloudflare Llama 3.3'); } catch (e) { out = null; } }
       if (!out) continue;
       const wrong = new Map((out.wrong || []).map(w => [+w.i, w]));
@@ -908,7 +877,7 @@ export const onRequestOptions = ({ request }) => new Response(null, { status: 20
 // Thao tác ghi/xóa (ghi nhật ký) · thao tác nguy hiểm (phải vừa đăng nhập ≤ 15 phút – chống token bị đánh cắp dùng lại)
 const WRITE = /Set$|Delete$|Remove$|Clear$|Mark$|Approve$|^inboxReply$|^judge$|^review$|^usersExport$|^noticeCreate$|^noticeRevoke$|^userTag$|^userBlock$|^userReset$|^userRestore$|^userExportData$|^usersBulk$/; // (xuất danh sách người dùng cũng ghi nhật ký)
 const READ_FREE = new Set(['whoami', 'ping']); // không đọc D1 – ngoài ngân sách
-const DANGER = new Set(['userDelete', 'serviceDelete', 'errorsClear', 'geminiDelete', 'geminiRemove', 'userBlock', 'userReset', 'userRestore', 'userExportData']);
+const DANGER = new Set(['userDelete', 'serviceDelete', 'errorsClear', 'userBlock', 'userReset', 'userRestore', 'userExportData']);
 const ipOf = req => req.headers.get('CF-Connecting-IP') || '?';
 async function audit(env, req, email, op, ok, detail = null) {
   try { const h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode('lexkite-adm|' + ipOf(req))))].slice(0, 6).map(x => x.toString(16).padStart(2, '0')).join('');

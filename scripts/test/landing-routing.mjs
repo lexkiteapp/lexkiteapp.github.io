@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import { JSDOM } from 'jsdom';
 import { LANGS, render, fileOf, ROUTE_JS } from '../build-landing.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 const errs = []; let n = 0;
 const ok = (c, m) => { n++; if (!c) errs.push(m); };
@@ -252,7 +253,7 @@ ok(!!CUR, 'sw: có hằng CACHE');
 }
 
 // ---------- 5) App + manifest ----------
-const APPJS = rd('web/js/app.js'), MAN = JSON.parse(rd('web/manifest.webmanifest')), APPHTML = rd('web/app/index.html');
+const APPJS = appSrc(), MAN = JSON.parse(rd('web/manifest.webmanifest')), APPHTML = rd('web/app/index.html');
 ok(/navigator\.serviceWorker\.register\('\/sw\.js', \{ scope: '\/app\/' \}\)/.test(APPJS), 'app.js: đăng ký /sw.js với scope /app/');
 ok(MAN.start_url === '/app/#/home' && MAN.scope === '/app/' && MAN.id === '/' && (MAN.shortcuts || []).every(s => s.url.startsWith('/app/#/')), 'manifest: start_url/scope /app/, id giữ "/" (bản cài cũ nhận cập nhật), shortcut /app/#/…');
 ok(/<!--base--><base href="\/">[\s\S]*?<!--\/base-->/.test(APPHTML) && APPHTML.indexOf('<!--base-->') < APPHTML.indexOf('<link'), 'app/index.html: <base href="/"> đứng trước mọi tài nguyên (khối <!--base--> để add-on/mobile bỏ)');

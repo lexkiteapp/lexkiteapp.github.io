@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"口语通话练习",
 "Các hoạt động của ngày":"今日练习",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"考试题型，即时讲解",
-"Cô Ama":"Ama 老师",
 "Dùng từ trong câu":"在句子中用词",
 "Dùng từ vừa học trong tình huống thật":"在真实情境中使用新词",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"先易后难：认词 → 配对 → 听写 → 造句 → 开口说。",

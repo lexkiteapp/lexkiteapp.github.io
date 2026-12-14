@@ -28,6 +28,7 @@
 "Dừng nghe":"聞き取りを停止",
 "Gõ câu trả lời":"回答を入力",
 "Gọi cho Ama & Carlos":"Ama と Carlos に電話",
+"Gọi cho {a} & {b}":"{a} と {b} に電話",
 "Gọi hỏi thuê căn hộ":"賃貸アパートについて電話する",
 "Gọi ngay":"今すぐ電話",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"デバイス上の文法チェッカー（Harper）からの追加の提案。",

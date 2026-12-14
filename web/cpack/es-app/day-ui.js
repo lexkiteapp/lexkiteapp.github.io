@@ -9,6 +9,7 @@
   const ES_ART = w => (w[1] !== 'n' || !w[4] ? '' : (w[4] === 'm' ? 'el' : w[4] === 'mf' ? 'el/la' : /^ˈa/.test(w[2]) ? 'el' : 'la') + ' '); // el trước a/ha nhấn ở âm đầu: el agua; IPA es-419 nhấn đầu từ = 'ˈa…'
   const FR_ART = w => (w[1] !== 'n' || !w[4] ? '' : /^[aeiouyàâäéèêëîïôöùûüœæh]/i.test(w[0]) && w[6] !== 'a' ? "l'" : (w[4] === 'mf' ? 'le/la' : w[4] === 'm' ? 'le' : 'la') + ' '); // l' trước nguyên âm/h câm; h aspiré (haricot) giữ le/la
   const PT_ART = w => (w[1] !== 'n' || !w[4] ? '' : (w[4] === 'm' ? 'o' : w[4] === 'mf' ? 'o/a' : 'a') + ' ');
+  const DYK = {}; for (const l of 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ')) DYK[l] = 'packs/tl/ko/drill/dy-' + l + '.js'; // đường packs/tl/* không băm tên (chỉ cpack/* phải nguyên văn)
   const TLD = {
     es: { G: 'ESX', call: 'calles', acc: 'es-419', art: ES_ART, gx: () => App.esGx, px: () => ({ pxl: App.esPx, base: 'cpack/es/px.js' }),
       dy: { en: 'cpack/es/dy-en.js', vi: 'cpack/es/dy-vi.js', es: 'cpack/es/dy-es.js', pt: 'cpack/es/dy-pt.js', fr: 'cpack/es/dy-fr.js', de: 'cpack/es/dy-de.js', id: 'cpack/es/dy-id.js', th: 'cpack/es/dy-th.js', zh: 'cpack/es/dy-zh.js', ja: 'cpack/es/dy-ja.js', ko: 'cpack/es/dy-ko.js', hi: 'cpack/es/dy-hi.js', ar: 'cpack/es/dy-ar.js', ru: 'cpack/es/dy-ru.js', tr: 'cpack/es/dy-tr.js' } },
@@ -16,9 +17,11 @@
       dy: { en: 'cpack/fr/dy-en.js', vi: 'cpack/fr/dy-vi.js', es: 'cpack/fr/dy-es.js', pt: 'cpack/fr/dy-pt.js', fr: 'cpack/fr/dy-fr.js', de: 'cpack/fr/dy-de.js', id: 'cpack/fr/dy-id.js', th: 'cpack/fr/dy-th.js', zh: 'cpack/fr/dy-zh.js', ja: 'cpack/fr/dy-ja.js', ko: 'cpack/fr/dy-ko.js', hi: 'cpack/fr/dy-hi.js', ar: 'cpack/fr/dy-ar.js', ru: 'cpack/fr/dy-ru.js', tr: 'cpack/fr/dy-tr.js' } },
     pt: { G: 'PTX', call: 'callpt', acc: 'pt-BR', art: PT_ART, gx: () => App.ptGx, px: () => ({ pxl: App.ptPx, base: 'packs/tl/pt/px.js' }), // gói ngoài cpack (web/packs/tl/pt)
       dy: { en: 'packs/tl/pt/drill/dy-en.js', vi: 'packs/tl/pt/drill/dy-vi.js', es: 'packs/tl/pt/drill/dy-es.js', pt: 'packs/tl/pt/drill/dy-pt.js', fr: 'packs/tl/pt/drill/dy-fr.js', de: 'packs/tl/pt/drill/dy-de.js', id: 'packs/tl/pt/drill/dy-id.js', th: 'packs/tl/pt/drill/dy-th.js', zh: 'packs/tl/pt/drill/dy-zh.js', ja: 'packs/tl/pt/drill/dy-ja.js', ko: 'packs/tl/pt/drill/dy-ko.js', hi: 'packs/tl/pt/drill/dy-hi.js', ar: 'packs/tl/pt/drill/dy-ar.js', ru: 'packs/tl/pt/drill/dy-ru.js', tr: 'packs/tl/pt/drill/dy-tr.js' } },
+    // ko (korean-ui-shell.md A0): shell = khung bài 3a can-do · 3b tự viết · 3c ôn cuối (bước o, f); data = gói câu điền từ (dr.js); home/rt = lối vào riêng (Target chưa mở ko); px null = chưa có phát âm → bỏ bước p
+    ko: { G: 'KOX', call: 'callko', data: 'kopr', acc: 'ko-KR', art: () => '', gx: () => App.koGx, px: () => null, shell: 1, home: '#/practice/kod', rt: { vocab: '#/practice/ko', skills: '#/practice/kop', tests: '#/practice/kox' }, dy: DYK },
   };
-  let TL = 'es'; const C = () => TLD[TL], KEY = () => 'lk.' + TL + '.day', CTX = () => 'lk.' + TL + '.dayctx';
-  const LABEL = 'ti sub dy w g p c go pr mk fin td sv wk mn ok lk rv rw cl cd sk wt nw xw xa xd sg1 sg2 sg3 sg4 sc1 sc2 sc3 sc4 sd sn sgo sh ob o1 o2 o3 stt stp stk rvn rv0 rvg'.split(' '); // thứ tự khớp path-lib.DAY_UI
+  let TL = 'es'; const C = () => TLD[TL], SH = () => !!(C().shell && App.shellOn && App.shellOn(TL)), KEY = () => 'lk.' + TL + '.day', CTX = () => 'lk.' + TL + '.dayctx';
+  const LABEL = 'ti sub dy w g p c go pr mk fin td sv wk mn ok lk rv rw cl cd sk wt nw xw xa xd sg1 sg2 sg3 sg4 sc1 sc2 sc3 sc4 sd sn sgo sh ob o1 o2 o3 stt stp stk rvn rv0 rvg cdq own ownh ck1 ck2 ck3 fq fok fno'.split(' '); // thứ tự khớp path-lib.DAY_UI + SHELL_UI (nhãn khung bài chỉ có ở tl shell)
   const ls = (k, v, s) => { try { const st = s ? sessionStorage : localStorage; if (v === undefined) return st.getItem(k); if (v === null) st.removeItem(k); else st.setItem(k, v); } catch (e) { /* riêng tư */ } return null; };
   const X = () => (self[C().G] = self[C().G] || {});
   const lang = () => { const l = window.I18N && I18N.learnLang ? I18N.learnLang() : 'en'; return C().dy[l] ? l : 'en'; };
@@ -26,7 +29,7 @@
   const u = k => ((X().dyl || {})[lang()] || (X().dyl || {}).en || [])[LABEL.indexOf(k)] || '';
   const fmt = (s, o) => s.replace(/\{(\w+)\}/g, (m, k) => o[k]);
   const hasPx = () => !!(X().dy.t[0] || [])[0] && !!C().px(); // chủ đề phát âm rỗng ('') = tl chưa có phát âm → bỏ bước p
-  const steps = d => /* bước bắt buộc: w (nếu ngày có từ mới), g, p (nếu có phát âm), c (khi có cuộc gọi) */ (d[1] > d[0] ? 'w' : '') + 'g' + (d[4] && hasPx() ? 'p' : '') + (d[6] ? 'c' : '');
+  const steps = d => /* bước bắt buộc: w (nếu ngày có từ mới), g, o (tl shell: tự viết), p (nếu có phát âm), c (khi có cuộc gọi), f (tl shell: ôn cuối) */ (d[1] > d[0] ? 'w' : '') + 'g' + (SH() ? 'o' : '') + (d[4] && hasPx() ? 'p' : '') + (d[6] ? 'c' : '') + (SH() ? 'f' : '');
   const doneOf = (n, d) => { const f = prog()[n] || ''; return steps(d).split('').filter(s => f.includes(s)); };
   const full = (n, d) => doneOf(n, d).length === steps(d).length;
   const speak = (x, rate) => { try { UI.tts(x, window.Target && Target.speechLang ? Target.speechLang(TL) || C().acc : C().acc, rate || 0.9); } catch (e) { /* không có giọng */ } };
@@ -35,8 +38,8 @@
   const firstOpen = () => { const k = DAYS.findIndex((d, n) => n >= startAt() && !full(n, d)); return k < 0 ? DAYS.length - 1 : k; };
   const goalOf = n => ((X().cdl || {})[lang()] || (X().cdl || {}).en || [])[n] || ''; // "Sau bài này bạn có thể …" (data cando.json của tl)
   const gxOf = id => { const at = l => ((X().gx || {})[l] || {})[id] || ((X().gx2 || {})[l] || {})[id]; return (at(lang()) || at('en') || [id])[0]; };
-  const route = k => ((window.Target && Target.table(TL).routes) || {})[k] || '#/practice/' + TL; // luyện (vocab) · phát âm (skills) của tl
-  const home = () => (window.Target && Target.homeOf(TL)) || '#/practice/' + TL + 'd';
+  const route = k => (C().rt || (window.Target && Target.table(TL).routes) || {})[k] || '#/practice/' + TL; // luyện (vocab) · phát âm (skills) của tl
+  const home = () => C().home || (window.Target && Target.homeOf(TL)) || '#/practice/' + TL + 'd';
   // "Đánh dấu xong" bước từ mới → thẻ tl vào Sổ từ/Ôn tập (SRS sẵn có lọc theo Target.cur(); cùng dạng thẻ bộ seed ở settings.js addTlSeed)
   async function toDeck(a, b) {
     const C_ = window.Core, l = lang(), tl = TL; if (!C_ || !C_.Cards) return 0;
@@ -71,14 +74,15 @@
     if (!X().wd) tl.push(get('wd').then(j => { X().wd = j; }));
     for (const k of l !== 'en' ? [l, 'en'] : ['en']) if (!(X().wdl || {})[k]) tl.push(get('wd-' + k).then(j => { (X().wdl = X().wdl || {})[k] = j; }));
     for (const k of l !== 'en' ? [l, 'en'] : ['en']) if (!(X().cdl || {})[k]) tl.push(get('cd-' + k).then(j => { (X().cdl = X().cdl || {})[k] = j; }).catch(() => {})); // mục tiêu từng ngày (lười; thiếu → ẩn dòng 🎯)
-    tl.push(App.loadScript(c.gx()[l])); // tên điểm ngữ pháp
+    if (c.data) tl.push(App.need(c.data)); // câu điền từ (ôn cuối 3c, câu mẫu 3b)
+    tl.push(Promise.resolve(App.loadScript(c.gx()[l])).catch(e => { if (!SH()) throw e; })); // tên điểm ngữ pháp (tl shell: gói giải thích vào dần → thiếu thì hiện mã điểm)
     if ((self.LK_GX2 || {})[TL]) tl.push(App.loadScript(self.LK_GX2[TL] + l + '.js'));
     const px = c.px(); if (px) tl.push(App.loadScript(px.pxl[l]), App.loadScript(px.base)); // tên chủ đề phát âm
     await Promise.all(tl);
   };
 
   App.tlday = async function (tl, dq) {
-    TL = TLD[tl] ? tl : 'es';
+    TL = TLD[tl] ? tl : 'es'; if (C().shell && !SH()) { location.hash = '#/practice'; return; } // cờ <tl>_shell tắt (mặc định) → như chưa có lộ trình
     const tok = App.routeToken();
     view.innerHTML = `<div class="card" role="status">${esc(t('Đang tải…'))}</div>`;
     try { await load(); } catch (e) { if (!App.routeStale(tok)) view.innerHTML = `<div class="card">${esc(t('Không tải được bài. Kiểm tra mạng rồi thử lại.'))}</div>`; return; }
@@ -86,10 +90,10 @@
     const D = DAYS = X().dy.g.map((g, i) => X().dyp(i, X().dy)), n = dq == null || dq === '' ? -1 : Math.max(0, Math.min(D.length - 1, parseInt(dq, 10) - 1 || 0));
     n < 0 ? hub(D) : day(n, D[n]);
   };
-  App.esday = dq => App.tlday('es', dq); App.frday = dq => App.tlday('fr', dq); App.ptday = dq => App.tlday('pt', dq);
+  App.esday = dq => App.tlday('es', dq); App.frday = dq => App.tlday('fr', dq); App.ptday = dq => App.tlday('pt', dq); App.koday = dq => App.tlday('ko', dq);
 
   // ---- Hub (#/practice/esd · frd): hero + thẻ Hôm nay + tuần (chỉ tuần hiện tại mở; các tuần sau vẽ lười khi mở) ----
-  const WK_N = 7, XP = 50, MIN = { w: 3, g: 4, p: 3, c: 5 }, ICON = { w: 'translate', g: 'menu_book', p: 'headphones', c: 'call' }, RING = 2 * Math.PI * 42;
+  const WK_N = 7, XP = 50, MIN = { w: 3, g: 4, o: 3, p: 3, c: 5, f: 3 }, ICON = { w: 'translate', g: 'menu_book', o: 'edit_note', p: 'headphones', c: 'call', f: 'task_alt' }, RING = 2 * Math.PI * 42;
   const ms = n => `<span class="material-symbols-outlined tp-ms" aria-hidden="true">${n}</span>`; // icon design system (không emoji)
   const wkKey = () => 'lk.' + TL + '.wk';
   const claimed = () => { try { return JSON.parse(ls(wkKey()) || '{}') || {}; } catch (e) { return {}; } };
@@ -148,7 +152,7 @@
   async function hub(D) {
     const cur = firstOpen(), d = D[cur], done = D.filter((x, n) => full(n, x)).length, pct = Math.round(done / D.length * 100), all = done === D.length, sk = App.streak ? App.streak() : 0;
     const call = d[6] && (window.CALLS || []).find(c => c.id === d[6]);
-    const S = steps(d).split('').map(s => ({ s, ok: doneOf(cur, d).includes(s), mn: fmt(u('mn'), { n: MIN[s] }), label: s === 'w' ? fmt(u('nw'), { n: d[1] - d[0] }) : s === 'g' ? u('g') + ' · ' + gxOf(d[2]) : s === 'p' ? u('p') + ' · ' + pxOf(d[4]) : u('c') + (call ? ' · ' + call.title : '') })); // bước hôm nay: một nguồn cho khung chung + bản cũ
+    const S = steps(d).split('').map(s => ({ s, ok: doneOf(cur, d).includes(s), mn: fmt(u('mn'), { n: MIN[s] }), label: s === 'w' ? fmt(u('nw'), { n: d[1] - d[0] }) : s === 'g' ? u('g') + ' · ' + gxOf(d[2]) : s === 'o' ? fmt(u('own'), { p: gxOf(d[2]) }) : s === 'f' ? fmt(u('fq'), { n: 5 }) : s === 'p' ? u('p') + ' · ' + pxOf(d[4]) : u('c') + (call ? ' · ' + call.title : '') })); // bước hôm nay: một nguồn cho khung chung + bản cũ
     const list = S.map(x => `<li${x.ok ? ' class="ok"' : ''}><span class="tp-ic">${ms(x.ok ? 'check' : ICON[x.s])}</span><span class="tp-t" dir="auto">${esc(x.label)}</span><em>${esc(x.mn)}</em></li>`).join('');
     const nd = doneOf(cur, d).length, ns = steps(d).length, path = `${askHtml(D)}${stagesHtml(D, cur)}<div class="tp-weeks">${Array.from({ length: Math.ceil(D.length / WK_N) }, (_, wi) => weekHtml(wi, D, cur)).join('')}</div>${moreHtml(D)}`;
     const shared = await sharedHub(D, cur, d, nd, ns, S, path); if (shared === false) return; if (shared) return wire(shared, D, cur, false);
@@ -192,16 +196,19 @@
   }
 
   function day(n, d) {
-    const [a, b, gid, lv, tp, m, cid] = d, W = X().wd.slice(a, b), G = (X().wdl[lang()] || X().wdl.en).slice(a, b), have = prog()[n] || '', art = C().art, has = k => steps(d).includes(k);
+    const [a, b, gid, lv, tp, m, cid] = d, W = X().wd.slice(a, b), G = (X().wdl[lang()] || X().wdl.en).slice(a, b), have = prog()[n] || '', art = C().art, has = k => steps(d).includes(k), sh = SH();
     const call = cid && (window.CALLS || []).find(c => c.id === cid);
     const row = (s, title, body, href) => `<section class="card" id="ds-${s}"><div class="row between"><h3 style="margin:0">${have.includes(s) ? '✓ ' : ''}${esc(title)}</h3>${href ? `<a class="btn ${have.includes(s) ? '' : 'primary'}" href="${href}" data-s="${s}">${esc(u('go'))}</a>` : ''}</div>${body}</section>`;
     const words = W.map((w, k) => `<div class="row" style="align-items:flex-start;gap:.6rem;padding:.35rem 0"><button type="button" class="icon-btn sm" data-sp="${esc(w[0])}" aria-label="${esc(w[0])}">${ms('volume_up')}</button>
       <div><b lang="${TL}">${art(w) ? `<span class="muted">${esc(art(w).trim())}</span>${/'$/.test(art(w)) ? '' : ' '}` : ''}${esc(w[0])}</b>${w[5] ? ` <span class="small muted" lang="${TL}">(${esc(w[5])})</span>` : ''} <span class="ipa">/${esc(w[2])}/</span> <span class="muted small">${esc(w[1])}</span><div dir="auto">${esc(G[k])}</div><div class="small muted" lang="${TL}">${esc(w[3])} <button type="button" class="icon-btn sm" data-sp="${esc(w[3])}" aria-label="${esc(w[3])}">🔊</button></div></div></div>`).join('');
-    view.innerHTML = `${window.Target ? Target.chip(TL) : ''}<div class="page-head"><div><h1>${esc(fmt(u('dy'), { n: n + 1 }))}</h1><p class="muted"><span class="chip">${lv}</span> ${esc(fmt(u('pr'), { d: n + 1, t: DAYS.length, p: doneOf(n, d).length }))}</p>${goalOf(n) ? `<p dir="auto" class="tp-goal">${ms('flag')}${esc(goalOf(n))}</p>` : ''}</div><a class="btn ghost" href="${home()}">${esc(u('ti'))}</a></div>
+    view.innerHTML = `${window.Target ? Target.chip(TL) : ''}<div class="page-head"><div><h1>${esc(fmt(u('dy'), { n: n + 1 }))}</h1><p class="muted"><span class="chip">${lv}</span> ${esc(fmt(u('pr'), { d: n + 1, t: DAYS.length, p: doneOf(n, d).length }))}</p>${!sh && goalOf(n) ? `<p dir="auto" class="tp-goal">${ms('flag')}${esc(goalOf(n))}</p>` : ''}</div><a class="btn ghost" href="${home()}">${esc(u('ti'))}</a></div>
+      ${sh ? `<section class="card" id="ds-q"><b>${esc(u('cdq'))}</b><p dir="auto" class="tp-goal">${ms('flag')}${esc(goalOf(n) || gxOf(gid))}</p><button type="button" class="btn primary" id="dsGo">${esc(u('go'))}</button></section>` : ''}
       ${has('w') ? row('w', u('w'), words + `<div class="row" style="gap:.5rem;flex-wrap:wrap"><button type="button" class="btn ${have.includes('w') ? '' : 'primary'}" id="dsPr">${esc(t('Luyện tập'))}</button><button type="button" class="btn" id="dsMk">${esc(u('mk'))}</button></div>`) : ''}
       ${row('g', u('g') + ' · ' + gxOf(gid), '', `${route('vocab')}?lv=${lv}&p=${encodeURIComponent(gid)}`)}
+      ${sh ? row('o', fmt(u('own'), { p: gxOf(gid) }), `<textarea id="dsTx" class="input" rows="3" lang="${TL}" dir="auto" autocomplete="off" spellcheck="false" placeholder="${esc(u('ownh'))}" aria-label="${esc(u('ownh'))}" style="margin:.6rem 0"></textarea><button type="button" class="btn primary" id="dsSb" disabled>${esc(u('ok'))}</button><div id="dsMd" hidden></div>`) : ''}
       ${has('p') ? row('p', u('p') + ' · ' + pxOf(tp), '', `${route('skills')}?tp=${tp}&m=${m}`) : ''}
       ${call ? row('c', u('c') + ' · ' + call.title, `<p class="small muted" lang="${TL}">${esc(call.role)}</p>`, `#/call/${encodeURIComponent(cid)}`) : ''}
+      ${sh ? row('f', fmt(u('fq'), { n: 5 }), `<div id="dsFb" style="margin-top:.6rem"><button type="button" class="btn primary" id="dsFs">${esc(u('go'))}</button></div>`) : ''}
       ${full(n, d) ? `<div class="card center" role="status"><b>${esc(u('fin'))}</b></div>` : ''}`;
     view.querySelectorAll('[data-sp]').forEach(x => { x.onclick = () => speak(x.dataset.sp); });
     view.querySelectorAll('a[data-s]').forEach(x => { x.onclick = () => ls(CTX(), JSON.stringify({ d: n, s: x.dataset.s }), 1); });
@@ -210,5 +217,43 @@
       try { await App.need('espr'); } catch (e) { return; }
       App.espr(lv, undefined, TL, { words: W.map((w, k) => ({ w: w[0], g: G[k], ex: w[3] })), lang: gl, back: home(), next: () => day(n, d), done: async () => { mark(n, 'w'); try { await toDeck(d[0], d[1]); } catch (e) { /* lưu thẻ lỗi: bước vẫn ghi */ } } }); };
     const mk = $('#dsMk'); if (mk) mk.onclick = async () => { mark(n, 'w'); let k = 0; try { k = await toDeck(d[0], d[1]); } catch (e) { /* lưu thẻ lỗi: bước vẫn ghi */ } day(n, d); if (k && UI.toast) UI.toast(fmt(u('sv'), { n: k })); };
+    if (sh) shell(n, d, have);
+  }
+
+  // ---- Khung bài tl shell (korean-ui-shell.md §2): 3a nút Bắt đầu → bước chưa xong đầu tiên · 3b tự viết + tự chấm 0–3 (lk.<tl>.day["<ngày>s"]) · 3c ôn cuối 5 câu, đạt ≥ 80 % → bước f + từ vào Ôn tập, sai → thẻ đến hạn hôm nay ----
+  const hh = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  async function review(list) { // thẻ đến hạn hôm nay (Core.Cards.dueList: đã có lần ôn + due ≤ hết hôm nay); thẻ chưa có thì tạo
+    const C_ = window.Core, add = []; if (!C_ || !C_.Cards || !list.length) return;
+    await C_.Cards.mutate(m => { for (const x of list) { const k = C_.tlKey(x.word, TL), c = m[k] || C_.Cards.make({ topic: TL + '-core', emoji: '📘', tl: TL, ...x }); c.srs = { ...c.srs, due: Date.now(), last: c.srs.last || Date.now() }; m[k] = c; add.push(c); } return m; });
+    if (window.Target && Target.cur() === TL) for (const c of add) App.state.cards[c.word.toLowerCase()] = c;
+    try { App.updateChrome(); } catch (e) { /* khung chưa vẽ */ } if (window.Sync && Sync.schedule) Sync.schedule();
+  }
+  function shell(n, d, have) {
+    const [a, b, gid, lv] = d, tx = $('#dsTx'), sb = $('#dsSb'), md = $('#dsMd'), fb = $('#dsFb'), cl = ((X().dr || {})[lv] || []).filter(r => r[0] === 'g' && r[1] === gid), model = cl[0] ? cl[0][2].replace('___', cl[0][3]) : '';
+    $('#dsGo').onclick = () => { const e = $('#ds-' + (steps(d).split('').find(k => !have.includes(k)) || 'g')); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+    tx.oninput = () => { sb.disabled = !tx.value.trim(); }; // gõ bắt buộc (ô rỗng không qua)
+    sb.onclick = () => { if (!tx.value.trim()) return; tx.readOnly = true; sb.hidden = true; md.hidden = false;
+      md.innerHTML = `${model ? `<p lang="${TL}" class="row" style="gap:.5rem"><b>${esc(model)}</b><button type="button" class="icon-btn sm" data-sp="${esc(model)}" aria-label="${esc(model)}">🔊</button></p>` : ''}${['ck1', 'ck2', 'ck3'].map(k => `<label class="row" style="gap:.5rem;padding:.3rem 0"><input type="checkbox" data-ck> <span dir="auto">${esc(u(k))}</span></label>`).join('')}<button type="button" class="btn primary" id="dsOk">${esc(u('mk'))}</button>`;
+      md.querySelectorAll('[data-sp]').forEach(x => { x.onclick = () => speak(x.dataset.sp); });
+      $('#dsOk').onclick = async () => { const sc = md.querySelectorAll('[data-ck]:checked').length, p = prog(); p[n + 's'] = sc; ls(KEY(), JSON.stringify(p)); mark(n, 'o');
+        if (sc <= 1 && model) try { await review([{ word: model, def: cl[0][5], ex: model }]); } catch (e) { /* bước vẫn ghi */ } day(n, d); }; };
+    $('#dsFs').onclick = function run() { // 3c: cloze của điểm trước, thêm nghĩa từ mới (cả từ các ngày trước) cho đủ 5 câu
+      const Ga = X().wdl[lang()] || X().wdl.en, Ea = X().wdl.en || Ga, ids = []; for (let i = a; i < b; i++) ids.push(i); for (let i = a - 1; i >= 0 && ids.length < 5; i--) ids.push(i);
+      const f = r => r[2].replace('___', r[3]), qs = [...cl.map(r => ({ p: r[2].replace('___', '＿＿'), o: r[4], a: r[3], f: f(r), r: { word: f(r), def: r[5], ex: f(r) } })),
+        ...ids.map(i => { const w = X().wd[i], ans = Ga[i]; return { p: w[0], o: [ans, ...new Set([7, 13, 29, 41].map(k => Ga[(i + k) % Ga.length]).filter(x => x !== ans))].slice(0, 4), a: ans, f: w[0] + ' = ' + ans, r: { word: w[0], pos: w[1], ipa: w[2], def: Ea[i] || ans, ex: w[3] } }; })].slice(0, 5);
+      let i = 0, ok = 0; const wrong = [];
+      const next = async () => {
+        if (i >= qs.length) { const pass = ok / qs.length >= 0.8, msg = fmt(u(pass ? 'fok' : 'fno'), { a: ok, b: qs.length }); if (pass) mark(n, 'f');
+          try { await review(wrong); if (pass) await toDeck(a, b); } catch (e) { /* lưu thẻ lỗi: bước vẫn ghi */ }
+          if (pass) { day(n, d); if (UI.toast) UI.toast(msg); return; }
+          fb.innerHTML = `<p role="status">${esc(msg)}</p><button type="button" class="btn primary" id="dsRt">${esc(t('Làm lại'))}</button>`; $('#dsRt').onclick = run; return; }
+        const q = qs[i];
+        fb.innerHTML = `<p class="small muted">${i + 1}/${qs.length}</p><p lang="${TL}" dir="auto"><b>${esc(q.p)}</b></p><div style="display:grid;gap:.5rem">${[...q.o].sort((x, y) => hh(x + n) - hh(y + n)).map(x => `<button type="button" class="btn" data-o="${esc(x)}" dir="auto">${esc(x)}</button>`).join('')}</div>`;
+        fb.querySelectorAll('[data-o]').forEach(x => { x.onclick = () => { const good = x.dataset.o === q.a; if (good) ok++; else wrong.push(q.r);
+          fb.querySelectorAll('[data-o]').forEach(y => { y.disabled = true; if (y.dataset.o === q.a) y.classList.add('primary'); });
+          fb.insertAdjacentHTML('beforeend', `<p role="status" lang="${TL}"><b>${good ? '✓' : '✗'}</b> ${esc(q.f)}</p><button type="button" class="btn primary" id="dsNx">${esc(t('Tiếp tục'))}</button>`); $('#dsNx').onclick = () => { i++; next(); }; }; });
+      };
+      next();
+    };
   }
 })();

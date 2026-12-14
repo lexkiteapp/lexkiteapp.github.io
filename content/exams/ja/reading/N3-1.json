@@ -1,0 +1,768 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N3",
+ "batch": 1,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N3-1-n3-pochi-l-1",
+   "ja-N3-1-n3-pochi-m-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n3-pochi-l",
+   "type": "long",
+   "text": "おとうさんが人間に物をいうようにやさしい声でこういったりした。おかあさんは人に知れないように泣いていた。\nよくふざけるポチだったのにもうふざけるなんて、そんなことはちっともしなくなった。それがぼくにはかわいそうだった。からだをすっかりふいてやったおとうさんが、けががひどいから犬の医者をよんで来るといって出かけて行ったるすに、ぼくは妹たちに手伝ってもらって、藁で寝床を作ってやった。そしてタオルでポチのからだをすっかりふいてやった。ポチを寝床の上に臥かしかえようとしたら、いたいとみえて、はじめてひどい声を出して鳴きながらかみつきそうにした。人夫たちも親切に世話してくれた。そして板きれでポチのまわりに囲いをしてくれた。冬だから、寒いから、毛がぬれているとずいぶん寒いだろうと思った。\n医者が来て薬をぬったり飲ませたりしてからは、人足たちもおかあさんも行ってしまった。弟も寒いからというのでおかあさんに連れて行かれてしまった。けれどもおとうさんとぼくと妹はポチのそばをはなれないで、じっとその様子を見ていた。おかあさんが女中に牛乳で煮たおかゆを持って来させた。ポチは喜んでそれを食べてしまった。火事の晩から三日の間ポチはなんにも食べずにしんぼうしていたんだもの、さぞおかゆがうまかったろう。\nポチはじっとまるまってふるえながら目をつぶっていた。目がしらの所が涙でしじゅうぬれていた。そして時々細く目をあいてぼくたちをじっと見るとまたねむった。",
+   "notes": [
+    {
+     "w": "藁",
+     "r": "わら"
+    },
+    {
+     "w": "臥",
+     "r": "ね"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "火事とポチ",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card212.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 83–86 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-pochi-l-1",
+     "section": "read",
+     "type": "long",
+     "q": "ぼくは妹たちに手伝ってもらって、何でポチの寝床を作りましたか。",
+     "options": [
+      "わら",
+      "タオル",
+      "ふるい毛布",
+      "いたきれ"
+     ],
+     "answer": 0,
+     "evidence": "藁で寝床を作ってやった",
+     "why": {
+      "en": "(1) The text says 藁で寝床を作ってやった: the boy made the bed from straw (わら).",
+      "vi": "(1) Văn bản nói 藁で寝床を作ってやった: cậu bé làm giường bằng rơm (わら).",
+      "es": "(1) El texto dice 藁で寝床を作ってやった: la cama se hizo con paja (わら).",
+      "pt": "(1) O texto diz 藁で寝床を作ってやった: a cama foi feita com palha (わら).",
+      "fr": "(1) Le texte dit 藁で寝床を作ってやった : le lit a été fait avec de la paille (わら).",
+      "de": "(1) Im Text steht 藁で寝床を作ってやった: Das Bett wurde aus Stroh (わら) gemacht.",
+      "id": "(1) Teks menyebut 藁で寝床を作ってやった: tempat tidur dibuat dari jerami (わら).",
+      "th": "(1) ข้อความบอกว่า 藁で寝床を作ってやった เตียงทำจากฟาง (わら)",
+      "zh": "(1) 文中写道 藁で寝床を作ってやった,说明是用稻草(わら)做的床。",
+      "ja": "(1) 本文に 藁で寝床を作ってやった とあるので、わらで寝床を作りました。",
+      "ko": "(1) 본문에 藁で寝床を作ってやった 라고 했으므로 짚(わら)으로 잠자리를 만들었다.",
+      "hi": "(1) पाठ में 藁で寝床を作ってやった लिखा है, यानी बिस्तर भूसे (わら) से बनाया गया।",
+      "ar": "(1) يقول النص 藁で寝床を作ってやった أي أن السرير صُنع من القش (わら).",
+      "ru": "(1) В тексте сказано 藁で寝床を作ってやった: постель сделали из соломы (わら).",
+      "tr": "(1) Metinde 藁で寝床を作ってやった yazıyor: yatak samandan (わら) yapıldı."
+     }
+    },
+    {
+     "id": "ja-N3-1-n3-pochi-l-2",
+     "section": "read",
+     "type": "long",
+     "q": "ポチがひどい声で鳴いて、かみつきそうにしたのは、どうしてですか。",
+     "options": [
+      "さむくてふるえていたから",
+      "からだがいたかったから",
+      "おなかがすいていたから",
+      "ひとりでさびしかったから"
+     ],
+     "answer": 1,
+     "evidence": "いたいとみえて、はじめてひどい声を出して鳴きながらかみつきそうにした",
+     "why": {
+      "en": "(2) The text says いたいとみえて ... かみつきそうにした: Pochi seemed to be in pain when moved.",
+      "vi": "(2) Văn bản nói いたいとみえて ... かみつきそうにした: Pochi có vẻ đau khi bị di chuyển.",
+      "es": "(2) El texto dice いたいとみえて ... かみつきそうにした: Pochi parecía sentir dolor al moverlo.",
+      "pt": "(2) O texto diz いたいとみえて ... かみつきそうにした: Pochi parecia sentir dor ao ser movido.",
+      "fr": "(2) Le texte dit いたいとみえて ... かみつきそうにした : Pochi semblait avoir mal quand on le bougeait.",
+      "de": "(2) Im Text steht いたいとみえて ... かみつきそうにした: Pochi hatte offenbar Schmerzen beim Bewegen.",
+      "id": "(2) Teks menyebut いたいとみえて ... かみつきそうにした: Pochi tampak kesakitan saat dipindahkan.",
+      "th": "(2) ข้อความบอกว่า いたいとみえて ... かみつきそうにした โปจิดูเหมือนเจ็บเมื่อถูกย้าย",
+      "zh": "(2) 文中写道 いたいとみえて ... かみつきそうにした,说明波奇被挪动时似乎很疼。",
+      "ja": "(2) 本文に いたいとみえて ... かみつきそうにした とあり、動かされていたかったからです。",
+      "ko": "(2) 본문에 いたいとみえて ... かみつきそうにした 라고 했으므로 옮길 때 아파서 그랬다.",
+      "hi": "(2) पाठ में いたいとみえて ... かみつきそうにした लिखा है, यानी हिलाने पर पोची को दर्द हो रहा था।",
+      "ar": "(2) يقول النص いたいとみえて ... かみつきそうにした أي أن بوتشي شعر بالألم عند تحريكه.",
+      "ru": "(2) В тексте сказано いたいとみえて ... かみつきそうにした: Почи, видимо, было больно, когда его двигали.",
+      "tr": "(2) Metinde いたいとみえて ... かみつきそうにした yazıyor: Pochi kımıldatılınca acı çekiyordu."
+     }
+    },
+    {
+     "id": "ja-N3-1-n3-pochi-l-3",
+     "section": "read",
+     "type": "long",
+     "q": "おかゆを食べるまで、ポチは三日の間どうしていましたか。",
+     "options": [
+      "毎日げんきにあそびまわっていた",
+      "おかあさんのそばでぐっすりねむっていた",
+      "なにも食べずにがまんしていた",
+      "おとうさんからえさをもらっていた"
+     ],
+     "answer": 2,
+     "evidence": "火事の晩から三日の間ポチはなんにも食べずにしんぼうしていた",
+     "why": {
+      "en": "(3) The text says なんにも食べずにしんぼうしていた: for three days Pochi ate nothing and endured it.",
+      "vi": "(3) Văn bản nói なんにも食べずにしんぼうしていた: suốt ba ngày Pochi không ăn gì và chịu đựng.",
+      "es": "(3) El texto dice なんにも食べずにしんぼうしていた: durante tres días Pochi no comió nada y aguantó.",
+      "pt": "(3) O texto diz なんにも食べずにしんぼうしていた: por três dias Pochi não comeu nada e aguentou.",
+      "fr": "(3) Le texte dit なんにも食べずにしんぼうしていた : pendant trois jours Pochi n'a rien mangé et a enduré.",
+      "de": "(3) Im Text steht なんにも食べずにしんぼうしていた: Drei Tage lang hielt Pochi aus, ohne etwas zu fressen.",
+      "id": "(3) Teks menyebut なんにも食べずにしんぼうしていた: selama tiga hari Pochi tidak makan apa pun dan bertahan.",
+      "th": "(3) ข้อความบอกว่า なんにも食べずにしんぼうしていた โปจิทนไม่กินอะไรเลยสามวัน",
+      "zh": "(3) 文中写道 なんにも食べずにしんぼうしていた,说明波奇三天什么也没吃,一直忍耐。",
+      "ja": "(3) 本文に なんにも食べずにしんぼうしていた とあるので、三日間何も食べずにがまんしていました。",
+      "ko": "(3) 본문에 なんにも食べずにしんぼうしていた 라고 했으므로 사흘간 아무것도 먹지 않고 참았다.",
+      "hi": "(3) पाठ में なんにも食べずにしんぼうしていた लिखा है, यानी तीन दिन पोची ने कुछ नहीं खाया और सहता रहा।",
+      "ar": "(3) يقول النص なんにも食べずにしんぼうしていた أي أن بوتشي صبر ثلاثة أيام دون أن يأكل شيئاً.",
+      "ru": "(3) В тексте сказано なんにも食べずにしんぼうしていた: три дня Почи ничего не ел и терпел.",
+      "tr": "(3) Metinde なんにも食べずにしんぼうしていた yazıyor: Pochi üç gün hiçbir şey yemeden dayandı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-pochi-m",
+   "type": "medium",
+   "text": "そこにおとうさんも走って来た。ぼくはおとうさんにはなんにもいわないで、すぐ上がり口に行った。そこは真暗だった。はだしで土間に飛びおりて、かけがねをはずして戸をあけることができた。すぐ飛び出そうとしたけれども、はだしだと足をけがしておそろしい病気になるとおかあさんから聞いていたから、暗やみの中で手さぐりにさぐったら大きなぞうりがあったから、だれのだか知らないけれどもそれをはいて戸外に飛び出した。戸外も真暗で寒かった。ふだんなら気味が悪くって、とても夜中にひとりで歩くことなんかできないのだけれども、その晩だけはなんともなかった。ただ何かにつまずいてころびそうなので、思いきり足を高く上げながら走った。ぼくを悪者とでも思ったのか、いきなりポチが走って来て、ほえながら飛びつこうとしたが、すぐぼくだと知れると、ぼくの前になったりあとになったりして、門の所まで追っかけて来た。そしてぼくが門を出たら、しばらくぼくを見ていたが、すぐ変な鳴き声を立てながら家の方に帰っていってしまった。",
+   "src": {
+    "kind": "aozora",
+    "work": "火事とポチ",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card212.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 19–19 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-pochi-m-1",
+     "section": "read",
+     "type": "medium",
+     "q": "ぼくは外に出るとき、足に何をはきましたか。",
+     "options": [
+      "自分のよいくつ",
+      "おとうさんのくつ",
+      "おかあさんの小さいくつ",
+      "大きなぞうり"
+     ],
+     "answer": 3,
+     "evidence": "大きなぞうりがあったから",
+     "why": {
+      "en": "(4) In the dark he felt around and found 大きなぞうり, and wore it to go outside.",
+      "vi": "(4) Trong bóng tối anh dò tìm và thấy 大きなぞうり (đôi dép lớn), rồi xỏ nó ra ngoài.",
+      "es": "(4) En la oscuridad buscó a tientas y encontró 大きなぞうり (unas sandalias grandes) y se las puso.",
+      "pt": "(4) No escuro ele apalpou e achou 大きなぞうり (sandálias grandes) e as calçou para sair.",
+      "fr": "(4) Dans le noir, il a tâtonné et trouvé 大きなぞうり (de grandes sandales) et les a mises.",
+      "de": "(4) Im Dunkeln tastete er und fand 大きなぞうり (große Sandalen) und zog sie an.",
+      "id": "(4) Dalam gelap ia meraba dan menemukan 大きなぞうり (sandal besar), lalu memakainya keluar.",
+      "th": "(4) ในความมืดเขาคลำหาและเจอ 大きなぞうり (รองเท้าแตะอันใหญ่) แล้วสวมออกไป",
+      "zh": "(4) 他在黑暗中摸索,找到了「大きなぞうり」(大草鞋),穿上后跑了出去。",
+      "ja": "(4) 暗やみで手さぐりして「大きなぞうりがあった」ので、それをはいて出ました。",
+      "ko": "(4) 어둠 속에서 더듬어 大きなぞうり(큰 짚신)를 찾아 신고 밖으로 나갔다.",
+      "hi": "(4) अंधेरे में टटोलकर उसे 大きなぞうり (बड़ी चप्पल) मिली और उसे पहनकर वह बाहर निकला।",
+      "ar": "(4) تلمّس في الظلام ووجد 大きなぞうり (صندلاً كبيراً) فانتعله وخرج.",
+      "ru": "(4) В темноте он нащупал 大きなぞうり (большие сандалии) и надел их, чтобы выйти.",
+      "tr": "(4) Karanlıkta el yordamıyla 大きなぞうり (büyük sandalet) buldu ve onu giyip dışarı çıktı."
+     }
+    },
+    {
+     "id": "ja-N3-1-n3-pochi-m-2",
+     "section": "read",
+     "type": "medium",
+     "q": "ぼくが門を出たあと、ポチはどうしましたか。",
+     "options": [
+      "変な声を出して家に帰った",
+      "ずっとぼくについて来た",
+      "門の前でいつまでもぼくを見ていた",
+      "ほえながらぼくにまた飛びついて来た"
+     ],
+     "answer": 0,
+     "evidence": "家の方に帰っていってしまった",
+     "why": {
+      "en": "(1) After watching him a while, Pochi made a strange cry and 家の方に帰っていってしまった.",
+      "vi": "(1) Pochi nhìn một lúc rồi kêu lên tiếng lạ và 家の方に帰っていってしまった (quay về nhà).",
+      "es": "(1) Tras mirarlo un rato, Pochi emitió un sonido raro y 家の方に帰っていってしまった (volvió a casa).",
+      "pt": "(1) Depois de observá-lo um pouco, Pochi fez um som estranho e 家の方に帰っていってしまった (voltou para casa).",
+      "fr": "(1) Après l'avoir regardé un moment, Pochi a poussé un cri étrange et 家の方に帰っていってしまった (est rentré).",
+      "de": "(1) Nach einem Blick jaulte Pochi seltsam und 家の方に帰っていってしまった (ging heim).",
+      "id": "(1) Setelah menatapnya sebentar, Pochi bersuara aneh dan 家の方に帰っていってしまった (pulang ke rumah).",
+      "th": "(1) โปจิมองอยู่พักหนึ่ง ร้องเสียงแปลกๆ แล้ว 家の方に帰っていってしまった (กลับบ้านไป)",
+      "zh": "(1) 波奇看了他一会儿,发出奇怪的叫声,然后「家の方に帰っていってしまった」(回家去了)。",
+      "ja": "(1) ポチはしばらく見たあと、変な鳴き声を立てて「家の方に帰っていってしまった」のです。",
+      "ko": "(1) 포치는 잠시 보다가 이상한 소리를 내며 家の方に帰っていってしまった(집으로 돌아가 버렸다).",
+      "hi": "(1) पोची कुछ देर देखता रहा, अजीब आवाज़ निकाली और 家の方に帰っていってしまった (घर लौट गया)।",
+      "ar": "(1) نظر بوتشي إليه قليلاً وأصدر صوتاً غريباً ثم 家の方に帰っていってしまった (عاد إلى البيت).",
+      "ru": "(1) Немного посмотрев, Почи странно взвизгнул и 家の方に帰っていってしまった (ушёл домой).",
+      "tr": "(1) Pochi onu bir süre izledi, garip bir ses çıkardı ve 家の方に帰っていってしまった (eve döndü)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-oboreta-m",
+   "type": "medium",
+   "text": "私は、涙を流し放題に流して、地だんだをふまないばかりにせき立てて、震える手をのばして妹の頭がちょっぴり水の上に浮んでいる方を指しました。\n若い男は私の指す方を見定めていましたが、やがて手早く担っていたものを砂の上に卸し、帯をくるくると解いて、衣物を一緒にその上におくと、ざぶりと波を切って海の中にはいって行ってくれました。\n私はぶるぶる震えて泣きながら、両手の指をそろえて口の中へ押こんで、それをぎゅっと歯でかみしめながら、その男がどんどん沖の方に遠ざかって行くのを見送りました。私の足がどんな所に立っているのだか、寒いのだか、暑いのだか、すこしも私には分りません。手足があるのだかないのだかそれも分りませんでした。",
+   "notes": [
+    {
+     "w": "浮んで",
+     "r": "うかんで"
+    },
+    {
+     "w": "手早く",
+     "r": "てばやく"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "溺れかけた兄妹",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card215.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 26–28 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-oboreta-m-1",
+     "section": "read",
+     "type": "medium",
+     "q": "私が指さした先には、何が見えましたか。",
+     "options": [
+      "妹が乗っているふねが海の上に見えた。",
+      "妹の頭が水の上に少し出ていた。",
+      "妹が岩の上でたおれているのが見えた。",
+      "妹のぼうしが波にゆれているのが見えた。"
+     ],
+     "answer": 1,
+     "evidence": "頭がちょっぴり水の上に浮んでいる",
+     "why": {
+      "en": "(2) The text says her sister's head was floating a little above the water: 頭がちょっぴり水の上に浮んでいる. So only the head showed.",
+      "vi": "(2) Văn bản nói đầu em gái chỉ nhô lên một chút trên mặt nước: 頭がちょっぴり水の上に浮んでいる. Vì vậy chỉ thấy cái đầu.",
+      "es": "(2) El texto dice que la cabeza de la hermana flotaba un poco sobre el agua: 頭がちょっぴり水の上に浮んでいる. Solo se veía la cabeza.",
+      "pt": "(2) O texto diz que a cabeça da irmã flutuava um pouco sobre a água: 頭がちょっぴり水の上に浮んでいる. Só a cabeça aparecia.",
+      "fr": "(2) Le texte dit que la tête de la petite sœur flottait un peu au-dessus de l'eau : 頭がちょっぴり水の上に浮んでいる. Seule la tête était visible.",
+      "de": "(2) Im Text schwebt der Kopf der Schwester ein wenig über dem Wasser: 頭がちょっぴり水の上に浮んでいる. Nur der Kopf war zu sehen.",
+      "id": "(2) Teks menyebut kepala adiknya sedikit mengapung di atas air: 頭がちょっぴり水の上に浮んでいる. Jadi hanya kepala yang terlihat.",
+      "th": "(2) ในเนื้อเรื่องบอกว่าศีรษะของน้องสาวลอยพ้นน้ำขึ้นมาเล็กน้อย: 頭がちょっぴり水の上に浮んでいる จึงเห็นแค่ศีรษะ",
+      "zh": "(2) 文中说妹妹的头稍微浮在水面上：頭がちょっぴり水の上に浮んでいる。所以只能看到头。",
+      "ja": "(2) 本文に頭がちょっぴり水の上に浮んでいるとあります。水の上に出ていたのは妹の頭だけでした。",
+      "ko": "(2) 본문에 여동생의 머리가 물 위에 조금 떠 있다고 나옵니다: 頭がちょっぴり水の上に浮んでいる. 머리만 보였습니다.",
+      "hi": "(2) पाठ में लिखा है कि बहन का सिर पानी के ऊपर थोड़ा तैर रहा था: 頭がちょっぴり水の上に浮んでいる. सिर्फ़ सिर दिख रहा था।",
+      "ar": "(2) يقول النص إن رأس الأخت كان طافياً قليلاً فوق الماء: 頭がちょっぴり水の上に浮んでいる. لم يظهر سوى الرأس.",
+      "ru": "(2) В тексте сказано, что голова сестры чуть виднелась над водой: 頭がちょっぴり水の上に浮んでいる. Была видна только голова.",
+      "tr": "(2) Metinde kız kardeşin başının suyun üstünde biraz yüzdüğü yazıyor: 頭がちょっぴり水の上に浮んでいる. Yalnızca baş görünüyordu."
+     }
+    },
+    {
+     "id": "ja-N3-1-n3-oboreta-m-2",
+     "section": "read",
+     "type": "medium",
+     "q": "若い男は、海に入る前に何をしましたか。",
+     "options": [
+      "すぐに私の手を引いて、いえまで走って帰った。",
+      "大きな声でほかの人たちを呼びに行った。",
+      "持っていた物をおろし、おびをといた。",
+      "私にきものをぬぐように言った。"
+     ],
+     "answer": 2,
+     "evidence": "担っていたものを砂の上に卸し、帯をくるくると解いて",
+     "why": {
+      "en": "(3) The young man put down what he carried and undid his sash: 担っていたものを砂の上に卸し、帯をくるくると解いて. Then he went into the sea.",
+      "vi": "(3) Chàng trai đặt vật đang mang xuống và cởi dây lưng: 担っていたものを砂の上に卸し、帯をくるくると解いて. Sau đó anh xuống biển.",
+      "es": "(3) El joven dejó lo que cargaba y se desató la faja: 担っていたものを砂の上に卸し、帯をくるくると解いて. Luego entró al mar.",
+      "pt": "(3) O jovem largou o que carregava e desfez o obi: 担っていたものを砂の上に卸し、帯をくるくると解いて. Depois entrou no mar.",
+      "fr": "(3) Le jeune homme a posé ce qu'il portait et défait sa ceinture : 担っていたものを砂の上に卸し、帯をくるくると解いて. Puis il est entré dans la mer.",
+      "de": "(3) Der junge Mann setzte ab, was er trug, und löste den Gürtel: 担っていたものを砂の上に卸し、帯をくるくると解いて. Dann ging er ins Meer.",
+      "id": "(3) Pemuda itu menurunkan bawaannya dan melepas sabuknya: 担っていたものを砂の上に卸し、帯をくるくると解いて. Lalu ia masuk ke laut.",
+      "th": "(3) ชายหนุ่มวางของที่แบกอยู่และแก้สายคาดเอว: 担っていたものを砂の上に卸し、帯をくるくると解いて จากนั้นจึงลงทะเล",
+      "zh": "(3) 年轻男子放下扛着的东西并解开腰带：担っていたものを砂の上に卸し、帯をくるくると解いて。然后才下海。",
+      "ja": "(3) 本文に担っていたものを砂の上に卸し、帯をくるくると解いてとあります。男は荷物をおろして帯をほどいてから海に入りました。",
+      "ko": "(3) 젊은 남자는 메고 있던 것을 내려놓고 띠를 풀었습니다: 担っていたものを砂の上に卸し、帯をくるくると解いて. 그 후 바다로 들어갔습니다.",
+      "hi": "(3) युवक ने अपना सामान उतारा और कमरबंद खोला: 担っていたものを砂の上に卸し、帯をくるくると解いて. फिर वह समुद्र में गया।",
+      "ar": "(3) أنزل الشاب ما كان يحمله وفكّ حزامه: 担っていたものを砂の上に卸し、帯をくるくると解いて. ثم دخل البحر.",
+      "ru": "(3) Молодой человек опустил ношу и размотал пояс: 担っていたものを砂の上に卸し、帯をくるくると解いて. Потом он вошёл в море.",
+      "tr": "(3) Genç adam taşıdığını yere bıraktı ve kuşağını çözdü: 担っていたものを砂の上に卸し、帯をくるくると解いて. Sonra denize girdi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-boshi-m",
+   "type": "medium",
+   "text": "野原はだんだん暗くなって行きます。どちらを見ても人っ子一人いませんし、人の家らしい灯の光も見えません。どういう風にして家に帰れるのか、それさえ分らなくなってしまいました。今までそれは考えてはいないことでした。ひょっとしたら狸が帽子に化けて僕をいじめるのではないかしら。狸が化けるなんて、大うそだと思っていたのですが、その時ばかりはどうもそうらしい気がしてしかたがなくなりはじめました。帽子を売っていた東京の店が狸の巣で、おとうさんがばかされていたんだ。狸が僕を山の中に連れこんで行くために第一におとうさんをばかしたんだ。そういえばあの帽子はあんまり僕の気にいるように出来ていました。僕はだんだん気味が悪くなってそっと帽子を見上げて見ました。そうしたら真黒なお月様のような帽子が小さく丸まった狸のようにも見えました。そうかと思うとやはり僕の大事な帽子でした。",
+   "notes": [
+    {
+     "w": "灯",
+     "r": "ひ"
+    },
+    {
+     "w": "狸",
+     "r": "たぬき"
+    },
+    {
+     "w": "第一",
+     "r": "だいいち"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "僕の帽子のお話",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card203.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 23–23 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-boshi-m-1",
+     "section": "read",
+     "type": "medium",
+     "q": "僕は、どうして帽子がたぬきかもしれないと思いましたか。",
+     "options": [
+      "野原が暗くなって、帽子が見えなくなったから",
+      "おとうさんが帽子を買うのをいやがっていたから",
+      "店の人が帽子を安く売ってくれなかったから",
+      "帽子が自分の気にいるようにできていたから"
+     ],
+     "answer": 3,
+     "evidence": "あの帽子はあんまり僕の気にいるように出来ていました",
+     "why": {
+      "en": "(4) The text says あの帽子はあんまり僕の気にいるように出来ていました. The hat was made too perfectly to his taste, so he suspected a tanuki had tricked him.",
+      "vi": "(4) Bài viết nói あの帽子はあんまり僕の気にいるように出来ていました. Chiếc mũ hợp ý cậu bé quá mức nên cậu nghi là do tanuki biến hóa.",
+      "es": "(4) El texto dice あの帽子はあんまり僕の気にいるように出来ていました. El sombrero era demasiado de su gusto, por eso sospecha que es un tanuki.",
+      "pt": "(4) O texto diz あの帽子はあんまり僕の気にいるように出来ていました. O chapéu era bom demais para o gosto dele, por isso ele suspeita de um tanuki.",
+      "fr": "(4) Le texte dit あの帽子はあんまり僕の気にいるように出来ていました. Le chapeau était trop à son goût, donc il soupçonne un tanuki.",
+      "de": "(4) Im Text steht あの帽子はあんまり僕の気にいるように出来ていました. Der Hut entsprach zu sehr seinem Geschmack, deshalb verdächtigt er einen Tanuki.",
+      "id": "(4) Teks menyebut あの帽子はあんまり僕の気にいるように出来ていました. Topi itu terlalu sesuai selera anak itu, sehingga ia curiga itu tanuki.",
+      "th": "(4) ข้อความบอกว่า あの帽子はあんまり僕の気にいるように出来ていました หมวกถูกใจเด็กมากเกินไป เขาจึงสงสัยว่าเป็นทานุกิ",
+      "zh": "(4) 文中说 あの帽子はあんまり僕の気にいるように出来ていました。帽子太合他的心意了,所以他怀疑是狸猫变的。",
+      "ja": "(4) 本文に あの帽子はあんまり僕の気にいるように出来ていました とあります。好みに合いすぎていたので、たぬきを疑いました。",
+      "ko": "(4) 본문에 あの帽子はあんまり僕の気にいるように出来ていました 라고 합니다. 모자가 너무 마음에 들게 되어 있어 너구리를 의심했습니다.",
+      "hi": "(4) पाठ में है あの帽子はあんまり僕の気にいるように出来ていました। टोपी उसकी पसंद के बहुत अनुकूल थी, इसलिए उसे तानुकी का शक हुआ।",
+      "ar": "(4) يقول النص あの帽子はあんまり僕の気にいるように出来ていました. كانت القبعة مناسبة جدا لذوقه، لذلك شك أنها تانوكي.",
+      "ru": "(4) В тексте сказано あの帽子はあんまり僕の気にいるように出来ていました. Шляпа слишком совпадала с его вкусом, поэтому он заподозрил тануки.",
+      "tr": "(4) Metinde あの帽子はあんまり僕の気にいるように出来ていました yazıyor. Şapka zevkine fazla uygundu, bu yüzden bir tanuki'den şüphelendi."
+     }
+    },
+    {
+     "id": "ja-N3-1-n3-boshi-m-2",
+     "section": "read",
+     "type": "medium",
+     "q": "野原が暗くなったとき、僕はどんな気持ちでしたか。",
+     "options": [
+      "帰り道がわからず、不安になった",
+      "だれかに会えて、とてもうれしくなった",
+      "月がきれいで、ずっと見ていたくなった",
+      "帽子をなくして、とてもおこっていた"
+     ],
+     "answer": 0,
+     "evidence": "どういう風にして家に帰れるのか、それさえ分らなくなってしまいました",
+     "why": {
+      "en": "(1) The text says どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. He no longer knew how to get home, so he felt uneasy.",
+      "vi": "(1) Bài viết nói どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. Cậu không biết làm sao về nhà nên thấy bất an.",
+      "es": "(1) El texto dice どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. Ya no sabía cómo volver a casa, así que sentía inquietud.",
+      "pt": "(1) O texto diz どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. Ele não sabia mais como voltar para casa e ficou inquieto.",
+      "fr": "(1) Le texte dit どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. Il ne savait plus rentrer chez lui, d'où son inquiétude.",
+      "de": "(1) Im Text steht どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. Er wusste den Heimweg nicht mehr und war deshalb beunruhigt.",
+      "id": "(1) Teks menyebut どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. Ia tidak tahu cara pulang, sehingga merasa cemas.",
+      "th": "(1) ข้อความบอกว่า どういう風にして家に帰れるのか、それさえ分らなくなってしまいました เขาไม่รู้ทางกลับบ้านแล้ว จึงรู้สึกกังวล",
+      "zh": "(1) 文中说 どういう風にして家に帰れるのか、それさえ分らなくなってしまいました。他不知道怎么回家了,所以感到不安。",
+      "ja": "(1) 本文に どういう風にして家に帰れるのか、それさえ分らなくなってしまいました とあります。帰り方がわからず不安になりました。",
+      "ko": "(1) 본문에 どういう風にして家に帰れるのか、それさえ分らなくなってしまいました 라고 합니다. 집에 가는 방법을 몰라 불안해졌습니다.",
+      "hi": "(1) पाठ में है どういう風にして家に帰れるのか、それさえ分らなくなってしまいました। उसे घर लौटने का रास्ता नहीं पता था, इसलिए वह चिंतित था।",
+      "ar": "(1) يقول النص どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. لم يعد يعرف كيف يعود إلى البيت فشعر بالقلق.",
+      "ru": "(1) В тексте сказано どういう風にして家に帰れるのか、それさえ分らなくなってしまいました. Он не знал, как вернуться домой, и тревожился.",
+      "tr": "(1) Metinde どういう風にして家に帰れるのか、それさえ分らなくなってしまいました yazıyor. Eve nasıl döneceğini bilmiyordu, bu yüzden endişeliydi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-majutsu-m",
+   "type": "medium",
+   "text": "ですから私も仕方がなく、しばらくの間は友人たちを相手に、嫌々骨牌をしていました。が、どういうものか、その夜に限って、ふだんは格別骨牌上手でもない私が、嘘のようにどんどん勝つのです。するとまた妙なもので、始は気のりもしなかったのが、だんだん面白くなり始めて、ものの十分とたたない内に、いつか私は一切を忘れて、熱心に骨牌を引き始めました。\n友人たちは、元より私から、あの金貨を残らず捲き上げるつもりで、わざわざ骨牌を始めたのですから、こうなると皆あせりにあせって、ほとんど血相さえ変るかと思うほど、夢中になって勝負を争い出しました。が、いくら友人たちが躍起となっても、私は一度も負けないばかりか、とうとうしまいには、あの金貨とほぼ同じほどの金高だけ、私の方が勝ってしまったじゃありませんか。するとさっきの人の悪い友人が、まるで、気違いのような勢いで、私の前に、札をつきつけながら、",
+   "notes": [
+    {
+     "w": "骨牌",
+     "r": "かるた"
+    },
+    {
+     "w": "捲き上げる",
+     "r": "まきあげる"
+    },
+    {
+     "w": "気違い",
+     "r": "きちがい",
+     "gl": "昔の差別的な言い方。今は使わない。"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "魔術",
+    "author": "芥川龍之介",
+    "died": 1927,
+    "url": "https://www.aozora.gr.jp/cards/000879/card95.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 74–75 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-majutsu-m-1",
+     "section": "read",
+     "type": "medium",
+     "q": "私はどうして、熱心にカードゲームをするようになりましたか。",
+     "options": [
+      "友達にたのまれて、ことわれなかったから。",
+      "勝ち続けて、だんだん面白くなったから。",
+      "ゲームのルールを、よく知っていたから。",
+      "お金がなくて、勝ちたいと思ったから。"
+     ],
+     "answer": 1,
+     "evidence": "だんだん面白くなり始めて",
+     "why": {
+      "en": "(2) He kept winning, so it became fun: the text says だんだん面白くなり始めて.",
+      "vi": "(2) Anh ấy thắng liên tục nên dần thấy vui: văn bản nói だんだん面白くなり始めて.",
+      "es": "(2) Siguió ganando y se fue divirtiendo: el texto dice だんだん面白くなり始めて.",
+      "pt": "(2) Ele continuou ganhando e foi achando divertido: o texto diz だんだん面白くなり始めて.",
+      "fr": "(2) Il gagnait sans cesse et s'est amusé peu à peu : le texte dit だんだん面白くなり始めて.",
+      "de": "(2) Er gewann ständig und fand es allmählich lustig: Im Text steht だんだん面白くなり始めて.",
+      "id": "(2) Dia terus menang dan jadi senang: teks menyebut だんだん面白くなり始めて.",
+      "th": "(2) เขาชนะต่อเนื่องจึงเริ่มสนุกขึ้น: ในเรื่องมี だんだん面白くなり始めて",
+      "zh": "(2) 他不断获胜，渐渐觉得有趣：文中写着だんだん面白くなり始めて。",
+      "ja": "(2) 勝ち続けたことで楽しくなったと、だんだん面白くなり始めてで分かります。",
+      "ko": "(2) 계속 이겨서 점점 재미있어졌다: 본문에 だんだん面白くなり始めて라고 나옵니다.",
+      "hi": "(2) वह लगातार जीता और मज़ा आने लगा: पाठ में だんだん面白くなり始めて लिखा है।",
+      "ar": "(2) واصل الفوز فبدأ يستمتع: يقول النص だんだん面白くなり始めて.",
+      "ru": "(2) Он всё время выигрывал и увлёкся: в тексте сказано だんだん面白くなり始めて.",
+      "tr": "(2) Sürekli kazandı ve eğlenmeye başladı: metinde だんだん面白くなり始めて yazıyor."
+     }
+    },
+    {
+     "id": "ja-N3-1-n3-majutsu-m-2",
+     "section": "read",
+     "type": "medium",
+     "q": "友達はどうして夢中になって勝負しましたか。",
+     "options": [
+      "私が負けてばかりで、おもしろかったから。",
+      "ゲームが好きで、毎日やっていたから。",
+      "私の金貨を、取りたかったから。",
+      "友達どうしで、けんかをしていたから。"
+     ],
+     "answer": 2,
+     "evidence": "あの金貨を残らず捲き上げるつもり",
+     "why": {
+      "en": "(3) The friends wanted to take his gold coins: the text says 金貨を残らず捲き上げるつもり.",
+      "vi": "(3) Bạn bè muốn lấy hết tiền vàng của anh: văn bản nói 金貨を残らず捲き上げるつもり.",
+      "es": "(3) Los amigos querían quitarle todas las monedas de oro: el texto dice 金貨を残らず捲き上げるつもり.",
+      "pt": "(3) Os amigos queriam tomar todas as moedas de ouro: o texto diz 金貨を残らず捲き上げるつもり.",
+      "fr": "(3) Les amis voulaient lui prendre toutes ses pièces d'or : le texte dit 金貨を残らず捲き上げるつもり.",
+      "de": "(3) Die Freunde wollten ihm alle Goldmünzen abnehmen: Im Text steht 金貨を残らず捲き上げるつもり.",
+      "id": "(3) Teman-temannya ingin merebut semua koin emas: teks menyebut 金貨を残らず捲き上げるつもり.",
+      "th": "(3) เพื่อนๆ อยากเอาเหรียญทองไปทั้งหมด: ในเรื่องมี 金貨を残らず捲き上げるつもり",
+      "zh": "(3) 朋友们想把他的金币全部赢走：文中写着金貨を残らず捲き上げるつもり。",
+      "ja": "(3) 友人は金貨を全部取るつもりだったと、金貨を残らず捲き上げるつもりで分かります。",
+      "ko": "(3) 친구들은 금화를 전부 빼앗으려 했다: 본문에 金貨を残らず捲き上げるつもり라고 나옵니다.",
+      "hi": "(3) दोस्त उसके सारे सोने के सिक्के जीतना चाहते थे: पाठ में 金貨を残らず捲き上げるつもり लिखा है।",
+      "ar": "(3) أراد الأصدقاء أخذ كل العملات الذهبية: يقول النص 金貨を残らず捲き上げるつもり.",
+      "ru": "(3) Друзья хотели отобрать все золотые монеты: в тексте сказано 金貨を残らず捲き上げるつもり.",
+      "tr": "(3) Arkadaşlar tüm altın paraları almak istedi: metinde 金貨を残らず捲き上げるつもり yazıyor."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-oboreta-s",
+   "type": "short",
+   "text": "土用波という高い波が風もないのに海岸に打寄せる頃になると、海水浴に来ている都の人たちも段々別荘をしめて帰ってゆくようになります。今までは海岸の砂の上にも水の中にも、朝から晩まで、沢山の人が集って来て、砂山からでも見ていると、あんなに大勢な人間が一たい何所から出て来たのだろうと不思議に思えるほどですが、九月にはいってから三日目になるその日には、見わたすかぎり砂浜の何所にも人っ子一人いませんでした。",
+   "notes": [
+    {
+     "w": "打寄せる",
+     "r": "うちよせる"
+    },
+    {
+     "w": "別荘",
+     "r": "べっそう"
+    },
+    {
+     "w": "砂浜",
+     "r": "すなはま"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "溺れかけた兄妹",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card215.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 1–1 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-oboreta-s-1",
+     "section": "read",
+     "type": "short",
+     "q": "九月にはいって三日目、海はどんなようすでしたか。",
+     "options": [
+      "いつもより人がたくさん来ていた",
+      "波が高くて、海にはいれなかった",
+      "べっそうの人たちが、まだたくさんいた",
+      "どこにも人がいなくて、しずかだった"
+     ],
+     "answer": 3,
+     "evidence": "人っ子一人いませんでした",
+     "why": {
+      "en": "(4) The text says \"人っ子一人いませんでした\": on the third day of September there was not a single person on the beach.",
+      "vi": "(4) Bài viết nói \"人っ子一人いませんでした\": ngày mùng ba tháng chín, trên bãi biển không có một bóng người.",
+      "es": "(4) El texto dice \"人っ子一人いませんでした\": el tercer día de septiembre no había ni una sola persona en la playa.",
+      "pt": "(4) O texto diz \"人っ子一人いませんでした\": no terceiro dia de setembro não havia uma única pessoa na praia.",
+      "fr": "(4) Le texte dit \"人っ子一人いませんでした\" : le trois septembre, il n'y avait pas une seule personne sur la plage.",
+      "de": "(4) Im Text steht \"人っ子一人いませんでした\": Am dritten September war am Strand keine einzige Person zu sehen.",
+      "id": "(4) Teks menyebut \"人っ子一人いませんでした\": pada tanggal tiga September tidak ada seorang pun di pantai.",
+      "th": "(4) ข้อความบอกว่า \"人っ子一人いませんでした\" วันที่สามของเดือนกันยายนบนชายหาดไม่มีใครเลยสักคน",
+      "zh": "(4) 文中写道\"人っ子一人いませんでした\"：九月三日那天，海滩上一个人影也没有。",
+      "ja": "(4) 本文に「人っ子一人いませんでした」とあり、九月三日目には砂浜にだれもいなかったことがわかります。",
+      "ko": "(4) 본문에 \"人っ子一人いませんでした\"라고 나와 있어, 9월 3일째에는 해변에 사람이 한 명도 없었습니다.",
+      "hi": "(4) पाठ में \"人っ子一人いませんでした\" लिखा है: सितंबर के तीसरे दिन समुद्र तट पर एक भी व्यक्ति नहीं था।",
+      "ar": "(4) يقول النص \"人っ子一人いませんでした\": في اليوم الثالث من سبتمبر لم يكن على الشاطئ أي شخص.",
+      "ru": "(4) В тексте сказано \"人っ子一人いませんでした\": третьего сентября на пляже не было ни одного человека.",
+      "tr": "(4) Metinde \"人っ子一人いませんでした\" yazıyor: Eylül'ün üçüncü gününde sahilde tek bir kişi bile yoktu."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-yassan-s",
+   "type": "short",
+   "text": "泣きわめいている八っちゃんをあやしながら、お母さんはきつい眼をして、僕に早く碁石をしまえと仰有った。僕は叱られたような、悪いことをしていたような気がして、大急ぎで、碁石を白も黒もかまわず入れ物にしまってしまった。\n八っちゃんは寝床の上にねかされた。どこも痛くはないと見えて、泣くのをよそうとしては、また急に何か思い出したようにわーっと泣き出した。そして、",
+   "notes": [
+    {
+     "w": "早く",
+     "r": "はやく"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "碁石を呑んだ八っちゃん",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card1053.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 65–66 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-yassan-s-1",
+     "section": "read",
+     "type": "short",
+     "q": "お母さんは「僕」に何をするように言いましたか。",
+     "options": [
+      "早く石をしまう",
+      "八っちゃんと遊ぶ",
+      "寝床の上でゆっくり休む",
+      "お母さんを手伝う"
+     ],
+     "answer": 0,
+     "evidence": "早く碁石をしまえ",
+     "why": {
+      "en": "(1) The mother told the narrator to put away the stones quickly: \"早く碁石をしまえ\".",
+      "vi": "(1) Người mẹ bảo người kể mau cất các quân cờ vây đi: \"早く碁石をしまえ\".",
+      "es": "(1) La madre le dijo al narrador que guardara rápido las piedras de go: \"早く碁石をしまえ\".",
+      "pt": "(1) A mãe mandou o narrador guardar logo as pedras de go: \"早く碁石をしまえ\".",
+      "fr": "(1) La mère a dit au narrateur de ranger vite les pierres de go : \"早く碁石をしまえ\".",
+      "de": "(1) Die Mutter sagte dem Erzähler, er solle die Go-Steine schnell wegräumen: \"早く碁石をしまえ\".",
+      "id": "(1) Ibu menyuruh si narator segera membereskan batu go: \"早く碁石をしまえ\".",
+      "th": "(1) แม่บอกให้ผู้เล่าเก็บหมากโกะโดยเร็ว: \"早く碁石をしまえ\"",
+      "zh": "(1) 母亲让叙述者赶快收起围棋子：\"早く碁石をしまえ\"。",
+      "ja": "(1) お母さんは「早く碁石をしまえ」と言ったので、石を片づけるよう言われたことが分かります。",
+      "ko": "(1) 어머니는 바둑돌을 빨리 치우라고 했다: \"早く碁石をしまえ\".",
+      "hi": "(1) माँ ने कथावाचक से जल्दी गो की गोटियाँ समेटने को कहा: \"早く碁石をしまえ\"।",
+      "ar": "(1) طلبت الأم من الراوي أن يجمع أحجار اللعبة بسرعة: \"早く碁石をしまえ\".",
+      "ru": "(1) Мать велела рассказчику быстро убрать камни го: \"早く碁石をしまえ\".",
+      "tr": "(1) Anne anlatıcıya go taşlarını çabucak toplamasını söyledi: \"早く碁石をしまえ\"."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-pochi-t",
+   "type": "short",
+   "text": "ぼくたちはその家の窓から、ぶるぶるふるえながら、自分の家の焼けるのを見て夜を明かした。ぼくたちをおくとすぐまた出かけて行った橋本のおじさんが、びっしょりぬれてどろだらけになって、人ちがいするほど顔がよごれて帰って来たころには、夜がすっかり明けはなれて、ぼくの家の所からは黒いけむりと白いけむりとが別々になって、よじれ合いながらもくもくと立ち上っていた。",
+   "notes": [
+    {
+     "w": "別々",
+     "r": "べつべつ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "火事とポチ",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card212.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 34–34 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-pochi-t-1",
+     "section": "read",
+     "type": "short",
+     "q": "橋本のおじさんが帰って来たとき、ぼくの家のあとはどうなっていましたか。",
+     "options": [
+      "まだ火が大きく出ていて、近づけなかった",
+      "黒と白のけむりが立ち上っていた",
+      "雨にぬれて、けむりも出ていなかった",
+      "ほかの人が来て、火を消してくれていた"
+     ],
+     "answer": 1,
+     "evidence": "黒いけむりと白いけむりとが別々になって、よじれ合いながらもくもくと立ち上っていた",
+     "why": {
+      "en": "(2) The text says 黒いけむりと白いけむり ... 立ち上っていた: black and white smoke was still rising from the house site.",
+      "vi": "(2) Văn bản nói 黒いけむりと白いけむり ... 立ち上っていた: khói đen và khói trắng vẫn bốc lên từ chỗ ngôi nhà.",
+      "es": "(2) El texto dice 黒いけむりと白いけむり ... 立ち上っていた: seguía subiendo humo negro y blanco de la casa.",
+      "pt": "(2) O texto diz 黒いけむりと白いけむり ... 立ち上っていた: fumaça preta e branca ainda subia da casa.",
+      "fr": "(2) Le texte dit 黒いけむりと白いけむり ... 立ち上っていた : de la fumée noire et blanche montait encore de la maison.",
+      "de": "(2) Der Text sagt 黒いけむりと白いけむり ... 立ち上っていた: Schwarzer und weißer Rauch stieg noch vom Haus auf.",
+      "id": "(2) Teks menyebut 黒いけむりと白いけむり ... 立ち上っていた: asap hitam dan putih masih membubung dari bekas rumah.",
+      "th": "(2) ข้อความบอกว่า 黒いけむりと白いけむり ... 立ち上っていた คือควันดำและควันขาวยังลอยขึ้นจากบ้าน",
+      "zh": "(2) 文中写道 黒いけむりと白いけむり ... 立ち上っていた：黑烟和白烟仍从家的位置升起。",
+      "ja": "(2) 本文に「黒いけむりと白いけむり ... 立ち上っていた」とあり、黒と白のけむりが上がっていたとわかります。",
+      "ko": "(2) 본문에 黒いけむりと白いけむり ... 立ち上っていた 라고 있어, 검은 연기와 흰 연기가 계속 올랐습니다.",
+      "hi": "(2) पाठ में 黒いけむりと白いけむり ... 立ち上っていた है: घर की जगह से काला और सफेद धुआं उठ रहा था।",
+      "ar": "(2) يقول النص 黒いけむりと白いけむり ... 立ち上っていた: كان الدخان الأسود والأبيض يتصاعد من مكان البيت.",
+      "ru": "(2) В тексте: 黒いけむりと白いけむり ... 立ち上っていた. Чёрный и белый дым всё ещё поднимался над домом.",
+      "tr": "(2) Metinde 黒いけむりと白いけむり ... 立ち上っていた yazıyor: evin yerinden siyah ve beyaz duman yükseliyordu."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-pochi-s",
+   "type": "short",
+   "text": "これはどうしても大変だとぼくは思った。ぼくは夢中になっておばあさまにかじりつこうとした。そうしたらあんなに弱いおばあさまがだまったままで、いやというほどぼくをはらいのけたのでぼくはふすまのところまでけし飛ばされた。\n火事なんだ。おばあさまが一人で消そうとしているんだ。それがわかるとおばあさま一人ではだめだと思ったから、ぼくはすぐ部屋を飛び出して、おとうさんとおかあさんとが寝ている離れの所へ行って、",
+   "src": {
+    "kind": "aozora",
+    "work": "火事とポチ",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card212.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 7–8 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-pochi-s-1",
+     "section": "read",
+     "type": "short",
+     "q": "ぼくが部屋を飛び出したのは、なぜですか。",
+     "options": [
+      "おばあさまにはらいのけられて、とてもおこって出ていったから",
+      "ふすまのところまで飛ばされて、体がとても痛くなってしまったから",
+      "おばあさま一人では足りないと思い、親を呼びに行ったから",
+      "おとうさんとおかあさんが先に外へ出てにげてしまっていたから"
+     ],
+     "answer": 2,
+     "evidence": "おばあさま一人ではだめだと思ったから、ぼくはすぐ部屋を飛び出して",
+     "why": {
+      "en": "(3) He thought grandmother alone could not handle the fire, so he rushed out to get his parents: 「おばあさま一人ではだめだと思った」.",
+      "vi": "(3) Cậu nghĩ một mình bà không dập được lửa nên chạy đi gọi bố mẹ: 「おばあさま一人ではだめだと思った」.",
+      "es": "(3) Pensó que la abuela sola no podía con el fuego, así que salió a buscar a sus padres: 「おばあさま一人ではだめだと思った」.",
+      "pt": "(3) Ele achou que a avó sozinha não conseguiria com o fogo e saiu para chamar os pais: 「おばあさま一人ではだめだと思った」.",
+      "fr": "(3) Il pensait que sa grand-mère seule n'y arriverait pas face au feu, et est allé chercher ses parents : 「おばあさま一人ではだめだと思った」.",
+      "de": "(3) Er dachte, die Großmutter allein schaffe das Feuer nicht, und lief seine Eltern holen: 「おばあさま一人ではだめだと思った」.",
+      "id": "(3) Ia mengira nenek sendirian tidak sanggup memadamkan api, jadi ia keluar memanggil orang tuanya: 「おばあさま一人ではだめだと思った」.",
+      "th": "(3) เขาคิดว่าคุณยายคนเดียวดับไฟไม่ไหว จึงรีบออกไปตามพ่อแม่: 「おばあさま一人ではだめだと思った」.",
+      "zh": "(3) 他觉得只靠奶奶一个人灭不了火,所以冲出去找父母:「おばあさま一人ではだめだと思った」。",
+      "ja": "(3) 火事をおばあさま一人では消せないと思い、親を呼びに行った。「おばあさま一人ではだめだと思った」とある。",
+      "ko": "(3) 할머니 혼자서는 불을 끌 수 없다고 생각해 부모님을 부르러 갔다: 「おばあさま一人ではだめだと思った」.",
+      "hi": "(3) उसने सोचा कि दादी अकेले आग नहीं बुझा पाएँगी, इसलिए माता-पिता को बुलाने भागा: 「おばあさま一人ではだめだと思った」.",
+      "ar": "(3) ظن أن الجدة وحدها لا تستطيع إطفاء النار فخرج لاستدعاء والديه: 「おばあさま一人ではだめだと思った」.",
+      "ru": "(3) Он решил, что бабушке одной не справиться с огнём, и побежал за родителями: 「おばあさま一人ではだめだと思った」.",
+      "tr": "(3) Büyükannenin tek başına yangını söndüremeyeceğini düşündü ve ana babasını çağırmaya koştu: 「おばあさま一人ではだめだと思った」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-boshi-s",
+   "type": "short",
+   "text": "ふと僕の眼の前に僕のおとうさんとおかあさんとが寝衣のままで、眼を泣きはらしながら、大騒ぎをして僕の名を呼びながら探しものをしていらっしゃいます。それを見ると僕は悲しさと嬉しさとが一緒になって、いきなり飛びつこうとしましたが、やはりおとうさんもおかあさんも狸の化けたのではないかと、ふと気が付くと、何んだか薄気味が悪くなって飛びつくのをやめました。そしてよく二人を見ていました。",
+   "notes": [
+    {
+     "w": "探しもの",
+     "r": "さがしもの"
+    },
+    {
+     "w": "狸",
+     "r": "たぬき"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "僕の帽子のお話",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card203.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 25–25 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-1-n3-boshi-s-1",
+     "section": "read",
+     "type": "short",
+     "q": "ぼくは なぜ おとうさんと おかあさんに とびつくのを やめましたか。",
+     "options": [
+      "おとうさんたちが とても おこっていたから。",
+      "おとうさんたちが まだ ねむっていたから。",
+      "ふたりが ぼくを みていなかったから。",
+      "たぬきかもしれないと おもったから。"
+     ],
+     "answer": 3,
+     "evidence": "やはりおとうさんもおかあさんも狸の化けたのではないかと、ふと気が付くと",
+     "why": {
+      "en": "(4) The boy suspects his parents are a tanuki in disguise: 狸の化けたのではないか, so he stops himself from jumping at them.",
+      "vi": "(4) Cậu bé nghi bố mẹ là do tanuki (chồn chó Nhật Bản, loài vật hay hóa phép trong truyện dân gian) hóa thân: 狸の化けたのではないか, nên không nhảy vào ôm.",
+      "es": "(4) El niño sospecha que sus padres son un tanuki transformado: 狸の化けたのではないか, y por eso no se lanza hacia ellos.",
+      "pt": "(4) O menino suspeita que os pais sejam um tanuki disfarçado: 狸の化けたのではないか, por isso não se joga neles.",
+      "fr": "(4) Le garçon soupçonne que ses parents sont un tanuki déguisé : 狸の化けたのではないか, donc il ne se jette pas sur eux.",
+      "de": "(4) Der Junge vermutet, seine Eltern seien ein verwandelter Tanuki: 狸の化けたのではないか, deshalb springt er nicht auf sie zu.",
+      "id": "(4) Anak itu curiga orang tuanya adalah tanuki yang menyamar: 狸の化けたのではないか, jadi ia tidak melompat memeluk.",
+      "th": "(4) เด็กสงสัยว่าพ่อแม่คือทานูกิที่แปลงกายมา: 狸の化けたのではないか จึงไม่กระโจนเข้าไปกอด",
+      "zh": "(4) 男孩怀疑父母是狸变的：狸の化けたのではないか，所以没有扑上去。",
+      "ja": "(4) ぼくは両親がたぬきの化けたものではないかと疑った（狸の化けたのではないか）ので、飛びつくのをやめた。",
+      "ko": "(4) 소년은 부모가 너구리가 둔갑한 것이 아닐까 의심했다: 狸の化けたのではないか, 그래서 달려들지 않았다.",
+      "hi": "(4) लड़के को शक हुआ कि माता-पिता तानुकी का रूप हैं: 狸の化けたのではないか, इसलिए वह उनसे लिपटा नहीं।",
+      "ar": "(4) شك الصبي في أن والديه تانوكي متنكر: 狸の化けたのではないか، فلم يقفز نحوهما.",
+      "ru": "(4) Мальчик подозревает, что родители это оборотень-тануки: 狸の化けたのではないか, поэтому не бросается к ним.",
+      "tr": "(4) Çocuk anne babasının tanuki kılığına girmiş hali olabileceğinden şüphelenir: 狸の化けたのではないか, bu yüzden atılmaz."
+     }
+    }
+   ]
+  }
+ ]
+}

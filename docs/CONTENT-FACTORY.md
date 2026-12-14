@@ -24,7 +24,9 @@ Chạy tay: Actions → Xưởng nội dung → `area`, `max`, `n`. Tắt: vô h
 | Giao tiếp | `functions` | `content/framework/functions.json` (hạt giống `content/factory/seeds/functions.json`, 100 chức năng A1–C2, `lo` I/S) | §4 |
 | Ngữ pháp | `mcq` | `content/factory/grammar-quiz.json` → `web/js/grammar/bank-gen.js` (`build-grammar-bank.mjs --check` trong npm test) | 5 câu/hạt, tới 39 câu/bài |
 
-Chưa bật (đợt kế, cần Kokoro trong luồng – cổng `audio-coverage` chỉ cho ≤ 25 câu thiếu/nhóm): gold (`bank/auto*.jsonl`, KHÔNG đặt tên `g####`), roleplay, cuộc gọi, tình huống Play & Speak, drill tự luận, bài C1/C2 (kèm `grammar-inventory.json` + `targets.json`). Định dạng + cổng từng loại: `side-session-notes/content-factory.md`.
+**Âm trong luồng (P1):** `scripts/factory/audio.mjs` – ghi câu thiếu giọng trước khi gom, sau đó dựng Kokoro cho câu MỚI của lô (nguồn = `corpus.mjs`), cổng độ to −16 LUFS ±1 LU, đẩy kho media, lập chỉ mục; còn câu nào thiếu giọng → lô không ra PR (cổng `audio-coverage` không cần ngoại lệ). Câu thiếu sẵn ở main là việc của `audio.yml`.
+
+Chưa bật (cần khai kind + nguồn câu trong `corpus.mjs`; âm đã có luồng): gold (`bank/auto*.jsonl`, KHÔNG đặt tên `g####`), roleplay, cuộc gọi, tình huống Play & Speak, drill tự luận, bài C1/C2 (kèm `grammar-inventory.json` + `targets.json`). Định dạng + cổng từng loại: `side-session-notes/content-factory.md`.
 
 ## 4. Sổ mẫu câu theo chức năng – `content/framework/functions.json`
 `{ functions: [{ id, name, level, lo[], situations[], phrases: {formal[3], neutral[3], informal[3]}, responses[], example[4 lượt A/B], avoid: {wrong, right, why}, note, qa }] }` – chuẩn 100 (bảng điểm). Chưa có màn hiển thị: chỉ dữ liệu + spec; màn đọc (4 bước nghe → ngôn ngữ chính → luyện → nhập vai, `CONTENT-WORLD-PLAN.md` P1) làm khi số PR mở ≤ 15.

@@ -50,7 +50,7 @@ Thông tin về thể thức lấy từ trang định dạng phần Writing củ
 
 ## IELTS Writing Task 2 discuss both views là gì, nhận ra thế nào?
 
-Đề có hai quan điểm đứng cạnh nhau. Dấu hiệu quen thuộc là cặp "Some people believe… Others think…", hoặc "Some say… while others argue…", sau đó là câu lệnh như:
+Đề có hai quan điểm đứng cạnh nhau. Dấu hiệu quen thuộc là cặp "Some people believe… Others think…", hoặc "Some say… while others argue…", sau đó là câu lệnh như: Phần kết cũng cần nhắc lại lập trường rõ ràng, xem thêm bài [kết bài IELTS Writing Task 2](/vi/blog/ket-bai-ielts-writing-task-2/).
 
 - *Discuss both views and give your opinion.*
 - *Discuss both these views.*
@@ -101,6 +101,8 @@ Cân bằng không có nghĩa là mỗi vế đúng 50 từ. Nó có nghĩa là 
 - Dùng từ chuyển để hiện rõ cấu trúc: *On the one hand… On the other hand; Supporters of this view argue that…; However, I find the opposing view more convincing.*
 - Tránh dùng cùng khuôn ở hai đoạn: nếu đoạn 1 là "nguyên nhân, hệ quả, ví dụ" thì đoạn 2 có thể là "ví dụ, giải thích, hệ quả" cho tự nhiên.
 - Đặt vế mình nghiêng về ở đoạn thứ hai, vì đoạn cuối trước kết bài để lại ấn tượng mạnh hơn.
+
+Để mỗi vế đủ sức thuyết phục, hãy xem cách triển khai ý trong bài [đoạn thân bài IELTS Writing Task 2](/vi/blog/doan-than-bai-ielts-writing-task-2/).
 
 ## Liên kết ý trong bài
 

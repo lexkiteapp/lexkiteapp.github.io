@@ -119,7 +119,7 @@ export function mkApp(E, { cards = {}, settings = {}, stats, game } = {}) {
   sb.App = new Proxy(app, { get: (a, k) => (k in a ? a[k] : (...x) => ''), set: (a, k, v) => { a[k] = v; return true; } });
   // exact app.js source for the helpers the vocabulary pages share
   const appSrc = rd('web/js/app.js');
-  const sliceMany = [/const ORIGINS = \{/, /function origin\(c\) \{/, /const topicOf = id =>/, /const inDeck = w =>/, /const forgetting = \(\) =>/, /const masteredCount = \(\) =>/, /async function addWord\(entry, context, \{ silent \} = \{\}\) \{/, /function personalCollections\(\) \{/, /function topicCard\(tp, lvf\) \{/].map(re => slice(appSrc, re));
+  const sliceMany = [/const ORIGINS = \{/, /function origin\(c\) \{/, /const topicOf = id =>/, /const inDeck = w =>/, /const forgetting = \(\) =>/, /const masteredCount = \(\) =>/, /async function addWord\(entry, context, \{ silent \} = \{\}\) \{/].map(re => slice(appSrc, re)).concat([/function personalCollections\(\) \{/, /function topicCard\(tp, lvf\) \{/].map(re => slice(rd('web/js/library-page.js'), re)));
   const prelude = `const { Store, SRS, Cards, Stats, Golden, DEFAULT_SETTINGS, todayKey, endOfToday, DAY } = Core; const { TOPICS, INDEX, GROUPS } = IELTS_DATA; const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring } = UI; const state = App.state; let topIx = null; const enrichLater = App.enrichLater, updateChrome = App.updateChrome, masteryDots = App.masteryDots;\n`;
   const fns = vm.runInContext(`(function(){ ${prelude}${sliceMany.join('\n')}\n return { ORIGINS, origin, topicOf, inDeck, forgetting, masteredCount, addWord, personalCollections, topicCard }; })()`, sb, { filename: 'web/js/app.js#slices' });
   Object.assign(app, fns); app.isPhrase = c => /\s/.test(c.word.trim()) || c.pos === 'phrase' || c.topic === 'phrases'; // web/js/phrases.js:262 (loaded in every app session)
@@ -316,8 +316,8 @@ async function mistakeCases() {
 
 // ============================================================ #/deck · #/library · #/topic · word-book ops · #/practice sources (app.js + study.js slices) ============================================================
 /** Evaluate an exact app.js page function (routes.X / editCard) with the closure names it needs. */
-function appFn(E, A, re) {
-  const { app } = A, src = slice(rd('web/js/app.js'), re);
+function appFn(E, A, re, file = 'web/js/app.js') {
+  const { app } = A, src = slice(rd(file), re);
   const ctx = { ankiAll: () => ({ cards: Object.values(app.state.cards), name: 'Sổ từ' }), sharedPreview() {}, importData() {}, shareDeck() {}, packDeck() {} };
   const wrapper = `(function (routes, App, ctx, editCard) { const state = App.state, view = App.view; const { Store, SRS, Cards, todayKey, endOfToday } = Core; const { TOPICS, INDEX, GROUPS } = IELTS_DATA; const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring } = UI; const Sfx_ = Sfx;
     const masteryDots = App.masteryDots, bindCommon = App.bindCommon, origin = App.origin, ORIGINS = App.ORIGINS, forgetting = App.forgetting, inDeck = App.inDeck, masteredCount = App.masteredCount, topicOf = App.topicOf, addWord = App.addWord, personalCollections = App.personalCollections, updateChrome = App.updateChrome;
@@ -363,7 +363,7 @@ async function deckLibraryTopic(decks) {
     for (const sid of ['filterTopic', 'filterFrom', 'filterM']) { // a real <select> reports its <option selected>; the recording DOM must do the same (a test/user assignment wins)
       const el = E.dom.$('#' + sid); let ov; Object.defineProperty(el, 'value', { get() { if (ov !== undefined) return ov; const blk = new RegExp('id="' + sid + '"[\\s\\S]*?</select>').exec(E.dom.view.innerHTML); const m = blk && /<option value="([^"]*)"\s+selected/.exec(blk[0]); return m ? m[1] : ''; }, set(v) { ov = v; } });
     }
-    vm.runInContext(appFn(E, A, /routes\.deck = function \(arg, query\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.deck = function \(arg, query\) \{/, 'web/js/deck-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.deck('', new URLSearchParams(qs)); await settle(3);
     for (const [k, id2] of [['q', '#filterQ'], ['topic', '#filterTopic'], ['from', '#filterFrom'], ['m', '#filterM']]) if (f[k] != null) { E.dom.$(id2).value = f[k]; for (const fn of E.dom.$(id2)._ls.input || []) fn(); }
     const html = E.dom.$('#deckList').innerHTML, rows = html.split('class="deck-row"').slice(1).map(deckRow);
@@ -387,7 +387,7 @@ async function deckLibraryTopic(decks) {
     E.dom.resolveList('#libTabs button', () => { const h = E.dom.view.innerHTML; if (E.__h !== h) { E.__h = h; E.__t = attrs(h, /data-g="(\w+)"/g).map(g => { const b = E.dom.mkEl('b'); b.dataset.g = g; b._tog = (c, f) => { if (c === 'on' && f) E.__on = g; }; return b; }); } return E.__t; });
     E.dom.resolve('#libTabs .on', () => { const e = E.dom.mkEl('on'); e.dataset.g = E.__on ?? (/data-g="(\w+)" class="on"/.exec(E.dom.view.innerHTML) || [])[1]; return e; });
     E.dom.resolveList('[data-lvf]', () => { const h = E.dom.view.innerHTML; if (E.__lh !== h) { E.__lh = h; E.__l = attrs(h, /data-lvf="(\w*)"/g).map(v => { const b = E.dom.mkEl('l'); b.dataset.lvf = v; return b; }); } return E.__l; });
-    vm.runInContext(appFn(E, A, /routes\.library = function \(arg, query\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.library = function \(arg, query\) \{/, 'web/js/library-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.library('', new URLSearchParams(qs));
     const snap = () => { const h = E.dom.$('#libBody').innerHTML; return { tab: E.dom.$('#libTabs .on').dataset.g, sections: h.split('<div class="section-title"').slice(1).map(sec => ({ heading: unesc((/<h2>(.*?)<\/h2>/.exec(sec) || [])[1]) || '', viewAll: ((/data-go-g="(\w+)">(.*?)<\/a>/.exec(sec) || []).slice(1).join('|')) || null, topics: [...sec.matchAll(/href="#\/topic\/([^"?]+)(?:\?lv=(\w+))?"/g)].map(m => m[2] ? m[1] + '?lv=' + m[2] : m[1]), collections: attrs(sec, /href="#\/deck\?from=(\w+)"/g) })), empty: /class="card empty"/.test(h) ? (/<div class="em">(.*?)<\/div>/.exec(h) || [])[1] : null }; };
     const steps = [{ after: 'open', ...snap() }];
@@ -411,7 +411,7 @@ async function deckLibraryTopic(decks) {
     const { E, A } = await open('B', '#/topic/' + tid);
     let libCalled = 0; A.routes.library = () => { libCalled++; };
     E.dom.resolveList('#lvTabs button', () => { const h = E.dom.view.innerHTML; if (E.__h !== h) { E.__h = h; E.__t = attrs(h, /data-lv="(\w*)"/g).map(v => { const b = E.dom.mkEl('b'); b.dataset.lv = v; return b; }); } return E.__t; });
-    vm.runInContext(appFn(E, A, /routes\.topic = function \(id, query(?:, noX)?\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.topic = function \(id, query(?:, noX)?\) \{/, 'web/js/library-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.topic(tid, new URLSearchParams(qs)); await settle(3);
     const snap = () => { const h = E.dom.$('#wordList').innerHTML; return { count: E.dom.$('#tCount').textContent, addAll: { label: E.dom.$('#addAll').textContent, disabled: E.dom.$('#addAll').disabled }, words: h.split('class="word-row"').slice(1).map(r => ({ word: decodeURIComponent((/class="w" href="#\/dict\/([^"]+)"/.exec(r) || [])[1]), inDeck: !/data-add-seed/.test(r) })) }; };
     const pre = libCalled ? { fallbackToLibrary: true } : { title: (/<h1[^>]*>(.*?)<\/h1>/.exec(E.dom.view.innerHTML) || [])[1], back: (/<a href="(#\/library\?g=\w+)"/.exec(E.dom.view.innerHTML) || [])[1], levels: attrs(E.dom.view.innerHTML, /data-lv="(\w*)"/g), links: attrs(E.dom.view.innerHTML, /<a class="btn" href="([^"]+)"/g), ...snap() };
@@ -437,7 +437,7 @@ async function deckLibraryTopic(decks) {
     await step('add-phrase', { entry: 'look forward to' }, () => A.app.addWord({ word: 'look forward to', vi: 'mong đợi', pos: 'phrase', ex: 'I look forward to meeting you.', topic: 'phrases' }, null));
     await step('add-6-contexts', { contexts: 6 }, async () => { for (let i = 0; i < 6; i++) { E.clock.t += 1000; await A.app.addWord(ent, { text: 'ctx number ' + i, source: '' }); } });
     // edit dialog (editCard): save fields, reset progress, delete
-    const editSrc = slice(rd('web/js/app.js'), /function editCard\(word, after\) \{/);
+    const editSrc = slice(rd('web/js/deck-page.js'), /function editCard\(word, after\) \{/);
     const editCard = vm.runInContext(`(function (App) { const state = App.state, routes = App.routes; const { SRS, Cards } = Core; const { $, esc, toast, modal, closeModal } = UI; const updateChrome = App.updateChrome; ${editSrc}\n return editCard; })`, E.sb)(A.app);
     const $e = E.dom.$;
     await step('edit-save', { word: 'curriculum', vi: 'giáo trình', ipa: '/kəˈrɪk/', ex: 'My own example.', note: 'mẹo', image: 'https://example.com/i.png' }, async () => { editCard('curriculum'); Object.assign($e('#eVi'), { value: ' giáo trình ' }); $e('#eIpa').value = '/kəˈrɪk/'; $e('#eEx').value = 'My own example.'; $e('#eNote').value = 'mẹo'; $e('#eImg').value = 'https://example.com/i.png'; await $e('#eSave').onclick(); });
@@ -514,7 +514,7 @@ async function practiceCases(decks) {
   const out = { sources: [], pool: [], accept: [], qeNorm: [], typo: [] };
   const mk = (dk, mini = false) => { const E = mkEnv({ hash: '#/practice', mini }); return E.Core.Store.set('cards', keyed(E, decks(E)[dk])).then(async () => { const A = mkApp(E, { cards: await E.Core.Cards.all() }); return { E, A }; }); };
   const study = rd('web/js/study.js');
-  const slices = ['const mean = x =>', 'const picOk = w =>', 'const norm = w =>', 'function sourceList() {', 'function pool(src) {', 'const srcName = src =>'].map(r => slice(study, new RegExp(r.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))));
+  const slices = ['const mean = x =>', 'const picOk = w =>', 'const norm = w =>', 'function sourceList() {', 'function pool(src, learn) {', 'function pool0(src) {', 'const srcName = src =>'].map(r => slice(study, new RegExp(r.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))));
   const mkPool = (E, A) => vm.runInContext(`(function (App) { const { SRS, Cards, Stats, endOfToday, DAY } = Core; const { TOPICS, INDEX } = IELTS_DATA; const { $, $$, esc, shuffle } = UI; const state = App.state; ${slices.join('\n')}\n return { pool, sourceList, norm, srcName }; })`, E.sb)(A.app);
   for (const [dk, label] of [['P', 'mixed deck (all fixture states)'], ['tiny', 'only 2 cards']]) {
     const { E, A } = await mk(dk), P = mkPool(E, A);
@@ -556,17 +556,17 @@ const SIMILARITY = vm.runInNewContext(`(function(){ ${slice(rd('web/js/ui.js'), 
 async function writingCases() {
   const out = { ideas: [], letters: [], paraphrase: {}, models: [], model: [], phrases: [], annotated: [] };
   // ---- the web content the page scripts read, plus the REDUCED copy the ports get in vocab.json (data.writing): the same real records, a few of them ----
-  const MODF = ['web/cpack/write/models.js', 'web/cpack/write/models2.js', 'web/cpack/write/models3.js', 'web/cpack/write/models4.js', 'web/cpack/write/models5.js', 'web/js/write/gt-letters.js', 'web/cpack/write/task2-more.js'];
+  const MODF = ['web/cpack/write/models.js', 'web/cpack/write/models2.js', 'web/cpack/write/models3.js', 'web/cpack/write/models4.js', 'web/cpack/write/models5.js', 'web/cpack/write/gt-letters.js', 'web/cpack/write/task2-more.js'];
   const applyMini = (P, W) => { const sb = P.E.sb; sb.MODELS = clone(W.models); sb.WRITE_PROMPTS = clone(W.prompts); const S = P.A.app.task1 && P.A.app.task1.SETS; if (S) S.splice(0, S.length, ...clone(W.task1)); };
   const base = async (hash, W) => { // the model pages on the MINI library (word index = data.catalog) with the real phrases.js lemmatizer
     const P = await pageEnv(hash, MODF, {}, true);
     const L = lemmaTables(P.E.sb.IELTS_DATA); P.A.app.lemma = L.lemma; P.A.app.lemmaT = { PAST: L.PAST, PP: L.PP, BASE: L.BASE, KNOWN: L.KNOWN };
     P.A.app.cleanText = el => ''; P.A.app.phrasePop = () => {}; P.A.app.savePhraseDialog = () => {}; P.A.app.saveSettings = () => {};
-    for (const f of ['web/cpack/write/task1-more.js', 'web/js/write/task1-more2.js', 'web/js/write.js', 'web/js/task1.js']) P.E.load(f);
+    for (const f of ['web/cpack/write/task1-more.js', 'web/cpack/write/task1-more2.js', 'web/js/write.js', 'web/js/task1.js']) P.E.load(f);
     P.E.load('web/js/phrases-model.js'); if (W) applyMini(P, W);
     return P;
   };
-  const FULL = await base('#/models'); FULL.E.load('web/cpack/write/ideas.js'); FULL.E.load('web/js/lib/paraphrase-data.js');
+  const FULL = await base('#/models'); FULL.E.load('web/cpack/write/ideas.js'); FULL.E.load('web/cpack/lib/paraphrase-data.js');
   const sbF = FULL.E.sb, KEEP_TOPICS = ['education', 'sport'];
   const kept = [1, 2, 'gt'].flatMap(k => sbF.MODELS.filter(m => m.task === k).slice(0, 2)), refs = new Set(kept.map(m => m.ref));
   const MW = clone({ ideas: sbF.IDEAS.filter(x => KEEP_TOPICS.includes(x.topic)), letters: sbF.GT_LETTERS, paraphrase: sbF.PARAPHRASE.slice(0, 60), models: kept,
@@ -586,7 +586,7 @@ async function writingCases() {
   }
   { const { E } = await pageEnv('#/ideas', ['web/cpack/write/ideas.js']); out.ideasData = { topics: E.sb.IDEAS.map(x => ({ topic: x.topic, title: x.title, emoji: x.emoji, issues: x.issues.length, vocab: (x.vocab || []).length, exampleIssue: x.topic === 'education' ? { q: x.issues[0].q, for: x.issues[0].for[0], against: x.issues[0].against[0] } : undefined })).map(x => x), shape: '{topic,title,emoji,issues:[{q,for:[{idea,vi,ex,chunks:["en|vi",…]}],against:[…]}],vocab:[[en,vi],…]}' }; out.ideasData.topics = out.ideasData.topics.map(x => (x.exampleIssue ? x : { ...x })); }
   // ---- letters ----
-  const LET = ['web/js/write/gt-letters.js'];
+  const LET = ['web/cpack/write/gt-letters.js'];
   for (const [id, why, qs, drafts] of [['all', '#/letters: all prompts, tone tabs with counts, draft chips (✍️ n từ) from Store letterDrafts', '', { gt1: 'Dear Sir or Madam, hello world one two three' }], ['formal', '?tone=formal filters; unknown tone → all', 'tone=formal', {}], ['bad-tone', 'unknown tone → all', 'tone=zzz', {}]]) {
     const { E, A } = await pageEnv('#/letters', LET); await E.Core.Store.set('letterDrafts', drafts); E.load('web/js/letters.js');
     await A.routes.letters('', new URLSearchParams(qs)); await settle(3); const h = E.dom.view.innerHTML;
@@ -597,16 +597,18 @@ async function writingCases() {
   for (const [lid, text] of checks) {
     const { E, A } = await pageEnv('#/letters/' + lid, LET); await E.Core.Store.set('letterDrafts', {}); E.load('web/js/letters.js');
     await A.routes.letters(lid, new URLSearchParams('')); await settle(3);
+    // letters.js bật/tắt lớp 'ok' bằng classList.toggle (DOM giả không giữ class) → bắt qua _tog
+    let wcOk = false; E.dom.$('#ltWc')._tog = (c, f) => { if (c === 'ok') wcOk = !!f; };
     const ta = E.dom.$('#lt'); ta.value = text; ta.oninput(); E.dom.$('#ltCheck').onclick(); await settle(4);
     const html = E.dom.$('#ltRes').innerHTML, L = E.sb.GT_LETTERS.find(x => x.id === lid);
-    out.letters.push({ id: `check-${lid}-${text.length}`, why: 'practice page: live word count (regex [A-Za-z0-9\'’-]+) + "Kiểm tra" rows: ≥150 words · greeting starts like the prompt\'s open · closing phrase present (if the prompt has one) · ≥4 non-empty paragraphs · formal letters: no contractions. Draft saved to Store letterDrafts after typing', input: { letter: lid, open: L.open, close: L.close, tone: L.tone, text }, out: { wordChip: E.dom.$('#ltWc').textContent, wordChipOk: E.dom.$('#ltWc').className, rows: [...html.matchAll(/<div class="small">(✅|⚠️) (.*?)<\/div>/g)].map(m => ({ ok: m[1] === '✅', msg: m[2] })), draftSaved: (await E.Core.Store.get('letterDrafts', {}))[lid] === text ? true : (await E.Core.Store.get('letterDrafts', {}))[lid] ?? null } });
+    out.letters.push({ id: `check-${lid}-${text.length}`, why: 'practice page: live word count (regex [A-Za-z0-9\'’-]+) + "Kiểm tra" rows: ≥150 words · greeting starts like the prompt\'s open · closing phrase present (if the prompt has one) · ≥4 non-empty paragraphs · formal letters: no contractions. Draft saved to Store letterDrafts after typing', input: { letter: lid, open: L.open, close: L.close, tone: L.tone, text }, out: { wordChip: E.dom.$('#ltWc').textContent, wordChipOk: 'chip ' + (wcOk ? 'ok' : ''), rows: [...html.matchAll(/<div class="small">(✅|⚠️) (.*?)<\/div>/g)].map(m => ({ ok: m[1] === '✅', msg: m[2] })), draftSaved: (await E.Core.Store.get('letterDrafts', {}))[lid] === text ? true : (await E.Core.Store.get('letterDrafts', {}))[lid] ?? null } });
   }
   // ---- paraphrase ----
-  { const { E, A } = await pageEnv('#/paraphrase', ['web/js/lib/paraphrase-data.js']); const rewards = []; A.app.reward = r => rewards.push(r); E.load('web/js/paraphrase.js');
+  { const { E, A } = await pageEnv('#/paraphrase', ['web/cpack/lib/paraphrase-data.js']); const rewards = []; A.app.reward = r => rewards.push(r); E.load('web/js/paraphrase.js');
     const src = rd('web/js/paraphrase.js'), rules = [slice(src, /const STOP = /), slice(src, /const keyw = /), slice(src, /const usable = /)].join('\n');
     const U = vm.runInContext(`(function () { ${rules}\n return { usable, keyw }; })()`, E.sb);
     const all = E.sb.PARAPHRASE, okFull = all.filter(([q, p]) => U.usable(q, p));
-    out.paraphrase.data = { total: all.length, usable: okFull.length, shape: 'self.PARAPHRASE = [[phraseInQuestion, phraseInPassage], …] (web/js/lib/paraphrase-data.js)' };
+    out.paraphrase.data = { total: all.length, usable: okFull.length, shape: 'self.PARAPHRASE = [[phraseInQuestion, phraseInPassage], …] (web/cpack/lib/paraphrase-data.js)' };
     all.splice(0, all.length, ...clone(MW.paraphrase)); const ok = all.filter(([q, p]) => U.usable(q, p)); // from here on: the reduced list (data.writing.paraphrase)
     out.paraphrase.usable = [...all.slice(0, 6), ['the ___ of', 'x'], ['a / b', 'c'], ['same words here today', 'same words here today'], ['abc', 'x'.repeat(95)], ['hello world', 'greeting people']].map(([q, p]) => ({ input: [q, p], out: U.usable(q, p) }));
     E.dom.resolveList('[data-o]', () => { const h = E.dom.view.innerHTML; if (E.__h !== h) { E.__h = h; E.__o = [...h.matchAll(/data-o="([^"]*)"/g)].map(m => { const b = E.dom.mkEl('o'); b.dataset.o = m[1]; return b; }); } return E.__o; });
@@ -715,7 +717,7 @@ async function writingCases() {
 async function usageVerbCases() {
   const out = { usage: {}, verb: {} };
   const sb = { console, Math, JSON, t, Date, localStorage: memStorage(), sessionStorage: memStorage(), location: { hash: '' } }; sb.self = sb; sb.window = sb; sb.globalThis = sb; vm.createContext(sb);
-  for (const f of ['web/js/verbs-core.js', 'web/js/usage-index.js', ...fs.readdirSync(R('web/js/usage')).sort().map(f => 'web/js/usage/' + f), 'web/js/usage-core.js']) vm.runInContext(rd(f), sb, { filename: f });
+  for (const f of ['web/js/verbs-core.js', 'web/js/usage-index.js', ...fs.readdirSync(R('web/cpack/usage')).sort().map(f => 'web/cpack/usage/' + f), 'web/js/usage-core.js']) vm.runInContext(rd(f), sb, { filename: f });
   const U = sb.LK_USAGE, V = sb.LK_VERBS, IDX = sb.LK_USAGE_IDX;
   const brief = e => ({ kind: e.kind, sub: e.sub, key: e.key, items: e.items.map(i => ({ h: i.h, vi: i.vi, en: i.en, ex: i.ex })), ex: e.ex, notes: e.notes, mis: e.mis, col: e.col, lessons: e.lessons, reg: e.reg, quiz: e.quiz, k: e.k, pos: e.pos, rel: e.rel, f: e.f });
   const sample = '@a interested\n+ in | quan tâm | wanting to know | She is interested [in] art.\nx Are you interested [in] jazz?\n# ghi chú | note\n! interested about => interested in | sai | wrong\n= highly interested, genuinely interested\n> adjectives-prepositions\n~ neutral | trung tính | neutral\n? He is good [at|in|on] maths.\n';
@@ -725,12 +727,12 @@ async function usageVerbCases() {
   out.usage.suggest = ['inter', 'dep', 'on', 'affe', 'zz', ''].map(x => ({ input: x, n: 8, out: U.suggest(x, 8), why: 'suggest(): resolved key first, then keys starting with q (shortest first), then keys containing q' }));
   out.usage.near = ['intrested', 'dependd', 'adbice', 'xyzxyz'].map(x => ({ input: x, out: U.near(x, 6), why: 'near(): edit distance ≤ 2 (Levenshtein, length diff ≤ 2), closest first, max 6' }));
   out.usage.lookup = ['interested', 'affect', 'stop', 'hardly', 'zzzz'].map(k => { const r = U.lookup(k); return { input: k, out: { key: r.key, count: r.count, ...Object.fromEntries(['p', 'v', 'a', 's', 'c'].map(x => [x, r[x].map(e => e.key)])) }, why: 'lookup(): entries of every kind whose key or covered words (words(e)) include the key' }; });
-  out.usage.entries = ['interested', 'stop', 'hardly', 'affect'].map(k => { const e = [['p', k], ['v', k], ['a', k], ['c', k]].map(([kind, key]) => U.byId(kind, key)).find(Boolean); return e && { input: k, out: brief(e), why: 'one full parsed entry (data file web/js/usage/<group>.js → LK_USAGE_SRC[kind] string → parse)' }; }).filter(Boolean);
+  out.usage.entries = ['interested', 'stop', 'hardly', 'affect'].map(k => { const e = [['p', k], ['v', k], ['a', k], ['c', k]].map(([kind, key]) => U.byId(kind, key)).find(Boolean); return e && { input: k, out: brief(e), why: 'one full parsed entry (data file web/cpack/usage/<group>.js → LK_USAGE_SRC[kind] string → parse)' }; }).filter(Boolean);
   const stopE = U.byId('v', 'stop') || U.load('v')[0], intE = U.byId('p', 'interested');
   out.usage.quizItems = [intE, stopE].filter(Boolean).map(e => ({ input: { kind: e.kind, key: e.key }, out: U.quizItems(e), why: 'quizItems(): per example with [answer|alts] use alts; preposition entries get QUIZ_PREPS distractors (not their own preps); verb patterns get verbAlts via LK_VERBS unless the pattern is ambiguous (to/ing/bare/…); xid(q) = kind|key|item.h or @answer' }));
   out.usage.quiz = [{ seed: 1, n: 5 }, { seed: 42, n: 3 }].map(a => ({ input: { entries: ['p:interested', 'v:stop'], ...a }, out: U.quiz([intE, stopE].filter(Boolean), a.n, a.seed).map(q => ({ ...q, xid: U.xid(q) })), why: 'quiz(entries, n, seed): LCG rng x = (x*1664525 + 1013904223) >>> 0 / 2^32; shuffle; one question per entry per round; choices = answer + 3 shuffled distractors, then shuffled' }));
   out.usage.counts = { counts: U.counts(), index: { words: Object.keys(IDX.w).length, ids: Object.keys(IDX.id).length }, chunksOf: ['interested', 'affect'].map(k => ({ key: k, chunks: U.chunksOf(k) })), why: 'counts() = entries/items per kind; index LK_USAGE_IDX.w[word] = letters of the kinds that cover the word (p v a s c)' };
-  out.usage.categories = { kinds: U.KINDS, subs: U.SUBS, preps: U.PREPS, vcodes: U.VCODES, list: Object.fromEntries(U.KINDS.map(k => [k, U.list(k).length])), shape: 'LK_USAGE_SRC[kind] = template string per group; files web/js/usage/{prep-adj,prep-verb,prep-noun → p, verb → v, adv → a, struct → s, pair → c}.js; index web/js/usage-index.js' };
+  out.usage.categories = { kinds: U.KINDS, subs: U.SUBS, preps: U.PREPS, vcodes: U.VCODES, list: Object.fromEntries(U.KINDS.map(k => [k, U.list(k).length])), shape: 'LK_USAGE_SRC[kind] = template string per group; files web/cpack/usage/{prep-adj,prep-verb,prep-noun → p, verb → v, adv → a, struct → s, pair → c}.js; index web/js/usage-index.js' };
   // ---- verbs ----
   const fm = o => JSON.parse(JSON.stringify(o));
   out.verb.resolve = ['go', 'went', 'gone', 'going', 'goes', 'studies', 'studied', 'looking up', 'gave up', 'can', 'ought to', 'Be', 'was', 'zorbling', 'x', '', 'to run', 'ran', 'lay', 'lain', 'lies'].map(x => ({ input: x, out: fm(V.resolve(x)), why: 'resolve(): irregular forms → base + from (past/pp/ing/s), regular endings, modal verbs, phrasal tail, alts for ambiguous forms; unknown/guess flags' }));

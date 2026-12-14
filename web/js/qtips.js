@@ -143,7 +143,7 @@
         ${weak ? `<div style="margin-top:.6rem"><div class="small"><b>🎯 ${t('Nên luyện tiếp:')}</b> <a href="${practiceLink(sk, weak.k)}" translate="no">${esc(NAME[weak.k] || weak.k)}</a></div>${box(weak.k)}</div>` : ''}</div>`;
     });
     view.innerHTML = `<div class="page-head"><div><h1>📊 ${t('Tiến bộ theo kỹ năng và dạng câu hỏi')}</h1><p class="muted">${t('Tổng hợp từ các bài luyện và thi thử của bạn trên Lexkite. Đây là tỉ lệ đúng trong bài luyện của bạn – <b>không phải điểm thi chính thức</b>. Thời gian mỗi câu là ước tính: thời gian trên trang chia cho số câu.')}</p></div></div>
-      ${cards.length ? `<div class="qs-grid">${cards.join('')}</div>` : `<div class="card empty"><div class="em">📭</div><p>${t('Chưa có dữ liệu. Làm một bài luyện Listening/Reading (IELTS, TOEIC hoặc TOEFL) để bắt đầu theo dõi.')}</p></div>`}
+      ${cards.length ? `<div class="qs-grid">${cards.join('')}</div>` : `<div class="card empty"><div class="em">${g.UI && UI.icon ? UI.icon('target') : ''}</div><p>${t('Chưa có dữ liệu. Làm một bài luyện Listening/Reading (IELTS, TOEIC hoặc TOEFL) để bắt đầu theo dõi.')}</p><a class="btn primary" href="#/rtype">${t('Luyện Reading theo dạng câu hỏi')}</a></div>`}
       <div class="row" style="margin-top:1rem;flex-wrap:wrap"><a class="btn" href="#/rtype">🎯 ${t('Luyện Reading theo dạng câu hỏi')}</a><a class="btn" href="#/listening">🎧 IELTS Listening</a><a class="btn" href="#/toeic">💼 TOEIC</a><a class="btn" href="#/toefl">🎓 TOEFL iBT</a></div>`;
     g.QWK&&g.QWK.draw(view);
   };

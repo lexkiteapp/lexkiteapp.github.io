@@ -46,7 +46,7 @@ publishAt: 2026-11-27T19:21:00+05:30
 ---
 The **TOEFL Academic Discussion** task asks you to write a short post for an online class forum: a professor asks a question, two classmates reply, and you add your own view in about 10 minutes. Most test takers can write 100 words; far fewer write a post that actually *moves the discussion forward*. That is the skill this guide trains, with a structure you can memorise, a model answer and a plan for each minute.
 
-(TOEFL is a trademark of ETS. Lexkite is not affiliated with ETS. All prompts and answers below are written by us. For official scoring and registration details, check the ETS website.)
+(TOEFL is a trademark of ETS. Lexkite is not affiliated with ETS. All prompts and answers below are written by us. For official scoring and registration details, check the ETS website.) After writing practice, move on to the [TOEFL speaking section 2026](/en/blog/toefl-speaking-section-2026/) and train your spoken responses the same way.
 
 ## What the TOEFL Academic Discussion task looks like
 

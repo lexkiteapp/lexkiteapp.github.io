@@ -154,7 +154,7 @@ export async function addonClient(bus, opts = {}) {
   // add-on pages (popup/new tab/background) use the same core.js with chrome.storage.local
   const core = { chrome, console, Math, JSON, structuredClone, Date: clockDate(clock), navigator: {}, setTimeout, clearTimeout };
   core.self = core; core.globalThis = core; vm.createContext(core);
-  for (const f of ['extension/app/js/data.js', 'extension/app/js/core.js', 'extension/app/js/ctx.js']) vm.runInContext(code(f), core, { filename: f }); // = extension/background.js importScripts order
+  for (const f of ['web/js/data.js', 'web/js/core.js', 'web/js/ctx.js']) vm.runInContext(code(f), core, { filename: f }); // = extension/background.js importScripts order
   bus.addon = { deliver: data => Promise.all((listeners.message || []).map(f => f({ source: cwin, origin: ORIGIN, data }))) };
   vm.runInContext(code('extension/content.js'), cs, { filename: 'extension/content.js' }); // posts lkBridge 'hello' → web extReady
   await bus.idle();

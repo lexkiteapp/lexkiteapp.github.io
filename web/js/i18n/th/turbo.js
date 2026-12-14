@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/th/turbo.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.th=Object.assign(D.th||{},{_1rze:"คุณเรียน {n} คำใน {time}",_68m6:"ข้ามการพูด",_41jp:"ยังไม่ได้ยิน – ลองอีกครั้งหรือข้ามไป",_nsh0:"ยังมีคำที่มีภาพไม่พอ – ลองใหม่ภายหลัง",_a2cg:"เลือกภาพที่ถูกต้อง",_syd:"คำเหล่านี้จะกลับมาให้ทบทวนพรุ่งนี้",_grrt:"เรียนเพิ่มอีก {n} คำ",_8edb:"ได้ยินว่า: {heard} ({score}%)",_4gfg:"ฟังเสียงของคุณ",_ujbt:"พูดคำนี้ตาม",_f2lr:"เลือกภาพถูก {ok}/{n}"});})(typeof self!=='undefined'?self:this);

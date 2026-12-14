@@ -1,0 +1,8 @@
+{
+  "minLines": 10,
+  "minTokens": 80,
+  "format": ["javascript"],
+  "reporters": ["json"],
+  "gitignore": true,
+  "ignore": ["**/node_modules/**", "**/vendor/**", "**/*.min.js", "extension/app/**", "web/cpack/**", "web/packs/**", "web/js/i18n/**", "i18n/**", "content/**", "brand/**", "native/**", "mobile/**", "out/**", "dist*/**"]
+}

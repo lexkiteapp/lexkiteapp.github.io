@@ -1,7 +1,8 @@
 // Kiểm ci-filler (scripts/ci/filler.mjs): công thức shard, chặn trùng, đếm job đói runner, log/báo cáo 24 h,
 // và sổ infra/ci-backlog.json ↔ .github/workflows (tồn tại, có concurrency + timeout-minutes mọi job, có workflow_dispatch + input shards).
 import fs from 'node:fs';
-import { capacity, shardsFor, plan, activeWorkflows, countJobs, logLine, report, eligible, loadRegistry } from '../ci/filler.mjs';
+import { isZombie } from '../ci/zombie.mjs';
+import { capacity, shardsFor, plan, activeWorkflows, countJobs, logLine, report, eligible, loadRegistry, reallyIdle } from '../ci/filler.mjs';
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.error('✗ ' + m); } };
 
 // --- công thức chỗ trống + shard
@@ -43,6 +44,13 @@ ok(cp.prQueued === 1 && cp.queued === 2 && cp.busy === 1, 'job check PR đang x�
   ok(st2.prQueued === 1 && capacity(st2) === 0, 'check PR mới xếp hàng vẫn được ưu tiên');
   const st3 = countJobs([{ event: 'workflow_dispatch', jobs: [{ status: 'queued', created_at: old }] }], now);
   ok(st3.starved === 0 && st3.stuck === 1, 'lượt zombie không bị tính là đói runner'); }
+// 09/12: chỉ lấp khi runner thực sự rảnh
+{ const idle = { busy: 10, queued: 0, queuedRuns: 0, prQueued: 0, starved: 0 };
+  ok(reallyIdle(idle) && !reallyIdle({ ...idle, busy: 24 }) && reallyIdle({ ...idle, busy: 23 }), 'busy < 24 mới lấp');
+  ok(!reallyIdle({ ...idle, queued: 1 }) && !reallyIdle({ ...idle, queuedRuns: 1 }) && !reallyIdle({ ...idle, prQueued: 1 }) && !reallyIdle({ ...idle, starved: 1 }), 'có việc thật chờ (dù 1) → không lấp');
+  const n = Date.parse('2026-12-09T12:00:00Z'), zr = { status: 'queued', path: '.github/workflows/x.yml', created_at: '2026-12-09T04:00:00Z' };
+  const zc = countJobs([{ event: 'workflow_dispatch', jobs: [{ status: 'queued', created_at: '2026-12-09T04:00:00Z' }] }], n);
+  ok(reallyIdle({ ...zc, busy: 5, queuedRuns: [zr].filter(r => r.status === 'queued' && !isZombie(r, n)).length }), 'lượt/job queued zombie > 6 giờ bị bỏ qua, không chặn lấp'); }
 // --- log + báo cáo
 ok(logLine({ ts: 't', busy: 13, queued: 0, dispatched: 12, backlog: 2 }) === 't\t13\t0\t12\t2\t70', 'idle = (32 − 13 − 12) × 10');
 ok(logLine({ ts: 't', busy: 13, queued: 0, dispatched: 0, backlog: 0 }).endsWith('\t0'), 'không tồn đọng → idle 0');

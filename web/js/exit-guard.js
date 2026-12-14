@@ -14,7 +14,7 @@
   const isLearn = (name, arg, q) => {
     if (name === 'review' && reviewHub(q)) return false;
     if (extra.has(name) || ALWAYS.includes(name)) return true;
-    if (name === 'practice' && /^[a-z]{2}d$/.test(arg || '')) return false; // lộ trình ngày của ngôn ngữ đích (#/practice/esd|frd[?d=N]) = trang trung tâm: KHÔNG phải màn học – trước đây hiện nút X mà X về #/home → Hôm nay đẩy lại về chính nó (vòng lặp, owner 26/11)
+    if (name === 'practice' && (/^[a-z]{2}d$/.test(arg || '') || (g.Target && Target.hub(arg, q)))) return false; // lộ trình ngày (#/practice/esd) + hub Target.hub = trang trung tâm, không nút X (X → #/home → vòng lặp, 26/11)
     if (!WITH_ARG.includes(name) || !arg) return false;
     if (name === 'lesson') return arg === 'go' || /^\d/.test(arg) || !(g.App && App.ux1On && App.ux1On()); // ux1: #/lesson = bản đồ chặng
     if (name === 'irregular') return arg === 'practice'; // #/irregular và #/irregular/<động từ> = bảng + tờ chi tiết (không bẫy), chỉ luyện là màn học
@@ -56,6 +56,7 @@
     b.className = 'study-top lk-exitbar';
     b.innerHTML = `<button type="button" class="icon-btn lk-exit-x" data-exit aria-label="${t('Thoát bài học')}">${g.UI && UI.icon ? UI.icon('x') : '✕'}</button><div class="progress" aria-hidden="true"><i style="width:0%"></i></div><button type="button" id="lkTheme" class="icon-btn lk-exit-x" aria-label="${t('Đổi giao diện sáng/tối')}"><span class="material-symbols-outlined">light_mode</span></button>`; /* desktop: header mẫu bị ẩn → thanh thoát thay header, mang nút sáng/tối (hành vi gắn ở app.js focusTheme) */
     v.prepend(b);
+    if (g.PathDay && g.PathDay.place) g.PathDay.place(v); // chip "Ngày n" nhập vào thanh này (không thêm hàng)
     return b;
   }
   const syncBar = () => { if (!bar || !bar.isConnected) return; const p = progressOf(view()), i = bar.querySelector('.progress i'); if (i) i.style.width = Math.round((p || 0) * 100) + '%'; bar.querySelector('.progress').hidden = p == null; };
@@ -69,7 +70,7 @@
     if (!x.getAttribute('aria-label')) x.setAttribute('aria-label', t('Thoát bài học'));
     const r = x.getBoundingClientRect(); if (r.width < 44 || r.height < 44) { x.classList.add('lk-hit44'); if (!noGrow) grow(x, r); }
   }
-  // Hộp thật ≥ 44 mà KHÔNG đổi điểm ảnh: phần nhìn thấy chuyển nguyên vào <span class="… lk-face"> (cùng lớp → cùng CSS, cùng hộp, cùng vị trí);
+  // Hộp ≥ 44 không đổi điểm ảnh: phần nhìn thấy vào <span class="… lk-face"> (cùng lớp, CSS, vị trí);
   // chính nút (<a>/<button>, giữ handler/id/aria) thành hộp trong suốt bọc ngoài: padding + lề âm → bố cục không đổi (docs/specs/exit-button.md)
   let noGrow = false; // exit-sweep: trang đối chứng không nới
   function grow(x, r) {
@@ -94,7 +95,7 @@
   const needAsk = () => dirty && !finished();
 
   // Rời màn: đích lượt bị giữ → href nút thoát → màn trước (Hôm nay/tab gốc)
-  // Ngôn ngữ đích đang học: '#/home' (Hôm nay chung) bị app đẩy lại về lộ trình ngày của ngôn ngữ đó → thoát thẳng về đó, không qua vòng #/home
+  // Ngôn ngữ đích: #/home bị đẩy về lộ trình ngày → thoát thẳng về đó
   const tlHome = to => { try { const T = g.Target, tl = T && T.cur && T.cur(); return /^#\/(home|practice|call|today|path)?(\?.*)?$/.test(to || '') && tl && tl !== 'en' && T.homeOf && T.homeOf(tl) || to; } catch (e) { return to; } }; // #/home, #/practice (danh sách chế độ tiếng Anh), #/call … → lộ trình ngày của tl (e2e live 26/11: X từ bài es về #/practice)
   function leave(el, dest) {
     const href = el && el.getAttribute && el.getAttribute('href');
@@ -149,7 +150,7 @@
     e.preventDefault(); p.click();
   });
   // Back/vuốt iOS khi làm dở → giữ màn (pushState) rồi hỏi.
-  // Nhận biết "quay lại": Navigation API (traverse) nếu có; không thì hash mới = mục trước trong lịch sử phiên và không có chạm điều hướng trong màn ngay trước.
+  // "Quay lại": Navigation API (traverse); không thì hash = mục trước trong lịch sử và màn trước không có chạm điều hướng.
   // Nghe cả popstate + hashchange (back từ mục pushState chỉ có popstate), mỗi lượt xử lý 1 lần – docs/specs/exit-button.md
   let navType = '', tapAt = 0, seen = location.hash, popFor = '', popRes = '', popT = 0, popClr = 0; const hist = [];
   if (g.navigation && g.navigation.addEventListener) g.navigation.addEventListener('navigate', e => { navType = e.navigationType; });

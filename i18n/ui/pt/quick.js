@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"Resultado do seu estilo de inglês",
 "Luyện TOEIC với từ vựng công sở":"Prática de TOEIC com vocabulário de trabalho",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"Pratique conversação e role-play numa videochamada com Ama e Carlos",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"Pratique conversação e role-play numa videochamada com {a} e {b}",
 "Luyện phản xạ nghe – nói":"Exercícios de reflexo de escuta e fala",
 "Làm thêm lượt nữa":"Jogar outra rodada",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"Procuro os pontos principais, respondo o necessário e sigo em frente 💼",

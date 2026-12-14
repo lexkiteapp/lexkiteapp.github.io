@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { JSDOM } from 'jsdom';
 import { gameRules } from '../lib/game-rules.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 console.log('--- Kiểm tra [Q1] Quick Play 15s & English Style Quiz ---');
 
@@ -35,6 +36,7 @@ window.UI = { icon: (n, cls) => `<svg class="i${cls ? ' ' + cls : ''}" aria-hidd
   toast: () => {},
 };
 
+global.Chars = window.Chars = { name: w => (w === 'carlos' ? 'James' : 'Emma') };
 window.Kit = {
   svg: (m, s) => `<svg class="kit" data-mood="${m}" width="${s}"></svg>`,
 };
@@ -135,7 +137,7 @@ assert(links.length === 3 && links.every(h => /^#\/[a-z]+$/.test(h)), 'Gợi ý 
 console.log('✓ routes.style: 6 câu, kết quả, lưu, liên kết gợi ý');
 
 // 5. app.js khai báo bundle/route + lối vào
-const appCode = fs.readFileSync('web/js/app.js', 'utf8');
+const appCode = appSrc();
 assert(fs.readFileSync('web/js/bundles.js', 'utf8').includes("quick: ['js/i18n/en/quick.js', 'js/quick.js']"), 'bundle quick (bundles.js)');
 assert(appCode.includes("quick: ['words', 'quick']") && appCode.includes("style: 'quick'"), 'route quick/style');
 // #/style: lối vào ở Welcome (mẫu Stitch, web/js/st/v2/welcome.js, bind d.lkStyle) – vẫn phải có

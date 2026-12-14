@@ -1,0 +1,552 @@
+{
+ "id": "city-s05-e07",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 7,
+ "level": "A2",
+ "title": "A Call for Help",
+ "summary": "A phone battery dies at the worst time, and the friends ask a stranger for help.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-e8278d79",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Clerk": "carlos",
+  "Olivia": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Little Power",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "My phone battery is completely dead.",
+     "img": "c1-p01-e3d7f59e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "There is a phone shop across the street.",
+     "img": "c1-p02-252e6ddb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I hope they have a charger.",
+     "img": "c1-p03-89e0049a",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "Do you need a charger for your phone?",
+     "img": "c1-p04-f1fa4de5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, my battery died at the market.",
+     "img": "c1-p05-e583b233",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "This cable should fit your phone.",
+     "img": "c1-p06-34845f05",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can we charge it here, please?",
+     "img": "c1-p07-a412f69a",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "Of course, this socket is free.",
+     "img": "c1-p08-2c16ba15",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "How long will the battery take to charge?",
+     "img": "c1-p09-8d2e83bf",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "A few minutes should be enough for a call.",
+     "img": "c1-p10-af3ae8c1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My phone has no signal inside this shop.",
+     "img": "c1-p11-b595b6ce",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, someone is calling me already!",
+     "img": "c1-p12-e20084a6",
+     "h": 720
+    }
+   ],
+   "words": [
+    "battery",
+    "phone",
+    "shop",
+    "cable",
+    "charge",
+    "call",
+    "signal"
+   ],
+   "quiz": [
+    {
+     "q": "Why is Emma at the shop?",
+     "options": [
+      "Her battery is dead",
+      "She lost her umbrella",
+      "She needs a ticket"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"My phone battery is completely dead.\""
+    },
+    {
+     "q": "What does the clerk offer?",
+     "options": [
+      "A suitcase",
+      "A cable",
+      "A map"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A cable\"."
+    },
+    {
+     "q": "Who calls Emma?",
+     "options": [
+      "Leo",
+      "Victor",
+      "Olivia"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Olivia\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What appears on the screen?"
+   },
+   "say": {
+    "q": "Ask to charge your phone.",
+    "a": [
+     "Can I charge my phone here?",
+     "Could I charge my phone here?"
+    ]
+   }
+  },
+  {
+   "title": "News from the Hotel",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Hello, can you hear me clearly?",
+     "img": "c2-p01-70d4efe7",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "Yes, I'm calling from your hotel.",
+     "img": "c2-p02-0b7f9f11",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is there any news about our luggage?",
+     "img": "c2-p03-48c510d0",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The airport sent us a message this morning.",
+     "img": "c2-p04-d06dddd1",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Ask about the yellow ribbon on our suitcase.",
+     "img": "c2-p05-79193306",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Does the luggage have a yellow ribbon?",
+     "img": "c2-p06-8705c707",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "The message doesn't include a photo, unfortunately.",
+     "img": "c2-p07-df5ab1ac",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you confirm the delivery time?",
+     "img": "c2-p08-dba877c8",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "They expect the delivery tomorrow morning.",
+     "img": "c2-p09-e3f4a75f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Please send me a message when it arrives.",
+     "img": "c2-p10-23d80c7c",
+     "h": 720
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll confirm everything as soon as possible.",
+     "img": "c2-p11-edf12af7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh, the call suddenly ended!",
+     "img": "c2-p12-bc6825c9",
+     "h": 810
+    }
+   ],
+   "words": [
+    "luggage",
+    "message",
+    "confirm",
+    "delivery",
+    "call"
+   ],
+   "quiz": [
+    {
+     "q": "When is delivery expected?",
+     "options": [
+      "Tonight",
+      "Tomorrow morning",
+      "Next week"
+     ],
+     "answer": 1,
+     "explain": "Olivia says, \"They expect the delivery tomorrow morning.\""
+    },
+    {
+     "q": "What identifies the suitcase?",
+     "options": [
+      "A yellow ribbon",
+      "A blue handle",
+      "A red tag"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Ask about the yellow ribbon on our suitcase.\""
+    },
+    {
+     "q": "What happens to the call?",
+     "options": [
+      "It gets louder",
+      "James answers",
+      "It ends"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"It ends\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What picture is on the paper?"
+   },
+   "say": {
+    "q": "Ask to confirm delivery time.",
+    "a": [
+     "Can you confirm the delivery time?",
+     "Could you confirm the delivery time?"
+    ]
+   }
+  },
+  {
+   "title": "The Strange Noise",
+   "sentences": [
+    {
+     "who": "Clerk",
+     "text": "The cable is loose at this end.",
+     "img": "c3-p01-4ac4ee92",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could we try another cable, please?",
+     "img": "c3-p02-a87edf6d",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "Certainly, this charger has a stronger connection.",
+     "img": "c3-p03-2cd71400",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The phone is charging, and the signal is back.",
+     "img": "c3-p04-e454fa13",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you find the repair shop number?",
+     "img": "c3-p05-67a3344a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I'll search for the shop near the clock tower.",
+     "img": "c3-p06-b582a871",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "I know that shop; it's just around the corner.",
+     "img": "c3-p07-aa508535",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could you confirm which street we need?",
+     "img": "c3-p08-6ec620b9",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Follow the clock tower, then turn left.",
+     "img": "c3-p09-cb2f7cbf",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I call the repair shop from here?",
+     "img": "c3-p10-8e155fd2",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "Yes, the signal is stronger by the window.",
+     "img": "c3-p11-2911d688",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Nobody answers, but the voicemail sounds strange.",
+     "img": "c3-p12-8d036f92",
+     "h": 720
+    }
+   ],
+   "words": [
+    "cable",
+    "signal",
+    "phone",
+    "shop",
+    "confirm",
+    "call",
+    "loose"
+   ],
+   "quiz": [
+    {
+     "q": "What is loose?",
+     "options": [
+      "The door",
+      "The cable",
+      "The bag"
+     ],
+     "answer": 1,
+     "explain": "Clerk says, \"The cable is loose at this end.\""
+    },
+    {
+     "q": "Where should they turn?",
+     "options": [
+      "Left",
+      "Right",
+      "Back"
+     ],
+     "answer": 0,
+     "explain": "Clerk says, \"Follow the clock tower, then turn left.\""
+    },
+    {
+     "q": "Does the repair shop answer?",
+     "options": [
+      "Yes",
+      "Olivia answers",
+      "No"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"No\"."
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "What is loose?"
+   },
+   "say": {
+    "q": "Ask for another cable.",
+    "a": [
+     "Could we try another cable?",
+     "Can I try another cable?"
+    ]
+   }
+  },
+  {
+   "title": "Behind the Door",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Perhaps they're busy repairing something.",
+     "img": "c4-p01-c5eeec7e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'll leave a message about the missing wallet.",
+     "img": "c4-p02-8556e999",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Your battery has enough charge for the walk.",
+     "img": "c4-p03-04e9f0e1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "How much is the charger and cable?",
+     "img": "c4-p04-310c03fa",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "You can borrow them until tomorrow.",
+     "img": "c4-p05-4e75776e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Thank you for helping with our luggage problem.",
+     "img": "c4-p06-f9e7560e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The hotel will confirm the delivery later.",
+     "img": "c4-p07-b06b0087",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's go before we lose the signal again.",
+     "img": "c4-p08-5baee942",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The repair shop should be on this street.",
+     "img": "c4-p09-3070b599",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look, that window has a blue umbrella picture.",
+     "img": "c4-p10-cd94cd31",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Someone is standing behind the door.",
+     "img": "c4-p11-c4282b4f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That's Victor! Is he holding your wallet?",
+     "img": "c4-p12-7ad4b91e",
+     "h": 720
+    }
+   ],
+   "words": [
+    "message",
+    "battery",
+    "charge",
+    "cable",
+    "luggage",
+    "confirm",
+    "delivery",
+    "signal",
+    "shop"
+   ],
+   "quiz": [
+    {
+     "q": "What does the clerk lend?",
+     "options": [
+      "A charger and cable",
+      "A wallet",
+      "A suitcase"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"How much is the charger and cable?\""
+    },
+    {
+     "q": "What picture is on the window?",
+     "options": [
+      "A bus",
+      "A blue umbrella",
+      "A clock"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Look, that window has a blue umbrella picture.\""
+    },
+    {
+     "q": "Who is behind the door?",
+     "options": [
+      "Leo",
+      "Maya",
+      "Victor"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Victor\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is Victor holding?"
+   },
+   "say": {
+    "q": "Ask the price of a charger.",
+    "a": [
+     "How much is the charger?",
+     "What is the price of the charger?"
+    ]
+   }
+  }
+ ]
+}

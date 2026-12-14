@@ -19,10 +19,12 @@
   }
   // FNV-1a 32-bit → base36: khóa file theo giọng + nội dung câu (đổi chữ là tự tạo file mới)
   const hash = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
-  const lineKey = (voice, text) => hash(voice + '|' + String(text).trim());
+  // [[…]] chỉ là dấu tô sáng, không đọc (grammar.js bỏ trước khi hiện/đọc) → app và kho giọng phải ra cùng chữ, cùng khóa
+  const plain = text => String(text).replace(/\[\[|\]\]/g, '');
+  const lineKey = (voice, text) => hash(voice + '|' + plain(text).trim());
   // Tách câu giống hệt UI.splitSentences (ui.js) → mỗi câu 1 file, tô sáng đúng câu đang đọc
   function splitSentences(text) {
-    const parts = String(text).replace(/\s+/g, ' ').match(/[^.!?;:]+[.!?;:]+["”’)]*|[^.!?;:]+$/g) || [text];
+    const parts = plain(text).replace(/\s+/g, ' ').match(/[^.!?;:]+[.!?;:]+["”’)]*|[^.!?;:]+$/g) || [plain(text)];
     const out = [];
     for (let p of parts) {
       p = p.trim(); if (!p) continue;
@@ -31,5 +33,5 @@
     }
     return out;
   }
-  g.KVoice = { voices, lineKey, NARRATOR, split: splitSentences };
+  g.KVoice = { voices, plain, lineKey, NARRATOR, split: splitSentences };
 })(typeof self !== 'undefined' ? self : this);

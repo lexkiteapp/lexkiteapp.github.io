@@ -52,6 +52,9 @@
   // màn chỉ có tiếng Anh → màn của ngôn ngữ đang học (chưa ánh xạ → trang chủ nó, không về en); '' = giữ nguyên
   const EN_ONLY = /^(placement|vocab|skills|skill|tests|toeic|ielts|mock|path|library|deck|grammar|lesson|listen|read|write|speaking|today)$/;
   const routeFor = name => { const tl = cur(); if (tl === 'en' || !EN_ONLY.test(name || '')) return ''; const r = table(tl); return (r.routes && r.routes[name]) || r.home || ''; };
+  // tabOf('es') = tab của #/practice/es; hub(a, q) = hub khung app khi không có go/lv/p (docs/specs/tl-hubs.md; tắt: tl_hubs=0)
+  const tabOf = a => { for (const k of LANGS) { const r = TABLE[k].routes || {}; for (const n in r) if (r[n] === '#/practice/' + a) return n; } return ''; };
+  const hub = (a, q) => { const k = tabOf(a); return k === 'vocab' && !no(cfgv('tl_hubs')) && !/(^|&)(go|lv|p)=/.test(String(q || '')) ? k : ''; };
   const isEn = accent => !accent || /^en(-|$)/i.test(String(accent));
   // accent dùng cho thẻ của ngôn ngữ đích hiện tại: 'en' → đúng accent tiếng Anh trong Cài đặt (như cũ)
   const accent = (enAccent, tl) => table(tl || cur()).speech || enAccent;
@@ -68,10 +71,10 @@
   const wordVoice = a => table(tlOfAccent(a)).wordFiles ? kokoroVoice(a) : '';
   const teacherVoice = (who, tl) => table(tl || cur()).voices[who] || '';
   const ofCard = c => (c && c.tl && TABLE[c.tl] ? c.tl : 'en');
-  // Nhãn ngôn ngữ ĐÍCH (W7a): huy hiệu cờ + tên, bấm → Cài đặt (nơi đổi). 'en' = '' (hành vi cũ từng byte). chip(tl, tĩnh) = liên kết Cài đặt, hoặc nhãn tĩnh (span) trong phiên học để bấm nhầm không thoát bài.
+  // Nhãn ngôn ngữ ĐÍCH (W7a): cờ + tên → Cài đặt; 'en' = ''. chip(tl, tĩnh): tĩnh = span trong phiên học (bấm nhầm không thoát bài).
   const esc = x => String(x).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const chip = (tl, tinh) => { tl = tl || cur(); if (tl === 'en' || !TABLE[tl]) return ''; const r = TABLE[tl], tt = esc(typeof g.t === 'function' ? g.t('Ngôn ngữ đang học') : 'Ngôn ngữ đang học');
     const el = tinh ? 'span' : 'a', h = tinh ? '' : ' href="#/settings"';
     return `<${el} class="chip tl-chip"${h} data-tl="${tl}" aria-label="${tt}: ${esc(r.name)}"><span aria-hidden="true">${r.em}</span> <span translate="no" lang="${tl}">${esc(r.name)}</span></${el}>`; };
-  g.Target = { homeOf, routeFor, chip, LANGS, TABLE, enabled, avail, speechLangs, cur, set, table, isEn, accent, speechLang, recLang, tlOfAccent, prefixFor, kokoroVoice, wordVoice, teacherVoice, ofCard };
+  g.Target = { homeOf, routeFor, tabOf, hub, chip, LANGS, TABLE, enabled, avail, speechLangs, cur, set, table, isEn, accent, speechLang, recLang, tlOfAccent, prefixFor, kokoroVoice, wordVoice, teacherVoice, ofCard };
 })(typeof self !== 'undefined' ? self : this);

@@ -104,10 +104,13 @@ fun SkillsHubRoute(open: (String) -> Unit) {
             LKCard(onClick = { open("interpret") }, label = t(L10nKey.interpretTitle)) { Body("🌐 " + t(L10nKey.interpretTitle), style = LKType.titlePill); Muted(t(L10nKey.interpretFaceToFace)) }
             val tr = t
             for ((r, emoji, key) in listOf(Triple("speaking", "🗣️", "Phòng luyện Speaking"), Triple("pron", "🔤", "Thư viện phát âm"), Triple("say", "💬", "Nói như người bản xứ"), Triple("reflex", "⚡", "Phản xạ 60 giây"),
-                Triple("rtype", "🎯", "Luyện Reading theo dạng câu hỏi"), Triple("roleplay", "🎭", "Hội thoại đóng vai"), Triple("call", "📞", "Gọi cho Ama & Carlos"), Triple("handsfree", "🎧", "Học rảnh tay"),
+                Triple("rtype", "🎯", "Luyện Reading theo dạng câu hỏi"), Triple("roleplay", "🎭", "Hội thoại đóng vai"), Triple("call", "📞", "Gọi cho {a} & {b}"), Triple("handsfree", "🎧", "Học rảnh tay"),
                 // M4 P09: writing (screens in :feature-vocab, WORD_ROUTES)
                 Triple("write", "✍️", "Phòng viết"), Triple("task1", "📈", "Writing Task 1"), Triple("criteria", "📊", "Tiêu chí chấm IELTS"), Triple("qstats", "📊", "Tiến bộ theo kỹ năng và dạng câu hỏi")))
-                LKCard(onClick = { open(r) }, label = tr.src(key)) { Body(emoji + " " + tr.src(key), style = LKType.titlePill) }
+            {
+                val label = com.lexkite.app.core.generated.TeacherPhoto.fill(tr.src(key))
+                LKCard(onClick = { open(r) }, label = label) { Body(emoji + " " + label, style = LKType.titlePill) }
+            }
         }
     }
 }

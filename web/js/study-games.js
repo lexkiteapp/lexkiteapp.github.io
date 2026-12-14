@@ -13,11 +13,12 @@
     const { accent, emptySource, head, mean, norm, picOk, pool, practiceDone, runQuiz, srcName } = H;
   function runMatch(src) {
     const list = pool(src).filter(w => w.vi);
-    const items = shuffle(list).slice(0, 6);
+    const items = window.Distract ? Distract.distinct(shuffle(list), 6) : shuffle(list).slice(0, 6); // không hai từ cùng nghĩa trong một ván
     if (items.length < 3) return emptySource(src);
     const tiles = shuffle([...items.map(w => ({ id: w.word, label: w.word, kind: 'en' })), ...items.map(w => ({ id: w.word, label: mean(w), kind: 'vi' }))]);
     const t0 = performance.now();
     let sel = null, left = items.length, misses = 0, timer;
+    const d4p = src === 'due' ? App.need('d4').catch(() => 0) : null, wrongW = new Set(), lat = {}; let tDone = performance.now(); // D4: ván từ thẻ đến hạn → chấm FSRS (gói lười d4, chỉ nhóm on)
     view.innerHTML = `<div class="study-wrap" style="max-width:820px">
       <div class="study-top"><a class="icon-btn" href="${App.backHref()}" title="${t('Thoát')}">✕</a><div class="grow small muted">⚡ ${t('Ghép từ với nghĩa đúng')} · ${esc(srcName(src))}</div><span class="timer" id="timer">0.0s</span></div>
       <div class="match-grid">${tiles.map((tl, i) => `<button class="tile" data-i="${i}">${esc(tl.label)}</button>`).join('')}</div>
@@ -31,20 +32,23 @@
       if (!sel) { sel = b; b.classList.add('sel'); Sfx.pop(); return; }
       if (sel === b) { b.classList.remove('sel'); sel = null; return; }
       const a = tiles[+sel.dataset.i];
+      if (a.kind === t.kind) { sel.classList.remove('sel'); sel = b; b.classList.add('sel'); Sfx.pop(); return; } // chạm ô cùng cột (từ → từ khác) = đổi ý, không phải ghép sai
       if (a.id === t.id && a.kind !== t.kind) {
-        Sfx.answer(true, { el: b }); sel.classList.add('gone'); b.classList.add('gone'); sel = null; left--;
+        lat[t.id] = Math.round(performance.now() - tDone); tDone = performance.now(); Sfx.answer(true, { el: b }); sel.classList.add('gone'); b.classList.add('gone'); sel = null; left--;
         if (!left) done();
       } else {
-        Sfx.answer(false, { el: b }); misses++; const s = sel; s.classList.remove('sel'); s.classList.add('bad'); b.classList.add('bad');
+        wrongW.add(a.id); wrongW.add(t.id); Sfx.answer(false, { el: b }); misses++; const s = sel; s.classList.remove('sel'); s.classList.add('bad'); b.classList.add('bad');
         setTimeout(() => { s.classList.remove('bad'); b.classList.remove('bad'); }, 400); sel = null;
       }
     });
     async function done() {
-      clearInterval(timer);
+      clearInterval(timer); if (window.PlayBlitz && PlayBlitz.miss) items.filter(w => wrongW.has(w.word)).forEach(PlayBlitz.miss);
       const time = +((performance.now() - t0) / 1000 + misses).toFixed(1);
       const best = state.game.best.match;
       const xp = Game.xpFor('game', { right: items.length - Math.min(misses, items.length), total: items.length }); // không thưởng tốc độ – kỷ lục giờ vẫn có huy hiệu Tia chớp
       await App.reward({ matches: 1, quizzes: 1, perfect: misses === 0 ? 1 : 0, matchTime: time, xp });
+      let d4n = 0;
+      if (d4p) { await d4p; const D = window.D4; if (D && D.on()) { const R = D.round(); d4n = await D.recordAll(D.matchGrades(items, wrongW, lat)); R.finish(time * 1000); if (d4n) toast(t('Đã cập nhật lịch ôn cho {n} thẻ', { n: d4n })); } } // Quên nếu từng ghép nhầm · Khó nếu < 400 ms · còn lại Nhớ
       const h0 = location.hash, rec = !best || time < best, pct = Math.round(items.length / (items.length + misses) * 100);
       await App.need('gend').catch(() => {});
       if (location.hash === h0 && window.GameEnd) GameEnd.show(view, { icon: '⚡', chip: t('Ghép thẻ'), head: rec ? '🏅 ' + t('Kỷ lục mới!') : t('Kỷ lục của bạn: {best}s', { best }), acc: pct, xp, good: 0,
@@ -83,7 +87,8 @@
       $('#model').onclick = () => speak(w.word, accent(), w.audio);
       $('#modelSlow').onclick = () => speak(w.word, accent(), w.audio, true);
       // Từ ngoài thư viện (vd. mở từ add-on): tự tra phiên âm UK/US, nghĩa và bản ghi phát âm
-      if (!w.ipa || !w.vi || !w.audio) Dict.quick(w.word).then(d => {
+      if (!w.ipa || !w.vi || !w.audio) Dict.quick(w.word).then(d0 => {
+        const d = Dict.asForm(d0, w.word);
         if (!d || !d.found || items[i] !== w) return;
         w.ipa = w.ipa || d.ipa || ''; w.ipaUS = w.ipaUS || d.ipaUS || ''; w.vi = w.vi || d.vi || ''; w.audio = w.audio || d.audio || '';
         const ip = $('#ipaW'); if (ip) ip.innerHTML = w.ipaUS && w.ipaUS !== w.ipa ? `🇬🇧 ${esc(w.ipa)} · 🇺🇸 ${esc(w.ipaUS)}` : esc(w.ipa || '');

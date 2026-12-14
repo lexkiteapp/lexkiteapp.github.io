@@ -10,7 +10,9 @@ export const LANGS = ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja'
 export const MANIFEST = 'web/data/videos.json';
 export const CAPTIONS_DIR = 'content/video/web/captions';
 export const APPROVED = 'content/video/web/approved.json';
+export const RETIRED = 'content/video/web/retired.json';
 export const CDN = 'https://media.lexkite.com/video/';
+export const WORDS_QA = 'content/video/web/words-qa.json';   // sổ cổng timing từ: { <id>: { rev, ok, n, median, p95 } } – scripts/video/caption_words_qa.py ghi
 export const MIN_SCORE = 90;
 export const TEMPLATES = ['three', 'fix', 'ab', 'ways', 'pov'];
 const SKILL = { three: 'speaking', fix: 'grammar', ab: 'grammar', ways: 'speaking', pov: 'listening' };
@@ -60,6 +62,38 @@ export function sentences(timeline, text) {
   return out;
 }
 /** Tiếng Anh: cắt câu thành cụm ≤ 42 ký tự theo mốc từng từ (dễ đọc trên khung dọc). */
+// ---- Timing từ cho bản web (CU1): content/video/web/captions/<id>.words.json = [{ w, s, e }] (ms từ đầu video), khớp token với transcript đã soát
+export const wordTokens = text => String(text || '').split(/\s+/).filter(Boolean);
+/** Từ các câu của sentences(): mốc từng token; thiếu mốc ở BẤT KỲ câu nào (hoặc lệch số token) → null (không có karaoke, vẫn phụ đề theo câu). */
+export function wordsOf(sents) {
+  const out = [];
+  for (const x of sents || []) {
+    const t = wordTokens(x.text); if (!Array.isArray(x.words) || x.words.length !== t.length) return null;
+    t.forEach((w, i) => out.push({ w, s: Math.round(x.words[i][0] * 1000), e: Math.round(x.words[i][1] * 1000) }));
+  }
+  for (let i = 0; i < out.length; i++) { if (out[i + 1]) out[i].e = Math.min(out[i].e, out[i + 1].s); out[i].e = Math.max(out[i].e, out[i].s); }
+  return out.length ? out : null;
+}
+/** Lỗi của một tệp words.json: đơn điệu, không chồng, trong thời lượng (+0,25 s), số token và chữ = transcript. */
+export function validateWords(words, tokens, durationSec) {
+  const err = [];
+  if (!Array.isArray(words) || !words.length) return ['words: cần mảng [{w,s,e}] không rỗng'];
+  if (words.length !== tokens.length) err.push(`words: ${words.length} từ ≠ ${tokens.length} token của transcript`);
+  const end = durationSec > 0 ? Math.round(durationSec * 1000) + 250 : Infinity;
+  for (let i = 0; i < words.length; i++) {
+    const x = words[i], p = `words[${i}]`;
+    if (!x || typeof x.w !== 'string' || !Number.isInteger(x.s) || !Number.isInteger(x.e)) { err.push(`${p}: cần { w: chuỗi, s, e: số nguyên ms }`); break; }
+    if (tokens[i] !== undefined && x.w !== tokens[i]) { err.push(`${p}: "${x.w}" ≠ token "${tokens[i]}"`); break; }
+    if (x.s < 0 || x.e < x.s) { err.push(`${p}: mốc không hợp lệ (${x.s}–${x.e})`); break; }
+    if (x.e > end) { err.push(`${p}: ${x.e} ms vượt thời lượng ${Math.round(durationSec * 1000)} ms`); break; }
+    if (i && x.s < words[i - 1].s) { err.push(`${p}: không đơn điệu (${x.s} < ${words[i - 1].s})`); break; }
+    if (i && x.s < words[i - 1].e) { err.push(`${p}: chồng từ trước (${x.s} < ${words[i - 1].e})`); break; }
+  }
+  return err;
+}
+/** Sổ cổng timing từ: bản dựng (rev) đã đo và ĐỎ → không qua eligible(); chưa đo → dựng lại. */
+export const wordsFailed = (ledger, id, rev) => !!(ledger && ledger[id] && ledger[id].rev === rev && ledger[id].ok === false);
+export const wordsPending = (ledger, id, rev) => !(ledger && ledger[id] && ledger[id].rev === rev);
 export function enCues(sents, max = 42) {
   const cues = [];
   for (const x of sents) {
@@ -157,6 +191,7 @@ export function validateManifest(m) {
     if (!(it.duration > 3 && it.duration < 120)) bad('duration');
     for (const k of ['src', 'poster']) if (!/^https:\/\/media\.lexkite\.com\/video\/[a-z0-9_]+\/[a-z0-9_.-]+$/.test(it[k] || '')) bad(k);
     if (!/^https:\/\/media\.lexkite\.com\/video\/[a-z0-9_]+\/en-[0-9a-f]{8}\.vtt$/.test(it.vtt_en || '')) bad('vtt_en');
+    if ('words_en' in it && !/^https:\/\/media\.lexkite\.com\/video\/[a-z0-9_]+\/words-[0-9a-f]{8}\.json$/.test(it.words_en || '')) bad('words_en');
     if ('vtt' in it) bad('vtt: chỉ phụ đề tiếng Anh (vtt_en), không phụ đề dịch');
     const q = it.quiz;
     if (q && (!S(q.q, 300) || !Array.isArray(q.options) || q.options.length < 2 || !(q.answer >= 0 && q.answer < q.options.length))) bad('quiz');
@@ -194,6 +229,49 @@ export function validateEmbeds(list) {
     }
   }
   return err;
+}
+
+// ---------- Soát lô + gỡ xuất bản (CU2; CLI: scripts/video/web-manifest.mjs) – hàm thuần, không đọc/ghi tệp ----------
+export const BATCH_MAX_FIRST = 10, MANIFEST_MAX = 50;
+/** Định dạng ghi manifest: giống web-rendition.mjs (indent 1 + xuống dòng cuối) → diff gọn, khôi phục đúng byte. */
+export const stringifyManifest = m => JSON.stringify(m, null, 1) + '\n';
+const OWN_URL = /^https:\/\/media\.lexkite\.com\//;
+const urlsOf = (v, out = []) => { if (typeof v === 'string') { if (/^[a-z][a-z0-9+.-]*:\/\//i.test(v)) out.push(v); } else if (Array.isArray(v)) v.forEach(x => urlsOf(x, out)); else if (v && typeof v === 'object') Object.values(v).forEach(x => urlsOf(x, out)); return out; };
+/** Soát 1 lô (cùng dạng videos.json) với manifest hiện có → { errors, added, byCefr, byTemplate, total }. errors rỗng = qua. */
+export function checkBatch(batch, current) {
+  const cur = (current && current.items) || [], errors = validateManifest(batch).slice();
+  const ids = new Set(cur.map(x => x.id)), slugs = new Set(cur.map(x => x.slug));
+  const items = Array.isArray(batch && batch.items) ? batch.items : [];
+  for (const it of items) {
+    if (!it) continue;
+    if (ids.has(it.id)) errors.push(`${it.id}: id đã có trong ${MANIFEST}`);
+    if (slugs.has(it.slug)) errors.push(`${it.id}: slug "${it.slug}" đã có trong ${MANIFEST}`);
+    for (const u of urlsOf(it)) if (!OWN_URL.test(u)) errors.push(`${it.id}: URL ngoài media.lexkite.com (${u.slice(0, 80)})`);
+  }
+  const real = cur.filter(x => x.test !== true).length, total = cur.length + items.length;
+  if (items.length > BATCH_MAX_FIRST && real < BATCH_MAX_FIRST) errors.push(`lô ${items.length} mục > ${BATCH_MAX_FIRST} khi ${MANIFEST} mới có ${real} mục thật (< ${BATCH_MAX_FIRST}) – chia lô nhỏ`);
+  if (total > MANIFEST_MAX) errors.push(`sau lô sẽ có ${total} mục > trần ${MANIFEST_MAX}`);
+  const count = k => items.reduce((o, it) => { const v = k(it) || '-'; o[v] = (o[v] || 0) + 1; return o; }, {});
+  return { errors, added: items.map(x => x && x.id).filter(Boolean), byCefr: count(it => it.tags && it.tags.cefr), byTemplate: count(it => it.template), total };
+}
+/** Manifest sau khi thêm lô (không kiểm – gọi checkBatch trước). `now` ISO giây. */
+export const applyBatch = (current, batch, now) => ({ ...current, updated: now, items: [...current.items, ...batch.items] });
+/** Gỡ mục khỏi manifest, ghi vào sổ gỡ kèm lý do + vị trí cũ (không xoá media). `updated` giữ nguyên để unpublish → restore trả đúng byte. */
+export function unpublishItem(manifest, retired, id, reason, now) {
+  const i = manifest.items.findIndex(x => x.id === id);
+  if (i < 0) throw new Error(`không có mục ${id} trong ${MANIFEST}`);
+  if (!String(reason || '').trim()) throw new Error('cần --reason "<lý do>"');
+  const item = manifest.items[i], rest = { ...retired, items: [...(retired.items || [])] };
+  rest.items.push({ id, reason: String(reason).trim(), at: now, index: i, item });
+  return { manifest: { ...manifest, items: manifest.items.filter((_, j) => j !== i) }, retired: rest };
+}
+/** Đưa mục từ sổ gỡ về đúng vị trí cũ. Mục bị gỡ nhiều lần: lấy lần gần nhất. */
+export function restoreItem(manifest, retired, id) {
+  const list = (retired && retired.items) || [], k = list.map(x => x.id).lastIndexOf(id);
+  if (k < 0) throw new Error(`không có mục ${id} trong ${RETIRED}`);
+  if (manifest.items.some(x => x.id === id)) throw new Error(`mục ${id} đang có trong ${MANIFEST}`);
+  const e = list[k], items = manifest.items.slice(); items.splice(Math.min(e.index, items.length), 0, e.item);
+  return { manifest: { ...manifest, items }, retired: { ...retired, items: list.filter((_, j) => j !== k) } };
 }
 
 // ---------- Khối video trong bài blog (tĩnh, không JS) ----------
@@ -235,7 +313,7 @@ export function assetVerdict(status, acao) {
  *  → { bad: [{id,url,verdict,status}], down: [...] } – bad = lỗi thật (chặn publish), down = máy chủ chưa phục vụ (hoãn mục). */
 export async function verifyAssets(items, { fetchImpl = fetch, tries = 3, waitMs = 5000 } = {}) {
   const bad = [], down = [];
-  for (const it of items) for (const url of [it.src, it.poster, it.vtt_en].filter(Boolean)) {
+  for (const it of items) for (const url of [it.src, it.poster, it.vtt_en, it.words_en].filter(Boolean)) {
     let v = 'down', st = 0;
     for (let i = 0; i < tries && v === 'down'; i++) {
       if (i) await new Promise(r => setTimeout(r, waitMs * i));

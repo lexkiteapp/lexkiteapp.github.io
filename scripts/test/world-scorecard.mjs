@@ -7,6 +7,7 @@ import { parseTotal, shellScore, ratioScore, robotsAllows, rank, overall, raiseF
 let bad = 0; const ok = (c, m) => { if (!c) { bad++; console.error('✗ ' + m); } };
 ok(parseTotal('**Tổng: 47.3 / 100**') === 47.3 && parseTotal('không có') === null, 'parseTotal');
 ok(shellScore(300, 374, 300) === 100 && shellScore(374, 374, 300) === 0 && shellScore(400, 374, 300) === 0 && Math.round(shellScore(337, 374, 300)) === 50, 'shellScore');
+ok(shellScore(276, 277.9, 300) === 100 && shellScore(300, 277.9, 300) === 100 && shellScore(301, 277.9, 300) === 0, 'shellScore khi trần thấp hơn đích');
 ok(ratioScore(5, 10) === 50 && ratioScore(5, 3) === 100 && ratioScore(1, 0) === 100 && ratioScore(5, null) === null, 'ratioScore');
 ok(robotsAllows('User-agent: *\nDisallow: /admin\n', '/') && !robotsAllows('User-agent: *\nDisallow: /\n', '/'), 'robots: Disallow /admin cho phép /, Disallow / chặn');
 ok(robotsAllows('User-agent: Googlebot\nDisallow: /\n\nUser-agent: *\nAllow: /\n', '/'), 'robots: luật của bot khác không áp cho *');

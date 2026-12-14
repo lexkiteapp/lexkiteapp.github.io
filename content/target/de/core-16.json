@@ -1,0 +1,334 @@
+{
+ "v": 1,
+ "tl": "de",
+ "variant": "de-DE",
+ "status": "pending-review",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 de_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "behalten",
+   "pos": "v",
+   "ipa": "bəˈhaltən",
+   "gl": {
+    "vi": "giữ lại",
+    "en": "to keep",
+    "es": "quedarse con, conservar",
+    "pt": "ficar com, manter",
+    "fr": "garder",
+    "de": "behalten",
+    "id": "menyimpan, mempertahankan",
+    "th": "เก็บไว้",
+    "zh": "保留,留着",
+    "ja": "取っておく",
+    "ko": "간직하다",
+    "hi": "रख लेना",
+    "ar": "يحتفظ بـ",
+    "ru": "оставлять себе",
+    "tr": "saklamak"
+   },
+   "ex": {
+    "de": "Du kannst das Buch behalten.",
+    "en": "You can keep the book."
+   },
+   "rank": 918,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus (blind)",
+     "claude-sonnet-5-5 (blind)"
+    ],
+    "bt": "claude-haiku",
+    "scores": [
+     5,
+     4
+    ]
+   }
+  },
+  {
+   "word": "schicken",
+   "pos": "v",
+   "ipa": "ˈʃɪkən",
+   "gl": {
+    "vi": "gửi",
+    "en": "to send",
+    "es": "enviar, mandar",
+    "pt": "enviar, mandar",
+    "fr": "envoyer",
+    "de": "schicken",
+    "id": "mengirim",
+    "th": "ส่ง",
+    "zh": "寄,发送",
+    "ja": "送る",
+    "ko": "보내다",
+    "hi": "भेजना",
+    "ar": "يرسل",
+    "ru": "посылать",
+    "tr": "göndermek"
+   },
+   "ex": {
+    "de": "Ich habe dir eine E-Mail geschickt.",
+    "en": "I sent you an email."
+   },
+   "exForm": "geschickt",
+   "rank": 944,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus (blind)",
+     "claude-sonnet-5-5 (blind)"
+    ],
+    "bt": "claude-haiku",
+    "scores": [
+     5,
+     4
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "obwohl",
+   "pos": "conj",
+   "ipa": "ɔpˈvoːl",
+   "gl": {
+    "vi": "mặc dù",
+    "en": "although",
+    "es": "aunque",
+    "pt": "embora, apesar de",
+    "fr": "bien que",
+    "de": "obwohl",
+    "id": "meskipun",
+    "th": "ถึงแม้ว่า",
+    "zh": "虽然",
+    "ja": "〜だけれども",
+    "ko": "비록 ~지만",
+    "hi": "हालाँकि, यद्यपि",
+    "ar": "على الرغم من أن",
+    "ru": "хотя",
+    "tr": "-e rağmen, gerçi"
+   },
+   "ex": {
+    "de": "Er geht spazieren, obwohl es regnet.",
+    "en": "He goes for a walk although it is raining."
+   },
+   "rank": 946,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus (blind)",
+     "claude-sonnet-5-5 (blind)"
+    ],
+    "bt": "claude-haiku",
+    "scores": [
+     5,
+     4
+    ]
+   }
+  },
+  {
+   "word": "voll",
+   "pos": "adj",
+   "ipa": "fɔl",
+   "gl": {
+    "vi": "đầy",
+    "en": "full",
+    "es": "lleno",
+    "pt": "cheio",
+    "fr": "plein",
+    "de": "voll",
+    "id": "penuh",
+    "th": "เต็ม",
+    "zh": "满的",
+    "ja": "いっぱいの",
+    "ko": "가득 찬",
+    "hi": "भरा हुआ",
+    "ar": "ممتلئ",
+    "ru": "полный",
+    "tr": "dolu"
+   },
+   "ex": {
+    "de": "Der Korb ist voller Äpfel.",
+    "en": "The basket is full of apples."
+   },
+   "exForm": "voller",
+   "rank": 953,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus (blind)",
+     "claude-sonnet-5-5 (blind)"
+    ],
+    "bt": "claude-haiku",
+    "scores": [
+     4,
+     4
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "Klappe",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Klappen",
+   "ipa": "ˈklapə",
+   "gl": {
+    "vi": "nắp, cửa lật",
+    "en": "flap, hatch, lid",
+    "es": "trampilla, tapa",
+    "pt": "tampa, alçapão",
+    "fr": "clapet, trappe",
+    "de": "Klappe",
+    "id": "penutup, katup",
+    "th": "ฝาปิด, ช่องเปิด",
+    "zh": "盖板,翻盖",
+    "ja": "ふた、開閉口",
+    "ko": "덮개, 뚜껑 문",
+    "hi": "ढक्कन, छोटा दरवाज़ा",
+    "ar": "غطاء، فتحة",
+    "ru": "люк, крышка",
+    "tr": "kapak, klape"
+   },
+   "ex": {
+    "de": "Die Klappe zum Dachboden ist offen.",
+    "en": "The hatch to the attic is open."
+   },
+   "rank": 1019,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus (blind)",
+     "claude-sonnet-5-5 (blind)"
+    ],
+    "bt": "claude-haiku",
+    "scores": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "word": "ehe",
+   "pos": "conj",
+   "ipa": "ˈeːə",
+   "gl": {
+    "vi": "trước khi",
+    "en": "before",
+    "es": "antes de que",
+    "pt": "antes que",
+    "fr": "avant que",
+    "de": "ehe",
+    "id": "sebelum",
+    "th": "ก่อนที่",
+    "zh": "在…之前",
+    "ja": "〜する前に",
+    "ko": "~하기 전에",
+    "hi": "इससे पहले कि",
+    "ar": "قبل أن",
+    "ru": "прежде чем",
+    "tr": "-meden önce"
+   },
+   "ex": {
+    "de": "Ruf mich an, ehe du losfährst.",
+    "en": "Call me before you set off."
+   },
+   "rank": 1023,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus (blind)",
+     "claude-sonnet-5-5 (blind)"
+    ],
+    "bt": "claude-haiku",
+    "scores": [
+     5,
+     4
+    ]
+   }
+  },
+  {
+   "word": "Rolle",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Rollen",
+   "ipa": "ˈʁɔlə",
+   "gl": {
+    "vi": "vai trò, vai diễn",
+    "en": "role, part",
+    "es": "papel, rol",
+    "pt": "papel",
+    "fr": "rôle",
+    "de": "Rolle",
+    "id": "peran",
+    "th": "บทบาท",
+    "zh": "角色",
+    "ja": "役割、役",
+    "ko": "역할",
+    "hi": "भूमिका",
+    "ar": "دور",
+    "ru": "роль",
+    "tr": "rol"
+   },
+   "ex": {
+    "de": "Er spielt eine wichtige Rolle im Team.",
+    "en": "He plays an important role in the team."
+   },
+   "rank": 1024,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus (blind)",
+     "claude-sonnet-5-5 (blind)"
+    ],
+    "bt": "claude-haiku",
+    "scores": [
+     5,
+     4
+    ]
+   }
+  },
+  {
+   "word": "gleich",
+   "pos": "adj",
+   "ipa": "ɡlaɪ̯ç",
+   "gl": {
+    "vi": "giống nhau, như nhau",
+    "en": "same, equal",
+    "es": "igual, mismo",
+    "pt": "igual, mesmo",
+    "fr": "pareil, même",
+    "de": "gleich",
+    "id": "sama",
+    "th": "เหมือนกัน",
+    "zh": "相同的",
+    "ja": "同じ",
+    "ko": "같은",
+    "hi": "समान, वही",
+    "ar": "مماثل، نفس",
+    "ru": "одинаковый, тот же",
+    "tr": "aynı"
+   },
+   "ex": {
+    "de": "Ich nehme das Gleiche wie du.",
+    "en": "I'll have the same as you."
+   },
+   "exForm": "Gleiche",
+   "rank": 1026,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-opus (blind)",
+     "claude-sonnet-5-5 (blind)"
+    ],
+    "bt": "claude-haiku",
+    "scores": [
+     4,
+     4
+    ]
+   }
+  }
+ ]
+}

@@ -3,6 +3,8 @@
 // Dùng: node scripts/content-qa/gloss-export.mjs <lang> --out DIR [--size 150] [--max N]
 // Ra: DIR/<lang>-NN.json = [{k, pos, def, ex, vi, cur}] (cur = nghĩa hiện tại, chỉ để so; agent KHÔNG tin cur).
 // Kết quả agent ghi DIR/<lang>-NN.out.json = {k: "nghĩa"} → node scripts/content-qa/gloss-merge.mjs <lang> DIR
+import { lexFiles } from '../lib/lex-files.mjs';
+import path from 'node:path';
 import fs from 'node:fs';
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const lang = process.argv[2], out = arg('out', 'gloss-batches'), size = +arg('size', 150), max = +arg('max', 1e9);
@@ -11,7 +13,7 @@ const g = {};
 new Function('self', fs.readFileSync('web/js/data.js', 'utf8'))(g);
 const CORE = ['ngsl.js', 'ngsl2.js', 'tsl-a.js', 'tsl-b.js', 'topics-more.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js'];
 const rank = f => (CORE.indexOf(f) + 1) || 99;
-for (const f of fs.readdirSync('web/js/lib').sort((a, b) => rank(a) - rank(b) || a.localeCompare(b))) if (/\.js$/.test(f) && !/^notes/.test(f)) { try { new Function('self', fs.readFileSync('web/js/lib/' + f, 'utf8'))(g); } catch (e) { /* bỏ qua */ } }
+for (const p of lexFiles(f => !/^notes/.test(f)).sort((a, b) => rank(path.basename(a)) - rank(path.basename(b)) || path.basename(a).localeCompare(path.basename(b)))) { try { new Function('self', fs.readFileSync(p, 'utf8'))(g); } catch (e) { /* bỏ qua */ } }
 const W = new Map();
 for (const tp of g.IELTS_DATA.TOPICS) for (const w of tp.words || []) { const k = String(w.word || '').toLowerCase().trim(); if (k && !W.has(k)) W.set(k, w); }
 const pack = JSON.parse(fs.readFileSync(`web/packs/${lang}.json`, 'utf8'));

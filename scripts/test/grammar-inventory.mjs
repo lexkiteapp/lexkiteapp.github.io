@@ -28,13 +28,13 @@ expect('bản thật xanh', run(INV, TGT), true);
 { const i = clone(INV); for (const p of i.points) p.lessons = p.lessons.filter(l => l !== 'idioms-style'); const t = clone(TGT);
   for (const p of i.points) if (p.level === 'B2' && !p.lessons.length && !t['Ngữ pháp – bài B2'].points.includes(p.id)) t['Ngữ pháp – bài B2'].points.push(p.id);
   expect('bài không có điểm', run(i, t), false, /bài idioms-style: chưa gắn điểm/); }
-{ const q = TGT['Ngữ pháp – bài A1'].points[0], t = clone(TGT); // điểm A1 đầu hàng chờ (đổi dần khi viết bài mới) – không gắn cứng id đã dạy
-  t['Ngữ pháp – bài A1'].points = t['Ngữ pháp – bài A1'].points.filter(id => id !== q); expect('điểm chưa dạy không vào hàng chờ', run(INV, t), false, new RegExp(`thiếu điểm chưa dạy "${q}"`)); }
+{ const i = clone(INV); pt(i, 'cleft-intro').lessons = pt(i, 'cleft-intro').lessons.filter(l => l !== 'cleft-sentences-b2'); // hàng chờ đã hết từ lô 4: gỡ bài B2 duy nhất khỏi điểm → điểm phải đòi vào hàng chờ
+  expect('điểm chưa dạy không vào hàng chờ', run(i, TGT), false, /thiếu điểm chưa dạy "cleft-intro"/); }
 { const i = clone(INV); pt(i, 'be-present').lessons = pt(i, 'be-present').lessons.filter(l => l !== 'be-am-is-are'); expect('gỡ bài A1 khỏi điểm → điểm phải về hàng chờ', run(i, TGT), false, /thiếu điểm chưa dạy "be-present"/); }
 { const t = clone(TGT); t['Ngữ pháp – bài B1'].points.push('present-perfect-unfinished'); expect('hàng chờ chứa điểm đã dạy', run(INV, t), false, /đã có bài cùng cấp/); }
 { const t = clone(TGT); t['Ngữ pháp – bài C2'].points.push('khong-co-diem'); expect('hàng chờ chứa điểm lạ', run(INV, t), false, /không có trong kho/); }
 { const t = clone(TGT); t['Ngữ pháp – bài C1'].have = 99; expect('have lệch số bài thật', run(INV, t), false, /have = 99 nhưng thực có/); }
-{ const t = clone(TGT); delete t['Ngữ pháp – bài C2']; expect('thiếu hàng chờ cả cấp', run(INV, t), false, /thiếu hàng chờ "Ngữ pháp – bài C2"/); }
+{ const t = clone(TGT), i = clone(INV); delete t['Ngữ pháp – bài C2']; pt(i, 'genre-grammar').lessons = pt(i, 'genre-grammar').lessons.filter(l => l !== 'precision-genre-c2'); expect('thiếu hàng chờ cả cấp', run(i, t), false, /thiếu hàng chờ "Ngữ pháp – bài C2"/); }
 { const i = clone(INV); i.points.push(clone(i.points[0])); expect('id trùng', run(i, TGT), false, /id trùng/); }
 { const i = clone(INV); i.points[0].example = 'Tôi là Lan.'; expect('ví dụ không phải tiếng Anh', run(i, TGT), false, /ví dụ phải là tiếng Anh/); }
 { const i = clone(INV); i.points[1].can_do_en = i.points[0].can_do_en; expect('can_do_en trùng', run(i, TGT), false, /trùng can_do_en/); }
@@ -62,6 +62,18 @@ expect('de: bản thật xanh', run(DE, TGT, 'de'), true);
 { const i = clone(DE); i.points[0].example = 'Im Jänner bin ich zu Hause.'; expect('de: ví dụ Áo/Thụy Sĩ', run(i, TGT, 'de'), false, /lệch chuẩn de/); }
 { const i = clone(DE); delete i.points[2].example_en; expect('de: thiếu example_en', run(i, TGT, 'de'), false, /thiếu example_en/); }
 { const i = clone(DE); i.points = i.points.slice(0, 150); expect('de: cắt dưới 165 điểm', run(i, TGT, 'de'), false, /< 165/); }
+// --tl zh (chinese-course.md W2a): kho zh xanh; ví dụ lẫn chữ Latinh/số, thiếu example_en, cắt dưới 165 điểm → đỏ
+const ZH = JSON.parse(fs.readFileSync('content/target/zh/grammar-inventory.json', 'utf8'));
+expect('zh: bản thật xanh', run(ZH, TGT, 'zh'), true);
+{ const i = clone(ZH); i.points[0].example = '我是 Tom。'; expect('zh: ví dụ lẫn chữ Latinh', run(i, TGT, 'zh'), false, /lệch chuẩn zh/); }
+{ const i = clone(ZH); delete i.points[2].example_en; expect('zh: thiếu example_en', run(i, TGT, 'zh'), false, /thiếu example_en/); }
+{ const i = clone(ZH); i.points = i.points.slice(0, 150); expect('zh: cắt dưới 165 điểm', run(i, TGT, 'zh'), false, /< 165/); }
+// --tl fi (finnish-course.md W2a): kho fi xanh; ví dụ rỗng/tiếng Việt, thiếu example_en, cắt dưới 165 điểm → đỏ
+const FI = JSON.parse(fs.readFileSync('content/target/fi/grammar-inventory.json', 'utf8'));
+expect('fi: bản thật xanh', run(FI, TGT, 'fi'), true);
+{ const i = clone(FI); i.points[0].example = 'Đây là bạn của tôi, người Việt.'; expect('fi: ví dụ tiếng Việt', run(i, TGT, 'fi'), false, /ví dụ phải là câu fi/); }
+{ const i = clone(FI); delete i.points[2].example_en; expect('fi: thiếu example_en', run(i, TGT, 'fi'), false, /thiếu example_en/); }
+{ const i = clone(FI); i.points = i.points.slice(0, 150); expect('fi: cắt dưới 165 điểm', run(i, TGT, 'fi'), false, /< 165/); }
 fs.rmSync(dir, { recursive: true, force: true });
 if (bad) { console.log(`✗ grammar-inventory test: ${bad} ca sai`); process.exit(1); }
 console.log(`✓ grammar-inventory test: cổng bắt đủ ${n} kiểu hỏng`);

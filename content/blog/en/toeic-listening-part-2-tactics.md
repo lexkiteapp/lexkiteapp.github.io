@@ -37,7 +37,7 @@ publishAt: 2027-01-02T12:50:00+05:30
 ---
 In the TOEIC Listening comprehension section, Part 2 is often described by test-takers as a psychological rollercoaster. You hear a short prompt, followed by three spoken responses. There are no printed questions in your test booklet, no photographs to anchor your expectations, and only five seconds between items. Executing proven **toeic listening part 2 tactics** is crucial because this single section accounts for 25 questions—a quarter of your entire listening score.
 
-While traditional grammar-based questions have become less frequent, modern examinations heavily test conversational pragmatics, subtle acoustic discrimination, and indirect answers. Mastering this section requires unshakeable concentration and an acute awareness of test-maker deception.
+While traditional grammar-based questions have become less frequent, modern examinations heavily test conversational pragmatics, subtle acoustic discrimination, and indirect answers. Mastering this section requires unshakeable concentration and an acute awareness of test-maker deception. To judge how much Listening practice you need, compare your results with [what is a good TOEIC score](/en/blog/what-is-a-good-toeic-score/) for your goal.
 
 ## The anatomy of TOEIC Part 2: why it challenges your working memory
 

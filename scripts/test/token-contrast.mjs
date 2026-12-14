@@ -4,6 +4,7 @@
 // Dùng: node scripts/test/token-contrast.mjs
 import fs from 'node:fs';
 import { snapCss, pick, oklab, roleHex as rh } from '../lib/st-theme-snap.mjs';
+import { appSrc } from './lib/app-src.mjs';
 const T = JSON.parse(fs.readFileSync('brand/tokens.json', 'utf8')), err = [];
 const lum = h => { const c = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
 const cr = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
@@ -42,7 +43,7 @@ for (const dir of ['web/css', 'extension/app/css']) if (fs.existsSync(dir)) for 
   const ov = rh(T, 'outline-variant', 'dark'); if (sh(ov) > sh(T.dark['--line-2'])) err.push(`outline-variant tối ${ov} sáng hơn --line-2 ${T.dark['--line-2']} – viền thẻ Stitch nổi hơn viền web`);
   if (pick(T, 'border', 'dark', '#233942') !== 'outline-variant') err.push('st-theme-snap: viền Kit #233942 (tối) phải gom vào outline-variant'); }
 // 4) Đổi theme mượt + không chớp: chuyển màu ≤ 200 ms chỉ khi KHÔNG giảm chuyển động; app gọi fadeTheme; nền native theo sáng/tối hệ thống
-{ const css = fs.readFileSync('web/css/style.css', 'utf8'), js = fs.readFileSync('web/js/app.js', 'utf8');
+{ const css = fs.readFileSync('web/css/style.css', 'utf8'), js = appSrc();
   const m = css.match(/@media \(prefers-reduced-motion: no-preference\) \{ html\.lk-theming[^{]*\{([^}]*)\}/);
   if (!m) err.push('style.css: thiếu quy tắc html.lk-theming trong @media (prefers-reduced-motion: no-preference)');
   else for (const [, ms] of m[1].matchAll(/\.(\d+)s/g)) if (+('0.' + ms) > .2) err.push(`style.css lk-theming: chuyển màu ${ms} > 200 ms`);

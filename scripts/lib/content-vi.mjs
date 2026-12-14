@@ -20,7 +20,7 @@ export function grammarViByLesson(root = '.') {
   return out;
 }
 /** bài tập (drills): dữ liệu viết thành mảng/biến cục bộ, không đẩy vào GRAMMAR → quét chuỗi nguyên văn trong tệp (bỏ chuỗi có ${…}) */
-export const DRILL_FILES = ['web/js/grammar/drills-a.js', 'web/js/grammar/drills-b.js', 'web/cpack/grammar/check.js', 'web/cpack/grammar/drills-c.js', 'web/cpack/grammar/drills-d.js', 'web/cpack/grammar/drills-own.js'];
+export const DRILL_FILES = ['web/cpack/grammar/drills-a.js', 'web/cpack/grammar/drills-b.js', 'web/cpack/grammar/check.js', 'web/cpack/grammar/drills-c.js', 'web/cpack/grammar/drills-d.js', 'web/cpack/grammar/drills-own.js'];
 export function drillViStrings(root = '.') {
   const out = {};
   for (const f of DRILL_FILES) {

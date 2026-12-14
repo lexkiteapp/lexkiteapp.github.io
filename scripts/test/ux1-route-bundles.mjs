@@ -4,7 +4,8 @@
 // (3) lõi ux1 không còn tệp màn nào; mỗi tệp màn nằm đúng 1 gói; (4) lõi ux1 ≤ trần nén (chỉ được giảm). Trang ngoài bảng → nạp đủ UX1_ALL như cũ (an toàn).
 import fs from 'node:fs'; import zlib from 'node:zlib';
 import { readBundles } from '../lib/bundles.mjs';
-const rd = f => fs.readFileSync(f, 'utf8'), B = readBundles(), app = rd('web/js/app.js'), bad = [];
+import { appSrc } from './lib/app-src.mjs';
+const rd = f => fs.readFileSync(f, 'utf8'), B = readBundles(), app = appSrc(), bad = [];
 const arr = s => [...s.matchAll(/'([\w-]+)'/g)].map(m => m[1]);
 const all = (app.match(/const UX1_ALL = \[([^\]]*)\]/) || [])[1], scr = (app.match(/UX1_SCR = \{([^}]*)\}/) || [])[1];
 if (!all || !scr) { console.error('✗ ux1-route-bundles: không thấy UX1_ALL/UX1_SCR trong app.js'); process.exit(1); }

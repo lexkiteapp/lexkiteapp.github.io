@@ -16,7 +16,7 @@ status: ready
 ---
 Mười lăm phút là thời gian một chuyến xe buýt ngắn, một lần chờ cơm, hay một lượt lướt mạng xã hội trước khi ngủ. Nghe có vẻ quá ít để học một ngôn ngữ. Nhưng hãy làm phép tính: học tiếng Anh mỗi ngày 15 phút trong một năm là hơn 90 giờ. Con số đó nhiều hơn hẳn so với kiểu học "bùng nổ" ba tiếng mỗi cuối tuần rồi bỏ dở sau tháng thứ hai. Với ngôn ngữ, sự đều đặn thắng cường độ.
 
-Bài này không hứa bạn sẽ thành thạo chỉ với 15 phút. Bài này chỉ cách làm cho 15 phút đó thật sự có giá trị: chọn việc gì, làm lúc nào, và làm sao để không bỏ.
+Bài này không hứa bạn sẽ thành thạo chỉ với 15 phút. Bài này chỉ cách làm cho 15 phút đó thật sự có giá trị: chọn việc gì, làm lúc nào, và làm sao để không bỏ. Nếu anh/chị tò mò 15 phút mỗi ngày đưa mình đến đâu, bài [học tiếng Anh mất bao lâu](/vi/blog/hoc-tieng-anh-mat-bao-lau/) tính sẵn số giờ cho từng cấp độ.
 
 ## Vì sao 15 phút mỗi ngày lại hiệu quả
 
