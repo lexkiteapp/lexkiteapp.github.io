@@ -16,7 +16,7 @@ on:
       shards: { description: 'Trần số shard mỗi lượt (≤ 30; chạy song song ≤ 10)', default: '30' }
       rollback_tier: { description: 'Hoàn tác MỘT tầng (0–3): gỡ khỏi chỉ mục -s3, app về giọng cũ; trống = chạy sinh bình thường', default: '' }
       muse_branch: { description: 'Nạp bản thu Muse: nhánh trung chuyển chứa emma|james/<id>.mp3 (docs/MUSE.md); trống = chạy sinh/hoàn tác bình thường', default: '' }
-      muse_csv: { description: 'CSV kịch bản của lô Muse', default: 'docs/muse/lo-01.csv' }
+      muse_csv: { description: 'CSV trong repo (vd docs/muse/lo-01.csv); trống = quét mọi *.csv trong nhánh trung chuyển (nhiều lô một lần)', default: '' }
       retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
 permissions:
   contents: read
@@ -115,9 +115,9 @@ jobs:
         env: { BR: '${{ github.event.inputs.muse_branch }}', CSV: '${{ github.event.inputs.muse_csv }}' }
         run: |
           [[ "$BR" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "tên nhánh không hợp lệ"; exit 1; }
-          [[ "$CSV" =~ ^docs/muse/[A-Za-z0-9_-]+\.csv$ ]] || { echo "CSV không hợp lệ"; exit 1; }
+          [ -z "$CSV" ] || [[ "$CSV" =~ ^docs/muse/[A-Za-z0-9_-]+\.csv$ ]] || { echo "CSV không hợp lệ"; exit 1; }
           git fetch -q --depth 1 origin "$BR" && mkdir .muse-in && git archive FETCH_HEAD | tar -x -C .muse-in && ls .muse-in
-          node scripts/muse/plan.mjs "$CSV"
+          if [ -n "$CSV" ]; then node scripts/muse/plan.mjs "$CSV"; else node scripts/muse/plan.mjs --scan .muse-in; fi
       - if: github.event.inputs.muse_branch != ''
         uses: actions/setup-python@v5
         with: { python-version: '3.11' }
