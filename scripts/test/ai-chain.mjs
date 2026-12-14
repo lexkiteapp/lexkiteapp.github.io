@@ -23,6 +23,7 @@ globalThis.fetch = async (url, init = {}) => {
   if (url === 'https://api.groq.com/openai/v1/chat/completions') { groqGen++; const b = JSON.parse(init.body);
     if (groqMode === 'dead') return new Response('{"error":{"message":"Invalid API Key"}}', { status: 401 });
     if (groqMode === 'jsonfail' && b.response_format) return new Response('{"error":{"message":"Failed to generate JSON. Please adjust your prompt. See \'failed_generation\' for more details.","type":"invalid_request_error","code":"json_validate_failed"}}', { status: 400 });
+    if (groqMode === 'restricted') return new Response('{"error":{"message":"Organization has been restricted. Please reach out to support if you believe this was in error.","type":"invalid_request_error"}}', { status: 400 });
     if (groqMode === '429') return new Response('{"error":{"message":"Rate limit reached ... requests per day (RPD)"}}', { status: 429 });
     return new Response(JSON.stringify({ choices: [{ message: { content: /"overall": number/.test(b.messages[1].content) ? GOOD_IELTS : '{"reply":"Sure! Small, medium or large?","advance":true}' } }] }), { status: 200 }); }
   throw new Error('mạng bị chặn: ' + url);
@@ -87,6 +88,8 @@ ok(C.gemBody('gemini-3.8-flash', 's', 'p').generationConfig.thinkingConfig.think
   groqMode = 'jsonfail'; r = await C.runChain(ENV, 'sys', IELTS_P);
   ok(r.route === 'groq' && r.out.overall === 6 && /json-retry/.test(r.diag), 'Groq 400 "Failed to generate JSON" → thử lại không ép JSON, vẫn trả kết quả');
   ok(sql.prepare("SELECT status FROM api_keys WHERE id = 'env:GROQ_API_KEY'").get().status === 'live', 'lỗi sinh JSON không làm khóa Groq bị đánh dấu hỏng');
+  { groqMode = 'restricted'; const g0 = groqGen; let e2 = null; try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { e2 = e; }
+    ok(e2 && /groq:restricted/.test(e2.diag) && groqGen - g0 === 1, '14/12: Groq 400 "Organization has been restricted" → bỏ Groq ngay sau 1 lời gọi (không đốt khóa × model): ' + (e2 && e2.diag) + ' · ' + (groqGen - g0) + ' lời gọi'); }
   groqMode = '429'; const w0 = waiN; let err = null;
   try { await C.runChain(ENV, 'sys', RP_P, { rp: true }); } catch (e) { err = e; }
   ok(err && err.message === 'no-model' && waiN === w0, 'Gemini chết + Groq hết lượt → no-model (báo bận), KHÔNG gọi Llama 8B');

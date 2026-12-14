@@ -41,13 +41,15 @@ async function keyed(ring, f, name = '') {
 }
 const T = ms => AbortSignal.timeout(Math.min(ms, 60e3));
 const MODEL_MS = +(env.AI_GOLDEN_MODEL_MS || 8 * 60e3); // trần thời gian mỗi model – ca chưa chạy kịp = bỏ qua (không tính), > 30 % bỏ qua → model 'không gọi được'
+// 14/12: tổ chức Groq bị khoá (400 "Organization has been restricted" – mọi khóa cùng tổ chức) = nhà cung cấp KHÔNG gọi được (⏸, không tính sai khuôn), không phải model trượt.
+let groqBlocked = false; const GROQ_RESTRICTED = /Organization has been restricted/i;
 const call = {
   async gem(model, q) { const r = await keyed(GEM, key => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', signal: T(90e3), headers: { 'x-goog-api-key': key, 'Content-Type': 'application/json' }, body: JSON.stringify(withSeed(gemBody(model, q.sys, q.prompt, q.temp, q.rp), 'gem')) }), 'gem');
     if (!r) return { err: 'no-key' }; if (!r.ok) return { err: r.status + ' ' + redact(await r.text()).slice(0, 120) }; return { out: parseJSON(gemText(await r.json())) }; },
-  async groq(model, q) { const go = (key, b) => fetch('https://api.groq.com/openai/v1/chat/completions', { method: 'POST', signal: T(90e3), headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' }, body: JSON.stringify(b) });
+  async groq(model, q) { if (groqBlocked) return { err: 'no-key' }; const go = (key, b) => fetch('https://api.groq.com/openai/v1/chat/completions', { method: 'POST', signal: T(90e3), headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' }, body: JSON.stringify(b) });
     const b = withSeed(groqBody(model, q.sys, q.prompt, q.temp, q.rp), 'groq');
-    const r = await keyed(GROQ, async key => { const x = await go(key, b); if (x.status === 400) { const t = await x.clone().text().catch(() => ''); if (/seed/i.test(t)) return go(key, noSeed(b, 'groq')); if (JSON_FAIL.test(t)) return go(key, groqRetry(b)); } return x; }, 'groq'); // như máy chủ: lỗi JSON → thử lại không ép JSON
-    if (!r) return { err: 'no-key' }; if (!r.ok) return { err: r.status + ' ' + redact(await r.text()).slice(0, 120) }; const j = await r.json(); return { out: parseJSON((((j.choices || [])[0] || {}).message || {}).content) }; },
+    const r = await keyed(GROQ, async key => { const x = await go(key, b); if (x.status === 400) { const t = await x.clone().text().catch(() => ''); if (GROQ_RESTRICTED.test(t)) { if (!groqBlocked) console.log('· Groq: tổ chức bị khoá (400 Organization has been restricted) → bỏ tuyến Groq (không gọi được), chấm bằng nhà cung cấp còn lại'); groqBlocked = true; return x; } if (/seed/i.test(t)) return go(key, noSeed(b, 'groq')); if (JSON_FAIL.test(t)) return go(key, groqRetry(b)); } return x; }, 'groq'); // như máy chủ: lỗi JSON → thử lại không ép JSON
+    if (!r || groqBlocked) return { err: 'no-key' }; if (!r.ok) return { err: r.status + ' ' + redact(await r.text()).slice(0, 120) }; const j = await r.json(); return { out: parseJSON((((j.choices || [])[0] || {}).message || {}).content) }; },
   async cf(model, q) { return call.wai(model, q); },
   async wai(model, q) { // tài khoản Workers AI phụ (CF_POOL) – cùng model với binding env.AI của site
     for (let t = 0; t < Math.min(CF.length, 6); t++) { const a = CF[cfi++ % CF.length];
@@ -75,8 +77,10 @@ let gemJudge = null;
 // giám khảo KHÁC HỌ với ứng viên: gpt-oss-120b (Groq) → Gemini Flash → Llama 3.3 70B (tài khoản CF_POOL) – ai còn gọi được và khác họ thì chấm
 let qwenJudge = null, judgeFams = null; // judgeFams: chỉ họ giám khảo đã qua MỌI câu mồi mới được chấm
  // Groq Qwen (họ thứ tư) – golden 03/11 lần 5: Gemini hết lượt + Llama 70B (CF_POOL) không gọi được → 6/20 lượt không ai chấm
-const JUDGES = () => [['groq', 'openai/gpt-oss-120b', 'gpt-oss'], ['gem', gemJudge, 'gemini'], ['cf', '@cf/meta/llama-3.3-70b-instruct-fp8-fast', 'llama'], ['groq', qwenJudge, 'qwen']].filter(j => j[1]);
-const famOf = m => /gpt-oss/.test(m) ? 'gpt-oss' : /gemini/.test(m) ? 'gemini' : /llama/.test(m) ? 'llama' : /qwen/.test(m) ? 'qwen' : 'other';
+const JUDGES = () => [['groq', 'openai/gpt-oss-120b', 'gpt-oss'], ['gem', gemJudge, 'gemini'], ['cf', '@cf/meta/llama-3.3-70b-instruct-fp8-fast', 'llama'], ['groq', qwenJudge, 'qwen'],
+  // 14/12: Groq khoá + Gemini 429 → chỉ còn Llama → giám khảo < 2 họ → golden đỏ oan. Thêm họ chạy trên Workers AI (CF_POOL, độc lập Groq/Gemini); mỗi họ vẫn phải qua MỌI câu mồi mới được chấm (judgeFams) nên họ yếu tự bị loại.
+  ['cf', '@cf/mistralai/mistral-small-3.1-24b-instruct', 'mistral'], ['cf', '@cf/google/gemma-3-12b-it', 'gemma']].filter(j => j[1]);
+const famOf = m => /gpt-oss/.test(m) ? 'gpt-oss' : /gemini/.test(m) ? 'gemini' : /llama/.test(m) ? 'llama' : /qwen/.test(m) ? 'qwen' : /mistral/.test(m) ? 'mistral' : /gemma/.test(m) ? 'gemma' : 'other';
 async function judge(cand, x, only = null) {
   const q = { sys: JUDGE_SYS, prompt: judgePrompt(x), temp: 0, rp: false };
   for (const [route, model, fam] of JUDGES()) {
@@ -92,7 +96,7 @@ if (!models.length) { console.error('✗ không có model nào để chấm (thi
 // kiểm GIÁM KHẢO trước bằng câu mồi (có câu vô lý thật của Llama 8B ngày 03/11)
 const decoyRes = [];
 for (const d of RPJ.decoys) { const c = RPJ.cases.find(x => x.id === d.case), x = rpCase(c);
-  for (const fam of ['gpt-oss', 'gemini', 'llama', 'qwen']) { const j = await judge({ model: 'x' }, { ...x, L: c.L, unclear: c.unclear, reply: d.reply }, fam); if (!j) continue; // kiểm TỪNG giám khảo sẽ dùng
+  for (const fam of ['gpt-oss', 'gemini', 'llama', 'qwen', 'mistral', 'gemma']) { const j = await judge({ model: 'x' }, { ...x, L: c.L, unclear: c.unclear, reply: d.reply }, fam); if (!j) continue; // kiểm TỪNG giám khảo sẽ dùng
     const ok = (d.max == null || +j.score <= d.max) && (d.min == null || +j.score >= d.min); decoyRes.push({ case: d.case, by: j.by, score: +j.score, ok }); } }
 judgeFams = new Set([...new Set(decoyRes.map(d => famOf(d.by)))].filter(f => decoyRes.filter(d => famOf(d.by) === f).every(d => d.ok)));
 const judgeOk = judgeFams.size >= 2; // ≥ 2 họ đạt câu mồi → mọi ứng viên đều có giám khảo khác họ; họ trượt câu mồi bị loại (không chấm)

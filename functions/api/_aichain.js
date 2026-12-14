@@ -99,8 +99,9 @@ export async function runChain(env, sys, prompt, o = {}) {
   if (use.groq && left() > 4e3) {
     const list = await candidates(env, 'groq', KEY_TRIES); diag.push('groq=' + list.length);
     if (list.length) {
-      const models = await groqModels(list[0].key);
+      const models = await groqModels(list[0].key); let groqDead = false;
       for (const m of models) {
+        if (groqDead) break;
         let tried = 0;
         for (const c of list) {
           if (left() < 4e3 || tried >= KEY_TRIES) break; tried++;
@@ -111,7 +112,10 @@ export async function runChain(env, sys, prompt, o = {}) {
             // golden 03/11: gpt-oss ở chế độ JSON đôi khi trả 400 "Failed to generate/validate JSON" (~10 % bài chấm dài) → thử lại 1 lần không ép chế độ JSON (parseJSON tự tách)
             if (r.status === 400 && left() > 6e3) { const t = await r.clone().text().catch(() => ''); if (JSON_FAIL.test(t)) { diag.push('groq:json-retry'); r = await go(groqRetry(b)); } }
           } catch (e) { diag.push('groq:net'); await report(env, c.id, 'err', 'net'); continue; }
-          if (!r.ok) { const t = (await r.text().catch(() => '')).slice(0, 400); diag.push(`groq…${c.key.slice(-4)}:${r.status}`); await report(env, c.id, 'err', r.status, { text: t, retryAfter: r.headers.get('Retry-After') }); if (r.status === 404 || (r.status === 400 && /model/i.test(t))) { M.groqAt = 0; break; } continue; }
+          if (!r.ok) { const t = (await r.text().catch(() => '')).slice(0, 400); diag.push(`groq…${c.key.slice(-4)}:${r.status}`);
+            // 14/12: 400 "Organization has been restricted" = cả tổ chức Groq bị khoá (mọi khóa/model) → đánh dấu khóa chết (như 401) và bỏ Groq ngay, dành thời gian cho Gemini/Workers AI (trước: đốt KEY_TRIES × model rồi mới rơi xuống)
+            if (r.status === 400 && /Organization has been restricted/i.test(t)) { await report(env, c.id, 'err', 401, { text: t }); groqDead = true; diag.push('groq:restricted'); break; }
+            await report(env, c.id, 'err', r.status, { text: t, retryAfter: r.headers.get('Retry-After') }); if (r.status === 404 || (r.status === 400 && /model/i.test(t))) { M.groqAt = 0; break; } continue; }
           const j = await r.json().catch(() => null), out = parseJSON((((j && j.choices) || [])[0] || { message: {} }).message.content);
           if (validOut(out, prompt)) { await report(env, c.id, 'ok'); return done(out, 'groq/' + m, 'groq', 'high'); }
           diag.push('groq:bad'); break; // model trả sai khuôn → model kế, không đốt thêm khóa
