@@ -21,7 +21,10 @@ const cards = S.series.flatMap(s => s.items).map(it => { const r = lex.get(it.ke
 const SL = fs.existsSync(ROOT + 'content/say-native/slang.json') ? JSON.parse(fs.readFileSync(ROOT + 'content/say-native/slang.json', 'utf8')).items : [];
 const seenK = new Set(cards.map(x => x.k));
 const items = [...cards, ...SL.filter(it => !seenK.has(it.key.toLowerCase())).map(it => ({ k: it.key.toLowerCase(), w: it.key, pos: it.pos, def: `${it.mean} (${it.def}) – informal slang`, ex: it.example.text }))];
-const score = (r, k) => +((r && r.out && r.out[k]) ?? 0);
+// 14/12: giám khảo Llama 3.3 trả điểm dạng {"score":4} / "4/5" / "5 – tự nhiên" → +x = NaN → bản dịch tốt bị loại mãi (hi "ratio'd" kẹt từ 11/12, job đỏ vì "không giữ được gì"). Đọc số một cách chịu lỗi dạng; KHÔNG đổi ngưỡng (≥ 4 cả hai giám khảo).
+const num = v => { if (v == null) return 0; if (typeof v === 'number') return v; if (typeof v === 'object') return num(v.score ?? v.rating ?? v.s ?? v.value ?? 0); const m = String(v).match(/\d+(?:\.\d+)?/); return m ? +m[0] : 0; };
+const nk = x => String(x).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+const score = (r, k) => { const o = r && r.out; if (!o || typeof o !== 'object') return 0; let v = o[k]; if (v === undefined) { const h = Object.keys(o).find(x => nk(x) === nk(k)); v = h === undefined ? undefined : o[h]; } const n = num(v); if (v !== undefined && typeof v !== 'number') console.log(`  · giám khảo ${r.model} trả điểm dạng ${JSON.stringify(v).slice(0, 60)} → ${n}`); return n; };
 // time budget (job timeout 40 min): stop cleanly before it and save after every language – a cancelled job used to lose every judged line (run 45029502257)
 const T0 = Date.now(), MAX_MS = +arg('--max-min', 32) * 60e3, late = () => Date.now() - T0 > MAX_MS;
 const sortOut = O => Object.fromEntries(Object.keys(O).sort().map(k => [k, Object.fromEntries(LANGS.filter(l => O[k][l]).map(l => [l, O[k][l]]))]));
