@@ -27,13 +27,13 @@ put('e>ie', `encerrar concernir cernir pensar empezar comenzar cerrar despertar 
   arrepentir mentir desmentir presentir subarrendar acertar enterrar plegar desplegar renegar
   reventar serrar segar cegar asentar alentar comenzar recomenzar escarmentar`);
 put('i>ie', 'adquirir inquirir');
-put('o>ue', `poder volver dormir morir contar costar encontrar mostrar probar recordar soñar sonar volar almorzar acostar aprobar colgar demostrar
+put('o>ue', `poder concordar volver dormir morir contar costar encontrar mostrar probar recordar soñar sonar volar almorzar acostar aprobar colgar demostrar
   devolver envolver resolver mover llover doler soler morder torcer cocer rogar forzar esforzar renovar acordar consolar tostar promover absolver
   disolver revolver remover conmover descolgar comprobar reprobar recostar descontar rodar soldar tronar apostar avergonzar`);
 put('u>ue', 'jugar');
 put('e>i', `pedir servir repetir seguir conseguir perseguir proseguir vestir medir despedir impedir competir elegir corregir rendir gemir expedir
   derretir concebir teñir reñir ceñir desteñir investir revestir desvestir reelegir`);
-put('i>í', `enviar confiar desconfiar guiar variar criar enfriar esquiar fiar vaciar ampliar desviar espiar fotografiar resfriar liar averiar
+put('i>í', `enviar desafiar confiar desconfiar guiar variar criar enfriar esquiar fiar vaciar ampliar desviar espiar fotografiar resfriar liar averiar
   contrariar ansiar hastiar extraviar porfiar rociar telegrafiar ataviar prohibir cohibir aislar`);
 put('u>ú', 'reunir rehusar aullar maullar aunar');
 const SMALL = { 'e>ie': 'e>i', 'e>i': 'e>i', 'o>ue': 'o>u' };
