@@ -20,7 +20,6 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 // seed cố định (chỉ golden, KHÔNG đổi thân yêu cầu máy chủ): Gemini/Workers AI đều nhận `seed` (best-effort) → giảm dao động giữa các lượt; lượt đo thêm dùng seed khác
 const SEED0 = +env.AI_GOLDEN_SEED || 20261119; let seed = SEED0;
 const withSeed = (b, route) => route === 'gem' ? { ...b, generationConfig: { ...b.generationConfig, seed } } : { ...b, seed };
-const noSeed = (b, route) => { if (route === 'gem') { const { seed: _s, ...g } = b.generationConfig || {}; return { ...b, generationConfig: g }; } const { seed: _s, ...r } = b; return r; };
 const redact = t => String(t).replace(/AIza[\w-]{10,}|AQ\.[\w.-]{10,}|gsk_\w{10,}/g, '[khoá]');
 
 // ---- nhà cung cấp (xoay khóa; 429/401/403 → khóa kế) ----
