@@ -8111,6 +8111,406 @@
      "en": "To think my little brother is already a college student; time really flies."
     }
    ]
+  },
+  {
+   "id": "although-eunama",
+   "level": "C1",
+   "area": "contrast",
+   "name": "-(으)나마 (although limited / at least)",
+   "can_do_en": "Can concede that something is limited while still offering it, such as 'Although it is small, I hope it helps', in formal speech or writing.",
+   "example": "적으나마 도움이 되길 바랍니다.",
+   "example_en": "Although it is small, I hope it will be of help.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "받침 있는 어간 + 으나마 · 받침 없는/ㄹ 어간 + 나마 · 명사: 받침○ 이나마, 받침× 나마 · 격식체·글/연설",
+   "mistakes": [
+    {
+     "wrong": "짧나마 소중한 시간이었습니다.",
+     "right": "짧으나마 소중한 시간이었습니다."
+    },
+    {
+     "wrong": "힘들으나마 끝까지 해냈습니다.",
+     "right": "힘드나마 끝까지 해냈습니다."
+    },
+    {
+     "wrong": "선물나마 받아 주세요.",
+     "right": "선물이나마 받아 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "적으나마 도움이 되길 바랍니다.",
+     "en": "Although it is small, I hope it will be of help."
+    },
+    {
+     "s": "부족하나마 최선을 다했습니다.",
+     "en": "Though I fell short, I did my very best."
+    },
+    {
+     "s": "늦게나마 감사의 인사를 드립니다.",
+     "en": "Though it is late, I would like to express my thanks."
+    }
+   ]
+  },
+  {
+   "id": "because-gillae",
+   "level": "B2",
+   "area": "conn",
+   "name": "-길래 (since / because I saw that)",
+   "can_do_en": "Can explain an action of mine as a reaction to something I noticed, such as 'Since it was raining, I bought an umbrella', in a casual spoken sentence.",
+   "example": "비가 오길래 우산을 샀어요.",
+   "example_en": "Since it was raining, I bought an umbrella.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + 길래 (받침 상관없음 · ㄹ·ㅂ 그대로: 울길래·덥길래) + 말하는 사람의 과거 행동 · 구어체",
+   "mistakes": [
+    {
+     "wrong": "비가 오길래 우산을 사세요.",
+     "right": "비가 오길래 우산을 샀어요."
+    },
+    {
+     "wrong": "날씨가 더우길래 에어컨을 틀었어요.",
+     "right": "날씨가 덥길래 에어컨을 틀었어요."
+    },
+    {
+     "wrong": "제가 졸리길래 커피를 마셨어요.",
+     "right": "제가 졸려서 커피를 마셨어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구가 울길래 달래 줬어요.",
+     "en": "My friend was crying, so I comforted her."
+    },
+    {
+     "s": "맛있어 보이길래 하나 시켜 봤어요.",
+     "en": "It looked delicious, so I ordered one."
+    },
+    {
+     "s": "뭘 샀길래 그렇게 기뻐해요?",
+     "en": "What did you buy that you are so happy about?"
+    }
+   ]
+  },
+  {
+   "id": "considering-chigo",
+   "level": "B2",
+   "area": "contrast",
+   "name": "치고(는) (as a … goes / for a …)",
+   "can_do_en": "Can judge something against what is normal for its category, such as 'He speaks Korean well for a foreigner', and note an exception to a general rule.",
+   "example": "외국인치고는 한국어를 잘해요.",
+   "example_en": "He speaks Korean well for a foreigner.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 치고(는) + 기대와 다른 평가 · 명사 + 치고 + 예외 없음(부정/전체) · 이 없이 명사에 바로 붙음",
+   "mistakes": [
+    {
+     "wrong": "겨울이치고는 날씨가 따뜻해요.",
+     "right": "겨울치고는 날씨가 따뜻해요."
+    },
+    {
+     "wrong": "많이 먹는치고는 날씬해요.",
+     "right": "많이 먹는 사람치고는 날씬해요."
+    },
+    {
+     "wrong": "그 아이치고는 어른스러웠다고 말했어요.",
+     "right": "그 아이는 아이치고는 어른스러워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "외국인치고는 한국어를 잘해요.",
+     "en": "He speaks Korean well for a foreigner."
+    },
+    {
+     "s": "이 가방은 싼 물건치고는 튼튼해요.",
+     "en": "This bag is sturdy for a cheap item."
+    },
+    {
+     "s": "자기 일을 사랑하지 않는 사람치고 성공한 사람은 없어요.",
+     "en": "Among people who do not love their work, there is not one who has succeeded."
+    }
+   ]
+  },
+  {
+   "id": "depends-e-dallyeo-itda",
+   "level": "B2",
+   "area": "noun",
+   "name": "-에 달려 있다 (depends on)",
+   "can_do_en": "Can say that an outcome depends on a person, a condition or a choice, such as 'Success depends on effort', in a polite sentence.",
+   "example": "성공은 노력에 달려 있어요.",
+   "example_en": "Success depends on effort.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 에 달려 있다 · 동사 어간 + 는 것에 / 느냐에 달려 있다 · 과거: 달렸다/달려 있었다",
+   "mistakes": [
+    {
+     "wrong": "성공은 노력을 달려 있어요.",
+     "right": "성공은 노력에 달려 있어요."
+    },
+    {
+     "wrong": "이번 소풍은 날씨에 달리고 있어요.",
+     "right": "이번 소풍은 날씨에 달려 있어요."
+    },
+    {
+     "wrong": "결과는 네가 어떻게 하다에 달려 있어.",
+     "right": "결과는 네가 어떻게 하느냐에 달려 있어."
+    }
+   ],
+   "examples": [
+    {
+     "s": "성공은 노력에 달려 있어요.",
+     "en": "Success depends on effort."
+    },
+    {
+     "s": "이번 일은 날씨에 달려 있습니다.",
+     "en": "This matter depends on the weather."
+    },
+    {
+     "s": "결과는 네 선택에 달렸어.",
+     "en": "The result depends on your choice."
+    }
+   ]
+  },
+  {
+   "id": "even-the-last-mazeo",
+   "level": "B2",
+   "area": "part",
+   "name": "마저 (even / the last one too)",
+   "can_do_en": "Can say that even the last remaining person or thing has been affected too, such as 'Even the youngest has gone abroad', in a polite sentence.",
+   "example": "막내마저 유학을 갔어요.",
+   "example_en": "Even the youngest has gone abroad.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 마저 (받침 상관없음) + 주로 부정적·아쉬운 서술 · 이미 다른 것들이 그렇게 된 뒤 마지막 하나",
+   "mistakes": [
+    {
+     "wrong": "막내마져 유학을 갔어요.",
+     "right": "막내마저 유학을 갔어요."
+    },
+    {
+     "wrong": "월급을 다 쓰고 마지막 남은 돈조차 잃어버렸어요.",
+     "right": "월급을 다 쓰고 마지막 남은 돈마저 잃어버렸어요."
+    },
+    {
+     "wrong": "너마저 나를 떠나니? 친구가 많아서 좋겠다.",
+     "right": "너마저 나를 떠나니? 이제 혼자가 됐구나."
+    }
+   ],
+   "examples": [
+    {
+     "s": "막내마저 유학을 갔어요.",
+     "en": "Even the youngest has gone abroad."
+    },
+    {
+     "s": "마지막 남은 돈마저 잃어버렸어요.",
+     "en": "I lost even the last of my money."
+    },
+    {
+     "s": "너마저 나를 떠나니?",
+     "en": "Are you leaving me too, even you?"
+    }
+   ]
+  },
+  {
+   "id": "extremely-gi-jjagi-eopda",
+   "level": "C1",
+   "area": "adverb",
+   "name": "-기 짝이 없다 (extremely / very much)",
+   "can_do_en": "Can express an extreme degree of a negative or strong feeling, such as 'The service was extremely rude', in a polite sentence.",
+   "example": "그 가게 직원은 불친절하기 짝이 없어요.",
+   "example_en": "The staff at that shop are extremely unfriendly.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "형용사·하다 어간 + 기 짝이 없다 (받침·ㅂ불규칙 상관없음: 춥기·덥기) · 시제는 없다에만 · 동사 ✗",
+   "mistakes": [
+    {
+     "wrong": "그 영화는 지루해기 짝이 없어요.",
+     "right": "그 영화는 지루하기 짝이 없어요."
+    },
+    {
+     "wrong": "겨울 바람이 추워기 짝이 없어요.",
+     "right": "겨울 바람이 춥기 짝이 없어요."
+    },
+    {
+     "wrong": "그는 약속을 어기기 짝이 없어요.",
+     "right": "그는 약속을 어기고도 뻔뻔하기 짝이 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 가게 직원은 불친절하기 짝이 없어요.",
+     "en": "The staff at that shop are extremely unfriendly."
+    },
+    {
+     "s": "비가 새는 방에서 자려니 불편하기 짝이 없었어요.",
+     "en": "Trying to sleep in a room with a leaking roof was extremely uncomfortable."
+    },
+    {
+     "s": "집을 잃은 노인의 사정이 딱하기 짝이 없네요.",
+     "en": "The circumstances of the elderly man who lost his home are truly pitiful."
+    }
+   ]
+  },
+  {
+   "id": "guess-eul-georyo",
+   "level": "B1",
+   "area": "guess",
+   "name": "-(으)ㄹ걸(요) (I guess / probably)",
+   "can_do_en": "Can make a soft guess about something you are not fully sure of, such as 'He has probably arrived by now', in casual polite speech.",
+   "example": "지금쯤 도착했을걸요.",
+   "example_en": "He has probably arrived by now.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사·형용사 어간(받침○) + 을걸요 · 어간(받침×, ㄹ) + ㄹ걸요 · 과거 았/었을걸요 · 명사 + 일걸요",
+   "mistakes": [
+    {
+     "wrong": "지금은 많이 춥을걸요.",
+     "right": "지금은 많이 추울걸요."
+    },
+    {
+     "wrong": "그 영화는 재미없을 걸요 그랬어요.",
+     "right": "그 영화는 재미없을걸요."
+    },
+    {
+     "wrong": "민지 씨는 학교 근처에 살을걸요.",
+     "right": "민지 씨는 학교 근처에 살걸요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금쯤 도착했을걸요.",
+     "en": "He has probably arrived by now."
+    },
+    {
+     "s": "그 영화는 재미없을걸요.",
+     "en": "I guess that movie is not fun."
+    },
+    {
+     "s": "저분이 민수 씨 형일걸요.",
+     "en": "I think that person is Minsu's older brother."
+    }
+   ]
+  },
+  {
+   "id": "hope-gi-barada",
+   "level": "B1",
+   "area": "wish",
+   "name": "-기 바라다 (I hope / please)",
+   "can_do_en": "Can express a formal wish or polite request in notices and letters, such as 'I hope you stay healthy', with -기 바랍니다.",
+   "example": "새해에도 건강하시기 바랍니다.",
+   "example_en": "I hope you stay healthy in the new year, too.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사·형용사 어간 + 기(를) 바라다 · 바랍니다/바라요 · 주어는 말하는 사람 · 부탁: -아/어 주시기 바랍니다",
+   "mistakes": [
+    {
+     "wrong": "모두 건강하시기를 바랩니다.",
+     "right": "모두 건강하시기를 바랍니다."
+    },
+    {
+     "wrong": "작년에 합격하기를 바랬어요.",
+     "right": "작년에 합격하기를 바랐어요."
+    },
+    {
+     "wrong": "내일 일찍 오시게 바랍니다.",
+     "right": "내일 일찍 오시기 바랍니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "새해에도 건강하시기 바랍니다.",
+     "en": "I hope you stay healthy in the new year, too."
+    },
+    {
+     "s": "이 자리에서는 조용히 해 주시기 바랍니다.",
+     "en": "Please keep quiet in this place."
+    },
+    {
+     "s": "저는 우리 팀이 이번 대회에서 우승하기를 바라요.",
+     "en": "I hope our team wins this tournament."
+    }
+   ]
+  },
+  {
+   "id": "just-need-myeon-doeda",
+   "level": "B1",
+   "area": "modal",
+   "name": "-(으)면 되다 (all you need to do is)",
+   "can_do_en": "Can say the one thing that is enough to do, such as 'You just need to take this medicine after meals', in a polite sentence.",
+   "example": "이 약만 먹으면 돼요.",
+   "example_en": "You just need to take this medicine.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사·형용사 어간(받침○) + 으면 되다 · 어간(받침× / ㄹ) + 면 되다 · 명사 + (이)면 되다",
+   "mistakes": [
+    {
+     "wrong": "이 약을 하루에 두 번 먹면 돼요.",
+     "right": "이 약을 하루에 두 번 먹으면 돼요."
+    },
+    {
+     "wrong": "방이 작아도 혼자 살으면 돼요.",
+     "right": "방이 작아도 혼자 살면 돼요."
+    },
+    {
+     "wrong": "여기에 이름만 쓰면 되요.",
+     "right": "여기에 이름만 쓰면 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 약만 먹으면 돼요.",
+     "en": "You just need to take this medicine."
+    },
+    {
+     "s": "내일 세 시까지 오시면 됩니다.",
+     "en": "You only need to come by three o'clock tomorrow."
+    },
+    {
+     "s": "모르는 단어는 사전에서 찾으면 돼요.",
+     "en": "For words you do not know, you can just look them up in a dictionary."
+    }
+   ]
+  },
+  {
+   "id": "tends-gi-ilssuida",
+   "level": "C1",
+   "area": "verb",
+   "name": "-기 일쑤이다 (often / tends to, bad habit)",
+   "can_do_en": "Can describe a bad habit or an undesirable thing that happens all too often, such as 'I tend to oversleep', using -기 일쑤이다.",
+   "example": "저는 주말마다 늦잠을 자기 일쑤예요.",
+   "example_en": "I tend to oversleep every weekend.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + 기 일쑤이다 (일쑤예요/일쑤입니다/일쑤였다) · 좋지 않은 반복 · 긍정 습관 ✗",
+   "mistakes": [
+    {
+     "wrong": "저는 매일 운동하기 일쑤예요.",
+     "right": "저는 매일 운동하곤 해요."
+    },
+    {
+     "wrong": "그는 약속을 잊어버렸기 일쑤예요.",
+     "right": "그는 약속을 잊어버리기 일쑤예요."
+    },
+    {
+     "wrong": "어릴 때 길을 잃기 일쑤했어요.",
+     "right": "어릴 때 길을 잃기 일쑤였어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 주말마다 늦잠을 자기 일쑤예요.",
+     "en": "I tend to oversleep every weekend."
+    },
+    {
+     "s": "아버지는 안경을 어디에 두었는지 잊어버리기 일쑤입니다.",
+     "en": "My father often forgets where he put his glasses."
+    },
+    {
+     "s": "대학생 때는 시험 전날 밤을 새우기 일쑤였어요.",
+     "en": "When I was a university student, I would often stay up all night before exams."
+    }
+   ]
   }
  ]
 }

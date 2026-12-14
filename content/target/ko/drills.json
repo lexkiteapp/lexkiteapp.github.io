@@ -17760,6 +17760,746 @@
     "en": "You don't know this famous song? How can a Korean not know it?",
     "why": "모르다 has no final consonant, so the present form is 모른다니요 with -ㄴ다니요."
    }
+  ],
+  "although-eunama": [
+   {
+    "s": "여행 기간은 짧___ 소중한 추억을 많이 만들었습니다.",
+    "a": "으나마",
+    "o": [
+     "으나마",
+     "나마",
+     "으니마",
+     "라나마"
+    ],
+    "en": "The trip was short, but we made many precious memories.",
+    "why": "짧 ends in a consonant, so the ending is 으나마."
+   },
+   {
+    "s": "일정이 힘드___ 끝까지 완주한 선수들에게 박수를 보냅니다.",
+    "a": "나마",
+    "o": [
+     "나마",
+     "으나마",
+     "으니마",
+     "라나마"
+    ],
+    "en": "Though the schedule was hard, I applaud the athletes who ran it to the end.",
+    "why": "힘들다 drops its ㄹ to become 힘드, which then takes 나마 without 으."
+   },
+   {
+    "s": "작은 선물___ 제 마음을 받아 주시면 감사하겠습니다.",
+    "a": "이나마",
+    "o": [
+     "이나마",
+     "으나마",
+     "나마",
+     "으니마"
+    ],
+    "en": "I would be grateful if you accepted my feelings, if only through this small gift.",
+    "why": "선물 is a noun ending in a consonant, so it takes 이나마."
+   },
+   {
+    "s": "바쁘신 중에 잠시___ 의자에 앉아 쉬어 가십시오.",
+    "a": "나마",
+    "o": [
+     "나마",
+     "으나마",
+     "이나마",
+     "으니마"
+    ],
+    "en": "Even though you are busy, please sit down on the chair and rest, if only for a moment.",
+    "why": "잠시 ends in a vowel, so the noun ending is 나마 with no 이."
+   },
+   {
+    "s": "저희가 드릴 수 있는 것은 적___ 기부금 전액을 아이들에게 전하겠습니다.",
+    "a": "으나마",
+    "o": [
+     "으니마",
+     "나마",
+     "라나마",
+     "으나마"
+    ],
+    "en": "What we can give is small, but we will pass the entire donation on to the children.",
+    "why": "적 ends in a consonant, so the adjective stem takes 으나마."
+   },
+   {
+    "s": "졸업식에 가지 못해 죄송합니다. 늦게___ 진심으로 축하드립니다.",
+    "a": "나마",
+    "o": [
+     "나마",
+     "이나마",
+     "으나마",
+     "으니마"
+    ],
+    "en": "I am sorry I could not attend the graduation. Though it is late, I sincerely congratulate you.",
+    "why": "늦게 ends in a vowel, so 나마 attaches directly."
+   }
+  ],
+  "because-gillae": [
+   {
+    "s": "친구가 많이 아파 보이___ 약을 사다 줬어요.",
+    "a": "길래",
+    "o": [
+     "길래",
+     "느라고",
+     "려고",
+     "거든"
+    ],
+    "en": "My friend looked very sick, so I brought him some medicine.",
+    "why": "The speaker acted in response to what he saw, which is exactly what 길래 expresses."
+   },
+   {
+    "s": "아이가 계속 ___ 안아 줬어요.",
+    "a": "울길래",
+    "o": [
+     "울길래",
+     "울으니까",
+     "우느라고",
+     "울려고"
+    ],
+    "en": "The child kept crying, so I held her.",
+    "why": "울다 keeps its ㄹ before 길래, and 느라고 and 려고 need the same subject in both clauses."
+   },
+   {
+    "s": "집에서 맛있는 냄새가 ___ 부엌에 가 봤어요.",
+    "a": "나길래",
+    "o": [
+     "나느라고",
+     "나려고",
+     "나길래",
+     "나거든"
+    ],
+    "en": "A delicious smell was coming from the house, so I went to the kitchen to look.",
+    "why": "The smell is what the speaker noticed, and the past action 가 봤어요 is the reaction, so 길래 fits."
+   },
+   {
+    "s": "뭘 ___ 사람들이 가게 앞에 줄을 서 있어요?",
+    "a": "팔길래",
+    "o": [
+     "팔으길래",
+     "팔거든",
+     "팔기에는",
+     "팔길래"
+    ],
+    "en": "What are they selling that people are lined up in front of the shop?",
+    "why": "뭘 팔길래 asks what is behind an observed situation, and 팔다 drops no ㄹ before 길래."
+   },
+   {
+    "s": "동생이 시험공부를 열심히 ___ 간식을 만들어 줬어요.",
+    "a": "하길래",
+    "o": [
+     "하러",
+     "하느라고",
+     "하길래",
+     "하거든"
+    ],
+    "en": "My younger brother was studying hard for his exam, so I made him a snack.",
+    "why": "The brother's studying was observed and my snack-making was the reaction, so only 하길래 works."
+   },
+   {
+    "s": "오늘 날씨가 너무 ___ 에어컨을 틀었어요.",
+    "a": "덥길래",
+    "o": [
+     "더우길래",
+     "덥느라고",
+     "덥거든",
+     "덥길래"
+    ],
+    "en": "The weather was so hot today, so I turned on the air conditioner.",
+    "why": "덥다 keeps ㅂ before the consonant-initial 길래, so 더우길래 is wrong."
+   }
+  ],
+  "considering-chigo": [
+   {
+    "s": "겨울___ 오늘은 날씨가 꽤 따뜻해요.",
+    "a": "치고는",
+    "o": [
+     "치고는",
+     "답게",
+     "마다",
+     "쯤"
+    ],
+    "en": "For winter, the weather is quite warm today.",
+    "why": "Judging today's warmth against what winter normally is needs 치고는."
+   },
+   {
+    "s": "외국인___ 한국어 발음이 아주 정확해서 놀랐어요.",
+    "a": "치고는",
+    "o": [
+     "치고는",
+     "답게",
+     "쯤",
+     "께서"
+    ],
+    "en": "For a foreigner, his Korean pronunciation was so accurate that I was surprised.",
+    "why": "The accurate pronunciation goes against what is expected of a foreigner, so 치고는."
+   },
+   {
+    "s": "열 살짜리 아이___ 생각이 정말 깊고 어른스러워요.",
+    "a": "치고는",
+    "o": [
+     "답게",
+     "쯤",
+     "치고는",
+     "처럼"
+    ],
+    "en": "For a ten-year-old child, her thinking is really deep and mature.",
+    "why": "Mature thinking is above what is expected of a child, so 치고는 fits."
+   },
+   {
+    "s": "맛집으로 소문난 식당___ 음식이 별로였어요.",
+    "a": "치고는",
+    "o": [
+     "처럼",
+     "쯤",
+     "답게",
+     "치고는"
+    ],
+    "en": "For a restaurant famous as a foodie spot, the food was disappointing.",
+    "why": "The disappointing food contradicts what a famous restaurant should offer, so 치고는."
+   },
+   {
+    "s": "약속을 자주 어기는 사람___ 신뢰받는 사람은 없어요.",
+    "a": "치고",
+    "o": [
+     "답게",
+     "께서",
+     "쯤",
+     "치고"
+    ],
+    "en": "Among people who often break promises, there is no one who is trusted.",
+    "why": "A no-exception statement about everyone in a category takes 치고 before a negative."
+   },
+   {
+    "s": "일찍 일어나는 습관이 없는 사람___ 아침에 운동하는 사람은 없어요.",
+    "a": "치고",
+    "o": [
+     "쯤",
+     "께서",
+     "치고",
+     "답게"
+    ],
+    "en": "Among people without the habit of waking up early, nobody exercises in the morning.",
+    "why": "This states a rule with no exceptions about a whole category, which is 치고."
+   }
+  ],
+  "depends-e-dallyeo-itda": [
+   {
+    "s": "행복은 돈___ 달려 있지 않아요.",
+    "a": "에",
+    "o": [
+     "와",
+     "을",
+     "로",
+     "에"
+    ],
+    "en": "Happiness does not depend on money.",
+    "why": "달려 있다 takes the particle 에 for the thing that decides the outcome."
+   },
+   {
+    "s": "소풍을 갈지는 내일 날씨에 ___.",
+    "a": "달려 있어요",
+    "o": [
+     "달려 있어요",
+     "달리고 있어요",
+     "달라 있어요",
+     "달아 있어요"
+    ],
+    "en": "Whether we go on the picnic depends on tomorrow's weather.",
+    "why": "Dependence is expressed with the state form 달려 있어요, not the action form 달리고 있어요 (running)."
+   },
+   {
+    "s": "지난달 우리 회사의 운명은 그 계약 하나에 ___.",
+    "a": "달려 있었어요",
+    "o": [
+     "달릴 거예요",
+     "달려 있었어요",
+     "달려 보세요",
+     "달리고 있어요"
+    ],
+    "en": "Last month our company's fate depended on that one contract.",
+    "why": "지난달 points to the past, so the past form 달려 있었어요 is needed."
+   },
+   {
+    "s": "합격 여부는 얼마나 열심히 공부하___ 달려 있어요.",
+    "a": "느냐에",
+    "o": [
+     "느냐고",
+     "느라고",
+     "느냐에",
+     "느냐를"
+    ],
+    "en": "Whether you pass depends on how hard you study.",
+    "why": "A verb clause that is the thing depended on ends in -느냐에 before 달려 있어요."
+   },
+   {
+    "s": "그 결정은 전적으로 부장님___ 달려 있습니다.",
+    "a": "께",
+    "o": [
+     "와",
+     "께",
+     "을",
+     "에서"
+    ],
+    "en": "That decision depends entirely on the department head.",
+    "why": "For a respected person, the honorific 께 is used before 달려 있습니다."
+   },
+   {
+    "s": "아이의 미래는 부모의 재산이 아니라 교육에 달려 ___.",
+    "a": "있어요",
+    "o": [
+     "못해요",
+     "아니에요",
+     "없어요",
+     "있어요"
+    ],
+    "en": "A child's future does not depend on the parents' wealth but on education.",
+    "why": "달려 있다 is the set expression for 'depends on', so the blank takes 있어요."
+   }
+  ],
+  "even-the-last-mazeo": [
+   {
+    "s": "형도 누나도 외국으로 떠났는데 막내___ 유학을 갔어요.",
+    "a": "마저",
+    "o": [
+     "마져",
+     "마저",
+     "에게",
+     "마자"
+    ],
+    "en": "My older brother and sister both went abroad, and now even the youngest has gone off to study overseas.",
+    "why": "마저 marks the last one affected after the others; 에서 only marks a place or a starting point."
+   },
+   {
+    "s": "월급을 다 쓰고 마지막 남은 비상금___ 잃어버렸어요.",
+    "a": "마저",
+    "o": [
+     "에게",
+     "마자",
+     "마저",
+     "마제"
+    ],
+    "en": "I spent my whole salary, and I lost even the last of my emergency money.",
+    "why": "마저 marks the last remaining item that is lost; 에게 would need a person receiving something."
+   },
+   {
+    "s": "친구들이 다 나를 오해하는데 너___ 나를 믿지 않니?",
+    "a": "마저",
+    "o": [
+     "마져",
+     "마자",
+     "마제",
+     "마저"
+    ],
+    "en": "All my friends misunderstand me, so don't even you believe me?",
+    "why": "마저 attaches directly to 너 to show that the last person one counted on has also let one down."
+   },
+   {
+    "s": "태풍에 집이 무너지고 이제 작은 창고___ 쓰러졌어요.",
+    "a": "마저",
+    "o": [
+     "마저",
+     "에서",
+     "마져",
+     "마제"
+    ],
+    "en": "The typhoon destroyed the house, and now even the small storage shed has collapsed.",
+    "why": "마저 marks the last thing to fall after the house; 에서 only marks a place or a starting point."
+   },
+   {
+    "s": "남편이 감기에 걸렸는데 이번에는 아이___ 열이 나기 시작했어요.",
+    "a": "마저",
+    "o": [
+     "마자",
+     "마제",
+     "마저",
+     "에서"
+    ],
+    "en": "My husband caught a cold, and now even the child has started running a fever.",
+    "why": "마저 adds one more person to the trouble; 에서 only marks a place or a starting point."
+   },
+   {
+    "s": "가게 문을 닫는 날에는 단골손님___ 오지 않았어요.",
+    "a": "마저",
+    "o": [
+     "마져",
+     "마저",
+     "마자",
+     "마제"
+    ],
+    "en": "On the day the shop closed, even the regular customers didn't come.",
+    "why": "마저 attaches to 단골손님 to show that even the people one most relied on did not come."
+   }
+  ],
+  "extremely-gi-jjagi-eopda": [
+   {
+    "s": "회의 시간에 늦게 와서 변명만 하는 모습이 한심하___ 짝이 없었어요.",
+    "a": "기",
+    "o": [
+     "게",
+     "기",
+     "지",
+     "고"
+    ],
+    "en": "The way he arrived late to the meeting and only made excuses was extremely pathetic.",
+    "why": "The set phrase attaches 기 directly to the adjective stem 한심하."
+   },
+   {
+    "s": "택배가 열흘이나 걸려서 기다리는 내내 답답하기 ___ 없었어요.",
+    "a": "짝이",
+    "o": [
+     "수가",
+     "리가",
+     "짝이",
+     "길이"
+    ],
+    "en": "The parcel took ten days, so the whole wait was extremely frustrating.",
+    "why": "The fixed expression is 짝이 없다, meaning there is no equal to this degree."
+   },
+   {
+    "s": "어제 식당에서 무례하기 ___ 손님을 만나서 기분이 상했어요.",
+    "a": "짝이 없는",
+    "o": [
+     "짝이 없어서",
+     "짝이 없는",
+     "짝이 없고",
+     "짝이 없은"
+    ],
+    "en": "Yesterday at the restaurant I met an extremely rude customer and felt upset.",
+    "why": "Before the noun 손님 the adjective 없다 needs the modifier form 없는."
+   },
+   {
+    "s": "겨울 바다의 바람이 ___ 짝이 없어서 오래 서 있을 수 없었어요.",
+    "a": "차갑기",
+    "o": [
+     "차갑게",
+     "차가워기",
+     "차갑기",
+     "차가운"
+    ],
+    "en": "The winter sea wind was extremely cold, so I could not stand there for long.",
+    "why": "기 attaches to the plain stem 차갑 without changing ㅂ to 워."
+   },
+   {
+    "s": "그 가게 직원은 말투가 ___ 짝이 없어서 다시 가고 싶지 않아요.",
+    "a": "불친절하기",
+    "o": [
+     "불친절하다",
+     "불친절하게",
+     "불친절한기",
+     "불친절하기"
+    ],
+    "en": "The staff there speak so unkindly that I do not want to go back.",
+    "why": "The pattern needs stem 불친절하 plus 기 right before 짝이 없다."
+   },
+   {
+    "s": "아이를 잃은 부모의 사정이 딱하기 짝이 ___ 마을 사람들이 말했어요.",
+    "a": "없다고",
+    "o": [
+     "없자고",
+     "없다고",
+     "없으라고",
+     "없는다고"
+    ],
+    "en": "The villagers said that the circumstances of the parents who lost their child were extremely pitiful.",
+    "why": "A reported statement uses 없다고, since 없다 takes plain 다고 with 말했어요."
+   }
+  ],
+  "guess-eul-georyo": [
+   {
+    "s": "민수 씨는 지금쯤 집에 도착했___, 걱정하지 마세요.",
+    "a": "을걸요",
+    "o": [
+     "을걸요",
+     "을게요",
+     "는걸요",
+     "을수록"
+    ],
+    "en": "Minsu has probably arrived home by now, so do not worry.",
+    "why": "A past guess takes 았/었 plus 을걸요, so 도착했을걸요."
+   },
+   {
+    "s": "민지 씨는 아마 학교 근처에 살___, 한번 물어보세요.",
+    "a": "걸요",
+    "o": [
+     "을걸요",
+     "은걸요",
+     "걸요",
+     "는걸요"
+    ],
+    "en": "Minji probably lives near the school, so try asking her.",
+    "why": "살다 ends in ㄹ, so it takes 걸요 directly with no 을."
+   },
+   {
+    "s": "밖에 눈이 와서 많이 ___, 외투를 입고 가세요.",
+    "a": "추울걸요",
+    "o": [
+     "춥을걸요",
+     "추울걸요",
+     "추웠걸요",
+     "추울게요"
+    ],
+    "en": "It snowed, so it is probably very cold outside, so wear a coat.",
+    "why": "춥다 is ㅂ-irregular, so ㅂ becomes 우 and the form is 추울걸요."
+   },
+   {
+    "s": "얼굴이 많이 닮았으니까 저 사람은 아마 민수 씨 동생___.",
+    "a": "일걸요",
+    "o": [
+     "을걸요",
+     "이걸요",
+     "일게요",
+     "일걸요"
+    ],
+    "en": "The faces look very alike, so that person is probably Minsu's younger sibling.",
+    "why": "After a noun the guess ending is 일걸요, from 이다."
+   },
+   {
+    "s": "그 노래는 오래전에 유명해서 아이들도 많이 ___.",
+    "a": "들었을걸요",
+    "o": [
+     "듣었을걸요",
+     "들었을걸요",
+     "들었을게요",
+     "들어을걸요"
+    ],
+    "en": "That song became famous long ago, so even children have probably heard it a lot.",
+    "why": "듣다 is ㄷ-irregular, so ㄷ becomes ㄹ before a vowel: 들었을걸요."
+   },
+   {
+    "s": "퇴근 시간 전이라서 그 사람은 아직 사무실에 ___.",
+    "a": "있을걸요",
+    "o": [
+     "있을게요",
+     "있으걸요",
+     "있을걸요",
+     "있었걸요"
+    ],
+    "en": "It is before closing time, so he is probably still at the office.",
+    "why": "있다 ends in a consonant, so the guess ending is 있을걸요."
+   }
+  ],
+  "hope-gi-barada": [
+   {
+    "s": "내일 아침 회의에는 십 분 일찍 오시___.",
+    "a": "기 바랍니다",
+    "o": [
+     "고 바랍니다",
+     "기 바랍니다",
+     "게 바랍니다",
+     "는 바랍니다"
+    ],
+    "en": "Please arrive ten minutes early for tomorrow morning's meeting.",
+    "why": "A formal request attaches 기 to the verb stem before 바랍니다."
+   },
+   {
+    "s": "저는 동생이 이번 시험에 꼭 합격하___ 바라요.",
+    "a": "기를",
+    "o": [
+     "려고",
+     "러",
+     "면서",
+     "기를"
+    ],
+    "en": "I really hope my younger brother passes this exam.",
+    "why": "A wish is expressed as stem + 기를 followed by 바라요."
+   },
+   {
+    "s": "다음 달에 다시 뵙기를 진심으로 ___.",
+    "a": "바랍니다",
+    "o": [
+     "바랍니다",
+     "바랩니다",
+     "바랬습니다",
+     "바랍니까"
+    ],
+    "en": "I sincerely hope to see you again next month.",
+    "why": "바라다 becomes 바랍니다 in the formal polite statement, not 바랩니다."
+   },
+   {
+    "s": "사장님은 직원들이 건강하게 일하___ 바란다고 말씀하셨어요.",
+    "a": "기를",
+    "o": [
+     "는",
+     "게",
+     "기를",
+     "면"
+    ],
+    "en": "The president said he hopes the employees work in good health.",
+    "why": "The reported wish needs the noun form 기를 before 바란다고."
+   },
+   {
+    "s": "작년 겨울에 저는 눈이 많이 오기를 간절히 ___.",
+    "a": "바랐어요",
+    "o": [
+     "바랬어요",
+     "바랐어요",
+     "바라었어요",
+     "바랄었어요"
+    ],
+    "en": "Last winter I wished hard for a lot of snow.",
+    "why": "The past of 바라다 is 바랐어요; 바랬어요 is a common misspelling."
+   },
+   {
+    "s": "학생 여러분의 많은 관심과 참여___ 바랍니다.",
+    "a": "를",
+    "o": [
+     "가",
+     "에",
+     "로",
+     "를"
+    ],
+    "en": "We hope for the students' great interest and participation.",
+    "why": "바라다 takes its object with 를, and 참여 ends in a vowel."
+   }
+  ],
+  "just-need-myeon-doeda": [
+   {
+    "s": "두통약은 식사 후에 한 알만 ___ 돼요.",
+    "a": "먹으면",
+    "o": [
+     "먹면",
+     "먹으면",
+     "먹어면",
+     "먹은면"
+    ],
+    "en": "For this headache medicine, you only need to take one pill after a meal.",
+    "why": "먹 ends in a consonant, so it takes 으면 before 되다."
+   },
+   {
+    "s": "신청서 맨 아래에 서명만 하면 ___.",
+    "a": "돼요",
+    "o": [
+     "되요",
+     "데요",
+     "돼요",
+     "됐요"
+    ],
+    "en": "Just sign at the bottom of the application form and that is enough.",
+    "why": "The spoken form of 되어요 is 돼요; 되요 is a common misspelling."
+   },
+   {
+    "s": "방이 좁아도 혼자 ___ 되니까 괜찮아요.",
+    "a": "살면",
+    "o": [
+     "살으면",
+     "사으면",
+     "산면",
+     "살면"
+    ],
+    "en": "Even if the room is small, it is fine because I only need to live there alone.",
+    "why": "살다 ends in ㄹ, so it takes 면 without 으."
+   },
+   {
+    "s": "국이 ___ 소금을 조금 넣으면 돼요.",
+    "a": "싱거우면",
+    "o": [
+     "싱거우면",
+     "싱겁으면",
+     "싱겁면",
+     "싱거워면"
+    ],
+    "en": "If the soup is bland, you just need to add a little salt.",
+    "why": "싱겁다 is a ㅂ-irregular adjective, so ㅂ becomes 우 before 면."
+   },
+   {
+    "s": "모임 장소는 학교 앞___ 돼요.",
+    "a": "이면",
+    "o": [
+     "이고",
+     "이면",
+     "면",
+     "이며"
+    ],
+    "en": "The meeting place can be anywhere as long as it is in front of the school.",
+    "why": "앞 is a noun ending in a consonant, so 이면 is added before 돼요."
+   },
+   {
+    "s": "길을 잘 모르면 지나가는 사람에게 ___ 돼요.",
+    "a": "물으면",
+    "o": [
+     "묻으면",
+     "묻면",
+     "물으면",
+     "물어면"
+    ],
+    "en": "If you do not know the way, you can just ask a passerby.",
+    "why": "묻다 meaning 'to ask' is ㄷ-irregular, so ㄷ becomes ㄹ before 으면."
+   }
+  ],
+  "tends-gi-ilssuida": [
+   {
+    "s": "저는 알람을 끄고 다시 자___ 일쑤예요.",
+    "a": "기",
+    "o": [
+     "는",
+     "기",
+     "게",
+     "지"
+    ],
+    "en": "I tend to turn off the alarm and go back to sleep.",
+    "why": "일쑤 needs the noun form 자기; 자는, 자게 and 자지 cannot precede it."
+   },
+   {
+    "s": "제 동생은 휴대폰을 어디에 뒀는지 잊어버리___ 일쑤예요.",
+    "a": "기",
+    "o": [
+     "고",
+     "도록",
+     "기",
+     "려고"
+    ],
+    "en": "My younger brother often forgets where he left his phone.",
+    "why": "The habit pattern attaches 기 directly to the verb stem 잊어버리."
+   },
+   {
+    "s": "대학생 때 저는 시험 전날 밤을 새우기 ___.",
+    "a": "일쑤였어요",
+    "o": [
+     "일쑤했어요",
+     "일쑤됐어요",
+     "일쑤했었어요",
+     "일쑤였어요"
+    ],
+    "en": "When I was a university student, I often stayed up all night before exams.",
+    "why": "일쑤 is a noun, so the past is 일쑤였어요, not a 하다 or 되다 verb."
+   },
+   {
+    "s": "요즘 김 대리는 마감 날짜를 어기기 ___. 그래서 팀장님이 걱정하십니다.",
+    "a": "일쑤입니다",
+    "o": [
+     "일쑤입니다",
+     "일쑤합니다",
+     "일쑤습니다",
+     "일쑤입니까"
+    ],
+    "en": "These days Assistant Manager Kim often misses deadlines, so the team leader is worried.",
+    "why": "In a formal statement the noun 일쑤 takes the copula: 일쑤입니다."
+   },
+   {
+    "s": "수업 시간에 선생님 말씀을 안 듣고 딴생각을 하___ 일쑤예요.",
+    "a": "기",
+    "o": [
+     "았기",
+     "기",
+     "겠기",
+     "았었기"
+    ],
+    "en": "In class I often daydream instead of listening to the teacher.",
+    "why": "No tense ending can come before 기 here; the stem 하 takes 기 directly."
+   },
+   {
+    "s": "바쁠 때는 아침 식사를 거르___ 일쑤예요.",
+    "a": "기",
+    "o": [
+     "는데",
+     "면서",
+     "러",
+     "기"
+    ],
+    "en": "When I am busy, I often skip breakfast.",
+    "why": "일쑤 requires the nominal ending 기, not a connective like 는데, 면서 or 러."
+   }
   ]
  }
 }

@@ -1,13 +1,13 @@
 {
  "tl": "ko",
- "points": 240,
- "migrated": 240,
- "passing": 240,
+ "points": 250,
+ "migrated": 250,
+ "passing": 250,
  "notMigrated": 0,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 240,
+  "ofMigrated": 250,
   "typesAvailable": [
    "cloze"
   ]
@@ -252,7 +252,17 @@
   "likely-gi-sipsangida",
   "plan-eul-yejeongida",
   "rather-boda-neun",
-  "surprise-dani"
+  "surprise-dani",
+  "although-eunama",
+  "because-gillae",
+  "considering-chigo",
+  "depends-e-dallyeo-itda",
+  "even-the-last-mazeo",
+  "extremely-gi-jjagi-eopda",
+  "guess-eul-georyo",
+  "hope-gi-barada",
+  "just-need-myeon-doeda",
+  "tends-gi-ilssuida"
  ],
  "errors": 0
 }

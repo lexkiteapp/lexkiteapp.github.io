@@ -5057,5 +5057,251 @@
    "모릅다니요": "모릅다니요 trộn phong cách trang trọng 습니다 vào mẫu; hãy dùng 모른다니요.",
    "모르는다니요": "모르는다니요 thêm 는 vào gốc không có patchim; cần ㄴ, nên 모른다니요."
   }
+ },
+ "although-eunama": {
+  "t": "-(으)나마 – dù hạn chế, ít nhất cũng",
+  "x": "Vĩ tố trang trọng thừa nhận một giới hạn nhưng vẫn đưa ra hoặc làm điều gì đó. Dùng 으나마 sau gốc từ kết thúc bằng phụ âm, và 나마 sau nguyên âm hoặc gốc ㄹ (ㄹ rụng): 짧다 → 짧으나마, 힘들다 → 힘드나마. Sau danh từ dùng 이나마 hoặc 나마: 선물이나마, 잠시나마. \"부족하나마 최선을 다했습니다.\" (Dù còn thiếu sót, tôi đã cố hết sức.) \"늦게나마 인사드립니다.\" (Dù muộn, tôi xin gửi lời chào.) Hợp với diễn văn và văn viết, tránh dùng khi nói chuyện thân mật. Thường đi sau 비록 'dù'.",
+  "mw": [
+   "짧 kết thúc bằng phụ âm nên cần 으나마; 나마 một mình chỉ đứng sau nguyên âm.",
+   "힘들다 mất ㄹ trước 나마, thành 힘드나마 chứ không phải 힘들으나마.",
+   "선물 kết thúc bằng phụ âm nên dạng danh từ là 이나마, không phải 나마."
+  ],
+  "ow": {
+   "나마": "나마 chỉ gắn vào gốc từ nguyên âm hoặc ㄹ và danh từ kết thúc bằng nguyên âm; sau phụ âm cần 으 hoặc 이.",
+   "으나마": "으나마 chỉ gắn vào gốc từ kết thúc bằng phụ âm; sau nguyên âm hoặc ㄹ đã rụng thì thành 나마.",
+   "이나마": "이나마 dành cho danh từ kết thúc bằng phụ âm; sau từ kết thúc bằng nguyên âm chỉ là 나마.",
+   "으니마": "으니마 không phải vĩ tố có thật; dạng nhượng bộ là -(으)나마 với 나, không phải 니.",
+   "라나마": "라나마 không phải vĩ tố có thật; dạng nhượng bộ là -(으)나마 gắn trực tiếp vào gốc từ."
+  }
+ },
+ "because-gillae": {
+  "t": "-길래 – vì thấy rằng (phản ứng)",
+  "x": "Gắn 길래 trực tiếp vào gốc động từ hoặc tính từ, bất kể âm cuối: \"울길래\" (vì cô ấy đang khóc), \"덥길래\" (vì trời nóng). Vế đầu là điều người nói nhận thấy, vế sau thường là hành động quá khứ của chính người nói: \"비가 오길래 우산을 샀어요.\" (Trời mưa nên tôi đã mua ô.) Dùng trong văn nói, thân mật; vế sau không thể là câu mệnh lệnh hay đề nghị. Trong câu hỏi, nó hỏi lý do đằng sau điều đang thấy: \"뭘 샀길래 기뻐해요?\" (Bạn mua gì mà vui thế?)",
+  "mw": [
+   "Vế sau -길래 phải là hành động quá khứ của người nói; câu mệnh lệnh như 사세요 là sai, phải dùng 샀어요.",
+   "길래 gắn thẳng vào gốc từ nên 덥다 thành 덥길래; ㅂ không đổi thành 우 ở đây.",
+   "-길래 phản ứng trước điều quan sát được, không phải cảm giác của chính mình; với trạng thái của mình dùng -아서/어서, như 졸려서."
+  ],
+  "ow": {
+   "느라고": "느라고 cần cùng chủ ngữ ở hai vế và nghĩa là 'vì bận làm'; không hợp ở đây.",
+   "려고": "려고 diễn tả ý định của cùng một chủ ngữ, không phải lý do dựa trên điều quan sát được.",
+   "거든": "거든 nghĩa là 'nếu hoặc khi' chỉ điều kiện, không thể đi với hành động quá khứ để làm lý do.",
+   "울으니까": "울으니까 là dạng sai; gốc ㄹ như 울다 mất ㄹ trước 니까, và ở đây cần 길래.",
+   "울려고": "울려고 nghĩa là 'để khóc', vô nghĩa khi dỗ một đứa trẻ, nên sai.",
+   "우느라고": "우느라고 cần cùng chủ ngữ ở hai vế; ở đây đứa trẻ khóc còn tôi ôm nó.",
+   "나느라고": "나느라고 cần cùng một chủ ngữ làm cả hai việc, nhưng mùi và tôi là hai chủ thể khác nhau.",
+   "나려고": "나려고 nghĩa là 'định bay ra', là một ý định, không phải phản ứng trước điều nhận thấy.",
+   "나거든": "나거든 là điều kiện 'nếu hoặc khi bay ra', không thể đi với hành động quá khứ 가 봤어요.",
+   "팔으길래": "팔으길래 là dạng sai; 팔다 kết thúc bằng ㄹ và gắn 길래 trực tiếp thành 팔길래.",
+   "팔거든": "팔거든 là điều kiện nghĩa 'nếu họ bán', không phải lý do khiến mọi người xếp hàng.",
+   "팔기에는": "팔기에는 nghĩa là 'để bán', một cấu trúc khác, không thể dùng để hỏi vì sao người ta xếp hàng.",
+   "하러": "하러 nghĩa là 'để', chỉ dùng với động từ đi hoặc đến, và không thể nêu lý do.",
+   "하느라고": "하느라고 đòi hỏi cùng chủ ngữ; em tôi học còn tôi làm đồ ăn nhẹ, nên không đúng.",
+   "하거든": "하거든 là điều kiện 'nếu anh ấy làm', không thể đi với hành động quá khứ 만들어 줬어요.",
+   "더우길래": "더우길래 sai; ㅂ chỉ đổi thành 우 trước nguyên âm, còn 길래 bắt đầu bằng phụ âm.",
+   "덥느라고": "덥느라고 sai vì 느라고 chỉ đi sau động từ hành động, không đi sau tính từ như 덥다.",
+   "덥거든": "덥거든 là điều kiện 'nếu trời nóng', không thể đi với 틀었어요 ở quá khứ để làm lý do."
+  }
+ },
+ "considering-chigo": {
+  "t": "치고(는) – so với một …, xét về một …",
+  "x": "Gắn 치고 trực tiếp vào danh từ, không có 이: 외국인 → 외국인치고, 겨울 → 겨울치고. Với 치고는, bạn đánh giá sự việc theo chuẩn thông thường của nhóm nó thuộc về và kết quả trái với kỳ vọng: \"겨울치고는 따뜻해요.\" (Trời ấm so với mùa đông.) Với 치고 cộng với phủ định, bạn nêu một quy tắc không có ngoại lệ: \"게으른 사람치고 성공한 사람은 없어요.\" (Trong những người lười, không ai thành công.) Chỉ đi sau danh từ, nên động từ cần một danh từ như 사람: \"많이 먹는 사람치고는 날씬해요.\" (Cô ấy thon thả so với người ăn nhiều.)",
+  "mw": [
+   "Danh từ nhận 치고 trực tiếp; 겨울이치고는 là sai, hãy nói 겨울치고는.",
+   "치고 không thể đi sau dạng động từ; thêm một danh từ, như 많이 먹는 사람치고는.",
+   "Câu sau 치고는 phải đưa ra nhận định về cùng một chủ thể, không phải lời tường thuật."
+  ],
+  "ow": {
+   "답게": "답게 nghĩa là 'xứng với, đúng với bản chất của', nên không thể đánh dấu kết quả trái kỳ vọng.",
+   "마다": "마다 nghĩa là 'mỗi, từng' và không so sánh sự việc với chuẩn của nhóm.",
+   "쯤": "쯤 nghĩa là 'khoảng, xấp xỉ' và gắn vào số hoặc thời gian, không gắn vào danh từ chỉ nhóm như thế này.",
+   "께서": "께서 là tiểu từ chủ ngữ kính ngữ dành cho người đáng kính, không phải cách đánh giá một nhóm.",
+   "처럼": "처럼 nghĩa là 'như, giống' và so sánh với một hình mẫu, nên không thể diễn tả kết quả trái kỳ vọng."
+  }
+ },
+ "depends-e-dallyeo-itda": {
+  "t": "-에 달려 있다 – phụ thuộc vào",
+  "x": "Đặt 에 sau danh từ rồi thêm 달려 있다 để nói kết quả phụ thuộc vào nó: \"성공은 노력에 달려 있어요.\" (Thành công phụ thuộc vào nỗ lực.) Với một hành động, dùng 는 것에 hoặc -느냐에: \"합격은 얼마나 공부하느냐에 달려 있어요.\" (Đỗ hay không phụ thuộc vào bạn học bao nhiêu.) Ở quá khứ là 달렸다 hoặc 달려 있었다: \"결과는 선택에 달렸어요.\" (Kết quả phụ thuộc vào lựa chọn.) Dùng 께 cho người đáng kính, như \"부장님께 달려 있습니다.\" (Việc này tùy vào trưởng phòng.) Đừng nhầm với 달리고 있다, nghĩa là 'đang chạy'.",
+  "mw": [
+   "Điều được phụ thuộc vào nhận 에, không phải tiểu từ tân ngữ 을.",
+   "Sự phụ thuộc là một trạng thái nên dùng 달려 있다; 달리고 있다 nghĩa là 'đang chạy'.",
+   "Mệnh đề động từ trước 달려 있다 cần -느냐에 hoặc -는 것에, không phải dạng nguyên mẫu 하다에."
+  ],
+  "ow": {
+   "느냐고": "느냐고 tường thuật một câu hỏi ('hỏi liệu') và không thể đứng trước 에 달려 있어요.",
+   "느냐를": "느냐를 dùng tiểu từ tân ngữ, nhưng 달려 있다 cần 에 sau mệnh đề (느냐에).",
+   "느라고": "느라고 nêu lý do của một hành động đang bận rộn và không thể chỉ ra điều kết quả phụ thuộc vào.",
+   "달라 있어요": "달라 đến từ 다르다 (khác) và không kết hợp với 있어요 để có nghĩa 'phụ thuộc'.",
+   "달려 보세요": "달려 보세요 là lời gợi ý thử chạy và không diễn tả sự phụ thuộc trong quá khứ.",
+   "달리고 있어요": "달리고 있어요 nghĩa là 'đang chạy'; 'phụ thuộc vào' là dạng trạng thái 달려 있어요.",
+   "달릴 거예요": "달릴 거예요 là thì tương lai, nhưng 지난달 (tháng trước) cần dạng quá khứ 달려 있었어요.",
+   "달아 있어요": "달아 không phải dạng gốc từ đúng; động từ là 달리다, thành 달려 있어요.",
+   "로": "로 chỉ phương tiện hoặc hướng, không chỉ điều được phụ thuộc vào; 달려 있다 nhận 에.",
+   "못해요": "못해요 nghĩa là 'không thể làm' và không phải phủ định của động từ kết thúc bằng -지.",
+   "아니에요": "아니에요 phủ định danh từ, không phải động từ dạng -지, nên không hợp sau 달려 있지.",
+   "없어요": "없어요 nghĩa là 'không có' và không thể phủ định động từ sau -지; cần 않아요.",
+   "에서": "에서 chỉ nơi chốn hoặc điểm xuất phát và không thể chỉ người quyết định; người đáng kính nhận 께.",
+   "와": "와 nghĩa là 'và' hoặc 'với' và không thể chỉ điều kết quả phụ thuộc vào; cần 에.",
+   "을": "을 là tiểu từ tân ngữ và không hợp với 달려 있다; điều được phụ thuộc vào nhận 에 hoặc 께."
+  }
+ },
+ "even-the-last-mazeo": {
+  "t": "마저 – ngay cả (người hay vật cuối cùng)",
+  "x": "Gắn 마저 trực tiếp vào danh từ, có hay không có phụ âm cuối: 막내 → 막내마저, 돈 → 돈마저. Nó chỉ người hay vật cuối cùng còn lại, sau khi những cái khác đã bị ảnh hưởng, và thường mang ý tiếc nuối. \"막내마저 유학을 갔어요.\" (Ngay cả út cũng đã đi du học.) \"마지막 남은 돈마저 잃었어요.\" (Tôi mất cả số tiền cuối cùng còn lại.) \"너마저 나를 떠나니?\" (Ngay cả cậu cũng bỏ tôi sao?) Chủ yếu dùng cho tin buồn hoặc xấu. Dùng 도 cho 'cũng' trung tính, 까지 cho 'đến cả', và 조차 với vĩ tố phủ định.",
+  "mw": [
+   "Chính tả đúng là 마저, không phải 마져; âm tiết cuối là 저.",
+   "마저 hợp với vật cuối cùng còn lại; 조차 cần vĩ tố phủ định và không hợp với 잃어버렸어요 khẳng định ở quá khứ.",
+   "마저 thể hiện sự tiếc nuối, nên không thể theo sau bằng lời nhận xét vui vẻ như 좋겠다."
+  ],
+  "ow": {
+   "마자": "마자 không phải tiểu từ này; tiểu từ có nghĩa 'ngay cả cái cuối cùng' là 마저.",
+   "마제": "마제 không phải tiểu từ tiếng Hàn; dạng đúng là 마저.",
+   "마져": "마져 là lỗi chính tả phổ biến; tiểu từ được viết là 마저.",
+   "에게": "에게 chỉ người nhận một thứ gì đó, nên không thể thay 마저 trước động từ ở đây.",
+   "에서": "에서 chỉ nơi chốn hoặc điểm xuất phát; nó không thể mang nghĩa 'ngay cả cái cuối cùng' sau một danh từ như thế này."
+  }
+ },
+ "extremely-gi-jjagi-eopda": {
+  "t": "-기 짝이 없다 – cực kỳ (đến mức không gì sánh bằng)",
+  "x": "Thêm 기 짝이 없다 vào gốc tính từ hoặc tính từ 하다 để nói điều gì đó cực kỳ như vậy, thường là tiêu cực hoặc đầy cảm xúc: 한심하다 → 한심하기 짝이 없어요. Gốc từ không đổi, nên tính từ ㅂ giữ nguyên: 춥기 짝이 없어요, không phải 추워기. Mang tính trang trọng và hơi văn chương, và không gắn vào động từ thông thường. \"무례하기 짝이 없어요.\" (Anh ta cực kỳ vô lễ.) \"불편하기 짝이 없었어요.\" (Cực kỳ bất tiện.) \"딱하기 짝이 없는 사정\" (một hoàn cảnh đáng thương vô cùng). Thì chỉ đặt trên 없다, và trước danh từ dùng 없는.",
+  "mw": [
+   "기 gắn thẳng vào gốc từ, nên 지루하다 thành 지루하기, không bao giờ là 지루해기.",
+   "Tính từ ㅂ giữ nguyên gốc ở đây: 춥기 짝이 없어요, không phải 추워기, vì 기 bắt đầu bằng phụ âm.",
+   "Mẫu này chỉ dành cho tính từ; với động từ, hãy thêm một tính từ như 뻔뻔하기."
+  ],
+  "ow": {
+   "게": "게 biến tính từ thành trạng từ, nhưng cụm cố định này cần 기 ngay trước 짝이 없다.",
+   "지": "지 dùng trong phủ định như 하지 않다, và không thể thay 기 trước cụm cố định 짝이 없다.",
+   "고": "고 nối hai mệnh đề; nó không thể thay cho danh từ hóa 기 trong 하기 짝이 없다.",
+   "수가": "수가 없다 nghĩa là 'không có cách nào để', không hợp sau tính từ cộng 기.",
+   "리가": "리가 없다 nghĩa là 'không có lý do gì', nên không thể diễn tả ý cực độ.",
+   "길이": "길이 nghĩa là 'chiều dài' hoặc 'con đường', và 길이 없다 không phải cụm cố định chỉ mức độ cực độ.",
+   "짝이 없어서": "Trước danh từ 손님 cần dạng định ngữ, nên không dùng được 없어서.",
+   "짝이 없고": "고 nối mệnh đề và không thể bổ nghĩa trực tiếp cho danh từ 손님; dùng 없는.",
+   "짝이 없은": "없다 là từ giống tính từ có dạng định ngữ hiện tại là 없는, không phải 없은.",
+   "차갑게": "차갑게 là dạng trạng từ và không thể nhận 짝이 없다; cụm này cần 기.",
+   "차가워기": "ㅂ không đổi thành 워 trước 기; dạng đúng là 차갑기.",
+   "차가운": "차가운 là dạng định ngữ và không thể đứng trước 짝이 없어서 trong cụm này.",
+   "불친절하다": "Dạng nguyên mẫu 불친절하다 không thể đặt trước 짝이 없다; dùng 불친절하기.",
+   "불친절하게": "불친절하게 là trạng từ, nhưng mẫu này đòi hỏi dạng danh từ hóa với 기.",
+   "불친절한기": "한 là vĩ tố định ngữ, không thể kết hợp với 기 trong mẫu này.",
+   "없자고": "자고 tường thuật một lời đề nghị, nhưng ở đây tường thuật một lời khẳng định, nên cần 없다고.",
+   "없으라고": "으라고 tường thuật một mệnh lệnh, không hợp với một lời miêu tả có 없다.",
+   "없는다고": "는다고 gắn vào động từ, còn tính từ 없다 nhận 다고 thông thường."
+  }
+ },
+ "guess-eul-georyo": {
+  "t": "-(으)ㄹ걸(요) – tôi đoán / chắc là",
+  "x": "Dùng -(으)ㄹ걸(요) để phỏng đoán nhẹ nhàng khi bạn chưa chắc. Sau phụ âm thêm 을걸요, sau nguyên âm hoặc ㄹ thêm ㄹ걸요: 먹다 → 먹을걸요, 살다 → 살걸요. Động từ bất quy tắc đổi trước: 춥다 → 추울걸요. Ở quá khứ, thêm 았/었: \"지금쯤 도착했을걸요.\" (Giờ này chắc anh ấy đã đến rồi.) \"그 영화는 재미없을걸요.\" (Tôi đoán phim đó không hay.) Với danh từ dùng 일걸요: \"저분이 형일걸요.\" (Người kia chắc là anh trai.) Đây là văn nói thân mật, không dùng trong văn viết trang trọng.",
+  "mw": [
+   "춥다 là bất quy tắc ㅂ nên viết 추울걸요; 춥을걸요 là sai.",
+   "-(으)ㄹ걸요 là toàn bộ vĩ tố của một phỏng đoán; đừng thêm 그랬어요, vốn thuộc mẫu câu tiếc nuối.",
+   "Gốc từ kết thúc bằng ㄹ chỉ nhận ㄹ걸요, nên 살다 thành 살걸요, không phải 살을걸요."
+  ],
+  "ow": {
+   "을게요": "을게요 là lời hứa của người nói; nó không thể diễn tả phỏng đoán về người khác.",
+   "는걸요": "는걸요 gắn vào gốc từ hiện tại và không thể đi sau dạng quá khứ hoặc gốc từ kết thúc bằng ㄹ.",
+   "을수록": "을수록 nghĩa là 'càng ... càng' và không kết thúc câu bằng một phỏng đoán.",
+   "을걸요": "을걸요 đi sau gốc từ kết thúc bằng phụ âm; nó không gắn vào gốc ㄹ hay danh từ.",
+   "은걸요": "은걸요 không gắn vào gốc ㄹ 살다; gốc ㄹ nhận ㄹ걸요 trực tiếp.",
+   "춥을걸요": "춥다 là bất quy tắc ㅂ, nên ㅂ phải đổi thành 우 trước vĩ tố: 추울걸요.",
+   "추웠걸요": "추웠걸요 chèn dấu quá khứ sai chỗ; dạng phỏng đoán là 추울걸요.",
+   "추울게요": "추울게요 là dạng lời hứa và không thể dùng với tính từ 춥다 để phỏng đoán.",
+   "이걸요": "이걸요 không phải vĩ tố phỏng đoán; sau danh từ dạng phỏng đoán là 일걸요.",
+   "일게요": "일게요 là dạng lời hứa và không diễn tả phỏng đoán về một người.",
+   "듣었을걸요": "듣다 là bất quy tắc ㄷ, nên ㄷ đổi thành ㄹ trước nguyên âm: 들었을걸요.",
+   "들었을게요": "들었을게요 không phải lời hứa hay phỏng đoán hợp lệ; vĩ tố phỏng đoán quá khứ là 들었을걸요.",
+   "들어을걸요": "들어을걸요 giữ sai âm nối 어; phỏng đoán quá khứ là 들었을걸요.",
+   "있을게요": "있을게요 là lời hứa của người nói; phỏng đoán về người khác cần 있을걸요.",
+   "있으걸요": "있으걸요 làm rụng ㄹ; gốc từ có phụ âm cuối cần vĩ tố đầy đủ 을걸요.",
+   "있었걸요": "있었걸요 không phải vĩ tố hợp lệ; phỏng đoán ở hiện tại là 있을걸요."
+  }
+ },
+ "hope-gi-barada": {
+  "t": "-기 바라다 – tôi mong / xin hãy",
+  "x": "Thêm 기 vào gốc động từ hoặc tính từ, rồi 바랍니다 (trang trọng) hoặc 바라요: 건강하다 → 건강하시기 바랍니다. Nó nêu mong muốn của người nói và phổ biến trong thông báo và thư từ. \"합격하기를 바라요.\" (Tôi mong bạn đỗ.) \"조용히 해 주시기 바랍니다.\" (Xin giữ yên lặng.) Thêm 를 sau 기 là tùy chọn. Quá khứ là 바랐어요, không phải 바랬어요, và dạng trang trọng là 바랍니다, không phải 바랩니다. Dùng cho điều người nói mong muốn, không phải mệnh lệnh thuần túy; 아/어 주시기 바랍니다 là lời đề nghị lịch sự.",
+  "mw": [
+   "Vĩ tố trang trọng là 바랍니다; 바랩니다 là dạng sai của động từ 바라다.",
+   "Quá khứ của 바라다 là 바랐어요 hoặc 바랐습니다; 바랬어요 là lỗi chính tả phổ biến.",
+   "Trước 바랍니다 động từ cần 기 (오시기), không phải 게, nên lời đề nghị viết là 오시기 바랍니다."
+  ],
+  "ow": {
+   "고 바랍니다": "Động từ nối bằng 고 không thể dẫn đến 바랍니다; điều mong muốn cần dạng danh từ với 기.",
+   "게 바랍니다": "게 tạo mệnh đề trạng ngữ 'để mà'; nó không tạo dạng mong muốn của 바라다.",
+   "는 바랍니다": "는 là định ngữ hiện tại cho danh từ theo sau; nó không thể đứng trước 바랍니다.",
+   "려고": "려고 nghĩa là 'định làm' và không thể là tân ngữ của 바라다; dùng 기를.",
+   "러": "러 nghĩa là 'để' với động từ chuyển động; nó không thể diễn tả mong muốn với 바라요.",
+   "면서": "면서 nghĩa là 'vừa làm'; mong muốn cần 기를 trước 바라요.",
+   "바랩니다": "바랩니다 không phải dạng thật; vĩ tố lịch sự trang trọng của 바라다 là 바랍니다.",
+   "바랬습니다": "Gốc quá khứ của 바라다 là 바랐, nên dạng đúng là 바랐습니다, không phải 바랬습니다.",
+   "바랍니까": "바랍니까 là vĩ tố nghi vấn, nhưng câu này nêu mong muốn, nên cần 바랍니다.",
+   "는": "는 là định ngữ cho danh từ theo sau; nó không thể nối 일하 với 바란다고 như một mong muốn.",
+   "게": "게 là vĩ tố trạng ngữ 'để mà'; động từ 바라다 ở đây cần dạng danh từ 기를.",
+   "면": "면 nghĩa là 'nếu'; nó tạo điều kiện và không thể diễn tả điều người nói mong muốn.",
+   "바랬어요": "Quá khứ của 바라다 là 바랐어요; 바랬어요 là lỗi chính tả lan rộng.",
+   "바라었어요": "바라었어요 sai; gốc 바라 hợp với 았 thành 바랐어요.",
+   "바랄었어요": "바랄었어요 không phải dạng quá khứ hợp lệ; quá khứ là 바랐어요.",
+   "가": "가 đánh dấu chủ ngữ, nhưng ở đây 참여 là điều được mong muốn, tức tân ngữ của 바랍니다.",
+   "에": "에 đánh dấu nơi chốn hoặc thời gian, không phải tân ngữ của điều mong muốn.",
+   "로": "로 đánh dấu phương tiện hoặc hướng và không thể đánh dấu tân ngữ của 바랍니다."
+  }
+ },
+ "just-need-myeon-doeda": {
+  "t": "-(으)면 되다 – chỉ cần / đủ để",
+  "x": "Gắn 으면 vào gốc từ kết thúc bằng phụ âm và 면 vào gốc từ kết thúc bằng nguyên âm hoặc ㄹ, rồi thêm 되다. Nó nói rằng một hành động hay một thứ là đủ. \"이 약만 먹으면 돼요.\" (Bạn chỉ cần uống thuốc này.) \"혼자 살면 돼요.\" (Bạn chỉ cần sống một mình.) Danh từ nhận (이)면: \"세 시면 돼요.\" (Ba giờ là được.) Động từ bất quy tắc đổi trước: 춥다 → 추우면, 묻다 → 물으면. Đừng nhầm với -아/어야 되다 'phải'; 되다 thường được viết là 돼요 trong văn nói.",
+  "mw": [
+   "먹 kết thúc bằng phụ âm nên cần 으면 trước 되다; 먹면 là sai.",
+   "살다 bỏ 으 sau ㄹ, nên dạng đúng là 살면, không bao giờ là 살으면.",
+   "Dạng lịch sự của 되다 ở đây là 돼요; 되요 là lỗi chính tả."
+  ],
+  "ow": {
+   "먹면": "먹면 sai vì gốc từ kết thúc bằng phụ âm cần 으 trước 면, thành 먹으면.",
+   "먹어면": "먹어면 không phải dạng đúng; vĩ tố điều kiện là 으면 và gắn trực tiếp vào gốc từ.",
+   "먹은면": "먹은면 trộn định ngữ quá khứ 은 với 면; dạng điều kiện đơn giản là 먹으면.",
+   "되요": "되요 là lỗi chính tả phổ biến; dạng rút gọn của 되어요 được viết là 돼요.",
+   "데요": "데요 là một vĩ tố khác và không hoàn thành mẫu 면 되다.",
+   "됐요": "됐요 không phải dạng hợp lệ; quá khứ là 됐어요 và lịch sự hiện tại là 돼요.",
+   "살으면": "살다 là gốc ㄹ nên không bao giờ nhận 으; dạng đúng là 살면.",
+   "사으면": "사으면 sẽ đến từ gốc 사, không phải từ 살다; 'sống' là 살면.",
+   "산면": "산면 trộn định ngữ 산 với 면; vĩ tố điều kiện là 살면.",
+   "싱겁으면": "싱겁다 là bất quy tắc ㅂ, nên ㅂ đổi thành 우 và dạng đúng là 싱거우면.",
+   "싱겁면": "싱겁면 giữ ㅂ và bỏ qua biến đổi bất quy tắc; dạng đúng là 싱거우면.",
+   "싱거워면": "싱거워면 dùng vĩ tố 아/어; vĩ tố điều kiện cần 싱거우면.",
+   "이고": "이고 nghĩa là 'là và', nối các mệnh đề và không thể tạo 'chỉ cần nếu đó là N'.",
+   "면": "면 một mình không thể gắn vào danh từ kết thúc bằng phụ âm như 앞; cần 이면.",
+   "이며": "이며 là dạng nối nghĩa 'là và', không phải điều kiện 'nếu là'.",
+   "묻으면": "묻다 'hỏi' là bất quy tắc ㄷ nên là 물으면; 묻으면 sẽ có nghĩa 'nếu dính'.",
+   "묻면": "묻면 bỏ qua quy tắc bất quy tắc ㄷ và không phải dạng hợp lệ của 'hỏi'.",
+   "물어면": "물어면 trộn vĩ tố 어 với 면; dạng điều kiện là 물으면."
+  }
+ },
+ "tends-gi-ilssuida": {
+  "t": "-기 일쑤이다 – thường hay / có xu hướng (thói xấu)",
+  "x": "Gắn 기 vào gốc động từ rồi thêm 일쑤예요 (lịch sự), 일쑤입니다 (trang trọng) hoặc 일쑤였어요 (quá khứ): 자다 → 자기 일쑤예요. Nó mô tả một hành động không mong muốn lặp đi lặp lại, và thì chỉ đặt trên 일쑤, không bao giờ trên động từ. \"늦잠을 자기 일쑤예요.\" (Tôi hay ngủ dậy muộn.) \"약속을 잊어버리기 일쑤입니다.\" (Anh ấy thường quên cuộc hẹn.) \"길을 헤매기 일쑤였어요.\" (Tôi hay bị lạc đường.) Chỉ dùng cho thói xấu; với thói quen trung tính hãy nói -곤 하다: \"운동하곤 해요.\" (Tôi thường tập thể dục.)",
+  "mw": [
+   "-기 일쑤이다 chỉ dành cho thói xấu; với thói quen trung tính hoặc tốt hãy dùng -곤 하다.",
+   "Không có vĩ tố thì nào đứng trước 기; dùng gốc từ trần 잊어버리기 và thể hiện thì trên 일쑤.",
+   "일쑤 là danh từ nên quá khứ là 일쑤였어요; 일쑤했어요 không tồn tại vì 일쑤 không phải động từ 하다."
+  ],
+  "ow": {
+   "는": "는 làm động từ bổ nghĩa cho danh từ và không thể đứng ngay trước 일쑤; mẫu này cần 기.",
+   "게": "게 biến động từ thành trạng từ ('để mà'), nên không thể nối với 일쑤; dùng 기.",
+   "지": "지 thuộc các mẫu phủ định hoặc câu hỏi đuôi như 자지 않다, không thuộc 일쑤; dùng 기.",
+   "고": "고 nghĩa là 'và' và nối hai mệnh đề; nó không thể gắn 일쑤 vào động từ, nên dùng 기.",
+   "도록": "도록 nghĩa là 'để mà' hoặc 'cho đến khi' và không hợp trước 일쑤; mẫu này cần 기.",
+   "려고": "려고 nghĩa là 'để' và diễn tả ý định, không hợp với 일쑤; dùng 기.",
+   "일쑤했어요": "일쑤 là danh từ, không phải động từ 하다, nên 일쑤했어요 không phải một từ; dùng 일쑤였어요.",
+   "일쑤됐어요": "일쑤 không thể nhận 되다; là danh từ nó dùng động từ nối, nên quá khứ là 일쑤였어요.",
+   "일쑤했었어요": "일쑤했었어요 coi sai 일쑤 là động từ; quá khứ đúng là 일쑤였어요.",
+   "일쑤합니다": "일쑤 là danh từ và nhận động từ nối, nên dạng trang trọng là 일쑤입니다, không phải 일쑤합니다.",
+   "일쑤습니다": "일쑤습니다 bỏ động từ nối; vĩ tố trang trọng sau danh từ là 일쑤입니다.",
+   "일쑤입니까": "일쑤입니까 là dạng câu hỏi, nhưng câu này là câu khẳng định; dùng 일쑤입니다.",
+   "았기": "Vĩ tố quá khứ không thể đứng trước 기 trong mẫu này; gắn 기 vào gốc từ trần.",
+   "겠기": "겠 không thể đứng trước 기 trong mẫu này; gắn 기 trực tiếp vào gốc động từ.",
+   "았었기": "Vĩ tố quá khứ không thể đứng trước 기 trong mẫu này; dùng gốc từ trần cộng 기.",
+   "는데": "는데 là liên từ nền, không phải vĩ tố danh từ hóa, nên không thể đứng trước 일쑤; dùng 기.",
+   "면서": "면서 nghĩa là 'vừa làm' và nối các hành động, nên không thể đứng trước 일쑤; dùng 기.",
+   "러": "러 diễn tả mục đích với động từ chuyển động, nên không hợp trước 일쑤; dùng 기."
+  }
  }
 }
