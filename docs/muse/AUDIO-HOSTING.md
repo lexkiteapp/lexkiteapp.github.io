@@ -21,7 +21,7 @@
 
 ## Nạp hàng loạt (runbook, đã dựng ở PR2)
 1. Giải nén 10 zip vào `$MUSE_ROOT` (mỗi phần `phanNN/emma_james/{emma,james}/*.mp3`); kiểm SHA256 trước.
-2. Mỗi tầng-nhóm một đợt, vào MỘT kho: `MUSE_ROOT=… bash scripts/muse/shard.sh '^(F-loigiaovien|T0|T1)-' 4 --dispatch m3` (chia lô CSV đều thành 4 nhánh `muse-in/*`, mỗi nhánh ≤ ~4k tệp; đợt T2+T3 vào m5 với ~8 shard). Chỉ git push + 1 lệnh dispatch, không xử lý âm thanh trên máy.
+2. Mỗi tầng-nhóm một đợt, vào MỘT kho: `MUSE_ROOT=… bash scripts/muse/shard.sh 'F-loigiaovien,T0,T1' 4 --dispatch m3` (chia lô CSV đều thành 4 nhánh `muse-in/*`, mỗi nhánh ≤ ~4k tệp; đợt T2+T3 vào m5 với ~8 shard). Chỉ git push + 1 lệnh dispatch, không xử lý âm thanh trên máy.
 3. `audio-v3.yml` (inputs `muse_branches`, `muse_repo`, `muse_asr1`): mỗi shard một job song song (≤ 8, chừa ≥ 16 runner), ASR lượt 1 `base.en`, trượt → `small.en` → `medium.en` (ngưỡng WER ≤ 10 %, nhiễu, −16 LUFS, độ dài, clipping KHÔNG đổi), nén mp3 40 kbps (`AV3_BR`). Publish gộp: đo độ to → đẩy vào kho đích (`push.mjs --repo`) → chỉ mục `-s3` → sổ `infra/muse-thieu.tsv` (tệp phải thu lại / lỗi; gỡ khi nạp đạt).
 4. Xong: xoá nhánh `muse-in/*`; dọn `$MUSE_ROOT`.
 
