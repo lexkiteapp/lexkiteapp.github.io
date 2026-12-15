@@ -19,6 +19,9 @@ Chuẩn: [specs/notifications.md](specs/notifications.md) (đẹp, không ép, c
 - Đo: `/api/hit` `inst_<first|streak|words>_<v|c|x>_<play|ios|desk>` (xem · bấm · để sau) → `ext_events` kind `cta:<ev>`. Tỷ lệ bấm/xem theo nền tảng.
 - Test: `scripts/test/install-sheet.mjs`.
 
+## Băng rôn mỏng đầu trang (`web/js/getapp-bar.js`, gói lười `getapp`)
+Dải 32 px ở đầu trang app web, tự nhận thiết bị (App Store · Google Play · Chrome Web Store), chỉ chèn sau thao tác (CLS 0), ✕ ẩn 14 rồi 60 ngày, ẩn trong màn học/thi/onboarding. Cờ `vb.flag.getapp` + kill `lk.cfg.v.getapp`. Đo `ga_<v|c|x>_<ios|play|cws>` + d0 `getapp_on|off`. Chi tiết: [specs/getapp-bar.md](specs/getapp-bar.md).
+
 ## Máy tính: QR "Mang Lexkite lên điện thoại" (cùng `install-sheet.js`)
 - Cùng 3 khoảnh khắc và trần như trên; chỉ hiện trên máy tính (kind cws/web/dock, không cảm ứng). Mã QR trỏ `https://lexkite.com/?utm_source=qr&utm_medium=install_sheet&utm_campaign=<khoảnh khắc>` – nút "Tải app" của trang chủ tự chọn Play/App Store theo máy quét. Thư viện QR `js/lib/qr.js` nạp lười (dùng chung Chuyển dữ liệu).
 - Đếm `inst_<m>_<v|c>_desk` (c = "Đã hiểu", không tính từ chối). Lời mời add-on trên Chromium máy tính (Chrome/Edge) đã có ở trang Từ điển `#/dict` (`data-ext-cta="app"`) + toast từ lần tra thứ 3 (`ext-cta.js`).

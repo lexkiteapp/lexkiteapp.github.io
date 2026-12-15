@@ -46,6 +46,8 @@
     } catch (e) { /* bỏ qua */ }
   };
   App.showInstallBtn = showInstallBtn; App.isStandalone = isStandalone; App.isIOS = isIOS; // app.js lên lịch gọi sau khi gói tới
+  // 📲 Băng rôn mỏng "Tải app / Thêm vào Chrome" (js/getapp-bar.js, gói 'getapp', docs/specs/getapp-bar.md): chỉ nạp khi máy có đích cửa hàng; không trong add-on/app gốc/PWA
+  try { if (!Store.isExtension && !isStandalone() && localStorage.getItem('vb.flag.getapp') !== '0') App.getApp().then(g => { if (g && /^(ios|play|cws)$/.test(g.kind())) return App.need('getapp'); }).catch(() => {}); } catch (e) { /* bỏ qua */ }
 
   // ---------- Tìm kiếm toàn cục + gợi ý ----------
   (function search() {
