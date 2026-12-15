@@ -624,9 +624,11 @@
   function runQuiz(src, mode, as) {
     const FX = window.LessonFx;
     const list = pool(src);
-    const n = mode === 'test' ? 20 : /[?&]mini=1\b/.test(location.hash) ? 6 : 10; // ?mini=1 = bài 3 phút (Hôm nay) – 6 câu
+    const mini = mode !== 'test' && /[?&]mini=1\b/.test(location.hash), hab = ev => { try { if (mini && App.habTrack) App.habTrack(ev); } catch (e) { /* bỏ qua */ } }; // đo bài 3 phút (hit.js HAB_EV mini_start/mini_done)
+    const n = mode === 'test' ? 20 : mini ? 6 : 10; // ?mini=1 = bài 3 phút (Hôm nay) – 6 câu
     const items = shuffle(list).slice(0, Math.min(n, list.length));
     if (!items.length) return emptySource(src);
+    hab('mini_start');
     const types = { mcq: ['mcq-vi'], cloze: ['type-cloze'], listen: ['type-listen'], test: ['mcq-vi', 'mcq-en', 'type-cloze', 'type-listen', 'type-vi'] }[mode];
     const qs = items.map((w, i) => ({ type: mode === 'test' ? types[i % types.length] : types[0], w, list }));
     if (mode === 'test') qs.sort(() => Math.random() - .5);
@@ -655,7 +657,7 @@
       if (FX) FX.decorate($('.study-top'), run.c, q); // 🔥 chuỗi đúng liền + trạng thái hoàn hảo trên thanh tiến độ
     };
     const finish = () => {
-      document.onkeydown = null;
+      document.onkeydown = null; hab('mini_done');
       const pct = Math.round(run.score / qs.length * 100);
       const perfect = pct === 100;
       if (!run.second) { run.base = Game.xpFor('set', { right: run.score, total: qs.length, paid: 1 }); App.reward({ quizzes: 1, perfect: perfect ? 1 : 0, xp: run.base }); } // cơ hội 2: không tính thêm lượt quiz/thưởng gốc
