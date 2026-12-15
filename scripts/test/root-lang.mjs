@@ -33,7 +33,9 @@ eq(G.headers.get('location'), B.headers.get('location'), 'Googlebot cùng luật
   ok(/secure/.test(LANG_JS) && /samesite=lax/.test(LANG_JS) && /max-age=31536000/.test(LANG_JS), 'cookie Secure, SameSite=Lax, 1 năm');
   ok(i18n.includes('set(l, 1);') && /if \(auto !== 1\) document\.cookie = 'lk_lang='/.test(i18n), 'i18n.js: đoán theo nước không ghi cookie, người dùng chọn thì ghi'); }
 const src = fs.readFileSync('functions/index.js', 'utf8') + fs.readFileSync('functions/api/_rootlang.js', 'utf8');
-ok(!/user-agent|<script|location\.(href|replace)/i.test(src.replace(/\/\*[\s\S]*?\*\//g, '')), 'không dựa User-Agent, không redirect JS');
+{ const code = src.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/[^\n]*/g, '').replace(/export const PREVIEW_BOT = [^\n]*/, '').replace(/headers\.get\('User-Agent'\)/, '').replace(/, User-Agent'/, "'");   // UA chỉ được dùng cho bot XEM TRƯỚC link (PREVIEW_BOT), không cho định tuyến người dùng
+  ok(!/user-agent|<script|location\.(href|replace)/i.test(code), 'không dựa User-Agent (trừ bot xem trước), không redirect JS');
+  const { PREVIEW_BOT } = await import('../../functions/api/_rootlang.js'); ok(!PREVIEW_BOT.test('Googlebot/2.1') && !PREVIEW_BOT.test('bingbot/2.0') && PREVIEW_BOT.test('facebookexternalhit/1.1'), 'PREVIEW_BOT không gồm Googlebot/Bingbot (không cloaking)'); }
 const routes = JSON.parse(fs.readFileSync('web/_routes.json', 'utf8')); ok(routes.include.includes('/') && routes.include.includes('/api/*') && routes.include.every(r => ['/', '/api/*', '/c/*'].includes(r) || /^\/[a-z]{2}\/words\/\*$/.test(r)), 'Functions chỉ cho /, /api/*, /c/* và /<lang>/words/* (trang từ R2)');
 ok(!fs.readFileSync('web/_redirects', 'utf8').split('\n').some(l => /^\/vi(\/|\/index\.html)?\s/.test(l)), '_redirects không còn /vi → /');
 for (const l of LANDING) ok(fs.existsSync(`web/${l}/index.html`), `có web/${l}/index.html`);

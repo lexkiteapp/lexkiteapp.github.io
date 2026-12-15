@@ -964,8 +964,6 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
 
   // ================= TỪ ĐIỂN: trang #/dict ở js/dict-page.js… APP-NOTES §66
   // Trang pháp lý đúng ngôn ngữ giao diện… APP-NOTES §67
-  // Link CHIA SẺ/MỜI ra ngoài: luôn là trang CÓ TIỀN TỐ ngôn ngữ của người học (/<lang>/, mặc định /en/) + utm – thẻ xem trước (Facebook/Zalo/iMessage…) do trình thu thập tải MỘT lần theo URL, không biết ngôn ngữ người xem → ngôn ngữ xem trước = ngôn ngữ của URL. Không dùng "/" trần hay cứng /vi/. Test: scripts/test/share-og.mjs
-  App.shareUrl = (camp, medium) => { let l = 'en'; try { l = I18N.lang(); } catch (e) { /* en */ } if (!/^(ar|de|en|es|fr|hi|id|ja|ko|pt|ru|th|tr|vi|zh)$/.test(l)) l = 'en'; return 'https://lexkite.com/' + l + '/?utm_source=app&utm_medium=' + (medium || 'share') + '&utm_campaign=' + (camp || 'share'); };
   App.legalUrl = name => (/(^|\.)lexkite\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://lexkite.com') + '/' + I18N.lang() + '/' + name;
 
   // Liên hệ #/contact: js/contact-page.js (gói lười 'contp', tách khỏi khung app – BA8)

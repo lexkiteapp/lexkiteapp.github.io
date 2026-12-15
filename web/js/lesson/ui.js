@@ -766,7 +766,7 @@
     try { window.scrollTo(0, 0); } catch (e) { /* bỏ qua */ }
     App.need('badges').then(() => { const ex = root.isConnected && [...root.querySelectorAll('.material-symbols-outlined')].find(x => x.textContent === 'explore'); if (ex && window.LKBadge) { ex.outerHTML = LKBadge.svg('level_up', { size: 48, label: t('Chặng học {n}', { n: v.b }) }); } }, () => {});
     const c = $('#lsnLvGo'); if (c) { c.onclick = go; c.focus({ preventScroll: true }); }
-    const sh = $('#lsnLvShare'); if (sh) sh.onclick = async () => { const text = t('Chặng học {n}', { n: v.b }) + ' · +' + xp + ' XP · Lexkite'; try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: App.shareUrl('lesson') }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
+    const sh = $('#lsnLvShare'); if (sh) sh.onclick = async () => { const text = t('Chặng học {n}', { n: v.b }) + ' · +' + xp + ' XP · Lexkite'; try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: 'https://lexkite.com/' + (I18N.lang() || 'en') + '/?utm_source=app&utm_medium=share&utm_campaign=lesson' }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
   }
 
   function finishV2(s, xp, weak, cheer) {
@@ -826,7 +826,7 @@
     if (window.Feel && Feel.on) { const x = root.querySelector('.lsn-xp > span'); if (x && Feel.count) Feel.count(x, xp, { prefix: '+', suffix: ' XP', from: 0 }); const b = root.querySelector('[role=progressbar]'); if (b && Feel.fill) Feel.fill(b, 100); }
     if (s.accuracy >= 80 && !navigator.webdriver && typeof window.confetti === 'function') try { window.confetti(90); } catch (e) { /* bỏ qua */ } // ăn mừng 1 lần khi vào màn: pháo giấy dùng chung (game.js; reduced-motion → Kit đứng yên, không chặn chạm)
     App.need('badges').then(() => { const x = root.isConnected && root.querySelector('.lsn-xp > div'); if (x && window.LKBadge) { x.className = 'shrink-0 flex'; LKBadge.put(x, s.accuracy >= 100 ? 'perfect_lesson' : 'xp_gain', { size: 24 }); } }, () => {}); // huy hiệu SVG thay biểu tượng ⚡ trang trí ở chip XP (vòng số liệu .lsn-ring giữ nguyên); lỗi mạng → giữ icon cũ
-    const sh = $('#lsnShare'); if (sh) sh.onclick = async () => { const text = t('Mình vừa hoàn thành một bài học Lexkite: {a}% đúng, +{x} XP', { a: s.accuracy, x: xp }); try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: App.shareUrl('lesson') }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
+    const sh = $('#lsnShare'); if (sh) sh.onclick = async () => { const text = t('Mình vừa hoàn thành một bài học Lexkite: {a}% đúng, +{x} XP', { a: s.accuracy, x: xp }); try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: 'https://lexkite.com/' + (I18N.lang() || 'en') + '/?utm_source=app&utm_medium=share&utm_campaign=lesson' }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
     $('#lsnAgain').onclick = againGo(L.xs, L.demo);
     $('#lsnAgain').focus({ preventScroll: true });
   }
