@@ -537,6 +537,83 @@ async function j8(h) {
   await h.audit('dict-vimg');
 }
 
+// ---------- 9–12. E2E học thật (docs/specs/learn-e2e.md): chạy bằng `--only 9,10,11,12` (workflow learn-e2e.yml) ----------
+const snapLS = h => h.page.evaluate(() => { const o = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (/^(sbx|lk)\./.test(k)) o[k] = localStorage.getItem(k).length; } return o; });
+const lostKeys = (a, b) => Object.keys(a).filter(k => !(k in b) && !/^lk\.(reask|e2e|esb)$/.test(k));
+// 9. Học từ → tải lại GIỮA phiên → 0 mất tiến độ, không về màn chào, học tiếp được
+async function j9(h) {
+  const { page } = h;
+  await setup(h);
+  await h.go('#/day/1'); await h.click('.dayv2-steps a[data-step="learn"]', { wait: 1000 });
+  for (let i = 0; i < 3 && await h.has('#known'); i++) await h.click('#known', { wait: 450 }); // vài từ, CHƯA xong bài
+  const before = await snapLS(h);
+  h.ok(Object.keys(before).length > 0, 'học vài từ: có dữ liệu lưu (sbx./lk.)');
+  await h.reload();
+  const after = await snapLS(h);
+  h.ok(!/welcome/.test(page.url()), 'tải lại giữa phiên: không quay về màn chào: ' + page.url().replace(O, ''));
+  h.ok(!lostKeys(before, after).length, 'tải lại giữa phiên: không mất khóa tiến độ: ' + lostKeys(before, after).join(','));
+  h.ok(await h.has('#view h1, #view .card, #view .study-wrap, #view .dayv2-steps'), 'tải lại giữa phiên: màn không rỗng');
+  await h.go('#/day/1'); await h.click('.dayv2-steps a[data-step="learn"]', { wait: 1000 });
+  h.ok(await learnLesson(h), 'sau tải lại: học tiếp tới hết bài');
+  await h.audit('learn-reload');
+  await h.offline('/day/1', async () => page.locator('.dayv2-steps a[data-step="learn"].ok').count().then(n => n > 0), 'Ngày 1 còn "đã học" khi mất mạng');
+}
+// 10. Thi thử (Writing – không cần mic/âm thanh): hẹn giờ chạy · nhập bài · tải lại giữa bài → "bài thi dở" → tiếp tục · nộp
+async function j10(h) {
+  const { page } = h;
+  await h.boot('/mock/run?s=writing&l=1&r=1');
+  if (await h.has('#mkStart')) await h.click('#mkStart', { wait: 900 });
+  h.ok(await h.wait('#t1, #t2, #mkSubmit', 12000), 'thi thử: màn Viết hiện (ô nhập + nút nộp)');
+  const c1 = await page.locator('#mkClock').first().innerText().catch(() => '');
+  await sleep(2200);
+  const c2 = await page.locator('#mkClock').first().innerText().catch(() => '');
+  h.ok(!c1 || c1 !== c2 || !/\d/.test(c1), `đồng hồ thi chạy (${c1} → ${c2})`);
+  if (await h.has('#t1')) await page.fill('#t1', 'Dear Sir, I am writing to complain about the service I received last week.');
+  await h.audit('mock-writing');
+  await h.reload();
+  const saved = await h.wait('#mkCont', 8000);
+  h.ok(saved || await h.has('#t1, #mkSubmit'), 'tải lại giữa bài thi: hiện "bài thi đang làm dở" hoặc quay lại đúng bài (không mất / không rỗng)');
+  if (saved) { await h.click('#mkCont', { wait: 900 }); h.ok(await h.wait('#mkSubmit, #mkStart', 8000), 'tiếp tục bài thi → vào lại kỹ năng đang làm'); }
+  if (await h.has('#mkStart')) await h.click('#mkStart', { wait: 900 });
+  if (await h.has('#t1')) await page.fill('#t1', 'Dear Sir, I am writing to complain about the service I received last week. '.repeat(4));
+  if (await h.has('#mkSubmit')) { await h.click('#mkSubmit', { wait: 2500 }); h.ok(await h.has('#view h1, #view .card'), 'nộp bài: có màn kết quả (không rỗng)'); }
+  await h.audit('mock-submit');
+}
+// 11. Lùi giọng: tệp âm thanh 404 → giọng máy đọc (speechSynthesis.speak) hoặc báo + "Thử lại"; không im lặng
+async function j11(h) {
+  const { page } = h;
+  await page.addInitScript(() => { window.__spoken = 0; try { const s = window.speechSynthesis; if (s) { const o = s.speak.bind(s); s.speak = u => { window.__spoken++; try { o(u); } catch { /* */ } }; } } catch { /* */ } });
+  await h.ctx.route(/\.(mp3|ogg|m4a|opus|wav)(\?|$)/, r => r.fulfill({ status: 404, body: '' }));
+  await h.boot('/review');
+  let played = 0;
+  for (let i = 0; i < 6 && !(await h.has('.rev-done')); i++) {
+    if (await h.has('#rmSel')) await page.selectOption('#rmSel', 'audio').catch(() => {});
+    const b = page.locator('#view button[id*="play" i], #view [data-say], #view .speak, #view button[aria-label*="play" i], #view button[aria-label*="nghe" i]').first();
+    if (await b.isVisible().catch(() => false)) { await b.click({ timeout: 3000 }).catch(() => {}); played++; }
+    await sleep(900);
+    const next = page.locator('#view .rev-grade button, #view #flip, #view #rvShow').first(); if (await next.isVisible().catch(() => false)) await next.click({ timeout: 2000 }).catch(() => {});
+  }
+  const st = await page.evaluate(() => ({ spoken: window.__spoken || 0, retry: !!document.querySelector('#view [data-retry], #toast.show, #modal:not([hidden])') }));
+  h.ok(played > 0, 'ôn: có nút phát âm để thử (đã bấm ' + played + ' lần)');
+  h.ok(!played || st.spoken > 0 || st.retry, 'âm thanh 404 → giọng máy đọc hoặc có thông báo/Thử lại (spoken=' + st.spoken + ', retry=' + st.retry + '), không im lặng');
+  await h.audit('audio-fallback');
+}
+// 12. Ngôn ngữ đích (es/pt/fr/de/zh/ko/ja): vào đúng trang chủ ngôn ngữ, không rỗng, 0 lỗi, còn sau tải lại
+const TL_HOME = { es: '#/practice/esd', pt: '#/practice/ptd', fr: '#/practice/frd', de: '#/tlprep/de', zh: '#/tlprep/zh', ko: '#/tlprep/ko', ja: '#/tlprep/ja' };
+async function j12(h, tl) {
+  const { page } = h;
+  await h.boot(TL_HOME[tl].slice(1));
+  h.ok(await h.ls('lk.tl') === tl, `${tl}: ngôn ngữ đích được giữ (lk.tl)`);
+  const txt = async () => (await page.locator('#view').innerText().catch(() => '')).trim();
+  h.ok((await txt()).length > 40, `${tl}: trang chủ ngôn ngữ không rỗng`);
+  const a = page.locator('#view a[href^="#/"]:visible, #view [data-go]:visible').first();
+  if (await a.count()) { await a.click({ timeout: 5000 }).catch(() => {}); await sleep(1200); h.ok((await txt()).length > 20, `${tl}: bấm mục đầu tiên → màn không rỗng`); }
+  await h.audit('tl-' + tl);
+  await h.reload();
+  h.ok(await h.ls('lk.tl') === tl, `${tl}: tải lại vẫn giữ ngôn ngữ đích`);
+  h.ok((await txt()).length > 40, `${tl}: tải lại → không rỗng`);
+}
+
 // ---------- chạy ----------
 const ONB = { 'sbx.settings': JSON.stringify({ onboarded: true }) };
 for (const lang of LANGS) for (const dev of DEVS) {
@@ -547,6 +624,10 @@ for (const lang of LANGS) for (const dev of DEVS) {
     await journey(3, 'đồng bộ khứ hồi (giả lập)', lang, dev, j3sync, { q: '', firebase: true, seed: { 'ielts.settings': JSON.stringify({ onboarded: true }), 'ielts.cards': JSON.stringify(SEED) } });
   }
   if (ONLY.includes(4)) await journey(4, 'tra từ → song sinh SEO → quay lại', lang, dev, j4, { seed: { ...ONB, 'lk.cfg': JSON.stringify({ at: Date.now(), v: { vocab_img: '0' } }) }, config: { vocab_img: '0' } }); // cờ TẮT tường minh: chưa đặt = bật dần theo nhóm lk.vb (10 %) → nạp chỉ mục là đúng thiết kế
+  if (ONLY.includes(9)) await journey(9, 'học từ → tải lại giữa phiên → 0 mất tiến độ', lang, dev, j9, { ask: true, seed: { 'lk.reask': String(Date.now()) } });
+  if (ONLY.includes(10)) await journey(10, 'thi thử Viết: đồng hồ, tải lại giữa bài, nộp', lang, dev, j10, { seed: ONB });
+  if (ONLY.includes(11)) await journey(11, 'lùi giọng khi âm thanh 404', lang, dev, j11, { seed: { ...ONB, 'sbx.cards': JSON.stringify(SEED) } });
+  if (ONLY.includes(12)) for (const tl of Object.keys(TL_HOME)) await journey(12, 'ngôn ngữ đích ' + tl, lang, dev, h => j12(h, tl), { seed: { ...ONB, 'lk.tl': tl, 'lk.adm': '1', ['lk.' + tl]: '1' } });
   if (ONLY.includes(8)) await journey(8, 'ảnh từ vựng BẬT (fixture): CLS 0, decode, đúng nghĩa, CDN thiếu, tối, RTL', lang, dev, j8, { seed: { ...ONB, 'lk.vimg': '1' }, routes: vimgRoutes });
   if (ONLY.includes(5)) {
     await journey(5, 'cài đặt nhắc học còn sau tải lại', lang, dev, j5, { seed: ONB });

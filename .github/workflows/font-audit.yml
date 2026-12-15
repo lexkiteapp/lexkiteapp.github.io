@@ -73,6 +73,8 @@ jobs:
         if: matrix.group.parts != 'static'
       - if: contains(format(' {0} ', matrix.group.parts), ' blog ')
         run: node scripts/build-blog.mjs
+      - if: contains(format(' {0} ', matrix.group.parts), ' ext ')
+        run: bash scripts/build-extension.sh >/dev/null   # extension/app/ (gitignore) do build sinh: thiếu thì popup.html mất app/css/style.css → rơi "Times New Roman" (đỏ từ 13/12)
       - name: Kiểm ${{ matrix.group.parts }}
         env: { PARTS: '${{ matrix.group.parts }}' }
         run: |
