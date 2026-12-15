@@ -85,7 +85,7 @@ ok(!/"\/en\/words\//.test(fs.readFileSync('web/_routes.json', 'utf8')), '_routes
 const pg = path.join(D, 'en', 'words', '_n', 'page.html');
 if (!fs.existsSync(pg)) console.log(`· words-noindex-dyn: chưa có ${pg} – bỏ qua phần khung tải en`);
 else {
-  const html = fs.readFileSync(pg, 'utf8'), js = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+  const html = fs.readFileSync(pg, 'utf8'), js = html.slice(html.indexOf('<script>') + 8, html.indexOf('</script>'));
   ok(/<meta name="robots" content="noindex,follow">/.test(html) && /<noscript>/.test(html), 'page.html: noindex + noscript');
   const run = async pathname => {
     let out = null, hidden = true; const doc = { getElementById: () => ({ set hidden(v) { hidden = v; } }), open() {}, write(h) { out = h; }, close() {} };
