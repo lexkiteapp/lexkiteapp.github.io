@@ -74,3 +74,6 @@ Top 10 viết khi chưa soát main; sau soát: #3, #5, #6, #9, #10 đã có (ch�
 
 ### Kết luận rà soát 2 (27/11, sau #8)
 Sau khi `git grep` main: **chỉ #7 (thích ứng giữa các ngày) là khoảng trống lớn thật**; #8 còn 1 dòng nhỏ. Dữ liệu retention (`docs/specs/retention-1211.md`): D1 ≈ 16 % dù phiên đầu dài hay ngắn → điểm rơi là *lý do quay lại ngày mai*, không phải thiếu tính năng. Vì vậy KHÔNG thêm PR đoán mò để đủ 10: chờ #2278 merge → dispatch `Learn walk` → chọn PR kế theo điểm đo (ứng viên: #7, dòng "tuần này nhớ N từ", nghe-hiểu hội thoại có câu hỏi, mục tiêu theo phút/XP, nhắc giờ học riêng sau bài đầu).
+
+### Đo 15/12
+#2 bài 60 giây đã gỡ có chủ đích (P1-11, docs/specs/welcome.md: Welcome → Bài 1 thật ≤ 5 chạm); #4 bài 3 phút và #7 thích ứng (`skill-acc.js`) đã có nhưng **chưa đo** → thêm `mini_start/mini_done` (study.js, chỉ `?mini=1`) và `acc_ease/acc_ok/acc_push` (path-day.js) vào `hab:` (hit.js HAB_EV, 1 lượt/máy/ngày, chỉ số đếm). Kiểm: `scripts/test/skill-acc.mjs`.
