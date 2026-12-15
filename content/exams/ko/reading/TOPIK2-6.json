@@ -1,0 +1,801 @@
+{
+ "v": 1,
+ "exam": "TOPIK II",
+ "lv": "TOPIK2",
+ "batch": 6,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ko-TOPIK2-6-ko2-seollal-1-1",
+   "ko-TOPIK2-6-ko2-ondol-1-1",
+   "ko-TOPIK2-6-ko2-mugunghwa-1-1",
+   "ko-TOPIK2-6-ko2-makgeolli-1-1",
+   "ko-TOPIK2-6-ko2-baekdu-1-1",
+   "ko-TOPIK2-6-ko2-hallasan-1-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-15"
+ },
+ "passages": [
+  {
+   "pid": "ko2-seollal-1",
+   "type": "short",
+   "text": "대한민국은 양력 1월 1일과 음력 1월 1일을 모두 공휴일로 지정하고 있으며 법정공휴일이다. 양력 1월 1일의 달력상 명칭은 \"신정\"이며, 보통 새해 첫날, 또는 양력설이라고 부른다. 음력 1월 1일의 달력상 명칭은 \"설날\"이고, 보통 설날, 구정, 음력설이라고 부른다. 음력설은 추석과 더불어 2대 명절 중 하나로, 이 날에는 조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "설날",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EC%84%A4%EB%82%A0&oldid=41753035",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 41753035,
+    "edit": "trích 4 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-seollal-1-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "대한민국에서는 음력 1월 1일만 공휴일로 지정되어 있다.",
+      "양력 1월 1일은 보통 구정이라는 이름으로 불린다.",
+      "설날에 조상에게 차례를 지내고 어른들께 세배를 하는 것이 풍습이다.",
+      "설날은 추석보다 훨씬 작은 명절이어서 별로 중요하지 않다."
+     ],
+     "answer": 2,
+     "evidence": "조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다",
+     "why": {
+      "en": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Memorial rites for ancestors and bowing to elders are the traditional customs of the lunar New Year.",
+      "vi": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Cúng tế tổ tiên và lạy chúc Tết các bậc trưởng bối là phong tục truyền thống của Tết Nguyên đán.",
+      "es": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Los ritos a los antepasados y la reverencia a los mayores son las costumbres tradicionales del Año Nuevo lunar.",
+      "pt": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Os ritos aos ancestrais e a reverência aos mais velhos são os costumes tradicionais do Ano Novo lunar.",
+      "fr": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Les rites pour les ancêtres et les révérences aux aînés sont les coutumes traditionnelles du Nouvel An lunaire.",
+      "de": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Ahnenriten und der Neujahrsgruß an die Älteren sind die traditionellen Bräuche des Mondneujahrs.",
+      "id": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Ritual leluhur dan sungkem kepada orang yang lebih tua adalah adat tradisional Tahun Baru Imlek.",
+      "th": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – พิธีเซ่นไหว้บรรพบุรุษและการคำนับผู้ใหญ่เป็นประเพณีดั้งเดิมของวันตรุษเกาหลี",
+      "zh": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – 祭祀祖先和向长辈拜年是春节的传统习俗。",
+      "ja": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – 祖先への茶礼と、親戚や近所の年長者への歳拝(セベ)が旧正月の伝統的な風習である。",
+      "ko": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – 조상에게 차례를 지내고 어른들께 세배를 하는 것이 설날의 전통 풍습이다.",
+      "hi": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – पूर्वजों के लिए स्मृति-अनुष्ठान और बड़ों को झुककर प्रणाम करना चंद्र नववर्ष की पारंपरिक प्रथाएँ हैं।",
+      "ar": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – طقوس إحياء ذكرى الأجداد وتحية كبار السن بالانحناء من العادات التقليدية لرأس السنة القمرية.",
+      "ru": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Поминальные обряды для предков и поклон старшим родственникам и соседям — традиционные обычаи лунного Нового года.",
+      "tr": "(3) “조상에 차례를 지내고, 친척이나 이웃 어른들께 세배를 하는 것이 고유의 풍습이다” – Atalar için anma töreni yapmak ve akraba ile komşu büyüklere secde ederek selam vermek, Ay Yeni Yılı'nın geleneksel âdetleridir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-ondol-1",
+   "type": "medium",
+   "text": "한옥의 아궁이에서 불을 피우고, 아궁이에서 생성된 열기를 머금은 뜨거운 연기가 방바닥에 깔린 구들장 밑을 지나면서 난방이 되고, 그 연기는 구들장 끝 굴뚝으로 빠져나가는 방식의 난방시스템이다. 때문에 잘 만든 구들장이라면, 아궁이에서 직접적인 열원을 제거한 이후에도 구들장의 열기가 비교적 장시간 지속된다. 좋은 구들의 조건은 이 '잔류 온기'가 얼마나 오래 가는가에 달려 있다. 또 다른 단점은 온돌의 구조상 아랫목과 윗목에 온도차가 발생한다는 점이다. 온돌은 특히 한국인의 생활 습관에도 큰 영향을 주었는데, 방바닥을 달구는 방식이다 보니 온돌은 한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다. 한국인들은 온돌 덕분에 무슨 일을 하든 방바닥에 직접 앉아서 하는 데에 익숙하게 되었다. 이것은 모든 실내 가구에도 영향을 미쳐 가구의 크기나 가구에 달린 문과 손잡이의 위치도 앉아서 생활하는 데 알맞게 만들어졌다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "온돌",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EC%98%A8%EB%8F%8C&oldid=41774923",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 41774923,
+    "edit": "trích 7 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-ondol-1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "연기는 방바닥 위를 지나 창문으로 빠져나간다.",
+      "아랫목과 윗목은 온도가 거의 같게 유지된다.",
+      "불을 피우지 않아도 구들장의 열기가 한동안 이어진다.",
+      "좋은 구들은 열이 빨리 식을수록 좋다고 한다."
+     ],
+     "answer": 2,
+     "evidence": "구들장의 열기가 비교적 장시간 지속된다",
+     "why": {
+      "en": "(3) “구들장의 열기가 비교적 장시간 지속된다” – The heat in the stone slabs lasts a fairly long time even after the direct fire is removed.",
+      "vi": "(3) “구들장의 열기가 비교적 장시간 지속된다” – Hơi nóng trong các tấm đá vẫn giữ được khá lâu dù lửa trực tiếp đã tắt.",
+      "es": "(3) “구들장의 열기가 비교적 장시간 지속된다” – El calor de las losas de piedra dura bastante tiempo aunque se retire el fuego directo.",
+      "pt": "(3) “구들장의 열기가 비교적 장시간 지속된다” – O calor das lajes de pedra dura bastante tempo, mesmo depois de retirado o fogo direto.",
+      "fr": "(3) “구들장의 열기가 비교적 장시간 지속된다” – La chaleur des dalles de pierre dure assez longtemps, même une fois le feu direct retiré.",
+      "de": "(3) “구들장의 열기가 비교적 장시간 지속된다” – Die Hitze in den Steinplatten hält recht lange an, auch wenn das direkte Feuer entfernt wurde.",
+      "id": "(3) “구들장의 열기가 비교적 장시간 지속된다” – Panas pada lempengan batu bertahan cukup lama meskipun api langsung sudah disingkirkan.",
+      "th": "(3) “구들장의 열기가 비교적 장시간 지속된다” – ความร้อนในแผ่นหินยังคงอยู่นานพอสมควรแม้ไม่มีไฟโดยตรงแล้ว",
+      "zh": "(3) “구들장의 열기가 비교적 장시간 지속된다” – 即使撤去直接的火，石板的热量仍能持续相当长的时间。",
+      "ja": "(3) “구들장의 열기가 비교적 장시간 지속된다” – 直接の火を取り除いた後も、石板(クドゥルジャン)の熱が比較的長く持続する。",
+      "ko": "(3) “구들장의 열기가 비교적 장시간 지속된다” – 직접 불을 뗀 뒤에도 구들장의 열기가 비교적 오래 이어진다.",
+      "hi": "(3) “구들장의 열기가 비교적 장시간 지속된다” – सीधी आग हटाने के बाद भी पत्थर की पटियाओं की गर्मी काफ़ी देर तक बनी रहती है।",
+      "ar": "(3) “구들장의 열기가 비교적 장시간 지속된다” – تبقى حرارة ألواح الحجر طويلة نسبيًا حتى بعد إزالة النار المباشرة.",
+      "ru": "(3) “구들장의 열기가 비교적 장시간 지속된다” – Тепло каменных плит сохраняется довольно долго, даже когда прямой огонь убран.",
+      "tr": "(3) “구들장의 열기가 비교적 장시간 지속된다” – Taş levhaların ısısı, doğrudan ateş kalksa bile oldukça uzun süre devam eder."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-ondol-1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "온돌이 한국인의 생활에 준 영향으로 맞는 것을 고르십시오.",
+     "options": [
+      "한국인들이 의자에 앉아 생활하는 데 익숙해졌다.",
+      "한국인들이 바닥에 앉아 생활하는 습관을 갖게 되었다.",
+      "가구의 크기가 점점 커지고 높아지게 되었다.",
+      "사람들이 방 밖에서 주로 지내게 되었다."
+     ],
+     "answer": 1,
+     "evidence": "한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다",
+     "why": {
+      "en": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – Ondol was an important reason Koreans came to live sitting on the floor.",
+      "vi": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – Ondol là lý do quan trọng khiến người Hàn quen sinh hoạt ngồi trên sàn.",
+      "es": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – El ondol fue una razón importante por la que los coreanos viven sentados en el suelo.",
+      "pt": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – O ondol foi uma razão importante para os coreanos passarem a viver sentados no chão.",
+      "fr": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – L'ondol est une raison importante pour laquelle les Coréens ont pris l'habitude de vivre assis au sol.",
+      "de": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – Ondol war ein wichtiger Grund dafür, dass Koreaner auf dem Boden sitzend leben.",
+      "id": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – Ondol adalah alasan penting orang Korea hidup dengan duduk di lantai.",
+      "th": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – ออนดลเป็นสาเหตุสำคัญที่ทำให้ชาวเกาหลีใช้ชีวิตนั่งบนพื้น",
+      "zh": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – 温突是韩国人养成席地而坐生活习惯的重要原因。",
+      "ja": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – オンドルは、韓国人が床に座って生活するようになった重要な理由だった。",
+      "ko": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – 온돌은 한국인이 바닥에 앉아 생활하게 된 중요한 이유였다.",
+      "hi": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – ओंदोल ही वह प्रमुख कारण था जिससे कोरियाई लोग फ़र्श पर बैठकर रहने लगे।",
+      "ar": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – كان الأوندول سببًا مهمًا جعل الكوريين يعيشون جالسين على الأرض.",
+      "ru": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – Ондоль стал важной причиной того, что корейцы привыкли жить, сидя на полу.",
+      "tr": "(2) “한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다” – Ondol, Koreluların yerde oturarak yaşamasının önemli bir nedeni olmuştur."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-mugunghwa-1",
+   "type": "medium",
+   "text": "꽃의 모양은 대부분 종 모양으로 생겼으며 꽃자루는 짧은 편이다. 꽃 색깔은 붉은색, 분홍색, 연분홍색, 보라색, 자주색, 파란색, 흰색 등 다양하다. 꽃잎에는 보통 밑부분에 단심이라고 하여 색이 더 짙은 부분이 있는데, 이 곳에서 바깥쪽으로 같은 색깔의 선들이 뻗고 있다. 긴 타원형 열매는 방이 다섯 개로 나뉘며 완전히 익으면 갈라져서 씨를 퍼뜨린다. 씨는 편평하며 긴 털이 있다. 날마다 새로운 꽃이 피어 신선한 모습을 자랑하며 추위에도 비교적 강한 편이다. 나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다. 따라서 뜰이 넓은 집 안이나 공공 건물의 화단에 심으면 좋다. 무궁화는 대체로 관상용으로 이용하는 것이 보통이나, 다른 용도로의 사용도 가능하다. 무궁화의 겉껍질은 벗겨서 종이의 원료로 사용하며 말려서 약으로도 사용한다. 어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "무궁화",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%AC%B4%EA%B6%81%ED%99%94&oldid=41747801",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 41747801,
+    "edit": "trích 11 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "좋은 환경에서만 자라서 화단에 심기 어렵다.",
+      "좋은 환경이 아니어도 잘 자라서 화단에 심기 좋다.",
+      "추위에 약해서 겨울에는 꽃이 피지 않는다.",
+      "씨가 없어서 꺾꽂이로만 번식시킬 수 있다."
+     ],
+     "answer": 1,
+     "evidence": "나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.",
+     "why": {
+      "en": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – The tree is healthy and grows well even where the environment is not especially good.",
+      "vi": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – Cây khỏe nên vẫn mọc tốt dù môi trường không đặc biệt thuận lợi.",
+      "es": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – El árbol es sano y crece bien incluso donde el entorno no es especialmente bueno.",
+      "pt": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – A árvore é saudável e cresce bem mesmo em lugares sem condições ambientais especialmente boas.",
+      "fr": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – L'arbre est sain et pousse bien même là où l'environnement n'est pas particulièrement favorable.",
+      "de": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – Der Baum ist gesund und wächst gut, auch wo die Umgebung nicht besonders günstig ist.",
+      "id": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – Pohonnya sehat dan tumbuh baik meskipun lingkungannya tidak terlalu bagus.",
+      "th": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – ต้นไม้แข็งแรง จึงเติบโตได้ดีแม้ในที่ที่สภาพแวดล้อมไม่ดีนัก",
+      "zh": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – 这种树很健壮，即使环境不太好也能长得很好。",
+      "ja": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – ムクゲは丈夫なので、特に環境の良くない場所でもよく育つ。",
+      "ko": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – 무궁화는 튼튼해서 환경이 특별히 좋지 않은 곳에서도 잘 자란다.",
+      "hi": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – पेड़ स्वस्थ है और ख़ास अच्छे वातावरण के बिना भी अच्छी तरह उगता है।",
+      "ar": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – الشجرة سليمة وتنمو جيدًا حتى في بيئة ليست جيدة بشكل خاص.",
+      "ru": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – Дерево здоровое и хорошо растёт даже там, где условия среды не особенно хороши.",
+      "tr": "(2) “나무가 건강하기 때문에 특별히 환경이 좋은 곳이 아니더라도 잘 자란다.” – Ağaç sağlıklıdır ve çevre koşulları özellikle iyi olmayan yerlerde bile iyi büyür."
+     },
+     "id": "ko-TOPIK2-6-ko2-mugunghwa-1-1",
+     "section": "read",
+     "type": "medium"
+    },
+    {
+     "q": "무궁화의 쓰임새로 맞는 것을 고르십시오.",
+     "options": [
+      "겉껍질을 말려서 차로 마신다.",
+      "뿌리를 벗겨서 종이를 만든다.",
+      "꽃잎을 말려서 울타리로 사용한다.",
+      "어린 잎을 먹거나 차로 마실 수 있다."
+     ],
+     "answer": 3,
+     "evidence": "어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.",
+     "why": {
+      "en": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – Young leaves can be eaten, and flowers and leaves can be drunk as tea.",
+      "vi": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – Lá non có thể ăn được, còn hoa và lá có thể dùng pha trà uống.",
+      "es": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – Las hojas jóvenes se pueden comer, y las flores y hojas se pueden beber como té.",
+      "pt": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – As folhas novas podem ser comidas, e as flores e folhas podem ser tomadas como chá.",
+      "fr": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – Les jeunes feuilles se mangent, et les fleurs et feuilles peuvent se boire en infusion.",
+      "de": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – Junge Blätter kann man essen, Blüten und Blätter kann man auch als Tee trinken.",
+      "id": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – Daun muda bisa dimakan, sedangkan bunga dan daunnya bisa diminum sebagai teh.",
+      "th": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – ใบอ่อนกินได้ และดอกกับใบนำมาชงเป็นชาดื่มได้",
+      "zh": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – 嫩叶可以食用，花和叶还可以泡茶饮用。",
+      "ja": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – 若葉は食用にでき、花と葉はお茶として飲むこともできる。",
+      "ko": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – 어린 잎은 먹을 수 있고, 꽃과 잎은 차로 마실 수도 있다.",
+      "hi": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – कोमल पत्तियाँ खाई जा सकती हैं, और फूल व पत्तियों की चाय पी जा सकती है।",
+      "ar": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – يمكن أكل الأوراق الصغيرة، وشرب الزهور والأوراق كشاي.",
+      "ru": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – Молодые листья можно есть, а из цветов и листьев можно заваривать чай.",
+      "tr": "(4) “어린 잎은 식용하며 꽃과 잎은 차로 마실 수도 있다.” – Genç yapraklar yenebilir, çiçekler ve yapraklar çay olarak da içilebilir."
+     },
+     "id": "ko-TOPIK2-6-ko2-mugunghwa-1-2",
+     "section": "read",
+     "type": "medium"
+    }
+   ]
+  },
+  {
+   "pid": "ko2-makgeolli-1",
+   "type": "medium",
+   "text": "막걸리는 보통 차갑게 해서, 병에 담긴 채로 제공되거나 국자와 함께 사발에 제공된다. 마시기 전에 국자로 젓거나, 뚜껑을 열지 않은 상태에서 병을 여러 번 부드럽게 뒤집어서 침전물을 섞는다. 이후 컵이 아닌 작은 그릇에 부어 마신다. 이는 막걸리를 가만히 놔두면 바닥으로 내려가는 흐린 흰색 부분과 위로 올라가는 맑고 옅은 노란색 액체로 분리되는 경향이 있기 때문이다. 막걸리는 파전, 해물파전, 빈대떡 등 부침개와 함께 나오는 경우가 많다. 한국인은 보통 막걸리를 부침개와 함께 먹는다. 과일 칵테일을 만들기 위해 막걸리를 망고, 파인애플과 같은 과일과 얼음과 섞기도 하고, 사이다와 막걸리를 섞어 ‘막사’라는 간단한 칵테일을 만들기도 한다. 막걸리와 꿀을 섞은 것을 꿀막걸리라고 한다. 발효 과정에서 존재하는 미생물로 인해 막걸리는 유익균을 함유한다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "막걸리",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%A7%89%EA%B1%B8%EB%A6%AC&oldid=42990513",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 42990513,
+    "edit": "trích 9 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-makgeolli-1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "막걸리는 반드시 따뜻하게 데워서 마신다.",
+      "막걸리는 보통 컵에 따라서 바로 마신다.",
+      "막걸리는 부침개와 함께 먹는 경우가 많다.",
+      "막걸리는 병을 세게 흔들어서 열어야 한다."
+     ],
+     "answer": 2,
+     "evidence": "부침개와 함께 나오는 경우가 많다",
+     "why": {
+      "en": "(3) “부침개와 함께 나오는 경우가 많다” – The text says makgeolli is often served with pancakes such as pajeon.",
+      "vi": "(3) “부침개와 함께 나오는 경우가 많다” – Bài viết nói makgeolli thường được dùng kèm bánh xèo như pajeon.",
+      "es": "(3) “부침개와 함께 나오는 경우가 많다” – El texto dice que el makgeolli suele servirse con tortitas como el pajeon.",
+      "pt": "(3) “부침개와 함께 나오는 경우가 많다” – O texto diz que o makgeolli costuma ser servido com panquecas, como a pajeon.",
+      "fr": "(3) “부침개와 함께 나오는 경우가 많다” – Le texte dit que le makgeolli est souvent servi avec des galettes comme le pajeon.",
+      "de": "(3) “부침개와 함께 나오는 경우가 많다” – Der Text sagt, dass Makgeolli oft mit Pfannkuchen wie Pajeon serviert wird.",
+      "id": "(3) “부침개와 함께 나오는 경우가 많다” – Teks menyatakan makgeolli sering disajikan bersama pancake seperti pajeon.",
+      "th": "(3) “부침개와 함께 나오는 경우가 많다” – บทความบอกว่ามักกอลลีมักเสิร์ฟคู่กับแพนเค้กเกาหลีอย่างพาจอน",
+      "zh": "(3) “부침개와 함께 나오는 경우가 많다” – 文中说马格利酒常与葱饼等煎饼一起上桌。",
+      "ja": "(3) “부침개와 함께 나오는 경우가 많다” – 本文によると、マッコリはパジョンなどのチヂミと一緒に出されることが多い。",
+      "ko": "(3) “부침개와 함께 나오는 경우가 많다” – 본문에 따르면 막걸리는 파전 같은 부침개와 함께 나오는 경우가 많다.",
+      "hi": "(3) “부침개와 함께 나오는 경우가 많다” – पाठ के अनुसार मक्कोलि अक्सर पाजोन जैसे पैनकेक के साथ परोसी जाती है।",
+      "ar": "(3) “부침개와 함께 나오는 경우가 많다” – يذكر النص أن المكولي يُقدَّم غالبًا مع فطائر مثل الباجون.",
+      "ru": "(3) “부침개와 함께 나오는 경우가 많다” – В тексте сказано, что макколли часто подают с блинами, например с пачжоном.",
+      "tr": "(3) “부침개와 함께 나오는 경우가 많다” – Metinde makgeolli'nin çoğunlukla pajeon gibi gözlemelerle birlikte servis edildiği söylenir."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-makgeolli-1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "막걸리를 마시기 전에 침전물을 섞는 이유로 맞는 것을 고르십시오.",
+     "options": [
+      "막걸리가 위아래 두 부분으로 나뉘는 경향이 있기 때문이다.",
+      "막걸리의 알코올 도수를 낮추기 위해서이다.",
+      "막걸리가 오래 보관되도록 하기 위해서이다.",
+      "막걸리에 들어 있는 공기를 빼기 위해서이다."
+     ],
+     "answer": 0,
+     "evidence": "분리되는 경향이 있기 때문이다",
+     "why": {
+      "en": "(1) “분리되는 경향이 있기 때문이다” – Left alone, makgeolli separates into a cloudy lower part and a clear upper liquid, so it is mixed first.",
+      "vi": "(1) “분리되는 경향이 있기 때문이다” – Để yên, makgeolli tách thành phần đục ở dưới và nước trong ở trên, nên phải lắc đều trước.",
+      "es": "(1) “분리되는 경향이 있기 때문이다” – Si se deja reposar, el makgeolli se separa en una parte turbia abajo y un líquido claro arriba, por eso se mezcla antes.",
+      "pt": "(1) “분리되는 경향이 있기 때문이다” – Deixado parado, o makgeolli se separa em uma parte inferior turva e um líquido superior claro, por isso é misturado antes.",
+      "fr": "(1) “분리되는 경향이 있기 때문이다” – Laissé au repos, le makgeolli se sépare en une partie basse trouble et un liquide clair au-dessus ; on le mélange donc d'abord.",
+      "de": "(1) “분리되는 경향이 있기 때문이다” – Makgeolli trennt sich von selbst in einen trüben unteren und einen klaren oberen Teil, daher wird er zuerst gemischt.",
+      "id": "(1) “분리되는 경향이 있기 때문이다” – Jika didiamkan, makgeolli terpisah menjadi bagian bawah yang keruh dan cairan atas yang bening, jadi diaduk dulu.",
+      "th": "(1) “분리되는 경향이 있기 때문이다” – ถ้าตั้งทิ้งไว้ มักกอลลีจะแยกเป็นส่วนล่างขุ่นกับของเหลวใสด้านบน จึงต้องผสมก่อน",
+      "zh": "(1) “분리되는 경향이 있기 때문이다” – 马格利酒放置后会分成浑浊的下层和清澈的上层液体，所以要先摇匀。",
+      "ja": "(1) “분리되는 경향이 있기 때문이다” – 放置するとマッコリは濁った下層と澄んだ上澄みに分離するため、先によく混ぜる。",
+      "ko": "(1) “분리되는 경향이 있기 때문이다” – 가만히 두면 막걸리는 탁한 아랫부분과 맑은 윗부분으로 분리되므로 먼저 섞어 준다.",
+      "hi": "(1) “분리되는 경향이 있기 때문이다” – यूँ ही छोड़ने पर मक्कोलि नीचे गदले और ऊपर साफ़ द्रव में बँट जाती है, इसलिए पहले मिलाई जाती है।",
+      "ar": "(1) “분리되는 경향이 있기 때문이다” – عند تركه يتفرق المكولي إلى جزء سفلي عكر وسائل علوي صافٍ، لذا يُحرَّك أولًا.",
+      "ru": "(1) “분리되는 경향이 있기 때문이다” – Если оставить макколли, оно расслаивается на мутный низ и прозрачную жидкость сверху, поэтому его сначала перемешивают.",
+      "tr": "(1) “분리되는 경향이 있기 때문이다” – Makgeolli bekletilirse bulanık alt kısım ile berrak üst sıvıya ayrılır, bu yüzden önce karıştırılır."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-baekdu-1",
+   "type": "medium",
+   "text": "또한, 백두산은 만주 북동에서 서남서 방향으로 뻗은 장백산맥의 주봉이기도 하다. 백두산에 관련된 신화는 만주족에게도 나타난다. 만주족의 기원신화의 중심지 또한 백두산이며, 청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다. 백두산의 기후변화는 매우 고질적이다. 백두산에는 다양한 동물이 살고 있다. 다만 호랑이, 표범, 늑대 등 대형 맹수 대부분은 백두산에서도 멸종되었다. 여러 광물질이 함유된 화산재는 비옥한 토양을 형성하여 동식물 번식에 좋은 환경을 제공한다. 이후 백두산은 1925년 마지막으로 분화한 후 90여년 넘게 화산활동을 멈추었다. 백두산에는 많은 자연 온천이 있고, 두갈래의 형제폭포와 중국 쪽의 비룡폭포 등 여러 개의 폭포가 있다. 백두산 대폭발 정도 규모의 분화는 지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상이기 때문이다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "백두산",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%B0%B1%EB%91%90%EC%82%B0&oldid=42968098",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 42968098,
+    "edit": "trích 10 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-baekdu-1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "백두산의 신화는 우리나라에만 전해 내려온다.",
+      "청나라 시절에 백두산은 만주족에게 특별한 산이었다.",
+      "호랑이와 표범은 지금도 백두산에 가장 많이 산다.",
+      "백두산은 1925년 이후에도 계속해서 분화하고 있다."
+     ],
+     "answer": 1,
+     "evidence": "청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다",
+     "why": {
+      "en": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – The text says Baekdusan was a special sacred mountain for the Manchu people during the Qing era.",
+      "vi": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – Bài viết nói thời nhà Thanh, núi Baekdu là ngọn núi thiêng đặc biệt của người Mãn Châu.",
+      "es": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – El texto dice que en la era Qing el monte Baekdu fue una montaña sagrada especial para los manchúes.",
+      "pt": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – O texto diz que o Baekdusan era uma montanha sagrada especial para os manchus na era Qing.",
+      "fr": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – Le texte dit que le Baekdusan était une montagne sacrée spéciale pour les Mandchous sous les Qing.",
+      "de": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – Der Text sagt, dass der Baekdusan zur Qing-Zeit ein besonderer heiliger Berg der Mandschu war.",
+      "id": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – Teks menyatakan Baekdusan adalah gunung suci khusus bagi suku Manchu pada masa Dinasti Qing.",
+      "th": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – บทความบอกว่าภูเขาแพกตูเป็นภูเขาศักดิ์สิทธิ์พิเศษของชาวแมนจูในสมัยราชวงศ์ชิง",
+      "zh": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – 文中说清朝时期白头山是满族的圣山，受到特殊对待。",
+      "ja": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – 本文によると、清の時代に白頭山は満洲族の霊山として特別に扱われた。",
+      "ko": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – 본문에 따르면 청나라 시절 백두산은 만주족의 신성한 산으로 특별한 대우를 받았다.",
+      "hi": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – पाठ के अनुसार छिंग काल में बैकदुसान मांचू लोगों का विशेष पवित्र पर्वत माना जाता था।",
+      "ar": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – يذكر النص أن جبل بيكدو كان جبلًا مقدسًا خاصًا لدى المانشو في عهد أسرة تشينغ.",
+      "ru": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – В тексте сказано, что в эпоху Цин Пэктусан считался особой священной горой маньчжуров.",
+      "tr": "(2) “청나라 시절 백두산은 만주족의 영산으로써 특별한 취급을 받았다” – Metne göre Çing döneminde Baekdusan, Mançular için özel bir kutsal dağ sayılıyordu."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-baekdu-1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "백두산 대폭발 정도 규모의 분화에 대해 알 수 있는 것을 고르십시오.",
+     "options": [
+      "백두산에서 해마다 반복해서 일어나는 현상이다.",
+      "최근 90여 년 동안 여러 번 일어난 현상이다.",
+      "청나라 시절에 처음으로 기록된 현상이다.",
+      "지구 전체에서 보아도 매우 드물게 일어나는 현상이다."
+     ],
+     "answer": 3,
+     "evidence": "지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상",
+     "why": {
+      "en": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – The text says an eruption this large happens only about once every few thousand years worldwide.",
+      "vi": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – Bài viết nói vụ phun trào lớn như vậy trên toàn thế giới chỉ xảy ra khoảng vài nghìn năm một lần.",
+      "es": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – El texto dice que una erupción tan grande ocurre solo una vez cada varios miles de años en todo el mundo.",
+      "pt": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – O texto diz que uma erupção dessa escala ocorre só uma vez a cada alguns milhares de anos no mundo todo.",
+      "fr": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – Le texte dit qu'une éruption de cette ampleur n'arrive qu'une fois tous les quelques milliers d'années dans le monde.",
+      "de": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – Der Text sagt, dass ein so großer Ausbruch weltweit nur etwa alle paar Tausend Jahre vorkommt.",
+      "id": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – Teks menyatakan letusan sebesar ini di seluruh dunia hanya terjadi sekitar sekali setiap beberapa ribu tahun.",
+      "th": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – บทความบอกว่าการระเบิดใหญ่ขนาดนี้เกิดขึ้นทั่วโลกเพียงราวหนึ่งครั้งในไม่กี่พันปี",
+      "zh": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – 文中说这样大规模的喷发，全球范围内约几千年才发生一次。",
+      "ja": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – 本文によると、これほど大規模な噴火は世界的にも数千年に一度しか起きない。",
+      "ko": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – 본문에 따르면 이 정도 규모의 분화는 전 세계적으로도 수천 년에 한 번 정도만 일어난다.",
+      "hi": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – पाठ के अनुसार इतना बड़ा विस्फोट दुनिया भर में केवल कुछ हज़ार वर्षों में एक बार होता है।",
+      "ar": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – يذكر النص أن ثورانًا بهذا الحجم لا يحدث عالميًا إلا مرة كل بضعة آلاف من السنين.",
+      "ru": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – В тексте сказано, что извержение такого масштаба случается во всём мире лишь раз в несколько тысяч лет.",
+      "tr": "(4) “지구 전체 규모에서도 수천 년에 한 번쯤 일어나는 매우 드문 현상” – Metne göre bu büyüklükteki bir patlama dünya genelinde bile ancak birkaç bin yılda bir yaşanır."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-hallasan-1",
+   "type": "medium",
+   "text": "정상에 백록담이라는 화산호가 있는데, 백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다. 맑은 날 해남이나 진도에서 한라산을 바라보면 산 전체가 완만한 원뿔로 보인다. 한라산을 진산이라고 불렀던 까닭은 한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다. 고도에 따라 난대성 식물에서 한대성 또는 고산식물 등 다양한 식생이 나타난다. 한라산 천연보호구역은 지형과 지질 및 식물·동물이 특이한 생태계를 구성하고 있고, 특히 보호가 필요한 많은 학술적 자료를 가지고 있어서 한라산 전체를 천연기념물로 지정하여 보호하고 있다. 한라산은 험준한 한반도 내륙의 산과는 달리 완만한 경사로를 가지고 있다. 어리목 탐방로와 영실 탐방로는 백록담까지 올라가지 못하고, 윗세오름까지만 올라갈 수 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "한라산",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%95%9C%EB%9D%BC%EC%82%B0&oldid=42689884",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 42689884,
+    "edit": "trích 7 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-hallasan-1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "한라산은 맑은 날 해남에서 보면 뾰족한 바위산처럼 보인다.",
+      "백록담의 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다.",
+      "어리목 탐방로를 이용하면 백록담까지 올라갈 수 있다.",
+      "한라산은 한반도 내륙의 산과 같이 경사가 매우 험하다."
+     ],
+     "answer": 1,
+     "evidence": "백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다",
+     "why": {
+      "en": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – The name Baengnokdam comes from the meaning of a place where a white deer drinks water.",
+      "vi": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – Tên Baengnokdam bắt nguồn từ ý nghĩa nơi hươu trắng uống nước.",
+      "es": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – El nombre Baengnokdam viene del significado de lugar donde un ciervo blanco bebe agua.",
+      "pt": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – O nome Baengnokdam vem do significado de lugar onde um cervo branco bebe água.",
+      "fr": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – Le nom Baengnokdam vient du sens de lieu où un cerf blanc boit de l'eau.",
+      "de": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – Der Name Baengnokdam stammt von der Bedeutung eines Ortes, an dem ein weißer Hirsch Wasser trinkt.",
+      "id": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – Nama Baengnokdam berasal dari arti tempat seekor rusa putih minum air.",
+      "th": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – ชื่อแพงนกดัมมาจากความหมายว่าเป็นที่ที่กวางขาวมากินน้ำ",
+      "zh": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – 白鹿潭这个名字源于白鹿在此饮水的意思。",
+      "ja": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – 白鹿潭という名は、白い鹿が水を飲む場所という意味に由来するといわれる。",
+      "ko": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – 백록담이라는 이름은 흰 사슴이 물을 마시는 곳이라는 뜻에서 유래했다고 한다.",
+      "hi": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – बैंगनोकदाम नाम का अर्थ है वह जगह जहाँ सफ़ेद हिरण पानी पीता है।",
+      "ar": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – اسم بيكنوكدام يعني المكان الذي يشرب فيه الغزال الأبيض الماء.",
+      "ru": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – Название Пэннокдам происходит от значения «место, где белый олень пьёт воду».",
+      "tr": "(2) “백록담이라는 이름은 흰 사슴이 물을 먹는 곳이라는 뜻에서 왔다고 전해진다” – Baengnokdam adı, \"beyaz geyiğin su içtiği yer\" anlamından gelir."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-hallasan-1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "한라산을 진산이라고 부른 이유로 맞는 것을 고르십시오.",
+     "options": [
+      "산 전체가 원뿔 모양으로 보이기 때문에",
+      "정상에 흰 사슴이 사는 연못이 있기 때문에",
+      "제주도에서 가장 많은 식물이 자라기 때문에",
+      "큰 바람을 막아 한반도를 지켜 주기 때문에"
+     ],
+     "answer": 3,
+     "evidence": "한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다",
+     "why": {
+      "en": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – Hallasan is called Jinsan because it blocks big winds and protects the peninsula.",
+      "vi": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – Hallasan được gọi là Jinsan vì núi chắn gió lớn thổi tới và bảo vệ sự bình yên của bán đảo.",
+      "es": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – El Hallasan se llama Jinsan porque detiene los grandes vientos y protege la península.",
+      "pt": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – O Hallasan é chamado de Jinsan porque bloqueia os grandes ventos e protege a península.",
+      "fr": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – Le Hallasan est appelé Jinsan car il bloque les grands vents et protège la péninsule.",
+      "de": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – Der Hallasan heißt Jinsan, weil er große Winde abhält und die Halbinsel schützt.",
+      "id": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – Hallasan disebut Jinsan karena menahan angin besar dan melindungi semenanjung.",
+      "th": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – ฮัลลาซานถูกเรียกว่าชินซาน เพราะกั้นลมใหญ่และปกป้องคาบสมุทร",
+      "zh": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – 汉拿山被称为镇山，因为它挡住大风，守护半岛。",
+      "ja": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – 漢拏山は、南太平洋から来る大風を防いで半島を守るため、鎮山と呼ばれる。",
+      "ko": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – 한라산은 큰 바람을 막아 한반도를 지켜 주기 때문에 진산이라고 불린다.",
+      "hi": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – हल्लासान को जिनसान कहा जाता है क्योंकि वह बड़ी हवाओं को रोककर प्रायद्वीप की रक्षा करता है।",
+      "ar": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – يُسمّى هالاسان جينسان لأنه يصدّ الرياح الكبيرة ويحمي شبه الجزيرة.",
+      "ru": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – Халласан называют Чинсаном, потому что он заслоняет полуостров от сильных ветров и оберегает его.",
+      "tr": "(4) “한반도로 밀려오는 남태평양의 큰 바람을 한라산이 막아주어 한반도의 안녕을 지켜 주기 때문이다” – Hallasan'a Jinsan denir, çünkü büyük rüzgârları engelleyerek yarımadayı korur."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-gyeongbok-1",
+   "type": "long",
+   "text": "풍수지리적으로도 백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어 길지의 요건을 갖추고 있다. 경복궁의 구조는 《주례》 〈고공기〉에 입각하여 건축되었다. 3문 3조로 구성되었는데 각각 외조, 내조, 연조이다. 내조는 근정전을 중심으로 하는데, 궁 밖에서 근정전까지 바깥부터 광화문, 흥례문, 근정문이다.\n1395년 태조 이성계의 한양 천도를 계기로 창건되었으며 1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가 1865년(고종 2년)에 흥선대원군의 명으로 중건되었다. 1910년 한일 병합 후 일제강점기에는 1915년 조선물산공진회 개최와 1926년 조선총독부 건설로 많은 전각들이 철거 혹은 훼손되었으며, 그 자리에는 박물관과 잔디밭을 비롯한 정원이 들어섰다. 이러한 모습은 1945년 해방 후에도 이어졌으며 6·25 전쟁을 거치면서 광화문을 비롯한 일부 전각이 추가로 소실되었다.\n1968년 광화문 복원을 시작으로 경복궁의 본모습을 되찾기 위한 각계의 관심과 노력이 증대되어, 1980년대 말부터 본격적인 복원사업 계획이 시작되었다. 1995년 조선총독부 청사 철거를 시작으로 2001년 흥례문 권역 복원, 2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다. 이후에도 각 권역별 주요 전각들을 2045년까지 복원시킬 계획이다.\n조하를 받는 정전인 근정전의 주위에는 근정문을 비롯한 4문이 있었고, 그 북쪽 사정전은 편전이며, 강녕전·교태전 등의 침전, 그 밖에 여러 전각이 있었다. 이때 건립된 전각은 총 390여칸에 이르렀는데, 태조실록에 새 궁궐의 규모, 배치 및 각 건물의 기능이 상세히 기술되어 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "경복궁",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EA%B2%BD%EB%B3%B5%EA%B6%81&oldid=42979150",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 42979150,
+    "edit": "trích 12 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-gyeongbok-1-1",
+     "section": "read",
+     "type": "long",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "경복궁은 한강을 앞에 두고 남산과 관악산에 둘러싸여 있다.",
+      "경복궁은 백악산을 뒤로 하고 낙산과 인왕산에 둘러싸여 있다.",
+      "경복궁은 낙산을 뒤로 하고 백악산과 인왕산에 둘러싸여 있다.",
+      "경복궁은 인왕산을 뒤로 하고 백악산과 낙산에 둘러싸여 있다."
+     ],
+     "answer": 1,
+     "evidence": "백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어",
+     "why": {
+      "en": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – The palace has Baekaksan behind it, with Naksan and Inwangsan on its left and right.",
+      "vi": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – Cung có núi Baekak phía sau, hai bên trái phải là núi Naksan và Inwangsan bao quanh.",
+      "es": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – El palacio tiene el Baegaksan detrás, rodeado a izquierda y derecha por el Naksan y el Inwangsan.",
+      "pt": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – O palácio tem o Baekaksan atrás e, dos lados, o Naksan e o Inwangsan.",
+      "fr": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – Le palais a le Baekaksan derrière lui, avec le Naksan et l'Inwangsan sur les côtés.",
+      "de": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – Der Palast hat den Baekaksan im Rücken, links und rechts liegen der Naksan und der Inwangsan.",
+      "id": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – Istana ini memiliki Baekaksan di belakangnya, dengan Naksan dan Inwangsan di kiri dan kanan.",
+      "th": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – พระราชวังมีภูเขาแพกอักอยู่ด้านหลัง และมีนักซานกับอินวังซานล้อมซ้ายขวา",
+      "zh": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – 景福宫背靠白岳山，左右分别被骆山和仁王山环绕。",
+      "ja": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – 宮殿は白岳山を背にし、左右を駱山と仁王山に囲まれている。",
+      "ko": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – 궁궐은 백악산을 뒤에 두고 좌우로 낙산과 인왕산에 둘러싸여 있다.",
+      "hi": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – महल के पीछे बैगाकसान है, और बाएँ-दाएँ नाकसान तथा इनवांगसान हैं।",
+      "ar": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – خلف القصر جبل بيكاك، وعلى جانبيه جبلا ناكسان وإنوانغسان.",
+      "ru": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – За дворцом находится гора Пэгаксан, а слева и справа его окружают горы Наксан и Инвансан.",
+      "tr": "(2) “백악산을 뒤로 하고 좌우에는 낙산과 인왕산으로 둘러싸여 있어” – Sarayın arkasında Baegaksan, solunda ve sağında ise Naksan ile Inwangsan dağları yer alır."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-gyeongbok-1-2",
+     "section": "read",
+     "type": "long",
+     "q": "경복궁의 역사로 맞는 것을 고르십시오.",
+     "options": [
+      "임진왜란이 끝난 뒤에도 경복궁은 계속 법궁의 역할을 맡았다.",
+      "경복궁은 태조 때 처음 지어진 뒤 한 번도 불타지 않았다.",
+      "경복궁은 임진왜란이 일어나기 전에 법궁의 역할을 잃었다.",
+      "경복궁은 임진왜란으로 불탄 뒤 창덕궁에 법궁의 역할을 넘겼다."
+     ],
+     "answer": 3,
+     "evidence": "1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가",
+     "why": {
+      "en": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – After burning in the Imjin War, Gyeongbokgung handed its royal-palace role to Changdeokgung.",
+      "vi": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – Sau khi bị cháy trong loạn Imjin, Gyeongbokgung nhường vai trò chính cung cho Changdeokgung.",
+      "es": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – Tras arder en la guerra Imjin, Gyeongbokgung cedió su función de palacio real a Changdeokgung.",
+      "pt": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – Depois de queimado na Guerra Imjin, o Gyeongbokgung passou o papel de palácio real ao Changdeokgung.",
+      "fr": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – Brûlé pendant la guerre d'Imjin, le Gyeongbokgung a cédé son rôle de palais royal au Changdeokgung.",
+      "de": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – Nach dem Brand im Imjin-Krieg gab Gyeongbokgung seine Rolle als Hauptpalast an Changdeokgung ab.",
+      "id": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – Setelah terbakar dalam Perang Imjin, Gyeongbokgung menyerahkan peran istana utama kepada Changdeokgung.",
+      "th": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – หลังถูกเผาในสงครามอิมจิน คยองบกกุงยกบทบาทพระราชวังหลักให้ช็องด็อกกุง",
+      "zh": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – 景福宫在壬辰倭乱中被烧毁后，把正宫的地位让给了昌德宫。",
+      "ja": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – 壬辰倭乱で焼失した後、景福宮は法宮の役割を昌徳宮に譲った。",
+      "ko": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – 임진왜란으로 불탄 뒤 경복궁은 법궁의 역할을 창덕궁에 넘겨주었다.",
+      "hi": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – इमजिन युद्ध में जलने के बाद क्योंगबोकगुंग ने राजमहल की भूमिका छांगदोकगुंग को सौंप दी।",
+      "ar": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – بعد احتراقه في حرب إمجين، سلّم قصر كيونغبوك دور القصر الملكي إلى تشانغدوك.",
+      "ru": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – После пожара во время Имджинской войны Кёнбоккун передал роль главного дворца дворцу Чхандоккун.",
+      "tr": "(4) “1592년 임진왜란으로 인해 불탄 이후 법궁의 역할을 창덕궁에 넘겨주었다가” – Imjin Savaşı'nda yandıktan sonra Gyeongbokgung, ana saray rolünü Changdeokgung'a devretti."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-gyeongbok-1-3",
+     "section": "read",
+     "type": "long",
+     "q": "광화문의 복원에 대해 맞는 것을 고르십시오.",
+     "options": [
+      "광화문은 2010년에 목조로 복원되었고 월대는 2023년에 복원되었다.",
+      "광화문의 월대는 2010년에, 목조 건물은 2023년에 복원되었다.",
+      "광화문은 1995년에 목조로 복원되었고 월대는 2001년에 복원되었다.",
+      "광화문은 2023년에 목조로 복원되었으며 월대는 아직 복원되지 않았다."
+     ],
+     "answer": 0,
+     "evidence": "2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다",
+     "why": {
+      "en": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – Gwanghwamun was restored in wood in 2010, and its wolldae platform in 2023.",
+      "vi": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – Gwanghwamun được phục dựng bằng gỗ năm 2010, còn nền wolldae năm 2023.",
+      "es": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – Gwanghwamun se restauró en madera en 2010 y su plataforma wolldae en 2023.",
+      "pt": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – O Gwanghwamun foi restaurado em madeira em 2010, e sua plataforma wolldae, em 2023.",
+      "fr": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – Le Gwanghwamun a été restauré en bois en 2010, et sa plateforme wolldae en 2023.",
+      "de": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – Gwanghwamun wurde 2010 in Holz wiederhergestellt, die Wolldae-Plattform 2023.",
+      "id": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – Gwanghwamun dipugar dengan kayu pada 2010, dan peron wolldae-nya pada 2023.",
+      "th": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – กวังฮวามุนบูรณะด้วยไม้ในปี 2010 และแท่นวอลแดในปี 2023",
+      "zh": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – 光化门于2010年用木材修复，月台于2023年修复。",
+      "ja": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – 光化門は2010年に木造で復元され、月台は2023年に復元された。",
+      "ko": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – 광화문은 2010년에 목조로 복원되었고, 월대는 2023년에 복원되었다.",
+      "hi": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – ग्वांघवामुन 2010 में लकड़ी से और उसका वोलदे चबूतरा 2023 में पुनर्निर्मित हुआ।",
+      "ar": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – أُعيد بناء غوانغهوامون بالخشب عام 2010 وأُعيدت منصته وُولدي عام 2023.",
+      "ru": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – Ворота Кванхвамун восстановили в дереве в 2010 году, а их платформу (воллдэ) — в 2023 году.",
+      "tr": "(1) “2010년 광화문 목조 복원, 2023년 광화문 월대가 복원되었다” – Gwanghwamun 2010'da ahşap olarak, kapının platformu (wolldae) ise 2023'te restore edildi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-gyeongbok-2",
+   "type": "long",
+   "text": "태종의 뒤를 이은 세종은 주로 경복궁에서 지냈는데, 경회루 남측의 궐내각사 권역에 집현전을 짓고 학자들을 가까이 하였다. 또한 경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며, 궁궐의 서북쪽 모퉁이에는 천문 관측시설인 간의대를 마련해 두었다. 건물들의 배치는 국가의 큰 행사를 치르거나 왕이 신하들의 조례를 받는 근정전과 왕이 일반 집무를 보는 사정전을 비롯한 정전과 편전 등이 앞부분에 있으며, 뒷부분에는 왕과 왕비의 거처인 침전과 휴식공간인 후원이 자리잡고 있다. 비록 궁궐 안 대부분의 건물들이 없어지기는 하였지만, 정전·누각 등의 주요 건물들이 남아있고 처음 지어진 자리를 지키고 있어서, 조선의 법궁의 모습을 확인할 수 있는 중요한 유적지이다. 내전은 왕과 왕비가 거처하던 곳으로 왕의 침소인 강녕전과 왕비의 침소인 교태전이 연결되어 있다. 자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다. 고종은 건청궁을 왕의 사비인 내탕금으로 건립했다. 건청궁은 창덕궁 연경당 및 낙선재와 더불어 일반 사대부의 저택과 유사하게 안채와 사랑채로 구분된 건축 형식을 지니고 있으며, 왕의 거처인 장안당과 왕비의 거처인 곤녕합, 그리고 부속 건물인 복수당 등이 배치돼 있다. 동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다. 또한 고종 대 경복궁 중건 후에는 순종이 거처를 하였다. 선원전은 고종 대 경복궁 중건 당시 세워졌으며 지금의 국립민속박물관 자리에 있었다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "경복궁",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EA%B2%BD%EB%B3%B5%EA%B6%81&oldid=42979150",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 42979150,
+    "edit": "trích 11 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-gyeongbok-2-1",
+     "section": "read",
+     "type": "long",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "세종은 경복궁이 아닌 다른 궁궐에서 주로 지냈다.",
+      "집현전은 궁궐의 서북쪽 모퉁이에 세워졌다.",
+      "보루각은 경회루의 남쪽에 세워진 시설이다.",
+      "간의대는 시각을 알려 주는 시설이다."
+     ],
+     "answer": 2,
+     "evidence": "경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며",
+     "why": {
+      "en": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – The Boryugak, which tells the time, was built south of Gyeonghoeru.",
+      "vi": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – Boryugak, nơi báo giờ, được xây ở phía nam Gyeonghoeru.",
+      "es": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – El Boryugak, que indica la hora, se construyó al sur de Gyeonghoeru.",
+      "pt": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – O Boryugak, que marcava as horas, foi construído ao sul do Gyeonghoeru.",
+      "fr": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – Le Boryugak, qui indiquait l'heure, fut construit au sud du Gyeonghoeru.",
+      "de": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – Das Boryugak, das die Uhrzeit anzeigt, wurde südlich von Gyeonghoeru errichtet.",
+      "id": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – Boryugak, yang memberi tahu waktu, dibangun di sebelah selatan Gyeonghoeru.",
+      "th": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – โพรยูกักซึ่งบอกเวลา สร้างไว้ทางใต้ของคยองฮเวรู",
+      "zh": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – 报时的报漏阁建在庆会楼的南面。",
+      "ja": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – 時刻を知らせる報漏閣は、慶会楼の南側に建てられた。",
+      "ko": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – 시각을 알려 주는 보루각은 경회루의 남쪽에 세워졌다.",
+      "hi": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – समय बताने वाला बोर्यूगाक क्योंघोइरू के दक्षिण में बनाया गया था।",
+      "ar": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – بُني برج بوريوغاك، الذي يعلن الوقت، جنوب كيونغهوي رو.",
+      "ru": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – Башню Борюгак, показывающую время, построили к югу от павильона Кёнхверу.",
+      "tr": "(3) “경회루의 남쪽에는 시각을 알려주는 보루각을 세웠으며” – Zamanı bildiren Boryugak, Gyeonghoeru'nun güneyine inşa edildi."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-gyeongbok-2-2",
+     "section": "read",
+     "type": "long",
+     "q": "경복궁의 내전에 대한 설명으로 맞는 것을 고르십시오.",
+     "options": [
+      "자경전은 왕의 할머니가 지내던 곳이다.",
+      "강녕전은 왕비의 침소로 쓰였던 곳이다.",
+      "교태전은 왕의 침소로 쓰였던 곳이다.",
+      "내전은 신하들이 정무를 보던 곳이다."
+     ],
+     "answer": 0,
+     "evidence": "자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다",
+     "why": {
+      "en": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – Jagyeongjeon is in the inner palace and is the residence of the king's grandmother.",
+      "vi": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – Jagyeongjeon nằm trong nội cung và là nơi ở của bà nội của nhà vua.",
+      "es": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – Jagyeongjeon está en el palacio interior y es la residencia de la abuela del rey.",
+      "pt": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – O Jagyeongjeon fica no palácio interno e era a residência da avó do rei.",
+      "fr": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – Le Jagyeongjeon se trouve dans le palais intérieur et était la résidence de la grand-mère du roi.",
+      "de": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – Jagyeongjeon liegt im Innenpalast und ist die Residenz der Großmutter des Königs.",
+      "id": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – Jagyeongjeon berada di istana dalam dan merupakan kediaman nenek sang raja.",
+      "th": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – ชากยองจ็อนอยู่ในเขตพระราชฐานชั้นใน เป็นที่ประทับของพระอัยยิกาของกษัตริย์",
+      "zh": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – 慈庆殿位于内殿，是王的祖母大王大妃的居所。",
+      "ja": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – 慈慶殿は内殿にあり、大王大妃、つまり王の祖母の住まいである。",
+      "ko": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – 자경전은 내전에 있으며 대왕대비, 즉 왕의 할머니가 머무는 거처이다.",
+      "hi": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – जागयोंगजोन अंतःमहल में है और राजा की दादी का निवास है।",
+      "ar": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – جاغيونغجون في القصر الداخلي وهو مسكن جدة الملك.",
+      "ru": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – Чагёнджон находится во внутренних покоях и служит резиденцией бабушки короля.",
+      "tr": "(1) “자경전도 내전에 있는데 대왕대비, 즉 왕의 할머니의 거처이다” – Jagyeongjeon iç saraydadır ve kralın büyükannesinin ikametgâhıdır."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-gyeongbok-2-3",
+     "section": "read",
+     "type": "long",
+     "q": "동궁에 대해 알 수 있는 것을 고르십시오.",
+     "options": [
+      "왕과 왕비가 함께 지내던 곳이다.",
+      "대왕대비가 거처하던 침전이다.",
+      "역대 왕들의 초상화를 보관하던 곳이다.",
+      "왕세자가 생활하며 교육을 받던 곳이다."
+     ],
+     "answer": 3,
+     "evidence": "동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다",
+     "why": {
+      "en": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – Donggung was the living space of the crown prince and princess, where the prince was educated.",
+      "vi": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – Donggung là nơi sinh sống của thế tử và thế tử tần, cũng là nơi thế tử được giáo dục.",
+      "es": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – Donggung era el espacio de vida del príncipe heredero y su esposa, donde se educaba al príncipe.",
+      "pt": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – O Donggung era o espaço de vida do príncipe e da princesa herdeiros, onde o príncipe era educado.",
+      "fr": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – Le Donggung était l'espace de vie du prince et de la princesse héritiers, où le prince était éduqué.",
+      "de": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – Donggung war der Wohnbereich des Kronprinzen und der Kronprinzessin, wo der Prinz unterrichtet wurde.",
+      "id": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – Donggung adalah ruang tinggal putra mahkota dan putri mahkota, tempat sang pangeran dididik.",
+      "th": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – ทงกุงเป็นที่พำนักของมกุฎราชกุมารและพระชายา และเป็นที่ถวายการศึกษาแก่มกุฎราชกุมาร",
+      "zh": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – 东宫是王世子和世子嫔的生活空间，也是教育王世子的地方。",
+      "ja": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – 東宮は王世子と王世子嬪の生活空間で、王世子の教育が行われた場所である。",
+      "ko": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – 동궁은 왕세자와 왕세자빈의 생활공간이자 왕세자의 교육이 이루어진 곳이다.",
+      "hi": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – डोंगगुंग राजकुमार और राजकुमारी का निवास था, जहाँ राजकुमार की शिक्षा होती थी।",
+      "ar": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – كان دونغغونغ مسكن ولي العهد وزوجته، وفيه تلقى ولي العهد تعليمه.",
+      "ru": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – Тонгун был жилым пространством наследного принца и принцессы, где обучали наследника.",
+      "tr": "(4) “동궁은 왕세자와 왕세자빈의 생활공간이며, 왕세자의 교육이 이루어지던 곳이다” – Donggung, veliaht prens ile prensesin yaşam alanıydı ve prensin eğitimi burada yapılırdı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-geobuk-2",
+   "type": "medium",
+   "text": "왜선에 비해 소재와 설계 면에서 우수하고 단단하여 돌격하여 충돌하는 전법과 함포 전법에 이용되었다. 윗 갑판을 덮고 칼과 창으로 방어하여 일본 수군의 특기이던 접근하여 승선한 후 백병전을 벌이는 전법이 통하지 않았다. 이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다. 거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다. 일본 군함에 비해 튼튼한 구조와 재질로 충돌 전법 시에도 충분히 버틸 수 있었다. 대포가 설치된 선창의 아래층에는 노와 격군이 배치되었다. 격군은 노를 젓는 승무원을 가리키던 말이다. 이 덕분에 학익진과 같은 다양한 해상의 기동 진법을 자유롭게 펼칠 수 있었다. 거북선은 임진왜란 뒤에도 군제상 중요시되었다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "거북선",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EA%B1%B0%EB%B6%81%EC%84%A0&oldid=42522463",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 42522463,
+    "edit": "trích 9 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, chữ số hoặc chi tiết phụ)"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-geobuk-2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "거북선은 일본 군함보다 약해서 충돌 전법에 쓰이지 못했다.",
+      "거북선의 지붕은 조총이나 화살을 막는 데 뛰어났다.",
+      "거북선은 일본 수군처럼 적의 배에 올라가 싸우는 전법을 썼다.",
+      "거북선의 아래층에는 대포만 있고 노를 젓는 사람은 없었다."
+     ],
+     "answer": 1,
+     "evidence": "거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.",
+     "why": {
+      "en": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – The roof was covered with a spiked wooden shell, so it was strong against muskets and arrows.",
+      "vi": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – Mái được phủ lớp vỏ gỗ cắm đinh nên chống súng hỏa mai và tên rất tốt.",
+      "es": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – El techo estaba cubierto por una cubierta de madera con clavos, así que resistía bien mosquetes y flechas.",
+      "pt": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – O teto era coberto por uma carapaça de madeira com espetos, por isso resistia bem a mosquetes e flechas.",
+      "fr": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – Le toit était couvert d'une carapace de bois hérissée de pointes, donc très résistant aux mousquets et aux flèches.",
+      "de": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – Das Dach war mit einer Holzhülle mit Spitzen bedeckt und hielt daher Musketen und Pfeile gut ab.",
+      "id": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – Atapnya ditutup cangkang kayu berpaku sehingga kuat menahan senapan dan panah.",
+      "th": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – หลังคาหุ้มด้วยเปลือกไม้ติดหนามเหล็ก จึงทนต่อปืนคาบศิลาและลูกธนูได้ดี",
+      "zh": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – 屋顶覆盖着插有铁钉或刀的木壳，因此能很好地抵挡鸟铳和弓箭。",
+      "ja": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – 屋根は鉄の釘や刀を刺した木の覆いで覆われていたため、鳥銃や矢などの武器を防ぐのに優れていた。",
+      "ko": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – 지붕이 철못이나 칼을 박은 목갑으로 덮여 있어 조총과 화살 등을 막는 데 뛰어났다.",
+      "hi": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – छत कीलों वाले लकड़ी के आवरण से ढकी थी, इसलिए बंदूकों और तीरों के विरुद्ध मज़बूत थी।",
+      "ar": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – كان السقف مغطى بغلاف خشبي مسمّر، فكان قويًا ضد البنادق والسهام.",
+      "ru": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – Крыша была покрыта деревянным панцирем с шипами, поэтому хорошо защищала от мушкетов и стрел.",
+      "tr": "(2) “거북선 지붕은 철못이나 칼을 박은 목갑으로 덮여 있었기 때문에 근접전에서 조총이나 화살 등의 무기를 막는 데 뛰어났다.” – Çatı, çivili ahşap bir kabukla kaplıydı; bu yüzden tüfek ve oklara karşı çok dayanıklıydı."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-6-ko2-geobuk-2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "이 글을 통해 알 수 있는 것을 고르십시오.",
+     "options": [
+      "격군은 거북선을 지휘하는 장수를 가리키는 말이다.",
+      "일본 수군은 거북선 앞에서 백병전으로 쉽게 이겼다.",
+      "거북선은 함대의 맨 앞에서 적진을 뚫는 돌격선이었다.",
+      "거북선은 임진왜란이 끝난 뒤에는 더 이상 쓰이지 않았다."
+     ],
+     "answer": 2,
+     "evidence": "이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.",
+     "why": {
+      "en": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – It says the Geobukseon led the fleet and broke through enemy lines as an assault ship.",
+      "vi": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – Bài nói Geobukseon dẫn đầu hạm đội, xuyên phá trận địa địch như tàu xung kích.",
+      "es": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – Dice que el Geobukseon encabezaba la flota y rompía las líneas enemigas como barco de asalto.",
+      "pt": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – O texto diz que o Geobukseon liderava a frota e rompia as linhas inimigas como navio de assalto.",
+      "fr": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – Le texte dit que le Geobukseon menait la flotte et perçait les lignes ennemies comme navire d'assaut.",
+      "de": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – Es heißt, das Geobukseon führte die Flotte an und durchbrach als Sturmschiff die feindlichen Linien.",
+      "id": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – Dikatakan Geobukseon memimpin armada dan menembus barisan musuh sebagai kapal penyerbu.",
+      "th": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – บทความบอกว่าเรือเต่านำหน้ากองเรือ ฝ่าแนวข้าศึกในฐานะเรือจู่โจม",
+      "zh": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – 文中说龟船在舰队前列担任突击船，冲破敌阵。",
+      "ja": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – 亀甲船は艦隊の先頭に立ち、敵陣を突破する突撃船の役割を担った。",
+      "ko": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.",
+      "hi": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – कोबुकसोन बेड़े के आगे रहकर शत्रु की पंक्तियाँ तोड़ने वाला आक्रमण-जहाज़ थी।",
+      "ar": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – تقدّمت كوبوكسون الأسطول واخترقت صفوف العدو كسفينة هجوم.",
+      "ru": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – В тексте сказано, что «черепаший корабль» шёл в авангарде флота и прорывал строй врага как штурмовое судно.",
+      "tr": "(3) “이로써 거북선은 함대의 선두에서 적진을 돌파하는 돌격선 역할을 맡았다.” – Metne göre Geobukseon, filonun önünde düşman hattını yaran bir saldırı gemisi olarak görev yaptı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-baekdu-2",
+   "type": "short",
+   "text": "백두산에는 다양한 동물이 살고 있다. 다만 호랑이, 표범, 늑대 등 대형 맹수 대부분은 백두산에서도 멸종되었다. 여러 광물질이 함유된 화산재는 비옥한 토양을 형성하여 동식물 번식에 좋은 환경을 제공한다. 조선민주주의인민공화국은 출입이 비교적 자유롭지 못하기 때문에, 대한민국을 포함한 대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다. 백두산에는 많은 자연 온천이 있고, 두갈래의 형제폭포와 중국 쪽의 비룡폭포 등 여러 개의 폭포가 있다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "백두산",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%B0%B1%EB%91%90%EC%82%B0&oldid=42968098",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-15",
+    "rev": 42968098,
+    "edit": "trích 5 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-6-ko2-baekdu-2-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "백두산에 오르는 관광객 대부분은 북쪽 길을 이용한다.",
+      "백두산을 찾는 관광객 대부분은 중국 쪽 영토를 거쳐 오른다.",
+      "백두산에는 아직도 호랑이와 표범이 많이 살고 있다.",
+      "백두산에는 온천이 없어서 폭포만 구경할 수 있다."
+     ],
+     "answer": 1,
+     "evidence": "대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다",
+     "why": {
+      "en": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – Most tourists, including Koreans, climb Baekdu Mountain through Chinese territory.",
+      "vi": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – Hầu hết du khách, kể cả người Hàn, leo núi Baekdu qua lãnh thổ Trung Quốc.",
+      "es": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – La mayoría de turistas, incluidos coreanos, sube al monte Baekdu por territorio chino.",
+      "pt": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – A maioria dos turistas, inclusive coreanos, sobe o Monte Baekdu pelo território chinês.",
+      "fr": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – La plupart des touristes, Coréens compris, montent au mont Baekdu par le territoire chinois.",
+      "de": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – Die meisten Touristen, auch Koreaner, besteigen den Baekdu-Berg über chinesisches Gebiet.",
+      "id": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – Sebagian besar turis, termasuk orang Korea, mendaki Gunung Baekdu lewat wilayah Tiongkok.",
+      "th": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – นักท่องเที่ยวส่วนใหญ่ รวมถึงชาวเกาหลี ขึ้นภูเขาแพกตูผ่านดินแดนจีน",
+      "zh": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – 包括韩国人在内，大多数游客都经由中国境内登上白头山。",
+      "ja": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – 韓国人を含むほとんどの観光客は、中国の領土を通って白頭山に登る。",
+      "ko": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – 한국인을 포함한 대부분의 관광객은 중국 영토를 통해 백두산에 오른다.",
+      "hi": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – कोरियाई सहित अधिकांश पर्यटक चीनी क्षेत्र से होकर बैकदु पर्वत पर चढ़ते हैं।",
+      "ar": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – معظم السياح، ومنهم الكوريون، يصعدون جبل بيكدو عبر الأراضي الصينية.",
+      "ru": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – Большинство туристов, включая корейцев, поднимаются на Пэктусан через территорию Китая.",
+      "tr": "(2) “대부분의 관광객들은 거의 중화인민공화국 영토를 통해 백두산을 오른다” – Korelilerin de aralarında olduğu turistlerin çoğu Baekdu Dağı'na Çin toprakları üzerinden çıkar."
+     }
+    }
+   ]
+  }
+ ]
+}
