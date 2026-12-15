@@ -1795,6 +1795,20 @@ export const REG = {
    "minutes": 25,
    "est": {},
    "lease": false
+  },
+  {
+   "id": "learn-e2e",
+   "workflow": "learn-e2e.yml",
+   "cron": [
+    "17 19 * * *"
+   ],
+   "priority": "reports",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 25,
+   "est": {},
+   "lease": false
   }
  ]
 };
