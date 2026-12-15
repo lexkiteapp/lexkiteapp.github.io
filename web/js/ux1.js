@@ -303,7 +303,7 @@
     const lost = !fresh && App.streakLost ? App.streakLost() : 0;
     const say = lost ? t('{g} Không sao đâu, ai cũng có ngày bận. Hôm nay mình bắt đầu lại cùng nhau nhé!', { g: greet }) : b.p.left ? t('{g} Hôm nay còn {a} việc trong kế hoạch.', { g: greet, a: b.p.left }) : all ? t('{g} Hôm nay có {b} từ cần ôn.', { g: greet, b: all }) : t('{g} Bạn đã xong kế hoạch hôm nay – tuyệt vời!', { g: greet });
     // teacher-pose-map: Ama sau bệ – người mới vẫy chào (wave), đang học vòng nghỉ (idle, happy)
-    const tch = fresh => Chars.slot('ama', Object.assign(fresh ? { pose: 'wave', clip: true, loop: 6000 } : lost ? { pose: 'empathy' } : { pose: 'happy', idle: true }, { size: 'm', hip: true, lazy: false, style: 'margin-left:auto' })); // hip: lộ tới hông (chủ 06/11)
+    const tch = fresh => Chars.slot('ama', Object.assign(fresh ? { pose: 'wave', clip: true, loop: 6000 } : lost ? { pose: 'happy' } : { pose: 'happy', idle: true }, { size: 'm', hip: true, lazy: false, style: 'margin-left:auto' })); // hip: lộ tới hông (chủ 06/11)
     const d = Object.assign(b, { ini, say: `“${say}”`, xpReady: xpTo ? t('+{x} XP tới mốc kiểm tra', { x: xpTo }) : '', teacher: tch(fresh), pathHtml, unitName: u.name,
       k: { unit: t('Chặng học {n}', { n: u.no }) + ' · ' + u.name, of: t('Bài {a}/{b}', { a: Math.min(at + 1, P.length), b: P.length }), title: (trail.rows.find(r => r.v === 'cur') || nodes[at] || {}).label || t('Bài học'), mins: t('{n} phút', { n: nxMin }), lvl: u.id === 'start' ? 'A1–A2' : CEFR[Math.max(2, Math.min(4, level()))], pct: Math.round(at / P.length * 100), href: `#/lesson/go${Q}`,
         words: ws.length ? `${esc(t('Bạn sẽ học {n} từ:', { n: ws.length }))} ${ws.map(w => `<span class="font-black lt:text-[#17595A] dk:text-[#2BA39A]">${esc(w.word)}</span>`).join(', ')}` : KDESC[kind] ? esc(t(KDESC[kind])) : '' }, // bài không có từ vẫn có 1 dòng mô tả
@@ -421,7 +421,7 @@
     p.style.visibility = 'hidden'; // chờ module nạp rồi mới hiện (không nháy chữ đầy → trống → gõ)
     p.insertAdjacentHTML('beforeend', TB_SLOT); // giữ chỗ nút 🔊 ngay từ khung đầu → gắn bong bóng không xuống dòng/xô bố cục (CLS 0)
     App.loadScript('js/teacher-bubble.js').then(() => window.TeacherBubble && TeacherBubble.attach({ root, textEl: p, slotEl: root.querySelector('[data-tch] .tslot'), who: 'ama', text: say, mood, key: 'today' })).catch(() => {}).finally(() => { p.style.visibility = ''; });
-    if (!lost && window.TPhoto && TPhoto.on()) setTimeout(() => App.loadScript('js/teacher-hello.js').then(() => window.TeacherHello && TeacherHello.auto(root.querySelector('[data-tch] .tslot'), { dayDone })).catch(() => {}), 1200); // giáo viên ảnh vẫy chào MỘT LẦN/ngày (clip trên nền thẻ; cờ tmotion; thiếu/chậm → ảnh tĩnh)
+    if (window.TPhoto && TPhoto.on()) setTimeout(() => App.loadScript('js/teacher-hello.js').then(() => window.TeacherHello && TeacherHello.auto(root.querySelector('[data-tch] .tslot'), { dayDone, lost })).catch(() => {}), 1200); // giáo viên ảnh vẫy chào MỘT LẦN/ngày (clip trên nền thẻ; cờ tmotion; thiếu/chậm → ảnh tĩnh)
   }
 
   // ---------- CSS (chỉ khi cờ bật) ----------
