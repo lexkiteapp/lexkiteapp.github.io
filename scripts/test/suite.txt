@@ -319,6 +319,7 @@ node scripts/test/learn-correct.mjs
 node scripts/test/learn-progress.mjs
 node scripts/test/api-nocache.mjs
 node scripts/test/get-app.mjs
+node scripts/test/getapp-bar.mjs
 node scripts/test/install-links.mjs
 node scripts/test/brand-check.mjs
 node scripts/test/token-contrast.mjs
