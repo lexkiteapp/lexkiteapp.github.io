@@ -23,7 +23,7 @@ const UA = {
 const tick = (ms = 5) => new Promise(r => setTimeout(r, ms));
 
 // opts: touch (iPad giả Mac), standalone, ext {eligible, installed}, onboarded, ls (localStorage ban đầu), reduce (prefers-reduced-motion), hash
-function boot(ua, { touch = 0, standalone = false, ext = null, onboarded = true, ls = {}, reduce = false, hash = '#/start' } = {}) {
+function boot(ua, { touch = 0, standalone = false, ext = null, onboarded = true, ls = {}, reduce = false, hash = '#/start', fonts = null } = {}) {
   const dom = new JSDOM('<!doctype html><html><head></head><body><div class="main"><header class="topbar">top</header><main id="view">view</main></div><div id="modal" hidden></div></body></html>',
     { url: 'https://lexkite.com/app/' + hash, runScripts: 'outside-only', pretendToBeVisual: true });
   const w = dom.window;
@@ -33,6 +33,7 @@ function boot(ua, { touch = 0, standalone = false, ext = null, onboarded = true,
   w.matchMedia = q => ({ matches: standalone && /standalone/.test(q) || reduce && /reduced-motion/.test(q) });
   for (const [k, v] of Object.entries(ls)) w.localStorage.setItem(k, v);
   let intervals = 0; const si = w.setInterval.bind(w); w.setInterval = (f, ms) => { intervals++; return si(f, ms); };
+  if (fonts) Object.defineProperty(w.document, 'fonts', { value: { check: () => fonts.ready, load: f => { fonts.loads.push(f); return Promise.resolve([]); } } });
   w.eval(cfgSrc);
   if (ext) w.LKExt = { eligible: () => ext.eligible, installed: () => ext.installed };
   w.eval(gaSrc);
@@ -105,6 +106,9 @@ for (const [nm, ua, o] of [['Firefox máy tính', UA.firefox, {}], ['Safari Mac'
 { const r = boot(UA.android, { ls: { 'vb.flag.getapp': '0' } }); await r.go('#/home'); ok(!r.bar(), 'vb.flag.getapp=0 → tắt'); }
 { const r = boot(UA.android, { ls: { 'lk.cfg': JSON.stringify({ v: { getapp: '0' } }) } }); await r.go('#/home'); ok(!r.bar(), 'kill switch lk.cfg.v.getapp=0 → tắt mọi máy'); }
 { const r = boot(UA.android, { ls: { 'lk.cfg': JSON.stringify({ v: { getapp: '0' } }), 'vb.flag.getapp': '1' } }); await r.go('#/home'); ok(!!r.bar(), 'vb.flag.getapp=1 ép bật (kiểm thử)'); }
+// 5b) phông Plus Jakarta Sans: không nạp lúc rảnh, nạp ở thao tác đầu; chưa sẵn → không chèn (tránh đổi phông sau khi chèn = CLS); phông sẵn → chèn
+{ const fonts = { ready: false, loads: [] }; const r = boot(UA.android, { fonts }); await tick(50); ok(!fonts.loads.length, 'gói tới (rảnh) KHÔNG nạp phông (phông về giữa lúc cuộn → tính lại bố cục)');
+  await r.go('#/home'); ok(fonts.loads.length >= 2 && fonts.loads.every(f => /"Plus Jakarta Sans"/.test(f)), 'thao tác đầu tiên → nạp phông 600/800 cho đúng chữ sẽ hiện'); ok(!r.bar(), 'phông chưa sẵn → lần đổi trang này không chèn'); fonts.ready = true; await r.go('#/dict'); ok(!!r.bar(), 'phông sẵn → lần đổi trang sau chèn'); }
 // 6) reduced-motion → đứng yên, không hẹn giờ đổi câu
 { const r = boot(UA.android, { reduce: true }); await r.go('#/home'); ok(!!r.bar() && r.intervals() === 0, 'prefers-reduced-motion: không đổi câu'); }
 // 7) hộp thoại đang mở → không chèn
@@ -123,6 +127,7 @@ ok(/INST_EV\.includes\(b\.ev\) \|\| GA_EV\.includes\(b\.ev\) \|\| SC_EV/.test(hi
 ok(/\['head', 'foot', 'menu', 'me', 'top', 'rail', 'inst', 'get', 'bar'\]\.flatMap\(p => \['cws', 'play', 'ios',[^\n]*`app_\$\{p\}_\$\{k\}`/.test(hit), 'hit.js nhận app_bar_<đích> (bấm qua get-app.js)');
 ok(/\['getapp', \(\) => App\.getappArm && App\.getappArm\(\)\]/.test(rd('web/js/d0.js')), 'd0.js gắn nhóm getapp_on|off');
 ok(/height:32px/.test(barSrc) && !/<marquee|@keyframes|animation:/.test(barSrc) && /prefers-reduced-motion:reduce/.test(barSrc), 'CSS: cao 32 px, không marquee/keyframes, có reduced-motion');
+ok(/\.gab-go\{[^}]*height:44px;margin-block:-6px[^}]*color:var\(--primary-text\)/.test(barSrc) && /\.gab-x\{[^}]*width:44px;height:44px;margin-block:-6px/.test(barSrc) && !/::after|position:(relative|absolute)/.test(barSrc) && !/\.gab\{[^}]*overflow:hidden/.test(barSrc), 'chạm: nút cài cao 44 + ✕ 44×44 (lề âm, dải vẫn 32), chữ --primary-text (≥ 4,5), tĩnh (không position/::after), .gab không cắt');
 ok(!/#[0-9a-fA-F]{3,6}\b(?![^<]*<\/use)/.test(barSrc.replace(/href="#i-|#\/me|#modal|#\/|#gab/g, '')), 'CSS dùng token màu (không mã màu viết cứng)');
 ok(/(^|\s)getapp(\s|")/.test((rd('scripts/build-i18n.sh').match(/^LAZY="([^"]*)"/m) || [])[1] || ''), 'i18n: getapp là nhóm tải lười (LAZY)');
 const keys = [...new Set([...barSrc.matchAll(/\bt\('([^']+)'/g)].map(m => m[1]))];
