@@ -465,8 +465,8 @@
         <div class="us-form"><div><span lang="en" translate="no">${esc(e0.key)}</span> <b lang="en" translate="no">${e0.items.slice(0, 2).map(x => esc(x.h)).join(' / ').toUpperCase()}</b>${nv ? `<i class="us-nv" lang="en" translate="no">✗ ${esc(nv)}</i>` : ''}</div><p>${mean(x0.vi, x0.en)}</p></div>
         ${x0.ex[0] ? `<div class="us-quote"><span class="material-symbols-rounded" aria-hidden="true">format_quote</span><div>${exHtml(x0.ex[0])}</div></div>` : ''}</section>` : '';
     const nearW = rel.slice(0, 4);
-    const jumpSecs = [...(rule ? [['rl', 'Giới từ đi kèm']] : []), ...[['mis', misSec], ['verb', vS], ['adv', aS], ['struct', sS], ['pair', cS], ['reg', gS], ['prep', pS]].filter(x => x[1]).map(x => [x[0], x[1][2]])];
-    const jump = jumpSecs.length > 2 ? `<nav class="us-jump" aria-label="${t('Đi tới mục')}">${jumpSecs.map(([id, n]) => `<a href="#/usage/${enc(key)}" data-jump="${id === 'rl' ? 'usRl' : 'us-' + id}">${esc(n)}</a>`).join('')}</nav>` : '';
+    const jumpSecs = [...(rule ? [['rl', t('Giới từ đi kèm')]] : []), ...[['mis', misSec], ['verb', vS], ['adv', aS], ['struct', sS], ['pair', cS], ['reg', gS], ['prep', pS]].filter(x => x[1]).map(x => [x[0], x[1][2]])];
+    const jump = jumpSecs.length > 2 ? `<nav class="us-jump overflow-x-auto" aria-label="${t('Đi tới mục')}">${jumpSecs.map(([id, n]) => `<a href="#/usage/${enc(key)}" data-jump="${id === 'rl' ? 'usRl' : 'us-' + id}">${esc(n)}</a>`).join('')}</nav>` : '';
     const qPhrase = e0 && x0 ? e0.key + ' ' + x0.h : key;
     const queue = !idOnly ? `<section class="card us-sec us-queue" aria-label="${t('Lưu vào sổ')}"><b lang="en" translate="no">${esc(qPhrase)}</b>${saveBtn(qPhrase, x0 ? x0.vi : lib ? lib.vi : '', x0 ? x0.en : lib ? lib.def : '', x0 && x0.ex[0] ? exText(x0.ex[0]) : '', true)}</section>` : '';
     put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Từ liên quan')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + '<!--ustabs-->' + jump + back() + tip
