@@ -6,12 +6,12 @@
 Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['web/js/app.js'])"` · `g.routes` · `g.workflows` · `g.tests` · `g.god`. Mỗi node: exports, imports, importedBy.
 
 ## Khu vực
-- `web/` (4517 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
+- `web/` (4530 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
 - `extension/` (69 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
 - `functions/` (124 file): Cloudflare Pages Functions = backend /api/* (file _*.js là helper dùng chung)
 - `workers/` (17 file): Cloudflare Workers riêng: audio, dict, gemini (AI), mail, media; workers/lib dùng chung
 - `scripts/` (1992 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
-- `.github/workflows/` (293 file): CI/CD + việc nền theo lịch (xem mục Workflows)
+- `.github/workflows/` (294 file): CI/CD + việc nền theo lịch (xem mục Workflows)
 - `infra/` (21 file): Sổ hạ tầng JSON: resources, jobs (nguồn của docs/JOBS.md), media-repos, schema.lock
 - `brand/` (1209 file): tokens.json (màu), logo, stitch/ (ref + DTCG), library/ (kho cảnh/clip video)
 - `content/` (10984 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
@@ -19,7 +19,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `store/` (47 file): Hồ sơ listing Chrome/Edge/Apple/Play
 - `docs/` (358 file): Luật + tài liệu chủ đề (README.md → INDEX.md); cũ: docs/archive
 - API `/api/*` (50): account,admin,admin-accounts,admin-clips,admin-prefs,admin-shared,admin-shorts,ads-report,ads-reward,ai,aiearn,backlinks,capacity,challenge…
-- Thư mục con (số file; js/=web/js, s/=scripts): js/i18n:942 s/test:883 s/video:140 s/stitch:103 s/lib:86 s/ci:73 js/col:64 js/vimg:64 s/cine:54 js/st:52 s/lexicon:44 s/target:42 s/vocab-img:39 s/native:36 js/notes:27 s/content-qa:22 s/ops:21 s/pron:20 js/call:17 s/lesson:16 s/social:15 js/get-app:15 js/irv:15 s/teach:14 s/word-audio:14 s/muse:13 s/sentence-audio:13 s/lipsync:12
+- Thư mục con (số file; js/=web/js, s/=scripts): js/i18n:955 s/test:883 s/video:140 s/stitch:103 s/lib:86 s/ci:73 js/col:64 js/vimg:64 s/cine:54 js/st:52 s/lexicon:44 s/target:42 s/vocab-img:39 s/native:36 js/notes:27 s/content-qa:22 s/ops:21 s/pron:20 js/call:17 s/lesson:16 s/social:15 js/get-app:15 js/irv:15 s/teach:14 s/word-audio:14 s/muse:13 s/sentence-audio:13 s/lipsync:12
 
 ## Sửa ở đâu (tác vụ → file)
 - **Chuỗi i18n (15 ngôn ngữ)**: Khóa = câu tiếng Việt trong t('…'). Bản dịch web/js/i18n/<lang>.js + web/js/i18n/en/*.js; add-on extension/_locales/<lang>/messages.json. Tool: scripts/i18n-missing.mjs, i18n-qa.mjs, gen-i18n.mjs, i18n-sync.sh. Luật: docs/I18N-PIPELINE.md
@@ -113,9 +113,9 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `welcome-page.js`: welcome
 - `write.js`: write
 
-## Workflows (293) theo trigger – tên + mô tả đủ: json `workflows`
+## Workflows (294) theo trigger – tên + mô tả đủ: json `workflows`
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.workflows.filter(w=>/regex/.test(w.file)).map(w=>w.file+' ['+w.triggers+'] '+w.desc).join('\n'))"`
-[cron,manual] 63 · [push:main,pr,manual] 58 · [manual] 56 · [push:main,manual] 23 · [push:main,cron,manual] 22 · [pr,manual] 14 · [push,manual] 12 · [pr,cron,manual] 9 · [push:main,pr,cron,manual] 7 · [cron,manual,after-wf] 4 · [push,pr,manual] 4 · [pr] 3 · [call] 2 · [manual,call] 2 · [push] 2 · [?] 1 · [after-wf] 1 · [manual,after-wf] 1 · [manual,after-wf,call] 1 · [pr,call] 1 · [pr,cron,manual,after-wf] 1 · [push,cron,manual] 1 · [push:main,cron,manual,after-wf] 1 · [push:main,pr] 1 · [push:main,pr,cron,manual,call] 1 · [push:main,pr,manual,after-wf,call] 1 · [push:main,pr,manual,call] 1
+[cron,manual] 63 · [push:main,pr,manual] 58 · [manual] 57 · [push:main,manual] 23 · [push:main,cron,manual] 22 · [pr,manual] 14 · [push,manual] 12 · [pr,cron,manual] 9 · [push:main,pr,cron,manual] 7 · [cron,manual,after-wf] 4 · [push,pr,manual] 4 · [pr] 3 · [call] 2 · [manual,call] 2 · [push] 2 · [?] 1 · [after-wf] 1 · [manual,after-wf] 1 · [manual,after-wf,call] 1 · [pr,call] 1 · [pr,cron,manual,after-wf] 1 · [push,cron,manual] 1 · [push:main,cron,manual,after-wf] 1 · [push:main,pr] 1 · [push:main,pr,cron,manual,call] 1 · [push:main,pr,manual,after-wf,call] 1 · [push:main,pr,manual,call] 1
 
 ## Test (768) → vùng phủ – tên + file đích đủ: json `tests`
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter(t=>/regex|vùng/.test(t.test+t.area)).map(t=>t.file+' → '+t.targets).join('\n'))"`
