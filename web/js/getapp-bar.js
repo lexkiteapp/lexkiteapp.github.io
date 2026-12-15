@@ -32,6 +32,11 @@
     ? [t('Tra nghĩa ngay trên mọi trang web với Lexkite'), t('Lưu từ mới chỉ một chạm khi đọc web'), t('Miễn phí trên {s}', { s: KINDS[k] })]
     : [t('Học mọi lúc trên điện thoại với app Lexkite'), t('Nhắc học mỗi ngày ngay trên điện thoại'), t('Miễn phí trên {s}', { s: KINDS[k] })];
   const cta = k => k !== 'cws' ? t('Tải app') : /Edg\//.test(navigator.userAgent) || !/Chrome\//.test(navigator.userAgent) ? t('Thêm vào trình duyệt') : t('Thêm vào Chrome');
+  // Phông: dải dùng Plus Jakarta Sans 600/800 (biến thiên, tách theo unicode-range). Trang điện thoại có thể chưa nạp mảnh tiếng Việt → chèn rồi đổi phông làm nút xô ngang (CLS ~0,002).
+  // Nạp sẵn lúc gói tới (rảnh) đúng chữ sẽ hiện; chưa sẵn thì lần đổi trang này không chèn (lần sau chèn) → không bao giờ đổi phông sau khi đã chèn.
+  const FW = ['600', '800'].map(w => w + ' 12px "Plus Jakarta Sans"'), sample = k => msgs(k).join(' ') + ' ' + cta(k);
+  const fontLoad = k => { try { if (k && D.fonts) FW.forEach(f => D.fonts.load(f, sample(k)).catch(() => {})); } catch (e) { /* bỏ qua */ } };
+  const fontReady = k => { try { return !D.fonts || FW.every(f => D.fonts.check(f, sample(k))); } catch (e) { return true; } };
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const ico = n => `<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 
@@ -73,6 +78,7 @@
   function show() {
     const main = D.querySelector('.main'), k = kind();
     if (!main || !k) return;
+    if (!bar && !fontReady(k)) { fontLoad(k); return; } // phông chưa sẵn → không chèn lần này (tránh dịch do đổi phông)
     if (!bar) {
       bar = make(k); main.insertBefore(bar, main.firstChild); if (W.LKGetApp) W.LKGetApp.scan(bar);
       if (bar.querySelector('.gab-go').hidden) { drop(); return; } // Chrome máy tính: get-app.js chưa biết add-on đã cài chưa (~1 s) → chưa có link: bỏ (cùng khung hình, không vẽ), lần đổi trang sau thử lại
@@ -91,5 +97,6 @@
     if (bar || Date.now() - lastInput <= 400) show();
   }
   W.addEventListener('hashchange', () => setTimeout(sync, 0));
+  if (eligible()) fontLoad(kind());
   App.getappBar = { sync, drop, eligible, hidden, kind, msgs };
 })();
