@@ -14,7 +14,7 @@ export function githubCandidates(u, cfg = loadRepos()) {
   if (p.includes('..')) return [];
   if (url.hostname === 'audio.lexkite.com') {
     if (!/^\/audio\/[a-z0-9/_-]+\.mp3$/i.test(p)) return [];
-    return [...newest(servingRepos(cfg, 'audio')).map(r => pagesOf(r) + p), GH + p]; // + gốc cũ đóng băng
+    return [...[...servingRepos(cfg, 'audio')].sort((a, b) => +a.id.slice(1) - +b.id.slice(1)).map(r => pagesOf(r) + p), GH + p]; // m2 → m3 → m5 (đúng ORIGINS Worker lexkite-audio) + gốc cũ đóng băng
   }
   if (url.hostname !== 'media.lexkite.com') return [];
   let m = p.match(/^\/(?:(m\d+)\/)?vimg\/([0-9a-f]{16}(?:@2x)?\.(?:webp|avif))$/);

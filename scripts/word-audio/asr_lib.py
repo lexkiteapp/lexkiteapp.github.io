@@ -28,7 +28,7 @@ def fnv(s):
 # CI tải THẲNG từ gốc GitHub Pages của kho media (cùng tệp mà Worker audio.lexkite.com phục vụ, thứ tự ORIGINS trong workers/audio/index.js),
 # KHÔNG qua Worker: gói Free 100k lượt/ngày – 2/11 các lượt nghe hàng chục nghìn tệp làm Worker hết hạn mức (lỗi 1027) cho cả người dùng.
 # url có thể là nhiều gốc nối bằng "|" (thử lần lượt) – xem ORIGINS_L / ORIGINS_W.
-ORIGINS = ['https://lexkiteapp.github.io/lexkite-media-2', 'https://lexkiteapp.github.io']
+ORIGINS = ['https://lexkiteapp.github.io/lexkite-media-2', 'https://lexkiteapp.github.io/lexkite-media-3', 'https://lexkiteapp.github.io/lexkite-media-5', 'https://lexkiteapp.github.io']
 ORIGINS_L = '|'.join(o + '/audio/l/' for o in ORIGINS); ORIGINS_W = '|'.join(o + '/audio/w/' for o in ORIGINS)
 def fetch(url, f):
     base, _, tail = url.rpartition('/')

@@ -3,8 +3,9 @@
 // Máy chủ gần người dùng (có VN), bộ nhớ đệm 1 năm ở Cloudflare & trình duyệt (tên file băm theo nội dung nên không bao giờ đổi), giảm băng thông GitHub.
 // Từ 24/10/2026 mp3 không còn trong repo chính: dò lần lượt ORIGINS (kho mới nhất trước), trả bản 200 đầu tiên; 404 ở mọi gốc → 404 (đệm 60 s).
 // Gốc cuối (lexkiteapp.github.io/audio – bản Pages cũ đóng băng) là dự phòng 1 bản phát hành – gỡ theo docs/STORAGE.md §Gỡ dự phòng.
-// Thêm kho mới (m3…): thêm vào ĐẦU danh sách rồi `wrangler deploy` (thư mục workers/audio, token ~/.config/lexkite/cf-token).
-export const ORIGINS = ['https://lexkiteapp.github.io/lexkite-media-2', 'https://lexkiteapp.github.io'];
+// Thêm kho mới: thêm TRƯỚC gốc cũ rồi deploy bằng workflow audio-worker-deploy.yml (dispatch hoặc đẩy lên main) – không dùng token trên máy.
+// Thứ tự m2 → m3 → m5 → gốc cũ: khóa cũ (m2) trúng ngay không tốn lượt dò; bản thu Muse (m3/m5) thêm tối đa 1–2 lượt 404 (đệm 60 s) ở lần đầu.
+export const ORIGINS = ['https://lexkiteapp.github.io/lexkite-media-2', 'https://lexkiteapp.github.io/lexkite-media-3', 'https://lexkiteapp.github.io/lexkite-media-5', 'https://lexkiteapp.github.io'];
 const YEAR = 31536000; // 404 chỉ đệm 60 s: file mới lên Pages trễ vài phút sau commit, không được kẹt 404 cả giờ
 export default {
   async fetch(req) {
