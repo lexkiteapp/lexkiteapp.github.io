@@ -1,0 +1,35 @@
+# ci-policy: fast-lane – chạy tay + khi đổi chính script/workflow chụp (đường dẫn hẹp); không có việc nặng
+# ⏱️ Bảng INP/LCP/CLS/tác vụ dài mọi trang có clip giáo viên ảnh (Today, bài học, Call): clip bật vs tắt (lk.tmotion), 390×844, sáng/tối × Emma/James. 0 credit, artifact 7 ngày.
+name: Clip perf
+on:
+  workflow_dispatch:
+  push:
+    branches: ['clip-perf*']
+  pull_request:
+    paths: ['scripts/test/clip-perf.mjs', '.github/workflows/clip-perf.yml']
+permissions:
+  contents: read
+concurrency:
+  group: clip-perf-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  shots:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: gen-if-needed (luật 18, gọi thẳng script)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/ci/regen-generated.mjs --needed
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Chụp + đo
+        shell: bash
+        run: |
+          bash scripts/ci/pw-shots-setup.sh
+          node scripts/test/clip-perf.mjs web out/clip-perf | tee -a "$GITHUB_STEP_SUMMARY"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: clip-perf, path: out/clip-perf, retention-days: 7 }
