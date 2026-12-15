@@ -4,7 +4,7 @@
 # WER trượt → ASR thứ hai (medium.en) + so dạng nói: đồng ý với câu chữ → qua kèm lý do (muse-report.json `asr2`); đọc sai/đánh vần → KHÔNG qua, vào danh sách thu lại (`rerecord`).
 # Kết quả: res-muse.json (ok|mos|wer|M | fail:…) – tầng 'M' không tính vào cổng TB-lô TTS (merge.mjs). Trượt → không xuất bản (app giữ giọng cũ).
 #   python3 scripts/muse/ingest.py --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res .media-out/.v3/res-muse.json
-import argparse, json, os, re, shutil, subprocess, sys
+import argparse, json, os, re, shutil, subprocess, sys, unicodedata
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 for p in ('scripts/tts-bench', 'scripts/word-audio', 'scripts/audio-v3'): sys.path.insert(0, os.path.join(ROOT, p))
@@ -38,10 +38,46 @@ def small():   # small.en nạp lười (chỉ khi lượt 1 nhanh trượt)
 def spelled(heard):   # "B I C Y C E": toàn chữ cái rời → người thu đánh vần thay vì đọc từ
     t = re.findall(r"[A-Za-z0-9]+", heard); return len(t) >= 3 and sum(len(w) == 1 for w in t) / len(t) >= 0.7
 sys.path.insert(0, os.path.join(ROOT, 'scripts/cine')); from whisper_det import load as _wload
+
+# ── LÔ THỬ NGÔN NGỮ ĐÍCH (de/es/fr/pt/ja/ko/zh – mục `lang` trong plan): chỉ ĐO, KHÔNG xuất bản (không vào .media-out/audio, không vào chỉ mục). Kết quả → .media-out/.trial/ (artifact) + bảng tóm tắt.
+# ASR đa ngữ (Whisper small, language=lang; trượt → medium); WER theo chữ (de/es/fr/pt) hoặc CER theo ký tự (ja/ko/zh); cổng âm thanh (nhiễu/to/clipping/độ dài) y hệt hồ sơ người.
+CJK = ('ja', 'ko', 'zh'); _ml = {}
+def ml(name):
+    if name not in _ml: _ml[name] = _wload(name)
+    return _ml[name]
+def toks(t, lang):
+    t = unicodedata.normalize('NFKC', t).lower(); t = ''.join(c if not unicodedata.category(c)[0] in 'PSZC' else ' ' for c in t)
+    return list(t.replace(' ', '')) if lang in CJK else t.split()
+def lwer(ref, hyp, lang):
+    r, h = toks(ref, lang), toks(hyp, lang); d = list(range(len(h) + 1))
+    for i, x in enumerate(r, 1):
+        pv, d[0] = d[0], i
+        for j, y in enumerate(h, 1): pv, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, pv + (x != y))
+    return d[-1] / max(1, len(r))
+def hear_l(m, dst, lang):
+    w = dst + '.pad.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', dst, '-af', 'adelay=600:all=1,apad=pad_dur=0.6', '-ar', '16000', '-ac', '1', w], check=True)
+    seg, _ = m.transcribe(w, language=lang, beam_size=5, temperature=0.0, without_timestamps=True, condition_on_previous_text=False); os.remove(w)
+    return ''.join(s_.text for s_ in seg).strip()
 asr_lib._model = _wload(a.asr1); _m1 = a.asr1   # ASR lượt 1
+TR = os.path.join(os.path.dirname(os.path.dirname(a.out)), '.trial'); trial = {}   # .media-out/.trial
 os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True); res = {}; ok = n = 0; rep = {'ok': [], 'asr2': [], 'rerecord': [], 'other': []}
 for it in json.load(open(a.plan)):
     src = os.path.join(a.__dict__['in'], it['file'])
+    if it.get('lang'):   # lô thử ngôn ngữ đích: đo, không xuất bản
+        L = it['lang']; n += 1; os.makedirs(f'{TR}/{L}', exist_ok=True); dst = f"{TR}/{L}/{os.path.basename(it['file'])}"; why = ''; wer = None; heard = ''
+        try:
+            if not os.path.exists(src): raise ValueError('thiếu tệp')
+            raw16 = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', src, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-']), np.float32); snr = noise_snr(raw16)
+            pcm = load(src)
+            if not len(pcm): raise ValueError('im lặng sau khi cắt')
+            if not encode(pcm, dst): raise ValueError('độ to không đạt −16 LUFS')
+            heard = hear_l(ml('small'), dst, L); wer = lwer(it['text'], heard, L)
+            if wer > WER_MAX: h2 = hear_l(ml('medium'), dst, L); w2 = lwer(it['text'], h2, L); heard, wer = (h2, w2) if w2 < wer else (heard, wer)
+            if snr is not None and snr < SNR_MIN: why = f'nhiễu nền SNR {snr:.0f} dB'
+            elif wer > WER_MAX: why = f'{"CER" if L in CJK else "WER"} {wer:.2f}'
+            else: why = gate(heard, heard, 5.0, pcm16(dst), human=True)   # cổng âm thanh (ref = điều nghe được: WER 0, còn clipping/độ dài/nghỉ/lặng)
+        except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'
+        trial.setdefault(L, []).append(dict(file=it['file'], ok=not why, wer=None if wer is None else round(wer, 3), why=why, text=it['text'], heard=heard)); print('✓' if not why else '✗', it['file'], why or f'{wer:.2f}'); ok += not why; continue
     if not os.path.exists(src): print('thiếu', it['file']); continue
     ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(it['text']); t = normalize(txt)
     try:
@@ -75,3 +111,12 @@ for it in json.load(open(a.plan)):
 json.dump(res, open(a.res, 'w')); json.dump(rep, open(re.sub(r'\.json$', '.report.json', a.res), 'w'), ensure_ascii=False, indent=1)
 print(f'✓ Muse: {n} tệp · đạt {ok} (qua nhờ ASR thứ hai {len(rep["asr2"])}) · trượt {n - ok} · THU LẠI {len(rep["rerecord"])} · lỗi khác {len(rep["other"])}')
 for r in rep['rerecord']: print('THU LẠI', r['file'], '|', r['text'], '|', r['heard'], '|', r['why'])
+
+if trial:
+    os.makedirs(TR, exist_ok=True); json.dump(trial, open(f'{TR}/trial.json', 'w'), ensure_ascii=False, indent=1)
+    md = '## Lô thử ngôn ngữ đích (không xuất bản)\n| ngôn ngữ | tệp | đạt | WER/CER TB | lý do trượt chính |\n|---|---|---|---|---|\n'
+    for L, v in sorted(trial.items()):
+        w = [x['wer'] for x in v if x['wer'] is not None]; bad = [x['why'].split(':')[0][:30] for x in v if not x['ok']]
+        md += f"| {L} | {len(v)} | {sum(x['ok'] for x in v)} | {sum(w) / len(w):.3f} | {max(set(bad), key=bad.count) if bad else '-'} |\n" if w else f'| {L} | {len(v)} | 0 | - | {bad[:1]} |\n'
+    print(md)
+    if os.environ.get('GITHUB_STEP_SUMMARY'): open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write(md)
