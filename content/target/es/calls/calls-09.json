@@ -1,0 +1,942 @@
+[
+ {
+  "id": "es-auditoria-ambiental",
+  "em": "🌿",
+  "lv": "C1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Una auditoría ambiental",
+  "tr": "An environmental audit",
+  "role": "an environmental auditor visiting your company",
+  "words": [
+   "auditoría",
+   "emisiones",
+   "cumplimiento",
+   "residuos",
+   "normativa",
+   "medida correctiva",
+   "trazabilidad",
+   "indicador"
+  ],
+  "phrases": [
+   [
+    "Cabe señalar que cumplimos con la normativa vigente.",
+    "It should be noted that we comply with current regulations."
+   ],
+   [
+    "Hemos implementado medidas correctivas.",
+    "We have implemented corrective measures."
+   ],
+   [
+    "Con el fin de reducir nuestras emisiones…",
+    "In order to reduce our emissions…"
+   ]
+  ],
+  "start": "q1",
+  "nodes": {
+   "q1": {
+    "m": "Buenos días. Empecemos por lo básico: ¿cómo gestionan actualmente los residuos que genera la planta?",
+    "o": [
+     "Separamos los residuos en origen y los entregamos a gestores autorizados, con un registro mensual que documenta cada entrega.",
+     "Hemos reducido el volumen de desechos en un treinta por ciento gracias a un programa interno de reutilización de materiales.",
+     "Cabe señalar que los residuos peligrosos se almacenan aparte, en un área señalizada y con acceso restringido."
+    ],
+    "min": 10,
+    "kw": [
+     "gestores",
+     "reutilizacion",
+     "peligrosos"
+    ],
+    "br": [
+     [
+      "gestores",
+      "Un registro mensual es exactamente lo que necesito revisar."
+     ],
+     [
+      "reutilizacion",
+      "Una reducción de ese tamaño merece comprobarse con cifras."
+     ],
+     [
+      "peligrosos",
+      "Veo que le dan la importancia debida a los residuos peligrosos."
+     ]
+    ],
+    "re": "Tomo nota de su respuesta.",
+    "next": "q2"
+   },
+   "q2": {
+    "m": "Entendido. ¿Pueden demostrar que sus emisiones se mantienen dentro de los límites que establece la normativa?",
+    "o": [
+     "Contamos con mediciones trimestrales realizadas por un laboratorio independiente, y todos los informes están a su disposición.",
+     "Instalamos sensores en las chimeneas que transmiten los valores en tiempo real al sistema central de control.",
+     "En el último año superamos el límite en una ocasión, pero lo comunicamos de inmediato y corregimos la causa."
+    ],
+    "min": 10,
+    "kw": [
+     "laboratorio",
+     "sensores",
+     "superamos"
+    ],
+    "br": [
+     [
+      "laboratorio",
+      "La independencia del laboratorio da mucha credibilidad a los datos."
+     ],
+     [
+      "sensores",
+      "Los sensores en tiempo real facilitan mucho una auditoría."
+     ],
+     [
+      "superamos",
+      "Agradezco que reconozca ese incidente sin rodeos."
+     ]
+    ],
+    "re": "Eso quedará reflejado en el informe preliminar.",
+    "next": "q3"
+   },
+   "q3": {
+    "m": "He detectado que algunos documentos carecen de firma. ¿Cómo garantizan la trazabilidad de sus procedimientos?",
+    "o": [
+     "Reconocemos esa deficiencia y vamos a digitalizar los formularios para que cada paso quede registrado con fecha y responsable.",
+     "Cada lote lleva un código que permite rastrear su recorrido desde la recepción hasta la disposición final.",
+     "Designamos a un responsable ambiental que revisa y firma toda la documentación antes de archivarla."
+    ],
+    "min": 10,
+    "kw": [
+     "digitalizar",
+     "codigo",
+     "responsable"
+    ],
+    "br": [
+     [
+      "digitalizar",
+      "La digitalización resolvería buena parte del problema de trazabilidad."
+     ],
+     [
+      "codigo",
+      "Un código por lote es una práctica sólida y fácil de verificar."
+     ],
+     [
+      "responsable",
+      "Contar con un responsable único simplifica mucho la supervisión."
+     ]
+    ],
+    "re": "Lo verificaré durante la inspección de la tarde.",
+    "next": "q4"
+   },
+   "q4": {
+    "m": "¿Qué medidas correctivas piensan adoptar antes de la próxima auditoría y con qué plazos?",
+    "o": [
+     "Proponemos un plan de acción a seis meses, con indicadores claros y revisiones mensuales ante la dirección.",
+     "Invertiremos en un sistema de tratamiento de aguas residuales que estará operativo antes de que termine el trimestre.",
+     "Capacitaremos a todo el personal en buenas prácticas ambientales, porque muchos incidentes se deben a descuidos humanos."
+    ],
+    "min": 10,
+    "kw": [
+     "indicadores",
+     "aguas",
+     "personal"
+    ],
+    "br": [
+     [
+      "indicadores",
+      "Los indicadores medibles son la base de cualquier plan creíble."
+     ],
+     [
+      "aguas",
+      "El tratamiento de aguas es una prioridad en esta zona industrial."
+     ],
+     [
+      "personal",
+      "Formar al personal suele dar mejores resultados que cualquier equipo nuevo."
+     ]
+    ],
+    "re": "Son plazos razonables si se cumplen.",
+    "next": "q5"
+   },
+   "q5": {
+    "m": "Para terminar, ¿qué compromiso concreto asume la empresa de cara a los próximos cinco años?",
+    "o": [
+     "Nos comprometemos a reducir nuestras emisiones a la mitad y a publicar cada año un informe de sostenibilidad auditado.",
+     "Queremos abastecer la planta con energía renovable, de modo que la huella de carbono disminuya de forma sostenida.",
+     "Pretendemos involucrar a la comunidad vecina, con reuniones periódicas donde podamos rendir cuentas con transparencia."
+    ],
+    "min": 10,
+    "kw": [
+     "mitad",
+     "renovable",
+     "comunidad"
+    ],
+    "br": [
+     [
+      "mitad",
+      "Un compromiso cuantificado y público es una señal de seriedad."
+     ],
+     [
+      "renovable",
+      "La energía renovable cambiaría por completo su perfil de emisiones."
+     ],
+     [
+      "comunidad",
+      "Rendir cuentas ante los vecinos suele fortalecer la confianza."
+     ]
+    ],
+    "re": "Muchas gracias por su disposición.",
+    "next": null
+   }
+  },
+  "end": "Hemos terminado. Recibirá el informe de la auditoría en las próximas dos semanas, con las observaciones y los plazos."
+ },
+ {
+  "id": "es-mesa-redonda-migracion",
+  "em": "🌍",
+  "lv": "C1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Una mesa redonda sobre migración",
+  "tr": "A roundtable on migration",
+  "role": "a fellow panelist at a roundtable on migration",
+  "words": [
+   "migrante",
+   "integración",
+   "xenofobia",
+   "remesas",
+   "fronteras",
+   "acogida",
+   "derechos",
+   "contribución"
+  ],
+  "phrases": [
+   [
+    "Hay que abordar el tema desde varios ángulos.",
+    "The issue must be approached from several angles."
+   ],
+   [
+    "En mi opinión, el problema de fondo es…",
+    "In my view, the underlying problem is…"
+   ],
+   [
+    "Si bien es cierto que…, no hay que olvidar que…",
+    "While it is true that…, we must not forget that…"
+   ]
+  ],
+  "start": "q1",
+  "nodes": {
+   "q1": {
+    "m": "Bienvenido a la mesa redonda. Para empezar, ¿por qué cree que tanta gente decide dejar su país hoy en día?",
+    "o": [
+     "Casi siempre buscan seguridad y oportunidades, porque la violencia y la falta de empleo hacen imposible planear un futuro.",
+     "Influyen también el cambio climático y las sequías, que están empujando a comunidades enteras fuera del campo.",
+     "Muchos migran para reunirse con su familia, pues las redes de apoyo facilitan mucho la llegada a un lugar nuevo."
+    ],
+    "min": 10,
+    "kw": [
+     "seguridad",
+     "sequias",
+     "familia"
+    ],
+    "br": [
+     [
+      "seguridad",
+      "La seguridad es el motivo que más se repite en los testimonios."
+     ],
+     [
+      "sequias",
+      "Es cierto, las sequías ya son una causa de desplazamiento."
+     ],
+     [
+      "familia",
+      "Las redes familiares explican gran parte de las rutas migratorias."
+     ]
+    ],
+    "re": "Gracias por abrir el debate.",
+    "next": "q2"
+   },
+   "q2": {
+    "m": "Algunos sostienen que los migrantes presionan los servicios públicos. ¿Qué responde a ese argumento?",
+    "o": [
+     "Los estudios muestran que, a mediano plazo, los migrantes aportan más en impuestos de lo que reciben en servicios.",
+     "Si bien hay una presión inicial sobre la escuela y los hospitales, se resuelve con una planificación adecuada.",
+     "Gran parte de ellos ocupa empleos que otros no quieren, de modo que sostienen sectores enteros de la economía."
+    ],
+    "min": 10,
+    "kw": [
+     "impuestos",
+     "planificacion",
+     "empleos"
+    ],
+    "br": [
+     [
+      "impuestos",
+      "Los datos fiscales suelen desmentir esa preocupación."
+     ],
+     [
+      "planificacion",
+      "Planificar con anticipación evita muchos de esos problemas."
+     ],
+     [
+      "empleos",
+      "Es una realidad que pocas veces se menciona en el debate público."
+     ]
+    ],
+    "re": "Es un punto que conviene seguir discutiendo.",
+    "next": "q3"
+   },
+   "q3": {
+    "m": "¿Qué papel deberían tener los gobiernos para lograr una integración real y no solo una tolerancia superficial?",
+    "o": [
+     "Deberían garantizar el aprendizaje del idioma y el reconocimiento de los títulos, para que nadie quede relegado a trabajos precarios.",
+     "Hace falta combatir la xenofobia con campañas educativas y sanciones claras contra la discriminación en el trabajo y la vivienda.",
+     "Lo ideal sería fomentar espacios de encuentro en los barrios, porque la convivencia cotidiana derriba muchos prejuicios."
+    ],
+    "min": 10,
+    "kw": [
+     "titulos",
+     "xenofobia",
+     "convivencia"
+    ],
+    "br": [
+     [
+      "titulos",
+      "El reconocimiento de títulos es una barrera enorme y poco visible."
+     ],
+     [
+      "xenofobia",
+      "Combatir la xenofobia exige constancia, no solo campañas puntuales."
+     ],
+     [
+      "convivencia",
+      "La convivencia diaria cambia más opiniones que cualquier discurso."
+     ]
+    ],
+    "re": "Coincido en que la integración es cosa de todos.",
+    "next": "q4"
+   },
+   "q4": {
+    "m": "Hablemos de los países de origen. ¿Cree que las remesas compensan la pérdida de talento joven?",
+    "o": [
+     "Las remesas alivian la pobreza de muchas familias, pero no sustituyen a un profesional que ya no vive en el país.",
+     "Habría que crear incentivos para que quienes se van puedan volver, o al menos colaborar con proyectos locales.",
+     "Es una paradoja, ya que el dinero que llega sostiene el consumo, aunque no necesariamente genera desarrollo duradero."
+    ],
+    "min": 10,
+    "kw": [
+     "remesas",
+     "incentivos",
+     "paradoja"
+    ],
+    "br": [
+     [
+      "remesas",
+      "Las remesas ayudan, aunque no resuelven el problema de fondo."
+     ],
+     [
+      "incentivos",
+      "Los incentivos al retorno han dado buenos resultados en algunos casos."
+     ],
+     [
+      "paradoja",
+      "Esa paradoja explica por qué muchos economistas discrepan."
+     ]
+    ],
+    "re": "Un análisis bastante matizado.",
+    "next": "q5"
+   },
+   "q5": {
+    "m": "Para cerrar, ¿qué mensaje le gustaría dejar a quienes miran la migración con miedo o con desconfianza?",
+    "o": [
+     "Les invitaría a conocer una historia concreta, porque detrás de cada cifra hay una persona con sueños y esfuerzos.",
+     "Les diría que la diversidad enriquece a las sociedades, como lo demuestra la historia de casi todos nuestros países.",
+     "Les pediría que exijan soluciones y no culpables, ya que el miedo rara vez produce políticas justas."
+    ],
+    "min": 10,
+    "kw": [
+     "historia",
+     "diversidad",
+     "soluciones"
+    ],
+    "br": [
+     [
+      "historia",
+      "Las historias personales humanizan un tema lleno de cifras."
+     ],
+     [
+      "diversidad",
+      "La historia de nuestros países es, en buena parte, una historia de migraciones."
+     ],
+     [
+      "soluciones",
+      "Exigir soluciones en lugar de culpables es un excelente consejo."
+     ]
+    ],
+    "re": "Gracias por tus palabras.",
+    "next": null
+   }
+  },
+  "end": "Ha sido un placer compartir esta mesa contigo. Seguiremos el diálogo con las preguntas del público."
+ },
+ {
+  "id": "es-humor-ironia",
+  "em": "🎭",
+  "lv": "C2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Matices del humor y la ironía",
+  "tr": "The nuances of humour and irony",
+  "role": "a witty friend who loves wordplay",
+  "words": [
+   "ironía",
+   "sarcasmo",
+   "ingenio",
+   "doble sentido",
+   "humor negro",
+   "tono",
+   "sutileza",
+   "mordaz"
+  ],
+  "phrases": [
+   [
+    "Eso lo dices con toda la ironía del mundo.",
+    "You say that with all the irony in the world."
+   ],
+   [
+    "No hay que tomárselo al pie de la letra.",
+    "It should not be taken literally."
+   ],
+   [
+    "Todo depende del tono y del contexto.",
+    "It all depends on tone and context."
+   ]
+  ],
+  "start": "q1",
+  "nodes": {
+   "q1": {
+    "m": "A mí me fascina la ironía. ¿En qué se diferencia, según tú, del sarcasmo?",
+    "o": [
+     "La ironía dice lo contrario de lo que piensa y confía en la inteligencia del oyente; el sarcasmo, en cambio, suele herir.",
+     "Diría que el sarcasmo es una ironía con mala leche, mientras que la ironía auténtica conserva cierta ternura.",
+     "Para mí la diferencia está en la intención, pues uno busca complicidad y el otro busca humillar."
+    ],
+    "min": 10,
+    "kw": [
+     "herir",
+     "ternura",
+     "complicidad"
+    ],
+    "br": [
+     [
+      "herir",
+      "Esa frontera entre ironía y sarcasmo es, en efecto, muy delgada."
+     ],
+     [
+      "ternura",
+      "Una ironía con ternura es la más difícil de lograr."
+     ],
+     [
+      "complicidad",
+      "La complicidad es la clave de cualquier buen humor."
+     ]
+    ],
+    "re": "Tiene su miga la distinción.",
+    "next": "q2"
+   },
+   "q2": {
+    "m": "Hay quien dice que el humor no se puede explicar sin destruirlo. ¿Estás de acuerdo?",
+    "o": [
+     "Tiene algo de cierto, porque un chiste explicado pierde la sorpresa, que es precisamente lo que lo hace gracioso.",
+     "No del todo; analizar el humor revela mecanismos fascinantes, como el doble sentido y la ruptura de expectativas.",
+     "Depende de quién lo explique, ya que un buen narrador consigue que la explicación misma resulte divertida."
+    ],
+    "min": 10,
+    "kw": [
+     "sorpresa",
+     "mecanismos",
+     "narrador"
+    ],
+    "br": [
+     [
+      "sorpresa",
+      "La sorpresa es el combustible de casi todos los chistes."
+     ],
+     [
+      "mecanismos",
+      "Descubrir esos mecanismos es un placer intelectual aparte."
+     ],
+     [
+      "narrador",
+      "Un buen narrador convierte hasta una explicación en espectáculo."
+     ]
+    ],
+    "re": "Buena observación, aunque discutible.",
+    "next": "q3"
+   },
+   "q3": {
+    "m": "¿Crees que el humor negro tiene límites? ¿Se puede bromear con cualquier tema?",
+    "o": [
+     "Creo que se puede bromear con todo, siempre que quede claro quién es el blanco del chiste y quién no.",
+     "El humor negro puede ser una forma de enfrentar el dolor, pero resulta cruel cuando se burla de las víctimas.",
+     "Más que los temas, importa el tono y la sutileza, porque la misma broma puede consolar o herir."
+    ],
+    "min": 10,
+    "kw": [
+     "blanco",
+     "victimas",
+     "sutileza"
+    ],
+    "br": [
+     [
+      "blanco",
+      "Elegir bien el blanco del chiste lo cambia todo."
+     ],
+     [
+      "victimas",
+      "Reírse con las víctimas y reírse de ellas son cosas muy distintas."
+     ],
+     [
+      "sutileza",
+      "La sutileza es lo que separa a un humorista de un provocador."
+     ]
+    ],
+    "re": "Un tema espinoso, desde luego.",
+    "next": "q4"
+   },
+   "q4": {
+    "m": "Las bromas se pierden al cambiar de idioma o de cultura. ¿Por qué ocurre, a tu juicio?",
+    "o": [
+     "Casi todo el humor se apoya en referencias compartidas, de modo que sin ese trasfondo la gracia se evapora.",
+     "Los juegos de palabras dependen del sonido de cada idioma, y esa música no se deja traducir con facilidad.",
+     "Cada cultura tiene sus propios tabúes, así que lo que provoca risa en un sitio puede resultar ofensivo en otro."
+    ],
+    "min": 10,
+    "kw": [
+     "referencias",
+     "palabras",
+     "tabues"
+    ],
+    "br": [
+     [
+      "referencias",
+      "Las referencias compartidas son el verdadero terreno del humor."
+     ],
+     [
+      "palabras",
+      "Los juegos de palabras son el reto máximo de cualquier traductor."
+     ],
+     [
+      "tabues",
+      "Los tabúes marcan buena parte de las fronteras del humor."
+     ]
+    ],
+    "re": "Muy cierto, y a veces frustrante.",
+    "next": "q5"
+   },
+   "q5": {
+    "m": "Para terminar, cuéntame una situación en la que la ironía te salvó de un momento incómodo.",
+    "o": [
+     "Una vez, en una reunión tensa, comenté que la puntualidad era una virtud rara; todos rieron y se aflojó el ambiente.",
+     "Cuando un vecino me reprochó el ruido, le respondí que mi guitarra estaba ensayando para ganarse su aprecio.",
+     "Recuerdo una cena familiar donde una broma sobre mi cocina evitó una discusión que parecía inevitable."
+    ],
+    "min": 10,
+    "kw": [
+     "reunion",
+     "guitarra",
+     "cocina"
+    ],
+    "br": [
+     [
+      "reunion",
+      "Una frase oportuna vale más que una hora de diplomacia."
+     ],
+     [
+      "guitarra",
+      "Desarmar con una sonrisa es un talento que pocos dominan."
+     ],
+     [
+      "cocina",
+      "Los conflictos familiares se disuelven a menudo con un poco de humor."
+     ]
+    ],
+    "re": "Me has hecho reír, y eso ya es bastante.",
+    "next": null
+   }
+  },
+  "end": "Qué conversación tan ingeniosa. Quedamos en intercambiar chistes la próxima vez, sin explicarlos."
+ },
+ {
+  "id": "es-discurso-homenaje",
+  "em": "🏅",
+  "lv": "C2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Redactar un discurso de homenaje",
+  "tr": "Writing a tribute speech",
+  "role": "a colleague helping you draft a tribute speech for a retiring mentor",
+  "words": [
+   "homenaje",
+   "trayectoria",
+   "legado",
+   "semblanza",
+   "gratitud",
+   "anécdota",
+   "emotivo",
+   "despedida"
+  ],
+  "phrases": [
+   [
+    "Quisiera rendir homenaje a quien nos enseñó tanto.",
+    "I would like to pay tribute to someone who taught us so much."
+   ],
+   [
+    "Su legado perdurará más allá de su jubilación.",
+    "Their legacy will endure beyond retirement."
+   ],
+   [
+    "No encuentro palabras para agradecerle.",
+    "I cannot find the words to thank them."
+   ]
+  ],
+  "start": "q1",
+  "nodes": {
+   "q1": {
+    "m": "Vamos a redactar tu discurso para la despedida de nuestra mentora. ¿Con qué frase quieres abrirlo?",
+    "o": [
+     "Quisiera comenzar agradeciendo a quien, durante treinta años, convirtió este despacho en una escuela de rigor y generosidad.",
+     "Dicen que nadie es imprescindible, pero hoy comprobamos que hay personas cuya ausencia se siente en cada rincón.",
+     "Hoy no vengo a despedir a una colega, sino a celebrar una trayectoria que a muchos nos sirvió de brújula."
+    ],
+    "min": 10,
+    "kw": [
+     "generosidad",
+     "imprescindible",
+     "brujula"
+    ],
+    "br": [
+     [
+      "generosidad",
+      "Esa apertura combina el reconocimiento con un tono cálido."
+     ],
+     [
+      "imprescindible",
+      "Una apertura con un guiño al refrán siempre capta la atención."
+     ],
+     [
+      "brujula",
+      "La imagen de la brújula resulta muy acertada para una mentora."
+     ]
+    ],
+    "re": "Una apertura con carácter.",
+    "next": "q2"
+   },
+   "q2": {
+    "m": "Ahora conviene una anécdota que revele su personalidad. ¿Cuál contarías?",
+    "o": [
+     "Recuerdo que una madrugada corrigió mi informe línea por línea y me dijo que escribir bien es respetar al lector.",
+     "Una vez defendió a un joven becario frente a toda la junta, asumiendo un riesgo que nadie le había pedido.",
+     "Siempre llegaba con un termo de café para repartirlo, y así sus mañanas se volvían el mejor momento de la semana."
+    ],
+    "min": 10,
+    "kw": [
+     "informe",
+     "becario",
+     "cafe"
+    ],
+    "br": [
+     [
+      "informe",
+      "Esa anécdota muestra su exigencia y su cariño a la vez."
+     ],
+     [
+      "becario",
+      "Defender al más débil define muy bien el carácter de una persona."
+     ],
+     [
+      "cafe",
+      "Los pequeños gestos cotidianos suelen ser los más recordados."
+     ]
+    ],
+    "re": "Me imagino perfectamente la escena.",
+    "next": "q3"
+   },
+   "q3": {
+    "m": "¿Cómo resumirías su legado profesional sin caer en los clichés habituales?",
+    "o": [
+     "Su legado no se mide en premios, sino en las personas que formó y que hoy dirigen proyectos propios.",
+     "Nos enseñó que la excelencia es una costumbre diaria y no un golpe de suerte ni un talento misterioso.",
+     "Dejó una manera de trabajar donde la crítica se hace con respeto y el error se convierte en aprendizaje."
+    ],
+    "min": 10,
+    "kw": [
+     "personas",
+     "excelencia",
+     "error"
+    ],
+    "br": [
+     [
+      "personas",
+      "Medir un legado por las personas formadas es una idea muy potente."
+     ],
+     [
+      "excelencia",
+      "Evitar el mito del talento innato le da profundidad al texto."
+     ],
+     [
+      "error",
+      "Esa idea del error como aprendizaje encaja con su estilo."
+     ]
+    ],
+    "re": "Eso suena sincero y evita lo previsible.",
+    "next": "q4"
+   },
+   "q4": {
+    "m": "Queremos un toque emotivo sin exagerar. ¿Cómo expresarías tu gratitud personal?",
+    "o": [
+     "Le debo la confianza para hablar en público, y ese regalo me acompañará mientras ejerza esta profesión.",
+     "Gracias por creer en mí cuando yo todavía dudaba, y por exigirme más de lo que yo mismo me exigía.",
+     "Si hoy sé distinguir lo urgente de lo importante, es porque usted me lo enseñó con paciencia infinita."
+    ],
+    "min": 10,
+    "kw": [
+     "confianza",
+     "creer",
+     "importante"
+    ],
+    "br": [
+     [
+      "confianza",
+      "La gratitud concreta suena mucho más auténtica que la general."
+     ],
+     [
+      "creer",
+      "Esa frase conmoverá a quienes vivieron algo parecido con ella."
+     ],
+     [
+      "importante",
+      "Dirigirte a ella directamente aportará mucha cercanía."
+     ]
+    ],
+    "re": "Eso va a emocionar a más de uno.",
+    "next": "q5"
+   },
+   "q5": {
+    "m": "Por último, ¿con qué imagen o deseo cerrarías el discurso?",
+    "o": [
+     "Le deseo una jubilación llena de viajes, libros y tardes sin reloj, aunque sabemos que seguirá aconsejándonos por teléfono.",
+     "Propongo un brindis por quien nos enseñó que el trabajo bien hecho también es una forma de generosidad.",
+     "Terminaría con una sola palabra, gracias, repetida por todos los que alguna vez aprendimos a su lado."
+    ],
+    "min": 10,
+    "kw": [
+     "jubilacion",
+     "brindis",
+     "palabra"
+    ],
+    "br": [
+     [
+      "jubilacion",
+      "Ese cierre mezcla el humor con el afecto de manera equilibrada."
+     ],
+     [
+      "brindis",
+      "Un brindis final une a toda la sala en un mismo gesto."
+     ],
+     [
+      "palabra",
+      "Una palabra sencilla puede resultar la más memorable."
+     ]
+    ],
+    "re": "Perfecto, creo que el discurso ya tiene forma.",
+    "next": null
+   }
+  },
+  "end": "Listo, el borrador quedó muy bien. Ensáyalo en voz alta y, si hace falta, ajustamos el ritmo."
+ },
+ {
+  "id": "es-etica-inteligencia-artificial",
+  "em": "🤖",
+  "lv": "C2",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Un debate sobre la ética de la inteligencia artificial",
+  "tr": "A debate on the ethics of artificial intelligence",
+  "role": "a friend with strong opinions about technology",
+  "words": [
+   "algoritmo",
+   "sesgo",
+   "transparencia",
+   "responsabilidad",
+   "privacidad",
+   "autonomía",
+   "regulación",
+   "vigilancia"
+  ],
+  "phrases": [
+   [
+    "Habría que preguntarse quién asume la responsabilidad.",
+    "We should ask who takes responsibility."
+   ],
+   [
+    "Los beneficios no deben ocultar los riesgos.",
+    "The benefits must not hide the risks."
+   ],
+   [
+    "Se trata de un dilema sin respuestas fáciles.",
+    "It is a dilemma without easy answers."
+   ]
+  ],
+  "start": "q1",
+  "nodes": {
+   "q1": {
+    "m": "Cada vez más decisiones las toman algoritmos, desde un préstamo hasta una contratación. ¿Te parece aceptable?",
+    "o": [
+     "Solo si existe transparencia, porque nadie debería recibir una negativa sin saber en qué criterios se basó.",
+     "Es aceptable como apoyo, pero la decisión final debe recaer en una persona capaz de rendir cuentas.",
+     "Me inquieta, ya que los algoritmos pueden reproducir prejuicios históricos y presentarlos como si fueran objetivos."
+    ],
+    "min": 10,
+    "kw": [
+     "transparencia",
+     "persona",
+     "prejuicios"
+    ],
+    "br": [
+     [
+      "transparencia",
+      "Exigir explicaciones comprensibles es un derecho básico."
+     ],
+     [
+      "persona",
+      "Mantener a una persona responsable evita que todos se laven las manos."
+     ],
+     [
+      "prejuicios",
+      "El sesgo escondido en los datos es uno de los mayores peligros."
+     ]
+    ],
+    "re": "Un buen punto de partida.",
+    "next": "q2"
+   },
+   "q2": {
+    "m": "Si un vehículo autónomo provoca un accidente, ¿quién debería responder: el fabricante, el programador o el dueño?",
+    "o": [
+     "Principalmente el fabricante, pues es quien diseña el sistema y se beneficia económicamente de su uso.",
+     "Creo que la responsabilidad debería repartirse según el grado de control que cada parte tenía sobre el vehículo.",
+     "Haría falta un marco legal nuevo, porque las leyes actuales no contemplan una máquina que decide por sí sola."
+    ],
+    "min": 10,
+    "kw": [
+     "fabricante",
+     "repartirse",
+     "marco"
+    ],
+    "br": [
+     [
+      "fabricante",
+      "La responsabilidad del fabricante parece la opción más coherente."
+     ],
+     [
+      "repartirse",
+      "Repartir la responsabilidad según el control es una solución razonable."
+     ],
+     [
+      "marco",
+      "Sin un marco legal nuevo habrá mucha incertidumbre jurídica."
+     ]
+    ],
+    "re": "Es una pregunta que los tribunales apenas empiezan a plantearse.",
+    "next": "q3"
+   },
+   "q3": {
+    "m": "Las cámaras con reconocimiento facial prometen más seguridad. ¿Cuánta privacidad estarías dispuesto a ceder?",
+    "o": [
+     "Muy poca, porque una vigilancia permanente cambia nuestra conducta aunque no tengamos nada que ocultar.",
+     "Aceptaría su uso en situaciones concretas y con autorización judicial, pero nunca como una práctica generalizada.",
+     "El problema es que esos datos pueden filtrarse o usarse con fines distintos de los que se anunciaron."
+    ],
+    "min": 10,
+    "kw": [
+     "vigilancia",
+     "judicial",
+     "datos"
+    ],
+    "br": [
+     [
+      "vigilancia",
+      "La vigilancia constante erosiona la libertad sin que lo notemos."
+     ],
+     [
+      "judicial",
+      "El control judicial es una garantía indispensable en estos casos."
+     ],
+     [
+      "datos",
+      "La filtración de datos biométricos no tiene vuelta atrás."
+     ]
+    ],
+    "re": "Esa tensión entre seguridad y libertad no se resuelve fácilmente.",
+    "next": "q4"
+   },
+   "q4": {
+    "m": "¿Crees que hay que regular la inteligencia artificial o eso frenaría la innovación?",
+    "o": [
+     "Regular es necesario, y bien diseñada, la norma ofrece certeza a las empresas y protege a los ciudadanos.",
+     "Prefiero una regulación por niveles de riesgo, que sea estricta en salud o justicia y flexible en lo demás.",
+     "El desafío es que la tecnología avanza más rápido que las leyes, de modo que siempre iremos a la zaga."
+    ],
+    "min": 10,
+    "kw": [
+     "certeza",
+     "riesgo",
+     "rapido"
+    ],
+    "br": [
+     [
+      "certeza",
+      "Una norma clara también beneficia a quienes innovan."
+     ],
+     [
+      "riesgo",
+      "Graduar la regulación según el riesgo parece lo más sensato."
+     ],
+     [
+      "rapido",
+      "Esa desventaja temporal es el gran obstáculo de los legisladores."
+     ]
+    ],
+    "re": "Equilibrar ambas cosas es el verdadero reto.",
+    "next": "q5"
+   },
+   "q5": {
+    "m": "Mirando hacia adelante, ¿qué principio considerarías innegociable en el desarrollo de estas tecnologías?",
+    "o": [
+     "La autonomía de las personas: ninguna máquina debería manipular nuestras decisiones sin que lo advirtamos.",
+     "La justicia, porque de nada sirve una tecnología brillante si beneficia solo a unos pocos y perjudica a los demás.",
+     "La posibilidad de apagarla, es decir, que siempre exista un control humano efectivo y verificable."
+    ],
+    "min": 10,
+    "kw": [
+     "autonomia",
+     "justicia",
+     "apagarla"
+    ],
+    "br": [
+     [
+      "autonomia",
+      "Preservar la autonomía humana es, quizá, el principio más profundo."
+     ],
+     [
+      "justicia",
+      "El acceso equitativo debería ser una condición desde el diseño."
+     ],
+     [
+      "apagarla",
+      "Conservar el control humano es una garantía de sentido común."
+     ]
+    ],
+    "re": "Un principio que vale la pena defender.",
+    "next": null
+   }
+  },
+  "end": "Qué conversación tan estimulante. Habrá que seguir pensando en esto, porque las respuestas aún se están escribiendo."
+ }
+]

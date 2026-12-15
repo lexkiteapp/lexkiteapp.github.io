@@ -1,0 +1,921 @@
+[
+ {
+  "id": "es-banco",
+  "em": "🏦",
+  "lv": "A2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "En el banco",
+  "tr": "At the bank",
+  "role": "a friendly bank teller",
+  "words": [
+   "cuenta",
+   "banco",
+   "tarjeta",
+   "dinero",
+   "retirar",
+   "depositar",
+   "identificación",
+   "cajero",
+   "firma",
+   "saldo"
+  ],
+  "phrases": [
+   [
+    "Quisiera abrir una cuenta.",
+    "I would like to open an account"
+   ],
+   [
+    "¿Qué documentos necesito?",
+    "what documents do I need?"
+   ],
+   [
+    "Quiero depositar dinero.",
+    "I want to deposit money"
+   ],
+   [
+    "¿Cuánto cuesta al mes?",
+    "how much is it per month?"
+   ],
+   [
+    "¿Dónde firmo?",
+    "where do I sign?"
+   ]
+  ],
+  "start": "saludo",
+  "nodes": {
+   "saludo": {
+    "m": "¡Buenas tardes! Bienvenida al banco. ¿En qué puedo ayudarle?",
+    "o": [
+     "Quisiera abrir una cuenta de ahorros.",
+     "Necesito depositar dinero en mi cuenta.",
+     "Perdí mi tarjeta y necesito una nueva."
+    ],
+    "min": 4,
+    "kw": [
+     "quisiera",
+     "depositar",
+     "tarjeta"
+    ],
+    "br": [
+     [
+      "abrir|cuenta|ahorro",
+      "Claro. Vamos a abrir su cuenta ahora mismo.",
+      "documentos"
+     ],
+     [
+      "deposit|dinero|efectivo",
+      "Con gusto. Primero necesito ver su identificación.",
+      "documentos"
+     ],
+     [
+      "perdi|tarjeta|nueva|robo",
+      "Lamento escuchar eso. Voy a bloquear la tarjeta vieja.",
+      "tarjeta"
+     ]
+    ],
+    "re": "Con gusto la ayudo.",
+    "next": "documentos"
+   },
+   "documentos": {
+    "m": "Para continuar necesito su identificación y un comprobante de domicilio. ¿Los trae con usted?",
+    "o": [
+     "Sí, aquí tiene mi pasaporte y un recibo de luz.",
+     "Traigo mi identificación, pero no el comprobante.",
+     "No traigo nada. ¿Puedo traerlos mañana?"
+    ],
+    "min": 5,
+    "kw": [
+     "pasaporte",
+     "identificacion",
+     "manana"
+    ],
+    "br": [
+     [
+      "no traigo|no el|manana|nada|olvide",
+      "No se preocupe. Puede volver mañana con los documentos.",
+      "tipo"
+     ],
+     [
+      "aqui|tiene|pasaporte|recibo",
+      "Perfecto, muchas gracias. Todo está en orden.",
+      "tipo"
+     ]
+    ],
+    "re": "Entendido.",
+    "next": "tipo"
+   },
+   "tipo": {
+    "m": "¿Qué tipo de cuenta prefiere? Tenemos una cuenta de ahorros y una cuenta de nómina.",
+    "o": [
+     "Prefiero una cuenta de ahorros, por favor.",
+     "Quiero una cuenta de nómina porque ya trabajo.",
+     "¿Cuál de las dos es más barata?"
+    ],
+    "min": 4,
+    "kw": [
+     "prefiero",
+     "ahorros",
+     "barata"
+    ],
+    "re": "Muy buena elección.",
+    "next": "costo"
+   },
+   "costo": {
+    "m": "La cuenta de ahorros no cobra comisión si mantiene cien dólares. ¿Le parece bien?",
+    "o": [
+     "Sí, me parece bien. ¿Dónde firmo?",
+     "¿Cuánto cuesta si tengo menos dinero?",
+     "Prefiero pensarlo un poco más."
+    ],
+    "min": 4,
+    "kw": [
+     "firmo",
+     "cuesta",
+     "pensarlo"
+    ],
+    "br": [
+     [
+      "cuesta|cuanto|menos|comision",
+      "Si tiene menos, cobramos cinco dólares al mes.",
+      "firma"
+     ],
+     [
+      "pensar|despues|mas|no se",
+      "Sin problema. Aquí tiene un folleto para leer con calma.",
+      "cierre"
+     ]
+    ],
+    "re": "Claro, lo entiendo.",
+    "next": "firma"
+   },
+   "firma": {
+    "m": "Perfecto. Firme aquí, por favor. ¿Quiere también una tarjeta de débito?",
+    "o": [
+     "Sí, quiero una tarjeta de débito.",
+     "No, gracias. Solo la cuenta por ahora.",
+     "Sí, ¿cuánto tiempo tarda en llegar?"
+    ],
+    "min": 4,
+    "kw": [
+     "tarjeta",
+     "gracias",
+     "tarda"
+    ],
+    "re": "Listo, ya quedó registrado.",
+    "next": "cierre"
+   },
+   "tarjeta": {
+    "m": "Necesito su nombre completo y su número de cuenta. ¿Me los puede dar?",
+    "o": [
+     "Me llamo Laura Pérez. Mi número de cuenta es el que está en mi teléfono.",
+     "Claro. Mi nombre es Laura Pérez y no recuerdo el número.",
+     "Sí, un momento. Lo busco en mi cartera."
+    ],
+    "min": 6,
+    "kw": [
+     "nombre",
+     "numero",
+     "momento"
+    ],
+    "re": "Gracias, ya tengo sus datos.",
+    "next": "cierre"
+   },
+   "cierre": {
+    "m": "Todo listo. ¿Necesita algo más hoy?",
+    "o": [
+     "No, eso es todo. Muchas gracias.",
+     "Sí, ¿dónde está el cajero automático?",
+     "Solo quisiera saber cuál es mi saldo."
+    ],
+    "min": 3,
+    "kw": [
+     "gracias",
+     "cajero",
+     "saldo"
+    ],
+    "re": "Para eso estamos.",
+    "next": null
+   }
+  },
+  "end": "Gracias por visitarnos. ¡Que tenga un buen día!"
+ },
+ {
+  "id": "es-boletos-tren",
+  "em": "🚆",
+  "lv": "A2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Comprar boletos de tren",
+  "tr": "Buying train tickets",
+  "role": "a ticket office clerk at the train station",
+  "words": [
+   "boleto",
+   "tren",
+   "via",
+   "ida y vuelta",
+   "horario",
+   "salida",
+   "llegada",
+   "asiento",
+   "ventanilla",
+   "pasajero"
+  ],
+  "phrases": [
+   [
+    "Quisiera dos boletos.",
+    "I would like two tickets"
+   ],
+   [
+    "¿A qué hora sale el tren?",
+    "what time does the train leave?"
+   ],
+   [
+    "De ida y vuelta, por favor.",
+    "round trip, please"
+   ],
+   [
+    "¿De qué vía sale?",
+    "which track does it leave from?"
+   ],
+   [
+    "¿Cuánto cuesta el boleto?",
+    "how much is the ticket?"
+   ]
+  ],
+  "start": "saludo",
+  "nodes": {
+   "saludo": {
+    "m": "¡Buenos días! ¿A dónde desea viajar hoy?",
+    "o": [
+     "Quisiera dos boletos para Guadalajara.",
+     "Necesito un boleto a la capital, por favor.",
+     "Quiero viajar a Puebla este sábado."
+    ],
+    "min": 4,
+    "kw": [
+     "quisiera",
+     "necesito",
+     "boleto"
+    ],
+    "re": "Con gusto.",
+    "next": "tipo"
+   },
+   "tipo": {
+    "m": "¿Quiere boletos de ida solamente o de ida y vuelta?",
+    "o": [
+     "De ida y vuelta, por favor.",
+     "Solo de ida. Regreso en autobús.",
+     "Todavía no sé cuándo regreso."
+    ],
+    "min": 3,
+    "kw": [
+     "ida",
+     "vuelta",
+     "regreso"
+    ],
+    "br": [
+     [
+      "no se|todavia|cuando",
+      "Entonces le recomiendo un boleto abierto de regreso.",
+      "hora"
+     ],
+     [
+      "vuelta|regreso",
+      "Muy bien. Anoto ida y vuelta.",
+      "hora"
+     ]
+    ],
+    "re": "Perfecto.",
+    "next": "hora"
+   },
+   "hora": {
+    "m": "Hay trenes a las nueve, a las doce y a las cinco de la tarde. ¿Cuál prefiere?",
+    "o": [
+     "Prefiero el de las nueve de la mañana.",
+     "El de las doce me parece bien.",
+     "¿A qué hora llega el de las cinco?"
+    ],
+    "min": 4,
+    "kw": [
+     "prefiero",
+     "doce",
+     "llega"
+    ],
+    "br": [
+     [
+      "llega|llegada|cuando|cinco",
+      "El tren de las cinco llega a las ocho y media de la noche.",
+      "hora"
+     ],
+     [
+      "nueve|doce|prefiero|bien",
+      "Excelente. Todavía hay lugares en ese tren.",
+      "asiento"
+     ]
+    ],
+    "re": "Muy bien.",
+    "next": "asiento"
+   },
+   "asiento": {
+    "m": "¿Dónde prefiere sentarse, junto a la ventanilla o junto al pasillo?",
+    "o": [
+     "Prefiero la ventanilla para ver el paisaje.",
+     "Junto al pasillo, por favor.",
+     "No importa. Cualquier asiento está bien."
+    ],
+    "min": 4,
+    "kw": [
+     "ventanilla",
+     "pasillo",
+     "asiento"
+    ],
+    "re": "Anotado.",
+    "next": "precio"
+   },
+   "precio": {
+    "m": "Son sesenta dólares por los dos boletos. ¿Cómo desea pagar?",
+    "o": [
+     "Voy a pagar con tarjeta, por favor.",
+     "En efectivo. ¿Tiene cambio de cien?",
+     "¿Hay descuento para estudiantes?"
+    ],
+    "min": 3,
+    "kw": [
+     "tarjeta",
+     "efectivo",
+     "descuento"
+    ],
+    "br": [
+     [
+      "descuento|estudiante|nino|mayor",
+      "Sí, los estudiantes tienen veinte por ciento de descuento.",
+      "precio"
+     ],
+     [
+      "tarjeta|efectivo|cambio",
+      "Perfecto. Aquí tiene su recibo.",
+      "via"
+     ]
+    ],
+    "re": "Muy bien.",
+    "next": "via"
+   },
+   "via": {
+    "m": "Aquí están sus boletos. El tren sale de la vía cuatro. ¿Necesita algo más?",
+    "o": [
+     "No, muchas gracias. ¿Dónde está la vía cuatro?",
+     "¿Puedo llevar dos maletas en el tren?",
+     "Sí, ¿hay una cafetería en la estación?"
+    ],
+    "min": 4,
+    "kw": [
+     "via",
+     "maletas",
+     "cafeteria"
+    ],
+    "re": "Con gusto le explico.",
+    "next": null
+   }
+  },
+  "end": "Buen viaje y que lo pase muy bien."
+ },
+ {
+  "id": "es-mi-barrio",
+  "em": "🏘️",
+  "lv": "A2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Mi barrio y mi casa",
+  "tr": "My neighborhood and my home",
+  "role": "a new neighbor who wants to know about your area",
+  "words": [
+   "barrio",
+   "vecino",
+   "casa",
+   "cerca",
+   "tranquilo",
+   "parque",
+   "tienda",
+   "calle",
+   "ruido",
+   "transporte"
+  ],
+  "phrases": [
+   [
+    "Vivo en un barrio tranquilo.",
+    "I live in a quiet neighborhood"
+   ],
+   [
+    "Está cerca de mi casa.",
+    "it is near my house"
+   ],
+   [
+    "Hay un parque al lado.",
+    "there is a park next to it"
+   ],
+   [
+    "Me gusta vivir aquí.",
+    "I like living here"
+   ],
+   [
+    "Llevo dos años aquí.",
+    "I have lived here for two years"
+   ]
+  ],
+  "start": "inicio",
+  "nodes": {
+   "inicio": {
+    "m": "¡Hola! Soy tu nuevo vecino. ¿Cómo es tu barrio? ¿Te gusta vivir aquí?",
+    "o": [
+     "Sí, me gusta mucho. Es un barrio muy tranquilo.",
+     "Es un poco ruidoso, pero tiene de todo.",
+     "Llevo poco tiempo aquí, pero me gusta."
+    ],
+    "min": 4,
+    "kw": [
+     "gusta",
+     "tranquilo",
+     "ruidoso"
+    ],
+    "br": [
+     [
+      "ruido|trafico|carros|gente",
+      "El ruido cansa, pero así hay mucha vida.",
+      "casa"
+     ],
+     [
+      "tranquil|gusta|bonito|seguro",
+      "Qué suerte. La tranquilidad vale mucho.",
+      "casa"
+     ]
+    ],
+    "re": "¡Qué bien!",
+    "next": "casa"
+   },
+   "casa": {
+    "m": "¿Y tu casa cómo es? ¿Vives en una casa o en un apartamento?",
+    "o": [
+     "Vivo en un apartamento pequeño con dos habitaciones.",
+     "Vivo en una casa con jardín y un perro.",
+     "Comparto un apartamento con dos amigos."
+    ],
+    "min": 5,
+    "kw": [
+     "vivo",
+     "apartamento",
+     "jardin"
+    ],
+    "br": [
+     [
+      "comparto|amigos|companero",
+      "Compartir casa ayuda a pagar menos.",
+      "lugares"
+     ],
+     [
+      "jardin|perro|casa",
+      "¡Qué lindo tener jardín!",
+      "lugares"
+     ]
+    ],
+    "re": "Suena cómodo.",
+    "next": "lugares"
+   },
+   "lugares": {
+    "m": "¿Qué lugares hay cerca? Necesito una tienda y un parque.",
+    "o": [
+     "Hay un supermercado a dos cuadras de aquí.",
+     "Hay un parque grande al lado de mi casa.",
+     "Hay una farmacia y una panadería en la esquina."
+    ],
+    "min": 5,
+    "kw": [
+     "supermercado",
+     "parque",
+     "farmacia"
+    ],
+    "re": "Muy útil, gracias.",
+    "next": "transporte"
+   },
+   "transporte": {
+    "m": "¿Cómo se llega al centro desde aquí? ¿Hay metro o autobús?",
+    "o": [
+     "Hay una estación de metro cerca de aquí.",
+     "Puedes tomar el autobús número diez.",
+     "Yo voy en bicicleta porque está muy cerca."
+    ],
+    "min": 5,
+    "kw": [
+     "metro",
+     "autobus",
+     "bicicleta"
+    ],
+    "re": "Perfecto, ya sé cómo moverme.",
+    "next": "vecinos"
+   },
+   "vecinos": {
+    "m": "¿Y los vecinos cómo son? ¿Los conoces?",
+    "o": [
+     "Son muy amables. Siempre me saludan.",
+     "Conozco a algunos, pero no hablo mucho con ellos.",
+     "No conozco a nadie todavía."
+    ],
+    "min": 5,
+    "kw": [
+     "amables",
+     "conozco",
+     "nadie"
+    ],
+    "re": "Gracias por contarme.",
+    "next": "fin"
+   },
+   "fin": {
+    "m": "Para terminar, ¿qué te gustaría cambiar de tu barrio?",
+    "o": [
+     "Me gustaría tener más parques y menos ruido.",
+     "Quisiera más tiendas cerca de mi casa.",
+     "No cambiaría nada. Me gusta tal como es."
+    ],
+    "min": 5,
+    "kw": [
+     "gustaria",
+     "quisiera",
+     "cambiaria"
+    ],
+    "re": "Me parece una buena idea.",
+    "next": null
+   }
+  },
+  "end": "Gracias por la información. ¡Ya somos amigos del barrio!"
+ },
+ {
+  "id": "es-cambiar-trabajo",
+  "em": "💼",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Pensar en cambiar de trabajo",
+  "tr": "Thinking about changing jobs",
+  "role": "a friend who listens to your career doubts",
+  "words": [
+   "trabajo",
+   "sueldo",
+   "jefe",
+   "experiencia",
+   "oportunidad",
+   "renunciar",
+   "horario",
+   "ascenso",
+   "ambiente",
+   "cambio"
+  ],
+  "phrases": [
+   [
+    "Estoy pensando en cambiar de trabajo.",
+    "I am thinking about changing jobs"
+   ],
+   [
+    "Me gustaría crecer profesionalmente.",
+    "I would like to grow professionally"
+   ],
+   [
+    "Por un lado… por otro lado…",
+    "on one hand… on the other hand…"
+   ],
+   [
+    "Tengo miedo de arriesgarme.",
+    "I am afraid of taking a risk"
+   ],
+   [
+    "Lo voy a pensar bien.",
+    "I am going to think it over carefully"
+   ]
+  ],
+  "start": "inicio",
+  "nodes": {
+   "inicio": {
+    "m": "Oye, me comentaron que estás pensando en cambiar de trabajo. ¿Es verdad? ¿Qué pasó?",
+    "o": [
+     "Sí, llevo tres años en la misma empresa y quiero algo nuevo.",
+     "Todavía no lo he decidido, pero estoy buscando opciones.",
+     "Me ofrecieron un puesto en otra empresa."
+    ],
+    "min": 6,
+    "kw": [
+     "llevo",
+     "opciones",
+     "ofrecieron"
+    ],
+    "br": [
+     [
+      "ofrecieron|puesto|oferta|otra empresa",
+      "¡Felicidades! Eso significa que valoran tu experiencia.",
+      "razon"
+     ],
+     [
+      "no he decidido|opciones|busco|todavia",
+      "Es normal tener dudas antes de decidir.",
+      "razon"
+     ]
+    ],
+    "re": "Entiendo.",
+    "next": "razon"
+   },
+   "razon": {
+    "m": "¿Cuál es la razón principal? ¿El sueldo, el horario o el ambiente?",
+    "o": [
+     "Principalmente el sueldo, porque no me alcanza para ahorrar.",
+     "Mi jefe no me escucha y no hay oportunidades de ascenso.",
+     "Trabajo demasiadas horas y casi no tengo tiempo libre."
+    ],
+    "min": 7,
+    "kw": [
+     "sueldo",
+     "jefe",
+     "horas"
+    ],
+    "br": [
+     [
+      "horas|horario|tiempo|cansad",
+      "El equilibrio entre trabajo y vida personal es esencial.",
+      "nuevo"
+     ],
+     [
+      "jefe|ascenso|escucha|oportunidad",
+      "Sentirse valorado en el trabajo es muy importante.",
+      "nuevo"
+     ],
+     [
+      "sueldo|dinero|ahorrar|pago",
+      "Un buen sueldo da tranquilidad, sin duda.",
+      "nuevo"
+     ]
+    ],
+    "re": "Tiene sentido.",
+    "next": "nuevo"
+   },
+   "nuevo": {
+    "m": "¿Y cómo es el nuevo puesto? ¿Qué ventajas tendría?",
+    "o": [
+     "Tendría un mejor sueldo y más días de vacaciones.",
+     "Podría trabajar desde casa dos días a la semana.",
+     "Aprendería cosas nuevas y tendría más responsabilidad."
+    ],
+    "min": 7,
+    "kw": [
+     "sueldo",
+     "casa",
+     "aprenderia"
+    ],
+    "re": "Suena prometedor.",
+    "next": "riesgos"
+   },
+   "riesgos": {
+    "m": "Pero todo cambio tiene riesgos. ¿Qué te preocupa de dejar tu trabajo actual?",
+    "o": [
+     "Me preocupa no adaptarme al nuevo equipo.",
+     "Tengo miedo de perder la estabilidad que tengo ahora.",
+     "Extrañaré a mis compañeros, son como una familia."
+    ],
+    "min": 7,
+    "kw": [
+     "preocupa",
+     "miedo",
+     "extranare"
+    ],
+    "re": "Es normal sentir eso.",
+    "next": "decision"
+   },
+   "decision": {
+    "m": "Entonces, ¿qué vas a hacer? ¿Ya tomaste una decisión?",
+    "o": [
+     "Voy a aceptar la oferta, porque es una buena oportunidad.",
+     "Voy a pedir un aumento antes de renunciar.",
+     "Necesito unos días más para pensarlo bien."
+    ],
+    "min": 7,
+    "kw": [
+     "aceptar",
+     "aumento",
+     "pensarlo"
+    ],
+    "br": [
+     [
+      "aumento|pedir|hablar con",
+      "Buena idea. A veces solo hace falta hablar con tu jefe.",
+      "consejo"
+     ],
+     [
+      "dias|pensar|tiempo|no se",
+      "Tómate el tiempo que necesites, no hay prisa.",
+      "consejo"
+     ]
+    ],
+    "re": "Cualquier decisión será buena si la piensas con calma.",
+    "next": "consejo"
+   },
+   "consejo": {
+    "m": "Si pudieras darle un consejo a alguien en tu situación, ¿qué le dirías?",
+    "o": [
+     "Le diría que escuche su corazón y no tenga miedo.",
+     "Le recomendaría comparar bien las ventajas y los riesgos.",
+     "Le diría que hable con personas de confianza antes de decidir."
+    ],
+    "min": 8,
+    "kw": [
+     "diria",
+     "recomendaria",
+     "confianza"
+    ],
+    "re": "Qué buen consejo. Deberías seguirlo tú también.",
+    "next": null
+   }
+  },
+  "end": "Te deseo mucha suerte, decidas lo que decidas. ¡Cuéntame cómo te va!"
+ },
+ {
+  "id": "es-problema-internet",
+  "em": "📶",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Un problema con el internet",
+  "tr": "An internet problem",
+  "role": "a patient customer service agent at an internet company",
+  "words": [
+   "internet",
+   "señal",
+   "módem",
+   "técnico",
+   "factura",
+   "velocidad",
+   "reiniciar",
+   "falla",
+   "servicio",
+   "reclamo"
+  ],
+  "phrases": [
+   [
+    "Mi internet no funciona.",
+    "my internet is not working"
+   ],
+   [
+    "Llevo dos días sin servicio.",
+    "I have been without service for two days"
+   ],
+   [
+    "¿Pueden enviar a un técnico?",
+    "can you send a technician?"
+   ],
+   [
+    "Quisiera un descuento en mi factura.",
+    "I would like a discount on my bill"
+   ],
+   [
+    "Necesito que lo resuelvan pronto.",
+    "I need you to solve it soon"
+   ]
+  ],
+  "start": "saludo",
+  "nodes": {
+   "saludo": {
+    "m": "Gracias por llamar a Conexión Plus. Mi nombre es Carlos. ¿En qué puedo ayudarle?",
+    "o": [
+     "Hola, mi internet no funciona desde ayer por la tarde.",
+     "Buenas tardes. Tengo muy lenta la conexión y ya no aguanto.",
+     "Llevo dos días sin servicio y necesito una solución."
+    ],
+    "min": 6,
+    "kw": [
+     "internet",
+     "lenta",
+     "servicio"
+    ],
+    "br": [
+     [
+      "lenta|velocidad|poco|tarda",
+      "Entiendo. La velocidad baja puede tener varias causas.",
+      "datos"
+     ],
+     [
+      "no funciona|sin servicio|dias|ayer|cortado",
+      "Lamento que lleve tanto tiempo sin servicio.",
+      "datos"
+     ]
+    ],
+    "re": "Lamento mucho el inconveniente.",
+    "next": "datos"
+   },
+   "datos": {
+    "m": "Para ayudarle, ¿me puede dar su nombre completo y la dirección de la instalación?",
+    "o": [
+     "Claro. Me llamo Ana Torres y vivo en la calle Sol, número doce.",
+     "Sí, soy Ana Torres. La dirección es avenida Central, apartamento cuatro.",
+     "Con gusto. Mi nombre es Ana Torres y mi número de cliente es el 4521."
+    ],
+    "min": 6,
+    "kw": [
+     "llamo",
+     "direccion",
+     "cliente"
+    ],
+    "re": "Gracias, ya encontré su cuenta.",
+    "next": "luces"
+   },
+   "luces": {
+    "m": "Voy a revisar su línea. ¿Qué luces ve en el módem? ¿Hay alguna que esté roja o apagada?",
+    "o": [
+     "Veo una luz roja que parpadea.",
+     "Todas las luces están apagadas.",
+     "Está encendida la luz verde, pero no hay internet."
+    ],
+    "min": 5,
+    "kw": [
+     "roja",
+     "apagadas",
+     "verde"
+    ],
+    "br": [
+     [
+      "apagad|nada|ninguna",
+      "Entonces puede ser un problema de energía. Revise el cable, por favor.",
+      "reiniciar"
+     ],
+     [
+      "roja|parpade|rojo",
+      "La luz roja indica que no hay señal de nuestra red.",
+      "reiniciar"
+     ],
+     [
+      "verde|encendid",
+      "Entonces el módem funciona, pero algo falla en la conexión.",
+      "reiniciar"
+     ]
+    ],
+    "re": "Es una información muy útil.",
+    "next": "reiniciar"
+   },
+   "reiniciar": {
+    "m": "Vamos a probar algo. ¿Puede desconectar el módem un minuto y volverlo a conectar?",
+    "o": [
+     "Sí, ya lo desconecté. Espero un minuto.",
+     "Ya lo hice antes y no funcionó.",
+     "Voy a intentarlo, pero estoy en el trabajo ahora."
+    ],
+    "min": 6,
+    "kw": [
+     "desconecte",
+     "antes",
+     "intentarlo"
+    ],
+    "re": "Gracias por su paciencia.",
+    "next": "resultado"
+   },
+   "resultado": {
+    "m": "Hecho el reinicio, veo que la falla viene de la zona. ¿Prefiere que enviemos a un técnico?",
+    "o": [
+     "Sí, por favor. ¿Cuándo podría venir?",
+     "Prefiero que sea por la mañana, si es posible.",
+     "Quisiera además un descuento por los días sin servicio."
+    ],
+    "min": 6,
+    "kw": [
+     "tecnico",
+     "manana",
+     "descuento"
+    ],
+    "br": [
+     [
+      "descuento|factura|cobro|reembolso",
+      "Voy a solicitar un crédito en su próxima factura.",
+      "cita"
+     ],
+     [
+      "cuando|manana|tarde|dia|hora",
+      "Tengo disponible mañana entre las nueve y las doce.",
+      "cita"
+     ]
+    ],
+    "re": "Con gusto me encargo.",
+    "next": "cita"
+   },
+   "cita": {
+    "m": "Quedó programado el técnico para mañana por la mañana. ¿Desea que le envíe un recordatorio por mensaje?",
+    "o": [
+     "Sí, por favor. Envíelo a mi teléfono.",
+     "No es necesario, gracias. Estaré en casa.",
+     "Sí, y si es posible llámeme antes de venir."
+    ],
+    "min": 5,
+    "kw": [
+     "recordatorio",
+     "telefono",
+     "casa"
+    ],
+    "re": "Perfecto, todo quedó registrado.",
+    "next": null
+   }
+  },
+  "end": "Gracias por su paciencia y disculpe las molestias. ¡Que tenga buen día!"
+ }
+]

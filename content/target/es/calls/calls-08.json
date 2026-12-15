@@ -1,0 +1,732 @@
+[
+ {
+  "id": "es-conflicto-vecino",
+  "em": "🏘️",
+  "lv": "B2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Resolver un conflicto con un vecino",
+  "tr": "Resolving a conflict with a neighbor",
+  "role": "a neighbor who plays loud music but is willing to talk",
+  "words": [
+   "vecino",
+   "ruido",
+   "molestia",
+   "acuerdo",
+   "horario",
+   "respeto",
+   "convivencia",
+   "queja",
+   "comunidad",
+   "solución"
+  ],
+  "phrases": [
+   [
+    "Quisiera hablar con usted sobre el ruido.",
+    "I would like to talk with you about the noise."
+   ],
+   [
+    "Entiendo su punto de vista, pero…",
+    "I understand your point of view, but…"
+   ],
+   [
+    "¿Podríamos llegar a un acuerdo?",
+    "Could we reach an agreement?"
+   ],
+   [
+    "Le agradecería que bajara el volumen.",
+    "I would appreciate it if you lowered the volume."
+   ],
+   [
+    "Lo importante es mantener una buena convivencia.",
+    "The important thing is to keep good relations."
+   ]
+  ],
+  "start": "hi",
+  "nodes": {
+   "hi": {
+    "m": "Buenas noches. Dígame, ¿en qué puedo ayudarle? Me dijeron que quería hablar conmigo.",
+    "o": [
+     "Buenas noches. Quisiera hablar con usted sobre el ruido que se escucha desde su apartamento por las noches.",
+     "Disculpe la molestia. Vengo a conversar con calma sobre la música que suena tan fuerte después de las diez.",
+     "Buenas noches. Prefiero hablar directamente con usted antes de presentar una queja a la administración."
+    ],
+    "min": 8,
+    "kw": [
+     "ruido",
+     "música",
+     "queja"
+    ],
+    "br": [
+     [
+      "ruido|musica|fuerte|noche",
+      "Ay, no sabía que se escuchaba tanto en su apartamento."
+     ]
+    ],
+    "re": "Gracias por venir a hablarlo conmigo.",
+    "next": "pro"
+   },
+   "pro": {
+    "m": "Entiendo. La verdad es que trabajo todo el día y por la noche es el único momento en que puedo relajarme con música. ¿Qué le parece?",
+    "o": [
+     "Lo entiendo, pero el ruido me impide dormir y mañana tengo que levantarme a las seis. ¿Podría bajar el volumen?",
+     "Comprendo que necesite relajarse, aunque me gustaría que respetáramos ambos un horario razonable.",
+     "Es normal querer descansar, pero llevo semanas durmiendo mal y eso afecta mi trabajo."
+    ],
+    "min": 9,
+    "kw": [
+     "dormir",
+     "volumen",
+     "horario"
+    ],
+    "br": [
+     [
+      "volumen|bajar|dormir",
+      "Claro, puedo bajar el volumen sin problema."
+     ]
+    ],
+    "re": "Tiene razón, no lo había pensado así.",
+    "next": "hor"
+   },
+   "hor": {
+    "m": "No quiero que tengamos problemas. ¿Hasta qué hora le parece aceptable que ponga música?",
+    "o": [
+     "Le propongo que sea hasta las diez de la noche entre semana y hasta medianoche los fines de semana.",
+     "Me parecería justo que a partir de las diez use audífonos, así los dos podemos descansar tranquilos.",
+     "Podríamos acordar que después de las nueve y media el volumen sea mucho más bajo."
+    ],
+    "min": 9,
+    "kw": [
+     "diez",
+     "audífonos",
+     "acordar"
+    ],
+    "re": "Me parece un horario razonable.",
+    "next": "fiesta"
+   },
+   "fiesta": {
+    "m": "Por cierto, el próximo mes quiero hacer una pequeña reunión de cumpleaños. ¿Eso también sería un problema?",
+    "o": [
+     "No hay problema con una celebración ocasional, siempre que me avise con unos días de anticipación.",
+     "Entiendo que es un día especial. Solo le pediría que la fiesta termine a una hora prudente.",
+     "Con gusto, aunque agradecería que me avisara antes para poder organizarme."
+    ],
+    "min": 9,
+    "kw": [
+     "celebración",
+     "avise",
+     "anticipación"
+    ],
+    "re": "Por supuesto, les avisaré con tiempo.",
+    "next": "paredes"
+   },
+   "paredes": {
+    "m": "También he pensado poner alfombras y cortinas gruesas para que el sonido no pase tanto. ¿Cree que ayudaría?",
+    "o": [
+     "Sin duda ayudaría bastante, y se lo agradezco mucho; es una solución sencilla para los dos.",
+     "Me parece una gran idea. Yo también podría mover mi cama a otra pared para notar menos el ruido.",
+     "Sería un buen comienzo, aunque igual me gustaría que nos mantuviéramos en contacto por si el problema continúa."
+    ],
+    "min": 9,
+    "kw": [
+     "alfombras",
+     "solución",
+     "ruido"
+    ],
+    "re": "Entonces lo haré esta semana.",
+    "next": "close"
+   },
+   "close": {
+    "m": "Muchas gracias por hablarme con tanta franqueza. Prefiero resolver estas cosas así. ¿Quedamos de acuerdo?",
+    "o": [
+     "Quedamos de acuerdo. Gracias por escucharme y por su disposición, así se construye una buena convivencia.",
+     "Perfecto. Si surge cualquier molestia, prefiero que nos avisemos directamente y sin enojos.",
+     "De acuerdo. Le agradezco su comprensión, y ojalá podamos tomar un café algún día."
+    ],
+    "min": 8,
+    "kw": [
+     "acuerdo",
+     "convivencia",
+     "gracias"
+    ],
+    "re": "Qué bueno que lo resolvimos.",
+    "next": null
+   }
+  },
+  "end": "Ha sido una conversación muy productiva. Que tenga buenas noches."
+ },
+ {
+  "id": "es-campana-barrio",
+  "em": "📣",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Planear una campaña de reciclaje",
+  "tr": "Planning a neighborhood recycling campaign",
+  "role": "a colleague who is organizing a community campaign with you",
+  "words": [
+   "campaña",
+   "reciclaje",
+   "objetivo",
+   "presupuesto",
+   "voluntarios",
+   "difusión",
+   "alcance",
+   "plazo",
+   "recursos",
+   "impacto"
+  ],
+  "phrases": [
+   [
+    "Nuestro objetivo principal es…",
+    "Our main goal is…"
+   ],
+   [
+    "Propongo que nos repartamos las tareas.",
+    "I suggest we divide up the tasks."
+   ],
+   [
+    "Habría que calcular el presupuesto.",
+    "We would need to calculate the budget."
+   ],
+   [
+    "Lo ideal sería empezar cuanto antes.",
+    "Ideally we would start as soon as possible."
+   ],
+   [
+    "¿Cómo mediremos el impacto?",
+    "How will we measure the impact?"
+   ]
+  ],
+  "start": "obj",
+  "nodes": {
+   "obj": {
+    "m": "Hola. Qué bueno que podamos planear juntos la campaña de reciclaje para el barrio. Para empezar, ¿cuál crees que debería ser nuestro objetivo principal?",
+    "o": [
+     "Creo que nuestro objetivo principal debería ser que al menos la mitad de las familias separe la basura en seis meses.",
+     "Lo más importante es concientizar a los vecinos, sobre todo a los jóvenes, sobre el impacto de los residuos.",
+     "Me gustaría lograr que cada edificio tenga contenedores y que la gente aprenda a usarlos correctamente."
+    ],
+    "min": 9,
+    "kw": [
+     "objetivo",
+     "vecinos",
+     "contenedores"
+    ],
+    "br": [
+     [
+      "mitad|familias|seis|meses",
+      "Una meta medible es justo lo que necesitamos."
+     ]
+    ],
+    "re": "Es un objetivo claro y alcanzable.",
+    "next": "publico"
+   },
+   "publico": {
+    "m": "Buen punto. ¿A qué público deberíamos dirigirnos primero y cómo llegamos a esas personas?",
+    "o": [
+     "Propongo empezar por las escuelas, porque los niños suelen convencer a sus padres de cambiar de hábitos.",
+     "Primero deberíamos hablar con los administradores de los edificios, ya que ellos pueden coordinar a los vecinos.",
+     "Habría que combinar carteles en el barrio con mensajes en grupos de redes sociales para llegar a más gente."
+    ],
+    "min": 9,
+    "kw": [
+     "escuelas",
+     "redes",
+     "carteles"
+    ],
+    "re": "Combinar canales siempre da mejores resultados.",
+    "next": "presu"
+   },
+   "presu": {
+    "m": "Tenemos un presupuesto limitado, apenas para imprimir material. ¿Cómo lo aprovechamos mejor?",
+    "o": [
+     "Podríamos pedir donaciones a los comercios del barrio a cambio de mencionarlos en la campaña.",
+     "Sugiero imprimir poco papel y usar sobre todo medios digitales, que no cuestan casi nada.",
+     "Lo ideal sería buscar un patrocinio con la alcaldía o con alguna empresa local de reciclaje."
+    ],
+    "min": 9,
+    "kw": [
+     "presupuesto",
+     "donaciones",
+     "patrocinio"
+    ],
+    "re": "Muy práctico, así cuidamos los recursos.",
+    "next": "volu"
+   },
+   "volu": {
+    "m": "También necesitaremos voluntarios. ¿Cómo los motivamos para que se comprometan de verdad?",
+    "o": [
+     "Creo que habría que ofrecerles tareas concretas y un horario flexible, para que nadie se sienta abrumado.",
+     "Podríamos reconocer públicamente su labor y organizar un pequeño evento de agradecimiento al final.",
+     "Propongo formar equipos pequeños con un responsable cada uno, así las tareas se reparten mejor."
+    ],
+    "min": 9,
+    "kw": [
+     "voluntarios",
+     "equipos",
+     "tareas"
+    ],
+    "re": "La motivación es clave para que dure.",
+    "next": "plazo"
+   },
+   "plazo": {
+    "m": "Entonces, ¿en cuánto tiempo podríamos tener lista la primera fase y cuándo la lanzamos?",
+    "o": [
+     "Si nos organizamos bien, podríamos lanzarla en un mes, justo antes de que empiecen las vacaciones.",
+     "Prefiero tomarnos seis semanas para preparar los materiales sin prisas y evitar errores.",
+     "Lo ideal sería empezar cuanto antes, con una fase piloto en una sola calle y luego ampliarla."
+    ],
+    "min": 9,
+    "kw": [
+     "mes",
+     "fase",
+     "piloto"
+    ],
+    "re": "Un piloto nos permitiría corregir fallas a tiempo.",
+    "next": "impacto"
+   },
+   "impacto": {
+    "m": "Por último, ¿cómo mediremos si la campaña realmente funcionó?",
+    "o": [
+     "Podríamos contar cuántos kilos de residuos se reciclan cada semana y comparar con las cifras anteriores.",
+     "Sería útil hacer una encuesta breve a los vecinos antes y después para ver si cambiaron sus hábitos.",
+     "Habría que revisar cada mes cuántas familias participan y ajustar la estrategia según los resultados."
+    ],
+    "min": 9,
+    "kw": [
+     "kilos",
+     "encuesta",
+     "resultados"
+    ],
+    "re": "Medir el impacto nos ayudará a mejorar.",
+    "next": null
+   }
+  },
+  "end": "Excelente, tenemos un plan sólido. Empecemos esta misma semana."
+ },
+ {
+  "id": "es-problema-banco",
+  "em": "🏦",
+  "lv": "B2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Resolver un problema con el banco",
+  "tr": "Solving a problem with your bank",
+  "role": "a bank customer service agent who helps with a wrong charge",
+  "words": [
+   "cargo",
+   "cuenta",
+   "tarjeta",
+   "reclamo",
+   "comprobante",
+   "reembolso",
+   "sucursal",
+   "saldo",
+   "extracto",
+   "plazo"
+  ],
+  "phrases": [
+   [
+    "Quisiera reclamar un cargo que no reconozco.",
+    "I would like to dispute a charge I do not recognize."
+   ],
+   [
+    "¿Cuánto tarda el reembolso?",
+    "How long does the refund take?"
+   ],
+   [
+    "¿Podría bloquear mi tarjeta?",
+    "Could you block my card?"
+   ],
+   [
+    "Necesito un comprobante del reclamo.",
+    "I need a receipt of the claim."
+   ],
+   [
+    "Le agradezco su atención.",
+    "Thank you for your attention."
+   ]
+  ],
+  "start": "hi",
+  "nodes": {
+   "hi": {
+    "m": "Banco Central, buenas tardes. Habla Ana. ¿En qué puedo ayudarle hoy?",
+    "o": [
+     "Buenas tardes. Llamo porque encontré en mi extracto un cargo de doscientos dólares que no reconozco.",
+     "Hola. Quisiera presentar un reclamo, porque me cobraron una compra que yo no realicé.",
+     "Buenas tardes. Revisé mi cuenta y veo un cargo extraño que necesito aclarar cuanto antes."
+    ],
+    "min": 9,
+    "kw": [
+     "cargo",
+     "extracto",
+     "reclamo"
+    ],
+    "br": [
+     [
+      "cargo|extracto|reclamo|cobraron",
+      "Entiendo, vamos a revisar ese movimiento de inmediato."
+     ]
+    ],
+    "re": "Lamento mucho el inconveniente.",
+    "next": "dat"
+   },
+   "dat": {
+    "m": "Comprendo. Para verificar su identidad, ¿podría decirme su nombre completo y los últimos cuatro dígitos de su tarjeta?",
+    "o": [
+     "Claro. Mi nombre es Daniel Rojas y los últimos cuatro dígitos de mi tarjeta son uno, dos, tres, cuatro.",
+     "Con gusto. Soy Daniel Rojas, y mi tarjeta termina en uno, dos, tres, cuatro.",
+     "Por supuesto. Le doy mis datos, pero antes quisiera saber si la llamada queda grabada."
+    ],
+    "min": 8,
+    "kw": [
+     "nombre",
+     "tarjeta",
+     "dígitos"
+    ],
+    "re": "Gracias, ya verifiqué su identidad.",
+    "next": "fecha"
+   },
+   "fecha": {
+    "m": "Perfecto. Veo el cargo en su cuenta, de una tienda en línea. ¿Usted ha comprado algo allí recientemente?",
+    "o": [
+     "No, nunca he comprado en esa tienda. Estoy seguro de que alguien usó mis datos sin mi permiso.",
+     "No recuerdo haber comprado nada ahí, pero déjeme revisar mi correo mientras seguimos hablando.",
+     "Definitivamente no fui yo. Mi tarjeta estaba conmigo y no la presté a nadie."
+    ],
+    "min": 9,
+    "kw": [
+     "compra",
+     "tienda",
+     "datos"
+    ],
+    "br": [
+     [
+      "correo|revisar|recuerdo",
+      "Tómese su tiempo, aquí espero."
+     ]
+    ],
+    "re": "Entonces es posible que sea un fraude.",
+    "next": "bloq"
+   },
+   "bloq": {
+    "m": "En ese caso, por seguridad le recomiendo bloquear la tarjeta y emitir una nueva. ¿Está de acuerdo?",
+    "o": [
+     "Sí, por favor bloquee la tarjeta ahora mismo. ¿Cuánto tardaría en llegarme la nueva?",
+     "De acuerdo, aunque necesito saber si podré usar mi cuenta con normalidad mientras tanto.",
+     "Estoy de acuerdo. ¿Tiene algún costo la tarjeta nueva o la cubre el banco?"
+    ],
+    "min": 9,
+    "kw": [
+     "bloquee",
+     "tarjeta",
+     "nueva"
+    ],
+    "re": "Muy bien, procederé con el bloqueo.",
+    "next": "reem"
+   },
+   "reem": {
+    "m": "Listo, la tarjeta está bloqueada. Ahora abriré el reclamo por el cargo. ¿Qué más le gustaría saber?",
+    "o": [
+     "Quisiera saber cuánto tarda el reembolso y si recibiré un comprobante del reclamo por correo.",
+     "Me interesa saber en qué plazo me darán una respuesta definitiva sobre este caso.",
+     "¿Debo presentar algún documento adicional, o con esta llamada basta para iniciar el trámite?"
+    ],
+    "min": 9,
+    "kw": [
+     "reembolso",
+     "comprobante",
+     "plazo"
+    ],
+    "re": "Le explico todo el procedimiento.",
+    "next": "close"
+   },
+   "close": {
+    "m": "El reembolso tarda de diez a quince días hábiles, y recibirá un número de reclamo por correo. ¿Hay algo más en lo que pueda ayudarle?",
+    "o": [
+     "No, eso es todo. Le agradezco mucho su atención y la rapidez con la que resolvió mi problema.",
+     "Solo quisiera confirmar que el número de reclamo llegará hoy, para guardarlo como comprobante.",
+     "Nada más, gracias. Si no recibo el correo mañana, volveré a llamar con ese número de caso."
+    ],
+    "min": 9,
+    "kw": [
+     "gracias",
+     "reclamo",
+     "correo"
+    ],
+    "re": "Fue un gusto atenderle.",
+    "next": null
+   }
+  },
+  "end": "Gracias por llamar al Banco Central. Que tenga una excelente tarde."
+ },
+ {
+  "id": "es-opinion-impopular",
+  "em": "🗣️",
+  "lv": "C1",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Defender una opinión impopular",
+  "tr": "Defending an unpopular opinion",
+  "role": "a friend who enjoys a respectful but challenging debate",
+  "words": [
+   "controvertido",
+   "argumento",
+   "postura",
+   "refutar",
+   "matizar",
+   "prejuicio",
+   "consenso",
+   "evidencia",
+   "contrapunto",
+   "tolerancia"
+  ],
+  "phrases": [
+   [
+    "Sé que es una postura controvertida, pero…",
+    "I know it is a controversial stance, but…"
+   ],
+   [
+    "Permíteme matizar lo que dije.",
+    "Allow me to qualify what I said."
+   ],
+   [
+    "Eso no invalida mi argumento central.",
+    "That does not invalidate my central argument."
+   ],
+   [
+    "Reconozco que tu objeción tiene fundamento.",
+    "I acknowledge your objection is well founded."
+   ],
+   [
+    "Podemos discrepar sin faltarnos al respeto.",
+    "We can disagree without disrespecting each other."
+   ]
+  ],
+  "start": "hi",
+  "nodes": {
+   "hi": {
+    "m": "Me dijeron que sostienes una opinión bastante impopular entre tus amigos. Cuéntame, ¿cuál es y por qué te animas a defenderla?",
+    "o": [
+     "Sé que es una postura controvertida, pero creo que la mayoría de las reuniones de trabajo podrían sustituirse por un simple correo bien redactado.",
+     "Sostengo que el exceso de opinión pública en redes empobrece el debate, aunque suene contradictorio viniendo de alguien que también publica.",
+     "Pienso que no todo el mundo debería votar sin informarse mínimamente, y reconozco que eso incomoda a muchos."
+    ],
+    "min": 12,
+    "kw": [
+     "controvertida",
+     "postura",
+     "debate"
+    ],
+    "re": "Es una postura que sin duda genera polémica.",
+    "next": "arg"
+   },
+   "arg": {
+    "m": "Vaya, eso suena provocador. ¿Cuál es el argumento central que sostiene tu posición?",
+    "o": [
+     "Mi argumento central es que, sin una base de información sólida, la opinión se convierte en ruido y no aporta a la decisión colectiva.",
+     "Lo que me lleva a pensar así es la evidencia: la gente decide mejor cuando dispone de datos y tiempo para analizarlos.",
+     "Se trata de eficiencia y de respeto al tiempo ajeno; cuando se decide sin preparación, todos terminamos perdiendo."
+    ],
+    "min": 12,
+    "kw": [
+     "argumento",
+     "evidencia",
+     "información"
+    ],
+    "br": [
+     [
+      "evidencia|datos|eficiencia",
+      "Veo que te apoyas en datos, y eso le da peso a tu argumento."
+     ]
+    ],
+    "re": "Un argumento bien construido, aunque discutible.",
+    "next": "obj"
+   },
+   "obj": {
+    "m": "Pero eso suena elitista. Alguien podría decir que estás despreciando la experiencia de la gente común. ¿Qué le responderías?",
+    "o": [
+     "Reconozco que tu objeción tiene fundamento, pero no desprecio a nadie: defiendo que informarse es un deber, no un privilegio.",
+     "Matizaría lo que dije: no hablo de excluir a nadie, sino de garantizar que todos tengan acceso a una información de calidad.",
+     "Esa crítica es comprensible, aunque confunde mi propuesta con un prejuicio que no sostengo en absoluto."
+    ],
+    "min": 12,
+    "kw": [
+     "objeción",
+     "prejuicio",
+     "matizaría"
+    ],
+    "re": "Es un matiz importante que cambia la discusión.",
+    "next": "cont"
+   },
+   "cont": {
+    "m": "Entonces, ¿admites que podrías estar equivocado en algún punto? Muchas posturas parecen sólidas hasta que alguien las pone a prueba.",
+    "o": [
+     "Por supuesto que podría equivocarme; de hecho, he cambiado de opinión en otros temas cuando me presentaron mejores pruebas.",
+     "Admito que mi postura tiene puntos débiles, sobre todo en cómo se aplicaría en la práctica.",
+     "Estoy abierto a refutaciones, siempre que se basen en argumentos y no solo en indignación."
+    ],
+    "min": 12,
+    "kw": [
+     "equivocarme",
+     "pruebas",
+     "refutaciones"
+    ],
+    "re": "Esa humildad intelectual se agradece.",
+    "next": "cons"
+   },
+   "cons": {
+    "m": "Y si ninguno de los dos logra convencer al otro, ¿qué valor tiene un debate así?",
+    "o": [
+     "Tiene mucho valor, porque obliga a cada uno a afinar sus razones y a entender mejor el punto de vista contrario.",
+     "Lo importante no es ganar, sino que podamos discrepar sin faltarnos al respeto y salir sabiendo algo nuevo.",
+     "Sirve para detectar prejuicios propios, y eso ya justifica la conversación, aunque no lleguemos a ningún consenso."
+    ],
+    "min": 12,
+    "kw": [
+     "debate",
+     "respeto",
+     "consenso"
+    ],
+    "re": "Estoy de acuerdo, ese es el mejor resultado posible.",
+    "next": null
+   }
+  },
+  "end": "Ha sido un debate estimulante. Seguimos discrepando, pero ahora entiendo mejor tus razones."
+ },
+ {
+  "id": "es-politicas-publicas",
+  "em": "🏛️",
+  "lv": "C1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Entrevista sobre políticas públicas",
+  "tr": "Interview about public policy",
+  "role": "a journalist interviewing an expert on public policy",
+  "words": [
+   "política pública",
+   "implementar",
+   "viabilidad",
+   "financiamiento",
+   "desigualdad",
+   "evaluación",
+   "beneficiarios",
+   "transparencia",
+   "impacto",
+   "reforma"
+  ],
+  "phrases": [
+   [
+    "Cabe señalar que…",
+    "It should be noted that…"
+   ],
+   [
+    "Los datos sugieren que…",
+    "The data suggest that…"
+   ],
+   [
+    "Esto exigiría una reforma de fondo.",
+    "This would require a deep reform."
+   ],
+   [
+    "No se trata solo de recursos, sino de gestión.",
+    "It is not just about resources, but about management."
+   ],
+   [
+    "A largo plazo, los beneficios serían mayores.",
+    "In the long run, the benefits would be greater."
+   ]
+  ],
+  "start": "hi",
+  "nodes": {
+   "hi": {
+    "m": "Bienvenido al programa. Hoy hablamos de la reforma educativa que usted impulsa. Para comenzar, ¿cuál es el problema de fondo que pretende resolver?",
+    "o": [
+     "Cabe señalar que el problema de fondo es la desigualdad: dos niños con el mismo talento reciben oportunidades muy distintas según su lugar de nacimiento.",
+     "El diagnóstico es claro: invertimos poco en las escuelas rurales y los resultados lo reflejan año tras año.",
+     "Se trata de cerrar la brecha entre la educación pública y la privada, que hoy condiciona el futuro de millones de jóvenes."
+    ],
+    "min": 12,
+    "kw": [
+     "desigualdad",
+     "brecha",
+     "escuelas"
+    ],
+    "br": [
+     [
+      "desigualdad|brecha|oportunidades",
+      "La desigualdad educativa es, sin duda, un asunto central."
+     ]
+    ],
+    "re": "Un diagnóstico que muchos comparten.",
+    "next": "fin"
+   },
+   "fin": {
+    "m": "Es un objetivo ambicioso. Pero los críticos preguntan de dónde saldrá el financiamiento. ¿Qué responde?",
+    "o": [
+     "Los datos sugieren que el dinero existe; lo que hace falta es redirigirlo, reduciendo gastos superfluos y mejorando la recaudación.",
+     "No se trata solo de recursos, sino de gestión: un presupuesto bien administrado rinde mucho más que uno abundante pero disperso.",
+     "Proponemos un fondo escalonado, con aportes graduales, para que la reforma no dependa de un solo ejercicio fiscal."
+    ],
+    "min": 12,
+    "kw": [
+     "financiamiento",
+     "presupuesto",
+     "recursos"
+    ],
+    "re": "Es una explicación detallada, gracias.",
+    "next": "viab"
+   },
+   "viab": {
+    "m": "Algunos expertos dudan de la viabilidad política de la reforma. ¿Cómo lograrían el consenso necesario con la oposición?",
+    "o": [
+     "Habría que abrir un diálogo genuino desde el principio, incorporando propuestas de todos los sectores en el diseño final.",
+     "Estoy convencido de que el consenso es posible si se presentan evidencias claras y se evita convertir el tema en bandera partidista.",
+     "Esto exigiría una reforma de fondo, y por eso planteamos aplicarla de forma gradual, con metas verificables cada año."
+    ],
+    "min": 12,
+    "kw": [
+     "consenso",
+     "diálogo",
+     "reforma"
+    ],
+    "re": "La viabilidad política es, en efecto, el punto delicado.",
+    "next": "eval"
+   },
+   "eval": {
+    "m": "¿Y cómo sabrán, con rigor, si la política funciona? Muchas reformas fracasaron por falta de seguimiento.",
+    "o": [
+     "Contaremos con una evaluación independiente, con indicadores públicos de aprendizaje y de permanencia escolar cada año.",
+     "Los datos sugieren que sin evaluación no hay mejora; por eso incluimos auditorías externas y la publicación de los resultados.",
+     "Mediremos el impacto con comparaciones entre escuelas participantes y no participantes, para aislar el efecto real."
+    ],
+    "min": 12,
+    "kw": [
+     "evaluación",
+     "indicadores",
+     "impacto"
+    ],
+    "re": "Una evaluación seria es indispensable.",
+    "next": "close"
+   },
+   "close": {
+    "m": "Para terminar, ¿qué le diría a los ciudadanos escépticos que ya han visto muchas promesas incumplidas?",
+    "o": [
+     "Les diría que tienen derecho a exigir transparencia, y que los resultados deben publicarse cada año para que cualquiera pueda verificarlos.",
+     "Que su escepticismo es saludable y necesario; una democracia madura se construye con ciudadanos que controlan a sus gobernantes.",
+     "Que a largo plazo los beneficios serían mayores que los costos, pero que ese cambio solo ocurre con paciencia y participación ciudadana."
+    ],
+    "min": 12,
+    "kw": [
+     "transparencia",
+     "ciudadanos",
+     "resultados"
+    ],
+    "re": "Es un mensaje que merece reflexión.",
+    "next": null
+   }
+  },
+  "end": "Muchas gracias por su tiempo y por la claridad de sus respuestas. Hasta la próxima."
+ }
+]
