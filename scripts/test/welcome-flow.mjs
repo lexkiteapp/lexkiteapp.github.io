@@ -164,7 +164,8 @@ click($('[data-lv=s0]')); await tick(); ok($('[data-lv=s0][aria-checked=true]') 
 S.settings.onboarded = true; delete S.settings.placement; w.sessionStorage.removeItem('lk.onbPick');
 
 // ---- P1-11: không bài thử trước thiết lập; mục tiêu + cường độ hỏi lại ĐÚNG 1 lần ở Hôm nay sau bài đầu, luồng chỉnh chỉ lưu 2 ô đó ----
-{ const wp = rd('web/js/welcome-page.js'), A = w.App, L = w.localStorage; // fl60 (15/12): thử nghiệm đảo P1-11 – mặc định & đối chứng vẫn là luồng P1-11
+{ const wp = rd('web/js/welcome-page.js'), A = w.App, L = w.localStorage; if (!A.fl60Arm) w.eval(rd('web/js/fl60.js')); // gói lười (welcp/d0)
+  ok(/welcp: \['js\/fl60\.js', 'js\/welcome-page\.js'\]/.test(app) && /d0: \['js\/fl60\.js', 'js\/d0\.js'\]/.test(app), 'fl60.js nạp cùng welcp + d0, không vào khung app'); // fl60 (15/12): thử nghiệm đảo P1-11 – mặc định & đối chứng vẫn là luồng P1-11
   ok((app.match(/FirstLesson\.run\(view/g) || []).length === 1 && /if \(fresh && App\.fl60On && App\.fl60On\(\)\) \{/.test(wp), 'bài 60 giây trước thiết lập CHỈ khi cờ fl60 bật (đối chứng giữ P1-11)');
   ok(/how => \{ if \(how === 'done'\) state\.settings\.flDone = 1;/.test(wp), 'fl60: bài 60 giây THAY bài thử 3 phút của Bài 1 (flDone) – không chồng 2 bài thử');
   ok(A.fl60Arm() === '' && !A.fl60On(), 'jsdom/sandbox: không tự vào nhóm fl60 (luồng P1-11)');
