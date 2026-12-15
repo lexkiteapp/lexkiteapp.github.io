@@ -6,12 +6,12 @@
 Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['web/js/app.js'])"` · `g.routes` · `g.workflows` · `g.tests` · `g.god`. Mỗi node: exports, imports, importedBy.
 
 ## Khu vực
-- `web/` (4503 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
+- `web/` (4511 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
 - `extension/` (69 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
 - `functions/` (124 file): Cloudflare Pages Functions = backend /api/* (file _*.js là helper dùng chung)
 - `workers/` (17 file): Cloudflare Workers riêng: audio, dict, gemini (AI), mail, media; workers/lib dùng chung
 - `scripts/` (1984 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
-- `.github/workflows/` (291 file): CI/CD + việc nền theo lịch (xem mục Workflows)
+- `.github/workflows/` (292 file): CI/CD + việc nền theo lịch (xem mục Workflows)
 - `infra/` (21 file): Sổ hạ tầng JSON: resources, jobs (nguồn của docs/JOBS.md), media-repos, schema.lock
 - `brand/` (1209 file): tokens.json (màu), logo, stitch/ (ref + DTCG), library/ (kho cảnh/clip video)
 - `content/` (10981 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
@@ -113,9 +113,9 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `welcome-page.js`: welcome
 - `write.js`: write
 
-## Workflows (291) theo trigger – tên + mô tả đủ: json `workflows`
+## Workflows (292) theo trigger – tên + mô tả đủ: json `workflows`
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.workflows.filter(w=>/regex/.test(w.file)).map(w=>w.file+' ['+w.triggers+'] '+w.desc).join('\n'))"`
-[cron,manual] 63 · [push:main,pr,manual] 58 · [manual] 56 · [push:main,manual] 23 · [push:main,cron,manual] 22 · [pr,manual] 14 · [push,manual] 12 · [pr,cron,manual] 9 · [push:main,pr,cron,manual] 7 · [cron,manual,after-wf] 4 · [pr] 3 · [push,pr,manual] 3 · [call] 2 · [manual,call] 2 · [push] 2 · [?] 1 · [after-wf] 1 · [manual,after-wf] 1 · [manual,after-wf,call] 1 · [pr,call] 1 · [pr,cron,manual,after-wf] 1 · [push,cron,manual] 1 · [push:main,cron,manual,after-wf] 1 · [push:main,pr] 1 · [push:main,pr,manual,after-wf,call] 1 · [push:main,pr,manual,call] 1
+[cron,manual] 63 · [push:main,pr,manual] 58 · [manual] 56 · [push:main,manual] 23 · [push:main,cron,manual] 22 · [pr,manual] 14 · [push,manual] 12 · [pr,cron,manual] 9 · [push:main,pr,cron,manual] 7 · [cron,manual,after-wf] 4 · [pr] 3 · [push,pr,manual] 3 · [call] 2 · [manual,call] 2 · [push] 2 · [?] 1 · [after-wf] 1 · [manual,after-wf] 1 · [manual,after-wf,call] 1 · [pr,call] 1 · [pr,cron,manual,after-wf] 1 · [push,cron,manual] 1 · [push:main,cron,manual,after-wf] 1 · [push:main,pr] 1 · [push:main,pr,cron,manual,call] 1 · [push:main,pr,manual,after-wf,call] 1 · [push:main,pr,manual,call] 1
 
 ## Test (763) → vùng phủ – tên + file đích đủ: json `tests`
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter(t=>/regex|vùng/.test(t.test+t.area)).map(t=>t.file+' → '+t.targets).join('\n'))"`
@@ -127,7 +127,7 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `scripts/audio-v3/` s3.mjs: FAIL,TIERS,readS3,writeS3 →keyset.mjs,lib.mjs ←5 (merge.mjs,rollback.mjs,todo.mjs)
 - `scripts/cdn/` hosts.mjs: ACCOUNT,YEAR,IMMUTABLE,LIBRARY_CC,TYPES… →media-repos.mjs ←5 (creds.mjs,cutover.mjs,kokoro-model.mjs)
 - `scripts/ci/` zombie.mjs: ZOMBIE_MIN,t0,isZombie,MAX_PAGES,listRuns… →- ←5 (busy-gate.mjs,cron-watch.mjs,dispatch-once.mjs)
-- `scripts/content-qa/` lib.mjs: CE,VI,SCRIPT,norm,lvOk… →ai-pool.mjs ←7 (gate.mjs,build.mjs,grammar.mjs)
+- `scripts/content-qa/` gate.mjs →report.js,lib.mjs,lib.mjs ←0 · lib.mjs: CE,VI,SCRIPT,norm,lvOk… →ai-pool.mjs ←7 (gate.mjs,build.mjs,grammar.mjs)
 - `scripts/dict/` build.mjs: QUALITY_MIN,POOL,loadSources,dictPool,enrich… →content.js,lib.mjs,shards.mjs ←4 (build-seo-pages.mjs,links.mjs,metrics.mjs)
 - `scripts/factory/` lib.mjs: STATE,rd,wj,h8,words… →ai-pool.mjs ←8 (bank-rewrite.mjs,judge-bank.mjs,comm.mjs)
 - `scripts/footage/` lib.mjs: ROOT,DEFAULT_ROOT,MANIFEST_NAME,WANT,mimeOf… →library.mjs ←7 (archive.mjs,fetch.mjs,repo-size.mjs)
@@ -145,7 +145,6 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `web/` sw.js →ads.js,app.js,audio.js ←1 (world-scorecard.mjs)
 - `web/cpack/es-app/` day-ui.js: esDayMark,tlday,esday,frday,ptday… →dy-ar.js,dy-de.js,dy-en.js ←1 (bundles.js)
 - `web/cpack/mediation/` index.js →m01.js,m02.js,m03.js ←1 (bundles.js)
-- `web/cpack/speak/s/` bank.js →bank.ar.js,bank.de.js,bank.es.js ←1 (data.js)
 - `web/js/` admin-chart.js: AdminChart →- ←6 (admin.html,admin-ads.js,admin-growth.js) · admin-sync.js: AdminSync →- ←6 (admin-accounts.js,admin-clips.js,admin-drive.js) · admin.js: AdminSk,AdminUI →admin-accounts.js,admin-ads.js,admin-backlinks.js ←11 (admin.html,admin-backlinks.js,admin-dist.js) · bundles.js →audio-index-1.js,audio-index-2.js,audio-index-3.js ←5 (shards.mjs,bundles.mjs,fmt-registry.mjs) · core.js →app.js ←9 (content-pack.mjs,gen-lesson.mjs,gen-sync.mjs) · game.js →app.js ←5 (game-rules.mjs,route-skel.mjs,web-ref.mjs) · grammar.js: grammar →ar.js,de.js,es.js ←4 (build-icons.mjs,seo-data.mjs,gen-learn.mjs) · roleplay.js: RP,rp,rpTry,roleplay →app.js,sync.js ←5 (client.mjs,gen-speak.mjs,bundles.js) · speaking.js: SPEAK_MORE,speakBank,speakMerge,cleanup,speaking →app.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs) · task1.js: TASK1_MORE,task1,cleanup →app.js,assist.js ←5 (build-samples-en.mjs,seo-data.mjs,gen-vocab.mjs) · ui.js →app.js,human.js ←9 (ipa-audit.mjs,gen-audio.mjs,gen-call.mjs) · ux1.js: Ux1,teacherImg,navOf,crumb,afterRoute… →app.js,league.js,common.js ←7 (build-stitch-css.mjs,app.js,bundles.js) · write.js: WRITE_MORE,WRITE_PROMPTS,cleanup,write →app.js,assist.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs)
 - `web/js/call/` lipsync.js: default →- ←7 (call_cues.mjs,cues_cli.mjs,drawn_frames.mjs)
 - `web/js/lib/` qr.js: LKQR →- ←5 (bundles.js,handoff.js,install-sheet.js)
