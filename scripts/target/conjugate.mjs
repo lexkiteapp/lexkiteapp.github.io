@@ -21,13 +21,13 @@ const list = s => s.trim().split(/\s+/);
 // Lớp đổi gốc (không suy được từ chính tả → bảng). Lớn = ngôi BOOT; nhỏ (-ir) = nosotros giả định, ngôi 3 quá khứ, danh động từ.
 const SC = {};
 const put = (k, s) => list(s).forEach(v => { SC[v] = k; });
-put('e>ie', `encerrar concernir cernir pensar empezar comenzar cerrar despertar sentar entender perder querer preferir sentir mentir divertir convertir advertir sugerir hervir
+put('e>ie', `encerrar revertir concernir cernir pensar empezar comenzar cerrar despertar sentar entender perder querer preferir sentir mentir divertir convertir advertir sugerir hervir
   defender encender recomendar negar nevar gobernar atravesar calentar confesar apretar fregar regar tropezar quebrar temblar sembrar manifestar merendar
   ascender descender extender tender atender consentir referir requerir herir invertir digerir interferir transferir inferir discernir verter
   arrepentir mentir desmentir presentir subarrendar acertar enterrar plegar desplegar renegar
   reventar serrar segar cegar asentar alentar comenzar recomenzar escarmentar`);
 put('i>ie', 'adquirir inquirir');
-put('o>ue', `poder concordar volver dormir morir contar costar encontrar mostrar probar recordar soñar sonar volar almorzar acostar aprobar colgar demostrar
+put('o>ue', `poder reforzar concordar volver dormir morir contar costar encontrar mostrar probar recordar soñar sonar volar almorzar acostar aprobar colgar demostrar
   devolver envolver resolver mover llover doler soler morder torcer cocer rogar forzar esforzar renovar acordar consolar tostar promover absolver
   disolver revolver remover conmover descolgar comprobar reprobar recostar descontar rodar soldar tronar apostar avergonzar`);
 put('u>ue', 'jugar');
@@ -99,7 +99,7 @@ const IRR = {
   poder: { ps: 'pud', fs: 'podr', ger: 'pudiendo' },
   andar: { ps: 'anduv' },
   ver: { yo: 'veo', impf: list('veía veías veía veíamos veían'), pret: list('vi viste vio vimos vieron'), part: 'visto' },
-  morir: { part: 'muerto' }, abrir: { part: 'abierto' }, cubrir: { part: 'cubierto' }, descubrir: { part: 'descubierto' }, escribir: { part: 'escrito' },
+  morir: { part: 'muerto' }, abrir: { part: 'abierto' }, cubrir: { part: 'cubierto' }, encubrir: { part: 'encubierto' }, descubrir: { part: 'descubierto' }, escribir: { part: 'escrito' },
   describir: { part: 'descrito' }, inscribir: { part: 'inscrito' }, suscribir: { part: 'suscrito' }, romper: { part: 'roto' }, imprimir: { part: 'impreso' },
   volver: { part: 'vuelto' }, devolver: { part: 'devuelto' }, envolver: { part: 'envuelto' }, revolver: { part: 'revuelto' }, resolver: { part: 'resuelto' },
   disolver: { part: 'disuelto' }, absolver: { part: 'absuelto' }, proveer: { part: 'provisto' },
