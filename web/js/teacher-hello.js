@@ -26,21 +26,24 @@
     return forced() || ls.get(key || 'lk.thello') !== day();
   };
   let live = null;
-  function play(slot, kind, key) {
+  function play(slot, kind, key, o) {
     if (live || !slot || !slot.isConnected || !allowed(key)) return;
-    const im = slot.querySelector('img.tslot-img.tph'), fig = im && im.parentElement; if (!im || !fig) return;
-    const p = im.classList.contains('tph-j') ? 'james' : 'emma', k = KINDS.indexOf(kind) >= 0 ? kind : 'hello', base = `${CDN()}cpack/teacher/motion/${p}-${k}-today-${dark() ? 'dark' : 'light'}`;
+    const im = slot.querySelector('img.tslot-img.tph') || (o && o.contain && slot.querySelector('img.tph')), fig = im && im.parentElement; if (!im || !fig) return;
+    const p = im.classList.contains('tph-j') ? 'james' : 'emma', k = KINDS.indexOf(kind) >= 0 ? kind : 'hello', base = `${CDN()}cpack/teacher/motion/${p}-${k}-${o && o.dk && dark() ? o.dk : 'today'}-${dark() ? 'dark' : 'light'}`;
     const v = D.createElement('video'); live = v; v.className = 'tph-vid tph-today'; v.muted = v.defaultMuted = v.playsInline = true; v.loop = false; v.preload = 'auto'; v.disablePictureInPicture = true;
     v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.poster = base + '.webp';
     let ro = null, lt = 0, done = false;
     // hình học = đúng ảnh tĩnh trong khung (ô giáo viên: left 50 % + translateX, bottom theo --fb, cao --fh) → clip trùng khít ảnh
-    const fit = () => { const r = im.getBoundingClientRect(), f = fig.getBoundingClientRect(); if (!r.width) return; Object.assign(v.style, { position: 'absolute', left: (r.left - f.left) + 'px', top: (r.top - f.top) + 'px', width: r.width + 'px', height: r.height + 'px', objectFit: 'fill', opacity: '0', transition: 'opacity .25s', pointerEvents: 'none', transform: 'none', margin: '0' }); };
+    const fit = () => { const r0 = im.getBoundingClientRect(), f = fig.getBoundingClientRect(); if (!r0.width) return; let r = r0;
+      if (o && o.contain) { const s = Math.min(r0.width / im.width, r0.height / im.height), w = im.width * s, h = im.height * s; r = { left: r0.left + (r0.width - w) / 2, top: r0.top + r0.height - h, width: w, height: h }; } // ảnh object-contain + object-bottom (Speak): clip = đúng vùng ảnh hiển thị
+      Object.assign(v.style, { position: 'absolute', left: (r.left - f.left) + 'px', top: (r.top - f.top) + 'px', width: r.width + 'px', height: r.height + 'px', objectFit: 'fill', opacity: '0', transition: 'opacity .25s', pointerEvents: 'none', transform: 'none', margin: '0' }); };
     const end = ok => { if (done) return; done = true; clearTimeout(lt); if (ro) ro.disconnect(); D.removeEventListener('visibilitychange', vis); if (ok) { v.style.opacity = '0'; setTimeout(() => { v.remove(); }, 300); } else { v.pause(); v.remove(); } live = null; };
     const vis = () => { if (D.hidden) end(false); };
     D.addEventListener('visibilitychange', vis);
     v.addEventListener('error', () => end(false));
     v.addEventListener('playing', () => { clearTimeout(lt); ls.set(key || 'lk.thello', day()); fit(); v.style.opacity = '1'; });
     v.addEventListener('ended', () => setTimeout(() => end(true), 350)); // giữ khung cuối (mắt mở, trùng ảnh warm) rồi mờ về ảnh tĩnh
+    if (o && o.contain && g.getComputedStyle(fig).position === 'static') fig.style.position = 'relative';
     fig.appendChild(v); fit(); if (g.ResizeObserver) { ro = new ResizeObserver(fit); ro.observe(fig); }
     lt = setTimeout(() => { if (!done && v.paused) end(false); }, LATE + 1500); // chưa phát được (mạng chậm) → bỏ lượt
     v.src = base + '.mp4'; const pr = v.play(); if (pr && pr.catch) pr.catch(() => end(false));
@@ -54,5 +57,13 @@
     if (allowed()) { play(slot, kind); return kind; }
     return '';
   }
-  g.TeacherHello = { play, allowed, pick, auto };
+  // speak: thẻ Nói (say.js) – nền thẻ = nền thẻ Hôm nay (#FFFFFF / #162528) sáng dùng lại clip `-today-`, tối (#162528 ≠ nền Hôm nay) dùng `thumbs-speak-dark`; MỘT lần/ngày (dấu riêng lk.thello.sp), ngón cái giơ lên = động viên
+  const SP = 'lk.thello.sp';
+  // Phát SAU lần chạm/phím ĐẦU của người dùng: LCP ngừng ghi từ tương tác đầu → clip (poster lớn hơn ảnh nhỏ của thẻ) không bao giờ thành phần tử LCP làm xấu số đo.
+  function speak(slot) {
+    if (!allowed(SP)) return '';
+    let fired = false; const go = () => { if (fired) return; fired = true; D.removeEventListener('pointerdown', go, true); D.removeEventListener('keydown', go, true); setTimeout(() => play(slot, 'thumbs', SP, { contain: true, dk: 'speak' }), 350); };
+    D.addEventListener('pointerdown', go, { capture: true, passive: true }); D.addEventListener('keydown', go, { capture: true, passive: true }); return 'thumbs';
+  }
+  g.TeacherHello = { play, allowed, pick, auto, speak };
 })(typeof self !== 'undefined' ? self : this);
