@@ -24,7 +24,7 @@ for (const csv of files) { const rows = parse(csv), H = rows.shift(), ix = k => 
     const fk = /(?:^|\/)([0-9a-z]+)\.mp3$/.exec(r[cFile] || '')?.[1], wantK = x.KVoice.lineKey(voice, text);
     if (ix('giong') >= 0 && !VOICE[who] && fk && fk !== wantK) { console.error(`khóa tên tệp ${fk} ≠ khóa tính lại ${wantK} (${r[cFile]}) – lệch băm/chữ`); process.exit(1); }   // gói City đặt tên tệp = khóa: bắt lệch
     const kc = ix('khoa') >= 0 ? r[ix('khoa')] : '', keys = kc ? kc.split(';') : [wantK];
-    plan.push({ file, keys, text, inApp: keys.every(k => jobs.has(k)) }); } }
+    plan.push({ file, keys, text, inApp: keys.every(k => jobs.has(k)), ...(VOICE[who] ? {} : { tier: 'C' }) }); } }   // tier C = giọng nhân vật City (hoàn tác riêng: rollback.mjs --tier C)
 
 fs.mkdirSync(out.replace(/\/[^/]*$/, '') || '.', { recursive: true }); fs.writeFileSync(out, JSON.stringify(plan));
 console.log(`muse plan: ${plan.length} tệp · khớp câu có sẵn trong app ${plan.filter(p => p.inApp).length} · ${plan.reduce((n, p) => n + p.keys.length, 0)} khóa · đề xuất (chưa có trong app) ${plan.filter(p => !p.inApp).length}`);
