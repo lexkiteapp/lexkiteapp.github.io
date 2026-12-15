@@ -19,6 +19,10 @@ git add -A && git -c user.name=lexkite-bot -c user.email=bot@lexkite.com commit 
 git push -q "https://x-access-token:$GH_TOKEN@github.com/$OWNER/$NAME.git" main:main
 echo "✓ đẩy tệp khởi tạo"
 api -X POST "https://api.github.com/repos/$OWNER/$NAME/pages" -d '{"build_type":"legacy","source":{"branch":"main","path":"/"}}' >/dev/null || true
-api -X POST "https://api.github.com/repos/$OWNER/$NAME/keys" -d "$(python3 -c "import json,sys;print(json.dumps({'title':'ci-deploy','key':open(sys.argv[1]).read().strip(),'read_only':False}))" "$W/k.pub")" >/dev/null
+python3 - "$W/k.pub" "$W/body.json" <<'PY'
+import json,sys
+json.dump({'title':'ci-deploy','key':open(sys.argv[1]).read().strip(),'read_only':False},open(sys.argv[2],'w'))
+PY
+api -X POST "https://api.github.com/repos/$OWNER/$NAME/keys" -d @"$W/body.json" >/dev/null
 gh secret set "MEDIA${N}_DEPLOY_KEY" --repo "$MAIN" < "$W/k" >/dev/null
 echo "✓ deploy key + secret MEDIA${N}_DEPLOY_KEY (khoá riêng chỉ nằm trong secret, đã xoá khỏi máy)"
