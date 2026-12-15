@@ -6,9 +6,9 @@ import { rd } from '../lexicon/lib.mjs';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const c = await coverage(), img = JSON.parse(rd('content/lexicon/img.json')).items;
 
-ok(c.withImg >= 10558, `số ảnh không được giảm (${c.withImg} < 10558)`);
+ok(c.withImg >= 10560, `số ảnh không được giảm (${c.withImg} < 10560)`);
 ok(c.coverage >= 0.9877, `độ phủ ≥ 98,77 % (${c.coverage})`);
-ok(c.missing <= 130, `nghĩa thiếu ảnh không được tăng (${c.missing} > 130)`);
+ok(c.missing <= 128, `nghĩa thiếu ảnh không được tăng (${c.missing} > 128)`);
 // thiếu chỉ được là hư từ (ô khái niệm) hoặc 11 nghĩa đã biết (4 thành ngữ, 4 cụm, 3 từ nhạy cảm cố ý bỏ); nghĩa mới thêm vào kho phải kèm ảnh
 const KNOWN = new Set(['hit the books#idiom', 'keep in touch#phr', 'suicide#n', 'massacre#v', 'behead#v']);
 ok(c.missOther.every(k => KNOWN.has(k)), 'nghĩa mới thêm vào kho từ chưa có ảnh: ' + c.missOther.filter(k => !KNOWN.has(k)).join(', '));
