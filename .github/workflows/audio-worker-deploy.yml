@@ -12,7 +12,9 @@ on:
     paths: ['workers/audio/**', '.github/workflows/audio-worker-deploy.yml']
 permissions:
   contents: read
-concurrency: { group: audio-worker-deploy, cancel-in-progress: false }
+concurrency:
+  group: audio-worker-deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   deploy:
     runs-on: ubuntu-24.04
