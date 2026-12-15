@@ -320,7 +320,7 @@ export function validateItem(id, m, { budgetKB = 60 } = {}) {
   if (!Number.isInteger(m.w) || !Number.isInteger(m.h) || m.w < 16 || m.h < 16) E('w/h phải là số nguyên (giữ width/height chống CLS)');
   if (!Array.isArray(m.widths) || !m.widths.length || !m.widths.every((w, i) => Number.isInteger(w) && w > 0 && w <= 1440 && (!i || w > m.widths[i - 1]))) E('widths phải tăng dần, ≤ 1440');
   if (!m.kind) { if (!/^[0-9a-f]{10}$/.test(m.hash || '')) E('hash (ảnh chung) phải 10 ký tự hex'); return e; }
-  if (!['cover', 'shot'].includes(m.kind)) E(`kind "${m.kind}" phải cover | shot`);
+  if (!['cover', 'shot', 'hero'].includes(m.kind)) E(`kind "${m.kind}" phải cover | shot | hero`); // hero = ảnh ngang 16:9 do Muse vẽ (chủ gửi), thay ảnh bìa mẫu SVG ở đầu bài; og:image vẫn là bìa
   if (!/^[0-9a-f]{16}$/.test(m.hash || '') || m.key !== `p/${m.hash}`) E('hash 16 hex và key = p/<hash> (tên theo nội dung → khử trùng, cache vĩnh viễn)');
   if (!/^[0-9a-f]{12}$/.test(m.in || '')) E('in (mã băm đầu vào) phải 12 hex');
   if (!/^[a-z]{2}\/[a-z0-9-]+$/.test(m.post || '') || !id.startsWith(m.post.replace('/', '-') + '--')) E('post phải "<lang>/<slug>" khớp khóa');
