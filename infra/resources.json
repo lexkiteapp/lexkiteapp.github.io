@@ -542,6 +542,19 @@
       ]
     },
     {
+      "key": "media-5",
+      "name": "Kho media #5 lexkite-media-5 (dự kiến) – âm thanh Muse T3",
+      "kind": "storage",
+      "purpose": "Chưa tạo – kho audio thứ 2 cho bản thu giáo viên Muse (m4 đã là kho ảnh). Mở bằng scripts/media/open-repo.sh 5 (docs/muse/AUDIO-HOSTING.md): repo ≤ 0,9 GB, Pages ~100 GB băng thông/tháng (mềm)",
+      "console": "https://github.com/lexkiteapp",
+      "free": "Repo ≤ 1 GB khuyến nghị · Pages ≤ 1 GB, ~100 GB băng thông/tháng (mềm)",
+      "upgrade": "Mở kho kế (m6) – KHÔNG R2 (R2 9,98/10 GB)",
+      "status": "Dự kiến",
+      "match": [
+        "lexkite-media-5"
+      ]
+    },
+    {
       "key": "media-4",
       "name": "Kho media #4 lexkite-media-4 (GitHub Pages) – ảnh theo nghĩa",
       "kind": "storage",
