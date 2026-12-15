@@ -36,7 +36,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
     if (phase === 'truoc') { await page.waitForTimeout(3000); await page.screenshot({ path: `${OUT}/${tag}-truoc.png` }); await tapFlip(page); const m = await page.evaluate(() => window.__m); res.truoc = { lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), mp4: Object.keys(mp4).length }; if (res.truoc.mp4) errs.push(`${tag}: đã phát hôm nay mà vẫn tải clip`); }
     else {
       let playing = false; for (let i = 0; i < 40 && !playing; i++) { playing = await page.evaluate(() => { const v = document.querySelector('#sCard video.tph-today'); return !!(v && !v.paused && v.currentTime > 0.05); }); if (!playing) await page.waitForTimeout(250); }
-      res.sau = { played: playing };
+      res.sau = { played: playing, shown: await page.evaluate(() => (document.querySelector('#sCard img.tph') || {}).className && /tph-j/.test(document.querySelector('#sCard img.tph').className) ? 'james' : 'emma') }; // người HIỆN trên thẻ (vai ama/carlos hoán theo lựa chọn lk.tpw, photo.js person) – không nhất thiết = who
       if (!playing) errs.push(`${tag}: clip không phát`);
       else {
         await page.waitForFunction(() => { const v = document.querySelector('#sCard video.tph-today'); return !v || v.currentTime >= Math.min(1.7, (v.duration || 3) * 0.5); }, null, { timeout: 8000 }).catch(() => {});
@@ -71,7 +71,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
 }
 await browser.close();
 fs.writeFileSync(`${OUT}/metrics.json`, JSON.stringify({ errs, rows }, null, 1));
-const line = r => `| ${r.tag} | ${r.sau && r.sau.played} | ${r.sau && r.sau.edge ? r.sau.edge.left + ' / ' + r.sau.edge.top : '–'} | ${r.sau && r.sau.inp} ms | ${r.truoc && r.truoc.lcp}→${r.sau && r.sau.lcp} ms | ${r.truoc && r.truoc.cls}→${r.sau && r.sau.cls} | ${r.sau && r.sau.mp4 ? Object.entries(r.sau.mp4).map(([n, b]) => n + ':' + b).join(' ') : '–'} |`;
+const line = r => `| ${r.tag} (hiện ${r.sau && r.sau.shown}) | ${r.sau && r.sau.played} | ${r.sau && r.sau.edge ? r.sau.edge.left + ' / ' + r.sau.edge.top : '–'} | ${r.sau && r.sau.inp} ms | ${r.truoc && r.truoc.lcp}→${r.sau && r.sau.lcp} ms | ${r.truoc && r.truoc.cls}→${r.sau && r.sau.cls} | ${r.sau && r.sau.mp4 ? Object.entries(r.sau.mp4).map(([n, b]) => n + ':' + b).join(' ') : '–'} |`;
 fs.writeFileSync(`${OUT}/report.md`, `# Clip trên thẻ Nói (390×844)\n\n| ca | phát | viền trái / trên (max Δ) | INP | LCP trước→sau | CLS trước→sau | byte clip |\n|---|---|---|---|---|---|---|\n${rows.map(line).join('\n')}\n\n${errs.length ? 'Lỗi:\n' + errs.map(e => '- ' + e).join('\n') : 'Không lỗi.'}\n`);
 console.log(fs.readFileSync(`${OUT}/report.md`, 'utf8'));
 if (errs.length) { console.error(`✗ speak-card-shots: ${errs.length} lỗi`); process.exit(1); }
