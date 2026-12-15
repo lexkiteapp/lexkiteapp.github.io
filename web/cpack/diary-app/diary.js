@@ -201,7 +201,7 @@
       await App.need('diaryvid');
       const last = p.last || p.first;
       const id = await (linkP || (linkP = g.Score30.api({ op: 'create', fl: last.fl, pr: last.pr, pid: PID0 + (meta.sid | 0), lang: lang() }).then(j => j.id || '').finally(() => { linkP = null; })));
-      const url = id ? g.Score30.linkOf(id, lang(), 'share', 'voicediary') + `&d=${last.day | 0}&f=${p.first.score | 0}` : 'https://lexkite.com';
+      const url = id ? g.Score30.linkOf(id, lang(), 'share', 'voicediary') + `&d=${last.day | 0}&f=${p.first.score | 0}` : (g.App && App.shareUrl ? App.shareUrl('voicediary') : 'https://lexkite.com/en/');
       const out = await g.VDiaryVideo.render({ first: p.first, last: p.last, sentence: SENTENCES[meta.sid] || SENTENCES[0], link: id ? 'lexkite.com/c/' + id : 'lexkite.com', who: (meta.sid | 0) % 2 ? 'carlos' : 'ama', T, onProgress: f => { if (btn) btn.textContent = T('Đang dựng video… {p}%', { p: Math.round(f * 100) }); } });
       const text = p.last ? T('Ngày 1: {a} điểm → ngày {n}: {b} điểm. Nhật ký giọng nói tiếng Anh của mình trên Lexkite – thử câu này nhé: {url}', { a: p.first.score, n: p.last.day, b: p.last.score, url }) : T('Ngày 1 nhật ký giọng nói tiếng Anh của mình: {a} điểm. Hẹn ngày 30! Thử câu này nhé: {url}', { a: p.first.score, url });
       const name = 'lexkite-voice-diary.' + (/mp4/.test(out.mime) ? 'mp4' : 'webm');
