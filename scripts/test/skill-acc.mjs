@@ -32,5 +32,8 @@ store['vb.noSkillAcc'] = '1'; ok(S.advice('fr') === 'ok', 'kill switch tắt c�
 { const pd = fs.readFileSync('web/js/path-day.js', 'utf8'), st = fs.readFileSync('web/js/study.js', 'utf8'), hit = fs.readFileSync('functions/api/hit.js', 'utf8');
   ok(/App\.habTrack\('acc_' \+ adv\)/.test(pd) && /if \(adv === 'ease'/.test(pd), "path-day gửi acc_<advice> và vẫn dùng cùng lời khuyên để chọn dạng bài");
   ok(/hab\('mini_start'\)/.test(st) && /hab\('mini_done'\)/.test(st) && /mini && App\.habTrack/.test(st), 'study gửi mini_start/mini_done chỉ khi ?mini=1');
-  for (const ev of ['mini_start', 'mini_done', 'acc_ease', 'acc_ok', 'acc_push']) ok(new RegExp(`const HAB_EV = \\[[^\\]]*'${ev}'`).test(hit), `hit.js HAB_EV nhận ${ev}`); }
+  const lu = fs.readFileSync('web/js/lesson/ui.js', 'utf8');
+  ok(/lsnHab\('start'\)/.test(lu) && /lsnHab\('done'\)/.test(lu) && /lsnHab\('quit'\)/.test(lu) && /addEventListener\('pagehide', quit\)/.test(lu) && /App\.onCleanup\(\(\) => \{ removeEventListener\('pagehide', quit\); quit\(\); \}\)/.test(lu), 'bài học gửi lsn_start/done/quit (rời route hoặc đóng trang khi chưa xong)');
+  ok(/if \(!me\.fin\) \{ me\.fin = 1/.test(lu) && /if \(!L\.demo && !L\.fin\) \{ L\.fin = 1; lsnHab\('done'\)/.test(lu), 'xong bài thì không tính bỏ ngang; mỗi bài chỉ 1 kết cục');
+  for (const ev of ['mini_start', 'mini_done', 'acc_ease', 'acc_ok', 'acc_push', 'lsn_start', 'lsn_done', 'lsn_quit']) ok(new RegExp(`const HAB_EV = \\[[^\\]]*'${ev}'`).test(hit), `hit.js HAB_EV nhận ${ev}`); }
 console.log(fails ? `✗ ${fails}/${n}` : `✓ skill-acc ${n} kiểm tra`); process.exit(fails ? 1 : 0);
