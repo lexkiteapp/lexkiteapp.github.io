@@ -172,6 +172,9 @@ export const DRIVE = async k => { const nz = v => String(v).trim().replace(/[.,!
     const sc = App._lsn && App._lsn.sess.cur, bx = qa('#lsnBody .lsn-opt').find(b => sc && b.dataset.o === String(sc.answer)) || qa('#lsnBody .lsn-opt')[0]; if (bx) bx.click(); await w(200); if (document.activeElement) document.activeElement.blur(); scrollTo(0, 0); return; }
   if (k === 'word-intro') { // D6: trả lời đúng các bước ôn đầu Phiên (khối A) tới thẻ giới thiệu từ (mẫu word-intro); không tới được → READY đỏ
     await w(1500); // trang đã mở thẳng ở route Phiên (SCREENS); 9/12 #3693: không demo → ui.js chuyển về #/home và không gán App._lsn → vòng lái thoát ngay (.wi-card=0)
+    // 15/12: nút lộ trình demo ở vị trí 0 có thể là truyện/bài thường (không phải Phiên có thẻ giới thiệu) → shard 1 đỏ từ 12/12. Thử nút kế (lk.lsn.path.demo) tới khi bài có bước 'intro'.
+    const hasIntro = () => !!(App._lsn && (App._lsn.items || []).some(x => x && x.type === 'intro'));
+    for (let i = 1; i < 12 && !hasIntro(); i++) { const h = location.hash; localStorage.setItem('lk.lsn.path.demo', String(i)); location.hash = '#/home'; await w(400); location.hash = h; for (let k = 0; k < 20 && !(App._lsn && App._lsn.items && hasIntro()); k++) await w(150); await w(600); }
     for (let n = 0; n < 30 && !q('.wi-card'); n++) { const it = App._lsn && App._lsn.sess.cur; if (!it) break;
       if (q('#lsnGo')) { q('#lsnGo').click(); await w(300); continue; }
       if (q('.lsn-opts .lsn-opt')) pick(it);
