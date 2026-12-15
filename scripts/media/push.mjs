@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Đẩy tệp media mới (thư mục tạm, mặc định .media-out/) lên kho media ngoài theo infra/media-repos.json – KHÔNG ghi vào repo chính.
-//   node scripts/media/push.mjs [--src .media-out] [--kind audio] [--msg "…"] [--dry] [--https]
+//   node scripts/media/push.mjs [--src .media-out] [--kind audio] [--repo m3] [--msg "…"] [--dry] [--https]
 // Mỗi tệp: kho = pickRepo(đường dẫn tương đối) (round-robin hash trên kho open). Clone nông + thưa + không blob (vài MB), chép tệp, commit, push (thử lại 5 lần).
 // Khoá: env MEDIA_KEY_<ID> (vd. MEDIA_KEY_M2 = đường dẫn khoá deploy SSH); --https dùng GH_MEDIA_TOKEN (chạy tay).
 // Thoát 1 nếu đẩy lỗi → workflow KHÔNG cập nhật chỉ mục (audio-index.js / index.txt) → app không trỏ tới tệp chưa có.
@@ -14,8 +14,9 @@ const SRC = opt('src', '.media-out'), KIND = opt('kind', 'audio'), MSG = opt('ms
 const walk = d => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]) : [];
 const files = walk(SRC).map(f => path.relative(SRC, f).split(path.sep).join('/')).filter(f => !f.startsWith('.'));
 if (!files.length) { console.log('media/push: không có tệp mới'); process.exit(0); }
-const cfg = loadRepos(), groups = new Map();
-for (const f of files) { const r = pickRepo(f, KIND, cfg); if (!groups.has(r.id)) groups.set(r.id, { r, files: [] }); groups.get(r.id).files.push(f); }
+const cfg = loadRepos(), groups = new Map(), ONLY = opt('repo', ''); // --repo m3: ép MỌI tệp vào một kho (đợt Muse theo tầng, docs/muse/AUDIO-HOSTING.md); kho phải đã tạo (không planned)
+if (ONLY && !cfg.repos.some(r => r.id === ONLY && r.state !== 'planned' && (r.kinds || []).includes(KIND))) { console.error(`media/push: kho ${ONLY} chưa mở cho kind=${KIND}`); process.exit(1); }
+for (const f of files) { const r = ONLY ? cfg.repos.find(x => x.id === ONLY) : pickRepo(f, KIND, cfg); if (!groups.has(r.id)) groups.set(r.id, { r, files: [] }); groups.get(r.id).files.push(f); }
 for (const { r, files: fs_ } of groups.values()) {
   console.log(`media/push: ${fs_.length} tệp → ${r.repo}${DRY ? ' (dry)' : ''}`);
   if (DRY) continue;

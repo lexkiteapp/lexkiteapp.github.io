@@ -17,6 +17,9 @@ on:
       rollback_tier: { description: 'Hoàn tác MỘT tầng (0–3): gỡ khỏi chỉ mục -s3, app về giọng cũ; trống = chạy sinh bình thường', default: '' }
       muse_branch: { description: 'Nạp bản thu Muse: nhánh trung chuyển chứa emma|james/<id>.mp3 (docs/MUSE.md); trống = chạy sinh/hoàn tác bình thường', default: '' }
       muse_csv: { description: 'CSV trong repo (vd docs/muse/lo-01.csv); trống = quét mọi *.csv trong nhánh trung chuyển (nhiều lô một lần)', default: '' }
+      muse_branches: { description: 'Nạp HÀNG LOẠT Muse: các nhánh muse-in/… của repo PRIVATE lexkite-muse-staging cách nhau dấu phẩy, MỖI nhánh một shard song song (scripts/muse/shard.sh; docs/muse/AUDIO-HOSTING.md)', default: '' }
+      muse_repo: { description: 'Kho đích của đợt hàng loạt (m2|m3|m5; kho phải state=open)', default: 'm3' }
+      muse_asr1: { description: 'ASR lượt 1 của đợt hàng loạt (mặc định small.en = cổng gốc; base.en nhanh hơn nhưng bench bỏ lọt 1/200; trượt → medium.en, ngưỡng WER không đổi). bench = đo base.en vs small.en trên shard, KHÔNG đẩy kho/chỉ mục', default: 'small.en' }
       retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
 permissions:
   contents: read
@@ -45,9 +48,19 @@ jobs:
           LX_LIMIT: ${{ github.event.inputs.limit || '120' }}
           LX_CAP: ${{ github.event.inputs.shards || '30' }}
           LX_RETRY: ${{ github.event.inputs.retry_fail }}
+          MUSE_BRS: ${{ github.event.inputs.muse_branches }}
         run: |
           [[ "$LX_TIER$LX_LIMIT$LX_CAP" =~ ^[0-9]*$ ]] || { echo "input không hợp lệ"; exit 1; }
           if node -e "const s=require('./web/free-tier-state.json');process.exit((s.paused||[]).includes('audio-v3.yml')?0:1)"; then echo "audio-v3.yml đang tắt theo free-tier-state.json"; echo "left=0" >> "$GITHUB_OUTPUT"; echo "shards=[]" >> "$GITHUB_OUTPUT"; echo "par=2" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -n "$MUSE_BRS" ]; then   # nạp hàng loạt Muse: shard = nhánh trung chuyển (mỗi nhánh một job song song, chừa ≥ 16 runner)
+            python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re, sys
+          b = [x.strip() for x in os.environ['MUSE_BRS'].split(',') if x.strip()]
+          if not b or len(b) > 24 or not all(re.fullmatch(r'muse-in/[A-Za-z0-9._-]+', x) for x in b): sys.exit('nhánh không hợp lệ')
+          print('left=' + str(len(b))); print('shards=' + json.dumps(b))
+          PY
+            echo "par=$(node scripts/ci/shards.mjs --par 8 --reserve 16)" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           A=""; [ -n "$LX_TIER" ] && A="--tier $LX_TIER"; [ "$LX_RETRY" = "true" ] && A="$A --retry-fail"
           left=$(node scripts/audio-v3/todo.mjs --count $A | grep -o 'left=[0-9]*' | grep -o '[0-9]*')
           echo "left=$left" >> "$GITHUB_OUTPUT"
@@ -58,7 +71,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.left != '0'
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
-    timeout-minutes: 200
+    timeout-minutes: 340   # Muse hàng loạt: shard ≤ ~4k tệp (ASR CPU); render chatterbox vẫn tự dừng ở 150 phút
     strategy: { max-parallel: '${{ fromJSON(needs.plan.outputs.par || 10) }}', fail-fast: false, matrix: { shard: '${{ fromJSON(needs.plan.outputs.shards) }}' } }
     steps:
       - uses: actions/checkout@v4
@@ -69,15 +82,20 @@ jobs:
         with: { python-version: '3.11' }
       - uses: ./.github/actions/setup-ffmpeg
       - uses: actions/cache@v4
-        with: { path: ~/.cache/huggingface, key: audio-v3-hf-cb-v1 }
+        with:
+          path: ~/.cache/huggingface
+          key: ${{ github.event.inputs.muse_branches != '' && 'audio-v3-hf-muse-v1' || 'audio-v3-hf-cb-v1' }}
       - name: Cài Kokoro (clip tham chiếu) + chatterbox + Whisper + UTMOS (CPU)
+        if: github.event.inputs.muse_branches == ''
         timeout-minutes: 20
         run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q 'kokoro>=0.9.4' chatterbox-tts num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
       - name: Tự kiểm cổng chất lượng
+        if: github.event.inputs.muse_branches == ''
         run: python3 scripts/audio-v3/render.py --todo /dev/null --selftest
       - name: Danh sách câu của shard
+        if: github.event.inputs.muse_branches == ''
         env:
           LX_TIER: ${{ github.event.inputs.tier }}
           LX_LIMIT: ${{ github.event.inputs.limit || '120' }}
@@ -89,15 +107,55 @@ jobs:
           A=""; [ -n "$LX_TIER" ] && A="--tier $LX_TIER"; [ "$LX_RETRY" = "true" ] && A="$A --retry-fail"
           node scripts/audio-v3/todo.mjs $A --shard "$SHARD/$TOTAL" --limit "$LX_LIMIT" --out .v3/todo.json
       - name: Render + cổng chất lượng
+        if: github.event.inputs.muse_branches == ''
         env: { GITHUB_TOKEN: '${{ github.token }}', SHARD: '${{ matrix.shard }}' }   # torch.hub (UTMOS) gọi API GitHub
         timeout-minutes: 170
         run: python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .media-out/audio/l --res ".media-out/.v3/res-$SHARD.json" --engine chatterbox-clone --minutes 150
+      - name: Muse hàng loạt – cài Whisper (CPU) + tự kiểm nhiễu nền
+        if: github.event.inputs.muse_branches != ''
+        timeout-minutes: 15
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
+          python3 scripts/audio-v3/noise.py --selftest
+      - name: Muse bench – base.en vs small.en trên shard (không xuất bản)
+        if: github.event.inputs.muse_branches != '' && github.event.inputs.muse_asr1 == 'bench'
+        timeout-minutes: 120
+        env: { BR: '${{ matrix.shard }}', AV3_BR: 40k, SK: '${{ secrets.MUSE_STAGING_KEY }}' }
+        run: |
+          [[ "$BR" =~ ^muse-in/[A-Za-z0-9._-]+$ ]] || { echo "nhánh không hợp lệ"; exit 1; }
+          [ -n "$SK" ] || { echo "::error::chưa có secret MUSE_STAGING_KEY (scripts/muse/open-staging.sh)"; exit 1; }
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          printf '%s\n' "$SK" > ~/.ssh/staging && chmod 600 ~/.ssh/staging
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/staging -o IdentitiesOnly=yes" git clone -q --depth 1 --branch "$BR" git@github.com:lexkiteapp/lexkite-muse-staging.git .muse-in   # trạm PRIVATE, khoá chỉ đọc
+          rm -rf .muse-in/.git ~/.ssh/staging
+          node scripts/muse/plan.mjs --scan .muse-in
+          for m in small base; do
+            s=$(date +%s); python3 scripts/muse/ingest.py --asr1 $m.en --in .muse-in --plan .muse/plan.json --out ".bench/$m/l" --res ".bench/$m/res.json" | tail -3; echo "$m.en: $(( $(date +%s) - s )) s" | tee -a .bench/time.txt
+          done
+          python3 scripts/muse/bench.py .bench/small/res.json .bench/base/res.json | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Muse hàng loạt – nạp shard (cắt lặng · −16 LUFS · cổng người · 40 kbps)
+        if: github.event.inputs.muse_branches != '' && github.event.inputs.muse_asr1 != 'bench'
+        timeout-minutes: 300
+        env: { BR: '${{ matrix.shard }}', ASR1: '${{ github.event.inputs.muse_asr1 }}', IDX: '${{ strategy.job-index }}', AV3_BR: 40k, SK: '${{ secrets.MUSE_STAGING_KEY }}' }
+        run: |
+          [[ "$BR" =~ ^muse-in/[A-Za-z0-9._-]+$ ]] && [[ "$ASR1" =~ ^(base|small|tiny)\.en$ ]] || { echo "input không hợp lệ"; exit 1; }
+          [ -n "$SK" ] || { echo "::error::chưa có secret MUSE_STAGING_KEY (scripts/muse/open-staging.sh)"; exit 1; }
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          printf '%s\n' "$SK" > ~/.ssh/staging && chmod 600 ~/.ssh/staging
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/staging -o IdentitiesOnly=yes" git clone -q --depth 1 --branch "$BR" git@github.com:lexkiteapp/lexkite-muse-staging.git .muse-in   # trạm PRIVATE, khoá chỉ đọc
+          rm -rf .muse-in/.git ~/.ssh/staging
+          node scripts/muse/plan.mjs --scan .muse-in
+          python3 scripts/muse/ingest.py --asr1 "$ASR1" --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res ".media-out/.v3/res-muse-$IDX.json"
       - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: 'av3-${{ matrix.shard }}', path: .media-out/, retention-days: 3, include-hidden-files: true }
+        if: always() && github.event.inputs.muse_asr1 == 'bench'
+        with: { name: 'bench-${{ strategy.job-index }}', path: '.bench/**/*.json', retention-days: 3 }
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event.inputs.muse_asr1 != 'bench'
+        with: { name: 'av3-${{ strategy.job-index }}', path: .media-out/, retention-days: 3, include-hidden-files: true }
   publish:
     needs: [plan, gen]
-    if: always() && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.muse_branch != '') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
+    if: always() && github.event.inputs.muse_asr1 != 'bench' && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.muse_branch != '') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 70
     steps:
@@ -147,17 +205,20 @@ jobs:
           node scripts/audio/loudness.mjs measure .media-out/audio/l --out "$RUNNER_TEMP/l.json" && node scripts/audio/loudness.mjs gate "$RUNNER_TEMP/l.json"
       - name: Khoá deploy kho media
         if: github.event.inputs.rollback_tier == ''
-        env: { K: '${{ secrets.MEDIA2_DEPLOY_KEY }}' }
+        env: { K: '${{ secrets.MEDIA2_DEPLOY_KEY }}', K3: '${{ secrets.MEDIA3_DEPLOY_KEY }}', K5: '${{ secrets.MEDIA5_DEPLOY_KEY }}', MUSE_REPO: "${{ github.event.inputs.muse_branches != '' && github.event.inputs.muse_repo || 'm2' }}" }
         run: |
           mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
-          printf '%s\n' "$K" > ~/.ssh/m2 && chmod 600 ~/.ssh/m2 && echo "MEDIA_KEY_M2=$HOME/.ssh/m2" >> "$GITHUB_ENV"
+          case "$MUSE_REPO" in m2) ;; m3) K="$K3";; m5) K="$K5";; *) echo "kho không hỗ trợ"; exit 1;; esac   # Muse hàng loạt: khoá của kho đích (open-repo.sh tạo secret)
+          [ -n "$K" ] || { echo "::error::chưa có secret khoá deploy của $MUSE_REPO"; exit 1; }
+          printf '%s\n' "$K" > ~/.ssh/m2 && chmod 600 ~/.ssh/m2 && echo "MEDIA_KEY_${MUSE_REPO^^}=$HOME/.ssh/m2" >> "$GITHUB_ENV"
       - name: Đẩy mp3 -s3 lên kho media
         if: github.event.inputs.rollback_tier == ''
         timeout-minutes: 20
-        env: { RUN_ID: '${{ github.run_id }}' }
+        env: { RUN_ID: '${{ github.run_id }}', MUSE_REPO: "${{ github.event.inputs.muse_branches != '' && github.event.inputs.muse_repo || '' }}" }
         run: |
           [ -d .media-out/audio/l ] && ls .media-out/audio/l | head -1 | grep -q . || { echo "không có file mới"; exit 0; }
-          node scripts/media/push.mjs --src .media-out --kind audio --msg "audio/l: giọng tự nhiên -s3 (run $RUN_ID)"
+          [[ -z "$MUSE_REPO" || "$MUSE_REPO" =~ ^m[0-9]+$ ]] || { echo "kho không hợp lệ"; exit 1; }
+          node scripts/media/push.mjs --src .media-out --kind audio ${MUSE_REPO:+--repo "$MUSE_REPO"} --msg "audio/l: giọng tự nhiên -s3 (run $RUN_ID)"
       - name: Gộp chỉ mục -s3 + sổ trượt → main
         if: github.ref == 'refs/heads/main' && github.event.inputs.rollback_tier == ''
         timeout-minutes: 10
@@ -165,8 +226,8 @@ jobs:
         run: |
           rm -f ~/.ssh/m2
           bash scripts/ci/commit-regen.sh "Âm thanh: giọng tự nhiên -s3 (còn $LEFT câu trước lượt này) [CF-Pages-Skip]" \
-            'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json' \
-            web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js
+            'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json && node scripts/muse/report.mjs .media-out/.v3' \
+            web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js infra/muse-thieu.tsv
       - name: Chỉ mục → chính nhánh PR (dispatch ref=nhánh)
         if: github.ref != 'refs/heads/main' && github.event.inputs.rollback_tier == ''
         env: { BR: '${{ github.ref_name }}', LEFT: '${{ needs.plan.outputs.left }}' }
