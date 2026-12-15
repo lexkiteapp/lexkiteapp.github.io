@@ -58,25 +58,23 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
     await page.screenshot({ path: `${OUT}/${tag}-${st}-giua.png` });
     // hình học: clip vs ảnh tĩnh cùng khung
     r.geom = await page.evaluate(() => { const v = document.querySelector('#lsn video.tph-vid'), im = document.querySelector('#lsn .tph-rig img'); if (!v || !im) return null; const a = v.getBoundingClientRect(), b = im.getBoundingClientRect(); return { dx: +(a.left - b.left).toFixed(2), dy: +(a.top - b.top).toFixed(2), dw: +(a.width - b.width).toFixed(2), dh: +(a.height - b.height).toFixed(2) }; });
-    // nền clip vs nền bài học: so CÙNG điểm khi hiện / ẩn video; điểm lấy ở 10 % / 90 % ngang, 8 % / 40 % dọc của khung (ngoài vùng mờ mép, nằm trên nền)
+    // nền clip vs nền bài học: trong CÙNG ảnh chụp (clip đang hiện) so điểm TRONG khung video (10 %/90 % ngang) với điểm ngay NGOÀI khung (cách mép 8 px) ở cùng độ cao;
+    // lệch > 2/kênh = lộ hộp nền. (So video hiện/ẩn không đủ: ảnh tĩnh dưới clip cũng có hộp.)
     const box = await page.evaluate(() => { const v = document.querySelector('#lsn video.tph-vid'), q = v.getBoundingClientRect(); return { x: q.left, y: q.top, w: q.width, h: q.height }; });
     const A = (await page.screenshot()).toString('base64');
-    await page.evaluate(() => { const v = document.querySelector('#lsn video.tph-vid'); v.style.visibility = 'hidden'; document.querySelector('#lsn .tph-rig').classList.remove('mv'); });
-    const B = (await page.screenshot()).toString('base64');
-    await page.evaluate(() => { document.querySelector('#lsn video.tph-vid').style.visibility = ''; document.querySelector('#lsn .tph-rig').classList.add('mv'); });
-    r.bg = await page.evaluate(async ([a, b, g]) => {
-      const px = async d => { const im = new Image(); im.src = 'data:image/png;base64,' + d; await im.decode(); const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0); return x; };
-      const [xa, xb] = [await px(a), await px(b)], k = 2; let max = 0; const det = [];
-      for (const [fx, fy] of [[.1, .08], [.9, .08], [.1, .4], [.9, .4]]) { const cx = Math.round((g.x + g.w * fx) * k), cy = Math.round((g.y + g.h * fy) * k), p = xa.getImageData(cx, cy, 1, 1).data, q = xb.getImageData(cx, cy, 1, 1).data; for (let i = 0; i < 3; i++) max = Math.max(max, Math.abs(p[i] - q[i])); det.push([...p].slice(0, 3).join(',') + ' vs ' + [...q].slice(0, 3).join(',')); }
+    r.bg = await page.evaluate(async ([a, g]) => {
+      const im = new Image(); im.src = 'data:image/png;base64,' + a; await im.decode(); const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0);
+      const k = 2, at = (px, py) => x.getImageData(Math.round(px * k), Math.round(py * k), 1, 1).data; let max = 0; const det = [];
+      for (const fy of [.08, .2]) for (const [fx, ox] of [[.1, -8], [.9, 8]]) { const py = g.y + g.h * fy, p = at(g.x + g.w * fx, py), q = at(ox < 0 ? g.x + ox : g.x + g.w + ox, py); for (let i = 0; i < 3; i++) max = Math.max(max, Math.abs(p[i] - q[i])); det.push([...p].slice(0, 3).join(',') + ' vs ' + [...q].slice(0, 3).join(',')); }
       return { max, det };
-    }, [A, B, box]);
+    }, [A, box]);
     if (r.bg.max > 2) errs.push(`${tag}/${st}: nền clip lệch nền bài học ${r.bg.max}/kênh (> 2) – ${r.bg.det.join(' | ')}`);
     const g = r.geom; if (g && (Math.abs(g.dx) > 2 || Math.abs(g.dy) > 2 || Math.abs(g.dw) > 2 || Math.abs(g.dh) > 2)) errs.push(`${tag}/${st}: clip lệch khung ảnh ${JSON.stringify(g)}`);
     await page.evaluate(() => { const v = document.querySelector('#lsn video.tph-vid'); if (v) v.play().catch(() => {}); });
     await page.waitForTimeout(900);
   }
-  // INP: chạm một nút trong bài lúc clip còn chạy (nói) — nút đầu tiên không phải đóng/thoát
-  const tapped = await page.evaluate(() => { const bs = [...document.querySelectorAll('#lsn button, #lsn [role=button]')].filter(b => b.offsetParent && !/close|exit|thoát|back/i.test((b.getAttribute('aria-label') || '') + b.className + b.id)); const b = bs[0]; if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, n: bs.length, t: (b.innerText || b.getAttribute('aria-label') || '').slice(0, 30) }; });
+  // INP: chạm một nút trong bài lúc clip còn chạy (nói) — nút Hint/Skip của bài (chạm thật, không phải chỉ số tĩnh)
+  const tapped = await page.evaluate(() => { const bs = [...document.querySelectorAll('#lsn button, #lsn [role=button], #lsn a')].filter(b => b.offsetParent && /^\s*(hint|skip)\s*$/i.test(b.innerText || '')); const b = bs[0]; if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, n: bs.length, t: (b.innerText || b.getAttribute('aria-label') || '').slice(0, 30) }; });
   if (tapped) { await page.touchscreen.tap(tapped.x, tapped.y).catch(() => {}); await page.waitForTimeout(900); res.tap = tapped.t; } else errs.push(`${tag}: không có nút để chạm (đo INP)`);
   await page.screenshot({ path: `${OUT}/${tag}-sau.png` });
   const m = await page.evaluate(() => ({ ...window.__m })); Object.assign(res, { inp: Math.round(m.inp), lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), long: Math.round(m.long), mp4 });
