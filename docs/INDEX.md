@@ -191,8 +191,9 @@
 - [VOCAB-IMG-STYLE.md](VOCAB-IMG-STYLE.md) — Chuẩn ảnh từ vựng: nghiên cứu app lớn, khoa học học tập, phong cách nhà duy nhất, khung hình đọc được ở 96-160 px, luật theo lớp từ, dàn nhân vật; đọc khi: sinh/duyệt ảnh từ vựng
 - [TTS-AB.md](TTS-AB.md) — Phép thử A/B giọng Kokoro ↔ ElevenLabs: bộ câu, chấm CI, nghe mù, trần credit, giấy phép; đọc khi: chọn engine giọng đọc, xem sổ chi ElevenLabs
 - [TTS-BENCH.md](TTS-BENCH.md) — Bench giọng tự nhiên LX-1016: 12 câu × engine miễn phí, UTMOS/WER/ngữ điệu, kết luận chọn chatterbox-clone (giọng nhân bản từ Kokoro); đọc khi: chọn/đổi engine giọng, đổi xử lý trước/sau TTS
-- [MUSE.md](MUSE.md) — Muse thu âm giáo viên Emma/James cho câu cố định (chào, khen/sửa, phát âm, nhắc nhở): CSV lô `docs/muse/`, nạp qua audio-v3.yml `muse_branch` thành `-s3`; đọc khi: gửi lô thu mới hoặc nạp zip Muse
-- [specs/muse-teacher-lines.md](specs/muse-teacher-lines.md) — Lời giáo viên cố định (chào/khen/sửa/phát âm/streak/nhắc/roleplay) bằng bản thu Muse: `KVoice.teacherLine`, cờ `teacher_lines`, nối từng màn; đọc khi: nối thêm màn nói lời giáo viên
+- [MUSE.md](MUSE.md) — Muse thu âm giáo viên Emma/James: CSV lô `docs/muse/`, nạp qua audio-v3.yml `muse_branch` thành `-s3`; đọc khi: gửi lô thu hoặc nạp zip Muse
+- [specs/muse-teacher-lines.md](specs/muse-teacher-lines.md) — Lời giáo viên cố định bằng bản thu Muse (`KVoice.teacherLine`, cờ `teacher_lines`); đọc khi: nối thêm màn
+- [muse/AUDIO-HOSTING.md](muse/AUDIO-HOSTING.md) — Lưu trữ + phát 46k bản thu Muse (kho Pages m2/m3/m5, rollback bằng chỉ mục); đọc khi: thêm lô Muse
 - [audio-quality](specs/audio-quality.md) — Chất lượng giọng đọc/phát âm/nghe: điểm hiện tại theo mảng (~64/100), 5 nâng cấp $0 lên 100, có nên dùng ElevenLabs (giá, điều khoản); đọc khi: sửa giọng đọc, chấm phát âm, nghe, TTS trả phí
 - [ci-fast-lane](specs/ci-fast-lane.md) — CI làn nhanh + nặng một lần: PR chỉ chạy làn nhanh (≤10 phút), việc nặng ở merge queue, không bỏ check nào; đọc khi: sửa merge-queue.yml, required-gate, heavy-gate, thêm workflow nặng
 - [media-one-source](specs/media-one-source.md) — Một kịch bản → 4 đầu ra (video nhúng, dọc, podcast MP3+RSS, truyện đọc): ánh xạ, QC, chỗ đặt trong app, thước đo; đọc khi thêm đầu ra

@@ -41,6 +41,17 @@
    "_note": "tạo khi m2 ≥ 70 % (docs/STORAGE.md §Mở kho mới): repo public + Pages legacy main/, deploy key → secret MEDIA3_DEPLOY_KEY, thêm vào ORIGINS Worker lexkite-audio, đăng ký infra/resources.json"
   },
   {
+   "id": "m5",
+   "repo": "lexkiteapp/lexkite-media-5",
+   "pages": "https://lexkiteapp.github.io/lexkite-media-5/",
+   "cdn": "https://audio.lexkite.com/",
+   "kinds": [
+    "audio"
+   ],
+   "state": "planned",
+   "_note": "kho âm thanh thứ 2 cho bản thu Muse (docs/muse/AUDIO-HOSTING.md): T3 → m5, T2 → m3, F+T0+T1 → m2. m4 đã là kho ảnh nên số 5. Mở bằng scripts/media/open-repo.sh 5 rồi state=open"
+  },
+  {
    "id": "m4",
    "repo": "lexkiteapp/lexkite-media-4",
    "pages": "https://lexkiteapp.github.io/lexkite-media-4/",
