@@ -209,4 +209,6 @@ Sau mốc reset 00:00 UTC (hạn mức D1 miễn phí làm mới), thứ tự: v
 | `scripts/build-topic-depth.mjs` –  | bỏ qua: chỉ đọc kho từ để kiểm từ trong content/topic-depth có thật và lấy nghĩa/ví dụ; ghi ra web/cpack/topic/*.js riêng, không ghi/xuất kho, mục mở rộng 20k không cần | — |
 | `scripts/content-qa/lesson-sample.mjs` – lấy mẫu phân tầng nội dung người học để chấm mù (docs/research/lesson-qa-1511.md); chỉ đọc, không ghi kho | bỏ qua: chỉ lấy mẫu từ kho viết tay để đo lỗi; mục mở rộng 20k có cổng QA riêng khi nhập | — |
 | `scripts/lexicon/vocab-stats.mjs` – đo nhẹ chỉ đọc: số nghĩa/từ gốc, cấp, loại, độ phủ ví dụ/IPA/ảnh (docs/research/vocab-top1-2311.md) | `loadAllPlus` | chạy tay / content-qa |
+| `scripts/vocab-img/muse-pack.mjs` – gói ảnh nghĩa từ gửi Muse (hàng đợi theo nghĩa thiếu/yếu ảnh, kể cả mục mở rộng) | `loadAllPlus` | chạy tay khi gửi lô Muse (docs/METHODS.md vocab-img) |
+| `scripts/vocab-img/upgrade-pack.mjs` – hàng đợi NÂNG ảnh nghĩa từ cho Muse (nghĩa cụ thể A1–B1 điểm ảnh thấp, kể cả mục mở rộng) | `loadAllPlus` | chạy tay khi gửi lô Muse |
 | **CÒN THIẾU** srs-topics | bộ chủ đề SRS/Từ vựng trong app (IELTS_DATA.TOPICS) chưa có bộ xw-*: từ mở rộng tra được (mảnh) nhưng chưa vào danh sách bộ học – cần bộ tải lười JSON từ mảnh (không thêm vào web/js, ngân sách 19 MB) | — |
