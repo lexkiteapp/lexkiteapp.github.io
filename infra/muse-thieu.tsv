@@ -2,6 +2,7 @@ tep	loai	cau	ly_do
 emma/1013k42.mp3	thu-lai	tenth	ASR thứ hai cũng không khớp: WER 1.00: "10th"
 emma/101f7so.mp3	loi	Please don't use your phone during the lesson.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/102bay9.mp3	thu-lai	benefit	ASR thứ hai cũng không khớp: WER 1.00: "Benefits"
+emma/105s4n5.mp3	loi	fit	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/108um8m.mp3	thu-lai	The restorer was meticulous about every brushstroke.	ASR thứ hai cũng không khớp: WER 0.29: "The restorer was meticulous about every brush stroke."
 emma/10a2xsx.mp3	loi	There was a sudden change in the weather.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/10av3i3.mp3	loi	We stayed in a small hotel near the beach.	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -18,7 +19,9 @@ emma/10y8byt.mp3	thu-lai	I need to catch the 7:	ASR thứ hai cũng không khớ
 emma/10yrrye.mp3	loi	Please be considerate to your neighbours.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1135z2v.mp3	thu-lai	People often confuse me with my twin.	ASR thứ hai cũng không khớp: WER 0.14: "People often confuse me with my twins."
 emma/115b4jz.mp3	loi	bike	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+emma/116msd8.mp3	thu-lai	however	ASR thứ hai cũng không khớp: WER 1.00: "However..."
 emma/117384.mp3	thu-lai	wooed	ASR thứ hai cũng không khớp: WER 1.00: "WOOD"
+emma/11bh1gz.mp3	loi	She accepted the job offer.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/11f42t1.mp3	loi	A striking feature of the chart is the sudden drop in 2009.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/11f6wde.mp3	loi	Excessive overtime can lower employee productivity over the long term.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/11fcdib.mp3	thu-lai	Non-violent criminals should not always receive a custodial sentence.	ASR thứ hai cũng không khớp: WER 0.20: "Nonviolent criminals should not always receive a custodial s"
@@ -38,37 +41,48 @@ emma/134utri.mp3	loi	The flour has been ground very fine.	lỗi ValueError: nhi�
 emma/13al93c.mp3	loi	A local carpenter built the new bookshelves in our library.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/13ckczk.mp3	loi	We need more time to prepare for the test.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/13fkc21.mp3	thu-lai	He saved to buy a bike.	ASR thứ hai cũng không khớp: WER 0.17: "He's saved to buy a bike."
+emma/13gqd4q.mp3	thu-lai	half	ASR thứ hai cũng không khớp: WER 1.00: "Hmph."
 emma/13l5okv.mp3	loi	Nobody foresaw the sudden change in weather.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/13ozcik.mp3	thu-lai	The two managers returned to their respective offices.	ASR thứ hai cũng không khớp: WER 0.12: "The two managers return to their respective offices."
 emma/13p66fz.mp3	loi	There is a large sofa in the waiting area.	lỗi ValueError: nhiễu nền SNR 12 dB
 emma/13s1hu2.mp3	thu-lai	The new timetable will be put up on the noticeboard tomorrow.	ASR thứ hai cũng không khớp: WER 0.18: "The new timetable will be put up on the notice board tomorro"
 emma/13ugiaq.mp3	loi	I'd like to reserve a table for two.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/13yinot.mp3	loi	I hope you have a wonderful holiday.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1400cnt.mp3	loi	He dragged his heavy suitcase up the stairs.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/14budqz.mp3	loi	The bank seized the property after the loan was not repaid.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/14cnvvp.mp3	loi	The travellers sought shelter from the rain.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/14gomyf.mp3	loi	I am delighted to meet you.	lỗi ValueError: nhiễu nền SNR 25 dB
+emma/14kcfgf.mp3	loi	except	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/14p7zkt.mp3	loi	The lonely house had been forsaken for years.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/14pd05w.mp3	loi	Utilities cost me 100 dollars a month.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/14qhy4e.mp3	loi	Keep the receipt in case you need to return the shoes.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/14zvtj2.mp3	thu-lai	to /tə/	ASR thứ hai cũng không khớp: WER 1.00: "2"
+emma/1546yle.mp3	loi	think, thought, thought.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1556o37.mp3	loi	Maybe it will rain tomorrow.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/15btqfn.mp3	loi	The happy couple were wed in the garden.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/15ch5tk.mp3	thu-lai	dock	ASR thứ hai cũng không khớp: WER 1.00: "Doc."
+emma/15ddgs8.mp3	loi	fast	lỗi ValueError: nhiễu nền SNR 20 dB
+emma/15e0cxr.mp3	loi	The wrong HS code resulted in a higher duty rate.	lỗi ValueError: nhiễu nền SNR 15 dB
 emma/15evq48.mp3	loi	Our products are competitively priced and of high quality.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/15gk69p.mp3	loi	She decided to pursue a career in medicine.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/15iwaot.mp3	thu-lai	competition	ASR thứ hai cũng không khớp: WER 3.00: "Com-peh-tation."
 emma/15jmk21.mp3	thu-lai	She is a successful businessperson who owns three hotels in Seoul.	ASR thứ hai cũng không khớp: WER 0.18: "She is a successful business person who owns three hotels in"
+emma/15o3m2b.mp3	thu-lai	Each pallet holds forty cartons wrapped in plastic film.	ASR thứ hai cũng không khớp: WER 0.11: "Each palette holds 40 cartons wrapped in plastic film."
 emma/15s9ya9.mp3	thu-lai	My brother accompanied me to the station.	ASR thứ hai cũng không khớp: WER 0.14: "My brother accompanied me to the stations."
 emma/15t6unn.mp3	loi	Is this suitable for me?	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/15vltzl.mp3	loi	photography	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/15vvb2t.mp3	loi	I regret not studying harder.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/15wo9dt.mp3	thu-lai	Many species are disappearing due to the destruction of rainforests.	ASR thứ hai cũng không khớp: WER 0.20: "Many species are disappearing due to the destruction of rain"
 emma/167957x.mp3	loi	It is our duty to help people in need.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+emma/169o5g7.mp3	thu-lai	Tickets cost ten dollars for adults and five for children.	ASR thứ hai cũng không khớp: WER 0.11: "Tickets cost $10 for adults and $5 for children."
+emma/16dx38y.mp3	loi	Thick smog delayed flights and closed schools in the capital.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/16iqbdt.mp3	loi	I am happy to meet you.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/16mfnom.mp3	loi	The children hid behind the door.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/16ojlu0.mp3	thu-lai	My first job interview was really nerve-racking.	ASR thứ hai cũng không khớp: WER 0.12: "My first job interview was really nerve-wracking."
 emma/16tvx3a.mp3	loi	I'm sorry for being late.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/16wcva7.mp3	loi	He goes to college in Boston.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/16x41qr.mp3	thu-lai	nex door	ASR thứ hai cũng không khớp: WER 0.50: "Next door."
+emma/16zewxl.mp3	loi	m.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/172fka3.mp3	loi	Our room has a small balcony.	lỗi ValueError: nhiễu nền SNR 15 dB
 emma/172vkyi.mp3	loi	pass	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/17408xv.mp3	loi	The storm cut off the power for several hours.	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -87,6 +101,8 @@ emma/17rhnst.mp3	thu-lai	justification	ASR thứ hai cũng không khớp: WER 2.
 emma/17s4fjx.mp3	loi	She wore a smart outfit to the interview.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/17ucdbb.mp3	loi	We need to align our marketing with our sales strategy.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/17w4drz.mp3	thu-lai	My GPA is 3.	ASR thứ hai cũng không khớp: WER 0.25: "My GPA is 3.0."
+emma/181bpoy.mp3	loi	Contractors are required to adhere to the agreed schedule.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/182c3d7.mp3	loi	The lamp is beside the bed.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/183ni35.mp3	loi	My brother is a tall man.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/187bjhl.mp3	thu-lai	re-con-ci-li-A-tion	ASR thứ hai cũng không khớp: WER 1.00: "Reconciliation."
 emma/188hfu0.mp3	loi	There was a decrease in the number of visitors.	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -96,6 +112,7 @@ emma/18xmcr7.mp3	loi	They invested in solar power.	lỗi ValueError: nhiễu n�
 emma/18ynglv.mp3	loi	A blood test showed high levels of cholesterol.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/18z1ccm.mp3	loi	I sent her a birthday card.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/199q5pr.mp3	loi	A new transformer was installed at the substation.	lỗi ValueError: nhiễu nền SNR 15 dB
+emma/19ay0op.mp3	loi	growth	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/19evqp3.mp3	thu-lai	rid, rid, rid.	ASR thứ hai cũng không khớp: WER 1.00: "Red, red, red."
 emma/19gch88.mp3	thu-lai	We watched the game all night.	ASR thứ hai cũng không khớp: WER 0.17: "We watch the game all night."
 emma/19m2b02.mp3	loi	We communicate mainly by email.	lỗi ValueError: nhiễu nền SNR 14 dB
@@ -103,8 +120,10 @@ emma/19m5mpd.mp3	loi	The study offers valuable insights into consumer behaviour.
 emma/19mn47e.mp3	loi	A worn bearing caused the loud noise in the motor.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/19zenvg.mp3	loi	set, set, set.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1a1n91n.mp3	loi	They grow rice on their farm.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/1a3jikz.mp3	thu-lai	to 8 p.	đánh vần thay vì đọc từ
 emma/1abrw6o.mp3	thu-lai	PREsent (n)	đánh vần thay vì đọc từ
 emma/1acz88k.mp3	thu-lai	A short speech will precede the awards ceremony.	ASR thứ hai cũng không khớp: WER 0.25: "A short speech will proceed the award ceremony."
+emma/1aega6v.mp3	thu-lai	Ecotourism in Cuc Phuong provides income for local villagers.	ASR thứ hai cũng không khớp: WER 0.22: "Ecotourism in Kukfuang provides income for local villagers."
 emma/1ahsjlz.mp3	loi	This chair is very comfortable.	lỗi ValueError: nhiễu nền SNR 13 dB
 emma/1ajbhhj.mp3	loi	The tickets have been resold.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1akpcbf.mp3	loi	Fog has crept over the hills.	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -115,6 +134,7 @@ emma/1b8be51.mp3	thu-lai	I set up autopay for my phone bill so I never miss a pa
 emma/1b8u03e.mp3	loi	nevertheless	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1b9gscy.mp3	loi	Our house is at the top of the hill.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1ba5a52.mp3	loi	New discoveries are being made in the realm of medicine.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/1bb74jy.mp3	thu-lai	underlie, underlay, underlain.	ASR thứ hai cũng không khớp: WER 0.33: "underlie, underlay, underlane."
 emma/1bbdcvl.mp3	loi	It snowed continuously.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1bbq2mf.mp3	thu-lai	Many investors are wary of new start-ups that have not yet made a profit.	ASR thứ hai cũng không khớp: WER 0.13: "Many investors are wary of new startups that have not yet ma"
 emma/1be9l6.mp3	loi	I was responsible for a team of six engineers.	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -123,6 +143,7 @@ emma/1biujzf.mp3	thu-lai	Snow plows cleared the roads to the airport.	ASR thứ 
 emma/1bjozx9.mp3	loi	She is a friend of ours.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1blenq6.mp3	thu-lai	of /əv/	ASR thứ hai cũng không khớp: WER 0.50: "of"
 emma/1btu2ac.mp3	loi	I bought a new pair of jeans yesterday.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/1bwwwva.mp3	loi	heard	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1bza5zh.mp3	loi	Thank you for your warm hospitality during our visit to Seoul.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1bzd7jx.mp3	loi	My sister is a software engineer.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1c2pqfg.mp3	thu-lai	I need a new hair brush.	ASR thứ hai cũng không khớp: WER 0.33: "I need a new hairbrush."
@@ -132,9 +153,12 @@ emma/1chvx0a.mp3	thu-lai	Real-time shipment tracking reduces customer enquiries 
 emma/1cmf1vh.mp3	loi	Unions negotiate on behalf of their members.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1cmw2v2.mp3	thu-lai	note	ASR thứ hai cũng không khớp: WER 1.00: "Notes?"
 emma/1cqaz4n.mp3	loi	Low oxygen levels in the lake have caused many fish to die.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/1cqor13.mp3	loi	The new communications manager has a degree in journalism.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1ctcl0d.mp3	loi	yes	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/1cudrb9.mp3	loi	bad	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1cv4bjk.mp3	loi	Some viruses can cause lasting damage to the nervous system.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/1d46xzu.mp3	loi	I saw an advertisement for the job.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/1d94j2z.mp3	loi	Please respond to the offer.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1db8wll.mp3	loi	A short circuit in the kitchen caused the power failure yesterday.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1dd3yfv.mp3	thu-lai	moor	ASR thứ hai cũng không khớp: WER 1.00: "More?"
 emma/1dekzb5.mp3	loi	A massive wave hit the beach.	lỗi ValueError: nhiễu nền SNR 21 dB
@@ -143,9 +167,11 @@ emma/1dmv0ko.mp3	loi	It gets scorching in April, so we usually stay indoors at n
 emma/1dolr4v.mp3	thu-lai	detention	ASR thứ hai cũng không khớp: WER 1.00: "Detentation."
 emma/1dq5lv1.mp3	loi	New buses should alleviate the traffic problem.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1dr294s.mp3	loi	I would say that	lỗi ValueError: nhiễu nền SNR 25 dB
+emma/1duwso7.mp3	thu-lai	With a doctor's note, you can take a make-up exam next week.	ASR thứ hai cũng không khớp: WER 0.14: "With a doctor's note, you can take a makeup exam next week."
 emma/1dzjaxn.mp3	thu-lai	Life expectancy has risen steadily thanks to better healthcare.	ASR thứ hai cũng không khớp: WER 0.22: "Life expectancy has risen steadily thanks to better health c"
 emma/1e8i8l0.mp3	loi	The diffusion of new technology was slow in rural areas.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1eagm89.mp3	loi	Repeated practice moves information into long-term memory.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/1easzl2.mp3	loi	He refused to go to the meeting.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1eaxn4d.mp3	loi	The soil samples were analysed in a certified laboratory.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1ei2ppc.mp3	loi	My grandmother told us a story about her childhood.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1el25ll.mp3	loi	You can sit wherever you like.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -165,27 +191,37 @@ emma/1g6aj2b.mp3	loi	You should register with a GP as soon as you move to the ar
 emma/1g9g1ig.mp3	loi	Lunch is my treat today.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/1gck3hr.mp3	loi	She drives a bus in the city.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1gcp1cn.mp3	loi	She lives in a small county in the south of England.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/1gcqjyu.mp3	thu-lai	heart	ASR thứ hai cũng không khớp: WER 1.00: "part."
 emma/1gkmgyz.mp3	thu-lai	The admission fee for students is reduced to four pounds fifty.	ASR thứ hai cũng không khớp: WER 0.20: "The admission fee for students is reduced to £4.50."
 emma/1gmcq6r.mp3	loi	Try to avoid driving during rush hour.	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/1gsw6nm.mp3	loi	She works as a nurse.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1gtrugh.mp3	thu-lai	We crossed the border into Laos.	ASR thứ hai cũng không khớp: WER 0.17: "We cross the border into Laos."
 emma/1h0mmbi.mp3	thu-lai	bee	ASR thứ hai cũng không khớp: WER 1.00: "B"
+emma/1hb2tm3.mp3	loi	The boy enjoys his noisy toy.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1hdhicq.mp3	loi	Lack of sleep can affect your concentration.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1hdkqh.mp3	thu-lai	I got ten dollars cashback.	ASR thứ hai cũng không khớp: WER 0.50: "I got $10 cash back."
 emma/1hdud6m.mp3	thu-lai	bear, bore, borne.	ASR thứ hai cũng không khớp: WER 0.33: "Bear, bore, born."
 emma/1hjyzfq.mp3	thu-lai	We unwound with tea after the long walk.	ASR thứ hai cũng không khớp: WER 0.12: "We unwind with tea after the long walk."
 emma/1hla732.mp3	loi	She earns extra money by teaching English online.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1hpl9ql.mp3	loi	We crossed a small stream on our walk.	lỗi ValueError: nhiễu nền SNR 19 dB
+emma/1huypf7.mp3	thu-lai	The earthquake measured 7.	ASR thứ hai cũng không khớp: WER 0.25: "The earthquake measured 7.7."
 emma/1hv5gy4.mp3	loi	babysit, babysat, babysat.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+emma/1hzppfa.mp3	thu-lai	doze	ASR thứ hai cũng không khớp: WER 1.00: "Those"
+emma/1i1pmc7.mp3	thu-lai	The castle was built in the fifteenth century.	ASR thứ hai cũng không khớp: WER 0.12: "The castle was built in the 15th century."
 emma/1i556iu.mp3	thu-lai	mow, mowed, mown.	ASR thứ hai cũng không khớp: WER 1.00: "Mo, mode, moan."
 emma/1i74k13.mp3	thu-lai	The study draws on a sociocultural framework of learning.	ASR thứ hai cũng không khớp: WER 0.22: "The study draws on a socio-cultural framework of learning."
+emma/1icc0d5.mp3	loi	None of my friends smoke.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1ickygt.mp3	loi	Oil prices have been very volatile this year.	lỗi ValueError: nhiễu nền SNR 15 dB
+emma/1ijrl8h.mp3	thu-lai	lot	ASR thứ hai cũng không khớp: WER 1.00: "A lot."
 emma/1imgxia.mp3	thu-lai	sum	ASR thứ hai cũng không khớp: WER 1.00: "some"
 emma/1io3fmw.mp3	thu-lai	The mountains are visible from the hotel.	ASR thứ hai cũng không khớp: WER 0.14: "The mountains are visible from the hotels."
 emma/1iodel8.mp3	thu-lai	ride, rode, ridden.	ASR thứ hai cũng không khớp: WER 0.33: "Ride, road, ridden."
+emma/1itfkfp.mp3	loi	The children dug a hole in the sand.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/1iuelrx.mp3	thu-lai	write	ASR thứ hai cũng không khớp: WER 1.00: "Right."
 emma/1ive3ez.mp3	loi	Child mortality fell sharply last century.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/1j0voow.mp3	loi	Capital punishment remains a highly controversial issue.	lỗi ValueError: nhiễu nền SNR 16 dB
 emma/1j2hzc3.mp3	loi	A large proportion of graduates work in the service sector.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/1j3j6de.mp3	thu-lai	Twenty travel agents joined a familiarization trip to Quy Nhon.	ASR thứ hai cũng không khớp: WER 0.20: "20 travel agents joined a familiarization trip to Quiñan."
 emma/1j5v9dd.mp3	loi	He made an apology to the whole team.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1jafmzp.mp3	thu-lai	taught	ASR thứ hai cũng không khớp: WER 1.00: "taut"
 emma/1jeld7c.mp3	thu-lai	immigration	ASR thứ hai cũng không khớp: WER 8.00: "M-I-G-R-A-T-O-N"
@@ -200,6 +236,7 @@ emma/1k3ao8k.mp3	loi	He succeeded in finding a job.	lỗi ValueError: nhiễu n�
 emma/1k75jo3.mp3	loi	The window had been flung wide open.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/1k8bm32.mp3	loi	He took notes in class.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1kawrua.mp3	thu-lai	buy	ASR thứ hai cũng không khớp: WER 1.00: "Bye."
+emma/1kjhic9.mp3	thu-lai	like	ASR thứ hai cũng không khớp: WER 1.00: "Like..."
 emma/1kpxigv.mp3	thu-lai	Turn the handle anticlockwise to open the water valve.	ASR thứ hai cũng không khớp: WER 0.22: "Turn the handle anti-clockwise to open the water valve."
 emma/1ks6z80.mp3	thu-lai	We rearranged the desks to make more space.	ASR thứ hai cũng không khớp: WER 0.12: "We rearrange the desks to make more space."
 emma/1ksd8nv.mp3	loi	could	lỗi ValueError: nhiễu nền SNR 17 dB
@@ -220,14 +257,17 @@ emma/1lz0cd1.mp3	thu-lai	Please open a ticket with the IT helpdesk.	ASR thứ ha
 emma/1m0aeri.mp3	thu-lai	can /kən/	ASR thứ hai cũng không khớp: WER 0.50: "Can, can."
 emma/1m6jn0l.mp3	loi	I completely forgot about the meeting.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1m6vkd.mp3	loi	The CT scan showed a small brain hemorrhage after the accident.	lỗi ValueError: nhiễu nền SNR 19 dB
+emma/1m8d3o3.mp3	thu-lai	spring, sprang, sprung.	ASR thứ hai cũng không khớp: WER 0.33: "Spring, spring, sprung."
 emma/1m9yz90.mp3	thu-lai	overdo, overdid, overdone.	ASR thứ hai cũng không khớp: WER 0.33: "Overdue. Overdid. Overdone."
 emma/1ma7dqz.mp3	loi	A small bird built a nest on our balcony.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1mch9cw.mp3	loi	The demise of the local factory hit the town hard.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/1md93zs.mp3	loi	We would be delighted if you could attend the opening of our new library.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1mf8txe.mp3	thu-lai	We found a quiet spot for our picnic.	ASR thứ hai cũng không khớp: WER 0.12: "We found a quiet spot for our picnics."
 emma/1mkladx.mp3	loi	He whispered a secret to me.	lỗi ValueError: nhiễu nền SNR 25 dB
+emma/1mmtj8i.mp3	loi	jobs	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1mn00zq.mp3	loi	I leave home at seven.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1mordmv.mp3	loi	I assume you have read the email.	lỗi ValueError: nhiễu nền SNR 19 dB
+emma/1mr637z.mp3	loi	Put on your coat;	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1mrb48q.mp3	loi	This is my favourite song.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1mwbkqr.mp3	thu-lai	I am writing to enquire about the evening courses advertised on your website.	ASR thứ hai cũng không khớp: WER 0.15: "I am writing to inquire about the evening courses advertised"
 emma/1mxk9w3.mp3	thu-lai	We have a free slot at 3 p.	ASR thứ hai cũng không khớp: WER 0.12: "We have a free slot at 3 p.m."
@@ -241,6 +281,7 @@ emma/1nhlztw.mp3	loi	Luxury products have a much higher profit margin.	lỗi Val
 emma/1nnioxg.mp3	loi	The board announced a higher dividend after a record year.	lỗi ValueError: nhiễu nền SNR 16 dB
 emma/1nskl7g.mp3	thu-lai	The sauce complements the fish.	ASR thứ hai cũng không khớp: WER 0.20: "The sauce compliments the fish."
 emma/1ntonbi.mp3	loi	A new office tower is under construction near the station.	lỗi ValueError: nhiễu nền SNR 20 dB
+emma/1ntpdzd.mp3	loi	Dolphins communicate with sound.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1nv6w5q.mp3	loi	The cost of raw materials has risen considerably this year.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1nxncsq.mp3	loi	She alluded to her old job.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/1o0trjs.mp3	loi	The rug has been woven by hand.	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -254,7 +295,10 @@ emma/1om4mpu.mp3	loi	accept	lỗi ValueError: độ to không đạt −16 LUFS 
 emma/1opcsju.mp3	thu-lai	We check out at 11 a.	ASR thứ hai cũng không khớp: WER 0.17: "We check out at 11 a.m."
 emma/1or8fij.mp3	thu-lai	Having said that,	ASR thứ hai cũng không khớp: WER 0.33: "Having said that..."
 emma/1ovxvsd.mp3	thu-lai	pot	ASR thứ hai cũng không khớp: WER 1.00: "POTS"
+emma/1p3b5sg.mp3	loi	The label says wash by hand.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1p4yn7b.mp3	thu-lai	She has sneaked a biscuit from the tin.	ASR thứ hai cũng không khớp: WER 0.12: "She has sneaked a biscuit from the tins."
+emma/1p56shl.mp3	loi	There is a clear link between smoking and lung cancer.	lỗi ValueError: nhiễu nền SNR 21 dB
+emma/1p5umcj.mp3	loi	The country issued sovereign bonds to raise money.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/1p7t8e.mp3	loi	The bridge project was completed ahead of schedule.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1pf71f3.mp3	thu-lai	You can purchase tickets online or at the station.	ASR thứ hai cũng không khớp: WER 0.11: "You can purchase tickets online or at the stations."
 emma/1pgaj80.mp3	loi	The truck was carrying a heavy load of wood.	lỗi ValueError: nhiễu nền SNR 17 dB
@@ -269,6 +313,7 @@ emma/1q2t6yv.mp3	loi	I'm terribly sorry for the delay in replying to your email.
 emma/1q5p0qe.mp3	thu-lai	quantity	đánh vần thay vì đọc từ
 emma/1qgg394.mp3	thu-lai	I replied to her email.	ASR thứ hai cũng không khớp: WER 0.20: "I replied to her emails."
 emma/1qkgmjt.mp3	thu-lai	pin	ASR thứ hai cũng không khớp: WER 1.00: "HIN"
+emma/1qkj465.mp3	loi	There is a serious shortage of skilled workers in the construction industry.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1ql7s5l.mp3	loi	Why don't we order lunch in since we're so busy?	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1qn58et.mp3	loi	months	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1qntj07.mp3	loi	They are retired.	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -277,14 +322,19 @@ emma/1qwixt4.mp3	thu-lai	organic	đánh vần thay vì đọc từ
 emma/1qx2ztc.mp3	loi	The Roman Empire lasted for centuries.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1qxd5wh.mp3	thu-lai	mishear, misheard, misheard.	ASR thứ hai cũng không khớp: WER 2.00: "Miss here, miss heard, miss heard."
 emma/1r6fele.mp3	thu-lai	The bank sent its top sales staff on an incentive trip to Phu Quoc.	ASR thứ hai cũng không khớp: WER 0.14: "The bank sent its top sales staff on an incentive trip to Fu"
+emma/1r7ykcd.mp3	loi	juice	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1r8fr0p.mp3	loi	A spider was building a web in the corner.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/1r8rcve.mp3	loi	I had an argument with my boss.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1rb5fvj.mp3	loi	The car rental desk is located in the arrivals hall.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1rhvebn.mp3	loi	He carried his little son on his shoulders.	lỗi ValueError: nhiễu nền SNR 25 dB
+emma/1rligdu.mp3	thu-lai	m.?	ASR thứ hai cũng không khớp: WER 1.00: "m.me"
 emma/1rmviz5.mp3	thu-lai	We stayed with relatives in Can Tho.	ASR thứ hai cũng không khớp: WER 0.29: "We stayed with relatives in Cantho."
 emma/1rmzkup.mp3	loi	Property prices in the city centre are very high.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1rns7g9.mp3	loi	The company family day was held at the city zoo.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1rp2i58.mp3	loi	This song is very popular with young people.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/1rqypop.mp3	loi	take, took, taken.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1rrwsq8.mp3	thu-lai	Our omnichannel strategy lets customers buy online and return in store.	ASR thứ hai cũng không khớp: WER 0.18: "Our omni-channel strategy lets customers buy online and retu"
+emma/1ruy5yy.mp3	thu-lai	The government should allocate more funds to public healthcare.	ASR thứ hai cũng không khớp: WER 0.22: "The government should allocate more funds to public health c"
 emma/1rwzfzu.mp3	thu-lai	The reference list must follow APA seventh edition style.	ASR thứ hai cũng không khớp: WER 0.11: "The reference list must follow APA 7th edition style."
 emma/1rzh20s.mp3	loi	Call me when you get home.	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/1s029cy.mp3	thu-lai	pair	ASR thứ hai cũng không khớp: WER 1.00: "Hair."
@@ -296,14 +346,19 @@ emma/1sipvit.mp3	thu-lai	We reached the top of the mountain at sunrise.	ASR th�
 emma/1spo9ra.mp3	loi	A hot buffet lunch will be served in the main hall.	lỗi ValueError: nhiễu nền SNR 15 dB
 emma/1sv16mb.mp3	loi	Picking and packing accuracy improved after we installed barcode scanners.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1sz8ia7.mp3	loi	You have misunderstood the rules of the game.	lỗi ValueError: nhiễu nền SNR 21 dB
+emma/1t1oezc.mp3	loi	health	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+emma/1t268uw.mp3	loi	What do you usually do at the weekend?	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1t8n1lz.mp3	loi	Close the window.	lỗi ValueError: nhiễu nền SNR 16 dB
 emma/1ta89fc.mp3	loi	Please wait here until your name is called.	lỗi ValueError: nhiễu nền SNR 18 dB
+emma/1th55au.mp3	loi	glass	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1thc7w0.mp3	thu-lai	The port of loading is listed as Cai Mep on the bill of lading.	ASR thứ hai cũng không khớp: WER 0.14: "The port of loading is listed as CHIMEP on the Bill of Ladin"
 emma/1tnjfoq.mp3	loi	The chart shows a steady decline in newspaper sales.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1to3mf8.mp3	loi	The doctor asked about my medical history.	lỗi ValueError: nhiễu nền SNR 17 dB
+emma/1to3w1j.mp3	thu-lai	She walked on to the stage.	ASR thứ hai cũng không khớp: WER 0.33: "She walked onto the stage."
 emma/1tr1xsr.mp3	loi	A breakfast buffet is served from six to ten.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1tra1mn.mp3	loi	Male robins are highly territorial during the breeding season.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/1ttae7g.mp3	loi	Get rid of the rubbish.	lỗi ValueError: nhiễu nền SNR 16 dB
+emma/1ttauly.mp3	thu-lai	Climate adaptation includes building higher dykes along the coast.	ASR thứ hai cũng không khớp: WER 0.11: "Climate adaptation includes building higher dikes along the "
 emma/1tush6m.mp3	loi	Your luggage is heavy.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1tybn00.mp3	thu-lai	She is a financial adviser.	ASR thứ hai cũng không khớp: WER 0.20: "She is a financial advisor."
 emma/1u0egvr.mp3	loi	A small subset of the participants were interviewed again a year later.	lỗi ValueError: nhiễu nền SNR 15 dB
@@ -311,6 +366,7 @@ emma/1u6sbnh.mp3	loi	He stared at the stranger.	lỗi ValueError: nhiễu nền 
 emma/1u93vgz.mp3	thu-lai	two /tuː/	ASR thứ hai cũng không khớp: WER 1.00: "Two, two."
 emma/1u9wy8d.mp3	loi	This laptop has a very powerful processor.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/1udgxvs.mp3	loi	Animal testing remains a controversial issue.	lỗi ValueError: nhiễu nền SNR 16 dB
+emma/1uen2vy.mp3	loi	She wants to continue her education.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1unrgea.mp3	thu-lai	The Maya civilisation built huge cities in the rainforest.	ASR thứ hai cũng không khớp: WER 0.11: "The Maya civilization built huge cities in the rainforest."
 emma/1uprwjw.mp3	thu-lai	We will hold a videoconference with the London office.	ASR thứ hai cũng không khớp: WER 0.22: "We will hold a video conference with the London office."
 emma/1uqovq5.mp3	loi	Open the file.	lỗi ValueError: nhiễu nền SNR 20 dB
@@ -323,15 +379,19 @@ emma/1vae58q.mp3	loi	seed	lỗi ValueError: độ to không đạt −16 LUFS ±
 emma/1vdr7we.mp3	loi	Enzymes in saliva start breaking down starch as soon as we chew.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1ved7r3.mp3	loi	break, broke, broken.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/1vhnw1k.mp3	thu-lai	What I mean is	ASR thứ hai cũng không khớp: WER 0.25: "What I mean is..."
+emma/1vnhauq.mp3	loi	The minibar has snacks and drinks.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1vnyoj0.mp3	loi	Where are the scissors?	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1vq5jfi.mp3	loi	Populist parties have gained support in several countries.	lỗi ValueError: nhiễu nền SNR 25 dB
+emma/1vtueuh.mp3	loi	She took the bus to school.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/1vydy1a.mp3	loi	behind	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/1w2pybq.mp3	loi	raise	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1w635c1.mp3	thu-lai	Twist the lid to open the bottle.	ASR thứ hai cũng không khớp: WER 0.14: "Twist the lid to open the bottles."
 emma/1w69js8.mp3	loi	B2C brands rely heavily on emotional advertising and social media.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/1wdvyrt.mp3	loi	Prices are based on demand.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/1wi4u7g.mp3	loi	woke	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1wpadjv.mp3	thu-lai	pack	ASR thứ hai cũng không khớp: WER 1.00: "Back!"
 emma/1wq8kt1.mp3	thu-lai	Many farms in Ninh Thuan now generate solar power.	ASR thứ hai cũng không khớp: WER 0.22: "Many farms in Nintuan now generate solar power."
+emma/1wqo4sc.mp3	loi	The mechanic ran a diagnostic test on the engine.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1wqqv11.mp3	loi	Nearly half of all energy came from coal in 1990.	lỗi ValueError: nhiễu nền SNR 13 dB
 emma/1wufodo.mp3	thu-lai	Final assembly takes place in the Bac Ninh factory.	ASR thứ hai cũng không khớp: WER 0.22: "Final assembly takes place in the Baknin factory."
 emma/1wwnnw2.mp3	thu-lai	board	ASR thứ hai cũng không khớp: WER 1.00: "boards,"
@@ -345,13 +405,17 @@ emma/1x7ni2x.mp3	thu-lai	conTRAST (v)	ASR thứ hai cũng không khớp: WER 1.0
 emma/1x9xhxj.mp3	thu-lai	to	ASR thứ hai cũng không khớp: WER 1.00: "To..."
 emma/1xickd1.mp3	thu-lai	Hue has many tourists.	ASR thứ hai cũng không khớp: WER 0.25: "Hugh has many tourists."
 emma/1xjbrhy.mp3	thu-lai	for /fə/	ASR thứ hai cũng không khớp: WER 0.50: "for fuh"
+emma/1xk1bb6.mp3	loi	The company made a statement about the delay.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1xkc1bd.mp3	loi	She comes from a working class family.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/1xkw4sz.mp3	thu-lai	My mum makes more money in May.	ASR thứ hai cũng không khớp: WER 0.14: "My mom makes more money in May."
+emma/1xlpvr1.mp3	loi	The gift shop at the museum sells handmade pottery.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/1xrby5w.mp3	thu-lai	The back end processes thousands of orders every minute.	ASR thứ hai cũng không khớp: WER 0.22: "The backend processes thousands of orders every minute."
 emma/1xrmu4w.mp3	loi	I suggest you call him.	lỗi ValueError: nhiễu nền SNR 20 dB
+emma/1xt5ful.mp3	loi	I had a weird dream last night.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1xwbo7u.mp3	loi	She made a complaint to the manager.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/1xwx3aq.mp3	loi	She is a smart student who learns quickly.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/1xz5dvv.mp3	loi	We went to an open-air concert last night.	lỗi ValueError: nhiễu nền SNR 19 dB
+emma/1y6ba0b.mp3	thu-lai	full	ASR thứ hai cũng không khớp: WER 1.00: "fall."
 emma/1y71xl2.mp3	loi	Harry has a house on a high hill.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/1yfv3ev.mp3	loi	The film was shot in a small town in Italy.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/1ygkr4n.mp3	loi	Testing finished ahead of schedule.	lỗi ValueError: nhiễu nền SNR 15 dB
@@ -360,11 +424,13 @@ emma/1yndnbh.mp3	thu-lai	can't /kɑːnt/	ASR thứ hai cũng không khớp: WER 
 emma/1yo1kuj.mp3	loi	Please send your résumé and a cover letter.	lỗi ValueError: nhiễu nền SNR 15 dB
 emma/1yom6o7.mp3	thu-lai	A repairperson will fix the copier this afternoon.	ASR thứ hai cũng không khớp: WER 0.25: "A repair person will fix the copier this afternoon."
 emma/1ytszqt.mp3	loi	Her new novel is highly recommended.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/1yuztyy.mp3	thu-lai	wear, wore, worn.	ASR thứ hai cũng không khớp: WER 0.33: "Wear. War. Worn."
 emma/1yz3fmm.mp3	thu-lai	They climbed Fansipan.	ASR thứ hai cũng không khớp: WER 0.67: "They climbed Fancy Pan."
 emma/1z0hln0.mp3	thu-lai	I visited Hue last week.	ASR thứ hai cũng không khớp: WER 0.20: "I visited Hugh last week."
 emma/24i0i2.mp3	loi	A large population lives here.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/29n1bj.mp3	thu-lai	blow	ASR thứ hai cũng không khớp: WER 1.00: "below."
 emma/2dc2ry.mp3	thu-lai	similar	ASR thứ hai cũng không khớp: WER 3.00: "Psy-me-lar."
+emma/2e7f30.mp3	loi	uphold, upheld, upheld.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/2f0d4x.mp3	loi	The café on the ground floor serves vanilla ice cream.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/2ipir1.mp3	thu-lai	allusion	ASR thứ hai cũng không khớp: WER 1.00: "Illusion."
 emma/2kc62.mp3	thu-lai	sock	ASR thứ hai cũng không khớp: WER 1.00: "Suck."
@@ -374,14 +440,20 @@ emma/2tsbma.mp3	loi	The company is listed on the Ho Chi Minh City Stock Exchange
 emma/2wv6i7.mp3	loi	I wish I could fly.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/33g9nd.mp3	loi	We soon got accustomed to the noise.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/36zeb.mp3	loi	This old car is still very reliable.	lỗi ValueError: nhiễu nền SNR 21 dB
+emma/389itc.mp3	loi	Luxury flats were built on the hill overlooking the harbour.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/3r2a3y.mp3	loi	The country had a trade surplus last year.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/3u38yv.mp3	thu-lai	My parents are hard-working people who rarely take a day off.	ASR thứ hai cũng không khớp: WER 0.17: "My parents are hardworking people who rarely take a day off."
 emma/3vqrmz.mp3	thu-lai	ATM	đánh vần thay vì đọc từ
+emma/464a4x.mp3	loi	My sister is a vegetarian.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/46mamd.mp3	loi	He insisted on paying for dinner.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/49l2l2.mp3	loi	the bus was delayed.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/4a9xmp.mp3	thu-lai	A/B testing showed that the green button attracted more clicks.	ASR thứ hai cũng không khớp: WER 0.18: "AB testing showed that the green button attracted more click"
 emma/4b38b0.mp3	thu-lai	Why does Ama never skip breakfast?	ASR thứ hai cũng không khớp: WER 0.17: "Why does Amma never skip breakfast?"
 emma/4c76jg.mp3	thu-lai	Da Lat is famous for flowers.	ASR thứ hai cũng không khớp: WER 0.33: "Dalat is famous for flowers."
+emma/4d4opa.mp3	thu-lai	economy	ASR thứ hai cũng không khớp: WER 1.00: "Economies"
 emma/4edich.mp3	thu-lai	bought	ASR thứ hai cũng không khớp: WER 1.00: "Bot?"
 emma/4ff7e4.mp3	thu-lai	may	ASR thứ hai cũng không khớp: WER 1.00: "May..."
+emma/4g0tda.mp3	thu-lai	Write back soon!	ASR thứ hai cũng không khớp: WER 0.33: "Right back soon."
 emma/4hidqm.mp3	loi	The cost of labor has risen in recent years.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/4lih4i.mp3	thu-lai	The heatwave pushed temperatures above forty degrees for a week.	ASR thứ hai cũng không khớp: WER 0.20: "The heat wave pushed temperatures above 40 degrees for a wee"
 emma/53wvv8.mp3	loi	He was whistling a happy tune.	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -392,10 +464,14 @@ emma/5mfib6.mp3	thu-lai	bicycle	đánh vần thay vì đọc từ
 emma/5om189.mp3	thu-lai	way	ASR thứ hai cũng không khớp: WER 1.00: "Wait."
 emma/5rehoh.mp3	thu-lai	corporate	ASR thứ hai cũng không khớp: WER 1.00: "Corporates?"
 emma/5td7uz.mp3	thu-lai	mat	ASR thứ hai cũng không khớp: WER 1.00: "Matte"
+emma/5uabt3.mp3	thu-lai	My key card doesn't work.	ASR thứ hai cũng không khớp: WER 0.33: "My keycard doesn't work."
+emma/6351e8.mp3	loi	The village itself is small, but the views are amazing.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/68ntuj.mp3	loi	Imports make up around a quarter of all the food consumed nationally.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/69x5ar.mp3	loi	The nurse took a small blood sample.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/6hyyhg.mp3	loi	I entirely agree with your suggestion.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/6nu6hv.mp3	loi	We met at a small bar near the river.	lỗi ValueError: nhiễu nền SNR 17 dB
+emma/6pkle7.mp3	thu-lai	Government grants support local start-ups developing green technology for farms.	ASR thứ hai cũng không khớp: WER 0.18: "Government grants support local startups developing green te"
+emma/6q0b9v.mp3	loi	They live in a small town.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/6uslq6.mp3	loi	Keep them separate.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/6y5j9e.mp3	loi	We bought our car from a local dealer.	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/71ei03.mp3	loi	The company is looking for new investors.	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -404,11 +480,14 @@ emma/73cr57.mp3	thu-lai	My roommate is very easy-going, so we never argue about 
 emma/74gtwu.mp3	loi	cats	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/769p1j.mp3	loi	The board was impressed by her academic credentials.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/7701h.mp3	loi	Translate this into English.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/774d30.mp3	loi	Early planners underestimated how quickly the city would grow.	lỗi ValueError: nhiễu nền SNR 15 dB
 emma/78hs8.mp3	loi	The company handles the distribution of electronic goods across Asia.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/79xkrn.mp3	loi	Please send a short biography for the speaker program.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/7cjne3.mp3	loi	was	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/7co6qy.mp3	thu-lai	therefore	ASR thứ hai cũng không khớp: WER 1.00: "Therefore..."
+emma/7dpoms.mp3	loi	People want to be free.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/7ezl6o.mp3	loi	We found a bug in the payment page.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/7ibc3n.mp3	thu-lai	Guests can request a late check-out for a small fee.	ASR thứ hai cũng không khớp: WER 0.18: "Guests can request a late checkout for a small fee."
 emma/7j0q9s.mp3	thu-lai	This credit card gives two percent cashback on every grocery purchase.	ASR thứ hai cũng không khớp: WER 0.20: "This credit card gives 2% cash back on every grocery purchas"
 emma/7k5rg2.mp3	loi	This shop sells children's clothing.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/7krjcf.mp3	loi	There was a significant drop in unemployment in 2019.	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -428,6 +507,7 @@ emma/95tlmt.mp3	thu-lai	Order more stationery before the supplies run out.	ASR t
 emma/98xibo.mp3	thu-lai	The shop sells second-hand books.	ASR thứ hai cũng không khớp: WER 0.33: "The shop sells secondhand books."
 emma/99b5v1.mp3	loi	Mix the flour and the eggs in a bowl.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/99yfkz.mp3	loi	My new phone is similar to my old one.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/9hfzih.mp3	loi	I am searching for a new job.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/9isf60.mp3	loi	We found a mouse in the kitchen.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/9j3wqp.mp3	thu-lai	wok	ASR thứ hai cũng không khớp: WER 1.00: "Walk."
 emma/9l8opo.mp3	thu-lai	Payroll is processed on the twenty-fifth of each month.	ASR thứ hai cũng không khớp: WER 0.11: "Payroll is processed on the 25th of each month."
@@ -453,8 +533,10 @@ emma/az71jr.mp3	loi	rise	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/azyw5b.mp3	thu-lai	INcrease (n)	đánh vần thay vì đọc từ
 emma/b08ddm.mp3	loi	She succeeded in passing the exam.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/b3co0.mp3	loi	We reached a consensus on the new policy.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/b43gre.mp3	loi	lose	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/b5ler3.mp3	loi	She is always happy.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/b5us33.mp3	thu-lai	anesthesia	đánh vần thay vì đọc từ
+emma/b6leio.mp3	loi	As soon as possible.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/b71rqr.mp3	loi	I saw a bird.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/b906di.mp3	loi	She cut herself while cooking.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/ba4e1t.mp3	loi	Submit a certified copy of your identity card.	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -626,18 +708,22 @@ emma/bngrzi.mp3	loi	I forgot my sleeping bag.	lỗi ValueError: nhiễu nền SN
 emma/bnh15a.mp3	loi	tent	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/bp40o8.mp3	loi	The ancient Egyptians built a great civilization along the Nile.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/brluer.mp3	thu-lai	overcome	đánh vần thay vì đọc từ
+emma/bsn3hq.mp3	thu-lai	even	ASR thứ hai cũng không khớp: WER 1.00: "Even..."
 emma/bx79xm.mp3	loi	Is this your phone?	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/c5afty.mp3	thu-lai	hear	ASR thứ hai cũng không khớp: WER 1.00: "Here?"
 emma/c8j2x2.mp3	loi	We have sympathy for customers affected by the delay.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/c8xvmx.mp3	loi	Fill in a requisition form if your team needs additional monitors.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/cce5s5.mp3	loi	city	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/cdgi4w.mp3	loi	The walls of the classroom are painted yellow.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/cfkwsc.mp3	loi	We watched the sun sink slowly below the horizon at the end of the day.	lỗi ValueError: nhiễu nền SNR 17 dB
+emma/cholx5.mp3	loi	The children love to slide down the hill in the snow.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/ci28r1.mp3	thu-lai	We resolved the problem by talking to each other.	ASR thứ hai cũng không khớp: WER 0.11: "We resolve the problem by talking to each other."
 emma/ckezdw.mp3	thu-lai	point	ASR thứ hai cũng không khớp: WER 1.00: "points."
 emma/cl297a.mp3	loi	I like fruit, especially mangoes.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/cme0t9.mp3	loi	We had a brief meeting.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/crk1cd.mp3	loi	considerable	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/cteqg0.mp3	thu-lai	sigh	ASR thứ hai cũng không khớp: WER 2.00: "ah ah"
+emma/cyuoyh.mp3	thu-lai	The chairperson opened the meeting at 10 a.	ASR thứ hai cũng không khớp: WER 0.12: "The chairperson opened the meeting at 10 a.m."
 emma/d0kp3v.mp3	loi	Only trained staff are allowed to operate heavy machinery.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/d2z832.mp3	thu-lai	The museum exhibition shows how bullet-proof glass was first developed.	ASR thứ hai cũng không khớp: WER 0.18: "The museum exhibition shows how bulletproof glass was first "
 emma/dbxes1.mp3	thu-lai	Many doctors advocate a tax on sugary drinks.	ASR thứ hai cũng không khớp: WER 0.25: "Many doctors advocate attacks on sugary drinks."
@@ -656,32 +742,43 @@ emma/ew6lh9.mp3	loi	He is clever at fixing things.	lỗi ValueError: độ to kh
 emma/f18fok.mp3	loi	What was the cause of the fire?	lỗi ValueError: nhiễu nền SNR 16 dB
 emma/f2wfrw.mp3	loi	Install the security patch as soon as possible.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/f9h9f1.mp3	loi	I saved money to buy a bike.	lỗi ValueError: nhiễu nền SNR 21 dB
+emma/fcuj0q.mp3	loi	The two companies agreed to settle the matter by arbitration.	lỗi ValueError: nhiễu nền SNR 20 dB
+emma/ffp0rc.mp3	loi	just	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/fgkxj1.mp3	loi	I have lived in Hanoi since I was born.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/flqrvl.mp3	loi	I had misheard the name on the phone.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/frh38t.mp3	loi	The uniform is blue.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/ft6him.mp3	loi	She is wearing glasses.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/fx7tat.mp3	loi	bookings can be made online.	lỗi ValueError: nhiễu nền SNR 16 dB
+emma/g4dxjj.mp3	thu-lai	the 6:	ASR thứ hai cũng không khớp: WER 0.50: "The sixth."
+emma/g57tw6.mp3	thu-lai	Funding is the biggest hurdle for small start-ups.	ASR thứ hai cũng không khớp: WER 0.22: "Funding is the biggest hurdle for small startups."
 emma/g6oc7i.mp3	loi	Absolutely.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/g6zm7i.mp3	loi	pear	lỗi ValueError: nhiễu nền SNR 13 dB
 emma/g8v81z.mp3	loi	I accepted the invitation to dinner.	lỗi ValueError: nhiễu nền SNR 20 dB
+emma/gddg11.mp3	loi	An umbrella is useful.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/gg1x3.mp3	thu-lai	know, knew, known.	ASR thứ hai cũng không khớp: WER 0.67: "No, New, Known"
 emma/gimb7f.mp3	thu-lai	Please turn off your cellphone during the presentation.	ASR thứ hai cũng không khớp: WER 0.25: "Please turn off your cell phone during the presentation."
+emma/gjd07o.mp3	thu-lai	Enclosed please find a copy of the signed agreement.	ASR thứ hai cũng không khớp: WER 0.22: "In closed, please find a copy of the signed agreement."
 emma/gowghc.mp3	loi	get, got, got.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/gqshwf.mp3	thu-lai	Adventure tourism in Phong Nha attracts cavers from around the world.	ASR thứ hai cũng không khớp: WER 0.18: "Adventure tourism in Fengya attracts cavers from around the "
 emma/gvn3ve.mp3	loi	We saw a model of the city.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/gy7ppy.mp3	loi	The shareholders approved the new plan.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/hceyn2.mp3	loi	Of course I will come.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/hkex6g.mp3	loi	She prefers walking to driving.	lỗi ValueError: nhiễu nền SNR 13 dB
+emma/hvrbtp.mp3	thu-lai	The hotel's head chef has published a bestselling cookbook.	ASR thứ hai cũng không khớp: WER 0.20: "The hotel's head chef has published a best-selling cookbook."
 emma/hxne95.mp3	loi	Scans showed a small tumor in the liver.	lỗi ValueError: nhiễu nền SNR 16 dB
 emma/i40uh9.mp3	thu-lai	The smell of mouth-watering grilled pork filled the street.	ASR thứ hai cũng không khớp: WER 0.20: "The smell of mouthwatering grilled pork filled the street."
 emma/i5mp81.mp3	loi	I am going home now.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/i6xjqj.mp3	loi	Call me tomorrow.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/i7xjvd.mp3	loi	The minimum wage will increase next year.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/i9k7gf.mp3	loi	She is a dedicated nurse.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/ihf5ez.mp3	loi	Her heart beat fast.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/itgrc0.mp3	loi	Hibernating animals slow their metabolism to save energy.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/itpup8.mp3	loi	I'm trying to cut down my screen time to sleep better.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/ivbi83.mp3	loi	creep, crept, crept.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+emma/iwx5a7.mp3	loi	The children sang a happy song.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/iy4dkh.mp3	loi	put, put, put.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/j2ujib.mp3	thu-lai	The social structure of the village changed after industrialisation.	ASR thứ hai cũng không khớp: WER 0.11: "The social structure of the village changed after industrial"
+emma/j2xd29.mp3	thu-lai	The dates coincide with the fair.	ASR thứ hai cũng không khớp: WER 0.17: "The dates coincide with the fare."
 emma/j5ljpf.mp3	thu-lai	outrun, outran, outrun.	ASR thứ hai cũng không khớp: WER 0.33: "Outrun, outran, outrunned."
 emma/j5o6lk.mp3	loi	Moving to a smaller office will reduce our overheads considerably.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/ja2tj.mp3	thu-lai	inCREASE (v)	ASR thứ hai cũng không khớp: WER 1.00: "increase verb"
@@ -694,14 +791,23 @@ emma/jq5wab.mp3	thu-lai	Sea freight is cheaper but much slower than air.	ASR th�
 emma/js3qql.mp3	loi	Her ankle began to swell after the fall.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/jucx3r.mp3	loi	He felt hurt by the rejection of his application.	lỗi ValueError: nhiễu nền SNR 16 dB
 emma/jv98sq.mp3	loi	Mozart composed his first music at the age of five.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+emma/jy4vq8.mp3	thu-lai	30 a.	ASR thứ hai cũng không khớp: WER 1.00: "38."
 emma/jz3gee.mp3	thu-lai	The nurse checked my blood pressure.	ASR thứ hai cũng không khớp: WER 0.17: "The nurse checked my blood pressures."
+emma/jz9vgr.mp3	loi	Every parent wants the best for their children.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/jzaj6c.mp3	thu-lai	Critics described the film as derivative and predictable.	ASR thứ hai cũng không khớp: WER 0.12: "Critics describe the film as derivative and predictable."
 emma/k0y3m5.mp3	loi	Please hold the door open for me.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/k83613.mp3	thu-lai	One mile equals 1.	ASR thứ hai cũng không khớp: WER 0.50: "One mile equals one point..."
 emma/ka40mc.mp3	thu-lai	The scheme incentivises households to install solar panels.	ASR thứ hai cũng không khớp: WER 0.12: "The scheme incentivizes households to install solar panels."
+emma/kaqr4f.mp3	loi	The museum displays ceramic bowls from the Song dynasty.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/kbi47n.mp3	loi	Two businessmen are shaking hands in front of the building.	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/kdfd19.mp3	loi	Modern aircraft use a lot of composite material.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/kf8y56.mp3	thu-lai	Our company offers flextime to all employees with young children.	ASR thứ hai cũng không khớp: WER 0.20: "Our company offers flex time to all employees with young chi"
+emma/kg0x3m.mp3	thu-lai	The engineers checked the building for structural damage.	ASR thứ hai cũng không khớp: WER 0.12: "The engineers check the building for structural damage."
+emma/kh63iu.mp3	thu-lai	Air fares went up.	ASR thứ hai cũng không khớp: WER 0.50: "Airfares went up."
+emma/kicq8m.mp3	loi	Thyroid problems can slow down metabolism and cause weight gain.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/kin0ac.mp3	loi	She comes from a very musical family.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/kiwij8.mp3	loi	Our Seoul office will host the regional sales meeting this year.	lỗi ValueError: nhiễu nền SNR 25 dB
+emma/kmcqnn.mp3	loi	The dress has a pattern of small flowers.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/koceot.mp3	loi	They sell goods online.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/kp2ce4.mp3	loi	The captain announced that we would land soon.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/kqnk0k.mp3	loi	Raising taxes may be unpopular in the short term.	lỗi ValueError: nhiễu nền SNR 16 dB
@@ -709,20 +815,26 @@ emma/ksvbl0.mp3	thu-lai	Photosynthesis releases oxygen as a by-product, which an
 emma/kuzgco.mp3	loi	Opening hours are reduced during the Christmas period.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/kzz5fp.mp3	loi	see	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/l2ff4c.mp3	thu-lai	Hourly staff must submit their time sheets every Friday before noon.	ASR thứ hai cũng không khớp: WER 0.18: "Hourly staff must submit their timesheets every Friday befor"
+emma/l3xm43.mp3	loi	The building was sold to the highest bidder at the auction.	lỗi ValueError: nhiễu nền SNR 13 dB
 emma/l7rih0.mp3	thu-lai	Staff undergo training.	ASR thứ hai cũng không khớp: WER 0.33: "Staff undergo trainings."
 emma/l8aemw.mp3	thu-lai	be, was, been.	ASR thứ hai cũng không khớp: WER 0.67: "B was bin."
 emma/ldklvn.mp3	loi	I love walking by the sea in the evening.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/lgld3c.mp3	loi	An electron has a negative charge and moves around the centre of an atom.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/lhdql.mp3	loi	Bus riders will pay a higher fare next year.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/lix925.mp3	loi	Children who lose their homes may suffer long-term trauma.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/ll7lii.mp3	thu-lai	He dropped out of university to focus on his start-up.	ASR thứ hai cũng không khớp: WER 0.18: "He dropped out of university to focus on his startup."
 emma/lmycx4.mp3	loi	I worry about her.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/lovzs9.mp3	loi	west	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/lpm04n.mp3	loi	The city is a center of commerce and trade.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/ltfsbc.mp3	thu-lai	preSENT (v)	ASR thứ hai cũng không khớp: WER 6.00: "Pre-s-e-n-t verb."
 emma/lti68k.mp3	loi	They welcomed us warmly.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/luab9c.mp3	thu-lai	We spent our summer holiday in Da Lat.	ASR thứ hai cũng không khớp: WER 0.25: "We spent our summer holiday in Dalat."
+emma/lxruqo.mp3	loi	She sublet her flat last summer.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/m6mb85.mp3	loi	I never eat meat.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/me76fv.mp3	thu-lai	Hello, my name is Minh.	ASR thứ hai cũng không khớp: WER 0.20: "Hello, my name is Ming."
 emma/mgl4mj.mp3	loi	Doctors must meet high professional standards.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/mit75s.mp3	loi	The band's new album is very popular.	lỗi ValueError: nhiễu nền SNR 12 dB
+emma/n9i8e0.mp3	thu-lai	The main goal of the scheme is to reduce child poverty.	ASR thứ hai cũng không khớp: WER 0.18: "The main goal of this game is to reduce child poverty."
 emma/nbl5c2.mp3	loi	We decided to stay at home because of the rain.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/nmfm6o.mp3	thu-lai	The meeting will start promptly at 9 a.	ASR thứ hai cũng không khớp: WER 0.12: "The meeting will start promptly at 9 a.m."
 emma/nmlqf3.mp3	thu-lai	The end product is a fine white powder used in paper making.	ASR thứ hai cũng không khớp: WER 0.17: "The end product is a fine white powder used in papermaking."
@@ -733,11 +845,14 @@ emma/o94fgk.mp3	thu-lai	Turndown service includes fresh towels and a chocolate o
 emma/o9lw70.mp3	loi	collapse	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/obm93n.mp3	thu-lai	He is married to Ann.	ASR thứ hai cũng không khớp: WER 0.20: "He is married to Anne."
 emma/ocsfer.mp3	loi	My skin is very sensitive to the sun.	lỗi ValueError: nhiễu nền SNR 15 dB
+emma/oid2qn.mp3	thu-lai	Coffee and pastries will be served at 9 a.	ASR thứ hai cũng không khớp: WER 0.11: "Coffee and pastries will be served at 9 a.m."
 emma/om0jz2.mp3	loi	She is a very efficient worker.	lỗi ValueError: nhiễu nền SNR 13 dB
 emma/omdeuz.mp3	loi	oak	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/oqwr48.mp3	thu-lai	I bought a new camera for my trip.	ASR thứ hai cũng không khớp: WER 0.12: "I bought a new camera for my trips."
+emma/otzjtn.mp3	loi	Buy a travel guide.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/oy6780.mp3	thu-lai	The cat jumped on to the table.	ASR thứ hai cũng không khớp: WER 0.29: "The cat jumped onto the table."
 emma/oyuht4.mp3	loi	The cost of living in big cities is rising.	lỗi ValueError: nhiễu nền SNR 19 dB
+emma/p4civc.mp3	loi	Don't criticise without helping.	lỗi ValueError: nhiễu nền SNR 19 dB
 emma/p5plkr.mp3	loi	Don't be scared.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/p5t6ua.mp3	loi	set	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/pc3bzg.mp3	loi	This is a crucial decision.	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -746,6 +861,8 @@ emma/psvcdh.mp3	loi	I am in a hurry to catch the train.	lỗi ValueError: nhiễ
 emma/pv8uqg.mp3	loi	Tourism is very important for the local economy.	lỗi ValueError: nhiễu nền SNR 16 dB
 emma/q67cjg.mp3	loi	Your travel agent will email you a copy of the itinerary.	lỗi ValueError: nhiễu nền SNR 15 dB
 emma/q746bw.mp3	loi	Meet me at the main entrance of the museum.	lỗi ValueError: nhiễu nền SNR 19 dB
+emma/q854a5.mp3	loi	The alarm deters thieves from entering.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/q8nd0o.mp3	thu-lai	lane	ASR thứ hai cũng không khớp: WER 1.00: "Lame"
 emma/q8oj5w.mp3	thu-lai	She is a famous film maker.	ASR thứ hai cũng không khớp: WER 0.33: "She is a famous filmmaker."
 emma/qb2jsz.mp3	thu-lai	pick	ASR thứ hai cũng không khớp: WER 1.00: "Hick."
 emma/qdg81w.mp3	loi	Pollution from motorbikes is a major problem in Hanoi.	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -754,12 +871,15 @@ emma/qhb3oj.mp3	loi	The tower has become a symbol of the city.	lỗi ValueError:
 emma/qkde0m.mp3	loi	She is a member of the teachers' association.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/qnmaw6.mp3	loi	mash	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/qnwbwf.mp3	loi	Our tour guide was very knowledgeable about local history.	lỗi ValueError: nhiễu nền SNR 17 dB
+emma/qnyhxy.mp3	thu-lai	The earthquake measured 6.	ASR thứ hai cũng không khớp: WER 0.25: "The earthquake measured 6.7."
 emma/qo67fv.mp3	loi	Excessive pesticide use has harmed bees in the area.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/qzrtn1.mp3	loi	The hospital was hit by ransomware last month.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/r2u6an.mp3	loi	A small car is more economical.	lỗi ValueError: nhiễu nền SNR 19 dB
+emma/rc3sox.mp3	loi	lake	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/rcww4u.mp3	loi	He plays the piano very well.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/rdnp1.mp3	loi	A massage helps my back pain.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/rdnyk6.mp3	thu-lai	because	ASR thứ hai cũng không khớp: WER 1.00: "Because..."
+emma/rjx6qz.mp3	loi	I assume that he will come tomorrow.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/rm0850.mp3	loi	I need to cut my hair.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/rmwzhh.mp3	thu-lai	though	ASR thứ hai cũng không khớp: WER 1.00: "Though..."
 emma/rnmrbe.mp3	loi	She is anxious about the interview.	lỗi ValueError: nhiễu nền SNR 16 dB
@@ -767,25 +887,41 @@ emma/rnxi8c.mp3	loi	Failure to pay leads to a fine.	lỗi ValueError: nhiễu n�
 emma/rqm1vr.mp3	thu-lai	We stayed at a beach resort in Mui Ne.	ASR thứ hai cũng không khớp: WER 0.22: "We stayed at a beach resort in Muy Nez."
 emma/rumit2.mp3	loi	consequently	lỗi ValueError: nhiễu nền SNR 16 dB
 emma/rz0942.mp3	thu-lai	plays	ASR thứ hai cũng không khớp: WER 1.00: "Please."
+emma/rz3qre.mp3	thu-lai	Cyber crime targeting online banking customers is increasing rapidly.	ASR thứ hai cũng không khớp: WER 0.22: "Cybercrime targeting online banking customers is increasing "
 emma/s4o9vt.mp3	thu-lai	carry	ASR thứ hai cũng không khớp: WER 1.00: "Carrie?"
+emma/s7lvbp.mp3	thu-lai	Lam Dong province is famous for its flowers and coffee.	ASR thứ hai cũng không khớp: WER 0.20: "Lamdong Province is famous for its flowers and coffee."
+emma/s9au2b.mp3	thu-lai	The estimated time of arrival at Hai Phong is next Tuesday.	ASR thứ hai cũng không khớp: WER 0.18: "The estimated time of arrival at Haiphong is next Tuesday."
 emma/sc6hzj.mp3	loi	The job description is online.	lỗi ValueError: nhiễu nền SNR 15 dB
 emma/see2z7.mp3	loi	The project took a considerable amount of time.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/seg9ny.mp3	thu-lai	The blue model is on backorder until the next shipment arrives.	ASR thứ hai cũng không khớp: WER 0.18: "The blue model is on back order until the next shipment arri"
 emma/seikx4.mp3	loi	Exactly.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/sf6ksa.mp3	loi	She is an intelligent and hardworking employee who learns new systems quickly.	lỗi ValueError: nhiễu nền SNR 18 dB
+emma/smdl2d.mp3	loi	She began learning in May.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/spp8ss.mp3	thu-lai	9 percent uptime in its service agreement.	ASR thứ hai cũng không khớp: WER 0.17: "a 9% uptime in its service agreement."
+emma/sq7bkc.mp3	thu-lai	Applicants must show English proficiency equivalent to IELTS 6.	ASR thứ hai cũng không khớp: WER 0.11: "Applicants must show English proficiency equivalent to ILTS-"
 emma/sr9799.mp3	thu-lai	say	ASR thứ hai cũng không khớp: WER 1.00: "Say..."
+emma/srhmrh.mp3	loi	The chemicals are stored safely in steel drums in the warehouse.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/srnxj0.mp3	loi	The seeds have been sown.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/suu3ge.mp3	thu-lai	Advance booking is highly recommended during peak season.	ASR thứ hai cũng không khớp: WER 0.12: "Advanced booking is highly recommended during peak season."
+emma/syw3t7.mp3	thu-lai	fan	ASR thứ hai cũng không khớp: WER 1.00: "Fans."
 emma/szd3k0.mp3	loi	The town has been hit by heavy rain.	lỗi ValueError: nhiễu nền SNR 23 dB
+emma/t0po7l.mp3	loi	The baby had a high fever.	lỗi ValueError: nhiễu nền SNR 14 dB
+emma/t31oz9.mp3	thu-lai	know	ASR thứ hai cũng không khớp: WER 1.00: "I know."
 emma/t3g8gc.mp3	loi	tie	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/t3x3tt.mp3	loi	Keep your receipt in case you need to return the item.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/t4coel.mp3	loi	Visual aids help students remember information.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/t63pjn.mp3	loi	Commodity prices such as oil and rice have risen.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/t7qv74.mp3	thu-lai	tur noff	ASR thứ hai cũng không khớp: WER 0.50: "Tur-noth."
 emma/t8pqb1.mp3	loi	close	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/tayekg.mp3	thu-lai	We took a taxi to the hotel.	ASR thứ hai cũng không khớp: WER 0.14: "We took a taxi to the hotels."
+emma/tblcol.mp3	loi	She left in a hurry.	lỗi ValueError: nhiễu nền SNR 19 dB
+emma/tbwtj8.mp3	thu-lai	sow, sowed, sown.	ASR thứ hai cũng không khớp: WER 1.00: "Sew, Sewed, Sewn."
+emma/thu5u9.mp3	loi	The tape has been slit open.	lỗi ValueError: nhiễu nền SNR 20 dB
+emma/thwyoo.mp3	loi	Leave large bags in the cloakroom before entering the gallery.	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/tmyufn.mp3	thu-lai	Front desk upselling of sea-view rooms increased revenue noticeably.	ASR thứ hai cũng không khớp: WER 0.20: "Front desk upselling of Seaview rooms increased revenue noti"
 emma/tpo521.mp3	loi	He resides in Hanoi.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/tqrkkv.mp3	thu-lai	Each participant receives a pen and a note pad.	ASR thứ hai cũng không khớp: WER 0.22: "Each participant receives a pen and a notepad."
+emma/twrur9.mp3	loi	The city banned cars from the old town.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/txi5yo.mp3	loi	The package was misidentified and sent to the wrong address.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/tzwzy4.mp3	loi	Please wait outside until the doctor calls you.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/u06rpv.mp3	loi	Thank you for your time;	lỗi ValueError: nhiễu nền SNR 19 dB
@@ -796,9 +932,13 @@ emma/uexxsa.mp3	thu-lai	The portions at this restaurant are very large.	ASR th�
 emma/umvffe.mp3	loi	She made a quick recovery after the operation.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/un6gxl.mp3	thu-lai	where	ASR thứ hai cũng không khớp: WER 1.00: "Where..."
 emma/upycup.mp3	loi	Maths and English are core subjects at school.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/usma3c.mp3	thu-lai	throw, threw, thrown.	ASR thứ hai cũng không khớp: WER 0.67: "Throw through throne."
 emma/uxhzz1.mp3	thu-lai	Actually,	ASR thứ hai cũng không khớp: WER 1.00: "Actually..."
+emma/uzqggi.mp3	loi	Did you notice anything strange about him?	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/v1wufj.mp3	thu-lai	The company by-laws require an annual meeting of all shareholders.	ASR thứ hai cũng không khớp: WER 0.18: "The company bylaws require an annual meeting of all sharehol"
+emma/v2vkj4.mp3	loi	sit, sat, sat.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/v47b2u.mp3	loi	The exam was very difficult this year.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/v61gy8.mp3	thu-lai	Enrolment in engineering programmes rose sharply this year.	ASR thứ hai cũng không khớp: WER 0.12: "Enrollment in engineering programs rose sharply this year."
 emma/v7zdas.mp3	thu-lai	sun	ASR thứ hai cũng không khớp: WER 1.00: "Son?"
 emma/vaca1h.mp3	thu-lai	In my opinion,	ASR thứ hai cũng không khớp: WER 0.33: "In my opinion..."
 emma/vd7w7m.mp3	loi	He slung his bag over his shoulder.	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -813,12 +953,17 @@ emma/w7pd3s.mp3	loi	Nothing beats a home-cooked meal made by my mum.	lỗi Value
 emma/w8jaqx.mp3	loi	Unfortunately, the concert was cancelled.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/w9eyiy.mp3	loi	The city is growing rapidly.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/wadk3j.mp3	thu-lai	We need two forty-foot containers for the furniture order.	ASR thứ hai cũng không khớp: WER 0.22: "We need two 40-foot containers for the furniture order."
+emma/waz3zg.mp3	thu-lai	generation	ASR thứ hai cũng không khớp: WER 1.00: "Generations."
 emma/wef0gz.mp3	thu-lai	off /ɒf/	ASR thứ hai cũng không khớp: WER 0.50: "OFF, OFF"
+emma/wigy9t.mp3	loi	The service is available to members.	lỗi ValueError: nhiễu nền SNR 22 dB
+emma/wiw2dz.mp3	thu-lai	wring, wrung, wrung.	ASR thứ hai cũng không khớp: WER 1.00: "Ring, rung, rung."
 emma/wjuymg.mp3	loi	My uncle plays golf every weekend.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/wv8f45.mp3	loi	The book is dedicated to my mother.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/wve2uf.mp3	loi	He was accused of lying.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/wxkjra.mp3	thu-lai	Our fiscal year ends on the thirty-first of March.	ASR thứ hai cũng không khớp: WER 0.11: "Our fiscal year ends on the 31st of March."
+emma/wzwpsd.mp3	thu-lai	The milk is heated to 72°C, after which it is cooled rapidly.	ASR thứ hai cũng không khớp: WER 0.15: "The milk is heated to 72 degrees Celsius, after which it is "
 emma/x71i4y.mp3	loi	Rice is the staple food for more than half of the world's population.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/x7jy75.mp3	loi	Bless you!	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/x8hsfd.mp3	loi	We swam in the lake yesterday.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/xffgv0.mp3	loi	Hazardous materials must be stored in a separate room.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/xiedvp.mp3	loi	The old office furniture was sold at auction.	lỗi ValueError: nhiễu nền SNR 17 dB
@@ -827,6 +972,7 @@ emma/xp8345.mp3	loi	We usually eat at home.	lỗi ValueError: nhiễu nền SNR 
 emma/xuk2ee.mp3	loi	My sister lives abroad.	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/xv1e9j.mp3	thu-lai	The manufacturer ships directly from its factory in Bac Ninh.	ASR thứ hai cũng không khớp: WER 0.20: "The manufacturer ships directly from its factory in Baknin."
 emma/xye7us.mp3	thu-lai	thick	ASR thứ hai cũng không khớp: WER 1.00: "FECK!"
+emma/y0na2.mp3	thu-lai	Checkout time at the hotel is 11 a.	ASR thứ hai cũng không khớp: WER 0.12: "Checkout time at the hotel is 11 a.m."
 emma/y0qooa.mp3	loi	I have to head off now.	lỗi ValueError: nhiễu nền SNR 17 dB
 emma/y12t87.mp3	thu-lai	Object-oriented programming makes large codebases easier to maintain.	ASR thứ hai cũng không khớp: WER 0.22: "Object-oriented programming makes large code bases easier to"
 emma/y30bn.mp3	loi	The taxi fare was very high.	lỗi ValueError: nhiễu nền SNR 21 dB
@@ -834,23 +980,31 @@ emma/ya4570.mp3	thu-lai	The education minister visited our school.	ASR thứ hai
 emma/yes1kf.mp3	loi	We enjoyed the mountain scenery.	lỗi ValueError: nhiễu nền SNR 18 dB
 emma/yf3sum.mp3	thu-lai	I had lunch with a coworker from accounting.	ASR thứ hai cũng không khớp: WER 0.25: "I had lunch with a co-worker from accounting."
 emma/yfg34o.mp3	loi	She resembles her mom.	lỗi ValueError: nhiễu nền SNR 20 dB
+emma/yho7hd.mp3	thu-lai	for	ASR thứ hai cũng không khớp: WER 1.00: "for..."
 emma/yi2v3w.mp3	loi	prefer	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/yuxvpt.mp3	loi	zest	lỗi ValueError: nhiễu nền SNR 17 dB
+emma/ywk4av.mp3	thu-lai	Critics questioned the methodology used in the survey.	ASR thứ hai cũng không khớp: WER 0.12: "Critics question the methodology used in the survey."
 emma/yyukx0.mp3	loi	She was homesick at college.	lỗi ValueError: nhiễu nền SNR 14 dB
 emma/z0lbqk.mp3	thu-lai	There will be an unannounced fire drill some time this month.	ASR thứ hai cũng không khớp: WER 0.18: "There will be an unannounced fire drill sometime this month."
+emma/z1tpv9.mp3	loi	fix	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/z89ne6.mp3	thu-lai	You must wear a seat belt.	ASR thứ hai cũng không khớp: WER 0.33: "You must wear a seatbelt."
+emma/zbkuvd.mp3	loi	Good intonation makes your sales presentation sound much more engaging.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/zk0oyj.mp3	loi	bet, bet, bet.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 emma/zlpriw.mp3	loi	The train departs from London at nine.	lỗi ValueError: nhiễu nền SNR 20 dB
 emma/zppkp2.mp3	loi	The grass has been mown this morning.	lỗi ValueError: nhiễu nền SNR 23 dB
 emma/zpx6ia.mp3	loi	What nationality is he?	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/zudzmy.mp3	loi	The hotel was renovated last year and now has a modern lobby.	lỗi ValueError: nhiễu nền SNR 24 dB
+emma/zzt3o6.mp3	loi	The contract was sent by courier this morning.	lỗi ValueError: nhiễu nền SNR 20 dB
 james/1002dj4.mp3	loi	I admire my grandmother very much.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/10pkbc1.mp3	loi	Smoking is the main cause of lung disease.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/10s1bw1.mp3	loi	I left my umbrella at home.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/11uy8n5.mp3	loi	She devotes her weekends to helping others.	lỗi ValueError: nhiễu nền SNR 22 dB
 james/12w3jv8.mp3	thu-lai	astronomy	ASR thứ hai cũng không khớp: WER 3.00: "As-tro-nomai."
+james/1347yoy.mp3	loi	Sorry for the late reply.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 james/135ghuk.mp3	loi	There was a decrease in the number of visitors.	lỗi ValueError: nhiễu nền SNR 21 dB
 james/13e6y7e.mp3	loi	She deserves to get a raise.	lỗi ValueError: nhiễu nền SNR 22 dB
+james/13kfar0.mp3	loi	She is skilled in design.	lỗi ValueError: nhiễu nền SNR 24 dB
+james/147515e.mp3	loi	The rules are very complicated.	lỗi ValueError: nhiễu nền SNR 24 dB
 james/159y1j2.mp3	loi	There is a good programme about animals on TV.	lỗi ValueError: nhiễu nền SNR 24 dB
 james/15h3m89.mp3	loi	She is jealous of my new car.	lỗi ValueError: nhiễu nền SNR 20 dB
 james/15ppxrs.mp3	loi	Many problems exist in the system.	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -866,7 +1020,10 @@ james/19bzmyi.mp3	thu-lai	We finally arrived at our destination.	ASR thứ hai c
 james/19rpg51.mp3	loi	I hope you pass the test.	lỗi ValueError: nhiễu nền SNR 16 dB
 james/1ac7wc5.mp3	loi	We live in a flat on the third floor.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 james/1bglg98.mp3	loi	I decided to go home.	lỗi ValueError: nhiễu nền SNR 23 dB
+james/1c52jcl.mp3	loi	I made a complaint about the noise.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+james/1dhgfbm.mp3	loi	I feel very relaxed after the holiday.	lỗi ValueError: nhiễu nền SNR 20 dB
 james/1dic70t.mp3	loi	They will have a wedding in June.	lỗi ValueError: nhiễu nền SNR 24 dB
+james/1ecz59o.mp3	loi	Have a nice day!	lỗi ValueError: nhiễu nền SNR 25 dB
 james/1efgnjr.mp3	loi	He speaks English very well.	lỗi ValueError: nhiễu nền SNR 20 dB
 james/1ekcqv.mp3	thu-lai	gardener	ASR thứ hai cũng không khớp: WER 2.00: "gar denner"
 james/1h0kpez.mp3	loi	People often confuse me with my twin.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -878,10 +1035,15 @@ james/1jg101t.mp3	loi	He whispered a secret to me.	lỗi ValueError: nhiễu n�
 james/1kip002.mp3	loi	We flew to Rome last summer.	lỗi ValueError: nhiễu nền SNR 24 dB
 james/1ll2b79.mp3	loi	She is a well educated woman.	lỗi ValueError: nhiễu nền SNR 24 dB
 james/1llh7zc.mp3	loi	I would like to extend my visa.	lỗi ValueError: nhiễu nền SNR 23 dB
+james/1lqeypm.mp3	loi	The children behaved very well.	lỗi ValueError: nhiễu nền SNR 22 dB
 james/1mnkn28.mp3	loi	Many houses were destroyed by the floods.	lỗi ValueError: nhiễu nền SNR 22 dB
+james/1nij2jn.mp3	thu-lai	My key card doesn't work.	ASR thứ hai cũng không khớp: WER 0.33: "My keycard doesn't work."
+james/1o37x81.mp3	loi	The dog wagged its tail.	lỗi ValueError: nhiễu nền SNR 25 dB
 james/1qe57m6.mp3	loi	You can count on me for help.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 james/1qlnnci.mp3	loi	The population of Hanoi is eight million.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 james/1r0s6gf.mp3	loi	He is tolerant of other opinions.	lỗi ValueError: nhiễu nền SNR 22 dB
+james/1sfdtsn.mp3	loi	The surgeon performed the operation.	lỗi ValueError: nhiễu nền SNR 25 dB
+james/1sfldyp.mp3	loi	He advised me to do more exercise.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/1sjgj2s.mp3	loi	We need to reduce our expenses this year.	lỗi ValueError: nhiễu nền SNR 25 dB
 james/1sog8nh.mp3	loi	He offered to help me with the bags.	lỗi ValueError: nhiễu nền SNR 16 dB
 james/1ste55h.mp3	loi	They cancelled the match because of rain.	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -894,8 +1056,10 @@ james/1uuop69.mp3	loi	He insisted on paying for dinner.	lỗi ValueError: nhiễ
 james/1vb926m.mp3	thu-lai	overcrowded	đánh vần thay vì đọc từ
 james/1vpi8qv.mp3	loi	Teaching is a very rewarding job.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/1w6zld7.mp3	thu-lai	detention	ASR thứ hai cũng không khớp: WER 3.00: "d10 10"
+james/1wognyg.mp3	loi	He is suffering from a rare disease.	lỗi ValueError: nhiễu nền SNR 21 dB
 james/1wshql2.mp3	loi	He was rude to me.	lỗi ValueError: nhiễu nền SNR 24 dB
 james/1wzo6wy.mp3	loi	Can you find our hotel on the map?	lỗi ValueError: nhiễu nền SNR 24 dB
+james/1xo6z3d.mp3	loi	He agreed to help us move house.	lỗi ValueError: nhiễu nền SNR 25 dB
 james/1y9awc9.mp3	thu-lai	justification	ASR thứ hai cũng không khớp: WER 2.00: "Justify CATION."
 james/25ys92.mp3	loi	timetable	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 james/261wq9.mp3	loi	He recovered from the flu quickly.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -917,7 +1081,10 @@ james/89gsiv.mp3	loi	We spent the weekend in the mountains.	lỗi ValueError: nh
 james/8r0h3c.mp3	loi	Do not expose your skin to the sun for long.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/a446q5.mp3	loi	I read it in a magazine.	lỗi ValueError: nhiễu nền SNR 24 dB
 james/a4b245.mp3	thu-lai	re-con-ci-li-A-tion	ASR thứ hai cũng không khớp: WER 1.00: "reconciliation."
+james/ahx2f.mp3	loi	Cold can inhibit the growth of plants.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+james/alx1co.mp3	loi	She commented on my photo.	lỗi ValueError: nhiễu nền SNR 25 dB
 james/ccfdw3.mp3	loi	We complained about the noise.	lỗi ValueError: nhiễu nền SNR 22 dB
+james/e0smd0.mp3	loi	The map is very confusing.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/eitcf8.mp3	thu-lai	The cat jumped on to the table.	ASR thứ hai cũng không khớp: WER 0.29: "The cat jumped onto the table."
 james/f74eed.mp3	loi	He made an apology to the whole team.	lỗi ValueError: nhiễu nền SNR 25 dB
 james/fheck2.mp3	loi	Come home early tonight.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -938,6 +1105,7 @@ james/ovjxmo.mp3	thu-lai	I visited Hue last week.	ASR thứ hai cũng không kh�
 james/pbucf.mp3	loi	There are five people in my family.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 james/pv11a2.mp3	loi	Please sign here.	lỗi ValueError: nhiễu nền SNR 22 dB
 james/pw8mh0.mp3	thu-lai	immigration	ASR thứ hai cũng không khớp: WER 3.00: "em-me-gration"
+james/py1mya.mp3	loi	He has a strong desire for success.	lỗi ValueError: nhiễu nền SNR 25 dB
 james/qtu0mn.mp3	loi	I am interested in the history of Rome.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/qzwltg.mp3	loi	Keep your receipt in case you want a refund.	lỗi ValueError: nhiễu nền SNR 25 dB
 james/rc7e06.mp3	loi	We will have a meeting on Monday.	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -961,3 +1129,4 @@ james/y2r8vd.mp3	loi	He is a friend of mine.	lỗi ValueError: nhiễu nền SNR
 james/ynn0sh.mp3	loi	Please drive slowly.	lỗi ValueError: nhiễu nền SNR 24 dB
 james/ysl1fw.mp3	thu-lai	individual	ASR thứ hai cũng không khớp: WER 1.00: "ndvidual"
 james/z71qdb.mp3	loi	I sent my application for the job yesterday.	lỗi ValueError: nhiễu nền SNR 23 dB
+james/zoohpv.mp3	loi	I lied to him about my age.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP

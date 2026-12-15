@@ -1,7 +1,7 @@
 {
   "_doc": "Ảnh chuẩn snapshot native ở kho ngoài; tải bằng scripts/native/pull-baselines.mjs (docs/STORAGE.md). Đổi ảnh: ghi → node scripts/native/pull-baselines.mjs --push → commit lock này.",
   "repo": "lexkiteapp/lexkite-native-snapshots",
-  "commit": "1983c788f403a755a0aa73cd2efd072fcc1bc71d",
+  "commit": "b1aa5ad6b0a9d7ff0e9bfc93cae532084416e400",
   "count": 1371,
-  "sha256": "66dc7f17e203b8a23431fc9f465fd6fc35ca8eded39fb191c22200c36bf11ba6"
+  "sha256": "d4180ea2035ed5edba679de5393137a512b9f761615d8fa01d798a47424b8ff9"
 }

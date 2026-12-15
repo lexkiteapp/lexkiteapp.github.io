@@ -5,10 +5,10 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "fa89af557b182d291e2cfa27a82cb43f54d62b5d6b24441c0747f61283cc07d4",
-    "size": 5404993,
-    "src": "lexkite-d1-main-20261214.bak.ndjson",
-    "at": "2026-12-14T15:33:33.957Z"
+    "sha256": "655ede635f1136268b37f577b56dab27b5cedebd447dcec0acfe2a0bca73836e",
+    "size": 5430882,
+    "src": "lexkite-d1-main-20261215.bak.ndjson",
+    "at": "2026-12-15T20:15:16.777Z"
    },
    "code/full.bundle": {
     "sha256": "148d3c2bb4b3a9fa08ae4759511d8ecf06cc058d71877a9ff0f19ac0c6084705",
@@ -1108,12 +1108,6 @@
     "src": "2026-11-01-age-be-cover.jpg",
     "at": "2026-12-04T15:30:37.839Z"
    },
-   "releases/addon-zip/lexkite-addon-2.7.1443-run21.zip": {
-    "sha256": "d961e22e84230d980deb02843e00b0c9ab14bbb63c34ee68b8e0845b03525359",
-    "size": 21948509,
-    "src": "lexkite-addon-2.7.1443-run21.zip",
-    "at": "2026-12-08T11:51:06.266Z"
-   },
    "releases/gh/vimg-masters/vimg-masters-48438986601.zip": {
     "sha256": "10e8e6c24f1c68961a8ef29e20f789e7a59550cc671d2f9b4f156bb9f4263318",
     "size": 1556658,
@@ -2205,12 +2199,6 @@
     "size": 79705,
     "src": "S08_scripts_qa_manifests.zip",
     "at": "2026-12-13T20:47:44.039Z"
-   },
-   "releases/android-aab/lexkite-1.1.0-2595.aab": {
-    "sha256": "659752e0cfe343a9807b4831e1b6c0bd8e8a61ee72cf17299d6fd993ee472d12",
-    "size": 90133425,
-    "src": "lexkite-1.1.0-2595.aab",
-    "at": "2026-12-14T00:48:52.925Z"
    },
    "originals/vimg-chatgpt-originals/001.png": {
     "sha256": "23221265d944e313330cd8a9b4f1dd8a4052e42d06a24a60328d357041b6675a",
@@ -3849,8 +3837,20 @@
     "size": 29839777,
     "src": "S06_returned_E11_v3_part3_c3_UNUSED_wrong_scenes.zip",
     "at": "2026-12-15T02:48:13.747Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2608.aab": {
+    "sha256": "889cdd58e74489d74b008c05b116c04eea11ad8a9219a737b3cac0018ddf1ebb",
+    "size": 90156523,
+    "src": "lexkite-1.1.0-2608.aab",
+    "at": "2026-12-15T20:15:59.068Z"
+   },
+   "releases/addon-zip/lexkite-addon-2.7.2568-run23.zip": {
+    "sha256": "30d3c387ad8e63c7e03cc6ec069451a90182032a33ce54a1c938cb7af6a9d0a5",
+    "size": 33079243,
+    "src": "lexkite-addon-2.7.2568-run23.zip",
+    "at": "2026-12-15T20:16:34.747Z"
    }
   }
  },
- "updated": "2026-12-15T02:48:14.214Z"
+ "updated": "2026-12-15T20:16:36.608Z"
 }
