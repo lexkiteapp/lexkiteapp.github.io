@@ -20,7 +20,7 @@ const CASES = [
   { id: '390', vp: { width: 390, height: 844 }, ua: UA.android, touch: true, kind: 'play' },
   { id: '1280', vp: { width: 1280, height: 800 }, ua: UA.chrome, touch: false, kind: 'cws' },
 ];
-const ROUTE = '#/dict'; // màn không thuộc HIDE – đổi trang bằng thao tác thật (phím) + hash, giống bấm link nhưng tất định trên mọi bố cục (thanh dưới điện thoại có thể mở sheet)
+const ROUTE = '#/dict', WARM = '#/stats'; // màn không thuộc HIDE – đổi trang bằng thao tác thật (phím) + hash, giống bấm link nhưng tất định trên mọi bố cục (thanh dưới điện thoại có thể mở sheet)
 const clsNow = page => page.evaluate(() => window.__cls);
 
 async function open(browser, C, scheme, flag) {
@@ -39,10 +39,10 @@ async function open(browser, C, scheme, flag) {
   return { ctx, page, errs };
 }
 // thao tác thật (phím Escape → keydown tin cậy) rồi đổi trang ngay; chờ trang mới vẽ xong + lắng
-async function navigate(page) {
+async function navigate(page, route = ROUTE) {
   await page.keyboard.press('Escape');
-  await page.evaluate(h => { location.hash = h; }, ROUTE);
-  await page.waitForFunction(h => location.hash === h && window.App.drawn && window.App.drawn().tok > 0, ROUTE, { timeout: 10000 }).catch(() => {});
+  await page.evaluate(h => { location.hash = h; }, route);
+  await page.waitForFunction(h => location.hash === h && window.App.drawn && window.App.drawn().tok > 0, route, { timeout: 10000 }).catch(() => {});
   await page.waitForTimeout(1500);
 }
 
@@ -52,6 +52,7 @@ for (const C of CASES) for (const scheme of ['light', 'dark']) {
   // lượt đối chứng: cờ tắt, cùng thao tác → CLS nền của chính app (đổi trang, ảnh, phông) – băng rôn không được cộng thêm
   const base = await open(browser, C, scheme, '0');
   await base.page.waitForTimeout(C.kind === 'cws' ? 1300 : 300);
+  await navigate(base.page, WARM);
   const b0 = await clsNow(base.page); await navigate(base.page); const baseCls = (await clsNow(base.page)) - b0;
   ok(!(await base.page.$('#gab')), `${tag}: cờ vb.flag.getapp = '0' → không có băng rôn`);
   await base.ctx.close();
@@ -62,6 +63,8 @@ for (const C of CASES) for (const scheme of ['light', 'dark']) {
   if (C.kind === 'cws') await page.waitForTimeout(1300); // get-app.js cần ~1 s để biết add-on đã cài chưa
   ok(loaded && await page.evaluate(k => window.LKGetApp.kind() === k, C.kind), `${tag}: đích = ${C.kind}`);
   ok(!(await page.$('#gab')), `${tag}: lần mở đầu (chưa thao tác) không chèn`);
+  await navigate(page, WARM); // thao tác đầu: nạp phông của dải (không nạp lúc rảnh) – như người dùng thật đổi trang vài lần
+  if (await page.$('#gab')) { await page.evaluate(() => window.App.getappBar.drop()); await page.waitForTimeout(400); } // phông có sẵn từ trước → đã chèn; gỡ để đo lần chèn dưới cùng điều kiện
   const c0 = await clsNow(page);
   await navigate(page);
   const shown = await page.waitForSelector('#gab', { state: 'visible', timeout: 3000 }).then(() => true).catch(() => false);

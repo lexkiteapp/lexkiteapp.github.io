@@ -34,7 +34,8 @@
     : [t('Học mọi lúc trên điện thoại với app Lexkite'), t('Nhắc học mỗi ngày ngay trên điện thoại'), t('Miễn phí trên {s}', { s: KINDS[k] })];
   const cta = k => k !== 'cws' ? t('Tải app') : /Edg\//.test(navigator.userAgent) || !/Chrome\//.test(navigator.userAgent) ? t('Thêm vào trình duyệt') : t('Thêm vào Chrome');
   // Phông: dải dùng Plus Jakarta Sans 600/800 (biến thiên, tách theo unicode-range). Trang điện thoại có thể chưa nạp mảnh tiếng Việt → chèn rồi đổi phông làm nút xô ngang (CLS ~0,002).
-  // Nạp sẵn lúc gói tới (rảnh) đúng chữ sẽ hiện; chưa sẵn thì lần đổi trang này không chèn (lần sau chèn) → không bao giờ đổi phông sau khi đã chèn.
+  // Nạp ở thao tác đầu tiên (bấm/phím) ngoài màn học, đúng chữ sẽ hiện – KHÔNG nạp lúc rảnh (phông về giữa lúc cuộn → trình duyệt tính lại bố cục, scroll-perf đỏ);
+  // chưa sẵn thì lần đổi trang này không chèn (lần sau chèn) → không bao giờ đổi phông sau khi đã chèn.
   const FW = ['600', '800'].map(w => w + ' 12px "Plus Jakarta Sans"'), sample = k => msgs(k).join(' ') + ' ' + cta(k);
   const fontLoad = k => { try { if (k && D.fonts) FW.forEach(f => D.fonts.load(f, sample(k)).catch(() => {})); } catch (e) { /* bỏ qua */ } };
   const fontReady = k => { try { return !D.fonts || FW.every(f => D.fonts.check(f, sample(k))); } catch (e) { return true; } };
@@ -90,7 +91,8 @@
   }
   // Chèn/gỡ chỉ khi vừa có thao tác (≤ 400 ms) → không tính vào CLS. Đổi trang không do thao tác (nút Back trình duyệt) chỉ được GỠ khi vào màn cấm.
   let lastInput = 0;
-  const mark = () => { lastInput = Date.now(); };
+  let asked = false;
+  const mark = () => { lastInput = Date.now(); if (!asked && eligible() && !hidden()) { asked = true; fontLoad(kind()); } };
   ['pointerdown', 'keydown'].forEach(e => D.addEventListener(e, mark, { capture: true, passive: true }));
   function sync() {
     const want = eligible() && !hidden();
@@ -98,6 +100,5 @@
     if (bar || Date.now() - lastInput <= 400) show();
   }
   W.addEventListener('hashchange', () => setTimeout(sync, 0));
-  if (eligible()) fontLoad(kind());
   App.getappBar = { sync, drop, eligible, hidden, kind, msgs };
 })();

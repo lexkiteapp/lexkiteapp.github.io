@@ -106,9 +106,9 @@ for (const [nm, ua, o] of [['Firefox máy tính', UA.firefox, {}], ['Safari Mac'
 { const r = boot(UA.android, { ls: { 'vb.flag.getapp': '0' } }); await r.go('#/home'); ok(!r.bar(), 'vb.flag.getapp=0 → tắt'); }
 { const r = boot(UA.android, { ls: { 'lk.cfg': JSON.stringify({ v: { getapp: '0' } }) } }); await r.go('#/home'); ok(!r.bar(), 'kill switch lk.cfg.v.getapp=0 → tắt mọi máy'); }
 { const r = boot(UA.android, { ls: { 'lk.cfg': JSON.stringify({ v: { getapp: '0' } }), 'vb.flag.getapp': '1' } }); await r.go('#/home'); ok(!!r.bar(), 'vb.flag.getapp=1 ép bật (kiểm thử)'); }
-// 5b) phông Plus Jakarta Sans chưa nạp mảnh chữ cần → không chèn (tránh đổi phông sau khi chèn = CLS), đã gọi nạp sẵn lúc gói tới; phông sẵn → chèn
-{ const fonts = { ready: false, loads: [] }; const r = boot(UA.android, { fonts }); ok(fonts.loads.length >= 2 && fonts.loads.every(f => /"Plus Jakarta Sans"/.test(f)), 'gói tới → nạp sẵn phông 600/800 cho đúng chữ sẽ hiện');
-  await r.go('#/home'); ok(!r.bar(), 'phông chưa sẵn → lần đổi trang này không chèn'); fonts.ready = true; await r.go('#/dict'); ok(!!r.bar(), 'phông sẵn → lần đổi trang sau chèn'); }
+// 5b) phông Plus Jakarta Sans: không nạp lúc rảnh, nạp ở thao tác đầu; chưa sẵn → không chèn (tránh đổi phông sau khi chèn = CLS); phông sẵn → chèn
+{ const fonts = { ready: false, loads: [] }; const r = boot(UA.android, { fonts }); await tick(50); ok(!fonts.loads.length, 'gói tới (rảnh) KHÔNG nạp phông (phông về giữa lúc cuộn → tính lại bố cục)');
+  await r.go('#/home'); ok(fonts.loads.length >= 2 && fonts.loads.every(f => /"Plus Jakarta Sans"/.test(f)), 'thao tác đầu tiên → nạp phông 600/800 cho đúng chữ sẽ hiện'); ok(!r.bar(), 'phông chưa sẵn → lần đổi trang này không chèn'); fonts.ready = true; await r.go('#/dict'); ok(!!r.bar(), 'phông sẵn → lần đổi trang sau chèn'); }
 // 6) reduced-motion → đứng yên, không hẹn giờ đổi câu
 { const r = boot(UA.android, { reduce: true }); await r.go('#/home'); ok(!!r.bar() && r.intervals() === 0, 'prefers-reduced-motion: không đổi câu'); }
 // 7) hộp thoại đang mở → không chèn
