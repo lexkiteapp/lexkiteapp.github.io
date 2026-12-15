@@ -202,7 +202,7 @@ for (const [li, hl] of ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'j
   await P.ctx.close();
 }
 // ---- 11. fl60 (15/12, thử nghiệm đảo P1-11 có đo – docs/specs/welcome.md §Thử nghiệm fl60): chạy CẢ HAI nhánh cờ; chờ phần tử có timeout, không ngủ cố định ----
-// bật: Bắt đầu → bài 60 giây (chưa hỏi mục tiêu) → thiết lập → Bài 1 KHÔNG kèm bài thử 3 phút (flDone) · tắt (kill switch vb.flag.fl60=0): luồng P1-11 ≤ 5 chạm, không thấy bài 60 giây
+// bật: Bắt đầu → bài 60 giây (chưa hỏi mục tiêu) → thiết lập → Bài 1 giống đối chứng (từ nội dung, không mở bằng mạo từ) · tắt (kill switch vb.flag.fl60=0): luồng P1-11 ≤ 5 chạm, không thấy bài 60 giây
 { const SH = A.includes('--shots') ? A[A.indexOf('--shots') + 1] : '', fs = await import('node:fs'); if (SH) fs.mkdirSync(SH, { recursive: true });
   for (const fl of ['1', '0']) for (const dev of ['phone', 'desk']) {
     const P = await open('', { seed: { 'vb.flag.fl60': fl }, vp: dev === 'phone' ? { width: 390, height: 844 } : { width: 1280, height: 800 } }), pg = P.page, tag = `fl60=${fl}/${dev}`;
@@ -233,10 +233,10 @@ for (const [li, hl] of ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'j
     }
     const atQ = await hashIs(pg, /^#\/practice\//, 15000) && await see(pg, '.study-wrap', 15000);
     await shot('4-lesson1');
+    if (atQ && await see(pg, '.study-wrap .wi-word', 8000)) { const w1 = (await pg.locator('.study-wrap .wi-word').first().textContent().catch(() => '')).trim().toLowerCase(); ok(w1 && !/^(a|an|the|and|to|of|in|is|it|be)$/.test(w1), `${tag}: Bài 1 mở bằng từ nội dung, không phải từ chức năng: "${w1}"`); }
     if (fl === '0') ok(atQ && taps <= 5, `${tag}: đối chứng giữ P1-11 – Welcome → câu đầu Bài 1 trong ${taps} chạm (≤ 5): ${await P.hash()}`);
     else {
       ok(atQ, `${tag}: sau thiết lập vào thẳng Bài 1: ${await P.hash()}`);
-      ok(await pg.evaluate(() => { try { return JSON.parse(localStorage.getItem('sbx.settings') || '{}').flDone === 1; } catch (e) { return false; } }), `${tag}: bài 60 giây THAY bài thử 3 phút của Bài 1 (flDone) – không chồng 2 bài thử`);
     }
     ok(!P.errs.length, `${tag}: không lỗi JS: ${P.errs.join(' | ')}`);
     await P.ctx.close();

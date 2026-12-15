@@ -167,7 +167,7 @@ S.settings.onboarded = true; delete S.settings.placement; w.sessionStorage.remov
 { const wp = rd('web/js/welcome-page.js'), A = w.App, L = w.localStorage; if (!A.fl60Arm) w.eval(rd('web/js/fl60.js')); // gói lười (welcp/d0)
   ok(/welcp: \['js\/fl60\.js', 'js\/welcome-page\.js'\]/.test(app) && /d0: \['js\/fl60\.js', 'js\/d0\.js'\]/.test(app), 'fl60.js nạp cùng welcp + d0, không vào khung app'); // fl60 (15/12): thử nghiệm đảo P1-11 – mặc định & đối chứng vẫn là luồng P1-11
   ok((app.match(/FirstLesson\.run\(view/g) || []).length === 1 && /if \(fresh && App\.fl60On && App\.fl60On\(\)\) \{/.test(wp), 'bài 60 giây trước thiết lập CHỈ khi cờ fl60 bật (đối chứng giữ P1-11)');
-  ok(/how => \{ if \(how === 'done'\) state\.settings\.flDone = 1;/.test(wp), 'fl60: bài 60 giây THAY bài thử 3 phút của Bài 1 (flDone) – không chồng 2 bài thử');
+  ok(!/flDone/.test(wp), 'fl60: không đặt flDone – Bài 1 giống hệt đối chứng (15/12: flDone làm Bài 1 mở bằng mạo từ "a" không hình)');
   ok(A.fl60Arm() === '' && !A.fl60On(), 'jsdom/sandbox: không tự vào nhóm fl60 (luồng P1-11)');
   L.setItem('vb.flag.fl60', '1'); ok(A.fl60On(), 'vb.flag.fl60=1 ép bật'); L.setItem('vb.flag.fl60', '0'); ok(!A.fl60On(), 'vb.flag.fl60=0 = kill switch về luồng cũ'); L.removeItem('vb.flag.fl60'); }
 { const mt = () => ($('#modal').hidden ? '' : $('#modalBox').textContent.trim().slice(0, 80)), shut = () => { if (!$('#modal').hidden) w.UI.closeModal(); };

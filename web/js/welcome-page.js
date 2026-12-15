@@ -25,13 +25,13 @@
     if (!window.Onboard) return errState(true);
     const onb = () => Onboard.run(s, { view, TOPICS, topicOf, inDeck, addWord, saveSettings, finish: finishOnboarding, login: loginOnboard });
     // P1-11 (04/12): trình độ xong là vào thẳng Bài 1 thật (#/day/go). fl60 (15/12, thử nghiệm đảo P1-11 có đo – docs/specs/welcome.md §Thử nghiệm fl60): nhóm bật làm bài 60 giây TRƯỚC thiết lập,
-    // bài này THAY bài thử 3 phút của Bài 1 (flDone – không chồng 2 bài thử); nhóm đối chứng / cờ tắt = luồng P1-11 nguyên vẹn (≤ 5 chạm)
+    // rồi goal → level → Bài 1 như đối chứng (bài thử trước thiết lập chỉ có bài 60 giây); nhóm đối chứng / cờ tắt = luồng P1-11 nguyên vẹn (≤ 5 chạm)
     if (!s && !state.settings.onboarded) {
       try { const a = App.fl60Arm(); if (a && App.habTrack) App.habTrack('fl60_' + a + '_seen'); } catch (e) { /* bỏ qua */ }
       let fresh = false; try { fresh = !localStorage.getItem('vb.firstLessonDone') && localStorage.getItem('vb.noFirstLesson') !== '1'; } catch (e) { /* riêng tư */ }
       if (fresh && App.fl60On && App.fl60On()) {
         const tok = App.routeToken(); await App.need('firstlesson').catch(() => {});
-        if (!App.routeStale(tok) && window.FirstLesson) return FirstLesson.run(view, how => { if (how === 'done') state.settings.flDone = 1; if (/^#\/welcome\/setup/.test(location.hash)) onb(); });
+        if (!App.routeStale(tok) && window.FirstLesson) return FirstLesson.run(view, () => { if (/^#\/welcome\/setup/.test(location.hash)) onb(); }); // không đặt cờ bỏ bài đầu 3 phút: Bài 1 giống hệt nhóm đối chứng (lọc từ nội dung + hình) – A/B chỉ khác bài 60 giây
       }
     }
     onb();
