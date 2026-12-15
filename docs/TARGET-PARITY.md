@@ -187,6 +187,8 @@ ChatGPT rà 7011/7011 mục (checkpoint `language_review_complete_source_limitat
 
 **DE nội dung zip 5:** áp 416 mục; không áp (nguồn có vấn đề, ChatGPT cờ): 4904, 4913, 4920, 4924, 4939, 4953, 5082, 5089, 5090, 5099, 5111, 5120, 5139, 5147, 5153, 5214, 5247. Rà bằng AI, chưa có giáo viên bản ngữ xác minh độc lập.
 
+**DE nội dung zip 6:** áp 388 mục; không áp (nguồn có vấn đề, ChatGPT cờ): 5273, 5351, 5398, 5411, 5445, 5502, 5519, 5633, 5644, 5650, 5655, 5656, 5700, 5742, 5758. Rà bằng AI, chưa có giáo viên bản ngữ xác minh độc lập.
+
 ## 7. Tuyến Claude cho kho từ (06/12, khi hạn mức Gemini/Groq nghẽn: 24 từ/100 phút)
 `gen.mjs --ext-out f` dựng lô ứng viên (lemma qua kaikki, chống trùng, kèm lời nhắc soạn/chấm/dịch ngược của bảng `tl-gen.mjs`), không gọi AI. Phiên Claude: Sonnet soạn mục (lô 50–100), hai phiên chấm mù tách biệt (khác phiên, ưu tiên khác mô hình) + một phiên dịch ngược, ghi vào `content/target/<tl>/ext/in-NN.json` (`drafts`, `auditA`, `auditB`, `bt`, `models`). Dispatch `target-content` với `ext=<đường tệp>` chạy `gen.mjs --ext-in`: ĐÚNG cổng cũ (LanguageTool 0 lỗi → ngưỡng giám khảo ≥ 4 cả hai → dịch ngược đủ 13 ngôn ngữ → `validate` → trùng lemma → IPA espeak → Wiktionary), không vòng sửa, không nới ngưỡng. `qa.judges` ghi tên mô hình thật. Tệp thiếu `auditA/auditB/bt` → ai-pool chấm (giám khảo khác họ người soạn: cf2/gemini; chế độ "chỉ có bản soạn"). Giám khảo cùng họ với người soạn là điểm yếu so với đường ai-pool → bù bằng LanguageTool + Wiktionary tự kiểm (de) và mẫu soát ≥ 5 %. Tệp `ext/` chỉ nằm ở nhánh dispatch, không vào PR dữ liệu.
 Chạy cục bộ chỉ dựng ứng viên: `NODE_USE_ENV_PROXY=1 node scripts/target/gen.mjs --tl de --n 60 --ext-out <tệp>`.
