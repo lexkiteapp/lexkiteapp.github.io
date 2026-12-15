@@ -920,7 +920,6 @@
 "{n} lỗi chưa xem lại":"İncelenecek {n} hata var",
 "{n} ngày liên tiếp":"{n} gün üst üste",
 "{n} ngữ cảnh":"{n} bağlamlar",
-"{n} phút":"{n} dk",
 "{n} phút (≈{xp} XP)":"{n} dk (≈{xp} XP)",
 "{n} phần":"{n} bölüm",
 "{n} tình huống":"{n} durum",

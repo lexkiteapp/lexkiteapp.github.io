@@ -920,7 +920,6 @@
 "{n} lỗi chưa xem lại":"{n} kesalahan untuk ditinjau",
 "{n} ngày liên tiếp":"{n} hari berturut-turut",
 "{n} ngữ cảnh":"{n} konteks",
-"{n} phút":"{n} mnt",
 "{n} phút (≈{xp} XP)":"{n} mnt (≈{xp} XP)",
 "{n} phần":"{n} bagian",
 "{n} tình huống":"{n} situasi",

@@ -920,7 +920,6 @@
 "{n} lỗi chưa xem lại":"{n} erros para revisar",
 "{n} ngày liên tiếp":"Sequência de {n} dias",
 "{n} ngữ cảnh":"{n} contextos",
-"{n} phút":"{n} min",
 "{n} phút (≈{xp} XP)":"{n} min (≈{xp} XP)",
 "{n} phần":"{n} partes",
 "{n} tình huống":"{n} situações",

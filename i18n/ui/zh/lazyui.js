@@ -920,7 +920,6 @@
 "{n} lỗi chưa xem lại":"{n} 需要检查的错误",
 "{n} ngày liên tiếp":"连续 {n} 天",
 "{n} ngữ cảnh":"{n} 上下文",
-"{n} phút":"{n} 分钟",
 "{n} phút (≈{xp} XP)":"{n} 分钟（≈{xp} XP）",
 "{n} phần":"{n} 个部分",
 "{n} tình huống":"{n} 个情景",
