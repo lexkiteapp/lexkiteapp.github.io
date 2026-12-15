@@ -1,5 +1,5 @@
 # Dùng chung audio-v3: cổng chất lượng từng clip (UTMOS/WER/lặng/độ to) + mã hoá −16 LUFS ±0,6 (render.py sinh bằng TTS, ingest.py nhận bản thu Muse). Một nguồn – docs/TTS-BENCH.md, docs/MUSE.md.
-import json, re, subprocess
+import os, json, re, subprocess
 import numpy as np
 MOS_MIN, WER_MAX, EDGE_MAX, GAP_MAX, WPS = 3.5, 0.10, 0.35, 0.8, (0.9, 5.0)
 from whisper_normalizer.english import EnglishTextNormalizer
@@ -53,7 +53,7 @@ def _enc(raw, dst, ceil):
         af = chain
     else:
         af = f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', af, '-ac', '1', '-ar', '24000', '-b:a', '64k', dst], input=raw, check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', af, '-ac', '1', '-ar', '24000', '-b:a', os.environ.get('AV3_BR', '64k'), dst], input=raw, check=True)
 def encode(pcm, dst):
     """Mã hoá rồi ĐO LẠI chính file mp3 bằng phép đo của cổng (mp3 thêm đỉnh liên mẫu): đỉnh thật > −1,3 dBTP hoặc lệch > 0,6 LU → thử lại với limiter, trần 0,8 → 0,7 → 0,6 → 0,5 (cổng publish −1 dBTP ±1 LU không đổi)."""
     raw = np.asarray(pcm, np.float32).tobytes()

@@ -19,6 +19,12 @@
 - Hằng đêm `muse-watch.yml` → `scripts/muse/watch.mjs`: ~200 khóa -s3 rải đều chỉ mục phải 200 audio/mpeg > 1 KB ở Pages kho (không chạm Worker prod). Lỗi → job đỏ → ci-triage mở issue `ci-failure`.
 - Sao lưu (luật backup HARD): Drive owner = bản gốc; bản nén lưu thêm làm Release asset (≤ 1,9 GB/tệp) ở repo PRIVATE `lexkite-media-backup` + checksum + script dựng lại m2/m3/m5; diễn tập khôi phục 1 lần bằng CI, ghi kết quả vào `docs/muse/`. Kho media vẫn nằm trong `infra/backups/media.json` (bundle Drive).
 
-## Việc còn mở (theo thứ tự)
-1. Mở m3, m5 (`open-repo.sh`) → state=open, ORIGINS Worker + `wrangler deploy`, `origin.mjs/py` sắp audio theo id tăng (m2 trước, khớp Worker).
-2. PR2: nạp 12 shard (nén + gate + đẩy kho theo tầng + chỉ mục + `thieu.md`); đo ASR tiny/base trên 200 mẫu trước. PR3: sao lưu + diễn tập.
+## Nạp hàng loạt (runbook, đã dựng ở PR2)
+1. Giải nén 10 zip vào `$MUSE_ROOT` (mỗi phần `phanNN/emma_james/{emma,james}/*.mp3`); kiểm SHA256 trước.
+2. Mỗi tầng-nhóm một đợt, vào MỘT kho: `MUSE_ROOT=… bash scripts/muse/shard.sh 'F-loigiaovien,T0,T1' 4 --dispatch m3` (chia lô CSV đều thành 4 nhánh `muse-in/*` của repo PRIVATE `lexkite-muse-staging` – KHÔNG phải repo chính, vì object git ở lại đến gc; tạo repo + khoá chỉ đọc một lần: owner chạy `scripts/muse/open-staging.sh`, mỗi nhánh ≤ ~4k tệp; đợt T2+T3 vào m5 với ~8 shard). Chỉ git push + 1 lệnh dispatch, không xử lý âm thanh trên máy.
+3. `audio-v3.yml` (inputs `muse_branches`, `muse_repo`, `muse_asr1`): mỗi shard một job song song (≤ 8, chừa ≥ 16 runner), ASR lượt 1 `small.en` (bench 15/12 trên 200 tệp F-001: base.en nhanh hơn 1,7× nhưng BỎ LỌT 1 tệp "Imme-gration" mà small bắt được → không dùng base), trượt → `medium.en` (ngưỡng WER ≤ 10 %, nhiễu, −16 LUFS, độ dài, clipping KHÔNG đổi), nén mp3 40 kbps (`AV3_BR`). Publish gộp: đo độ to → đẩy vào kho đích (`push.mjs --repo`) → chỉ mục `-s3` → sổ `infra/muse-thieu.tsv` (tệp phải thu lại / lỗi; gỡ khi nạp đạt).
+4. Xong: xoá nhánh `muse-in/*`; dọn `$MUSE_ROOT`.
+
+## Việc còn mở
+1. Mở m3, m5 (`open-repo.sh`) → `infra/media-repos.json` state=open, thêm vào ORIGINS Worker `workers/audio/index.js` (thứ tự m2 → m3 → m5 → gốc cũ) + `wrangler deploy`; `origin.mjs/py` sắp audio theo id tăng (khớp Worker). Trước đó đợt thử chạy được với `muse_repo=m2`.
+2. PR3: sao lưu (Release asset private) + diễn tập khôi phục; manifest băm nội dung cho `watch.mjs`.
