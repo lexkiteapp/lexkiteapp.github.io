@@ -17,7 +17,7 @@ on:
       rollback_tier: { description: 'Hoàn tác MỘT tầng (0–3): gỡ khỏi chỉ mục -s3, app về giọng cũ; trống = chạy sinh bình thường', default: '' }
       muse_branch: { description: 'Nạp bản thu Muse: nhánh trung chuyển chứa emma|james/<id>.mp3 (docs/MUSE.md); trống = chạy sinh/hoàn tác bình thường', default: '' }
       muse_csv: { description: 'CSV trong repo (vd docs/muse/lo-01.csv); trống = quét mọi *.csv trong nhánh trung chuyển (nhiều lô một lần)', default: '' }
-      muse_branches: { description: 'Nạp HÀNG LOẠT Muse: các nhánh trung chuyển muse-in/… cách nhau dấu phẩy, MỖI nhánh một shard song song (scripts/muse/shard.sh; docs/muse/AUDIO-HOSTING.md)', default: '' }
+      muse_branches: { description: 'Nạp HÀNG LOẠT Muse: các nhánh muse-in/… của repo PRIVATE lexkite-muse-staging cách nhau dấu phẩy, MỖI nhánh một shard song song (scripts/muse/shard.sh; docs/muse/AUDIO-HOSTING.md)', default: '' }
       muse_repo: { description: 'Kho đích của đợt hàng loạt (m2|m3|m5; kho phải state=open)', default: 'm3' }
       muse_asr1: { description: 'ASR lượt 1 của đợt hàng loạt (mặc định small.en = cổng gốc; base.en nhanh hơn nhưng bench bỏ lọt 1/200; trượt → medium.en, ngưỡng WER không đổi). bench = đo base.en vs small.en trên shard, KHÔNG đẩy kho/chỉ mục', default: 'small.en' }
       retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
@@ -121,10 +121,14 @@ jobs:
       - name: Muse bench – base.en vs small.en trên shard (không xuất bản)
         if: github.event.inputs.muse_branches != '' && github.event.inputs.muse_asr1 == 'bench'
         timeout-minutes: 120
-        env: { BR: '${{ matrix.shard }}', AV3_BR: 40k }
+        env: { BR: '${{ matrix.shard }}', AV3_BR: 40k, SK: '${{ secrets.MUSE_STAGING_KEY }}' }
         run: |
           [[ "$BR" =~ ^muse-in/[A-Za-z0-9._-]+$ ]] || { echo "nhánh không hợp lệ"; exit 1; }
-          git fetch -q --depth 1 origin "$BR" && mkdir .muse-in && git archive FETCH_HEAD | tar -x -C .muse-in
+          [ -n "$SK" ] || { echo "::error::chưa có secret MUSE_STAGING_KEY (scripts/muse/open-staging.sh)"; exit 1; }
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          printf '%s\n' "$SK" > ~/.ssh/staging && chmod 600 ~/.ssh/staging
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/staging -o IdentitiesOnly=yes" git clone -q --depth 1 --branch "$BR" git@github.com:lexkiteapp/lexkite-muse-staging.git .muse-in   # trạm PRIVATE, khoá chỉ đọc
+          rm -rf .muse-in/.git ~/.ssh/staging
           node scripts/muse/plan.mjs --scan .muse-in
           for m in small base; do
             s=$(date +%s); python3 scripts/muse/ingest.py --asr1 $m.en --in .muse-in --plan .muse/plan.json --out ".bench/$m/l" --res ".bench/$m/res.json" | tail -3; echo "$m.en: $(( $(date +%s) - s )) s" | tee -a .bench/time.txt
@@ -133,10 +137,14 @@ jobs:
       - name: Muse hàng loạt – nạp shard (cắt lặng · −16 LUFS · cổng người · 40 kbps)
         if: github.event.inputs.muse_branches != '' && github.event.inputs.muse_asr1 != 'bench'
         timeout-minutes: 300
-        env: { BR: '${{ matrix.shard }}', ASR1: '${{ github.event.inputs.muse_asr1 }}', IDX: '${{ strategy.job-index }}', AV3_BR: 40k }
+        env: { BR: '${{ matrix.shard }}', ASR1: '${{ github.event.inputs.muse_asr1 }}', IDX: '${{ strategy.job-index }}', AV3_BR: 40k, SK: '${{ secrets.MUSE_STAGING_KEY }}' }
         run: |
           [[ "$BR" =~ ^muse-in/[A-Za-z0-9._-]+$ ]] && [[ "$ASR1" =~ ^(base|small|tiny)\.en$ ]] || { echo "input không hợp lệ"; exit 1; }
-          git fetch -q --depth 1 origin "$BR" && mkdir .muse-in && git archive FETCH_HEAD | tar -x -C .muse-in
+          [ -n "$SK" ] || { echo "::error::chưa có secret MUSE_STAGING_KEY (scripts/muse/open-staging.sh)"; exit 1; }
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          printf '%s\n' "$SK" > ~/.ssh/staging && chmod 600 ~/.ssh/staging
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/staging -o IdentitiesOnly=yes" git clone -q --depth 1 --branch "$BR" git@github.com:lexkiteapp/lexkite-muse-staging.git .muse-in   # trạm PRIVATE, khoá chỉ đọc
+          rm -rf .muse-in/.git ~/.ssh/staging
           node scripts/muse/plan.mjs --scan .muse-in
           python3 scripts/muse/ingest.py --asr1 "$ASR1" --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res ".media-out/.v3/res-muse-$IDX.json"
       - uses: actions/upload-artifact@v4
