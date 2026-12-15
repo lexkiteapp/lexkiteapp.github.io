@@ -3,7 +3,7 @@ name: Độ to giọng nói (−16 LUFS)
 # bằng ffmpeg ebur128 – chuẩn scripts/audio/norm.mjs. Báo cáo ở Summary + artifact loudness-report.
 on:
   pull_request:
-    paths: ['scripts/audio/**', '.github/workflows/audio-loudness.yml']
+    paths: ['scripts/audio/**', 'scripts/audio-v3/edge-audit.mjs', '.github/workflows/audio-loudness.yml']
   workflow_dispatch:
     inputs:
       limit: { description: 'Số clip tối đa mỗi kho (0 = tất cả)', default: '0' }
@@ -33,6 +33,10 @@ jobs:
           dirs=$(ls -d /tmp/media/*/audio/l /tmp/media/*/audio/w 2>/dev/null)
           CI=1 node scripts/audio/loudness.mjs measure $dirs --limit "$LIMIT" --out out/loudness.json --md out/loudness.md
           cat out/loudness.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Lặng mép (đầu/đuôi ≤ 0,35 s) – mọi clip -s3 (hồi quy cổng #4391)
+        run: |
+          CI=1 node scripts/audio-v3/edge-audit.mjs $(ls -d /tmp/media/*/audio/l 2>/dev/null) --out out/edge.tsv --md out/edge.md
+          cat out/edge.md >> "$GITHUB_STEP_SUMMARY"
       - name: Thử chuẩn hoá 400 clip lệch xa nhất (câu + từ) rồi đo lại – cổng ±1 LU
         run: |
           node -e "const r=require('./out/loudness.json').rows.filter(x=>x.v!=='ok').sort((a,b)=>Math.abs(b.I+16)-Math.abs(a.I+16));const g=k=>r.filter(x=>x.f.includes('/audio/'+k+'/')).slice(0,200);console.log([...g('l'),...g('w'),...r.filter(x=>x.TP>0).slice(0,40)].map(x=>x.f).join('\\n'))" | sort -u > out/trial.txt
