@@ -272,7 +272,6 @@
       if (exam) { $('#lPlay').disabled = true; $('#lPlay').textContent = '🔊 ' + t('Đang phát…'); }
     };
     if (!exam) {
-      // 🎧 Nghe liên tục (LKBg, docs/specs/bg-audio.md): chỉ các câu đã có tệp giọng tự nhiên; một <audio>, chạy tiếp khi khóa màn hình
       const bgItems = () => { const kv = window.KVoice && KVoice.voices ? KVoice.voices(p) : null; if (!kv || !window.LISTEN_AUDIO) return []; return p.script.map(l => { if (l.pause != null || !(l.t || l.say)) return null; const k = KVoice.lineKey(l.say ? kv._narrator : (kv[l.s] || kv._narrator), l.say || l.t); return LISTEN_AUDIO.has(k) ? { url: aUrl(k), title: l.say ? t('Lời dẫn') : ((p.speakers[l.s] || {}).name || l.s), artist: p.title } : null; }).filter(Boolean); };
       App.need('bgaudio').then(() => {
         if (!window.LKBg || !LKBg.enabled() || !bgItems().length) return;

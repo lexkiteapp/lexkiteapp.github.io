@@ -27,7 +27,7 @@
     klocal: ['js/klocal.js'], // Kokoro trên máy cho chữ chưa có file dựng sẵn (docs/specs/kokoro-on-device.md) – tự quyết có nạp mô hình hay không
     voice: ['js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js'], // danh mục giọng Kokoro: mọi lần phát âm từ/câu dùng giọng chất lượng cao nếu có
     handsfree: ['js/handsfree.js'],
-    bgaudio: ['js/bgplayer.js'], // 🎧 trình phát nền dùng chung (Nghe liên tục: Nghe/Hội thoại/Truyện) – docs/specs/bg-audio.md
+    bgaudio: ['js/bgplayer.js'],
     selpop: ['js/sel-pop.js'], // bảng bôi đen: tra nghĩa / dịch
     mepage: ['js/me-page.js'], // trang Tôi
     mpage: ['js/mistake-page.js'], // trang Sổ lỗi sai cổ điển (ux1 bọc lên trên)
