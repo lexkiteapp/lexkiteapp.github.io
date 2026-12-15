@@ -6,7 +6,7 @@
 "Hoặc chỉ học giao tiếp":"Oder einfach kommunizieren lernen",
 "IELTS, TOEIC và giao tiếp hằng ngày":"IELTS, TOEIC und Alltagsgespräche",
 "Khóa học khác":"Weitere Kurse",
-"Khóa học này đang được chuẩn bị, chưa có bài học.":"Dieser Kurs ist in Vorbereitung; es gibt noch keine Lektionen.",
+"Khóa học này đang được chuẩn bị, chưa có bài học.":"Dieser Kurs ist in Vorbereitung – noch keine Lektionen.",
 "Khóa mới đã có: {name}":"Neuer Kurs verfügbar: {name}",
 "Nói chuyện hằng ngày, chưa cần chứng chỉ":"Alltagsgespräche, kein Zertifikat nötig",
 "Quay lại tiếng Anh":"Zurück zu Englisch",

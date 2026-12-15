@@ -193,7 +193,7 @@
 @keyframes tst-sway{30%{transform:rotate(-2deg)}65%{transform:rotate(1.4deg)}}@keyframes tst-pop{from{opacity:0;transform:scale(.94) translateY(4px)}}@keyframes tst-fade{from{opacity:0}}`;
   /** stage(id) → HTML khung sân khấu (đặt vào chỗ giáo viên của mẫu Stitch); mount(#id) sau đó tự nhận bong bóng (api.line, say hiện lời). Mặt thẻ ngay sau phải che 32 px đáy khung. */
   const stageHTML = id => { if (!D.getElementById('tch-stage-css')) D.head.insertAdjacentHTML('beforeend', `<style id="tch-stage-css">${STAGE_CSS}</style>`);
-    return `<div class="tstage"><div id="${id}" class="tstage-tch"></div><p class="tstage-bub" aria-hidden="true" hidden><span class="tstage-txt"></span></p></div>`; };
+    return `<div class="tstage"><div id="${id}" class="tstage-tch"></div><p class="tstage-bub" aria-hidden="true" hidden><span class="tstage-txt" dir="auto"></span></p></div>`; };
   const VOICE = { ama: g.Chars.voice('ama'), carlos: g.Chars.voice('carlos') }; // giọng app của giáo viên – chỉ qua Chars (registry), cùng giọng scripts/gen-audio.mjs sinh cho truyện/radio
   /** prep(): nạp trước mặt vẽ + mốc ở màn ngay TRƯỚC khi giáo viên nói (đổ chuông Call, vào bài học) – Home/Today không gọi */
   // prep(force): Call (đổ chuông) gọi prep(true) → nạp ngay; bài học KHÔNG nạp sớm (mount() nạp sau khi poster hiện) trừ khi bật lk.lipEarly

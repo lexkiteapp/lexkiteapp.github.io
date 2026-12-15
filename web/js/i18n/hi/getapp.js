@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/hi/getapp.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.hi=Object.assign(D.hi||{},{_j9zc:"Lexkite ऐप के साथ फ़ोन पर कभी भी सीखें",_9blg:"ब्राउज़ करते समय एक टैप में नए शब्द सहेजें",_5zmm:"{s} पर मुफ़्त",_w4qx:"रोज़ाना पढ़ाई के रिमाइंडर सीधे फ़ोन पर",_avue:"ब्राउज़र में जोड़ें",_45sh:"Lexkite से किसी भी वेब पेज पर शब्दों के अर्थ देखें"});})(typeof self!=='undefined'?self:this);

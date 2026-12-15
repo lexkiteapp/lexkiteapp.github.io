@@ -1,6 +1,6 @@
 /* UI de – install (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
-"Bài đầu tiên xong rồi! Có app, bạn học nhanh hơn ngay từ màn hình chính.":"Erste Lektion geschafft! Mit der App starten Sie schneller – direkt vom Startbildschirm.",
+"Bài đầu tiên xong rồi! Có app, bạn học nhanh hơn ngay từ màn hình chính.":"Erste Lektion geschafft! Mit der App starten Sie schneller, direkt vom Startbildschirm.",
 "Bạn đã lưu {n} từ. Có app, ôn chúng lúc nào cũng tiện.":"Sie haben {n} Wörter gespeichert. Mit der App wiederholen Sie sie jederzeit bequem.",
 "Chuỗi {n} ngày thật tuyệt! Có app, việc học đều mỗi ngày nhẹ nhàng hơn.":"{n} Tage in Folge – super! Mit der App fällt das tägliche Lernen leichter.",
 "Mang Lexkite lên điện thoại":"Holen Sie sich Lexkite aufs Handy",
