@@ -530,26 +530,26 @@
     },
     {
       "key": "media-3",
-      "name": "Kho media #3 lexkite-media-3 (dự kiến)",
+      "name": "Kho media #3 lexkite-media-3 (GitHub Pages) – âm thanh Muse F+T0+T1",
       "kind": "storage",
-      "purpose": "Chưa tạo – mở khi lexkite-media-2 ≥ 70 % (docs/STORAGE.md §Mở kho mới)",
+      "purpose": "Kho âm thanh bản thu giáo viên Muse (F+T0+T1, ~0,6 GB; infra/media-repos.json m3, đẩy bằng push.mjs --repo m3, secret MEDIA3_DEPLOY_KEY). Tạo 15/12 (scripts/media/open-repo.sh)",
       "console": "https://github.com/lexkiteapp",
       "free": "Repo ≤ 1 GB khuyến nghị",
       "upgrade": "Cloudflare R2",
-      "status": "Dự kiến",
+      "status": "Miễn phí",
       "match": [
         "lexkite-media-3"
       ]
     },
     {
       "key": "media-5",
-      "name": "Kho media #5 lexkite-media-5 (dự kiến) – âm thanh Muse T3",
+      "name": "Kho media #5 lexkite-media-5 (GitHub Pages) – âm thanh Muse T2+T3",
       "kind": "storage",
-      "purpose": "Chưa tạo – kho audio thứ 2 cho bản thu giáo viên Muse (m4 đã là kho ảnh). Mở bằng scripts/media/open-repo.sh 5 (docs/muse/AUDIO-HOSTING.md): repo ≤ 0,9 GB, Pages ~100 GB băng thông/tháng (mềm)",
+      "purpose": "Kho âm thanh Muse thứ 2 (T2+T3, ~0,82 GB; m4 đã là kho ảnh): đẩy bằng push.mjs --repo m5, secret MEDIA5_DEPLOY_KEY; repo ≤ 0,9 GB, Pages ~100 GB băng thông/tháng (mềm). Tạo 15/12",
       "console": "https://github.com/lexkiteapp",
       "free": "Repo ≤ 1 GB khuyến nghị · Pages ≤ 1 GB, ~100 GB băng thông/tháng (mềm)",
       "upgrade": "Mở kho kế (m6) – KHÔNG R2 (R2 9,98/10 GB)",
-      "status": "Dự kiến",
+      "status": "Miễn phí",
       "match": [
         "lexkite-media-5"
       ]
