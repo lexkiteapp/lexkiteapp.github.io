@@ -1,9 +1,9 @@
 {
  "job": "say-native",
- "at": "2026-12-15T11:40:00.342Z",
+ "at": "2026-12-15T12:16:08.181Z",
  "used": {
   "gc": 0,
-  "cf2": 481,
+  "cf2": 158,
   "cf2Dead": []
  },
  "budget": {
@@ -12,12 +12,12 @@
  },
  "by": {
   "cf2|@cf/openai/gpt-oss-120b": {
-   "ok": 9,
+   "ok": 4,
    "fail": 0,
    "bad": 0
   },
   "cf2|@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
-   "ok": 9,
+   "ok": 4,
    "fail": 0,
    "bad": 0
   }
