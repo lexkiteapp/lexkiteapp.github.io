@@ -3,7 +3,7 @@
  *   Firefox/Safari máy tính (web/dock), app gốc, add-on, PWA đã cài, add-on đã cài (LKExt) → kind khác → không hiện. Link + utm/referrer/ct do get-app.js gắn ([data-get-app="bar"]).
  * CLS 0: dải 32 px là con đầu của .main, CHỈ chèn/gỡ ngay sau thao tác của người dùng (bấm/phím ≤ 400 ms trước khi đổi trang hoặc bấm ✕) – Chrome không tính dịch bố cục có input gần đó.
  *   Lần mở đầu (chưa thao tác) không chèn → không đẩy nội dung đang vẽ. Không phủ lên nội dung/nút (nằm trong dòng chảy, cuộn đi cùng trang).
- * Chạm: nút cài cao bằng dải (32 px), nút cài + ✕ vùng bấm ≥ 44 px (::after min-width/min-height – visual-qa tính theo đó). Chữ nút màu --primary-text (tương phản ≥ 4,5).
+ * Chạm: nút cài cao bằng dải (32 px), nút cài cao 44 px + ✕ 44×44 px, lề âm 6 px nên dải vẫn 32 px; tĩnh (không position) → không 'đè' chữ anh em. Chữ nút màu --primary-text (tương phản ≥ 4,5).
  * Ẩn ở: chưa xong onboarding, màn học/bài thi/thi thử (HIDE, html.lk-f; CSS body.focus/.bare), hộp thoại đang mở. ✕ → ẩn 14 ngày, lần sau 60 ngày (localStorage lk.gab).
  * Cờ vb.flag.getapp ('0' tắt máy này) · kill switch lk.cfg.v.getapp = '0' · đo /api/hit t:'q' ga_<v|c|x>_<ios|play|cws> (v ≤ 1/ngày) + nhóm d0 'getapp_on|off' (d0.js).
  * Chữ chạy: 2–3 câu đổi nhẹ mỗi 4,5 s (mờ dần, không marquee), dừng khi rê chuột/focus/tab ẩn; prefers-reduced-motion → đứng yên câu đầu. Test: scripts/test/getapp-bar.mjs */
@@ -48,8 +48,8 @@
     s.textContent = '.gab{display:flex;align-items:center;justify-content:center;height:32px;box-sizing:border-box;background:var(--surface-2);color:var(--text);border-bottom:1px solid color-mix(in srgb,var(--text) 12%,transparent);font:600 var(--fs-xs)/1.2 "Plus Jakarta Sans","Plus Jakarta Sans Fallback",system-ui,sans-serif}'
       + '.gab-in{display:flex;align-items:center;align-self:stretch;gap:var(--sp-2);width:100%;max-width:1080px;min-width:0;padding-inline:var(--sp-3) 0}'
       + '.gab .i{width:16px;height:16px;flex:none}.gab-m{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .35s ease}.gab-m.fade{opacity:0}'
-      + '.gab-go{flex:none;position:relative;align-self:stretch;display:flex;align-items:center;color:var(--primary-text);font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}'
-      + '.gab-x{flex:none;position:relative;width:36px;height:32px;display:grid;place-items:center;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;opacity:.75}.gab-go::after,.gab-x::after{content:"";position:absolute;top:50%;min-width:44px;min-height:44px;transform:translateY(-50%)}.gab-go::after{left:0;right:0}.gab-x::after{left:50%;transform:translate(-50%,-50%)}.gab-x:hover,.gab-x:focus-visible{opacity:1}'
+      + '.gab-go{flex:none;height:44px;margin-block:-6px;display:flex;align-items:center;color:var(--primary-text);font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}'
+      + '.gab-x{flex:none;width:44px;height:44px;margin-block:-6px;display:grid;place-items:center;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;opacity:.75}.gab-x:hover,.gab-x:focus-visible{opacity:1}'
       + 'body.focus .gab,body.bare .gab{display:none}@media (prefers-reduced-motion:reduce){.gab-m{transition:none}}'; // màn học tự vào chế độ focus (exit-guard) mà HIDE chưa liệt kê → vẫn ẩn
     D.head.appendChild(s);
   }
