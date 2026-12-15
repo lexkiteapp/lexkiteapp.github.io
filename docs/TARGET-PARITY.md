@@ -187,6 +187,7 @@ ChatGPT rà 7011/7011 mục (checkpoint `language_review_complete_source_limitat
 
 **DE nội dung zip 5:** áp 416 mục; không áp (nguồn có vấn đề, ChatGPT cờ): 4904, 4913, 4920, 4924, 4939, 4953, 5082, 5089, 5090, 5099, 5111, 5120, 5139, 5147, 5153, 5214, 5247. Rà bằng AI, chưa có giáo viên bản ngữ xác minh độc lập.
 
+**DE giao diện (UI) master zip 1–7, phần 1+2/2 (tổng 1.728 mục áp: 950 + 778):** gói ChatGPT 2.143 mục đổi (Opus giải mù từng mục; kiểm cơ học token/độ dài); không áp: Opus bác 329 + hoàn lại 4 (tiếng Anh mẫu/trùng EN) + cơ học 82 tổng hai phần. Rà bằng AI, chưa có giáo viên bản ngữ xác minh độc lập; chưa kiểm hiển thị 390px (chrome-fit chạy trên CI).
 **DE nội dung zip 6:** áp 388 mục; không áp (nguồn có vấn đề, ChatGPT cờ): 5273, 5351, 5398, 5411, 5445, 5502, 5519, 5633, 5644, 5650, 5655, 5656, 5700, 5742, 5758. Rà bằng AI, chưa có giáo viên bản ngữ xác minh độc lập.
 
 ## 7. Tuyến Claude cho kho từ (06/12, khi hạn mức Gemini/Groq nghẽn: 24 từ/100 phút)
