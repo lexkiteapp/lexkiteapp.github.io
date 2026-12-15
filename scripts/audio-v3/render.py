@@ -17,6 +17,8 @@ if a.selftest:                                                   # cổng phải
     ok = gate('one two three four five six', 'one two three four five six', 4.2, v); assert ok == '' or 'tốc độ' in ok, ok
     assert gate('hello there my friend', 'goodbye', 4.2, v).startswith('WER'); assert gate('hello', 'hello', 2.0, v).startswith('MOS')
     assert 'lặng mép' in gate('hello there friend ok', 'hello there friend ok', 4.2, np.concatenate([np.zeros(16000, np.float32), v])), 'lặng đầu'
+    assert 'lặng mép' in gate('hello there friend ok', 'hello there friend ok', 4.2, np.concatenate([v, np.zeros(16000, np.float32)])), 'lặng đuôi'
+    assert 'lặng mép' in gate('hello there friend ok', 'hello there friend ok', 4.2, np.concatenate([np.zeros(16000, np.float32), v]), human=True), 'lặng đầu (hồ sơ người)'
     print('selftest ok'); sys.exit(0)
 import torch
 from kokoro import KPipeline
