@@ -29,7 +29,7 @@ for (const p of Object.keys(PEOPLE)) for (const st of MST[p]) for (const th of [
   ok(fs.statSync(w).size <= 80e3, `${w} > 80 KB`);
 }
 // 1c) clip chào trên thẻ Hôm nay (nền thẻ sáng #FFFFFF / tối #12252A; js/teacher-hello.js): <p>-<hello|fist|thumbs>-today-<light|dark>.mp4 + .webp, cùng luật clip (câm, faststart, ≤ 230 KB)
-const TODAY = ['hello', 'fist', 'thumbs']; // clip trên thẻ Hôm nay: vẫy chào · mốc chuỗi = fist · chuỗi ≥ 3 = thumbs (teacher-hello.js pick)
+const TODAY = ['hello', 'fist', 'thumbs', 'try']; // clip trên thẻ Hôm nay: vẫy chào · mốc chuỗi = fist · chuỗi ≥ 3 = thumbs · mất chuỗi/vắng = try (teacher-hello.js auto)
 for (const p of Object.keys(PEOPLE)) for (const k of TODAY) for (const th of ['light', 'dark']) {
   const m = `web/cpack/teacher/motion/${p}-${k}-today-${th}.mp4`, w = m.replace(/mp4$/, 'webp');
   if (!fs.existsSync(m) || !fs.existsSync(w)) { errs.push(`thiếu ${m} / ${w}`); continue; }

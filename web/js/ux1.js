@@ -421,7 +421,7 @@
     p.style.visibility = 'hidden'; // chờ module nạp rồi mới hiện (không nháy chữ đầy → trống → gõ)
     p.insertAdjacentHTML('beforeend', TB_SLOT); // giữ chỗ nút 🔊 ngay từ khung đầu → gắn bong bóng không xuống dòng/xô bố cục (CLS 0)
     App.loadScript('js/teacher-bubble.js').then(() => window.TeacherBubble && TeacherBubble.attach({ root, textEl: p, slotEl: root.querySelector('[data-tch] .tslot'), who: 'ama', text: say, mood, key: 'today' })).catch(() => {}).finally(() => { p.style.visibility = ''; });
-    if (!lost && window.TPhoto && TPhoto.on()) setTimeout(() => App.loadScript('js/teacher-hello.js').then(() => window.TeacherHello && TeacherHello.auto(root.querySelector('[data-tch] .tslot'), { dayDone })).catch(() => {}), 1200); // giáo viên ảnh vẫy chào MỘT LẦN/ngày (clip trên nền thẻ; cờ tmotion; thiếu/chậm → ảnh tĩnh)
+    if (window.TPhoto && TPhoto.on()) setTimeout(() => App.loadScript('js/teacher-hello.js').then(() => window.TeacherHello && TeacherHello.auto(root.querySelector('[data-tch] .tslot'), { dayDone, lost })).catch(() => {}), 1200); // giáo viên ảnh vẫy chào MỘT LẦN/ngày (clip trên nền thẻ; cờ tmotion; thiếu/chậm → ảnh tĩnh)
   }
 
   // ---------- CSS (chỉ khi cờ bật) ----------

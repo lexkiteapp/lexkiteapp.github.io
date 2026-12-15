@@ -28,7 +28,13 @@ ok(A({ store: { 'lk.tmotion': '0' } }, { dayDone: true }) === '', 'công tắc k
 ok(A({ calm: true }, { dayDone: true }) === '', 'giảm chuyển động → không phát');
 ok(A({ save: true }, { dayDone: true }) === '', 'tiết kiệm dữ liệu → không phát');
 ok(A({ tphoto: false }, { dayDone: true }) === '', 'cờ tphoto tắt → không phát');
+ok(A({}, { lost: true, dayDone: false }) === 'try', 'mất chuỗi/vắng, chưa chào → try (thay chào)');
+ok(A({ streak: 7 }, { lost: true }) === 'try', 'mất chuỗi ưu tiên hơn mốc/chào (không dọa người vừa quay lại)');
+ok(A({ store: { 'lk.thello': day } }, { lost: true }) === '', 'đã phát hôm nay → không phát lại clip try');
+ok(A({ store: { 'lk.tmotion': '0' } }, { lost: true }) === '', 'lost: công tắc khẩn tmotion=0 → không phát');
+ok(A({ calm: true }, { lost: true }) === '' && A({ save: true }, { lost: true }) === '', 'lost: giảm chuyển động/tiết kiệm dữ liệu → không phát');
 const ux = fs.readFileSync(fileURLToPath(new URL('../../web/js/ux1.js', import.meta.url)), 'utf8');
-ok(/TeacherHello\.auto\(.*\{ dayDone \}/.test(ux), 'ux1.js gọi TeacherHello.auto với dayDone');
+ok(/TeacherHello\.auto\(.*\{ dayDone, lost \}/.test(ux), 'ux1.js gọi TeacherHello.auto với dayDone + lost');
+ok(!/if \(!lost && window\.TPhoto/.test(ux), 'ux1.js không còn chặn clip khi lost');
 ok(/d\.p\.left === 0 && .*d\.p\.done/.test(ux), 'dayDone = kế hoạch còn 0 việc và đã xong ≥ 1 (không tính ngày trống)');
 console.log(bad ? `✗ teacher-hello-pick: ${bad}/${n} lỗi` : `✓ teacher-hello-pick: ${n} kiểm tra`); process.exit(bad ? 1 : 0);
