@@ -23,9 +23,6 @@ export function pickLang(cookie, country, al) {
   if (home && LANGS.includes(home)) return home;
   return parseAL(al).find(l => LANGS.includes(l)) || 'en';
 }
-/** Bot XEM TRƯỚC link (thẻ chia sẻ Facebook/Zalo/iMessage/Slack/…): tải URL MỘT lần từ IP máy chủ/người gửi, không phải người xem → không được chuyển theo IP (owner ở VN chia sẻ "/" ra thẻ /vi/). Googlebot/Bingbot KHÔNG nằm trong danh sách (cùng luật như người dùng – không cloaking). */
-export const PREVIEW_BOT = /facebookexternalhit|facebot|meta-externalagent|twitterbot|slackbot|slack-imgproxy|whatsapp|telegrambot|linkedinbot|discordbot|zalo|skypeuripreview|applebot|iframely|pinterestbot|redditbot/i;
-export const isPreviewBot = ua => PREVIEW_BOT.test(String(ua || ''));
 /** Đích 302, giữ query. vi kèm ?r=1: trình duyệt có thể đã lưu 301 cũ /vi/ → / (301 không hạn dùng, Chromium coi là tươi vô hạn) → không có dấu này sẽ lặp vô tận. */
 export function rootTarget(cookie, country, al, search = '') {
   const l = pickLang(cookie, country, al), s = String(search || '').replace(/^\?/, '');

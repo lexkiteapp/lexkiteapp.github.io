@@ -119,7 +119,7 @@
   // Báo lỗi: mở form trong trang ứng dụng; chỉ gửi kèm TÊN MIỀN của tab đang xem (không URL đầy đủ, không nội dung trang) – docs/REPORTS.md
   $('#report').onclick = async e => { e.preventDefault(); let dom = ''; try { const [tab] = await chrome.tabs.query({ active: true, currentWindow: true }); const u = new URL(tab && tab.url || ''); if (/^https?:$/.test(u.protocol)) dom = u.hostname; } catch (x) { /* trang nội bộ Chrome → không có tên miền */ } open('#/report/new' + (dom ? '?d=' + encodeURIComponent(dom) : '')); };
   if ($('#privacy')) $('#privacy').href = 'https://lexkite.com/' + UI_LANG + '/privacy';
-  const qrBtn = $('#showQr'); if (qrBtn) qrBtn.onclick = e => { e.preventDefault(); const box = $('#qrBox'); if (!box) return; box.hidden = !box.hidden; if (!box.hidden && !$('#qrSvg').hasChildNodes() && window.LKQR) $('#qrSvg').innerHTML = window.LKQR.svg('https://lexkite.com/' + UI_LANG + '/?utm_source=addon&utm_medium=qr&utm_campaign=popup'); };
+  const qrBtn = $('#showQr'); if (qrBtn) qrBtn.onclick = e => { e.preventDefault(); const box = $('#qrBox'); if (!box) return; box.hidden = !box.hidden; if (!box.hidden && !$('#qrSvg').hasChildNodes() && window.LKQR) $('#qrSvg').innerHTML = window.LKQR.svg('https://lexkite.com'); };
   // Trạng thái đồng bộ tài khoản (liên kết qua web app lexkite.com)
   const { linked } = await chrome.storage.local.get('linked');
   const ago = t => { const m = Math.round((Date.now() - t) / 60000); return m < 1 ? tx('vừa xong') : m < 60 ? tx('{n} phút trước', { n: m }) : m < 1440 ? tx('{n} giờ trước', { n: Math.round(m / 60) }) : tx('{n} ngày trước', { n: Math.round(m / 1440) }); };

@@ -100,7 +100,7 @@
         tiles: [[right + '/' + E.length, t('Đúng')], [mins + "'", t('Thời gian')], [hints, t('Gợi ý')]], words: E.map(e => e.word),
         more: skipped.length ? g.GameEnd.row('edit_note', t('Từ cần ôn lại') + ':', skipped.map(e => `<span lang="en">${esc(e.word)}</span> = ${esc(mean(e.src))}`).join(' · ')) : '',
         again: { label: t('Chế độ khác'), fn: () => { location.hash = '#/practice'; } }, rev: { label: t('Ôn lại'), href: '#/review', icon: 'replay' },
-        share: { label: t('Chia sẻ kết quả'), fn: async () => { const text = t('Mình giải ô chữ Lexkite hôm nay: {g}', { g: grid }); try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: 'https://lexkite.com/' + ((g.I18N && I18N.lang()) || 'en') + '/?utm_source=app&utm_medium=share&utm_campaign=crossword' }); else { await navigator.clipboard.writeText(text); g.UI.toast(t('Đã sao chép')); } } catch (x) { /* người dùng hủy */ } } } });
+        share: { label: t('Chia sẻ kết quả'), fn: async () => { const text = t('Mình giải ô chữ Lexkite hôm nay: {g}', { g: grid }); try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: location.origin + '/' }); else { await navigator.clipboard.writeText(text); g.UI.toast(t('Đã sao chép')); } } catch (x) { /* người dùng hủy */ } } } });
       practiceDone({ mode: 'crossword', src, pct });
     }
     select(0);
