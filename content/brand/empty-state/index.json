@@ -1,0 +1,93 @@
+{
+ "_doc": "Thư viện minh hoạ empty-state/lỗi (mascot Kit, 4:3, nền trong suốt). Bản CHUẨN = pilot 15/12; ảnh sau phải khớp phong cách. Tệp ở kho media m4 (không R2, không dist). Chỉ dùng Kit, không Emma/James.",
+ "items": {
+  "empty-dict-lookup": {
+   "id": "empty-dict-lookup",
+   "where": "web/js/dict-page.js (màn tra từ trống)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 16702,
+   "avif": 7674,
+   "bg": "alpha",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "4d62472c3356b00f6509a03caf1ebe40d9f137a2aa424e42cb349fb84bcf8e5b",
+    "orig": "release vimg-muse-originals: empty_pilot_4/empty-dict-lookup.png (1600x1200)"
+   },
+   "status": "standard-pilot",
+   "media": "m4 empty/empty-dict-lookup.webp|avif (chưa đẩy)"
+  },
+  "empty-no-mistakes": {
+   "id": "empty-no-mistakes",
+   "where": "web/js/mistake-page.js (không có lỗi sai)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 16584,
+   "avif": 7560,
+   "bg": "alpha",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "e0565b29a28fbcdc20df5c49278788fa11c1a85aa5f4ce3f33eeeacbd5fdb617",
+    "orig": "release vimg-muse-originals: empty_pilot_4/empty-no-mistakes.png (1600x1200)"
+   },
+   "status": "standard-pilot",
+   "media": "m4 empty/empty-no-mistakes.webp|avif (chưa đẩy)"
+  },
+  "empty-wordbook": {
+   "id": "empty-wordbook",
+   "where": "web/js/deck-page.js (sổ từ trống)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 17576,
+   "avif": 8398,
+   "bg": "alpha",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "e6d5ff0395d8e55ebca693bfbdbf5bc9cc50c3507d65ef5bca3d8ce441416983",
+    "orig": "release vimg-muse-originals: empty_pilot_4/empty-wordbook.png (1600x1200)"
+   },
+   "status": "standard-pilot",
+   "media": "m4 empty/empty-wordbook.webp|avif (chưa đẩy)"
+  },
+  "error-load-failed": {
+   "id": "error-load-failed",
+   "where": "web/js/fixer.js (lỗi tải)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13772,
+   "avif": 6838,
+   "bg": "alpha",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "0639e44bb087a3a44881bbda6fdf34d031536188a21cf3e39b8339a8273dd5d3",
+    "orig": "release vimg-muse-originals: empty_pilot_4/error-load-failed.png (1600x1200)"
+   },
+   "status": "standard-pilot",
+   "media": "m4 empty/error-load-failed.webp|avif (chưa đẩy)"
+  }
+ }
+}
