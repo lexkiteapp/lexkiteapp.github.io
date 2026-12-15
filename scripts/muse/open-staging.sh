@@ -11,10 +11,14 @@ if [ "$(code "https://api.github.com/repos/$OWNER/$NAME")" != 200 ]; then
   api -X POST https://api.github.com/user/repos -d "{\"name\":\"$NAME\",\"description\":\"Trạm trung chuyển tạm bản thu Muse (private, xoá sau khi nạp)\",\"private\":true,\"has_issues\":false,\"has_wiki\":false,\"has_projects\":false,\"auto_init\":false}" >/dev/null
   echo "✓ tạo $NAME (private)"
 fi
-if [ "$(api "https://api.github.com/repos/$OWNER/$NAME" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("private"))')" != True ]; then echo "✗ $NAME không private – dừng"; exit 1; fi
+api "https://api.github.com/repos/$OWNER/$NAME" | grep -q '"private": true' || { echo "✗ $NAME không private – dừng"; exit 1; }
 if gh secret list --repo "$MAIN" 2>/dev/null | grep -q '^MUSE_STAGING_KEY'; then echo "✓ secret MUSE_STAGING_KEY đã có (không đổi)"; exit 0; fi
 W="$(mktemp -d "${TMPDIR:-/tmp}/staging.XXXXXX")"; trap 'rm -rf "$W"' EXIT
 ssh-keygen -q -t ed25519 -N '' -C "ci-read-$NAME" -f "$W/k"
-api -X POST "https://api.github.com/repos/$OWNER/$NAME/keys" -d "$(python3 -c "import json,sys;print(json.dumps({'title':'ci-read-only','key':open(sys.argv[1]).read().strip(),'read_only':True}))" "$W/k.pub")" >/dev/null
+python3 - "$W/k.pub" "$W/body.json" <<'PY'
+import json,sys
+json.dump({'title':'ci-read-only','key':open(sys.argv[1]).read().strip(),'read_only':True},open(sys.argv[2],'w'))
+PY
+api -X POST "https://api.github.com/repos/$OWNER/$NAME/keys" -d @"$W/body.json" >/dev/null
 gh secret set MUSE_STAGING_KEY --repo "$MAIN" < "$W/k" >/dev/null
 echo "✓ deploy key CHỈ ĐỌC + secret MUSE_STAGING_KEY (khoá riêng chỉ nằm trong secret, đã xoá khỏi máy)"
