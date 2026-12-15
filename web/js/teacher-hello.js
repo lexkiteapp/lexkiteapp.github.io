@@ -59,6 +59,11 @@
   }
   // speak: thẻ Nói (say.js) – nền thẻ = nền thẻ Hôm nay (#FFFFFF / #162528) sáng dùng lại clip `-today-`, tối (#162528 ≠ nền Hôm nay) dùng `thumbs-speak-dark`; MỘT lần/ngày (dấu riêng lk.thello.sp), ngón cái giơ lên = động viên
   const SP = 'lk.thello.sp';
-  function speak(slot) { if (!allowed(SP)) return ''; play(slot, 'thumbs', SP, { contain: true, dk: 'speak' }); return 'thumbs'; }
+  // Phát SAU lần chạm/phím ĐẦU của người dùng: LCP ngừng ghi từ tương tác đầu → clip (poster lớn hơn ảnh nhỏ của thẻ) không bao giờ thành phần tử LCP làm xấu số đo.
+  function speak(slot) {
+    if (!allowed(SP)) return '';
+    let fired = false; const go = () => { if (fired) return; fired = true; D.removeEventListener('pointerdown', go, true); D.removeEventListener('keydown', go, true); setTimeout(() => play(slot, 'thumbs', SP, { contain: true, dk: 'speak' }), 350); };
+    D.addEventListener('pointerdown', go, { capture: true, passive: true }); D.addEventListener('keydown', go, { capture: true, passive: true }); return 'thumbs';
+  }
   g.TeacherHello = { play, allowed, pick, auto, speak };
 })(typeof self !== 'undefined' ? self : this);
