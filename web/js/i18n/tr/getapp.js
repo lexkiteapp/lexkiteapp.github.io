@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/tr/getapp.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.tr=Object.assign(D.tr||{},{_j9zc:"Lexkite uygulamasıyla telefonda istediğin zaman öğren",_9blg:"Gezinirken yeni kelimeleri tek dokunuşla kaydet",_5zmm:"{s} üzerinde ücretsiz",_w4qx:"Günlük çalışma hatırlatmaları doğrudan telefonunda",_avue:"Tarayıcıya ekle",_45sh:"Lexkite ile her web sayfasında kelime anlamlarını gör"});})(typeof self!=='undefined'?self:this);
