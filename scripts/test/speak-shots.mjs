@@ -65,7 +65,8 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
     r.bg = await page.evaluate(async ([a, g]) => {
       const im = new Image(); im.src = 'data:image/png;base64,' + a; await im.decode(); const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0);
       const k = 2, at = (px, py) => x.getImageData(Math.round(px * k), Math.round(py * k), 1, 1).data; let max = 0; const det = [];
-      for (const fy of [.08, .2]) for (const [fx, ox] of [[.1, -8], [.9, 8]]) { const py = g.y + g.h * fy, p = at(g.x + g.w * fx, py), q = at(ox < 0 ? g.x + ox : g.x + g.w + ox, py); for (let i = 0; i < 3; i++) max = Math.max(max, Math.abs(p[i] - q[i])); det.push([...p].slice(0, 3).join(',') + ' vs ' + [...q].slice(0, 3).join(',')); }
+      for (const fy of [.08, .2]) for (const [fx, ox] of [[.1, -8], [.9, 8]]) { if (ox < 0 && g.x < 10) continue;   // mép trái sát màn hình: không có điểm ngoài
+        const py = g.y + g.h * fy, p = at(g.x + g.w * fx, py), q = at(ox < 0 ? g.x + ox : g.x + g.w + ox, py); for (let i = 0; i < 3; i++) max = Math.max(max, Math.abs(p[i] - q[i])); det.push([...p].slice(0, 3).join(',') + ' vs ' + [...q].slice(0, 3).join(',')); }
       return { max, det };
     }, [A, box]);
     if (r.bg.max > 2) errs.push(`${tag}/${st}: nền clip lệch nền bài học ${r.bg.max}/kênh (> 2) – ${r.bg.det.join(' | ')}`);
@@ -74,7 +75,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
     await page.waitForTimeout(900);
   }
   // INP: chạm một nút trong bài lúc clip còn chạy (nói) — nút Hint/Skip của bài (chạm thật, không phải chỉ số tĩnh)
-  const tapped = await page.evaluate(() => { const bs = [...document.querySelectorAll('#lsn button, #lsn [role=button], #lsn a')].filter(b => b.offsetParent && /^\s*(hint|skip)\s*$/i.test(b.innerText || '')); const b = bs[0]; if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, n: bs.length, t: (b.innerText || b.getAttribute('aria-label') || '').slice(0, 30) }; });
+  const tapped = await page.evaluate(() => { const bs = [...document.querySelectorAll('#lsn button, #lsn [role=button], #lsn a')].filter(b => b.offsetParent && /(^|\s)(hint|skip)\s*$/i.test(b.innerText || '')); const b = bs[0]; if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, n: bs.length, t: (b.innerText || b.getAttribute('aria-label') || '').slice(0, 30) }; });
   if (tapped) { await page.touchscreen.tap(tapped.x, tapped.y).catch(() => {}); await page.waitForTimeout(900); res.tap = tapped.t; } else errs.push(`${tag}: không có nút để chạm (đo INP)`);
   await page.screenshot({ path: `${OUT}/${tag}-sau.png` });
   const m = await page.evaluate(() => ({ ...window.__m })); Object.assign(res, { inp: Math.round(m.inp), lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), long: Math.round(m.long), mp4 });
