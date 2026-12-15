@@ -64,7 +64,7 @@
 "Ngày mai: bài tiếp theo đã sẵn sàng":"Morgen: Ihre nächste Lektion ist bereit",
 "Những từ bạn hay quên":"Wörter, die Sie oft vergessen",
 "Nói câu này":"Sag das",
-"Nói hay hơn":"Bessere Formulierung",
+"Nói hay hơn":"Besser sagen",
 "Nói tên hình":"Sagen Sie, was Sie sehen",
 "Quay về trang chủ":"Zur Startseite",
 "Quiz nhanh":"Schnell-Quiz",
