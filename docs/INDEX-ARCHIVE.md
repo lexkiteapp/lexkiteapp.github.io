@@ -119,3 +119,4 @@
 - [learner-analytics-2026-12-03](reports/learner-analytics-2026-12-03.md) — phân tích người học 3/12 (D1 ẩn danh); đọc khi: chọn việc giữ chân/kích hoạt
 - [upgrade-2026-11](specs/upgrade-2026-11.md) — Spec nâng cấp toàn diện 11/2026: 12 hạng mục chủ gửi 04/11 (top bar, linh vật, nhập tài liệu, Tab mới, đầu vào, shadowing, sổ lỗi, lượt AI, 1v1, kho cộng…; đọc khi: làm bất kỳ hạng mục nào trong đó
 - [play-community-1211](specs/play-community-1211.md) — Chơi + cộng đồng 12/11: đối chuẩn Duolingo/Quizlet/Kahoot/Memrise/ELSA/Busuu/HelloTalk, 7 khoảng trống xếp theo D1/D7/D30; đọc khi làm đấu bóng ma, mini-game, bạn bè, kho bộ thẻ, sửa bài cộng đồng
+- [bg-audio](specs/bg-audio.md) — nghe nền LKBg (khóa màn hình, hẹn giờ); đọc khi: sửa nghe liên tục

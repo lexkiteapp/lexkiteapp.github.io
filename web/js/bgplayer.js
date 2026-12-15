@@ -66,7 +66,10 @@
     bg = D.visibilityState === 'hidden'; if (D.body) D.body.classList.toggle('lk-bg', bg && playing);
     try { g.dispatchEvent(new g.CustomEvent('lk-bg', { detail: { bg, playing } })); } catch (e) { /* bỏ qua */ }
   }
-  if (D && D.addEventListener) D.addEventListener('visibilitychange', onVis);
+  if (D && D.addEventListener) {
+    D.addEventListener('visibilitychange', onVis);
+    if (D.head && D.createElement) { const st = D.createElement('style'); st.textContent = 'body.lk-bg *,body.lk-bg *::before,body.lk-bg *::after{animation-play-state:paused!important}'; D.head.appendChild(st); } // nền: tạm dừng hoạt ảnh cho nhẹ pin
+  }
 
   const api = {
     RATES, SLEEP, enabled,
