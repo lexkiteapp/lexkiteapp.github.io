@@ -1,5 +1,5 @@
 # Nạp bản thu Muse (docs/MUSE.md; CI – audio-v3.yml publish khi có muse_branch; lô CSV: scripts/muse/batches.mjs).
-# HỒ SƠ NGƯỜI (không dùng UTMOS – thước TTS): cắt lặng mép → nén nhẹ → −16 LUFS ±0,6 (CÙNG hàm av3lib.encode) → mp3 mono 24 kHz 64 kbps `<khóa>-s3.mp3`
+# HỒ SƠ NGƯỜI (không dùng UTMOS – thước TTS): cắt lặng mép → nén nhẹ → −16 LUFS ±0,6 (CÙNG hàm av3lib.encode) → mp3 mono 24 kHz (AV3_BR, mặc định 64k; bulk 40k) `<khóa>-s3.mp3`
 # → cổng từng clip (av3lib.gate human=True + noise.py): WER ≤ 10 % (giữ hard), độ to sau chuẩn hoá, clipping, nhiễu nền (SNR ≥ 25 dB, noise.py), độ dài, lặng mép/giữa câu, tốc độ.
 # WER trượt → ASR thứ hai (medium.en) + so dạng nói: đồng ý với câu chữ → qua kèm lý do (muse-report.json `asr2`); đọc sai/đánh vần → KHÔNG qua, vào danh sách thu lại (`rerecord`).
 # Kết quả: res-muse.json (ok|mos|wer|M | fail:…) – tầng 'M' không tính vào cổng TB-lô TTS (merge.mjs). Trượt → không xuất bản (app giữ giọng cũ).
@@ -8,8 +8,9 @@ import argparse, json, os, re, shutil, subprocess, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 for p in ('scripts/tts-bench', 'scripts/word-audio', 'scripts/audio-v3'): sys.path.insert(0, os.path.join(ROOT, p))
-ap = argparse.ArgumentParser(); [ap.add_argument('--' + k, required=True) for k in ('in', 'plan', 'out', 'res')]; a = ap.parse_args()
+ap = argparse.ArgumentParser(); [ap.add_argument('--' + k, required=True) for k in ('in', 'plan', 'out', 'res')]; ap.add_argument('--asr1', default='small.en'); a = ap.parse_args()   # --asr1: ASR lượt 1 (bulk: base.en nhanh; trượt → small.en → medium.en – ngưỡng WER KHÔNG đổi)
 from prosody import normalize, spoken
+import asr_lib
 from asr_lib import hear
 from av3lib import gate, _wer, encode, pcm16, WER_MAX
 from noise import noise_snr, SNR_MIN
@@ -25,9 +26,20 @@ def hear2(dst):   # ASR thứ hai: Whisper medium.en (lớn hơn small.en của 
     w = dst + '.pad.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', dst, '-af', 'adelay=600:all=1,apad=pad_dur=0.6', '-ar', '16000', '-ac', '1', w], check=True)
     seg, _ = _m2.transcribe(w, language='en', beam_size=5, temperature=0.0, without_timestamps=True, condition_on_previous_text=False); os.remove(w)
     return ''.join(s.text for s in seg).strip()
+def pad_hear(m, dst):
+    w = dst + '.pad.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', dst, '-af', 'adelay=600:all=1,apad=pad_dur=0.6', '-ar', '16000', '-ac', '1', w], check=True)
+    seg, _ = m.transcribe(w, language='en', beam_size=5, temperature=0.0, without_timestamps=True, condition_on_previous_text=False); os.remove(w)
+    return ''.join(s.text for s in seg).strip()
+_sm = None
+def small():   # small.en nạp lười (chỉ khi lượt 1 nhanh trượt)
+    global _sm
+    if _sm is None: _sm = _wload('small.en')
+    return _sm
 def spelled(heard):   # "B I C Y C E": toàn chữ cái rời → người thu đánh vần thay vì đọc từ
     t = re.findall(r"[A-Za-z0-9]+", heard); return len(t) >= 3 and sum(len(w) == 1 for w in t) / len(t) >= 0.7
-os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True); res = {}; ok = n = 0; rep = {'asr2': [], 'rerecord': [], 'other': []}
+sys.path.insert(0, os.path.join(ROOT, 'scripts/cine')); from whisper_det import load as _wload
+asr_lib._model = _wload(a.asr1); _m1 = a.asr1   # ASR lượt 1
+os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True); res = {}; ok = n = 0; rep = {'ok': [], 'asr2': [], 'rerecord': [], 'other': []}
 for it in json.load(open(a.plan)):
     src = os.path.join(a.__dict__['in'], it['file'])
     if not os.path.exists(src): print('thiếu', it['file']); continue
@@ -40,6 +52,9 @@ for it in json.load(open(a.plan)):
         if not encode(pcm, dst): raise ValueError('độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP')
         x = pcm16(dst); heard = hear(dst); why = gate(t, heard, 5.0, x, orig=txt, human=True)
         wer = min(_wer(r_, heard)[0] for r_ in (t, txt))
+        if why.startswith('WER'):
+            if _m1 != 'small.en' and not spelled(heard):   # lượt 1 nhanh trượt → nghe lại bằng small.en (cổng gốc) trước khi gọi medium
+                heard = pad_hear(small(), dst); why = gate(t, heard, 5.0, x, orig=txt, human=True); wer = min(_wer(r_, heard)[0] for r_ in (t, txt))
         if why.startswith('WER'):
             if spelled(heard): rep['rerecord'].append(dict(file=it['file'], text=it['text'], heard=heard, why='đánh vần thay vì đọc từ'))
             else:
@@ -56,7 +71,7 @@ for it in json.load(open(a.plan)):
         for k in ks:
             res[k] = f'ok|5.00|{wer:.3f}|M'
             if k != ks[0]: shutil.copyfile(dst, f'{a.out}/{k}-s3.mp3')   # cùng chữ, khóa khác (Anh/Mỹ…) → cùng bản thu
-        ok += 1
-json.dump(res, open(a.res, 'w')); json.dump(rep, open(os.path.join(os.path.dirname(a.res), 'muse-report.json'), 'w'), ensure_ascii=False, indent=1)
+        ok += 1; rep['ok'].append(it['file'])
+json.dump(res, open(a.res, 'w')); json.dump(rep, open(re.sub(r'\.json$', '.report.json', a.res), 'w'), ensure_ascii=False, indent=1)
 print(f'✓ Muse: {n} tệp · đạt {ok} (qua nhờ ASR thứ hai {len(rep["asr2"])}) · trượt {n - ok} · THU LẠI {len(rep["rerecord"])} · lỗi khác {len(rep["other"])}')
 for r in rep['rerecord']: print('THU LẠI', r['file'], '|', r['text'], '|', r['heard'], '|', r['why'])
