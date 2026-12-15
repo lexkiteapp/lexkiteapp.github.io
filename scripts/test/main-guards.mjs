@@ -5,7 +5,7 @@ import { chain, MAX_BACK, fixForwardOnly } from '../ci/cheap-revert.mjs';
 import { revertNames, duplicate, revertable, openRevertPr } from '../ci/revert-pr.mjs';
 import { mainRed, pickRetry } from '../ci/main-red-retry.mjs';
 import { dupActive, dispatchOnce, fillerAllowed, yieldsToPr, queueAlert, FILLER_MAX_BUSY } from '../ci/dispatch-once.mjs';
-import { redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable, autoRuns, fullSweepDue, toCheck } from '../ci/main-red-age.mjs';
+import { needsEscalation, STALE_LABEL, redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable, autoRuns, fullSweepDue, toCheck } from '../ci/main-red-age.mjs';
 import { heavyFiles } from '../ci/heavy-rerun.mjs';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const suite = fs.readFileSync('scripts/test/suite.txt', 'utf8').split('\n').map(l => l.trim());
@@ -123,7 +123,10 @@ ok(queueAlert({ running: 17, queued: 37 }) && /KHÔNG phải thiếu runner/.tes
     ok(redCount(three) === 3 && redCount([F('success', '2026-11-24T11:00:00Z'), F('failure', '2026-11-24T10:00:00Z')]) === 0, 'redCount: số lượt đỏ liền');
     ok(firstRedRun(three).head_sha === 'b'.repeat(40) && firstRedRun([]) === null, 'firstRedRun: commit gây lỗi = lượt đỏ đầu chuỗi');
     ok(reportable(three, now3) && !reportable([F('failure', '2026-11-24T11:00:00Z'), F('success', '2026-11-24T10:00:00Z')], now3) && reportable([F('failure', '2026-11-20T00:00:00Z')], now3), 'reportable: ≥2 lượt đỏ liền (frame-consistency 24/11) hoặc > 24 giờ; 1 lượt đỏ mới thì chưa');
-    ok(hasIssue([{ title: 'main đỏ > 24 giờ: x' }], 'x'), 'issue cũ (tiêu đề > 24 giờ) vẫn khớp – không mở lặp'); }
+    { const now = Date.parse('2026-12-15T12:00:00Z'), iss = (labels = []) => ({ number: 1, labels });
+    ok(needsEscalation('2026-12-13T11:00:00Z', iss(), now) && !needsEscalation('2026-12-14T00:00:00Z', iss(), now), 'needsEscalation: đỏ > 48 giờ mới nhắc');
+    ok(!needsEscalation('2026-12-13T11:00:00Z', iss([{ name: STALE_LABEL }]), now) && !needsEscalation('2026-12-13T11:00:00Z', null, now) && !needsEscalation(null, iss(), now), 'needsEscalation: đã có nhãn main-red-stale / không issue / hết đỏ → không nhắc lặp'); }
+  ok(hasIssue([{ title: 'main đỏ > 24 giờ: x' }], 'x'), 'issue cũ (tiêu đề > 24 giờ) vẫn khớp – không mở lặp'); }
   const y = fs.readFileSync('.github/workflows/main-red-retry.yml', 'utf8'); ok(/main-red-age\.mjs/.test(y) && /issues: write/.test(y), 'workflow chạy sweep với quyền issues:write'); }
 { const { quotaSkip } = await import('../ci/guards.mjs'); const rl = { status: 403, message: 'GET /issues → 403 API rate limit exceeded for installation' };
   ok(quotaSkip('main-red', rl) && quotaSkip('budget', rl), 'hết hạn mức: main-red/budget chỉ cảnh báo');

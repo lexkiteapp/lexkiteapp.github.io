@@ -9,6 +9,6 @@
 "Thêm vào ôn tập":"Zur Wiederholung",
 "Vì sao lựa chọn của bạn sai":"Warum Ihre Wahl falsch ist",
 "Ví dụ thêm":"Weitere Beispiele",
-"Xem giải thích chi tiết":"Ausführliche Erklärung",
+"Xem giải thích chi tiết":"Vollständige Erklärung ansehen",
 });
 })(typeof self !== 'undefined' ? self : this);

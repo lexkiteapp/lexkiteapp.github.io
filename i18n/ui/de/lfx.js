@@ -1,6 +1,6 @@
 /* UI de – lfx (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
-"Bài này có vẻ quá dễ với bạn. Thử câu khó hơn (gõ thay vì chọn) để nhớ lâu hơn nhé?":"Das scheint Ihnen zu leicht zu sein. Möchten Sie schwierigere Aufgaben (tippen statt wählen), damit Sie sich die Wörter länger merken?",
+"Bài này có vẻ quá dễ với bạn. Thử câu khó hơn (gõ thay vì chọn) để nhớ lâu hơn nhé?":"Das scheint Ihnen zu leicht zu sein. Möchten Sie schwierigere Aufgaben (eingeben statt auswählen), damit Sie sich die Wörter länger merken?",
 "Bật lại":"Wieder an",
 "Chuỗi dài nhất":"Beste Serie",
 "Câu khó · +{n} XP":"Schwere Aufgabe · +{n} XP",
@@ -20,10 +20,10 @@
 "Tắt âm thanh 15 phút":"15 Min. ohne Ton",
 "Tỉ lệ đúng":"Genauigkeit",
 "Viết đúng là: {a}":"Richtige Schreibweise: {a}",
-"{n} câu đúng liền!":"{n} richtige in Folge!",
+"{n} câu đúng liền!":"{n} richtige Antworten in Folge!",
 "{n} đúng liền":"{n} in Folge",
 "Đang lên tay rồi đấy!":"Sie kommen richtig in Fahrt!",
-"Đã tạm tắt bài nghe 15 phút – câu nghe đổi sang dạng gõ nghĩa.":"Hören 15 Min. pausiert – Audioaufgaben werden zu Tippaufgaben.",
+"Đã tạm tắt bài nghe 15 phút – câu nghe đổi sang dạng gõ nghĩa.":"Hören 15 Min. pausiert – Audioaufgaben werden durch Eingabeaufgaben ersetzt.",
 "Đã tạm tắt bài nói 15 phút – làm trắc nghiệm nghĩa thay thế.":"Sprechen 15 Min. pausiert – stattdessen ein Bedeutungsquiz.",
 "Đúng rồi – chỉ sai chính tả nhỏ":"Richtig – nur ein kleiner Tippfehler",
 "Ẩn bản dịch":"Übersetzung ausblenden",

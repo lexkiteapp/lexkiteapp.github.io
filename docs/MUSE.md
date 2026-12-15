@@ -26,3 +26,6 @@ Cổng TTS (UTMOS ≥ 3,5; TB-lô tầng WER ≤ 0,03 / UTMOS ≥ 4,0) **giữ n
 - Clip trượt không vào chỉ mục (app giữ giọng cũ). Báo cáo `rerecord` in cuối log `publish` (dòng `THU LẠI`).
 
 - Chữ ghi theo âm tiết trong corpus (`BI-cy-cle`, `ad-ver-TISE-ment`): người thu đọc TỪ, nên WER so với từ ghép lại (`bicycle`) — lô F-001 lần 1 trượt oan 20+ clip vì so với dạng gạch nối.
+
+## Lô thử ngôn ngữ đích (15/12) – chỉ đo, không xuất bản
+CSV có cột `ngon_ngu` (de/es/fr/pt/ja/ko/zh) + `chu_can_doc` + `ten_tep` (gói `MUSE-GIONG_thu-30-cau-7-ngon-ngu_210`) → `plan.mjs` tạo mục `lang` (khoá = lineKey(`<lang>:muse`, chữ), tách khoá en); `ingest.py` nghe bằng Whisper đa ngữ (small → medium), WER (chữ) / CER (ja·ko·zh), cổng âm thanh người như cũ, rồi ghi `.media-out/.trial/` + bảng tóm tắt từng ngôn ngữ — KHÔNG vào `.media-out/audio` hay chỉ mục. Ngôn ngữ đạt mới làm lô lớn (cần chỉ mục riêng + công tắc, PR sau). CSV gói A (blog, en) dùng cùng cột `chu_can_doc`/`ten_tep`.

@@ -14,7 +14,7 @@ function run({ store = {}, streak = 0, ms = [7, 30], calm = false, save = false,
   g.TPhoto = { on: () => tphoto, OFF: () => false, cfg: () => ({}) };
   g.App = { streak: () => streak }; g.Core = { MILESTONES: ms };
   g.setTimeout = setTimeout; g.clearTimeout = clearTimeout; g.Date = Date;
-  vm.runInNewContext(src, g); return { auto: o => g.TeacherHello.auto(null, o) };
+  vm.runInNewContext(src, g); return { auto: o => g.TeacherHello.auto(null, o), speak: () => g.TeacherHello.speak(null), ls };
 }
 const A = (o, ctx) => { const r = run(o); return r.auto(ctx); };
 ok(A({}, { dayDone: false }) === 'hello', 'ngày thường, chưa chào → hello');
@@ -28,7 +28,18 @@ ok(A({ store: { 'lk.tmotion': '0' } }, { dayDone: true }) === '', 'công tắc k
 ok(A({ calm: true }, { dayDone: true }) === '', 'giảm chuyển động → không phát');
 ok(A({ save: true }, { dayDone: true }) === '', 'tiết kiệm dữ liệu → không phát');
 ok(A({ tphoto: false }, { dayDone: true }) === '', 'cờ tphoto tắt → không phát');
+ok(A({}, { lost: true, dayDone: false }) === 'try', 'mất chuỗi/vắng, chưa chào → try (thay chào)');
+ok(A({ streak: 7 }, { lost: true }) === 'try', 'mất chuỗi ưu tiên hơn mốc/chào (không dọa người vừa quay lại)');
+ok(A({ store: { 'lk.thello': day } }, { lost: true }) === '', 'đã phát hôm nay → không phát lại clip try');
+ok(A({ store: { 'lk.tmotion': '0' } }, { lost: true }) === '', 'lost: công tắc khẩn tmotion=0 → không phát');
+ok(A({ calm: true }, { lost: true }) === '' && A({ save: true }, { lost: true }) === '', 'lost: giảm chuyển động/tiết kiệm dữ liệu → không phát');
+const S = o => run(o).speak();
+ok(S({}) === 'thumbs', 'thẻ Nói: chưa phát hôm nay → ngón cái');
+ok(S({ store: { 'lk.thello.sp': day } }) === '', 'thẻ Nói: đã phát hôm nay → không phát lại (dấu lk.thello.sp)');
+ok(S({ store: { 'lk.thello': day } }) === 'thumbs', 'thẻ Nói độc lập dấu chào Hôm nay');
+ok(S({ store: { 'lk.tmotion': '0' } }) === '' && S({ calm: true }) === '' && S({ save: true }) === '' && S({ tphoto: false }) === '', 'thẻ Nói: tmotion=0 / giảm chuyển động / tiết kiệm dữ liệu / tắt ảnh → không phát');
 const ux = fs.readFileSync(fileURLToPath(new URL('../../web/js/ux1.js', import.meta.url)), 'utf8');
-ok(/TeacherHello\.auto\(.*\{ dayDone \}/.test(ux), 'ux1.js gọi TeacherHello.auto với dayDone');
+ok(/TeacherHello\.auto\(.*\{ dayDone, lost \}/.test(ux), 'ux1.js gọi TeacherHello.auto với dayDone + lost');
+ok(!/if \(!lost && window\.TPhoto/.test(ux), 'ux1.js không còn chặn clip khi lost');
 ok(/d\.p\.left === 0 && .*d\.p\.done/.test(ux), 'dayDone = kế hoạch còn 0 việc và đã xong ≥ 1 (không tính ngày trống)');
 console.log(bad ? `✗ teacher-hello-pick: ${bad}/${n} lỗi` : `✓ teacher-hello-pick: ${n} kiểm tra`); process.exit(bad ? 1 : 0);
