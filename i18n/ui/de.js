@@ -540,6 +540,7 @@
 "Nghe giọng Anh–Anh":"Britische Aussprache",
 "Nghe giọng Anh–Mỹ":"Amerikanische Aussprache",
 "Nghe hiểu":"Hörverstehen",
+"Nghe liên tục":"Dauerwiedergabe",
 "Nghe liên tục, khóa màn hình vẫn học":"Spielt weiter, auch wenn der Bildschirm gesperrt ist",
 "Nghe lại":"Erneut hören",
 "Nghe lại phần này":"Teil erneut hören",
@@ -1131,6 +1132,5 @@
 "✓ Đã lưu":"✓ Gespeichert",
 "✓ Đã nhớ":"✓ Verstanden",
 "✓ Đã trong sổ thẻ":"✓ In Ihrem Kartenstapel",
-"Nghe liên tục":"Dauerwiedergabe"
 });
 })(typeof self !== 'undefined' ? self : this);
