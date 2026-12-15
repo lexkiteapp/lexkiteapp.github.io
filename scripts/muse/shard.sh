@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Chia bản thu Muse thành shard (mỗi shard = một nhánh trung chuyển muse-in/<tên>) rồi gửi workflow muse-bulk.yml (docs/muse/AUDIO-HOSTING.md).
-# Nhẹ: giải nén + git push (không xử lý âm thanh trên máy). Dùng: MUSE_ROOT=$TMPDIR/muse-all bash scripts/muse/shard.sh <tầng-nhóm> <số-shard> [--dispatch <kho>]
+# Nhẹ: giải nén + git push (không xử lý âm thanh trên máy). Dùng: MUSE_ROOT=$TMPDIR/muse-all bash scripts/muse/shard.sh <tầng-nhóm> <số-shard> [--dispatch <kho>]  (env MUSE_ASR1=base.en|small.en|bench, MUSE_REF=main)
 #   tầng-nhóm: regex tiền tố lô, vd '^(F-loigiaovien|T0|T1)-' → shard theo lô CSV (≤ ~4k tệp/shard), mỗi shard chỉ chứa CSV + tệp của các lô đó.
 set -euo pipefail
 RE=${1:?regex lô}; N=${2:?số shard}; ROOT=${MUSE_ROOT:?thư mục giải nén phan*/emma_james}; DISPATCH=""; [ "${3:-}" = --dispatch ] && DISPATCH=${4:?kho (m2|m3|m5)}
@@ -14,5 +14,5 @@ for ((i = 0; i < N; i++)); do
 done
 rm -rf "$W"
 LIST=$(IFS=,; echo "${BR[*]}"); echo "nhánh: $LIST"
-[ -z "$DISPATCH" ] || curl -s -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lexkiteapp/lexkiteapp.github.io/actions/workflows/muse-bulk.yml/dispatches" -d "{\"ref\":\"main\",\"inputs\":{\"branches\":\"$LIST\",\"repo\":\"$DISPATCH\"}}" && echo "đã dispatch muse-bulk ($DISPATCH)"
+[ -z "$DISPATCH" ] || curl -s -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lexkiteapp/lexkiteapp.github.io/actions/workflows/audio-v3.yml/dispatches" -d "{\"ref\":\"${MUSE_REF:-main}\",\"inputs\":{\"muse_branches\":\"$LIST\",\"muse_repo\":\"$DISPATCH\",\"muse_asr1\":\"${MUSE_ASR1:-base.en}\"}}" && echo "đã dispatch audio-v3 muse_branches ($DISPATCH, ASR1=${MUSE_ASR1:-base.en})"
 echo "xong thì xoá nhánh: git push --delete origin ${BR[*]}"

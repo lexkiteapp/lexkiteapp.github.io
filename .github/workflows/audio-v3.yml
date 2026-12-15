@@ -19,7 +19,7 @@ on:
       muse_csv: { description: 'CSV trong repo (vd docs/muse/lo-01.csv); trống = quét mọi *.csv trong nhánh trung chuyển (nhiều lô một lần)', default: '' }
       muse_branches: { description: 'Nạp HÀNG LOẠT Muse: các nhánh trung chuyển muse-in/… cách nhau dấu phẩy, MỖI nhánh một shard song song (scripts/muse/shard.sh; docs/muse/AUDIO-HOSTING.md)', default: '' }
       muse_repo: { description: 'Kho đích của đợt hàng loạt (m2|m3|m5; kho phải state=open)', default: 'm3' }
-      muse_asr1: { description: 'ASR lượt 1 của đợt hàng loạt (base.en nhanh; trượt → small.en → medium.en, ngưỡng WER không đổi)', default: 'base.en' }
+      muse_asr1: { description: 'ASR lượt 1 của đợt hàng loạt (base.en nhanh; trượt → small.en → medium.en, ngưỡng WER không đổi). bench = đo base.en vs small.en trên shard, KHÔNG đẩy kho/chỉ mục', default: 'base.en' }
       retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
 permissions:
   contents: read
@@ -118,8 +118,20 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
           python3 scripts/audio-v3/noise.py --selftest
+      - name: Muse bench – base.en vs small.en trên shard (không xuất bản)
+        if: github.event.inputs.muse_branches != '' && github.event.inputs.muse_asr1 == 'bench'
+        timeout-minutes: 120
+        env: { BR: '${{ matrix.shard }}', AV3_BR: 40k }
+        run: |
+          [[ "$BR" =~ ^muse-in/[A-Za-z0-9._-]+$ ]] || { echo "nhánh không hợp lệ"; exit 1; }
+          git fetch -q --depth 1 origin "$BR" && mkdir .muse-in && git archive FETCH_HEAD | tar -x -C .muse-in
+          node scripts/muse/plan.mjs --scan .muse-in
+          for m in small base; do
+            s=$(date +%s); python3 scripts/muse/ingest.py --asr1 $m.en --in .muse-in --plan .muse/plan.json --out ".bench/$m/l" --res ".bench/$m/res.json" | tail -3; echo "$m.en: $(( $(date +%s) - s )) s" | tee -a .bench/time.txt
+          done
+          python3 scripts/muse/bench.py .bench/small/res.json .bench/base/res.json | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Muse hàng loạt – nạp shard (cắt lặng · −16 LUFS · cổng người · 40 kbps)
-        if: github.event.inputs.muse_branches != ''
+        if: github.event.inputs.muse_branches != '' && github.event.inputs.muse_asr1 != 'bench'
         timeout-minutes: 300
         env: { BR: '${{ matrix.shard }}', ASR1: '${{ github.event.inputs.muse_asr1 }}', IDX: '${{ strategy.job-index }}', AV3_BR: 40k }
         run: |
@@ -128,11 +140,14 @@ jobs:
           node scripts/muse/plan.mjs --scan .muse-in
           python3 scripts/muse/ingest.py --asr1 "$ASR1" --in .muse-in --plan .muse/plan.json --out .media-out/audio/l --res ".media-out/.v3/res-muse-$IDX.json"
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && github.event.inputs.muse_asr1 == 'bench'
+        with: { name: 'bench-${{ strategy.job-index }}', path: '.bench/**/*.json', retention-days: 3 }
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event.inputs.muse_asr1 != 'bench'
         with: { name: 'av3-${{ strategy.job-index }}', path: .media-out/, retention-days: 3, include-hidden-files: true }
   publish:
     needs: [plan, gen]
-    if: always() && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.muse_branch != '') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
+    if: always() && github.event.inputs.muse_asr1 != 'bench' && ((needs.plan.outputs.left != '0' && needs.gen.result != 'skipped') || (github.event_name == 'workflow_dispatch' && github.event.inputs.muse_branch != '') || (github.event_name == 'workflow_dispatch' && github.event.inputs.rollback_tier != '' && github.ref == 'refs/heads/main'))
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 70
     steps:
