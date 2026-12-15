@@ -145,6 +145,7 @@
     callpt: ['packs/tl/pt/cl.js'], // cuộc gọi pt-BR, ngoài cpack
     storyfi: ['packs/tl/fi/st.js'], // truyện ngắn fi
     storyzh: ['packs/tl/zh/st.js'], // truyện ngắn zh (cùng pipeline storyfr)
+    storyes: ['packs/tl/es/st.js'], // truyện ngắn es (cùng pipeline storyfr)
     storypt: ['packs/tl/pt/st.js'], // truyện ngắn pt-BR (cùng pipeline storyfr)
     storyfr: ['packs/tl/fr/st.js'], // truyện ngắn fr (docs/specs/target-stories.md; scripts/target/stories-pack.mjs) – nạp khi mở #/lesson/go?story=fr-…
     jakana: ['packs/tl/ja/kana-ui.js'], // bài chữ cái hiragana/katakana (japanese-course.md W1a; dữ liệu nét App.jaKana), ngoài cpack
