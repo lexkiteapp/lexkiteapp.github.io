@@ -20,9 +20,9 @@ const init = () => {   // trước khi trang chạy: số đo + móc lấy đố
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.lcp = Math.max(window.__m.lcp, e.startTime); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) { /* */ }
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__m.cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch (e) { /* */ }
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.long += e.duration; }).observe({ type: 'longtask', buffered: true }); } catch (e) { /* */ }
-  let LT = window.LessonTeacher;
-  const wrapObj = o => { if (!o || o.__spk) return o; o.__spk = 1; let m = o.mount, w = null, of = null; Object.defineProperty(o, 'mount', { configurable: true, enumerable: true, get() { if (!m) return m; if (of !== m) { of = m; const f = m; w = (...a) => { const t = f(...a); if (t) window.__lt.push(t); return t; }; w.__tph = f.__tph; } return w; }, set(f) { m = f; } }); return o; };
-  Object.defineProperty(window, 'LessonTeacher', { configurable: true, enumerable: true, get() { return LT; }, set(v) { LT = wrapObj(v); } }); if (LT) LT = wrapObj(LT);
+  // live.js tự định nghĩa lại accessor window.LessonTeacher (get/set) → bọc getter của CHÍNH nó: trả Proxy có mount ghi lại đối tượng giáo viên
+  const px = new WeakMap(), P = v => { if (!v || typeof v !== 'object') return v; if (!px.has(v)) px.set(v, new Proxy(v, { get(t, k) { const x = t[k]; if (k !== 'mount' || typeof x !== 'function') return x; const w = (...a) => { const r = x(...a); if (r) window.__lt.push(r); return r; }; w.__tph = x.__tph; return w; } })); return px.get(v); };
+  const dp = Object.defineProperty; Object.defineProperty = function (o, k, d) { if (o === window && k === 'LessonTeacher' && d && d.get) { const og = d.get; d = { ...d, get: () => P(og()) }; } return dp.call(this, o, k, d); };
 };
 for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
   const tag = `${who}-${scheme}`, res = { tag, st: {} };
