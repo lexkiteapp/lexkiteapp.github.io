@@ -117,6 +117,7 @@
   const sesArm = () => { try { const v = sesCfg(), p = v.ses_pct == null ? 50 : +v.ses_pct; if (v.ses_kill === '1' || v.ses_kill === true || v.ses === '0' || v.ses === '1' || !(p > 0 && p <= 50) || /[?&](sandbox|demo)=/.test(location.href) || navigator.webdriver || /jsdom/i.test(navigator.userAgent)) return ''; let b = ls.get('lk.sesb'); if (b == null || isNaN(+b) || +b < 0 || +b > 99) { b = String(Math.floor(Math.random() * 100)); ls.set('lk.sesb', b); } return +b < p ? 'on' : +b >= 50 && +b < 50 + p ? 'c' : ''; } catch (e) { return ''; } };
   const sesOn = () => { try { const v = sesCfg(); if (v.ses_kill === '1' || v.ses_kill === true) return false; const m = /[?&]ses=([01])\b/.exec(location.href); if (m) ls.set('lk.ses', m[1]); const o = ls.get('lk.ses'); if (o === '1' || o === '0') return o === '1'; return v.ses === '0' ? false : v.ses === '1' || v.ses === true || sesArm() === 'on'; } catch (e) { return false; } }; // 🕔 cờ ses: Phiên 5 phút, nhóm thử 50/50 như D2/D4 (lk.sesb: [0,p) on · [50,50+p) đối chứng 'c'; ses_pct mặc định 50; ses='0' tắt, '1' bật mọi người; ses_kill khẩn) – docs/specs/session-5min.md
   const sesTrack = e => { const a = sesArm(); if (a && App.habTrack) App.habTrack('ses_' + a + '_' + e); }; // đo 1 lượt/máy/ngày: _seen (vào bài học từ vựng) · _done (xong bài)
+  const lsnHab = e => { try { if (ls.get('vb.flag.lsnHab') !== '0' && App.habTrack) App.habTrack('lsn_' + e); } catch (x) { /* bỏ qua */ } }; // bỏ ngang (docs/LEARN-UX-GAP.md §4): lsn_start · lsn_done · lsn_quit = rời bài chưa xong; hit.js HAB_EV, 1 lượt/máy/ngày, chỉ đếm; tắt: vb.flag.lsnHab=0
   routes.lesson = async function (arg) {
     css(); cleanup();
     // mặt vẽ + mốc nạp theo Ý ĐỊNH (bản đồ bài cũng là trang chủ khi lesson_mix → không nạp sẵn ở đó): vào bài, hoặc vừa chạm/focus nút vào bài → câu đầu kịp mốc CI (pre)
@@ -152,6 +153,7 @@
     const prev = ls.get('lk.lsn.who'), V2 = !story && v2On(), DUO = !!story && duoOn(), who = V2 ? 'ama' : prev === 'ama' ? 'carlos' : 'ama'; if (!V2) ls.set('lk.lsn.who', who); // xen kẽ Ama / Carlos mỗi bài
     if (cardOn()) setTimeout(cardReady, 800);
     L = { v2: V2, duo: DUO, demo, items, sess: new E.Session(items, { ease: ux }), picks, pool: pool0, who: story ? 'ama' : who, t0: Date.now(), spoken: 0, kind: node.kind, story, SK, xs: !!XS || redo >= 0, s0: App.streak ? App.streak() : 0 };
+    if (!demo) { const me = L, quit = () => { if (!me.fin) { me.fin = 1; lsnHab('quit'); } }; lsnHab('start'); addEventListener('pagehide', quit); App.onCleanup(() => { removeEventListener('pagehide', quit); quit(); }); }
     if (SES && sesMeta) L.sess.tm = sesMeta; // 🕔 thích nghi Phiên (Session.tune) – dòng riêng, không nối vào dòng L = {…}
     if (window.TeacherMood) moodSub(); else if (App.loadScript) App.loadScript('js/teacher-mood.js').then(moodSub).catch(() => {});
     if (window.LKAudio && LKAudio.offline.on()) LKAudio.offline.lesson(story || items, (state.settings || {}).accent); // 📥 gói offline đang bật → cất audio bài đang học
@@ -832,6 +834,7 @@
   async function finish() {
     const s = L.sess, res = E.results(s, L.items, L.demo ? {} : state.cards), foot = $('#lsnFoot');
     if (!L.story && !L.xs && L.kind !== 'listen') sesTrack('done');
+    if (!L.demo && !L.fin) { L.fin = 1; lsnHab('done'); }
     if (foot) foot.remove();
     const CV = L.v2 && window.ST2 && ST2['lesson-complete']; // khung Stitch lesson-complete (cờ ux1); không có → màn kết cũ
     const cheer = s.accuracy >= 80 ? 'Great job!' : 'Good work. Keep going!';
