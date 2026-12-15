@@ -35,5 +35,5 @@ node scripts/test/theme-switch.mjs dist  # mọi trang tĩnh đã dựng: chốn
 node scripts/build-csp.mjs dist  # /app/: CSP script-src không 'unsafe-inline' – băm script nội tuyến của dist/app/index.html CUỐI (sau app-loader/build-hash), ghi dist/_headers (P1-5)
 # Giới hạn Cloudflare Pages miễn phí: 20.000 file/lần deploy → cảnh báo sớm (xem docs/SEO-PLAN.md §12)
 n=$(find dist -type f | wc -l | tr -d ' ')
-if [ "$n" -gt 18000 ]; then echo "✗ dist có $n file (> 18.000 – cổng an toàn docs/SEO-ARCH.md, sát giới hạn 20.000 của Cloudflare Pages) – chuyển blog sang shard riêng theo §12"; exit 1; fi
+if [ "$n" -gt 18000 ]; then echo "✗ dist có $n file (> 18.000 – cổng an toàn docs/SEO-ARCH.md, sát giới hạn 20.000 của Cloudflare Pages) – chuyển blog sang shard riêng theo §12" >&2; echo "  nhiều file nhất (2 cấp thư mục):" >&2; (cd dist && find . -type f | awk -F/ '{print $2 "/" (NF>2 ? $3 : "")}' | sort | uniq -c | sort -rn | head -12) >&2; exit 1; fi
 [ "$n" -gt 15000 ] && echo "⚠ dist có $n file – đã quá 75% giới hạn 20.000 file của Cloudflare Pages, lên kế hoạch tách shard (§12)" || echo "✓ dist: $n file (giới hạn Pages 20.000)"
