@@ -39,7 +39,7 @@ ok(/WER ≤ 10 %/.test(fs.readFileSync('docs/WORD-AUDIO.md', 'utf8')), 'docs/WOR
   ok(!fs.readdirSync('web/js/listen').some(f => f.startsWith('audio-index')), 'chỉ mục giọng đọc quay lại web/js/listen'); }
 // 6) CI nghe tệp thẳng từ gốc Pages kho media, không qua Worker audio.lexkite.com (gói Free 100k lượt/ngày – 2/11 hết hạn mức, lỗi 1027 cho cả người dùng)
 for (const f of ['scripts/sentence-asr.py', 'scripts/word-audio-asr.py', 'scripts/word-audio/asr_lib.py']) ok(!/default=['"]https:\/\/audio\.lexkite\.com/.test(fs.readFileSync(f, 'utf8')), `${f}: mặc định tải qua Worker audio.lexkite.com – dùng ORIGINS_L/ORIGINS_W (asr_lib.py)`);
-ok(/lexkite-media-2/.test(fs.readFileSync('scripts/word-audio/asr_lib.py', 'utf8')) && fs.readFileSync('workers/audio/index.js', 'utf8').includes("'https://lexkiteapp.github.io/lexkite-media-2', 'https://lexkiteapp.github.io'"), 'asr_lib.ORIGINS phải khớp ORIGINS của workers/audio/index.js');
+ok(/lexkite-media-2/.test(fs.readFileSync('scripts/word-audio/asr_lib.py', 'utf8')) && fs.readFileSync('workers/audio/index.js', 'utf8').includes("'https://lexkiteapp.github.io/lexkite-media-2', 'https://lexkiteapp.github.io/lexkite-media-3', 'https://lexkiteapp.github.io/lexkite-media-5', 'https://lexkiteapp.github.io'"), 'asr_lib.ORIGINS phải khớp ORIGINS của workers/audio/index.js');
 if (errs.length) { console.error('✗ sentence-asr:\n  ' + errs.slice(0, 20).join('\n  ')); process.exit(1); }
 console.log(`✓ sentence-asr: ${led.size} câu đã kiểm · ${s2.size} khóa -s2 · ${fk.size} câu trượt có lý do`);
 // Phiên âm từ điển → âm vị Kokoro cho phương án render lại (cùng mảng – gọi từ đây để không phải sửa dòng test dài trong package.json)
