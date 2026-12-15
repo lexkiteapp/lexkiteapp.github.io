@@ -1,7 +1,7 @@
 # ci-policy: no-concurrency – chạy tay, mỗi lượt một release khác nhau; nhóm chung sẽ huỷ lượt chờ = mất việc đăng ảnh
 # Đăng ảnh nghĩa từ ĐÃ DUYỆT (WebP/AVIF đã nén, tên <h16>.webp|avif) từ một release NHÁP lên kho media m4 – KHÔNG chấm AI, KHÔNG R2, KHÔNG vẽ.
 # Dùng khi chủ/coordinator đã duyệt ảnh bằng mắt (đường PR #3757 ngày 10/12 chạy ở máy; đây là bản chạy trên CI, key MEDIA4_DEPLOY_KEY ở secret).
-# Cách dùng: gh release create <tag> --draft + gh release upload <tag> vimg/*.webp vimg/*.avif → Actions › vimg-push › tag. Xong: URL 200 đúng gốc Pages.
+# Cách dùng: gh release create <tag> --draft + gh release upload <tag> vimg/*.webp vimg/*.avif → Actions › vimg-push › tag. Xong: HEAD 200 trên GitHub Pages của kho media (không gọi Worker prod).
 name: vimg-push
 on:
   workflow_dispatch:
@@ -30,13 +30,14 @@ jobs:
           [ -n "$K" ] || { echo "::error::thiếu secret MEDIA4_DEPLOY_KEY"; exit 1; }
           install -m 600 /dev/null "$RUNNER_TEMP/m4key" && printf '%s\n' "$K" > "$RUNNER_TEMP/m4key"
           MEDIA_KEY_M4="$RUNNER_TEMP/m4key" node scripts/media/push.mjs --src .media-out --kind img --msg "vimg-push: $TAG (run $RID)"
-      - name: Kiểm URL gốc Pages trả 200 (Pages cần ~1–2 phút)
+      - name: Kiểm 200 trên GitHub Pages của kho img (Pages cần ~1–2 phút)
         run: |
           cat > $RUNNER_TEMP/v.mjs <<'J'
           import fs from 'fs';
-          const { originUrls } = await import(process.cwd() + '/scripts/vocab-img/cdn-check.mjs');
+          const { loadRepos, servingRepos } = await import(process.cwd() + '/scripts/lib/media-repos.mjs');
+          const pages = servingRepos(loadRepos(), 'img').map(r => 'https://lexkiteapp.github.io/' + r.repo.split('/')[1]);
           const fl = fs.readdirSync('.media-out/vimg'); let bad = [];
-          for (let t = 0; t < 6; t++) { bad = []; for (const f of fl) { const us = originUrls(`https://media.lexkite.com/vimg/${f}`); let ok = false; for (const u of us) { try { if ((await fetch(u, { method: 'HEAD' })).ok) { ok = true; break; } } catch {} } if (!ok) bad.push(f); } if (!bad.length) break; await new Promise(r => setTimeout(r, 30000)); }
-          console.log(`✓ ${fl.length - bad.length}/${fl.length} có trên CDN gốc`); if (bad.length) { console.error('thiếu:', bad.slice(0, 20).join(' ')); process.exit(1); }
+          for (let t = 0; t < 6; t++) { bad = []; for (const f of fl) { let ok = false; for (const o of pages) { try { if ((await fetch(`${o}/vimg/${f}`, { method: 'HEAD' })).ok) { ok = true; break; } } catch {} } if (!ok) bad.push(f); } if (!bad.length) break; await new Promise(r => setTimeout(r, 30000)); }
+          console.log(`✓ ${fl.length - bad.length}/${fl.length} có trên GitHub Pages của kho media`); if (bad.length) { console.error('thiếu:', bad.slice(0, 20).join(' ')); process.exit(1); }
           J
           node $RUNNER_TEMP/v.mjs
