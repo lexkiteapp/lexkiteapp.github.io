@@ -17,7 +17,7 @@ const browser = apiOffline(await chromium.launch({ channel: 'chrome' }).catch(()
 const init = () => {   // trước khi trang chạy: số đo + móc lấy đối tượng LessonTeacher.mount (gói nạp lười, có thể gán LessonTeacher trước/sau khi bọc mount)
   window.__m = { lcp: 0, cls: 0, long: 0, inp: 0 }; window.__lt = [];
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (e.interactionId) window.__m.inp = Math.max(window.__m.inp, e.duration); }).observe({ type: 'event', durationThreshold: 16, buffered: true }); } catch (e) { /* */ }
-  try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.lcp = Math.max(window.__m.lcp, e.startTime); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) { /* */ }
+  try { new PerformanceObserver(l => { for (const e of l.getEntries()) { window.__m.lcp = Math.max(window.__m.lcp, e.startTime); const n = e.element; window.__m.lcpEl = (n ? n.tagName + (n.className && n.className.baseVal === undefined ? '.' + String(n.className).slice(0, 40) : '') : '?') + ' ' + (e.url || '').slice(-50) + ' @' + Math.round(e.startTime); } }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) { /* */ }
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__m.cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch (e) { /* */ }
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.long += e.duration; }).observe({ type: 'longtask', buffered: true }); } catch (e) { /* */ }
   // live.js tự định nghĩa lại accessor window.LessonTeacher (get/set) → bọc getter của CHÍNH nó: trả Proxy có mount ghi lại đối tượng giáo viên
@@ -69,6 +69,15 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
         const py = g.y + g.h * fy, p = at(g.x + g.w * fx, py), q = at(ox < 0 ? g.x + ox : g.x + g.w + ox, py); for (let i = 0; i < 3; i++) max = Math.max(max, Math.abs(p[i] - q[i])); det.push([...p].slice(0, 3).join(',') + ' vs ' + [...q].slice(0, 3).join(',')); }
       return { max, det };
     }, [A, box]);
+    // viền hộp: quét HÀNG (mép trái, ngay dưới mép trên khung, trên đầu nhân vật) và CỘT (mép trên) qua nền bài học; lệch so điểm chuẩn ngoài khung > 2/kênh = lộ viền
+    r.edge = await page.evaluate(async ([a, g]) => {
+      const im = new Image(); im.src = 'data:image/png;base64,' + a; await im.decode(); const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0);
+      const k = 2, at = (px, py) => x.getImageData(Math.round(px * k), Math.round(py * k), 1, 1).data; let rowMax = 0, colMax = 0, rowAt = null, colAt = null;
+      for (const fy of [.04, .08, .12]) { const py = g.y + g.h * fy, ref = at(4, py); for (let px = 6; px < g.x + g.w * .25; px += 1) { const p = at(px, py); const d = Math.max(Math.abs(p[0] - ref[0]), Math.abs(p[1] - ref[1]), Math.abs(p[2] - ref[2])); if (d > rowMax) { rowMax = d; rowAt = [px, Math.round(py)]; } } }
+      for (const fx of [.08, .15, .22]) { const px = g.x + g.w * fx, ref = at(px, g.y - 12); for (let py = g.y - 10; py < g.y + g.h * .15; py += 1) { const p = at(px, py); const d = Math.max(Math.abs(p[0] - ref[0]), Math.abs(p[1] - ref[1]), Math.abs(p[2] - ref[2])); if (d > colMax) { colMax = d; colAt = [Math.round(px), py]; } } }
+      return { rowMax, rowAt, colMax, colAt, rect: [g.x, g.y, g.w, g.h].map(Math.round) };
+    }, [A, box]);
+    if (r.edge.rowMax > 2 || r.edge.colMax > 2) errs.push(`${tag}/${st}: viền hộp lộ (mép trái Δ${r.edge.rowMax} @${r.edge.rowAt}, mép trên Δ${r.edge.colMax} @${r.edge.colAt}, khung ${r.edge.rect})`);
     if (r.bg.max > 2) errs.push(`${tag}/${st}: nền clip lệch nền bài học ${r.bg.max}/kênh (> 2) – ${r.bg.det.join(' | ')}`);
     const g = r.geom; if (g && (Math.abs(g.dx) > 2 || Math.abs(g.dy) > 2 || Math.abs(g.dw) > 2 || Math.abs(g.dh) > 2)) errs.push(`${tag}/${st}: clip lệch khung ảnh ${JSON.stringify(g)}`);
     await page.evaluate(() => { const v = document.querySelector('#lsn video.tph-vid'); if (v) v.play().catch(() => {}); });
@@ -78,7 +87,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
   const tapped = await page.evaluate(() => { const bs = [...document.querySelectorAll('#lsn button, #lsn [role=button], #lsn a')].filter(b => b.offsetParent && /(^|\s)(hint|skip)\s*$/i.test(b.innerText || '')); const b = bs[0]; if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, n: bs.length, t: (b.innerText || b.getAttribute('aria-label') || '').slice(0, 30) }; });
   if (tapped) { await page.touchscreen.tap(tapped.x, tapped.y).catch(() => {}); await page.waitForTimeout(900); res.tap = tapped.t; } else errs.push(`${tag}: không có nút để chạm (đo INP)`);
   await page.screenshot({ path: `${OUT}/${tag}-sau.png` });
-  const m = await page.evaluate(() => ({ ...window.__m })); Object.assign(res, { inp: Math.round(m.inp), lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), long: Math.round(m.long), mp4 });
+  const m = await page.evaluate(() => ({ ...window.__m })); Object.assign(res, { lcpEl: m.lcpEl, inp: Math.round(m.inp), lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), long: Math.round(m.long), mp4 });
   if (m.inp > 200) errs.push(`${tag}: INP ${Math.round(m.inp)} ms > 200`);
   if (m.cls > res.truoc.cls + 0.01) errs.push(`${tag}: CLS tăng (${res.truoc.cls} → ${+m.cls.toFixed(4)})`);
   for (const [f, sz] of Object.entries(mp4)) if (sz > 230e3) errs.push(`${tag}: ${f} ${sz} B > 230 KB`);
@@ -88,8 +97,8 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
 }
 await browser.close();
 fs.writeFileSync(`${OUT}/metrics.json`, JSON.stringify({ errs, rows }, null, 1));
-const line = (r, st) => { const s = r.st && r.st[st] || {}; return `| ${r.tag} | ${st} | ${s.played} | ${s.t_play_ms ?? ''} ms | ${s.geom ? [s.geom.dx, s.geom.dy, s.geom.dw, s.geom.dh].join(', ') : '–'} | ${s.bg ? 'Δ' + s.bg.max : '–'} | ${r.inp ?? '–'} | ${r.truoc ? r.truoc.lcp + '→' + r.lcp : '–'} | ${r.truoc ? r.truoc.cls + '→' + r.cls : '–'} | ${r.mp4 ? Object.entries(r.mp4).filter(([f]) => f.includes('-' + st + '-')).map(([f, n]) => n).join('/') : '–'} |`; };
-fs.writeFileSync(`${OUT}/report.md`, `# Clip speak/attentive trong bài học (390×844)\n\n| ca | clip | phát | t_play | lệch khung (dx,dy,dw,dh) | nền clip↔bài (max /kênh) | INP | LCP trước→sau | CLS trước→sau | byte clip |\n|---|---|---|---|---|---|---|---|---|---|\n${rows.flatMap(r => STATES.map(st => line(r, st))).join('\n')}\n\n${errs.length ? 'Lỗi:\n' + errs.map(e => '- ' + e).join('\n') : 'Không lỗi.'}\n`);
+const line = (r, st) => { const s = r.st && r.st[st] || {}; return `| ${r.tag} | ${st} | ${s.played} | ${s.t_play_ms ?? ''} ms | ${s.geom ? [s.geom.dx, s.geom.dy, s.geom.dw, s.geom.dh].join(', ') : '–'} | ${s.bg ? 'Δ' + s.bg.max : '–'} / viền ${s.edge ? 'trái Δ' + s.edge.rowMax + ', trên Δ' + s.edge.colMax : '–'} | ${r.inp ?? '–'} | ${r.truoc ? r.truoc.lcp + '→' + r.lcp : '–'} | ${r.truoc ? r.truoc.cls + '→' + r.cls : '–'} | ${r.mp4 ? Object.entries(r.mp4).filter(([f]) => f.includes('-' + st + '-')).map(([f, n]) => n).join('/') : '–'} |`; };
+fs.writeFileSync(`${OUT}/report.md`, `# Clip speak/attentive trong bài học (390×844)\n\n| ca | clip | phát | t_play | lệch khung (dx,dy,dw,dh) | nền clip↔bài (phải) / viền trái, trên | INP | LCP trước→sau | CLS trước→sau | byte clip |\n|---|---|---|---|---|---|---|---|---|---|\n${rows.flatMap(r => STATES.map(st => line(r, st))).join('\n')}\n\nLCP sau – phần tử: ${rows.map(r => r.tag + ': ' + r.lcpEl).join(' · ')}\n\n${errs.length ? 'Lỗi:\n' + errs.map(e => '- ' + e).join('\n') : 'Không lỗi.'}\n`);
 console.log(fs.readFileSync(`${OUT}/report.md`, 'utf8'));
 if (errs.length) { console.error(`✗ speak-shots: ${errs.length} lỗi`); process.exit(1); }
 console.log('✓ speak-shots OK');
