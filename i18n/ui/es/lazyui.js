@@ -335,6 +335,7 @@
 "Hôm nay: {n} từ":"Hoy: {n} palabras",
 "Hôm qua":"Ayer",
 "Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!":"Ayer no estudiaste, pero Lexkite usó automáticamente 1 protector de racha para mantener tu racha de 🔥{n} días.",
+"Hẹn giờ tắt":"Temporizador",
 "Hết 20 phút!":"¡Se acabó el tiempo (20 minutos)!",
 "Hết 40 phút – hãy phân tích bài viết của bạn!":"Se acabó el tiempo (40 minutos): ¡analiza tu ensayo ahora!",
 "Học bài này →":"Estudia esta lección →",
@@ -561,6 +562,7 @@
 "Nghe cả bài":"Reproducir todo",
 "Nghe hoặc đọc 1 bài":"Escuchar o leer 1 pasaje",
 "Nghe kỹ…":"Escucha con atención…",
+"Nghe liên tục":"Escucha continua",
 "Nghe mẫu":"Escuchar modelo",
 "Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.":"Escucha una frase corta y repítela de inmediato: entrena reflejos naturales al hablar.",
 "Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học":"Escuchar sin conexión: descarga unas {n} palabras comunes y tu lección actual",
@@ -918,6 +920,7 @@
 "{n} lỗi chưa xem lại":"{n} errores a revisar",
 "{n} ngày liên tiếp":"Racha de {n} días",
 "{n} ngữ cảnh":"{n} contextos",
+"{n} phút":"{n} min",
 "{n} phút (≈{xp} XP)":"{n} min (≈{xp} XP)",
 "{n} phần":"{n} partes",
 "{n} tình huống":"{n} situaciones",
@@ -1095,8 +1098,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimación automática basada en la densidad de palabras académicas, colocaciones, palabras de enlace, variedad léxica y repetición, solo como referencia, no como sustituto de un examinador.",
 "Ủng hộ":"A favor",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Otra vez” = no pudiste recordarla → la tarjeta vuelve al paso de aprendizaje (1 min) y su estabilidad cae. “Difícil” = lo recordaste con esfuerzo → el intervalo crece sólo un poco. Responde honestamente: FSRS utiliza esto para crear el mejor cronograma para ti.",
-"Nghe liên tục":"Escucha continua",
-"Hẹn giờ tắt":"Temporizador",
-"{n} phút":"{n} min"
 });
 })(typeof self !== 'undefined' ? self : this);

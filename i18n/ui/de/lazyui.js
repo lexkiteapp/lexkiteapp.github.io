@@ -335,6 +335,7 @@
 "Hôm nay: {n} từ":"Heute: {n} Wörter",
 "Hôm qua":"Gestern",
 "Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!":"Sie haben gestern nicht gelernt, aber Lexkite hat automatisch 1 Serienschutz verwendet, um Ihre 🔥{n}-Tage-Serie zu retten!",
+"Hẹn giờ tắt":"Schlaftimer",
 "Hết 20 phút!":"Die Zeit ist abgelaufen (20 Minuten)!",
 "Hết 40 phút – hãy phân tích bài viết của bạn!":"Die Zeit ist abgelaufen (40 Minuten) – analysieren Sie jetzt Ihren Aufsatz!",
 "Học bài này →":"Diese Lektion lernen →",
@@ -561,6 +562,7 @@
 "Nghe cả bài":"Alles abspielen",
 "Nghe hoặc đọc 1 bài":"1 Lesetext anhören oder lesen",
 "Nghe kỹ…":"Genau zuhören…",
+"Nghe liên tục":"Dauerwiedergabe",
 "Nghe mẫu":"Muster anhören",
 "Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.":"Hören Sie einen kurzen Satz und sprechen Sie ihn sofort nach – trainieren Sie natürliche Hör- und Sprechreflexe.",
 "Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học":"Offline hören: etwa {n} häufige Wörter und Ihre aktuelle Lektion herunterladen",
@@ -918,6 +920,7 @@
 "{n} lỗi chưa xem lại":"{n} Fehler zur Wiederholung",
 "{n} ngày liên tiếp":"{n} Tage in Folge",
 "{n} ngữ cảnh":"{n} Kontexte",
+"{n} phút":"{n} Min.",
 "{n} phút (≈{xp} XP)":"{n} Min. (≈{xp} XP)",
 "{n} phần":"{n} Teile",
 "{n} tình huống":"{n} Situationen",
@@ -1095,8 +1098,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Automatische Schätzung anhand des Anteils akademischer Wörter, der Kollokationen, Bindewörter, Wortschatzvielfalt und Wiederholungen – nur zur Orientierung, kein Ersatz für eine prüfende Person.",
 "Ủng hộ":"Dafür",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"„Nochmal“ = Sie konnten sich nicht daran erinnern → die Karteikarte geht zurück zum Lernschritt (1 Min.) und ihre Stabilität sinkt. „Schwer“ = Sie haben sich nur mit Mühe daran erinnert → das Intervall verlängert sich nur wenig. Antworten Sie ehrlich – FSRS nutzt dies, um Ihren Wiederholungsplan zu optimieren.",
-"Nghe liên tục":"Dauerwiedergabe",
-"Hẹn giờ tắt":"Schlaftimer",
-"{n} phút":"{n} Min."
 });
 })(typeof self !== 'undefined' ? self : this);

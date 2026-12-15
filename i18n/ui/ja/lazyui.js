@@ -335,6 +335,7 @@
 "Hôm nay: {n} từ":"今日: {n} 語",
 "Hôm qua":"昨日",
 "Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!":"昨日は学習しませんでしたが、Lexkite が自動でストリークフリーズを1回使い、🔥{n}日のストリークを守りました！",
+"Hẹn giờ tắt":"スリープタイマー",
 "Hết 20 phút!":"時間切れ（20分）！",
 "Hết 40 phút – hãy phân tích bài viết của bạn!":"時間切れ (40 分) – 今すぐエッセイを分析してください!",
 "Học bài này →":"このレッスンを学習する →",
@@ -561,6 +562,7 @@
 "Nghe cả bài":"すべて再生",
 "Nghe hoặc đọc 1 bài":"1 節を聞くか読む",
 "Nghe kỹ…":"よく聞いて…",
+"Nghe liên tục":"連続再生",
 "Nghe mẫu":"お手本を聞く",
 "Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.":"短い文を聞いてすぐにシャドーイング – ネイティブのようなスピーキング反射を鍛えましょう。",
 "Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học":"オフライン再生：よく使う約 {n} 語と学習中のレッスンをダウンロード",
@@ -918,6 +920,7 @@
 "{n} lỗi chưa xem lại":"{n} 個の間違いを確認してください",
 "{n} ngày liên tiếp":"{n}日連続",
 "{n} ngữ cảnh":"{n} コンテキスト",
+"{n} phút":"{n}分",
 "{n} phút (≈{xp} XP)":"{n}分（≈{xp} XP）",
 "{n} phần":"{n} パート",
 "{n} tình huống":"{n} シチュエーション",
@@ -1095,8 +1098,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"学術的な単語の密度、連語、接続単語、語彙の多様性、反復に基づいた自動推定 - 参考のみであり、試験官の代わりとなるものではありません。",
 "Ủng hộ":"賛成",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"「もう一度」 = 思い出せなかった → カードは学習ステップ (1 分) に戻り、安定性が低下します。 「難しい」＝頑張って思い出した→間隔が少しだけ伸びる。正直に答えてください – FSRS はこれを使用して、お客様に最適なスケジュールを作成します。",
-"Nghe liên tục":"連続再生",
-"Hẹn giờ tắt":"スリープタイマー",
-"{n} phút":"{n}分"
 });
 })(typeof self !== 'undefined' ? self : this);

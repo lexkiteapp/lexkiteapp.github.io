@@ -335,6 +335,7 @@
 "Hôm nay: {n} từ":"今天：{n} 字",
 "Hôm qua":"昨天",
 "Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!":"你昨天没有学习，但 Lexkite 已自动使用 1 次连胜保护，保住了你的 🔥{n} 天连胜！",
+"Hẹn giờ tắt":"定时关闭",
 "Hết 20 phút!":"时间到了（20分钟）！",
 "Hết 40 phút – hãy phân tích bài viết của bạn!":"时间到了（40 分钟）——现在就分析你的论文！",
 "Học bài này →":"学习本课→",
@@ -561,6 +562,7 @@
 "Nghe cả bài":"全部播放",
 "Nghe hoặc đọc 1 bài":"听或读 1 段文章",
 "Nghe kỹ…":"仔细听…",
+"Nghe liên tục":"连续播放",
 "Nghe mẫu":"听示范",
 "Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.":"听一个短句并立即跟读 – 训练母语般的听说反应。",
 "Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học":"离线收听：下载约 {n} 个常用词和当前课程",
@@ -918,6 +920,7 @@
 "{n} lỗi chưa xem lại":"{n} 需要检查的错误",
 "{n} ngày liên tiếp":"连续 {n} 天",
 "{n} ngữ cảnh":"{n} 上下文",
+"{n} phút":"{n} 分钟",
 "{n} phút (≈{xp} XP)":"{n} 分钟（≈{xp} XP）",
 "{n} phần":"{n} 个部分",
 "{n} tình huống":"{n} 个情景",
@@ -1095,8 +1098,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"基于学术单词密度、搭配、连接词、词汇多样性和重复的自动估计——仅供参考，不能替代考官。",
 "Ủng hộ":"支持",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“再次”=你无法回忆起它→卡片返回到学习步骤（1分钟）并且其稳定性下降。 “难”=你费了很大力气才回忆起来→间隔只增长了一点点。诚实回答 – FSRS 使用此为您制定最佳时间表。",
-"Nghe liên tục":"连续播放",
-"Hẹn giờ tắt":"定时关闭",
-"{n} phút":"{n} 分钟"
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -335,6 +335,7 @@
 "Hôm nay: {n} từ":"Bugün: {n} kelime",
 "Hôm qua":"Dün",
 "Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!":"Dün çalışmayı kaçırdınız, ancak Lexkite 🔥{n} günlük serinizi korumak için otomatik olarak 1 seri dondurma kullandı!",
+"Hẹn giờ tắt":"Uyku zamanlayıcı",
 "Hết 20 phút!":"Süre doldu (20 dakika)!",
 "Hết 40 phút – hãy phân tích bài viết của bạn!":"Süre doldu (40 dakika) – makalenizi şimdi analiz edin!",
 "Học bài này →":"Bu dersi inceleyin →",
@@ -561,6 +562,7 @@
 "Nghe cả bài":"Tümünü dinle",
 "Nghe hoặc đọc 1 bài":"1 pasajı dinleyin veya okuyun",
 "Nghe kỹ…":"Dikkatlice dinleyin…",
+"Nghe liên tục":"Sürekli dinle",
 "Nghe mẫu":"Örneği dinle",
 "Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.":"Kısa bir cümle dinleyin ve hemen gölgeleyin – doğal konuşma refleksleri kazanın.",
 "Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học":"Çevrimdışı dinleme: yaklaşık {n} yaygın kelimeyi ve mevcut dersini indir",
@@ -918,6 +920,7 @@
 "{n} lỗi chưa xem lại":"İncelenecek {n} hata var",
 "{n} ngày liên tiếp":"{n} gün üst üste",
 "{n} ngữ cảnh":"{n} bağlamlar",
+"{n} phút":"{n} dk",
 "{n} phút (≈{xp} XP)":"{n} dk (≈{xp} XP)",
 "{n} phần":"{n} bölüm",
 "{n} tình huống":"{n} durum",
@@ -1095,8 +1098,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Akademik kelime yoğunluğuna, sıralamalara, bağlantılı kelimelere, sözcük çeşitliliğine ve tekrara dayalı otomatik tahmin; yalnızca referans amaçlıdır, sınav yapan kişinin yerine geçmez.",
 "Ủng hộ":"Lehte",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"Tekrar\" = hatırlayamadınız → kart öğrenme adımına (1 dakika) geri döner ve kararlılığı düşer. “Zor” = çaba harcayarak hatırladınız → aralık sadece biraz uzuyor. Dürüstçe cevap verin – FSRS bunu sizin için en iyi programı oluşturmak için kullanır.",
-"Nghe liên tục":"Sürekli dinle",
-"Hẹn giờ tắt":"Uyku zamanlayıcı",
-"{n} phút":"{n} dk"
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -335,6 +335,7 @@
 "Hôm nay: {n} từ":"Aujourd'hui : {n} mots",
 "Hôm qua":"Hier",
 "Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!":"Vous n’avez pas étudié hier, mais Lexkite a utilisé automatiquement 1 gel de série pour conserver votre série de 🔥{n} jours !",
+"Hẹn giờ tắt":"Minuterie",
 "Hết 20 phút!":"Le temps est écoulé (20 minutes) !",
 "Hết 40 phút – hãy phân tích bài viết của bạn!":"Le temps est écoulé (40 minutes) – analysez votre essai maintenant !",
 "Học bài này →":"Étudier cette leçon →",
@@ -561,6 +562,7 @@
 "Nghe cả bài":"Tout écouter",
 "Nghe hoặc đọc 1 bài":"Écoutez ou lisez 1 passage",
 "Nghe kỹ…":"Écoutez attentivement…",
+"Nghe liên tục":"Écoute continue",
 "Nghe mẫu":"Écouter le modèle",
 "Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.":"Écoutez une courte phrase et répétez-la immédiatement – entraînez vos réflexes oraux naturels.",
 "Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học":"Écoute hors ligne : télécharger environ {n} mots courants et votre leçon en cours",
@@ -918,6 +920,7 @@
 "{n} lỗi chưa xem lại":"{n} erreurs à examiner",
 "{n} ngày liên tiếp":"Série de {n} jours",
 "{n} ngữ cảnh":"{n} contextes",
+"{n} phút":"{n} min",
 "{n} phút (≈{xp} XP)":"{n} min (≈{xp} XP)",
 "{n} phần":"{n} parties",
 "{n} tình huống":"{n} situations",
@@ -1095,8 +1098,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimation automatique basée sur la densité des mots académiques, les collocations, les mots de liaison, la variété lexicale et la répétition – à titre de référence uniquement et ne remplace pas un examinateur.",
 "Ủng hộ":"Pour",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"« Encore » = impossible de le rappeler → la carte repasse à l'étape d'apprentissage (1 min) et sa stabilité chute. « Difficile » = vous l'avez rappelé avec effort → l'intervalle ne s'allonge qu'un peu. Répondez honnêtement : le FSRS utilise cela pour établir le meilleur horaire pour vous.",
-"Nghe liên tục":"Écoute continue",
-"Hẹn giờ tắt":"Minuterie",
-"{n} phút":"{n} min"
 });
 })(typeof self !== 'undefined' ? self : this);

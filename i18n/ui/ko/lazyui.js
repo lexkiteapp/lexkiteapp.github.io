@@ -335,6 +335,7 @@
 "Hôm nay: {n} từ":"오늘: {n} 단어",
 "Hôm qua":"어제",
 "Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!":"어제 학습하지 않았지만 Lexkite가 연속 학습 보호 1회를 자동으로 사용해 🔥{n}일 연속 기록을 지켰어요!",
+"Hẹn giờ tắt":"취침 타이머",
 "Hết 20 phút!":"시간이 다 됐어요(20분)!",
 "Hết 40 phút – hãy phân tích bài viết của bạn!":"시간이 다 됐어요(40분) – 지금 에세이를 분석해보세요!",
 "Học bài này →":"이 수업을 공부하세요 →",
@@ -561,6 +562,7 @@
 "Nghe cả bài":"전체 듣기",
 "Nghe hoặc đọc 1 bài":"1개의 구절을 듣거나 읽으세요",
 "Nghe kỹ…":"집중해서 듣기…",
+"Nghe liên tục":"연속 재생",
 "Nghe mẫu":"원어민 발음 듣기",
 "Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.":"짧은 문장을 듣고 즉시 섀도잉하여 원어민처럼 자연스러운 스피킹 반사신경을 기르세요.",
 "Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học":"오프라인 듣기: 자주 쓰는 단어 약 {n}개와 현재 레슨 다운로드",
@@ -918,6 +920,7 @@
 "{n} lỗi chưa xem lại":"{n} 검토할 실수",
 "{n} ngày liên tiếp":"{n}일 연속",
 "{n} ngữ cảnh":"{n} 컨텍스트",
+"{n} phút":"{n}분",
 "{n} phút (≈{xp} XP)":"{n}분 (≈{xp} XP)",
 "{n} phần":"{n}개 파트",
 "{n} tình huống":"상황 {n}개",
@@ -1095,8 +1098,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"학문적 단어 밀도, 연어, 연결 단어, 어휘 다양성 및 반복을 기반으로 한 자동 추정 – 참고용일 뿐 시험관을 대신할 수는 없습니다.",
 "Ủng hộ":"찬성",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“다시” = 기억할 수 없음 → 카드가 학습 단계(1분)로 돌아가고 안정성이 떨어집니다. “어려움” = 노력해서 기억해낸 것 → 간격이 약간만 늘어납니다. 솔직하게 답변하세요. FSRS는 이를 활용하여 귀하에게 가장 적합한 일정을 계획합니다.",
-"Nghe liên tục":"연속 재생",
-"Hẹn giờ tắt":"취침 타이머",
-"{n} phút":"{n}분"
 });
 })(typeof self !== 'undefined' ? self : this);

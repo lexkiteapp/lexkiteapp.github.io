@@ -335,6 +335,7 @@
 "Hôm nay: {n} từ":"Hari ini: {n} kata-kata",
 "Hôm qua":"Kemarin",
 "Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!":"Kemarin kamu tidak belajar, tetapi Lexkite otomatis memakai 1 pembeku rentetan untuk menjaga rentetan 🔥{n} harimu!",
+"Hẹn giờ tắt":"Timer tidur",
 "Hết 20 phút!":"Waktu habis (20 menit)!",
 "Hết 40 phút – hãy phân tích bài viết của bạn!":"Waktunya habis (40 menit) – analisis esai Anda sekarang!",
 "Học bài này →":"Pelajari pelajaran ini →",
@@ -561,6 +562,7 @@
 "Nghe cả bài":"Putar semua",
 "Nghe hoặc đọc 1 bài":"Dengarkan atau baca 1 bagian",
 "Nghe kỹ…":"Dengarkan baik-baik…",
+"Nghe liên tục":"Putar terus",
 "Nghe mẫu":"Dengar contoh",
 "Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.":"Dengarkan kalimat pendek lalu tirukan segera – latih refleks berbicara alami seperti penutur asli.",
 "Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học":"Dengar offline: unduh sekitar {n} kata umum dan pelajaranmu saat ini",
@@ -918,6 +920,7 @@
 "{n} lỗi chưa xem lại":"{n} kesalahan untuk ditinjau",
 "{n} ngày liên tiếp":"{n} hari berturut-turut",
 "{n} ngữ cảnh":"{n} konteks",
+"{n} phút":"{n} mnt",
 "{n} phút (≈{xp} XP)":"{n} mnt (≈{xp} XP)",
 "{n} phần":"{n} bagian",
 "{n} tình huống":"{n} situasi",
@@ -1095,8 +1098,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Perkiraan otomatis berdasarkan kepadatan kata akademis, kolokasi, kata penghubung, variasi leksikal, dan pengulangan – hanya untuk referensi, bukan pengganti penguji.",
 "Ủng hộ":"Mendukung",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Lagi” = Anda tidak dapat mengingatnya → kartu kembali ke langkah pembelajaran (1 menit) dan stabilitasnya menurun. “Sulit” = Anda mengingatnya dengan susah payah → intervalnya hanya bertambah sedikit. Jawab dengan jujur ​​– FSRS menggunakan ini untuk membuat jadwal terbaik untuk Anda.",
-"Nghe liên tục":"Putar terus",
-"Hẹn giờ tắt":"Timer tidur",
-"{n} phút":"{n} mnt"
 });
 })(typeof self !== 'undefined' ? self : this);
