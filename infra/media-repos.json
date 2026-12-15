@@ -37,8 +37,10 @@
    "kinds": [
     "audio"
    ],
-   "state": "planned",
-   "_note": "tạo khi m2 ≥ 70 % (docs/STORAGE.md §Mở kho mới): repo public + Pages legacy main/, deploy key → secret MEDIA3_DEPLOY_KEY, thêm vào ORIGINS Worker lexkite-audio, đăng ký infra/resources.json"
+   "state": "full",
+   "since": "2026-12-15",
+   "deploy_key_secret": "MEDIA3_DEPLOY_KEY",
+   "_note": "kho âm thanh Muse (docs/muse/AUDIO-HOSTING.md): F+T0+T1. state=full = KHÔNG tự nhận tệp mới (pickRepo), vẫn phục vụ + sao lưu; chỉ đợt Muse đẩy vào bằng `push.mjs --repo m3`. Tạo 15/12 bằng scripts/media/open-repo.sh"
   },
   {
    "id": "m5",
@@ -48,8 +50,10 @@
    "kinds": [
     "audio"
    ],
-   "state": "planned",
-   "_note": "kho âm thanh thứ 2 cho bản thu Muse (docs/muse/AUDIO-HOSTING.md): T3 → m5, T2 → m3, F+T0+T1 → m2. m4 đã là kho ảnh nên số 5. Mở bằng scripts/media/open-repo.sh 5 rồi state=open"
+   "state": "full",
+   "since": "2026-12-15",
+   "deploy_key_secret": "MEDIA5_DEPLOY_KEY",
+   "_note": "kho âm thanh Muse thứ 2 (docs/muse/AUDIO-HOSTING.md): T2+T3. state=full = không tự nhận tệp mới, chỉ đợt Muse đẩy vào bằng `push.mjs --repo m5`. m4 đã là kho ảnh nên số 5"
   },
   {
    "id": "m4",

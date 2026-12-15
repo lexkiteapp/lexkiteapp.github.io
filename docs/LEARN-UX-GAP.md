@@ -77,3 +77,6 @@ Sau khi `git grep` main: **chỉ #7 (thích ứng giữa các ngày) là khoản
 
 ### Đo 15/12
 #2 bài 60 giây đã gỡ có chủ đích (P1-11, docs/specs/welcome.md: Welcome → Bài 1 thật ≤ 5 chạm); #4 bài 3 phút và #7 thích ứng (`skill-acc.js`) đã có nhưng **chưa đo** → thêm `mini_start/mini_done` (study.js, chỉ `?mini=1`) và `acc_ease/acc_ok/acc_push` (path-day.js) vào `hab:` (hit.js HAB_EV, 1 lượt/máy/ngày, chỉ số đếm). Kiểm: `scripts/test/skill-acc.mjs`.
+
+### Đo 15/12 (2) – bỏ ngang
+Rà main theo giao việc mới: D1/D7 theo nhóm cờ đã có (`web/js/d0.js` → `d0_day`), bài đầu (`first_win`, `fw_d1/fw_d7`, `onb_*`), #4/#7 đã đo (trên). Thiếu duy nhất: **bỏ ngang bài học** → `lsn_start/lsn_done/lsn_quit` (`lesson/ui.js`, quit = rời route hoặc đóng trang khi chưa xong; 1 lượt/máy/ngày; tắt `vb.flag.lsnHab=0`). Tỷ lệ bỏ ngang ≈ quit/start. Kiểm: `scripts/test/skill-acc.mjs`.

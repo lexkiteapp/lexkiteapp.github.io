@@ -57,6 +57,7 @@ const answerPlacement = async page => { await page.click('#go'); await page.wait
   ok(!/welcome/.test(await P.page.evaluate(() => location.href)), 'Back từ Ngày 1: không về thiết lập/Welcome');
   await P.page.goForward({ waitUntil: 'load' }).catch(() => {}); await sleep(800);
   await P.page.evaluate(() => { location.hash = '#/home'; }); await sleep(800);
+  await P.page.locator('#view h1, #view .card, #view [data-blk]').first().waitFor({ timeout: 8000 }).catch(() => {}); // runner chậm: đợi view vẽ (trước: ngủ cố định 800 ms → đỏ lẻ 15/12, rerun xanh)
   ok(await P.page.locator('#view h1, #view .card, #view [data-blk]').count() > 0 && !/welcome/.test(await P.hash()), 'Hôm nay vẽ được');
   ok(!P.errs.length, 'không lỗi JS: ' + P.errs.join(' | '));
   await P.ctx.close();

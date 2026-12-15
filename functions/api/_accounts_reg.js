@@ -272,7 +272,10 @@ export const ROWS = [
    "FOOTAGE_DEPLOY_KEY",
    "SHORTS_DEPLOY_KEY",
    "MEDIA2_DEPLOY_KEY",
+   "MEDIA3_DEPLOY_KEY",
    "MEDIA4_DEPLOY_KEY",
+   "MEDIA5_DEPLOY_KEY",
+   "MUSE_STAGING_KEY",
    "LEXKITE_MEDIA_TOKEN"
   ],
   "scope": "Ghi vào các kho lexkite-media/footage/shorts",
