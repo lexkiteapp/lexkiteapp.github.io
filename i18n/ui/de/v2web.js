@@ -1,7 +1,7 @@
 /* UI de – v2web (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
 "Add-on trên Chrome Web Store":"Erweiterung im Chrome Web Store",
-"Bấm đúp là có thẻ":"Doppelklick – fertig ist die Karte",
+"Bấm đúp là có thẻ":"Karteikarte per Doppelklick",
 "Chấm điểm sát đề thật":"Bewertung wie in der echten Prüfung",
 "Cuộc gọi thoại · 02:14":"Sprachanruf · 02:14",
 "Giao diện 15 ngôn ngữ":"Oberfläche in 15 Sprachen",
