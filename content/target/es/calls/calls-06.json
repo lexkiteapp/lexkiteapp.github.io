@@ -1,0 +1,820 @@
+[
+ {
+  "id": "es-familia",
+  "em": "👨‍👩‍👧",
+  "lv": "A1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Hablemos de tu familia",
+  "tr": "Let's talk about your family",
+  "role": "a friendly new classmate",
+  "words": [
+   "familia",
+   "madre",
+   "padre",
+   "hermano",
+   "hermana",
+   "abuelo",
+   "abuela",
+   "hijo",
+   "tengo",
+   "vivir"
+  ],
+  "phrases": [
+   [
+    "tengo dos hermanos",
+    "I have two brothers or sisters"
+   ],
+   [
+    "mi familia es pequeña",
+    "my family is small"
+   ],
+   [
+    "vive conmigo",
+    "he or she lives with me"
+   ],
+   [
+    "se llama…",
+    "his or her name is…"
+   ],
+   [
+    "¿y tu familia?",
+    "and your family?"
+   ]
+  ],
+  "start": "hola",
+  "nodes": {
+   "hola": {
+    "m": "¡Hola! Mucho gusto. ¿Cuántas personas hay en tu familia?",
+    "o": [
+     "En mi familia somos cuatro personas.",
+     "Somos cinco. Vivo con mis padres y mis hermanos.",
+     "Mi familia es pequeña. Somos tres."
+    ],
+    "min": 3,
+    "kw": [
+     "somos",
+     "familia",
+     "personas"
+    ],
+    "br": [
+     [
+      "cuatro|cinco|seis|grande",
+      "¡Qué familia tan bonita!",
+      "hermanos"
+     ],
+     [
+      "tres|dos|pequena|solo|sola",
+      "Una familia pequeña también es muy linda.",
+      "hermanos"
+     ]
+    ],
+    "re": "¡Qué bien!",
+    "next": "hermanos"
+   },
+   "hermanos": {
+    "m": "¿Tienes hermanos o hermanas?",
+    "o": [
+     "Sí, tengo un hermano y una hermana.",
+     "Tengo dos hermanas mayores.",
+     "No, soy hijo único."
+    ],
+    "min": 3,
+    "kw": [
+     "tengo",
+     "hermano",
+     "hermana"
+    ],
+    "br": [
+     [
+      "no|unico|unica",
+      "Ser hijo único es tranquilo, ¿verdad?",
+      "padres"
+     ],
+     [
+      "hermano|hermana|hermanas|hermanos",
+      "¡Qué bueno tener hermanos!",
+      "nombre"
+     ]
+    ],
+    "re": "Qué bien.",
+    "next": "padres"
+   },
+   "nombre": {
+    "m": "¿Cómo se llama tu hermano o tu hermana?",
+    "o": [
+     "Mi hermano se llama Pedro.",
+     "Mi hermana se llama Laura y tiene diez años.",
+     "Mis hermanos se llaman Juan y Marta."
+    ],
+    "min": 3,
+    "kw": [
+     "llama",
+     "hermano"
+    ],
+    "re": "Qué lindo nombre.",
+    "next": "padres"
+   },
+   "padres": {
+    "m": "¿Dónde viven tus padres?",
+    "o": [
+     "Mis padres viven en una casa grande.",
+     "Viven en otra ciudad, pero los visito mucho.",
+     "Vivo con mis padres en el centro."
+    ],
+    "min": 4,
+    "kw": [
+     "viven",
+     "padres",
+     "casa"
+    ],
+    "br": [
+     [
+      "otra|lejos|ciudad|pais",
+      "Debes extrañarlos mucho.",
+      "abuelos"
+     ],
+     [
+      "casa|centro|conmigo|vivo",
+      "Vivir con la familia es muy bonito.",
+      "abuelos"
+     ]
+    ],
+    "re": "Ya veo.",
+    "next": "abuelos"
+   },
+   "abuelos": {
+    "m": "¿Y tus abuelos? ¿Los ves a menudo?",
+    "o": [
+     "Sí, veo a mi abuela todos los domingos.",
+     "Mis abuelos viven lejos. Los llamo por teléfono.",
+     "Tengo un abuelo muy simpático."
+    ],
+    "min": 4,
+    "kw": [
+     "abuela",
+     "abuelo",
+     "domingo"
+    ],
+    "re": "¡Los abuelos son muy especiales!",
+    "next": "trabajo"
+   },
+   "trabajo": {
+    "m": "¿A qué se dedican tu mamá y tu papá?",
+    "o": [
+     "Mi mamá es maestra y mi papá es ingeniero.",
+     "Mi papá trabaja en un banco.",
+     "Mi mamá cocina en un restaurante."
+    ],
+    "min": 4,
+    "kw": [
+     "mama",
+     "papa",
+     "trabaja"
+    ],
+    "re": "Qué interesante.",
+    "next": "cierre"
+   },
+   "cierre": {
+    "m": "Mi familia también es muy unida. ¿Qué hacen ustedes juntos los domingos?",
+    "o": [
+     "Comemos juntos y vemos una película.",
+     "Vamos al parque con mis hermanos.",
+     "Visitamos a mis abuelos y hablamos mucho."
+    ],
+    "min": 4,
+    "kw": [
+     "comemos",
+     "vamos",
+     "juntos"
+    ],
+    "re": "¡Qué lindo plan familiar!",
+    "next": null
+   }
+  },
+  "end": "Fue un gusto conocer a tu familia. ¡Hasta pronto!"
+ },
+ {
+  "id": "es-supermercado",
+  "em": "🛒",
+  "lv": "A1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "En el supermercado",
+  "tr": "At the supermarket",
+  "role": "a helpful supermarket employee",
+  "words": [
+   "supermercado",
+   "fruta",
+   "verdura",
+   "leche",
+   "pan",
+   "carne",
+   "pollo",
+   "arroz",
+   "carrito",
+   "caja"
+  ],
+  "phrases": [
+   [
+    "¿Dónde está la leche?",
+    "where is the milk?"
+   ],
+   [
+    "necesito…",
+    "I need…"
+   ],
+   [
+    "¿Cuánto cuesta?",
+    "how much is it?"
+   ],
+   [
+    "un kilo de manzanas",
+    "a kilo of apples"
+   ],
+   [
+    "pago en la caja",
+    "I pay at the checkout"
+   ]
+  ],
+  "start": "saludo",
+  "nodes": {
+   "saludo": {
+    "m": "¡Buenos días! Bienvenida al supermercado. ¿En qué le puedo ayudar?",
+    "o": [
+     "Buenos días. Busco la leche, por favor.",
+     "Necesito pan y huevos. ¿Dónde están?",
+     "Quiero comprar frutas y verduras."
+    ],
+    "min": 3,
+    "kw": [
+     "busco",
+     "necesito",
+     "quiero"
+    ],
+    "br": [
+     [
+      "leche|queso|huevo|yogur",
+      "Los lácteos están en el pasillo tres.",
+      "fruta"
+     ],
+     [
+      "pan|galleta",
+      "El pan está allí, cerca de la entrada.",
+      "fruta"
+     ],
+     [
+      "fruta|verdura",
+      "Muy bien, están al fondo, a la derecha.",
+      "fruta"
+     ]
+    ],
+    "re": "Con gusto.",
+    "next": "fruta"
+   },
+   "fruta": {
+    "m": "Tenemos manzanas y naranjas muy frescas hoy. ¿Cuántas desea?",
+    "o": [
+     "Quiero un kilo de manzanas, por favor.",
+     "Deme dos kilos de naranjas, por favor.",
+     "Solo medio kilo de manzanas, gracias."
+    ],
+    "min": 4,
+    "kw": [
+     "kilo",
+     "manzanas",
+     "naranjas"
+    ],
+    "br": [
+     [
+      "medio",
+      "Medio kilo, muy bien.",
+      "carne"
+     ],
+     [
+      "dos|un kilo|kilo",
+      "Perfecto, las dejo en una bolsa.",
+      "carne"
+     ]
+    ],
+    "re": "Muy bien.",
+    "next": "carne"
+   },
+   "carne": {
+    "m": "¿Necesita carne o pollo? Hoy están en oferta.",
+    "o": [
+     "Sí, quisiera un kilo de pollo.",
+     "No, gracias. Soy vegetariana.",
+     "Quiero medio kilo de carne, por favor."
+    ],
+    "min": 3,
+    "kw": [
+     "pollo",
+     "carne",
+     "gracias"
+    ],
+    "br": [
+     [
+      "no|vegetariana|vegetariano",
+      "Está bien, tenemos verduras muy buenas.",
+      "precio"
+     ],
+     [
+      "pollo|carne|kilo",
+      "Excelente elección.",
+      "precio"
+     ]
+    ],
+    "re": "Entendido.",
+    "next": "precio"
+   },
+   "precio": {
+    "m": "Las manzanas cuestan tres dólares el kilo. ¿Algo más?",
+    "o": [
+     "No, eso es todo, gracias.",
+     "Sí, también necesito arroz y agua.",
+     "¿Cuánto cuesta el arroz?"
+    ],
+    "min": 3,
+    "kw": [
+     "arroz",
+     "todo",
+     "cuesta"
+    ],
+    "br": [
+     [
+      "cuesta|cuanto",
+      "El arroz cuesta dos dólares la bolsa.",
+      "caja"
+     ],
+     [
+      "no|todo",
+      "Muy bien, vamos a la caja.",
+      "caja"
+     ],
+     [
+      "arroz|agua|si",
+      "El arroz y el agua están en el pasillo cinco.",
+      "caja"
+     ]
+    ],
+    "re": "Muy bien.",
+    "next": "caja"
+   },
+   "caja": {
+    "m": "Son veintidós dólares en total. ¿Cómo desea pagar?",
+    "o": [
+     "Pago con tarjeta, por favor.",
+     "Voy a pagar en efectivo.",
+     "¿Puedo pagar con mi celular?"
+    ],
+    "min": 3,
+    "kw": [
+     "tarjeta",
+     "efectivo",
+     "pagar"
+    ],
+    "br": [
+     [
+      "tarjeta",
+      "Claro, aquí está la máquina.",
+      "bolsa"
+     ],
+     [
+      "efectivo|dinero",
+      "Perfecto, le doy el cambio.",
+      "bolsa"
+     ],
+     [
+      "celular|telefono",
+      "Sí, también aceptamos eso.",
+      "bolsa"
+     ]
+    ],
+    "re": "Muy bien.",
+    "next": "bolsa"
+   },
+   "bolsa": {
+    "m": "¿Quiere una bolsa o trae la suya?",
+    "o": [
+     "Sí, una bolsa, por favor.",
+     "No, gracias. Traigo mi propia bolsa.",
+     "Necesito dos bolsas, por favor."
+    ],
+    "min": 3,
+    "kw": [
+     "bolsa",
+     "gracias"
+    ],
+    "re": "Perfecto.",
+    "next": "cierre"
+   },
+   "cierre": {
+    "m": "Aquí tiene su recibo. ¿Todo estuvo bien hoy?",
+    "o": [
+     "Sí, todo muy bien. Gracias por su ayuda.",
+     "Sí, muy amable. Hasta luego.",
+     "Todo bien. Voy a volver mañana."
+    ],
+    "min": 4,
+    "kw": [
+     "gracias",
+     "bien",
+     "luego"
+    ],
+    "re": "¡Qué bueno! Que tenga un buen día.",
+    "next": null
+   }
+  },
+  "end": "Gracias por su compra. ¡Hasta pronto!"
+ },
+ {
+  "id": "es-clima-hoy",
+  "em": "🌤️",
+  "lv": "A1",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "El clima de hoy",
+  "tr": "Today's weather",
+  "role": "a friendly neighbor",
+  "words": [
+   "clima",
+   "sol",
+   "lluvia",
+   "nublado",
+   "viento",
+   "frío",
+   "calor",
+   "hoy",
+   "mañana",
+   "paraguas"
+  ],
+  "phrases": [
+   [
+    "hace calor",
+    "it is hot"
+   ],
+   [
+    "hace frío",
+    "it is cold"
+   ],
+   [
+    "está lloviendo",
+    "it is raining"
+   ],
+   [
+    "está nublado",
+    "it is cloudy"
+   ],
+   [
+    "¿Qué tiempo hace?",
+    "what is the weather like?"
+   ]
+  ],
+  "start": "hola",
+  "nodes": {
+   "hola": {
+    "m": "¡Buenos días, vecina! ¿Cómo está el clima hoy?",
+    "o": [
+     "Hoy hace mucho sol y mucho calor.",
+     "Está nublado y hace un poco de frío.",
+     "Está lloviendo desde la mañana."
+    ],
+    "min": 4,
+    "kw": [
+     "hace",
+     "sol",
+     "lloviendo"
+    ],
+    "br": [
+     [
+      "lluvia|lloviendo|llueve",
+      "Entonces hoy necesitamos un paraguas.",
+      "paraguas"
+     ],
+     [
+      "sol|calor",
+      "¡Qué día tan bonito para salir!",
+      "ropa"
+     ],
+     [
+      "nublado|frio|viento",
+      "Sí, es un día un poco gris.",
+      "ropa"
+     ]
+    ],
+    "re": "Qué bien.",
+    "next": "ropa"
+   },
+   "paraguas": {
+    "m": "¿Tiene usted un paraguas?",
+    "o": [
+     "Sí, tengo uno en mi bolso.",
+     "No, no tengo. ¿Puede prestarme uno?",
+     "Sí, y también tengo una chaqueta."
+    ],
+    "min": 3,
+    "kw": [
+     "paraguas",
+     "tengo"
+    ],
+    "re": "Muy bien, así no se moja.",
+    "next": "ropa"
+   },
+   "ropa": {
+    "m": "¿Qué ropa se pone cuando hace frío?",
+    "o": [
+     "Me pongo una chaqueta y una bufanda.",
+     "Uso un suéter y pantalones largos.",
+     "Me pongo un abrigo grueso."
+    ],
+    "min": 4,
+    "kw": [
+     "chaqueta",
+     "suéter",
+     "abrigo"
+    ],
+    "re": "Muy buena idea.",
+    "next": "estacion"
+   },
+   "estacion": {
+    "m": "¿Cuál es su estación favorita del año?",
+    "o": [
+     "Mi estación favorita es el verano.",
+     "Me gusta la primavera porque hay flores.",
+     "Prefiero el otoño. No hace mucho calor."
+    ],
+    "min": 4,
+    "kw": [
+     "favorita",
+     "verano",
+     "primavera"
+    ],
+    "br": [
+     [
+      "verano|calor|playa",
+      "En verano uno puede ir a la playa.",
+      "manana"
+     ],
+     [
+      "primavera|flores",
+      "La primavera es muy colorida.",
+      "manana"
+     ],
+     [
+      "otono|invierno|frio|nieve",
+      "Me gusta esa estación también.",
+      "manana"
+     ]
+    ],
+    "re": "Qué interesante.",
+    "next": "manana"
+   },
+   "manana": {
+    "m": "¿Cómo va a estar el tiempo mañana?",
+    "o": [
+     "Mañana va a hacer sol, creo.",
+     "Va a llover por la tarde.",
+     "No sé. Voy a mirar el celular."
+    ],
+    "min": 4,
+    "kw": [
+     "mañana",
+     "sol",
+     "llover"
+    ],
+    "re": "Gracias por la información.",
+    "next": "cierre"
+   },
+   "cierre": {
+    "m": "¿Qué le gusta hacer cuando hace buen tiempo?",
+    "o": [
+     "Salgo a caminar por el parque.",
+     "Voy a la playa con mi familia.",
+     "Me gusta tomar un café afuera."
+    ],
+    "min": 4,
+    "kw": [
+     "caminar",
+     "parque",
+     "playa"
+    ],
+    "re": "¡Qué buen plan!",
+    "next": null
+   }
+  },
+  "end": "Que tenga un lindo día. ¡Hasta luego!"
+ },
+ {
+  "id": "es-taxi",
+  "em": "🚕",
+  "lv": "A1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Pedir un taxi",
+  "tr": "Calling a taxi",
+  "role": "a taxi company operator",
+  "words": [
+   "taxi",
+   "dirección",
+   "calle",
+   "aeropuerto",
+   "hotel",
+   "maleta",
+   "precio",
+   "minutos",
+   "viaje",
+   "gracias"
+  ],
+  "phrases": [
+   [
+    "necesito un taxi",
+    "I need a taxi"
+   ],
+   [
+    "¿Cuánto cuesta?",
+    "how much does it cost?"
+   ],
+   [
+    "a esta dirección",
+    "to this address"
+   ],
+   [
+    "¿cuánto tarda?",
+    "how long does it take?"
+   ],
+   [
+    "pare aquí, por favor",
+    "stop here, please"
+   ]
+  ],
+  "start": "saludo",
+  "nodes": {
+   "saludo": {
+    "m": "Buenas tardes, servicio de taxis. ¿En qué puedo ayudarle?",
+    "o": [
+     "Buenas tardes. Necesito un taxi, por favor.",
+     "Hola, quisiera pedir un taxi ahora.",
+     "Necesito un taxi para esta noche."
+    ],
+    "min": 3,
+    "kw": [
+     "necesito",
+     "quisiera",
+     "taxi"
+    ],
+    "br": [
+     [
+      "noche|manana|luego|tarde",
+      "Muy bien, lo programamos.",
+      "donde"
+     ]
+    ],
+    "re": "Con gusto.",
+    "next": "donde"
+   },
+   "donde": {
+    "m": "¿En qué dirección está usted?",
+    "o": [
+     "Estoy en la calle Sol, número diez.",
+     "Estoy en el hotel Central.",
+     "Estoy frente al parque, en la avenida Norte."
+    ],
+    "min": 4,
+    "kw": [
+     "estoy",
+     "calle",
+     "hotel"
+    ],
+    "br": [
+     [
+      "hotel",
+      "El hotel Central, muy bien.",
+      "destino"
+     ],
+     [
+      "calle|avenida|parque",
+      "Anotada la dirección.",
+      "destino"
+     ]
+    ],
+    "re": "Anotado.",
+    "next": "destino"
+   },
+   "destino": {
+    "m": "¿A dónde quiere ir?",
+    "o": [
+     "Quiero ir al aeropuerto.",
+     "Voy a la estación de tren.",
+     "Necesito ir al centro, por favor."
+    ],
+    "min": 3,
+    "kw": [
+     "quiero",
+     "voy",
+     "centro"
+    ],
+    "br": [
+     [
+      "aeropuerto",
+      "El aeropuerto está a treinta minutos.",
+      "maletas"
+     ],
+     [
+      "estacion|tren",
+      "La estación está cerca.",
+      "pasajeros"
+     ],
+     [
+      "centro|plaza",
+      "El centro está a diez minutos.",
+      "pasajeros"
+     ]
+    ],
+    "re": "Muy bien.",
+    "next": "pasajeros"
+   },
+   "maletas": {
+    "m": "¿Lleva maletas?",
+    "o": [
+     "Sí, llevo dos maletas grandes.",
+     "Solo una maleta pequeña.",
+     "No, solo llevo una mochila."
+    ],
+    "min": 3,
+    "kw": [
+     "maleta",
+     "mochila"
+    ],
+    "re": "Perfecto, el taxi tiene espacio.",
+    "next": "pasajeros"
+   },
+   "pasajeros": {
+    "m": "¿Cuántas personas van a viajar?",
+    "o": [
+     "Somos dos personas.",
+     "Voy solo, gracias.",
+     "Somos tres con una niña."
+    ],
+    "min": 3,
+    "kw": [
+     "somos",
+     "solo",
+     "personas"
+    ],
+    "re": "Muy bien, anotado.",
+    "next": "precio"
+   },
+   "precio": {
+    "m": "El taxi llega en diez minutos. El viaje cuesta unos veinte dólares. ¿Está bien?",
+    "o": [
+     "Sí, está bien. Muchas gracias.",
+     "¿Puedo pagar con tarjeta?",
+     "Es un poco caro, pero lo acepto."
+    ],
+    "min": 4,
+    "kw": [
+     "bien",
+     "tarjeta",
+     "gracias"
+    ],
+    "br": [
+     [
+      "tarjeta",
+      "Sí, el conductor tiene una máquina.",
+      "cierre"
+     ],
+     [
+      "caro|poco",
+      "Entiendo, es el precio normal.",
+      "cierre"
+     ],
+     [
+      "bien|gracias|si",
+      "Perfecto.",
+      "cierre"
+     ]
+    ],
+    "re": "Muy bien.",
+    "next": "cierre"
+   },
+   "cierre": {
+    "m": "¿Me da su nombre y su número de teléfono, por favor?",
+    "o": [
+     "Me llamo Carlos y mi número es cinco cinco uno.",
+     "Mi nombre es Ana. Mi teléfono es dos tres cuatro.",
+     "Soy Luis. Mi número es nueve ocho siete."
+    ],
+    "min": 4,
+    "kw": [
+     "llamo",
+     "nombre",
+     "número"
+    ],
+    "re": "Gracias. El taxi va en camino.",
+    "next": null
+   }
+  },
+  "end": "Gracias por llamar. ¡Buen viaje!"
+ }
+]
