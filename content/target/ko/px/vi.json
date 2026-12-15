@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Phát âm tiếng Hàn",
+  "pk": "Chọn một âm để luyện",
+  "ex": "Nghe ví dụ",
+  "pp": "Cặp từ tối thiểu",
+  "dc": "Nghe chép chính tả",
+  "sy": "Nói theo",
+  "qp": "Bạn nghe thấy từ nào?",
+  "qd": "Gõ lại những gì bạn nghe",
+  "qs": "Chạm micro và nói từ này",
+  "mic": "Chạm để nói",
+  "hd": "Mình nghe được: “{h}”",
+  "rt": "Chưa nghe rõ. Thử lại nhé.",
+  "sk": "Bỏ qua",
+  "nm": "Thiết bị này không có micro. Hãy luyện bằng cặp từ hoặc nghe chép.",
+  "tp": "Mẹo"
+ },
+ "tp": {
+  "batchim": {
+   "t": "Phụ âm cuối (batchim)",
+   "x": "Ở cuối âm tiết, phụ âm tiếng Hàn không bật hơi (âm nén) và chỉ còn bảy âm: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ. Vì vậy 낮, 낟, 낫 và 낯 đều kết thúc bằng cùng một âm ㄷ, còn 밖 kết thúc bằng ㄱ: 밥, 낮, 밖, 부엌, 옷, 꽃. Hãy dừng âm lại, không bật hơi."
+  },
+  "tense": {
+   "t": "Âm thường, âm căng và âm bật hơi",
+   "x": "Tiếng Hàn có ba loạt phụ âm tắc mà người nói tiếng Anh hay lẫn: ㄷ thường, ㄸ căng (không bật hơi, cổ họng siết) và ㅌ bật hơi (luồng hơi mạnh). 달, 딸, 탈 là ba từ khác nhau, cũng như 불, 뿔, 풀. Đặt một tờ giấy trước môi: giấy chỉ nên rung khi đọc ㅌ, ㅍ, ㅋ, ㅊ."
+  },
+  "vowel-eo-o": {
+   "t": "ㅓ và ㅗ",
+   "x": "ㅓ là âm mở, thả lỏng, hàm hạ xuống và môi không tròn, hơi giống nguyên âm trong “cup” của tiếng Anh. ㅗ là âm khép, môi tròn, giống nguyên âm trong “go” nhưng ngắn hơn. 거기 (ở đó) và 고기 (thịt), 벌 và 볼 chỉ khác nhau ở nguyên âm này, nên hãy chú ý độ tròn của môi."
+  },
+  "liaison": {
+   "t": "Nối âm sang âm tiết sau",
+   "x": "Khi một âm tiết kết thúc bằng phụ âm đứng trước âm tiết bắt đầu bằng nguyên âm, phụ âm đó chuyển sang và được đọc như phụ âm đầu của âm tiết sau: 음악 nghe như 으막, 꽃이 như 꼬치, 밥을 như 바블, 한국어 như 한구거. Chính tả không đổi, nên hãy lắng nghe chỗ nối."
+  },
+  "nasalization": {
+   "t": "Đồng hoá âm mũi",
+   "x": "Trước ㄴ hoặc ㅁ, ㄱ, ㄷ và ㅂ cuối âm tiết biến thành âm mũi ㅇ, ㄴ và ㅁ: 국물 nghe như 궁물, 먹는 như 멍는, 입니다 như 임니다, 한국말 như 한궁말. Ngoài ra ㄹ sau ㅁ hoặc ㅇ chuyển thành ㄴ, như 심리 → 심니. Mũi mở suốt cả âm."
+  },
+  "tensification": {
+   "t": "Căng hoá sau âm tắc",
+   "x": "Sau âm ㄱ, ㄷ hoặc ㅂ ở cuối, các phụ âm thường ㄱ, ㄷ, ㅂ, ㅅ, ㅈ ở đầu âm tiết kế tiếp trở thành âm căng: 학교 nghe như 학꾜, 국밥 như 국빱, 먹고 như 먹꼬, 식당 như 식땅. Âm căng vẫn được viết như âm thường, nên hãy nhớ quy tắc chứ không theo chính tả."
+  },
+  "h-sound": {
+   "t": "ㅎ yếu",
+   "x": "Giữa các âm hữu thanh, ㅎ rất yếu hoặc câm, còn ㅎ ở cuối âm tiết hoà vào phụ âm kế tiếp: 좋아요 nghe như 조아요, 많이 như 마니, 좋다 như 조타, 놓고 như 노코. ㅎ đứng cạnh ㄱ, ㄷ, ㅈ làm chúng thành âm bật hơi (ㅋ, ㅌ, ㅊ) với hơi thở nhẹ."
+  },
+  "palatalization-l": {
+   "t": "Ngạc hoá và ㄹ",
+   "x": "Trước nguyên âm 이 ở ranh giới hình vị, ㄷ và ㅌ trở thành ㅈ và ㅊ: 같이 nghe như 가치, 굳이 như 구지, 해돋이 như 해도지. Ngoài ra ㄹ là âm vỗ nhanh giữa hai nguyên âm còn ㄹㄹ là âm l kéo dài, và ㄴ cạnh ㄹ biến thành ㄹ: 신라 → 실라, 설날 → 설랄, 칼날 → 칼랄."
+  }
+ }
+}
