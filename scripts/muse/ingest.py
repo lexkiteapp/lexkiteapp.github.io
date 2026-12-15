@@ -105,7 +105,7 @@ for it in json.load(open(a.plan)):
         print('✗', it['file'], why)
     else:
         for k in ks:
-            res[k] = f'ok|5.00|{wer:.3f}|M'
+            res[k] = f"ok|5.00|{wer:.3f}|{'C' if it.get('tier') == 'C' else 'M'}"
             if k != ks[0]: shutil.copyfile(dst, f'{a.out}/{k}-s3.mp3')   # cùng chữ, khóa khác (Anh/Mỹ…) → cùng bản thu
         ok += 1; rep['ok'].append(it['file'])
 json.dump(res, open(a.res, 'w')); json.dump(rep, open(re.sub(r'\.json$', '.report.json', a.res), 'w'), ensure_ascii=False, indent=1)

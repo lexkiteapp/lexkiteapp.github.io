@@ -18,6 +18,9 @@ const K = kx.KVoice.lineKey('af_heart', 'Good morning.');
 fs.writeFileSync(`${d}/ok.csv`, `id,cau_EN,giong,ten_tep_dich\nx1,"Good morning.","Muni (nữ; af_heart)",muni/${K}.mp3\n`);
 execFileSync('node', ['scripts/muse/plan.mjs', `${d}/ok.csv`, '--out', `${d}/p2.json`], { stdio: 'pipe' });
 t('City: khoá = lineKey(mã giọng, câu)', JSON.parse(fs.readFileSync(`${d}/p2.json`, 'utf8'))[0].keys[0] === K);
+t('City: tầng C (hoàn tác riêng)', JSON.parse(fs.readFileSync(`${d}/p2.json`, 'utf8'))[0].tier === 'C' && !p.some(x => x.tier));   // Emma/James (CSV A) không mang tầng C
+const ing = fs.readFileSync('scripts/muse/ingest.py', 'utf8'), mg = fs.readFileSync('scripts/audio-v3/merge.mjs', 'utf8'), rb = fs.readFileSync('scripts/audio-v3/rollback.mjs', 'utf8');
+t('ingest gắn |C cho tầng C', /'C' if it\.get\('tier'\) == 'C' else 'M'/.test(ing)); t('merge nhận C, không tính vào cổng TB-lô, ghi sổ khóa', /\(\\d\|M\|C\)/.test(mg) && /m\[3\] !== 'C'/.test(mg) && /infra\/city-keys\.txt/.test(mg)); t('rollback --tier C', /tv === 'C'/.test(rb) && /city-keys/.test(rb));
 fs.writeFileSync(`${d}/bad.csv`, `id,cau_EN,giong,ten_tep_dich\nx1,"Good morning.","Muni (nữ; af_heart)",muni/zzzz.mp3\n`);
 let thrown = false; try { execFileSync('node', ['scripts/muse/plan.mjs', `${d}/bad.csv`, '--out', `${d}/p3.json`], { stdio: 'pipe' }); } catch { thrown = true; } t('City: lệch khoá tên tệp → lỗi', thrown);
 fs.writeFileSync(`${d}/nov.csv`, 'id,cau_EN,giong,ten_tep_dich\nx1,"Hi.","Muni (nữ)",muni/abc.mp3\n');
