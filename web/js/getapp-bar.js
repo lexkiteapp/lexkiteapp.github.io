@@ -1,5 +1,5 @@
 /* 📲 Băng rôn "Tải app / Thêm vào Chrome" mỏng ở đầu trang – docs/specs/getapp-bar.md. Gói lười 'getapp' (js/bundles.js), idle-page.js nạp lúc rảnh sau js/get-app.js.
- * Đích theo thiết bị = LKGetApp.kind() (get-app.js, một nguồn): iPhone/iPad (cả iPadOS giả Mac) → App Store · Android → Google Play · Chrome/Edge/Brave máy tính → Chrome Web Store.
+ * Đích theo thiết bị = W.LKGetApp.kind() (get-app.js, một nguồn): iPhone/iPad (cả iPadOS giả Mac) → App Store · Android → Google Play · Chrome/Edge/Brave máy tính → Chrome Web Store.
  *   Firefox/Safari máy tính (web/dock), app gốc, add-on, PWA đã cài, add-on đã cài (LKExt) → kind khác → không hiện. Link + utm/referrer/ct do get-app.js gắn ([data-get-app="bar"]).
  * CLS 0: dải 32 px là con đầu của .main, CHỈ chèn/gỡ ngay sau thao tác của người dùng (bấm/phím ≤ 400 ms trước khi đổi trang hoặc bấm ✕) – Chrome không tính dịch bố cục có input gần đó.
  *   Lần mở đầu (chưa thao tác) không chèn → không đẩy nội dung đang vẽ. Không phủ lên nội dung/nút (nằm trong dòng chảy, cuộn đi cùng trang).
@@ -9,7 +9,7 @@
 (function () {
   const App = window.App, W = window, D = document, L = localStorage;
   if (!App || App.getappBar) return;
-  const t = (s, p) => (W.I18N && I18N.t ? I18N.t(s, p) : s);
+  const t = (s, p) => (W.I18N && W.I18N.t ? W.I18N.t(s, p) : s);
   const K = 'lk.gab', DAY = 864e5;
   const rd = () => { try { return JSON.parse(L.getItem(K) || '{}') || {}; } catch (e) { return {}; } };
   const wr = o => { try { L.setItem(K, JSON.stringify(o)); } catch (e) { /* bỏ qua */ } };
@@ -17,7 +17,7 @@
   const no = v => v === false || v === '0' || v === 'false';
   const flagOn = () => { let f = null; try { f = L.getItem('vb.flag.getapp'); } catch (e) { /* bỏ qua */ } return f === '1' || f !== '0' && !no(cfg().getapp); };
   const KINDS = { ios: 'App Store', play: 'Google Play', cws: 'Chrome Web Store' };
-  const kind = () => { const k = W.LKGetApp && LKGetApp.kind(); return KINDS[k] ? k : ''; };
+  const kind = () => { const k = W.LKGetApp && W.LKGetApp.kind(); return KINDS[k] ? k : ''; };
   // màn KHÔNG hiện: onboarding/bài đầu, bài học, luyện, bài thi, thi thử (cùng họ với script data-lkf của app/index.html + exit-guard)
   const HIDE = /^#\/(welcome|onboard|firstlesson|lesson|quick|reflex|paraphrase|placement|handsfree|review|rtype|cbt|call|task1|write|speaking|practice|listen-test|dictation|grammar\/|read\/|mock|test|exam|toefl|toeic|ielts\/|irregular\/practice|quiz|game\/)/;
   const hidden = () => { const s = App.state && App.state.settings; return !s || !s.onboarded || HIDE.test(location.hash) || D.documentElement.classList.contains('lk-f') || !!D.querySelector('#modal:not([hidden]),dialog[open]'); };
@@ -74,7 +74,7 @@
     const main = D.querySelector('.main'), k = kind();
     if (!main || !k) return;
     if (!bar) {
-      bar = make(k); main.insertBefore(bar, main.firstChild); if (W.LKGetApp) LKGetApp.scan(bar);
+      bar = make(k); main.insertBefore(bar, main.firstChild); if (W.LKGetApp) W.LKGetApp.scan(bar);
       if (bar.querySelector('.gab-go').hidden) { drop(); return; } // Chrome máy tính: get-app.js chưa biết add-on đã cài chưa (~1 s) → chưa có link: bỏ (cùng khung hình, không vẽ), lần đổi trang sau thử lại
       rotate();
     }

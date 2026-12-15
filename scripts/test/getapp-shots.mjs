@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { serve } from './stitch-screens.mjs';
+import { noProd } from './lib/no-prod.mjs';
 
 const A = process.argv.slice(2), arg = (k, d) => (A.includes(k) ? A[A.indexOf(k) + 1] : d);
 const ROOT = arg('--root', 'web'), OUT = arg('--out', ''), O = 'https://lk.test', Q = '/app/?sandbox=1&hl=vi';
@@ -22,6 +23,7 @@ const browser = await chromium.launch();
 for (const C of CASES) for (const scheme of ['light', 'dark']) {
   const tag = `${C.id} ${scheme}`;
   const ctx = await browser.newContext({ viewport: C.vp, userAgent: C.ua, hasTouch: C.touch, isMobile: C.touch, colorScheme: scheme, ignoreHTTPSErrors: true, serviceWorkers: 'block' });
+  await noProd(ctx); // media/audio → GitHub, /api → offline (luật no-prod-hosts); serve() đăng ký sau nên phục vụ lk.test trước
   await serve(ctx, ROOT);
   await ctx.addInitScript(() => {
     try { if (!sessionStorage.getItem('__ga')) { sessionStorage.setItem('__ga', '1'); localStorage.setItem('sbx.settings', JSON.stringify({ onboarded: true })); localStorage.setItem('vb.flag.getapp', '1'); } } catch (e) { /* bỏ qua */ }
@@ -31,11 +33,11 @@ for (const C of CASES) for (const scheme of ['light', 'dark']) {
   const page = await ctx.newPage(), errs = [];
   page.on('pageerror', e => errs.push(String(e.message).slice(0, 160)));
   await page.goto(O + Q + '#/home', { waitUntil: 'load' });
-  await page.waitForFunction(() => window.App && App.routeToken && App.routeToken() > 0 && App.drawn().tok > 0, null, { timeout: 30000 }).catch(() => {});
-  const loaded = await page.waitForFunction(() => !!(window.App && App.getappBar), null, { timeout: 25000 }).then(() => true).catch(() => false);
+  await page.waitForFunction(() => window.App && window.App.routeToken && window.App.routeToken() > 0 && window.App.drawn().tok > 0, null, { timeout: 30000 }).catch(() => {});
+  const loaded = await page.waitForFunction(() => !!(window.App && window.App.getappBar), null, { timeout: 25000 }).then(() => true).catch(() => false);
   ok(loaded, `${tag}: gói getapp nạp lúc rảnh`);
   if (C.kind === 'cws') await page.waitForTimeout(1300); // get-app.js cần ~1 s để biết add-on đã cài chưa
-  ok(loaded && await page.evaluate(k => LKGetApp.kind() === k, C.kind), `${tag}: đích = ${C.kind}`);
+  ok(loaded && await page.evaluate(k => window.LKGetApp.kind() === k, C.kind), `${tag}: đích = ${C.kind}`);
   ok(!(await page.$('#gab')), `${tag}: lần mở đầu (chưa thao tác) không chèn`);
   // thao tác thật: bấm một link điều hướng đang hiện
   const link = page.locator(['#/dict', '#/stats', '#/me', '#/words', '#/library'].map(h => `a[href="${h}"]:visible`).join(', ')).first();
