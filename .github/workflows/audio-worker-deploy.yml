@@ -1,0 +1,44 @@
+# Deploy Worker lexkite-audio (audio.lexkite.com → các kho media Pages, workers/audio/index.js ORIGINS) bằng CI: không dùng token trên máy.
+# Chạy khi workers/audio/** đổi trên main hoặc dispatch tay. Cần secret CLOUDFLARE_API_TOKEN (đã dùng bởi dict-stage.yml).
+name: Worker lexkite-audio – deploy
+on:
+  workflow_dispatch:
+    inputs:
+      check_only: { description: 'Chỉ kiểm token có quyền đọc Worker lexkite-audio (GET), không deploy', type: boolean, default: false }
+  pull_request:   # trên PR: chỉ kiểm bundle + token (GET), KHÔNG deploy
+    paths: ['workers/audio/**', '.github/workflows/audio-worker-deploy.yml']
+  push:
+    branches: [main]
+    paths: ['workers/audio/**', '.github/workflows/audio-worker-deploy.yml']
+permissions:
+  contents: read
+concurrency:
+  group: audio-worker-deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Kiểm bundle
+        run: cd workers/audio && npx -y wrangler@3.114.0 deploy --dry-run --outdir "$RUNNER_TEMP/aw"
+      - name: Kiểm token đúng tài khoản + thấy Worker lexkite-audio (GET, chỉ đọc)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: e34e14b7ab35eaf2b3d9d84fcce011f7
+        run: |
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || { echo "::error::thiếu secret CLOUDFLARE_API_TOKEN"; exit 1; }
+          code=$(curl -s -o "$RUNNER_TEMP/w.json" -w '%{http_code}' -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/lexkite-audio/settings")
+          echo "GET Worker lexkite-audio/settings → HTTP $code"; [ "$code" = 200 ] || { python3 -c "import json,sys;print([e.get('message') for e in json.load(open(sys.argv[1])).get('errors',[])])" "$RUNNER_TEMP/w.json"; exit 1; }
+      - name: Deploy
+        if: ${{ github.event_name != 'pull_request' && github.event.inputs.check_only != 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: e34e14b7ab35eaf2b3d9d84fcce011f7
+        run: |
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || { echo "::error::thiếu secret CLOUDFLARE_API_TOKEN"; exit 1; }
+          cd workers/audio && npx -y wrangler@3.114.0 deploy

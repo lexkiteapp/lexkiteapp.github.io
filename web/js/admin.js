@@ -55,12 +55,10 @@
     'CN': 'Sun', 'T2': 'Mon', 'T3': 'Tue', 'T4': 'Wed', 'T5': 'Thu', 'T6': 'Fri', 'T7': 'Sat',
     '<15 giây': '<15s', '15–60 giây': '15–60s', '1–3 phút': '1–3 min', '3–10 phút': '3–10 min', '10–30 phút': '10–30 min', '30+ phút': '30+ min', '(trực tiếp)': '(direct)',
     'Chưa có dữ liệu': 'No data yet', 'chưa có dữ liệu': 'no data yet', 'Đang tải…': 'Loading…', 'Đóng': 'Close', 'Tất cả': 'All', 'Hôm nay': 'Today', 'hôm nay': 'today', '{n} ngày': ['{n} day', '{n} days'], '30 ngày': '30 days',
-    // Khóa Gemini
-    '✨ Khóa Gemini API': '✨ Gemini API keys', '{n} khóa': ['{n} key', '{n} keys'],
     'Nhiều khóa = <b>xoay vòng</b>: khóa hết lượt tự nghỉ 1 giờ và chuyển khóa kế tiếp; hết khóa → tự dùng Cloudflare AI. Thêm khóa từ nhiều tài khoản Google để tăng hạn mức miễn phí.': 'Multiple keys = <b>rotation</b>: a key that hits its quota rests for 1 hour and the next one takes over; when all keys are out, Cloudflare AI is used automatically. Add keys from several Google accounts to raise the free quota.',
     'tạm nghỉ (hết lượt)': 'resting (quota hit)', 'sẵn sàng': 'ready', 'Gỡ khóa': 'Remove key', 'Gỡ khóa …{k}': 'Remove key …{k}', 'Chưa có khóa – AI đang dùng Cloudflare Workers AI.': 'No keys yet – AI is running on Cloudflare Workers AI.',
     'Cách lấy khóa miễn phí': 'How to get a free key', 'Mở {link} (đăng nhập Google)': 'Open {link} (sign in with Google)', 'Bấm <b>Create API key</b> → sao chép': 'Click <b>Create API key</b> → copy it', 'Dán vào ô dưới → <b>{b}</b>': 'Paste it below → <b>{b}</b>',
-    'Dán khóa AIza… hoặc AQ.…': 'Paste an AIza… or AQ.… key', 'Hiện/ẩn khóa': 'Show/hide key', 'Thêm khóa': 'Add key', 'Khóa API Gemini': 'Gemini API key',
+    'Hiện/ẩn khóa': 'Show/hide key', 'Thêm khóa': 'Add key', 
     '🔒 {n} khóa sẵn sàng. Khóa chỉ máy chủ dùng (chấm bài, duyệt bản dịch), chỉ hiện 4 ký tự cuối. Gỡ khóa cần đăng nhập trong 15 phút gần nhất.': '🔒 {n} ready. Keys are used only by the server (grading, translation review) and only the last 4 characters are shown. Removing a key requires a sign-in within the last 15 minutes.',
     'Hãy dán khóa trước.': 'Paste a key first.', '⏳ Đang kiểm tra với Google…': '⏳ Checking with Google…', '✓ Đã thêm khóa …{k} (tổng {n} khóa)': '✓ Added key …{k} ({n} total)', 'Không lưu được': 'Could not save', 'Gỡ khóa …{k}?': 'Remove key …{k}?', '✓ Đã gỡ khóa': '✓ Key removed',
     'AI sẽ không dùng khóa này nữa.': 'AI will stop using this key.',
@@ -76,7 +74,7 @@
     'Thẻ đã ôn': 'Cards reviewed', 'Chưa đo – cần sự kiện ôn thẻ trong thống kê': 'Not tracked yet – needs a review event in analytics',
     'Giọng đọc 7 ngày: {s} % giọng máy ({n} lượt) – file Kokoro {f} · Kokoro trên máy {k} · giọng máy {sys}': 'Voice 7 days: {s}% device voice ({n} plays) – Kokoro files {f} · on-device Kokoro {k} · device voice {sys}', 'lý do giọng máy': 'device-voice reasons', 'Lỗi JS (24 giờ)': 'JS errors (24h)', '{n} loại': ['{n} type', '{n} types'], 'Không có lỗi': 'No errors', 'Phiên tự động đã loại': 'Bot sessions excluded', 'bot, CI, quản trị – hôm nay': 'bots, CI, admins – today',
     'Tin nhắn chưa xử lý': 'Open messages', 'Sạch hòm thư': 'Inbox zero', 'Chờ trả lời': 'Awaiting reply', 'Điểm chất lượng': 'Quality score', 'Đạt chuẩn': 'Meets standard', 'Dưới chuẩn': 'Below standard', 'chưa chạy': 'not run yet',
-    'Khóa Gemini API': 'Gemini API keys', '{n} sẵn sàng': '{n} ready', 'Chưa thiết lập': 'Not set up', 'D1: {p}% dung lượng': 'D1: {p}% storage used',
+    '{n} sẵn sàng': '{n} ready', 'Chưa thiết lập': 'Not set up', 'D1: {p}% dung lượng': 'D1: {p}% storage used',
     'Tác vụ cần chú ý': 'Jobs needing attention', 'Tác vụ tự động (GitHub Actions)': 'Automated jobs (GitHub Actions)', 'Toàn bộ cảnh báo & nhật ký →': 'All alerts & logs →',
     'Đang chạy…': 'Running…', 'Bỏ qua': 'Skipped', 'Đang chờ': 'Queued', 'Cảnh báo@@status': 'Warning', 'Cần chú ý': 'Needs attention', 'Chưa có tác vụ': 'No jobs yet',
     // Trực tiếp
@@ -162,7 +160,7 @@
     '✅ Đạt chuẩn': '✅ Meets standard', '⚠️ Dưới chuẩn – cần xử lý': '⚠️ Below standard – action needed', 'Hạng mục': 'Check', 'Đạt': 'Pass', 'Không đạt': 'Fail', 'Xem chi tiết lượt rà soát →': 'View run details →',
     'Rà soát tự động mỗi ngày 7h sáng: kiểm thử đầy đủ (chính tả, đa ngôn ngữ 14 thứ tiếng, thuật toán FSRS & đồng bộ, giao diện, trợ năng WCAG, lời giải đề thi, liên kết), kiểm tra kiểu, cú pháp workflow, bản live (trang, API, dữ liệu, âm thanh, phiên bản). Không đạt → email cảnh báo 8h sáng.': 'Automated review daily at 7 AM: full test suite (spelling, 14-language i18n, FSRS & sync algorithms, UI, WCAG accessibility, exam answer keys, links), type checks, workflow syntax, and the live site (pages, API, data, audio, version). Any failure → alert email at 8 AM.',
     '🌐 Kiểm nghĩa bản dịch (dịch ngược + AI)': '🌐 Translation meaning check (back-translation + AI)',
-    'Cập nhật {t} · "khớp nghĩa" = tỉ lệ câu dịch ngược về tiếng Anh vẫn đúng ý. <b>Duyệt bằng AI</b>: Gemini (xoay vòng các khóa) → hết lượt tự chuyển Cloudflare AI; mỗi lần ≤ 60 câu, bấm tiếp để duyệt phần còn lại.': 'Updated {t} · "meaning match" = share of strings whose back-translation to English keeps the meaning. <b>AI review</b>: Gemini (rotating keys) → falls back to Cloudflare AI when quota runs out; up to 60 strings per run, click again to review the rest.',
+    'Cập nhật {t} · "khớp nghĩa" = tỉ lệ câu dịch ngược về tiếng Anh vẫn đúng ý. <b>Duyệt bằng AI</b>: Cloudflare Workers AI; mỗi lần ≤ 60 câu, bấm tiếp để duyệt phần còn lại.': 'Updated {t} · "meaning match" = share of strings whose back-translation to English keeps the meaning. <b>AI review</b>: Cloudflare Workers AI; up to 60 strings per run, click again to review the rest.',
     'Ngôn ngữ': 'Language', 'Số câu': 'Strings', 'Khớp nghĩa': 'Meaning match', 'Nghi sai': 'Suspect', '✨ Duyệt bằng AI': '✨ Review with AI', '⏳ Đang duyệt…': '⏳ Reviewing…',
     'đã duyệt {a}/{b} câu nghi sai': 'reviewed {a}/{b} suspect strings', ' · còn {n} (bấm lại để duyệt tiếp)': ' · {n} left (click again to continue)', ' · ✅ xong': ' · ✅ done', '{n} câu sai nghĩa': ['{n} mistranslation', '{n} mistranslations'],
     'Áp dụng tất cả': 'Apply all', 'Tiếng Anh': 'English', 'Bản dịch hiện tại': 'Current translation', 'AI đề xuất': 'AI suggestion', 'Lý do': 'Reason', 'Áp dụng': 'Apply', '✅ Không có câu sai': '✅ No mistranslations',
@@ -363,34 +361,10 @@
 
   // ---------- Gọi API (giữ nguyên cổng quản trị, đăng nhập lại khi cần) ----------
   const ask = async m => confirmDlg({ title: m, ok: L('Đăng nhập bằng Google') });
-  // Hộp thoại quản lý khóa API (Gemini): dán → kiểm tra với Google → lưu; ẩn/hiện khóa
-  function keyDialog(st, done) {
-    const keys = st.keys || [], live = keys.filter(k => !k.cooling).length;
-    const d = modal(`<div class="key-box"><div class="row between"><h3 style="margin:0">${L('✨ Khóa Gemini API')} <span class="chip ${keys.length ? 'ok' : 'warn'}">${L('{n} khóa', { n: keys.length })}</span></h3><button type="button" class="icon-x" data-close aria-label="${L('Đóng')}">✕</button></div>
-      <p class="small muted" style="margin:.5rem 0 0">${L('Nhiều khóa = <b>xoay vòng</b>: khóa hết lượt tự nghỉ 1 giờ và chuyển khóa kế tiếp; hết khóa → tự dùng Cloudflare AI. Thêm khóa từ nhiều tài khoản Google để tăng hạn mức miễn phí.')}</p>
-      <ul class="key-list">${keys.map(k => `<li><span class="dot ${k.cooling ? 'warn' : 'ok'}"></span><code>…${esc(k.last4)}</code><span class="small muted">${k.cooling ? L('tạm nghỉ (hết lượt)') : L('sẵn sàng')} · ${rel(k.at)}${k.by ? ' · ' + esc(k.by.split('@')[0]) : ''}</span><button type="button" class="icon-btn-s" data-rm="${esc(k.last4)}" title="${L('Gỡ khóa')}" aria-label="${L('Gỡ khóa …{k}', { k: esc(k.last4) })}">🗑</button></li>`).join('') || `<li class="muted small">${L('Chưa có khóa – AI đang dùng Cloudflare Workers AI.')}</li>`}</ul>
-      <details ${keys.length ? '' : 'open'} class="key-help"><summary class="small"><b>${L('Cách lấy khóa miễn phí')}</b></summary><ol class="key-steps"><li>${L('Mở {link} (đăng nhập Google)', { link: '<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>' })}</li><li>${L('Bấm <b>Create API key</b> → sao chép')}</li><li>${L('Dán vào ô dưới → <b>{b}</b>', { b: L('Thêm khóa') })}</li></ol></details>
-      <div class="key-field"><input type="password" id="kv" placeholder="${L('Dán khóa AIza… hoặc AQ.…')}" aria-label="${L('Khóa API Gemini')}" autocomplete="off" spellcheck="false"><button type="button" class="btn ghost sm" id="kshow" aria-label="${L('Hiện/ẩn khóa')}">👁</button><button type="button" class="btn primary" id="ksave">${L('Thêm khóa')}</button></div>
-      <div class="small" id="kmsg" role="status" aria-live="polite" style="min-height:1.2em;margin-top:.4rem"></div>
-      <p class="tiny muted" style="margin:.6rem 0 0">${L('🔒 {n} khóa sẵn sàng. Khóa chỉ máy chủ dùng (chấm bài, duyệt bản dịch), chỉ hiện 4 ký tự cuối. Gỡ khóa cần đăng nhập trong 15 phút gần nhất.', { n: live })}</p></div>`, '', L('✨ Khóa Gemini API'));
-    d.querySelector('#kv').focus();
-    let changed = false;
-    d.addEventListener('close', () => { if (changed) done(); });
-    const msg = (t, ok) => { const m = d.querySelector('#kmsg'); m.textContent = t; m.className = 'small ' + (ok === true ? 'ok-t' : ok === false ? 'bad-t' : 'muted'); };
-    d.querySelector('#kshow').onclick = () => { const i = d.querySelector('#kv'); i.type = i.type === 'password' ? 'text' : 'password'; };
-    const add = async () => {
-      const key = d.querySelector('#kv').value.trim(); if (!key) return msg(L('Hãy dán khóa trước.'), false);
-      const b = d.querySelector('#ksave'); b.disabled = true; msg(L('⏳ Đang kiểm tra với Google…'));
-      try { const r = await api('geminiSet', { key }); if (r.ok) { changed = true; msg(L('✓ Đã thêm khóa …{k} (tổng {n} khóa)', { k: r.last4, n: r.count }), true); d.querySelector('#kv').value = ''; setTimeout(() => closeDlg(d), 900); } else msg('✗ ' + (r.error || L('Không lưu được')), false); } catch (e) { msg('✗ ' + e.message, false); }
-      b.disabled = false;
-    };
-    d.querySelector('#ksave').onclick = add; d.querySelector('#kv').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); add(); } });
-    d.querySelectorAll('[data-rm]').forEach(b => { b.onclick = async () => { if (!(await confirmDlg({ title: L('Gỡ khóa …{k}?', { k: b.dataset.rm }), body: L('AI sẽ không dùng khóa này nữa.'), ok: L('Gỡ khóa'), danger: true }))) return; try { await api('geminiRemove', { last4: b.dataset.rm }); changed = true; b.closest('li').remove(); msg(L('✓ Đã gỡ khóa'), true); } catch (e) { msg('✗ ' + e.message, false); } }; });
-  }
   const token = async () => { const u = auth.currentUser || user; if (!u) { if (await ask(L('Phiên đăng nhập quản trị đã hết. Đăng nhập lại ngay?'))) await signIn(); throw new Error(L('Phiên đăng nhập đã hết – đăng nhập lại rồi thử lại')); } return u.getIdToken(); };
   const reauth = async () => { if (await ask(L('Cần đăng nhập lại để xác nhận thao tác quan trọng. Đăng nhập lại ngay?'))) { await auth.signOut(); await signIn(); } throw new Error('reauth'); };
   // Đệm 30 s cho op đọc dùng chung giữa huy hiệu, Hôm nay, Trung tâm cảnh báo, Sức khỏe (R5: tải đầu từng gọi overview/alerts/usage 2 lần). Op khác (ghi) → xóa đệm.
-  const ACACHE = new Map(), CACHEABLE = new Set(['overview', 'alerts', 'quality', 'usage', 'noticeStats', 'geminiStatus', 'errors']);
+  const ACACHE = new Map(), CACHEABLE = new Set(['overview', 'alerts', 'quality', 'usage', 'noticeStats', 'errors']);
   const fresh = () => ACACHE.clear();
   function api(op, body = {}) {
     if (!CACHEABLE.has(op) || Object.keys(body).length) { if (!CACHEABLE.has(op)) fresh(); return apiNet(op, body); }
@@ -785,7 +759,6 @@
       : r.kind === 'copy' ? (r.ok ? 'ok' : 'info') : /^(inbox|mail|brand|backlink)$/.test(r.kind) ? (r.ok && !r.warn ? 'ok' : 'warn') : r.ok ? (r.warn ? 'warn' : 'ok') : 'crit',
     reports: n => +n >= REPORTS_WARN ? 'warn' : +n ? 'info' : null,
     stick: p => +p >= STICK_STD ? 'ok' : 'warn',
-    keys: gk => !gk || !gk.set ? 'warn' : (gk.keys || []).some(k => !k.cooling) ? 'ok' : 'crit',
     drive: list => list.some(d => d.level === 'crit') ? 'crit' : list.length ? 'warn' : 'ok',
   };
   const lvc = lv => lv ? LV[lv][1] : ''; // mức → class chip/meter
@@ -1295,10 +1268,10 @@
   const lazy = (name, src) => window[name] ? Promise.resolve() : new Promise((y, n) => { const sc = document.createElement('script'); sc.src = src; sc.onload = y; sc.onerror = () => n(new Error(src)); document.head.appendChild(sc); });
   const VIEWS = {
     async overview(main) {
-      const [o, a, q, gk, u, sg] = await Promise.all([api('overview'), api('alerts'), api('quality').catch(() => ({})), api('geminiStatus').catch(() => ({})), api('usage').catch(() => ({})), signals().catch(e => ({ _err: e }))]);
+      const [o, a, q, u, sg] = await Promise.all([api('overview'), api('alerts'), api('quality').catch(() => ({})), api('usage').catch(() => ({})), signals().catch(e => ({ _err: e }))]);
       const H = o.humans || {}, U = o.users || {}, E = o.errors24 || {}, I = o.inbox || {}, rows = a.rows || [], bad = rows.filter(r => !r.ok);
       const mau = +U.act30 || 0, dau = +U.act1 || 0, stick = mau > 0 ? Math.round(dau / mau * 100) : (dau > 0 ? 100 : 0);
-      const qScore = q.score != null ? q.score : null, errRow = rows.find(r => r.kind === 'errors'), inRow = rows.find(r => r.kind === 'inbox'), liveKeys = (gk.keys || []).filter(k => !k.cooling).length;
+      const qScore = q.score != null ? q.score : null, errRow = rows.find(r => r.kind === 'errors'), inRow = rows.find(r => r.kind === 'inbox');
       const d1 = (u.meters || []).find(m => /d1/i.test(m.name));
       const statusMeta = r => {
         const st = String(r.status || '').toLowerCase(), cn = String(r.conclusion || '').toLowerCase();
@@ -1337,7 +1310,7 @@
           ${tile({ l: L('Phiên tự động đã loại'), v: v(o.excluded), s: L('bot, CI, quản trị – hôm nay'), go: 'analytics' })}
           ${tile({ l: L('Tin nhắn chưa xử lý'), v: v(I.open), d: `<span class="chip ${lvc(METRICS.inbox(inRow, I.open))}">${+I.open ? L('Chờ trả lời') : L('Sạch hòm thư')}</span>`, go: 'inbox' })}
           ${tile({ l: L('Điểm chất lượng'), v: qScore == null ? '–' : qScore + '%', d: qScore == null ? `<span class="chip">${L('chưa chạy')}</span>` : `<span class="chip ${lvc(METRICS.quality(q))}">${METRICS.quality(q) === 'ok' ? L('Đạt chuẩn') : L('Dưới chuẩn')}</span>`, go: 'quality' })}
-          ${tile({ l: L('Khóa Gemini API'), v: gk.set ? `${liveKeys}<small>/${(gk.keys || []).length}</small>` : 'CF AI', d: `<span class="chip ${lvc(METRICS.keys(gk))}">${gk.set ? esc(L('{n} sẵn sàng', { n: liveKeys })) : L('Chưa thiết lập')}</span>`, s: d1 ? esc(L('D1: {p}% dung lượng', { p: d1.pct })) : '', go: 'services' })}
+          ${tile({ l: L('Dung lượng & hạn mức miễn phí'), v: d1 ? `${d1.pct}<small>%</small>` : '–', d: `<span class="chip">D1</span>`, s: d1 ? esc(L('D1: {p}% dung lượng', { p: d1.pct })) : '', go: 'quota' })}
         </div>
         <section class="card mt"><div class="card-h"><h2 class="h3">${bad.length ? L('Tác vụ cần chú ý') : L('Tác vụ tự động (GitHub Actions)')}</h2><a href="#alerts" data-go="alerts" class="small">${L('Toàn bộ cảnh báo & nhật ký →')}</a></div>
           ${pipe ? `<div class="pipe-grid">${pipe}</div>` : emptyState(L('Chưa có tác vụ'))}</section>`;
@@ -1485,7 +1458,7 @@
       const bc = await fetch('/i18n/backcheck.json?x=' + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
       const box = $('#bcBox'); if (!box) return;
       if (!bc || !bc.langs) { box.remove(); return; }
-      box.innerHTML = `<div class="card-h"><h2 class="h3">${L('🌐 Kiểm nghĩa bản dịch (dịch ngược + AI)')}</h2></div><p class="small muted">${L('Cập nhật {t} · "khớp nghĩa" = tỉ lệ câu dịch ngược về tiếng Anh vẫn đúng ý. <b>Duyệt bằng AI</b>: Gemini (xoay vòng các khóa) → hết lượt tự chuyển Cloudflare AI; mỗi lần ≤ 60 câu, bấm tiếp để duyệt phần còn lại.', { t: rel(bc.at) })}</p><div id="bcT"></div><div id="bcRes"></div>`;
+      box.innerHTML = `<div class="card-h"><h2 class="h3">${L('🌐 Kiểm nghĩa bản dịch (dịch ngược + AI)')}</h2></div><p class="small muted">${L('Cập nhật {t} · "khớp nghĩa" = tỉ lệ câu dịch ngược về tiếng Anh vẫn đúng ý. <b>Duyệt bằng AI</b>: Cloudflare Workers AI; mỗi lần ≤ 60 câu, bấm tiếp để duyệt phần còn lại.', { t: rel(bc.at) })}</p><div id="bcT"></div><div id="bcRes"></div>`;
       dataTable($('#bcT'), [
         { k: 'l', label: L('Ngôn ngữ'), sort: r => r.l, html: r => `<b>${esc(r.l)}</b>` },
         { k: 'n', label: L('Số câu'), num: true, sort: r => +r.checked || 0, html: r => num(r.checked) },
@@ -1509,13 +1482,13 @@
     },
     async services(main) {
       const T = (r, k) => { if (LANG !== 'en') return r[k] || ''; try { const e = JSON.parse(r.i18n || '{}'); return e[k] || r[k] || ''; } catch (x) { return r[k] || ''; } }; // dữ liệu dịch vụ theo ngôn ngữ quản trị (cột i18n JSON)
-      const [u, s, gk] = await Promise.all([api('usage'), api('services'), api('geminiStatus').catch(() => ({}))]);
+      const [u, s] = await Promise.all([api('usage'), api('services')]);
       // Nhóm & trạng thái để quản lý trực quan: thẻ theo nhóm, lọc nhanh, tìm kiếm (regex khớp dữ liệu dịch vụ – không phải chữ giao diện)
-      const GROUPS = [['infra', '☁️ Hạ tầng & dữ liệu', /cloudflare (pages|d1|email)|tên miền|github|firebase/i], ['ai', '🤖 AI & dịch', /workers ai|gemini|translate|claude/i], ['grow', '📈 Phát hành & tăng trưởng', /search console|admob|apple|play|chrome web store/i]];
+      const GROUPS = [['infra', '☁️ Hạ tầng & dữ liệu', /cloudflare (pages|d1|email)|tên miền|github|firebase/i], ['ai', '🤖 AI & dịch', /workers ai|translate|claude/i], ['grow', '📈 Phát hành & tăng trưởng', /search console|admob|apple|play|chrome web store/i]];
       const groupOf = r => (GROUPS.find(g => g[2].test(r.name)) || ['other', '🧩 Khác'])[0];
-      const state = r => (/gemini/i.test(r.name) ? (gk.set ? 'on' : 'todo') : /chưa đăng ký|chưa tạo/i.test(r.status + r.account) ? 'todo' : /chưa dùng/i.test(r.status) ? 'idle' : 'on'); // dịch vụ có khóa: trạng thái theo khóa thực tế
+      const state = r => (/chưa đăng ký|chưa tạo/i.test(r.status + r.account) ? 'todo' : /chưa dùng/i.test(r.status) ? 'idle' : 'on');
       const PILL = { on: ['ok', 'Đang dùng'], idle: ['muted', 'Chưa dùng'], todo: ['warn', 'Chưa thiết lập'] };
-      const keyed = r => /gemini/i.test(r.name), rows = s.rows || [], meters = u.meters || [];
+      const rows = s.rows || [], meters = u.meters || [];
       const warnMeters = meters.filter(m => /warn|crit/.test(METRICS.quota(m.pct) || '')).length, cnt = k => rows.filter(r => state(r) === k).length;
       setActions(`<button type="button" class="btn primary sm" id="sadd">${L('+ Thêm dịch vụ')}</button>`);
       main.innerHTML = `
@@ -1529,12 +1502,12 @@
         <div class="svc-tools"><input type="search" id="sq" placeholder="${L('🔎 Tìm dịch vụ, tài khoản…')}" aria-label="${L('Tìm dịch vụ')}"><div class="svc-chips" role="group" aria-label="${L('Lọc dịch vụ')}">${[['all', 'Tất cả'], ['on', 'Đang dùng'], ['todo', 'Chưa thiết lập']].map(([k, l], i) => `<button type="button" class="chip-f" aria-pressed="${!i}" data-f="${k}">${L(l)}</button>`).join('')}</div></div>
         <div id="svcList"></div><div id="svcNone" hidden class="card">${emptyState(L('Không có dịch vụ khớp bộ lọc'))}</div>`;
       const card = r => { const st = state(r), [pc, pl] = PILL[st]; return `<article class="svc-card" data-st="${st}" data-q="${esc((r.name + ' ' + r.account + ' ' + r.purpose).toLowerCase())}">
-          <header><div class="svc-name"><b>${esc(T(r, 'name'))}</b><span class="chip ${pc}">${L(pl)}</span>${keyed(r) ? (gk.set ? `<span class="chip ok">${L('🔑 {n} khóa', { n: (gk.keys || []).length })}</span>` : `<span class="chip warn">${L('🔑 chưa có khóa')}</span>`) : ''}</div>
+          <header><div class="svc-name"><b>${esc(T(r, 'name'))}</b><span class="chip ${pc}">${L(pl)}</span></div>
             <button type="button" class="icon-btn-s" data-sid="${esc(r.id)}" title="${L('Sửa')}" aria-label="${L('Sửa {n}', { n: esc(T(r, 'name')) })}">✎</button></header>
           ${r.purpose ? `<p class="svc-purpose">${esc(T(r, 'purpose'))}</p>` : ''}
-          <dl class="svc-meta">${r.account ? `<div><dt>👤</dt><dd>${esc(T(r, 'account'))}</dd></div>` : ''}${r.free ? `<div><dt>🎁</dt><dd>${esc(T(r, 'free'))}</dd></div>` : ''}${r.secret && !keyed(r) ? `<div><dt>🔐</dt><dd><code>${esc(T(r, 'secret'))}</code></dd></div>` : ''}</dl>
+          <dl class="svc-meta">${r.account ? `<div><dt>👤</dt><dd>${esc(T(r, 'account'))}</dd></div>` : ''}${r.free ? `<div><dt>🎁</dt><dd>${esc(T(r, 'free'))}</dd></div>` : ''}${r.secret ? `<div><dt>🔐</dt><dd><code>${esc(T(r, 'secret'))}</code></dd></div>` : ''}</dl>
           ${r.note ? `<p class="svc-note">${esc(T(r, 'note'))}</p>` : ''}
-          <footer>${keyed(r) ? `<button type="button" class="btn sm ${gk.set ? '' : 'primary'}" data-key="gemini">🔑 ${gk.set ? L('Quản lý khóa') : L('Thêm khóa')}</button>` : ''}${r.console ? `<a class="btn sm ${keyed(r) && !gk.set ? '' : 'primary'}" target="_blank" rel="noopener" href="${esc(r.console)}">${L('Mở trang quản lý ↗')}</a>` : ''}${r.billing ? `<a class="btn ghost sm" target="_blank" rel="noopener" href="${esc(r.billing)}">${L('Nâng gói')}</a>` : ''}</footer></article>`; };
+          <footer>${r.console ? `<a class="btn sm primary" target="_blank" rel="noopener" href="${esc(r.console)}">${L('Mở trang quản lý ↗')}</a>` : ''}${r.billing ? `<a class="btn ghost sm" target="_blank" rel="noopener" href="${esc(r.billing)}">${L('Nâng gói')}</a>` : ''}</footer></article>`; };
       $('#svcList').innerHTML = [...GROUPS, ['other', '🧩 Khác']].map(([g, title]) => { const rs = rows.filter(r => groupOf(r) === g); return rs.length ? `<section class="svc-group"><h2 class="h3">${L(title)} <span class="muted small">${rs.length}</span></h2><div class="svc-grid">${rs.map(card).join('')}</div></section>` : ''; }).join('');
       let f = 'all';
       const apply = () => { const q = $('#sq').value.trim().toLowerCase(); main.querySelectorAll('.svc-card').forEach(c => { c.hidden = !((f === 'all' || (f === 'todo' ? c.dataset.st !== 'on' : c.dataset.st === f)) && (!q || c.dataset.q.includes(q))); }); main.querySelectorAll('.svc-group').forEach(gp => { gp.hidden = ![...gp.querySelectorAll('.svc-card')].some(c => !c.hidden); }); $('#svcNone').hidden = !!main.querySelector('.svc-card:not([hidden])'); };
@@ -1557,7 +1530,6 @@
       };
       $('#sadd').onclick = () => form();
       main.querySelectorAll('[data-sid]').forEach(b => { b.onclick = () => form(rows.find(x => String(x.id) === b.dataset.sid)); });
-      main.querySelectorAll('[data-key]').forEach(b => { b.onclick = () => keyDialog(gk, () => show('services', { force: true })); });
     },
     async social(main) {
       await lazy('AdminSocial', 'js/admin-social.js'); main.innerHTML = ''; // tải lười – chỉ khi mở tab
@@ -1619,11 +1591,11 @@
       lazy('AdminPush', 'js/admin-push.js').then(() => AdminPush.render(main, L, { esc, num, lang: () => LANG })).catch(() => {}); // ⏰ thẻ Nhắc học (docs/REMINDERS.md)
     },
     async health(main) { // 🩺 Sức khỏe hệ thống – hub: tóm tắt + tab con Hạn mức / Lưu trữ / Chất lượng / Kho Drive (view cũ giữ nguyên). Ngưỡng: METRICS (một nguồn)
-      const [a, q, gk, u, sg] = await Promise.all([api('alerts'), api('quality').catch(e => ({ _err: e })), api('geminiStatus').catch(() => ({})), api('usage').catch(e => ({ _err: e })), signals().catch(e => ({ _err: e }))]);
+      const [a, q, u, sg] = await Promise.all([api('alerts'), api('quality').catch(e => ({ _err: e })), api('usage').catch(e => ({ _err: e })), signals().catch(e => ({ _err: e }))]);
       setActions(`<button type="button" class="btn sm" id="hlReload">↻ ${esc(L('Làm mới'))}</button>`); $('#hlReload').onclick = () => { fresh(); show('health', { force: true }); };
       const rows = a.rows || [], ci = METRICS.ci(rows), er = rows.find(r => r.kind === 'errors');
       const meters = u.meters || [], top = meters.slice().sort((x, y) => (+y.pct || 0) - (+x.pct || 0))[0];
-      const pc = p => lvc(METRICS.quota(p)), live = (gk.keys || []).filter(k => !k.cooling).length, dl = (drvAl || []).filter(d => dstOf(d) === DRV_DST);
+      const pc = p => lvc(METRICS.quota(p)), dl = (drvAl || []).filter(d => dstOf(d) === DRV_DST);
       const chip = (c, t) => `<span class="chip ${c}">${esc(t)}</span>`;
       main.innerHTML = `<div class="tiles">
         ${tile({ l: L('Tác vụ CI hỏng'), v: ci.bad == null ? '–' : num(ci.bad), d: ci.bad == null ? chip('', L('không đọc được')) : chip(lvc(ci.lv), ci.bad ? L('{n}/{t} workflow', { n: ci.bad, t: ci.total }) : L('Tất cả xanh')), go: 'alerts' })}
@@ -1631,7 +1603,6 @@
         ${tile({ l: L('Hạn mức cao nhất'), v: top ? (+top.pct || 0) + '%' : '–', d: u._err ? chip('', L('không đọc được')) : top ? chip(pc(+top.pct || 0), top.name) : chip('', L('chưa có số liệu')), go: 'quota' })}
         ${tile({ l: L('Rà soát hằng ngày'), v: q._err || q.score == null ? '–' : q.score + '%', d: q._err ? chip('', L('không đọc được')) : q.score == null ? chip('', L('chưa chạy')) : chip(lvc(METRICS.quality(q)), L('chuẩn {t}%', { t: +q.standard || 100 })), go: 'quality' })}
         ${tile({ l: L('Kho Drive'), v: num(dl.length), d: chip(lvc(METRICS.drive(dl)), dl.length ? L('cảnh báo') : L('Ổn')), go: 'drive' })}
-        ${tile({ l: L('Khóa AI sẵn sàng'), v: gk.set ? `${live}<small>/${(gk.keys || []).length}</small>` : 'CF AI', d: chip(lvc(METRICS.keys(gk)), gk.set ? L('{n} sẵn sàng', { n: live }) : L('Chưa thiết lập')), go: 'keys' })}
       </div>
       <section class="card mt"><div class="card-h"><h2 class="h3">${L('Dung lượng & hạn mức miễn phí')}</h2><a href="#quota" data-go="quota" class="small">${esc(L('Chi tiết hạn mức →'))}</a></div>${u._err ? errBox(u._err) : meters.length ? `<div class="pipe-grid">${meters.map(m => `<div class="pipe-i"><span class="pipe-n">${esc(m.name)}</span><span class="chip ${pc(+m.pct || 0)}">${num(+m.pct || 0)}%</span></div>`).join('')}</div>` : emptyState(L('Chưa có số liệu hạn mức'))}</section>
       <section class="card mt"><div class="card-h"><h2 class="h3">${L('Tín hiệu hệ thống')}</h2><a href="#alerts" data-go="alerts" class="small">${esc(L('Trung tâm cảnh báo →'))}</a></div><div id="hlSig"></div></section>`;
@@ -1639,7 +1610,7 @@
       if (Array.isArray(sg)) sigTable(main.querySelector('#hlSig'), sg.filter(x => SYS.has(x.kind))); else main.querySelector('#hlSig').innerHTML = errBox(sg._err);
     },
     async settings(main) {
-      const [c, g] = await Promise.all([api('config'), api('geminiStatus').catch(() => null)]);
+      const c = await api('config');
       const keys = (c.keys || []).filter(k => !/^ads_/.test(k)), vals = c.values || {}, known = new Set(SETTINGS.flatMap(s => s.fields.map(f => f.k)));
       const groups = [...SETTINGS, ...(keys.some(k => !known.has(k)) ? [{ id: 'other', title: 'Khác@@set', desc: '', fields: keys.filter(k => !known.has(k)).map(k => ({ k, type: 'text', label: k, def: '' })) }] : [])]
         .map(s => ({ ...s, fields: s.fields.filter(f => keys.includes(f.k)) })).filter(s => s.fields.length);
@@ -1663,11 +1634,10 @@
         return parts.join('');
       };
       const field = x => { const f = x.f, id = fid(f.k); return `<div class="fld" data-k="${f.k}"><div class="fld-top">${f.type === 'seg' ? `<span class="fld-lbl" id="${id}-l">${esc(L(f.label))}</span>` : `<label for="${id}" id="${id}-l">${esc(L(f.label))}</label>`}<span class="fld-meta">${meta(x)}</span></div>${control(x)}<p class="fld-help" id="${id}-h">${f.help ? esc(L(f.help)) : ''}${f.type === 'rate' ? `<span class="rate-x"></span>` : ''}</p><p class="fld-err" id="${id}-e" role="alert"></p></div>`; };
-      const gemCard = g ? `<section class="card set-card"><div class="card-h"><div><h2 class="h3">✨ Gemini API</h2><p>${esc(g.set ? L('{a} khóa xoay vòng · {b} sẵn sàng', { a: (g.keys || []).length, b: (g.keys || []).filter(k => !k.cooling).length }) : L('Chưa có khóa – AI đang dùng Cloudflare Workers AI'))} · ${esc(L('Dùng cho chấm bài viết/nói & duyệt bản dịch.'))}</p></div><button type="button" class="btn sm ${g.set ? '' : 'primary'}" id="gman">🔑 ${g.set ? L('Quản lý khóa') : L('Thêm khóa')}</button></div></section>` : '';
       main.innerHTML = `<form id="setForm" novalidate><div class="set-grid">${groups.map(s => `<section class="card set-card" data-card="${s.id}"><div class="card-h"><div><h2 class="h3">${esc(L(s.title))}</h2>${s.desc ? `<p>${esc(L(s.desc))}</p>` : ''}</div></div>
           ${s.fields.map(f => field(F[f.k])).join('')}
           ${s.preview ? `<div class="fld"><span class="fld-lbl">${esc(L('Xem trước'))}</span><div class="bn-prev" id="bnPrev" aria-live="polite"></div></div>` : ''}
-          ${s.foot ? `<p class="fld-help">${esc(L(s.foot))}</p>` : ''}</section>`).join('')}${gemCard}</div>
+          ${s.foot ? `<p class="fld-help">${esc(L(s.foot))}</p>` : ''}</section>`).join('')}</div>
         <div class="savebar" id="saveBar"><span class="st" id="saveSt" role="status" aria-live="polite"></span><span class="sp"></span><button type="button" class="btn ghost sm" id="sdisc">${esc(L('Hoàn tác'))}</button><button type="submit" class="btn primary sm" id="csave">${esc(L('Lưu thay đổi'))}</button></div></form>`;
       const errs = () => Object.values(F).filter(x => validate(x.f, x.val)).length;
       const dirty = () => Object.values(F).filter(x => x.val !== x.cur);
@@ -1725,7 +1695,6 @@
       };
       $('#setForm').onsubmit = e => { e.preventDefault(); save(); };
       $('#setForm').addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && (e.key === 's' || e.key === 'S')) { e.preventDefault(); save(); } });
-      if ($('#gman')) $('#gman').onclick = () => keyDialog(g, () => show('settings', { force: true }));
       Object.keys(F).forEach(paintField); paintBar(); paintPreview(); paintRate();
       guard = () => tab === 'settings' && dirty().length > 0;
       try {

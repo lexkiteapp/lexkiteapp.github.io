@@ -5,7 +5,7 @@ import { chain, MAX_BACK, fixForwardOnly } from '../ci/cheap-revert.mjs';
 import { revertNames, duplicate, revertable, openRevertPr } from '../ci/revert-pr.mjs';
 import { mainRed, pickRetry } from '../ci/main-red-retry.mjs';
 import { dupActive, dispatchOnce, fillerAllowed, yieldsToPr, queueAlert, FILLER_MAX_BUSY } from '../ci/dispatch-once.mjs';
-import { redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable, autoRuns, fullSweepDue, toCheck } from '../ci/main-red-age.mjs';
+import { needsEscalation, STALE_LABEL, redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable, autoRuns, fullSweepDue, toCheck } from '../ci/main-red-age.mjs';
 import { heavyFiles } from '../ci/heavy-rerun.mjs';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const suite = fs.readFileSync('scripts/test/suite.txt', 'utf8').split('\n').map(l => l.trim());
@@ -74,10 +74,12 @@ ok(statusOf([{ id: 'size-budget', ok: false }, { id: 'fmt', ok: true }], 'abcdef
   ok(/recheck: async sha/.test(g) && /withRecheck/.test(g) && /RECHECK_CONTEXT\) continue/.test(g), 'required-gate gọi merge-recheck và không đếm status của nó như check PR');
   ok(/grep -qE '\^\(scripts\/ci\/cheap/.test(w) && /CH=scripts\/ci\/cheap\.mjs/.test(w), 'merge-recheck: PR sửa chính cổng đo → đo bằng mã của PR (bước không token)');
   ok(/steps\.post\.outcome == 'failure'/.test(w) && /context=merge-recheck/.test(w), 'merge-recheck: mã đo hỏng → status dự phòng, không treo pending');
-  { const rel = [...fs.readFileSync('scripts/ci/cheap.mjs', 'utf8').matchAll(/^import .*from '\.\.\/(lib\/[\w.-]+)'/gm)].map(m => m[1]); // cheap.mjs chạy từ bản main chép ra RUNNER_TEMP: import tương đối phải chép kèm đúng cây thư mục (26/11 ERR_MODULE_NOT_FOUND is-main.mjs)
-    for (const r of rel) ok(w.includes(`show "$MAIN:scripts/${r}" > "$RUNNER_TEMP/gate/scripts/${r}"`), 'merge-recheck chép kèm phụ thuộc của cheap.mjs', r);
+  { // cheap.mjs chạy từ bản main chép ra RUNNER_TEMP: mọi import tương đối phải nằm trong scripts/{ci,lib} và workflow phải chép CẢ cây (26/11 + 06/12 ERR_MODULE_NOT_FOUND) – R3: một lệnh git archive, không liệt kê tay
+    ok(/git archive "\$MAIN" scripts\/ci scripts\/lib \| tar -x -C "\$RUNNER_TEMP\/gate"/.test(w), 'merge-recheck chép cả cây scripts/{ci,lib} từ main');
+    const rel = [...fs.readFileSync('scripts/ci/cheap.mjs', 'utf8').matchAll(/^import .*from '(\.{1,2}\/[\w./-]+)'/gm)].map(m => path.posix.normalize('scripts/ci/' + m[1]));
+    for (const r of rel) ok(/^scripts\/(ci|lib)\//.test(r) && fs.existsSync(r), 'cheap.mjs: import tương đối nằm trong cây được chép', r);
     ok(/RUNNER_TEMP\/gate\/scripts\/ci\/cheap\.mjs/.test(w) && !/RUNNER_TEMP\/cheap\.mjs/.test(w), 'merge-recheck chạy cheap.mjs trong cây gate/scripts/ci'); }
-  ok(/git merge --no-commit/.test(w) && /show "\$MAIN:scripts\/ci\/cheap\.mjs"/.test(w) && !/GITHUB_TOKEN[^\n]*\n[^\n]*npm ci/.test(w), 'merge-recheck: ghép main, mã đo lấy từ main, bước chạy mã PR không token'); }
+  ok(/git merge --no-commit/.test(w) && /git archive "\$MAIN" scripts\/ci/.test(w) && !/GITHUB_TOKEN[^\n]*\n[^\n]*npm ci/.test(w), 'merge-recheck: ghép main, mã đo lấy từ main, bước chạy mã PR không token'); }
 
 // ---- 3) không đốt runner khi main đỏ
 const R = (conclusion, extra = {}) => ({ status: 'completed', conclusion, ...extra });
@@ -121,7 +123,10 @@ ok(queueAlert({ running: 17, queued: 37 }) && /KHÔNG phải thiếu runner/.tes
     ok(redCount(three) === 3 && redCount([F('success', '2026-11-24T11:00:00Z'), F('failure', '2026-11-24T10:00:00Z')]) === 0, 'redCount: số lượt đỏ liền');
     ok(firstRedRun(three).head_sha === 'b'.repeat(40) && firstRedRun([]) === null, 'firstRedRun: commit gây lỗi = lượt đỏ đầu chuỗi');
     ok(reportable(three, now3) && !reportable([F('failure', '2026-11-24T11:00:00Z'), F('success', '2026-11-24T10:00:00Z')], now3) && reportable([F('failure', '2026-11-20T00:00:00Z')], now3), 'reportable: ≥2 lượt đỏ liền (frame-consistency 24/11) hoặc > 24 giờ; 1 lượt đỏ mới thì chưa');
-    ok(hasIssue([{ title: 'main đỏ > 24 giờ: x' }], 'x'), 'issue cũ (tiêu đề > 24 giờ) vẫn khớp – không mở lặp'); }
+    { const now = Date.parse('2026-12-15T12:00:00Z'), iss = (labels = []) => ({ number: 1, labels });
+    ok(needsEscalation('2026-12-13T11:00:00Z', iss(), now) && !needsEscalation('2026-12-14T00:00:00Z', iss(), now), 'needsEscalation: đỏ > 48 giờ mới nhắc');
+    ok(!needsEscalation('2026-12-13T11:00:00Z', iss([{ name: STALE_LABEL }]), now) && !needsEscalation('2026-12-13T11:00:00Z', null, now) && !needsEscalation(null, iss(), now), 'needsEscalation: đã có nhãn main-red-stale / không issue / hết đỏ → không nhắc lặp'); }
+  ok(hasIssue([{ title: 'main đỏ > 24 giờ: x' }], 'x'), 'issue cũ (tiêu đề > 24 giờ) vẫn khớp – không mở lặp'); }
   const y = fs.readFileSync('.github/workflows/main-red-retry.yml', 'utf8'); ok(/main-red-age\.mjs/.test(y) && /issues: write/.test(y), 'workflow chạy sweep với quyền issues:write'); }
 { const { quotaSkip } = await import('../ci/guards.mjs'); const rl = { status: 403, message: 'GET /issues → 403 API rate limit exceeded for installation' };
   ok(quotaSkip('main-red', rl) && quotaSkip('budget', rl), 'hết hạn mức: main-red/budget chỉ cảnh báo');

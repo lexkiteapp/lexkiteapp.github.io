@@ -152,6 +152,7 @@ node scripts/test/vocab-img-free-sheet.mjs
 node scripts/test/pages-skip.mjs
 node scripts/test/sync-pack.mjs
 node scripts/test/target-lang.mjs
+node scripts/test/parity-stories.mjs
 node scripts/test/tl-picker.mjs
 node scripts/test/exam-sheet.mjs
 node scripts/test/es-conjugate.mjs
@@ -393,6 +394,7 @@ node scripts/test/ja-reading.mjs
 node scripts/target/exam-ko-reading.mjs --check --all-langs
 node scripts/test/ko-reading.mjs
 node scripts/test/pt-practice.mjs
+node scripts/test/zh-fi-practice.mjs
 node scripts/test/tl-feedback.mjs
 node scripts/test/lesson-a11y.mjs
 node scripts/test/skill-acc.mjs
@@ -576,12 +578,12 @@ node scripts/test/qwk.mjs
 node scripts/test/es-native-bundle.mjs
 node scripts/test/workflow-injection.mjs
 node scripts/test/ms-icons.mjs
-node scripts/test/lexai-oidc.mjs
 node scripts/test/firestore-rules.mjs
 node scripts/test/ext-imgdata.mjs
 node scripts/test/league-xp.mjs
 node scripts/test/body-limit.mjs
 node scripts/test/ai-task.mjs
+node scripts/test/ai-schema.mjs
 node scripts/test/video-junk.mjs
 node scripts/test/dict-add.mjs
 node scripts/test/cognate-gate.mjs
@@ -632,6 +634,7 @@ node scripts/test/interpret-frame.mjs
 node scripts/test/test-cache.mjs
 node scripts/test/size-guard-warn.mjs
 node scripts/test/gh-direct-fetch.mjs
+node scripts/test/gh-client.mjs
 node scripts/test/gh-quota.mjs
 node scripts/test/seo-word-images.mjs
 node scripts/test/social-reliability.mjs
@@ -660,3 +663,8 @@ node scripts/lint-gate/run.mjs --self
 node scripts/test/page-undeclared.mjs
 node scripts/test/tree-growth.mjs
 node scripts/test/ext-app-untracked.mjs
+node scripts/test/muse-lines.mjs
+node scripts/muse/watch.mjs --offline
+node scripts/test/teacher-hello-pick.mjs
+node scripts/test/muse-bulk.mjs
+node scripts/test/muse-lang.mjs

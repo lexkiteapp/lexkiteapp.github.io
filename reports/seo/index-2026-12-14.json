@@ -1,0 +1,5587 @@
+{
+ "date": "2026-12-14",
+ "site": "sc-domain:lexkite.com",
+ "summary": {
+  "urls": 13435,
+  "sampled": 219,
+  "indexed": 1,
+  "estIndexed": 71,
+  "rate": 0.0045662100456621,
+  "states": {
+   "URL is unknown to Google": 156,
+   "Crawled - currently not indexed": 58,
+   "Submitted and indexed": 1,
+   "Duplicate, Google chose different canonical than user": 1,
+   "Excluded by ‘noindex’ tag": 3
+  },
+  "groups": {
+   "pages": {
+    "urls": 714,
+    "sampled": 10,
+    "indexed": 1,
+    "states": {
+     "URL is unknown to Google": 4,
+     "Crawled - currently not indexed": 4,
+     "Submitted and indexed": 1,
+     "Duplicate, Google chose different canonical than user": 1
+    },
+    "canonMismatch": 1,
+    "errors": 0,
+    "rate": 0.1,
+    "estIndexed": 71
+   },
+   "blog-hi": {
+    "urls": 51,
+    "sampled": 4,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 4
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-vi": {
+    "urls": 63,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 1,
+     "URL is unknown to Google": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-en": {
+    "urls": 58,
+    "sampled": 4,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 2,
+     "Crawled - currently not indexed": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-fr": {
+    "urls": 51,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "conversations": {
+    "urls": 375,
+    "sampled": 3,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 3
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-ar": {
+    "urls": 51,
+    "sampled": 3,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 3
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-de": {
+    "urls": 51,
+    "sampled": 3,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 3
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-es": {
+    "urls": 52,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-id": {
+    "urls": 51,
+    "sampled": 4,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 4
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-ja": {
+    "urls": 51,
+    "sampled": 3,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 3
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-ko": {
+    "urls": 52,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-pt": {
+    "urls": 51,
+    "sampled": 1,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-ru": {
+    "urls": 51,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-th": {
+    "urls": 51,
+    "sampled": 1,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-tr": {
+    "urls": 51,
+    "sampled": 4,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 1,
+     "URL is unknown to Google": 3
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "blog-zh": {
+    "urls": 52,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-ar": {
+    "urls": 179,
+    "sampled": 3,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 3
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-de": {
+    "urls": 359,
+    "sampled": 6,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 3,
+     "Crawled - currently not indexed": 3
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-en": {
+    "urls": 4013,
+    "sampled": 54,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 50,
+     "Crawled - currently not indexed": 4
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-es": {
+    "urls": 354,
+    "sampled": 3,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 1,
+     "Crawled - currently not indexed": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-fr": {
+    "urls": 397,
+    "sampled": 5,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 4,
+     "Crawled - currently not indexed": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-hi": {
+    "urls": 276,
+    "sampled": 3,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 2,
+     "URL is unknown to Google": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-id": {
+    "urls": 271,
+    "sampled": 1,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-ja": {
+    "urls": 378,
+    "sampled": 5,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 4,
+     "Excluded by ‘noindex’ tag": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-ko": {
+    "urls": 552,
+    "sampled": 10,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 3,
+     "URL is unknown to Google": 5,
+     "Excluded by ‘noindex’ tag": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-pt": {
+    "urls": 307,
+    "sampled": 5,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 3,
+     "URL is unknown to Google": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-ru": {
+    "urls": 239,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-th": {
+    "urls": 303,
+    "sampled": 6,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 5,
+     "URL is unknown to Google": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-tr": {
+    "urls": 207,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-vi": {
+    "urls": 3119,
+    "sampled": 42,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 40,
+     "Crawled - currently not indexed": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "words-zh": {
+    "urls": 137,
+    "sampled": 4,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 1,
+     "Crawled - currently not indexed": 3
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "tools": {
+    "urls": 135,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "authority": {
+    "urls": 105,
+    "sampled": 4,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 4
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "irregular-verbs": {
+    "urls": 15,
+    "sampled": 2,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 2
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "grammar": {
+    "urls": 77,
+    "sampled": 4,
+    "indexed": 0,
+    "states": {
+     "Crawled - currently not indexed": 4
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "ielts-writing": {
+    "urls": 79,
+    "sampled": 1,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   },
+   "pronunciation": {
+    "urls": 57,
+    "sampled": 3,
+    "indexed": 0,
+    "states": {
+     "URL is unknown to Google": 2,
+     "Crawled - currently not indexed": 1
+    },
+    "canonMismatch": 0,
+    "errors": 0,
+    "rate": 0,
+    "estIndexed": 0
+   }
+  },
+  "crawl": {
+   "2026-10-19": 84,
+   "chưa từng": 245,
+   "2026-10-26": 13,
+   "2026-11-02": 3,
+   "2026-11-30": 1,
+   "2026-11-09": 2,
+   "2026-10-12": 1,
+   "2026-11-23": 2,
+   "2026-12-07": 1
+  },
+  "fetch": {
+   "SUCCESSFUL": 107
+  }
+ },
+ "sitemaps": [
+  {
+   "path": "https://lexkite.com/sitemap.xml",
+   "lastDownloaded": "2026-12-14T03:14:07.283Z",
+   "errors": 0,
+   "warnings": 0,
+   "isPending": false,
+   "contents": [
+    {
+     "type": "web",
+     "submitted": "1500",
+     "indexed": "0"
+    },
+    {
+     "type": "image",
+     "submitted": "520",
+     "indexed": "0"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "url": "https://lexkite.com/ko/words/labour",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ko/words/labour",
+    "userCanonical": "https://lexkite.com/ko/words/labour",
+    "lastCrawlTime": "2026-10-24T10:11:26Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/blog/frazeologicheskie-glagoly-v-angliyskom/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ru.xml",
+   "group": "blog-ru",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ru/blog/frazeologicheskie-glagoly-v-angliyskom/",
+    "userCanonical": "https://lexkite.com/ru/blog/frazeologicheskie-glagoly-v-angliyskom/",
+    "lastCrawlTime": "2026-10-23T16:49:05Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/tyranny",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/colleague",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/popcorn",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/toeic-part-5-uebungen/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/blog/al-farq-bayna-gerund-wa-infinitive-fi-al-injliziyyah/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ar.xml",
+   "group": "blog-ar",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/worth",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/pronunciation/long-er-sound",
+   "sitemap": "https://lexkite.com/sitemap-pronunciation.xml",
+   "group": "pronunciation",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/go/ja/",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/conjunctions",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/conjunctions",
+    "userCanonical": "https://lexkite.com/en/grammar/conjunctions",
+    "lastCrawlTime": "2026-10-24T08:03:21Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/athletic",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/endurance",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/words/endurance",
+    "userCanonical": "https://lexkite.com/en/words/endurance",
+    "lastCrawlTime": "2026-10-24T07:32:24Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/irregular-verbs/",
+   "sitemap": "https://lexkite.com/sitemap-irregular-verbs.xml",
+   "group": "irregular-verbs",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/cefr-levels-explained/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/financially",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/blog/ingilizce-nasil-ogrenilir/",
+   "sitemap": "https://lexkite.com/sitemap-blog-tr.xml",
+   "group": "blog-tr",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/tr/blog/ingilizce-nasil-ogrenilir/",
+    "userCanonical": "https://lexkite.com/tr/blog/ingilizce-nasil-ogrenilir/",
+    "lastCrawlTime": "2026-10-19T16:24:22Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/blog/ielts-speaking-part-2-kaliplari-template/",
+   "sitemap": "https://lexkite.com/sitemap-blog-tr.xml",
+   "group": "blog-tr",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/blog/collocations-em-ingles-para-ielts/",
+   "sitemap": "https://lexkite.com/sitemap-blog-pt.xml",
+   "group": "blog-pt",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/period",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/words/grant",
+   "sitemap": "https://lexkite.com/sitemap-words-ar.xml",
+   "group": "words-ar",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ar/words/grant",
+    "userCanonical": "https://lexkite.com/ar/words/grant",
+    "lastCrawlTime": "2026-10-25T06:52:31Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/blog/ielts-collocations-in-hindi-guide/",
+   "sitemap": "https://lexkite.com/sitemap-blog-hi.xml",
+   "group": "blog-hi",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/words/behalf",
+   "sitemap": "https://lexkite.com/sitemap-words-hi.xml",
+   "group": "words-hi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/hi/words/behalf",
+    "userCanonical": "https://lexkite.com/hi/words/behalf",
+    "lastCrawlTime": "2026-10-24T10:41:29Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/culminate",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/blog/confusing-words-in-english-with-hindi-meaning/",
+   "sitemap": "https://lexkite.com/sitemap-blog-hi.xml",
+   "group": "blog-hi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-ru.xml",
+   "group": "words-ru",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ru/words/",
+    "userCanonical": "https://lexkite.com/ru/words/",
+    "lastCrawlTime": "2026-10-24T02:01:46Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/customs",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/embed/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/words/deprivation",
+   "sitemap": "https://lexkite.com/sitemap-words-fr.xml",
+   "group": "words-fr",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/blog/eigo-jodoushi-can-could-should-must/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ja.xml",
+   "group": "blog-ja",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/words/dermatologist",
+   "sitemap": "https://lexkite.com/sitemap-words-fr.xml",
+   "group": "words-fr",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/tension",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/words/tension",
+    "userCanonical": "https://lexkite.com/th/words/tension",
+    "lastCrawlTime": "2026-10-24T07:38:33Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/blog/ielts-reading-skimming-scanning-taktikleri/",
+   "sitemap": "https://lexkite.com/sitemap-blog-tr.xml",
+   "group": "blog-tr",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/inform",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/id/blog/belajar-ielts-otodidak/",
+   "sitemap": "https://lexkite.com/sitemap-blog-id.xml",
+   "group": "blog-id",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/words/ambiguous",
+   "sitemap": "https://lexkite.com/sitemap-words-es.xml",
+   "group": "words-es",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/blog/carta-ielts-general-training/",
+   "sitemap": "https://lexkite.com/sitemap-blog-es.xml",
+   "group": "blog-es",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/go/vi/",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/blog/englische-aussprache-tipps/",
+   "sitemap": "https://lexkite.com/sitemap-blog-de.xml",
+   "group": "blog-de",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/overfishing",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/protagonist",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/and",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/teste-de-nivel-de-ingles/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/about/corrections/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/hi/about/corrections/",
+    "userCanonical": "https://lexkite.com/hi/about/corrections/",
+    "lastCrawlTime": "2026-10-26T15:07:02Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/expect",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/blog/present-perfect-wa-past-simple/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ar.xml",
+   "group": "blog-ar",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/benefit",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/conversations/interview",
+   "sitemap": "https://lexkite.com/sitemap-conversations.xml",
+   "group": "conversations",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/hi/conversations/interview",
+    "userCanonical": "https://lexkite.com/hi/conversations/interview",
+    "lastCrawlTime": "2026-10-24T08:07:51Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/conversations/",
+   "sitemap": "https://lexkite.com/sitemap-conversations.xml",
+   "group": "conversations",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ko/conversations/",
+    "userCanonical": "https://lexkite.com/ko/conversations/",
+    "lastCrawlTime": "2026-10-24T13:35:22Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-fr.xml",
+   "group": "words-fr",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/fr/words/",
+    "userCanonical": "https://lexkite.com/fr/words/",
+    "lastCrawlTime": "2026-10-24T04:26:23Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/english-level-test/c2/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/hi/english-level-test/c2/",
+    "userCanonical": "https://lexkite.com/hi/english-level-test/c2/",
+    "lastCrawlTime": "2026-10-26T12:36:19Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/taboo",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/commit",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/test-de-nivel-de-ingles/c1/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/es/test-de-nivel-de-ingles/c1/",
+    "userCanonical": "https://lexkite.com/es/test-de-nivel-de-ingles/c1/",
+    "lastCrawlTime": "2026-10-26T15:37:35Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/entity",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ko/words/entity",
+    "userCanonical": "https://lexkite.com/ko/words/entity",
+    "lastCrawlTime": "2026-10-24T10:17:10Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/schedule",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/famine",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/apposite",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/goods",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/id/blog/frasa-bahasa-inggris-untuk-meeting-kerja/",
+   "sitemap": "https://lexkite.com/sitemap-blog-id.xml",
+   "group": "blog-id",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/blog/ielts-listening-jeonryak-score-up-bibeop/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ko.xml",
+   "group": "blog-ko",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/leak",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/cause",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/rise",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/embed/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/words/encounter",
+   "sitemap": "https://lexkite.com/sitemap-words-de.xml",
+   "group": "words-de",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/heap",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/pursue",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/words/pursue",
+    "userCanonical": "https://lexkite.com/th/words/pursue",
+    "lastCrawlTime": "2026-10-24T11:11:32Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/ielts-band-calculator/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/words/utilise",
+   "sitemap": "https://lexkite.com/sitemap-words-pt.xml",
+   "group": "words-pt",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/pt/words/utilise",
+    "userCanonical": "https://lexkite.com/pt/words/utilise",
+    "lastCrawlTime": "2026-10-24T12:04:11Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ngu-phap/complex-sentences",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/words/dimension",
+   "sitemap": "https://lexkite.com/sitemap-words-pt.xml",
+   "group": "words-pt",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/adjectives-adverbs",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/adjectives-adverbs",
+    "userCanonical": "https://lexkite.com/en/grammar/adjectives-adverbs",
+    "lastCrawlTime": "2026-10-24T08:14:39Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/english-level-test/b2/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/rip",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/mark",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/cargo",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/customize",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/quarantine",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/closedown",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/stable",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/words/stable",
+    "userCanonical": "https://lexkite.com/th/words/stable",
+    "lastCrawlTime": "2026-10-24T07:39:38Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/blog/como-mejorar-el-listening-en-ingles/",
+   "sitemap": "https://lexkite.com/sitemap-blog-es.xml",
+   "group": "blog-es",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/rigid",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/words/rigid",
+    "userCanonical": "https://lexkite.com/th/words/rigid",
+    "lastCrawlTime": "2026-10-24T15:29:33Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/words/widespread",
+   "sitemap": "https://lexkite.com/sitemap-words-zh.xml",
+   "group": "words-zh",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/speaking/khoa-hoc-cong-nghe-trong-nha",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/speaking/khoa-hoc-cong-nghe-trong-nha",
+    "userCanonical": "https://lexkite.com/speaking/khoa-hoc-cong-nghe-trong-nha",
+    "lastCrawlTime": "2026-10-24T05:26:26Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/blog/dictation-listening-practice-technique-hindi/",
+   "sitemap": "https://lexkite.com/sitemap-blog-hi.xml",
+   "group": "blog-hi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/vocabulary/opinion",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/vocabulary/opinion",
+    "userCanonical": "https://lexkite.com/en/vocabulary/opinion",
+    "lastCrawlTime": "2026-10-24T12:54:30Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/blog/ielts-collocation-yeongeo-yeoneo-chongjeongri/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ko.xml",
+   "group": "blog-ko",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/blog/discurso-indireto-em-ingles/",
+   "sitemap": "https://lexkite.com/sitemap-blog-pt.xml",
+   "group": "blog-pt",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/ielts-writing/task-1/sportsgender",
+   "sitemap": "https://lexkite.com/sitemap-ielts-writing.xml",
+   "group": "ielts-writing",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/term",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/preview",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/mix",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/adjectives-special",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/adjectives-special",
+    "userCanonical": "https://lexkite.com/en/grammar/adjectives-special",
+    "lastCrawlTime": "2026-10-24T08:14:06Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/words/contrary",
+   "sitemap": "https://lexkite.com/sitemap-words-ja.xml",
+   "group": "words-ja",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ja/words/contrary",
+    "userCanonical": "https://lexkite.com/ja/words/contrary",
+    "lastCrawlTime": "2026-10-24T12:44:48Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/blog/phrasal-verb-thi-chai-boi/",
+   "sitemap": "https://lexkite.com/sitemap-blog-th.xml",
+   "group": "blog-th",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/words/reluctance",
+   "sitemap": "https://lexkite.com/sitemap-words-pt.xml",
+   "group": "words-pt",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/pt/words/reluctance",
+    "userCanonical": "https://lexkite.com/pt/words/reluctance",
+    "lastCrawlTime": "2026-10-24T12:06:55Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/blog/ielts-speaking-part-3-nasaih/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ar.xml",
+   "group": "blog-ar",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/pronunciation/eye-diphthong",
+   "sitemap": "https://lexkite.com/sitemap-pronunciation.xml",
+   "group": "pronunciation",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/",
+    "userCanonical": "https://lexkite.com/th/",
+    "lastCrawlTime": "2026-11-05T19:19:35Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/found",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/words/found",
+    "userCanonical": "https://lexkite.com/th/words/found",
+    "lastCrawlTime": "2026-10-26T00:23:35Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/booking",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/ielts-writing/task-1/schoolsite",
+   "sitemap": "https://lexkite.com/sitemap-ielts-writing.xml",
+   "group": "ielts-writing",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/search",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/blog/ielts-calisma-plani-sifirdan-6-5-seviyesine/",
+   "sitemap": "https://lexkite.com/sitemap-blog-tr.xml",
+   "group": "blog-tr",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/blog/nen-thi-ielts-toeic-hay-toefl/",
+   "sitemap": "https://lexkite.com/sitemap-blog-vi.xml",
+   "group": "blog-vi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/vi/blog/nen-thi-ielts-toeic-hay-toefl/",
+    "userCanonical": "https://lexkite.com/vi/blog/nen-thi-ielts-toeic-hay-toefl/",
+    "lastCrawlTime": "2026-10-24T12:52:56Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/blog/cach-luyen-noi-tieng-anh-troi-chay/",
+   "sitemap": "https://lexkite.com/sitemap-blog-vi.xml",
+   "group": "blog-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/vi/blog/cach-luyen-noi-tieng-anh-troi-chay/",
+    "userCanonical": "https://lexkite.com/vi/blog/cach-luyen-noi-tieng-anh-troi-chay/",
+    "lastCrawlTime": "2026-12-06T16:40:05Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/blog/englisch-lernen-tipps/",
+   "sitemap": "https://lexkite.com/sitemap-blog-de.xml",
+   "group": "blog-de",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/de/blog/englisch-lernen-tipps/",
+    "userCanonical": "https://lexkite.com/de/blog/englisch-lernen-tipps/",
+    "lastCrawlTime": "2026-11-15T19:08:39Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/blog/cach-viet-doan-van-tieng-anh/",
+   "sitemap": "https://lexkite.com/sitemap-blog-vi.xml",
+   "group": "blog-vi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/id/blog/collocation-bahasa-inggris-untuk-ielts/",
+   "sitemap": "https://lexkite.com/sitemap-blog-id.xml",
+   "group": "blog-id",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/conversations/",
+   "sitemap": "https://lexkite.com/sitemap-conversations.xml",
+   "group": "conversations",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/es/conversations/",
+    "userCanonical": "https://lexkite.com/es/conversations/",
+    "lastCrawlTime": "2026-10-29T09:00:59Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/enjoyable",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/blog/artikli-v-angliyskom/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ru.xml",
+   "group": "blog-ru",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ru/blog/artikli-v-angliyskom/",
+    "userCanonical": "https://lexkite.com/ru/blog/artikli-v-angliyskom/",
+    "lastCrawlTime": "2026-10-22T22:54:22Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/blog/hifz-al-kalimat-al-injliziya/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ar.xml",
+   "group": "blog-ar",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ar/blog/hifz-al-kalimat-al-injliziya/",
+    "userCanonical": "https://lexkite.com/ar/blog/hifz-al-kalimat-al-injliziya/",
+    "lastCrawlTime": "2026-10-24T09:30:15Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/businessperson",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/ielts-reading-true-false-not-given/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/blog/ielts-reading-true-false-not-given/",
+    "userCanonical": "https://lexkite.com/en/blog/ielts-reading-true-false-not-given/",
+    "lastCrawlTime": "2026-10-24T13:21:54Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/choice",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/mower",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/ing-ed-adjectives-prepositions",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/ing-ed-adjectives-prepositions",
+    "userCanonical": "https://lexkite.com/en/grammar/ing-ed-adjectives-prepositions",
+    "lastCrawlTime": "2026-10-24T08:16:41Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/words/deduce",
+   "sitemap": "https://lexkite.com/sitemap-words-fr.xml",
+   "group": "words-fr",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/fr/words/deduce",
+    "userCanonical": "https://lexkite.com/fr/words/deduce",
+    "lastCrawlTime": "2026-11-06T11:27:22Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/vehicle",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/blog/loi-dung-mao-tu-a-an-the/",
+   "sitemap": "https://lexkite.com/sitemap-blog-vi.xml",
+   "group": "blog-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/vi/blog/loi-dung-mao-tu-a-an-the/",
+    "userCanonical": "https://lexkite.com/vi/blog/loi-dung-mao-tu-a-an-the/",
+    "lastCrawlTime": "2026-10-23T11:16:27Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/hesitation",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/blog/",
+   "sitemap": "https://lexkite.com/sitemap-blog-de.xml",
+   "group": "blog-de",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Excluded by ‘noindex’ tag",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "BLOCKED_BY_META_TAG",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/de/blog/",
+    "userCanonical": "https://lexkite.com/de/blog/",
+    "lastCrawlTime": "2026-10-17T20:08:09Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/irregular-verbs/",
+   "sitemap": "https://lexkite.com/sitemap-irregular-verbs.xml",
+   "group": "irregular-verbs",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/appraisal",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/ielts-writing/task-1/ageing",
+   "sitemap": "https://lexkite.com/sitemap-ielts-writing.xml",
+   "group": "ielts-writing",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/ielts-band-calculator/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/awning",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Excluded by ‘noindex’ tag",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "BLOCKED_BY_META_TAG",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ko/words/awning",
+    "userCanonical": "https://lexkite.com/ko/words/awning",
+    "lastCrawlTime": "2026-10-24T06:47:07Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/words/formula",
+   "sitemap": "https://lexkite.com/sitemap-words-zh.xml",
+   "group": "words-zh",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/zh/words/formula",
+    "userCanonical": "https://lexkite.com/zh/words/formula",
+    "lastCrawlTime": "2026-10-27T22:14:11Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/id/blog/true-false-not-given-ielts/",
+   "sitemap": "https://lexkite.com/sitemap-blog-id.xml",
+   "group": "blog-id",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/scaffolding",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/blog/",
+   "sitemap": "https://lexkite.com/sitemap-blog-es.xml",
+   "group": "blog-es",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/es/blog/",
+    "userCanonical": "https://lexkite.com/es/blog/",
+    "lastCrawlTime": "2026-10-29T06:56:01Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/letter",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/pronunciation/m-sound",
+   "sitemap": "https://lexkite.com/sitemap-pronunciation.xml",
+   "group": "pronunciation",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/eviction",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/words/eviction",
+    "userCanonical": "https://lexkite.com/en/words/eviction",
+    "lastCrawlTime": "2026-10-24T08:10:53Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/words/acknowledge",
+   "sitemap": "https://lexkite.com/sitemap-words-tr.xml",
+   "group": "words-tr",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/tr/words/acknowledge",
+    "userCanonical": "https://lexkite.com/tr/words/acknowledge",
+    "lastCrawlTime": "2026-10-24T08:02:37Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/vocabulary/describe",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/speaking/suc-khoe",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/speaking/suc-khoe",
+    "userCanonical": "https://lexkite.com/speaking/suc-khoe",
+    "lastCrawlTime": "2026-10-24T12:55:54Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/productive",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/blog/ielts-speaking-part-3-theknik/",
+   "sitemap": "https://lexkite.com/sitemap-blog-th.xml",
+   "group": "blog-th",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/words/panel",
+   "sitemap": "https://lexkite.com/sitemap-words-de.xml",
+   "group": "words-de",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/de/words/panel",
+    "userCanonical": "https://lexkite.com/de/words/panel",
+    "lastCrawlTime": "2026-11-02T14:41:00Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/bursar",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/words/bursar",
+    "userCanonical": "https://lexkite.com/en/words/bursar",
+    "lastCrawlTime": "2026-10-24T11:45:49Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/ielts-writing/task-1/energy",
+   "sitemap": "https://lexkite.com/sitemap-ielts-writing.xml",
+   "group": "ielts-writing",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/about/editorial-policy/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/punctuation",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/punctuation",
+    "userCanonical": "https://lexkite.com/en/grammar/punctuation",
+    "lastCrawlTime": "2026-10-24T07:56:07Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/words/civil",
+   "sitemap": "https://lexkite.com/sitemap-words-de.xml",
+   "group": "words-de",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/words/straightforward",
+   "sitemap": "https://lexkite.com/sitemap-words-de.xml",
+   "group": "words-de",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/de/words/straightforward",
+    "userCanonical": "https://lexkite.com/de/words/straightforward",
+    "lastCrawlTime": "2026-10-24T09:05:25Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/id/blog/reported-speech-bahasa-inggris/",
+   "sitemap": "https://lexkite.com/sitemap-blog-id.xml",
+   "group": "blog-id",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/blog/tu-vung-ielts-chu-de-technology/",
+   "sitemap": "https://lexkite.com/sitemap-blog-vi.xml",
+   "group": "blog-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/specific",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/pronunciation/th-sounds-theta-eth",
+   "sitemap": "https://lexkite.com/sitemap-pronunciation.xml",
+   "group": "pronunciation",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/pronunciation/th-sounds-theta-eth",
+    "userCanonical": "https://lexkite.com/en/pronunciation/th-sounds-theta-eth",
+    "lastCrawlTime": "2026-10-24T06:50:56Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/ielts-writing/general-task-1/gt7",
+   "sitemap": "https://lexkite.com/sitemap-ielts-writing.xml",
+   "group": "ielts-writing",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/overcrowd",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/words/after-which",
+   "sitemap": "https://lexkite.com/sitemap-words-pt.xml",
+   "group": "words-pt",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-de.xml",
+   "group": "words-de",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/de/words/",
+    "userCanonical": "https://lexkite.com/de/words/",
+    "lastCrawlTime": "2026-10-27T23:36:30Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/about/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/about/editorial-policy/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/fr/about/editorial-policy/",
+    "userCanonical": "https://lexkite.com/fr/about/editorial-policy/",
+    "lastCrawlTime": "2026-10-27T15:05:28Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/blog/business-eigo-denwa-phrases/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ja.xml",
+   "group": "blog-ja",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/edit",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/subsidize",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/parts-of-speech-patterns",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/parts-of-speech-patterns",
+    "userCanonical": "https://lexkite.com/en/grammar/parts-of-speech-patterns",
+    "lastCrawlTime": "2026-10-24T08:16:09Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/id/words/reside",
+   "sitemap": "https://lexkite.com/sitemap-words-id.xml",
+   "group": "words-id",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/id/words/reside",
+    "userCanonical": "https://lexkite.com/id/words/reside",
+    "lastCrawlTime": "2026-10-24T12:28:39Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/conversations/",
+   "sitemap": "https://lexkite.com/sitemap-conversations.xml",
+   "group": "conversations",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ar/conversations/",
+    "userCanonical": "https://lexkite.com/ar/conversations/",
+    "lastCrawlTime": "2026-10-24T03:58:13Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/blog/auf-englisch-denken-ohne-uebersetzen/",
+   "sitemap": "https://lexkite.com/sitemap-blog-de.xml",
+   "group": "blog-de",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/increase",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/irregular-verbs/",
+   "sitemap": "https://lexkite.com/sitemap-irregular-verbs.xml",
+   "group": "irregular-verbs",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/words/comprise",
+   "sitemap": "https://lexkite.com/sitemap-words-fr.xml",
+   "group": "words-fr",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/organism",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/blog/ru-he-yong-ying-yu-si-wei-bu-fan-yi/",
+   "sitemap": "https://lexkite.com/sitemap-blog-zh.xml",
+   "group": "blog-zh",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/stage",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-ja.xml",
+   "group": "words-ja",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ja/words/",
+    "userCanonical": "https://lexkite.com/ja/words/",
+    "lastCrawlTime": "2026-10-24T03:22:06Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/raincoat",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/words/ultimate",
+   "sitemap": "https://lexkite.com/sitemap-words-hi.xml",
+   "group": "words-hi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/hi/words/ultimate",
+    "userCanonical": "https://lexkite.com/hi/words/ultimate",
+    "lastCrawlTime": "2026-10-24T10:44:34Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/blog/al-mabni-lil-majhul-fi-al-injliziyyah-passive-voice/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ar.xml",
+   "group": "blog-ar",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/end",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/suite",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/blog/como-pensar-en-ingles-sin-traducir/",
+   "sitemap": "https://lexkite.com/sitemap-blog-es.xml",
+   "group": "blog-es",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tu-vung/ngsl3",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/guest",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/conversations/presenting",
+   "sitemap": "https://lexkite.com/sitemap-conversations.xml",
+   "group": "conversations",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ru/conversations/presenting",
+    "userCanonical": "https://lexkite.com/ru/conversations/presenting",
+    "lastCrawlTime": "2026-10-24T08:10:15Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/blog/duong-cong-quen-lang-ebbinghaus/",
+   "sitemap": "https://lexkite.com/sitemap-blog-vi.xml",
+   "group": "blog-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/vi/blog/duong-cong-quen-lang-ebbinghaus/",
+    "userCanonical": "https://lexkite.com/vi/blog/duong-cong-quen-lang-ebbinghaus/",
+    "lastCrawlTime": "2026-10-19T02:42:52Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/ielts-writing/task-1/phones",
+   "sitemap": "https://lexkite.com/sitemap-ielts-writing.xml",
+   "group": "ielts-writing",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/ielts-writing/task-1/phones",
+    "userCanonical": "https://lexkite.com/en/ielts-writing/task-1/phones",
+    "lastCrawlTime": "2026-10-24T08:17:06Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/ielts-listening-tips/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/blog/ielts-listening-tips/",
+    "userCanonical": "https://lexkite.com/en/blog/ielts-listening-tips/",
+    "lastCrawlTime": "2026-10-25T16:57:04Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/stative-dynamic",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/stative-dynamic",
+    "userCanonical": "https://lexkite.com/en/grammar/stative-dynamic",
+    "lastCrawlTime": "2026-10-24T08:07:20Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/about/editorial-policy/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/season",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/view",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/blog/apprendre-anglais-seul/",
+   "sitemap": "https://lexkite.com/sitemap-blog-fr.xml",
+   "group": "blog-fr",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/fr/blog/apprendre-anglais-seul/",
+    "userCanonical": "https://lexkite.com/fr/blog/apprendre-anglais-seul/",
+    "lastCrawlTime": "2026-11-26T00:41:59Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/blog/ingilizce-artikeller-a-an-the-kullanimi-kurallari/",
+   "sitemap": "https://lexkite.com/sitemap-blog-tr.xml",
+   "group": "blog-tr",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/words/undertake",
+   "sitemap": "https://lexkite.com/sitemap-words-es.xml",
+   "group": "words-es",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/es/words/undertake",
+    "userCanonical": "https://lexkite.com/es/words/undertake",
+    "lastCrawlTime": "2026-10-24T06:46:22Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/blog/business-eigo-meeting-phrases/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ja.xml",
+   "group": "blog-ja",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/irregular-verbs/",
+   "sitemap": "https://lexkite.com/sitemap-irregular-verbs.xml",
+   "group": "irregular-verbs",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/blog/collocations-anglaises-pour-ielts/",
+   "sitemap": "https://lexkite.com/sitemap-blog-fr.xml",
+   "group": "blog-fr",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/words/abandon",
+   "sitemap": "https://lexkite.com/sitemap-words-tr.xml",
+   "group": "words-tr",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/tr/words/abandon",
+    "userCanonical": "https://lexkite.com/tr/words/abandon",
+    "lastCrawlTime": "2026-10-24T09:29:32Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/blog/kham-sap-ielts-theknoloyi-lae-ai/",
+   "sitemap": "https://lexkite.com/sitemap-blog-th.xml",
+   "group": "blog-th",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/paperback",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/blog/english-phrasal-verbs-in-hindi/",
+   "sitemap": "https://lexkite.com/sitemap-blog-hi.xml",
+   "group": "blog-hi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/words/topic/awl6",
+   "sitemap": "https://lexkite.com/sitemap-words-hi.xml",
+   "group": "words-hi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/spaced-repetition-for-language-learning/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/blog/spaced-repetition-for-language-learning/",
+    "userCanonical": "https://lexkite.com/en/blog/spaced-repetition-for-language-learning/",
+    "lastCrawlTime": "2026-10-24T13:04:43Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/academic-word-list/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/blog/academic-word-list/",
+    "userCanonical": "https://lexkite.com/en/blog/academic-word-list/",
+    "lastCrawlTime": "2026-10-19T08:58:01Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/for",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/centripetal",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/ubiquitous",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/blog/vocabulario-ielts-tecnologia-e-innovacion/",
+   "sitemap": "https://lexkite.com/sitemap-blog-es.xml",
+   "group": "blog-es",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/citadel",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/blog/al-jumal-al-muaqqadah-complex-sentences-ielts-writing/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ar.xml",
+   "group": "blog-ar",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/blog/yeongeo-yeoneum-connected-speech-gyuchig/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ko.xml",
+   "group": "blog-ko",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/calculadora-nota-ielts/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/passive-voice",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/passive-voice",
+    "userCanonical": "https://lexkite.com/en/grammar/passive-voice",
+    "lastCrawlTime": "2026-10-24T08:05:00Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/embed/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/words/occupy",
+   "sitemap": "https://lexkite.com/sitemap-words-de.xml",
+   "group": "words-de",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/de/words/occupy",
+    "userCanonical": "https://lexkite.com/de/words/occupy",
+    "lastCrawlTime": "2026-10-24T07:39:28Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/charge",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-zh.xml",
+   "group": "words-zh",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/zh/words/",
+    "userCanonical": "https://lexkite.com/zh/words/",
+    "lastCrawlTime": "2026-10-24T13:26:27Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/words/adjacent",
+   "sitemap": "https://lexkite.com/sitemap-words-ar.xml",
+   "group": "words-ar",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ar/words/adjacent",
+    "userCanonical": "https://lexkite.com/ar/words/adjacent",
+    "lastCrawlTime": "2026-10-27T15:46:22Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/schools",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Duplicate, Google chose different canonical than user",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/schools",
+    "userCanonical": "https://lexkite.com/en/schools",
+    "lastCrawlTime": "2026-10-23T05:37:29Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/rhyme",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/data",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/fsrs-algorithm-explained/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/blog/fsrs-algorithm-explained/",
+    "userCanonical": "https://lexkite.com/en/blog/fsrs-algorithm-explained/",
+    "lastCrawlTime": "2026-10-24T13:01:42Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/words/abandon",
+   "sitemap": "https://lexkite.com/sitemap-words-fr.xml",
+   "group": "words-fr",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/blog/ielts-kelimeleri-teknoloji-ve-yapay-zeka/",
+   "sitemap": "https://lexkite.com/sitemap-blog-tr.xml",
+   "group": "blog-tr",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/blog/utiliser-dictionnaire-anglais-unilingue/",
+   "sitemap": "https://lexkite.com/sitemap-blog-fr.xml",
+   "group": "blog-fr",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/address-an-audience",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Excluded by ‘noindex’ tag",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "BLOCKED_BY_META_TAG",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ko/words/address-an-audience",
+    "userCanonical": "https://lexkite.com/ko/words/address-an-audience",
+    "lastCrawlTime": "2026-10-25T15:09:25Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/cashier",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/salesperson",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/insufficient",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/sparrow",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/allotment",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/blog/englisch-vokabeln-lernen/",
+   "sitemap": "https://lexkite.com/sitemap-blog-de.xml",
+   "group": "blog-de",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/blog/artigos-em-ingles-a-an-the-regras-e-exemplos/",
+   "sitemap": "https://lexkite.com/sitemap-blog-pt.xml",
+   "group": "blog-pt",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/pollute",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/active",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/nightclub",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/detect",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/words/detect",
+    "userCanonical": "https://lexkite.com/th/words/detect",
+    "lastCrawlTime": "2026-10-24T15:02:33Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/startup",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/shaft",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/removal",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/blog/tempos-verbais-em-ingles-resumo/",
+   "sitemap": "https://lexkite.com/sitemap-blog-pt.xml",
+   "group": "blog-pt",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/professionally",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ko/words/",
+    "userCanonical": "https://lexkite.com/ko/words/",
+    "lastCrawlTime": "2026-10-24T13:28:35Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/achievable",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/tempt",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/words/identical",
+   "sitemap": "https://lexkite.com/sitemap-words-ja.xml",
+   "group": "words-ja",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ja/words/identical",
+    "userCanonical": "https://lexkite.com/ja/words/identical",
+    "lastCrawlTime": "2026-10-24T12:46:09Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/cabin",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/english-word-stress-rules/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/mountaineer",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/survive",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/vi/words/survive",
+    "userCanonical": "https://lexkite.com/vi/words/survive",
+    "lastCrawlTime": "2026-10-24T08:19:49Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/about/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/against",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/blog/ielts-speaking-parte-2-y-3-estructura/",
+   "sitemap": "https://lexkite.com/sitemap-blog-es.xml",
+   "group": "blog-es",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/words/dynamic",
+   "sitemap": "https://lexkite.com/sitemap-words-ja.xml",
+   "group": "words-ja",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ja/words/dynamic",
+    "userCanonical": "https://lexkite.com/ja/words/dynamic",
+    "lastCrawlTime": "2026-10-24T12:46:04Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/blog/ingilizce-toplanti-kaliplari-is-hayati/",
+   "sitemap": "https://lexkite.com/sitemap-blog-tr.xml",
+   "group": "blog-tr",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/words/reveal",
+   "sitemap": "https://lexkite.com/sitemap-words-ru.xml",
+   "group": "words-ru",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ru/words/reveal",
+    "userCanonical": "https://lexkite.com/ru/words/reveal",
+    "lastCrawlTime": "2026-10-25T02:11:41Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/pronunciation/oy-diphthong",
+   "sitemap": "https://lexkite.com/sitemap-pronunciation.xml",
+   "group": "pronunciation",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ngu-phap/modals-ability-permission",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/resolve",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/vi/words/resolve",
+    "userCanonical": "https://lexkite.com/vi/words/resolve",
+    "lastCrawlTime": "2026-12-10T08:58:16Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/happy",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/words/reverse",
+   "sitemap": "https://lexkite.com/sitemap-words-zh.xml",
+   "group": "words-zh",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/zh/words/reverse",
+    "userCanonical": "https://lexkite.com/zh/words/reverse",
+    "lastCrawlTime": "2026-10-25T17:15:08Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/antonym",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/blog/diktant-po-angliyskomu-dictation-audirovanie/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ru.xml",
+   "group": "blog-ru",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/surcharge",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/conversations/opinions",
+   "sitemap": "https://lexkite.com/sitemap-conversations.xml",
+   "group": "conversations",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/tr/conversations/opinions",
+    "userCanonical": "https://lexkite.com/tr/conversations/opinions",
+    "lastCrawlTime": "2026-10-24T12:19:05Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/pt/words/confine",
+   "sitemap": "https://lexkite.com/sitemap-words-pt.xml",
+   "group": "words-pt",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/pt/words/confine",
+    "userCanonical": "https://lexkite.com/pt/words/confine",
+    "lastCrawlTime": "2026-10-24T12:07:07Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/intersection",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/will",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/minor",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/pronunciation/ay-diphthong",
+   "sitemap": "https://lexkite.com/sitemap-pronunciation.xml",
+   "group": "pronunciation",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/pronunciation/ay-diphthong",
+    "userCanonical": "https://lexkite.com/en/pronunciation/ay-diphthong",
+    "lastCrawlTime": "2026-10-24T07:36:52Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/blog/kak-polzovatsya-anglo-angliyskim-slovarem/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ru.xml",
+   "group": "blog-ru",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/garish",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/blog/englische-fragen-bilden-fragewoerter-regeln/",
+   "sitemap": "https://lexkite.com/sitemap-blog-de.xml",
+   "group": "blog-de",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/mower",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/words/bulk",
+   "sitemap": "https://lexkite.com/sitemap-words-zh.xml",
+   "group": "words-zh",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/zh/words/bulk",
+    "userCanonical": "https://lexkite.com/zh/words/bulk",
+    "lastCrawlTime": "2026-10-24T15:51:21Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/beyond",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/know",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/drug",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/deploy",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/uniform",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/words/uniform",
+    "userCanonical": "https://lexkite.com/en/words/uniform",
+    "lastCrawlTime": "2026-10-24T11:41:04Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/id/blog/tabel-simbol-ipa-bahasa-inggris/",
+   "sitemap": "https://lexkite.com/sitemap-blog-id.xml",
+   "group": "blog-id",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/tackle",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/blog/frazy-dlya-peregovorov-na-angliyskom/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ru.xml",
+   "group": "blog-ru",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/blog/ipa-lautschrift-englisch-tabelle-aussprache/",
+   "sitemap": "https://lexkite.com/sitemap-blog-de.xml",
+   "group": "blog-de",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-es.xml",
+   "group": "words-es",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/es/words/",
+    "userCanonical": "https://lexkite.com/es/words/",
+    "lastCrawlTime": "2026-10-31T21:26:00Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/testimonial",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/blog/connected-speech-rules-in-english-hindi/",
+   "sitemap": "https://lexkite.com/sitemap-blog-hi.xml",
+   "group": "blog-hi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/benign",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/completely",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/blog/eiei-jisho-tsukaikata-osusume/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ja.xml",
+   "group": "blog-ja",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/rubric",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/supplementary",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/deplete",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/words/edit",
+   "sitemap": "https://lexkite.com/sitemap-words-hi.xml",
+   "group": "words-hi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/hi/words/edit",
+    "userCanonical": "https://lexkite.com/hi/words/edit",
+    "lastCrawlTime": "2026-10-24T10:38:23Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/sorcerer",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/irregular-verbs/",
+   "sitemap": "https://lexkite.com/sitemap-irregular-verbs.xml",
+   "group": "irregular-verbs",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/pronunciation/short-a-sound",
+   "sitemap": "https://lexkite.com/sitemap-pronunciation.xml",
+   "group": "pronunciation",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/pronunciation/short-a-sound",
+    "userCanonical": "https://lexkite.com/en/pronunciation/short-a-sound",
+    "lastCrawlTime": "2026-10-24T07:35:50Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/es/words/comprehensive",
+   "sitemap": "https://lexkite.com/sitemap-words-es.xml",
+   "group": "words-es",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/es/words/comprehensive",
+    "userCanonical": "https://lexkite.com/es/words/comprehensive",
+    "lastCrawlTime": "2026-10-24T07:58:21Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/replacement",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/blog/verbes-modaux-anglais-can-could-should-must/",
+   "sitemap": "https://lexkite.com/sitemap-blog-fr.xml",
+   "group": "blog-fr",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/oxidation",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/household",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/about/editorial-policy/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/connected-speech-in-english/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/attitude",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ru/words/intense",
+   "sitemap": "https://lexkite.com/sitemap-words-ru.xml",
+   "group": "words-ru",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ru/words/intense",
+    "userCanonical": "https://lexkite.com/ru/words/intense",
+    "lastCrawlTime": "2026-10-24T07:27:33Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/vary",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/words/vary",
+    "userCanonical": "https://lexkite.com/th/words/vary",
+    "lastCrawlTime": "2026-10-24T07:37:36Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/hit",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/blog/ri-chang-ying-yu-kou-yu-chang-yong-ju-xing/",
+   "sitemap": "https://lexkite.com/sitemap-blog-zh.xml",
+   "group": "blog-zh",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ar/words/motive",
+   "sitemap": "https://lexkite.com/sitemap-words-ar.xml",
+   "group": "words-ar",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ar/words/motive",
+    "userCanonical": "https://lexkite.com/ar/words/motive",
+    "lastCrawlTime": "2026-10-24T06:36:21Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/awareness",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/blog/about/",
+   "sitemap": "https://lexkite.com/sitemap-blog-zh.xml",
+   "group": "blog-zh",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/zh/blog/about/",
+    "userCanonical": "https://lexkite.com/zh/blog/about/",
+    "lastCrawlTime": "2026-10-24T13:20:16Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/actively",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/navy",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/blog/english-to-english-dictionary-kaise-use-kare/",
+   "sitemap": "https://lexkite.com/sitemap-blog-hi.xml",
+   "group": "blog-hi",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/ielts-band-calculator/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ngu-phap/quantity-advanced",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ngu-phap/quantity-advanced",
+    "userCanonical": "https://lexkite.com/ngu-phap/quantity-advanced",
+    "lastCrawlTime": "2026-10-24T08:24:16Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/garish",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/nail",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/toeic-part-5-practice/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/argue",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-th.xml",
+   "group": "words-th",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/th/words/",
+    "userCanonical": "https://lexkite.com/th/words/",
+    "lastCrawlTime": "2026-10-24T04:25:08Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/counsel",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/clock-in",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/id/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-id.xml",
+   "group": "words-id",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/id/words/",
+    "userCanonical": "https://lexkite.com/id/words/",
+    "lastCrawlTime": "2026-10-24T03:58:17Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/violate",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ko/words/violate",
+    "userCanonical": "https://lexkite.com/ko/words/violate",
+    "lastCrawlTime": "2026-10-24T09:40:34Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/back",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/that",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/words/",
+   "sitemap": "https://lexkite.com/sitemap-words-tr.xml",
+   "group": "words-tr",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/tr/words/",
+    "userCanonical": "https://lexkite.com/tr/words/",
+    "lastCrawlTime": "2026-10-28T07:06:41Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/medicine",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/blog/yeongeo-uimunmun-mandeulgi-gongsig/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ko.xml",
+   "group": "blog-ko",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/words/be-consistent-with",
+   "sitemap": "https://lexkite.com/sitemap-words-ja.xml",
+   "group": "words-ja",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Excluded by ‘noindex’ tag",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "BLOCKED_BY_META_TAG",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ja/words/be-consistent-with",
+    "userCanonical": "https://lexkite.com/ja/words/be-consistent-with",
+    "lastCrawlTime": "2026-10-24T07:21:00Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/th/embed/",
+   "sitemap": "https://lexkite.com/sitemap-authority.xml",
+   "group": "authority",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/extinguisher",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/de/words/chlorophyll",
+   "sitemap": "https://lexkite.com/sitemap-words-de.xml",
+   "group": "words-de",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/kiem-tra-trinh-do-tieng-anh/a2/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/blog/how-to-catch-fast-speech-in-ielts-listening/",
+   "sitemap": "https://lexkite.com/sitemap-blog-en.xml",
+   "group": "blog-en",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/whereas",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/fit",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/samples/p62",
+   "sitemap": "https://lexkite.com/sitemap-pages.xml",
+   "group": "pages",
+   "tier": "B",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/samples/p62",
+    "userCanonical": "https://lexkite.com/samples/p62",
+    "lastCrawlTime": "2026-11-14T02:16:41Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/blog/discours-indirect-anglais-reported-speech/",
+   "sitemap": "https://lexkite.com/sitemap-blog-fr.xml",
+   "group": "blog-fr",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/fr/entrainement-toeic-part-5/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/fr/entrainement-toeic-part-5/",
+    "userCanonical": "https://lexkite.com/fr/entrainement-toeic-part-5/",
+    "lastCrawlTime": "2026-11-26T09:28:00Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/resume",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/documentary",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/blog/luyen-nghe-tieng-anh-hieu-qua/",
+   "sitemap": "https://lexkite.com/sitemap-blog-vi.xml",
+   "group": "blog-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/blog/eibun-resume-cv-kakikata-template/",
+   "sitemap": "https://lexkite.com/sitemap-blog-ja.xml",
+   "group": "blog-ja",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ja/words/induce",
+   "sitemap": "https://lexkite.com/sitemap-words-ja.xml",
+   "group": "words-ja",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/ja/words/induce",
+    "userCanonical": "https://lexkite.com/ja/words/induce",
+    "lastCrawlTime": "2026-10-24T06:30:01Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/grammar/tenses-ielts",
+   "sitemap": "https://lexkite.com/sitemap-grammar.xml",
+   "group": "grammar",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/en/grammar/tenses-ielts",
+    "userCanonical": "https://lexkite.com/en/grammar/tenses-ielts",
+    "lastCrawlTime": "2026-10-24T08:03:29Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/refinery",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/hi/words/found",
+   "sitemap": "https://lexkite.com/sitemap-words-hi.xml",
+   "group": "words-hi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/hi/words/found",
+    "userCanonical": "https://lexkite.com/hi/words/found",
+    "lastCrawlTime": "2026-10-24T20:08:05Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/vi/words/damage",
+   "sitemap": "https://lexkite.com/sitemap-words-vi.xml",
+   "group": "words-vi",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/en/words/photocopier",
+   "sitemap": "https://lexkite.com/sitemap-words-en.xml",
+   "group": "words-en",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/zh/blog/bei-dan-ci-de-fang-fa/",
+   "sitemap": "https://lexkite.com/sitemap-blog-zh.xml",
+   "group": "blog-zh",
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Crawled - currently not indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://lexkite.com/zh/blog/bei-dan-ci-de-fang-fa/",
+    "userCanonical": "https://lexkite.com/zh/blog/bei-dan-ci-de-fang-fa/",
+    "lastCrawlTime": "2026-10-27T07:50:59Z"
+   }
+  },
+  {
+   "url": "https://lexkite.com/tr/ingilizce-seviye-testi/c1/",
+   "sitemap": "https://lexkite.com/sitemap-tools.xml",
+   "group": "tools",
+   "extra": true,
+   "tier": "A",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  },
+  {
+   "url": "https://lexkite.com/ko/words/curtail",
+   "sitemap": "https://lexkite.com/sitemap-words-ko.xml",
+   "group": "words-ko",
+   "tier": "C",
+   "result": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  }
+ ],
+ "alerts": [],
+ "tiers": {
+  "open": 1,
+  "A": {
+   "urls": 1500,
+   "sampled": 180,
+   "indexed": 0,
+   "rate": 0,
+   "est": 0
+  },
+  "B": {
+   "urls": 1500,
+   "sampled": 32,
+   "indexed": 1,
+   "rate": 0.03125,
+   "est": 47
+  },
+  "C": {
+   "urls": 10435,
+   "sampled": 140,
+   "indexed": 0,
+   "rate": 0,
+   "est": 0
+  }
+ }
+}

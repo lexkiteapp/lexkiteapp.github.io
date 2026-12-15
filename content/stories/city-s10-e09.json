@@ -1,0 +1,556 @@
+{
+ "id": "city-s10-e09",
+ "kind": "comic",
+ "series": "city-s10",
+ "no": 9,
+ "level": "B1",
+ "title": "The Human Question",
+ "summary": "Kit asks a human question about what makes a friend, and Victor answers.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S10 - Year 2090"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-45823d8c",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Kit": "carlos",
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Difficult Question",
+   "sentences": [
+    {
+     "who": "Kit",
+     "text": "What makes someone human?",
+     "img": "c1-p01-45a7e279",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I think a human can express a feeling.",
+     "img": "c1-p02-42cb7cb2",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can a robot understand a feeling?",
+     "img": "c1-p03-8872cab9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You can listen when someone speaks.",
+     "img": "c1-p04-2cfba3f6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Is every human a friend?",
+     "img": "c1-p05-01af5fc4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "No, a friend earns your trust.",
+     "img": "c1-p06-4fd617d6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Can I earn trust too?",
+     "img": "c1-p07-62fb1f17",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, through kindness and honest actions.",
+     "img": "c1-p08-183a4169",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My opinion is that doors are kind.",
+     "img": "c1-p09-f541735c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A door cannot make a choice.",
+     "img": "c1-p10-8e8754b6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I understand my mistake now.",
+     "img": "c1-p11-c8c7638b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's ask James for his opinion.",
+     "img": "c1-p12-03d1ffea",
+     "h": 810
+    }
+   ],
+   "words": [
+    "human",
+    "understand",
+    "listen",
+    "friend",
+    "trust",
+    "honest",
+    "opinion",
+    "choice",
+    "mistake"
+   ],
+   "quiz": [
+    {
+     "q": "What does Kit ask about?",
+     "options": [
+      "Being human",
+      "Rain",
+      "A parcel"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Being human\"."
+    },
+    {
+     "q": "How can Kit earn trust?",
+     "options": [
+      "A bigger screen",
+      "Kind actions",
+      "A new battery"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Kind actions\"."
+    },
+    {
+     "q": "What cannot make a choice?",
+     "options": [
+      "Emma",
+      "James",
+      "A door"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"A door cannot make a choice.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What object does Kit point toward?"
+   },
+   "say": {
+    "q": "Express an opinion about humans.",
+    "a": [
+     "I think a human can express a feeling."
+    ]
+   }
+  },
+  {
+   "title": "Different Opinions",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "In my opinion, a friend should listen.",
+     "img": "c2-p01-68d8fc20",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can listen without speaking.",
+     "img": "c2-p02-158b9b32",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "But you should also respect a different opinion.",
+     "img": "c2-p03-ce3f0f6c",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Which cup is your choice?",
+     "img": "c2-p04-1d8160eb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The blue one, please.",
+     "img": "c2-p05-ec12ebc4",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "My choice is yellow.",
+     "img": "c2-p06-08e7bec8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can disagree and still be friends.",
+     "img": "c2-p07-c61b74ce",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I respect your choice.",
+     "img": "c2-p08-e858258f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "An honest answer helps build trust.",
+     "img": "c2-p09-d29fa2e1",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I made a mistake with the door.",
+     "img": "c2-p10-9aa9fa5a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A mistake can help you learn.",
+     "img": "c2-p11-01cc6a46",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I agree because I understand more now.",
+     "img": "c2-p12-a0ce56f7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "listen",
+    "opinion",
+    "friend",
+    "respect",
+    "choice",
+    "trust",
+    "honest",
+    "mistake",
+    "understand"
+   ],
+   "quiz": [
+    {
+     "q": "Which cup does James choose?",
+     "options": [
+      "Pink",
+      "Blue",
+      "Yellow"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Blue\"."
+    },
+    {
+     "q": "Can friends disagree?",
+     "options": [
+      "Never",
+      "Only robots",
+      "Yes"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Yes\"."
+    },
+    {
+     "q": "What helps build trust?",
+     "options": [
+      "Honesty",
+      "Silence always",
+      "Matching cups"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Honesty\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "Which color does Kit choose?"
+   },
+   "say": {
+    "q": "Give your opinion about friendship.",
+    "a": [
+     "In my opinion, a friend should listen."
+    ]
+   }
+  },
+  {
+   "title": "A Real Example",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "I cannot find my delivery card.",
+     "img": "c3-p01-d78f34b5",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "You look worried. Is that a feeling?",
+     "img": "c3-p02-21964f7c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, I made another mistake.",
+     "img": "c3-p03-ef741c14",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "If I listen, can I understand better?",
+     "img": "c3-p04-b424c1ec",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I left it near the charging dock.",
+     "img": "c3-p05-a54930db",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can help a friend without instructions.",
+     "img": "c3-p06-674825f8",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Thank you for your kindness.",
+     "img": "c3-p07-705fe9dd",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "Is this your card?",
+     "img": "c3-p08-9ad5e977",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes! I trust you with it.",
+     "img": "c3-p09-f29c82d7",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I should respect your things.",
+     "img": "c3-p10-bab9ccdf",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "An honest friend asks before taking things.",
+     "img": "c3-p11-43cf557f",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I understand. Next time I will ask.",
+     "img": "c3-p12-5ac36fb1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "mistake",
+    "understand",
+    "listen",
+    "friend",
+    "trust",
+    "respect",
+    "honest"
+   ],
+   "quiz": [
+    {
+     "q": "What did Leo lose?",
+     "options": [
+      "Cup",
+      "Umbrella",
+      "Delivery card"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"I cannot find my delivery card.\""
+    },
+    {
+     "q": "Where was it?",
+     "options": [
+      "Charging dock",
+      "Garden",
+      "Lift"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"I left it near the charging dock.\""
+    },
+    {
+     "q": "What will Kit do next time?",
+     "options": [
+      "Throw it away",
+      "Ask first",
+      "Hide it"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Ask first\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What color is the recovered card?"
+   },
+   "say": {
+    "q": "Ask how listening helps understanding.",
+    "a": [
+     "If I listen, can I understand better?"
+    ]
+   }
+  },
+  {
+   "title": "The Hidden Entrance",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "What did you learn about being human?",
+     "img": "c4-p01-7f637454",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "A human can show kindness.",
+     "img": "c4-p02-19ab0020",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "And what about a friend?",
+     "img": "c4-p03-11ba450a",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "A friend can listen and respect a feeling.",
+     "img": "c4-p04-13ec42d4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That is a thoughtful opinion.",
+     "img": "c4-p05-f71e0572",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I can be honest about a mistake.",
+     "img": "c4-p06-1d0d6368",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Your choice to help Leo was important.",
+     "img": "c4-p07-424505e6",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "I think trust grows through actions.",
+     "img": "c4-p08-5aca9d35",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Look at the screen again.",
+     "img": "c4-p09-6b58d2d4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The human symbol has changed.",
+     "img": "c4-p10-110a903e",
+     "h": 810
+    },
+    {
+     "who": "Kit",
+     "text": "There is a door behind the screen!",
+     "img": "c4-p11-986185b6",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Tomorrow, we can explore the archive.",
+     "img": "c4-p12-c4cd5170",
+     "h": 810
+    }
+   ],
+   "words": [
+    "human",
+    "friend",
+    "listen",
+    "respect",
+    "opinion",
+    "mistake",
+    "honest",
+    "choice",
+    "trust",
+    "archive"
+   ],
+   "quiz": [
+    {
+     "q": "What choice was important?",
+     "options": [
+      "Helping Leo",
+      "Choosing yellow",
+      "Closing a cup"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Helping Leo\"."
+    },
+    {
+     "q": "What replaces the human symbol?",
+     "options": [
+      "A chair",
+      "Two hands",
+      "A cloud"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Two hands\"."
+    },
+    {
+     "q": "What is behind the screen?",
+     "options": [
+      "A garden",
+      "A lift",
+      "A door"
+     ],
+     "answer": 2,
+     "explain": "Kit says, \"There is a door behind the screen!\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What symbol appears beside the violet star?"
+   },
+   "say": {
+    "q": "Explain how trust grows.",
+    "a": [
+     "I think trust grows through actions."
+    ]
+   }
+  }
+ ]
+}

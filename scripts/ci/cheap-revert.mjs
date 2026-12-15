@@ -4,7 +4,7 @@
 // Không revert: commit Revert (vòng lặp), main đã đỏ từ trước 10 commit (→ issue main-red-wf/chủ xử lý), PR revert đã mở. Không đụng ngưỡng – chỉ gỡ commit.
 //   node scripts/ci/cheap-revert.mjs --sha <sha> [--dry]     Env: GITHUB_TOKEN, GITHUB_REPOSITORY. Checkout fetch-depth ≥ 12 + khoá deploy SSH. Workflow: main-red-revert.yml.
 // Bot dữ liệu đẩy main [skip ci] không kích workflow này → chặn TRƯỚC khi đẩy bằng bot-test-gate (infra/bot-push-tests.json, luật 17).
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch, ghList } from './gh-api.mjs';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -45,7 +45,7 @@ async function main() {
     console.log(`thủ phạm: ${culprit.slice(0, 8)} "${subject}"`);
     if (!revertable(subject)) { console.log('thủ phạm là commit Revert → không revert lại (tránh vòng lặp); chủ xử lý'); process.exit(1); }
     if (dry) { console.log('--dry: sẽ mở PR revert ' + culprit); return; }
-    const orig = ((await api(`/commits/${culprit}/pulls`)).json || [])[0];
+    const orig = (await ghList(`https://api.github.com/repos/${repo}/commits/${culprit}/pulls`, null, { headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' } }).catch(() => []))[0];
     const body = `Tự động (máy gác 1/4, docs/CI-RUNNERS.md › Máy gác main đỏ): commit ${culprit} làm đỏ check rẻ **${red.join(', ')}** trên main (cha của nó xanh).${orig ? `\n\nPR gốc: #${orig.number}.` : ''}\n\nPR revert để main xanh lại < 20 phút; sửa lỗi gốc rồi mở lại. Tự gộp khi xanh.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)`;
     await api('/labels', { method: 'POST', body: JSON.stringify({ name: LABEL, color: 'b60205' }) });   // đã có → 422, bỏ qua
     const pr = await openRevertPr(api, { sha: culprit, subject, suffix: 'main đỏ check rẻ', body, labels: [LABEL] });

@@ -21,19 +21,19 @@ const list = s => s.trim().split(/\s+/);
 // Lớp đổi gốc (không suy được từ chính tả → bảng). Lớn = ngôi BOOT; nhỏ (-ir) = nosotros giả định, ngôi 3 quá khứ, danh động từ.
 const SC = {};
 const put = (k, s) => list(s).forEach(v => { SC[v] = k; });
-put('e>ie', `encerrar concernir cernir pensar empezar comenzar cerrar despertar sentar entender perder querer preferir sentir mentir divertir convertir advertir sugerir hervir
+put('e>ie', `encerrar tentar revertir concernir cernir pensar empezar comenzar cerrar despertar sentar entender perder querer preferir sentir mentir divertir convertir advertir sugerir hervir
   defender encender recomendar negar nevar gobernar atravesar calentar confesar apretar fregar regar tropezar quebrar temblar sembrar manifestar merendar
   ascender descender extender tender atender consentir referir requerir herir invertir digerir interferir transferir inferir discernir verter
   arrepentir mentir desmentir presentir subarrendar acertar enterrar plegar desplegar renegar
   reventar serrar segar cegar asentar alentar comenzar recomenzar escarmentar`);
 put('i>ie', 'adquirir inquirir');
-put('o>ue', `poder volver dormir morir contar costar encontrar mostrar probar recordar soñar sonar volar almorzar acostar aprobar colgar demostrar
+put('o>ue', `poder reforzar concordar volver dormir morir contar costar encontrar mostrar probar recordar soñar sonar volar almorzar acostar aprobar colgar demostrar
   devolver envolver resolver mover llover doler soler morder torcer cocer rogar forzar esforzar renovar acordar consolar tostar promover absolver
   disolver revolver remover conmover descolgar comprobar reprobar recostar descontar rodar soldar tronar apostar avergonzar`);
 put('u>ue', 'jugar');
 put('e>i', `pedir servir repetir seguir conseguir perseguir proseguir vestir medir despedir impedir competir elegir corregir rendir gemir expedir
   derretir concebir teñir reñir ceñir desteñir investir revestir desvestir reelegir`);
-put('i>í', `enviar confiar desconfiar guiar variar criar enfriar esquiar fiar vaciar ampliar desviar espiar fotografiar resfriar liar averiar
+put('i>í', `enviar radiografiar desafiar confiar desconfiar guiar variar criar enfriar esquiar fiar vaciar ampliar desviar espiar fotografiar resfriar liar averiar
   contrariar ansiar hastiar extraviar porfiar rociar telegrafiar ataviar prohibir cohibir aislar`);
 put('u>ú', 'reunir rehusar aullar maullar aunar');
 const SMALL = { 'e>ie': 'e>i', 'e>i': 'e>i', 'o>ue': 'o>u' };
@@ -99,7 +99,7 @@ const IRR = {
   poder: { ps: 'pud', fs: 'podr', ger: 'pudiendo' },
   andar: { ps: 'anduv' },
   ver: { yo: 'veo', impf: list('veía veías veía veíamos veían'), pret: list('vi viste vio vimos vieron'), part: 'visto' },
-  morir: { part: 'muerto' }, abrir: { part: 'abierto' }, cubrir: { part: 'cubierto' }, descubrir: { part: 'descubierto' }, escribir: { part: 'escrito' },
+  morir: { part: 'muerto' }, abrir: { part: 'abierto' }, cubrir: { part: 'cubierto' }, encubrir: { part: 'encubierto' }, descubrir: { part: 'descubierto' }, escribir: { part: 'escrito' },
   describir: { part: 'descrito' }, inscribir: { part: 'inscrito' }, suscribir: { part: 'suscrito' }, romper: { part: 'roto' }, imprimir: { part: 'impreso' },
   volver: { part: 'vuelto' }, devolver: { part: 'devuelto' }, envolver: { part: 'envuelto' }, revolver: { part: 'revuelto' }, resolver: { part: 'resuelto' },
   disolver: { part: 'disuelto' }, absolver: { part: 'absuelto' }, proveer: { part: 'provisto' },
@@ -109,7 +109,7 @@ const IRR = {
 };
 // Động từ ghép = tiền tố + gốc bất quy tắc (dạng đơn âm tiết nhận dấu: mantén, compón, prevé, previó)
 const COMP = {
-  tener: 'man ob con de sos re entre a abs', poner: 'com su pro ex im dis o re pos ante descom indis predis presu', venir: 'con inter pre pro sobre de',
+  tener: 'man ob con de sos re entre a abs', poner: 'com su pro ex im dis o re pos ante descom indis predis presu inter', venir: 'con inter pre pro sobre de',
   hacer: 'des re', decir: 'pre contra des', traer: 'a dis con ex re sus abs', ver: 'pre entre', salir: 'sobre', valer: 'equi', reír: 'son',
 };
 const COMPOUNDS = {};
@@ -180,6 +180,7 @@ export function conjugate(input) {
   o.subjFut = ['re', 'res', 're', 'remos', 'ren'].map((e, i) => (i === 3 ? accLastVowel(ss) : ss) + e); // chỉ để nhận diện (văn luật, thành ngữ)
   o.ger = R.ger || (cls === 'ar' ? s + 'ando' : (vowelStem || uir) ? (small ? sm : s) + 'yendo' : soft ? (small ? sm : s) + 'endo' : (small ? sm : s) + 'iendo');
   o.part = R.part || (cls === 'ar' ? s + 'ado' : vowelStem ? s + 'ído' : s + 'ido');
+  o.pret = o.pret.map(f => f.replace(/^([^aeiouáéíóúü]+)uí$/, '$1ui')); // RAE 2010: ui/iu là một âm tiết chính tả → đơn âm tiết không dấu (huí→hui, fluí→flui)
   o.imp = { tu: R.impTu || o.pres[2], usted: o.subj[2], nos: R.impNos || o.subj[3], ustedes: o.subj[4] };
   o.impNeg = { tu: o.subj[1], usted: o.subj[2], nos: o.subj[3], ustedes: o.subj[4] };
   return o;

@@ -1,0 +1,560 @@
+{
+ "id": "city-s03-e05",
+ "kind": "comic",
+ "series": "city-s03",
+ "no": 5,
+ "level": "A2",
+ "title": "The Duplicate Booking",
+ "summary": "A duplicate booking causes a new problem at the desk, and Emma and James help to solve it politely.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S03 - Room 407"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-d064c606",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Olivia": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Two Bookings",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could you check my reservation?",
+     "img": "c1-p01-cfc4cdf8",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I can confirm your room number.",
+     "img": "c1-p02-c6852fae",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is another room available today?",
+     "img": "c1-p03-0333b8f4",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The system shows two bookings again.",
+     "img": "c1-p04-d515f37b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What happened to our first reservation?",
+     "img": "c1-p05-1e32dd7f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is my receipt.",
+     "img": "c1-p06-9275801d",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Your receipt matches this record.",
+     "img": "c1-p07-9093831e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you change the second booking?",
+     "img": "c1-p08-0e3ad15d",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The system won't accept my request.",
+     "img": "c1-p09-8549818d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That's a problem for the next guest.",
+     "img": "c1-p10-3794d092",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could the manager help us?",
+     "img": "c1-p11-3c394991",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Wait, this record has a flower!",
+     "img": "c1-p12-34b110db",
+     "h": 810
+    }
+   ],
+   "words": [
+    "reservation",
+    "confirm",
+    "available",
+    "system",
+    "receipt",
+    "record",
+    "change",
+    "request",
+    "guest",
+    "problem",
+    "manager",
+    "booking"
+   ],
+   "quiz": [
+    {
+     "q": "What does James show?",
+     "options": [
+      "A receipt",
+      "A hat",
+      "A ticket"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A receipt\"."
+    },
+    {
+     "q": "Can Olivia change the booking?",
+     "options": [
+      "Yes",
+      "No",
+      "She does not try"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"No\"."
+    },
+    {
+     "q": "What appears beside the room icon?",
+     "options": [
+      "A tree",
+      "A cup",
+      "A flower"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A flower\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What emblem is beside the second room icon?"
+   },
+   "say": {
+    "q": "Ask reception to check your booking.",
+    "a": [
+     "Could you check my reservation?",
+     "Could you check my booking?"
+    ]
+   }
+  },
+  {
+   "title": "The Spare Room",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "That flower looks familiar.",
+     "img": "c2-p01-c5bb2b57",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We saw it near the garden gate.",
+     "img": "c2-p02-2b4e3a7f",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I need to confirm the date.",
+     "img": "c2-p03-5a60a1c3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we see the old receipt?",
+     "img": "c2-p04-95b46cb4",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll ask the manager first.",
+     "img": "c2-p05-c488941e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I would like a simple solution.",
+     "img": "c2-p06-202e122c",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "A room is available upstairs.",
+     "img": "c2-p07-a1430313",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can change rooms if necessary.",
+     "img": "c2-p08-1fdb9956",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But that won't solve the problem.",
+     "img": "c2-p09-4f6ae7c4",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll send a request to check it.",
+     "img": "c2-p10-13d34a42",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The next guest might need that room.",
+     "img": "c2-p11-941e1f8d",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "The manager has brought something.",
+     "img": "c2-p12-2229ecb6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "confirm",
+    "receipt",
+    "manager",
+    "solution",
+    "available",
+    "change",
+    "problem",
+    "request",
+    "guest"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the spare room?",
+     "options": [
+      "Upstairs",
+      "Outside",
+      "In the garden"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"A room is available upstairs.\""
+    },
+    {
+     "q": "Does Emma think moving solves everything?",
+     "options": [
+      "Yes",
+      "No",
+      "She is asleep"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"No\"."
+    },
+    {
+     "q": "What does Victor bring?",
+     "options": [
+      "A jacket",
+      "A plate",
+      "A folder"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A folder\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What color is the folder?"
+   },
+   "say": {
+    "q": "Politely ask for a different room.",
+    "a": [
+     "I would like another room.",
+     "Could I change rooms?"
+    ]
+   }
+  },
+  {
+   "title": "The Old Club",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "This record belongs to our old club.",
+     "img": "c3-p01-35bce428",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Was this reservation for a club member?",
+     "img": "c3-p02-5ce5156a",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "It was never for a real guest.",
+     "img": "c3-p03-13d90e38",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you confirm that?",
+     "img": "c3-p04-b3d01ecd",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Look at this old club receipt.",
+     "img": "c3-p05-0f081271",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The same flower is on the jacket.",
+     "img": "c3-p06-06c1df6f",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "Why is it in our new system?",
+     "img": "c3-p07-9a74b4f8",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We need to check the old files.",
+     "img": "c3-p08-b769301d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you change the room number now?",
+     "img": "c3-p09-11df0ad2",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "My request still needs approval.",
+     "img": "c3-p10-bcc4cee2",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Let's find a temporary solution first.",
+     "img": "c3-p11-7865bc20",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There's a ticket inside the folder.",
+     "img": "c3-p12-7b91f98f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "record",
+    "reservation",
+    "guest",
+    "confirm",
+    "receipt",
+    "system",
+    "change",
+    "request",
+    "solution",
+    "approval",
+    "temporary"
+   ],
+   "quiz": [
+    {
+     "q": "Who used the old booking?",
+     "options": [
+      "A real guest",
+      "Nobody; it was a sample",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Nobody; it was a sample\"."
+    },
+    {
+     "q": "What matches the old receipt?",
+     "options": [
+      "The jacket flower",
+      "A shoe",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The same flower is on the jacket.\""
+    },
+    {
+     "q": "What is inside the folder?",
+     "options": [
+      "A spoon",
+      "A key",
+      "A ticket"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"There's a ticket inside the folder.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What picture is on the ticket?"
+   },
+   "say": {
+    "q": "Ask someone to confirm information.",
+    "a": [
+     "Could you confirm that?",
+     "Can you confirm the date?"
+    ]
+   }
+  },
+  {
+   "title": "A Temporary Solution",
+   "sentences": [
+    {
+     "who": "Olivia",
+     "text": "The spare room is still available.",
+     "img": "c4-p01-09905faa",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That solution works for us.",
+     "img": "c4-p02-18f1502f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But the original problem remains.",
+     "img": "c4-p03-f94800c2",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I'll keep the old files safe.",
+     "img": "c4-p04-c78f5320",
+     "h": 810
+    },
+    {
+     "who": "Olivia",
+     "text": "I'll make sure nobody gets that room.",
+     "img": "c4-p05-dc8c8f21",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can finally unpack our bags.",
+     "img": "c4-p06-db6a071d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I look at the ticket?",
+     "img": "c4-p07-5f40cdde",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Of course, but please keep it safe.",
+     "img": "c4-p08-10d2e9a6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this a trip for club members?",
+     "img": "c4-p09-6ecdaa69",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Maybe the travel desk can help.",
+     "img": "c4-p10-8444c55b",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "They might know who brought it back.",
+     "img": "c4-p11-c17a5cd0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who put the old booking back?",
+     "img": "c4-p12-e9e72d26",
+     "h": 810
+    }
+   ],
+   "words": [
+    "available",
+    "solution",
+    "problem",
+    "spare"
+   ],
+   "quiz": [
+    {
+     "q": "What does Olivia offer?",
+     "options": [
+      "A spare room",
+      "Breakfast",
+      "A taxi"
+     ],
+     "answer": 0,
+     "explain": "Olivia says, \"The spare room is still available.\""
+    },
+    {
+     "q": "Who gives Emma the ticket?",
+     "options": [
+      "James",
+      "Victor",
+      "Olivia"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "Where might they get help?",
+     "options": [
+      "The laundry",
+      "The garden",
+      "The travel desk"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Maybe the travel desk can help.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What two objects connect the old club and the booking?"
+   },
+   "say": {
+    "q": "Explain that a problem remains.",
+    "a": [
+     "The original problem remains.",
+     "We still need to solve the problem."
+    ]
+   }
+  }
+ ]
+}

@@ -1,922 +1,922 @@
 {
-"ser-identity": {
-"t": "Ser: who you are",
-"x": "Use \"ser\" to say who someone is, where they are from, and their job. Examples: \"soy\", \"es\"."
-},
-"estar-location": {
-"t": "Estar: where things are",
-"x": "Use \"estar\" to say where a person, place or thing is. Examples: \"está\", \"están\"."
-},
-"estar-feelings": {
-"t": "Estar: states and feelings",
-"x": "Use \"estar\" for how someone feels or a temporary state. Examples: \"estoy cansado\", \"está contenta\"."
-},
-"ser-estar-intro": {
-"t": "Ser or estar?",
-"x": "Use \"ser\" for lasting traits like origin, job and identity. Use \"estar\" for temporary states and places. Examples: \"es mexicano\", \"está enferma\"."
-},
-"hay-existence": {
-"t": "Hay: there is, there are",
-"x": "Use \"hay\" to say that something exists in a place. It stays the same for one or many things. Example: \"Hay un parque.\""
-},
-"present-ar": {
-"t": "Present tense: -ar verbs",
-"x": "Regular -ar verbs take these endings: -o, -as, -a, -amos, -an. Examples: \"hablo\", \"trabaja\"."
-},
-"present-er-ir": {
-"t": "Present tense: -er and -ir verbs",
-"x": "Regular -er and -ir verbs take -o, -es, -e, -en. In the \"nosotros\" form they take -emos or -imos. Examples: \"como\", \"escribe\"."
-},
-"present-irregular-yo": {
-"t": "Verbs with an irregular yo form",
-"x": "Some verbs change only in the \"yo\" form. Hacer becomes \"hago\", salir becomes \"salgo\", poner becomes \"pongo\". The other forms are regular."
-},
-"tener-present": {
-"t": "Tener: age and having",
-"x": "Use \"tener\" to say how old you are and what you have. Forms: tengo, tienes, tiene, tenemos, tienen. Example: \"Tengo veinte años.\""
-},
-"ir-present": {
-"t": "Ir: going to a place",
-"x": "Use \"ir\" with \"a\" to say where you go. Forms: voy, vas, va, vamos, van. Example: \"Voy a la escuela.\""
-},
-"stem-change-e-ie": {
-"t": "Verbs: e changes to ie",
-"x": "In some verbs, the stem vowel e changes to ie in all forms except \"nosotros\". Examples: \"quiero\", \"empieza\", but \"queremos\"."
-},
-"stem-change-o-ue": {
-"t": "Verbs: o changes to ue",
-"x": "In some verbs, the stem vowel o changes to ue in all forms except \"nosotros\". Examples: \"puedo\", \"duerme\", but \"podemos\"."
-},
-"reflexive-daily": {
-"t": "Reflexive verbs for routines",
-"x": "Reflexive verbs use a pronoun before the verb: me, te, se, nos. The pronoun matches the subject. Example: \"Yo me levanto.\""
-},
-"gustar-basic": {
-"t": "Gustar: saying what you like",
-"x": "Use \"gusta\" for one thing or an action, and \"gustan\" for many things. The person who likes comes first: me, te, le, nos, les. Example: \"Me gustan los gatos.\""
-},
-"noun-gender": {
-"t": "Masculine and feminine nouns",
-"x": "Every Spanish noun is masculine or feminine. Many nouns ending in -o are masculine and many ending in -a are feminine. Articles and adjectives must match. Example: \"el libro rojo\"."
-},
-"noun-plural": {
-"t": "Plural of nouns",
-"x": "Add -s to nouns ending in a vowel and -es to nouns ending in a consonant. A final z changes to c before -es. Examples: \"libros\", \"lápices\"."
-},
-"definite-articles": {
-"t": "The: el, la, los, las",
-"x": "Use el and la for one masculine or feminine noun, and los and las for many. They match the noun. Examples: \"el niño\", \"las casas\"."
-},
-"indefinite-articles": {
-"t": "A and some: un, una",
-"x": "Use un and una for one new thing, and unos and unas for some. They match the noun. Examples: \"un jardín\", \"unas flores\"."
-},
-"adjective-agreement": {
-"t": "Adjective agreement",
-"x": "Adjectives match the noun in gender and number. Change -o to -a for feminine and add -s for plural. Examples: \"casa pequeña\", \"carros rápidos\"."
-},
-"possessive-short": {
-"t": "Short possessives",
-"x": "The short possessives are mi, tu, su, nuestro. They agree with the thing owned, not the owner. Add -s for plural. Examples: \"mi casa\", \"mis libros\"."
-},
-"demonstratives": {
-"t": "This, that, that over there",
-"x": "Este means this, close to me. Ese means that, close to you. Aquel means that, far from both. They match the noun. Examples: \"esta casa\", \"aquel parque\"."
-},
-"subject-pronouns": {
-"t": "Subject pronouns",
-"x": "The subject pronouns are yo, tú, él, ella, usted, nosotros, ustedes, ellos. Use them to make the subject clear or to contrast people. Example: \"Yo trabajo y ella estudia.\""
-},
-"question-words": {
-"t": "Question words",
-"x": "Question words have an accent and start the question. Qué is what, quién is who, dónde is where, cuándo is when, cómo is how, cuántos is how many. Example: \"¿Dónde vives?\""
-},
-"yes-no-questions": {
-"t": "Yes or no questions",
-"x": "To ask a yes or no question, keep the word order and raise your voice. In writing, use ¿ and ?. Answer with \"sí\" or \"no\". Example: \"¿Hablas inglés?\""
-},
-"negation-no": {
-"t": "Making sentences negative",
-"x": "Put \"no\" before the verb to make a sentence negative. Do not add a word like \"do\". Examples: \"No tengo hermanos.\", \"No me gusta el café.\""
-},
-"prep-a-de-en": {
-"t": "Prepositions: a, de, en",
-"x": "Use \"a\" for direction, \"de\" for origin or possession, and \"en\" for place. Examples: \"Voy a Lima.\", \"Soy de Chile.\", \"Vivo en Quito.\""
-},
-"contractions-al-del": {
-"t": "Contractions: al and del",
-"x": "Spanish joins \"a\" and \"el\" into \"al\", and \"de\" and \"el\" into \"del\". This happens only with \"el\". Examples: \"al banco\", \"del trabajo\"."
-},
-"numbers-0-100": {
-"t": "Numbers from 0 to 100",
-"x": "Learn the numbers from cero to cien. From 31 to 99, join tens and ones with \"y\". Examples: \"treinta y cinco\", \"noventa y ocho\"."
-},
-"time-clock": {
-"t": "Telling the time",
-"x": "Use \"es la\" for one o'clock and \"son las\" for other hours. Add \"y media\" for half past. Examples: \"Es la una.\", \"Son las tres y media.\""
-},
-"days-months-dates": {
-"t": "Days, months and dates",
-"x": "The days are lunes, martes, miércoles, jueves, viernes, sábado, domingo. Say a date with a number and \"de\" before the month. Example: \"el cinco de mayo\"."
-},
-"weather-hacer": {
-"t": "Talking about the weather",
-"x": "Use \"hace\" for most weather, like \"hace calor\" and \"hace frío\". Use \"hay\" with some nouns, like \"hay lluvia\". Use \"llueve\" for rain."
-},
-"muy-mucho": {
-"t": "Muy and mucho",
-"x": "Use \"muy\" before an adjective or adverb. Use \"mucho\" after a verb. Examples: \"muy rico\", \"como mucho\"."
-},
-"tambien-tampoco": {
-"t": "También and tampoco",
-"x": "Use \"también\" to agree with a positive sentence. Use \"tampoco\" to agree with a negative sentence. Examples: \"Yo también trabajo.\", \"Ella tampoco come carne.\""
-},
-"formal-usted": {
-"t": "Tú and usted",
-"x": "Use \"tú\" with friends, family and children. Use \"usted\" for polite speech with older or unknown people. Usted takes the same verb form as él and ella. Example: \"¿Cómo está usted?\""
-},
-"basic-connectors": {
-"t": "Connecting words: y, pero, o",
-"x": "Use \"y\" to add, \"pero\" for contrast, \"o\" for a choice, and \"porque\" for a reason. Example: \"Estudio español porque me gusta.\""
-},
-"ir-a-near-future": {
-"t": "Ir a + infinitive",
-"x": "Use a form of \"ir\", then \"a\", then an infinitive to say what you are going to do. Example: \"Voy a comer.\""
-},
-"pret-regular": {
-"t": "Past tense of regular verbs",
-"x": "Use the preterite for finished actions. For -ar verbs add -é, -aste, -ó, -amos, -aron. For -er and -ir verbs add -í, -iste, -ió, -imos, -ieron, as in \"hablé\" and \"comí\"."
-},
-"pret-ser-ir": {
-"t": "Past tense of ser and ir",
-"x": "The verbs \"ser\" and \"ir\" have the same preterite forms: fui, fuiste, fue, fuimos, fueron. The context shows whether the meaning is \"was\" or \"went\"."
-},
-"pret-irregular-common": {
-"t": "Common irregular past forms",
-"x": "Some common verbs have an irregular stem in the preterite, such as \"hacer\" (hic-), \"tener\" (tuv-) and \"dar\" (di-). Their endings have no written accent, as in \"hice\" and \"tuvo\"."
-},
-"pret-stem-change-3rd": {
-"t": "Past stem changes e to i",
-"x": "In the preterite, -ir verbs with a stem change in the present change e to i or o to u only in the third person: \"pidió\", \"durmió\", \"pidieron\", \"durmieron\"."
-},
-"pret-spelling-changes": {
-"t": "Past spelling changes",
-"x": "In the preterite, some verbs change spelling to keep the sound. In the yo form, -car becomes -qué, -gar becomes -gué and -zar becomes -cé, as in \"busqué\" and \"llegué\"."
-},
-"imperfect-regular": {
-"t": "Imperfect of regular verbs",
-"x": "Use the imperfect to describe habits and ongoing situations in the past. Add -aba, -abas, -aba, -ábamos, -aban to -ar verbs and -ía, -ías, -ía, -íamos, -ían to -er and -ir verbs."
-},
-"imperfect-irregular": {
-"t": "Imperfect of ser, ir, ver",
-"x": "Only three verbs are irregular in the imperfect: \"ser\" (era, eras, era, éramos, eran), \"ir\" (iba, ibas, iba, íbamos, iban) and \"ver\" (veía, veías, veía, veíamos, veían)."
-},
-"pret-vs-imperfect-intro": {
-"t": "Preterite or imperfect",
-"x": "Use the imperfect for a background action in progress or a habit. Use the preterite for a finished action or a sudden event, as in \"Dormía cuando sonó el teléfono.\""
-},
-"present-progressive": {
-"t": "Doing something right now",
-"x": "To say what is happening now, use \"estar\" plus a gerund. The gerund ends in -ando for -ar verbs and -iendo for -er and -ir verbs, as in \"estoy cocinando\"."
-},
-"present-perfect-intro": {
-"t": "Present perfect",
-"x": "To talk about recent experiences, use \"haber\" in the present plus a past participle: he, has, ha, hemos, han + hablado or comido. Example: \"he comido\"."
-},
-"participle-irregular": {
-"t": "Irregular past participles",
-"x": "Some verbs have an irregular past participle, for example \"hacer\" gives \"hecho\", \"ver\" gives \"visto\", \"abrir\" gives \"abierto\" and \"escribir\" gives \"escrito\"."
-},
-"imperative-tu-affirmative": {
-"t": "Commands with tú: affirmative",
-"x": "To give an affirmative command to someone you call \"tú\", use the third person present form: \"abre\", \"cierra\". Eight verbs are irregular, such as \"ven\", \"di\", \"haz\", \"ve\"."
-},
-"imperative-tu-negative": {
-"t": "Commands with tú: negative",
-"x": "For a negative command with \"tú\", use \"no\" plus the present subjunctive form: \"no abras\", \"no hables\". The -ar verbs take -es and the -er and -ir verbs take -as."
-},
-"imperative-usted": {
-"t": "Commands with usted",
-"x": "To give a polite command to someone you call \"usted\", use the present subjunctive form: \"pase\", \"escriba\". Add the reflexive pronoun after an affirmative command: \"siéntese\"."
-},
-"reflexive-more-verbs": {
-"t": "Reflexive verbs in the past",
-"x": "Reflexive verbs keep their pronoun in every tense. Put me, te, se, nos or se before the conjugated verb, as in \"me desperté\" and \"nos vestimos\"."
-},
-"reciprocal-nos": {
-"t": "Actions between each other",
-"x": "To say that people do something to each other, use the plural pronouns \"nos\" or \"se\" with the verb, as in \"nos vemos\" and \"se escriben\"."
-},
-"gustar-type-verbs": {
-"t": "Verbs like gustar",
-"x": "With \"gustar\", \"encantar\" and \"interesar\", the verb agrees with the thing liked, not the person. Use \"le gusta\" for one thing and \"le gustan\" for several things."
-},
-"indirect-object-pronouns": {
-"t": "Indirect object pronouns",
-"x": "Indirect object pronouns tell who receives something: me, te, le, nos, les. They go before the conjugated verb, as in \"Le doy un regalo\"."
-},
-"direct-object-pronouns": {
-"t": "Direct object pronouns",
-"x": "Direct object pronouns replace the thing or person receiving the action: lo, la, los, las. They agree in gender and number with that noun and go before the verb."
-},
-"pronoun-position-infinitive": {
-"t": "Pronouns with infinitives",
-"x": "With an infinitive or a gerund, the object pronoun can be attached to the end of the verb. Add an accent on the gerund, as in \"verla\" and \"leyéndola\"."
-},
-"prepositional-pronouns": {
-"t": "Pronouns after prepositions",
-"x": "After most prepositions, use these pronouns: mí, ti, él, ella, usted, nosotros, ellos. With \"con\", \"mí\" and \"ti\" become \"conmigo\" and \"contigo\"."
-},
-"personal-a": {
-"t": "Personal a",
-"x": "Put \"a\" before a direct object that is a specific person or a pet. Do not use it for things, as in \"Veo a mi tío\" but \"Veo la casa\"."
-},
-"saber-conocer": {
-"t": "Saber or conocer",
-"x": "Use \"saber\" for facts and skills: \"sé nadar\". Use \"conocer\" for people and places you are familiar with: \"conozco a Ana\"."
-},
-"ser-estar-contrast": {
-"t": "Ser or estar",
-"x": "Use \"ser\" for lasting traits, such as \"es alta\". Use \"estar\" for a state or condition that can change, such as \"está enfermo\"."
-},
-"tener-que-hay-que": {
-"t": "Tener que and hay que",
-"x": "Use \"tener que\" plus an infinitive for a personal obligation: \"tengo que\". Use \"hay que\" plus an infinitive for a general rule, with no subject."
-},
-"poder-querer-infinitive": {
-"t": "Poder and querer",
-"x": "After \"poder\" and \"querer\", use the infinitive directly with no preposition: \"puedo ayudar\", \"quiero comer\". Both verbs change the stem e to ie or o to ue."
-},
-"acabar-de": {
-"t": "Just did something",
-"x": "Use \"acabar de\" plus an infinitive to say that something happened a moment ago. Conjugate only \"acabar\" in the present: \"acabo de llegar\"."
-},
-"por-para-basics": {
-"t": "Por and para",
-"x": "Use \"para\" for a purpose, a goal or a deadline, as in \"para el viernes\". Use \"por\" for a place you pass through or a reason, as in \"por el parque\" and \"gracias por\"."
-},
-"comparatives-regular": {
-"t": "Comparing with más and menos",
-"x": "To compare two things, use \"más\" or \"menos\" plus an adjective, then \"que\": \"Mi casa es más grande que la tuya\"."
-},
-"superlatives": {
-"t": "The most and the best",
-"x": "For the superlative, use the article plus \"más\" or \"menos\" and an adjective, then \"de\": \"el más alto de la clase\". The irregular forms are \"mejor\" and \"peor\"."
-},
-"tan-como": {
-"t": "As much as, as many as",
-"x": "To say two things are equal, use \"tan\" plus an adjective plus \"como\". With nouns, use \"tanto\" and match it to the noun: \"tantos libros como tú\"."
-},
-"adverbs-mente": {
-"t": "Adverbs ending in -mente",
-"x": "To make many adverbs, add \"-mente\" to the feminine form of an adjective: \"rápida\" becomes \"rápidamente\". Keep the accent of the adjective, as in \"fácilmente\"."
-},
-"frequency-adverbs": {
-"t": "How often adverbs",
-"x": "Frequency adverbs say how often you do something: \"siempre\" always, \"a veces\" sometimes, \"nunca\" never. With \"nunca\" before the verb, do not add \"no\"."
-},
-"ya-todavia": {
-"t": "Ya and todavía",
-"x": "Use \"ya\" to say that something has already happened. Use \"todavía\" to say that something is still true or has not happened yet, as in \"todavía no\"."
-},
-"numbers-100-plus": {
-"t": "Numbers above one hundred",
-"x": "Hundreds agree with the noun in gender: \"doscientos pesos\", \"doscientas casas\". Use \"cien\" alone and \"ciento\" before other numbers, as in \"ciento veinte\"."
-},
-"ordinal-numbers": {
-"t": "Ordinal numbers",
-"x": "Ordinal numbers such as \"primero\", \"segundo\" and \"tercero\" agree with the noun. \"Primero\" and \"tercero\" become \"primer\" and \"tercer\" before a masculine noun."
-},
-"place-prepositions": {
-"t": "Prepositions of place",
-"x": "Phrases such as \"debajo de\", \"enfrente de\" and \"cerca de\" say where something is. Before \"el\", \"de\" becomes \"del\": \"enfrente del banco\"."
-},
-"time-hace": {
-"t": "Hace for time ago",
-"x": "Use \"hace\" plus a time period after a past verb to say how long ago it happened: \"Llegué hace una semana\". Use \"desde hace\" for something that continues now."
-},
-"question-por-que": {
-"t": "Por qué and porque",
-"x": "Write \"por qué\" as two words with an accent for questions. Write \"porque\" as one word without an accent for answers: \"¿Por qué estudias? Porque me gusta\"."
-},
-"cause-consequence-simple": {
-"t": "Because and so",
-"x": "Use \"porque\" to give a reason. Use \"así que\" or \"por eso\" to give the result: \"Llovía, así que me quedé en casa\"."
-},
-"relative-que-simple": {
-"t": "Relative clauses with que",
-"x": "Use \"que\" to join a noun with more information about it. It can refer to people or things: \"el libro que compré\"."
-},
-"future-simple-regular": {
-"t": "Simple future, regular verbs",
-"x": "To talk about the future, add endings to the whole infinitive: -é, -ás, -á, -emos, -án. Example: \"hablaré\", \"comerán\"."
-},
-"future-irregular": {
-"t": "Irregular future stems",
-"x": "Some verbs change the stem in the future but keep the same endings: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\"."
-},
-"future-probability": {
-"t": "Future for guessing",
-"x": "We can use the future tense to guess about the present. It means \"probably\". Example: \"Estará en casa\" means \"He is probably at home\"."
-},
-"conditional-polite": {
-"t": "Polite requests with conditional",
-"x": "The conditional makes requests softer and more polite. Use \"podría\", \"querría\" and \"me gustaría\". Example: \"¿Podría ayudarme?\""
-},
-"conditional-advice": {
-"t": "Giving advice",
-"x": "To give advice, use the conditional of \"deber\" or the phrase \"yo que tú\" plus the conditional. Example: \"Deberías descansar\"."
-},
-"past-perfect": {
-"t": "Past perfect",
-"x": "Use \"había\" plus a participle for a past action that happened before another past action. Example: \"Ya había salido\" means \"He had already left\"."
-},
-"pret-vs-imperfect-narrative": {
-"t": "Preterite and imperfect in stories",
-"x": "In a story, use the imperfect for the background and for repeated actions. Use the preterite for events that happen and finish. Example: \"Dormía cuando sonó el teléfono\"."
-},
-"pret-meaning-change": {
-"t": "Verbs that change in preterite",
-"x": "Some verbs change meaning in the preterite. \"Supe\" means \"I found out\", \"conocí\" means \"I met\", and \"pude\" means \"I managed to\"."
-},
-"perfect-vs-preterite": {
-"t": "Present perfect or preterite",
-"x": "Use the present perfect for experience up to now or a period that is not finished. Use the preterite for a finished time. Example: \"Esta semana he trabajado\" and \"Ayer trabajé\"."
-},
-"past-progressive": {
-"t": "Past actions in progress",
-"x": "Use \"estaba\" plus a gerund to describe an action in progress in the past. Example: \"Estaba cocinando cuando llegaste\"."
-},
-"subj-present-forms": {
-"t": "Present subjunctive forms",
-"x": "For the present subjunctive, take the \"yo\" form of the present, remove -o, and add the opposite vowel: -e for -ar verbs, -a for -er and -ir verbs. Example: \"tenga\", \"cierres\"."
-},
-"subj-wishes": {
-"t": "Subjunctive after wishes",
-"x": "After verbs of wanting, asking and preferring, use \"que\" and the subjunctive when the subject changes. Example: \"Quiero que vengas\"."
-},
-"subj-emotion": {
-"t": "Subjunctive after emotions",
-"x": "After expressions of feeling, such as \"me alegra que\" and \"lamento que\", use the subjunctive when the subject changes. Example: \"Me alegra que estés aquí\"."
-},
-"subj-doubt": {
-"t": "Subjunctive after doubt",
-"x": "After doubt or denial, such as \"dudo que\" and \"no creo que\", use the subjunctive. Example: \"Dudo que llegue\"."
-},
-"subj-impersonal": {
-"t": "Subjunctive after impersonal phrases",
-"x": "After phrases such as \"es importante que\", \"es mejor que\" and \"es posible que\", use the subjunctive. Example: \"Es mejor que vayas\"."
-},
-"subj-recommend": {
-"t": "Subjunctive after recommending",
-"x": "After verbs such as \"recomendar\", \"pedir\" and \"sugerir\", use \"que\" and the subjunctive. Example: \"Te recomiendo que leas este libro\"."
-},
-"subj-irregular-forms": {
-"t": "Irregular subjunctive forms",
-"x": "Six common verbs have irregular present subjunctive forms: \"sea\" (ser), \"esté\" (estar), \"vaya\" (ir), \"sepa\" (saber), \"haya\" (haber) and \"dé\" (dar)."
-},
-"subj-cuando-future": {
-"t": "Cuando with the subjunctive",
-"x": "When \"cuando\" refers to a future event that has not happened yet, use the subjunctive. Example: \"Cuando llegue, te llamo\"."
-},
-"subj-para-que": {
-"t": "Purpose with para que",
-"x": "Use \"para que\" and the subjunctive to say the purpose of an action when the other clause has a different subject. Example: \"Te lo explico para que lo entiendas\"."
-},
-"indicative-vs-subjunctive": {
-"t": "Creer: indicative or subjunctive",
-"x": "After \"creo que\" and \"pienso que\", use the indicative. After \"no creo que\", use the subjunctive. Example: \"Creo que viene\" and \"No creo que venga\"."
-},
-"imperative-clitics-affirmative": {
-"t": "Commands with attached pronouns",
-"x": "In affirmative commands, attach the pronouns to the end of the verb. Often a written accent is needed. Example: \"Dímelo\" and \"Siéntate\"."
-},
-"imperative-clitics-negative": {
-"t": "Negative commands with pronouns",
-"x": "In negative commands, put the pronouns before the verb, and use the subjunctive form. Example: \"No me lo digas\"."
-},
-"imperative-ustedes": {
-"t": "Commands for ustedes",
-"x": "To give a command to a group, use the \"ustedes\" form of the present subjunctive. Example: \"Pasen\" and \"Siéntense\"."
-},
-"double-object-pronouns": {
-"t": "Two object pronouns together",
-"x": "When two object pronouns appear together, the indirect one goes first: \"me lo\", \"te la\", \"nos los\". Example: \"Me lo dio\"."
-},
-"se-lo-rule": {
-"t": "Se before lo, la, los, las",
-"x": "When \"le\" or \"les\" comes before \"lo\", \"la\", \"los\" or \"las\", it changes to \"se\". Example: \"Se lo expliqué\" and not \"le lo expliqué\"."
-},
-"se-accidental": {
-"t": "Accidents with se me",
-"x": "Use \"se\" plus \"me\", \"te\", \"le\", \"nos\" or \"les\" for something that happens by accident. The verb agrees with the thing, not the person. Example: \"Se me cayó el vaso\"."
-},
-"passive-se": {
-"t": "Passive with se",
-"x": "Use \"se\" and the verb to say what is done without saying who does it. The verb agrees with the thing. Example: \"Se vende casa\" and \"Se venden casas\"."
-},
-"impersonal-se": {
-"t": "Impersonal se",
-"x": "Use \"se\" with a singular verb to talk about people in general, without a specific subject. Example: \"Se puede entrar\"."
-},
-"passive-ser-intro": {
-"t": "Passive with ser",
-"x": "To say what was done to something, use \"ser\" plus a participle. The participle agrees with the noun. Example: \"La casa fue construida\"."
-},
-"llevar-gerund": {
-"t": "Llevar plus gerund",
-"x": "Use \"llevar\" plus a time expression and a gerund to say how long you have been doing something. Example: \"Llevo un año estudiando\"."
-},
-"seguir-gerund": {
-"t": "Seguir plus gerund",
-"x": "Use \"seguir\" plus a gerund to say that an action continues. Example: \"Sigo trabajando\" means \"I am still working\"."
-},
-"soler-volver-a": {
-"t": "Soler and volver a",
-"x": "Use \"soler\" plus an infinitive for what you usually do. Use \"volver a\" plus an infinitive for doing something again. Example: \"Suelo caminar\" and \"Vuelvo a llamar\"."
-},
-"deber-deber-de": {
-"t": "Deber and deber de",
-"x": "Use \"deber\" plus an infinitive for obligation. Use \"deber de\" plus an infinitive for a guess. Example: \"Debes dormir\" and \"Debe de estar cansado\"."
-},
-"comparatives-irregular": {
-"t": "Irregular comparatives",
-"x": "Four comparatives are irregular: \"mejor\" (better), \"peor\" (worse), \"mayor\" (older) and \"menor\" (younger). Do not use \"más\" before them."
-},
-"adjective-position": {
-"t": "Adjective position and short forms",
-"x": "Before a masculine singular noun, \"bueno\" and \"malo\" become \"buen\" and \"mal\". Before any singular noun, \"grande\" becomes \"gran\" and means \"great\". Example: \"un buen amigo\", \"una gran ciudad\"."
-},
-"relative-quien-donde": {
-"t": "Relatives quien, donde, lo que",
-"x": "Use \"quien\" for a person, \"donde\" for a place, and \"lo que\" for an idea or thing in general. Example: \"La mujer con quien hablé\"."
-},
-"lo-neutral": {
-"t": "Lo plus adjective",
-"x": "Use \"lo\" plus a masculine singular adjective to talk about an idea in general. Example: \"Lo importante\" means \"the important thing\"."
-},
-"si-real-conditions": {
-"t": "Real conditions with si",
-"x": "For a likely condition, use \"si\" plus the present. The result is in the present or the future. Example: \"Si llueve, nos quedamos\"."
-},
-"si-hypothetical": {
-"t": "Imaginary situations with si",
-"x": "For an unlikely or imaginary situation, use \"si\" plus the imperfect subjunctive, and the conditional in the result. Example: \"Si tuviera tiempo, viajaría\"."
-},
-"por-para-contrast": {
-"t": "Por or para",
-"x": "Use \"por\" for cause, thanks and exchange. Use \"para\" for the person who receives something and for a deadline. Example: \"Es para ti\" and \"Gracias por todo\"."
-},
-"verb-preposition-pairs": {
-"t": "Verbs with fixed prepositions",
-"x": "Some verbs always take a certain preposition: \"soñar con\", \"pensar en\", \"depender de\". Learn the verb and its preposition together."
-},
-"aunque-indicative": {
-"t": "Aunque with a real fact",
-"x": "Use \"aunque\" with the indicative when you state a fact that you know is true. Example: \"Aunque estoy cansado, sigo trabajando\"."
-},
-"reported-simple": {
-"t": "Reporting what someone said",
-"x": "To report what someone said, use \"dijo que\" and move the verb into the past. Example: \"Ana dijo: Estoy cansada\" becomes \"Ana dijo que estaba cansada\"."
-},
-"indirect-questions": {
-"t": "Questions inside sentences",
-"x": "After phrases such as \"no sé\", \"me preguntó\" and \"dime\", the question word keeps its accent but there are no question marks. Example: \"No sé dónde vive\"."
-},
-"tag-questions": {
-"t": "Confirming with tags",
-"x": "Add \"¿verdad?\" or \"¿no?\" at the end of a statement to ask the listener to confirm it. Example: \"Vienes mañana, ¿verdad?\""
-},
-"exclamations-que": {
-"t": "Exclamations with qué and cuánto",
-"x": "Use \"qué\" before an adjective in an exclamation. Use \"cuánto\" or \"cuánta\" before a noun, and match the noun. Example: \"¡Qué bonito!\" and \"¡Cuánta gente!\""
-},
-"diminutives": {
-"t": "Diminutives -ito and -ita",
-"x": "Add -ito or -ita to a word to say small or to show affection. The ending matches the gender and number of the noun. Example: \"perrito\", \"casita\"."
-},
-"years-dates-long": {
-"t": "Years and full dates",
-"x": "Say years in full: \"mil novecientos noventa\" or \"dos mil veinticinco\". Say dates as day, \"de\", month, \"de\", year. Example: \"el cinco de marzo de dos mil veinticinco\"."
-},
-"future-perfect": {
-"t": "Future perfect",
-"x": "Use \"habré\" (future of \"haber\") + a past participle to say what will have happened by a future point, or to guess about the past. Example: \"Para el viernes ya habré terminado el informe\"."
-},
-"conditional-perfect": {
-"t": "Conditional perfect",
-"x": "Use \"habría\" + a past participle to say what would have happened but did not. Example: \"Yo no habría aceptado esa oferta\"."
-},
-"subj-imperfect-forms": {
-"t": "Imperfect subjunctive forms",
-"x": "Take the \"ellos\" form of the preterite, remove -ron and add -ra, -ras, -ra, -ramos, -ran. Example: \"habló\" gives \"hablaran\"; \"quería que me ayudaras\"."
-},
-"subj-perfect": {
-"t": "Present perfect subjunctive",
-"x": "Use \"haya\" + a past participle after expressions of emotion, doubt or possibility about a finished action. Example: \"Me alegra que hayas llegado bien\"."
-},
-"subj-pluperfect": {
-"t": "Pluperfect subjunctive",
-"x": "Use \"hubiera\" + a past participle for wishes and conditions about the past that did not happen. Example: \"Ojalá hubiera estudiado más\"."
-},
-"si-past-unreal": {
-"t": "Unreal past conditions",
-"x": "For an unreal condition in the past use \"si\" + pluperfect subjunctive, and the conditional perfect in the result. Example: \"Si hubiera sabido la verdad, habría actuado distinto\"."
-},
-"si-mixed": {
-"t": "Mixed conditions",
-"x": "Mix a past unreal condition with a present result: \"si\" + pluperfect subjunctive, then the simple conditional. Example: \"Si hubiera estudiado medicina, ahora sería doctora\"."
-},
-"como-si": {
-"t": "\"Como si\" (as if)",
-"x": "\"Como si\" is always followed by the imperfect or pluperfect subjunctive. Example: \"Habla como si lo supiera todo\"."
-},
-"sequence-of-tenses-subj": {
-"t": "Sequence of tenses with the subjunctive",
-"x": "If the main verb is in the past, the subjunctive verb goes into the imperfect; if the main verb is in the present or future, use the present subjunctive. Example: \"Me pidió que le prestara dinero\"; \"Espero que me lo devuelva\"."
-},
-"aunque-subjunctive": {
-"t": "\"Aunque\" with the subjunctive",
-"x": "\"Aunque\" takes the indicative for a known fact and the subjunctive for something uncertain or hypothetical. Example: \"Aunque llueva, saldré a correr\"."
-},
-"relative-unknown-antecedent": {
-"t": "Relative clause with an unknown person or thing",
-"x": "When you are looking for someone or something that may not exist or is not specific, the relative clause takes the subjunctive. Example: \"Busco a alguien que hable japonés\"."
-},
-"relative-negative-antecedent": {
-"t": "Relative clause after a negative",
-"x": "After \"no hay\", \"nadie\", \"ninguno\" or \"nada\", the relative clause takes the subjunctive. Example: \"No hay nadie que sepa la respuesta\"."
-},
-"adverbial-time-subjunctive": {
-"t": "Subjunctive after time conjunctions",
-"x": "After \"cuando\", \"en cuanto\" and \"hasta que\" the subjunctive is used for future events; \"antes de que\" always takes the subjunctive. Example: \"En cuanto termine, te aviso\"."
-},
-"conjunctions-condition-purpose": {
-"t": "Conjunctions of condition and purpose",
-"x": "\"Con tal de que\", \"a menos que\", \"para que\" and \"sin que\" are always followed by the subjunctive. Example: \"Te lo presto con tal de que me lo devuelvas\"."
-},
-"quiza-tal-vez": {
-"t": "\"Quizás\", \"tal vez\", \"a lo mejor\"",
-"x": "\"Quizás\" and \"tal vez\" usually take the subjunctive; \"a lo mejor\" takes the indicative. Example: \"Quizás venga mañana\"; \"A lo mejor tiene razón\"."
-},
-"ojala-imperfect": {
-"t": "\"Ojalá\" with the imperfect subjunctive",
-"x": "\"Ojalá\" + imperfect subjunctive expresses an unlikely wish about the present or future. Example: \"Ojalá tuviera más tiempo libre\"."
-},
-"passive-ser-agent": {
-"t": "Passive with \"ser\" and an agent",
-"x": "Use \"ser\" + past participle (agreeing with the subject) + \"por\" + agent. Example: \"La novela fue escrita por un autor chileno\"."
-},
-"passive-se-vs-ser": {
-"t": "Passive \"se\" versus \"ser\"",
-"x": "With no agent, Spanish prefers the passive \"se\": the verb agrees with the noun. With an agent, use \"ser\". Example: \"Se aprobaron las leyes nuevas\"; \"Fueron aprobadas por el congreso\"."
-},
-"estar-participle": {
-"t": "\"Estar\" + participle (resulting state)",
-"x": "\"Estar\" + a participle describes the state that results from an action, and the participle agrees with the noun. Example: \"La puerta está cerrada\"."
-},
-"ser-estar-meaning-change": {
-"t": "\"Ser\" and \"estar\" change the meaning",
-"x": "Some adjectives change meaning: \"ser listo\" is to be clever, \"estar listo\" is to be ready; \"ser aburrido\" is to be boring, \"estar aburrido\" is to be bored. Example: \"Mi jefe es listo, pero no está listo para la reunión\"."
-},
-"reported-backshift": {
-"t": "Reported speech: tense shift",
-"x": "After a past reporting verb, the tenses move back: present to imperfect, preterite to pluperfect, future to conditional. Example: \"Dijo que había terminado y que vendría mañana\"."
-},
-"reported-commands-questions": {
-"t": "Reported commands and questions",
-"x": "Report a command with \"que\" + imperfect subjunctive, and a yes/no question with \"si\". Example: \"Me pidió que lo ayudara y preguntó si habíamos comido\"."
-},
-"reported-time-shifts": {
-"t": "Time and place words in reported speech",
-"x": "In reported speech, \"mañana\" becomes \"al día siguiente\", \"ayer\" becomes \"el día anterior\", and \"aquí\" becomes \"allí\". Example: \"Dijo que lo haría al día siguiente\"."
-},
-"relative-el-cual": {
-"t": "\"El cual\" and \"la cual\"",
-"x": "After a preposition you can use \"el cual\", \"la cual\", \"los cuales\" or \"las cuales\" instead of \"que\", agreeing with the noun. Example: \"La razón por la cual renuncié es personal\"."
-},
-"relative-cuyo": {
-"t": "\"Cuyo\" (whose)",
-"x": "\"Cuyo\" means \"whose\" and agrees with the thing possessed, not with the owner. Example: \"El autor cuyo libro leí vive en Bogotá\"."
-},
-"lo-que-lo-cual": {
-"t": "\"Lo que\" and \"lo cual\"",
-"x": "\"Lo que\" means \"what\" (the thing that). \"Lo cual\" refers back to a whole previous idea. Example: \"No vino, lo cual me sorprendió\"; \"Lo que dices es cierto\"."
-},
-"gerund-adverbial": {
-"t": "Gerund as an adverb",
-"x": "The gerund can say how, when or why something happens. Example: \"Saliendo temprano, llegarás a tiempo\"."
-},
-"al-plus-infinitive": {
-"t": "\"Al\" + infinitive; \"sin\" + infinitive",
-"x": "\"Al\" + infinitive means \"on doing\" or \"when\"; \"sin\" + infinitive means \"without doing\". Example: \"Al llegar a casa, me cambié\"; \"Sin decir nada, se fue\"."
-},
-"absolute-participle": {
-"t": "Absolute participle",
-"x": "A past participle can start a clause, agreeing with its noun, to say \"once something was done\". Example: \"Terminado el trabajo, volvimos a casa\"."
-},
-"clitic-climbing": {
-"t": "Pronoun placement with verb chains",
-"x": "With two verbs, object pronouns can go before the first verb or attach to the infinitive or gerund. Example: \"Te lo voy a decir\" or \"Voy a decírtelo\"."
-},
-"causative-hacer": {
-"t": "Causative \"hacer\"",
-"x": "\"Hacer\" + infinitive means to make someone do something or to have something done. Example: \"Hice reparar el carro\"; \"Me hizo reír\"."
-},
-"connectors-result": {
-"t": "Connectors of result",
-"x": "Use \"por lo tanto\", \"por eso\", \"así que\" and \"de modo que\" to introduce a result. Example: \"Llovía mucho; por lo tanto, cancelamos el paseo\"."
-},
-"connectors-concession": {
-"t": "Connectors of concession",
-"x": "Use \"a pesar de\", \"sin embargo\", \"no obstante\" and \"pese a\" to show contrast. Example: \"A pesar de la lluvia, fuimos al parque\"."
-},
-"conversation-markers": {
-"t": "Conversation markers",
-"x": "Words like \"bueno\", \"o sea\", \"la verdad es que\" and \"es decir\" organize speech, clarify or soften what you say. Example: \"Bueno, o sea, la verdad es que no lo sé\"."
-},
-"prep-verb-regime": {
-"t": "Verbs with fixed prepositions",
-"x": "Many verbs need a specific preposition that must be learned with them: \"enamorarse de\", \"insistir en\", \"casarse con\". Example: \"Se enamoró de ella\"; \"Insiste en ir\"."
-},
-"por-para-expressions": {
-"t": "Expressions with \"por\" and \"para\"",
-"x": "Learn fixed expressions: \"por si acaso\" (just in case), \"por lo menos\" (at least), \"para nada\" (not at all), \"por fin\" (finally). Example: \"Lo hice por si acaso\"."
-},
-"double-negation": {
-"t": "Double negation",
-"x": "In Spanish a negative word after the verb needs \"no\" before the verb; before the verb, \"no\" is dropped. Example: \"No dije nada a nadie\"; \"Nunca he visto nada así\"."
-},
-"prefixes-suffixes": {
-"t": "Prefixes and suffixes",
-"x": "Prefixes such as \"in-/im-\", \"re-\", \"des-\" and suffixes such as \"-ción\", \"-mente\" build new words from known ones. Example: \"Es imposible reinventar la rueda\"."
-},
-"augmentatives": {
-"t": "Augmentatives",
-"x": "Suffixes such as \"-ón\", \"-azo\" and \"-ote\" make things bigger or add a blow or strong feeling. Example: \"Vive en un casón enorme y siempre da un portazo al salir\"."
-},
-"fractions-percentages": {
-"t": "Fractions and percentages",
-"x": "Say fractions with the cardinal + ordinal-like word (\"un cuarto\", \"tres quintos\", \"la mitad\") and percentages with \"por ciento\". Example: \"El veinticinco por ciento es un cuarto del total\"."
-},
-"subj-imperfect-ra-se": {
-"t": "The -ra and -se subjunctive",
-"x": "Both \"tuviera\" and \"tuviese\" mean the same after \"si\" or a past trigger; \"-ra\" is more usual in America. For polite wishes use \"quisiera\"."
-},
-"subj-por-mas-que": {
-"t": "por más que, por mucho que",
-"x": "These concede an effort that does not change the result. For hypothetical or future effort use the subjunctive: \"Por más que lo intente, no lo logro.\""
-},
-"subj-reduplication": {
-"t": "Reduplicated subjunctive",
-"x": "Repeat the same subjunctive around a relative to mean \"no matter what\": \"pase lo que pase\", \"sea como sea\". It is a fixed pattern."
-},
-"subj-no-es-que": {
-"t": "no es que + subjunctive",
-"x": "Use it to reject a possible reason before giving the real one: \"No es que no quiera ayudarte, es que no puedo.\" The real reason is in the indicative."
-},
-"aunque-mood-contrast": {
-"t": "aunque: indicative or subjunctive",
-"x": "With the indicative, \"aunque\" presents a known fact: \"Aunque es caro, lo compro.\" With the imperfect subjunctive it imagines: \"Aunque fuera caro, lo compraría.\""
-},
-"si-de-plus-infinitive": {
-"t": "de + infinitive as a condition",
-"x": "\"De\" + infinitive can replace a \"si\" clause: \"De haberlo sabido, habría venido antes.\" Use \"haber\" + participle for the past."
-},
-"en-caso-de-que": {
-"t": "en caso de que, siempre y cuando",
-"x": "These set a condition and take the subjunctive: \"En caso de que llame, dile que no estoy.\" Before a noun use \"en caso de\" without \"que\"."
-},
-"conditional-conjecture-past": {
-"t": "Conditional for past guesses",
-"x": "Use the conditional to guess about the past: \"Serían las tres cuando salimos\" means it was probably about three."
-},
-"passive-se-formal": {
-"t": "Formal se in notices",
-"x": "In notices and rules, \"se\" + verb hides who acts. The verb agrees with the thing: \"Se alquilan habitaciones.\" With an infinitive it stays singular: \"Se prohíbe fumar.\""
-},
-"passive-ser-formal": {
-"t": "Passive with ser in formal texts",
-"x": "News and formal writing use \"ser\" + participle, which agrees with the subject; \"por\" names the agent: \"Fue declarado ganador por el jurado.\""
-},
-"impersonal-uno": {
-"t": "uno and se for generalising",
-"x": "Use \"se\" or \"uno\" to speak about people in general: \"Se dice que es rico.\" \"Uno nunca sabe\" often includes the speaker."
-},
-"impersonal-third-plural": {
-"t": "Impersonal \"they\"",
-"x": "A third person plural verb with no subject means the actor is unknown or unimportant: \"Dicen que va a llover.\" It need not be more than one person."
-},
-"nominalised-infinitive": {
-"t": "Infinitive used as a noun",
-"x": "An infinitive can be a subject or noun, always masculine singular: \"Fumar es perjudicial.\" With an article: \"El saber no ocupa lugar.\""
-},
-"lo-adjective-relative": {
-"t": "lo + adjective, lo que",
-"x": "\"lo\" + adjective names an abstract quality: \"Lo bueno de vivir aquí es la tranquilidad.\" In \"lo\" + adjective + \"que\" (how...), the adjective agrees with the noun."
-},
-"nominalisation-suffixes": {
-"t": "Making nouns from verbs and adjectives",
-"x": "Common endings: \"-ción\" and \"-miento\" for actions (\"construcción\", \"crecimiento\"), \"-eza\" and \"-dad\" for qualities (\"belleza\", \"bondad\")."
-},
-"relative-formal-quienes": {
-"t": "Formal relatives",
-"x": "After a comma, \"quienes\" can refer to people. After quantifiers use \"los cuales / las cuales\": \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\""
-},
-"relative-preposition-article": {
-"t": "Preposition + article + que",
-"x": "The preposition goes before the article, which agrees with the noun: \"El motivo por el que vine es claro.\" Do not leave the preposition at the end."
-},
-"concessive-por-muy": {
-"t": "por muy ... que",
-"x": "\"por muy\" + adjective or adverb + \"que\" + subjunctive means \"however...\": \"Por muy difícil que sea, lo lograremos.\" The adjective agrees."
-},
-"gerund-absolute": {
-"t": "Absolute gerund",
-"x": "A gerund clause can give cause or an earlier action: \"Habiendo terminado el trabajo, nos fuimos.\" It can have its own subject: \"siendo él el jefe\"."
-},
-"aspectual-periphrases": {
-"t": "echar a, ponerse a, llegar a",
-"x": "\"ponerse a\" and \"echar a\" + infinitive mark a start (\"Se puso a llorar\"); \"echar a\" mostly goes with movement or crying. \"llegar a\" marks reaching a point."
-},
-"probability-periphrases": {
-"t": "deber de, haber de, tener que",
-"x": "These can express a strong guess: \"Ha de ser difícil.\" \"Tiene que haberlo olvidado.\" \"deber de\" marks supposition; \"haber de\" sounds formal."
-},
-"haber-impersonal-tenses": {
-"t": "Impersonal haber in all tenses",
-"x": "Existential \"haber\" stays singular in every tense, even with plural nouns: \"Hubo muchos problemas.\" \"Habrá que esperar.\""
-},
-"ser-estar-set-phrases": {
-"t": "ser de, estar para, estar por",
-"x": "\"ser de\" shows owner, origin or material. \"estar para\" means ready or in the mood for. \"estar por\" means about to or inclined to: \"Estoy por irme.\""
-},
-"clitic-redundancy": {
-"t": "Repeating with a clitic",
-"x": "When an object comes first, repeat it with a pronoun: \"A Pedro le di el libro.\" \"El informe ya lo envié.\" Direct: lo, la; indirect: le."
-},
-"leismo-recognition": {
-"t": "leísmo (to recognise)",
-"x": "In parts of Spain \"le\" replaces \"lo\" for a man: \"Le vi ayer.\" In most of America the usual form is \"Lo vi ayer en la oficina.\""
-},
-"ethical-dative": {
-"t": "Dative of interest",
-"x": "\"me, te, le\" can show who is affected: \"Se me durmió el niño en el carro.\" The verb agrees with the subject, not with the person affected."
-},
-"speech-verbs-reporting": {
-"t": "Richer reporting verbs",
-"x": "Verbs like \"asegurar\", \"admitir\", \"advertir\" show the speaker's attitude: \"Aseguró que no había visto nada.\" With the same subject: \"admitió haberse equivocado.\""
-},
-"formal-connectors": {
-"t": "Formal connectors",
-"x": "In writing use \"no obstante\" or \"sin embargo\" for contrast and \"en consecuencia\" for result: \"No obstante, los resultados fueron buenos.\""
-},
-"hedging-stance": {
-"t": "Hedging and stance",
-"x": "Soften claims with \"cabe señalar que\", \"en mi opinión\" or \"es posible que\" + subjunctive: \"Cabe señalar que, en mi opinión, el plan es viable.\""
-},
-"formal-letter-register": {
-"t": "Formal letter register",
-"x": "In formal letters use \"usted\", \"le\" and \"su\", and set openings: \"Estimado señor Pérez: Le escribo para solicitar información.\" A colon follows the greeting."
-},
-"cleft-sentences": {
-"t": "Cleft sentences with ser",
-"x": "To highlight one part, use \"ser\" + that part + a relative that matches it: \"Es en esta ciudad donde nací.\" Use \"donde\" for place, \"quien\" for people."
-},
-"punctuation-spanish": {
-"t": "Spanish punctuation",
-"x": "Questions and exclamations need an opening and a closing mark: \"¿Qué dices?\" \"¡No puede ser!\" The opening mark goes where the question starts."
-},
-"absolute-superlative": {
-"t": "-ísimo and other intensifiers",
-"x": "\"-ísimo\" means \"extremely\" and agrees: \"Es riquísimo y facilísimo de preparar.\" Do not add \"muy\" or \"más\" to it. Spelling may change: \"rico, riquísimo\"."
-},
-"discourse-adverbs": {
-"t": "Stance adverbs",
-"x": "Adverbs such as \"efectivamente\", \"lamentablemente\" or \"técnicamente hablando\" frame the whole sentence: \"Efectivamente, eso es lo que dije.\""
-},
-"comparatives-proportional": {
-"t": "cuanto más ... más, de lo que",
-"x": "Proportion: \"Cuanto más estudio, más aprendo.\" Before a clause, \"than\" is \"de lo que\": \"más largo de lo que pensaba.\""
-},
-"subj-fixed-expressions": {
-"t": "Fixed subjunctive phrases",
-"x": "Wishes and set formulas use the subjunctive without a main verb: \"¡Que descanses!\" \"¡Viva la libertad!\" Also \"que yo sepa\" (as far as I know)."
-},
-"future-subjunctive-recognition": {
-"t": "Future subjunctive (to recognise)",
-"x": "An old form ending in \"-re\", found in proverbs and laws: \"Adonde fueres, haz lo que vieres.\" Today people use the present subjunctive instead."
-},
-"si-concessive": {
-"t": "si bien, aun si, y si",
-"x": "\"si bien\" concedes a fact (indicative). \"aun si\" concedes a hypothesis: \"aun si fuera falso\". \"y si\" floats a possibility; \"pero si\" protests."
-},
-"imperfect-courtesy": {
-"t": "Imperfect for courtesy and narration",
-"x": "The imperfect softens requests: \"Perdone, quería preguntarle algo.\" Writers also use it to narrate a key event vividly."
-},
-"historic-present": {
-"t": "Historic present",
-"x": "The present can narrate the past to make it vivid, in history and anecdotes: \"En 1492, Colón llega a América.\""
-},
-"pret-anterior-recognition": {
-"t": "Pretérito anterior (to recognise)",
-"x": "A literary tense, \"hubo\" + participle, for an action just before another: \"Apenas hubo terminado, salió corriendo.\" In speech use the preterite."
-},
-"conditional-rumour": {
-"t": "Conditional of rumour",
-"x": "News uses the conditional for unconfirmed information: \"Según el diario, el presidente habría renunciado.\" It means \"reportedly\"."
-},
-"passive-progressive": {
-"t": "Passive with estar siendo",
-"x": "\"estar siendo\" + participle shows a passive action in progress: \"El proyecto está siendo evaluado por expertos.\" The participle agrees. It is formal."
-},
-"clitics-gerund-infinitive": {
-"t": "Two clitics with infinitive and gerund",
-"x": "Order is indirect then direct, and \"le\" becomes \"se\" before \"lo/la\". Attached pronouns need an accent: \"Estaba dándoselo cuando entró él.\""
-},
-"laismo-loismo-recognition": {
-"t": "laísmo and loísmo (to recognise)",
-"x": "Some speakers in Spain use \"la\" or \"lo\" for an indirect object. The standard, and usage in America, is \"le\": \"La vi ayer y le di el libro.\""
-},
-"voseo-recognition": {
-"t": "voseo (to recognise)",
-"x": "In Argentina, Uruguay, much of Central America and elsewhere, \"vos\" is used for \"tú\", with forms like \"sabés\", \"tenés\", \"sos\". Here we only need to understand it."
-},
-"dequeismo-awareness": {
-"t": "queísmo and dequeísmo",
-"x": "Do not add \"de\" after verbs like \"creer\": \"Creo que viene.\" Keep it when the verb or phrase needs it: \"Me di cuenta de que era tarde.\""
-},
-"subject-position": {
-"t": "Subject position and focus",
-"x": "The subject can follow the verb, often when it is new or stressed: \"Llegó tarde Ana.\" \"Primero llegaron ellos.\" The verb still agrees with it."
-},
-"advanced-discourse-markers": {
-"t": "Advanced discourse markers",
-"x": "\"ahora bien\" introduces a reservation, \"es más\" strengthens, \"dicho esto\" moves on: \"Ahora bien, cabe preguntarse si es posible.\""
-},
-"irony-understatement": {
-"t": "Irony and understatement",
-"x": "Praise can be given by denying the opposite: \"No está nada mal para un principiante.\" Irony says the reverse of what is meant; tone and context show it."
-},
-"proverbs-idioms": {
-"t": "Proverbs and idioms",
-"x": "Proverbs are fixed; do not change their words: \"A caballo regalado no se le miran los dientes.\" They comment on a situation in few words."
-},
-"regional-lexical-variation": {
-"t": "Regional vocabulary",
-"x": "Everyday words differ by country. A bus is a \"camión\" in Mexico, a \"guagua\" in the Caribbean, a \"colectivo\" in Argentina."
-},
-"politeness-pragmatics": {
-"t": "Indirect politeness",
-"x": "Soften requests with questions and the conditional: \"¿Le importaría que cerrara la ventana?\" After \"importaría que\" use the imperfect subjunctive."
-},
-"pseudo-cleft": {
-"t": "Pseudo-cleft sentences",
-"x": "\"Lo que ... es ...\" highlights the end of the sentence: \"Lo que quiero es que me escuches.\" For a person: \"Fue Ana quien llamó.\""
-},
-"clitic-doubling-a": {
-"t": "a + noun with a doubled clitic",
-"x": "When a person as object comes first with \"a\", repeat it with a clitic: \"A Juan lo conocí en Quito.\" The clitic matches gender and number."
-},
-"lexical-periphrases": {
-"t": "estar a punto de, andar, ir + gerund",
-"x": "\"estar a punto de\" + infinitive: about to. \"andar\" + gerund: going around doing. \"ir\" + gerund: gradually: \"Anda buscando trabajo.\""
-},
-"ser-estar-abstract": {
-"t": "ser and estar in abstract patterns",
-"x": "\"ser de\" + infinitive: to be (expected, admired). \"estar por\" + infinitive: still to be done. \"estar en que\": to lie in: \"El problema está en que nadie quiere pagar.\""
-},
-"haber-pronoun-impersonal": {
-"t": "Impersonal haber with pronouns",
-"x": "With \"haber\", a known noun is replaced by \"lo, la, los, las\": \"Problemas, los hubo siempre.\" \"Hubo que\" means people had to."
-},
-"gerund-two-values": {
-"t": "Gerund: object and circumstance",
-"x": "A gerund can describe what the object is seen doing (\"Me vio llegando\") or set the circumstance of time or cause (\"Cayendo la noche, regresamos\")."
-},
-"appreciative-suffixes": {
-"t": "Appreciative suffixes",
-"x": "Suffixes add attitude: \"-ita\" shows affection or smallness, \"-ucho\" contempt, \"-ote\" large size: \"Es un cuartucho, pero la casita es linda.\""
-},
-"learned-word-formation": {
-"t": "Learned affixes and roots",
-"x": "Latin and Greek parts build formal words: \"in-\" (not), \"-able\", \"poli-\" (many), \"-fobia\" (fear): \"Es una belleza inconmensurable.\""
-},
-"collocations": {
-"t": "Collocations and light verbs",
-"x": "Some verbs pair with fixed nouns: \"tomar en cuenta\", \"hacer caso\", \"hacer una pregunta\": \"Tomó en cuenta mis ideas e hizo caso a mi consejo.\""
-},
-"participle-absolute-formal": {
-"t": "Absolute participle",
-"x": "\"una vez\" + participle marks what was completed first; the participle agrees with its noun: \"Una vez dichas esas palabras, se marchó.\""
-},
-"apposition-parenthetical": {
-"t": "Apposition and parentheticals",
-"x": "Extra information goes between two commas, often without an article: \"Lima, capital de Perú, es una ciudad enorme.\" Dashes or brackets also work."
-},
-"roman-numerals-large-figures": {
-"t": "Roman numerals and large figures",
-"x": "Centuries use Roman numerals: \"el siglo XXI\". \"millón\" takes \"de\" before a noun. \"un billón\" is a million millions, not \"mil millones\"."
-}
+ "ser-identity": {
+  "t": "Ser: identity, origin, profession",
+  "x": "Use \"ser\" to say who someone is, where they are from, what they do and what they are like. It states identity, not a passing mood. Formula: \"soy\", \"eres\", \"es\", \"somos\", \"son\" + name, nationality or noun, with no article before a job. Common mistake: \"Yo estoy ingeniero.\"; say \"Yo soy ingeniero.\" Tip: think of \"ser\" as an equals sign: Ana = a person from Mexico. Examples: \"Soy Ana y soy de México.\", \"Mi papá es ingeniero.\", \"Nosotros somos de Colombia.\""
+ },
+ "estar-location": {
+  "t": "Estar: where people and things are",
+  "x": "Use \"estar\" to say where a person, place or thing is, even when the place never changes, like a city or a building. Formula: \"estoy\", \"estás\", \"está\", \"estamos\", \"están\" + \"en\", \"cerca de\" or \"lejos de\" + place. Common mistake: \"Mi casa es cerca del parque.\"; say \"Mi casa está cerca del parque.\" Tip: when the question is \"¿Dónde?\" ('where'), answer with \"estar\". Examples: \"Mi casa está cerca del parque.\", \"Mis padres están en casa ahora.\", \"¿Dónde está el baño, por favor?\""
+ },
+ "estar-feelings": {
+  "t": "Estar: states and feelings",
+  "x": "Use \"estar\" for how someone feels or for a state that can change, such as tired, happy, sick or ready. Formula: \"estoy\", \"estás\", \"está\", \"estamos\", \"están\" + an adjective that agrees with the subject (\"cansado\", \"cansada\", \"cansados\"). Common mistake: \"Hoy soy cansado.\"; say \"Hoy estoy cansado.\" Tip: if you can add 'today' or 'right now' in English, choose \"estar\". Examples: \"Hoy estoy cansado, pero estoy contento.\", \"Mi mamá está enferma hoy.\", \"Ustedes están muy cansados.\""
+ },
+ "ser-estar-intro": {
+  "t": "Ser or estar? Lasting vs temporary",
+  "x": "\"Ser\" describes what someone or something is like in a lasting way: origin, job, identity, basic traits. \"Estar\" describes a state that can change, or a place. Formula: \"es alto\" (lasting trait) but \"está enfermo\" (state now). Common mistake: \"Mi tía es enferma hoy.\"; say \"Mi tía está enferma hoy.\" Tip: ask 'Will this still be true next year?' If yes, use \"ser\"; if not, use \"estar\". Examples: \"Mi hermano es alto, pero hoy está enfermo.\", \"Pedro es mexicano, pero vive en Chile.\""
+ },
+ "hay-existence": {
+  "t": "Hay: there is, there are",
+  "x": "Use \"hay\" to say that something exists or can be found in a place, whether it is one thing or many. It never changes and has no subject. Formula: \"hay\" + \"un\", \"una\", \"dos\" or \"muchos\" + noun; negative: \"no hay\". Common mistake: \"En mi ciudad es un parque grande.\"; say \"En mi ciudad hay un parque grande.\" Tip: \"hay\" means both 'there is' and 'there are', so never add -n. Examples: \"Hay un banco en la esquina y hay dos tiendas.\", \"No hay leche en el refrigerador.\""
+ },
+ "present-ar": {
+  "t": "Present tense: regular -ar verbs",
+  "x": "Regular verbs ending in -ar use the present tense for what you do regularly or now. Remove -ar and add the ending that matches the subject. Formula: -o, -as, -a, -amos, -an, as in \"hablo\", \"hablas\", \"habla\", \"hablamos\", \"hablan\". Common mistake: \"Yo hablas español.\"; say \"Yo hablo español.\" Tip: \"ustedes\" and \"ellos\" both take -an, while \"tú\" always ends in -as. Examples: \"Hablo español y trabajo en una tienda.\", \"Mi hermana trabaja en un banco.\", \"Ustedes cantan muy bien en el coro.\""
+ },
+ "present-er-ir": {
+  "t": "Present tense: regular -er and -ir verbs",
+  "x": "Regular -er and -ir verbs share almost the same present endings. Drop -er or -ir and add the ending for the subject. Formula: -o, -es, -e, -emos or -imos, -en, as in \"como\", \"comes\", \"come\", \"comemos\", \"comen\" and \"vivimos\". Common mistake: \"Yo comes pan.\"; say \"Yo como pan.\" Tip: -er and -ir verbs differ only in the \"nosotros\" form (-emos or -imos); everywhere else they match. Examples: \"Como pan y escribo una carta.\", \"Tú bebes mucha agua.\", \"Mis amigos viven en un apartamento.\""
+ },
+ "present-irregular-yo": {
+  "t": "Verbs with an irregular yo form",
+  "x": "Some very common verbs are regular in every form except \"yo\", which has an irregular ending. Formula: \"hacer\" gives \"hago\", \"salir\" gives \"salgo\", \"poner\" gives \"pongo\", \"traer\" gives \"traigo\"; the other forms are regular (\"haces\", \"sales\", \"pone\"). Common mistake: \"Yo hazo la tarea.\"; say \"Yo hago la tarea.\" Tip: look for -go in the first person; only that one form is odd. Examples: \"Hago la tarea y salgo a las ocho.\", \"Yo pongo la mesa.\", \"Traigo pan para el desayuno.\""
+ },
+ "tener-present": {
+  "t": "Tener: age and possession",
+  "x": "Use \"tener\" to say how old you are, what you have and how many people are in your family. Spanish says 'I have twenty years', not 'I am twenty'. Formula: \"tengo\", \"tienes\", \"tiene\", \"tenemos\", \"tienen\" + number + \"años\", or + noun. Common mistake: \"Soy veinte años.\"; say \"Tengo veinte años.\" Tip: for age always think 'have' and never 'be'. \"Tener\" is irregular: \"yo\" is \"tengo\", and e changes to ie in \"tienes\", \"tiene\", \"tienen\". Examples: \"Tengo veinte años y dos hermanos.\", \"¿Cuántos años tienes?\", \"Nosotros tenemos una casa nueva.\""
+ },
+ "ir-present": {
+  "t": "Ir a + place: where you go",
+  "x": "Use \"ir\" with \"a\" to say where you are going. \"Ir\" is irregular, so learn its forms by heart. Formula: \"voy\", \"vas\", \"va\", \"vamos\", \"van\" + \"a\" + place, as in \"a la escuela\" or \"al mercado\". Common mistake: \"Yo va a la escuela.\"; say \"Yo voy a la escuela.\" Tip: after \"ir\" always put \"a\"; before \"el\" it becomes \"al\". To ask the destination, use \"¿Adónde?\". Examples: \"Voy al mercado con mi mamá.\", \"Mis padres van al trabajo.\", \"¿Adónde van ustedes hoy?\""
+ },
+ "stem-change-e-ie": {
+  "t": "Stem-changing verbs: e changes to ie",
+  "x": "In some verbs the stem vowel e becomes ie when it is stressed, which is every present form except \"nosotros\". Formula: \"querer\" gives \"quiero\", \"quieres\", \"quiere\", \"queremos\", \"quieren\"; \"empezar\" and \"pensar\" work the same way. Common mistake: \"Yo quero un café.\"; say \"Yo quiero un café.\" Tip: picture a boot around the forms yo, tú, él and ellos; \"nosotros\" stays outside it and keeps the e. Examples: \"Quiero un café y empiezo a las nueve.\", \"La clase empieza a las ocho.\", \"Queremos ir al cine.\""
+ },
+ "stem-change-o-ue": {
+  "t": "Stem-changing verbs: o changes to ue",
+  "x": "In some verbs the stem vowel o becomes ue when it is stressed, which is every present form except \"nosotros\". Formula: \"poder\" gives \"puedo\", \"puedes\", \"puede\", \"podemos\", \"pueden\"; \"dormir\" gives \"duermo\", \"duermes\", \"duerme\". Common mistake: \"Yo podo hablar con mi jefa.\"; say \"Yo puedo hablar con mi jefa.\" Tip: use the same boot shape as e to ie: \"nosotros\" keeps the o. \"Poder\" is followed by an infinitive. Examples: \"Duermo ocho horas y puedo estudiar por la tarde.\", \"Mi hijo duerme nueve horas.\", \"Podemos comer aquí.\""
+ },
+ "reflexive-daily": {
+  "t": "Reflexive verbs for daily routine",
+  "x": "Reflexive verbs show that the action returns to the subject, which is typical of routines: get up, shower, go to bed. Put the pronoun before the conjugated verb. Formula: \"me\", \"te\", \"se\", \"nos\" + verb, as in \"me levanto\", \"te levantas\", \"se levanta\", \"nos levantamos\". Common mistake: \"Yo levanto a las seis.\"; say \"Yo me levanto a las seis.\" Tip: the pronoun matches the subject, and English often has no word for it. Examples: \"Me levanto a las seis y me ducho.\", \"Mi hermano se ducha por la noche.\", \"Nos acostamos a las diez.\""
+ },
+ "gustar-basic": {
+  "t": "Gustar: saying what you like",
+  "x": "\"Gustar\" works like 'to be pleasing': the thing you like is the subject, so the verb agrees with it and not with the person. Formula: \"me\", \"te\", \"le\", \"nos\", \"les\" + \"gusta\" (one thing or an action) or \"gustan\" (many things). Common mistake: \"Yo gusto el chocolate.\"; say \"Me gusta el chocolate.\" Tip: translate it as 'the chocolate pleases me' and count what you like, not who likes it. Examples: \"Me gusta el chocolate y me gustan los gatos.\", \"A mi mamá le gusta el té.\", \"¿Te gusta la música clásica?\""
+ },
+ "noun-gender": {
+  "t": "Masculine and feminine nouns",
+  "x": "Every Spanish noun is masculine or feminine, and articles and adjectives must match it. Formula: nouns ending in -o are usually masculine (\"el libro\") and nouns ending in -a are usually feminine (\"la mesa\"); the adjective follows: \"rojo\" or \"roja\". Common mistake: \"La libro es roja.\"; say \"El libro es rojo.\" Tip: learn each noun with its article, because some do not follow the pattern: \"el día\" and \"el mapa\" are masculine, \"la mano\" is feminine. Examples: \"El libro es rojo y la mesa es blanca.\", \"La casa de mi tía es grande.\""
+ },
+ "noun-plural": {
+  "t": "Plural of nouns",
+  "x": "Make a plural by adding -s to a noun that ends in a vowel and -es to a noun that ends in a consonant. A final z changes to c before -es. Formula: \"libro\" becomes \"libros\", \"profesor\" becomes \"profesores\", \"lápiz\" becomes \"lápices\". Common mistake: \"dos lápizes\"; say \"dos lápices\". Tip: Spanish spelling avoids ze, so z always turns into c when -es is added. Examples: \"Tengo dos lápices y tres libros.\", \"Los profesores de mi escuela son amables.\", \"Hay cuatro libros en la mesa.\""
+ },
+ "definite-articles": {
+  "t": "The: el, la, los, las",
+  "x": "Use a definite article for a specific thing both people know about, and for general things such as likes. It matches the noun in gender and number. Formula: \"el\" (masculine singular), \"la\" (feminine singular), \"los\" (masculine plural), \"las\" (feminine plural). Common mistake: \"La niños juegan en el parque.\"; say \"Los niños juegan en el parque.\" Tip: Spanish keeps the article in general statements where English drops it: \"Me gusta la música.\" Examples: \"La niña tiene el balón.\", \"Los niños juegan en el parque.\", \"Las ventanas están abiertas.\""
+ },
+ "indefinite-articles": {
+  "t": "A and some: un, una, unos, unas",
+  "x": "Use an indefinite article to introduce something new or not specific, like English 'a', 'an' or 'some'. It matches the noun in gender and number. Formula: \"un\" (masculine singular), \"una\" (feminine singular), \"unos\" (masculine plural), \"unas\" (feminine plural). Common mistake: \"Tengo un hermana.\"; say \"Tengo una hermana.\" Tip: \"unos\" and \"unas\" mean 'some' or 'a few', and they are the plural of 'a'. Examples: \"Tengo un perro y una gata.\", \"Necesito unos lápices para la clase de arte.\", \"En la casa hay un jardín bonito.\""
+ },
+ "adjective-agreement": {
+  "t": "Adjective agreement",
+  "x": "Adjectives must agree with the noun they describe in gender and number. Formula: masculine ends in -o, feminine in -a, and plural adds -s, as in \"rápido\", \"rápida\", \"rápidos\", \"rápidas\". Adjectives ending in -e, such as \"grande\", only add -s. Common mistake: \"Las casas pequeños son bonitas.\"; say \"Las casas pequeñas son bonitas.\" Tip: most adjectives come after the noun, the opposite of English: \"una casa pequeña\". Examples: \"Las casas pequeñas son bonitas.\", \"Mi madre es muy simpática.\", \"Tengo dos amigas mexicanas.\""
+ },
+ "possessive-short": {
+  "t": "Possessives: mi, tu, su, nuestro",
+  "x": "Short possessives go before the noun and agree with the thing owned, not with the owner. Formula: \"mi\", \"tu\", \"su\" and \"nuestro\" for one thing; add -s for many things: \"mis\", \"tus\", \"sus\", \"nuestros\"; \"nuestro\" becomes \"nuestra\" for a feminine noun. Common mistake: \"Yo vivo con mi padres.\"; say \"Yo vivo con mis padres.\" Tip: \"tu\" (your) has no accent, but \"tú\" (you) does. Examples: \"Mi hermana y tu hermano son amigos.\", \"Sofía, ¿dónde está tu mochila?\", \"Nosotros vivimos con nuestra abuela.\""
+ },
+ "demonstratives": {
+  "t": "This, that, that over there",
+  "x": "Demonstratives point to things according to distance, and they agree with the noun. Formula: \"este\" (near me), \"ese\" (near you), \"aquel\" (far from both); feminine \"esta\", \"esa\", \"aquella\"; plural \"estos\", \"esos\", \"aquellos\". Common mistake: \"Quiero esta zapatos.\"; say \"Quiero estos zapatos.\" Tip: link each one to a place word: \"aquí\" goes with \"este\", \"ahí\" goes with \"ese\", \"allí\" goes with \"aquel\". Examples: \"Esta casa es grande y aquel parque es bonito.\", \"Quiero estos zapatos.\", \"Me gusta esa camisa.\""
+ },
+ "subject-pronouns": {
+  "t": "Subject pronouns",
+  "x": "Subject pronouns say who does the action. The verb ending already shows the subject, so use a pronoun only to be clear or to contrast people. Formula: \"yo\", \"tú\", \"él\", \"ella\", \"usted\", \"nosotros\", \"ustedes\", \"ellos\". Common mistake: \"Ellos vivo en Quito.\"; say \"Ellos viven en Quito.\" Tip: \"usted\" ('you', formal) takes the same verb form as \"él\" and \"ella\", and \"ustedes\" takes the same form as \"ellos\". Examples: \"Yo trabajo y ella estudia.\", \"¿Tú eres estudiante de medicina?\", \"Ellos viven en Quito, pero yo vivo en Lima.\""
+ },
+ "question-words": {
+  "t": "Question words",
+  "x": "Question words ask for information. They go first in the question and always carry a written accent, with ¿ at the start. Formula: \"¿Qué?\" what, \"¿Quién?\" who, \"¿Dónde?\" where, \"¿Cuándo?\" when, \"¿Cómo?\" how, \"¿Cuántos?\" how many + verb + subject. Common mistake: \"¿Cuántos años eres?\"; say \"¿Cuántos años tienes?\" Tip: \"cuántos\" changes to \"cuántas\" before a feminine noun: \"¿Cuántas hermanas tienes?\" Examples: \"¿Dónde vives?\", \"¿Cuántos años tienes?\", \"¿Cómo te llamas?\""
+ },
+ "yes-no-questions": {
+  "t": "Yes/no questions",
+  "x": "To ask a yes/no question, keep the normal statement word order and raise your voice at the end. In writing, add ¿ before and ? after. There is no helper word like English 'do'. Formula: \"¿Hablas inglés?\" uses the same words as \"Hablas inglés.\" Common mistake: \"Hablas inglés?\"; say \"¿Hablas inglés?\" Tip: answer with \"sí\" (with an accent) or \"no\", then repeat the verb: \"Sí, hablo un poco.\" Examples: \"¿Hablas inglés?\", \"¿Vives en Bogotá?\", \"Sí, vivo en Bogotá.\""
+ },
+ "negation-no": {
+  "t": "Making sentences negative",
+  "x": "To make a sentence negative, put \"no\" directly before the verb. Spanish has no helper verb like English 'do not'. Formula: \"no\" + verb, as in \"No tengo hermanos.\"; pronouns stay between \"no\" and the verb: \"No me gusta el café.\" Common mistake: \"Yo tengo no hermanos.\"; say \"No tengo hermanos.\" Tip: \"no\" is both the answer 'no' and the negative word, so 'No, I don't' becomes \"No, no tengo.\" Examples: \"No tengo hermanos.\", \"No me gusta el café.\", \"Mi hermana no trabaja hoy.\""
+ },
+ "prep-a-de-en": {
+  "t": "Prepositions: a, de, en",
+  "x": "Three small words show direction, origin and place. Use \"a\" for movement toward a place, \"de\" for origin or possession, and \"en\" for where something is or happens. Formula: \"ir\" + \"a\" + place; \"ser\" + \"de\" + place; \"vivir\" or \"estar\" + \"en\" + place. Common mistake: \"Vivo a Lima.\"; say \"Vivo en Lima.\" Tip: \"en\" means staying put, \"a\" means moving. Examples: \"Vivo en Lima y trabajo en el centro.\", \"Mi amiga es de Argentina.\", \"Voy a la playa el sábado.\""
+ },
+ "contractions-al-del": {
+  "t": "Contractions: al and del",
+  "x": "When \"a\" or \"de\" is followed by \"el\", the two words must merge: \"a\" + \"el\" becomes \"al\", and \"de\" + \"el\" becomes \"del\". Formula: \"al\" and \"del\" appear only before \"el\"; with \"la\", \"los\" and \"las\" there is no contraction: \"a la\", \"de los\". Common mistake: \"Voy a el cine.\"; say \"Voy al cine.\" Tip: the pronoun \"él\" (with an accent) never contracts: \"Hablo de él.\" Examples: \"Voy al cine después del trabajo.\", \"El perro del vecino es grande.\", \"La oficina está lejos del centro.\""
+ },
+ "numbers-0-100": {
+  "t": "Numbers from 0 to 100",
+  "x": "Learn the numbers from \"cero\" to \"cien\". Zero to fifteen are all different words, 16 to 29 are written as one word, and from 31 to 99 you join tens and units with \"y\". Formula: \"dieciséis\", \"veintiuno\", \"treinta y cinco\", \"noventa y ocho\". Common mistake: \"cincuenta y cincuenta son ciento\"; say \"cincuenta y cincuenta son cien\". Tip: exactly 100 is \"cien\"; \"ciento\" is used only before more numbers. Examples: \"Tengo treinta y cinco años.\", \"Dos más dos son cuatro.\", \"Hay cien estudiantes.\""
+ },
+ "time-clock": {
+  "t": "Telling the time",
+  "x": "To tell the time, use \"es la\" for one o'clock and \"son las\" for every other hour, because 'hour' is feminine and plural from two onward. Formula: \"Es la una\" or \"Son las\" + number, then add \"y media\" for half past, \"y cuarto\" for quarter past and \"menos cuarto\" for quarter to. Common mistake: \"Es las tres.\"; say \"Son las tres.\" Tip: only one o'clock is singular. Examples: \"Es la una.\", \"Son las tres y media.\", \"Son las ocho de la noche.\""
+ },
+ "days-months-dates": {
+  "t": "Days, months and dates",
+  "x": "Days and months are written in lowercase, and dates use a number, then \"de\", then the month. Formula: \"el\" + number + \"de\" + month, as in \"el cinco de mayo\". The days are \"lunes\", \"martes\", \"miércoles\", \"jueves\", \"viernes\", \"sábado\" and \"domingo\". Common mistake: \"Mi cumpleaños es el cinco en mayo.\"; say \"Mi cumpleaños es el cinco de mayo.\" Tip: \"el\" plus a day means 'on' that day: \"el lunes\". Examples: \"Mi cumpleaños es el cinco de mayo.\", \"El martes voy al banco.\", \"Después de marzo viene abril.\""
+ },
+ "weather-hacer": {
+  "t": "Weather: hacer, hay and llover",
+  "x": "Spanish describes weather with third person singular verbs only. Use \"hace\" with temperature and conditions ('it makes cold'), \"hay\" for things present in the sky or air ('there is'), and \"llover\" for rain, which changes o to ue. Formula: \"hace\" + calor/frío/sol/viento; \"hay\" + niebla/nubes/tormenta; \"llueve\". Common mistake: \"Es calor\"; say \"Hace calor\". Tip: English says 'it is hot', but Spanish says 'it makes heat', so avoid \"ser\" and \"estar\" with \"calor\" and \"frío\". Examples: \"Hoy hace frío y llueve.\", \"Hay mucho viento.\""
+ },
+ "muy-mucho": {
+  "t": "Muy vs mucho: very and a lot",
+  "x": "Both words express degree, but they sit in different places. \"Muy\" ('very') goes before an adjective or another adverb and never changes. \"Mucho\" ('a lot') goes after a verb and also stays the same; before a noun it becomes an adjective and agrees, as in \"muchos libros\". Formula: \"muy\" + adjective/adverb; verb + \"mucho\". Common mistake: \"Es mucho rico\"; say \"Es muy rico\". Tip: look at the word that follows: a describing word needs \"muy\", an action needs \"mucho\". Examples: \"La sopa está muy rica.\", \"Mi hermano duerme mucho.\", \"Ella camina muy rápido.\""
+ },
+ "tambien-tampoco": {
+  "t": "También and tampoco: too and either",
+  "x": "Use \"también\" ('also, too') to agree with a positive statement and \"tampoco\" ('neither, not either') to agree with a negative one. Both can answer on their own, after a subject pronoun. Formula: positive idea + \"también\"; negative idea + \"tampoco\", as in \"Yo tampoco\". Common mistake: \"Yo no como carne también\"; say \"Yo tampoco como carne\". Tip: \"tampoco\" already carries the negative, so before the verb you do not add \"no\": 'she does not either' is \"Ella tampoco come\". Examples: \"Yo también trabajo.\", \"Ella tampoco come carne.\", \"A mí también me gusta el helado.\""
+ },
+ "formal-usted": {
+  "t": "Tú and usted: informal and formal you",
+  "x": "Spanish has two ways to say 'you' to one person. Use \"tú\" with friends, family, children and people your age; use \"usted\" for older people, strangers, and polite or professional situations. Formula: \"tú\" + second person verb (\"estás\"); \"usted\" + third person singular verb (\"está\"), the same form as \"él\" and \"ella\". Common mistake: \"¿Cómo estás usted?\"; say \"¿Cómo está usted?\". Tip: \"usted\" borrows the verb of 'he/she', which is why it sounds respectful and distant. Examples: \"¿Cómo está usted, señora López?\", \"Abuela, ¿cómo estás hoy?\""
+ },
+ "basic-connectors": {
+  "t": "Linking ideas: y, pero, porque, o",
+  "x": "Four small words join short ideas. \"Y\" adds ('and'), \"pero\" shows contrast ('but'), \"porque\" gives a reason ('because') and \"o\" offers a choice ('or'). Formula: idea 1 + connector + idea 2, with a comma before \"pero\". Common mistake: \"Estudio español pero me gusta\"; say \"Estudio español porque me gusta\", because the second idea is a reason, not a contrast. Tip: \"porque\" is one word and answers \"¿Por qué?\"; the two-word \"por qué\" only asks the question. Examples: \"Estudio español porque me gusta, pero es difícil.\", \"¿Quieres té o café con el desayuno?\""
+ },
+ "ir-a-near-future": {
+  "t": "Ir a + infinitive: plans and near future",
+  "x": "Use \"ir a\" plus an infinitive to talk about plans and things that will happen soon. It is the most common way to speak about the near future in everyday Spanish. Formula: \"ir\" conjugated (\"voy, vas, va, vamos, van\") + \"a\" + infinitive. Common mistake: \"Voy comer\"; say \"Voy a comer\". Tip: it works just like English 'I am going to eat': only \"ir\" changes with the person, the little \"a\" is never dropped, and the second verb always stays in the infinitive. Examples: \"Esta tarde voy a comer con mi tía.\", \"Mis amigos van a viajar en diciembre.\", \"Vamos a cenar en casa.\""
+ },
+ "pret-regular": {
+  "t": "Preterite of regular verbs",
+  "x": "The preterite tells about actions that are finished and complete at a specific time in the past. Remove -ar, -er or -ir and add the endings. Formula: -ar verbs: -é, -aste, -ó, -amos, -aron; -er and -ir verbs: -í, -iste, -ió, -imos, -ieron. Common mistake: \"Ayer yo hablo con Luis\"; say \"Ayer hablé con Luis\". Tip: written accents matter, because \"hablo\" is present but \"habló\" is past, and -ar \"nosotros\" forms like \"hablamos\" are the same in present and past. Examples: \"Ayer comí tacos y hablé con Luis.\", \"Ella escribió un correo a su jefe.\", \"Ustedes bailaron mucho.\""
+ },
+ "pret-ser-ir": {
+  "t": "Preterite of ser and ir: fui, fue",
+  "x": "In the preterite, \"ser\" ('to be') and \"ir\" ('to go') share exactly the same forms, so context shows whether the meaning is 'was' or 'went'. Use them for finished events: a trip taken, or a completed event that was good or bad. Formula: \"fui, fuiste, fue, fuimos, fueron\". Common mistake: \"Ayer yo fue al cine\"; say \"Ayer yo fui al cine\". Tip: after \"a\" the verb means 'went' (\"fui a\"); before an adjective or noun it means 'was' (\"fue buena\"). Examples: \"Fui al cine y la película fue buena.\", \"El año pasado fuimos a México.\""
+ },
+ "pret-irregular-common": {
+  "t": "Common irregular preterites",
+  "x": "Many very common verbs have an irregular stem in the preterite and take one set of endings with no written accents. Formula: stem + -e, -iste, -o, -imos, -ieron. Stems: \"hacer\" hic- (\"hizo\" for él), \"tener\" tuv-, \"estar\" estuv-, \"poder\" pud-, and \"decir\" dij- (with -eron: \"dijeron\"). The verb \"dar\" has its own forms, \"di\" and \"dio\". Common mistake: \"Yo hací la tarea\"; say \"Yo hice la tarea\". Tip: no accent on \"hice\" or \"tuvo\", unlike regular \"hablé\" and \"habló\". Examples: \"Hice la cena y tuve una llamada.\", \"Mi mamá me dio un regalo.\""
+ },
+ "pret-stem-change-3rd": {
+  "t": "Preterite stem changes: pidió, durmió",
+  "x": "-Ir verbs that change their stem in the present change again in the preterite, but only in the third person, singular and plural: e becomes i and o becomes u. Formula: regular endings with the new vowel: \"pedir\" gives \"pidió, pidieron\"; \"dormir\" gives \"durmió, durmieron\"; \"servir\" gives \"sirvieron\". Common mistake: \"Ella dormió poco\"; say \"Ella durmió poco\". Tip: only -ir verbs do this; \"pensar\" and \"volver\" do not change in the preterite. Examples: \"Ella durmió poco y pidió un café.\", \"Los meseros sirvieron la sopa.\""
+ },
+ "pret-spelling-changes": {
+  "t": "Preterite spelling changes: llegué, busqué",
+  "x": "Some verbs change spelling in the preterite \"yo\" form so the final consonant keeps its sound before -é. Formula: -car becomes -qué (\"buscar\": \"busqué\"), -gar becomes -gué (\"llegar\": \"llegué\"), -zar becomes -cé (\"empezar\": \"empecé\"). Also, an unstressed i between vowels becomes y: \"leer\" gives \"leyó\" and \"leyeron\". Common mistake: \"Llegé temprano\"; say \"Llegué temprano\". Tip: for -car, -gar and -zar verbs only \"yo\" changes; \"llegaste\" and \"llegó\" are written normally. Examples: \"Llegué temprano y busqué la llave.\", \"Empecé a trabajar ayer.\", \"Ella leyó el periódico.\""
+ },
+ "imperfect-regular": {
+  "t": "Imperfect of regular verbs",
+  "x": "The imperfect describes habits, repeated actions and ongoing scenes in the past, what things used to be like, without saying when they ended. Formula: -ar verbs: -aba, -abas, -aba, -ábamos, -aban; -er and -ir verbs: -ía, -ías, -ía, -íamos, -ían. Common mistake: \"Nosotros jugabamos\"; say \"Nosotros jugábamos\". Tip: translate it as 'used to' or 'was/were -ing'; the written accent falls on -ábamos for -ar verbs, but on the í of every -er/-ir form. Examples: \"De niño jugaba en el parque y comía helado.\", \"Mi abuela hacía pan.\", \"Tú caminabas mucho en Lima.\""
+ },
+ "imperfect-irregular": {
+  "t": "Imperfect of ser, ir and ver",
+  "x": "Only three verbs are irregular in the imperfect: \"ser\", \"ir\" and \"ver\". Use them like other imperfects, for descriptions, habits and what used to be. Formula: \"ser\": \"era, eras, era, éramos, eran\"; \"ir\": \"iba, ibas, iba, íbamos, iban\"; \"ver\": \"veía, veías, veía, veíamos, veían\". Common mistake: \"Antes yo soy tímido\"; say \"Antes yo era tímido\". Tip: unlike the preterite, where \"ser\" and \"ir\" share \"fui\", in the imperfect they differ: \"era\" is 'was', \"iba\" is 'used to go'. Examples: \"Antes era tímido.\", \"Íbamos a la playa.\", \"Veíamos películas los sábados.\""
+ },
+ "pret-vs-imperfect-intro": {
+  "t": "Preterite vs imperfect: first contrast",
+  "x": "Use the imperfect for the background: what was in progress, a habit or a description. Use the preterite for the event that happened, interrupted or finished. Formula: imperfect (scene) + \"cuando\" + preterite (event). Common mistake: \"Dormí cuando sonó el teléfono\"; say \"Dormía cuando sonó el teléfono\". Tip: picture a film: the imperfect is the scenery that keeps running, and the preterite is the sudden action that breaks into it. Examples: \"Cuando llegué, mi hermana dormía.\", \"Mientras preparaba la cena, sonó el teléfono.\", \"Hacía sol cuando vi a mi tía en el mercado.\""
+ },
+ "present-progressive": {
+  "t": "Estar + gerund: what is happening now",
+  "x": "Use \"estar\" plus a gerund (the -ando/-iendo form) to say that an action is in progress right now. Formula: \"estoy, estás, está, estamos, están\" + stem + -ando for -ar verbs, -iendo for -er and -ir verbs. Common mistake: \"Estoy cocinado\"; say \"Estoy cocinando\". Tip: the gerund never changes for gender or number; only \"estar\" changes. A few are irregular: \"leer\" gives \"leyendo\" and \"dormir\" gives \"durmiendo\". Examples: \"Estoy cocinando y mi hermano está leyendo.\", \"¿Qué están haciendo ustedes?\""
+ },
+ "present-perfect-intro": {
+  "t": "Present perfect: he comido, has visto",
+  "x": "The present perfect connects the past with now. It describes recent experiences, actions in an unfinished period (\"hoy\", \"esta semana\") and whether something has happened yet. Formula: \"he, has, ha, hemos, han\" + past participle (-ado for -ar verbs, -ido for -er and -ir verbs). Common mistake: \"Yo ha comido\"; say \"Yo he comido\". Tip: nothing comes between \"haber\" and the participle, so \"no\" and \"ya\" go before \"he\": \"Ya he comido\". Examples: \"Hoy he comido muy bien.\", \"¿Ya has visto la película?\", \"Esta semana hemos trabajado mucho.\""
+ },
+ "participle-irregular": {
+  "t": "Irregular past participles",
+  "x": "Some common verbs have participles that do not end in -ado or -ido. They are used in perfect tenses (\"he hecho\") and as adjectives (\"la puerta abierta\"). Formula: \"hacer\" gives \"hecho\", \"escribir\" gives \"escrito\", \"decir\" gives \"dicho\", \"ver\" gives \"visto\", \"poner\" gives \"puesto\", \"abrir\" gives \"abierto\". Common mistake: \"He hacido la cena\"; say \"He hecho la cena\". Tip: after \"haber\" the participle always ends in -o and never agrees. Examples: \"He escrito el correo y he hecho la cena.\", \"Mi papá ha abierto la puerta.\""
+ },
+ "imperative-tu-affirmative": {
+  "t": "Affirmative tú commands",
+  "x": "To tell a friend what to do, use the affirmative \"tú\" command. For regular verbs it is the same as the present form of \"él\". Formula: \"abrir\" gives \"abre\", \"cerrar\" gives \"cierra\". Eight verbs are irregular: \"di, haz, ve, pon, sal, sé, ten, ven\". Common mistake: \"Cierres la puerta\"; say \"Cierra la puerta\". Tip: \"cierres\" is the negative command form, which you only use after \"no\". Pronouns attach to the end: \"Dime\", \"Siéntate\". Examples: \"Abre la ventana y ven aquí.\", \"Sofía, di la verdad, por favor.\""
+ },
+ "imperative-tu-negative": {
+  "t": "Negative tú commands",
+  "x": "To tell a friend what not to do, use \"no\" plus the present subjunctive \"tú\" form (a verb mood used for commands and wishes). Formula: \"no\" + verb: -ar verbs take -es, -er and -ir verbs take -as, built from the \"yo\" form without -o: \"no hables\", \"no abras\", \"no digas\". Common mistake: \"No abre la ventana\"; say \"No abras la ventana\". Tip: the vowel swaps compared with the affirmative: \"habla\" becomes \"no hables\", \"abre\" becomes \"no abras\". Pronouns go before: \"No me digas\". Examples: \"No abras la puerta ni hables fuerte.\", \"Luis, no manejes tan rápido.\""
+ },
+ "imperative-usted": {
+  "t": "Commands with usted",
+  "x": "To give a polite command to someone you call \"usted\", use the present subjunctive \"usted\" form, which swaps the vowel of the present: -ar verbs take -e, -er and -ir verbs take -a. Formula: \"pasar\" gives \"pase\", \"escribir\" gives \"escriba\"; negative: \"no\" + same form, \"no toque\". Common mistake: \"Pasa por aquí, señor\"; say \"Pase por aquí, señor\". Tip: an affirmative command takes pronouns at the end (\"siéntese\"), a negative one before: \"no se siente\". Examples: \"Pase, por favor, y siéntese.\", \"Escriba su nombre aquí.\""
+ },
+ "reflexive-more-verbs": {
+  "t": "Reflexive verbs in the past",
+  "x": "Reflexive verbs keep their pronoun in every tense, including the preterite, and the pronoun always matches the subject. Many daily routine verbs are reflexive, and some change meaning: \"dormir\" is 'to sleep' but \"dormirse\" is 'to fall asleep'. Formula: \"me, te, se, nos, se\" + conjugated verb, as in \"me desperté\", \"se bañaron\", \"nos vestimos\". Common mistake: \"Desperté tarde\"; say \"Me desperté tarde\". Examples: \"Me desperté tarde y me vestí rápido.\", \"Mis hijos se bañaron antes de la cena.\""
+ },
+ "reciprocal-nos": {
+  "t": "Reciprocal actions: nos vemos, se quieren",
+  "x": "Plural reflexive pronouns can show a reciprocal action: two or more people do something to each other ('each other'). Only plural pronouns work: \"nos\" for 'we' and \"se\" for 'they' or 'you all'. Formula: \"nos\" or \"se\" + plural verb. Common mistake: \"Nosotros llamamos todos los días\"; say \"Nos llamamos todos los días\". Tip: if the meaning could be 'themselves', add \"el uno al otro\" to make 'each other' clear. Examples: \"Nos vemos los lunes y nos escribimos mucho.\", \"Ana y Pablo se quieren mucho.\", \"Ustedes se escriben cartas desde hace años.\""
+ },
+ "gustar-type-verbs": {
+  "t": "Gustar-type verbs: encantar, interesar, doler",
+  "x": "With \"gustar\", \"encantar\", \"interesar\", \"molestar\" and \"doler\", the person who feels is an indirect object and the thing that causes the feeling is the subject, so the verb agrees with that thing. Formula: \"me, te, le, nos, les\" + singular or plural verb + thing: \"me gusta el gato\", \"me gustan los gatos\". Common mistake: \"Me gustan bailar\"; say \"Me gusta bailar\", since an infinitive counts as singular. \"Doler\" changes o to ue: \"me duele la cabeza\". Examples: \"A ella le encantan los museos y le interesa el arte.\", \"A nosotros nos gusta bailar.\""
+ },
+ "indirect-object-pronouns": {
+  "t": "Indirect object pronouns: me, te, le, nos, les",
+  "x": "An indirect object pronoun tells who receives, benefits from or is affected by the action ('to' or 'for' someone). Formula: \"me, te, le, nos, les\" before the conjugated verb; with an infinitive it can attach: \"voy a escribirte\". Common mistake: \"La doy un regalo\"; say \"Le doy un regalo\". Tip: \"le\" and \"les\" do not show gender, and Spanish often repeats the person with \"a\": \"Le doy un regalo a mi hermano\" is normal, not redundant. Examples: \"Le doy un regalo a mi hermano.\", \"Te escribo mañana.\", \"Les envío un mensaje a mis padres.\""
+ },
+ "direct-object-pronouns": {
+  "t": "Direct object pronouns: lo, la, los, las",
+  "x": "A direct object pronoun replaces a person or thing that receives the action, so you avoid repeating a noun already known. Formula: \"lo\" (masculine singular), \"la\" (feminine singular), \"los\" (masculine plural), \"las\" (feminine plural), placed before the conjugated verb. Common mistake: \"Veo a María y lo saludo\"; say \"Veo a María y la saludo\". Tip: the pronoun agrees with the noun it replaces, not with the subject, and \"no\" goes before it: \"No las encuentro\". Examples: \"¿El libro? Lo tengo yo.\", \"A Marta la veo mañana.\", \"¿Las llaves? No las encuentro.\""
+ },
+ "pronoun-position-infinitive": {
+  "t": "Pronouns with infinitives and gerunds",
+  "x": "When a conjugated verb is followed by an infinitive or a gerund, the object pronoun can go before the conjugated verb or be attached to the end of the infinitive or gerund. Both are correct. Formula: \"La quiero ver\" equals \"Quiero verla\"; \"La estoy leyendo\" equals \"Estoy leyéndola\". Attached to a gerund, add a written accent: \"leyéndola\", \"dándole\". Common mistake: \"Quiero la ver\"; say \"Quiero verla\". Tip: never put the pronoun between the two verbs. Examples: \"Quiero verla y voy a llamarte.\", \"Estoy leyéndola ahora.\", \"Mis padres quieren verme en Navidad.\""
+ },
+ "prepositional-pronouns": {
+  "t": "Pronouns after prepositions: mí, ti, conmigo",
+  "x": "After most prepositions Spanish uses the subject pronouns, except \"yo\" and \"tú\", which become \"mí\" and \"ti\". Formula: \"para mí, para ti, para él, para ella, para usted, para nosotros, para ellos\". With \"con\", the special forms are \"conmigo\" and \"contigo\". Common mistake: \"Este regalo es para tú\"; say \"Este regalo es para ti\". Tip: \"mí\" has an accent to tell it apart from \"mi\" ('my'), while \"ti\" never has one. Examples: \"Este regalo es para ti.\", \"¿Vienes conmigo?\", \"Ese carro es para mí, no para ti.\""
+ },
+ "personal-a": {
+  "t": "Personal a before people",
+  "x": "Put \"a\" before a direct object that is a specific person or a pet. It has no English translation; it only marks the person as the object. Do not use it before things. Formula: verb + \"a\" + person, as in \"Veo a mi tío\", but verb + thing, as in \"Veo la casa\". Common mistake: \"Conozco tu hermano\"; say \"Conozco a tu hermano\". Tip: if the object answers 'who?', add \"a\"; if it answers 'what?', do not. Remember \"a\" + \"el\" becomes \"al\": \"Visito al doctor\". Examples: \"Conozco a tu hermano, pero no conozco su casa.\", \"Busco a mi perro por todas partes.\""
+ },
+ "saber-conocer": {
+  "t": "Saber vs conocer: two ways to know",
+  "x": "Both verbs mean 'to know', but they work differently. Use \"saber\" for facts, information and learned skills (with an infinitive it means 'know how to'). Use \"conocer\" for being familiar with people, places and things. Formula: \"saber\": \"sé, sabes, sabe\"; \"conocer\": \"conozco, conoces, conoce\", plus \"a\" before a person. Common mistake: \"Sé a tu hermano\"; say \"Conozco a tu hermano\". Tip: if you could meet or visit it, use \"conocer\"; if you can learn or explain it, use \"saber\". Examples: \"Sé cocinar, pero no conozco este restaurante.\", \"Mi abuela sabe tejer.\""
+ },
+ "ser-estar-contrast": {
+  "t": "Ser vs estar with adjectives",
+  "x": "Both verbs mean 'to be'. Use \"ser\" for what someone or something is like: lasting traits, identity and character. Use \"estar\" for how it is now: a state, a condition or a result. Formula: \"ser\" + adjective for traits (\"es alta\"); \"estar\" + adjective for conditions (\"está enfermo\"). Common mistake: \"Mi hermano es enfermo\"; say \"Mi hermano está enfermo\". Tip: ask 'could this change today?'; if yes, use \"estar\". Some change meaning: \"es aburrido\" is 'boring', \"está aburrido\" is 'bored'. Examples: \"La sopa es buena, pero hoy está fría.\", \"Mi casa es grande.\""
+ },
+ "tener-que-hay-que": {
+  "t": "Tener que vs hay que: obligation and necessity",
+  "x": "Use \"tener que\" plus an infinitive for a personal obligation: the subject matters and \"tener\" changes with it. Use \"hay que\" plus an infinitive for a general necessity that applies to everyone; \"hay\" never changes. Formula: \"tengo\", \"tienes\", \"tiene\", \"tenemos\", \"tienen\" + \"que\" + infinitive; \"hay que\" + infinitive. Common mistake: \"Yo hay que estudiar\"; say \"Tengo que estudiar\". Tip: \"hay que\" means 'one must' and has no person. Examples: \"Tengo que ir al dentista.\", \"Hay que llegar temprano.\", \"Ustedes tienen que traer sus documentos.\""
+ },
+ "poder-querer-infinitive": {
+  "t": "Poder and querer + infinitive",
+  "x": "Use \"poder\" ('can') and \"querer\" ('want') followed directly by an infinitive, with no preposition, to ask, offer and say what you want. Both change the stem in the present, except for \"nosotros\": o to ue in \"poder\", e to ie in \"querer\". Formula: \"puedo\", \"puedes\", \"puede\", \"podemos\", \"pueden\" + infinitive; \"quiero\", \"quieres\", \"quiere\", \"queremos\", \"quieren\" + infinitive. Common mistake: \"Quiero a comer\"; say \"Quiero comer\". Tip: conjugate only the first verb. Examples: \"¿Puedes ayudarme?\", \"Quiero aprender más.\", \"Ellos no pueden venir.\""
+ },
+ "acabar-de": {
+  "t": "Acabar de + infinitive: something just happened",
+  "x": "Use \"acabar de\" plus an infinitive to say that something happened a moment ago. Only \"acabar\" changes, in the present tense; the second verb stays an infinitive. Formula: \"acabo\", \"acabas\", \"acaba\", \"acabamos\", \"acaban\" + \"de\" + infinitive. Common mistake: \"Acabé de llegar\" to mean 'I have just arrived'; say \"Acabo de llegar\". Tip: English says 'just' plus a past form, but Spanish uses the present of \"acabar\". Examples: \"Acabo de llegar a casa.\", \"Mis padres acaban de salir.\", \"Ella acaba de comprar una bicicleta.\""
+ },
+ "por-para-basics": {
+  "t": "Por and para: first uses",
+  "x": "Use \"para\" for a purpose, a goal, a recipient or a deadline. Use \"por\" for movement through a place and for a reason, such as when you thank someone. Formula: \"para\" + infinitive, noun or date; \"por\" + place or reason. Common mistake: \"Gracias para tu ayuda\"; say \"Gracias por tu ayuda\". Tip: \"para\" points forward to a goal, like 'in order to'; \"por\" looks at the path you pass through or the cause behind something. Examples: \"Estudio para ser médico.\", \"Camino por el parque.\", \"Necesito el informe para el viernes.\""
+ },
+ "comparatives-regular": {
+  "t": "Comparing with más / menos ... que",
+  "x": "To compare two different things, use \"más\" ('more') or \"menos\" ('less') before an adjective, then \"que\" for 'than'. The adjective agrees with the first noun. Formula: A + \"ser\" + \"más\" or \"menos\" + adjective + \"que\" + B. Common mistake: \"Mi casa es más grande de la tuya\"; say \"Mi casa es más grande que la tuya\". Tip: English '-er' endings and 'more' are both \"más\"; it works with nouns too, as in \"más verduras que\". Examples: \"Mi hermano es más alto que yo.\", \"Una bicicleta es menos rápida que un tren.\", \"Ella come más verduras que su hermano.\""
+ },
+ "superlatives": {
+  "t": "Superlatives: el más, el mejor",
+  "x": "To say something is the most or the least, use the article plus \"más\" or \"menos\" plus an adjective, and \"de\" for the group. The irregular \"mejor\" ('best') and \"peor\" ('worst') already mean 'most', so they take no \"más\". Formula: \"el\", \"la\", \"los\" or \"las\" + noun + \"más\" or \"menos\" + adjective + \"de\" + group; \"el mejor\", \"la peor\". Common mistake: \"el más mejor\"; say \"el mejor\". Tip: 'in the city' is \"de la ciudad\", not \"en\". Examples: \"Es el mejor restaurante de la ciudad.\", \"Este es el edificio más alto de la ciudad.\", \"Julia es la persona más simpática de mi familia.\""
+ },
+ "tan-como": {
+  "t": "Tan / tanto ... como: equal comparisons",
+  "x": "To say two things are equal, use \"tan\" plus an adjective or adverb plus \"como\". With nouns, use \"tanto\" plus a noun plus \"como\", and make \"tanto\" agree with the noun. Formula: \"tan\" + adjective + \"como\"; \"tanto\", \"tanta\", \"tantos\" or \"tantas\" + noun + \"como\". Common mistake: \"Mi casa es tan grande que la tuya\"; say \"Mi casa es tan grande como la tuya\". Tip: \"tan\" never changes, but \"tanto\" matches the noun. Examples: \"Mi casa es tan grande como la tuya.\", \"Tengo tantos amigos como tú.\", \"Ella no es tan rápida como su hermano.\""
+ },
+ "adverbs-mente": {
+  "t": "Adverbs ending in -mente",
+  "x": "Many adverbs of manner come from adjectives and answer the question 'how?'. Add \"-mente\" to the feminine singular form of the adjective. If the adjective has a written accent, the adverb keeps it, and adjectives ending in -e or a consonant do not change. Formula: \"lenta\" becomes \"lentamente\"; \"fácil\" becomes \"fácilmente\". Common mistake: \"lentomente\"; say \"lentamente\". Tip: \"-mente\" works like English '-ly'; attach it to the feminine form. Examples: \"Mi abuelo camina lentamente.\", \"Ella habla claramente.\", \"Resolvió el problema fácilmente.\""
+ },
+ "frequency-adverbs": {
+  "t": "Frequency adverbs: siempre, a veces, nunca",
+  "x": "Frequency adverbs say how often you do something: \"siempre\" ('always'), \"casi siempre\" ('almost always'), \"a veces\" ('sometimes'), \"casi nunca\" ('hardly ever') and \"nunca\" ('never'). They usually go before the verb. Formula: adverb + verb; \"no\" + verb + \"nunca\". Common mistake: \"Yo no nunca como carne\"; say \"Nunca como carne\". Tip: Spanish accepts double negatives: if \"nunca\" comes after the verb, put \"no\" before the verb; if \"nunca\" comes first, do not add \"no\". Examples: \"Siempre desayuno temprano.\", \"A veces voy al cine.\", \"Nunca tomo café por la noche.\""
+ },
+ "ya-todavia": {
+  "t": "Ya and todavía: already, still, not yet",
+  "x": "Use \"ya\" for 'already' when something has happened, and in questions for 'yet'. Use \"todavía\" for 'still', or with \"no\" for 'not yet'. Both usually go before the verb. Formula: \"ya\" + verb; \"todavía\" + verb; \"todavía no\" + verb. Common mistake: \"Ya no he cenado\" to mean 'I haven't had dinner yet'; say \"Todavía no he cenado\". Tip: \"ya no\" means 'no longer', which is a different idea, so keep \"todavía no\" for 'not yet'. Examples: \"Ya terminé.\", \"Todavía no he cenado.\", \"¿Ya terminaste la tarea?\""
+ },
+ "numbers-100-plus": {
+  "t": "Numbers above 100: hundreds and thousands",
+  "x": "Hundreds agree in gender with the noun they count: \"doscientos pesos\", \"doscientas casas\". Use \"cien\" for exactly 100 and before \"mil\" or \"millones\"; use \"ciento\" before tens and units. \"Mil\" ('thousand') never changes. Irregular hundreds are \"quinientos\", \"setecientos\" and \"novecientos\". Formula: \"ciento\" + number; \"mil\" + hundreds + tens. Common mistake: \"cien veinte\"; say \"ciento veinte\". Tip: \"cien\" never goes before tens or units: \"ciento uno\". Examples: \"Cuesta mil doscientos pesos.\", \"Hay setecientas sillas.\", \"Mi ciudad tiene ciento veinte mil habitantes.\""
+ },
+ "ordinal-numbers": {
+  "t": "Ordinal numbers: primero to décimo",
+  "x": "Ordinals give a position: floors, dates and turns. They agree with the noun in gender and number, as in \"primero\" and \"primera\". \"Primero\" and \"tercero\" lose the final -o before a masculine singular noun. Formula: \"primero\", \"segundo\", \"tercero\", \"cuarto\", \"quinto\", \"sexto\", \"séptimo\", \"octavo\", \"noveno\", \"décimo\". Common mistake: \"el tercero piso\"; say \"el tercer piso\". Tip: after tenth, speakers usually use ordinary numbers, as in \"el piso doce\". Examples: \"Vivo en el tercer piso.\", \"Es la primera vez que viajo a Chile.\", \"Febrero es el segundo mes del año.\""
+ },
+ "place-prepositions": {
+  "t": "Prepositions of place",
+  "x": "Phrases such as \"al lado de\", \"enfrente de\", \"cerca de\", \"lejos de\" and \"debajo de\", plus the word \"entre\", say where something is, usually with \"estar\". Most of them end in \"de\", and \"de\" before \"el\" contracts to \"del\". Formula: \"estar\" + place phrase such as \"cerca de\" + noun; \"de\" + \"el\" becomes \"del\". Common mistake: \"enfrente de el banco\"; say \"enfrente del banco\". Tip: \"entre\" never takes \"de\"; it links the two things directly. Examples: \"El banco está al lado del parque.\", \"La farmacia está enfrente del banco.\", \"Mi casa está cerca de la escuela.\""
+ },
+ "time-hace": {
+  "t": "Hace + time: how long ago",
+  "x": "Use \"hace\" plus a time period with a past verb to say how long ago something happened. Use \"desde hace\" plus a time period with a present verb for something that began in the past and continues now. Formula: past verb + \"hace\" + time; present verb + \"desde hace\" + time. Common mistake: \"Llegué desde hace tres días\"; say \"Llegué hace tres días\". Tip: English puts 'ago' at the end, but Spanish puts \"hace\" first, and it never changes: \"hace un año\", \"hace tres años\". Examples: \"Llegué hace tres días.\", \"Mi tía se mudó hace cinco meses.\", \"Vivo aquí desde hace dos años.\""
+ },
+ "question-por-que": {
+  "t": "Por qué vs porque: asking and answering",
+  "x": "Write \"por qué\" as two words with an accent to ask 'why', in direct and indirect questions. Write \"porque\" as one word without an accent to give the reason, meaning 'because'. Formula: \"por qué\" for questions; \"porque\" for answers. Common mistake: \"¿Porque estás triste?\"; say \"¿Por qué estás triste?\". Tip: question words carry an accent, and the answer word does not, so 'why' is two words and 'because' is one. Examples: \"¿Por qué estudias español?\", \"Porque me encanta.\", \"Dime por qué llegaste tarde.\""
+ },
+ "cause-consequence-simple": {
+  "t": "Porque, por eso, así que: reason and result",
+  "x": "To link a reason and a result, use \"porque\" for the reason and \"por eso\" or \"así que\" for the result. \"Porque\" introduces the cause; \"por eso\" and \"así que\" introduce the consequence, so the cause comes first with them. Formula: result + \"porque\" + reason; reason + \"así que\" or \"por eso\" + result. Common mistake: \"Llovía, porque me quedé en casa\"; say \"Llovía, así que me quedé en casa\". Tip: \"así que\" means 'so', and \"por eso\" means 'that's why'. Examples: \"No salí porque llovía.\", \"Llovía, así que me quedé en casa.\", \"Tengo hambre; por eso voy a comer algo.\""
+ },
+ "relative-que-simple": {
+  "t": "Relative clauses with que",
+  "x": "Use \"que\" to join a noun with more information about it. It works for people and things, and the new clause comes right after the noun. Formula: noun + \"que\" + verb, or noun + \"que\" + subject + verb. Common mistake: \"El libro que lo compré es bueno\"; say \"El libro que compré es bueno\". Tip: English often drops 'that', as in 'the book I bought', but Spanish never drops \"que\", and it does not repeat the noun with \"lo\" or \"la\". Examples: \"La casa que vendieron es muy grande.\", \"Tengo un amigo que vive en Canadá.\", \"El libro que me prestaste es muy interesante.\""
+ },
+ "future-simple-regular": {
+  "t": "Simple future: regular verbs",
+  "x": "The simple future talks about plans, predictions and promises. Add the endings to the whole infinitive, with no stem change, for -ar, -er and -ir verbs alike. Formula: infinitive + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\". Common mistake: \"Ustedes comerás\"; say \"Ustedes comerán\". Tip: the endings are the same for all three verb types, and all except \"-emos\" have a written accent. Examples: \"Mañana llamaré a mi tía.\", \"Te escribiré pronto.\", \"Ustedes estarán muy contentos con el resultado.\""
+ },
+ "future-irregular": {
+  "t": "Irregular future stems",
+  "x": "A few common verbs change their stem in the future but take the same endings as regular verbs, so the whole infinitive is not used. Formula: stem + \"-é\", \"-ás\", \"-á\", \"-emos\", \"-án\". Stems: \"tendr-\", \"har-\", \"podr-\", \"dir-\", \"saldr-\", \"vendr-\", \"sabr-\", \"querr-\", \"pondr-\". Common mistake: \"tenerá\"; say \"tendrá\". Tip: most drop the vowel of the ending, as in \"podr-\", and some add d in its place, as in \"salir\" becoming \"saldr-\"; \"har-\" and \"dir-\" lose a syllable. Examples: \"Tendré tiempo el sábado.\", \"Haré las compras mañana.\", \"Ellos me dirán la verdad.\""
+ },
+ "future-probability": {
+  "t": "Future for probability: guessing about now",
+  "x": "Spanish uses the future tense to guess about the present, like English 'must be' or 'probably'. The action is happening now, not later, and context shows it is a guess. Formula: future form = 'probably' + present meaning. Common mistake: \"Pedro estaré en la oficina\"; say \"Pedro estará en la oficina\". Tip: use this for guesses and for approximate times or prices; for facts you know, use the present. Examples: \"Ya serán las diez.\", \"Estará en casa.\", \"Ese abrigo será muy caro porque es de cuero.\""
+ },
+ "conditional-polite": {
+  "t": "Conditional for polite requests",
+  "x": "The conditional makes requests, offers and wishes sound softer and more polite than the present. It is formed with the infinitive, or a stem like \"podr-\" or \"querr-\", plus \"-ía\", \"-ías\", \"-ía\", \"-íamos\", \"-ían\". The most useful forms are \"podría\" ('could'), \"querría\" ('I would like') and \"me gustaría\" ('I would like'). Common mistake: \"Me gustarías un té\"; say \"Me gustaría un té\". Tip: with \"usted\", the conditional sounds polite in shops, hotels and offices. Examples: \"¿Podría abrir la ventana?\", \"Me gustaría un té.\", \"Buenas tardes, querría una habitación doble.\""
+ },
+ "conditional-advice": {
+  "t": "Conditional for advice",
+  "x": "To give advice, use the conditional of \"deber\", or \"yo que tú\" plus the conditional, meaning 'if I were you'. Both sound softer than a command. Formula: \"debería\", \"deberías\", \"deberían\"; \"yo que tú\" + conditional. Common mistake: \"Yo que tú, hablaré con ella\"; say \"Yo que tú, hablaría con ella\". Tip: \"debes\" sounds like an order, while \"deberías\" sounds like the English 'should'. Examples: \"Deberías descansar.\", \"Yo que tú, hablaría con ella.\", \"Ustedes deberían comer menos azúcar.\""
+ },
+ "past-perfect": {
+  "t": "Past perfect: pluscuamperfecto",
+  "x": "The past perfect says that one past action happened before another past action or moment. Formula: \"había\", \"habías\", \"había\", \"habíamos\", \"habían\" + past participle (\"-ado\" or \"-ido\"). Common mistake: \"La película ya ha empezado cuando llegamos\"; say \"La película ya había empezado cuando llegamos\". Tip: \"había\" matches English 'had', and the participle never changes; irregular ones include \"visto\", \"hecho\" and \"dicho\". Examples: \"Cuando llegamos, la película ya había empezado.\", \"Nunca había visto el mar.\", \"Ellos ya habían salido.\""
+ },
+ "pret-vs-imperfect-narrative": {
+  "t": "Preterite vs imperfect in stories",
+  "x": "In a story, the imperfect sets the scene: background, weather, feelings and repeated actions. The preterite moves the plot with events that start, happen or finish. A preterite event often interrupts an imperfect action. Formula: imperfect (\"-aba\", \"-ía\") for scene + preterite (\"-é\", \"-ó\", \"-ió\") for events. Common mistake: \"Dormí cuando sonó el teléfono\"; say \"Dormía cuando sonó el teléfono\". Tip: the imperfect is the stage, the preterite is the action. Examples: \"Era de noche y llovía cuando sonó el teléfono.\", \"Cuando era niña, jugaba con mis primos.\""
+ },
+ "pret-meaning-change": {
+  "t": "Verbs that change meaning in the preterite",
+  "x": "Some verbs have one meaning in the imperfect and a different, event-like meaning in the preterite. With \"saber\", \"sabía\" is 'I knew' and \"supe\" is 'I found out'. With \"conocer\", \"conocí\" is 'I met'. With \"poder\", \"pude\" is 'I managed to' and \"no pude\" is 'I failed'. With \"querer\", \"quise\" is 'I tried'. Common mistake: \"Ayer sabía la verdad\" for 'I found out'; say \"Ayer supe la verdad\". Tip: the preterite marks a single moment. Examples: \"Ayer supe la verdad.\", \"Conocí a su hermano en la fiesta.\", \"Por fin pude abrir la puerta.\""
+ },
+ "perfect-vs-preterite": {
+  "t": "Present perfect vs preterite",
+  "x": "Use the present perfect for experiences up to now or for a period that is not finished, like 'this year' or 'this week'. Use the preterite for an action in a finished time, like 'yesterday' or 'last year'. Formula: \"he\", \"has\", \"ha\", \"hemos\", \"han\" + participle; preterite for a closed time. Common mistake: \"Ayer he ido al mercado\"; say \"Ayer fui al mercado\". Tip: time words guide you, though many Latin American speakers use the preterite more. Examples: \"Este año he viajado mucho.\", \"El año pasado viajé poco.\", \"Hasta ahora nunca he probado sushi.\""
+ },
+ "past-progressive": {
+  "t": "Estar in the imperfect + gerund",
+  "x": "Use \"estaba\" plus a gerund to describe an action in progress at a moment in the past, often interrupted by another event. Formula: \"estaba\", \"estabas\", \"estaba\", \"estábamos\", \"estaban\" + gerund (\"-ando\" or \"-iendo\"). Common mistake: \"Estaba cocinado cuando llegaste\"; say \"Estaba cocinando cuando llegaste\". Tip: only \"estar\" changes; the gerund never changes, just like English '-ing'. Examples: \"Estaba cocinando cuando llegaste.\", \"Mis hijos estaban jugando en el parque.\", \"Nosotros estábamos viendo una película.\""
+ },
+ "subj-present-forms": {
+  "t": "Present subjunctive forms",
+  "x": "The present subjunctive is used after certain expressions, such as wishes and hopes. To form it, take the \"yo\" form of the present, drop the \"-o\", and add the opposite vowel: \"-e\" endings for -ar verbs, \"-a\" endings for -er and -ir verbs. Formula: \"hablo\" becomes \"hable\"; \"tengo\" becomes \"tenga\"; \"cierro\" becomes \"cierre\". Common mistake: \"Espero que tienes un buen viaje\"; say \"Espero que tengas un buen viaje\". Tip: -ar verbs switch to e, and -er and -ir verbs switch to a. Examples: \"Espero que tengas un buen viaje.\", \"Ojalá que Marta vuelva pronto.\""
+ },
+ "subj-wishes": {
+  "t": "Subjunctive after wishes and requests",
+  "x": "After verbs of wanting, asking and preferring, use \"que\" plus the subjunctive when the subject changes: I want, you do. If the subject stays the same, use an infinitive instead. Formula: \"querer\", \"pedir\" or \"preferir\" + \"que\" + subjunctive. Common mistake: \"Quiero que vienes a mi fiesta\"; say \"Quiero que vengas a mi fiesta\". Tip: one subject takes an infinitive: \"Quiero comer\"; two subjects take the subjunctive: \"Quiero que comas\". Examples: \"Quiero que vengas a mi fiesta.\", \"Te pido que me ayudes con la tarea.\", \"El profesor prefiere que trabajemos en silencio.\""
+ },
+ "subj-emotion": {
+  "t": "Subjunctive after emotions",
+  "x": "After expressions of feeling, such as \"me alegra que\", \"lamento que\", \"siento que\" and \"me molesta que\", use the subjunctive when the subject changes. The feeling is in the main clause, and the subjunctive verb names the cause. Formula: feeling expression + \"que\" + subjunctive. Common mistake: \"Me alegra que estás aquí\"; say \"Me alegra que estés aquí\". Tip: with the same subject, use an infinitive: \"Me alegra estar aquí\". Examples: \"Me alegra que estés aquí.\", \"Lamento que ustedes no puedan venir a la boda.\", \"Nos molesta que los vecinos pongan música tan tarde.\""
+ },
+ "subj-doubt": {
+  "t": "Subjunctive after doubt and denial",
+  "x": "Use the subjunctive after expressions of doubt or denial, because you present the idea as uncertain, not as a fact. Formula: \"dudo que\" / \"no creo que\" / \"no estoy seguro de que\" + present subjunctive (-ar verbs take -e endings, -er and -ir verbs take -a endings). Common mistake: \"Dudo que viene\"; say \"Dudo que venga\". Tip: \"creo que\" is certain and takes the indicative; adding \"no\" brings doubt, so the subjunctive appears. Examples: \"Dudo que llegue a tiempo.\", \"No creo que ellos vengan hoy.\""
+ },
+ "subj-impersonal": {
+  "t": "Subjunctive after impersonal expressions",
+  "x": "Use the subjunctive after impersonal expressions of opinion, need or possibility when a new subject follows \"que\". Formula: \"es importante / es mejor / es posible / es necesario\" + \"que\" + present subjunctive. Common mistake: \"Es mejor que vas\"; say \"Es mejor que vayas\". Tip: with no new subject, use an infinitive for a general idea (\"Es importante estudiar\"), but \"que\" + subjunctive for a specific person. Examples: \"Es importante que estudies todos los días.\", \"Es posible que mañana haga más frío.\""
+ },
+ "subj-recommend": {
+  "t": "Subjunctive after recommend, ask, suggest",
+  "x": "Verbs of influence (recommending, asking, suggesting) are followed by \"que\" and the present subjunctive, because you want someone else to do something. Formula: subject 1 + \"recomiendo / pido / sugiero\" + (pronoun) + \"que\" + subject 2 in the subjunctive. Common mistake: \"Te recomiendo que lees este libro\"; say \"Te recomiendo que leas este libro\". Tip: two subjects need \"que\" + subjunctive; one subject needs only an infinitive: \"Recomiendo leer este libro\". Examples: \"Te recomiendo que leas este libro.\", \"Les pedimos que apaguen sus teléfonos.\""
+ },
+ "subj-irregular-forms": {
+  "t": "Irregular present subjunctive: sea, esté, vaya...",
+  "x": "Six common verbs do not follow the regular pattern in the present subjunctive. Formula: \"ser\" gives \"sea\", \"estar\" gives \"esté\", \"ir\" gives \"vaya\", \"saber\" gives \"sepa\", \"haber\" gives \"haya\" and \"dar\" gives \"dé\"; the other persons keep the same stem: \"seas\", \"estés\", \"vayas\", \"sepas\", \"den\". Common mistake: \"Espero que tú sabes la dirección\"; say \"Espero que tú sepas la dirección\". Tip: \"dé\" keeps its accent to differ from \"de\" ('of'). Examples: \"Quiero que ustedes vayan a mi casa.\", \"Ojalá que seas feliz.\""
+ },
+ "subj-cuando-future": {
+  "t": "Cuando + subjunctive for future events",
+  "x": "Use \"cuando\" with the present subjunctive when it points to a future event that has not happened yet. The main clause is usually in the future or a command. Formula: \"cuando\" + present subjunctive, + future / \"ir a\" / command. Common mistake: \"Cuando llego a casa, te llamaré\"; say \"Cuando llegue a casa, te llamaré\". Tip: English uses the present ('when I get home'); Spanish needs the subjunctive. For habits, use the indicative: \"Cuando llego, siempre cocino\". Examples: \"Cuando llegue a casa, te llamaré.\", \"Te avisaremos cuando lleguen los resultados.\""
+ },
+ "subj-para-que": {
+  "t": "Para que + subjunctive: purpose",
+  "x": "Use \"para que\" + subjunctive to say the purpose of an action when the second clause has a different subject from the first. Formula: subject 1 + verb + \"para que\" + subject 2 + present subjunctive. Common mistake: \"Te doy mi número para que me llamas\"; say \"Te doy mi número para que me llames\". Tip: with the same subject there is no \"que\": \"Estudio para aprobar\" ('I study to pass'), but \"Estudio para que mi madre esté feliz\". Examples: \"Te explico esto para que lo entiendas.\", \"Abro la ventana para que entre aire fresco.\""
+ },
+ "indicative-vs-subjunctive": {
+  "t": "Creer que (indicative) vs no creer que",
+  "x": "After affirmative verbs of opinion such as \"creer que\" and \"pensar que\", Spanish uses the indicative, because you state what you think is true. After a negative such as \"no creo que\", doubt appears and the subjunctive is needed. Formula: \"creo que\" + indicative; \"no creo que\" + subjunctive. Common mistake: \"No creo que viene\"; say \"No creo que venga\". Tip: the word \"no\" is the switch: indicative without it, subjunctive with it. Examples: \"Creo que viene, pero no creo que venga solo.\", \"Pienso que ellos tienen razón.\""
+ },
+ "imperative-clitics-affirmative": {
+  "t": "Affirmative commands with attached pronouns",
+  "x": "In affirmative commands, object and reflexive pronouns attach to the end of the verb and are written as one word. The stress stays on the same syllable, so a written accent is often needed. Formula: command + \"me / te / se / nos\" + \"lo / la\" (indirect pronoun first, then direct). Common mistake: \"Dime lo ahora\"; say \"Dímelo ahora\". Tip: the stress does not move, so longer words get an accent: \"dime\", but \"dímelo\". Examples: \"Dímelo ahora y siéntate aquí.\", \"Tengo una duda. Explícamela, por favor.\""
+ },
+ "imperative-clitics-negative": {
+  "t": "Negative commands with pronouns",
+  "x": "In negative commands, the pronouns go before the verb as separate words, and the verb uses the present subjunctive form, not the affirmative command. Formula: \"no\" + pronouns (indirect, then direct) + subjunctive. With tú: \"no me lo digas\"; with ustedes: \"no me lo digan\". Common mistake: \"No dímelo\"; say \"No me lo digas\". Tip: compare the pair: \"Dímelo\" (attached, with an accent) and \"No me lo digas\" (separate, no accent). Examples: \"No me lo digas ni te lo lleves.\", \"Raúl, no se lo digas a nadie.\""
+ },
+ "imperative-ustedes": {
+  "t": "Commands for ustedes",
+  "x": "To give a command to a group of people, use the \"ustedes\" form of the present subjunctive (one person addressed as \"usted\" takes the singular \"usted\" form). Formula: -ar verbs end in \"-en\", while -er and -ir verbs end in \"-an\"; in affirmative commands, attach the pronoun to the end. Common mistake: \"Chicos, lávate las manos\"; say \"Chicos, lávense las manos\". Tip: for negative commands, the same form stays and the pronoun moves in front: \"no se sienten\". Examples: \"Pasen y siéntense, por favor.\", \"Niños, lávense las manos antes de comer.\""
+ },
+ "double-object-pronouns": {
+  "t": "Double object pronouns: me lo, te la",
+  "x": "When a sentence has two object pronouns, the indirect one (to whom) goes first and the direct one (what) second, both before the conjugated verb. Formula: \"me / te / nos\" + \"lo / la / los / las\" + verb. The direct pronoun agrees with the thing, not with the person. Common mistake: \"Lo me dio\"; say \"Me lo dio\". Tip: remember 'I before D': indirect before direct. Examples: \"Mi mamá me lo dio ayer.\", \"El pastel es para ti. Mañana te lo traigo.\""
+ },
+ "se-lo-rule": {
+  "t": "Le/les becomes se before lo, la, los, las",
+  "x": "When \"le\" or \"les\" would come right before \"lo\", \"la\", \"los\" or \"las\", it changes to \"se\", which avoids two similar sounds. This \"se\" does not show number or gender; \"lo / la / los / las\" match the thing, not the person. Formula: \"se\" + \"lo / la / los / las\" + verb. Common mistake: \"Le lo expliqué a mi jefe\"; say \"Se lo expliqué a mi jefe\". Tip: add \"a ellos\" or \"a mi jefe\" when you need to clarify who receives it. Examples: \"Se lo expliqué a mi jefe.\", \"Las llaves son de los vecinos y se las devolví.\""
+ },
+ "se-accidental": {
+  "t": "Se me + unplanned events",
+  "x": "Use \"se\" plus \"me / te / le / nos / les\" and a third-person verb for accidents or things that just happened, as if it was not your fault. The thing is the subject, so the verb agrees with it; the person appears only in the pronoun. Formula: \"se\" + indirect pronoun + verb + thing. Common mistake: \"Se me olvidé el paraguas\"; say \"Se me olvidó el paraguas\". Tip: a plural thing means a plural verb: \"Se me cayeron las llaves\". Examples: \"Se me cayó el vaso y se me olvidó el paraguas.\", \"Se nos acabó la leche.\""
+ },
+ "passive-se": {
+  "t": "Passive se: what is done, not who does it",
+  "x": "Use \"se\" plus a third-person verb to say what is done or sold without saying who does it, as on signs and in general facts. The verb agrees with the thing, so it is singular or plural. Formula: \"se\" + verb (third person, singular or plural) + thing. Common mistake: \"Se vende casas\"; say \"Se venden casas\". Tip: look at the noun: one thing means \"se vende una casa\", many things mean \"se venden casas\". Examples: \"Aquí se habla español y se venden frutas.\", \"Las entradas se compran en la taquilla.\""
+ },
+ "impersonal-se": {
+  "t": "Impersonal se: people in general",
+  "x": "Use \"se\" with a singular verb to talk about people in general ('one', 'people', 'you') with no specific subject. Formula: \"se\" + third-person singular verb + adverb, infinitive or \"a\" + person. Common mistake: \"En esta oficina se trabajan mucho\"; say \"En esta oficina se trabaja mucho\". Tip: there is no noun to agree with, so the verb stays singular: \"se puede entrar\", \"se vive bien\". Examples: \"En México se come muy bien.\", \"Se vive bien aquí.\""
+ },
+ "passive-ser-intro": {
+  "t": "Passive with ser + participle",
+  "x": "The passive with \"ser\" says what happened to something and puts the action first, without focusing on who did it. It is more common in writing and news. Formula: \"ser\" (any tense) + participle + optional \"por\" + agent. The participle agrees in gender and number with the subject. Common mistake: \"Las fotos fueron tomado\"; say \"Las fotos fueron tomadas\". Tip: the participle works like an adjective, so match it. Examples: \"La casa fue construida en 1990.\", \"La novela fue escrita por una autora famosa.\""
+ },
+ "llevar-gerund": {
+  "t": "Llevar + time + gerund: how long",
+  "x": "Use \"llevar\" plus a time expression and a gerund (the form ending in -ando or -iendo) to say how long something has been going on up to now. Spanish uses the present, where English says 'have been -ing'. Formula: \"llevar\" (present) + time + gerund. Common mistake: \"Estoy estudiando español por tres años\"; say \"Llevo tres años estudiando español\". Tip: only \"llevar\" is conjugated; the gerund never changes. Examples: \"Llevo tres años estudiando español.\", \"Mi hermana lleva dos horas esperando el autobús.\""
+ },
+ "seguir-gerund": {
+  "t": "Seguir + gerund: still doing",
+  "x": "Use \"seguir\" plus a gerund (the form ending in -ando or -iendo) to say that an action continues and has not stopped. Formula: \"seguir\" conjugated + gerund. In the present, \"seguir\" changes e to i, except for nosotros: \"sigo, sigues, sigue, seguimos, siguen\". Common mistake: \"Sigo trabajar\"; say \"Sigo trabajando\". Tip: think of English 'still' or 'keep on'; \"todavía\" can add emphasis. Examples: \"Sigo trabajando en el mismo lugar.\", \"Aunque es tarde, los niños siguen jugando.\""
+ },
+ "soler-volver-a": {
+  "t": "Soler and volver a + infinitive",
+  "x": "Use \"soler\" plus an infinitive for what you usually do, and \"volver a\" plus an infinitive for doing something again. \"Soler\" changes o to ue, except for nosotros: \"solemos\". Formula: \"soler\" + infinitive; \"volver\" + \"a\" + infinitive. Common mistake: \"Vuelvo llamar\"; say \"Vuelvo a llamar\". Tip: \"volver a\" already means 'again', so you do not need to add \"otra vez\" or \"de nuevo\". Examples: \"Suelo caminar al trabajo.\", \"Ayer volví a llamar a mi amiga.\""
+ },
+ "deber-deber-de": {
+  "t": "Deber vs deber de: obligation or guess",
+  "x": "\"Deber\" plus an infinitive expresses obligation or advice, while \"deber de\" plus an infinitive expresses a guess or probability. Formula: \"deber\" + infinitive = 'should / must'; \"deber de\" + infinitive = 'must (probably)'. Common mistake: \"Debes de dormir más\" when giving advice; say \"Debes dormir más\". Tip: the extra \"de\" adds the idea of 'probably'. In everyday speech many speakers use \"deber\" for both, but keeping them apart is clearest. Examples: \"Debes dormir más.\", \"Debe de estar cansado.\""
+ },
+ "comparatives-irregular": {
+  "t": "Irregular comparatives: mejor, peor, mayor, menor",
+  "x": "Four adjectives have their own comparative forms, so you never use \"más\" with them: \"mejor\" ('better'), \"peor\" ('worse'), \"mayor\" ('older') and \"menor\" ('younger'). Formula: \"mejor / peor / mayor / menor\" + \"que\" + comparison; the plural adds -es: \"mejores amigos\". Common mistake: \"más mejor\"; say \"mejor\". Tip: \"mayor\" and \"menor\" mostly describe age; for size use \"más grande\" and \"más pequeño\". Examples: \"Mi hermano es mayor que yo, pero mi hermana es menor.\", \"Esta pizza es mejor que la de ayer.\""
+ },
+ "adjective-position": {
+  "t": "Adjective position: buen, mal, gran",
+  "x": "Before a masculine singular noun, \"bueno\" and \"malo\" lose their final -o and become \"buen\" and \"mal\". Before any singular noun, \"grande\" becomes \"gran\" and means 'great' or 'impressive', not 'big'. Formula: \"buen / mal\" + masculine noun; \"gran\" + singular noun. Common mistake: \"un bueno amigo\"; say \"un buen amigo\". Tip: after the noun the long form returns and \"grande\" means size: \"una ciudad grande\" is a big city, \"una gran ciudad\" a great one. Examples: \"Es un buen amigo y vive en una gran ciudad.\", \"Fue un mal día.\""
+ },
+ "relative-quien-donde": {
+  "t": "Relatives: quien, donde, lo que",
+  "x": "Relative pronouns join two ideas. Use \"quien\" for a person, often after a preposition, \"donde\" for a place, and \"lo que\" for an idea or a thing in general. Formula: noun + \"con quien / donde\" + clause; \"lo que\" + verb. Common mistake: \"No entiendo que dices\"; say \"No entiendo lo que dices\". Tip: \"lo que\" means 'what' or 'the thing that', and for several people use \"quienes\". Examples: \"La mujer con quien hablé es mi vecina.\", \"Esta es la ciudad donde nací.\""
+ },
+ "lo-neutral": {
+  "t": "Lo + adjective: the ... thing",
+  "x": "\"Lo\" before an adjective turns it into an abstract idea, 'the ... thing' or 'the ... part'. The adjective stays masculine singular. Formula: \"lo\" + masculine singular adjective + \"es\" / \"fue\"; also \"lo\" + adjective + \"que\" for 'how': \"lo difícil que es\", where the adjective agrees: \"lo altas que son\". Common mistake: \"La importante es descansar\"; say \"Lo importante es descansar\". Tip: think 'the ___ thing': \"lo mejor\" is 'the best thing', \"lo malo\" is 'the bad thing'. Examples: \"Lo importante es descansar.\", \"Lo bueno es que nadie salió herido.\""
+ },
+ "si-real-conditions": {
+  "t": "Si + present: real conditions",
+  "x": "For a likely or possible condition, use \"si\" followed by the present indicative. The result goes in the present (habit or general truth), the future, or a command. Formula: \"si\" + present, + present / future / command. Common mistake: \"Si lloverá, nos quedamos en casa\"; say \"Si llueve, nos quedamos en casa\". Tip: never put the future right after \"si\" in this pattern; English does the same, with 'if it rains', not 'if it will rain'. Examples: \"Si llueve, nos quedamos en casa.\", \"Si no estudias, no pasarás el examen.\""
+ },
+ "si-hypothetical": {
+  "t": "Si + imperfect subjunctive: imaginary",
+  "x": "For unlikely or imaginary situations, use \"si\" with the imperfect subjunctive and put the result in the conditional. Formula: \"si\" + imperfect subjunctive (-ra form, such as \"tuviera\" or \"fueras\") + conditional (such as \"viajaría\"). Common mistake: \"Si tendría tiempo, viajaría\"; say \"Si tuviera tiempo, viajaría\". Tip: the conditional never follows \"si\"; it belongs only in the result clause, like English 'if I had..., I would...'. Examples: \"Si tuviera tiempo, viajaría más.\", \"Si tú fueras presidente, ¿qué cambiarías?\""
+ },
+ "por-para-contrast": {
+  "t": "Por vs para: cause, recipient, deadline",
+  "x": "\"Por\" gives a cause or reason, thanks and exchange ('in return for'). \"Para\" gives the recipient of something and a deadline. Formula: \"gracias por\" + reason; \"por\" + cause or price; \"para\" + person; \"para\" + date. Common mistake: \"Necesito el informe por el viernes\"; say \"Necesito el informe para el viernes\". Tip: \"por\" looks back at the reason ('because of'); \"para\" looks forward at the goal ('intended for'). Examples: \"Lo hice por ti, pero es para mi mamá.\", \"Muchas gracias por tu ayuda.\""
+ },
+ "verb-preposition-pairs": {
+  "t": "Verbs with fixed prepositions",
+  "x": "Many Spanish verbs always take a fixed preposition, and it often differs from English. Formula: \"soñar con\", \"pensar en\", \"depender de\", \"casarse con\", \"confiar en\". Common mistake: \"Sueño de viajar\"; say \"Sueño con viajar\". Tip: learn the verb and its preposition as one block: \"pensar en\" is 'to think about' and \"depender de\" is 'to depend on', so do not translate the preposition word by word. Examples: \"Pienso en ti.\", \"Sueño con viajar y dependo de mi familia.\""
+ },
+ "aunque-indicative": {
+  "t": "Aunque + indicative: a real fact",
+  "x": "Use \"aunque\" ('although') with the indicative when you state a fact that you know is true and only add a contrast. Formula: \"aunque\" + indicative (any tense) + main clause. Common mistake: \"Aunque esté cansado, sigo trabajando\" when you know you are tired; say \"Aunque estoy cansado, sigo trabajando\". Tip: known fact means indicative; unknown or hypothetical means subjunctive. Examples: \"Aunque estoy cansado, sigo trabajando.\", \"Aunque el examen fue difícil, todos aprobaron.\""
+ },
+ "reported-simple": {
+  "t": "Reported speech with dijo que",
+  "x": "To report what someone said, use \"dijo que\" followed by a verb that moves back in time. The pronouns and persons change too. Formula: present becomes imperfect (\"estoy\" to \"estaba\"), \"voy a\" becomes \"iba a\", and \"puedo\" becomes \"podía\". Common mistake: \"Ana dijo que estar cansada\"; say \"Ana dijo que estaba cansada\". Tip: Spanish uses no quotation marks here; just \"que\" plus the shifted verb. Examples: \"Ana dijo que estaba cansada.\", \"Pedro me dijo que iba a llamar más tarde.\""
+ },
+ "indirect-questions": {
+  "t": "Indirect questions after no sé, dime",
+  "x": "An indirect question is a question placed inside a statement or request, after verbs such as 'know', 'ask' or 'tell'. The question word keeps its written accent, but there are no question marks. Formula: \"no sé\" / \"me preguntó\" / \"dime\" + question word + verb (+ subject). Common mistake: \"No sé donde vive\"; say \"No sé dónde vive\". Tip: after a past verb, the embedded verb usually goes to the imperfect. Examples: \"Me preguntó dónde vivía.\", \"No sé qué hora es.\", \"Dime a qué hora empieza la clase.\""
+ },
+ "tag-questions": {
+  "t": "Confirmation tags: ¿verdad? and ¿no?",
+  "x": "Add a short tag at the end of a statement when you expect the listener to agree or you want to check something. The statement keeps its normal word order and a comma comes before the tag. Formula: statement + comma + \"¿verdad?\" or \"¿no?\". Use \"¿verdad?\" after any statement and \"¿no?\" mostly after affirmative ones. Common mistake: \"Hace frío, ¿no es?\"; say \"Hace frío, ¿verdad?\". Tip: the tag never changes, unlike English 'isn't it?' or 'don't you?'. Examples: \"Vienes mañana, ¿verdad?\", \"Hace frío, ¿no?\", \"Mañana no hay clase, ¿verdad?\""
+ },
+ "exclamations-que": {
+  "t": "Exclamations with qué and cuánto",
+  "x": "Exclamations show surprise, admiration or annoyance. Use \"qué\" before an adjective, and use \"cuánto\" before a noun, matching its gender and number. Formula: \"¡Qué + adjective!\" or \"¡Cuánto/Cuánta/Cuántos/Cuántas + noun!\". Common mistake: \"¡Cuánto bonito!\"; say \"¡Qué bonito!\". Tip: \"qué\" never changes and covers 'how' with adjectives, while \"cuánto\" means 'so much/so many' and agrees with the noun. Keep the accent on both and the marks at the start and end. Examples: \"¡Qué bonito!\", \"¡Cuánta gente hay aquí!\", \"¡Cuántos libros tienes!\""
+ },
+ "diminutives": {
+  "t": "Diminutives -ito and -ita",
+  "x": "A diminutive makes something small or shows affection, and Spanish speakers use it all the time. Formula: drop the final -o or -a and add -ito or -ita, so \"perro\" becomes \"perrito\" and \"casa\" becomes \"casita\". The ending keeps the gender and number of the noun, and adjectives can take it too. Common mistake: \"una casito\"; say \"una casita\". Tip: the vowel of the diminutive follows the noun, not the speaker or the size. Examples: \"Mi perrito es chiquito y vive en una casita.\", \"¿Me das un poquito de agua, por favor?\""
+ },
+ "years-dates-long": {
+  "t": "Years and full dates",
+  "x": "Say years as one whole number, never in pairs as English does: 1995 is \"mil novecientos noventa y cinco\" and 2024 is \"dos mil veinticuatro\". For dates, use the day, then \"de\", the month, \"de\" and the year. Formula: \"el\" + day + \"de\" + month + \"de\" + year. For the first day use \"primero\": \"el primero de enero\". Common mistake: \"el doce octubre dos mil veinticuatro\"; say \"el doce de octubre de dos mil veinticuatro\". Tip: say \"de\" twice. Examples: \"Nací en mil novecientos noventa y cinco.\", \"Hoy es el doce de octubre de dos mil veinticuatro.\""
+ },
+ "future-perfect": {
+  "t": "Future perfect: habré + participle",
+  "x": "The future perfect says what will have happened by a certain point in the future. It can also express a guess about the past. Formula: \"habré, habrás, habrá, habremos, habrán\" + past participle. Common mistake: \"Cuando llegues, ella ya había salido\"; say \"Cuando llegues, ella ya habrá salido\". Tip: it matches English 'will have + participle', so look for future markers such as 'by tomorrow' or 'next year' and use \"habr-\". Examples: \"Para el viernes ya habré terminado el informe.\", \"Para las ocho de mañana, nosotros ya habremos preparado la cena.\""
+ },
+ "conditional-perfect": {
+  "t": "Conditional perfect: habría + participle",
+  "x": "The conditional perfect says what would have happened but did not. We use it for regrets, advice about the past and the result of an unreal past condition. Formula: \"habría, habrías, habría, habríamos, habrían\" + past participle. Common mistake: \"Yo en tu lugar no he aceptado ese trabajo\"; say \"Yo en tu lugar no habría aceptado ese trabajo\". Tip: \"habría\" is English 'would have', while \"habré\" is 'will have', so do not mix them up. Examples: \"Yo no habría aceptado esa oferta.\", \"Nosotros habríamos llegado antes, pero había mucho tráfico.\""
+ },
+ "subj-imperfect-forms": {
+  "t": "Imperfect subjunctive forms",
+  "x": "The imperfect subjunctive is used where the present subjunctive would appear, but after a past trigger. Take the \"ellos\" form of the preterite, remove -ron and add -ra, -ras, -ra, -ramos, -ran, with an accent in the \"nosotros\" form. Formula: \"hablaron\" gives \"hablara\"; \"dijeron\" gives \"dijera\". Common mistake: \"Quería que me ayudas\"; say \"Quería que me ayudaras\". Tip: irregular preterites pass their stem on, so \"tuvieron\" gives \"tuviera\". Examples: \"Quería que me ayudaras con la mudanza.\", \"Era necesario que ellos dijeran la verdad.\""
+ },
+ "subj-perfect": {
+  "t": "Present perfect subjunctive: haya + participle",
+  "x": "Use the present perfect subjunctive for a finished action after a trigger of emotion, doubt or possibility. Formula: \"haya, hayas, haya, hayamos, hayan\" + past participle. It is the subjunctive version of \"he llegado\": \"he\" changes to \"haya\". Common mistake: \"Me alegra que has llegado bien\"; say \"Me alegra que hayas llegado bien\". Tip: if the trigger is in the present and the action is already done, choose \"haya + participle\" instead of the plain present subjunctive. Examples: \"Me alegra que hayas llegado bien.\", \"Es posible que ellos ya hayan leído la noticia.\""
+ },
+ "subj-pluperfect": {
+  "t": "Pluperfect subjunctive: hubiera + participle",
+  "x": "The pluperfect subjunctive talks about the past that did not happen: wishes, regrets and past conditions. It also follows a past trigger when the action came even earlier. Formula: \"hubiera, hubieras, hubiera, hubiéramos, hubieran\" + past participle. Common mistake: \"Ojalá yo había estudiado más\"; say \"Ojalá yo hubiera estudiado más\". Tip: it is the subjunctive twin of \"había + participle\"; after \"ojalá\" or \"si\" in an unreal past, use \"hubiera\". Examples: \"Ojalá hubiera estudiado más.\", \"Me molestó que no me hubieras avisado.\""
+ },
+ "si-past-unreal": {
+  "t": "Si + hubiera: unreal past conditions",
+  "x": "The third conditional imagines how the past could have been different. It names a past condition that did not happen and its result. Formula: \"si\" + \"hubiera\" + participle, then \"habría\" + participle. Common mistake: \"Si habría sabido la verdad, habría actuado distinto\"; say \"Si hubiera sabido la verdad, habría actuado distinto\". Tip: never put the conditional right after \"si\" here; like English 'if I had known', the \"si\" clause takes the subjunctive. Examples: \"Si hubiera sabido la verdad, habría actuado distinto.\", \"Si hubiéramos llevado el mapa, no nos habríamos perdido.\""
+ },
+ "si-mixed": {
+  "t": "Mixed conditionals: past condition, present result",
+  "x": "A mixed conditional links an unreal past condition to a result that is true now. Formula: \"si\" + \"hubiera\" + participle, then the simple conditional (\"sería\", \"viviría\", \"tendría\"). Words like \"ahora\" mark the present result. Common mistake: \"Si hubiera estudiado medicina, ahora soy doctora\"; say \"Si hubiera estudiado medicina, ahora sería doctora\". Tip: the past condition uses a compound form, the present result a simple one. Examples: \"Si hubiera estudiado medicina, ahora sería doctora.\", \"Si hubieras aceptado el trabajo, ahora vivirías en otra ciudad.\""
+ },
+ "como-si": {
+  "t": "Como si + subjunctive: 'as if'",
+  "x": "\"Como si\" compares something with an imaginary situation, and it always takes the subjunctive. Use the imperfect subjunctive for a situation at the same time as the main verb, and the pluperfect for an earlier one. Formula: \"como si\" + imperfect or pluperfect subjunctive. Common mistake: \"Camina como si está cansado\"; say \"Camina como si estuviera cansado\". Tip: never use the present subjunctive or the indicative after \"como si\", just like English 'as if he were'. Examples: \"Habla como si lo supiera todo.\", \"Me trata como si yo fuera un niño.\""
+ },
+ "sequence-of-tenses-subj": {
+  "t": "Sequence of tenses in the subjunctive",
+  "x": "The tense of the subjunctive verb depends on the tense of the main verb. Formula: main verb in the present, future or a command, then the present subjunctive; main verb in a past tense, then the imperfect subjunctive. Common mistake: \"Ayer me pidió que le devuelvo su libro\"; say \"Ayer me pidió que le devolviera su libro\". Tip: look at the first verb and match it, so past trigger means \"-ra\" ending and present trigger means \"-e/-a\" ending. Examples: \"Me pidió que le prestara dinero.\", \"Espero que me lo devuelva.\", \"Siempre quise que mis hijos fueran felices.\""
+ },
+ "aunque-subjunctive": {
+  "t": "Aunque + subjunctive: 'even if'",
+  "x": "\"Aunque\" can mean 'although' or 'even if'. Use the indicative for a fact the speaker knows or accepts, and the subjunctive for something uncertain, hypothetical or in the future. Formula: \"aunque\" + indicative (known fact) or \"aunque\" + subjunctive (uncertain). Common mistake: \"Aunque mañana lloverá, iremos a la playa\"; say \"Aunque mañana llueva, iremos a la playa\". Tip: ask yourself if you are stating a fact or imagining one. Examples: \"Aunque llueva, saldré a correr.\", \"Aunque llueve, saldré a correr.\", \"Aunque algún día tenga mucho dinero, no cambiaré.\""
+ },
+ "relative-unknown-antecedent": {
+  "t": "Subjunctive with an unknown person or thing",
+  "x": "When you describe someone or something that may not exist, or that you cannot identify, the clause with \"que\" takes the subjunctive. If the person or thing is known and real, use the indicative. Formula: \"busco / necesito / quiero\" + noun + \"que\" + subjunctive. Common mistake: \"Busco un libro que habla de historia antigua\"; say \"Busco un libro que hable de historia antigua\". Tip: 'any one that...' means subjunctive, 'that one' means indicative. Examples: \"Busco a alguien que hable japonés.\", \"Quiero un trabajo que me permita viajar.\""
+ },
+ "relative-negative-antecedent": {
+  "t": "Subjunctive after nadie, nada, ninguno",
+  "x": "After a negative idea such as \"no hay\", \"nadie\", \"ninguno\" or \"nada\", the \"que\" clause takes the subjunctive, because the thing described does not exist. Formula: \"no hay\" / \"no conozco (a)\" + \"nadie / ninguno / nada\" + \"que\" + subjunctive. Common mistake: \"No hay nadie que sabe cantar así\"; say \"No hay nadie que sepa cantar así\". Tip: if nobody exists, you cannot state facts about them, so use the subjunctive. Examples: \"No hay nadie que sepa la respuesta.\", \"No conozco a ninguna persona que hable tres idiomas.\", \"Aquí no hay nada que me guste.\""
+ },
+ "adverbial-time-subjunctive": {
+  "t": "Subjunctive after cuando, en cuanto, hasta que",
+  "x": "After \"cuando\", \"en cuanto\", \"hasta que\" and \"después de que\", use the subjunctive for events that have not happened yet. For habits or past facts, use the indicative. \"Antes de que\" always takes the subjunctive. Formula: time word + present subjunctive + future or command. Common mistake: \"En cuanto terminaré el trabajo, te llamaré\"; say \"En cuanto termine el trabajo, te llamaré\". Tip: the future idea is in the main clause. Examples: \"En cuanto termine, te aviso.\", \"Antes de que te vayas, firma aquí.\", \"Cuando lleguemos a Lima, visitaremos el museo.\""
+ },
+ "conjunctions-condition-purpose": {
+  "t": "A menos que, con tal de que, sin que",
+  "x": "Some conjunctions state a condition, purpose or exception, and always take the subjunctive: \"a menos que\" ('unless'), \"con tal de que\" ('as long as'), \"para que\" ('so that') and \"sin que\" ('without'). Formula: conjunction + subjunctive. Common mistake: \"Te presto el carro con tal de que lo devuelves lleno\"; say \"Te presto el carro con tal de que lo devuelvas lleno\". Tip: memorize these four as a set; the indicative never follows them. Examples: \"Te lo presto con tal de que me lo devuelvas.\", \"Habla despacio para que todos te entiendan.\", \"No iremos a menos que salga el sol.\""
+ },
+ "quiza-tal-vez": {
+  "t": "Quizás, tal vez and a lo mejor",
+  "x": "These expressions all mean 'maybe'. \"Quizás\" and \"tal vez\" usually take the subjunctive, because the speaker is unsure, while \"a lo mejor\" always takes the indicative. Formula: \"quizás / tal vez\" + subjunctive; \"a lo mejor\" + indicative. Common mistake: \"A lo mejor venga mañana\"; say \"A lo mejor viene mañana\". Tip: \"a lo mejor\" is the casual one, and it is the only one of the three that is safe with plain indicative. Examples: \"Quizás venga mañana.\", \"Tal vez ellos tengan razón.\", \"A lo mejor tiene razón.\""
+ },
+ "ojala-imperfect": {
+  "t": "Ojalá + imperfect subjunctive",
+  "x": "\"Ojalá\" expresses a wish. With the imperfect subjunctive it shows a wish that is unlikely or impossible about the present or future, like English 'I wish I had...'. Formula: \"ojalá\" + imperfect subjunctive. Common mistake: \"Ojalá tengo más tiempo libre\"; say \"Ojalá tuviera más tiempo libre\". Tip: compare \"Ojalá tenga tiempo\" (a real hope) with \"Ojalá tuviera tiempo\" (a wish that is hard to reach); the \"-ra\" form adds distance. Examples: \"Ojalá tuviera más tiempo libre.\", \"Ojalá yo pudiera hablar francés.\", \"Ojalá tuviéramos más dinero para viajar.\""
+ },
+ "passive-ser-agent": {
+  "t": "Passive with ser and por",
+  "x": "The passive puts the receiver of the action first and often names who did it. It is common in news, history and formal writing. Formula: subject + \"ser\" + past participle (agreeing with the subject) + \"por\" + agent. Common mistake: \"La casa fue construido por mis abuelos\"; say \"La casa fue construida por mis abuelos\". Tip: the participle acts like an adjective, so \"construida\" must be feminine singular to match \"casa\". Examples: \"La novela fue escrita por un autor chileno.\", \"Estos cuadros fueron pintados por un artista famoso.\""
+ },
+ "passive-se-vs-ser": {
+  "t": "Passive se versus ser passive",
+  "x": "Spanish has two passives. The passive \"se\" is common when we do not say who did the action, and the verb agrees with the noun. The \"ser\" passive appears when the agent is named, especially in formal writing. Formula: \"se\" + verb + noun; or \"ser\" + participle + \"por\". Common mistake: \"Se vende muchas casas nuevas\"; say \"Se venden muchas casas nuevas\". Tip: never add \"por\" to a \"se\" passive. Examples: \"Se aprobaron las leyes nuevas.\", \"Las leyes fueron aprobadas por el Congreso.\""
+ },
+ "estar-participle": {
+  "t": "Estar + participle: resulting state",
+  "x": "\"Estar\" + participle describes the state that results from an action that is finished, like an adjective. The participle agrees in gender and number with the noun. Formula: noun + \"estar\" + participle. Common mistake: \"La tienda ya es cerrada\"; say \"La tienda ya está cerrada\". Tip: \"ser\" + participle describes an action ('was closed by someone'), while \"estar\" + participle describes the result ('is closed now'). Examples: \"La puerta está cerrada y las cartas ya están enviadas.\", \"Las ventanas están abiertas desde la mañana.\""
+ },
+ "ser-estar-meaning-change": {
+  "t": "Ser and estar change the meaning",
+  "x": "Some adjectives change meaning with \"ser\" or \"estar\". With \"ser\" they describe a lasting quality; with \"estar\" they describe a state or condition. Formula: \"ser listo\" is 'clever', \"estar listo\" is 'ready'; \"ser aburrido\" is 'boring', \"estar aburrido\" is 'bored'; \"ser verde\" is 'green', \"estar verde\" is 'unripe'. Common mistake: \"El niño es listo para salir\"; say \"El niño está listo para salir\". Tip: learn these pairs as separate words. Examples: \"Mi jefe es listo, pero no está listo para la reunión.\", \"Esa fruta está verde todavía.\""
+ },
+ "reported-backshift": {
+  "t": "Reported speech: tense backshift",
+  "x": "When a past verb such as \"dijo\" introduces what someone said, the tenses move one step back. Formula: present becomes imperfect, preterite or present perfect becomes pluperfect, and future becomes conditional. Common mistake: \"Dijo que tiene frío\"; say \"Dijo que tenía frío\". Tip: keep the logic of English 'He said he was...', but Spanish needs the matching form each time. Examples: \"Dijo que había terminado y que vendría mañana.\", \"Ayer me dijo que estaba muy cansada.\", \"Prometió que me llamaría.\""
+ },
+ "reported-commands-questions": {
+  "t": "Reporting requests and questions",
+  "x": "To report a command or request, use a verb such as \"pedir\" or \"decir\" + \"que\" + imperfect subjunctive after a past verb. To report a yes/no question, use \"preguntar si\" + indicative. Formula: \"pidió que\" + imperfect subjunctive; \"preguntó si\" + indicative. Common mistake: \"Ella preguntó que yo tenía hambre\"; say \"Ella preguntó si yo tenía hambre\". Tip: \"si\" means 'whether', so it takes the place of the question marks. Examples: \"Me pidió que lo ayudara y preguntó si habíamos comido.\", \"Nos pidieron que esperáramos en la fila.\""
+ },
+ "reported-time-shifts": {
+  "t": "Time and place shifts in reporting",
+  "x": "When you report speech later or somewhere else, words that point to a time or place must change. Formula: \"hoy\" becomes \"ese día\", \"mañana\" becomes \"al día siguiente\", \"ayer\" becomes \"el día anterior\", \"ahora\" becomes \"entonces\" and \"aquí\" becomes \"allí\". Common mistake: \"Dijo que lo haría mañana\"; say \"Dijo que lo haría al día siguiente\". Tip: ask what the word looks like from the new moment, because 'tomorrow' becomes 'the next day'. Examples: \"Dijo que lo haría al día siguiente y que allí hacía frío.\", \"Me explicó que el día anterior había llovido mucho.\""
+ },
+ "relative-el-cual": {
+  "t": "El cual and la cual after prepositions",
+  "x": "\"El cual\", \"la cual\", \"los cuales\" and \"las cuales\" replace \"que\" after a preposition, especially in careful or written Spanish. They agree with the noun they refer to. Formula: noun + preposition + article + \"cual\" (or \"cuales\"). Common mistake: \"La ciudad en cual nací\"; say \"La ciudad en la cual nací\". Tip: \"cual\" has no accent here, and it can often be swapped with \"el que\". Examples: \"La razón por la cual renuncié es personal.\", \"Esta es la ciudad en la cual nací.\", \"Los amigos con los cuales viajé son muy divertidos.\""
+ },
+ "relative-cuyo": {
+  "t": "Cuyo, cuya, cuyos, cuyas: 'whose'",
+  "x": "\"Cuyo\" means 'whose' and joins a noun to the owner. It agrees with the thing owned, not with the owner. Formula: owner + \"cuyo / cuya / cuyos / cuyas\" + noun owned. Common mistake: \"La mujer cuya hijo es médico\"; say \"La mujer cuyo hijo es médico\". Tip: do not put an article between \"cuyo\" and the noun, and ask which noun comes right after it, because \"hijo\" is masculine singular, so \"cuyo\". Examples: \"El autor cuyo libro leí vive en Bogotá.\", \"El pueblo cuyas calles son estrechas es muy bonito.\""
+ },
+ "lo-que-lo-cual": {
+  "t": "lo que vs lo cual: 'what' and 'which'",
+  "x": "Use \"lo que\" for 'the thing that' and \"lo cual\" to comment on a whole idea you just stated. \"Lo que\" can begin a sentence or follow a verb; \"lo cual\" comes after a comma and points back to a full clause. Formula: clause + comma + \"lo cual\" + verb; \"lo que\" + verb. Common mistake: \"No me gusta lo cual dices\"; say \"No me gusta lo que dices.\" Tip: if 'the thing that' fits, only \"lo que\" works; after a comma both work, but \"lo cual\" sounds more formal. Examples: \"No vino, lo cual me sorprendió.\", \"Lo que dices es cierto.\""
+ },
+ "gerund-adverbial": {
+  "t": "Gerund clauses: manner, cause, condition",
+  "x": "A gerund (the -ando/-iendo form) can open or close a clause to say how, why or under what condition something happens. Its doer is normally the same as the subject of the main verb. Formula: stem + \"-ando\" (-ar verbs) or \"-iendo\" (-er/-ir verbs; \"-yendo\" after a vowel), then the main clause. Common mistake: \"Estudiado mucho, aprobarás\"; say \"Estudiando mucho, aprobarás.\" Tip: think of English 'by leaving' or 'if you leave'; never use the participle here. Examples: \"Saliendo temprano, llegarás a tiempo.\", \"Leyendo con atención, aprendí mucho.\""
+ },
+ "al-plus-infinitive": {
+  "t": "al + infinitive and sin + infinitive",
+  "x": "Use \"al\" + infinitive for 'when/upon doing' something at the same moment as the main action, and \"sin\" + infinitive for 'without doing'. Prepositions in Spanish are always followed by the infinitive, never by the gerund. Formula: \"al\" + infinitive, main clause; \"sin\" + infinitive. Common mistake: \"Sin diciendo nada, se fue\"; say \"Sin decir nada, se fue.\" Tip: English 'without saying' uses -ing, but Spanish keeps the plain infinitive after \"sin\". Examples: \"Al llegar a casa, me cambié.\", \"Se fue sin decir nada.\""
+ },
+ "absolute-participle": {
+  "t": "Absolute participle: 'once it was done'",
+  "x": "A past participle can open a sentence to say 'once something had been done'. It acts as a short time or cause clause with its own noun after it. Formula: participle + noun, main clause; the participle agrees in gender and number with that noun. Common mistake: \"Terminada el trabajo, nos fuimos\"; say \"Terminado el trabajo, nos fuimos.\" Tip: treat the participle as an adjective; \"el trabajo\" is masculine, so \"terminado\"; \"las clases\" is feminine plural, so \"terminadas\". Examples: \"Terminado el trabajo, volvimos a casa.\", \"Acabada la cena, salieron a caminar.\""
+ },
+ "clitic-climbing": {
+  "t": "Pronoun placement with verb chains",
+  "x": "When an infinitive or gerund follows another verb, object pronouns can go before the first verb or be attached to the end of the infinitive or gerund. Both options mean the same. Formula: \"me/te/nos/se\" + \"lo/la/los/las\" + conjugated verb + infinitive; or infinitive + pronouns, with a written accent: \"decírtelo\". Common mistake: \"Voy a te lo decir\"; say \"Te lo voy a decir\" or \"Voy a decírtelo.\" Tip: keep the pronouns together and never put them between the two verbs. Examples: \"Te lo voy a decir.\", \"Quiero dártelo ahora mismo.\""
+ },
+ "causative-hacer": {
+  "t": "hacer + infinitive: causing an action",
+  "x": "Use \"hacer\" + infinitive to say you make someone do something, or that you have something done by someone else. The doer is expressed as an object pronoun placed before \"hacer\". Formula: (pronoun) + \"hacer\" in any tense + infinitive; the infinitive never changes. Common mistake: \"Hice reparado el carro\"; say \"Hice reparar el carro.\" Tip: after \"hacer\" in this meaning, use the plain infinitive, not a participle or gerund. Examples: \"Hice reparar el carro.\", \"La película me hizo llorar.\", \"Mi madre nos hizo limpiar el cuarto.\""
+ },
+ "connectors-result": {
+  "t": "Result connectors: por lo tanto, así que",
+  "x": "Use these connectors to introduce the result or consequence of what you just said. \"Por lo tanto\" and \"por eso\" are neutral; \"así que\" and \"de modo que\" are common in speech. Formula: reason; \"por lo tanto,\" + result. Common mistake: \"Estudió mucho; sin embargo, aprobó\"; say \"Estudió mucho; por lo tanto, aprobó.\" Tip: result words mean 'so'; \"sin embargo\" means 'but'. Examples: \"Llovía mucho; por lo tanto, cancelamos el paseo.\", \"Llovía fuerte, así que nos quedamos en casa.\""
+ },
+ "connectors-concession": {
+  "t": "Contrast connectors: a pesar de, sin embargo",
+  "x": "Use these connectors to show that something happens despite an obstacle. \"A pesar de\" and \"pese a\" take a noun or infinitive; add \"que\" before a full clause. \"Sin embargo\", \"no obstante\" and \"aun así\" link two sentences and are set off by commas. Formula: \"a pesar de\" + noun/infinitive; \"a pesar de que\" + clause. Common mistake: \"A pesar que estaba enfermo, fue a trabajar\"; say \"A pesar de que estaba enfermo, fue a trabajar.\" Tip: always keep \"de\" before \"que\". Examples: \"A pesar de la lluvia, fuimos al parque.\", \"Era caro; sin embargo, lo compré.\""
+ },
+ "conversation-markers": {
+  "t": "Conversation markers: bueno, o sea, la verdad",
+  "x": "Spoken Spanish uses small markers to organize ideas, correct yourself or soften an opinion. \"Bueno\" opens or changes a topic, \"o sea\" introduces a clarification, \"pues\" keeps the turn, and \"la verdad es que\" prepares an honest, softer statement. Formula: marker + comma + the new idea. Common mistake: \"Es mi tío, por eso, el hermano de mi mamá\"; say \"Es mi tío, o sea, el hermano de mi mamá.\" Tip: \"o sea\" means 'in other words', not 'therefore'. Examples: \"Bueno, o sea, la verdad es que no lo sé.\", \"Bueno, ya llegaron todos, vamos a empezar.\""
+ },
+ "prep-verb-regime": {
+  "t": "Verbs with fixed prepositions",
+  "x": "Many Spanish verbs need one particular preposition, and it often differs from English. You must learn the verb and its preposition together, and a noun, pronoun or infinitive then follows the preposition. Formula: \"enamorarse de\", \"insistir en\", \"casarse con\", \"soñar con\", \"pensar en\". Common mistake: \"Se enamoró con ella\"; say \"Se enamoró de ella.\" Tip: do not translate the preposition word by word; store each verb with its small word, like a single chunk. Examples: \"Se enamoró de ella.\", \"Insiste en ir.\", \"Mi hermana se casó con un arquitecto.\""
+ },
+ "por-para-expressions": {
+  "t": "Fixed expressions with por and para",
+  "x": "Some phrases with \"por\" and \"para\" are fixed and cannot be changed or translated word by word. Formula: \"por si acaso\" 'just in case', \"por lo menos\" 'at least', \"para nada\" 'not at all', \"por fin\" 'finally', \"para colmo\" 'to top it off', \"estar por\" + infinitive 'to be about to'. Common mistake: \"Llévate un paraguas para si acaso\"; say \"Llévate un paraguas por si acaso.\" Tip: learn each phrase as a block; \"por\" keeps the whole set \"por si acaso\". Examples: \"Lo hice por si acaso.\", \"Por lo menos lo intenté.\", \"Para colmo, empezó a llover.\""
+ },
+ "double-negation": {
+  "t": "Double negatives with no, nada, nadie, nunca",
+  "x": "Spanish uses negative words together. If \"nadie\", \"nada\", \"nunca\" or \"ningún\" comes after the verb, \"no\" must go before the verb; if the negative word comes first, drop \"no\". Formula: \"no\" + verb + negative word; negative word + verb. Before a person, \"nadie\" needs \"a\": \"No vi a nadie.\" Common mistake: \"Dije nada a nadie\"; say \"No dije nada a nadie.\" Tip: unlike English, extra negatives do not cancel out. Examples: \"No dije nada a nadie.\", \"Nunca he visto nada así.\", \"No tengo ningún problema.\""
+ },
+ "prefixes-suffixes": {
+  "t": "Prefixes and suffixes to build words",
+  "x": "Prefixes and suffixes let you build and guess new words. \"In-\" (or \"im-\") and \"des-\" often give the opposite, \"re-\" means again, \"-dad\" and \"-ción\" make nouns, and \"-mente\" makes adverbs from adjectives. Formula: prefix + word; word + suffix. Before \"p\" or \"b\", \"in-\" becomes \"im-\". Common mistake: \"Es inposible llegar a tiempo\"; say \"Es imposible llegar a tiempo.\" Tip: \"des-\" can undo (\"deshacer\") while \"re-\" repeats (\"rehacer\"). Examples: \"Es imposible reinventar la rueda.\", \"Tienes que rehacer la tarea.\", \"Lo que dijo es increíble.\""
+ },
+ "augmentatives": {
+  "t": "Augmentatives: -ón, -azo, -ote",
+  "x": "Augmentative endings make something bigger or stronger. \"-ón\" and \"-ote\" mean big, and \"-azo\" often names a blow or a sudden strong action. The tone can be affectionate, humorous or critical, so listen to the context. Formula: noun/adjective minus final vowel + \"-ón\", \"-ote\" or \"-azo\". Common mistake: \"una casón\"; say \"un casón\". Tip: \"-ón\" words are usually masculine, even from a feminine noun like \"la casa\", and \"-azo\" can mean a hit with the thing, like a door slam. Examples: \"Vive en un casón enorme.\", \"Dio un portazo al salir.\", \"Tiene un perro grandote.\""
+ },
+ "fractions-percentages": {
+  "t": "Fractions and percentages aloud",
+  "x": "To say fractions, use a cardinal number plus an ordinal-like word; if the top number is above one, the bottom word is plural. Half is \"la mitad\" as a noun, but \"medio\" before a noun. Percentages use \"por ciento\". Formula: \"un cuarto\", \"tres quintos\", \"un tercio\", \"dos tercios\"; from eleven up, add \"-avo\": \"un doceavo\". Common mistake: \"Compré dos tercio de kilo de queso\"; say \"Compré dos tercios de kilo de queso.\" Tip: \"por ciento\" never changes. Examples: \"El veinticinco por ciento es un cuarto del total.\", \"El cincuenta por ciento es la mitad.\""
+ },
+ "subj-imperfect-ra-se": {
+  "t": "-ra and -se imperfect subjunctive",
+  "x": "The imperfect subjunctive has two sets of endings, \"-ra\" and \"-se\", with the same meaning in most uses. \"-ra\" is more common everywhere; \"-se\" is mostly heard in Spain and in writing. Formula: take the ellos preterite form, remove \"-ron\", add \"-ra/-se\": \"tuvieron\" gives \"tuviera/tuviese\". The \"-ra\" form of \"querer\" gives a polite request: \"quisiera\". Common mistake: \"Si tendría más dinero, viajaría\"; say \"Si tuviera más dinero, viajaría.\" Tip: after \"si\" for unreal ideas, never use the conditional. Examples: \"Quisiera pedirle un favor.\", \"Si tuviese tiempo, lo haría yo.\""
+ },
+ "subj-por-mas-que": {
+  "t": "por más que, por mucho que + subjunctive",
+  "x": "These expressions concede that an effort or amount does not change the result: 'no matter how much'. Use the present subjunctive for present or future effort, the imperfect for past or unreal effort. Formula: \"por más que/por mucho que\" + subjunctive, then the result in the indicative. Common mistake: \"Por más que insistirá, no me convencerá\"; say \"Por más que insista, no me convencerá.\" Tip: the future tense never follows \"por más que\" here. Examples: \"Por más que lo intente, no lo voy a lograr.\", \"Por mucho que insistieras, no cambiaría de opinión.\""
+ },
+ "subj-reduplication": {
+  "t": "Reduplicated subjunctive: pase lo que pase",
+  "x": "Spanish repeats a subjunctive verb around a relative word to mean 'no matter what/how/who'. These are fixed patterns; the repeated verb must match exactly. Formula: subjunctive verb + \"lo que\"/\"como\"/\"quien\" + the same verb: \"pase lo que pase\", \"sea como sea\", \"digan lo que digan\". Common mistake: \"Pase lo que pasa\"; say \"Pase lo que pase.\" Tip: it is like English 'come what may'; both verbs are subjunctive. Examples: \"Pase lo que pase, te apoyaré.\", \"Sea como sea, tenemos que terminar hoy.\", \"Digan lo que digan, no voy a cambiar de idea.\""
+ },
+ "subj-no-es-que": {
+  "t": "no es que + subjunctive: denying a reason",
+  "x": "Use \"no es que\" to reject a possible reason, then give the real one with \"es que\". The rejected reason takes the subjunctive; the real reason uses the indicative. Formula: \"no es que\" + subjunctive, \"es que\" + indicative. Use the imperfect subjunctive for the past. Common mistake: \"No es que no quiero ir\"; say \"No es que no quiera ir, es que tengo un examen mañana.\" Tip: it denies a claim, so the subjunctive follows. Examples: \"No es que no quiera ayudarte, es que no puedo.\", \"No es que la película fuera mala.\""
+ },
+ "aunque-mood-contrast": {
+  "t": "aunque: indicative vs subjunctive",
+  "x": "The mood after \"aunque\" shows your attitude. The indicative presents a fact you know or accept: 'although'. The subjunctive presents something uncertain, future or imagined: 'even if'. Formula: \"aunque\" + indicative for known facts; \"aunque\" + present subjunctive for future doubt; \"aunque\" + imperfect subjunctive for hypothetical. Common mistake: \"Aunque ayer llueva, hoy las calles están secas\"; say \"Aunque ayer llovió, hoy las calles están secas.\" Tip: a known past event takes the indicative. Examples: \"Aunque es caro, lo compro.\", \"Aunque fuera caro, lo compraría.\""
+ },
+ "si-de-plus-infinitive": {
+  "t": "de + infinitive as a condition",
+  "x": "\"De\" + infinitive can replace a \"si\" clause in more formal or written Spanish. Use \"de\" + simple infinitive for present or future conditions, and \"de\" + \"haber\" + participle for the past. Formula: \"de\" + infinitive, result; \"de haber\" + participle, \"habría\" + participle. Common mistake: \"De hubiera sabido que estabas enfermo, te habría visitado\"; say \"De haber sabido que estabas enfermo, te habría visitado.\" Tip: after \"de\", no verb endings. Examples: \"De haberlo sabido, habría venido antes.\", \"De seguir así, tendremos que cancelar el viaje.\""
+ },
+ "en-caso-de-que": {
+  "t": "en caso de que, siempre y cuando",
+  "x": "These phrases set a condition and take the subjunctive: \"en caso de que\" means 'in case', and \"siempre y cuando\" or \"siempre que\" means 'as long as'. Before a noun, use \"en caso de\" without \"que\". Formula: \"en caso de que\"/\"siempre y cuando\" + subjunctive; \"en caso de\" + noun. Common mistake: \"En caso de que llama, dile que no estoy\"; say \"En caso de que llame, dile que no estoy.\" Tip: a conjugated verb needs \"que\" and the subjunctive. Examples: \"En caso de que llame, dile que no estoy.\", \"Te presto el carro siempre y cuando lo manejes con cuidado.\""
+ },
+ "conditional-conjecture-past": {
+  "t": "Conditional for guessing about the past",
+  "x": "Use the conditional to guess or estimate something in the past: 'it must have been, it was probably'. It is the past counterpart of the future for present guesses (\"Serán las tres\" = it must be three now). Formula: future stem + \"-ía, -ías, -ía, -íamos, -ían\": \"serían\", \"tendría\", \"estaría\". Common mistake: \"Anoche no vino; supongo que estará cansada\"; say \"Anoche no vino; supongo que estaría cansada.\" Tip: for 'now' use the future, for 'then' use the conditional. Examples: \"Serían las tres cuando salimos.\", \"En esa foto mi abuelo tendría unos veinte años.\""
+ },
+ "passive-se-formal": {
+  "t": "Formal se in notices and rules",
+  "x": "In notices, rules and ads, \"se\" + verb hides who acts and focuses on the thing. When a plural noun is the thing, the verb is plural too; with an infinitive or a clause, the verb stays singular. Formula: \"se\" + third-person verb (agrees with the noun) + noun. Common mistake: \"Se alquila habitaciones\"; say \"Se alquilan habitaciones.\" Tip: ask what is being rented or banned; if it is plural, make the verb plural. Examples: \"Se alquilan habitaciones.\", \"Se prohíbe fumar.\", \"Se ruega no tocar las obras expuestas.\""
+ },
+ "passive-ser-formal": {
+  "t": "Passive with ser in formal texts",
+  "x": "News and formal writing use the \"ser\" passive when the focus is on what happens to the subject. The agent, if mentioned, follows \"por\". Formula: \"ser\" in any tense + participle + \"por\" + agent; the participle agrees in gender and number with the subject. Common mistake: \"La obra fue diseñado por un arquitecto\"; say \"La obra fue diseñada por un arquitecto.\" Tip: \"ser\" + participle describes an action or event; \"estar\" + participle describes the result or state. Examples: \"Fue declarado ganador por el jurado.\", \"El premio será entregado por la ministra de Cultura.\""
+ },
+ "impersonal-uno": {
+  "t": "uno and se for generalising",
+  "x": "To speak about people in general, Spanish uses \"se\" or \"uno\" (or \"una\" if the speaker is a woman) with a third-person singular verb. \"Uno\" often includes the speaker, like English 'you' or 'one'. Formula: \"uno/una\" + third-person singular verb; \"se\" + third-person verb. Common mistake: \"En el campo se se levanta temprano\"; say \"En el campo uno se levanta temprano.\" Tip: with reflexive verbs, use \"uno\", never a double \"se\". Examples: \"Uno nunca sabe lo que va a pasar.\", \"Se dice que es rico.\", \"En este pueblo se vive muy tranquilo.\""
+ },
+ "impersonal-third-plural": {
+  "t": "Impersonal 'they' with the ellos form",
+  "x": "A third-person plural verb with no subject can mean 'they' or 'someone', when the doer is unknown or unimportant. It may even refer to just one person. English often uses a passive or 'they'. Formula: ellos form of the verb, with no \"ellos\" and no named subject. Common mistake: \"Me robé la bicicleta en el parque\" (that says you stole it); say \"Me robaron la bicicleta en el parque.\" Tip: if you do not know who did it, use the plural. Examples: \"Dicen que va a llover.\", \"Están llamando a la puerta.\", \"En el barrio dicen que van a subir el precio del gas.\""
+ },
+ "nominalised-infinitive": {
+  "t": "Infinitive used as a noun",
+  "x": "An infinitive can act as a subject or noun. It is always masculine singular, so any verb or adjective that goes with it is singular. With \"el\", it is a more formal or abstract noun. Formula: infinitive + \"es\"/singular verb + singular adjective; or \"el\" + infinitive. Common mistake: \"Fumar son perjudiciales\"; say \"Fumar es perjudicial.\" Tip: in English you say 'smoking is', and in Spanish the infinitive works like that -ing noun. Examples: \"Fumar es perjudicial.\", \"El saber no ocupa lugar.\", \"El sonar de las campanas despertó al pueblo.\""
+ },
+ "lo-adjective-relative": {
+  "t": "lo + adjective: lo bueno de, lo difícil que",
+  "x": "\"Lo\" + a masculine singular adjective names an abstract quality or aspect: 'the good thing'. In \"lo\" + adjective + \"que\" (how...), the adjective agrees with the noun it describes. Formula: \"lo\" + adjective + \"de\" + noun or infinitive; \"lo\" + adjective + \"que\" + verb. Common mistake: \"No te imaginas lo altos que son esas montañas\"; say \"No te imaginas lo altas que son esas montañas.\" Tip: \"lo\" never changes; the adjective after it can. Examples: \"Lo bueno de vivir aquí es la tranquilidad.\", \"No sabes lo difícil que fue el examen.\""
+ },
+ "nominalisation-suffixes": {
+  "t": "Turning verbs and adjectives into nouns",
+  "x": "Suffixes turn verbs and adjectives into nouns. \"-ción\" and \"-miento\" name actions or results, while \"-eza\" and \"-dad\" name qualities. The ending decides gender: \"-ción\", \"-eza\" and \"-dad\" are feminine, \"-miento\" is masculine. Formula: construir to \"construcción\", crecer to \"crecimiento\", bello to \"belleza\", bueno to \"bondad\". Common mistake: \"El belleza del paisaje\"; say \"La belleza del paisaje.\" Tip: check the ending first, then pick \"el\" or \"la\". Examples: \"La construcción del puente mostró la belleza del diseño.\", \"El crecimiento de la economía fue lento.\""
+ },
+ "relative-formal-quienes": {
+  "t": "Formal relatives: who/which after a comma",
+  "x": "Formal writing avoids repeating 'que' and uses 'quienes' for people after a comma, and 'los cuales / las cuales' after a quantifier or preposition. Formula: quantifier + 'de los cuales'; comma + 'quienes' (plural people). Common mistake: \"muchos de los cual\"; say \"muchos de los cuales\". Tip: 'cuales' always matches the plural noun it replaces, like English 'of whom/of which'. Examples: \"Los estudiantes, la mayoría de los cuales viven lejos, llegan tarde.\", \"Mis abuelos, quienes vivieron en Lima, me contaron esa historia.\""
+ },
+ "relative-preposition-article": {
+  "t": "Preposition + article + que",
+  "x": "In careful Spanish a preposition goes before the relative and never stays at the end of the clause. After it use 'el que, la que, los que, las que' (or 'el cual'); the article agrees with the noun it refers to. Formula: preposition + article + 'que'. Common mistake: \"La empresa que trabajo para\"; say \"La empresa para la que trabajo\". Tip: English 'the company I work for' ends with 'for'; in Spanish move the preposition forward. Examples: \"El motivo por el que vine es claro.\", \"Ese es el amigo con el que viajé a Cusco.\""
+ },
+ "concessive-por-muy": {
+  "t": "por muy ... que + subjunctive",
+  "x": "This pattern means 'however much / no matter how': a quality is conceded, but the result does not change. Formula: por muy + adjective or adverb + que + subjunctive (present for now or future, imperfect for past or unlikely cases); the adjective agrees with the subject. Common mistake: \"Por mucho difícil que sea\"; say \"Por muy difícil que sea\". Tip: 'muy' goes before an adjective, but 'mucho' goes before a verb: \"por mucho que estudies\". Examples: \"Por muy difícil que sea, lo lograremos.\", \"Por muy cansados que estuvieran, siempre nos ayudaban.\""
+ },
+ "gerund-absolute": {
+  "t": "Absolute gerund clauses",
+  "x": "A gerund clause at the start of a sentence, with no 'que', gives a cause or an action finished before the main one. Formula: 'habiendo' + participle (earlier action); 'siendo' or 'estando' + complement (cause). Common mistake: \"Haber terminado el trabajo, nos fuimos\"; say \"Habiendo terminado el trabajo, nos fuimos\". Tip: 'Having finished' = 'habiendo terminado'; the gerund never changes for gender or number. Examples: \"Habiendo terminado el trabajo, nos fuimos a casa.\", \"Siendo él el jefe, nadie se atrevía a contradecirlo.\""
+ },
+ "aspectual-periphrases": {
+  "t": "echar a, ponerse a, llegar a",
+  "x": "These verb chains show how an action begins or develops. 'Ponerse a' + infinitive means to start, often suddenly; 'echar a' + infinitive means to burst into, mostly with 'correr', 'llorar' or 'reír'; 'llegar a' + infinitive or 'ser' means to reach a point after effort. Formula: ponerse a / echar a / llegar a + infinitive. Common mistake: \"Se puso en llorar\"; say \"Se puso a llorar\". Tip: the preposition is always 'a', pointing toward the new action. Examples: \"Se puso a llorar y luego echó a correr.\", \"Con mucho esfuerzo, llegó a ser directora del hospital.\""
+ },
+ "probability-periphrases": {
+  "t": "Probability: deber de, haber de, tener que",
+  "x": "These chains express a strong guess, like English 'must'. 'Deber de' + infinitive is supposition; 'tener que' + infinitive is the everyday deduction; 'haber de' sounds formal, though 'ha de ser' is common in Mexico. For a past guess, add 'haber' + participle. Formula: deber de / tener que / haber de + infinitive (now); + haber + participle (before). Common mistake: \"Tiene haberlo olvidado\"; say \"Tiene que haberlo olvidado\". Tip: infinitive means now, 'haber' + participle means earlier. Examples: \"Ha de ser difícil.\", \"Los vecinos deben de haber salido.\", \"Tiene que haberlo olvidado.\""
+ },
+ "haber-impersonal-tenses": {
+  "t": "Impersonal haber in every tense",
+  "x": "When 'haber' means 'there is / there are', it is impersonal: only the third person singular exists, even with plural nouns, in every tense. Formula: 'hay', 'hubo' (preterite), 'había' (imperfect), 'habrá' (future), 'haya' (subjunctive); 'hay que' or 'habrá que' + infinitive means 'one must'. Common mistake: \"Hubieron muchos problemas\"; say \"Hubo muchos problemas\". Tip: the nouns are objects, not subjects, so never make 'haber' plural. Examples: \"Hubo muchos problemas.\", \"Habrá que esperar hasta el lunes.\", \"Antes había tres cines en este barrio.\""
+ },
+ "ser-estar-set-phrases": {
+  "t": "ser de, estar para, estar por",
+  "x": "Some set phrases with 'ser' and 'estar' carry their own meaning. 'Ser de' shows owner, origin or material; 'estar para' means ready or in the mood for something; 'estar por' means inclined to or about to do something. Formula: ser de + noun; estar para + noun; estar por + infinitive. Common mistake: \"Estoy a irme\"; say \"Estoy por irme\". Tip: 'para' goes with a mood or readiness (\"estoy para bromas\"), while 'por' goes with a leaning toward an action. Examples: \"Ese reloj antiguo es de mi abuela.\", \"Hoy no estoy para bromas.\", \"Estoy por irme.\""
+ },
+ "clitic-redundancy": {
+  "t": "Repeating an object with a clitic",
+  "x": "When an object comes first, as a topic or for emphasis, Spanish repeats it with a pronoun before the verb. Formula: object + clitic + verb; direct pronouns are 'lo, la, los, las' and indirect ones are 'le, les'. Common mistake: \"El informe ya envié\"; say \"El informe ya lo envié\". Tip: English leaves the repeat out ('the report I already sent'), but Spanish needs the pronoun whenever a definite object starts the sentence. Examples: \"A Pedro le di el libro.\", \"El informe ya lo envié.\", \"Las llaves las dejé sobre la mesa.\""
+ },
+ "leismo-recognition": {
+  "t": "Leísmo: recognise it, don't use it",
+  "x": "'Leísmo' means using 'le' instead of 'lo' for a man as direct object. It is common in Spain and tolerated there, but most of Latin America says 'lo'. Learners should understand it when reading, and use the neutral form. Formula: Spain \"Le vi ayer\"; neutral \"Lo vi ayer\". Common mistake: \"El libro le compré\"; say \"El libro lo compré\". Tip: leísmo only applies to male people, never to things. Examples: \"Lo vi ayer en la oficina.\", \"A Pedro lo llamé esta mañana.\", \"Lo conozco desde niño.\""
+ },
+ "ethical-dative": {
+  "t": "Dative of interest: se me, se le",
+  "x": "A pronoun like 'me', 'te' or 'le' next to 'se' shows who is affected by something that happens, often by accident. The thing that happens is the subject, so the verb agrees with it. Formula: se + me/te/le/nos/les + verb (agrees with the thing). Common mistake: \"Se me olvidó las llaves\"; say \"Se me olvidaron las llaves\". Tip: Spanish says 'the keys forgot themselves on me', so I am not the subject. Examples: \"Se me durmió el niño en el carro.\", \"A la señora se le escapó el perro esta mañana.\", \"No te me vayas a enfermar justo antes del viaje.\""
+ },
+ "speech-verbs-reporting": {
+  "t": "Richer reporting verbs",
+  "x": "Beyond 'decir', reporting verbs show the speaker's attitude: 'asegurar' (claim), 'admitir' (concede), 'negar' (deny), 'prometer' (promise), 'advertir' (warn). Formula: verb + 'que' + clause; if the subject is the same, verb + infinitive; 'advertir de que' for warnings. Common mistake: \"Admitió haber equivocado\"; say \"Admitió haberse equivocado\". Tip: with the same subject, the infinitive is shorter and more formal than 'que'. Examples: \"Aseguró que no había visto nada.\", \"Admitió haberse equivocado.\", \"La vecina nos advirtió de que el piso estaba mojado.\""
+ },
+ "formal-connectors": {
+  "t": "Formal connectors in writing",
+  "x": "Formal writing links ideas with fixed connectors. 'No obstante' and 'sin embargo' mean 'however'; 'en consecuencia' and 'por consiguiente' mean 'as a result'. Formula: connector at the start of a clause, then a comma. Common mistake: \"sin obstante\"; say \"no obstante\". Tip: do not mix the two halves: it is 'no obstante' and 'sin embargo', never 'sin obstante' or 'no embargo'. Examples: \"No obstante, los resultados fueron buenos y, en consecuencia, seguiremos.\", \"El plan es caro; sin embargo, resulta necesario.\""
+ },
+ "hedging-stance": {
+  "t": "Hedging and stance",
+  "x": "To sound careful, soften claims with fixed expressions: 'parece que' (indicative), 'cabe señalar que' ('it should be noted'), 'en mi opinión', and 'es posible que' + subjunctive. Formula: hedge + 'que' + clause; 'es posible que' + subjunctive. Common mistake: \"Es posible que tiene efectos\"; say \"Es posible que tenga efectos\". Tip: 'es posible que' expresses doubt, so it needs the subjunctive. Examples: \"Cabe señalar que, en mi opinión, el plan es viable.\", \"Es posible que la medida tenga efectos no deseados.\""
+ },
+ "formal-letter-register": {
+  "t": "Formal and informal register",
+  "x": "Formal letters use 'usted' forms ('le', 'su') and set openings and closings; informal messages use 'tú', 'te', 'tu' and 'Hola'. Formula: 'Estimado/a' + title + surname + colon; 'Le escribo para' + infinitive; 'Le agradecería que' + imperfect subjunctive. Common mistake: \"Hola señora Ramírez, te escribo\"; say \"Estimada señora Ramírez: Le escribo\". Tip: Spanish greetings in letters end in a colon, not a comma. Examples: \"Estimado señor Pérez: Le escribo para solicitar información.\", \"Le agradecería que me enviara los requisitos.\", \"Quedo atento a su respuesta.\""
+ },
+ "cleft-sentences": {
+  "t": "Cleft sentences with ser",
+  "x": "A cleft sentence puts one element in focus: 'ser' + the focused part + a relative word that fits it. Formula: 'es/fue' + focus + 'donde' (place), 'quien' (person), 'cuando' (time); or 'lo que' + clause + 'es' + noun or infinitive. Common mistake: \"Lo que más me gusta está viajar\"; say \"Lo que más me gusta es viajar\". Tip: the tense of 'ser' usually mirrors the main verb: \"Fue mi tía quien me enseñó\". Examples: \"Lo que más me gusta es viajar.\", \"Es en esta ciudad donde nací.\", \"Fue mi tía quien me enseñó a cocinar.\""
+ },
+ "punctuation-spanish": {
+  "t": "Spanish punctuation: ¿ ? ¡ !",
+  "x": "Spanish marks questions and exclamations at both ends. The opening mark goes where the question or exclamation starts, even in the middle of a sentence. Formula: ¿ ... ? and ¡ ... !; a colon introduces a quote or dialogue, and angle quotes « » or a dash can mark speech. Common mistake: \"Qué dices?\"; say \"¿Qué dices?\". Tip: the upside-down mark is a signpost telling the reader to change intonation early. Examples: \"¿Qué dices?\", \"¡No puede ser!\", \"Si no te molesta, ¿puedes abrir la ventana?\""
+ },
+ "absolute-superlative": {
+  "t": "Absolute superlative: -ísimo",
+  "x": "The ending '-ísimo' means 'extremely' and agrees in gender and number. Formula: drop the final vowel and add '-ísimo, -ísima, -ísimos, -ísimas'; spelling can change (rico, riquísimo; largo, larguísimo; fácil, facilísimo). Common mistake: \"muy riquísimo\"; say \"riquísimo\". Tip: '-ísimo' already contains the 'very', so never add 'muy' or 'más'; for another style, 'sumamente' + adjective is formal and Mexican 'rete' + adjective is informal. Examples: \"Es riquísimo y facilísimo de preparar.\", \"Mis hermanos quedaron cansadísimos.\", \"El examen fue sumamente difícil.\""
+ },
+ "discourse-adverbs": {
+  "t": "Stance adverbs: efectivamente, etc.",
+  "x": "Adverbs ending in '-mente' can frame a whole sentence: 'efectivamente' confirms, 'precisamente' points out exactly, 'lamentablemente' regrets, 'técnicamente' limits the viewpoint. Formula: adverb + comma + clause; adverb = feminine adjective + '-mente'. Common mistake: \"Lamentable, nadie se hizo responsable\"; say \"Lamentablemente, nadie se hizo responsable\". Tip: an adverb comments on the whole sentence, so it needs '-mente', not the bare adjective. Examples: \"Efectivamente, eso es lo que dije.\", \"Lamentablemente, el vuelo se canceló.\""
+ },
+ "comparatives-proportional": {
+  "t": "cuanto más ... más; de lo que",
+  "x": "'Cuanto más ... más' means 'the more ... the more'. 'De lo que' means 'than' when a whole clause follows the comparison. Formula: cuanto + más/menos + clause, + más/menos/mejor/peor + clause; más + adjective + 'de lo que' + verb. Common mistake: \"más largo que esperábamos\"; say \"más largo de lo que esperábamos\". Tip: both halves mirror each other, like English 'the more ..., the more ...'. Examples: \"Cuanto más estudio, más aprendo.\", \"Cuanto menos duermo, peor me concentro.\", \"El viaje fue más largo de lo que esperábamos.\""
+ },
+ "subj-fixed-expressions": {
+  "t": "Fixed subjunctive phrases",
+  "x": "Wishes and set formulas use the subjunctive with no main verb, often because an unspoken 'I hope' or 'I wish' is understood. Formula: 'que' + subjunctive for wishes to someone; 'viva / vivan' for 'long live'; 'que yo sepa' ('as far as I know'); 'sea como fuere' ('be that as it may', with old 'fuere'). Common mistake: \"¡Que descansas!\"; say \"¡Que descanses!\". Tip: treat each phrase as a ready-made block and learn it whole. Examples: \"¡Que descanses!\", \"¡Viva la libertad!\", \"Que yo sepa, nadie ha llamado esta tarde.\""
+ },
+ "future-subjunctive-recognition": {
+  "t": "Future subjunctive: read it, don't use it",
+  "x": "This old tense ends in '-re' and survives in proverbs and legal texts. Learners should recognise it, not use it; today the present subjunctive or indicative replaces it. Formula: preterite stem + '-re, -res, -re' (fuere, vieres, incumpliere, hubiere). Common mistake: \"Si tuvieres tiempo, llámame\"; say \"Si tienes tiempo, llámame\". Tip: when you spot '-re' in a law or a proverb, read it as the present subjunctive. Examples: \"Adonde fueres, haz lo que vieres.\", \"Quien incumpliere el contrato pagará una multa.\", \"Quien incumpla el contrato pagará una multa.\""
+ },
+ "si-concessive": {
+  "t": "si bien, aun si, y si",
+  "x": "'Si bien' + indicative concedes a true fact ('although'). 'Aun si' + imperfect subjunctive concedes a hypothesis ('even if'). 'Y si' raises a possibility; '¡Pero si ...!' protests. Formula: si bien + indicative; aun si + imperfect subjunctive. Common mistake: \"Si bien fuera cierto\"; say \"Si bien es cierto\". Tip: despite 'si', 'si bien' does not mean 'if'; it introduces a fact. Examples: \"Si bien es cierto que mejoró, todavía falta mucho.\", \"Aun si fuera falso, no cambiaría nada.\", \"¡Pero si te lo dije ayer!\""
+ },
+ "imperfect-courtesy": {
+  "t": "Imperfect of courtesy and narration",
+  "x": "The imperfect softens requests and questions, like English 'I was wondering'. Writers also use it for vivid narration. Formula: 'quería / deseaba / venía a' + infinitive; for narration, a date + imperfect. Common mistake: \"Perdone, quise preguntarle algo\"; say \"Perdone, quería preguntarle algo\". Tip: the preterite 'quise' sounds like a past attempt, so use the imperfect for politeness. Examples: \"Perdone, quería preguntarle algo.\", \"Buenas tardes, ¿qué deseaba la señora?\", \"En 1969, el ser humano pisaba por primera vez la Luna.\""
+ },
+ "historic-present": {
+  "t": "Historic present",
+  "x": "The present tense can tell past events to make them vivid, in history, headlines and anecdotes. A past date shows the events are past. Formula: past time marker + present tense, and keep the story in one tense. Common mistake: \"En 1492, Colón llegue a América\"; say \"En 1492, Colón llega a América\". Tip: English does this too: 'So I'm standing there...'. Examples: \"En 1492, Colón llega a América.\", \"En 1810 comienzan las primeras luchas por la independencia.\", \"Estoy tranquilo en la fila y, de repente, un señor se me adelanta.\""
+ },
+ "pret-anterior-recognition": {
+  "t": "Pretérito anterior: read it, don't use it",
+  "x": "This literary tense uses 'hubo' + participle for an action completed just before another past action, after 'apenas', 'cuando', 'en cuanto' or 'después que'. In speech use the preterite. Formula: hube, hubiste, hubo, hubimos, hubieron + participle. Common mistake: \"Apenas hubo terminó\"; say \"Apenas hubo terminado\". Tip: the participle never changes, and in everyday speech \"Apenas terminó, salió\" does the same job. Examples: \"Apenas hubo terminado, salió corriendo.\", \"Cuando hubo llegado, todos se levantaron.\", \"Apenas terminó, salió corriendo.\""
+ },
+ "conditional-rumour": {
+  "t": "Conditional of rumour in news",
+  "x": "News reports use the conditional for unconfirmed information, like English 'reportedly' or 'allegedly'. Formula: simple conditional ('estaría planeando') for now, conditional perfect 'habría' + participle for before, often with 'según'. Common mistake: \"Según fuentes, el ministro haya renunciado\"; say \"Según fuentes, el ministro habría renunciado\". Tip: in news read it as 'reportedly', not 'would'. Examples: \"Según el diario, el presidente habría renunciado.\", \"La empresa estaría planeando cerrar dos plantas.\", \"Los ladrones habrían entrado por una ventana.\""
+ },
+ "passive-progressive": {
+  "t": "Passive in progress: estar siendo",
+  "x": "'Estar siendo' + participle expresses a passive action in progress, as in English 'is being evaluated'. It is formal; speech often prefers 'se está' + gerund. Formula: estar (conjugated) + 'siendo' + participle, which agrees with the subject. Common mistake: \"Las denuncias están siendo investigados\"; say \"Las denuncias están siendo investigadas\". Tip: it maps word for word onto 'is being + participle'. Examples: \"El proyecto está siendo evaluado por expertos.\", \"Las denuncias están siendo investigadas por un juez.\", \"Se está construyendo un puente.\""
+ },
+ "clitics-gerund-infinitive": {
+  "t": "Stacked clitics in chains",
+  "x": "With an infinitive, a gerund or a command, pronouns attach to the end of the verb. With two pronouns the order is indirect then direct, and 'le/les' becomes 'se' before 'lo/la/los/las'. Formula: verb + indirect + direct, with a written accent to keep the stress: 'dándoselo', 'devolvérselo', 'dímelo'. Common mistake: \"darlelo\"; say \"dárselo\". Tip: never 'le lo'; 'se' stands in for 'le' to avoid the clash. Examples: \"Estaba dándoselo cuando entró él.\", \"El libro es de Ana; tengo que devolvérselo hoy.\", \"Cuéntamelo todo.\""
+ },
+ "laismo-loismo-recognition": {
+  "t": "Laísmo and loísmo: recognise only",
+  "x": "'Laísmo' and 'loísmo' mean using 'la' or 'lo' for an indirect object; some speakers in parts of Spain do it, but it is not standard and not used in America. Learners should recognise it and use 'le'. Formula: direct objects use 'lo, la'; indirect objects use 'le' for both genders. Common mistake: \"La di el libro a María\"; say \"Le di el libro a María\". Tip: ask 'to whom?'; if the pronoun answers that, it is 'le'. Examples: \"La vi ayer y le di el libro.\", \"Le pegué una patada al balón.\""
+ },
+ "voseo-recognition": {
+  "t": "Voseo: recognising vos sabés, vos tenés",
+  "x": "Voseo uses \"vos\" instead of \"tú\" in Argentina, Uruguay, Central America and some other regions. Formula: present-tense verbs stress the last syllable (\"hablás\", \"tenés\", \"vivís\") and 'you are' is \"vos sos\". Common mistake: mixing the systems, as in \"vos tienes\"; say \"vos tenés\" or \"tú tienes\". Tip: for recognition only, turn the ending back into a tú form (\"podés\" = \"puedes\"). Examples: \"Vos sabés mucho de música.\", \"Tú sabes mucho de música, ¿verdad?\""
+ },
+ "dequeismo-awareness": {
+  "t": "Queísmo and dequeísmo: que vs. de que",
+  "x": "Queísmo drops a needed \"de\"; dequeísmo adds an unneeded one. Verbs of thinking or saying (\"creer\", \"pensar\", \"decir\") take plain \"que\", while expressions built on \"de\" keep it. Formula: verb + \"que\"; \"darse cuenta de que\", \"estar seguro de que\". Common mistake: \"Pienso de que debemos salir\"; say \"Pienso que debemos salir\". Tip: turn it into a question: \"¿De qué te diste cuenta?\" needs \"de\", but \"¿Qué piensas?\" does not. Examples: \"Creo que viene.\", \"Me di cuenta de que era tarde.\""
+ },
+ "subject-position": {
+  "t": "Subject after the verb: focus and new information",
+  "x": "In Spanish the subject can follow the verb, especially when it is new information or deserves emphasis. The verb still agrees with that subject. Formula: verb + subject (\"Llegó tarde Ana\"); with \"gustar\" or \"encantar\" the thing liked is the subject. Common mistake: \"A Marta le encanta las novelas\"; say \"A Marta le encantan las novelas\". Tip: find the real subject, even when it comes last, and match the verb to it. Examples: \"Llegó tarde Ana.\", \"Primero llegaron ellos; después llegó el director.\""
+ },
+ "advanced-discourse-markers": {
+  "t": "Advanced discourse markers: ahora bien, es más",
+  "x": "Formal speech and writing use markers to steer an argument. \"Ahora bien\" adds a reservation after a point, \"es más\" strengthens it, \"en todo caso\" means 'in any case', and \"cabe preguntarse\" means 'one may ask'. Formula: marker + comma + new clause. Common mistake: using \"ahora bien\" for 'right now', as in \"Ahora bien me voy\"; say \"Ahora mismo me voy\". Tip: \"ahora bien\" turns the argument, \"es más\" pushes it further. Examples: \"Ahora bien, cabe preguntarse si es posible.\", \"No voy a ir; es más, ni siquiera me invitaron.\""
+ },
+ "irony-understatement": {
+  "t": "Irony and understatement: no está nada mal",
+  "x": "Understatement says less than you mean, often by denying the opposite; irony says the reverse of what you mean, and tone or context shows it. Formula: \"no está nada mal\" = 'it is very good'; irony: praise word + bad situation. Common mistake: hearing \"no está nada mal\" as a complaint; it is real praise, so reply \"Gracias\". Tip: like English 'not bad at all', but warmer in Spanish. Examples: \"No está nada mal para un principiante.\", \"¡Qué servicio tan rápido!\" (said after waiting three hours, meaning the opposite)."
+ },
+ "proverbs-idioms": {
+  "t": "Proverbs and idioms: fixed sayings",
+  "x": "Proverbs and idioms are fixed sayings that comment on a situation in few words, so you cannot change their words or word order. Formula: learn the whole saying as one block and use it when the situation matches. Common mistake: \"A caballo regalado no se miran los dientes\"; say \"A caballo regalado no se le miran los dientes\". Tip: do not translate word by word; link each saying to a situation, such as being late. Examples: \"Más vale tarde que nunca.\", \"En boca cerrada no entran moscas.\""
+ },
+ "regional-lexical-variation": {
+  "t": "Regional vocabulary: camión, guagua, colectivo",
+  "x": "The same everyday thing can have different names across Spanish-speaking countries, so learn to recognise them even if you use a neutral word yourself. Formula: thing + region: city bus = \"camión\" (Mexico), \"guagua\" (Cuba, Puerto Rico), \"colectivo\" (Argentina), neutral \"autobús\". Common mistake: asking for a \"camión\" in Argentina, where it means 'truck'; say \"colectivo\". Tip: when unsure, use the neutral word and listen for the local one. Examples: \"En México tomo el camión.\", \"En Cuba tomamos la guagua.\""
+ },
+ "politeness-pragmatics": {
+  "t": "Indirect politeness: ¿le importaría que...?",
+  "x": "Very polite requests soften the demand with a question, the conditional and, when someone else acts or you ask permission, the imperfect subjunctive. Formula: \"¿Le importaría que\" + imperfect subjunctive (\"cerrara\", \"abriera\")? Common mistake: \"¿Le importaría que cierro la ventana?\"; say \"¿Le importaría que cerrara la ventana?\". Tip: conditional ('would') plus past subjunctive matches English 'would you mind if I closed'. Examples: \"¿Le importaría que cerrara la ventana?\", \"¿Sería tan amable de repetirme su nombre?\""
+ },
+ "pseudo-cleft": {
+  "t": "Pseudo-cleft sentences: lo que... es que, fue... quien",
+  "x": "Pseudo-cleft sentences give emphasis by naming the key part last. Use \"lo que\" for things and \"fue\" plus a person plus \"quien\" for people. Formula: \"Lo que\" + verb + \"es\" + noun or \"que\" clause; \"Fue\" + person + \"quien\" + verb. Common mistake: \"Lo que quiero es que me escuchas\"; say \"Lo que quiero es que me escuches\", because wanting needs the subjunctive. Tip: with several people use \"fueron\" and \"quienes\": \"Fueron ellos quienes llamaron\". Examples: \"Lo que quiero es que me escuches.\", \"Fue Ana quien llamó.\", \"Lo que más me sorprendió fue su paciencia.\""
+ },
+ "clitic-doubling-a": {
+  "t": "A + noun with a repeated clitic: a Juan lo conocí",
+  "x": "When a direct object that is a person comes first with \"a\", Spanish repeats it with a clitic pronoun before the verb. The clitic matches gender and number. Formula: \"A\" + person + \"lo/la/los/las\" + verb; for 'us', \"nos\". Common mistake: \"A Juan conocí en Quito\"; say \"A Juan lo conocí en Quito\". Tip: once the object moves to the front, the pronoun reminds the verb who it is; for women use \"las\", not \"les\". Examples: \"A Juan lo conocí en Quito.\", \"A mis vecinas las invité a cenar.\", \"A nosotros nadie nos avisó.\""
+ },
+ "lexical-periphrases": {
+  "t": "Estar a punto de, andar + gerund, ir + gerund",
+  "x": "Some verbs add nuance to another verb. \"Estar a punto de\" + infinitive means 'about to'. \"Andar\" + gerund (the -ando/-iendo form) describes doing something here and there or over a period. \"Ir\" + gerund shows gradual progress. Formula: verb + \"de\" + infinitive, or \"andar/ir\" + gerund. Common mistake: \"Estuvo a punto a caerse\"; say \"Estuvo a punto de caerse\". Tip: \"ir\" = step by step, \"andar\" = around. Examples: \"Estuvo a punto de caerse.\", \"Anda buscando trabajo.\", \"Poco a poco voy ganando confianza.\""
+ },
+ "ser-estar-abstract": {
+  "t": "Ser and estar in abstract patterns: es de esperar",
+  "x": "Some fixed patterns with \"ser\" and \"estar\" express abstract ideas. \"Ser de\" + infinitive says something is to be expected or worth doing; \"estar por\" + infinitive means still to be done; \"estar en que\" says where a problem lies. Formula: \"ser de\" + infinitive; \"estar por\" + infinitive; \"estar en que\" + clause. Common mistake: \"La cena está por hecho\"; say \"La cena está por hacer\". Tip: \"estar por\" means 'yet to'. Examples: \"Eso es de esperar.\", \"La cena está por hacer.\", \"El problema está en que nadie quiere pagar.\""
+ },
+ "haber-pronoun-impersonal": {
+  "t": "Impersonal haber with pronouns: los hubo, hubo que",
+  "x": "Impersonal \"haber\" has no subject: the noun is a direct object, so a known noun can be replaced by \"lo, la, los, las\", and the verb stays singular. Formula: noun + clitic + \"haber\" (\"Problemas, los hubo\"); \"hubo que\" + infinitive means 'it was necessary to'. Common mistake: \"Hubieron problemas\"; say \"Hubo problemas\". Tip: \"haber\" never takes the plural here, even with plural nouns. Examples: \"Problemas, los hubo siempre.\", \"Hubo que esperar tres horas.\", \"Sí, todavía las hay.\""
+ },
+ "gerund-two-values": {
+  "t": "Gerund: what the object is doing, or circumstance",
+  "x": "The gerund (-ando/-iendo) has two uses here. After verbs of seeing or finding it describes what the object is doing at that moment; at the start of a sentence it gives time or cause. Formula: verb + object + gerund; gerund + noun, + main clause. Common mistake: \"Vi a mi profesor caminó por la plaza\"; say \"Vi a mi profesor caminando por la plaza\". Tip: the gerund never changes for gender or number; it shows an action in progress. Examples: \"Me vio llegando.\", \"Cayendo la noche, regresamos.\", \"La encontraron durmiendo en el sofá.\""
+ },
+ "appreciative-suffixes": {
+  "t": "Appreciative suffixes: -ito, -illo, -ote, -ucho",
+  "x": "Suffixes add attitude to a word. \"-ito\" and \"-illo\" show smallness or affection, \"-ote\" shows large size, and \"-ucho\" shows contempt. Formula: word without its final vowel + suffix: \"casa\" gives \"casita\", \"cuarto\" gives \"cuartucho\", \"grande\" gives \"grandote\". Common mistake: \"una casucha acogedora\" for a cosy little house; say \"una casita acogedora\". Tip: the same suffix can be warm or rude depending on context, so learn common ones as words. Examples: \"Es un cuartucho, pero la casita es linda.\", \"El perro es un grandote bonachón.\""
+ },
+ "learned-word-formation": {
+  "t": "Learned affixes and roots: in-, poli-, -fobia",
+  "x": "Formal Spanish builds many words from Latin and Greek parts, so knowing them lets you decode unfamiliar words. Formula: prefix + root + suffix: \"in-\" ('not') + \"conmensurable\"; \"poli-\" ('many') + \"glota\" ('tongue'); \"claustro\" + \"-fobia\" ('fear'). Common mistake: \"agorafobia\" for fear of closed spaces; say \"claustrofobia\" (\"agorafobia\" is fear of open spaces). Tip: many match English, such as \"políglota\" and 'polyglot'. Examples: \"Es una belleza inconmensurable.\", \"Quien habla muchas lenguas es políglota.\""
+ },
+ "collocations": {
+  "t": "Collocations and light verbs: tomar en cuenta, hacer caso",
+  "x": "Some verbs combine only with certain nouns, and the verb is often not the one English would suggest, so learn the pair as one unit. Formula: \"tomar en cuenta\", \"hacer caso (a)\", \"hacer una pregunta\", \"dar lugar a\". Common mistake: \"Quiero preguntar una pregunta\"; say \"Quiero hacer una pregunta\". Tip: do not translate verb by verb: 'heed' is \"hacer caso\" and 'ask a question' is \"hacer una pregunta\". Examples: \"El jefe tomó en cuenta mis sugerencias.\", \"Por favor, haz caso a lo que te dice el médico.\", \"Quiero hacer una pregunta.\""
+ },
+ "participle-absolute-formal": {
+  "t": "Una vez + participle: formal sequence",
+  "x": "A past participle can open a clause to say what was already done before the main action. It works like an adjective, so it agrees in gender and number with its noun. Formula: \"una vez\" + participle + noun, + main clause; or participle + noun alone. Common mistake: \"Una vez firmado los documentos\"; say \"Una vez firmados los documentos\". Tip: read it as 'documents signed' and match the ending to the noun. Examples: \"Una vez dichas esas palabras, se marchó.\", \"Una vez terminada la reunión, se levantó el acta.\", \"Examinadas las pruebas, el juez dictó sentencia.\""
+ },
+ "apposition-parenthetical": {
+  "t": "Apposition and parentheticals between commas",
+  "x": "An apposition is a noun phrase that explains another noun; a parenthetical is a short comment inside the sentence. Both go between two commas (dashes or brackets also work), and an apposition often drops the article. Formula: noun, + explaining phrase, + verb. Common mistake: \"Lima la capital de Perú es enorme\"; say \"Lima, capital de Perú, es enorme\". Tip: if you can remove the part between the commas and the sentence still works, the commas are right. Examples: \"Lima, capital de Perú, es una ciudad enorme.\", \"El resultado, por cierto, no sorprendió a nadie.\""
+ },
+ "roman-numerals-large-figures": {
+  "t": "Roman numerals, centuries and large numbers",
+  "x": "Centuries are written in Roman numerals but read as numbers: \"el siglo XXI\" is read \"el siglo veintiuno\". \"Millón\" is a noun, so it takes \"de\" before another noun and has the plural \"millones\". Formula: \"un millón de\" + noun; \"tres millones de\" + noun; \"mil millones\" = 10^9; \"un billón\" = 10^12. Common mistake: \"un billón\" for 'a billion'; say \"mil millones\". Tip: Spanish \"billón\" is a million millions. Examples: \"Estamos en el siglo XXI.\", \"Hay tres millones de habitantes.\""
+ }
 }

@@ -13,10 +13,12 @@ const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 // (hoặc {"s":slug,"f":html đủ} khi không tách được). R2 không có khoá → đọc shard qua env.ASSETS (asset tĩnh: không thêm lượt Function, không tốn R2).
 // Shard 5–9 MB: lần đầu (chưa có cache biên) đo live 0,4–2 s → KHÔNG dùng chung trần 1,5 s của R2 (quá giờ → 404 bị Cache Rule giữ 5', 3/12).
 export const SHARD_TIMEOUT_MS = 8000;
-export const SHARD_N = 8, MARK = '\uE000', SHARD_MAX = 20 * 1024 * 1024;
+export const SHARD_N = 8, EN_SHARD_N = 256, MARK = '\uE000', SHARD_MAX = 20 * 1024 * 1024;
 /** Shard của slug: FNV-1a 32 bit mod SHARD_N (build dùng chung hàm này). */
-export function shardOf(slug) { let h = 0x811c9dc5; for (let i = 0; i < slug.length; i++) { h ^= slug.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h % SHARD_N; }
-export const shardPath = (lang, slug) => `/${lang}/words/_n/${shardOf(slug)}.ndjson`;
+export function shardOf(slug, n = SHARD_N) { let h = 0x811c9dc5; for (let i = 0; i < slug.length; i++) { h ^= slug.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h % n; }
+/** Số shard theo ngôn ngữ: en dựng ở trình duyệt (docs/specs/words-noindex-en.md) → shard nhỏ (~200 KB), các ngôn ngữ R2 đọc ở Function → 8 shard. */
+export const shardCount = lang => (lang === 'en' ? EN_SHARD_N : SHARD_N);
+export const shardPath = (lang, slug) => `/${lang}/words/_n/${shardOf(slug, shardCount(lang))}.ndjson`;
 /** Ghép khung + giá trị (build kiểm khứ hồi bằng chính hàm này). */
 export const fillShell = (shell, v) => { const seg = shell.split(MARK); let out = seg[0]; for (let i = 1; i < seg.length; i++) out += (v[i - 1] ?? '') + seg[i]; return out; };
 /** Tìm trang trong shard (byte): nhảy theo dấu xuống dòng bằng indexOf gốc, chỉ giải mã dòng khớp + dòng khung → CPU ≪ 10 ms. null = không có. */

@@ -1,0 +1,558 @@
+{
+ "id": "city-s05-e02",
+ "kind": "comic",
+ "series": "city-s05",
+ "no": 2,
+ "level": "A1",
+ "title": "The Wrong Train",
+ "summary": "Emma and James take the wrong train and must ask for help to find the right platform.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S05 - Lost in London"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-e583cc2d",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Train That Got Away",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Our train is here!",
+     "img": "c1-p01-166d54db",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait, is this the right train?",
+     "img": "c1-p02-369975fe",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The ticket looks right.",
+     "img": "c1-p03-7d466eaf",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is the station map?",
+     "img": "c1-p04-da7d6887",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The platform is empty now.",
+     "img": "c1-p05-9bc87b62",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's check the map.",
+     "img": "c1-p06-085b83ae",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The next train can wait.",
+     "img": "c1-p07-efe297ae",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "This is the wrong line.",
+     "img": "c1-p08-a273c1cf",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Oh, the train is leaving!",
+     "img": "c1-p09-df037174",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Good, we need another platform.",
+     "img": "c1-p10-3f625ce8",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Which line goes to our hotel?",
+     "img": "c1-p11-085bd0b1",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait, that umbrella looks familiar.",
+     "img": "c1-p12-b0e95794",
+     "h": 720
+    }
+   ],
+   "words": [
+    "train",
+    "right",
+    "ticket",
+    "station",
+    "map",
+    "platform",
+    "next",
+    "wrong",
+    "line",
+    "familiar"
+   ],
+   "quiz": [
+    {
+     "q": "Why do they wait?",
+     "options": [
+      "They need food",
+      "They may have the wrong train",
+      "They lost a shoe"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"They may have the wrong train\"."
+    },
+    {
+     "q": "What color is the wrong line?",
+     "options": [
+      "Red",
+      "Green",
+      "Blue"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Red\"."
+    },
+    {
+     "q": "What does James see?",
+     "options": [
+      "A suitcase",
+      "A clock",
+      "An umbrella symbol"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"An umbrella symbol\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What symbol is on the map?"
+   },
+   "say": {
+    "q": "Ask which line goes to your hotel.",
+    "a": [
+     "Which line goes to our hotel?",
+     "Which line goes to my hotel?"
+    ]
+   }
+  },
+  {
+   "title": "A Helpful Guide",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this the right platform?",
+     "img": "c2-p01-9e10a881",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No, you need the green line.",
+     "img": "c2-p02-1de3ce23",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Where do we change trains?",
+     "img": "c2-p03-5eee768b",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Change at the next stop.",
+     "img": "c2-p04-5f6bc54e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I use this ticket?",
+     "img": "c2-p05-73f30052",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, keep your ticket safe.",
+     "img": "c2-p06-673e401c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is that the exit?",
+     "img": "c2-p07-a866e902",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No, that's the station entrance.",
+     "img": "c2-p08-433e5888",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This station is very big.",
+     "img": "c2-p09-f36f634c",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Follow me to the platform.",
+     "img": "c2-p10-9f9a5515",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We have the right line now.",
+     "img": "c2-p11-0025b742",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "But where is my hotel card?",
+     "img": "c2-p12-4d5770e5",
+     "h": 810
+    }
+   ],
+   "words": [
+    "platform",
+    "right",
+    "line",
+    "train",
+    "change",
+    "stop",
+    "next",
+    "ticket",
+    "exit",
+    "station",
+    "entrance"
+   ],
+   "quiz": [
+    {
+     "q": "Which line do they need?",
+     "options": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"No, you need the green line.\""
+    },
+    {
+     "q": "Who helps them?",
+     "options": [
+      "Leo",
+      "Olivia",
+      "Iris"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What is missing?",
+     "options": [
+      "A ticket",
+      "The hotel card",
+      "A backpack"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"But where is my hotel card?\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What color is the route stripe?"
+   },
+   "say": {
+    "q": "Ask if you can use your ticket.",
+    "a": [
+     "Can I use this ticket?",
+     "Can I use my ticket?"
+    ]
+   }
+  },
+  {
+   "title": "The Green Line",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Stop! Your card is here.",
+     "img": "c3-p01-4bb5bbb9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you, James!",
+     "img": "c3-p02-cd8e275c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The next train is coming.",
+     "img": "c3-p03-eed622ce",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the wrong train too?",
+     "img": "c3-p04-6de05c98",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No, look at the green line.",
+     "img": "c3-p05-7f53ceaa",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can change at one stop.",
+     "img": "c3-p06-5ae97482",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's get on the train.",
+     "img": "c3-p07-4c935ea6",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Keep your bag close.",
+     "img": "c3-p08-dd0d725c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Where do we stop?",
+     "img": "c3-p09-6cb29121",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We get off at the next stop.",
+     "img": "c3-p10-cc498325",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, another blue umbrella!",
+     "img": "c3-p11-6c478ed3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's find that exit.",
+     "img": "c3-p12-42339029",
+     "h": 720
+    }
+   ],
+   "words": [
+    "stop",
+    "train",
+    "next",
+    "wrong",
+    "line",
+    "change",
+    "exit"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the card?",
+     "options": [
+      "Beside a bench",
+      "Inside a train",
+      "At the hotel"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Beside a bench\"."
+    },
+    {
+     "q": "What color is the correct line?",
+     "options": [
+      "Red",
+      "Green",
+      "Yellow"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"No, look at the green line.\""
+    },
+    {
+     "q": "What do they see outside?",
+     "options": [
+      "A dog",
+      "A bus",
+      "An umbrella symbol"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"An umbrella symbol\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What symbol is outside the window?"
+   },
+   "say": {
+    "q": "Ask where to stop.",
+    "a": [
+     "Where do we stop?",
+     "Where do we get off?"
+    ]
+   }
+  },
+  {
+   "title": "The Umbrella Exit",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We need to change here.",
+     "img": "c4-p01-63c707f9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "No, the hotel is near here.",
+     "img": "c4-p02-bdf67c1f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is my map wrong?",
+     "img": "c4-p03-13f9f897",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "No, we can walk.",
+     "img": "c4-p04-ec4780ba",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Which exit do we take?",
+     "img": "c4-p05-88bb405d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The one with the blue umbrella.",
+     "img": "c4-p06-6de2b455",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Here is the station map.",
+     "img": "c4-p07-00617b01",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The umbrella is near our hotel.",
+     "img": "c4-p08-e6f0d223",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the right way?",
+     "img": "c4-p09-4194d227",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Yes, and no more trains!",
+     "img": "c4-p10-3589c604",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, a blue umbrella!",
+     "img": "c4-p11-dbb5590d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "But the shop is closed.",
+     "img": "c4-p12-9bfae058",
+     "h": 810
+    }
+   ],
+   "words": [
+    "change",
+    "map",
+    "wrong",
+    "exit",
+    "station",
+    "right",
+    "train"
+   ],
+   "quiz": [
+    {
+     "q": "How can they reach the hotel?",
+     "options": [
+      "By plane",
+      "By boat",
+      "On foot"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"On foot\"."
+    },
+    {
+     "q": "Which exit do they choose?",
+     "options": [
+      "The umbrella exit",
+      "The right stairs",
+      "The airport exit"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The umbrella exit\"."
+    },
+    {
+     "q": "What is closed?",
+     "options": [
+      "The train",
+      "The shop",
+      "The hotel"
+     ],
+     "answer": 1,
+     "explain": "James says, \"But the shop is closed.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What color is the umbrella?"
+   },
+   "say": {
+    "q": "Ask which exit to take.",
+    "a": [
+     "Which exit do we take?",
+     "Which exit should I take?"
+    ]
+   }
+  }
+ ]
+}

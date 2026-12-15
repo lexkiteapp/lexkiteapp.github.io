@@ -1,16 +1,16 @@
 # API key manager (Admin → Khóa API / API keys)
 
-> TL;DR: Bộ quản lý khóa API (Gemini, Groq, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) trong một kho mã hóa, tự xoay vòng và báo sức khỏe. Gồm thiết lập một lần, lưu trữ, API quản trị /api/keys, cảnh báo, checklist bảo mật.
+> TL;DR: Bộ quản lý khóa API (OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare; Gemini + Groq đã bỏ 14/12/2026) trong một kho mã hóa, tự xoay vòng và báo sức khỏe. Gồm thiết lập một lần, lưu trữ, API quản trị /api/keys, cảnh báo, checklist bảo mật.
 > Đọc khi: thêm/xoay khóa hoặc sửa _keys.js.
 
-Lexkite keeps every provider key (Gemini, Groq, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) in one encrypted pool. Server code picks keys from that pool and rotates them automatically. Admins manage the pool at `https://lexkite.com/admin.html#keys`.
+Lexkite keeps every provider key (OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) in one encrypted pool. Server code picks keys from that pool and rotates them automatically. Admins manage the pool at `https://lexkite.com/admin.html#keys`.
 
 | Piece | File |
 |---|---|
 | Shared pool, rotation, health checks, alerts | `functions/api/_keys.js` |
 | Admin API `POST /api/keys` | `functions/api/keys.js` |
 | Admin panel (lazy-loaded tab) | `web/js/admin-keys.js` (+ the `keys` view in `web/js/admin.js` and a tab button in `web/admin.html`) |
-| Gemini + Workers AI wiring | `functions/api/ai.js` (`geminiCall`, `geminiKeys`, `waiRun`) |
+| Workers AI wiring | `functions/api/_aichain.js` (`runChain`, reports to `env:AI`) |
 | Tests | `scripts/test/keys.mjs` (`npm run test:keys`, part of `npm test`) |
 | Infra registry | `infra/resources.json` → `api-keys` |
 
@@ -23,7 +23,7 @@ Lexkite keeps every provider key (Gemini, Groq, OpenRouter, Anthropic, OpenAI, R
 2. In Cloudflare, go to **Pages → lexkite → Settings → Variables and Secrets (Production)** and add the **secret** `KEYS_ENC_KEY` with that value. Add it to Preview too if you test there.
    - Without wrangler OAuth, use the API token flow: `printf '%s' "$KEY" | CLOUDFLARE_API_TOKEN=$(cat ~/.config/lexkite/cf-token) npx wrangler pages secret put KEYS_ENC_KEY --project-name lexkite`.
 3. Redeploy Pages. The D1 tables are created automatically on first use.
-4. Open **Admin → Khóa API**. Keys from the old Gemini list (D1 `config.gemini_keys`, set from the old Settings dialog) are imported automatically and encrypted. `GEMINI_KEY` and the Workers AI binding show up as read-only `env` rows.
+4. Open **Admin → Khóa API**. Env keys and the Workers AI binding show up as read-only `env` rows. (Gemini and Groq were removed on 14/12/2026: migration v2 in `_keys.js` deletes their rows and the old `config.gemini_keys` list.)
 5. Optional: set `REPORT_NOTIFY_EMAIL` to choose who receives alert emails. Alerts go out through the `MAIL` service binding (`lexkite-mail`).
 
 > **Never lose `KEYS_ENC_KEY`.** If you change or lose it, every stored key becomes unreadable and is skipped (`last_err = decrypt`). Re-add the keys after you rotate it.
@@ -56,8 +56,6 @@ D1 database `lexkite-sync`:
 These keys are listed in the panel but their values never come from the panel:
 
 - **Cloudflare env variables:**
-  - `GEMINI_KEY` → gemini
-  - `GROQ_API_KEY` / `GROQ_KEY` → groq
   - `OPENROUTER_API_KEY` → openrouter
   - `ANTHROPIC_API_KEY` → anthropic
   - `OPENAI_API_KEY` → openai
@@ -67,33 +65,20 @@ These keys are listed in the panel but their values never come from the panel:
 
   Each present variable gets an `env:<VAR>` status row, so its health and usage are tracked. You can disable an env row or change its weight. You cannot delete it. If the variable disappears from env, its row is removed.
 - **Workers AI binding** (`env.AI`): shown as row `env:AI` (provider `cloudflare-ai`). It has no key. The row tracks health and neuron exhaustion.
-- **Legacy Gemini list** (`config.gemini_keys` / `gemini_key`): when `KEYS_ENC_KEY` is set, these keys are imported once, encrypted. Without it they show as in-memory `legacy:` rows.
-  - The plaintext legacy list is **left in place**, because `scripts/video/library.mjs` still reads it.
-  - Deleting a key in the manager also removes it from the legacy list, so it is not imported again.
-  - Keys added in the new manager are **not** visible to `library.mjs`.
-
-## 3. Rotation and health (`_keys.js`)
-
-- **`candidates(env, provider)` / `pick(env, provider)`**
-  - Only keys that are `live`, not cooling down, and have weight above 0 are eligible.
-  - Keys are ordered by **weight × free calls left today** (`cap − uses_today`).
-  - Keys with equal scores take turns (round-robin).
   - Duplicate values (an env key that also exists as a stored key) are tried once.
 - **`report(env, id, 'ok' | 'err', code, { text, retryAfter })`**
   - ok → `uses_today + 1`, `last_ok`, `err_count = 0`, status back to `live`.
-  - 401/403, or Gemini `400 API_KEY_INVALID` → **dead**. A 403 about "location not supported" counts as transient instead.
+  - 401/403, or `400 invalid_api_key` → **dead**. A 403 about "location not supported" counts as transient instead.
   - 429 / 402 / `RESOURCE_EXHAUSTED` / Workers AI 4006 (neurons used up) → **quota**, with a cooldown:
-    - daily quota: until the next reset (midnight Pacific for Gemini, midnight UTC for the others)
+    - daily quota: until the next reset (midnight UTC)
     - per-minute quota: `retryDelay` or `Retry-After`, at least 30 s
-    - otherwise the provider default (Gemini 1 h)
+    - otherwise the provider default cooldown
   - Network error / 5xx → **transient**. After 3 in a row the key cools down for 15 min.
   - When a key becomes unusable and the provider has no usable key left, alerts are checked right away (at most once per 10 min per isolate).
 - **Health check** (`healthCheck`) calls each provider's free endpoint, up to 4 keys at a time. A successful ping does not count toward `uses_today`, and it revives keys marked `dead`.
 
   | Provider | Endpoint |
   |---|---|
-  | Gemini | `GET models/gemini-2.5-flash` (through the US-pinned `lexkite-gemini` Worker) |
-  | Groq | `/openai/v1/models` |
   | OpenRouter | `/api/v1/key` |
   | Anthropic | `/v1/models` |
   | OpenAI | `/v1/models` |
@@ -106,12 +91,11 @@ These keys are listed in the panel but their values never come from the panel:
   - lazily when the panel opens and the last check is older than 6 h (in `waitUntil`)
   - lazily from `/api/ai` traffic when the last check is older than 24 h (in `waitUntil`, at most once per hour per isolate)
 
-### What changed in `ai.js` (same behaviour from the outside)
+### How `/api/ai` uses the pool (14/12/2026)
 
-- `geminiKeys(env)` now returns the pool's Gemini keys that are not disabled or dead. The quota circuit breaker in `_quota.js` still scales the Gemini cap by this count, and still keeps each provider below 80 % of its free tier.
-- `geminiCall` tries the candidates in pick order and reports each result. If every key fails it returns `null`, and `/api/ai` falls back to Workers AI exactly as before.
-- Workers AI calls go through `waiRun`, which reports to `env:AI`. Once the 10k neurons are used up, the row cools down until midnight UTC. While it cools down, `/api/ai` answers with the same 503 the client already handles.
-- The old Gemini dialog in Settings / Services (`geminiStatus` / `geminiSet` / `geminiRemove` in `functions/api/admin.js`) still works. Keys added there are imported into the pool within about 60 s.
+- The chain (`_aichain.js`) only calls Workers AI and reports every result to `env:AI`. Once the neurons are used up (error 4006) the row cools down until midnight UTC; while it cools down `/api/ai` answers 429 `quota.busy` and the client grades on the device.
+- The quota circuit breaker in `_quota.js` keeps Workers AI below 80 % of its free tier (10,000 neurons/day).
+- No Gemini or Groq code is left on the site: `geminiCall`, `geminiKeys`, the Settings/Services Gemini dialog, `keysync`, `lexai` and the `lexkite-gemini` Worker are gone.
 
 ## 4. Admin API (`POST /api/keys`)
 

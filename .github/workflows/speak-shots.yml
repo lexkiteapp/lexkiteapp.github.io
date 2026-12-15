@@ -1,0 +1,35 @@
+# ci-policy: fast-lane – chạy tay + khi đổi chính script/workflow chụp (đường dẫn hẹp); không có việc nặng
+# 🗣️ Ảnh chụp + số đo clip speak/attentive trong bài học (web/cpack/teacher/live.js): 390×844 sáng/tối × Emma/James, trước/giữa/sau + video quay trang + Δ nền/INP/LCP/CLS. 0 credit, artifact 7 ngày.
+name: Speak shots
+on:
+  workflow_dispatch:
+  push:
+    branches: ['speak-shots*']
+  pull_request:
+    paths: ['scripts/test/speak-shots.mjs', '.github/workflows/speak-shots.yml']
+permissions:
+  contents: read
+concurrency:
+  group: speak-shots-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  shots:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: gen-if-needed (luật 18, gọi thẳng script)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/ci/regen-generated.mjs --needed
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Chụp + đo
+        shell: bash
+        run: |
+          bash scripts/ci/pw-shots-setup.sh
+          node scripts/test/speak-shots.mjs web out/speak | tee -a "$GITHUB_STEP_SUMMARY"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: speak-shots, path: out/speak, retention-days: 7 }

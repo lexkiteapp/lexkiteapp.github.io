@@ -1,5 +1,5 @@
 name: Say it like a native – meanings
-# docs/SAY-NATIVE.md: 14-language meanings for the reaction cards via the AI pool (Gemini/Groq pools → CF_POOL → CF account 2, 2 judges of different families),
+# docs/SAY-NATIVE.md: 14-language meanings for the reaction cards via the AI pool (CF_POOL → CF account 2, 2 judges of different families),
 # then build web/data/say.json. 0 Claude tokens.
 # 2/11: NEVER commits to a PR branch (bot head commit = no CI / required-gate stuck – PR #402; stray commit on rebase – PR #410).
 #   branch ≠ main → meanings.json + say.json + ai-pool report = artifact bot-output-say-native + job summary + 1 sticky PR comment;
@@ -64,9 +64,7 @@ jobs:
           LX_IN2: ${{ inputs.redo == 'true' && '--redo' || '' }}
           LX_LINES: ${{ inputs.lines || '40' }}
           LX_MAX: ${{ github.ref == 'refs/heads/main' && '30' || '15' }}   # nhánh PR: 15 phút là đủ cho phần nhánh đổi (chỉ nghĩa còn thiếu); phần còn lại do lượt bù trên main
-          # 01/11: same pool order as lexicon-expand (run 41214894745 failed with only GrabCast + CF account 2): Gemini/Groq free-key pools → cf2 = CF_POOL rotation
-          GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
+          # 01/11: same pool order as lexicon-expand (run 41214894745 failed with only GrabCast + CF account 2): cf2 = CF_POOL rotation (14/12: Groq removed; est.gemini_calls = 0 so the Gemini pool was never used here – dropped from env)
           CF_POOL: ${{ secrets.CF_POOL }}
           CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}   # excluded: never the main account
           VIMG_POOL_SKIP: '0'

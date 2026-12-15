@@ -41,7 +41,10 @@ export const TLP = {
   // ja (japanese-course.md W2b-2/W4b): câu điền từ tự soạn (không sinh bài chia: VERBAL rỗng – đáp án chia nằm trong drills.json), gói ra web/packs/tl/ja (dr/gx/dy, ngoài cpack như px/cl) + web/packs/ja; đề luyện định dạng JLPT W5 (gói x-N<k>.js, nguồn exam-ja.mjs)
   ja: { tl: 'ja', path: true, D: 'content/target/ja/', OUT: 'web/packs/tl/ja/drill/', G: 'JAX', C: { ...JA, TENSES: JA.FORMS }, n: 1, px: true, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true, exam: true },
   // ko (korean-ui-shell.md A0): câu điền từ + nhãn lộ trình (dr/dy ở web/packs/tl/ko/drill), khung bài 3a–3c (shell); gói ngoài cpack. Còn chờ PR sau (cờ noGx/noWd tắt khi dữ liệu vào): gx-<ngôn ngữ> (A4–A9), wd/cd ở web/packs/ko (A1). Đề TOPIK x-* do exam-ko.mjs (kox); cuộc gọi cl.js do calls-pack.mjs; chưa có px.
-  ko: { tl: 'ko', path: true, shell: true, D: 'content/target/ko/', OUT: 'web/packs/tl/ko/drill/', G: 'KOX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true, noGx: true, noWd: true, kox: true },
+  // zh/fi (chinese-course.md, finnish-course.md): chỉ câu điền từ + giải thích sâu gx 15 ngôn ngữ (dr/gx-<ngôn ngữ> ở web/packs/tl/<tl>/drill, ngoài cpack, tải lười); chưa có lộ trình ngày/phát âm/cuộc gọi/đề (PR sau)
+  zh: { tl: 'zh', D: 'content/target/zh/', OUT: 'web/packs/tl/zh/drill/', G: 'ZHX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true },
+  fi: { tl: 'fi', D: 'content/target/fi/', OUT: 'web/packs/tl/fi/drill/', G: 'FIX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true },
+  ko: { tl: 'ko', path: true, shell: true, D: 'content/target/ko/', OUT: 'web/packs/tl/ko/drill/', G: 'KOX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true, kox: true },
 };
 
 function conjItems(pts, T = TLP.es, lvs = LV) {

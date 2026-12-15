@@ -1,0 +1,557 @@
+{
+ "id": "city-s08-e03",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 3,
+ "level": "A1",
+ "title": "The Wrong Entrance",
+ "summary": "Emma walks into the wrong room at the office lobby and has to ask for help to find the right entrance.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-38dcd199",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Ruth": "ama",
+  "Ben": "carlos",
+  "Helen": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Blue Circle",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Where is the entrance?",
+     "img": "c1-p01-f2907e89",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The map shows two doors.",
+     "img": "c1-p02-7f1a78bc",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the right door?",
+     "img": "c1-p03-ea25802c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The yellow square is on the right.",
+     "img": "c1-p04-eb19b5a9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The blue entrance is on the left.",
+     "img": "c1-p05-bd7f6b80",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait! Look at your map.",
+     "img": "c1-p06-a4e8ed95",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can find the desk.",
+     "img": "c1-p07-384713a9",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Please wait here.",
+     "img": "c1-p08-6715f770",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the interview desk?",
+     "img": "c1-p09-31a29358",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "No. This is the wrong entrance.",
+     "img": "c1-p10-b2076039",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh! Am I a parcel now?",
+     "img": "c1-p11-023c3020",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Follow me to the door.",
+     "img": "c1-p12-c8d07638",
+     "h": 720
+    }
+   ],
+   "words": [
+    "entrance",
+    "map",
+    "door",
+    "right",
+    "left",
+    "wait",
+    "desk",
+    "wrong",
+    "follow"
+   ],
+   "quiz": [
+    {
+     "q": "Which symbol is above the wrong entrance?",
+     "options": [
+      "Blue circle",
+      "Yellow square",
+      "Red star"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Blue circle\"."
+    },
+    {
+     "q": "What is inside the blue lobby?",
+     "options": [
+      "Beds",
+      "Parcels",
+      "Books"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Parcels\"."
+    },
+    {
+     "q": "Who helps Emma leave?",
+     "options": [
+      "Helen",
+      "Ruth",
+      "Leo"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Leo\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What symbol marks the delivery entrance?"
+   },
+   "say": {
+    "q": "Say this in English: Where is the entrance?",
+    "a": [
+     "Where is the entrance?"
+    ]
+   }
+  },
+  {
+   "title": "The Yellow Square",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Go right at the entrance.",
+     "img": "c2-p01-a573f294",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that the right door?",
+     "img": "c2-p02-eb3cc1c3",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Yes. Follow the yellow square.",
+     "img": "c2-p03-f91da419",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My map makes sense now.",
+     "img": "c2-p04-cb06e07a",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "Hello. Please wait at the desk.",
+     "img": "c2-p05-e8aec364",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the interview room?",
+     "img": "c2-p06-86cffc30",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "It is on the second floor.",
+     "img": "c2-p07-8e2faf04",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the lift?",
+     "img": "c2-p08-fa443821",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "Go left for the lift.",
+     "img": "c2-p09-c3e4dc7f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Are those the stairs?",
+     "img": "c2-p10-bb6ae51f",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "Yes. The stairs are on the right.",
+     "img": "c2-p11-bf458464",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you. I am early.",
+     "img": "c2-p12-7926a89c",
+     "h": 720
+    }
+   ],
+   "words": [
+    "entrance",
+    "right",
+    "door",
+    "follow",
+    "map",
+    "desk",
+    "wait",
+    "floor",
+    "lift",
+    "left"
+   ],
+   "quiz": [
+    {
+     "q": "Which symbol marks the correct entrance?",
+     "options": [
+      "Yellow square",
+      "Blue circle",
+      "Red star"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Yes. Follow the yellow square.\""
+    },
+    {
+     "q": "Which floor is the interview on?",
+     "options": [
+      "First",
+      "Second",
+      "Ground"
+     ],
+     "answer": 1,
+     "explain": "Ruth says, \"It is on the second floor.\""
+    },
+    {
+     "q": "Where are the stairs?",
+     "options": [
+      "Left",
+      "Outside",
+      "Right"
+     ],
+     "answer": 2,
+     "explain": "Ruth says, \"Yes. The stairs are on the right.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What symbol matches the correct entrance?"
+   },
+   "say": {
+    "q": "Say this in English: Where is the lift?",
+    "a": [
+     "Where is the lift?"
+    ]
+   }
+  },
+  {
+   "title": "Up or Down",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this the lift?",
+     "img": "c3-p01-f4b20ed0",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Yes, but please wait.",
+     "img": "c3-p02-53d19cfa",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is something wrong?",
+     "img": "c3-p03-86f0a2c0",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "The lift needs a check.",
+     "img": "c3-p04-504e3be0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I use the stairs?",
+     "img": "c3-p05-4198ca2e",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Yes. Follow the yellow rail.",
+     "img": "c3-p06-febd31a7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Which floor is this?",
+     "img": "c3-p07-357cb849",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "This is the first floor.",
+     "img": "c3-p08-7bc59932",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "One more floor. I can do that.",
+     "img": "c3-p09-27297bfb",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Go left at the top.",
+     "img": "c3-p10-cf5a2e25",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the wrong door again?",
+     "img": "c3-p11-f9bd6c70",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "No. Your room has a yellow square.",
+     "img": "c3-p12-b556543d",
+     "h": 720
+    }
+   ],
+   "words": [
+    "lift",
+    "wait",
+    "wrong",
+    "follow",
+    "floor",
+    "left",
+    "door",
+    "rail"
+   ],
+   "quiz": [
+    {
+     "q": "Why does Emma avoid the lift?",
+     "options": [
+      "It needs a check",
+      "It is full",
+      "It is too small"
+     ],
+     "answer": 0,
+     "explain": "Ben says, \"The lift needs a check.\""
+    },
+    {
+     "q": "What color is the rail?",
+     "options": [
+      "Blue",
+      "Yellow",
+      "Pink"
+     ],
+     "answer": 1,
+     "explain": "Ben says, \"Yes. Follow the yellow rail.\""
+    },
+    {
+     "q": "Which way at the top?",
+     "options": [
+      "Right",
+      "Down",
+      "Left"
+     ],
+     "answer": 2,
+     "explain": "Ben says, \"Go left at the top.\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What color is the stair rail?"
+   },
+   "say": {
+    "q": "Say this in English: Can I use the stairs?",
+    "a": [
+     "Can I use the stairs?"
+    ]
+   }
+  },
+  {
+   "title": "The Closed Folder",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Here is the yellow door.",
+     "img": "c4-p01-1e55e2dd",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Yes. Please wait by the desk.",
+     "img": "c4-p02-d4c027a8",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the right floor?",
+     "img": "c4-p03-2a9f9e78",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Yes. You are in the right place.",
+     "img": "c4-p04-d424a4d3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I took the wrong entrance first.",
+     "img": "c4-p05-8828554a",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "That happens. You are early.",
+     "img": "c4-p06-f9707679",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can wait here.",
+     "img": "c4-p07-e6fce5f1",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Emma? Please follow me.",
+     "img": "c4-p08-9ad0c2c7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Good morning. I am ready.",
+     "img": "c4-p09-74b417d9",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Please take a chair.",
+     "img": "c4-p10-402c8d2d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is that folder for me?",
+     "img": "c4-p11-664ea913",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Yes. First, let's talk.",
+     "img": "c4-p12-c17d11a9",
+     "h": 720
+    }
+   ],
+   "words": [
+    "door",
+    "desk",
+    "wait",
+    "right",
+    "floor",
+    "entrance",
+    "wrong",
+    "follow"
+   ],
+   "quiz": [
+    {
+     "q": "Is Emma late?",
+     "options": [
+      "No, she is early",
+      "Yes",
+      "Nobody knows"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"No, she is early\"."
+    },
+    {
+     "q": "Who opens the meeting room?",
+     "options": [
+      "Leo",
+      "Helen",
+      "Ben"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Helen\"."
+    },
+    {
+     "q": "What is on the table?",
+     "options": [
+      "Blue cup",
+      "Red bag",
+      "Yellow folder"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Yellow folder\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What color is the closed folder?"
+   },
+   "say": {
+    "q": "Say this in English: I am ready.",
+    "a": [
+     "I am ready."
+    ]
+   }
+  }
+ ]
+}

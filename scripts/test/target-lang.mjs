@@ -218,7 +218,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   for (const tl of fs.readdirSync('content/target')) for (const c of coreFiles(tl)) if (fs.existsSync(reportFile(c))) ok(Array.isArray(readReport(c).rejected || []), 'báo cáo hỏng ' + c);
   const sc = structuredClone(deck); sc.words[0].gl.ja = 'casa'; sc.words[1].gl.vi = sc.words[1].word; const e3 = validate(sc);
   ok(e3.some(e => /ja sai chữ viết/.test(e)) && e3.some(e => /nghĩa vi = nguyên từ/.test(e)), 'cổng bắt nghĩa sai chữ viết + vi = nguyên từ');
-  ok(/lexai: 0/.test(gsrc), 'gen.mjs không đi tuyến /api/lexai (chế độ cùng tên = lời nhắc tiếng Anh)');
+  ok(!/lexai|gemini/i.test(gsrc.replace(/\/\/.*$/gm, '')) && /budget: \{ cf2:/.test(gsrc), 'gen.mjs chỉ đi tuyến cf2 (Gemini/lexai đã bỏ 14/12/2026; chế độ cùng tên = lời nhắc tiếng Anh)');
   ok(/w\.plural !== undefined && !pl\.has/.test(rd('scripts/target/wikt-check.mjs')), 'wikt-check: chỉ so số nhiều khi mục có plural (pt không có → không loại nhầm danh từ)');
   const tc = rd('.github/workflows/target-content.yml'); ok(!/git push/.test(tc) && ['tl_ipa_fill.py', 'wikt-check.mjs', 'conj-check.mjs', 'lt-up.sh', 'actions/bot-output', 'timeout-minutes', 'concurrency'].every(k => tc.includes(k)) && rd('scripts/ci/lt-up.sh').includes('languagetool'), 'target-content.yml: LT (lt-up.sh) + IPA espeak + Wiktionary + chia động từ + lô ra bot-output, không git push');
   // bảng giọng lượt mẫu: es = ef_dora/em_alex, espeak es-419, Whisper small, seseo; workflow chung có nhãn word-audio-es
@@ -443,6 +443,16 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   let thr = 0; try { c({ word: '猫', kana: 'ねこ', vclass: 'godan' }); } catch { thr = 1; } ok(thr, 'godan không tận cùng hàng u → lỗi (không đoán)');
   ok(/conj-ja-check\.mjs/.test(rd('.github/workflows/target-content.yml')), 'target-content: kiểm chéo chia ja ↔ Wiktionary trên PR'); }
 
+// W3 ko: bài phát âm (content/target/ko/pron.json) – IPA SINH từ chữ Hàn (ko-hangul.mjs), gói px khớp nguồn, đủ 15 ngôn ngữ, ví dụ giữ nguyên chữ Hàn
+{ const P = await import('../target/px-lib.mjs'), pr = readJSON('content/target/ko/pron.json'), HG = /[\u3131-\u318e\uac00-\ud7a3]/, VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i;
+  ok(pr.topics.map(t => t.id).join() === P.TLX.ko.topics.join() && pr.topics.length === 8, 'ko pron: 8 chủ đề đúng thứ tự');
+  const src = P.buildPx('ko'); ok(src.topics.length === 8 && src.GX_LANGS.length === 15 && src.topics.every(t => t.e.every(x => x[1])), 'buildPx ko: 8 chủ đề, IPA sinh từ chữ Hàn, 15 ngôn ngữ');
+  let miss = [];
+  for (const l of src.GX_LANGS) { const d = readJSON(`content/target/ko/px/${l}.json`);
+    for (const k of P.PX_UI) if (!d.ui[k] || (l !== 'vi' && VN.test(d.ui[k]))) miss.push(`${l}.ui.${k}`);
+    for (const t of pr.topics) { const x = d.tp[t.id]; if (!x || !x.t || !x.x) miss.push(`${l}.tp.${t.id}`); else if (l !== 'vi' && VN.test(x.t + x.x)) miss.push(`${l}.tp.${t.id} lẫn tiếng Việt`); else if (!HG.test(x.x)) miss.push(`${l}.tp.${t.id} mất chữ Hàn`); } }
+  ok(!miss.length, 'ko px: đủ 15 ngôn ngữ × 8 chủ đề + 15 nhãn, ví dụ tiếng Hàn giữ nguyên' + (miss.length ? ': ' + miss.slice(0, 6).join(', ') : ''));
+  try { execFileSync(process.execPath, ['scripts/target/px-pack.mjs', 'ko', '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, 'web/packs/tl/ko/px* lệch nguồn: ' + String(e.stderr)); } }
 // W3 ja: bài phát âm (content/target/ja/pron.json) – cặp tối thiểu KHÁC âm hoặc KHÁC cao độ, IPA + dấu hạ SINH từ kana, gói px khớp nguồn, đủ 15 ngôn ngữ, ví dụ giữ nguyên chữ Nhật
 { const J = await import('../target/ja-kana.mjs'), P = await import('../target/px-lib.mjs'), pr = readJSON('content/target/ja/pron.json'), R = pr.read, VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i;
   ok(pr.topics.map(t => t.id).join() === P.TLX.ja.topics.join() && pr.topics.length === 8, 'ja pron: 8 chủ đề đúng thứ tự');

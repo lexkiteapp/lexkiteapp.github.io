@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 // không đổi), sc = mô tả hình (người, việc, nơi; không chữ/biển/màn hình chữ), cap = chú thích ngắn trung tính cho giám khảo CLIP.
 // Không có câu vẽ được → skip → nghĩa đó dùng ô khái niệm chữ (concept.mjs họ 'type') thay vì ảnh gây hiểu lầm.
 //   node scripts/vocab-img/scene.mjs --pilot [--n 60] [--fn 20]          → in {items, scene, concept} (chọn tất định, rải đều cấp/loại từ)
-//   node scripts/vocab-img/scene.mjs --cards --keys keys.json --write   → viết thẻ cảnh còn thiếu (ai-pool: GrabCast Cloudflare → GrabCast Gemini/Groq → tk2)
+//   node scripts/vocab-img/scene.mjs --cards --keys keys.json --write   → viết thẻ cảnh còn thiếu (ai-pool: cf2 → GrabCast Cloudflare)
 //   node scripts/vocab-img/scene.mjs --dry --keys keys.json             → in prompt
 import fs from 'fs';
 import path from 'path';
@@ -174,8 +174,8 @@ export const CARD_TRIES = 3;   // thẻ trượt cổng → viết lại NGAY tr
 // Nay như hàng chờ ảnh: hỏng → nghỉ VIMG_QUEUE_RETRY_DAYS ngày (badAt), hết hạn → viết lại TỪ ĐẦU (cùng cổng sceneOk, cùng giám khảo).
 export const CARD_DEAD = 3;
 export const cardResting = (c, now = Date.now(), env = process.env) => !!c && (c.e4bad || 0) >= CARD_DEAD && !!c.badAt && (now - Date.parse(c.badAt)) / 864e5 < +(env.VIMG_QUEUE_RETRY_DAYS ?? 2);
-// thẻ văn bản: kho Groq/Gemini miễn phí TRƯỚC (GROQ_POOL/GEMINI_POOL – xoay khoá, 429 → khoá kế), cf2 (neuron CF dành cho VẼ) chỉ khi hai kho kia không trả lời
-export const CARD_CHAIN = ['groq', 'gem', 'gc-groq', 'gc-gemini', 'cf2', 'gc-cf'];
+// thẻ văn bản: Workers AI kho CF_POOL (cf2) rồi GrabCast Cloudflare (gc-cf, chỉ khi AI_POOL_CF_TEXT=1) – Gemini/Groq đã bỏ 14/12/2026
+export const CARD_CHAIN = ['cf2', 'gc-cf'];
 const esc = x => String(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 /** dạng của từ: chính nó, số nhiều, -ing/-ed, gốc bỏ -e/-y (cap 'hunting' cho hunter vẫn là gọi tên từ) */
 export function wordRe(w) {

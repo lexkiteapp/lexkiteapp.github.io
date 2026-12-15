@@ -5,6 +5,33 @@
 Điểm ưu tiên P (0–10) = 2 × tác động (1–5, tới mức "ngang Cambridge/Duolingo") ÷ công sức (1–5). Gap = en − tl (hoặc "—" nếu không so được). Tên mục khác trục: ja N5..N1 ≙ A1..C1; ko TOPIK 1..6 ≙ A1..C2 (`topik` 1–2 = TOPIK I, 3–6 = TOPIK II).
 Đo bằng: S = `reports/content-stats.json` (en, do `scripts/test/content-check.mjs --json`), SC = `content/pipeline/SCORE.md` (`npm run content:score`), nút lệnh node nhẹ đọc `content/target/{ja,ko}/*` (ghi ở từng bảng).
 
+## 0. Cập nhật 14/12/2026 – số đo mới (main sau #4198; thay các số cũ ở §1–§5 khi mâu thuẫn)
+Đo bằng node/python đọc thẳng tệp (lệnh ở cuối bảng). en = `reports/content-stats.json` (SC). Khoảng cách = en − tl; "tiến" = so với bảng 06/12.
+| # | Vùng | en | ja | ko | Ghi chú / tiến | Cần ChatGPT? |
+|---|---|---|---|---|---|---|
+| 1 | Đọc hiểu đoạn (đề) | 2.700 câu | 163 đoạn · 248 câu (N3 lô 5, N2 lô 7, N1 lô 5; 0 → 248) | 50 đoạn · 103 câu (TOPIK II ×5 lô) | ja: kho Aozora đã dùng hết đoạn N1 vừa/dài, cần tác giả mới; ko: soạn gốc (không vướng bản quyền) | Không |
+| 2 | Nghe (đề) | 2.270 | 120 câu chép chính tả (24/cấp); chưa nghe-hiểu | 60 câu soạn, CHƯA đóng gói, chưa audio (giọng Supertonic F1/M1 đã chốt) | không đổi | Không (audio = CI) |
+| 3 | Từ vựng (mục) | 9.634 | 3.619 (gap 6.015) | 2.878 (gap 6.756; A1 526 · A2 1.406 · B1 588 · B2 298 · C1 49 · C2 11) | không đổi từ 06/12; ko B2/C1 mỏng nhất | Nên (ChatGPT duyệt nghĩa ×15) |
+| 4 | Ngữ pháp: điểm · cloze | 300 điểm; 2.072 trắc nghiệm | 302 · 1.812 | 260 · 1.560 (180 → 260 điểm; cloze 540 → 1.560) | ko tăng 80 điểm từ 06/12 (6 cloze/điểm, ngang ja); ko còn thiếu 42 điểm so với ja, C1 chỉ 25 (ja 39) | Duyệt cloze |
+| 5 | Giải thích sâu ≥400 ký tự · "vì sao sai" (ow) | 230/230 | 40/302 · ow 10/302 | 260/260 · ow 260/260 | ja CÒN 262 điểm chưa sâu, chưa ow ×15 ngôn ngữ = khoảng cách lớn nhất về chất lượng giải thích | Không (Opus/Sonnet) |
+| 6 | Gói app (word json, `gx-*.js`, `px-*.js`, ngày `dy`) | đủ | word 15/15 · gx 16/16 · px 16/16 · dy 16/16 | word 0 · gx 0 · px 0 · dy 16/16 | `ready:false` cả ja và ko (`web/js/target.js`) | Không (kỹ thuật) |
+| 7 | Bảng chữ (kana / Hangul) | – | kana + kanji N5–N1 | chưa có màn Hangul (chỉ `pron.json`, `ko-hangul.mjs`) | – | Không |
+| 8 | Cuộc gọi AI / roleplay | 60 | 24 | 25 | 40 tình huống Play & Speak dùng chung en | Không |
+| 9 | Truyện có câu hỏi | 36 | 0 | 0 | cần truyện gốc ngắn theo cấp | Không |
+| 10 | Viết · Nói (đề) | ≈ 480 · 300 | 20 · 20 | 8 · 0 | chấm máy chưa có cho ko | Không |
+| 11 | UI (path-ui, hiện đề) | đủ | có | có (`path-ui.json`) | – | – |
+Lệnh đo: node/python đọc `content/target/<tl>/core-*.json` (`jlpt`/`topik`), `grammar-inventory.json`, `drills.json`, `gx/en.json` (`x` ≥400; `ow`), `content/exams/{ja,ko}/…`, `web/packs/tl/<tl>/`.
+
+### Thứ tự lấp (khoảng cách lớn nhất trước, ưu tiên việc KHÔNG cần ChatGPT)
+1. **ja giải thích sâu + ow** (262 điểm): quy trình ko lô 21–27 (EN → Opus giải mù cloze → dịch ×14), lô 30 điểm/PR.
+2. **Đọc hiểu**: ja N2/N1 với tác giả mới (Aozora; 岡本綺堂, 幸田露伴, 国木田独歩 …); ko TOPIK II soạn gốc 10 đoạn/lô.
+3. **ko ngữ pháp** tiếp (C1 25 → ≥39 như ja; lô 28+).
+4. **Gói ko** (word/gx/px json) để bật cờ — việc kỹ thuật CI, không tốn token nội dung.
+5. **Nghe ko**: đóng gói 60 câu + audio Supertonic (CI).
+6. **Từ vựng ko B2/C1** (298/49) và ja N1/N2: cần ChatGPT duyệt nghĩa ×15.
+7. Truyện gốc ja/ko; roleplay ja/ko lên 60.
+Gói ChatGPT đã chuẩn bị: `LexKite_KO_cloze_fix.zip` (cloze ko lô 21–26: 312 câu, 3 phần × 104 dòng; trả JSON "chỉ mục đổi").
+
 ## 1. Từ vựng (số mục/cấp)
 Lệnh ja/ko: node đếm `words[]` mọi `content/target/<tl>/core-NN.json` theo `jlpt`/`topik` (cả hai 100 % `reviewed`). en: S "Từ vựng (mục)".
 | Cấp | en | ja | ko | gap ja | gap ko | P |

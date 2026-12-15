@@ -272,7 +272,7 @@
   function mountToday(d, k, lost, mood) {
     k = k || (DSK() && ST2['today-desk'] ? 'today-desk' : 'today');
     const root = ST2.mount(view, k, d, null);
-    sayIn(root, d.say, lost, mood);
+    sayIn(root, d.say, lost, mood, !!(d.p && d.p.left === 0 && /^[1-9]\d*\//.test(d.p.done || '')));
     if (ST2.shell) root.insertAdjacentHTML('beforeend', ST2.shell(Object.assign({ hdr: ST2.hdr(), tabs: ST2.tabs('home') }, d)).nav);
     if (k === 'today-desk') { const lb = document.getElementById('langBtn'); if (lb && lb.offsetParent) root.querySelectorAll('[data-act="lang"]').forEach(x => x.remove()); }
     prune(root); langBtn(root); headBtns(root);
@@ -415,12 +415,13 @@
   // Bong bóng Hôm nay = TeacherBubble (docs/specs/teacher-bubble.md)
   // chỗ giữ nút 🔊 của TeacherBubble: cùng dấu chân dòng với .tb-snd (44 px + lề trái 2 px, cao dòng 16 px nhờ lề âm -14 px) – cổng teacher-bubble.mjs đọc đúng hằng này
   const TB_SLOT = '<span class="tb-snd-slot" aria-hidden="true" style="display:inline-block;width:46px;height:16px;vertical-align:middle"></span>';
-  function sayIn(root, say, lost, mood) {
+  function sayIn(root, say, lost, mood, dayDone) {
     const p = [...root.querySelectorAll('p')].find(x => x.textContent.trim() === say); if (!p || !App.loadScript) return;
     App.loadScript('js/teacher-mood.js').then(() => { if (lost && window.TeacherMood) TeacherMood.emit('streakLost', { n: lost }); }).catch(() => {});
     p.style.visibility = 'hidden'; // chờ module nạp rồi mới hiện (không nháy chữ đầy → trống → gõ)
     p.insertAdjacentHTML('beforeend', TB_SLOT); // giữ chỗ nút 🔊 ngay từ khung đầu → gắn bong bóng không xuống dòng/xô bố cục (CLS 0)
     App.loadScript('js/teacher-bubble.js').then(() => window.TeacherBubble && TeacherBubble.attach({ root, textEl: p, slotEl: root.querySelector('[data-tch] .tslot'), who: 'ama', text: say, mood, key: 'today' })).catch(() => {}).finally(() => { p.style.visibility = ''; });
+    if (window.TPhoto && TPhoto.on()) setTimeout(() => App.loadScript('js/teacher-hello.js').then(() => window.TeacherHello && TeacherHello.auto(root.querySelector('[data-tch] .tslot'), { dayDone, lost })).catch(() => {}), 1200); // giáo viên ảnh vẫy chào MỘT LẦN/ngày (clip trên nền thẻ; cờ tmotion; thiếu/chậm → ảnh tĩnh)
   }
 
   // ---------- CSS (chỉ khi cờ bật) ----------

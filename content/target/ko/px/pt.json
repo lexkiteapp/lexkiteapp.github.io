@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Pronúncia do coreano",
+  "pk": "Escolha um som para praticar",
+  "ex": "Ouça exemplos",
+  "pp": "Pares mínimos",
+  "dc": "Ditado",
+  "sy": "Fale",
+  "qp": "Que palavra você ouve?",
+  "qd": "Digite o que você ouve",
+  "qs": "Toque no microfone e diga a palavra",
+  "mic": "Toque para falar",
+  "hd": "Entendi: “{h}”",
+  "rt": "Não entendi. Tente de novo.",
+  "sk": "Pular",
+  "nm": "Sem microfone aqui. Pratique com pares ou ditado.",
+  "tp": "Dica"
+ },
+ "tp": {
+  "batchim": {
+   "t": "Consoantes finais (batchim)",
+   "x": "No fim da sílaba, as consoantes coreanas não são soltas e restam apenas sete sons: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ. Assim, 낮, 낟, 낫 e 낯 terminam todas no mesmo som ㄷ, e 밖 termina em ㄱ: 밥, 낮, 밖, 부엌, 옷, 꽃. Interrompa o som sem soltar ar."
+  },
+  "tense": {
+   "t": "Simples, tensa e aspirada",
+   "x": "O coreano tem três séries de oclusivas que os falantes de português costumam confundir: a simples ㄷ, a tensa ㄸ (sem ar, garganta apertada) e a aspirada ㅌ (forte sopro de ar). 달, 딸, 탈 são três palavras diferentes, assim como 불, 뿔, 풀. Segure uma folha de papel diante dos lábios: ela só deve se mexer com ㅌ, ㅍ, ㅋ, ㅊ."
+  },
+  "vowel-eo-o": {
+   "t": "ㅓ versus ㅗ",
+   "x": "ㅓ é aberta e relaxada, com a mandíbula baixa e os lábios sem arredondar, um pouco como o “â” de “cama” em “Ana”. ㅗ é fechada, com os lábios arredondados, como o “ô” de “avô”, mas mais curta. 거기 (ali) e 고기 (carne), 벌 e 볼 diferem só nesta vogal, então preste atenção ao arredondamento dos lábios."
+  },
+  "liaison": {
+   "t": "Ligação com a sílaba seguinte",
+   "x": "Quando uma sílaba terminada em consoante é seguida por uma sílaba que começa com vogal, a consoante passa para a frente e é pronunciada como início da sílaba seguinte: 음악 soa como 으막, 꽃이 como 꼬치, 밥을 como 바블, 한국어 como 한구거. A grafia não muda, então ouça a ligação."
+  },
+  "nasalization": {
+   "t": "Assimilação nasal",
+   "x": "Antes de ㄴ ou ㅁ, as finais ㄱ, ㄷ e ㅂ viram nasais ㅇ, ㄴ e ㅁ: 국물 soa como 궁물, 먹는 como 멍는, 입니다 como 임니다, 한국말 como 한궁말. Além disso, ㄹ depois de ㅁ ou ㅇ vira ㄴ, como em 심리 → 심니. O nariz fica aberto durante todo o som."
+  },
+  "tensification": {
+   "t": "Tensificação após oclusivas",
+   "x": "Depois de um som final ㄱ, ㄷ ou ㅂ, as consoantes simples ㄱ, ㄷ, ㅂ, ㅅ, ㅈ no início da sílaba seguinte tornam-se tensas: 학교 soa como 학꾜, 국밥 como 국빱, 먹고 como 먹꼬, 식당 como 식땅. O som tenso é escrito na forma simples, então memorize a regra, não a grafia."
+  },
+  "h-sound": {
+   "t": "O ㅎ fraco",
+   "x": "Entre sons sonoros, o ㅎ é muito fraco ou mudo, e um ㅎ final se funde com a consoante seguinte: 좋아요 soa como 조아요, 많이 como 마니, 좋다 como 조타, 놓고 como 노코. O ㅎ junto a ㄱ, ㄷ, ㅈ os torna aspirados (ㅋ, ㅌ, ㅊ), com um sopro suave."
+  },
+  "palatalization-l": {
+   "t": "Palatalização e ㄹ",
+   "x": "Antes da vogal 이 numa fronteira de morfema, ㄷ e ㅌ viram ㅈ e ㅊ: 같이 soa como 가치, 굳이 como 구지, 해돋이 como 해도지. Além disso, ㄹ é uma batida rápida entre vogais, mas ㄹㄹ é um l longo, e ㄴ ao lado de ㄹ vira ㄹ: 신라 → 실라, 설날 → 설랄, 칼날 → 칼랄."
+  }
+ }
+}

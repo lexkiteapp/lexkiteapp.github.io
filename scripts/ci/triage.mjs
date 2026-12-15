@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { isQuota } from './quota-skip.mjs';
+import { ghFetch } from './gh-api.mjs';   // R3: một client (chờ hạn mức, thử lại 5xx, đếm quota)
 
 export const LABEL = 'ci-failure';
 const REAL_RE = /AssertionError|SyntaxError|TypeError|ReferenceError|ModuleNotFoundError|ImportError|Cannot find module|ERR_MODULE_NOT_FOUND|Permission denied \(publickey\)|cannot pull with rebase|unstaged changes|npm ERR!|not ok \d|✗ [^\n]*(horizontal overflow|vi-lint)|thiếu secret|Invalid workflow file|No such file or directory|command not found|Unexpected token|is not defined|is not a function/;
@@ -138,7 +139,7 @@ async function videoSummary(now) { // latest news-auto run (24 h) -> artifact vi
 // ---------- GitHub API ----------
 const REPO = process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io';
 const API = (process.env.GITHUB_API_URL || 'https://api.github.com') + '/repos/' + REPO;
-async function gh(path, { method = 'GET', body, raw = false, accept, fetcher = fetch } = {}) {
+async function gh(path, { method = 'GET', body, raw = false, accept, fetcher = ghFetch } = {}) {
   const r = await fetcher(path.startsWith('http') ? path : API + path, { method, headers: { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN, Accept: accept === 'raw' ? 'application/vnd.github.raw' : 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'lexkite-ci-triage', ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined });
   if (!r.ok && r.status !== 404) throw new Error(`GitHub ${method} ${path.slice(0, 80)} → ${r.status}${[401, 403, 409].includes(r.status) ? ' ' + String(await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 140) : ''}`);   // 06/11: 403/409 của DELETE/cancel không kèm lý do → không biết vì sao 17 lượt không gỡ được
   if (r.status === 404) return null;

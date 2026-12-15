@@ -1,4 +1,4 @@
-# Mở rộng kho từ tới 20k (docs/LEXICON.md §Mở rộng 20k) – việc nền `lexicon-expand` (infra/jobs.json, thuê gemini).
+# Mở rộng kho từ tới 20k (docs/LEXICON.md §Mở rộng 20k) – việc nền `lexicon-expand` (infra/jobs.json).
 # SOURCE-FIRST (24/10): nghĩa/def WordNet (AI chỉ viết lại gloss) · ví dụ Tatoeba + Wiktionary · dịch bảng Wiktionary theo nghĩa · CEFR-J/Octanove · AI chỉ chấm + lấp chỗ trống → 2 giám khảo khác họ + dịch ngược → cổng.
 # Thông lượng (10/2026): 2.400 từ/ngày ≈ 6.700 lượt GrabCast (≤ 270/phút của ai-pool, trần AI_POOL_GC_MAX 20.000) ≈ 60 phút (concurrency 8 – 16 làm GrabCast 500).
 # Đạt → content/lexicon/expand/pending (CHƯA xuất; lô ngày trước được soát mẫu tự động – audit.mjs – rồi promote.mjs); trượt → content/qa/review-queue/<lô>.json.gz. Tự đỏ khi 0 mục đạt.
@@ -15,7 +15,6 @@ on:
       audit: { description: 'Chỉ soát THỬ lô chờ <lô> bằng audit.mjs (pilot, không xuất, không ghi)', default: '' }
       n: { description: 'Số từ MỚI lượt này (+ từ làm lại ở content/lexicon/expand/retry)', default: '' } # trống = biến repo LX_N (30/10: mặc định '2400' đè LX_N=600 → lượt 2.400 mục)
       pilot: { description: 'Pilot: rải đều dải tần suất (1 = có)', default: '0' }
-      calls: { description: 'Trần số lần gọi /api/lexai (Gemini kho Lexkite – 26/10 rỗng; > 0 chỉ khi kho có khóa VÀ thêm gemini vào resources ở infra/jobs.json)', default: '0' }
       batch: { description: 'Mã lô (trống = ngày)', default: '' }
       neurons: { description: 'Trần neuron kho CF_POOL lượt này (ai-pool cf2; 4006 → tài khoản kế)', default: '600000' }
       retry: { description: 'Làm lại danh sách retry trước (0 = lượt kiểm nhỏ, bỏ qua)', default: '1' }
@@ -67,7 +66,7 @@ jobs:
     if: ${{ needs.plan.outputs.idle != '1' }}
     strategy: { fail-fast: false, max-parallel: 6, matrix: { shard: '${{ fromJSON(needs.plan.outputs.shards) }}' } }
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
-    timeout-minutes: 200   # 30/10 đo pilot 9: ~14 s/từ (Gemini 3.x chậm) → LX_N 600 ≈ 140 phút
+    timeout-minutes: 200   # 30/10 đo pilot 9: ~14 s/từ (chậm) → LX_N 600 ≈ 140 phút
     steps:
       - uses: actions/checkout@v4
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}', ref: '${{ github.ref }}' }   # 31/10: lượt chờ hàng đợi (concurrency) phải lấy main MỚI lúc chạy, không phải SHA lúc xếp hàng (run 41178484346 làm lại retry cũ + xung đột khi lưu)
@@ -80,7 +79,7 @@ jobs:
         if: ${{ matrix.shard == 0 }}   # 08/11: shard > 0 đi cùng thuê của lượt (shard 0) – không gọi điều phối thêm
         env: { LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}' }
         run: node scripts/jobs/lease.mjs acquire lexicon-expand ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
-      # 08/11 (no-prod-hosts: việc ci-filler bơm được): sau khi thuê, chặn DNS host prod – AI đi thẳng kho CF_POOL/GROQ_POOL/GEMINI_POOL, /api/lexai (calls 0) không bị gọi
+      # 08/11 (no-prod-hosts: việc ci-filler bơm được): sau khi thuê, chặn DNS host prod – AI đi thẳng kho CF_POOL, không bị gọi
       - uses: ./.github/actions/no-prod
       - name: Nguồn miễn phí (wordfreq CC BY-SA 4.0 · WordNet · CMUdict BSD-2 · LDNOOBW CC BY 4.0)
         if: ${{ steps.lease.outputs.skip != '1' }}
@@ -147,7 +146,7 @@ jobs:
         run: node scripts/lexicon/expand/job.mjs --count --extra "$RUNNER_TEMP/voa.tsv" --candidates "$RUNNER_TEMP/candidates.json" --gpl "$RUNNER_TEMP/gpl.json" --viwk "$RUNNER_TEMP/viwk.json" --cmu "$RUNNER_TEMP/cmu.dict" --britfone "$RUNNER_TEMP/britfone.csv" --tatoeba "$RUNNER_TEMP/tatoeba.tsv" --bad "$RUNNER_TEMP/bad.txt"
       - name: Sinh + 2 giám khảo + cổng
         if: ${{ steps.lease.outputs.skip != '1' && github.event.inputs.audit == '' && github.event.inputs.count != '1' }}
-        env:  # ai-pool (scripts/lib/ai-pool.mjs): Gemini kho Lexkite (nếu còn khóa) → cf2 = kho CF_POOL xoay vòng (gpt-oss-120b soạn/giám khảo A, llama-3.3-70b giám khảo B) 
+        env:  # ai-pool (scripts/lib/ai-pool.mjs): cf2 = kho CF_POOL xoay vòng (gpt-oss-120b soạn/giám khảo A, llama-3.3-70b giám khảo B) 
           LX_IN1: ${{ github.event.inputs.n }}
           LX_IN2: ${{ github.event.inputs.pilot }}
           LX_IN3: ${{ github.event.inputs.retry }}
@@ -155,12 +154,8 @@ jobs:
           LX_IN5: ${{ github.event.inputs.batch }}
           LX_IN6: ${{ github.event.inputs.words }}
           LX_IN7: ${{ github.event.inputs.neurons || '600000' }}
-          LX_IN8: ${{ github.event.inputs.calls || '0' }}
           # 26/10: GrabCast hỏng (500) → bỏ GRABCAST_AI_KEY. Chủ cho dùng MỌI tài khoản kho (VIMG_POOL_SKIP 0); không bao giờ tài khoản chính (CF_ACCOUNT_1 để loại).
           CF_POOL: ${{ secrets.CF_POOL }}
-          # 30/10: kho khoá miễn phí (chủ nạp) – ai-pool tuyến 'gem' (Gemini 2.5 Flash: soạn + dịch vi + giám khảo B) và 'groq' (gpt-oss-120b giám khảo A, llama-3.3-70b giám khảo C) đứng trước cf2
-          GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
           CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}
           VIMG_POOL_SKIP: '0'
           LX_VI_AI3: ${{ github.event.inputs.vi_ai3 || vars.LX_VI_AI3 || '0' }}   # làn vi-AI3 (02/12)
@@ -189,8 +184,6 @@ jobs:
           LX_IN1: ${{ github.event.inputs.audit }}
           LX_IN2: ${{ github.event.inputs.batch }}
           CF_POOL: ${{ secrets.CF_POOL }}
-          GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
-          GROQ_POOL: ${{ secrets.GROQ_POOL }}
           CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}
           VIMG_POOL_SKIP: '0'
           VIMG_CF_USE_CF2: '0'
@@ -207,12 +200,11 @@ jobs:
         if: ${{ always() && steps.lease.outputs.skip != '1' && github.event.inputs.words == '' && github.event.inputs.audit == '' && github.event.inputs.count != '1' }}
         run: |
           cat reports/lexicon-expand.json 2>/dev/null >> "$GITHUB_STEP_SUMMARY" || true
-          node scripts/ai-capacity.mjs || true   # thẻ Sức chứa AI (Quản trị › Khóa API)
           node scripts/lexicon/expand/requeue.mjs --gaps || true
           # 17/11 health-board: khai SẢN LƯỢNG lượt này (mục đạt cổng) → reports/yield/lexicon-expand.s<shard>.json; đi cùng commit dữ liệu bên dưới (docs/HEALTH-BOARD.md)
           node scripts/ci/record-yield.mjs "lexicon-expand.s${{ matrix.shard }}" "$(node -p "(require('./reports/lexicon-expand.json').pass)||0" 2>/dev/null || echo 0)" --unit "mục đạt" || true   # mục trượt vì lỗ IPA nguồn → retry, không để kẹt hàng duyệt (npm test chặn)
           # 31/10 (run 41178484346 mất 161 mục đạt vì rebase xung đột): chép bản lượt ra ngoài → origin/main mới → gộp 3 chiều JSON (save-merge.mjs) → push; không bao giờ mất lô
-          CH=$(git ls-files -m -o -d --exclude-standard -- content/lexicon/expand reports/yield content/qa/review-queue content/qa/batches web/data/ai-capacity.json | sort -u)
+          CH=$(git ls-files -m -o -d --exclude-standard -- content/lexicon/expand reports/yield content/qa/review-queue content/qa/batches | sort -u)
           test -n "$CH" || { echo 'không có thay đổi'; exit 0; }
           BASE=$(git rev-parse HEAD); O="$RUNNER_TEMP/ours"
           for f in $CH; do mkdir -p "$O/$(dirname "$f")"; [ -f "$f" ] && cp "$f" "$O/$f"; done

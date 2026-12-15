@@ -117,6 +117,7 @@
   const sesArm = () => { try { const v = sesCfg(), p = v.ses_pct == null ? 50 : +v.ses_pct; if (v.ses_kill === '1' || v.ses_kill === true || v.ses === '0' || v.ses === '1' || !(p > 0 && p <= 50) || /[?&](sandbox|demo)=/.test(location.href) || navigator.webdriver || /jsdom/i.test(navigator.userAgent)) return ''; let b = ls.get('lk.sesb'); if (b == null || isNaN(+b) || +b < 0 || +b > 99) { b = String(Math.floor(Math.random() * 100)); ls.set('lk.sesb', b); } return +b < p ? 'on' : +b >= 50 && +b < 50 + p ? 'c' : ''; } catch (e) { return ''; } };
   const sesOn = () => { try { const v = sesCfg(); if (v.ses_kill === '1' || v.ses_kill === true) return false; const m = /[?&]ses=([01])\b/.exec(location.href); if (m) ls.set('lk.ses', m[1]); const o = ls.get('lk.ses'); if (o === '1' || o === '0') return o === '1'; return v.ses === '0' ? false : v.ses === '1' || v.ses === true || sesArm() === 'on'; } catch (e) { return false; } }; // 🕔 cờ ses: Phiên 5 phút, nhóm thử 50/50 như D2/D4 (lk.sesb: [0,p) on · [50,50+p) đối chứng 'c'; ses_pct mặc định 50; ses='0' tắt, '1' bật mọi người; ses_kill khẩn) – docs/specs/session-5min.md
   const sesTrack = e => { const a = sesArm(); if (a && App.habTrack) App.habTrack('ses_' + a + '_' + e); }; // đo 1 lượt/máy/ngày: _seen (vào bài học từ vựng) · _done (xong bài)
+  const lsnHab = e => { try { if (ls.get('vb.flag.lsnHab') !== '0' && App.habTrack) App.habTrack('lsn_' + e); } catch (x) { /* bỏ qua */ } }; // bỏ ngang (docs/LEARN-UX-GAP.md §4): lsn_start · lsn_done · lsn_quit = rời bài chưa xong; hit.js HAB_EV, 1 lượt/máy/ngày, chỉ đếm; tắt: vb.flag.lsnHab=0
   routes.lesson = async function (arg) {
     css(); cleanup();
     // mặt vẽ + mốc nạp theo Ý ĐỊNH (bản đồ bài cũng là trang chủ khi lesson_mix → không nạp sẵn ở đó): vào bài, hoặc vừa chạm/focus nút vào bài → câu đầu kịp mốc CI (pre)
@@ -129,7 +130,7 @@
     if (arg === 'go' && !demo && !/[?&]story=/.test(location.hash) && window.Ux1 && Ux1.needLevel && Ux1.needLevel() && !((state.game || {}).xp)) { location.hash = '#/home'; Ux1.levelInvite(() => { location.hash = '#/lesson/go'; }); return; } // bài đầu của người chọn kỳ thi: mời kiểm tra trình độ, Bỏ qua thì vào học ngay
     const cards = demo ? DEMO() : Object.values(state.cards || {});
     const ux = !!(window.Ux1 && App.ux1On && App.ux1On()), has = { story: STORIES('story').length, radio: STORIES('radio').length }; let n = pathN(demo); if (ux && window.PathTrail && !(arg === 'go' && /[?&]story=/.test(location.hash))) { const h0 = location.hash, sq = ++pnSeq; await App.need('pnodes').catch(() => {}); if (sq !== pnSeq || location.hash !== h0) return; /* có lượt vẽ mới hơn trong lúc tải: đừng vẽ đè */ const m = PathTrail.skip(n, Ux1.unitAt); if (m !== n) { ls.set(PKEY(demo), String(m)); n = m; } } // 🧭 cờ ux1: chặng theo mục tiêu + trình độ
-    { const sm = arg === 'go' && /[?&]story=([a-z]{2})-/.exec(location.hash), SB = { fr: 'storyfr', pt: 'storypt', zh: 'storyzh', fi: 'storyfi' }; if (sm && SB[sm[1]] && App.need) await App.need(SB[sm[1]]).catch(() => {}); } // truyện ngôn ngữ đích: nạp gói theo tiền tố id (fr-…)
+    { const sm = arg === 'go' && /[?&]story=([a-z]{2})-/.exec(location.hash), SB = { fr: 'storyfr', es: 'storyes', pt: 'storypt', zh: 'storyzh', fi: 'storyfi' }; if (sm && SB[sm[1]] && App.need) await App.need(SB[sm[1]]).catch(() => {}); } // truyện ngôn ngữ đích: nạp gói theo tiền tố id (fr-…)
     const redo = arg === 'go' && /[?&]redo=(\d+)/.test(location.hash) ? +RegExp.$1 : -1, xs = arg === 'go' && ((location.hash.match(/[?&]story=([\w-]+)/) || [])[1]), XS = xs ? (self.LESSON_STORIES || []).find(x => x.id === xs) : null; // Hôm nay v2: chạm thẻ truyện → mở đúng truyện đó
     const plan = ux ? Ux1.plan(E, cards, has, n) : E.pathPlan(cards, Date.now(), has), node = XS ? { kind: XS.kind } : redo >= 0 ? { kind: PathTrail.SLOTS[redo % plan.length] } : plan[n % plan.length], wn = redo >= 0 ? redo : n; // Ôn lại nút đã xong: đúng từ của nút đó, không đẩy tiến độ
     if (arg !== 'go') return ux ? Ux1.map({ demo, plan, n }) : map(demo, plan, n);
@@ -152,6 +153,7 @@
     const prev = ls.get('lk.lsn.who'), V2 = !story && v2On(), DUO = !!story && duoOn(), who = V2 ? 'ama' : prev === 'ama' ? 'carlos' : 'ama'; if (!V2) ls.set('lk.lsn.who', who); // xen kẽ Ama / Carlos mỗi bài
     if (cardOn()) setTimeout(cardReady, 800);
     L = { v2: V2, duo: DUO, demo, items, sess: new E.Session(items, { ease: ux }), picks, pool: pool0, who: story ? 'ama' : who, t0: Date.now(), spoken: 0, kind: node.kind, story, SK, xs: !!XS || redo >= 0, s0: App.streak ? App.streak() : 0 };
+    if (!demo) { const me = L, quit = () => { if (!me.fin) { me.fin = 1; lsnHab('quit'); } }; lsnHab('start'); addEventListener('pagehide', quit); App.onCleanup(() => { removeEventListener('pagehide', quit); quit(); }); }
     if (SES && sesMeta) L.sess.tm = sesMeta; // 🕔 thích nghi Phiên (Session.tune) – dòng riêng, không nối vào dòng L = {…}
     if (window.TeacherMood) moodSub(); else if (App.loadScript) App.loadScript('js/teacher-mood.js').then(moodSub).catch(() => {});
     if (window.LKAudio && LKAudio.offline.on()) LKAudio.offline.lesson(story || items, (state.settings || {}).accent); // 📥 gói offline đang bật → cất audio bài đang học
@@ -610,7 +612,8 @@
     if (el) { el.classList.remove('nod', 'shake'); requestAnimationFrame(() => el.classList.add(ok ? 'nod' : 'shake')); } // khởi động lại animation ở khung kế, không ép layout ngay trong lượt chạm
     if (pop) { pop.textContent = ok ? (combo >= 3 ? '🔥' : '✓') : '↺'; pop.classList.remove('on'); requestAnimationFrame(() => pop.classList.add('on')); } // ký hiệu, KHÔNG emoji nhân vật (luật: chỉ Ama/Carlos bank v2)
     const lines = ok ? OK_LINES : NO_LINES;
-    if (L.teacher) L.teacher.say(lines[(L.sess.n + (combo || 0)) % lines.length], { rate: 1, voice: VOICE(L.who) });
+    const mt = window.KVoice && KVoice.teacherLine ? KVoice.teacherLine(ok ? 'praise' : 'fix', L.who, L.sess.n + (combo || 0)) : null; // lời Muse (đã có bản thu) → ưu tiên; chưa có → lời cũ
+    if (L.teacher) L.teacher.say(mt ? mt.text : lines[(L.sess.n + (combo || 0)) % lines.length], { rate: 1, voice: VOICE(L.who) });
     const b = $('.lsn-bar'); if (b && ok) { b.classList.remove('glow'); requestAnimationFrame(() => b.classList.add('glow')); }
   }
 
@@ -831,6 +834,7 @@
   async function finish() {
     const s = L.sess, res = E.results(s, L.items, L.demo ? {} : state.cards), foot = $('#lsnFoot');
     if (!L.story && !L.xs && L.kind !== 'listen') sesTrack('done');
+    if (!L.demo && !L.fin) { L.fin = 1; lsnHab('done'); }
     if (foot) foot.remove();
     const CV = L.v2 && window.ST2 && ST2['lesson-complete']; // khung Stitch lesson-complete (cờ ux1); không có → màn kết cũ
     const cheer = s.accuracy >= 80 ? 'Great job!' : 'Good work. Keep going!';

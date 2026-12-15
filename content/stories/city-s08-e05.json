@@ -1,0 +1,552 @@
+{
+ "id": "city-s08-e05",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 5,
+ "level": "A2",
+ "title": "Tell Me About Yourself",
+ "summary": "Helen asks Emma to tell her about herself, and Emma explains her skills with growing confidence.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-3f397ead",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Helen": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Second Chance",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I have experience in helping people.",
+     "img": "c1-p01-6bb0b2f1",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Could you explain your experience?",
+     "img": "c1-p02-bf541832",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My main strength is listening.",
+     "img": "c1-p03-7df7d826",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Can you give an example?",
+     "img": "c1-p04-814973a6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "A customer once lost her bag.",
+     "img": "c1-p05-923d0963",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "How did you solve that problem?",
+     "img": "c1-p06-9ea7085c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I helped the customer find it.",
+     "img": "c1-p07-d149f328",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "That is a useful skill.",
+     "img": "c1-p08-b7a15910",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I want to improve that skill.",
+     "img": "c1-p09-89ad7c53",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "You sound more confident today.",
+     "img": "c1-p10-67683f31",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I feel confident with my matching shoes.",
+     "img": "c1-p11-52aecd78",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Good. Now describe your other skills.",
+     "img": "c1-p12-64e0af69",
+     "h": 720
+    }
+   ],
+   "words": [
+    "experience",
+    "explain",
+    "strength",
+    "example",
+    "customer",
+    "problem",
+    "skill",
+    "improve",
+    "confident",
+    "describe"
+   ],
+   "quiz": [
+    {
+     "q": "What did the customer lose?",
+     "options": [
+      "A phone",
+      "A bag",
+      "A coat"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"A customer once lost her bag.\""
+    },
+    {
+     "q": "What is Emma’s strength?",
+     "options": [
+      "Listening",
+      "Driving",
+      "Cooking"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"My main strength is listening.\""
+    },
+    {
+     "q": "What matches today?",
+     "options": [
+      "Cards",
+      "Bags",
+      "Shoes"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Shoes\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What matches on Emma’s feet?"
+   },
+   "say": {
+    "q": "Say this in English: I have experience in helping people.",
+    "a": [
+     "I have experience in helping people."
+    ]
+   }
+  },
+  {
+   "title": "The Picture Cards",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Can you organize these cards?",
+     "img": "c2-p01-9892f425",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can organize them by time.",
+     "img": "c2-p02-965a27dd",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Could you explain your choice?",
+     "img": "c2-p03-0f953819",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The customer needs the parcel today.",
+     "img": "c2-p04-efc23410",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "What about the phone?",
+     "img": "c2-p05-a4c5888f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I would call to explain the delay.",
+     "img": "c2-p06-d5932423",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "That could prevent a problem.",
+     "img": "c2-p07-41267f7c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "For example, a call can reduce worry.",
+     "img": "c2-p08-a098d321",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "You can improve this plan.",
+     "img": "c2-p09-b3b88675",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I need to learn the delivery time.",
+     "img": "c2-p10-ab71976f",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Exactly. Your strength is asking questions.",
+     "img": "c2-p11-7de743b6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can organize the cards again.",
+     "img": "c2-p12-26c3da34",
+     "h": 810
+    }
+   ],
+   "words": [
+    "organize",
+    "explain",
+    "customer",
+    "problem",
+    "example",
+    "improve",
+    "learn",
+    "strength",
+    "delay",
+    "delivery"
+   ],
+   "quiz": [
+    {
+     "q": "Which card comes first initially?",
+     "options": [
+      "Parcel",
+      "Phone",
+      "Clock"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Clock\"."
+    },
+    {
+     "q": "Why call the customer?",
+     "options": [
+      "To explain a delay",
+      "To order lunch",
+      "To cancel a meeting"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I would call to explain the delay.\""
+    },
+    {
+     "q": "What new card appears?",
+     "options": [
+      "A bicycle",
+      "A delivery van",
+      "A cup"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A delivery van\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What vehicle is on the fourth card?"
+   },
+   "say": {
+    "q": "Say this in English: For example, a call can reduce worry.",
+    "a": [
+     "For example, a call can reduce worry."
+    ]
+   }
+  },
+  {
+   "title": "Learning Something New",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Please describe a skill you want to improve.",
+     "img": "c3-p01-2e00b719",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would like to learn new software.",
+     "img": "c3-p02-8578e40c",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Do you have computer experience?",
+     "img": "c3-p03-192d2046",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, but I still need to learn.",
+     "img": "c3-p04-a3423ee7",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "For example, can you make a table?",
+     "img": "c3-p05-188694f0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. I can describe each column.",
+     "img": "c3-p06-6b7c17f0",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "What if you find a problem?",
+     "img": "c3-p07-a978fcb3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I ask for help before I guess.",
+     "img": "c3-p08-f644979d",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "That is another strength.",
+     "img": "c3-p09-64f08d9d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I feel confident asking for help.",
+     "img": "c3-p10-ca39a0d8",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Good. Honesty matters in this office.",
+     "img": "c3-p11-98ab0c8d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is that folder for me?",
+     "img": "c3-p12-10c66277",
+     "h": 810
+    }
+   ],
+   "words": [
+    "skill",
+    "improve",
+    "describe",
+    "learn",
+    "experience",
+    "example",
+    "problem",
+    "strength",
+    "confident"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma want to learn?",
+     "options": [
+      "Cooking",
+      "New software",
+      "Driving"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I would like to learn new software.\""
+    },
+    {
+     "q": "What does Helen show?",
+     "options": [
+      "An empty grid",
+      "A map",
+      "A photograph"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"An empty grid\"."
+    },
+    {
+     "q": "What does Emma do before guessing?",
+     "options": [
+      "Leave",
+      "Hide",
+      "Ask for help"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I ask for help before I guess.\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What is visible on the laptop?"
+   },
+   "say": {
+    "q": "Say this in English: I would like to learn new software.",
+    "a": [
+     "I would like to learn new software."
+    ]
+   }
+  },
+  {
+   "title": "The Next Question",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Not yet. I have one more example.",
+     "img": "c4-p01-ca4ac34c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain this picture?",
+     "img": "c4-p02-e90ef46c",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Imagine you broke a cup at work.",
+     "img": "c4-p03-eb7e557d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would tell someone about the problem.",
+     "img": "c4-p04-131d55da",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Would you hide it?",
+     "img": "c4-p05-9a71f4be",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "No. I would describe what happened.",
+     "img": "c4-p06-35496285",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Good. We will discuss mistakes next.",
+     "img": "c4-p07-ea2c6451",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would like to learn from mistakes.",
+     "img": "c4-p08-db54c767",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Please bring a real example tomorrow.",
+     "img": "c4-p09-f366059f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I have one. It involves a printer.",
+     "img": "c4-p10-d534a088",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "A printer? That sounds interesting.",
+     "img": "c4-p11-aa04a0dd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It printed my lunch photo twenty times.",
+     "img": "c4-p12-845f8bf4",
+     "h": 720
+    }
+   ],
+   "words": [
+    "example",
+    "explain",
+    "problem",
+    "describe",
+    "learn"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the new card?",
+     "options": [
+      "A cracked cup",
+      "A flower",
+      "A clock"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A cracked cup\"."
+    },
+    {
+     "q": "When should Emma bring an example?",
+     "options": [
+      "Today",
+      "Next week",
+      "Tomorrow"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"Please bring a real example tomorrow.\""
+    },
+    {
+     "q": "What did the printer print?",
+     "options": [
+      "A map",
+      "A lunch photo",
+      "A ticket"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"It printed my lunch photo twenty times.\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "What is damaged in the picture?"
+   },
+   "say": {
+    "q": "Say this in English: Could you explain this picture?",
+    "a": [
+     "Could you explain this picture?"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "id": "city-s08-e01",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 1,
+ "level": "A1",
+ "title": "A New Chance",
+ "summary": "Emma sends her CV for a new job, but a wrong attachment and a lunch photo cause a funny problem.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-0df72cdd",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A New Chance",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I want a new job.",
+     "img": "c1-p01-aac01138",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What kind of work?",
+     "img": "c1-p02-175c8378",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I want office work.",
+     "img": "c1-p03-f79b6ed7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you read this?",
+     "img": "c1-p04-eba3a104",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can read it.",
+     "img": "c1-p05-b5d899ae",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What skill can you show?",
+     "img": "c1-p06-35615e8a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can write an email.",
+     "img": "c1-p07-8724ca51",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Write your name first.",
+     "img": "c1-p08-42b6d18c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My name is Emma Carter.",
+     "img": "c1-p09-46618a7d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you help me too?",
+     "img": "c1-p10-6ddcd10e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My first job is this cable!",
+     "img": "c1-p11-9efbb83a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Now let's find your phone.",
+     "img": "c1-p12-66c60a66",
+     "h": 810
+    }
+   ],
+   "words": [
+    "job",
+    "work",
+    "office",
+    "read",
+    "skill",
+    "email",
+    "write",
+    "name",
+    "help",
+    "phone",
+    "cable"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma want?",
+     "options": [
+      "A new job",
+      "A new car",
+      "A dog"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I want a new job.\""
+    },
+    {
+     "q": "What does she untangle?",
+     "options": [
+      "A rope",
+      "A cable",
+      "A scarf"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A cable\"."
+    },
+    {
+     "q": "Where is her phone?",
+     "options": [
+      "In a bag",
+      "Outside",
+      "Under the notebook"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Under the notebook\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What is tangled?"
+   },
+   "say": {
+    "q": "Say this in English: I want a new job.",
+    "a": [
+     "I want a new job."
+    ]
+   }
+  },
+  {
+   "title": "A Simple CV",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "My phone is here.",
+     "img": "c2-p01-962938b0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Write your phone number here.",
+     "img": "c2-p02-bccab204",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My email is next.",
+     "img": "c2-p03-3a3163e8",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you read your email again?",
+     "img": "c2-p04-d36c5643",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can read it now.",
+     "img": "c2-p05-facdebe5",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What skill do you have?",
+     "img": "c2-p06-1bea5595",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can help people.",
+     "img": "c2-p07-1a3a6568",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That skill is useful at work.",
+     "img": "c2-p08-29b76a19",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I send my CV?",
+     "img": "c2-p09-be0b8f66",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Check the office name first.",
+     "img": "c2-p10-a64d2fd6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh! My name is on twice.",
+     "img": "c2-p11-ed0ede8d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "One Emma can do the job.",
+     "img": "c2-p12-217de85c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "phone",
+    "write",
+    "email",
+    "read",
+    "skill",
+    "help",
+    "work",
+    "send",
+    "office",
+    "name",
+    "job"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma check?",
+     "options": [
+      "Her email",
+      "A menu",
+      "A ticket"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Her email\"."
+    },
+    {
+     "q": "What appears twice?",
+     "options": [
+      "Her phone",
+      "Her name",
+      "Her shoe"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Oh! My name is on twice.\""
+    },
+    {
+     "q": "Who can Emma help?",
+     "options": [
+      "Nobody",
+      "Only James",
+      "People"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I can help people.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What appears twice?"
+   },
+   "say": {
+    "q": "Say this in English: I can help people.",
+    "a": [
+     "I can help people."
+    ]
+   }
+  },
+  {
+   "title": "Send It",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I can write a short email.",
+     "img": "c3-p01-1000c8a3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you send the CV now?",
+     "img": "c3-p02-6664402b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I want to send it.",
+     "img": "c3-p03-e0681956",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait. Is that your CV?",
+     "img": "c3-p04-c32fa821",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That's my lunch!",
+     "img": "c3-p05-e224a28a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I can help you find it.",
+     "img": "c3-p06-c33a0bab",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Here is my CV.",
+     "img": "c3-p07-52fac2d7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Read the email one more time.",
+     "img": "c3-p08-398addd9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you check the phone number?",
+     "img": "c3-p09-949d7f5b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Yes. Now send it.",
+     "img": "c3-p10-8661a34d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I want to meet the team.",
+     "img": "c3-p11-8201edfe",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's meet for lunch first.",
+     "img": "c3-p12-6a0e3cda",
+     "h": 720
+    }
+   ],
+   "words": [
+    "email",
+    "write",
+    "send",
+    "help",
+    "read",
+    "phone",
+    "meet"
+   ],
+   "quiz": [
+    {
+     "q": "What is the wrong attachment?",
+     "options": [
+      "A sandwich photo",
+      "A map",
+      "A calendar"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A sandwich photo\"."
+    },
+    {
+     "q": "What does Emma select next?",
+     "options": [
+      "A cake",
+      "Her CV",
+      "A song"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Her CV\"."
+    },
+    {
+     "q": "What does James suggest?",
+     "options": [
+      "A walk",
+      "A nap",
+      "Lunch"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Lunch\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What food is in the thumbnail?"
+   },
+   "say": {
+    "q": "Say this in English: Can you send the CV now?",
+    "a": [
+     "Can you send the CV now?"
+    ]
+   }
+  },
+  {
+   "title": "A Reply",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "My phone has a new message.",
+     "img": "c4-p01-d9551d0b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is it about the job?",
+     "img": "c4-p02-c6e87d1b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "They want to meet me!",
+     "img": "c4-p03-125a4e54",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Where is the office?",
+     "img": "c4-p04-a0c6840a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The office is near the park.",
+     "img": "c4-p05-752371ec",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you meet them tomorrow?",
+     "img": "c4-p06-8c44d4f0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. I can go tomorrow.",
+     "img": "c4-p07-8328e4c7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Write the time in your notebook.",
+     "img": "c4-p08-3b4c4f43",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I need help with questions.",
+     "img": "c4-p09-d3337f0d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can practise after lunch.",
+     "img": "c4-p10-d6160e67",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I want to show my skill.",
+     "img": "c4-p11-2c010b42",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "First, find two matching shoes.",
+     "img": "c4-p12-87af45d5",
+     "h": 720
+    }
+   ],
+   "words": [
+    "phone",
+    "job",
+    "meet",
+    "office",
+    "write",
+    "help",
+    "skill"
+   ],
+   "quiz": [
+    {
+     "q": "When is the meeting?",
+     "options": [
+      "Tomorrow",
+      "Yesterday",
+      "Next month"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Tomorrow\"."
+    },
+    {
+     "q": "Where is the office?",
+     "options": [
+      "On a boat",
+      "Near the park",
+      "At the airport"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"The office is near the park.\""
+    },
+    {
+     "q": "What is funny at the end?",
+     "options": [
+      "A broken phone",
+      "A missing bag",
+      "Mismatched shoes"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Mismatched shoes\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is different about her footwear?"
+   },
+   "say": {
+    "q": "Say this in English: I want to meet the team.",
+    "a": [
+     "I want to meet the team."
+    ]
+   }
+  }
+ ]
+}

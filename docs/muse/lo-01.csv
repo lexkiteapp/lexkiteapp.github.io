@@ -1,0 +1,37 @@
+﻿id,nhom,cau_EN,cau_vi_neu_app_noi_vi,cam_xuc,toc_do,nguon,giong,ten_tep_dich
+ob01,Chào/onboarding,"Hi, I'm Emma! Let's get you ready in 3 small steps.","Chào bạn, mình là Emma! Cùng sẵn sàng qua 3 bước nhỏ nhé.","ấm áp, tươi, mỉm cười",vừa (130 từ/phút),web/js/i18n/en/ux1.js:120,Emma,emma/ob01.mp3
+ob01,Chào/onboarding,"Hi, I'm James! Let's get you ready in 3 small steps.","Chào bạn, mình là James! Cùng sẵn sàng qua 3 bước nhỏ nhé.","ấm áp, tươi, mỉm cười",vừa (130 từ/phút),web/js/i18n/en/ux1.js:120,James,james/ob01.mp3
+ob02,Chào/onboarding,"Hi, I'm Emma! A few quick questions and I'll build a plan just for you.","Chào bạn, mình là Emma! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn.","ấm áp, hào hứng nhẹ",vừa,web/js/i18n/en/lazyui.js:417-418,Emma,emma/ob02.mp3
+ob02,Chào/onboarding,"Hi, I'm James! A few quick questions and I'll build a plan just for you.","Chào bạn, mình là James! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn.","ấm áp, hào hứng nhẹ",vừa,web/js/i18n/en/lazyui.js:417-418,James,james/ob02.mp3
+ob03,Chào/onboarding,Welcome back! Ready for today's lesson?,Chào mừng bạn quay lại! Sẵn sàng cho bài hôm nay chưa?,"vui, thân thiện",vừa,ĐỀ XUẤT (chưa có trong app),Emma,emma/ob03.mp3
+ob03,Chào/onboarding,Welcome back! Ready for today's lesson?,Chào mừng bạn quay lại! Sẵn sàng cho bài hôm nay chưa?,"vui, thân thiện",vừa,ĐỀ XUẤT (chưa có trong app),James,james/ob03.mp3
+pr01,Khen,Nice!,,"vui, ngắn, lên giọng nhẹ",nhanh,corpus lesson-teacher,Emma,emma/pr01.mp3
+pr01,Khen,Nice!,,"vui, ngắn, lên giọng nhẹ",nhanh,corpus lesson-teacher,James,james/pr01.mp3
+pr02,Khen,Great!,,"vui, ngắn",nhanh,corpus lesson-teacher,Emma,emma/pr02.mp3
+pr02,Khen,Great!,,"vui, ngắn",nhanh,corpus lesson-teacher,James,james/pr02.mp3
+pr03,Khen,Yes!,,phấn khích nhẹ,nhanh,corpus lesson-teacher,Emma,emma/pr03.mp3
+pr03,Khen,Yes!,,phấn khích nhẹ,nhanh,corpus lesson-teacher,James,james/pr03.mp3
+pr04,Khen,Perfect!,,"tự hào, ấm",vừa,corpus lesson-teacher,Emma,emma/pr04.mp3
+pr04,Khen,Perfect!,,"tự hào, ấm",vừa,corpus lesson-teacher,James,james/pr04.mp3
+pr05,Khen,Well done!,,"tự hào, ấm",vừa,corpus lesson-teacher,Emma,emma/pr05.mp3
+pr05,Khen,Well done!,,"tự hào, ấm",vừa,corpus lesson-teacher,James,james/pr05.mp3
+pr06,Khen,Great job!,,"vui, rõ",vừa,corpus lesson-teacher,Emma,emma/pr06.mp3
+pr06,Khen,Great job!,,"vui, rõ",vừa,corpus lesson-teacher,James,james/pr06.mp3
+pr07,Khen,Good work. Keep going!,,"khích lệ, ấm",vừa,corpus lesson-teacher,Emma,emma/pr07.mp3
+pr07,Khen,Good work. Keep going!,,"khích lệ, ấm",vừa,corpus lesson-teacher,James,james/pr07.mp3
+co01,Sửa lỗi,Almost!,,"khích lệ, gần đúng",vừa,corpus lesson-teacher,Emma,emma/co01.mp3
+co01,Sửa lỗi,Almost!,,"khích lệ, gần đúng",vừa,corpus lesson-teacher,James,james/co01.mp3
+co02,Sửa lỗi,Not quite.,,"nhẹ nhàng, không chê",chậm vừa,corpus lesson-teacher,Emma,emma/co02.mp3
+co02,Sửa lỗi,Not quite.,,"nhẹ nhàng, không chê",chậm vừa,corpus lesson-teacher,James,james/co02.mp3
+co03,Sửa lỗi,Let's try again.,,"kiên nhẫn, ấm",vừa,corpus lesson-teacher,Emma,emma/co03.mp3
+co03,Sửa lỗi,Let's try again.,,"kiên nhẫn, ấm",vừa,corpus lesson-teacher,James,james/co03.mp3
+ph01,Phát âm,"Listen first, then say it after me.","Nghe trước, rồi nhắc lại theo mình nhé.","rõ, bình tĩnh",chậm (110 từ/phút),ĐỀ XUẤT (huấn luyện phát âm),Emma,emma/ph01.mp3
+ph01,Phát âm,"Listen first, then say it after me.","Nghe trước, rồi nhắc lại theo mình nhé.","rõ, bình tĩnh",chậm (110 từ/phút),ĐỀ XUẤT (huấn luyện phát âm),James,james/ph01.mp3
+ph02,Phát âm,"Try it once more, a little slower.","Thử lại một lần nữa, chậm hơn một chút nhé.","kiên nhẫn, khích lệ",chậm,ĐỀ XUẤT,Emma,emma/ph02.mp3
+ph02,Phát âm,"Try it once more, a little slower.","Thử lại một lần nữa, chậm hơn một chút nhé.","kiên nhẫn, khích lệ",chậm,ĐỀ XUẤT,James,james/ph02.mp3
+ph03,Phát âm,"Watch my mouth, and say it with me.",Nhìn khẩu hình của mình và nói cùng mình nhé.,"rõ, thân thiện",chậm,ĐỀ XUẤT,Emma,emma/ph03.mp3
+ph03,Phát âm,"Watch my mouth, and say it with me.",Nhìn khẩu hình của mình và nói cùng mình nhé.,"rõ, thân thiện",chậm,ĐỀ XUẤT,James,james/ph03.mp3
+ph04,Phát âm,Your sounds are getting clearer. Keep it up!,Âm của bạn ngày càng rõ hơn. Cứ thế nhé!,"tự hào, ấm",vừa,ĐỀ XUẤT,Emma,emma/ph04.mp3
+ph04,Phát âm,Your sounds are getting clearer. Keep it up!,Âm của bạn ngày càng rõ hơn. Cứ thế nhé!,"tự hào, ấm",vừa,ĐỀ XUẤT,James,james/ph04.mp3
+st01,Streak/ăn mừng,"Another day, another win. See you tomorrow!","Thêm một ngày, thêm một chiến thắng. Hẹn gặp bạn ngày mai!","vui, ăn mừng",vừa,ĐỀ XUẤT,Emma,emma/st01.mp3
+st01,Streak/ăn mừng,"Another day, another win. See you tomorrow!","Thêm một ngày, thêm một chiến thắng. Hẹn gặp bạn ngày mai!","vui, ăn mừng",vừa,ĐỀ XUẤT,James,james/st01.mp3

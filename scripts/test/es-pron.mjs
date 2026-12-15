@@ -17,7 +17,7 @@ ok(ipaText('la hora') === 'la‿ˈoɾa' && ipaText('mi amigo') === 'mi‿aˈmiɣ
 
 // (b) gói px
 const src = rj('content/target/es/pron.json').topics, VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i, quoted = s => (s.match(/[“"]([^”"]+)[”"]/g) || []).map(q => q.slice(1, -1));
-ok(src.map(t => t.id).join() === PX_TOPICS.join(), '8 chủ đề đúng thứ tự');
+ok(src.map(t => t.id).join() === PX_TOPICS.join(), '12 chủ đề đúng thứ tự');
 let bad = [];
 for (const t of src) for (const p of t.pairs || []) { const [a, b] = p.split('/'); if (a === b || ipa(a) === ipa(b)) bad.push(p); }
 ok(!bad.length, 'mọi cặp tối thiểu KHÁC âm (đồng âm như casa/caza, si/sí bị chặn)' + (bad.length ? ': ' + bad.join(', ') : ''));
@@ -35,7 +35,7 @@ for (const l of buildPx().GX_LANGS) {
     if (l !== 'en' && l !== 'vi' && r.x === en.tp[id].x) bad.push(`${l}.${id} chưa dịch`);
   }
 }
-ok(!bad.length, 'px: 15 ngôn ngữ đủ nhãn + 8 giải thích, giữ ví dụ “…”, không lẫn tiếng Việt' + (bad.length ? ': ' + bad.slice(0, 8).join(' | ') : ''));
+ok(!bad.length, 'px: 15 ngôn ngữ đủ nhãn + 12 giải thích, giữ ví dụ “…”, không lẫn tiếng Việt' + (bad.length ? ': ' + bad.slice(0, 8).join(' | ') : ''));
 for (const [f, s] of Object.entries(buildPx().files)) if (!fs.existsSync('web/cpack/es/' + f) || fs.readFileSync('web/cpack/es/' + f, 'utf8') !== s) { ok(false, `web/cpack/es/${f} cũ so với nguồn – chạy node scripts/target/drill-pack.mjs`); break; }
 
 // (c)+(d) jsdom
@@ -56,8 +56,8 @@ const loaded = []; App.loadScript = async src => { loaded.push(src); w.eval(fs.r
 const spoken = [], rewards = []; UI.tts = t => { spoken.push(t); }; App.reward = async d => { rewards.push(d); };
 ok(typeof App.espron === 'function' && App.esPx && App.esQ && App.esFoot && App.esEnd, 'App.espron + phần dùng chung với espr.js có');
 await App.espron(); await tick(60);
-ok($$('section.card').length === 8 && loaded.some(s => /px-/.test(s)), 'danh sách: 8 chủ đề, gói giải thích theo ngôn ngữ đã tải');
-ok($$('[data-px]').length >= 30 && $$('a.btn[href*="m=sy"]').length === 8 && $$('a.btn[href*="m=pp"]').length === 5, 'mỗi chủ đề: từ mẫu bấm nghe + bài nói; 5 chủ đề có cặp tối thiểu (b/v, c-z-s, nối âm cùng âm → không có)');
+ok($$('section.card').length === 12 && loaded.some(s => /px-/.test(s)), 'danh sách: 12 chủ đề, gói giải thích theo ngôn ngữ đã tải');
+ok($$('[data-px]').length >= 30 && $$('a.btn[href*="m=sy"]').length === 12 && $$('a.btn[href*="m=pp"]').length === 9, 'mỗi chủ đề: từ mẫu bấm nghe + bài nói; 9 chủ đề có cặp tối thiểu (b/v, c-z-s, nối âm cùng âm → không có)');
 $('[data-px]').click(); ok(spoken.length === 1, 'bấm từ mẫu → đọc');
 
 // cặp tối thiểu: nghe 1 từ → chọn; đáp án = từ vừa đọc

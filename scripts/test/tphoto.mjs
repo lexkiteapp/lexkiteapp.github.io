@@ -28,7 +28,14 @@ for (const p of Object.keys(PEOPLE)) for (const st of MST[p]) for (const th of [
   ok(b.indexOf('moov') < b.indexOf('mdat'), `${m} thiếu faststart (moov phải trước mdat)`);
   ok(fs.statSync(w).size <= 80e3, `${w} > 80 KB`);
 }
-ok(fs.readdirSync('web/cpack/teacher/motion').length === Object.values(MST).flat().length * 4, 'web/cpack/teacher/motion: tệp lạ/thiếu');
+// 1c) clip chào trên thẻ Hôm nay (nền thẻ sáng #FFFFFF / tối #12252A; js/teacher-hello.js): <p>-<hello|fist|thumbs>-today-<light|dark>.mp4 + .webp, cùng luật clip (câm, faststart, ≤ 230 KB)
+const TODAY = ['hello', 'fist', 'thumbs', 'try']; // clip trên thẻ Hôm nay: vẫy chào · mốc chuỗi = fist · chuỗi ≥ 3 = thumbs · mất chuỗi/vắng = try (teacher-hello.js auto)
+for (const p of Object.keys(PEOPLE)) for (const k of TODAY) for (const th of ['light', 'dark']) {
+  const m = `web/cpack/teacher/motion/${p}-${k}-today-${th}.mp4`, w = m.replace(/mp4$/, 'webp');
+  if (!fs.existsSync(m) || !fs.existsSync(w)) { errs.push(`thiếu ${m} / ${w}`); continue; }
+  const b = fs.readFileSync(m); ok(b.toString('ascii', 4, 8) === 'ftyp' && b.includes('avc1') && !b.includes('soun') && b.length <= 230e3 && b.indexOf('moov') < b.indexOf('mdat'), `${m}: phải là MP4 H.264 câm, faststart, ≤ 230 KB`); ok(fs.statSync(w).size <= 80e3, `${w} > 80 KB`);
+}
+ok(fs.readdirSync('web/cpack/teacher/motion').length === Object.values(MST).flat().length * 4 + Object.keys(PEOPLE).length * 4 * TODAY.length, 'web/cpack/teacher/motion: tệp lạ/thiếu');
 const pngs = []; const walk = d => fs.readdirSync(d, { withFileTypes: true }).forEach(e => e.isDirectory() ? walk(path.join(d, e.name)) : /teacher/.test(d) && e.name.endsWith('.png') && pngs.push(e.name)); walk('web/cpack/teacher'); ok(!pngs.length, 'không commit PNG gốc vào web/cpack/teacher');
 // 2) chạy photo.js trong vm
 const mk = (cfgv, hash = '#/', store = {}) => {
