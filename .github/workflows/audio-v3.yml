@@ -227,7 +227,7 @@ jobs:
           rm -f ~/.ssh/m2
           bash scripts/ci/commit-regen.sh "Âm thanh: giọng tự nhiên -s3 (còn $LEFT câu trước lượt này) [CF-Pages-Skip]" \
             'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json && node scripts/muse/report.mjs .media-out/.v3' \
-            web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js infra/muse-thieu.tsv
+            web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js infra/muse-thieu.tsv infra/city-keys.txt
       - name: Chỉ mục → chính nhánh PR (dispatch ref=nhánh)
         if: github.ref != 'refs/heads/main' && github.event.inputs.rollback_tier == ''
         env: { BR: '${{ github.ref_name }}', LEFT: '${{ needs.plan.outputs.left }}' }
