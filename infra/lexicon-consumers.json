@@ -277,6 +277,16 @@
    "what": "đo nhẹ chỉ đọc: số nghĩa/từ gốc, cấp, loại, độ phủ ví dụ/IPA/ảnh (docs/research/vocab-top1-2311.md)",
    "via": "loadAllPlus",
    "job": "chạy tay / content-qa"
+  },
+  "scripts/vocab-img/muse-pack.mjs": {
+   "what": "gói ảnh nghĩa từ gửi Muse (hàng đợi theo nghĩa thiếu/yếu ảnh, kể cả mục mở rộng)",
+   "via": "loadAllPlus",
+   "job": "chạy tay khi gửi lô Muse (docs/METHODS.md vocab-img)"
+  },
+  "scripts/vocab-img/upgrade-pack.mjs": {
+   "what": "hàng đợi NÂNG ảnh nghĩa từ cho Muse (nghĩa cụ thể A1–B1 điểm ảnh thấp, kể cả mục mở rộng)",
+   "via": "loadAllPlus",
+   "job": "chạy tay khi gửi lô Muse"
   }
  },
  "todo": {
