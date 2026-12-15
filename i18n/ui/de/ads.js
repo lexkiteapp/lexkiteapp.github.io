@@ -5,7 +5,7 @@
 "Xem video":"Video ansehen",
 "Ôn 10 thẻ để mở thêm {n} lượt – miễn phí.":"Wiederhole 10 Karten, um {n} weitere Versuche freizuschalten – kostenlos.",
 "Ôn thẻ ngay":"Jetzt wiederholen",
-"Đã cộng thêm lượt – thử lại sau vài giây.":"Zusätzliche Versuche gutgeschrieben – versuche es in ein paar Sekunden erneut.",
+"Đã cộng thêm lượt – thử lại sau vài giây.":"Zusätzliche Versuche gutgeschrieben – versuchen Sie es in ein paar Sekunden erneut.",
 "Đã ôn {r}/{need} thẻ hôm nay – ôn thêm để nhận lượt.":"Heute {r}/{need} Karten wiederholt – wiederhole mehr, um Versuche zu bekommen.",
 });
 })(typeof self !== 'undefined' ? self : this);

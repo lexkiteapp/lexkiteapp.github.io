@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
 "Bấm để nghe.":"Zum Anhören tippen.",
 "Chuyên mục":"Rubriken",
-"Chưa có ghi chú cách dùng riêng cho “{w}”. Dưới đây là những gì Lexkite biết về từ này và các từ gần giống.":"Für „{w}“ gibt es noch keine Hinweise zum Gebrauch. Hier ist, was Lexkite über das Wort weiß, plus ähnliche Wörter.",
+"Chưa có ghi chú cách dùng riêng cho “{w}”. Dưới đây là những gì Lexkite biết về từ này và các từ gần giống.":"Für „{w}“ gibt es noch keine Gebrauchshinweise. Hier finden Sie die Informationen von Lexkite zu diesem Wort sowie ähnliche Wörter.",
 "Chưa đúng.":"Nicht ganz.",
 "Chọn đáp án đúng – có kết quả ngay. Phím tắt: A–D hoặc 1–4.":"Wähle die richtige Antwort – das Ergebnis siehst du sofort. Tasten: A–D oder 1–4.",
 "Collocation – cụm hay đi cùng":"Kollokationen – Wörter, die zusammengehören",

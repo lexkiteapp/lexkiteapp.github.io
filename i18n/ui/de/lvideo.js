@@ -3,7 +3,7 @@
 "Chưa đúng. Đáp án: {a} – đã thêm vào thẻ ôn.":"Nicht ganz. Antwort: {a} – zu Ihren Wiederholungskarten hinzugefügt.",
 "Các phần của video":"Videokapitel",
 "Câu hỏi nhanh":"Kurze Frage",
-"Không phát được video – thử lại sau.":"Das Video konnte nicht abgespielt werden. Versuche es später erneut.",
+"Không phát được video – thử lại sau.":"Das Video konnte nicht abgespielt werden – versuchen Sie es später erneut.",
 "Phát video: {t}":"Video abspielen: {t}",
 "Video bài học":"Lektionsvideo",
 "Video của ngày":"Video des Tages",
