@@ -92,6 +92,26 @@
     state() { return { playing, i, n: q.length, rate, until, id, bg }; },
     _reset() { a = pre = null; q = []; i = 0; id = ''; opt = {}; playing = false; rate = 1; until = 0; seq++; preUrl = ''; }
   };
+  // Nút "Nghe liên tục" + hẹn giờ cho trang Nghe (listening.js gọi sau khi nạp gói lười 'bgaudio'): chỉ các câu đã có tệp giọng tự nhiên
+  api.mountListen = function (c) {
+    const { p, player, aUrl, t, $ } = c, kv = g.KVoice && g.KVoice.voices ? g.KVoice.voices(p) : null, host = $('#lPlayer');
+    if (!api.enabled() || !host || !kv || !g.LISTEN_AUDIO) return;
+    const items = p.script.map(l => {
+      if (l.pause != null || !(l.t || l.say)) return null;
+      const k = g.KVoice.lineKey(l.say ? kv._narrator : (kv[l.s] || kv._narrator), l.say || l.t);
+      return g.LISTEN_AUDIO.has(k) ? { url: aUrl(k), title: l.say ? t('Lời dẫn') : ((p.speakers[l.s] || {}).name || l.s), artist: p.title } : null;
+    }).filter(Boolean);
+    if (!items.length || $('#lBg')) return;
+    const b = D.createElement('button'), sl = D.createElement('select'), lab = '🎧 ' + t('Nghe liên tục');
+    b.className = 'btn ghost'; b.id = 'lBg'; b.textContent = lab; sl.id = 'lSleep'; sl.hidden = true; sl.setAttribute('aria-label', t('Hẹn giờ tắt'));
+    sl.innerHTML = '<option value="0">' + t('Hẹn giờ tắt') + '</option>' + SLEEP.slice(1).map(m => '<option value="' + m + '">' + t('{n} phút', { n: m }) + '</option>').join('');
+    host.appendChild(b); host.appendChild(sl);
+    b.onclick = () => {
+      if (api.state().n && api.state().playing) { api.pause(); b.textContent = lab; return; }
+      player.stop(); api.start({ id: 'listen:' + p.id, items, album: p.title, onEnd: () => { b.textContent = lab; } }); b.textContent = '⏸ ' + t('Tạm dừng'); sl.hidden = false;
+    };
+    sl.onchange = () => api.setSleep(+sl.value);
+  };
   g.LKBg = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

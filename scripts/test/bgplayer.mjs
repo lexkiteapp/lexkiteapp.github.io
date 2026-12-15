@@ -1,4 +1,4 @@
-// LKBg (web/js/bgplayer.js): hàng đợi ended→câu kế, Media Session handlers, hẹn giờ theo mốc thời gian (không timer), nhớ vị trí, nạp trước ≤1 tệp, cờ tắt.
+// LKBg (web/cpack/bg/bgplayer.js): hàng đợi ended→câu kế, Media Session handlers, hẹn giờ theo mốc thời gian (không timer), nhớ vị trí, nạp trước ≤1 tệp, cờ tắt.
 import fs from 'node:fs'; import vm from 'node:vm';
 let bad = 0; const t = (n, ok) => { if (!ok) { bad++; console.error('✗', n); } };
 const store = {}; const handlers = {}; let created = 0, timers = 0;
@@ -10,7 +10,7 @@ const g = { document: { visibilityState: 'visible', addEventListener() {}, body:
   navigator: { mediaSession: { setActionHandler: (n, f) => { handlers[n] = f; }, setPositionState() {} } }, CustomEvent: class {}, dispatchEvent() {},
   localStorage: { getItem: k => store[k] ?? null, setItem: (k, v) => { store[k] = String(v); }, removeItem: k => { delete store[k]; } },
   setTimeout: () => { timers++; }, setInterval: () => { timers++; } };
-g.window = g; vm.createContext(g); vm.runInContext(fs.readFileSync('web/js/bgplayer.js', 'utf8'), g);
+g.window = g; vm.createContext(g); vm.runInContext(fs.readFileSync('web/cpack/bg/bgplayer.js', 'utf8'), g);
 const B = g.LKBg; const items = [1, 2, 3].map(n => ({ url: `https://x/${n}.mp3`, title: 'T' + n }));
 let idx = [], ended = 0; t('enabled mặc định', B.enabled());
 B.start({ id: 'dlg1', items, onIndex: i => idx.push(i), onEnd: () => ended++ });
@@ -28,5 +28,6 @@ B._reset(); B.start({ id: 'dlg2', items, from: 2 }); t('from=2', B.state().i ===
 t('nhớ vị trí', JSON.parse(store['lk.bg:dlg2']).i === 2);
 B._reset(); B.start({ id: 'dlg2', items }); t('khôi phục từ vị trí đã lưu', B.state().i === 2);
 store['lk.cfg'] = '{"bgaudio":0}'; t('kill switch bgaudio=0', !B.enabled());
-const src = fs.readFileSync('web/js/bgplayer.js', 'utf8'); t('không setTimeout/Wake Lock/AudioContext', !/setTimeout|setInterval|wakeLock|AudioContext/.test(src.replace(/\/\*[\s\S]*?\*\//, '')));
+const src = fs.readFileSync('web/cpack/bg/bgplayer.js', 'utf8'); t('không setTimeout/Wake Lock/AudioContext', !/setTimeout|setInterval|wakeLock|AudioContext/.test(src.replace(/\/\*[\s\S]*?\*\//, '')));
+t('mountListen có (nút Nghe liên tục nằm ở gói lười, không ở khung)', typeof B.mountListen === 'function');
 if (bad) process.exit(1); console.log('✓ bgplayer: hàng đợi, Media Session, hẹn giờ, nhớ vị trí, kill switch');
