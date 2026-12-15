@@ -14,6 +14,7 @@ g.window = g; vm.createContext(g); vm.runInContext(fs.readFileSync('web/js/bgpla
 const B = g.LKBg; const items = [1, 2, 3].map(n => ({ url: `https://x/${n}.mp3`, title: 'T' + n }));
 let idx = [], ended = 0; t('enabled mặc định', B.enabled());
 B.start({ id: 'dlg1', items, onIndex: i => idx.push(i), onEnd: () => ended++ });
+t('1 phần tử Audio cho cả hàng đợi (+1 nạp trước, không new Audio mỗi câu)', created <= 2);
 t('đang phát câu 0', B.state().playing && B.state().i === 0);
 for (const h of ['play', 'pause', 'nexttrack', 'previoustrack', 'seekto', 'seekbackward', 'seekforward', 'stop']) t('handler ' + h, typeof handlers[h] === 'function');
 handlers.nexttrack(); t('next → 1', B.state().i === 1);
