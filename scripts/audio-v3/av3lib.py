@@ -24,6 +24,7 @@ def gate(ref, heard, mos, x16, orig=None, sr=16000, human=False):
     lead, tail = on[0] / 100, (len(db) - 1 - on[-1]) / 100
     if human:
         if not 0.2 <= len(x16) / sr <= 15: return f'độ dài {len(x16) / sr:.2f}s'
+    if lead > EDGE_MAX or tail > EDGE_MAX: return f'lặng mép {lead:.2f}/{tail:.2f}'   # (PR #4217 lỡ xoá dòng này khi dời SNR sang noise.py → selftest 'lặng đầu' đỏ, issue #4391)
     run, gap = 0, 0
     for v in db[on[0]:on[-1] + 1]:
         run = run + 1 if v <= -40 else 0; gap = max(gap, run)
