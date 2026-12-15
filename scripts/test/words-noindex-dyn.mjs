@@ -80,13 +80,13 @@ for (const l of langs) {
 // ---------- 3) en: khung tải ở trình duyệt (docs/specs/words-noindex-en.md) ----------
 ok(shardCount('en') === 256 && shardCount('ko') === SHARD_N && shardPath('en', 'apple') === `/en/words/_n/${shardOf('apple', 256)}.ndjson`, 'shardCount/shardPath: en 256 shard, ngôn ngữ R2 8 shard');
 const rd = fs.readFileSync('web/_redirects', 'utf8');
-ok(/^\/en\/words\/:slug \/en\/words\/_n\/page 200$/m.test(rd) && /^\/en\/words\/:slug\/ \/en\/words\/_n\/page 200$/m.test(rd), '_redirects: /en/words/:slug(/) → /en/words/_n/page 200 (không đuôi .html, không Function)');
+ok(!/\/en\/words\//.test(rd), '_redirects: KHÔNG có luật /en/words (rewrite 200 đè cả file tĩnh – đo preview 15/12)');
 ok(!/"\/en\/words\//.test(fs.readFileSync('web/_routes.json', 'utf8')), '_routes.json: KHÔNG chứa /en/words (en không tốn lượt Function)');
-const pg = path.join(D, 'en', 'words', '_n', 'page.html');
+const pg = path.join(D, 'en', 'words', '404.html');
 if (!fs.existsSync(pg)) console.log(`· words-noindex-dyn: chưa có ${pg} – bỏ qua phần khung tải en`);
 else {
   const html = fs.readFileSync(pg, 'utf8'), js = html.slice(html.indexOf('<script>') + 8, html.indexOf('</script>'));
-  ok(/<meta name="robots" content="noindex,follow">/.test(html) && /<noscript>/.test(html), 'page.html: noindex + noscript');
+  ok(/<meta name="robots" content="noindex,follow">/.test(html) && /<noscript>/.test(html), '404.html (en/words): noindex + noscript');
   const run = async pathname => {
     let out = null, hidden = true; const doc = { getElementById: () => ({ set hidden(v) { hidden = v; } }), open() {}, write(h) { out = h; }, close() {} };
     const sb = { location: { pathname }, document: doc, fetch: async u => { const f = path.join(D, u); return fs.existsSync(f) ? { ok: true, text: async () => fs.readFileSync(f, 'utf8') } : { ok: false }; }, JSON, Math, Promise };
