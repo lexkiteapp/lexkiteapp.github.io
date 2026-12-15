@@ -1,0 +1,78 @@
+// 📲 Băng rôn Tải app đầu trang (web/js/getapp-bar.js) trên Chromium thật – CI journey-e2e.yml (không chạy trên Mac).
+// Kiểm: không chèn lúc mở đầu, chèn sau thao tác (đổi trang), CLS ngoài thao tác = 0, cao ≤ 32 px, không che nút (elementFromPoint), ✕ gỡ + nhớ.
+// Chụp 390 (Android → Google Play) + 1280 (Chrome máy tính → Chrome Web Store) × sáng/tối để duyệt. Hermetic: serve() + ?sandbox=1.
+// Chạy: node scripts/test/getapp-shots.mjs [--root dist] [--out DIR]
+import fs from 'node:fs';
+import { chromium } from 'playwright';
+import { serve } from './stitch-screens.mjs';
+import { noProd } from './lib/no-prod.mjs';
+
+const A = process.argv.slice(2), arg = (k, d) => (A.includes(k) ? A[A.indexOf(k) + 1] : d);
+const ROOT = arg('--root', 'web'), OUT = arg('--out', ''), O = 'https://lk.test', Q = '/app/?sandbox=1&hl=vi';
+if (OUT) fs.mkdirSync(OUT, { recursive: true });
+let fails = 0, n = 0; const ok = (c, m) => { n++; console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails++; };
+const UA = {
+  android: 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36',
+  chrome: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36',
+};
+const CASES = [
+  { id: '390', vp: { width: 390, height: 844 }, ua: UA.android, touch: true, kind: 'play' },
+  { id: '1280', vp: { width: 1280, height: 800 }, ua: UA.chrome, touch: false, kind: 'cws' },
+];
+const browser = await chromium.launch();
+for (const C of CASES) for (const scheme of ['light', 'dark']) {
+  const tag = `${C.id} ${scheme}`;
+  const ctx = await browser.newContext({ viewport: C.vp, userAgent: C.ua, hasTouch: C.touch, isMobile: C.touch, colorScheme: scheme, ignoreHTTPSErrors: true, serviceWorkers: 'block' });
+  await noProd(ctx); // media/audio → GitHub, /api → offline (luật no-prod-hosts); serve() đăng ký sau nên phục vụ lk.test trước
+  await serve(ctx, ROOT);
+  await ctx.addInitScript(() => {
+    try { if (!sessionStorage.getItem('__ga')) { sessionStorage.setItem('__ga', '1'); localStorage.setItem('sbx.settings', JSON.stringify({ onboarded: true })); localStorage.setItem('vb.flag.getapp', '1'); } } catch (e) { /* bỏ qua */ }
+    window.__cls = 0; // dịch bố cục KHÔNG do thao tác (Chrome bỏ qua dịch ≤ 500 ms sau input – hadRecentInput)
+    try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch (e) { /* bỏ qua */ }
+  });
+  const page = await ctx.newPage(), errs = [];
+  page.on('pageerror', e => errs.push(String(e.message).slice(0, 160)));
+  await page.goto(O + Q + '#/home', { waitUntil: 'load' });
+  await page.waitForFunction(() => window.App && window.App.routeToken && window.App.routeToken() > 0 && window.App.drawn().tok > 0, null, { timeout: 30000 }).catch(() => {});
+  const loaded = await page.waitForFunction(() => !!(window.App && window.App.getappBar), null, { timeout: 25000 }).then(() => true).catch(() => false);
+  ok(loaded, `${tag}: gói getapp nạp lúc rảnh`);
+  if (C.kind === 'cws') await page.waitForTimeout(1300); // get-app.js cần ~1 s để biết add-on đã cài chưa
+  ok(loaded && await page.evaluate(k => window.LKGetApp.kind() === k, C.kind), `${tag}: đích = ${C.kind}`);
+  ok(!(await page.$('#gab')), `${tag}: lần mở đầu (chưa thao tác) không chèn`);
+  // thao tác thật: bấm một link điều hướng đang hiện
+  const link = page.locator(['#/dict', '#/stats', '#/me', '#/words', '#/library'].map(h => `a[href="${h}"]:visible`).join(', ')).first();
+  const hasLink = await link.count().then(c => c > 0).catch(() => false);
+  if (hasLink) await link.click({ timeout: 5000 }).catch(() => {});
+  else { await page.mouse.click(C.vp.width / 2, C.vp.height - 4); await page.evaluate(() => { location.hash = '#/dict'; }); }
+  const shown = await page.waitForSelector('#gab', { state: 'visible', timeout: 5000 }).then(() => true).catch(() => false);
+  ok(shown, `${tag}: đổi trang sau thao tác → băng rôn hiện (${hasLink ? 'bấm link' : 'bấm + đổi hash'})`);
+  await page.waitForTimeout(800);
+  const m = await page.evaluate(() => {
+    const b = document.getElementById('gab'); if (!b) return null;
+    const r = b.getBoundingClientRect(), go = b.querySelector('.gab-go'), x = b.querySelector('.gab-x'), g = go.getBoundingClientRect(), xr = x.getBoundingClientRect();
+    const top = (el, rr) => { const e = document.elementFromPoint(rr.left + rr.width / 2, rr.top + rr.height / 2); return !!e && (e === el || el.contains(e)); };
+    const first = b.parentElement.firstElementChild === b;
+    return { h: r.height, top: r.top, w: r.width, go: top(go, g), x: top(x, xr), href: go.href, txt: go.textContent, first, cls: window.__cls };
+  });
+  ok(m && m.h > 0 && m.h <= 32, `${tag}: cao ${m && m.h} px ≤ 32`);
+  ok(m && m.first && Math.abs(m.top) < 1, `${tag}: nằm đầu trang, trong dòng chảy (top ${m && m.top})`);
+  ok(m && m.go && m.x, `${tag}: nút cài và ✕ không bị phủ (elementFromPoint)`);
+  ok(m && (C.kind === 'play' ? /play\.google\.com.*referrer=/.test(m.href) : /chromewebstore\.google\.com.*utm_campaign=bar/.test(m.href)), `${tag}: link cửa hàng có nguồn (${m && m.href})`);
+  ok(m && m.cls < 0.001, `${tag}: CLS ngoài thao tác = ${m && m.cls.toFixed(4)}`);
+  if (OUT && shown) await page.screenshot({ path: `${OUT}/getapp-${C.id}-${scheme}.png`, clip: { x: 0, y: 0, width: C.vp.width, height: Math.min(C.vp.height, 360) } });
+  if (OUT && shown && scheme === 'light') await page.screenshot({ path: `${OUT}/getapp-${C.id}-${scheme}-full.png` });
+  // ✕ → gỡ, nhớ 14 ngày, không dịch bố cục ngoài thao tác
+  if (shown) {
+    await page.click('#gab .gab-x');
+    const gone = await page.waitForSelector('#gab', { state: 'detached', timeout: 3000 }).then(() => true).catch(() => false);
+    const st = await page.evaluate(() => { try { return JSON.parse(localStorage.getItem('lk.gab')); } catch (e) { return null; } });
+    ok(gone && st && st.n === 1 && st.u - Date.now() > 13.9 * 864e5, `${tag}: ✕ gỡ băng rôn + ẩn 14 ngày`);
+    await page.waitForTimeout(600);
+    ok(await page.evaluate(() => window.__cls < 0.001), `${tag}: sau ✕ CLS ngoài thao tác vẫn 0`);
+  }
+  ok(!errs.length, `${tag}: 0 lỗi trang (${errs.join(' | ')})`);
+  await ctx.close();
+}
+await browser.close();
+console.log(fails ? `✗ getapp-shots: ${fails}/${n} lỗi` : `✓ getapp-shots: ${n} kiểm đạt`);
+process.exit(fails ? 1 : 0);

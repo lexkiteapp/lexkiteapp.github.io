@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/es/getapp.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.es=Object.assign(D.es||{},{_j9zc:"Aprende cuando quieras en tu móvil con la app Lexkite",_9blg:"Guarda palabras nuevas con un toque mientras navegas",_5zmm:"Gratis en {s}",_w4qx:"Recordatorios diarios de estudio en tu móvil",_avue:"Añadir al navegador",_45sh:"Consulta significados en cualquier web con Lexkite"});})(typeof self!=='undefined'?self:this);

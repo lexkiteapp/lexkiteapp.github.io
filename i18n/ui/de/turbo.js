@@ -5,7 +5,7 @@
 "Chưa nghe được – thử lại hoặc bỏ qua.":"Nichts verstanden – erneut versuchen oder überspringen.",
 "Chưa đủ từ có ảnh – thử lại sau.":"Noch nicht genug Wörter mit Bild – versuchen Sie es später.",
 "Chọn đúng tranh":"Wählen Sie das richtige Bild",
-"Các từ này sẽ được ôn lại vào ngày mai.":"Diese Wörter kommen morgen zur Wiederholung zurück.",
+"Các từ này sẽ được ôn lại vào ngày mai.":"Diese Wörter werden morgen zur Wiederholung fällig.",
 "Học thêm {n} từ":"{n} weitere Wörter lernen",
 "Máy nghe được: {heard} ({score}%)":"Verstanden: {heard} ({score}%)",
 "Nghe giọng bạn":"Eigene Aufnahme anhören",

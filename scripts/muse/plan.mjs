@@ -5,7 +5,7 @@
 // dùng lại nguyên cơ chế -s3 (lười, đường lùi về giọng cũ, kill switch lk.cfg.v.audio_v3=0, hoàn tác theo tầng). inApp=false: câu chưa có trong app (đề xuất) – vẫn nạp, chờ nối lời.
 import fs from 'node:fs'; import vm from 'node:vm'; import { collect } from '../sentence-audio/corpus.mjs';
 
-const A = process.argv.slice(2), out = A.includes('--out') ? A[A.indexOf('--out') + 1] : '.muse/plan.json', VOICE = { emma: 'af_heart', james: 'am_michael' };
+const A = process.argv.slice(2), out = A.includes('--out') ? A[A.indexOf('--out') + 1] : '.muse/plan.json', VOICE = { emma: 'af_heart', james: 'am_michael' }, LANG = { de: 'de', deutsch: 'de', es: 'es', 'español': 'es', fr: 'fr', 'français': 'fr', pt: 'pt', 'português': 'pt', ja: 'ja', '日本語': 'ja', ko: 'ko', '한국어': 'ko', zh: 'zh', '中文': 'zh', en: 'en' };
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(`${d}/${e.name}`) : /\.csv$/i.test(e.name) ? [`${d}/${e.name}`] : []);
 const files = A.includes('--scan') ? walk(A[A.indexOf('--scan') + 1]).sort() : A.filter((a, i) => /\.csv$/i.test(a) && A[i - 1] !== '--out');
 if (!files.length) { console.error('không có CSV'); process.exit(1); }
@@ -15,8 +15,15 @@ const parse = csv => { const rows = [], s = fs.readFileSync(csv, 'utf8').replace
 const x = {}; vm.createContext(x); x.self = x; vm.runInContext(fs.readFileSync('web/js/listen/kvoice.js', 'utf8'), x);
 const { jobs } = collect(), seen = new Set(), plan = [];
 for (const csv of files) { const rows = parse(csv), H = rows.shift(), ix = k => H.indexOf(k);
-  for (const r of rows) { const file = r[ix('ten_tep_dich')]; if (seen.has(file)) continue; seen.add(file);
-    const who = r[ix('giong')].toLowerCase(), voice = VOICE[who], text = r[ix('cau_EN')].trim(), kc = ix('khoa') >= 0 ? r[ix('khoa')] : '', keys = kc ? kc.split(';') : [x.KVoice.lineKey(voice, text)];
+  for (const r of rows) { const file = r[ix('ten_tep_dich') >= 0 ? ix('ten_tep_dich') : ix('ten_tep')]; if (seen.has(file)) continue; seen.add(file);
+    const cEN = ix('cau_EN') >= 0 ? ix('cau_EN') : ix('chu_can_doc'), cFile = ix('ten_tep_dich') >= 0 ? ix('ten_tep_dich') : ix('ten_tep'); 
+    const L = ix('ngon_ngu') >= 0 ? LANG[(r[ix('ngon_ngu')] || '').trim().toLowerCase()] : '', who = r[ix('giong')].toLowerCase(), text = r[cEN].trim();
+    if (L && L !== 'en') { const k = x.KVoice.lineKey(`${L}:muse`, text); plan.push({ file: r[cFile], keys: [k], text, inApp: false, lang: L }); continue; }   // ngôn ngữ đích: khoá lang|giọng|chữ (không đụng khoá en); CHỈ lô thử (ingest không xuất bản)
+    const voice = VOICE[who] || (/\b(af_\w+|am_\w+|bf_\w+|bm_\w+)\b/.exec(who) || [])[1];   // City: "Tên (nữ|nam; mã app af_heart|am_michael)" → mã giọng của app; không phải Emma/James mà không có mã → lỗi (không đoán)
+    if (!voice) { console.error(`giọng không rõ: "${r[ix('giong')]}" (${r[cFile]})`); process.exit(1); }
+    const fk = /(?:^|\/)([0-9a-z]+)\.mp3$/.exec(r[cFile] || '')?.[1], wantK = x.KVoice.lineKey(voice, text);
+    if (ix('giong') >= 0 && !VOICE[who] && fk && fk !== wantK) { console.error(`khóa tên tệp ${fk} ≠ khóa tính lại ${wantK} (${r[cFile]}) – lệch băm/chữ`); process.exit(1); }   // gói City đặt tên tệp = khóa: bắt lệch
+    const kc = ix('khoa') >= 0 ? r[ix('khoa')] : '', keys = kc ? kc.split(';') : [wantK];
     plan.push({ file, keys, text, inApp: keys.every(k => jobs.has(k)) }); } }
 
 fs.mkdirSync(out.replace(/\/[^/]*$/, '') || '.', { recursive: true }); fs.writeFileSync(out, JSON.stringify(plan));

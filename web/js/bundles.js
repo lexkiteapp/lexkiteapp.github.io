@@ -98,6 +98,7 @@
     d5: ['js/i18n/en/d5.js', 'cpack/d5/d5.js'], // 🔁 lỗi sai quay lại đúng lúc: loại lỗi + "Vì sao" + đóng sau 2 lần cách ≥ 1 ngày (nhóm thử D5; nạp từ mistake-variant.js)
     d2: ['cpack/d2/tomorrow.js'], // 🌙 kết bài có lý do quay lại: "Ngày mai" + xin quyền nhắc (nhóm thử D2; nạp từ remind.js)
     mail: ['cpack/mail-app/mail.js'], // email nhắc học (remind.js mailSync)
+    getapp: ['js/i18n/en/getapp.js', 'js/getapp-bar.js'], // 📲 băng rôn mỏng Tải app/Thêm vào Chrome đầu trang, nạp lúc rảnh từ idle-page.js (docs/specs/getapp-bar.md)
     install: ['js/i18n/en/install.js', 'js/install-sheet.js'], // 📲 mời cài app ở khoảnh khắc giá trị (docs/INSTALL-GROWTH.md)
     settings: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/settings.js', 'js/settings.js'], // ⚙️ khung Stitch v2 (mục lục nhóm hàng) + trang Cài đặt
     // 🔥 lớp giữ thói quen – luôn nạp cùng gói 'streak' (mỗi file

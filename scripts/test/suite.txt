@@ -319,6 +319,7 @@ node scripts/test/learn-correct.mjs
 node scripts/test/learn-progress.mjs
 node scripts/test/api-nocache.mjs
 node scripts/test/get-app.mjs
+node scripts/test/getapp-bar.mjs
 node scripts/test/install-links.mjs
 node scripts/test/brand-check.mjs
 node scripts/test/token-contrast.mjs
@@ -667,3 +668,5 @@ node scripts/test/muse-lines.mjs
 node scripts/muse/watch.mjs --offline
 node scripts/test/teacher-hello-pick.mjs
 node scripts/test/muse-bulk.mjs
+node scripts/test/muse-lang.mjs
+node scripts/test/share-og.mjs

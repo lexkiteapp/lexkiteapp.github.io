@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/ru/getapp.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.ru=Object.assign(D.ru||{},{_j9zc:"Учитесь в любое время на телефоне с приложением Lexkite",_9blg:"Сохраняйте новые слова одним касанием при чтении сайтов",_5zmm:"Бесплатно в {s}",_w4qx:"Ежедневные напоминания об учёбе на телефоне",_avue:"Добавить в браузер",_45sh:"Значения слов на любой веб-странице с Lexkite"});})(typeof self!=='undefined'?self:this);

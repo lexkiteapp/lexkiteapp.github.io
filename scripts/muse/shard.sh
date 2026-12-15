@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Chia bản thu Muse thành shard (mỗi shard = một nhánh muse-in/<tên> của repo PRIVATE lexkite-muse-staging; cần chạy open-staging.sh một lần) rồi gửi workflow muse-bulk.yml (docs/muse/AUDIO-HOSTING.md).
+# Dựng gói/CSV trước khi chia shard: scripts/muse/pack-blog.mjs (gói blog A, tham số bỏ qua N bài đầu), scripts/muse/pack-lang.mjs (lô thử ngôn ngữ), scripts/muse/city-csv.mjs (CSV City từ txt đã giao + đối chiếu mp3).
 # Nhẹ: giải nén + git push (không xử lý âm thanh trên máy). Dùng: MUSE_ROOT=$TMPDIR/muse-all bash scripts/muse/shard.sh <tầng-nhóm> <số-shard> [--dispatch <kho>]  (env MUSE_ASR1=small.en|base.en|bench, MUSE_REF=main)
 #   tầng-nhóm: tiền tố lô, vd 'F-loigiaovien,T0,T1' hoặc 'F-loigiaovien-001' → shard theo lô CSV (≤ ~4k tệp/shard), mỗi shard chỉ chứa CSV + tệp của các lô đó.
 set -euo pipefail
