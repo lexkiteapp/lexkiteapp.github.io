@@ -97,7 +97,7 @@ jobs:
         run: node scripts/test/journey-e2e.mjs --root dist --lang vi --device m360,m390 --only 1,2 --out je-out/vi-360
       - name: Welcome + thiết lập lần đầu (docs/specs/welcome.md)
         if: always() && matrix.lang == 'vi'
-        run: node scripts/test/welcome-journey.mjs --root dist
+        run: node scripts/test/welcome-journey.mjs --root dist --shots je-out/vi-fl60
       - if: always()
         run: cat je-out/${{ matrix.lang }}*/summary.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
       - uses: actions/upload-artifact@v4

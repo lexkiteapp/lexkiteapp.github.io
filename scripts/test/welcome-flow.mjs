@@ -164,7 +164,11 @@ click($('[data-lv=s0]')); await tick(); ok($('[data-lv=s0][aria-checked=true]') 
 S.settings.onboarded = true; delete S.settings.placement; w.sessionStorage.removeItem('lk.onbPick');
 
 // ---- P1-11: không bài thử trước thiết lập; mục tiêu + cường độ hỏi lại ĐÚNG 1 lần ở Hôm nay sau bài đầu, luồng chỉnh chỉ lưu 2 ô đó ----
-ok(!/FirstLesson\.run\(view/.test(app), 'không còn bài thử 60 giây trước thiết lập (không chồng 2 bài thử trên đường tới Bài 1)');
+{ const wp = rd('web/js/welcome-page.js'), A = w.App, L = w.localStorage; // fl60 (15/12): thử nghiệm đảo P1-11 – mặc định & đối chứng vẫn là luồng P1-11
+  ok((app.match(/FirstLesson\.run\(view/g) || []).length === 1 && /if \(fresh && App\.fl60On && App\.fl60On\(\)\) \{/.test(wp), 'bài 60 giây trước thiết lập CHỈ khi cờ fl60 bật (đối chứng giữ P1-11)');
+  ok(/how => \{ if \(how === 'done'\) state\.settings\.flDone = 1;/.test(wp), 'fl60: bài 60 giây THAY bài thử 3 phút của Bài 1 (flDone) – không chồng 2 bài thử');
+  ok(A.fl60Arm() === '' && !A.fl60On(), 'jsdom/sandbox: không tự vào nhóm fl60 (luồng P1-11)');
+  L.setItem('vb.flag.fl60', '1'); ok(A.fl60On(), 'vb.flag.fl60=1 ép bật'); L.setItem('vb.flag.fl60', '0'); ok(!A.fl60On(), 'vb.flag.fl60=0 = kill switch về luồng cũ'); L.removeItem('vb.flag.fl60'); }
 { const mt = () => ($('#modal').hidden ? '' : $('#modalBox').textContent.trim().slice(0, 80)), shut = () => { if (!$('#modal').hidden) w.UI.closeModal(); };
   S.settings.onboarded = true; S.settings.planAsk = 1; S.game.xp = 0; shut(); await go('#/tests', 200); await go('#/home', 1500);
   ok(!$('#modal:not([hidden]) #paGo') && S.settings.planAsk === 1, 'chưa có XP (chưa xong bài đầu): chưa hỏi – ' + mt());
