@@ -175,6 +175,7 @@ export const DRIVE = async k => { const nz = v => String(v).trim().replace(/[.,!
     for (let n = 0; n < 30 && !q('.wi-card'); n++) { const it = App._lsn && App._lsn.sess.cur; if (!it) break;
       if (q('#lsnGo')) { q('#lsnGo').click(); await w(300); continue; }
       if (q('.lsn-opts .lsn-opt')) pick(it);
+      else if (q('.lsn-match')) { for (const a of qa('.lsn-match [data-s="w"]')) { a.click(); const b = q(`.lsn-match [data-s="m"][data-m="${a.dataset.m}"]`); if (b) b.click(); await w(60); } } // 15/12: Phiên có bài ghép cặp (câu 11/11) → vòng lái kẹt, .wi-card=0, shard 1 đỏ trên main từ 14/12
       else if (q('#lsnBank')) { const used = new Set(); for (const x of String(it.answer).split(/\s+/)) { const b = qa('#lsnBank .lsn-tile').find(t => !used.has(t) && nz(t.textContent) === nz(x)); if (b) { used.add(b); b.click(); } } }
       else if (q('#lsnIn')) { q('#lsnIn').value = it.answer; q('#lsnIn').dispatchEvent(new Event('input')); }
       else if (q('#lsnNoS')) { q('#lsnNoS').click(); await w(300); continue; }
