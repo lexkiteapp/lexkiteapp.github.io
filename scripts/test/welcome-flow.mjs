@@ -15,7 +15,7 @@ const rd = f => fs.readFileSync(f, 'utf8');
 // ---- 1. tĩnh: tách khung, canh khởi động, lưu không dấu + ----
 const app = appSrc() + rd('web/js/bundles.js'), onb = rd('web/js/onboard.js'), wl = rd('web/js/welcome.js') + rd('web/js/st/v2/welcome.js') + rd('web/js/st/v2/welcome-desk.js'), pl = rd('web/js/placement.js'), frames = ['goal', 'level', 'target', 'pace', 'ready'].map(k => rd(`web/js/st/v2/onb-${k}.js`));
 ok(!firstLoadFiles().includes('/js/welcome.js') && /welcome: \[[^\]]*'js\/welcome\.js'\]/.test(app) && /ROUTE_BUNDLE = \{[^}]*\bwelcome: \['welcome', 'welcp'\],/.test(app), 'welcome.js là gói lười, route nạp đúng gói');
-ok(!firstLoadFiles().includes('/js/welcome-page.js') && /welcp: \['js\/welcome-page\.js'\]/.test(app) && /b\.splice\(0, b\.length, 'welcp'\)/.test(app) && ['routes.welcome = ', 'async function finishOnboarding', 'function loginOnboard', 'function planAsk', 'async function setup'].every(k => rd('web/js/welcome-page.js').includes(k)) && !/routes\.welcome = |function finishOnboarding|function loginOnboard/.test(rd(appParts()[0])), 'B3 BA3: route chào/thiết lập + finishOnboarding + loginOnboard + planAsk ở welcome-page.js (gói welcp; #/welcome/setup chỉ nạp welcp), không còn trong app.js');
+ok(!firstLoadFiles().includes('/js/welcome-page.js') && !firstLoadFiles().includes('/js/fl60.js') && /welcp: \['js\/fl60\.js', 'js\/welcome-page\.js'\]/.test(app) && /b\.splice\(0, b\.length, 'welcp'\)/.test(app) && ['routes.welcome = ', 'async function finishOnboarding', 'function loginOnboard', 'function planAsk', 'async function setup'].every(k => rd('web/js/welcome-page.js').includes(k)) && !/routes\.welcome = |function finishOnboarding|function loginOnboard/.test(rd(appParts()[0])), 'B3 BA3: route chào/thiết lập + finishOnboarding + loginOnboard + planAsk ở welcome-page.js (gói welcp; #/welcome/setup chỉ nạp welcp), không còn trong app.js');
 ok(!/id="wCard"|id="wFeats"|data-wg=/.test(app) && /wCard/.test(wl) && /wFeats/.test(wl) && /#loginH/.test(wl) && /data-wjump/.test(wl), 'markup trang giới thiệu chỉ còn ở welcome.js');
 ok(/!document\.querySelector\('#lkHero,[^']*'\)\) skel = setTimeout/.test(app), 'khung chờ không thay khung chào #lkHero'); // cùng chỗ: khung tĩnh #lkPath/#lkDict/#lkMe/#lkRv
 ok(/const bootDog = setTimeout\([\s\S]{0,200}errState\(true, true\); \}, 8000\)/.test(app) && /clearTimeout\(bootDog\)/.test(app) && /reload === true \? location\.reload\(\)/.test(app), 'canh khởi động 8 s: thẻ lỗi, Thử lại = tải lại, boot chạy thì hủy');
@@ -164,7 +164,12 @@ click($('[data-lv=s0]')); await tick(); ok($('[data-lv=s0][aria-checked=true]') 
 S.settings.onboarded = true; delete S.settings.placement; w.sessionStorage.removeItem('lk.onbPick');
 
 // ---- P1-11: không bài thử trước thiết lập; mục tiêu + cường độ hỏi lại ĐÚNG 1 lần ở Hôm nay sau bài đầu, luồng chỉnh chỉ lưu 2 ô đó ----
-ok(!/FirstLesson\.run\(view/.test(app), 'không còn bài thử 60 giây trước thiết lập (không chồng 2 bài thử trên đường tới Bài 1)');
+{ const wp = rd('web/js/welcome-page.js'), A = w.App, L = w.localStorage; if (!A.fl60Arm) w.eval(rd('web/js/fl60.js')); // gói lười (welcp/d0)
+  ok(/welcp: \['js\/fl60\.js', 'js\/welcome-page\.js'\]/.test(app) && /d0: \['js\/fl60\.js', 'js\/d0\.js'\]/.test(app), 'fl60.js nạp cùng welcp + d0, không vào khung app'); // fl60 (15/12): thử nghiệm đảo P1-11 – mặc định & đối chứng vẫn là luồng P1-11
+  ok((app.match(/FirstLesson\.run\(view/g) || []).length === 1 && /if \(fresh && App\.fl60On && App\.fl60On\(\)\) \{/.test(wp), 'bài 60 giây trước thiết lập CHỈ khi cờ fl60 bật (đối chứng giữ P1-11)');
+  ok(!/flDone/.test(wp), 'fl60: không đặt flDone – Bài 1 giống hệt đối chứng (15/12: flDone làm Bài 1 mở bằng mạo từ "a" không hình)');
+  ok(A.fl60Arm() === '' && !A.fl60On(), 'jsdom/sandbox: không tự vào nhóm fl60 (luồng P1-11)');
+  L.setItem('vb.flag.fl60', '1'); ok(A.fl60On(), 'vb.flag.fl60=1 ép bật'); L.setItem('vb.flag.fl60', '0'); ok(!A.fl60On(), 'vb.flag.fl60=0 = kill switch về luồng cũ'); L.removeItem('vb.flag.fl60'); }
 { const mt = () => ($('#modal').hidden ? '' : $('#modalBox').textContent.trim().slice(0, 80)), shut = () => { if (!$('#modal').hidden) w.UI.closeModal(); };
   S.settings.onboarded = true; S.settings.planAsk = 1; S.game.xp = 0; shut(); await go('#/tests', 200); await go('#/home', 1500);
   ok(!$('#modal:not([hidden]) #paGo') && S.settings.planAsk === 1, 'chưa có XP (chưa xong bài đầu): chưa hỏi – ' + mt());

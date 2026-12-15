@@ -201,6 +201,46 @@ for (const [li, hl] of ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'j
   ok(!P.errs.length, `${tag}: không lỗi JS: ${P.errs.join(' | ')}`);
   await P.ctx.close();
 }
+// ---- 11. fl60 (15/12, thử nghiệm đảo P1-11 có đo – docs/specs/welcome.md §Thử nghiệm fl60): chạy CẢ HAI nhánh cờ; chờ phần tử có timeout, không ngủ cố định ----
+// bật: Bắt đầu → bài 60 giây (chưa hỏi mục tiêu) → thiết lập → Bài 1 giống đối chứng (từ nội dung, không mở bằng mạo từ) · tắt (kill switch vb.flag.fl60=0): luồng P1-11 ≤ 5 chạm, không thấy bài 60 giây
+{ const SH = A.includes('--shots') ? A[A.indexOf('--shots') + 1] : '', fs = await import('node:fs'); if (SH) fs.mkdirSync(SH, { recursive: true });
+  for (const fl of ['1', '0']) for (const dev of ['phone', 'desk']) {
+    const P = await open('', { seed: { 'vb.flag.fl60': fl }, vp: dev === 'phone' ? { width: 390, height: 844 } : { width: 1280, height: 800 } }), pg = P.page, tag = `fl60=${fl}/${dev}`;
+    const shot = async k => { if (SH) await pg.screenshot({ path: `${SH}/fl60-${fl}-${dev === 'phone' ? 390 : 1280}-${k}.png` }).catch(() => {}); };
+    let taps = 0; const tap = async s => { await pg.locator(s).first().click({ timeout: 10000 }); taps++; };
+    const vis = s => pg.locator(s).first().isVisible().catch(() => false);
+    if (!(await see(pg, 'a[href="#/welcome/setup"]:visible', 20000))) { ok(false, `${tag}: Welcome không có nút Bắt đầu`); await P.ctx.close(); continue; }
+    await P.ready(); await tap('a[href="#/welcome/setup"]:visible');
+    const first = await Promise.race([see(pg, '#flCh', 15000).then(v => v && 'fl'), see(pg, '#obNext', 15000).then(v => v && 'onb')]);
+    if (fl === '1') {
+      ok(first === 'fl' && !(await vis('#obNext')), `${tag}: Bắt đầu → bài 60 giây TRƯỚC khi hỏi mục tiêu/trình độ (${first})`);
+      await shot('1-lesson');
+      for (let q = 0; q < 5 && !(await vis('#flGo')); q++) { // mỗi câu: chạm lần lượt tới khi đúng (sai thì nút khoá, không phạt), chờ câu kế/màn kết
+        const at = await pg.evaluate(() => +((document.querySelector('.fl [role=progressbar]') || {}).getAttribute ? document.querySelector('.fl [role=progressbar]').getAttribute('aria-valuenow') : -1));
+        for (let k = 0; k < 3 && !(await pg.locator('#flCh button.right').count()); k++) { const b = pg.locator(`#flCh button[data-k="${k}"]:not([disabled])`); if (await b.count()) await b.click({ timeout: 5000 }).catch(() => {}); }
+        await pg.waitForFunction(n => !!document.querySelector('#flGo') || +((document.querySelector('.fl [role=progressbar]') || { getAttribute: () => -1 }).getAttribute('aria-valuenow')) > n, at, { timeout: 8000 }).catch(() => {});
+      }
+      ok(await see(pg, '#flGo', 8000), `${tag}: xong 5 câu → màn chúc mừng`); await shot('2-done');
+      await tap('#flGo');
+      ok(await see(pg, '#obNext', 15000) && /s=goal/.test(await P.hash()), `${tag}: sau bài 60 giây → thiết lập từ bước mục tiêu: ${await P.hash()}`); await shot('3-setup');
+      ok(await pg.evaluate(() => localStorage.getItem('vb.firstLessonDone') === '1'), `${tag}: đánh dấu đã làm bài 60 giây (không hiện lại)`);
+    } else ok(first === 'onb' && !(await vis('#flCh')), `${tag}: cờ tắt → thẳng thiết lập, không bài 60 giây (${first})`);
+    for (let i = 0; i < 10 && !/^#\/practice\//.test(await P.hash()); i++) { // đường ngắn nhất tới Bài 1 như mục 10; chờ nút kế xuất hiện thay vì ngủ cố định
+      await pg.waitForSelector('#obNext:visible, #plSkip:visible, #go:visible', { timeout: 8000 }).catch(() => {});
+      if (/^#\/practice\//.test(await P.hash())) break;
+      if (await vis('#obNext')) await tap('#obNext'); else if (await vis('#plSkip')) await tap('#plSkip'); else if (await vis('#go')) await tap('#go');
+      await pg.waitForFunction(h => location.hash !== h || !document.querySelector('#obNext, #plSkip, #go'), await P.hash(), { timeout: 5000 }).catch(() => {});
+    }
+    const atQ = await hashIs(pg, /^#\/practice\//, 15000) && await see(pg, '.study-wrap', 15000);
+    await shot('4-lesson1');
+    if (atQ && await see(pg, '.study-wrap .wi-word', 8000)) { const w1 = (await pg.locator('.study-wrap .wi-word').first().textContent().catch(() => '')).trim().toLowerCase(); ok(w1 && !/^(a|an|the|and|to|of|in|is|it|be)$/.test(w1), `${tag}: Bài 1 mở bằng từ nội dung, không phải từ chức năng: "${w1}"`); }
+    if (fl === '0') ok(atQ && taps <= 5, `${tag}: đối chứng giữ P1-11 – Welcome → câu đầu Bài 1 trong ${taps} chạm (≤ 5): ${await P.hash()}`);
+    else {
+      ok(atQ, `${tag}: sau thiết lập vào thẳng Bài 1: ${await P.hash()}`);
+    }
+    ok(!P.errs.length, `${tag}: không lỗi JS: ${P.errs.join(' | ')}`);
+    await P.ctx.close();
+  } }
 await browser.close();
 console.log(fails ? `✗ welcome-journey: ${fails}/${n} đỏ` : `✓ welcome-journey: ${n} kiểm`);
 process.exit(fails ? 1 : 0);
