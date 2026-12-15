@@ -12,11 +12,11 @@
   const CDN = () => { try { return g.Capacitor && g.Capacitor.isNativePlatform && g.Capacitor.isNativePlatform() ? 'https://lexkite.com/' : ''; } catch (e) { return ''; } };
   const day = () => new Date().toISOString().slice(0, 10);
   const DD = 'lk.thello.dd';   // dấu riêng cho clip 'xong kế hoạch hôm nay' (độc lập clip chào đã phát sáng nay)
-  const forced = () => /[?&]thello=(1|hello|fist|thumbs)\b/.test(location.search + location.hash);
-  const KINDS = ['hello', 'fist', 'thumbs'];
+  const forced = () => /[?&]thello=(1|hello|fist|thumbs|try)\b/.test(location.search + location.hash);
+  const KINDS = ['hello', 'fist', 'thumbs', 'try'];
   /** Clip theo trạng thái thật: mốc chuỗi hôm nay = fist (ăn mừng) · chuỗi ≥ 3 = thumbs · còn lại = vẫy chào. ?thello=fist|thumbs|hello ép để thử. */
   const pick = () => {
-    const m = /[?&]thello=(hello|fist|thumbs)\b/.exec(location.search + location.hash); if (m) return m[1];
+    const m = /[?&]thello=(hello|fist|thumbs|try)\b/.exec(location.search + location.hash); if (m) return m[1];
     try { const A = g.App, n = A && A.streak ? A.streak() : 0, MS = (g.Core && g.Core.MILESTONES) || []; return n >= 3 && MS.indexOf(n) >= 0 ? 'fist' : n >= 3 ? 'thumbs' : 'hello'; } catch (e) { return 'hello'; }
   };
   const allowed = key => {
@@ -45,8 +45,9 @@
     lt = setTimeout(() => { if (!done && v.paused) end(false); }, LATE + 1500); // chưa phát được (mạng chậm) → bỏ lượt
     v.src = base + '.mp4'; const pr = v.play(); if (pr && pr.catch) pr.catch(() => end(false));
   }
-  // auto: một chỗ quyết định clip trên thẻ Hôm nay. Mốc streak (fist) > xong kế hoạch hôm nay (thumbs, MỘT lần/ngày, dấu riêng) > chào/thumbs theo chuỗi (một lần/ngày). Trả về loại đã thử ('' = không).
+  // auto: một chỗ quyết định clip trên thẻ Hôm nay. Mất chuỗi/vắng (try, thay chào) > mốc streak (fist) > xong kế hoạch hôm nay (thumbs, MỘT lần/ngày, dấu riêng) > chào/thumbs theo chuỗi (một lần/ngày). Trả về loại đã thử ('' = không).
   function auto(slot, o) {
+    if (o && o.lost && allowed()) { play(slot, 'try'); return 'try'; }   // mất chuỗi / vắng: thân thiện (mỉm cười, lòng bàn tay mở), thay clip chào, một lần/ngày
     const kind = pick();
     if (kind === 'fist' && allowed()) { play(slot, 'fist'); return 'fist'; }
     if (o && o.dayDone && allowed(DD)) { play(slot, 'thumbs', DD); return 'thumbs'; }
