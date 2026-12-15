@@ -133,8 +133,9 @@
 - [voice-diary-video](specs/voice-diary-video.md) — Video Day 1 vs Day 30 (mẫu progress, 30 tập viết sẵn); đọc khi: sửa progress.json/T_progress.
 - [seo-topic-hubs](specs/seo-topic-hubs.md) — Spec trang chủ đề từ vựng /<lang>/words/topic/<id>: danh sách từ index được theo chủ đề, link ngược, thiết kế Stitch Kit; đọc khi: sửa khối chủ đề trong build-seo-pages.mjs
 - [ielts-band-calculator](specs/ielts-band-calculator.md) — Spec máy tính band IELTS 15 ngôn ngữ (điểm thô → band, làm tròn 0,5, JS lười, thêm vào build-tools); đọc khi: sửa ielts-band.json/lib/JS hoặc khối band trong content/tools/i18n
-- [words-off-pages](specs/words-off-pages.md) — Spec chuyển trang từ 13 ngôn ngữ sang R2 + Pages Function (giữ URL) để nâng 650 → 1.000 trong ngân sách file; đọc khi: làm SEO-ARCH § Ngân sách file
+- [words-off-pages](specs/words-off-pages.md) — Spec chuyển trang từ 13 ngôn ngữ sang R2 + Pages Function (giữ URL); đọc khi: làm SEO-ARCH § Ngân sách file
 - [words-noindex-dynamic](specs/words-noindex-dynamic.md) — Trang từ noindex R2 dựng từ shard; đọc khi: sửa noindex /words/
+- [words-noindex-en](specs/words-noindex-en.md) — noindex en từ shard; đọc khi: dist chạm 18.000 file
 - [notifications](specs/notifications.md) — Chuẩn mọi thông báo (push, nhắc học, toast, banner, báo lỗi): hỏi quyền sau giá trị, tắt dễ, ≤1/ngày, giọng không dọa, toast một-cái có nút sửa, 15 ngôn ngữ;…; đọc khi: thêm/sửa thông báo/toast
 - [exit-button](specs/exit-button.md) — Lối thoát mọi màn học: nút X/Quay lại ở top-bar, Esc, back hệ thống, vuốt iOS, hỏi nhẹ khi đang dở (module web/js/exit-guard.js); đọc khi: thêm màn học/route mới, sửa top-bar màn học, exit-sweep đỏ
 - [Khung học chung Next/Back + xếp câu, điền từ](specs/learn-flow-nav.md) — hiện trạng điều hướng ~30 màn học, Enter/thanh FOCUS, ChoiceKit tiles/accept, cổng nav-sweep; đọc khi thêm/sửa màn học hoặc nav-sweep đỏ
@@ -190,8 +191,9 @@
 - [VOCAB-IMG-STYLE.md](VOCAB-IMG-STYLE.md) — Chuẩn ảnh từ vựng: nghiên cứu app lớn, khoa học học tập, phong cách nhà duy nhất, khung hình đọc được ở 96-160 px, luật theo lớp từ, dàn nhân vật; đọc khi: sinh/duyệt ảnh từ vựng
 - [TTS-AB.md](TTS-AB.md) — Phép thử A/B giọng Kokoro ↔ ElevenLabs: bộ câu, chấm CI, nghe mù, trần credit, giấy phép; đọc khi: chọn engine giọng đọc, xem sổ chi ElevenLabs
 - [TTS-BENCH.md](TTS-BENCH.md) — Bench giọng tự nhiên LX-1016: 12 câu × engine miễn phí, UTMOS/WER/ngữ điệu, kết luận chọn chatterbox-clone (giọng nhân bản từ Kokoro); đọc khi: chọn/đổi engine giọng, đổi xử lý trước/sau TTS
-- [MUSE.md](MUSE.md) — Muse thu âm giáo viên Emma/James cho câu cố định (chào, khen/sửa, phát âm, nhắc nhở): CSV lô `docs/muse/`, nạp qua audio-v3.yml `muse_branch` thành `-s3`; đọc khi: gửi lô thu mới hoặc nạp zip Muse
-- [specs/muse-teacher-lines.md](specs/muse-teacher-lines.md) — Lời giáo viên cố định (chào/khen/sửa/phát âm/streak/nhắc/roleplay) bằng bản thu Muse: `KVoice.teacherLine`, cờ `teacher_lines`, nối từng màn; đọc khi: nối thêm màn nói lời giáo viên
+- [MUSE.md](MUSE.md) — Muse thu âm giáo viên Emma/James: CSV lô `docs/muse/`, nạp qua audio-v3.yml `muse_branch` thành `-s3`; đọc khi: gửi lô thu hoặc nạp zip Muse
+- [specs/muse-teacher-lines.md](specs/muse-teacher-lines.md) — Lời giáo viên cố định bằng bản thu Muse (`KVoice.teacherLine`, cờ `teacher_lines`); đọc khi: nối thêm màn
+- [muse/AUDIO-HOSTING.md](muse/AUDIO-HOSTING.md) — Lưu trữ + phát 46k bản thu Muse (kho Pages m2/m3/m5, rollback bằng chỉ mục); đọc khi: thêm lô Muse
 - [audio-quality](specs/audio-quality.md) — Chất lượng giọng đọc/phát âm/nghe: điểm hiện tại theo mảng (~64/100), 5 nâng cấp $0 lên 100, có nên dùng ElevenLabs (giá, điều khoản); đọc khi: sửa giọng đọc, chấm phát âm, nghe, TTS trả phí
 - [ci-fast-lane](specs/ci-fast-lane.md) — CI làn nhanh + nặng một lần: PR chỉ chạy làn nhanh (≤10 phút), việc nặng ở merge queue, không bỏ check nào; đọc khi: sửa merge-queue.yml, required-gate, heavy-gate, thêm workflow nặng
 - [media-one-source](specs/media-one-source.md) — Một kịch bản → 4 đầu ra (video nhúng, dọc, podcast MP3+RSS, truyện đọc): ánh xạ, QC, chỗ đặt trong app, thước đo; đọc khi thêm đầu ra

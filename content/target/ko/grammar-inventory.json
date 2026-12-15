@@ -9311,6 +9311,406 @@
      "en": "This soup is not so much spicy as too salty, so it is hard to eat."
     }
    ]
+  },
+  {
+   "id": "even-granting-dason-chido",
+   "level": "C2",
+   "area": "unreal",
+   "name": "-다손 치더라도 (even granting that; even supposing)",
+   "can_do_en": "Can concede a point for argument's sake and then press a counter claim, such as 'Even granting you are right, you should not say it like that', in formal or written Korean.",
+   "example": "네 말이 맞다손 치더라도 그렇게 말하면 안 돼.",
+   "example_en": "Even granting that you are right, you shouldn't put it that way.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + ㄴ/는다손 치더라도 · 형용사 어간 + 다손 치더라도 · 과거 -았/었다손 치더라도 · 명사 + (이)라손/였다손",
+   "mistakes": [
+    {
+     "wrong": "가격이 비싼다손 치더라도 살 만하다.",
+     "right": "가격이 비싸다손 치더라도 살 만하다."
+    },
+    {
+     "wrong": "그가 밥을 먹다손 치더라도 달라질 건 없다.",
+     "right": "그가 밥을 먹는다손 치더라도 달라질 건 없다."
+    },
+    {
+     "wrong": "여기에 평생 살는다손 치더라도 모를 것이다.",
+     "right": "여기에 평생 산다손 치더라도 모를 것이다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "네 말이 맞다손 치더라도 그렇게 말하면 안 돼.",
+     "en": "Even granting that you are right, you shouldn't put it that way."
+    },
+    {
+     "s": "실수였다손 치더라도 책임은 져야 한다.",
+     "en": "Even supposing it was a mistake, you still have to take responsibility."
+    },
+    {
+     "s": "값이 비싸다손 치더라도 오래 쓸 수 있다면 살 만하다.",
+     "en": "Even granting that the price is high, it is worth buying if it lasts long."
+    }
+   ]
+  },
+  {
+   "id": "ever-since-eun-irae",
+   "level": "C1",
+   "area": "tense",
+   "name": "-(으)ㄴ 이래(로) (ever since)",
+   "can_do_en": "Can state in formal speech or writing that something has continued without a break since a past starting point, such as 'since joining the company, never late once'.",
+   "example": "입사한 이래로 단 한 번도 지각한 적이 없습니다.",
+   "example_en": "Since joining the company, I have never once been late.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 이래(로) · 동사 어간(받침○) + 은 이래(로) · (받침×) + ㄴ 이래(로) · ㄹ탈락 · 과거 시작점 · 형용사 ✗",
+   "mistakes": [
+    {
+     "wrong": "입사하는 이래로 지각한 적이 없어요.",
+     "right": "입사한 이래로 지각한 적이 없어요."
+    },
+    {
+     "wrong": "그 사실을 알은 이래로 잠을 못 잤다.",
+     "right": "그 사실을 안 이래로 잠을 못 잤다."
+    },
+    {
+     "wrong": "산업 혁명 이래서 인구가 급증했다.",
+     "right": "산업 혁명 이래 인구가 급증했다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "개교 이래 처음으로 전국 대회에서 우승했다.",
+     "en": "For the first time since the school opened, we won a national tournament."
+    },
+    {
+     "s": "산업 혁명 이래 세계 인구는 계속 늘어 왔다.",
+     "en": "Since the Industrial Revolution, the world population has kept growing."
+    },
+    {
+     "s": "회사를 설립한 이래로 적자를 낸 적이 한 번도 없다.",
+     "en": "Since founding the company, we have never once posted a loss."
+    }
+   ]
+  },
+  {
+   "id": "in-that-neun-jeomeseo",
+   "level": "C1",
+   "area": "conn",
+   "name": "-ㄴ/는 점에서 (in that; from the point of view that)",
+   "can_do_en": "Can state the viewpoint behind a judgment, such as 'it is attractive in that it costs little', in reports and discussion.",
+   "example": "이 방법은 비용이 적게 드는 점에서 매력적입니다.",
+   "example_en": "This method is attractive in that it costs little.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + 는 점에서 · 형용사 어간(받침×) + ㄴ / (받침○) + 은 점에서 · 명사 + 인 점에서 · -다는 점에서 · ㄹ탈락 드는 점에서",
+   "mistakes": [
+    {
+     "wrong": "이 방법은 효율적은 점에서 좋습니다.",
+     "right": "이 방법은 효율적인 점에서 좋습니다."
+    },
+    {
+     "wrong": "이 제품은 비용이 적게 들는 점에서 매력적입니다.",
+     "right": "이 제품은 비용이 적게 드는 점에서 매력적입니다."
+    },
+    {
+     "wrong": "그런 점에 저는 동의합니다.",
+     "right": "그런 점에서 저는 동의합니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 방법은 시간을 절약할 수 있다는 점에서 효과적입니다.",
+     "en": "This method is effective in that it saves time."
+    },
+    {
+     "s": "이 정책은 저소득층을 지원하는 점에서 의미가 큽니다.",
+     "en": "This policy is significant in that it supports low-income households."
+    },
+    {
+     "s": "그런 점에서 저는 그 제안에 동의합니다.",
+     "en": "In that respect, I agree with the proposal."
+    }
+   ]
+  },
+  {
+   "id": "merely-e-bulgwahada",
+   "level": "C1",
+   "area": "noun",
+   "name": "-에 불과하다 (be merely; be no more than)",
+   "can_do_en": "Can belittle or minimise something in formal speech and writing, such as 'it is merely a rumor' or 'only ten applicants', using a noun plus 에 불과하다.",
+   "example": "그것은 근거 없는 소문에 불과합니다.",
+   "example_en": "That is merely a groundless rumor.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 에 불과하다 · 동사 + (으)ㄴ/는 것에 불과하다 · 불과 + 수 · 관형형 불과한, 과거 불과했다",
+   "mistakes": [
+    {
+     "wrong": "그것은 소문에 불과한다.",
+     "right": "그것은 소문에 불과하다."
+    },
+    {
+     "wrong": "지원자는 열 명이 불과했다.",
+     "right": "지원자는 열 명에 불과했다."
+    },
+    {
+     "wrong": "이 돈은 시작에 불과하는 금액이에요.",
+     "right": "이 돈은 시작에 불과한 금액이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그것은 근거 없는 소문에 불과합니다.",
+     "en": "That is merely a groundless rumor."
+    },
+    {
+     "s": "이번 성과는 전체 계획의 일부에 불과하다.",
+     "en": "This result is only a small part of the whole plan."
+    },
+    {
+     "s": "그 영화는 개봉 불과 삼 일 만에 백만 관객을 넘었다.",
+     "en": "That film passed a million viewers in only three days after its release."
+    }
+   ]
+  },
+  {
+   "id": "no-time-eul-saedo-eopsi",
+   "level": "C1",
+   "area": "conn",
+   "name": "-(으)ㄹ 새도 없이 (with no time to; before one could)",
+   "can_do_en": "Can describe an abrupt event that happened before anyone had time to react, such as 'before I could say anything', in written or formal Korean.",
+   "example": "말할 새도 없이 전화가 끊겨 버렸다.",
+   "example_en": "The phone was cut off before I could say a word.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간(받침○) + 을 새도 없이 · (받침×/ㄹ받침) + ㄹ 새도 없이 · 뒤 문장 보통 과거 · 형용사 ✗",
+   "mistakes": [
+    {
+     "wrong": "밥을 먹는 새도 없이 뛰어나갔다.",
+     "right": "밥을 먹을 새도 없이 뛰어나갔다."
+    },
+    {
+     "wrong": "말하을 새도 없이 전화가 끊겼다.",
+     "right": "말할 새도 없이 전화가 끊겼다."
+    },
+    {
+     "wrong": "생각할 새도 없이 몸이 움직여요.",
+     "right": "생각할 새도 없이 몸이 움직였다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "말할 새도 없이 전화가 끊겨 버렸다.",
+     "en": "The phone was cut off before I could say a word."
+    },
+    {
+     "s": "그는 밥 먹을 새도 없이 사무실을 뛰어나갔다.",
+     "en": "He ran out of the office without even a moment to eat."
+    },
+    {
+     "s": "위험을 느끼자 생각할 새도 없이 몸이 먼저 움직였다.",
+     "en": "When she sensed danger, her body moved before she had time to think."
+    }
+   ]
+  },
+  {
+   "id": "once-go-seoneun",
+   "level": "C1",
+   "area": "cond",
+   "name": "-고서는 (if one does …; once … (negative outcome))",
+   "can_do_en": "Can warn that a result is impossible or unlikely if someone does or fails to do something, such as 'you cannot pass if you keep playing like that', in written or formal Korean.",
+   "example": "그렇게 놀고서는 합격하기 어렵다.",
+   "example_en": "You will hardly pass if you keep playing around like that.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + 고서는 + 부정 결과(-기 어렵다/-ㄹ 수 없다/안 된다) · -지 않고서는 = ~하지 않으면 · 형용사는 -지 않고서는 형태만",
+   "mistakes": [
+    {
+     "wrong": "확인하지 않고서는 알 수 있습니다.",
+     "right": "확인하지 않고서는 알 수 없습니다."
+    },
+    {
+     "wrong": "그렇게 놀고서는 합격할 수 있다.",
+     "right": "그렇게 놀고서는 합격하기 어렵다."
+    },
+    {
+     "wrong": "이렇게 먹으고서는 건강을 지킬 수 없다.",
+     "right": "이렇게 먹고서는 건강을 지킬 수 없다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그렇게 놀고서는 시험에 합격하기 어렵다.",
+     "en": "You can hardly pass the exam if you keep playing around like that."
+    },
+    {
+     "s": "현장을 직접 확인하지 않고서는 원인을 알 수 없다.",
+     "en": "Unless you check the site in person, you cannot know the cause."
+    },
+    {
+     "s": "충분한 예산이 확보되지 않고서는 사업을 추진할 수 없습니다.",
+     "en": "Without a secured budget, the project cannot be pushed forward."
+    }
+   ]
+  },
+  {
+   "id": "prior-to-e-apseo",
+   "level": "C1",
+   "area": "conn",
+   "name": "-에 앞서 (prior to; before … ing)",
+   "can_do_en": "Can open a formal announcement, procedure, or speech with 'before we begin' or 'prior to the meeting' using 에 앞서, then state the first action.",
+   "example": "회의를 시작하기에 앞서 인사를 드리겠습니다.",
+   "example_en": "Before we begin the meeting, allow me to say a few words of greeting.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 에 앞서 · 동사 어간 + 기에 앞서 · 앞서 앞에 시제 ✗ · 격식체 문서·안내·행사",
+   "mistakes": [
+    {
+     "wrong": "회의를 시작했기에 앞서 인사를 드리겠습니다.",
+     "right": "회의를 시작하기에 앞서 인사를 드리겠습니다."
+    },
+    {
+     "wrong": "계약에게 앞서 조건을 확인하세요.",
+     "right": "계약에 앞서 조건을 확인하세요."
+    },
+    {
+     "wrong": "음식을 만드기에 앞서 손을 씻으십시오.",
+     "right": "음식을 만들기에 앞서 손을 씻으십시오."
+    }
+   ],
+   "examples": [
+    {
+     "s": "시작하기에 앞서 주의 사항을 안내해 드리겠습니다.",
+     "en": "Before we start, let me explain some precautions."
+    },
+    {
+     "s": "정상회담에 앞서 양국 외무장관이 별도 회동을 가졌다.",
+     "en": "Prior to the summit, the two countries' foreign ministers held a separate meeting."
+    },
+    {
+     "s": "수술에 앞서 환자의 동의서를 반드시 받아야 합니다.",
+     "en": "Before surgery, the patient's consent form must be obtained."
+    }
+   ]
+  },
+  {
+   "id": "purpose-goja",
+   "level": "C1",
+   "area": "purpose",
+   "name": "-고자 (in order to; with the aim of (formal))",
+   "can_do_en": "Can state your purpose in formal speech and writing, such as 'I would like to thank you all', with a verb plus 고자.",
+   "example": "저는 이 자리를 빌려 감사 인사를 드리고자 합니다.",
+   "example_en": "I would like to take this opportunity to express my thanks.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + 고자 (+ 합니다/했다/노력하다) · 시제 ✗ (했고자 ✗) · 형용사 ✗ · 앞뒤 주어 같음",
+   "mistakes": [
+    {
+     "wrong": "합격했고자 열심히 공부했습니다.",
+     "right": "합격하고자 열심히 공부했습니다."
+    },
+    {
+     "wrong": "어머니가 편히 쉬시고자 제가 집안일을 했습니다.",
+     "right": "어머니가 편히 쉬시도록 제가 집안일을 했습니다."
+    },
+    {
+     "wrong": "건강하고자 운동을 시작했습니다.",
+     "right": "건강해지고자 운동을 시작했습니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 이 자리를 빌려 여러분께 감사 인사를 드리고자 합니다.",
+     "en": "I would like to take this opportunity to express my thanks to you all."
+    },
+    {
+     "s": "시는 시민의 안전을 지키고자 새로운 대책을 발표했다.",
+     "en": "The city announced new measures in order to protect citizens' safety."
+    },
+    {
+     "s": "그는 꿈을 이루고자 십 년 동안 외국에서 일했다.",
+     "en": "He worked abroad for ten years in order to achieve his dream."
+    }
+   ]
+  },
+  {
+   "id": "rather-than-neuni",
+   "level": "C1",
+   "area": "compare",
+   "name": "-느니 (rather than; better … than)",
+   "can_do_en": "Can say you would rather take one option than another, such as 'I'd rather do it alone than work with that person', in a firm written or spoken sentence.",
+   "example": "그 사람과 일하느니 차라리 혼자 하겠습니다.",
+   "example_en": "I would rather do it alone than work with that person.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + 느니 (ㄹ받침 탈락: 놀다→노느니) + 차라리 -겠다/-는 게 낫다 · 같은 주어 · 형용사 ✗",
+   "mistakes": [
+    {
+     "wrong": "그 사람과 일하는니 차라리 혼자 하겠어요.",
+     "right": "그 사람과 일하느니 차라리 혼자 하겠어요."
+    },
+    {
+     "wrong": "집에서 놀느니 차라리 운동을 하겠어요.",
+     "right": "집에서 노느니 차라리 운동을 하겠어요."
+    },
+    {
+     "wrong": "후회했느니 차라리 해 보는 게 낫습니다.",
+     "right": "후회하느니 차라리 해 보는 게 낫습니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람과 일하느니 차라리 혼자 하겠습니다.",
+     "en": "I would rather do it alone than work with that person."
+    },
+    {
+     "s": "나중에 후회하느니 지금 도전해 보는 게 낫다.",
+     "en": "It is better to try now than to regret it later."
+    },
+    {
+     "s": "굶느니 차라리 라면이라도 끓여 먹겠어요.",
+     "en": "I would rather cook even instant noodles than go hungry."
+    }
+   ]
+  },
+  {
+   "id": "worth-eumjikhada",
+   "level": "C2",
+   "area": "modal",
+   "name": "-(으)ㅁ직하다 (be worth; be likely)",
+   "can_do_en": "Can describe a person or thing as dependable, appetizing, desirable or plausible with a fixed adjective such as 믿음직하다 or 먹음직하다, in writing and in formal speech.",
+   "example": "그는 말수는 적지만 믿음직한 사람이에요.",
+   "example_en": "He does not say much, but he is a dependable person.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간(받침○) + 음직하다 · (받침×) + ㅁ직하다 · 관형형 -ㄴ(음직한) · 믿음직하다·먹음직하다·바람직하다 · 자유 생산 ✗",
+   "mistakes": [
+    {
+     "wrong": "빵이 먹을직해 보여서 한 개를 집었어요.",
+     "right": "빵이 먹음직해 보여서 한 개를 집었어요."
+    },
+    {
+     "wrong": "이 영화는 일어나음직한 이야기를 다룬다.",
+     "right": "이 영화는 일어남직한 이야기를 다룬다."
+    },
+    {
+     "wrong": "그는 정말 믿음직 사람이에요.",
+     "right": "그는 정말 믿음직한 사람이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그는 말수는 적지만 믿음직한 사람이에요.",
+     "en": "He does not say much, but he is a dependable person."
+    },
+    {
+     "s": "식탁 위에는 먹음직한 과일이 가득 놓여 있었다.",
+     "en": "The table was full of appetizing fruit."
+    },
+    {
+     "s": "정부는 청소년의 바람직한 성장을 위한 대책을 발표했다.",
+     "en": "The government announced measures for the desirable growth of young people."
+    }
+   ]
   }
  ]
 }

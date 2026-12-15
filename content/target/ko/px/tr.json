@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Korece telaffuz",
+  "pk": "Çalışmak için bir ses seçin",
+  "ex": "Örnekleri dinle",
+  "pp": "En küçük çiftler",
+  "dc": "Dikte",
+  "sy": "Söyle",
+  "qp": "Hangi kelimeyi duyuyorsun?",
+  "qd": "Duyduğunu yaz",
+  "qs": "Mikrofona dokun ve kelimeyi söyle",
+  "mic": "Konuşmak için dokun",
+  "hd": "Duyduğum: “{h}”",
+  "rt": "Anlaşılmadı. Tekrar dene.",
+  "sk": "Atla",
+  "nm": "Burada mikrofon yok. Çiftler veya dikte ile çalış.",
+  "tp": "İpucu"
+ },
+ "tp": {
+  "batchim": {
+   "t": "Son ünsüzler (batchim)",
+   "x": "Hecenin sonunda Korece ünsüzler patlatılmadan söylenir ve yalnızca yedi ses kalır: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ. Bu yüzden 낮, 낟, 낫 ve 낯 aynı ㄷ sesiyle biter, 밖 ise ㄱ ile: 밥, 낮, 밖, 부엌, 옷, 꽃. Sesi nefes vermeden kesin."
+  },
+  "tense": {
+   "t": "Düz, gergin ve soluklu",
+   "x": "Korecede, Türkçe konuşanların sık sık karıştırdığı üç patlamalı ünsüz dizisi vardır: düz ㄷ, gergin ㄸ (hava yok, gırtlak sıkı) ve soluklu ㅌ (güçlü nefes). 달, 딸, 탈 üç ayrı kelimedir, 불, 뿔, 풀 da öyle. Dudaklarınızın önüne bir kâğıt tutun: yalnızca ㅌ, ㅍ, ㅋ, ㅊ için kımıldamalıdır."
+  },
+  "vowel-eo-o": {
+   "t": "ㅓ ve ㅗ",
+   "x": "ㅓ açık ve gevşektir; çene aşağıda, dudaklar yuvarlak değildir, İngilizce cup sözcüğündeki ünlüye biraz benzer. ㅗ ise dudaklar yuvarlanarak söylenen kapalı bir ünlüdür, İngilizce go gibi ama daha kısa. 거기 (orası) ve 고기 (et), 벌 ve 볼 yalnızca bu ünlüyle ayrılır; bu yüzden dudak yuvarlaklığına kulak verin."
+  },
+  "liaison": {
+   "t": "Sonraki heceye bağlanma",
+   "x": "Ünsüzle biten bir hecenin ardından ünlüyle başlayan bir hece geldiğinde, ünsüz öne geçer ve sonraki hecenin başı olarak söylenir: 음악 으막, 꽃이 꼬치, 밥을 바블, 한국어 한구거 gibi duyulur. Yazım değişmez, bu yüzden bağlantıyı dinleyin."
+  },
+  "nasalization": {
+   "t": "Genizsil benzeşme",
+   "x": "ㄴ veya ㅁ önünde son ㄱ, ㄷ ve ㅂ genizsil ㅇ, ㄴ ve ㅁ olur: 국물 궁물, 먹는 멍는, 입니다 임니다, 한국말 한궁말 gibi duyulur. Ayrıca ㅁ veya ㅇ sonrasındaki ㄹ, 심리 → 심니 örneğindeki gibi ㄴ'ye dönüşür. Burun sesin tamamı boyunca açıktır."
+  },
+  "tensification": {
+   "t": "Patlamalılardan sonra gerginleşme",
+   "x": "Son ㄱ, ㄷ veya ㅂ sesinden sonra, sonraki hecenin başındaki düz ㄱ, ㄷ, ㅂ, ㅅ, ㅈ gergin olur: 학교 학꾜, 국밥 국빱, 먹고 먹꼬, 식당 식땅 gibi duyulur. Gergin ses düz olarak yazılır; bu yüzden yazımı değil, kuralı ezberleyin."
+  },
+  "h-sound": {
+   "t": "Zayıf ㅎ",
+   "x": "Ötümlü sesler arasında ㅎ çok zayıf ya da sessizdir, son ㅎ ise sonraki ünsüzle kaynaşır: 좋아요 조아요, 많이 마니, 좋다 조타, 놓고 노코 gibi duyulur. ㄱ, ㄷ, ㅈ yanındaki ㅎ, onları hafif bir nefesle soluklu yapar (ㅋ, ㅌ, ㅊ)."
+  },
+  "palatalization-l": {
+   "t": "Damaklaşma ve ㄹ",
+   "x": "Biçimbirim sınırında 이 ünlüsünden önce ㄷ ve ㅌ, ㅈ ve ㅊ olur: 같이 가치, 굳이 구지, 해돋이 해도지 gibi duyulur. Ayrıca ㄹ ünlüler arasında hızlı bir vuruştur, ㄹㄹ ise uzun bir l'dir; ㄹ yanındaki ㄴ de ㄹ olur: 신라 → 실라, 설날 → 설랄, 칼날 → 칼랄."
+  }
+ }
+}

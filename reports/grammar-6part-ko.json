@@ -1,13 +1,13 @@
 {
  "tl": "ko",
- "points": 270,
- "migrated": 270,
- "passing": 270,
+ "points": 280,
+ "migrated": 280,
+ "passing": 280,
  "notMigrated": 0,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 270,
+  "ofMigrated": 280,
   "typesAvailable": [
    "cloze"
   ]
@@ -282,7 +282,17 @@
   "nothing-lacking-eul-nawi-eopda",
   "only-if-eoyaman",
   "rather-gi-boda",
-  "rather-than-neun-dagi-boda"
+  "rather-than-neun-dagi-boda",
+  "even-granting-dason-chido",
+  "ever-since-eun-irae",
+  "in-that-neun-jeomeseo",
+  "merely-e-bulgwahada",
+  "no-time-eul-saedo-eopsi",
+  "once-go-seoneun",
+  "prior-to-e-apseo",
+  "purpose-goja",
+  "rather-than-neuni",
+  "worth-eumjikhada"
  ],
  "errors": 0
 }

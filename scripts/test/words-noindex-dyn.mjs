@@ -6,7 +6,8 @@
 // Dùng: node scripts/test/words-noindex-dyn.mjs [dist] [dist-words]
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib';
 const F = await import('../../functions/[lang]/words/[[path]].js');
-const { onRequest, SHARD_TIMEOUT_MS, R2_TIMEOUT_MS, SHARD_N, SHARD_MAX, MARK, shardOf, shardPath, fillShell, pageFromShard, R2_LANGS } = F;
+const { onRequest, SHARD_TIMEOUT_MS, R2_TIMEOUT_MS, SHARD_N, SHARD_MAX, MARK, shardOf, shardCount, shardPath, fillShell, pageFromShard, R2_LANGS } = F;
+import vm from 'node:vm';
 let bad = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} words-noindex-dyn: ${m}`); if (!c) bad++; };
 const NEXT = new Response('static'), next = async () => NEXT, GZ = 16 * 1024;
 const call = (url, env, method = 'GET') => { const u = new URL(url), s = u.pathname.split('/').filter(Boolean); return onRequest({ request: new Request(url, { method }), env, params: { lang: s[0], path: s.slice(2) }, next, waitUntil: () => {} }); };
@@ -46,19 +47,19 @@ const D = process.argv[2] || 'dist', W = process.argv[3] || 'dist-words';
 // Nợ cũ: trang đã > 16 KB gzip trước khi dựng động (chỉ được bớt, không thêm – trần 176 dòng)
 const KNOWN = new Set(fs.readFileSync(new URL('./words-noindex-dyn.known.txt', import.meta.url), 'utf8').split('\n').filter(x => x && !x.startsWith('#')));
 ok(KNOWN.size <= 176, `danh sách nợ > 16 KB chỉ được giảm (${KNOWN.size} ≤ 176)`);
-const langs = R2_LANGS.filter(l => fs.existsSync(path.join(D, l, 'words', '_n')));
+const langs = [...R2_LANGS, 'en'].filter(l => fs.existsSync(path.join(D, l, 'words', '_n')));
 if (!langs.length) console.log(`· words-noindex-dyn: chưa có ${D}/<lang>/words/_n – bỏ qua phần dist`);
 for (const l of langs) {
   const dir = path.join(D, l, 'words', '_n'), have = new Set(); let nLine = 0, errs = 0;
   const E = m => { if (errs++ < 5) ok(false, `${l}: ${m}`); };
-  for (let i = 0; i < SHARD_N; i++) {
+  for (let i = 0; i < shardCount(l); i++) {
     const f = path.join(dir, `${i}.ndjson`); if (!fs.existsSync(f)) { E(`thiếu ${f}`); continue; }
     const buf = fs.readFileSync(f); if (buf.length > SHARD_MAX) E(`${f}: ${buf.length} B > ${SHARD_MAX}`);
     const lines = buf.toString('utf8').split('\n').filter(Boolean), sh = JSON.parse(lines[0]).shell;
     if (typeof sh !== 'string' || !sh.includes(MARK)) E(`${f}: dòng 0 không phải khung`);
     lines.slice(1).forEach((ln, k) => {
       const { s } = JSON.parse(ln); have.add(s); nLine++;
-      if (shardOf(s) !== i) E(`${s} nằm sai shard ${i}`);
+      if (shardOf(s, shardCount(l)) !== i) E(`${s} nằm sai shard ${i}`);
       if (k % 25) return; // mẫu 1/25 dòng: dựng lại + kiểm (CPU CI vừa phải)
       const h = pageFromShard(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.length), s) || '';
       if (!/<meta name="robots" content="noindex,follow">/.test(h)) E(`${s}: thiếu meta noindex`);
@@ -73,6 +74,33 @@ for (const l of langs) {
     const dead = links.filter(s => s !== 'topic' && !have.has(s) && !fs.existsSync(path.join(W, l, 'words', s + '.html')));
     if (dead.length) E(`${dead.length}/${links.length} link mục lục không có trang (R2 lẫn shard): ${dead.slice(0, 5).join(', ')}`);
   }
-  if (!errs) ok(true, `${l}: ${SHARD_N} shard, ${nLine} trang noindex động, mục lục không link chết`);
+  if (!errs) ok(true, `${l}: ${shardCount(l)} shard, ${nLine} trang noindex động, mục lục không link chết`);
+}
+
+// ---------- 3) en: khung tải ở trình duyệt (docs/specs/words-noindex-en.md) ----------
+ok(shardCount('en') === 256 && shardCount('ko') === SHARD_N && shardPath('en', 'apple') === `/en/words/_n/${shardOf('apple', 256)}.ndjson`, 'shardCount/shardPath: en 256 shard, ngôn ngữ R2 8 shard');
+const rd = fs.readFileSync('web/_redirects', 'utf8');
+ok(!/\/en\/words\//.test(rd), '_redirects: KHÔNG có luật /en/words (rewrite 200 đè cả file tĩnh – đo preview 15/12)');
+ok(!/"\/en\/words\//.test(fs.readFileSync('web/_routes.json', 'utf8')), '_routes.json: KHÔNG chứa /en/words (en không tốn lượt Function)');
+const pg = path.join(D, 'en', 'words', '404.html');
+if (!fs.existsSync(pg)) console.log(`· words-noindex-dyn: chưa có ${pg} – bỏ qua phần khung tải en`);
+else {
+  const html = fs.readFileSync(pg, 'utf8'), js = html.slice(html.indexOf('<script>') + 8, html.indexOf('</script>'));
+  ok(/<meta name="robots" content="noindex,follow">/.test(html) && /<noscript>/.test(html), '404.html (en/words): noindex + noscript');
+  const run = async pathname => {
+    let out = null, hidden = true; const doc = { getElementById: () => ({ set hidden(v) { hidden = v; } }), open() {}, write(h) { out = h; }, close() {} };
+    const sb = { location: { pathname }, document: doc, fetch: async u => { const f = path.join(D, u); return fs.existsSync(f) ? { ok: true, text: async () => fs.readFileSync(f, 'utf8') } : { ok: false }; }, JSON, Math, Promise };
+    vm.runInNewContext(js, sb);
+    await new Promise(r => setTimeout(r, 50)); return { out, hidden };
+  };
+  const dirEn = path.join(D, 'en', 'words', '_n'); let n = 0;
+  for (let i = 0; i < shardCount("en") && n < 60; i += 3) {
+    const buf = fs.readFileSync(path.join(dirEn, `${i}.ndjson`)), lines = buf.toString('utf8').split('\n').filter(Boolean);
+    for (const ln of lines.slice(1, 3)) { const { s } = JSON.parse(ln), want = pageFromShard(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.length), s), got = await run(`/en/words/${s}`), got2 = await run(`/en/words/${s}/`); n++;
+      if (got.out !== want || got2.out !== want) ok(false, `khung tải en: ${s} dựng khác pageFromShard`); }
+  }
+  ok(n > 0, `khung tải en dựng ${n} trang mẫu giống hệt pageFromShard (có và không dấu / cuối)`);
+  const miss = await run('/en/words/zzz-khong-co-trang'); ok(miss.out === null && miss.hidden === false, 'slug lạ → hiện thông báo "không tìm thấy", không ghi trang');
+  const bad2 = await run('/en/words/A_B'); ok(bad2.out === null && bad2.hidden === false, 'slug sai dạng → thông báo, không gọi mạng bừa');
 }
 if (bad) process.exit(1); console.log('✓ words-noindex-dyn');

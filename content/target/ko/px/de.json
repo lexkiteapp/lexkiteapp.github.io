@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Koreanische Aussprache",
+  "pk": "Wähle einen Laut zum Üben",
+  "ex": "Beispiele anhören",
+  "pp": "Minimalpaare",
+  "dc": "Diktat",
+  "sy": "Nachsprechen",
+  "qp": "Welches Wort hörst du?",
+  "qd": "Schreibe, was du hörst",
+  "qs": "Mikrofon antippen und das Wort sagen",
+  "mic": "Zum Sprechen tippen",
+  "hd": "Ich habe verstanden: „{h}“",
+  "rt": "Nicht verstanden. Versuch es noch einmal.",
+  "sk": "Überspringen",
+  "nm": "Hier gibt es kein Mikrofon. Übe mit Paaren oder Diktat.",
+  "tp": "Tipp"
+ },
+ "tp": {
+  "batchim": {
+   "t": "Endkonsonanten (Batchim)",
+   "x": "Am Silbenende werden koreanische Konsonanten nicht gelöst, und es bleiben nur sieben Laute übrig: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ. So enden 낮, 낟, 낫 und 낯 alle auf denselben ㄷ-Laut, und 밖 endet auf ㄱ: 밥, 낮, 밖, 부엌, 옷, 꽃. Beende den Laut ohne Atemstoß."
+  },
+  "tense": {
+   "t": "Einfach, gespannt und behaucht",
+   "x": "Das Koreanische hat drei Verschlusslaut-Reihen, die Deutschsprachige oft vermischen: einfaches ㄷ, gespanntes ㄸ (ohne Luft, Kehle angespannt) und behauchtes ㅌ (starker Atemstoß). 달, 딸, 탈 sind drei verschiedene Wörter, ebenso 불, 뿔, 풀. Halte ein Blatt Papier vor die Lippen: Es soll sich nur bei ㅌ, ㅍ, ㅋ, ㅊ bewegen."
+  },
+  "vowel-eo-o": {
+   "t": "ㅓ im Vergleich zu ㅗ",
+   "x": "ㅓ ist offen und entspannt, der Kiefer ist gesenkt und die Lippen sind ungerundet, ähnlich dem Vokal in englisch „cup“. ㅗ ist geschlossen mit gerundeten Lippen, wie das o in „so“, aber kürzer. 거기 (dort) und 고기 (Fleisch), 벌 und 볼 unterscheiden sich nur in diesem Vokal, achte also auf die Lippenrundung."
+  },
+  "liaison": {
+   "t": "Bindung an die nächste Silbe",
+   "x": "Folgt auf eine Silbe mit Endkonsonant eine Silbe, die mit einem Vokal beginnt, wandert der Konsonant hinüber und wird als Anfang der nächsten Silbe gesprochen: 음악 klingt wie 으막, 꽃이 wie 꼬치, 밥을 wie 바블, 한국어 wie 한구거. Die Schreibung ändert sich nicht, achte also auf die Bindung."
+  },
+  "nasalization": {
+   "t": "Nasale Angleichung",
+   "x": "Vor ㄴ oder ㅁ werden auslautendes ㄱ, ㄷ und ㅂ zu den Nasalen ㅇ, ㄴ und ㅁ: 국물 klingt wie 궁물, 먹는 wie 멍는, 입니다 wie 임니다, 한국말 wie 한궁말. Auch ㄹ nach ㅁ oder ㅇ wird zu ㄴ, wie in 심리 → 심니. Die Nase ist während des ganzen Lauts offen."
+  },
+  "tensification": {
+   "t": "Anspannung nach Verschlusslauten",
+   "x": "Nach einem auslautenden ㄱ, ㄷ oder ㅂ wird ein einfaches ㄱ, ㄷ, ㅂ, ㅅ, ㅈ am Anfang der nächsten Silbe gespannt: 학교 klingt wie 학꾜, 국밥 wie 국빱, 먹고 wie 먹꼬, 식당 wie 식땅. Der gespannte Laut wird wie der einfache geschrieben, merke dir also die Regel, nicht die Schreibung."
+  },
+  "h-sound": {
+   "t": "Das schwache ㅎ",
+   "x": "Zwischen stimmhaften Lauten ist ㅎ sehr schwach oder stumm, und ein auslautendes ㅎ verschmilzt mit dem nächsten Konsonanten: 좋아요 klingt wie 조아요, 많이 wie 마니, 좋다 wie 조타, 놓고 wie 노코. ㅎ neben ㄱ, ㄷ, ㅈ macht sie behaucht (ㅋ, ㅌ, ㅊ), mit einem sanften Hauch."
+  },
+  "palatalization-l": {
+   "t": "Palatalisierung und ㄹ",
+   "x": "Vor dem Vokal 이 an einer Morphemgrenze werden ㄷ und ㅌ zu ㅈ und ㅊ: 같이 klingt wie 가치, 굳이 wie 구지, 해돋이 wie 해도지. Außerdem ist ㄹ zwischen Vokalen ein kurzer Zungenschlag, ㄹㄹ aber ein langes l, und ㄴ neben ㄹ wird zu ㄹ: 신라 → 실라, 설날 → 설랄, 칼날 → 칼랄."
+  }
+ }
+}

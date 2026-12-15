@@ -1,0 +1,23 @@
+# Gác kho âm thanh Muse hằng đêm: ~200 khóa -s3 rải đều chỉ mục phải có thật ở Pages các kho audio (m2→m3→m5). Lỗi → job đỏ → ci-triage mở issue ci-failure.
+# Chỉ chạm github.io (không chạm Worker prod). Tài liệu: docs/muse/AUDIO-HOSTING.md.
+name: Muse – gác kho âm thanh
+on:
+  schedule: [{ cron: '23 20 * * *' }]  # 03:23 giờ VN – giờ thấp điểm
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/muse/watch.mjs', '.github/workflows/muse-watch.yml']
+permissions:
+  contents: read
+concurrency: { group: muse-watch, cancel-in-progress: true }
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Lấy mẫu 200 khóa -s3 ở mọi kho
+        run: node scripts/muse/watch.mjs --sample 200

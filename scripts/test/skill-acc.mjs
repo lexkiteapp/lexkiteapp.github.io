@@ -28,4 +28,9 @@ ok(/out\.length % 3 === 1 && adv !== 'ease' && canBuild\(it\)/.test(es) && /if \
 ok(/if \(window\.SkillAcc && !S\.wo\) SkillAcc\.rec\(typed \|\| build \? 'type' : 'mcq', ok, 0, TL\);/.test(es), 'espr ghi năng lực theo ngôn ngữ đích (không tính bài từ mới của ngày)');
 ok(/espr: \[[^\]]*'js\/skill-acc\.js'/.test(fs.readFileSync('web/js/bundles.js', 'utf8')), "gói 'espr' nạp skill-acc.js");
 store['vb.noSkillAcc'] = '1'; ok(S.advice('fr') === 'ok', 'kill switch tắt cả thích ứng ngôn ngữ đích'); S.rec('type', false, 0); ok(S.get('produce') === null && S.advice() === 'ok', 'kill switch');
+// đo thích ứng + bài 3 phút (docs/LEARN-UX-GAP.md §4): sự kiện phải được gửi VÀ được hit.js nhận (thiếu ở 1 đầu = số đo = 0 mà không ai biết)
+{ const pd = fs.readFileSync('web/js/path-day.js', 'utf8'), st = fs.readFileSync('web/js/study.js', 'utf8'), hit = fs.readFileSync('functions/api/hit.js', 'utf8');
+  ok(/App\.habTrack\('acc_' \+ adv\)/.test(pd) && /if \(adv === 'ease'/.test(pd), "path-day gửi acc_<advice> và vẫn dùng cùng lời khuyên để chọn dạng bài");
+  ok(/hab\('mini_start'\)/.test(st) && /hab\('mini_done'\)/.test(st) && /mini && App\.habTrack/.test(st), 'study gửi mini_start/mini_done chỉ khi ?mini=1');
+  for (const ev of ['mini_start', 'mini_done', 'acc_ease', 'acc_ok', 'acc_push']) ok(new RegExp(`const HAB_EV = \\[[^\\]]*'${ev}'`).test(hit), `hit.js HAB_EV nhận ${ev}`); }
 console.log(fails ? `✗ ${fails}/${n}` : `✓ skill-acc ${n} kiểm tra`); process.exit(fails ? 1 : 0);
