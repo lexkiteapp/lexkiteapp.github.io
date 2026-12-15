@@ -38,10 +38,14 @@ export function buildPath(pts, px, T = ES) {
   const D = T.D, X = T.G, words = pathWords(T), calls = fs.readdirSync(D + 'calls').filter(f => /^calls-\d+\.json$/.test(f)).sort().flatMap(f => readJSON(D + 'calls/' + f)), files = {}, ui = readJSON(D + 'path-ui.json');
   const lvRank = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, C2: 5 }, order = [...calls].sort((a, b) => lvRank[a.lv] - lvRank[b.lv]); // cuộc gọi dễ → khó theo ngày
   // Cuộc C2 vào đúng ngày cấp C2. Nhiều cuộc hơn ô 5 ngày → cuộc C1 dư được thêm NGÀY GỌI riêng (x: ngày → id), rải đều trên ngày cùng cấp ngoài ô 5 ngày; không cuộc nào mất ngày
-  const slots = Math.floor(pts.length / CALL_EVERY), over = order.length - slots, c2 = order.findIndex(c => c.lv === 'C2'), x = {};
+  const slots = Math.floor(pts.length / CALL_EVERY), x = {}, place = (extra) => extra.forEach((c, k) => { const free = pts.flatMap((p, i) => (p.level === c.lv && i % CALL_EVERY !== CALL_EVERY - 1 && !x[i] ? [i] : [])); x[free[Math.floor(free.length / (extra.length - k + 1))]] = c.id; });
+  // Cuộc C2 nhiều hơn ô 5 ngày của cấp C2 → phần dư (cuối danh sách) cũng được NGÀY GỌI riêng trên ngày C2, để mọi cuộc C2 vẫn đúng ngày cấp C2
+  const nC2 = order.filter(c => c.lv === 'C2').length, c2slots = pts.filter((p, i) => p.level === 'C2' && i % CALL_EVERY === CALL_EVERY - 1).length, over2 = Math.max(0, nC2 - c2slots);
+  if (over2 > 0) place(order.splice(order.length - over2, over2));
+  const over = order.length - slots, c2 = order.findIndex(c => c.lv === 'C2');
   if (over > 0 && c2 >= over) {
     const extra = order.splice(c2 - over, over);
-    extra.forEach((c, k) => { const free = pts.flatMap((p, i) => (p.level === c.lv && i % CALL_EVERY !== CALL_EVERY - 1 && !x[i] ? [i] : [])); x[free[Math.floor(free.length / (extra.length - k + 1))]] = c.id; });
+    place(extra);
   }
   const ids = order.map(c => c.id), at = order.findIndex(c => c.lv === 'C2'), gap = pts.findIndex((p, i) => i % CALL_EVERY === CALL_EVERY - 1 && p.level === 'C2');
   if (at >= 0 && gap >= 0) ids.splice(at, 0, ...Array(Math.max(0, Math.min(Math.floor(gap / CALL_EVERY) - at, slots - ids.length))).fill(''));
