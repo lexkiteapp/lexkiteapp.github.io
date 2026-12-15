@@ -19,13 +19,13 @@ Mỗi ảnh tự chấm trước khi gửi; dưới 90 → tạo lại.
 | Đúng phong cách: phẳng, nét viền sạch, bảng màu teal–cam–vàng–hồng–kem, nền KEM trơn | 15 | đặt cạnh ảnh cũ trong kho không lệch |
 | Đơn giản, đọc được khi thu nhỏ 96–160 px (≤ ~12 vật, mảng màu lớn, không hoạ tiết nhỏ) | 15 | ảnh nén ≤ 6 KB vẫn rõ |
 | Giải phẫu / lỗi AI (tay 5 ngón, không thừa chi, không méo mặt; tối đa 2 người) | 10 | 0 lỗi |
-| Khung VUÔNG 1:1, vật trọn khung, chừa lề, không cắt | 10 | đúng tỉ lệ, không crop |
+| Đúng tỉ lệ khung (1:1 ảnh nghĩa từ; 16:9 hero blog), vật trọn khung, chừa lề, không cắt | 10 | đúng tỉ lệ, không crop |
 Nhạy cảm (bạo lực, thân thể, tôn giáo/sắc tộc, chính trị): KHÔNG vẽ → ghi vào bo.txt kèm lý do.
 Phía repo còn chạy: soát tay → nén WebP/AVIF ≤ 6 KB → đẩy kho media GitHub (m4, KHÔNG R2, KHÔNG vào dist) → img.json → gate coverage.`;
 
-const CHECK = `#!/usr/bin/env python3
+const CHECK = (ratio) => `#!/usr/bin/env python3
 """Soát thư mục ảnh Muse trả về TRƯỚC khi gửi: python3 kiem-tra.py <thư mục ảnh> [part.json ...]
-Báo: thiếu tệp, thừa tệp (tên lạ), ảnh không vuông 1:1, quá nhỏ (<384 px). Chỉ cần Pillow."""
+Báo: thiếu tệp, thừa tệp (tên lạ), ảnh sai tỉ lệ, quá nhỏ (<384 px). Chỉ cần Pillow."""
 import sys, os, json, glob
 from PIL import Image
 d = sys.argv[1]; here = os.path.dirname(os.path.abspath(__file__))
@@ -36,7 +36,7 @@ miss = sorted(want - set(have)); extra = sorted(set(have) - want); bad = []
 for n, f in have.items():
     if n in want:
         w, h = Image.open(os.path.join(d, f)).size
-        if w != h: bad.append(f'{f}: {w}x{h} (phải vuông 1:1)')
+        if abs(w * ${ratio[1]} - h * ${ratio[0]}) > 0.02 * w * ${ratio[1]}: bad.append(f'{f}: {w}x{h} (phải ${ratio[0]}:${ratio[1]})')
         elif w < 384: bad.append(f'{f}: {w}px (<384)')
 print(f'Cần {len(want)} · có {len(want & set(have))} · thiếu {len(miss)} · thừa {len(extra)} · lỗi khung {len(bad)}')
 for t, L in (('THIẾU', miss), ('TÊN LẠ (đổi tên đúng hoặc bỏ)', extra), ('KHUNG', bad)):
@@ -44,14 +44,14 @@ for t, L in (('THIẾU', miss), ('TÊN LẠ (đổi tên đúng hoặc bỏ)', e
 sys.exit(1 if miss or extra or bad else 0)
 `;
 
-function pack({ name, title, count, big, rows, notes, steps }) {
+function pack({ ratio = [1, 1], name, title, count, big, rows, notes, steps }) {
   const dir = path.join(arg('out'), name); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
   const w = (f, s) => fs.writeFileSync(path.join(dir, f), s);
   w('prompts.txt', rows.map((r, i) => `${String(i + 1).padStart(4, '0')} | ${r.file} | ${r.prompt}`).join('\n') + '\n');
   w('part-01.json', JSON.stringify(rows.map(r => ({ n: r.file.replace(/\.png$/, ''), id: r.id, word: r.word, pos: r.pos })), null, 1) + '\n');
   w('DANH-SACH-TEN-TEP.txt', rows.map(r => r.file).join('\n') + '\n');
-  w('TIEU-CHI-QA.md', QA + '\n'); w('kiem-tra.py', CHECK);
-  w('00_DOC_TRUOC.md', `# ${title}\n\n## ⚠️ ${big}\n\n**SỐ ẢNH CẦN TẠO: ${count}  ·  KHUNG VUÔNG 1:1 (không phải 4:5, không phải huy hiệu/avatar)  ·  TÊN TỆP = đúng cột giữa của prompts.txt**\n\n${notes}\n\n## Cách làm\n1. Mở \`prompts.txt\`. Mỗi dòng: \`STT | TÊN TỆP | prompt\`. Chỉ dán phần **prompt** (sau dấu | thứ hai) vào Muse AI. Mỗi prompt → MỘT ảnh.\n2. Lưu ảnh đúng **TÊN TỆP** ở cột giữa (vd. \`apple__n.png\`). Không đổi tên, không thêm hậu tố \`(1)\`, \`_v2\`.\n3. Đối chiếu \`DANH-SACH-TEN-TEP.txt\` – gói này gồm **${count}** tên, không hơn.\n4. Tự chấm bằng \`TIEU-CHI-QA.md\` (≥ 90). Không vẽ được hoặc nhạy cảm → ghi \`bo.txt\` (tên tệp + lý do).\n5. Chạy \`python3 kiem-tra.py <thư mục ảnh>\` (cần Pillow) – phải báo 0 thiếu / 0 thừa / 0 lỗi khung.\n6. Nén thư mục ảnh thành \`${name}_TRA-VE.zip\` rồi gửi lại (cùng bo.txt nếu có).\n\n## Ảnh trả về → vào kho thế nào\n${steps}\n`);
+  w('TIEU-CHI-QA.md', QA + '\n'); w('kiem-tra.py', CHECK(ratio));
+  w('00_DOC_TRUOC.md', `# ${title}\n\n## ⚠️ ${big}\n\n**SỐ ẢNH CẦN TẠO: ${count}  ·  KHUNG ${ratio[0] === ratio[1] ? 'VUÔNG 1:1 (không phải 4:5, không phải huy hiệu/avatar)' : 'NGANG ' + ratio.join(':')}  ·  TÊN TỆP = đúng cột giữa của prompts.txt**\n\n${notes}\n\n## Cách làm\n1. Mở \`prompts.txt\`. Mỗi dòng: \`STT | TÊN TỆP | prompt\`. Chỉ dán phần **prompt** (sau dấu | thứ hai) vào Muse AI. Mỗi prompt → MỘT ảnh.\n2. Lưu ảnh đúng **TÊN TỆP** ở cột giữa (vd. \`apple__n.png\`). Không đổi tên, không thêm hậu tố \`(1)\`, \`_v2\`.\n3. Đối chiếu \`DANH-SACH-TEN-TEP.txt\` – gói này gồm **${count}** tên, không hơn.\n4. Tự chấm bằng \`TIEU-CHI-QA.md\` (≥ 90). Không vẽ được hoặc nhạy cảm → ghi \`bo.txt\` (tên tệp + lý do).\n5. Chạy \`python3 kiem-tra.py <thư mục ảnh>\` (cần Pillow) – phải báo 0 thiếu / 0 thừa / 0 lỗi khung.\n6. Nén thư mục ảnh thành \`${name}_TRA-VE.zip\` rồi gửi lại (cùng bo.txt nếu có).\n\n## Ảnh trả về → vào kho thế nào\n${steps}\n`);
   w('PROMPT-CHUNG.txt', `Mỗi dòng prompt trong prompts.txt đã đủ: phong cách, nghĩa, ví dụ, quy tắc "không chữ". Chỉ cần dán nguyên văn.\n`);
   const zip = path.join(arg('out'), name + '.zip'); fs.rmSync(zip, { force: true });
   execFileSync('zip', ['-qr', zip, name], { cwd: arg('out') }); console.log(`✓ ${zip} (${count} ảnh)`);
@@ -69,5 +69,5 @@ if (cmd === 'lot' && process.argv[1] === fileURLToPath(import.meta.url)) {
   pack({ name: `LexKite_MUSE_lot${nn}`, title: `LexKite · Muse AI · LÔ ${nn} (STT ${first}–${last})`, count: rows.length, big: `LÔ ${nn}: ĐÚNG ${rows.length} ẢNH, theo prompts.txt trong gói NÀY – không dùng gói/lô cũ`,
     notes: `Lần trước nhận nhầm 100 ảnh "Muse_100_Part_1" (huy hiệu 4:5) – KHÔNG khớp. Lần này mỗi ảnh là **minh hoạ nghĩa của một từ tiếng Anh**, nền kem phẳng, vuông 1:1, tên tệp \`từ__loại.png\` (ví dụ \`${rows[0].file}\`, \`${rows[1].file}\`).\n\nNhóm: ${arg('note') || 'nâng ảnh icon thành ảnh cảnh'}.`, rows, steps: STEPS });
 } else if (cmd === 'rows') {
-  const rows = JSON.parse(fs.readFileSync(arg('rows'), 'utf8')); pack({ name: arg('name'), title: arg('title'), count: rows.length, big: `ĐÚNG ${rows.length} ẢNH, theo prompts.txt trong gói này`, notes: arg('note') || '', rows, steps: STEPS });
+  const rows = JSON.parse(fs.readFileSync(arg('rows'), 'utf8')); pack({ ratio: (arg('ratio') || '1:1').split(':').map(Number), name: arg('name'), title: arg('title'), count: rows.length, big: `ĐÚNG ${rows.length} ẢNH, theo prompts.txt trong gói này`, notes: arg('note') || '', rows, steps: arg('steps') || STEPS });
 }
