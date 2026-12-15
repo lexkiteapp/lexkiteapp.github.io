@@ -665,4 +665,5 @@ node scripts/test/tree-growth.mjs
 node scripts/test/ext-app-untracked.mjs
 node scripts/test/muse-lines.mjs
 node scripts/muse/watch.mjs --offline
+node scripts/test/teacher-hello-pick.mjs
 node scripts/test/muse-bulk.mjs
