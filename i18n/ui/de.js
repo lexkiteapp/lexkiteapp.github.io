@@ -1131,5 +1131,6 @@
 "✓ Đã lưu":"✓ Gespeichert",
 "✓ Đã nhớ":"✓ Verstanden",
 "✓ Đã trong sổ thẻ":"✓ In Ihrem Kartenstapel",
+"Nghe liên tục":"Dauerwiedergabe"
 });
 })(typeof self !== 'undefined' ? self : this);
