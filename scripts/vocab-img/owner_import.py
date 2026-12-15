@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Nạp ảnh nghĩa từ do CHỦ gửi (ChatGPT, gói vimgpack: PNG đặt tên theo `n` trong part-N.json) – cùng khung nén với scene_final.py, KHÔNG R2.
+"""Nạp ảnh nghĩa từ do CHỦ gửi (ChatGPT gói vimgpack: PNG tên theo `n`; Muse gói muse-pack.mjs: tên `<từ>__<loại>.png`, `n` = tên không đuôi) trong part-N.json – cùng khung nén với scene_final.py, KHÔNG R2.
   python3 scripts/vocab-img/owner_import.py stage --src <thư mục PNG> --pack <thư mục vimgpack> --out m [--drop 062,113]
       → m/final/<h>.webp|.avif (nền kem → alpha, ≤ 6 KB), m/entries.json {khoá: {h, n, ...}}, m/stage/vimg/ (cho scripts/media/push.mjs --kind img)
   python3 scripts/vocab-img/owner_import.py index --out m
-      → SAU khi đẩy kho media thành công: content/lexicon/img.json (src.by ChatGPT, q.by owner, kho theo media-repo.mjs pick)
+      → SAU khi đẩy kho media thành công: content/lexicon/img.json (src.by = --by: ChatGPT|Muse, q.by owner, kho theo media-repo.mjs pick)
 Ảnh thay ảnh cũ của cùng nghĩa (đổi h; tệp cũ vẫn nằm ở kho, không xoá). Bỏ ảnh nào ghi vào --drop (lý do ghi trong PR). PNG gốc: backup ngoài repo (offsite-sync), không commit."""
 import argparse, json, os, shutil, subprocess, sys, datetime
 sys.path.insert(0, os.path.dirname(__file__))
@@ -42,8 +42,8 @@ def stage(a):
     for n, e in sorted(M.items()):
         if n in done: continue
         if n in drop: bad[n] = 'bỏ (soát tay)'; continue
-        p = os.path.join(a.src, n + '.png')
-        if not os.path.exists(p): bad[n] = 'thiếu tệp'; continue
+        p = next((q for q in (os.path.join(a.src, n + x) for x in ('.png', '.jpg', '.jpeg', '.webp')) if os.path.exists(q)), None)
+        if not p: bad[n] = 'thiếu tệp'; continue
         im = Image.open(p)
         if im.width != im.height or im.width < 384: bad[n] = f'khung {im.size}'; continue
         k, alpha = SF.keyed(im.convert('RGB'))
@@ -66,12 +66,12 @@ def index(a):
         repo = json.loads(subprocess.check_output(['node', os.path.join(ROOT, 'scripts/vocab-img/media-repo.mjs'), 'pick', f"vimg/{v['h']}.webp"]))['id']
         prev = d['items'].get(k, {})
         d['items'][k] = {'h': v['h'], 'url': d['base'] + v['h'] + '.webp', 'alt': k.split('#')[0], 'sv': d['style']['v'], 'fmt': ['webp', 'avif'], 'kind': 'scene',
-                         **({'bg': 'alpha'} if v['alpha'] else {}), 'src': {'tier': 'ai', 'lic': 'own', 'by': 'ChatGPT'}, 'q': {'score': 0, 'by': 'owner'}, 'at': now, 'repo': repo,
+                         **({'bg': 'alpha'} if v['alpha'] else {}), 'src': {'tier': 'ai', 'lic': 'own', 'by': a.by}, 'q': {'score': 0, 'by': 'owner'}, 'at': now, 'repo': repo,
                          **({'photo': prev['photo']} if prev.get('photo') else {})}
         n += 1
     # giữ nguyên thứ tự khoá sẵn có (thay tại chỗ); khoá mới nối cuối – lượt scene-publish sau sẽ sắp lại như cũ
     open(IMG, 'w').write(json.dumps(d, indent=1, ensure_ascii=False) + '\n'); print(f'✓ img.json: {n} nghĩa')
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('cmd', choices=['stage', 'index']); ap.add_argument('--src'); ap.add_argument('--pack'); ap.add_argument('--out', default='m'); ap.add_argument('--drop'); ap.add_argument('--resume', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('cmd', choices=['stage', 'index']); ap.add_argument('--src'); ap.add_argument('--pack'); ap.add_argument('--out', default='m'); ap.add_argument('--drop'); ap.add_argument('--resume', action='store_true'); ap.add_argument('--by', default='ChatGPT')
     a = ap.parse_args(); (stage if a.cmd == 'stage' else index)(a)

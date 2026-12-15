@@ -36,7 +36,7 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | 17 | Bộ từ | xw-objects | B2 | 79 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 18 | Bộ từ | xw-nature | B2 | 79 | mã hoá kép 67% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 19 | Bộ từ | xw-time-place | B1 | 79.2 | mã hoá kép 65% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 14% |
-| 20 | Bộ từ | ngsl1 | A1 | 79.4 | ví dụ: thiếu collocation/đồng nghĩa |
+| 20 | Bộ từ | ngsl1 | A1 | 79.5 | ví dụ: thiếu collocation/đồng nghĩa |
 | 21 | Bộ từ | ngsl9 | B2 | 79.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 24% · ví dụ: thiếu collocation/đồng nghĩa |
 | 22 | Bộ từ | dom-hosp | B1 | 79.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 33% · ví dụ: thiếu collocation/đồng nghĩa |
 | 23 | Bộ từ | dom-edu | B2 | 79.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 6% · ví dụ: thiếu collocation/đồng nghĩa |
