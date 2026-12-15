@@ -127,6 +127,7 @@ ok(/INST_EV\.includes\(b\.ev\) \|\| GA_EV\.includes\(b\.ev\) \|\| SC_EV/.test(hi
 ok(/\['head', 'foot', 'menu', 'me', 'top', 'rail', 'inst', 'get', 'bar'\]\.flatMap\(p => \['cws', 'play', 'ios',[^\n]*`app_\$\{p\}_\$\{k\}`/.test(hit), 'hit.js nhận app_bar_<đích> (bấm qua get-app.js)');
 ok(/\['getapp', \(\) => App\.getappArm && App\.getappArm\(\)\]/.test(rd('web/js/d0.js')), 'd0.js gắn nhóm getapp_on|off');
 ok(/height:32px/.test(barSrc) && !/<marquee|@keyframes|animation:/.test(barSrc) && /prefers-reduced-motion:reduce/.test(barSrc), 'CSS: cao 32 px, không marquee/keyframes, có reduced-motion');
+ok(/\.gab-go\{[^}]*align-self:stretch[^}]*color:var\(--primary-text\)/.test(barSrc) && /\.gab-x::after\{[^}]*width:44px;height:44px/.test(barSrc) && !/\.gab\{[^}]*overflow:hidden/.test(barSrc), 'chạm: nút cài cao bằng dải, chữ --primary-text (≥ 4,5), ✕ vùng bấm 44 px không bị .gab cắt');
 ok(!/#[0-9a-fA-F]{3,6}\b(?![^<]*<\/use)/.test(barSrc.replace(/href="#i-|#\/me|#modal|#\/|#gab/g, '')), 'CSS dùng token màu (không mã màu viết cứng)');
 ok(/(^|\s)getapp(\s|")/.test((rd('scripts/build-i18n.sh').match(/^LAZY="([^"]*)"/m) || [])[1] || ''), 'i18n: getapp là nhóm tải lười (LAZY)');
 const keys = [...new Set([...barSrc.matchAll(/\bt\('([^']+)'/g)].map(m => m[1]))];
