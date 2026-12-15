@@ -237,7 +237,7 @@
       <div class="listen-head"><div><div class="tiny muted">Test ${p.test} · Part ${p.part} · ${partName(p)} · ${t('Câu {a}–{b}', { a: qNums(p)[0], b: qNums(p).slice(-1)[0] })}</div><h1 style="margin:.2rem 0">${esc(p.title)}</h1><p class="muted" style="margin:0">${esc(p.context || '')}</p><div class="row" style="margin-top:.4rem">${speakersHtml(p)}</div></div></div>
       <div class="card lplayer" id="lPlayer">
         <button class="btn primary lg" id="lPlay">▶ ${t('Nghe')}</button>
-        ${exam ? `<span class="small muted" id="lNote">${t('Chế độ thi thật: chỉ nghe được 1 lần, không tua lại.')}</span>` : `<button class="btn" id="lBack" title="${t('Nghe lại câu trước')}">⏪ ${t('Câu trước')}</button><button class="btn ghost" id="lNoL" data-lk-skip>⏭ ${t('Bỏ qua')}</button>${rateSel()}<label class="small row nowrap" style="gap:.3rem"><input type="checkbox" id="lLive"> ${t('Hiện lời thoại khi nghe')}</label>`}
+        ${exam ? `<span class="small muted" id="lNote">${t('Chế độ thi thật: chỉ nghe được 1 lần, không tua lại.')}</span>` : `<button class="btn" id="lBack" title="${t('Nghe lại câu trước')}">⏪ ${t('Câu trước')}</button><button class="btn ghost" id="lNoL" data-lk-skip>⏭ ${t('Bỏ qua')}</button>${rateSel()}<label class="small row nowrap" style="gap:.3rem"><input type="checkbox" id="lLive"> ${t('Hiện lời thoại khi nghe')}</label><button class="btn ghost" id="lBg" hidden>🎧 ${t('Nghe liên tục')}</button><select id="lSleep" hidden aria-label="${t('Hẹn giờ tắt')}"><option value="0">${t('Hẹn giờ tắt')}</option>${[15, 30, 60].map(m => `<option value="${m}">${t('{n} phút', { n: m })}</option>`).join('')}</select>`}
         <div class="lnow small muted" id="lNow"></div>
       </div>
       <div class="lgrid">
@@ -272,6 +272,15 @@
       if (exam) { $('#lPlay').disabled = true; $('#lPlay').textContent = '🔊 ' + t('Đang phát…'); }
     };
     if (!exam) {
+      // 🎧 Nghe liên tục (LKBg, docs/specs/bg-audio.md): chỉ các câu đã có tệp giọng tự nhiên; một <audio>, chạy tiếp khi khóa màn hình
+      const bgItems = () => { const kv = window.KVoice && KVoice.voices ? KVoice.voices(p) : null; if (!kv || !window.LISTEN_AUDIO) return []; return p.script.map(l => { if (l.pause != null || !(l.t || l.say)) return null; const k = KVoice.lineKey(l.say ? kv._narrator : (kv[l.s] || kv._narrator), l.say || l.t); return LISTEN_AUDIO.has(k) ? { url: aUrl(k), title: l.say ? t('Lời dẫn') : ((p.speakers[l.s] || {}).name || l.s), artist: p.title } : null; }).filter(Boolean); };
+      App.need('bgaudio').then(() => {
+        if (!window.LKBg || !LKBg.enabled() || !bgItems().length) return;
+        const b = $('#lBg'), sl = $('#lSleep'); if (!b) return; b.hidden = false;
+        b.onclick = () => { if (LKBg.state().n && LKBg.state().playing) { LKBg.pause(); b.textContent = '🎧 ' + t('Nghe liên tục'); return; } player.stop(); LKBg.start({ id: 'listen:' + p.id, items: bgItems(), album: p.title, onEnd: () => { b.textContent = '🎧 ' + t('Nghe liên tục'); } }); b.textContent = '⏸ ' + t('Tạm dừng'); sl.hidden = false; };
+        sl.onchange = () => LKBg.setSleep(+sl.value);
+      }).catch(() => {});
+      const _cl = App.cleanup; App.cleanup = () => { _cl && _cl(); if (window.LKBg) LKBg.stop(); };
       $('#lBack').onclick = () => player.back();
       $('#lNoL').onclick = () => { // không nghe được lúc này: đọc lời thoại thay vì nghe, phần này vào Sổ lỗi sai để nghe lại sau
         player.stop(); $('#lTransWrap').hidden = false; trans.classList.remove('blur'); $('#lLive').checked = true; $('#lNow').textContent = '';
