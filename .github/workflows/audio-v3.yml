@@ -19,7 +19,7 @@ on:
       muse_csv: { description: 'CSV trong repo (vd docs/muse/lo-01.csv); trống = quét mọi *.csv trong nhánh trung chuyển (nhiều lô một lần)', default: '' }
       muse_branches: { description: 'Nạp HÀNG LOẠT Muse: các nhánh trung chuyển muse-in/… cách nhau dấu phẩy, MỖI nhánh một shard song song (scripts/muse/shard.sh; docs/muse/AUDIO-HOSTING.md)', default: '' }
       muse_repo: { description: 'Kho đích của đợt hàng loạt (m2|m3|m5; kho phải state=open)', default: 'm3' }
-      muse_asr1: { description: 'ASR lượt 1 của đợt hàng loạt (base.en nhanh; trượt → small.en → medium.en, ngưỡng WER không đổi). bench = đo base.en vs small.en trên shard, KHÔNG đẩy kho/chỉ mục', default: 'small.en' }
+      muse_asr1: { description: 'ASR lượt 1 của đợt hàng loạt (mặc định small.en = cổng gốc; base.en nhanh hơn nhưng bench bỏ lọt 1/200; trượt → medium.en, ngưỡng WER không đổi). bench = đo base.en vs small.en trên shard, KHÔNG đẩy kho/chỉ mục', default: 'small.en' }
       retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
 permissions:
   contents: read
