@@ -51,6 +51,7 @@ Khóa thiếu → giao diện tự hiện tiếng Anh (en.js nạp trước), kh
 ### 3b. Giọng & xưng hô theo ngôn ngữ (14/11/2026, chốt theo chữ native đã phát hành)
 - **de = Sie** (Ihr/Ihnen, mệnh lệnh "Starten Sie"), **fr = vous**, **ja = です・ます**, **ko = 해요체 (-요)**. Không trộn du/tu trong cùng app. Câu cứng thì dùng nguyên mẫu/danh từ hóa ("Wörter hinzufügen").
 - Máy gác: `i18n-qa.mjs` (cột "lẫn xưng hô", `INFORMAL` trong `scripts/lib/i18n-rules.mjs`) lỗi khi du/tu lọt vào nguồn `i18n/ui/{de,fr}`. Ngoại lệ duy nhất: khóa native đã phát hành còn xưng thân mật ở `scripts/i18n-register-legacy.json` (chỉ gỡ khi mở khóa native, PR riêng + snapshot). Khóa mới KHÔNG được thêm vào danh sách này.
+- **Xưng hô DE UI = Sie** (owner chưa yêu cầu du; 16/12: đã cân nhắc đổi sang du và giữ Sie vì máy gác trên + 1.700 chuỗi). Đổi register chỉ khi owner yêu cầu: đổi gate + glossary + ghi lại ảnh native cùng lúc.
 - Hiệu đính hàng loạt: `node scripts/i18n-rewrite.mjs extract <lang> <nhóm|informal> --size 120 <thư mục>` → người viết lại (Sonnet) → `apply <lang> <kết quả.json>` (kiểm biến/thẻ/tiếng Anh mẫu/VI; ghi vào `i18n-fixed.json` nếu khóa ở đó, còn lại vào nguồn) → `node scripts/i18n-fix.mjs && node scripts/i18n-pack.mjs`. Người chấm độc lập phải là phiên khác người viết, ≥ 90.
 
 ### Nội dung bài học viết gốc tiếng Anh (O5)
