@@ -23,8 +23,8 @@ const open = async (page, force) => {
   await page.evaluate(() => { const a = document.querySelector('a[href^="#/say/"]'); if (a) location.hash = a.getAttribute('href'); });
   await page.waitForSelector('#sCard', { timeout: 9000 }).catch(() => errs.push('không vào được thẻ Nói'));
 };
-const tapIdle = page => page.touchscreen.tap(2, 400).catch(() => {});   // chạm vùng trống (lề trái): lần tương tác ĐẦU → clip mới phát, LCP đã chốt
-const tapFlip = async page => { const pt = await page.evaluate(() => { const b = document.querySelector('#sFlip'); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }); if (!pt) return false; for (let i = 0; i < 2; i++) { await page.touchscreen.tap(pt[0], pt[1]).catch(() => {}); await page.waitForTimeout(700); } return true; };
+const tapIdle = page => page.mouse.click(2, 400).catch(() => {});   // chạm vùng trống (lề trái): lần tương tác ĐẦU → clip mới phát, LCP đã chốt
+const tapFlip = async page => { const pt = await page.evaluate(() => { const b = document.querySelector('#sFlip'); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }); if (!pt) return false; for (let i = 0; i < 2; i++) { await page.mouse.click(pt[0], pt[1]).catch(() => {}); await page.waitForTimeout(700); } return true; };
 for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
   const tag = `${who}-${scheme}`, res = { tag };
   for (const phase of ['truoc', 'sau']) {
