@@ -19,7 +19,11 @@ for (const csv of files) { const rows = parse(csv), H = rows.shift(), ix = k => 
     const cEN = ix('cau_EN') >= 0 ? ix('cau_EN') : ix('chu_can_doc'), cFile = ix('ten_tep_dich') >= 0 ? ix('ten_tep_dich') : ix('ten_tep'); 
     const L = ix('ngon_ngu') >= 0 ? LANG[(r[ix('ngon_ngu')] || '').trim().toLowerCase()] : '', who = r[ix('giong')].toLowerCase(), text = r[cEN].trim();
     if (L && L !== 'en') { const k = x.KVoice.lineKey(`${L}:muse`, text); plan.push({ file: r[cFile], keys: [k], text, inApp: false, lang: L }); continue; }   // ngôn ngữ đích: khoá lang|giọng|chữ (không đụng khoá en); CHỈ lô thử (ingest không xuất bản)
-    const voice = VOICE[who], kc = ix('khoa') >= 0 ? r[ix('khoa')] : '', keys = kc ? kc.split(';') : [x.KVoice.lineKey(voice, text)];
+    const voice = VOICE[who] || (/\b(af_\w+|am_\w+|bf_\w+|bm_\w+)\b/.exec(who) || [])[1];   // City: "Tên (nữ|nam; mã app af_heart|am_michael)" → mã giọng của app; không phải Emma/James mà không có mã → lỗi (không đoán)
+    if (!voice) { console.error(`giọng không rõ: "${r[ix('giong')]}" (${r[cFile]})`); process.exit(1); }
+    const fk = /(?:^|\/)([0-9a-z]+)\.mp3$/.exec(r[cFile] || '')?.[1], wantK = x.KVoice.lineKey(voice, text);
+    if (ix('giong') >= 0 && !VOICE[who] && fk && fk !== wantK) { console.error(`khóa tên tệp ${fk} ≠ khóa tính lại ${wantK} (${r[cFile]}) – lệch băm/chữ`); process.exit(1); }   // gói City đặt tên tệp = khóa: bắt lệch
+    const kc = ix('khoa') >= 0 ? r[ix('khoa')] : '', keys = kc ? kc.split(';') : [wantK];
     plan.push({ file, keys, text, inApp: keys.every(k => jobs.has(k)) }); } }
 
 fs.mkdirSync(out.replace(/\/[^/]*$/, '') || '.', { recursive: true }); fs.writeFileSync(out, JSON.stringify(plan));
