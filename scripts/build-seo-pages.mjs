@@ -44,8 +44,10 @@ const write = (p, html, { lm, alts, type, lang, index, im }) => {
 };
 // ---------- Trang từ noindex của ngôn ngữ R2 → shard NDJSON trên Pages (docs/specs/words-noindex-dynamic.md) ----------
 // Không file html, không ghi R2: khung chung/ngôn ngữ (dòng 0) + giá trị theo chỗ trống MARK; build kiểm khứ hồi fillShell(khung, v) === html từng trang.
-const { SHARD_N, MARK, SHARD_MAX, shardOf, fillShell } = await import('../functions/[lang]/words/[[path]].js');
-const isR2Word = p => { const s = p.split('/'); return R2L.has(s[1]) && s[2] === 'words' && s.length === 4 && !!s[3] && s[3] !== 'topic'; };
+const { MARK, SHARD_MAX, shardOf, shardCount, fillShell } = await import('../functions/[lang]/words/[[path]].js');
+// en cũng dùng shard (docs/specs/words-noindex-en.md) nhưng ghép ở TRÌNH DUYỆT (/en/words/404.html): không Function, 0 lượt. Cầu dao build: SEO_WORDS_EN_DYN=0 → trang noindex en về file html như cũ.
+const SHL = new Set([...R2L, ...(process.env.SEO_WORDS_EN_DYN === '0' ? [] : ['en'])]);
+const isR2Word = p => { const s = p.split('/'); return SHL.has(s[1]) && s[2] === 'words' && s.length === 4 && !!s[3] && s[3] !== 'topic'; };
 const SH = {}, shells = {}; let nShard = 0, nShardFull = 0;
 const shellOf = l => shells[l] ||= themePage(page({ lang: l, title: MARK, desc: MARK, p: `/${l}/words/${MARK}`, alts: [], crumbs: [[MARK, MARK]], body: '', robots: 'noindex,follow', langHref: () => MARK, section: `/${l}/words/` }))
   .replace(/<script type="application\/ld\+json">[\s\S]*?(?=<style)/, MARK).replace(/(<main id="nd">)[\s\S]*?(<\/main>)/, `$1${MARK}$2`);
@@ -60,12 +62,20 @@ const unfill = (shell, html) => { // tách giá trị theo khung; null nếu kh�
 };
 const shardAdd = (p, html) => {
   const [, l, , s] = p.split('/'), v = unfill(shellOf(l), html);
-  ((SH[l] ||= Array.from({ length: SHARD_N }, () => []))[shardOf(s)]).push(JSON.stringify(v ? { s, v } : { s, f: html }));
+  ((SH[l] ||= Array.from({ length: shardCount(l) }, () => []))[shardOf(s, shardCount(l))]).push(JSON.stringify(v ? { s, v } : { s, f: html }));
   nShard++; if (!v) nShardFull++;
 };
+// Khung tải trang noindex en: Pages trả file này (404.html gần nhất, status 404) cho /en/words/<slug> KHÔNG có file tĩnh; script băm slug như shardOf, tải đúng 1 shard (~200 KB), ghép khung + giá trị rồi document.write.
+// Không có dòng → thông báo + link mục lục (noindex). Chỉ dùng thuật toán trong functions/[lang]/words/[[path]].js (shardOf/fillShell) – test words-noindex-dyn chạy script này thật.
+const EN_LOADER = `(async()=>{var N=${shardCount('en')},M='\\uE000',b=document.getElementById('wnd');try{var s=location.pathname.replace(/\\/+$/,'').split('/').pop();if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s))throw 0;var h=0x811c9dc5;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0}var r=await fetch('/en/words/_n/'+(h%N)+'.ndjson');if(!r.ok)throw 0;var t=await r.text(),e0=t.indexOf('\\n'),k=t.indexOf('\\n{"s":'+JSON.stringify(s)+',');if(k<0)throw 0;var e=t.indexOf('\\n',k+1),w=JSON.parse(t.slice(k+1,e<0?t.length:e)),o;if(typeof w.f==='string')o=w.f;else{var g=JSON.parse(t.slice(0,e0)).shell.split(M);o=g[0];for(var j=1;j<g.length;j++)o+=(w.v[j-1]==null?'':w.v[j-1])+g[j]}document.open();document.write(o);document.close()}catch(x){b.hidden=false}})();`;
+const writeEnLoader = () => {
+  const f = path.join(D, 'en', 'words', '404.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); // Pages phục vụ 404.html gần nhất (thư mục /en/words/) cho URL không có file: _redirects 200 đè cả file tĩnh (đo preview 15/12) nên không dùng
+  fs.writeFileSync(f, themePage(`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lexkite – word</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Lexkite word page – English vocabulary with examples."><meta name="robots" content="noindex,follow"><style>body{font:16px/1.5 system-ui,sans-serif;margin:0;padding:2rem 1rem;text-align:center}@media(prefers-color-scheme:dark){body{background:#0b1220;color:#e5e7eb}a{color:#7dd3fc}}</style></head><body><p id="wnd" hidden>Word not found. <a href="/en/words/">All words</a></p><noscript><p>This page needs JavaScript. <a href="/en/words/">All words</a></p></noscript><script>${EN_LOADER}</script></body></html>\n`));
+};
 const writeShards = l => { // gọi cuối mỗi ngôn ngữ → chỉ 1 ngôn ngữ nằm trong RAM
-  if (!R2L.has(l)) return;
-  for (let i = 0; i < SHARD_N; i++) {
+  if (!SHL.has(l)) return;
+  if (l === 'en') writeEnLoader();
+  for (let i = 0; i < shardCount(l); i++) {
     const f = path.join(D, l, 'words', '_n', `${i}.ndjson`), txt = JSON.stringify({ shell: shellOf(l) }) + '\n' + ((SH[l] || [])[i] || []).join('\n') + '\n';
     if (Buffer.byteLength(txt) > SHARD_MAX) throw new Error(`${f}: ${Buffer.byteLength(txt)} B > ${SHARD_MAX} (trần asset Pages 25 MiB) – tăng SHARD_N`);
     fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, txt);
