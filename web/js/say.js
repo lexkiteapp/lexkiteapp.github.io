@@ -77,6 +77,7 @@
       stopRec(); UI.stopSpeak(); face = f;
       const root = ST2.mount(view, f === 'front' ? 'say-front' : 'say-back', f === 'front' ? front : back, null);
       const c = $('#sCard', root);
+      if (f === 'front' && window.TPhoto && TPhoto.on()) setTimeout(() => App.loadScript('js/teacher-hello.js').then(() => window.TeacherHello && root.isConnected && TeacherHello.speak(root.querySelector('#sCard'))).catch(() => {}), 1200); // clip ngón cái giơ lên, 1 lần/ngày (teacher-hello.js speak)
       if (f === 'front') c.classList.add('[@media(max-height:760px)]:min-h-[340px]'); // máy thấp (360×740 + thanh ngày ux1): thẻ 410 px đẩy 3 nút xuống dưới thanh tab
       else { const row = $('#sMic', root) && $('#sMic', root).closest('section'); // mặt sau dài: hàng 🎤/Thẻ tiếp dính ngay trên thanh tab (máy thấp) – không lấp ló dưới thanh tab, luôn bấm được
         const mn = root.querySelector('main'); if (mn) mn.classList.add('[@media(max-height:760px)_and_(max-width:1023px)]:overflow-x-clip'); // overflow-x-hidden biến main thành khung cuộn → sticky không dính; clip cắt y như vậy mà không phá sticky
