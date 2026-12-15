@@ -23,6 +23,7 @@ const open = async (page, force) => {
   await page.evaluate(() => { const a = document.querySelector('a[href^="#/say/"]'); if (a) location.hash = a.getAttribute('href'); });
   await page.waitForSelector('#sCard', { timeout: 9000 }).catch(() => errs.push('không vào được thẻ Nói'));
 };
+const tapFlip = async page => { const pt = await page.evaluate(() => { const b = document.querySelector('#sFlip'); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }); if (!pt) return false; for (let i = 0; i < 2; i++) { await page.touchscreen.tap(pt[0], pt[1]).catch(() => {}); await page.waitForTimeout(700); } return true; };
 for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
   const tag = `${who}-${scheme}`, res = { tag };
   for (const phase of ['truoc', 'sau']) {
@@ -32,7 +33,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
     page.on('pageerror', e => errs.push(`${tag}/${phase}: ${e.message}`));
     page.on('response', async r => { try { if (/\/cpack\/teacher\/motion\/.*\.mp4/.test(r.url())) mp4[r.url().split('/').pop()] = (await r.body()).length; } catch (e) { /* */ } });
     await open(page, phase === 'sau');
-    if (phase === 'truoc') { await page.waitForTimeout(3000); await page.screenshot({ path: `${OUT}/${tag}-truoc.png` }); const m = await page.evaluate(() => window.__m); res.truoc = { lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), mp4: Object.keys(mp4).length }; if (res.truoc.mp4) errs.push(`${tag}: đã phát hôm nay mà vẫn tải clip`); }
+    if (phase === 'truoc') { await page.waitForTimeout(3000); await page.screenshot({ path: `${OUT}/${tag}-truoc.png` }); await tapFlip(page); const m = await page.evaluate(() => window.__m); res.truoc = { lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), mp4: Object.keys(mp4).length }; if (res.truoc.mp4) errs.push(`${tag}: đã phát hôm nay mà vẫn tải clip`); }
     else {
       let playing = false; for (let i = 0; i < 40 && !playing; i++) { playing = await page.evaluate(() => { const v = document.querySelector('#sCard video.tph-today'); return !!(v && !v.paused && v.currentTime > 0.05); }); if (!playing) await page.waitForTimeout(250); }
       res.sau = { played: playing };
@@ -56,7 +57,7 @@ for (const who of ['emma', 'james']) for (const scheme of ['light', 'dark']) {
         await page.waitForFunction(() => !document.querySelector('#sCard video.tph-today'), null, { timeout: 12000 }).catch(() => errs.push(`${tag}: clip không kết thúc/gỡ`));
         await page.waitForTimeout(600); await page.screenshot({ path: `${OUT}/${tag}-sau.png` });
         res.sau.marked = await page.evaluate(d => localStorage.getItem('lk.thello.sp') === d, day);
-        const f = page.locator('#sFlip'); await f.tap({ timeout: 3000 }).catch(() => errs.push(`${tag}: không chạm được nút lật (đo INP)`)); await page.waitForTimeout(700);
+        if (!await tapFlip(page)) errs.push(`${tag}: không chạm được nút lật (đo INP)`);
         const m = await page.evaluate(() => window.__m); Object.assign(res.sau, { inp: Math.round(m.inp), lcp: Math.round(m.lcp), cls: +m.cls.toFixed(4), mp4 });
         if (m.inp > 200) errs.push(`${tag}: INP ${Math.round(m.inp)} ms > 200`);
         for (const [n, b] of Object.entries(mp4)) if (b > 230e3) errs.push(`${tag}: ${n} ${b} B > 230 KB`);
