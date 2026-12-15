@@ -8,3 +8,6 @@
 /about/ /en/about/ 302
 /contact /en/about/ 302
 /contact/ /en/about/ 302
+# Trang từ noindex của en không còn là file (docs/specs/words-noindex-en.md): chỉ khi KHÔNG có file tĩnh (trang index được luôn thắng) → khung tải /en/words/_n/page ghép từ shard ở trình duyệt. Không Function.
+/en/words/:slug /en/words/_n/page 200
+/en/words/:slug/ /en/words/_n/page 200
