@@ -33,7 +33,7 @@ put('o>ue', `poder concordar volver dormir morir contar costar encontrar mostrar
 put('u>ue', 'jugar');
 put('e>i', `pedir servir repetir seguir conseguir perseguir proseguir vestir medir despedir impedir competir elegir corregir rendir gemir expedir
   derretir concebir teñir reñir ceñir desteñir investir revestir desvestir reelegir`);
-put('i>í', `enviar desafiar confiar desconfiar guiar variar criar enfriar esquiar fiar vaciar ampliar desviar espiar fotografiar resfriar liar averiar
+put('i>í', `enviar radiografiar desafiar confiar desconfiar guiar variar criar enfriar esquiar fiar vaciar ampliar desviar espiar fotografiar resfriar liar averiar
   contrariar ansiar hastiar extraviar porfiar rociar telegrafiar ataviar prohibir cohibir aislar`);
 put('u>ú', 'reunir rehusar aullar maullar aunar');
 const SMALL = { 'e>ie': 'e>i', 'e>i': 'e>i', 'o>ue': 'o>u' };
@@ -109,7 +109,7 @@ const IRR = {
 };
 // Động từ ghép = tiền tố + gốc bất quy tắc (dạng đơn âm tiết nhận dấu: mantén, compón, prevé, previó)
 const COMP = {
-  tener: 'man ob con de sos re entre a abs', poner: 'com su pro ex im dis o re pos ante descom indis predis presu', venir: 'con inter pre pro sobre de',
+  tener: 'man ob con de sos re entre a abs', poner: 'com su pro ex im dis o re pos ante descom indis predis presu inter', venir: 'con inter pre pro sobre de',
   hacer: 'des re', decir: 'pre contra des', traer: 'a dis con ex re sus abs', ver: 'pre entre', salir: 'sobre', valer: 'equi', reír: 'son',
 };
 const COMPOUNDS = {};
