@@ -133,8 +133,9 @@
 - [voice-diary-video](specs/voice-diary-video.md) — Video Day 1 vs Day 30 (mẫu progress, 30 tập viết sẵn); đọc khi: sửa progress.json/T_progress.
 - [seo-topic-hubs](specs/seo-topic-hubs.md) — Spec trang chủ đề từ vựng /<lang>/words/topic/<id>: danh sách từ index được theo chủ đề, link ngược, thiết kế Stitch Kit; đọc khi: sửa khối chủ đề trong build-seo-pages.mjs
 - [ielts-band-calculator](specs/ielts-band-calculator.md) — Spec máy tính band IELTS 15 ngôn ngữ (điểm thô → band, làm tròn 0,5, JS lười, thêm vào build-tools); đọc khi: sửa ielts-band.json/lib/JS hoặc khối band trong content/tools/i18n
-- [words-off-pages](specs/words-off-pages.md) — Spec chuyển trang từ 13 ngôn ngữ sang R2 + Pages Function (giữ URL) để nâng 650 → 1.000 trong ngân sách file; đọc khi: làm SEO-ARCH § Ngân sách file
+- [words-off-pages](specs/words-off-pages.md) — Spec chuyển trang từ 13 ngôn ngữ sang R2 + Pages Function (giữ URL); đọc khi: làm SEO-ARCH § Ngân sách file
 - [words-noindex-dynamic](specs/words-noindex-dynamic.md) — Trang từ noindex R2 dựng từ shard; đọc khi: sửa noindex /words/
+- [words-noindex-en](specs/words-noindex-en.md) — noindex en từ shard; đọc khi: dist chạm 18.000 file
 - [notifications](specs/notifications.md) — Chuẩn mọi thông báo (push, nhắc học, toast, banner, báo lỗi): hỏi quyền sau giá trị, tắt dễ, ≤1/ngày, giọng không dọa, toast một-cái có nút sửa, 15 ngôn ngữ;…; đọc khi: thêm/sửa thông báo/toast
 - [exit-button](specs/exit-button.md) — Lối thoát mọi màn học: nút X/Quay lại ở top-bar, Esc, back hệ thống, vuốt iOS, hỏi nhẹ khi đang dở (module web/js/exit-guard.js); đọc khi: thêm màn học/route mới, sửa top-bar màn học, exit-sweep đỏ
 - [Khung học chung Next/Back + xếp câu, điền từ](specs/learn-flow-nav.md) — hiện trạng điều hướng ~30 màn học, Enter/thanh FOCUS, ChoiceKit tiles/accept, cổng nav-sweep; đọc khi thêm/sửa màn học hoặc nav-sweep đỏ
