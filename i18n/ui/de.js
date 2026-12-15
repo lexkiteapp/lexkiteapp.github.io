@@ -540,7 +540,6 @@
 "Nghe giọng Anh–Anh":"Britische Aussprache",
 "Nghe giọng Anh–Mỹ":"Amerikanische Aussprache",
 "Nghe hiểu":"Hörverstehen",
-"Nghe liên tục":"Dauerwiedergabe",
 "Nghe liên tục, khóa màn hình vẫn học":"Spielt weiter, auch wenn der Bildschirm gesperrt ist",
 "Nghe lại":"Erneut hören",
 "Nghe lại phần này":"Teil erneut hören",
