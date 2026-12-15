@@ -20,7 +20,7 @@ for (const [l, loc] of Object.entries(LOC)) {
 }
 const app = fs.readFileSync('web/app/index.html', 'utf8'), at = meta(app, 'title') || '', ad = meta(app, 'description') || '';
 ok(/^[\x00-ɏ–—]+$/.test(at + ad) && !VI_ONLY.test(at + ad) && /learn English/i.test(at), `/app/ og tiếng Anh: "${at}"`);
-ok(meta(app, 'locale') === 'en_US' && meta(app, 'url') === 'https://lexkite.com/en/' && /<link rel="canonical" href="https:\/\/lexkite\.com\/en\/">/.test(app) && !/<title>[^<]*[ăơưđ]/i.test(app), '/app/: locale/url/canonical/title không còn /vi/');
+ok(meta(app, 'locale') === 'en_US' && meta(app, 'url') === 'https://lexkite.com/app/' && /twitter:title" content="Lexkite – learn English/.test(app) && !/twitter:[a-z]+" content="[^"]*[ăơưđạ-ỹ]/i.test(app) && /<link rel="canonical" href="https:\/\/lexkite\.com\/en\/">/.test(app) && !/<title>[^<]*[ăơưđ]/i.test(app), '/app/: locale/url/canonical/title không còn /vi/');
 const png = fs.readFileSync('web/og-default.png'); ok(png.readUInt32BE(16) === 1200 && png.readUInt32BE(20) === 630 && png.length < 25e3, 'og-default.png: 1200×630, bản trung tính (logo + lexkite.com, không chữ ngôn ngữ) – bản có chữ nặng > 25 KB');
 // App.shareUrl
 const src = fs.readFileSync('web/js/app.js', 'utf8'), m = /App\.shareUrl = [^\n]+/.exec(src); ok(!!m, 'App.shareUrl có');

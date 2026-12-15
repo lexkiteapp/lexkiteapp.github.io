@@ -37,5 +37,16 @@ ok(!/user-agent|<script|location\.(href|replace)/i.test(src.replace(/\/\*[\s\S]*
 const routes = JSON.parse(fs.readFileSync('web/_routes.json', 'utf8')); ok(routes.include.includes('/') && routes.include.includes('/api/*') && routes.include.every(r => ['/', '/api/*', '/c/*'].includes(r) || /^\/[a-z]{2}\/words\/\*$/.test(r)), 'Functions chỉ cho /, /api/*, /c/* và /<lang>/words/* (trang từ R2)');
 ok(!fs.readFileSync('web/_redirects', 'utf8').split('\n').some(l => /^\/vi(\/|\/index\.html)?\s/.test(l)), '_redirects không còn /vi → /');
 for (const l of LANDING) ok(fs.existsSync(`web/${l}/index.html`), `có web/${l}/index.html`);
+// bot xem trước link → /en/ bất kể IP/cookie/Accept-Language; Googlebot + người dùng giữ luật cũ
+{
+  const { onRequest } = await import('../../functions/index.js'), { isPreviewBot } = await import('../../functions/api/_rootlang.js');
+  const loc = (ua, country, al, cookie) => { const req = new Request('https://lexkite.com/', { headers: { 'User-Agent': ua, 'Accept-Language': al || '', ...(cookie ? { Cookie: cookie } : {}) } }); Object.defineProperty(req, 'cf', { value: { country } }); return onRequest({ request: req }).headers.get('Location'); };
+  for (const ua of ['facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)', 'Mozilla/5.0 (compatible; Zalo/1.0)', 'Twitterbot/1.0', 'Slackbot-LinkExpanding 1.0', 'WhatsApp/2.23', 'TelegramBot (like TwitterBot)', 'LinkedInBot/1.0', 'Discordbot/2.0', 'Mozilla/5.0 (Applebot/0.1)', 'Facebot', 'SkypeUriPreview Preview/0.5']) ok(isPreviewBot(ua) && loc(ua, 'VN', 'vi-VN,vi;q=0.9') === '/en/', `bot xem trước ${ua.slice(0, 22)}… từ IP VN → /en/`);
+  eq(loc('Mozilla/5.0 (iPhone) Safari', 'VN', 'vi-VN'), '/vi/?r=1', 'người dùng VN (trình duyệt) vẫn → /vi/');
+  eq(loc('Mozilla/5.0 Firefox', 'DE', ''), '/de/', 'người dùng DE → /de/');
+  ok(!isPreviewBot('Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)') && !isPreviewBot('Mozilla/5.0 (compatible; bingbot/2.0)'), 'Googlebot/Bingbot không thuộc bot xem trước (không cloaking)');
+  eq(loc('Mozilla/5.0 (compatible; Googlebot/2.1)', 'VN', ''), '/vi/?r=1', 'Googlebot giữ luật cũ (theo IP)');
+  ok(/User-Agent/.test(onRequest({ request: new Request('https://lexkite.com/') }).headers.get('Vary')), 'Vary có User-Agent');
+}
 if (fails) { console.error(`✗ root-lang: ${fails}/${n} lỗi`); process.exit(1); }
 console.log(`✓ root-lang: ${n} kiểm tra – cookie → IP → Accept-Language → en, một bảng GEO, Vary, không lặp 301 cũ, Googlebot cùng luật`);
