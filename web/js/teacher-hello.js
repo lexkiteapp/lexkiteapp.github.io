@@ -11,7 +11,13 @@
   const dark = () => { const t = D.documentElement.getAttribute('data-theme'); try { return t === 'dark' || (!t && g.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) { return t === 'dark'; } };
   const CDN = () => { try { return g.Capacitor && g.Capacitor.isNativePlatform && g.Capacitor.isNativePlatform() ? 'https://lexkite.com/' : ''; } catch (e) { return ''; } };
   const day = () => new Date().toISOString().slice(0, 10);
-  const forced = () => /[?&]thello=1\b/.test(location.search + location.hash);
+  const forced = () => /[?&]thello=(1|hello|fist|thumbs)\b/.test(location.search + location.hash);
+  const KINDS = ['hello', 'fist', 'thumbs'];
+  /** Clip theo trạng thái thật: mốc chuỗi hôm nay = fist (ăn mừng) · chuỗi ≥ 3 = thumbs · còn lại = vẫy chào. ?thello=fist|thumbs|hello ép để thử. */
+  const pick = () => {
+    const m = /[?&]thello=(hello|fist|thumbs)\b/.exec(location.search + location.hash); if (m) return m[1];
+    try { const A = g.App, n = A && A.streak ? A.streak() : 0, MS = (g.Core && g.Core.MILESTONES) || []; return n >= 3 && MS.indexOf(n) >= 0 ? 'fist' : n >= 3 ? 'thumbs' : 'hello'; } catch (e) { return 'hello'; }
+  };
   const allowed = () => {
     const T = g.TPhoto; if (!T || !T.on()) return false;
     const f = ls.get('lk.tmotion'); if (f === '0' || saveData() || calm() || D.hidden) return false;
@@ -19,10 +25,10 @@
     return forced() || ls.get('lk.thello') !== day();
   };
   let live = null;
-  function play(slot) {
+  function play(slot, kind) {
     if (live || !slot || !slot.isConnected || !allowed()) return;
     const im = slot.querySelector('img.tslot-img.tph'), fig = im && im.parentElement; if (!im || !fig) return;
-    const p = im.classList.contains('tph-j') ? 'james' : 'emma', base = `${CDN()}cpack/teacher/motion/${p}-hello-today-${dark() ? 'dark' : 'light'}`;
+    const p = im.classList.contains('tph-j') ? 'james' : 'emma', k = KINDS.indexOf(kind) >= 0 ? kind : 'hello', base = `${CDN()}cpack/teacher/motion/${p}-${k}-today-${dark() ? 'dark' : 'light'}`;
     const v = D.createElement('video'); live = v; v.className = 'tph-vid tph-today'; v.muted = v.defaultMuted = v.playsInline = true; v.loop = false; v.preload = 'auto'; v.disablePictureInPicture = true;
     v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.poster = base + '.webp';
     let ro = null, lt = 0, done = false;
@@ -38,5 +44,5 @@
     lt = setTimeout(() => { if (!done && v.paused) end(false); }, LATE + 1500); // chưa phát được (mạng chậm) → bỏ lượt
     v.src = base + '.mp4'; const pr = v.play(); if (pr && pr.catch) pr.catch(() => end(false));
   }
-  g.TeacherHello = { play, allowed };
+  g.TeacherHello = { play, allowed, pick };
 })(typeof self !== 'undefined' ? self : this);
