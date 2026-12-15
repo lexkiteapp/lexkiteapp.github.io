@@ -29,7 +29,7 @@
   function play(slot, kind, key, o) {
     if (live || !slot || !slot.isConnected || !allowed(key)) return;
     const im = slot.querySelector('img.tslot-img.tph') || (o && o.contain && slot.querySelector('img.tph')), fig = im && im.parentElement; if (!im || !fig) return;
-    const p = im.classList.contains('tph-j') ? 'james' : 'emma', k = KINDS.indexOf(kind) >= 0 ? kind : 'hello', base = `${CDN()}cpack/teacher/motion/${p}-${k}-today-${dark() ? 'dark' : 'light'}`;
+    const p = im.classList.contains('tph-j') ? 'james' : 'emma', k = KINDS.indexOf(kind) >= 0 ? kind : 'hello', base = `${CDN()}cpack/teacher/motion/${p}-${k}-${o && o.dk && dark() ? o.dk : 'today'}-${dark() ? 'dark' : 'light'}`;
     const v = D.createElement('video'); live = v; v.className = 'tph-vid tph-today'; v.muted = v.defaultMuted = v.playsInline = true; v.loop = false; v.preload = 'auto'; v.disablePictureInPicture = true;
     v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.poster = base + '.webp';
     let ro = null, lt = 0, done = false;
@@ -57,8 +57,8 @@
     if (allowed()) { play(slot, kind); return kind; }
     return '';
   }
-  // speak: thẻ Nói (say.js) – nền thẻ = nền thẻ Hôm nay (#FFFFFF / #162528) nên dùng lại clip `-today-`; MỘT lần/ngày (dấu riêng lk.thello.sp), ngón cái giơ lên = động viên
+  // speak: thẻ Nói (say.js) – nền thẻ = nền thẻ Hôm nay (#FFFFFF / #162528) sáng dùng lại clip `-today-`, tối (#162528 ≠ nền Hôm nay) dùng `thumbs-speak-dark`; MỘT lần/ngày (dấu riêng lk.thello.sp), ngón cái giơ lên = động viên
   const SP = 'lk.thello.sp';
-  function speak(slot) { if (!allowed(SP)) return ''; play(slot, 'thumbs', SP, { contain: true }); return 'thumbs'; }
+  function speak(slot) { if (!allowed(SP)) return ''; play(slot, 'thumbs', SP, { contain: true, dk: 'speak' }); return 'thumbs'; }
   g.TeacherHello = { play, allowed, pick, auto, speak };
 })(typeof self !== 'undefined' ? self : this);
