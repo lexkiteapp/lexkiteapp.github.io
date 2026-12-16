@@ -232,6 +232,9 @@ Write your answers first, then read the explanations.
 7. **In the thesis.** Then develop it in the matching body paragraph.
 8. **No.** The conclusion repeats both answers. A new reason belongs in the body.
 
+
+Two-part questions are one of five main question types; the others are compared in [IELTS Writing Task 2 essay types](/en/blog/ielts-writing-task-2-essay-types/).
+
 ## Frequently asked questions
 
 ### Do I need to answer both questions equally?
