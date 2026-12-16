@@ -1,12 +1,4 @@
 tep	loai	cau	ly_do
-agent/z4jb3p.mp3	loi	Yes, it's beside the departure hall entrance.	lỗi ValueError: nhiễu nền SNR 24 dB
-ben/1f6fseg.mp3	loi	Please read your email.	lỗi ValueError: nhiễu nền SNR 25 dB
-ben/2derp6.mp3	loi	Only Helen can approve that request.	lỗi ValueError: nhiễu nền SNR 18 dB
-ben/9xviol.mp3	loi	Wait, I can fix it.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-ben/c0i51b.mp3	loi	Your room has a yellow square.	lỗi ValueError: nhiễu nền SNR 25 dB
-ben/dg99i0.mp3	loi	You need permission for the private folder.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-clara/p0lsbd.mp3	loi	I can stay longer if there's another delay.	lỗi ValueError: nhiễu nền SNR 25 dB
-clerknu/1mps7dv.mp3	loi	Yes, but Nora has a different appointment today.	lỗi ValueError: nhiễu nền SNR 21 dB
 emma/1013k42.mp3	thu-lai	tenth	ASR thứ hai cũng không khớp: WER 1.00: "10th"
 emma/101f7so.mp3	loi	Please don't use your phone during the lesson.	lỗi ValueError: nhiễu nền SNR 25 dB
 emma/102bay9.mp3	thu-lai	benefit	ASR thứ hai cũng không khớp: WER 1.00: "Benefits"
@@ -1063,13 +1055,6 @@ emma/zppkp2.mp3	loi	The grass has been mown this morning.	lỗi ValueError: nhi�
 emma/zpx6ia.mp3	loi	What nationality is he?	lỗi ValueError: nhiễu nền SNR 22 dB
 emma/zudzmy.mp3	loi	The hotel was renovated last year and now has a modern lobby.	lỗi ValueError: nhiễu nền SNR 24 dB
 emma/zzt3o6.mp3	loi	The contract was sent by courier this morning.	lỗi ValueError: nhiễu nền SNR 20 dB
-helen/12q8aae.mp3	thu-lai	No.	ASR thứ hai cũng không khớp: WER 1.00: "Yes."
-helen/1onzx9b.mp3	loi	That shows real progress since your interview.	lỗi ValueError: nhiễu nền SNR 23 dB
-helen/30or0j.mp3	loi	You sound more confident today.	lỗi ValueError: nhiễu nền SNR 16 dB
-iris/17cyyo5.mp3	loi	I'd love that;	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-iris/1t33cv0.mp3	loi	I recognize her smile now!	lỗi ValueError: nhiễu nền SNR 19 dB
-iris/bvjbq1.mp3	loi	Yes, that smile brings back a wonderful memory.	lỗi ValueError: nhiễu nền SNR 25 dB
-iris/hufdnt.mp3	thu-lai	Let’s ring the bell before our farewell.	ASR thứ hai cũng không khớp: WER 0.12: "Let's ring the bell before our farewells."
 james/1002dj4.mp3	loi	I admire my grandmother very much.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/10pkbc1.mp3	loi	Smoking is the main cause of lung disease.	lỗi ValueError: nhiễu nền SNR 23 dB
 james/10qblno.mp3	loi	Your chair is still warm.	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -1326,155 +1311,9 @@ james/zad648.mp3	loi	Leave space by the door.	lỗi ValueError: nhiễu nền SN
 james/zd5zvt.mp3	loi	Let's save that reference in case the signal disappears.	lỗi ValueError: nhiễu nền SNR 24 dB
 james/zlk6xd.mp3	loi	Could you explain the main idea without it?	lỗi ValueError: nhiễu nền SNR 20 dB
 james/zoohpv.mp3	loi	I lied to him about my age.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-kit/10evhl4.mp3	loi	Please explain which example you want to share.	lỗi ValueError: nhiễu nền SNR 24 dB
-kit/15gvlfi.mp3	loi	I can help everyone.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-kit/1addo66.mp3	loi	My battery needs a rest.	lỗi ValueError: nhiễu nền SNR 17 dB
-kit/1ap29sx.mp3	loi	You look worried.	lỗi ValueError: nhiễu nền SNR 24 dB
-kit/1dejwb6.mp3	loi	Keep the boxes low to maintain balance.	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/1f9lq67.mp3	loi	This box is for Maya.	lỗi ValueError: nhiễu nền SNR 25 dB
-kit/1fc7729.mp3	loi	I hear a sound!	lỗi ValueError: nhiễu nền SNR 24 dB
-kit/1fxirnr.mp3	loi	But the door can open.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-kit/1gdbn0k.mp3	loi	May I contribute by guiding you?	lỗi ValueError: nhiễu nền SNR 22 dB
-kit/1gvgnj8.mp3	loi	How can we continue this progress?	lỗi ValueError: nhiễu nền SNR 24 dB
-kit/1ir09g.mp3	loi	I agree because I understand more now.	lỗi ValueError: nhiễu nền SNR 22 dB
-kit/1ozgcgk.mp3	loi	I hear no sound.	lỗi ValueError: nhiễu nền SNR 24 dB
-kit/1sbm31m.mp3	loi	My choice is yellow.	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/1wpgenc.mp3	loi	Can we visit the memory room?	lỗi ValueError: nhiễu nền SNR 24 dB
-kit/1wy2c7y.mp3	loi	I understand.	lỗi ValueError: nhiễu nền SNR 24 dB
-kit/295v4w.mp3	loi	I remember the yellow umbrella.	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/31m5jb.mp3	loi	I want to welcome new learners.	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/44ii0y.mp3	loi	Can I save our rain lesson?	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/gzpdrv.mp3	loi	I see a violet star.	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/htrn84.mp3	thu-lai	I notice the trolley has a loose wheel.	ASR thứ hai cũng không khớp: WER 0.12: "I noticed the trolley has a loose wheel."
-kit/i3cfbs.mp3	loi	Even my imaginary sandwich?	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/kyq5le.mp3	loi	I could offer Maya a different trolley.	lỗi ValueError: nhiễu nền SNR 24 dB
-kit/l00hbl.mp3	loi	A chair is less embarrassing than a shoe.	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/p7sj7g.mp3	loi	I can bring it to Maya.	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/pzav9e.mp3	loi	Can I help with anything?	lỗi ValueError: nhiễu nền SNR 23 dB
-kit/qrmwbd.mp3	loi	I see a flower.	lỗi ValueError: nhiễu nền SNR 22 dB
-kit/wzfcqi.mp3	loi	Yes, a violet star.	lỗi ValueError: nhiễu nền SNR 25 dB
-leo/11iglr1.mp3	loi	It means we should help each other.	lỗi ValueError: nhiễu nền SNR 25 dB
-leo/13m7s9y.mp3	loi	Change at the next stop.	lỗi ValueError: nhiễu nền SNR 20 dB
 leo/13oj4fv.mp3	thu-lai	My confidence is higher than this ferry's roof.	ASR thứ hai cũng không khớp: WER 0.11: "My confidence is higher than this fairy's roof."
-leo/15wrzlh.mp3	loi	Someone wanted to include more visitors.	lỗi ValueError: nhiễu nền SNR 24 dB
-leo/164tuoo.mp3	loi	Ask the driver before you get on.	lỗi ValueError: nhiễu nền SNR 23 dB
-leo/17ll5e9.mp3	loi	Here is an extra vase.	lỗi ValueError: nhiễu nền SNR 21 dB
-leo/1aanree.mp3	loi	How many copies are here?	lỗi ValueError: nhiễu nền SNR 23 dB
-leo/1c559x4.mp3	loi	Only the final signal is missing.	lỗi ValueError: nhiễu nền SNR 24 dB
-leo/1cjdbka.mp3	loi	Can you move this table with me?	lỗi ValueError: nhiễu nền SNR 20 dB
-leo/1d4jril.mp3	loi	We can return together without getting lost.	lỗi ValueError: nhiễu nền SNR 20 dB
-leo/1kr81ls.mp3	loi	The wheel turns smoothly now.	lỗi ValueError: nhiễu nền SNR 15 dB
-leo/1p3ifii.mp3	loi	The rain might stop soon.	lỗi ValueError: nhiễu nền SNR 18 dB
-leo/1tatada.mp3	loi	My name is Leo.	lỗi ValueError: nhiễu nền SNR 25 dB
-leo/1v55kwf.mp3	loi	Can we move that chair?	lỗi ValueError: nhiễu nền SNR 24 dB
-leo/1wt2sdv.mp3	loi	I appreciate a clear plan too.	lỗi ValueError: nhiễu nền SNR 24 dB
-leo/3musd1.mp3	loi	I saw one over there.	lỗi ValueError: nhiễu nền SNR 24 dB
-leo/58rat7.mp3	thu-lai	I can listen, too.	ASR thứ hai cũng không khớp: WER 0.25: "I can listen to."
-leo/5j5pja.mp3	loi	My sandwich never gives a useful response.	lỗi ValueError: nhiễu nền SNR 21 dB
-leo/8abxc6.mp3	loi	No, mine has a tree inside.	lỗi ValueError: nhiễu nền SNR 24 dB
-leo/9kk6ua.mp3	thu-lai	There is another alternative with a level entrance.	ASR thứ hai cũng không khớp: WER 0.12: "There is another alternative with the level entrance."
-leo/cld09w.mp3	loi	We should check whether we need to change buses.	lỗi ValueError: nhiễu nền SNR 22 dB
-leo/fv33ka.mp3	loi	I saw him from this shelter earlier.	lỗi ValueError: nhiễu nền SNR 24 dB
-leo/k482ki.mp3	loi	The exit is downstairs.	lỗi ValueError: nhiễu nền SNR 23 dB
-leo/na7csv.mp3	loi	I know this old route.	lỗi ValueError: nhiễu nền SNR 17 dB
-leo/nxc4t.mp3	loi	There is space for friends.	lỗi ValueError: nhiễu nền SNR 25 dB
-leo/qbjiwn.mp3	loi	I know a shop that makes wooden stars.	lỗi ValueError: nhiễu nền SNR 25 dB
-leo/rqcu53.mp3	thu-lai	The machine accepts contactless payment for the bus.	ASR thứ hai cũng không khớp: WER 0.12: "The machine accepts contactless payments for the bus."
-leo/wfjiim.mp3	loi	Is the table full?	lỗi ValueError: nhiễu nền SNR 21 dB
-maya/11j3fij.mp3	loi	A visitor left something here this morning.	lỗi ValueError: nhiễu nền SNR 24 dB
-maya/143x8bf.mp3	loi	Your cup is ready.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-maya/18by143.mp3	thu-lai	We checked the address through cooperation.	ASR thứ hai cũng không khớp: WER 0.17: "We checked the address through Cooperations."
-maya/1jh6q4u.mp3	loi	Yes, and here is your cup.	lỗi ValueError: nhiễu nền SNR 24 dB
-maya/1xjbprh.mp3	loi	She said it was a short, bright ring.	lỗi ValueError: nhiễu nền SNR 22 dB
-maya/224uvt.mp3	thu-lai	Many dogs play in this street.	ASR thứ hai cũng không khớp: WER 0.17: "Many dogs play in the street."
-maya/kw8vdk.mp3	thu-lai	Of course;	ASR thứ hai cũng không khớp: WER 0.50: "Of course, sure."
-maya/m97a0m.mp3	loi	Your main course is here.	lỗi ValueError: nhiễu nền SNR 24 dB
-maya/qkjq30.mp3	loi	The soup is our most popular starter.	lỗi ValueError: nhiễu nền SNR 19 dB
-muni/124p5lb.mp3	loi	Let us go to the library.	lỗi ValueError: nhiễu nền SNR 19 dB
-muni/12un96y.mp3	loi	Could I change rooms?	lỗi ValueError: nhiễu nền SNR 25 dB
-muni/141s1cn.mp3	loi	Let’s walk instead.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-muni/19zg26y.mp3	loi	It is a sign of gratitude.	lỗi ValueError: nhiễu nền SNR 23 dB
-muni/1aalxja.mp3	thu-lai	We should keep test bookings separate.	ASR thứ hai cũng không khớp: WER 0.17: "We should keep test booking separate."
-muni/1dsa8ik.mp3	thu-lai	We should stay under cover.	ASR thứ hai cũng không khớp: WER 0.40: "We should stay undercover."
-muni/1ftcbig.mp3	thu-lai	We might miss our connection.	ASR thứ hai cũng không khớp: WER 0.20: "We might miss our connections."
-muni/1h394af.mp3	loi	We’re so glad you could come.	lỗi ValueError: nhiễu nền SNR 21 dB
-muni/1h8vgri.mp3	loi	Is the office near the station?	lỗi ValueError: nhiễu nền SNR 18 dB
-muni/1ilv4my.mp3	loi	Who is the sender?	lỗi ValueError: nhiễu nền SNR 24 dB
-muni/1wjflgq.mp3	loi	Can you see the bell?	lỗi ValueError: nhiễu nền SNR 21 dB
-muni/1y7zf9j.mp3	loi	Did you see a golden dog?	lỗi ValueError: nhiễu nền SNR 20 dB
-muni/1yvbx6m.mp3	loi	Why don't we go to the hotel?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-muni/8ogweb.mp3	thu-lai	I learned to notice before I offer help.	ASR thứ hai cũng không khớp: WER 0.12: "I learn to notice before I offer help."
-muni/9vfdwf.mp3	thu-lai	Could you share the latest version?	ASR thứ hai cũng không khớp: WER 0.17: "Could you share the latest versions?"
-muni/ajxrg6.mp3	loi	Could you confirm the delivery time?	lỗi ValueError: nhiễu nền SNR 24 dB
-muni/aneknb.mp3	thu-lai	I appreciate your effort.	ASR thứ hai cũng không khớp: WER 0.25: "I appreciate your efforts."
-muni/b4omqb.mp3	loi	Do you hear a dog?	lỗi ValueError: nhiễu nền SNR 21 dB
-muni/cl9blq.mp3	loi	Can I have the cup?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-muni/hdbyq7.mp3	loi	Where is Buddy?	lỗi ValueError: nhiễu nền SNR 23 dB
-muni/s83kg7.mp3	loi	A cup of tea, please.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-muni/snb48t.mp3	loi	Will we arrive in time?	lỗi ValueError: nhiễu nền SNR 15 dB
-muni/t33iu3.mp3	loi	Where is that box?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 muni/uzx7vz.mp3	thu-lai	Can you see the tail?	ASR thứ hai cũng không khớp: WER 0.20: "Can you see the tails?"
-muni/vuan0h.mp3	loi	Your dog can stay with us.	lỗi ValueError: nhiễu nền SNR 24 dB
 muni/x8pc84.mp3	thu-lai	Do we need another fare?	ASR thứ hai cũng không khớp: WER 0.20: "Do we need another fair?"
-muni/xtq84a.mp3	loi	How much is the bread?	lỗi ValueError: nhiễu nền SNR 19 dB
-muni/xw7rz3.mp3	loi	What a wonderful reunion!	lỗi ValueError: nhiễu nền SNR 13 dB
-nora/10tgjae.mp3	thu-lai	I opened my first account at that counter.	ASR thứ hai cũng không khớp: WER 0.12: "I open my first account at that counter."
-nora/15trhb4.mp3	thu-lai	That is me, before my hair turned silver.	ASR thứ hai cũng không khớp: WER 0.12: "That is me before my hair turns silver."
-nora/15yxsit.mp3	loi	I used to have a different surname.	lỗi ValueError: nhiễu nền SNR 22 dB
-nora/170c9jd.mp3	loi	Yes, I left it inside the cookbook myself.	lỗi ValueError: nhiễu nền SNR 25 dB
-nora/18l984t.mp3	loi	Yes, I sell fresh bread.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-nora/190moaw.mp3	loi	I remember this ingredient now.	lỗi ValueError: nhiễu nền SNR 15 dB
-nora/1ayvcn2.mp3	loi	We used to welcome every guest with that bell.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-nora/1d7bidy.mp3	loi	The quality is much better than I expected.	lỗi ValueError: nhiễu nền SNR 23 dB
-nora/1gapma7.mp3	loi	Did you notice this small sunflower in the old photograph?	lỗi ValueError: nhiễu nền SNR 22 dB
-nora/1idtu9t.mp3	loi	There is another receipt inside!	lỗi ValueError: nhiễu nền SNR 23 dB
-nora/1lg6uyu.mp3	thu-lai	Flour was the first ingredient.	ASR thứ hai cũng không khớp: WER 0.20: "Flower was the first ingredient."
-nora/1mgsmya.mp3	loi	I appreciate the care you have given him.	lỗi ValueError: nhiễu nền SNR 19 dB
-nora/1pr3ksc.mp3	loi	We can keep one each until your next arrival.	lỗi ValueError: nhiễu nền SNR 25 dB
-nora/1viy9n1.mp3	loi	Thank you for helping a regular customer.	lỗi ValueError: nhiễu nền SNR 25 dB
 nora/7psuna.mp3	thu-lai	Look at this old flowerpot.	ASR thứ hai cũng không khớp: WER 0.40: "Look at this old flower pot."
-nora/dfjg6v.mp3	loi	My sister and I began this tradition years ago.	lỗi ValueError: nhiễu nền SNR 22 dB
-nora/hprkwm.mp3	loi	Mother knitted them so we would never lose each other.	lỗi ValueError: nhiễu nền SNR 23 dB
-nora/n2g7i5.mp3	loi	Buddy, sit, please.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-nora/tik9v5.mp3	thu-lai	I always choose the same tea.	ASR thứ hai cũng không khớp: WER 0.17: "I always choose the same teeth."
-olivia/12kdmri.mp3	thu-lai	I can open the garden.	ASR thứ hai cũng không khớp: WER 0.20: "I can open the gardens."
-olivia/19dhnnu.mp3	loi	Can you identify it using the original receipt as well?	lỗi ValueError: nhiễu nền SNR 22 dB
-olivia/1ogqv15.mp3	thu-lai	Check the seat near the desk.	ASR thứ hai cũng không khớp: WER 0.17: "Check the seat near the desks."
-olivia/1x1mrot.mp3	loi	The lost property counter closes shortly before your departure.	lỗi ValueError: nhiễu nền SNR 24 dB
-olivia/1z012gs.mp3	loi	I am sorry about your room.	lỗi ValueError: nhiễu nền SNR 18 dB
-olivia/dspp8l.mp3	loi	We can wash this stain.	lỗi ValueError: nhiễu nền SNR 20 dB
 olivia/r4ybcu.mp3	thu-lai	This flowerpot looks like a bell.	ASR thứ hai cũng không khớp: WER 0.33: "This flower pot looks like a bell."
-olivia/tabgah.mp3	loi	Wait, take this card too.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-olivia/vwi3ii.mp3	loi	I'll confirm everything as soon as possible.	lỗi ValueError: nhiễu nền SNR 25 dB
-olivia/yvxkqk.mp3	loi	Please contact me if there is another delay.	lỗi ValueError: nhiễu nền SNR 25 dB
-ruth/1x89fhe.mp3	loi	Our visitor is here early.	lỗi ValueError: nhiễu nền SNR 24 dB
-seller/1tzty6g.mp3	loi	I don't know;	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-seller/4ptvgs.mp3	loi	Five pounds, but I only take cash.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-victor/14s9nod.mp3	loi	Look at this screen.	lỗi ValueError: nhiễu nền SNR 25 dB
-victor/14tymsy.mp3	loi	I recognize this design from many years ago.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/14vvful.mp3	loi	Let me move this spare wheel.	lỗi ValueError: nhiễu nền SNR 23 dB
-victor/16j79e4.mp3	loi	I have a spare harness in the shed.	lỗi ValueError: nhiễu nền SNR 23 dB
-victor/18cu9uh.mp3	thu-lai	Iris planned to leave her luggage at reception.	ASR thứ hai cũng không khớp: WER 0.12: "Iris plans to leave her luggage at reception."
-victor/1994d4s.mp3	loi	Look at the screen.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/1akns1l.mp3	loi	My contribution will cover small repairs.	lỗi ValueError: nhiễu nền SNR 25 dB
-victor/1gnkrn3.mp3	loi	Let’s arrange the tables before the rain gets heavier.	lỗi ValueError: nhiễu nền SNR 23 dB
-victor/1gnsaeg.mp3	loi	Look at the screen again.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/1myuagm.mp3	loi	The archive has one empty violet star.	lỗi ValueError: nhiễu nền SNR 23 dB
-victor/1u48nvy.mp3	loi	We were happy here.	lỗi ValueError: nhiễu nền SNR 22 dB
-victor/1vdases.mp3	loi	Come inside before your umbrella blows away.	lỗi ValueError: nhiễu nền SNR 19 dB
-victor/1vkc6bw.mp3	loi	I used that account to test our welcome ceremony.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/1wbh2km.mp3	loi	That song has a very special meaning.	lỗi ValueError: nhiễu nền SNR 21 dB
-victor/1whipg.mp3	loi	I used to perform this song here.	lỗi ValueError: nhiễu nền SNR 18 dB
-victor/1woyygg.mp3	loi	Thank you for the coffee.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-victor/44fasl.mp3	loi	And what about a friend?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-victor/4imc73.mp3	loi	The bell helped him find somewhere familiar to rest.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/4ryrhi.mp3	loi	I notice the wheel is loose.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/6zvu3n.mp3	loi	Welcome to the memory room.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/8ser0w.mp3	loi	Take the park route to avoid the busy road.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-victor/fmu58s.mp3	loi	Iris may have changed her travel plans.	lỗi ValueError: nhiễu nền SNR 25 dB
-victor/j9bhr1.mp3	loi	She asked me to keep her identity anonymous.	lỗi ValueError: nhiễu nền SNR 22 dB
-victor/qv5fam.mp3	loi	Be patient and let him finish eating first.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/tf7vuq.mp3	loi	The garden is usually quiet after rain.	lỗi ValueError: nhiễu nền SNR 24 dB
-victor/ttw9kg.mp3	loi	Each star reminds us of something kind we did.	lỗi ValueError: nhiễu nền SNR 23 dB
-victor/whumsr.mp3	loi	It was never for a real guest.	lỗi ValueError: nhiễu nền SNR 20 dB
-victor/zi42cq.mp3	loi	We should replace nothing until we know the cause.	lỗi ValueError: nhiễu nền SNR 22 dB
+victor/1vkc6bw.mp3	thu-lai	I used that account to test our welcome ceremony.	ASR thứ hai cũng không khớp: WER 0.11: "I use that account to test our welcome ceremony."

@@ -124,6 +124,7 @@ Thành phần chưa làm (giải thích sâu, câu dịch, truyện) được đ
 ## 5. Tiến độ
 - [x] P1: thẻ ghi nhớ + xếp câu trong `web/js/espr.js`, dùng `word-arrange.js` (PR này)
 - [x] P2 (phần 1): nút "Luyện tập" ở bước từ mới của ngày es/fr/pt → bài trắc nghiệm trong khung bài học (`espr.js` wordItems: chọn nghĩa + điền từ vào câu ví dụ), xong → đánh dấu bước + vào Ôn tập. Còn: ghép cặp, nghe rồi gõ
+- [x] 16/12/2026: ja/ko `ready:true` + lộ trình ngày `jad`/`kod` (day-ui shell, mặc định bật; tắt khẩn `ja_shell`/`ko_shell`='0' hoặc `*_kill`='1'), mở 100% mặc định (`config.js` DEFAULTS `ja/ko_course_pct`). 9 nhãn khung bài ja = bản ko đổi "해요체" → "です・ます" (AI-assisted, chưa có người bản xứ kiểm; §6c). Chưa có: phát âm ja/ko (px), xếp lớp, truyện.
 - [ ] P3 … P9
 
 ## 6. de / zh / fi so với EN và với es/fr (06/12/2026, theo yêu cầu chủ dự án: ngang EN, chuẩn Cambridge-like, sánh Duolingo)

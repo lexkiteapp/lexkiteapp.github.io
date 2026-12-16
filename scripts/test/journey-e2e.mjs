@@ -599,7 +599,7 @@ async function j11(h) {
   await h.audit('audio-fallback');
 }
 // 12. Ngôn ngữ đích (es/pt/fr/de/zh/ko/ja): vào đúng trang chủ ngôn ngữ, không rỗng, 0 lỗi, còn sau tải lại
-const TL_HOME = { es: '#/practice/esd', pt: '#/practice/ptd', fr: '#/practice/frd', de: '#/tlprep/de', zh: '#/tlprep/zh', ko: '#/tlprep/ko', ja: '#/tlprep/ja' };
+const TL_HOME = { es: '#/practice/esd', pt: '#/practice/ptd', fr: '#/practice/frd', de: '#/tlprep/de', zh: '#/tlprep/zh', ko: '#/practice/kod', ja: '#/practice/jad' };
 async function j12(h, tl) {
   const { page } = h;
   await h.boot(TL_HOME[tl].slice(1));
