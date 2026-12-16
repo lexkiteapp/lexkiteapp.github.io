@@ -671,3 +671,5 @@ node scripts/test/muse-bulk.mjs
 node scripts/test/muse-lang.mjs
 node scripts/test/share-og.mjs
 node scripts/test/gate-checks.mjs
+node scripts/test/empty-kit.mjs
+node scripts/vocab-img/empty-kit-css.mjs --check
