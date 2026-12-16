@@ -96,6 +96,4 @@
   'Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ': 'B2/C1 exam vocabulary: phrasal verbs, collocations and advanced words common in Use of English, Reading and Writing – accurate meanings with examples',
   'Luyện thi B2 First – cụm từ cố định (collocation)': 'B2 First prep – fixed expressions (collocations)',
   'Luyện thi C1 Advanced – từ vựng nâng cao': 'C1 Advanced prep – advanced vocabulary',
-  'Từ đời sống hằng ngày': 'Everyday words',
-  'Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc': 'Familiar objects, foods, animals and feelings',
 }); })(typeof self !== 'undefined' ? self : this);

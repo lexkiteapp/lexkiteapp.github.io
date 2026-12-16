@@ -1,51 +1,51 @@
 {
- "total": 94,
+ "total": 93.8,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 87.5,
-   "coverage": 87.5,
+   "score": 86.2,
+   "coverage": 86.2,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ#loại duy nhất",
-     "have": 10960,
+     "have": 10688,
      "std": 13000,
      "w": 25,
      "future": false
     },
     {
      "k": "IPA·nghĩa·định nghĩa·ví dụ·CEFR",
-     "have": 10960,
-     "std": 10960,
+     "have": 10688,
+     "std": 10688,
      "w": 20,
      "future": false
     },
     {
      "k": "collocation",
-     "have": 10903,
+     "have": 10631,
      "std": 13000,
      "w": 12,
      "future": false
     },
     {
      "k": "đồng nghĩa",
-     "have": 8464,
+     "have": 8419,
      "std": 13000,
      "w": 8,
      "future": false
     },
     {
      "k": "IPA Mỹ",
-     "have": 10947,
+     "have": 10675,
      "std": 13000,
      "w": 5,
      "future": false
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 10832,
+     "have": 10560,
      "std": 13000,
      "w": 15,
      "future": false
@@ -59,7 +59,7 @@
     },
     {
      "k": "A1",
-     "have": 888,
+     "have": 872,
      "std": 1000,
      "w": 5,
      "future": false
@@ -175,7 +175,7 @@
     },
     {
      "k": "mục gold (giải thích cách dùng)",
-     "have": 1343,
+     "have": 1291,
      "std": 1000,
      "w": 20,
      "future": false
@@ -191,8 +191,8 @@
   },
   "skills": {
    "name": "4 kỹ năng",
-   "score": 100,
-   "coverage": 100,
+   "score": 99.8,
+   "coverage": 99.8,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -205,7 +205,7 @@
     },
     {
      "k": "Đọc: bài",
-     "have": 908,
+     "have": 728,
      "std": 600,
      "w": 15,
      "future": false
@@ -226,14 +226,14 @@
     },
     {
      "k": "Đọc ngắn B1",
-     "have": 155,
+     "have": 75,
      "std": 80,
      "w": 3,
      "future": false
     },
     {
      "k": "Đọc ngắn B2",
-     "have": 167,
+     "have": 87,
      "std": 80,
      "w": 3,
      "future": false
@@ -447,14 +447,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 98.1,
+     "have": 98,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 95.2,
+     "have": 95.1,
      "std": 100,
      "w": 15,
      "future": false
@@ -491,8 +491,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12750,
-     "std": 12750,
+     "have": 12458,
+     "std": 12458,
      "w": 35,
      "future": false
     },
@@ -528,14 +528,14 @@
     },
     {
      "k": "Bộ từ",
-     "have": 85.1,
+     "have": 85,
      "std": 100,
      "w": 25,
      "future": false
     },
     {
      "k": "Kỹ năng",
-     "have": 96.6,
+     "have": 96.7,
      "std": 100,
      "w": 25,
      "future": false
@@ -834,7 +834,7 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 1630,
+     "have": 1067,
      "std": 495,
      "w": 15,
      "future": true

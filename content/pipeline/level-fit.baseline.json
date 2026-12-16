@@ -1,6 +1,6 @@
 {
  "read:food-waste": {
-  "pct": 0.9639,
+  "pct": 0.9636,
   "over": [
    "basket",
    "packets"
@@ -41,7 +41,7 @@
   ]
  },
  "read:school-gardens": {
-  "pct": 0.967,
+  "pct": 0.9668,
   "over": [
    "digging",
    "pupils",
@@ -61,7 +61,7 @@
   ]
  },
  "read:street-food": {
-  "pct": 0.9688,
+  "pct": 0.9683,
   "over": [
    "enjoyable",
    "minutes",
@@ -75,7 +75,7 @@
   ]
  },
  "read:home-recycling": {
-  "pct": 0.9442,
+  "pct": 0.9439,
   "over": [
    "lids",
    "peel",
@@ -90,7 +90,7 @@
   ]
  },
  "read:farmers-market": {
-  "pct": 0.9863,
+  "pct": 0.9859,
   "over": [
    "minutes"
   ]
@@ -114,15 +114,21 @@
    "yard"
   ]
  },
+ "read:my-weekend": {
+  "pct": 0.9831,
+  "over": [
+   "tired"
+  ]
+ },
  "read:a2-lost-phone": {
-  "pct": 0.9825,
+  "pct": 0.9766,
   "over": [
    "found",
    "minutes"
   ]
  },
  "read:a2-new-neighbours": {
-  "pct": 0.9947,
+  "pct": 0.9946,
   "over": [
    "found"
   ]
@@ -142,7 +148,7 @@
   ]
  },
  "readtest:gt2#1": {
-  "pct": 0.9711,
+  "pct": 0.971,
   "over": [
    "broadband"
   ]
@@ -174,7 +180,7 @@
   ]
  },
  "readtest:gt4#1": {
-  "pct": 0.9557,
+  "pct": 0.9554,
   "over": [
    "claws",
    "fitting",
@@ -186,14 +192,14 @@
   ]
  },
  "readtest:gt4#2": {
-  "pct": 0.9781,
+  "pct": 0.978,
   "over": [
    "alongside",
    "vending"
   ]
  },
  "readtest:gt5#1": {
-  "pct": 0.9673,
+  "pct": 0.9672,
   "over": [
    "allowance",
    "beneath",
@@ -212,7 +218,7 @@
   ]
  },
  "readtest:gt6#1": {
-  "pct": 0.9531,
+  "pct": 0.953,
   "over": [
    "cancellations",
    "noon",
@@ -233,7 +239,7 @@
   ]
  },
  "readtest:gt7#1": {
-  "pct": 0.9243,
+  "pct": 0.924,
   "over": [
    "allocated",
    "inland",
@@ -244,7 +250,7 @@
   ]
  },
  "readtest:gt8#1": {
-  "pct": 0.9469,
+  "pct": 0.9466,
   "over": [
    "alongside",
    "cancellation",
@@ -287,19 +293,19 @@
   ]
  },
  "readtest:rt15#2": {
-  "pct": 0.9796,
+  "pct": 0.9795,
   "over": [
    "faded"
   ]
  },
  "readtest:rt18#2": {
-  "pct": 0.9796,
+  "pct": 0.9795,
   "over": [
    "smallpox"
   ]
  },
  "readtest:rt1#1": {
-  "pct": 0.9078,
+  "pct": 0.9076,
   "over": [
    "agricultural",
    "alongside",
@@ -350,7 +356,7 @@
   ]
  },
  "readtest:rt3#1": {
-  "pct": 0.9727,
+  "pct": 0.9726,
   "over": [
    "botanists",
    "ephemerals"
@@ -389,7 +395,7 @@
   ]
  },
  "readtest:rt6#1": {
-  "pct": 0.9292,
+  "pct": 0.929,
   "over": [
    "alongside",
    "artefact's",
@@ -406,13 +412,13 @@
   ]
  },
  "readtest:rt6#2": {
-  "pct": 0.9729,
+  "pct": 0.9726,
   "over": [
    "hydrologist"
   ]
  },
  "readtest:rt7#1": {
-  "pct": 0.9526,
+  "pct": 0.9525,
   "over": [
    "atomic",
    "crystal",
@@ -424,13 +430,13 @@
   ]
  },
  "readtest:rt7#2": {
-  "pct": 0.9667,
+  "pct": 0.9665,
   "over": [
    "oceanographer"
   ]
  },
  "readtest:rt8#1": {
-  "pct": 0.9298,
+  "pct": 0.9294,
   "over": [
    "accustomed",
    "copper",
@@ -445,7 +451,7 @@
   ]
  },
  "readtest:rt9#1": {
-  "pct": 0.9209,
+  "pct": 0.9201,
   "over": [
    "caution",
    "clay",
@@ -462,7 +468,7 @@
   ]
  },
  "readtest:rt9#2": {
-  "pct": 0.974,
+  "pct": 0.9738,
   "over": [
    "biologically",
    "cholera"
@@ -475,7 +481,7 @@
   ]
  },
  "listen:t6p2": {
-  "pct": 0.992,
+  "pct": 0.9919,
   "over": [
    "glasshouses"
   ]
@@ -531,7 +537,7 @@
   ]
  },
  "listen:t18p1": {
-  "pct": 0.982,
+  "pct": 0.9818,
   "over": [
    "confirmation"
   ]
