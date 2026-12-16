@@ -2,14 +2,14 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 93.8 / 100**
+**Tổng: 94 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **86.2** | 86.2 | 86.2% | 100% | 0 |
+| Kho từ | **87.5** | 86.2 | 87.5% | 100% | 0 |
 | Ngữ pháp | **100** | 100 | 100% | 100% | 0 |
 | Giao tiếp | **100** | 100 | 100% | 100% | 0 |
-| 4 kỹ năng | **99.8** | 99.8 | 99.8% | 100% | 0 |
+| 4 kỹ năng | **100** | 99.8 | 100% | 100% | 0 |
 | Đề thi | **100** | 100 | 100% | 100% | 0 |
 | Chất lượng đề | **97** | 97 | 97% | 100% | 0 |
 | Khung Can-do | **83.4** | 83.4 | 83.4% | 100% | 0 |
@@ -35,14 +35,14 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ#loại duy nhất | 10688 / 13000 | 82% | 25 |
-| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10688 / 10688 | 100% | 20 |
-| collocation | 10631 / 13000 | 82% | 12 |
-| đồng nghĩa | 8419 / 13000 | 65% | 8 |
-| IPA Mỹ | 10675 / 13000 | 82% | 5 |
-| ảnh theo nghĩa | 10560 / 13000 | 81% | 15 |
+| từ#loại duy nhất | 10960 / 13000 | 84% | 25 |
+| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10960 / 10960 | 100% | 20 |
+| collocation | 10903 / 13000 | 84% | 12 |
+| đồng nghĩa | 8464 / 13000 | 65% | 8 |
+| IPA Mỹ | 10947 / 13000 | 84% | 5 |
+| ảnh theo nghĩa | 10832 / 13000 | 83% | 15 |
 | C2 | 1360 / 1000 | 100% | 10 |
-| A1 | 872 / 1000 | 87% | 5 |
+| A1 | 888 / 1000 | 89% | 5 |
 
 ## Ngữ pháp
 
@@ -66,7 +66,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | cuộc gọi Ama/Carlos | 60 / 60 | 100% | 20 |
 | roleplay | 60 / 60 | 100% | 20 |
 | tình huống Play & Speak | 40 / 40 | 100% | 20 |
-| mục gold (giải thích cách dùng) | 1291 / 1000 | 100% | 20 |
+| mục gold (giải thích cách dùng) | 1343 / 1000 | 100% | 20 |
 | sổ mẫu câu theo chức năng (chưa làm) | 100 / 100 | 100% | 20 |
 
 ## 4 kỹ năng
@@ -74,11 +74,11 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | Nghe: bộ bài | 80 / 80 | 100% | 15 |
-| Đọc: bài | 728 / 600 | 100% | 15 |
+| Đọc: bài | 908 / 600 | 100% | 15 |
 | Đọc ngắn A1 (chưa làm) | 128 / 80 | 100% | 3 |
 | Đọc ngắn A2 | 80 / 80 | 100% | 3 |
-| Đọc ngắn B1 | 75 / 80 | 94% | 3 |
-| Đọc ngắn B2 | 87 / 80 | 100% | 3 |
+| Đọc ngắn B1 | 155 / 80 | 100% | 3 |
+| Đọc ngắn B2 | 167 / 80 | 100% | 3 |
 | Đọc ngắn C1 | 84 / 80 | 100% | 3 |
 | Đọc ngắn C2 (chưa làm) | 165 / 80 | 100% | 3 |
 | Nói: chủ đề | 70 / 60 | 100% | 10 |
@@ -116,8 +116,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
-| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 98 / 100 | 98% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 95.1 / 100 | 95% | 15 |
+| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 98.1 / 100 | 98% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 95.2 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do
@@ -126,7 +126,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | mục tiêu LKF tự soạn | 585 / 600 | 98% | 25 |
 | ô kỹ năng × cấp đủ ≥ 15 | 36 / 36 | 100% | 15 |
-| nội dung có lo hợp lệ | 12458 / 12458 | 100% | 35 |
+| nội dung có lo hợp lệ | 12750 / 12750 | 100% | 35 |
 | mục tiêu đã có nội dung luyện | 216 / 600 | 36% | 25 |
 
 ## Dễ học – dễ nhớ
@@ -135,8 +135,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | Ngữ pháp | 97.8 / 100 | 98% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
-| Bộ từ | 85 / 100 | 85% | 25 |
-| Kỹ năng | 96.7 / 100 | 97% | 25 |
+| Bộ từ | 85.1 / 100 | 85% | 25 |
+| Kỹ năng | 96.6 / 100 | 97% | 25 |
 
 ## i18n
 

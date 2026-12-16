@@ -9,7 +9,7 @@
     "a": 99.8,
     "b": 100,
     "c": 99.9,
-    "d": 97.6,
+    "d": 97.8,
     "e": 100,
     "f": 99.3,
     "g": 93.9,
@@ -41,38 +41,38 @@
   },
   "vocab": {
    "name": "Bộ từ",
-   "units": 120,
-   "score": 85,
+   "units": 121,
+   "score": 85.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 96.7,
-    "e": 87.1,
-    "f": 88.5,
+    "e": 86.9,
+    "f": 88.6,
     "g": null,
     "h": null,
     "i": 98.9,
     "j": null,
-    "k": 14.3,
+    "k": 15.8,
     "l": null
    }
   },
   "skills": {
    "name": "Kỹ năng",
-   "units": 563,
-   "score": 96.7,
+   "units": 583,
+   "score": 96.6,
    "crit": {
-    "a": 86.2,
+    "a": 87.2,
     "b": null,
     "c": 98.8,
-    "d": 99.6,
+    "d": 99.7,
     "e": 99.6,
-    "f": 96.1,
-    "g": 99.2,
+    "f": 96.4,
+    "g": 99.3,
     "h": null,
     "i": 100,
-    "j": 88.3,
+    "j": 86.8,
     "k": null,
     "l": 100
    }
@@ -667,7 +667,7 @@
    "id": "countable-uncountable",
    "title": "Danh từ đếm được, không đếm được & lượng từ",
    "level": "A2",
-   "score": 95.4,
+   "score": 95.5,
    "crit": {
     "a": 1,
     "b": 1,
@@ -1218,12 +1218,12 @@
    "id": "be-am-is-are",
    "title": "Động từ be: am / is / are",
    "level": "A1",
-   "score": 95.8,
+   "score": 96.5,
    "crit": {
     "a": 1,
     "b": 1,
     "c": 1,
-    "d": 0.94,
+    "d": 1,
     "e": 1,
     "f": 1,
     "g": 0.92,
@@ -1410,12 +1410,12 @@
    "id": "can-a1",
    "title": "Can / can't: khả năng, xin phép, nhờ vả",
    "level": "A1",
-   "score": 96.2,
+   "score": 98,
    "crit": {
     "a": 1,
     "b": 1,
     "c": 1,
-    "d": 0.83,
+    "d": 1,
     "e": 1,
     "f": 1,
     "g": 0.94,
@@ -3786,7 +3786,7 @@
    "id": "ngsl1",
    "title": "ngsl1",
    "level": "A1",
-   "score": 79.5,
+   "score": 80.3,
    "crit": {
     "a": null,
     "b": null,
@@ -3798,7 +3798,7 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.67,
+    "k": 0.75,
     "l": null
    },
    "fix": [
@@ -3834,7 +3834,7 @@
    "id": "ngsl3",
    "title": "ngsl3",
    "level": "A2",
-   "score": 80.9,
+   "score": 81.1,
    "crit": {
     "a": null,
     "b": null,
@@ -3846,7 +3846,7 @@
     "h": null,
     "i": 0.98,
     "j": null,
-    "k": 0.5,
+    "k": 0.52,
     "l": null
    },
    "fix": [
@@ -3858,7 +3858,7 @@
    "id": "ngsl4",
    "title": "ngsl4",
    "level": "A2",
-   "score": 78.7,
+   "score": 79,
    "crit": {
     "a": null,
     "b": null,
@@ -3870,11 +3870,11 @@
     "h": null,
     "i": 0.98,
     "j": null,
-    "k": 0.34,
+    "k": 0.37,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 34%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 37%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -3883,7 +3883,7 @@
    "id": "ngsl5",
    "title": "ngsl5",
    "level": "B1",
-   "score": 80.3,
+   "score": 80.6,
    "crit": {
     "a": null,
     "b": null,
@@ -3895,11 +3895,11 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.37,
+    "k": 0.4,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 37%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 40%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -3908,7 +3908,7 @@
    "id": "ngsl6",
    "title": "ngsl6",
    "level": "B1",
-   "score": 80.1,
+   "score": 80.4,
    "crit": {
     "a": null,
     "b": null,
@@ -3920,11 +3920,11 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.3,
+    "k": 0.32,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 30%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 32%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -3933,7 +3933,7 @@
    "id": "ngsl7",
    "title": "ngsl7",
    "level": "B1",
-   "score": 78.7,
+   "score": 78.9,
    "crit": {
     "a": null,
     "b": null,
@@ -3945,11 +3945,11 @@
     "h": null,
     "i": 0.98,
     "j": null,
-    "k": 0.2,
+    "k": 0.21,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 21%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -3983,7 +3983,7 @@
    "id": "ngsl9",
    "title": "ngsl9",
    "level": "B2",
-   "score": 79.5,
+   "score": 79.8,
    "crit": {
     "a": null,
     "b": null,
@@ -3995,11 +3995,11 @@
     "h": null,
     "i": 0.96,
     "j": null,
-    "k": 0.24,
+    "k": 0.27,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 24%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 27%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -4008,7 +4008,7 @@
    "id": "ngsl10",
    "title": "ngsl10",
    "level": "B2",
-   "score": 87.8,
+   "score": 87.9,
    "crit": {
     "a": null,
     "b": null,
@@ -4020,11 +4020,11 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.12,
+    "k": 0.14,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 12%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 14%"
    ]
   },
   {
@@ -4080,7 +4080,7 @@
    "id": "technology",
    "title": "technology",
    "level": "C1",
-   "score": 78.2,
+   "score": 78.9,
    "crit": {
     "a": null,
     "b": null,
@@ -4092,11 +4092,11 @@
     "h": null,
     "i": 0.98,
     "j": null,
-    "k": 0,
+    "k": 0.06,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%"
    ]
   },
   {
@@ -4177,7 +4177,7 @@
    "id": "crime",
    "title": "crime",
    "level": "C1",
-   "score": 82.4,
+   "score": 83.1,
    "crit": {
     "a": null,
     "b": null,
@@ -4189,11 +4189,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0,
+    "k": 0.07,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%"
    ]
   },
   {
@@ -4476,11 +4476,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.08,
+    "k": 0.07,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 8%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%"
    ]
   },
   {
@@ -4534,7 +4534,7 @@
    "id": "space",
    "title": "space",
    "level": "C1",
-   "score": 86.7,
+   "score": 86.3,
    "crit": {
     "a": null,
     "b": null,
@@ -4546,11 +4546,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.2,
+    "k": 0.17,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 17%"
    ]
   },
   {
@@ -4594,11 +4594,35 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.08,
+    "k": 0.07,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 8%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "everyday",
+   "title": "everyday",
+   "level": "B1",
+   "score": 85,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 0.96,
+    "e": 0.58,
+    "f": 0.97,
+    "g": null,
+    "h": null,
+    "i": 1,
+    "j": null,
+    "k": 0.77,
+    "l": null
+   },
+   "fix": [
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -5007,7 +5031,7 @@
    "id": "ex-ielts-gt-life",
    "title": "ex-ielts-gt-life",
    "level": "B2",
-   "score": 89.4,
+   "score": 90.4,
    "crit": {
     "a": null,
     "b": null,
@@ -5019,11 +5043,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.13,
+    "k": 0.22,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 13%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 22%"
    ]
   },
   {
@@ -5247,7 +5271,7 @@
    "id": "awl5",
    "title": "awl5",
    "level": "B2",
-   "score": 88,
+   "score": 88.4,
    "crit": {
     "a": null,
     "b": null,
@@ -5259,11 +5283,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.1,
+    "k": 0.14,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 10%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 14%"
    ]
   },
   {
@@ -5271,7 +5295,7 @@
    "id": "awl6",
    "title": "awl6",
    "level": "B2",
-   "score": 89.7,
+   "score": 90.1,
    "crit": {
     "a": null,
     "b": null,
@@ -5283,11 +5307,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.24,
+    "k": 0.28,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 24%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 28%"
    ]
   },
   {
@@ -5439,7 +5463,7 @@
    "id": "nawl3",
    "title": "nawl3",
    "level": "C1",
-   "score": 86.1,
+   "score": 86.5,
    "crit": {
     "a": null,
     "b": null,
@@ -5451,11 +5475,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.05,
+    "k": 0.09,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 5%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 9%"
    ]
   },
   {
@@ -5487,7 +5511,7 @@
    "id": "nawl5",
    "title": "nawl5",
    "level": "C1",
-   "score": 83.8,
+   "score": 84.3,
    "crit": {
     "a": null,
     "b": null,
@@ -5499,11 +5523,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0,
+    "k": 0.04,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 4%"
    ]
   },
   {
@@ -5511,7 +5535,7 @@
    "id": "toeic1",
    "title": "toeic1",
    "level": "B1",
-   "score": 82.4,
+   "score": 82.7,
    "crit": {
     "a": null,
     "b": null,
@@ -5523,11 +5547,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.2,
+    "k": 0.23,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 23%"
    ]
   },
   {
@@ -5559,7 +5583,7 @@
    "id": "toeic3",
    "title": "toeic3",
    "level": "B2",
-   "score": 83.6,
+   "score": 84.1,
    "crit": {
     "a": null,
     "b": null,
@@ -5571,11 +5595,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.1,
+    "k": 0.14,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 10%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 14%"
    ]
   },
   {
@@ -5583,7 +5607,7 @@
    "id": "toeic4",
    "title": "toeic4",
    "level": "B2",
-   "score": 84.7,
+   "score": 85,
    "crit": {
     "a": null,
     "b": null,
@@ -5595,11 +5619,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.2,
+    "k": 0.23,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 23%"
    ]
   },
   {
@@ -5631,7 +5655,7 @@
    "id": "toeic6",
    "title": "toeic6",
    "level": "B1",
-   "score": 82.5,
+   "score": 82.8,
    "crit": {
     "a": null,
     "b": null,
@@ -5643,11 +5667,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.06,
+    "k": 0.09,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 9%"
    ]
   },
   {
@@ -5703,7 +5727,7 @@
    "id": "toeic9",
    "title": "toeic9",
    "level": "B2",
-   "score": 85.4,
+   "score": 85.8,
    "crit": {
     "a": null,
     "b": null,
@@ -5715,11 +5739,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.04,
+    "k": 0.08,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 4%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 8%"
    ]
   },
   {
@@ -5894,12 +5918,12 @@
    "id": "us-housing",
    "title": "us-housing",
    "level": "B1",
-   "score": 83,
+   "score": 83.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
-    "d": 0.8,
+    "d": 0.81,
     "e": 1,
     "f": 0.94,
     "g": null,
@@ -6060,7 +6084,7 @@
    "id": "bsl5",
    "title": "bsl5",
    "level": "B2",
-   "score": 87.7,
+   "score": 88.6,
    "crit": {
     "a": null,
     "b": null,
@@ -6072,11 +6096,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.04,
+    "k": 0.13,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 4%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 13%"
    ]
   },
   {
@@ -6207,7 +6231,7 @@
    "id": "dom-law",
    "title": "dom-law",
    "level": "B2",
-   "score": 83.3,
+   "score": 83.5,
    "crit": {
     "a": null,
     "b": null,
@@ -6219,11 +6243,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.09,
+    "k": 0.11,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 9%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 11%"
    ]
   },
   {
@@ -6256,7 +6280,7 @@
    "id": "dom-env",
    "title": "dom-env",
    "level": "B2",
-   "score": 80.7,
+   "score": 81.4,
    "crit": {
     "a": null,
     "b": null,
@@ -6268,11 +6292,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.2,
+    "k": 0.27,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 27%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -6331,7 +6355,7 @@
    "id": "dom-log",
    "title": "dom-log",
    "level": "B2",
-   "score": 80.1,
+   "score": 81.2,
    "crit": {
     "a": null,
     "b": null,
@@ -6343,11 +6367,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.22,
+    "k": 0.33,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 22%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 33%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -6431,7 +6455,7 @@
    "id": "xw-everyday",
    "title": "xw-everyday",
    "level": "B2",
-   "score": 82.4,
+   "score": 82.2,
    "crit": {
     "a": null,
     "b": null,
@@ -6443,12 +6467,12 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.14,
+    "k": 0.13,
     "l": null
    },
    "fix": [
     "mã hoá kép 67% (ảnh/audio từ/audio câu)",
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 14%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 13%"
    ]
   },
   {
@@ -6481,7 +6505,7 @@
    "id": "xw-people",
    "title": "xw-people",
    "level": "B2",
-   "score": 79.5,
+   "score": 79.4,
    "crit": {
     "a": null,
     "b": null,
@@ -6493,12 +6517,12 @@
     "h": null,
     "i": 0.98,
     "j": null,
-    "k": 0.07,
+    "k": 0.06,
     "l": null
    },
    "fix": [
     "mã hoá kép 65% (ảnh/audio từ/audio câu)",
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%"
    ]
   },
   {
@@ -6631,13 +6655,13 @@
    "id": "bộ lẻ (< 10 từ)",
    "title": "bộ lẻ (< 10 từ)",
    "level": "C1",
-   "score": 78.6,
+   "score": 78.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.78,
+    "e": 0.77,
     "f": 0.69,
     "g": null,
     "h": null,
@@ -9286,12 +9310,12 @@
    "id": "read:street-food",
    "title": "Street Food Around the World",
    "level": "A2",
-   "score": 82.9,
+   "score": 83,
    "crit": {
     "a": 0.63,
     "b": null,
     "c": null,
-    "d": 0.86,
+    "d": 0.87,
     "e": null,
     "f": 1,
     "g": 1,
@@ -11152,6 +11176,488 @@
    },
    "fix": [
     "truy hồi: 4 câu hỏi (cần ≥ 8)",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:ancient-grains-revival",
+   "title": "The Return of Ancient Grains",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:city-trees-heat",
+   "title": "Can Trees Cool Our Cities?",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:community-choir",
+   "title": "Why People Join a Community Choir",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:cycling-to-work",
+   "title": "Cycling to Work: Is It Worth It?",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:day-at-the-vet",
+   "title": "A Day at the Vet",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:fast-charging-batteries",
+   "title": "The Limits of Fast Charging",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:free-public-transport",
+   "title": "Is Free Public Transport a Good Idea?",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:learning-to-drive",
+   "title": "Learning to Drive as an Adult",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:loneliness-in-cities",
+   "title": "Lonely in a Crowded City",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:lost-luggage",
+   "title": "When Your Luggage Does Not Arrive",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:museum-free-entry",
+   "title": "Should Museums Be Free?",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:online-returns",
+   "title": "The Problem with Online Returns",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:phone-free-dinner",
+   "title": "Phone-Free Dinners",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:renting-first-flat",
+   "title": "Renting Your First Flat",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:second-hand-economy",
+   "title": "The Rise of the Second-Hand Economy",
+   "level": "B2",
+   "score": 93,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 0.95,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "audio 95%",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:sleep-tracking-gadgets",
+   "title": "Sleep Trackers: Helpful or Harmful?",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:sports-data-analysis",
+   "title": "Numbers in the Dugout: Data in Sport",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:tea-around-the-world",
+   "title": "Tea Around the World",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:trust-in-online-reviews",
+   "title": "How Far Can We Trust Online Reviews?",
+   "level": "B2",
+   "score": 92.9,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 0.95,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "audio 95%",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:weather-and-mood",
+   "title": "Does the Weather Change Our Mood?",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },

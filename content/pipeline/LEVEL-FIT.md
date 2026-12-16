@@ -4,7 +4,7 @@
 
 | Loại | Bài | Đỏ | Trung bình trong cấp |
 |---|---|---|---|
-| read | 129 | 20 | 99.2 % |
+| read | 129 | 19 | 99.2 % |
 | readtest | 90 | 36 | 97.5 % |
 | listen | 80 | 15 | 99.2 % |
 
@@ -14,12 +14,12 @@
 |---|---|---|---|
 | readtest:rt1#1 | B1 | 90.8 % | agricultural, alongside, bloom, blooms, conditioning, denser, embankments, inspect, lawns, livestock … +3 |
 | readtest:rt2#1 | B1 | 91.0 % | alloy, barrels, bundles, fittings, hardwood, importantly, protective, redeveloped, tanker, teu … +1 |
-| readtest:rt9#1 | B1 | 92.0 % | caution, clay, consistency, distinctive, enzymes, fermentation, gut, purely, residues, sake … +2 |
+| readtest:rt9#1 | B1 | 92.1 % | caution, clay, consistency, distinctive, enzymes, fermentation, gut, purely, residues, sake … +2 |
 | readtest:rt10#1 | B1 | 92.4 % | bundles, costly, harvests, nest, pollinators, prairies, province, readily, reminder, rental … +2 |
 | readtest:gt7#1 | B1 | 92.4 % | allocated, inland, mobility, occupants, replacement, residence |
-| readtest:rt6#1 | B1 | 92.9 % | alongside, artefact's, artefacts, composition, crystals, delicate, fingerprint, mainland, presumably, remainder … +2 |
 | readtest:rt5#1 | B1 | 92.9 % | beneath, conditioning, drains, fades, vegetation |
-| readtest:rt8#1 | B1 | 92.9 % | accustomed, copper, emperor, merchant, merchants, province, provinces, readily, ruler, rulers |
+| readtest:rt6#1 | B1 | 92.9 % | alongside, artefact's, artefacts, composition, crystals, delicate, fingerprint, mainland, presumably, remainder … +2 |
+| readtest:rt8#1 | B1 | 93.0 % | accustomed, copper, emperor, merchant, merchants, province, provinces, readily, ruler, rulers |
 | readtest:rt4#1 | B1 | 93.5 % | circulating, clay, reflection, rulers, widened |
 | readtest:gt3#1 | B1 | 93.5 % | clay, composition, cylinder, noon, pests, quiz, shed, tutor |
 | readtest:gt6#2 | B1 | 93.9 % | absence, absences, absent, exceptional, machinery, protective, rear |
@@ -28,46 +28,45 @@
 | read:citizen-science | A2 | 95.1 % | distant, found, galaxies |
 | readtest:rt7#1 | B1 | 95.3 % | atomic, crystal, leap, marine, merely, noon, rotation |
 | readtest:gt6#1 | B1 | 95.3 % | cancellations, noon, rhymes, vending |
-| readtest:gt4#1 | B1 | 95.5 % | claws, fitting, lawn, poles, prescribed, replacement, seasonal |
+| readtest:gt4#1 | B1 | 95.6 % | claws, fitting, lawn, poles, prescribed, replacement, seasonal |
 | read:learning-apps | B1 | 96.0 % | reminders |
-| readtest:rt4#2 | B2 | 96.1 % | hydrologist |
+| readtest:rt4#2 | B2 | 96.2 % | hydrologist |
 | readtest:rt12#1 | B2 | 96.2 % | termites |
 | read:food-waste | A2 | 96.4 % | basket, packets |
 | readtest:gt10#1 | B1 | 96.6 % | allotments, halfway, tenants |
 | readtest:gt5#2 | B1 | 96.6 % | allowance, fines, mentor, mentors, reimbursed |
-| readtest:rt7#2 | B2 | 96.6 % | oceanographer |
+| readtest:rt7#2 | B2 | 96.7 % | oceanographer |
 | read:school-gardens | A2 | 96.7 % | digging, pupils, weeds |
 | readtest:gt5#1 | B1 | 96.7 % | allowance, beneath, closure, instalments |
 | listen:t11p1 | B1 | 96.8 % | confirmation |
 | listen:t14p1 | B1 | 96.8 % | staffing |
-| read:street-food | A2 | 96.8 % | enjoyable, minutes, stalls |
+| read:street-food | A2 | 96.9 % | enjoyable, minutes, stalls |
 | listen:t20p1 | B1 | 97.1 % | confirmation, slot |
 | readtest:gt2#1 | B1 | 97.1 % | broadband |
 | readtest:rt11#1 | B2 | 97.2 % | cocoons, wearers |
 | read:fast-fashion | B1 | 97.2 % | dyeing, sheds, synthetic |
-| readtest:rt6#2 | B2 | 97.3 % | hydrologist |
 | readtest:rt3#1 | B1-B2 | 97.3 % | botanists, ephemerals |
 | listen:t15p1 | B1 | 97.3 % | convictions, renew |
-| readtest:rt9#2 | B2 | 97.4 % | biologically, cholera |
+| readtest:rt6#2 | B2 | 97.3 % | hydrologist |
 | read:interview-prep | B1 | 97.4 % | interviewer, interviewers |
+| readtest:rt9#2 | B2 | 97.4 % | biologically, cholera |
 | read:learning-to-swim | A2 | 97.5 % | breathing, floating |
-| read:a2-lost-phone | A2 | 97.7 % | found, minutes |
 | readtest:gt4#2 | B1 | 97.8 % | alongside, vending |
 | readtest:gt3#2 | B1 | 97.9 % | courtyard, masks |
-| readtest:rt18#2 | B2 | 97.9 % | smallpox |
 | readtest:rt15#2 | B2 | 98.0 % | faded |
+| readtest:rt18#2 | B2 | 98.0 % | smallpox |
 | read:daily-walk | A2 | 98.1 % | minutes |
 | readtest:gt9#1 | B1 | 98.2 % | breed |
-| listen:t18p1 | B1 | 98.2 % | confirmation |
 | listen:t19p1 | B1 | 98.2 % | confirmation, reminder |
+| listen:t18p1 | B1 | 98.2 % | confirmation |
 | readtest:gt1#2 | B1 | 98.2 % | alongside |
-| read:my-weekend | A1 | 98.3 % | tired |
+| read:a2-lost-phone | A2 | 98.2 % | found, minutes |
 | read:my-school-day | A1 | 98.4 % | yard |
 | read:at-the-market | A1 | 98.4 % | stalls |
 | read:minimalism | B1 | 98.5 % | philosophers |
 | readtest:gt9#3 | B2 | 98.6 % | undeniably |
-| read:farmers-market | A2 | 98.6 % | minutes |
 | listen:t12p1 | B1 | 98.6 % | plugs |
+| read:farmers-market | A2 | 98.6 % | minutes |
 | listen:t17p1 | B1 | 98.6 % | celery, reassuring |
 | readtest:gt8#3 | B2 | 98.7 % | glasshouses, reformers |
 | listen:t13p1 | B1 | 98.7 % | juniper |
