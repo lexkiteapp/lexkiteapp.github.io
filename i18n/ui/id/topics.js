@@ -18,6 +18,7 @@
 "Du lịch & Khách sạn":"Pariwisata & perhotelan",
 "Economy & Finance – lạm phát, đầu tư, thương mại":"Inflasi, investasi dan perdagangan",
 "Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện":"Bahan bakar fosil, energi bersih dan hemat listrik",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"Benda, makanan, hewan, dan perasaan yang akrab",
 "Food & Agriculture – nông nghiệp, an ninh lương thực, thói quen ăn uống":"Pertanian, ketahanan pangan dan kebiasaan makan",
 "Giáo dục & Nghiên cứu học thuật":"Pendidikan & Penelitian Akademik",
 "Giảng dạy, chương trình học, đánh giá, đại học, viết bài nghiên cứu, phương pháp luận…":"Pengajaran, kurikulum, penilaian, universitas, penulisan penelitian, metodologi…",
@@ -116,6 +117,7 @@
 "Từ trung cấp – giúp diễn đạt ý rõ ràng, đa dạng hơn":"Kata perantara untuk ekspresi yang lebih jelas dan bervariasi",
 "Từ vựng C2 – học thuật nâng cao":"Kosakata C2 – akademik tingkat lanjut",
 "Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ":"Kosakata ujian B2/C1: phrasal verb, kolokasi, dan kata tingkat lanjut yang sering muncul di Use of English, Reading, dan Writing, lengkap dengan makna tepat dan contoh",
+"Từ đời sống hằng ngày":"Kata sehari-hari",
 "Văn hóa & Nghệ thuật":"Budaya & seni",
 "Văn phòng, khách hàng, đặt chỗ, sân bay, hóa đơn…":"Kantor, pelanggan, pemesanan, bandara, faktur…",
 "Vận tải, kỹ thuật, tài chính, hợp đồng, sự kiện…":"Pengiriman, teknik, keuangan, kontrak, acara…",
@@ -125,7 +127,5 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"Bagian 1 kata kerja foto, Bagian 2 tanya jawab, percakapan kantor dan perjalanan, Bagian 3–4 pengumuman",
 "Động vật & Thiên nhiên":"Hewan & alam",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"Kehidupan kampus + kosakata perkuliahan: biologi, geologi, astronomi, sejarah, seni",
-"Từ đời sống hằng ngày":"Kata sehari-hari",
-"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"Benda, makanan, hewan, dan perasaan yang akrab",
 });
 })(typeof self !== 'undefined' ? self : this);

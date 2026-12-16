@@ -18,6 +18,7 @@
 "Du lịch & Khách sạn":"관광과 호텔",
 "Economy & Finance – lạm phát, đầu tư, thương mại":"인플레이션, 투자 및 무역",
 "Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện":"화석 연료, 청정 에너지 및 전력 절약",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"익숙한 물건, 음식, 동물, 감정",
 "Food & Agriculture – nông nghiệp, an ninh lương thực, thói quen ăn uống":"농업, 식량 안보 및 식습관",
 "Giáo dục & Nghiên cứu học thuật":"교육 및 학술 연구",
 "Giảng dạy, chương trình học, đánh giá, đại học, viết bài nghiên cứu, phương pháp luận…":"교육, 커리큘럼, 평가, 대학, 연구 집필, 방법론...",
@@ -116,6 +117,7 @@
 "Từ trung cấp – giúp diễn đạt ý rõ ràng, đa dạng hơn":"더욱 명확하고 다양한 표현을 위한 중간어",
 "Từ vựng C2 – học thuật nâng cao":"C2 어휘 – 고급 학술",
 "Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ":"B2/C1 시험 어휘: Use of English, Reading, Writing에 자주 나오는 구동사, 연어, 고급 단어를 정확한 뜻과 예문과 함께",
+"Từ đời sống hằng ngày":"일상 단어",
 "Văn hóa & Nghệ thuật":"문화와 예술",
 "Văn phòng, khách hàng, đặt chỗ, sân bay, hóa đơn…":"사무실, 고객, 예약, 공항, 송장…",
 "Vận tải, kỹ thuật, tài chính, hợp đồng, sự kiện…":"배송, 엔지니어링, 금융, 계약, 이벤트…",
@@ -125,7 +127,5 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"1부 사진 동사, 2부 질문-응답, 사무실 및 여행 대화, 3~4부 공지사항",
 "Động vật & Thiên nhiên":"동물과 자연",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"캠퍼스 생활 + 강의 어휘: 생물학, 지질학, 천문학, 역사, 예술",
-"Từ đời sống hằng ngày":"일상 단어",
-"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"익숙한 물건, 음식, 동물, 감정",
 });
 })(typeof self !== 'undefined' ? self : this);

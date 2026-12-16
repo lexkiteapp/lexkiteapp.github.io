@@ -18,6 +18,7 @@
 "Du lịch & Khách sạn":"السياحة والضيافة",
 "Economy & Finance – lạm phát, đầu tư, thương mại":"التضخم والاستثمار والتجارة",
 "Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện":"الوقود الأحفوري والطاقة النظيفة وتوفير الطاقة",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"أشياء وأطعمة وحيوانات ومشاعر مألوفة",
 "Food & Agriculture – nông nghiệp, an ninh lương thực, thói quen ăn uống":"الزراعة والأمن الغذائي وعادات الأكل",
 "Giáo dục & Nghiên cứu học thuật":"التعليم والبحث الأكاديمي",
 "Giảng dạy, chương trình học, đánh giá, đại học, viết bài nghiên cứu, phương pháp luận…":"التدريس، المناهج، التقييم، الجامعة، كتابة البحوث، المنهجية...",
@@ -116,6 +117,7 @@
 "Từ trung cấp – giúp diễn đạt ý rõ ràng, đa dạng hơn":"كلمات متوسطة لتعبير أكثر وضوحًا وتنوعًا",
 "Từ vựng C2 – học thuật nâng cao":"مفردات C2 - الأكاديمية المتقدمة",
 "Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ":"مفردات اختبار B2/C1: الأفعال المركّبة والمتلازمات اللفظية والكلمات المتقدمة الشائعة في Use of English وReading وWriting، بمعانٍ دقيقة وأمثلة",
+"Từ đời sống hằng ngày":"كلمات الحياة اليومية",
 "Văn hóa & Nghệ thuật":"الثقافة والفنون",
 "Văn phòng, khách hàng, đặt chỗ, sân bay, hóa đơn…":"المكاتب، العملاء، الحجوزات، المطارات، الفواتير...",
 "Vận tải, kỹ thuật, tài chính, hợp đồng, sự kiện…":"الشحن والهندسة والمالية والعقود والأحداث ...",
@@ -125,7 +127,5 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"الأفعال المصورة الجزء الأول، الجزء الثاني الأسئلة والإجابة، محادثات المكتب والسفر، إعلانات الجزء 3-4",
 "Động vật & Thiên nhiên":"الحيوانات والطبيعة",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"الحياة الجامعية + مفردات المحاضرة: علم الأحياء، الجيولوجيا، علم الفلك، التاريخ، الفن",
-"Từ đời sống hằng ngày":"كلمات الحياة اليومية",
-"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"أشياء وأطعمة وحيوانات ومشاعر مألوفة",
 });
 })(typeof self !== 'undefined' ? self : this);

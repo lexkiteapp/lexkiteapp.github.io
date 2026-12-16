@@ -18,6 +18,7 @@
 "Du lịch & Khách sạn":"旅游与酒店",
 "Economy & Finance – lạm phát, đầu tư, thương mại":"通货膨胀、投资和贸易",
 "Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện":"化石燃料、清洁能源、节约用电",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"常见的物品、食物、动物和感受",
 "Food & Agriculture – nông nghiệp, an ninh lương thực, thói quen ăn uống":"农业、粮食安全和饮食习惯",
 "Giáo dục & Nghiên cứu học thuật":"教育与学术研究",
 "Giảng dạy, chương trình học, đánh giá, đại học, viết bài nghiên cứu, phương pháp luận…":"教学、课程、评估、大学、研究写作、方法论……",
@@ -116,6 +117,7 @@
 "Từ trung cấp – giúp diễn đạt ý rõ ràng, đa dạng hơn":"中间词使表达更清晰、更多样化",
 "Từ vựng C2 – học thuật nâng cao":"C2词汇——高级学术",
 "Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ":"B2/C1 考试词汇：Use of English、Reading 和 Writing 中常见的短语动词、固定搭配和高级词语，含准确释义和例句",
+"Từ đời sống hằng ngày":"日常生活词汇",
 "Văn hóa & Nghệ thuật":"文化与艺术",
 "Văn phòng, khách hàng, đặt chỗ, sân bay, hóa đơn…":"办公室、客户、预订、机场、发票……",
 "Vận tải, kỹ thuật, tài chính, hợp đồng, sự kiện…":"航运、工程、金融、合同、活动……",
@@ -125,7 +127,5 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"第 1 部分照片动词，第 2 部分问答，办公室和旅行对话，第 3-4 部分公告",
 "Động vật & Thiên nhiên":"动物与自然",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"校园生活+讲座词汇：生物学、地质学、天文学、历史、艺术",
-"Từ đời sống hằng ngày":"日常生活词汇",
-"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"常见的物品、食物、动物和感受",
 });
 })(typeof self !== 'undefined' ? self : this);

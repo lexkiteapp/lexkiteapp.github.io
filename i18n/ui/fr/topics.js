@@ -18,6 +18,7 @@
 "Du lịch & Khách sạn":"Tourisme et hôtellerie",
 "Economy & Finance – lạm phát, đầu tư, thương mại":"Inflation, investissement et commerce",
 "Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện":"Combustibles fossiles, énergie propre et économie d’énergie",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"Objets, aliments, animaux et sensations familiers",
 "Food & Agriculture – nông nghiệp, an ninh lương thực, thói quen ăn uống":"Agriculture, sécurité alimentaire et habitudes alimentaires",
 "Giáo dục & Nghiên cứu học thuật":"Éducation et recherche universitaire",
 "Giảng dạy, chương trình học, đánh giá, đại học, viết bài nghiên cứu, phương pháp luận…":"Enseignement, programmes, évaluation, université, rédaction scientifique, méthodologie…",
@@ -116,6 +117,7 @@
 "Từ trung cấp – giúp diễn đạt ý rõ ràng, đa dạng hơn":"Mots intermédiaires pour une expression plus claire et plus variée",
 "Từ vựng C2 – học thuật nâng cao":"Vocabulaire C2 – académique avancé",
 "Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ":"Vocabulaire d’examen B2/C1 : verbes à particule, collocations et mots avancés fréquents en Use of English, Reading et Writing, avec sens précis et exemples",
+"Từ đời sống hằng ngày":"Mots du quotidien",
 "Văn hóa & Nghệ thuật":"Culture et arts",
 "Văn phòng, khách hàng, đặt chỗ, sân bay, hóa đơn…":"Bureaux, clients, réservations, aéroports, factures…",
 "Vận tải, kỹ thuật, tài chính, hợp đồng, sự kiện…":"Transport maritime, ingénierie, finance, contrats, événements…",
@@ -125,7 +127,5 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"Verbes de description de photos (Part 1), questions-réponses (Part 2), conversations de bureau et de voyage, annonces (Parts 3–4)",
 "Động vật & Thiên nhiên":"Animaux et nature",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"Vie de campus + vocabulaire de cours : biologie, géologie, astronomie, histoire, art",
-"Từ đời sống hằng ngày":"Mots du quotidien",
-"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"Objets, aliments, animaux et sensations familiers",
 });
 })(typeof self !== 'undefined' ? self : this);

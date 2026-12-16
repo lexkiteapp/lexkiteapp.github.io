@@ -18,6 +18,7 @@
 "Du lịch & Khách sạn":"観光とホテル",
 "Economy & Finance – lạm phát, đầu tư, thương mại":"インフレ、投資、貿易",
 "Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện":"化石燃料、クリーンエネルギー、節電",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"身近な物・食べ物・動物・気持ち",
 "Food & Agriculture – nông nghiệp, an ninh lương thực, thói quen ăn uống":"農業、食料安全保障、食生活",
 "Giáo dục & Nghiên cứu học thuật":"教育と学術研究",
 "Giảng dạy, chương trình học, đánh giá, đại học, viết bài nghiên cứu, phương pháp luận…":"教育、カリキュラム、評価、大学、研究執筆、方法論…",
@@ -116,6 +117,7 @@
 "Từ trung cấp – giúp diễn đạt ý rõ ràng, đa dạng hơn":"より明確でより多様な表現のための中間語",
 "Từ vựng C2 – học thuật nâng cao":"C2 語彙 – 高度な学術",
 "Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ":"B2/C1 試験の語彙：Use of English・Reading・Writing によく出る句動詞、コロケーション、上級語を、正確な意味と例文つきで",
+"Từ đời sống hằng ngày":"日常のことば",
 "Văn hóa & Nghệ thuật":"文化と芸術",
 "Văn phòng, khách hàng, đặt chỗ, sân bay, hóa đơn…":"オフィス、顧客、予約、空港、請求書…",
 "Vận tải, kỹ thuật, tài chính, hợp đồng, sự kiện…":"配送、エンジニアリング、財務、契約、イベント…",
@@ -125,7 +127,5 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"パート 1 の写真動詞、パート 2 の質問と回答、オフィスや旅行での会話、パート 3 ～ 4 のアナウンス",
 "Động vật & Thiên nhiên":"動物と自然",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"キャンパスライフ + 講義の語彙: 生物学、地質学、天文学、歴史、芸術",
-"Từ đời sống hằng ngày":"日常のことば",
-"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"身近な物・食べ物・動物・気持ち",
 });
 })(typeof self !== 'undefined' ? self : this);

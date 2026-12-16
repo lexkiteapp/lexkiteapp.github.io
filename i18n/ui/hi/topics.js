@@ -18,6 +18,7 @@
 "Du lịch & Khách sạn":"पर्यटन और आतिथ्य",
 "Economy & Finance – lạm phát, đầu tư, thương mại":"मुद्रास्फीति, निवेश और व्यापार",
 "Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện":"जीवाश्म ईंधन, स्वच्छ ऊर्जा और बिजली की बचत",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"जाने-पहचाने सामान, खाने की चीज़ें, जानवर और एहसास",
 "Food & Agriculture – nông nghiệp, an ninh lương thực, thói quen ăn uống":"खेती, खाद्य सुरक्षा और खान-पान की आदतें",
 "Giáo dục & Nghiên cứu học thuật":"शिक्षा एवं शैक्षणिक अनुसंधान",
 "Giảng dạy, chương trình học, đánh giá, đại học, viết bài nghiên cứu, phương pháp luận…":"शिक्षण, पाठ्यक्रम, मूल्यांकन, विश्वविद्यालय, शोध लेखन, कार्यप्रणाली...",
@@ -116,6 +117,7 @@
 "Từ trung cấp – giúp diễn đạt ý rõ ràng, đa dạng hơn":"स्पष्ट, अधिक विविध अभिव्यक्ति के लिए मध्यवर्ती शब्द",
 "Từ vựng C2 – học thuật nâng cao":"C2 शब्दावली - उन्नत शैक्षणिक",
 "Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ":"B2/C1 परीक्षा शब्दावली: Use of English, Reading और Writing में अक्सर आने वाले फ़्रेज़ल वर्ब, कोलोकेशन और उन्नत शब्द – सटीक अर्थ और उदाहरणों सहित",
+"Từ đời sống hằng ngày":"रोज़मर्रा के शब्द",
 "Văn hóa & Nghệ thuật":"संस्कृति और कला",
 "Văn phòng, khách hàng, đặt chỗ, sân bay, hóa đơn…":"कार्यालय, ग्राहक, बुकिंग, हवाई अड्डे, चालान…",
 "Vận tải, kỹ thuật, tài chính, hợp đồng, sự kiện…":"शिपिंग, इंजीनियरिंग, वित्त, अनुबंध, कार्यक्रम...",
@@ -125,7 +127,5 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"भाग 1 फ़ोटो क्रियाएँ, भाग 2 प्रश्न-प्रतिक्रिया, कार्यालय और यात्रा वार्तालाप, भाग 3-4 घोषणाएँ",
 "Động vật & Thiên nhiên":"जानवर और प्रकृति",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"कैम्पस जीवन + व्याख्यान शब्दावली: जीव विज्ञान, भूविज्ञान, खगोल विज्ञान, इतिहास, कला",
-"Từ đời sống hằng ngày":"रोज़मर्रा के शब्द",
-"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"जाने-पहचाने सामान, खाने की चीज़ें, जानवर और एहसास",
 });
 })(typeof self !== 'undefined' ? self : this);
