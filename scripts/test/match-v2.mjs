@@ -1,7 +1,6 @@
 // ⚡ Ghép thẻ v2 (web/cpack/play-app/match-v2.js): nghĩa rút gọn, đúng 6 cặp, không trùng nghĩa, không lặp từ ván trước, hai cột, điểm/phạt, chọn/đúng/sai/đổi ý/Esc,
 // phím tắt, aria, tạm dừng khi tab ẩn, cờ + kill switch, nối vào study-games/bundles/CSS. Chạy bằng jsdom. Dùng: node scripts/test/match-v2.mjs
 import fs from 'node:fs';
-import vm from 'node:vm';
 import { JSDOM } from 'jsdom';
 
 let fail = 0, n = 0;
@@ -129,7 +128,6 @@ const tileOf = (view, kind, id) => view.querySelector(`.mv2-tile[data-k="${kind}
   const b1 = rest[0], id1 = +b1.dataset.id, vpos = [...vi].findIndex(b => +b.dataset.id === id1);
   k(String(posOf(b1) + 1)); ok(b1.classList.contains('sel'), 'phím số chọn ô từ');
   k('abcdef'[vpos]); ok(b1.classList.contains('ok'), 'phím chữ chọn nghĩa → ghép đúng');
-  ok(view.querySelector('#mv2Combo').hidden === true || true, '');
   // combo: ghép đúng liên tiếp
   const b2 = [...en].find(b => !b.disabled); en[[...en].indexOf(b2)].click(); tileOf(view, 'vi', +b2.dataset.id).click();
   ok(view.querySelector('#mv2Combo').hidden === false && view.querySelector('#mv2Cx').textContent === 'x3', 'combo x3 sau 3 đúng liên tiếp (chạm, phím, chạm)');
