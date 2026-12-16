@@ -3092,7 +3092,7 @@ additive	ok	ok
 perishable	ok	ok
 grandfather	ok	ok
 stairs	ok	ok
-trousers	cut_wordis: câu mang: "The word is trowsezy." · dot100:"Trowel Susie" 0.87s · cut_wordis100:"Trouses" 0.85s · cut_wordis100:"Trouses" 0.82s · cut_next:"To trowel Susie" 0.99s · cut_next:"Trowel Susie" 0.88s · plain095:"Trouses" 0.77s · dot090:"The trial, Susie." 0.99s	ok
+trousers	cut_wordis: câu mang: "The word is Trousersy." · dot100:"Trowel's Izzy" 0.89s · cut_wordis100: câu mang: "The word is trowzers." · cut_next:"It trous Izzy." 1.03s · cut_next:"Trousersy" 0.92s · plain095:"Trouses" 0.77s · dot090:"The trial's easy." 0.97s	ok
 toilet	ok	ok
 pork	cut_wordis: câu mang: "The word is porky." · dot100:"Puck" 0.75s · cut_wordis100: câu mang: "The word is porky." · cut_next: câu mang: "Next word, porky." · plain095:"Pock..." 0.53s · dot090:"and poke." 0.66s	ok
 mailbox	ok	ok
@@ -3108,18 +3108,18 @@ champagne	ok	ok
 flock	ok	ok
 witch	ok	ok
 detergent	ok	ok
-whisky	cut_wordis: câu mang: "The word is whiskey." · dot100:"Whiskey" 0.96s · cut_wordis100: câu mang: "The word is whiskey." · cut_next: câu mang: "Next word whiskey" · plain095:"Whiskey" 0.63s · dot090:"Whiskey" 1.03s	cut_wordis: câu mang: "The word is whiskey." · dot100:"Whiskey" 0.67s · cut_wordis100: câu mang: "The word is whiskey." · cut_next: câu mang: "Next word, whiskey." · plain095:"Whiskey" 0.68s · dot090:"Whiskey" 0.75s
-sauce	cut_wordis: câu mang: "The word is saucy." · dot100:"Soz." 0.63s · cut_wordis100: câu mang: "The word is source." · cut_next: câu mang: "Next word, saucy." · plain095:"It's always..." 0.60s · dot090:"As always." 0.68s	ok
+whisky	ok	ok
+sauce	cut_wordis: câu mang: "The word is saucy." · dot100:"Soz." 0.63s · cut_wordis100: câu mang: "The word is source." · cut_next: câu mang: "Next word saucy" · plain095:"it's always" 0.60s · dot090:"As always." 0.68s	ok
 peach	ok	ok
 beast	ok	ok
 jar	cut_wordis:"Ja." 0.68s · cut_wordis:"Ja." 0.64s · dot100:"Ja." 0.58s · cut_wordis100:"Ja." 0.64s · cut_wordis100:"Ja." 0.60s · cut_next: câu mang: "Next word, Jai" · plain095:"Joe." 0.56s · dot090:"Did ya?" 0.61s	ok
-scissors	cut_wordis: câu mang: "The word is scissorsy." · dot100:"This is SZA." 0.73s · cut_wordis100: câu mang: "The word is siss-a-zi." · cut_next: câu mang: "Next word, sis-er-sy." · plain095:"This is..." 0.66s · dot090:"If this is..." 0.80s	ok
+scissors	ok	ok
 rum	ok	ok
 needle	ok	ok
 pillar	ok	ok
 dragon	ok	ok
 flame	ok	ok
-monk	cut_wordis: câu mang: "The word is monkey." · dot100:"MONKEY" 0.66s · cut_wordis100: câu mang: "The word is monkey." · cut_next: câu mang: "Next word, monkey." · plain095:"A monk." 0.59s · dot090:"The monkey." 1.02s	ok
+monk	cut_wordis: câu mang: "The word is monkey." · dot100:"MONKEY" 0.66s · cut_wordis100: câu mang: "The word is monkey." · cut_next: câu mang: "Next word monkey" · plain095:"A monk." 0.59s · dot090:"The monkey." 1.02s	ok
 perfume	ok	ok
 footprint	ok	ok
 antenna	ok	ok
@@ -3163,7 +3163,7 @@ attic	ok	ok
 jelly	ok	ok
 fist	ok	ok
 mango	ok	ok
-cane	cut_wordis:"Kane." 0.72s · cut_wordis:"Kain" 0.69s · dot100:"canes" 0.63s · cut_wordis100:"It's Kane." 0.66s · cut_wordis100:"Kain" 0.62s · cut_next:"Kain" 0.70s · plain095:"Kain" 0.60s · dot090:"Canes." 0.74s	ok
+cane	ok	ok
 saddle	ok	ok
 ham	ok	ok
 cola	ok	ok
@@ -3171,7 +3171,7 @@ wig	ok	ok
 trophy	ok	ok
 bee	cut_wordis: câu mang: "The word is B." · dot100:"B." 0.63s · cut_wordis100: câu mang: "The word is B." · cut_next: câu mang: "Next word, be." · plain095:"B." 0.55s · dot090:"The B." 0.72s	cut_wordis: câu mang: "The word is B." · dot100:"B." 0.54s · cut_wordis100: câu mang: "The word is B." · cut_next: câu mang: "Next word, be." · plain095:"Bea." 0.55s · dot090:"to be." 0.60s
 caravan	ok	ok
-knot	cut_wordis: câu mang: "The word is not." · dot100:"Not." 0.60s · cut_wordis100: câu mang: "The word is not." · cut_next: câu mang: "Next word not" · plain095:"Not." 0.55s · dot090:"Not." 0.66s	cut_wordis: câu mang: "The word is not." · dot100:"Not." 0.58s · cut_wordis100: câu mang: "The word is not." · cut_next: câu mang: "Next word, not." · plain095:"Not." 0.61s · dot090:"Not." 0.65s
+knot	ok	ok
 mushroom	ok	ok
 cube	ok	ok
 pomegranate	ok	ok
@@ -3232,7 +3232,7 @@ faucet	cut_wordis: câu mang: "The word is force it." · dot100:"Force it!" 0.72
 bookshop	ok	ok
 slippers	ok	ok
 spear	ok	ok
-knight	cut_wordis: câu mang: "The word is night." · dot100:"Night" 0.67s · cut_wordis100: câu mang: "The word is night." · cut_next: câu mang: "Next word night" · plain095:"Night" 0.59s · dot090:"Night" 0.72s	cut_wordis: câu mang: "The word is night." · dot100:"Night." 0.59s · cut_wordis100: câu mang: "The word is night." · cut_next: câu mang: "Next word, night." · plain095:"Night" 0.60s · dot090:"Night." 0.63s
+knight	ok	ok
 abacus	ok	ok
 rectangle	ok	ok
 cupboard	ok	ok
@@ -3247,13 +3247,13 @@ riverbank	ok	ok
 barbershop	ok	ok
 hillside	ok	ok
 goblet	ok	ok
-skates	cut_wordis: câu mang: "The word is a skater." · dot100:"The Skates" 0.69s · cut_wordis100: câu mang: "The word is a skater." · cut_next: câu mang: "Next word is skater." · plain095:"The Skate" 0.64s · dot090:"The Skates" 0.73s	ok
+skates	cut_wordis: câu mang: "The word is skater." · dot100:"The Skates" 0.69s · cut_wordis100: câu mang: "The word is a skater." · cut_next: câu mang: "Next word is skater." · plain095:"The Skate" 0.64s · dot090:"The Skates" 0.73s	ok
 beanie	ok	ok
 submarine	ok	ok
 scoreboard	ok	ok
 handkerchief	ok	ok
-bathtub	cut_wordis: câu mang: "The word is basturbi." · dot100:"Bastirby" 1.11s · cut_wordis100: câu mang: "The word is bathtubby." · cut_next: câu mang: "Next word, bath derby" · plain095:"Bastaeb" 0.72s · dot090:"Bastirby" 1.24s	ok
-lamb	cut_wordis:"SLAM" 0.69s · cut_wordis:"SLAM" 0.66s · dot100:"Lambs." 0.91s · cut_wordis100:"Islam" 0.68s · cut_wordis100:"Glam" 0.60s · cut_next:"Dalam." 0.76s · cut_next:"BAMF" 0.57s · plain095:"SLAM" 0.57s · dot090:"The Lamb." 0.72s	ok
+bathtub	cut_wordis: câu mang: "The word is bathtubby." · dot100:"Bastaeb" 1.08s · cut_wordis100: câu mang: "The word is bath derby." · cut_next: câu mang: "Next word bath derby" · plain095:"Bastaeb" 0.72s · dot090:"Bastaeb" 1.20s	ok
+lamb	cut_wordis:"SLAM" 0.69s · cut_wordis:"SLAM" 0.66s · dot100:"Lambs" 0.91s · cut_wordis100:"Islam" 0.68s · cut_wordis100:"Glam" 0.60s · cut_next:"Dalam." 0.76s · cut_next:"BAMF" 0.57s · plain095:"SLAM" 0.57s · dot090:"The Lamb" 0.72s	cut_wordis:"It's lamb" 0.90s · cut_wordis:"LAM" 0.79s · dot100:"Blam." 0.58s · cut_wordis100:"It's Lamb" 0.85s · cut_wordis100:"LAM" 0.55s · cut_next:"LAM" 0.60s · plain095:"Blam." 0.60s · dot090:"Blam." 0.66s
 beak	ok	ok
 tsunami	ok	ok
 lion	ok	ok
@@ -3267,10 +3267,10 @@ hen	ok	ok
 cockroach	ok	ok
 pond	ok	ok
 espresso	ok	ok
-mattress	cut_wordis: câu mang: "The word is mattresses." · dot100:"The mattress." 0.77s · cut_wordis100:"It's Mattresses." 0.80s · cut_wordis100:"The Mattresses." 0.78s · cut_next: câu mang: "Next word Mattressy" · plain095:"your mattress" 0.69s · dot090:"The mattress." 0.85s	ok
+mattress	cut_wordis: câu mang: "The word is mattresses." · dot100:"The mattress" 0.77s · cut_wordis100:"Mattresses" 0.80s · cut_wordis100:"The Mattresses" 0.78s · cut_next: câu mang: "Next word Mattressy" · plain095:"A mattress" 0.69s · dot090:"The mattress." 0.85s	ok
 cradle	ok	ok
 pyramid	ok	ok
-saw	cut_wordis: câu mang: "The word is sore." · dot100:"So," 0.65s · cut_wordis100: câu mang: "The word is sore." · cut_next:"I'd soar." 0.80s · plain095:"So..." 0.52s · dot090:"So..." 0.72s	ok
+saw	cut_wordis:"So..." 0.74s · cut_wordis:"So..." 0.68s · dot100:"So," 0.65s · cut_wordis100:"So..." 0.69s · cut_wordis100:"So..." 0.68s · cut_next:"I'd soar." 0.80s · plain095:"So..." 0.52s · dot090:"So..." 0.72s	ok
 squirrel	ok	ok
 leash	ok	ok
 lilac	ok	ok
@@ -3290,7 +3290,7 @@ buffalo	ok	ok
 melon	ok	ok
 waffle	ok	ok
 parsley	ok	ok
-doughnut	cut_wordis: câu mang: "The word is donut." · dot100:"Donut" 0.73s · cut_wordis100: câu mang: "The word is donut." · cut_next:"and a doughnut too." 0.88s · cut_next:"Donut." 0.79s · plain095:"Donut." 0.71s · dot090:"Donut." 0.79s	cut_wordis: câu mang: "The word is donut." · dot100:"Donut" 0.63s · cut_wordis100: câu mang: "The word is, donut." · cut_next: câu mang: "Next word, donut." · plain095:"donut" 0.64s · dot090:"Donut" 0.71s
+doughnut	ok	ok
 sweatshirt	ok	ok
 tortilla	ok	ok
 pineapple	ok	ok
@@ -3301,7 +3301,7 @@ sushi	ok	ok
 pantry	ok	ok
 headphones	ok	ok
 porridge	ok	ok
-oar	cut_wordis: câu mang: "The word is awe." · dot100:"Lord." 0.54s · cut_wordis100: câu mang: "The word is awe." · cut_next: câu mang: "Next word or" · plain095:"Lord." 0.47s · dot090:"No." 0.64s	cut_wordis: câu mang: "The word is OR." · dot100:"Or..." 0.53s · cut_wordis100: câu mang: "The word is, or." · cut_next: câu mang: "Next word, or." · plain095:"Or..." 0.55s · dot090:"Zor." 0.62s
+oar	cut_wordis:"Oh." 0.68s · cut_wordis:"Oof." 0.58s · dot100:"Lord." 0.54s · cut_wordis100:"Oh." 0.59s · cut_wordis100:"Ugh." 0.51s · cut_next:"at all." 0.78s · cut_next:"D'oh" 0.73s · plain095:"Lord." 0.47s · dot090:"No." 0.64s	ok
 canoe	ok	ok
 gloves	ok	ok
 raccoon	ok	ok
@@ -3318,12 +3318,12 @@ watermelon	ok	ok
 apricot	ok	ok
 sesame	ok	ok
 pillowcase	ok	ok
-hare	cut_wordis: câu mang: "The word is hair." · dot100:"Here." 0.77s · cut_wordis100: câu mang: "The word is hair." · cut_next: câu mang: "Next word, hair" · plain095:"Tear" 0.57s · dot090:"Here." 0.58s	cut_wordis: câu mang: "The word is hair" · dot100:"Hair" 0.52s · cut_wordis100: câu mang: "The word is hair." · cut_next: câu mang: "Next word, hair." · plain095:"Hair" 0.53s · dot090:"Hair" 0.58s
+hare	cut_wordis:"Tear" 0.65s · cut_wordis:"Tear" 0.63s · dot100:"Here." 0.77s · cut_wordis100:"His hair." 0.67s · cut_wordis100:"Tear" 0.58s · cut_next:"Hev" 0.61s · cut_next:"If..." 0.33s · plain095:"Tear" 0.57s · dot090:"Here." 0.58s	ok
 orchid	ok	ok
 lunchbox	ok	ok
 dune	ok	ok
 bagel	ok	ok
-spacesuit	cut_wordis:"The space suit." 1.09s · dot100:"The Space Suit" 0.90s · cut_wordis100:"The Space Suit" 0.95s · cut_next: câu mang: "Next word, space suitor." · plain095:"A space suit." 0.85s · dot090:"A space suit." 1.00s	ok
+spacesuit	ok	ok
 paddle	ok	ok
 collar	ok	ok
 zucchini	ok	ok
@@ -3362,7 +3362,7 @@ fried	ok	ok
 burnt	ok	ok
 worried	ok	ok
 embarrassed	ok	ok
-blond	cut_wordis: câu mang: "The word is Blondie." · dot100:"Blonde." 1.00s · cut_wordis100: câu mang: "The word is blonde." · cut_next: câu mang: "The next word, blondie." · plain095:"The blonde." 0.62s · dot090:"The blonde." 1.12s	cut_wordis: câu mang: "The word is blonde." · dot100:"Blonde" 0.66s · cut_wordis100: câu mang: "The word is blonde." · cut_next: câu mang: "Next word, blonde." · plain095:"Blonde" 0.66s · dot090:"A blonde." 0.71s
+blond	ok	ok
 handsome	ok	ok
 cute	ok	ok
 rotten	ok	ok
