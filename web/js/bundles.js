@@ -80,7 +80,7 @@
     // 🏫 Lớp học (giáo viên/học sinh)
     nxs: ['js/i18n/en/nextstep.js', 'js/next-step.js'],
     league: ['js/league.js'],
-    d0: ['js/d0.js'], // 📏 đo D1/D7/phút·ngày theo nhóm cờ (docs/specs/funnel.md §D0) – nạp cùng 'sync'
+    d0: ['js/fl60.js', 'js/d0.js'], // 📏 đo D1/D7/phút·ngày theo nhóm cờ (docs/specs/funnel.md §D0) – nạp cùng 'sync'
     sync: ['js/firebase-config.js', 'js/sync.js'], // tài khoản & đồng bộ: ngoài khung app, nạp ngay sau lần vẽ đầu (đã đăng nhập) hoặc lúc rảnh (khách) – docs/specs/byte-diet.md
     classroom: ['js/i18n/en/classroom.js', 'js/classroom.js'],
     criteria: ['js/i18n/en/criteria.js', 'js/criteria.js'],
@@ -113,7 +113,7 @@
     contp: ['js/contact-page.js'], // ✉️ trang Liên hệ #/contact (tách khỏi app.js – BA8)
     deckp: ['js/deck-page.js'], // 📒 trang Sổ từ #/deck (tách khỏi app.js)
     libp: ['js/library-page.js'], // 📚 trang Thư viện #/library + Chủ đề #/topic (tách khỏi app.js)
-    welcp: ['js/welcome-page.js'], // 🌟 route #/welcome (+ /login, /setup), đăng nhập ở màn chào, finishOnboarding (tách khỏi app.js)
+    welcp: ['js/fl60.js', 'js/welcome-page.js'], // 🌟 route #/welcome (+ /login, /setup), đăng nhập ở màn chào, finishOnboarding (tách khỏi app.js)
     idlep: ['js/idle-page.js', 'js/rare-actions.js'], // 🔎📲 ô tìm kiếm toàn cục #gq + nút/gợi ý Cài app: nạp lúc rảnh hoặc khi chạm #gq (tách khỏi app.js)
     // 🔤 Chia động từ · ✍️ Sửa ngữ pháp
     vcore: ['js/verbs-core.js'],
