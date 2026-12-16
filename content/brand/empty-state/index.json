@@ -1,18 +1,60 @@
 {
- "_doc": "Thư viện minh hoạ empty-state/lỗi (mascot Kit, 4:3, nền trong suốt). Bản CHUẨN = pilot 15/12; ảnh sau phải khớp phong cách. Tệp ở kho media m4 (không R2, không dist). Chỉ dùng Kit, không Emma/James.",
+ "_doc": "Thư viện minh hoạ empty-state/lỗi/onboarding (mascot Kit, 4:3, nền kem đặc). Chuẩn = pilot 15/12. Chỉ Kit, không Emma/James. Màn gắn bằng data-kit=\"<id>\" trên .em; bật bằng cờ lk.emptykit=1 (hoặc ?emptykit=1) – mặc định TẮT tới khi ảnh lên m4. CSS: web/css/empty-kit.css (sinh từ tệp này bằng scripts/vocab-img/empty-kit-css.mjs).",
  "items": {
-  "empty-dict-lookup": {
-   "id": "empty-dict-lookup",
-   "where": "web/js/dict-page.js (màn tra từ trống)",
+  "achievement-level-up": {
+   "id": "achievement-level-up",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
    "ratio": "4:3",
    "size": "960x720",
    "fmt": [
     "webp",
     "avif"
    ],
-   "webp": 16702,
-   "avif": 7674,
-   "bg": "alpha",
+   "webp": 12074,
+   "avif": 5700,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ecc78e1f9f61ca4c9bd26c50470b7989d9deb0b920b6220803736ee01c5ed6e6",
+    "orig": "release vimg-muse-originals: empty_rest_15/achievement-level-up.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/achievement-level-up.webp|avif (m4, chưa đẩy)"
+  },
+  "celebrate-lesson-done": {
+   "id": "celebrate-lesson-done",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 16590,
+   "avif": 7122,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "f2c7f52b7da161c269378885ecb54548977bdfaffd23e863abb3d5c4bf458834",
+    "orig": "release vimg-muse-originals: empty_rest_15/celebrate-lesson-done.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/celebrate-lesson-done.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-dict-lookup": {
+   "id": "empty-dict-lookup",
+   "where": "dict-page.js (màn tra từ trống)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 15618,
+   "avif": 6367,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
    "src": {
     "by": "Muse",
     "tier": "ai",
@@ -20,21 +62,104 @@
     "orig_sha256": "4d62472c3356b00f6509a03caf1ebe40d9f137a2aa424e42cb349fb84bcf8e5b",
     "orig": "release vimg-muse-originals: empty_pilot_4/empty-dict-lookup.png (1600x1200)"
    },
-   "status": "standard-pilot",
-   "media": "m4 empty/empty-dict-lookup.webp|avif (chưa đẩy)"
+   "media": "media.lexkite.com/empty/empty-dict-lookup.webp|avif (m4, chưa đẩy)"
   },
-  "empty-no-mistakes": {
-   "id": "empty-no-mistakes",
-   "where": "web/js/mistake-page.js (không có lỗi sai)",
+  "empty-dict-notfound": {
+   "id": "empty-dict-notfound",
+   "where": "dict-page.js (không tìm thấy)",
    "ratio": "4:3",
    "size": "960x720",
    "fmt": [
     "webp",
     "avif"
    ],
-   "webp": 16584,
-   "avif": 7560,
-   "bg": "alpha",
+   "webp": 14482,
+   "avif": 6185,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "719ba335dacd2a556420fe1534e3d7961023aeca9ad33ec1d8e78bd1e1e2e7ae",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-dict-notfound.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-dict-notfound.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-exams": {
+   "id": "empty-exams",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 21728,
+   "avif": 9463,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "b7f1d7f8e3c24292b7d349c41526bdcd663dffc94488cb61e9a37c183de36297",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-exams.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-exams.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-flashcards": {
+   "id": "empty-flashcards",
+   "where": "study.js (chưa có flashcard)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 18248,
+   "avif": 7783,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "b80aa7249450fec1d454c7627a0f97cd7100539a3ad16e29387ef4ffe8f0c76b",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-flashcards.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-flashcards.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-friends": {
+   "id": "empty-friends",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14918,
+   "avif": 6383,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "308c0806474f77ad8286b6f6eae159a37835841ef933ba02269951f3c31578a3",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-friends.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-friends.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-no-mistakes": {
+   "id": "empty-no-mistakes",
+   "where": "mistake-page.js (không có lỗi sai)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 15702,
+   "avif": 6251,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
    "src": {
     "by": "Muse",
     "tier": "ai",
@@ -42,21 +167,104 @@
     "orig_sha256": "e0565b29a28fbcdc20df5c49278788fa11c1a85aa5f4ce3f33eeeacbd5fdb617",
     "orig": "release vimg-muse-originals: empty_pilot_4/empty-no-mistakes.png (1600x1200)"
    },
-   "status": "standard-pilot",
-   "media": "m4 empty/empty-no-mistakes.webp|avif (chưa đẩy)"
+   "media": "media.lexkite.com/empty/empty-no-mistakes.webp|avif (m4, chưa đẩy)"
   },
-  "empty-wordbook": {
-   "id": "empty-wordbook",
-   "where": "web/js/deck-page.js (sổ từ trống)",
+  "empty-path-day": {
+   "id": "empty-path-day",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
    "ratio": "4:3",
    "size": "960x720",
    "fmt": [
     "webp",
     "avif"
    ],
-   "webp": 17576,
-   "avif": 8398,
-   "bg": "alpha",
+   "webp": 14852,
+   "avif": 6321,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "e4f85f61ff5bbdd357c3067dcc1fb6423821e4343a37b03f2bc060e9d6f4b4d0",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-path-day.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-path-day.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-phrases": {
+   "id": "empty-phrases",
+   "where": "phrases-hub.js (chưa có cụm từ)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14666,
+   "avif": 6342,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "e579675cdc10f8dc3031179a82ac135c4ceaefbc373a4cdeabcf9d85c26f8be4",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-phrases.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-phrases.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-practice-jar": {
+   "id": "empty-practice-jar",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 17614,
+   "avif": 7535,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "07c444ae3b44000b8cfc9f710723a41e492ec3dcab6ead61f44845690f5473b0",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-practice-jar.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-practice-jar.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-profile-saved": {
+   "id": "empty-profile-saved",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14442,
+   "avif": 6566,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ed6020fa10ebe07e631e623109942239cd7de87b288d399a1129be1e2fd908ac",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-profile-saved.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-profile-saved.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-wordbook": {
+   "id": "empty-wordbook",
+   "where": "deck-page.js (sổ từ trống)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 16524,
+   "avif": 7106,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
    "src": {
     "by": "Muse",
     "tier": "ai",
@@ -64,21 +272,20 @@
     "orig_sha256": "e6d5ff0395d8e55ebca693bfbdbf5bc9cc50c3507d65ef5bca3d8ce441416983",
     "orig": "release vimg-muse-originals: empty_pilot_4/empty-wordbook.png (1600x1200)"
    },
-   "status": "standard-pilot",
-   "media": "m4 empty/empty-wordbook.webp|avif (chưa đẩy)"
+   "media": "media.lexkite.com/empty/empty-wordbook.webp|avif (m4, chưa đẩy)"
   },
   "error-load-failed": {
    "id": "error-load-failed",
-   "where": "web/js/fixer.js (lỗi tải)",
+   "where": "fixer.js + path-day.js (lỗi tải)",
    "ratio": "4:3",
    "size": "960x720",
    "fmt": [
     "webp",
     "avif"
    ],
-   "webp": 13772,
-   "avif": 6838,
-   "bg": "alpha",
+   "webp": 13026,
+   "avif": 5730,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
    "src": {
     "by": "Muse",
     "tier": "ai",
@@ -86,8 +293,112 @@
     "orig_sha256": "0639e44bb087a3a44881bbda6fdf34d031536188a21cf3e39b8339a8273dd5d3",
     "orig": "release vimg-muse-originals: empty_pilot_4/error-load-failed.png (1600x1200)"
    },
-   "status": "standard-pilot",
-   "media": "m4 empty/error-load-failed.webp|avif (chưa đẩy)"
+   "media": "media.lexkite.com/empty/error-load-failed.webp|avif (m4, chưa đẩy)"
+  },
+  "error-offline": {
+   "id": "error-offline",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13154,
+   "avif": 5505,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "c40e9e9e3bc015f5207a1f04796a3f1d4796c63ddc787db39c97d92e0b258b93",
+    "orig": "release vimg-muse-originals: empty_rest_15/error-offline.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/error-offline.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-1-welcome": {
+   "id": "onboard-1-welcome",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 16336,
+   "avif": 7219,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "38d250b861c3a615c83f12e3c7ed306a433f9ce61ece357f548bab91362bb627",
+    "orig": "release vimg-muse-originals: empty_rest_15/onboard-1-welcome.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-1-welcome.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-2-goal": {
+   "id": "onboard-2-goal",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 18862,
+   "avif": 7943,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "24b119f3e6f20e0174021e81252fe346be3ba27557df6a4bf4d2b4e347a49e81",
+    "orig": "release vimg-muse-originals: empty_rest_15/onboard-2-goal.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-2-goal.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-3-level": {
+   "id": "onboard-3-level",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 9692,
+   "avif": 4510,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "b2e18fdbf2cda892e61690a9bd5a735ec8fe86566e229bf535af09c8d6acd816",
+    "orig": "release vimg-muse-originals: empty_rest_15/onboard-3-level.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-3-level.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-4-plan": {
+   "id": "onboard-4-plan",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 15626,
+   "avif": 7294,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "6550fb6b2c6a468a8d0cc2c149789e757d0dcb2682da1cfd521be35c31e1dc67",
+    "orig": "release vimg-muse-originals: empty_rest_15/onboard-4-plan.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-4-plan.webp|avif (m4, chưa đẩy)"
   }
  }
 }

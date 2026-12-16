@@ -153,7 +153,7 @@
     const view = App.view, ds = days();
     await yieldMain(); if (location.hash !== h0) return;
     const V = V2(); // khung Stitch (cờ ux1 + lv2_kill) hay bản cũ
-    if (!ds.length) { view.innerHTML = `<div class="card empty"><div class="em" aria-hidden="true">🗺️</div><h2>${t('Không tải được – thử lại sau')}</h2><button class="btn primary" id="pathRetry">${t('Thử lại')}</button></div>`; $('#pathRetry').onclick = () => App.need('words').then(map).catch(() => {}); return; }
+    if (!ds.length) { view.innerHTML = `<div class="card empty"><div class="em" data-kit="error-load-failed" aria-hidden="true">🗺️</div><h2>${t('Không tải được – thử lại sau')}</h2><button class="btn primary" id="pathRetry">${t('Thử lại')}</button></div>`; $('#pathRetry').onclick = () => App.need('words').then(map).catch(() => {}); return; }
     const ielts = tr.id === 'ielts', cur = ds.find(d => d.status === 'current'), nDone = ds.filter(d => d.done).length;
     const curSt = cur ? cur.unit.stage.id : 's0';
     if (V) V.page(view, { title: ielts ? t('Lộ trình chinh phục IELTS') : tr.em + ' ' + tr.name, sub: t('Đã xong {a}/{b} ngày · mỗi ngày 5–10 phút, dễ trước khó sau.', { a: nDone, b: ds.length }),

@@ -5620,8 +5620,8 @@
    "repo": "m4"
   },
   "advertising campaign#n": {
-   "h": "e252b51c58369421",
-   "url": "https://media.lexkite.com/vimg/e252b51c58369421.webp",
+   "h": "b23e4fb13b79a9de",
+   "url": "https://media.lexkite.com/vimg/b23e4fb13b79a9de.webp",
    "alt": "advertising campaign",
    "sv": "s1",
    "fmt": [
@@ -5633,17 +5633,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e3c99196d465195b",
-   "at": "2026-11-04",
-   "b": "41821221567",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "advice#n": {
@@ -6198,8 +6194,8 @@
    "repo": "m4"
   },
   "afford#v": {
-   "h": "f80b3e8ef44e1b92",
-   "url": "https://media.lexkite.com/vimg/f80b3e8ef44e1b92.webp",
+   "h": "6473600119461a0f",
+   "url": "https://media.lexkite.com/vimg/6473600119461a0f.webp",
    "alt": "afford",
    "sv": "s1",
    "fmt": [
@@ -6207,20 +6203,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "edd1cc18f656901e",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "afraid#adj": {
@@ -9806,8 +9799,8 @@
    "repo": "m4"
   },
   "analyze#v": {
-   "h": "2eb88f0fe45d550d",
-   "url": "https://media.lexkite.com/vimg/2eb88f0fe45d550d.webp",
+   "h": "729c7287c071b07d",
+   "url": "https://media.lexkite.com/vimg/729c7287c071b07d.webp",
    "alt": "analyze",
    "sv": "s1",
    "fmt": [
@@ -9819,17 +9812,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "f8c1954ea59bd22c",
-   "at": "2026-11-07",
-   "b": "42365118590",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "anarchism#n": {
@@ -13241,8 +13230,8 @@
    "repo": "m4"
   },
   "architect#n": {
-   "h": "763f26959ac8ffe2",
-   "url": "https://media.lexkite.com/vimg/763f26959ac8ffe2.webp",
+   "h": "45602b8be647eede",
+   "url": "https://media.lexkite.com/vimg/45602b8be647eede.webp",
    "alt": "architect",
    "sv": "s1",
    "fmt": [
@@ -13250,20 +13239,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "9fb8e0a53dc063c3",
-   "at": "2026-10-28",
-   "b": "40626212543",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "architectural#adj": {
@@ -15331,8 +15317,8 @@
    "repo": "m4"
   },
   "assistant#n": {
-   "h": "60cdee0133be8d52",
-   "url": "https://media.lexkite.com/vimg/60cdee0133be8d52.webp",
+   "h": "9316c9799c4ae2dc",
+   "url": "https://media.lexkite.com/vimg/9316c9799c4ae2dc.webp",
    "alt": "assistant",
    "sv": "s1",
    "fmt": [
@@ -15340,20 +15326,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "9ee0b0b596c6e8e1",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "associate#v": {
@@ -16840,8 +16823,8 @@
    "repo": "m4"
   },
   "audio#adj": {
-   "h": "7531dc14b03c6273",
-   "url": "https://media.lexkite.com/vimg/7531dc14b03c6273.webp",
+   "h": "9a6bdc64c3c0fc65",
+   "url": "https://media.lexkite.com/vimg/9a6bdc64c3c0fc65.webp",
    "alt": "audio",
    "sv": "s1",
    "fmt": [
@@ -16849,20 +16832,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bee099939bc54cc2",
-   "at": "2026-10-28",
-   "b": "40656848274",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "audit#n": {
@@ -17885,8 +17865,8 @@
    "repo": "m4"
   },
   "award#n": {
-   "h": "70f7e366f90fde12",
-   "url": "https://media.lexkite.com/vimg/70f7e366f90fde12.webp",
+   "h": "9cfecf41e07c8f1c",
+   "url": "https://media.lexkite.com/vimg/9cfecf41e07c8f1c.webp",
    "alt": "award",
    "sv": "s1",
    "fmt": [
@@ -17894,20 +17874,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "c09f63caf0b585f0",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "aware#adj": {
@@ -18513,8 +18490,8 @@
    "repo": "m4"
   },
   "background#n": {
-   "h": "b2203197de2cff67",
-   "url": "https://media.lexkite.com/vimg/b2203197de2cff67.webp",
+   "h": "2c1c5f931562da61",
+   "url": "https://media.lexkite.com/vimg/2c1c5f931562da61.webp",
    "alt": "background",
    "sv": "s1",
    "fmt": [
@@ -18526,17 +18503,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "aeb0c28ae59a95a7",
-   "at": "2026-11-03",
-   "b": "41615420488",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "backlog#n": {
@@ -21779,8 +21752,8 @@
    "repo": "m4"
   },
   "become#v": {
-   "h": "710f8fa7528ad17a",
-   "url": "https://media.lexkite.com/vimg/710f8fa7528ad17a.webp",
+   "h": "4464499824aa83d8",
+   "url": "https://media.lexkite.com/vimg/4464499824aa83d8.webp",
    "alt": "become",
    "sv": "s1",
    "fmt": [
@@ -21792,17 +21765,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ed962c34b296c999",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "bed#n": {
@@ -23840,8 +23809,8 @@
    "repo": "m4"
   },
   "birthday#n": {
-   "h": "f7c16aaac5c418ac",
-   "url": "https://media.lexkite.com/vimg/f7c16aaac5c418ac.webp",
+   "h": "871377310c621aed",
+   "url": "https://media.lexkite.com/vimg/871377310c621aed.webp",
    "alt": "birthday",
    "sv": "s1",
    "fmt": [
@@ -23849,20 +23818,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 4
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bee561615ab48c9c",
-   "at": "2026-10-26",
-   "b": "40276144478",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "birthplace#n": {
@@ -30540,8 +30506,8 @@
    "repo": "m4"
   },
   "calm#adj": {
-   "h": "010b79413b58e934",
-   "url": "https://media.lexkite.com/vimg/010b79413b58e934.webp",
+   "h": "5a3b90ba882e5160",
+   "url": "https://media.lexkite.com/vimg/5a3b90ba882e5160.webp",
    "alt": "calm",
    "sv": "s1",
    "fmt": [
@@ -30549,20 +30515,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bbf840a6c7c52659",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "calmly#adv": {
@@ -32628,8 +32591,8 @@
    "repo": "m4"
   },
   "carry-on#adj": {
-   "h": "55932d4bda78a57e",
-   "url": "https://media.lexkite.com/vimg/55932d4bda78a57e.webp",
+   "h": "7174ab2a6c61bac0",
+   "url": "https://media.lexkite.com/vimg/7174ab2a6c61bac0.webp",
    "alt": "carry-on",
    "sv": "s1",
    "fmt": [
@@ -32641,17 +32604,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.263,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "f196c369944bc5cc",
-   "at": "2026-10-28",
-   "b": "40656848274",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "carrying capacity#n": {
@@ -32799,8 +32758,8 @@
    }
   },
   "cartoon#n": {
-   "h": "74f3853b51223489",
-   "url": "https://media.lexkite.com/vimg/74f3853b51223489.webp",
+   "h": "2d60277ead6c8758",
+   "url": "https://media.lexkite.com/vimg/2d60277ead6c8758.webp",
    "alt": "cartoon",
    "sv": "s1",
    "fmt": [
@@ -32812,17 +32771,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e1699eb6c9c91a89",
-   "at": "2026-11-03",
-   "b": "41615420488",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "cartridge#n": {
@@ -33323,8 +33278,8 @@
    "repo": "m4"
   },
   "catastrophe#n": {
-   "h": "93ea03fe811767cb",
-   "url": "https://media.lexkite.com/vimg/93ea03fe811767cb.webp",
+   "h": "903d60e20d4f018a",
+   "url": "https://media.lexkite.com/vimg/903d60e20d4f018a.webp",
    "alt": "catastrophe",
    "sv": "s1",
    "fmt": [
@@ -33332,20 +33287,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b82b270b4bda9595",
-   "at": "2026-10-26",
-   "b": "40290059316",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "catch sight of#phr": {
@@ -35123,8 +35075,8 @@
    "repo": "m4"
   },
   "chancellor#n": {
-   "h": "160216206ed8cae8",
-   "url": "https://media.lexkite.com/vimg/160216206ed8cae8.webp",
+   "h": "bb1a80c9bded52ee",
+   "url": "https://media.lexkite.com/vimg/bb1a80c9bded52ee.webp",
    "alt": "chancellor",
    "sv": "s1",
    "fmt": [
@@ -35132,20 +35084,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b1f38f4ca85c0ccd",
-   "at": "2026-11-03",
-   "b": "41615420488",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "change#v": {
@@ -35198,8 +35147,8 @@
    "repo": "m4"
   },
   "channel#n": {
-   "h": "031705db1464cc4d",
-   "url": "https://media.lexkite.com/vimg/031705db1464cc4d.webp",
+   "h": "bbcd36d97050c36d",
+   "url": "https://media.lexkite.com/vimg/bbcd36d97050c36d.webp",
    "alt": "channel",
    "sv": "s1",
    "fmt": [
@@ -35207,20 +35156,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ebbe94c5d094c8c9",
-   "at": "2026-10-29",
-   "b": "40817891210",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "chaos#n": {
@@ -35622,8 +35568,8 @@
    "repo": "m4"
   },
   "chat#v": {
-   "h": "d36d25d52a87f006",
-   "url": "https://media.lexkite.com/vimg/d36d25d52a87f006.webp",
+   "h": "f31cd740bc0bcef6",
+   "url": "https://media.lexkite.com/vimg/f31cd740bc0bcef6.webp",
    "alt": "chat",
    "sv": "s1",
    "fmt": [
@@ -35631,20 +35577,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.263,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "98f8c385eac21d2f",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "chatbot#n": {
@@ -41931,8 +41874,8 @@
    "repo": "m4"
   },
   "comment#n": {
-   "h": "e73ff78ac6ef0f5b",
-   "url": "https://media.lexkite.com/vimg/e73ff78ac6ef0f5b.webp",
+   "h": "12ad1bc35352db8a",
+   "url": "https://media.lexkite.com/vimg/12ad1bc35352db8a.webp",
    "alt": "comment",
    "sv": "s1",
    "fmt": [
@@ -41940,20 +41883,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "98c0b596cae36b1d",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "comment#v": {
@@ -47316,8 +47256,8 @@
    "repo": "m4"
   },
   "construction site#n": {
-   "h": "a2a7b88447bb5e20",
-   "url": "https://media.lexkite.com/vimg/a2a7b88447bb5e20.webp",
+   "h": "e5be8b500ab9fad5",
+   "url": "https://media.lexkite.com/vimg/e5be8b500ab9fad5.webp",
    "alt": "construction site",
    "sv": "s1",
    "fmt": [
@@ -47329,17 +47269,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bec1c13e913ed0d1",
-   "at": "2026-10-29",
-   "b": "40817891210",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "construction#n": {
@@ -47449,8 +47385,8 @@
    "repo": "m4"
   },
   "consultancy#n": {
-   "h": "d7883afc7adc9dcf",
-   "url": "https://media.lexkite.com/vimg/d7883afc7adc9dcf.webp",
+   "h": "4de5d033c3a2be46",
+   "url": "https://media.lexkite.com/vimg/4de5d033c3a2be46.webp",
    "alt": "consultancy",
    "sv": "s1",
    "fmt": [
@@ -47458,20 +47394,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b9d8c4b787c0c467",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "consultant#n": {
@@ -47687,8 +47620,8 @@
    "repo": "m4"
   },
   "contact#n": {
-   "h": "00b36533ebbbd94e",
-   "url": "https://media.lexkite.com/vimg/00b36533ebbbd94e.webp",
+   "h": "cb719ba0aae5b932",
+   "url": "https://media.lexkite.com/vimg/cb719ba0aae5b932.webp",
    "alt": "contact",
    "sv": "s1",
    "fmt": [
@@ -47700,17 +47633,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.263,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bdf0954ec309f825",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "contactless payment#n": {
@@ -49765,8 +49694,8 @@
    "repo": "m4"
   },
   "cool#adj": {
-   "h": "ba6b937bce71275d",
-   "url": "https://media.lexkite.com/vimg/ba6b937bce71275d.webp",
+   "h": "1b99776ffc788065",
+   "url": "https://media.lexkite.com/vimg/1b99776ffc788065.webp",
    "alt": "cool",
    "sv": "s1",
    "fmt": [
@@ -49774,20 +49703,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "93edec966231496c",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "cooler#n": {
@@ -52730,8 +52656,8 @@
    "repo": "m4"
   },
   "cover#v": {
-   "h": "216d71f97c935931",
-   "url": "https://media.lexkite.com/vimg/216d71f97c935931.webp",
+   "h": "5148e115f7617923",
+   "url": "https://media.lexkite.com/vimg/5148e115f7617923.webp",
    "alt": "cover",
    "sv": "s1",
    "fmt": [
@@ -52743,17 +52669,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bb6acc1595c041bf",
-   "at": "2026-10-29",
-   "b": "40897839512",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "coverage#n": {
@@ -55209,8 +55131,8 @@
    "repo": "m4"
   },
   "currency exchange#n": {
-   "h": "bbf281de00d194bb",
-   "url": "https://media.lexkite.com/vimg/bbf281de00d194bb.webp",
+   "h": "384f88417e0c7529",
+   "url": "https://media.lexkite.com/vimg/384f88417e0c7529.webp",
    "alt": "currency exchange",
    "sv": "s1",
    "fmt": [
@@ -55218,20 +55140,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "9e9ce1a552c26a73",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "currency#n": {
@@ -56281,8 +56200,8 @@
    "repo": "m4"
   },
   "cyclical#adj": {
-   "h": "2ad5241383d62ad5",
-   "url": "https://media.lexkite.com/vimg/2ad5241383d62ad5.webp",
+   "h": "79d8af95c9242973",
+   "url": "https://media.lexkite.com/vimg/79d8af95c9242973.webp",
    "alt": "cyclical",
    "sv": "s1",
    "fmt": [
@@ -56294,17 +56213,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "dbd846f1b507c443",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "cyclist#n": {
@@ -61105,8 +61020,8 @@
    "repo": "m4"
   },
   "department#n": {
-   "h": "f55f0ad7dd23855d",
-   "url": "https://media.lexkite.com/vimg/f55f0ad7dd23855d.webp",
+   "h": "1d4d7b6ff405ffff",
+   "url": "https://media.lexkite.com/vimg/1d4d7b6ff405ffff.webp",
    "alt": "department",
    "sv": "s1",
    "fmt": [
@@ -61118,17 +61033,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.263,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "eeb1934cd14c916e",
-   "at": "2026-11-07",
-   "b": "42365118590",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "departure gate#n": {
@@ -64562,8 +64473,8 @@
    "repo": "m4"
   },
   "diligence#n": {
-   "h": "e0416886e507ae7d",
-   "url": "https://media.lexkite.com/vimg/e0416886e507ae7d.webp",
+   "h": "17632f25785dca5c",
+   "url": "https://media.lexkite.com/vimg/17632f25785dca5c.webp",
    "alt": "diligence",
    "sv": "s1",
    "fmt": [
@@ -64571,20 +64482,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e5e516c8ee989a49",
-   "at": "2026-10-30",
-   "b": "41021238560",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "diligently#adv": {
@@ -65167,8 +65075,8 @@
    "repo": "m4"
   },
   "dirty#adj": {
-   "h": "0d55b5b29ac13018",
-   "url": "https://media.lexkite.com/vimg/0d55b5b29ac13018.webp",
+   "h": "71cc021261d9dc1b",
+   "url": "https://media.lexkite.com/vimg/71cc021261d9dc1b.webp",
    "alt": "dirty",
    "sv": "s1",
    "fmt": [
@@ -65176,20 +65084,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 4
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e6879d5aca85d849",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "disability#n": {
@@ -66009,8 +65914,8 @@
    "repo": "m4"
   },
   "discover#v": {
-   "h": "449ea25bd0a1cf3e",
-   "url": "https://media.lexkite.com/vimg/449ea25bd0a1cf3e.webp",
+   "h": "3be9c9243b8eeb59",
+   "url": "https://media.lexkite.com/vimg/3be9c9243b8eeb59.webp",
    "alt": "discover",
    "sv": "s1",
    "fmt": [
@@ -66022,17 +65927,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ece4076e901bd29b",
-   "at": "2026-10-28",
-   "b": "40626212543",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "discovery#n": {
@@ -66481,8 +66382,8 @@
    "repo": "m4"
   },
   "dishwasher#n": {
-   "h": "daa2d3497170e7d9",
-   "url": "https://media.lexkite.com/vimg/daa2d3497170e7d9.webp",
+   "h": "9c488dd2210dbabc",
+   "url": "https://media.lexkite.com/vimg/9c488dd2210dbabc.webp",
    "alt": "dishwasher",
    "sv": "s1",
    "fmt": [
@@ -66494,17 +66395,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "eaf2854f950d948d",
-   "at": "2026-12-04",
-   "b": "47259756120",
+   "at": "2026-12-16",
    "repo": "m4",
    "photo": {
     "h": "2884015698a62052",
@@ -68569,8 +68466,8 @@
    "repo": "m4"
   },
   "documentary#n": {
-   "h": "fbbad355c9bf4220",
-   "url": "https://media.lexkite.com/vimg/fbbad355c9bf4220.webp",
+   "h": "0b987f3d73e37199",
+   "url": "https://media.lexkite.com/vimg/0b987f3d73e37199.webp",
    "alt": "documentary",
    "sv": "s1",
    "fmt": [
@@ -68582,17 +68479,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "8512d555f2ad1d6a",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "documentation#n": {
@@ -73778,8 +73671,8 @@
    "repo": "m4"
   },
   "effort#n": {
-   "h": "cccfa69045df1e0e",
-   "url": "https://media.lexkite.com/vimg/cccfa69045df1e0e.webp",
+   "h": "ac1284a59eeb43e3",
+   "url": "https://media.lexkite.com/vimg/ac1284a59eeb43e3.webp",
    "alt": "effort",
    "sv": "s1",
    "fmt": [
@@ -73787,20 +73680,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b9f0462fd0ce9991",
-   "at": "2026-10-28",
-   "b": "40656848274",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "effortless#adj": {
@@ -76032,8 +75922,8 @@
    "repo": "m4"
   },
   "employment#n": {
-   "h": "337af9c07cc90368",
-   "url": "https://media.lexkite.com/vimg/337af9c07cc90368.webp",
+   "h": "ffa2bd48c05faf32",
+   "url": "https://media.lexkite.com/vimg/ffa2bd48c05faf32.webp",
    "alt": "employment",
    "sv": "s1",
    "fmt": [
@@ -76041,20 +75931,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b7e38a56c93c60c9",
-   "at": "2026-10-28",
-   "b": "40656848274",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "empower#v": {
@@ -78605,8 +78492,8 @@
    "repo": "m4"
   },
   "environment#n": {
-   "h": "7b4a8fa9fa78cdb5",
-   "url": "https://media.lexkite.com/vimg/7b4a8fa9fa78cdb5.webp",
+   "h": "08c3c76b93e5ec81",
+   "url": "https://media.lexkite.com/vimg/08c3c76b93e5ec81.webp",
    "alt": "environment",
    "sv": "s1",
    "fmt": [
@@ -78614,20 +78501,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b9b94096846acf4f",
-   "at": "2026-10-29",
-   "b": "40817891210",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "environmental degradation#collocation": {
@@ -79741,8 +79625,8 @@
    "repo": "m4"
   },
   "escalator#n": {
-   "h": "3fd2b67a42f1a4c5",
-   "url": "https://media.lexkite.com/vimg/3fd2b67a42f1a4c5.webp",
+   "h": "a3ba41cc8b50ac55",
+   "url": "https://media.lexkite.com/vimg/a3ba41cc8b50ac55.webp",
    "alt": "escalator",
    "sv": "s1",
    "fmt": [
@@ -79754,17 +79638,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "eaca9a35e53b4258",
-   "at": "2026-11-03",
-   "b": "41615420488",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "escape#n": {
@@ -83014,8 +82894,8 @@
    "repo": "m4"
   },
   "experience#n": {
-   "h": "45265a75ea72e139",
-   "url": "https://media.lexkite.com/vimg/45265a75ea72e139.webp",
+   "h": "38e3281303fc267a",
+   "url": "https://media.lexkite.com/vimg/38e3281303fc267a.webp",
    "alt": "experience",
    "sv": "s1",
    "fmt": [
@@ -83023,20 +82903,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b892c658c74f969c",
-   "at": "2026-10-28",
-   "b": "40626212543",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "experiential marketing#n": {
@@ -83485,8 +83362,8 @@
    "repo": "m4"
   },
   "explosion#n": {
-   "h": "ad9aeea7f0eff1c7",
-   "url": "https://media.lexkite.com/vimg/ad9aeea7f0eff1c7.webp",
+   "h": "290153e250c5fbcd",
+   "url": "https://media.lexkite.com/vimg/290153e250c5fbcd.webp",
    "alt": "explosion",
    "sv": "s1",
    "fmt": [
@@ -83498,17 +83375,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ebb4a64a942dd91a",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "explosive#adj": {
@@ -86130,8 +86003,8 @@
    "repo": "m4"
   },
   "farewell#n": {
-   "h": "aec02e978ad9a836",
-   "url": "https://media.lexkite.com/vimg/aec02e978ad9a836.webp",
+   "h": "a18d55c5562ced71",
+   "url": "https://media.lexkite.com/vimg/a18d55c5562ced71.webp",
    "alt": "farewell",
    "sv": "s1",
    "fmt": [
@@ -86139,20 +86012,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bee1b4614b9ac98c",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "farm#n": {
@@ -87492,8 +87362,8 @@
    "repo": "m4"
   },
   "fever#n": {
-   "h": "5d4dcbc1416daf95",
-   "url": "https://media.lexkite.com/vimg/5d4dcbc1416daf95.webp",
+   "h": "698258e326e09717",
+   "url": "https://media.lexkite.com/vimg/698258e326e09717.webp",
    "alt": "fever",
    "sv": "s1",
    "fmt": [
@@ -87505,17 +87375,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ea8d857a943394d6",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "fiber#n": {
@@ -88346,8 +88212,8 @@
    "repo": "m4"
   },
   "financial#adj": {
-   "h": "8a4ba7fd8af9cf92",
-   "url": "https://media.lexkite.com/vimg/8a4ba7fd8af9cf92.webp",
+   "h": "2d720239956686fb",
+   "url": "https://media.lexkite.com/vimg/2d720239956686fb.webp",
    "alt": "financial",
    "sv": "s1",
    "fmt": [
@@ -88355,20 +88221,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bec8e5378696c286",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "financially#adv": {
@@ -93853,8 +93716,8 @@
    "repo": "m4"
   },
   "frighten#v": {
-   "h": "ac0af4b4f06f55ac",
-   "url": "https://media.lexkite.com/vimg/ac0af4b4f06f55ac.webp",
+   "h": "56390848cca8dea4",
+   "url": "https://media.lexkite.com/vimg/56390848cca8dea4.webp",
    "alt": "frighten",
    "sv": "s1",
    "fmt": [
@@ -93866,17 +93729,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "eb99b4e084a3c367",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "fringe#n": {
@@ -95867,8 +95726,8 @@
    "repo": "m4"
   },
   "gasoline#n": {
-   "h": "47b3147dade0ba24",
-   "url": "https://media.lexkite.com/vimg/47b3147dade0ba24.webp",
+   "h": "9bbe272cf06d8315",
+   "url": "https://media.lexkite.com/vimg/9bbe272cf06d8315.webp",
    "alt": "gasoline",
    "sv": "s1",
    "fmt": [
@@ -95876,20 +95735,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ff989067e054c953",
-   "at": "2026-10-30",
-   "b": "41064657720",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "gate#n": {
@@ -96529,8 +96385,8 @@
    "repo": "m4"
   },
   "generous#adj": {
-   "h": "8b2605f6c9521520",
-   "url": "https://media.lexkite.com/vimg/8b2605f6c9521520.webp",
+   "h": "38b2d65a352f3510",
+   "url": "https://media.lexkite.com/vimg/38b2d65a352f3510.webp",
    "alt": "generous",
    "sv": "s1",
    "fmt": [
@@ -96538,20 +96394,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bcb8f243c542e647",
-   "at": "2026-10-28",
-   "b": "40656848274",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "generously#adv": {
@@ -100358,8 +100211,8 @@
    "repo": "m4"
   },
   "gratitude#n": {
-   "h": "f06f4a7bc2ba4590",
-   "url": "https://media.lexkite.com/vimg/f06f4a7bc2ba4590.webp",
+   "h": "81779eacf43c08fb",
+   "url": "https://media.lexkite.com/vimg/81779eacf43c08fb.webp",
    "alt": "gratitude",
    "sv": "s1",
    "fmt": [
@@ -100367,20 +100220,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "db86b1e4b0c34e4b",
-   "at": "2026-11-04",
-   "b": "41821221567",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "gratuity#n": {
@@ -101359,8 +101209,8 @@
    "repo": "m4"
   },
   "group work#n": {
-   "h": "522e70564df28100",
-   "url": "https://media.lexkite.com/vimg/522e70564df28100.webp",
+   "h": "636a11c1ad06202f",
+   "url": "https://media.lexkite.com/vimg/636a11c1ad06202f.webp",
    "alt": "group work",
    "sv": "s1",
    "fmt": [
@@ -101368,20 +101218,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "a9ade2c29f1f6818",
-   "at": "2026-10-28",
-   "b": "40656848274",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "group#n": {
@@ -112007,8 +111854,8 @@
    "repo": "m4"
   },
   "ill#adj": {
-   "h": "628ed1d579c4b1b2",
-   "url": "https://media.lexkite.com/vimg/628ed1d579c4b1b2.webp",
+   "h": "e98d2cf8db5bf388",
+   "url": "https://media.lexkite.com/vimg/e98d2cf8db5bf388.webp",
    "alt": "ill",
    "sv": "s1",
    "fmt": [
@@ -112016,20 +111863,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b99ee0c0678f3718",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "illegal#adj": {
@@ -113305,8 +113149,8 @@
    "repo": "m4"
   },
   "import#v": {
-   "h": "1457e8da31126fe5",
-   "url": "https://media.lexkite.com/vimg/1457e8da31126fe5.webp",
+   "h": "a288ffdc9a5a6147",
+   "url": "https://media.lexkite.com/vimg/a288ffdc9a5a6147.webp",
    "alt": "import",
    "sv": "s1",
    "fmt": [
@@ -113318,17 +113162,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bee28578699dd0b0",
-   "at": "2026-10-30",
-   "b": "41064657720",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "importance#n": {
@@ -117871,8 +117711,8 @@
    "repo": "m4"
   },
   "information centre#n": {
-   "h": "890bb8de3de8be40",
-   "url": "https://media.lexkite.com/vimg/890bb8de3de8be40.webp",
+   "h": "21121c4d63a96453",
+   "url": "https://media.lexkite.com/vimg/21121c4d63a96453.webp",
    "alt": "information centre",
    "sv": "s1",
    "fmt": [
@@ -117880,20 +117720,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "aedd32859b34c383",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "information system#n": {
@@ -119267,8 +119104,8 @@
    "repo": "m4"
   },
   "insect#n": {
-   "h": "9e7d288981a018c4",
-   "url": "https://media.lexkite.com/vimg/9e7d288981a018c4.webp",
+   "h": "30921726955c31df",
+   "url": "https://media.lexkite.com/vimg/30921726955c31df.webp",
    "alt": "insect",
    "sv": "s1",
    "fmt": [
@@ -119280,17 +119117,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e63c87cb923819c7",
-   "at": "2026-10-29",
-   "b": "40897839512",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "inseparable#adj": {
@@ -121937,8 +121770,8 @@
    "repo": "m4"
   },
   "interpreter#n": {
-   "h": "39920e1686ca26bf",
-   "url": "https://media.lexkite.com/vimg/39920e1686ca26bf.webp",
+   "h": "94105cf54a66f4e6",
+   "url": "https://media.lexkite.com/vimg/94105cf54a66f4e6.webp",
    "alt": "interpreter",
    "sv": "s1",
    "fmt": [
@@ -121946,20 +121779,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "f280add03f8a7af0",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "interrogate#v": {
@@ -123992,8 +123822,8 @@
    "repo": "m4"
   },
   "issue#n": {
-   "h": "f12e593ceec27d66",
-   "url": "https://media.lexkite.com/vimg/f12e593ceec27d66.webp",
+   "h": "4d24c2a9bc1032ec",
+   "url": "https://media.lexkite.com/vimg/4d24c2a9bc1032ec.webp",
    "alt": "issue",
    "sv": "s1",
    "fmt": [
@@ -124005,17 +123835,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "dac8b53da4324976",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "issue#v": {
@@ -127709,8 +127535,8 @@
    "repo": "m4"
   },
   "lake#n": {
-   "h": "8e0176e9f5d5a452",
-   "url": "https://media.lexkite.com/vimg/8e0176e9f5d5a452.webp",
+   "h": "3e500199246c3986",
+   "url": "https://media.lexkite.com/vimg/3e500199246c3986.webp",
    "alt": "lake",
    "sv": "s1",
    "fmt": [
@@ -127718,20 +127544,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ab80f46fb43dd04a",
-   "at": "2026-12-04",
-   "b": "47259756120",
+   "at": "2026-12-16",
    "repo": "m4",
    "photo": {
     "h": "df747d3699d1ec4a",
@@ -128882,8 +128705,8 @@
    "repo": "m4"
   },
   "law#n": {
-   "h": "910ba06c06f1f5c4",
-   "url": "https://media.lexkite.com/vimg/910ba06c06f1f5c4.webp",
+   "h": "4be418bc22e3300c",
+   "url": "https://media.lexkite.com/vimg/4be418bc22e3300c.webp",
    "alt": "law",
    "sv": "s1",
    "fmt": [
@@ -128891,20 +128714,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "8addfcc2e5b4b011",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "lawmaker#n": {
@@ -129956,8 +129776,8 @@
    "repo": "m4"
   },
   "leather#n": {
-   "h": "d7f54e310d508e72",
-   "url": "https://media.lexkite.com/vimg/d7f54e310d508e72.webp",
+   "h": "ea9236ba9cbe6be1",
+   "url": "https://media.lexkite.com/vimg/ea9236ba9cbe6be1.webp",
    "alt": "leather",
    "sv": "s1",
    "fmt": [
@@ -129969,17 +129789,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "abfe81568525f4e0",
-   "at": "2026-11-06",
-   "b": "42149329324",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "leave a message#phrase": {
@@ -130851,8 +130667,8 @@
    "repo": "m4"
   },
   "lend#v": {
-   "h": "3d4551c5108a8e71",
-   "url": "https://media.lexkite.com/vimg/3d4551c5108a8e71.webp",
+   "h": "295fb0209f029142",
+   "url": "https://media.lexkite.com/vimg/295fb0209f029142.webp",
    "alt": "lend",
    "sv": "s1",
    "fmt": [
@@ -130860,20 +130676,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ded2a12da5c1487e",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "lender#n": {
@@ -135281,8 +135094,8 @@
    "repo": "m4"
   },
   "lunchtime#n": {
-   "h": "3e811a45be81d604",
-   "url": "https://media.lexkite.com/vimg/3e811a45be81d604.webp",
+   "h": "3358a970df2c2648",
+   "url": "https://media.lexkite.com/vimg/3358a970df2c2648.webp",
    "alt": "lunchtime",
    "sv": "s1",
    "fmt": [
@@ -135290,20 +135103,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "cabfc9a1b685a50c",
-   "at": "2026-10-28",
-   "b": "40626212543",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "lung#n": {
@@ -135436,8 +135246,8 @@
    "repo": "m4"
   },
   "ma'am#n": {
-   "h": "6c9de77047272256",
-   "url": "https://media.lexkite.com/vimg/6c9de77047272256.webp",
+   "h": "4ec5d7ee28fecf49",
+   "url": "https://media.lexkite.com/vimg/4ec5d7ee28fecf49.webp",
    "alt": "ma'am",
    "sv": "s1",
    "fmt": [
@@ -135449,17 +135259,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "eb9e85a1b4b4c24b",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "maceration#n": {
@@ -136679,8 +136485,8 @@
    "repo": "m4"
   },
   "mall#n": {
-   "h": "7d592e55bf0d80df",
-   "url": "https://media.lexkite.com/vimg/7d592e55bf0d80df.webp",
+   "h": "6c65a9272737f7f5",
+   "url": "https://media.lexkite.com/vimg/6c65a9272737f7f5.webp",
    "alt": "mall",
    "sv": "s1",
    "fmt": [
@@ -136692,17 +136498,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b68cc9378c99326e",
-   "at": "2026-12-04",
-   "b": "47259756120",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "malleable#adj": {
@@ -137232,8 +137034,8 @@
    "repo": "m4"
   },
   "manner#n": {
-   "h": "f72ff5877d501b3d",
-   "url": "https://media.lexkite.com/vimg/f72ff5877d501b3d.webp",
+   "h": "2d8210eaeae263d9",
+   "url": "https://media.lexkite.com/vimg/2d8210eaeae263d9.webp",
    "alt": "manner",
    "sv": "s1",
    "fmt": [
@@ -137241,20 +137043,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "fada61a5a54ac16a",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "manpower#n": {
@@ -138581,8 +138380,8 @@
    "repo": "m4"
   },
   "material#n": {
-   "h": "b8f6b2b5909eba35",
-   "url": "https://media.lexkite.com/vimg/b8f6b2b5909eba35.webp",
+   "h": "5a838442eed49cc2",
+   "url": "https://media.lexkite.com/vimg/5a838442eed49cc2.webp",
    "alt": "material",
    "sv": "s1",
    "fmt": [
@@ -138590,20 +138389,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "f39486cba7c98c98",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "materialistic#adj": {
@@ -139059,8 +138855,8 @@
    "repo": "m4"
   },
   "may#v": {
-   "h": "3f5b15dc0919fb1c",
-   "url": "https://media.lexkite.com/vimg/3f5b15dc0919fb1c.webp",
+   "h": "c8172fb519203586",
+   "url": "https://media.lexkite.com/vimg/c8172fb519203586.webp",
    "alt": "may",
    "sv": "s1",
    "fmt": [
@@ -139068,20 +138864,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "a27e7d8484a4f4d9",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "mayor#n": {
@@ -139298,8 +139091,8 @@
    "repo": "m4"
   },
   "measure#v": {
-   "h": "9f7d25cf948c94a6",
-   "url": "https://media.lexkite.com/vimg/9f7d25cf948c94a6.webp",
+   "h": "6eb02f45dd3f84fe",
+   "url": "https://media.lexkite.com/vimg/6eb02f45dd3f84fe.webp",
    "alt": "measure",
    "sv": "s1",
    "fmt": [
@@ -139307,20 +139100,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "f893b4e1e2878786",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "measurement#n": {
@@ -139743,8 +139533,8 @@
    "repo": "m4"
   },
   "medicine#n": {
-   "h": "0fc22d17ba008fd6",
-   "url": "https://media.lexkite.com/vimg/0fc22d17ba008fd6.webp",
+   "h": "07005cec19b3b22e",
+   "url": "https://media.lexkite.com/vimg/07005cec19b3b22e.webp",
    "alt": "medicine",
    "sv": "s1",
    "fmt": [
@@ -139752,20 +139542,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ecf187964a969a61",
-   "at": "2026-10-31",
-   "b": "41205453283",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "medieval#adj": {
@@ -141030,8 +140817,8 @@
    "repo": "m4"
   },
   "messenger#n": {
-   "h": "cebfce7ad7cc798a",
-   "url": "https://media.lexkite.com/vimg/cebfce7ad7cc798a.webp",
+   "h": "7de4f850e32e998d",
+   "url": "https://media.lexkite.com/vimg/7de4f850e32e998d.webp",
    "alt": "messenger",
    "sv": "s1",
    "fmt": [
@@ -141039,20 +140826,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bee0b403e6836b69",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "metabolism#n": {
@@ -143653,8 +143437,8 @@
    "repo": "m4"
   },
   "mistake#n": {
-   "h": "d46056d488b3ffa0",
-   "url": "https://media.lexkite.com/vimg/d46056d488b3ffa0.webp",
+   "h": "a9e6670562374bcb",
+   "url": "https://media.lexkite.com/vimg/a9e6670562374bcb.webp",
    "alt": "mistake",
    "sv": "s1",
    "fmt": [
@@ -143666,17 +143450,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "a6b067669913cbcc",
-   "at": "2026-11-03",
-   "b": "41615420488",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "mister#n": {
@@ -143943,8 +143723,8 @@
    "repo": "m4"
   },
   "mixture#n": {
-   "h": "35d8b80bd85a321f",
-   "url": "https://media.lexkite.com/vimg/35d8b80bd85a321f.webp",
+   "h": "7f2985d4562a0758",
+   "url": "https://media.lexkite.com/vimg/7f2985d4562a0758.webp",
    "alt": "mixture",
    "sv": "s1",
    "fmt": [
@@ -143956,17 +143736,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "eca5c11b9af0971a",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "mobile#adj": {
@@ -145633,8 +145409,8 @@
    "repo": "m4"
   },
   "moss#n": {
-   "h": "e322a7d76b7f03f2",
-   "url": "https://media.lexkite.com/vimg/e322a7d76b7f03f2.webp",
+   "h": "947245ea1fbb822b",
+   "url": "https://media.lexkite.com/vimg/947245ea1fbb822b.webp",
    "alt": "moss",
    "sv": "s1",
    "fmt": [
@@ -145646,17 +145422,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ee80954e5ab56cd2",
-   "at": "2026-11-03",
-   "b": "41615420488",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "most#adv": {
@@ -146725,8 +146497,8 @@
    }
   },
   "music#n": {
-   "h": "8102156d7ccd0241",
-   "url": "https://media.lexkite.com/vimg/8102156d7ccd0241.webp",
+   "h": "9058d09e4893c964",
+   "url": "https://media.lexkite.com/vimg/9058d09e4893c964.webp",
    "alt": "music",
    "sv": "s1",
    "fmt": [
@@ -146738,17 +146510,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "a7f0d80f8909dcda",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "musical#adj": {
@@ -148650,8 +148418,8 @@
    "repo": "m4"
   },
   "necklace#n": {
-   "h": "0c73e521e821a97d",
-   "url": "https://media.lexkite.com/vimg/0c73e521e821a97d.webp",
+   "h": "044020958bc86fa6",
+   "url": "https://media.lexkite.com/vimg/044020958bc86fa6.webp",
    "alt": "necklace",
    "sv": "s1",
    "fmt": [
@@ -148659,20 +148427,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b034cbf3c38b89c3",
-   "at": "2026-12-04",
-   "b": "47259756120",
+   "at": "2026-12-16",
    "repo": "m4",
    "photo": {
     "h": "ab989a420acc68e2",
@@ -149371,8 +149136,8 @@
    "repo": "m4"
   },
   "nervous#adj": {
-   "h": "e99149134f8ecd34",
-   "url": "https://media.lexkite.com/vimg/e99149134f8ecd34.webp",
+   "h": "93850ed414f5f771",
+   "url": "https://media.lexkite.com/vimg/93850ed414f5f771.webp",
    "alt": "nervous",
    "sv": "s1",
    "fmt": [
@@ -149380,20 +149145,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bcb04b832acdcccd",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "nest#n": {
@@ -153246,8 +153008,8 @@
    "repo": "m4"
   },
   "occur#v": {
-   "h": "e874d5d867146ab3",
-   "url": "https://media.lexkite.com/vimg/e874d5d867146ab3.webp",
+   "h": "0202d46c80bd24eb",
+   "url": "https://media.lexkite.com/vimg/0202d46c80bd24eb.webp",
    "alt": "occur",
    "sv": "s1",
    "fmt": [
@@ -153255,20 +153017,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ee03107cef83de18",
-   "at": "2026-10-29",
-   "b": "40817891210",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "occurrence#n": {
@@ -154989,8 +154748,8 @@
    "repo": "m4"
   },
   "online#adj": {
-   "h": "3768081aff6b2243",
-   "url": "https://media.lexkite.com/vimg/3768081aff6b2243.webp",
+   "h": "552323c3eb7855fe",
+   "url": "https://media.lexkite.com/vimg/552323c3eb7855fe.webp",
    "alt": "online",
    "sv": "s1",
    "fmt": [
@@ -155002,17 +154761,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e6a19a5ac93d4ae2",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "only#adj": {
@@ -160425,8 +160180,8 @@
    "repo": "m4"
   },
   "pair#n": {
-   "h": "3d4242c902d03aec",
-   "url": "https://media.lexkite.com/vimg/3d4242c902d03aec.webp",
+   "h": "abd3c6421da496bb",
+   "url": "https://media.lexkite.com/vimg/abd3c6421da496bb.webp",
    "alt": "pair",
    "sv": "s1",
    "fmt": [
@@ -160434,20 +160189,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "qwen/qwen3.8-27b",
-    "conf": 95,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b5e00f8b9fc2598c",
-   "at": "2026-10-24",
-   "b": "40093586113",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "pair#v": {
@@ -164944,8 +164696,8 @@
    "repo": "m4"
   },
   "perform#v": {
-   "h": "777971f216a1b027",
-   "url": "https://media.lexkite.com/vimg/777971f216a1b027.webp",
+   "h": "9ae43b960849ad10",
+   "url": "https://media.lexkite.com/vimg/9ae43b960849ad10.webp",
    "alt": "perform",
    "sv": "s1",
    "fmt": [
@@ -164953,20 +164705,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "98c64797b6583669",
-   "at": "2026-10-26",
-   "b": "40290059316",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "performance review#n": {
@@ -166520,8 +166269,8 @@
    "repo": "m4"
   },
   "petty#adj": {
-   "h": "794587c07e20fe24",
-   "url": "https://media.lexkite.com/vimg/794587c07e20fe24.webp",
+   "h": "ce0041f61429e5aa",
+   "url": "https://media.lexkite.com/vimg/ce0041f61429e5aa.webp",
    "alt": "petty",
    "sv": "s1",
    "fmt": [
@@ -166529,20 +166278,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.263,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "eaa5951a7261679c",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "phagocyte#n": {
@@ -175946,8 +175692,8 @@
    "repo": "m4"
   },
   "private#adj": {
-   "h": "afc198502caf9a7c",
-   "url": "https://media.lexkite.com/vimg/afc198502caf9a7c.webp",
+   "h": "50bd0a0d7724aab1",
+   "url": "https://media.lexkite.com/vimg/50bd0a0d7724aab1.webp",
    "alt": "private",
    "sv": "s1",
    "fmt": [
@@ -175959,17 +175705,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "fbbdc8c684c6c432",
-   "at": "2026-11-11",
-   "b": "42938997787",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "privatization#n": {
@@ -176053,8 +175795,8 @@
    "repo": "m4"
   },
   "prize#n": {
-   "h": "f84de5aa0c030084",
-   "url": "https://media.lexkite.com/vimg/f84de5aa0c030084.webp",
+   "h": "436fc94ad8dd0552",
+   "url": "https://media.lexkite.com/vimg/436fc94ad8dd0552.webp",
    "alt": "prize",
    "sv": "s1",
    "fmt": [
@@ -176062,20 +175804,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.26,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "beccc9c162878796",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "pro#n": {
@@ -176612,8 +176351,8 @@
    "repo": "m4"
   },
   "produce#v": {
-   "h": "b58c657e88fdc636",
-   "url": "https://media.lexkite.com/vimg/b58c657e88fdc636.webp",
+   "h": "2b5545682843483d",
+   "url": "https://media.lexkite.com/vimg/2b5545682843483d.webp",
    "alt": "produce",
    "sv": "s1",
    "fmt": [
@@ -176621,20 +176360,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.256,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b3b3c1699c46a68b",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "producer#n": {
@@ -177865,8 +177601,8 @@
    "repo": "m4"
   },
   "promote#v": {
-   "h": "bfc5691f6a0f7f83",
-   "url": "https://media.lexkite.com/vimg/bfc5691f6a0f7f83.webp",
+   "h": "15c9e237b3752bcc",
+   "url": "https://media.lexkite.com/vimg/15c9e237b3752bcc.webp",
    "alt": "promote",
    "sv": "s1",
    "fmt": [
@@ -177874,20 +177610,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ddaba504d6f3083c",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "promotion#n": {
@@ -184390,8 +184123,8 @@
    "repo": "m4"
   },
   "react#v": {
-   "h": "790a2c4cb75315ad",
-   "url": "https://media.lexkite.com/vimg/790a2c4cb75315ad.webp",
+   "h": "7d0d1affc55239fd",
+   "url": "https://media.lexkite.com/vimg/7d0d1affc55239fd.webp",
    "alt": "react",
    "sv": "s1",
    "fmt": [
@@ -184399,20 +184132,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "cba7ea60c03bb784",
-   "at": "2026-10-28",
-   "b": "40626212543",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "reactance#n": {
@@ -188035,8 +187765,8 @@
    "repo": "m4"
   },
   "registration card#n": {
-   "h": "20dd955db3350af5",
-   "url": "https://media.lexkite.com/vimg/20dd955db3350af5.webp",
+   "h": "61bcbac770b6ff87",
+   "url": "https://media.lexkite.com/vimg/61bcbac770b6ff87.webp",
    "alt": "registration card",
    "sv": "s1",
    "fmt": [
@@ -188044,20 +187774,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "dabcb0c10da5e1cd",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "registration#n": {
@@ -191352,8 +191079,8 @@
    "repo": "m4"
   },
   "represent#v": {
-   "h": "916468536a93c6d7",
-   "url": "https://media.lexkite.com/vimg/916468536a93c6d7.webp",
+   "h": "e2645ce8bb72f00b",
+   "url": "https://media.lexkite.com/vimg/e2645ce8bb72f00b.webp",
    "alt": "represent",
    "sv": "s1",
    "fmt": [
@@ -191361,20 +191088,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "a3e4ce269919a7cc",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "representation#n": {
@@ -196276,8 +196000,8 @@
    "repo": "m4"
   },
   "room service#n": {
-   "h": "4d7e11e044604f9d",
-   "url": "https://media.lexkite.com/vimg/4d7e11e044604f9d.webp",
+   "h": "a6ac6d29e66fdc04",
+   "url": "https://media.lexkite.com/vimg/a6ac6d29e66fdc04.webp",
    "alt": "room service",
    "sv": "s1",
    "fmt": [
@@ -196289,17 +196013,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bb96cd2d844ac947",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "room#n": {
@@ -198143,8 +197863,8 @@
    "repo": "m4"
   },
   "safe#adj": {
-   "h": "70cb767368da4cb1",
-   "url": "https://media.lexkite.com/vimg/70cb767368da4cb1.webp",
+   "h": "d0324f5384397879",
+   "url": "https://media.lexkite.com/vimg/d0324f5384397879.webp",
    "alt": "safe",
    "sv": "s1",
    "fmt": [
@@ -198152,20 +197872,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e9c66d32c4369a3a",
-   "at": "2026-10-28",
-   "b": "40626212543",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "safeguard#n": {
@@ -203227,8 +202944,8 @@
    "repo": "m4"
   },
   "separate#adj": {
-   "h": "b4e9a4aaf514b28c",
-   "url": "https://media.lexkite.com/vimg/b4e9a4aaf514b28c.webp",
+   "h": "9a2a739356255f85",
+   "url": "https://media.lexkite.com/vimg/9a2a739356255f85.webp",
    "alt": "separate",
    "sv": "s1",
    "fmt": [
@@ -203240,17 +202957,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b838c0c66fb7c4ca",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "separately#adv": {
@@ -208814,8 +208527,8 @@
    "repo": "m4"
   },
   "slow#adj": {
-   "h": "4273776e96bf8957",
-   "url": "https://media.lexkite.com/vimg/4273776e96bf8957.webp",
+   "h": "f413c377183080d8",
+   "url": "https://media.lexkite.com/vimg/f413c377183080d8.webp",
    "alt": "slow",
    "sv": "s1",
    "fmt": [
@@ -208823,20 +208536,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.256,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "a5e5960a929fda0d",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "slowdown#n": {
@@ -209769,8 +209479,8 @@
    "repo": "m4"
   },
   "sociable#adj": {
-   "h": "ec7d10c48c5ad71b",
-   "url": "https://media.lexkite.com/vimg/ec7d10c48c5ad71b.webp",
+   "h": "2b522e821cb98989",
+   "url": "https://media.lexkite.com/vimg/2b522e821cb98989.webp",
    "alt": "sociable",
    "sv": "s1",
    "fmt": [
@@ -209778,20 +209488,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "dacba1b4b443cb25",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "social cohesion#collocation": {
@@ -210542,8 +210249,8 @@
    "repo": "m4"
   },
   "solid#adj": {
-   "h": "6f7c2ef3d86e456a",
-   "url": "https://media.lexkite.com/vimg/6f7c2ef3d86e456a.webp",
+   "h": "33bcb76784c972bf",
+   "url": "https://media.lexkite.com/vimg/33bcb76784c972bf.webp",
    "alt": "solid",
    "sv": "s1",
    "fmt": [
@@ -210555,17 +210262,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.256,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bdb1c24f8d6d3034",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "solo#n": {
@@ -216654,8 +216357,8 @@
    "repo": "m4"
   },
   "straight#adj": {
-   "h": "e62110c5a5a2c4d1",
-   "url": "https://media.lexkite.com/vimg/e62110c5a5a2c4d1.webp",
+   "h": "2f9965c711a0203a",
+   "url": "https://media.lexkite.com/vimg/2f9965c711a0203a.webp",
    "alt": "straight",
    "sv": "s1",
    "fmt": [
@@ -216667,17 +216370,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.265,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "eac895353be2cc19",
-   "at": "2026-12-04",
-   "b": "47259756120",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "straight#adv": {
@@ -220089,8 +219788,8 @@
    "repo": "m4"
   },
   "summer#n": {
-   "h": "e1d91da9c45ff871",
-   "url": "https://media.lexkite.com/vimg/e1d91da9c45ff871.webp",
+   "h": "bdc32784623c4656",
+   "url": "https://media.lexkite.com/vimg/bdc32784623c4656.webp",
    "alt": "summer",
    "sv": "s1",
    "fmt": [
@@ -220098,20 +219797,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "ec38f142edb812ec",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "summit#n": {
@@ -221712,8 +221408,8 @@
    "repo": "m4"
   },
   "survey#n": {
-   "h": "bbb9d56eb9f20684",
-   "url": "https://media.lexkite.com/vimg/bbb9d56eb9f20684.webp",
+   "h": "dee52271ef704b74",
+   "url": "https://media.lexkite.com/vimg/dee52271ef704b74.webp",
    "alt": "survey",
    "sv": "s1",
    "fmt": [
@@ -221721,20 +221417,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "a7e6100ff9904f99",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "survival#n": {
@@ -222292,8 +221985,8 @@
    "repo": "m4"
   },
   "sweat#n": {
-   "h": "ae5e873840720c5a",
-   "url": "https://media.lexkite.com/vimg/ae5e873840720c5a.webp",
+   "h": "5424de8b8f152793",
+   "url": "https://media.lexkite.com/vimg/5424de8b8f152793.webp",
    "alt": "sweat",
    "sv": "s1",
    "fmt": [
@@ -222301,20 +221994,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "f2b34d52984c9bcc",
-   "at": "2026-10-31",
-   "b": "41205453283",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "sweater#n": {
@@ -225062,8 +224752,8 @@
    "repo": "m4"
   },
   "teacher training#n": {
-   "h": "04cf007fc4e5d02b",
-   "url": "https://media.lexkite.com/vimg/04cf007fc4e5d02b.webp",
+   "h": "5d22fe8b9e3a7939",
+   "url": "https://media.lexkite.com/vimg/5d22fe8b9e3a7939.webp",
    "alt": "teacher training",
    "sv": "s1",
    "fmt": [
@@ -225071,20 +224761,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.256,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b849c39596978fc4",
-   "at": "2026-11-02",
-   "b": "41348854493",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "teacher#n": {
@@ -228706,8 +228393,8 @@
    "repo": "m4"
   },
   "thick#adj": {
-   "h": "d5b65812d6eb0531",
-   "url": "https://media.lexkite.com/vimg/d5b65812d6eb0531.webp",
+   "h": "9d67e3571e4203f6",
+   "url": "https://media.lexkite.com/vimg/9d67e3571e4203f6.webp",
    "alt": "thick",
    "sv": "s1",
    "fmt": [
@@ -228719,17 +228406,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "bfb4c14bc22dd04b",
-   "at": "2026-10-28",
-   "b": "40626212543",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "thickness#n": {
@@ -230872,8 +230555,8 @@
    "repo": "m4"
   },
   "toe#n": {
-   "h": "825e042557ba001e",
-   "url": "https://media.lexkite.com/vimg/825e042557ba001e.webp",
+   "h": "d60959bc683f1937",
+   "url": "https://media.lexkite.com/vimg/d60959bc683f1937.webp",
    "alt": "toe",
    "sv": "s1",
    "fmt": [
@@ -230881,20 +230564,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.262,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "fca5e11a9560b6c3",
-   "at": "2026-11-05",
-   "b": "42005512750",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "toenail#n": {
@@ -233884,8 +233564,8 @@
    "repo": "m4"
   },
   "trash#n": {
-   "h": "7f027fcdfeb18bdb",
-   "url": "https://media.lexkite.com/vimg/7f027fcdfeb18bdb.webp",
+   "h": "713adbbb5174c456",
+   "url": "https://media.lexkite.com/vimg/713adbbb5174c456.webp",
    "alt": "trash",
    "sv": "s1",
    "fmt": [
@@ -233893,20 +233573,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.261,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b8b09148e7a7c64f",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "trauma#n": {
@@ -244668,8 +244345,8 @@
    "repo": "m4"
   },
   "vocabulary#n": {
-   "h": "4be59c1b4097036e",
-   "url": "https://media.lexkite.com/vimg/4be59c1b4097036e.webp",
+   "h": "b5065c8fbf0b8062",
+   "url": "https://media.lexkite.com/vimg/b5065c8fbf0b8062.webp",
    "alt": "vocabulary",
    "sv": "s1",
    "fmt": [
@@ -244681,17 +244358,13 @@
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.257,
-    "vision": "consensus:llama-4-scout-17b-16e-instruct+mistral-small-3.1-24b-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e2d2912d8d43bd1e",
-   "at": "2026-10-27",
-   "b": "40472935704",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "vocalist#n": {
@@ -245633,8 +245306,8 @@
    "repo": "m4"
   },
   "walk#v": {
-   "h": "5fd16f8689f07649",
-   "url": "https://media.lexkite.com/vimg/5fd16f8689f07649.webp",
+   "h": "32cb2adeb5c0c0ec",
+   "url": "https://media.lexkite.com/vimg/32cb2adeb5c0c0ec.webp",
    "alt": "walk",
    "sv": "s1",
    "fmt": [
@@ -245642,20 +245315,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.264,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 100,
-    "tries": 3
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "e2a2ccb69b49b686",
-   "at": "2026-12-04",
-   "b": "47259756120",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "walk-in clinic#n": {
@@ -247097,8 +246767,8 @@
    "repo": "m4"
   },
   "wear#v": {
-   "h": "df5bc40c661a1782",
-   "url": "https://media.lexkite.com/vimg/df5bc40c661a1782.webp",
+   "h": "d3876c1b837c605d",
+   "url": "https://media.lexkite.com/vimg/d3876c1b837c605d.webp",
    "alt": "wear",
    "sv": "s1",
    "fmt": [
@@ -247106,20 +246776,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.258,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 90,
-    "tries": 1
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "b09365cf9ab158cc",
-   "at": "2026-10-26",
-   "b": "40277982540",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "wearer#n": {
@@ -249207,8 +248874,8 @@
    }
   },
   "window shopping#n": {
-   "h": "df56604b65c0b4ab",
-   "url": "https://media.lexkite.com/vimg/df56604b65c0b4ab.webp",
+   "h": "a398e56f251fe22c",
+   "url": "https://media.lexkite.com/vimg/a398e56f251fe22c.webp",
    "alt": "window shopping",
    "sv": "s1",
    "fmt": [
@@ -249216,20 +248883,17 @@
     "avif"
    ],
    "kind": "scene",
+   "bg": "alpha",
    "src": {
     "tier": "ai",
     "lic": "own",
-    "by": "Lexkite"
+    "by": "Muse"
    },
    "q": {
-    "score": 0.259,
-    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "conf": 80,
-    "tries": 2
+    "score": 0,
+    "by": "owner"
    },
-   "ph": "a6f8be39911fd808",
-   "at": "2026-10-26",
-   "b": "40290059316",
+   "at": "2026-12-16",
    "repo": "m4"
   },
   "window#n": {
