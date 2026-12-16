@@ -506,8 +506,9 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
 { const { sb, ls } = env(); load(sb, 'web/js/target.js'); const T = sb.Target;
   ls.set('lk.pt', '1'); T.set('pt'); ok(T.enabled('pt') && T.cur() === 'pt' && T.avail().join() === 'en,pt', 'pt sẵn sàng (lộ trình ngày): cờ bật → người thường chọn được pt');
   ls.set('lk.fr', '1'); T.set('fr'); ok(T.enabled('fr') && T.cur() === 'fr' && T.avail().includes('fr'), 'fr sẵn sàng (W7, french-course.md): cờ bật → người thường chọn được fr');
-  ls.set('lk.ja', '1'); T.set('ja'); ok(T.enabled('ja') && T.cur() === 'en' && T.table('ja').ready === false, 'ja ready:false: cờ bật nhưng người thường không chọn được');
-  ls.set('lk.ko', '1'); T.set('ko'); ok(T.enabled('ko') && T.cur() === 'en' && T.table('ko').ready === false, 'ko ready:false: như ja');
+  ls.set('lk.ja', '1'); T.set('ja'); ok(T.enabled('ja') && T.cur() === 'ja' && T.homeOf('ja') === '#/practice/jad', 'ja sẵn sàng (16/12: lộ trình ngày jad): cờ bật → người thường chọn được ja');
+  ls.set('lk.ko', '1'); T.set('ko'); ok(T.enabled('ko') && T.cur() === 'ko' && T.homeOf('ko') === '#/practice/kod', 'ko sẵn sàng: như ja');
+  ls.set('lk.de', '1'); T.set('de'); ok(T.enabled('de') && T.cur() === 'en' && T.table('de').ready === false, 'de ready:false: cờ bật nhưng người thường không chọn được (de/zh/fi chưa đủ chuẩn)');
   ls.set('lk.adm', '1'); T.set('fr'); ok(T.cur() === 'fr' && T.avail().includes('fr') && T.homeOf('fr') === '#/practice/frd', 'quản trị chọn được fr → lộ trình ngày fr (W4, cùng engine es)');
   ls.set('lk.es', '1'); T.set('es'); ok(T.cur() === 'es', 'es ready → vẫn chọn được'); }
 

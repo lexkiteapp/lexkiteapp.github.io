@@ -411,7 +411,7 @@
   const runPicmatch = lazyGame('runPicmatch'), runCrossword = lazyGame('runCrossword');
 
   // ================= TRUNG TÂM LUYỆN TẬP =================
-  App.shellOn = tl => { try { return [true, 1, '1', 'true'].includes(JSON.parse(localStorage.getItem('lk.cfg')).v[tl + '_shell']); } catch (e) { return false; } }; // cờ cấu hình <tl>_shell: MẶC ĐỊNH TẮT (khung bài ko ẩn hoàn toàn)
+  App.shellOn = tl => { try { return ![false, 0, '0', 'false'].includes(JSON.parse(localStorage.getItem('lk.cfg')).v[tl + '_shell']); } catch (e) { return true; } }; // <tl>_shell='0' = tắt khẩn
   const espTL = tl => (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), tl));
   const MODES = {
     learn: { em: '🧠', get name() { return t('Học thông minh'); }, run: runLearn },
@@ -442,7 +442,8 @@
     jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) },
     jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) },
     kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) },
-    kod: { em: '📅', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('koday').then(() => App.koday && App.koday(q.get('d'))) }, ko: { em: '🇰🇷', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ko')) }, // ko: sau cờ ko_shell
+    jad: { em: '📅', name: '日本語', off: () => !App.shellOn('ja'), run: (src, q) => App.need('jaday').then(() => App.jaday && App.jaday(q.get('d'))) },
+    kod: { em: '📅', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('koday').then(() => App.koday && App.koday(q.get('d'))) }, ko: { em: '🇰🇷', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ko')) },
     ptx: { em: '🇧🇷', get name() { return t('Luyện định dạng Celpe-Bras'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'pt')) }, // luyện định dạng Celpe-Bras pt-BR (cùng exam-ui.js, bảng TX.pt; gói web/packs/tl/pt/drill)
   };
 
