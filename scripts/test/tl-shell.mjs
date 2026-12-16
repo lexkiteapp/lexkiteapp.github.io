@@ -41,11 +41,11 @@ const day = () => JSON.parse(w.localStorage.getItem('lk.ko.day') || '{}'), kos =
 const first = P.days.findIndex(d => d[1] > d[0]), d0 = P.days[first];
 ok(typeof App.koday === 'function', 'App.koday có (cùng engine day-ui)');
 // cờ shell MẶC ĐỊNH TẮT: ko giữ y như main (không route, không khung, không cuộc gọi ko)
-ok(App.shellOn('ko') === false && App.shellOn('ja') === false && App.shellOn('es') === false, 'cờ <tl>_shell mặc định tắt cho mọi tl');
+ok(App.shellOn('ko') === true && App.shellOn('ja') === true, 'cờ <tl>_shell mặc định BẬT (16/12 mở ja/ko)'); w.localStorage.setItem('lk.cfg', JSON.stringify({ v: { ko_shell: '0', ja_shell: '0' } })); ok(App.shellOn('ko') === false && App.shellOn('ja') === false, '<tl>_shell=0 → tắt khẩn');
 App.routes.practice('kod', new w.URLSearchParams()); await tick(40); ok(!!$('#modeGrid, .page-head h1') && !$('.tp') && !$('#ds-o'), 'cờ tắt: #/practice/kod rơi về hub Luyện tập như main (không thẻ lỗi tải)');
-App.routes.practice('ko', new w.URLSearchParams()); await tick(40); ok(!$('#ds-o') && !/한국어/.test(App.view.textContent.slice(0, 40)), 'cờ tắt: #/practice/ko cũng như main');
+App.routes.practice('ko', new w.URLSearchParams('go=1')); await tick(40); ok(!$('#ds-o') && !/한국어/.test(App.view.textContent.slice(0, 40)), 'cờ tắt: #/practice/ko cũng như main');
 w.location.hash = '#/practice/kod?d=1'; await App.koday('1'); await tick(40); ok(w.location.hash === '#/practice' && !$('#ds-o'), 'cờ tắt: App.koday chuyển về #/practice, không vẽ gì');
-w.localStorage.setItem('lk.cfg', JSON.stringify({ v: { ko_shell: true } })); ok(App.shellOn('ko') === true && App.shellOn('ja') === false, 'bật cfg ko_shell → chỉ ko bật');
+w.localStorage.setItem('lk.cfg', JSON.stringify({ v: { ko_shell: true, ja_shell: '0' } })); ok(App.shellOn('ko') === true && App.shellOn('ja') === false, 'ko_shell bật, ja_shell=0 → chỉ ko bật');
 await App.koday(); await tick(80);
 ok($$('.tp-today li').length >= 3, `hub ko: thẻ Hôm nay liệt kê các bước (thấy ${$$('.tp-today li').length})`);
 await App.koday(String(first + 1)); await tick(80);

@@ -122,7 +122,9 @@
     App.bindCommon();
     mouthFallback(view);
     $$('[data-slow]').forEach(b => b.onclick = () => tts(b.dataset.slow, accent(), 0.55));
-    setTimeout(() => speak(x.words[0].w, accent()), 300);
+    // Tự đọc từ đầu sau 300 ms – HỦY khi người học đã chạm/bấm phím trước đó: nếu không, nó chen vào giọng mẫu của nút vừa bấm (Shadowing…) làm onEnd không bao giờ chạy → kẹt 'Nghe mẫu…'
+    const auto = setTimeout(() => speak(x.words[0].w, accent()), 300), noAuto = () => clearTimeout(auto);
+    view.addEventListener('pointerdown', noAuto, { once: true, capture: true }); view.addEventListener('keydown', noAuto, { once: true, capture: true });
 
     const save = async () => {
       const vals = Object.values(scores);

@@ -9,6 +9,7 @@
   const ES_ART = w => (w[1] !== 'n' || !w[4] ? '' : (w[4] === 'm' ? 'el' : w[4] === 'mf' ? 'el/la' : /^ˈa/.test(w[2]) ? 'el' : 'la') + ' '); // el trước a/ha nhấn ở âm đầu: el agua; IPA es-419 nhấn đầu từ = 'ˈa…'
   const FR_ART = w => (w[1] !== 'n' || !w[4] ? '' : /^[aeiouyàâäéèêëîïôöùûüœæh]/i.test(w[0]) && w[6] !== 'a' ? "l'" : (w[4] === 'mf' ? 'le/la' : w[4] === 'm' ? 'le' : 'la') + ' '); // l' trước nguyên âm/h câm; h aspiré (haricot) giữ le/la
   const PT_ART = w => (w[1] !== 'n' || !w[4] ? '' : (w[4] === 'm' ? 'o' : w[4] === 'mf' ? 'o/a' : 'a') + ' ');
+  const DYJ = {}; for (const l of 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ')) DYJ[l] = 'packs/tl/ja/drill/dy-' + l + '.js';
   const DYK = {}; for (const l of 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ')) DYK[l] = 'packs/tl/ko/drill/dy-' + l + '.js'; // đường packs/tl/* không băm tên (chỉ cpack/* phải nguyên văn)
   const TLD = {
     es: { G: 'ESX', call: 'calles', acc: 'es-419', art: ES_ART, gx: () => App.esGx, px: () => ({ pxl: App.esPx, base: 'cpack/es/px.js' }),
@@ -18,6 +19,7 @@
     pt: { G: 'PTX', call: 'callpt', acc: 'pt-BR', art: PT_ART, gx: () => App.ptGx, px: () => ({ pxl: App.ptPx, base: 'packs/tl/pt/px.js' }), // gói ngoài cpack (web/packs/tl/pt)
       dy: { en: 'packs/tl/pt/drill/dy-en.js', vi: 'packs/tl/pt/drill/dy-vi.js', es: 'packs/tl/pt/drill/dy-es.js', pt: 'packs/tl/pt/drill/dy-pt.js', fr: 'packs/tl/pt/drill/dy-fr.js', de: 'packs/tl/pt/drill/dy-de.js', id: 'packs/tl/pt/drill/dy-id.js', th: 'packs/tl/pt/drill/dy-th.js', zh: 'packs/tl/pt/drill/dy-zh.js', ja: 'packs/tl/pt/drill/dy-ja.js', ko: 'packs/tl/pt/drill/dy-ko.js', hi: 'packs/tl/pt/drill/dy-hi.js', ar: 'packs/tl/pt/drill/dy-ar.js', ru: 'packs/tl/pt/drill/dy-ru.js', tr: 'packs/tl/pt/drill/dy-tr.js' } },
     // ko (korean-ui-shell.md A0): shell = khung bài 3a can-do · 3b tự viết · 3c ôn cuối (bước o, f); data = gói câu điền từ (dr.js); home/rt = lối vào riêng (Target chưa mở ko); px null = chưa có phát âm → bỏ bước p
+    ja: { G: 'JAX', call: 'callja', data: 'japr', acc: 'ja-JP', art: () => '', gx: () => App.jaGx, px: () => null, shell: 1, home: '#/practice/jad', rt: { vocab: '#/practice/ja', skills: '#/practice/jak', tests: '#/practice/jax' }, dy: DYJ },
     ko: { G: 'KOX', call: 'callko', data: 'kopr', acc: 'ko-KR', art: () => '', gx: () => App.koGx, px: () => null, shell: 1, home: '#/practice/kod', rt: { vocab: '#/practice/ko', skills: '#/practice/kop', tests: '#/practice/kox' }, dy: DYK },
   };
   let TL = 'es'; const C = () => TLD[TL], SH = () => !!(C().shell && App.shellOn && App.shellOn(TL)), KEY = () => 'lk.' + TL + '.day', CTX = () => 'lk.' + TL + '.dayctx';
@@ -90,7 +92,7 @@
     const D = DAYS = X().dy.g.map((g, i) => X().dyp(i, X().dy)), n = dq == null || dq === '' ? -1 : Math.max(0, Math.min(D.length - 1, parseInt(dq, 10) - 1 || 0));
     n < 0 ? hub(D) : day(n, D[n]);
   };
-  App.esday = dq => App.tlday('es', dq); App.frday = dq => App.tlday('fr', dq); App.ptday = dq => App.tlday('pt', dq); App.koday = dq => App.tlday('ko', dq);
+  App.esday = dq => App.tlday('es', dq); App.frday = dq => App.tlday('fr', dq); App.ptday = dq => App.tlday('pt', dq); App.koday = dq => App.tlday('ko', dq); App.jaday = dq => App.tlday('ja', dq);
 
   // ---- Hub (#/practice/esd · frd): hero + thẻ Hôm nay + tuần (chỉ tuần hiện tại mở; các tuần sau vẽ lười khi mở) ----
   const WK_N = 7, XP = 50, MIN = { w: 3, g: 4, o: 3, p: 3, c: 5, f: 3 }, ICON = { w: 'translate', g: 'menu_book', o: 'edit_note', p: 'headphones', c: 'call', f: 'task_alt' }, RING = 2 * Math.PI * 42;

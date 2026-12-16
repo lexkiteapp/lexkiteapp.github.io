@@ -46,7 +46,7 @@ assert.equal(b.d.groups.flatMap(g => g.items).filter(x => x.next).length, 0);
 const r = run({}); assert.equal(r.d.empty, ''); assert.equal(r.d.count, '0/62');
 // bài #/pron/<id> vẫn là khung cũ (chưa port): id lạ rơi về hub (hành vi cũ), id thật không gọi ST2
 { const c = { UI: { $: () => null, $$: () => [], esc, speak() {}, tts() {}, shuffle: a => a, stopRecognize() {} }, t: s => s, ST2: { mount() { throw new Error('bài không dùng khung hub'); } }, Chars: {}, setTimeout() {}, innerWidth: 1200 }; c.self = c; c.window = c;
-  c.App = { state: { game: {}, settings: {} }, routes: {}, view: { innerHTML: '' }, bindCommon() {} }; for (const f of ['web/cpack/pron/sounds.js', 'web/js/pron.js']) vm.runInNewContext(rd(f), c);
+  c.App = { state: { game: {}, settings: {} }, routes: {}, view: { innerHTML: '', addEventListener() {} }, bindCommon() {} }; for (const f of ['web/cpack/pron/sounds.js', 'web/js/pron.js']) vm.runInNewContext(rd(f), c);
   assert.doesNotThrow(() => c.App.routes.pron('iː')); assert.match(c.App.view.innerHTML, /Quy tắc|Luyện từ/); }
 // giao diện English: chuyên đề có titleEn/howEn thì hiện bản Anh (không lộ tiếng Việt, cổng stitch-diff 'lẫn tiếng Việt'); âm IPA không có titleEn → thẻ 'Âm tiếp theo' chỉ IPA + từ mẫu
 { const VI = /[ăâđêôơưáàảãạéèẻẽẹíìỉĩịóòỏõọúùủũụýỳỷỹỵ]/i, c = { UI: { $: () => null, $$: () => [], esc, speak() {}, tts() {}, shuffle: a => a }, Chars: { slot: () => '' }, t: s => s, I18N: { lang: () => 'en' }, setTimeout() {}, innerWidth: 1200 }; let d; c.self = c; c.window = c; c.ST2 = { mount: (v, k, x) => { d = x; return {}; } };
