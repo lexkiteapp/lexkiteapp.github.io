@@ -125,5 +125,7 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"1부 사진 동사, 2부 질문-응답, 사무실 및 여행 대화, 3~4부 공지사항",
 "Động vật & Thiên nhiên":"동물과 자연",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"캠퍼스 생활 + 강의 어휘: 생물학, 지질학, 천문학, 역사, 예술",
+"Từ đời sống hằng ngày":"일상 단어",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"익숙한 물건, 음식, 동물, 감정",
 });
 })(typeof self !== 'undefined' ? self : this);

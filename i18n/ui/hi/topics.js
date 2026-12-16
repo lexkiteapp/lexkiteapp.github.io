@@ -125,5 +125,7 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"भाग 1 फ़ोटो क्रियाएँ, भाग 2 प्रश्न-प्रतिक्रिया, कार्यालय और यात्रा वार्तालाप, भाग 3-4 घोषणाएँ",
 "Động vật & Thiên nhiên":"जानवर और प्रकृति",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"कैम्पस जीवन + व्याख्यान शब्दावली: जीव विज्ञान, भूविज्ञान, खगोल विज्ञान, इतिहास, कला",
+"Từ đời sống hằng ngày":"रोज़मर्रा के शब्द",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"जाने-पहचाने सामान, खाने की चीज़ें, जानवर और एहसास",
 });
 })(typeof self !== 'undefined' ? self : this);

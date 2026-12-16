@@ -125,5 +125,7 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"الأفعال المصورة الجزء الأول، الجزء الثاني الأسئلة والإجابة، محادثات المكتب والسفر، إعلانات الجزء 3-4",
 "Động vật & Thiên nhiên":"الحيوانات والطبيعة",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"الحياة الجامعية + مفردات المحاضرة: علم الأحياء، الجيولوجيا، علم الفلك، التاريخ، الفن",
+"Từ đời sống hằng ngày":"كلمات الحياة اليومية",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"أشياء وأطعمة وحيوانات ومشاعر مألوفة",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -125,5 +125,7 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"Bagian 1 kata kerja foto, Bagian 2 tanya jawab, percakapan kantor dan perjalanan, Bagian 3–4 pengumuman",
 "Động vật & Thiên nhiên":"Hewan & alam",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"Kehidupan kampus + kosakata perkuliahan: biologi, geologi, astronomi, sejarah, seni",
+"Từ đời sống hằng ngày":"Kata sehari-hari",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"Benda, makanan, hewan, dan perasaan yang akrab",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -125,5 +125,7 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"1. Bölüm fotoğraf fiilleri, 2. Bölüm soru-cevap, ofis ve seyahat sohbetleri, 3.-4. Bölüm duyuruları",
 "Động vật & Thiên nhiên":"Hayvanlar ve doğa",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"Kampüs hayatı + ders kelimeleri: biyoloji, jeoloji, astronomi, tarih, sanat",
+"Từ đời sống hằng ngày":"Günlük hayat sözcükleri",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"Tanıdık nesneler, yiyecekler, hayvanlar ve duygular",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -125,5 +125,7 @@
 "Động từ tả ảnh Part 1, câu hỏi – đáp Part 2, hội thoại văn phòng, đi lại, thông báo Part 3–4":"パート 1 の写真動詞、パート 2 の質問と回答、オフィスや旅行での会話、パート 3 ～ 4 のアナウンス",
 "Động vật & Thiên nhiên":"動物と自然",
 "Đời sống campus + từ bài giảng: sinh học, địa chất, thiên văn, lịch sử, nghệ thuật":"キャンパスライフ + 講義の語彙: 生物学、地質学、天文学、歴史、芸術",
+"Từ đời sống hằng ngày":"日常のことば",
+"Everyday Words – đồ vật, món ăn, con vật, cảm giác quen thuộc":"身近な物・食べ物・動物・気持ち",
 });
 })(typeof self !== 'undefined' ? self : this);
