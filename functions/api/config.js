@@ -30,6 +30,7 @@ export const DEFAULTS = {
   // Khóa pt/es/fr đạt chuẩn mở (content-score "Đích" 100, đủ lộ trình ngày · xếp lớp · phát âm · cuộc gọi AI · đề, i18n 15 ngôn ngữ): mở 100% khi Quản trị CHƯA đặt (16/12/2026). Tắt khẩn: *_kill='1' · hạ dần: *_course_pct. ja/ko/de/zh/fi giữ ready:false ở web/js/target.js
   pt_course_pct: '100',
   tphoto: '1',
+  ux1: '1', // 5 tab "Một app duy nhất": mở 100% khi Quản trị CHƯA đặt (16/12/2026, owner duyệt phát hành 22h) – khớp UX1_SHIPPED ở web/js/app.js; tắt khẩn: ux1='0'
 };
 // ja/ko: lộ trình ngày + khung bài (day-ui shell), ready:true ở web/js/target.js (16/12/2026) → mở 100% khi Quản trị chưa đặt; tắt khẩn ja_kill/ko_kill='1' hoặc ja_shell/ko_shell='0'
 Object.assign(DEFAULTS, { ja_course_pct: '100', ko_course_pct: '100' });
