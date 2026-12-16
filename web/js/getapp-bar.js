@@ -35,7 +35,7 @@
   const cta = k => k !== 'cws' ? t('Tải app') : /Edg\//.test(navigator.userAgent) || !/Chrome\//.test(navigator.userAgent) ? t('Thêm vào trình duyệt') : t('Thêm vào Chrome');
   // Phông: dải dùng Plus Jakarta Sans 600/800 (biến thiên, tách theo unicode-range). Trang điện thoại có thể chưa nạp mảnh tiếng Việt → chèn rồi đổi phông làm nút xô ngang (CLS ~0,002).
   // Nạp ở thao tác đầu tiên (bấm/phím) ngoài màn học, đúng chữ sẽ hiện – KHÔNG nạp lúc rảnh (phông về giữa lúc cuộn → trình duyệt tính lại bố cục, scroll-perf đỏ);
-  // chưa sẵn thì lần đổi trang này không chèn (lần sau chèn) → không bao giờ đổi phông sau khi đã chèn.
+  // chưa sẵn lúc đổi trang (kể cả trang mới vừa khai báo thêm mặt phông cùng họ) → chờ load(), chèn nếu còn ≤ 400 ms sau thao tác; quá thì lần sau → không bao giờ đổi phông sau khi đã chèn.
   const FW = ['600', '800'].map(w => w + ' 12px "Plus Jakarta Sans"'), sample = k => msgs(k).join(' ') + ' ' + cta(k);
   const fontLoad = k => { try { if (k && D.fonts) FW.forEach(f => D.fonts.load(f, sample(k)).catch(() => {})); } catch (e) { /* bỏ qua */ } };
   const fontReady = k => { try { return !D.fonts || FW.every(f => D.fonts.check(f, sample(k))); } catch (e) { return true; } };
@@ -77,16 +77,21 @@
     return el;
   }
   function drop() { clearInterval(timer); timer = 0; if (bar) { bar.remove(); bar = null; } }
+  let why = ''; // lý do lần sync gần nhất (chẩn đoán: App.getappBar.why())
   function show() {
     const main = D.querySelector('.main'), k = kind();
-    if (!main || !k) return;
-    if (!bar && !fontReady(k)) { fontLoad(k); return; } // phông chưa sẵn → không chèn lần này (tránh dịch do đổi phông)
+    if (!main || !k) { why = main ? 'kind' : 'main'; return; }
+    if (!bar && !fontReady(k)) { // phông chưa sẵn (hoặc trang mới vừa khai báo thêm mặt phông cùng họ → check() tạm false): chờ nạp, chèn nếu còn trong cửa sổ thao tác; quá thì lần sau
+      why = 'font'; const at = lastInput;
+      try { Promise.all(FW.map(f => D.fonts.load(f, sample(k)))).then(() => { if (!bar && lastInput === at && Date.now() - at <= 400 && eligible() && !hidden() && fontReady(k)) show(); }, () => {}); } catch (e) { /* bỏ qua */ }
+      return;
+    }
     if (!bar) {
       bar = make(k); main.insertBefore(bar, main.firstChild); if (W.LKGetApp) W.LKGetApp.scan(bar);
-      if (bar.querySelector('.gab-go').hidden) { drop(); return; } // Chrome máy tính: get-app.js chưa biết add-on đã cài chưa (~1 s) → chưa có link: bỏ (cùng khung hình, không vẽ), lần đổi trang sau thử lại
+      if (bar.querySelector('.gab-go').hidden) { why = 'link'; drop(); return; } // Chrome máy tính: get-app.js chưa biết add-on đã cài chưa (~1 s) → chưa có link: bỏ (cùng khung hình, không vẽ), lần đổi trang sau thử lại
       rotate();
     }
-    const today = new Date().toDateString(), r = rd();
+    why = 'on'; const today = new Date().toDateString(), r = rd();
     if (r.v !== today) { r.v = today; wr(r); ev('v', k); } // xem: ≤ 1 lượt/máy/ngày
   }
   // Chèn/gỡ chỉ khi vừa có thao tác (≤ 400 ms) → không tính vào CLS. Đổi trang không do thao tác (nút Back trình duyệt) chỉ được GỠ khi vào màn cấm.
@@ -96,9 +101,9 @@
   ['pointerdown', 'keydown'].forEach(e => D.addEventListener(e, mark, { capture: true, passive: true }));
   function sync() {
     const want = eligible() && !hidden();
-    if (!want) { if (bar) drop(); return; }
-    if (bar || Date.now() - lastInput <= 400) show();
+    if (!want) { why = 'off'; if (bar) drop(); return; }
+    if (bar || Date.now() - lastInput <= 400) show(); else why = 'input ' + (Date.now() - lastInput);
   }
   W.addEventListener('hashchange', () => setTimeout(sync, 0));
-  App.getappBar = { sync, drop, eligible, hidden, kind, msgs };
+  App.getappBar = { sync, drop, eligible, hidden, kind, msgs, fontReady: () => fontReady(kind()), why: () => why };
 })();
