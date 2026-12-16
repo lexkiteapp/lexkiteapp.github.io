@@ -22,6 +22,90 @@
    },
    "media": "media.lexkite.com/empty/achievement-level-up.webp|avif (m4, chưa đẩy)"
   },
+  "badge-100-words": {
+   "id": "badge-100-words",
+   "where": "chưa gắn màn: huy hiệu 100 từ",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11272,
+   "avif": 5616,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "6763f3458e6690b935bc5fcbef97110b4ef2bb90d96aff338a309f8d2e99c3ca",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/badge-100-words.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-100-words.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-earned": {
+   "id": "badge-earned",
+   "where": "chưa gắn màn: đạt huy hiệu",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10954,
+   "avif": 5640,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "94c00fa8f70e43e674789c04a993773c77cbd21dd19ecac3a2d919b07456fb9d",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/badge-earned.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-earned.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-first-lesson": {
+   "id": "badge-first-lesson",
+   "where": "chưa gắn màn: huy hiệu bài đầu tiên",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10966,
+   "avif": 6016,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ca3f03930e967ef2c826ff13c1be4968dddfa23cfcd8440a2ab355cb4a4e953e",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/badge-first-lesson.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-first-lesson.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-slot-empty": {
+   "id": "badge-slot-empty",
+   "where": "chưa gắn màn: ô huy hiệu chưa có",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 9682,
+   "avif": 4867,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ff027ad1f22eb12b0075a6eb9554cdf630fc4043ba330eda73e59efce310d2f4",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/badge-slot-empty.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-slot-empty.webp|avif (m4, chưa đẩy)"
+  },
   "celebrate-lesson-done": {
    "id": "celebrate-lesson-done",
    "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
@@ -148,6 +232,48 @@
    },
    "media": "media.lexkite.com/empty/empty-friends.webp|avif (m4, chưa đẩy)"
   },
+  "empty-history": {
+   "id": "empty-history",
+   "where": "chưa gắn màn: chưa có lịch sử",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10718,
+   "avif": 5285,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "4cb242c54afd510a2d7f0b866d464d02555aa3e7c8ff5c164ed9ee23ec117a14",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/empty-history.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-history.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-leaderboard": {
+   "id": "empty-leaderboard",
+   "where": "chưa gắn màn: bảng xếp hạng trống",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11214,
+   "avif": 5537,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "d446290c2e73abcf55f13f4cccdc8fd9ab01338485faf2e32aa76bc2bc810059",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/empty-leaderboard.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-leaderboard.webp|avif (m4, chưa đẩy)"
+  },
   "empty-no-mistakes": {
    "id": "empty-no-mistakes",
    "where": "mistake-page.js (không có lỗi sai)",
@@ -168,6 +294,27 @@
     "orig": "release vimg-muse-originals: empty_pilot_4/empty-no-mistakes.png (1600x1200)"
    },
    "media": "media.lexkite.com/empty/empty-no-mistakes.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-notifications": {
+   "id": "empty-notifications",
+   "where": "chưa gắn màn: chưa có thông báo",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10888,
+   "avif": 5018,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "811585280b93aec1a1cd8cae3b97f3ef4b094561fcade7b89a46cc08ace99eb7",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/empty-notifications.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-notifications.webp|avif (m4, chưa đẩy)"
   },
   "empty-path-day": {
    "id": "empty-path-day",
@@ -295,6 +442,27 @@
    },
    "media": "media.lexkite.com/empty/error-load-failed.webp|avif (m4, chưa đẩy)"
   },
+  "error-not-found": {
+   "id": "error-not-found",
+   "where": "chưa gắn màn: lỗi 404",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12184,
+   "avif": 6489,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "29dcc8a80015439832371222c403300e830b998ee002028857efa44a0a37074f",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/error-not-found.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/error-not-found.webp|avif (m4, chưa đẩy)"
+  },
   "error-offline": {
    "id": "error-offline",
    "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
@@ -315,6 +483,48 @@
     "orig": "release vimg-muse-originals: empty_rest_15/error-offline.png (1600x1200)"
    },
    "media": "media.lexkite.com/empty/error-offline.webp|avif (m4, chưa đẩy)"
+  },
+  "error-server": {
+   "id": "error-server",
+   "where": "chưa gắn màn: lỗi máy chủ 5xx",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13776,
+   "avif": 7393,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "f7fac581214128b1ce398ce96595608a84648ef4c5b07f2177e4e457727c2e94",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/error-server.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/error-server.webp|avif (m4, chưa đẩy)"
+  },
+  "maintenance": {
+   "id": "maintenance",
+   "where": "chưa gắn màn: bảo trì",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13068,
+   "avif": 6591,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "bb1e9e31802193487d94ecc953d04e2b8e57ee128a681c623440ac4ab71660b3",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/maintenance.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/maintenance.webp|avif (m4, chưa đẩy)"
   },
   "onboard-1-welcome": {
    "id": "onboard-1-welcome",
@@ -399,6 +609,174 @@
     "orig": "release vimg-muse-originals: empty_rest_15/onboard-4-plan.png (1600x1200)"
    },
    "media": "media.lexkite.com/empty/onboard-4-plan.webp|avif (m4, chưa đẩy)"
+  },
+  "share-daily-goal": {
+   "id": "share-daily-goal",
+   "where": "chưa gắn màn: thẻ chia sẻ mục tiêu ngày",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11900,
+   "avif": 6121,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ccfecda0a5867bdbfced5b697babf6c84e9ed960e2d120ddd85e9f112672d9ba",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/share-daily-goal.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/share-daily-goal.webp|avif (m4, chưa đẩy)"
+  },
+  "share-level-up": {
+   "id": "share-level-up",
+   "where": "chưa gắn màn: thẻ chia sẻ lên cấp",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10206,
+   "avif": 5402,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "88bf799f004172f1cd5f88da1dba504b75248bcba5fe26ea285a700469140e8c",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/share-level-up.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/share-level-up.webp|avif (m4, chưa đẩy)"
+  },
+  "share-streak": {
+   "id": "share-streak",
+   "where": "chưa gắn màn: thẻ chia sẻ chuỗi ngày",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13454,
+   "avif": 6431,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "299e23c15d785c779b1986eee4f8dc1ee90fc2a65976cbf095b9fa7c032d9fb1",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/share-streak.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/share-streak.webp|avif (m4, chưa đẩy)"
+  },
+  "share-word-of-day": {
+   "id": "share-word-of-day",
+   "where": "chưa gắn màn: thẻ chia sẻ từ trong ngày",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11632,
+   "avif": 5913,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "2a3d29c3588b17a2ba7b0d5de7545e3df7c36734964473d536a4871ea4756d21",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/share-word-of-day.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/share-word-of-day.webp|avif (m4, chưa đẩy)"
+  },
+  "streak-lost": {
+   "id": "streak-lost",
+   "where": "chưa gắn màn: mất chuỗi ngày",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10760,
+   "avif": 5450,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ff1e7ea434449fc0f0eed66f13300e8f980e642d361d4104702755cebc89af6b",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/streak-lost.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/streak-lost.webp|avif (m4, chưa đẩy)"
+  },
+  "streak-saved": {
+   "id": "streak-saved",
+   "where": "chưa gắn màn: giữ được chuỗi (đóng băng)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13122,
+   "avif": 6548,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "4ac078490a21066c08684de2f7574d9f60f9c4bcd41cbf6cafdb761583cda839",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/streak-saved.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/streak-saved.webp|avif (m4, chưa đẩy)"
+  },
+  "update-available": {
+   "id": "update-available",
+   "where": "chưa gắn màn: có bản cập nhật",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10034,
+   "avif": 5263,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "5afb4d562eb514f4f68c21d73e25e4598f67bc7a83e5c564ce0ca2769e2a6ff1",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/update-available.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/update-available.webp|avif (m4, chưa đẩy)"
+  },
+  "welcome-back": {
+   "id": "welcome-back",
+   "where": "chưa gắn màn: chào mừng quay lại",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12536,
+   "avif": 6671,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "fe6281c061f86d368f2ca2f609ee0abe431c29a65911f4989c8631e64e764018",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/welcome-back.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/welcome-back.webp|avif (m4, chưa đẩy)"
   }
  }
 }
