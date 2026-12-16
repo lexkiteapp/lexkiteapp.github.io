@@ -122,6 +122,12 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 // ← en/study.js
 'Ghép từ với nghĩa đúng': 'Match each word with its meaning',
 'Mỗi lần ghép sai +1 giây phạt': 'Each wrong match adds a 1-second penalty',
+'Tiếng Anh': 'English',
+'Chạm một từ, rồi chạm nghĩa tương ứng': 'Tap a word, then its matching meaning',
+'Sai, +1 giây': 'Wrong, +1 second',
+'Đã ghép {n}/{total} cặp': 'Matched {n} of {total} pairs',
+'Đúng liên tiếp': 'Correct in a row',
+'Đã đưa {n} từ vào hàng ôn': '{n} words added to your review queue',
 'Kỷ lục mới!': 'New record!',
 'Kỷ lục của bạn: {best}s': 'Your record: {best}s',
 '{n} lần sai': '{n} mistakes',
