@@ -220,11 +220,11 @@ if (BEFORE) { // bản cũ: chỉ chụp ảnh để so sánh
   await go(page, '#/pron/weak-forms'); await page.waitForSelector('#pRhythm .rhy-s', { timeout: 15000 });
   ok(await page.$$eval('#pRhythm .rhy-w .ipa', a => a.length) >= 2, 'nhịp câu: hiện IPA dạng yếu');
   await page.evaluate(() => { window.__heard.push('I want to go to the shop'); });
-  await page.evaluate(() => { window.__dbg = []; window.__t0 = performance.now(); const ss = speechSynthesis, sp = ss.speak; ss.speak = u => { window.__dbg.push(Math.round(performance.now()-window.__t0)+' speak:' + (u && u.text)); return sp(u); }; const cn = ss.cancel.bind(ss); ss.cancel = () => { window.__dbg.push(Math.round(performance.now()-window.__t0)+' cancel'); return cn(); }; if (window.UI) { for (const k of ['tts', 'stopSpeak']) if (typeof UI[k] === 'function') { const f = UI[k]; UI[k] = function () { window.__dbg.push(Math.round(performance.now()-window.__t0)+' '+k + ':' + String(arguments[0]).slice(0, 30) + ' ' + (new Error().stack || '').split('\\n').slice(2, 4).join('|')); return f.apply(this, arguments); }; } } });
-  await page.click('#rhyGo'); const T0 = Date.now();
+  const T0 = Date.now(), cons = []; page.on('console', m => { if (/audio|tts|kokoro/i.test(m.text())) cons.push((Date.now() - T0) + ' ' + m.text().slice(0, 160)); });
+  await page.click('#rhyGo');
   await page.waitForSelector('#rhyRes .feedback', { timeout: 10000 }).catch(() => {});
-  console.log('DBGMS', Date.now() - T0);
-  console.log('DBG', JSON.stringify(await page.evaluate(() => ({ res: document.querySelector('#rhyRes').textContent, dbg: window.__dbg, kl: !!window.KLocal && { ready: KLocal.ready && KLocal.ready(), allowed: KLocal.allowed && KLocal.allowed() }, la: window.LKAudio && window.LKAudio.stats && 1, hq: !!(window.KVoice && window.LISTEN_AUDIO && LISTEN_AUDIO.has(KVoice.lineKey('bf_emma', 'I want to go to the shop.'))), s3: !!(window.LISTEN_AUDIO_S3 && KVoice && LISTEN_AUDIO_S3.has(KVoice.lineKey('bf_emma', 'I want to go to the shop.'))), hash: location.hash }))));
+  console.log('DBGMS', Date.now() - T0, JSON.stringify(cons));
+  console.log('DBG', JSON.stringify(await page.evaluate(() => ({ res: document.querySelector('#rhyRes').textContent.slice(0, 80), la: window.LKAudio && 1, stats: (window.LKAudio && 0), kl: !!window.KLocal && { ready: KLocal.ready && KLocal.ready(), allowed: KLocal.allowed && KLocal.allowed() }, ss: { sp: speechSynthesis.speaking, pe: speechSynthesis.pending, pa: speechSynthesis.paused }, ae: document.querySelectorAll('audio').length }))));
   ok(/\/100/.test(await page.textContent('#rhyRes')), 'shadowing: có điểm');
   await page.locator('#pRhythm').scrollIntoViewIfNeeded(); await shot(page, 'pron-rhythm-d');
   ok(!errs.length, 'bakery/P2/phát âm: không lỗi JS' + (errs.length ? ' – ' + errs.join(' | ').slice(0, 400) : ''));
