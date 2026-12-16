@@ -77,7 +77,9 @@ for it in json.load(open(a.plan)):
             elif wer > WER_MAX: why = f'{"CER" if L in CJK else "WER"} {wer:.2f}'
             else: why = gate(heard, heard, 5.0, pcm16(dst), human=True)   # cổng âm thanh (ref = điều nghe được: WER 0, còn clipping/độ dài/nghỉ/lặng)
         except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'
-        trial.setdefault(L, []).append(dict(file=it['file'], ok=not why, wer=None if wer is None else round(wer, 3), why=why, text=it['text'], heard=heard)); print('✓' if not why else '✗', it['file'], why or f'{wer:.2f}'); ok += not why; continue
+        trial.setdefault(L, []).append(dict(file=it['file'], ok=not why, wer=None if wer is None else round(wer, 3), why=why, text=it['text'], heard=heard)); print('✓' if not why else '✗', it['file'], why or f'{wer:.2f}'); ok += not why
+        if not why and it.get('pub'): shutil.copyfile(dst, f"{a.out}/{it['keys'][0]}-s3.mp3"); res[it['keys'][0]] = f'ok|5.00|{wer:.3f}|L'   # xuất bản (tầng L = bản ngữ đa ngôn ngữ; không tính vào cổng TB-lô TTS)
+        continue
     if not os.path.exists(src): print('thiếu', it['file']); continue
     ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(it['text']); t = normalize(txt)
     try:
