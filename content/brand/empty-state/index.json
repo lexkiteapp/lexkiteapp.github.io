@@ -1,18 +1,144 @@
 {
- "_doc": "Thư viện minh hoạ empty-state/lỗi (mascot Kit, 4:3, nền trong suốt). Bản CHUẨN = pilot 15/12; ảnh sau phải khớp phong cách. Tệp ở kho media m4 (không R2, không dist). Chỉ dùng Kit, không Emma/James.",
+ "_doc": "Thư viện minh hoạ empty-state/lỗi/onboarding (mascot Kit, 4:3, nền kem đặc). Chuẩn = pilot 15/12. Chỉ Kit, không Emma/James. Màn gắn bằng data-kit=\"<id>\" trên .em; bật bằng cờ lk.emptykit=1 (hoặc ?emptykit=1) – mặc định TẮT tới khi ảnh lên m4. CSS: web/css/empty-kit.css (sinh từ tệp này bằng scripts/vocab-img/empty-kit-css.mjs).",
  "items": {
-  "empty-dict-lookup": {
-   "id": "empty-dict-lookup",
-   "where": "web/js/dict-page.js (màn tra từ trống)",
+  "achievement-level-up": {
+   "id": "achievement-level-up",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
    "ratio": "4:3",
    "size": "960x720",
    "fmt": [
     "webp",
     "avif"
    ],
-   "webp": 16702,
-   "avif": 7674,
-   "bg": "alpha",
+   "webp": 12074,
+   "avif": 5700,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ecc78e1f9f61ca4c9bd26c50470b7989d9deb0b920b6220803736ee01c5ed6e6",
+    "orig": "release vimg-muse-originals: empty_rest_15/achievement-level-up.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/achievement-level-up.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-100-words": {
+   "id": "badge-100-words",
+   "where": "chưa gắn màn: huy hiệu 100 từ",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11272,
+   "avif": 5616,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "6763f3458e6690b935bc5fcbef97110b4ef2bb90d96aff338a309f8d2e99c3ca",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/badge-100-words.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-100-words.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-earned": {
+   "id": "badge-earned",
+   "where": "chưa gắn màn: đạt huy hiệu",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10954,
+   "avif": 5640,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "94c00fa8f70e43e674789c04a993773c77cbd21dd19ecac3a2d919b07456fb9d",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/badge-earned.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-earned.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-first-lesson": {
+   "id": "badge-first-lesson",
+   "where": "chưa gắn màn: huy hiệu bài đầu tiên",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10966,
+   "avif": 6016,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ca3f03930e967ef2c826ff13c1be4968dddfa23cfcd8440a2ab355cb4a4e953e",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/badge-first-lesson.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-first-lesson.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-slot-empty": {
+   "id": "badge-slot-empty",
+   "where": "chưa gắn màn: ô huy hiệu chưa có",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 9682,
+   "avif": 4867,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ff027ad1f22eb12b0075a6eb9554cdf630fc4043ba330eda73e59efce310d2f4",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/badge-slot-empty.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-slot-empty.webp|avif (m4, chưa đẩy)"
+  },
+  "celebrate-lesson-done": {
+   "id": "celebrate-lesson-done",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 16590,
+   "avif": 7122,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "f2c7f52b7da161c269378885ecb54548977bdfaffd23e863abb3d5c4bf458834",
+    "orig": "release vimg-muse-originals: empty_rest_15/celebrate-lesson-done.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/celebrate-lesson-done.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-dict-lookup": {
+   "id": "empty-dict-lookup",
+   "where": "dict-page.js (màn tra từ trống)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 15618,
+   "avif": 6367,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
    "src": {
     "by": "Muse",
     "tier": "ai",
@@ -20,21 +146,146 @@
     "orig_sha256": "4d62472c3356b00f6509a03caf1ebe40d9f137a2aa424e42cb349fb84bcf8e5b",
     "orig": "release vimg-muse-originals: empty_pilot_4/empty-dict-lookup.png (1600x1200)"
    },
-   "status": "standard-pilot",
-   "media": "m4 empty/empty-dict-lookup.webp|avif (chưa đẩy)"
+   "media": "media.lexkite.com/empty/empty-dict-lookup.webp|avif (m4, chưa đẩy)"
   },
-  "empty-no-mistakes": {
-   "id": "empty-no-mistakes",
-   "where": "web/js/mistake-page.js (không có lỗi sai)",
+  "empty-dict-notfound": {
+   "id": "empty-dict-notfound",
+   "where": "dict-page.js (không tìm thấy)",
    "ratio": "4:3",
    "size": "960x720",
    "fmt": [
     "webp",
     "avif"
    ],
-   "webp": 16584,
-   "avif": 7560,
-   "bg": "alpha",
+   "webp": 14482,
+   "avif": 6185,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "719ba335dacd2a556420fe1534e3d7961023aeca9ad33ec1d8e78bd1e1e2e7ae",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-dict-notfound.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-dict-notfound.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-exams": {
+   "id": "empty-exams",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 21728,
+   "avif": 9463,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "b7f1d7f8e3c24292b7d349c41526bdcd663dffc94488cb61e9a37c183de36297",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-exams.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-exams.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-flashcards": {
+   "id": "empty-flashcards",
+   "where": "study.js (chưa có flashcard)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 18248,
+   "avif": 7783,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "b80aa7249450fec1d454c7627a0f97cd7100539a3ad16e29387ef4ffe8f0c76b",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-flashcards.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-flashcards.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-friends": {
+   "id": "empty-friends",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14918,
+   "avif": 6383,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "308c0806474f77ad8286b6f6eae159a37835841ef933ba02269951f3c31578a3",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-friends.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-friends.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-history": {
+   "id": "empty-history",
+   "where": "chưa gắn màn: chưa có lịch sử",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10718,
+   "avif": 5285,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "4cb242c54afd510a2d7f0b866d464d02555aa3e7c8ff5c164ed9ee23ec117a14",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/empty-history.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-history.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-leaderboard": {
+   "id": "empty-leaderboard",
+   "where": "chưa gắn màn: bảng xếp hạng trống",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11214,
+   "avif": 5537,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "d446290c2e73abcf55f13f4cccdc8fd9ab01338485faf2e32aa76bc2bc810059",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/empty-leaderboard.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-leaderboard.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-no-mistakes": {
+   "id": "empty-no-mistakes",
+   "where": "mistake-page.js (không có lỗi sai)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 15702,
+   "avif": 6251,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
    "src": {
     "by": "Muse",
     "tier": "ai",
@@ -42,21 +293,125 @@
     "orig_sha256": "e0565b29a28fbcdc20df5c49278788fa11c1a85aa5f4ce3f33eeeacbd5fdb617",
     "orig": "release vimg-muse-originals: empty_pilot_4/empty-no-mistakes.png (1600x1200)"
    },
-   "status": "standard-pilot",
-   "media": "m4 empty/empty-no-mistakes.webp|avif (chưa đẩy)"
+   "media": "media.lexkite.com/empty/empty-no-mistakes.webp|avif (m4, chưa đẩy)"
   },
-  "empty-wordbook": {
-   "id": "empty-wordbook",
-   "where": "web/js/deck-page.js (sổ từ trống)",
+  "empty-notifications": {
+   "id": "empty-notifications",
+   "where": "chưa gắn màn: chưa có thông báo",
    "ratio": "4:3",
    "size": "960x720",
    "fmt": [
     "webp",
     "avif"
    ],
-   "webp": 17576,
-   "avif": 8398,
-   "bg": "alpha",
+   "webp": 10888,
+   "avif": 5018,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "811585280b93aec1a1cd8cae3b97f3ef4b094561fcade7b89a46cc08ace99eb7",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/empty-notifications.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-notifications.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-path-day": {
+   "id": "empty-path-day",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14852,
+   "avif": 6321,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "e4f85f61ff5bbdd357c3067dcc1fb6423821e4343a37b03f2bc060e9d6f4b4d0",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-path-day.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-path-day.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-phrases": {
+   "id": "empty-phrases",
+   "where": "phrases-hub.js (chưa có cụm từ)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14666,
+   "avif": 6342,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "e579675cdc10f8dc3031179a82ac135c4ceaefbc373a4cdeabcf9d85c26f8be4",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-phrases.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-phrases.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-practice-jar": {
+   "id": "empty-practice-jar",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 17614,
+   "avif": 7535,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "07c444ae3b44000b8cfc9f710723a41e492ec3dcab6ead61f44845690f5473b0",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-practice-jar.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-practice-jar.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-profile-saved": {
+   "id": "empty-profile-saved",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14442,
+   "avif": 6566,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ed6020fa10ebe07e631e623109942239cd7de87b288d399a1129be1e2fd908ac",
+    "orig": "release vimg-muse-originals: empty_rest_15/empty-profile-saved.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/empty-profile-saved.webp|avif (m4, chưa đẩy)"
+  },
+  "empty-wordbook": {
+   "id": "empty-wordbook",
+   "where": "deck-page.js (sổ từ trống)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 16524,
+   "avif": 7106,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
    "src": {
     "by": "Muse",
     "tier": "ai",
@@ -64,21 +419,20 @@
     "orig_sha256": "e6d5ff0395d8e55ebca693bfbdbf5bc9cc50c3507d65ef5bca3d8ce441416983",
     "orig": "release vimg-muse-originals: empty_pilot_4/empty-wordbook.png (1600x1200)"
    },
-   "status": "standard-pilot",
-   "media": "m4 empty/empty-wordbook.webp|avif (chưa đẩy)"
+   "media": "media.lexkite.com/empty/empty-wordbook.webp|avif (m4, chưa đẩy)"
   },
   "error-load-failed": {
    "id": "error-load-failed",
-   "where": "web/js/fixer.js (lỗi tải)",
+   "where": "fixer.js + path-day.js (lỗi tải)",
    "ratio": "4:3",
    "size": "960x720",
    "fmt": [
     "webp",
     "avif"
    ],
-   "webp": 13772,
-   "avif": 6838,
-   "bg": "alpha",
+   "webp": 13026,
+   "avif": 5730,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
    "src": {
     "by": "Muse",
     "tier": "ai",
@@ -86,8 +440,847 @@
     "orig_sha256": "0639e44bb087a3a44881bbda6fdf34d031536188a21cf3e39b8339a8273dd5d3",
     "orig": "release vimg-muse-originals: empty_pilot_4/error-load-failed.png (1600x1200)"
    },
-   "status": "standard-pilot",
-   "media": "m4 empty/error-load-failed.webp|avif (chưa đẩy)"
+   "media": "media.lexkite.com/empty/error-load-failed.webp|avif (m4, chưa đẩy)"
+  },
+  "error-not-found": {
+   "id": "error-not-found",
+   "where": "chưa gắn màn: lỗi 404",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12184,
+   "avif": 6489,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "29dcc8a80015439832371222c403300e830b998ee002028857efa44a0a37074f",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/error-not-found.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/error-not-found.webp|avif (m4, chưa đẩy)"
+  },
+  "error-offline": {
+   "id": "error-offline",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13154,
+   "avif": 5505,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "c40e9e9e3bc015f5207a1f04796a3f1d4796c63ddc787db39c97d92e0b258b93",
+    "orig": "release vimg-muse-originals: empty_rest_15/error-offline.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/error-offline.webp|avif (m4, chưa đẩy)"
+  },
+  "error-server": {
+   "id": "error-server",
+   "where": "chưa gắn màn: lỗi máy chủ 5xx",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13776,
+   "avif": 7393,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "f7fac581214128b1ce398ce96595608a84648ef4c5b07f2177e4e457727c2e94",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/error-server.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/error-server.webp|avif (m4, chưa đẩy)"
+  },
+  "maintenance": {
+   "id": "maintenance",
+   "where": "chưa gắn màn: bảo trì",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13068,
+   "avif": 6591,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "bb1e9e31802193487d94ecc953d04e2b8e57ee128a681c623440ac4ab71660b3",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/maintenance.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/maintenance.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-1-welcome": {
+   "id": "onboard-1-welcome",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 16336,
+   "avif": 7219,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "38d250b861c3a615c83f12e3c7ed306a433f9ce61ece357f548bab91362bb627",
+    "orig": "release vimg-muse-originals: empty_rest_15/onboard-1-welcome.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-1-welcome.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-2-goal": {
+   "id": "onboard-2-goal",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 18862,
+   "avif": 7943,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "24b119f3e6f20e0174021e81252fe346be3ba27557df6a4bf4d2b4e347a49e81",
+    "orig": "release vimg-muse-originals: empty_rest_15/onboard-2-goal.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-2-goal.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-3-level": {
+   "id": "onboard-3-level",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 9692,
+   "avif": 4510,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "b2e18fdbf2cda892e61690a9bd5a735ec8fe86566e229bf535af09c8d6acd816",
+    "orig": "release vimg-muse-originals: empty_rest_15/onboard-3-level.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-3-level.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-4-plan": {
+   "id": "onboard-4-plan",
+   "where": "chưa có màn (dành cho onboarding/thành tựu/offline/bạn bè/…)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 15626,
+   "avif": 7294,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha: vật kem trùng nền nên không tách được)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "6550fb6b2c6a468a8d0cc2c149789e757d0dcb2682da1cfd521be35c31e1dc67",
+    "orig": "release vimg-muse-originals: empty_rest_15/onboard-4-plan.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-4-plan.webp|avif (m4, chưa đẩy)"
+  },
+  "share-daily-goal": {
+   "id": "share-daily-goal",
+   "where": "chưa gắn màn: thẻ chia sẻ mục tiêu ngày",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11900,
+   "avif": 6121,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ccfecda0a5867bdbfced5b697babf6c84e9ed960e2d120ddd85e9f112672d9ba",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/share-daily-goal.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/share-daily-goal.webp|avif (m4, chưa đẩy)"
+  },
+  "share-level-up": {
+   "id": "share-level-up",
+   "where": "chưa gắn màn: thẻ chia sẻ lên cấp",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10206,
+   "avif": 5402,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "88bf799f004172f1cd5f88da1dba504b75248bcba5fe26ea285a700469140e8c",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/share-level-up.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/share-level-up.webp|avif (m4, chưa đẩy)"
+  },
+  "share-streak": {
+   "id": "share-streak",
+   "where": "chưa gắn màn: thẻ chia sẻ chuỗi ngày",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13454,
+   "avif": 6431,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "299e23c15d785c779b1986eee4f8dc1ee90fc2a65976cbf095b9fa7c032d9fb1",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/share-streak.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/share-streak.webp|avif (m4, chưa đẩy)"
+  },
+  "share-word-of-day": {
+   "id": "share-word-of-day",
+   "where": "chưa gắn màn: thẻ chia sẻ từ trong ngày",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11632,
+   "avif": 5913,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "2a3d29c3588b17a2ba7b0d5de7545e3df7c36734964473d536a4871ea4756d21",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/share-word-of-day.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/share-word-of-day.webp|avif (m4, chưa đẩy)"
+  },
+  "streak-lost": {
+   "id": "streak-lost",
+   "where": "chưa gắn màn: mất chuỗi ngày",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10760,
+   "avif": 5450,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "ff1e7ea434449fc0f0eed66f13300e8f980e642d361d4104702755cebc89af6b",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/streak-lost.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/streak-lost.webp|avif (m4, chưa đẩy)"
+  },
+  "streak-saved": {
+   "id": "streak-saved",
+   "where": "chưa gắn màn: giữ được chuỗi (đóng băng)",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13122,
+   "avif": 6548,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "4ac078490a21066c08684de2f7574d9f60f9c4bcd41cbf6cafdb761583cda839",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/streak-saved.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/streak-saved.webp|avif (m4, chưa đẩy)"
+  },
+  "update-available": {
+   "id": "update-available",
+   "where": "chưa gắn màn: có bản cập nhật",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10034,
+   "avif": 5263,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "5afb4d562eb514f4f68c21d73e25e4598f67bc7a83e5c564ce0ca2769e2a6ff1",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/update-available.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/update-available.webp|avif (m4, chưa đẩy)"
+  },
+  "welcome-back": {
+   "id": "welcome-back",
+   "where": "chưa gắn màn: chào mừng quay lại",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12536,
+   "avif": 6671,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "fe6281c061f86d368f2ca2f609ee0abe431c29a65911f4989c8631e64e764018",
+    "orig": "release vimg-muse-originals: kit_trang_thai_18/welcome-back.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/welcome-back.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-1000-words": {
+   "id": "badge-1000-words",
+   "where": "chưa gắn màn: badge-1000-words",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11754,
+   "avif": 5689,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "1298aa69b228c96353455db62b33dabbbf13a02481c9d56d696a22e6cb678ba4",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/badge-1000-words.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-1000-words.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-30-day-streak": {
+   "id": "badge-30-day-streak",
+   "where": "chưa gắn màn: badge-30-day-streak",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12782,
+   "avif": 7122,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "47e3566fd24f8e729051823109318a08eae5420ec0cb04940a01f933f3e2d564",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/badge-30-day-streak.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-30-day-streak.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-7-day-streak": {
+   "id": "badge-7-day-streak",
+   "where": "chưa gắn màn: badge-7-day-streak",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11648,
+   "avif": 5671,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "d6164a0dfa49cfd893fa7e68fee14436147670a517da0f2a03c087d694a5fc98",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/badge-7-day-streak.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-7-day-streak.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-early-bird": {
+   "id": "badge-early-bird",
+   "where": "chưa gắn màn: badge-early-bird",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13560,
+   "avif": 6220,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "d0ae8adbc08377563399db42571a0104a10bed282316e09c21d7a6faef1e1471",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/badge-early-bird.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-early-bird.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-night-owl": {
+   "id": "badge-night-owl",
+   "where": "chưa gắn màn: badge-night-owl",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12120,
+   "avif": 6805,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "a628ccb97e710c9644355678b44066677f71ba2cc759bacf5b4e2946f0b5209f",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/badge-night-owl.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-night-owl.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-perfect-lesson": {
+   "id": "badge-perfect-lesson",
+   "where": "chưa gắn màn: badge-perfect-lesson",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10318,
+   "avif": 4946,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "d5061782d358a1fbaa0467b84bcb56918f76241b7f3324060c21ce4cb661138b",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/badge-perfect-lesson.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-perfect-lesson.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-quiz-master": {
+   "id": "badge-quiz-master",
+   "where": "chưa gắn màn: badge-quiz-master",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14208,
+   "avif": 7057,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "e0656644650d5fea03c2126c6e80a29d1439b6dbd8a674e60f842e2424473956",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/badge-quiz-master.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-quiz-master.webp|avif (m4, chưa đẩy)"
+  },
+  "badge-speaking-star": {
+   "id": "badge-speaking-star",
+   "where": "chưa gắn màn: badge-speaking-star",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12758,
+   "avif": 6130,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "0cf8beb6136578980b7e91c110549c058052c619508720de45480c89c61890c8",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/badge-speaking-star.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/badge-speaking-star.webp|avif (m4, chưa đẩy)"
+  },
+  "level-a1": {
+   "id": "level-a1",
+   "where": "chưa gắn màn: level-a1",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12016,
+   "avif": 5522,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "444624d4b3f735301de301bda57865cb43a6879f94b04b48a434afac9bd431e2",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/level-a1.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/level-a1.webp|avif (m4, chưa đẩy)"
+  },
+  "level-a2": {
+   "id": "level-a2",
+   "where": "chưa gắn màn: level-a2",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 10478,
+   "avif": 5239,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "bad75ce72caee69667a4a897dee59ad07483d5dd135075d80ef8a1dbc8cb80dd",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/level-a2.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/level-a2.webp|avif (m4, chưa đẩy)"
+  },
+  "level-b1": {
+   "id": "level-b1",
+   "where": "chưa gắn màn: level-b1",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11622,
+   "avif": 5097,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "e7b30e329ee0bb0ffb758ff0cf4c277e133e61f80a50fcdc6fd1d5118aa8edb4",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/level-b1.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/level-b1.webp|avif (m4, chưa đẩy)"
+  },
+  "level-b2": {
+   "id": "level-b2",
+   "where": "chưa gắn màn: level-b2",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13602,
+   "avif": 6150,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "16faf7b867d51631bddd1efce067ff586c56c9dae2d2416096e91d7d1628bde1",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/level-b2.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/level-b2.webp|avif (m4, chưa đẩy)"
+  },
+  "level-c1": {
+   "id": "level-c1",
+   "where": "chưa gắn màn: level-c1",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11196,
+   "avif": 5495,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "306bcc3b4277e42a46afdb4c81267bee7ece0dd3aa7b6f66dec414a654ebd643",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/level-c1.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/level-c1.webp|avif (m4, chưa đẩy)"
+  },
+  "level-c2": {
+   "id": "level-c2",
+   "where": "chưa gắn màn: level-c2",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12850,
+   "avif": 7039,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "a4a711e6d74072bf58cd39de2a4ce63ff2d5bf7c8c0aaed10c4d43510e5f4819",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/level-c2.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/level-c2.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-5-notifications": {
+   "id": "onboard-5-notifications",
+   "where": "chưa gắn màn: onboard-5-notifications",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12514,
+   "avif": 6187,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "88a4b9b92c653e0a85cd7a07fb51d9c7bd0ca0ad46a2c5ed1b84059b65ce6f32",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/onboard-5-notifications.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-5-notifications.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-6-ready": {
+   "id": "onboard-6-ready",
+   "where": "chưa gắn màn: onboard-6-ready",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13278,
+   "avif": 5928,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "8eeb06c70e18a510ea78a394980d8c5c59d2eb47bd25ed157d67be1339c646fe",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/onboard-6-ready.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-6-ready.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-pick-topic": {
+   "id": "onboard-pick-topic",
+   "where": "chưa gắn màn: onboard-pick-topic",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13752,
+   "avif": 6795,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "6c584980b4e435e338771e6e740e8e36ff00bd9f1738d004095961a81e0f518e",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/onboard-pick-topic.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-pick-topic.webp|avif (m4, chưa đẩy)"
+  },
+  "onboard-placement-test": {
+   "id": "onboard-placement-test",
+   "where": "chưa gắn màn: onboard-placement-test",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 14122,
+   "avif": 7228,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "600ea9644bdf97359497d3d5270e1b824fc53d6349b24d9a7fef9173f366fddf",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/onboard-placement-test.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/onboard-placement-test.webp|avif (m4, chưa đẩy)"
+  },
+  "topic-daily-life": {
+   "id": "topic-daily-life",
+   "where": "chưa gắn màn: topic-daily-life",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13610,
+   "avif": 6981,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "c54e761948e4fb5ad66ed78481c12dcfe8de6dd0ae88a0f383e7b38a9870022e",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/topic-daily-life.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/topic-daily-life.webp|avif (m4, chưa đẩy)"
+  },
+  "topic-food": {
+   "id": "topic-food",
+   "where": "chưa gắn màn: topic-food",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13502,
+   "avif": 7436,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "a2e2523be5923e42c8adf8b1be069d29f00ed74fa1851e6a870951d107846a13",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/topic-food.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/topic-food.webp|avif (m4, chưa đẩy)"
+  },
+  "topic-health": {
+   "id": "topic-health",
+   "where": "chưa gắn màn: topic-health",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 13586,
+   "avif": 7376,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "95fd44ddad1346db95d5968d36fb5630f8ca3454eb96274b2b13d18869aa85b0",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/topic-health.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/topic-health.webp|avif (m4, chưa đẩy)"
+  },
+  "topic-study": {
+   "id": "topic-study",
+   "where": "chưa gắn màn: topic-study",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11022,
+   "avif": 4928,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "26e64cc58ebacba4e72aef830b4c59e11f08bc9c5a120bb3926552b1459a5332",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/topic-study.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/topic-study.webp|avif (m4, chưa đẩy)"
+  },
+  "topic-travel": {
+   "id": "topic-travel",
+   "where": "chưa gắn màn: topic-travel",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 12278,
+   "avif": 6053,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "1ac7c3d25effd9cc546adf39a356f1635c86c45c1beaa498224e09eb3bc6d58e",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/topic-travel.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/topic-travel.webp|avif (m4, chưa đẩy)"
+  },
+  "topic-work": {
+   "id": "topic-work",
+   "where": "chưa gắn màn: topic-work",
+   "ratio": "4:3",
+   "size": "960x720",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "webp": 11238,
+   "avif": 5402,
+   "bg": "cream #FBF7F1 (đặc, KHÔNG alpha)",
+   "src": {
+    "by": "Muse",
+    "tier": "ai",
+    "lic": "own",
+    "orig_sha256": "8fa439a67b5d5dcc714e51599ae0c7746f9c87f958cf3e2292c4651cc45d3277",
+    "orig": "release vimg-muse-originals: kit_moc_chu_de_24/topic-work.png (1600x1200)"
+   },
+   "media": "media.lexkite.com/empty/topic-work.webp|avif (m4, chưa đẩy)"
   }
  }
 }

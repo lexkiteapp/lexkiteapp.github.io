@@ -14,13 +14,13 @@
     m = /^Bài mẫu Task (\d+)$/.exec(s); if (m) return t('Bài mẫu Task {n}', { n: m[1] });
     return s;
   };
-  // Phản hồi xúc giác chuẩn Duolingo: đúng = rung ngắn 35ms; sai = rung đôi [50, 40, 50]ms (tôn trọng prefers-reduced-motion & tắt âm)
+  // Rung: đúng 35ms; sai [50,40,50]ms (tôn trọng reduced-motion & tắt âm)
   const haptic = ok => { try { if (window.Sfx && Sfx.haptic) Sfx.haptic(ok ? 'correct' : 'wrong'); } catch (e) { /* bỏ qua */ } };
 
   // ---------- Nguồn từ ----------
   // Nghĩa hiển thị theo ngôn ngữ người học: tiếng Việt, hoặc định nghĩa tiếng Anh cho người học quốc tế
   const mean = x => App.meanOf(x);
-  // ▶ Xem lại đoạn YouTube gốc (thẻ lưu từ phụ đề có t=): nhúng youtube-nocookie khoảng 8 giây quanh câu
+  // ▶ Xem lại đoạn YouTube gốc (t=): youtube-nocookie ~8 giây quanh câu
   const ytOf = src => { try { const u = new URL(src); if (!/(^|\.)(youtube\.com|youtu\.be)$/.test(u.hostname)) return null; const id = /youtu\.be$/.test(u.hostname) ? u.pathname.slice(1) : u.searchParams.get('v'); const tt = parseInt(String(u.searchParams.get('t') || '0').replace(/s$/, ''), 10) || 0; return id && /^[\w-]{6,15}$/.test(id) ? { id, t: tt } : null; } catch (e) { return null; } };
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('[data-ytsrc]'); if (!b) return;
@@ -127,7 +127,7 @@
     if (query && query.get && query.get('hub') === '1' && window.Ux1 && Ux1.reviewHub && self.ST2 && ST2.review && App.ux1On && App.ux1On()) { Ux1.reviewHub(); return; }
     if (!Object.keys(state.cards).length) {
       document.body.classList.remove('focus'); // chưa có thẻ → không có phiên ôn: giữ thanh tab để người dùng đi tiếp (không kẹt)
-      view.innerHTML = `<div class="study-wrap"><div class="card empty"><div class="em">🃏</div><h1>${t('Chưa có flashcard nào')}</h1><p>${t('Thêm từ từ thư viện hoặc tra từ điển để bắt đầu.')}</p><div class="row center"><a class="btn primary" href="#/library">${t('Mở thư viện')}</a><a class="btn" href="#/dict">${t('Tra từ')}</a></div></div></div>`;
+      view.innerHTML = `<div class="study-wrap"><div class="card empty"><div class="em" data-kit="empty-flashcards">🃏</div><h1>${t('Chưa có flashcard nào')}</h1><p>${t('Thêm từ từ thư viện hoặc tra từ điển để bắt đầu.')}</p><div class="row center"><a class="btn primary" href="#/library">${t('Mở thư viện')}</a><a class="btn" href="#/dict">${t('Tra từ')}</a></div></div></div>`;
       return;
     }
     session = {
