@@ -1,5 +1,5 @@
 /* SINH TỰ ĐỘNG (scripts/vocab-img/empty-kit-css.mjs) – ảnh Kit cho màn trống/lỗi; chỉ nạp khi cờ lk.emptykit=1 */
-.kit-on .em[data-kit]{font-size:0;line-height:0;width:min(240px,72vw);aspect-ratio:4/3;margin:0 auto .5rem;border-radius:16px;background:var(--surface-2,#fbf7f1) center/cover no-repeat}
+.kit-on .em[data-kit]{font-size:0;line-height:0;width:min(240px,72vw);aspect-ratio:4/3;margin:0 auto var(--sp-2);border-radius:var(--r-lg);background:var(--surface-2,#fbf7f1) center/cover no-repeat}
 .kit-on .em[data-kit] *{display:none}
 .kit-on .em[data-kit="achievement-level-up"]{background-image:image-set(url(https://media.lexkite.com/empty/achievement-level-up.avif) type("image/avif"),url(https://media.lexkite.com/empty/achievement-level-up.webp) type("image/webp"))}
 .kit-on .em[data-kit="celebrate-lesson-done"]{background-image:image-set(url(https://media.lexkite.com/empty/celebrate-lesson-done.avif) type("image/avif"),url(https://media.lexkite.com/empty/celebrate-lesson-done.webp) type("image/webp"))}
