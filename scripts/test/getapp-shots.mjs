@@ -29,6 +29,9 @@ async function open(browser, C, scheme, flag) {
   await serve(ctx, ROOT);
   await ctx.addInitScript(f => {
     try { if (!sessionStorage.getItem('__ga')) { sessionStorage.setItem('__ga', '1'); localStorage.setItem('sbx.settings', JSON.stringify({ onboarded: true })); localStorage.setItem('vb.flag.getapp', f); } } catch (e) { /* bỏ qua */ }
+    window.__gl = []; const lg = m => { window.__gl.push(Math.round(performance.now()) + ' ' + m); }; // nhật ký chẩn đoán khi băng rôn không hiện
+    addEventListener('keydown', e => lg('kd ' + e.key + (e.isTrusted ? '' : ' (giả)')), true); addEventListener('hashchange', () => lg('hc ' + location.hash));
+    document.addEventListener('DOMContentLoaded', () => { try { new MutationObserver(l => { for (const r of l) { for (const n of r.addedNodes) if (n.id === 'gab') lg('+gab'); for (const n of r.removedNodes) if (n.id === 'gab') lg('-gab'); } }).observe(document.body, { childList: true, subtree: true }); } catch (e) { /* bỏ qua */ } });
     window.__cls = 0; // dịch bố cục KHÔNG do thao tác (Chrome bỏ qua dịch ≤ 500 ms sau input – hadRecentInput)
     try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch (e) { /* bỏ qua */ }
   }, flag);
@@ -72,7 +75,7 @@ for (const C of CASES) for (const scheme of ['light', 'dark']) {
   const c0 = await clsNow(page);
   await navigate(page);
   const shown = await page.waitForSelector('#gab', { state: 'visible', timeout: 3000 }).then(() => true).catch(() => false);
-  const why = shown ? '' : await page.evaluate(() => { const g = window.App.getappBar; return JSON.stringify({ hash: location.hash, eligible: g && g.eligible(), hidden: g && g.hidden(), font: g && g.fontReady(), kind: g && g.kind(), main: !!document.querySelector('.main'), modal: !!document.querySelector('#modal:not([hidden]),dialog[open]'), lkf: document.documentElement.classList.contains('lk-f') }); });
+  const why = shown ? '' : await page.evaluate(() => { const g = window.App.getappBar; return JSON.stringify({ hash: location.hash, eligible: g && g.eligible(), hidden: g && g.hidden(), font: g && g.fontReady(), kind: g && g.kind(), main: !!document.querySelector('.main'), modal: !!document.querySelector('#modal:not([hidden]),dialog[open]'), lkf: document.documentElement.classList.contains('lk-f'), log: window.__gl.slice(-12) }); });
   ok(shown, `${tag}: đổi trang sau thao tác → băng rôn hiện ${why}`);
   const m = await page.evaluate(() => {
     const b = document.getElementById('gab'); if (!b) return null;
