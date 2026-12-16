@@ -12,7 +12,7 @@ const IMG = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8')).
 t('sổ ảnh thật: schema + trần dung lượng', () => {
   const { items } = loadMedia(ROOT), errs = Object.entries(items).flatMap(([id, m]) => BI.validateItem(id, m, { budgetKB: IMG.budgetKB || 60 }));
   assert.deepEqual(errs, [], errs.slice(0, 10).join('\n'));
-  for (const [id, m] of Object.entries(items)) if (m.kind) assert.ok(id.endsWith('--cover') ? m.kind === 'cover' : m.kind === 'shot', `${id}: kind khớp khóa`);
+  for (const [id, m] of Object.entries(items)) if (m.kind) assert.ok(id.endsWith('--cover') ? m.kind === 'cover' : id.endsWith('--hero') ? m.kind === 'hero' : m.kind === 'shot', `${id}: kind khớp khóa`);
 });
 if (process.argv.includes('--schema-only')) { console.log(`✓ blog-images: sổ ảnh hợp lệ`); process.exit(0); }
 

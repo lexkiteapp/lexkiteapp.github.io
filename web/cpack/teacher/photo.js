@@ -2,7 +2,7 @@
  * MẶC ĐỊNH NẰM Ở ĐÂY: nạp xong là Chars.slot/img/still/poster/avatar/name trả ảnh + tên Emma/James, nơi gọi không phải xin. Cờ tắt → nguyên bản 2D.
  * Gói lười: web/js/bundles.js (danh sách TEACH) đặt tệp này ĐẦU mọi gói có giáo viên; cổng scripts/test/tphoto.mjs đỏ khi màn gọi Chars.* mà gói thiếu nó. Bài học + Call: thêm cpack/teacher/live.js.
  * Ảnh WebP 320/640 w, nền trong suốt, 13 biểu cảm/người (scripts/teach/photo-build.sh) + avatar 192/384 vuông (photo-avatar.sh).
- * Cờ: cfg tphoto='0' tắt khẩn (về 2D ngay) · '1' mọi người · trống = nhóm thử 50/50 (lk.tphotob, tphoto_pct) · lk.tphoto / ?tphoto=0|1 ép tay. Demo / sandbox / trình duyệt tự động = 2D trừ khi ép.
+ * Cờ: cfg tphoto='0' tắt khẩn (về 2D ngay) · '1' mọi người · trống (chưa tải cấu hình, khách mới) = BẬT; chỉ đặt tphoto_pct (≤ 50) mới chia nhóm thử (lk.tphotob) · lk.tphoto / ?tphoto=0|1 ép tay. Demo / sandbox / trình duyệt tự động = 2D trừ khi ép.
  * Người: vai cố định ama = Emma, carlos = James (Call, thẻ nói: lời + giọng thu sẵn theo vai). Giáo viên DẪN (Chars.slot, bài học) theo lựa chọn ở Cài đặt (lk.tpw). */
 (function (g) {
   if (g.TPhoto) return;
@@ -11,7 +11,7 @@
   const cfg = () => { try { return (JSON.parse(ls.get('lk.cfg') || '{}') || {}).v || {}; } catch (e) { return {}; } };
   /** Nhóm thử: 'on' | 'off' (đối chứng) | '' (ngoài thử nghiệm). */
   const arm = () => { try { if (OFF()) return ''; const c = cfg(), p = c.tphoto_pct == null ? 50 : +c.tphoto_pct; if (c.tphoto === '0' || c.tphoto === '1' || !(p > 0 && p <= 50)) return ''; let b = ls.get('lk.tphotob'); if (b == null || isNaN(+b) || +b < 0 || +b > 99) { b = String(Math.floor(Math.random() * 100)); ls.set('lk.tphotob', b); } return +b < p ? 'on' : +b >= 50 && +b < 50 + p ? 'off' : ''; } catch (e) { return ''; } };
-  const on = () => { try { const q = /[?&]tphoto=([01])\b/.exec(location.search + location.hash); if (q) ls.set('lk.tphoto', q[1]); const f = ls.get('lk.tphoto'); if (f === '1' || f === '0') return f === '1'; const c = cfg(); return OFF() || c.tphoto === '0' ? false : c.tphoto === '1' || arm() === 'on'; } catch (e) { return false; } };
+  const on = () => { try { const q = /[?&]tphoto=([01])\b/.exec(location.search + location.hash); if (q) ls.set('lk.tphoto', q[1]); const f = ls.get('lk.tphoto'); if (f === '1' || f === '0') return f === '1'; const c = cfg(); return OFF() || c.tphoto === '0' ? false : c.tphoto === '1' || c.tphoto_pct == null || arm() === 'on'; } catch (e) { return false; } };
   const who = () => (ls.get('lk.tpw') === 'james' ? 'james' : 'emma');
   const setWho = w => { ls.set('lk.tpw', w === 'james' ? 'james' : 'emma'); try { g.dispatchEvent(new Event('lexkite:tpw')); } catch (e) { /* bỏ qua */ } };
   // Vai (ama/carlos của mã cũ) → người ảnh: người học chọn Emma → ama = Emma, carlos = James; chọn James → đổi chỗ (truyện hai người vẫn đủ hai người, giọng theo người)
