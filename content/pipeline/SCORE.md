@@ -201,7 +201,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 176 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 1067 / 495 | 100% | 15 |
+| câu điền từ (3/điểm) (chưa làm) | 1630 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 176 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
 | chủ đề phát âm (chưa làm) | 0 / 8 | 0% | 5 |
