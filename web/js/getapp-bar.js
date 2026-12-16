@@ -100,5 +100,5 @@
     if (bar || Date.now() - lastInput <= 400) show();
   }
   W.addEventListener('hashchange', () => setTimeout(sync, 0));
-  App.getappBar = { sync, drop, eligible, hidden, kind, msgs };
+  App.getappBar = { sync, drop, eligible, hidden, kind, msgs, fontReady: () => fontReady(kind()) };
 })();

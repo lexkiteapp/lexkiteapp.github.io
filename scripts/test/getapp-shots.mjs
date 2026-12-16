@@ -38,10 +38,11 @@ async function open(browser, C, scheme, flag) {
   await page.waitForFunction(() => window.App && window.App.routeToken && window.App.routeToken() > 0 && window.App.drawn().tok > 0, null, { timeout: 30000 }).catch(() => {});
   return { ctx, page, errs };
 }
-// thao tác thật (phím Escape → keydown tin cậy) rồi đổi trang ngay; chờ trang mới vẽ xong + lắng
+// thao tác thật (phím Escape → keydown tin cậy) đổi trang NGAY trong chính sự kiện đó – như bấm link; không để khoảng
+// giữa phím và đổi trang phụ thuộc độ trễ CI (cửa sổ 400 ms của băng rôn). Chờ trang mới vẽ xong + lắng.
 async function navigate(page, route = ROUTE) {
+  await page.evaluate(h => { document.addEventListener('keydown', e => { if (e.key === 'Escape') location.hash = h; }, { once: true }); }, route);
   await page.keyboard.press('Escape');
-  await page.evaluate(h => { location.hash = h; }, route);
   await page.waitForFunction(h => location.hash === h && window.App.drawn && window.App.drawn().tok > 0, route, { timeout: 10000 }).catch(() => {});
   await page.waitForTimeout(1500);
 }
@@ -65,10 +66,13 @@ for (const C of CASES) for (const scheme of ['light', 'dark']) {
   ok(!(await page.$('#gab')), `${tag}: lần mở đầu (chưa thao tác) không chèn`);
   await navigate(page, WARM); // thao tác đầu: nạp phông của dải (không nạp lúc rảnh) – như người dùng thật đổi trang vài lần
   if (await page.$('#gab')) { await page.evaluate(() => window.App.getappBar.drop()); await page.waitForTimeout(400); } // phông có sẵn từ trước → đã chèn; gỡ để đo lần chèn dưới cùng điều kiện
+  // phông của dải nạp lúc thao tác đầu (bất đồng bộ) – chưa sẵn thì lần đổi trang này không chèn (đúng thiết kế); chờ có điều kiện, tối đa 10 s
+  const fontOk = await page.waitForFunction(() => window.App.getappBar.fontReady(), null, { timeout: 10000 }).then(() => true).catch(() => false);
+  ok(fontOk, `${tag}: phông của dải nạp xong sau thao tác đầu`);
   const c0 = await clsNow(page);
   await navigate(page);
   const shown = await page.waitForSelector('#gab', { state: 'visible', timeout: 3000 }).then(() => true).catch(() => false);
-  const why = shown ? '' : await page.evaluate(() => { const g = window.App.getappBar; return JSON.stringify({ hash: location.hash, eligible: g && g.eligible(), hidden: g && g.hidden(), kind: g && g.kind(), main: !!document.querySelector('.main'), modal: !!document.querySelector('#modal:not([hidden]),dialog[open]'), lkf: document.documentElement.classList.contains('lk-f') }); });
+  const why = shown ? '' : await page.evaluate(() => { const g = window.App.getappBar; return JSON.stringify({ hash: location.hash, eligible: g && g.eligible(), hidden: g && g.hidden(), font: g && g.fontReady(), kind: g && g.kind(), main: !!document.querySelector('.main'), modal: !!document.querySelector('#modal:not([hidden]),dialog[open]'), lkf: document.documentElement.classList.contains('lk-f') }); });
   ok(shown, `${tag}: đổi trang sau thao tác → băng rôn hiện ${why}`);
   const m = await page.evaluate(() => {
     const b = document.getElementById('gab'); if (!b) return null;
