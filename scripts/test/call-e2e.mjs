@@ -220,11 +220,8 @@ if (BEFORE) { // bản cũ: chỉ chụp ảnh để so sánh
   await go(page, '#/pron/weak-forms'); await page.waitForSelector('#pRhythm .rhy-s', { timeout: 15000 });
   ok(await page.$$eval('#pRhythm .rhy-w .ipa', a => a.length) >= 2, 'nhịp câu: hiện IPA dạng yếu');
   await page.evaluate(() => { window.__heard.push('I want to go to the shop'); });
-  const T0 = Date.now(), cons = []; page.on('console', m => { if (/audio|tts|kokoro/i.test(m.text())) cons.push((Date.now() - T0) + ' ' + m.text().slice(0, 160)); });
   await page.click('#rhyGo');
   await page.waitForSelector('#rhyRes .feedback', { timeout: 10000 }).catch(() => {});
-  console.log('DBGMS', Date.now() - T0, JSON.stringify(cons));
-  console.log('DBG', JSON.stringify(await page.evaluate(() => ({ res: document.querySelector('#rhyRes').textContent.slice(0, 80), la: window.LKAudio && 1, stats: (window.LKAudio && 0), kl: !!window.KLocal && { ready: KLocal.ready && KLocal.ready(), allowed: KLocal.allowed && KLocal.allowed() }, ss: { sp: speechSynthesis.speaking, pe: speechSynthesis.pending, pa: speechSynthesis.paused }, ae: document.querySelectorAll('audio').length }))));
   ok(/\/100/.test(await page.textContent('#rhyRes')), 'shadowing: có điểm');
   await page.locator('#pRhythm').scrollIntoViewIfNeeded(); await shot(page, 'pron-rhythm-d');
   ok(!errs.length, 'bakery/P2/phát âm: không lỗi JS' + (errs.length ? ' – ' + errs.join(' | ').slice(0, 400) : ''));
