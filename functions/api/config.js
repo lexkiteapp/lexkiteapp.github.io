@@ -31,6 +31,8 @@ export const DEFAULTS = {
   pt_course_pct: '100',
   tphoto: '1',
 };
+// ja/ko: lộ trình ngày + khung bài (day-ui shell), ready:true ở web/js/target.js (16/12/2026) → mở 100% khi Quản trị chưa đặt; tắt khẩn ja_kill/ko_kill='1' hoặc ja_shell/ko_shell='0'
+Object.assign(DEFAULTS, { ja_course_pct: '100', ko_course_pct: '100' });
 export const TTL = 300;
 const KEY = 'https://cache.lexkite.internal/config/v1';
 const etagOf = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return '"c' + (h >>> 0).toString(36) + s.length.toString(36) + '"'; };

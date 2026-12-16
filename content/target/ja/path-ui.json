@@ -48,7 +48,16 @@
   "stk": "Passed ✓",
   "rvn": "{n} words due for review",
   "rv0": "Nothing to review today",
-  "rvg": "Review now"
+  "rvg": "Review now",
+  "cdq": "Goal for today",
+  "own": "Write 1–2 sentences of your own using {p}",
+  "ownh": "Type your sentences here",
+  "ck1": "The pattern is correct",
+  "ck2": "Particles and endings are correct",
+  "ck3": "The polite です・ます style is correct",
+  "fq": "Final review: {n} questions",
+  "fok": "Passed! {a} of {b} correct",
+  "fno": "{a} of {b} correct. You need at least 4 of 5, so try again."
  },
  "vi": {
   "ti": "Lộ trình ngày: tiếng Nhật",
@@ -99,7 +108,16 @@
   "stk": "Đã đạt ✓",
   "rvn": "{n} từ cần ôn",
   "rv0": "Hôm nay không có từ cần ôn",
-  "rvg": "Ôn ngay"
+  "rvg": "Ôn ngay",
+  "cdq": "Mục tiêu hôm nay",
+  "own": "Viết 1–2 câu của bạn dùng {p}",
+  "ownh": "Gõ câu của bạn ở đây",
+  "ck1": "Đúng công thức",
+  "ck2": "Đúng tiểu từ và đuôi câu",
+  "ck3": "Đúng thể lịch sự です・ます",
+  "fq": "Ôn cuối bài: {n} câu",
+  "fok": "Đạt! Đúng {a}/{b} câu",
+  "fno": "Đúng {a}/{b} câu. Cần ít nhất 4/5, hãy làm lại nhé."
  },
  "es": {
   "ti": "Ruta diaria: japonés",
@@ -150,7 +168,16 @@
   "stk": "Aprobado ✓",
   "rvn": "{n} palabras por repasar",
   "rv0": "Nada que repasar hoy",
-  "rvg": "Repasar ahora"
+  "rvg": "Repasar ahora",
+  "cdq": "Objetivo de hoy",
+  "own": "Escribe 1–2 frases tuyas con {p}",
+  "ownh": "Escribe tus frases aquí",
+  "ck1": "La estructura es correcta",
+  "ck2": "Las partículas y las terminaciones son correctas",
+  "ck3": "El estilo cortés です・ます es correcto",
+  "fq": "Repaso final: {n} preguntas",
+  "fok": "¡Superado! {a} de {b} correctas",
+  "fno": "{a} de {b} correctas. Necesitas al menos 4 de 5; inténtalo de nuevo."
  },
  "pt": {
   "ti": "Trilha diária: japonês",
@@ -201,7 +228,16 @@
   "stk": "Aprovado ✓",
   "rvn": "{n} palavras para revisar",
   "rv0": "Nada para revisar hoje",
-  "rvg": "Revisar agora"
+  "rvg": "Revisar agora",
+  "cdq": "Meta de hoje",
+  "own": "Escreva 1–2 frases suas usando {p}",
+  "ownh": "Digite suas frases aqui",
+  "ck1": "A estrutura está correta",
+  "ck2": "As partículas e as terminações estão corretas",
+  "ck3": "O estilo educado です・ます está correto",
+  "fq": "Revisão final: {n} perguntas",
+  "fok": "Aprovado! {a} de {b} corretas",
+  "fno": "{a} de {b} corretas. É preciso acertar pelo menos 4 de 5; tente de novo."
  },
  "fr": {
   "ti": "Parcours quotidien : japonais",
@@ -252,7 +288,16 @@
   "stk": "Réussi ✓",
   "rvn": "{n} mots à réviser",
   "rv0": "Rien à réviser aujourd’hui",
-  "rvg": "Réviser maintenant"
+  "rvg": "Réviser maintenant",
+  "cdq": "Objectif du jour",
+  "own": "Écrivez 1 à 2 phrases de vous avec {p}",
+  "ownh": "Saisissez vos phrases ici",
+  "ck1": "La structure est correcte",
+  "ck2": "Les particules et les terminaisons sont correctes",
+  "ck3": "Le style poli です・ます est correct",
+  "fq": "Révision finale : {n} questions",
+  "fok": "Réussi ! {a} sur {b} correctes",
+  "fno": "{a} sur {b} correctes. Il faut au moins 4 sur 5 ; réessayez."
  },
  "de": {
   "ti": "Tagespfad: Japanisch",
@@ -303,7 +348,16 @@
   "stk": "Bestanden ✓",
   "rvn": "{n} Wörter zu wiederholen",
   "rv0": "Heute nichts zu wiederholen",
-  "rvg": "Jetzt wiederholen"
+  "rvg": "Jetzt wiederholen",
+  "cdq": "Ziel für heute",
+  "own": "Schreiben Sie 1–2 eigene Sätze mit {p}",
+  "ownh": "Geben Sie hier Ihre Sätze ein",
+  "ck1": "Das Muster ist richtig",
+  "ck2": "Partikeln und Endungen sind richtig",
+  "ck3": "Der höfliche Stil です・ます ist richtig",
+  "fq": "Abschlusswiederholung: {n} Fragen",
+  "fok": "Bestanden! {a} von {b} richtig",
+  "fno": "{a} von {b} richtig. Sie brauchen mindestens 4 von 5, versuchen Sie es noch einmal."
  },
  "id": {
   "ti": "Jalur harian: bahasa Jepang",
@@ -354,7 +408,16 @@
   "stk": "Lulus ✓",
   "rvn": "{n} kata perlu diulang",
   "rv0": "Tidak ada yang perlu diulang hari ini",
-  "rvg": "Ulangi sekarang"
+  "rvg": "Ulangi sekarang",
+  "cdq": "Tujuan hari ini",
+  "own": "Tulis 1–2 kalimat Anda sendiri dengan {p}",
+  "ownh": "Ketik kalimat Anda di sini",
+  "ck1": "Pola sudah benar",
+  "ck2": "Partikel dan akhiran sudah benar",
+  "ck3": "Gaya sopan です・ます sudah benar",
+  "fq": "Ulasan akhir: {n} soal",
+  "fok": "Lulus! {a} dari {b} benar",
+  "fno": "{a} dari {b} benar. Minimal 4 dari 5, silakan coba lagi."
  },
  "th": {
   "ti": "เส้นทางรายวัน: ภาษาญี่ปุ่น",
@@ -405,7 +468,16 @@
   "stk": "ผ่านแล้ว ✓",
   "rvn": "{n} คำที่ต้องทบทวน",
   "rv0": "วันนี้ไม่มีคำให้ทบทวน",
-  "rvg": "ทบทวนเลย"
+  "rvg": "ทบทวนเลย",
+  "cdq": "เป้าหมายวันนี้",
+  "own": "เขียนประโยคของคุณเอง 1–2 ประโยคโดยใช้ {p}",
+  "ownh": "พิมพ์ประโยคของคุณที่นี่",
+  "ck1": "โครงสร้างถูกต้อง",
+  "ck2": "คำช่วยและคำลงท้ายถูกต้อง",
+  "ck3": "ใช้รูปสุภาพ です・ます ถูกต้อง",
+  "fq": "ทบทวนท้ายบท: {n} ข้อ",
+  "fok": "ผ่านแล้ว! ถูก {a} จาก {b} ข้อ",
+  "fno": "ถูก {a} จาก {b} ข้อ ต้องถูกอย่างน้อย 4 จาก 5 ลองใหม่อีกครั้ง"
  },
  "zh": {
   "ti": "每日路径：日语",
@@ -456,7 +528,16 @@
   "stk": "已通过 ✓",
   "rvn": "{n} 个词待复习",
   "rv0": "今天没有要复习的词",
-  "rvg": "立即复习"
+  "rvg": "立即复习",
+  "cdq": "今日目标",
+  "own": "用{p}写 1–2 个你自己的句子",
+  "ownh": "在这里输入你的句子",
+  "ck1": "句型正确",
+  "ck2": "助词和词尾正确",
+  "ck3": "敬语体 です・ます 正确",
+  "fq": "课末复习：{n} 题",
+  "fok": "通过！答对 {a}/{b} 题",
+  "fno": "答对 {a}/{b} 题。至少需要答对 5 题中的 4 题，请再试一次。"
  },
  "ja": {
   "ti": "毎日の学習パス：日本語",
@@ -507,7 +588,16 @@
   "stk": "合格 ✓",
   "rvn": "復習する単語：{n}語",
   "rv0": "今日は復習する単語はありません",
-  "rvg": "今すぐ復習"
+  "rvg": "今すぐ復習",
+  "cdq": "今日の目標",
+  "own": "{p}を使って自分の文を 1～2 文書きましょう",
+  "ownh": "ここに文を入力してください",
+  "ck1": "文型が合っている",
+  "ck2": "助詞と語尾が合っている",
+  "ck3": "丁寧な「です・ます」体になっている",
+  "fq": "最後の復習：{n} 問",
+  "fok": "合格！{a}/{b} 問正解",
+  "fno": "{a}/{b} 問正解。5 問中 4 問以上の正解が必要です。もう一度挑戦しましょう。"
  },
  "ko": {
   "ti": "일일 학습 경로: 일본어",
@@ -558,7 +648,16 @@
   "stk": "통과 ✓",
   "rvn": "복습할 단어 {n}개",
   "rv0": "오늘 복습할 단어가 없어요",
-  "rvg": "지금 복습"
+  "rvg": "지금 복습",
+  "cdq": "오늘의 목표",
+  "own": "{p}을(를) 써서 나만의 문장을 1~2개 써 보세요",
+  "ownh": "여기에 문장을 입력하세요",
+  "ck1": "문형이 맞아요",
+  "ck2": "조사와 어미가 맞아요",
+  "ck3": "정중체 「です・ます」가 맞아요",
+  "fq": "마무리 복습: {n}문제",
+  "fok": "통과! {b}문제 중 {a}문제 정답",
+  "fno": "{b}문제 중 {a}문제 정답이에요. 5문제 중 4문제 이상 맞혀야 해요. 다시 도전해 보세요."
  },
  "hi": {
   "ti": "दैनिक पथ: जापानी",
@@ -609,7 +708,16 @@
   "stk": "उत्तीर्ण ✓",
   "rvn": "{n} शब्द दोहराने हैं",
   "rv0": "आज दोहराने के लिए कुछ नहीं",
-  "rvg": "अभी दोहराएँ"
+  "rvg": "अभी दोहराएँ",
+  "cdq": "आज का लक्ष्य",
+  "own": "{p} का उपयोग करके अपने 1–2 वाक्य लिखें",
+  "ownh": "अपने वाक्य यहाँ टाइप करें",
+  "ck1": "संरचना सही है",
+  "ck2": "परसर्ग और प्रत्यय सही हैं",
+  "ck3": "शिष्ट शैली です・ます सही है",
+  "fq": "अंतिम दोहराव: {n} प्रश्न",
+  "fok": "उत्तीर्ण! {b} में से {a} सही",
+  "fno": "{b} में से {a} सही। 5 में से कम से कम 4 सही होने चाहिए, फिर से कोशिश करें।"
  },
  "ar": {
   "ti": "المسار اليومي: اليابانية",
@@ -660,7 +768,16 @@
   "stk": "ناجح ✓",
   "rvn": "{n} كلمات للمراجعة",
   "rv0": "لا شيء للمراجعة اليوم",
-  "rvg": "راجع الآن"
+  "rvg": "راجع الآن",
+  "cdq": "هدف اليوم",
+  "own": "اكتب جملة أو جملتين من عندك باستخدام {p}",
+  "ownh": "اكتب جملك هنا",
+  "ck1": "التركيب صحيح",
+  "ck2": "الأدوات واللواحق صحيحة",
+  "ck3": "أسلوب المخاطبة المهذبة です・ます صحيح",
+  "fq": "المراجعة الأخيرة: {n} أسئلة",
+  "fok": "نجحت! {a} من {b} صحيحة",
+  "fno": "{a} من {b} صحيحة. تحتاج إلى 4 من 5 على الأقل، حاول مرة أخرى."
  },
  "ru": {
   "ti": "Ежедневный путь: японский",
@@ -711,7 +828,16 @@
   "stk": "Сдано ✓",
   "rvn": "Слов для повторения: {n}",
   "rv0": "Сегодня повторять нечего",
-  "rvg": "Повторить сейчас"
+  "rvg": "Повторить сейчас",
+  "cdq": "Цель на сегодня",
+  "own": "Напишите 1–2 своих предложения с {p}",
+  "ownh": "Введите свои предложения здесь",
+  "ck1": "Конструкция верна",
+  "ck2": "Частицы и окончания верны",
+  "ck3": "Вежливый стиль です・ます верен",
+  "fq": "Итоговое повторение: {n} вопросов",
+  "fok": "Зачёт! Верно {a} из {b}",
+  "fno": "Верно {a} из {b}. Нужно не меньше 4 из 5, попробуйте ещё раз."
  },
  "tr": {
   "ti": "Günlük yol: Japonca",
@@ -762,6 +888,15 @@
   "stk": "Geçti ✓",
   "rvn": "{n} kelime tekrar bekliyor",
   "rv0": "Bugün tekrar edilecek bir şey yok",
-  "rvg": "Şimdi tekrar et"
+  "rvg": "Şimdi tekrar et",
+  "cdq": "Bugünün hedefi",
+  "own": "{p} ile kendi cümlelerinizden 1–2 tane yazın",
+  "ownh": "Cümlelerinizi buraya yazın",
+  "ck1": "Kalıp doğru",
+  "ck2": "Ekler ve sonlar doğru",
+  "ck3": "Nazik です・ます üslubu doğru",
+  "fq": "Son tekrar: {n} soru",
+  "fok": "Geçtiniz! {b} sorudan {a} doğru",
+  "fno": "{b} sorudan {a} doğru. 5 sorudan en az 4 doğru gerekir, tekrar deneyin."
  }
 }
