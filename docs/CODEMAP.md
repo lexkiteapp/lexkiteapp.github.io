@@ -11,7 +11,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `functions/` (124 file): Cloudflare Pages Functions = backend /api/* (file _*.js là helper dùng chung)
 - `workers/` (17 file): Cloudflare Workers riêng: audio, dict, gemini (AI), mail, media; workers/lib dùng chung
 - `scripts/` (2001 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
-- `.github/workflows/` (294 file): CI/CD + việc nền theo lịch (xem mục Workflows)
+- `.github/workflows/` (295 file): CI/CD + việc nền theo lịch (xem mục Workflows)
 - `infra/` (22 file): Sổ hạ tầng JSON: resources, jobs (nguồn của docs/JOBS.md), media-repos, schema.lock
 - `brand/` (1209 file): tokens.json (màu), logo, stitch/ (ref + DTCG), library/ (kho cảnh/clip video)
 - `content/` (11022 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
@@ -113,9 +113,9 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `welcome-page.js`: welcome
 - `write.js`: write
 
-## Workflows (294) theo trigger – tên + mô tả đủ: json `workflows`
+## Workflows (295) theo trigger – tên + mô tả đủ: json `workflows`
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.workflows.filter(w=>/regex/.test(w.file)).map(w=>w.file+' ['+w.triggers+'] '+w.desc).join('\n'))"`
-[cron,manual] 63 · [push:main,pr,manual] 58 · [manual] 57 · [push:main,manual] 23 · [push:main,cron,manual] 22 · [pr,manual] 14 · [push,manual] 12 · [pr,cron,manual] 9 · [push:main,pr,cron,manual] 7 · [cron,manual,after-wf] 4 · [push,pr,manual] 4 · [pr] 3 · [call] 2 · [manual,call] 2 · [push] 2 · [?] 1 · [after-wf] 1 · [manual,after-wf] 1 · [manual,after-wf,call] 1 · [pr,call] 1 · [pr,cron,manual,after-wf] 1 · [push,cron,manual] 1 · [push:main,cron,manual,after-wf] 1 · [push:main,pr] 1 · [push:main,pr,cron,manual,call] 1 · [push:main,pr,manual,after-wf,call] 1 · [push:main,pr,manual,call] 1
+[cron,manual] 63 · [manual] 58 · [push:main,pr,manual] 58 · [push:main,manual] 23 · [push:main,cron,manual] 22 · [pr,manual] 14 · [push,manual] 12 · [pr,cron,manual] 9 · [push:main,pr,cron,manual] 7 · [cron,manual,after-wf] 4 · [push,pr,manual] 4 · [pr] 3 · [call] 2 · [manual,call] 2 · [push] 2 · [?] 1 · [after-wf] 1 · [manual,after-wf] 1 · [manual,after-wf,call] 1 · [pr,call] 1 · [pr,cron,manual,after-wf] 1 · [push,cron,manual] 1 · [push:main,cron,manual,after-wf] 1 · [push:main,pr] 1 · [push:main,pr,cron,manual,call] 1 · [push:main,pr,manual,after-wf,call] 1 · [push:main,pr,manual,call] 1
 
 ## Test (771) → vùng phủ – tên + file đích đủ: json `tests`
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter(t=>/regex|vùng/.test(t.test+t.area)).map(t=>t.file+' → '+t.targets).join('\n'))"`
