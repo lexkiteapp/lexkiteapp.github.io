@@ -11,14 +11,51 @@
   if (!document.getElementById('mgCss')) { const st = document.createElement('style'); st.id = 'mgCss'; st.textContent = `.match-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .7rem; } .tile { min-height: 96px; padding: .7rem; border-radius: 14px; border: 2px solid var(--line); border-bottom-width: 4px; background: var(--surface); cursor: pointer; font-weight: 700; display: grid; place-items: center; text-align: center; transition: transform .12s, opacity .3s, border-color .12s; font-size: .95rem; } .tile:hover { border-color: var(--primary); } .tile.sel { border-color: var(--primary); background: var(--primary-soft); } .tile.bad { border-color: var(--again); background: var(--again-soft); animation: shakeWrong .35s ease-in-out; } .tile.gone { opacity: 0; transform: scale(.85); pointer-events: none; } @media (max-width: 900px) { .match-grid { grid-template-columns: repeat(3, 1fr); } } @media (max-width: 480px) { .match-grid { grid-template-columns: repeat(2, 1fr); } }`; document.head.appendChild(st); }
   window.StudyGames = H => {
     const { accent, emptySource, head, mean, norm, picOk, pool, practiceDone, runQuiz, srcName } = H;
+  // Từ ghép sai → vào hàng ôn SRS (thẻ đã có: đến hạn ngay; từ chưa có: thêm thẻ mới). Ván từ thẻ đến hạn do D4 chấm nên không làm hai lần.
+  async function queueReview(words) {
+    let n = 0; const now = Date.now();
+    for (const w of words) {
+      try {
+        if (App.inDeck(w.word)) { await Cards.patch(w.word, c => { if (c.srs && (c.srs.due || 0) > now) c.srs.due = now; }); n++; }
+        else { await App.addWord(INDEX[w.word.toLowerCase()] || w, null, { silent: true }); n++; }
+      } catch (e) { /* bỏ qua một thẻ lỗi */ }
+    }
+    return n;
+  }
   function runMatch(src) {
     const list = pool(src).filter(w => w.vi);
-    const items = window.Distract ? Distract.distinct(shuffle(list), 6) : shuffle(list).slice(0, 6); // không hai từ cùng nghĩa trong một ván
+    const V2 = window.MatchV2 && MatchV2.on() ? window.MatchV2 : null;
+    const B = V2 ? V2.build(list, { n: 6, mean, shuffle }) : null;
+    const items = V2 ? B.items : window.Distract ? Distract.distinct(shuffle(list), 6) : shuffle(list).slice(0, 6); // không hai từ cùng nghĩa trong một ván
     if (items.length < 3) return emptySource(src);
+    const d4p = src === 'due' ? App.need('d4').catch(() => 0) : null; // D4: ván từ thẻ đến hạn → chấm FSRS (gói lười d4, chỉ nhóm on)
+    const finish = async (r, v2) => {
+      const { misses, time, wrongW, lat } = r;
+      if (window.PlayBlitz && PlayBlitz.miss) items.filter(w => wrongW.has(w.word)).forEach(PlayBlitz.miss);
+      const best = state.game.best.match;
+      const xp = Game.xpFor('game', { right: items.length - Math.min(misses, items.length), total: items.length }); // không thưởng tốc độ – kỷ lục giờ vẫn có huy hiệu Tia chớp
+      await App.reward({ matches: 1, quizzes: 1, perfect: misses === 0 ? 1 : 0, matchTime: time, xp });
+      let d4n = 0;
+      if (d4p) { await d4p; const D = window.D4; if (D && D.on()) { const R = D.round(); d4n = await D.recordAll(D.matchGrades(items, wrongW, lat)); R.finish(time * 1000); if (d4n) toast(t('Đã cập nhật lịch ôn cho {n} thẻ', { n: d4n })); } } // Quên nếu từng ghép nhầm · Khó nếu < 400 ms · còn lại Nhớ
+      const wrongItems = items.filter(w => wrongW.has(w.word));
+      if (v2 && !d4n && wrongItems.length) { const qn = await queueReview(wrongItems); if (qn) toast(t('Đã đưa {n} từ vào hàng ôn', { n: qn })); }
+      const h0 = location.hash, rec = !best || time < best, pct = Math.round(items.length / (items.length + misses) * 100);
+      await App.need('gend').catch(() => {});
+      const pair = w => `<span lang="en">${esc(w.word)}</span> = ${esc(mean(w))}`;
+      if (location.hash === h0 && window.GameEnd) GameEnd.show(view, { icon: '⚡', chip: t('Ghép thẻ'), head: rec ? '🏅 ' + t('Kỷ lục mới!') : t('Kỷ lục của bạn: {best}s', { best }), acc: pct, xp, good: 0,
+        tiles: [[time + 's', t('Thời gian')], [misses, t('Lần sai')], [(rec ? time : best) + 's', t('Kỷ lục')]],
+        words: items.map(w => w.word), more: (wrongItems.length ? GameEnd.row('flag', t('Từ cần ôn lại'), wrongItems.map(pair).join(' · ')) : '') + GameEnd.row('style', '', items.map(pair).join(' · ')),
+        again: { label: t('Chơi lại'), fn: () => runMatch(src) }, rev: { label: t('Chế độ khác'), href: '#/practice?src=' + encodeURIComponent(src) } });
+      practiceDone({ mode: 'match', src, pct: 100 });
+    };
+    if (V2) {
+      V2.play({ view, t, UI, App, items, left: B.left, right: B.right, labels: B.labels, full: B.full, title: t('Ghép từ với nghĩa đúng') + ' · ' + srcName(src), backHref: App.backHref(), speak: w => speak(w, accent()), onDone: r => finish(r, true) });
+      return;
+    }
     const tiles = shuffle([...items.map(w => ({ id: w.word, label: w.word, kind: 'en' })), ...items.map(w => ({ id: w.word, label: mean(w), kind: 'vi' }))]);
     const t0 = performance.now();
     let sel = null, left = items.length, misses = 0, timer;
-    const d4p = src === 'due' ? App.need('d4').catch(() => 0) : null, wrongW = new Set(), lat = {}; let tDone = performance.now(); // D4: ván từ thẻ đến hạn → chấm FSRS (gói lười d4, chỉ nhóm on)
+    const wrongW = new Set(), lat = {}; let tDone = performance.now();
     view.innerHTML = `<div class="study-wrap" style="max-width:820px">
       <div class="study-top"><a class="icon-btn" href="${App.backHref()}" title="${t('Thoát')}">✕</a><div class="grow small muted">⚡ ${t('Ghép từ với nghĩa đúng')} · ${esc(srcName(src))}</div><span class="timer" id="timer">0.0s</span></div>
       <div class="match-grid">${tiles.map((tl, i) => `<button class="tile" data-i="${i}">${esc(tl.label)}</button>`).join('')}</div>
@@ -35,28 +72,12 @@
       if (a.kind === t.kind) { sel.classList.remove('sel'); sel = b; b.classList.add('sel'); Sfx.pop(); return; } // chạm ô cùng cột (từ → từ khác) = đổi ý, không phải ghép sai
       if (a.id === t.id && a.kind !== t.kind) {
         lat[t.id] = Math.round(performance.now() - tDone); tDone = performance.now(); Sfx.answer(true, { el: b }); sel.classList.add('gone'); b.classList.add('gone'); sel = null; left--;
-        if (!left) done();
+        if (!left) { clearInterval(timer); finish({ items, misses, time: +((performance.now() - t0) / 1000 + misses).toFixed(1), wrongW, lat, perfect: !misses }, false); }
       } else {
         wrongW.add(a.id); wrongW.add(t.id); Sfx.answer(false, { el: b }); misses++; const s = sel; s.classList.remove('sel'); s.classList.add('bad'); b.classList.add('bad');
         setTimeout(() => { s.classList.remove('bad'); b.classList.remove('bad'); }, 400); sel = null;
       }
     });
-    async function done() {
-      clearInterval(timer); if (window.PlayBlitz && PlayBlitz.miss) items.filter(w => wrongW.has(w.word)).forEach(PlayBlitz.miss);
-      const time = +((performance.now() - t0) / 1000 + misses).toFixed(1);
-      const best = state.game.best.match;
-      const xp = Game.xpFor('game', { right: items.length - Math.min(misses, items.length), total: items.length }); // không thưởng tốc độ – kỷ lục giờ vẫn có huy hiệu Tia chớp
-      await App.reward({ matches: 1, quizzes: 1, perfect: misses === 0 ? 1 : 0, matchTime: time, xp });
-      let d4n = 0;
-      if (d4p) { await d4p; const D = window.D4; if (D && D.on()) { const R = D.round(); d4n = await D.recordAll(D.matchGrades(items, wrongW, lat)); R.finish(time * 1000); if (d4n) toast(t('Đã cập nhật lịch ôn cho {n} thẻ', { n: d4n })); } } // Quên nếu từng ghép nhầm · Khó nếu < 400 ms · còn lại Nhớ
-      const h0 = location.hash, rec = !best || time < best, pct = Math.round(items.length / (items.length + misses) * 100);
-      await App.need('gend').catch(() => {});
-      if (location.hash === h0 && window.GameEnd) GameEnd.show(view, { icon: '⚡', chip: t('Ghép thẻ'), head: rec ? '🏅 ' + t('Kỷ lục mới!') : t('Kỷ lục của bạn: {best}s', { best }), acc: pct, xp, good: 0,
-        tiles: [[time + 's', t('Thời gian')], [misses, t('Lần sai')], [(rec ? time : best) + 's', t('Kỷ lục')]],
-        words: items.map(w => w.word), more: GameEnd.row('style', '', items.map(w => `<span lang="en">${esc(w.word)}</span> = ${esc(mean(w))}`).join(' · ')),
-        again: { label: t('Chơi lại'), fn: () => runMatch(src) }, rev: { label: t('Chế độ khác'), href: '#/practice?src=' + encodeURIComponent(src) } });
-      practiceDone({ mode: 'match', src, pct: 100 });
-    }
   }
 
   // ---------- Luyện phát âm (nhận dạng giọng nói) ----------

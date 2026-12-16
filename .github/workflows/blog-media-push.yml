@@ -1,0 +1,43 @@
+# ci-policy: no-concurrency – chạy tay, mỗi lượt một release khác nhau; nhóm chung sẽ huỷ lượt chờ = mất việc đăng ảnh
+# Đăng ảnh hero blog ĐÃ DUYỆT (blog/p/<h16>-<cỡ>.avif|webp từ scripts/blog hero Muse) từ một release NHÁP lên kho img m4 (m1 đầy) – KHÔNG R2, KHÔNG vẽ.
+# Worker media (workers/media/index.js blogM4) thử m4 trước rồi m1: URL media.lexkite.com/blog/p/… không đổi. Key MEDIA4_DEPLOY_KEY ở secret.
+# Cách dùng: gh release create <tag> --draft + gh release upload <tag> blog/p/* → Actions › blog-media-push › tag. Xong: HEAD 200 trên GitHub Pages của kho img.
+name: blog-media-push
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: 'Release nháp chứa <h16>-<cỡ>.avif|webp (vd. blog-hero-stage-4)', required: true }
+permissions: { contents: read }
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Tải ảnh từ release nháp
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ inputs.tag }}' }
+        run: |
+          mkdir -p .media-out/blog/p && gh release download "$TAG" -R "$GITHUB_REPOSITORY" -D .media-out/blog/p
+          ls .media-out/blog/p | grep -vE '^[0-9a-f]{16}-(480|960|1440)\.(webp|avif)$' && { echo "::error::tên tệp lạ (chỉ nhận <h16>-<480|960|1440>.webp|avif)"; exit 1; } || true
+          echo "tệp: $(ls .media-out/blog/p | wc -l)"
+          find .media-out/blog/p -type f -size +100k | head -3 | grep . && { echo "::error::tệp > 100 KB (trần hero 1440)"; exit 1; } || true
+      - name: Đăng m4
+        env: { K: '${{ secrets.MEDIA4_DEPLOY_KEY }}', TAG: '${{ inputs.tag }}', RID: '${{ github.run_id }}' }
+        run: |
+          [ -n "$K" ] || { echo "::error::thiếu secret MEDIA4_DEPLOY_KEY"; exit 1; }
+          install -m 600 /dev/null "$RUNNER_TEMP/m4key" && printf '%s\n' "$K" > "$RUNNER_TEMP/m4key"
+          MEDIA_KEY_M4="$RUNNER_TEMP/m4key" node scripts/media/push.mjs --src .media-out --kind img --repo m4 --msg "blog-media-push: $TAG (run $RID)"
+      - name: Kiểm 200 trên GitHub Pages của m4 (Pages cần ~1–2 phút)
+        run: |
+          cat > $RUNNER_TEMP/v.mjs <<'J'
+          import fs from 'fs';
+          const { loadRepos } = await import(process.cwd() + '/scripts/lib/media-repos.mjs');
+          const o = 'https://lexkiteapp.github.io/' + loadRepos().repos.find(r => r.id === 'm4').repo.split('/')[1];
+          const fl = fs.readdirSync('.media-out/blog/p'); let bad = [];
+          for (let t = 0; t < 6; t++) { bad = []; for (const f of fl) { let ok = false; try { ok = (await fetch(`${o}/blog/p/${f}`, { method: 'HEAD' })).ok; } catch {} if (!ok) bad.push(f); } if (!bad.length) break; await new Promise(r => setTimeout(r, 30000)); }
+          console.log(`✓ ${fl.length - bad.length}/${fl.length} có trên GitHub Pages của m4`); if (bad.length) { console.error('thiếu:', bad.slice(0, 20).join(' ')); process.exit(1); }
+          J
+          node $RUNNER_TEMP/v.mjs
