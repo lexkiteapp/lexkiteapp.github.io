@@ -75,3 +75,14 @@ assert.ok(cacheHit('HIT') && cacheHit('REVALIDATED') && cacheHit('STALE')); asse
     }
   } finally { globalThis.fetch = real; } }
 console.log('cdn-r2: OK');
+// Worker media: ảnh blog/p mới (hero Muse) nằm ở m4 → Worker thử m4 trước, trượt thì lùi về m1 (ORIGIN); tên lạ không đi m4
+{ const W = (await import('data:text/javascript,' + encodeURIComponent(fs.readFileSync('workers/media/index.js', 'utf8')))).default, real = globalThis.fetch, seen = [];
+  globalThis.fetch = async u => { u = String(u); seen.push(u); return u.includes('lexkite-media-4') && u.endsWith('/blog/p/0123456789abcdef-960.webp') ? new Response('x', { status: 200 }) : new Response('no', { status: 404 }); };
+  try {
+    const hit = await W.fetch(new Request('https://media.lexkite.com/blog/p/0123456789abcdef-960.webp'), {}, {});
+    assert.equal(hit.status, 200); assert.equal(hit.headers.get('x-origin'), 'm4'); assert.ok(seen[0].includes('lexkite-media-4'));
+    seen.length = 0; const miss = await W.fetch(new Request('https://media.lexkite.com/blog/p/fedcba9876543210-960.webp'), {}, {});
+    assert.equal(miss.status, 404); assert.ok(seen.some(u => u.includes('lexkite-media-4')) && seen.some(u => u.includes('/lexkite-media/blog/p/')), 'm4 rồi m1');
+    seen.length = 0; await W.fetch(new Request('https://media.lexkite.com/blog/p/other.webp'), {}, {}); assert.ok(!seen.some(u => u.includes('lexkite-media-4')), 'tên lạ không đi m4');
+  } finally { globalThis.fetch = real; } }
+console.log('media worker: blog/p → m4 rồi m1 OK');
