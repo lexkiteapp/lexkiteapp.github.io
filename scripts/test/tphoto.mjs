@@ -57,6 +57,7 @@ const mk = (cfgv, hash = '#/', store = {}) => {
   ok(on === 50 && off === 50 && none === 0, `chia 50/50: on ${on} off ${off} ngoài ${none}`);
   ok(mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '5' }).g.TPhoto.arm() === 'on' && mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '55' }).g.TPhoto.arm() === 'off' && mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '30' }).g.TPhoto.arm() === '', 'tphoto_pct=10 → [0,10) on, [50,60) đối chứng');
   ok(mk({ tphoto: '1' }).g.TPhoto.arm() === '', "cfg '1' = bật cho mọi người, không đo nhóm");
+  ok(mk({}).g.TPhoto.on() && mk({ tphoto_pct: 50 }, '#/', { 'lk.tphotob': '70' }).g.TPhoto.on() === false, 'khách mới chưa có cấu hình → ẢNH (Emma/James); chỉ khi đặt tphoto_pct mới chia nhóm thử');
   { const w = mk({ tphoto: '1' }).g; w.navigator.webdriver = true; ok(!w.TPhoto.on() && w.TPhoto.arm() === '', 'trình duyệt tự động không vào nhóm'); }
   // MẶC ĐỊNH = ảnh: mọi hàm Chars.* trả ảnh/clip đều là Emma/James, nơi gọi không phải xin; tắt khẩn → nguyên 2D
   const s1 = a.Chars.slot('ama', { pose: 'happy', size: 'xl' }), sm = a.Chars.slot('ama', { pose: 'happy', size: 's', idle: true });
