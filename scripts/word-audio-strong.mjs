@@ -7,7 +7,7 @@ export const STRONG = {
   have: ['hˈav', 'hˈæv'], be: ['bˈiː', 'bˈiː'], some: ['sˈʌm', 'sˈʌm'], than: ['ðˈan', 'ðˈæn'], that: ['ðˈat', 'ðˈæt'], there: ['ðˈeə', 'ðˈɛɹ'],
   you: ['jˈuː', 'jˈuː'], we: ['wˈiː', 'wˈiː'], she: ['ʃˈiː', 'ʃˈiː'], he: ['hˈiː', 'hˈiː'], or: ['ˈɔː', 'ˈɔːɹ'], nor: ['nˈɔː', 'nˈɔːɹ'],
   // 16/12: từ đời sống (lô lexicon 281) bf_emma/af_heart đọc sai âm → phiên âm từ điển (Anh | Mỹ); cổng Whisper + độ dài vẫn quyết định
-  trousers: ['tɹˈaʊzəz', 'tɹˈaʊzɚz'], pork: ['pˈɔːk', 'pˈɔːɹk'], plum: ['plˈʌm', 'plˈʌm'], sauce: ['sˈɔːs', 'sˈɔːs'], jar: ['dʒˈɑː', 'dʒˈɑːɹ'],
+  trousers: ['tɹˈaʊzəz', 'tɹˈaʊzɚz'], plum: ['plˈʌm', 'plˈʌm'], sauce: ['sˈɔːs', 'sˈɔːs'], jar: ['dʒˈɑː', 'dʒˈɑːɹ'],
   scissors: ['sˈɪzəz', 'sˈɪzɚz'], monk: ['mˈʌŋk', 'mˈʌŋk'], chalk: ['tʃˈɔːk', 'tʃˈɔːk'], choir: ['kwˈaɪə', 'kwˈaɪɚ'], mill: ['mˈɪl', 'mˈɪl'],
   mare: ['mˈeə', 'mˈɛɹ'], shorts: ['ʃˈɔːts', 'ʃˈɔːɹts'], socks: ['sˈɒks', 'sˈɑːks'], faucet: ['fˈɔːsɪt', 'fˈɔːsɪt'], skates: ['skˈeɪts', 'skˈeɪts'],
   bathtub: ['bˈɑːθtʌb', 'bˈæθtʌb'], lamb: ['lˈam', 'lˈæm'], marsh: ['mˈɑːʃ', 'mˈɑːɹʃ'], mattress: ['mˈatɹəs', 'mˈætɹəs'], hare: ['hˈeə', 'hˈɛɹ'],
