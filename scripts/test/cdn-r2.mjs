@@ -101,3 +101,11 @@ console.log('media worker: blog/p → m4 rồi m1 OK');
     assert.equal(bad.status, 404); assert.equal(seen.length, 0, 'tên lạ không gọi gốc');
   } finally { globalThis.fetch = real; } }
 console.log('media worker: empty/ → m4 OK');
+// Luật zone /empty/* → Worker (R2 frozen: không ghi): kế hoạch idempotent, route đúng pattern/script
+{ const { planRoutes, EMPTY_ROUTES } = await import('../cdn/cutover.mjs');
+  assert.deepEqual(EMPTY_ROUTES, [{ pattern: 'media.lexkite.com/empty/*', script: 'lexkite-media' }]);
+  assert.deepEqual(planRoutes([]).map(p => p.op), ['create']);
+  assert.deepEqual(planRoutes([{ id: 'r1', pattern: 'media.lexkite.com/empty/*', script: 'lexkite-media' }]).map(p => p.op), ['keep']);
+  assert.deepEqual(planRoutes([{ id: 'r1', pattern: 'media.lexkite.com/empty/*', script: 'other' }]).map(p => [p.op, p.id]), [['update', 'r1']]);
+  assert.deepEqual(planRoutes([{ id: 'r2', pattern: 'x/*', script: 'lexkite-media' }]).map(p => p.op), ['create'], 'route khác giữ nguyên'); }
+console.log('cutover: route empty/* OK');

@@ -4,6 +4,7 @@
 //   node scripts/cdn/cutover.mjs prepare            → tạo bucket (apac) + CORS + Cache Rule + Transform Rule (giữ nguyên luật khác của zone)
 //   node scripts/cdn/cutover.mjs switch --host audio → cổng: _mirror/status.json đủ (thiếu 0, lỗi 0, < 26 h) → gỡ tên miền Worker → gắn tên miền R2
 //   node scripts/cdn/cutover.mjs verify --host audio → mẫu thật qua tên miền: 200/206 Range, kiểu, cache, CORS, lần 2 HIT
+//   node scripts/cdn/cutover.mjs route|unroute      → luật Worker của zone: media.lexkite.com/empty/* → Worker lexkite-media (Kit trạng thái trống ở m4, KHÔNG ghi R2); route kèm kiểm GET 200 x-origin m4
 //   node scripts/cdn/cutover.mjs rollback --host audio → gỡ tên miền R2 → gắn lại Worker (Worker vẫn deploy, không xoá)
 // Token: CLOUDFLARE_API_TOKEN hoặc ~/.config/lexkite/cf-token – quyền: Workers R2 Storage Edit, Workers Scripts Edit,
 // Zone lexkite.com: Cache Rules Edit, Transform Rules Edit, DNS Edit. Không in token.
@@ -91,6 +92,29 @@ async function switchHost(h) {
   catch (e) { summary(`✗ ${e.message} → quay lại Worker`); await rollback(h); throw e; }
   console.log(`+ ${h.hostname} → R2 ${h.bucket} (${st.keys} khoá). Kiểm: node scripts/cdn/cutover.mjs verify --host ${Object.keys(HOSTS).find(k => HOSTS[k] === h)}`);
 }
+/** Đường đi qua Worker cho phần media KHÔNG nằm ở R2 (R2 frozen, chốt $0 → mirror không ghi): Kit trạng thái trống ở kho img m4 (workers/media emptyM4). Traffic nhỏ, tệp immutable. */
+export const EMPTY_ROUTES = [{ pattern: 'media.lexkite.com/empty/*', script: 'lexkite-media' }];
+/** Kế hoạch idempotent: route đã đúng → bỏ qua; cùng pattern khác script → cập nhật; chưa có → tạo. existing = kết quả GET /zones/{id}/workers/routes. */
+export function planRoutes(existing = [], want = EMPTY_ROUTES) {
+  return want.map(w => { const e = existing.find(r => r.pattern === w.pattern); return !e ? { op: 'create', ...w } : e.script === w.script ? { op: 'keep', ...w, id: e.id } : { op: 'update', ...w, id: e.id }; });
+}
+async function route(remove = false) {
+  const cur = await must('đọc route zone', 'GET', `/zones/${ZONE}/workers/routes`);
+  for (const w of EMPTY_ROUTES) {
+    const e = cur.find(r => r.pattern === w.pattern);
+    if (remove) { if (e) { await must('xoá route', 'DELETE', `/zones/${ZONE}/workers/routes/${e.id}`); console.log(`− route ${w.pattern}`); } continue; }
+    const p = planRoutes(cur, [w])[0];
+    if (p.op === 'create') await must('tạo route', 'POST', `/zones/${ZONE}/workers/routes`, { pattern: w.pattern, script: w.script });
+    if (p.op === 'update') await must('sửa route', 'PUT', `/zones/${ZONE}/workers/routes/${p.id}`, { pattern: w.pattern, script: w.script });
+    console.log(`${p.op === 'keep' ? '=' : '+'} route ${w.pattern} → ${w.script}`);
+  }
+  if (remove) return;
+  // Kiểm thật qua tên miền (route có hiệu lực sau vài giây): GET một ảnh Kit phải 200 + x-origin m4 (Worker), không phải 404 của R2
+  const id = Object.keys(JSON.parse(fs.readFileSync(new URL('../../content/brand/empty-state/index.json', import.meta.url), 'utf8')).items)[0], url = `https://media.lexkite.com/empty/${id}.webp`;
+  let last = '';
+  for (let i = 0; i < 8; i++) { const r = await fetch(url); await r.arrayBuffer(); last = `${r.status} x-origin=${r.headers.get('x-origin')}`; if (r.status === 200 && r.headers.get('x-origin') === 'm4') { summary(`✅ ${url} → ${last}`); return; } await new Promise(r => setTimeout(r, 10000)); }
+  throw new Error(`route đã đặt nhưng ${url} → ${last} (mong 200 x-origin m4). Kiểm: Worker lexkite-media có bản /empty/? route có đè được tên miền R2 không?`);
+}
 /** Chốt $0 (free-tier guard, R2 ≥ 90 %): mọi tên miền về Worker (nguồn GitHub). */
 export async function rollbackAll() { for (const h of Object.values(HOSTS)) await rollback(h); }
 async function rollback(h) {
@@ -134,8 +158,8 @@ async function verify(name, h) {
 if (isMain(import.meta.url)) { // so realpath: /tmp ↔ /private/tmp (02/11: so chuỗi → khối main không chạy, switch im lặng 'thành công')
   const [cmd] = process.argv.slice(2), i = process.argv.indexOf('--host'), name = i > 0 ? process.argv[i + 1] : '';
   const h = HOSTS[name];
-  if (!['prepare', 'check'].includes(cmd) && !h) { console.error('dùng: check | prepare | switch|verify|rollback --host media|audio'); process.exit(2); }
-  const run = { check, prepare, switch: () => switchHost(h), verify: () => verify(name, h), rollback: () => rollback(h) }[cmd];
+  if (!['prepare', 'check', 'route', 'unroute'].includes(cmd) && !h) { console.error('dùng: check | prepare | switch|verify|rollback --host media|audio'); process.exit(2); }
+  const run = { check, prepare, route: () => route(), unroute: () => route(true), switch: () => switchHost(h), verify: () => verify(name, h), rollback: () => rollback(h) }[cmd];
   if (!run) { console.error('lệnh lạ: ' + cmd); process.exit(2); }
   run().catch(e => { console.error('✗ ' + e.message); process.exit(1); });
 }
