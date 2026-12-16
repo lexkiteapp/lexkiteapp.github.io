@@ -97,7 +97,7 @@ jobs:
         run: node scripts/test/journey-e2e.mjs --root dist --lang vi --device m360,m390 --only 1,2 --out je-out/vi-360
       - name: Welcome + thiết lập lần đầu (docs/specs/welcome.md)
         if: always() && matrix.lang == 'vi'
-        run: node scripts/test/welcome-journey.mjs --root dist --shots je-out/vi-fl60
+        run: node scripts/test/welcome-journey.mjs --root dist
       - name: Băng rôn Tải app đầu trang (docs/specs/getapp-bar.md) – CLS 0 + ảnh 390/1280 sáng/tối
         if: always() && matrix.lang == 'vi'
         run: node scripts/test/getapp-shots.mjs --root dist --out je-out/vi-getapp

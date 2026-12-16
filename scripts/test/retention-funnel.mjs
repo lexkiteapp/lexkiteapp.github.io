@@ -18,9 +18,6 @@ ok(/const HAB_EV = \[[^\]]*\.\.\.ONB_EV\]/.test(hit), 'HAB_EV gồm ONB_EV');
 const used = new Set();
 for (const f of ['web/js/welcome.js', 'web/js/onboard.js', 'web/js/remind.js']) for (const x of rd(f).matchAll(/hab(?:Track)?\('([a-z0-9_]+)'\)/g)) used.add(x[1]);
 for (const e of used) if (!['plan_seen', 'plan_start', 'plan_done', 'resume_seen', 'resume_click'].includes(e)) ok(ONB.includes(e), `sự kiện ${e} có trong ONB_EV`);
-// 15/12: firstlesson.js gửi onb_<fl_*> nhưng ONB_EV thiếu → máy chủ bỏ im lặng; fl60 (thử nghiệm đảo P1-11) gửi fl60_<nhóm>_seen|fw
-for (const x of rd('web/js/firstlesson.js').matchAll(/\bev\('(fl_[a-z]+)'\)/g)) ok(ONB.includes('onb_' + x[1]), `firstlesson.js: onb_${x[1]} có trong ONB_EV`);
-ok(['on', 'off'].every(a => ['seen', 'fw'].every(e => ONB.includes(`fl60_${a}_${e}`))) && /App\.habTrack\('fl60_' \+ a \+ '_seen'\)/.test(rd('web/js/welcome-page.js')) && /App\.habTrack\('fl60_' \+ a \+ '_fw'\)/.test(rd('web/js/fl60.js')) && /\['fl60', App\.fl60Arm\]/.test(rd('web/js/d0.js')), 'fl60: seen/fw theo nhóm được nhận + nhóm cờ trong D0');
 ok(/'onb_s_' \+ STEPS\[n\]/.test(rd('web/js/onboard.js')) && ['lang', 'goal', 'level', 'target', 'pace', 'ready'].every(k => ONB.includes('onb_s_' + k)), 'mọi bước thiết lập có sự kiện');
 ok(/setTimeout\(\(\) => document\.visibilityState === 'visible' && on\(\), 5e3\)/.test(rd('web/js/welcome.js')) && /'pointerdown', 'keydown', 'scroll'/.test(rd('web/js/welcome.js')), 'onb_welcome chỉ đếm khi có tương tác hoặc hiện ≥ 5 s');
 ok(['onb_welcome', 'onb_done', 'first_win', 'fw_d1', 'fw_d7'].every(e => ONB.includes(e)), 'đủ mốc phễu');

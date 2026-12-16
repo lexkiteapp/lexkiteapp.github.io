@@ -36,7 +36,7 @@ import { handleMa } from './_meta_capi.js';
 import { handleMw } from './_meta_web.js';
 const QUIZ_EV = ['quiz_view', 'quiz_done', 'quiz_cta'];
 // Phễu lần đầu (docs/specs/retention-1211.md §22/11): Welcome → từng bước thiết lập → xong thiết lập → xong bài đầu → quay lại D1/D7 sau bài đầu (welcome.js, onboard.js, remind.js qua App.habTrack, 1 lượt/máy/ngày)
-const ONB_EV = ['onb_welcome', ...['lang', 'goal', 'level', 'target', 'pace', 'ready'].map(k => 'onb_s_' + k), 'onb_done', 'first_win', 'fw_d1', 'fw_d7', 'onb_fl_start', 'onb_fl_done', 'onb_fl_skip', ...['on', 'off'].flatMap(a => ['seen', 'fw'].map(e => `fl60_${a}_${e}`))]; // onb_fl_*: bài 60 giây (firstlesson.js) · fl60_<nhóm>_seen|fw: thử nghiệm fl60 (app.js/welcome-page.js) – first_win theo nhóm
+const ONB_EV = ['onb_welcome', ...['lang', 'goal', 'level', 'target', 'pace', 'ready'].map(k => 'onb_s_' + k), 'onb_done', 'first_win', 'fw_d1', 'fw_d7'];
 const RET_EV = ['ret_on_seen', 'ret_off_seen', 'ret_on_d7', 'ret_off_d7']; // thử nghiệm cờ ret (web/js/app.js retTrack): nhóm bật/đối chứng – đã thấy / chuỗi chạm 7 → kind 'ret:<ev>' (D7 = d7/seen)
 const UX1_EV = ['on', 'off'].flatMap(a => ['seen', 'd1', 'd7'].map(e => `ux1_${a}_${e}`)); // thử nghiệm cờ ux1 (web/js/app.js ux1Track) → kind 'ux1:<ev>' (D1 = d1/seen, D7 = d7/seen)
 const HAB_EV = ['plan_seen', 'plan_start', 'plan_done', 'off_pre', 'off_done', 'resume_seen', 'resume_click', 'back_seen', 'back_go', 'recap_seen', 'recap_go', 'mini_start', 'mini_done', 'acc_ease', 'acc_ok', 'acc_push', 'lsn_start', 'lsn_done', 'lsn_quit', ...ONB_EV]; // vòng thói quen trang chủ (web/js/plan.js App.habTrack, 1 lượt/máy/ngày/sự kiện) → kind 'hab:<ev>' – chỉ số đếm, không định danh

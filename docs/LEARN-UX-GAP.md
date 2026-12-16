@@ -31,19 +31,19 @@ Giới hạn trung thực: em đọc teardown/blog/báo chí, **không xem video
 
 Việc cần người: xem 3 video công khai (onboarding, bài 1, Video Call) và điền cột "?" – hoặc giao job tải ảnh store công khai bằng tay.
 
-## 2. Bảng điểm (0–10; hiện tại ước lượng → mục tiêu) – cập nhật 15/12 theo code trên main (chưa chạy lại learn-walk)
+## 2. Bảng điểm (0–10; hiện tại ước lượng → mục tiêu)
 | Nguyên tắc | Hiện có (bằng chứng code) | Điểm | Mục tiêu | Khoảng trống chính |
 |---|---|---|---|---|
-| Bài 3–5 phút | Ngày = 5–10 phút (`path-day.js`), nhiều dạng; **15/12: ⏱ 3 phút trên Hôm nay (`plan.js`, `study.js ?mini=1`, đo `mini_*`)** | 8 | 9 | Chưa báo thời lượng còn lại trong bài |
+| Bài 3–5 phút | Ngày = 5–10 phút (`path-day.js`), nhiều dạng | 6 | 9 | Không có "bài mini 3 phút" cho người bận; không báo thời lượng còn lại |
 | Phản hồi tức thì + giải thích | `.sheet` đúng/sai, 💡 Hiểu sâu (ẩn nếu thiếu ghi chú), ngữ pháp có lời giải | 6 | 9 | Giải thích vắng với từ không có note; chưa "vì sao sai" theo loại lỗi |
-| Độ khó thích ứng | Combo 8 đúng → câu gõ; placement đầu vào; **15/12: giữa các ngày theo kỹ năng (`skill-acc.js` → `path-day.js`, đo `acc_*`)** | 7 | 8 | Chưa kết hợp HLR từ log; chưa đo hiệu quả theo nhóm |
+| Độ khó thích ứng | Combo 8 đúng → câu gõ; placement đầu vào | 5 | 8 | Thích ứng chỉ trong 1 buổi, không giữa các ngày/bài (không ước năng lực từng kỹ năng) |
 | Nói/nghe thật, tình huống đời thực | roleplay, `call/`, pron mic, nghe&chép | 6 | 9 | Hội thoại nằm ngoài luồng ngày (chỉ là "phần thưởng cuối"); thiếu nghe-hiểu hội thoại ngắn có câu hỏi |
 | Ôn ngắt quãng | SRS retention 0.9, "từ sắp quên", thẻ đến hạn; ôn nhanh đầu ngày | 7 | 9 | "Ôn nhanh" từng mở màn rỗng (đã fix 5cbf0c7b48); chưa có "ôn sửa lỗi" cuối bài từ câu vừa sai |
 | Path rõ | Chặng CEFR → bài → ngày, hộp mục tiêu can-do | 7 | 9 | Hub nhiều lối vào cạnh tranh (Practice/Courses/Path/Plan); ngày 2 không gợi bước tiếp rõ |
 | Streak/XP/mục tiêu ngày không áp lực | streak tách khỏi mục tiêu, 3 cường độ, freeze tự động (đã có trên main) | 7 | 9 | Mục tiêu tính theo lượt ôn, chưa theo phút/XP; chưa "sửa chuỗi" bằng bài ngắn |
-| Cảm giác tiến bộ | Màn cuối: XP, vòng %, từ cần ôn; **15/12: "Tuần này bạn đã nhớ {n} từ mới" (`lesson/ui.js` `lsn-wkw`)** | 7 | 9 | Chưa "từ mới biết nói được câu gì" |
-| Âm thanh/animation nhẹ | Sfx correct/wrong/win, lesson-fx; **15/12: haptic (`game.js` HAPTIC, tắt `vb.haptics`), reduced-motion ở lesson-fx/firstlesson** | 8 | 8 | Chưa kiểm reduced-motion bằng E2E |
-| Onboarding → bài đầu | welcome → setup → Bài 1 ≤ 5 chạm (P1-11); **15/12: thử nghiệm fl60 50/50 – bài 60 giây trước setup (docs/specs/welcome.md §Thử nghiệm fl60)** | 7 | 9 | Chờ số D1/first_win theo nhóm (≥ 14 ngày) để giữ/gỡ |
+| Cảm giác tiến bộ | Màn cuối: XP, vòng %, từ cần ôn | 6 | 9 | Chưa có "bạn nhớ N từ tuần này / từ mới biết nói được câu gì" – tiến bộ cụ thể |
+| Âm thanh/animation nhẹ | Sfx correct/wrong/win, lesson-fx | 7 | 8 | Chưa có haptic mobile, âm tiến độ theo nhịp, tôn trọng reduced-motion cần kiểm |
+| Onboarding → bài đầu | welcome → setup → vào học; demo thẻ ở welcome | 6 | 9 | Phải qua setup trước khi nếm bài; chưa "bài đầu 60 giây trước khi hỏi gì" |
 
 ## 3. Top 10 PR nhỏ (xếp theo tác động D1/D7 + đầu ra nói/viết)
 Mỗi mục: 1 PR, ship 100% + kill switch (cờ `vb.flag.*`), i18n 15 ngôn ngữ, lazy chunk, đo bằng retention events (xem §4).
