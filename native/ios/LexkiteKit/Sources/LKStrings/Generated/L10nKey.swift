@@ -1268,6 +1268,8 @@ public enum L10nKey: String, CaseIterable, Sendable {
     case skillListenNgheTiep = "skill.listen.ngheTiep"
     case skillListenDaNgheXong = "skill.listen.daNgheXong"
     case skillListenNgheLaiTuDau = "skill.listen.ngheLaiTuDau"
+    case skillListenNgheLienTuc = "skill.listen.ngheLienTuc"
+    case skillListenHenGioTat = "skill.listen.henGioTat"
     case skillListenHetBaiNgheKiem = "skill.listen.hetBaiNgheKiem"
     case skillListenDangPhat = "skill.listen.dangPhat"
     case skillListenBaiNgheChuaPhat = "skill.listen.baiNgheChuaPhat"
