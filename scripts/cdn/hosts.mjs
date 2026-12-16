@@ -23,6 +23,7 @@ export function mediaPath(p) {
   if (p.startsWith('video/') || p.startsWith('vimg/') || /^m\d+\//.test(p)) return false; // các nhánh riêng (dưới)
   return true;
 }
+export const emptyPath = p => /^empty\/[a-z0-9-]{3,60}\.(?:webp|avif)$/.test(p); // Kit trạng thái trống (kho img m4, workflow kit-push)
 export const audioPath = p => /^audio\/[a-z0-9/_-]+\.mp3$/i.test(p) && !p.includes('..');
 export const vimgPath = p => VIMG_RE.test(p);
 export const videoAsset = (tag, name) => /^wv-[a-z0-9_]{6,80}$/.test(tag) && /^[a-z0-9_-]{1,40}-[0-9a-f]{8}\.(mp4|webp|jpg|vtt)$/.test(name);
@@ -42,7 +43,7 @@ export function hosts(cfg = loadRepos()) {
       hostname: 'media.lexkite.com', bucket: 'lexkite-media-cdn', worker: 'lexkite-media',
       sources: [
         // /vimg/<h> = bản đầu tiên theo thứ tự kho; /mN/vimg/<h> = trực tiếp kho N (cả hai như Worker)
-        ...img.map(r => ({ kind: 'repo', id: r.id, repo: r.repo, map: p => (vimgPath(p) ? p : null) })),
+        ...img.map(r => ({ kind: 'repo', id: r.id, repo: r.repo, map: p => (vimgPath(p) || emptyPath(p) ? p : null) })),
         ...img.map(r => ({ kind: 'repo', id: r.id + '-direct', repo: r.repo, map: p => (vimgPath(p) ? `${r.id}/${p}` : null) })),
         { kind: 'repo', id: 'm1-files', repo: 'lexkiteapp/lexkite-media', map: p => (mediaPath(p) ? p : null) },
         { kind: 'releases', id: 'web-video', repo: 'lexkiteapp/lexkiteapp.github.io', map: (tag, name) => (videoAsset(tag, name) ? `video/${tag.slice(3)}/${name}` : null) },

@@ -86,3 +86,18 @@ console.log('cdn-r2: OK');
     seen.length = 0; await W.fetch(new Request('https://media.lexkite.com/blog/p/other.webp'), {}, {}); assert.ok(!seen.some(u => u.includes('lexkite-media-4')), 'tên lạ không đi m4');
   } finally { globalThis.fetch = real; } }
 console.log('media worker: blog/p → m4 rồi m1 OK');
+// Kit trạng thái trống: /empty/<id> → m4 (không lùi m1), tên lạ 404; R2 mirror lấy empty/ từ kho img
+{ const { emptyPath } = await import('../cdn/hosts.mjs');
+  assert.ok(emptyPath('empty/empty-dict-lookup.webp') && emptyPath('empty/a-b-c.avif') && !emptyPath('empty/x.png') && !emptyPath('empty/../a.webp') && !emptyPath('vimg/empty/aaa.webp'));
+  assert.equal(H.media.sources.find(s => s.id === 'm4').map('empty/empty-exams.avif'), 'empty/empty-exams.avif');
+  const W = (await import('data:text/javascript,' + encodeURIComponent(fs.readFileSync('workers/media/index.js', 'utf8')))).default, real = globalThis.fetch, seen = [];
+  globalThis.fetch = async u => { u = String(u); seen.push(u); return u.includes('lexkite-media-4') && u.endsWith('/empty/empty-exams.avif') ? new Response('x', { status: 200 }) : new Response('no', { status: 404 }); };
+  try {
+    const hit = await W.fetch(new Request('https://media.lexkite.com/empty/empty-exams.avif'), {}, {});
+    assert.equal(hit.status, 200); assert.equal(hit.headers.get('x-origin'), 'm4'); assert.equal(hit.headers.get('content-type'), 'image/avif');
+    seen.length = 0; const miss = await W.fetch(new Request('https://media.lexkite.com/empty/nope-nope.webp'), {}, {});
+    assert.equal(miss.status, 404); assert.ok(seen.length && seen.every(u => u.includes('lexkite-media-4')), 'chỉ m4, không lùi m1');
+    seen.length = 0; const bad = await W.fetch(new Request('https://media.lexkite.com/empty/Bad_Name.webp'), {}, {});
+    assert.equal(bad.status, 404); assert.equal(seen.length, 0, 'tên lạ không gọi gốc');
+  } finally { globalThis.fetch = real; } }
+console.log('media worker: empty/ → m4 OK');
