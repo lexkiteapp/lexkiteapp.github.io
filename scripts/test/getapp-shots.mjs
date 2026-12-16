@@ -75,7 +75,7 @@ for (const C of CASES) for (const scheme of ['light', 'dark']) {
   const c0 = await clsNow(page);
   await navigate(page);
   const shown = await page.waitForSelector('#gab', { state: 'visible', timeout: 3000 }).then(() => true).catch(() => false);
-  const why = shown ? '' : await page.evaluate(() => { const g = window.App.getappBar; return JSON.stringify({ hash: location.hash, eligible: g && g.eligible(), hidden: g && g.hidden(), font: g && g.fontReady(), kind: g && g.kind(), main: !!document.querySelector('.main'), modal: !!document.querySelector('#modal:not([hidden]),dialog[open]'), lkf: document.documentElement.classList.contains('lk-f'), log: window.__gl.slice(-12) }); });
+  const why = shown ? '' : await page.evaluate(() => { const g = window.App.getappBar; return JSON.stringify({ hash: location.hash, eligible: g && g.eligible(), hidden: g && g.hidden(), font: g && g.fontReady(), kind: g && g.kind(), main: !!document.querySelector('.main'), modal: !!document.querySelector('#modal:not([hidden]),dialog[open]'), lkf: document.documentElement.classList.contains('lk-f'), why: g && g.why(), log: window.__gl.slice(-12) }); });
   ok(shown, `${tag}: đổi trang sau thao tác → băng rôn hiện ${why}`);
   const m = await page.evaluate(() => {
     const b = document.getElementById('gab'); if (!b) return null;
