@@ -193,9 +193,6 @@ Choose the correct form.
 7. **I saw him yesterday.** *Yesterday* is a finished time, so use the past simple.
 8. **If it rains, we'll stay home.** After *if*, we use the present simple for a future meaning.
 
-
-Many of the verbs that cause trouble in every tense are irregular, so keep our [irregular verbs list](/en/blog/irregular-verbs-list/) open while you practise.
-
 ## Frequently asked questions
 
 ### How many tenses are there in English?

@@ -193,9 +193,6 @@ When you retell what someone said, these tenses shift back one step; [reported s
 
 {{youtube: | Video idea: open versus closed time frames drawn on a timeline, with six paired example sentences}}
 
-
-If you are unsure whether a verb takes *wrote* or *written*, the [irregular verbs list](/en/blog/irregular-verbs-list/) shows all three forms side by side.
-
 ## Frequently asked questions
 
 ### Is the present perfect always used with "already"?

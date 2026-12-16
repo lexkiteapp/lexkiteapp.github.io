@@ -114,9 +114,6 @@ An essay stuffed with rare words can also score lower if the words are misused; 
 
 **Keep going:** [a Task 1 bar chart model report](/en/blog/ielts-writing-task-1-bar-chart/), [IELTS Speaking band 7 answers](/en/blog/ielts-speaking-band-7-answers/), [the Writing mistakes that cost marks](/en/blog/ielts-writing-mistakes/).
 
-
-To recognise which question type a sample answer is responding to, see [IELTS Writing Task 2 essay types](/en/blog/ielts-writing-task-2-essay-types/).
-
 ## Frequently asked questions
 
 ### Should I memorise a sample answer for the exam?
