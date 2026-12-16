@@ -26,6 +26,13 @@ async function vimg(req, url, ext) {
 // Ảnh riêng từng bài /blog/p/<băm>-<cỡ>.(avif|webp) (hero Muse): m1 đầy → tệp mới ở kho img m4 (cùng đường dẫn), thử m4 trước rồi mới tới ORIGIN (m1). URL KHÔNG đổi.
 async function blogM4(req, url, ext) {
   if (!/^\/blog\/p\/[0-9a-f]{16}-\d+\.(?:avif|webp)$/.test(url.pathname)) return null;
+  return fromM4(req, url, ext);
+}
+// Ảnh Kit trạng thái trống /empty/<id>.(webp|avif) (content/brand/empty-state, đẩy bằng workflow kit-push) – chỉ ở kho img m4; không có → 404 (60 s), KHÔNG lùi m1.
+async function emptyM4(req, url, ext) {
+  return /^\/empty\/[a-z0-9-]{3,60}\.(?:avif|webp)$/.test(url.pathname) ? await fromM4(req, url, ext) : null;
+}
+async function fromM4(req, url, ext) {
   for (const o of VIMG_ORIGINS.m4) {
     const r = await fetch(o + url.pathname, { method: req.method, cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': YEAR, '404': 60, '500-599': 0 } } });
     if (r.ok) {
@@ -90,6 +97,7 @@ export default {
       }
     }
     if (url.pathname.startsWith('/blog/p/')) { const m4 = await blogM4(req, url, ext); if (m4) return m4; }
+    if (url.pathname.startsWith('/empty/')) return (await emptyM4(req, url, ext)) || new Response('Not found', { status: 404, headers: { 'Cache-Control': 'public, max-age=60', 'Access-Control-Allow-Origin': '*' } });
     const range = ext === 'mp4' ? req.headers.get('Range') : null;
     const ttl = lib ? DAY : YEAR;
     const r = await fetch(ORIGIN + url.pathname, { method: req.method, headers: range ? { Range: range } : {}, cf: range ? {} : { cacheEverything: true, cacheTtlByStatus: { '200-299': ttl, '404': 600, '500-599': 0 } } });
