@@ -158,6 +158,9 @@ General Training candidates also write a letter in Task 1; our [IELTS General Tr
 
 {{youtube: | Video idea: planning a Task 2 essay in five minutes, from underlining the question to a finished paragraph outline}}
 
+
+Once the paragraph layout is clear, learn how each question type changes the job of every paragraph in [IELTS Writing Task 2 essay types](/en/blog/ielts-writing-task-2-essay-types/).
+
 ## Frequently asked questions
 
 ### How many words should a Task 2 essay be?

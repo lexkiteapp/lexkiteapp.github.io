@@ -22970,6 +22970,46 @@
    "cluster": "ielts-media",
    "role": "pillar",
    "pillar": "ielts-vocabulary-for-media-and-advertising"
+  },
+  {
+   "slug": "ielts-writing-task-2-essay-types",
+   "keyword": "ielts writing task 2 essay types",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing",
+    "task-2"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/write",
+    "/#/practice/learn",
+    "/en/samples/"
+   ],
+   "angle": "Complements (does NOT repeat) our existing 'IELTS Writing Task 2 structure' post: that post covers general paragraph layout; this one is about the five question TYPES (opinion/agree-disagree, discussion of both views, ad",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "irregular-verbs-list",
+   "keyword": "irregular verbs list",
+   "category": "ngu-phap",
+   "tags": [
+    "irregular-verbs",
+    "verb-forms",
+    "english-grammar"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/review",
+    "/#/practice/test",
+    "/en/vocabulary/"
+   ],
+   "angle": "Do NOT dump an alphabetical list. Group the ~100 most common irregular verbs by sound/shape pattern (all three forms the same: put, cut; A-B-B: buy-bought-bought; A-B-A: come-came-come; A-B-C: write-wrote-written; vowel ",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
   }
  ]
 }
