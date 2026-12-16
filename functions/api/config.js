@@ -25,11 +25,11 @@ export const DEFAULTS = {
   city_s08: '1',
   city_s09: '1',
   city_s10: '1',
-  tphoto: '1',
-  // Khóa pt/es/fr đạt chuẩn mở (content-score "Đích" 100, đủ lộ trình ngày · xếp lớp · phát âm · cuộc gọi AI · đề, i18n 15 ngôn ngữ): mở 100% khi Quản trị CHƯA đặt (16/12/2026). Tắt khẩn: *_kill='1' · hạ dần: *_course_pct. ja/ko/de/zh/fi giữ ready:false ở web/js/target.js
-  pt_course_pct: '100',
   es_course_pct: '100',
   fr_course_pct: '100',
+  // Khóa pt/es/fr đạt chuẩn mở (content-score "Đích" 100, đủ lộ trình ngày · xếp lớp · phát âm · cuộc gọi AI · đề, i18n 15 ngôn ngữ): mở 100% khi Quản trị CHƯA đặt (16/12/2026). Tắt khẩn: *_kill='1' · hạ dần: *_course_pct. ja/ko/de/zh/fi giữ ready:false ở web/js/target.js
+  pt_course_pct: '100',
+  tphoto: '1',
 };
 export const TTL = 300;
 const KEY = 'https://cache.lexkite.internal/config/v1';
