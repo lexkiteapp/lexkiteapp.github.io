@@ -23,6 +23,19 @@ async function vimg(req, url, ext) {
   }
   return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'public, max-age=60', 'Access-Control-Allow-Origin': '*' } });
 }
+// Ảnh riêng từng bài /blog/p/<băm>-<cỡ>.(avif|webp) (hero Muse): m1 đầy → tệp mới ở kho img m4 (cùng đường dẫn), thử m4 trước rồi mới tới ORIGIN (m1). URL KHÔNG đổi.
+async function blogM4(req, url, ext) {
+  if (!/^\/blog\/p\/[0-9a-f]{16}-\d+\.(?:avif|webp)$/.test(url.pathname)) return null;
+  for (const o of VIMG_ORIGINS.m4) {
+    const r = await fetch(o + url.pathname, { method: req.method, cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': YEAR, '404': 60, '500-599': 0 } } });
+    if (r.ok) {
+      const h = new Headers({ 'Content-Type': TYPES[ext], 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff', 'Timing-Allow-Origin': '*', 'Cache-Control': `public, max-age=${YEAR}, immutable`, 'X-Origin': 'm4' });
+      for (const k of ['etag', 'content-length', 'last-modified']) if (r.headers.get(k) && !(k === 'content-length' && o.includes('raw.githubusercontent'))) h.set(k, r.headers.get(k));
+      return new Response(req.method === 'HEAD' ? null : r.body, { status: 200, headers: h });
+    }
+  }
+  return null;
+}
 const TYPES = { avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', svg: 'image/svg+xml', mp4: 'video/mp4', json: 'application/json' };
 // /video/<bài>/<tên>-<băm>.(mp4|webp|jpg|vtt): bản web của short bản tin (scripts/video/web-rendition.mjs) – gốc = GitHub Release 'wv-<bài>' của repo web.
 // Tên theo mã băm → immutable 1 năm; MP4 chuyển tiếp Range (tua), VTT cho <track crossorigin>.
@@ -76,6 +89,7 @@ export default {
         return res;
       }
     }
+    if (url.pathname.startsWith('/blog/p/')) { const m4 = await blogM4(req, url, ext); if (m4) return m4; }
     const range = ext === 'mp4' ? req.headers.get('Range') : null;
     const ttl = lib ? DAY : YEAR;
     const r = await fetch(ORIGIN + url.pathname, { method: req.method, headers: range ? { Range: range } : {}, cf: range ? {} : { cacheEverything: true, cacheTtlByStatus: { '200-299': ttl, '404': 600, '500-599': 0 } } });
