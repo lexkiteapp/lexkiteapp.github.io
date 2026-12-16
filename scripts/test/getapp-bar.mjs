@@ -33,7 +33,7 @@ function boot(ua, { touch = 0, standalone = false, ext = null, onboarded = true,
   w.matchMedia = q => ({ matches: standalone && /standalone/.test(q) || reduce && /reduced-motion/.test(q) });
   for (const [k, v] of Object.entries(ls)) w.localStorage.setItem(k, v);
   let intervals = 0; const si = w.setInterval.bind(w); w.setInterval = (f, ms) => { intervals++; return si(f, ms); };
-  if (fonts) Object.defineProperty(w.document, 'fonts', { value: { check: () => fonts.ready, load: f => { fonts.loads.push(f); return Promise.resolve([]); } } });
+  if (fonts) Object.defineProperty(w.document, 'fonts', { value: { check: () => fonts.ready, load: f => { fonts.loads.push(f); return new Promise(res => setTimeout(() => { if (fonts.onLoad) fonts.ready = true; res([]); }, fonts.delay || 0)); } } });
   w.eval(cfgSrc);
   if (ext) w.LKExt = { eligible: () => ext.eligible, installed: () => ext.installed };
   w.eval(gaSrc);
@@ -109,6 +109,11 @@ for (const [nm, ua, o] of [['Firefox máy tính', UA.firefox, {}], ['Safari Mac'
 // 5b) phông Plus Jakarta Sans: không nạp lúc rảnh, nạp ở thao tác đầu; chưa sẵn → không chèn (tránh đổi phông sau khi chèn = CLS); phông sẵn → chèn
 { const fonts = { ready: false, loads: [] }; const r = boot(UA.android, { fonts }); await tick(50); ok(!fonts.loads.length, 'gói tới (rảnh) KHÔNG nạp phông (phông về giữa lúc cuộn → tính lại bố cục)');
   await r.go('#/home'); ok(fonts.loads.length >= 2 && fonts.loads.every(f => /"Plus Jakarta Sans"/.test(f)), 'thao tác đầu tiên → nạp phông 600/800 cho đúng chữ sẽ hiện'); ok(!r.bar(), 'phông chưa sẵn → lần đổi trang này không chèn'); fonts.ready = true; await r.go('#/dict'); ok(!!r.bar(), 'phông sẵn → lần đổi trang sau chèn'); }
+// trang mới khai báo thêm mặt phông cùng họ → check() tạm false lúc đổi trang dù phông đã có: chờ load() rồi chèn nếu còn trong cửa sổ thao tác 400 ms
+{ const fonts = { ready: false, loads: [], onLoad: true, delay: 30 }; const r = boot(UA.android, { fonts }); await tick(50);
+  await r.go('#/home'); await tick(80); ok(!!r.bar(), 'phông nạp xong trong 400 ms sau thao tác → chèn ngay lượt đổi trang này'); }
+{ const fonts = { ready: false, loads: [], onLoad: true, delay: 600 }; const r = boot(UA.android, { fonts }); await tick(50);
+  await r.go('#/home'); await tick(700); ok(!r.bar(), 'phông về muộn (> 400 ms sau thao tác) → KHÔNG chèn (dịch bố cục sẽ bị tính CLS)'); }
 // 6) reduced-motion → đứng yên, không hẹn giờ đổi câu
 { const r = boot(UA.android, { reduce: true }); await r.go('#/home'); ok(!!r.bar() && r.intervals() === 0, 'prefers-reduced-motion: không đổi câu'); }
 // 7) hộp thoại đang mở → không chèn
