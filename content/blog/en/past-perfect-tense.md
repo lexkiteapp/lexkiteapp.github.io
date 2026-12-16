@@ -203,6 +203,9 @@ Choose the best form in brackets, or explain the answer.
 7. **had already left.** The flatmate's leaving was complete before you woke up.
 8. **We would have won if the goalkeeper hadn't made that error.** Use *hadn't made* in the *if* clause.
 
+
+Past perfect needs the past participle, and many common participles are irregular: check them in the [irregular verbs list](/en/blog/irregular-verbs-list/).
+
 ## Frequently asked questions
 
 ### Can I use the past perfect with a specific time like "at 5 p.m."?
