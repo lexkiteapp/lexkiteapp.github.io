@@ -13,7 +13,7 @@
 ## Hình thức
 - Dải cao 32 px, là con đầu của `.main` (trên thanh trên, trong dòng chảy, cuộn đi cùng trang). Không `position:fixed` → không phủ nút/nội dung.
 - **CLS 0**: chỉ chèn/gỡ ngay sau thao tác của người dùng (bấm/phím ≤ 400 ms trước khi đổi trang, hoặc bấm ✕). Lần mở đầu và đổi trang không do thao tác (nút Back) không chèn. Chrome không tính dịch bố cục có input gần đó.
-- Phông Plus Jakarta Sans 600/800 nạp sẵn lúc gói tới (đúng chữ sẽ hiện); chưa sẵn thì chưa chèn → không đổi phông sau khi chèn (CLS điện thoại).
+- Phông Plus Jakarta Sans 600/800 nạp sẵn lúc gói tới (đúng chữ sẽ hiện); chưa sẵn lúc đổi trang (kể cả trang mới khai báo thêm mặt phông cùng họ → `fonts.check` tạm false) thì chờ `fonts.load`, chèn nếu còn ≤ 400 ms sau thao tác, quá thì lần sau → không đổi phông sau khi chèn (CLS điện thoại).
 - Biểu tượng (điện thoại / mảnh ghép) · câu ngắn · nút gạch chân màu `--primary-text` (tương phản ≥ 4,5 trên `--surface-2`) · ✕.
 - Vùng chạm: nút cài cao 44 px, ✕ 44×44 px, lề trên/dưới −6 px nên dải vẫn 32 px (tràn ra ngoài dải, `.gab` không `overflow:hidden`). Không `position`/`::after` (visual-qa coi phần tử định vị đè chữ anh em là btn-overlap). Duyệt: coordinator 15/12.
 - "Chạy" = 3 câu đổi nhẹ mỗi 4,5 s (mờ dần 0,35 s, không marquee). Dừng khi rê chuột, focus, tab ẩn. `prefers-reduced-motion` → đứng yên câu đầu.
