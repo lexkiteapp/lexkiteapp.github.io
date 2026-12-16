@@ -90,3 +90,5 @@
   })();
   if (App.installEvt) App.onInstall(); // sự kiện cài đã tới trước khi gói nạp xong
 })();
+/* 🐦 Ảnh Kit cho màn trống/lỗi (content/brand/empty-state, scripts/vocab-img/empty-kit-css.mjs): cờ lk.emptykit=1 hoặc ?emptykit=1 – mặc định TẮT tới khi ảnh lên media.lexkite.com/empty. Nằm ở gói lười (khung app đang sát trần). */
+try { if (/[?&]emptykit=1/.test(location.search) || localStorage['lk.emptykit'] == 1) { document.documentElement.classList.add('kit-on'); document.head.insertAdjacentHTML('beforeend', '<link rel=stylesheet href=/css/empty-kit.css>'); } } catch (e) { /* cờ tắt */ }

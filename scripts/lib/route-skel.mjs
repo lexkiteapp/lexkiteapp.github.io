@@ -39,7 +39,7 @@ export function meHtml(l) {
 }
 
 // ---- #/review: thẻ "chưa có flashcard" của study.js (routes.review, nhánh không có thẻ)
-const REV_EMPTY = '<div class="study-wrap"><div class="card empty"><div class="em">🃏</div><h1>${t(\'Chưa có flashcard nào\')}</h1><p>${t(\'Thêm từ từ thư viện hoặc tra từ điển để bắt đầu.\')}</p><div class="row center"><a class="btn primary" href="#/library">${t(\'Mở thư viện\')}</a><a class="btn" href="#/dict">${t(\'Tra từ\')}</a></div></div></div>';
+const REV_EMPTY = '<div class="study-wrap"><div class="card empty"><div class="em" data-kit="empty-flashcards">🃏</div><h1>${t(\'Chưa có flashcard nào\')}</h1><p>${t(\'Thêm từ từ thư viện hoặc tra từ điển để bắt đầu.\')}</p><div class="row center"><a class="btn primary" href="#/library">${t(\'Mở thư viện\')}</a><a class="btn" href="#/dict">${t(\'Tra từ\')}</a></div></div></div>';
 const st = rd('web/js/study.js');
 if (!st.includes('view.innerHTML = `' + REV_EMPTY + '`')) { console.error('✗ route-skel: study.js đổi thẻ "Chưa có flashcard nào" – cập nhật REV_EMPTY trong scripts/lib/route-skel.mjs'); process.exit(1); }
 export const reviewHtml = l => { const t = tOf(dictOf(l)); return REV_EMPTY.replace(/\$\{t\('((?:[^'\\]|\\.)*)'\)\}/g, (m, k) => esc(t(k))).replace('<div class="study-wrap">', '<div class="study-wrap" id="lkRv">'); };

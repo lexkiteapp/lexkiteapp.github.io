@@ -50,7 +50,7 @@
     const w = App.W;
     style();
     const W = window.LK_WRITE;
-    if (!W) { view.innerHTML = `<div class="card empty"><div class="em">⚠️</div>${t('Không tải được bộ soát lỗi – thử tải lại trang.')}</div>`; return; }
+    if (!W) { view.innerHTML = `<div class="card empty"><div class="em" data-kit="error-load-failed">⚠️</div>${t('Không tải được bộ soát lỗi – thử tải lại trang.')}</div>`; return; }
     const ignored = new Set(JSON.parse(ss('fx.ign') || '[]'));
     const off = new Set(JSON.parse(ss('fx.off') || '[]'));
     let text = String(await w(Store.get('fixDraft', '')) || ''), issues = [], sel = -1, undo = [], timer = 0, saveT = 0;
