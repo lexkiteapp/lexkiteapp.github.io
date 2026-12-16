@@ -144,6 +144,8 @@ Cờ khoá `de_*`/`zh_*`/`fi_*` TẮT (`ready:false`); chỉ bật khi đạt ch
 | Giọng đọc | Kokoro | Kokoro | Piper thorsten, đạt 20/20 | Piper chaowen (CC0), chưa thử | Piper harri (CC0), chưa thử |
 | Riêng ngôn ngữ | – | – | danh từ viết hoa, giống, cách | chữ Hán + pinyin + thanh, bộ đếm | 15 cách, biến cách, hài hoà nguyên âm (không giống) |
 
+**Mở khóa 16/12/2026.** pt/es/fr mở 100% mặc định (`functions/api/config.js` DEFAULTS `*_course_pct='100'`; tắt khẩn `*_kill='1'`, hạ dần `*_course_pct`, Quản trị đặt rõ thì thắng mặc định). Chưa mở: ja/ko (`ready:false`: thiếu lộ trình ngày + trang chủ riêng W4/W7, bản Stitch có ảnh duyệt), de (từ 333/3.000, chưa có lộ trình ngày · xếp lớp · phát âm · cuộc gọi AI), zh/fi (từ 30/3.000, chưa có cuộc gọi AI · phát âm · xếp lớp · lộ trình).
+
 ### Thứ tự lấp (tác động lớn nhất trước, mỗi lô 1 PR, nối liên tục)
 1. **Kho từ de ≥ 3.000** (đang chạy `target-content` tl=de) rồi **zh/fi** cùng đường (HSK 1–5 từ `complete-hsk-vocabulary` MIT; fi từ thứ hạng tần suất). Mọi thứ khác dựa vào kho từ.
 2. **Khung + giáo trình (trước khi viết bài)**: LKF + `grammar-inventory` theo `tl` ở `content/target/<tl>/`, mỗi điểm có `lo` (mục tiêu học), `lkf-check` xanh. Không chép Goethe Wortliste/Profile Deutsch (bản quyền); không ship dữ liệu SA/NC. zh: thêm cột HSK 3.0 từ `complete-hsk-vocabulary` (MIT) để gác cấp.
