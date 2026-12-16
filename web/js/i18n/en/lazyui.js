@@ -1144,4 +1144,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
   'Xem cả {n} bộ': 'See all {n} sets',
 "Học từ siêu tốc": "Turbo words",
 "10 từ: xem ảnh, nghe, nói, chọn tranh": "10 words: see the picture, listen, say it, pick it",
+"Nghe liên tục": "Play continuously",
+"Hẹn giờ tắt": "Sleep timer",
 }); })(typeof self !== 'undefined' ? self : this);

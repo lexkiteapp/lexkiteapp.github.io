@@ -365,7 +365,7 @@ for (const p of posts) {
 <h1>${esc(p.title)}</h1>
 <div class="meta"><a class="chip" href="${b}${sg.cat}/${p.category}/">${esc(cat)}</a><span><time datetime="${iso(pub)}">${fmtDate(pub, p.lang)}</time></span>${upd > pub + 864e5 ? `<span>${t.updated} <time datetime="${iso(upd)}">${fmtDate(upd, p.lang)}</time></span>` : ''}<span>${mins} ${t.min}</span>${blogByline(p.lang, p.factChecked, x => fmtDate(x, p.lang))}</div>
 ${listen.button}
-<figure class="cover">${picture(cv.id, cv.alt, { eager: true })}</figure>
+<figure class="cover">${(h => picture(h ? mediaId(p, 'hero') : cv.id, h ? h.alt : cv.alt, { eager: true }))(MEDIA[mediaId(p, 'hero')])}</figure>
 ${toc.length >= 3 ? `<details class="toc" open><summary>${t.toc}</summary><ol>${toc.map(h => `<li><a href="#${h.id}">${inline(h.txt)}</a></li>`).join('')}</ol></details>` : ''}
 ${html}
 ${blogVideoBox(p, VIDEOS, esc)}${quizHtml}${blogToolBox(p)}${blogDictBox(p)}${blogWordsBox(p)}${(p.tags || []).some(g => (TAGN.get(`${p.lang}/${g}`) || 0) >= 2) ? `<div class="tags" aria-label="${t.tags}">${p.tags.filter(g => (TAGN.get(`${p.lang}/${g}`) || 0) >= 2).map(g => `<a href="${b}${sg.tag}/${g}/">#${esc(g)}</a>`).join('')}</div>` : ''}
