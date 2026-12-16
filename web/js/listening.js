@@ -272,6 +272,8 @@
       if (exam) { $('#lPlay').disabled = true; $('#lPlay').textContent = '🔊 ' + t('Đang phát…'); }
     };
     if (!exam) {
+      App.need('bgaudio').then(() => window.LKBg && LKBg.mountListen({ p, player, aUrl, t, $ })).catch(() => {});   // 🎧 Nghe liên tục: mã ở gói lười cpack/bg (docs/specs/bg-audio.md)
+      const _cl = App.cleanup; App.cleanup = () => { _cl && _cl(); window.LKBg && LKBg.stop(); };
       $('#lBack').onclick = () => player.back();
       $('#lNoL').onclick = () => { // không nghe được lúc này: đọc lời thoại thay vì nghe, phần này vào Sổ lỗi sai để nghe lại sau
         player.stop(); $('#lTransWrap').hidden = false; trans.classList.remove('blur'); $('#lLive').checked = true; $('#lNow').textContent = '';

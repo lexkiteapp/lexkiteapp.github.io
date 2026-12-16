@@ -25,6 +25,10 @@ export const DEFAULTS = {
   city_s08: '1',
   city_s09: '1',
   city_s10: '1',
+  es_course_pct: '100',
+  fr_course_pct: '100',
+  // Khóa pt/es/fr đạt chuẩn mở (content-score "Đích" 100, đủ lộ trình ngày · xếp lớp · phát âm · cuộc gọi AI · đề, i18n 15 ngôn ngữ): mở 100% khi Quản trị CHƯA đặt (16/12/2026). Tắt khẩn: *_kill='1' · hạ dần: *_course_pct. ja/ko/de/zh/fi giữ ready:false ở web/js/target.js
+  pt_course_pct: '100',
   tphoto: '1',
 };
 // ja/ko: lộ trình ngày + khung bài (day-ui shell), ready:true ở web/js/target.js (16/12/2026) → mở 100% khi Quản trị chưa đặt; tắt khẩn ja_kill/ko_kill='1' hoặc ja_shell/ko_shell='0'
