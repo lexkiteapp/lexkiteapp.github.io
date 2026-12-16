@@ -18,7 +18,7 @@ for (const csv of files) { const rows = parse(csv), H = rows.shift(), ix = k => 
   for (const r of rows) { const file = r[ix('ten_tep_dich') >= 0 ? ix('ten_tep_dich') : ix('ten_tep')]; if (seen.has(file)) continue; seen.add(file);
     const cEN = ix('cau_EN') >= 0 ? ix('cau_EN') : ix('chu_can_doc'), cFile = ix('ten_tep_dich') >= 0 ? ix('ten_tep_dich') : ix('ten_tep'); 
     const L = ix('ngon_ngu') >= 0 ? LANG[(r[ix('ngon_ngu')] || '').trim().toLowerCase()] : '', who = r[ix('giong')].toLowerCase(), text = r[cEN].trim();
-    if (L && L !== 'en') { const k = x.KVoice.lineKey(`${L}:muse`, text); plan.push({ file: r[cFile], keys: [k], text, inApp: false, lang: L }); continue; }   // ngôn ngữ đích: khoá lang|giọng|chữ (không đụng khoá en); CHỈ lô thử (ingest không xuất bản)
+    if (L && L !== 'en') { const k = x.KVoice.lineKey(`${L}:muse`, text); plan.push({ file: r[cFile], keys: [k], text, inApp: false, lang: L, pub: !/lang-C-trial/.test(csv) }); continue; }   // ngôn ngữ đích: khoá lang|giọng|chữ (không đụng khoá en); lô thử (lang-C-trial*.csv) chỉ đo; CSV khác (pub) → clip đạt xuất bản vào -s3 theo khoá lang:muse, tầng L
     const voice = VOICE[who] || (/\b(af_\w+|am_\w+|bf_\w+|bm_\w+)\b/.exec(who) || [])[1];   // City: "Tên (nữ|nam; mã app af_heart|am_michael)" → mã giọng của app; không phải Emma/James mà không có mã → lỗi (không đoán)
     if (!voice) { console.error(`giọng không rõ: "${r[ix('giong')]}" (${r[cFile]})`); process.exit(1); }
     const fk = /(?:^|\/)([0-9a-z]+)\.mp3$/.exec(r[cFile] || '')?.[1], wantK = x.KVoice.lineKey(voice, text);
