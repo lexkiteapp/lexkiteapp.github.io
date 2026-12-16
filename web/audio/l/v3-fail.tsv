@@ -16,17 +16,22 @@ khóa	lý do trượt cổng audio-v3
 10daa0z	WER 0.12: "We rearrange the desks to make more space."
 10dege8	lỗi ValueError: nhiễu nền SNR 22 dB
 10e0u1f	WER 0.12: "Inspectors scrutinize the company's accounts for errors."
+10evhl4	lỗi ValueError: nhiễu nền SNR 24 dB
 10g3e4a	WER 1.00: "A lot."
 10h3tzv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 10mbe6	WER 1.00: "We..."
 10o2151	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 10pcplf	lỗi ValueError: nhiễu nền SNR 16 dB
 10pkbc1	lỗi ValueError: nhiễu nền SNR 23 dB
+10qblno	lỗi ValueError: nhiễu nền SNR 23 dB
+10rfhxd	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 10rwwei	lỗi ValueError: nhiễu nền SNR 21 dB
 10rzza7	WER 0.20: "The hosting provider guarantees 99.9%"
 10s1bw1	lỗi ValueError: nhiễu nền SNR 23 dB
+10tgjae	WER 0.12: "I open my first account at that counter."
 10vis99	lỗi ValueError: nhiễu nền SNR 25 dB
 10vwy1c	lỗi ValueError: nhiễu nền SNR 18 dB
+10y7xn6	lỗi ValueError: nhiễu nền SNR 24 dB
 10y8byt	WER 0.17: "I need to catch the 7pm."
 10yrrye	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1102kja	WER 0.14: "The surgery is open from 8am."
@@ -42,15 +47,19 @@ khóa	lý do trượt cổng audio-v3
 11b4q7q	WER 0.18: "The company bylaws require an annual meeting of all sharehol"
 11bh1gz	lỗi ValueError: nhiễu nền SNR 21 dB
 11bsph0	WER 1.00: "ACADEMK"
+11diei5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11f42t1	lỗi ValueError: nhiễu nền SNR 21 dB
 11f6wde	lỗi ValueError: nhiễu nền SNR 23 dB
 11fcdib	WER 0.20: "Nonviolent criminals should not always receive a custodial s"
 11flzbt	lỗi ValueError: nhiễu nền SNR 25 dB
+11iglr1	lỗi ValueError: nhiễu nền SNR 25 dB
+11j3fij	lỗi ValueError: nhiễu nền SNR 24 dB
 11jsokd	lỗi ValueError: nhiễu nền SNR 20 dB
 11k2akh	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11kn5is	lỗi ValueError: nhiễu nền SNR 23 dB
 11l28rr	WER 1.00: "Caught."
 11l74no	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+11m28av	lỗi ValueError: nhiễu nền SNR 24 dB
 11mp0sg	lỗi ValueError: nhiễu nền SNR 20 dB
 11nftfc	độ dài 24.04s
 11s9q6b	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -69,7 +78,9 @@ khóa	lý do trượt cổng audio-v3
 121nlkx	độ dài 26.64s
 1222jjy	độ dài 29.20s
 123vlrq	độ dài 36.02s
+124p5lb	lỗi ValueError: nhiễu nền SNR 19 dB
 125i1h3	độ dài 33.00s
+1260bf4	lỗi ValueError: nhiễu nền SNR 16 dB
 1260j1s	lỗi ValueError: nhiễu nền SNR 13 dB
 1284szx	WER 0.25: "We quote all prices FOB HiFong port."
 128uplv	WER 0.14: "I bought a gift for my mom."
@@ -79,15 +90,20 @@ khóa	lý do trượt cổng audio-v3
 12f1xuk	WER 0.50: "4."
 12jhm2y	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12k9koc	lỗi ValueError: nhiễu nền SNR 16 dB
+12kdmri	WER 0.20: "I can open the gardens."
 12mogwd	lỗi ValueError: nhiễu nền SNR 14 dB
 12o673w	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12o7aei	lỗi ValueError: nhiễu nền SNR 20 dB
 12oraz4	lỗi ValueError: nhiễu nền SNR 23 dB
+12q8aae	WER 1.00: "Yes."
+12taa8w	WER 0.50: "Is this mighty?"
+12un96y	lỗi ValueError: nhiễu nền SNR 25 dB
 12w3jv8	WER 3.00: "As Tro Nomai."
 12w3q3t	lỗi ValueError: nhiễu nền SNR 25 dB
 12ye4a9	lỗi ValueError: nhiễu nền SNR 22 dB
 12zpz4h	lỗi ValueError: nhiễu nền SNR 18 dB
 131r4hh	WER 0.22: "Regular exercise improves both physical and mental wellbeing"
+1321xx9	WER 0.33: "Where is the new bookshelf?"
 1330rnz	WER 1.00: "points."
 1344fyk	lỗi ValueError: nhiễu nền SNR 20 dB
 1347yoy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -102,25 +118,32 @@ khóa	lý do trượt cổng audio-v3
 13fkc21	WER 0.17: "He's saved to buy a bike."
 13gqd4q	WER 1.00: "Huh?"
 13horah	lỗi ValueError: nhiễu nền SNR 22 dB
+13jnnw6	lỗi ValueError: nhiễu nền SNR 24 dB
 13k72ns	lỗi ValueError: nhiễu nền SNR 23 dB
 13kfar0	lỗi ValueError: nhiễu nền SNR 24 dB
 13l5okv	lỗi ValueError: nhiễu nền SNR 21 dB
 13l74hz	lỗi ValueError: nhiễu nền SNR 16 dB
+13m7s9y	lỗi ValueError: nhiễu nền SNR 20 dB
+13oj4fv	WER 0.22: "My confidence is higher than this fairies roof."
 13olydj	WER 0.17: "Would you like to come to my housewarming party next Saturda"
 13ozcik	WER 0.12: "The two managers return to their respective offices."
 13p66fz	lỗi ValueError: nhiễu nền SNR 12 dB
 13pw02g	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 13r4jfj	lỗi ValueError: nhiễu nền SNR 16 dB
 13s1hu2	WER 0.18: "The new timetable will be put up on the notice board tomorro"
+13tutcy	WER 0.20: "One flour, not 20 sandwiches."
 13ugiaq	lỗi ValueError: nhiễu nền SNR 22 dB
 13x5jng	độ dài 26.23s
+13y3rn0	lỗi ValueError: nhiễu nền SNR 24 dB
 13yinot	lỗi ValueError: nhiễu nền SNR 23 dB
 13z3ff8	WER 0.20: "Many species are disappearing due to the destruction of rain"
 13zxasa	lỗi ValueError: nhiễu nền SNR 22 dB
 1400cnt	lỗi ValueError: nhiễu nền SNR 22 dB
 1402dpp	WER 0.17: "We check out at 11am."
+141s1cn	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 143blru	WER 1.00: "Ring, rung, rung"
 143rdpo	WER 0.22: "Life expectancy has risen steadily thanks to better health c"
+143x8bf	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 147515e	lỗi ValueError: nhiễu nền SNR 24 dB
 147rh6g	lỗi ValueError: nhiễu nền SNR 25 dB
 14bd1m6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -134,12 +157,19 @@ khóa	lý do trượt cổng audio-v3
 14ot6qn	lỗi ValueError: nhiễu nền SNR 23 dB
 14p7zkt	lỗi ValueError: nhiễu nền SNR 24 dB
 14pd05w	lỗi ValueError: nhiễu nền SNR 23 dB
+14qbt4y	lỗi ValueError: nhiễu nền SNR 19 dB
 14qc72j	lỗi ValueError: nhiễu nền SNR 24 dB
 14qhy4e	lỗi ValueError: nhiễu nền SNR 24 dB
+14s1gtr	WER 0.25: "Now, we can walk."
+14s9nod	lỗi ValueError: nhiễu nền SNR 25 dB
 14sp4uo	độ dài 28.96s
+14tymsy	lỗi ValueError: nhiễu nền SNR 24 dB
+14vvful	lỗi ValueError: nhiễu nền SNR 23 dB
 14zvtj2	WER 0.50: "to"
 150n0r5	lỗi ValueError: nhiễu nền SNR 25 dB
+1521wx9	lỗi ValueError: nhiễu nền SNR 24 dB
 152botk	lỗi ValueError: nhiễu nền SNR 22 dB
+152pv57	lỗi ValueError: nhiễu nền SNR 24 dB
 1546yle	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1556o37	lỗi ValueError: nhiễu nền SNR 17 dB
 155vwdq	WER 0.11: "Each palette holds 40 cartons wrapped in plastic film."
@@ -152,35 +182,45 @@ khóa	lý do trượt cổng audio-v3
 15evq48	lỗi ValueError: nhiễu nền SNR 24 dB
 15f79w0	lỗi ValueError: nhiễu nền SNR 24 dB
 15gk69p	lỗi ValueError: nhiễu nền SNR 21 dB
+15gvlfi	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15h3m89	lỗi ValueError: nhiễu nền SNR 20 dB
 15htmxv	lỗi ValueError: nhiễu nền SNR 22 dB
 15iwaot	WER 1.00: "Competation."
 15jmk21	WER 0.18: "She is a successful business person who owns three hotels in"
 15k4c4t	WER 1.00: "OBJOCHN"
+15l9zzy	lỗi ValueError: nhiễu nền SNR 21 dB
 15lilsj	lỗi ValueError: nhiễu nền SNR 24 dB
 15o3m2b	WER 0.11: "Each palette holds 40 cartons wrapped in plastic film."
 15oa5lz	lỗi ValueError: nhiễu nền SNR 22 dB
 15ppxrs	lỗi ValueError: nhiễu nền SNR 25 dB
 15s9ya9	WER 0.14: "My brother accompanied me to the stations."
 15t6unn	lỗi ValueError: nhiễu nền SNR 21 dB
+15trhb4	WER 0.12: "That is me before my hair turns silver."
 15tu7nc	WER 0.18: "I saw a flyer about the volunteer program on the notice boar"
 15u0g0s	lỗi ValueError: nhiễu nền SNR 23 dB
 15vltzl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15vvb2t	lỗi ValueError: nhiễu nền SNR 24 dB
 15wo9dt	WER 0.20: "Many species are disappearing due to the destruction of rain"
+15wrzlh	lỗi ValueError: nhiễu nền SNR 24 dB
+15yxsit	lỗi ValueError: nhiễu nền SNR 22 dB
 15z7ain	WER 0.25: "The earthquake measured 6.7."
 160t7j7	lỗi ValueError: nhiễu nền SNR 21 dB
 162dq2x	lỗi ValueError: nhiễu nền SNR 24 dB
+164tuoo	lỗi ValueError: nhiễu nền SNR 23 dB
 167957x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 167i52n	lỗi ValueError: nhiễu nền SNR 19 dB
+168midd	lỗi ValueError: nhiễu nền SNR 25 dB
 169o5g7	WER 0.11: "Tickets cost $10 for adults and $5 for children."
+16bz8zt	lỗi ValueError: nhiễu nền SNR 17 dB
 16cfvfx	lỗi ValueError: nhiễu nền SNR 23 dB
+16ckcut	lỗi ValueError: nhiễu nền SNR 22 dB
 16dx38y	lỗi ValueError: nhiễu nền SNR 20 dB
 16goj67	WER 1.00: "Torr?"
 16hqypc	độ dài 37.95s
 16ig3bw	WER 0.20: "The airway bill number lets you track the parcel online."
 16iqbdt	lỗi ValueError: nhiễu nền SNR 17 dB
 16j19e3	lỗi ValueError: nhiễu nền SNR 19 dB
+16j79e4	lỗi ValueError: nhiễu nền SNR 23 dB
 16jm3mq	lỗi ValueError: nhiễu nền SNR 16 dB
 16lh58y	lỗi ValueError: nhiễu nền SNR 20 dB
 16livj7	WER 5.00: "P. R. E. Spent N."
@@ -189,11 +229,13 @@ khóa	lý do trượt cổng audio-v3
 16ojlu0	WER 0.12: "My first job interview was really nerve-wracking."
 16svy6x	lỗi ValueError: nhiễu nền SNR 24 dB
 16t2fmd	WER 0.18: "Hourly staff must submit their timesheets every Friday befor"
+16tggtn	lỗi ValueError: nhiễu nền SNR 23 dB
 16tvx3a	lỗi ValueError: nhiễu nền SNR 18 dB
 16wcva7	lỗi ValueError: nhiễu nền SNR 21 dB
 16x41qr	WER 1.00: "Nextdoor."
 16x54u2	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16zewxl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+170c9jd	lỗi ValueError: nhiễu nền SNR 25 dB
 170ille	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 170l9rv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 172fka3	lỗi ValueError: nhiễu nền SNR 15 dB
@@ -210,10 +252,12 @@ khóa	lý do trượt cổng audio-v3
 17aewha	WER 0.67: "breed, bread, bread"
 17az4sd	lỗi ValueError: nhiễu nền SNR 25 dB
 17b7evt	WER 0.12: "The Cambridge B2 First format has four papers, reading and u"
+17cyyo5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17d893	lỗi ValueError: nhiễu nền SNR 22 dB
 17d9obi	lỗi ValueError: nhiễu nền SNR 23 dB
 17g4b56	WER 1.00: "Tones."
 17hakce	WER 1.00: "Torr?"
+17ll5e9	lỗi ValueError: nhiễu nền SNR 21 dB
 17n4yui	độ dài 26.60s
 17o16hs	lỗi ValueError: nhiễu nền SNR 16 dB
 17o854z	WER 1.00: "thoughts"
@@ -238,7 +282,9 @@ khóa	lý do trượt cổng audio-v3
 187e0kw	độ dài 16.88s
 188hfu0	lỗi ValueError: nhiễu nền SNR 24 dB
 1897ods	WER 0.17: "Would you like to come to my housewarming party next Saturda"
+18by143	WER 0.17: "We checked the address through Cooperations."
 18ctplg	lỗi ValueError: nhiễu nền SNR 23 dB
+18cu9uh	WER 0.12: "Iris plans to leave her luggage at reception."
 18d7e3s	WER 0.17: "We listen to traditional folk music."
 18dff9c	độ dài 24.52s
 18eout8	WER 0.15: "I am writing to inquire about the evening courses advertised"
@@ -247,6 +293,7 @@ khóa	lý do trượt cổng audio-v3
 18i4r8v	độ dài 24.92s
 18jy0q8	WER 0.17: "We cross the border into Laos."
 18k70mp	lỗi ValueError: nhiễu nền SNR 23 dB
+18l984t	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18mcdkl	WER 1.00: "OBJECT verb"
 18ndeso	lỗi ValueError: nhiễu nền SNR 16 dB
 18p8m0v	lỗi ValueError: nhiễu nền SNR 16 dB
@@ -257,36 +304,50 @@ khóa	lý do trượt cổng audio-v3
 18xmcr7	lỗi ValueError: nhiễu nền SNR 21 dB
 18ynglv	lỗi ValueError: nhiễu nền SNR 21 dB
 18z1ccm	lỗi ValueError: nhiễu nền SNR 21 dB
+190moaw	lỗi ValueError: nhiễu nền SNR 15 dB
+190tg3n	lỗi ValueError: nhiễu nền SNR 24 dB
+192gywn	lỗi ValueError: nhiễu nền SNR 21 dB
 193qk1s	WER 0.25: "We promise to keep in touch after graduations."
 193qlpj	WER 1.00: "Notes?"
 1950m09	lỗi ValueError: nhiễu nền SNR 20 dB
 195hbls	lỗi ValueError: nhiễu nền SNR 18 dB
+1994d4s	lỗi ValueError: nhiễu nền SNR 24 dB
 1997bpe	WER 1.00: "Back!"
 199q5pr	lỗi ValueError: nhiễu nền SNR 15 dB
+19aox6a	lỗi ValueError: nhiễu nền SNR 21 dB
 19ay0op	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19bzmyi	WER 0.17: "We've finally arrived at our destination."
+19dhnnu	lỗi ValueError: nhiễu nền SNR 22 dB
 19evqp3	WER 1.00: "red, red, red"
 19gch88	WER 0.17: "We watch the game all night."
 19i4hb8	độ dài 29.15s
+19iz1ss	lỗi ValueError: nhiễu nền SNR 22 dB
 19m2b02	lỗi ValueError: nhiễu nền SNR 14 dB
 19m5ftd	độ dài 36.84s
 19m5mpd	lỗi ValueError: nhiễu nền SNR 20 dB
+19mm0i6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19mn47e	lỗi ValueError: nhiễu nền SNR 17 dB
 19rpg51	lỗi ValueError: nhiễu nền SNR 16 dB
 19xzvbg	WER 0.12: "Inspectors scrutinize the company's accounts for errors."
 19ybov6	lỗi ValueError: nhiễu nền SNR 24 dB
+19zc988	lỗi ValueError: nhiễu nền SNR 24 dB
 19zenvg	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+19zg26y	lỗi ValueError: nhiễu nền SNR 23 dB
 19zg311	WER 0.14: "You should ensure your house against fire."
 1a0qq05	lỗi ValueError: nhiễu nền SNR 25 dB
 1a1n91n	lỗi ValueError: nhiễu nền SNR 23 dB
 1a2rbz5	lỗi ValueError: nhiễu nền SNR 20 dB
 1a3jikz	WER 0.33: "to 8 p.m."
 1a5k6do	lỗi ValueError: nhiễu nền SNR 23 dB
+1a5tody	lỗi ValueError: nhiễu nền SNR 18 dB
 1a8nk4m	WER 0.14: "Twist the lid to open the bottles."
+1aalxja	WER 0.33: "We should keep testbooking separate."
+1aanree	lỗi ValueError: nhiễu nền SNR 23 dB
 1abrw6o	WER 5.00: "P. R. E. Spent N."
 1ac7wc5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1acxuyr	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1acz88k	WER 0.12: "A short speech will precede the award ceremony."
+1addo66	lỗi ValueError: nhiễu nền SNR 17 dB
 1adiz4l	lỗi ValueError: nhiễu nền SNR 24 dB
 1aega6v	WER 0.22: "Ecotourism in Kukfuang provides income for local villagers."
 1aeh95y	độ dài 31.52s
@@ -294,15 +355,20 @@ khóa	lý do trượt cổng audio-v3
 1ag1yjt	WER 0.14: "The bank sent its top sales staff on an incentive trip to Fu"
 1ahsjlz	lỗi ValueError: nhiễu nền SNR 13 dB
 1ajbhhj	lỗi ValueError: nhiễu nền SNR 25 dB
+1akns1l	lỗi ValueError: nhiễu nền SNR 25 dB
 1akpcbf	lỗi ValueError: nhiễu nền SNR 24 dB
 1akwhl7	lỗi ValueError: nhiễu nền SNR 24 dB
 1akzgpf	WER 0.15: "Please fasten your seatbelts and return your seats to an upr"
 1al7rj	lỗi ValueError: nhiễu nền SNR 18 dB
 1alzaqu	độ dài 39.42s
+1ap29sx	lỗi ValueError: nhiễu nền SNR 24 dB
 1apds74	WER 0.12: "Order more stationary before the supplies run out."
+1aph96s	lỗi ValueError: nhiễu nền SNR 20 dB
 1aqtsh0	độ dài 27.68s
 1astohn	WER 1.00: "Herb?"
+1auf62y	WER 0.11: "We should keep the archives separate from live reservations."
 1awyb48	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1ayvcn2	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1b0k84o	WER 0.20: "He is married to Anne."
 1b6tw8x	lỗi ValueError: nhiễu nền SNR 24 dB
 1b86sqv	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -317,6 +383,7 @@ khóa	lý do trượt cổng audio-v3
 1bc6yuo	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1bda7pl	lỗi ValueError: nhiễu nền SNR 17 dB
 1be9l6	lỗi ValueError: nhiễu nền SNR 24 dB
+1bem9z4	lỗi ValueError: nhiễu nền SNR 25 dB
 1bglg98	lỗi ValueError: nhiễu nền SNR 23 dB
 1bi5c6y	WER 0.25: "The main reason is..."
 1bickbu	lỗi ValueError: nhiễu nền SNR 18 dB
@@ -324,6 +391,7 @@ khóa	lý do trượt cổng audio-v3
 1bjozx9	lỗi ValueError: nhiễu nền SNR 23 dB
 1bld3kc	WER 0.12: "I'd love to go back to Dalat one day because the weather was"
 1blenq6	WER 0.50: "of..."
+1bmx0oj	lỗi ValueError: nhiễu nền SNR 23 dB
 1boigu5	WER 1.00: "Generations."
 1bq3iqq	lỗi ValueError: nhiễu nền SNR 24 dB
 1bqqem8	WER 0.22: "Many farms in Nintuan now generate solar power."
@@ -335,17 +403,23 @@ khóa	lý do trượt cổng audio-v3
 1bwwwva	lỗi ValueError: nhiễu nền SNR 20 dB
 1bx7lnu	lỗi ValueError: nhiễu nền SNR 25 dB
 1bysfhm	WER 0.22: "Seafrate is cheaper but much slower than air."
+1bz40gj	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1bza5zh	lỗi ValueError: nhiễu nền SNR 23 dB
 1bzd7jx	lỗi ValueError: nhiễu nền SNR 23 dB
+1bzvpkb	lỗi ValueError: nhiễu nền SNR 17 dB
 1c2pqfg	WER 0.33: "I need a new hairbrush."
 1c3ip69	lỗi ValueError: nhiễu nền SNR 24 dB
 1c3vp8k	lỗi ValueError: nhiễu nền SNR 20 dB
 1c52jcl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1c559x4	lỗi ValueError: nhiễu nền SNR 24 dB
 1chbw44	lỗi ValueError: nhiễu nền SNR 24 dB
 1chvx0a	WER 0.11: "Real-time shipment tracking reduces customer inquiries about"
+1cjdbka	lỗi ValueError: nhiễu nền SNR 20 dB
+1cm98c4	lỗi ValueError: nhiễu nền SNR 22 dB
 1cmf1vh	lỗi ValueError: nhiễu nền SNR 23 dB
 1cmtf6s	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1cmw2v2	WER 1.00: "Notes?"
+1cox5kw	lỗi ValueError: nhiễu nền SNR 15 dB
 1cq5zn4	lỗi ValueError: nhiễu nền SNR 23 dB
 1cqaz4n	lỗi ValueError: nhiễu nền SNR 23 dB
 1cqor13	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -356,7 +430,9 @@ khóa	lý do trượt cổng audio-v3
 1cxj7vn	lỗi ValueError: nhiễu nền SNR 25 dB
 1d0zpsh	độ dài 28.32s
 1d46xzu	lỗi ValueError: nhiễu nền SNR 22 dB
+1d4jril	lỗi ValueError: nhiễu nền SNR 20 dB
 1d6soq3	WER 0.14: "The mountains are visible from the hotels."
+1d7bidy	lỗi ValueError: nhiễu nền SNR 23 dB
 1d94j2z	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1daf87z	WER 0.12: "The scheme incentivizes households to install solar panels."
 1db4s08	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -365,6 +441,7 @@ khóa	lý do trượt cổng audio-v3
 1dbw6ms	WER 1.00: "Contrast V."
 1dcj3ag	lỗi ValueError: nhiễu nền SNR 20 dB
 1dd3yfv	WER 1.00: "More?"
+1dejwb6	lỗi ValueError: nhiễu nền SNR 23 dB
 1dekzb5	lỗi ValueError: nhiễu nền SNR 21 dB
 1dhgfbm	lỗi ValueError: nhiễu nền SNR 20 dB
 1dic70t	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -376,6 +453,7 @@ khóa	lý do trượt cổng audio-v3
 1dpcd3g	WER 0.17: "I need to catch the 7pm."
 1dq5lv1	lỗi ValueError: nhiễu nền SNR 23 dB
 1dr294s	lỗi ValueError: nhiễu nền SNR 25 dB
+1dsa8ik	WER 0.40: "We should stay undercover."
 1dt9bxx	WER 0.18: "The new timetable will be put up on the notice board tomorro"
 1duwso7	WER 0.14: "With a doctor's note, you can take a makeup exam next week."
 1dvzxc1	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -386,6 +464,7 @@ khóa	lý do trượt cổng audio-v3
 1dzjaxn	WER 0.22: "Life expectancy has risen steadily thanks to better health c"
 1e1ulpp	WER 0.11: "The best linking words for IELTS writing are the ones that s"
 1e3yfl5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1e406ni	lỗi ValueError: nhiễu nền SNR 24 dB
 1e426bs	lỗi ValueError: nhiễu nền SNR 22 dB
 1e5glqu	WER 0.12: "The chairperson opened the meeting at 10 a.m."
 1e8i8l0	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -394,7 +473,9 @@ khóa	lý do trượt cổng audio-v3
 1eaxn4d	lỗi ValueError: nhiễu nền SNR 22 dB
 1ecz59o	lỗi ValueError: nhiễu nền SNR 25 dB
 1efgnjr	lỗi ValueError: nhiễu nền SNR 20 dB
+1egnnfz	lỗi ValueError: nhiễu nền SNR 19 dB
 1ei2ppc	lỗi ValueError: nhiễu nền SNR 23 dB
+1ejpbfu	lỗi ValueError: nhiễu nền SNR 22 dB
 1ekcqv	WER 2.00: "Gar Denner"
 1el25ll	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1el8yfo	độ dài 30.08s
@@ -407,12 +488,17 @@ khóa	lý do trượt cổng audio-v3
 1evie7d	lỗi ValueError: nhiễu nền SNR 15 dB
 1exie9k	lỗi ValueError: nhiễu nền SNR 25 dB
 1f0tgjp	lỗi ValueError: nhiễu nền SNR 23 dB
+1f5duom	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1f5jdkl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1f5maz4	WER 2.00: "Astro Nomai"
+1f6fseg	lỗi ValueError: nhiễu nền SNR 25 dB
 1f6piej	lỗi ValueError: nhiễu nền SNR 25 dB
+1f73i2x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1f79mrb	WER 0.67: "Throw through throne."
 1f9hnl6	WER 1.00: "Say..."
+1f9lq67	lỗi ValueError: nhiễu nền SNR 25 dB
 1fa1xng	độ dài 31.56s
+1fc7729	lỗi ValueError: nhiễu nền SNR 24 dB
 1fdb7je	lỗi ValueError: nhiễu nền SNR 23 dB
 1fdhe7w	lỗi ValueError: nhiễu nền SNR 22 dB
 1fdn66g	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -421,26 +507,33 @@ khóa	lý do trượt cổng audio-v3
 1fhz19g	WER 0.74: "When learning a second language, the instinct to translate e"
 1fkqn5r	lỗi ValueError: nhiễu nền SNR 22 dB
 1fo16kf	lỗi ValueError: nhiễu nền SNR 23 dB
+1fopxzt	lỗi ValueError: nhiễu nền SNR 24 dB
 1fpd3g0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1fq5t50	lỗi ValueError: nhiễu nền SNR 24 dB
 1fqk87k	WER 0.14: "You should ensure your house against fire."
 1fsma9e	WER 1.00: "4."
+1ftcbig	WER 0.20: "We might miss our connections."
 1ftnxuq	lỗi ValueError: nhiễu nền SNR 24 dB
 1fushi0	WER 2.00: "Miss here, miss heard, miss heard."
 1fw9s6h	lỗi ValueError: nhiễu nền SNR 25 dB
 1fwod48	lỗi ValueError: nhiễu nền SNR 24 dB
 1fwpv31	WER 0.17: "a 9% uptime in its service agreement."
+1fxirnr	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1fy1n3d	lỗi ValueError: nhiễu nền SNR 17 dB
 1fyrmgm	lỗi ValueError: nhiễu nền SNR 24 dB
 1g2ukie	lỗi ValueError: nhiễu nền SNR 25 dB
 1g6aj2b	lỗi ValueError: nhiễu nền SNR 18 dB
 1g6nz50	độ dài 27.51s
+1g6yq3m	lỗi ValueError: nhiễu nền SNR 23 dB
 1g9g1ig	lỗi ValueError: nhiễu nền SNR 18 dB
+1gapma7	lỗi ValueError: nhiễu nền SNR 22 dB
 1gb62ku	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1gcd2ws	độ dài 22.52s
 1gck3hr	lỗi ValueError: nhiễu nền SNR 24 dB
 1gcp1cn	lỗi ValueError: nhiễu nền SNR 22 dB
 1gcqjyu	WER 1.00: "Part."
+1gdbn0k	lỗi ValueError: nhiễu nền SNR 22 dB
+1geechl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1gf1qgm	WER 0.14: "I set up auto pay for my phone bill, so I never miss a payme"
 1ggy92t	lỗi ValueError: nhiễu nền SNR 22 dB
 1gi6mn1	lỗi ValueError: nhiễu nền SNR 18 dB
@@ -450,6 +543,8 @@ khóa	lý do trượt cổng audio-v3
 1gmcq6r	lỗi ValueError: nhiễu nền SNR 14 dB
 1gmtuvy	độ dài 19.02s
 1gn0ugd	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1gnkrn3	lỗi ValueError: nhiễu nền SNR 23 dB
+1gnsaeg	lỗi ValueError: nhiễu nền SNR 24 dB
 1goj5u3	lỗi ValueError: nhiễu nền SNR 14 dB
 1gqdgpd	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1gr9fa9	WER 0.17: "We watch the game all night."
@@ -457,7 +552,9 @@ khóa	lý do trượt cổng audio-v3
 1gsw6nm	lỗi ValueError: nhiễu nền SNR 25 dB
 1gt7snf	WER 0.14: "The Port of Loading is listed as CHI-MAP on the Bill of Ladi"
 1gtrugh	WER 0.17: "We cross the border into Laos."
+1gvgnj8	lỗi ValueError: nhiễu nền SNR 24 dB
 1gvjbbl	lỗi ValueError: nhiễu nền SNR 24 dB
+1gvmv8z	lỗi ValueError: nhiễu nền SNR 23 dB
 1gw3b51	lỗi ValueError: nhiễu nền SNR 19 dB
 1gz3o93	WER 1.00: "Those?"
 1gz4hpy	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -466,11 +563,15 @@ khóa	lý do trượt cổng audio-v3
 1h0mmbi	WER 1.00: "B."
 1h1dgvu	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1h1giuu	độ dài 26.29s
+1h394af	lỗi ValueError: nhiễu nền SNR 21 dB
 1h4r5dz	lỗi ValueError: nhiễu nền SNR 24 dB
 1h6qh4m	lỗi ValueError: nhiễu nền SNR 21 dB
+1h6vfii	lỗi ValueError: nhiễu nền SNR 22 dB
 1h78evs	lỗi ValueError: nhiễu nền SNR 19 dB
 1h7gn4p	lỗi ValueError: nhiễu nền SNR 22 dB
 1h7o0zw	lỗi ValueError: nhiễu nền SNR 23 dB
+1h8vgri	lỗi ValueError: nhiễu nền SNR 18 dB
+1h8ze56	WER 0.20: "Where does this root end?"
 1halhvg	lỗi ValueError: nhiễu nền SNR 20 dB
 1hb2tm3	lỗi ValueError: nhiễu nền SNR 24 dB
 1hblpzb	WER 0.67: "breed, bread, bread"
@@ -481,15 +582,18 @@ khóa	lý do trượt cổng audio-v3
 1hdkqh	WER 0.50: "I got $10 cash back."
 1hdud6m	WER 0.33: "bear, bore, born"
 1hh2hqe	độ dài 32.72s
+1hiblws	WER 0.14: "Could this delay affect our boarding timeline?"
 1hjh44w	lỗi ValueError: nhiễu nền SNR 24 dB
 1hjyzfq	WER 0.12: "We unwind with tea after the long walk."
 1hla732	lỗi ValueError: nhiễu nền SNR 20 dB
 1hmkq7s	WER 0.69: "Imagine being able to express real possibilities, dream up h"
 1hp3hts	lỗi ValueError: nhiễu nền SNR 19 dB
 1hpl9ql	lỗi ValueError: nhiễu nền SNR 19 dB
+1hqccr4	lỗi ValueError: nhiễu nền SNR 23 dB
 1huypf7	WER 0.25: "The earthquake measured 7.7."
 1hv5gy4	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1hwpnkb	lỗi ValueError: nhiễu nền SNR 24 dB
+1hx4fjm	lỗi ValueError: nhiễu nền SNR 25 dB
 1hzppfa	WER 1.00: "Those?"
 1i1pmc7	WER 0.12: "The castle was built in the 15th century."
 1i2dwmw	lỗi ValueError: nhiễu nền SNR 21 dB
@@ -503,10 +607,12 @@ khóa	lý do trượt cổng audio-v3
 1icc0d5	lỗi ValueError: nhiễu nền SNR 20 dB
 1ichbtb	WER 1.00: "Son?"
 1ickygt	lỗi ValueError: nhiễu nền SNR 15 dB
+1idtu9t	lỗi ValueError: nhiễu nền SNR 23 dB
 1ie648o	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1ihm8eb	lỗi ValueError: nhiễu nền SNR 22 dB
 1ihnnah	lỗi ValueError: nhiễu nền SNR 16 dB
 1ijrl8h	WER 1.00: "A lot."
+1ilv4my	lỗi ValueError: nhiễu nền SNR 24 dB
 1imgxia	WER 1.00: "some"
 1inrcqd	lỗi ValueError: nhiễu nền SNR 24 dB
 1io3fmw	WER 0.14: "The mountains are visible from the hotels."
@@ -515,16 +621,19 @@ khóa	lý do trượt cổng audio-v3
 1iqptek	độ dài 37.84s
 1iqwxsw	lỗi ValueError: nhiễu nền SNR 23 dB
 1iqzh8s	WER 1.00: "Usually..."
+1ir09g	lỗi ValueError: nhiễu nền SNR 22 dB
 1irx29y	lỗi ValueError: nhiễu nền SNR 17 dB
 1irxuy6	độ dài 22.08s
 1itfkfp	lỗi ValueError: nhiễu nền SNR 19 dB
 1iuelrx	WER 1.00: "Right."
 1ive3ez	lỗi ValueError: nhiễu nền SNR 23 dB
+1iwqdjd	lỗi ValueError: nhiễu nền SNR 20 dB
 1ixjubp	lỗi ValueError: nhiễu nền SNR 16 dB
 1j0f8lo	WER 2.00: "I know..."
 1j0k3zr	WER 0.33: "bear, bore, born"
 1j0voow	lỗi ValueError: nhiễu nền SNR 16 dB
 1j2hzc3	lỗi ValueError: nhiễu nền SNR 23 dB
+1j3829u	lỗi ValueError: nhiễu nền SNR 23 dB
 1j3943w	độ dài 30.16s
 1j3alkn	độ dài 18.80s
 1j3j6de	WER 0.20: "Twenty travel agents joined a familiarization trip to Quiñán"
@@ -534,17 +643,22 @@ khóa	lý do trượt cổng audio-v3
 1j7dr3x	WER 1.00: "corned"
 1j9ryfq	WER 0.17: "He's saved to buy a bike."
 1jafmzp	WER 1.00: "Tots."
+1jdqnk8	lỗi ValueError: nhiễu nền SNR 23 dB
 1jdx7rx	WER 0.50: "can cun"
 1jeld7c	WER 1.00: "MIGRATON"
 1jfmer0	WER 0.12: "They replace the old chairs with new ones."
 1jfwfeu	lỗi ValueError: nhiễu nền SNR 14 dB
 1jg101t	lỗi ValueError: nhiễu nền SNR 21 dB
+1jh6q4u	lỗi ValueError: nhiễu nền SNR 24 dB
 1jhk30r	WER 1.00: "Here?"
 1jl1yqd	lỗi ValueError: nhiễu nền SNR 24 dB
 1jl3nqk	WER 1.00: "Though..."
 1jn8glv	lỗi ValueError: nhiễu nền SNR 25 dB
 1jn9lsa	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1jscqpo	lỗi ValueError: nhiễu nền SNR 20 dB
+1jtl1j1	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1jvuunr	lỗi ValueError: nhiễu nền SNR 24 dB
+1jw5rr3	lỗi ValueError: nhiễu nền SNR 24 dB
 1jwca3o	lỗi ValueError: nhiễu nền SNR 19 dB
 1k1jkb	WER 0.18: "The main goal of this game is to reduce child poverty."
 1k1njx3	WER 1.00: "Sure!"
@@ -558,6 +672,7 @@ khóa	lý do trượt cổng audio-v3
 1k8bm32	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1k8owi	lỗi ValueError: nhiễu nền SNR 16 dB
 1kawrua	WER 1.00: "Bye."
+1kbw1ov	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1kbzb27	WER 0.22: "The bride looked stunning in her traditional Aozai."
 1kdi1th	độ dài 22.84s
 1kg1eyy	WER 0.27: "The academic word list explained 570 word families in 10 sub"
@@ -568,23 +683,28 @@ khóa	lý do trượt cổng audio-v3
 1knpygt	lỗi ValueError: nhiễu nền SNR 18 dB
 1kowh12	lỗi ValueError: nhiễu nền SNR 13 dB
 1kpxigv	WER 0.22: "Turn the handle anti-clockwise to open the water valve."
+1kr0cb0	lỗi ValueError: nhiễu nền SNR 25 dB
+1kr81ls	lỗi ValueError: nhiễu nền SNR 15 dB
 1ks6z80	WER 0.12: "We rearrange the desks to make more space."
 1ksd8nv	lỗi ValueError: nhiễu nền SNR 17 dB
 1ksjg7b	WER 0.17: "Rampant inflation reduced people savings."
 1ksqt2o	lỗi ValueError: nhiễu nền SNR 20 dB
 1ksvvo7	WER 0.25: "It tastes like chickens."
 1kudr22	lỗi ValueError: nhiễu nền SNR 22 dB
+1kwjgh1	lỗi ValueError: nhiễu nền SNR 22 dB
 1kwubt8	WER 0.33: "Forsee, foresaw, foreseen."
 1kxo3hp	WER 1.00: "m.me"
 1kyku4e	WER 0.20: "Front desk upselling of Seaview rooms increased revenue noti"
 1l0rmhv	lỗi ValueError: nhiễu nền SNR 20 dB
 1l3b2u6	WER 0.22: "The bride looked stunning in her traditional Aozai."
 1l6fjpg	độ dài 22.64s
+1l9e1cw	lỗi ValueError: nhiễu nền SNR 23 dB
 1lalp7w	WER 0.12: "Genes are not appropriate for a job interview."
 1ldxetp	lỗi ValueError: nhiễu nền SNR 25 dB
 1le5f6n	lỗi ValueError: nhiễu nền SNR 25 dB
 1leonzv	WER 0.17: "Sawdust, a byproduct of the timber industry, is used as fuel"
 1lffhl0	WER 0.22: "Each participant receives a pen and a notepad."
+1lg6uyu	WER 0.20: "Flower was the first ingredient."
 1lgb5ty	lỗi ValueError: nhiễu nền SNR 25 dB
 1lgxi2o	WER 1.00: "D. Democrat."
 1lhrir0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -597,7 +717,6 @@ khóa	lý do trượt cổng audio-v3
 1lmikp0	WER 0.12: "We have a free slot at 3pm."
 1lmp7vl	WER 0.11: "The award ceremony was held in the school gymnasium."
 1lnj6ud	lỗi ValueError: nhiễu nền SNR 22 dB
-1lov47l	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1lpd3rl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1lqeypm	lỗi ValueError: nhiễu nền SNR 22 dB
 1lqfv41	WER 1.00: "I bet."
@@ -627,6 +746,7 @@ khóa	lý do trượt cổng audio-v3
 1md93zs	lỗi ValueError: nhiễu nền SNR 20 dB
 1mf8txe	WER 0.12: "We found a quiet spot for our picnics."
 1mgkupz	độ dài 40.41s
+1mgsmya	lỗi ValueError: nhiễu nền SNR 19 dB
 1mh4vmp	WER 0.13: "Health, wellness, and medical policy appear with relentless "
 1mhyp2b	lỗi ValueError: nhiễu nền SNR 20 dB
 1mi1t3w	độ dài 26.84s
@@ -634,15 +754,19 @@ khóa	lý do trượt cổng audio-v3
 1mkladx	lỗi ValueError: nhiễu nền SNR 25 dB
 1mmtj8i	lỗi ValueError: nhiễu nền SNR 24 dB
 1mn00zq	lỗi ValueError: nhiễu nền SNR 22 dB
+1mn7r2y	lỗi ValueError: nhiễu nền SNR 23 dB
 1mnkn28	lỗi ValueError: nhiễu nền SNR 22 dB
 1mnzib2	lỗi ValueError: nhiễu nền SNR 16 dB
+1moanhd	lỗi ValueError: nhiễu nền SNR 24 dB
 1mordmv	lỗi ValueError: nhiễu nền SNR 19 dB
+1mps7dv	lỗi ValueError: nhiễu nền SNR 21 dB
 1mr637z	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1mrb48q	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1mtah3a	lỗi ValueError: nhiễu nền SNR 23 dB
 1mwbkqr	WER 0.15: "I am writing to inquire about the evening courses advertised"
 1mxk9w3	WER 0.12: "We have a free slot at 3pm."
 1myqdsd	lỗi ValueError: nhiễu nền SNR 24 dB
+1myuagm	lỗi ValueError: nhiễu nền SNR 23 dB
 1myyxbp	WER 1.00: "D. Democrat."
 1mzu7vl	WER 0.25: "We promise to keep in touch after graduations."
 1n5uuo9	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -659,7 +783,9 @@ khóa	lý do trượt cổng audio-v3
 1nij2jn	WER 0.33: "My keycard doesn't work."
 1njxopy	lỗi ValueError: nhiễu nền SNR 24 dB
 1nnioxg	lỗi ValueError: nhiễu nền SNR 16 dB
+1non0vo	lỗi ValueError: nhiễu nền SNR 25 dB
 1npatbd	độ dài 38.02s
+1nq3ty8	lỗi ValueError: nhiễu nền SNR 14 dB
 1nskl7g	WER 0.20: "The sauce compliments the fish."
 1ntonbi	lỗi ValueError: nhiễu nền SNR 20 dB
 1ntpdzd	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -675,6 +801,7 @@ khóa	lý do trượt cổng audio-v3
 1o4g7nk	lỗi ValueError: nhiễu nền SNR 24 dB
 1o5mt3c	lỗi ValueError: nhiễu nền SNR 23 dB
 1o5vb3w	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1o8v5xo	WER 0.14: "Nora needs to see this picture, Till."
 1o9t03p	lỗi ValueError: nhiễu nền SNR 20 dB
 1o9v0to	WER 0.86: "Asking questions is the fundamental engine of human conversa"
 1oa3vgd	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -684,9 +811,12 @@ khóa	lý do trượt cổng audio-v3
 1oesc7n	WER 0.11: "Payroll is processed on the 25th of each month."
 1ofdwmp	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1og1add	WER 0.12: "A short speech will precede the award ceremony."
+1ogqv15	WER 0.17: "Check the seat near the desks."
 1ohsk0o	lỗi ValueError: nhiễu nền SNR 23 dB
 1oj4t1v	WER 1.00: "P."
+1ol3awv	lỗi ValueError: nhiễu nền SNR 25 dB
 1om4mpu	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1onzx9b	lỗi ValueError: nhiễu nền SNR 23 dB
 1opcsju	WER 0.17: "We check out at 11am."
 1or8fij	WER 0.33: "Having said that..."
 1osathf	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -695,12 +825,15 @@ khóa	lý do trượt cổng audio-v3
 1owq1pz	lỗi ValueError: nhiễu nền SNR 25 dB
 1owynlv	lỗi ValueError: nhiễu nền SNR 21 dB
 1ozd1kl	độ dài 36.24s
+1ozgcgk	lỗi ValueError: nhiễu nền SNR 24 dB
 1ozkmwj	lỗi ValueError: nhiễu nền SNR 20 dB
 1p33obe	độ dài 23.46s
 1p3b5sg	lỗi ValueError: nhiễu nền SNR 24 dB
+1p3ifii	lỗi ValueError: nhiễu nền SNR 18 dB
 1p4yn7b	WER 0.12: "She has sneaked a biscuit from the tins."
 1p56shl	lỗi ValueError: nhiễu nền SNR 21 dB
 1p5umcj	lỗi ValueError: nhiễu nền SNR 19 dB
+1p6e61b	lỗi ValueError: nhiễu nền SNR 23 dB
 1p7t8e	lỗi ValueError: nhiễu nền SNR 20 dB
 1p8bohv	lỗi ValueError: nhiễu nền SNR 24 dB
 1p90lkw	WER 0.33: "She walked onto the stage."
@@ -715,15 +848,20 @@ khóa	lý do trượt cổng audio-v3
 1plmt85	độ dài 30.04s
 1pmc7jw	độ dài 34.84s
 1pmo56k	WER 1.00: "OBJECT verb"
+1pnctsx	lỗi ValueError: nhiễu nền SNR 25 dB
 1pps89j	WER 1.00: "Usually..."
+1pr3ksc	lỗi ValueError: nhiễu nền SNR 25 dB
 1pr6yvw	lỗi ValueError: nhiễu nền SNR 20 dB
+1pryl0e	lỗi ValueError: nhiễu nền SNR 22 dB
 1pvr1jc	lỗi ValueError: nhiễu nền SNR 24 dB
 1pwjuuo	lỗi ValueError: nhiễu nền SNR 21 dB
 1px0561	WER 0.19: "Many dedicated language learners pronounce individual words "
+1pytsmm	lỗi ValueError: nhiễu nền SNR 25 dB
 1pz8dm0	lỗi ValueError: nhiễu nền SNR 22 dB
 1q0v9ol	WER 1.00: "Because..."
 1q2t6yv	lỗi ValueError: nhiễu nền SNR 22 dB
 1q2uczj	WER 0.11: "Our fiscal year ends on the 31st of March."
+1q2zw1q	lỗi ValueError: nhiễu nền SNR 23 dB
 1q5p0qe	WER 6.00: "Q U A N T Y"
 1q8h4x0	lỗi ValueError: nhiễu nền SNR 24 dB
 1qa21dw	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -735,7 +873,6 @@ khóa	lý do trượt cổng audio-v3
 1qe57m6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1qf8jqs	độ dài 37.32s
 1qgg394	WER 0.20: "I replied to her emails."
-1qgsl58	lỗi ValueError: nhiễu nền SNR 24 dB
 1qkgmjt	WER 1.00: "HEN"
 1qkj465	lỗi ValueError: nhiễu nền SNR 25 dB
 1ql7s5l	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -743,6 +880,7 @@ khóa	lý do trượt cổng audio-v3
 1qlzex9	độ dài 38.83s
 1qn58et	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1qntj07	lỗi ValueError: nhiễu nền SNR 25 dB
+1qoduqx	lỗi ValueError: nhiễu nền SNR 22 dB
 1qogdt9	WER 0.12: "We found a quiet spot for our picnics."
 1qpdl1f	độ dài 41.80s
 1qphsds	WER 0.12: "My genes have been torn at the knee."
@@ -760,7 +898,9 @@ khóa	lý do trượt cổng audio-v3
 1r8a1ut	lỗi ValueError: nhiễu nền SNR 24 dB
 1r8fr0p	lỗi ValueError: nhiễu nền SNR 22 dB
 1r8rcve	lỗi ValueError: nhiễu nền SNR 24 dB
+1r9ren1	lỗi ValueError: nhiễu nền SNR 22 dB
 1rb5fvj	lỗi ValueError: nhiễu nền SNR 23 dB
+1rdorbe	lỗi ValueError: nhiễu nền SNR 24 dB
 1rhvebn	lỗi ValueError: nhiễu nền SNR 25 dB
 1rligdu	WER 1.00: "m.me"
 1rmviz5	WER 0.29: "We stayed with relatives in Kantho."
@@ -782,12 +922,14 @@ khóa	lý do trượt cổng audio-v3
 1s029cy	WER 1.00: "Hair."
 1s4l1p	lỗi ValueError: nhiễu nền SNR 18 dB
 1s65w9q	WER 1.00: "HEN"
+1s73pch	lỗi ValueError: nhiễu nền SNR 21 dB
 1s8ustv	lỗi ValueError: nhiễu nền SNR 14 dB
 1s9grvg	WER 0.12: "Students analyze the text for evidence of bias."
 1s9p0yq	lỗi ValueError: nhiễu nền SNR 20 dB
 1sa1eyk	lỗi ValueError: nhiễu nền SNR 15 dB
 1sa22ol	lỗi ValueError: nhiễu nền SNR 25 dB
 1sbh52x	độ dài 32.71s
+1sbm31m	lỗi ValueError: nhiễu nền SNR 23 dB
 1sfdtsn	lỗi ValueError: nhiễu nền SNR 25 dB
 1sfldyp	lỗi ValueError: nhiễu nền SNR 23 dB
 1sg86tz	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -796,6 +938,7 @@ khóa	lý do trượt cổng audio-v3
 1siidep	WER 1.00: "Students."
 1sipvit	WER 0.11: "We reach the top of the mountain at sunrise."
 1sjgj2s	lỗi ValueError: nhiễu nền SNR 25 dB
+1slkbs1	lỗi ValueError: nhiễu nền SNR 24 dB
 1slp4if	WER 0.11: "The Maya civilization built huge cities in the rainforest."
 1smuqwd	lỗi ValueError: nhiễu nền SNR 25 dB
 1sog8nh	lỗi ValueError: nhiễu nền SNR 16 dB
@@ -812,15 +955,20 @@ khóa	lý do trượt cổng audio-v3
 1t1oezc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1t268uw	lỗi ValueError: nhiễu nền SNR 25 dB
 1t2tr4o	lỗi ValueError: nhiễu nền SNR 24 dB
+1t33cv0	lỗi ValueError: nhiễu nền SNR 19 dB
+1t78aii	lỗi ValueError: nhiễu nền SNR 24 dB
 1t8n1lz	lỗi ValueError: nhiễu nền SNR 16 dB
 1t9138c	WER 1.00: "Illusion."
+1t9bbcf	lỗi ValueError: nhiễu nền SNR 17 dB
 1ta89fc	lỗi ValueError: nhiễu nền SNR 18 dB
 1ta9l7p	WER 0.50: "of..."
+1tatada	lỗi ValueError: nhiễu nền SNR 25 dB
 1tb49ze	lỗi ValueError: nhiễu nền SNR 24 dB
 1tbtuq1	WER 0.17: "The Education Minister visited our schools."
 1tg58ag	WER 0.33: "Outrun. Outran. Outrunned."
 1th55au	lỗi ValueError: nhiễu nền SNR 22 dB
 1thc7w0	WER 0.14: "The Port of Loading is listed as CHI-MAP on the Bill of Ladi"
+1tiz3vw	lỗi ValueError: nhiễu nền SNR 23 dB
 1tk70ns	độ dài 18.32s
 1tkydz9	độ dài 40.24s
 1tm8e8g	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -829,28 +977,36 @@ khóa	lý do trượt cổng audio-v3
 1to3w1j	WER 0.33: "She walked onto the stage."
 1to84k8	lỗi ValueError: nhiễu nền SNR 24 dB
 1toi4p8	lỗi ValueError: nhiễu nền SNR 23 dB
+1tqc6bu	lỗi ValueError: nhiễu nền SNR 23 dB
 1tr1xsr	lỗi ValueError: nhiễu nền SNR 22 dB
 1tra1mn	lỗi ValueError: nhiễu nền SNR 19 dB
 1ttae7g	lỗi ValueError: nhiễu nền SNR 16 dB
 1ttauly	WER 0.11: "Climate adaptation includes building higher dikes along the "
 1ttba4m	độ dài 29.57s
+1ttgjxx	lỗi ValueError: nhiễu nền SNR 24 dB
 1tuf166	lỗi ValueError: nhiễu nền SNR 24 dB
 1tush6m	lỗi ValueError: nhiễu nền SNR 25 dB
 1tw6m7y	lỗi ValueError: nhiễu nền SNR 21 dB
 1tybn00	WER 0.20: "She is a financial advisor."
+1tzty6g	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1u0egvr	lỗi ValueError: nhiễu nền SNR 15 dB
 1u2n4x3	WER 0.14: "Benefits enrollment for next year closes on November 30th, s"
 1u3yxl6	lỗi ValueError: nhiễu nền SNR 24 dB
+1u48nvy	lỗi ValueError: nhiễu nền SNR 22 dB
+1u4ozc1	WER 0.12: "The upper root is shorter than this one."
 1u6sbnh	lỗi ValueError: nhiễu nền SNR 16 dB
 1u6x7w	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1u93vgz	WER 0.50: "2 2"
 1u9wy8d	lỗi ValueError: nhiễu nền SNR 19 dB
+1uaqz9w	lỗi ValueError: nhiễu nền SNR 23 dB
 1uc8a3f	WER 0.50: "Well?"
 1uc8jqj	WER 0.18: "Turn down service includes fresh towels and a chocolate on t"
 1udgxvs	lỗi ValueError: nhiễu nền SNR 16 dB
 1uec7ni	WER 0.17: "My roommate is very easygoing, so we never argue about house"
 1uen2vy	lỗi ValueError: nhiễu nền SNR 25 dB
+1ui4sum	WER 0.33: "Let's fasten our seatbelts."
 1ukhkb7	lỗi ValueError: nhiễu nền SNR 23 dB
+1ukz7e2	lỗi ValueError: nhiễu nền SNR 22 dB
 1ummgrz	lỗi ValueError: nhiễu nền SNR 16 dB
 1umne25	lỗi ValueError: nhiễu nền SNR 24 dB
 1unrgea	WER 0.11: "The Maya civilization built huge cities in the rainforest."
@@ -871,14 +1027,19 @@ khóa	lý do trượt cổng audio-v3
 1v1xiqw	WER 0.33: "Spring, spring, sprung."
 1v26nfg	lỗi ValueError: nhiễu nền SNR 15 dB
 1v4cxz4	lỗi ValueError: nhiễu nền SNR 23 dB
+1v55kwf	lỗi ValueError: nhiễu nền SNR 24 dB
 1vae58q	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1vb926m	WER 11.00: "O-V-E-R-C-R-O-D-D-E-D"
+1vdases	lỗi ValueError: nhiễu nền SNR 19 dB
 1vdr7we	lỗi ValueError: nhiễu nền SNR 25 dB
+1veaduw	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1ved7r3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1vel1jp	WER 1.00: "Bye."
 1vfc33h	độ dài 33.92s
 1vg0kcx	WER 0.84: "Both tests lead to the same and how to test yourself before "
 1vhnw1k	WER 0.25: "What I mean is..."
+1viy9n1	lỗi ValueError: nhiễu nền SNR 25 dB
+1vkc6bw	lỗi ValueError: nhiễu nền SNR 24 dB
 1vmovcp	WER 0.67: "Overdue, overdid, overdund."
 1vnhauq	lỗi ValueError: nhiễu nền SNR 20 dB
 1vnyoj0	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -886,29 +1047,40 @@ khóa	lý do trượt cổng audio-v3
 1vq5jfi	lỗi ValueError: nhiễu nền SNR 25 dB
 1vq68x	WER 1.00: "B."
 1vtueuh	lỗi ValueError: nhiễu nền SNR 21 dB
+1vx1s7j	lỗi ValueError: nhiễu nền SNR 21 dB
+1vy0mi0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1vydy1a	lỗi ValueError: nhiễu nền SNR 14 dB
 1vyoqvq	độ dài 29.71s
 1vz45xw	lỗi ValueError: nhiễu nền SNR 16 dB
 1w0d4mr	lỗi ValueError: nhiễu nền SNR 22 dB
 1w2pybq	lỗi ValueError: nhiễu nền SNR 22 dB
+1w3ubjy	WER 0.40: "Do you know the spell?"
 1w635c1	WER 0.14: "Twist the lid to open the bottles."
 1w69js8	lỗi ValueError: nhiễu nền SNR 23 dB
 1w6zld7	WER 3.00: "d 10 10"
 1w70zfi	WER 1.00: "I bet."
+1wbh2km	lỗi ValueError: nhiễu nền SNR 21 dB
 1wduqdq	lỗi ValueError: nhiễu nền SNR 23 dB
 1wdvyrt	lỗi ValueError: nhiễu nền SNR 21 dB
 1wey6tt	WER 0.12: "Advanced booking is highly recommended during peak season."
+1whe0sq	lỗi ValueError: nhiễu nền SNR 25 dB
+1whipg	lỗi ValueError: nhiễu nền SNR 18 dB
 1wi4u7g	lỗi ValueError: nhiễu nền SNR 22 dB
 1wj3kdm	WER 0.20: "The smell of mouthwatering grilled pork filled the street."
+1wjflgq	lỗi ValueError: nhiễu nền SNR 21 dB
 1wllj75	WER 0.22: "We will hold a video conference with the London office."
 1wmr5gk	độ dài 35.45s
 1wnr03s	WER 1.00: "thoughts"
 1wognyg	lỗi ValueError: nhiễu nền SNR 21 dB
+1woyygg	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1wpa0jf	lỗi ValueError: nhiễu nền SNR 22 dB
 1wpadjv	WER 1.00: "Back!"
+1wpgenc	lỗi ValueError: nhiễu nền SNR 24 dB
 1wq8kt1	WER 0.22: "Many farms in Nintuan now generate solar power."
 1wqo4sc	lỗi ValueError: nhiễu nền SNR 24 dB
 1wqqv11	lỗi ValueError: nhiễu nền SNR 13 dB
 1wshql2	lỗi ValueError: nhiễu nền SNR 24 dB
+1wt2sdv	lỗi ValueError: nhiễu nền SNR 24 dB
 1wtuet9	WER 1.00: "Therefore..."
 1wufodo	WER 0.22: "Final assembly takes place in the Baknin factory."
 1wv50dm	lỗi ValueError: nhiễu nền SNR 17 dB
@@ -917,16 +1089,21 @@ khóa	lý do trượt cổng audio-v3
 1wwxnd2	lỗi ValueError: nhiễu nền SNR 15 dB
 1wxs5n4	lỗi ValueError: nhiễu nền SNR 23 dB
 1wxuyqa	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1wy2c7y	lỗi ValueError: nhiễu nền SNR 24 dB
 1wzo6wy	lỗi ValueError: nhiễu nền SNR 24 dB
 1x0ar6d	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1x0sjc0	WER 0.17: "Rampant inflation reduced people savings."
+1x1mrot	lỗi ValueError: nhiễu nền SNR 24 dB
 1x2thgo	lỗi ValueError: nhiễu nền SNR 25 dB
 1x31bo3	WER 0.18: "Photosynthesis releases oxygen as a byproduct, which animals"
 1x3d70z	WER 0.17: "The new store should reach its breakeven point within 18 mon"
+1x3zraz	lỗi ValueError: nhiễu nền SNR 20 dB
+1x4aycu	lỗi ValueError: nhiễu nền SNR 20 dB
 1x5enqs	lỗi ValueError: nhiễu nền SNR 14 dB
 1x5ydpa	lỗi ValueError: nhiễu nền SNR 17 dB
 1x65xo8	lỗi ValueError: nhiễu nền SNR 22 dB
 1x7ni2x	WER 1.00: "Contrast V."
+1x89fhe	lỗi ValueError: nhiễu nền SNR 24 dB
 1x9a224	lỗi ValueError: nhiễu nền SNR 22 dB
 1x9xhxj	WER 1.00: "to..."
 1x9yb5n	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -935,6 +1112,7 @@ khóa	lý do trượt cổng audio-v3
 1xfw2p8	lỗi ValueError: nhiễu nền SNR 15 dB
 1xickd1	WER 0.25: "Hugh has many tourists."
 1xj35tx	lỗi ValueError: nhiễu nền SNR 23 dB
+1xjbprh	lỗi ValueError: nhiễu nền SNR 22 dB
 1xjbrhy	WER 0.50: "for f."
 1xk1bb6	lỗi ValueError: nhiễu nền SNR 25 dB
 1xkc1bd	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -947,6 +1125,7 @@ khóa	lý do trượt cổng audio-v3
 1xrkuo	lỗi ValueError: nhiễu nền SNR 15 dB
 1xrm41y	WER 0.15: "Students without a credit history often need a parent as a c"
 1xrmu4w	lỗi ValueError: nhiễu nền SNR 20 dB
+1xrvze2	lỗi ValueError: nhiễu nền SNR 21 dB
 1xt5ful	lỗi ValueError: nhiễu nền SNR 20 dB
 1xtbv1m	lỗi ValueError: nhiễu nền SNR 19 dB
 1xtolor	WER 0.23: "Relative clauses let you add information about a noun withou"
@@ -955,10 +1134,13 @@ khóa	lý do trượt cổng audio-v3
 1xwbo7u	lỗi ValueError: nhiễu nền SNR 20 dB
 1xwx3aq	lỗi ValueError: nhiễu nền SNR 21 dB
 1xx02yj	lỗi ValueError: nhiễu nền SNR 25 dB
+1xyy2fp	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1xz5dvv	lỗi ValueError: nhiễu nền SNR 19 dB
+1xzfkw7	lỗi ValueError: nhiễu nền SNR 23 dB
 1y6ba0b	WER 1.00: "4."
 1y71xl2	lỗi ValueError: nhiễu nền SNR 25 dB
 1y75zbg	WER 0.25: "Please open a ticket with the IT Help Desk."
+1y7zf9j	lỗi ValueError: nhiễu nền SNR 20 dB
 1y9awc9	WER 3.00: "Justify CAT ION"
 1yby50j	lỗi ValueError: nhiễu nền SNR 21 dB
 1yfv3ev	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -966,29 +1148,37 @@ khóa	lý do trượt cổng audio-v3
 1ygptro	WER 0.40: "Please fasten your seatbelt."
 1yh7ap	lỗi ValueError: nhiễu nền SNR 21 dB
 1ylt6wi	WER 0.17: "Sawdust, a byproduct of the timber industry, is used as fuel"
+1ymonp5	lỗi ValueError: nhiễu nền SNR 21 dB
 1ymroy2	lỗi ValueError: nhiễu nền SNR 19 dB
 1yndnbh	WER 0.33: "can't"
 1yo1kuj	lỗi ValueError: nhiễu nền SNR 15 dB
 1yom6o7	WER 0.25: "A repair person will fix the copier this afternoon."
 1yr5bhe	lỗi ValueError: nhiễu nền SNR 18 dB
+1ys33gb	lỗi ValueError: nhiễu nền SNR 23 dB
 1ys697j	WER 0.17: "The nurse checked my blood pressures."
 1yszbps	lỗi ValueError: nhiễu nền SNR 21 dB
 1ytszqt	lỗi ValueError: nhiễu nền SNR 24 dB
 1yuztyy	WER 0.67: "Wear. War. Warn."
+1yvbx6m	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1yvpj0c	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1yvx9fh	lỗi ValueError: nhiễu nền SNR 20 dB
 1yz3fmm	WER 0.33: "They climbed Fancipan."
+1z012gs	lỗi ValueError: nhiễu nền SNR 18 dB
 1z0hln0	WER 0.20: "I visited Hugh last week."
 20egjw	độ dài 22.66s
 21y975	độ dài 30.39s
+224uvt	WER 0.17: "Many dogs play in the street."
 24i0i2	lỗi ValueError: nhiễu nền SNR 23 dB
 25cvdt	lỗi ValueError: nhiễu nền SNR 23 dB
 25kj57	WER 0.33: "She is a famous filmmaker."
 25ys92	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 261wq9	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 27ny1u	lỗi ValueError: nhiễu nền SNR 20 dB
+295v4w	lỗi ValueError: nhiễu nền SNR 23 dB
 29mq9v	lỗi ValueError: nhiễu nền SNR 20 dB
 29n1bj	WER 1.00: "below."
 2dc2ry	WER 3.00: "Psy. Me. Lar."
+2derp6	lỗi ValueError: nhiễu nền SNR 18 dB
 2dpv7l	lỗi ValueError: nhiễu nền SNR 22 dB
 2e7f30	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 2e9ecu	WER 1.00: "Nextdoor."
@@ -1006,19 +1196,26 @@ khóa	lý do trượt cổng audio-v3
 2wv6i7	lỗi ValueError: nhiễu nền SNR 20 dB
 2xtzcz	độ dài 30.26s
 2xym8u	lỗi ValueError: nhiễu nền SNR 25 dB
+2yma91	lỗi ValueError: nhiễu nền SNR 21 dB
 2yzw6x	lỗi ValueError: nhiễu nền SNR 17 dB
 2zqhqu	lỗi ValueError: nhiễu nền SNR 19 dB
+30or0j	lỗi ValueError: nhiễu nền SNR 16 dB
+31m5jb	lỗi ValueError: nhiễu nền SNR 23 dB
 327px8	lỗi ValueError: nhiễu nền SNR 25 dB
 33g9nd	lỗi ValueError: nhiễu nền SNR 24 dB
 346qc0	lỗi ValueError: nhiễu nền SNR 18 dB
+34bz9x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+34oxhy	lỗi ValueError: nhiễu nền SNR 19 dB
 36zeb	lỗi ValueError: nhiễu nền SNR 21 dB
 389itc	lỗi ValueError: nhiễu nền SNR 24 dB
+3acnh1	lỗi ValueError: nhiễu nền SNR 17 dB
 3b3ujd	lỗi ValueError: nhiễu nền SNR 22 dB
 3cngbt	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 3e3e0v	WER 1.00: "We..."
 3gfmro	lỗi ValueError: nhiễu nền SNR 25 dB
 3khfrt	độ dài 24.96s
 3l2s0q	độ dài 20.94s
+3musd1	lỗi ValueError: nhiễu nền SNR 24 dB
 3oob6r	lỗi ValueError: nhiễu nền SNR 18 dB
 3owrck	lỗi ValueError: nhiễu nền SNR 24 dB
 3p5l7m	lỗi ValueError: nhiễu nền SNR 20 dB
@@ -1030,6 +1227,9 @@ khóa	lý do trượt cổng audio-v3
 3vqrmz	WER 4.00: "A T E M"
 3w934q	WER 0.33: "can't"
 40gblb	lỗi ValueError: nhiễu nền SNR 24 dB
+44fasl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+44ii0y	lỗi ValueError: nhiễu nền SNR 23 dB
+45s66c	lỗi ValueError: nhiễu nền SNR 23 dB
 464a4x	lỗi ValueError: nhiễu nền SNR 22 dB
 46mamd	lỗi ValueError: nhiễu nền SNR 24 dB
 49l2l2	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -1048,15 +1248,19 @@ khóa	lý do trượt cổng audio-v3
 4ff7e4	WER 1.00: "May..."
 4g0tda	WER 0.33: "Right back soon!"
 4hidqm	lỗi ValueError: nhiễu nền SNR 24 dB
+4imc73	lỗi ValueError: nhiễu nền SNR 24 dB
 4jsk6q	lỗi ValueError: nhiễu nền SNR 23 dB
 4lih4i	WER 0.20: "The heat wave pushed temperatures above 40 degrees for a wee"
 4n1vcc	WER 0.50: "2 2"
 4o30kv	lỗi ValueError: nhiễu nền SNR 17 dB
+4ptvgs	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+4ryrhi	lỗi ValueError: nhiễu nền SNR 24 dB
 4sdll1	lỗi ValueError: nhiễu nền SNR 23 dB
 4xv4fy	độ dài 28.36s
 4yuk4x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 502w5m	lỗi ValueError: nhiễu nền SNR 12 dB
 508qea	WER 1.00: "Walk?"
+53vxq5	WER 0.12: "We can explain the root without giving answers."
 53wvv8	lỗi ValueError: nhiễu nền SNR 24 dB
 53xvjv	WER 0.11: "Applicants must show English proficiency equivalent to ILTS "
 546h5g	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -1065,10 +1269,13 @@ khóa	lý do trượt cổng audio-v3
 55pkwi	lỗi ValueError: nhiễu nền SNR 21 dB
 564nzj	WER 0.18: "Containers arriving after the cutoff time will miss the vess"
 56paxn	WER 0.30: "Most astronomers agree that the Big Bang happened about 13.7"
+58rat7	WER 0.25: "I can listen to."
 592yg8	lỗi ValueError: nhiễu nền SNR 22 dB
 5bfzx9	lỗi ValueError: nhiễu nền SNR 14 dB
 5e3kcd	WER 1.00: "Lain"
 5ifb1t	lỗi ValueError: nhiễu nền SNR 22 dB
+5j5pja	lỗi ValueError: nhiễu nền SNR 21 dB
+5lvk8j	lỗi ValueError: nhiễu nền SNR 25 dB
 5mfib6	WER 6.00: "B I C Y C E"
 5om189	WER 1.00: "Wait."
 5qx4i8	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -1080,6 +1287,7 @@ khóa	lý do trượt cổng audio-v3
 5vammu	WER 0.22: "We stayed at a beach resort in Muinay."
 5z11ax	lỗi ValueError: nhiễu nền SNR 17 dB
 5znqta	lỗi ValueError: nhiễu nền SNR 23 dB
+5zt0jj	lỗi ValueError: nhiễu nền SNR 25 dB
 61088j	lỗi ValueError: nhiễu nền SNR 24 dB
 62phla	lỗi ValueError: nhiễu nền SNR 22 dB
 62yw9l	lỗi ValueError: nhiễu nền SNR 19 dB
@@ -1089,6 +1297,7 @@ khóa	lý do trượt cổng audio-v3
 666ays	độ dài 40.48s
 67d3jw	lỗi ValueError: nhiễu nền SNR 24 dB
 68ntuj	lỗi ValueError: nhiễu nền SNR 19 dB
+68qfa7	lỗi ValueError: nhiễu nền SNR 24 dB
 69x5ar	lỗi ValueError: nhiễu nền SNR 17 dB
 6ake86	lỗi ValueError: nhiễu nền SNR 18 dB
 6c2kmi	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -1108,7 +1317,11 @@ khóa	lý do trượt cổng audio-v3
 6uwo1i	WER 4.00: "I N crease N."
 6w1k40	lỗi ValueError: nhiễu nền SNR 24 dB
 6y5j9e	lỗi ValueError: nhiễu nền SNR 14 dB
+6zq9ij	lỗi ValueError: nhiễu nền SNR 23 dB
+6zvu3n	lỗi ValueError: nhiễu nền SNR 24 dB
 6zwkbv	lỗi ValueError: nhiễu nền SNR 19 dB
+701kpc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+70lypy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 71cfny	độ dài 30.52s
 71ei03	lỗi ValueError: nhiễu nền SNR 25 dB
 7269gu	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -1135,16 +1348,20 @@ khóa	lý do trượt cổng audio-v3
 7k5rg2	lỗi ValueError: nhiễu nền SNR 22 dB
 7krjcf	lỗi ValueError: nhiễu nền SNR 24 dB
 7p9hb3	lỗi ValueError: nhiễu nền SNR 22 dB
+7psuna	WER 0.40: "Look at this old flower pot."
 7qez7p	lỗi ValueError: nhiễu nền SNR 18 dB
 7tues5	lỗi ValueError: nhiễu nền SNR 14 dB
 7uo40c	WER 1.00: "Caps?"
 7x7wee	WER 1.00: "Record N."
+7xm1d	WER 0.14: "The suitcase pictogram marks the correct cue."
 7xzbzy	WER 1.00: "Record. Verb."
 7zja99	WER 0.18: "All hotels in Dalat were fully booked over the holiday."
 82rts4	lỗi ValueError: nhiễu nền SNR 22 dB
+82w8mk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 85kv9r	WER 0.18: "There will be an unannounced fire drill sometime this month."
 86cbwx	WER 0.67: "B was bin."
 89gsiv	lỗi ValueError: nhiễu nền SNR 21 dB
+8abxc6	lỗi ValueError: nhiễu nền SNR 24 dB
 8benn3	lỗi ValueError: nhiễu nền SNR 22 dB
 8db2as	WER 0.93: "If you want to or used."
 8egdtp	WER 0.25: "We spent our summer holiday in Dalat."
@@ -1155,9 +1372,12 @@ khóa	lý do trượt cổng audio-v3
 8mj0a3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 8mjqzy	WER 0.11: "We resolve the problem by talking to each other."
 8nics9	lỗi ValueError: nhiễu nền SNR 16 dB
+8ogweb	WER 0.12: "I learn to notice before I offer help."
 8pn4kc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+8qaccr	lỗi ValueError: nhiễu nền SNR 24 dB
 8r0h3c	lỗi ValueError: nhiễu nền SNR 23 dB
 8s9wi4	WER 0.14: "She wrote a poem about her grandmother's"
+8ser0w	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 8spat7	WER 3.00: "pre-SENT verb"
 90n0st	WER 0.14: "The surgery is open from 8am."
 9326z8	lỗi ValueError: nhiễu nền SNR 21 dB
@@ -1171,9 +1391,11 @@ khóa	lý do trượt cổng audio-v3
 99b5v1	lỗi ValueError: nhiễu nền SNR 24 dB
 99yfkz	lỗi ValueError: nhiễu nền SNR 24 dB
 9crvub	độ dài 29.08s
+9f1zia	lỗi ValueError: nhiễu nền SNR 23 dB
 9hfzih	lỗi ValueError: nhiễu nền SNR 19 dB
 9isf60	lỗi ValueError: nhiễu nền SNR 18 dB
 9j3wqp	WER 1.00: "Walk?"
+9kk6ua	WER 0.12: "There is another alternative with the level entrance."
 9l8opo	WER 0.11: "Payroll is processed on the 25th of each month."
 9ldzr	độ dài 31.91s
 9mild4	WER 0.14: "Benefits enrollment for next year closes on November 30th, s"
@@ -1184,7 +1406,9 @@ khóa	lý do trượt cổng audio-v3
 9pbbje	lỗi ValueError: nhiễu nền SNR 17 dB
 9rz3qe	lỗi ValueError: nhiễu nền SNR 23 dB
 9u6z98	lỗi ValueError: nhiễu nền SNR 21 dB
+9vfdwf	WER 0.17: "Could you share the latest versions?"
 9wnhrc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+9xviol	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 9ycqzq	lỗi ValueError: nhiễu nền SNR 24 dB
 a446q5	lỗi ValueError: nhiễu nền SNR 24 dB
 a44ear	WER 1.00: "Even..."
@@ -1202,17 +1426,21 @@ agh9iu	độ dài 29.00s
 agimss	lỗi ValueError: nhiễu nền SNR 23 dB
 ahx2f	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 aj789m	lỗi ValueError: nhiễu nền SNR 14 dB
+ajxrg6	lỗi ValueError: nhiễu nền SNR 24 dB
 alx1co	lỗi ValueError: nhiễu nền SNR 25 dB
 amyf3c	lỗi ValueError: nhiễu nền SNR 22 dB
 an4jm3	lỗi ValueError: nhiễu nền SNR 22 dB
+aneknb	WER 0.25: "I appreciate your efforts."
 ank35c	WER 1.00: "Caught."
 ano5mv	lỗi ValueError: nhiễu nền SNR 21 dB
 aohtqu	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+ap1c0d	lỗi ValueError: nhiễu nền SNR 18 dB
 apzi2y	lỗi ValueError: nhiễu nền SNR 17 dB
 arcphb	WER 0.33: "Right back soon!"
 atxmhp	WER 0.25: "His name is Min."
 ayi6pl	WER 0.15: "Students without a credit history often need a parent as a c"
 az71jr	lỗi ValueError: nhiễu nền SNR 23 dB
+azg79c	lỗi ValueError: nhiễu nền SNR 24 dB
 azhzlw	WER 0.20: "Hello, my name is Ming."
 azyw5b	WER 4.00: "I N crease N."
 b08ddm	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -1220,6 +1448,7 @@ b0968m	lỗi ValueError: nhiễu nền SNR 19 dB
 b0m4xp	lỗi ValueError: nhiễu nền SNR 24 dB
 b3co0	lỗi ValueError: nhiễu nền SNR 24 dB
 b43gre	lỗi ValueError: nhiễu nền SNR 24 dB
+b4omqb	lỗi ValueError: nhiễu nền SNR 21 dB
 b5ler3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 b5us33	WER 6.00: "An-S-T-H-Y-A"
 b6leio	lỗi ValueError: nhiễu nền SNR 19 dB
@@ -1244,13 +1473,16 @@ brr7pb	WER 0.50: "for f."
 bsn3hq	WER 1.00: "Even..."
 bstj0y	WER 0.67: "No, new, known"
 btc2tx	độ dài 35.32s
+bvjbq1	lỗi ValueError: nhiễu nền SNR 25 dB
 bvuaoj	lỗi ValueError: nhiễu nền SNR 23 dB
 bwjj6w	lỗi ValueError: nhiễu nền SNR 25 dB
 bx79xm	lỗi ValueError: nhiễu nền SNR 23 dB
+bxafzn	lỗi ValueError: nhiễu nền SNR 24 dB
 bxk0gd	độ dài 26.77s
 bzhwrt	WER 1.00: "Think?"
 bzlel7	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 bzw5fa	lỗi ValueError: nhiễu nền SNR 23 dB
+c0i51b	lỗi ValueError: nhiễu nền SNR 25 dB
 c2x8xk	độ dài 32.59s
 c4uwof	độ dài 42.52s
 c5afty	WER 1.00: "Here?"
@@ -1264,6 +1496,7 @@ ccfdw3	lỗi ValueError: nhiễu nền SNR 22 dB
 cdgi4w	lỗi ValueError: nhiễu nền SNR 23 dB
 ce6vj4	độ dài 22.52s
 cfkwsc	lỗi ValueError: nhiễu nền SNR 17 dB
+cfmi3	lỗi ValueError: nhiễu nền SNR 25 dB
 cfmz22	WER 0.22: "Turn the handle anti-clockwise to open the water valve."
 cholx5	lỗi ValueError: nhiễu nền SNR 18 dB
 ci28r1	WER 0.11: "We resolve the problem by talking to each other."
@@ -1271,19 +1504,25 @@ cippws	lỗi ValueError: nhiễu nền SNR 25 dB
 ckezdw	WER 1.00: "points."
 cl297a	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 cl7by	WER 1.00: "POTS"
+cl9blq	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+cld09w	lỗi ValueError: nhiễu nền SNR 22 dB
 cme0t9	lỗi ValueError: nhiễu nền SNR 23 dB
 cn9uby	lỗi ValueError: nhiễu nền SNR 21 dB
 cnkc9t	độ dài 29.56s
 cnla3q	độ dài 22.80s
+cobjnu	lỗi ValueError: nhiễu nền SNR 23 dB
 cpk1i3	độ dài 25.14s
 crk1cd	lỗi ValueError: nhiễu nền SNR 25 dB
 cteqg0	WER 3.00: "Ahh... Ahh..."
 cufw47	WER 0.12: "Critics describe the film as derivative and predictable."
 cuiweu	WER 1.00: "Corporates?"
 cveylr	độ dài 21.32s
+cwoj78	lỗi ValueError: nhiễu nền SNR 23 dB
 cwosac	WER 0.33: "In my opinion..."
+cwtrvy	WER 0.14: "Who will attend the meeting before hours?"
 cxu3x8	WER 1.00: "RANS?"
 cy1rq6	WER 2.00: "Miss Red, Miss Red, Miss Red."
+cyno71	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 cyuoyh	WER 0.12: "The chairperson opened the meeting at 10 a.m."
 cz6qr0	lỗi ValueError: nhiễu nền SNR 19 dB
 d0kp3v	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -1295,8 +1534,10 @@ dblaw8	lỗi ValueError: nhiễu nền SNR 20 dB
 dbxes1	WER 0.25: "Many doctors advocate attacks on sugary drinks."
 dcm42j	WER 0.11: "Climate adaptation includes building higher dikes along the "
 dcugyz	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+dfjg6v	lỗi ValueError: nhiễu nền SNR 22 dB
 dflx3z	lỗi ValueError: nhiễu nền SNR 24 dB
 dg239g	lỗi ValueError: nhiễu nền SNR 13 dB
+dg99i0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 djdjni	lỗi ValueError: nhiễu nền SNR 23 dB
 dl0e2x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 dm8za0	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -1304,6 +1545,7 @@ dot5s2	lỗi ValueError: nhiễu nền SNR 25 dB
 dp81gq	WER 0.14: "I got rid of my old phones."
 dpklj9	WER 0.12: "Students analyze the text for evidence of bias."
 ds52c8	lỗi ValueError: nhiễu nền SNR 23 dB
+dspp8l	lỗi ValueError: nhiễu nền SNR 20 dB
 dtf3dl	lỗi ValueError: nhiễu nền SNR 24 dB
 du0qy2	lỗi ValueError: nhiễu nền SNR 14 dB
 du2lhw	WER 0.11: "We reach the top of the mountain at sunrise."
@@ -1322,6 +1564,7 @@ eim7kp	WER 0.19: "Comparatives and superlatives are the adjective and adverb f"
 eitcf8	WER 0.29: "The cat jumped onto the table."
 ekn4iv	độ dài 27.54s
 el0miu	WER 1.00: "Record N."
+emamre	lỗi ValueError: nhiễu nền SNR 23 dB
 eodwsi	WER 0.14: "With a doctor's note, you can take a makeup exam next week."
 eq1qu3	lỗi ValueError: nhiễu nền SNR 24 dB
 erxmga	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -1349,10 +1592,14 @@ fgwg0g	WER 1.00: "Not."
 fgykbv	lỗi ValueError: nhiễu nền SNR 22 dB
 fheck2	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 fjrgjx	WER 0.17: "Master IELTS Speaking Part 3 with the AREA framework, counte"
+fk27gw	lỗi ValueError: nhiễu nền SNR 23 dB
 flqrvl	lỗi ValueError: nhiễu nền SNR 20 dB
+fmu58s	lỗi ValueError: nhiễu nền SNR 25 dB
 fqoqd0	lỗi ValueError: nhiễu nền SNR 22 dB
 frh38t	lỗi ValueError: nhiễu nền SNR 22 dB
 ft6him	lỗi ValueError: nhiễu nền SNR 24 dB
+ftrky8	WER 0.20: "1 goes to the left."
+fv33ka	lỗi ValueError: nhiễu nền SNR 24 dB
 fx7tat	lỗi ValueError: nhiễu nền SNR 16 dB
 g00k25	lỗi ValueError: nhiễu nền SNR 25 dB
 g1rf5t	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -1371,6 +1618,7 @@ geb6r0	lỗi ValueError: nhiễu nền SNR 15 dB
 gf0hu6	WER 1.00: "Auth, OSS."
 gfv4yb	WER 1.00: "Record N."
 gg1x3	WER 0.67: "No, new, known"
+ggguzh	WER 0.17: "There are two pads around it."
 gikgbo	lỗi ValueError: nhiễu nền SNR 15 dB
 gimb7f	WER 0.25: "Please turn off your cell phone during the presentation."
 gjd07o	WER 0.22: "In closed, please find a copy of the signed agreement."
@@ -1379,27 +1627,41 @@ gm9l2e	WER 0.11: "The award ceremony was held in the school gymnasium."
 gowghc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 gqe1xo	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 gqshwf	WER 0.18: "Adventure tourism in Fong Ya attracts cavers from around the"
+gttbuw	WER 0.11: "Let's search for the recipe with the flour."
 gvn3ve	lỗi ValueError: nhiễu nền SNR 24 dB
+gvvcov	lỗi ValueError: nhiễu nền SNR 19 dB
+gy0isq	lỗi ValueError: nhiễu nền SNR 18 dB
+gy45nl	lỗi ValueError: nhiễu nền SNR 24 dB
 gy7ppy	lỗi ValueError: nhiễu nền SNR 22 dB
+gzpdrv	lỗi ValueError: nhiễu nền SNR 23 dB
+h3cknm	lỗi ValueError: nhiễu nền SNR 19 dB
 h53c6p	lỗi ValueError: nhiễu nền SNR 16 dB
 h5w67i	lỗi ValueError: nhiễu nền SNR 20 dB
 h9bnuo	WER 1.00: "And..."
+ha06q8	lỗi ValueError: nhiễu nền SNR 16 dB
 ham6le	WER 0.12: "Critics question the methodology used in the survey."
 hceyn2	lỗi ValueError: nhiễu nền SNR 25 dB
+hdbyq7	lỗi ValueError: nhiễu nền SNR 23 dB
+hh3sqk	lỗi ValueError: nhiễu nền SNR 15 dB
 hhbzrq	lỗi ValueError: nhiễu nền SNR 22 dB
 hiajj2	lỗi ValueError: nhiễu nền SNR 25 dB
 hj9pau	lỗi ValueError: nhiễu nền SNR 24 dB
 hkex6g	lỗi ValueError: nhiễu nền SNR 13 dB
+hludhd	lỗi ValueError: nhiễu nền SNR 25 dB
 hmk1jm	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 ho77aa	WER 1.00: "Of course."
+hprkwm	lỗi ValueError: nhiễu nền SNR 23 dB
 hrjdtl	lỗi ValueError: nhiễu nền SNR 20 dB
 hrl06r	WER 0.22: "Final assembly takes place in the Baknin factory."
+htrn84	WER 0.12: "I noticed the trolley has a loose wheel."
+hufdnt	WER 0.12: "Let's ring the bell before our farewells."
 hujlpg	lỗi ValueError: nhiễu nền SNR 24 dB
 hvrbtp	WER 0.20: "The hotel's head chef has published a best-selling cookbook."
 hwupr8	độ dài 29.10s
 hxne95	lỗi ValueError: nhiễu nền SNR 16 dB
 hxu3h0	độ dài 32.83s
 i2smcb	lỗi ValueError: nhiễu nền SNR 24 dB
+i3cfbs	lỗi ValueError: nhiễu nền SNR 23 dB
 i40uh9	WER 0.20: "The smell of mouthwatering grilled pork filled the street."
 i5mp81	lỗi ValueError: nhiễu nền SNR 17 dB
 i5tc45	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -1409,6 +1671,7 @@ i7xjvd	lỗi ValueError: nhiễu nền SNR 22 dB
 i9k7gf	lỗi ValueError: nhiễu nền SNR 23 dB
 if1urn	WER 0.22: "Funding is the biggest hurdle for small startups."
 ihf5ez	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+ilvepp	lỗi ValueError: nhiễu nền SNR 14 dB
 im6a0i	WER 1.00: "red, red, red"
 inhopv	lỗi ValueError: nhiễu nền SNR 24 dB
 intrus	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -1427,11 +1690,14 @@ j187c2	WER 0.12: "Essential business English negotiation phrases, framing coun"
 j2ujib	WER 0.11: "The social structure of the village changed after industrial"
 j2xd29	WER 0.17: "The dates coincide with the fare."
 j33jq4	WER 0.25: "It tastes like chickens."
+j3b2n6	lỗi ValueError: nhiễu nền SNR 24 dB
 j4ccty	WER 0.25: "Many doctors advocate attacks on sugary drinks."
 j5ljpf	WER 0.33: "Outrun. Outran. Outrunned."
 j5o6lk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 j68zvs	lỗi ValueError: nhiễu nền SNR 24 dB
+j8ctkz	lỗi ValueError: nhiễu nền SNR 24 dB
 j8lxwg	WER 0.15: "Please fasten your seatbelts and return your seats to an upr"
+j9bhr1	lỗi ValueError: nhiễu nền SNR 22 dB
 ja2tj	WER 1.00: "increase verb"
 javy5a	lỗi ValueError: nhiễu nền SNR 20 dB
 jbafmt	lỗi ValueError: nhiễu nền SNR 15 dB
@@ -1442,6 +1708,7 @@ jhbv9g	WER 1.00: "Pollutions?"
 ji4bwe	WER 1.00: "Record. Verb."
 jk7pjq	lỗi ValueError: nhiễu nền SNR 25 dB
 jkyocu	WER 0.18: "The benefits package for full-time staff includes complete h"
+jn44ak	lỗi ValueError: nhiễu nền SNR 21 dB
 jos2xe	lỗi ValueError: nhiễu nền SNR 15 dB
 jp4dv7	lỗi ValueError: nhiễu nền SNR 25 dB
 jp7hr7	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -1460,6 +1727,7 @@ jzaj6c	WER 0.12: "Critics describe the film as derivative and predictable."
 jztw05	lỗi ValueError: nhiễu nền SNR 20 dB
 k0y3m5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 k1eo81	WER 0.18: "The museum exhibition shows how bulletproof glass was first "
+k482ki	lỗi ValueError: nhiễu nền SNR 23 dB
 k4zx3n	độ dài 22.35s
 k83613	WER 0.25: "1 mile equals 1 point."
 ka40mc	WER 0.12: "The scheme incentivizes households to install solar panels."
@@ -1485,8 +1753,12 @@ kqnk0k	lỗi ValueError: nhiễu nền SNR 16 dB
 ksvbl0	WER 0.18: "Photosynthesis releases oxygen as a byproduct, which animals"
 ktd80n	độ dài 35.56s
 kuzgco	lỗi ValueError: nhiễu nền SNR 24 dB
+kv1hsh	lỗi ValueError: nhiễu nền SNR 20 dB
+kw8vdk	WER 0.50: "Of course, sure."
 kwm2eg	WER 0.17: "The new store should reach its breakeven point within 18 mon"
+kyq5le	lỗi ValueError: nhiễu nền SNR 24 dB
 kzz5fp	lỗi ValueError: nhiễu nền SNR 25 dB
+l00hbl	lỗi ValueError: nhiễu nền SNR 23 dB
 l0znh9	WER 1.00: "Economies."
 l2ff4c	WER 0.18: "Hourly staff must submit their timesheets every Friday befor"
 l3xm43	lỗi ValueError: nhiễu nền SNR 13 dB
@@ -1501,8 +1773,10 @@ ldklvn	lỗi ValueError: nhiễu nền SNR 24 dB
 lg3s3v	độ dài 33.23s
 lgld3c	lỗi ValueError: nhiễu nền SNR 24 dB
 lhdql	lỗi ValueError: nhiễu nền SNR 23 dB
+li8vfg	lỗi ValueError: nhiễu nền SNR 23 dB
 lia4g2	WER 0.18: "Guests can request a late checkout for a small fee."
 lix925	lỗi ValueError: nhiễu nền SNR 23 dB
+ljz42u	lỗi ValueError: nhiễu nền SNR 14 dB
 ll7lii	WER 0.18: "He dropped out of university to focus on his startup."
 lmycx4	lỗi ValueError: nhiễu nền SNR 23 dB
 lovzs9	lỗi ValueError: nhiễu nền SNR 18 dB
@@ -1518,14 +1792,21 @@ lz2z36	WER 0.20: "Lamdong Province is famous for its flowers and coffee."
 m01eqz	lỗi ValueError: nhiễu nền SNR 24 dB
 m2yxwc	WER 3.00: "CON TROST N"
 m6mb85	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+m6t6mz	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+m9284b	lỗi ValueError: nhiễu nền SNR 24 dB
+m97a0m	lỗi ValueError: nhiễu nền SNR 24 dB
 m9ugao	lỗi ValueError: nhiễu nền SNR 20 dB
+mawraw	lỗi ValueError: nhiễu nền SNR 17 dB
+mbtr9a	lỗi ValueError: nhiễu nền SNR 20 dB
 me76fv	WER 0.20: "Hello, my name is Ming."
 mghzxg	lỗi ValueError: nhiễu nền SNR 25 dB
 mgl4mj	lỗi ValueError: nhiễu nền SNR 25 dB
 mit75s	lỗi ValueError: nhiễu nền SNR 12 dB
 mk5r9w	lỗi ValueError: nhiễu nền SNR 23 dB
 mkrq6w	WER 0.22: "Ecotourism in Kukfuang provides income for local villagers."
+mltco3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 mm72k0	WER 0.58: "Environmental challenges, renewable energy transitions and e"
+mn0tvn	WER 0.14: "The fairy leaves soon, doesn't it?"
 mrc1s1	độ dài 23.32s
 mrg7nn	độ dài 24.52s
 muy9ia	lỗi ValueError: nhiễu nền SNR 19 dB
@@ -1534,9 +1815,11 @@ mxunlt	lỗi ValueError: nhiễu nền SNR 20 dB
 mz8gj1	lỗi ValueError: nhiễu nền SNR 24 dB
 mzcnkz	lỗi ValueError: nhiễu nền SNR 12 dB
 n02a62	WER 1.00: "10."
+n2g7i5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 n3nv2r	WER 1.00: "Record N."
 n8v33b	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 n9i8e0	WER 0.18: "The main goal of this game is to reduce child poverty."
+na7csv	lỗi ValueError: nhiễu nền SNR 17 dB
 nbfujb	WER 0.25: "If you want English phrases for ordering food at a restauran"
 nbl5c2	lỗi ValueError: nhiễu nền SNR 20 dB
 neayf1	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -1552,6 +1835,7 @@ nql74u	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −
 nqtcge	lỗi ValueError: nhiễu nền SNR 24 dB
 nr354c	lỗi ValueError: nhiễu nền SNR 23 dB
 nw74r2	WER 1.00: "increase verb"
+nxc4t	lỗi ValueError: nhiễu nền SNR 25 dB
 nzy58f	lỗi ValueError: nhiễu nền SNR 20 dB
 o18kxr	WER 0.18: "I saw a flyer about the volunteer program on the notice boar"
 o1d60x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -1561,12 +1845,14 @@ o7vr2t	lỗi ValueError: nhiễu nền SNR 13 dB
 o94fgk	WER 0.18: "Turn down service includes fresh towels and a chocolate on t"
 o9lw70	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 obm93n	WER 0.20: "He is married to Anne."
+obo379	lỗi ValueError: nhiễu nền SNR 23 dB
 ocsfer	lỗi ValueError: nhiễu nền SNR 15 dB
 od0mcu	WER 0.17: "The end product is a fine white powder used in papermaking."
 odkl3u	WER 8.00: "Q U A N T Y T Y"
 odpb7g	lỗi ValueError: nhiễu nền SNR 23 dB
 oeu4bd	lỗi ValueError: nhiễu nền SNR 14 dB
 ofa1qr	lỗi ValueError: nhiễu nền SNR 23 dB
+ofvukj	lỗi ValueError: nhiễu nền SNR 25 dB
 oid2qn	WER 0.11: "Coffee and pastries will be served at 9am."
 ol577i	lỗi ValueError: nhiễu nền SNR 17 dB
 om0jz2	lỗi ValueError: nhiễu nền SNR 13 dB
@@ -1580,26 +1866,33 @@ oyjy57	lỗi ValueError: nhiễu nền SNR 17 dB
 oypceq	lỗi ValueError: nhiễu nền SNR 21 dB
 oyuht4	lỗi ValueError: nhiễu nền SNR 19 dB
 oz33ro	độ dài 29.09s
+p0lsbd	lỗi ValueError: nhiễu nền SNR 25 dB
 p0okk6	độ dài 35.76s
 p4civc	lỗi ValueError: nhiễu nền SNR 19 dB
 p4zngl	WER 0.12: "My first job interview was really nerve-wracking."
 p5plkr	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 p5t6ua	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 p74t95	lỗi ValueError: nhiễu nền SNR 17 dB
+p7sj7g	lỗi ValueError: nhiễu nền SNR 23 dB
+p8iy6z	lỗi ValueError: nhiễu nền SNR 25 dB
 p9ddoh	WER 0.18: "The benefits package for full-time staff includes complete h"
 p9vvzq	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 pa4khy	lỗi ValueError: nhiễu nền SNR 24 dB
 pbucf	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 pc3bzg	lỗi ValueError: nhiễu nền SNR 22 dB
+pfusj	lỗi ValueError: nhiễu nền SNR 17 dB
 pjzl2h	độ dài 27.58s
 pmerjl	lỗi ValueError: nhiễu nền SNR 18 dB
+pohjsq	lỗi ValueError: nhiễu nền SNR 21 dB
 ppezkl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+pq68tv	lỗi ValueError: nhiễu nền SNR 25 dB
 psvcdh	lỗi ValueError: nhiễu nền SNR 17 dB
 pv11a2	lỗi ValueError: nhiễu nền SNR 22 dB
 pv8uqg	lỗi ValueError: nhiễu nền SNR 16 dB
 pw1omu	WER 0.18: "AB testing showed that the green button attracted more click"
 pw8mh0	WER 2.00: "Imme-gration"
 py1mya	lỗi ValueError: nhiễu nền SNR 25 dB
+pzav9e	lỗi ValueError: nhiễu nền SNR 23 dB
 pze3li	WER 0.11: "Coffee and pastries will be served at 9am."
 q2dhy2	WER 1.00: "Carrie?"
 q2pmag	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -1612,27 +1905,35 @@ q854a5	lỗi ValueError: nhiễu nền SNR 24 dB
 q8nd0o	WER 1.00: "Lain"
 q8oj5w	WER 0.33: "She is a famous filmmaker."
 qb2jsz	WER 1.00: "Hic?"
+qbjiwn	lỗi ValueError: nhiễu nền SNR 25 dB
 qdg81w	lỗi ValueError: nhiễu nền SNR 24 dB
 qgasjj	WER 0.33: "Forsee, foresaw, foreseen."
+qgfy84	lỗi ValueError: nhiễu nền SNR 24 dB
 qhb3oj	lỗi ValueError: nhiễu nền SNR 20 dB
 qiqhht	WER 0.18: "The blue model is on back order until the next shipment arri"
 qiy8ba	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 qk3bim	WER 1.00: "Students."
 qkde0m	lỗi ValueError: nhiễu nền SNR 24 dB
+qkjq30	lỗi ValueError: nhiễu nền SNR 19 dB
 qkwkx	lỗi ValueError: nhiễu nền SNR 17 dB
 qnmaw6	lỗi ValueError: nhiễu nền SNR 18 dB
 qnsjb3	WER 1.00: "Suck."
 qnwbwf	lỗi ValueError: nhiễu nền SNR 17 dB
 qnyhxy	WER 0.25: "The earthquake measured 6.7."
 qo67fv	lỗi ValueError: nhiễu nền SNR 21 dB
+qrmwbd	lỗi ValueError: nhiễu nền SNR 22 dB
 qtu0mn	lỗi ValueError: nhiễu nền SNR 23 dB
+qv5fam	lỗi ValueError: nhiễu nền SNR 24 dB
 qwquf	lỗi ValueError: nhiễu nền SNR 15 dB
 qxdu1h	lỗi ValueError: nhiễu nền SNR 22 dB
 qzrtn1	lỗi ValueError: nhiễu nền SNR 24 dB
 qzwltg	lỗi ValueError: nhiễu nền SNR 25 dB
+r1mpah	lỗi ValueError: nhiễu nền SNR 24 dB
+r2l1sf	lỗi ValueError: nhiễu nền SNR 22 dB
 r2u6an	lỗi ValueError: nhiễu nền SNR 19 dB
 r3233i	độ dài 18.12s
 r3tedc	độ dài 32.19s
+r4ybcu	WER 0.33: "This flower pot looks like a bell."
 r51cow	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 rb3p9e	lỗi ValueError: nhiễu nền SNR 21 dB
 rc3sox	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -1647,6 +1948,7 @@ rh717p	lỗi ValueError: nhiễu nền SNR 20 dB
 ricw2d	WER 0.11: "The reference list must follow APA 7th edition style."
 rjx6qz	lỗi ValueError: nhiễu nền SNR 24 dB
 rk1bg5	WER 0.11: "OET versus IELTS for nurses compared. NMC and OSPRO score ta"
+rlot49	lỗi ValueError: nhiễu nền SNR 25 dB
 rm0850	lỗi ValueError: nhiễu nền SNR 24 dB
 rmjlxk	độ dài 33.84s
 rmwzhh	WER 1.00: "Though..."
@@ -1654,6 +1956,7 @@ rndth6	lỗi ValueError: nhiễu nền SNR 20 dB
 rnmrbe	lỗi ValueError: nhiễu nền SNR 16 dB
 rnxi8c	lỗi ValueError: nhiễu nền SNR 25 dB
 rory0u	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+rqcu53	WER 0.12: "The machine accepts contactless payments for the bus."
 rqm1vr	WER 0.22: "We stayed at a beach resort in Muinay."
 rumit2	lỗi ValueError: nhiễu nền SNR 16 dB
 rxdfwe	độ dài 26.28s
@@ -1666,6 +1969,7 @@ s418dp	độ dài 31.57s
 s4o9vt	WER 1.00: "Carrie?"
 s7jghz	WER 0.25: "The main reason is..."
 s7lvbp	WER 0.20: "Lamdong Province is famous for its flowers and coffee."
+s83kg7	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 s9au2b	WER 0.18: "The estimated time of arrival at Haiphong is next Tuesday."
 sakn22	lỗi ValueError: nhiễu nền SNR 18 dB
 sc6hzj	lỗi ValueError: nhiễu nền SNR 15 dB
@@ -1673,9 +1977,13 @@ see2z7	lỗi ValueError: nhiễu nền SNR 23 dB
 seg9ny	WER 0.18: "The blue model is on back order until the next shipment arri"
 seikx4	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 sf06mm	WER 0.50: "The sixth."
+sf2as3	lỗi ValueError: nhiễu nền SNR 14 dB
 sf6ksa	lỗi ValueError: nhiễu nền SNR 18 dB
 sm3499	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 smdl2d	lỗi ValueError: nhiễu nền SNR 20 dB
+sn37n7	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+snb48t	lỗi ValueError: nhiễu nền SNR 15 dB
+snp8ys	lỗi ValueError: nhiễu nền SNR 25 dB
 spp8ss	WER 0.17: "a 9% uptime in its service agreement."
 sq7bkc	WER 0.11: "Applicants must show English proficiency equivalent to ILTS "
 sqg3uu	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -1684,6 +1992,7 @@ sr9799	WER 1.00: "Say..."
 srhmrh	lỗi ValueError: nhiễu nền SNR 24 dB
 srnxj0	lỗi ValueError: nhiễu nền SNR 21 dB
 stkij0	WER 1.00: "But?"
+stpabq	lỗi ValueError: nhiễu nền SNR 20 dB
 suu3ge	WER 0.12: "Advanced booking is highly recommended during peak season."
 swj1hg	độ dài 37.19s
 syst5f	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -1691,6 +2000,7 @@ syw3t7	WER 1.00: "Fans?"
 szd3k0	lỗi ValueError: nhiễu nền SNR 23 dB
 t0po7l	lỗi ValueError: nhiễu nền SNR 14 dB
 t31oz9	WER 2.00: "I know..."
+t33iu3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 t3g8gc	lỗi ValueError: nhiễu nền SNR 14 dB
 t3x3tt	lỗi ValueError: nhiễu nền SNR 22 dB
 t4coel	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -1698,14 +2008,20 @@ t63pjn	lỗi ValueError: nhiễu nền SNR 23 dB
 t7qv74	WER 1.50: "T-r-nuff?"
 t8kklw	lỗi ValueError: nhiễu nền SNR 22 dB
 t8pqb1	lỗi ValueError: nhiễu nền SNR 25 dB
+tabgah	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 tap72w	WER 0.38: "Have you ever listened to an English podcast or movie, felt "
 tayekg	WER 0.14: "We took a taxi to the hotels."
 tb1s0n	WER 0.20: "The heat wave pushed temperatures above 40 degrees for a wee"
 tblcol	lỗi ValueError: nhiễu nền SNR 19 dB
 tbwtj8	WER 1.00: "sew sewed sewn"
+tclku7	lỗi ValueError: nhiễu nền SNR 17 dB
+te4hv0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+tf7vuq	lỗi ValueError: nhiễu nền SNR 24 dB
 th3ewt	WER 1.50: "T-r-nuff?"
+thd93x	lỗi ValueError: nhiễu nền SNR 16 dB
 thu5u9	lỗi ValueError: nhiễu nền SNR 20 dB
 thwyoo	lỗi ValueError: nhiễu nền SNR 14 dB
+tik9v5	WER 0.17: "I always choose the same teeth."
 tj5ytc	độ dài 29.01s
 tm7l29	lỗi ValueError: nhiễu nền SNR 25 dB
 tmb5je	lỗi ValueError: nhiễu nền SNR 20 dB
@@ -1713,6 +2029,7 @@ tmyufn	WER 0.20: "Front desk upselling of Seaview rooms increased revenue noti"
 tpo521	lỗi ValueError: nhiễu nền SNR 22 dB
 tqrkkv	WER 0.22: "Each participant receives a pen and a notepad."
 tr228e	độ dài 24.80s
+ttw9kg	lỗi ValueError: nhiễu nền SNR 23 dB
 twbh95	WER 0.22: "Cybercrime targeting online banking customers is increasing "
 twrur9	lỗi ValueError: nhiễu nền SNR 23 dB
 txhip8	độ dài 34.95s
@@ -1724,7 +2041,10 @@ u0sbin	lỗi ValueError: nhiễu nền SNR 16 dB
 u1kh7j	lỗi ValueError: nhiễu nền SNR 24 dB
 u21ldo	lỗi ValueError: nhiễu nền SNR 24 dB
 u36odc	lỗi ValueError: nhiễu nền SNR 19 dB
+u3egpv	lỗi ValueError: nhiễu nền SNR 22 dB
+u47r4p	lỗi ValueError: nhiễu nền SNR 25 dB
 u4k3x2	lỗi ValueError: nhiễu nền SNR 24 dB
+u9cbe7	lỗi ValueError: nhiễu nền SNR 24 dB
 ud2ykz	lỗi ValueError: nhiễu nền SNR 22 dB
 ueabbz	WER 1.00: "Caps?"
 uexxsa	WER 0.12: "The portions of this restaurant are very large."
@@ -1741,10 +2061,12 @@ upycup	lỗi ValueError: nhiễu nền SNR 24 dB
 uq6u8j	lỗi ValueError: nhiễu nền SNR 22 dB
 usma3c	WER 0.67: "Throw through throne."
 uv7b7r	lỗi ValueError: nhiễu nền SNR 24 dB
+uvxrlx	lỗi ValueError: nhiễu nền SNR 17 dB
 uxhzz1	WER 1.00: "Actually..."
 uyl8u3	độ dài 27.72s
 uzn5n8	WER 0.23: "At a hotel, most conversations are short and predictable, an"
 uzqggi	lỗi ValueError: nhiễu nền SNR 22 dB
+uzx7vz	WER 0.20: "Can you see the tails?"
 v03g56	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 v1wufj	WER 0.18: "The company bylaws require an annual meeting of all sharehol"
 v2228t	lỗi ValueError: nhiễu nền SNR 14 dB
@@ -1768,12 +2090,15 @@ vh8t8e	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −
 vizr2m	lỗi ValueError: nhiễu nền SNR 24 dB
 vjcpdk	độ dài 21.34s
 vmozo5	WER 3.00: "LA-10C"
+vn3dju	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 vnqi7d	WER 0.12: "I bought a new camera for my trips."
 vnzpcv	lỗi ValueError: nhiễu nền SNR 18 dB
 vo8611	WER 0.12: "My genes have been torn at the knee."
 vrnfo5	lỗi ValueError: nhiễu nền SNR 24 dB
 vtirdy	WER 1.00: "Think?"
+vuan0h	lỗi ValueError: nhiễu nền SNR 24 dB
 vv78f9	lỗi ValueError: nhiễu nền SNR 23 dB
+vwi3ii	lỗi ValueError: nhiễu nền SNR 25 dB
 vz7aw3	lỗi ValueError: nhiễu nền SNR 20 dB
 vzk74x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w4hjv3	WER 1.00: "Of course."
@@ -1784,30 +2109,37 @@ w9eyiy	lỗi ValueError: nhiễu nền SNR 23 dB
 wadk3j	WER 0.22: "We need two 40-foot containers for the furniture order."
 waeknk	lỗi ValueError: nhiễu nền SNR 24 dB
 waz3zg	WER 1.00: "Generations."
+wb3d67	lỗi ValueError: nhiễu nền SNR 20 dB
 wdqfnd	WER 0.12: "The portions of this restaurant are very large."
 wef0gz	WER 1.00: "Auth, OSS."
 wf0fa4	lỗi ValueError: nhiễu nền SNR 21 dB
+wfjiim	lỗi ValueError: nhiễu nền SNR 21 dB
 wgeggo	lỗi ValueError: nhiễu nền SNR 22 dB
 wgg0l7	WER 0.29: "The restorer was meticulous about every brush stroke."
 wgn36a	độ dài 31.72s
 whr4rl	lỗi ValueError: nhiễu nền SNR 21 dB
+whumsr	lỗi ValueError: nhiễu nền SNR 20 dB
 wigy9t	lỗi ValueError: nhiễu nền SNR 22 dB
 wiw2dz	WER 1.00: "Ring, rung, rung"
+wj0n7w	lỗi ValueError: nhiễu nền SNR 15 dB
 wjuymg	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 wp99xt	WER 0.33: "I need a new hairbrush."
 wpf63l	lỗi ValueError: nhiễu nền SNR 18 dB
 wq7imp	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 wryap4	lỗi ValueError: nhiễu nền SNR 14 dB
 wtmueu	lỗi ValueError: nhiễu nền SNR 25 dB
+wts3rb	lỗi ValueError: nhiễu nền SNR 22 dB
 wv6uhw	WER 1.00: "like..."
 wv8f45	lỗi ValueError: nhiễu nền SNR 23 dB
 wve2uf	lỗi ValueError: nhiễu nền SNR 22 dB
 wxkjra	WER 0.11: "Our fiscal year ends on the 31st of March."
+wzfcqi	lỗi ValueError: nhiễu nền SNR 25 dB
 wzwpsd	WER 0.15: "The milk is heated to 72 degrees Celsius, after which it is "
 x1bskq	độ dài 39.48s
 x71i4y	lỗi ValueError: nhiễu nền SNR 24 dB
 x7jy75	lỗi ValueError: nhiễu nền SNR 22 dB
 x8hsfd	lỗi ValueError: nhiễu nền SNR 21 dB
+x8pc84	WER 0.20: "Do we need another fair?"
 xamcxq	độ dài 33.68s
 xdeyvo	lỗi ValueError: nhiễu nền SNR 21 dB
 xffgv0	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -1820,8 +2152,10 @@ xp8345	lỗi ValueError: nhiễu nền SNR 15 dB
 xrhkoi	WER 1.00: "More?"
 xrxkbm	WER 0.12: "The castle was built in the 15th century."
 xsxbln	lỗi ValueError: nhiễu nền SNR 24 dB
+xtq84a	lỗi ValueError: nhiễu nền SNR 19 dB
 xuk2ee	lỗi ValueError: nhiễu nền SNR 22 dB
 xv1e9j	WER 0.20: "The manufacturer ships directly from its factory in Baknin."
+xw7rz3	lỗi ValueError: nhiễu nền SNR 13 dB
 xw9hag	lỗi ValueError: nhiễu nền SNR 25 dB
 xwnpo6	WER 0.25: "We quote all prices FOB HiFong port."
 xwyj9t	lỗi ValueError: nhiễu nền SNR 14 dB
@@ -1832,6 +2166,7 @@ y0pm7s	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −
 y0qooa	lỗi ValueError: nhiễu nền SNR 17 dB
 y12t87	WER 0.22: "Object-oriented programming makes large code bases easier to"
 y1riyu	lỗi ValueError: nhiễu nền SNR 22 dB
+y27csx	lỗi ValueError: nhiễu nền SNR 23 dB
 y2r8vd	lỗi ValueError: nhiễu nền SNR 25 dB
 y30bn	lỗi ValueError: nhiễu nền SNR 21 dB
 y91i7j	lỗi ValueError: nhiễu nền SNR 20 dB
@@ -1843,9 +2178,11 @@ yes1kf	lỗi ValueError: nhiễu nền SNR 18 dB
 yf3sum	WER 0.25: "I had lunch with a co-worker from accounting."
 yfg34o	lỗi ValueError: nhiễu nền SNR 20 dB
 yfgzat	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+yhdvn2	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 yhgzxg	lỗi ValueError: nhiễu nền SNR 24 dB
 yho7hd	WER 1.00: "for..."
 yi2v3w	lỗi ValueError: nhiễu nền SNR 25 dB
+yirmnp	lỗi ValueError: nhiễu nền SNR 24 dB
 ykr7xt	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 yllxp4	lỗi ValueError: nhiễu nền SNR 24 dB
 ymxeto	WER 0.18: "Adventure tourism in Fong Ya attracts cavers from around the"
@@ -1855,19 +2192,28 @@ ysl1fw	WER 1.00: "NDVIDUAL"
 yufb45	WER 0.50: "4."
 yuxvpt	lỗi ValueError: nhiễu nền SNR 17 dB
 yvpyxw	WER 0.22: "The study draws on a socio-cultural framework of learning."
+yvxkqk	lỗi ValueError: nhiễu nền SNR 25 dB
 ywk4av	WER 0.12: "Critics question the methodology used in the survey."
+ywq10g	lỗi ValueError: nhiễu nền SNR 24 dB
+yy4ikr	lỗi ValueError: nhiễu nền SNR 22 dB
 yyukx0	lỗi ValueError: nhiễu nền SNR 14 dB
 z0lbqk	WER 0.18: "There will be an unannounced fire drill sometime this month."
 z139ll	lỗi ValueError: nhiễu nền SNR 22 dB
 z1tpv9	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+z2ma46	lỗi ValueError: nhiễu nền SNR 24 dB
 z2nb8l	lỗi ValueError: nhiễu nền SNR 22 dB
 z3zjlh	lỗi ValueError: nhiễu nền SNR 25 dB
+z4jb3p	lỗi ValueError: nhiễu nền SNR 24 dB
 z71qdb	lỗi ValueError: nhiễu nền SNR 23 dB
 z7g5rm	lỗi ValueError: nhiễu nền SNR 20 dB
 z89ne6	WER 0.33: "You must wear a seatbelt."
+zad648	lỗi ValueError: nhiễu nền SNR 25 dB
 zbkuvd	lỗi ValueError: nhiễu nền SNR 20 dB
+zd5zvt	lỗi ValueError: nhiễu nền SNR 24 dB
 zg8o5b	lỗi ValueError: nhiễu nền SNR 25 dB
+zi42cq	lỗi ValueError: nhiễu nền SNR 22 dB
 zk0oyj	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+zlk6xd	lỗi ValueError: nhiễu nền SNR 20 dB
 zlpriw	lỗi ValueError: nhiễu nền SNR 20 dB
 znxmfj	WER 0.12: "We unwind with tea after the long walk."
 zoohpv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
