@@ -5,6 +5,7 @@
 // Chạy: node scripts/test/retention-funnel.mjs
 import fs from 'node:fs'; import vm from 'node:vm';
 import { JSDOM } from 'jsdom';
+import { appSrc } from './lib/app-src.mjs';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('✗', m); } };
 const rd = f => fs.readFileSync(new URL('../../' + f, import.meta.url), 'utf8');
 
@@ -27,7 +28,7 @@ ok(['onb_welcome', 'onb_done', 'first_win', 'fw_d1', 'fw_d7'].every(e => ONB.inc
 ok(rd('functions/api/config.js').includes("'rem_lsn'") && rd('functions/api/admin.js').includes("'rem_lsn'"), 'rem_lsn có trong PUBLIC_KEYS + CONFIG_KEYS');
 
 // 1a) Cờ l1 của beacon (app.js ax) đọc lk.fw – remind.js lưu bằng JSON.stringify nên giá trị thô là "2026-12-15" CÓ DẤU NGOẶC; 15/12: regex /^\d{4}-/ không bao giờ khớp → phễu "xong bài đầu" luôn 0
-{ const rm = /f\('l1', (\/.+?\/)\.test\(L\.getItem\('lk\.fw'\)\)\)/.exec(rd('web/js/app.js')), re = rm ? vm.runInNewContext(rm[1]) : null;
+{ const rm = /f\('l1', (\/.+?\/)\.test\(L\.getItem\('lk\.fw'\)\)\)/.exec(appSrc()), re = rm ? vm.runInNewContext(rm[1]) : null;
   ok(re && re.test(JSON.stringify('2026-12-15')), 'ax l1: nhận lk.fw đúng như remind.js lưu (JSON)');
   ok(re && !re.test(JSON.stringify('old')) && !re.test('') && !re.test(null), 'ax l1: máy cũ ("old") / chưa có → không gửi'); }
 
