@@ -56,15 +56,21 @@ const check = () => {
   const bg = e => { for (let x = e; x; x = x.parentElement) { const c = getComputedStyle(x).backgroundColor; if (!/, 0\)$|transparent/.test(c)) return c; } return 'rgb(255,255,255)'; };
   const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
   for (const e of main.querySelectorAll('.vm,.tfb')) { if (!vis(e)) continue; const k = ratio(getComputedStyle(e).color, bg(e)); if (k < 3) out.push(`icon ${e.className} ${k.toFixed(2)}:1 < 3:1`); }
-  // Giáo viên: chỉ ảnh 2D thật, chân ảnh (vùng mờ) nằm dưới sàn cắt
-  for (const t of main.querySelectorAll('.vh-t')) { const i = t.querySelector('img'); if (!i || !/\/teach\/(ama|carlos)\//.test(i.src)) out.push('giáo viên sai nguồn'); else { if (getComputedStyle(t).overflow !== 'hidden') out.push('giáo viên không cắt ở sàn'); if (i.getBoundingClientRect().bottom - t.getBoundingClientRect().bottom < i.getBoundingClientRect().height * .11) out.push('giáo viên lộ phần thân mờ'); } }
+  // Giáo viên: chỉ ảnh thật của nhân vật (Emma/James ảnh WebP trong suốt – mặc định; hoặc bộ 2D ama/carlos khi cờ tphoto=0), chân nằm đúng sàn cắt
+  for (const t of main.querySelectorAll('.vh-t')) { const i = t.querySelector('img'); const photo = !!i && /\/cpack\/teacher\/(emma|james)\//.test(i.src), flat = !!i && /\/teach\/(ama|carlos)\//.test(i.src);
+    if (!photo && !flat) { out.push('giáo viên sai nguồn'); continue; }
+    if (getComputedStyle(t).overflow !== 'hidden') out.push('giáo viên không cắt ở sàn');
+    const gap = i.getBoundingClientRect().bottom - t.getBoundingClientRect().bottom;
+    if (flat && gap < i.getBoundingClientRect().height * .11) out.push('giáo viên lộ phần thân mờ');
+    // ảnh Emma/James nền trong suốt, cắt sát chân: đáy ảnh phải chạm sàn (không lơ lửng trên sàn)
+    if (photo && gap < -1) out.push('giáo viên lơ lửng trên sàn'); } // ảnh không tải: đã có kiểm 4xx /teach/ + /cpack/ ở miss
   for (const i of main.querySelectorAll('img[src*="/img/lib/"]')) if (!i.getAttribute('width') || !i.getAttribute('height')) out.push('huy hiệu thiếu cỡ (CLS)');
   return out;
 };
 const b = await chromium.launch(); let cases = 0;
 for (const [w, h] of VIEW) for (const scheme of THEMES) {
   const ctx = await b.newContext({ viewport: { width: w, height: h }, colorScheme: scheme }); const pg = await ctx.newPage(); const miss = new Set();
-  pg.on('response', r => { if (r.status() >= 400 && /\/img\/lib\/|\/teach\//.test(r.url())) miss.add(r.url()); });
+  pg.on('response', r => { if (r.status() >= 400 && /\/img\/lib\/|\/teach\/|\/cpack\/teacher\//.test(r.url())) miss.add(r.url()); });
   for (const path of PAGES) { cases++; const tag = `${path} ${w} ${scheme}`;
     const res = await pg.goto(BASE + path, { waitUntil: 'load' }).catch(e => ({ status: () => e.message })); if (res.status() !== 200) { bad.push(`${tag}: HTTP ${res.status()}`); continue; }
     await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 1200) { scrollTo(0, y); await new Promise(r => setTimeout(r, 30)); } scrollTo(0, 0); });
