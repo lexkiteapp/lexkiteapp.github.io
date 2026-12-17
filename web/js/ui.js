@@ -265,7 +265,7 @@
     const gender = opts.gender || (kv ? kv.gender : LA() && opts.who ? LA().genderFor(opts.who) : '');
     const kvoice = kv && kv.accent === accent ? (opts.voice || g.Chars.voice(opts.who)) : kvOf(accent);
     if (g.KVoice && g.LISTEN_AUDIO && prefs().hqVoice !== false && !opts.noHq && LA()) {
-      const v = g.KVoice.vOf(accent, kvoice), whole = g.KVoice.lineKey(v, text);
+      const v = g.KVoice.vOf(accent, kvoice, text), whole = g.KVoice.lineKey(v, text);
       const hq = k => g.LISTEN_AUDIO.has(k) || (on3() && !!g.LISTEN_AUDIO_S3 && g.LISTEN_AUDIO_S3.has(k)); // có bản trong kho cũ HOẶC chỉ có bản -s3 (lời giáo viên Muse: docs/MUSE.md)
       const segs = hq(whole) ? [[whole, text]] : splitSentences(text).map(p => [g.KVoice.lineKey(v, p), p]);
       const lead = []; for (const sg of segs) { if (!hq(sg[0])) break; lead.push(sg); }

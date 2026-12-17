@@ -43,8 +43,8 @@
     for (let j = 0; j < L.length; j++) { const text = L[(i0 + j) % L.length].replace('{N}', name); if (g.LISTEN_AUDIO_S3.has(lineKey(voice, text))) return { text, voice }; }
     return null;
   }
-  // Giọng tra khóa -s3 cho câu ngôn ngữ đích (de/es/fr/pt/ja/ko/zh): `<lang>:muse` = bản thu người bản ngữ (scripts/muse/plan.mjs, tầng L); app chỉ phát khi khóa đã có trong chỉ mục -s3, không có → giọng máy như cũ. Mặc định BẬT; tắt: lk.cfg.v.audio_lang=0 | lk.vl=0 (hoặc audio_v3=0).
+  // Giọng tra khóa -s3 cho câu ngôn ngữ đích (de/es/fr/pt/ja/ko/zh): `<lang>:muse` = bản thu người bản ngữ (scripts/muse/plan.mjs, tầng L); app chỉ đổi giọng khi khóa đã có trong chỉ mục -s3, không có → giọng máy như cũ. Mặc định BẬT; tắt: lk.cfg.v.audio_lang=0 | lk.vl=0 (hoặc audio_v3=0).
   const vlOn = () => { try { return !/"audio_lang":\s*"?0/.test(localStorage.getItem('lk.cfg')) && localStorage.getItem('lk.vl') !== '0'; } catch (e) { return true; } };
-  const vOf = (accent, v) => { const m = /^(de|es|fr|pt|ja|ko|zh)/.exec(accent); return m && vlOn() ? m[1] + ':muse' : v; };
+  const vOf = (accent, v, text) => { const m = /^(de|es|fr|pt|ja|ko|zh)/.exec(accent); return m && g.LISTEN_AUDIO_S3 && vlOn() && g.LISTEN_AUDIO_S3.has(lineKey(m[1] + ':muse', text)) ? m[1] + ':muse' : v; };
   g.KVoice = { voices, plain, lineKey, NARRATOR, split: splitSentences, teacherLine, vOf, TEACHER_LINES };
 })(typeof self !== 'undefined' ? self : this);
