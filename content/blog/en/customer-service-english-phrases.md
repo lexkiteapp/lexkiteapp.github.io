@@ -245,3 +245,5 @@ Both are fine. "I'm sorry" sounds warmer in speech; "I apologise" is slightly mo
 Ask them to repeat politely: "Sorry, could you say that again a little more slowly?" Then paraphrase to check. Regular listening practice at natural speed also helps a lot.
 
 Related reading: [phrases for apologising politely in English](/en/blog/english-phrases-for-apologising-politely/) and [phrases for making and changing appointments](/en/blog/english-phrases-for-making-and-changing-appointments/).
+
+More reading: [English for IT support and helpdesk](/en/blog/english-for-it-support-and-helpdesk/).

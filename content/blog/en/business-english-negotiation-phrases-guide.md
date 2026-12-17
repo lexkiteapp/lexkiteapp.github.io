@@ -122,3 +122,5 @@ When encountering table thumping, artificial walkouts, or aggressive posture, se
 
 ### What is the most effective phrasing to introduce a firm walk-away boundary?
 State your commercial limit respectfully without hostility or ultimatum language: *"We hold great admiration for your organization's market vision, and we genuinely hoped to structure an alliance today. However, at the proposed fee threshold, our firm would be unable to deliver the engineering excellence your project mandates. If your budget constraints shift in the future, we would welcome reopening discussions."*
+
+Related reading: [English vocabulary for business contracts](/en/blog/english-vocabulary-for-business-contracts/).
