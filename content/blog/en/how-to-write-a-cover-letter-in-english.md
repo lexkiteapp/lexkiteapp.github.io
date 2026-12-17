@@ -196,3 +196,5 @@ You can reuse a basic structure, but change the opening, the evidence you choose
 
 ### Should I mention my visa or work permit status?
 If the job ad asks about the right to work, answer honestly and briefly. Rules differ by country and change over time, so check the official government source where you are applying; this article does not give immigration or legal advice.
+
+Related reading: [how to write a scholarship essay in English](/en/blog/how-to-write-a-scholarship-essay-in-english/) and [how to write a university personal statement in English](/en/blog/how-to-write-a-university-personal-statement-in-english/).

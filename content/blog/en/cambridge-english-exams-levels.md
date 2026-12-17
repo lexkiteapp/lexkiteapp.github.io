@@ -174,3 +174,5 @@ It is the common scale Cambridge English uses to report results for its main qua
 They test the same level as the standard versions, with content designed for school-age learners. Cambridge English's qualifications page lists them for A2, B1 and B2.
 
 Cambridge English exams belong to Cambridge University Press & Assessment. IELTS and TOEFL are registered trademarks of their owners. Lexkite is not affiliated with any of them.
+
+Related reading: [Cambridge B2 First writing: essay, article and email](/en/blog/cambridge-b2-first-writing-essay-article-and-email/).

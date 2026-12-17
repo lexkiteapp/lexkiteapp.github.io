@@ -174,3 +174,5 @@ ETS does not normally report scores more than two years old, so most employers a
 
 ### What is the maximum TOEIC score?
 990 for Listening & Reading combined, with each section worth up to 495 points.
+
+Related reading: [TOEIC Speaking and Writing test tips](/en/blog/toeic-speaking-and-writing-test-tips/).
