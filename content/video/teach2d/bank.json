@@ -28560,6 +28560,21 @@
    "state": "failed",
    "tries": 2
   },
+  "t2s_vi_breakthebank": {
+   "run": "49945348016",
+   "at": "2026-12-17T02:16Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "bc9f073af296d9c6",
+    "wide": "c53db8822a3f699d"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_vi_bro": {
    "run": "49201213704",
    "at": "2026-12-14T03:43Z",
@@ -29019,6 +29034,21 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_vi_cutmesomeslack": {
+   "run": "49945348016",
+   "at": "2026-12-17T02:16Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "4e9922c402b6ee7a",
+    "wide": "b386b3b90e75e931"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_vi_drama": {
    "run": "49208454226",
    "at": "2026-12-14T04:35Z",
@@ -29066,6 +29096,21 @@
     "cefr"
    ],
    "tries": 0
+  },
+  "t2s_vi_dropby": {
+   "run": "49945348016",
+   "at": "2026-12-17T03:52Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "1ff14bc62eef9dc8"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 2
   },
   "t2s_vi_fairenough": {
    "run": "49187238559",
@@ -29170,6 +29215,24 @@
    },
    "why": [],
    "state": "banked",
+   "tries": 0
+  },
+  "t2s_vi_legit": {
+   "run": "49945348016",
+   "at": "2026-12-17T02:16Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "b4a3c8e426797c43",
+    "wide": "757474699525f681"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
    "tries": 0
   },
   "t2s_vi_nocap": {

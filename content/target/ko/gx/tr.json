@@ -6135,5 +6135,585 @@
    "칭찬받는직한": "칭찬받는직한 geniş zaman sıfat-fiilini 직한 ile karıştırır; bu geçerli bir kalıp değildir.",
    "칭찬받음직하는": "음직하다 sıfattır; bu yüzden 일'den önce 하는 değil 한 gerekir."
   }
+ },
+ "as-stated-neun-bawa": {
+  "t": "V-는 바 / V-(으)ㄴ 바 – (bilinen, tespit edilen, söylenen) şey; resmî",
+  "x": "바 “şey, husus” anlamında bağımlı bir addır; her zaman bir boşlukla ve bir sıfat-fiilden sonra yazılır: şimdiki ya da alışılmış olgular için -는 (아는 바), tamamlananlar için -(으)ㄴ (조사한 바), yapılması gereken ya da yapılacak şey için -(으)ㄹ (어찌할 바를 모르다). Ad gibi ek alır: 바는, 바를, 바에 따르면, 바로는. Resmî konuşma ve yazıya özgüdür; günlük dilde 것 kullanılır. \"제가 아는 바는 여기까지입니다.\" (Bildiğim bu kadar.) \"조사한 바에 따르면 문제가 없습니다.\" (İncelememize göre sorun yok.)",
+  "mw": [
+   "알다 bir ㄹ gövdesidir: ㄹ, -는 önünde düşer; bu yüzden şimdiki sıfat-fiil 알는 değil 아는 olur.",
+   "듣다 ㄷ düzensiz fiildir: -은 önünde ㄷ, ㄹ olur; bu yüzden tamamlanmış sıfat-fiil 듣은 değil 들은 olur.",
+   "어찌할 바를 모르다 (ne yapacağını bilememek) deyimi, şimdiki -는 değil, gelecek sıfat-fiili -(으)ㄹ ister."
+  ],
+  "ow": {
+   "알는 바": "알다 -는 önünde ㄹ'sini düşürür; ㄹ'yi korumak (알는) gövde hatasıdır. Doğru şimdiki sıfat-fiil 아는'dir.",
+   "알으는 바": "-는 hiçbir zaman bağlayıcı 으 almaz; üstelik 알다 -는 önünde ㄹ'sini de düşürmelidir: doğru biçim 아는.",
+   "아는 바를": "Boşlukta zaten 는 konu eki var; 바를 yazmak iki eki üst üste getirir (바를는).",
+   "조사하은 바": "하다 fiilleri tamamlanmış sıfat-fiilde yalın -ㄴ alır (조사한); 으 ya da 은 yalnızca ünsüzle biten gövdelerden sonra gelir.",
+   "조사한을 바": "Nesne eki, sıfat-fiil ile onun nitelediği ad arasına girmez; 을, 바'dan önce değil sonra gelir.",
+   "조사함 바": "-(으)ㅁ ad yapar ve başka bir adı niteleyemez; 바'dan önce yalnızca 조사한 gibi bir sıfat-fiil eki durabilir.",
+   "듣은 바": "ㄷ düzensizliğini yok sayar: ünlüyle başlayan ekten önce 듣다 들- olur ve 들은 çıkar.",
+   "들는 바": "ㄷ yalnızca ünlüden önce ㄹ olur; -는 önünde 듣는 kalır, ayrıca şimdiki zaman geçmiş bir aktarıma uymaz.",
+   "들었은 바": "Geçmiş eki -었- sonrasında sıfat-fiil -은 gelmez; tamamlanmış eylemi tek başına 들은 (ya da 들었던) gösterir.",
+   "믿으는 바": "Şimdiki sıfat-fiil -는, ünsüzle biten ya da bitmeyen her fiil gövdesine doğrudan eklenir; 으 araya girmez (믿는).",
+   "믿음 바": "믿음 bir addır (inanç); ad, ek ya da sıfat-fiil eki olmadan 바'yı niteleyemez, bu yüzden 믿는 바 gerekir.",
+   "믿는을 바": "Nesne eki 을, 믿는 sıfat-fiili ile 바 adı arasına konamaz; 바'dan sonra gelir (바를).",
+   "어찌하을 바": "어찌하다 ünlüyle biter, bu yüzden gelecek sıfat-fiil -ㄹ'dir (어찌할); -을 yalnızca ünsüz gövdelerde kullanılır.",
+   "어찌할을 바": "어찌할 sıfat-fiilinden sonra, adından önce ek gelemez; nesne eki 를 zaten 바'dan sonra gelir.",
+   "어찌함 바": "Adlaştırma eki -(으)ㅁ bir adı niteleyemez; deyim gelecek sıfat-fiili ister: 어찌할 바.",
+   "파악되은 바": "되다 ünlü gövdelidir, bu yüzden tamamlanmış sıfat-fiil -ㄴ'dir (된); ünlüden sonra 은 eklemek dil bilgisine aykırıdır.",
+   "파악됀 바": "됀 yazım hatasıdır; 되 + -ㄴ, 된 diye yazılır. 돼 yalnızca 되어'nın kısalmışıdır ve burada kullanılmaz.",
+   "파악된을 바": "Nesne eki, 파악된 sıfat-fiili ile 바 arasına giremez; boşluktan sonraki 를 nesneyi zaten belirtir."
+  }
+ },
+ "as-in-neun-bawa-gat-i": {
+  "t": "V-(으)ㄴ/는 바와 같이 – (daha önce) belirtildiği gibi, görüldüğü gibi",
+  "x": "바 (husus) + 와 같이 (gibi), dinleyiciyi söylenen, gösterilen ya da üzerinde anlaşılan bir şeye geri yönlendirir. Önceden söylenen ya da kararlaştırılan için -(으)ㄴ (말씀드린 바와 같이), şu an görülen ya da bilinen için -는 (보시는 바와 같이, 아시는 바와 같이) kullanılır. Burada 같이 her zaman 와/과 ister. Resmîdir: sunum, rapor, duyuru. Konuşmada -(으)ㄴ/는 것처럼 ya da 아시다시피 daha hafif durur. \"앞서 말씀드린 바와 같이 일정이 변경되었습니다.\" (Daha önce belirttiğim gibi program değişti.) \"표에서 보시는 바와 같이 매출이 늘었습니다.\" (Tabloda gördüğünüz gibi satışlar arttı.)",
+  "mw": [
+   "명시되다 ünlü gövdelidir, bu yüzden tamamlanmış sıfat-fiil 명시된'dir; 은 yalnızca ünsüz gövdelerden sonra gelir.",
+   "“Gibi” anlamındaki 같이, önünde birliktelik eki 와/과 ister; 바를 같이 dil bilgisine aykırıdır.",
+   "앞서 önceden söylenmiş bir şeye gönderir, bu yüzden tamamlanmış sıfat-fiil -ㄴ (말씀드린) gerekir, gelecek -ㄹ değil."
+  ],
+  "ow": {
+   "알으시는 바와 같이": "알다 -시- önünde ㄹ'sini düşürür ve ㄹ gövdesinden sonra 으 eklenmez: saygı gövdesi 아시-'dir.",
+   "알시는 바와 같이": "알다'nın ㄹ'si ㅅ önünde düşer, bu yüzden 알시- yanlıştır; saygı biçimi 아시는'dir.",
+   "아시은 바와 같이": "-시- ünlüyle biter, bu yüzden sıfat-fiil -ㄴ/-는'dir, asla -은 değil; bilmek şimdiki durumdur, yani 아시는.",
+   "말씀드리은 바와 같이": "말씀드리다 ünlü gövdelidir; tamamlanmış sıfat-fiil yalın -ㄴ'dir (말씀드린), -은 değil.",
+   "말씀드릴 바와 같이": "-(으)ㄹ henüz söylenmemiş bir şeye bakar ve 앞서 (daha önce) ile çelişir; 말씀드린 kullanılmalıdır.",
+   "말씀드린 바와 함께": "와 함께 “ile birlikte” demektir, “gibi” değil; daha önceki bir ifadeye gönderme yapamaz.",
+   "지적되은 바와 같이": "되다 ünlüyle biter, bu yüzden tamamlanmış sıfat-fiili 된'dir; 은 eklemek imkânsız bir biçim verir.",
+   "지적됀 바와 같이": "됀, 된 (되 + -ㄴ) sözcüğünün yazım hatasıdır; 돼 yalnızca 되어'nın yerini tutar ve burada söz konusu değildir.",
+   "지적된 바를 같이": "Nesne eki 를 ile 같이 “birlikte” gibi okunur ve tümce bozulur; “gibi” için 바와 같이 gerekir.",
+   "듣으신 바와 같이": "듣다 ㄷ düzensiz fiildir: 으'dan önce ㄷ, ㄹ olur ve 들으신 çıkar, 듣으신 değil.",
+   "들신 바와 같이": "들- gövdesinden (듣다'dan) sonra -시- önünde bağlayıcı 으 şarttır: 들으신.",
+   "들으신 바와 같다": "같다 tümce sonu biçimidir; sonraki yan tümceyi nitelemek için zarf 같이 gerekir.",
+   "읽으은 바와 같이": "Ünsüz gövdeden sonra tamamlanmış sıfat-fiil bir kez -은'dür (읽은); 으 + 은 ünlüyü ikiler.",
+   "읽은 바에 같이": "“Gibi” anlamındaki 같이 yer-durum eki 에 değil 와/과 alır; doğru ifade 읽은 바와 같이'dir.",
+   "읽음 바와 같이": "읽음 bir ad biçimidir (-음) ve 바'yı niteleyemez; sıfat-fiil eki (읽은) gerekir.",
+   "명시되은 바와 같이": "되다 ünlü gövdelidir, bu yüzden -ㄴ alır (명시된); ünlü gövdeden sonra -은 dil bilgisine aykırıdır.",
+   "명시할 바와 같이": "-(으)ㄹ henüz belirtilecek bir şeye işaret eder, oysa sözleşme zaten belirtmiştir: 명시된.",
+   "명시된 바처럼 같이": "처럼 ve 와 같이 ikisi de “gibi” demektir; üst üste koymak (바처럼 같이) gereksiz ve yanlıştır."
+  }
+ },
+ "about-to-eulrak-malrak": {
+  "t": "V-(으)ㄹ락 말락 하다 – olmak üzere, güçlükle",
+  "x": "Ünlü gövdelere -ㄹ락 (올락), ünsüz gövdelere -을락 (닿을락) eklenir; ㄹ gövdeleri ㄹ'lerini korur (들락). Ardından sabit 말락 하다 gelir; zaman ve ekler yalnızca 하다 üzerinde olur (했어요, 할 때). Eşikte duran bir durumu anlatır: neredeyse olacak ya da güçlükle görülen, duyulan, erişilen. Betimleyici ve günlük dildir. Bir şeyin neredeyse olup olmadığını söyleyen -(으)ㄹ 뻔하다'nın aksine sınırdaki durumun kendisini anlatır. \"비가 올락 말락 해요.\" (Her an yağmur yağabilir.) \"손이 닿을락 말락 했어요.\" (Eliyle güçlükle yetişebildi.)",
+  "mw": [
+   "나다 ünlü gövdelidir, bu yüzden yalnızca ㄹ eklenir (날락); 나을락 yanlışlıkla 을 ekler ve 낫다 (iyileşmek) gibi okunur.",
+   "닿다 ünsüzle biter, bu yüzden bağlayıcı ünlü şarttır: 닿을락, 닿락 değil.",
+   "들다 bir ㄹ gövdesidir; kendi ㄹ'si -ㄹ yerini doldurur, bu yüzden biçim 들락'tır, fazladan 을 yoktur."
+  ],
+  "ow": {
+   "나락 말락": "Ek -ㄹ락'tır, bu yüzden ㄹ, 나- ünlü gövdesinden sonra atlanamaz: biçim 날락'tır.",
+   "날락 마락": "İkinci yarı sabit 말락 sözcüğüdür (말다'dan); ㄹ'sini düşürmek var olmayan bir biçim verir.",
+   "났을락 말락": "Geçmiş -았- -(으)ㄹ락 içinde bulunamaz; zaman yalnızca sondaki 하다 üzerinde belirtilir (날락 말락 했어요).",
+   "보이을락 말락": "보이다 ünlüyle biter, bu yüzden -ㄹ락 doğrudan eklenir (보일락); 을 yalnızca ünsüz gövdelerden sonra kullanılır.",
+   "보였을락 말락": "Zaman -ㄹ락 kısmında asla belirtilmez; 보일락 kalır ve geçmiş 해요/했어요'ya konur.",
+   "보일락 말을락": "말락 sabittir ve asla 을 almaz; yalnızca ilk fiil -ㄹ락 ile -을락 arasında seçim yapar.",
+   "들을락 말락": "들다 bir ㄹ gövdesidir, bu yüzden 을 eklenmez; 들을 ayrıca 듣다 (dinlemek) gibi görünür ve 잠이 ile anlamsız olur.",
+   "드락 말락": "ㄹ gövdeleri bu ekte ㄹ'lerini korur; düşürmek (드락) yanlıştır, biçim 들락'tır.",
+   "들릴락 말락": "들리다 “duyulmak” demektir; 잠이 ile 들다 (uykuya dalmak) gerekir, bu yüzden anlam değişir: 들락 말락.",
+   "닿락 말락": "닿다 ㅎ ünsüzüyle biter, bu yüzden bağlayıcı ünlü gerekir: 닿을락, 닿락 değil.",
+   "닿을락 말을락": "Ünsüzden sonra yalnızca ilk fiil 을 alır; ikinci kısım her zaman sabit 말락'tır.",
+   "닿는락 말락": "Şimdiki sıfat-fiil -는 bu kalıpta yer almaz; ek -(으)ㄹ락'tır ve 닿을락 verir.",
+   "오을락 말락": "오다 ünlü gövdelidir, bu yüzden -ㄹ락 doğrudan eklenir (올락); -을락 yalnızca ünsüz gövdeler içindir.",
+   "왔을락 말락": "Geçmiş -았- -(으)ㄹ락 içine giremez; sınırdaki durum 올락 말락 해요 ile gösterilir.",
+   "오락 말락": "Ekin ㄹ'si eksik; ünlü gövdede 올락 olmalıdır (오락 başka bir sözcüktür, eğlence).",
+   "들리을락 말락": "들리다 ünlüyle biter, bu yüzden biçim 들릴락'tır; ünlü gövdeden sonra 을 eklemek dil bilgisine aykırıdır.",
+   "들릴락 말릴락": "İkinci kısım fiilin kopyası değildir; her zaman 말다'dan (yapmamak) gelen 말락'tır.",
+   "들렸을락 말락": "Geçmiş zaman yalnızca sondaki 하다'ya gelir (들릴락 말락 했어요), asla -ㄹ락 içine değil."
+  }
+ },
+ "as-if-eun-deusi": {
+  "t": "V-는/(으)ㄴ/(으)ㄹ 듯이 – sanki, güya",
+  "x": "듯이, sıfat-fiilden sonra yazılan bağımlı bir addır: eşzamanlı eylem için -는 (추는 듯이), tamamlanmış eylem ya da şimdiki sıfat için -(으)ㄴ (들은, 아픈), geçmiş durum için -았던 (없었던), olmak üzere olan için -(으)ㄹ (울 듯이). Durumu benzetmeyle anlatır; benzetme doğru olmak zorunda değildir. Gövdeye doğrudan eklenen -듯이 ile (물 쓰듯 돈을 쓰다) karıştırmayın. -(으)ㄴ/는 것처럼 daha sade konuşma karşılığıdır. \"아이는 울 듯이 입술을 깨물었어요.\" (Çocuk ağlayacakmış gibi dudağını ısırdı.) \"그는 다 아는 듯이 웃었어요.\" (Her şeyi biliyormuş gibi gülümsedi.)",
+  "mw": [
+   "추다 ünlü gövdelidir ve -는 asla 으 almaz, bu yüzden şimdiki sıfat-fiil 추는'dur, 추으는 değil.",
+   "아프다 bir sıfattır; sıfatlar şimdiki zamanda -(으)ㄴ alır (아픈), fiil sıfat-fiili -는 değil.",
+   "Geçmiş -었- sonrasında -은 gelmez; geçmiş durum için geriye dönük sıfat-fiil -었던 (없었던) kullanılır."
+  ],
+  "ow": {
+   "추으는 듯이": "-는 her fiil gövdesine doğrudan eklenir; önüne 으 girmez, bu yüzden biçim 추는'dur.",
+   "춘는 듯이": "İki sıfat-fiili karıştırır: 춘 zaten -ㄴ içerir ve üstüne -는 eklemek imkânsızdır. 추는 kullanın.",
+   "추는 듯을": "Burada 듯이 zarf işlevindedir; nesne eki 을, 흔들었어요 fiilini niteleyen 이'nin yerini alamaz.",
+   "알는 듯이": "알다 -는 önünde ㄹ'sini düşürür, bu yüzden şimdiki sıfat-fiil 아는'dur; 알는 düşmesi gereken ㄹ'yi korur.",
+   "알은 듯이": "알다'nın geçmiş sıfat-fiili 안'dır (ㄹ, -ㄴ önünde düşer); 알은 standart bir biçim değildir.",
+   "아는 듯한": "듯한 bir addan önce gelmesi gereken sıfat biçimidir; 말했어요 fiilinden önce zarf 듯이 gerekir.",
+   "없었은 듯이": "-었- sonrasında -은 gelmez; geçmiş durum için -었던 (없었던) ya da şimdiki 없는 kullanılır.",
+   "없는던 듯이": "İki sıfat-fiil eki (-는 ve -던) üst üste gelemez; geriye dönük geçmiş biçim 없었던'dir.",
+   "없었던 듯히": "Sözcük 듯이'dir; 듯히 yazım hatasıdır, çünkü 듯 + 이 asla 히 olmaz.",
+   "아프는 듯이": "아프다 bir sıfattır, bu yüzden şimdiki zamanda -(으)ㄴ alır (아픈); -는 yalnızca eylem fiilleri içindir.",
+   "아플은 듯이": "Gelecek -ㄹ ile sıfat-fiil -은 birleştirilemez; şimdiki sıfat biçimi 아픈'dur.",
+   "아팠은 듯이": "Geçmiş -았- doğrudan -은 almaz; geçmiş durum 아팠던, şimdiki acı ise 아픈 olur.",
+   "듣은 듯이": "듣다 ㄷ düzensiz fiildir: -은 önünde ㄷ, ㄹ olur, bu yüzden geçmiş sıfat-fiil 들은'dur.",
+   "들는 듯이": "ㄷ→ㄹ değişimi yalnızca ünlüden önce olur; şimdiki zaman 듣는 olurdu ve 이미 zaten geçmiş 들은 ister.",
+   "들었는 듯이": "-었- sonrasında sıfat-fiil -는 gelmez; tamamlanmış dinleme 들은 듯이 ile ifade edilir.",
+   "떠나을 듯이": "떠나다 ünlü gövdelidir, bu yüzden gelecek sıfat-fiil -ㄹ'dir (떠날), -을 değil.",
+   "떠날은 듯이": "Gelecek -ㄹ zaten tam bir sıfat-fiildir; arkasına -은 eklemek dil bilgisine aykırıdır.",
+   "떠난을 듯이": "Sıfat-fiil ile 듯이 arasına ek giremez; üstelik 떠난 (zaten gitmiş) 당장이라도 ile çelişir."
+  }
+ },
+ "every-time-neun-jokjok": {
+  "t": "V-는 족족 – her seferinde, hemen ardından",
+  "x": "족족, yalnızca eylem fiilinden sonra şimdiki sıfat-fiil -는 ile kullanılan bağımlı bir addır; tümcenin zamanı ne olursa olsun (구운 족족 ya da 번 족족 yanlıştır): 버는 족족, 굽는 족족. Zaman son fiilde belirtilir. İlk eylemin her örneğinin hemen ardından ikincisinin geldiğini, çoğu kez hiçbir şeyin kalmadığı ya da saklanmadığı duygusuyla vurgular. -자마자 tek bir anlık ardışıklığı belirtir; -(으)ㄹ 때마다 aynı aceleyi taşımadan “her seferinde” der. Hem konuşmada hem yazıda kullanılır. \"돈을 버는 족족 써 버려요.\" (Kazandığım her kuruşu harcıyorum.) \"책을 내는 족족 팔려요.\" (Çıkardığı her kitap satılıyor.)",
+  "mw": [
+   "벌다 bir ㄹ gövdesidir, bu yüzden ㄹ'si -는 önünde düşer: doğru biçim 버는 족족'tur.",
+   "족족 geçmiş olaylar için bile yalnızca şimdiki sıfat-fiil -는 alır; 구운 yerine 굽는 olmalıdır (굽다 -는 önünde düzenlidir).",
+   "-는, 내- ünlü gövdesine doğrudan eklenir; 으 araya girmez, bu yüzden biçim 내는 족족'tur."
+  ],
+  "ow": {
+   "벌는 족족": "벌다 bir ㄹ gövdesidir ve ㄹ, -는 önünde düşer: sıfat-fiil 버는'dur, 벌는 değil.",
+   "번 족족": "족족 yalnızca -는'dan sonra kullanılır; öykü geçmişte olsa bile geçmiş sıfat-fiil 번 kabul edilmez.",
+   "벌으는 족족": "-는 önüne asla 으 girmez ve 벌다 ayrıca ㄹ'sini düşürmelidir: biçim 버는'dur.",
+   "내으는 족족": "내다 ünlüyle biter ve -는 asla 으 almaz; şimdiki sıfat-fiil yalnızca 내는'dir.",
+   "낸는 족족": "Aynı gövdede geçmiş -ㄴ ile şimdiki -는 üst üste gelir; 족족 öncesinde yalnızca 내는 olabilir.",
+   "냈는 족족": "Geçmiş -었- sonrasında sıfat-fiil -는 gelmez; zaman son fiilde gösterilir, bu yüzden 내는 족족.",
+   "구우는 족족": "굽다 yalnızca ünlü eklerden önce 구우- olur; -는 önünde 굽- kalır ve 굽는 verir.",
+   "굽으는 족족": "-는 ünsüz gövdeye de doğrudan eklenir; 으 eklemek (굽으는) dil bilgisine aykırıdır.",
+   "구운 족족": "구운 geçerli bir geçmiş sıfat-fiildir ama 족족 yalnızca -는 ile birleşir: 굽는 족족.",
+   "생긴는 족족": "Geçmiş -ㄴ ile şimdiki -는'yu birleştirir; 생기- gövdesi yalnızca -는 ister (생기는).",
+   "생기은 족족": "생기다 ünlü gövdelidir, bu yüzden -은 imkânsızdır ve 족족 zaten -는 ister: 생기는.",
+   "생길 족족": "Gelecek -ㄹ, şimdiki sıfat-fiil -는 isteyen 족족 ile birleşmez (생기는).",
+   "들는 족족": "듣다 ㄷ'yi yalnızca ünlüden önce ㄹ yapar; -는'ın ünsüzü ㄴ önünde 듣는 olarak kalır.",
+   "들으는 족족": "Ünlü ekine özgü değişimi uygular ve -는 önüne 으 ekler; ikisi de olmaz, biçim 듣는'dür.",
+   "듣은 족족": "-은 족족'un almadığı geçmiş sıfat-fiildir; ayrıca ㄷ→ㄹ değişimini de (들은) görmezden gelir.",
+   "찾으는 족족": "-는 ünsüz gövdelere de doğrudan eklenir; 으 asla girmez, bu yüzden biçim 찾는'dür.",
+   "찾는 족적": "족적, “ayak izi, başarı” anlamında farklı bir addır; kalıp bağımlı ad 족족'u gerektirir.",
+   "찾은는 족족": "İki sıfat-fiil eki (-은 ve -는) üst üste gelemez; 족족 öncesinde yalnızca şimdiki 찾는 uyar."
+  }
+ },
+ "seems-eul-deusipda": {
+  "t": "-(으)ㄹ 듯싶다 / -(으)ㄹ 듯하다 – büyük olasılıkla, gibi görünüyor",
+  "x": "Olası bir şey hakkında temkinli bir tahmin için fiil ya da sıfat gövdesine -(으)ㄹ 듯싶다 veya -(으)ㄹ 듯하다 eklenir. Ünlü ve ㄹ gövdeleri ㄹ (올, 알), diğerleri 을 (읽을) alır; düzensizler önce değişir (어려울, 들을). Tamamlanmış olay için -았/었을 듯싶다. 듯 bağımlı addır, önüne boşluk konur. İkisi de günlük -(으)ㄹ 것 같다'dan daha yazılı ve çekingen durur; -는/-(으)ㄴ 듯하다 şimdiki ya da geçmiş izlenimi anlatır. \"곧 비가 올 듯싶다.\" (Yakında yağmur yağacak gibi.) \"비용이 늘어날 듯하다.\" (Maliyetler artacak gibi görünüyor.)",
+  "mw": [
+   "오다 ünlü gövdelidir, bu yüzden yalnızca ㄹ alır (올); ünlü gövdeye 을 eklemek (오을) asla mümkün değildir.",
+   "어렵다 ㅂ düzensizdir: -(으)ㄹ önünde ㅂ, 우 olur, bu yüzden biçim 어려울'dur, 어렵을 değil.",
+   "알다 ㄹ ile biter ve ㄹ gövdeleri -(으)ㄹ önünde fazladan 을 almaz; sıfat-fiil yalnızca 알'dır, yani 알 듯하다."
+  ],
+  "ow": {
+   "오을 듯싶다": "오다 ünlüyle biter, bu yüzden 을 eklenemez; bağlayıcı 으/을 yalnızca ünsüzle biten gövdeler içindir. Doğru sıfat-fiil 올'dur.",
+   "오기 듯싶다": "-기 adlaştırıcıdır; 듯싶다'dan önce -기 ad biçimi değil, -(으)ㄹ gibi bir sıfat-fiil eki gelmelidir.",
+   "오다 듯싶다": "Sözlük biçimi 오다 bitmiş bir sözcüktür ve bağımlı ad 듯'u niteleyemez; gövde sıfat-fiil eki ㄹ almalıdır (올).",
+   "늘어나을 듯하다": "늘어나다 ünlü gövdelidir, bu yüzden yalnızca ㄹ eklenir (늘어날); 나 ünlüsünden sonra 을 dil bilgisine aykırıdır.",
+   "늘어나고 듯하다": "-고 bir yan tümce bağlayıcısıdır, ad niteleyen ek değildir; bu yüzden bağımlı ad 듯'un önüne gelemez.",
+   "늘어났다 듯하다": "늘어났다 tam bir tümce sonu biçimidir; 듯하다 sıfat-fiil biçimi ister ve gelecek tahmini 늘어날 gerektirir.",
+   "어렵을 듯싶다": "ㅂ düzensizliğini yok sayar: 어렵다 -(으)ㄹ önünde ㅂ'yi 우 yapar ve 어려울 verir, 어렵을 değil.",
+   "어렵울 듯싶다": "ㅂ'yi korur ve 우 da ekler; ㅂ düzensiz gövdelerde ㅂ yerine 우 gelir, bu yüzden yalnızca 어려울 doğrudur.",
+   "어려워 듯싶다": "어려워 -아/어 bağlama biçimidir ve 듯 adını niteleyemez; sıfat-fiil eki (어려울) gerekir.",
+   "알을 듯싶다": "알다 bir ㄹ gövdesidir; ㄹ gövdeleri gelecek sıfat-fiilde asla 을 almaz, bu yüzden biçim 알'dır, 알을 değil.",
+   "아을 듯싶다": "알다'nın ㄹ'si -(으)ㄹ önünde düşmez ve 아 ünlüsünden sonra 을 gelemez; doğru biçim 알'dır.",
+   "앎 듯싶다": "앎 알다'nın -(으)ㅁ ad biçimidir (bilgi) ve ad biçimi bağımlı ad 듯'un önünde duramaz.",
+   "도착했울 듯싶다": "Geçmiş eki 았/었'tan sonra ek 을'dur, 울 değil; 우 yalnızca ㅂ düzensizliğinden doğar.",
+   "도착했 듯싶다": "Geçmiş eki 했 tek başına 듯'tan önce duramaz; sıfat-fiil eki 을 gerekir (도착했을).",
+   "도착하었을 듯싶다": "하다 fiilleri 였 alır ve 했'e kısalır; 하+었 (하었) diye bir biçim yoktur, doğrusu 도착했을 ya da 도착하였을'dir.",
+   "듣을 듯하다": "ㄷ düzensizliğini yok sayar: ünlüyle başlayan ekten önce 듣다 ㄷ'yi ㄹ yapar ve 들을 verir, 듣을 değil.",
+   "들울 듯하다": "-(으)ㄹ için bağlayıcı ünlü 으'dur, 우 değil; ㄷ→ㄹ değişiminden sonra 듣다 들을 verir.",
+   "들 듯하다": "들 sıfat-fiili 들다'ya (girmek, tutmak) aittir, 듣다'ya değil; bir dosyayı dinlemek için 들을 gerekir."
+  }
+ },
+ "sure-to-eul-ge-ppeonhada": {
+  "t": "-(으)ㄹ 게 뻔하다 – belli ki olacak; kesinlikle",
+  "x": "Durum bir sonucu, çoğu kez hoş olmayan bir sonucu, açıkça öngörülebilir kıldığında gövdeye -(으)ㄹ 게 뻔하다 eklenir; eleştirel ya da boyun eğmiş bir ton verebilir. 게 konuşma dilinde 것이'dir; yazıda -(으)ㄹ 것이 뻔하다 kullanın. Ünlü ve ㄹ gövdeleri ㄹ (울), diğerleri 을 (늦을) alır; düzensizler değişir (추울, 물을). Olmuş bir şey için -았/었을 게 뻔하다. Tarafsız tahmin -(으)ㄹ 것이다, eleştirel ton olmadan kesinlik -(으)ㄹ 게 분명하다'dir. \"또 늦을 게 뻔하다.\" (Yine geç kalacağı belli.) \"문제가 커질 게 뻔하다.\" (Sorunun büyüyeceği kesin.)",
+  "mw": [
+   "춥다 ㅂ düzensizdir, bu yüzden -(으)ㄹ önünde ㅂ, 우 olur: doğru biçim 추울'dur, 춥을 değil.",
+   "커지다 ünlüyle biter, bu yüzden yalnızca ㄹ eklenir (커질); 을 yalnızca ünsüzle biten gövdelere eklenir.",
+   "울다 bir ㄹ gövdesidir: ㄹ'sini korur ve fazladan 을 almaz, bu yüzden biçim yalnızca 울 게 뻔하다'dir."
+  ],
+  "ow": {
+   "늦울 게 뻔하다": "늦다 düzenli bir gövdedir; bağlayıcı ünlü 으'dur ve 늦을 verir. 우 yalnızca ㅂ düzensiz gövde ㅂ'sini düşürdüğünde görünür.",
+   "늦기 게 뻔하다": "-기 ad yapar, ama 게 (= 것이) kendisi bağımlı addır ve -기 biçimiyle değil 늦을 ile nitelenmelidir.",
+   "늦다 게 뻔하다": "Sözlük biçimi 늦다, 것/게'yi niteleyemez; gövde gelecek sıfat-fiil eki -을 almalıdır.",
+   "울을 게 뻔하다": "울다 bir ㄹ gövdesidir ve 을 almaz: sıfat-fiil 울'dur. Son ㄹ'den sonra 을 eklemek sık yapılan bir öğrenci hatasıdır.",
+   "우을 게 뻔하다": "울다'nın ㄹ'si kalmalıdır ve ünlüden sonra 을 gelemez; ㄹ'yi düşürüp 을 eklemek var olmayan bir biçim verir.",
+   "울은 게 뻔하다": "울은 dil bilgisine aykırıdır (울다'nın geçmiş sıfat-fiili 운'dür); oyuncağı alınca gelecek tepki için 울 gerekir.",
+   "춥을 게 뻔하다": "춥다'yı düzenli sayar; ㅂ düzensiz bir sıfat olarak -(으)ㄹ önünde ㅂ'yi 우 yapar ve 추울 verir.",
+   "춥울 게 뻔하다": "ㅂ'yi korurken 우 da ekler; ㅂ'nin yerine 우 gelmelidir, bu yüzden yalnızca 추울 doğrudur.",
+   "추워 게 뻔하다": "추워 -어 bağlama biçimidir; bağlama biçimi bağımlı ad 게'yi niteleyemez, 추울 gerekir.",
+   "팔렸울 게 뻔하다": "Geçmiş eki 었'tan sonra sıfat-fiil eki 을'dur, asla 울 değil; 울 yalnızca ㅂ düzensiz gövdeden gelir.",
+   "팔렸는 게 뻔하다": "Geçmiş eki 었 sonrasında şimdiki sıfat-fiil -는 gelmez; geçmiş tahmin 었을 (팔렸을) ister.",
+   "팔릴을 게 뻔하다": "İki gelecek sıfat-fiili (ㄹ + 을) üst üste getirir; yalnızca biri olabilir ve zaten olmuş bir tükenme 팔렸을 ister.",
+   "후회하을 게 뻔하다": "후회하다 ünlü 하 ile biter, bu yüzden ㄹ gövdeyle kaynaşır (후회할); ünlüden sonra 을 eklenemez.",
+   "후회할을 게 뻔하다": "Zaten tam olan 할 sıfat-fiilinin arkasına 을 ekleyip eki ikiler; doğru biçim yalnızca 후회할'dır.",
+   "후회한 게 뻔하다": "후회한 geçmiş sıfat-fiildir; 나중에 ve -면 koşuluyla pişmanlık gelecektedir ve 후회할 gerekir.",
+   "묻을 게 뻔하다": "묻을 düzenli 묻다'ya (gömmek) aittir; 묻다 (sormak) ㄷ düzensizdir ve 을 önünde 물을 olur.",
+   "물 게 뻔하다": "물, 물다'nın (ısırmak) sıfat-fiilidir; yol sormak 묻다 ister ve onun sıfat-fiili 물을'dur.",
+   "묻울 게 뻔하다": "ㄷ'yi korur ve bağlayıcı ünlü olarak 우 kullanır; 묻다 (sormak) ㄷ'yi ㄹ yapar ve 으 ile bağlanır, 물을 verir."
+  }
+ },
+ "after-doing-go-boni": {
+  "t": "-고 보니(까) – yapınca, (şunu) fark ettim",
+  "x": "Bir şeyi yapmanın, sonraki yan tümcede söylenen şeyi keşfetmenize ya da fark etmenize, çoğu kez beklenmedik bir şeye yol açtığını söylemek için fiil gövdesine -고 보니 ya da -고 보니까 eklenir. -고 öncesine zaman eki gelmez (읽고 보니, 읽었고 değil); zamanı ana tümce, çoğunlukla geçmiş olarak taşır. Sabit 알고 보니 “meğer, anlaşıldı ki” demektir. Bir eylemin bitiminden sonraki durumu vurgulayan -고 나니 ile eylemin zamanla tekrarının sonucu olan -다 보니 ile karşılaştırın. \"알고 보니 친구의 형이었다.\" (Meğer arkadaşımın ağabeyiymiş.) \"읽고 보니 오류가 많았다.\" (Okuyunca çok hata olduğunu gördüm.)",
+  "mw": [
+   "-고 보니'de -고'dan önce geçmiş eki gelemez; gövde -고'yu doğrudan alır (읽고 보니) ve geçmişi ana tümce gösterir.",
+   "-는 sıfat-fiil ekidir ve ardından bağlaç -고 gelemez; yalın gövde kullanılır: 만나고 보니.",
+   "듣다 ㄷ'yi yalnızca ünlüden önce ㄹ yapar; -고 ünsüzle başlar, bu yüzden biçim 듣고 보니 kalır, 들고 değil."
+  ],
+  "ow": {
+   "읽었고 보니": "-고'dan önce geçmiş eki 었 koyar; -고 보니'de gövde yalın kalır (읽고) ve geçmiş zaman ana tümcede belirtilir.",
+   "읽는고 보니": "-는 şimdiki sıfat-fiil ekidir; sıfat-fiilden sonra bağlaç -고 gelemez, bu yüzden 읽는고 diye bir sözcük yoktur.",
+   "읽기고 보니": "읽기 bir -기 ad biçimidir; -고 보니 adlaştırılmış fiile değil, 읽 fiil gövdesine eklenir.",
+   "만나을고 보니": "Gövde ile -고 arasına 을 diye bir sıfat-fiil hecesi sokar; -고 bağlayıcı ünlü istemez, özellikle 만나 ünlü gövdesinden sonra.",
+   "만났고 보니": "Geçmiş eki 았 bu kalıpta -고'dan önce gelemez; 만나고 보니 deyin ve geçmişi 사람이었다 yan tümcesi taşısın.",
+   "만나서고 보니": "İki bağlaç (-서 ve -고) üst üste gelir; gövdeden sonra yalnızca bir bağlaç gelebilir, biçim 만나고 보니'dir.",
+   "들고 보니": "들고, 들다'dan (kaldırmak, tutmak) gelir; 듣다 ünsüz ek -고 önünde ㄷ'sini korur, dinlemek için 듣고 gerekir.",
+   "들었고 보니": "İki sorun var: geçmiş eki burada -고'dan önce gelemez ve 듣다'nın yalın gövdesi 듣'tur, yani 듣고 보니.",
+   "들으고 보니": "ㄷ→ㄹ değişimi ve bağlayıcı 으 yalnızca ünlüyle başlayan eklerden önce olur; -고 yalın gövde alır: 듣고.",
+   "아고 보니": "알다'nın ㄹ'si yalnızca ㄴ, ㅂ ya da ㅅ önünde düşer; -고 önünde kalır, bu yüzden sabit ifade 알고 보니'dir.",
+   "알았고 보니": "-고'dan önce geçmiş eki ekler; sabit ifade 알고 보니'dir ve geçmişi 형이었다 yan tümcesi gösterir.",
+   "아는고 보니": "아는, 알다'nın şimdiki sıfat-fiilidir ve -고 alamaz; bağlaç gövdeye eklenir: 알고 보니.",
+   "확대했고 보니": "-고 보니'de 했 geçmiş biçimi -고'dan önce gelemez; yalın gövde 확대하 -고'yu alır ve 있었다 geçmişi gösterir.",
+   "확대해고 보니": "확대해 zaten -어 bağlama biçimidir; arkasına -고 eklemek iki eki üst üste getirir. 확대하고 kullanın.",
+   "확대한고 보니": "확대한 geçmiş sıfat-fiilidir; sıfat-fiil ekinden sonra bağlaç -고 gelemez.",
+   "갔고 보니": "-고'dan önce 가다'ya geçmiş zaman koyar; kalıp yalın gövde ister (가고 보니) ve geçmişi 가게였다 taşır.",
+   "가는고 보니": "가는 bir addan önce gelmesi gereken sıfat-fiil biçimidir; bağlaç -고 alamaz.",
+   "가으고 보니": "-고'nun asla almadığı bağlayıcı 으 ekler; ünlü ve ünsüz gövdeler -고'yu doğrudan alır: 가고."
+  }
+ },
+ "after-finishing-go-nani": {
+  "t": "-고 나니(까) – bitirince, (şunu fark ettim)",
+  "x": "Bir eylem tamamen bittikten sonra yeni bir durum, duygu ya da fark ediş geldiğini söylemek için fiil gövdesine -고 나니 ya da -고 나니까 eklenir. Gövdeye zaman eki gelmez (마치고 나니, 마쳤고 değil); sonucu çoğunlukla geçmiş zamanlı ana tümce anlatır ve emir ya da öneri olamaz. Tarafsız “ve sonra” anlamlı -고 나서 ile eylem aracılığıyla yapılan bir keşfi vurgulayan -고 보니 ile karşılaştırın. \"회의를 마치고 나니 긴장이 풀렸다.\" (Toplantı bitince gerginliğim geçti.) \"짐을 싸고 나니 방이 넓어 보였다.\" (Eşyaları toplayınca oda daha geniş göründü.)",
+  "mw": [
+   "-고 나니'de -고'dan önce zaman eki gelmez; yalın gövde kalır (마치고) ve geçmişi ana tümce gösterir.",
+   "쓰다 yalnızca -어 eklerinden önce 써 olur; ünsüz ek -고 önünde gövde 쓰 kalır, bu yüzden 쓰고 나니.",
+   "치루다 standart dışı bir yazımdır; standart fiil 치르다'dır, bu yüzden biçim 치르고 나니.'dir."
+  ],
+  "ow": {
+   "마쳤고 나니": "-고'dan önce geçmiş zaman işaretler, bu kalıp buna izin vermez; 마치고 나니 kullanın, geçmişi 풀렸다 taşısın.",
+   "마치는고 나니": "마치는 bir addan önce gelmesi gereken şimdiki sıfat-fiildir; bağlaç -고 alamaz.",
+   "마치고 나으니": "나다 ünlü gövdelidir, bu yüzden -니 doğrudan eklenir (나니); 나으니 bağlayıcı 으 ekler ve 낫다'ya (iyileşmek) benzer.",
+   "쌌고 나니": "-고'dan önce geçmiş biçim 쌌 koyar; -고 나니'de gövde yalın kalır ve 싸고 나니 olur.",
+   "싸고 났니": "났니 geçmiş soru ekidir (oldu mu?); burada gereken, sonraki yan tümceye bağlayan 나니'dir.",
+   "싸는고 나니": "싸는 bir sıfat-fiil biçimidir; ad niteleyen ekten sonra bağlaç -고 gelemez.",
+   "써고 나니": "써, 쓰 + 어'nın kısaltmasıdır ve -고 alamaz; -고 önünde 쓰 gövdesi değişmeden kalır.",
+   "쓰고 나으니": "Yardımcı fiil 나다 -니'yi doğrudan alır (나니); 나 ünlü gövdesinden sonra 으 eklemek dil bilgisine aykırıdır.",
+   "썼고 나니": "-고 나니'de geçmiş eki -고'dan önce gelemez; 쓰고 나니 deyin, geçmişi 가벼워졌다 göstersin.",
+   "치루고 나니": "치루다 sık görülen standart dışı bir yazımdır; standart Korece 치르다 kullanır, bu yüzden 치르고 나니.",
+   "치러고 나니": "치러, 치르다'nın -어 biçimidir (ㅡ düşer) ve -고 alamaz; -고 yalın gövde 치르'a eklenir.",
+   "치르고 난니": "나다 + -니, 나니 diye yazılır; ㄴ patçim yoktur ve 난니 yardımcı fiilin yazım hatasıdır.",
+   "만드고 나니": "만들다'nın ㄹ'sini yanlış düşürür; ㄹ yalnızca ㄴ, ㅂ ya da ㅅ önünde düşer, -고 önünde kalır: 만들고.",
+   "만들으고 나니": "-고 bağlayıcı 으 almaz ve ㄹ gövdesi zaten 으 eklemez; doğru biçim 만들고 나니'dir.",
+   "만든고 나니": "만든, 만들다'nın geçmiş sıfat-fiilidir ve bir addan önce gelmelidir; arkasından -고 gelemez.",
+   "끝냈고 나니": "-고'dan önce geçmiş eki ekler; bu kalıp gövdeyi yalın tutar: 끝내고 나니, geçmişi 생겼다 taşır.",
+   "끝내고 나서니": "Kalıba 나서다'yı (öne çıkmak) karıştırır; yardımcı fiil 나다'dır ve 끝내고 나니 verir.",
+   "끝내어고 나니": "끝내어 zaten -어 bağlama biçimidir ve ayrıca -고 alamaz; -고 yalın gövde 끝내'ye eklenir."
+  }
+ },
+ "no-wonder-eul-mando-hada": {
+  "t": "-(으)ㄹ 만도 하다 – anlaşılır; şaşılacak şey değil",
+  "x": "Bir tepkinin ya da durumun koşullar göz önüne alındığında makul olduğunu kabul etmek için, çoğunlukla -(으)니 ya da -는데 ile kurulan bir neden yan tümcesinden sonra -(으)ㄹ 만도 하다 kullanılır. Ünlü ve ㄹ gövdeleri ㄹ (날, 울), diğerleri 을 alır; düzensizler değişir (부러울). 도, -(으)ㄹ 만하다'yı (yapmaya değer) kabul eden bir tona yumuşatır. -(으)ㄹ 만도 한데 “beklenirdi ama olmadı” demektir. Anlayıştan çok kaçınılmazlığı bildiren -(으)ㄹ 수밖에 없다 ile karşılaştırın. \"화가 날 만도 하다.\" (Kızması çok doğal.) \"잊을 만도 한데 아직도 말한다.\" (Unutması beklenirdi ama hâlâ söylüyor.)",
+  "mw": [
+   "나다 ünlü gövdelidir, bu yüzden yalnızca ㄹ eklenir (날); 을 yalnızca ünsüzle biten gövdelere eklenir.",
+   "부럽다 ㅂ düzensizdir: -(으)ㄹ önünde ㅂ, 우 olur, bu yüzden doğru biçim 부러울'dur, 부럽을 değil.",
+   "울다 bir ㄹ gövdesidir ve -(으)ㄹ önünde fazladan 을 almaz; sıfat-fiil yalnızca 울'dur."
+  ],
+  "ow": {
+   "나을 만도 하다": "나다 ünlüyle biter, bu yüzden 을 eklenemez; biçim 날'dır. 나을 ayrıca başka bir fiili, 낫다'yı (iyileşmek) akla getirir.",
+   "난 만도 하다": "난 geçmiş sıfat-fiildir; 만도 하다 yalnızca gelecek -(으)ㄹ ile birleşir, bu yüzden biçim 날'dır.",
+   "나기 만도 하다": "-기 ad yapar; bağımlı ad 만, -기 biçimiyle değil -(으)ㄹ biçimiyle (날) nitelenmelidir.",
+   "놀라을 만도 하다": "놀라다 라 ünlüsüyle biter, bu yüzden ㄹ alır (놀랄); ünlüden sonra 을 eklemek dil bilgisine aykırıdır.",
+   "놀란 만도 하다": "놀란 geçmiş sıfat-fiildir; kalıp -(으)ㄹ 만도 하다 olarak sabittir, bu yüzden yalnızca 놀랄 mümkündür.",
+   "놀랠 만도 하다": "놀랠, geçiş fiili 놀래다'dan (birini ürkütmek) gelir; öznenin kendi şaşkınlığı için 놀라다 (놀랄) gerekir.",
+   "부럽을 만도 하다": "부럽다'yı düzenli sayar; bu ㅂ düzensiz sıfat -(으)ㄹ önünde ㅂ'yi 우 yapar ve 부러울 verir.",
+   "부럽울 만도 하다": "ㅂ'yi korurken 우 da ekler; ㅂ yerine 우 gelmelidir, bu yüzden biçim 부러울'dur.",
+   "부러워 만도 하다": "부러워 -어 bağlama biçimidir ve bağımlı ad 만'ı niteleyemez; 부러울 olmalıdır.",
+   "울을 만도 하다": "울다 bir ㄹ gövdesidir ve 을 almaz; son ㄹ'den sonra 을 eklemek tipik bir hatadır. Sıfat-fiil 울'dur.",
+   "우을 만도 하다": "울다'nın ㄹ'si -(으)ㄹ önünde düşmez ve ünlüden sonra 을 gelemez; doğru biçim 울'dur.",
+   "운 만도 하다": "운, 울다'nın geçmiş sıfat-fiilidir; -(으)ㄹ 만도 하다 gelecek sıfat-fiil ister, yani 울 만도 하다.",
+   "실망하을 만도 하다": "실망하다 ünlüyle biten gövdeye (하) sahiptir, bu yüzden yalnızca ㄹ eklenir: 실망할. Ünlüden sonra 을 dil bilgisine aykırıdır.",
+   "실망한 만도 하다": "실망한 geçmiş sıfat-fiildir; kalıp 만'dan önce yalnızca -(으)ㄹ alır, bu yüzden 실망할 olmalıdır.",
+   "실망해 만도 하다": "실망해 -어 bağlama biçimidir ve bağımlı ad 만'ın önünde duramaz; 실망할 kullanın.",
+   "헷갈리을 만도 하다": "헷갈리다 리 ünlüsüyle biter, bu yüzden ㄹ gövdeyle kaynaşır (헷갈릴); 을 yalnızca ünsüzlerden sonra eklenir.",
+   "헷갈린 만도 하다": "헷갈린 geçmiş sıfat-fiildir; 만도 하다 gelecek sıfat-fiil 헷갈릴 ister.",
+   "헷갈려 만도 하다": "헷갈려 -어 bağlama biçimidir (리 + 어 kısalmış); bağlama biçimi 만'ı niteleyemez, 헷갈릴 gerekir."
+  }
+ },
+ "given-that-eunimankeum": {
+  "t": "-(으)니만큼 – -dığına göre, madem",
+  "x": "-(으)니만큼, yerleşmiş bir olguyu uygun bir yargının, görevin ya da beklentinin gerekçesi olarak sunar; sonraki yan tümcede çoğu kez -아야 하다, -(으)ㅂ시다 ya da bir sonuç bulunur. Ünlü gövdeler 니만큼, ünsüz gövdeler 으니만큼 alır; ㄹ gövdeleri ㄹ'yi düşürür (만들다 → 만드니만큼); geçmiş -았/었으니만큼; adlar 이니만큼 alır. Resmîdir, çoğunlukla yazılıdır. “Aynı ölçüde” anlamına da gelebilen -(으)ㄴ/는 만큼'tan farklı olarak yalnızca neden bildirir. \"책임이 크니만큼 신중해야 한다.\" (Sorumluluk büyük olduğuna göre dikkatli olmalıyız.) \"시간이 없으니만큼 서두릅시다.\" (Zaman az olduğuna göre acele edelim.)",
+  "mw": [
+   "크다 ünlüyle biten 크- gövdesine sahiptir, bu yüzden 니만큼'ı doğrudan alır; bağlayıcı 으 yalnızca ünsüzle biten gövdeler içindir: 크니만큼.",
+   "살다 bir ㄹ gövdesidir: ㄹ, ㄴ önünde düşer ve 으 eklenmez, bu yüzden doğru biçim 사니만큼'dır, 살으니만큼 değil.",
+   "Adla birlikte ek, sıfat-fiil biçimi 인'e değil, kopula gövdesi 이-'ye eklenir: 학생이니만큼, 학생인니만큼 değil."
+  ],
+  "ow": {
+   "크으니만큼": "크- zaten ünlüyle biter, bu yüzden 으 eklemek (크으-) yanlıştır; 으 yalnızca ünsüzle biten gövdeler içindir.",
+   "큰니만큼": "큰, 크다'nın ad niteleyen biçimidir; 니만큼 bir bağlama ekidir ve yalın 크- gövdesine eklenmelidir.",
+   "크는니만큼": "Bir sıfata eylem fiili sıfat-fiili 는 ekler, sonra da 니만큼 ekler; ikisine de izin yoktur. 크니만큼 kullanın.",
+   "없니만큼": "없- ㅄ ünsüz öbeğiyle biter, bu yüzden bağlayıcı ünlü atılamaz; biçim 없으니만큼 olmalıdır.",
+   "없는으니만큼": "Sıfat-fiil 는'u 으니만큼'un önüne yığar; ek doğrudan 없- gövdesine gider ve 없으니만큼 verir.",
+   "없을니만큼": "Gelecek sıfat-fiil 을'in 니만큼'tan önce yeri yoktur; yalnızca yalın gövde + 으니만큼 dil bilgisine uygundur.",
+   "믿니만큼": "믿- ünsüzle biter, bu yüzden zorunlu 으 eksiktir; düzenli gövde 으니만큼 alır: 믿으니만큼.",
+   "믿은니만큼": "믿은 geçmiş sıfat-fiildir; bağlama eki ondan sonra gelemez. Şimdiki 믿으니만큼, geçmiş 믿었으니만큼 olur.",
+   "믿는으니만큼": "Şimdiki sıfat-fiil 는'u gövde ile ek arasına sokar; 으니만큼 doğrudan 믿- gövdesini izlemelidir.",
+   "만들으니만큼": "ㄹ gövdesini sıradan ünsüz gövde gibi işler; ㄹ gövdeleri ㄹ'yi düşürür ve 니 önünde 으 eklemez: 만드니만큼.",
+   "만들니만큼": "Gövde sonu ㄹ'yi 니만큼'un ㄴ'si önünde korur, oysa o konumda ㄹ düşmelidir: 만드니만큼.",
+   "만드는니만큼": "만드는, 만들다'nın şimdiki sıfat-fiilidir; neden eki 만드는'ya değil, gövdeye (ㄹ düşünce 만드-) eklenir.",
+   "결정했니만큼": "Geçmiş eki 었 ㅆ ile biter, bu bir ünsüzdür, bu yüzden ondan sonra 으 gerekir: 결정했으니만큼.",
+   "결정한으니만큼": "결정한 geçmiş sıfat-fiildir ve bağlama eki taşıyamaz; geçmiş zaman fiilin içinde belirtilir: 결정했으니만큼.",
+   "결정했는니만큼": "Geçmiş ekinden sonra sıfat-fiil 는'u koyar; ek 었'ı doğrudan 으 ile izlemelidir: 결정했으니만큼.",
+   "문서으니만큼": "Bir ad 으니만큼'u tek başına alamaz; önce kopula 이- gerekir: 문서이니만큼.",
+   "문서인니만큼": "인, kopulanın sıfat-fiil biçimidir; 니만큼 kopula gövdesi 이-'ye eklenmelidir ve 문서이니만큼 verir.",
+   "문서이으니만큼": "Kopula gövdesi 이- ünlüyle biter, bu yüzden arkasına 으 eklemek yanlıştır: 문서이니만큼."
+  }
+ },
+ "without-eul-geot-eopsi": {
+  "t": "-(으)ㄹ 것 없이 – gerek yok, hemen ...",
+  "x": "-(으)ㄹ 것 없이, bir eylemin gereksiz olduğunu söyler; konuşan çoğunlukla bir öneri ya da emirle doğrudan başka bir eyleme geçer. -(으)ㄹ 것(이) 없다 “gerek yok” ifadesinden gelir. Ünlü gövdeler ㄹ (갈), ünsüz gövdeler 을 (읽을) alır; ㄹ gövdeleri bir şey eklemez (만들), ㄷ düzensizlerde ㄷ, ㄹ olur (물을). 것 ile 없이 ayrı yazılır. Tarafsız -(으)ㄹ 필요 없이'ye göre konuşma diline yakın ve seridir. \"멀리 갈 것 없이 여기서 먹자.\" (Uzağa gitmeye gerek yok, burada yiyelim.) \"망설일 것 없이 신청하세요.\" (Tereddüt etmeyin, hemen başvurun.)",
+  "mw": [
+   "고민하- ünlüyle biter, bu yüzden gelecek sıfat-fiil ㄹ'dir (고민할); 을 yalnızca ünsüzle biten gövdelerden sonra kullanılır.",
+   "열다 bir ㄹ gövdesidir: kendi ㄹ'si zaten gelecek sıfat-fiil işlevi görür, bu yüzden 을 eklenmez: 열 것 없이.",
+   "Kalıp gelecek sıfat-fiil -(으)ㄹ ister; 망설이는 (şimdiki sıfat-fiil) “gerek yok” anlamını kaybeder. 망설일 것 없이 kullanın."
+  ],
+  "ow": {
+   "기다리을 것 없이": "기다리- ünlüyle biter, bu yüzden bağlayıcı ünlüyle 을 yanlıştır; sıfat-fiil 기다릴'e kısalır.",
+   "기다리 것 없이": "Yalın gövdeyi 것 adının önünde bırakır; sıfat-fiil eki şarttır, burada ㄹ: 기다릴 것 없이.",
+   "기다린 것 없이": "기다린 geçmiş sıfat-fiildir; “gerek yok” kalıbı yalnızca gelecek -(으)ㄹ alır: 기다릴.",
+   "묻을 것 없이": "묻다'nın (sormak) ㄷ düzensizliğini yok sayar; 을 önünde ㄷ, ㄹ olmalıdır: 물을 것 없이.",
+   "묻 것 없이": "것'in önünde sıfat-fiil eki olmayan yalın gövde; 묻다 ㄷ→ㄹ ile gelecek biçim ister: 물을.",
+   "물은 것 없이": "물은, 묻다'nın geçmiş sıfat-fiilidir; kalıp gelecek sıfat-fiil ister, yani 물을 것 없이.",
+   "읽 것 없이": "읽- ünsüzle biter ve gövde sıfat-fiil eki olmadan 것'in önünde duramaz; 읽을 kullanın.",
+   "읽은 것 없이": "읽은 tamamlanmış bir eylemi (geçmiş sıfat-fiil) gösterir, bu da “gerek yok” kalıbıyla çelişir; 읽을 kullanın.",
+   "읽기 것 없이": "Adlaştırıcı 기, bağımlı ad 것'i niteleyemez; yalnızca gelecek sıfat-fiil 을 niteleyebilir: 읽을 것 없이.",
+   "찾아가을 것 없이": "찾아가- ünlüyle biter, bu yüzden 을 eklenemez; gelecek biçim 찾아갈'e kısalır.",
+   "찾아간 것 없이": "찾아간 geçmiş sıfat-fiildir (“gitmiş olan”); yapı gelecek 찾아갈 ister.",
+   "찾아가기 것 없이": "Adlaştırıcı 기'yi 것'in önünde kullanmak dil bilgisine aykırıdır; 것'in önüne sıfat-fiil gelmelidir: 찾아갈.",
+   "설명하을 것 없이": "하다 fiilleri 하- ünlüsüyle biter, bu yüzden sıfat-fiil ㄹ'dir (할), asla 하을 değil: 설명할 것 없이.",
+   "설명한 것 없이": "설명한 geçmiş sıfat-fiildir; “açıklamaya gerek yok” anlamını veremez, bunun için 설명할 gerekir.",
+   "설명하기 것 없이": "기 fiili ada çevirir ve 것'in önünde duramaz; doğru sıfat-fiil 할'dir: 설명할 것 없이.",
+   "만들을 것 없이": "만들다 bir ㄹ gövdesidir, bu yüzden 을 asla eklenmez; gövdenin ㄹ'si zaten sıfat-fiil işlevi görür: 만들 것 없이.",
+   "만드 것 없이": "Burada gelecek sıfat-fiilin kendisi olan gövde ㄹ'sini düşürür; biçim 만들 olarak kalmalıdır.",
+   "만든 것 없이": "만든 geçmiş sıfat-fiildir (“yapılmış”); kalıp gelecek biçim ister, 만들다 için bu 만들'dir."
+  }
+ },
+ "even-if-neun-han-i-itdeorado": {
+  "t": "-는 한이 있더라도 – gerekirse ... pahasına bile",
+  "x": "-는 한이 있더라도 / -는 한이 있어도 kararlı bir irade gösterir: konuşan, hedefinden vazgeçmektense aşırı, istenmeyen bir sonucu göze alır; ardından çoğunlukla -겠다, -(으)ㄹ 것이다ya da bir emir gelir. Yalnızca eylem fiilleri ve her zaman şimdiki 는 kullanılır (ㄹ gövdeleri ㄹ'yi düşürür: 빌다 → 비는); geçmiş ya da gelecek sıfat-fiil yoktur ve 한 이 alır. Yalın -더라도 her koşulu kabul eder; bu kalıp fedakârlığı vurgular. \"굶는 한이 있더라도 포기하지 않겠다.\" (Aç kalmak pahasına bile vazgeçmeyeceğim.) \"손해를 보는 한이 있어도 약속은 지킨다.\" (Zarar etsem de sözümü tutarım.)",
+  "mw": [
+   "Kalıp fiilde şimdiki sıfat-fiil 는'u sabitler; geçmiş sıfat-fiil (새운) 한이 있더라도'dan önce gelemez: 새우는.",
+   "팔다 bir ㄹ gövdesidir, bu yüzden ㄹ 는 önünde düşer: 파는 한이 있더라도. ㄹ'yi korumak (팔는) dil bilgisine aykırıdır.",
+   "한이 있다'dan sonra bir karşıtlık eki (-더라도/-어도) gelmelidir; koşul eki -(으)면 “olsa bile” kararlılığını bozar."
+  ],
+  "ow": {
+   "굶은 한이 있더라도": "굶은 geçmiş sıfat-fiildir; bu kalıp zaman ne olursa olsun yalnızca şimdiki 는 alır: 굶는.",
+   "굶을 한이 있더라도": "Fedakârlık ileride olsa bile, gelecek 을 bu sabit kalıpta 는'un yerini alamaz: 굶는.",
+   "굶는 한을 있더라도": "한, 있다'nın öznesidir, bu yüzden nesne eki 을 değil 이 alır: 굶는 한이 있더라도.",
+   "본 한이 있어도": "본 geçmiştir (“görmüş, çekmiş”); sabit ifade şimdiki 보는 한이 있어도 ister.",
+   "보은 한이 있어도": "보- ünlüyle biter; sıfat-fiil 는'dur (보는) ve ünlüden sonra 은 asla gelemez.",
+   "보는 한이 있으니": "-(으)니 yan tümceyi neden yapar (“zarar ettiğim için”), kararlılığın istediği karşıtlık anlamını vermez.",
+   "잃은 한이 있더라도": "잃은 geçmiş bir olayı gösterir; kalıp yalnızca şimdiki sıfat-fiilli 잃는'ya izin verir.",
+   "잃을 한이 있더라도": "Gelecek sıfat-fiil 을 bu ifadede kullanılmaz; 잃는 한이 있더라도 olmalıdır.",
+   "잃는 한이 없더라도": "한이 없다 “sınır yok” demektir, bu yüzden 없더라도 bir fedakârlığı göze alma anlamını yok eder.",
+   "빌는 한이 있더라도": "빌다 bir ㄹ gövdesidir; ㄹ'si 는 önünde düşmelidir ve 비는 verir, 빌는 değil.",
+   "빌은 한이 있더라도": "ㄹ gövdesine 은 ekler, bu asla mümkün değildir ve boşluk zaten şimdiki 는 ister: 비는.",
+   "빈 한이 있더라도": "빈, 빌다'nın geçmiş sıfat-fiilidir (“boş” anlamı da vardır); kalıp şimdiki 비는 ister.",
+   "포기한 한이 있어도": "포기한 geçmiştir; sabit biçim gelecekteki fedakârlık için bile şimdiki 포기하는 kullanır.",
+   "포기할 한이 있어도": "포기할 gelecek sıfat-fiil kullanır, bu ifade buna izin vermez: 포기하는.",
+   "포기하는 한에 있어도": "한 이 ile işaretlenen özne olmalıdır; yer eki 에 “sınırın içinde olmak” anlamı verir ve burada anlamsızdır.",
+   "싸운 한이 있어도": "싸운 geçmiştir (“dövüşmüş”); 한이 있어도 kalıbına yalnızca şimdiki 싸우는 uyar.",
+   "싸우은 한이 있어도": "싸우- ünlüyle biter, bu yüzden 은 eklenemez; eylem fiili 는 ister: 싸우는.",
+   "싸우는 한이 있으면": "-(으)면 sade bir koşul kurar (“tek başıma dövüşürsem ortaya çıkarırım”); kararlılık 있어도 ister."
+  }
+ },
+ "as-soon-as-eumyeonseo-dosi": {
+  "t": "-(으)ㅁ과 동시에 / -는 동시에 – ile aynı anda",
+  "x": "-(으)ㅁ과 동시에 ve -는 동시에, aynı anda olan iki olayı ya da biri olur olmaz gerçekleşen diğerini bağlar. ㅁ biçimi adlaştırır: ünlü gövdeler ㅁ (열림), ünsüz gövdeler 음 (받음) alır, ㄹ gövdeleri ㄹ'nin altına ㅁ ekler (알다 → 앎); ardından 과 gelir. Adlar 과/와'yı doğrudan alır (졸업과 동시에). -는 동시에 aynı anda taşınan iki rolü de anlatabilir; sıfat ve 이다'dan sonra -(으)ㄴ gelir. İkisi de resmîdir; günlük “olur olmaz” -자마자'dır. \"신호를 받음과 동시에 작동했다.\" (Sinyal alınır alınmaz çalıştı.) \"그는 작가인 동시에 교수이다.\" (O hem yazar hem profesör.)",
+  "mw": [
+   "오르- ünlüyle biter, bu yüzden adlaştırıcı ㅁ'dir (오름); 음 yalnızca ünsüzle biten gövdeler içindir: 오름과 동시에.",
+   "과 bir sıfat-fiilden değil addan sonra gelmelidir: adlaştırılmış 도착함과 동시에 kullanın ya da 과'yı atıp 도착하는 동시에 deyin.",
+   "열다 bir ㄹ gövdesidir: ㄹ kalır ve altına ㅁ eklenir (엶); ㄹ'den sonra 음 kullanılmaz, bu yüzden 열음 yanlıştır."
+  ],
+  "ow": {
+   "열리음과 동시에": "열리- ünlüyle biter, bu yüzden adlaştırıcı 음 değil ㅁ'dir; biçim 열림'dir.",
+   "열리는과 동시에": "열리는 bir sıfat-fiildir ve 과 sıfat-fiile eklenemez; 열림과 kullanın ya da 과'sız 열리는 동시에 deyin.",
+   "열린과 동시에": "열린 geçmiş sıfat-fiildir; 과, önünde adlaştırılmış 열림 ister.",
+   "누르은 동시에": "누르- ünlüyle biter, bu yüzden 은 imkânsızdır ve eylem fiili burada şimdiki 는 ister: 누르는.",
+   "누를 동시에": "Gelecek sıfat-fiil ㄹ ileride bir olay düşündürür; 동시에 ile eşzamanlılık 누르는 ister.",
+   "누르다 동시에": "Sözlük biçimi 누르다, 동시 adını niteleyemez; sıfat-fiil gerekir: 누르는.",
+   "받는과 동시에": "Bir sıfat-fiili (받는) 과 ekiyle birleştirir; 과, adlaştırılmış 받음 ister.",
+   "받과 동시에": "과'yı yalın 받- gövdesine ekler; fiil önce 받음 olarak adlaştırılmalıdır.",
+   "받음와 동시에": "받음 ㅁ ünsüzüyle biter, bu yüzden ek 과'dır; 와 yalnızca ünlüden sonra kullanılır.",
+   "체결하음과 동시에": "하- ünlüyle biter, bu yüzden adlaştırıcı ㅁ'dir (체결함), 음 değil.",
+   "체결함와 동시에": "체결함 ㅁ ünsüzüyle biter, bu yüzden 과 alır; ünsüzden sonra 와 dil bilgisine aykırıdır.",
+   "체결하는과 동시에": "과, 체결하는 sıfat-fiilinden sonra gelemez; ya adlaştırın (체결함과) ya da 과'yı atın (체결하는 동시에).",
+   "아는과 동시에": "아는 알다'nın sıfat-fiilidir; 과 ad biçimi ister, burada ㄹ gövdesinin adlaştırması 앎'dır.",
+   "앓음과 동시에": "앓음 “hasta olmak” anlamındaki 앓다'dan gelir, farklı bir fiildir; “gerçeği öğrenmek” için 알다'dan 앎 gerekir.",
+   "알기과 동시에": "Bu kalıp adlaştırıcı -(으)ㅁ kullanır, 기 değil; ayrıca 기 ünlüyle biter ve 와 alırdı.",
+   "열는 동시에": "열다 bir ㄹ gövdesidir, bu yüzden ㄹ 는 önünde düşmelidir: 여는 동시에.",
+   "열은 동시에": "ㄹ gövdeleri asla 은 almaz ve 동시에 ile eylem şimdiki 는 ister: 여는.",
+   "연다 동시에": "연다 bitmiş bir tümce biçimidir ve 동시 adını niteleyemez; sıfat-fiil 여는 kullanın."
+  }
+ },
+ "as-expected-eumjikhaeseo": {
+  "t": "-(으)ㄹ 만하다 / -(으)ㄹ 법하다 – yapmaya değer / muhtemelen",
+  "x": "-(으)ㄹ 만하다, bir şeyin yapmaya değer ya da yeterince iyi olduğunu (읽을 만하다, 살 만하다) söyler, ayrıca bir tepkiyi haklı da sayabilir. -(으)ㄹ 법하다, bir olayın ya da tepkinin durum göz önüne alındığında olası ya da doğal olduğunu söyler; çoğu kez -(으)ㄹ 법도 하다 olur. İkisi de gelecek sıfat-fiil ister: ünlülerden sonra ㄹ, ünsüzlerden sonra 을, ㄹ gövdelerinde fazladan bir şey yok (울 법하다), ㄷ düzensizlerde ㄷ→ㄹ (들을 만하다). İkisi de 는 ya da geçmiş ㄴ almaz. \"이 영화는 볼 만하다.\" (Bu film izlemeye değer.) \"그런 일이면 화낼 법하다.\" (Böyle bir şeye herkes kızar.)",
+  "mw": [
+   "만하다 gelecek sıfat-fiil -(으)ㄹ'den sonra gelmelidir; şimdiki sıfat-fiil 는 (읽는) yanlıştır: 읽을 만하다.",
+   "놀라- ünlüyle biter, bu yüzden gelecek sıfat-fiil ㄹ'dir (놀랄); 을 yalnızca ünsüzle biten gövdelerden sonra kullanılır.",
+   "듣다 ㄷ düzensizdir: ünlüden önce ㄷ, ㄹ olur, bu yüzden biçim 들을 만하다'dır, 듣을 만하다 değil."
+  ],
+  "ow": {
+   "읽는 만하다": "Şimdiki sıfat-fiil 는'u kullanır; 만하다 her zaman gelecek -(으)ㄹ'den sonra gelir: 읽을 만하다.",
+   "읽 만하다": "Sıfat-fiil eki olmayan yalın gövde; ünsüzle biten 읽- 만하다'dan önce 을 ister.",
+   "읽은 만하다": "읽은 geçmiş sıfat-fiildir; 만하다 onu alamaz, bu yüzden biçim 읽을 olmalıdır.",
+   "내을 법하다": "내- ünlüyle biter, bu yüzden 을 yanlıştır; gelecek sıfat-fiil 낼'e kısalır.",
+   "낸 법하다": "낸 geçmiştir (“kızmış olan”); 법하다 yalnızca gelecek 낼 ile birleşir.",
+   "내는 법하다": "법하다'dan önce şimdiki sıfat-fiil 는 dil bilgisine aykırıdır (내는 법이다 farklı bir kalıptır); 낼 kullanın.",
+   "듣을 만하다": "듣다'nın ㄷ düzensizliğini yok sayar; 을 önünde ㄷ, ㄹ olmalıdır: 들을.",
+   "듣는 만하다": "Hem sıfat-fiil hem gövde yanlıştır: 만하다 gelecek 을 ister ve 듣- o zaman 들- olur: 들을.",
+   "들 만하다": "들, 들다'dan (kaldırmak, girmek) gelir, farklı bir fiildir; “dinlemeye değer” için 듣다'dan 들을 gerekir.",
+   "울을 법하다": "울다 bir ㄹ gövdesidir, bu yüzden 을 asla eklenmez; ㄹ'si zaten gelecek biçimi gösterir: 울.",
+   "운 법하다": "운, 울다'nın geçmiş sıfat-fiilidir; 법하다 gelecek biçim ister, bu da 울'dur.",
+   "우는 법하다": "우는 şimdiki sıfat-fiildir (ㄹ, 는 önünde düşmüş); 법하다 gelecek 울 ister.",
+   "가 보을 만하다": "-아 보다'daki 보- ünlüyle biter, bu yüzden sıfat-fiil ㄹ'dir (볼), asla 보을 değil.",
+   "가 본 만하다": "가 본 “gidip denemiş” (geçmiş) demektir; 만하다 ile tavsiye için 가 볼 gerekir.",
+   "가 보는 만하다": "Şimdiki 는, 만하다'dan önce gelemez; yardımcı fiil 보다 gelecek biçimi alır: 가 볼.",
+   "지치을 법하다": "지치- ünlüyle biter, bu yüzden arkasına 을 gelemez; gelecek biçim 지칠'dir.",
+   "지친 법하다": "지친, bitmiş bir durumu anlatır; 법하다 gelecek 지칠 ister.",
+   "지치는 법하다": "Şimdiki sıfat-fiil 지치는 법하다 ile birleşmez; yalnızca 지칠 birleşir."
+  }
+ },
+ "no-matter-geot-eul-gamanhaeseo": {
+  "t": "-(으)ㄴ/는 것을 감안하면 – göz önüne alındığında",
+  "x": "Şimdiki zamandaki eylem fiiline -는 것을 감안하면, sıfatlara ve tamamlanmış eylemlere -(으)ㄴ 것을 감안하면, adlardan sonra 인 것을 eklenir. 감안하다 (hesaba katmak) geçişlidir, bu yüzden 것 yan tümcesi 을 alır, asla 이 ya da 에 almaz. Ana tümce, olgunun makul kıldığı bir yargı verir. -(으)니까'ya göre daha resmîdir ve yalnızca neden vermek yerine bir olguyu tartar. \"비용이 높은 것을 감안하면 무리다.\" (Yüksek maliyet göz önüne alındığında fazla.) \"경험이 적은 것을 감안하면 잘했다.\" (Tecrübesizliği göz önüne alınırsa iyi yaptı.)",
+  "mw": [
+   "감안하다 geçişli bir fiildir, bu yüzden 것 yan tümcesi özne eki 이'yi değil nesne eki 을'ı (것을) taşımalıdır.",
+   "부족하다 bir sıfattır; sıfatlar -(으)ㄴ sıfat-fiilini alır, bu yüzden eylem fiili biçimi 부족하는 değil 부족한 것을 yazılır.",
+   "멀다 bir ㄹ sıfat gövdesidir: ㄹ -ㄴ önünde düşer ve 으 eklenmez, bu yüzden sıfat-fiil 먼'dir, 멀은 değil."
+  ],
+  "ow": {
+   "부족하는 것을 감안하면": "부족하다 bir sıfattır ve sıfatlar eylem fiili sıfat-fiili -는'u asla almaz; doğru sıfat-fiil 부족한'dir.",
+   "부족한 것이 감안하면": "감안하다 geçişlidir, bu yüzden yan tümce onun nesnesi olarak 을 almalıdır; özne eki 이 fiili nesnesiz bırakır.",
+   "부족한 것을 감안하으면": "감안하- ünlüyle biter, bu yüzden koşul eki doğrudan -면'dir (감안하면); 으 yalnızca ünsüz gövdelerden sonra eklenir.",
+   "올르는 것을 감안하면": "르-düzensizliğinde 올ㄹ ikilemesi yalnızca 아/어 önünde olur (올라); -는 önünde gövde 오르- kalır ve 오르는 verir.",
+   "오르는 것에 감안하면": "감안하다 doğrudan nesneyi 을/를 ile alır, yer-yön eki 에 ile değil; bu yüzden burada 것에 yanlış ektir.",
+   "오르는 걸을 감안하면": "걸 zaten 것을'ın kısaltmasıdır; arkasına bir 을 daha eklemek (걸을) nesneyi iki kez işaretler.",
+   "늦어지은 것을 감안하면": "늦어지- ünlüyle biter, bu yüzden geçmiş sıfat-fiil yalın -ㄴ'dir (늦어진); -은 yalnızca ünsüz gövdeler içindir.",
+   "늦어졌는 것을 감안하면": "Standart Korece, 것'ten önce geçmiş gövde 졌-'e -는 eklemez; tamamlanmış biçim 늦어진 것'tir.",
+   "늦어진 것으로 감안하면": "감안하다 nesnesinin 을 ile işaretlenmesini ister; 것으로 (olarak/ile) yanlış bir durum ilişkisi verir.",
+   "멀은 것을 감안하면": "멀다 bir ㄹ gövdesidir: ㄹ -ㄴ önünde düşer ve 으 eklenmez, bu yüzden sıfat-fiil 먼'dir, 멀은 değil.",
+   "멀는 것을 감안하면": "멀다 bir sıfattır, bu yüzden -는 yanlıştır; ayrıca ㄹ, ㄴ önünde düşerdi. Doğru sıfat-fiil 먼'dir.",
+   "먼 것를 감안하면": "것 ㅅ ünsüzüyle biter, bu yüzden 을 alır, 를 değil; 를 yalnızca ünlüyle biten adlara eklenir.",
+   "적는 것을 감안하면": "적는, 적다'nın (yazmak) eylem fiili sıfat-fiilidir; “az” anlamındaki sıfat için biçim 적은'dür.",
+   "적음 것을 감안하면": "것'ten önce sıfat-fiil gerekir (적은); adlaştırıcı -음 başka bir adı niteleyemez.",
+   "적은 것을 감안하다면": "Eylem fiilinde varsayım biçimi -ㄴ다면'dir (감안한다면); 감안하다면 iyi kurulmuş bir fiil biçimi değildir.",
+   "신입이는 것을 감안하면": "Kopula 이다 sıfat-fiili -ㄴ (인) alır, -는 değil; 신입이는 geçerli bir biçim değildir.",
+   "신입한 것을 감안하면": "신입 bir addır, 하다 fiili değildir, bu yüzden kopula gerekir: 신입인 것, 신입한 것 değil.",
+   "신입인 것에 감안하면": "Burada 것 yan tümcesi 감안하다'nın nesnesidir ve 을 almalıdır; 에 eki 감안하다 ile kullanılmaz."
+  }
+ },
+ "provided-that-eul-garyeodamyeon": {
+  "t": "-는 한 ve -(으)ㄴ/는 이상 – olduğu sürece ve madem",
+  "x": "-는 한 sürmekte olan bir koşul ya da sınır koyar: eylem fiili ya da 있다/없다 + -는 한, geçmiş ya da gelecek sıfat-fiil yok; 없는 한 çoğu kez “olmadıkça” anlamına gelir. -(으)ㄴ/는 이상 bir olguyu kesinleşmiş sayar ve yükümlülük ya da kaçınılmaz sonuç çıkarır: geçmiş eylemde -(으)ㄴ 이상, sıfatta -(으)ㄴ 이상, adda 인 이상. -(으)니까'dan farklı olarak 이상, öncülün seçenek bırakmadığını vurgular. \"시간이 허락하는 한 돕겠다.\" (Zaman elverdiği sürece yardım ederim.) \"약속한 이상 지켜야 한다.\" (Söz verdiğine göre tutmalısın.)",
+  "mw": [
+   "허락하다 ünlü gövdelidir ve 한 şimdiki sıfat-fiil -는 ister; ünlü gövdeden sonra 은 eklemek (허락하은) imkânsızdır.",
+   "이미 ile sözleşme zaten imzalanmıştır, bu yüzden 이상 geçmiş sıfat-fiil ister: 체결한 이상, şimdiki 체결하는 이상 değil.",
+   "Addan sonra kopula 이다 sıfat-fiil 인 olur (학생인 이상); 이는 이다'nın geçerli bir sıfat-fiil biçimi değildir."
+  ],
+  "ow": {
+   "허락하은 한": "허락하- ünlüyle biter, bu yüzden arkasına 은 gelemez; üstelik 한 şimdiki sıfat-fiil -는 ister (허락하는 한).",
+   "허락한 한": "한 (olduğu sürece) sürmekte olan bir koşulu ifade eder ve yalnızca -는 alır; geçmiş sıfat-fiil 허락한, 한'dan önce kullanılmaz.",
+   "허락할 한": "Gelecek sıfat-fiil -ㄹ, “olduğu sürece” anlamındaki 한 ile birleşmez; yalnızca 허락하는 한 mümkündür.",
+   "없은 한": "없다 sıfat-fiillerde fiil gibi davranır ve -는 alır (없는); 없은 standart bir biçim değildir.",
+   "없을 한": "Koşul olarak 한 yalnızca şimdiki sıfat-fiil alır, bu yüzden doğrusu 없는 한'dır (olmadıkça), gelecek 없을 değil.",
+   "없던 한": "Geriye dönük -던, koşul 한'dan önce gelemez; “olmadıkça” için sabit kalıp 없는 한'dır.",
+   "체결하은 이상": "체결하- ünlü gövdelidir, bu yüzden geçmiş sıfat-fiil -ㄴ'dir (체결한); 은 yalnızca ünsüz gövdelerden sonra kullanılır.",
+   "체결했은 이상": "Sıfat-fiillerde geçmiş zamanı -(으)ㄴ'in kendisi gösterir; 했 ile 은 üst üste gelmez (했은), dil bilgisine aykırıdır.",
+   "체결할 이상": "이상 (madem) kesinleşmiş bir olgu ister; henüz yapılmamış gelecek sıfat-fiil -ㄹ, 이미 ile çelişir.",
+   "복용하은 한": "복용하- ünlüyle biter, bu yüzden -은 imkânsızdır; 꾸준히 ile süregiden koşul 복용하는 한 ister.",
+   "복용했는 한": "-는, geçmiş eki 했'ten sonra sıfat-fiilde gelemez ve 한 zaten geçmiş zaman almaz.",
+   "복용할 한": "Olduğu sürece anlamındaki 한 yalnızca -는 ile birleşir; 복용할 한 mümkün bir birleşim değildir.",
+   "이는 이상": "Kopula 이다 sıfat-fiilini -ㄴ (인) ile kurar, yani 학생인 이상; -는 이다'ya eklenmez.",
+   "이은 이상": "이- ünlü gövdedir, bu yüzden sıfat-fiil 인'e kısalan -ㄴ'dir; 이은, 이다'nın bir biçimi değildir.",
+   "일 이상": "Gelecek 일 bir varsayımı gösterir, ama 이상 zaten doğru olan bir olgu ister: 학생인 이상.",
+   "확실하는 이상": "확실하다 bir sıfattır ve sıfatlar eylem sıfat-fiili -는'u değil -(으)ㄴ'ı alır: 확실한 이상.",
+   "확실하은 이상": "확실하- ünlüyle biter, bu yüzden sıfat sıfat-fiili -ㄴ'dir (확실한); ünlüden sonra 은 imkânsızdır.",
+   "확실할 이상": "이상 kesinleşmiş bir öncül ister; gelecek 확실할 kanıtı yalnızca varsayılmış gibi sunar."
+  }
+ },
+ "although-neun-iiriman": {
+  "t": "-는데도 / -(으)ㅁ에도 (불구하고) – rağmen, -e karşın",
+  "x": "Fiiller -는데도, sıfatlar -(으)ㄴ데도, geçmiş -았/었는데도, adlar 인데도 alır; vurgu için 불구하고 gelebilir. Ek tek sözcük yazılır (오는데도). Yazılı değişkesi -(으)ㅁ ile adlaştırır (geçmiş 았/었음) ve 에도 ekler: 충분함에도, 경고했음에도. Yalnızca karşıtlık belirten -지만'dan farklı olarak ikisi de sonucun beklentiye aykırı gerçekleştiğini vurgular. \"비가 오는데도 불구하고 진행했다.\" (Yağmura rağmen devam ettiler.) \"경고했음에도 반복되었다.\" (Uyarılara rağmen yine oldu.)",
+  "mw": [
+   "오다 ünlü gövdeli bir eylem fiilidir, bu yüzden -는데도 alır (오는데도); 은 ünlü gövdeden sonra gelemez.",
+   "Karşıtlık 도 ister: -(으)ㅁ에도 (불구하고). 도 olmadan 경고했음에 불구하고 dil bilgisine aykırıdır.",
+   "멀다 bir ㄹ sıfat gövdesidir, bu yüzden ㄹ -ㄴ데 önünde düşer: 먼데도, 멀은데도 değil."
+  ],
+  "ow": {
+   "오은데도 불구하고": "오- ünlüyle biter ve 오다 eylem fiilidir, bu yüzden biçim 오는데도'dur; -은데 ünsüz gövdeli sıfatlar içindir.",
+   "오는데 불구하고": "불구하고 öncesinde karşıtlık 도 ister (오는데도 불구하고); yalın -는데 ardından 불구하고 gelemez.",
+   "오는대도 불구하고": "-는대도, -는다고 해도'nun (dese bile) kısaltmasıdır, buraya uymayan söylentiye dayalı bir karşıtlıktır.",
+   "불리하는데도 불구하고": "불리하다 bir sıfattır, bu yüzden -ㄴ데도 (불리한데도) alır, eylem fiili eki -는데도 değil.",
+   "불리하은데도 불구하고": "불리하- ünlü gövdesinden sonra yalnızca -ㄴ eklenir (불리한데도); 은 eklemek dil bilgisine aykırıdır.",
+   "불리함에 불구하고": "Ad biçimi, 불구하고'dan önce 에 değil 에도 ister: 불리함에도 불구하고. 도 olmadan dil bilgisine aykırıdır.",
+   "경고했는에도": "에도 bir ada eklenmelidir; sıfat-fiil eki -는 parçacık taşıyamaz. 경고했음에도 kullanın.",
+   "경고했음에서": "에서 (-de/-den) karşıtlık anlamı vermez; “rağmen” kalıbı adlaştırılmış biçimden sonra 에도 ister.",
+   "경고했음을도": "Nesne eki 을 ile 도 (음을도) karşıtlık biçimi değildir; kalıp -음에도'dur.",
+   "충분하음에도": "충분하- ünlü gövdelidir, bu yüzden adlaştırıcı -ㅁ'dir (충분함); 으 yalnızca ünsüzlerden sonra eklenir.",
+   "충분한에도": "충분한 bir sıfat-fiildir, ad değil; 에도 adlaştırılmış 충분함 ister.",
+   "충분했에도": "Geçmiş gövde 했-, parçacıktan önce -음 ile adlaştırılmalıdır: 충분했음에도.",
+   "지불했은에도": "은 bir sıfat-fiil ekidir, adlaştırıcı değil; geçmiş gövdeden sonra ad biçimi 지불했음'dir.",
+   "지불했음에는": "에는 yer-durum ya da konu ekidir (-e gelince, -de); “rağmen” için 지불했음에도 gerekir.",
+   "지불했슴에도": "슴, eski ve standart dışı bir yazımdır; 았/었'ten sonra standart adlaştırıcı 음'dir (지불했음).",
+   "멀은데도 불구하고": "멀다 bir ㄹ sıfat gövdesidir: ㄹ -ㄴ önünde düşer ve 으 eklenmez, bu yüzden 먼데도 olur.",
+   "멀는데도 불구하고": "멀다 bir sıfattır, bu yüzden -는데도 yanlış ektir; -ㄴ데도 ile ㄹ düşer: 먼데도.",
+   "멀음에도 불구하고": "ㄹ gövdeleri -ㅁ ile adlaşır ve son ㄹ'ye kaynaşır (멂), bu yüzden 멀음 yanlıştır."
+  }
+ },
+ "reflecting-eum-eul-banyeonghayeo": {
+  "t": "-(으)ㅁ을 반영하여 / -(으)ㅁ에 비추어 – yansıtarak / ışığında",
+  "x": "Yan tümceyi -(으)ㅁ ile adlaştırın: ünsüz gövdelerden sonra -음 (많음, 있음, 했음), ünlü ve ㄹ gövdelerinden sonra -ㅁ (부족함, 다름, 만듦). Olgu bir kararı şekillendiriyorsa 을 반영하여, bir yargının kanıtıysa 에 비추어 ekleyin. 반영하다 geçişlidir (을), 비추어 ise her zaman 에 alır. İkisi de resmî yazı dilidir; konuşmada -는 것을 고려해서 tercih edilir. \"수요가 증가했음을 반영하여 수정했다.\" (Talep artışını yansıtarak revize ettik.) \"자료가 부족함에 비추어 잠정적이다.\" (Veri azlığı ışığında geçicidir.)",
+  "mw": [
+   "반영하다 geçişli bir fiildir, bu yüzden adlaştırılmış yan tümce nesne eki 을 ister: 증가했음을 반영하여, 음에 değil.",
+   "부족하- ünlüyle biter, bu yüzden adlaştırıcı yalnızca -ㅁ'dir: 부족함. 으 yalnızca ünsüz gövdelerden sonra eklenir.",
+   "다르다 ünlü gövdesi 다르-'ye sahiptir, bu yüzden 다름 olarak adlaşır; 다르음 ünlüden sonra yanlışlıkla 으 ekler."
+  ],
+  "ow": {
+   "증가했음에 반영하여": "반영하다 geçişlidir ve nesne eki 을 ister; 에 onu nesnesiz bırakır.",
+   "증가했슴을 반영하여": "슴, adlaştırıcının standart dışı yazımıdır; 았/었'ten sonra standart biçim 음'dir (증가했음).",
+   "증가했은을 반영하여": "은 bir sıfat-fiil ekidir ve 을 alamaz; yan tümce 증가했음 olarak adlaştırılmalıdır.",
+   "올르음을 반영하여": "르-gövdeler ㄹ'yi yalnızca 아/어 önünde ikiler; ad biçimi 오름 ya da geçmiş 올랐음'dir, asla 올르음 değil.",
+   "올랐음을 반영해여": "하여 해'ye kısalır, 해여'ye değil; doğru resmî biçim 반영하여'dir (konuşmada 반영해).",
+   "올랐음이 반영하여": "Özne eki 이 yanlıştır: 반영하다 geçişlidir, bu yüzden ad biçimi 을 almalıdır.",
+   "부족하음에 비추어": "부족하- ünlü gövdelidir, bu yüzden yalnızca -ㅁ ile adlaşır (부족함); 으 eklenemez.",
+   "부족함을 비추어": "“Işığında” anlamında 비추다 에 yönetir (N에 비추어); 을 ile “üzerine ışık tutmak” gibi okunur.",
+   "부족함에 비춰어": "비추- + -어 비춰'ye kısalır; 비춰어 gereksiz bir 어 ekler. Tam biçim 비추어'dır.",
+   "많은을 반영하여": "많은 bir sıfat-fiildir ve hâl eki alamaz; adlaştırılmış biçim 많음'dır.",
+   "많음에 반영하여": "Burada yansıtılan başvuru sayısıdır, 반영하다'nın nesnesidir, bu yüzden 많음을 olmalıdır.",
+   "많음을 반영하어": "하다 fiilleri -여 (하여) alır ya da 해'ye kısalır; 하어 반영하다'nın mümkün bir biçimi değildir.",
+   "다르음에 비추어": "다르- ünlüyle biter, bu yüzden yalnızca -ㅁ alır: 다름. 으 yalnızca ünsüz gövdelerden sonra eklenir.",
+   "다른에 비추어": "다른 bir addan önce gelmesi gereken sıfat-fiildir; 에 alamaz. Adlaştırılmış 다름 kullanın.",
+   "다름으로 비추어": "“Işığında” sabit ifadesi N에 비추어'dır; 으로 (aracılığıyla) sabit kalıbı bozar.",
+   "커지고 있음에 반영하여": "Karar büyümeyi yansıtır, bu yüzden büyüme 반영하다'nın nesnesidir ve 에 değil 을 ister.",
+   "커지고 있슴을 반영하여": "있- adlaştırıcı -음 alır (있음); 있슴 1988'de düzeltilmiş eski ve standart dışı bir yazımdır.",
+   "커지고 있는을 반영하여": "있는 bir sıfat-fiil ekidir ve ardından 을 gelemez; önce 있음 olarak adlaştırın."
+  }
+ },
+ "instead-of-eun-chae-ro-neun": {
+  "t": "-(으)ㄴ 채로는 – o durumdayken (olmaz)",
+  "x": "Fiile geçmiş sıfat-fiil -(으)ㄴ, ardından 채로는 eklenir: 신은 채로는, 앉은 채로는; ㄹ gövdeleri ㄹ'yi düşürür (열다 → 연 채로는). Olumsuz: -지 않은 채로는. 채 yalnızca -(으)ㄴ alır, asla -는 ya da -(으)ㄹ almaz. Yalın -(으)ㄴ 채로 bir şeyi bir durumda yapmayı anlatır; konu eki 는 o durumu sınırlayıcı bir koşula çevirir, bu yüzden ardından bir kısıtlama gelir (-(으)ㄹ 수 없다, -(으)면 안 되다). \"문을 연 채로는 잠들 수 없다.\" (Kapı açıkken uyuyamam.) \"신발을 신은 채로는 들어가면 안 된다.\" (Ayakkabıyla içeri girilmez.)",
+  "mw": [
+   "열다 bir ㄹ gövdeli fiildir: ㄹ -ㄴ önünde düşer ve 으 eklenmez, bu yüzden biçim 연 채로는'dur, 열은 değil.",
+   "채 bağımlı addır ve adlaştırıcı değil sıfat-fiil ister: 확인하지 않은 채로는, 않음 değil.",
+   "채, tamamlanmış bir eylemden kalan durumu ifade eder, bu yüzden geçmiş sıfat-fiil 신은 alır, asla gelecek -을 (신을) almaz."
+  ],
+  "ow": {
+   "열은 채로는": "열다 bir ㄹ gövdesidir: ㄹ -ㄴ önünde düşer ve 으 eklenmez, bu yüzden doğru biçim 연'dir.",
+   "열을 채로는": "채, sonuç durumu için geçmiş sıfat-fiil ister; gelecek -을 (열을) 채'den önce gelemez.",
+   "여는 채로는": "Şimdiki sıfat-fiil -는 süren bir eylemi anlatır; 채 tamamlanmış eylem ister, bu yüzden 연 채로는.",
+   "신는 채로는": "채 yalnızca geçmiş sıfat-fiil -(으)ㄴ'den sonra gelir, çünkü bitmiş bir eylemden kalan durumu belirtir: 신은.",
+   "신을 채로는": "Gelecek sıfat-fiil -을 gerçekleşmemiş bir eyleme işaret eder; 채 tamamlanmış biçim 신은 ister.",
+   "신음 채로는": "신음, adlaştırılmış bir biçimdir (ve “inilti” anlamlı bir addır); 채'den önce sıfat-fiil 신은 gerekir.",
+   "확인하지 않는 채로는": "채 şimdiki sıfat-fiil -는 almaz; kontrol edilmemiş durum için 않은 gerekir.",
+   "확인하지 않을 채로는": "Gelecek -을 채'den önce gelemez; yardımcı fiil 않- ile biçim 않은 채로는'dur.",
+   "확인하지 않았은 채로는": "Sıfat-fiil -은 zaten tamamlanmışlığı gösterir, bu yüzden fazladan geçmiş 았 (않았은) dil bilgisine aykırıdır.",
+   "켜은 채로는": "켜- ünlüyle biter, bu yüzden -ㄴ doğrudan eklenir (켠); -은 yalnızca ünsüz gövdeler içindir.",
+   "켜는 채로는": "채, bitmiş bir eylemden kalan durumu gösterir, bu yüzden şimdiki 켜는 değil 켠 gerekir.",
+   "켰은 채로는": "Sıfat-fiillerde geçmiş zaman ikilenmez: tamamlanmışlığı yalnızca -ㄴ verir, bu yüzden 켠, 켰은 değil.",
+   "입력하지 않음 채로는": "않음 bir adlaştırıcı biçimidir; bağımlı ad 채'den önce sıfat-fiil 않은 gelmelidir.",
+   "입력하지 않고 채로는": "-고 bir yan tümce bağlacıdır ve ad niteleyemez; 채 sıfat-fiil 않은 ister.",
+   "입력하지 않던 채로는": "Geriye dönük -던 채'den önce kullanılmaz; ortaya çıkan durum 않은 ile ifade edilir.",
+   "앉는 채로는": "앉다, alınmış duruşu göstermek için 채'den önce -은 (앉은) almalıdır; şimdiki -는 yanlıştır.",
+   "앉을 채로는": "Gelecek 앉을 henüz olmamış bir oturmayı anlatır; 채 tamamlanmış 앉은 ister.",
+   "앉아은 채로는": "Bağlama eki -아'dan sonra sıfat-fiil 은 gelemez; biçim yalnızca 앉은'dır."
+  }
  }
 }

@@ -49,7 +49,15 @@ for (const [tl, id] of [['ko', 'copula-ida'], ['ja', 'desu-identity']]) {
   { const c = clone(KCD); delete c.th[id]; expect(`${tl}: can-do thiếu 1 ngôn ngữ`, runTl(KO, c), false, new RegExp(`cando ${tl}/${id}: cando\\.json thiếu th`)); }
   { const c = clone(KCD); for (const l of Object.keys(c)) for (const k of Object.keys(c[l]).slice(0, Math.ceil(Object.keys(c[l]).length * 0.06))) delete c[l][k]; expect(`${tl}: can-do phủ < 95 %`, runTl(KO, c), false, /cando: độ phủ lo .* < 95 %/); }
 }
+// Bài trung gian đếm vào "mục tiêu đã có nội dung luyện" (lỗi đo 17/12: lo nằm trong content/mediation/*.json, không qua lo-map)
+{ const used = md => { const r = path.join(dir, 'med-report.json'), x = spawnSync('node', ['scripts/content-qa/lkf-check.mjs', '--mediation', md, '--report', r], { encoding: 'utf8' }); return x.status === 0 ? JSON.parse(fs.readFileSync(r, 'utf8')).objectivesUsed : -1; };
+  const e = path.join(dir, 'med-empty'), one = path.join(dir, 'med-one'); fs.mkdirSync(e, { recursive: true }); fs.mkdirSync(one, { recursive: true });
+  const inMap = new Set(Object.values(MAP.items).flatMap(m => Object.values(m).flat()).concat(Object.values(MAP.vocab || {}))), pick = LKF.objectives.find(o => o.skill === 'M' && !inMap.has(o.id));
+  fs.writeFileSync(path.join(one, 'm01.json'), JSON.stringify({ id: 'm01', lo: pick.id }));
+  const n0 = used(e), n1 = used(one), real = used('content/mediation'), uniq = new Set(fs.readdirSync('content/mediation').map(f => JSON.parse(fs.readFileSync(`content/mediation/${f}`, 'utf8')).lo).filter(l => !inMap.has(l))).size;
+  expect('trung gian: 1 bài mới → +1 mục tiêu', { status: n1 === n0 + 1 ? 0 : 1, stdout: '', stderr: `used ${n0} → ${n1}` }, true);
+  expect('trung gian: bài thật đều được đếm', { status: real === n0 + uniq ? 0 : 1, stdout: '', stderr: `used ${n0} + ${uniq} ≠ ${real}` }, true); }
 { const r = spawnSync('node', ['scripts/content-qa/lkf-check.mjs', '--tl', 'xx'], { encoding: 'utf8' }); expect('tl không tồn tại', r, false, /không có content\/target\/xx/); }
 fs.rmSync(dir, { recursive: true, force: true });
 if (bad) { console.log(`✗ lkf test: ${bad} ca sai`); process.exit(1); }
-console.log('✓ lkf test: cổng bắt đủ 25 kiểu hỏng (11 en + 7 theo tl ko + 7 theo tl ja)');
+console.log('✓ lkf test: cổng bắt đủ 25 kiểu hỏng (11 en + 7 theo tl ko + 7 theo tl ja) + 2 ca đếm bài trung gian');

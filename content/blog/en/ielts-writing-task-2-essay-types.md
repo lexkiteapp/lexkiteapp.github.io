@@ -19,6 +19,7 @@ shots: [
   {id: s2, route: '#/dict/opinion', crop: main},
   {id: s3, route: '#/dict/solution', crop: main}
 ]
+publishAt: 2026-12-20T09:47:00+05:30
 ---
 The five IELTS Writing Task 2 essay types are a teaching framework, not an official IELTS list, and the question wording tells you which one you are facing. Opinion questions ask for your view. Discussion questions ask for both views and yours. Advantages-disadvantages questions ask you to weigh benefits against drawbacks. Problem-solution questions ask for causes or problems and answers to them. Two-part questions ask two direct questions, and you must answer both. Identify the type first, and the plan almost writes itself.
 

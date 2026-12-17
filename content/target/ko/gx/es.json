@@ -6135,5 +6135,585 @@
    "칭찬받는직한": "칭찬받는직한 mezcla un modificador de presente con 직한, lo que no es un patrón válido.",
    "칭찬받음직하는": "음직하다 es un adjetivo, así que ante 일 necesita 한, no 하는."
   }
+ },
+ "as-stated-neun-bawa": {
+  "t": "V-는 바 / V-(으)ㄴ 바 – lo que (uno sabe, comprobó, dijo), formal",
+  "x": "바 es un sustantivo dependiente que significa «cosa, asunto»; se escribe siempre tras un espacio y un modificador: -는 para hechos presentes o habituales (아는 바), -(으)ㄴ para los ya completados (조사한 바), -(으)ㄹ para lo que se debe o se hará (어찌할 바를 모르다). Admite partículas como un sustantivo: 바는, 바를, 바에 따르면, 바로는. Es propio del registro formal, oral o escrito; en conversación se usa 것. \"제가 아는 바는 여기까지입니다.\" (Esto es todo lo que sé.) \"조사한 바에 따르면 문제가 없습니다.\" (Según nuestra investigación, no hay problema.)",
+  "mw": [
+   "알다 es un verbo de raíz en ㄹ: la ㄹ cae ante -는, así que el modificador de presente es 아는, no 알는.",
+   "듣다 es irregular en ㄷ: ante -은 la ㄷ pasa a ㄹ, así que el modificador de acción completada es 들은, no 듣은.",
+   "La locución 어찌할 바를 모르다 (no saber qué hacer) exige el modificador prospectivo -(으)ㄹ, no el de presente -는."
+  ],
+  "ow": {
+   "알는 바": "알다 pierde su ㄹ ante -는; conservarla (알는) es un error de raíz. El modificador de presente correcto es 아는.",
+   "알으는 바": "-는 nunca lleva una 으 de enlace, y además 알다 debe perder su ㄹ ante -는; la forma es 아는.",
+   "아는 바를": "El hueco ya va seguido de la partícula de tema 는, así que 바를 acumularía dos partículas (바를는).",
+   "조사하은 바": "Los verbos en 하다 toman solo -ㄴ en el modificador completado (조사한); 으 o 은 se añaden únicamente tras raíces con consonante.",
+   "조사한을 바": "Una partícula de objeto no puede ir entre un modificador y el sustantivo que modifica; 을 va después de 바, no antes.",
+   "조사함 바": "-(으)ㅁ forma un sustantivo y no puede modificar a otro sustantivo; ante 바 solo cabe una terminación modificadora (조사한).",
+   "듣은 바": "Ignora el cambio irregular de ㄷ: ante una terminación que empieza por vocal, 듣다 pasa a 들-, y da 들은.",
+   "들는 바": "La ㄷ solo cambia a ㄹ ante vocal; ante -는 sigue siendo 듣는, y el presente tampoco encajaría con un informe pasado.",
+   "들었은 바": "El marcador de pasado -었- no puede ir seguido del modificador -은; la acción completada se expresa solo con 들은 (o 들었던).",
+   "믿으는 바": "El modificador de presente -는 se une directamente a cualquier raíz verbal, termine o no en consonante; nunca se inserta 으 (믿는).",
+   "믿음 바": "믿음 es un sustantivo (creencia); un sustantivo no puede modificar a 바 sin partícula ni terminación modificadora, así que hace falta 믿는 바.",
+   "믿는을 바": "La partícula de objeto 을 no puede colocarse entre el modificador 믿는 y el sustantivo 바; va después de 바 (바를).",
+   "어찌하을 바": "어찌하다 termina en vocal, así que el modificador prospectivo es -ㄹ (어찌할); -을 es solo para raíces con consonante.",
+   "어찌할을 바": "Una partícula no puede seguir al modificador 어찌할 antes de su sustantivo; el marcador de objeto 를 ya va después de 바.",
+   "어찌함 바": "El nominalizador -(으)ㅁ no puede modificar un sustantivo; la locución exige el modificador prospectivo: 어찌할 바.",
+   "파악되은 바": "되다 tiene raíz vocálica, así que el modificador completado es -ㄴ (된); añadir 은 tras vocal es agramatical.",
+   "파악됀 바": "됀 es una falta ortográfica; 되 + -ㄴ se escribe 된. 돼 es solo la contracción de 되어, que aquí no se usa.",
+   "파악된을 바": "Una partícula de objeto no puede ir entre el modificador 파악된 y 바; el 를 posterior al hueco ya marca el objeto."
+  }
+ },
+ "as-in-neun-bawa-gat-i": {
+  "t": "V-(으)ㄴ/는 바와 같이 – como (ya) se mencionó, como se muestra",
+  "x": "바 (el asunto) + 와 같이 (como) remite al oyente a algo dicho, mostrado o acordado. Usa -(으)ㄴ para lo ya dicho o decidido (말씀드린 바와 같이) y -는 para lo visible o sabido ahora (보시는 바와 같이, 아시는 바와 같이). Aquí 같이 exige siempre 와/과. Es formal: presentaciones, informes, avisos. En conversación suenan más ligeros -(으)ㄴ/는 것처럼 o 아시다시피. \"앞서 말씀드린 바와 같이 일정이 변경되었습니다.\" (Como mencioné antes, el calendario ha cambiado.) \"표에서 보시는 바와 같이 매출이 늘었습니다.\" (Como ven en la tabla, las ventas subieron.)",
+  "mw": [
+   "명시되다 tiene raíz vocálica, así que el modificador completado es 명시된; 은 se añade solo tras raíces con consonante.",
+   "같이 con el sentido de «como» exige antes la partícula comitativa 와/과; 바를 같이 es agramatical.",
+   "앞서 remite a algo ya dicho, así que hace falta el modificador completado -ㄴ (말씀드린), no el prospectivo -ㄹ."
+  ],
+  "ow": {
+   "알으시는 바와 같이": "알다 pierde su ㄹ ante -시- y no se inserta 으 tras una raíz en ㄹ: la raíz honorífica es 아시-.",
+   "알시는 바와 같이": "La ㄹ de 알다 cae ante ㅅ, así que 알시- es incorrecto; la forma honorífica es 아시는.",
+   "아시은 바와 같이": "-시- termina en vocal, así que el modificador es -ㄴ/-는, nunca -은; saber es un estado presente, por eso 아시는.",
+   "말씀드리은 바와 같이": "말씀드리다 tiene raíz vocálica; el modificador completado es -ㄴ simple (말씀드린), no -은.",
+   "말씀드릴 바와 같이": "-(으)ㄹ mira a algo aún no dicho, lo que contradice 앞서 (antes); se usa 말씀드린.",
+   "말씀드린 바와 함께": "와 함께 significa «junto con», no «como»; no puede introducir una referencia a una declaración anterior.",
+   "지적되은 바와 같이": "되다 termina en vocal, así que su modificador completado es 된; añadir 은 da una forma imposible.",
+   "지적됀 바와 같이": "됀 es una falta ortográfica de 된 (되 + -ㄴ); 돼 solo representa 되어, que aquí no interviene.",
+   "지적된 바를 같이": "Con la partícula de objeto 를, 같이 se lee como «juntos» y la oración se rompe; «como» exige 바와 같이.",
+   "듣으신 바와 같이": "듣다 es irregular en ㄷ: ante 으 la ㄷ pasa a ㄹ, y da 들으신, no 듣으신.",
+   "들신 바와 같이": "Tras la raíz irregular 들- (de 듣다) se necesita la 으 de enlace antes de -시-: 들으신.",
+   "들으신 바와 같다": "같다 es una forma final de oración; para modificar la cláusula siguiente hace falta el adverbial 같이.",
+   "읽으은 바와 같이": "Tras una raíz con consonante, el modificador completado es -은 una sola vez (읽은); 으 + 은 duplica la vocal.",
+   "읽은 바에 같이": "같이 con el sentido de «como» lleva 와/과, no el locativo 에; la frase es 읽은 바와 같이.",
+   "읽음 바와 같이": "읽음 es una forma nominal (-음) y no puede modificar a 바; se requiere una terminación modificadora (읽은).",
+   "명시되은 바와 같이": "되다 tiene raíz vocálica, así que toma -ㄴ (명시된); -은 tras raíz vocálica es agramatical.",
+   "명시할 바와 같이": "-(으)ㄹ apunta a algo que aún se ha de especificar, pero el contrato ya lo establece: 명시된.",
+   "명시된 바처럼 같이": "처럼 y 와 같이 significan ambos «como»; apilarlos (바처럼 같이) es redundante y agramatical."
+  }
+ },
+ "about-to-eulrak-malrak": {
+  "t": "V-(으)ㄹ락 말락 하다 – estar a punto de, apenas",
+  "x": "Añade -ㄹ락 a raíces vocálicas (올락), -을락 a raíces con consonante (닿을락); las raíces en ㄹ conservan su ㄹ (들락). Después se añade el fijo 말락 하다; el tiempo y las terminaciones van solo en 하다 (했어요, 할 때). Pinta un estado en el umbral: casi ocurre, o apenas se ve, se oye o se alcanza. Es descriptivo y coloquial. A diferencia de -(으)ㄹ 뻔하다, que dice que algo casi pasó pero no pasó, describe el propio estado límite. \"비가 올락 말락 해요.\" (Parece que va a llover de un momento a otro.) \"손이 닿을락 말락 했어요.\" (Mi mano apenas llegaba.)",
+  "mw": [
+   "나다 tiene raíz vocálica, así que solo se añade ㄹ (날락); 나을락 inserta 을 por error y suena a 낫다 (curarse).",
+   "닿다 termina en consonante, así que la vocal de enlace es obligatoria: 닿을락, no 닿락.",
+   "들다 es una raíz en ㄹ; su propia ㄹ ocupa el lugar de -ㄹ, así que la forma es 들락, sin 을 extra."
+  ],
+  "ow": {
+   "나락 말락": "La terminación es -ㄹ락, así que no se puede omitir la ㄹ tras la raíz vocálica 나-: la forma es 날락.",
+   "날락 마락": "La segunda mitad es la palabra fija 말락 (de 말다); quitarle la ㄹ da una forma inexistente.",
+   "났을락 말락": "El pasado -았- no puede aparecer dentro de -(으)ㄹ락; el tiempo se marca solo en el 하다 final (날락 말락 했어요).",
+   "보이을락 말락": "보이다 termina en vocal, así que -ㄹ락 se une directamente (보일락); 을 se usa solo tras raíces con consonante.",
+   "보였을락 말락": "El tiempo nunca se marca dentro de la parte -ㄹ락; se mantiene 보일락 y el pasado va en 해요/했어요.",
+   "보일락 말을락": "말락 es fijo y nunca lleva 을; solo el primer verbo elige entre -ㄹ락 y -을락.",
+   "들을락 말락": "들다 es una raíz en ㄹ, así que no se añade 을; además 들을 recuerda a 듣다 (escuchar), lo que no tiene sentido con 잠이.",
+   "드락 말락": "Las raíces en ㄹ conservan la ㄹ en esta terminación; quitarla (드락) es incorrecto, la forma es 들락.",
+   "들릴락 말락": "들리다 significa «oírse»; 잠이 necesita 들다 (quedarse dormido), así que cambia el significado: se usa 들락 말락.",
+   "닿락 말락": "닿다 termina en la consonante ㅎ, así que hace falta la vocal de enlace: 닿을락, no 닿락.",
+   "닿을락 말을락": "Solo el primer verbo toma 을 tras consonante; la segunda parte es siempre el fijo 말락.",
+   "닿는락 말락": "El modificador de presente -는 no tiene cabida en este patrón; la terminación es -(으)ㄹ락, que da 닿을락.",
+   "오을락 말락": "오다 tiene raíz vocálica, así que -ㄹ락 se une directamente (올락); -을락 es solo para raíces con consonante.",
+   "왔을락 말락": "El pasado -았- no puede ir dentro de -(으)ㄹ락; el estado límite se muestra con 올락 말락 해요.",
+   "오락 말락": "Falta la ㄹ de la terminación; con raíz vocálica debe ser 올락 (오락 es otra palabra, «entretenimiento»).",
+   "들리을락 말락": "들리다 termina en vocal, así que la forma es 들릴락; insertar 을 tras raíz vocálica es agramatical.",
+   "들릴락 말릴락": "La segunda parte no es una copia del verbo; es siempre 말락, de 말다 (no hacer).",
+   "들렸을락 말락": "El pasado va solo en el 하다 final (들릴락 말락 했어요), nunca dentro de -ㄹ락."
+  }
+ },
+ "as-if-eun-deusi": {
+  "t": "V-는/(으)ㄴ/(으)ㄹ 듯이 – como si, igual que si",
+  "x": "듯이 es un sustantivo dependiente que se escribe tras un modificador: -는 para una acción simultánea (추는 듯이), -(으)ㄴ para una acción completada o un adjetivo en presente (들은, 아픈), -았던 para un estado pasado (없었던), -(으)ㄹ para algo a punto de ocurrir (울 듯이). Describe el modo por comparación, y la comparación puede no ser cierta. No se confunda con la terminación -듯이 unida a la raíz (물 쓰듯 돈을 쓰다, como). -(으)ㄴ/는 것처럼 es el equivalente hablado más sencillo. \"아이는 울 듯이 입술을 깨물었어요.\" (La niña se mordió el labio como si fuera a llorar.) \"그는 다 아는 듯이 웃었어요.\" (Sonrió como si lo supiera todo.)",
+  "mw": [
+   "추다 tiene raíz vocálica y -는 nunca lleva 으, así que el modificador de presente es 추는, no 추으는.",
+   "아프다 es un adjetivo; los adjetivos toman -(으)ㄴ en presente (아픈), no el modificador verbal -는.",
+   "El pasado -었- no puede ir seguido de -은; para un estado pasado se usa el modificador retrospectivo -었던 (없었던)."
+  ],
+  "ow": {
+   "추으는 듯이": "-는 se une directamente a cualquier raíz verbal; nunca se inserta 으 ante él, así que la forma es 추는.",
+   "춘는 듯이": "Mezcla dos modificadores: 춘 ya lleva -ㄴ y añadirle -는 encima es imposible. Se usa 추는.",
+   "추는 듯을": "Aquí 듯이 funciona como adverbial; la partícula de objeto 을 no puede sustituir a 이 para modificar el verbo 흔들었어요.",
+   "알는 듯이": "알다 pierde su ㄹ ante -는, así que el modificador de presente es 아는; 알는 conserva una ㄹ que debe caer.",
+   "알은 듯이": "El modificador pasado de 알다 es 안 (la ㄹ cae ante -ㄴ); 알은 no es una forma estándar.",
+   "아는 듯한": "듯한 es una forma adnominal y debe ir ante un sustantivo; ante el verbo 말했어요 se requiere el adverbial 듯이.",
+   "없었은 듯이": "-었- no puede ir seguido de -은; para un estado pasado se usa -었던 (없었던) o el presente 없는.",
+   "없는던 듯이": "No se pueden apilar dos terminaciones modificadoras (-는 y -던); la forma retrospectiva pasada es 없었던.",
+   "없었던 듯히": "La palabra es 듯이; 듯히 es una falta ortográfica, pues 듯 + 이 nunca pasa a 히.",
+   "아프는 듯이": "아프다 es un adjetivo, así que toma -(으)ㄴ (아픈) en presente; -는 es solo para verbos de acción.",
+   "아플은 듯이": "El prospectivo -ㄹ y el modificador -은 no se pueden combinar; la forma del adjetivo en presente es 아픈.",
+   "아팠은 듯이": "El pasado -았- no puede llevar -은 directamente; el estado pasado sería 아팠던, y el dolor presente 아픈.",
+   "듣은 듯이": "듣다 es irregular en ㄷ: ante -은 la ㄷ pasa a ㄹ, así que el modificador pasado es 들은.",
+   "들는 듯이": "El cambio ㄷ→ㄹ solo ocurre ante vocal; el presente sería 듣는, y 이미 exige de todos modos el pasado 들은.",
+   "들었는 듯이": "-었- no puede ir seguido del modificador -는; haber oído ya se expresa con 들은 듯이.",
+   "떠나을 듯이": "떠나다 tiene raíz vocálica, así que el modificador prospectivo es -ㄹ (떠날), no -을.",
+   "떠날은 듯이": "El prospectivo -ㄹ ya es un modificador completo; añadirle -은 detrás es agramatical.",
+   "떠난을 듯이": "Una partícula no puede ir entre un modificador y 듯이, y 떠난 (ya se fue) choca con 당장이라도."
+  }
+ },
+ "every-time-neun-jokjok": {
+  "t": "V-는 족족 – cada vez que, en cuanto (cada uno)",
+  "x": "족족 es un sustantivo dependiente que se usa solo tras un verbo de acción con el modificador de presente -는, sea cual sea el tiempo de la oración (구운 족족 o 번 족족 son incorrectos): 버는 족족, 굽는 족족. El tiempo se marca en el verbo final. Subraya que a cada caso de la primera acción sigue enseguida la segunda, a menudo con la idea de que no queda ni se guarda nada. -자마자 marca una sola secuencia inmediata; -(으)ㄹ 때마다 dice «cada vez» sin esa urgencia. Se usa al hablar y al escribir. \"돈을 버는 족족 써 버려요.\" (Gasto todo lo que gano.) \"책을 내는 족족 팔려요.\" (Cada libro que publica se vende.)",
+  "mw": [
+   "벌다 es una raíz en ㄹ, así que su ㄹ cae ante -는: la forma correcta es 버는 족족.",
+   "족족 solo admite el modificador de presente -는, incluso para hechos pasados; 구운 debe ser 굽는 (굽다 sigue siendo regular ante -는).",
+   "-는 se une directamente a la raíz vocálica 내-; no se inserta 으, así que la forma es 내는 족족."
+  ],
+  "ow": {
+   "벌는 족족": "벌다 es una raíz en ㄹ y la ㄹ cae ante -는: el modificador es 버는, no 벌는.",
+   "번 족족": "족족 se usa solo tras -는; el modificador pasado 번 no se acepta aunque la historia esté en pasado.",
+   "벌으는 족족": "Nunca se inserta 으 ante -는, y además 벌다 debe perder su ㄹ: la forma es 버는.",
+   "내으는 족족": "내다 termina en vocal y -는 nunca lleva 으; el modificador de presente es simplemente 내는.",
+   "낸는 족족": "Apila el modificador pasado -ㄴ y el de presente -는 en una misma raíz; ante 족족 solo es posible 내는.",
+   "냈는 족족": "El pasado -었- no puede ir seguido del modificador -는; el tiempo se muestra en el verbo final, así que 내는 족족.",
+   "구우는 족족": "굽다 pasa a 구우- solo ante terminaciones vocálicas; ante -는 sigue siendo 굽-, y da 굽는.",
+   "굽으는 족족": "-는 se une directamente a la raíz incluso si termina en consonante; insertar 으 (굽으는) es agramatical.",
+   "구운 족족": "Aunque 구운 es un modificador pasado válido, 족족 solo se combina con -는: 굽는 족족.",
+   "생긴는 족족": "Combina el pasado -ㄴ y el presente -는; la raíz 생기- solo necesita -는 (생기는).",
+   "생기은 족족": "생기다 tiene raíz vocálica, así que -은 es imposible, y 족족 necesita -는 en cualquier caso: 생기는.",
+   "생길 족족": "El prospectivo -ㄹ no se combina con 족족, que exige el modificador de presente -는 (생기는).",
+   "들는 족족": "듣다 cambia ㄷ en ㄹ solo ante vocal; ante la consonante ㄴ de -는 sigue siendo 듣는.",
+   "들으는 족족": "Aplica el cambio de las terminaciones vocálicas y añade 으 ante -는; ninguna de las dos cosas ocurre, así que la forma es 듣는.",
+   "듣은 족족": "-은 es el modificador pasado, que 족족 no admite; además ignora el cambio ㄷ→ㄹ (들은).",
+   "찾으는 족족": "-는 se une directamente también a raíces con consonante; nunca se inserta 으, así que la forma es 찾는.",
+   "찾는 족적": "족적 significa «huella» o «logro», otro sustantivo; el patrón necesita el sustantivo dependiente 족족.",
+   "찾은는 족족": "No se pueden apilar dos terminaciones modificadoras (-은 y -는); ante 족족 solo encaja el presente 찾는."
+  }
+ },
+ "seems-eul-deusipda": {
+  "t": "-(으)ㄹ 듯싶다 / -(으)ㄹ 듯하다 – parece probable que",
+  "x": "Añade -(으)ㄹ 듯싶다 o -(으)ㄹ 듯하다 a la raíz de un verbo o adjetivo para dar una conjetura cauta sobre algo probable. Las raíces vocálicas y en ㄹ toman ㄹ (올, 알), las demás 을 (읽을); los irregulares cambian antes (어려울, 들을). Para un hecho ya ocurrido, -았/었을 듯싶다. 듯 es un sustantivo dependiente, así que va tras un espacio. Ambos suenan más escritos y reservados que -(으)ㄹ 것 같다, la opción cotidiana; -는/-(으)ㄴ 듯하다 expresan impresiones presentes o pasadas. \"곧 비가 올 듯싶다.\" (Parece que lloverá pronto.) \"비용이 늘어날 듯하다.\" (Los costes parecen destinados a subir.)",
+  "mw": [
+   "오다 tiene raíz vocálica, así que toma solo ㄹ (올); añadir 을 a una raíz vocálica (오을) nunca es posible.",
+   "어렵다 es irregular en ㅂ: la ㅂ pasa a 우 ante -(으)ㄹ, así que la forma es 어려울, no 어렵을.",
+   "알다 termina en ㄹ, y las raíces en ㄹ no toman 을 extra ante -(으)ㄹ; el modificador es simplemente 알, así que se dice 알 듯하다."
+  ],
+  "ow": {
+   "오을 듯싶다": "오다 termina en vocal, así que no se le puede unir 을; la 으/을 de enlace es solo para raíces con consonante final. El modificador correcto es 올.",
+   "오기 듯싶다": "-기 es un nominalizador; 듯싶다 debe ir precedido de una terminación modificadora como -(으)ㄹ, no de una forma nominal en -기.",
+   "오다 듯싶다": "La forma de diccionario 오다 es una palabra cerrada y no puede modificar al sustantivo dependiente 듯; la raíz debe tomar el modificador ㄹ (올).",
+   "늘어나을 듯하다": "늘어나다 tiene raíz vocálica, así que solo se añade ㄹ (늘어날); 을 tras la vocal 나 es agramatical.",
+   "늘어나고 듯하다": "-고 es un conector de cláusulas, no un modificador de sustantivo, así que no puede ir delante del sustantivo dependiente 듯.",
+   "늘어났다 듯하다": "늘어났다 es una terminación de oración completa; 듯하다 necesita una forma modificadora, y una conjetura sobre el futuro exige 늘어날.",
+   "어렵을 듯싶다": "Ignora la regla irregular de ㅂ: 어렵다 cambia ㅂ en 우 ante -(으)ㄹ, y da 어려울, no 어렵을.",
+   "어렵울 듯싶다": "Conserva la ㅂ y además añade 우; en las raíces irregulares en ㅂ esta se sustituye por 우, así que solo 어려울 es correcto.",
+   "어려워 듯싶다": "어려워 es la forma conectiva en -아/어, que no puede modificar al sustantivo 듯; se necesita una terminación modificadora (어려울).",
+   "알을 듯싶다": "알다 es una raíz en ㄹ; las raíces en ㄹ nunca añaden 을 en el modificador prospectivo, así que la forma es 알, no 알을.",
+   "아을 듯싶다": "La ㄹ de 알다 no cae ante -(으)ㄹ, y 을 no puede seguir a la vocal 아; la forma correcta es 알.",
+   "앎 듯싶다": "앎 es la forma nominal en -(으)ㅁ de 알다 («saber, conocimiento»), y una forma nominal no puede ir ante el sustantivo dependiente 듯.",
+   "도착했울 듯싶다": "Tras el marcador de pasado 았/었 la terminación es 을, no 울; 우 solo aparece por el cambio irregular de ㅂ.",
+   "도착했 듯싶다": "El marcador de pasado 했 no puede ir solo ante 듯; necesita la terminación modificadora 을 (도착했을).",
+   "도착하었을 듯싶다": "Los verbos en 하다 toman 였, contraído en 했; 하+었 (하었) no existe, así que la forma es 도착했을 o 도착하였을.",
+   "듣을 듯하다": "Ignora la regla irregular de ㄷ: ante una terminación que empieza por vocal, 듣다 cambia ㄷ en ㄹ, y da 들을, no 듣을.",
+   "들울 듯하다": "La vocal de enlace de -(으)ㄹ es 으, no 우; tras el cambio ㄷ→ㄹ, 듣다 da 들을.",
+   "들 듯하다": "들 es el modificador de 들다 (entrar, sostener), no de 듣다; escuchar un archivo requiere 들을."
+  }
+ },
+ "sure-to-eul-ge-ppeonhada": {
+  "t": "-(으)ㄹ 게 뻔하다 – es obvio que …; seguro que",
+  "x": "Añade -(으)ㄹ 게 뻔하다 a una raíz cuando la situación hace un resultado claramente previsible, a menudo desagradable, por lo que puede sonar crítico o resignado. 게 es la forma hablada de 것이; por escrito se usa -(으)ㄹ 것이 뻔하다. Las raíces vocálicas y en ㄹ toman ㄹ (울), las demás 을 (늦을); los irregulares cambian (추울, 물을). Para algo ya ocurrido, -았/었을 게 뻔하다. Compárese -(으)ㄹ 것이다, una predicción neutra, y -(으)ㄹ 게 분명하다, que afirma certeza sin el tono crítico. \"또 늦을 게 뻔하다.\" (Seguro que vuelve a llegar tarde.) \"문제가 커질 게 뻔하다.\" (Seguro que el problema crece.)",
+  "mw": [
+   "춥다 es irregular en ㅂ, así que la ㅂ pasa a 우 ante -(으)ㄹ: la forma correcta es 추울, no 춥을.",
+   "커지다 termina en vocal, así que solo se añade ㄹ (커질); 을 se une únicamente a raíces con consonante final.",
+   "울다 es una raíz en ㄹ: conserva su ㄹ y no toma 을 extra, así que la forma es simplemente 울 게 뻔하다."
+  ],
+  "ow": {
+   "늦울 게 뻔하다": "늦다 es una raíz regular; la vocal de enlace es 으, y da 늦을. 우 solo aparece cuando una raíz irregular en ㅂ pierde su ㅂ.",
+   "늦기 게 뻔하다": "-기 forma un sustantivo, pero 게 (= 것이) es ya un sustantivo dependiente y debe ir modificado por 늦을, no por una forma en -기.",
+   "늦다 게 뻔하다": "La forma de diccionario 늦다 no puede modificar a 것/게; la raíz debe tomar la terminación modificadora prospectiva -을.",
+   "울을 게 뻔하다": "울다 es una raíz en ㄹ, que no toma 을: el modificador es 울. Añadir 을 tras una ㄹ final es un error típico de estudiantes.",
+   "우을 게 뻔하다": "La ㄹ de 울다 debe mantenerse, y 을 no puede seguir a una vocal; quitar la ㄹ y añadir 을 produce una forma inexistente.",
+   "울은 게 뻔하다": "울은 es agramatical (el modificador pasado de 울다 es 운), y una reacción futura al quitarle el juguete exige el prospectivo 울.",
+   "춥을 게 뻔하다": "Trata 춥다 como regular; al ser un adjetivo irregular en ㅂ, cambia la ㅂ en 우 ante -(으)ㄹ, y da 추울.",
+   "춥울 게 뻔하다": "Conserva la ㅂ y añade 우 a la vez; la ㅂ debe sustituirse por 우, así que solo 추울 es correcto.",
+   "추워 게 뻔하다": "추워 es la forma conectiva en -어; un conectivo no puede modificar al sustantivo dependiente 게, que necesita 추울.",
+   "팔렸울 게 뻔하다": "Tras el marcador de pasado 었 el modificador es 을, nunca 울; 울 solo vendría de una raíz irregular en ㅂ.",
+   "팔렸는 게 뻔하다": "El marcador de pasado 었 no puede ir seguido del modificador de presente -는; una conjetura pasada necesita 었을 (팔렸을).",
+   "팔릴을 게 뻔하다": "Apila dos modificadores prospectivos (ㄹ + 을); solo se permite uno, y un agotamiento que ya ocurrió exige 팔렸을.",
+   "후회하을 게 뻔하다": "후회하다 termina en la vocal 하, así que la ㄹ se funde en 후회할; no se le puede unir 을 tras vocal.",
+   "후회할을 게 뻔하다": "Añade 을 tras el modificador ya completo 할, duplicando la terminación; la forma correcta es solo 후회할.",
+   "후회한 게 뻔하다": "후회한 es el modificador pasado; con 나중에 y una condición en -면, el arrepentimiento está en el futuro y necesita 후회할.",
+   "묻을 게 뻔하다": "묻을 pertenece al regular 묻다 (enterrar); 묻다 (preguntar) es irregular en ㄷ y pasa a 물을 ante 을.",
+   "물 게 뻔하다": "물 es el modificador de 물다 (morder); preguntar el camino necesita 묻다, cuyo modificador es 물을.",
+   "묻울 게 뻔하다": "Conserva la ㄷ y usa 우 como vocal de enlace; 묻다 (preguntar) cambia ㄷ en ㄹ y enlaza con 으, y da 물을."
+  }
+ },
+ "after-doing-go-boni": {
+  "t": "-고 보니(까) – después de hacerlo, descubrí que",
+  "x": "Añade -고 보니 o -고 보니까 a la raíz de un verbo para decir que hacer algo te llevó a descubrir o darte cuenta de lo que dice la cláusula siguiente, a menudo algo inesperado. Antes de -고 no va marcador de tiempo (읽고 보니, no 읽었고); la oración principal lleva el tiempo, normalmente pasado. La frase fija 알고 보니 significa «resultó que». Compárese -고 나니, que subraya el estado tras terminar una acción, y -다 보니, resultado de repetir una acción con el tiempo. \"알고 보니 친구의 형이었다.\" (Resultó que era el hermano de mi amigo.) \"읽고 보니 오류가 많았다.\" (Al leerlo, vi que había muchos errores.)",
+  "mw": [
+   "El marcador de pasado no puede ir antes de -고 en -고 보니; la raíz toma -고 directamente (읽고 보니) y la oración principal indica el pasado.",
+   "-는 es una terminación modificadora de sustantivo y no puede ir seguida del conectivo -고; se usa la raíz sola: 만나고 보니.",
+   "듣다 cambia ㄷ en ㄹ solo ante vocal; -고 empieza por consonante, así que la forma sigue siendo 듣고 보니, no 들고."
+  ],
+  "ow": {
+   "읽었고 보니": "Pone el marcador de pasado 었 antes de -고; en -고 보니 la raíz va desnuda (읽고) y el pasado se marca en la oración principal.",
+   "읽는고 보니": "-는 es una terminación modificadora de presente; un modificador no puede ir seguido del conectivo -고, así que 읽는고 no es una palabra.",
+   "읽기고 보니": "읽기 es una forma nominal en -기; -고 보니 se une a la raíz verbal 읽, no a un verbo nominalizado.",
+   "만나을고 보니": "Inserta una sílaba modificadora 을 entre la raíz y -고; -고 no necesita vocal de enlace, y menos tras la raíz vocálica 만나.",
+   "만났고 보니": "El marcador de pasado 았 no puede preceder a -고 en este patrón; se dice 만나고 보니 y la cláusula 사람이었다 lleva el pasado.",
+   "만나서고 보니": "Apila dos conectivos (-서 y -고); tras la raíz solo puede ir un conectivo, así que la forma es 만나고 보니.",
+   "들고 보니": "들고 viene de 들다 (levantar, sostener); 듣다 conserva su ㄷ ante la terminación consonántica -고, así que escuchar necesita 듣고.",
+   "들었고 보니": "Dos problemas: aquí el marcador de pasado no puede preceder a -고, y la raíz desnuda de 듣다 es 듣, lo que da 듣고 보니.",
+   "들으고 보니": "El cambio ㄷ→ㄹ y la 으 de enlace solo se aplican ante terminaciones que empiezan por vocal; -고 toma la raíz simple: 듣고.",
+   "아고 보니": "La ㄹ de 알다 cae solo ante ㄴ, ㅂ o ㅅ; ante -고 se mantiene, así que la frase hecha es 알고 보니.",
+   "알았고 보니": "Añade el marcador de pasado antes de -고; la expresión fija es 알고 보니, con el pasado mostrado en la cláusula 형이었다.",
+   "아는고 보니": "아는 es el modificador de presente de 알다 y no puede llevar -고; el conectivo se une a la raíz: 알고 보니.",
+   "확대했고 보니": "La forma pasada 했 no puede preceder a -고 en -고 보니; la raíz desnuda 확대하 toma -고, y 있었다 marca el pasado.",
+   "확대해고 보니": "확대해 ya es la forma conectiva en -어; añadir -고 detrás apila dos terminaciones. Se usa 확대하고.",
+   "확대한고 보니": "확대한 es un modificador pasado; una terminación modificadora no puede ir seguida del conectivo -고.",
+   "갔고 보니": "Marca el pasado en 가다 antes de -고; el patrón necesita la raíz desnuda (가고 보니), y 가게였다 lleva el pasado.",
+   "가는고 보니": "가는 es una forma modificadora que debe ir ante un sustantivo; no puede llevar el conectivo -고.",
+   "가으고 보니": "Añade una 으 de enlace que -고 nunca lleva; las raíces vocálicas y consonánticas por igual añaden -고 directamente: 가고."
+  }
+ },
+ "after-finishing-go-nani": {
+  "t": "-고 나니(까) – tras terminar, (descubrí que)",
+  "x": "Añade -고 나니 o -고 나니까 a la raíz de un verbo para decir que, una vez completada del todo una acción, siguió un nuevo estado, sentimiento o comprensión. La raíz no lleva marcador de tiempo (마치고 나니, no 마쳤고), y la oración principal, normalmente en pasado, describe el resultado; no puede ser una orden ni una sugerencia. Compárese -고 나서, un «y luego» neutro, y -고 보니, que subraya un descubrimiento hecho mediante la acción. \"회의를 마치고 나니 긴장이 풀렸다.\" (Al terminar la reunión, me relajé.) \"짐을 싸고 나니 방이 넓어 보였다.\" (Después de empacar, la habitación parecía más grande.)",
+  "mw": [
+   "El tiempo no se marca antes de -고 en -고 나니; se mantiene la raíz desnuda (마치고) y el pasado se muestra en la oración principal.",
+   "쓰다 pasa a 써 solo ante terminaciones en -어; ante la terminación consonántica -고 la raíz sigue siendo 쓰, así que se dice 쓰고 나니.",
+   "치루다 es una grafía no estándar; el verbo estándar es 치르다, así que la forma es 치르고 나니."
+  ],
+  "ow": {
+   "마쳤고 나니": "Marca el pasado antes de -고, lo que este patrón no permite; se usa 마치고 나니 y 풀렸다 lleva el pasado.",
+   "마치는고 나니": "마치는 es un modificador de presente que debe ir ante un sustantivo; no puede llevar el conectivo -고.",
+   "마치고 나으니": "나다 tiene raíz vocálica, así que -니 se une directamente (나니); 나으니 añade una 으 de enlace y recuerda a 낫다 (curarse).",
+   "쌌고 나니": "Pone la forma pasada 쌌 antes de -고; en -고 나니 la raíz va desnuda, lo que da 싸고 나니.",
+   "싸고 났니": "났니 es una terminación interrogativa de pasado («¿ocurrió?»); aquí hace falta el conectivo 나니, que enlaza con la cláusula siguiente.",
+   "싸는고 나니": "싸는 es una forma modificadora; una terminación que modifica sustantivos no puede ir seguida del conectivo -고.",
+   "써고 나니": "써 es la contracción de 쓰 + 어 y no puede llevar -고; ante -고 la raíz 쓰 permanece sin cambios.",
+   "쓰고 나으니": "El auxiliar 나다 toma -니 directamente (나니); insertar 으 tras la raíz vocálica 나 es agramatical.",
+   "썼고 나니": "El marcador de pasado no puede preceder a -고 en -고 나니; se dice 쓰고 나니, y 가벼워졌다 muestra el pasado.",
+   "치루고 나니": "치루다 es una grafía incorrecta muy común; el coreano estándar usa 치르다, así que la forma es 치르고 나니.",
+   "치러고 나니": "치러 es la forma en -어 de 치르다 (cae ㅡ) y no puede llevar -고; -고 se une a la raíz simple 치르.",
+   "치르고 난니": "나다 + -니 se escribe 나니; no hay batchim ㄴ, y 난니 es una falta ortográfica del auxiliar.",
+   "만드고 나니": "Quita por error la ㄹ de 만들다; la ㄹ cae solo ante ㄴ, ㅂ o ㅅ, así que ante -고 se mantiene: 만들고.",
+   "만들으고 나니": "-고 no lleva 으 de enlace, y una raíz en ㄹ nunca añade 으 de todos modos; la forma correcta es 만들고 나니.",
+   "만든고 나니": "만든 es el modificador pasado de 만들다, que debe ir ante un sustantivo; no puede ir seguido de -고.",
+   "끝냈고 나니": "Añade el marcador de pasado antes de -고; este patrón mantiene la raíz desnuda: 끝내고 나니, con 생겼다 en pasado.",
+   "끝내고 나서니": "Mezcla 나서다 (dar un paso al frente) en el patrón; el auxiliar es 나다, y da 끝내고 나니.",
+   "끝내어고 나니": "끝내어 es el conectivo en -어 y no puede llevar además -고; -고 se une a la raíz desnuda 끝내."
+  }
+ },
+ "no-wonder-eul-mando-hada": {
+  "t": "-(으)ㄹ 만도 하다 – es comprensible que; no es de extrañar",
+  "x": "Usa -(으)ㄹ 만도 하다 para admitir que una reacción o estado es razonable dadas las circunstancias, normalmente tras una cláusula causal con -(으)니 o -는데. Las raíces vocálicas y en ㄹ toman ㄹ (날, 울), las demás 을; los irregulares cambian (부러울). 도 suaviza -(으)ㄹ 만하다 («vale la pena») hacia un tono de reconocimiento. -(으)ㄹ 만도 한데 significa «cabría esperar … pero no ocurrió». Compárese -(으)ㄹ 수밖에 없다, que expresa inevitabilidad y no comprensión. \"화가 날 만도 하다.\" (No es de extrañar que se enfade.) \"잊을 만도 한데 아직도 말한다.\" (Cabría esperar que lo olvidara, pero aún lo menciona.)",
+  "mw": [
+   "나다 tiene raíz vocálica, así que solo se añade ㄹ (날); 을 se une únicamente a raíces con consonante final.",
+   "부럽다 es irregular en ㅂ: la ㅂ pasa a 우 ante -(으)ㄹ, así que la forma correcta es 부러울, no 부럽을.",
+   "울다 es una raíz en ㄹ, que no toma 을 extra ante -(으)ㄹ; el modificador es simplemente 울."
+  ],
+  "ow": {
+   "나을 만도 하다": "나다 termina en vocal, así que no se puede añadir 을; la forma es 날. Además 나을 sugiere 낫다 (curarse), otro verbo.",
+   "난 만도 하다": "난 es el modificador pasado; 만도 하다 solo se combina con el prospectivo -(으)ㄹ, así que la forma es 날.",
+   "나기 만도 하다": "-기 crea un sustantivo; el sustantivo dependiente 만 debe ir modificado por una forma en -(으)ㄹ (날), no por una en -기.",
+   "놀라을 만도 하다": "놀라다 termina en la vocal 라, así que toma ㄹ (놀랄); unir 을 tras una vocal es agramatical.",
+   "놀란 만도 하다": "놀란 es un modificador pasado; el patrón es fijo, -(으)ㄹ 만도 하다, así que solo es posible 놀랄.",
+   "놀랠 만도 하다": "놀랠 viene de 놀래다 (asustar a alguien), un verbo transitivo; la sorpresa del propio sujeto necesita 놀라다 (놀랄).",
+   "부럽을 만도 하다": "Trata 부럽다 como regular; este adjetivo irregular en ㅂ cambia la ㅂ en 우 ante -(으)ㄹ, y da 부러울.",
+   "부럽울 만도 하다": "Conserva la ㅂ y añade además 우; la ㅂ debe sustituirse por 우, así que la forma es 부러울.",
+   "부러워 만도 하다": "부러워 es la forma conectiva en -어, que no puede modificar al sustantivo dependiente 만; debe ser 부러울.",
+   "울을 만도 하다": "울다 es una raíz en ㄹ y no toma 을; añadir 을 tras una ㄹ final es un error típico. El modificador es 울.",
+   "우을 만도 하다": "La ㄹ de 울다 no cae ante -(으)ㄹ, y 을 no puede seguir a una vocal; la forma correcta es 울.",
+   "운 만도 하다": "운 es el modificador pasado de 울다; -(으)ㄹ 만도 하다 exige el modificador prospectivo, así que se dice 울 만도 하다.",
+   "실망하을 만도 하다": "실망하다 tiene raíz vocálica (하), así que solo se añade ㄹ: 실망할. 을 tras una vocal es agramatical.",
+   "실망한 만도 하다": "실망한 es el modificador pasado; el patrón solo toma -(으)ㄹ ante 만, así que debe ser 실망할.",
+   "실망해 만도 하다": "실망해 es la forma conectiva en -어 y no puede ir ante el sustantivo dependiente 만; se usa 실망할.",
+   "헷갈리을 만도 하다": "헷갈리다 termina en la vocal 리, así que la ㄹ se funde con la raíz (헷갈릴); 을 se une solo tras consonante.",
+   "헷갈린 만도 하다": "헷갈린 es un modificador pasado; 만도 하다 necesita el modificador prospectivo 헷갈릴.",
+   "헷갈려 만도 하다": "헷갈려 es el conectivo en -어 (리 + 어 contraído); un conectivo no puede modificar a 만, que exige 헷갈릴."
+  }
+ },
+ "given-that-eunimankeum": {
+  "t": "-(으)니만큼 – puesto que, dado que",
+  "x": "-(으)니만큼 presenta un hecho establecido como fundamento de un juicio, deber o expectativa adecuados; la cláusula siguiente suele llevar -아야 하다, -(으)ㅂ시다 o una conclusión. Las raíces vocálicas toman 니만큼, las consonánticas 으니만큼; las raíces en ㄹ pierden la ㄹ (만들다 → 만드니만큼); el pasado es -았/었으니만큼; los sustantivos toman 이니만큼. Es formal, sobre todo escrito. A diferencia de -(으)ㄴ/는 만큼, que también puede significar «en la misma medida», solo da una razón. \"책임이 크니만큼 신중해야 한다.\" (Como la responsabilidad es grande, hay que ser prudentes.) \"시간이 없으니만큼 서두릅시다.\" (Como hay poco tiempo, démonos prisa.)",
+  "mw": [
+   "크다 tiene la raíz vocálica 크-, así que toma 니만큼 directamente; la vocal de enlace 으 es solo para raíces con consonante final: 크니만큼.",
+   "살다 es una raíz en ㄹ: la ㄹ cae ante ㄴ y no se inserta 으, así que la forma correcta es 사니만큼, no 살으니만큼.",
+   "Con un sustantivo, la terminación se une a la raíz de la cópula 이-, no a su forma modificadora 인: 학생이니만큼, no 학생인니만큼."
+  ],
+  "ow": {
+   "크으니만큼": "크- ya termina en vocal, así que insertar 으 (크으-) es incorrecto; 으 se reserva para raíces con consonante final.",
+   "큰니만큼": "큰 es el modificador adnominal de 크다; 니만큼 es una terminación conectiva y debe unirse a la raíz desnuda 크-.",
+   "크는니만큼": "Añade a un adjetivo el modificador verbal 는 y luego 니만큼; ninguno de los pasos es posible. Se usa 크니만큼.",
+   "없니만큼": "없- termina en el grupo consonántico ㅄ, así que no se puede omitir la vocal de enlace; la forma debe ser 없으니만큼.",
+   "없는으니만큼": "Apila el modificador 는 ante 으니만큼; la terminación va directamente sobre la raíz 없-, y da 없으니만큼.",
+   "없을니만큼": "El modificador prospectivo 을 no tiene lugar ante 니만큼; solo es gramatical la raíz desnuda + 으니만큼.",
+   "믿니만큼": "믿- termina en consonante, así que falta la 으 obligatoria; la raíz regular toma 으니만큼: 믿으니만큼.",
+   "믿은니만큼": "믿은 es un modificador pasado; una terminación conectiva no puede seguirlo. El presente es 믿으니만큼, y el pasado sería 믿었으니만큼.",
+   "믿는으니만큼": "Inserta el modificador de presente 는 entre la raíz y la terminación; 으니만큼 debe seguir directamente a 믿-.",
+   "만들으니만큼": "Trata la raíz en ㄹ como una raíz consonántica ordinaria; las raíces en ㄹ pierden la ㄹ y no añaden 으 ante 니: 만드니만큼.",
+   "만들니만큼": "Conserva la ㄹ final de la raíz ante la ㄴ de 니만큼, pero la ㄹ debe caer en esa posición: 만드니만큼.",
+   "만드는니만큼": "만드는 es el modificador de presente de 만들다; la terminación de razón se une a la raíz (만드- tras caer la ㄹ), no a 만드는.",
+   "결정했니만큼": "El marcador de pasado 었 termina en ㅆ, una consonante, así que se requiere 으 tras él: 결정했으니만큼.",
+   "결정한으니만큼": "결정한 es un modificador pasado y no puede llevar una terminación conectiva; el pasado se marca dentro del verbo: 결정했으니만큼.",
+   "결정했는니만큼": "Pone el modificador 는 tras el marcador de pasado; la terminación sigue directamente a 었 con 으: 결정했으니만큼.",
+   "문서으니만큼": "Un sustantivo no puede tomar 으니만큼 por sí solo; primero se necesita la cópula 이-: 문서이니만큼.",
+   "문서인니만큼": "인 es la forma modificadora de la cópula; 니만큼 debe unirse a la raíz de la cópula 이-, y da 문서이니만큼.",
+   "문서이으니만큼": "La raíz de la cópula 이- termina en vocal, así que añadir 으 tras ella es incorrecto: 문서이니만큼."
+  }
+ },
+ "without-eul-geot-eopsi": {
+  "t": "-(으)ㄹ 것 없이 – no hace falta …, simplemente …",
+  "x": "-(으)ㄹ 것 없이 dice que una acción es innecesaria, así que el hablante pasa directamente a otra, normalmente en una sugerencia u orden. Viene de -(으)ㄹ 것(이) 없다 «no hace falta». Las raíces vocálicas toman ㄹ (갈), las consonánticas 을 (읽을); las raíces en ㄹ no añaden nada (만들), los irregulares en ㄷ cambian ㄷ en ㄹ (물을). Escribe 것 y 없이 como palabras separadas. Frente al neutro -(으)ㄹ 필요 없이, suena más conversacional y vivo. \"멀리 갈 것 없이 여기서 먹자.\" (No hace falta ir lejos; comamos aquí.) \"망설일 것 없이 신청하세요.\" (No lo dudes; solicítalo ya.)",
+  "mw": [
+   "고민하- termina en vocal, así que el modificador prospectivo es ㄹ (고민할); 을 solo se usa tras raíces con consonante final.",
+   "열다 es una raíz en ㄹ: su propia ㄹ ya sirve de modificador prospectivo, así que no se añade 을: 열 것 없이.",
+   "El patrón necesita el modificador prospectivo -(으)ㄹ; 망설이는 (modificador de presente) pierde el sentido de «no hace falta». Se usa 망설일 것 없이."
+  ],
+  "ow": {
+   "기다리을 것 없이": "기다리- termina en vocal, así que 을 con su vocal de enlace es incorrecto; el modificador se contrae en 기다릴.",
+   "기다리 것 없이": "Deja la raíz desnuda ante el sustantivo 것; se requiere una terminación modificadora, aquí ㄹ: 기다릴 것 없이.",
+   "기다린 것 없이": "기다린 es el modificador pasado; el patrón de «no hace falta» solo toma el prospectivo -(으)ㄹ: 기다릴.",
+   "묻을 것 없이": "Ignora la irregularidad en ㄷ de 묻다 (preguntar); ante 을 la ㄷ debe pasar a ㄹ: 물을 것 없이.",
+   "묻 것 없이": "Raíz desnuda sin modificador ante 것; 묻다 necesita la forma prospectiva con ㄷ→ㄹ: 물을.",
+   "물은 것 없이": "물은 es el modificador pasado de 묻다; el patrón exige el modificador prospectivo, es decir, 물을 것 없이.",
+   "읽 것 없이": "읽- termina en consonante, y una raíz no puede ir ante 것 sin modificador; se usa 읽을.",
+   "읽은 것 없이": "읽은 marca una acción completada (modificador pasado), lo que choca con el patrón de «no hace falta»; se usa 읽을.",
+   "읽기 것 없이": "El nominalizador 기 no puede modificar al sustantivo dependiente 것; solo el modificador prospectivo 을 puede: 읽을 것 없이.",
+   "찾아가을 것 없이": "찾아가- termina en vocal, así que no se le puede unir 을; la forma prospectiva se contrae en 찾아갈.",
+   "찾아간 것 없이": "찾아간 es el modificador pasado («habiendo ido»); la construcción necesita el prospectivo 찾아갈.",
+   "찾아가기 것 없이": "Usa el nominalizador 기 ante 것, lo cual es agramatical; 것 debe ir precedido de un modificador: 찾아갈.",
+   "설명하을 것 없이": "Los verbos en 하다 terminan en la vocal 하-, así que el modificador es ㄹ (할), nunca 하을: 설명할 것 없이.",
+   "설명한 것 없이": "설명한 es un modificador pasado; no puede expresar «no hace falta explicar», que necesita 설명할.",
+   "설명하기 것 없이": "기 convierte el verbo en sustantivo y no puede ir ante 것; el modificador correcto es 할: 설명할 것 없이.",
+   "만들을 것 없이": "만들다 es una raíz en ㄹ, así que nunca se le añade 을; la ㄹ de la raíz ya actúa como modificador: 만들 것 없이.",
+   "만드 것 없이": "Quita la ㄹ de la raíz, que aquí es el propio modificador prospectivo; la forma debe seguir siendo 만들.",
+   "만든 것 없이": "만든 es el modificador pasado («hecho»); el patrón necesita la forma prospectiva, que en 만들다 es 만들."
+  }
+ },
+ "even-if-neun-han-i-itdeorado": {
+  "t": "-는 한이 있더라도 – aunque tenga que",
+  "x": "-는 한이 있더라도 / -는 한이 있어도 muestra una firme determinación: el hablante acepta un desenlace extremo y desagradable antes que abandonar su meta, y suele ir seguido de -겠다, -(으)ㄹ 것이다 o una orden. Solo aparecen verbos de acción, siempre con el presente 는 (las raíces en ㄹ pierden la ㄹ: 빌다 → 비는); no admite modificador pasado ni prospectivo, y 한 toma 이. El simple -더라도 concede cualquier condición; este patrón subraya un sacrificio. \"굶는 한이 있더라도 포기하지 않겠다.\" (Aunque pase hambre, no me rendiré.) \"손해를 보는 한이 있어도 약속은 지킨다.\" (Cumplo mis promesas aunque salga perdiendo.)",
+  "mw": [
+   "El patrón fija el modificador de presente 는 en el verbo; el modificador pasado (새운) no puede preceder a 한이 있더라도: 새우는.",
+   "팔다 es una raíz en ㄹ, así que la ㄹ cae ante 는: 파는 한이 있더라도. Conservar la ㄹ (팔는) es agramatical.",
+   "한이 있다 debe ir seguido de una terminación concesiva (-더라도/-어도); el condicional -(으)면 rompe la determinación de «aunque»."
+  ],
+  "ow": {
+   "굶은 한이 있더라도": "굶은 es el modificador pasado; este patrón solo toma el presente 는, sea cual sea el tiempo: 굶는.",
+   "굶을 한이 있더라도": "El prospectivo 을 no puede sustituir a 는 en este patrón fijo, aunque el sacrificio esté en el futuro: 굶는.",
+   "굶는 한을 있더라도": "한 es el sujeto de 있다, así que necesita 이, no la partícula de objeto 을: 굶는 한이 있더라도.",
+   "본 한이 있어도": "본 es pasado («habiendo visto/sufrido»); la expresión fija necesita el presente 보는 한이 있어도.",
+   "보은 한이 있어도": "보- termina en vocal; el modificador es 는 (보는), y 은 tras una vocal nunca es posible.",
+   "보는 한이 있으니": "-(으)니 convierte la cláusula en una razón («puesto que sufro una pérdida»), no en la concesión que necesita la determinación.",
+   "잃은 한이 있더라도": "잃은 marca un hecho pasado; el patrón solo permite 잃는 con el modificador de presente.",
+   "잃을 한이 있더라도": "El modificador prospectivo 을 no se usa en esta expresión; debe ser 잃는 한이 있더라도.",
+   "잃는 한이 없더라도": "한이 없다 significa «no hay límite», así que 없더라도 destruye el sentido de aceptar un sacrificio.",
+   "빌는 한이 있더라도": "빌다 es una raíz en ㄹ; su ㄹ debe caer ante 는, y da 비는, no 빌는.",
+   "빌은 한이 있더라도": "Añade 은 a una raíz en ㄹ, lo cual nunca es posible, y el hueco necesita de todos modos el presente 는: 비는.",
+   "빈 한이 있더라도": "빈 es el modificador pasado de 빌다 (también «vacío»); el patrón requiere el presente 비는.",
+   "포기한 한이 있어도": "포기한 es pasado; la forma fija usa el presente 포기하는 incluso para un sacrificio futuro.",
+   "포기할 한이 있어도": "포기할 usa el modificador prospectivo, que esta expresión no admite: 포기하는.",
+   "포기하는 한에 있어도": "한 debe ser el sujeto marcado con 이; el locativo 에 daría «estar en el límite», que aquí carece de sentido.",
+   "싸운 한이 있어도": "싸운 es pasado («habiendo luchado»); solo el presente 싸우는 encaja en el patrón 한이 있어도.",
+   "싸우은 한이 있어도": "싸우- termina en vocal, así que no se le puede unir 은; el verbo de acción necesita 는: 싸우는.",
+   "싸우는 한이 있으면": "-(으)면 forma una condición simple («si lucho solo, lo revelaré»); la determinación necesita 있어도."
+  }
+ },
+ "as-soon-as-eumyeonseo-dosi": {
+  "t": "-(으)ㅁ과 동시에 / -는 동시에 – en el mismo momento que",
+  "x": "-(으)ㅁ과 동시에 y -는 동시에 unen dos hechos que ocurren a la vez, o uno en el instante en que ocurre el otro. La forma en ㅁ nominaliza: las raíces vocálicas toman ㅁ (열림), las consonánticas 음 (받음), las raíces en ㄹ añaden ㅁ bajo la ㄹ (알다 → 앎), y luego 과. Los sustantivos toman 과/와 directamente (졸업과 동시에). -는 동시에 también puede indicar dos funciones a la vez, con -(으)ㄴ tras adjetivos y 이다. Ambos son formales; -자마자 es el «en cuanto» cotidiano. \"신호를 받음과 동시에 작동했다.\" (Se activó en cuanto recibió la señal.) \"그는 작가인 동시에 교수이다.\" (Es escritor y a la vez profesor.)",
+  "mw": [
+   "오르- termina en vocal, así que el nominalizador es ㅁ (오름); 음 es solo para raíces con consonante final: 오름과 동시에.",
+   "과 debe ir tras un sustantivo, no tras un modificador: se usa el nominalizado 도착함과 동시에, o se omite 과 y se dice 도착하는 동시에.",
+   "열다 es una raíz en ㄹ: la ㄹ se mantiene y ㅁ se añade debajo (엶); 음 no se usa tras ㄹ, así que 열음 es incorrecto."
+  ],
+  "ow": {
+   "열리음과 동시에": "열리- termina en vocal, así que el nominalizador es ㅁ, no 음; la forma es 열림.",
+   "열리는과 동시에": "열리는 es un modificador, y 과 no puede unirse a un modificador; se usa 열림과, o 열리는 동시에 sin 과.",
+   "열린과 동시에": "열린 es un modificador pasado; 과 necesita ante sí el nominalizado 열림.",
+   "누르은 동시에": "누르- termina en vocal, así que 은 es imposible, y un verbo de acción necesita aquí el presente 는: 누르는.",
+   "누를 동시에": "El modificador prospectivo ㄹ sugiere un hecho futuro; la simultaneidad con 동시에 necesita 누르는.",
+   "누르다 동시에": "La forma de diccionario 누르다 no puede modificar al sustantivo 동시; se requiere un modificador: 누르는.",
+   "받는과 동시에": "Une un modificador (받는) con la partícula 과; 과 necesita el nominalizado 받음.",
+   "받과 동시에": "Une 과 a la raíz desnuda 받-; el verbo debe nominalizarse primero como 받음.",
+   "받음와 동시에": "받음 termina en la consonante ㅁ, así que la partícula debe ser 과; 와 solo se usa tras vocal.",
+   "체결하음과 동시에": "하- termina en vocal, así que el nominalizador es ㅁ (체결함), no 음.",
+   "체결함와 동시에": "체결함 termina en ㅁ, una consonante, así que toma 과; 와 tras consonante es agramatical.",
+   "체결하는과 동시에": "과 no puede seguir al modificador 체결하는; o se nominaliza (체결함과) o se omite 과 (체결하는 동시에).",
+   "아는과 동시에": "아는 es el modificador de 알다; 과 requiere una forma nominal, aquí la nominalización de la raíz en ㄹ, 앎.",
+   "앓음과 동시에": "앓음 viene de 앓다 «estar enfermo», un verbo distinto; «descubrir la verdad» necesita 앎, de 알다.",
+   "알기과 동시에": "Este patrón usa el nominalizador -(으)ㅁ, no 기; además, 기 termina en vocal y tomaría 와.",
+   "열는 동시에": "열다 es una raíz en ㄹ, así que la ㄹ debe caer ante 는: 여는 동시에.",
+   "열은 동시에": "Las raíces en ㄹ nunca toman 은, y una acción necesita el presente 는 con 동시에: 여는.",
+   "연다 동시에": "연다 es una forma de oración terminada y no puede modificar al sustantivo 동시; se usa el modificador 여는."
+  }
+ },
+ "as-expected-eumjikhaeseo": {
+  "t": "-(으)ㄹ 만하다 / -(으)ㄹ 법하다 – vale la pena / es probable que",
+  "x": "-(으)ㄹ 만하다 juzga que algo vale la pena o es suficientemente bueno (읽을 만하다, 살 만하다) y también puede calificar una reacción de justificada. -(으)ㄹ 법하다 dice que un hecho o una reacción es probable o natural dada la situación, a menudo como -(으)ㄹ 법도 하다. Ambos necesitan el modificador prospectivo: ㄹ tras vocal, 을 tras consonante, nada extra tras raíces en ㄹ (울 법하다), y ㄷ→ㄹ en los irregulares en ㄷ (들을 만하다). Ninguno admite 는 ni el pasado ㄴ. \"이 영화는 볼 만하다.\" (Esta película vale la pena.) \"그런 일이면 화낼 법하다.\" (Ante algo así, es normal enfadarse.)",
+  "mw": [
+   "만하다 debe ir tras el modificador prospectivo -(으)ㄹ; el modificador de presente 는 (읽는) es incorrecto: 읽을 만하다.",
+   "놀라- termina en vocal, así que el modificador prospectivo es ㄹ (놀랄); 을 solo se usa tras raíces con consonante final.",
+   "듣다 es irregular en ㄷ: ante vocal la ㄷ pasa a ㄹ, así que la forma es 들을 만하다, no 듣을 만하다."
+  ],
+  "ow": {
+   "읽는 만하다": "Usa el modificador de presente 는; 만하다 siempre sigue al prospectivo -(으)ㄹ: 읽을 만하다.",
+   "읽 만하다": "Raíz desnuda sin modificador; 읽-, que termina en consonante, necesita 을 ante 만하다.",
+   "읽은 만하다": "읽은 es el modificador pasado; 만하다 no lo admite, así que la forma debe ser 읽을.",
+   "내을 법하다": "내- termina en vocal, así que 을 es incorrecto; el modificador prospectivo se contrae en 낼.",
+   "낸 법하다": "낸 es pasado («habiéndose enfadado»); 법하다 solo se combina con el prospectivo 낼.",
+   "내는 법하다": "El modificador de presente 는 ante 법하다 es agramatical (내는 법이다 es otro patrón); se usa 낼.",
+   "듣을 만하다": "Ignora la irregularidad en ㄷ de 듣다; ante 을 la ㄷ debe pasar a ㄹ: 들을.",
+   "듣는 만하다": "Fallan tanto el modificador como la raíz: 만하다 necesita el prospectivo 을, y entonces 듣- pasa a 들-: 들을.",
+   "들 만하다": "들 viene de 들다 (levantar/entrar), un verbo distinto; «digno de escucharse» necesita 들을, de 듣다.",
+   "울을 법하다": "울다 es una raíz en ㄹ, así que nunca se le añade 을; su ㄹ ya marca la forma prospectiva: 울.",
+   "운 법하다": "운 es el modificador pasado de 울다; 법하다 requiere la forma prospectiva, que es 울.",
+   "우는 법하다": "우는 es un modificador de presente (la ㄹ cae ante 는); 법하다 necesita el prospectivo 울.",
+   "가 보을 만하다": "보- en -아 보다 termina en vocal, así que el modificador es ㄹ (볼), nunca 보을.",
+   "가 본 만하다": "가 본 significa «haber ido a probar» (pasado); una recomendación con 만하다 necesita 가 볼.",
+   "가 보는 만하다": "El presente 는 no puede preceder a 만하다; el auxiliar 보다 toma la forma prospectiva: 가 볼.",
+   "지치을 법하다": "지치- termina en vocal, así que 을 no puede seguirlo; la forma prospectiva es 지칠.",
+   "지친 법하다": "지친 describe un estado ya terminado; 법하다 necesita el prospectivo 지칠.",
+   "지치는 법하다": "El modificador de presente 지치는 no se combina con 법하다; solo lo hace 지칠."
+  }
+ },
+ "no-matter-geot-eul-gamanhaeseo": {
+  "t": "-(으)ㄴ/는 것을 감안하면 – teniendo en cuenta que",
+  "x": "Añade -는 것을 감안하면 a un verbo de acción en presente, -(으)ㄴ 것을 감안하면 a adjetivos y acciones completadas, y 인 것을 tras sustantivos. 감안하다 («tener en cuenta») es transitivo, así que la cláusula con 것 toma 을, nunca 이 ni 에. La oración principal da un juicio que ese hecho vuelve razonable. Frente a -(으)니까, es más formal y pondera un hecho en lugar de dar simplemente una causa. \"비용이 높은 것을 감안하면 무리다.\" (Teniendo en cuenta el alto coste, es demasiado.) \"경험이 적은 것을 감안하면 잘했다.\" (Dada su falta de experiencia, lo hizo bien.)",
+  "mw": [
+   "감안하다 es un verbo transitivo, así que la cláusula con 것 debe llevar la partícula de objeto 을 (것을), no la de sujeto 이.",
+   "부족하다 es un adjetivo; los adjetivos toman el modificador -(으)ㄴ, así que se escribe 부족한 것을, no la forma verbal 부족하는.",
+   "멀다 es un adjetivo con raíz en ㄹ: la ㄹ cae ante -ㄴ y no se inserta 으, así que el modificador es 먼, no 멀은."
+  ],
+  "ow": {
+   "부족하는 것을 감안하면": "부족하다 es un adjetivo, y los adjetivos nunca toman el modificador verbal -는; el modificador correcto es 부족한.",
+   "부족한 것이 감안하면": "감안하다 es transitivo, así que la cláusula debe ser su objeto con 을; la partícula de sujeto 이 deja al verbo sin objeto.",
+   "부족한 것을 감안하으면": "감안하- termina en vocal, así que el condicional es directamente -면 (감안하면); 으 se inserta solo tras raíces con consonante.",
+   "올르는 것을 감안하면": "El doblado irregular de 르 a 올ㄹ ocurre solo ante 아/어 (올라); ante -는 la raíz sigue siendo 오르-, y da 오르는.",
+   "오르는 것에 감안하면": "감안하다 lleva un objeto directo con 을/를, no el locativo/dativo 에, así que 것에 es la partícula equivocada.",
+   "오르는 걸을 감안하면": "걸 ya es la contracción de 것을, así que añadir otra 을 (걸을) marca el objeto dos veces.",
+   "늦어지은 것을 감안하면": "늦어지- termina en vocal, así que el modificador pasado es -ㄴ simple (늦어진); -은 es solo para raíces con consonante.",
+   "늦어졌는 것을 감안하면": "El coreano estándar no une -는 a la raíz pasada 졌- ante 것; la forma completada es 늦어진 것.",
+   "늦어진 것으로 감안하면": "감안하다 necesita su objeto marcado con 을; 것으로 («como/por medio de») da una relación de caso equivocada.",
+   "멀은 것을 감안하면": "멀다 es una raíz en ㄹ: la ㄹ cae ante -ㄴ y no se inserta 으, así que el modificador es 먼, no 멀은.",
+   "멀는 것을 감안하면": "멀다 es un adjetivo, así que -는 es incorrecto; además la ㄹ caería ante ㄴ. El modificador correcto es 먼.",
+   "먼 것를 감안하면": "것 termina en la consonante ㅅ, así que toma 을, no 를; 를 es solo para sustantivos terminados en vocal.",
+   "적는 것을 감안하면": "적는 es el modificador de verbo de acción (de 적다, «escribir»); para el adjetivo «poco» la forma es 적은.",
+   "적음 것을 감안하면": "Ante el sustantivo 것 hace falta un modificador (적은); el nominalizador -음 no puede modificar a un sustantivo.",
+   "적은 것을 감안하다면": "Con un verbo de acción, el hipotético es -ㄴ다면 (감안한다면); 감안하다면 no es una forma verbal bien formada.",
+   "신입이는 것을 감안하면": "La cópula 이다 toma el modificador -ㄴ (인), no -는; 신입이는 no es una forma válida.",
+   "신입한 것을 감안하면": "신입 es un sustantivo, no un verbo en 하다, así que necesita la cópula: 신입인 것, no 신입한 것.",
+   "신입인 것에 감안하면": "Aquí la cláusula con 것 es el objeto de 감안하다 y debe llevar 을; la partícula 에 no se usa con 감안하다."
+  }
+ },
+ "provided-that-eul-garyeodamyeon": {
+  "t": "-는 한 vs -(으)ㄴ/는 이상 – mientras vs puesto que",
+  "x": "-는 한 fija una condición o límite continuo: verbo de acción o 있다/없다 + -는 한, sin modificador pasado ni futuro; 없는 한 suele traducirse «a menos que». -(으)ㄴ/는 이상 toma un hecho como establecido y extrae una obligación o conclusión ineludible: acción pasada -(으)ㄴ 이상, adjetivo -(으)ㄴ 이상, sustantivo 인 이상. A diferencia de -(으)니까, 이상 subraya que la premisa no deja elección. \"시간이 허락하는 한 돕겠다.\" (Ayudaré mientras el tiempo lo permita.) \"약속한 이상 지켜야 한다.\" (Ya que lo prometiste, debes cumplirlo.)",
+  "mw": [
+   "허락하다 tiene raíz vocálica y 한 necesita el modificador de presente -는; insertar 은 tras raíz vocálica (허락하은) es imposible.",
+   "Con 이미 el contrato ya está firmado, así que 이상 necesita el modificador pasado: 체결한 이상, no el presente 체결하는 이상.",
+   "Tras un sustantivo, la cópula 이다 se convierte en el modificador 인 (학생인 이상); 이는 no es una forma modificadora válida de 이다."
+  ],
+  "ow": {
+   "허락하은 한": "허락하- termina en vocal, así que 은 no puede seguirlo; además 한 necesita el modificador de presente -는 (허락하는 한).",
+   "허락한 한": "한 («mientras») expresa una condición continua y solo toma -는; el modificador pasado 허락한 no se usa ante 한.",
+   "허락할 한": "El modificador futuro -ㄹ no se combina con 한 en el sentido de «mientras»; solo es posible 허락하는 한.",
+   "없은 한": "없다 se comporta como un verbo con los modificadores, y toma -는 (없는); 없은 no es una forma estándar.",
+   "없을 한": "Como condición, 한 solo toma el modificador de presente, así que lo correcto es 없는 한 («a menos que»), no el prospectivo 없을.",
+   "없던 한": "El retrospectivo -던 no puede preceder a 한 condicional; la fórmula fija para «a menos que» es 없는 한.",
+   "체결하은 이상": "체결하- tiene raíz vocálica, así que el modificador pasado es -ㄴ (체결한); 은 se usa solo tras raíces con consonante.",
+   "체결했은 이상": "En los modificadores, el pasado lo muestra el propio -(으)ㄴ; apilar 했 con 은 (했은) es agramatical.",
+   "체결할 이상": "이상 («ya que») requiere un hecho establecido, así que el prospectivo -ㄹ (aún no hecho) contradice 이미.",
+   "복용하은 한": "복용하- termina en vocal, así que -은 es imposible; con 꾸준히 la condición continua necesita 복용하는 한.",
+   "복용했는 한": "-는 no puede seguir al marcador de pasado 했 en un modificador, y 한 tampoco admite pasado.",
+   "복용할 한": "한 en el sentido de «mientras» solo se combina con -는; 복용할 한 no es una combinación posible.",
+   "이는 이상": "La cópula 이다 forma su modificador con -ㄴ (인), así que 학생인 이상; -는 no se une a 이다.",
+   "이은 이상": "이- es una raíz vocálica, así que el modificador es -ㄴ contraído en 인; 이은 no es una forma de 이다.",
+   "일 이상": "El prospectivo 일 marca una suposición, pero 이상 necesita un hecho ya cierto: 학생인 이상.",
+   "확실하는 이상": "확실하다 es un adjetivo, y los adjetivos toman -(으)ㄴ, no el modificador verbal -는: 확실한 이상.",
+   "확실하은 이상": "확실하- termina en vocal, así que el modificador de adjetivo es -ㄴ (확실한); 은 tras vocal es imposible.",
+   "확실할 이상": "이상 requiere una premisa ya establecida; el prospectivo 확실할 presenta la evidencia como mera suposición."
+  }
+ },
+ "although-neun-iiriman": {
+  "t": "-는데도 / -(으)ㅁ에도 (불구하고) – a pesar de que, aun así",
+  "x": "Los verbos toman -는데도, los adjetivos -(으)ㄴ데도, el pasado -았/었는데도, los sustantivos 인데도; 불구하고 puede añadirse para enfatizar. La terminación se escribe en una palabra (오는데도). La variante escrita nominaliza con -(으)ㅁ (pasado 았/었음) y añade 에도: 충분함에도, 경고했음에도. A diferencia de -지만, que solo contrasta, ambas subrayan que el resultado ocurrió contra lo esperado. \"비가 오는데도 불구하고 진행했다.\" (A pesar de la lluvia, siguieron adelante.) \"경고했음에도 반복되었다.\" (A pesar de las advertencias, volvió a ocurrir.)",
+  "mw": [
+   "오다 es un verbo de acción con raíz vocálica, así que toma -는데도 (오는데도); 은 no puede seguir a una raíz vocálica.",
+   "El concesivo necesita 도: -(으)ㅁ에도 (불구하고). Sin 도, 경고했음에 불구하고 es agramatical.",
+   "멀다 es un adjetivo con raíz en ㄹ, así que la ㄹ cae ante -ㄴ데: 먼데도, no 멀은데도."
+  ],
+  "ow": {
+   "오은데도 불구하고": "오- termina en vocal y 오다 es un verbo de acción, así que la forma es 오는데도; -은데 es para adjetivos con raíz consonántica.",
+   "오는데 불구하고": "불구하고 necesita un 도 concesivo antes (오는데도 불구하고); -는데 solo no puede ir seguido de 불구하고.",
+   "오는대도 불구하고": "-는대도 es una contracción de -는다고 해도 («aunque digan»), una concesión de oídas que aquí no encaja.",
+   "불리하는데도 불구하고": "불리하다 es un adjetivo, así que toma -ㄴ데도 (불리한데도), no la terminación verbal -는데도.",
+   "불리하은데도 불구하고": "Tras la raíz vocálica 불리하- solo se añade -ㄴ (불리한데도); insertar 은 es agramatical.",
+   "불리함에 불구하고": "La forma nominal necesita 에도, no 에, ante 불구하고: 불리함에도 불구하고. Sin 도 es agramatical.",
+   "경고했는에도": "에도 debe unirse a un nominal; la terminación modificadora -는 no puede llevar una partícula. Se usa 경고했음에도.",
+   "경고했음에서": "에서 («en/desde») no da sentido concesivo; el patrón «a pesar de» requiere 에도 tras el nominal.",
+   "경고했음을도": "La partícula de objeto 을 más 도 (음을도) no es una forma concesiva; el patrón es -음에도.",
+   "충분하음에도": "충분하- tiene raíz vocálica, así que el nominalizador es -ㅁ (충분함); 으 se inserta solo tras consonante.",
+   "충분한에도": "충분한 es un modificador de sustantivo, no un sustantivo; 에도 necesita la forma nominalizada 충분함.",
+   "충분했에도": "La raíz pasada 했- debe nominalizarse con -음 antes de una partícula: 충분했음에도.",
+   "지불했은에도": "은 es una terminación modificadora, no un nominalizador; tras la raíz pasada la forma nominal es 지불했음.",
+   "지불했음에는": "에는 es locativo o de tema («en cuanto a, en»), no concesivo; «a pesar de» requiere 지불했음에도.",
+   "지불했슴에도": "슴 es una grafía obsoleta y no estándar; tras 았/었 el nominalizador estándar es 음 (지불했음).",
+   "멀은데도 불구하고": "멀다 es un adjetivo con raíz en ㄹ: la ㄹ cae ante -ㄴ y no se añade 으, así que pasa a 먼데도.",
+   "멀는데도 불구하고": "멀다 es un adjetivo, así que -는데도 es la terminación equivocada; con -ㄴ데도 la ㄹ cae: 먼데도.",
+   "멀음에도 불구하고": "Las raíces en ㄹ se nominalizan con -ㅁ, fundiéndose con la ㄹ final (멂), así que 멀음 es incorrecto."
+  }
+ },
+ "reflecting-eum-eul-banyeonghayeo": {
+  "t": "-(으)ㅁ을 반영하여 / -(으)ㅁ에 비추어 – reflejando / a la luz de",
+  "x": "Nominaliza la cláusula con -(으)ㅁ: -음 tras raíces consonánticas (많음, 있음, 했음), -ㅁ tras raíces vocálicas y en ㄹ (부족함, 다름, 만듦). Luego añade 을 반영하여 cuando el hecho condiciona una decisión, o 에 비추어 cuando es prueba para un juicio. 반영하다 es transitivo (을), mientras que 비추어 siempre toma 에. Ambos son de estilo escrito formal; al hablar se prefiere -는 것을 고려해서. \"수요가 증가했음을 반영하여 수정했다.\" (Reflejando el aumento de la demanda, lo revisamos.) \"자료가 부족함에 비추어 잠정적이다.\" (A la luz de la escasez de datos, es provisional.)",
+  "mw": [
+   "반영하다 es un verbo transitivo, así que la cláusula nominalizada necesita la partícula de objeto 을: 증가했음을 반영하여, no 음에.",
+   "부족하- termina en vocal, así que el nominalizador es solo -ㅁ: 부족함. 으 se inserta solo tras raíces consonánticas.",
+   "다르다 tiene raíz vocálica 다르-, así que se nominaliza como 다름; 다르음 añade por error 으 tras vocal."
+  ],
+  "ow": {
+   "증가했음에 반영하여": "반영하다 es transitivo y necesita el marcador de objeto 을; con 에 se queda sin objeto.",
+   "증가했슴을 반영하여": "슴 es una grafía no estándar del nominalizador; tras 았/었 la forma estándar es 음 (증가했음).",
+   "증가했은을 반영하여": "은 es una terminación modificadora de sustantivo y no puede llevar 을; la cláusula debe nominalizarse como 증가했음.",
+   "올르음을 반영하여": "Las raíces en 르 solo duplican la ㄹ ante 아/어; el nominal es 오름 o, en pasado, 올랐음, nunca 올르음.",
+   "올랐음을 반영해여": "하여 se contrae en 해, no en 해여; la forma formal correcta es 반영하여 (o, en el habla, 반영해).",
+   "올랐음이 반영하여": "La partícula de sujeto 이 es incorrecta: 반영하다 es transitivo, así que el nominal debe llevar 을.",
+   "부족하음에 비추어": "부족하- tiene raíz vocálica, así que se nominaliza solo con -ㅁ (부족함); no se puede insertar 으.",
+   "부족함을 비추어": "En el sentido de «a la luz de», 비추다 rige 에 (N에 비추어); con 을 se lee como iluminar literalmente.",
+   "부족함에 비춰어": "비추- + -어 se contrae en 비춰; 비춰어 añade un 어 redundante. La forma completa es 비추어.",
+   "많은을 반영하여": "많은 es un modificador de sustantivo y no puede llevar una partícula de caso; la forma nominalizada es 많음.",
+   "많음에 반영하여": "Aquí lo que se refleja es el número de solicitantes, objeto de 반영하다, así que debe ser 많음을.",
+   "많음을 반영하어": "Los verbos en 하다 toman -여 (하여) o se contraen en 해; 하어 no es una forma posible de 반영하다.",
+   "다르음에 비추어": "다르- termina en vocal, así que toma solo -ㅁ: 다름. 으 se añade únicamente tras consonante.",
+   "다른에 비추어": "다른 es un modificador que debe ir ante un sustantivo; no puede llevar 에. Se usa el nominalizado 다름.",
+   "다름으로 비추어": "La frase fija «a la luz de» es N에 비추어; 으로 («por medio de») rompe la colocación fija.",
+   "커지고 있음에 반영하여": "El crecimiento es lo que refleja la decisión, así que es el objeto de 반영하다 y necesita 을, no 에.",
+   "커지고 있슴을 반영하여": "있- toma el nominalizador -음 (있음); 있슴 es una antigua grafía no estándar corregida en 1988.",
+   "커지고 있는을 반영하여": "있는 es una terminación modificadora y no puede ir seguida de 을; primero se nominaliza como 있음."
+  }
+ },
+ "instead-of-eun-chae-ro-neun": {
+  "t": "-(으)ㄴ 채로는 – (no) estando todavía en ese estado",
+  "x": "Añade el modificador pasado -(으)ㄴ al verbo y luego 채로는: 신은 채로는, 앉은 채로는; las raíces en ㄹ pierden la ㄹ (열다 → 연 채로는). Negativo: -지 않은 채로는. 채 solo toma -(으)ㄴ, nunca -는 ni -(으)ㄹ. El simple -(으)ㄴ 채로 solo describe hacer algo en un estado; el tema 는 convierte ese estado en una condición limitante, así que sigue una restricción (-(으)ㄹ 수 없다, -(으)면 안 되다). \"문을 연 채로는 잠들 수 없다.\" (No puedo dormir con la puerta abierta.) \"신발을 신은 채로는 들어가면 안 된다.\" (No se puede entrar con los zapatos puestos.)",
+  "mw": [
+   "열다 es un verbo con raíz en ㄹ: la ㄹ cae ante -ㄴ y no se añade 으, así que la forma es 연 채로는, no 열은.",
+   "채 es un sustantivo dependiente y necesita un modificador, no un nominalizador: 확인하지 않은 채로는, no 않음.",
+   "채 expresa un estado que deja una acción completada, así que toma el modificador pasado 신은, nunca el futuro -을 (신을)."
+  ],
+  "ow": {
+   "열은 채로는": "열다 es una raíz en ㄹ: la ㄹ cae ante -ㄴ y no se inserta 으, así que la forma correcta es 연.",
+   "열을 채로는": "채 necesita el modificador pasado para un estado resultante; el prospectivo -을 (열을) no puede preceder a 채.",
+   "여는 채로는": "El modificador de presente -는 describe una acción en curso; 채 requiere una acción completada, así que 연 채로는.",
+   "신는 채로는": "채 solo sigue al modificador pasado -(으)ㄴ, pues marca un estado dejado por una acción terminada: 신은.",
+   "신을 채로는": "El modificador prospectivo -을 se refiere a una acción no realizada; 채 necesita la forma completada 신은.",
+   "신음 채로는": "신음 es una forma nominalizada (y un sustantivo que significa «gemido»); ante 채 se requiere un modificador 신은.",
+   "확인하지 않는 채로는": "채 no toma el modificador de presente -는; el estado de no haber comprobado necesita 않은.",
+   "확인하지 않을 채로는": "El prospectivo -을 no puede preceder a 채; con el auxiliar 않- la forma es 않은 채로는.",
+   "확인하지 않았은 채로는": "El modificador -은 ya marca lo completado, así que el pasado extra 았 (않았은) es agramatical.",
+   "켜은 채로는": "켜- termina en vocal, así que -ㄴ se une directamente (켠); -은 es solo para raíces con consonante.",
+   "켜는 채로는": "채 marca un estado resultante de un acto terminado, así que necesita 켠, no el presente 켜는.",
+   "켰은 채로는": "El tiempo pasado no se duplica en los modificadores: -ㄴ solo da el sentido de completado, así que 켠, no 켰은.",
+   "입력하지 않음 채로는": "않음 es una forma nominalizadora; el sustantivo dependiente 채 debe ir precedido del modificador 않은.",
+   "입력하지 않고 채로는": "-고 es un conectivo de cláusulas y no puede modificar a un sustantivo; 채 necesita el modificador 않은.",
+   "입력하지 않던 채로는": "El retrospectivo -던 no se usa ante 채; el estado resultante se expresa con 않은.",
+   "앉는 채로는": "앉다 debe tomar -은 (앉은) ante 채 para mostrar la postura ya adoptada; el presente -는 es incorrecto.",
+   "앉을 채로는": "El prospectivo 앉을 describe un sentarse que no ha ocurrido; 채 requiere la forma completada 앉은.",
+   "앉아은 채로는": "El conectivo -아 no puede ir seguido del modificador 은; la forma es simplemente 앉은."
+  }
  }
 }
