@@ -31,7 +31,7 @@ export const FEATURE = {
 
 // Ẩn thứ chỉ có trên web / thông báo tạm (toast "chế độ thử nghiệm", nút cài PWA, nút báo lỗi) – app Android không hiện
 // + nút 'Đăng nhập Google' (#avatarBtn.gsi, hiện chữ G khi chưa đăng nhập) và gợi ý trong ô tra từ (bị cắt 'Se…' ở khung hẹp): ảnh store không hiện
-export const HIDE = '#toast,.install-nudge,#installBtn,.lk-rep,#lkRep,#avatarBtn.gsi{display:none!important}#gq::placeholder{color:transparent!important}';
+export const HIDE = '#toast,.install-nudge,#installBtn,.lk-rep,#lkRep,#avatarBtn.gsi{display:none!important}#gq::placeholder{color:transparent!important}.hb-s em{display:none!important}';
 
 export const BG = `background:radial-gradient(900px 700px at 100% -5%,rgba(255,176,84,.30),transparent 60%),radial-gradient(900px 800px at -15% 105%,rgba(31,122,114,.55),transparent 60%),linear-gradient(165deg,#0B3233,#0F3D3E 45%,#123f40);`;
 export const BASECSS = `*{box-sizing:border-box;margin:0}body{overflow:hidden;font-family:"Be Vietnam Pro","Noto Sans","Noto Sans CJK JP",system-ui,sans-serif;color:#fff;${BG}position:relative}
