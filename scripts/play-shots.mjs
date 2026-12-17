@@ -40,8 +40,9 @@ async function appContext(browser, lang, dark, kind) {
   const cap = CAPTURE[kind];
   const ctx = await browser.newContext({ viewport: { width: cap.width, height: cap.height }, isMobile: true, hasTouch: true, deviceScaleFactor: cap.dsf, colorScheme: dark ? 'dark' : 'light', locale: lang });
   await ctx.addInitScript(css => { addEventListener('DOMContentLoaded', () => { const s = document.createElement('style'); s.textContent = css; document.head.appendChild(s); }); }, HIDE);
+  await ctx.addInitScript(() => { try { localStorage.setItem('lk.ux1.pk', 'ielts'); } catch (e) { /* đã chọn mục tiêu: vào thẳng Hôm nay, không dừng ở màn chọn mục tiêu */ } });
   const page = await ctx.newPage();
-  const url = r => `${BASE}?sandbox=1&demo=1&hl=${lang}#/${r}`;
+  const url = r => `${BASE}?sandbox=1&demo=1&tphoto=1&hl=${lang}#/${r}`; // tphoto=1: giáo viên Emma/James (ảnh) như app thật; sandbox mặc định hiện bộ 2D dự phòng
   await page.goto(url('home'), { waitUntil: 'load' }).catch(() => {}); await sleep(5000); // demo=1 gieo thẻ, chuỗi ngày (chỉ khi máy chưa có dữ liệu)
   if (/#\/welcome/.test(page.url())) { // dự phòng: đi qua màn chào như contrast.mjs
     await page.goto(url('welcome/setup'), { waitUntil: 'load' }).catch(() => {}); await sleep(2500);
@@ -61,7 +62,7 @@ async function shoot(page, url, s) {
     if (!el) throw new Error(`✗ #/${s.r}: không thấy ${sel}`);
     await el.evaluate(e => e.click()); await sleep(3000); // nút nhún liên tục (lsnBob) → Playwright click chờ 'ổn định' mãi
   }
-  await page.evaluate(() => scrollTo(0, 0)).catch(() => {}); await sleep(300);
+  await page.evaluate(y => { scrollTo(0, y); document.querySelectorAll('main,#view').forEach(e => { e.scrollTop = y; }); }, s.scroll || 0).catch(() => {}); await sleep(300);
   return page.screenshot();
 }
 
