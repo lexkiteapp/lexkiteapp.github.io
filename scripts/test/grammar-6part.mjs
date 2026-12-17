@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 // Hồi quy cổng grammar-6part (docs/specs/grammar-6part-tl.md): bản thật ko + ja xanh; điểm chưa chuyển chỉ đếm; mỗi kiểu hỏng của điểm đã chuyển phải làm cổng đỏ đúng thông báo.
 import fs from 'node:fs';
+import zlib from 'node:zlib';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'g6-'));
-const clone = o => JSON.parse(JSON.stringify(o)), J = f => JSON.parse(fs.readFileSync(f, 'utf8'));
-const LANGS = fs.readdirSync('content/target/ko/gx').filter(f => f.endsWith('.json')).map(f => f.slice(0, -5));
+const clone = o => JSON.parse(JSON.stringify(o)), J = f => JSON.parse(fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : zlib.gunzipSync(fs.readFileSync(f + '.gz')).toString('utf8'));
+const LANGS = fs.readdirSync('content/target/ko/gx').filter(f => /\.json(\.gz)?$/.test(f)).map(f => f.replace(/\.json(\.gz)?$/, ''));
 const load = tl => ({ inv: J(`content/target/${tl}/grammar-inventory.json`), dr: J(`content/target/${tl}/drills.json`), gx: Object.fromEntries(LANGS.map(l => [l, J(`content/target/${tl}/gx/${l}.json`)])) });
 const run = (tl, d) => {
   const g = path.join(dir, `gx-${tl}`); fs.mkdirSync(g, { recursive: true });

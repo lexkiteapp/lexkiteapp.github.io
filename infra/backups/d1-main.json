@@ -4,6 +4,46 @@
  "db": "lexkite-sync",
  "items": [
   {
+   "name": "lexkite-d1-main-20261217.bak.ndjson",
+   "day": "2026-12-17",
+   "week": "2026-W51",
+   "at": "2026-12-17T05:59:46.728Z",
+   "sha256": "095bd4799e92b2a2177c2c87cd4e7da67f535257b644dca0efaa1d8fa2372294",
+   "size": 5559493,
+   "rows": 1523,
+   "counts": {
+    "users": 352,
+    "docs": 492,
+    "league_member": 26,
+    "league_week": 63,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 499,
+    "reports": 16,
+    "report_events": 51,
+    "config": 22,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 1,
+    "api_keys": 1
+   },
+   "copies": [
+    {
+     "driveId": 28,
+     "fileId": "1vAXlqzaiPhIvI5Xn_YkKj_bZ_A1SB2Li"
+    },
+    {
+     "driveId": 47,
+     "fileId": "1QZwvnS5mroCYw4k_TwSiYG2vGInEvcRo"
+    }
+   ]
+  },
+  {
    "name": "lexkite-d1-main-20261215.bak.ndjson",
    "day": "2026-12-15",
    "week": "2026-W51",
@@ -678,5 +718,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T19:33:27.487Z"
+ "updated": "2026-12-17T05:59:46.728Z"
 }

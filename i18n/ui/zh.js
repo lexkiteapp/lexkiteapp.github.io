@@ -1029,6 +1029,8 @@
 "Điều khoản sử dụng":"使用条款",
 "Điểm mạnh":"优点",
 "Đoán nghĩa, rồi chạm để lật":"猜测含义，然后点击翻转",
+"Đoán từ của bạn trong 6 lượt, chia sẻ ô màu":"6 次内猜出你学过的词，并分享颜色格",
+"Đoán từ mỗi ngày":"每日猜词",
 "Đoạn văn học thuật ngắn":"简短学术文章",
 "Đáp án":"答案",
 "Đáp án:":"答案：",

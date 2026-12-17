@@ -1029,6 +1029,8 @@
 "Điều khoản sử dụng":"Kullanım koşulları",
 "Điểm mạnh":"Güçlü yönler",
 "Đoán nghĩa, rồi chạm để lật":"Anlamını tahmin edin, ardından çevirmek için dokunun",
+"Đoán từ của bạn trong 6 lượt, chia sẻ ô màu":"6 denemede kendi kelimelerinden birini bul, renkleri paylaş",
+"Đoán từ mỗi ngày":"Günün kelime tahmini",
 "Đoạn văn học thuật ngắn":"Kısa akademik metinler",
 "Đáp án":"Cevap",
 "Đáp án:":"Cevap:",

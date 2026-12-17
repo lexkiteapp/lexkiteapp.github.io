@@ -31,6 +31,21 @@
    "Xong rồi!": "All done!",
    "{a}/{b} đã nối": "{a}/{b} matched",
    "Ảnh minh họa đang mở dần – thử chế độ khác nhé": "Pictures are still being added – try another mode",
-   "Ảnh {n}": "Picture {n}"
-  });
+   "Ảnh {n}": "Picture {n}",
+"{n} chữ": "{n} letters",
+"Gợi ý một chữ": "Reveal a letter",
+"Gửi đoán": "Submit guess",
+"Xóa chữ": "Delete letter",
+"đúng chỗ": "correct spot",
+"sai chỗ": "wrong spot",
+"không có": "not in word",
+"Chữ thứ {n} là {l}": "Letter {n} is {l}",
+"Cần đủ {n} chữ": "Needs {n} letters",
+"Chưa phải từ tiếng Anh": "Not an English word",
+"Đúng ở lượt {n}/6!": "Solved in {n}/6!",
+"Đáp án: {w}": "Answer: {w}",
+"Chuỗi thắng": "Win streak",
+"Tỉ lệ thắng": "Win rate",
+"Mình đoán từ Lexkite hôm nay {n}/6: {g}": "I guessed the Lexkite word of the day in {n}/6: {g}",
+});
 })(typeof self !== 'undefined' ? self : this);

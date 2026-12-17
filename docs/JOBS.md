@@ -124,6 +124,7 @@ Nguồn duy nhất: `infra/jobs.json`. Sinh lại: `node scripts/jobs/gen.mjs --
 | 17:50 | `content-factory` | `50 17 * * *` | render | cf_pool, grabcast_ai, gh_minutes | 90 | grabcast_text≈300 | — |
 | 18:30 | `voice-misses` | `30 18 * * *` | render | d1_main, gh_minutes | 15 | d1_main_reads≈20000 | — |
 | 19:00 | `audio` | `0 19 * * *` | render | gh_minutes | 60 | — | — |
+| 19:17 | `security-scan` | `17 19 * * *`<br>`47 19 * * 0` | reports | gh_minutes | 35 | — | — |
 | 19:17 | `audit-all` | `17 19 * * 1,4` | reports | gh_minutes | 300 | — | — |
 | 19:17 | `learn-e2e` | `17 19 * * *` | reports | gh_minutes | 25 | — | — |
 | 20:23 | `npm-test-nightly` | `23 20 * * *` | reports | gh_minutes | 30 | — | — |

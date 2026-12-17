@@ -132,4 +132,6 @@
 'Điền từ ngữ pháp, giải thích bằng ngôn ngữ của bạn': 'Grammar gap-fill with explanations in your language', 'Luyện theo định dạng JLPT': 'JLPT-format practice', 'Từ mới, ngữ pháp và cuộc gọi AI mỗi ngày': 'New words, grammar and an AI call every day', 'Luyện định dạng DELE/SIELE': 'DELE/SIELE format practice', 'Luyện định dạng DELF/DALF': 'DELF/DALF format practice', 'Luyện định dạng Celpe-Bras': 'Celpe-Bras format practice', 'Đọc, nghe, viết, nói theo cấu trúc đề thi': 'Reading, listening, writing and speaking in the exam format', 'Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn': 'Verb conjugation and grammar, explained in your language', 'Luyện tiếng Bồ Đào Nha': 'Portuguese practice',
 'Ghép tranh': 'Picture match',
 'Nối 6 ảnh với đúng từ – nhìn là nhớ': 'Match 6 pictures to their words – see it, remember it',
+"Đoán từ mỗi ngày": "Daily word guess",
+"Đoán từ của bạn trong 6 lượt, chia sẻ ô màu": "Guess one of your own words in 6 tries and share the colours",
 }); })(typeof self !== 'undefined' ? self : this);

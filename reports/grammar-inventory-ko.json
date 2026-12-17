@@ -1,12 +1,12 @@
 {
- "points": 190,
+ "points": 300,
  "byLevel": {
   "A1": 44,
   "A2": 44,
-  "B1": 44,
-  "B2": 38,
-  "C1": 10,
-  "C2": 10
+  "B1": 73,
+  "B2": 74,
+  "C1": 47,
+  "C2": 18
  },
  "taughtAtLevel": {
   "A1": 0,
@@ -19,6 +19,6 @@
  "taught": 0,
  "lessons": 0,
  "lessonsMapped": 0,
- "queued": 190,
- "errors": 0
+ "queued": 300,
+ "errors": 1
 }
