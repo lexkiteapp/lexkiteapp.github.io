@@ -130,3 +130,5 @@ Evaluate your progress at the end of each 30-day stage:
 4. *Can you form simple questions to ask for help, clarify directions, or inquire about prices in common travel scenarios?*
 
 Learning English independently from scratch does not demand exceptional innate talent; it demands an honest starting diagnosis, reliable habit loops, and high-frequency practice. Remember that making mistakes is a natural and necessary sign of active learning. Celebrate small daily wins, track your consistency, start your journey today with the [Lexkite placement test](/#/placement), practice your pronunciation, and witness tangible communicative confidence unfold over the next 90 days!
+
+Related reading: [phrasal verbs with get and their meanings](/en/blog/phrasal-verbs-with-get-meanings-and-examples/).

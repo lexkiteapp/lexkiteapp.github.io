@@ -222,3 +222,5 @@ Use *if/whether* or the question word, then normal statement order: *He asked wh
 ### Is reported speech the same as indirect speech?
 
 Yes. *Reported speech* and *indirect speech* are two names for the same structure. Some textbooks also use *indirect speech* for polite indirect questions such as *Do you know where she is?*, which use the same word order.
+
+Related reading: [indirect questions in English](/en/blog/indirect-questions-in-english/) and [question tags in English](/en/blog/question-tags-in-english/).
