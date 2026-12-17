@@ -182,6 +182,7 @@
     pxw: ['js/i18n/en/rhythm.js', 'js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'cpack/game/game-crossword.js', 'cpack/play-app/xw-core.js', 'cpack/play-app/play-crossword.js'], // 🧩 Ô chữ mỗi ngày (game-system P5; khung Stitch game-crossword)
     pwd: ['js/i18n/en/rhythm.js', 'js/i18n/en/lazyui.js', 'cpack/play-app/play-wordle.js'],
     ppn: ['js/i18n/en/rhythm.js', 'js/i18n/en/lazyui.js', 'js/i18n/en/lesson.js', 'cpack/play-app/play-piano.js'], // 🎹 Đàn trọng âm
+    phv: ['js/i18n/en/rhythm.js', 'js/i18n/en/v2.js', 'js/i18n/en/lazyui.js', 'cpack/play-app/play-hive.js'], // 🐝 Tổ ong chữ
     ppm: ['js/i18n/en/rhythm.js', 'js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'cpack/game/game-picmatch.js', 'cpack/play-app/play-picmatch.js'], // 🖼️ Ghép tranh
     pgames: ['js/i18n/en/rhythm.js', 'cpack/play-app/match-v2.js', 'js/study-games.js', 'js/pron/coach.js', 'cpack/play-app/play-blitz.js', 'cpack/play-app/play-rhythm.js'], // ⚡ Thử thách 60 giây (docs/specs/play-learn.md)
     rmodes: ['js/i18n/en/rmodes.js', 'js/study-modes.js'], // 🔁 Ôn tập đa chế độ (Gõ phản xạ · Nghe chọn nghĩa) + ✍️ thẻ "Câu của bạn" [P2-1.2/P2-1.1-UI]
