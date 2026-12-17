@@ -1,0 +1,99 @@
+# 🔐 Quét an ninh hằng đêm (17/12 – lượt chạy thử công cụ: gitleaks, osv-scanner, lychee). Đỏ → ci-triage mở issue ci-failure như mọi workflow.
+#  - gitleaks: commit 2 ngày gần nhất trên main + cây hiện tại, luật mặc định + allowlist đã kiểm tay (.gitleaks.toml). Bí mật thật → xoay khoá NGAY rồi mới xoá khỏi mã.
+#  - osv-scanner: lockfile công cụ web (root, scripts/lint-gate, scripts/ci/safe-area) – có lỗ hổng là đỏ; mobile chỉ báo (capacitor cli/assets cần nâng có kiểm, xem PR #4509).
+#  - lychee: link nội bộ trong dist (offline, không gọi mạng) – link hỏng là đỏ.
+#  - Stryker (hằng tuần): đột biến FSRS trong web/js/core.js, đo test lõi SRS có bắt lỗi thật không; điểm < sàn scripts/ci/stryker/floor.json (chỉ tăng) là đỏ.
+# Công cụ tải bản phát hành ghim phiên bản + kiểm sha256 (không action bên thứ ba). 1 job, đêm 02:17 giờ VN, ~10 phút.
+name: Security scan
+on:
+  schedule:
+    - cron: '17 19 * * *'   # 02:17 giờ Việt Nam: quét an ninh + link
+    - cron: '47 19 * * 0'   # 02:47 sáng thứ Hai giờ VN: thêm đột biến lõi SRS (Stryker, ~20 phút)
+  workflow_dispatch:
+    inputs:
+      mutation: { description: '1 = chạy cả đột biến lõi SRS', required: false, default: '0' }
+permissions:
+  contents: read
+concurrency:
+  group: security-scan-${{ github.ref }}-${{ github.event.schedule || 'manual' }}
+  cancel-in-progress: true
+jobs:
+  scan:
+    if: ${{ github.event.schedule != '47 19 * * 0' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 200, persist-credentials: false }
+      - name: Tải công cụ (ghim phiên bản + sha256)
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          mkdir -p ~/bin out && cd ~/bin
+          dl() { curl -fsSL --retry 3 -o "$1" "$2" && echo "$3  $1" | sha256sum -c -; }
+          dl gl.tgz https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+          dl osv-scanner https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_linux_amd64 fb7dab19a8bd9bbe5c3189f09d4b7ee1820c9553a23bac202648a56efd2f6ee8
+          dl ly.tgz https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-gnu.tar.gz 1f4e0ef7f6554a6ed33dd7ac144fb2e1bbed98598e7af973042fc5cd43951c9a
+          tar xzf gl.tgz gitleaks && mkdir ly && tar xzf ly.tgz -C ly && find ly -name lychee -type f -exec mv {} lychee \; && chmod +x osv-scanner lychee
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+      - name: gitleaks
+        id: gl
+        timeout-minutes: 5
+        run: |
+          rc=0
+          gitleaks git --no-banner --redact --config .gitleaks.toml --log-opts="--since=2.days" -f json -r out/gitleaks-git.json . || rc=1
+          gitleaks dir --no-banner --redact --config .gitleaks.toml -f json -r out/gitleaks-dir.json . || rc=1
+          jq -r '.[] | "- \(.RuleID) `\(.File):\(.StartLine)` \(.Commit[0:8] // "")"' out/gitleaks-*.json | sort -u | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+      - name: osv-scanner
+        id: osv
+        if: ${{ !cancelled() }}
+        timeout-minutes: 8
+        run: |
+          rc=0
+          osv-scanner scan source -L package-lock.json -L scripts/lint-gate/package-lock.json -L scripts/ci/safe-area/package-lock.json --format markdown > out/osv.md || rc=1
+          { echo "### osv-scanner (cổng)"; cat out/osv.md; } >> "$GITHUB_STEP_SUMMARY"
+          { echo "### osv-scanner mobile (chỉ báo)"; osv-scanner scan source -L mobile/package-lock.json --format markdown || true; } >> "$GITHUB_STEP_SUMMARY"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+      - name: lychee (link nội bộ dist, offline)
+        id: ly
+        if: ${{ !cancelled() }}
+        timeout-minutes: 12
+        run: |
+          npm ci --no-audit --no-fund && bash scripts/build-web.sh > /dev/null
+          rc=0
+          # Như Cloudflare Pages: /x → x.html, /x/ → x/index.html. Bỏ: trang từ/từ điển do Functions + R2 phục vụ (không có trong dist), font app qua <base href="/">, mẫu thư {{…}}.
+          lychee --offline --no-progress --root-dir "$PWD/dist" --fallback-extensions html --index-files index.html \
+            --exclude '/[a-z]{2}/words(/|$)' --exclude '/vi/tu-dien/' --exclude '/[a-z]{2}/dictionary/' --exclude '/app/fonts/' --exclude-path 'dist/templates' \
+            --format markdown --output out/lychee.md 'dist/**/*.html' || rc=1
+          { echo "### lychee"; head -c 60000 out/lychee.md; } >> "$GITHUB_STEP_SUMMARY"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with: { name: security-scan, path: out/, retention-days: 14 }
+      - name: Kết luận
+        if: ${{ !cancelled() }}
+        env: { GL: '${{ steps.gl.outputs.rc }}', OSV: '${{ steps.osv.outputs.rc }}', LY: '${{ steps.ly.outputs.rc }}' }
+        run: |
+          echo "gitleaks=$GL osv=$OSV lychee=$LY"
+          [ "$GL$OSV$LY" = "000" ]
+  mutation:
+    if: ${{ github.event.schedule == '47 19 * * 0' || inputs.mutation == '1' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Stryker lõi SRS
+        timeout-minutes: 35
+        run: |
+          (mkdir -p /tmp/sk && cd /tmp/sk && npm init -y >/dev/null && timeout 180 npm i --no-audit --no-fund @stryker-mutator/core@10.1.1 >/dev/null)
+          mkdir -p out
+          NODE_OPTIONS="--import $PWD/scripts/ci/stryker/vm-env.mjs" /tmp/sk/node_modules/.bin/stryker run scripts/ci/stryker/stryker.conf.json 2>&1 | tail -15
+          git checkout -- web/js/core.js   # inPlace: trả lại mã gốc
+          node scripts/ci/stryker/score.mjs
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with: { name: mutation-srs, path: out/, retention-days: 14 }

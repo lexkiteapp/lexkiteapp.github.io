@@ -1,0 +1,26 @@
+# gitleaks (workflow security-scan.yml): luật mặc định + allowlist cho các nhiễu đã kiểm tay 17/12/2026 (lượt chạy thử toàn lịch sử: 0 bí mật thật).
+# Thêm mục mới chỉ khi đã xác minh KHÔNG phải bí mật thật; ghi lý do ngay trên dòng.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Khoá công khai theo thiết kế + giá trị giả trong test"
+regexTarget = "match"   # regexes bên dưới so với cả đoạn khớp (gồm tên khoá), không chỉ phần bí mật
+paths = [
+  '''^content/blog/media/[^/]+\.json$''',          # khoá object R2 của ảnh blog ("key":"p/…")
+  '''^scripts/stories/audio-state\.json$''',       # khoá object audio truyện
+  '''^docs/codemap\.json$''',                      # chỉ mục tên tệp/ký hiệu
+  '''^(web|extension/app)/js/firebase-config\.js$''',   # Firebase web apiKey: công khai theo thiết kế (giới hạn bằng referrer)
+  '''^functions/api/account\.js$''',               # cùng Firebase web apiKey (Identity Toolkit REST)
+  '''^mobile/android/app/google-services\.json$''',     # cấu hình Firebase Android: công khai
+  '''^(web|extension/app)/js/ota-key\.js$''',      # khoá CÔNG KHAI ECDSA kiểm chữ ký OTA
+  '''^native/android/core/src/main/kotlin/com/lexkite/app/core/content/Content\.kt$''',   # cùng khoá công khai OTA
+  '''^native/android/feature-vocab/src/main/kotlin/com/lexkite/app/feature/vocab/StudyReview\.kt$''',   # L10nKey.* – không phải bí mật
+  '''^scripts/test/(accounts|admin-share|ai-chain|api-security|blog-images|crashlytics|keys|pr-check|quota|social-auto|social-mgr|social-proxy|studio)\.mjs(\.bak)?$''',   # giá trị giả (…TEST…, SECRET…) để test che/giấu khoá
+  '''^content/target/ko/core-21\.report\.json$''', # chữ "Key = …" trong báo cáo nội dung
+]
+regexes = [
+  '''translationKey:\s*\S+''',   # front-matter blog nối bản dịch
+  '''indexNowKey"\s*:\s*"[^"]+"''',   # khoá IndexNow: công khai (phục vụ tại /<key>.txt)
+  '''key:\s*vieneu-[\w.-]+''',   # khoá cache actions/cache
+]
