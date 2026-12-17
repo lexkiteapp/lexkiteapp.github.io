@@ -32,6 +32,36 @@
       "reason": "Ảnh chụp riêng rig giáo viên (C05): vùng nhân vật = art 2D đã duyệt của web/teach (Ama/Carlos, characters.json), không phải UI nên không thuộc bảng token; nền quanh nhân vật vẫn được kiểm. Màn bài học/onboarding có giáo viên vẫn kiểm đầy đủ."
     },
     {
+      "match": "ios-emma-*",
+      "rect": [
+        64,
+        0,
+        262,
+        338
+      ],
+      "reason": "Ảnh chụp riêng rig giáo viên ảnh (Emma/James, ảnh thật chủ đã duyệt 8/12, web/cpack/teacher/photo.js): rect = đúng khung cắt ảnh TeacherPhotoFit (ảnh 1080×1397 cao 338 pt, giữa, đứng đáy trong khung 390×338 → x 64,4–325,6), không phải UI nên không thuộc bảng token; nền hai bên vẫn được kiểm. Màn có giáo viên vẫn kiểm đầy đủ."
+    },
+    {
+      "match": "ios-james-*",
+      "rect": [
+        59,
+        0,
+        272,
+        338
+      ],
+      "reason": "Ảnh chụp riêng rig giáo viên ảnh (Emma/James, ảnh thật chủ đã duyệt 8/12, web/cpack/teacher/photo.js): rect = đúng khung cắt ảnh TeacherPhotoFit (ảnh 1122×1397 cao 338 pt, giữa, đứng đáy trong khung 390×338 → x 59,3–330,7), không phải UI nên không thuộc bảng token; nền hai bên vẫn được kiểm. Màn có giáo viên vẫn kiểm đầy đủ."
+    },
+    {
+      "match": "ios-watchplayer-*",
+      "rect": [
+        16,
+        115,
+        358,
+        202
+      ],
+      "reason": "Khung video YouTube 16:9 (WatchPlayerView.stage, x 16–374, y 115,3–316,7 pt): nội dung media (WKWebView nền đen của trình phát), không phải UI tự vẽ; ảnh chụp dùng ô giả tối cố định (WatchSnapshotTests.placeholder) thay video. Thanh công cụ, chú thích, ghi chú quanh khung vẫn được kiểm."
+    },
+    {
       "match": "android-teacher-*",
       "rect": [
         30,

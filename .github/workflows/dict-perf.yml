@@ -32,6 +32,8 @@ jobs:
           BASE="$LX_IN1"; [ -n "$BASE" ] || BASE=$([ "$LX_IN2" = main ] && echo "$LX_IN3" || git merge-base origin/main HEAD)
           git worktree add -q /tmp/base "$BASE" && echo "base=$(git -C /tmp/base rev-parse --short HEAD)"
           [ -f /tmp/base/scripts/lexicon/shards.mjs ] && node /tmp/base/scripts/lexicon/shards.mjs --out /tmp/base/web || echo "bản trước chưa có mảnh"
+          # extension/app không còn commit (13/12, #4065) → dựng add-on trước khi nạp; thiếu bước này add-on không tra được (đỏ từ 13/12)
+          [ -f /tmp/base/scripts/build-extension.sh ] && (cd /tmp/base && bash scripts/build-extension.sh >/dev/null) || echo "bản trước chưa có build-extension"
           node scripts/test/dict-perf.mjs --root /tmp/base --label before --json /tmp/before.json || true
         env:
           LX_IN1: ${{ inputs.base }}
@@ -39,6 +41,7 @@ jobs:
           LX_IN3: ${{ github.event.before }}
       - name: Sau
         run: |
+          bash scripts/build-extension.sh >/dev/null
           node scripts/lexicon/shards.mjs --out web
           node scripts/test/dict-perf.mjs --label after --json /tmp/after.json --strict
       - name: Bảng so sánh
