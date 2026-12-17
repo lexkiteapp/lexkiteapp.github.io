@@ -783,6 +783,22 @@ export const REG = {
    "lease": false
   },
   {
+   "id": "security-scan",
+   "workflow": "security-scan.yml",
+   "cron": [
+    "17 19 * * *",
+    "47 19 * * 0"
+   ],
+   "priority": "reports",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 35,
+   "est": {},
+   "lease": false,
+   "_note": "gitleaks + osv-scanner + lychee hằng đêm; Stryker lõi SRS sáng thứ Hai giờ VN (scripts/ci/stryker)"
+  },
+  {
    "id": "seo-gsc",
    "workflow": "seo-gsc.yml",
    "cron": [
