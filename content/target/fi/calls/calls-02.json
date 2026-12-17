@@ -1,0 +1,1144 @@
+[
+ {
+  "id": "fi-appointment",
+  "em": "📞",
+  "lv": "A2",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Ajanvaraus",
+  "tr": "Making and changing an appointment",
+  "role": "a friend or receptionist",
+  "words": [
+   "aika",
+   "parturi",
+   "siirtää",
+   "vapaa",
+   "aamu",
+   "iltapäivä",
+   "sopia",
+   "peruuttaa"
+  ],
+  "phrases": [
+   [
+    "Haluaisin varata ajan.",
+    "I would like to book a time."
+   ],
+   [
+    "Onko perjantaina vapaata?",
+    "Is Friday free?"
+   ],
+   [
+    "Voimmeko siirtää aikaa?",
+    "Can we move the time?"
+   ],
+   [
+    "Aamupäivä sopii paremmin.",
+    "The morning suits me better."
+   ],
+   [
+    "Kiitos, nähdään silloin.",
+    "Thanks, see you then."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei! Haluatko varata ajan parturiin?",
+    "o": [
+     "Kyllä, haluaisin ajan tällä viikolla.",
+     "Onko perjantaina vapaata aikaa?",
+     "Tarvitsen ajan hiustenleikkuuseen."
+    ],
+    "min": 2,
+    "kw": [
+     "aika",
+     "parturi"
+    ],
+    "br": [
+     [
+      "hiustenleikkuu",
+      "Hiustenleikkuu, selvä."
+     ],
+     [
+      "perjantai|vapaata",
+      "Perjantaina on vapaata."
+     ],
+     [
+      "tällä viikolla|haluaisin",
+      "Tällä viikolla onnistuu."
+     ]
+    ],
+    "re": "Katsotaan vapaita aikoja.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Perjantaina on vapaa aika kello kaksi.",
+    "o": [
+     "Kello kaksi sopii hyvin.",
+     "Onko aamulla toista aikaa?",
+     "Iltapäivä on minulle vaikea."
+    ],
+    "min": 2,
+    "kw": [
+     "sopii",
+     "aamu"
+    ],
+    "br": [
+     [
+      "sopii",
+      "Kello kaksi sopii, hienoa."
+     ],
+     [
+      "aamulla",
+      "Aamulla on toinen aika."
+     ],
+     [
+      "iltapäivä|vaikea",
+      "Iltapäivä on vaikea, ymmärrän."
+     ]
+    ],
+    "re": "Katsotaan aamua.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Aamulla on aika kello kymmenen.",
+    "o": [
+     "Kymmenen sopii paremmin.",
+     "Otetaan aamuaika, kiitos.",
+     "Voinko tulla vähän myöhemmin?"
+    ],
+    "min": 2,
+    "kw": [
+     "kymmenen",
+     "myöhemmin"
+    ],
+    "br": [
+     [
+      "myöhemmin",
+      "Vähän myöhemmin käy myös."
+     ],
+     [
+      "kymmenen|aamuaika",
+      "Aamuaika kello kymmenen, selvä."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Selvä, varaan ajan kello kymmeneksi.",
+    "o": [
+     "Kiitos. Mitä minun pitää tuoda?",
+     "Voinko siirtää aikaa tarvittaessa?",
+     "Kuinka kauan leikkuu kestää?"
+    ],
+    "min": 2,
+    "kw": [
+     "siirtää",
+     "kestää"
+    ],
+    "br": [
+     [
+      "tuoda",
+      "Et tarvitse tuoda mitään."
+     ],
+     [
+      "siirtää",
+      "Voit siirtää aikaa soittamalla."
+     ],
+     [
+      "kestää|leikkuu",
+      "Leikkuu kestää noin puoli tuntia."
+     ]
+    ],
+    "re": "Kaikki on selvää.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Voit siirtää aikaa soittamalla meille.",
+    "o": [
+     "Hyvä, soitan jos suunnitelmat muuttuvat.",
+     "Selvä, nähdään perjantaina.",
+     "Kiitos avusta ja hei!"
+    ],
+    "min": 2,
+    "kw": [
+     "soittaa",
+     "nähdään"
+    ],
+    "br": [
+     [
+      "soitan|muuttuvat",
+      "Hyvä, soita jos suunnitelmat muuttuvat."
+     ],
+     [
+      "nähdään|perjantaina",
+      "Nähdään perjantaina!"
+     ],
+     [
+      "kiitos",
+      "Ei kestä, hei hei!"
+     ]
+    ],
+    "re": "Nähdään perjantaina!",
+    "next": null
+   }
+  },
+  "end": "Kiitos soitosta. Nähdään perjantaina!"
+ },
+ {
+  "id": "fi-weekend",
+  "em": "🎈",
+  "lv": "A2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Viikonloppusuunnitelmat",
+  "tr": "Weekend plans with a friend",
+  "role": "a friend",
+  "words": [
+   "viikonloppu",
+   "retki",
+   "elokuva",
+   "sää",
+   "järvi",
+   "eväät",
+   "tavata",
+   "vapaa"
+  ],
+  "phrases": [
+   [
+    "Mitä teet viikonloppuna?",
+    "What are you doing at the weekend?"
+   ],
+   [
+    "Lähdetkö retkelle?",
+    "Will you come for a trip?"
+   ],
+   [
+    "Sää näyttää hyvältä.",
+    "The weather looks good."
+   ],
+   [
+    "Tavataan aamulla.",
+    "Let us meet in the morning."
+   ],
+   [
+    "Otan eväät mukaan.",
+    "I will bring snacks."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei! Mitä suunnitelmia sinulla on viikonlopuksi?",
+    "o": [
+     "Ajattelin lähteä retkelle järvelle.",
+     "Haluaisin nähdä uuden elokuvan.",
+     "Minulla ei ole vielä suunnitelmia."
+    ],
+    "min": 2,
+    "kw": [
+     "retki",
+     "elokuva"
+    ],
+    "br": [
+     [
+      "retke|järve",
+      "Retki järvelle kuulostaa hyvältä."
+     ],
+     [
+      "elokuva",
+      "Uusi elokuva kiinnostaa minuakin."
+     ],
+     [
+      "suunnitelmia",
+      "Tehdään suunnitelma yhdessä."
+     ]
+    ],
+    "re": "Tehdään suunnitelma yhdessä.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Retki kuulostaa hyvältä. Lähdetkö lauantaina vai sunnuntaina?",
+    "o": [
+     "Lauantai sopii paremmin.",
+     "Sunnuntaina minulla on enemmän aikaa.",
+     "Molemmat päivät käyvät."
+    ],
+    "min": 2,
+    "kw": [
+     "lauantai",
+     "sunnuntai"
+    ],
+    "br": [
+     [
+      "lauantai",
+      "Lauantai siis."
+     ],
+     [
+      "sunnuntai",
+      "Sunnuntai siis."
+     ],
+     [
+      "molemmat|käyvät",
+      "Valitaan lauantai."
+     ]
+    ],
+    "re": "Sovitaan päivä.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Otetaanko eväät mukaan?",
+    "o": [
+     "Minä tuon voileipiä ja hedelmiä.",
+     "Voin ostaa juomat matkalla.",
+     "Otetaan kahvia termospulloon."
+    ],
+    "min": 2,
+    "kw": [
+     "eväät",
+     "juoma"
+    ],
+    "br": [
+     [
+      "voilei|hedelm",
+      "Voileivät ja hedelmät, hienoa."
+     ],
+     [
+      "juomat|ostaa",
+      "Juomat matkalla, selvä."
+     ],
+     [
+      "kahvi|termos",
+      "Kahvi termospulloon, hyvä idea."
+     ]
+    ],
+    "re": "Hyvä idea.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Tavataanko asemalla kello yhdeksän?",
+    "o": [
+     "Sopii, olen siellä yhdeksältä.",
+     "Voisimmeko tavata kymmeneltä?",
+     "Tulen asemalle pyörällä."
+    ],
+    "min": 2,
+    "kw": [
+     "tavata",
+     "asema"
+    ],
+    "br": [
+     [
+      "kymmeneltä",
+      "Kymmeneltä käy myös."
+     ],
+     [
+      "pyörällä|asemalle",
+      "Pyörällä asemalle, selvä."
+     ],
+     [
+      "yhdeksä",
+      "Yhdeksältä asemalla, sovittu."
+     ]
+    ],
+    "re": "Sovittu.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Tarkistetaan vielä sää perjantaina.",
+    "o": [
+     "Hyvä idea, soitan sinulle silloin.",
+     "Toivottavasti ei sada.",
+     "Jos sataa, mennään elokuviin."
+    ],
+    "min": 2,
+    "kw": [
+     "sää",
+     "soittaa"
+    ],
+    "br": [
+     [
+      "elokuviin",
+      "Jos sataa, elokuva on hyvä varasuunnitelma."
+     ],
+     [
+      "ei sada|toivottavasti",
+      "Toivotaan poutaa."
+     ],
+     [
+      "soitan|idea",
+      "Soita perjantaina, tarkistetaan sää."
+     ]
+    ],
+    "re": "Tarkistetaan perjantaina.",
+    "next": null
+   }
+  },
+  "end": "Hienoa! Nähdään viikonloppuna."
+ },
+ {
+  "id": "fi-interview",
+  "em": "💼",
+  "lv": "B1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Työhaastattelu",
+  "tr": "A short job interview",
+  "role": "an interviewer",
+  "words": [
+   "kokemus",
+   "tehtävä",
+   "tiimi",
+   "vahvuus",
+   "asiakas",
+   "oppia",
+   "vastuu",
+   "aikataulu"
+  ],
+  "phrases": [
+   [
+    "Minulla on kokemusta asiakaspalvelusta.",
+    "I have experience in customer service."
+   ],
+   [
+    "Työskentelen hyvin tiimissä.",
+    "I work well in a team."
+   ],
+   [
+    "Opin uusia asioita nopeasti.",
+    "I learn new things quickly."
+   ],
+   [
+    "Pidän vastuullisista tehtävistä.",
+    "I like responsible tasks."
+   ],
+   [
+    "Milloin työ alkaisi?",
+    "When would the job start?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Kerro lyhyesti itsestäsi ja kokemuksestasi.",
+    "o": [
+     "Olen työskennellyt asiakaspalvelussa kolme vuotta ja pidän ihmisten auttamisesta.",
+     "Opiskelin kaupallista alaa ja tein kesätöitä myymälässä.",
+     "Minulla on kokemusta toimistotyöstä ja asiakkaiden neuvomisesta."
+    ],
+    "min": 2,
+    "kw": [
+     "kokemus",
+     "asiakaspalvelu"
+    ],
+    "br": [
+     [
+      "asiakaspalvelu|auttam",
+      "Asiakaspalvelukokemus on meille tärkeää."
+     ],
+     [
+      "opiskelin|kesätö",
+      "Opinnot ja kesätyöt antavat hyvän pohjan."
+     ],
+     [
+      "toimistotyö|neuvom",
+      "Toimistotyö ja neuvominen sopivat tehtävään."
+     ]
+    ],
+    "re": "Kiitos. Miksi haet tätä tehtävää?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Miksi haet tätä tehtävää?",
+    "o": [
+     "Tehtävä sopii osaamiseeni, ja haluan kehittyä työssäni.",
+     "Pidän yrityksen tavasta palvella asiakkaita.",
+     "Haluan työn, jossa voin käyttää kieliäni joka päivä."
+    ],
+    "min": 2,
+    "kw": [
+     "osaaminen",
+     "kehittyä"
+    ],
+    "br": [
+     [
+      "osaamiseeni|kehittyä",
+      "Kehittyminen työssä on hyvä tavoite."
+     ],
+     [
+      "palvella|asiakkaita",
+      "Asiakkaiden palveleminen on meille keskeistä."
+     ],
+     [
+      "kieliäni|käyttää",
+      "Kielitaidosta on tehtävässä hyötyä."
+     ]
+    ],
+    "re": "Ymmärrän. Mitkä ovat vahvuutesi tiimityössä?",
+    "next": "c"
+   },
+   "c": {
+    "m": "Mitkä ovat vahvuutesi tiimityössä?",
+    "o": [
+     "Kuuntelen muita ja jaan tietoa avoimesti.",
+     "Pysyn rauhallisena, vaikka aikataulu olisi kiireinen.",
+     "Autan mielelläni, jos kollegalla on vaikea tehtävä."
+    ],
+    "min": 2,
+    "kw": [
+     "tiimi",
+     "vahvuus"
+    ],
+    "br": [
+     [
+      "kuuntelen|avoimesti",
+      "Avoin tiedonjako auttaa koko tiimiä."
+     ],
+     [
+      "rauhallisena|kiireinen",
+      "Rauhallisuus kiireessä on arvokasta."
+     ],
+     [
+      "autan|kollega",
+      "Kollegoiden auttaminen on tärkeää."
+     ]
+    ],
+    "re": "Hyvä. Miten toimit, jos asiakas on tyytymätön?",
+    "next": "d"
+   },
+   "d": {
+    "m": "Miten toimit, jos asiakas on tyytymätön?",
+    "o": [
+     "Kuuntelen rauhassa ja selvitän, mikä meni pieleen.",
+     "Pyydän anteeksi ja tarjoan ratkaisun mahdollisimman pian.",
+     "Kysyn tarvittaessa apua esihenkilöltäni."
+    ],
+    "min": 2,
+    "kw": [
+     "asiakas",
+     "ratkaisu"
+    ],
+    "br": [
+     [
+      "selvitän|pieleen",
+      "Tilanteen selvittäminen on oikea alku."
+     ],
+     [
+      "anteeksi|ratkaisu",
+      "Anteeksipyyntö ja ratkaisu rauhoittavat asiakasta."
+     ],
+     [
+      "esihenkilö|apua",
+      "Avun kysyminen on viisasta tarvittaessa."
+     ]
+    ],
+    "re": "Hyvä vastaus. Onko sinulla kysyttävää meille?",
+    "next": "e"
+   },
+   "e": {
+    "m": "Onko sinulla kysyttävää meille?",
+    "o": [
+     "Milloin työ alkaisi ja miten perehdytys järjestetään?",
+     "Millainen tiimi tehtävässä työskentelee?",
+     "Kiitos, sain jo hyvän kuvan tehtävästä."
+    ],
+    "min": 2,
+    "kw": [
+     "perehdytys",
+     "tiimi"
+    ],
+    "br": [
+     [
+      "alkaisi|perehdytys",
+      "Työ alkaisi ensi kuussa, ja perehdytys kestää viikon."
+     ],
+     [
+      "tiimi|työskentelee",
+      "Tiimissä on kuusi ihmistä."
+     ],
+     [
+      "kiitos|kuvan",
+      "Hienoa, että kuva tehtävästä on selvä."
+     ]
+    ],
+    "re": "Kiitos kysymyksistä.",
+    "next": null
+   }
+  },
+  "end": "Kiitos haastattelusta. Otamme yhteyttä pian."
+ },
+ {
+  "id": "fi-complaint",
+  "em": "😤",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Reklamaatio kaupassa",
+  "tr": "Complaining about a faulty item",
+  "role": "a shop assistant",
+  "words": [
+   "kuitti",
+   "viallinen",
+   "vaihtaa",
+   "palauttaa",
+   "korjata",
+   "takuu",
+   "hinta",
+   "tuote"
+  ],
+  "phrases": [
+   [
+    "Ostin tämän viime viikolla.",
+    "I bought this last week."
+   ],
+   [
+    "Tuote ei toimi kunnolla.",
+    "The product does not work properly."
+   ],
+   [
+    "Voinko vaihtaa sen uuteen?",
+    "Can I exchange it for a new one?"
+   ],
+   [
+    "Minulla on kuitti mukana.",
+    "I have the receipt with me."
+   ],
+   [
+    "Haluaisin rahat takaisin.",
+    "I would like my money back."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hyvää päivää. Miten voin auttaa?",
+    "o": [
+     "Ostin tämän lampun viime viikolla, mutta se ei toimi.",
+     "Haluaisin reklamoida tuotteesta, joka hajosi heti.",
+     "Tämä laite sammuu kesken käytön."
+    ],
+    "min": 2,
+    "kw": [
+     "reklamoida",
+     "viallinen"
+    ],
+    "br": [
+     [
+      "lampu|ei toimi",
+      "Olen pahoillani, että lamppu ei toimi."
+     ],
+     [
+      "reklamoida|hajosi",
+      "Pahoittelut, tuote hajosi liian pian."
+     ],
+     [
+      "sammuu|laite",
+      "Laite ei saa sammua kesken käytön."
+     ]
+    ],
+    "re": "Olen pahoillani. Onko sinulla kuitti mukana?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Olen pahoillani. Onko sinulla kuitti mukana?",
+    "o": [
+     "Kyllä, kuitti on tässä.",
+     "Ostin sen kortilla, joten maksu näkyy tililläni.",
+     "Kuitti jäi kotiin, mutta voin tuoda sen huomenna."
+    ],
+    "min": 2,
+    "kw": [
+     "kuitti",
+     "kortti"
+    ],
+    "br": [
+     [
+      "kuitti on|tässä",
+      "Kiitos, kuitti riittää."
+     ],
+     [
+      "kortilla|tililläni",
+      "Korttimaksu käy todisteeksi."
+     ],
+     [
+      "kotiin|huomenna",
+      "Voit tuoda kuitin huomenna."
+     ]
+    ],
+    "re": "Selvä. Voimme vaihtaa tuotteen uuteen tai korjata sen.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Voimme vaihtaa tuotteen uuteen tai korjata sen.",
+    "o": [
+     "Vaihtaisin sen mieluummin uuteen.",
+     "Korjaus sopii, jos se ei kestä kauan.",
+     "Voisinko saada rahat takaisin?"
+    ],
+    "min": 2,
+    "kw": [
+     "vaihtaa",
+     "korjata"
+    ],
+    "br": [
+     [
+      "vaihtaisin|uuteen",
+      "Vaihdetaan tuote uuteen."
+     ],
+     [
+      "korjaus|kestä",
+      "Korjaus kestää vain muutaman päivän."
+     ],
+     [
+      "rahat takaisin",
+      "Rahat voidaan palauttaa kortillesi."
+     ]
+    ],
+    "re": "Selvä. Uusi tuote on hyllyssä.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Uusi tuote on hyllyssä. Haluatko kokeilla sitä täällä?",
+    "o": [
+     "Kyllä, kokeillaan sitä yhdessä.",
+     "Ei tarvitse, luotan että se toimii.",
+     "Voitko näyttää, miten se käynnistetään?"
+    ],
+    "min": 2,
+    "kw": [
+     "kokeilla",
+     "toimia"
+    ],
+    "br": [
+     [
+      "kokeillaan|yhdessä",
+      "Kokeillaan yhdessä heti."
+     ],
+     [
+      "luotan|toimii",
+      "Hyvä, uusi tuote on tarkistettu."
+     ],
+     [
+      "näyttää|käynnistetään",
+      "Näytän käynnistyksen mielelläni."
+     ]
+    ],
+    "re": "Selvä. Annan uuden kuitin ja takuu jatkuu.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Selvä. Annan uuden kuitin ja takuu jatkuu.",
+    "o": [
+     "Kiitos, arvostan nopeaa apua.",
+     "Toivottavasti tämä toimii paremmin.",
+     "Mitä teen, jos vika toistuu?"
+    ],
+    "min": 2,
+    "kw": [
+     "takuu",
+     "vika"
+    ],
+    "br": [
+     [
+      "kiitos|arvostan",
+      "Kiitos ymmärryksestäsi."
+     ],
+     [
+      "paremmin|toivottavasti",
+      "Toivotaan, että uusi toimii paremmin."
+     ],
+     [
+      "vika|toistuu",
+      "Jos vika toistuu, tuo tuote takaisin."
+     ]
+    ],
+    "re": "Tuo tuote takaisin, jos vika toistuu.",
+    "next": null
+   }
+  },
+  "end": "Kiitos kärsivällisyydestäsi. Hyvää päivää!"
+ },
+ {
+  "id": "fi-landlord",
+  "em": "🔧",
+  "lv": "B1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Vuokranantajalle",
+  "tr": "Reporting a fault to the landlord",
+  "role": "a landlord",
+  "words": [
+   "vuokra",
+   "hana",
+   "vuoto",
+   "korjaaja",
+   "avain",
+   "sopia",
+   "kylpyhuone",
+   "kiireellinen"
+  ],
+  "phrases": [
+   [
+    "Kylpyhuoneen hana vuotaa.",
+    "The bathroom tap is leaking."
+   ],
+   [
+    "Vesi valuu lattialle.",
+    "Water is running onto the floor."
+   ],
+   [
+    "Voisiko korjaaja tulla huomenna?",
+    "Could the repair person come tomorrow?"
+   ],
+   [
+    "Olen kotona iltapäivällä.",
+    "I will be at home in the afternoon."
+   ],
+   [
+    "Kiitos nopeasta avusta.",
+    "Thanks for the quick help."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei, vuokranantaja puhelimessa. Mikä asia?",
+    "o": [
+     "Kylpyhuoneen hana on alkanut vuotaa.",
+     "Keittiön ikkuna ei mene kunnolla kiinni.",
+     "Lämmitys ei toimi makuuhuoneessa."
+    ],
+    "min": 2,
+    "kw": [
+     "hana",
+     "vuotaa"
+    ],
+    "br": [
+     [
+      "hana|vuotaa",
+      "Vuotava hana pitää korjata pian."
+     ],
+     [
+      "ikkuna|kiinni",
+      "Ikkuna pitää saada kiinni kunnolla."
+     ],
+     [
+      "lämmitys|makuuhuone",
+      "Lämmitys pitää tarkistaa."
+     ]
+    ],
+    "re": "Kuinka vakava ongelma on?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Kuinka vakava ongelma on?",
+    "o": [
+     "Vettä valuu lattialle koko ajan.",
+     "Ikkunasta tulee kylmää ilmaa sisään.",
+     "Huone on kylmä, vaikka patteri on päällä."
+    ],
+    "min": 2,
+    "kw": [
+     "vesi",
+     "lattia"
+    ],
+    "br": [
+     [
+      "vettä|lattialle",
+      "Vesi lattialla on kiireellinen asia."
+     ],
+     [
+      "kylmää ilmaa|ikkunasta",
+      "Kylmä ilma ikkunasta on epämukavaa."
+     ],
+     [
+      "patteri|kylmä",
+      "Kylmä huone pitää tutkia."
+     ]
+    ],
+    "re": "Tilaan korjaajan. Milloin olet kotona?",
+    "next": "c"
+   },
+   "c": {
+    "m": "Voin tilata korjaajan. Milloin olet kotona?",
+    "o": [
+     "Olen kotona huomenna iltapäivällä.",
+     "Voin olla kotona perjantaina aamulla.",
+     "Työskentelen kotona koko viikon."
+    ],
+    "min": 2,
+    "kw": [
+     "korjaaja",
+     "kotona"
+    ],
+    "br": [
+     [
+      "huomenna|iltapäivällä",
+      "Huomenna iltapäivällä sopii korjaajalle."
+     ],
+     [
+      "perjantaina|aamulla",
+      "Perjantaina aamulla käy."
+     ],
+     [
+      "koko viikon|työskentelen",
+      "Koko viikko kotona helpottaa sopimista."
+     ]
+    ],
+    "re": "Korjaaja soittaa ennen saapumistaan.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Korjaaja soittaa ennen saapumistaan. Sopiko se?",
+    "o": [
+     "Sopii hyvin, vastaan puhelimeen.",
+     "Pyydä häntä soittamaan minulle suoraan.",
+     "Voin jättää avaimen naapurille tarvittaessa."
+    ],
+    "min": 2,
+    "kw": [
+     "soittaa",
+     "avain"
+    ],
+    "br": [
+     [
+      "vastaan|puhelimeen",
+      "Hyvä, vastaat puhelimeen."
+     ],
+     [
+      "suoraan|soittamaan",
+      "Pyydän häntä soittamaan suoraan sinulle."
+     ],
+     [
+      "avaimen|naapurille",
+      "Avain naapurilla on hyvä varasuunnitelma."
+     ]
+    ],
+    "re": "Ilmoitan, kun aika on vahvistettu.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Hyvä. Ilmoitan sinulle, kun aika on vahvistettu.",
+    "o": [
+     "Kiitos, arvostan nopeaa toimintaa.",
+     "Kerrothan, jos tarvitset lisätietoja.",
+     "Toivottavasti korjaus onnistuu pian."
+    ],
+    "min": 2,
+    "kw": [
+     "vahvistaa",
+     "korjaus"
+    ],
+    "br": [
+     [
+      "kiitos|arvostan",
+      "Kiitos ilmoituksesta."
+     ],
+     [
+      "lisätietoja|kerrothan",
+      "Kerron, jos tarvitsen lisätietoja."
+     ],
+     [
+      "korjaus|onnistuu",
+      "Toivotaan nopeaa korjausta."
+     ]
+    ],
+    "re": "Pidetään yhteyttä.",
+    "next": null
+   }
+  },
+  "end": "Kiitos ilmoituksesta. Pidetään yhteyttä."
+ },
+ {
+  "id": "fi-opinion",
+  "em": "🎬",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Elokuvasta keskustelemassa",
+  "tr": "Discussing a film",
+  "role": "a friend",
+  "words": [
+   "elokuva",
+   "juoni",
+   "näyttelijä",
+   "loppu",
+   "mielipide",
+   "suositella",
+   "kiinnostava",
+   "hidas"
+  ],
+  "phrases": [
+   [
+    "Minusta elokuva oli kiinnostava.",
+    "I thought the film was interesting."
+   ],
+   [
+    "Juoni oli yllättävä.",
+    "The plot was surprising."
+   ],
+   [
+    "Näyttelijät olivat hyviä.",
+    "The actors were good."
+   ],
+   [
+    "Loppu jäi mieleeni.",
+    "The ending stayed in my mind."
+   ],
+   [
+    "Suosittelisitko sitä ystävälle?",
+    "Would you recommend it to a friend?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Mitä pidit eilisestä elokuvasta?",
+    "o": [
+     "Pidin siitä paljon, koska juoni oli yllättävä.",
+     "Se oli kiinnostava, vaikka alku oli hidas.",
+     "En ollut varma lopusta, mutta näyttelijät olivat hyviä."
+    ],
+    "min": 2,
+    "kw": [
+     "elokuva",
+     "juoni"
+    ],
+    "br": [
+     [
+      "juoni|yllättävä",
+      "Yllättävä juoni piti minut hereillä."
+     ],
+     [
+      "kiinnostava|hidas",
+      "Alku oli hidas, mutta tarina parani."
+     ],
+     [
+      "näyttelijät|lopusta",
+      "Näyttelijät olivat todella hyviä."
+     ]
+    ],
+    "re": "Mikä kohtaus jäi parhaiten mieleesi?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mikä kohtaus jäi parhaiten mieleesi?",
+    "o": [
+     "Kohtaus järven rannalla oli kaunis ja rauhallinen.",
+     "Muistan keskustelun, jossa päähenkilö muutti mielensä.",
+     "Lopun hiljainen hetki tuntui tärkeältä."
+    ],
+    "min": 2,
+    "kw": [
+     "kohtaus",
+     "muistaa"
+    ],
+    "br": [
+     [
+      "järven|rannalla",
+      "Järven ranta oli kaunein kohtaus."
+     ],
+     [
+      "päähenkilö|keskustelun",
+      "Se keskustelu muutti koko tarinan."
+     ],
+     [
+      "hiljainen|lopun",
+      "Hiljainen loppu oli vaikuttava."
+     ]
+    ],
+    "re": "Oliko elokuva mielestäsi liian pitkä?",
+    "next": "c"
+   },
+   "c": {
+    "m": "Oliko elokuva mielestäsi liian pitkä?",
+    "o": [
+     "Ei ollut, aika kului nopeasti.",
+     "Keskivaihe tuntui hieman pitkältä.",
+     "Olisin lyhentänyt muutamaa kohtausta."
+    ],
+    "min": 2,
+    "kw": [
+     "pitkä",
+     "aika"
+    ],
+    "br": [
+     [
+      "nopeasti|ei ollut",
+      "Aika kului minustakin nopeasti."
+     ],
+     [
+      "keskivaihe|pitkältä",
+      "Keskivaihe oli hieman hidas."
+     ],
+     [
+      "lyhentänyt|kohtausta",
+      "Muutama kohtaus olisi voinut olla lyhyempi."
+     ]
+    ],
+    "re": "Suosittelisitko elokuvaa ystävillesi?",
+    "next": "d"
+   },
+   "d": {
+    "m": "Suosittelisitko elokuvaa ystävillesi?",
+    "o": [
+     "Kyllä, varsinkin heille, jotka pitävät rauhallisista tarinoista.",
+     "Suosittelisin, mutta varoittaisin hitaasta alusta.",
+     "Ehkä en kaikille, koska aihe on vakava."
+    ],
+    "min": 2,
+    "kw": [
+     "suositella",
+     "tarina"
+    ],
+    "br": [
+     [
+      "rauhallisista|tarinoista",
+      "Rauhallisten tarinoiden ystäville se sopii."
+     ],
+     [
+      "varoittaisin|hitaasta",
+      "Hitaasta alusta on hyvä varoittaa."
+     ],
+     [
+      "vakava|kaikille",
+      "Vakava aihe ei sovi kaikille."
+     ]
+    ],
+    "re": "Katsotaanko seuraavaksi komedia vai dokumentti?",
+    "next": "e"
+   },
+   "e": {
+    "m": "Katsotaanko seuraavaksi komedia vai dokumentti?",
+    "o": [
+     "Komedia olisi mukava vaihtelu.",
+     "Dokumentti kiinnostaa minua enemmän tällä kertaa.",
+     "Valitse sinä, molemmat sopivat minulle."
+    ],
+    "min": 2,
+    "kw": [
+     "komedia",
+     "dokumentti"
+    ],
+    "br": [
+     [
+      "komedia|vaihtelu",
+      "Komedia on mukava vaihtelu."
+     ],
+     [
+      "dokumentti|kiinnostaa",
+      "Dokumentti kiinnostaa minuakin."
+     ],
+     [
+      "molemmat|valitse",
+      "Valitsen sitten komedian."
+     ]
+    ],
+    "re": "Sovittu!",
+    "next": null
+   }
+  },
+  "end": "Sovittu! Valitaan elokuva yhdessä ensi kerralla."
+ }
+]
