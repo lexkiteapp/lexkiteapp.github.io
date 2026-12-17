@@ -1153,7 +1153,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 "Nghe liên tục": "Play continuously",
 "Hẹn giờ tắt": "Sleep timer",
   // ← en/writing.js
-  'Chưa dịch được cả câu – nghĩa từng từ:': 'Couldn’t translate the whole sentence. Word meanings:',
   // ← en/xcore.js
   'Dán đoạn văn – gạch chân lỗi, sửa 1 chạm': 'Paste a text – see mistakes underlined, fix them in one tap',
   'Đề Listening': 'Listening test',
