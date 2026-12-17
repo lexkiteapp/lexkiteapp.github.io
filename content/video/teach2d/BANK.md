@@ -1959,7 +1959,7 @@
 | t2s_vi_drama | 100.0 | 100.0 | banked | 49208454226 |
 | t2s_vi_dressedtoimpress | 100.0 | 100.0 | banked | 49060958277 |
 | t2s_vi_drip | 100.0 | 100.0 | banked | 49194114430 |
-| t2s_vi_dropby | – | 100.0 | red ×1: short: no render | 49945348016 |
+| t2s_vi_dropby | – | 100.0 | red ×2: short: no render | 49945348016 |
 | t2s_vi_fairenough | 100.0 | 100.0 | banked | 49187238559 |
 | t2s_vi_finebyme | 100.0 | 100.0 | banked | 49208454226 |
 | t2s_vi_fitcheck | 100.0 | 100.0 | banked | 49208454226 |
