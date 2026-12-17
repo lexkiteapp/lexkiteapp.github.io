@@ -28,10 +28,17 @@ else if (jobs.size && limit > 0) {
   let n = 0; const t0 = Date.now(), DEADLINE = t0 + (process.env.AUDIO_MIN ? +process.env.AUDIO_MIN : 1e6) * 60000;
   for (const [key, { voice, text }] of jobs) {
     if (n >= limit || Date.now() > DEADLINE) break; // AUDIO_MIN: dừng đúng hạn để CI kịp lưu (quá giờ job bị hủy → mất hết)
-    const a = await tts.generate(spoken(text), { voice, speed: 1 });
-    a.audio = squeeze(a.audio, a.sampling_rate);
-    await a.save(TMP);
-    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', TMP, '-ac', '1', '-ar', '24000', '-b:a', '64k', `${OUT}/${key}.mp3`]);
+    // Một câu hỏng KHÔNG được giết cả shard (12/12: câu 508 ký tự → ffmpeg ENOMEM ×2 → cả shard đỏ, cổng độ phủ đỏ): thử lại theo từng cụm câu rồi ghép; vẫn hỏng → bỏ qua câu đó (thiếu ≤ GRACE của cổng độ phủ)
+    const one = async (t, f) => { const a = await tts.generate(spoken(t), { voice, speed: 1 }); a.audio = squeeze(a.audio, a.sampling_rate); await a.save(f); };
+    const enc = (f, o) => execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', f, '-ac', '1', '-ar', '24000', '-b:a', '64k', o]);
+    try { await one(text, TMP); enc(TMP, `${OUT}/${key}.mp3`); } catch (e) {
+      try {
+        const cs = (text.match(/[^.!?]+[.!?]*\s*/g) || [text]).map(x => x.trim()).filter(Boolean), fs_ = [];
+        for (const [i, c] of cs.entries()) { const f = `${TMP}.${i}.wav`; await one(c, f); fs_.push(f); }
+        execFileSync('ffmpeg', ['-loglevel', 'error', '-y', ...fs_.flatMap(f => ['-i', f]), '-filter_complex', `concat=n=${fs_.length}:v=0:a=1`, '-ac', '1', '-ar', '24000', '-b:a', '64k', `${OUT}/${key}.mp3`]);
+        fs_.forEach(f => fs.rmSync(f, { force: true }));
+      } catch (e2) { fs.rmSync(`${OUT}/${key}.mp3`, { force: true }); console.error(`✗ bỏ qua ${key} (${text.length} ký tự): ${String(e2 && e2.message).slice(0, 120)}`); }
+    }
     if (++n % 25 === 0) { writeIndex(); console.log(`${n}/${jobs.size} · ${Math.round((Date.now() - t0) / 1000)}s`); }
   }
 }
