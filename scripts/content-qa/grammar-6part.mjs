@@ -6,10 +6,11 @@
 // Dùng: node scripts/content-qa/grammar-6part.mjs --tl ko   → kiểm + ghi reports/grammar-6part-ko.json
 //       --inv/--gx/--drills/--report: tệp/thư mục thay thế (test hồi quy scripts/test/grammar-6part.mjs)
 import fs from 'node:fs';
+import zlib from 'node:zlib';
 import path from 'node:path';
 import { ROOT, TL_RULES } from '../target/lib.mjs';
 
-const P = f => path.resolve(ROOT, f), rd = f => fs.readFileSync(P(f), 'utf8'), ex = f => fs.existsSync(P(f)), J = f => JSON.parse(rd(f));
+const P = f => path.resolve(ROOT, f), rd = f => fs.readFileSync(P(f), 'utf8'), ex = f => fs.existsSync(P(f)) || fs.existsSync(P(f) + '.gz'), J = f => JSON.parse(fs.existsSync(P(f)) ? rd(f) : zlib.gunzipSync(fs.readFileSync(P(f) + '.gz')).toString('utf8')); // .gz: gx/<l>.json.gz (STORAGE §2d)
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const TL = arg('--tl', ''), TD = `content/target/${TL}`;
 if (!/^[a-z]{2}$/.test(TL) || TL === 'en' || !ex(`${TD}/grammar-inventory.json`) || !ex(`${TD}/gx/en.json`)) { console.log(`✗ grammar-6part: --tl "${TL}" không có ${TD}/grammar-inventory.json + gx/en.json`); process.exit(1); }
