@@ -177,6 +177,8 @@ Luật: nguồn mở/giấy phép đúng; không chép đề bản quyền; khô
 
 Thứ tự lấp (khoảng cách lớn nhất trước): (1) kho từ zh/de qua tuyến Claude (§7); (2) de: gx 14 ngôn ngữ còn lại + Can-do 14 ngôn ngữ + bài tập 528→2.300 + truyện; (3) zh/de: cuộc gọi, phát âm, xếp lớp, lộ trình, đề; (4) es: giải thích sâu 230 điểm, truyện, đề, cuộc gọi 29→48, phát âm 2→12; (5) câu ví dụ 15 ngôn ngữ cả ba. Truyện zh còn 14 (B1/B2), de 30.
 
+**zh/fi Muse đợt 1 (17/12/2026), nhập dữ liệu thô:** xếp lớp 40 câu (A1–B2 × 10) + cuộc gọi AI 12 (A1/A2/B1 × 4) mỗi ngôn ngữ vào `content/target/<tl>/{placement.json,calls/}`; cổng `placement-pack` (TLS có zh/fi, chưa dựng gói web) và `calls-check --tl zh|fi` (cấu trúc; chỉ còn lỗi "cần ≥ 24 cuộc, thiếu B2/C1" – chưa nối CI tới khi đủ). Chưa có màn/giọng/bản dịch 13 ngôn ngữ. AI-assisted, chưa có giáo viên bản ngữ xác minh độc lập.
+
 ### 6c. Lời giải đề thi dịch sang tiếng Đức (`web/i18n/explain/de.json`, 15/12/2026)
 ChatGPT rà 7011/7011 mục (checkpoint `language_review_complete_source_limitations`, 5973 mục đổi), lô theo zip 1–7. Áp vào repo sau kiểm cơ học (`{x}`, số, trích dẫn EN, ô [đáp án]) và Opus giải mù từng mục đối chiếu nguồn; mục làm mất nghĩa/số/`{x}` giữ bản cũ (id ghi trong từng PR). Giới hạn nguồn: 463 mục thiếu bản ghi nguồn (zip 6: 52, zip 7: 411) và ~150 mục ChatGPT gắn cờ "cần đối chiếu câu hỏi gốc" – KHÔNG áp, giữ bản cũ. **Rà bằng AI (ChatGPT + Opus), chưa có giáo viên bản ngữ xác minh độc lập.**
 
