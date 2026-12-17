@@ -158,11 +158,14 @@ export function paletteCheck(img, opts) {
   // A colour that is ALSO a surface/container token (white = surface-bright/surface-container = on-error/on-primary) is ambiguous: nearest() may name it "on-error", and a white chip, card or progress track on the cream
   // background would then be judged as 1.07:1 "text". Text is thin; a container is a filled shape (most of its pixels sit ≥ 2 css px inside it) → such a cluster is a container, not text.
   const NON_ON = t => !/^(on-|inverse-on)/.test(t.name), ambiguous = c => c.token && !NON_ON(c.token) && pal.some(t => NON_ON(t) && deltaE2000(c.lab, t.lab) <= thresh.paletteDE);
+  // A shape cut by the screenshot frame continues past it: a neighbour beyond the solid area (the outer 1 px ring is never "solid") counts as the same shape. Without this a white text field cut to an
+  // 8 px strip by the bottom edge (iOS MediateLessonA2Chart) read as white "text" on its own outline; strokes stay thin across the other axis, so real text touching the edge is still text.
   let inner = null;
   const filled = ci => {
     if (!inner) {
       const r = Math.max(2, Math.round(scale * 2)), tot = new Float64Array(clusters.length), ins = new Float64Array(clusters.length);
-      for (let y = r; y < h - r; y++) for (let x = r; x < w - r; x++) { const i = y * w + x, c = ids[i]; if (c < 0) continue; tot[c]++; if (ids[i - r] === c && ids[i + r] === c && ids[i - r * w] === c && ids[i + r * w] === c) ins[c]++; }
+      const same = (x, y, c) => x < 1 || y < 1 || x > w - 2 || y > h - 2 || ids[y * w + x] === c;
+      for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const c = ids[y * w + x]; if (c < 0) continue; tot[c]++; if (same(x - r, y, c) && same(x + r, y, c) && same(x, y - r, c) && same(x, y + r, c)) ins[c]++; }
       inner = clusters.map((_, k) => tot[k] ? ins[k] / tot[k] : 0);
     }
     return inner[ci];
