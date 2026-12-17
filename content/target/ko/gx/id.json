@@ -5628,13 +5628,13 @@
    "만 하자": "만 하자 bisa menyatakan ajakan atau memperkenalkan urutan waktu, bukan makna konsesif yang diperlukan di sini.",
    "만 하러": "만 하러 berarti 'pergi dan hanya melakukan', yang memberi tujuan dan tidak cocok untuk kalimat ini.",
    "만 하려고": "만 하려고 berarti 'berniat hanya melakukan', yang tidak menunjukkan 'bahkan hanya melihat saja sudah cukup'.",
-   "만 해야": "만 해야 berarti 'hanya jika kamu melakukannya', yaitu syarat, dan tidak menunjukkan 'bahkan hanya'.",
    "마다": "마다 berarti 'setiap', jadi 이름마다 berarti 'setiap nama', bukan 'hanya namanya'.",
    "처럼": "처럼 berarti 'seperti', jadi 이름처럼 berarti 'seperti namanya', bukan 'hanya namanya'.",
    "에게": "에게 menandai orang yang menerima sesuatu, jadi tidak bisa mengikuti benda seperti 이름 di sini.",
    "해서": "해서 memberi alasan atau cara; untuk mengatakan 'bahkan sampai baru-baru ini', akhirannya harus 해도.",
    "하러": "하러 menunjukkan tujuan setelah verba pergi, jadi tidak bisa mengakhiri 5년 전만 di sini.",
-   "하자": "하자 bisa menyatakan ajakan atau urutan waktu, bukan kontras waktu lampau yang dimaksud di sini."
+   "하자": "하자 bisa menyatakan ajakan atau urutan waktu, bukan kontras waktu lampau yang dimaksud di sini.",
+   "만 하도록": "만 하도록 berarti «supaya hanya melakukan», akhiran tujuan/hasil, dan tidak memberi makna «cukup dengan» seperti 만 해도."
   }
  },
  "indeed-iyamalo": {
@@ -5663,22 +5663,22 @@
   "ow": {
    "먹다고 해서": "먹다 adalah verba, jadi akhiran bentuk sekarang harus 는다고, bukan 다고 saja.",
    "먹은다고 해서": "Verba yang berakhir konsonan memakai 는다고 pada bentuk sekarang, bukan 은다고.",
-   "먹는다고 하니까": "하니까 di sini memberi alasan atau laporan kabar yang didengar, sehingga tidak bisa menyatakan 'hanya karena'.",
    "비싼다고 해서": "비싸다 adalah adjektiva, jadi tidak bisa memakai akhiran verba ㄴ다고.",
    "비싸는다고 해서": "Adjektiva tidak memakai 는다고; 비싸다 cukup menambahkan 다고 해서.",
-   "비싸다고 하니까": "하니까 di sini memberi alasan atau laporan kabar yang didengar, sehingga tidak bisa menyatakan 'hanya karena'.",
    "외국인라고 해서": "외국인 berakhir konsonan, jadi memerlukan 이 sebelum 라고: 이라고.",
    "외국인이다고 해서": "Nomina memakai (이)라고, bukan 이다고, sebelum 해서.",
-   "외국인이라고 하면서": "하면서 berarti 'sambil mengatakan', jadi tidak cocok untuk kalimat kontras ini.",
    "부자이라고 해서": "부자 berakhir vokal, jadi 이 gugur dan bentuknya adalah 라고 해서.",
    "부자다고 해서": "Nomina memerlukan (이)라고 sebelum 해서; 다고 saja tidak melekat pada nomina.",
-   "부자라고 해야": "해야 berarti 'hanya jika kamu melakukannya', jadi tidak cocok untuk kontras ini.",
    "떨어졌는다고 해서": "Penanda lampau 었 sudah menandai kala, jadi 는 tidak bisa ditambahkan setelahnya.",
    "떨어지다고 해서": "Bentuk laporan sekarang dari 떨어지다 adalah 떨어진다고; untuk peristiwa selesai yang dimaksud gunakan 떨어졌다고 해서.",
-   "떨어졌다고 하니까": "하니까 di sini memberi alasan atau laporan kabar yang didengar, sehingga tidak bisa menyatakan 'hanya karena'.",
    "어려운다고 해서": "어렵다 adalah adjektiva, jadi tidak bisa memakai ㄴ다고 atau kehilangan ㅂ dengan cara ini.",
    "어렵는다고 해서": "Adjektiva tidak memakai 는다고; 어렵다 cukup menambahkan 다고 해서.",
-   "어려워다고 해서": "다고 melekat pada batang polos 어렵, bukan pada bentuk 어려워."
+   "어려워다고 해서": "다고 melekat pada batang polos 어렵, bukan pada bentuk 어려워.",
+   "떨어졌다고 하러": "떨어졌다고 하러: 하러 setelah 다고 menyatakan tujuan («untuk»), bukan «hanya karena»; pola ini butuh 떨어졌다고 해서.",
+   "먹는다고 하러": "먹는다고 하러: 하러 setelah 다고 menyatakan tujuan («untuk»), bukan «hanya karena»; pola ini butuh 먹는다고 해서.",
+   "부자라고 하러": "부자라고 하러: 하러 setelah 라고 menyatakan tujuan («untuk»), bukan «hanya karena»; pola ini butuh 부자라고 해서.",
+   "비싸다고 하러": "비싸다고 하러: 하러 setelah 다고 menyatakan tujuan («untuk»), bukan «hanya karena»; pola ini butuh 비싸다고 해서.",
+   "외국인이라고 하러": "외국인이라고 하러: 하러 setelah 이라고 menyatakan tujuan («untuk»), bukan «hanya karena»; pola ini butuh 외국인이라고 해서."
   }
  },
  "looks-eo-boida": {
@@ -5809,15 +5809,15 @@
    "기는": "-기는 menandai tindakan ternominalisasi sebagai topik atau kontras; bentuk ini sendiri tidak menandai standar perbandingan.",
    "는보다는": "는보다는 bukan akhiran yang valid; bentuk kontrastifnya adalah 기보다는.",
    "지는": "-지는 menggabungkan -지 dengan 는 kontrastif, sering sebelum negasi; bentuk ini sendiri tidak menyatakan perbandingan yang ditandai oleh -기보다.",
-   "기를": "-기를 menandai tindakan ternominalisasi sebagai objek, termasuk dalam harapan; bentuk ini tidak menandai standar perbandingan.",
-   "기만": "기만 berarti 'hanya melakukan' dan tidak menyatakan preferensi antara dua pilihan.",
-   "기가": "-기가 menandai tindakan ternominalisasi sebagai subjek; bentuk ini sendiri tidak menyatakan preferensi atau perbandingan.",
    "다보다": "다보다 bukan bentuk yang valid; bentuk perbandingannya menempelkan 기보다 pada batang kata.",
    "은보다": "은보다 tidak valid dengan batang adjektiva; gunakan 기보다 untuk mengatakan 'daripada menjadi'.",
    "기에서": "-기에서 bisa muncul ketika tindakan ternominalisasi diperlakukan sebagai sumber atau ranah, tetapi bukan konstruksi perbandingan -기보다.",
-   "기로": "-기로 bisa menandai keputusan, kriteria, atau sarana tergantung predikatnya; bentuk ini sendiri tidak menandai alternatif dalam -기보다.",
    "지보다는": "지보다는 bukan akhiran bahasa Korea; bentuk yang benar adalah batang kata ditambah 기보다는.",
-   "기만큼은": "-기만큼은 menggabungkan tindakan ternominalisasi dengan 만큼 dan 은 kontrastif, yang menonjolkan setidaknya aspek atau tingkat itu, bukan menandai alternatif yang lebih disukai."
+   "기만큼은": "-기만큼은 menggabungkan tindakan ternominalisasi dengan 만큼 dan 은 kontrastif, yang menonjolkan setidaknya aspek atau tingkat itu, bukan menandai alternatif yang lebih disukai.",
+   "기로보다": "기로보다 bukan bentuk yang valid: 보다 («daripada») langsung menempel pada 기, jadi polanya 기보다.",
+   "기를보다": "기를보다 tidak valid: partikel objek 를 tidak bisa berada di antara 기 dan 보다; polanya 기보다.",
+   "기보다가": "기보다가 menambahkan 가 pada 기보다 dan bukan pola «daripada»; bentuk yang benar adalah 기보다.",
+   "기보러": "기보러 mencampur 기 dengan akhiran tujuan 러 dan tidak berarti «daripada»; polanya 기보다."
   }
  },
  "rather-than-neun-dagi-boda": {
@@ -5829,7 +5829,6 @@
    "Verba seperti 공부하다 memakai ㄴ다기보다 di presen, jadi 공부한다기보다."
   ],
   "ow": {
-   "하다기보다": "하다기보다 hanya cocok untuk batang adjektiva; verba seperti 공부하다 memerlukan akhiran bentuk sekarang ㄴ다기보다.",
    "한다기보다": "한다기보다 untuk verba; adjektiva seperti 똑똑하다 memakai 다기보다 polos.",
    "하라기보다": "하라기보다 adalah perintah yang dikutip sebagai 'menyuruh seseorang melakukan', yang tidak cocok dengan deskripsi ini.",
    "하는다기보다": "하는다기보다 menumpuk 는 di atas 다; verba 하다 menjadi 한다기보다 dan adjektiva 하다기보다.",
@@ -5843,7 +5842,8 @@
    "이라다기보다": "이라다기보다 mencampur dua akhiran; nomina berakhir konsonan memakai 이라기보다.",
    "났기보다": "났기보다 mengubah makna menjadi 'daripada marah'; untuk mengoreksi suatu deskripsi gunakan 났다기보다.",
    "나는다기보다": "나는다기보다 salah bentuk: 나다 berakhir vokal dan bentuk lampau memerlukan 았/었, jadi 났다기보다.",
-   "났는다기보다": "났는다기보다 menumpuk 았 lampau dengan 는 bentuk sekarang; bentuk lampaunya cukup 났다기보다."
+   "났는다기보다": "났는다기보다 menumpuk 았 lampau dengan 는 bentuk sekarang; bentuk lampaunya cukup 났다기보다.",
+   "하다기보다는다": "하다기보다는다 tidak valid: 는다 tidak bisa mengikuti 기보다, dan verbanya butuh 한다기보다."
   }
  },
  "even-granting-dason-chido": {
@@ -5917,7 +5917,6 @@
    "있다고 점에서": "Akhiran kutipan sebelum 점 harus pemodifikasi 다는; 다고 tidak bisa menerangkan nomina.",
    "있기 점에서": "Nominalisasi 기 tidak langsung menerangkan 점, jadi harus 있다는 atau 있는.",
    "보호하은 점에서": "Verba tidak pernah memakai 은 untuk bentuk kini, dan 하 membutuhkan pemodifikasi 는: 보호하는.",
-   "보호하다는 점에서": "Bentuk dasar 하다 tidak bisa memakai 는; kutipan verba adalah 한다는.",
    "보호하기 점에서": "Nominalisasi 기 tidak langsung menerangkan 점, jadi di sini diperlukan 보호하는.",
    "쉽은 점에서": "Adjektiva tak beraturan ㅂ mengubah ㅂ menjadi 우 sebelum akhiran vokal, jadi 쉬운.",
    "쉽는 점에서": "Adjektiva tidak memakai pemodifikasi verba 는, dan 쉽다 membutuhkan bentuk 쉬운.",
@@ -5930,7 +5929,8 @@
    "그런 점에게": "에게 untuk penerima yang bernyawa; sudut pandang seperti 그런 점 memakai 에서.",
    "전문가는 점에서": "Nomina membutuhkan kopula 인 sebelum 점에서, jadi 는 yang dilekatkan padanya salah.",
    "전문가이는 점에서": "Kopula 이다 mirip adjektiva, jadi menjadi 인, bukan 이는.",
-   "전문가이은 점에서": "Kopula menyusut setelah nomina: 이 + ㄴ menjadi 인, jadi 이은 salah."
+   "전문가이은 점에서": "Kopula menyusut setelah nomina: 이 + ㄴ menjadi 인, jadi 이은 salah.",
+   "보호하다고 점에서": "다고 adalah akhiran kutipan dan tidak bisa menerangkan nomina 점; diperlukan 는: 보호하는 점에서."
   }
  },
  "merely-e-bulgwahada": {
@@ -5973,7 +5973,6 @@
   "ow": {
    "먹는 새도 없이": "새 memerlukan bentuk prospektif -(으)ㄹ, jadi penentu bentuk sekarang 는 salah di sini.",
    "먹을 새도 없다": "없다 mengakhiri kalimat, tetapi klausa harus tersambung ke klausa berikutnya dengan 없이.",
-   "먹을 때도 없이": "때 berarti 'waktu ketika', bukan 'waktu luang', jadi ini tidak membentuk pola tersebut.",
    "밟은 새도 없이": "Penentu lampau 은 salah karena pola ini memerlukan prospektif 을.",
    "밟 새도 없이": "Batang yang berakhir konsonan memerlukan 을 sebelum 새, jadi 밟 saja tidak lengkap.",
    "밟을 새도 없는": "없는 menerangkan nomina, tetapi di sini diperlukan 없이 untuk menyambung ke klausa berikutnya.",
@@ -5982,13 +5981,14 @@
    "챙길 새도 없는": "없는 menerangkan nomina, tetapi klausa ini harus tersambung ke klausa berikutnya dengan 없이.",
    "묻을 새도 없이": "묻다 'bertanya' adalah ㄷ-takberaturan, jadi ㄷ berubah menjadi ㄹ sebelum vokal: 물을.",
    "물은 새도 없이": "Penentu lampau 은 salah karena pola ini memerlukan prospektif 을.",
-   "물을 때도 없이": "때 merujuk pada waktu atau kesempatan; 새 merujuk pada jeda waktu yang tersedia. 물을 새도 없이 adalah ungkapan baku untuk tidak sempat bertanya.",
    "줍을 새도 없이": "줍다 adalah ㅂ-takberaturan, jadi ㅂ berubah menjadi 우 sebelum vokal: 주울.",
    "주운 새도 없이": "Penentu lampau 운 salah karena pola ini memerlukan prospektif 을.",
    "주울 새도 없는": "없는 menerangkan nomina, tetapi klausa ini harus tersambung ke klausa berikutnya dengan 없이.",
    "열을 새도 없이": "Verba batang ㄹ seperti 열다 tidak pernah menambahkan 을, jadi hanya ㄹ yang tersisa: 열.",
    "연 새도 없이": "Penentu lampau 연 salah karena pola ini memerlukan prospektif ㄹ.",
-   "여는 새도 없이": "Penentu bentuk sekarang 는 salah karena 새 memerlukan bentuk prospektif ㄹ."
+   "여는 새도 없이": "Penentu bentuk sekarang 는 salah karena 새 memerlukan bentuk prospektif ㄹ.",
+   "먹을 새도 없는": "먹을 새도 없는 adalah penerang yang harus diikuti nomina; untuk menyambung ke tindakan berikutnya perlu 없이: 먹을 새도 없이.",
+   "물을 새도 없는": "물을 새도 없는 adalah penerang yang harus diikuti nomina; untuk menyambung ke tindakan berikutnya perlu 없이: 물을 새도 없이."
   }
  },
  "once-go-seoneun": {
@@ -6017,7 +6017,7 @@
    "않으고서는": "Verba bantu 않 memakai 고서는 langsung, jadi 않으고서는 keliru menambah 으.",
    "않았고서는": "Penanda lampau 았 tidak bisa berada dalam syarat ini, jadi 않았고서는 salah.",
    "않고서나": "Akhiran harus 고서는; 고서나 bukan bentuk pengandaian yang sah.",
-   "놀아서는": "놀아서는 adalah akhiran ‘jika/karena’ yang berbeda dan tidak membentuk syarat 고서는, jadi tidak cocok dengan pola ini."
+   "놀고서가": "가 tidak bisa mengikuti 고서; polanya 고서는, jadi 놀고서가 bukan bentuk yang valid."
   }
  },
  "prior-to-e-apseo": {

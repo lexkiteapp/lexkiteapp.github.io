@@ -5628,13 +5628,13 @@
    "만 하자": "만 하자 có thể diễn tả một lời đề nghị hoặc nêu một chuỗi thời gian, không phải nghĩa nhượng bộ cần có ở đây.",
    "만 하러": "만 하러 nghĩa là 'đi để chỉ làm', chỉ mục đích và không hợp với câu này.",
    "만 하려고": "만 하려고 nghĩa là 'định chỉ làm', không thể hiện ý 'chỉ nhìn thôi cũng đủ'.",
-   "만 해야": "만 해야 nghĩa là 'chỉ khi làm', là một điều kiện và không thể hiện ý 'chỉ cần'.",
    "마다": "마다 nghĩa là 'mỗi', nên 이름마다 sẽ là 'mỗi cái tên', không phải 'chỉ riêng tên'.",
    "처럼": "처럼 nghĩa là 'giống như', nên 이름처럼 sẽ có nghĩa 'giống như cái tên', không phải 'chỉ riêng tên'.",
    "에게": "에게 đánh dấu người nhận một thứ gì đó, nên không thể đi sau một vật như 이름 ở đây.",
    "해서": "해서 đưa ra lý do hoặc phương tiện; để nói 'ngay cả mới gần đây', đuôi câu phải là 해도.",
    "하러": "하러 chỉ mục đích sau động từ đi, nên không thể kết thúc 5년 전만 ở đây.",
-   "하자": "하자 có thể diễn tả một lời đề nghị hoặc một chuỗi thời gian, không phải sự đối lập về thời quá khứ như ý định ở đây."
+   "하자": "하자 có thể diễn tả một lời đề nghị hoặc một chuỗi thời gian, không phải sự đối lập về thời quá khứ như ý định ở đây.",
+   "만 하도록": "만 하도록 nghĩa là 'để chỉ làm', là đuôi chỉ mục đích/kết quả và không diễn đạt ý 'chỉ cần làm cũng' như 만 해도."
   }
  },
  "indeed-iyamalo": {
@@ -5663,22 +5663,22 @@
   "ow": {
    "먹다고 해서": "먹다 là động từ nên đuôi hiện tại phải là 는다고, không phải 다고 trơn.",
    "먹은다고 해서": "Động từ kết thúc bằng phụ âm dùng 는다고 ở thì hiện tại, không phải 은다고.",
-   "먹는다고 하니까": "하니까 ở đây đưa ra lý do hoặc lời nghe lại, nên không thể diễn tả 'chỉ vì'.",
    "비싼다고 해서": "비싸다 là tính từ nên không thể dùng đuôi động từ ㄴ다고.",
    "비싸는다고 해서": "Tính từ không dùng 는다고; 비싸다 chỉ cần thêm 다고 해서.",
-   "비싸다고 하니까": "하니까 ở đây đưa ra lý do hoặc lời nghe lại, nên không thể diễn tả 'chỉ vì'.",
    "외국인라고 해서": "외국인 kết thúc bằng phụ âm nên cần 이 trước 라고: 이라고.",
    "외국인이다고 해서": "Danh từ dùng (이)라고, không phải 이다고, trước 해서.",
-   "외국인이라고 하면서": "하면서 nghĩa là 'vừa nói', nên không hợp với câu đối lập này.",
    "부자이라고 해서": "부자 kết thúc bằng nguyên âm nên 이 rụng và dạng đúng là 라고 해서.",
    "부자다고 해서": "Danh từ cần (이)라고 trước 해서; 다고 một mình không gắn được vào danh từ.",
-   "부자라고 해야": "해야 nghĩa là 'chỉ khi làm', nên không hợp với sự đối lập này.",
    "떨어졌는다고 해서": "Thì quá khứ 었 đã đánh dấu thì rồi, nên không thể thêm 는 sau nó.",
    "떨어지다고 해서": "Dạng tường thuật hiện tại của 떨어지다 là 떨어진다고; để chỉ sự việc đã hoàn thành như ý định, dùng 떨어졌다고 해서.",
-   "떨어졌다고 하니까": "하니까 ở đây đưa ra lý do hoặc lời nghe lại, nên không thể diễn tả 'chỉ vì'.",
    "어려운다고 해서": "어렵다 là tính từ nên không thể dùng ㄴ다고 hay bỏ ㅂ theo cách này.",
    "어렵는다고 해서": "Tính từ không dùng 는다고; 어렵다 chỉ cần thêm 다고 해서.",
-   "어려워다고 해서": "다고 gắn vào gốc từ trơn 어렵, không phải dạng 어려워."
+   "어려워다고 해서": "다고 gắn vào gốc từ trơn 어렵, không phải dạng 어려워.",
+   "떨어졌다고 하러": "떨어졌다고 하러: 하러 sau 다고 chỉ mục đích ('để'), không phải 'chỉ vì'; mẫu này cần 떨어졌다고 해서.",
+   "먹는다고 하러": "먹는다고 하러: 하러 sau 다고 chỉ mục đích ('để'), không phải 'chỉ vì'; mẫu này cần 먹는다고 해서.",
+   "부자라고 하러": "부자라고 하러: 하러 sau 라고 chỉ mục đích ('để'), không phải 'chỉ vì'; mẫu này cần 부자라고 해서.",
+   "비싸다고 하러": "비싸다고 하러: 하러 sau 다고 chỉ mục đích ('để'), không phải 'chỉ vì'; mẫu này cần 비싸다고 해서.",
+   "외국인이라고 하러": "외국인이라고 하러: 하러 sau 이라고 chỉ mục đích ('để'), không phải 'chỉ vì'; mẫu này cần 외국인이라고 해서."
   }
  },
  "looks-eo-boida": {
@@ -5809,15 +5809,15 @@
    "기는": "-기는 đánh dấu một hành động danh từ hóa làm chủ đề hoặc đối lập; bản thân nó không đánh dấu tiêu chuẩn so sánh.",
    "는보다는": "는보다는 không phải đuôi hợp lệ; dạng đối lập là 기보다는.",
    "지는": "-지는 kết hợp -지 với 는 đối lập, thường đứng trước phủ định; bản thân nó không diễn tả sự so sánh mà -기보다 đánh dấu.",
-   "기를": "-기를 đánh dấu một hành động danh từ hóa làm tân ngữ, kể cả trong lời mong ước; nó không đánh dấu tiêu chuẩn so sánh.",
-   "기만": "기만 nghĩa là 'chỉ làm', và không diễn tả sự ưa thích giữa hai lựa chọn.",
-   "기가": "-기가 đánh dấu một hành động danh từ hóa làm chủ ngữ; bản thân nó không diễn tả sự ưa thích hay so sánh.",
    "다보다": "다보다 không phải dạng hợp lệ; dạng so sánh gắn 기보다 vào gốc từ.",
    "은보다": "은보다 không hợp lệ với gốc tính từ; hãy dùng 기보다 để nói 'thay vì là'.",
    "기에서": "-기에서 có thể xuất hiện khi một hành động danh từ hóa được xem như nguồn hoặc phạm vi, nhưng nó không phải cấu trúc so sánh -기보다.",
-   "기로": "-기로 có thể đánh dấu một quyết định, tiêu chí hoặc phương tiện tùy vị ngữ; bản thân nó không đánh dấu phương án trong -기보다.",
    "지보다는": "지보다는 không phải đuôi từ tiếng Hàn; dạng đúng là gốc từ cộng 기보다는.",
-   "기만큼은": "-기만큼은 kết hợp một hành động danh từ hóa với 만큼 và 은 đối lập, nhấn mạnh ít nhất khía cạnh hoặc mức độ đó chứ không đánh dấu phương án được ưa thích hơn."
+   "기만큼은": "-기만큼은 kết hợp một hành động danh từ hóa với 만큼 và 은 đối lập, nhấn mạnh ít nhất khía cạnh hoặc mức độ đó chứ không đánh dấu phương án được ưa thích hơn.",
+   "기로보다": "기로보다 không phải dạng đúng: 보다 ('hơn') gắn thẳng vào 기, nên mẫu là 기보다.",
+   "기를보다": "기를보다 sai: không thể đặt trợ từ tân ngữ 를 giữa 기 và 보다; mẫu đúng là 기보다.",
+   "기보다가": "기보다가 thêm 가 vào 기보다 và không phải mẫu 'thay vì'; dạng đúng là 기보다.",
+   "기보러": "기보러 trộn 기 với đuôi mục đích 러 và không mang nghĩa 'thay vì'; mẫu đúng là 기보다."
   }
  },
  "rather-than-neun-dagi-boda": {
@@ -5829,7 +5829,6 @@
    "Động từ như 공부하다 nhận ㄴ다기보다 ở hiện tại, nên là 공부한다기보다."
   ],
   "ow": {
-   "하다기보다": "하다기보다 chỉ hợp với gốc tính từ; động từ như 공부하다 cần đuôi hiện tại ㄴ다기보다.",
    "한다기보다": "한다기보다 dành cho động từ; tính từ như 똑똑하다 dùng 다기보다 trơn.",
    "하라기보다": "하라기보다 sẽ là một mệnh lệnh được trích dẫn như 'bảo ai đó làm', không hợp với phần mô tả này.",
    "하는다기보다": "하는다기보다 chồng 는 lên trên 다; động từ 하다 thành 한다기보다 và tính từ thành 하다기보다.",
@@ -5843,7 +5842,8 @@
    "이라다기보다": "이라다기보다 trộn hai đuôi; danh từ kết thúc bằng phụ âm nhận 이라기보다.",
    "났기보다": "났기보다 làm đổi nghĩa thành 'thay vì nổi giận'; để chỉnh lại một lời mô tả, hãy dùng 났다기보다.",
    "나는다기보다": "나는다기보다 được tạo sai: 나다 kết thúc bằng nguyên âm và quá khứ cần 았/었, nên 났다기보다.",
-   "났는다기보다": "났는다기보다 chồng 았 quá khứ với 는 hiện tại; dạng quá khứ đơn giản là 났다기보다."
+   "났는다기보다": "났는다기보다 chồng 았 quá khứ với 는 hiện tại; dạng quá khứ đơn giản là 났다기보다.",
+   "하다기보다는다": "하다기보다는다 sai: 는다 không thể đứng sau 기보다, động từ cần 한다기보다."
   }
  },
  "even-granting-dason-chido": {
@@ -5917,7 +5917,6 @@
    "있다고 점에서": "Đuôi trích dẫn trước 점 phải là định ngữ 다는; 다고 không thể bổ nghĩa cho danh từ.",
    "있기 점에서": "Danh từ hóa 기 không bổ nghĩa trực tiếp cho 점, nên phải là 있다는 hoặc 있는.",
    "보호하은 점에서": "Động từ không bao giờ lấy 은 cho hiện tại, và 하 cần định ngữ 는: 보호하는.",
-   "보호하다는 점에서": "Dạng nguyên mẫu 하다 không thể lấy 는; dạng trích dẫn động từ là 한다는.",
    "보호하기 점에서": "Danh từ hóa 기 không bổ nghĩa trực tiếp cho 점, nên cần 보호하는.",
    "쉽은 점에서": "Tính từ bất quy tắc ㅂ đổi ㅂ thành 우 trước đuôi nguyên âm, nên là 쉬운.",
    "쉽는 점에서": "Tính từ không lấy định ngữ động từ 는, và 쉽다 cần dạng 쉬운.",
@@ -5930,7 +5929,8 @@
    "그런 점에게": "에게 dành cho đối tượng là sinh vật; một góc nhìn như 그런 점 lấy 에서.",
    "전문가는 점에서": "Danh từ cần hệ từ 인 trước 점에서, nên gắn 는 vào nó là sai.",
    "전문가이는 점에서": "Hệ từ 이다 giống tính từ nên thành 인, không phải 이는.",
-   "전문가이은 점에서": "Hệ từ rút gọn sau danh từ: 이 + ㄴ ra 인, nên 이은 sai."
+   "전문가이은 점에서": "Hệ từ rút gọn sau danh từ: 이 + ㄴ ra 인, nên 이은 sai.",
+   "보호하다고 점에서": "다고 là đuôi trích dẫn, không thể bổ nghĩa cho danh từ 점; cần dạng định ngữ 는: 보호하는 점에서."
   }
  },
  "merely-e-bulgwahada": {
@@ -5973,7 +5973,6 @@
   "ow": {
    "먹는 새도 없이": "새 cần dạng dự định -(으)ㄹ, nên định ngữ hiện tại 는 là sai ở đây.",
    "먹을 새도 없다": "없다 kết thúc câu, nhưng mệnh đề phải nối với câu sau bằng 없이.",
-   "먹을 때도 없이": "때 nghĩa là 'lúc, thời điểm', không phải 'khoảng trống thời gian', nên không tạo thành mẫu câu này.",
    "밟은 새도 없이": "Định ngữ quá khứ 은 là sai vì mẫu câu cần dạng dự định 을.",
    "밟 새도 없이": "Gốc từ kết thúc bằng phụ âm cần 을 trước 새, nên chỉ có 밟 là chưa đủ.",
    "밟을 새도 없는": "없는 bổ nghĩa cho danh từ, nhưng ở đây cần 없이 để nối với mệnh đề tiếp theo.",
@@ -5982,13 +5981,14 @@
    "챙길 새도 없는": "없는 bổ nghĩa cho danh từ, nhưng mệnh đề này phải nối với câu sau bằng 없이.",
    "묻을 새도 없이": "묻다 'hỏi' là động từ bất quy tắc ㄷ, nên ㄷ đổi thành ㄹ trước nguyên âm: 물을.",
    "물은 새도 없이": "Định ngữ quá khứ 은 là sai vì mẫu câu cần dạng dự định 을.",
-   "물을 때도 없이": "때 chỉ một thời điểm hoặc dịp; 새 chỉ một khoảng thời gian rảnh. 물을 새도 없이 là cách nói quen thuộc để diễn tả việc không có cơ hội hỏi.",
    "줍을 새도 없이": "줍다 là bất quy tắc ㅂ, nên ㅂ đổi thành 우 trước nguyên âm: 주울.",
    "주운 새도 없이": "Định ngữ quá khứ 운 là sai vì mẫu câu cần dạng dự định 을.",
    "주울 새도 없는": "없는 bổ nghĩa cho danh từ, nhưng mệnh đề này phải nối với câu sau bằng 없이.",
    "열을 새도 없이": "Động từ gốc ㄹ như 열다 không bao giờ thêm 을, nên chỉ còn ㄹ: 열.",
    "연 새도 없이": "Định ngữ quá khứ 연 là sai vì mẫu câu cần dạng dự định ㄹ.",
-   "여는 새도 없이": "Định ngữ hiện tại 는 là sai vì 새 cần dạng dự định ㄹ."
+   "여는 새도 없이": "Định ngữ hiện tại 는 là sai vì 새 cần dạng dự định ㄹ.",
+   "먹을 새도 없는": "먹을 새도 없는 là định ngữ nên phía sau phải có danh từ; để nối với hành động tiếp theo cần 없이: 먹을 새도 없이.",
+   "물을 새도 없는": "물을 새도 없는 là định ngữ nên phía sau phải có danh từ; để nối với hành động tiếp theo cần 없이: 물을 새도 없이."
   }
  },
  "once-go-seoneun": {
@@ -6017,7 +6017,7 @@
    "않으고서는": "Trợ động từ 않 lấy 고서는 trực tiếp, nên 않으고서는 thêm nhầm 으.",
    "않았고서는": "Dấu quá khứ 았 không thể nằm trong điều kiện, nên 않았고서는 sai.",
    "않고서나": "Đuôi phải là 고서는; 고서나 không phải dạng điều kiện hợp lệ.",
-   "놀아서는": "놀아서는 là đuôi 'nếu/vì' khác, không tạo thành điều kiện 고서는, nên không khớp với mẫu ở đây."
+   "놀고서가": "Không thể đặt 가 sau 고서; mẫu đúng là 고서는, nên 놀고서가 không phải dạng đúng."
   }
  },
  "prior-to-e-apseo": {

@@ -5628,13 +5628,13 @@
    "만 하자": "만 하자 can express a suggestion or introduce a temporal sequence, not the concessive meaning required here.",
    "만 하러": "만 하러 means 'to go and only do', which gives a purpose and does not fit this sentence.",
    "만 하려고": "만 하려고 means 'intending to only do', which does not show 'even just looking is enough'.",
-   "만 해야": "만 해야 means 'only if you do', which is a condition and does not show 'even just'.",
    "마다": "마다 means 'every', so 이름마다 would be 'every name', not 'just the name'.",
    "처럼": "처럼 means 'like', so 이름처럼 would mean 'like the name', not 'just the name'.",
    "에게": "에게 marks a person who receives something, so it cannot follow a thing like 이름 here.",
    "해서": "해서 gives a reason or a means; to say 'even as recently as', the ending must be 해도.",
    "하러": "하러 shows a purpose after a verb of going, so it cannot end 5년 전만 here.",
-   "하자": "하자 can express a suggestion or a temporal sequence, not the past-time contrast intended here."
+   "하자": "하자 can express a suggestion or a temporal sequence, not the past-time contrast intended here.",
+   "만 하도록": "만 하도록 means 'so that it only does', a purpose or result ending, and it cannot give the 'even just' meaning of 만 해도."
   }
  },
  "indeed-iyamalo": {
@@ -5663,22 +5663,22 @@
   "ow": {
    "먹다고 해서": "먹다 is a verb, so the present ending must be 는다고, not a bare 다고.",
    "먹은다고 해서": "A verb ending in a consonant takes 는다고 in the present, not 은다고.",
-   "먹는다고 하니까": "하니까 gives a reason or a heard report here, so it cannot express 'just because'.",
    "비싼다고 해서": "비싸다 is an adjective, so it cannot take the verb ending ㄴ다고.",
    "비싸는다고 해서": "Adjectives do not take 는다고; 비싸다 simply adds 다고 해서.",
-   "비싸다고 하니까": "하니까 gives a reason or a heard report here, so it cannot express 'just because'.",
    "외국인라고 해서": "외국인 ends in a consonant, so it needs 이 before 라고: 이라고.",
    "외국인이다고 해서": "A noun takes (이)라고, not 이다고, before 해서.",
-   "외국인이라고 하면서": "하면서 means 'while saying', so it does not fit this contrast sentence.",
    "부자이라고 해서": "부자 ends in a vowel, so 이 drops and the form is 라고 해서.",
    "부자다고 해서": "A noun needs (이)라고 before 해서; 다고 alone does not attach to a noun.",
-   "부자라고 해야": "해야 means 'only if you do', so it does not fit this contrast.",
    "떨어졌는다고 해서": "The past 었 already marks tense, so 는 cannot be added after it.",
    "떨어지다고 해서": "The present report form of 떨어지다 is 떨어진다고; for the intended completed event use 떨어졌다고 해서.",
-   "떨어졌다고 하니까": "하니까 gives a reason or a heard report here, so it cannot express 'just because'.",
    "어려운다고 해서": "어렵다 is an adjective, so it cannot take ㄴ다고 or lose its ㅂ this way.",
    "어렵는다고 해서": "Adjectives do not take 는다고; 어렵다 simply adds 다고 해서.",
-   "어려워다고 해서": "다고 attaches to the plain stem 어렵, not to the 어려워 form."
+   "어려워다고 해서": "다고 attaches to the plain stem 어렵, not to the 어려워 form.",
+   "떨어졌다고 하러": "하러 after 다고 expresses a purpose ('in order to'), not 'just because'; the pattern needs 떨어졌다고 해서.",
+   "먹는다고 하러": "하러 after 다고 expresses a purpose ('in order to'), not 'just because'; the pattern needs 먹는다고 해서.",
+   "부자라고 하러": "하러 after 라고 expresses a purpose ('in order to'), not 'just because'; the pattern needs 부자라고 해서.",
+   "비싸다고 하러": "하러 after 다고 expresses a purpose ('in order to'), not 'just because'; the pattern needs 비싸다고 해서.",
+   "외국인이라고 하러": "하러 after 이라고 expresses a purpose ('in order to'), not 'just because'; the pattern needs 외국인이라고 해서."
   }
  },
  "looks-eo-boida": {
@@ -5809,15 +5809,15 @@
    "기는": "-기는 marks a nominalized action as a topic or contrast; it does not by itself mark the standard of comparison.",
    "는보다는": "는보다는 is not a valid ending; the contrastive form is 기보다는.",
    "지는": "-지는 combines -지 with contrastive 는, often before negation; it does not itself express the comparison marked by -기보다.",
-   "기를": "-기를 marks a nominalized action as an object, including in wishes; it does not mark a comparison standard.",
-   "기만": "기만 means 'only doing' and expresses no preference between two options.",
-   "기가": "-기가 marks a nominalized action as a subject; it does not itself express preference or comparison.",
    "다보다": "다보다 is not a valid form; the comparison form attaches 기보다 to the stem.",
    "은보다": "은보다 is not valid with an adjective stem; use 기보다 to say 'rather than being'.",
    "기에서": "-기에서 can occur when a nominalized action is treated as a source or domain, but it is not the comparative construction -기보다.",
-   "기로": "-기로 can mark a decision, criterion or means depending on the predicate; it does not itself mark the alternative in -기보다.",
    "지보다는": "지보다는 is not a Korean ending; the correct form is the stem plus 기보다는.",
-   "기만큼은": "-기만큼은 combines a nominalized action with 만큼 and contrastive 은, highlighting at least that aspect or degree rather than marking a preferred alternative."
+   "기만큼은": "-기만큼은 combines a nominalized action with 만큼 and contrastive 은, highlighting at least that aspect or degree rather than marking a preferred alternative.",
+   "기로보다": "기로보다 is not a valid form: 보다 ('than') attaches straight to 기, so the pattern is 기보다.",
+   "기를보다": "기를보다 is not a valid form: the object particle 를 cannot sit between 기 and 보다; the pattern is 기보다.",
+   "기보다가": "기보다가 adds 가 to 기보다 and is not the 'rather than' pattern; the correct form is 기보다.",
+   "기보러": "기보러 mixes 기 with the purpose ending 러 and does not mean 'rather than'; the pattern is 기보다."
   }
  },
  "rather-than-neun-dagi-boda": {
@@ -5829,7 +5829,6 @@
    "A verb like 공부하다 takes ㄴ다기보다 in the present, so it is 공부한다기보다."
   ],
   "ow": {
-   "하다기보다": "하다기보다 fits an adjective stem only; a verb like 공부하다 needs the present ending ㄴ다기보다.",
    "한다기보다": "한다기보다 is for verbs; an adjective like 똑똑하다 uses plain 다기보다.",
    "하라기보다": "하라기보다 would be a command quoted as 'telling someone to do', which does not fit this description.",
    "하는다기보다": "하는다기보다 stacks 는 on top of 다; a 하다 verb becomes 한다기보다 and an adjective 하다기보다.",
@@ -5843,7 +5842,8 @@
    "이라다기보다": "이라다기보다 mixes two endings; a consonant-ending noun takes 이라기보다.",
    "났기보다": "났기보다 changes the meaning to 'rather than getting angry'; to correct a description use 났다기보다.",
    "나는다기보다": "나는다기보다 is wrongly formed: 나다 ends in a vowel and the past needs 았/었, so 났다기보다.",
-   "났는다기보다": "났는다기보다 stacks past 았 with present 는; the past form is simply 났다기보다."
+   "났는다기보다": "났는다기보다 stacks past 았 with present 는; the past form is simply 났다기보다.",
+   "하다기보다는다": "하다기보다는다 is not a valid form: 는다 cannot follow 기보다, and the verb needs 한다기보다."
   }
  },
  "even-granting-dason-chido": {
@@ -5917,7 +5917,6 @@
    "있다고 점에서": "The quoting ending must be the modifier 다는 before 점; 다고 cannot modify a noun.",
    "있기 점에서": "The nominal 기 does not directly modify 점, so it must be 있다는 or 있는.",
    "보호하은 점에서": "A verb never takes 은 for the present, and 하 needs the modifier 는: 보호하는.",
-   "보호하다는 점에서": "The plain dictionary form 하다 cannot take 는; a verb quote is 한다는 instead.",
    "보호하기 점에서": "The nominal 기 does not directly modify 점, so 보호하는 is required here.",
    "쉽은 점에서": "ㅂ-irregular adjectives change ㅂ to 우 before a vowel ending, so it is 쉬운.",
    "쉽는 점에서": "Adjectives do not take the verb modifier 는, and 쉽다 needs the form 쉬운.",
@@ -5930,7 +5929,8 @@
    "그런 점에게": "에게 is for living recipients; a viewpoint like 그런 점 takes 에서 instead.",
    "전문가는 점에서": "A noun needs the copula 인 before 점에서, so 는 attached to it is wrong.",
    "전문가이는 점에서": "The copula 이다 is an adjective-like form, so it becomes 인, not 이는.",
-   "전문가이은 점에서": "The copula contracts after a noun: 이 + ㄴ gives 인, so 이은 is wrong."
+   "전문가이은 점에서": "The copula contracts after a noun: 이 + ㄴ gives 인, so 이은 is wrong.",
+   "보호하다고 점에서": "다고 is a quotation ending and cannot modify the noun 점; the modifier 는 is needed: 보호하는 점에서."
   }
  },
  "merely-e-bulgwahada": {
@@ -5973,7 +5973,6 @@
   "ow": {
    "먹는 새도 없이": "새 requires the prospective -(으)ㄹ, so the present modifier 는 is wrong here.",
    "먹을 새도 없다": "없다 ends the sentence, but the clause must connect to the next one with 없이.",
-   "먹을 때도 없이": "때 means 'time when', not 'spare moment', so this does not form the pattern.",
    "밟은 새도 없이": "The past modifier 은 is wrong because the pattern needs the prospective 을.",
    "밟 새도 없이": "A consonant-ending stem needs 을 before 새, so 밟 alone is incomplete.",
    "밟을 새도 없는": "없는 modifies a noun, but here 없이 is needed to link to the next clause.",
@@ -5982,13 +5981,14 @@
    "챙길 새도 없는": "없는 modifies a noun, but this clause must connect to the next with 없이.",
    "묻을 새도 없이": "묻다 'ask' is ㄷ-irregular, so ㄷ changes to ㄹ before a vowel: 물을.",
    "물은 새도 없이": "The past modifier 은 is wrong because the pattern needs the prospective 을.",
-   "물을 때도 없이": "때 refers to a time or occasion; 새 refers to an available interval. 물을 새도 없이 is the conventional expression for having no opportunity to ask.",
    "줍을 새도 없이": "줍다 is ㅂ-irregular, so ㅂ changes to 우 before a vowel: 주울.",
    "주운 새도 없이": "The past modifier 운 is wrong because the pattern needs the prospective 을.",
    "주울 새도 없는": "없는 modifies a noun, but this clause must connect to the next with 없이.",
    "열을 새도 없이": "A ㄹ-stem verb like 열다 never adds 을, so only ㄹ remains: 열.",
    "연 새도 없이": "The past modifier 연 is wrong because the pattern needs the prospective ㄹ.",
-   "여는 새도 없이": "The present modifier 는 is wrong because 새 needs the prospective ㄹ form."
+   "여는 새도 없이": "The present modifier 는 is wrong because 새 needs the prospective ㄹ form.",
+   "먹을 새도 없는": "먹을 새도 없는 is a modifier that must be followed by a noun; to link to the next action, 없이 is needed: 먹을 새도 없이.",
+   "물을 새도 없는": "물을 새도 없는 is a modifier that must be followed by a noun; to link to the next action, 없이 is needed: 물을 새도 없이."
   }
  },
  "once-go-seoneun": {
@@ -6017,7 +6017,7 @@
    "않으고서는": "The helper 않 takes 고서는 directly, so 않으고서는 wrongly adds 으.",
    "않았고서는": "The past marker 았 cannot sit inside the condition, so 않았고서는 is wrong.",
    "않고서나": "The ending must be 고서는; 고서나 is not a valid conditional form.",
-   "놀아서는": "놀아서는 is a different 'if/because' ending that does not form the 고서는 condition, so it does not match the pattern here."
+   "놀고서가": "가 cannot follow 고서; the pattern is 고서는, so 놀고서가 is not a valid form."
   }
  },
  "prior-to-e-apseo": {
