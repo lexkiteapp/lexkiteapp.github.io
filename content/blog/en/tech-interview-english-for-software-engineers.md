@@ -216,3 +216,5 @@ Ask them to rephrase: *"Could you say that another way?"* or check your understa
 You can say "linear" or "O of n". Both are clear. Full sentences such as *"this runs in linear time"* sound most professional.
 
 Lexkite is an independent learning tool. All example sentences in this article are original and written for practice.
+
+Related reading: [English for IT support and helpdesk](/en/blog/english-for-it-support-and-helpdesk/) and [English for software stand-ups and code reviews](/en/blog/english-for-software-standups-and-code-reviews/).
