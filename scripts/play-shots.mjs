@@ -62,6 +62,10 @@ async function shoot(page, url, s) {
     if (!el) throw new Error(`✗ #/${s.r}: không thấy ${sel}`);
     await el.evaluate(e => e.click()); await sleep(3000); // nút nhún liên tục (lsnBob) → Playwright click chờ 'ổn định' mãi
   }
+  // Chữ tên app/hãng khác trong giao diện (vd. mô tả trang phát âm) không được lên ảnh cửa hàng (Play/Apple): ẩn đoạn chứa chữ đó, rồi kiểm lại – còn sót = dừng
+  if (s.hideText) await page.evaluate(src => { const re = new RegExp(src); [...document.querySelectorAll('p,small,span,div')].filter(e => re.test(e.textContent) && ![...e.children].some(c => re.test(c.textContent))).forEach(e => { e.style.display = 'none'; }); }, s.hideText.source).catch(() => {});
+  const bad = await page.evaluate(() => (document.body.innerText.match(/\b(ELSA|Duolingo|Anki|Quizlet|Memrise|Busuu|Babbel|Cambly)\b/i) || [])[0]).catch(() => null);
+  if (bad) throw new Error(`✗ #/${s.r}: chữ "${bad}" (tên app khác) còn trên màn hình – không đưa lên ảnh cửa hàng`);
   await page.evaluate(y => { scrollTo(0, y); document.querySelectorAll('main,#view').forEach(e => { e.scrollTop = y; }); }, s.scroll || 0).catch(() => {}); await sleep(300);
   return page.screenshot();
 }

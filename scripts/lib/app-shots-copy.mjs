@@ -19,14 +19,14 @@ export const SCREENS = [
   { r: 'call', wait: 6000, chip: { en: '🎙️|Speak out loud', vi: '🎙️|Nói thành tiếng' },
     en: ['Speaking practice', 'Practice calls with <em>Emma &amp; James</em>', 'Your AI teachers ask, you answer out loud – then see fixes and a fluency note.'],
     vi: ['Luyện nói', 'Gọi luyện nói cùng <em>Emma &amp; James</em>', 'Giáo viên AI hỏi, bạn trả lời thành tiếng – rồi xem lỗi đã sửa và nhận xét độ trôi chảy.'] },
-  { r: 'pron', scroll: 410, en: ['Pronunciation', 'Sound <em>clearer</em> in English', 'Sentence rhythm, weak forms and tricky sound pairs – practise with your microphone.'],
+  { r: 'pron', hideText: /ELSA/, en: ['Pronunciation', 'Sound <em>clearer</em> in English', 'Sentence rhythm, weak forms and tricky sound pairs – practise with your microphone.'],
     vi: ['Phát âm', 'Phát âm tiếng Anh <em>rõ hơn</em>', 'Nhịp câu, dạng yếu và cặp âm dễ nhầm – luyện bằng micro của bạn.'] },
   { r: 'streak', dark: true, en: ['Progress &amp; goals', 'Keep your <em>streak alive</em>', 'Daily goals, streaks and XP – day or night, in 15 languages.'],
     vi: ['Tiến bộ &amp; mục tiêu', 'Giữ <em>chuỗi ngày học</em>', 'Mục tiêu ngày, chuỗi ngày và XP – ngày hay đêm, 15 ngôn ngữ.'] },
 ];
 export const FEATURE = {
   en: ['Learn English: <em>words, exams &amp; speaking</em>', ['No login', 'Works offline', 'IELTS · TOEIC · TOEFL', 'Speak with AI teachers']],
-  vi: ['Học tiếng Anh: <em>từ&nbsp;vựng, luyện&nbsp;thi &amp; nói</em>', ['Không cần đăng nhập', 'Học offline', 'IELTS · TOEIC · TOEFL', 'Nói với giáo viên AI']],
+  vi: ['Học&nbsp;tiếng&nbsp;Anh: <em>từ&nbsp;vựng, luyện&nbsp;thi &amp; nói</em>', ['Không cần đăng nhập', 'Học offline', 'IELTS · TOEIC · TOEFL', 'Nói với giáo viên AI']],
 };
 
 // Ẩn thứ chỉ có trên web / thông báo tạm (toast "chế độ thử nghiệm", nút cài PWA, nút báo lỗi) – app Android không hiện
