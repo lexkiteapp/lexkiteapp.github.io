@@ -161,3 +161,5 @@ Lexkite is an independent practice tool; it is not connected with Pearson, IELTS
 For the IELTS bands behind each Australian English level, read [IELTS score for Australia PR](/en/blog/ielts-score-australia-pr/).
 
 If you choose PTE, build your word base with our [PTE Academic vocabulary guide](/en/blog/pte-academic-vocabulary-list/).
+
+Related reading: [PTE Academic Describe Image and Retell Lecture](/en/blog/pte-academic-speaking-describe-image-and-retell-lecture/).

@@ -235,3 +235,5 @@ Expand your technical corporate vocabulary with these standard terms:
 Deepen your linguistic fluency and command high-impact business exchanges across global corporate environments with structured resources on [Lexkite English vocabulary learning](/#/).
 
 Related reading: [English for performance reviews and setting goals](/en/blog/english-for-performance-reviews-and-setting-goals/).
+
+More reading: [English for personal finance and budgeting](/en/blog/english-for-personal-finance-and-budgeting/).

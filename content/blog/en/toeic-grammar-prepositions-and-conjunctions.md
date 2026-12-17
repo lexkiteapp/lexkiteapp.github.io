@@ -197,3 +197,5 @@ Use *by* for a deadline: *Send it by Friday.* Use *until* for a continuing situa
 ### Why is there no will after as soon as?
 
 After *as soon as, when, once, before* and *after*, English uses the present simple for future events: *Call me as soon as you arrive.* The main clause already carries the future meaning.
+
+Related reading: [prepositions of place and movement](/en/blog/prepositions-of-place-and-movement-over-under-across/).

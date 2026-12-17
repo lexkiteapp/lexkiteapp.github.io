@@ -218,3 +218,5 @@ State the facts first (*There's a charge I don't recognise, on 3 March for 45 do
 Lexkite is a practice tool for English learners; it is not a bank and does not give financial advice.
 
 If you are new to the country, our guide to [job interview English for newcomers](/en/blog/job-interview-english-newcomers/) covers the language for the interview itself.
+
+Related reading: [English vocabulary for loans and mortgages](/en/blog/english-for-loans-and-mortgages/), [English phrases for insurance claims](/en/blog/insurance-claims-english-phrases/) and [English for personal finance and budgeting](/en/blog/english-for-personal-finance-and-budgeting/).
