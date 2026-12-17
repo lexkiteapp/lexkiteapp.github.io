@@ -175,6 +175,9 @@ if (!TL) {
 const tot = Object.values(cov).reduce((a, c) => ({ items: a.items + c.items, tagged: a.tagged + c.tagged }), { items: 0, tagged: 0 });
 for (const [col, c] of Object.entries(cov)) { if (!c.items) E(`${col}: đếm được 0 mục (nguồn hỏng?)`); else if (c.tagged / c.items < MIN_COV) E(`${col}: độ phủ lo ${(100 * c.tagged / c.items).toFixed(1)} % < 95 %`); }
 const used = new Set(Object.values(MAPJ.items).flatMap(m => Object.values(m).flat()).concat(Object.values(V)));
+// Bài trung gian (content/mediation/m*.json) mang `lo` ngay trong tệp (không qua lo-map) → cũng là "mục tiêu đã có nội dung luyện" (trước 17/12 bị bỏ sót: báo 216/600, thực ≥ 244). --mediation <thư mục> thay thế (test hồi quy).
+const MED = arg('--mediation', 'content/mediation');
+if (!TL && ex(MED)) for (const f of fs.readdirSync(P(MED)).filter(f => /^m\d+\.json$/.test(f))) { try { const x = JSON.parse(rd(`${MED}/${f}`)); if (x && typeof x.lo === 'string') used.add(x.lo); } catch { /* tệp hỏng do mediation-check báo */ } }
 const perCell = {}; for (const o of O.values()) { const k = `${o.skill}.${base(o.level)}`; perCell[k] = (perCell[k] || 0) + 1; }
 const report = { objectives: O.size, cells: Object.keys(perCell).length, cellsOk: Object.values(perCell).filter(n => n >= MIN_CELL).length, minCell: Math.min(...Object.values(perCell)), objectivesUsed: [...used].filter(id => O.has(id)).length,
   coverage: Object.fromEntries(Object.entries(cov).map(([k, c]) => [k, { ...c, pct: Math.round(1000 * c.tagged / Math.max(1, c.items)) / 10 }])),

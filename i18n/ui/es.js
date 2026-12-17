@@ -1029,6 +1029,8 @@
 "Điều khoản sử dụng":"Términos de uso",
 "Điểm mạnh":"Puntos fuertes",
 "Đoán nghĩa, rồi chạm để lật":"Adivina el significado y luego toca para voltear",
+"Đoán từ của bạn trong 6 lượt, chia sẻ ô màu":"Adivina una de tus palabras en 6 intentos y comparte los colores",
+"Đoán từ mỗi ngày":"Adivina la palabra del día",
 "Đoạn văn học thuật ngắn":"Textos académicos breves",
 "Đáp án":"Respuesta",
 "Đáp án:":"Respuesta:",
