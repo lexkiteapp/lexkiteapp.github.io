@@ -1,6 +1,6 @@
 {
   "testRunner": "command",
-  "commandRunner": { "command": "node scripts/test/srs-property.mjs && node scripts/test/logic-invariants.mjs && node scripts/test/core-day.mjs && node scripts/test/review-log.mjs && node scripts/test/unit.mjs" },
+  "commandRunner": { "command": "node scripts/test/srs-property.mjs && node scripts/test/srs-oracle.mjs && node scripts/test/logic-invariants.mjs && node scripts/test/core-day.mjs && node scripts/test/review-log.mjs && node scripts/test/unit.mjs" },
   "mutate": ["web/js/core.js:120-229"],
   "inPlace": true,
   "coverageAnalysis": "off",
