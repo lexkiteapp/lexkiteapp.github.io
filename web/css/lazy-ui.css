@@ -464,3 +464,18 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 }
 .top-stats #installBtn { min-width: 44px; min-height: 44px; justify-content: center; }
 html.native #view .sticky.bottom-3 { bottom: calc(var(--sp-3) + env(safe-area-inset-bottom, 0px)); }
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .8rem; }
+.hub-h { margin-top: 1.4rem; }
+.hub-meta { flex: none; font-size: .78rem; font-weight: 700; color: var(--accent-text); }
+.hub-hero { margin-bottom: .4rem; background: linear-gradient(135deg, var(--primary-soft), var(--surface)); border-color: color-mix(in srgb, var(--primary) 30%, var(--line)); }
+.hub-hero .hub-ic { background: var(--surface); }
+.hub-more { margin-top: 1.2rem; }
+.hub-more > summary { cursor: pointer; font-weight: 700; color: var(--muted); padding: .4rem 0; }
+@media (max-width: 640px) {
+  .hub-grid { grid-template-columns: 1fr; gap: .6rem; }
+}
+.hub-hero { flex-wrap: wrap; }
+.hub-hero .hub-tx { flex: 1 1 14rem; }
+.hub-hero > .btn { flex: none; margin-left: auto; white-space: nowrap; }
+@media (max-width: 560px) { .hub-hero > .btn { flex: 1 1 100%; justify-content: center; text-align: center; }
+}

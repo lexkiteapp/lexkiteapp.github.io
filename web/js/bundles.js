@@ -197,6 +197,7 @@
     rtypev2: ['js/i18n/en/lazyui.js', 'js/st/v2/rtype-hub.js', 'js/rtype-hub.js'], // 🎯 Reading theo dạng câu hỏi (Stitch v2), nạp khi vào #/rtype
     phrasesv2: ['js/i18n/en/lazyui.js', 'js/st/v2/phrases.js', 'js/phrases-hub.js'], // 🧩 Sổ cụm từ (Stitch v2), nạp cùng gói writing
     testsv2: ['js/i18n/en/lesson.js', 'js/i18n/en/qtips.js', 'js/i18n/en/usage.js', 'js/st/v2/tests.js', 'js/tests-hub.js'], // 🏁 tab Thi thử (Stitch v2), ngoài khung app
+    hubp: ['js/i18n/en/lazyui.js', 'js/hubs-pages.js'], // 🧭 trang trung tâm Kỹ năng #/skills #/skill/<k> + Thi thử #/tests (nội dung theo kỳ thi), tách khỏi khung hubs.js 17/12
     skillsv2: ['js/st/v2/skills.js', 'js/skills-hub.js'], // 🎯 tab Kỹ năng (Stitch v2), ngoài khung app
     // 🧩 Bài học trộn bài tập nhỏ (cờ lesson_mix, docs/LESSON-ENGINE.md) · gold bank cho "Giải thích"
     // 🧩 Stitch nhóm B (cờ ux1, ROUTE_UX1 ở app.js)
