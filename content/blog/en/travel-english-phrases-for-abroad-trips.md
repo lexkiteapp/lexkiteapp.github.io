@@ -142,3 +142,4 @@ Translation apps are wonderful for reading street signs or multi-page menus. How
 
 If you stay longer or fall ill, our guide to [English phrases at the doctor](/en/blog/english-for-newcomers-doctor/) gives the key sentences, and the [bank phrases guide](/en/blog/english-for-newcomers-bank/) covers cards and cash.
 
+Related reading: [English vocabulary for food and cooking](/en/blog/english-vocabulary-for-food-and-cooking/) and [phrasal verbs for travel and transport](/en/blog/phrasal-verbs-for-travel-and-transport/).

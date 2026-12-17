@@ -8,6 +8,9 @@ const ti = process.argv.indexOf('--tl'), TL = ti > 0 ? process.argv[ti + 1] : 'e
   pt: { name: 'pt-BR', c2: true, extra: [] },
   // ko (korean-course.md §2): câu mẫu của người học ở thể lịch sự (해요체 …요 / 합쇼체 …니다 / …니까); số từ đếm theo 어절 (khoảng trắng)
   ko: { name: 'ko', extra: [], end: /(요|니다|니까|세요|까요)[.?!]$/u, words: t => String(t).trim().split(/\s+/).filter(Boolean).length },
+  // zh/fi (Muse 17/12): chưa có LanguageTool cục bộ; cổng cấu trúc + lint TL_RULES
+  zh: { name: 'zh', extra: [], words: t => { try { return [...new Intl.Segmenter('zh', { granularity: 'word' }).segment(String(t).normalize('NFKC'))].filter(x => x.isWordLike).length; } catch { return 0; } } },
+  fi: { name: 'fi', extra: [] },
   // ja (japanese-course.md W4): không có LanguageTool → câu mẫu của người học PHẢI ở thể lịch sự (end), từ đếm bằng Intl.Segmenter (cùng engine web), nhánh regex theo kana đã chuẩn hoá (engine foldRe)
   ja: { name: 'ja', extra: [], sub: true, end: /(です|ます|ました|ません|でした|ましょう|ください|ませ|でしょう|ございます|ありません|お願いします|お願いいたします)(ね|よ|か|ょうか|が|から)?[。？！]$/u,
     words: t => { try { return [...new Intl.Segmenter('ja', { granularity: 'word' }).segment(String(t).normalize('NFKC'))].filter(x => x.isWordLike).length; } catch { return 0; } },

@@ -184,3 +184,5 @@ Yes, many contracts still use *shall* to express an obligation, although plain-l
 
 ### Can this article help me understand my own contract?
 It can help you understand the vocabulary, but it is not legal advice. The meaning of a clause depends on the full document and the law that governs it, so consult a qualified lawyer before signing or acting on anything important.
+
+Related reading: [English vocabulary for business contracts](/en/blog/english-vocabulary-for-business-contracts/).

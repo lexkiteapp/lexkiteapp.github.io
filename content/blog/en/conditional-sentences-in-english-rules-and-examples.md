@@ -169,3 +169,5 @@ Yes. Substituting *could* or *might* into the main clause indicates ability or p
 In IELTS Speaking Part 3, examiners frequently ask speculative questions like *"How will shopping habits change in the next twenty years?"* Using a conditional opening—such as *"If automation continues to accelerate at current rates, physical retail stores will likely transition into experiential showrooms"*—immediately signals high grammatical range.
 
 To expand your academic expression further, review our comprehensive guides on [hedging in academic writing](/en/blog/hedging-in-academic-writing/), [linking words for IELTS writing](/en/blog/linking-words-for-ielts-writing/), and [gerunds and infinitives](/en/blog/gerunds-and-infinitives/).
+
+Related reading: [unless, as long as and provided that](/en/blog/unless-as-long-as-provided-that-conditionals/).

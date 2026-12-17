@@ -223,3 +223,5 @@ Yes, in many everyday cases (*Two coffees, please*). But for a favour or a reque
 ### How do I refuse a request politely in English?
 
 Start with *I'm afraid…* or *I'd love to, but…*, give a short reason, and offer an alternative if you can. *I'm afraid I can't today, but I could do it tomorrow morning.* A clear, kind refusal is better than an unclear yes.
+
+Related reading: [how to give clear instructions in English](/en/blog/english-for-giving-clear-instructions/), [phrases for making and changing appointments](/en/blog/english-phrases-for-making-and-changing-appointments/) and [indirect questions in English](/en/blog/indirect-questions-in-english/).

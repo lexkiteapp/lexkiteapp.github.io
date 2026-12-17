@@ -194,3 +194,5 @@ Networking at international conferences is not reserved for extroverts. It is a 
 3. **Execute the 24-hour follow-up protocol** with a tangible engineering asset to turn brief encounters into long-term professional partnerships.
 
 Keep new contacts warm with a [follow-up email](/en/blog/follow-up-email-in-english-examples-and-timing/).
+
+Related reading: [phrases for handling questions after a presentation](/en/blog/english-phrases-for-handling-questions-after-a-presentation/).
