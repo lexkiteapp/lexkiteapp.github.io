@@ -117,3 +117,5 @@ To construct an authoritative executive toolkit, explore our companion workplace
 When you master the art of delivering clear, empathetic, and objective evaluations, feedback ceases to feel like a stressful confrontation. Instead, it becomes your most influential leadership asset for cultivating high-performing, loyal international teams.
 
 Softening language is covered in [polite requests in English](/en/blog/polite-requests-in-english-could-you-would-you-mind/).
+
+Related reading: [how to give clear instructions in English](/en/blog/english-for-giving-clear-instructions/) and [English for performance reviews and setting goals](/en/blog/english-for-performance-reviews-and-setting-goals/).
