@@ -46,6 +46,10 @@ Tệp đã đặt không bao giờ dời; Worker dò mọi kho nên URL không �
 - Lô 2 (13/12): `stitch-v2-png` (brand/stitch/v2/**/*.png, 102 ảnh ~8,7 MB; bộ có `ext` chỉ dời đuôi đó, HTML/JSON giữ ở repo chính); workflow stitch-refs-qc tải trước khi chấm. Ảnh Stitch mới: nhập vào thư mục → `node scripts/media/offrepo.mjs push stitch-v2-png` → commit lock.
 - Đo sau dời: xem số trong PR; nếu cây vẫn > 585 MB → lô kế (review-queue 4,4 MB, teacher nhân đôi ở extension/app ~7 MB, brand/stitch/v2 png 8,3 MB).
 
+## 2d. Giải thích ngữ pháp gx nén gzip (17/12, size-guard đỏ: cây 602 MB > 600)
+- `content/target/<tl>/gx/<ngôn ngữ>.json` (trừ `en.json`, nguồn viết tay/`ja-src-build`) → `.json.gz` (98 tệp, 36,8 MB → 9,4 MB, giải nén khớp từng byte). Không mất dữ liệu, không cần mạng/kho ngoài; gói phục vụ `web/packs/tl/*/drill/gx-*.js` không đổi (`drill-pack --check` khớp).
+- Đọc: `readJSON` (`scripts/target/lib.mjs`) tự giải nén `<tệp>.gz` khi không có bản thô; `grammar-6part` + test cùng luật. Ghi bản dịch mới: để tệp thô `gx/<l>.json` (bản thô thắng bản .gz), rồi nén lại: `gzip -9nk gx/<l>.json && rm gx/<l>.json`.
+
 ## 2c2. Cổng cảnh báo tốc độ tăng (13/12)
 `storage-watch` (hằng tuần) chạy `scripts/ci/tree-growth.mjs`: đo tổng blob HEAD, so mốc ≥ 6 ngày trước trong `infra/tree-size-history.json` (seed 2/12→13/12: 516,9 → 616,5 MB ≈ 9 MB/ngày); > 3 MB/ngày → issue `tree-growth` (tự cập nhật/đóng), KHÔNG đỏ main. Test `scripts/test/tree-growth.mjs`. Trần cứng vẫn do size-guard (585 cảnh báo / 600 đỏ).
 
