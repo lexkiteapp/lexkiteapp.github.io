@@ -38,8 +38,7 @@ const $ = s => view.querySelector(s), $$ = s => [...view.querySelectorAll(s)], t
 w.localStorage.setItem('lk.rhythm.mute', '0');
 w.PlayPiano.run(H, 'deck');
 assert.ok($('.pn') && $('#pnHi') && $('#pnLo') && $('#pnW'), 'khung game'); assert.equal($('#pnHi').tagName, 'BUTTON'); assert.ok($('#pnLive').getAttribute('aria-live') === 'polite', 'vùng đọc');
-const real = () => w.PronCoach.plan(SENT.find(s => view.textContent.includes(s.split(' ')[0]) && $$('#pnW .pn-w').map(e => e.textContent.replace(/[✓✕]/g, '')).join(' ') === s.replace(/[.?!,]/g, '')) || '', 'en-US', {});
-let perfectSentences = 0, wrongOnce = false;
+let wrongOnce = false;
 for (let n = 0; n < 5; n++) {
   const words = $$('#pnW .pn-w').map(e => e.querySelector('b').textContent), sent = SENT.find(s => s.replace(/[.?!,]/g, '').split(' ').join(' ') === words.join(' ')); assert.ok(sent, 'câu hiện đúng từ ví dụ: ' + words.join(' '));
   const pl = w.PronCoach.plan(sent, 'en-US', {});
@@ -51,7 +50,6 @@ for (let n = 0; n < 5; n++) {
   }
   if (n === 0) assert.equal(wrongOnce, true);
   assert.ok($('#pnHi').disabled && /\d+\/\d+/.test($('#pnCue').textContent), 'xong câu: khoá phím + hiện kết quả');
-  if (!pl.some((x, k) => false)) perfectSentences += n === 0 ? 0 : 1;
   const before = tones.length; await tick(300); // giai điệu cả câu phát lại
   await tick(350 + pl.length * 330 + 1700 + 500);
   assert.ok(tones.length - before >= pl.length, 'phát lại giai điệu cả câu (' + (tones.length - before) + ' nốt)');
