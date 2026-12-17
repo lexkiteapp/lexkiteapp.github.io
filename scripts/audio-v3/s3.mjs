@@ -3,7 +3,7 @@
 import fs from 'node:fs'; import { encode, DEC } from '../sentence-audio/keyset.mjs'; import { SHARDS, shardOf } from '../sentence-audio/lib.mjs';
 export const FAIL = 'web/audio/l/v3-fail.tsv';   // khóa\tlý do (trượt cổng audio-v3 – giữ bản cũ; todo.mjs --retry-fail thử lại)
 export const TIERS = [
-  ['examples-uk', 'examples-us'],                                                     // 0: câu ví dụ trong từ điển/thẻ từ (nghe nhiều nhất)
+  ['examples-uk', 'examples-us', 'misses'],                                                     // 0: câu ví dụ từ điển/thẻ từ + câu người dùng thật hay rơi giọng máy (misses)
   ['lesson-teacher', 'lesson-stories', 'pron', 'say-native', 'ui-lines', 'irregular', 'gold-examples'],   // 1: bài luyện + giáo viên + phát âm
   ['calls', 'roleplay', 'speak-situations', 'confidence', 'speaking-questions', 'speaking-samples'],       // 2: hội thoại / nhập vai / nói
   [],                                                                                 // 3: phần còn lại (nghe đề, đọc, ngữ pháp…)
