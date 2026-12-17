@@ -50,6 +50,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "fr": "Je l'ai vu une fois.",
+    "en": "I saw him once.",
+    "vi": "Tôi đã gặp anh ấy một lần.",
+    "es": "Lo vi una vez.",
+    "pt": "Eu o vi uma vez.",
+    "de": "Ich habe ihn einmal gesehen.",
+    "id": "Saya pernah melihatnya sekali.",
+    "th": "ฉันเห็นเขาครั้งเดียว",
+    "zh": "我见过他一次。",
+    "ja": "彼を一度見たことがあります。",
+    "ko": "그를 한 번 본 적이 있어요.",
+    "hi": "मैंने उसे एक बार देखा था।",
+    "ar": "رأيته مرة واحدة.",
+    "ru": "Я видел его один раз.",
+    "tr": "Onu bir kez gördüm."
    }
   },
   {
@@ -94,6 +111,23 @@
     ],
     "spot": true,
     "hand": true
+   },
+   "exTr": {
+    "fr": "La suite du film est intéressante.",
+    "en": "The sequel of the movie is interesting.",
+    "vi": "Phần tiếp theo của bộ phim rất thú vị.",
+    "es": "La secuela de la película es interesante.",
+    "pt": "A continuação do filme é interessante.",
+    "de": "Die Fortsetzung des Films ist interessant.",
+    "id": "Sekuel film ini menarik.",
+    "th": "ภาคต่อของภาพยนตร์เรื่องนี้น่าสนใจ",
+    "zh": "这部电影的续集很有趣。",
+    "ja": "その映画の続編は面白いです。",
+    "ko": "그 영화의 속편은 흥미로워요.",
+    "hi": "फिल्म का अगला भाग दिलचस्प है।",
+    "ar": "تتمة الفيلم مثيرة للاهتمام.",
+    "ru": "Продолжение фильма интересное.",
+    "tr": "Filmin devamı ilginç."
    }
   },
   {
@@ -224,6 +258,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "pʁɔse"
+   },
+   "exTr": {
+    "fr": "Le procès a commencé hier.",
+    "en": "The trial started yesterday.",
+    "vi": "Phiên tòa đã bắt đầu hôm qua.",
+    "es": "El juicio comenzó ayer.",
+    "pt": "O julgamento começou ontem.",
+    "de": "Der Prozess begann gestern.",
+    "id": "Persidangan dimulai kemarin.",
+    "th": "การพิจารณาคดีเริ่มขึ้นเมื่อวานนี้",
+    "zh": "审判昨天开始了。",
+    "ja": "裁判は昨日始まりました。",
+    "ko": "재판은 어제 시작됐어요.",
+    "hi": "मुकदमा कल शुरू हुआ।",
+    "ar": "بدأت المحاكمة أمس.",
+    "ru": "Судебный процесс начался вчера.",
+    "tr": "Duruşma dün başladı."
    }
   },
   {

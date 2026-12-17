@@ -48,6 +48,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "pt": "Eu não gosto de café.",
+    "en": "I don't like coffee.",
+    "fr": "Je n'aime pas le café.",
+    "vi": "Tôi chẳng thích cà phê.",
+    "es": "No me gusta el café.",
+    "de": "Ich mag keinen Kaffee.",
+    "id": "Saya tidak suka kopi.",
+    "th": "ฉันไม่ชอบกาแฟ",
+    "zh": "我不喜欢咖啡。",
+    "ja": "私はコーヒーが好きではありません。",
+    "ko": "저는 커피를 좋아하지 않아요.",
+    "hi": "मुझे कॉफ़ी पसंद नहीं है।",
+    "ar": "لا أحب القهوة.",
+    "ru": "Я не люблю кофе.",
+    "tr": "Kahveyi sevmiyorum."
    }
   },
   {
@@ -88,6 +105,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu tenho um livro.",
+    "en": "I have a book.",
+    "fr": "J'ai un livre.",
+    "vi": "Tôi có một cuốn sách.",
+    "es": "Tengo un libro.",
+    "de": "Ich habe ein Buch.",
+    "id": "Saya punya sebuah buku.",
+    "th": "ฉันมีหนังสือหนึ่งเล่ม",
+    "zh": "我有一本书。",
+    "ja": "私は本を一冊持っています。",
+    "ko": "저는 책이 한 권 있어요.",
+    "hi": "मेरे पास एक किताब है।",
+    "ar": "لدي كتاب.",
+    "ru": "У меня есть книга.",
+    "tr": "Bir kitabım var."
    }
   },
   {
@@ -128,6 +162,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele se chama João.",
+    "en": "He is called João.",
+    "fr": "Il s'appelle João.",
+    "vi": "Anh ấy tên là João.",
+    "es": "Se llama João.",
+    "de": "Er heißt João.",
+    "id": "Namanya João.",
+    "th": "เขาชื่อ João",
+    "zh": "他叫João。",
+    "ja": "彼の名前はJoãoです。",
+    "ko": "그의 이름은 João예요.",
+    "hi": "उसका नाम João है।",
+    "ar": "اسمه João.",
+    "ru": "Его зовут João.",
+    "tr": "Onun adı João."
    }
   },
   {
@@ -168,6 +219,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu quero ir, mas estou cansado.",
+    "en": "I want to go, but I am tired.",
+    "fr": "Je veux y aller, mais je suis fatigué.",
+    "vi": "Tôi muốn đi, nhưng tôi mệt.",
+    "es": "Quiero ir, pero estoy cansado.",
+    "de": "Ich möchte gehen, aber ich bin müde.",
+    "id": "Saya ingin pergi, tetapi saya lelah.",
+    "th": "ฉันอยากไป แต่ฉันเหนื่อย",
+    "zh": "我想去，但我累了。",
+    "ja": "行きたいですが、疲れています。",
+    "ko": "가고 싶지만 피곤해요.",
+    "hi": "मैं जाना चाहता हूँ, लेकिन मैं थका हुआ हूँ।",
+    "ar": "أريد الذهاب، لكنني متعب.",
+    "ru": "Я хочу пойти, но я устал.",
+    "tr": "Gitmek istiyorum ama yorgunum."
    }
   },
   {
@@ -209,6 +277,23 @@
      5
     ],
     "wikt": "từ loại prep ↔ contraction/pron"
+   },
+   "exTr": {
+    "pt": "Ele está no carro.",
+    "en": "He is in the car.",
+    "fr": "Il est dans la voiture.",
+    "vi": "Anh ấy ở trong xe.",
+    "es": "Él está en el coche.",
+    "de": "Er ist im Auto.",
+    "id": "Dia ada di dalam mobil.",
+    "th": "เขาอยู่ในรถ",
+    "zh": "他在车里。",
+    "ja": "彼は車の中にいます。",
+    "ko": "그는 차 안에 있어요.",
+    "hi": "वह कार में है।",
+    "ar": "هو في السيارة.",
+    "ru": "Он в машине.",
+    "tr": "O arabada."
    }
   },
   {
@@ -249,6 +334,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Sim, eu entendo.",
+    "en": "Yes, I understand.",
+    "fr": "Oui, je comprends.",
+    "vi": "Vâng, tôi hiểu.",
+    "es": "Sí, entiendo.",
+    "de": "Ja, ich verstehe.",
+    "id": "Ya, saya mengerti.",
+    "th": "ใช่ ฉันเข้าใจ",
+    "zh": "是的，我明白。",
+    "ja": "はい、わかります。",
+    "ko": "네, 이해해요.",
+    "hi": "हाँ, मैं समझता हूँ।",
+    "ar": "نعم، أنا أفهم.",
+    "ru": "Да, я понимаю.",
+    "tr": "Evet, anlıyorum."
    }
   },
   {
@@ -290,6 +392,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Este é o meu livro.",
+    "en": "This is my book.",
+    "fr": "C'est mon livre.",
+    "vi": "Đây là cuốn sách của tôi.",
+    "es": "Este es mi libro.",
+    "de": "Das ist mein Buch.",
+    "id": "Ini buku saya.",
+    "th": "นี่คือหนังสือของฉัน",
+    "zh": "这是我的书。",
+    "ja": "これは私の本です。",
+    "ko": "이것은 제 책이에요.",
+    "hi": "यह मेरी किताब है।",
+    "ar": "هذا كتابي.",
+    "ru": "Это моя книга.",
+    "tr": "Bu benim kitabım."
    }
   },
   {
@@ -330,6 +449,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Então, vamos começar.",
+    "en": "Then, let's start.",
+    "fr": "Alors, commençons.",
+    "vi": "Vậy thì, chúng ta hãy bắt đầu.",
+    "es": "Entonces, empecemos.",
+    "de": "Also, fangen wir an.",
+    "id": "Kalau begitu, mari kita mulai.",
+    "th": "ถ้าอย่างนั้น มาเริ่มกันเถอะ",
+    "zh": "那么，我们开始吧。",
+    "ja": "それでは、始めましょう。",
+    "ko": "그럼 시작합시다.",
+    "hi": "तो चलिए शुरू करते हैं।",
+    "ar": "إذن، لنبدأ.",
+    "ru": "Тогда давайте начнём.",
+    "tr": "O hâlde başlayalım."
    }
   },
   {
@@ -370,6 +506,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu já comi.",
+    "en": "I have already eaten.",
+    "fr": "J'ai déjà mangé.",
+    "vi": "Tôi đã ăn rồi.",
+    "es": "Ya he comido.",
+    "de": "Ich habe schon gegessen.",
+    "id": "Saya sudah makan.",
+    "th": "ฉันกินแล้ว",
+    "zh": "我已经吃过了。",
+    "ja": "私はもう食べました。",
+    "ko": "저는 이미 먹었어요.",
+    "hi": "मैं पहले ही खा चुका हूँ।",
+    "ar": "لقد أكلت بالفعل.",
+    "ru": "Я уже поел.",
+    "tr": "Zaten yedim."
    }
   },
   {
@@ -410,6 +563,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Você quer chá ou café?",
+    "en": "Do you want tea or coffee?",
+    "fr": "Veux-tu du thé ou du café ?",
+    "vi": "Bạn muốn trà hay cà phê?",
+    "es": "¿Quieres té o café?",
+    "de": "Möchtest du Tee oder Kaffee?",
+    "id": "Apakah kamu mau teh atau kopi?",
+    "th": "คุณต้องการชาหรือกาแฟ?",
+    "zh": "你想要茶还是咖啡？",
+    "ja": "お茶とコーヒーのどちらがいいですか？",
+    "ko": "차를 원하세요, 아니면 커피를 원하세요?",
+    "hi": "क्या आप चाय चाहते हैं या कॉफ़ी?",
+    "ar": "هل تريد شايًا أم قهوة؟",
+    "ru": "Ты хочешь чай или кофе?",
+    "tr": "Çay mı istersin, kahve mi?"
    }
   },
   {
@@ -451,6 +621,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "pt": "Eu estudo porque gosto de aprender.",
+    "en": "I study because I like to learn.",
+    "fr": "J'étudie parce que j'aime apprendre.",
+    "vi": "Tôi học vì tôi thích học hỏi.",
+    "es": "Estudio porque me gusta aprender.",
+    "de": "Ich lerne, weil mir das Lernen gefällt.",
+    "id": "Saya belajar karena saya suka mempelajari sesuatu.",
+    "th": "ฉันเรียนเพราะฉันชอบเรียนรู้",
+    "zh": "我读书是因为我喜欢学习。",
+    "ja": "私は学ぶのが好きなので勉強します。",
+    "ko": "저는 배우는 것을 좋아해서 공부해요.",
+    "hi": "मैं पढ़ाई करता हूँ क्योंकि मुझे सीखना पसंद है।",
+    "ar": "أدرس لأنني أحب التعلم.",
+    "ru": "Я учусь, потому что мне нравится учиться.",
+    "tr": "Öğrenmeyi sevdiğim için ders çalışıyorum."
    }
   },
   {
@@ -492,6 +679,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Eles são meus amigos.",
+    "en": "They are my friends.",
+    "fr": "Ce sont mes amis.",
+    "vi": "Họ là bạn của tôi.",
+    "es": "Ellos son mis amigos.",
+    "de": "Sie sind meine Freunde.",
+    "id": "Mereka adalah teman-teman saya.",
+    "th": "พวกเขาเป็นเพื่อนของฉัน",
+    "zh": "他们是我的朋友。",
+    "ja": "彼らは私の友達です。",
+    "ko": "그들은 제 친구들이에요.",
+    "hi": "वे मेरे दोस्त हैं।",
+    "ar": "هم أصدقائي.",
+    "ru": "Они мои друзья.",
+    "tr": "Onlar benim arkadaşlarım."
    }
   },
   {
@@ -533,6 +737,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Eu quero ter um carro.",
+    "en": "I want to have a car.",
+    "fr": "Je veux avoir une voiture.",
+    "vi": "Tôi muốn có một chiếc xe.",
+    "es": "Quiero tener un coche.",
+    "de": "Ich möchte ein Auto haben.",
+    "id": "Saya ingin punya mobil.",
+    "th": "ฉันอยากมีรถหนึ่งคัน",
+    "zh": "我想有一辆车。",
+    "ja": "私は車を持ちたいです。",
+    "ko": "저는 차를 갖고 싶어요.",
+    "hi": "मैं एक कार रखना चाहता हूँ।",
+    "ar": "أريد أن يكون لدي سيارة.",
+    "ru": "Я хочу иметь машину.",
+    "tr": "Bir arabam olsun istiyorum."
    }
   },
   {
@@ -573,6 +794,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele fez assim.",
+    "en": "He did it like that.",
+    "fr": "Il l'a fait comme ça.",
+    "vi": "Anh ấy đã làm như vậy.",
+    "es": "Lo hizo así.",
+    "de": "Er hat es so gemacht.",
+    "id": "Dia melakukannya seperti itu.",
+    "th": "เขาทำแบบนั้น",
+    "zh": "他就是那样做的。",
+    "ja": "彼はそのようにしました。",
+    "ko": "그는 그렇게 했어요.",
+    "hi": "उसने ऐसा ही किया।",
+    "ar": "لقد فعل ذلك هكذا.",
+    "ru": "Он сделал это так.",
+    "tr": "Onu öyle yaptı."
    }
   },
   {
@@ -613,6 +851,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Isto é fácil.",
+    "en": "This is easy.",
+    "fr": "C'est facile.",
+    "vi": "Điều này dễ.",
+    "es": "Esto es fácil.",
+    "de": "Das ist einfach.",
+    "id": "Ini mudah.",
+    "th": "นี่ง่าย",
+    "zh": "这很容易。",
+    "ja": "これは簡単です。",
+    "ko": "이것은 쉬워요.",
+    "hi": "यह आसान है।",
+    "ar": "هذا سهل.",
+    "ru": "Это легко.",
+    "tr": "Bu kolay."
    }
   },
   {
@@ -653,6 +908,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele fala pouco.",
+    "en": "He speaks little.",
+    "fr": "Il parle peu.",
+    "vi": "Anh ấy nói ít.",
+    "es": "Él habla poco.",
+    "de": "Er spricht wenig.",
+    "id": "Dia berbicara sedikit.",
+    "th": "เขาพูดน้อย",
+    "zh": "他说话很少。",
+    "ja": "彼はあまり話しません。",
+    "ko": "그는 말을 적게 해요.",
+    "hi": "वह कम बोलता है।",
+    "ar": "هو يتكلم قليلًا.",
+    "ru": "Он мало говорит.",
+    "tr": "O az konuşur."
    }
   },
   {
@@ -694,6 +966,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "O quê?",
+    "en": "What?",
+    "fr": "Quoi ?",
+    "vi": "Cái gì?",
+    "es": "¿Qué?",
+    "de": "Was?",
+    "id": "Apa?",
+    "th": "อะไร?",
+    "zh": "什么？",
+    "ja": "何ですか？",
+    "ko": "뭐라고요?",
+    "hi": "क्या?",
+    "ar": "ماذا؟",
+    "ru": "Что?",
+    "tr": "Ne?"
    }
   },
   {
@@ -735,6 +1024,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu devo estudar.",
+    "en": "I must study.",
+    "fr": "Je dois étudier.",
+    "vi": "Tôi phải học bài.",
+    "es": "Debo estudiar.",
+    "de": "Ich muss lernen.",
+    "id": "Saya harus belajar.",
+    "th": "ฉันต้องเรียน",
+    "zh": "我必须学习。",
+    "ja": "勉強しなければなりません。",
+    "ko": "공부해야 해요.",
+    "hi": "मुझे अध्ययन करना चाहिए।",
+    "ar": "يجب أن أدرس.",
+    "ru": "Я должен учиться.",
+    "tr": "Ders çalışmalıyım."
    }
   },
   {
@@ -776,6 +1082,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu sinto frio.",
+    "en": "I feel cold.",
+    "fr": "J'ai froid.",
+    "vi": "Tôi cảm thấy lạnh.",
+    "es": "Tengo frío.",
+    "de": "Mir ist kalt.",
+    "id": "Saya merasa kedinginan.",
+    "th": "ฉันรู้สึกหนาว",
+    "zh": "我觉得冷。",
+    "ja": "私は寒いです。",
+    "ko": "저는 춥게 느껴요.",
+    "hi": "मुझे ठंड लग रही है।",
+    "ar": "أشعر بالبرد.",
+    "ru": "Мне холодно.",
+    "tr": "Üşüyorum."
    }
   },
   {
@@ -816,6 +1139,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Quanto custa?",
+    "en": "How much does it cost?",
+    "fr": "Combien ça coûte ?",
+    "vi": "Cái này giá bao nhiêu vậy?",
+    "es": "¿Cuánto cuesta?",
+    "de": "Wie viel kostet es?",
+    "id": "Berapa harganya?",
+    "th": "ราคาเท่าไหร่?",
+    "zh": "多少钱？",
+    "ja": "いくらですか？",
+    "ko": "얼마예요?",
+    "hi": "इसकी कीमत कितनी है?",
+    "ar": "كم يكلف هذا؟",
+    "ru": "Сколько это стоит?",
+    "tr": "Bu ne kadar?"
    }
   },
   {
@@ -856,6 +1196,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Oi, tudo bem?",
+    "en": "Hi, how are you?",
+    "fr": "Salut, comment vas-tu ?",
+    "vi": "Chào, bạn khỏe không?",
+    "es": "Hola, ¿cómo estás?",
+    "de": "Hallo, wie geht es dir?",
+    "id": "Hai, apa kabar?",
+    "th": "สวัสดี สบายดีไหม?",
+    "zh": "你好，你怎么样？",
+    "ja": "こんにちは、元気ですか？",
+    "ko": "안녕하세요, 어떻게 지내세요?",
+    "hi": "नमस्ते, आप कैसे हैं?",
+    "ar": "مرحبًا، كيف حالك؟",
+    "ru": "Привет, как дела?",
+    "tr": "Merhaba, nasılsın?"
    }
   },
   {
@@ -896,6 +1253,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu quero outro.",
+    "en": "I want another.",
+    "fr": "J'en veux un autre.",
+    "vi": "Tôi muốn một cái khác.",
+    "es": "Quiero otro.",
+    "de": "Ich möchte ein anderes.",
+    "id": "Saya ingin yang lain.",
+    "th": "ฉันอยากได้อีกอัน",
+    "zh": "我想要另一个。",
+    "ja": "別のものが欲しいです。",
+    "ko": "다른 것을 원해요.",
+    "hi": "मुझे एक और चाहिए।",
+    "ar": "أريد واحدًا آخر.",
+    "ru": "Я хочу ещё один.",
+    "tr": "Başka bir tane istiyorum."
    }
   },
   {
@@ -938,6 +1312,23 @@
     ],
     "spot": true,
     "wikt": "từ loại adv ↔ contraction"
+   },
+   "exTr": {
+    "pt": "Vamos sair daqui.",
+    "en": "Let's leave from here.",
+    "fr": "Partons d'ici.",
+    "vi": "Hãy rời khỏi đây.",
+    "es": "Salgamos de aquí.",
+    "de": "Lass uns von hier weggehen.",
+    "id": "Mari kita pergi dari sini.",
+    "th": "ออกจากที่นี่กันเถอะ",
+    "zh": "我们离开这里吧。",
+    "ja": "ここから出発しましょう。",
+    "ko": "여기서 떠납시다.",
+    "hi": "चलिए यहाँ से चलते हैं।",
+    "ar": "لنغادر من هنا.",
+    "ru": "Давайте уйдём отсюда.",
+    "tr": "Buradan ayrılalım."
    }
   },
   {
@@ -979,6 +1370,23 @@
      5
     ],
     "wikt": "từ loại prep ↔ contraction"
+   },
+   "exTr": {
+    "pt": "Vou às aulas.",
+    "en": "I go to the classes.",
+    "fr": "Je vais aux cours.",
+    "vi": "Tôi đến các buổi học.",
+    "es": "Voy a las clases.",
+    "de": "Ich gehe zu den Kursen.",
+    "id": "Saya pergi ke kelas-kelas.",
+    "th": "ฉันไปเข้าเรียน",
+    "zh": "我去上课。",
+    "ja": "授業に行きます。",
+    "ko": "저는 수업에 가요.",
+    "hi": "मैं कक्षाओं में जाता हूँ।",
+    "ar": "أذهب إلى الدروس.",
+    "ru": "Я хожу на занятия.",
+    "tr": "Derslere gidiyorum."
    }
   },
   {
@@ -1019,6 +1427,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele vai podar a árvore.",
+    "en": "He will prune the tree.",
+    "fr": "Il taillera l'arbre.",
+    "vi": "Anh ấy sẽ cắt tỉa cái cây.",
+    "es": "Él podará el árbol.",
+    "de": "Er wird den Baum beschneiden.",
+    "id": "Dia akan memangkas pohon itu.",
+    "th": "เขาจะตัดแต่งต้นไม้",
+    "zh": "他会修剪这棵树。",
+    "ja": "彼は木を剪定します。",
+    "ko": "그는 나무를 가지칠 거예요.",
+    "hi": "वह पेड़ की छंटाई करेगा।",
+    "ar": "سيقلم الشجرة.",
+    "ru": "Он обрежет дерево.",
+    "tr": "Ağacı budayacak."
    }
   },
   {
@@ -1059,6 +1484,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu vou parar o carro.",
+    "en": "I will stop the car.",
+    "fr": "J'arrêterai la voiture.",
+    "vi": "Tôi sẽ dừng xe lại.",
+    "es": "Detendré el coche.",
+    "de": "Ich werde das Auto anhalten.",
+    "id": "Saya akan menghentikan mobil itu.",
+    "th": "ฉันจะหยุดรถ",
+    "zh": "我会把车停下来。",
+    "ja": "車を止めます。",
+    "ko": "차를 멈출 거예요.",
+    "hi": "मैं कार रोकूँगा।",
+    "ar": "سأوقف السيارة.",
+    "ru": "Я остановлю машину.",
+    "tr": "Arabayı durduracağım."
    }
   },
   {
@@ -1099,6 +1541,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Vou pegar o ônibus.",
+    "en": "I will catch the bus.",
+    "fr": "Je prendrai le bus.",
+    "vi": "Tôi sẽ bắt xe buýt.",
+    "es": "Tomaré el autobús.",
+    "de": "Ich werde den Bus nehmen.",
+    "id": "Saya akan naik bus.",
+    "th": "ฉันจะขึ้นรถบัส",
+    "zh": "我会赶上公交车。",
+    "ja": "バスに乗ります。",
+    "ko": "버스를 탈 거예요.",
+    "hi": "मैं बस पकड़ूँगा।",
+    "ar": "سأستقل الحافلة.",
+    "ru": "Я сяду на автобус.",
+    "tr": "Otobüse bineceğim."
    }
   },
   {
@@ -1139,6 +1598,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele chegou quase a tempo.",
+    "en": "He arrived almost on time.",
+    "fr": "Il est arrivé presque à l'heure.",
+    "vi": "Anh ấy đến gần như đúng giờ.",
+    "es": "Él llegó casi a tiempo.",
+    "de": "Er kam fast pünktlich an.",
+    "id": "Dia tiba hampir tepat waktu.",
+    "th": "เขามาถึงเกือบตรงเวลา",
+    "zh": "他几乎准时到了。",
+    "ja": "彼はほぼ時間通りに着きました。",
+    "ko": "그는 거의 제시간에 도착했어요.",
+    "hi": "वह लगभग समय पर पहुँचा।",
+    "ar": "وصل في الوقت المحدد تقريبًا.",
+    "ru": "Он прибыл почти вовремя.",
+    "tr": "Neredeyse zamanında geldi."
    }
   },
   {
@@ -1179,6 +1655,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele está ali.",
+    "en": "He is there.",
+    "fr": "Il est là-bas.",
+    "vi": "Anh ấy ở đằng kia.",
+    "es": "Él está allí.",
+    "de": "Er ist dort.",
+    "id": "Dia ada di sana.",
+    "th": "เขาอยู่ที่นั่น",
+    "zh": "他在那里。",
+    "ja": "彼はあそこにいます。",
+    "ko": "그는 저기에 있어요.",
+    "hi": "वह वहाँ है।",
+    "ar": "هو هناك.",
+    "ru": "Он там.",
+    "tr": "O orada."
    }
   },
   {
@@ -1220,6 +1713,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele ficou junto ao amigo.",
+    "en": "He stayed together with his friend.",
+    "fr": "Il est resté avec son ami.",
+    "vi": "Anh ấy ở lại cùng với bạn của mình.",
+    "es": "Él se quedó junto a su amigo.",
+    "de": "Er blieb zusammen mit seinem Freund.",
+    "id": "Dia tinggal bersama temannya.",
+    "th": "เขาอยู่กับเพื่อนของเขา",
+    "zh": "他和他的朋友待在一起。",
+    "ja": "彼は友達と一緒にいました。",
+    "ko": "그는 친구와 함께 머물렀어요.",
+    "hi": "वह अपने दोस्त के साथ रहा।",
+    "ar": "بقي مع صديقه.",
+    "ru": "Он остался вместе со своим другом.",
+    "tr": "Arkadaşıyla birlikte kaldı."
    }
   },
   {
@@ -1261,6 +1771,23 @@
      5
     ],
     "wikt": "từ loại adv ↔ noun"
+   },
+   "exTr": {
+    "pt": "Olhe para cima.",
+    "en": "Look up.",
+    "fr": "Regarde en haut.",
+    "vi": "Ngước nhìn lên đi.",
+    "es": "Mira hacia arriba.",
+    "de": "Schau nach oben.",
+    "id": "Lihat ke atas.",
+    "th": "มองขึ้นไป",
+    "zh": "向上看。",
+    "ja": "上を見てください。",
+    "ko": "위를 보세요.",
+    "hi": "ऊपर देखो।",
+    "ar": "انظر إلى الأعلى.",
+    "ru": "Посмотри вверх.",
+    "tr": "Yukarı bak."
    }
   },
   {
@@ -1302,6 +1829,23 @@
      5
     ],
     "wikt": "từ loại prep ↔ contraction/adv"
+   },
+   "exTr": {
+    "pt": "Ele chegou num dia quente.",
+    "en": "He arrived on a hot day.",
+    "fr": "Il est arrivé par une journée chaude.",
+    "vi": "Anh ấy đến vào một ngày nóng.",
+    "es": "Él llegó en un día caluroso.",
+    "de": "Er kam an einem heißen Tag an.",
+    "id": "Dia tiba pada hari yang panas.",
+    "th": "เขามาถึงในวันที่อากาศร้อน",
+    "zh": "他在一个炎热的日子到达。",
+    "ja": "彼は暑い日に着きました。",
+    "ko": "그는 더운 날에 도착했어요.",
+    "hi": "वह एक गर्म दिन में पहुँचा।",
+    "ar": "وصل في يوم حار.",
+    "ru": "Он прибыл в жаркий день.",
+    "tr": "Sıcak bir günde geldi."
    }
   },
   {
@@ -1342,6 +1886,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Esta é a última página.",
+    "en": "This is the last page.",
+    "fr": "C'est la dernière page.",
+    "vi": "Đây là trang cuối cùng.",
+    "es": "Esta es la última página.",
+    "de": "Das ist die letzte Seite.",
+    "id": "Ini adalah halaman terakhir.",
+    "th": "นี่คือหน้าสุดท้าย",
+    "zh": "这是最后一页。",
+    "ja": "これは最後のページです。",
+    "ko": "이것은 마지막 페이지예요.",
+    "hi": "यह अंतिम पृष्ठ है।",
+    "ar": "هذه هي الصفحة الأخيرة.",
+    "ru": "Это последняя страница.",
+    "tr": "Bu son sayfa."
    }
   },
   {
@@ -1383,6 +1944,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele quer significar algo com essa frase.",
+    "en": "He wants to mean something with that sentence.",
+    "fr": "Il veut dire quelque chose avec cette phrase.",
+    "vi": "Anh ấy muốn ám chỉ điều gì đó bằng câu đó.",
+    "es": "Él quiere decir algo con esa frase.",
+    "de": "Er möchte mit diesem Satz etwas meinen.",
+    "id": "Dia ingin menyampaikan sesuatu dengan kalimat itu.",
+    "th": "เขาต้องการสื่อความหมายบางอย่างด้วยประโยคนั้น",
+    "zh": "他想用那句话表达某种意思。",
+    "ja": "彼はその文で何かを意味したいのです。",
+    "ko": "그는 그 문장으로 무언가를 의미하고 싶어 해요.",
+    "hi": "वह उस वाक्य से कुछ कहना चाहता है।",
+    "ar": "يريد أن يعني شيئًا بتلك الجملة.",
+    "ru": "Он хочет что-то подразумевать этим предложением.",
+    "tr": "O cümleyle bir şey demek istiyor."
    }
   },
   {
@@ -1423,6 +2001,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele é o único aqui.",
+    "en": "He is the only one here.",
+    "fr": "Il est le seul ici.",
+    "vi": "Anh ấy là người duy nhất ở đây.",
+    "es": "Él es el único aquí.",
+    "de": "Er ist der Einzige hier.",
+    "id": "Dia satu-satunya orang di sini.",
+    "th": "เขาเป็นคนเดียวที่นี่",
+    "zh": "他是这里唯一的人。",
+    "ja": "ここにいるのは彼だけです。",
+    "ko": "그는 여기에 있는 유일한 사람이에요.",
+    "hi": "वह यहाँ एकमात्र व्यक्ति है।",
+    "ar": "هو الوحيد هنا.",
+    "ru": "Он единственный здесь.",
+    "tr": "Buradaki tek kişi o."
    }
   },
   {
@@ -1464,6 +2059,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele fez tal coisa.",
+    "en": "He did such a thing.",
+    "fr": "Il a fait une telle chose.",
+    "vi": "Anh ấy đã làm một việc như vậy.",
+    "es": "Él hizo tal cosa.",
+    "de": "Er tat so etwas.",
+    "id": "Dia melakukan hal seperti itu.",
+    "th": "เขาทำสิ่งเช่นนั้น",
+    "zh": "他做了这样的事。",
+    "ja": "彼はそんなことをしました。",
+    "ko": "그는 그런 일을 했어요.",
+    "hi": "उसने ऐसा काम किया।",
+    "ar": "فعل شيئًا كهذا.",
+    "ru": "Он сделал такую вещь.",
+    "tr": "Böyle bir şey yaptı."
    }
   },
   {
@@ -1506,6 +2118,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "wikt": "từ loại adj ↔ det/pron"
+   },
+   "exTr": {
+    "pt": "Não há nenhum livro aqui.",
+    "en": "There is no book here.",
+    "fr": "Il n'y a aucun livre ici.",
+    "vi": "Không có quyển sách nào ở đây.",
+    "es": "No hay ningún libro aquí.",
+    "de": "Hier gibt es kein Buch.",
+    "id": "Tidak ada buku di sini.",
+    "th": "ไม่มีหนังสือที่นี่",
+    "zh": "这里没有书。",
+    "ja": "ここには本がありません。",
+    "ko": "여기에는 책이 없어요.",
+    "hi": "यहाँ कोई किताब नहीं है।",
+    "ar": "لا يوجد كتاب هنا.",
+    "ru": "Здесь нет ни одной книги.",
+    "tr": "Burada hiç kitap yok."
    }
   },
   {
@@ -1587,6 +2216,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Este livro é maior que o outro.",
+    "en": "This book is bigger than the other.",
+    "fr": "Ce livre est plus grand que l'autre.",
+    "vi": "Quyển sách này lớn hơn quyển kia.",
+    "es": "Este libro es más grande que el otro.",
+    "de": "Dieses Buch ist größer als das andere.",
+    "id": "Buku ini lebih besar dari yang lain.",
+    "th": "หนังสือเล่มนี้ใหญ่กว่าเล่มอื่น",
+    "zh": "这本书比另一本大。",
+    "ja": "この本はもう一冊より大きいです。",
+    "ko": "이 책은 다른 책보다 더 커요.",
+    "hi": "यह किताब दूसरी से बड़ी है।",
+    "ar": "هذا الكتاب أكبر من الآخر.",
+    "ru": "Эта книга больше другой.",
+    "tr": "Bu kitap diğerinden daha büyük."
    }
   },
   {
