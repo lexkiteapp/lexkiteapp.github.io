@@ -185,3 +185,5 @@ Not in poetry or for emphasis, but in everyday and exam writing, natural order i
 Two or three is natural. More than three can sound heavy, so consider moving detail to another sentence.
 
 Lexkite is an independent practice tool; the examples here are original and for practice.
+
+Related reading: [adjectives and adverbs: rules and common mistakes](/en/blog/adjectives-vs-adverbs-rules-and-common-mistakes/).

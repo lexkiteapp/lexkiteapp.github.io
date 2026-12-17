@@ -47,6 +47,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "¿Qué quieres?",
+    "en": "What do you want?",
+    "fr": "Que veux-tu ?",
+    "vi": "Bạn muốn gì?",
+    "pt": "O que você quer?",
+    "de": "Was möchtest du?",
+    "id": "Kamu mau apa?",
+    "th": "คุณต้องการอะไร?",
+    "zh": "你想要什么？",
+    "ja": "何が欲しいですか？",
+    "ko": "무엇을 원해요?",
+    "hi": "आपको क्या चाहिए?",
+    "ar": "ماذا تريد؟",
+    "ru": "Что ты хочешь?",
+    "tr": "Ne istiyorsun?"
    }
   },
   {
@@ -87,6 +104,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Estoy bien.",
+    "en": "I am well.",
+    "fr": "Je vais bien.",
+    "vi": "Tôi khỏe.",
+    "pt": "Estou bem.",
+    "de": "Mir geht es gut.",
+    "id": "Saya baik-baik saja.",
+    "th": "ฉันสบายดี",
+    "zh": "我很好。",
+    "ja": "元気です。",
+    "ko": "저는 잘 지내요.",
+    "hi": "मैं ठीक हूँ।",
+    "ar": "أنا بخير.",
+    "ru": "У меня всё хорошо.",
+    "tr": "İyiyim."
    }
   },
   {
@@ -127,6 +161,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Tengo uno.",
+    "en": "I have one.",
+    "fr": "J'en ai un.",
+    "vi": "Tôi có một cái.",
+    "pt": "Eu tenho um.",
+    "de": "Ich habe eins.",
+    "id": "Saya punya satu.",
+    "th": "ฉันมีหนึ่งอัน",
+    "zh": "我有一个。",
+    "ja": "一つ持っています。",
+    "ko": "하나 가지고 있어요.",
+    "hi": "मेरे पास एक है।",
+    "ar": "لديّ واحد.",
+    "ru": "У меня есть один.",
+    "tr": "Bende bir tane var."
    }
   },
   {
@@ -168,6 +219,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "El lugar donde vivo.",
+    "en": "The place where I live.",
+    "fr": "L'endroit où je vis.",
+    "vi": "Nơi tôi sống.",
+    "pt": "O lugar onde moro.",
+    "de": "Der Ort, an dem ich wohne.",
+    "id": "Tempat saya tinggal.",
+    "th": "สถานที่ที่ฉันอาศัยอยู่",
+    "zh": "我住的地方。",
+    "ja": "私が住んでいる場所。",
+    "ko": "제가 사는 곳.",
+    "hi": "मेरे रहने की जगह।",
+    "ar": "المكان الذي أعيش فيه.",
+    "ru": "Место, где я живу.",
+    "tr": "Yaşadığım yer."
    }
   },
   {
@@ -210,6 +278,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Ella es una mujer.",
+    "en": "She is a woman.",
+    "fr": "C'est une femme.",
+    "vi": "Cô ấy là một phụ nữ.",
+    "pt": "Ela é uma mulher.",
+    "de": "Sie ist eine Frau.",
+    "id": "Dia adalah seorang wanita.",
+    "th": "เธอเป็นผู้หญิง",
+    "zh": "她是一个女人。",
+    "ja": "彼女は女性です。",
+    "ko": "그녀는 여자예요.",
+    "hi": "वह एक महिला है।",
+    "ar": "هي امرأة.",
+    "ru": "Она женщина.",
+    "tr": "O bir kadın."
    }
   },
   {
@@ -250,6 +335,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Realmente me gusta este lugar.",
+    "en": "I really like this place.",
+    "fr": "J'aime vraiment cet endroit.",
+    "vi": "Tôi thực sự thích nơi này.",
+    "pt": "Eu realmente gosto deste lugar.",
+    "de": "Ich mag diesen Ort wirklich.",
+    "id": "Saya benar-benar menyukai tempat ini.",
+    "th": "ฉันชอบสถานที่นี้มากจริงๆ",
+    "zh": "我真的很喜欢这个地方。",
+    "ja": "この場所が本当に好きです。",
+    "ko": "이곳을 정말 좋아해요.",
+    "hi": "मुझे यह जगह सच में बहुत पसंद है।",
+    "ar": "أحب هذا المكان حقًا.",
+    "ru": "Мне действительно нравится это место.",
+    "tr": "Bu yeri gerçekten çok seviyorum."
    }
   },
   {
@@ -290,6 +392,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Es cierto que mañana es feriado.",
+    "en": "It is true that tomorrow is a holiday.",
+    "fr": "C'est vrai que demain est un jour férié.",
+    "vi": "Đúng là ngày mai là ngày nghỉ lễ.",
+    "pt": "É verdade que amanhã é feriado.",
+    "de": "Es stimmt, dass morgen ein Feiertag ist.",
+    "id": "Benar bahwa besok adalah hari libur.",
+    "th": "จริงที่พรุ่งนี้เป็นวันหยุด",
+    "zh": "的确，明天是假日。",
+    "ja": "明日が祝日なのは本当です。",
+    "ko": "내일이 휴일인 것은 사실이에요.",
+    "hi": "यह सच है कि कल छुट्टी है।",
+    "ar": "صحيح أن غدًا عطلة.",
+    "ru": "Это правда, что завтра праздник.",
+    "tr": "Yarın tatil olduğu doğru."
    }
   },
   {
@@ -332,6 +451,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El policía ayuda a las personas en la calle.",
+    "en": "The police officer helps people on the street.",
+    "fr": "Le policier aide les gens dans la rue.",
+    "vi": "Viên cảnh sát giúp đỡ mọi người trên đường phố.",
+    "pt": "O policial ajuda as pessoas na rua.",
+    "de": "Der Polizist hilft den Menschen auf der Straße.",
+    "id": "Petugas polisi membantu orang-orang di jalan.",
+    "th": "ตำรวจช่วยเหลือผู้คนบนถนน",
+    "zh": "警察在街上帮助人们。",
+    "ja": "警察官は路上で人々を助けます。",
+    "ko": "경찰관은 거리에서 사람들을 도와요.",
+    "hi": "पुलिस अधिकारी सड़क पर लोगों की मदद करता है।",
+    "ar": "يساعد ضابط الشرطة الناس في الشارع.",
+    "ru": "Полицейский помогает людям на улице.",
+    "tr": "Polis memuru sokaktaki insanlara yardım ediyor."
    }
   },
   {
@@ -375,6 +511,23 @@
      5
     ],
     "ipaAi": "ˈkwenta"
+   },
+   "exTr": {
+    "es": "Mesero, la cuenta por favor.",
+    "en": "Waiter, the bill please.",
+    "fr": "Garçon, l'addition, s'il vous plaît.",
+    "vi": "Anh phục vụ ơi, cho tôi xin hóa đơn.",
+    "pt": "Garçom, a conta, por favor.",
+    "de": "Herr Ober, die Rechnung, bitte.",
+    "id": "Pelayan, minta tagihannya, ya.",
+    "th": "พนักงานเสิร์ฟ ขอเช็คบิลด้วย",
+    "zh": "服务员，请结账。",
+    "ja": "ウェイターさん、お会計をお願いします。",
+    "ko": "웨이터님, 계산서 주세요.",
+    "hi": "वेटर, कृपया बिल दीजिए।",
+    "ar": "أيها النادل، الفاتورة من فضلك.",
+    "ru": "Официант, счёт, пожалуйста.",
+    "tr": "Garson, hesap lütfen."
    }
   }
  ],

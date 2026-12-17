@@ -47,6 +47,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Il est déjà parti.",
+    "en": "He has already left.",
+    "vi": "Anh ấy đã rời đi rồi.",
+    "es": "Ya se ha ido.",
+    "pt": "Ele já foi embora.",
+    "de": "Er ist schon weggegangen.",
+    "id": "Dia sudah pergi.",
+    "th": "เขาออกไปแล้ว",
+    "zh": "他已经离开了。",
+    "ja": "彼はもう出発しました。",
+    "ko": "그는 이미 떠났어요.",
+    "hi": "वह पहले ही जा चुका है।",
+    "ar": "لقد غادر بالفعل.",
+    "ru": "Он уже ушёл.",
+    "tr": "O çoktan gitti."
    }
   },
   {
@@ -90,6 +107,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "fr": "J'ai de la chance.",
+    "en": "I am lucky.",
+    "vi": "Tôi thật may mắn.",
+    "es": "Tengo suerte.",
+    "pt": "Eu tenho sorte.",
+    "de": "Ich habe Glück.",
+    "id": "Saya beruntung.",
+    "th": "ฉันโชคดี",
+    "zh": "我很幸运。",
+    "ja": "私は運がいいです。",
+    "ko": "저는 운이 좋아요.",
+    "hi": "मैं भाग्यशाली हूँ।",
+    "ar": "أنا محظوظ.",
+    "ru": "Мне везёт.",
+    "tr": "Şanslıyım."
    }
   },
   {
@@ -131,6 +165,23 @@
      5
     ],
     "hand": true
+   },
+   "exTr": {
+    "fr": "Il se tient contre le mur.",
+    "en": "He leans against the wall.",
+    "vi": "Anh ấy dựa vào tường.",
+    "es": "Se apoya contra la pared.",
+    "pt": "Ele se encosta na parede.",
+    "de": "Er lehnt sich an die Wand.",
+    "id": "Dia bersandar di dinding.",
+    "th": "เขาพิงกำแพงอยู่",
+    "zh": "他靠在墙上。",
+    "ja": "彼は壁にもたれています。",
+    "ko": "그는 벽에 기대고 있어요.",
+    "hi": "वह दीवार से टिककर खड़ा है।",
+    "ar": "يتكئ على الحائط.",
+    "ru": "Он опирается на стену.",
+    "tr": "Duvara yaslanıyor."
    }
   },
   {
@@ -173,6 +224,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "J'ai besoin d'aide.",
+    "en": "I need help.",
+    "vi": "Tôi cần sự giúp đỡ.",
+    "es": "Necesito ayuda.",
+    "pt": "Preciso de ajuda.",
+    "de": "Ich brauche Hilfe.",
+    "id": "Saya butuh bantuan.",
+    "th": "ฉันต้องการคนช่วย",
+    "zh": "我需要帮助。",
+    "ja": "助けが必要です。",
+    "ko": "도움이 필요해요.",
+    "hi": "मुझे मदद चाहिए।",
+    "ar": "أحتاج إلى مساعدة.",
+    "ru": "Мне нужна помощь.",
+    "tr": "Yardıma ihtiyacım var."
    }
   },
   {
@@ -216,6 +284,23 @@
      5
     ],
     "hand": true
+   },
+   "exTr": {
+    "fr": "Mon chéri est parti.",
+    "en": "My darling left.",
+    "vi": "Người yêu của tôi đã đi rồi.",
+    "es": "Mi amor se fue.",
+    "pt": "Meu amor foi embora.",
+    "de": "Mein Liebling ist gegangen.",
+    "id": "Sayangku sudah pergi.",
+    "th": "ที่รักของฉันไปแล้ว",
+    "zh": "我的心上人离开了。",
+    "ja": "私の恋人は去ってしまいました。",
+    "ko": "내 사랑하는 사람은 떠났어요.",
+    "hi": "मेरा प्रिय चला गया।",
+    "ar": "لقد رحل حبيبي.",
+    "ru": "Мой любимый ушёл.",
+    "tr": "Sevgilim gitti."
    }
   },
   {
@@ -258,6 +343,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Le feu brûle.",
+    "en": "The fire burns.",
+    "vi": "Lửa đang cháy.",
+    "es": "El fuego arde.",
+    "pt": "O fogo está queimando.",
+    "de": "Das Feuer brennt.",
+    "id": "Apinya menyala.",
+    "th": "ไฟกำลังลุกไหม้",
+    "zh": "火在燃烧。",
+    "ja": "火が燃えています。",
+    "ko": "불이 타고 있어요.",
+    "hi": "आग जल रही है।",
+    "ar": "النار مشتعلة.",
+    "ru": "Огонь горит.",
+    "tr": "Ateş yanıyor."
    }
   },
   {
@@ -299,6 +401,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "fr": "Le chat est derrière la porte.",
+    "en": "The cat is behind the door.",
+    "vi": "Con mèo ở sau cánh cửa.",
+    "es": "El gato está detrás de la puerta.",
+    "pt": "O gato está atrás da porta.",
+    "de": "Die Katze ist hinter der Tür.",
+    "id": "Kucing itu ada di belakang pintu.",
+    "th": "แมวอยู่หลังประตู",
+    "zh": "猫在门后面。",
+    "ja": "猫はドアの後ろにいます。",
+    "ko": "고양이는 문 뒤에 있어요.",
+    "hi": "बिल्ली दरवाज़े के पीछे है।",
+    "ar": "القطة خلف الباب.",
+    "ru": "Кот находится за дверью.",
+    "tr": "Kedi kapının arkasında."
    }
   },
   {
@@ -339,6 +458,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "La pluie commence à tomber.",
+    "en": "The rain is starting to fall.",
+    "vi": "Mưa bắt đầu rơi.",
+    "es": "La lluvia está empezando a caer.",
+    "pt": "A chuva está começando a cair.",
+    "de": "Der Regen beginnt zu fallen.",
+    "id": "Hujan mulai turun.",
+    "th": "ฝนเริ่มตกแล้ว",
+    "zh": "雨开始下了。",
+    "ja": "雨が降り始めています。",
+    "ko": "비가 내리기 시작해요.",
+    "hi": "बारिश शुरू हो रही है।",
+    "ar": "بدأ المطر يتساقط.",
+    "ru": "Дождь начинает идти.",
+    "tr": "Yağmur yağmaya başlıyor."
    }
   },
   {
@@ -379,6 +515,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Ce problème de mathématiques est difficile.",
+    "en": "This math problem is difficult.",
+    "vi": "Bài toán này rất khó.",
+    "es": "Este problema de matemáticas es difícil.",
+    "pt": "Este problema de matemática é difícil.",
+    "de": "Diese Matheaufgabe ist schwierig.",
+    "id": "Soal matematika ini sulit.",
+    "th": "โจทย์คณิตศาสตร์ข้อนี้ยาก",
+    "zh": "这道数学题很难。",
+    "ja": "この数学の問題は難しいです。",
+    "ko": "이 수학 문제는 어려워요.",
+    "hi": "यह गणित की समस्या कठिन है।",
+    "ar": "هذه المسألة الرياضية صعبة.",
+    "ru": "Эта математическая задача трудная.",
+    "tr": "Bu matematik problemi zor."
    }
   },
   {
@@ -421,6 +574,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Quel est le sujet de votre livre ?",
+    "en": "What is the subject of your book?",
+    "vi": "Chủ đề cuốn sách của bạn là gì?",
+    "es": "¿Cuál es el tema de su libro?",
+    "pt": "Qual é o tema do seu livro?",
+    "de": "Was ist das Thema Ihres Buches?",
+    "id": "Apa subjek buku Anda?",
+    "th": "หัวข้อหนังสือของคุณคืออะไร",
+    "zh": "你的书的主题是什么?",
+    "ja": "あなたの本のテーマは何ですか?",
+    "ko": "당신의 책 주제는 무엇인가요?",
+    "hi": "आपकी किताब का विषय क्या है?",
+    "ar": "ما موضوع كتابك؟",
+    "ru": "Какова тема вашей книги?",
+    "tr": "Kitabınızın konusu nedir?"
    }
   },
   {
@@ -463,6 +633,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "J'ai pris une jolie photo.",
+    "en": "I took a nice photo.",
+    "vi": "Tôi đã chụp một bức ảnh đẹp.",
+    "es": "Tomé una foto bonita.",
+    "pt": "Tirei uma foto bonita.",
+    "de": "Ich habe ein schönes Foto gemacht.",
+    "id": "Saya mengambil foto yang bagus.",
+    "th": "ฉันถ่ายรูปสวย ๆ รูปหนึ่ง",
+    "zh": "我拍了一张漂亮的照片。",
+    "ja": "素敵な写真を撮りました。",
+    "ko": "멋진 사진을 찍었어요.",
+    "hi": "मैंने एक अच्छी तस्वीर ली।",
+    "ar": "التقطت صورة جميلة.",
+    "ru": "Я сделал красивую фотографию.",
+    "tr": "Güzel bir fotoğraf çektim."
    }
   },
   {
@@ -505,6 +692,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Quel est votre avis sur ce sujet ?",
+    "en": "What is your opinion on this topic?",
+    "vi": "Ý kiến của bạn về chủ đề này là gì?",
+    "es": "¿Cuál es su opinión sobre este tema?",
+    "pt": "Qual é a sua opinião sobre este assunto?",
+    "de": "Was ist Ihre Meinung zu diesem Thema?",
+    "id": "Apa pendapat Anda tentang topik ini?",
+    "th": "คุณมีความคิดเห็นอย่างไรเกี่ยวกับหัวข้อนี้",
+    "zh": "你对这个话题有什么看法?",
+    "ja": "この話題についてどう思いますか?",
+    "ko": "이 주제에 대한 당신의 의견은 무엇인가요?",
+    "hi": "इस विषय पर आपकी राय क्या है?",
+    "ar": "ما رأيك في هذا الموضوع؟",
+    "ru": "Каково ваше мнение по этой теме?",
+    "tr": "Bu konu hakkındaki görüşünüz nedir?"
    }
   },
   {
@@ -546,6 +750,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "fr": "Il ne vient pas parce qu'il est malade.",
+    "en": "He is not coming because he is sick.",
+    "vi": "Anh ấy không đến vì anh ấy bị ốm.",
+    "es": "No viene porque está enfermo.",
+    "pt": "Ele não vem porque está doente.",
+    "de": "Er kommt nicht, weil er krank ist.",
+    "id": "Dia tidak datang karena sakit.",
+    "th": "เขาไม่มาเพราะเขาป่วย",
+    "zh": "他不来，因为他生病了。",
+    "ja": "彼は病気なので来ません。",
+    "ko": "그는 아파서 오지 않아요.",
+    "hi": "वह नहीं आ रहा है क्योंकि वह बीमार है।",
+    "ar": "لا يأتي لأنه مريض.",
+    "ru": "Он не придёт, потому что болен.",
+    "tr": "Hasta olduğu için gelmiyor."
    }
   },
   {
@@ -589,6 +810,23 @@
      5
     ],
     "hand": true
+   },
+   "exTr": {
+    "fr": "Nous suivons ce petit chemin.",
+    "en": "We are following this small path.",
+    "vi": "Chúng ta đang đi theo con đường nhỏ này.",
+    "es": "Estamos siguiendo este pequeño sendero.",
+    "pt": "Estamos seguindo este pequeno caminho.",
+    "de": "Wir folgen diesem kleinen Weg.",
+    "id": "Kami mengikuti jalan kecil ini.",
+    "th": "เรากำลังเดินตามทางเล็ก ๆ นี้",
+    "zh": "我们正沿着这条小路走。",
+    "ja": "私たちはこの小さな道を進んでいます。",
+    "ko": "우리는 이 작은 길을 따라가고 있어요.",
+    "hi": "हम इस छोटे रास्ते पर चल रहे हैं।",
+    "ar": "نتبع هذا الطريق الصغير.",
+    "ru": "Мы идём по этой маленькой тропинке.",
+    "tr": "Bu küçük yolu takip ediyoruz."
    }
   },
   {
@@ -632,6 +870,23 @@
      5
     ],
     "hand": true
+   },
+   "exTr": {
+    "fr": "Passez une très bonne soirée.",
+    "en": "Have a very good evening.",
+    "vi": "Chúc bạn một buổi tối thật vui vẻ.",
+    "es": "Que tengas una muy buena noche.",
+    "pt": "Tenha uma noite muito boa.",
+    "de": "Ich wünsche dir einen sehr schönen Abend.",
+    "id": "Semoga malammu sangat menyenangkan.",
+    "th": "ขอให้มีค่ำคืนที่ดีมาก ๆ",
+    "zh": "祝你度过一个非常愉快的晚上。",
+    "ja": "とても良い夜をお過ごしください。",
+    "ko": "아주 좋은 저녁 보내세요.",
+    "hi": "तुम्हारी शाम बहुत अच्छी हो।",
+    "ar": "أتمنى لك أمسية طيبة جدًا.",
+    "ru": "Желаю тебе очень хорошего вечера.",
+    "tr": "Çok güzel bir akşam geçir."
    }
   },
   {
@@ -673,6 +928,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Ce livre vaut dix euros.",
+    "en": "This book is worth ten euros.",
+    "vi": "Cuốn sách này trị giá mười euro.",
+    "es": "Este libro vale diez euros.",
+    "pt": "Este livro vale dez euros.",
+    "de": "Dieses Buch ist zehn Euro wert.",
+    "id": "Buku ini berharga sepuluh euro.",
+    "th": "หนังสือเล่มนี้มีมูลค่าสิบยูโร",
+    "zh": "这本书值十欧元。",
+    "ja": "この本は10ユーロの価値があります。",
+    "ko": "이 책은 10유로의 가치가 있어요.",
+    "hi": "इस किताब की कीमत दस यूरो है।",
+    "ar": "هذا الكتاب يساوي عشرة يورو.",
+    "ru": "Эта книга стоит десять евро.",
+    "tr": "Bu kitap on avro değerinde."
    }
   },
   {
@@ -713,6 +985,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Je vais souvent au cinéma.",
+    "en": "I often go to the cinema.",
+    "vi": "Tôi thường đi xem phim ở rạp.",
+    "es": "A menudo voy al cine.",
+    "pt": "Eu vou ao cinema com frequência.",
+    "de": "Ich gehe oft ins Kino.",
+    "id": "Saya sering pergi ke bioskop.",
+    "th": "ฉันไปดูหนังที่โรงภาพยนตร์บ่อย ๆ",
+    "zh": "我经常去电影院看电影。",
+    "ja": "私はよく映画館に行きます。",
+    "ko": "저는 자주 영화관에 가요.",
+    "hi": "मैं अक्सर सिनेमा देखने जाता हूँ।",
+    "ar": "أذهب إلى السينما كثيرًا.",
+    "ru": "Я часто хожу в кинотеатр.",
+    "tr": "Sık sık sinemaya giderim."
    }
   },
   {
@@ -756,6 +1045,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "fr": "Il y a eu un accident sur la route.",
+    "en": "There was an accident on the road.",
+    "vi": "Đã có một vụ tai nạn trên đường.",
+    "es": "Hubo un accidente en la carretera.",
+    "pt": "Houve um acidente na estrada.",
+    "de": "Es gab einen Unfall auf der Straße.",
+    "id": "Ada kecelakaan di jalan raya.",
+    "th": "เกิดอุบัติเหตุบนถนน",
+    "zh": "路上发生了一起事故。",
+    "ja": "道路で事故がありました。",
+    "ko": "도로에서 사고가 있었어요.",
+    "hi": "सड़क पर एक दुर्घटना हुई थी।",
+    "ar": "وقع حادث على الطريق.",
+    "ru": "На дороге произошла авария.",
+    "tr": "Yolda bir kaza oldu."
    }
   },
   {
@@ -796,6 +1102,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Je veux simplement vous poser une question.",
+    "en": "I simply want to ask you a question.",
+    "vi": "Tôi chỉ muốn hỏi bạn một câu hỏi.",
+    "es": "Simplemente quiero hacerte una pregunta.",
+    "pt": "Eu só quero te fazer uma pergunta.",
+    "de": "Ich möchte dir einfach eine Frage stellen.",
+    "id": "Saya hanya ingin menanyakan satu pertanyaan kepadamu.",
+    "th": "ฉันแค่อยากถามคำถามคุณข้อหนึ่ง",
+    "zh": "我只是想问你一个问题。",
+    "ja": "ただ一つ質問したいだけです。",
+    "ko": "저는 그저 질문 하나를 하고 싶어요.",
+    "hi": "मैं बस आपसे एक सवाल पूछना चाहता हूँ।",
+    "ar": "أريد فقط أن أطرح عليك سؤالًا.",
+    "ru": "Я просто хочу задать вам один вопрос.",
+    "tr": "Size sadece bir soru sormak istiyorum."
    }
   },
   {
@@ -840,6 +1163,23 @@
     ],
     "ipaAi": "do",
     "ipaEspeak": "(en)dɒs(fr)"
+   },
+   "exTr": {
+    "fr": "J'ai très mal au dos aujourd'hui.",
+    "en": "My back hurts a lot today.",
+    "vi": "Hôm nay lưng tôi đau rất nhiều.",
+    "es": "Hoy me duele mucho la espalda.",
+    "pt": "Minhas costas doem muito hoje.",
+    "de": "Mein Rücken tut heute sehr weh.",
+    "id": "Punggung saya sangat sakit hari ini.",
+    "th": "วันนี้หลังของฉันเจ็บมาก",
+    "zh": "我今天背疼得很厉害。",
+    "ja": "今日は背中がとても痛いです。",
+    "ko": "오늘은 등이 많이 아파요.",
+    "hi": "आज मेरी पीठ में बहुत दर्द है।",
+    "ar": "يؤلمني ظهري كثيرًا اليوم.",
+    "ru": "Сегодня у меня сильно болит спина.",
+    "tr": "Bugün sırtım çok ağrıyor."
    }
   },
   {
@@ -883,6 +1223,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "fr": "J'ai l'impression qu'il va pleuvoir.",
+    "en": "I have the impression that it is going to rain.",
+    "vi": "Tôi có cảm giác là trời sắp mưa.",
+    "es": "Tengo la impresión de que va a llover.",
+    "pt": "Tenho a impressão de que vai chover.",
+    "de": "Ich habe den Eindruck, dass es regnen wird.",
+    "id": "Saya merasa sepertinya akan turun hujan.",
+    "th": "ฉันรู้สึกว่าฝนน่าจะตก",
+    "zh": "我觉得好像要下雨了。",
+    "ja": "雨が降りそうな気がします。",
+    "ko": "비가 올 것 같은 느낌이 들어요.",
+    "hi": "मुझे लगता है कि बारिश होने वाली है।",
+    "ar": "لدي انطباع بأنه سيمطر.",
+    "ru": "У меня такое впечатление, что пойдёт дождь.",
+    "tr": "Yağmur yağacakmış gibi bir izlenimim var."
    }
   },
   {
@@ -925,6 +1282,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Le système informatique marche très bien.",
+    "en": "The computer system works very well.",
+    "vi": "Hệ thống máy tính hoạt động rất tốt.",
+    "es": "El sistema informático funciona muy bien.",
+    "pt": "O sistema de computador funciona muito bem.",
+    "de": "Das Computersystem funktioniert sehr gut.",
+    "id": "Sistem komputer bekerja dengan sangat baik.",
+    "th": "ระบบคอมพิวเตอร์ทำงานได้ดีมาก",
+    "zh": "计算机系统运行得非常好。",
+    "ja": "コンピューターシステムはとてもよく動いています。",
+    "ko": "컴퓨터 시스템이 아주 잘 작동해요.",
+    "hi": "कंप्यूटर सिस्टम बहुत अच्छी तरह काम करता है।",
+    "ar": "يعمل نظام الحاسوب بشكل جيد جدًا.",
+    "ru": "Компьютерная система работает очень хорошо.",
+    "tr": "Bilgisayar sistemi çok iyi çalışıyor."
    }
   },
   {
@@ -967,6 +1341,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Les clés sont au fond du sac.",
+    "en": "The keys are at the bottom of the bag.",
+    "vi": "Chìa khóa nằm ở đáy túi.",
+    "es": "Las llaves están en el fondo de la bolsa.",
+    "pt": "As chaves estão no fundo da bolsa.",
+    "de": "Die Schlüssel sind unten in der Tasche.",
+    "id": "Kuncinya ada di dasar tas.",
+    "th": "กุญแจอยู่ที่ก้นกระเป๋า",
+    "zh": "钥匙在包的底部。",
+    "ja": "鍵はかばんの底にあります。",
+    "ko": "열쇠는 가방 바닥에 있어요.",
+    "hi": "चाबियाँ बैग के तल में हैं।",
+    "ar": "المفاتيح في قاع الحقيبة.",
+    "ru": "Ключи лежат на дне сумки.",
+    "tr": "Anahtarlar çantanın dibinde."
    }
   },
   {
@@ -1008,6 +1399,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Son explication est très claire.",
+    "en": "His explanation is very clear.",
+    "vi": "Lời giải thích của anh ấy rất rõ ràng.",
+    "es": "Su explicación es muy clara.",
+    "pt": "A explicação dele é muito clara.",
+    "de": "Seine Erklärung ist sehr klar.",
+    "id": "Penjelasannya sangat jelas.",
+    "th": "คำอธิบายของเขาชัดเจนมาก",
+    "zh": "他的解释非常清楚。",
+    "ja": "彼の説明はとても分かりやすいです。",
+    "ko": "그의 설명은 아주 명확해요.",
+    "hi": "उसका स्पष्टीकरण बहुत स्पष्ट है।",
+    "ar": "شرحه واضح جدًا.",
+    "ru": "Его объяснение очень ясное.",
+    "tr": "Onun açıklaması çok açık."
    }
   },
   {
@@ -1050,6 +1458,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Il prend un grand risque.",
+    "en": "He is taking a big risk.",
+    "vi": "Anh ấy đang mạo hiểm lớn.",
+    "es": "Está corriendo un gran riesgo.",
+    "pt": "Ele está correndo um grande risco.",
+    "de": "Er geht ein großes Risiko ein.",
+    "id": "Dia mengambil risiko besar.",
+    "th": "เขากำลังเสี่ยงอย่างมาก",
+    "zh": "他正在冒很大的风险。",
+    "ja": "彼は大きな危険を冒しています。",
+    "ko": "그는 큰 위험을 감수하고 있어요.",
+    "hi": "वह बड़ा जोखिम उठा रहा है।",
+    "ar": "إنه يخاطر مخاطرة كبيرة.",
+    "ru": "Он идёт на большой риск.",
+    "tr": "Büyük bir risk alıyor."
    }
   },
   {
@@ -1092,6 +1517,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Les enfants vont au camp d'été.",
+    "en": "The children are going to summer camp.",
+    "vi": "Bọn trẻ sắp đi trại hè.",
+    "es": "Los niños van a un campamento de verano.",
+    "pt": "As crianças vão para o acampamento de verão.",
+    "de": "Die Kinder fahren ins Sommerlager.",
+    "id": "Anak-anak akan pergi ke perkemahan musim panas.",
+    "th": "เด็ก ๆ จะไปค่ายฤดูร้อน",
+    "zh": "孩子们要去夏令营。",
+    "ja": "子どもたちはサマーキャンプに行きます。",
+    "ko": "아이들은 여름 캠프에 갈 거예요.",
+    "hi": "बच्चे ग्रीष्मकालीन शिविर जा रहे हैं।",
+    "ar": "سيذهب الأطفال إلى المخيم الصيفي.",
+    "ru": "Дети едут в летний лагерь.",
+    "tr": "Çocuklar yaz kampına gidiyor."
    }
   },
   {
@@ -1136,6 +1578,23 @@
     ],
     "fixed": "gemini-3.6-flash",
     "ipaAi": "aʁete"
+   },
+   "exTr": {
+    "fr": "Le maire a signé un arrêté ce matin.",
+    "en": "The mayor signed a decree this morning.",
+    "vi": "Thị trưởng đã ký một nghị định sáng nay.",
+    "es": "El alcalde firmó un decreto esta mañana.",
+    "pt": "O prefeito assinou um decreto esta manhã.",
+    "de": "Der Bürgermeister hat heute Morgen ein Dekret unterschrieben.",
+    "id": "Wali kota menandatangani dekrit pagi ini.",
+    "th": "นายกเทศมนตรีลงนามในคำสั่งเมื่อเช้านี้",
+    "zh": "市长今天早上签署了一项法令。",
+    "ja": "市長は今朝、法令に署名しました。",
+    "ko": "시장은 오늘 아침 법령에 서명했어요.",
+    "hi": "महापौर ने आज सुबह एक आदेश पर हस्ताक्षर किए।",
+    "ar": "وقّع العمدة مرسومًا هذا الصباح.",
+    "ru": "Мэр подписал указ сегодня утром.",
+    "tr": "Belediye başkanı bu sabah bir kararname imzaladı."
    }
   },
   {
@@ -1178,6 +1637,23 @@
     ],
     "fixed": "gemini-3.6-flash",
     "hand": true
+   },
+   "exTr": {
+    "fr": "J'ai neuf euros dans mon portefeuille.",
+    "en": "I have nine euros in my wallet.",
+    "vi": "Tôi có chín euro trong ví của mình.",
+    "es": "Tengo nueve euros en mi billetera.",
+    "pt": "Tenho nove euros na minha carteira.",
+    "de": "Ich habe neun Euro in meiner Brieftasche.",
+    "id": "Saya punya sembilan euro di dompet saya.",
+    "th": "ฉันมีเงินเก้ายูโรในกระเป๋าสตางค์",
+    "zh": "我的钱包里有九欧元。",
+    "ja": "財布に9ユーロ入っています。",
+    "ko": "지갑에 9유로가 있어요.",
+    "hi": "मेरे बटुए में नौ यूरो हैं।",
+    "ar": "لدي تسعة يورو في محفظتي.",
+    "ru": "У меня в кошельке девять евро.",
+    "tr": "Cüzdanımda dokuz avro var."
    }
   },
   {
@@ -1220,6 +1696,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "fr": "Je vous jure que c'est la vérité.",
+    "en": "I swear to you that it's the truth.",
+    "vi": "Tôi thề với bạn rằng đó là sự thật.",
+    "es": "Te juro que es la verdad.",
+    "pt": "Eu juro para você que é a verdade.",
+    "de": "Ich schwöre dir, dass es die Wahrheit ist.",
+    "id": "Saya bersumpah kepadamu bahwa itu kebenarannya.",
+    "th": "ฉันสาบานกับคุณว่านั่นคือความจริง",
+    "zh": "我向你发誓，那是真的。",
+    "ja": "それが真実だとあなたに誓います。",
+    "ko": "그것이 진실이라고 당신에게 맹세해요.",
+    "hi": "मैं आपसे कसम खाता हूँ कि यह सच है।",
+    "ar": "أقسم لك أن هذه هي الحقيقة.",
+    "ru": "Клянусь вам, что это правда.",
+    "tr": "Size bunun gerçek olduğuna yemin ederim."
    }
   },
   {
@@ -1262,6 +1755,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "La boîte est sur la table.",
+    "en": "The box is on the table.",
+    "vi": "Chiếc hộp ở trên bàn.",
+    "es": "La caja está sobre la mesa.",
+    "pt": "A caixa está sobre a mesa.",
+    "de": "Die Schachtel steht auf dem Tisch.",
+    "id": "Kotak itu ada di atas meja.",
+    "th": "กล่องอยู่บนโต๊ะ",
+    "zh": "盒子在桌子上。",
+    "ja": "箱はテーブルの上にあります。",
+    "ko": "상자는 테이블 위에 있어요.",
+    "hi": "डिब्बा मेज़ पर है।",
+    "ar": "الصندوق على الطاولة.",
+    "ru": "Коробка стоит на столе.",
+    "tr": "Kutu masanın üzerinde."
    }
   },
   {
@@ -1304,6 +1814,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Il y a des fleurs sur la tombe.",
+    "en": "There are flowers on the grave.",
+    "vi": "Có hoa trên ngôi mộ.",
+    "es": "Hay flores sobre la tumba.",
+    "pt": "Há flores sobre o túmulo.",
+    "de": "Es liegen Blumen auf dem Grab.",
+    "id": "Ada bunga di atas makam.",
+    "th": "มีดอกไม้อยู่บนหลุมศพ",
+    "zh": "坟墓上有花。",
+    "ja": "墓の上に花があります。",
+    "ko": "무덤 위에 꽃이 있어요.",
+    "hi": "कब्र पर फूल हैं।",
+    "ar": "توجد أزهار على القبر.",
+    "ru": "На могиле лежат цветы.",
+    "tr": "Mezarın üzerinde çiçekler var."
    }
   },
   {
@@ -1348,6 +1875,23 @@
     ],
     "ipaAi": "ɑm",
     "hand": true
+   },
+   "exTr": {
+    "fr": "C'est une personne avec une grande âme.",
+    "en": "This is a person with a great soul.",
+    "vi": "Đây là một người có tâm hồn cao cả.",
+    "es": "Es una persona con un alma grande.",
+    "pt": "É uma pessoa com uma grande alma.",
+    "de": "Das ist ein Mensch mit einer großen Seele.",
+    "id": "Ini adalah orang yang berjiwa besar.",
+    "th": "นี่คือคนที่มีจิตใจยิ่งใหญ่",
+    "zh": "这是一个有着伟大灵魂的人。",
+    "ja": "これは大きな魂を持つ人です。",
+    "ko": "이 사람은 큰 영혼을 가진 사람이에요.",
+    "hi": "यह एक महान आत्मा वाला व्यक्ति है।",
+    "ar": "هذا شخص ذو روح عظيمة.",
+    "ru": "Это человек с большой душой.",
+    "tr": "Bu, büyük bir ruha sahip bir insan."
    }
   },
   {
@@ -1392,6 +1936,23 @@
     ],
     "fixed": "gemini-3.6-flash",
     "hand": true
+   },
+   "exTr": {
+    "fr": "Je demande une avance sur mon salaire.",
+    "en": "I am asking for an advance on my salary.",
+    "vi": "Tôi đang xin ứng trước một phần lương.",
+    "es": "Estoy pidiendo un adelanto de mi salario.",
+    "pt": "Estou pedindo um adiantamento do meu salário.",
+    "de": "Ich bitte um einen Vorschuss auf mein Gehalt.",
+    "id": "Saya meminta uang muka dari gaji saya.",
+    "th": "ฉันกำลังขอเบิกเงินเดือนล่วงหน้า",
+    "zh": "我正在申请预支我的工资。",
+    "ja": "給料の前払いをお願いしています。",
+    "ko": "저는 월급 가불을 요청하고 있어요.",
+    "hi": "मैं अपने वेतन पर अग्रिम माँग रहा हूँ।",
+    "ar": "أطلب سلفة على راتبي.",
+    "ru": "Я прошу аванс в счёт своей зарплаты.",
+    "tr": "Maaşımdan avans istiyorum."
    }
   },
   {
@@ -1436,6 +1997,23 @@
     ],
     "fixed": "gemini-3.6-flash",
     "ipaAi": "pʁɔfɛsœʁ"
+   },
+   "exTr": {
+    "fr": "Le professeur explique la leçon.",
+    "en": "The teacher explains the lesson.",
+    "vi": "Giáo viên giải thích bài học.",
+    "es": "El profesor explica la lección.",
+    "pt": "O professor explica a lição.",
+    "de": "Der Lehrer erklärt die Lektion.",
+    "id": "Guru menjelaskan pelajaran itu.",
+    "th": "ครูอธิบายบทเรียน",
+    "zh": "老师讲解这节课的内容。",
+    "ja": "先生が授業を説明します。",
+    "ko": "선생님이 수업을 설명해요.",
+    "hi": "शिक्षक पाठ समझाता है।",
+    "ar": "يشرح المعلم الدرس.",
+    "ru": "Учитель объясняет урок.",
+    "tr": "Öğretmen dersi açıklıyor."
    }
   },
   {
@@ -1478,6 +2056,23 @@
      5
     ],
     "ipaAi": "deʒœne"
+   },
+   "exTr": {
+    "fr": "Nous déjeunons à midi.",
+    "en": "We have lunch at noon.",
+    "vi": "Chúng tôi ăn trưa vào lúc trưa.",
+    "es": "Almorzamos al mediodía.",
+    "pt": "Nós almoçamos ao meio-dia.",
+    "de": "Wir essen um zwölf Uhr zu Mittag.",
+    "id": "Kami makan siang pada tengah hari.",
+    "th": "เรากินอาหารกลางวันตอนเที่ยง",
+    "zh": "我们中午吃午饭。",
+    "ja": "私たちは正午に昼食を取ります。",
+    "ko": "우리는 정오에 점심을 먹어요.",
+    "hi": "हम दोपहर में खाना खाते हैं।",
+    "ar": "نتناول الغداء في منتصف النهار.",
+    "ru": "Мы обедаем в полдень.",
+    "tr": "Öğle yemeğimizi öğlen yeriz."
    }
   },
   {
@@ -1518,6 +2113,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "J'ai entendu un bruit étrange.",
+    "en": "I heard a strange noise.",
+    "vi": "Tôi đã nghe một tiếng động lạ.",
+    "es": "Escuché un ruido extraño.",
+    "pt": "Eu ouvi um barulho estranho.",
+    "de": "Ich habe ein seltsames Geräusch gehört.",
+    "id": "Saya mendengar suara yang aneh.",
+    "th": "ฉันได้ยินเสียงแปลก ๆ",
+    "zh": "我听到了一个奇怪的声音。",
+    "ja": "奇妙な音を聞きました。",
+    "ko": "이상한 소리를 들었어요.",
+    "hi": "मैंने एक अजीब आवाज़ सुनी।",
+    "ar": "سمعت ضوضاء غريبة.",
+    "ru": "Я услышал странный шум.",
+    "tr": "Garip bir ses duydum."
    }
   },
   {
@@ -1560,6 +2172,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Il y a une table au milieu de la pièce.",
+    "en": "There is a table in the middle of the room.",
+    "vi": "Có một chiếc bàn ở giữa phòng.",
+    "es": "Hay una mesa en el centro de la habitación.",
+    "pt": "Há uma mesa no meio da sala.",
+    "de": "Es steht ein Tisch in der Mitte des Zimmers.",
+    "id": "Ada meja di tengah ruangan.",
+    "th": "มีโต๊ะอยู่กลางห้อง",
+    "zh": "房间中间有一张桌子。",
+    "ja": "部屋の真ん中にテーブルがあります。",
+    "ko": "방 한가운데에 테이블이 있어요.",
+    "hi": "कमरे के बीच में एक मेज़ है।",
+    "ar": "توجد طاولة في وسط الغرفة.",
+    "ru": "В середине комнаты стоит стол.",
+    "tr": "Odanın ortasında bir masa var."
    }
   },
   {
@@ -1602,6 +2231,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Il a raconté une drôle de blague.",
+    "en": "He told a funny joke.",
+    "vi": "Anh ấy đã kể một câu chuyện cười hài hước.",
+    "es": "Contó un chiste divertido.",
+    "pt": "Ele contou uma piada engraçada.",
+    "de": "Er hat einen lustigen Witz erzählt.",
+    "id": "Dia menceritakan lelucon yang lucu.",
+    "th": "เขาเล่าเรื่องตลกที่ขำมาก",
+    "zh": "他讲了一个有趣的笑话。",
+    "ja": "彼は面白い冗談を言いました。",
+    "ko": "그는 재미있는 농담을 했어요.",
+    "hi": "उसने एक मज़ेदार चुटकुला सुनाया।",
+    "ar": "روى نكتة مضحكة.",
+    "ru": "Он рассказал смешную шутку.",
+    "tr": "Komik bir şaka anlattı."
    }
   },
   {
@@ -1643,6 +2289,23 @@
      5
     ],
     "hand": true
+   },
+   "exTr": {
+    "fr": "C'est une histoire complètement dingue.",
+    "en": "That's a completely crazy story.",
+    "vi": "Đó là một câu chuyện hoàn toàn điên rồ.",
+    "es": "Es una historia completamente loca.",
+    "pt": "É uma história completamente maluca.",
+    "de": "Das ist eine völlig verrückte Geschichte.",
+    "id": "Itu cerita yang benar-benar gila.",
+    "th": "นั่นเป็นเรื่องที่บ้าสุด ๆ",
+    "zh": "那是一个完全疯狂的故事。",
+    "ja": "それはまったくクレイジーな話です。",
+    "ko": "그건 완전히 미친 이야기예요.",
+    "hi": "यह पूरी तरह से पागलपन भरी कहानी है।",
+    "ar": "إنها قصة مجنونة تمامًا.",
+    "ru": "Это совершенно безумная история.",
+    "tr": "Bu tamamen çılgın bir hikâye."
    }
   },
   {
@@ -1685,6 +2348,23 @@
      5
     ],
     "hand": true
+   },
+   "exTr": {
+    "fr": "Le serveur sert le café aux clients.",
+    "en": "The waiter serves coffee to the customers.",
+    "vi": "Người phục vụ phục vụ cà phê cho khách hàng.",
+    "es": "El camarero sirve café a los clientes.",
+    "pt": "O garçom serve café aos clientes.",
+    "de": "Der Kellner serviert den Kunden Kaffee.",
+    "id": "Pelayan menyajikan kopi kepada para pelanggan.",
+    "th": "บริกรเสิร์ฟกาแฟให้ลูกค้า",
+    "zh": "服务员为顾客端上咖啡。",
+    "ja": "ウェイターはお客さんにコーヒーを出します。",
+    "ko": "웨이터는 손님들에게 커피를 서빙해요.",
+    "hi": "वेटर ग्राहकों को कॉफ़ी परोसता है।",
+    "ar": "يقدم النادل القهوة للزبائن.",
+    "ru": "Официант подаёт кофе клиентам.",
+    "tr": "Garson müşterilere kahve servis ediyor."
    }
   },
   {
@@ -1726,6 +2406,23 @@
      5
     ],
     "fixed": "gemini-3.6-flash"
+   },
+   "exTr": {
+    "fr": "Le joueur blessé quitte le terrain.",
+    "en": "The injured player leaves the field.",
+    "vi": "Cầu thủ bị thương rời sân.",
+    "es": "El jugador lesionado abandona el campo.",
+    "pt": "O jogador lesionado deixa o campo.",
+    "de": "Der verletzte Spieler verlässt das Spielfeld.",
+    "id": "Pemain yang cedera meninggalkan lapangan.",
+    "th": "นักกีฬาที่บาดเจ็บออกจากสนาม",
+    "zh": "受伤的球员离开了球场。",
+    "ja": "怪我をした選手はフィールドを離れます。",
+    "ko": "부상당한 선수가 경기장을 떠나요.",
+    "hi": "घायल खिलाड़ी मैदान छोड़ रहा है।",
+    "ar": "يغادر اللاعب المصاب الملعب.",
+    "ru": "Травмированный игрок покидает поле.",
+    "tr": "Sakatlanan oyuncu sahayı terk ediyor."
    }
   },
   {
@@ -1768,6 +2465,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Notre vol part à huit heures du matin.",
+    "en": "Our flight leaves at eight in the morning.",
+    "vi": "Chuyến bay của chúng ta khởi hành lúc tám giờ sáng.",
+    "es": "Nuestro vuelo sale a las ocho de la mañana.",
+    "pt": "Nosso voo parte às oito da manhã.",
+    "de": "Unser Flug startet um acht Uhr morgens.",
+    "id": "Penerbangan kami berangkat pukul delapan pagi.",
+    "th": "เที่ยวบินของเราออกเดินทางตอนแปดโมงเช้า",
+    "zh": "我们的航班早上八点起飞。",
+    "ja": "私たちのフライトは朝8時に出発します。",
+    "ko": "우리 비행기는 아침 8시에 출발해요.",
+    "hi": "हमारी उड़ान सुबह आठ बजे रवाना होती है।",
+    "ar": "تغادر رحلتنا في الساعة الثامنة صباحًا.",
+    "ru": "Наш рейс вылетает в восемь часов утра.",
+    "tr": "Uçuşumuz sabah sekizde kalkıyor."
    }
   },
   {
@@ -1811,6 +2525,23 @@
      5
     ],
     "ipaAi": "kɔlɔnɛl"
+   },
+   "exTr": {
+    "fr": "Le colonel donne des ordres à ses soldats.",
+    "en": "The colonel gives orders to his soldiers.",
+    "vi": "Đại tá ra lệnh cho binh lính của mình.",
+    "es": "El coronel da órdenes a sus soldados.",
+    "pt": "O coronel dá ordens aos seus soldados.",
+    "de": "Der Oberst gibt seinen Soldaten Befehle.",
+    "id": "Kolonel memberikan perintah kepada prajuritnya.",
+    "th": "ผู้พันออกคำสั่งให้ทหารของเขา",
+    "zh": "上校向他的士兵下达命令。",
+    "ja": "大佐は兵士たちに命令を与えます。",
+    "ko": "대령은 병사들에게 명령을 내려요.",
+    "hi": "कर्नल अपने सैनिकों को आदेश देता है।",
+    "ar": "يعطي العقيد أوامر لجنوده.",
+    "ru": "Полковник отдаёт приказы своим солдатам.",
+    "tr": "Albay askerlerine emirler veriyor."
    }
   },
   {
@@ -1853,6 +2584,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "Le départ du train est prévu dans dix minutes.",
+    "en": "The train's departure is scheduled in ten minutes.",
+    "vi": "Tàu dự kiến khởi hành sau mười phút nữa.",
+    "es": "La salida del tren está prevista dentro de diez minutos.",
+    "pt": "A partida do trem está prevista para daqui a dez minutos.",
+    "de": "Die Abfahrt des Zuges ist in zehn Minuten geplant.",
+    "id": "Keberangkatan kereta dijadwalkan dalam sepuluh menit.",
+    "th": "รถไฟมีกำหนดออกเดินทางในอีกสิบนาที",
+    "zh": "火车计划十分钟后出发。",
+    "ja": "列車の出発は10分後に予定されています。",
+    "ko": "기차 출발은 10분 후로 예정되어 있어요.",
+    "hi": "ट्रेन का प्रस्थान दस मिनट में निर्धारित है।",
+    "ar": "من المقرر أن يغادر القطار بعد عشر دقائق.",
+    "ru": "Отправление поезда запланировано через десять минут.",
+    "tr": "Trenin kalkışı on dakika içinde planlanıyor."
    }
   },
   {
@@ -1895,6 +2643,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "fr": "La nourriture italienne est délicieuse.",
+    "en": "Italian food is delicious.",
+    "vi": "Ẩm thực Ý rất ngon.",
+    "es": "La comida italiana es deliciosa.",
+    "pt": "A comida italiana é deliciosa.",
+    "de": "Italienisches Essen ist köstlich.",
+    "id": "Makanan Italia sangat lezat.",
+    "th": "อาหารอิตาเลียนอร่อยมาก",
+    "zh": "意大利食物很美味。",
+    "ja": "イタリア料理はとても美味しいです。",
+    "ko": "이탈리아 음식은 맛있어요.",
+    "hi": "इतालवी खाना स्वादिष्ट होता है।",
+    "ar": "الطعام الإيطالي لذيذ.",
+    "ru": "Итальянская еда очень вкусная.",
+    "tr": "İtalyan yemeği çok lezzetlidir."
    }
   },
   {
@@ -1938,6 +2703,23 @@
      5
     ],
     "hand": true
+   },
+   "exTr": {
+    "fr": "Veuillez indiquer votre sexe sur le formulaire.",
+    "en": "Please indicate your sex on the form.",
+    "vi": "Vui lòng ghi giới tính của bạn vào biểu mẫu.",
+    "es": "Por favor, indique su sexo en el formulario.",
+    "pt": "Por favor, indique seu sexo no formulário.",
+    "de": "Bitte geben Sie Ihr Geschlecht im Formular an.",
+    "id": "Harap cantumkan jenis kelamin Anda pada formulir.",
+    "th": "กรุณาระบุเพศของคุณในแบบฟอร์ม",
+    "zh": "请在表格上注明您的性别。",
+    "ja": "フォームに性別を記入してください。",
+    "ko": "양식에 성별을 표시해 주세요.",
+    "hi": "कृपया फ़ॉर्म पर अपना लिंग बताइए।",
+    "ar": "يرجى تحديد جنسك في الاستمارة.",
+    "ru": "Пожалуйста, укажите свой пол в форме.",
+    "tr": "Lütfen formda cinsiyetinizi belirtin."
    }
   },
   {
@@ -1981,6 +2763,23 @@
     ],
     "fixed": "gemini-3.6-flash",
     "hand": true
+   },
+   "exTr": {
+    "fr": "Le restaurant livre des repas à domicile.",
+    "en": "The restaurant delivers meals to homes.",
+    "vi": "Nhà hàng giao bữa ăn đến tận nhà.",
+    "es": "El restaurante entrega comidas a domicilio.",
+    "pt": "O restaurante entrega refeições em domicílio.",
+    "de": "Das Restaurant liefert Mahlzeiten nach Hause.",
+    "id": "Restoran mengantarkan makanan ke rumah-rumah.",
+    "th": "ร้านอาหารจัดส่งอาหารตามบ้าน",
+    "zh": "这家餐厅提供送餐上门服务。",
+    "ja": "レストランは食事を自宅へ配達します。",
+    "ko": "레스토랑은 집으로 음식을 배달해요.",
+    "hi": "रेस्तरां घरों तक भोजन पहुँचाता है।",
+    "ar": "يوصل المطعم الوجبات إلى المنازل.",
+    "ru": "Ресторан доставляет еду на дом.",
+    "tr": "Restoran evlere yemek teslim ediyor."
    }
   },
   {

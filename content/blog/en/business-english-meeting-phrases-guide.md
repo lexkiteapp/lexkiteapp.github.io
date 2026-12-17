@@ -137,3 +137,5 @@ Avoid culturally localized idioms or slang whenever possible. International team
 Many meeting phrases rely on phrasal verbs such as *bring up* and *wrap up*; see [phrasal verbs for work](/en/blog/phrasal-verbs-for-work-meanings/) for meanings and examples.
 
 To sound courteous in every message, use our [polite English phrases for work](/en/blog/polite-english-at-work/).
+
+Related reading: [English for performance reviews and setting goals](/en/blog/english-for-performance-reviews-and-setting-goals/) and [phrases for handling questions after a presentation](/en/blog/english-phrases-for-handling-questions-after-a-presentation/).

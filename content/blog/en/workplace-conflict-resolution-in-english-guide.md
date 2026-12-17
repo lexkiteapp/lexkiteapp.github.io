@@ -159,3 +159,5 @@ Workplace disagreements are not failures of collaboration; they are opportunitie
 3. **Cultivate calm, articulate speech habits** that project composure and authority during high-pressure corporate negotiations.
 
 To sound courteous in every message, use our [polite English phrases for work](/en/blog/polite-english-at-work/).
+
+Related reading: [phrases for apologising politely in English](/en/blog/english-phrases-for-apologising-politely/).
