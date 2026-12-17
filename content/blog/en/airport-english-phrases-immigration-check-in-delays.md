@@ -247,3 +247,7 @@ Say it directly: *Sorry, could you repeat that, please?* or *Could you say that 
 ### What is the difference between a connection, a layover and a stopover?
 
 A *connection* is the next flight you need to catch. *Layover* is common in US English for the wait between flights. *Stopover* is used in British English too and can mean a longer planned stay. Airlines sometimes use them a little differently, but the meaning is clear from context.
+
+Related reading: [phrasal verbs for travel and transport](/en/blog/phrasal-verbs-for-travel-and-transport/).
+
+More reading: [English for a US visa interview](/en/blog/us-visa-interview-english-questions/) and [English for immigration forms and official documents](/en/blog/english-for-immigration-forms-and-official-documents/).

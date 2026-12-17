@@ -200,3 +200,5 @@ No. Use *sorry* for real mistakes and *excuse me* or *thank you for your patienc
 Match the other person. If they write "Hi Sam", you can too. If they write "Dear Dr Lee", stay formal until they change.
 
 Lexkite is an independent practice tool; the examples here are original and for practice.
+
+Related reading: [how to give clear instructions in English](/en/blog/english-for-giving-clear-instructions/) and [phrases for apologising politely in English](/en/blog/english-phrases-for-apologising-politely/).

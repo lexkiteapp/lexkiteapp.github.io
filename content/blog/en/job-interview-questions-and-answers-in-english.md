@@ -132,3 +132,5 @@ Unless the recruiter explicitly initiates the compensation topic, focus entirely
 Ensure strong front-facing lighting, test your microphone and internet connection beforehand, position the camera at eye level, and eliminate background distractions. Keep a notepad and a glass of water within comfortable reach.
 
 If you are new to the country, our guide to [job interview English for newcomers](/en/blog/job-interview-english-newcomers/) covers the language for the interview itself.
+
+Related reading: [questions to ask at the end of an interview](/en/blog/questions-to-ask-at-the-end-of-an-interview/).
