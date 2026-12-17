@@ -88,13 +88,13 @@
           "type": "mcq",
           "q": "What practical help has Daniel left behind?",
           "options": [
-            "Handover notes and a list of outstanding cases.",
+            "A new employer waiting for the whole team.",
             "A promise to return to the office every Friday.",
             "Training courses for dealing with difficult clients.",
-            "A new employer waiting for the whole team."
+            "Handover notes and a list of outstanding cases."
           ],
-          "answer": 0,
-          "explain": "Anh để lại \"handover notes\" và danh sách vụ việc còn tồn đọng kèm bước tiếp theo. (B) không được hứa; (C) đảo ngược bài học từ đồng nghiệp; (D) bịa thêm về nhà tuyển dụng mới."
+          "answer": 3,
+          "explain": "Anh để lại \"handover notes\" và danh sách vụ việc còn tồn đọng kèm bước tiếp theo. (B) không được hứa; (C) đảo ngược bài học từ đồng nghiệp; (A) bịa thêm về nhà tuyển dụng mới."
         }
       ]
     },
@@ -148,13 +148,13 @@
           "type": "mcq",
           "q": "What is the first gap in the proposal?",
           "options": [
-            "No cover is planned for holiday activities.",
             "No vegetarian alternative is offered at lunch.",
+            "No cover is planned for holiday activities.",
             "No allergen information will be displayed anywhere.",
             "No supervisor will be appointed to the team."
           ],
-          "answer": 0,
-          "explain": "Lỗ hổng thứ nhất là nhân viên chỉ làm tuần học, còn hoạt động kỳ nghỉ tự lo ăn uống, tức thiếu người bao phủ kỳ nghỉ. (B) sai vì có món chay thay thế; (C) ngược với cam kết hiển thị dị nguyên; (D) sai vì đội có giám sát viên."
+          "answer": 1,
+          "explain": "Lỗ hổng thứ nhất là nhân viên chỉ làm tuần học, còn hoạt động kỳ nghỉ tự lo ăn uống, tức thiếu người bao phủ kỳ nghỉ. (A) sai vì có món chay thay thế; (C) ngược với cam kết hiển thị dị nguyên; (D) sai vì đội có giám sát viên."
         },
         {
           "type": "mcq",
@@ -173,24 +173,24 @@
           "q": "Who will meet the school contact each week?",
           "options": [
             "The head cook.",
-            "The supervisor.",
+            "A parent representative.",
             "A regional supplier.",
-            "A parent representative."
+            "The supervisor."
           ],
-          "answer": 1,
-          "explain": "Giám sát viên là người \"meet the school's designated contact each week\" để rà soát thực đơn và hàng chờ. (A) nấu chính không được giao việc này; (C) chỉ cung cấp nguyên liệu; (D) phụ huynh chỉ nêu lo ngại, không họp hàng tuần."
+          "answer": 3,
+          "explain": "Giám sát viên là người \"meet the school's designated contact each week\" để rà soát thực đơn và hàng chờ. (A) nấu chính không được giao việc này; (C) chỉ cung cấp nguyên liệu; (B) phụ huynh chỉ nêu lo ngại, không họp hàng tuần."
         },
         {
           "type": "mcq",
           "q": "How should a careful reader judge this proposal?",
           "options": [
-            "As complete and ready to sign without further questions.",
+            "As promising but needing answers on holidays and timing.",
             "As dishonest about its menus, ingredients and suppliers.",
             "As unsuitable because it offers salad, fruit and water.",
-            "As promising but needing answers on holidays and timing."
+            "As complete and ready to sign without further questions."
           ],
-          "answer": 3,
-          "explain": "Đề xuất hấp dẫn về thực đơn nhưng còn hai điểm phải hỏi: nhân sự kỳ nghỉ và lịch thi công chồng chéo. (A) bỏ qua hai lỗ hổng; (B) không có bằng chứng gian dối về nguyên liệu; (C) chê đúng phần lành mạnh được đề xuất."
+          "answer": 0,
+          "explain": "Đề xuất hấp dẫn về thực đơn nhưng còn hai điểm phải hỏi: nhân sự kỳ nghỉ và lịch thi công chồng chéo. (D) bỏ qua hai lỗ hổng; (B) không có bằng chứng gian dối về nguyên liệu; (C) chê đúng phần lành mạnh được đề xuất."
         }
       ]
     },
@@ -244,13 +244,13 @@
           "type": "mcq",
           "q": "What constraint does the shopper describe?",
           "options": [
-            "Low prices can be a necessity, not a frivolous preference.",
-            "Factories refuse to sell any clothes to parents.",
             "School clothes are banned from local recycling centres.",
+            "Factories refuse to sell any clothes to parents.",
+            "Low prices can be a necessity, not a frivolous preference.",
             "Durable garments are always available at low prices."
           ],
-          "answer": 0,
-          "explain": "Với phụ huynh hay lao động trẻ, giá thấp là \"the difference between participating and being excluded\". (B) không được nói; (C) bịa quy định; (D) trái với quần áo chỉ chịu ít lần giặt."
+          "answer": 2,
+          "explain": "Với phụ huynh hay lao động trẻ, giá thấp là \"the difference between participating and being excluded\". (B) không được nói; (A) bịa quy định; (D) trái với quần áo chỉ chịu ít lần giặt."
         },
         {
           "type": "mcq",
@@ -258,11 +258,11 @@
           "options": [
             "Designing entirely new collections every single season.",
             "Advertising fashionable clothes to young workers.",
-            "Collection, sorting and disposal at public expense.",
-            "Repairing worn garments in people's own homes."
+            "Repairing worn garments in people's own homes.",
+            "Collection, sorting and disposal at public expense."
           ],
-          "answer": 2,
-          "explain": "Quan chức thấy chi phí \"Collection, sorting and disposal\" do dịch vụ địa phương gánh. (A) thuộc nhà bán lẻ; (B) không phải chi phí rác thải; (D) là việc người mua có thể tự làm."
+          "answer": 3,
+          "explain": "Quan chức thấy chi phí \"Collection, sorting and disposal\" do dịch vụ địa phương gánh. (A) thuộc nhà bán lẻ; (B) không phải chi phí rác thải; (C) là việc người mua có thể tự làm."
         },
         {
           "type": "mcq",
@@ -281,12 +281,12 @@
           "q": "What does the final sentence imply about cheap garments?",
           "options": [
             "They are always better value than durable clothes.",
-            "Their price includes every social and environmental cost.",
+            "Their costs are pushed onto others and the future.",
             "They should be given away free to every shopper.",
-            "Their costs are pushed onto others and the future."
+            "Their price includes every social and environmental cost."
           ],
-          "answer": 3,
-          "explain": "Quần áo rẻ vì chi phí bị đẩy sang \"workers, taxpayers and the future\" nên không thật sự rẻ. (A) và (B) trái lập luận; (C) không phải đề xuất của bài."
+          "answer": 1,
+          "explain": "Quần áo rẻ vì chi phí bị đẩy sang \"workers, taxpayers and the future\" nên không thật sự rẻ. (A) và (D) trái lập luận; (C) không phải đề xuất của bài."
         }
       ]
     },
@@ -340,25 +340,25 @@
           "type": "mcq",
           "q": "What happens inside a beam loaded in the middle?",
           "options": [
-            "The top is compressed and the bottom is stretched.",
+            "The beam becomes stronger as the span lengthens.",
             "The whole beam is pulled apart evenly.",
             "Only the supports experience any force.",
-            "The beam becomes stronger as the span lengthens."
+            "The top is compressed and the bottom is stretched."
           ],
-          "answer": 0,
-          "explain": "Khi tải ép giữa dầm, \"the top surface is compressed and the bottom surface is stretched\". (B) bỏ qua nén ở mặt trên; (C) sai vì vật liệu dầm chịu cả hai lực; (D) ngược lại, nhịp dài làm uốn tăng nhanh."
+          "answer": 3,
+          "explain": "Khi tải ép giữa dầm, \"the top surface is compressed and the bottom surface is stretched\". (B) bỏ qua nén ở mặt trên; (C) sai vì vật liệu dầm chịu cả hai lực; (A) ngược lại, nhịp dài làm uốn tăng nhanh."
         },
         {
           "type": "mcq",
           "q": "Why does an arch suit stone construction?",
           "options": [
-            "It removes the need for supports at either end.",
-            "It stretches stone across the whole wide river.",
             "It keeps the material mainly in compression.",
+            "It stretches stone across the whole wide river.",
+            "It removes the need for supports at either end.",
             "It makes the bridge flexible in strong wind."
           ],
-          "answer": 2,
-          "explain": "Vòm dẫn lực xuống mố và giữ vật liệu \"mainly in compression\", đúng thế mạnh của đá. (A) sai vì cần đất ở hai đầu chống lực đẩy; (B) là điều đá không chịu được; (D) thuộc cầu treo cáp."
+          "answer": 0,
+          "explain": "Vòm dẫn lực xuống mố và giữ vật liệu \"mainly in compression\", đúng thế mạnh của đá. (C) sai vì cần đất ở hai đầu chống lực đẩy; (B) là điều đá không chịu được; (D) thuộc cầu treo cáp."
         },
         {
           "type": "mcq",
@@ -378,11 +378,11 @@
           "options": [
             "Stone becomes weak when placed in compression.",
             "Cables cannot be attached to stone arches.",
-            "Wind sets the long deck moving dangerously.",
-            "The outward thrust is hard to anchor."
+            "The outward thrust is hard to anchor.",
+            "Wind sets the long deck moving dangerously."
           ],
-          "answer": 3,
-          "explain": "Lực đẩy ngang trở thành gánh nặng khi bờ mềm, vì khó neo giữ \"what wants to spread\". (A) trái thế mạnh của đá; (B) không được nêu; (C) là vấn đề của cầu treo dài."
+          "answer": 2,
+          "explain": "Lực đẩy ngang trở thành gánh nặng khi bờ mềm, vì khó neo giữ \"what wants to spread\". (A) trái thế mạnh của đá; (B) không được nêu; (D) là vấn đề của cầu treo dài."
         }
       ]
     },
@@ -449,24 +449,24 @@
           "q": "What is the tone of the paragraph beginning \"How reassuring\"?",
           "options": [
             "Neutral, reporting official figures and levels.",
-            "Frightened, describing a flood happening now.",
             "Ironic, mocking false confidence.",
+            "Frightened, describing a flood happening now.",
             "Romantic, praising the riverside views warmly."
           ],
-          "answer": 2,
-          "explain": "Giọng mỉa mai nằm ở \"the river has been tamed\" và sông chưa đọc tờ quảng cáo. (A) không có số liệu; (B) không tả trận ngập đang xảy ra; (D) chế giễu chứ không ca ngợi cảnh sông."
+          "answer": 1,
+          "explain": "Giọng mỉa mai nằm ở \"the river has been tamed\" và sông chưa đọc tờ quảng cáo. (A) không có số liệu; (C) không tả trận ngập đang xảy ra; (D) chế giễu chứ không ca ngợi cảnh sông."
         },
         {
           "type": "mcq",
           "q": "Why does anecdote fail to protect later generations?",
           "options": [
             "It is always factually inaccurate in every detail it gives.",
-            "It fades with the generation that felt the fear.",
             "It is banned from all official planning documents and records.",
+            "It fades with the generation that felt the fear.",
             "Newcomers always prefer formal written records to anecdotes."
           ],
-          "answer": 1,
-          "explain": "Giai thoại giữ nỗi sợ nhưng \"fades with the generation that felt it\", nhất là khi người mới đến. (A) dùng always không có căn cứ; (C) không có lệnh cấm; (D) ngược với việc người mới tin phố khô ngày nắng."
+          "answer": 2,
+          "explain": "Giai thoại giữ nỗi sợ nhưng \"fades with the generation that felt it\", nhất là khi người mới đến. (A) dùng always không có căn cứ; (B) không có lệnh cấm; (D) ngược với việc người mới tin phố khô ngày nắng."
         },
         {
           "type": "mcq",
@@ -556,25 +556,25 @@
           "type": "mcq",
           "q": "What may happen if a diverter is fitted backwards?",
           "options": [
-            "Most rainwater may bypass the tank.",
+            "Leaves may fall from branches overhanging the tank.",
             "The base may shift under the increasing weight of water.",
             "The plastic tap may crack when it is tightened.",
-            "Leaves may fall from branches overhanging the tank."
+            "Most rainwater may bypass the tank."
           ],
-          "answer": 0,
-          "explain": "Lắp ngược bộ chia nước khiến mưa \"straight past the tank and into the drain\", tức bỏ qua bể. (B) do nền không chắc; (C) do siết vòi quá mạnh; (D) là lý do tránh cành cây treo phía trên."
+          "answer": 3,
+          "explain": "Lắp ngược bộ chia nước khiến mưa \"straight past the tank and into the drain\", tức bỏ qua bể. (B) do nền không chắc; (C) do siết vòi quá mạnh; (A) là lý do tránh cành cây treo phía trên."
         },
         {
           "type": "mcq",
           "q": "What should be checked during the first heavy rain?",
           "options": [
-            "Whether neighbours approve of the tank.",
             "Whether water enters, joints leak and overflow runs freely.",
+            "Whether neighbours approve of the tank.",
             "Whether the water tastes clear and fresh.",
             "Whether the filter can be removed with tools."
           ],
-          "answer": 1,
-          "explain": "Mưa lớn đầu tiên phải quan sát nước vào, rò rỉ và ống tràn: \"the overflow runs freely when the tank is full\". (A) không liên quan kỹ thuật; (C) nguy hiểm và bị cấm uống; (D) ngược yêu cầu lọc tháo không cần dụng cụ."
+          "answer": 0,
+          "explain": "Mưa lớn đầu tiên phải quan sát nước vào, rò rỉ và ống tràn: \"the overflow runs freely when the tank is full\". (B) không liên quan kỹ thuật; (C) nguy hiểm và bị cấm uống; (D) ngược yêu cầu lọc tháo không cần dụng cụ."
         }
       ]
     },
@@ -629,36 +629,36 @@
           "q": "Which decision most directly affects the events team?",
           "options": [
             "Tom supervising temporary shelving.",
-            "Priya booking a hall for story sessions.",
             "Ana comparing cafe models.",
+            "Priya booking a hall for story sessions.",
             "Nadia checking the drainage drawings."
           ],
-          "answer": 1,
-          "explain": "Priya thuộc đội sự kiện và phải \"booking that hall and informing families\" cho buổi kể chuyện, nên đây là quyết định chạm trực tiếp nhất. (A) là việc của Tom về kệ sách; (C) là việc ngân sách của Ana; (D) thuộc điều phối thi công của Nadia."
+          "answer": 2,
+          "explain": "Priya thuộc đội sự kiện và phải \"booking that hall and informing families\" cho buổi kể chuyện, nên đây là quyết định chạm trực tiếp nhất. (A) là việc của Tom về kệ sách; (B) là việc ngân sách của Ana; (D) thuộc điều phối thi công của Nadia."
         },
         {
           "type": "mcq",
           "q": "Why must the foundations be completed before the roof?",
           "options": [
-            "The old drainage is less reliable than expected.",
+            "The cafe equipment needs storage space.",
             "The contractor prefers working underground.",
             "Readers asked for a quieter building.",
-            "The cafe equipment needs storage space."
+            "The old drainage is less reliable than expected."
           ],
-          "answer": 0,
-          "explain": "Lý do nằm ở \"the old drainage beneath the yard has proved less reliable\", buộc làm móng trước. (B) bịa sở thích của nhà thầu; (C) liên quan giờ đóng phòng đọc, không phải thứ tự thi công; (D) thuộc hạng mục cà phê bị hoãn."
+          "answer": 3,
+          "explain": "Lý do nằm ở \"the old drainage beneath the yard has proved less reliable\", buộc làm móng trước. (B) bịa sở thích của nhà thầu; (C) liên quan giờ đóng phòng đọc, không phải thứ tự thi công; (A) thuộc hạng mục cà phê bị hoãn."
         },
         {
           "type": "mcq",
           "q": "What will Ana do before the next meeting?",
           "options": [
-            "Book the school hall for story sessions.",
-            "Announce the craft club pause to families.",
             "Compare two models for running the cafe.",
+            "Announce the craft club pause to families.",
+            "Book the school hall for story sessions.",
             "Supervise shelving in the entrance area."
           ],
-          "answer": 2,
-          "explain": "Ana phải chuẩn bị \"a comparison of the two models and their likely costs\" cho quyết định cà phê. (A) là việc của Priya; (B) là nhắc nhở chung, không giao cho Ana; (D) là nhiệm vụ của Tom."
+          "answer": 0,
+          "explain": "Ana phải chuẩn bị \"a comparison of the two models and their likely costs\" cho quyết định cà phê. (C) là việc của Priya; (B) là nhắc nhở chung, không giao cho Ana; (D) là nhiệm vụ của Tom."
         },
         {
           "type": "mcq",
@@ -724,49 +724,49 @@
           "type": "mcq",
           "q": "What does the image of seeds of change imply?",
           "options": [
-            "Growth is natural and the future will justify the present.",
+            "Movement in negotiations has stopped completely.",
             "An enemy is hidden inside an apparent and generous gift.",
             "Damage should have been prevented by officials in advance.",
-            "Movement in negotiations has stopped completely."
+            "Growth is natural and the future will justify the present."
           ],
-          "answer": 0,
-          "explain": "Hạt giống hàm ý tăng trưởng tự nhiên và tương lai \"will vindicate the present\". (B) là hình ảnh ngựa Trojan; (C) thuộc ẩn dụ lũ; (D) là nghĩa của deadlocked trong đàm phán."
+          "answer": 3,
+          "explain": "Hạt giống hàm ý tăng trưởng tự nhiên và tương lai \"will vindicate the present\". (B) là hình ảnh ngựa Trojan; (C) thuộc ẩn dụ lũ; (A) là nghĩa của deadlocked trong đàm phán."
         },
         {
           "type": "mcq",
           "q": "Why is metaphor described as a compressed argument?",
           "options": [
-            "It makes newspaper articles much shorter to print.",
             "It tells readers what kind of event something is.",
+            "It makes newspaper articles much shorter to print.",
             "It removes all the facts from a news report.",
             "It is only ever used in newspaper headlines."
           ],
-          "answer": 1,
-          "explain": "Ẩn dụ là lập luận nén về \"what kind of thing an event is\" và độc giả nên cảm thấy thế nào. (A) thu hẹp thành độ dài; (C) quá tuyệt đối, nguy hiểm chỉ khi thay thế bằng chứng; (D) không giới hạn ở tiêu đề."
+          "answer": 0,
+          "explain": "Ẩn dụ là lập luận nén về \"what kind of thing an event is\" và độc giả nên cảm thấy thế nào. (B) thu hẹp thành độ dài; (C) quá tuyệt đối, nguy hiểm chỉ khi thay thế bằng chứng; (D) không giới hạn ở tiêu đề."
         },
         {
           "type": "mcq",
           "q": "What should skilled reporters do with spin?",
           "options": [
             "Repeat it without comment or further questioning.",
-            "Invent an even more flattering metaphor in reply.",
             "Quote it and supply the literal facts.",
+            "Invent an even more flattering metaphor in reply.",
             "Refuse to report the event to readers at all."
           ],
-          "answer": 2,
-          "explain": "Nhà báo giỏi nhận diện spin, trích nó rồi \"supply the literal facts\" để độc giả tự phán đoán. (A) là tiếp tay cho trình bày thiên lệch; (B) ngược vai trò kiểm chứng; (D) không được đề xuất."
+          "answer": 1,
+          "explain": "Nhà báo giỏi nhận diện spin, trích nó rồi \"supply the literal facts\" để độc giả tự phán đoán. (A) là tiếp tay cho trình bày thiên lệch; (C) ngược vai trò kiểm chứng; (D) không được đề xuất."
         },
         {
           "type": "mcq",
           "q": "When is metaphor most dangerous, according to the writer?",
           "options": [
-            "When it replaces evidence altogether.",
-            "When it appears in a long analytical article.",
             "When readers notice it and translate it carefully.",
+            "When it appears in a long analytical article.",
+            "When it replaces evidence altogether.",
             "When it describes prices rising very quickly."
           ],
-          "answer": 0,
-          "explain": "Nguy hiểm khi ẩn dụ \"replaces evidence altogether\" trước khi độc giả biết chính sách làm gì. (B) độ dài không phải vấn đề; (C) nhận ra ẩn dụ là cách phòng vệ; (D) soared được coi là hữu ích."
+          "answer": 2,
+          "explain": "Nguy hiểm khi ẩn dụ \"replaces evidence altogether\" trước khi độc giả biết chính sách làm gì. (B) độ dài không phải vấn đề; (A) nhận ra ẩn dụ là cách phòng vệ; (D) soared được coi là hữu ích."
         }
       ]
     },
@@ -833,24 +833,24 @@
           "q": "What is the second counter-argument?",
           "options": [
             "Boredom is too enjoyable to be useful.",
-            "Boredom only affects people with telephones.",
             "Boredom can excuse avoiding difficult work.",
+            "Boredom only affects people with telephones.",
             "Boredom makes every project finish faster."
           ],
-          "answer": 2,
-          "explain": "Phản biện thứ hai là buồn chán \"easily used as an excuse\" để tránh giai đoạn giữa khó khăn của dự án. (A) không được nêu; (B) thu hẹp sai; (D) ngược với trì hoãn được cảnh báo."
+          "answer": 1,
+          "explain": "Phản biện thứ hai là buồn chán \"easily used as an excuse\" để tránh giai đoạn giữa khó khăn của dự án. (A) không được nêu; (C) thu hẹp sai; (D) ngược với trì hoãn được cảnh báo."
         },
         {
           "type": "mcq",
           "q": "Which pause does the writer defend?",
           "options": [
-            "An evening deliberately left unplanned.",
-            "Months of confinement without variety.",
             "Avoiding a project while calling it contemplation.",
+            "Months of confinement without variety.",
+            "An evening deliberately left unplanned.",
             "A schedule filled with other people's thoughts."
           ],
-          "answer": 0,
-          "explain": "Ví dụ được bênh vực là \"the evening left deliberately unplanned\" và hàng chờ không màn hình. (B) là buồn chán áp đặt; (C) là ngụy biện bị bác; (D) là tình trạng bài phê phán."
+          "answer": 2,
+          "explain": "Ví dụ được bênh vực là \"the evening left deliberately unplanned\" và hàng chờ không màn hình. (B) là buồn chán áp đặt; (A) là ngụy biện bị bác; (D) là tình trạng bài phê phán."
         },
         {
           "type": "mcq",
@@ -940,25 +940,25 @@
           "type": "mcq",
           "q": "When is a forgotten trial most likely to be the provider's fault?",
           "options": [
-            "When payment is taken after a valid cancellation.",
+            "When prices stay the same for a year.",
             "When the customer dislikes the service.",
             "When the trial felt like a gift.",
-            "When prices stay the same for a year."
+            "When payment is taken after a valid cancellation."
           ],
-          "answer": 0,
-          "explain": "Ngoại lệ được nêu là nhà cung cấp \"took payment after a valid cancellation\" hoặc không công bố rõ việc gia hạn. (B) chỉ là không hài lòng, không làm sai điều khoản; (C) là cảm giác ban đầu; (D) không liên quan trách nhiệm chi phí."
+          "answer": 3,
+          "explain": "Ngoại lệ được nêu là nhà cung cấp \"took payment after a valid cancellation\" hoặc không công bố rõ việc gia hạn. (B) chỉ là không hài lòng, không làm sai điều khoản; (C) là cảm giác ban đầu; (A) không liên quan trách nhiệm chi phí."
         },
         {
           "type": "mcq",
           "q": "What advice does the writer give at the end?",
           "options": [
-            "Avoid every free trial on principle.",
             "Decide and set reminders at sign-up.",
+            "Avoid every free trial on principle.",
             "Wait for the first payment before deciding.",
             "Delete confirmation messages immediately."
           ],
-          "answer": 1,
-          "explain": "Lời khuyên là quyết định ngay lúc đăng ký, đặt nhắc việc và \"keeping the confirmation message\" khi hủy xong. (A) quá cực đoan vì bài nói dùng thử có thể hợp lý; (C) là đúng thói quen bị cảnh báo; (D) ngược hẳn với việc giữ xác nhận."
+          "answer": 0,
+          "explain": "Lời khuyên là quyết định ngay lúc đăng ký, đặt nhắc việc và \"keeping the confirmation message\" khi hủy xong. (B) quá cực đoan vì bài nói dùng thử có thể hợp lý; (C) là đúng thói quen bị cảnh báo; (D) ngược hẳn với việc giữ xác nhận."
         }
       ]
     },
@@ -1013,48 +1013,48 @@
           "q": "How does the story move in time?",
           "options": [
             "It stays entirely in the present journey.",
-            "It moves between the journey and a remembered summer.",
             "It begins at the end and runs backwards throughout.",
+            "It moves between the journey and a remembered summer.",
             "It covers Mara's whole life year by year."
           ],
-          "answer": 1,
-          "explain": "Truyện chuyển từ chuyến tàu hiện tại sang \"She was seventeen again\" rồi quay về bình minh, đúng kiểu xen hiện tại và ký ức. (A) bỏ qua đoạn hồi tưởng; (C) sai vì mạch chính vẫn tiến về phía trước; (D) phóng đại phạm vi thời gian của truyện."
+          "answer": 2,
+          "explain": "Truyện chuyển từ chuyến tàu hiện tại sang \"She was seventeen again\" rồi quay về bình minh, đúng kiểu xen hiện tại và ký ức. (A) bỏ qua đoạn hồi tưởng; (B) sai vì mạch chính vẫn tiến về phía trước; (D) phóng đại phạm vi thời gian của truyện."
         },
         {
           "type": "mcq",
           "q": "Which paragraph shifts away from Mara's viewpoint?",
           "options": [
-            "The one describing the house and town waiting.",
+            "The one describing the train leaving the city.",
             "The one about chips on the harbour wall.",
             "The one in which she makes tea.",
-            "The one describing the train leaving the city."
+            "The one describing the house and town waiting."
           ],
-          "answer": 0,
-          "explain": "Đoạn mở đầu \"What Mara did not know\" kể điều cô không biết về nhà và thị trấn, nên góc nhìn vượt ra ngoài nhân vật. (B) là ký ức của chính Mara; (C) và (D) đều bám theo hành động, cảm nhận của cô."
+          "answer": 3,
+          "explain": "Đoạn mở đầu \"What Mara did not know\" kể điều cô không biết về nhà và thị trấn, nên góc nhìn vượt ra ngoài nhân vật. (B) là ký ức của chính Mara; (C) và (A) đều bám theo hành động, cảm nhận của cô."
         },
         {
           "type": "mcq",
           "q": "What did Mara's uncle teach her that summer?",
           "options": [
-            "To sell houses and read contracts.",
-            "To drive trains along the coast.",
             "To mend nets and read the weather.",
+            "To drive trains along the coast.",
+            "To sell houses and read contracts.",
             "To bake bread for the harbour shops."
           ],
-          "answer": 2,
-          "explain": "Ông dạy cô \"to mend a fishing net and to read the weather in the behaviour of gulls\". (A) thuộc về việc bán nhà hiện tại; (B) và (D) là chi tiết bịa thêm, không có trong ký ức mùa hè."
+          "answer": 0,
+          "explain": "Ông dạy cô \"to mend a fishing net and to read the weather in the behaviour of gulls\". (C) thuộc về việc bán nhà hiện tại; (B) và (D) là chi tiết bịa thêm, không có trong ký ức mùa hè."
         },
         {
           "type": "mcq",
           "q": "What does the final scene suggest about Mara?",
           "options": [
             "She regrets coming to the coast.",
-            "She plans to sell the house that afternoon.",
+            "She feels less need to hurry her decision.",
             "She is angry with the town's neighbours.",
-            "She feels less need to hurry her decision."
+            "She plans to sell the house that afternoon."
           ],
-          "answer": 3,
-          "explain": "Câu kết nói cô \"felt no need to hurry them, or herself\", gợi sự thôi thúc vội vã đã lắng xuống. (A) trái với cảm giác bình yên ở bếp; (B) ngược với việc hoãn bán; (C) không có dấu hiệu giận dữ nào với hàng xóm."
+          "answer": 1,
+          "explain": "Câu kết nói cô \"felt no need to hurry them, or herself\", gợi sự thôi thúc vội vã đã lắng xuống. (A) trái với cảm giác bình yên ở bếp; (D) ngược với việc hoãn bán; (C) không có dấu hiệu giận dữ nào với hàng xóm."
         }
       ]
     },
@@ -1108,25 +1108,25 @@
           "type": "mcq",
           "q": "What does \"tends to cut delays\" imply that \"may cut delays\" does not?",
           "options": [
-            "A pattern has already been observed.",
+            "The writer dislikes the new timetable.",
             "The timetable has been cancelled.",
             "Delays are impossible in future.",
-            "The writer dislikes the new timetable."
+            "A pattern has already been observed."
           ],
-          "answer": 0,
-          "explain": "Bài giải thích \"tends to\" hàm ý \"a pattern already observed\", còn \"may\" không hứa hẹn gì. (B) không được nhắc ở đâu; (C) là mức chắc chắn tuyệt đối mà cả hai cách viết đều tránh; (D) gán thái độ cá nhân không có trong ví dụ."
+          "answer": 3,
+          "explain": "Bài giải thích \"tends to\" hàm ý \"a pattern already observed\", còn \"may\" không hứa hẹn gì. (B) không được nhắc ở đâu; (C) là mức chắc chắn tuyệt đối mà cả hai cách viết đều tránh; (A) gán thái độ cá nhân không có trong ví dụ."
         },
         {
           "type": "mcq",
           "q": "Why can words like \"obviously\" be a form of pressure?",
           "options": [
-            "They add detailed evidence to a claim.",
-            "They make sentences much longer to read.",
             "They tell the reader not to argue.",
+            "They make sentences much longer to read.",
+            "They add detailed evidence to a claim.",
             "They are only used in legal documents."
           ],
-          "answer": 2,
-          "explain": "Những trạng từ ấy \"instruct the reader not to argue\" mà không thêm thông tin, nên chúng gây sức ép. (A) trái hẳn vì bài nói chúng không bổ sung dữ kiện; (B) không phải vấn đề được nêu; (D) bịa phạm vi sử dụng mà bài không giới hạn."
+          "answer": 0,
+          "explain": "Những trạng từ ấy \"instruct the reader not to argue\" mà không thêm thông tin, nên chúng gây sức ép. (C) trái hẳn vì bài nói chúng không bổ sung dữ kiện; (B) không phải vấn đề được nêu; (D) bịa phạm vi sử dụng mà bài không giới hạn."
         },
         {
           "type": "mcq",
@@ -1228,13 +1228,13 @@
           "type": "mcq",
           "q": "What is the main weakness of the third review?",
           "options": [
-            "It generalises from one bad experience.",
-            "It praises dishes it never tasted.",
             "It compares prices with neighbours.",
+            "It praises dishes it never tasted.",
+            "It generalises from one bad experience.",
             "It was written after many visits."
           ],
-          "answer": 0,
-          "explain": "Điểm yếu là nó \"generalises from a single bad experience\" thành kết luận luôn luôn cẩu thả. (B) không được nói; (C) là điểm mạnh của khách quen; (D) ngược với việc chỉ đến một lần."
+          "answer": 2,
+          "explain": "Điểm yếu là nó \"generalises from a single bad experience\" thành kết luận luôn luôn cẩu thả. (B) không được nói; (A) là điểm mạnh của khách quen; (D) ngược với việc chỉ đến một lần."
         },
         {
           "type": "mcq",
@@ -1300,25 +1300,25 @@
           "type": "mcq",
           "q": "What is the writer's implied attitude to constant photographing?",
           "options": [
-            "It can replace actually experiencing a place.",
             "It is the best way to learn local history.",
+            "It can replace actually experiencing a place.",
             "It makes travellers more patient with companions.",
             "It should be required at every viewpoint."
           ],
-          "answer": 0,
-          "explain": "Thái độ hàm ý nằm ở việc ghi hình thành \"a substitute for noticing\", thay thế trải nghiệm thật. (B) trái cảnh du khách không biết tên nơi; (C) ngược sự sốt ruột với người dừng nhìn; (D) không được đề xuất."
+          "answer": 1,
+          "explain": "Thái độ hàm ý nằm ở việc ghi hình thành \"a substitute for noticing\", thay thế trải nghiệm thật. (A) trái cảnh du khách không biết tên nơi; (C) ngược sự sốt ruột với người dừng nhìn; (D) không được đề xuất."
         },
         {
           "type": "mcq",
           "q": "Why is the opening paragraph ironic?",
           "options": [
             "It describes a cathedral in great detail.",
-            "It praises as a comfort what the writer criticises.",
             "It asks readers to abandon their telephones.",
+            "It praises as a comfort what the writer criticises.",
             "It admits the writer's own album is thin."
           ],
-          "answer": 1,
-          "explain": "Mở đầu gọi việc không cần trải nghiệm là \"a comfort\", khen bề ngoài điều bài phê phán. (A) không có mô tả chi tiết; (C) không phải yêu cầu của bài; (D) album mỏng chỉ là hệ quả đùa ở cuối."
+          "answer": 2,
+          "explain": "Mở đầu gọi việc không cần trải nghiệm là \"a comfort\", khen bề ngoài điều bài phê phán. (A) không có mô tả chi tiết; (B) không phải yêu cầu của bài; (D) album mỏng chỉ là hệ quả đùa ở cuối."
         },
         {
           "type": "mcq",
@@ -1326,23 +1326,23 @@
           "options": [
             "Local people start charging for photographs.",
             "The traveller looks more carefully at everything.",
-            "The audience begins to direct the performance.",
-            "Photographs become impossible to share."
+            "Photographs become impossible to share.",
+            "The audience begins to direct the performance."
           ],
-          "answer": 2,
-          "explain": "Khi chuyến đi có khán giả, \"the audience, inevitably, begins to direct the performance\". (A) không được nhắc; (B) ngược với chụp để gây ấn tượng; (D) trái niềm vui chia sẻ ảnh."
+          "answer": 3,
+          "explain": "Khi chuyến đi có khán giả, \"the audience, inevitably, begins to direct the performance\". (A) không được nhắc; (B) ngược với chụp để gây ấn tượng; (C) trái niềm vui chia sẻ ảnh."
         },
         {
           "type": "mcq",
           "q": "What does the writer finally suggest?",
           "options": [
-            "Take several thousand images on every trip.",
+            "Look first and photograph afterwards.",
             "Photograph strangers through kitchen windows.",
             "Check photographs to prove the journey happened.",
-            "Look first and photograph afterwards."
+            "Take several thousand images on every trip."
           ],
-          "answer": 3,
-          "explain": "Lời khuyên là \"look first and photograph afterwards\" nếu khoảnh khắc vẫn xứng đáng. (A) là thói quen bị mỉa mai; (B) là ví dụ hành vi bị phản đối; (C) trái câu kết về ký ức."
+          "answer": 0,
+          "explain": "Lời khuyên là \"look first and photograph afterwards\" nếu khoảnh khắc vẫn xứng đáng. (D) là thói quen bị mỉa mai; (B) là ví dụ hành vi bị phản đối; (C) trái câu kết về ký ức."
         }
       ]
     },
@@ -1396,49 +1396,49 @@
           "type": "mcq",
           "q": "Why does the writer call trees infrastructure?",
           "options": [
-            "They require sustained spending and care like other public systems.",
-            "They are manufactured from concrete, steel and glass.",
             "They belong only to the private gardens of wealthy households.",
+            "They are manufactured from concrete, steel and glass.",
+            "They require sustained spending and care like other public systems.",
             "They remove the need for any public budget or maintenance."
           ],
-          "answer": 0,
-          "explain": "Cây trưởng thành là kết quả của \"sustained expenditure\" cho trồng, tưới, tỉa và bảo vệ rễ, giống hạ tầng công cộng. (B) hiểu sai vật liệu; (C) trái với bóng mát dùng chung; (D) ngược lại, cây cần ngân sách duy trì."
+          "answer": 2,
+          "explain": "Cây trưởng thành là kết quả của \"sustained expenditure\" cho trồng, tưới, tỉa và bảo vệ rễ, giống hạ tầng công cộng. (B) hiểu sai vật liệu; (A) trái với bóng mát dùng chung; (D) ngược lại, cây cần ngân sách duy trì."
         },
         {
           "type": "mcq",
           "q": "What does vulnerability mean in this text?",
           "options": [
             "Only the weakness of individual bodies in extreme heat.",
-            "A product of health and the built environment.",
+            "The speed at which street trees lose their leaves in autumn.",
             "A general dislike of hot weather among city residents.",
-            "The speed at which street trees lose their leaves in autumn."
+            "A product of health and the built environment."
           ],
-          "answer": 1,
-          "explain": "Dễ tổn thương \"is also a product of the built environment\", ngoài tuổi tác và bệnh tật. (A) bị bài bác bằng từ also; (C) thu hẹp thành sở thích; (D) không phải định nghĩa được dùng."
+          "answer": 3,
+          "explain": "Dễ tổn thương \"is also a product of the built environment\", ngoài tuổi tác và bệnh tật. (A) bị bài bác bằng từ also; (C) thu hẹp thành sở thích; (B) không phải định nghĩa được dùng."
         },
         {
           "type": "mcq",
           "q": "Why is tree care often neglected, according to the writer?",
           "options": [
-            "Trees provide no measurable benefit during periods of heat.",
-            "Residents always oppose every proposal for new planting.",
             "Benefits are delayed while costs are immediate.",
+            "Residents always oppose every proposal for new planting.",
+            "Trees provide no measurable benefit during periods of heat.",
             "Pavements cannot contain any soil for roots to grow in."
           ],
-          "answer": 2,
-          "explain": "Lợi ích \"delayed and diffuse, whereas its costs are immediate and localised\", nên ngân sách ngắn hạn ít ưu tiên. (A) trái với tác dụng làm mát; (B) dùng always không có căn cứ; (D) phóng đại yêu cầu thể tích đất cho rễ."
+          "answer": 0,
+          "explain": "Lợi ích \"delayed and diffuse, whereas its costs are immediate and localised\", nên ngân sách ngắn hạn ít ưu tiên. (C) trái với tác dụng làm mát; (B) dùng always không có căn cứ; (D) phóng đại yêu cầu thể tích đất cho rễ."
         },
         {
           "type": "mcq",
           "q": "What is the writer's concluding claim?",
           "options": [
-            "Heat burdens are partly a political outcome.",
             "Climate has no effect on cities or their residents at all.",
+            "Heat burdens are partly a political outcome.",
             "Shade should be sold only to those residents who can pay.",
             "Every street already receives an equal share of shelter."
           ],
-          "answer": 0,
-          "explain": "Kết luận nói gánh nặng nhiệt bị \"socially organised\" và không nên nhầm kết quả chính trị với sự thật tự nhiên. (B) phủ nhận khí hậu quá mức; (C) trái với bóng mát là của chung; (D) ngược toàn bộ lập luận phân bố không đều."
+          "answer": 1,
+          "explain": "Kết luận nói gánh nặng nhiệt bị \"socially organised\" và không nên nhầm kết quả chính trị với sự thật tự nhiên. (A) phủ nhận khí hậu quá mức; (C) trái với bóng mát là của chung; (D) ngược toàn bộ lập luận phân bố không đều."
         }
       ]
     },
@@ -1492,49 +1492,49 @@
           "type": "mcq",
           "q": "What was the method of the investigation?",
           "options": [
-            "Students compared rereading with self-testing and kept diaries.",
+            "Parents recorded exactly how long children slept each night.",
             "Teachers marked essays collected from many different schools.",
             "Students were interviewed in depth about their childhood reading.",
-            "Parents recorded exactly how long children slept each night."
+            "Students compared rereading with self-testing and kept diaries."
           ],
-          "answer": 0,
-          "explain": "Phương pháp gồm hai nhóm ôn tập và nhật ký: một nhóm đọc lại, nhóm kia \"testing themselves with questions\". (B) sai vì chỉ một trường; (C) không phải nội dung phỏng vấn; (D) giấc ngủ là yếu tố không được kiểm soát, không phải phương pháp."
+          "answer": 3,
+          "explain": "Phương pháp gồm hai nhóm ôn tập và nhật ký: một nhóm đọc lại, nhóm kia \"testing themselves with questions\". (B) sai vì chỉ một trường; (C) không phải nội dung phỏng vấn; (A) giấc ngủ là yếu tố không được kiểm soát, không phải phương pháp."
         },
         {
           "type": "mcq",
           "q": "Which limitation is mentioned in the text?",
           "options": [
-            "The final test questions were leaked to students in advance.",
             "The volunteers may have been unusually motivated.",
+            "The final test questions were leaked to students in advance.",
             "No student in either group completed the final test.",
             "The diaries were written entirely in another language."
           ],
-          "answer": 1,
-          "explain": "Tình nguyện viên \"may already have been more motivated or more organised\" hơn bạn cùng lớp. (A) và (C) không hề xảy ra trong mô tả; (D) bịa thêm chi tiết ngôn ngữ không có trong bài."
+          "answer": 0,
+          "explain": "Tình nguyện viên \"may already have been more motivated or more organised\" hơn bạn cùng lớp. (B) và (C) không hề xảy ra trong mô tả; (D) bịa thêm chi tiết ngôn ngữ không có trong bài."
         },
         {
           "type": "mcq",
           "q": "What can the study legitimately suggest?",
           "options": [
             "Rereading notes should be banned in all schools everywhere.",
-            "Confidence is the best available measure of real knowledge.",
             "Self-testing probably helps revision.",
+            "Confidence is the best available measure of real knowledge.",
             "An hour of self-testing is always enough for every topic."
           ],
-          "answer": 2,
-          "explain": "Kết luận hợp lệ là \"testing yourself probably helps\", một gợi ý khiêm tốn. (A) quá cực đoan; (B) trái với phát hiện tự tin là thước đo kém; (D) là điều bài nói nghiên cứu không xác định được."
+          "answer": 1,
+          "explain": "Kết luận hợp lệ là \"testing yourself probably helps\", một gợi ý khiêm tốn. (A) quá cực đoan; (C) trái với phát hiện tự tin là thước đo kém; (D) là điều bài nói nghiên cứu không xác định được."
         },
         {
           "type": "mcq",
           "q": "What does the writer mean by a well-lit corner?",
           "options": [
             "A classroom with unusually bright lights.",
-            "Something real shown within clear boundaries.",
             "A complete map of all learning.",
+            "Something real shown within clear boundaries.",
             "A place where students hide from tests."
           ],
-          "answer": 1,
-          "explain": "Hình ảnh này chỉ điều thật được thấy \"within its boundaries\", trong khi nhiều thứ vẫn nằm ngoài. (A) hiểu đen tối nghĩa bóng; (C) là bản đồ toàn cảnh bị phủ nhận; (D) không liên quan tới lập luận về phạm vi kết luận."
+          "answer": 2,
+          "explain": "Hình ảnh này chỉ điều thật được thấy \"within its boundaries\", trong khi nhiều thứ vẫn nằm ngoài. (A) hiểu đen tối nghĩa bóng; (B) là bản đồ toàn cảnh bị phủ nhận; (D) không liên quan tới lập luận về phạm vi kết luận."
         }
       ]
     },
