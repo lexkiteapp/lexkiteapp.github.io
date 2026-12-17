@@ -1,5 +1,7 @@
 # ĐỀ XUẤT: chuẩn kho đề thi v2 (chưa áp dụng — chờ điều phối duyệt)
 
+> TL;DR: Đề xuất (chưa áp dụng) nâng chuẩn kho đề thi từ "đủ số mục" lên "đủ bộ đề thi thật, giải thích tốt, phân bố level, giám khảo LLM"; chưa đổi ngưỡng nào, chờ điều phối duyệt.
+
 Trạng thái: **đề xuất 17/12/2026**. KHÔNG đổi `EXAM_STD`, sàn hay trọng số nào trong `scripts/content-score.mjs`. Dòng "Đề thi" hiện 100 % vì chuẩn v1 là *số mục* (800/800…), đạt từ lâu; mục tiêu v2 là đo thứ người học thật sự nhận được: **đủ bộ đề thi thật, giải thích tốt, phân bố level, giám khảo LLM**. Số liệu lấy từ `reports/content-stats.json`, `reports/bank-audit.json`, `content/pipeline/bank-judge.json` (17/12).
 
 ## 1. Chuẩn mới A — "bộ đề đủ phần" (đo = số đề thi đủ phần dựng được, tất định)
