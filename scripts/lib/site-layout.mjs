@@ -392,7 +392,8 @@ export const siteChrome = ({ lang = 'en', nav = [], open, signin, home, extra = 
     cols: cols.map(([h, items]) => ({ h, items })), foot: tmFirst(text), getApp, tm, copy: `© ${year} Lexkite · ${TM_NOTE[lang] || TM_NOTE.en}`,
     langs: Object.entries(LANG_NAMES).map(([l, name]) => ({ l, name, href: langHref(l), cur: l === cur })), js: MNAV_JS + (js ? '\n' + js : '') }; // LSW_JS/TSW_JS/FOOT_JS ở /js/site-ui.js (SITE_UI_LAZY)
 };
-export const crumbsHtml = items => `<nav class="crumbs" aria-label="Breadcrumb">${items.map(([n, u], i) => i === items.length - 1 ? `<span aria-current="page">${esc(n)}</span>` : `<a href="${u}">${esc(n)}</a>`).join(' › ')}</nav>`;
+const crumbUrl = u => { if (!/^(\/|https?:\/\/)/.test(u)) throw new Error(`crumbs: url phải là đường dẫn /… hoặc http(s), nhận "${u}" – thứ tự là [tên, url]`); return u; };
+export const crumbsHtml = items => `<nav class="crumbs" aria-label="Breadcrumb">${items.map(([n, u], i) => i === items.length - 1 ? `<span aria-current="page">${esc(n)}</span>` : `<a href="${crumbUrl(u)}">${esc(n)}</a>`).join(' › ')}</nav>`;
 export const crumbsLd = (site, items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: site + u })) });
 
 // ---------- Trang SEO từ dữ liệu app (vi/en) ----------
