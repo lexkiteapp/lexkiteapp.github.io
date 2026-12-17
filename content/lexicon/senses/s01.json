@@ -1,0 +1,5475 @@
+{
+ "entries": {
+  "be#v": {
+   "fam": [
+    "being (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to exist, or to have a name, job, quality or place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She is a kind teacher.",
+      "The keys are on the table."
+     ],
+     "col": [
+      "be a teacher",
+      "be on the table",
+      "be happy"
+     ],
+     "pat": [
+      "be adj"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to cost a certain amount of money",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "How much is this bag?",
+      "How much are these shoes?"
+     ],
+     "col": [
+      "how much is",
+      "how much are"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to say what is planned or must happen",
+     "lvl": "B2",
+     "reg": "formal",
+     "ex": [
+      "We are to meet at the gate.",
+      "The shop is to open next week."
+     ],
+     "col": [
+      "be to meet",
+      "be to open"
+     ],
+     "pat": [
+      "be to do"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "and#conj": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to join words, phrases or parts of sentences together",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I like tea and coffee.",
+      "She opened the door and smiled."
+     ],
+     "col": [
+      "tea and coffee",
+      "salt and pepper",
+      "here and there"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show that one thing happens after another",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "He fell and hurt his knee.",
+      "Press the button and wait a moment."
+     ],
+     "col": [
+      "fell and hurt",
+      "and wait"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "of#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show that something belongs to or is part of something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The roof of the house is red.",
+      "I like the colour of your coat."
+     ],
+     "col": [
+      "of the house",
+      "of your coat",
+      "a friend of mine"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used after words for amounts or parts of a group",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Most of the students are here.",
+      "I drank a cup of tea."
+     ],
+     "col": [
+      "most of",
+      "a cup of",
+      "some of"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to say what something is made from",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "The table is made of wood.",
+      "This ring is made of silver."
+     ],
+     "col": [
+      "made of wood",
+      "made of silver"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "to#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show movement towards a person or place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We walked to the park.",
+      "Give this book to your brother."
+     ],
+     "col": [
+      "to the park",
+      "to your brother",
+      "go to school"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show the end of a period of time",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "From morning to night, she worked hard.",
+      "Stay with me to the end."
+     ],
+     "col": [
+      "from morning to night",
+      "to the end"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used after some words to compare two things",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I prefer tea to coffee.",
+      "This room is similar to mine."
+     ],
+     "col": [
+      "prefer tea to coffee",
+      "similar to"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "a#det": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used before a noun for one person or thing not named before",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I saw a dog in the park.",
+      "She bought a new bag yesterday."
+     ],
+     "col": [
+      "a dog",
+      "a new bag",
+      "a cup of tea"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to mean each or every in amounts and rates",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "We meet twice a week.",
+      "Take this medicine once a day."
+     ],
+     "col": [
+      "twice a week",
+      "once a day"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "in#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show that something is inside a place or container",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The milk is in the fridge.",
+      "She lives in a small town."
+     ],
+     "col": [
+      "in the fridge",
+      "in a small town",
+      "in bed"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show a month, season or part of the day",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We travel in summer every year.",
+      "He was born in spring."
+     ],
+     "col": [
+      "in summer",
+      "in the morning",
+      "in spring"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show how much time will pass before something happens",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Dinner will be ready in ten minutes.",
+      "I will call you in an hour."
+     ],
+     "col": [
+      "in ten minutes",
+      "in an hour"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to describe clothes someone wears or a state they are in",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "The man in the blue coat smiled.",
+      "She spoke in a quiet voice."
+     ],
+     "col": [
+      "in the blue coat",
+      "in a quiet voice"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "have#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to own something or keep it with you",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I have a red bike.",
+      "She has two brothers and a sister."
+     ],
+     "col": [
+      "have a bike",
+      "have a sister",
+      "have time"
+     ],
+     "pat": [
+      "have sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to eat or drink something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We have lunch at home today.",
+      "Would you like to have some tea?"
+     ],
+     "col": [
+      "have lunch",
+      "have some tea",
+      "have breakfast"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to experience something, or suffer from an illness or problem",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "He has a bad cold today.",
+      "Did you have a good trip?"
+     ],
+     "col": [
+      "have a cold",
+      "have a good trip"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used with another verb to say something is necessary",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I have to leave early tomorrow morning.",
+      "She has to wear a uniform at work."
+     ],
+     "col": [
+      "have to leave",
+      "have to wear"
+     ],
+     "pat": [
+      "have to do"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "it#pron": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for a thing, animal or idea already mentioned",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I lost my pen, but I found it.",
+      "The cat is hungry; feed it now."
+     ],
+     "col": [
+      "found it",
+      "feed it",
+      "like it"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to talk about weather, time or distance",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "It is raining hard today.",
+      "It is six o'clock now."
+     ],
+     "col": [
+      "it is raining",
+      "it is late",
+      "it is cold"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to start a sentence about a situation or feeling",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "It is good to see you again.",
+      "It was kind of you to help."
+     ],
+     "col": [
+      "it is good",
+      "it was kind"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "you#pron": {
+   "fam": [
+    "your (det)",
+    "yours (pron)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for the person or people someone is speaking to",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "You look tired this morning.",
+      "Can I help you with that bag?"
+     ],
+     "col": [
+      "help you",
+      "thank you",
+      "you look tired"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to mean people in general, including the speaker",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "You never know what will happen next.",
+      "You need a ticket to enter here."
+     ],
+     "col": [
+      "you never know",
+      "you need a ticket"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "he#pron": {
+   "fam": [
+    "him (pron)",
+    "his (det)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for a man, boy or male animal already mentioned",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "My brother is ill, so he stayed home.",
+      "He works in a small shop."
+     ],
+     "col": [
+      "he works",
+      "he stayed home",
+      "he said"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "for#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show who something is intended for",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This gift is for you.",
+      "I bought some flowers for my mother."
+     ],
+     "col": [
+      "for you",
+      "for my mother",
+      "for beginners"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show the purpose or use of something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This knife is for cutting bread.",
+      "We use this room for meetings."
+     ],
+     "col": [
+      "for cutting bread",
+      "for meetings",
+      "for sale"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show how long something continues",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She slept for eight hours.",
+      "We waited for a long time."
+     ],
+     "col": [
+      "for eight hours",
+      "for a long time"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to show a reason, or support for a person or idea",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Thank you for your kind help.",
+      "Are you for or against the idea?"
+     ],
+     "col": [
+      "thank you for",
+      "for or against"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "they#pron": {
+   "fam": [
+    "them (pron)",
+    "their (det)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for two or more people, animals or things already mentioned",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "My parents are kind; they help everyone.",
+      "The books are old, but they are useful."
+     ],
+     "col": [
+      "they help",
+      "they are useful",
+      "they said"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used for people in general or those in charge",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "They say it will rain tomorrow.",
+      "They are building a new road here."
+     ],
+     "col": [
+      "they say",
+      "they are building"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used for one person when gender is unknown or not stated",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Someone left their bag; they may return.",
+      "If a student is late, they should hurry."
+     ],
+     "col": [
+      "they may return",
+      "they should hurry"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "not#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used with a verb to make a sentence negative",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She is not at home today.",
+      "I do not like loud music."
+     ],
+     "col": [
+      "is not",
+      "do not like",
+      "not yet"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to add a second, stronger point after a first one",
+     "lvl": "B2",
+     "reg": "neutral",
+     "ex": [
+      "He is not only kind but also brave.",
+      "The trip was not only fun but cheap."
+     ],
+     "col": [
+      "not only kind",
+      "not only fun"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "that#det": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to point to a person or thing farther away",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "That house is very old.",
+      "I like that blue coat."
+     ],
+     "col": [
+      "that house",
+      "that blue coat",
+      "that day"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used for a particular thing already known or mentioned",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Do you remember that small cafe?",
+      "That was the best day of my life."
+     ],
+     "col": [
+      "that small cafe",
+      "that best day"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used before much or many to show an amount",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I do not need that much rice.",
+      "She does not earn that much money."
+     ],
+     "col": [
+      "that much rice",
+      "that much money"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "we#pron": {
+   "fam": [
+    "us (pron)",
+    "our (det)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for the speaker and one or more other people",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We live near the river.",
+      "Can we sit here, please?"
+     ],
+     "col": [
+      "we live",
+      "can we",
+      "we are ready"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to talk about people in general in formal writing",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "We all need clean water to live.",
+      "We should protect the forests around us."
+     ],
+     "col": [
+      "we all need",
+      "we should protect"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "on#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show something is touching a surface or supported by it",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Your bag is on the chair.",
+      "There is a picture on the wall."
+     ],
+     "col": [
+      "on the chair",
+      "on the wall",
+      "on the table"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used before a day or date",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We meet on Saturday mornings.",
+      "The class starts on Monday."
+     ],
+     "col": [
+      "on Saturday",
+      "on Monday",
+      "on holiday"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used for buses, trains and planes, and for machines or screens",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "She is on the bus now.",
+      "I saw it on television last night."
+     ],
+     "col": [
+      "on the bus",
+      "on television"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to show the subject of a book, talk or lesson",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "He wrote a book on local history.",
+      "She gave a talk on healthy food."
+     ],
+     "col": [
+      "a book on",
+      "a talk on"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "with#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show people or things are together",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I went shopping with my sister.",
+      "She lives with her parents."
+     ],
+     "col": [
+      "with my sister",
+      "with her parents",
+      "with friends"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show the tool or method used for something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Cut the paper with scissors.",
+      "He wrote the note with a pencil."
+     ],
+     "col": [
+      "with scissors",
+      "with a pencil"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to describe a person or thing that has something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "The girl with long hair smiled.",
+      "I want a house with a garden."
+     ],
+     "col": [
+      "with long hair",
+      "with a garden"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to show a cause or reason for a feeling",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "She was shaking with cold.",
+      "His face was red with anger."
+     ],
+     "col": [
+      "shaking with cold",
+      "red with anger"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "this#det": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to point to a person or thing near the speaker",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This book is mine.",
+      "I like this red dress."
+     ],
+     "col": [
+      "this book",
+      "this red dress",
+      "this morning"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used for the present time or period",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We are busy this week.",
+      "She starts work this month."
+     ],
+     "col": [
+      "this week",
+      "this month"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used when starting to talk about someone in a story",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "This man walked in and asked for help.",
+      "Then this dog ran across the road."
+     ],
+     "col": [
+      "this man",
+      "this dog"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "i#pron": {
+   "fam": [
+    "me (pron)",
+    "my (det)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used by a speaker or writer for themselves",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I live in a small town.",
+      "I like tea very much."
+     ],
+     "col": [
+      "I like",
+      "I live",
+      "I think"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "do#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to perform an action, job or piece of work",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "What do you do at weekends?",
+      "I do my homework after dinner."
+     ],
+     "col": [
+      "do my homework",
+      "do the shopping",
+      "do a job"
+     ],
+     "pat": [
+      "do sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used with another verb to make questions and negative sentences",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Do you like this song?",
+      "She does not smoke at all."
+     ],
+     "col": [
+      "do you like",
+      "does not smoke"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to study a subject at school or university",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I did history at school.",
+      "She is doing maths this year."
+     ],
+     "col": [
+      "did history",
+      "doing maths"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to be good enough or suitable for a purpose",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "This small bag will do for today.",
+      "A cup of tea will do nicely."
+     ],
+     "col": [
+      "will do",
+      "will do nicely"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "as#conj": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to say something happens at the same time as another thing",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "As I was leaving, the phone rang.",
+      "She sang as she cooked dinner."
+     ],
+     "col": [
+      "as I was leaving",
+      "as she cooked",
+      "as soon as"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to give the reason for something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "As it was late, we went home.",
+      "He stayed in as he felt ill."
+     ],
+     "col": [
+      "as it was late",
+      "as he felt ill"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to say something happens in a particular way",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Do it as I showed you.",
+      "She left everything as it was."
+     ],
+     "col": [
+      "as I showed you",
+      "as it was"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used at the start to admit something before a contrasting point",
+     "lvl": "B2",
+     "reg": "formal",
+     "ex": [
+      "As tired as he was, he kept working.",
+      "As strange as it sounds, it is true."
+     ],
+     "col": [
+      "as tired as",
+      "as strange as"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "at#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show a place or position",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She is at school now.",
+      "Meet me at the station."
+     ],
+     "col": [
+      "at school",
+      "at the station",
+      "at home"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show a clock time or a moment",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Class starts at nine.",
+      "We eat lunch at noon."
+     ],
+     "col": [
+      "at nine",
+      "at noon",
+      "at night"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show direction towards a person or thing",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "He smiled at the baby.",
+      "Do not shout at me."
+     ],
+     "col": [
+      "smiled at",
+      "shout at me"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to show a price, speed, age or level",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "She left school at sixteen.",
+      "The car travelled at high speed."
+     ],
+     "col": [
+      "at sixteen",
+      "at high speed"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "she#pron": {
+   "fam": [
+    "her (pron)",
+    "hers (pron)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for a woman, girl or female animal already mentioned",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "My sister is kind; she helps me.",
+      "She works in a hospital."
+     ],
+     "col": [
+      "she works",
+      "she helps me",
+      "she said"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "but#conj": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to join two ideas that are different or opposite",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The room is small but bright.",
+      "I called him, but he was busy."
+     ],
+     "col": [
+      "small but bright",
+      "but he was busy",
+      "but also"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to start a reply that disagrees or adds a problem",
+     "lvl": "A2",
+     "reg": "spoken",
+     "ex": [
+      "But I told you yesterday!",
+      "But why did she leave early?"
+     ],
+     "col": [
+      "but I told you",
+      "but why"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "from#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show where someone or something starts or comes from",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This train comes from the north.",
+      "She is from a small village."
+     ],
+     "col": [
+      "from the north",
+      "from a small village",
+      "from home"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show when something starts",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The shop opens from nine in the morning.",
+      "We worked from morning until night."
+     ],
+     "col": [
+      "from nine",
+      "from morning"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show separation, removal or protection from something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Take the book from the shelf.",
+      "This coat protects you from the rain."
+     ],
+     "col": [
+      "from the shelf",
+      "from the rain"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to show what something is made from after a change",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Paper is made from wood.",
+      "Cheese is made from milk."
+     ],
+     "col": [
+      "made from wood",
+      "made from milk"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "by#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show who or what does something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The bridge was built by workers.",
+      "This song was written by a student."
+     ],
+     "col": [
+      "built by",
+      "written by",
+      "by hand"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show someone or something is near a place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Sit by the window, please.",
+      "Our house is by the river."
+     ],
+     "col": [
+      "by the window",
+      "by the river"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show a method of travel or sending something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We travel by bus every day.",
+      "Send the form by email today."
+     ],
+     "col": [
+      "by bus",
+      "by email"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to show the latest time something must happen",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Please finish the work by Friday.",
+      "We must leave by noon tomorrow."
+     ],
+     "col": [
+      "by Friday",
+      "by noon"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 5,
+     "def": "used to say someone is alone or does something without help",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "She lives by herself in town.",
+      "He fixed the bike by himself."
+     ],
+     "col": [
+      "by herself",
+      "by himself"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "will#v": {
+   "fam": [
+    "willing (adj)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used with another verb to talk about the future",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I will call you tomorrow.",
+      "It will be cold tonight."
+     ],
+     "col": [
+      "will call",
+      "will be cold",
+      "will help"
+     ],
+     "pat": [
+      "will do"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to offer help or decide something at the moment",
+     "lvl": "A2",
+     "reg": "spoken",
+     "ex": [
+      "I will carry that bag for you.",
+      "We will wait here for you."
+     ],
+     "col": [
+      "will carry",
+      "will wait"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to ask someone politely to do something",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "Will you open the window, please?",
+      "Will you help me with this box?"
+     ],
+     "col": [
+      "will you open",
+      "will you help"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "or#conj": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to join choices or alternatives",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Would you like tea or coffee?",
+      "We can walk or take a bus."
+     ],
+     "col": [
+      "tea or coffee",
+      "walk or take",
+      "or else"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to warn what will happen if something is not done",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Hurry up, or we will be late.",
+      "Study hard, or you may fail."
+     ],
+     "col": [
+      "or we will be late",
+      "or you may fail"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used after a number to show an approximate amount",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "There were twenty or so people there.",
+      "It costs ten pounds or so."
+     ],
+     "col": [
+      "twenty or so",
+      "ten pounds or so"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "say#v": {
+   "fam": [
+    "saying (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to speak words or tell someone something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "What did she say to you?",
+      "He said hello and smiled."
+     ],
+     "col": [
+      "said hello",
+      "say thank you",
+      "say sorry"
+     ],
+     "pat": [
+      "say sth",
+      "say that"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to give information in writing, signs or numbers",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "The sign says no parking here.",
+      "The clock says it is late."
+     ],
+     "col": [
+      "sign says",
+      "clock says"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to suggest an example or suppose something for discussion",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "Say we leave at seven tomorrow.",
+      "Say you win; what happens next?"
+     ],
+     "col": [
+      "say we leave",
+      "say you win"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "so#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "for that reason, or as a result",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "It rained, so we stayed home.",
+      "He was tired, so he slept early."
+     ],
+     "col": [
+      "so we stayed",
+      "so he slept",
+      "so that"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "very, or to such a great degree",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The soup is so hot.",
+      "Thank you so much for helping."
+     ],
+     "col": [
+      "so hot",
+      "so much"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to agree that something is also true for you",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "She likes tea, and so do I.",
+      "He was late, and so was I."
+     ],
+     "col": [
+      "so do I",
+      "so was I"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "all#det": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for the whole number or amount of something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "All the tickets are sold.",
+      "All my friends came to dinner."
+     ],
+     "col": [
+      "all the tickets",
+      "all my friends",
+      "all day"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to mean every person or thing of a kind",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "All children need love and care.",
+      "All roads lead to the town."
+     ],
+     "col": [
+      "all children",
+      "all roads"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to say something is the only thing",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "All I want is some rest.",
+      "All she said was goodbye."
+     ],
+     "col": [
+      "all I want",
+      "all she said"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "if#conj": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to say something may happen depending on another thing",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "If it rains, we stay home.",
+      "Call me if you need help."
+     ],
+     "col": [
+      "if it rains",
+      "if you need help",
+      "if possible"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used after ask, know or wonder to mean whether",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Ask him if he is ready.",
+      "I wonder if she likes tea."
+     ],
+     "col": [
+      "if he is ready",
+      "if she likes tea"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to wish something were different",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "If only I had more time.",
+      "If only she were here now."
+     ],
+     "col": [
+      "if only I",
+      "if only she"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "one#num": {
+   "fam": [
+    "first (adj)",
+    "once (adv)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "the number 1, or a single person or thing",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I have one brother and one sister.",
+      "Only one student was absent today."
+     ],
+     "col": [
+      "one brother",
+      "one student",
+      "one day"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to mean a single member of a group",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "She is one of my friends.",
+      "One of the cups is broken."
+     ],
+     "col": [
+      "one of my friends",
+      "one of the cups"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "would#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to ask politely or say what someone wants",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I would like a cup of tea.",
+      "Would you open the door, please?"
+     ],
+     "col": [
+      "would like",
+      "would you open",
+      "would you mind"
+     ],
+     "pat": [
+      "would like to do"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to talk about imaginary or unreal situations",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I would travel if I had money.",
+      "She would help if she could."
+     ],
+     "col": [
+      "would travel",
+      "would help"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to talk about regular actions in the past",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Every summer, we would visit our grandparents.",
+      "He would read before bed every night."
+     ],
+     "col": [
+      "would visit",
+      "would read"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used as the past form when reporting future plans",
+     "lvl": "B2",
+     "reg": "neutral",
+     "ex": [
+      "She said she would call me later.",
+      "He promised he would finish the work."
+     ],
+     "col": [
+      "would call",
+      "would finish"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "about#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show the subject of something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This book is about animals.",
+      "Tell me about your trip."
+     ],
+     "col": [
+      "about animals",
+      "about your trip",
+      "about school"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show an approximate number, time or amount",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We waited about an hour.",
+      "There were about twenty people there."
+     ],
+     "col": [
+      "about an hour",
+      "about twenty"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show movement or position in different parts of a place",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Children were running about the garden.",
+      "Papers lay about the room everywhere."
+     ],
+     "col": [
+      "about the garden",
+      "about the room"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used after adjectives to show feelings towards something",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "She is worried about the exam.",
+      "He is happy about the result."
+     ],
+     "col": [
+      "worried about",
+      "happy about"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "can#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to say someone is able to do something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She can swim very well.",
+      "Can you speak English?"
+     ],
+     "col": [
+      "can swim",
+      "can speak",
+      "can help"
+     ],
+     "pat": [
+      "can do sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to ask for or give permission",
+     "lvl": "A1",
+     "reg": "spoken",
+     "ex": [
+      "Can I sit here, please?",
+      "You can go home now."
+     ],
+     "col": [
+      "can I sit",
+      "can go home"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to say something is possible or sometimes happens",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "It can be cold here in winter.",
+      "Mistakes can happen to anyone."
+     ],
+     "col": [
+      "can be cold",
+      "can happen"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "which#pron": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to ask about a choice between things",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Which bus goes to the airport?",
+      "Which colour do you like best?"
+     ],
+     "col": [
+      "which bus",
+      "which colour",
+      "which one"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to add information about a thing just mentioned",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "The book, which I bought yesterday, is great.",
+      "She lives in a house which is old."
+     ],
+     "col": [
+      "which I bought",
+      "which is old"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "there#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "in, at or to that place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Put the bag over there.",
+      "We went there last summer."
+     ],
+     "col": [
+      "over there",
+      "went there",
+      "there is"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to say that something exists or is present",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "There is a park near here.",
+      "There are many shops in town."
+     ],
+     "col": [
+      "there is a park",
+      "there are many shops"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to comfort someone or show satisfaction",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "There, there, do not cry now.",
+      "There! I told you it would work."
+     ],
+     "col": [
+      "there there",
+      "there I told you"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "know#v": {
+   "fam": [
+    "knowledge (n)",
+    "known (adj)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to have information or facts in your mind",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I know the answer now.",
+      "Do you know her name?"
+     ],
+     "col": [
+      "know the answer",
+      "know her name",
+      "know how to"
+     ],
+     "pat": [
+      "know sth",
+      "know that"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to be familiar with a person, place or subject",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I know this town very well.",
+      "She knows many people here."
+     ],
+     "col": [
+      "know this town",
+      "knows many people"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to understand or be certain about something",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I know how you feel today.",
+      "He knew the plan would fail."
+     ],
+     "col": [
+      "know how you feel",
+      "knew the plan"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "more#adv": {
+   "fam": [
+    "most (adv)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "a greater amount, number or degree of something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We need more time today.",
+      "Please give me more water."
+     ],
+     "col": [
+      "more time",
+      "more water",
+      "more than"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used before adjectives to form comparisons",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This bag is more expensive.",
+      "She is more careful than me."
+     ],
+     "col": [
+      "more expensive",
+      "more careful"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to say something happens again or in addition",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Tell me more about your trip.",
+      "I cannot wait any more."
+     ],
+     "col": [
+      "tell me more",
+      "any more"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "get#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to receive, obtain or buy something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I got a letter yesterday.",
+      "Where did you get that coat?"
+     ],
+     "col": [
+      "got a letter",
+      "get that coat",
+      "get a job"
+     ],
+     "pat": [
+      "get sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to become different in some way",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "It is getting cold outside.",
+      "He got tired after work."
+     ],
+     "col": [
+      "getting cold",
+      "got tired"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to arrive at a place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We got home late last night.",
+      "What time did you get here?"
+     ],
+     "col": [
+      "got home",
+      "get here"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to go and bring someone or something back",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Please get me a glass of water.",
+      "She went to get the children."
+     ],
+     "col": [
+      "get me a glass",
+      "get the children"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 5,
+     "def": "to understand something, especially a joke or explanation",
+     "lvl": "B1",
+     "reg": "informal",
+     "ex": [
+      "I do not get this joke.",
+      "Do you get what I mean?"
+     ],
+     "col": [
+      "get this joke",
+      "get what I mean"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "who#pron": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to ask about a person's name or identity",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Who is that woman over there?",
+      "Who called you last night?"
+     ],
+     "col": [
+      "who is that",
+      "who called you",
+      "who knows"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to add information about a person just mentioned",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "The girl who won is my sister.",
+      "I know a man who speaks French."
+     ],
+     "col": [
+      "who won",
+      "who speaks French"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "like#v": {
+   "fam": [
+    "dislike (v)",
+    "liking (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to enjoy something or think it is pleasant",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I like reading in bed.",
+      "She likes hot tea with milk."
+     ],
+     "col": [
+      "like reading",
+      "likes hot tea",
+      "like music"
+     ],
+     "pat": [
+      "like sth",
+      "like doing sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used with would to say what someone wants",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I would like some water, please.",
+      "Would you like to sit down?"
+     ],
+     "col": [
+      "would like some water",
+      "would like to sit"
+     ],
+     "pat": [
+      "would like sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to choose to do something regularly because it feels right",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I like to check my bag twice.",
+      "She likes to arrive early for meetings."
+     ],
+     "col": [
+      "like to check",
+      "likes to arrive"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "when#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to ask about the time or day",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "When does the train leave?",
+      "When is your birthday party?"
+     ],
+     "col": [
+      "when does",
+      "when is your birthday",
+      "when will you"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to refer to a time at which something happens",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I remember when we first met.",
+      "That was when I lived abroad."
+     ],
+     "col": [
+      "when we first met",
+      "when I lived abroad"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "think#v": {
+   "fam": [
+    "thought (n)",
+    "thinker (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to believe something or have an opinion",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I think this plan is good.",
+      "She thinks he is kind."
+     ],
+     "col": [
+      "think this plan",
+      "thinks he is kind",
+      "think so"
+     ],
+     "pat": [
+      "think that"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to use your mind to consider ideas or problems",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Think carefully before you answer.",
+      "I need time to think."
+     ],
+     "col": [
+      "think carefully",
+      "time to think"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to consider doing something or plan it",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "We are thinking of moving house.",
+      "I thought about calling her yesterday."
+     ],
+     "col": [
+      "thinking of moving",
+      "thought about calling"
+     ],
+     "pat": [
+      "think of doing sth"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "make#v": {
+   "fam": [
+    "maker (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to create or produce something by working",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She made a cake for us.",
+      "This factory makes shoes and bags."
+     ],
+     "col": [
+      "made a cake",
+      "makes shoes",
+      "make a list"
+     ],
+     "pat": [
+      "make sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to cause someone or something to be or do something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "The news made her very happy.",
+      "Do not make me laugh now."
+     ],
+     "col": [
+      "made her happy",
+      "make me laugh"
+     ],
+     "pat": [
+      "make sb do sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to earn money from work or business",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "He makes a good living now.",
+      "She made money selling old books."
+     ],
+     "col": [
+      "makes a good living",
+      "made money"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to arrive in time or succeed in reaching a place",
+     "lvl": "B2",
+     "reg": "neutral",
+     "ex": [
+      "We made it to the station on time.",
+      "Can you make it to dinner tonight?"
+     ],
+     "col": [
+      "made it",
+      "make it to dinner"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "time#n": {
+   "fam": [
+    "timely (adj)",
+    "timer (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "the thing measured in minutes, hours, days and years",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "What time is it now?",
+      "Time passes quickly when you are happy."
+     ],
+     "col": [
+      "what time",
+      "time passes",
+      "free time"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "a particular occasion when something happens",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We had a good time yesterday.",
+      "Next time, call me earlier."
+     ],
+     "col": [
+      "a good time",
+      "next time"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "a period available for doing something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I have no time to cook today.",
+      "Take your time and rest well."
+     ],
+     "col": [
+      "no time to cook",
+      "take your time"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "a period in history or in someone's life",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "In old times, people travelled by horse.",
+      "Those were hard times for farmers."
+     ],
+     "col": [
+      "old times",
+      "hard times"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "see#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to notice something using your eyes",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Can you see the mountains?",
+      "I saw a bird in the tree."
+     ],
+     "col": [
+      "see the mountains",
+      "saw a bird",
+      "see clearly"
+     ],
+     "pat": [
+      "see sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to watch a film, play or television programme",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We saw a film last night.",
+      "Did you see the news today?"
+     ],
+     "col": [
+      "saw a film",
+      "see the news"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to understand something after thinking about it",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I see what you mean now.",
+      "Do you see the problem here?"
+     ],
+     "col": [
+      "see what you mean",
+      "see the problem"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to meet or visit someone",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I will see you tomorrow morning.",
+      "She went to see a doctor."
+     ],
+     "col": [
+      "see you tomorrow",
+      "see a doctor"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "what#pron": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to ask for information about something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "What is your favourite subject?",
+      "What did you buy yesterday?"
+     ],
+     "col": [
+      "what is your",
+      "what did you buy",
+      "what time"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to mean the thing or things that",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I know what you want now.",
+      "Tell me what happened last night."
+     ],
+     "col": [
+      "what you want",
+      "what happened"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show surprise or strong feeling about something",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "What a beautiful day it is!",
+      "What a surprise to see you!"
+     ],
+     "col": [
+      "what a beautiful day",
+      "what a surprise"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "up#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "towards a higher place or position",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Prices have gone up again.",
+      "She looked up at the sky."
+     ],
+     "col": [
+      "gone up",
+      "looked up",
+      "stand up"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "out of bed, or not sleeping",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I get up early every day.",
+      "Are the children up yet?"
+     ],
+     "col": [
+      "get up early",
+      "children up"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show something is finished or used completely",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Eat up your soup, please.",
+      "She used up all the milk."
+     ],
+     "col": [
+      "eat up",
+      "used up"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to ask or say what is happening",
+     "lvl": "B2",
+     "reg": "informal",
+     "ex": [
+      "What is up with him today?",
+      "Something strange is up here."
+     ],
+     "col": [
+      "what is up",
+      "something is up"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "some#det": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for an amount or number not stated exactly",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Some people prefer to work at night.",
+      "I need some water, please."
+     ],
+     "col": [
+      "some people",
+      "some water",
+      "some time"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used for a particular person or thing not named",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Some man called you this morning.",
+      "She lives in some small village."
+     ],
+     "col": [
+      "some man",
+      "some small village"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used before a number to mean approximately",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Some twenty students joined the trip.",
+      "It took some three hours to finish."
+     ],
+     "col": [
+      "some twenty students",
+      "some three hours"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to say something is impressive or notable",
+     "lvl": "B2",
+     "reg": "informal",
+     "ex": [
+      "That was some party last night!",
+      "She is some singer, believe me."
+     ],
+     "col": [
+      "some party",
+      "some singer"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "other#adj": {
+   "fam": [
+    "otherwise (adv)",
+    "other (pron)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "different from the one already mentioned, or additional",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Some students walk; other students take buses.",
+      "Do you have any other questions?"
+     ],
+     "col": [
+      "other students",
+      "other questions",
+      "other day"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "the second of two people or things",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Hold the bag in your other hand.",
+      "Cross to the other side carefully."
+     ],
+     "col": [
+      "other hand",
+      "other side"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "out#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "away from the inside of a place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She went out to buy bread.",
+      "The cat ran out quickly."
+     ],
+     "col": [
+      "went out",
+      "ran out",
+      "go out"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "away from home or work, especially for pleasure",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "We ate out last night.",
+      "Is your brother out today?"
+     ],
+     "col": [
+      "ate out",
+      "brother out"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "available for people to buy, see or use",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Her new book is out now.",
+      "The results came out yesterday."
+     ],
+     "col": [
+      "book is out",
+      "came out"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "no longer burning or shining",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "The fire went out slowly.",
+      "All the lights are out."
+     ],
+     "col": [
+      "fire went out",
+      "lights are out"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "good#adj": {
+   "fam": [
+    "goodness (n)",
+    "goods (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "of high quality, or pleasant and enjoyable",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This is a good book.",
+      "We had a good meal together."
+     ],
+     "col": [
+      "good book",
+      "good meal",
+      "good idea"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "able to do something well",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She is good at maths.",
+      "He is a good driver."
+     ],
+     "col": [
+      "good at maths",
+      "good driver"
+     ],
+     "pat": [
+      "good at doing sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "kind and helpful to other people",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "He is a good friend.",
+      "She did a good deed today."
+     ],
+     "col": [
+      "good friend",
+      "good deed"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "healthy, fine or satisfactory in answer to questions",
+     "lvl": "A2",
+     "reg": "spoken",
+     "ex": [
+      "I feel good today, thanks.",
+      "Are we good for tomorrow?"
+     ],
+     "col": [
+      "feel good",
+      "are we good"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 5,
+     "def": "suitable or helpful for a purpose or health",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Vegetables are good for you.",
+      "This is good for cleaning glass."
+     ],
+     "col": [
+      "good for you",
+      "good for cleaning"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "people#n": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "human beings in general, or more than one person",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Many people use buses here.",
+      "People are waiting outside the shop."
+     ],
+     "col": [
+      "many people",
+      "people are waiting",
+      "young people"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "the citizens of a country or members of a group",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "The island people welcome visitors warmly.",
+      "A proud people, they kept their language."
+     ],
+     "col": [
+      "island people",
+      "proud people"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "a person's parents or close family members",
+     "lvl": "B2",
+     "reg": "informal",
+     "ex": [
+      "My people live in the countryside.",
+      "Her people came for the wedding."
+     ],
+     "col": [
+      "my people",
+      "her people"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "year#n": {
+   "fam": [
+    "yearly (adj)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "a period of twelve months, or from January to December",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We moved here last year.",
+      "This year has been very busy."
+     ],
+     "col": [
+      "last year",
+      "this year",
+      "every year"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "a period of twelve months in someone's age",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She is ten years old.",
+      "He retired at sixty years of age."
+     ],
+     "col": [
+      "ten years old",
+      "years of age"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "a level or stage in a school course",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "She is in her final year.",
+      "First year students live here."
+     ],
+     "col": [
+      "final year",
+      "first year students"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "take#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to pick something up and carry or move it",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Take your umbrella with you.",
+      "She took the book home."
+     ],
+     "col": [
+      "take your umbrella",
+      "took the book",
+      "take a photo"
+     ],
+     "pat": [
+      "take sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to travel by bus, train, plane or other transport",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We take a bus to school.",
+      "She took a taxi home."
+     ],
+     "col": [
+      "take a bus",
+      "took a taxi"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to need a certain amount of time",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "The trip takes two hours.",
+      "It took ages to finish."
+     ],
+     "col": [
+      "takes two hours",
+      "took ages"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to accept or receive something offered",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Do you take credit cards here?",
+      "She took the job happily."
+     ],
+     "col": [
+      "take credit cards",
+      "took the job"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 5,
+     "def": "to eat or drink medicine regularly",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Take this medicine after meals.",
+      "He takes vitamins every morning."
+     ],
+     "col": [
+      "take this medicine",
+      "takes vitamins"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "no#det": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to say there is not any of something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "There is no milk left.",
+      "We have no time today."
+     ],
+     "col": [
+      "no milk",
+      "no time",
+      "no problem"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used on signs to say something is not allowed",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "No parking is allowed here.",
+      "No smoking in this room."
+     ],
+     "col": [
+      "no parking",
+      "no smoking"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to emphasize that someone is not a particular thing",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "He is no fool, believe me.",
+      "She is no stranger to hard work."
+     ],
+     "col": [
+      "no fool",
+      "no stranger"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "because#conj": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to give the reason for something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I stayed home because I was ill.",
+      "She smiled because she was happy."
+     ],
+     "col": [
+      "because I was ill",
+      "because she was happy",
+      "because of"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used in short answers to give a reason",
+     "lvl": "A2",
+     "reg": "spoken",
+     "ex": [
+      "Why? Because I said so.",
+      "Just because, that is why."
+     ],
+     "col": [
+      "because I said so",
+      "just because"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "very#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to a great degree, or extremely",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The exam was very hard.",
+      "She is very kind to everyone."
+     ],
+     "col": [
+      "very hard",
+      "very kind",
+      "very much"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "just#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "only, or simply",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I just want some water.",
+      "It is just a small problem."
+     ],
+     "col": [
+      "just want",
+      "just a small problem",
+      "just now"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "a very short time ago",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She has just arrived home.",
+      "We just finished our lunch."
+     ],
+     "col": [
+      "just arrived",
+      "just finished"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "exactly, or precisely in a particular way",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "That is just what I need.",
+      "You look just like your mother."
+     ],
+     "col": [
+      "just what I need",
+      "just like"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "only by a small amount, or almost not",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "We just caught the last bus.",
+      "He just passed the exam."
+     ],
+     "col": [
+      "just caught",
+      "just passed"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "come#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to move towards a person or place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Can you come to my party?",
+      "She came home late yesterday."
+     ],
+     "col": [
+      "come to my party",
+      "came home",
+      "come here"
+     ],
+     "pat": [
+      "come to sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to arrive, or for a time or event to happen",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Spring comes after winter.",
+      "The day finally came at last."
+     ],
+     "col": [
+      "spring comes",
+      "day finally came"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to have a particular place as your origin",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "She comes from a small town.",
+      "Where do you come from?"
+     ],
+     "col": [
+      "comes from",
+      "come from"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to be available in a particular form, size or colour",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "This shirt comes in three colours.",
+      "The soup comes with fresh bread."
+     ],
+     "col": [
+      "comes in three colours",
+      "comes with fresh bread"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "could#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to say someone was able to do something in the past",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "At five, she could read well.",
+      "He could swim across the lake."
+     ],
+     "col": [
+      "could read",
+      "could swim",
+      "could help"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to say something is possible but not certain",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "It could rain later today.",
+      "That could be the answer."
+     ],
+     "col": [
+      "could rain",
+      "could be"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to ask politely for something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Could you help me, please?",
+      "Could I borrow your pen?"
+     ],
+     "col": [
+      "could you help",
+      "could I borrow"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to suggest a possible action",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "We could walk to the park.",
+      "You could try asking her."
+     ],
+     "col": [
+      "could walk",
+      "could try"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "work#v": {
+   "fam": [
+    "worker (n)",
+    "working (adj)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to do a job, especially one you are paid for",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "My father works in a bank.",
+      "She works hard every day."
+     ],
+     "col": [
+      "works in a bank",
+      "works hard",
+      "work together"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to operate or function correctly, for machines or plans",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "The lift does not work today.",
+      "This plan works very well."
+     ],
+     "col": [
+      "does not work",
+      "plan works"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to have the intended effect or result",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "The medicine worked quickly for her.",
+      "Your idea worked in the end."
+     ],
+     "col": [
+      "medicine worked",
+      "idea worked"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to spend time improving or making something",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "She is working on a new book.",
+      "We worked on the problem together."
+     ],
+     "col": [
+      "working on a book",
+      "worked on the problem"
+     ],
+     "pat": [
+      "work on sth"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "use#v": {
+   "fam": [
+    "useful (adj)",
+    "user (n)",
+    "used (adj)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to do something with a tool, method or thing for a purpose",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "You can use my laptop today.",
+      "She used a knife to cut bread."
+     ],
+     "col": [
+      "use my laptop",
+      "used a knife",
+      "use your phone"
+     ],
+     "pat": [
+      "use sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to consume an amount of something such as water or time",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "We use less water now.",
+      "This car uses a lot of fuel."
+     ],
+     "col": [
+      "use less water",
+      "uses a lot of fuel"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used with another verb for past habits or states",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I used to live near here.",
+      "She used to play tennis weekly."
+     ],
+     "col": [
+      "used to live",
+      "used to play"
+     ],
+     "pat": [
+      "used to do sth"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "than#conj": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to compare two people, things or amounts",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This phone is cheaper than that one.",
+      "She runs faster than me."
+     ],
+     "col": [
+      "cheaper than",
+      "faster than",
+      "more than"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used after rather or other to show a choice or exception",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I would walk rather than wait.",
+      "No one other than her knew."
+     ],
+     "col": [
+      "rather than",
+      "other than"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "now#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "at the present time or moment",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The shop is closed now.",
+      "I am busy now, sorry."
+     ],
+     "col": [
+      "closed now",
+      "busy now",
+      "right now"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "immediately, or without waiting any longer",
+     "lvl": "A2",
+     "reg": "spoken",
+     "ex": [
+      "Come here now, please.",
+      "Stop that noise now!"
+     ],
+     "col": [
+      "come here now",
+      "stop that noise now"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to introduce a new point or change of subject",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "Now, let us look at the map.",
+      "Now then, who wants some tea?"
+     ],
+     "col": [
+      "now let us",
+      "now then"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "then#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "after that, or next in a series of events",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We ate lunch, then walked home.",
+      "First wash, then eat your dinner."
+     ],
+     "col": [
+      "then walked home",
+      "then eat",
+      "and then"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "at that time in the past or future",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I was young then.",
+      "See you then at noon."
+     ],
+     "col": [
+      "young then",
+      "see you then"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "in that case, or as a result of that",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "If you are tired, then rest.",
+      "No ticket? Then you cannot enter."
+     ],
+     "col": [
+      "then rest",
+      "then you cannot enter"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "also#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "in addition, or as well",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She sings and also dances well.",
+      "I also want some tea."
+     ],
+     "col": [
+      "also dances",
+      "also want",
+      "also known as"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to add another point in formal writing",
+     "lvl": "B1",
+     "reg": "written",
+     "ex": [
+      "The plan is cheap; also, it is simple.",
+      "Also, remember to bring your passport."
+     ],
+     "col": [
+      "also it is simple",
+      "also remember"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "into#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show movement towards the inside of something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "He put the letters into an envelope.",
+      "She walked into the room quietly."
+     ],
+     "col": [
+      "into an envelope",
+      "into the room",
+      "into bed"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to show a change from one state to another",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Water turns into ice when frozen.",
+      "She grew into a confident woman."
+     ],
+     "col": [
+      "turns into ice",
+      "grew into"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to say someone is very interested in something",
+     "lvl": "B1",
+     "reg": "informal",
+     "ex": [
+      "He is into football these days.",
+      "She is really into photography now."
+     ],
+     "col": [
+      "into football",
+      "into photography"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "only#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "just one, or nothing more than that",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The car park is only for staff.",
+      "I have only five minutes left."
+     ],
+     "col": [
+      "only for staff",
+      "only five minutes",
+      "only just"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to introduce a reason why something cannot happen",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "I would help, only I am busy.",
+      "She likes it, only it is expensive."
+     ],
+     "col": [
+      "only I am busy",
+      "only it is expensive"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "as recently as, or not until a particular time",
+     "lvl": "B2",
+     "reg": "neutral",
+     "ex": [
+      "He arrived only yesterday evening.",
+      "She learned the truth only later."
+     ],
+     "col": [
+      "only yesterday",
+      "only later"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "look#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to turn your eyes towards something to see it",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Look at this photo, please.",
+      "She looked out of the window."
+     ],
+     "col": [
+      "look at this photo",
+      "looked out",
+      "look carefully"
+     ],
+     "pat": [
+      "look at sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to seem or appear to be something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "She looks tired this morning.",
+      "That cake looks delicious today."
+     ],
+     "col": [
+      "look tired",
+      "looks delicious"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to search for someone or something",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I am looking for my keys.",
+      "She looked for a new job."
+     ],
+     "col": [
+      "looking for my keys",
+      "looked for a job"
+     ],
+     "pat": [
+      "look for sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to face a particular direction, for rooms or buildings",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Our room looks over the sea.",
+      "The house looks towards the hills."
+     ],
+     "col": [
+      "looks over the sea",
+      "looks towards the hills"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "want#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to wish for something or wish to do something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I want to improve my English.",
+      "She wants a new bicycle."
+     ],
+     "col": [
+      "want to improve",
+      "wants a new bicycle",
+      "want some water"
+     ],
+     "pat": [
+      "want sth",
+      "want to do sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to need something, or need to be done",
+     "lvl": "B1",
+     "reg": "informal",
+     "ex": [
+      "This room wants cleaning badly.",
+      "You want to be careful here."
+     ],
+     "col": [
+      "wants cleaning",
+      "want to be careful"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "give#v": {
+   "fam": [
+    "giver (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to hand something to someone or let them have it",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Please give this book to her.",
+      "He gave me a present yesterday."
+     ],
+     "col": [
+      "give this book",
+      "gave me a present",
+      "give help"
+     ],
+     "pat": [
+      "give sth to sb",
+      "give sb sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to provide or organize something such as a party or lesson",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "She gave a talk yesterday evening.",
+      "They give free lessons every week."
+     ],
+     "col": [
+      "gave a talk",
+      "give free lessons"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to cause someone to have a feeling or illness",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "The noise gave me a headache.",
+      "That film gave me a fright."
+     ],
+     "col": [
+      "gave me a headache",
+      "gave me a fright"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to bend or break when pressure is put on something",
+     "lvl": "B2",
+     "reg": "neutral",
+     "ex": [
+      "The ice gave under his weight.",
+      "The old bridge gave way suddenly."
+     ],
+     "col": [
+      "ice gave",
+      "gave way"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "first#adj": {
+   "fam": [
+    "firstly (adv)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "coming before all others in time, order or importance",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The first lesson starts at eight.",
+      "She was first in the race."
+     ],
+     "col": [
+      "first lesson",
+      "first in the race",
+      "first name"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "earliest, or the original one of its kind",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "This is my first visit here.",
+      "He wrote his first book young."
+     ],
+     "col": [
+      "first visit",
+      "first book"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "most important, or considered before anything else",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Safety is our first concern here.",
+      "Her first duty is to patients."
+     ],
+     "col": [
+      "first concern",
+      "first duty"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "new#adj": {
+   "fam": [
+    "newly (adv)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "recently made, bought, built or discovered",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Our school has a new library.",
+      "She bought a new coat yesterday."
+     ],
+     "col": [
+      "new library",
+      "new coat",
+      "new job"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "different from before, or replacing an earlier one",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We need a new plan now.",
+      "He started a new life abroad."
+     ],
+     "col": [
+      "new plan",
+      "new life"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "not known or experienced before",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I am new to this town.",
+      "This is a new feeling for me."
+     ],
+     "col": [
+      "new to this town",
+      "new feeling"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "way#n": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "a method or manner of doing something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "What is the best way to learn?",
+      "She found a way to help."
+     ],
+     "col": [
+      "best way",
+      "way to help",
+      "way of life"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "a route or path to a place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Can you show me the way home?",
+      "We lost our way in town."
+     ],
+     "col": [
+      "way home",
+      "lost our way"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "a distance, or a particular direction",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "The shop is a long way away.",
+      "Look this way, please."
+     ],
+     "col": [
+      "long way away",
+      "this way"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "a typical manner of behaving, or a custom",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "She has a kind way with children.",
+      "Old ways are changing fast here."
+     ],
+     "col": [
+      "kind way",
+      "old ways"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "find#v": {
+   "fam": [
+    "finding (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to discover something by looking or searching for it",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I cannot find my glasses anywhere.",
+      "She found her keys under the chair."
+     ],
+     "col": [
+      "find my glasses",
+      "found her keys",
+      "find a job"
+     ],
+     "pat": [
+      "find sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to get something you need or want",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "We need to find a bigger house.",
+      "He found work in a hotel."
+     ],
+     "col": [
+      "find a bigger house",
+      "found work"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to think or feel that something is a particular way",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I find this book very interesting.",
+      "She found the exam quite hard."
+     ],
+     "col": [
+      "find this book interesting",
+      "found the exam hard"
+     ],
+     "pat": [
+      "find sth adj"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "to learn a fact by study or experience",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "We found that the door was open.",
+      "She found out the truth later."
+     ],
+     "col": [
+      "found that",
+      "found out the truth"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "over#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "above something, without touching it",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "A plane flew over our house.",
+      "She put a blanket over him."
+     ],
+     "col": [
+      "over our house",
+      "blanket over him",
+      "over the river"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "from one side of something to the other",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We walked over the bridge slowly.",
+      "He climbed over the wall easily."
+     ],
+     "col": [
+      "over the bridge",
+      "over the wall"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "more than a particular number or amount",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Over fifty people came to dinner.",
+      "She waited over an hour yesterday."
+     ],
+     "col": [
+      "over fifty people",
+      "over an hour"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "during a period of time",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "We talked over dinner last night.",
+      "Sales rose over the summer months."
+     ],
+     "col": [
+      "over dinner",
+      "over the summer"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 5,
+     "def": "about a subject, especially when arguing or worrying",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "They argued over money again.",
+      "Do not worry over small things."
+     ],
+     "col": [
+      "argued over money",
+      "worry over"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "any#det": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used in questions and negatives for an amount not stated",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Do you have any questions?",
+      "We do not have any milk."
+     ],
+     "col": [
+      "any questions",
+      "any milk",
+      "any time"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to mean whichever one, with no choice mattering",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Take any book you like.",
+      "Any day next week suits me."
+     ],
+     "col": [
+      "any book",
+      "any day"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "after#prep": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "later than a particular time or event",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We walk after dinner every day.",
+      "She called after the meeting ended."
+     ],
+     "col": [
+      "after dinner",
+      "after the meeting",
+      "after school"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "behind someone, or following them in order",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "The dog ran after the cat.",
+      "Your name comes after mine here."
+     ],
+     "col": [
+      "ran after the cat",
+      "comes after mine"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "in spite of something that happened earlier",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "After all her work, she failed.",
+      "After everything, he still smiled warmly."
+     ],
+     "col": [
+      "after all her work",
+      "after everything"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "used to say a name comes from another person",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "She was named after her grandmother.",
+      "The street is named after a poet."
+     ],
+     "col": [
+      "named after her grandmother",
+      "named after a poet"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "day#n": {
+   "fam": [
+    "daily (adj)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "a period of twenty-four hours, or a particular date",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I drink water every day.",
+      "What day is it today?"
+     ],
+     "col": [
+      "every day",
+      "what day",
+      "one day"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "the part of a twenty-four-hour period when it is light",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "We work during the day here.",
+      "The baby sleeps all day long."
+     ],
+     "col": [
+      "during the day",
+      "all day"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "a period in the past or in someone's life",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "In those days, travel was slow.",
+      "His best days are behind him."
+     ],
+     "col": [
+      "those days",
+      "best days"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "where#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to ask about the place or position of something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Where did you buy that jacket?",
+      "Where is the nearest station?"
+     ],
+     "col": [
+      "where did you buy",
+      "where is the station",
+      "where are you"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to refer to a place in which something happens",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "This is where I grew up.",
+      "Stay where you are, please."
+     ],
+     "col": [
+      "where I grew up",
+      "where you are"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "thing#n": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "an object that you do not need to name exactly",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "What is that thing on the table?",
+      "Put your things in this bag."
+     ],
+     "col": [
+      "that thing",
+      "your things",
+      "one thing"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "a fact, idea, action or event",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "The first thing is to rest.",
+      "Tell me one thing honestly."
+     ],
+     "col": [
+      "first thing",
+      "one thing honestly"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used for what is correct, suitable or fashionable",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "You did the right thing today.",
+      "Kindness is the thing that matters."
+     ],
+     "col": [
+      "right thing",
+      "thing that matters"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "most#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used before adjectives to form the superlative degree",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This is the most beautiful garden.",
+      "She is the most careful driver."
+     ],
+     "col": [
+      "most beautiful",
+      "most careful",
+      "most important"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "more than anything else",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I like spring most of all.",
+      "What matters most is honesty."
+     ],
+     "col": [
+      "most of all",
+      "matters most"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "very, used before adjectives in formal language",
+     "lvl": "B2",
+     "reg": "formal",
+     "ex": [
+      "We were most grateful for help.",
+      "That is most kind of you."
+     ],
+     "col": [
+      "most grateful",
+      "most kind"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "should#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to give advice or say what is right",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "You should see a doctor soon.",
+      "We should leave early tomorrow."
+     ],
+     "col": [
+      "should see a doctor",
+      "should leave early"
+     ],
+     "pat": [
+      "should do sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to say something is expected or likely",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "The train should arrive at noon.",
+      "She should be home by now."
+     ],
+     "col": [
+      "should arrive",
+      "should be home"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used in formal offers or requests",
+     "lvl": "B2",
+     "reg": "formal",
+     "ex": [
+      "Should you need help, call me.",
+      "I should like to thank everyone."
+     ],
+     "col": [
+      "should you need help",
+      "should like to thank"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "need#v": {
+   "fam": [
+    "need (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to require something because it is necessary or important",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I need a new charger today.",
+      "Plants need water and light."
+     ],
+     "col": [
+      "need a new charger",
+      "need water",
+      "need help"
+     ],
+     "pat": [
+      "need sth",
+      "need to do sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to say it is necessary to do something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "You need to rest more often.",
+      "We need not hurry today."
+     ],
+     "col": [
+      "need to rest",
+      "need not hurry"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to require cleaning, repair or attention",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "This car needs washing badly.",
+      "Your hair needs cutting soon."
+     ],
+     "col": [
+      "needs washing",
+      "needs cutting"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "right#adj": {
+   "fam": [
+    "rightly (adv)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "correct or true, or morally good",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "You are right about that.",
+      "That is the right answer."
+     ],
+     "col": [
+      "right about that",
+      "right answer",
+      "right thing"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "on or towards the side opposite the left",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "My right hand hurts today.",
+      "She sat on my right side."
+     ],
+     "col": [
+      "right hand",
+      "right side"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "suitable or correct for a particular purpose",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "He is the right person for this job.",
+      "This is not the right time."
+     ],
+     "col": [
+      "right person",
+      "right time"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "in a satisfactory or healthy condition",
+     "lvl": "B2",
+     "reg": "neutral",
+     "ex": [
+      "Something is not right with him.",
+      "Are you all right today?"
+     ],
+     "col": [
+      "not right with him",
+      "all right"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "how#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to ask in what way something happens or is done",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "How do you spell your surname?",
+      "How did she make this cake?"
+     ],
+     "col": [
+      "how do you spell",
+      "how did she make",
+      "how are you"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to ask about amount, age, size or degree",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "How old is your brother?",
+      "How much water do we need?"
+     ],
+     "col": [
+      "how old",
+      "how much water"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show surprise or strong feeling",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "How beautiful this garden looks today!",
+      "How kind of you to help!"
+     ],
+     "col": [
+      "how beautiful",
+      "how kind"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "back#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to the place where someone or something was before",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I will be back soon.",
+      "She came back home yesterday."
+     ],
+     "col": [
+      "be back soon",
+      "came back home",
+      "go back"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "behind, or towards the rear of something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Stand back from the edge, please.",
+      "He sat back in his chair."
+     ],
+     "col": [
+      "stand back",
+      "sat back"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "in return, or as a reply to something",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Please call me back tonight.",
+      "She smiled back at him warmly."
+     ],
+     "col": [
+      "call me back",
+      "smiled back"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 4,
+     "def": "in the past, at an earlier time",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Back then, we lived abroad.",
+      "Think back to your childhood days."
+     ],
+     "col": [
+      "back then",
+      "think back"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "mean#v": {
+   "fam": [
+    "meaning (n)",
+    "meaningful (adj)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to have a particular meaning or represent something",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "What does this word mean?",
+      "This sign means danger ahead."
+     ],
+     "col": [
+      "word mean",
+      "sign means",
+      "mean well"
+     ],
+     "pat": [
+      "mean sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to intend to say or do something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I did not mean to hurt you.",
+      "She means to leave tomorrow morning."
+     ],
+     "col": [
+      "mean to hurt you",
+      "means to leave"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to have something as a result or importance",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "This job means a lot to her.",
+      "Missing the bus means waiting an hour."
+     ],
+     "col": [
+      "means a lot",
+      "means waiting"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "even#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to show something is surprising or unexpected",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Even the river froze that winter.",
+      "She did not even say hello."
+     ],
+     "col": [
+      "even the river",
+      "not even say hello",
+      "even now"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used before comparatives to emphasize a difference",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Today is even colder than yesterday.",
+      "He runs even faster now."
+     ],
+     "col": [
+      "even colder",
+      "even faster"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to say something happens despite a condition",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Even if it rains, we go.",
+      "Even though she was tired, she worked."
+     ],
+     "col": [
+      "even if it rains",
+      "even though she was tired"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "may#v": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to say something is possible but not certain",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "It may rain later today.",
+      "She may come to dinner tonight."
+     ],
+     "col": [
+      "may rain",
+      "may come",
+      "may be"
+     ],
+     "pat": [
+      "may do sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to ask for or give permission politely",
+     "lvl": "B1",
+     "reg": "formal",
+     "ex": [
+      "May I sit here, please?",
+      "You may leave when you finish."
+     ],
+     "col": [
+      "may I sit",
+      "may leave"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to express a wish or hope",
+     "lvl": "B2",
+     "reg": "formal",
+     "ex": [
+      "May you live long and happily.",
+      "May your journey be safe always."
+     ],
+     "col": [
+      "may you live",
+      "may your journey"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "here#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "in, at or to this place",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Please wait here for me.",
+      "She lives here with her family."
+     ],
+     "col": [
+      "wait here",
+      "lives here",
+      "come here"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "present, or having arrived at a place",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Your taxi is here now.",
+      "Is everyone here for class?"
+     ],
+     "col": [
+      "taxi is here",
+      "everyone here"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used when giving something to someone",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "Here is your coat, take it.",
+      "Here you are, your ticket."
+     ],
+     "col": [
+      "here is your coat",
+      "here you are"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "many#det": {
+   "fam": [
+    "more (det)",
+    "most (det)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used for a large number of people or things",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "How many languages do you speak?",
+      "Many students joined the club today."
+     ],
+     "col": [
+      "how many languages",
+      "many students",
+      "many people"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to mean a large number from a group",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Many of my friends live abroad.",
+      "Many of the shops were closed."
+     ],
+     "col": [
+      "many of my friends",
+      "many of the shops"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "such#det": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "used to refer to a kind or type already mentioned",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "I have never seen such beauty.",
+      "Such weather is rare in spring."
+     ],
+     "col": [
+      "such beauty",
+      "such weather",
+      "such as"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "used to emphasize a quality or degree",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "It was such a lovely day.",
+      "She is such a kind person."
+     ],
+     "col": [
+      "such a lovely day",
+      "such a kind person"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used before examples of a type",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "Fruits such as apples are healthy.",
+      "Cities such as this grow fast."
+     ],
+     "col": [
+      "such as apples",
+      "such as this"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "last#adj": {
+   "fam": [
+    "lastly (adv)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "coming after all others in time or order",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "This is the last lesson today.",
+      "She was last in the race."
+     ],
+     "col": [
+      "last lesson",
+      "last in the race",
+      "last night"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "most recent, or the one just before now",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I saw her last week.",
+      "We travelled last summer together."
+     ],
+     "col": [
+      "last week",
+      "last summer"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "the only one that remains",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "This is our last chance today.",
+      "He ate the last piece of cake."
+     ],
+     "col": [
+      "last chance",
+      "last piece"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "child#n": {
+   "fam": [
+    "childhood (n)",
+    "childish (adj)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "a young person who is not yet an adult",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Every child needs love and care.",
+      "The child is playing outside now."
+     ],
+     "col": [
+      "every child",
+      "child is playing",
+      "young child"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "someone's son or daughter of any age",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "She has one child at university.",
+      "Their child lives abroad now."
+     ],
+     "col": [
+      "one child",
+      "their child"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "tell#v": {
+   "fam": [
+    "teller (n)"
+   ],
+   "senses": [
+    {
+     "n": 1,
+     "def": "to say something to someone, giving information",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "Can you tell me the way?",
+      "She told us a funny story."
+     ],
+     "col": [
+      "tell me the way",
+      "told us a story",
+      "tell the truth"
+     ],
+     "pat": [
+      "tell sb sth",
+      "tell sb that"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "to order or advise someone to do something",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Tell him to wait outside, please.",
+      "The doctor told her to rest."
+     ],
+     "col": [
+      "tell him to wait",
+      "told her to rest"
+     ],
+     "pat": [
+      "tell sb to do sth"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "to know or recognize something from signs",
+     "lvl": "B1",
+     "reg": "neutral",
+     "ex": [
+      "I can tell she is tired.",
+      "You can tell by his smile."
+     ],
+     "col": [
+      "can tell she is tired",
+      "tell by his smile"
+     ],
+     "src": "muse"
+    }
+   ]
+  },
+  "really#adv": {
+   "fam": [],
+   "senses": [
+    {
+     "n": 1,
+     "def": "very, or to a great degree",
+     "lvl": "A1",
+     "reg": "neutral",
+     "ex": [
+      "I really enjoyed the concert yesterday.",
+      "She is really kind to everyone."
+     ],
+     "col": [
+      "really enjoyed",
+      "really kind",
+      "really good"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 2,
+     "def": "truly, or in fact",
+     "lvl": "A2",
+     "reg": "neutral",
+     "ex": [
+      "Do you really live here alone?",
+      "He really did call you yesterday."
+     ],
+     "col": [
+      "really live here",
+      "really did call"
+     ],
+     "src": "muse"
+    },
+    {
+     "n": 3,
+     "def": "used to show surprise, interest or disbelief",
+     "lvl": "B1",
+     "reg": "spoken",
+     "ex": [
+      "Really? That is wonderful news today!",
+      "Oh really, tell me more please."
+     ],
+     "col": [
+      "really that is wonderful",
+      "oh really"
+     ],
+     "src": "muse"
+    }
+   ]
+  }
+ }
+}
