@@ -224,6 +224,6 @@
     confidence: ['js/i18n/en/confidence.js', 'cpack/confidence/data.js', 'js/speech-session.js', 'js/confidence.js'], // 🔥 Nhịp buổi học: chuỗi đúng liền, lỗi chính tả nhỏ, Giải thích, thẻ số liệu cuối lượt, tạm tắt nghe/nói, chế độ khó
   };
   // 👩‍🏫 Gói có màn hiện giáo viên (Chars.*, ST.tStill/tFace) hoặc đọc cờ TPhoto → ảnh Emma/James nạp TRƯỚC mã của màn. Thêm màn mới → thêm tên gói vào đây (cổng scripts/test/tphoto.mjs đỏ nếu quên). Lõi ux1 không cần: giáo viên của ux1.js chỉ ở Hôm nay = luôn kèm u1home
-  const TEACH = 'u1home d0 settings dayv2 espr lesson call pas goal onb welcome gend placement pathx pron vhub listenv2 readingv2 skillsv2 testsv2 mediate stories say ret remind umist ustat irvdrill diaryvid tlhub esday frday ptday koday jaday quick roleplayv2';
+  const TEACH = 'u1home hubp d0 settings dayv2 espr lesson call pas goal onb welcome gend placement pathx pron vhub listenv2 readingv2 skillsv2 testsv2 mediate stories say ret remind umist ustat irvdrill diaryvid tlhub esday frday ptday koday jaday quick roleplayv2';
   for (const k of TEACH.split(' ')) g.LK_BUNDLES[k].unshift('js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', ...(/^(lesson|call)$/.test(k) ? ['cpack/teacher/live.js'] : []));
 })(window);
