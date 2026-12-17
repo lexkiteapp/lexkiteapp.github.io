@@ -1,4 +1,4 @@
-/* 🐝 Tổ ong chữ (gói lười phv): 7 chữ quanh một chữ giữa – tìm TỪ CỦA BẠN (≥ 4 chữ, có chữ giữa, dùng lại chữ tuỳ ý). Dùng đủ 7 chữ = "ong chúa" (+3).
+/* 🐝 Tổ ong chữ (gói lười phv): 7 chữ quanh một chữ giữa – tìm TỪ CỦA BẠN (≥ 4 chữ, có chữ giữa, dùng lại chữ tùy ý). Dùng đủ 7 chữ = "ong chúa" (+3).
  * Bảng dựng từ kho người học (cùng ngày/nguồn → cùng bảng); từ hợp lệ ngoài kho (IELTS_DATA.INDEX) tính thưởng nhẹ, không chấm SRS.
  * SRS: từ ĐẾN HẠN tìm được → Good (không phạt từ bỏ sót); gợi ý = nghĩa + số chữ của một từ chưa tìm (tối đa 2) → từ đó chấm Hard.
  * Cờ: vb.flag.hive='0' / lk.cfg.v.hive='0'. Test: scripts/test/play-hive.mjs. CSS nhúng (token app), tắt chuyển động khi reduced-motion. */
