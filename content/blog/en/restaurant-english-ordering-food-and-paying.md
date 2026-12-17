@@ -233,3 +233,5 @@ Reading phrases is not the same as saying them with a waiter waiting. Open the [
 {{cta: /app/#/confidence/cafe | Practise a real restaurant conversation, out loud, before you go}}
 
 {{youtube: | Suggested video: ordering food at a restaurant in English, with a natural server dialogue}}
+
+Related reading: [English vocabulary for food and cooking](/en/blog/english-vocabulary-for-food-and-cooking/).

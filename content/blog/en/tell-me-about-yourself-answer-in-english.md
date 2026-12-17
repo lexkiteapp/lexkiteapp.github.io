@@ -192,3 +192,5 @@ Use the same formula with study, projects, volunteering, internships or part-tim
 ### Should I memorise my answer?
 
 Memorise the structure and a few key phrases rather than every word. A memorised script often sounds flat and can fall apart if you forget a line. Practise it aloud until you can say it in your own words each time.
+
+Related reading: [questions to ask at the end of an interview](/en/blog/questions-to-ask-at-the-end-of-an-interview/).
