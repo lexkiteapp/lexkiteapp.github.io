@@ -5628,13 +5628,13 @@
    "만 하자": "만 하자 bir öneri bildirebilir ya da zamansal bir ardışıklık getirebilir; burada gereken ödün anlamını değil.",
    "만 하러": "만 하러 'gidip sadece yapmak için' demektir, bir amaç bildirir ve bu cümleye uymaz.",
    "만 하려고": "만 하려고 'sadece yapmaya niyetli' demektir, 'sadece bakmak bile yeter' anlamını göstermez.",
-   "만 해야": "만 해야 'ancak yaparsan' demektir, bir koşuldur ve 'sadece ... bile' anlamını göstermez.",
    "마다": "마다 'her' demektir, bu yüzden 이름마다 'sadece isim' değil 'her isim' olurdu.",
    "처럼": "처럼 'gibi' demektir, bu yüzden 이름처럼 'sadece isim' değil 'isim gibi' anlamına gelirdi.",
    "에게": "에게 bir şey alan kişiyi işaretler, bu yüzden burada 이름 gibi bir şeyden sonra gelemez.",
    "해서": "해서 bir neden ya da araç bildirir; 'daha geçenlerde bile' demek için bitiş 해도 olmalıdır.",
    "하러": "하러 gitme fiilinden sonra bir amaç gösterir, bu yüzden burada 5년 전만 ifadesini bitiremez.",
-   "하자": "하자 bir öneri ya da zamansal ardışıklık bildirebilir; burada amaçlanan geçmiş zaman karşıtlığını değil."
+   "하자": "하자 bir öneri ya da zamansal ardışıklık bildirebilir; burada amaçlanan geçmiş zaman karşıtlığını değil.",
+   "만 하도록": "만 하도록 «sadece yapsın diye» anlamında bir amaç/sonuç ekidir; 만 해도'daki «sadece yapmak bile» anlamını vermez."
   }
  },
  "indeed-iyamalo": {
@@ -5663,22 +5663,22 @@
   "ow": {
    "먹다고 해서": "먹다 bir fiildir, bu yüzden şimdiki zaman eki sade 다고 değil 는다고 olmalıdır.",
    "먹은다고 해서": "Ünsüzle biten bir fiil şimdiki zamanda 는다고 alır, 은다고 değil.",
-   "먹는다고 하니까": "하니까 burada bir neden ya da duyulan bir haber bildirir; bu yüzden 'sırf ... diye' anlamını veremez.",
    "비싼다고 해서": "비싸다 bir sıfattır, bu yüzden fiil eki ㄴ다고 alamaz.",
    "비싸는다고 해서": "Sıfatlar 는다고 almaz; 비싸다 yalnızca 다고 해서 ekler.",
-   "비싸다고 하니까": "하니까 burada bir neden ya da duyulan bir haber bildirir; bu yüzden 'sırf ... diye' anlamını veremez.",
    "외국인라고 해서": "외국인 ünsüzle biter, bu yüzden 라고 öncesinde 이 gerekir: 이라고.",
    "외국인이다고 해서": "Bir isim 해서 öncesinde 이다고 değil (이)라고 alır.",
-   "외국인이라고 하면서": "하면서 'derken' anlamına gelir, bu yüzden bu karşıtlık cümlesine uymaz.",
    "부자이라고 해서": "부자 ünlüyle biter, bu yüzden 이 düşer ve biçim 라고 해서 olur.",
    "부자다고 해서": "Bir isim 해서 öncesinde (이)라고 gerektirir; 다고 tek başına isme eklenmez.",
-   "부자라고 해야": "해야 'ancak yaparsan' anlamına gelir, bu yüzden bu karşıtlığa uymaz.",
    "떨어졌는다고 해서": "Geçmiş zaman 었 zaten zamanı belirtir, bu yüzden ardına 는 eklenemez.",
    "떨어지다고 해서": "떨어지다'nın şimdiki zaman haber biçimi 떨어진다고'dur; kastedilen tamamlanmış olay için 떨어졌다고 해서 kullanın.",
-   "떨어졌다고 하니까": "하니까 burada bir neden ya da duyulan bir haber bildirir; bu yüzden 'sırf ... diye' anlamını veremez.",
    "어려운다고 해서": "어렵다 bir sıfattır, bu yüzden ㄴ다고 alamaz ya da ㅂ'sini bu şekilde yitiremez.",
    "어렵는다고 해서": "Sıfatlar 는다고 almaz; 어렵다 yalnızca 다고 해서 ekler.",
-   "어려워다고 해서": "다고 düz gövde 어렵'e eklenir, 어려워 biçimine değil."
+   "어려워다고 해서": "다고 düz gövde 어렵'e eklenir, 어려워 biçimine değil.",
+   "떨어졌다고 하러": "떨어졌다고 하러: 다고 sonrasındaki 하러 amaç bildirir («-mek için»), «sırf ... diye» değil; kalıp için 떨어졌다고 해서 gerekir.",
+   "먹는다고 하러": "먹는다고 하러: 다고 sonrasındaki 하러 amaç bildirir («-mek için»), «sırf ... diye» değil; kalıp için 먹는다고 해서 gerekir.",
+   "부자라고 하러": "부자라고 하러: 라고 sonrasındaki 하러 amaç bildirir («-mek için»), «sırf ... diye» değil; kalıp için 부자라고 해서 gerekir.",
+   "비싸다고 하러": "비싸다고 하러: 다고 sonrasındaki 하러 amaç bildirir («-mek için»), «sırf ... diye» değil; kalıp için 비싸다고 해서 gerekir.",
+   "외국인이라고 하러": "외국인이라고 하러: 이라고 sonrasındaki 하러 amaç bildirir («-mek için»), «sırf ... diye» değil; kalıp için 외국인이라고 해서 gerekir."
   }
  },
  "looks-eo-boida": {
@@ -5809,15 +5809,15 @@
    "기는": "-기는 isimleşmiş bir eylemi konu ya da karşıtlık olarak işaretler; tek başına karşılaştırma ölçütünü işaretlemez.",
    "는보다는": "는보다는 geçerli bir ek değildir; karşıtlık biçimi 기보다는'dır.",
    "지는": "-지는, -지 ile karşıtlık bildiren 는'yu birleştirir ve çoğunlukla olumsuzlamadan önce gelir; -기보다'nın işaretlediği karşılaştırmayı kendisi ifade etmez.",
-   "기를": "-기를 isimleşmiş bir eylemi, dilekler de dahil, nesne olarak işaretler; bir karşılaştırma ölçütünü işaretlemez.",
-   "기만": "기만 'sadece yapmak' demektir ve iki seçenek arasında bir tercih ifade etmez.",
-   "기가": "-기가 isimleşmiş bir eylemi özne olarak işaretler; kendisi tercih ya da karşılaştırma ifade etmez.",
    "다보다": "다보다 geçerli bir biçim değildir; karşılaştırma biçimi gövdeye 기보다 ekler.",
    "은보다": "은보다 sıfat gövdesiyle geçerli değildir; 'olmaktansa' demek için 기보다 kullanın.",
    "기에서": "-기에서, isimleşmiş bir eylem kaynak ya da alan sayıldığında görülebilir, ancak -기보다 karşılaştırma yapısı değildir.",
-   "기로": "-기로 yükleme göre bir karar, ölçüt ya da araç işaretleyebilir; -기보다'daki alternatifi kendisi işaretlemez.",
    "지보다는": "지보다는 Korece bir ek değildir; doğru biçim gövde artı 기보다는'dır.",
-   "기만큼은": "-기만큼은 isimleşmiş bir eylemi 만큼 ve karşıtlık bildiren 은 ile birleştirir, tercih edilen alternatifi işaretlemek yerine en azından o yönü ya da dereceyi vurgular."
+   "기만큼은": "-기만큼은 isimleşmiş bir eylemi 만큼 ve karşıtlık bildiren 은 ile birleştirir, tercih edilen alternatifi işaretlemek yerine en azından o yönü ya da dereceyi vurgular.",
+   "기로보다": "기로보다 geçerli bir biçim değil: 보다 («-den daha») doğrudan 기'ye eklenir, kalıp 기보다'dır.",
+   "기를보다": "기를보다 geçersiz: nesne eki 를 기 ile 보다 arasına girmez; kalıp 기보다'dır.",
+   "기보다가": "기보다가, 기보다'ya 가 ekler ve «-mektense» kalıbı değildir; doğru biçim 기보다'dır.",
+   "기보러": "기보러, 기 ile amaç eki 러'yu karıştırır ve «-mektense» anlamına gelmez; kalıp 기보다'dır."
   }
  },
  "rather-than-neun-dagi-boda": {
@@ -5829,7 +5829,6 @@
    "공부하다 gibi bir fiil şimdiki zamanda ㄴ다기보다 alır: 공부한다기보다."
   ],
   "ow": {
-   "하다기보다": "하다기보다 yalnızca sıfat gövdesine uyar; 공부하다 gibi bir fiil şimdiki zaman eki ㄴ다기보다 gerektirir.",
    "한다기보다": "한다기보다 fiiller içindir; 똑똑하다 gibi bir sıfat yalın 다기보다 alır.",
    "하라기보다": "하라기보다 'birine yapmasını söylemek' olarak aktarılan bir emir olurdu ve bu betimlemeye uymaz.",
    "하는다기보다": "하는다기보다 다 üstüne 는 yığar; 하다 fiili 한다기보다, sıfatı ise 하다기보다 olur.",
@@ -5843,7 +5842,8 @@
    "이라다기보다": "이라다기보다 iki eki karıştırır; ünsüzle biten isim 이라기보다 alır.",
    "났기보다": "났기보다 anlamı 'kızmaktansa' olarak değiştirir; bir betimlemeyi düzeltmek için 났다기보다 kullanın.",
    "나는다기보다": "나는다기보다 yanlış oluşturulmuştur: 나다 ünlüyle biter ve geçmiş 았/었 gerektirir, bu yüzden 났다기보다.",
-   "났는다기보다": "났는다기보다 geçmiş 았'ı şimdiki 는 ile üst üste getirir; geçmiş biçim yalnızca 났다기보다'dır."
+   "났는다기보다": "났는다기보다 geçmiş 았'ı şimdiki 는 ile üst üste getirir; geçmiş biçim yalnızca 났다기보다'dır.",
+   "하다기보다는다": "하다기보다는다 geçersiz: 기보다'dan sonra 는다 gelmez; fiil için 한다기보다 gerekir."
   }
  },
  "even-granting-dason-chido": {
@@ -5917,7 +5917,6 @@
    "있다고 점에서": "점'den önce niteleyici aktarma eki 다는 olmalıdır; 다고 bir ismi niteleyemez.",
    "있기 점에서": "İsim-fiil 기 doğrudan 점'i niteleyemez; bu yüzden 있다는 veya 있는 olmalıdır.",
    "보호하은 점에서": "Fiil geniş zamanda asla 은 almaz ve 하 sıfat-fiil 는 ister: 보호하는.",
-   "보호하다는 점에서": "Yalın sözlük biçimi 하다 는 alamaz; fiil aktarması bunun yerine 한다는'dır.",
    "보호하기 점에서": "İsim-fiil 기 doğrudan 점'i niteleyemez; burada 보호하는 gerekir.",
    "쉽은 점에서": "ㅂ-düzensiz sıfatlar ünlüyle başlayan ekten önce ㅂ'yi 우'ya çevirir; bu yüzden 쉬운'dür.",
    "쉽는 점에서": "Sıfatlar fiil sıfat-fiili 는 almaz ve 쉽다 için 쉬운 biçimi gerekir.",
@@ -5930,7 +5929,8 @@
    "그런 점에게": "에게 canlı alıcılar içindir; 그런 점 gibi bir bakış açısı 에서 alır.",
    "전문가는 점에서": "İsim 점에서'den önce yardımcı fiil 인 ister; bu yüzden ona eklenen 는 yanlıştır.",
    "전문가이는 점에서": "이다 yardımcı fiili sıfat gibi davranır; bu yüzden 이는 değil 인 olur.",
-   "전문가이은 점에서": "Yardımcı fiil isimden sonra kısalır: 이 + ㄴ 인 verir; bu yüzden 이은 yanlıştır."
+   "전문가이은 점에서": "Yardımcı fiil isimden sonra kısalır: 이 + ㄴ 인 verir; bu yüzden 이은 yanlıştır.",
+   "보호하다고 점에서": "다고 alıntı ekidir ve 점 adını niteleyemez; sıfat-fiil 는 gerekir: 보호하는 점에서."
   }
  },
  "merely-e-bulgwahada": {
@@ -5973,7 +5973,6 @@
   "ow": {
    "먹는 새도 없이": "새 ileriye dönük -(으)ㄹ gerektirir, bu yüzden şimdiki zaman sıfat biçimi 는 burada yanlıştır.",
    "먹을 새도 없다": "없다 cümleyi bitirir, oysa tümce sonrakine 없이 ile bağlanmalıdır.",
-   "먹을 때도 없이": "때 'zaman, vakit' anlamına gelir, 'boş an' anlamına değil; bu yüzden kalıbı oluşturmaz.",
    "밟은 새도 없이": "Geçmiş zaman sıfat biçimi 은 yanlıştır, çünkü kalıp ileriye dönük 을 gerektirir.",
    "밟 새도 없이": "Ünsüzle biten bir gövde 새 öncesinde 을 gerektirir, bu yüzden tek başına 밟 eksiktir.",
    "밟을 새도 없는": "없는 bir ismi niteler, ama burada sonraki tümceye bağlanmak için 없이 gerekir.",
@@ -5982,13 +5981,14 @@
    "챙길 새도 없는": "없는 bir ismi niteler, ama burada sonraki tümceye bağlanmak için 없이 gerekir.",
    "묻을 새도 없이": "묻다 'sormak' ㄷ düzensizdir, bu yüzden ㄷ ünlüden önce ㄹ olur: 물을.",
    "물은 새도 없이": "Geçmiş zaman sıfat biçimi 은 yanlıştır, çünkü kalıp ileriye dönük 을 gerektirir.",
-   "물을 때도 없이": "때 bir zamanı ya da durumu belirtir; 새 ise mevcut bir aralığı belirtir. 물을 새도 없이, sorma fırsatı olmamasını anlatan alışılmış ifadedir.",
    "줍을 새도 없이": "줍다 ㅂ düzensizdir, bu yüzden ㅂ ünlüden önce 우 olur: 주울.",
    "주운 새도 없이": "Geçmiş zaman sıfat biçimi 운 yanlıştır, çünkü kalıp ileriye dönük 을 gerektirir.",
    "주울 새도 없는": "없는 bir ismi niteler, ama burada sonraki tümceye bağlanmak için 없이 gerekir.",
    "열을 새도 없이": "열다 gibi bir ㄹ gövdeli fiil asla 을 almaz, yalnızca ㄹ kalır: 열.",
    "연 새도 없이": "Geçmiş zaman sıfat biçimi 연 yanlıştır, çünkü kalıp ileriye dönük ㄹ gerektirir.",
-   "여는 새도 없이": "Şimdiki zaman sıfat biçimi 는 yanlıştır, çünkü 새 ileriye dönük ㄹ biçimini gerektirir."
+   "여는 새도 없이": "Şimdiki zaman sıfat biçimi 는 yanlıştır, çünkü 새 ileriye dönük ㄹ biçimini gerektirir.",
+   "먹을 새도 없는": "먹을 새도 없는 bir niteleyicidir ve ardından ad gelmelidir; sonraki eyleme bağlamak için 없이 gerekir: 먹을 새도 없이.",
+   "물을 새도 없는": "물을 새도 없는 bir niteleyicidir ve ardından ad gelmelidir; sonraki eyleme bağlamak için 없이 gerekir: 물을 새도 없이."
   }
  },
  "once-go-seoneun": {
@@ -6017,7 +6017,7 @@
    "않으고서는": "Yardımcı 않 고서는'yu doğrudan alır; 않으고서는 yanlışlıkla 으 ekler.",
    "않았고서는": "Geçmiş eki 았 koşulun içinde duramaz; bu yüzden 않았고서는 yanlıştır.",
    "않고서나": "Ek 고서는 olmalıdır; 고서나 geçerli bir koşul biçimi değildir.",
-   "놀아서는": "놀아서는 koşulu 고서는 olarak kurmayan farklı bir 'eğer/çünkü' ekidir; bu yüzden buradaki kalıba uymaz."
+   "놀고서가": "고서'dan sonra 가 gelmez; kalıp 고서는'dur, bu yüzden 놀고서가 geçerli bir biçim değildir."
   }
  },
  "prior-to-e-apseo": {
