@@ -5628,13 +5628,13 @@
    "만 하자": "만 하자 puede expresar una sugerencia o introducir una secuencia temporal, no el sentido concesivo que se requiere aquí.",
    "만 하러": "만 하러 significa 'ir a hacer solo', lo cual expresa un propósito y no encaja en esta oración.",
    "만 하려고": "만 하려고 significa 'con la intención de hacer solo', lo cual no muestra que 'basta incluso con mirar'.",
-   "만 해야": "만 해야 significa 'solo si haces', que es una condición y no expresa 'incluso solo'.",
    "마다": "마다 significa 'cada', así que 이름마다 sería 'cada nombre', no 'solo el nombre'.",
    "처럼": "처럼 significa 'como', así que 이름처럼 significaría 'como el nombre', no 'solo el nombre'.",
    "에게": "에게 marca a una persona que recibe algo, así que no puede seguir a una cosa como 이름 aquí.",
    "해서": "해서 expresa una razón o un medio; para decir 'incluso hace tan poco como', la terminación debe ser 해도.",
    "하러": "하러 indica un propósito tras un verbo de movimiento, así que no puede cerrar 5년 전만 aquí.",
-   "하자": "하자 puede expresar una sugerencia o una secuencia temporal, no el contraste con el pasado que se pretende aquí."
+   "하자": "하자 puede expresar una sugerencia o una secuencia temporal, no el contraste con el pasado que se pretende aquí.",
+   "만 하도록": "만 하도록 significa «para que solo haga», una terminación de propósito o resultado, y no da el sentido de «con solo hacer» de 만 해도."
   }
  },
  "indeed-iyamalo": {
@@ -5663,22 +5663,22 @@
   "ow": {
    "먹다고 해서": "먹다 es un verbo, así que la terminación de presente debe ser 는다고, no un simple 다고.",
    "먹은다고 해서": "Un verbo terminado en consonante toma 는다고 en presente, no 은다고.",
-   "먹는다고 하니까": "하니까 aquí expresa una razón o una información oída, así que no puede expresar 'solo porque'.",
    "비싼다고 해서": "비싸다 es un adjetivo, así que no puede tomar la terminación verbal ㄴ다고.",
    "비싸는다고 해서": "Los adjetivos no toman 는다고; 비싸다 simplemente añade 다고 해서.",
-   "비싸다고 하니까": "하니까 aquí expresa una razón o una información oída, así que no puede expresar 'solo porque'.",
    "외국인라고 해서": "외국인 termina en consonante, así que necesita 이 antes de 라고: 이라고.",
    "외국인이다고 해서": "Un sustantivo toma (이)라고, no 이다고, antes de 해서.",
-   "외국인이라고 하면서": "하면서 significa 'mientras dice', así que no encaja en esta oración de contraste.",
    "부자이라고 해서": "부자 termina en vocal, así que 이 desaparece y la forma es 라고 해서.",
    "부자다고 해서": "Un sustantivo necesita (이)라고 antes de 해서; 다고 solo no se une a un sustantivo.",
-   "부자라고 해야": "해야 significa 'solo si haces', así que no encaja en este contraste.",
    "떨어졌는다고 해서": "El pasado 었 ya marca el tiempo, así que no se puede añadir 는 después.",
    "떨어지다고 해서": "La forma de presente en discurso indirecto de 떨어지다 es 떨어진다고; para el hecho completado que se pretende se usa 떨어졌다고 해서.",
-   "떨어졌다고 하니까": "하니까 aquí expresa una razón o una información oída, así que no puede expresar 'solo porque'.",
    "어려운다고 해서": "어렵다 es un adjetivo, así que no puede tomar ㄴ다고 ni perder su ㅂ de esta manera.",
    "어렵는다고 해서": "Los adjetivos no toman 는다고; 어렵다 simplemente añade 다고 해서.",
-   "어려워다고 해서": "다고 se une a la raíz simple 어렵, no a la forma 어려워."
+   "어려워다고 해서": "다고 se une a la raíz simple 어렵, no a la forma 어려워.",
+   "떨어졌다고 하러": "떨어졌다고 하러: 하러 tras 다고 expresa propósito («para»), no «solo porque»; el patrón necesita 떨어졌다고 해서.",
+   "먹는다고 하러": "먹는다고 하러: 하러 tras 다고 expresa propósito («para»), no «solo porque»; el patrón necesita 먹는다고 해서.",
+   "부자라고 하러": "부자라고 하러: 하러 tras 라고 expresa propósito («para»), no «solo porque»; el patrón necesita 부자라고 해서.",
+   "비싸다고 하러": "비싸다고 하러: 하러 tras 다고 expresa propósito («para»), no «solo porque»; el patrón necesita 비싸다고 해서.",
+   "외국인이라고 하러": "외국인이라고 하러: 하러 tras 이라고 expresa propósito («para»), no «solo porque»; el patrón necesita 외국인이라고 해서."
   }
  },
  "looks-eo-boida": {
@@ -5809,15 +5809,15 @@
    "기는": "-기는 marca una acción nominalizada como tema o contraste; no marca por sí mismo el término de comparación.",
    "는보다는": "는보다는 no es una terminación válida; la forma contrastiva es 기보다는.",
    "지는": "-지는 combina -지 con el 는 contrastivo, a menudo antes de una negación; no expresa por sí mismo la comparación que marca -기보다.",
-   "기를": "-기를 marca una acción nominalizada como objeto, también en deseos; no marca un término de comparación.",
-   "기만": "기만 significa 'solo hacer' y no expresa preferencia entre dos opciones.",
-   "기가": "-기가 marca una acción nominalizada como sujeto; no expresa por sí mismo preferencia ni comparación.",
    "다보다": "다보다 no es una forma válida; la forma comparativa une 기보다 a la raíz.",
    "은보다": "은보다 no es válido con una raíz adjetival; se usa 기보다 para decir 'en lugar de ser'.",
    "기에서": "-기에서 puede aparecer cuando una acción nominalizada se trata como origen o ámbito, pero no es la construcción comparativa -기보다.",
-   "기로": "-기로 puede marcar una decisión, un criterio o un medio según el predicado; no marca por sí mismo la alternativa de -기보다.",
    "지보다는": "지보다는 no es una terminación coreana; la forma correcta es la raíz más 기보다는.",
-   "기만큼은": "-기만큼은 combina una acción nominalizada con 만큼 y el 은 contrastivo, resaltando al menos ese aspecto o grado en lugar de marcar una alternativa preferida."
+   "기만큼은": "-기만큼은 combina una acción nominalizada con 만큼 y el 은 contrastivo, resaltando al menos ese aspecto o grado en lugar de marcar una alternativa preferida.",
+   "기로보다": "기로보다 no es una forma válida: 보다 («que») se une directamente a 기; el patrón es 기보다.",
+   "기를보다": "기를보다 no es válida: la partícula de objeto 를 no puede ir entre 기 y 보다; el patrón es 기보다.",
+   "기보다가": "기보다가 añade 가 a 기보다 y no es el patrón «en vez de»; la forma correcta es 기보다.",
+   "기보러": "기보러 mezcla 기 con la terminación de propósito 러 y no significa «en vez de»; el patrón es 기보다."
   }
  },
  "rather-than-neun-dagi-boda": {
@@ -5829,7 +5829,6 @@
    "Un verbo como 공부하다 toma ㄴ다기보다 en presente, así que es 공부한다기보다."
   ],
   "ow": {
-   "하다기보다": "하다기보다 solo encaja con una raíz adjetival; un verbo como 공부하다 necesita la terminación de presente ㄴ다기보다.",
    "한다기보다": "한다기보다 es para verbos; un adjetivo como 똑똑하다 usa el 다기보다 simple.",
    "하라기보다": "하라기보다 sería una orden citada como 'decirle a alguien que haga', lo cual no encaja con esta descripción.",
    "하는다기보다": "하는다기보다 apila 는 sobre 다; un verbo en 하다 pasa a 한다기보다 y un adjetivo a 하다기보다.",
@@ -5843,7 +5842,8 @@
    "이라다기보다": "이라다기보다 mezcla dos terminaciones; un sustantivo terminado en consonante toma 이라기보다.",
    "났기보다": "났기보다 cambia el significado a 'en lugar de enfadarse'; para corregir una descripción se usa 났다기보다.",
    "나는다기보다": "나는다기보다 está mal formado: 나다 termina en vocal y el pasado necesita 았/었, así que 났다기보다.",
-   "났는다기보다": "났는다기보다 apila el pasado 았 con el presente 는; la forma de pasado es simplemente 났다기보다."
+   "났는다기보다": "났는다기보다 apila el pasado 았 con el presente 는; la forma de pasado es simplemente 났다기보다.",
+   "하다기보다는다": "하다기보다는다 no es válida: 는다 no puede seguir a 기보다; el verbo necesita 한다기보다."
   }
  },
  "even-granting-dason-chido": {
@@ -5917,7 +5917,6 @@
    "있다고 점에서": "La terminación de cita debe ser el modificador 다는 ante 점; 다고 no puede modificar un sustantivo.",
    "있기 점에서": "La nominalización 기 no modifica directamente a 점, así que debe ser 있다는 o 있는.",
    "보호하은 점에서": "Un verbo nunca toma 은 para el presente, y 하 necesita el modificador 는: 보호하는.",
-   "보호하다는 점에서": "La forma de diccionario 하다 no puede tomar 는; la cita de un verbo es 한다는.",
    "보호하기 점에서": "La nominalización 기 no modifica directamente a 점, así que aquí se requiere 보호하는.",
    "쉽은 점에서": "Los adjetivos irregulares en ㅂ cambian ㅂ a 우 ante terminación vocálica, así que es 쉬운.",
    "쉽는 점에서": "Los adjetivos no toman el modificador verbal 는, y 쉽다 necesita la forma 쉬운.",
@@ -5930,7 +5929,8 @@
    "그런 점에게": "에게 es para receptores vivos; un punto de vista como 그런 점 lleva 에서.",
    "전문가는 점에서": "Un sustantivo necesita la cópula 인 antes de 점에서, así que añadirle 는 es incorrecto.",
    "전문가이는 점에서": "La cópula 이다 funciona como un adjetivo, así que pasa a 인, no a 이는.",
-   "전문가이은 점에서": "La cópula se contrae tras un sustantivo: 이 + ㄴ da 인, así que 이은 es incorrecto."
+   "전문가이은 점에서": "La cópula se contrae tras un sustantivo: 이 + ㄴ da 인, así que 이은 es incorrecto.",
+   "보호하다고 점에서": "다고 es una terminación de cita y no puede modificar al sustantivo 점; hace falta 는: 보호하는 점에서."
   }
  },
  "merely-e-bulgwahada": {
@@ -5973,7 +5973,6 @@
   "ow": {
    "먹는 새도 없이": "새 exige el prospectivo -(으)ㄹ, así que el modificador de presente 는 es incorrecto aquí.",
    "먹을 새도 없다": "없다 cierra la oración, pero la cláusula debe conectarse con la siguiente mediante 없이.",
-   "먹을 때도 없이": "때 significa 'momento en que', no 'rato libre', así que esto no forma el patrón.",
    "밟은 새도 없이": "El modificador de pasado 은 es incorrecto porque el patrón necesita el prospectivo 을.",
    "밟 새도 없이": "Una raíz terminada en consonante necesita 을 antes de 새, así que 밟 solo está incompleto.",
    "밟을 새도 없는": "없는 modifica a un sustantivo, pero aquí hace falta 없이 para enlazar con la siguiente cláusula.",
@@ -5982,13 +5981,14 @@
    "챙길 새도 없는": "없는 modifica a un sustantivo, pero esta cláusula debe conectarse con la siguiente mediante 없이.",
    "묻을 새도 없이": "묻다 'preguntar' es irregular en ㄷ, así que la ㄷ cambia a ㄹ ante vocal: 물을.",
    "물은 새도 없이": "El modificador de pasado 은 es incorrecto porque el patrón necesita el prospectivo 을.",
-   "물을 때도 없이": "때 se refiere a un momento u ocasión; 새 se refiere a un intervalo disponible. 물을 새도 없이 es la expresión habitual para no tener oportunidad de preguntar.",
    "줍을 새도 없이": "줍다 es irregular en ㅂ, así que la ㅂ cambia a 우 ante vocal: 주울.",
    "주운 새도 없이": "El modificador de pasado 운 es incorrecto porque el patrón necesita el prospectivo 을.",
    "주울 새도 없는": "없는 modifica a un sustantivo, pero esta cláusula debe conectarse con la siguiente mediante 없이.",
    "열을 새도 없이": "Un verbo con raíz en ㄹ como 열다 nunca añade 을, así que solo queda ㄹ: 열.",
    "연 새도 없이": "El modificador de pasado 연 es incorrecto porque el patrón necesita el prospectivo ㄹ.",
-   "여는 새도 없이": "El modificador de presente 는 es incorrecto porque 새 necesita la forma prospectiva ㄹ."
+   "여는 새도 없이": "El modificador de presente 는 es incorrecto porque 새 necesita la forma prospectiva ㄹ.",
+   "먹을 새도 없는": "먹을 새도 없는 es un modificador y necesita un sustantivo detrás; para enlazar con la siguiente acción hace falta 없이: 먹을 새도 없이.",
+   "물을 새도 없는": "물을 새도 없는 es un modificador y necesita un sustantivo detrás; para enlazar con la siguiente acción hace falta 없이: 물을 새도 없이."
   }
  },
  "once-go-seoneun": {
@@ -6017,7 +6017,7 @@
    "않으고서는": "El auxiliar 않 toma 고서는 directamente, así que 않으고서는 añade 으 por error.",
    "않았고서는": "El marcador de pasado 았 no puede ir dentro de la condición, así que 않았고서는 es incorrecto.",
    "않고서나": "La terminación debe ser 고서는; 고서나 no es una forma condicional válida.",
-   "놀아서는": "놀아서는 es otra terminación de 'si/porque' que no forma la condición 고서는, así que no encaja con el patrón."
+   "놀고서가": "가 no puede ir tras 고서; el patrón es 고서는, así que 놀고서가 no es una forma válida."
   }
  },
  "prior-to-e-apseo": {
