@@ -1,0 +1,525 @@
+{
+ "_doc": "Kiểm tra cấp độ khóa zh: câu điền từ A1→B2 (Muse AI viết 17/12/2026, 10 câu/cấp). AI-assisted, chưa có giáo viên bản ngữ xác minh độc lập",
+ "items": [
+  {
+   "id": "zh-pl-A1-01",
+   "level": "A1",
+   "q": "桌上那本书___我的。",
+   "a": "是",
+   "o": [
+    "是",
+    "有",
+    "在",
+    "很"
+   ],
+   "en": "The book on the table is mine. 是 links the subject to what it is."
+  },
+  {
+   "id": "zh-pl-A1-02",
+   "level": "A1",
+   "q": "他___一个妹妹。",
+   "a": "有",
+   "o": [
+    "是",
+    "有",
+    "在",
+    "很"
+   ],
+   "en": "He has a younger sister. 有 expresses possession."
+  },
+  {
+   "id": "zh-pl-A1-03",
+   "level": "A1",
+   "q": "你的钥匙___书包里。",
+   "a": "在",
+   "o": [
+    "有",
+    "是",
+    "在",
+    "很"
+   ],
+   "en": "Your keys are in your schoolbag. 在 shows location."
+  },
+  {
+   "id": "zh-pl-A1-04",
+   "level": "A1",
+   "q": "请问，洗手间在这儿___？",
+   "a": "吗",
+   "o": [
+    "的",
+    "了",
+    "着",
+    "吗"
+   ],
+   "en": "Excuse me, is the restroom here? 吗 turns a statement into a yes-no question."
+  },
+  {
+   "id": "zh-pl-A1-05",
+   "level": "A1",
+   "q": "我喝茶，你___？",
+   "a": "呢",
+   "o": [
+    "呢",
+    "吗",
+    "的",
+    "了"
+   ],
+   "en": "I am having tea; how about you? 呢 asks the same question back."
+  },
+  {
+   "id": "zh-pl-A1-06",
+   "level": "A1",
+   "q": "我想买一___衬衫。",
+   "a": "件",
+   "o": [
+    "张",
+    "件",
+    "条",
+    "本"
+   ],
+   "en": "I would like to buy a shirt. 件 is the measure word for shirts."
+  },
+  {
+   "id": "zh-pl-A1-07",
+   "level": "A1",
+   "q": "你想喝___？",
+   "a": "什么",
+   "o": [
+    "谁",
+    "哪儿",
+    "什么",
+    "什么时候"
+   ],
+   "en": "What would you like to drink? 什么 asks about a thing."
+  },
+  {
+   "id": "zh-pl-A1-08",
+   "level": "A1",
+   "q": "这是老师___词典。",
+   "a": "的",
+   "o": [
+    "了",
+    "吗",
+    "在",
+    "的"
+   ],
+   "en": "This is the teacher's dictionary. 的 marks possession."
+  },
+  {
+   "id": "zh-pl-A1-09",
+   "level": "A1",
+   "q": "今天___冷，我们去公园吧。",
+   "a": "不",
+   "o": [
+    "不",
+    "没",
+    "别",
+    "没有"
+   ],
+   "en": "It is not cold today; let's go to the park. 不 negates an adjective."
+  },
+  {
+   "id": "zh-pl-A1-10",
+   "level": "A1",
+   "q": "作业我还___写完。",
+   "a": "没",
+   "o": [
+    "不",
+    "没",
+    "别",
+    "很"
+   ],
+   "en": "I have not finished my homework yet. 还没 means 'not yet'."
+  },
+  {
+   "id": "zh-pl-A2-01",
+   "level": "A2",
+   "q": "我已经吃___晚饭了。",
+   "a": "了",
+   "o": [
+    "着",
+    "呢",
+    "了",
+    "吗"
+   ],
+   "en": "I have already eaten dinner. 了 marks the completed action."
+  },
+  {
+   "id": "zh-pl-A2-02",
+   "level": "A2",
+   "q": "他没学___法语，只学过中文。",
+   "a": "过",
+   "o": [
+    "了",
+    "着",
+    "呢",
+    "过"
+   ],
+   "en": "He has never studied French; he has only studied Chinese. 没...过 means 'have never done'."
+  },
+  {
+   "id": "zh-pl-A2-03",
+   "level": "A2",
+   "q": "妈妈___厨房里做饭呢。",
+   "a": "在",
+   "o": [
+    "在",
+    "从",
+    "到",
+    "跟"
+   ],
+   "en": "Mum is cooking in the kitchen. 在...呢 shows an action in progress."
+  },
+  {
+   "id": "zh-pl-A2-04",
+   "level": "A2",
+   "q": "骑车___走路快。",
+   "a": "比",
+   "o": [
+    "跟",
+    "比",
+    "从",
+    "到"
+   ],
+   "en": "Cycling is faster than walking. 比 is used for comparisons."
+  },
+  {
+   "id": "zh-pl-A2-05",
+   "level": "A2",
+   "q": "他小时候学过游泳，所以现在___游泳。",
+   "a": "会",
+   "o": [
+    "想",
+    "要",
+    "会",
+    "应该"
+   ],
+   "en": "He learned to swim as a child, so he can swim now. 会 shows a learned skill."
+  },
+  {
+   "id": "zh-pl-A2-06",
+   "level": "A2",
+   "q": "我___学校走回家。",
+   "a": "从",
+   "o": [
+    "到",
+    "跟",
+    "在",
+    "从"
+   ],
+   "en": "I walk home from school. 从 marks the starting point."
+  },
+  {
+   "id": "zh-pl-A2-07",
+   "level": "A2",
+   "q": "我们坐车___机场。",
+   "a": "到",
+   "o": [
+    "到",
+    "从",
+    "跟",
+    "比"
+   ],
+   "en": "We are taking a car to the airport. 到 marks the destination."
+  },
+  {
+   "id": "zh-pl-A2-08",
+   "level": "A2",
+   "q": "我想___你一起去超市。",
+   "a": "跟",
+   "o": [
+    "比",
+    "跟",
+    "从",
+    "到"
+   ],
+   "en": "I would like to go to the supermarket with you. 跟 means 'with'."
+  },
+  {
+   "id": "zh-pl-A2-09",
+   "level": "A2",
+   "q": "钥匙我找___了，就在桌子下面。",
+   "a": "到",
+   "o": [
+    "完",
+    "懂",
+    "到",
+    "见"
+   ],
+   "en": "I found the keys; they are under the table. 找到 is a result complement meaning 'find successfully'."
+  },
+  {
+   "id": "zh-pl-A2-10",
+   "level": "A2",
+   "q": "___下雨，所以比赛取消了。",
+   "a": "因为",
+   "o": [
+    "虽然",
+    "如果",
+    "但是",
+    "因为"
+   ],
+   "en": "Because it rained, the match was cancelled. 因为...所以 gives a reason and result."
+  },
+  {
+   "id": "zh-pl-B1-01",
+   "level": "B1",
+   "q": "请把窗户___上，外面风很大。",
+   "a": "关",
+   "o": [
+    "开",
+    "关",
+    "看",
+    "听"
+   ],
+   "en": "Please close the window; it is very windy outside. 把 brings the object before the verb."
+  },
+  {
+   "id": "zh-pl-B1-02",
+   "level": "B1",
+   "q": "我的蛋糕被妹妹吃___了。",
+   "a": "完",
+   "o": [
+    "来",
+    "去",
+    "完",
+    "上"
+   ],
+   "en": "My cake was finished by my younger sister. 被 marks the passive."
+  },
+  {
+   "id": "zh-pl-B1-03",
+   "level": "B1",
+   "q": "虽然这件衣服很贵，___质量很好。",
+   "a": "但是",
+   "o": [
+    "因为",
+    "所以",
+    "如果",
+    "但是"
+   ],
+   "en": "Although this item of clothing is expensive, its quality is good. 虽然...但是 means 'although...but'."
+  },
+  {
+   "id": "zh-pl-B1-04",
+   "level": "B1",
+   "q": "雨越下___大，我们只好回家。",
+   "a": "越",
+   "o": [
+    "越",
+    "更",
+    "很",
+    "太"
+   ],
+   "en": "The rain fell harder and harder, so we had to go home. 越...越 means 'more and more'."
+  },
+  {
+   "id": "zh-pl-B1-05",
+   "level": "B1",
+   "q": "我在二楼，你上___吧。",
+   "a": "来",
+   "o": [
+    "去",
+    "来",
+    "下",
+    "出"
+   ],
+   "en": "I am on the second floor; come up. 上来 is a directional complement towards the speaker."
+  },
+  {
+   "id": "zh-pl-B1-06",
+   "level": "B1",
+   "q": "春天来了，天气一天天暖和___了。",
+   "a": "起来",
+   "o": [
+    "下去",
+    "出来",
+    "起来",
+    "上去"
+   ],
+   "en": "Spring has come and the weather is gradually warming up. 起来 shows a change beginning."
+  },
+  {
+   "id": "zh-pl-B1-07",
+   "level": "B1",
+   "q": "这张照片是我旅行时拍___。",
+   "a": "的",
+   "o": [
+    "了",
+    "过",
+    "着",
+    "的"
+   ],
+   "en": "This photo was taken by me while travelling. 是...的 emphasises the circumstances."
+  },
+  {
+   "id": "zh-pl-B1-08",
+   "level": "B1",
+   "q": "他___听音乐，一边写作业。",
+   "a": "一边",
+   "o": [
+    "一边",
+    "一遍",
+    "一回",
+    "一趟"
+   ],
+   "en": "He listens to music while doing his homework. 一边...一边 links two simultaneous actions."
+  },
+  {
+   "id": "zh-pl-B1-09",
+   "level": "B1",
+   "q": "___你有时间，我们就一起吃饭。",
+   "a": "如果",
+   "o": [
+    "虽然",
+    "如果",
+    "因为",
+    "但是"
+   ],
+   "en": "If you have time, we will eat together. 如果...就 sets a condition and result."
+  },
+  {
+   "id": "zh-pl-B1-10",
+   "level": "B1",
+   "q": "天气越来越___，大家都穿短袖了。",
+   "a": "热",
+   "o": [
+    "冷",
+    "下雨",
+    "热",
+    "刮风"
+   ],
+   "en": "The weather is getting hotter and hotter; everyone is wearing short sleeves. 越来越 means 'more and more'."
+  },
+  {
+   "id": "zh-pl-B2-01",
+   "level": "B2",
+   "q": "___小孩子都懂这个道理。",
+   "a": "连",
+   "o": [
+    "就",
+    "才",
+    "还",
+    "连"
+   ],
+   "en": "Even small children understand this. 连...都 means 'even'."
+  },
+  {
+   "id": "zh-pl-B2-02",
+   "level": "B2",
+   "q": "除了咖啡___，我什么都不喝。",
+   "a": "以外",
+   "o": [
+    "以外",
+    "以内",
+    "以前",
+    "以后"
+   ],
+   "en": "Apart from coffee, I do not drink anything. 除了...以外 means 'apart from'."
+  },
+  {
+   "id": "zh-pl-B2-03",
+   "level": "B2",
+   "q": "___他已经道歉了，我还是有点生气。",
+   "a": "尽管",
+   "o": [
+    "不管",
+    "尽管",
+    "无论",
+    "只要"
+   ],
+   "en": "Even though he has already apologised, I am still a little angry. 尽管 introduces a concession."
+  },
+  {
+   "id": "zh-pl-B2-04",
+   "level": "B2",
+   "q": "___天气再冷，他也坚持跑步。",
+   "a": "即使",
+   "o": [
+    "尽管",
+    "因为",
+    "即使",
+    "虽然"
+   ],
+   "en": "Even if the weather gets colder, he keeps running. 即使...也 means 'even if'."
+  },
+  {
+   "id": "zh-pl-B2-05",
+   "level": "B2",
+   "q": "这座古城为许多游客___喜爱。",
+   "a": "所",
+   "o": [
+    "被",
+    "让",
+    "叫",
+    "所"
+   ],
+   "en": "This ancient city is loved by many visitors. 为...所 is a formal passive pattern."
+  },
+  {
+   "id": "zh-pl-B2-06",
+   "level": "B2",
+   "q": "他做事总是___，从不马虎。",
+   "a": "一丝不苟",
+   "o": [
+    "一丝不苟",
+    "马马虎虎",
+    "三心二意",
+    "半途而废"
+   ],
+   "en": "He always works meticulously and is never careless. 一丝不苟 means 'meticulous'."
+  },
+  {
+   "id": "zh-pl-B2-07",
+   "level": "B2",
+   "q": "他学习很努力，成绩___，每次考试都是第一。",
+   "a": "名列前茅",
+   "o": [
+    "一落千丈",
+    "名列前茅",
+    "乱七八糟",
+    "无可奈何"
+   ],
+   "en": "He studies hard and his results rank among the best; he comes first in every exam. 名列前茅 means 'among the top'."
+  },
+  {
+   "id": "zh-pl-B2-08",
+   "level": "B2",
+   "q": "这道菜做得___，我吃了两碗。",
+   "a": "特别好吃",
+   "o": [
+    "特别好吃的",
+    "特别好吃地",
+    "特别好吃",
+    "特别好吃了"
+   ],
+   "en": "This dish is made especially well; I ate two bowls. 得 introduces a complement describing how something is done."
+  },
+  {
+   "id": "zh-pl-B2-09",
+   "level": "B2",
+   "q": "他不但会做饭，___会修电脑。",
+   "a": "而且",
+   "o": [
+    "但是",
+    "因为",
+    "所以",
+    "而且"
+   ],
+   "en": "He can not only cook but also repair computers. 不但...而且 means 'not only...but also'."
+  },
+  {
+   "id": "zh-pl-B2-10",
+   "level": "B2",
+   "q": "___你去哪儿，我都跟着你。",
+   "a": "无论",
+   "o": [
+    "无论",
+    "即使",
+    "虽然",
+    "因为"
+   ],
+   "en": "No matter where you go, I will follow you. 无论...都 means 'no matter'."
+  }
+ ]
+}

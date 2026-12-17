@@ -203,3 +203,5 @@ You will, and that is fine. Listeners care about meaning and tone far more than 
 ### Is it OK to use the same phrases again and again?
 
 Yes. Fluent speakers rely on fixed phrases constantly. Reusing a phrase is how it becomes automatic, which frees your mind to listen.
+
+Related reading: [English vocabulary for feelings and emotions](/en/blog/english-vocabulary-for-feelings-and-emotions/).

@@ -209,3 +209,5 @@ Imitate short clips daily, record yourself and compare. Focus on sentence stress
 For being understood and sounding natural, they work together. Clear stress and melody often help listeners more than a perfect single sound.
 
 Lexkite is an independent practice tool; the examples here are original and for practice.
+
+Related reading: [question tags in English](/en/blog/question-tags-in-english/).

@@ -205,3 +205,5 @@ For more vocabulary that sounds natural, see our [topic vocabulary lists](/en/vo
 ### What does "make do" mean?
 
 *Make do (with something)* means to manage with what you have, even if it isn't ideal: *There was no milk, so we made do with black coffee.* It is one of the few expressions that uses both verbs together.
+
+Related reading: [collocations with take, have and get](/en/blog/collocations-with-take-have-and-get/) and [phrasal verbs with take and put](/en/blog/phrasal-verbs-with-take-and-put/).

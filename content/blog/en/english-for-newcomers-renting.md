@@ -227,3 +227,5 @@ In Australia and New Zealand, a *bond* is the money you pay as security at the s
 ### What does "bills included" mean?
 
 It means the rent includes some or all of the household bills, such as water, electricity, gas and internet. It may not mean all of them, so ask which ones.
+
+Related reading: [English vocabulary for houses and neighbourhoods](/en/blog/english-vocabulary-for-houses-and-neighbourhoods/) and [phrasal verbs for everyday life at home](/en/blog/phrasal-verbs-for-everyday-life-at-home/).

@@ -1,1441 +1,1713 @@
 {
- "v": 1,
- "tl": "es",
- "variant": "es-419",
- "status": "reviewed",
- "source": {
-  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 es_50k",
-  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
-  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
- },
- "words": [
-  {
-   "word": "arma",
-   "pos": "n",
-   "gender": "f",
-   "plural": "armas",
-   "ipa": "ˈaɾma",
-   "gl": {
-    "vi": "vũ khí",
-    "en": "weapon",
-    "es": "arma",
-    "pt": "arma",
-    "fr": "arme",
-    "de": "Waffe",
-    "id": "senjata",
-    "th": "อาวุธ",
-    "zh": "武器",
-    "ja": "武器",
-    "ko": "무기",
-    "hi": "हथियार",
-    "ar": "سلاح",
-    "ru": "оружие",
-    "tr": "silah"
-   },
-   "ex": {
-    "es": "El policía lleva un arma de fuego.",
-    "en": "The police officer carries a firearm."
-   },
-   "rank": 524,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ],
-    "spot": true
-   }
+  "v": 1,
+  "tl": "es",
+  "variant": "es-419",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 es_50k",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
   },
-  {
-   "word": "último",
-   "pos": "adj",
-   "ipa": "ˈultimo",
-   "gl": {
-    "vi": "cuối cùng",
-    "en": "last",
-    "es": "último",
-    "pt": "último",
-    "fr": "dernier",
-    "de": "letzter",
-    "id": "terakhir",
-    "th": "สุดท้าย",
-    "zh": "最后的",
-    "ja": "最後の",
-    "ko": "마지막",
-    "hi": "अंतिम",
-    "ar": "أخير",
-    "ru": "последний",
-    "tr": "son"
-   },
-   "ex": {
-    "es": "Es el último día de clases.",
-    "en": "It is the last day of classes."
-   },
-   "rank": 542,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "música",
-   "pos": "n",
-   "gender": "f",
-   "unc": true,
-   "ipa": "ˈmusika",
-   "gl": {
-    "vi": "âm nhạc",
-    "en": "music",
-    "es": "música",
-    "pt": "música",
-    "fr": "musique",
-    "de": "Musik",
-    "id": "musik",
-    "th": "ดนตรี",
-    "zh": "音乐",
-    "ja": "音楽",
-    "ko": "음악",
-    "hi": "संगीत",
-    "ar": "موسيقى",
-    "ru": "музыка",
-    "tr": "müzik"
-   },
-   "ex": {
-    "es": "Me gusta escuchar música alegre.",
-    "en": "I like listening to cheerful music."
-   },
-   "rank": 577,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "hospital",
-   "pos": "n",
-   "gender": "m",
-   "plural": "hospitales",
-   "ipa": "ospiˈtal",
-   "gl": {
-    "vi": "bệnh viện",
-    "en": "hospital",
-    "es": "hospital",
-    "pt": "hospital",
-    "fr": "hôpital",
-    "de": "Krankenhaus",
-    "id": "rumah sakit",
-    "th": "โรงพยาบาล",
-    "zh": "医院",
-    "ja": "病院",
-    "ko": "병원",
-    "hi": "अस्पताल",
-    "ar": "مستشفى",
-    "ru": "больница",
-    "tr": "hastane"
-   },
-   "ex": {
-    "es": "Mi hermano trabaja en el hospital.",
-    "en": "My brother works at the hospital."
-   },
-   "rank": 596,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "médico",
-   "pos": "n",
-   "gender": "m",
-   "plural": "médicos",
-   "ipa": "ˈmeðiko",
-   "gl": {
-    "vi": "bác sĩ",
-    "en": "doctor",
-    "es": "médico",
-    "pt": "médico",
-    "fr": "médecin",
-    "de": "Arzt",
-    "id": "dokter",
-    "th": "หมอ",
-    "zh": "医生",
-    "ja": "医師",
-    "ko": "의사",
-    "hi": "चिकित्सक",
-    "ar": "طبيب",
-    "ru": "врач",
-    "tr": "doktor"
-   },
-   "ex": {
-    "es": "El médico atiende a los enfermos.",
-    "en": "The doctor treats the sick."
-   },
-   "rank": 704,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "futuro",
-   "pos": "n",
-   "gender": "m",
-   "plural": "futuros",
-   "ipa": "fuˈtuɾo",
-   "gl": {
-    "vi": "tương lai",
-    "en": "future",
-    "es": "futuro",
-    "pt": "futuro",
-    "fr": "futur",
-    "de": "Zukunft",
-    "id": "masa depan",
-    "th": "อนาคต",
-    "zh": "未来",
-    "ja": "未来",
-    "ko": "미래",
-    "hi": "भविष्य",
-    "ar": "مستقبل",
-    "ru": "будущее",
-    "tr": "gelecek"
-   },
-   "ex": {
-    "es": "Ellos piensan en su futuro.",
-    "en": "They think about their future."
-   },
-   "rank": 712,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "novia",
-   "pos": "n",
-   "gender": "f",
-   "plural": "novias",
-   "ipa": "ˈnoβja",
-   "gl": {
-    "vi": "bạn gái",
-    "en": "girlfriend",
-    "es": "novia",
-    "pt": "namorada",
-    "fr": "petite amie",
-    "de": "Freundin",
-    "id": "pacar (wanita)",
-    "th": "แฟน (ผู้หญิง)",
-    "zh": "女朋友",
-    "ja": "彼女",
-    "ko": "여자친구",
-    "hi": "प्रेमिका",
-    "ar": "حبيبة",
-    "ru": "девушка",
-    "tr": "sevgili"
-   },
-   "ex": {
-    "es": "Ana es la novia de Juan.",
-    "en": "Ana is Juan's girlfriend."
-   },
-   "rank": 720,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "negro",
-   "pos": "adj",
-   "ipa": "ˈneɣɾo",
-   "gl": {
-    "vi": "màu đen",
-    "en": "black",
-    "es": "negro",
-    "pt": "preto",
-    "fr": "noir",
-    "de": "schwarz",
-    "id": "hitam",
-    "th": "สีดำ",
-    "zh": "黑色",
-    "ja": "黒い",
-    "ko": "검은색의",
-    "hi": "काला",
-    "ar": "أسود",
-    "ru": "черный",
-    "tr": "siyah"
-   },
-   "ex": {
-    "es": "El perro negro corre en el parque.",
-    "en": "The black dog runs in the park."
-   },
-   "rank": 739,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "asesinato",
-   "pos": "n",
-   "gender": "m",
-   "plural": "asesinatos",
-   "ipa": "asesiˈnato",
-   "gl": {
-    "vi": "vụ án mạng",
-    "en": "murder",
-    "es": "asesinato",
-    "pt": "assassinato",
-    "fr": "meurtre",
-    "de": "Mord",
-    "id": "pembunuhan",
-    "th": "การฆาตกรรม",
-    "zh": "谋杀",
-    "ja": "殺人",
-    "ko": "살인",
-    "hi": "हत्या",
-    "ar": "جريمة قتل",
-    "ru": "убийство",
-    "tr": "cinayet"
-   },
-   "ex": {
-    "es": "La policía investiga el asesinato.",
-    "en": "The police are investigating the murder."
-   },
-   "rank": 745,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "cita",
-   "pos": "n",
-   "gender": "f",
-   "plural": "citas",
-   "ipa": "ˈsita",
-   "gl": {
-    "vi": "cuộc hẹn",
-    "en": "appointment",
-    "es": "cita",
-    "pt": "consulta",
-    "fr": "rendez-vous",
-    "de": "Termin",
-    "id": "janji temu",
-    "th": "การนัดหมาย",
-    "zh": "预约",
-    "ja": "予約",
-    "ko": "약속",
-    "hi": "नियुक्ति",
-    "ar": "موعد",
-    "ru": "встреча, приём",
-    "tr": "randevu"
-   },
-   "ex": {
-    "es": "Tengo una cita con el médico mañana.",
-    "en": "I have an appointment with the doctor tomorrow."
-   },
-   "rank": 751,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "negocio",
-   "pos": "n",
-   "gender": "m",
-   "plural": "negocios",
-   "ipa": "neˈɣosjo",
-   "gl": {
-    "vi": "doanh nghiệp",
-    "en": "business",
-    "es": "negocio",
-    "pt": "negócio",
-    "fr": "commerce",
-    "de": "Geschäft",
-    "id": "bisnis",
-    "th": "ธุรกิจ",
-    "zh": "生意",
-    "ja": "ビジネス",
-    "ko": "사업",
-    "hi": "व्यापार",
-    "ar": "تجارة",
-    "ru": "бизнес",
-    "tr": "iş"
-   },
-   "ex": {
-    "es": "Mi hermano abrió un nuevo negocio.",
-    "en": "My brother opened a new business."
-   },
-   "rank": 757,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "abogado",
-   "pos": "n",
-   "gender": "m",
-   "plural": "abogados",
-   "ipa": "aβoˈɣaðo",
-   "gl": {
-    "vi": "luật sư",
-    "en": "lawyer",
-    "es": "abogado",
-    "pt": "advogado",
-    "fr": "avocat",
-    "de": "Rechtsanwalt",
-    "id": "pengacara",
-    "th": "ทนายความ",
-    "zh": "律师",
-    "ja": "弁護士",
-    "ko": "변호사",
-    "hi": "वकील",
-    "ar": "محامٍ",
-    "ru": "адвокат",
-    "tr": "avukat"
-   },
-   "ex": {
-    "es": "Mi hermano trabaja como abogado en esta ciudad.",
-    "en": "My brother works as a lawyer in this city."
-   },
-   "rank": 768,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "ocurrir",
-   "pos": "v",
-   "ipa": "okuˈriɾ",
-   "gl": {
-    "vi": "xảy ra",
-    "en": "to happen",
-    "es": "ocurrir",
-    "pt": "acontecer",
-    "fr": "se passer",
-    "de": "geschehen",
-    "id": "terjadi",
-    "th": "เกิดขึ้น",
-    "zh": "发生",
-    "ja": "起こる",
-    "ko": "일어나다",
-    "hi": "होना",
-    "ar": "حدث",
-    "ru": "происходить",
-    "tr": "meydana gelmek"
-   },
-   "ex": {
-    "es": "¿Qué ocurre aquí afuera?",
-    "en": "What is happening out here?"
-   },
-   "exForm": "ocurre",
-   "rank": 780,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ],
-    "ipaAi": "oˈkuɾe"
-   }
-  },
-  {
-   "word": "pelo",
-   "pos": "n",
-   "gender": "m",
-   "plural": "pelos",
-   "ipa": "ˈpelo",
-   "gl": {
-    "vi": "tóc",
-    "en": "hair",
-    "es": "pelo",
-    "pt": "cabelo",
-    "fr": "cheveux",
-    "de": "Haar",
-    "id": "rambut",
-    "th": "ผม",
-    "zh": "头发",
-    "ja": "髪",
-    "ko": "머리카락",
-    "hi": "बाल",
-    "ar": "شعر",
-    "ru": "волосы",
-    "tr": "saç"
-   },
-   "ex": {
-    "es": "Ella tiene el pelo negro y largo.",
-    "en": "She has long black hair."
-   },
-   "rank": 785,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "relación",
-   "pos": "n",
-   "gender": "f",
-   "plural": "relaciones",
-   "ipa": "relaˈsjon",
-   "gl": {
-    "vi": "mối quan hệ",
-    "en": "relationship",
-    "es": "relación",
-    "pt": "relação",
-    "fr": "relation",
-    "de": "Beziehung",
-    "id": "hubungan",
-    "th": "ความสัมพันธ์",
-    "zh": "关系",
-    "ja": "関係",
-    "ko": "관계",
-    "hi": "संबंध",
-    "ar": "علاقة",
-    "ru": "отношение",
-    "tr": "ilişki"
-   },
-   "ex": {
-    "es": "Ellos tienen una buena relación de amistad.",
-    "en": "They have a good friendly relationship."
-   },
-   "rank": 791,
-   "cefr": "A1",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "caja",
-   "pos": "n",
-   "gender": "f",
-   "plural": "cajas",
-   "ipa": "ˈkaxa",
-   "gl": {
-    "vi": "hộp",
-    "en": "box",
-    "es": "caja",
-    "pt": "caixa",
-    "fr": "boîte",
-    "de": "Kiste",
-    "id": "kotak",
-    "th": "กล่อง",
-    "zh": "盒子",
-    "ja": "箱",
-    "ko": "상자",
-    "hi": "डिब्बा",
-    "ar": "صندوق",
-    "ru": "коробка",
-    "tr": "kutu"
-   },
-   "ex": {
-    "es": "Guardé los libros en una caja grande.",
-    "en": "I kept the books in a large box."
-   },
-   "rank": 803,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "completamente",
-   "pos": "adv",
-   "ipa": "kompletaˈmente",
-   "gl": {
-    "vi": "hoàn toàn",
-    "en": "completely",
-    "es": "completamente",
-    "pt": "completamente",
-    "fr": "complètement",
-    "de": "völlig",
-    "id": "sepenuhnya",
-    "th": "อย่างสมบูรณ์",
-    "zh": "完全地",
-    "ja": "完全に",
-    "ko": "완전히",
-    "hi": "पूरी तरह से",
-    "ar": "تمامًا",
-    "ru": "полностью",
-    "tr": "tamamen"
-   },
-   "ex": {
-    "es": "El salón está completamente vacío.",
-    "en": "The room is completely empty."
-   },
-   "rank": 830,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "prueba",
-   "pos": "n",
-   "gender": "f",
-   "plural": "pruebas",
-   "ipa": "ˈpɾweβa",
-   "gl": {
-    "vi": "bằng chứng",
-    "en": "proof, evidence",
-    "es": "prueba",
-    "pt": "prova",
-    "fr": "preuve",
-    "de": "Beweis",
-    "id": "bukti",
-    "th": "หลักฐาน",
-    "zh": "证据",
-    "ja": "証拠",
-    "ko": "증거",
-    "hi": "सबूत",
-    "ar": "دليل",
-    "ru": "доказательство",
-    "tr": "kanıt"
-   },
-   "ex": {
-    "es": "Ellos tienen muchas pruebas del caso.",
-    "en": "They have a lot of evidence for the case."
-   },
-   "exForm": "pruebas",
-   "rank": 835,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ],
-    "ipaAi": "ˈpɾweβas"
-   }
-  },
-  {
-   "word": "blanco",
-   "pos": "adj",
-   "ipa": "ˈblanko",
-   "gl": {
-    "vi": "trắng",
-    "en": "white",
-    "es": "blanco",
-    "pt": "branco",
-    "fr": "blanc",
-    "de": "weiß",
-    "id": "putih",
-    "th": "สีขาว",
-    "zh": "白色的",
-    "ja": "白い",
-    "ko": "흰색의",
-    "hi": "सफ़ेद",
-    "ar": "أبيض",
-    "ru": "белый",
-    "tr": "beyaz"
-   },
-   "ex": {
-    "es": "Mi carro es de color blanco.",
-    "en": "My car is white."
-   },
-   "rank": 850,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ],
-    "ipaAi": "ˈblaŋko"
-   }
-  },
-  {
-   "word": "cumpleaños",
-   "pos": "n",
-   "gender": "m",
-   "plural": "cumpleaños",
-   "ipa": "kumpleˈaɲos",
-   "gl": {
-    "vi": "sinh nhật",
-    "en": "birthday",
-    "es": "cumpleaños",
-    "pt": "aniversário",
-    "fr": "anniversaire",
-    "de": "Geburtstag",
-    "id": "ulang tahun",
-    "th": "วันเกิด",
-    "zh": "生日",
-    "ja": "誕生日",
-    "ko": "생일",
-    "hi": "जन्मदिन",
-    "ar": "عيد ميلاد",
-    "ru": "день рождения",
-    "tr": "doğum günü"
-   },
-   "ex": {
-    "es": "Hoy es el cumpleaños de María.",
-    "en": "Today is María's birthday."
-   },
-   "rank": 863,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "canción",
-   "pos": "n",
-   "gender": "f",
-   "plural": "canciones",
-   "ipa": "kanˈsjon",
-   "gl": {
-    "vi": "bài hát",
-    "en": "song",
-    "es": "canción",
-    "pt": "canção",
-    "fr": "chanson",
-    "de": "Lied",
-    "id": "lagu",
-    "th": "เพลง",
-    "zh": "歌曲",
-    "ja": "歌",
-    "ko": "노래",
-    "hi": "गाना",
-    "ar": "أغنية",
-    "ru": "песня",
-    "tr": "şarkı"
-   },
-   "ex": {
-    "es": "Me gusta mucho esta canción.",
-    "en": "I really like this song."
-   },
-   "rank": 866,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "necesario",
-   "pos": "adj",
-   "ipa": "neseˈsaɾjo",
-   "gl": {
-    "vi": "cần thiết",
-    "en": "necessary",
-    "es": "necesario",
-    "pt": "necessário",
-    "fr": "nécessaire",
-    "de": "notwendig",
-    "id": "perlu",
-    "th": "จำเป็น",
-    "zh": "必要的",
-    "ja": "必要な",
-    "ko": "필요한",
-    "hi": "आवश्यक",
-    "ar": "ضروري",
-    "ru": "необходимый",
-    "tr": "gerekli"
-   },
-   "ex": {
-    "es": "Es necesario estudiar para el examen.",
-    "en": "It is necessary to study for the exam."
-   },
-   "rank": 880,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "suelo",
-   "pos": "n",
-   "gender": "m",
-   "plural": "suelos",
-   "ipa": "ˈswelo",
-   "gl": {
-    "vi": "sàn nhà / mặt đất",
-    "en": "floor / ground",
-    "es": "suelo",
-    "pt": "chão / solo",
-    "fr": "sol",
-    "de": "Boden",
-    "id": "lantai / tanah",
-    "th": "พื้น",
-    "zh": "地面 / 地板",
-    "ja": "床 / 地面",
-    "ko": "바닥 / 땅",
-    "hi": "फ़र्श / ज़मीन",
-    "ar": "أرضية",
-    "ru": "пол / земля",
-    "tr": "zemin / yer"
-   },
-   "ex": {
-    "es": "Las llaves cayeron al suelo.",
-    "en": "The keys fell to the floor."
-   },
-   "rank": 893,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "acá",
-   "pos": "adv",
-   "ipa": "aˈka",
-   "gl": {
-    "vi": "ở đây",
-    "en": "here",
-    "es": "acá",
-    "pt": "aqui",
-    "fr": "ici",
-    "de": "hier",
-    "id": "di sini",
-    "th": "ที่นี่",
-    "zh": "这里",
-    "ja": "ここ",
-    "ko": "여기",
-    "hi": "यहाँ",
-    "ar": "هنا",
-    "ru": "здесь",
-    "tr": "burada"
-   },
-   "ex": {
-    "es": "Ven acá a comer con nosotros.",
-    "en": "Come here to eat with us."
-   },
-   "rank": 896,
-   "cefr": "A2",
-   "qa": {
-    "gen": "gemini-3.6-flash",
-    "judges": [
-     "openai/gpt-oss-120b",
-     "qwen/qwen3.8-27b"
-    ],
-    "bt": "openai/gpt-oss-120b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "club",
-   "pos": "n",
-   "gender": "m",
-   "plural": "clubs",
-   "ipa": "ˈkluβ",
-   "gl": {
-    "vi": "câu lạc bộ",
-    "en": "club",
-    "es": "club",
-    "pt": "clube",
-    "fr": "club",
-    "de": "Club",
-    "id": "klub",
-    "th": "สโมสร",
-    "zh": "俱乐部",
-    "ja": "クラブ",
-    "ko": "클럽",
-    "hi": "क्लब",
-    "ar": "نادي",
-    "ru": "клуб",
-    "tr": "kulüp"
-   },
-   "ex": {
-    "es": "Mi hermano juega en el club de fútbol.",
-    "en": "My brother plays at the football club."
-   },
-   "rank": 908,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "ipaAi": "ˈkluβ"
-   }
-  },
-  {
-   "word": "broma",
-   "pos": "n",
-   "gender": "f",
-   "plural": "bromas",
-   "ipa": "ˈbɾoma",
-   "gl": {
-    "vi": "trò đùa",
-    "en": "joke",
-    "es": "broma",
-    "pt": "piada",
-    "fr": "blague",
-    "de": "Witz",
-    "id": "lelucon",
-    "th": "มุขตลก",
-    "zh": "笑话",
-    "ja": "冗談",
-    "ko": "농담",
-    "hi": "मजाक",
-    "ar": "نكتة",
-    "ru": "шутка",
-    "tr": "şaka"
-   },
-   "ex": {
-    "es": "Esa broma fue muy graciosa.",
-    "en": "That joke was very funny."
-   },
-   "rank": 911,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "media",
-   "pos": "n",
-   "gender": "f",
-   "plural": "medias",
-   "ipa": "ˈmeðja",
-   "gl": {
-    "vi": "trung bình",
-    "en": "average",
-    "es": "media",
-    "pt": "média",
-    "fr": "moyenne",
-    "de": "Durchschnitt",
-    "id": "rata-rata",
-    "th": "ค่าเฉลี่ย",
-    "zh": "平均",
-    "ja": "平均",
-    "ko": "평균",
-    "hi": "औसत",
-    "ar": "متوسط",
-    "ru": "среднее",
-    "tr": "ortalama"
-   },
-   "ex": {
-    "es": "La media de la clase es 7.",
-    "en": "The class average is 7."
-   },
-   "rank": 915,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "amable",
-   "pos": "adj",
-   "ipa": "aˈmaβle",
-   "gl": {
-    "vi": "tử tế, thân thiện",
-    "en": "kind",
-    "es": "amable",
-    "pt": "amável",
-    "fr": "aimable",
-    "de": "freundlich",
-    "id": "ramah",
-    "th": "ใจดี",
-    "zh": "友好",
-    "ja": "親切な",
-    "ko": "친절한",
-    "hi": "दयालु",
-    "ar": "لطيف",
-    "ru": "дружелюбный",
-    "tr": "nazik"
-   },
-   "ex": {
-    "es": "Es una persona muy amable.",
-    "en": "She is a very kind person."
-   },
-   "rank": 919,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "ataque",
-   "pos": "n",
-   "gender": "m",
-   "plural": "ataques",
-   "ipa": "aˈtake",
-   "gl": {
-    "vi": "cuộc tấn công",
-    "en": "attack",
-    "es": "ataque",
-    "pt": "ataque",
-    "fr": "attaque",
-    "de": "Angriff",
-    "id": "serangan",
-    "th": "การโจมตี",
-    "zh": "攻击",
-    "ja": "攻撃",
-    "ko": "공격",
-    "hi": "आक्रमण",
-    "ar": "هجوم",
-    "ru": "атака",
-    "tr": "saldırı"
-   },
-   "ex": {
-    "es": "El ejército lanzó un ataque sorpresa.",
-    "en": "The army launched a surprise attack."
-   },
-   "rank": 923,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "investigación",
-   "pos": "n",
-   "gender": "f",
-   "plural": "investigaciones",
-   "ipa": "inbestiɣaˈsjon",
-   "gl": {
-    "vi": "cuộc điều tra, nghiên cứu",
-    "en": "investigation, research",
-    "es": "investigación",
-    "pt": "pesquisa",
-    "fr": "recherche",
-    "de": "Forschung",
-    "id": "penelitian",
-    "th": "การวิจัย",
-    "zh": "研究",
-    "ja": "研究",
-    "ko": "연구",
-    "hi": "अनुसंधान",
-    "ar": "بحث",
-    "ru": "исследование",
-    "tr": "araştırma"
-   },
-   "ex": {
-    "es": "La investigación tomó dos años.",
-    "en": "The research took two years."
-   },
-   "rank": 930,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "ipaAi": "inβestiɣaˈsjon"
-   }
-  },
-  {
-   "word": "ejército",
-   "pos": "n",
-   "gender": "m",
-   "plural": "ejércitos",
-   "ipa": "eˈxeɾsito",
-   "gl": {
-    "vi": "quân đội",
-    "en": "army",
-    "es": "ejército",
-    "pt": "exército",
-    "fr": "armée",
-    "de": "Armee",
-    "id": "tentara",
-    "th": "กองทัพ",
-    "zh": "军队",
-    "ja": "軍隊",
-    "ko": "군대",
-    "hi": "सेना",
-    "ar": "جيش",
-    "ru": "армия",
-    "tr": "ordu"
-   },
-   "ex": {
-    "es": "El ejército defendió la frontera.",
-    "en": "The army defended the border."
-   },
-   "rank": 934,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "spot": true
-   }
-  },
-  {
-   "word": "nave",
-   "pos": "n",
-   "gender": "f",
-   "plural": "naves",
-   "ipa": "ˈnaβe",
-   "gl": {
-    "vi": "tàu",
-    "en": "ship",
-    "es": "embarcación grande",
-    "pt": "navio",
-    "fr": "navire",
-    "de": "Schiff",
-    "id": "kapal",
-    "th": "เรือ",
-    "zh": "船",
-    "ja": "船",
-    "ko": "배",
-    "hi": "जहाज़",
-    "ar": "سفينة",
-    "ru": "корабль",
-    "tr": "gemi"
-   },
-   "ex": {
-    "es": "La nave salió del puerto.",
-    "en": "The ship left the harbor."
-   },
-   "rank": 945,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "verdadero",
-   "pos": "adj",
-   "ipa": "beɾðaˈðeɾo",
-   "gl": {
-    "vi": "đúng",
-    "en": "true",
-    "es": "que es real o exacto",
-    "pt": "verdadeiro",
-    "fr": "vrai",
-    "de": "wahr",
-    "id": "benar",
-    "th": "จริง",
-    "zh": "真实的",
-    "ja": "本当の",
-    "ko": "진실된",
-    "hi": "सही",
-    "ar": "صحيح",
-    "ru": "истинный",
-    "tr": "gerçek"
-   },
-   "ex": {
-    "es": "Es un hecho verdadero.",
-    "en": "It is a true fact."
-   },
-   "rank": 954,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
-   "word": "libertad",
-   "pos": "n",
-   "gender": "f",
-   "plural": "libertades",
-   "ipa": "liβeɾˈtad",
-   "gl": {
-    "vi": "tự do",
-    "en": "freedom",
-    "es": "estado de no estar preso",
-    "pt": "liberdade",
-    "fr": "liberté",
-    "de": "Freiheit",
-    "id": "kebebasan",
-    "th": "เสรีภาพ",
-    "zh": "自由",
-    "ja": "自由",
-    "ko": "자유",
-    "hi": "स्वतंत्रता",
-    "ar": "حرية",
-    "ru": "свобода",
-    "tr": "özgürlük"
-   },
-   "ex": {
-    "es": "Todos desean la libertad.",
-    "en": "Everyone desires freedom."
-   },
-   "rank": 969,
-   "cefr": "A2",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.6-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "ipaAi": "liβeɾˈtað"
-   }
+  "words": [
+    {
+      "word": "arma",
+      "pos": "n",
+      "gender": "f",
+      "plural": "armas",
+      "ipa": "ˈaɾma",
+      "gl": {
+        "vi": "vũ khí",
+        "en": "weapon",
+        "es": "arma",
+        "pt": "arma",
+        "fr": "arme",
+        "de": "Waffe",
+        "id": "senjata",
+        "th": "อาวุธ",
+        "zh": "武器",
+        "ja": "武器",
+        "ko": "무기",
+        "hi": "हथियार",
+        "ar": "سلاح",
+        "ru": "оружие",
+        "tr": "silah"
+      },
+      "ex": {
+        "es": "El policía lleva un arma de fuego.",
+        "en": "The police officer carries a firearm."
+      },
+      "rank": 524,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "exTr": {
+        "es": "El policía lleva un arma de fuego.",
+        "en": "The police officer carries a firearm.",
+        "fr": "Le policier porte une arme à feu.",
+        "vi": "Cảnh sát mang theo một khẩu súng.",
+        "pt": "O policial carrega uma arma de fogo.",
+        "de": "Der Polizeibeamte trägt eine Schusswaffe.",
+        "id": "Petugas polisi itu membawa senjata api.",
+        "th": "เจ้าหน้าที่ตำรวจพกอาวุธปืน",
+        "zh": "这名警察携带着枪支。",
+        "ja": "その警察官は銃を携帯しています。",
+        "ko": "그 경찰관은 총을 휴대하고 있어요.",
+        "hi": "पुलिस अधिकारी एक बंदूक रखता है।",
+        "ar": "يحمل ضابط الشرطة سلاحًا ناريًا.",
+        "ru": "Полицейский носит огнестрельное оружие.",
+        "tr": "Polis memuru bir ateşli silah taşıyor."
+      }
+    },
+    {
+      "word": "último",
+      "pos": "adj",
+      "ipa": "ˈultimo",
+      "gl": {
+        "vi": "cuối cùng",
+        "en": "last",
+        "es": "último",
+        "pt": "último",
+        "fr": "dernier",
+        "de": "letzter",
+        "id": "terakhir",
+        "th": "สุดท้าย",
+        "zh": "最后的",
+        "ja": "最後の",
+        "ko": "마지막",
+        "hi": "अंतिम",
+        "ar": "أخير",
+        "ru": "последний",
+        "tr": "son"
+      },
+      "ex": {
+        "es": "Es el último día de clases.",
+        "en": "It is the last day of classes."
+      },
+      "rank": 542,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Es el último día de clases.",
+        "en": "It is the last day of classes.",
+        "fr": "C'est le dernier jour de cours.",
+        "vi": "Đây là ngày học cuối cùng.",
+        "pt": "É o último dia de aula.",
+        "de": "Es ist der letzte Unterrichtstag.",
+        "id": "Ini adalah hari terakhir kelas.",
+        "th": "วันนี้เป็นวันเรียนวันสุดท้าย",
+        "zh": "这是上课的最后一天。",
+        "ja": "今日は授業の最終日です。",
+        "ko": "오늘은 수업 마지막 날이에요.",
+        "hi": "यह कक्षाओं का अंतिम दिन है।",
+        "ar": "إنه اليوم الأخير من الدروس.",
+        "ru": "Это последний день занятий.",
+        "tr": "Derslerin son günü."
+      }
+    },
+    {
+      "word": "música",
+      "pos": "n",
+      "gender": "f",
+      "unc": true,
+      "ipa": "ˈmusika",
+      "gl": {
+        "vi": "âm nhạc",
+        "en": "music",
+        "es": "música",
+        "pt": "música",
+        "fr": "musique",
+        "de": "Musik",
+        "id": "musik",
+        "th": "ดนตรี",
+        "zh": "音乐",
+        "ja": "音楽",
+        "ko": "음악",
+        "hi": "संगीत",
+        "ar": "موسيقى",
+        "ru": "музыка",
+        "tr": "müzik"
+      },
+      "ex": {
+        "es": "Me gusta escuchar música alegre.",
+        "en": "I like listening to cheerful music."
+      },
+      "rank": 577,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Me gusta escuchar música alegre.",
+        "en": "I like listening to cheerful music.",
+        "fr": "J'aime écouter de la musique joyeuse.",
+        "vi": "Tôi thích nghe nhạc vui tươi.",
+        "pt": "Gosto de ouvir música alegre.",
+        "de": "Ich höre gern fröhliche Musik.",
+        "id": "Saya suka mendengarkan musik yang ceria.",
+        "th": "ฉันชอบฟังเพลงที่สดใส",
+        "zh": "我喜欢听欢快的音乐。",
+        "ja": "明るい音楽を聴くのが好きです。",
+        "ko": "저는 신나는 음악 듣는 것을 좋아해요.",
+        "hi": "मुझे उत्साहपूर्ण संगीत सुनना पसंद है।",
+        "ar": "أحب الاستماع إلى الموسيقى المبهجة.",
+        "ru": "Я люблю слушать весёлую музыку.",
+        "tr": "Neşeli müzik dinlemeyi severim."
+      }
+    },
+    {
+      "word": "hospital",
+      "pos": "n",
+      "gender": "m",
+      "plural": "hospitales",
+      "ipa": "ospiˈtal",
+      "gl": {
+        "vi": "bệnh viện",
+        "en": "hospital",
+        "es": "hospital",
+        "pt": "hospital",
+        "fr": "hôpital",
+        "de": "Krankenhaus",
+        "id": "rumah sakit",
+        "th": "โรงพยาบาล",
+        "zh": "医院",
+        "ja": "病院",
+        "ko": "병원",
+        "hi": "अस्पताल",
+        "ar": "مستشفى",
+        "ru": "больница",
+        "tr": "hastane"
+      },
+      "ex": {
+        "es": "Mi hermano trabaja en el hospital.",
+        "en": "My brother works at the hospital."
+      },
+      "rank": 596,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Mi hermano trabaja en el hospital.",
+        "en": "My brother works at the hospital.",
+        "fr": "Mon frère travaille à l'hôpital.",
+        "vi": "Anh trai tôi làm việc ở bệnh viện.",
+        "pt": "Meu irmão trabalha no hospital.",
+        "de": "Mein Bruder arbeitet im Krankenhaus.",
+        "id": "Kakak laki-laki saya bekerja di rumah sakit.",
+        "th": "พี่ชายของฉันทำงานที่โรงพยาบาล",
+        "zh": "我哥哥在医院工作。",
+        "ja": "兄は病院で働いています。",
+        "ko": "제 형은 병원에서 일해요.",
+        "hi": "मेरा भाई अस्पताल में काम करता है।",
+        "ar": "يعمل أخي في المستشفى.",
+        "ru": "Мой брат работает в больнице.",
+        "tr": "Erkek kardeşim hastanede çalışıyor."
+      }
+    },
+    {
+      "word": "médico",
+      "pos": "n",
+      "gender": "m",
+      "plural": "médicos",
+      "ipa": "ˈmeðiko",
+      "gl": {
+        "vi": "bác sĩ",
+        "en": "doctor",
+        "es": "médico",
+        "pt": "médico",
+        "fr": "médecin",
+        "de": "Arzt",
+        "id": "dokter",
+        "th": "หมอ",
+        "zh": "医生",
+        "ja": "医師",
+        "ko": "의사",
+        "hi": "चिकित्सक",
+        "ar": "طبيب",
+        "ru": "врач",
+        "tr": "doktor"
+      },
+      "ex": {
+        "es": "El médico atiende a los enfermos.",
+        "en": "The doctor treats the sick."
+      },
+      "rank": 704,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "El médico atiende a los enfermos.",
+        "en": "The doctor treats the sick.",
+        "fr": "Le médecin soigne les malades.",
+        "vi": "Bác sĩ điều trị cho người bệnh.",
+        "pt": "O médico trata os doentes.",
+        "de": "Der Arzt behandelt die Kranken.",
+        "id": "Dokter itu merawat orang sakit.",
+        "th": "หมอรักษาคนป่วย",
+        "zh": "医生治疗病人。",
+        "ja": "医者は病人を治療します。",
+        "ko": "의사는 아픈 사람들을 치료해요.",
+        "hi": "डॉक्टर बीमारों का इलाज करता है।",
+        "ar": "يعالج الطبيب المرضى.",
+        "ru": "Врач лечит больных.",
+        "tr": "Doktor hastaları tedavi eder."
+      }
+    },
+    {
+      "word": "futuro",
+      "pos": "n",
+      "gender": "m",
+      "plural": "futuros",
+      "ipa": "fuˈtuɾo",
+      "gl": {
+        "vi": "tương lai",
+        "en": "future",
+        "es": "futuro",
+        "pt": "futuro",
+        "fr": "futur",
+        "de": "Zukunft",
+        "id": "masa depan",
+        "th": "อนาคต",
+        "zh": "未来",
+        "ja": "未来",
+        "ko": "미래",
+        "hi": "भविष्य",
+        "ar": "مستقبل",
+        "ru": "будущее",
+        "tr": "gelecek"
+      },
+      "ex": {
+        "es": "Ellos piensan en su futuro.",
+        "en": "They think about their future."
+      },
+      "rank": 712,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Ellos piensan en su futuro.",
+        "en": "They think about their future.",
+        "fr": "Ils pensent à leur avenir.",
+        "vi": "Họ nghĩ về tương lai của mình.",
+        "pt": "Eles pensam no futuro deles.",
+        "de": "Sie denken an ihre Zukunft.",
+        "id": "Mereka memikirkan masa depan mereka.",
+        "th": "พวกเขาคิดถึงอนาคตของตัวเอง",
+        "zh": "他们思考自己的未来。",
+        "ja": "彼らは自分たちの将来を考えます。",
+        "ko": "그들은 자신들의 미래를 생각해요.",
+        "hi": "वे अपने भविष्य के बारे में सोचते हैं।",
+        "ar": "يفكرون في مستقبلهم.",
+        "ru": "Они думают о своём будущем.",
+        "tr": "Kendi geleceklerini düşünüyorlar."
+      }
+    },
+    {
+      "word": "novia",
+      "pos": "n",
+      "gender": "f",
+      "plural": "novias",
+      "ipa": "ˈnoβja",
+      "gl": {
+        "vi": "bạn gái",
+        "en": "girlfriend",
+        "es": "novia",
+        "pt": "namorada",
+        "fr": "petite amie",
+        "de": "Freundin",
+        "id": "pacar (wanita)",
+        "th": "แฟน (ผู้หญิง)",
+        "zh": "女朋友",
+        "ja": "彼女",
+        "ko": "여자친구",
+        "hi": "प्रेमिका",
+        "ar": "حبيبة",
+        "ru": "девушка",
+        "tr": "sevgili"
+      },
+      "ex": {
+        "es": "Ana es la novia de Juan.",
+        "en": "Ana is Juan's girlfriend."
+      },
+      "rank": 720,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Ana es la novia de Juan.",
+        "en": "Ana is Juan's girlfriend.",
+        "fr": "Ana est la petite amie de Juan.",
+        "vi": "Ana là bạn gái của Juan.",
+        "pt": "Ana é a namorada de Juan.",
+        "de": "Ana ist Juans Freundin.",
+        "id": "Ana adalah pacar Juan.",
+        "th": "Ana เป็นแฟนของ Juan",
+        "zh": "Ana 是 Juan 的女朋友。",
+        "ja": "AnaはJuanの彼女です。",
+        "ko": "Ana는 Juan의 여자친구예요.",
+        "hi": "Ana, Juan की प्रेमिका है।",
+        "ar": "Ana هي حبيبة Juan.",
+        "ru": "Ana — девушка Juan.",
+        "tr": "Ana, Juan'ın kız arkadaşı."
+      }
+    },
+    {
+      "word": "negro",
+      "pos": "adj",
+      "ipa": "ˈneɣɾo",
+      "gl": {
+        "vi": "màu đen",
+        "en": "black",
+        "es": "negro",
+        "pt": "preto",
+        "fr": "noir",
+        "de": "schwarz",
+        "id": "hitam",
+        "th": "สีดำ",
+        "zh": "黑色",
+        "ja": "黒い",
+        "ko": "검은색의",
+        "hi": "काला",
+        "ar": "أسود",
+        "ru": "черный",
+        "tr": "siyah"
+      },
+      "ex": {
+        "es": "El perro negro corre en el parque.",
+        "en": "The black dog runs in the park."
+      },
+      "rank": 739,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "El perro negro corre en el parque.",
+        "en": "The black dog runs in the park.",
+        "fr": "Le chien noir court dans le parc.",
+        "vi": "Con chó đen chạy trong công viên.",
+        "pt": "O cachorro preto corre no parque.",
+        "de": "Der schwarze Hund läuft im Park.",
+        "id": "Anjing hitam itu berlari di taman.",
+        "th": "สุนัขสีดำวิ่งในสวนสาธารณะ",
+        "zh": "黑狗在公园里跑。",
+        "ja": "黒い犬が公園を走ります。",
+        "ko": "검은 개가 공원에서 달려요.",
+        "hi": "काला कुत्ता पार्क में दौड़ता है।",
+        "ar": "يجري الكلب الأسود في الحديقة.",
+        "ru": "Чёрная собака бежит в парке.",
+        "tr": "Siyah köpek parkta koşuyor."
+      }
+    },
+    {
+      "word": "asesinato",
+      "pos": "n",
+      "gender": "m",
+      "plural": "asesinatos",
+      "ipa": "asesiˈnato",
+      "gl": {
+        "vi": "vụ án mạng",
+        "en": "murder",
+        "es": "asesinato",
+        "pt": "assassinato",
+        "fr": "meurtre",
+        "de": "Mord",
+        "id": "pembunuhan",
+        "th": "การฆาตกรรม",
+        "zh": "谋杀",
+        "ja": "殺人",
+        "ko": "살인",
+        "hi": "हत्या",
+        "ar": "جريمة قتل",
+        "ru": "убийство",
+        "tr": "cinayet"
+      },
+      "ex": {
+        "es": "La policía investiga el asesinato.",
+        "en": "The police are investigating the murder."
+      },
+      "rank": 745,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "La policía investiga el asesinato.",
+        "en": "The police are investigating the murder.",
+        "fr": "La police enquête sur le meurtre.",
+        "vi": "Cảnh sát đang điều tra vụ giết người.",
+        "pt": "A polícia está investigando o assassinato.",
+        "de": "Die Polizei untersucht den Mord.",
+        "id": "Polisi sedang menyelidiki pembunuhan itu.",
+        "th": "ตำรวจกำลังสืบสวนคดีฆาตกรรม",
+        "zh": "警察正在调查这起谋杀案。",
+        "ja": "警察は殺人事件を捜査しています。",
+        "ko": "경찰이 살인 사건을 수사하고 있어요.",
+        "hi": "पुलिस हत्या की जाँच कर रही है।",
+        "ar": "تحقق الشرطة في جريمة القتل.",
+        "ru": "Полиция расследует убийство.",
+        "tr": "Polis cinayeti araştırıyor."
+      }
+    },
+    {
+      "word": "cita",
+      "pos": "n",
+      "gender": "f",
+      "plural": "citas",
+      "ipa": "ˈsita",
+      "gl": {
+        "vi": "cuộc hẹn",
+        "en": "appointment",
+        "es": "cita",
+        "pt": "consulta",
+        "fr": "rendez-vous",
+        "de": "Termin",
+        "id": "janji temu",
+        "th": "การนัดหมาย",
+        "zh": "预约",
+        "ja": "予約",
+        "ko": "약속",
+        "hi": "नियुक्ति",
+        "ar": "موعد",
+        "ru": "встреча, приём",
+        "tr": "randevu"
+      },
+      "ex": {
+        "es": "Tengo una cita con el médico mañana.",
+        "en": "I have an appointment with the doctor tomorrow."
+      },
+      "rank": 751,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Tengo una cita con el médico mañana.",
+        "en": "I have an appointment with the doctor tomorrow.",
+        "fr": "J'ai un rendez-vous chez le médecin demain.",
+        "vi": "Ngày mai tôi có hẹn với bác sĩ.",
+        "pt": "Tenho uma consulta com o médico amanhã.",
+        "de": "Ich habe morgen einen Termin beim Arzt.",
+        "id": "Besok saya punya janji dengan dokter.",
+        "th": "พรุ่งนี้ฉันมีนัดกับหมอ",
+        "zh": "我明天和医生有约。",
+        "ja": "明日、医者の予約があります。",
+        "ko": "내일 의사와 약속이 있어요.",
+        "hi": "कल डॉक्टर के साथ मेरी मुलाकात है।",
+        "ar": "لديّ موعد مع الطبيب غدًا.",
+        "ru": "Завтра у меня приём у врача.",
+        "tr": "Yarın doktorla randevum var."
+      }
+    },
+    {
+      "word": "negocio",
+      "pos": "n",
+      "gender": "m",
+      "plural": "negocios",
+      "ipa": "neˈɣosjo",
+      "gl": {
+        "vi": "doanh nghiệp",
+        "en": "business",
+        "es": "negocio",
+        "pt": "negócio",
+        "fr": "commerce",
+        "de": "Geschäft",
+        "id": "bisnis",
+        "th": "ธุรกิจ",
+        "zh": "生意",
+        "ja": "ビジネス",
+        "ko": "사업",
+        "hi": "व्यापार",
+        "ar": "تجارة",
+        "ru": "бизнес",
+        "tr": "iş"
+      },
+      "ex": {
+        "es": "Mi hermano abrió un nuevo negocio.",
+        "en": "My brother opened a new business."
+      },
+      "rank": 757,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Mi hermano abrió un nuevo negocio.",
+        "en": "My brother opened a new business.",
+        "fr": "Mon frère a ouvert une nouvelle entreprise.",
+        "vi": "Anh trai tôi đã mở một doanh nghiệp mới.",
+        "pt": "Meu irmão abriu um novo negócio.",
+        "de": "Mein Bruder hat ein neues Geschäft eröffnet.",
+        "id": "Kakak saya membuka usaha baru.",
+        "th": "พี่ชายของฉันเปิดธุรกิจใหม่",
+        "zh": "我哥哥开了一家新公司。",
+        "ja": "兄は新しい事業を始めました。",
+        "ko": "형이 새 사업을 시작했어요.",
+        "hi": "मेरे भाई ने एक नया व्यवसाय खोला।",
+        "ar": "افتتح أخي عملًا جديدًا.",
+        "ru": "Мой брат открыл новый бизнес.",
+        "tr": "Kardeşim yeni bir işletme açtı."
+      }
+    },
+    {
+      "word": "abogado",
+      "pos": "n",
+      "gender": "m",
+      "plural": "abogados",
+      "ipa": "aβoˈɣaðo",
+      "gl": {
+        "vi": "luật sư",
+        "en": "lawyer",
+        "es": "abogado",
+        "pt": "advogado",
+        "fr": "avocat",
+        "de": "Rechtsanwalt",
+        "id": "pengacara",
+        "th": "ทนายความ",
+        "zh": "律师",
+        "ja": "弁護士",
+        "ko": "변호사",
+        "hi": "वकील",
+        "ar": "محامٍ",
+        "ru": "адвокат",
+        "tr": "avukat"
+      },
+      "ex": {
+        "es": "Mi hermano trabaja como abogado en esta ciudad.",
+        "en": "My brother works as a lawyer in this city."
+      },
+      "rank": 768,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Mi hermano trabaja como abogado en esta ciudad.",
+        "en": "My brother works as a lawyer in this city.",
+        "fr": "Mon frère travaille comme avocat dans cette ville.",
+        "vi": "Anh trai tôi làm luật sư ở thành phố này.",
+        "pt": "Meu irmão trabalha como advogado nesta cidade.",
+        "de": "Mein Bruder arbeitet als Anwalt in dieser Stadt.",
+        "id": "Kakak saya bekerja sebagai pengacara di kota ini.",
+        "th": "พี่ชายของฉันทำงานเป็นทนายความในเมืองนี้",
+        "zh": "我哥哥在这座城市当律师。",
+        "ja": "兄はこの街で弁護士として働いています。",
+        "ko": "형은 이 도시에서 변호사로 일해요.",
+        "hi": "मेरा भाई इस शहर में वकील के रूप में काम करता है।",
+        "ar": "يعمل أخي محاميًا في هذه المدينة.",
+        "ru": "Мой брат работает адвокатом в этом городе.",
+        "tr": "Kardeşim bu şehirde avukat olarak çalışıyor."
+      }
+    },
+    {
+      "word": "ocurrir",
+      "pos": "v",
+      "ipa": "okuˈriɾ",
+      "gl": {
+        "vi": "xảy ra",
+        "en": "to happen",
+        "es": "ocurrir",
+        "pt": "acontecer",
+        "fr": "se passer",
+        "de": "geschehen",
+        "id": "terjadi",
+        "th": "เกิดขึ้น",
+        "zh": "发生",
+        "ja": "起こる",
+        "ko": "일어나다",
+        "hi": "होना",
+        "ar": "حدث",
+        "ru": "происходить",
+        "tr": "meydana gelmek"
+      },
+      "ex": {
+        "es": "¿Qué ocurre aquí afuera?",
+        "en": "What is happening out here?"
+      },
+      "exForm": "ocurre",
+      "rank": 780,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ],
+        "ipaAi": "oˈkuɾe"
+      },
+      "exTr": {
+        "es": "¿Qué ocurre aquí afuera?",
+        "en": "What is happening out here?",
+        "fr": "Que se passe-t-il ici dehors ?",
+        "vi": "Chuyện gì đang xảy ra ngoài này?",
+        "pt": "O que está acontecendo aqui fora?",
+        "de": "Was passiert hier draußen?",
+        "id": "Apa yang terjadi di luar sini?",
+        "th": "เกิดอะไรขึ้นข้างนอกนี่?",
+        "zh": "外面这里发生了什么？",
+        "ja": "ここ外で何が起きていますか？",
+        "ko": "여기 밖에서 무슨 일이 일어나고 있어요?",
+        "hi": "यहाँ बाहर क्या हो रहा है?",
+        "ar": "ماذا يحدث هنا في الخارج؟",
+        "ru": "Что происходит здесь снаружи?",
+        "tr": "Burada dışarıda ne oluyor?"
+      }
+    },
+    {
+      "word": "pelo",
+      "pos": "n",
+      "gender": "m",
+      "plural": "pelos",
+      "ipa": "ˈpelo",
+      "gl": {
+        "vi": "tóc",
+        "en": "hair",
+        "es": "pelo",
+        "pt": "cabelo",
+        "fr": "cheveux",
+        "de": "Haar",
+        "id": "rambut",
+        "th": "ผม",
+        "zh": "头发",
+        "ja": "髪",
+        "ko": "머리카락",
+        "hi": "बाल",
+        "ar": "شعر",
+        "ru": "волосы",
+        "tr": "saç"
+      },
+      "ex": {
+        "es": "Ella tiene el pelo negro y largo.",
+        "en": "She has long black hair."
+      },
+      "rank": 785,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Ella tiene el pelo negro y largo.",
+        "en": "She has long black hair.",
+        "fr": "Elle a de longs cheveux noirs.",
+        "vi": "Cô ấy có mái tóc đen dài.",
+        "pt": "Ela tem cabelo preto e comprido.",
+        "de": "Sie hat langes schwarzes Haar.",
+        "id": "Dia punya rambut hitam yang panjang.",
+        "th": "เธอมีผมสีดำยาว",
+        "zh": "她有一头长长的黑发。",
+        "ja": "彼女は長くて黒い髪をしています。",
+        "ko": "그녀는 길고 검은 머리를 가졌어요.",
+        "hi": "उसके लंबे काले बाल हैं।",
+        "ar": "لديها شعر أسود طويل.",
+        "ru": "У неё длинные чёрные волосы.",
+        "tr": "Uzun siyah saçları var."
+      }
+    },
+    {
+      "word": "relación",
+      "pos": "n",
+      "gender": "f",
+      "plural": "relaciones",
+      "ipa": "relaˈsjon",
+      "gl": {
+        "vi": "mối quan hệ",
+        "en": "relationship",
+        "es": "relación",
+        "pt": "relação",
+        "fr": "relation",
+        "de": "Beziehung",
+        "id": "hubungan",
+        "th": "ความสัมพันธ์",
+        "zh": "关系",
+        "ja": "関係",
+        "ko": "관계",
+        "hi": "संबंध",
+        "ar": "علاقة",
+        "ru": "отношение",
+        "tr": "ilişki"
+      },
+      "ex": {
+        "es": "Ellos tienen una buena relación de amistad.",
+        "en": "They have a good friendly relationship."
+      },
+      "rank": 791,
+      "cefr": "A1",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Ellos tienen una buena relación de amistad.",
+        "en": "They have a good friendly relationship.",
+        "fr": "Ils ont une bonne relation amicale.",
+        "vi": "Họ có mối quan hệ bạn bè tốt.",
+        "pt": "Eles têm uma boa relação de amizade.",
+        "de": "Sie haben eine gute freundschaftliche Beziehung.",
+        "id": "Mereka punya hubungan pertemanan yang baik.",
+        "th": "พวกเขามีความสัมพันธ์ฉันเพื่อนที่ดี",
+        "zh": "他们有着良好的朋友关系。",
+        "ja": "彼らは良い友達関係にあります。",
+        "ko": "그들은 좋은 친구 관계를 가지고 있어요.",
+        "hi": "उनका अच्छा दोस्ताना संबंध है।",
+        "ar": "لديهم علاقة صداقة جيدة.",
+        "ru": "У них хорошие дружеские отношения.",
+        "tr": "İyi bir arkadaşlık ilişkileri var."
+      }
+    },
+    {
+      "word": "caja",
+      "pos": "n",
+      "gender": "f",
+      "plural": "cajas",
+      "ipa": "ˈkaxa",
+      "gl": {
+        "vi": "hộp",
+        "en": "box",
+        "es": "caja",
+        "pt": "caixa",
+        "fr": "boîte",
+        "de": "Kiste",
+        "id": "kotak",
+        "th": "กล่อง",
+        "zh": "盒子",
+        "ja": "箱",
+        "ko": "상자",
+        "hi": "डिब्बा",
+        "ar": "صندوق",
+        "ru": "коробка",
+        "tr": "kutu"
+      },
+      "ex": {
+        "es": "Guardé los libros en una caja grande.",
+        "en": "I kept the books in a large box."
+      },
+      "rank": 803,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exTr": {
+        "es": "Guardé los libros en una caja grande.",
+        "en": "I kept the books in a large box.",
+        "fr": "J'ai gardé les livres dans une grande boîte.",
+        "vi": "Tôi đã để sách trong một chiếc hộp lớn.",
+        "pt": "Guardei os livros em uma caixa grande.",
+        "de": "Ich habe die Bücher in einer großen Kiste aufbewahrt.",
+        "id": "Saya menyimpan buku-buku itu di kotak besar.",
+        "th": "ฉันเก็บหนังสือไว้ในกล่องใหญ่",
+        "zh": "我把书放在一个大盒子里。",
+        "ja": "本を大きな箱に入れておきました。",
+        "ko": "책들을 큰 상자에 보관했어요.",
+        "hi": "मैंने किताबें एक बड़े डिब्बे में रखीं।",
+        "ar": "احتفظت بالكتب في صندوق كبير.",
+        "ru": "Я хранил книги в большой коробке.",
+        "tr": "Kitapları büyük bir kutuda sakladım."
+      }
+    },
+    {
+      "word": "completamente",
+      "pos": "adv",
+      "ipa": "kompletaˈmente",
+      "gl": {
+        "vi": "hoàn toàn",
+        "en": "completely",
+        "es": "completamente",
+        "pt": "completamente",
+        "fr": "complètement",
+        "de": "völlig",
+        "id": "sepenuhnya",
+        "th": "อย่างสมบูรณ์",
+        "zh": "完全地",
+        "ja": "完全に",
+        "ko": "완전히",
+        "hi": "पूरी तरह से",
+        "ar": "تمامًا",
+        "ru": "полностью",
+        "tr": "tamamen"
+      },
+      "ex": {
+        "es": "El salón está completamente vacío.",
+        "en": "The room is completely empty."
+      },
+      "rank": 830,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "prueba",
+      "pos": "n",
+      "gender": "f",
+      "plural": "pruebas",
+      "ipa": "ˈpɾweβa",
+      "gl": {
+        "vi": "bằng chứng",
+        "en": "proof, evidence",
+        "es": "prueba",
+        "pt": "prova",
+        "fr": "preuve",
+        "de": "Beweis",
+        "id": "bukti",
+        "th": "หลักฐาน",
+        "zh": "证据",
+        "ja": "証拠",
+        "ko": "증거",
+        "hi": "सबूत",
+        "ar": "دليل",
+        "ru": "доказательство",
+        "tr": "kanıt"
+      },
+      "ex": {
+        "es": "Ellos tienen muchas pruebas del caso.",
+        "en": "They have a lot of evidence for the case."
+      },
+      "exForm": "pruebas",
+      "rank": 835,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ],
+        "ipaAi": "ˈpɾweβas"
+      }
+    },
+    {
+      "word": "blanco",
+      "pos": "adj",
+      "ipa": "ˈblanko",
+      "gl": {
+        "vi": "trắng",
+        "en": "white",
+        "es": "blanco",
+        "pt": "branco",
+        "fr": "blanc",
+        "de": "weiß",
+        "id": "putih",
+        "th": "สีขาว",
+        "zh": "白色的",
+        "ja": "白い",
+        "ko": "흰색의",
+        "hi": "सफ़ेद",
+        "ar": "أبيض",
+        "ru": "белый",
+        "tr": "beyaz"
+      },
+      "ex": {
+        "es": "Mi carro es de color blanco.",
+        "en": "My car is white."
+      },
+      "rank": 850,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ],
+        "ipaAi": "ˈblaŋko"
+      }
+    },
+    {
+      "word": "cumpleaños",
+      "pos": "n",
+      "gender": "m",
+      "plural": "cumpleaños",
+      "ipa": "kumpleˈaɲos",
+      "gl": {
+        "vi": "sinh nhật",
+        "en": "birthday",
+        "es": "cumpleaños",
+        "pt": "aniversário",
+        "fr": "anniversaire",
+        "de": "Geburtstag",
+        "id": "ulang tahun",
+        "th": "วันเกิด",
+        "zh": "生日",
+        "ja": "誕生日",
+        "ko": "생일",
+        "hi": "जन्मदिन",
+        "ar": "عيد ميلاد",
+        "ru": "день рождения",
+        "tr": "doğum günü"
+      },
+      "ex": {
+        "es": "Hoy es el cumpleaños de María.",
+        "en": "Today is María's birthday."
+      },
+      "rank": 863,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "canción",
+      "pos": "n",
+      "gender": "f",
+      "plural": "canciones",
+      "ipa": "kanˈsjon",
+      "gl": {
+        "vi": "bài hát",
+        "en": "song",
+        "es": "canción",
+        "pt": "canção",
+        "fr": "chanson",
+        "de": "Lied",
+        "id": "lagu",
+        "th": "เพลง",
+        "zh": "歌曲",
+        "ja": "歌",
+        "ko": "노래",
+        "hi": "गाना",
+        "ar": "أغنية",
+        "ru": "песня",
+        "tr": "şarkı"
+      },
+      "ex": {
+        "es": "Me gusta mucho esta canción.",
+        "en": "I really like this song."
+      },
+      "rank": 866,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "necesario",
+      "pos": "adj",
+      "ipa": "neseˈsaɾjo",
+      "gl": {
+        "vi": "cần thiết",
+        "en": "necessary",
+        "es": "necesario",
+        "pt": "necessário",
+        "fr": "nécessaire",
+        "de": "notwendig",
+        "id": "perlu",
+        "th": "จำเป็น",
+        "zh": "必要的",
+        "ja": "必要な",
+        "ko": "필요한",
+        "hi": "आवश्यक",
+        "ar": "ضروري",
+        "ru": "необходимый",
+        "tr": "gerekli"
+      },
+      "ex": {
+        "es": "Es necesario estudiar para el examen.",
+        "en": "It is necessary to study for the exam."
+      },
+      "rank": 880,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "suelo",
+      "pos": "n",
+      "gender": "m",
+      "plural": "suelos",
+      "ipa": "ˈswelo",
+      "gl": {
+        "vi": "sàn nhà / mặt đất",
+        "en": "floor / ground",
+        "es": "suelo",
+        "pt": "chão / solo",
+        "fr": "sol",
+        "de": "Boden",
+        "id": "lantai / tanah",
+        "th": "พื้น",
+        "zh": "地面 / 地板",
+        "ja": "床 / 地面",
+        "ko": "바닥 / 땅",
+        "hi": "फ़र्श / ज़मीन",
+        "ar": "أرضية",
+        "ru": "пол / земля",
+        "tr": "zemin / yer"
+      },
+      "ex": {
+        "es": "Las llaves cayeron al suelo.",
+        "en": "The keys fell to the floor."
+      },
+      "rank": 893,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "acá",
+      "pos": "adv",
+      "ipa": "aˈka",
+      "gl": {
+        "vi": "ở đây",
+        "en": "here",
+        "es": "acá",
+        "pt": "aqui",
+        "fr": "ici",
+        "de": "hier",
+        "id": "di sini",
+        "th": "ที่นี่",
+        "zh": "这里",
+        "ja": "ここ",
+        "ko": "여기",
+        "hi": "यहाँ",
+        "ar": "هنا",
+        "ru": "здесь",
+        "tr": "burada"
+      },
+      "ex": {
+        "es": "Ven acá a comer con nosotros.",
+        "en": "Come here to eat with us."
+      },
+      "rank": 896,
+      "cefr": "A2",
+      "qa": {
+        "gen": "gemini-3.6-flash",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "club",
+      "pos": "n",
+      "gender": "m",
+      "plural": "clubs",
+      "ipa": "ˈkluβ",
+      "gl": {
+        "vi": "câu lạc bộ",
+        "en": "club",
+        "es": "club",
+        "pt": "clube",
+        "fr": "club",
+        "de": "Club",
+        "id": "klub",
+        "th": "สโมสร",
+        "zh": "俱乐部",
+        "ja": "クラブ",
+        "ko": "클럽",
+        "hi": "क्लब",
+        "ar": "نادي",
+        "ru": "клуб",
+        "tr": "kulüp"
+      },
+      "ex": {
+        "es": "Mi hermano juega en el club de fútbol.",
+        "en": "My brother plays at the football club."
+      },
+      "rank": 908,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "ipaAi": "ˈkluβ"
+      }
+    },
+    {
+      "word": "broma",
+      "pos": "n",
+      "gender": "f",
+      "plural": "bromas",
+      "ipa": "ˈbɾoma",
+      "gl": {
+        "vi": "trò đùa",
+        "en": "joke",
+        "es": "broma",
+        "pt": "piada",
+        "fr": "blague",
+        "de": "Witz",
+        "id": "lelucon",
+        "th": "มุขตลก",
+        "zh": "笑话",
+        "ja": "冗談",
+        "ko": "농담",
+        "hi": "मजाक",
+        "ar": "نكتة",
+        "ru": "шутка",
+        "tr": "şaka"
+      },
+      "ex": {
+        "es": "Esa broma fue muy graciosa.",
+        "en": "That joke was very funny."
+      },
+      "rank": 911,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "media",
+      "pos": "n",
+      "gender": "f",
+      "plural": "medias",
+      "ipa": "ˈmeðja",
+      "gl": {
+        "vi": "trung bình",
+        "en": "average",
+        "es": "media",
+        "pt": "média",
+        "fr": "moyenne",
+        "de": "Durchschnitt",
+        "id": "rata-rata",
+        "th": "ค่าเฉลี่ย",
+        "zh": "平均",
+        "ja": "平均",
+        "ko": "평균",
+        "hi": "औसत",
+        "ar": "متوسط",
+        "ru": "среднее",
+        "tr": "ortalama"
+      },
+      "ex": {
+        "es": "La media de la clase es 7.",
+        "en": "The class average is 7."
+      },
+      "rank": 915,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "amable",
+      "pos": "adj",
+      "ipa": "aˈmaβle",
+      "gl": {
+        "vi": "tử tế, thân thiện",
+        "en": "kind",
+        "es": "amable",
+        "pt": "amável",
+        "fr": "aimable",
+        "de": "freundlich",
+        "id": "ramah",
+        "th": "ใจดี",
+        "zh": "友好",
+        "ja": "親切な",
+        "ko": "친절한",
+        "hi": "दयालु",
+        "ar": "لطيف",
+        "ru": "дружелюбный",
+        "tr": "nazik"
+      },
+      "ex": {
+        "es": "Es una persona muy amable.",
+        "en": "She is a very kind person."
+      },
+      "rank": 919,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "ataque",
+      "pos": "n",
+      "gender": "m",
+      "plural": "ataques",
+      "ipa": "aˈtake",
+      "gl": {
+        "vi": "cuộc tấn công",
+        "en": "attack",
+        "es": "ataque",
+        "pt": "ataque",
+        "fr": "attaque",
+        "de": "Angriff",
+        "id": "serangan",
+        "th": "การโจมตี",
+        "zh": "攻击",
+        "ja": "攻撃",
+        "ko": "공격",
+        "hi": "आक्रमण",
+        "ar": "هجوم",
+        "ru": "атака",
+        "tr": "saldırı"
+      },
+      "ex": {
+        "es": "El ejército lanzó un ataque sorpresa.",
+        "en": "The army launched a surprise attack."
+      },
+      "rank": 923,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "investigación",
+      "pos": "n",
+      "gender": "f",
+      "plural": "investigaciones",
+      "ipa": "inbestiɣaˈsjon",
+      "gl": {
+        "vi": "cuộc điều tra, nghiên cứu",
+        "en": "investigation, research",
+        "es": "investigación",
+        "pt": "pesquisa",
+        "fr": "recherche",
+        "de": "Forschung",
+        "id": "penelitian",
+        "th": "การวิจัย",
+        "zh": "研究",
+        "ja": "研究",
+        "ko": "연구",
+        "hi": "अनुसंधान",
+        "ar": "بحث",
+        "ru": "исследование",
+        "tr": "araştırma"
+      },
+      "ex": {
+        "es": "La investigación tomó dos años.",
+        "en": "The research took two years."
+      },
+      "rank": 930,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "ipaAi": "inβestiɣaˈsjon"
+      }
+    },
+    {
+      "word": "ejército",
+      "pos": "n",
+      "gender": "m",
+      "plural": "ejércitos",
+      "ipa": "eˈxeɾsito",
+      "gl": {
+        "vi": "quân đội",
+        "en": "army",
+        "es": "ejército",
+        "pt": "exército",
+        "fr": "armée",
+        "de": "Armee",
+        "id": "tentara",
+        "th": "กองทัพ",
+        "zh": "军队",
+        "ja": "軍隊",
+        "ko": "군대",
+        "hi": "सेना",
+        "ar": "جيش",
+        "ru": "армия",
+        "tr": "ordu"
+      },
+      "ex": {
+        "es": "El ejército defendió la frontera.",
+        "en": "The army defended the border."
+      },
+      "rank": 934,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      }
+    },
+    {
+      "word": "nave",
+      "pos": "n",
+      "gender": "f",
+      "plural": "naves",
+      "ipa": "ˈnaβe",
+      "gl": {
+        "vi": "tàu",
+        "en": "ship",
+        "es": "embarcación grande",
+        "pt": "navio",
+        "fr": "navire",
+        "de": "Schiff",
+        "id": "kapal",
+        "th": "เรือ",
+        "zh": "船",
+        "ja": "船",
+        "ko": "배",
+        "hi": "जहाज़",
+        "ar": "سفينة",
+        "ru": "корабль",
+        "tr": "gemi"
+      },
+      "ex": {
+        "es": "La nave salió del puerto.",
+        "en": "The ship left the harbor."
+      },
+      "rank": 945,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "verdadero",
+      "pos": "adj",
+      "ipa": "beɾðaˈðeɾo",
+      "gl": {
+        "vi": "đúng",
+        "en": "true",
+        "es": "que es real o exacto",
+        "pt": "verdadeiro",
+        "fr": "vrai",
+        "de": "wahr",
+        "id": "benar",
+        "th": "จริง",
+        "zh": "真实的",
+        "ja": "本当の",
+        "ko": "진실된",
+        "hi": "सही",
+        "ar": "صحيح",
+        "ru": "истинный",
+        "tr": "gerçek"
+      },
+      "ex": {
+        "es": "Es un hecho verdadero.",
+        "en": "It is a true fact."
+      },
+      "rank": 954,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "libertad",
+      "pos": "n",
+      "gender": "f",
+      "plural": "libertades",
+      "ipa": "liβeɾˈtad",
+      "gl": {
+        "vi": "tự do",
+        "en": "freedom",
+        "es": "estado de no estar preso",
+        "pt": "liberdade",
+        "fr": "liberté",
+        "de": "Freiheit",
+        "id": "kebebasan",
+        "th": "เสรีภาพ",
+        "zh": "自由",
+        "ja": "自由",
+        "ko": "자유",
+        "hi": "स्वतंत्रता",
+        "ar": "حرية",
+        "ru": "свобода",
+        "tr": "özgürlük"
+      },
+      "ex": {
+        "es": "Todos desean la libertad.",
+        "en": "Everyone desires freedom."
+      },
+      "rank": 969,
+      "cefr": "A2",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.6-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "ipaAi": "liβeɾˈtað"
+      }
+    }
+  ],
+  "review": {
+    "by": "sonnet-review-B",
+    "at": "2026-11-09",
+    "checked": 34,
+    "fixed": 6,
+    "dropped": 0,
+    "sample": 7
   }
- ],
- "review": {
-  "by": "sonnet-review-B",
-  "at": "2026-11-09",
-  "checked": 34,
-  "fixed": 6,
-  "dropped": 0,
-  "sample": 7
- }
 }

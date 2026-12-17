@@ -118,3 +118,5 @@ Technical disruptions happen even in top-tier corporate venues. When facing proj
 
 ### What is the most effective way to address skeptical or hostile questions during Q&A?
 Never become defensive or argue aggressively with an attendee. Validate their analytical perspective first, separate facts from subjective interpretations, and offer an offline deep dive if the inquiry requires extensive technical modeling: *"I completely recognize why that dependency model raises concerns from a risk-management perspective. While our current simulation absorbs that variance, let us schedule a follow-up twenty-minute working session tomorrow to examine the raw telemetry logs together."*
+
+Related reading: [phrases for handling questions after a presentation](/en/blog/english-phrases-for-handling-questions-after-a-presentation/).
