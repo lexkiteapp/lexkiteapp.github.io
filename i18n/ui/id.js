@@ -1029,6 +1029,8 @@
 "Điều khoản sử dụng":"Ketentuan penggunaan",
 "Điểm mạnh":"Kelebihan",
 "Đoán nghĩa, rồi chạm để lật":"Tebak artinya, lalu ketuk untuk membalik",
+"Đoán từ của bạn trong 6 lượt, chia sẻ ô màu":"Tebak salah satu kosakatamu dalam 6 percobaan dan bagikan warnanya",
+"Đoán từ mỗi ngày":"Tebak kata harian",
 "Đoạn văn học thuật ngắn":"Teks akademik singkat",
 "Đáp án":"Jawaban",
 "Đáp án:":"Jawaban:",

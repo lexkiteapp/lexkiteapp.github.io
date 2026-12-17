@@ -10,7 +10,7 @@
 "Lần ôn tới":"Nächste Wiederholung",
 "Mọi thẻ, tiến độ FSRS, chuỗi ngày và XP – nhập lại được ở Cài đặt":"Alle Karten, FSRS-Fortschritt, Serie und XP – in den Einstellungen wieder importierbar",
 "Mức độ nhớ":"Merkstufe",
-"Nghĩa của từ":"Bedeutungen",
+"Nghĩa của từ":"Bedeutung",
 "Ngữ cảnh đã lưu":"Gespeicherter Kontext",
 "Sao lưu đầy đủ (.json)":"Vollständige Sicherung (.json)",
 "Số lần ôn":"Wiederholungen",
