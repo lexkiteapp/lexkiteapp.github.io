@@ -231,3 +231,5 @@ It depends on the team. In many workplaces it is fine, especially with a poor co
 ### How do I show time zones clearly in an invitation?
 
 Write the day and date in words, the time with a.m. or p.m. (or the 24-hour clock), and the time zone or city, for example *Tuesday 14 March, 9:00 a.m. London time*. Ideally add the local time for each key participant. Daylight saving changes can shift the difference, so check your calendar.
+
+Related reading: [English for IT support and helpdesk](/en/blog/english-for-it-support-and-helpdesk/), [English for online tutoring](/en/blog/english-for-online-tutoring-and-teaching-remotely/) and [English for freelancers and remote clients](/en/blog/english-for-freelancers-and-remote-clients/).

@@ -249,3 +249,5 @@ Mostly yes, but Writing needs a slightly more formal tone. In Speaking you can s
 ### How do I check that a collocation is correct?
 
 Look it up in a learner's dictionary that shows example sentences, and notice which verbs and adjectives appear beside the noun. If you cannot find the pair, choose a more common one.
+
+Related reading: [how to write a university personal statement in English](/en/blog/how-to-write-a-university-personal-statement-in-english/).

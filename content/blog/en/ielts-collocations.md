@@ -170,3 +170,5 @@ Memorising whole sentences to reproduce in the exam is risky because they may no
 Check whether it appears in example sentences in a reliable learner's dictionary or in published texts. If you cannot find it, choose a combination you have already seen used.
 
 To see how vocabulary is marked, read about [lexical resource in IELTS](/en/blog/lexical-resource-ielts/).
+
+Related reading: [collocations with take, have and get](/en/blog/collocations-with-take-have-and-get/).

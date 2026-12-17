@@ -239,3 +239,7 @@ Reply in the same thread so the reader sees the original message, wait a reasona
 Yes, as a starting point. Templates help with structure and standard phrases. Always adapt the purpose, details and request to the real situation, because a generic email is easy to ignore.
 
 To sound courteous in every message, use our [polite English phrases for work](/en/blog/polite-english-at-work/).
+
+Related reading: [English for short work messages and chat](/en/blog/english-for-short-work-messages-and-chat/).
+
+More reading: [how to write a scholarship essay in English](/en/blog/how-to-write-a-scholarship-essay-in-english/).

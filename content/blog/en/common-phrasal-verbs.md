@@ -231,3 +231,5 @@ A good learner's dictionary marks it, usually by placing *sth* or *sb* between o
 ### Is "pick up" the same as "pick"?
 
 No. *Pick* means choose (*Pick a card*), while *pick up* means lift or collect (*Pick up your bag; I'll pick you up at eight*). The particle changes the meaning.
+
+Related reading: [collocations with take, have and get](/en/blog/collocations-with-take-have-and-get/), [phrasal verbs for everyday life at home](/en/blog/phrasal-verbs-for-everyday-life-at-home/) and [phrasal verbs with take and put](/en/blog/phrasal-verbs-with-take-and-put/).

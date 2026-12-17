@@ -219,3 +219,5 @@ No. *Neither* already means *not one and not the other*, so adding *don't* makes
 Both are found in careful English. *None of the students was late* stresses *not one*. *None of the students were late* treats the group as plural. With uncountable nouns, use the singular: *None of the milk is left*.
 
 Lexkite is not affiliated with any exam provider.
+
+Related reading: [quantifiers: much, many, few, little and a lot of](/en/blog/quantifiers-much-many-few-little-a-lot-of/).
