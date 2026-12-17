@@ -23010,6 +23010,386 @@
    "intent": "informational",
    "type": "evergreen",
    "lang": "en"
+  },
+  {
+   "slug": "english-phone-and-voice-message-etiquette",
+   "keyword": "english voicemail and voice message phrases",
+   "category": "ky-nang",
+   "tags": [
+    "conversation",
+    "voicemail",
+    "phone"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/review"
+   ],
+   "angle": "Leaving a clear voicemail (who, why, what next, number), voice-message habits, polite closings, returning a call; scripts to adapt. Do not duplicate the phone-calls post: focus on voicemail and voice ",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-phrases-for-giving-and-receiving-compliments",
+   "keyword": "english compliments and responses",
+   "category": "ky-nang",
+   "tags": [
+    "conversation",
+    "compliments",
+    "social-english"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/library"
+   ],
+   "angle": "How to give specific compliments, natural replies (not only \"thank you\"), how modest or direct replies differ across cultures without stereotyping; examples at work and socially.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-phrases-for-making-friends-and-socialising",
+   "keyword": "english phrases for making friends",
+   "category": "ky-nang",
+   "tags": [
+    "conversation",
+    "friends",
+    "phrases"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/review"
+   ],
+   "angle": "Starting a conversation, asking follow-up questions, inviting someone, keeping in touch, polite refusals; register notes; cultural cautions (avoid stereotypes). Original mini-dialogues.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "how-to-ask-for-help-and-clarification-in-english",
+   "keyword": "how to ask for clarification in english",
+   "category": "ky-nang",
+   "tags": [
+    "conversation",
+    "clarification",
+    "phrases"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/practice/test"
+   ],
+   "angle": "Checking understanding, asking someone to repeat or slow down, paraphrasing to confirm, asking for examples, polite requests at work and in daily life; survival phrases that keep the conversation aliv",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "how-to-disagree-politely-in-english",
+   "keyword": "how to disagree politely in english",
+   "category": "ky-nang",
+   "tags": [
+    "conversation",
+    "politeness",
+    "discussion"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/grammar"
+   ],
+   "angle": "Softening disagreement (I see your point, but...; I am not sure I agree), hedging, asking questions instead, body of tone; examples in meetings, class and friends; avoid sounding rude with \"No, you ar",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-listening-section-3-and-4-strategies",
+   "keyword": "ielts listening section 3 and 4",
+   "category": "ielts",
+   "tags": [
+    "ielts-listening",
+    "academic-listening",
+    "strategy"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/practice/test"
+   ],
+   "angle": "What is different from sections 1 and 2: more speakers, academic topics, opinions, lecture signposting. Habits: read questions during pause, predict word type, track the speaker's change of mind, dist",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-reading-matching-features-and-information",
+   "keyword": "ielts matching information and matching features",
+   "category": "ielts",
+   "tags": [
+    "ielts-reading",
+    "matching",
+    "strategy"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/test",
+    "/#/library"
+   ],
+   "angle": "How the two task types differ, how to locate paragraph-level ideas, paraphrase spotting, handling the same letter used more than once. No exam statistics.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-speaking-part-1-topics-and-answers",
+   "keyword": "ielts speaking part 1 topics",
+   "category": "ielts",
+   "tags": [
+    "ielts-speaking",
+    "part-1",
+    "topics"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/library"
+   ],
+   "angle": "Everyday topics (home, work or study, hobbies, food, transport) and a simple answer shape: direct answer, reason, small example. Show how to avoid memorised answers and one-word replies. Original samp",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-speaking-part-2-cue-card-strategy",
+   "keyword": "ielts speaking part 2 cue card",
+   "category": "ielts",
+   "tags": [
+    "ielts-speaking",
+    "part-2",
+    "strategy"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/practice/test"
+   ],
+   "angle": "How to use the one minute of preparation: choose a story you can tell, note keywords not sentences, structure (set-up, detail, feeling, link to now), recover when you run out of ideas, extend with des",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-speaking-vocabulary-for-opinions-and-agreement",
+   "keyword": "ielts speaking phrases for giving opinions",
+   "category": "ielts",
+   "tags": [
+    "ielts-speaking",
+    "phrases",
+    "opinions"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/practice/test"
+   ],
+   "angle": "Natural phrases for opinions, partial agreement, hedging and reasons for Part 3; avoid learned openers repeated every answer; show intonation and pausing tips in text.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-time-management-on-test-day-language-skills",
+   "keyword": "how to manage time in the ielts writing test",
+   "category": "ielts",
+   "tags": [
+    "ielts-writing",
+    "time-management",
+    "strategy"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/write",
+    "/#/grammar"
+   ],
+   "angle": "A sensible split of planning, writing and checking across both tasks; what to cut when short of time; a checking routine for grammar slips (articles, plurals, agreement). No official time promises bey",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-vocabulary-for-describing-trends",
+   "keyword": "ielts vocabulary for describing trends",
+   "category": "ielts",
+   "tags": [
+    "ielts-vocabulary",
+    "task-1",
+    "trends"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/practice/learn"
+   ],
+   "angle": "Verbs, nouns and adverbs for rise, fall, fluctuation, stability with correct prepositions (rose by / rose to), degree adverbs, and typical collocation errors. Original example sentences.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-vocabulary-for-society-and-culture",
+   "keyword": "ielts vocabulary for society and culture",
+   "category": "ielts",
+   "tags": [
+    "ielts-vocabulary",
+    "topics",
+    "society"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/review"
+   ],
+   "angle": "Topic vocabulary in context with collocations (social change, tradition, community, generation gap), not a word list: show how to use each in an argument. Neutral, evergreen.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-writing-task-1-comparing-and-contrasting-language",
+   "keyword": "comparing and contrasting language for ielts task 1",
+   "category": "ielts",
+   "tags": [
+    "ielts-writing",
+    "task-1",
+    "comparison"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/grammar",
+    "/#/write"
+   ],
+   "angle": "Grammar and phrases for comparing data: comparatives and superlatives, \"whereas/while\", \"in contrast\", proportions, approximations, avoiding repetition. Use invented data only; teach the language, not",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "ielts-writing-task-2-agree-disagree-essay",
+   "keyword": "ielts agree or disagree essay",
+   "category": "ielts",
+   "tags": [
+    "ielts-writing",
+    "task-2",
+    "opinion"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/write",
+    "/#/grammar"
+   ],
+   "angle": "Choosing a clear position (full, partial or balanced) and keeping it consistent; plan in five minutes; thesis sentence patterns; body paragraphs with claim-explain-example; common failure: changing op",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "toeic-grammar-prepositions-and-conjunctions",
+   "keyword": "toeic grammar prepositions and conjunctions",
+   "category": "toeic",
+   "tags": [
+    "toeic-grammar",
+    "prepositions",
+    "conjunctions"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/grammar",
+    "/#/practice/test"
+   ],
+   "angle": "Choosing between despite/although, because/because of, during/while, until/by, as soon as; how to decide in a gap-fill from the structure that follows. Original examples.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "toeic-part-2-question-response-strategies",
+   "keyword": "toeic part 2 question and response",
+   "category": "toeic",
+   "tags": [
+    "toeic-listening",
+    "part-2",
+    "strategy"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/practice/test"
+   ],
+   "angle": "Question words and typical natural responses, indirect answers, similar-sounding distractors, listening for the first words. Original example exchanges.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "toeic-reading-time-management",
+   "keyword": "toeic reading time management",
+   "category": "toeic",
+   "tags": [
+    "toeic-reading",
+    "time-management",
+    "strategy"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/test",
+    "/#/library"
+   ],
+   "angle": "Approach the sections in a flexible order, how long to spend per item type, skimming for structure in long texts, guessing sensibly. Do not quote official timing figures as fact beyond saying the read",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "toeic-vocabulary-for-meetings-and-office-life",
+   "keyword": "toeic vocabulary for meetings and office life",
+   "category": "toeic",
+   "tags": [
+    "toeic-vocabulary",
+    "office",
+    "meetings"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/review"
+   ],
+   "angle": "Contextual vocabulary (agenda, postpone, attend, deadline, colleague, minutes) in short example sentences, collocations, and typical misuse; link to polite business phrases without repeating them.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "toeic-vocabulary-for-travel-and-shopping",
+   "keyword": "toeic vocabulary for travel and shopping",
+   "category": "toeic",
+   "tags": [
+    "toeic-vocabulary",
+    "travel",
+    "shopping"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/practice/learn"
+   ],
+   "angle": "Everyday transactional vocabulary (reservation, refund, receipt, itinerary, complimentary) with example sentences and collocation notes; show the difference between near-synonyms.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
   }
  ]
 }
