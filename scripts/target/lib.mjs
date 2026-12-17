@@ -32,7 +32,8 @@ export function writeReport(core, rep) {
 }
 export const nextCoreFile = (tl, k = 0) => { const n = coreFiles(tl).map(f => +((/core-(\d+)\.json$/.exec(f) || [])[1] || 0)); return path.join(ROOT, 'content/target', tl, `core-${String(Math.max(0, ...n) + 1 + k).padStart(2, '0')}.json`); };
 export const webSeedPath = tl => path.join(ROOT, 'web/js', `target-${tl}-seed.json`);
-export const readJSON = f => JSON.parse(fs.readFileSync(f, 'utf8'));
+// Tệp nguồn nặng nén gzip (gx/<ngôn ngữ>.json.gz – docs/STORAGE.md §2d): có bản thô thì đọc bản thô, không thì giải nén .gz cùng tên
+export const readJSON = f => JSON.parse(!fs.existsSync(f) && fs.existsSync(f + '.gz') ? zlib.gunzipSync(fs.readFileSync(f + '.gz')).toString('utf8') : fs.readFileSync(f, 'utf8'));
 export const imgKeys = () => new Set(Object.keys(readJSON(path.join(ROOT, 'content/lexicon/img.json')).items || {}));
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // từ (hoặc dạng chia exForm) xuất hiện nguyên vẹn trong câu ví dụ – ranh giới chữ Unicode

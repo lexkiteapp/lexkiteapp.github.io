@@ -45,8 +45,10 @@ CJK = ('ja', 'ko', 'zh'); _ml = {}
 def ml(name):
     if name not in _ml: _ml[name] = _wload(name)
     return _ml[name]
+try: from opencc import OpenCC; _t2s = OpenCC('t2s').convert   # Whisper hay trả chữ Phồn thể → CER sai dù đọc đúng: đưa cả hai vế về Giản thể (không nới ngưỡng)
+except Exception: _t2s = lambda x: x
 def toks(t, lang):
-    t = unicodedata.normalize('NFKC', t).lower(); t = ''.join(c if not unicodedata.category(c)[0] in 'PSZC' else ' ' for c in t)
+    t = unicodedata.normalize('NFKC', _t2s(t) if lang == 'zh' else t).lower(); t = ''.join(c if not unicodedata.category(c)[0] in 'PSZC' else ' ' for c in t)
     return list(t.replace(' ', '')) if lang in CJK else t.split()
 def lwer(ref, hyp, lang):
     r, h = toks(ref, lang), toks(hyp, lang); d = list(range(len(h) + 1))
@@ -56,7 +58,7 @@ def lwer(ref, hyp, lang):
     return d[-1] / max(1, len(r))
 def hear_l(m, dst, lang):
     w = dst + '.pad.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', dst, '-af', 'adelay=600:all=1,apad=pad_dur=0.6', '-ar', '16000', '-ac', '1', w], check=True)
-    seg, _ = m.transcribe(w, language=lang, beam_size=5, temperature=0.0, without_timestamps=True, condition_on_previous_text=False); os.remove(w)
+    seg, _ = m.transcribe(w, language=lang, beam_size=5, temperature=0.0, without_timestamps=True, condition_on_previous_text=False, initial_prompt='以下是普通话的句子。' if lang == 'zh' else None); os.remove(w)
     return ''.join(s_.text for s_ in seg).strip()
 asr_lib._model = _wload(a.asr1); _m1 = a.asr1   # ASR lượt 1
 TR = os.path.join(os.path.dirname(os.path.dirname(a.out)), '.trial'); trial = {}   # .media-out/.trial
