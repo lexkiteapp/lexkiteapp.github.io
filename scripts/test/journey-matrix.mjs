@@ -301,6 +301,9 @@ async function jExit(h) {
 }
 // Mạng chậm: JS/CSS trễ → không trắng màn, có khung chờ, không lỗi
 async function jSlow(h) {
+  // 18/12 (#4535/#4545 đỏ m390, PR khác xanh cùng main): App.prefetchAll nạp sẵn gói lười ~2,5 s sau khi vẽ → có lượt gói /mock đã nằm trong cache trước bước "route lười chậm" → không có khung chờ (đúng hành vi, test lệch theo thời gian).
+  // Mạng chậm thật thì prefetch chưa kịp xong: bỏ prefetch (<link rel=prefetch> = resourceType 'other') trong hành trình này để khung chờ được kiểm tất định. Đăng ký TRƯỚC → ưu tiên thấp nhất, route trễ bên dưới fallback xuống đây.
+  await h.ctx.route(new RegExp('^' + O.replace(/[.]/g, '\\.') + '/.*\\.js(\\?|$)'), r => (r.request().resourceType() === 'other' ? r.abort() : r.fallback()).catch(() => {}));
   await h.ctx.route(new RegExp('^' + O.replace(/[.]/g, '\\.') + '/(app/)?(js|css)/'), async r => { await sleep(350); return r.fallback().catch(() => {}); });
   await h.step('nạp đầu chậm', async () => {
     const started = h.page.goto(h.url('/home'), { waitUntil: 'load', timeout: 90000 });
