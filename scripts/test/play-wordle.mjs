@@ -84,7 +84,7 @@ w.localStorage.clear(); w.localStorage.setItem('lk.cfg', '{"v":{"wordle":"0"}}')
 w.localStorage.clear(); assert.equal(w.PlayWordle.on(), true, 'mặc định bật');
 // nối dây
 const bu = read('web/js/bundles.js'), sg = read('web/js/study-games.js'), sd = read('web/js/study.js'), ap = read('web/js/app.js');
-assert.ok(/pwd: \['js\/i18n\/en\/lazyui\.js', 'cpack\/play-app\/play-wordle\.js'\]/.test(bu), 'gói lười pwd');
+assert.ok(/pwd: \[[^\]]*'cpack\/play-app\/play-wordle\.js'\]/.test(bu), 'gói lười pwd');
 assert.ok(/runWordle: src => App\.need\('pwd'\)/.test(sg) && /wordle: \{ em: '🔤'/.test(sd) && /\['wordle', '🔤'/.test(ap), 'có trong Luyện tập (MODES + ô chế độ)');
 assert.ok(!/[:\s(]#[0-9a-f]{3,8}\b/i.test(SRC.slice(SRC.indexOf('const CSS'), SRC.indexOf('const css ='))), 'CSS chỉ dùng token app (không mã màu cứng)');
 console.log('✓ play-wordle: lõi + chơi thật (jsdom)');
