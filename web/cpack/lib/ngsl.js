@@ -49,7 +49,7 @@ add('ngsl1', 'Từ cốt lõi 1–281', '🧱', 'Nhóm từ thông dụng nhất
 ['like', '/laɪk/', 'v', 'thích', 'to find something pleasing; to prefer something', 'I like reading in bed before I go to sleep.', '', 'enjoy', 'A1', '👍'],
 ['when', '/wen/', 'adv', 'khi nào', 'word you use to ask about the time or day', 'When does the next train leave?', '', '', 'A1', '⏰'],
 ['think', '/θɪŋk/', 'v', 'nghĩ', 'to have an idea, opinion, or belief about something', 'I think this plan will save us a lot of money.', '', 'believe|consider', 'A1', '🤔'],
-['make', '/meɪk/', 'v', 'làm, chế tạo', 'to create something by putting things together', 'Could you make a copy of this page for me?', '', 'create|produce', 'A1', '🛠️'],
+['make', '/meɪk/', 'v', 'làm, chế tạo', 'to create something by putting things together', 'Could you make a copy of this page for me?', '', '', 'A1', '🛠️'],
 ['time', '/taɪm/', 'n', 'thời gian', 'something measured in minutes, hours, days, etc.', 'I don\'t have much free time during the week.', '', '', 'A1', '⏰'],
 ['see', '/siː/', 'v', 'nhìn thấy', 'to use your eyes to look at something', 'Can you see the mountains from your window?', '', 'spot|notice', 'A1', '👀'],
 ['what', '/wɒt/', 'pron', 'cái gì', 'asking for information about someone or something', 'What is your favourite subject at school?', '', '', 'A1', '❓', '/wʌt/'],
