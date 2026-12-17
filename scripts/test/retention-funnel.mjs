@@ -26,6 +26,11 @@ ok(/setTimeout\(\(\) => document\.visibilityState === 'visible' && on\(\), 5e3\)
 ok(['onb_welcome', 'onb_done', 'first_win', 'fw_d1', 'fw_d7'].every(e => ONB.includes(e)), 'đủ mốc phễu');
 ok(rd('functions/api/config.js').includes("'rem_lsn'") && rd('functions/api/admin.js').includes("'rem_lsn'"), 'rem_lsn có trong PUBLIC_KEYS + CONFIG_KEYS');
 
+// 1a) Cờ l1 của beacon (app.js ax) đọc lk.fw – remind.js lưu bằng JSON.stringify nên giá trị thô là "2026-12-15" CÓ DẤU NGOẶC; 15/12: regex /^\d{4}-/ không bao giờ khớp → phễu "xong bài đầu" luôn 0
+{ const rm = /f\('l1', (\/.+?\/)\.test\(L\.getItem\('lk\.fw'\)\)\)/.exec(rd('web/js/app.js')), re = rm ? vm.runInNewContext(rm[1]) : null;
+  ok(re && re.test(JSON.stringify('2026-12-15')), 'ax l1: nhận lk.fw đúng như remind.js lưu (JSON)');
+  ok(re && !re.test(JSON.stringify('old')) && !re.test('') && !re.test(null), 'ax l1: máy cũ ("old") / chưa có → không gửi'); }
+
 // 1b) Dòng "Ngày mai" ở màn kết bài học (lesson/ui.js finishV2): có công tắc khẩn ret_tmr, không hiện ở bài thử, đủ 15 ngôn ngữ
 const lu = rd('web/js/lesson/ui.js');
 ok(/more: more \+ tmr/.test(lu) && lu.includes('"ret_tmr":"0"') && /!L\.demo/.test(lu), 'màn kết bài học có dòng Ngày mai + công tắc khẩn + bỏ bài thử');
