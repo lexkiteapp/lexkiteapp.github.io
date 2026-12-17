@@ -180,3 +180,5 @@ Yes. Asking politely, for example *"Sorry, could you repeat the question, please
 
 ### Does Part 1 affect my Speaking score much?
 Your band is based on the whole test, not on each part separately. Still, Part 1 is the examiner's first impression and your chance to settle your nerves. Relaxed, well-developed short answers here make it easier to perform confidently in Parts 2 and 3.
+
+Related reading: [English vocabulary for houses and neighbourhoods](/en/blog/english-vocabulary-for-houses-and-neighbourhoods/).

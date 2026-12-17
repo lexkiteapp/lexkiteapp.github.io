@@ -250,3 +250,7 @@ Usually one or two polite reminders are reasonable, with clear details each time
 ### Is it acceptable to follow up after a rejection?
 
 Often yes, briefly. A short thank-you that asks for feedback or says you would like to stay in touch is usually received well. Keep it positive, and do not argue with the decision.
+
+Related reading: [English for short work messages and chat](/en/blog/english-for-short-work-messages-and-chat/).
+
+More reading: [English for freelancers and remote clients](/en/blog/english-for-freelancers-and-remote-clients/) and [English for invoices and payment terms](/en/blog/english-for-invoices-and-payment-terms/).

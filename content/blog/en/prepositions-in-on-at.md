@@ -205,3 +205,5 @@ Prepositions of place in action: [asking for directions in English](/en/blog/ask
 ### Is "arrive to" ever correct?
 
 No. Use *arrive in* for cities and countries and *arrive at* for buildings, stations and events. *Go to* and *get to* are the verbs that take *to*.
+
+Related reading: [prepositions of place and movement](/en/blog/prepositions-of-place-and-movement-over-under-across/).

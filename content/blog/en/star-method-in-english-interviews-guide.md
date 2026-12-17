@@ -145,3 +145,5 @@ Launch the [Lexkite English learning app](/#/) today to refine your behavioral i
 If you are new to the country, our guide to [job interview English for newcomers](/en/blog/job-interview-english-newcomers/) covers the language for the interview itself.
 
 Your opening answer matters too: [Tell me about yourself in English](/en/blog/tell-me-about-yourself-answer-in-english/).
+
+Related reading: [questions to ask at the end of an interview](/en/blog/questions-to-ask-at-the-end-of-an-interview/).

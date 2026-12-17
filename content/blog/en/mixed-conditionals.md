@@ -204,3 +204,5 @@ In casual speech, *if I was* is widely heard and normally understood. In formal 
 Yes, a past condition can have a future result: *If the council had approved the plan, the bridge would open next year.* The time logic is the same: past if-clause, later result.
 
 Lexkite is not affiliated with any exam provider.
+
+Related reading: [unless, as long as and provided that](/en/blog/unless-as-long-as-provided-that-conditionals/).

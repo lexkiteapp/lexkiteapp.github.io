@@ -193,3 +193,5 @@ Pearson's pages describe it as a computer-based test with speaking recorded on t
 Build the underlying skills: vocabulary in context, accurate spelling, spoken delivery and short organised writing. Then practise the task types with Pearson's official materials and time yourself.
 
 PTE Academic belongs to Pearson. IELTS and TOEFL are registered trademarks of their owners. Lexkite is not affiliated with any of them.
+
+Related reading: [PTE Academic Describe Image and Retell Lecture](/en/blog/pte-academic-speaking-describe-image-and-retell-lecture/).

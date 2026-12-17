@@ -122,3 +122,5 @@ To complement your telephoning capabilities, develop a broader suite of workplac
 When you possess a dependable catalog of professional telephoning expressions and maintain an organized mindset, telephone calls cease to be a source of stress and become your most effective tool for establishing trust with global stakeholders.
 
 For video, see [English for video calls and remote work](/en/blog/english-for-video-calls-and-remote-work/).
+
+Related reading: [phrases for making and changing appointments](/en/blog/english-phrases-for-making-and-changing-appointments/).
