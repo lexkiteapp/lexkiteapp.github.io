@@ -1,0 +1,1092 @@
+[
+ {
+  "id": "fi-intro",
+  "em": "🙋",
+  "lv": "A1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Uusi luokkakaveri",
+  "tr": "Meeting a new classmate",
+  "role": "a friendly new classmate",
+  "words": [
+   "nimi",
+   "opiskelija",
+   "maa",
+   "kieli",
+   "kaupunki",
+   "ystävä",
+   "hauska",
+   "tavata"
+  ],
+  "phrases": [
+   [
+    "Hauska tavata.",
+    "Nice to meet you."
+   ],
+   [
+    "Nimeni on Anna.",
+    "My name is Anna."
+   ],
+   [
+    "Olen opiskelija.",
+    "I am a student."
+   ],
+   [
+    "Asun kaupungissa.",
+    "I live in a city."
+   ],
+   [
+    "Puhun vähän suomea.",
+    "I speak a little Finnish."
+   ],
+   [
+    "Mistä olet kotoisin?",
+    "Where are you from?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei! Olen uusi opiskelija. Mikä sinun nimesi on?",
+    "o": [
+     "Nimeni on Leo.",
+     "Olen Maria. Hauska tavata.",
+     "Minun nimeni on Sam."
+    ],
+    "min": 2,
+    "kw": [
+     "nimi",
+     "hauska"
+    ],
+    "br": [
+     [
+      "hauska",
+      "Hauska tavata myös! Mistä olet kotoisin?"
+     ],
+     [
+      "nimeni|olen",
+      "Hauska tavata! Mistä olet kotoisin?"
+     ]
+    ],
+    "re": "Hauska tavata!",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mistä olet kotoisin?",
+    "o": [
+     "Olen kotoisin Espanjasta.",
+     "Tulen Kanadasta.",
+     "Asun nyt Suomessa."
+    ],
+    "min": 2,
+    "kw": [
+     "kotoisin",
+     "Suomi"
+    ],
+    "br": [
+     [
+      "espanj|kanad",
+      "Hienoa! Puhutko suomea?"
+     ],
+     [
+      "suom",
+      "Hienoa, asut Suomessa! Puhutko suomea?"
+     ]
+    ],
+    "re": "Hienoa! Puhutko suomea?",
+    "next": "c"
+   },
+   "c": {
+    "m": "Puhutko suomea?",
+    "o": [
+     "Puhun vähän suomea.",
+     "Opin suomea nyt.",
+     "Puhun englantia ja vähän suomea."
+    ],
+    "min": 2,
+    "kw": [
+     "suomea",
+     "vähän"
+    ],
+    "br": [
+     [
+      "englanti",
+      "Englanti auttaa myös. Mitä teet vapaa-ajalla?"
+     ],
+     [
+      "vähän|opin",
+      "Hyvä! Mitä teet vapaa-ajalla?"
+     ]
+    ],
+    "re": "Hyvä! Mitä teet vapaa-ajalla?",
+    "next": "d"
+   },
+   "d": {
+    "m": "Mitä teet vapaa-ajalla?",
+    "o": [
+     "Luen kirjoja.",
+     "Käyn kävelyllä.",
+     "Pelaan jalkapalloa."
+    ],
+    "min": 2,
+    "kw": [
+     "kirja",
+     "kävely"
+    ],
+    "br": [
+     [
+      "luen|kirj",
+      "Minäkin pidän kirjoista."
+     ],
+     [
+      "kävel",
+      "Kävely on mukavaa."
+     ],
+     [
+      "jalkapallo|pelaan",
+      "Jalkapallo on hauskaa."
+     ]
+    ],
+    "re": "Kuulostaa mukavalta.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Haluatko juoda kahvia huomenna?",
+    "o": [
+     "Kyllä, mielelläni.",
+     "Sopii hyvin. Kiitos!",
+     "Huomenna käy."
+    ],
+    "min": 1,
+    "kw": [
+     "kyllä",
+     "sopii"
+    ],
+    "br": [
+     [
+      "kyllä|mielell",
+      "Hienoa, nähdään huomenna!"
+     ],
+     [
+      "sopii|käy",
+      "Sovittu, nähdään huomenna!"
+     ]
+    ],
+    "re": "Sovittu! Nähdään huomenna.",
+    "next": null
+   }
+  },
+  "end": "Hienoa! Nähdään huomenna. Hei hei!"
+ },
+ {
+  "id": "fi-cafe",
+  "em": "☕",
+  "lv": "A1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Kahvilla",
+  "tr": "Ordering a drink",
+  "role": "a friendly barista",
+  "words": [
+   "kahvi",
+   "tee",
+   "kaakao",
+   "maito",
+   "sokeri",
+   "kuppi",
+   "pieni",
+   "iso"
+  ],
+  "phrases": [
+   [
+    "Haluaisin kahvia.",
+    "I would like coffee."
+   ],
+   [
+    "Saisinko teetä?",
+    "Could I have tea?"
+   ],
+   [
+    "Pieni kuppi, kiitos.",
+    "A small cup, please."
+   ],
+   [
+    "Ilman sokeria, kiitos.",
+    "Without sugar, please."
+   ],
+   [
+    "Paljonko se maksaa?",
+    "How much does it cost?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei! Mitä saisi olla?",
+    "o": [
+     "Haluaisin kahvia.",
+     "Otan kupin teetä.",
+     "Saisinko kaakaota?"
+    ],
+    "min": 2,
+    "kw": [
+     "kahvi",
+     "tee"
+    ],
+    "br": [
+     [
+      "kahvi",
+      "Yksi kahvi. Haluatko pienen vai ison kupin?"
+     ],
+     [
+      "tee|teet",
+      "Yksi tee. Haluatko pienen vai ison kupin?"
+     ],
+     [
+      "kaakao",
+      "Yksi kaakao. Haluatko pienen vai ison kupin?"
+     ]
+    ],
+    "re": "Selvä. Haluatko pienen vai ison kupin?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Haluatko pienen vai ison kupin?",
+    "o": [
+     "Pienen, kiitos.",
+     "Ison kupin, kiitos.",
+     "Keskikokoisen, kiitos."
+    ],
+    "min": 1,
+    "kw": [
+     "pieni",
+     "iso"
+    ],
+    "br": [
+     [
+      "pieni|pienen",
+      "Pieni kuppi. Haluatko maitoa tai sokeria?"
+     ],
+     [
+      "iso",
+      "Iso kuppi. Haluatko maitoa tai sokeria?"
+     ],
+     [
+      "keskikokoi",
+      "Keskikokoinen kuppi. Haluatko maitoa tai sokeria?"
+     ]
+    ],
+    "re": "Selvä. Haluatko maitoa tai sokeria?",
+    "next": "c"
+   },
+   "c": {
+    "m": "Haluatko maitoa tai sokeria?",
+    "o": [
+     "Vähän maitoa, kiitos.",
+     "Ilman sokeria, kiitos.",
+     "Ei maitoa, kiitos."
+    ],
+    "min": 2,
+    "kw": [
+     "maito",
+     "sokeri"
+    ],
+    "br": [
+     [
+      "ei maitoa|ilman",
+      "Selvä, ilman. Haluatko myös pullan?"
+     ],
+     [
+      "vähän|maito",
+      "Maitoa tulee. Haluatko myös pullan?"
+     ]
+    ],
+    "re": "Selvä. Haluatko myös pullan?",
+    "next": "d"
+   },
+   "d": {
+    "m": "Haluatko myös pullan?",
+    "o": [
+     "Kyllä, yhden pullan.",
+     "Ei kiitos, vain juoma.",
+     "Otan pienen leivoksen."
+    ],
+    "min": 2,
+    "kw": [
+     "pulla",
+     "leivo"
+    ],
+    "br": [
+     [
+      "pulla",
+      "Yksi pulla tulee."
+     ],
+     [
+      "leivo",
+      "Yksi leivos tulee."
+     ],
+     [
+      "ei kiitos|vain",
+      "Selvä, vain juoma."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Se maksaa viisi euroa. Miten maksat?",
+    "o": [
+     "Maksan kortilla.",
+     "Maksan käteisellä.",
+     "Kortilla, kiitos."
+    ],
+    "min": 2,
+    "kw": [
+     "kortti",
+     "käteinen"
+    ],
+    "br": [
+     [
+      "korti",
+      "Kiitos, kortti käy."
+     ],
+     [
+      "käteis",
+      "Kiitos, käteinen käy."
+     ]
+    ],
+    "re": "Kiitos!",
+    "next": null
+   }
+  },
+  "end": "Kiitos! Nauti juomastasi. Näkemiin!"
+ },
+ {
+  "id": "fi-market",
+  "em": "🍎",
+  "lv": "A1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Torilla",
+  "tr": "Buying fruit at the market",
+  "role": "a market seller",
+  "words": [
+   "omena",
+   "banaani",
+   "appelsiini",
+   "kilo",
+   "hinta",
+   "tuore",
+   "makea",
+   "pussi"
+  ],
+  "phrases": [
+   [
+    "Paljonko omenat maksavat?",
+    "How much do the apples cost?"
+   ],
+   [
+    "Haluaisin kilon omenoita.",
+    "I would like a kilo of apples."
+   ],
+   [
+    "Onko banaaneja?",
+    "Do you have bananas?"
+   ],
+   [
+    "Pussi, kiitos.",
+    "A bag, please."
+   ],
+   [
+    "Se on hyvä hinta.",
+    "That is a good price."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei! Mitä etsit tänään?",
+    "o": [
+     "Haluaisin omenoita.",
+     "Onko teillä banaaneja?",
+     "Etsin appelsiineja."
+    ],
+    "min": 2,
+    "kw": [
+     "omena",
+     "banaani"
+    ],
+    "br": [
+     [
+      "omen",
+      "Omenat ovat tuoreita. Kuinka paljon haluat?"
+     ],
+     [
+      "banaan",
+      "Banaaneja on. Kuinka paljon haluat?"
+     ],
+     [
+      "appelsiin",
+      "Appelsiinit ovat makeita. Kuinka paljon haluat?"
+     ]
+    ],
+    "re": "Selvä. Kuinka paljon haluat?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Omenat ovat tuoreita. Kuinka paljon haluat?",
+    "o": [
+     "Kilon, kiitos.",
+     "Puoli kiloa, kiitos.",
+     "Neljä omenaa, kiitos."
+    ],
+    "min": 2,
+    "kw": [
+     "kilo",
+     "neljä"
+    ],
+    "br": [
+     [
+      "neljä",
+      "Neljä omenaa, selvä."
+     ],
+     [
+      "kilo",
+      "Selvä, punnitsen ne."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Haluatko myös banaaneja?",
+    "o": [
+     "Kyllä, kaksi banaania.",
+     "Ei kiitos.",
+     "Vain yhden banaanin."
+    ],
+    "min": 2,
+    "kw": [
+     "banaani",
+     "kaksi"
+    ],
+    "br": [
+     [
+      "kaksi|yhden",
+      "Selvä, lisään banaanit."
+     ],
+     [
+      "ei kiitos",
+      "Selvä, ei banaaneja."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Tarvitsetko pussin?",
+    "o": [
+     "Kyllä, pussi kiitos.",
+     "Ei, minulla on kassi.",
+     "Pieni pussi, kiitos."
+    ],
+    "min": 2,
+    "kw": [
+     "pussi",
+     "kassi"
+    ],
+    "br": [
+     [
+      "kassi",
+      "Hyvä, oma kassi käy."
+     ],
+     [
+      "pussi",
+      "Pussi tulee."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Yhteensä neljä euroa.",
+    "o": [
+     "Tässä, kiitos.",
+     "Maksan kortilla.",
+     "Saanko kuitin?"
+    ],
+    "min": 2,
+    "kw": [
+     "kortti",
+     "kuitti"
+    ],
+    "br": [
+     [
+      "kuit",
+      "Kuitti tulee heti."
+     ],
+     [
+      "tässä|korti",
+      "Kiitos maksusta."
+     ]
+    ],
+    "re": "Kiitos!",
+    "next": null
+   }
+  },
+  "end": "Kiitos kaupoista! Hyvää päivää!"
+ },
+ {
+  "id": "fi-directions",
+  "em": "🧭",
+  "lv": "A1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Matkalla asemalle",
+  "tr": "Asking the way to the station",
+  "role": "a helpful passer-by",
+  "words": [
+   "asema",
+   "katu",
+   "vasen",
+   "oikea",
+   "suoraan",
+   "lähellä",
+   "kaukana",
+   "silta"
+  ],
+  "phrases": [
+   [
+    "Missä asema on?",
+    "Where is the station?"
+   ],
+   [
+    "Onko se kaukana?",
+    "Is it far?"
+   ],
+   [
+    "Mene suoraan.",
+    "Go straight ahead."
+   ],
+   [
+    "Käänny vasemmalle.",
+    "Turn left."
+   ],
+   [
+    "Kiitos avusta.",
+    "Thanks for your help."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei! Voinko auttaa?",
+    "o": [
+     "Missä rautatieasema on?",
+     "Etsin asemaa.",
+     "Miten pääsen asemalle?"
+    ],
+    "min": 2,
+    "kw": [
+     "asema",
+     "etsiä"
+    ],
+    "br": [
+     [
+      "rautatie",
+      "Rautatieasema on lähellä."
+     ],
+     [
+      "pääsen",
+      "Asemalle pääsee helposti."
+     ],
+     [
+      "etsin|asem",
+      "Asema on lähellä."
+     ]
+    ],
+    "re": "Asema on lähellä.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Asema on lähellä. Mene ensin suoraan.",
+    "o": [
+     "Suoraan tätä katua?",
+     "Kuinka kaukana se on?",
+     "Onko matka pitkä?"
+    ],
+    "min": 2,
+    "kw": [
+     "suoraan",
+     "kaukana"
+    ],
+    "br": [
+     [
+      "suoraan",
+      "Kyllä, suoraan tätä katua."
+     ],
+     [
+      "kaukana|pitkä",
+      "Ei ole kaukana."
+     ]
+    ],
+    "re": "Ei ole kaukana.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Noin viisi minuuttia. Käänny sitten vasemmalle.",
+    "o": [
+     "Vasemmalle sillan jälkeen?",
+     "Käännyn vasemmalle. Selvä.",
+     "Ensin suoraan, sitten vasemmalle."
+    ],
+    "min": 2,
+    "kw": [
+     "vasemmalle",
+     "silta"
+    ],
+    "br": [
+     [
+      "suoraan",
+      "Juuri niin, ensin suoraan."
+     ],
+     [
+      "vasem",
+      "Kyllä, vasemmalle sillan jälkeen."
+     ]
+    ],
+    "re": "Juuri niin.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Kyllä. Asema on oikealla puolella.",
+    "o": [
+     "Oikealla puolella. Ymmärrän.",
+     "Näenkö aseman pian?",
+     "Onko siellä kyltti?"
+    ],
+    "min": 2,
+    "kw": [
+     "oikea",
+     "kyltti"
+    ],
+    "br": [
+     [
+      "oikealla",
+      "Juuri niin, oikealla."
+     ],
+     [
+      "näen|kyltti",
+      "Kyllä, kyltti näkyy pian."
+     ]
+    ],
+    "re": "Kyllä, pian.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Juuri niin. Hyvää matkaa!",
+    "o": [
+     "Kiitos avusta!",
+     "Kiitos paljon. Hei hei!",
+     "Nyt löydän perille."
+    ],
+    "min": 2,
+    "kw": [
+     "kiitos",
+     "matka"
+    ],
+    "br": [
+     [
+      "kiitos",
+      "Ei kestä. Hyvää matkaa!"
+     ],
+     [
+      "löydän|perille",
+      "Hienoa, löydät perille."
+     ]
+    ],
+    "re": "Hyvää matkaa!",
+    "next": null
+   }
+  },
+  "end": "Hyvää matkaa ja näkemiin!"
+ },
+ {
+  "id": "fi-doctor",
+  "em": "🩺",
+  "lv": "A2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Lääkärissä",
+  "tr": "At the doctor",
+  "role": "a doctor",
+  "words": [
+   "kuume",
+   "yskä",
+   "kurkku",
+   "kipu",
+   "lääke",
+   "lepo",
+   "oire",
+   "resepti"
+  ],
+  "phrases": [
+   [
+    "Minulla on kuumetta.",
+    "I have a fever."
+   ],
+   [
+    "Kurkkuni on kipeä.",
+    "My throat is sore."
+   ],
+   [
+    "Olen yskinyt kaksi päivää.",
+    "I have coughed for two days."
+   ],
+   [
+    "Tarvitsenko lääkettä?",
+    "Do I need medicine?"
+   ],
+   [
+    "Kuinka kauan lepään?",
+    "How long should I rest?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hyvää päivää. Mikä vaivaa?",
+    "o": [
+     "Minulla on kuumetta ja yskää.",
+     "Kurkkuni on ollut kipeä eilisestä.",
+     "Päätäni särkee ja olen väsynyt."
+    ],
+    "min": 2,
+    "kw": [
+     "kuume",
+     "kurkku"
+    ],
+    "br": [
+     [
+      "kuume|ysk",
+      "Kuume ja yskä, selvä."
+     ],
+     [
+      "kurkku",
+      "Kurkku on kipeä, selvä."
+     ],
+     [
+      "pää|väsyn",
+      "Päänsärky ja väsymys, selvä."
+     ]
+    ],
+    "re": "Selvä. Kuinka kauan oireet ovat kestäneet?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Kuinka kauan oireet ovat kestäneet?",
+    "o": [
+     "Kaksi päivää.",
+     "Eilisestä asti.",
+     "Ne alkoivat viikonloppuna."
+    ],
+    "min": 2,
+    "kw": [
+     "päivä",
+     "eilen"
+    ],
+    "br": [
+     [
+      "viikonloppu|alkoivat",
+      "Viikonloppuna, selvä."
+     ],
+     [
+      "eilis",
+      "Eilisestä asti, selvä."
+     ],
+     [
+      "päivä",
+      "Kaksi päivää, selvä."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Onko sinulla allergioita tai muita lääkkeitä?",
+    "o": [
+     "Ei allergioita.",
+     "Käytän vain vitamiineja.",
+     "Olen allerginen pähkinöille."
+    ],
+    "min": 2,
+    "kw": [
+     "allergia",
+     "lääke"
+    ],
+    "br": [
+     [
+      "allerginen|pähkin",
+      "Allergia pähkinöille, merkitsen sen."
+     ],
+     [
+      "vitamiin",
+      "Vain vitamiineja, selvä."
+     ],
+     [
+      "ei allergioita",
+      "Ei allergioita, selvä."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Lepää ja juo paljon vettä. Annan reseptin lääkkeeseen.",
+    "o": [
+     "Kuinka usein otan lääkettä?",
+     "Voinko mennä töihin huomenna?",
+     "Tarvitsenko uuden ajan?"
+    ],
+    "min": 2,
+    "kw": [
+     "lääke",
+     "lepo"
+    ],
+    "br": [
+     [
+      "töihin|huomenna",
+      "Lepää vielä huomenna kotona."
+     ],
+     [
+      "usein|lääkett",
+      "Ota lääke aamulla ja illalla."
+     ],
+     [
+      "ajan|uuden",
+      "Uutta aikaa ei vielä tarvita."
+     ]
+    ],
+    "re": "Lepää rauhassa.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Jos kuume nousee, soita meille uudelleen.",
+    "o": [
+     "Selvä, soitan tarvittaessa.",
+     "Kiitos neuvoista.",
+     "Toivottavasti paranen pian."
+    ],
+    "min": 2,
+    "kw": [
+     "soittaa",
+     "parantua"
+    ],
+    "br": [
+     [
+      "soitan|tarvittaessa",
+      "Hyvä, soita tarvittaessa."
+     ],
+     [
+      "kiitos|paranen",
+      "Parane pian!"
+     ]
+    ],
+    "re": "Parane pian!",
+    "next": null
+   }
+  },
+  "end": "Parane pian! Näkemiin."
+ },
+ {
+  "id": "fi-hotel",
+  "em": "🏨",
+  "lv": "A2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Hotellivaraus",
+  "tr": "Booking a hotel room",
+  "role": "a hotel receptionist",
+  "words": [
+   "huone",
+   "yö",
+   "aamiainen",
+   "avain",
+   "varaus",
+   "vapaa",
+   "rauhallinen",
+   "vastaanotto"
+  ],
+  "phrases": [
+   [
+    "Haluaisin varata huoneen.",
+    "I would like to book a room."
+   ],
+   [
+    "Kahdeksi yöksi, kiitos.",
+    "For two nights, please."
+   ],
+   [
+    "Kuuluuko aamiainen hintaan?",
+    "Does the price include breakfast?"
+   ],
+   [
+    "Voinko maksaa kortilla?",
+    "Can I pay by card?"
+   ],
+   [
+    "Mihin aikaan aamiainen on?",
+    "What time is breakfast?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hotellin vastaanotto, hyvää iltaa. Kuinka voin auttaa?",
+    "o": [
+     "Haluaisin varata huoneen kahdeksi yöksi.",
+     "Onko teillä vapaata huonetta viikonloppuna?",
+     "Tarvitsen rauhallisen huoneen yhdelle hengelle."
+    ],
+    "min": 2,
+    "kw": [
+     "huone",
+     "varata"
+    ],
+    "br": [
+     [
+      "varata|kahdeksi",
+      "Kahdeksi yöksi, selvä."
+     ],
+     [
+      "vapaa|viikonloppu",
+      "Viikonloppuna on vapaa huone."
+     ],
+     [
+      "rauhallis|yhdelle",
+      "Rauhallinen huone yhdelle, selvä."
+     ]
+    ],
+    "re": "Selvä. Milloin saavut?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Meillä on vapaa huone. Milloin saavut?",
+    "o": [
+     "Saavun perjantaina illalla.",
+     "Tulen huomenna noin kello kuusi.",
+     "Saavun lauantaina aamulla."
+    ],
+    "min": 2,
+    "kw": [
+     "saapua",
+     "ilta"
+    ],
+    "br": [
+     [
+      "perjantai",
+      "Perjantaina illalla, selvä."
+     ],
+     [
+      "huomenna|kuusi",
+      "Huomenna kuudelta, selvä."
+     ],
+     [
+      "lauantai",
+      "Lauantaina aamulla, selvä."
+     ]
+    ],
+    "re": "Selvä. Haluatko aamiaisen mukaan?",
+    "next": "c"
+   },
+   "c": {
+    "m": "Haluatko aamiaisen mukaan?",
+    "o": [
+     "Kyllä, aamiainen mukaan.",
+     "Ei aamiaista, kiitos.",
+     "Kuuluuko se hintaan?"
+    ],
+    "min": 2,
+    "kw": [
+     "aamiainen",
+     "hinta"
+    ],
+    "br": [
+     [
+      "hintaan|kuuluuko",
+      "Kyllä, aamiainen kuuluu hintaan."
+     ],
+     [
+      "ei aamiaista",
+      "Selvä, ilman aamiaista."
+     ],
+     [
+      "kyllä|mukaan",
+      "Aamiainen mukaan, selvä."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Huone on toisessa kerroksessa. Tarvitsetko pysäköintiä?",
+    "o": [
+     "En tarvitse pysäköintiä.",
+     "Kyllä, autolle paikka.",
+     "Onko hissiä?"
+    ],
+    "min": 2,
+    "kw": [
+     "pysäköinti",
+     "hissi"
+    ],
+    "br": [
+     [
+      "autolle",
+      "Autolle on paikka pihassa."
+     ],
+     [
+      "hissi",
+      "Kyllä, hissi on vastaanoton vieressä."
+     ],
+     [
+      "pysäköintiä|en tarvitse",
+      "Selvä, ei pysäköintiä."
+     ]
+    ],
+    "re": "Selvä.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Varaus on valmis. Maksatko nyt vai saapuessasi?",
+    "o": [
+     "Maksan nyt kortilla.",
+     "Maksan saapuessani.",
+     "Voinko maksaa käteisellä?"
+    ],
+    "min": 2,
+    "kw": [
+     "maksaa",
+     "kortti"
+    ],
+    "br": [
+     [
+      "käteisellä",
+      "Käteinen käy myös."
+     ],
+     [
+      "saapuessani",
+      "Maksat saapuessasi, selvä."
+     ],
+     [
+      "kortilla|nyt",
+      "Kortilla nyt, selvä."
+     ]
+    ],
+    "re": "Selvä, kiitos.",
+    "next": null
+   }
+  },
+  "end": "Kiitos varauksesta. Tervetuloa hotelliin!"
+ }
+]

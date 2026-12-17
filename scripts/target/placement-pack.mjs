@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const TLS = ['es', 'fr', 'pt', 'ja', 'ko'], PACKS = ['es', 'fr', 'pt'], // PACKS = ngôn ngữ đã có màn (tlpl.js); ja/ko chỉ kiểm dữ liệu, dựng gói khi mở khóa
+export const TLS = ['es', 'fr', 'pt', 'ja', 'ko', 'zh', 'fi'], PACKS = ['es', 'fr', 'pt'], // PACKS = ngôn ngữ đã có màn (tlpl.js); ja/ko chỉ kiểm dữ liệu, dựng gói khi mở khóa
    LEVELS = ['A1', 'A2', 'B1', 'B2'], PER_LEVEL = 10, PASS = 0.8;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const passes = (right, total) => total > 0 && right / total >= PASS - 1e-9; // 8/10 qua, 7/10 trượt

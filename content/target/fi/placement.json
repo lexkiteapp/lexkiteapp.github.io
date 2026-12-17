@@ -1,0 +1,525 @@
+{
+ "_doc": "Kiểm tra cấp độ khóa fi: câu điền từ A1→B2 (Muse AI viết 17/12/2026, 10 câu/cấp). AI-assisted, chưa có giáo viên bản ngữ xác minh độc lập",
+ "items": [
+  {
+   "id": "fi-pl-A1-01",
+   "level": "A1",
+   "q": "Minä ja veljeni ___ tänään kotona koko illan.",
+   "a": "olemme",
+   "o": [
+    "olemme",
+    "olen",
+    "ovat",
+    "olette"
+   ],
+   "en": "My brother and I are at home all evening today. With a plural subject including the speaker, olla takes the form olemme."
+  },
+  {
+   "id": "fi-pl-A1-02",
+   "level": "A1",
+   "q": "Sinä ___ suomea jo aika hyvin, vaikka olet opiskellut vain vähän aikaa.",
+   "a": "puhut",
+   "o": [
+    "puhun",
+    "puhut",
+    "puhuu",
+    "puhuvat"
+   ],
+   "en": "You already speak Finnish quite well, although you have studied for only a short time. The ending -t marks the second person singular."
+  },
+  {
+   "id": "fi-pl-A1-03",
+   "level": "A1",
+   "q": "Lapset ___ aamulla puuroa ja juovat maitoa.",
+   "a": "syövät",
+   "o": [
+    "syö",
+    "syömme",
+    "syövät",
+    "syötte"
+   ],
+   "en": "The children eat porridge and drink milk in the morning. A plural third-person subject takes syövät."
+  },
+  {
+   "id": "fi-pl-A1-04",
+   "level": "A1",
+   "q": "Lasissa on vielä ___ , jos olet janoinen.",
+   "a": "vettä",
+   "o": [
+    "vesi",
+    "veden",
+    "vedet",
+    "vettä"
+   ],
+   "en": "There is still some water in the glass if you are thirsty. An indefinite amount takes the partitive vettä."
+  },
+  {
+   "id": "fi-pl-A1-05",
+   "level": "A1",
+   "q": "___ sinä kahvia aamulla vai juotko teetä?",
+   "a": "Juotko",
+   "o": [
+    "Juotko",
+    "Juoko",
+    "Juommeko",
+    "Juovatko"
+   ],
+   "en": "Do you drink coffee in the morning, or do you drink tea? The question particle -ko attaches to the verb form for sinä."
+  },
+  {
+   "id": "fi-pl-A1-06",
+   "level": "A1",
+   "q": "Perheessäni on ___ lasta: minä, sisko ja veli.",
+   "a": "kolme",
+   "o": [
+    "kolmen",
+    "kolme",
+    "kolmessa",
+    "kolmesta"
+   ],
+   "en": "There are three children in my family: me, my sister and my brother. After a numeral above one, the noun stays in the partitive singular."
+  },
+  {
+   "id": "fi-pl-A1-07",
+   "level": "A1",
+   "q": "Hän ___ juo kahvia illalla koskaan, koska hän nukkuu huonosti.",
+   "a": "ei",
+   "o": [
+    "en",
+    "et",
+    "ei",
+    "emme"
+   ],
+   "en": "He never drinks coffee in the evening because he sleeps badly. The negative form for a third-person singular subject is followed by the plain stem."
+  },
+  {
+   "id": "fi-pl-A1-08",
+   "level": "A1",
+   "q": "Me ___ katso televisiota myöhään arki-iltoina.",
+   "a": "emme",
+   "o": [
+    "en",
+    "ei",
+    "ette",
+    "emme"
+   ],
+   "en": "We do not watch television late during weekday evenings. The negative verb for me is emme."
+  },
+  {
+   "id": "fi-pl-A1-09",
+   "level": "A1",
+   "q": "Minä ___ kaupassa joka perjantai iltapäivällä töiden jälkeen.",
+   "a": "käyn",
+   "o": [
+    "käyn",
+    "käyt",
+    "käy",
+    "käyvät"
+   ],
+   "en": "I go to the shop every Friday afternoon after work. Käydä is a type 2 verb, and the first person singular is käyn."
+  },
+  {
+   "id": "fi-pl-A1-10",
+   "level": "A1",
+   "q": "Tämä kirja on todella ___ , luen sitä joka ilta.",
+   "a": "kiinnostava",
+   "o": [
+    "kiinnostavaa",
+    "kiinnostava",
+    "kiinnostavan",
+    "kiinnostavat"
+   ],
+   "en": "This book is really interesting; I read it every evening. A singular subject takes a nominative predicate adjective."
+  },
+  {
+   "id": "fi-pl-A2-01",
+   "level": "A2",
+   "q": "Asumme pienessä ___ lähellä järveä ja metsää.",
+   "a": "kylässä",
+   "o": [
+    "kylä",
+    "kylään",
+    "kylässä",
+    "kylästä"
+   ],
+   "en": "We live in a small village near a lake and a forest. The inessive ending -ssä expresses location inside a place."
+  },
+  {
+   "id": "fi-pl-A2-02",
+   "level": "A2",
+   "q": "Tulen juuri ___ ja olen aika väsynyt.",
+   "a": "töistä",
+   "o": [
+    "töihin",
+    "töissä",
+    "työ",
+    "töistä"
+   ],
+   "en": "I am just coming from work and I am quite tired. The elative ending -sta/-stä expresses movement away from a place."
+  },
+  {
+   "id": "fi-pl-A2-03",
+   "level": "A2",
+   "q": "Menemme huomenna aikaisin ___ lainaamaan uusia kirjoja.",
+   "a": "kirjastoon",
+   "o": [
+    "kirjastoon",
+    "kirjastossa",
+    "kirjastosta",
+    "kirjasto"
+   ],
+   "en": "Tomorrow we are going early to the library to borrow new books. The illative ending expresses movement into a place here."
+  },
+  {
+   "id": "fi-pl-A2-04",
+   "level": "A2",
+   "q": "Eilen me ___ pitkän kävelyn joen rannalla.",
+   "a": "teimme",
+   "o": [
+    "teemme",
+    "teimme",
+    "tekevät",
+    "teette"
+   ],
+   "en": "Yesterday we took a long walk by the river. Eilen signals past time, so the imperfect teimme is needed."
+  },
+  {
+   "id": "fi-pl-A2-05",
+   "level": "A2",
+   "q": "Ostin torilta ___ omenaa ja kaksi päärynää.",
+   "a": "viisi",
+   "o": [
+    "viiden",
+    "viittä",
+    "viisi",
+    "viidessä"
+   ],
+   "en": "I bought five apples and two pears at the market. A numeral in the nominative is followed by a partitive singular noun."
+  },
+  {
+   "id": "fi-pl-A2-06",
+   "level": "A2",
+   "q": "En nähnyt eilen yhtään ___ puistossa, vain lintuja.",
+   "a": "koiraa",
+   "o": [
+    "koira",
+    "koiran",
+    "koirat",
+    "koiraa"
+   ],
+   "en": "I did not see a single dog in the park yesterday, only birds. After a negative verb, the object takes the partitive."
+  },
+  {
+   "id": "fi-pl-A2-07",
+   "level": "A2",
+   "q": "Minun ___ on sininen, ja se on pöydällä ikkunan vieressä.",
+   "a": "kirjani",
+   "o": [
+    "kirjani",
+    "kirjasi",
+    "kirjansa",
+    "kirjamme"
+   ],
+   "en": "My book is blue, and it lies beside the window. The possessive suffix matches the first-person owner."
+  },
+  {
+   "id": "fi-pl-A2-08",
+   "level": "A2",
+   "q": "Matkustan töihin yleensä ___ , koska se on nopea ja halpa.",
+   "a": "bussilla",
+   "o": [
+    "bussiin",
+    "bussilla",
+    "bussista",
+    "bussi"
+   ],
+   "en": "I usually travel to work by bus because it is fast and cheap. The adessive ending -lla expresses the means of transport."
+  },
+  {
+   "id": "fi-pl-A2-09",
+   "level": "A2",
+   "q": "Annan tämän lahjan ___ hänen syntymäpäivänään.",
+   "a": "äidille",
+   "o": [
+    "äidillä",
+    "äidiltä",
+    "äidille",
+    "äiti"
+   ],
+   "en": "I will give this gift to my mother for her birthday. The allative ending -lle marks the recipient."
+  },
+  {
+   "id": "fi-pl-A2-10",
+   "level": "A2",
+   "q": "Hän ei ___ eilen kouluun, koska hänellä oli flunssa.",
+   "a": "tullut",
+   "o": [
+    "tule",
+    "tuli",
+    "tulivat",
+    "tullut"
+   ],
+   "en": "He did not come to school yesterday because he had flu. In the negative imperfect, the negative verb is followed by the past participle tullut."
+  },
+  {
+   "id": "fi-pl-B1-01",
+   "level": "B1",
+   "q": "Jos minulla olisi enemmän aikaa, ___ kirjoja joka viikko.",
+   "a": "lukisin",
+   "o": [
+    "luen",
+    "lukisin",
+    "lukenut",
+    "lukemaan"
+   ],
+   "en": "If I had more time, I would read books every week. A hypothetical condition takes the conditional form lukisin."
+  },
+  {
+   "id": "fi-pl-B1-02",
+   "level": "B1",
+   "q": "Olen ___ tässä kaupungissa jo kolme vuotta.",
+   "a": "asunut",
+   "o": [
+    "asun",
+    "asui",
+    "asunut",
+    "asumassa"
+   ],
+   "en": "I have already lived in this city for three years. The perfect combines olen with the past participle asunut."
+  },
+  {
+   "id": "fi-pl-B1-03",
+   "level": "B1",
+   "q": "Tämä vanha silta ___ kokonaan ensi vuonna.",
+   "a": "rakennetaan",
+   "o": [
+    "rakentaa",
+    "rakentavat",
+    "rakennettu",
+    "rakennetaan"
+   ],
+   "en": "This old bridge will be rebuilt completely next year. The present passive rakennetaan is used when the doer is not named."
+  },
+  {
+   "id": "fi-pl-B1-04",
+   "level": "B1",
+   "q": "Nainen, ___ asuu naapurissamme, työskentelee opettajana.",
+   "a": "joka",
+   "o": [
+    "joka",
+    "jota",
+    "jonka",
+    "joita"
+   ],
+   "en": "The woman who lives next door to us works as a teacher. Joka is the nominative relative pronoun for a singular antecedent acting as subject."
+  },
+  {
+   "id": "fi-pl-B1-05",
+   "level": "B1",
+   "q": "Poika, ___ pyörä on punainen, tulee pian kotiin.",
+   "a": "jonka",
+   "o": [
+    "joka",
+    "jonka",
+    "jota",
+    "joiden"
+   ],
+   "en": "The boy whose bicycle is red will come home soon. Jonka is the genitive of joka and expresses possession."
+  },
+  {
+   "id": "fi-pl-B1-06",
+   "level": "B1",
+   "q": "Tämä reitti on ___ kuin toinen, mutta se on kauniimpi.",
+   "a": "lyhyempi",
+   "o": [
+    "lyhyt",
+    "lyhyin",
+    "lyhyempi",
+    "lyhyesti"
+   ],
+   "en": "This route is shorter than the other one, but it is more beautiful. The comparative ending is -mpi, and kuin introduces the comparison."
+  },
+  {
+   "id": "fi-pl-B1-07",
+   "level": "B1",
+   "q": "Hän on luokkansa ___ juoksija ja voittaa melkein aina.",
+   "a": "nopein",
+   "o": [
+    "nopea",
+    "nopeampi",
+    "nopeasti",
+    "nopein"
+   ],
+   "en": "He is the fastest runner in his class and almost always wins. The superlative ending is -in."
+  },
+  {
+   "id": "fi-pl-B1-08",
+   "level": "B1",
+   "q": "Luin eilen koko ___ loppuun yhdessä illassa.",
+   "a": "kirjan",
+   "o": [
+    "kirjan",
+    "kirja",
+    "kirjaa",
+    "kirjat"
+   ],
+   "en": "I read the whole book to the end in one evening yesterday. A completed total object takes the genitive form kirjan."
+  },
+  {
+   "id": "fi-pl-B1-09",
+   "level": "B1",
+   "q": "Minä ___ sinulle tämän kirjan huomenna koulussa.",
+   "a": "annan",
+   "o": [
+    "antan",
+    "annan",
+    "antaa",
+    "annat"
+   ],
+   "en": "I will give you this book at school tomorrow. Consonant gradation changes nt to nn in annan."
+  },
+  {
+   "id": "fi-pl-B1-10",
+   "level": "B1",
+   "q": "Kauppa ___ eilen poikkeuksellisesti jo kello kuusi.",
+   "a": "suljettiin",
+   "o": [
+    "suljetaan",
+    "sulkee",
+    "suljettiin",
+    "suljettu"
+   ],
+   "en": "The shop was closed exceptionally early yesterday, already at six. The imperfect passive is suljettiin."
+  },
+  {
+   "id": "fi-pl-B2-01",
+   "level": "B2",
+   "q": "Äidin ___ kakku on pöydällä, ja se tuoksuu hyvältä.",
+   "a": "tekemä",
+   "o": [
+    "tekevä",
+    "tehty",
+    "tekemällä",
+    "tekemä"
+   ],
+   "en": "The cake made by mother sits at the table, and it smells good. The agent participle tekemä follows a genitive agent."
+  },
+  {
+   "id": "fi-pl-B2-02",
+   "level": "B2",
+   "q": "Eilen ___ päätös yllätti monet asukkaat täysin.",
+   "a": "tehty",
+   "o": [
+    "tehty",
+    "tekemä",
+    "tekevä",
+    "tekeminen"
+   ],
+   "en": "The decision made yesterday surprised many residents completely. The passive past participle tehty modifies päätös."
+  },
+  {
+   "id": "fi-pl-B2-03",
+   "level": "B2",
+   "q": "Hän opiskelee ___ , koska hän haluaa auttaa sairaita ihmisiä.",
+   "a": "lääkäriksi",
+   "o": [
+    "lääkäri",
+    "lääkäriksi",
+    "lääkärinä",
+    "lääkäriltä"
+   ],
+   "en": "She is studying to become a doctor because she wants to help sick people. The translative expresses a change into a new role."
+  },
+  {
+   "id": "fi-pl-B2-04",
+   "level": "B2",
+   "q": "Hän työskentelee kesällä ___ museossa ja kertoo vierailijoille historiasta.",
+   "a": "oppaana",
+   "o": [
+    "opas",
+    "oppaaksi",
+    "oppaana",
+    "oppaalle"
+   ],
+   "en": "In the summer she works as a guide at a museum and tells visitors about history. The essive expresses a temporary role."
+  },
+  {
+   "id": "fi-pl-B2-05",
+   "level": "B2",
+   "q": "Uusi silta on ___ jo valmiiksi, vaikka työt alkoivat myöhään.",
+   "a": "rakennettu",
+   "o": [
+    "rakentanut",
+    "rakentava",
+    "rakennetaan",
+    "rakennettu"
+   ],
+   "en": "The new bridge has already been built, although the work started late. The passive perfect combines a form of olla with rakennettu."
+  },
+  {
+   "id": "fi-pl-B2-06",
+   "level": "B2",
+   "q": "Kotiin ___ hän soitti minulle ja kertoi uutisen.",
+   "a": "tullessaan",
+   "o": [
+    "tullessaan",
+    "tullessa",
+    "tullut",
+    "tulemaan"
+   ],
+   "en": "When he came home, he called me and told me the news. The temporal construction tullessaan shares its subject with the main clause."
+  },
+  {
+   "id": "fi-pl-B2-07",
+   "level": "B2",
+   "q": "Hän sanoi ___ huomenna aikaisin, joten valmistelin aamiaisen valmiiksi.",
+   "a": "tulevansa",
+   "o": [
+    "tulevan",
+    "tulevansa",
+    "tullessaan",
+    "tulemaan"
+   ],
+   "en": "He said that he would come early tomorrow, so I prepared breakfast in advance. The referative construction tulevansa refers back to the same subject."
+  },
+  {
+   "id": "fi-pl-B2-08",
+   "level": "B2",
+   "q": "Jos olisit harjoitellut enemmän, ___ kokeessa paljon paremmin.",
+   "a": "olisit menestynyt",
+   "o": [
+    "menestyt",
+    "menestyisit",
+    "olisit menestynyt",
+    "on menestynyt"
+   ],
+   "en": "If you had practised more, you would have done much better in the exam. An unreal past condition takes the conditional perfect."
+  },
+  {
+   "id": "fi-pl-B2-09",
+   "level": "B2",
+   "q": "Pidän paljon ___ musiikista, erityisesti iltaisin kotona.",
+   "a": "klassisesta",
+   "o": [
+    "klassinen",
+    "klassista",
+    "klassisen",
+    "klassisesta"
+   ],
+   "en": "I like classical music a lot, especially at home in the evenings. Pitää governs the elative, so the adjective also takes that case."
+  },
+  {
+   "id": "fi-pl-B2-10",
+   "level": "B2",
+   "q": "Hän on kiinnostunut ___ kielistä ja opiskelee niitä vapaa-ajallaan.",
+   "a": "vieraista",
+   "o": [
+    "vieraista",
+    "vieraat",
+    "vieraita",
+    "vieraisiin"
+   ],
+   "en": "She is interested in foreign languages and studies them in her free time. Kiinnostunut governs the elative case."
+  }
+ ]
+}
