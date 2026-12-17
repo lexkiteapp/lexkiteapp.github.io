@@ -32,7 +32,7 @@ const HTML = `<!doctype html><html><head><meta charset="utf-8"><title>audio</tit
   Object.defineProperty(window, 'speechSynthesis', { value: SS, configurable: true });
   window.SpeechSynthesisUtterance = function (t) { this.text = t; };
   window.App = { state: { settings: { accent: 'en-GB', hqVoice: true } } };
-  window.KVoice = { lineKey: (v, t) => v + '_' + t.replace(/\\W+/g, '').toLowerCase() };
+  window.KVoice = { lineKey: (v, t) => v + '_' + t.replace(/\\W+/g, '').toLowerCase(), vOf: (a, v) => v };
   window.LISTEN_AUDIO = new Set(['af_heart_hello', 'am_michael_ok', 'am_michael_gone', 'af_heart_gone', 'bf_emma_gone', 'af_heart_twoparts', 'bf_emma_long', 'bf_emma_one', 'bf_emma_two', 'bf_emma_three', 'bf_emma_four']);
   window.Chars = { ids: ['ama', 'carlos'], voice: w => ({ ama: 'af_heart', carlos: 'am_michael' })[w] };
   document.getElementById('go').onclick = () => { const f = window.__step; window.__step = null; if (f) f(); };
