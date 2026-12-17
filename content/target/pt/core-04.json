@@ -47,6 +47,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Maria e João são amigos.",
+    "en": "Maria and John are friends.",
+    "fr": "Maria et João sont amis.",
+    "vi": "Maria và João là bạn bè.",
+    "es": "Maria y João son amigos.",
+    "de": "Maria und João sind Freunde.",
+    "id": "Maria dan João adalah teman.",
+    "th": "Maria และ João เป็นเพื่อนกัน",
+    "zh": "Maria和João是朋友。",
+    "ja": "MariaとJoãoは友達です。",
+    "ko": "Maria와 João는 친구예요.",
+    "hi": "Maria और João दोस्त हैं।",
+    "ar": "Maria و João صديقان.",
+    "ru": "Maria и João — друзья.",
+    "tr": "Maria ve João arkadaştır."
    }
   },
   {
@@ -87,6 +104,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu chego agora.",
+    "en": "I arrive now.",
+    "fr": "J'arrive maintenant.",
+    "vi": "Bây giờ tôi đến nơi.",
+    "es": "Llego ahora.",
+    "de": "Ich komme jetzt an.",
+    "id": "Saya tiba sekarang.",
+    "th": "ฉันมาถึงตอนนี้",
+    "zh": "我现在到达。",
+    "ja": "私は今到着します。",
+    "ko": "저는 지금 도착해요.",
+    "hi": "मैं अभी आ रहा हूँ।",
+    "ar": "أصل الآن.",
+    "ru": "Я прибываю сейчас.",
+    "tr": "Şimdi varıyorum."
    }
   },
   {
@@ -127,6 +161,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu não vi nada.",
+    "en": "I didn't see anything.",
+    "fr": "Je n'ai rien vu.",
+    "vi": "Tôi không thấy gì cả.",
+    "es": "No vi nada.",
+    "de": "Ich habe nichts gesehen.",
+    "id": "Saya tidak melihat apa pun.",
+    "th": "ฉันไม่เห็นอะไรเลย",
+    "zh": "我什么都没看见。",
+    "ja": "私は何も見ませんでした。",
+    "ko": "저는 아무것도 보지 못했어요.",
+    "hi": "मैंने कुछ भी नहीं देखा।",
+    "ar": "لم أرَ شيئًا.",
+    "ru": "Я ничего не видел.",
+    "tr": "Hiçbir şey görmedim."
    }
   },
   {
@@ -167,6 +218,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "O livro é sobre gatos.",
+    "en": "The book is about cats.",
+    "fr": "Le livre parle des chats.",
+    "vi": "Cuốn sách này nói về mèo.",
+    "es": "El libro trata sobre gatos.",
+    "de": "Das Buch handelt von Katzen.",
+    "id": "Buku itu tentang kucing.",
+    "th": "หนังสือเล่มนี้เกี่ยวกับแมว",
+    "zh": "这本书是关于猫的。",
+    "ja": "その本は猫についての本です。",
+    "ko": "그 책은 고양이에 관한 책이에요.",
+    "hi": "यह किताब बिल्लियों के बारे में है।",
+    "ar": "الكتاب عن القطط.",
+    "ru": "Эта книга о кошках.",
+    "tr": "Kitap kediler hakkında."
    }
   },
   {
@@ -207,6 +275,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Vocês gostam de música?",
+    "en": "Do you like music?",
+    "fr": "Aimez-vous la musique ?",
+    "vi": "Các bạn có thích âm nhạc không?",
+    "es": "¿Les gusta la música?",
+    "de": "Mögt ihr Musik?",
+    "id": "Apakah kalian suka musik?",
+    "th": "พวกคุณชอบดนตรีไหม?",
+    "zh": "你们喜欢音乐吗？",
+    "ja": "皆さんは音楽が好きですか？",
+    "ko": "여러분은 음악을 좋아하세요?",
+    "hi": "क्या आप लोगों को संगीत पसंद है?",
+    "ar": "هل تحبون الموسيقى؟",
+    "ru": "Вам нравится музыка?",
+    "tr": "Müziği sever misiniz?"
    }
   },
   {
@@ -249,6 +334,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "pt": "Vou ficar aqui até amanhã.",
+    "en": "I will stay here until tomorrow.",
+    "fr": "Je resterai ici jusqu'à demain.",
+    "vi": "Tôi sẽ ở lại đây đến ngày mai.",
+    "es": "Me quedaré aquí hasta mañana.",
+    "de": "Ich werde bis morgen hier bleiben.",
+    "id": "Saya akan tinggal di sini sampai besok.",
+    "th": "ฉันจะอยู่ที่นี่จนถึงพรุ่งนี้",
+    "zh": "我会待在这里直到明天。",
+    "ja": "明日までここにいます。",
+    "ko": "내일까지 여기 있을게요.",
+    "hi": "मैं कल तक यहाँ रहूँगा।",
+    "ar": "سأبقى هنا حتى الغد.",
+    "ru": "Я останусь здесь до завтра.",
+    "tr": "Yarına kadar burada kalacağım."
    }
   },
   {
@@ -290,6 +392,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele foi à escola.",
+    "en": "He went to the school.",
+    "fr": "Il est allé à l'école.",
+    "vi": "Anh ấy đã đi đến trường.",
+    "es": "Él fue a la escuela.",
+    "de": "Er ging zur Schule.",
+    "id": "Dia pergi ke sekolah.",
+    "th": "เขาไปโรงเรียน",
+    "zh": "他去了学校。",
+    "ja": "彼は学校へ行きました。",
+    "ko": "그는 학교에 갔어요.",
+    "hi": "वह स्कूल गया।",
+    "ar": "ذهب إلى المدرسة.",
+    "ru": "Он пошёл в школу.",
+    "tr": "Okula gitti."
    }
   },
   {
@@ -331,6 +450,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele é tão alto.",
+    "en": "He is so tall.",
+    "fr": "Il est si grand.",
+    "vi": "Anh ấy cao quá.",
+    "es": "Él es tan alto.",
+    "de": "Er ist so groß.",
+    "id": "Dia sangat tinggi.",
+    "th": "เขาสูงมาก",
+    "zh": "他好高啊。",
+    "ja": "彼はとても背が高いです。",
+    "ko": "그는 정말 키가 커요.",
+    "hi": "वह बहुत लंबा है।",
+    "ar": "إنه طويل جدًا.",
+    "ru": "Он такой высокий.",
+    "tr": "O çok uzun boylu."
    }
   },
   {
@@ -372,6 +508,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Talvez eu vá ao cinema.",
+    "en": "Maybe I will go to the cinema.",
+    "fr": "J'irai peut-être au cinéma.",
+    "vi": "Có lẽ tôi sẽ đi xem phim.",
+    "es": "Quizás vaya al cine.",
+    "de": "Vielleicht gehe ich ins Kino.",
+    "id": "Mungkin saya akan pergi ke bioskop.",
+    "th": "บางทีฉันอาจจะไปดูหนัง",
+    "zh": "也许我会去看电影。",
+    "ja": "たぶん映画館に行くでしょう。",
+    "ko": "아마 영화관에 갈 거예요.",
+    "hi": "शायद मैं सिनेमा जाऊँगा।",
+    "ar": "ربما سأذهب إلى السينما.",
+    "ru": "Возможно, я пойду в кино.",
+    "tr": "Belki sinemaya giderim."
    }
   },
   {
@@ -414,6 +567,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "wikt": "từ loại pron ↔ contraction/verb"
+   },
+   "exTr": {
+    "pt": "O livro é dele.",
+    "en": "The book is his.",
+    "fr": "Le livre est à lui.",
+    "vi": "Cuốn sách là của anh ấy.",
+    "es": "El libro es suyo.",
+    "de": "Das Buch gehört ihm.",
+    "id": "Buku itu miliknya.",
+    "th": "หนังสือเล่มนี้เป็นของเขา",
+    "zh": "这本书是他的。",
+    "ja": "その本は彼のものです。",
+    "ko": "그 책은 그의 것이에요.",
+    "hi": "किताब उसकी है।",
+    "ar": "الكتاب له.",
+    "ru": "Книга принадлежит ему.",
+    "tr": "Kitap onun."
    }
   },
   {
@@ -454,6 +624,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "É claro que ele virá.",
+    "en": "It is clear that he will come.",
+    "fr": "Il est clair qu'il viendra.",
+    "vi": "Rõ ràng là anh ấy sẽ đến.",
+    "es": "Está claro que él vendrá.",
+    "de": "Es ist klar, dass er kommen wird.",
+    "id": "Jelas bahwa dia akan datang.",
+    "th": "ชัดเจนว่าเขาจะมา",
+    "zh": "很明显，他会来。",
+    "ja": "彼が来ることは明らかです。",
+    "ko": "그가 올 것이 분명해요.",
+    "hi": "यह स्पष्ट है कि वह आएगा।",
+    "ar": "من الواضح أنه سيأتي.",
+    "ru": "Ясно, что он придёт.",
+    "tr": "Onun geleceği açık."
    }
   },
   {
@@ -494,6 +681,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Cheguei antes da reunião.",
+    "en": "I arrived before the meeting.",
+    "fr": "Je suis arrivé avant la réunion.",
+    "vi": "Tôi đã đến trước cuộc họp.",
+    "es": "Llegué antes de la reunión.",
+    "de": "Ich kam vor der Besprechung an.",
+    "id": "Saya tiba sebelum rapat.",
+    "th": "ฉันมาถึงก่อนการประชุม",
+    "zh": "我在会议前到了。",
+    "ja": "会議の前に到着しました。",
+    "ko": "회의 전에 도착했어요.",
+    "hi": "मैं बैठक से पहले पहुँचा।",
+    "ar": "وصلت قبل الاجتماع.",
+    "ru": "Я приехал перед встречей.",
+    "tr": "Toplantıdan önce geldim."
    }
   },
   {
@@ -534,6 +738,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Hoje está quente.",
+    "en": "Today it is hot.",
+    "fr": "Aujourd'hui, il fait chaud.",
+    "vi": "Hôm nay trời nóng.",
+    "es": "Hoy hace calor.",
+    "de": "Heute ist es heiß.",
+    "id": "Hari ini cuacanya panas.",
+    "th": "วันนี้อากาศร้อน",
+    "zh": "今天很热。",
+    "ja": "今日は暑いです。",
+    "ko": "오늘은 더워요.",
+    "hi": "आज गर्मी है।",
+    "ar": "اليوم حار.",
+    "ru": "Сегодня жарко.",
+    "tr": "Bugün hava sıcak."
    }
   },
   {
@@ -575,6 +796,23 @@
      5
     ],
     "wikt": "từ loại pron ↔ adv"
+   },
+   "exTr": {
+    "pt": "Vem comigo.",
+    "en": "Come with me.",
+    "fr": "Viens avec moi.",
+    "vi": "Hãy đi cùng tôi.",
+    "es": "Ven conmigo.",
+    "de": "Komm mit mir.",
+    "id": "Ikutlah denganku.",
+    "th": "มากับฉัน",
+    "zh": "跟我来。",
+    "ja": "私と一緒に来て。",
+    "ko": "저와 함께 와요.",
+    "hi": "मेरे साथ आओ।",
+    "ar": "تعال معي.",
+    "ru": "Иди со мной.",
+    "tr": "Benimle gel."
    }
   },
   {
@@ -615,6 +853,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Nossa! Isso é incrível.",
+    "en": "Wow! That's amazing.",
+    "fr": "Waouh, c'est incroyable !",
+    "vi": "Chà, thật tuyệt vời!",
+    "es": "¡Guau, eso es increíble!",
+    "de": "Wow, das ist erstaunlich!",
+    "id": "Wah, itu luar biasa!",
+    "th": "ว้าว นั่นน่าทึ่งมาก!",
+    "zh": "哇，那太令人惊叹了！",
+    "ja": "わあ、それは素晴らしいです！",
+    "ko": "와, 정말 놀라워요!",
+    "hi": "वाह, यह अद्भुत है!",
+    "ar": "واو، هذا مذهل!",
+    "ru": "Вау, это потрясающе!",
+    "tr": "Vay, bu harika!"
    }
   },
   {
@@ -656,6 +911,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele passou pela porta.",
+    "en": "He passed through the door.",
+    "fr": "Il est passé par la porte.",
+    "vi": "Anh ấy đi qua cửa.",
+    "es": "Él pasó por la puerta.",
+    "de": "Er ging durch die Tür.",
+    "id": "Dia melewati pintu.",
+    "th": "เขาผ่านประตูไป",
+    "zh": "他穿过了门。",
+    "ja": "彼はドアを通りました。",
+    "ko": "그는 문을 통과했어요.",
+    "hi": "वह दरवाज़े से गुज़रा।",
+    "ar": "مر عبر الباب.",
+    "ru": "Он прошёл через дверь.",
+    "tr": "Kapıdan geçti."
    }
   },
   {
@@ -697,6 +969,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "O livro é dela.",
+    "en": "The book is hers.",
+    "fr": "Le livre est à elle.",
+    "vi": "Cuốn sách là của cô ấy.",
+    "es": "El libro es de ella.",
+    "de": "Das Buch gehört ihr.",
+    "id": "Buku itu miliknya.",
+    "th": "หนังสือเล่มนี้เป็นของเธอ",
+    "zh": "这本书是她的。",
+    "ja": "その本は彼女のものです。",
+    "ko": "그 책은 그녀의 것이에요.",
+    "hi": "किताब उसकी है।",
+    "ar": "الكتاب لها.",
+    "ru": "Книга принадлежит ей.",
+    "tr": "Kitap onun."
    }
   },
   {
@@ -738,6 +1027,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ela leu toda a página.",
+    "en": "She read the whole page.",
+    "fr": "Elle a lu toute la page.",
+    "vi": "Cô ấy đã đọc toàn bộ trang.",
+    "es": "Ella leyó toda la página.",
+    "de": "Sie las die ganze Seite.",
+    "id": "Dia membaca seluruh halaman.",
+    "th": "เธออ่านทั้งหน้า",
+    "zh": "她读完了整页。",
+    "ja": "彼女はページ全体を読みました。",
+    "ko": "그녀는 페이지 전체를 읽었어요.",
+    "hi": "उसने पूरा पृष्ठ पढ़ा।",
+    "ar": "قرأت الصفحة كاملة.",
+    "ru": "Она прочитала всю страницу.",
+    "tr": "Sayfanın tamamını okudu."
    }
   },
   {
@@ -778,6 +1084,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Olá, como vai?",
+    "en": "Hello, how are you?",
+    "fr": "Bonjour, comment allez-vous ?",
+    "vi": "Xin chào, bạn khỏe không?",
+    "es": "Hola, ¿cómo estás?",
+    "de": "Hallo, wie geht es Ihnen?",
+    "id": "Halo, apa kabar?",
+    "th": "สวัสดี คุณสบายดีไหม?",
+    "zh": "你好，你好吗？",
+    "ja": "こんにちは、お元気ですか？",
+    "ko": "안녕하세요, 잘 지내세요?",
+    "hi": "नमस्ते, आप कैसे हैं?",
+    "ar": "مرحبًا، كيف حالك؟",
+    "ru": "Здравствуйте, как дела?",
+    "tr": "Merhaba, nasılsınız?"
    }
   },
   {
@@ -818,6 +1141,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu tenho três livros.",
+    "en": "I have three books.",
+    "fr": "J'ai trois livres.",
+    "vi": "Tôi có ba cuốn sách.",
+    "es": "Tengo tres libros.",
+    "de": "Ich habe drei Bücher.",
+    "id": "Saya punya tiga buku.",
+    "th": "ฉันมีหนังสือสามเล่ม",
+    "zh": "我有三本书。",
+    "ja": "本を三冊持っています。",
+    "ko": "저는 책 세 권이 있어요.",
+    "hi": "मेरे पास तीन किताबें हैं।",
+    "ar": "لدي ثلاثة كتب.",
+    "ru": "У меня три книги.",
+    "tr": "Üç kitabım var."
    }
   },
   {
@@ -858,6 +1198,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "O carro está atrás da casa.",
+    "en": "The car is behind the house.",
+    "fr": "La voiture est derrière la maison.",
+    "vi": "Chiếc xe ở phía sau ngôi nhà.",
+    "es": "El coche está detrás de la casa.",
+    "de": "Das Auto steht hinter dem Haus.",
+    "id": "Mobil itu ada di belakang rumah.",
+    "th": "รถอยู่หลังบ้าน",
+    "zh": "汽车在房子后面。",
+    "ja": "車は家の後ろにあります。",
+    "ko": "차는 집 뒤에 있어요.",
+    "hi": "कार घर के पीछे है।",
+    "ar": "السيارة خلف المنزل.",
+    "ru": "Машина находится за домом.",
+    "tr": "Araba evin arkasında."
    }
   },
   {
@@ -898,6 +1255,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Eu quero ajudar você.",
+    "en": "I want to help you.",
+    "fr": "Je veux t'aider.",
+    "vi": "Tôi muốn giúp bạn.",
+    "es": "Quiero ayudarte.",
+    "de": "Ich möchte dir helfen.",
+    "id": "Saya ingin membantumu.",
+    "th": "ฉันอยากช่วยคุณ",
+    "zh": "我想帮助你。",
+    "ja": "あなたを助けたいです。",
+    "ko": "당신을 돕고 싶어요.",
+    "hi": "मैं आपकी मदद करना चाहता हूँ।",
+    "ar": "أريد أن أساعدك.",
+    "ru": "Я хочу тебе помочь.",
+    "tr": "Sana yardım etmek istiyorum."
    }
   },
   {
@@ -938,6 +1312,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele está dentro da casa.",
+    "en": "He is inside the house.",
+    "fr": "Il est à l'intérieur de la maison.",
+    "vi": "Anh ấy đang ở trong nhà.",
+    "es": "Él está dentro de la casa.",
+    "de": "Er ist drinnen im Haus.",
+    "id": "Dia ada di dalam rumah.",
+    "th": "เขาอยู่ในบ้าน",
+    "zh": "他在房子里面。",
+    "ja": "彼は家の中にいます。",
+    "ko": "그는 집 안에 있어요.",
+    "hi": "वह घर के अंदर है।",
+    "ar": "هو داخل المنزل.",
+    "ru": "Он находится внутри дома.",
+    "tr": "Evin içinde."
    }
   },
   {
@@ -978,6 +1369,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Nenhum carro passou aqui.",
+    "en": "No car passed here.",
+    "fr": "Aucune voiture n'est passée ici.",
+    "vi": "Không có chiếc xe nào đi qua đây.",
+    "es": "Ningún coche pasó por aquí.",
+    "de": "Kein Auto ist hier vorbeigefahren.",
+    "id": "Tidak ada mobil yang lewat di sini.",
+    "th": "ไม่มีรถคันไหนผ่านมาทางนี้",
+    "zh": "没有汽车从这里经过。",
+    "ja": "車は一台もここを通りませんでした。",
+    "ko": "어떤 차도 여기를 지나가지 않았어요.",
+    "hi": "यहाँ से कोई कार नहीं गुज़री।",
+    "ar": "لم تمر أي سيارة من هنا.",
+    "ru": "Ни одна машина здесь не проезжала.",
+    "tr": "Buradan hiçbir araba geçmedi."
    }
   },
   {
@@ -1019,6 +1427,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "pt": "Ele está se sentindo mal.",
+    "en": "He is feeling bad.",
+    "fr": "Il se sent mal.",
+    "vi": "Anh ấy đang cảm thấy không khỏe.",
+    "es": "Él se siente mal.",
+    "de": "Er fühlt sich schlecht.",
+    "id": "Dia merasa tidak enak badan.",
+    "th": "เขารู้สึกไม่สบาย",
+    "zh": "他感觉不舒服。",
+    "ja": "彼は気分が悪いです。",
+    "ko": "그는 몸이 좋지 않아요.",
+    "hi": "वह बुरा महसूस कर रहा है।",
+    "ar": "يشعر بالسوء.",
+    "ru": "Он чувствует себя плохо.",
+    "tr": "Kendini kötü hissediyor."
    }
   },
   {
@@ -1059,6 +1484,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Aquele carro é vermelho.",
+    "en": "That car is red.",
+    "fr": "Cette voiture-là est rouge.",
+    "vi": "Chiếc xe kia màu đỏ.",
+    "es": "Aquel coche es rojo.",
+    "de": "Jenes Auto ist rot.",
+    "id": "Mobil itu berwarna merah.",
+    "th": "รถคันนั้นเป็นสีแดง",
+    "zh": "那辆车是红色的。",
+    "ja": "あの車は赤いです。",
+    "ko": "저 차는 빨간색이에요.",
+    "hi": "वह कार लाल है।",
+    "ar": "تلك السيارة حمراء.",
+    "ru": "Та машина красная.",
+    "tr": "Şu araba kırmızı."
    }
   },
   {
@@ -1100,6 +1542,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele comeu demais.",
+    "en": "He ate too much.",
+    "fr": "Il a trop mangé.",
+    "vi": "Anh ấy đã ăn quá nhiều.",
+    "es": "Él comió demasiado.",
+    "de": "Er hat zu viel gegessen.",
+    "id": "Dia makan terlalu banyak.",
+    "th": "เขากินมากเกินไป",
+    "zh": "他吃得太多了。",
+    "ja": "彼は食べ過ぎました。",
+    "ko": "그는 너무 많이 먹었어요.",
+    "hi": "उसने बहुत ज़्यादा खा लिया।",
+    "ar": "أكل كثيرًا جدًا.",
+    "ru": "Он съел слишком много.",
+    "tr": "Çok fazla yedi."
    }
   },
   {
@@ -1140,6 +1599,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ontem eu fui ao parque.",
+    "en": "Yesterday I went to the park.",
+    "fr": "Hier, je suis allé au parc.",
+    "vi": "Hôm qua tôi đã đi công viên.",
+    "es": "Ayer fui al parque.",
+    "de": "Gestern ging ich in den Park.",
+    "id": "Kemarin saya pergi ke taman.",
+    "th": "เมื่อวานฉันไปสวนสาธารณะ",
+    "zh": "昨天我去了公园。",
+    "ja": "昨日、公園に行きました。",
+    "ko": "어제 저는 공원에 갔어요.",
+    "hi": "कल मैं पार्क गया था।",
+    "ar": "ذهبت أمس إلى الحديقة.",
+    "ru": "Вчера я ходил в парк.",
+    "tr": "Dün parka gittim."
    }
   },
   {

@@ -136,3 +136,5 @@ Use modern, respectful terminology: refer to *mental health conditions, psycholo
 Examiners award Band 7 and above to candidates who show an awareness of style and collocation. Correct word partnerships (e.g., *alleviate symptoms, curb the spread, promote holistic health*) prove that you understand how words naturally interact in formal English discourse.
 
 To continue refining your exam preparation, review our comprehensive tutorials on [IELTS writing task 2 structure](/en/blog/ielts-writing-task-2-structure/) and [how to learn IELTS vocabulary](/en/blog/how-to-learn-ielts-vocabulary/), and inspect high-scoring samples in [Writing samples](/en/samples/).
+
+Related reading: [English vocabulary for feelings and emotions](/en/blog/english-vocabulary-for-feelings-and-emotions/).

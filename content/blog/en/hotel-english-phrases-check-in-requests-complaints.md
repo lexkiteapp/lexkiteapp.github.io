@@ -241,3 +241,5 @@ Contact the front desk early, name your room, say what is wrong and since when, 
 ### Is the first floor the same in British and American English?
 
 No. In the UK and Australia, the *ground floor* is the entrance level and the *first floor* is one level above. In the US and Canada, the *first floor* usually means the entrance level. If a direction matters, confirm it: *Is that one floor up from the lobby?*
+
+Related reading: [phrasal verbs for travel and transport](/en/blog/phrasal-verbs-for-travel-and-transport/).

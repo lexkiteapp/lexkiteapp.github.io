@@ -105,3 +105,38 @@ Thay thế ít rủi ro hơn: repo mới từ ảnh chụp cây (không lịch s
 
 ## Ảnh hero blog (blog/p) khi m1 đầy
 Tệp mới `blog/p/<h16>-<480|960|1440>.avif|webp` nằm ở kho img **m4** (cùng đường dẫn; đẩy bằng `.github/workflows/blog-media-push.yml` từ release nháp, `push.mjs --kind img --repo m4`). Worker `media.lexkite.com` thử R2 (nếu có) → m4 (`blogM4`) → m1; URL không đổi. Tệp cũ ở m1 không dời.
+
+## 9. Kiểm kê tổng + kế hoạch $0 + rủi ro an ninh (17/12/2026)
+> Một bảng nhìn nhanh; chi tiết sao lưu ở `docs/BACKUP.md`, hạn mức ở `docs/FREE-TIER.md`, khôi phục ở `docs/ROLLBACK.md`. Số đo lấy từ `infra/storage-forecast.json` (đo lại: `forecast.mjs --measure`) – cột "đo" ghi ngày.
+
+| Kho | Dung lượng (đo) | Hạn mức free | Bản sao ngoài nguồn chính | Việc còn lại |
+|---|---|---|---|---|
+| Repo chính (cây HEAD) | 573,4 MB (17/12, cổng size-guard 600) | GitHub khuyến nghị ≤ 1 GB | Drive 2 bản + GitLab + HF (BACKUP §1,§3) | Lịch sử git ~1 GB (API) – dọn lịch sử CHỜ CHỦ (§3) |
+| `lexkite-media` m1 (ảnh/library/cine) | ~0,8 GB (state `full`) | khuyến nghị 1 GB | `media/m1.bundle` Drive + HF | không thêm tệp |
+| `lexkite-media-2` m2 (âm thanh) | ~1,3 GB tree / 68k tệp (133 % mức mềm) | 1 GB khuyến nghị, 5 GB cứng | `media/m2.bundle` | `-s3` thêm ~1,5–2,3 GB → **mở m3 (cần chủ tạo repo + deploy key)** |
+| `lexkite-media-4` m4 (ảnh vocab/blog) | 64 MB (6 %) | – | `media/m4.bundle` | – |
+| `lexkite-footage`, native-snapshots | xem VIDEO-STORAGE.md | – | Drive + `infra/offrepo.lock.json` (sha256) | – |
+| Cloudflare R2 | ~9,96 GB / 10 GB (5/12), `r2: frozen` | 10 GB | bản gốc đều có ở kho GitHub **trừ `audio-cdn/kokoro/` 258 MB** | xoá = CHỜ CHỦ (FREE-TIER §R2) |
+| D1 `lexkite-sync` / `lexkite-internal` | nhỏ (quota theo CAPACITY.md) | Workers Paid hiện tại | Time Travel + `d1-backup.yml` mã hoá hằng ngày | – |
+| Firebase Auth | – | free | **chưa có** (BACKUP §4: cần SA `FIREBASE_AUTH_SA`) | chủ tạo SA |
+| Secrets / DNS Cloudflare | – | – | chỉ tên (ACCOUNTS-LEDGER); DNS export = PR-5 | chủ thêm quyền DNS Read |
+
+### Lộ trình $0 (chỉ lập kế hoạch – KHÔNG tự làm; mọi bước xoá/hạ gói cần chủ OK)
+1. **Điều kiện hạ Cloudflare Paid → Free** (FREE-TIER §4): Workers+Functions < 70k/ngày ổn định (hiện đỉnh 7 ngày ~33k ≈ 33 %), D1 sync ghi < 100k/ngày (đỉnh 57,6k), D1 tài khoản 2 đã tách, R2 ở `frozen`. Hai điều kiện còn thiếu: (a) D1 đọc/ghi tháng cần đo lại sau 3/11 bằng GraphQL, (b) mọi cron D1 phải qua `_d1guard`. Khi (a)(b) xanh 14 ngày liên tục → chủ hạ gói; free-tier-guard giữ trần Free nên không cần đổi mã.
+2. **R2 → 0 GB**: bước 1 đối chiếu từng thư mục R2 với kho GitHub (`rclone check`/sha256), bước 2 sao `audio-cdn/kokoro/` lên HF private + ghi sổ, bước 3 chủ duyệt rồi xoá. Không xoá khi chưa có bản sao đã diễn tập khôi phục (luật backup HARD).
+3. **Nén asset**: ảnh mới WebP/AVIF (đã dùng cho blog/pron), âm thanh `-s3` giữ mp3 64 kbps mono; thử Opus (~40 % nhỏ hơn) chỉ sau khi `<audio>` Safari cũ được đo – không đổi định dạng hàng loạt trước đó. Tải lười đã có (`pron.js`, cinema).
+4. **Dọn trùng**: ứng viên = `web/audio/**` đã chuyển sang m2 còn trong lịch sử git, wav/npy nhỏ trong `brand/library`; chỉ dọn lịch sử sau khi chủ duyệt phương án §3.
+
+### Rủi ro an ninh theo mức (rà 17/12 từ `web/_headers`, `security-scan.yml`, `ADMIN-SECURITY.md`)
+| Mức | Phát hiện | Đề xuất (không nới cổng) |
+|---|---|---|
+| Cao | Nhánh `main` chưa chặn force-push/xoá (§7); GitHub secret scanning + push protection + Dependabot security alerts chưa xác minh bật (API bị chặn khi rà) | Chủ bật 1 lần ở Settings › Code security (free cho repo public) và bảo vệ nhánh `main` |
+| Cao | Cloudflare Access cho `/admin` chưa bật (ADMIN-SECURITY.md) – hiện chỉ dựa `adminGate` (Origin + rate-limit + Firebase token + ADMIN_EMAILS) | Chủ bật Zero Trust Free, rồi tạo app+policy qua API |
+| Cao | Firebase Auth không có bản sao; mất project = mồ côi dữ liệu D1 | Tạo SA `FIREBASE_AUTH_SA` → PR xuất `auth:export` mã hoá |
+| Vừa | CSP đang CHẶN thật (không còn Report-Only); `script-src` còn `'unsafe-inline'` + nhiều nguồn ngoài → XSS chống chưa tối đa | Lộ trình nonce/hash: gom script inline → tệp, đo bằng `csp-probe`; giữ `--strict` làm cổng, chỉ siết không nới |
+| Vừa | Thiếu `Cross-Origin-Resource-Policy`, HSTS chưa `preload`; COOP `same-origin-allow-popups` (cần cho đăng nhập popup – giữ) | Thêm `CORP: same-site` cho `/audio`,`/img` chỉ sau khi kiểm hotlink từ extension/đối tác; HSTS preload chờ chủ OK (khó gỡ) |
+| Vừa | Token CF/GitHub/Drive quyền rộng chưa kiểm kê theo quyền tối thiểu | Lập bảng token → scope thật → xoay (ACCOUNTS-LEDGER), không in giá trị |
+| Thấp | `security.txt` hết hạn 2027-11-01 (đặt nhắc); SRI cho script CDN ngoài (`cdn.jsdelivr.net`, gstatic) | Tự chủ nguồn hoặc thêm `integrity` khi phiên bản ghim |
+| Đã có | HSTS 1 năm, nosniff, Referrer-Policy, Permissions-Policy, XFO, `frame-ancestors`, gitleaks+osv-scanner+lychee hằng đêm (ghim sha256), `adminGate` + `admin_log`, D1 mã hoá AES-256-GCM trước khi rời CF, backup-health + diễn tập tháng | – |
+
+Ghi chú rà: phiên này không có mạng tới github.com/api.github.com (sandbox) nên số API sống, trạng thái bật secret scanning/Dependabot và dung lượng R2 hiện tại **chưa đo lại**; dùng số đo ở trên (ngày ghi kèm) và chạy `storage-watch` để cập nhật.
