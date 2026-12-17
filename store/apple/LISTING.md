@@ -116,128 +116,114 @@ IELTS, TOEIC and TOEFL are mentioned only to describe practice content; Lexkite 
 
 | Field | Value | Chars |
 |---|---|---|
-| Name | `Lexkite: English Vocabulary` | 27/30 |
-| Subtitle | `Vocab Builder & Flashcards` | 26/30 |
-| Keywords | `words,dictionary,pronunciation,spaced repetition,grammar,ESL,learn,study,test prep,phrasal verbs,IPA` | 100/100 |
+| Name | `Lexkite: Learn English` | 22/30 |
+| Subtitle | `Vocabulary, exams, speaking` | 27/30 |
+| Keywords | `flashcards,dictionary,pronunciation,grammar,study,test prep,phrasal verbs,IPA,listening,Cambridge` | 97/100 |
 | Privacy policy URL | https://lexkite.com/en/privacy | |
 | Support URL | https://lexkite.com/app/?hl=en#/contact | |
 | Marketing URL | https://lexkite.com/en/ | |
 
-**Promotional text (157/170):**
+**Promotional text (147/170):**
 ```
-100% free English vocabulary practice: FSRS flashcards, a clear dictionary and IELTS, TOEIC & TOEFL practice tests. No subscription, no login, works offline.
+100% free: vocabulary with FSRS flashcards, IELTS, TOEIC, TOEFL & Cambridge practice, and speaking calls with AI teachers. No login, works offline.
 ```
 
-**Description (2783/4000):**
+**Description (2798/4000):**
 ```
-Lexkite is a 100% free English vocabulary builder for everyday learners and for IELTS, TOEIC and TOEFL preparation. No subscription, no in-app purchases, no hearts or energy limits – and no account or login: open the app and start learning.
+Lexkite is a 100% free app to learn English: build your vocabulary, prepare for IELTS, TOEIC, TOEFL and Cambridge English exams, and practise speaking out loud with AI teachers. No subscription, no in-app purchases, no hearts or energy limits – and no account or login: open the app and start to learn English today.
 
-BUILD YOUR ENGLISH VOCABULARY
-• 6,800+ words with IPA and audio: NGSL core words, the 570-word Academic Word List, 1,250 TOEIC words, IELTS topic vocabulary, phrasal verbs and collocations.
-• A daily plan of new words and reviews, built around your goal and level.
-• A 5-minute placement test shows where you are and suggests a study path.
+1. VOCABULARY YOU REMEMBER
+• 6,800+ words with IPA and audio: NGSL core words, the 570-word Academic Word List, 1,250 TOEIC words, IELTS topic vocabulary, phrasal verbs and collocations – many with pictures.
+• A daily plan of new words and reviews, built around your goal and level; a 5-minute placement test suggests where to start.
+• FSRS spaced-repetition flashcards: rate each card and the next review comes right before you would forget.
+• UK and US pronunciation, meanings by part of speech, definitions and examples. Save any word in one tap.
 
-FLASHCARDS THAT REMEMBER FOR YOU
-• English flashcards scheduled by FSRS, a modern spaced repetition algorithm.
-• After each card, rate how well you remembered it – the app schedules the next review right before you would forget.
-• Daily reminders, plus Home Screen and Lock Screen widgets with your cards due today and your streak.
-
-ENGLISH DICTIONARY WITH PRONUNCIATION
-• UK and US pronunciation, meanings by part of speech, definitions and examples.
-• Save any word to your flashcards in one tap.
-
-IELTS, TOEIC AND TOEFL PRACTICE
+2. EXAM PRACTICE WITH EXPLANATIONS
 • IELTS: four-skill mock test with band conversion, 40-question Listening tests and Reading practice.
 • TOEIC: full Listening & Reading tests with a 10–990 score estimate.
 • TOEFL iBT: practice by section – Reading, Listening, Writing and Speaking.
+• Cambridge English practice from A2 Key to C2 Proficiency: Reading & Writing, Listening and Speaking, with answers and marking criteria.
 • Explanations for answers and a history of your scores.
 
-GRAMMAR, USAGE AND SKILLS
-• Grammar topics and a 40-question mixed grammar check.
-• Clear notes on common mistakes, such as affect vs effect or interested vs interesting.
-• Listening and dictation, pronunciation practice with your microphone, reading passages and word games.
-• Hands-free audio study that keeps playing when your screen is locked.
-• AI feedback on your writing and conversation roleplays (internet connection required).
+3. SPEAK WITH CONFIDENCE
+• Practice video calls with your AI teachers Emma and James: they ask, you answer out loud, then you see corrections and a fluency note. IELTS and TOEIC speaking scenarios included.
+• Pronunciation practice with your microphone: sentence rhythm, weak forms, minimal pairs, slow listening and shadowing.
+• Roleplays for work and daily life, and AI feedback on your writing (internet connection required).
+• Emma and James are AI-generated illustrated teachers, not real people.
 
-MADE FOR EVERYDAY STUDY
-• Works offline: review your flashcards and study without a connection. Looking up new words and AI features need internet.
+EVERY DAY, IN YOUR LANGUAGE
 • Streaks, daily goals, XP and progress statistics.
+• Works offline: review flashcards and study without a connection. New word look-ups and AI features need internet.
 • Light and dark mode.
 • Interface in 15 languages: English, Vietnamese, Spanish, Portuguese, French, German, Indonesian, Thai, Chinese, Japanese, Korean, Hindi, Arabic, Russian and Turkish.
+• Beta courses for learning Spanish, French and Portuguese.
 
 PRIVATE BY DESIGN
-• Your learning data is stored on your device. No ads during lessons, quizzes or tests.
+• Your learning data is stored on your device.
 • Privacy policy: https://lexkite.com/en/privacy
 
-Learn English vocabulary a little every day – Lexkite keeps every feature free for everyone.
+Learn English a little every day – Lexkite keeps every feature free for everyone.
 
 Questions or feedback: support@lexkite.com · https://lexkite.com
 
-Lexkite is an independent product and is not affiliated with or endorsed by the British Council, IDP, Cambridge University Press & Assessment or ETS. IELTS, TOEIC and TOEFL are trademarks of their respective owners.
+Lexkite is an independent product and is not affiliated with or endorsed by the British Council, IDP, Cambridge University Press & Assessment or ETS. IELTS, TOEIC, TOEFL and Cambridge English are trademarks of their respective owners.
 ```
 
 ### vi
 
 | Field | Value | Chars |
 |---|---|---|
-| Name | `Lexkite: Từ vựng tiếng Anh` | 26/30 |
-| Subtitle | `Học từ mới, flashcard, tra từ` | 29/30 |
-| Keywords | `từ điển,anh việt,phát âm,ngữ pháp,ôn tập,lặp lại ngắt quãng,luyện nghe,anh văn,IPA,luyện thi` | 92/100 |
+| Name | `Lexkite: Học tiếng Anh` | 22/30 |
+| Subtitle | `Từ vựng, luyện thi, luyện nói` | 29/30 |
+| Keywords | `từ điển,anh việt,phát âm,ngữ pháp,ôn tập,lặp lại ngắt quãng,luyện nghe,anh văn,IPA,Cambridge` | 92/100 |
 | Privacy policy URL | https://lexkite.com/vi/privacy | |
 | Support URL | https://lexkite.com/app/?hl=vi#/contact | |
 | Marketing URL | https://lexkite.com/ | |
 
-**Promotional text (167/170):**
+**Promotional text (148/170):**
 ```
-Học từ vựng tiếng Anh miễn phí 100% với flashcard FSRS, tra từ rõ ràng và đề luyện IELTS, TOEIC, TOEFL. Không thu phí, không cần đăng nhập, học được khi không có mạng.
+Miễn phí 100%: từ vựng với flashcard FSRS, luyện IELTS, TOEIC, TOEFL, Cambridge và gọi luyện nói với giáo viên AI. Không cần đăng nhập, học offline.
 ```
 
-**Description (2684/4000):**
+**Description (2621/4000):**
 ```
-Lexkite là ứng dụng học từ vựng tiếng Anh miễn phí 100% cho người học hằng ngày và người luyện thi IELTS, TOEIC, TOEFL. Không có gói trả phí, không mua trong app, không giới hạn "tim" hay "năng lượng" – cũng không cần tài khoản hay đăng nhập: mở app là học được ngay.
+Lexkite là ứng dụng học tiếng Anh miễn phí 100%: xây vốn từ vựng, luyện thi IELTS, TOEIC, TOEFL, Cambridge English và luyện nói thành tiếng với giáo viên AI. Không có gói trả phí, không mua trong app, không giới hạn "tim" hay "năng lượng" – cũng không cần tài khoản hay đăng nhập: mở app là học tiếng Anh được ngay.
 
-HỌC TỪ VỰNG TIẾNG ANH ĐÚNG TRỌNG TÂM
-• Hơn 6.800 từ có phiên âm IPA và phát âm: từ cốt lõi NGSL, 570 từ học thuật AWL, 1.250 từ vựng TOEIC, từ vựng IELTS theo chủ đề, phrasal verb và collocation.
-• Kế hoạch học từ mới và ôn tập mỗi ngày theo mục tiêu và trình độ của bạn.
-• Bài kiểm tra trình độ 5 phút cho biết bạn đang ở đâu và gợi ý lộ trình học.
+1. TỪ VỰNG NHỚ THẬT LÂU
+• Hơn 6.800 từ có phiên âm IPA và phát âm: từ cốt lõi NGSL, 570 từ học thuật AWL, 1.250 từ vựng TOEIC, từ vựng IELTS theo chủ đề, phrasal verb và collocation – nhiều từ có ảnh minh họa.
+• Kế hoạch từ mới và ôn tập mỗi ngày theo mục tiêu và trình độ; bài kiểm tra trình độ 5 phút gợi ý nơi bắt đầu.
+• Flashcard lặp lại ngắt quãng FSRS: chấm mức độ nhớ sau mỗi thẻ, app hẹn lần ôn tiếp theo đúng lúc bạn sắp quên.
+• Phát âm Anh–Anh và Anh–Mỹ, nghĩa theo từ loại, định nghĩa và ví dụ. Lưu từ chỉ với một chạm.
 
-FLASHCARD GIÚP NHỚ LÂU
-• Flashcard tiếng Anh được lên lịch bằng FSRS – thuật toán lặp lại ngắt quãng hiện đại.
-• Sau mỗi thẻ, bạn chấm mức độ nhớ – app hẹn lần ôn tiếp theo đúng lúc bạn sắp quên.
-• Nhắc học hằng ngày, cùng widget trên Màn hình chính và Màn hình khóa hiện số thẻ cần ôn hôm nay và chuỗi ngày học.
-
-TRA TỪ ANH–VIỆT, NGHE PHÁT ÂM CHUẨN
-• Phát âm Anh–Anh và Anh–Mỹ, nghĩa theo từ loại, định nghĩa và ví dụ.
-• Lưu từ vào flashcard chỉ với một chạm.
-
-LUYỆN THI IELTS, TOEIC, TOEFL
+2. LUYỆN THI CÓ GIẢI THÍCH
 • IELTS: thi thử 4 kỹ năng có quy đổi band, đề Listening 40 câu và luyện Reading.
 • TOEIC: đề Listening & Reading đầy đủ, quy đổi điểm 10–990.
 • TOEFL iBT: luyện theo từng phần Reading, Listening, Writing, Speaking.
-• Có giải thích đáp án và lịch sử điểm.
+• Cambridge English từ A2 Key đến C2 Proficiency: Đọc & Viết, Nghe, Nói – có đáp án và tiêu chí chấm.
+• Giải thích đáp án và lịch sử điểm.
 
-NGỮ PHÁP, CÁCH DÙNG TỪ VÀ KỸ NĂNG
-• Các chủ điểm ngữ pháp và bài kiểm tra ngữ pháp tổng hợp 40 câu.
-• Giải thích rõ các lỗi hay gặp, như affect và effect, interested và interesting.
-• Luyện nghe và chép chính tả, luyện phát âm bằng micro, bài đọc và trò chơi từ vựng.
-• Học nghe rảnh tay, vẫn phát tiếp khi khóa màn hình.
-• AI nhận xét bài viết và luyện hội thoại nhập vai (cần kết nối mạng).
+3. NÓI TỰ TIN HƠN
+• Gọi video luyện nói với giáo viên AI Emma và James: giáo viên hỏi, bạn trả lời thành tiếng, rồi xem lỗi đã sửa và nhận xét độ trôi chảy. Có kịch bản nói IELTS và TOEIC.
+• Luyện phát âm bằng micro: nhịp câu, dạng yếu, cặp âm dễ nhầm, nghe chậm và nhại theo.
+• Hội thoại nhập vai công việc, đời sống và AI nhận xét bài viết (cần kết nối mạng).
+• Emma và James là giáo viên minh họa do AI tạo, không phải người thật.
 
-HỌC MỖI NGÀY THẬT DỄ
-• Dùng được khi không có mạng: ôn flashcard và học bình thường. Tra từ mới và các tính năng AI cần mạng.
+HỌC MỖI NGÀY, BẰNG NGÔN NGỮ CỦA BẠN
 • Chuỗi ngày học, mục tiêu ngày, điểm XP và thống kê tiến độ.
+• Dùng được khi không có mạng: ôn flashcard và học bình thường. Tra từ mới và các tính năng AI cần mạng.
 • Giao diện sáng và tối.
 • Giao diện 15 ngôn ngữ: Tiếng Việt, tiếng Anh, Tây Ban Nha, Bồ Đào Nha, Pháp, Đức, Indonesia, Thái, Trung, Nhật, Hàn, Hindi, Ả Rập, Nga và Thổ Nhĩ Kỳ.
+• Có khoá học thử (beta) tiếng Tây Ban Nha, Pháp và Bồ Đào Nha.
 
 TÔN TRỌNG QUYỀN RIÊNG TƯ
-• Dữ liệu học được lưu trên thiết bị của bạn. Không có quảng cáo trong bài học, bài kiểm tra hay đề thi.
+• Dữ liệu học được lưu trên thiết bị của bạn.
 • Chính sách quyền riêng tư: https://lexkite.com/vi/privacy
 
-Mỗi ngày học một ít từ vựng tiếng Anh – mọi tính năng của Lexkite đều miễn phí cho tất cả mọi người.
+Mỗi ngày học tiếng Anh một ít – mọi tính năng của Lexkite đều miễn phí cho tất cả mọi người.
 
 Góp ý, hỏi đáp: support@lexkite.com · https://lexkite.com
 
-Lexkite là sản phẩm độc lập, không liên kết và không được bảo trợ bởi British Council, IDP, Cambridge University Press & Assessment hay ETS. IELTS, TOEIC, TOEFL là nhãn hiệu của các chủ sở hữu tương ứng.
+Lexkite là sản phẩm độc lập, không liên kết và không được bảo trợ bởi British Council, IDP, Cambridge University Press & Assessment hay ETS. IELTS, TOEIC, TOEFL và Cambridge English là nhãn hiệu của các chủ sở hữu tương ứng.
 ```
 
 ### es-ES (also used for es-MX)

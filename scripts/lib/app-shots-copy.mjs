@@ -8,25 +8,25 @@ export const FONT = '<link rel="preconnect" href="https://fonts.gstatic.com"><li
 // Chữ chỉ nói đúng tính năng có thật trong web/js (home = Hôm nay + Lộ trình, lesson = js/lesson, vocab-hub.js, hubs.js skills, call.js, retention.js streak).
 export const SCREENS = [
   { r: 'home', wait: 6000, chip: { en: '🔥|Daily streak', vi: '🔥|Chuỗi ngày học' },
-    en: ['Your daily path', 'Learn English <em>a&nbsp;little every&nbsp;day</em>', 'A short daily path of new words, reviews and practice – built around your goal.'],
-    vi: ['Lộ trình mỗi ngày', 'Học tiếng Anh <em>mỗi&nbsp;ngày một&nbsp;chút</em>', 'Lộ trình ngắn mỗi ngày: từ mới, ôn tập và luyện tập theo mục tiêu của bạn.'] },
+    en: ['Learn English', 'Words, exams <em>&amp; speaking</em> – every day', 'A short daily path of new words, reviews and practice, built around your goal.'],
+    vi: ['Học tiếng Anh', 'Từ vựng, luyện thi <em>&amp; nói</em> – mỗi ngày', 'Lộ trình ngắn mỗi ngày: từ mới, ôn tập và luyện tập theo mục tiêu của bạn.'] },
+  { r: 'vocab', en: ['Vocabulary', 'Words you will <em>actually remember</em>', 'Pictures, audio and FSRS spaced repetition bring each word back right before you forget.'],
+    vi: ['Từ vựng', 'Từ vựng <em>nhớ thật sự</em>', 'Ảnh, âm thanh và lặp lại ngắt quãng FSRS đưa từ quay lại đúng lúc bạn sắp quên.'] },
   { r: 'lesson?demo=1', wait: 6000, tap: ['.lsn-map .lsn-start'], en: ['Bite-size lessons', 'Short lessons <em>that really stick</em>', 'Listen, tap, speak and type – every answer checked instantly.'],
     vi: ['Bài học ngắn', 'Bài học ngắn, <em>nhớ thật lâu</em>', 'Nghe, chạm, nói và gõ – mỗi câu trả lời được chấm ngay.'] },
-  { r: 'vocab', en: ['Vocabulary', 'Words you will <em>actually remember</em>', 'FSRS spaced repetition brings each word back right before you forget.'],
-    vi: ['Từ vựng', 'Từ vựng <em>nhớ thật sự</em>', 'Lặp lại ngắt quãng FSRS đưa từ quay lại đúng lúc bạn sắp quên.'] },
-  { r: 'skills', en: ['Four skills', 'Listening, speaking, <em>reading &amp; writing</em>', 'See which skill to practise next and watch every level grow.'],
-    vi: ['Bốn kỹ năng', 'Nghe, nói, <em>đọc &amp; viết</em>', 'Biết ngay nên luyện kỹ năng nào tiếp và thấy từng cấp độ tăng lên.'] },
+  { r: 'tests', dark: true, en: ['Exam practice', 'IELTS · TOEIC · TOEFL <em>&amp; Cambridge</em>', 'Placement test, timed mock tests with explanations and your score history.'],
+    vi: ['Luyện thi', 'IELTS · TOEIC · TOEFL <em>&amp; Cambridge</em>', 'Kiểm tra trình độ, thi thử tính giờ có giải thích và lịch sử điểm.'] },
   { r: 'call', wait: 6000, chip: { en: '🎙️|Speak out loud', vi: '🎙️|Nói thành tiếng' },
-    en: ['Speaking practice', 'Video calls with <em>Ama &amp; Carlos</em>', 'Your teachers ask, you answer out loud – then see fixes and a fluency note.'],
-    vi: ['Luyện nói', 'Gọi video cùng <em>Ama &amp; Carlos</em>', 'Giáo viên hỏi, bạn trả lời thành tiếng – rồi xem lỗi đã sửa và nhận xét độ trôi chảy.'] },
-  { r: 'streak', dark: true, en: ['Streaks &amp; goals', 'Keep your <em>streak alive</em>', 'Daily goals, streaks and XP – day or night, in 15 languages.'],
-    vi: ['Chuỗi &amp; mục tiêu', 'Giữ <em>chuỗi ngày học</em>', 'Mục tiêu ngày, chuỗi ngày và XP – ngày hay đêm, 15 ngôn ngữ.'] },
-  { r: 'tests', dark: true, en: ['IELTS · TOEIC · TOEFL', 'Practice tests <em>with explanations</em>', 'Placement test, timed mock tests and your score history.'],
-    vi: ['IELTS · TOEIC · TOEFL', 'Đề luyện thi <em>có giải thích</em>', 'Kiểm tra trình độ, thi thử tính giờ và lịch sử điểm.'] },
+    en: ['Speaking practice', 'Practice calls with <em>Emma &amp; James</em>', 'Your AI teachers ask, you answer out loud – then see fixes and a fluency note.'],
+    vi: ['Luyện nói', 'Gọi luyện nói cùng <em>Emma &amp; James</em>', 'Giáo viên AI hỏi, bạn trả lời thành tiếng – rồi xem lỗi đã sửa và nhận xét độ trôi chảy.'] },
+  { r: 'pron', en: ['Pronunciation', 'Sound <em>clearer</em> in English', 'Sentence rhythm, weak forms and tricky sound pairs – practise with your microphone.'],
+    vi: ['Phát âm', 'Phát âm tiếng Anh <em>rõ hơn</em>', 'Nhịp câu, dạng yếu và cặp âm dễ nhầm – luyện bằng micro của bạn.'] },
+  { r: 'streak', dark: true, en: ['Progress &amp; goals', 'Keep your <em>streak alive</em>', 'Daily goals, streaks and XP – day or night, in 15 languages.'],
+    vi: ['Tiến bộ &amp; mục tiêu', 'Giữ <em>chuỗi ngày học</em>', 'Mục tiêu ngày, chuỗi ngày và XP – ngày hay đêm, 15 ngôn ngữ.'] },
 ];
 export const FEATURE = {
-  en: ['English vocabulary <em>&amp; exam practice</em>', ['No login', 'Works offline', 'FSRS flashcards', 'IELTS · TOEIC · TOEFL']],
-  vi: ['Từ vựng tiếng Anh <em>&amp; luyện thi</em>', ['Không cần đăng nhập', 'Học offline', 'Flashcard FSRS', 'IELTS · TOEIC · TOEFL']],
+  en: ['Learn English: <em>words, exams &amp; speaking</em>', ['No login', 'Works offline', 'IELTS · TOEIC · TOEFL', 'Speak with AI teachers']],
+  vi: ['Học tiếng Anh: <em>từ vựng, luyện thi &amp; nói</em>', ['Không cần đăng nhập', 'Học offline', 'IELTS · TOEIC · TOEFL', 'Nói với giáo viên AI']],
 };
 
 // Ẩn thứ chỉ có trên web / thông báo tạm (toast "chế độ thử nghiệm", nút cài PWA, nút báo lỗi) – app Android không hiện
