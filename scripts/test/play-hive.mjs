@@ -43,7 +43,7 @@ const B = C.board(WORDS, C.day() + '|deck', ['clip', 'pail']);
 assert.ok($('.hv') && $$('#hvFl .hv-h').length === 7, 'tổ 7 nút'); assert.ok($('#hvFl .hv-h.c').dataset.l === B.centre, 'nút giữa đúng chữ');
 assert.ok($$('#hvFl .hv-h').every(x => x.getAttribute('aria-label')), 'mọi nút có nhãn'); assert.equal($('#hvLive').getAttribute('aria-live'), 'polite');
 type('ab'); enter(); assert.ok(/4 chữ/.test($('#hvMsg').textContent), 'quá ngắn'); assert.equal($('#hvIn').textContent.replace('…', '').trim(), '', 'ô nhập được xoá sau khi gửi');
-const [first, second] = [...B.answers]; type(first); $('#hvDel').click(); assert.equal($('#hvIn').textContent.length, first.length - 1, 'nút xoá'); type(first.slice(-1)); enter();
+const [first] = [...B.answers]; type(first); $('#hvDel').click(); assert.equal($('#hvIn').textContent.length, first.length - 1, 'nút xoá'); type(first.slice(-1)); enter();
 assert.ok($$('#hvFound .hv-f').some(x => x.textContent.startsWith(first)), 'từ tìm được vào danh sách'); assert.ok(/Đúng|7 chữ/.test($('#hvMsg').textContent));
 type(first); enter(); assert.ok(/Đã tìm/.test($('#hvMsg').textContent), 'từ trùng');
 $('#hvHint').click(); assert.equal($$('.hv-clue').length, 1, 'gợi ý hiện nghĩa + số chữ'); $('#hvHint').click(); assert.ok($('#hvHint').disabled, 'tối đa 2 gợi ý');
