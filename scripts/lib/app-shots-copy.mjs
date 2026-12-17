@@ -12,7 +12,7 @@ export const SCREENS = [
     vi: ['Học tiếng Anh', 'Từ vựng, luyện thi <em>&amp; nói</em> – mỗi ngày', 'Lộ trình ngắn mỗi ngày: từ mới, ôn tập và luyện tập theo mục tiêu của bạn.'] },
   { r: 'vocab', en: ['Vocabulary', 'Words you will <em>actually remember</em>', 'Pictures, audio and FSRS spaced repetition bring each word back right before you forget.'],
     vi: ['Từ vựng', 'Từ vựng <em>nhớ thật sự</em>', 'Ảnh, âm thanh và lặp lại ngắt quãng FSRS đưa từ quay lại đúng lúc bạn sắp quên.'] },
-  { r: 'lesson?demo=1', wait: 6000, tap: ['.lsn-map .lsn-start'], en: ['Bite-size lessons', 'Short lessons <em>that really stick</em>', 'Listen, tap, speak and type – every answer checked instantly.'],
+  { r: 'lesson?demo=1', wait: 6000, tap: ['.lsn-start'], en: ['Bite-size lessons', 'Short lessons <em>that really stick</em>', 'Listen, tap, speak and type – every answer checked instantly.'],
     vi: ['Bài học ngắn', 'Bài học ngắn, <em>nhớ thật lâu</em>', 'Nghe, chạm, nói và gõ – mỗi câu trả lời được chấm ngay.'] },
   { r: 'tests', dark: true, en: ['Exam practice', 'IELTS · TOEIC · TOEFL <em>&amp; Cambridge</em>', 'Placement test, timed mock tests with explanations and your score history.'],
     vi: ['Luyện thi', 'IELTS · TOEIC · TOEFL <em>&amp; Cambridge</em>', 'Kiểm tra trình độ, thi thử tính giờ có giải thích và lịch sử điểm.'] },
