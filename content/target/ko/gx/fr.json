@@ -6135,5 +6135,585 @@
    "칭찬받는직한": "칭찬받는직한 mêle un modificateur du présent à 직한, ce qui n'est pas un modèle valide.",
    "칭찬받음직하는": "음직하다 est un adjectif ; devant 일, il exige 한, non 하는."
   }
+ },
+ "as-stated-neun-bawa": {
+  "t": "V-는 바 / V-(으)ㄴ 바 – ce que (l'on sait, a constaté, a dit), formel",
+  "x": "바 est un nom dépendant qui désigne la chose ou le point ; il s'écrit après une espace et un déterminant : -는 pour le présent ou l'habituel (아는 바), -(으)ㄴ pour l'accompli (조사한 바), -(으)ㄹ pour ce qu'il faut ou va faire (어찌할 바를 모르다). Il prend les particules d'un nom : 바는, 바를, 바에 따르면, 바로는. Registre formel, à l'écrit ou à l'oral soutenu ; à l'oral courant, on emploie 것. \"제가 아는 바는 여기까지입니다.\" (C'est tout ce que je sais.) \"조사한 바에 따르면 문제가 없습니다.\" (Selon notre enquête, il n'y a pas de problème.)",
+  "mw": [
+   "알다 est un radical en ㄹ : le ㄹ tombe devant -는, donc le déterminant du présent est 아는, et non 알는.",
+   "듣다 est irrégulier en ㄷ : devant -은, le ㄷ devient ㄹ, donc le déterminant de l'accompli est 들은, et non 듣은.",
+   "L'expression 어찌할 바를 모르다 (ne pas savoir que faire) exige le déterminant prospectif -(으)ㄹ, et non le présent -는."
+  ],
+  "ow": {
+   "알는 바": "알다 perd son ㄹ devant -는 ; garder le ㄹ (알는) est une erreur de radical. Le déterminant correct du présent est 아는.",
+   "알으는 바": "-는 ne prend jamais de 으 de liaison, et 알다 doit aussi perdre son ㄹ devant -는 ; la forme est 아는.",
+   "아는 바를": "Le blanc est déjà suivi de la particule de thème 는, donc 바를 empilerait deux particules (바를는).",
+   "조사하은 바": "Les verbes en 하다 prennent simplement -ㄴ au déterminant de l'accompli (조사한) ; 으 ou 은 ne s'ajoute qu'après un radical à consonne finale.",
+   "조사한을 바": "Une particule d'objet ne peut se placer entre un déterminant et le nom qu'il complète ; 을 se met après 바, pas avant.",
+   "조사함 바": "-(으)ㅁ forme un nom et ne peut pas compléter un autre nom ; seule une terminaison de déterminant (조사한) peut précéder 바.",
+   "듣은 바": "Ignore le changement irrégulier en ㄷ : devant une terminaison à voyelle initiale, 듣다 devient 들-, d'où 들은.",
+   "들는 바": "Le ㄷ ne devient ㄹ que devant une voyelle ; devant -는 il reste 듣는, et le présent ne conviendrait pas à un compte rendu passé.",
+   "들었은 바": "Le marqueur du passé -었- ne peut pas être suivi du déterminant -은 ; l'action accomplie s'exprime par 들은 seul (ou 들었던).",
+   "믿으는 바": "Le déterminant du présent -는 se rattache directement à tout radical verbal, avec ou sans consonne finale ; on n'insère jamais 으 (믿는).",
+   "믿음 바": "믿음 est un nom (croyance) ; un nom ne peut pas compléter 바 sans particule ni terminaison de déterminant, il faut donc 믿는 바.",
+   "믿는을 바": "La particule d'objet 을 ne peut pas se placer entre le déterminant 믿는 et le nom 바 ; elle va après 바 (바를).",
+   "어찌하을 바": "어찌하다 finit par une voyelle, donc le déterminant prospectif est -ㄹ (어찌할) ; -을 n'est réservé qu'aux radicaux à consonne finale.",
+   "어찌할을 바": "Aucune particule ne peut suivre le déterminant 어찌할 avant son nom ; le marqueur d'objet 를 vient déjà après 바.",
+   "어찌함 바": "Le nominalisateur -(으)ㅁ ne peut pas compléter un nom ; l'expression exige le déterminant prospectif : 어찌할 바.",
+   "파악되은 바": "되다 a un radical à voyelle finale, donc le déterminant de l'accompli est -ㄴ (된) ; ajouter 은 après une voyelle est agrammatical.",
+   "파악됀 바": "됀 est une faute d'orthographe ; 되 + -ㄴ s'écrit 된. 돼 n'est que la contraction de 되어, qui n'intervient pas ici.",
+   "파악된을 바": "Une particule d'objet ne peut pas se placer entre le déterminant 파악된 et 바 ; le 를 après le blanc marque déjà l'objet."
+  }
+ },
+ "as-in-neun-bawa-gat-i": {
+  "t": "V-(으)ㄴ/는 바와 같이 – comme (déjà) mentionné, comme indiqué",
+  "x": "바 (le point) + 와 같이 (comme) renvoie l'interlocuteur à ce qui a été dit, montré ou convenu. -(으)ㄴ pour ce qui a déjà été dit ou décidé (말씀드린 바와 같이), -는 pour ce qui est visible ou connu maintenant (보시는 바와 같이, 아시는 바와 같이). 같이 exige ici 와/과. Registre formel : présentations, rapports, avis. À l'oral, -(으)ㄴ/는 것처럼 ou 아시다시피 sonnent plus léger. \"앞서 말씀드린 바와 같이 일정이 변경되었습니다.\" (Comme je l'ai dit, le calendrier a changé.) \"표에서 보시는 바와 같이 매출이 늘었습니다.\" (Comme le montre le tableau, les ventes ont augmenté.)",
+  "mw": [
+   "명시되다 a un radical à voyelle finale, donc le déterminant de l'accompli est 명시된 ; 은 ne s'ajoute qu'après une consonne.",
+   "같이 au sens de « comme » exige la particule 와/과 devant lui ; 바를 같이 est agrammatical.",
+   "앞서 renvoie à ce qui a déjà été dit, donc il faut le déterminant d'accompli -ㄴ (말씀드린), et non le prospectif -ㄹ."
+  ],
+  "ow": {
+   "알으시는 바와 같이": "알다 perd son ㄹ devant -시-, et aucun 으 ne s'insère après un radical en ㄹ : le radical honorifique est 아시-.",
+   "알시는 바와 같이": "Le ㄹ de 알다 tombe devant ㅅ, donc 알시- est faux ; la forme honorifique est 아시는.",
+   "아시은 바와 같이": "-시- finit par une voyelle, donc le déterminant est -ㄴ/-는, jamais -은 ; savoir est un état présent, d'où 아시는.",
+   "말씀드리은 바와 같이": "말씀드리다 a un radical à voyelle finale ; le déterminant de l'accompli est simplement -ㄴ (말씀드린), pas -은.",
+   "말씀드릴 바와 같이": "-(으)ㄹ regarde vers ce qui n'est pas encore dit, ce qui contredit 앞서 (plus tôt) ; il faut 말씀드린.",
+   "말씀드린 바와 함께": "와 함께 signifie « avec », non « comme » ; il ne peut pas introduire un renvoi à une déclaration antérieure.",
+   "지적되은 바와 같이": "되다 finit par une voyelle, donc son déterminant d'accompli est 된 ; ajouter 은 donne une forme impossible.",
+   "지적됀 바와 같이": "됀 est une mauvaise orthographe de 된 (되 + -ㄴ) ; 돼 ne remplace que 되어, qui n'est pas en jeu ici.",
+   "지적된 바를 같이": "Avec la particule d'objet 를, 같이 se lit « ensemble » et la phrase se brise ; « comme » exige 바와 같이.",
+   "듣으신 바와 같이": "듣다 est irrégulier en ㄷ : devant 으, le ㄷ devient ㄹ, ce qui donne 들으신, et non 듣으신.",
+   "들신 바와 같이": "Après le radical irrégulier 들- (de 듣다), le 으 de liaison est obligatoire devant -시- : 들으신.",
+   "들으신 바와 같다": "같다 est une forme de fin de phrase ; pour compléter la proposition suivante, il faut l'adverbe 같이.",
+   "읽으은 바와 같이": "Après un radical à consonne finale, le déterminant d'accompli est -은 une seule fois (읽은) ; 으 + 은 double la voyelle.",
+   "읽은 바에 같이": "같이 au sens de « comme » prend 와/과, et non le locatif 에 ; l'expression est 읽은 바와 같이.",
+   "읽음 바와 같이": "읽음 est une forme nominale (-음) et ne peut pas compléter 바 ; il faut une terminaison de déterminant (읽은).",
+   "명시되은 바와 같이": "되다 a un radical à voyelle finale, donc il prend -ㄴ (명시된) ; -은 après une voyelle est agrammatical.",
+   "명시할 바와 같이": "-(으)ㄹ vise ce qui reste à préciser, or le contrat l'indique déjà : il faut 명시된.",
+   "명시된 바처럼 같이": "처럼 et 와 같이 signifient tous deux « comme » ; les empiler (바처럼 같이) est redondant et agrammatical."
+  }
+ },
+ "about-to-eulrak-malrak": {
+  "t": "V-(으)ㄹ락 말락 하다 – sur le point de, à peine",
+  "x": "Ajoutez -ㄹ락 aux radicaux à voyelle (올락), -을락 à ceux à consonne (닿을락) ; les radicaux en ㄹ gardent leur ㄹ (들락). Puis la formule fixe 말락 하다 ; temps et terminaisons se placent seulement sur 하다 (했어요, 할 때). Elle évoque un état en équilibre au seuil : presque réalisé, ou à peine vu, entendu ou atteint. Descriptif et familier. Contrairement à -(으)ㄹ 뻔하다 (presque arrivé, mais non), elle décrit l'état limite lui-même. \"비가 올락 말락 해요.\" (Il va pleuvoir d'une minute à l'autre.) \"손이 닿을락 말락 했어요.\" (Ma main touchait à peine.)",
+  "mw": [
+   "나다 a un radical à voyelle, donc on ajoute seulement ㄹ (날락) ; 나을락 insère à tort 을 et évoque 낫다 (guérir).",
+   "닿다 finit par une consonne, donc la voyelle de liaison est requise : 닿을락, et non 닿락.",
+   "들다 est un radical en ㄹ ; son propre ㄹ remplit la place du -ㄹ, d'où 들락, sans 을 supplémentaire."
+  ],
+  "ow": {
+   "나락 말락": "La terminaison est -ㄹ락 : le ㄹ ne peut pas être omis après le radical à voyelle 나- ; la forme est 날락.",
+   "날락 마락": "La seconde moitié est le mot fixe 말락 (de 말다) ; supprimer son ㄹ donne une forme inexistante.",
+   "났을락 말락": "Le passé -았- ne peut pas figurer dans -(으)ㄹ락 ; le temps se marque seulement sur le 하다 final (날락 말락 했어요).",
+   "보이을락 말락": "보이다 finit par une voyelle, donc -ㄹ락 se rattache directement (보일락) ; 을 ne s'emploie qu'après une consonne.",
+   "보였을락 말락": "On ne marque jamais le temps à l'intérieur de -ㄹ락 ; gardez 보일락 et mettez le passé sur 해요/했어요.",
+   "보일락 말을락": "말락 est figé et ne prend jamais 을 ; seul le premier verbe choisit entre -ㄹ락 et -을락.",
+   "들을락 말락": "들다 est un radical en ㄹ, donc on n'ajoute pas 을 ; 들을 évoque aussi 듣다 (écouter), ce qui n'a aucun sens avec 잠이.",
+   "드락 말락": "Les radicaux en ㄹ gardent leur ㄹ avec cette terminaison ; le supprimer (드락) est faux, la forme est 들락.",
+   "들릴락 말락": "들리다 signifie « s'entendre » ; 잠이 demande 들다 (s'endormir), donc cela change le sens : utilisez 들락 말락.",
+   "닿락 말락": "닿다 finit par la consonne ㅎ, donc la voyelle de liaison est nécessaire : 닿을락, et non 닿락.",
+   "닿을락 말을락": "Seul le premier verbe prend 을 après une consonne ; la seconde partie est toujours la forme fixe 말락.",
+   "닿는락 말락": "Le déterminant du présent -는 n'a pas sa place dans ce schéma ; la terminaison est -(으)ㄹ락, d'où 닿을락.",
+   "오을락 말락": "오다 a un radical à voyelle, donc -ㄹ락 se rattache directement (올락) ; -을락 est réservé aux radicaux à consonne.",
+   "왔을락 말락": "Le passé -았- ne peut pas se mettre dans -(으)ㄹ락 ; l'état limite s'exprime par 올락 말락 해요.",
+   "오락 말락": "Le ㄹ de la terminaison manque ; avec un radical à voyelle il faut 올락 (오락 est un autre mot : divertissement).",
+   "들리을락 말락": "들리다 finit par une voyelle, donc la forme est 들릴락 ; insérer 을 après un radical à voyelle est agrammatical.",
+   "들릴락 말릴락": "La seconde partie n'est pas une copie du verbe ; c'est toujours 말락, de 말다 (ne pas faire).",
+   "들렸을락 말락": "Le passé se met seulement sur le 하다 final (들릴락 말락 했어요), jamais à l'intérieur de -ㄹ락."
+  }
+ },
+ "as-if-eun-deusi": {
+  "t": "V-는/(으)ㄴ/(으)ㄹ 듯이 – comme si, comme pour",
+  "x": "듯이 est un nom dépendant placé après un déterminant : -는 pour une action simultanée (추는 듯이), -(으)ㄴ pour une action accomplie ou un adjectif au présent (들은, 아픈), -았던 pour un état passé (없었던), -(으)ㄹ pour ce qui est sur le point d'arriver (울 듯이). Il décrit la manière par comparaison, et la comparaison peut être fausse. À ne pas confondre avec la terminaison -듯이 jointe au radical (물 쓰듯 돈을 쓰다). -(으)ㄴ/는 것처럼 est l'équivalent oral plus simple. \"아이는 울 듯이 입술을 깨물었어요.\" (L'enfant s'est mordu la lèvre comme pour pleurer.) \"그는 다 아는 듯이 웃었어요.\" (Il a souri comme s'il savait tout.)",
+  "mw": [
+   "추다 a un radical à voyelle et -는 ne prend jamais 으, donc le déterminant du présent est 추는, et non 추으는.",
+   "아프다 est un adjectif ; les adjectifs prennent -(으)ㄴ au présent (아픈), et non le déterminant verbal -는.",
+   "Le passé -었- ne peut pas être suivi de -은 ; pour un état passé, utilisez le déterminant rétrospectif -었던 (없었던)."
+  ],
+  "ow": {
+   "추으는 듯이": "-는 se rattache directement à tout radical verbal ; on n'insère jamais 으 devant, donc la forme est 추는.",
+   "춘는 듯이": "Mélange deux déterminants : 춘 contient déjà -ㄴ, et y ajouter -는 est impossible. Utilisez 추는.",
+   "추는 듯을": "듯이 sert ici d'adverbe ; la particule d'objet 을 ne peut pas remplacer 이 pour compléter le verbe 흔들었어요.",
+   "알는 듯이": "알다 perd son ㄹ devant -는, donc le déterminant du présent est 아는 ; 알는 garde un ㄹ qui doit tomber.",
+   "알은 듯이": "Le déterminant d'accompli de 알다 est 안 (le ㄹ tombe devant -ㄴ) ; 알은 n'est pas une forme standard.",
+   "아는 듯한": "듯한 est une forme adnominale qui doit précéder un nom ; devant le verbe 말했어요, il faut l'adverbe 듯이.",
+   "없었은 듯이": "-었- ne peut pas être suivi de -은 ; pour un état passé, utilisez -었던 (없었던) ou le présent 없는.",
+   "없는던 듯이": "Deux terminaisons de déterminant (-는 et -던) ne peuvent pas s'empiler ; la forme rétrospective passée est 없었던.",
+   "없었던 듯히": "Le mot est 듯이 ; 듯히 est une faute d'orthographe, car 듯 + 이 ne devient jamais 히.",
+   "아프는 듯이": "아프다 est un adjectif, donc il prend -(으)ㄴ (아픈) au présent ; -는 ne convient qu'aux verbes d'action.",
+   "아플은 듯이": "Le prospectif -ㄹ et le déterminant -은 ne peuvent pas se combiner ; la forme de l'adjectif au présent est 아픈.",
+   "아팠은 듯이": "Le passé -았- ne peut pas prendre -은 directement ; l'état passé serait 아팠던, et la douleur présente 아픈.",
+   "듣은 듯이": "듣다 est irrégulier en ㄷ : devant -은, le ㄷ devient ㄹ, donc le déterminant d'accompli est 들은.",
+   "들는 듯이": "Le changement ㄷ→ㄹ n'a lieu que devant une voyelle ; le présent serait 듣는, et 이미 demande de toute façon le passé 들은.",
+   "들었는 듯이": "-었- ne peut pas être suivi du déterminant -는 ; l'écoute accomplie s'exprime par 들은 듯이.",
+   "떠나을 듯이": "떠나다 a un radical à voyelle, donc le déterminant prospectif est -ㄹ (떠날), et non -을.",
+   "떠날은 듯이": "Le prospectif -ㄹ est déjà un déterminant complet ; y ajouter -은 est agrammatical.",
+   "떠난을 듯이": "Une particule ne peut pas se placer entre un déterminant et 듯이, et 떠난 (déjà parti) heurte 당장이라도."
+  }
+ },
+ "every-time-neun-jokjok": {
+  "t": "V-는 족족 – chaque fois que, dès que (un à un)",
+  "x": "족족 est un nom dépendant employé seulement après un verbe d'action avec le déterminant du présent -는, quel que soit le temps de la phrase (구운 족족 ou 번 족족 sont faux) : 버는 족족, 굽는 족족. Le temps se marque sur le verbe final. Il souligne que chaque occurrence de la première action est suivie aussitôt de la seconde, souvent avec l'idée que rien n'est gardé. -자마자 marque une seule succession immédiate ; -(으)ㄹ 때마다 dit « chaque fois » sans cette urgence. \"돈을 버는 족족 써 버려요.\" (Je dépense tout ce que je gagne.) \"책을 내는 족족 팔려요.\" (Chaque livre qu'elle publie se vend.)",
+  "mw": [
+   "벌다 est un radical en ㄹ, donc son ㄹ tombe devant -는 : la forme correcte est 버는 족족.",
+   "족족 ne prend que le déterminant du présent -는, même pour des faits passés ; 구운 doit devenir 굽는 (굽다 reste régulier devant -는).",
+   "-는 se rattache directement au radical à voyelle 내- ; on n'insère pas 으, donc la forme est 내는 족족."
+  ],
+  "ow": {
+   "벌는 족족": "벌다 est un radical en ㄹ et le ㄹ tombe devant -는 : le déterminant est 버는, et non 벌는.",
+   "번 족족": "족족 ne s'emploie qu'après -는 ; le déterminant passé 번 n'est pas accepté même si l'histoire est au passé.",
+   "벌으는 족족": "On n'insère jamais 으 devant -는, et 벌다 doit aussi perdre son ㄹ : la forme est 버는.",
+   "내으는 족족": "내다 finit par une voyelle et -는 ne prend jamais 으 ; le déterminant du présent est simplement 내는.",
+   "낸는 족족": "Empile le déterminant passé -ㄴ et le présent -는 sur un même radical ; seul 내는 est possible devant 족족.",
+   "냈는 족족": "Le passé -었- ne peut pas être suivi du déterminant -는 ; le temps se marque sur le verbe final, d'où 내는 족족.",
+   "구우는 족족": "굽다 devient 구우- seulement devant une terminaison à voyelle ; devant -는 il reste 굽-, ce qui donne 굽는.",
+   "굽으는 족족": "-는 se rattache directement au radical, même après une consonne ; insérer 으 (굽으는) est agrammatical.",
+   "구운 족족": "Bien que 구운 soit un déterminant passé valide, 족족 ne se combine qu'avec -는 : 굽는 족족.",
+   "생긴는 족족": "Combine le passé -ㄴ et le présent -는 ; le radical 생기- n'a besoin que de -는 (생기는).",
+   "생기은 족족": "생기다 a un radical à voyelle, donc -은 est impossible, et 족족 exige de toute façon -는 : 생기는.",
+   "생길 족족": "Le prospectif -ㄹ ne se combine pas avec 족족, qui exige le déterminant du présent -는 (생기는).",
+   "들는 족족": "듣다 change ㄷ en ㄹ seulement devant une voyelle ; devant le ㄴ de -는, il reste 듣는.",
+   "들으는 족족": "Applique le changement des terminaisons vocaliques et ajoute 으 devant -는 ; ni l'un ni l'autre n'a lieu, la forme est 듣는.",
+   "듣은 족족": "-은 est le déterminant passé, que 족족 n'accepte pas ; cela ignore aussi le changement ㄷ→ㄹ (들은).",
+   "찾으는 족족": "-는 se rattache directement aussi aux radicaux à consonne ; on n'insère jamais 으, d'où 찾는.",
+   "찾는 족적": "족적 signifie « trace de pas » ou « exploit », un autre nom ; le schéma exige le nom dépendant 족족.",
+   "찾은는 족족": "Deux terminaisons de déterminant (-은 et -는) ne peuvent pas s'empiler ; seul le présent 찾는 convient devant 족족."
+  }
+ },
+ "seems-eul-deusipda": {
+  "t": "-(으)ㄹ 듯싶다 / -(으)ㄹ 듯하다 – il semble probable que",
+  "x": "Ajoutez -(으)ㄹ 듯싶다 ou -(으)ㄹ 듯하다 au radical d'un verbe ou d'un adjectif pour une supposition prudente. Radicaux à voyelle ou en ㄹ : ㄹ (올, 알) ; les autres : 을 (읽을) ; les irréguliers changent d'abord (어려울, 들을). Pour un fait accompli : -았/었을 듯싶다. 듯 est un nom dépendant : espace avant. Plus écrits et réservés que -(으)ㄹ 것 같다, choix courant ; -는/-(으)ㄴ 듯하다 expriment des impressions présentes ou passées. \"곧 비가 올 듯싶다.\" (Il semble qu'il va bientôt pleuvoir.) \"비용이 늘어날 듯하다.\" (Les coûts semblent devoir augmenter.)",
+  "mw": [
+   "오다 a un radical à voyelle, donc il prend seulement ㄹ (올) ; ajouter 을 à un radical à voyelle (오을) est impossible.",
+   "어렵다 est irrégulier en ㅂ : devant -(으)ㄹ, ㅂ devient 우, d'où 어려울, et non 어렵을.",
+   "알다 finit par ㄹ, et les radicaux en ㄹ ne prennent pas 을 devant -(으)ㄹ ; le déterminant est simplement 알, d'où 알 듯하다."
+  ],
+  "ow": {
+   "오을 듯싶다": "오다 finit par une voyelle, donc 을 ne peut pas s'ajouter ; le 으/을 de liaison ne sert qu'après une consonne. Le déterminant correct est 올.",
+   "오기 듯싶다": "-기 est un nominalisateur ; 듯싶다 doit être précédé d'une terminaison de déterminant comme -(으)ㄹ, non d'un nom en -기.",
+   "오다 듯싶다": "La forme du dictionnaire 오다 est un mot achevé et ne peut pas compléter le nom dépendant 듯 ; le radical doit prendre le déterminant ㄹ (올).",
+   "늘어나을 듯하다": "늘어나다 a un radical à voyelle, donc on ajoute seulement ㄹ (늘어날) ; 을 après la voyelle 나 est agrammatical.",
+   "늘어나고 듯하다": "-고 est un connecteur de propositions, non un déterminant, donc il ne peut pas se placer devant le nom dépendant 듯.",
+   "늘어났다 듯하다": "늘어났다 est une fin de phrase complète ; 듯하다 exige une forme de déterminant, et une supposition sur l'avenir demande 늘어날.",
+   "어렵을 듯싶다": "Ignore la règle irrégulière en ㅂ : 어렵다 change ㅂ en 우 devant -(으)ㄹ, ce qui donne 어려울, et non 어렵을.",
+   "어렵울 듯싶다": "Garde le ㅂ et ajoute aussi 우 ; dans les radicaux irréguliers en ㅂ, le ㅂ est remplacé par 우, donc seul 어려울 est correct.",
+   "어려워 듯싶다": "어려워 est la forme de liaison en -아/어, qui ne peut pas compléter le nom 듯 ; une terminaison de déterminant (어려울) est requise.",
+   "알을 듯싶다": "알다 est un radical en ㄹ ; ces radicaux n'ajoutent jamais 을 au prospectif, donc la forme est 알, et non 알을.",
+   "아을 듯싶다": "Le ㄹ de 알다 ne tombe pas devant -(으)ㄹ, et 을 ne peut pas suivre la voyelle 아 ; la forme correcte est 알.",
+   "앎 듯싶다": "앎 est la forme nominale en -(으)ㅁ de 알다 (savoir), et un nom ne peut pas se placer devant le nom dépendant 듯.",
+   "도착했울 듯싶다": "Après le marqueur du passé 았/었, la terminaison est 을, non 울 ; 우 n'apparaît que par le changement irrégulier en ㅂ.",
+   "도착했 듯싶다": "Le marqueur du passé 했 ne peut pas rester seul devant 듯 ; il faut la terminaison de déterminant 을 (도착했을).",
+   "도착하었을 듯싶다": "Les verbes en 하다 prennent 였, contracté en 했 ; 하+었 (하었) n'existe pas, donc la forme est 도착했을 ou 도착하였을.",
+   "듣을 듯하다": "Ignore la règle irrégulière en ㄷ : devant une terminaison à voyelle initiale, 듣다 change ㄷ en ㄹ, d'où 들을, et non 듣을.",
+   "들울 듯하다": "La voyelle de liaison de -(으)ㄹ est 으, non 우 ; après le changement ㄷ→ㄹ, 듣다 donne 들을.",
+   "들 듯하다": "들 est le déterminant de 들다 (entrer, tenir), non de 듣다 ; écouter un fichier demande 들을."
+  }
+ },
+ "sure-to-eul-ge-ppeonhada": {
+  "t": "-(으)ㄹ 게 뻔하다 – il est évident que ça va …; forcément",
+  "x": "Ajoutez -(으)ㄹ 게 뻔하다 au radical quand la situation rend un résultat clairement prévisible, souvent fâcheux : ton critique ou résigné. 게 est la forme orale de 것이 ; à l'écrit : -(으)ㄹ 것이 뻔하다. Radicaux à voyelle ou en ㄹ : ㄹ (울), autres : 을 (늦을) ; irréguliers : 추울, 물을. Pour un fait déjà arrivé : -았/었을 게 뻔하다. À comparer avec -(으)ㄹ 것이다 (prévision neutre) et -(으)ㄹ 게 분명하다 (certitude sans ton critique). \"또 늦을 게 뻔하다.\" (Il sera forcément encore en retard.) \"문제가 커질 게 뻔하다.\" (Le problème va sûrement s'aggraver.)",
+  "mw": [
+   "춥다 est irrégulier en ㅂ, donc ㅂ devient 우 devant -(으)ㄹ : la forme correcte est 추울, et non 춥을.",
+   "커지다 finit par une voyelle, donc on ajoute seulement ㄹ (커질) ; 을 ne se rattache qu'aux radicaux à consonne finale.",
+   "울다 est un radical en ㄹ : il garde son ㄹ sans 을 supplémentaire, donc la forme est simplement 울 게 뻔하다."
+  ],
+  "ow": {
+   "늦울 게 뻔하다": "늦다 est un radical régulier ; la voyelle de liaison est 으, d'où 늦을. 우 n'apparaît que quand un radical irrégulier en ㅂ perd son ㅂ.",
+   "늦기 게 뻔하다": "-기 forme un nom, mais 게 (= 것이) est lui-même un nom dépendant et doit être complété par 늦을, non par une forme en -기.",
+   "늦다 게 뻔하다": "La forme du dictionnaire 늦다 ne peut pas compléter 것/게 ; le radical doit prendre la terminaison de déterminant prospectif -을.",
+   "울을 게 뻔하다": "울다 est un radical en ㄹ, qui ne prend pas 을 : le déterminant est 울. Ajouter 을 après un ㄹ final est une erreur courante.",
+   "우을 게 뻔하다": "Le ㄹ de 울다 doit rester, et 을 ne peut pas suivre une voyelle ; supprimer ㄹ et ajouter 을 donne une forme inexistante.",
+   "울은 게 뻔하다": "울은 est agrammatical (le déterminant passé de 울다 est 운), et une réaction future à la prise du jouet demande le prospectif 울.",
+   "춥을 게 뻔하다": "Traite 춥다 comme régulier ; adjectif irrégulier en ㅂ, il change ㅂ en 우 devant -(으)ㄹ, ce qui donne 추울.",
+   "춥울 게 뻔하다": "Garde le ㅂ et ajoute 우 en même temps ; le ㅂ doit être remplacé par 우, donc seul 추울 est correct.",
+   "추워 게 뻔하다": "추워 est la forme de liaison en -어 ; un connecteur ne peut pas compléter le nom dépendant 게, qui demande 추울.",
+   "팔렸울 게 뻔하다": "Après le marqueur du passé 었, le déterminant est 을, jamais 울 ; 울 ne viendrait que d'un radical irrégulier en ㅂ.",
+   "팔렸는 게 뻔하다": "Le marqueur du passé 었 ne peut pas être suivi du déterminant du présent -는 ; une supposition passée demande 었을 (팔렸을).",
+   "팔릴을 게 뻔하다": "Empile deux déterminants prospectifs (ㄹ + 을) ; un seul est permis, et une rupture de stock déjà arrivée demande 팔렸을.",
+   "후회하을 게 뻔하다": "후회하다 finit par la voyelle 하, donc ㄹ se fond en 후회할 ; on ne peut pas ajouter 을 après une voyelle.",
+   "후회할을 게 뻔하다": "Ajoute 을 après le déterminant déjà complet 할, doublant la terminaison ; la forme correcte est 후회할 seul.",
+   "후회한 게 뻔하다": "후회한 est le déterminant passé ; avec 나중에 et une condition en -면, le regret est futur et demande 후회할.",
+   "묻을 게 뻔하다": "묻을 appartient au verbe régulier 묻다 (enterrer) ; 묻다 (demander) est irrégulier en ㄷ et devient 물을 devant 을.",
+   "물 게 뻔하다": "물 est le déterminant de 물다 (mordre) ; demander son chemin exige 묻다, dont le déterminant est 물을.",
+   "묻울 게 뻔하다": "Garde le ㄷ et prend 우 comme voyelle de liaison ; 묻다 (demander) change ㄷ en ㄹ et se lie avec 으, d'où 물을."
+  }
+ },
+ "after-doing-go-boni": {
+  "t": "-고 보니(까) – après avoir fait cela, j'ai constaté que",
+  "x": "Ajoutez -고 보니 ou -고 보니까 au radical d'un verbe pour dire qu'après avoir fait quelque chose, on a découvert ou compris ce qu'énonce la proposition suivante, souvent de façon inattendue. Aucune marque de temps avant -고 (읽고 보니, non 읽었고) ; la principale porte le temps, souvent le passé. L'expression figée 알고 보니 signifie « en fait ». Comparez -고 나니 (l'état après l'action) et -다 보니 (résultat d'une action répétée). \"알고 보니 친구의 형이었다.\" (Il s'est avéré que c'était le frère de mon ami.) \"읽고 보니 오류가 많았다.\" (En relisant, j'ai trouvé beaucoup d'erreurs.)",
+  "mw": [
+   "Le marqueur du passé ne peut pas précéder -고 dans -고 보니 ; le radical prend -고 directement (읽고 보니) et la principale indique le passé.",
+   "-는 est une terminaison de déterminant et ne peut pas être suivi du connecteur -고 ; utilisez le radical nu : 만나고 보니.",
+   "듣다 change ㄷ en ㄹ seulement devant une voyelle ; -고 commence par une consonne, donc la forme reste 듣고 보니, et non 들고."
+  ],
+  "ow": {
+   "읽었고 보니": "Place le marqueur du passé 었 avant -고 ; dans -고 보니 le radical reste nu (읽고) et le passé se marque dans la principale.",
+   "읽는고 보니": "-는 est une terminaison de déterminant du présent ; un déterminant ne peut pas être suivi du connecteur -고, donc 읽는고 n'est pas un mot.",
+   "읽기고 보니": "읽기 est une forme nominale en -기 ; -고 보니 se rattache au radical verbal 읽, non à un verbe nominalisé.",
+   "만나을고 보니": "Insère une syllabe de déterminant 을 entre le radical et -고 ; -고 n'a pas besoin de voyelle de liaison, surtout après le radical à voyelle 만나.",
+   "만났고 보니": "Le marqueur du passé 았 ne peut pas précéder -고 dans ce schéma ; dites 만나고 보니 et laissez la proposition 사람이었다 porter le passé.",
+   "만나서고 보니": "Empile deux connecteurs (-서 et -고) ; un seul connecteur peut suivre le radical, donc la forme est 만나고 보니.",
+   "들고 보니": "들고 vient de 들다 (lever, tenir) ; 듣다 garde son ㄷ devant la terminaison consonantique -고, donc écouter demande 듣고.",
+   "들었고 보니": "Deux problèmes : le marqueur du passé ne peut pas précéder -고 ici, et le radical nu de 듣다 est 듣, d'où 듣고 보니.",
+   "들으고 보니": "Le changement ㄷ→ㄹ et le 으 de liaison ne valent que devant une terminaison à voyelle initiale ; -고 prend le radical simple : 듣고.",
+   "아고 보니": "Le ㄹ de 알다 ne tombe que devant ㄴ, ㅂ ou ㅅ ; devant -고 il reste, donc l'expression figée est 알고 보니.",
+   "알았고 보니": "Ajoute le marqueur du passé avant -고 ; l'expression figée est 알고 보니, le passé étant porté par la proposition 형이었다.",
+   "아는고 보니": "아는 est le déterminant du présent de 알다 et ne peut pas prendre -고 ; le connecteur se rattache au radical : 알고 보니.",
+   "확대했고 보니": "La forme passée 했 ne peut pas précéder -고 dans -고 보니 ; le radical nu 확대하 prend -고, et 있었다 marque le passé.",
+   "확대해고 보니": "확대해 est déjà la forme de liaison en -어 ; y ajouter -고 empile deux terminaisons. Utilisez 확대하고.",
+   "확대한고 보니": "확대한 est un déterminant passé ; une terminaison de déterminant ne peut pas être suivie du connecteur -고.",
+   "갔고 보니": "Marque le passé sur 가다 avant -고 ; le schéma demande le radical nu (가고 보니), et 가게였다 porte le passé.",
+   "가는고 보니": "가는 est une forme de déterminant qui doit précéder un nom ; elle ne peut pas prendre le connecteur -고.",
+   "가으고 보니": "Ajoute un 으 de liaison que -고 ne prend jamais ; les radicaux à voyelle comme à consonne reçoivent -고 directement : 가고."
+  }
+ },
+ "after-finishing-go-nani": {
+  "t": "-고 나니(까) – après avoir fini, (j'ai constaté que)",
+  "x": "Ajoutez -고 나니 ou -고 나니까 au radical d'un verbe pour dire qu'une fois l'action entièrement achevée, un nouvel état, un sentiment ou une prise de conscience a suivi. Le radical ne prend aucune marque de temps (마치고 나니, non 마쳤고) ; la principale, souvent au passé, décrit le résultat ; ce ne peut être un ordre ni une suggestion. Comparez -고 나서 (simple « et ensuite ») et -고 보니 (découverte faite par l'action). \"회의를 마치고 나니 긴장이 풀렸다.\" (Une fois la réunion finie, je me suis détendu.) \"짐을 싸고 나니 방이 넓어 보였다.\" (Après avoir fait les valises, la pièce paraissait plus grande.)",
+  "mw": [
+   "On ne marque pas le temps avant -고 dans -고 나니 ; gardez le radical nu (마치고) et indiquez le passé dans la principale.",
+   "쓰다 devient 써 seulement devant les terminaisons en -어 ; devant la terminaison consonantique -고, le radical reste 쓰, d'où 쓰고 나니.",
+   "치루다 est une orthographe non standard ; le verbe standard est 치르다, donc la forme est 치르고 나니."
+  ],
+  "ow": {
+   "마쳤고 나니": "Marque le passé avant -고, ce que ce schéma n'autorise pas ; utilisez 마치고 나니 et laissez 풀렸다 porter le passé.",
+   "마치는고 나니": "마치는 est un déterminant du présent qui doit précéder un nom ; il ne peut pas prendre le connecteur -고.",
+   "마치고 나으니": "나다 a un radical à voyelle, donc -니 se rattache directement (나니) ; 나으니 ajoute un 으 de liaison et évoque 낫다 (guérir).",
+   "쌌고 나니": "Place la forme passée 쌌 avant -고 ; dans -고 나니 le radical reste nu, ce qui donne 싸고 나니.",
+   "싸고 났니": "났니 est une terminaison interrogative au passé (est-ce arrivé ?) ; le connecteur requis ici est 나니, qui relie à la proposition suivante.",
+   "싸는고 나니": "싸는 est une forme de déterminant ; une terminaison de déterminant ne peut pas être suivie du connecteur -고.",
+   "써고 나니": "써 est la contraction de 쓰 + 어 et ne peut pas prendre -고 ; devant -고, le radical 쓰 reste inchangé.",
+   "쓰고 나으니": "L'auxiliaire 나다 prend -니 directement (나니) ; insérer 으 après le radical à voyelle 나 est agrammatical.",
+   "썼고 나니": "Le marqueur du passé ne peut pas précéder -고 dans -고 나니 ; dites 쓰고 나니, 가벼워졌다 exprimant le passé.",
+   "치루고 나니": "치루다 est une orthographe fautive courante ; le coréen standard emploie 치르다, d'où 치르고 나니.",
+   "치러고 나니": "치러 est la forme en -어 de 치르다 (ㅡ tombé) et ne peut pas prendre -고 ; -고 se joint au radical simple 치르.",
+   "치르고 난니": "나다 + -니 s'écrit 나니 ; il n'y a pas de ㄴ final, et 난니 est une faute d'orthographe de l'auxiliaire.",
+   "만드고 나니": "Supprime à tort le ㄹ de 만들다 ; le ㄹ ne tombe que devant ㄴ, ㅂ ou ㅅ, donc devant -고 il reste : 만들고.",
+   "만들으고 나니": "-고 ne prend pas de 으 de liaison, et un radical en ㄹ n'en ajoute jamais ; la forme correcte est 만들고 나니.",
+   "만든고 나니": "만든 est le déterminant passé de 만들다, qui doit précéder un nom ; il ne peut pas être suivi de -고.",
+   "끝냈고 나니": "Ajoute le marqueur du passé avant -고 ; ce schéma garde le radical nu : 끝내고 나니, avec 생겼다 au passé.",
+   "끝내고 나서니": "Mélange 나서다 (s'avancer) au schéma ; l'auxiliaire est 나다, ce qui donne 끝내고 나니.",
+   "끝내어고 나니": "끝내어 est la forme de liaison en -어 et ne peut pas prendre -고 en plus ; -고 se joint au radical nu 끝내."
+  }
+ },
+ "no-wonder-eul-mando-hada": {
+  "t": "-(으)ㄹ 만도 하다 – c'est compréhensible que; pas étonnant",
+  "x": "Employez -(으)ㄹ 만도 하다 pour admettre qu'une réaction ou un état est raisonnable vu les circonstances, souvent après une proposition de cause en -(으)니 ou -는데. Radicaux à voyelle ou en ㄹ : ㄹ (날, 울), autres : 을 ; irréguliers : 부러울. 도 adoucit -(으)ㄹ 만하다 (valoir la peine) en un ton de compréhension. -(으)ㄹ 만도 한데 signifie « on s'attendrait à … mais non ». À comparer avec -(으)ㄹ 수밖에 없다 (fatalité, non sympathie). \"화가 날 만도 하다.\" (Pas étonnant qu'il soit en colère.) \"잊을 만도 한데 아직도 말한다.\" (Il devrait avoir oublié, mais il en parle encore.)",
+  "mw": [
+   "나다 a un radical à voyelle, donc on ajoute seulement ㄹ (날) ; 을 ne se rattache qu'aux radicaux à consonne finale.",
+   "부럽다 est irrégulier en ㅂ : ㅂ devient 우 devant -(으)ㄹ, donc la forme correcte est 부러울, et non 부럽을.",
+   "울다 est un radical en ㄹ, qui ne prend pas 을 devant -(으)ㄹ ; le déterminant est simplement 울."
+  ],
+  "ow": {
+   "나을 만도 하다": "나다 finit par une voyelle, donc on ne peut pas ajouter 을 ; la forme est 날. 나을 évoque aussi 낫다 (guérir), un autre verbe.",
+   "난 만도 하다": "난 est le déterminant passé ; 만도 하다 ne se combine qu'avec le prospectif -(으)ㄹ, donc la forme est 날.",
+   "나기 만도 하다": "-기 crée un nom ; le nom dépendant 만 doit être complété par une forme en -(으)ㄹ (날), non par une forme en -기.",
+   "놀라을 만도 하다": "놀라다 finit par la voyelle 라, donc il prend ㄹ (놀랄) ; attacher 을 après une voyelle est agrammatical.",
+   "놀란 만도 하다": "놀란 est un déterminant passé ; le schéma est figé en -(으)ㄹ 만도 하다, donc seul 놀랄 est possible.",
+   "놀랠 만도 하다": "놀랠 vient de 놀래다 (surprendre quelqu'un), verbe transitif ; le choc du sujet lui-même demande 놀라다 (놀랄).",
+   "부럽을 만도 하다": "Traite 부럽다 comme régulier ; cet adjectif irrégulier en ㅂ change ㅂ en 우 devant -(으)ㄹ, d'où 부러울.",
+   "부럽울 만도 하다": "Garde le ㅂ tout en ajoutant 우 ; le ㅂ doit être remplacé par 우, donc la forme est 부러울.",
+   "부러워 만도 하다": "부러워 est la forme de liaison en -어, qui ne peut pas compléter le nom dépendant 만 ; il faut 부러울.",
+   "울을 만도 하다": "울다 est un radical en ㄹ et ne prend pas 을 ; ajouter 을 après un ㄹ final est une erreur typique. Le déterminant est 울.",
+   "우을 만도 하다": "Le ㄹ de 울다 ne tombe pas devant -(으)ㄹ, et 을 ne peut pas suivre une voyelle ; la forme correcte est 울.",
+   "운 만도 하다": "운 est le déterminant passé de 울다 ; -(으)ㄹ 만도 하다 exige le déterminant prospectif, donc dites 울 만도 하다.",
+   "실망하을 만도 하다": "실망하다 a un radical à voyelle finale (하), donc on ajoute seulement ㄹ : 실망할. 을 après une voyelle est agrammatical.",
+   "실망한 만도 하다": "실망한 est le déterminant passé ; le schéma ne prend que -(으)ㄹ devant 만, donc il faut 실망할.",
+   "실망해 만도 하다": "실망해 est la forme de liaison en -어 et ne peut pas précéder le nom dépendant 만 ; utilisez 실망할.",
+   "헷갈리을 만도 하다": "헷갈리다 finit par la voyelle 리, donc ㄹ se fond dans le radical (헷갈릴) ; 을 ne se rattache qu'après une consonne.",
+   "헷갈린 만도 하다": "헷갈린 est un déterminant passé ; 만도 하다 demande le déterminant prospectif 헷갈릴.",
+   "헷갈려 만도 하다": "헷갈려 est la forme de liaison en -어 (리 + 어 contracté) ; un connecteur ne peut pas compléter 만, qui exige 헷갈릴."
+  }
+ },
+ "given-that-eunimankeum": {
+  "t": "-(으)니만큼 – puisque, étant donné que",
+  "x": "-(으)니만큼 présente un fait établi comme fondement d'un jugement, d'un devoir ou d'une attente ; la proposition suivante contient souvent -아야 하다, -(으)ㅂ시다 ou une conclusion. Radicaux à voyelle : 니만큼 ; à consonne : 으니만큼 ; les radicaux en ㄹ perdent ㄹ (만들다 → 만드니만큼) ; passé : -았/었으니만큼 ; noms : 이니만큼. Formel, surtout écrit. Contrairement à -(으)ㄴ/는 만큼 (« autant que »), il ne donne qu'une raison. \"책임이 크니만큼 신중해야 한다.\" (La responsabilité est grande, il faut être prudent.) \"시간이 없으니만큼 서두릅시다.\" (Le temps presse, dépêchons-nous.)",
+  "mw": [
+   "크다 a le radical à voyelle 크-, donc il prend 니만큼 directement ; la voyelle de liaison 으 ne sert qu'aux radicaux à consonne : 크니만큼.",
+   "살다 est un radical en ㄹ : ㄹ tombe devant ㄴ et aucun 으 ne s'insère, donc la forme correcte est 사니만큼, non 살으니만큼.",
+   "Avec un nom, la terminaison se rattache au radical de la copule 이-, non à sa forme de déterminant 인 : 학생이니만큼, non 학생인니만큼."
+  ],
+  "ow": {
+   "크으니만큼": "크- finit déjà par une voyelle, donc insérer 으 (크으-) est faux ; 으 est réservé aux radicaux à consonne finale.",
+   "큰니만큼": "큰 est le déterminant de 크다 ; 니만큼 est une terminaison de liaison et doit se rattacher au radical nu 크-.",
+   "크는니만큼": "Ajoute à un adjectif le déterminant verbal 는 puis 니만큼 ; aucune des deux étapes n'est permise. Utilisez 크니만큼.",
+   "없니만큼": "없- finit par le groupe consonantique ㅄ, donc on ne peut pas omettre la voyelle de liaison ; la forme doit être 없으니만큼.",
+   "없는으니만큼": "Empile le déterminant 는 devant 으니만큼 ; la terminaison se met directement sur le radical 없-, d'où 없으니만큼.",
+   "없을니만큼": "Le déterminant prospectif 을 n'a pas sa place devant 니만큼 ; seule la combinaison radical nu + 으니만큼 est grammaticale.",
+   "믿니만큼": "믿- finit par une consonne, donc le 으 obligatoire manque ; le radical régulier prend 으니만큼 : 믿으니만큼.",
+   "믿은니만큼": "믿은 est un déterminant passé ; une terminaison de liaison ne peut pas le suivre. Le présent est 믿으니만큼, le passé 믿었으니만큼.",
+   "믿는으니만큼": "Insère le déterminant du présent 는 entre le radical et la terminaison ; 으니만큼 doit suivre directement 믿-.",
+   "만들으니만큼": "Traite le radical en ㄹ comme un radical à consonne ordinaire ; les radicaux en ㄹ perdent ㄹ et n'ajoutent pas 으 devant 니 : 만드니만큼.",
+   "만들니만큼": "Garde le ㄹ final du radical devant le ㄴ de 니만큼, mais le ㄹ doit tomber dans cette position : 만드니만큼.",
+   "만드는니만큼": "만드는 est le déterminant du présent de 만들다 ; la terminaison de cause se rattache au radical (만드- après chute du ㄹ), non à 만드는.",
+   "결정했니만큼": "Le marqueur du passé 었 finit par ㅆ, une consonne, donc 으 est requis après lui : 결정했으니만큼.",
+   "결정한으니만큼": "결정한 est un déterminant passé et ne peut pas porter de terminaison de liaison ; le passé se marque dans le verbe : 결정했으니만큼.",
+   "결정했는니만큼": "Place le déterminant 는 après le marqueur du passé ; la terminaison suit directement 었 avec 으 : 결정했으니만큼.",
+   "문서으니만큼": "Un nom ne peut pas prendre 으니만큼 seul ; la copule 이- est d'abord nécessaire : 문서이니만큼.",
+   "문서인니만큼": "인 est la forme de déterminant de la copule ; 니만큼 doit se rattacher au radical de la copule 이-, d'où 문서이니만큼.",
+   "문서이으니만큼": "Le radical de la copule 이- finit par une voyelle, donc y ajouter 으 est faux : 문서이니만큼."
+  }
+ },
+ "without-eul-geot-eopsi": {
+  "t": "-(으)ㄹ 것 없이 – inutile de …, simplement …",
+  "x": "-(으)ㄹ 것 없이 dit qu'une action est inutile, si bien que l'on passe directement à une autre, en général dans une suggestion ou un ordre. Il vient de -(으)ㄹ 것(이) 없다 « il n'est pas nécessaire de ». Radicaux à voyelle : ㄹ (갈) ; à consonne : 을 (읽을) ; radicaux en ㄹ : rien (만들) ; irréguliers en ㄷ : ㄷ devient ㄹ (물을). Écrivez 것 et 없이 séparément. Face au neutre -(으)ㄹ 필요 없이, il est familier et vif. \"멀리 갈 것 없이 여기서 먹자.\" (Inutile d'aller loin, mangeons ici.) \"망설일 것 없이 신청하세요.\" (N'hésitez pas, inscrivez-vous.)",
+  "mw": [
+   "고민하- finit par une voyelle, donc le déterminant prospectif est ㄹ (고민할) ; 을 ne s'emploie qu'après des radicaux à consonne finale.",
+   "열다 est un radical en ㄹ : son propre ㄹ sert déjà de déterminant prospectif, donc on n'ajoute pas 을 : 열 것 없이.",
+   "Le schéma exige le déterminant prospectif -(으)ㄹ ; 망설이는 (déterminant du présent) perd le sens de « inutile de ». Utilisez 망설일 것 없이."
+  ],
+  "ow": {
+   "기다리을 것 없이": "기다리- finit par une voyelle, donc 을 avec sa voyelle de liaison est faux ; le déterminant se contracte en 기다릴.",
+   "기다리 것 없이": "Laisse le radical nu devant le nom 것 ; une terminaison de déterminant est requise, ici ㄹ : 기다릴 것 없이.",
+   "기다린 것 없이": "기다린 est le déterminant passé ; le schéma « inutile de » ne prend que le prospectif -(으)ㄹ : 기다릴.",
+   "묻을 것 없이": "Ignore l'irrégularité en ㄷ de 묻다 (demander) ; devant 을, le ㄷ doit devenir ㄹ : 물을 것 없이.",
+   "묻 것 없이": "Radical nu sans déterminant devant 것 ; 묻다 demande la forme prospective avec ㄷ→ㄹ : 물을.",
+   "물은 것 없이": "물은 est le déterminant passé de 묻다 ; le schéma exige le déterminant prospectif, soit 물을 것 없이.",
+   "읽 것 없이": "읽- finit par une consonne, et un radical ne peut pas se placer devant 것 sans déterminant ; utilisez 읽을.",
+   "읽은 것 없이": "읽은 marque une action accomplie (déterminant passé), ce qui heurte le schéma « inutile de » ; utilisez 읽을.",
+   "읽기 것 없이": "Le nominalisateur 기 ne peut pas compléter le nom dépendant 것 ; seul le déterminant prospectif 을 le peut : 읽을 것 없이.",
+   "찾아가을 것 없이": "찾아가- finit par une voyelle, donc 을 ne peut pas s'ajouter ; la forme prospective se contracte en 찾아갈.",
+   "찾아간 것 없이": "찾아간 est le déterminant passé (« étant allé ») ; la construction exige le prospectif 찾아갈.",
+   "찾아가기 것 없이": "Emploie le nominalisateur 기 devant 것, ce qui est agrammatical ; 것 doit être précédé d'un déterminant : 찾아갈.",
+   "설명하을 것 없이": "Les verbes en 하다 finissent par la voyelle 하-, donc le déterminant est ㄹ (할), jamais 하을 : 설명할 것 없이.",
+   "설명한 것 없이": "설명한 est un déterminant passé ; il ne peut pas exprimer « inutile d'expliquer », qui demande 설명할.",
+   "설명하기 것 없이": "기 transforme le verbe en nom et ne peut pas précéder 것 ; le déterminant correct est 할 : 설명할 것 없이.",
+   "만들을 것 없이": "만들다 est un radical en ㄹ, donc on n'ajoute jamais 을 ; son ㄹ de radical joue déjà le rôle de déterminant : 만들 것 없이.",
+   "만드 것 없이": "Supprime le ㄹ du radical, qui est ici le déterminant prospectif lui-même ; la forme doit rester 만들.",
+   "만든 것 없이": "만든 est le déterminant passé (« fabriqué ») ; le schéma demande la forme prospective, qui pour 만들다 est 만들."
+  }
+ },
+ "even-if-neun-han-i-itdeorado": {
+  "t": "-는 한이 있더라도 – quitte à, même s'il faut",
+  "x": "-는 한이 있더라도 / -는 한이 있어도 marque une ferme résolution : on accepte un résultat extrême et désagréable plutôt que d'abandonner son but ; suivent en général -겠다, -(으)ㄹ 것이다 ou un ordre. Seulement des verbes d'action, toujours avec -는 du présent (radicaux en ㄹ : ㄹ tombe, 빌다 → 비는) ; ni déterminant passé ni prospectif ; 한 prend 이. Le simple -더라도 concède toute condition ; ce schéma souligne un sacrifice. \"굶는 한이 있더라도 포기하지 않겠다.\" (Même s'il faut jeûner, je n'abandonnerai pas.) \"손해를 보는 한이 있어도 약속은 지킨다.\" (Je tiens parole, quitte à perdre.)",
+  "mw": [
+   "Le schéma fixe le déterminant du présent 는 sur le verbe ; le déterminant passé (새운) ne peut pas précéder 한이 있더라도 : 새우는.",
+   "팔다 est un radical en ㄹ, donc ㄹ tombe devant 는 : 파는 한이 있더라도. Garder le ㄹ (팔는) est agrammatical.",
+   "한이 있다 doit être suivi d'une terminaison concessive (-더라도/-어도) ; le conditionnel -(으)면 brise la résolution « quitte à »."
+  ],
+  "ow": {
+   "굶은 한이 있더라도": "굶은 est le déterminant passé ; ce schéma ne prend que le présent 는, quel que soit le temps : 굶는.",
+   "굶을 한이 있더라도": "Le prospectif 을 ne peut pas remplacer 는 dans ce schéma figé, même si le sacrifice est à venir : 굶는.",
+   "굶는 한을 있더라도": "한 est le sujet de 있다, donc il prend 이, non la particule d'objet 을 : 굶는 한이 있더라도.",
+   "본 한이 있어도": "본 est au passé (« ayant vu/subi ») ; l'expression figée demande le présent 보는 한이 있어도.",
+   "보은 한이 있어도": "보- finit par une voyelle ; le déterminant est 는 (보는), et 은 après une voyelle est impossible.",
+   "보는 한이 있으니": "-(으)니 transforme la proposition en raison (« puisque je perds »), non en la concession qu'exige la résolution.",
+   "잃은 한이 있더라도": "잃은 marque un événement passé ; le schéma n'admet que 잃는 avec le déterminant du présent.",
+   "잃을 한이 있더라도": "Le déterminant prospectif 을 n'est pas utilisé dans cette expression ; il faut 잃는 한이 있더라도.",
+   "잃는 한이 없더라도": "한이 없다 signifie « il n'y a pas de limite », donc 없더라도 détruit le sens d'acceptation d'un sacrifice.",
+   "빌는 한이 있더라도": "빌다 est un radical en ㄹ ; son ㄹ doit tomber devant 는, ce qui donne 비는, non 빌는.",
+   "빌은 한이 있더라도": "Ajoute 은 à un radical en ㄹ, ce qui est impossible, et la place demande de toute façon le présent 는 : 비는.",
+   "빈 한이 있더라도": "빈 est le déterminant passé de 빌다 (aussi « vide ») ; le schéma exige le présent 비는.",
+   "포기한 한이 있어도": "포기한 est au passé ; la forme figée emploie le présent 포기하는 même pour un sacrifice futur.",
+   "포기할 한이 있어도": "포기할 emploie le déterminant prospectif, que cette expression n'admet pas : 포기하는.",
+   "포기하는 한에 있어도": "한 doit être le sujet marqué par 이 ; le locatif 에 donne « être dans la limite », absurde ici.",
+   "싸운 한이 있어도": "싸운 est au passé (« ayant combattu ») ; seul le présent 싸우는 convient au schéma 한이 있어도.",
+   "싸우은 한이 있어도": "싸우- finit par une voyelle, donc 은 ne peut pas s'y rattacher ; le verbe d'action demande 는 : 싸우는.",
+   "싸우는 한이 있으면": "-(으)면 forme une simple condition (« si je me bats seul, je le révélerai ») ; la résolution exige 있어도."
+  }
+ },
+ "as-soon-as-eumyeonseo-dosi": {
+  "t": "-(으)ㅁ과 동시에 / -는 동시에 – au moment même où",
+  "x": "-(으)ㅁ과 동시에 et -는 동시에 relient deux événements simultanés, ou l'un qui survient à l'instant de l'autre. La forme en ㅁ nominalise : radicaux à voyelle + ㅁ (열림), à consonne + 음 (받음), en ㄹ : ㅁ sous le ㄹ (알다 → 앎), puis 과. Les noms prennent 과/와 directement (졸업과 동시에). -는 동시에 peut aussi marquer deux rôles à la fois, avec -(으)ㄴ après adjectifs et 이다. Formels ; -자마자 est le « dès que » courant. \"신호를 받음과 동시에 작동했다.\" (Il s'est mis en marche dès le signal.) \"그는 작가인 동시에 교수이다.\" (Il est à la fois écrivain et professeur.)",
+  "mw": [
+   "오르- finit par une voyelle, donc le nominalisateur est ㅁ (오름) ; 음 ne sert qu'aux radicaux à consonne finale : 오름과 동시에.",
+   "과 doit suivre un nom, non un déterminant : utilisez le nominalisé 도착함과 동시에, ou supprimez 과 et dites 도착하는 동시에.",
+   "열다 est un radical en ㄹ : le ㄹ reste et ㅁ s'ajoute dessous (엶) ; 음 ne s'emploie pas après ㄹ, donc 열음 est faux."
+  ],
+  "ow": {
+   "열리음과 동시에": "열리- finit par une voyelle, donc le nominalisateur est ㅁ, non 음 ; la forme est 열림.",
+   "열리는과 동시에": "열리는 est un déterminant, et 과 ne peut pas se rattacher à un déterminant ; utilisez 열림과, ou 열리는 동시에 sans 과.",
+   "열린과 동시에": "열린 est un déterminant passé ; 과 exige le nominalisé 열림 devant lui.",
+   "누르은 동시에": "누르- finit par une voyelle, donc 은 est impossible, et un verbe d'action demande ici le présent 는 : 누르는.",
+   "누를 동시에": "Le déterminant prospectif ㄹ suggère un événement futur ; la simultanéité avec 동시에 demande 누르는.",
+   "누르다 동시에": "La forme du dictionnaire 누르다 ne peut pas compléter le nom 동시 ; un déterminant est requis : 누르는.",
+   "받는과 동시에": "Joint un déterminant (받는) à la particule 과 ; 과 exige le nominalisé 받음.",
+   "받과 동시에": "Rattache 과 au radical nu 받- ; le verbe doit d'abord être nominalisé en 받음.",
+   "받음와 동시에": "받음 finit par la consonne ㅁ, donc la particule doit être 과 ; 와 ne s'emploie qu'après une voyelle.",
+   "체결하음과 동시에": "하- finit par une voyelle, donc le nominalisateur est ㅁ (체결함), non 음.",
+   "체결함와 동시에": "체결함 finit par ㅁ, une consonne, donc il prend 과 ; 와 après une consonne est agrammatical.",
+   "체결하는과 동시에": "과 ne peut pas suivre le déterminant 체결하는 ; nominalisez (체결함과) ou supprimez 과 (체결하는 동시에).",
+   "아는과 동시에": "아는 est le déterminant de 알다 ; 과 exige une forme nominale, ici la nominalisation du radical en ㄹ : 앎.",
+   "앓음과 동시에": "앓음 vient de 앓다 « être malade », un autre verbe ; « apprendre la vérité » demande 앎 de 알다.",
+   "알기과 동시에": "Ce schéma emploie le nominalisateur -(으)ㅁ, non 기 ; de plus, 기 finit par une voyelle et prendrait 와.",
+   "열는 동시에": "열다 est un radical en ㄹ, donc ㄹ doit tomber devant 는 : 여는 동시에.",
+   "열은 동시에": "Les radicaux en ㄹ ne prennent jamais 은, et une action demande le présent 는 avec 동시에 : 여는.",
+   "연다 동시에": "연다 est une forme de phrase achevée et ne peut pas compléter le nom 동시 ; utilisez le déterminant 여는."
+  }
+ },
+ "as-expected-eumjikhaeseo": {
+  "t": "-(으)ㄹ 만하다 / -(으)ㄹ 법하다 – valoir la peine de / être susceptible de",
+  "x": "-(으)ㄹ 만하다 juge qu'une chose vaut la peine ou est assez bonne (읽을 만하다, 살 만하다) et peut aussi dire qu'une réaction est justifiée. -(으)ㄹ 법하다 dit qu'un événement ou une réaction est probable ou naturel vu la situation, souvent -(으)ㄹ 법도 하다. Les deux exigent le déterminant prospectif : ㄹ après voyelle, 을 après consonne, rien de plus après un radical en ㄹ (울 법하다), ㄷ→ㄹ pour les irréguliers en ㄷ (들을 만하다). Ni 는 ni passé ㄴ. \"이 영화는 볼 만하다.\" (Ce film vaut le coup d'être vu.) \"그런 일이면 화낼 법하다.\" (Avec une telle affaire, on se fâcherait probablement.)",
+  "mw": [
+   "만하다 doit suivre le déterminant prospectif -(으)ㄹ ; le déterminant du présent 는 (읽는) est faux : 읽을 만하다.",
+   "놀라- finit par une voyelle, donc le déterminant prospectif est ㄹ (놀랄) ; 을 ne s'emploie qu'après des radicaux à consonne finale.",
+   "듣다 est irrégulier en ㄷ : devant une voyelle, ㄷ devient ㄹ, donc la forme est 들을 만하다, non 듣을 만하다."
+  ],
+  "ow": {
+   "읽는 만하다": "Emploie le déterminant du présent 는 ; 만하다 suit toujours le prospectif -(으)ㄹ : 읽을 만하다.",
+   "읽 만하다": "Radical nu sans déterminant ; le radical à consonne finale 읽- demande 을 devant 만하다.",
+   "읽은 만하다": "읽은 est le déterminant passé ; 만하다 ne peut pas le prendre, donc la forme doit être 읽을.",
+   "내을 법하다": "내- finit par une voyelle, donc 을 est faux ; le déterminant prospectif se contracte en 낼.",
+   "낸 법하다": "낸 est au passé (« s'être fâché ») ; 법하다 ne se combine qu'avec le prospectif 낼.",
+   "내는 법하다": "Le déterminant du présent 는 devant 법하다 est agrammatical (내는 법이다 est un autre schéma) ; utilisez 낼.",
+   "듣을 만하다": "Ignore l'irrégularité en ㄷ de 듣다 ; devant 을, le ㄷ doit devenir ㄹ : 들을.",
+   "듣는 만하다": "Le déterminant et le radical sont tous deux faux : 만하다 demande le prospectif 을, et 듣- devient alors 들- : 들을.",
+   "들 만하다": "들 vient de 들다 (lever/entrer), un autre verbe ; « qui vaut la peine d'être écouté » demande 들을 de 듣다.",
+   "울을 법하다": "울다 est un radical en ㄹ, donc on n'ajoute jamais 을 ; son ㄹ marque déjà le prospectif : 울.",
+   "운 법하다": "운 est le déterminant passé de 울다 ; 법하다 exige la forme prospective, qui est 울.",
+   "우는 법하다": "우는 est un déterminant du présent (ㄹ tombé devant 는) ; 법하다 demande le prospectif 울.",
+   "가 보을 만하다": "보- dans -아 보다 finit par une voyelle, donc le déterminant est ㄹ (볼), jamais 보을.",
+   "가 본 만하다": "가 본 signifie « être allé essayer » (passé) ; une recommandation avec 만하다 demande 가 볼.",
+   "가 보는 만하다": "Le présent 는 ne peut pas précéder 만하다 ; l'auxiliaire 보다 prend la forme prospective : 가 볼.",
+   "지치을 법하다": "지치- finit par une voyelle, donc 을 ne peut pas le suivre ; la forme prospective est 지칠.",
+   "지친 법하다": "지친 décrit un état déjà achevé ; 법하다 demande le prospectif 지칠.",
+   "지치는 법하다": "Le déterminant du présent 지치는 ne se combine pas avec 법하다 ; seul 지칠 le fait."
+  }
+ },
+ "no-matter-geot-eul-gamanhaeseo": {
+  "t": "-(으)ㄴ/는 것을 감안하면 – compte tenu du fait que",
+  "x": "Ajoutez -는 것을 감안하면 à un verbe d'action au présent, -(으)ㄴ 것을 감안하면 aux adjectifs et aux actions accomplies, et 인 것을 après les noms. 감안하다 (tenir compte de) est transitif, donc la proposition en 것 prend 을, jamais 이 ni 에. La principale énonce un jugement que ce fait rend raisonnable. Plus formel que -(으)니까, il pèse un fait au lieu de donner simplement une cause. \"비용이 높은 것을 감안하면 무리다.\" (Vu le coût élevé, c'est trop.) \"경험이 적은 것을 감안하면 잘했다.\" (Vu son peu d'expérience, il s'en est bien sorti.)",
+  "mw": [
+   "감안하다 est un verbe transitif, donc la proposition en 것 doit porter la particule d'objet 을 (것을), non la particule de sujet 이.",
+   "부족하다 est un adjectif ; les adjectifs prennent le déterminant -(으)ㄴ, donc écrivez 부족한 것을, non la forme verbale 부족하는.",
+   "멀다 est un adjectif à radical en ㄹ : ㄹ tombe devant -ㄴ et aucun 으 ne s'insère, donc le déterminant est 먼, non 멀은."
+  ],
+  "ow": {
+   "부족하는 것을 감안하면": "부족하다 est un adjectif, et les adjectifs ne prennent jamais le déterminant verbal -는 ; le déterminant correct est 부족한.",
+   "부족한 것이 감안하면": "감안하다 est transitif, donc la proposition doit être son objet avec 을 ; la particule de sujet 이 laisse le verbe sans objet.",
+   "부족한 것을 감안하으면": "감안하- finit par une voyelle, donc le conditionnel est -면 directement (감안하면) ; 으 ne s'insère qu'après les radicaux à consonne.",
+   "올르는 것을 감안하면": "Le redoublement irrégulier 르 → ㄹㄹ n'a lieu que devant 아/어 (올라) ; devant -는, le radical reste 오르-, d'où 오르는.",
+   "오르는 것에 감안하면": "감안하다 prend un objet direct avec 을/를, non le locatif/datif 에, donc 것에 est une mauvaise particule ici.",
+   "오르는 걸을 감안하면": "걸 est déjà la contraction de 것을 ; ajouter encore 을 (걸을) marque deux fois l'objet.",
+   "늦어지은 것을 감안하면": "늦어지- finit par une voyelle, donc le déterminant passé est simplement -ㄴ (늦어진) ; -은 ne sert qu'aux radicaux à consonne.",
+   "늦어졌는 것을 감안하면": "Le coréen standard n'attache pas -는 au radical passé 졌- devant 것 ; la forme accomplie est 늦어진 것.",
+   "늦어진 것으로 감안하면": "감안하다 demande son objet marqué par 을 ; 것으로 (en tant que / au moyen de) donne un mauvais rapport de cas.",
+   "멀은 것을 감안하면": "멀다 est un radical en ㄹ : ㄹ tombe devant -ㄴ et aucun 으 ne s'insère, donc le déterminant est 먼, non 멀은.",
+   "멀는 것을 감안하면": "멀다 est un adjectif, donc -는 est faux ; de plus, le ㄹ tomberait devant ㄴ. Le déterminant correct est 먼.",
+   "먼 것를 감안하면": "것 finit par la consonne ㅅ, donc il prend 을, non 를 ; 를 ne sert qu'aux noms finissant par une voyelle.",
+   "적는 것을 감안하면": "적는 est le déterminant du verbe d'action (comme 적다 « écrire ») ; pour l'adjectif « peu », la forme est 적은.",
+   "적음 것을 감안하면": "Devant le nom 것, un déterminant est requis (적은) ; le nominalisateur -음 ne peut pas compléter un nom.",
+   "적은 것을 감안하다면": "Avec un verbe d'action, l'hypothétique est -ㄴ다면 (감안한다면) ; 감안하다면 n'est pas une forme verbale correcte.",
+   "신입이는 것을 감안하면": "La copule 이다 prend le déterminant -ㄴ (인), non -는 ; 신입이는 n'est pas une forme valide.",
+   "신입한 것을 감안하면": "신입 est un nom, non un verbe en 하다, donc il demande la copule : 신입인 것, non 신입한 것.",
+   "신입인 것에 감안하면": "Ici la proposition en 것 est l'objet de 감안하다 et doit prendre 을 ; la particule 에 ne s'emploie pas avec 감안하다."
+  }
+ },
+ "provided-that-eul-garyeodamyeon": {
+  "t": "-는 한 vs -(으)ㄴ/는 이상 – tant que vs dès lors que",
+  "x": "-는 한 pose une condition ou limite continue : verbe d'action ou 있다/없다 + -는 한, sans déterminant passé ni futur ; 없는 한 se rend souvent par « à moins que ». -(으)ㄴ/는 이상 tient un fait pour acquis et en tire une obligation ou une conclusion inévitable : action passée -(으)ㄴ 이상, adjectif -(으)ㄴ 이상, nom 인 이상. Contrairement à -(으)니까, 이상 souligne que la prémisse ne laisse aucun choix. \"시간이 허락하는 한 돕겠다.\" (J'aiderai tant que le temps le permettra.) \"약속한 이상 지켜야 한다.\" (Puisque tu as promis, tu dois tenir parole.)",
+  "mw": [
+   "허락하다 a un radical à voyelle et 한 exige le déterminant du présent -는 ; insérer 은 après un radical à voyelle (허락하은) est impossible.",
+   "Avec 이미, le contrat est déjà signé, donc 이상 demande le déterminant passé : 체결한 이상, non le présent 체결하는 이상.",
+   "Après un nom, la copule 이다 devient le déterminant 인 (학생인 이상) ; 이는 n'est pas une forme de déterminant valide de 이다."
+  ],
+  "ow": {
+   "허락하은 한": "허락하- finit par une voyelle, donc 은 ne peut pas le suivre ; de plus 한 exige le déterminant du présent -는 (허락하는 한).",
+   "허락한 한": "한 (« tant que ») exprime une condition continue et ne prend que -는 ; le déterminant passé 허락한 ne s'emploie pas devant 한.",
+   "허락할 한": "Le déterminant futur -ㄹ ne se combine pas avec 한 au sens de « tant que » ; seul 허락하는 한 est possible.",
+   "없은 한": "없다 se comporte comme un verbe pour les déterminants et prend -는 (없는) ; 없은 n'est pas une forme standard.",
+   "없을 한": "한 conditionnel ne prend que le déterminant du présent, donc 없는 한 (à moins que) est correct, non le prospectif 없을.",
+   "없던 한": "Le rétrospectif -던 ne peut pas précéder le 한 conditionnel ; la formule figée est 없는 한 pour « à moins que ».",
+   "체결하은 이상": "체결하- a un radical à voyelle, donc le déterminant passé est -ㄴ (체결한) ; 은 ne s'emploie qu'après des radicaux à consonne.",
+   "체결했은 이상": "Le temps passé dans les déterminants est porté par -(으)ㄴ lui-même ; empiler 했 avec 은 (했은) est agrammatical.",
+   "체결할 이상": "이상 (« dès lors que ») exige un fait établi, donc le prospectif -ㄹ (pas encore fait) contredit 이미.",
+   "복용하은 한": "복용하- finit par une voyelle, donc -은 est impossible ; avec 꾸준히, la condition continue demande 복용하는 한.",
+   "복용했는 한": "-는 ne peut pas suivre le marqueur du passé 했 dans un déterminant, et 한 ne prend de toute façon pas le passé.",
+   "복용할 한": "한 au sens de « tant que » ne se combine qu'avec -는 ; 복용할 한 n'est pas une combinaison possible.",
+   "이는 이상": "La copule 이다 forme son déterminant avec -ㄴ (인), donc 학생인 이상 ; -는 ne se rattache pas à 이다.",
+   "이은 이상": "이- est un radical à voyelle, donc le déterminant est -ㄴ contracté en 인 ; 이은 n'est pas une forme de 이다.",
+   "일 이상": "Le prospectif 일 marque une supposition, mais 이상 exige un fait déjà vrai : 학생인 이상.",
+   "확실하는 이상": "확실하다 est un adjectif, et les adjectifs prennent -(으)ㄴ, non le déterminant verbal -는 : 확실한 이상.",
+   "확실하은 이상": "확실하- finit par une voyelle, donc le déterminant de l'adjectif est -ㄴ (확실한) ; 은 après une voyelle est impossible.",
+   "확실할 이상": "이상 exige une prémisse déjà établie ; le prospectif 확실할 présente la preuve comme une simple supposition."
+  }
+ },
+ "although-neun-iiriman": {
+  "t": "-는데도 / -(으)ㅁ에도 (불구하고) – bien que, malgré",
+  "x": "Les verbes prennent -는데도, les adjectifs -(으)ㄴ데도, le passé -았/었는데도, les noms 인데도 ; 불구하고 peut suivre pour insister. La terminaison s'écrit en un mot (오는데도). La variante écrite nominalise avec -(으)ㅁ (passé 았/었음) et ajoute 에도 : 충분함에도, 경고했음에도. Contrairement à -지만, simple contraste, les deux soulignent que le résultat est arrivé contre toute attente. \"비가 오는데도 불구하고 진행했다.\" (Malgré la pluie, ils ont continué.) \"경고했음에도 반복되었다.\" (Malgré les avertissements, cela s'est reproduit.)",
+  "mw": [
+   "오다 est un verbe d'action à radical à voyelle, donc il prend -는데도 (오는데도) ; 은 ne peut pas suivre un radical à voyelle.",
+   "La concession exige 도 : -(으)ㅁ에도 (불구하고). Sans 도, 경고했음에 불구하고 est agrammatical.",
+   "멀다 est un adjectif à radical en ㄹ, donc ㄹ tombe devant -ㄴ데 : 먼데도, non 멀은데도."
+  ],
+  "ow": {
+   "오은데도 불구하고": "오- finit par une voyelle et 오다 est un verbe d'action, donc la forme est 오는데도 ; -은데 est pour les adjectifs à consonne finale.",
+   "오는데 불구하고": "불구하고 exige un 도 concessif devant lui (오는데도 불구하고) ; -는데 seul ne peut pas être suivi de 불구하고.",
+   "오는대도 불구하고": "-는대도 est une contraction de -는다고 해도 (même si l'on dit), une concession rapportée qui ne convient pas ici.",
+   "불리하는데도 불구하고": "불리하다 est un adjectif, donc il prend -ㄴ데도 (불리한데도), non la terminaison verbale -는데도.",
+   "불리하은데도 불구하고": "Après le radical à voyelle 불리하-, seul -ㄴ s'ajoute (불리한데도) ; insérer 은 est agrammatical.",
+   "불리함에 불구하고": "La forme nominale demande 에도, non 에, devant 불구하고 : 불리함에도 불구하고. Sans 도, c'est agrammatical.",
+   "경고했는에도": "에도 doit se rattacher à un nominal ; la terminaison de déterminant -는 ne peut pas porter de particule. Utilisez 경고했음에도.",
+   "경고했음에서": "에서 (à/depuis) n'a pas de sens concessif ; le schéma « malgré » exige 에도 après le nominal.",
+   "경고했음을도": "La particule d'objet 을 plus 도 (음을도) n'est pas une forme concessive ; le schéma est -음에도.",
+   "충분하음에도": "충분하- a un radical à voyelle, donc le nominalisateur est -ㅁ (충분함) ; 으 ne s'insère qu'après une consonne.",
+   "충분한에도": "충분한 est un déterminant, non un nom ; 에도 exige la forme nominalisée 충분함.",
+   "충분했에도": "Le radical passé 했- doit être nominalisé par -음 avant une particule : 충분했음에도.",
+   "지불했은에도": "은 est une terminaison de déterminant, non un nominalisateur ; après le radical passé, la forme nominale est 지불했음.",
+   "지불했음에는": "에는 est locatif ou thématique (quant à, dans), non concessif ; « malgré » exige 지불했음에도.",
+   "지불했슴에도": "슴 est une orthographe obsolète et non standard ; après 았/었, le nominalisateur standard est 음 (지불했음).",
+   "멀은데도 불구하고": "멀다 est un adjectif à radical en ㄹ : ㄹ tombe devant -ㄴ et aucun 으 ne s'ajoute, d'où 먼데도.",
+   "멀는데도 불구하고": "멀다 est un adjectif, donc -는데도 est la mauvaise terminaison ; avec -ㄴ데도, le ㄹ tombe : 먼데도.",
+   "멀음에도 불구하고": "Les radicaux en ㄹ se nominalisent par -ㅁ, qui se fond dans le ㄹ final (멂), donc 멀음 est incorrect."
+  }
+ },
+ "reflecting-eum-eul-banyeonghayeo": {
+  "t": "-(으)ㅁ을 반영하여 / -(으)ㅁ에 비추어 – en tenant compte de / à la lumière de",
+  "x": "Nominalisez la proposition avec -(으)ㅁ : -음 après consonne (많음, 있음, 했음), -ㅁ après voyelle et ㄹ (부족함, 다름, 만듦). Ajoutez 을 반영하여 quand le fait détermine une décision, ou 에 비추어 quand il sert de preuve à un jugement. 반영하다 est transitif (을), tandis que 비추어 prend toujours 에. Style écrit formel ; à l'oral on préfère -는 것을 고려해서. \"수요가 증가했음을 반영하여 수정했다.\" (Compte tenu de la hausse de la demande, nous avons révisé.) \"자료가 부족함에 비추어 잠정적이다.\" (Vu le manque de données, c'est provisoire.)",
+  "mw": [
+   "반영하다 est un verbe transitif, donc la proposition nominalisée prend la particule d'objet 을 : 증가했음을 반영하여, non 음에.",
+   "부족하- finit par une voyelle, donc le nominalisateur est seulement -ㅁ : 부족함. 으 ne s'insère qu'après une consonne.",
+   "다르다 a le radical à voyelle 다르-, donc il se nominalise en 다름 ; 다르음 ajoute à tort 으 après une voyelle."
+  ],
+  "ow": {
+   "증가했음에 반영하여": "반영하다 est transitif et demande la marque d'objet 을 ; 에 le laisse sans objet.",
+   "증가했슴을 반영하여": "슴 est une orthographe non standard du nominalisateur ; après 았/었, la forme standard est 음 (증가했음).",
+   "증가했은을 반영하여": "은 est une terminaison de déterminant et ne peut pas prendre 을 ; la proposition doit être nominalisée en 증가했음.",
+   "올르음을 반영하여": "Les radicaux en 르 ne doublent le ㄹ que devant 아/어 ; le nominal est 오름 ou, au passé, 올랐음, jamais 올르음.",
+   "올랐음을 반영해여": "하여 se contracte en 해, non 해여 ; la forme formelle correcte est 반영하여 (ou 반영해 à l'oral).",
+   "올랐음이 반영하여": "La particule de sujet 이 est fausse : 반영하다 est transitif, donc le nominal doit prendre 을.",
+   "부족하음에 비추어": "부족하- a un radical à voyelle, donc il se nominalise par -ㅁ seul (부족함) ; on ne peut pas insérer 으.",
+   "부족함을 비추어": "Au sens de « à la lumière de », 비추다 régit 에 (N에 비추어) ; avec 을, on lit « éclairer » au sens propre.",
+   "부족함에 비춰어": "비추- + -어 se contracte en 비춰 ; 비춰어 ajoute un 어 redondant. La forme complète est 비추어.",
+   "많은을 반영하여": "많은 est un déterminant et ne peut pas porter de particule casuelle ; la forme nominalisée est 많음.",
+   "많음에 반영하여": "Ici le nombre de candidats est ce qui est pris en compte, l'objet de 반영하다, donc il faut 많음을.",
+   "많음을 반영하어": "Les verbes en 하다 prennent -여 (하여) ou se contractent en 해 ; 하어 n'est pas une forme possible de 반영하다.",
+   "다르음에 비추어": "다르- finit par une voyelle, donc il prend -ㅁ seul : 다름. 으 ne s'ajoute qu'après une consonne.",
+   "다른에 비추어": "다른 est un déterminant qui doit précéder un nom ; il ne peut pas prendre 에. Utilisez le nominalisé 다름.",
+   "다름으로 비추어": "L'expression figée « à la lumière de » est N에 비추어 ; 으로 (au moyen de) brise la collocation.",
+   "커지고 있음에 반영하여": "La croissance est ce que reflète la décision, donc elle est l'objet de 반영하다 et demande 을, non 에.",
+   "커지고 있슴을 반영하여": "있- prend le nominalisateur -음 (있음) ; 있슴 est une ancienne orthographe non standard, corrigée en 1988.",
+   "커지고 있는을 반영하여": "있는 est une terminaison de déterminant et ne peut pas être suivie de 을 ; nominalisez d'abord en 있음."
+  }
+ },
+ "instead-of-eun-chae-ro-neun": {
+  "t": "-(으)ㄴ 채로는 – (pas) tant qu'on reste dans cet état",
+  "x": "Attachez au verbe le déterminant passé -(으)ㄴ, puis 채로는 : 신은 채로는, 앉은 채로는 ; les radicaux en ㄹ perdent ㄹ (열다 → 연 채로는). Négation : -지 않은 채로는. 채 ne prend que -(으)ㄴ, jamais -는 ni -(으)ㄹ. Le simple -(으)ㄴ 채로 décrit seulement une action faite dans un état ; le thème 는 fait de cet état une condition limitante, d'où une restriction (-(으)ㄹ 수 없다, -(으)면 안 되다). \"문을 연 채로는 잠들 수 없다.\" (Je ne peux pas dormir porte ouverte.) \"신발을 신은 채로는 들어가면 안 된다.\" (On ne peut pas entrer chaussé.)",
+  "mw": [
+   "열다 est un verbe à radical en ㄹ : ㄹ tombe devant -ㄴ et aucun 으 ne s'ajoute, donc la forme est 연 채로는, non 열은.",
+   "채 est un nom dépendant et demande un déterminant, non un nominalisateur : 확인하지 않은 채로는, non 않음.",
+   "채 exprime un état laissé par une action accomplie, donc il prend le déterminant passé 신은, jamais le futur -을 (신을)."
+  ],
+  "ow": {
+   "열은 채로는": "열다 est un radical en ㄹ : ㄹ tombe devant -ㄴ et 으 ne s'insère pas, donc la forme correcte est 연.",
+   "열을 채로는": "채 demande le déterminant passé pour un état résultant ; le prospectif -을 (열을) ne peut pas précéder 채.",
+   "여는 채로는": "Le déterminant du présent -는 décrit une action en cours ; 채 exige une action accomplie, donc 연 채로는.",
+   "신는 채로는": "채 ne suit que le déterminant passé -(으)ㄴ, car il marque un état laissé par une action achevée : 신은.",
+   "신을 채로는": "Le déterminant prospectif -을 renvoie à une action non réalisée ; 채 exige la forme accomplie 신은.",
+   "신음 채로는": "신음 est une forme nominalisée (et un nom signifiant « gémissement ») ; devant 채, il faut le déterminant 신은.",
+   "확인하지 않는 채로는": "채 n'admet pas le déterminant du présent -는 ; l'état de ne pas avoir vérifié demande 않은.",
+   "확인하지 않을 채로는": "Le prospectif -을 ne peut pas précéder 채 ; avec l'auxiliaire 않-, la forme est 않은 채로는.",
+   "확인하지 않았은 채로는": "Le déterminant -은 marque déjà l'accomplissement, donc le passé supplémentaire 았 (않았은) est agrammatical.",
+   "켜은 채로는": "켜- finit par une voyelle, donc -ㄴ se rattache directement (켠) ; -은 ne sert qu'aux radicaux à consonne.",
+   "켜는 채로는": "채 marque un état résultant d'un acte achevé, donc il demande 켠, non le présent 켜는.",
+   "켰은 채로는": "Le passé ne se double pas dans les déterminants : -ㄴ seul donne le sens accompli, donc 켠, non 켰은.",
+   "입력하지 않음 채로는": "않음 est une forme nominalisée ; le nom dépendant 채 doit être précédé du déterminant 않은.",
+   "입력하지 않고 채로는": "-고 est un connecteur de propositions et ne peut pas compléter un nom ; 채 demande le déterminant 않은.",
+   "입력하지 않던 채로는": "Le rétrospectif -던 ne s'emploie pas devant 채 ; l'état résultant s'exprime par 않은.",
+   "앉는 채로는": "앉다 doit prendre -은 (앉은) devant 채 pour montrer la posture déjà prise ; le présent -는 est faux.",
+   "앉을 채로는": "앉을 prospectif décrit une position assise qui n'a pas eu lieu ; 채 exige la forme accomplie 앉은.",
+   "앉아은 채로는": "La terminaison de liaison -아 ne peut pas être suivie du déterminant 은 ; la forme est simplement 앉은."
+  }
  }
 }
