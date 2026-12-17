@@ -22,6 +22,7 @@ diagrams: [
   {id: d1, type: boxes, title: 'The three forms of an irregular verb', parts: [{t: 'write', r: 'base form'}, {t: 'wrote', r: 'past simple'}, {t: 'written', r: 'past participle'}]},
   {id: d2, type: compare, title: 'The four irregular patterns', cols: ['Pattern', 'Example'], rows: [['All three forms the same', 'cut – cut – cut'], ['Past simple = past participle', 'buy – bought – bought'], ['Base = past participle', 'come – came – come'], ['All three forms differ', 'go – went – gone']]}
 ]
+publishAt: 2026-12-22T12:45:00+05:30
 ---
 Most English verbs are regular: you add *-ed* and move on (*walk, walked, walked*). The verbs that refuse to follow that rule are, unfortunately, the ones you use most. This irregular verbs list groups about 100 of them by pattern instead of alphabet, because patterns are what your memory can actually hold on to. Learn the groups, and the forms start to predict each other.
 
