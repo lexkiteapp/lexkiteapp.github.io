@@ -3,7 +3,7 @@
  "cells": 36,
  "cellsOk": 36,
  "minCell": 16,
- "objectivesUsed": 216,
+ "objectivesUsed": 244,
  "coverage": {
   "grammar": {
    "items": 148,
@@ -11,8 +11,8 @@
    "pct": 100
   },
   "reading": {
-   "items": 109,
-   "tagged": 109,
+   "items": 129,
+   "tagged": 129,
    "pct": 100
   },
   "ielts-reading": {
@@ -96,14 +96,14 @@
    "pct": 100
   },
   "vocab": {
-   "items": 10688,
-   "tagged": 10688,
+   "items": 10960,
+   "tagged": 10960,
    "pct": 100
   }
  },
  "total": {
-  "items": 12458,
-  "tagged": 12458,
+  "items": 12750,
+  "tagged": 12750,
   "pct": 100
  },
  "errors": 0
