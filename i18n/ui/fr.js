@@ -1029,6 +1029,8 @@
 "Điều khoản sử dụng":"Conditions d'utilisation",
 "Điểm mạnh":"Points forts",
 "Đoán nghĩa, rồi chạm để lật":"Devinez la signification, puis appuyez pour retourner",
+"Đoán từ của bạn trong 6 lượt, chia sẻ ô màu":"Devinez un de vos mots en 6 essais et partagez les couleurs",
+"Đoán từ mỗi ngày":"Le mot du jour",
 "Đoạn văn học thuật ngắn":"Textes académiques courts",
 "Đáp án":"Réponse",
 "Đáp án:":"Réponse :",

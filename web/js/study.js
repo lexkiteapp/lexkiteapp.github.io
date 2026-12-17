@@ -408,7 +408,7 @@
   let games = null;
   const lazyGame = k => (...a) => { const h = location.hash; return App.lazy('pgames').then(() => { if (location.hash !== h || !window.StudyGames) return; games = games || StudyGames({ accent, emptySource, haptic, head, mean, norm, picOk, pool, practiceDone, runQuiz, srcName }); games[k](...a); }).catch(() => toast(t('Không tải được – thử lại sau'))); };
   const runMatch = lazyGame('runMatch'), runSpeak = lazyGame('runSpeak'), runBlitz = lazyGame('runBlitz'), runRhythm = lazyGame('runRhythm');
-  const runPicmatch = lazyGame('runPicmatch'), runCrossword = lazyGame('runCrossword');
+  const runPicmatch = lazyGame('runPicmatch'), runCrossword = lazyGame('runCrossword'), runWordle = lazyGame('runWordle');
 
   // ================= TRUNG TÂM LUYỆN TẬP =================
   App.shellOn = tl => { try { return ![false, 0, '0', 'false'].includes(JSON.parse(localStorage.getItem('lk.cfg')).v[tl + '_shell']); } catch (e) { return true; } }; // <tl>_shell='0' = tắt khẩn
@@ -422,6 +422,7 @@
     blitz: { em: '⏱️', get name() { return t('Thử thách 60 giây'); }, run: runBlitz },
     rhythm: { em: '🥁', get name() { return t('Nhịp điệu'); }, run: runRhythm },
     picmatch: { em: '🖼️', get name() { return t('Ghép tranh'); }, run: runPicmatch },
+    wordle: { em: '🔤', get name() { return t('Đoán từ mỗi ngày'); }, run: runWordle },
     crossword: { em: '🧩', get name() { return t('Ô chữ mỗi ngày'); }, run: runCrossword },
     match: { em: '⚡', get name() { return t('Ghép thẻ'); }, run: runMatch },
     speak: { em: '🎙️', get name() { return t('Luyện phát âm'); }, run: runSpeak },
