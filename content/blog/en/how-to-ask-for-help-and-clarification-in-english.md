@@ -21,6 +21,7 @@ shots: [
 diagrams: [
   {id: d1, type: compare, title: "Ways to ask someone to repeat", cols: ["Abrupt", "Polite"], rows: [["What?", "Sorry, could you say that again?"], ["Say me again", "Could you tell me again?"]]}
 ]
+publishAt: 2027-01-01T19:37:00+05:30
 ---
 Knowing how to ask for clarification in English keeps a conversation alive when you miss a word, a number or an instruction. The shortest useful pattern is *Sorry, could you say that again, please?* Then narrow the problem: ask the speaker to slow down, repeat one part, explain a word or give an example. You need a few ready phrases, said calmly, before the moment passes.
 

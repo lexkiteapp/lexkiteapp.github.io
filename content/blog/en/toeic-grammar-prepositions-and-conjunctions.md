@@ -21,6 +21,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 94
+publishAt: 2027-02-28T08:03:00+05:30
 ---
 The fastest way to choose between *despite* and *although* is not to translate them. Look at what follows the gap. *Despite* needs a noun phrase or an *-ing* form; *although* needs a clause with its own subject and verb. That one habit solves a large share of TOEIC grammar prepositions and conjunctions items, because the options often have almost the same meaning but different grammar.
 
@@ -197,3 +198,5 @@ Use *by* for a deadline: *Send it by Friday.* Use *until* for a continuing situa
 ### Why is there no will after as soon as?
 
 After *as soon as, when, once, before* and *after*, English uses the present simple for future events: *Call me as soon as you arrive.* The main clause already carries the future meaning.
+
+Related reading: [prepositions of place and movement](/en/blog/prepositions-of-place-and-movement-over-under-across/).

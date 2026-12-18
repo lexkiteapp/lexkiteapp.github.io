@@ -262,3 +262,5 @@ No. *Better* is already a comparative, so adding *more* is a double form. Use *b
 Use *fewer* with countable plural nouns (*fewer mistakes*) and *less* with uncountable nouns (*less time*). Use *less than* for amounts of time, money and distance.
 
 Lexkite is not affiliated with IELTS, which belongs to its owners.
+
+Related reading: [adjectives and adverbs: rules and common mistakes](/en/blog/adjectives-vs-adverbs-rules-and-common-mistakes/).

@@ -478,7 +478,7 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
 // W4 ja: 24 cuộc gọi – engine THẬT (web/js/call/engine.js, bảng TLX.ja): đi hết từng cuộc bằng câu mẫu, nhánh đúng chữ/kana/katakana/bán độ rộng, câu mẫu đạt min từ, gói khớp nguồn
 { const evm = vm.createContext({ self: {} }); evm.self = evm; vm.runInContext(rd('web/js/call/engine.js'), evm); evm.CallX = { UNSAFE_X: {}, SAFE_SAY: {} }; vm.runInContext(rd('web/packs/tl/ja/cl.js'), evm); const E = evm.CallEngine; // bảng ja nằm trong gói cl.js (ngoài web/js)
   const calls = fs.readdirSync('content/target/ja/calls').filter(f => /^calls-\d+\.json$/.test(f)).sort().flatMap(f => readJSON('content/target/ja/calls/' + f).map(c => ({ ...c, tl: 'ja' })));
-  ok(calls.length === 24 && new Set(calls.map(c => c.id)).size === 24 && ['A1', 'A2', 'B1', 'B2', 'C1'].every(l => calls.some(c => c.lv === l)), 'ja calls: 24 cuộc, id duy nhất, đủ A1–C1');
+  ok(calls.length >= 44 && new Set(calls.map(c => c.id)).size === calls.length && ['A1', 'A2', 'B1', 'B2', 'C1'].every(l => calls.some(c => c.lv === l)), 'ja calls: ≥ 44 cuộc (24 + lô 5 Muse 20), id duy nhất, đủ A1–C1');
   ok(calls.some(c => c.who === 'ama') && calls.some(c => c.who === 'carlos') && calls.filter(c => c.kind === 'role').length >= 10, 'ja calls: cả Ama và Carlos, ≥ 10 cuộc nhập vai (keigo theo vai ở B2/C1)');
   let bad = [];
   for (const c of calls) { E.prep(c); let id = c.start, hops = 0, seen = new Set();

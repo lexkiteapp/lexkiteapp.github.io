@@ -9,8 +9,6 @@
 'Thư viện từ': 'Word library',
 'Từ điển': 'Dictionary',
 'Bài đọc': 'Readings',
-'Luyện nghe': 'Listening',
-'Thi thử 4 kỹ năng': 'Full mock test',
 'Tài nguyên miễn phí': 'Free resources',
 'Luyện tập': 'Practice',
 'Trò chơi & bài tập': 'Games & exercises',
@@ -139,8 +137,6 @@
 'Hiển thị 400/{n} từ – dùng bộ lọc để thu hẹp.': 'Showing 400 of {n} words. Use the filters to narrow it down.',
 'Không có từ phù hợp bộ lọc.': 'No words match these filters.',
 'Sổ từ đang trống. Hãy thêm từ từ <a href="#/library">thư viện</a> hoặc <a href="#/dict">tra từ</a>.': 'No words yet. Add some from the <a href="#/library">library</a> or <a href="#/dict">look up a word</a>.',
-'Đã nhập {n} thẻ': 'Imported {n} cards',
-'File không hợp lệ': 'Invalid file',
 'Nghĩa tiếng Việt': 'Meaning',
 'Phiên âm': 'IPA',
 'Câu ví dụ': 'Example sentence',
@@ -232,14 +228,6 @@
 'Đăng nhập': 'Sign in',
 'Blog': 'Blog',
 '✓ Đã trong sổ thẻ': '✓ In your deck',
-"Bạn lỡ quên 1 ngày?": "Missed a day?",
-"Xem 1 video ngắn để khôi phục chuỗi 🔥 {n} ngày!": "Watch a short video to restore your 🔥 {n}-day streak!",
-"Dùng khiên miễn phí (1 lần mỗi tháng) để khôi phục chuỗi 🔥 {n} ngày!": "Use your free shield (once a month) to restore your 🔥 {n}-day streak!",
-"Xem video để cứu chuỗi": "Watch video to save streak",
-"Dùng khiên cứu chuỗi": "Use streak shield",
-"Chấp nhận bắt đầu lại": "Start over",
-"Chưa xem hết video – chuỗi chưa được khôi phục": "Video not finished – streak not restored",
-"Chuỗi ngày học đã được giải cứu thành công!": "Your study streak has been saved!",
 "✓ Đã nhớ": "✓ Got it",
 "Thời điểm vàng": "Golden moment",
 "Từ mới lưu": "Recently saved",
@@ -270,7 +258,7 @@
 /* Lời mời cài add-on (web/js/ext-cta.js) */
 (function (g) { Object.assign(g.I18N_DICT.en, {"Thêm vào Chrome": "Add to Chrome", }); })(typeof self !== 'undefined' ? self : this);
 /* Khóa của nhóm tải lười (toefl/league/call/handoff) mà khung app vẽ ngay (thẻ trang chủ, nút) – giữ trong en.js */
-(function (g) { Object.assign(g.I18N_DICT.en, {"Dừng": "Stop", "Bài mẫu": "Model answer", "Hoàn thành": "Finish", "Giải đấu tuần": "Weekly League", "Bảng xếp hạng": "Leaderboard", "XP tuần": "Weekly XP", "Gọi {a} & {b}": "Call {a} & {b}", "Gọi lại": "Call again", "Cuộc gọi video luyện nói, sửa lỗi nhẹ nhàng": "Video-call speaking practice with gentle corrections", "Xong": "Done", "Chuyển dữ liệu": "Move data"}); })(typeof self !== 'undefined' ? self : this);
+(function (g) { Object.assign(g.I18N_DICT.en, {"Dừng": "Stop", "Bài mẫu": "Model answer", "Hoàn thành": "Finish", "Giải đấu tuần": "Weekly League", "Bảng xếp hạng": "Leaderboard", "XP tuần": "Weekly XP", "Gọi {a} & {b}": "Call {a} & {b}", "Gọi lại": "Call again", "Xong": "Done", "Chuyển dữ liệu": "Move data"}); })(typeof self !== 'undefined' ? self : this);
 /* Trang chủ gọn (1 thẻ "Học tiếp" + khối phụ) · chấm tab Từ vựng */
 (function (g) { Object.assign(g.I18N_DICT.en, {"Thêm cho hôm nay": "More for today", "{n} thẻ cần ôn": "{n} cards to review"}); })(typeof self !== 'undefined' ? self : this);
 /* Bài học trộn (#/lesson) trên trang chủ – khi cờ lesson_mix bật */

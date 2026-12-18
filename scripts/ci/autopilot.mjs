@@ -6,7 +6,7 @@
  *   3. Check đỏ vì hạ tầng (runner mất, cài đặt/mạng/apt/playwright treo, bị huỷ) → chạy lại job hỏng, tối đa 2 lần/lượt (run_attempt ≤ 2).
  *   4. Check bắt buộc required-gate xanh + gộp được + không nhãn chặn → squash-merge. KHÔNG bao giờ gộp khi đỏ/đang chạy/thiếu status; không bỏ check nào.
  *      Gộp bằng github.token KHÔNG kích workflow push-main (deploy, codemap…) → chỉ gộp khi có secret AUTOPILOT_MERGE_TOKEN; không có thì gắn nhãn ready-to-merge + liệt kê để điều phối gộp.
- *   5. (25/11) CI TREO: lượt PR `queued` > STUCK_QUEUE_MIN (45 phút) → huỷ (bộ canh required-gate chạy lại ≤ 4 lần); head KHÔNG có check nào > NO_CHECK_MIN (20 phút) → 1 commit rỗng bằng khoá deploy (≤ 1 lần/3 giờ) để pull_request kích CI.
+ *   5. (25/11) CI TREO: lượt PR `queued` > STUCK_QUEUE_MIN (45 phút) VÀ runner không chật (saturated) → huỷ (bộ canh required-gate chạy lại ≤ 4 lần); head KHÔNG có check nào > NO_CHECK_MIN (20 phút) → 1 commit rỗng bằng khoá deploy (≤ 1 lần/3 giờ) để pull_request kích CI.
  *   6. (6/12) CỔNG TREO > 8 phút → dispatch lại required-gate (≤ 2/lượt); gate báo "Main đã đổi tệp cổng" → gộp main (luật chung mayUpdateBranch trong guards.mjs: không đẩy khi còn check chạy). Tôn trọng draft/frozen/hold.
  * Trạng thái: job summary + 1 issue ghim "CI autopilot" cập nhật tại chỗ (busy/queued, gộp/chạy lại/cập nhật 24 h, PR kẹt > 24 h + lý do).
  * Chạy: node scripts/ci/autopilot.mjs [--dry]. Test: scripts/test/ci-autopilot.mjs. Cùng chung luật với phiên khác (merge-captain…): chỉ đụng PR xanh hẳn hoặc hỏng hạ tầng rõ. */
@@ -29,7 +29,10 @@ const ADVISORY_WF = new Set(['gate-impact']);   // workflow tư vấn (nhóm con
 /** Lượt PR xếp hàng quá lâu (thuần): status queued (không phải pending của concurrency), > STUCK_QUEUE_MIN phút, không phải workflow tư vấn → id cần huỷ. */
 /** Thời điểm lượt (attempt hiện tại) bắt đầu xếp hàng: run_started_at đổi theo từng lần chạy lại, created_at giữ nguyên của lượt gốc (25/11: #2023 attempt 5 vừa xếp hàng đã bị coi là >45′ rồi huỷ). */
 export const queuedAt = r => Date.parse(r.run_started_at || r.created_at);
-export const stuckQueued = (runs, now = Date.now()) => (runs || []).filter(r => r.status === 'queued' && r.event === 'pull_request' && !ADVISORY_WF.has(r.name) && now - queuedAt(r) > STUCK_QUEUE_MIN * 60e3).map(r => r.id);
+/** Runner đang chật (thuần): busy ≥ BUSY_MAX hoặc hàng chờ > QUEUE_MAX → lượt queued lâu là CHỜ RUNNER, không phải treo.
+ *  18/12: shard npm test chờ runner 33′ (busy 20 lượt, 90 queued) → bị huỷ ở phút 45 → bộ canh chạy lại → lại xếp cuối hàng → huỷ… (#4535/#4556/#4568 tới attempt 6, không bao giờ xanh). */
+export const saturated = (busy = 0, queued = 0) => busy >= BUSY_MAX || queued > QUEUE_MAX;
+export const stuckQueued = (runs, now = Date.now(), load = {}) => saturated(load.busy, load.queued) ? [] : (runs || []).filter(r => r.status === 'queued' && r.event === 'pull_request' && !ADVISORY_WF.has(r.name) && now - queuedAt(r) > STUCK_QUEUE_MIN * 60e3).map(r => r.id);
 /** Head không có check nào (thuần): PR cùng repo, không draft, required-gate chưa có status, 0 check-run, commit đã > NO_CHECK_MIN phút, chưa đẩy trong KICK_GAP_H giờ. */
 export const needsKick = (pr, info, events, now = Date.now()) => !pr.draft && !pr.fork && pr.gate == null && info.checkTotal === 0 && info.runsTotal === 0 && now - Date.parse(info.commitDate) > NO_CHECK_MIN * 60e3
   && !events.some(e => e.k === 'kick' && e.n === pr.number && now - Date.parse(e.t) < KICK_GAP_H * 3600e3);
@@ -182,10 +185,10 @@ async function sweepStale(token, dry, now, sleep = ms => new Promise(r => setTim
 const headRuns = async (token, sha) => (await call(token, 'GET', `/repos/${REPO}/actions/runs?head_sha=${sha}&per_page=100`)).body?.workflow_runs || [];
 const headChecks = async (token, sha) => (await call(token, 'GET', `/repos/${REPO}/commits/${sha}/check-runs?per_page=100&filter=latest`)).body?.check_runs;
 /** Huỷ lượt PR xếp hàng quá lâu của head này; trả số lượt đã huỷ (409 = lượt ma 0 job, để ci-triage xoá). */
-async function unstickQueued(token, pr, dry, now) {
+async function unstickQueued(token, pr, dry, now, load) {
   const runs = (await call(token, 'GET', `/repos/${REPO}/actions/runs?head_sha=${pr.sha}&status=queued&per_page=100`)).body?.workflow_runs || [];
   let n = 0;
-  for (const id of stuckQueued(runs, now).slice(0, MAX_CANCELS)) if (dry || (await call(token, 'POST', `/repos/${REPO}/actions/runs/${id}/cancel`)).ok) n++;
+  for (const id of stuckQueued(runs, now, load).slice(0, MAX_CANCELS)) if (dry || (await call(token, 'POST', `/repos/${REPO}/actions/runs/${id}/cancel`)).ok) n++;
   return n;
 }
 /** Head không có check nào: đo thông tin cần cho needsKick (3 lời gọi nhẹ). */
@@ -245,7 +248,7 @@ export async function main({ dry = process.argv.includes('--dry') } = {}) {
         && !prev.some(e => e.k === 'gate' && e.n === n && now - Date.parse(e.t) < GATE_GAP_MIN * 60e3) && gateHung(pr, await headRuns(token, pr.sha), now)) {
         if (dry || (await call(token, 'POST', `/repos/${REPO}/actions/workflows/required-gate.yml/dispatches`, { ref: 'main', inputs: { pr: String(n) } })).ok) { dispatches++; mark('gate', n); log.push(`#${n}: cổng treo > ${GATE_HUNG_MIN} phút → chạy lại required-gate`); }
       }
-      if (['wait', 'update', 'drift'].includes(d.act) || pr.gate === 'PENDING') { const k = await unstickQueued(token, pr, dry, now); if (k) { mark('cancel', n); log.push(`#${n}: huỷ ${k} lượt xếp hàng > ${STUCK_QUEUE_MIN} phút (bộ canh chạy lại)`); } }
+      if (['wait', 'update', 'drift'].includes(d.act) || pr.gate === 'PENDING') { const k = await unstickQueued(token, pr, dry, now, m); if (k) { mark('cancel', n); log.push(`#${n}: huỷ ${k} lượt xếp hàng > ${STUCK_QUEUE_MIN} phút (bộ canh chạy lại)`); } }
       if (d.act === 'wait' && pr.gate == null && kicks < MAX_KICKS && needsKick(pr, await headInfo(token, pr.sha), [...prev, ...events], now)) { if (!dry) try { kick(pr.branch); } catch (e) { log.push(`#${n}: kích CI lỗi ${String(e.message).split('\n')[0]}`); continue; } kicks++; mark('kick', n); log.push(`#${n}: head không có check nào > ${NO_CHECK_MIN} phút → commit rỗng kích CI`); }
       if (d.act === 'triage-red' && left > 0 && isRecent(pr, now)) { const k = await rerunInfra(token, pr, dry); if (k) { left--; pr.infra = true; mark('rerun', n); log.push(`#${n}: chạy lại ${k} lượt (hạ tầng)`); } }
       const behindDue = UPDATE_BEHIND && d.act === 'update' && isPriority(pr, now);   // đang TẮT

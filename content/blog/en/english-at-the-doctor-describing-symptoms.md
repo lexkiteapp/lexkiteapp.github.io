@@ -235,3 +235,5 @@ Saying health words under stress is hard, so practise before you need them. Open
 {{cta: /app/#/confidence/doctor | Practise describing a problem to a doctor, out loud, before you need to}}
 
 {{youtube: | Suggested video: describing symptoms and answering a doctor's questions in English}}
+
+Related reading: [English phrases for insurance claims](/en/blog/insurance-claims-english-phrases/).

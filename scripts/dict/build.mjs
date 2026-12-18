@@ -7,7 +7,7 @@
 //   assets/<lang>/<path>/<slug>/index.html – tầng tĩnh (Workers Static Assets, miễn phí không tính lượt) · hub · sitemap-dict-<lang>-<n>.xml · _headers
 //   report.json                 – điểm chất lượng, ứng viên index, số liệu cho chủ duyệt
 // Biến: DICT_N (200 từ – tập được phép index theo bậc stage.json), DICT_POOL (POOL – tổng số trang dựng, noindex ngoài DICT_N), DICT_STATIC_N (số trang/ngôn ngữ dựng tĩnh, mặc định = tất cả), DICT_INDEX ('' = noindex hết – MẶC ĐỊNH; xem render.mjs parseOpen).
-import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import crypto from 'node:crypto'; import { execFileSync } from 'node:child_process'; import { pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url'; import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import crypto from 'node:crypto'; import { execFileSync } from 'node:child_process'; import { pathToFileURL } from 'node:url';
 import { loadBrowserIndex } from '../lexicon/shards.mjs';
 import { loadVocab } from '../lib/seo-data.mjs';
 import { colExtra } from '../lexicon/lib.mjs';
@@ -60,7 +60,10 @@ const LV = { A1: 3, A2: 3, B1: 2, B2: 1 };
 // Cụm hay gặp viết tay (content/lexicon/col.json) cũng KHÔNG tính vào điểm chọn pilot → tập top-N ổn định khi col.json lớn dần
 const COL_AUTO = new Set(Object.entries(colExtra()).map(([k, v]) => k.split('#')[0] + '|' + v));
 // Đồng nghĩa điền tự động từ WordNet (content/lexicon/syn.json) KHÔNG tính vào điểm chọn pilot → tập top-N ổn định khi syn.json lớn dần
-const SYN_AUTO = new Set(Object.entries(synMap()).map(([k, v]) => k.split('#')[0] + '|' + v));
+// Đồng nghĩa nạp theo đợt qua content/lexicon/overrides.json (Muse, nhap9.mjs syn) cũng KHÔNG tính vào điểm chọn: nạp 948 đồng nghĩa từng xáo ~80 trang khỏi/vào top-N (rủi ro SEO) → tự duy trì cho mọi đợt sau
+const OVR_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../content/lexicon/overrides.json');
+const OVR_SYN = fs.existsSync(OVR_FILE) ? Object.entries(JSON.parse(fs.readFileSync(OVR_FILE, 'utf8'))).filter(([, v]) => v && v.syn).map(([k, v]) => k.split('#')[0] + '|' + v.syn) : [];
+const SYN_AUTO = new Set([...Object.entries(synMap()).map(([k, v]) => k.split('#')[0] + '|' + v), ...OVR_SYN]);
 function select(src, n) {
   const { INDEX, audioKey, notes, usage } = src;
   const ok = e => e && /^[a-z]{3,}$/.test(e.word) && e.def && e.ex && e.vi && e.ipa && audioKey(e.word) && LV[String(e.level).toUpperCase()];

@@ -46,7 +46,7 @@ const app = appSrc(), b = (read('web/js/bundles.js').match(/\n\s+watch: (\[[^\]]
 ok(b && JSON.parse(b.replace(/'/g, '"')).every(f => fs.existsSync(new URL('../../web/' + f, import.meta.url))), 'BUNDLES.watch tồn tại và mọi file có thật');
 ok(/ROUTE_BUNDLE = \{[^}]*\bwatch: 'watch'/.test(app) && /BCSS = \{[^}]*watch: 'css\/watch\.css'/.test(app), 'ROUTE_BUNDLE + BCSS cho watch');
 ok(/^LAZY="[^"]*\bwatch\b/m.test(read('scripts/build-i18n.sh')), 'watch thuộc nhóm i18n tải lười');
-ok(/#\/watch/.test(read('web/js/hubs.js')), 'lối vào #/watch ở Kỹ năng → Nghe');
+ok(/#\/watch/.test(read('web/js/hubs-pages.js')), 'lối vào #/watch ở Kỹ năng → Nghe (hubs-pages.js, gói hubp)');
 const src = read('web/js/watch.js') + read('functions/api/watch.js');
 for (const bad of [/timedtext/i, /googlevideo/i, /\.download\(|captions\.download/i, /adblock|skipAd|ad-showing/i, /ytdl|yt-dlp/i]) ok(!bad.test(src), `cấm (điều khoản YouTube): ${bad}`);
 ok(/youtube-nocookie\.com/.test(read('web/js/watch.js')) && /host: 'https:\/\/www\.youtube-nocookie\.com'/.test(read('web/js/watch.js')), 'player chỉ qua youtube-nocookie');

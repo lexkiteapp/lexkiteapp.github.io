@@ -300,8 +300,13 @@ async function jExit(h) {
   });
 }
 // Mạng chậm: JS/CSS trễ → không trắng màn, có khung chờ, không lỗi
+// Gốc O trong regexp: escape ĐỦ ký tự đặc biệt (kể cả \\) – CodeQL js/incomplete-sanitization
+const reO = O.replace(/[\\^$.*+?()[\]{}|]/g, '\\$&');
 async function jSlow(h) {
-  await h.ctx.route(new RegExp('^' + O.replace(/[.]/g, '\\.') + '/(app/)?(js|css)/'), async r => { await sleep(350); return r.fallback().catch(() => {}); });
+  // 18/12 (#4535/#4545 đỏ m390, PR khác xanh cùng main): App.prefetchAll nạp sẵn gói lười ~2,5 s sau khi vẽ → có lượt gói /mock đã nằm trong cache trước bước "route lười chậm" → không có khung chờ (đúng hành vi, test lệch theo thời gian).
+  // Mạng chậm thật thì prefetch chưa kịp xong: bỏ prefetch (<link rel=prefetch> = resourceType 'other') trong hành trình này để khung chờ được kiểm tất định. Đăng ký TRƯỚC → ưu tiên thấp nhất, route trễ bên dưới fallback xuống đây.
+  await h.ctx.route(new RegExp('^' + reO + '/.*\\.js(\\?|$)'), r => (r.request().resourceType() === 'other' ? r.abort() : r.fallback()).catch(() => {}));
+  await h.ctx.route(new RegExp('^' + reO + '/(app/)?(js|css)/'), async r => { await sleep(350); return r.fallback().catch(() => {}); });
   await h.step('nạp đầu chậm', async () => {
     const started = h.page.goto(h.url('/home'), { waitUntil: 'load', timeout: 90000 });
     await h.page.waitForSelector('body', { timeout: 30000 }).catch(() => {}); await sleep(1200);
@@ -311,7 +316,7 @@ async function jSlow(h) {
   });
   await h.step('route lười chậm', async () => {
     // Gói lười của dist nằm ở /h/<tên>.<băm>.js (build-hash); regexp đầu jSlow chỉ khớp /js|css/ gốc nên gói lười không bị trễ → khung chờ (150 ms) phụ thuộc tốc độ máy chủ cục bộ. Trễ cả đường băm để khung chờ luôn hiện.
-    await h.ctx.route(new RegExp('^' + O.replace(/[.]/g, '\\.') + '/h/(js|css)/'), async r => { await sleep(350); return r.fallback().catch(() => {}); });
+    await h.ctx.route(new RegExp('^' + reO + '/h/(js|css)/'), async r => { await sleep(350); return r.fallback().catch(() => {}); });
     for (const [r, tab] of [['/mock', 'tests'], ['/grammar', 'skills']]) {
       await h.page.evaluate(() => { LKJM.state.skel = 0; });
       await h.page.evaluate(x => { location.hash = x; }, r); await sleep(250);
@@ -337,7 +342,7 @@ async function jOffline(h) {
   });
   for (const [r, tab] of seen) await h.step('ngoại tuyến ' + r, async () => { await h.go(r); h.ok(!(await h.has('.err-state')), `${r}: màn đã có phải mở được khi mất mạng`); await h.screen('offline ' + r, { tab }); });
   await h.step('tải lại khi mất mạng', async () => { await h.go('/home'); await h.page.reload({ waitUntil: 'load', timeout: 30000 }); await h.ready(); await h.screen('offline tải lại', { tab: 'home' }); });
-  await h.step('màn chưa có khi mất mạng', async () => { await h.go('/mock'); const p = await h.page.evaluate(() => LKJM.painted()); h.ok(p.viewText > 0, 'màn chưa nạp khi mất mạng: phải có thông báo, không trắng'); if (p.err) { h.ok(await h.has('[data-retry]'), 'màn lỗi phải có nút Thử lại'); } await h.screen('offline chưa có', { errOk: true, tab: 'tests' }); });
+  await h.step('màn chưa có khi mất mạng', async () => { await h.go('/mock'); /* gói lười tải lỗi → màn lỗi vẽ sau khung chờ: đợi tới khi #view có chữ (nội dung hoặc thông báo) thay vì đọc tức thì; vẫn trắng quá 15 s mới là lỗi thật */ await h.page.waitForFunction(() => { const v = document.querySelector('#view'); return v && v.innerText.trim().length > 0; }, null, { timeout: 15000 }).catch(() => {}); const p = await h.page.evaluate(() => LKJM.painted()); h.ok(p.viewText > 0, 'màn chưa nạp khi mất mạng: phải có thông báo, không trắng'); if (p.err) { h.ok(await h.has('[data-retry]'), 'màn lỗi phải có nút Thử lại'); } await h.screen('offline chưa có', { errOk: true, tab: 'tests' }); });
   await h.step('có mạng lại', async () => { await h.ctx.setOffline(false); await sleep(500); h.ok(await h.page.evaluate(() => !document.body.classList.contains('offline')), 'có mạng lại: bỏ dấu offline'); });
 }
 // Trạng thái rỗng: có lời dẫn + nút đi tiếp, không số giả
