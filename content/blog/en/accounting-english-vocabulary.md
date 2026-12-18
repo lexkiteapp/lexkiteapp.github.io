@@ -211,3 +211,5 @@ The balance sheet shows what the business has and owes at one moment. The P&L sh
 
 ### Does this article give accounting advice?
 No. It explains vocabulary so you can communicate at work. How a specific transaction should be recorded depends on the applicable standards, local rules and your employer's policies, so always check with a qualified accountant.
+
+Related reading: [English vocabulary for loans and mortgages](/en/blog/english-for-loans-and-mortgages/), [English vocabulary for investing and the stock market](/en/blog/investment-and-stock-market-english-vocabulary/) and [English for invoices and payment terms](/en/blog/english-for-invoices-and-payment-terms/).

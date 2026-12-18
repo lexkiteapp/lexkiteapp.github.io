@@ -1,7 +1,7 @@
 // Kiểm ci-autopilot (scripts/ci/autopilot.mjs + .github/workflows/ci-autopilot.yml): ngân sách runner, phân loại hạ tầng, quyết định theo PR (KHÔNG bao giờ gộp khi đỏ), nhật ký 24 h,
 // và workflow giữ concurrency + timeout + không workflow_run (fan-out) + không bỏ qua check.
 import fs from 'node:fs';
-import { staleQueued, STALE_QUEUE_H, UNFIXABLE_H, MAX_STALE_PER_TICK, stuckQueued, needsKick, STUCK_QUEUE_MIN, NO_CHECK_MIN, UPDATE_BEHIND, behindOf, budget, isInfraJob, shouldRerun, decide, tally, parseLog, renderIssue, BUSY_MAX, KEEP_FREE, TOTAL, MAX_RERUN_ATTEMPT, isPriority, isRecent, MAX_UPDATES, QUEUE_MAX, UPDATE_GAP_H, updatedRecently, gateHung, mergeTitle } from '../ci/autopilot.mjs';
+import { staleQueued, STALE_QUEUE_H, UNFIXABLE_H, MAX_STALE_PER_TICK, stuckQueued, saturated, needsKick, STUCK_QUEUE_MIN, NO_CHECK_MIN, UPDATE_BEHIND, behindOf, budget, isInfraJob, shouldRerun, decide, tally, parseLog, renderIssue, BUSY_MAX, KEEP_FREE, TOTAL, MAX_RERUN_ATTEMPT, isPriority, isRecent, MAX_UPDATES, QUEUE_MAX, UPDATE_GAP_H, updatedRecently, gateHung, mergeTitle } from '../ci/autopilot.mjs';
 import { mayUpdateBranch } from '../ci/guards.mjs';
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.error('✗ ' + m); } };
 
@@ -103,6 +103,9 @@ ok(/process\.env\.AUTOPILOT_MERGE_TOKEN/.test(src) && /mergeToken && merges < MA
   const rr = (id, createdMin, startMin) => ({ id, name: 'npm test', status: 'queued', event: 'pull_request', created_at: ago(createdMin), run_started_at: ago(startMin) });
   ok(stuckQueued([rr(1, 500, 2)], now).length === 0, 'rerun: created_at cũ nhưng run_started_at mới → không huỷ (stuckQueued)');
   ok(stuckQueued([rr(2, 500, STUCK_QUEUE_MIN + 1)], now).join() === '2', 'rerun xếp hàng thật > 45 phút theo run_started_at → vẫn huỷ');
+  ok(stuckQueued([rr(2, 500, STUCK_QUEUE_MIN + 1)], now, { busy: BUSY_MAX, queued: 0 }).length === 0 && stuckQueued([rr(2, 500, STUCK_QUEUE_MIN + 1)], now, { busy: 5, queued: QUEUE_MAX + 1 }).length === 0, '18/12: runner chật (busy ≥ BUSY_MAX / hàng chờ > QUEUE_MAX) → chờ runner, không huỷ (vòng huỷ–chạy lại #4535)');
+  ok(stuckQueued([rr(2, 500, STUCK_QUEUE_MIN + 1)], now, { busy: BUSY_MAX - 1, queued: QUEUE_MAX }).join() === '2' && saturated(BUSY_MAX, 0) && !saturated(0, 0), 'runner rảnh mà vẫn queued > 45 phút → vẫn huỷ (treo thật)');
+  ok(/unstickQueued\(token, pr, dry, now, m\)/.test(fs.readFileSync('scripts/ci/autopilot.mjs', 'utf8')), 'main() truyền số đo runner vào unstickQueued');
   ok(staleQueued([rr(3, 30 * 60, 5)], now).todo.length === 0, 'rerun: created_at 30 giờ trước, run_started_at 5 phút → không huỷ (staleQueued)');
   ok(staleQueued([{ id: 4, status: 'queued', created_at: ago((STALE_QUEUE_H + 1) * 60) }], now).todo.join() === '4', 'không có run_started_at → dùng created_at như cũ'); }
 

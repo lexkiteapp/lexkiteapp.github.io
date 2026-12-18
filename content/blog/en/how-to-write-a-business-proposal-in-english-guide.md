@@ -257,3 +257,5 @@ Familiarize yourself with these core contract and business terms:
 - **Intellectual Property (IP) Indemnification:** A guarantee by the vendor that proposed technologies do not infringe upon any third-party patents or proprietary designs.
 
 Deepening your command of structured business drafting accelerates commercial momentum across global markets. Strengthen your command of professional corporate English and submit high-impact business bids with the interactive resources available on [Lexkite English vocabulary learning](/#/).
+
+Related reading: [English for freelancers and remote clients](/en/blog/english-for-freelancers-and-remote-clients/).
