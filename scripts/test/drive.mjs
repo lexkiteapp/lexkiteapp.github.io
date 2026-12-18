@@ -380,7 +380,7 @@ ok(logs.length >= 8 && logs.some(l => l.email === 'cli') && logs.some(l => l.op 
     for (const ss of q1.j.sessions) { const pu = await fetch(ss.upload_url, { method: 'PUT', body: Buffer.from('footage-one') }); const fid = (await pu.json()).id; fids.push(fid); await cli({ op: 'complete', drive_id: ss.drive_id, file_id: fid, sha256: SHA_F }); }
     await cli({ op: 'upload_session', name: 'f.mp4', mime: 'video/mp4', size: 11, sha256: SHA_F, folder: 'footage/cafe', cls: 'original', replicas: 2 });
     q1 = await cli({ op: 'where', q: SHA_F, gstate: 'ok' }); ok(q1.j.copies.length === 2, 'where theo sha → 2 bản');
-    q1 = await cli({ op: 'list', sha256: [SHA_F] }); ok(q1.j.have[SHA_F].copies === 2 && q1.j.forecast === undefined, 'list theo sha (CLI): đủ bản, không tính dự báo/quét');
+    q1 = await cli({ op: 'list', sha256: [SHA_F] }); ok(q1.j.have[SHA_F].copies === 2 && q1.j.forecast === undefined, 'list theo sha (CLI): đủ bản, không tính dự báo/quét'); ok(Array.isArray(q1.j.have[SHA_F].files) && q1.j.have[SHA_F].files.length === 2 && q1.j.have[SHA_F].files.every(x => x.file_id && x.drive_id), 'list theo sha: trả file_id HIỆN TẠI của từng bản (footage-verify sau rebalance)');
     q1 = await cli({ op: 'list' }); ok(q1.s === 200 && q1.j.drives.length >= 1 && q1.j.drives.every(d => d.files === undefined || d.files === 0), 'list CLI không gộp theo drive_files');
     q1 = await cli({ op: 'render_link', file_id: fids[0] }); ok(q1.s === 200 && /^\/api\/drive\/dl/.test(q1.j.url), 'render_link đọc được file footage/ (cls original)');
     { // diễn tập khôi phục (code-bundle · d1-restore · fetch-backup): CLI tải LẠI bản sao lưu backups/ qua render_link; thư mục lạ vẫn 404

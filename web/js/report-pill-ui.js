@@ -50,7 +50,9 @@
   w.addEventListener('lk:drawn', later); w.addEventListener('hashchange', later); w.addEventListener('resize', soon); w.addEventListener('scroll', soon, { passive: true }); later();
   // Đổi trang: mốc cuộn về 0 ngay (route() cuộn lên đầu); không đọc scrollY trong rAF (buộc bố cục 51 ms, hồ sơ CPU quality-sweep #53)
   w.addEventListener('hashchange', function () { off = false; lastY = 0; });
-  w.addEventListener('scroll', function () { var y = w.scrollY || 0, dy = y - lastY; if (Math.abs(dy) < 8) return; setOff(dy > 0 && y > 80); lastY = y; }, { passive: true });
+  // Đọc scrollY SAU khung (rAF → setTimeout 0): style đã sạch nên không ép tính lại style toàn trang trong sự kiện cuộn (scroll-perf reading: 50–90 ms/lần); ≤ 1 lần đọc/khung
+  var rd = 0, dir = function () { rd = 0; var y = w.scrollY || 0, dy = y - lastY; if (Math.abs(dy) < 8) return; setOff(dy > 0 && y > 80); lastY = y; };
+  w.addEventListener('scroll', function () { if (!rd) { rd = 1; requestAnimationFrame(function () { setTimeout(dir, 0); }); } }, { passive: true });
   b.addEventListener('focus', function () { cov = false; setOff(false); paint(); }); // phím Tab tới nút → luôn hiện
   // Đang gõ (bàn phím ảo che nửa màn hình) → ẩn, không đè ô nhập
   var typing = function (el) { return !!(el && el !== b && el.matches && el.matches('input:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit]),textarea,select,[contenteditable=""],[contenteditable=true]')); };
