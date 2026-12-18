@@ -2,13 +2,13 @@
 
 Tiêu chí & nguồn nghiên cứu: `docs/specs/learnability.md` · kế hoạch P0-H `docs/CONTENT-WORLD-PLAN.md` §5. Mỗi tiêu chí 0–100, "–" = không áp dụng cho loại bài.
 
-**Tổng: 94.9 / 100**
+**Tổng: 95 / 100**
 
 | Mảng | Đơn vị | Điểm | a | b | c | d | e | f | g | h | i | j | k | l |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Ngữ pháp | 148 | **97.8** | 99.8 | 100 | 99.9 | 97.8 | 100 | 99.3 | 93.9 | 100 | 98 | 100 | 100 | 74 |
 | Bài lộ trình | 5 | **100** | 100 | – | 100 | 100 | – | 100 | 100 | – | 100 | 100 | – | 100 |
-| Bộ từ | 121 | **85.1** | – | – | – | 96.7 | 86.9 | 88.6 | – | – | 98.9 | – | 15.8 | – |
+| Bộ từ | 121 | **85.5** | – | – | – | 96.7 | 88.4 | 88.6 | – | – | 98.9 | – | 15.8 | – |
 | Kỹ năng | 600 | **96.5** | 88 | – | 98.8 | 99.7 | 99.6 | 96.5 | 99.2 | – | 100 | 85.6 | – | 100 |
 
 a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận thức · d = i+1 (từ không vượt cấp) · e = Ví dụ + cặp ✗/✓ · f = Mã hoá kép (audio + hình) · g = Phản hồi "vì sao" · h = Xen kẽ luật cũ · i = Ngữ cảnh (câu gốc) · j = Đầu ra nói/viết · k = Mẹo nhớ · l = Thời lượng vừa vòng 30′
@@ -28,25 +28,25 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | 9 | Bộ từ | xw-body | B2 | 77.6 | mã hoá kép 66% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 10 | Bộ từ | xw-military | C1 | 78.1 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 11 | Bộ từ | bộ lẻ (< 10 từ) | C1 | 78.3 | mã hoá kép 69% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 20% |
-| 12 | Bộ từ | ngsl8 | B1 | 78.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 21% · ví dụ: thiếu collocation/đồng nghĩa |
-| 13 | Bộ từ | ngsl7 | B1 | 78.9 | mẹo nhớ cho từ dễ nhầm (gold "why"): 21% · ví dụ: thiếu collocation/đồng nghĩa |
-| 14 | Bộ từ | technology | C1 | 78.9 | mẹo nhớ cho từ dễ nhầm (gold "why"): 6% |
-| 15 | Bộ từ | ngsl4 | A2 | 79 | mẹo nhớ cho từ dễ nhầm (gold "why"): 37% · ví dụ: thiếu collocation/đồng nghĩa |
-| 16 | Bộ từ | xw-religion-history | C1 | 79 | mã hoá kép 66% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 17 | Bộ từ | xw-objects | B2 | 79 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 18 | Bộ từ | xw-nature | B2 | 79 | mã hoá kép 67% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 19 | Bộ từ | xw-time-place | B1 | 79.2 | mã hoá kép 65% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 14% |
-| 20 | Bộ từ | xw-people | B2 | 79.4 | mã hoá kép 65% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 6% |
-| 21 | Bộ từ | dom-hosp | B1 | 79.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 33% · ví dụ: thiếu collocation/đồng nghĩa |
-| 22 | Bộ từ | dom-edu | B2 | 79.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 6% · ví dụ: thiếu collocation/đồng nghĩa |
-| 23 | Bộ từ | education | C1 | 79.6 | mẹo nhớ cho từ dễ nhầm (gold "why"): 6% |
-| 24 | Bộ từ | ngsl9 | B2 | 79.8 | mẹo nhớ cho từ dễ nhầm (gold "why"): 27% · ví dụ: thiếu collocation/đồng nghĩa |
-| 25 | Bộ từ | food | B2 | 79.9 | mẹo nhớ cho từ dễ nhầm (gold "why"): 7% |
-| 26 | Bộ từ | government | C1 | 80.1 | mẹo nhớ cho từ dễ nhầm (gold "why"): 5% |
-| 27 | Bộ từ | dom-mkt | B2 | 80.2 | mẹo nhớ cho từ dễ nhầm (gold "why"): 11% · ví dụ: thiếu collocation/đồng nghĩa |
-| 28 | Bộ từ | ngsl1 | A1 | 80.3 | ví dụ: thiếu collocation/đồng nghĩa |
-| 29 | Bộ từ | ngsl6 | B1 | 80.4 | mẹo nhớ cho từ dễ nhầm (gold "why"): 32% · ví dụ: thiếu collocation/đồng nghĩa |
-| 30 | Kỹ năng | read:school-gardens | A2 | 80.5 | truy hồi: 5 câu hỏi (cần ≥ 8) · phản hồi: giải thích chưa cụ thể · đầu ra: chưa có nhiệm vụ tóm tắt/nói lại |
+| 12 | Bộ từ | technology | C1 | 78.9 | mẹo nhớ cho từ dễ nhầm (gold "why"): 6% |
+| 13 | Bộ từ | xw-religion-history | C1 | 79 | mã hoá kép 66% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 14 | Bộ từ | xw-objects | B2 | 79 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 15 | Bộ từ | xw-nature | B2 | 79 | mã hoá kép 67% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 16 | Bộ từ | xw-time-place | B1 | 79.2 | mã hoá kép 65% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 14% |
+| 17 | Bộ từ | xw-people | B2 | 79.4 | mã hoá kép 65% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 6% |
+| 18 | Bộ từ | dom-edu | B2 | 79.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 6% · ví dụ: thiếu collocation/đồng nghĩa |
+| 19 | Bộ từ | education | C1 | 79.6 | mẹo nhớ cho từ dễ nhầm (gold "why"): 6% |
+| 20 | Bộ từ | dom-hosp | B1 | 79.6 | mẹo nhớ cho từ dễ nhầm (gold "why"): 33% · ví dụ: thiếu collocation/đồng nghĩa |
+| 21 | Bộ từ | food | B2 | 79.9 | mẹo nhớ cho từ dễ nhầm (gold "why"): 7% |
+| 22 | Bộ từ | government | C1 | 80.1 | mẹo nhớ cho từ dễ nhầm (gold "why"): 5% |
+| 23 | Bộ từ | dom-mkt | B2 | 80.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 11% · ví dụ: thiếu collocation/đồng nghĩa |
+| 24 | Kỹ năng | read:school-gardens | A2 | 80.5 | truy hồi: 5 câu hỏi (cần ≥ 8) · phản hồi: giải thích chưa cụ thể · đầu ra: chưa có nhiệm vụ tóm tắt/nói lại |
+| 25 | Bộ từ | environment | B2 | 80.6 | mẹo nhớ cho từ dễ nhầm (gold "why"): 8% |
+| 26 | Bộ từ | ngsl8 | B1 | 80.8 | mẹo nhớ cho từ dễ nhầm (gold "why"): 21% · ví dụ: thiếu collocation/đồng nghĩa |
+| 27 | Bộ từ | office-interview | B1 | 80.8 | ví dụ: thiếu collocation/đồng nghĩa |
+| 28 | Kỹ năng | read:smart-cities | B2 | 81.2 | truy hồi: 5 câu hỏi (cần ≥ 8) · phản hồi: giải thích chưa cụ thể · đầu ra: chưa có nhiệm vụ tóm tắt/nói lại |
+| 29 | Bộ từ | dom-eng | B2 | 81.3 | mẹo nhớ cho từ dễ nhầm (gold "why"): 13% · ví dụ: thiếu collocation/đồng nghĩa |
+| 30 | Bộ từ | office-it | B1 | 81.4 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 
 ## Lỗi theo tiêu chí (số đơn vị < 60 điểm ở tiêu chí đó)
 
@@ -56,7 +56,7 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | b Lặp lại giãn cách | 0/148 | – | – | – |
 | c Tải nhận thức | 0/148 | 0/5 | – | 0/150 |
 | d i+1 (từ không vượt cấp) | 3/148 | 0/5 | 0/121 | 0/226 |
-| e Ví dụ + cặp ✗/✓ | 0/148 | – | 11/121 | 0/374 |
+| e Ví dụ + cặp ✗/✓ | 0/148 | – | 1/121 | 0/374 |
 | f Mã hoá kép (audio + hình) | 1/148 | 0/5 | 2/121 | 10/296 |
 | g Phản hồi "vì sao" | 0/148 | 0/5 | – | 0/530 |
 | h Xen kẽ luật cũ | 0/148 | – | – | – |
