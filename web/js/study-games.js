@@ -165,6 +165,6 @@
     };
     show();
   }
-    return { runMatch, runSpeak, runBlitz: (src, q) => window.PlayBlitz.run(H, src, q), runRhythm: src => window.PlayRhythm.run(H, src), runPicmatch: src => App.need('ppm').then(() => { if (window.PlayPicmatch) window.PlayPicmatch.run(H, src); }), runWordle: src => App.need('pwd').then(() => { if (window.PlayWordle) window.PlayWordle.run(H, src); }), runPiano: src => App.need('ppn').then(() => { if (window.PlayPiano) window.PlayPiano.run(H, src); }), runHive: src => App.need('phv').then(() => { if (window.PlayHive) window.PlayHive.run(H, src); }), runCrossword: src => App.need('pxw').then(() => { if (window.PlayCrossword) window.PlayCrossword.run(H, src); }) }; // ⏱️ 🥁 cpack/play-app/ (cùng gói pgames)
+    return { runMatch, runSpeak, runBlitz: (src, q) => window.PlayBlitz.run(H, src, q), runRhythm: src => window.PlayRhythm.run(H, src), runPicmatch: src => App.need('ppm').then(() => { if (window.PlayPicmatch) window.PlayPicmatch.run(H, src); }), runWordle: src => App.need('pwd').then(() => { if (window.PlayWordle) window.PlayWordle.run(H, src); }), runPiano: src => App.need('ppn').then(() => { if (window.PlayPiano) window.PlayPiano.run(H, src); }), runCrossword: src => App.need('pxw').then(() => { if (window.PlayCrossword) window.PlayCrossword.run(H, src); }) }; // ⏱️ 🥁 cpack/play-app/ (cùng gói pgames)
   };
 })();
