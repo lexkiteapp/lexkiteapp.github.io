@@ -26,7 +26,8 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install -q pillow==11.0.0 pillow-avif-plugin==1.4.6
       - name: Kho từ vựng
-        run: node scripts/build-lexicon.mjs --write
+        # extension/app không còn commit (13/12, #4065) → dựng add-on trước, nếu không build-lexicon ENOENT extension/app/cpack/lib (đỏ từ 14/12)
+        run: bash scripts/build-extension.sh >/dev/null && node scripts/build-lexicon.mjs --write
       # 05/12: kho từ lớn thêm sau 24/10 mà ánh xạ icon chưa sinh lại → tầng miễn phí 0 ảnh. Chỉ in mục mới, KHÔNG đăng (luật: soát tay trước khi commit ánh xạ)
       - name: Ánh xạ icon – mục mới
         if: env.MODE == 'map'

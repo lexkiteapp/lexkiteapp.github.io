@@ -53,7 +53,7 @@
   const fnv = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
   const XL = g.I18N && I18N.learnLang ? I18N.learnLang() : 'vi';
   let XT = null;
-  if (XL !== 'vi' && g.fetch) fetch((/^https?:/.test(location.protocol) ? '' : 'https://lexkite.com/') + 'i18n/explain/' + XL + '.json').then(r => (r.ok ? r.json() : null)).then(j => { XT = j; }).catch(() => {});
+  if (XL !== 'vi' && g.fetch) fetch((g.Capacitor && g.Capacitor.isNativePlatform && g.Capacitor.isNativePlatform() || !/^https?:/.test(location.protocol) ? 'https://lexkite.com/' : '') + 'i18n/explain/' + XL + '.json').then(r => (r.ok ? r.json() : null)).then(j => { XT = j; }).catch(() => {});
   const LETRE = /(→\s*|\(|[Đđ]áp án\s+|[Cc]họn\s+|[Pp]hương án\s+)([A-D])\b/g;
   const exT = (s, mv) => { if (!s) return ''; const x = XT && XT[fnv(s)]; if (x) return x.replace(/\{([A-D])\}/g, (m, l) => (mv ? mv(l) : l)); return mv ? s.replace(LETRE, (m, pre, l) => pre + mv(l)) : s; };
   const TF = { tfng: ['TRUE', 'FALSE', 'NOT GIVEN'], ynng: ['YES', 'NO', 'NOT GIVEN'] };
