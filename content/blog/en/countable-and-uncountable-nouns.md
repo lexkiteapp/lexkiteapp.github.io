@@ -256,3 +256,5 @@ Yes, many can, depending on meaning. Time is a mass idea in "I have no time", bu
 Use fewer with plural countable nouns (fewer mistakes) and less with uncountable nouns (less sugar). "Less" with countable nouns is common in speech, but fewer is the safer choice for exams and formal writing.
 
 Lexkite is not affiliated with IELTS or any exam provider.
+
+Related reading: [quantifiers: much, many, few, little and a lot of](/en/blog/quantifiers-much-many-few-little-a-lot-of/).

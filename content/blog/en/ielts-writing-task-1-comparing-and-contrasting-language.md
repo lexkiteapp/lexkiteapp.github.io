@@ -21,6 +21,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 94
+publishAt: 2027-02-20T19:17:00+05:30
 ---
 A chart rarely asks you to report every number one by one. The useful skill is comparing and contrasting language for IELTS Task 1: saying which figure is bigger, by how much, and which categories move in opposite directions. This article teaches that language with invented figures, so every example is a practice sentence rather than a real statistic.
 

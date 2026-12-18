@@ -116,3 +116,4 @@ Team lunches need language too: [restaurant English for ordering and paying](/en
 
 Waiting rooms and bank queues also use small talk; see [English phrases at the doctor](/en/blog/english-for-newcomers-doctor/) and [at the bank](/en/blog/english-for-newcomers-bank/).
 
+Related reading: [English vocabulary for feelings and emotions](/en/blog/english-vocabulary-for-feelings-and-emotions/) and [phrasal verbs for emotions and relationships](/en/blog/phrasal-verbs-for-emotions-and-relationships/).

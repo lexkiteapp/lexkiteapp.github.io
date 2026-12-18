@@ -21,6 +21,7 @@ shots: [
 diagrams: [
   {id: d1, type: compare, title: "Direct vs softened disagreement", cols: ["Sounds blunt", "Sounds polite"], rows: [["You are wrong", "I see your point, but I see it differently"], ["No, that is not true", "I am not sure I agree"]]}
 ]
+publishAt: 2027-01-03T20:21:00+05:30
 ---
 Knowing how to disagree politely in English means you can reject an idea without rejecting the person who said it. The basic pattern is simple: show that you have heard the other view, soften your own position, and then give a reason or another option. *I see your point, but I am not sure that would work here because the room is too small.* That sentence disagrees clearly, yet it leaves the conversation open.
 

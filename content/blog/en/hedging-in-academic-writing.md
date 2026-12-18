@@ -183,3 +183,5 @@ Light hedging helps in Part 3, where you discuss abstract topics: *I'd say…*, 
 ### How many hedges should one essay have?
 
 There is no fixed number. Check each claim instead: hedge generalisations, causes and predictions once; leave your thesis, facts and data unhedged.
+
+Related reading: [how to write a university personal statement in English](/en/blog/how-to-write-a-university-personal-statement-in-english/).

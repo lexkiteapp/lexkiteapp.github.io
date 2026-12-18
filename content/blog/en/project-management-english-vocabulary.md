@@ -241,3 +241,5 @@ Yes. "On track", "at risk" and "off track" are standard in professional emails a
 PMI publishes its Lexicon of Project Management Terms on pmi.org. Your company may also have its own glossary or methodology guide.
 
 Lexkite is an independent learning tool and is not affiliated with PMI. All example sentences in this article are original and written for practice.
+
+Related reading: [English for software stand-ups and code reviews](/en/blog/english-for-software-standups-and-code-reviews/).

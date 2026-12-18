@@ -175,3 +175,5 @@ In the foundation phase, one every three weeks is enough to track progress witho
 Usually the cause is the sound, not the vocabulary. Weak and linked forms such as *wanna*, *gonna* or *did you* said as one sound trip up almost everyone at first. Each first language adds its own blind spot: Spanish speakers tend to reduce final consonant clusters, so *asked* and *ask* blur together; Japanese speakers tend to insert vowels (*desk* becomes "desu-ku"), so they wait for syllables that are not there; Vietnamese speakers often leave final consonants unreleased, so endings are hard to hear in their own speech and in the audio.
 
 All of this matters in Parts 2 to 4, where an *-ed* or *-s* ending can be the whole difference between two answers. In Part 5 the same blind spot makes you skim past written endings, so check them on purpose. Train by replaying a clip with its script and then repeating it aloud.
+
+Related reading: [TOEIC Speaking and Writing test tips](/en/blog/toeic-speaking-and-writing-test-tips/).
