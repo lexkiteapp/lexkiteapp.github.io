@@ -17,6 +17,7 @@ shots: [
   {id: s1, route: '#/speaking', crop: main},
   {id: s2, route: '#/goal', crop: main}
 ]
+publishAt: 2027-01-11T09:41:00+05:30
 ---
 The safest way to handle ielts speaking part 1 topics is to answer directly, add one reason, and finish with a small personal detail, which usually means two to four sentences. These questions cover familiar areas such as home, work or study, free time, food and transport, so a clear answer about your real routine beats a polished paragraph that could belong to anyone.
 

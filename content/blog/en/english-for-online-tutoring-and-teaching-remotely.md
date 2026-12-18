@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 92
+publishAt: 2027-06-02T08:26:00+05:30
 ---
 English for online tutoring is mostly classroom language: the reliable phrases you use to open a lesson, set a goal, give instructions, check understanding, correct kindly, solve a technical problem and close with homework. Most of it sits at B1-B2 level; the challenge is having each chunk ready, softeners included, while your student waits.
 

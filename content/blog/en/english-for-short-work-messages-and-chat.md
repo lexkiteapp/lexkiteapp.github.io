@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/library', crop: main},
   {id: s2, route: '#/practice/learn', crop: main}
 ]
+publishAt: 2027-04-07T08:54:00+05:30
 ---
 Good English for short work messages and chat does three jobs: it says what you need, says when you need it, and still sounds friendly enough that a busy colleague wants to help. The pattern is simple: greet briefly, make one clear ask, name the deadline, and say thanks. It is easy enough for B1 learners and gives B2 writers control over tone.
 

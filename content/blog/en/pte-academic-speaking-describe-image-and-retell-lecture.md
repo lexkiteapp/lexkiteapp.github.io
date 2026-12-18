@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 90
+publishAt: 2027-06-20T09:28:00+05:30
 ---
 For pte describe image and retell lecture, the key habit is simple: decide the main point, say it early, then add a few well-chosen details in a steady voice. You do not need a memorised script for every chart or talk. You need a flexible structure, phrases you can adapt, and practice that keeps your mouth moving while your brain chooses the next idea.
 

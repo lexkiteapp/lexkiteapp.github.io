@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 93
+publishAt: 2027-05-25T12:13:00+05:30
 ---
 An invoice asks for payment, a receipt confirms that payment arrived, and *overdue* means the payment date has already passed. Those three ideas explain much of the English vocabulary for invoices and payment. The rest is mostly about being precise without sounding rude: naming the document, the amount, and the date clearly, then choosing soft verbs when you ask someone to act.
 
