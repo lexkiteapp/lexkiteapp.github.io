@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "pt",
+   "id": "θ",
+   "ipa": "/θ/",
+   "pairs": [
+    {
+     "a": "think",
+     "b": "sink",
+     "ipa_a": "/θɪŋk/",
+     "ipa_b": "/sɪŋk/"
+    },
+    {
+     "a": "three",
+     "b": "tree",
+     "ipa_a": "/θriː/",
+     "ipa_b": "/triː/"
+    },
+    {
+     "a": "mouth",
+     "b": "mouse",
+     "ipa_a": "/maʊθ/",
+     "ipa_b": "/maʊs/"
+    }
+   ],
+   "tip_l1": "Coloque a ponta da língua entre os dentes, sem vibrar a garganta, e sopre o ar pela fresta estreita.",
+   "loi_en": "Speakers often use t, s or f instead, so think may sound like tink or sink.",
+   "luyen_en": "I think three is enough."
+  },
+  {
+   "l1": "pt",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "then",
+     "b": "den",
+     "ipa_a": "/ðen/",
+     "ipa_b": "/den/"
+    },
+    {
+     "a": "breathe",
+     "b": "breed",
+     "ipa_a": "/briːð/",
+     "ipa_b": "/briːd/"
+    }
+   ],
+   "tip_l1": "Ponha a ponta da língua entre os dentes, vibre a garganta como em zumbi, e deixe o ar passar.",
+   "loi_en": "Speakers often use d or z instead, so they may sound like day in fast speech.",
+   "luyen_en": "They came here then left."
+  },
+  {
+   "l1": "pt",
+   "id": "h",
+   "ipa": "/h/",
+   "pairs": [
+    {
+     "a": "hat",
+     "b": "at",
+     "ipa_a": "/hæt/",
+     "ipa_b": "/æt/"
+    },
+    {
+     "a": "heat",
+     "b": "eat",
+     "ipa_a": "/hiːt/",
+     "ipa_b": "/iːt/"
+    },
+    {
+     "a": "hair",
+     "b": "air",
+     "ipa_a": "/heə/",
+     "ipa_b": "/eə/"
+    }
+   ],
+   "tip_l1": "Solte um sopro leve da garganta, com a boca já na posição da vogal seguinte, sem fechar a passagem.",
+   "loi_en": "Speakers may drop it or make it a strong throat sound, so hat can sound like at.",
+   "luyen_en": "His hat is over there."
+  },
+  {
+   "l1": "pt",
+   "id": "ɪ",
+   "ipa": "/ɪ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "sheep",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/ʃiːp/"
+    },
+    {
+     "a": "live",
+     "b": "leave",
+     "ipa_a": "/lɪv/",
+     "ipa_b": "/liːv/"
+    },
+    {
+     "a": "bit",
+     "b": "beat",
+     "ipa_a": "/bɪt/",
+     "ipa_b": "/biːt/"
+    }
+   ],
+   "tip_l1": "Relaxe a língua, deixe-a um pouco mais baixa e recuada, e faça um som bem curto, sem esticar os lábios.",
+   "loi_en": "Speakers often use a long tense ee sound, so ship sounds too much like sheep.",
+   "luyen_en": "The ship is quite big."
+  },
+  {
+   "l1": "pt",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "cat",
+     "b": "cut",
+     "ipa_a": "/kæt/",
+     "ipa_b": "/kʌt/"
+    },
+    {
+     "a": "bad",
+     "b": "bed",
+     "ipa_a": "/bæd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "man",
+     "b": "men",
+     "ipa_a": "/mæn/",
+     "ipa_b": "/men/"
+    }
+   ],
+   "tip_l1": "Abra bem a boca, baixe a língua e espalhe levemente os lábios; o som fica entre é e á, curto.",
+   "loi_en": "Speakers often use a sound closer to e, so bad may be heard as bed.",
+   "luyen_en": "The cat sat down quietly."
+  },
+  {
+   "l1": "pt",
+   "id": "ʌ",
+   "ipa": "/ʌ/",
+   "pairs": [
+    {
+     "a": "cup",
+     "b": "cap",
+     "ipa_a": "/kʌp/",
+     "ipa_b": "/kæp/"
+    },
+    {
+     "a": "luck",
+     "b": "lock",
+     "ipa_a": "/lʌk/",
+     "ipa_b": "/lɒk/"
+    },
+    {
+     "a": "run",
+     "b": "ran",
+     "ipa_a": "/rʌn/",
+     "ipa_b": "/ræn/"
+    }
+   ],
+   "tip_l1": "Relaxe a boca quase fechada, língua no centro e baixa, e solte um som curto e neutro, sem arredondar os lábios.",
+   "loi_en": "Speakers often use a fuller a or o sound, so cup may not sound short and relaxed.",
+   "luyen_en": "Put the cup down here."
+  },
+  {
+   "l1": "pt",
+   "id": "ʊ",
+   "ipa": "/ʊ/",
+   "pairs": [
+    {
+     "a": "full",
+     "b": "fool",
+     "ipa_a": "/fʊl/",
+     "ipa_b": "/fuːl/"
+    },
+    {
+     "a": "pull",
+     "b": "pool",
+     "ipa_a": "/pʊl/",
+     "ipa_b": "/puːl/"
+    },
+    {
+     "a": "wood",
+     "b": "word",
+     "ipa_a": "/wʊd/",
+     "ipa_b": "/wɜːd/"
+    }
+   ],
+   "tip_l1": "Arredonde só um pouco os lábios relaxados, recue a língua sem encostar, e faça um som curto e frouxo.",
+   "loi_en": "Speakers often use a long tense oo sound, so full sounds too much like fool.",
+   "luyen_en": "The glass is full now."
+  },
+  {
+   "l1": "pt",
+   "id": "ŋ",
+   "ipa": "/ŋ/",
+   "pairs": [
+    {
+     "a": "sing",
+     "b": "sin",
+     "ipa_a": "/sɪŋ/",
+     "ipa_b": "/sɪn/"
+    },
+    {
+     "a": "thing",
+     "b": "thin",
+     "ipa_a": "/θɪŋ/",
+     "ipa_b": "/θɪn/"
+    },
+    {
+     "a": "singer",
+     "b": "sinner",
+     "ipa_a": "/sɪŋə/",
+     "ipa_b": "/sɪnə/"
+    }
+   ],
+   "tip_l1": "Encoste o fundo da língua no céu da boca, deixe o ar sair pelo nariz e termine sem abrir a boca.",
+   "loi_en": "Speakers may add a hard g after it or nasalise the vowel, so sing sounds unclear.",
+   "luyen_en": "They sing very well together."
+  },
+  {
+   "l1": "pt",
+   "id": "r",
+   "ipa": "/r/",
+   "pairs": [
+    {
+     "a": "red",
+     "b": "head",
+     "ipa_a": "/red/",
+     "ipa_b": "/hed/"
+    },
+    {
+     "a": "right",
+     "b": "light",
+     "ipa_a": "/raɪt/",
+     "ipa_b": "/laɪt/"
+    },
+    {
+     "a": "grass",
+     "b": "glass",
+     "ipa_a": "/ɡrɑːs/",
+     "ipa_b": "/ɡlɑːs/"
+    }
+   ],
+   "tip_l1": "Recue a ponta da língua sem tocar o céu da boca, arredonde levemente os lábios e vibre a garganta.",
+   "loi_en": "Speakers may trill it, tap it or use a throat sound, so red sounds unlike English.",
+   "luyen_en": "The red car stopped here."
+  },
+  {
+   "l1": "pt",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "bird",
+     "b": "bed",
+     "ipa_a": "/bɜːd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "work",
+     "b": "walk",
+     "ipa_a": "/wɜːk/",
+     "ipa_b": "/wɔːk/"
+    },
+    {
+     "a": "first",
+     "b": "fast",
+     "ipa_a": "/fɜːst/",
+     "ipa_b": "/fɑːst/"
+    }
+   ],
+   "tip_l1": "Mantenha a língua relaxada no centro, lábios neutros sem arredondar, e alongue o som sem acrescentar erre no final.",
+   "loi_en": "Speakers may add an r sound or use a short e, so bird sounds less smooth.",
+   "luyen_en": "The bird flew away quickly."
+  }
+ ]
+}
