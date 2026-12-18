@@ -6,6 +6,11 @@
    "via": "loadExpand",
    "job": "chạy tay/CI khi cần tính lại (WN_DIR = WordNet 3.0 từ nltk_data)"
   },
+  "scripts/lexicon/syn-tier-apply.mjs": {
+   "what": "content/lexicon/overrides.json – ghi cột syn (đồng nghĩa phân cấp same|easier|harder) từ content/lexicon/syn-tier.json cho từ#loại chưa có syn (dòng kho gốc + mục mở rộng)",
+   "via": "loadAllPlus",
+   "job": "chạy tay một lần sau khi PR nghĩa/syn gộp (npm run lexicon:syn-tier-apply [--write])"
+  },
   "scripts/content-score.mjs": {
    "what": "content/pipeline/SCORE.md – điểm mảng Kho từ (đếm từ#loại kể cả mở rộng 20k, độ phủ trường, ảnh)",
    "via": "loadAllPlus",
