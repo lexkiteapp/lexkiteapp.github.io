@@ -760,7 +760,7 @@ const OPS = {
         const part = shas.slice(i, i + 50);
         for (const f of await all(db, `SELECT f.sha256, f.drive_id, f.file_id, f.size, f.want, d.status AS dst FROM drive_files f JOIN drives d ON d.id = f.drive_id WHERE f.status = 'ok' AND f.sha256 IN (${part.map(() => '?').join(',')})`, ...part)) {
           if (lost(f.dst)) continue; // bản trên Drive mất kết nối không tính
-          const h = out.have[f.sha256]; if (h) { h.copies++; h.drives.push(f.drive_id); } else out.have[f.sha256] = { drive_id: f.drive_id, file_id: f.file_id, size: f.size, copies: 1, want: f.want || 1, drives: [f.drive_id] };
+          const h = out.have[f.sha256]; if (h) { h.copies++; h.drives.push(f.drive_id); h.files.push({ drive_id: f.drive_id, file_id: f.file_id }); } else out.have[f.sha256] = { drive_id: f.drive_id, file_id: f.file_id, size: f.size, copies: 1, want: f.want || 1, drives: [f.drive_id], files: [{ drive_id: f.drive_id, file_id: f.file_id }] }; // files: bản sao HIỆN TẠI (rebalance đổi file_id → manifest footage cũ)
         }
       }
     }

@@ -34,9 +34,13 @@ console.log(`sổ Drive: ${paths.length} mục · ${problems.length} lỗi`);
 let seed = +arg(args, 'seed', Date.now() % 2147483647) || 1; const rnd = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
 const pick = paths.map(p => [rnd(), p]).sort((a, b) => a[0] - b[0]).slice(0, Math.min(SAMPLE, paths.length)).map(x => x[1]);
 const tmp = fs.mkdtempSync(path.join(process.env.RUNNER_TEMP || os.tmpdir(), 'fv-')); let checked = 0, bytes = 0;
+// 18/12: rebalance (functions/api/drive.js) chép bản sao sang Drive khác → file_id MỚI, bản cũ vào thùng rác; manifest giữ file_id cũ → render_link 404 dù sổ đủ 2/2.
+// Tải theo bản sao HIỆN TẠI trong sổ (list.have[sha].files); manifest lệch chỉ ghi chú (sổ Drive là nguồn sự thật cho vị trí bản sao).
+let moved = 0;
 outer: for (const p of pick) {
-  const e = m.files[p];
-  for (const c of e.copies || []) {
+  const e = m.files[p], cur = (have[e.sha256] || {}).files, copies = cur && cur.length ? cur.map(x => ({ driveId: x.drive_id, fileId: x.file_id })) : e.copies || [];
+  if (cur && cur.length && (e.copies || []).some(c => !cur.some(x => x.file_id === c.fileId))) moved++;
+  for (const c of copies) {
     const dest = path.join(tmp, 'x'); 
     try { const r = await downloadCopy(c.fileId, dest); bytes += r.size; checked++; if (r.sha256 !== e.sha256) bad(p, `bản sao Drive ${c.driveId} sai sha256`); else if (r.size !== e.size) bad(p, `bản sao Drive ${c.driveId} sai dung lượng`); }
     catch (er) { if (/quota-guard|d1-budget/.test(String(er.code))) { console.log('⏸ cầu dao D1 (429): dừng lấy mẫu'); break outer; } bad(p, `không tải được bản sao Drive ${c.driveId}: ${er.message}`); }
@@ -45,7 +49,7 @@ outer: for (const p of pick) {
   }
 }
 fs.rmSync(tmp, { recursive: true, force: true });
-const msg = `footage-verify: ${paths.length} mục sổ · mẫu ${pick.length} mục / ${checked} bản sao tải về (${(bytes / 1e6).toFixed(0)} MB) · ${problems.length} lỗi`;
+const msg = `footage-verify: ${paths.length} mục sổ · mẫu ${pick.length} mục / ${checked} bản sao tải về (${(bytes / 1e6).toFixed(0)} MB) · ${problems.length} lỗi${moved ? ` · ${moved} mục manifest giữ file_id cũ (đã rebalance) – kiểm theo sổ` : ''}`;
 console.log(msg);
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### ${msg}\n${problems.slice(0, 30).map(x => '- ' + x).join('\n')}\n`);
 if (ALERT) { try { await driveApi('footage_alert', problems.length ? { ok: false, n: problems.length, msg: problems[0] } : { ok: true }); console.log(problems.length ? 'đã đặt cảnh báo Quản trị' : 'đã gỡ cảnh báo Quản trị'); } catch (e) { console.error('⚠ footage_alert: ' + e.message); } }
