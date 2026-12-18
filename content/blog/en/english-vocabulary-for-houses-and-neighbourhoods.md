@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 91
+publishAt: 2027-04-27T21:06:00+05:30
 ---
 Good **english vocabulary for home and neighbourhood** lets you answer everyday questions with more than a room name and a smile. You can say what kind of place you live in, who you share it with, what is nearby, and what you like about the area. Most words are A2, yet the phrases around them can sound natural at B1 and B2 when you learn them as complete chunks.
 

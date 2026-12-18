@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 92
+publishAt: 2027-05-13T21:26:00+05:30
 ---
 The quantifiers *much*, *many*, *few*, *little*, *a lot of* all answer one question: how much, or how many? The short answer is that English splits quantities in two. Use *many*, *few* and *a few* with countable plural nouns (*many chairs*), *much*, *little* and *a little* with uncountable nouns (*much time*), and *a lot of* with both. One extra twist matters: *few* and *little* sound negative, while *a few* and *a little* sound positive.
 

@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 91
+publishAt: 2027-05-23T09:57:00+05:30
 ---
 English for immigration forms and official documents is mostly short labels, instructions and set phrases, not full sentences. *Surname* means your family name, *date of birth* means the day you were born, and a *declaration* is the statement you sign to say your answers are true. Learn these chunks as fixed vocabulary, and always follow the official guidance issued with your own form.
 

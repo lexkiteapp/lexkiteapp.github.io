@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 93
+publishAt: 2027-03-22T08:00:00+05:30
 ---
 The most useful way to learn TOEIC vocabulary for travel and shopping is to group words by the job they do: booking, arriving, paying, and fixing a problem. Recognising *refund* is only the first step, because real sentences need its partners — *ask for a refund*, *a full refund*, *refund policy*. Below, each key word comes with its natural collocations and the near-synonym learners most often confuse it with.
 

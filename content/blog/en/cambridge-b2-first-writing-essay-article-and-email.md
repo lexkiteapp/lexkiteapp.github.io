@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 90
+publishAt: 2027-05-19T19:45:00+05:30
 ---
 Cambridge B2 first writing tests whether you can shape a text for a reader, not just produce correct sentences. An essay argues a position, an article holds a reader's interest, an email answers a person, a report organises findings for someone who needs to act, and a review describes and judges. If you plan the purpose, paragraphs and register before you write, the language choices become much easier.
 
