@@ -263,7 +263,7 @@
 "Flashcard FSRS như Anki":"Kartu flash FSRS, seperti Anki",
 "Ghi chú":"Catatan",
 "Ghi âm, nghe lại, xem phân tích từ vựng":"Rekam, putar ulang, dan lihat analisis kosakata",
-"Ghép 7 chữ thành từ của bạn – tìm càng nhiều càng lên hạng":"Susun kosakatamu dari 7 huruf – makin banyak, makin tinggi peringkatnya",
+"Ghép 7 chữ thành từ của bạn":"Susun kosakatamu dari 7 huruf – makin banyak, makin tinggi peringkatnya",
 "Ghép thẻ":"Cocokkan",
 "Ghép thẻ dưới 25 giây":"Selesaikan Cocokkan dalam waktu kurang dari 25 detik",
 "Ghép tranh":"Cocokkan gambar",

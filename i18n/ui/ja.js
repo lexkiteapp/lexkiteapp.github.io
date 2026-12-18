@@ -263,7 +263,7 @@
 "Flashcard FSRS như Anki":"FSRS フラッシュカード (Anki など)",
 "Ghi chú":"メモ",
 "Ghi âm, nghe lại, xem phân tích từ vựng":"語彙分析を記録、再生、確認できます",
-"Ghép 7 chữ thành từ của bạn – tìm càng nhiều càng lên hạng":"7文字で自分の単語を作ろう。多く見つけるほどランクアップ",
+"Ghép 7 chữ thành từ của bạn":"7文字で自分の単語を作ろう。多く見つけるほどランクアップ",
 "Ghép thẻ":"マッチング",
 "Ghép thẻ dưới 25 giây":"25 秒以内に試合を終了する",
 "Ghép tranh":"絵合わせ",

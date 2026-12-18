@@ -137,5 +137,5 @@
 "Đàn trọng âm": "Stress piano",
 "Chơi giai điệu của câu: từ nhấn cao, từ yếu thấp": "Play the sentence melody: stressed words high, weak words low",
 "Tổ ong chữ": "Word hive",
-"Ghép 7 chữ thành từ của bạn – tìm càng nhiều càng lên hạng": "Make your words from 7 letters – the more you find, the higher your rank",
+"Ghép 7 chữ thành từ của bạn": "Make your words from 7 letters – the more you find, the higher your rank",
 }); })(typeof self !== 'undefined' ? self : this);

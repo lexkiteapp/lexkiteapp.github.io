@@ -263,7 +263,7 @@
 "Flashcard FSRS như Anki":"Flashcards FSRS, como Anki",
 "Ghi chú":"Nota",
 "Ghi âm, nghe lại, xem phân tích từ vựng":"Grave, reproduza e veja uma análise de vocabulário",
-"Ghép 7 chữ thành từ của bạn – tìm càng nhiều càng lên hạng":"Forme suas palavras com 7 letras: quanto mais achar, maior o seu nível",
+"Ghép 7 chữ thành từ của bạn":"Forme suas palavras com 7 letras: quanto mais achar, maior o seu nível",
 "Ghép thẻ":"Combinar",
 "Ghép thẻ dưới 25 giây":"Termine a partida em menos de 25 segundos",
 "Ghép tranh":"Combinar imagens",

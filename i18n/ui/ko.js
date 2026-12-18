@@ -263,7 +263,7 @@
 "Flashcard FSRS như Anki":"Anki와 같은 FSRS 플래시카드",
 "Ghi chú":"메모",
 "Ghi âm, nghe lại, xem phân tích từ vựng":"녹음, 재생 및 어휘 분석 보기",
-"Ghép 7 chữ thành từ của bạn – tìm càng nhiều càng lên hạng":"7개의 글자로 내 단어를 만드세요. 많이 찾을수록 등급이 올라가요",
+"Ghép 7 chữ thành từ của bạn":"7개의 글자로 내 단어를 만드세요. 많이 찾을수록 등급이 올라가요",
 "Ghép thẻ":"짝 맞추기",
 "Ghép thẻ dưới 25 giây":"25초 안에 짝 맞추기 완료하기",
 "Ghép tranh":"그림 맞추기",

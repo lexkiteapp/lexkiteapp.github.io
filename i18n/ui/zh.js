@@ -263,7 +263,7 @@
 "Flashcard FSRS như Anki":"FSRS 抽认卡，例如 Anki",
 "Ghi chú":"笔记",
 "Ghi âm, nghe lại, xem phân tích từ vựng":"记录、回放并查看词汇分析",
-"Ghép 7 chữ thành từ của bạn – tìm càng nhiều càng lên hạng":"用 7 个字母拼出你学过的词——找得越多，等级越高",
+"Ghép 7 chữ thành từ của bạn":"用 7 个字母拼出你学过的词——找得越多，等级越高",
 "Ghép thẻ":"配对",
 "Ghép thẻ dưới 25 giây":"25 秒内完成配对",
 "Ghép tranh":"图片配对",

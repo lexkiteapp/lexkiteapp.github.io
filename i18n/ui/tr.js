@@ -263,7 +263,7 @@
 "Flashcard FSRS như Anki":"Anki gibi FSRS bilgi kartları",
 "Ghi chú":"Not",
 "Ghi âm, nghe lại, xem phân tích từ vựng":"Kelime analizini kaydedin, oynatın ve görün",
-"Ghép 7 chữ thành từ của bạn – tìm càng nhiều càng lên hạng":"7 harften kendi kelimelerini yap – ne kadar çok bulursan o kadar yükselirsin",
+"Ghép 7 chữ thành từ của bạn":"7 harften kendi kelimelerini yap – ne kadar çok bulursan o kadar yükselirsin",
 "Ghép thẻ":"Eşleştir",
 "Ghép thẻ dưới 25 giây":"Maçı 25 saniyeden kısa sürede bitirin",
 "Ghép tranh":"Resim eşleştirme",
