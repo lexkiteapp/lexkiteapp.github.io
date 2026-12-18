@@ -174,3 +174,5 @@ A reliable core is enough: *rise, fall, increase, decrease, grow, decline, drop,
 ### Is "went up" acceptable in IELTS Writing?
 
 It is grammatical but informal beside *rose* or *increased*. Prefer the formal verbs in an academic report; save *go up* and *go down* for speaking.
+
+Related reading: [English vocabulary for investing and the stock market](/en/blog/investment-and-stock-market-english-vocabulary/).

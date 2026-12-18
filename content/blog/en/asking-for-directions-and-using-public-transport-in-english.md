@@ -220,3 +220,5 @@ It means leaving one train or bus and getting on another to complete your journe
 Ask the person next to you, *Sorry, what did they say?*, or ask a staff member. Station screens and the operator's app often show the same information in writing.
 
 Related reading: [English vocabulary for houses and neighbourhoods](/en/blog/english-vocabulary-for-houses-and-neighbourhoods/).
+
+More reading: [prepositions of place and movement](/en/blog/prepositions-of-place-and-movement-over-under-across/).
