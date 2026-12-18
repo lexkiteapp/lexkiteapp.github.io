@@ -1,0 +1,7793 @@
+{
+ "v": 1,
+ "tl": "de",
+ "status": "cho-dich",
+ "note": "Từ Muse (đợt 11/12), chờ CI điền gl 15 ngôn ngữ + IPA/pinyin (espeak-ng) rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "Sprache",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Sprachen",
+   "ipa": "ʃpʁaːxə",
+   "emoji": "🗣️",
+   "level": "A1",
+   "gl": {
+    "en": "language",
+    "vi": "ngôn ngữ, tiếng"
+   },
+   "ex": {
+    "de": "Deutsch ist eine schöne Sprache.",
+    "en": "German is a beautiful language.",
+    "vi": "Tiếng Đức là một ngôn ngữ đẹp."
+   }
+  },
+  {
+   "word": "Farbe",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Farben",
+   "ipa": "faʁbə",
+   "emoji": "🎨",
+   "level": "A1",
+   "gl": {
+    "en": "color",
+    "vi": "màu sắc"
+   },
+   "ex": {
+    "de": "Welche Farbe magst du?",
+    "en": "Which color do you like?",
+    "vi": "Bạn thích màu nào?"
+   }
+  },
+  {
+   "word": "wohnen",
+   "pos": "v",
+   "ipa": "voːnən",
+   "emoji": "🏠",
+   "level": "A1",
+   "verb": {
+    "praes3": "wohnt",
+    "perfekt": "hat gewohnt"
+   },
+   "gl": {
+    "en": "to live, reside",
+    "vi": "sống, cư trú"
+   },
+   "ex": {
+    "de": "Wo wohnst du?",
+    "en": "Where do you live?",
+    "vi": "Bạn sống ở đâu?"
+   }
+  },
+  {
+   "word": "kennen",
+   "pos": "v",
+   "ipa": "kɛnən",
+   "level": "A1",
+   "verb": {
+    "praes3": "kennt",
+    "perfekt": "hat gekannt"
+   },
+   "gl": {
+    "en": "to know someone",
+    "vi": "quen biết, biết"
+   },
+   "ex": {
+    "de": "Kennst du Ama schon?",
+    "en": "Do you know Ama yet?",
+    "vi": "Bạn đã quen Ama chưa?"
+   }
+  },
+  {
+   "word": "grüßen",
+   "pos": "v",
+   "ipa": "ɡʁyːsn̩",
+   "emoji": "👋",
+   "level": "A1",
+   "verb": {
+    "praes3": "grüßt",
+    "perfekt": "hat gegrüßt"
+   },
+   "gl": {
+    "en": "to greet",
+    "vi": "chào hỏi"
+   },
+   "ex": {
+    "de": "James grüßt Ama am Morgen.",
+    "en": "James greets Ama in the morning.",
+    "vi": "James chào Ama vào buổi sáng."
+   }
+  },
+  {
+   "word": "danken",
+   "pos": "v",
+   "ipa": "daŋkn̩",
+   "emoji": "🙏",
+   "level": "A1",
+   "verb": {
+    "praes3": "dankt",
+    "perfekt": "hat gedankt"
+   },
+   "gl": {
+    "en": "to thank",
+    "vi": "cảm ơn"
+   },
+   "ex": {
+    "de": "Ich danke dir für deine Hilfe.",
+    "en": "I thank you for your help.",
+    "vi": "Tôi cảm ơn bạn vì sự giúp đỡ của bạn."
+   }
+  },
+  {
+   "word": "fünf",
+   "pos": "num",
+   "ipa": "fʏnf",
+   "level": "A1",
+   "gl": {
+    "en": "five",
+    "vi": "số năm"
+   },
+   "ex": {
+    "de": "Fünf Minuten sind kurz.",
+    "en": "Five minutes are short.",
+    "vi": "Năm phút thì ngắn."
+   }
+  },
+  {
+   "word": "Woche",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Wochen",
+   "ipa": "vɔxə",
+   "emoji": "📅",
+   "level": "A1",
+   "gl": {
+    "en": "week",
+    "vi": "tuần"
+   },
+   "ex": {
+    "de": "Eine Woche hat sieben Tage.",
+    "en": "A week has seven days.",
+    "vi": "Một tuần có bảy ngày."
+   }
+  },
+  {
+   "word": "Abend",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Abende",
+   "ipa": "aːbn̩t",
+   "emoji": "🌇",
+   "level": "A1",
+   "gl": {
+    "en": "evening",
+    "vi": "buổi chiều tối"
+   },
+   "ex": {
+    "de": "Am Abend bin ich zu Hause.",
+    "en": "In the evening I am at home.",
+    "vi": "Vào buổi tối tôi ở nhà."
+   }
+  },
+  {
+   "word": "Montag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Montage",
+   "ipa": "moːntaːk",
+   "level": "A1",
+   "gl": {
+    "en": "monday",
+    "vi": "thứ hai"
+   },
+   "ex": {
+    "de": "Am Montag beginnt die Woche.",
+    "en": "The week begins on Monday.",
+    "vi": "Tuần bắt đầu vào thứ hai."
+   }
+  },
+  {
+   "word": "Freitag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Freitage",
+   "ipa": "fʁaɪtaːk",
+   "level": "A1",
+   "gl": {
+    "en": "friday",
+    "vi": "thứ sáu"
+   },
+   "ex": {
+    "de": "Am Freitag habe ich frei.",
+    "en": "I am off on Friday.",
+    "vi": "Thứ sáu tôi được nghỉ."
+   }
+  },
+  {
+   "word": "Samstag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Samstage",
+   "ipa": "zamstaːk",
+   "level": "A1",
+   "gl": {
+    "en": "saturday",
+    "vi": "thứ bảy"
+   },
+   "ex": {
+    "de": "Am Samstag schlafe ich lange.",
+    "en": "On Saturday I sleep long.",
+    "vi": "Thứ bảy tôi ngủ lâu."
+   }
+  },
+  {
+   "word": "Sonntag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Sonntage",
+   "ipa": "zɔntaːk",
+   "level": "A1",
+   "gl": {
+    "en": "sunday",
+    "vi": "chủ nhật"
+   },
+   "ex": {
+    "de": "Am Sonntag bleibt die Familie zu Hause.",
+    "en": "On Sunday the family stays at home.",
+    "vi": "Chủ nhật gia đình ở nhà."
+   }
+  },
+  {
+   "word": "blau",
+   "pos": "adj",
+   "ipa": "blaʊ",
+   "emoji": "🔵",
+   "level": "A1",
+   "gl": {
+    "en": "blue",
+    "vi": "xanh dương"
+   },
+   "ex": {
+    "de": "Das Meer ist blau und ruhig.",
+    "en": "The sea is blue and calm.",
+    "vi": "Biển xanh dương và yên bình."
+   }
+  },
+  {
+   "word": "grün",
+   "pos": "adj",
+   "ipa": "ɡʁyːn",
+   "emoji": "🟢",
+   "level": "A1",
+   "gl": {
+    "en": "green",
+    "vi": "xanh lá"
+   },
+   "ex": {
+    "de": "Die Blätter sind im Frühling grün.",
+    "en": "The leaves are green in spring.",
+    "vi": "Lá xanh vào mùa xuân."
+   }
+  },
+  {
+   "word": "gelb",
+   "pos": "adj",
+   "ipa": "ɡɛlp",
+   "emoji": "🟡",
+   "level": "A1",
+   "gl": {
+    "en": "yellow",
+    "vi": "vàng"
+   },
+   "ex": {
+    "de": "Eine Banane ist gelb und süß.",
+    "en": "A banana is yellow and sweet.",
+    "vi": "Quả chuối màu vàng và ngọt."
+   }
+  },
+  {
+   "word": "schwarz",
+   "pos": "adj",
+   "ipa": "ʃvaʁts",
+   "emoji": "⚫",
+   "level": "A1",
+   "gl": {
+    "en": "black",
+    "vi": "đen"
+   },
+   "ex": {
+    "de": "Die Nacht ist schwarz und still.",
+    "en": "The night is black and quiet.",
+    "vi": "Đêm đen và yên tĩnh."
+   }
+  },
+  {
+   "word": "braun",
+   "pos": "adj",
+   "ipa": "bʁaʊn",
+   "emoji": "🟤",
+   "level": "A1",
+   "gl": {
+    "en": "brown",
+    "vi": "nâu"
+   },
+   "ex": {
+    "de": "Emma hat braune Haare.",
+    "en": "Emma has brown hair.",
+    "vi": "Emma có mái tóc nâu."
+   }
+  },
+  {
+   "word": "grau",
+   "pos": "adj",
+   "ipa": "ɡʁaʊ",
+   "emoji": "🩶",
+   "level": "A1",
+   "gl": {
+    "en": "gray",
+    "vi": "xám"
+   },
+   "ex": {
+    "de": "Wolken sind oft grau.",
+    "en": "Clouds are often gray.",
+    "vi": "Mây thường có màu xám."
+   }
+  },
+  {
+   "word": "rosa",
+   "pos": "adj",
+   "ipa": "ʁoːza",
+   "emoji": "🩷",
+   "level": "A1",
+   "gl": {
+    "en": "pink",
+    "vi": "hồng"
+   },
+   "ex": {
+    "de": "Ama trägt ein rosa Kleid.",
+    "en": "Ama is wearing a pink dress.",
+    "vi": "Ama mặc một chiếc váy hồng."
+   }
+  },
+  {
+   "word": "bunt",
+   "pos": "adj",
+   "ipa": "bʊnt",
+   "emoji": "🎨",
+   "level": "A1",
+   "gl": {
+    "en": "colourful",
+    "vi": "nhiều màu sắc"
+   },
+   "ex": {
+    "de": "Das Bild ist bunt und schön.",
+    "en": "The picture is colourful and beautiful.",
+    "vi": "Bức tranh nhiều màu và đẹp."
+   }
+  },
+  {
+   "word": "lila",
+   "pos": "adj",
+   "ipa": "liːla",
+   "emoji": "🟣",
+   "level": "A1",
+   "gl": {
+    "en": "purple",
+    "vi": "tím"
+   },
+   "ex": {
+    "de": "Die Blumen sind lila im Garten.",
+    "en": "The flowers in the garden are purple.",
+    "vi": "Hoa trong vườn màu tím."
+   }
+  },
+  {
+   "word": "Schwester",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Schwestern",
+   "ipa": "ʃvɛstɐ",
+   "emoji": "👭",
+   "level": "A1",
+   "gl": {
+    "en": "sister",
+    "vi": "chị/em gái"
+   },
+   "ex": {
+    "de": "Meine Schwester ist noch jung.",
+    "en": "My sister is still young.",
+    "vi": "Em gái tôi còn trẻ."
+   }
+  },
+  {
+   "word": "Sohn",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Söhne",
+   "ipa": "zoːn",
+   "emoji": "👦",
+   "level": "A1",
+   "gl": {
+    "en": "son",
+    "vi": "cậu con trai"
+   },
+   "ex": {
+    "de": "Der Sohn von James heißt Carlos.",
+    "en": "James's son is called Carlos.",
+    "vi": "Con trai của James tên là Carlos."
+   }
+  },
+  {
+   "word": "Freundin",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Freundinnen",
+   "ipa": "fʁɔɪndɪn",
+   "emoji": "👩",
+   "level": "A1",
+   "gl": {
+    "en": "female friend, girlfriend",
+    "vi": "bạn gái"
+   },
+   "ex": {
+    "de": "Meine Freundin Emma kommt am Abend.",
+    "en": "My friend Emma is coming in the evening.",
+    "vi": "Bạn Emma của tôi đến vào buổi tối."
+   }
+  },
+  {
+   "word": "Großmutter",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Großmütter",
+   "ipa": "ɡʁoːsmʊtɐ",
+   "emoji": "👵",
+   "level": "A1",
+   "gl": {
+    "en": "grandmother",
+    "vi": "bà"
+   },
+   "ex": {
+    "de": "Meine Großmutter erzählt gern Geschichten.",
+    "en": "My grandmother likes telling stories.",
+    "vi": "Bà tôi thích kể chuyện."
+   }
+  },
+  {
+   "word": "Großvater",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Großväter",
+   "ipa": "ɡʁoːsfaːtɐ",
+   "emoji": "👴",
+   "level": "A1",
+   "gl": {
+    "en": "grandfather",
+    "vi": "ông"
+   },
+   "ex": {
+    "de": "Mein Großvater sitzt im Garten.",
+    "en": "My grandfather is sitting in the garden.",
+    "vi": "Ông tôi đang ngồi trong vườn."
+   }
+  },
+  {
+   "word": "Nachbar",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Nachbarn",
+   "ipa": "naxbaːɐ",
+   "emoji": "🏡",
+   "level": "A1",
+   "gl": {
+    "en": "neighbor",
+    "vi": "người hàng xóm"
+   },
+   "ex": {
+    "de": "Unser Nachbar ist sehr nett.",
+    "en": "Our neighbor is very nice.",
+    "vi": "Hàng xóm của chúng tôi rất tốt bụng."
+   }
+  },
+  {
+   "word": "Besuch",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Besuche",
+   "ipa": "bəzuːx",
+   "emoji": "👋",
+   "level": "A1",
+   "gl": {
+    "en": "visit, visitors",
+    "vi": "chuyến thăm, khách"
+   },
+   "ex": {
+    "de": "Am Abend haben wir Besuch.",
+    "en": "We have visitors in the evening.",
+    "vi": "Buổi tối chúng tôi có khách đến thăm."
+   }
+  },
+  {
+   "word": "Fenster",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Fenster",
+   "ipa": "fɛnstɐ",
+   "emoji": "🪟",
+   "level": "A1",
+   "gl": {
+    "en": "window",
+    "vi": "cửa sổ"
+   },
+   "ex": {
+    "de": "Durch das Fenster kommt frische Luft.",
+    "en": "Fresh air comes through the window.",
+    "vi": "Không khí trong lành vào qua cửa sổ."
+   }
+  },
+  {
+   "word": "Bett",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Betten",
+   "ipa": "bɛt",
+   "emoji": "🛏️",
+   "level": "A1",
+   "gl": {
+    "en": "bed",
+    "vi": "giường"
+   },
+   "ex": {
+    "de": "Ich gehe jetzt ins Bett.",
+    "en": "I am going to bed now.",
+    "vi": "Bây giờ tôi đi ngủ."
+   }
+  },
+  {
+   "word": "Stuhl",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Stühle",
+   "ipa": "ʃtuːl",
+   "emoji": "🪑",
+   "level": "A1",
+   "gl": {
+    "en": "chair",
+    "vi": "ghế"
+   },
+   "ex": {
+    "de": "Ein Stuhl steht am Fenster.",
+    "en": "A chair is by the window.",
+    "vi": "Một chiếc ghế ở cạnh cửa sổ."
+   }
+  },
+  {
+   "word": "Lampe",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Lampen",
+   "ipa": "lampə",
+   "emoji": "💡",
+   "level": "A1",
+   "gl": {
+    "en": "lamp",
+    "vi": "đèn"
+   },
+   "ex": {
+    "de": "Die Lampe ist neu und hell.",
+    "en": "The lamp is new and bright.",
+    "vi": "Chiếc đèn mới và sáng."
+   }
+  },
+  {
+   "word": "Garten",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Gärten",
+   "ipa": "ɡaʁtn̩",
+   "emoji": "🌻",
+   "level": "A1",
+   "gl": {
+    "en": "garden",
+    "vi": "vườn"
+   },
+   "ex": {
+    "de": "Der Garten hat viele Blumen.",
+    "en": "The garden has many flowers.",
+    "vi": "Khu vườn có nhiều hoa."
+   }
+  },
+  {
+   "word": "Bad",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Bäder",
+   "ipa": "baːt",
+   "emoji": "🛁",
+   "level": "A1",
+   "gl": {
+    "en": "bathroom, bath",
+    "vi": "phòng tắm"
+   },
+   "ex": {
+    "de": "Im Bad ist eine Dusche.",
+    "en": "There is a shower in the bathroom.",
+    "vi": "Trong phòng tắm có một vòi sen."
+   }
+  },
+  {
+   "word": "Schrank",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Schränke",
+   "ipa": "ʃʁaŋk",
+   "emoji": "🗄️",
+   "level": "A1",
+   "gl": {
+    "en": "cupboard, wardrobe",
+    "vi": "tủ"
+   },
+   "ex": {
+    "de": "Der Schrank steht im Schlafzimmer.",
+    "en": "The wardrobe is in the bedroom.",
+    "vi": "Chiếc tủ ở trong phòng ngủ."
+   }
+  },
+  {
+   "word": "Sofa",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Sofas",
+   "ipa": "zoːfa",
+   "emoji": "🛋️",
+   "level": "A1",
+   "gl": {
+    "en": "sofa, couch",
+    "vi": "ghế sô-pha"
+   },
+   "ex": {
+    "de": "Wir sitzen zusammen auf dem Sofa.",
+    "en": "We are sitting together on the sofa.",
+    "vi": "Chúng tôi ngồi cùng nhau trên ghế sô-pha."
+   }
+  },
+  {
+   "word": "Teppich",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Teppiche",
+   "ipa": "tɛpɪç",
+   "level": "A1",
+   "gl": {
+    "en": "carpet, rug",
+    "vi": "thảm"
+   },
+   "ex": {
+    "de": "Der Teppich ist weich und warm.",
+    "en": "The carpet is soft and warm.",
+    "vi": "Tấm thảm mềm và ấm."
+   }
+  },
+  {
+   "word": "Wand",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Wände",
+   "ipa": "vant",
+   "emoji": "🧱",
+   "level": "A1",
+   "gl": {
+    "en": "wall",
+    "vi": "tường"
+   },
+   "ex": {
+    "de": "An der Wand hängt ein Bild.",
+    "en": "A picture hangs on the wall.",
+    "vi": "Một bức tranh treo trên tường."
+   }
+  },
+  {
+   "word": "öffnen",
+   "pos": "v",
+   "ipa": "œfnən",
+   "emoji": "🔓",
+   "level": "A1",
+   "verb": {
+    "praes3": "öffnet",
+    "perfekt": "hat geöffnet"
+   },
+   "gl": {
+    "en": "to open",
+    "vi": "mở"
+   },
+   "ex": {
+    "de": "Carlos öffnet das Fenster.",
+    "en": "Carlos opens the window.",
+    "vi": "Carlos mở cửa sổ."
+   }
+  },
+  {
+   "word": "schließen",
+   "pos": "v",
+   "ipa": "ʃliːsn̩",
+   "emoji": "🔒",
+   "level": "A1",
+   "verb": {
+    "praes3": "schließt",
+    "perfekt": "hat geschlossen"
+   },
+   "gl": {
+    "en": "to close",
+    "vi": "đóng"
+   },
+   "ex": {
+    "de": "James schließt die Tür leise.",
+    "en": "James closes the door quietly.",
+    "vi": "James đóng cửa nhẹ nhàng."
+   }
+  },
+  {
+   "word": "putzen",
+   "pos": "v",
+   "ipa": "pʊtsn̩",
+   "emoji": "🧽",
+   "level": "A1",
+   "verb": {
+    "praes3": "putzt",
+    "perfekt": "hat geputzt"
+   },
+   "gl": {
+    "en": "to clean",
+    "vi": "lau dọn"
+   },
+   "ex": {
+    "de": "Wir putzen die Wohnung zusammen.",
+    "en": "We clean the apartment together.",
+    "vi": "Chúng tôi cùng nhau dọn dẹp căn hộ."
+   }
+  },
+  {
+   "word": "aufräumen",
+   "pos": "v",
+   "ipa": "aʊfʁɔɪmən",
+   "emoji": "🧹",
+   "level": "A1",
+   "verb": {
+    "praes3": "räumt auf",
+    "perfekt": "hat aufgeräumt"
+   },
+   "gl": {
+    "en": "to tidy up",
+    "vi": "dọn dẹp"
+   },
+   "ex": {
+    "de": "Carlos räumt sein Zimmer auf.",
+    "en": "Carlos is tidying his room.",
+    "vi": "Carlos đang dọn dẹp phòng của anh ấy."
+   }
+  },
+  {
+   "word": "besuchen",
+   "pos": "v",
+   "ipa": "bəzuːxn̩",
+   "emoji": "👋",
+   "level": "A1",
+   "verb": {
+    "praes3": "besucht",
+    "perfekt": "hat besucht"
+   },
+   "gl": {
+    "en": "to visit",
+    "vi": "đến thăm"
+   },
+   "ex": {
+    "de": "Wir besuchen unsere Großmutter am Sonntag.",
+    "en": "We visit our grandmother on Sunday.",
+    "vi": "Chủ nhật chúng tôi đến thăm bà."
+   }
+  },
+  {
+   "word": "einladen",
+   "pos": "v",
+   "ipa": "aɪnlaːdn̩",
+   "emoji": "💌",
+   "level": "A1",
+   "verb": {
+    "praes3": "lädt ein",
+    "perfekt": "hat eingeladen"
+   },
+   "gl": {
+    "en": "to invite",
+    "vi": "mời"
+   },
+   "ex": {
+    "de": "Emma lädt ihre Freundin ein.",
+    "en": "Emma invites her friend.",
+    "vi": "Emma mời bạn của cô ấy."
+   }
+  },
+  {
+   "word": "gemütlich",
+   "pos": "adj",
+   "ipa": "ɡəmyːtlɪç",
+   "emoji": "🛋️",
+   "level": "A1",
+   "gl": {
+    "en": "cozy, comfortable",
+    "vi": "ấm cúng, dễ chịu"
+   },
+   "ex": {
+    "de": "Das Zimmer ist warm und gemütlich.",
+    "en": "The room is warm and cozy.",
+    "vi": "Căn phòng ấm và dễ chịu."
+   }
+  },
+  {
+   "word": "sauber",
+   "pos": "adj",
+   "ipa": "zaʊbɐ",
+   "emoji": "✨",
+   "level": "A1",
+   "gl": {
+    "en": "clean",
+    "vi": "sạch sẽ"
+   },
+   "ex": {
+    "de": "Das Bad ist wieder sauber.",
+    "en": "The bathroom is clean again.",
+    "vi": "Phòng tắm lại sạch sẽ."
+   }
+  },
+  {
+   "word": "hell",
+   "pos": "adj",
+   "ipa": "hɛl",
+   "emoji": "☀️",
+   "level": "A1",
+   "gl": {
+    "en": "bright, light",
+    "vi": "sáng"
+   },
+   "ex": {
+    "de": "Unser Zimmer ist sehr hell.",
+    "en": "Our room is very bright.",
+    "vi": "Phòng của chúng tôi rất sáng."
+   }
+  },
+  {
+   "word": "dunkel",
+   "pos": "adj",
+   "ipa": "dʊŋkl̩",
+   "emoji": "🌑",
+   "level": "A1",
+   "gl": {
+    "en": "dark",
+    "vi": "tối"
+   },
+   "ex": {
+    "de": "Der Flur ist dunkel.",
+    "en": "The hallway is dark.",
+    "vi": "Hành lang tối."
+   }
+  },
+  {
+   "word": "verheiratet",
+   "pos": "adj",
+   "ipa": "fɛɐhaɪʁaːtət",
+   "emoji": "💍",
+   "level": "A1",
+   "gl": {
+    "en": "married",
+    "vi": "đã kết hôn"
+   },
+   "ex": {
+    "de": "Emma ist mit James verheiratet.",
+    "en": "Emma is married to James.",
+    "vi": "Emma đã kết hôn với James."
+   }
+  },
+  {
+   "word": "ledig",
+   "pos": "adj",
+   "ipa": "leːdɪç",
+   "level": "A1",
+   "gl": {
+    "en": "single, unmarried",
+    "vi": "độc thân"
+   },
+   "ex": {
+    "de": "Carlos ist noch ledig.",
+    "en": "Carlos is still single.",
+    "vi": "Carlos vẫn còn độc thân."
+   }
+  },
+  {
+   "word": "bequem",
+   "pos": "adj",
+   "ipa": "bəkveːm",
+   "emoji": "🛋️",
+   "level": "A1",
+   "gl": {
+    "en": "comfortable",
+    "vi": "thoải mái"
+   },
+   "ex": {
+    "de": "Das Sofa ist wirklich bequem.",
+    "en": "The sofa is really comfortable.",
+    "vi": "Ghế sô-pha thật sự thoải mái."
+   }
+  },
+  {
+   "word": "zusammen",
+   "pos": "adv",
+   "ipa": "tsuzamən",
+   "emoji": "👥",
+   "level": "A1",
+   "gl": {
+    "en": "together",
+    "vi": "cùng nhau"
+   },
+   "ex": {
+    "de": "Wir wohnen zusammen in einer Wohnung.",
+    "en": "We live together in an apartment.",
+    "vi": "Chúng tôi sống cùng nhau trong một căn hộ."
+   }
+  },
+  {
+   "word": "oben",
+   "pos": "adv",
+   "ipa": "oːbn̩",
+   "emoji": "⬆️",
+   "level": "A1",
+   "gl": {
+    "en": "above, upstairs",
+    "vi": "ở trên"
+   },
+   "ex": {
+    "de": "Mein Zimmer ist oben.",
+    "en": "My room is upstairs.",
+    "vi": "Phòng của tôi ở trên lầu."
+   }
+  },
+  {
+   "word": "neben",
+   "pos": "prep",
+   "ipa": "neːbn̩",
+   "level": "A1",
+   "gl": {
+    "en": "next to, beside",
+    "vi": "bên cạnh"
+   },
+   "ex": {
+    "de": "Das Bett steht neben der Tür.",
+    "en": "The bed is next to the door.",
+    "vi": "Giường ở cạnh cửa."
+   }
+  },
+  {
+   "word": "Brötchen",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Brötchen",
+   "ipa": "brøːtçən",
+   "emoji": "🥖",
+   "level": "A1",
+   "gl": {
+    "en": "bread roll",
+    "vi": "bánh mì nhỏ"
+   },
+   "ex": {
+    "de": "Emma kauft zwei Brötchen am Morgen.",
+    "en": "Emma buys two bread rolls in the morning.",
+    "vi": "Emma mua hai chiếc bánh mì nhỏ vào buổi sáng."
+   }
+  },
+  {
+   "word": "Käse",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Käse",
+   "ipa": "kɛːzə",
+   "emoji": "🧀",
+   "level": "A1",
+   "gl": {
+    "en": "cheese",
+    "vi": "phô mai"
+   },
+   "ex": {
+    "de": "Der Käse ist frisch und lecker.",
+    "en": "The cheese is fresh and tasty.",
+    "vi": "Phô mai tươi và ngon."
+   }
+  },
+  {
+   "word": "Butter",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Butter",
+   "ipa": "bʊtɐ",
+   "emoji": "🧈",
+   "level": "A1",
+   "gl": {
+    "en": "butter",
+    "vi": "bơ"
+   },
+   "ex": {
+    "de": "Ich brauche Butter für das Brötchen.",
+    "en": "I need butter for the bread roll.",
+    "vi": "Tôi cần bơ cho chiếc bánh mì nhỏ."
+   }
+  },
+  {
+   "word": "Ei",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Eier",
+   "ipa": "aɪ",
+   "emoji": "🥚",
+   "level": "A1",
+   "gl": {
+    "en": "egg",
+    "vi": "trứng"
+   },
+   "ex": {
+    "de": "Carlos kocht ein Ei zum Frühstück.",
+    "en": "Carlos cooks an egg for breakfast.",
+    "vi": "Carlos luộc một quả trứng cho bữa sáng."
+   }
+  },
+  {
+   "word": "Fleisch",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Fleisch",
+   "ipa": "flaɪʃ",
+   "emoji": "🥩",
+   "level": "A1",
+   "gl": {
+    "en": "meat",
+    "vi": "thịt"
+   },
+   "ex": {
+    "de": "James kauft Fleisch auf dem Markt.",
+    "en": "James buys meat at the market.",
+    "vi": "James mua thịt ở chợ."
+   }
+  },
+  {
+   "word": "Fisch",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Fische",
+   "ipa": "fɪʃ",
+   "emoji": "🐟",
+   "level": "A1",
+   "gl": {
+    "en": "fish",
+    "vi": "cá"
+   },
+   "ex": {
+    "de": "Ama kauft Fisch für das Abendessen.",
+    "en": "Ama buys fish for dinner.",
+    "vi": "Ama mua cá cho bữa tối."
+   }
+  },
+  {
+   "word": "Reis",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Reis",
+   "ipa": "ʁaɪs",
+   "emoji": "🍚",
+   "level": "A1",
+   "gl": {
+    "en": "rice",
+    "vi": "gạo, cơm"
+   },
+   "ex": {
+    "de": "Wir kochen Reis mit Gemüse.",
+    "en": "We cook rice with vegetables.",
+    "vi": "Chúng tôi nấu cơm với rau."
+   }
+  },
+  {
+   "word": "Kartoffel",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Kartoffeln",
+   "ipa": "kaʁtɔfəl",
+   "emoji": "🥔",
+   "level": "A1",
+   "gl": {
+    "en": "potato",
+    "vi": "khoai tây"
+   },
+   "ex": {
+    "de": "Die Kartoffel ist noch heiß.",
+    "en": "The potato is still hot.",
+    "vi": "Củ khoai tây vẫn còn nóng."
+   }
+  },
+  {
+   "word": "Tomate",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Tomaten",
+   "ipa": "tomaːtə",
+   "emoji": "🍅",
+   "level": "A1",
+   "gl": {
+    "en": "tomato",
+    "vi": "cà chua"
+   },
+   "ex": {
+    "de": "Emma schneidet eine Tomate für den Salat.",
+    "en": "Emma cuts a tomato for the salad.",
+    "vi": "Emma cắt một quả cà chua cho món salad."
+   }
+  },
+  {
+   "word": "Banane",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Bananen",
+   "ipa": "banaːnə",
+   "emoji": "🍌",
+   "level": "A1",
+   "gl": {
+    "en": "banana",
+    "vi": "chuối"
+   },
+   "ex": {
+    "de": "Carlos isst eine Banane am Morgen.",
+    "en": "Carlos eats a banana in the morning.",
+    "vi": "Carlos ăn một quả chuối vào buổi sáng."
+   }
+  },
+  {
+   "word": "Orange",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Orangen",
+   "ipa": "oʁaŋʒə",
+   "emoji": "🍊",
+   "level": "A1",
+   "gl": {
+    "en": "orange",
+    "vi": "quả cam"
+   },
+   "ex": {
+    "de": "Die Orange ist süß und saftig.",
+    "en": "The orange is sweet and juicy.",
+    "vi": "Quả cam ngọt và mọng nước."
+   }
+  },
+  {
+   "word": "Zucker",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Zucker",
+   "ipa": "tsʊkɐ",
+   "level": "A1",
+   "gl": {
+    "en": "sugar",
+    "vi": "đường"
+   },
+   "ex": {
+    "de": "Ich nehme nur wenig Zucker.",
+    "en": "I only take a little sugar.",
+    "vi": "Tôi chỉ lấy một ít đường."
+   }
+  },
+  {
+   "word": "Salz",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Salze",
+   "ipa": "zalts",
+   "emoji": "🧂",
+   "level": "A1",
+   "gl": {
+    "en": "salt",
+    "vi": "muối"
+   },
+   "ex": {
+    "de": "Die Suppe braucht noch Salz.",
+    "en": "The soup still needs salt.",
+    "vi": "Món súp vẫn cần thêm muối."
+   }
+  },
+  {
+   "word": "Tee",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Tees",
+   "ipa": "teː",
+   "emoji": "🍵",
+   "level": "A1",
+   "gl": {
+    "en": "tea",
+    "vi": "trà"
+   },
+   "ex": {
+    "de": "Ama trinkt gern heißen Tee.",
+    "en": "Ama likes drinking hot tea.",
+    "vi": "Ama thích uống trà nóng."
+   }
+  },
+  {
+   "word": "Kuchen",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Kuchen",
+   "ipa": "kuːxən",
+   "emoji": "🍰",
+   "level": "A1",
+   "gl": {
+    "en": "cake",
+    "vi": "bánh ngọt"
+   },
+   "ex": {
+    "de": "Emma macht einen Kuchen für James.",
+    "en": "Emma makes a cake for James.",
+    "vi": "Emma làm một chiếc bánh ngọt cho James."
+   }
+  },
+  {
+   "word": "Geld",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Geld",
+   "ipa": "ɡɛlt",
+   "emoji": "💶",
+   "level": "A1",
+   "gl": {
+    "en": "money",
+    "vi": "tiền"
+   },
+   "ex": {
+    "de": "Ich habe kein Geld dabei.",
+    "en": "I have no money with me.",
+    "vi": "Tôi không mang theo tiền."
+   }
+  },
+  {
+   "word": "Preis",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Preise",
+   "ipa": "pʁaɪs",
+   "emoji": "🏷️",
+   "level": "A1",
+   "gl": {
+    "en": "price",
+    "vi": "giá"
+   },
+   "ex": {
+    "de": "Wie ist der Preis für die Jacke?",
+    "en": "What is the price of the jacket?",
+    "vi": "Chiếc áo khoác giá bao nhiêu?"
+   }
+  },
+  {
+   "word": "Markt",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Märkte",
+   "ipa": "maʁkt",
+   "emoji": "🏪",
+   "level": "A1",
+   "gl": {
+    "en": "market",
+    "vi": "chợ"
+   },
+   "ex": {
+    "de": "Wir kaufen Gemüse auf dem Markt.",
+    "en": "We buy vegetables at the market.",
+    "vi": "Chúng tôi mua rau ở chợ."
+   }
+  },
+  {
+   "word": "Kasse",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Kassen",
+   "ipa": "kasə",
+   "emoji": "🧾",
+   "level": "A1",
+   "gl": {
+    "en": "checkout, till",
+    "vi": "quầy thu ngân"
+   },
+   "ex": {
+    "de": "Carlos bezahlt an der Kasse.",
+    "en": "Carlos pays at the checkout.",
+    "vi": "Carlos trả tiền ở quầy thu ngân."
+   }
+  },
+  {
+   "word": "Hose",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Hosen",
+   "ipa": "hoːzə",
+   "emoji": "👖",
+   "level": "A1",
+   "gl": {
+    "en": "trousers, pants",
+    "vi": "quần dài"
+   },
+   "ex": {
+    "de": "Die Hose ist zu lang.",
+    "en": "The trousers are too long.",
+    "vi": "Chiếc quần dài quá dài."
+   }
+  },
+  {
+   "word": "Hemd",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Hemden",
+   "ipa": "hɛmt",
+   "emoji": "👔",
+   "level": "A1",
+   "gl": {
+    "en": "shirt",
+    "vi": "áo sơ mi"
+   },
+   "ex": {
+    "de": "James trägt ein blaues Hemd.",
+    "en": "James is wearing a blue shirt.",
+    "vi": "James mặc một chiếc áo sơ mi màu xanh dương."
+   }
+  },
+  {
+   "word": "Kleid",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Kleider",
+   "ipa": "klaɪt",
+   "emoji": "👗",
+   "level": "A1",
+   "gl": {
+    "en": "dress",
+    "vi": "váy"
+   },
+   "ex": {
+    "de": "Emma trägt ein schönes Kleid.",
+    "en": "Emma is wearing a beautiful dress.",
+    "vi": "Emma mặc một chiếc váy đẹp."
+   }
+  },
+  {
+   "word": "Jacke",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Jacken",
+   "ipa": "jakə",
+   "emoji": "🧥",
+   "level": "A1",
+   "gl": {
+    "en": "jacket",
+    "vi": "áo khoác"
+   },
+   "ex": {
+    "de": "Meine Jacke ist warm und neu.",
+    "en": "My jacket is warm and new.",
+    "vi": "Áo khoác của tôi ấm và mới."
+   }
+  },
+  {
+   "word": "Tasche",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Taschen",
+   "ipa": "taʃə",
+   "emoji": "👜",
+   "level": "A1",
+   "gl": {
+    "en": "bag",
+    "vi": "túi xách"
+   },
+   "ex": {
+    "de": "Die Tasche ist sehr schwer.",
+    "en": "The bag is very heavy.",
+    "vi": "Chiếc túi xách rất nặng."
+   }
+  },
+  {
+   "word": "kosten",
+   "pos": "v",
+   "ipa": "kɔstən",
+   "emoji": "💰",
+   "level": "A1",
+   "verb": {
+    "praes3": "kostet",
+    "perfekt": "hat gekostet"
+   },
+   "gl": {
+    "en": "to cost",
+    "vi": "có giá"
+   },
+   "ex": {
+    "de": "Die Tomaten kosten zwei Euro.",
+    "en": "The tomatoes cost two euros.",
+    "vi": "Cà chua có giá hai euro."
+   }
+  },
+  {
+   "word": "bestellen",
+   "pos": "v",
+   "ipa": "bəʃtɛlən",
+   "emoji": "📋",
+   "level": "A1",
+   "verb": {
+    "praes3": "bestellt",
+    "perfekt": "hat bestellt"
+   },
+   "gl": {
+    "en": "to order",
+    "vi": "đặt, gọi món"
+   },
+   "ex": {
+    "de": "James bestellt eine Suppe und Reis.",
+    "en": "James orders a soup and rice.",
+    "vi": "James gọi một món súp và cơm."
+   }
+  },
+  {
+   "word": "probieren",
+   "pos": "v",
+   "ipa": "pʁobiːʁən",
+   "emoji": "🥄",
+   "level": "A1",
+   "verb": {
+    "praes3": "probiert",
+    "perfekt": "hat probiert"
+   },
+   "gl": {
+    "en": "to try, taste",
+    "vi": "nếm thử"
+   },
+   "ex": {
+    "de": "Ama probiert den Käse auf dem Markt.",
+    "en": "Ama tastes the cheese at the market.",
+    "vi": "Ama nếm thử phô mai ở chợ."
+   }
+  },
+  {
+   "word": "anziehen",
+   "pos": "v",
+   "ipa": "antsiːən",
+   "emoji": "👗",
+   "level": "A1",
+   "verb": {
+    "praes3": "zieht an",
+    "perfekt": "hat angezogen"
+   },
+   "gl": {
+    "en": "to put on",
+    "vi": "mặc vào"
+   },
+   "ex": {
+    "de": "Emma zieht die neue Jacke an.",
+    "en": "Emma puts on the new jacket.",
+    "vi": "Emma mặc chiếc áo khoác mới vào."
+   }
+  },
+  {
+   "word": "einkaufen",
+   "pos": "v",
+   "ipa": "aɪnkaʊfən",
+   "emoji": "🛍️",
+   "level": "A1",
+   "verb": {
+    "praes3": "kauft ein",
+    "perfekt": "hat eingekauft"
+   },
+   "gl": {
+    "en": "to shop for groceries",
+    "vi": "đi mua sắm"
+   },
+   "ex": {
+    "de": "Ama kauft am Samstag ein.",
+    "en": "Ama does the shopping on Saturday.",
+    "vi": "Ama đi mua sắm vào thứ Bảy."
+   }
+  },
+  {
+   "word": "kochen",
+   "pos": "v",
+   "ipa": "kɔxən",
+   "emoji": "🍳",
+   "level": "A1",
+   "verb": {
+    "praes3": "kocht",
+    "perfekt": "hat gekocht"
+   },
+   "gl": {
+    "en": "to cook",
+    "vi": "nấu ăn"
+   },
+   "ex": {
+    "de": "Carlos kocht Reis mit Gemüse.",
+    "en": "Carlos cooks rice with vegetables.",
+    "vi": "Carlos nấu cơm với rau."
+   }
+  },
+  {
+   "word": "teuer",
+   "pos": "adj",
+   "ipa": "tɔɪɐ",
+   "emoji": "💸",
+   "level": "A1",
+   "gl": {
+    "en": "expensive",
+    "vi": "đắt"
+   },
+   "ex": {
+    "de": "Diese Jacke ist sehr teuer.",
+    "en": "This jacket is very expensive.",
+    "vi": "Chiếc áo khoác này rất đắt."
+   }
+  },
+  {
+   "word": "billig",
+   "pos": "adj",
+   "ipa": "bɪlɪç",
+   "emoji": "🏷️",
+   "level": "A1",
+   "gl": {
+    "en": "cheap",
+    "vi": "rẻ"
+   },
+   "ex": {
+    "de": "Auf dem Markt sind Bananen billig.",
+    "en": "Bananas are cheap at the market.",
+    "vi": "Chuối ở chợ rẻ."
+   }
+  },
+  {
+   "word": "frisch",
+   "pos": "adj",
+   "ipa": "fʁɪʃ",
+   "emoji": "🥬",
+   "level": "A1",
+   "gl": {
+    "en": "fresh",
+    "vi": "tươi"
+   },
+   "ex": {
+    "de": "Frisches Gemüse ist gesund.",
+    "en": "Fresh vegetables are healthy.",
+    "vi": "Rau tươi tốt cho sức khỏe."
+   }
+  },
+  {
+   "word": "lecker",
+   "pos": "adj",
+   "ipa": "lɛkɐ",
+   "emoji": "😋",
+   "level": "A1",
+   "gl": {
+    "en": "delicious, tasty",
+    "vi": "ngon"
+   },
+   "ex": {
+    "de": "Diese Suppe ist wirklich lecker.",
+    "en": "This soup is really delicious.",
+    "vi": "Món súp này thật sự ngon."
+   }
+  },
+  {
+   "word": "hungrig",
+   "pos": "adj",
+   "ipa": "hʊŋʁɪç",
+   "emoji": "🍽️",
+   "level": "A1",
+   "gl": {
+    "en": "hungry",
+    "vi": "đói"
+   },
+   "ex": {
+    "de": "Ich bin hungrig und esse ein Brötchen.",
+    "en": "I am hungry and eat a bread roll.",
+    "vi": "Tôi đói và ăn một chiếc bánh mì nhỏ."
+   }
+  },
+  {
+   "word": "durstig",
+   "pos": "adj",
+   "ipa": "dʊʁstɪç",
+   "emoji": "🥤",
+   "level": "A1",
+   "gl": {
+    "en": "thirsty",
+    "vi": "khát"
+   },
+   "ex": {
+    "de": "Nach dem Sport ist Emma durstig.",
+    "en": "After sport, Emma is thirsty.",
+    "vi": "Sau khi tập thể thao, Emma khát nước."
+   }
+  },
+  {
+   "word": "bar",
+   "pos": "adv",
+   "ipa": "baːɐ",
+   "emoji": "💵",
+   "level": "A1",
+   "gl": {
+    "en": "in cash",
+    "vi": "bằng tiền mặt"
+   },
+   "ex": {
+    "de": "Carlos bezahlt bar an der Kasse.",
+    "en": "Carlos pays in cash at the checkout.",
+    "vi": "Carlos trả tiền mặt ở quầy thu ngân."
+   }
+  },
+  {
+   "word": "insgesamt",
+   "pos": "adv",
+   "ipa": "ɪnsɡəzam̩t",
+   "level": "A1",
+   "gl": {
+    "en": "in total",
+    "vi": "tổng cộng"
+   },
+   "ex": {
+    "de": "Das kostet insgesamt zehn Euro.",
+    "en": "That costs ten euros in total.",
+    "vi": "Tổng cộng hết mười euro."
+   }
+  },
+  {
+   "word": "pro",
+   "pos": "prep",
+   "ipa": "pʁoː",
+   "level": "A1",
+   "gl": {
+    "en": "per",
+    "vi": "mỗi"
+   },
+   "ex": {
+    "de": "Tomaten kosten drei Euro pro Kilo.",
+    "en": "Tomatoes cost three euros per kilo.",
+    "vi": "Cà chua có giá ba euro mỗi cân."
+   }
+  },
+  {
+   "word": "Weg",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Wege",
+   "ipa": "veːk",
+   "emoji": "🛤️",
+   "level": "A1",
+   "gl": {
+    "en": "path, way",
+    "vi": "con đường, lối đi"
+   },
+   "ex": {
+    "de": "Der Weg ist lang und ruhig.",
+    "en": "The path is long and quiet.",
+    "vi": "Con đường dài và yên tĩnh."
+   }
+  },
+  {
+   "word": "Sache",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Sachen",
+   "ipa": "zaxə",
+   "emoji": "🧩",
+   "level": "A1",
+   "gl": {
+    "en": "thing, matter",
+    "vi": "việc, chuyện"
+   },
+   "ex": {
+    "de": "Die Sache ist ganz einfach.",
+    "en": "The matter is quite simple.",
+    "vi": "Việc này khá đơn giản."
+   }
+  },
+  {
+   "word": "Satz",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Sätze",
+   "ipa": "zats",
+   "emoji": "📝",
+   "level": "A1",
+   "gl": {
+    "en": "sentence",
+    "vi": "câu"
+   },
+   "ex": {
+    "de": "James schreibt einen kurzen Satz.",
+    "en": "James is writing a short sentence.",
+    "vi": "James đang viết một câu ngắn."
+   }
+  },
+  {
+   "word": "Brief",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Briefe",
+   "ipa": "bʁiːf",
+   "emoji": "✉️",
+   "level": "A1",
+   "gl": {
+    "en": "letter",
+    "vi": "lá thư"
+   },
+   "ex": {
+    "de": "Ama schreibt einen Brief an Carlos.",
+    "en": "Ama is writing a letter to Carlos.",
+    "vi": "Ama đang viết thư cho Carlos."
+   }
+  },
+  {
+   "word": "Foto",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Fotos",
+   "ipa": "foːto",
+   "emoji": "📷",
+   "level": "A1",
+   "gl": {
+    "en": "photo",
+    "vi": "bức ảnh"
+   },
+   "ex": {
+    "de": "Das Foto zeigt Emma und James.",
+    "en": "The photo shows Emma and James.",
+    "vi": "Bức ảnh cho thấy Emma và James."
+   }
+  },
+  {
+   "word": "Lied",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Lieder",
+   "ipa": "liːt",
+   "emoji": "🎶",
+   "level": "A1",
+   "gl": {
+    "en": "song",
+    "vi": "bài hát"
+   },
+   "ex": {
+    "de": "Emma singt ein schönes Lied.",
+    "en": "Emma is singing a beautiful song.",
+    "vi": "Emma đang hát một bài hát hay."
+   }
+  },
+  {
+   "word": "schreiben",
+   "pos": "v",
+   "ipa": "ʃʁaɪbn̩",
+   "emoji": "✍️",
+   "level": "A1",
+   "verb": {
+    "praes3": "schreibt",
+    "perfekt": "hat geschrieben"
+   },
+   "gl": {
+    "en": "write",
+    "vi": "viết"
+   },
+   "ex": {
+    "de": "Ich schreibe eine kurze Antwort.",
+    "en": "I am writing a short answer.",
+    "vi": "Tôi đang viết một câu trả lời ngắn."
+   }
+  },
+  {
+   "word": "schlafen",
+   "pos": "v",
+   "ipa": "ʃlaːfn̩",
+   "emoji": "😴",
+   "level": "A1",
+   "verb": {
+    "praes3": "schläft",
+    "perfekt": "hat geschlafen"
+   },
+   "gl": {
+    "en": "sleep",
+    "vi": "ngủ"
+   },
+   "ex": {
+    "de": "Das Baby schläft sehr ruhig.",
+    "en": "The baby is sleeping very peacefully.",
+    "vi": "Em bé ngủ rất yên."
+   }
+  },
+  {
+   "word": "aufstehen",
+   "pos": "v",
+   "ipa": "aʊfʃteːən",
+   "emoji": "🌅",
+   "level": "A1",
+   "verb": {
+    "praes3": "steht auf",
+    "perfekt": "ist aufgestanden"
+   },
+   "gl": {
+    "en": "get up",
+    "vi": "thức dậy, đứng dậy"
+   },
+   "ex": {
+    "de": "James steht um sechs Uhr auf.",
+    "en": "James gets up at six o'clock.",
+    "vi": "James thức dậy lúc sáu giờ."
+   }
+  },
+  {
+   "word": "helfen",
+   "pos": "v",
+   "ipa": "hɛlfən",
+   "emoji": "🤝",
+   "level": "A1",
+   "verb": {
+    "praes3": "hilft",
+    "perfekt": "hat geholfen"
+   },
+   "gl": {
+    "en": "help",
+    "vi": "giúp đỡ"
+   },
+   "ex": {
+    "de": "Kannst du mir bitte helfen?",
+    "en": "Can you please help me?",
+    "vi": "Bạn có thể giúp tôi được không?"
+   }
+  },
+  {
+   "word": "leicht",
+   "pos": "adj",
+   "ipa": "laɪçt",
+   "emoji": "🪶",
+   "level": "A1",
+   "gl": {
+    "en": "light, easy",
+    "vi": "nhẹ, dễ"
+   },
+   "ex": {
+    "de": "Die Frage ist leicht für Emma.",
+    "en": "The question is easy for Emma.",
+    "vi": "Câu hỏi dễ đối với Emma."
+   }
+  },
+  {
+   "word": "schwer",
+   "pos": "adj",
+   "ipa": "ʃveːɐ",
+   "emoji": "🏋️",
+   "level": "A1",
+   "gl": {
+    "en": "heavy, difficult",
+    "vi": "nặng, khó"
+   },
+   "ex": {
+    "de": "Der Satz ist schwer für mich.",
+    "en": "The sentence is difficult for me.",
+    "vi": "Câu này khó đối với tôi."
+   }
+  },
+  {
+   "word": "gegen",
+   "pos": "prep",
+   "ipa": "ɡeːɡn̩",
+   "level": "A1",
+   "gl": {
+    "en": "against",
+    "vi": "chống lại, đối đầu"
+   },
+   "ex": {
+    "de": "Heute spielen wir gegen eine andere Mannschaft.",
+    "en": "We are playing against another team today.",
+    "vi": "Hôm nay chúng tôi đấu với một đội khác."
+   }
+  },
+  {
+   "word": "Beruf",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Berufe",
+   "ipa": "bəʁuːf",
+   "emoji": "💼",
+   "level": "A2",
+   "gl": {
+    "en": "profession, job",
+    "vi": "nghề nghiệp"
+   },
+   "ex": {
+    "de": "Emma sucht einen Beruf mit viel Kontakt zu Menschen.",
+    "en": "Emma is looking for a profession with lots of contact with people.",
+    "vi": "Emma đang tìm một nghề có nhiều tiếp xúc với mọi người."
+   }
+  },
+  {
+   "word": "Firma",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Firmen",
+   "ipa": "fɪʁma",
+   "emoji": "🏭",
+   "level": "A2",
+   "gl": {
+    "en": "company, firm",
+    "vi": "công ty"
+   },
+   "ex": {
+    "de": "Die Firma hat zwanzig Mitarbeiter in drei Abteilungen.",
+    "en": "The company has twenty employees in three departments.",
+    "vi": "Công ty có hai mươi nhân viên ở ba phòng ban."
+   }
+  },
+  {
+   "word": "Kollege",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Kollegen",
+   "ipa": "kɔleːɡə",
+   "emoji": "🤝",
+   "level": "A2",
+   "gl": {
+    "en": "male colleague",
+    "vi": "đồng nghiệp nam"
+   },
+   "ex": {
+    "de": "Carlos hilft seinem Kollegen bei einer schwierigen Aufgabe.",
+    "en": "Carlos helps his colleague with a difficult task.",
+    "vi": "Carlos giúp đồng nghiệp của mình làm một nhiệm vụ khó."
+   }
+  },
+  {
+   "word": "Kollegin",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Kolleginnen",
+   "ipa": "kɔleːɡɪn",
+   "level": "A2",
+   "gl": {
+    "en": "female colleague",
+    "vi": "đồng nghiệp nữ"
+   },
+   "ex": {
+    "de": "Amas Kollegin bringt jeden Montag frische Blumen mit.",
+    "en": "Ama's colleague brings fresh flowers every Monday.",
+    "vi": "Đồng nghiệp của Ama mang hoa tươi đến mỗi thứ Hai."
+   }
+  },
+  {
+   "word": "Lehrer",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Lehrer",
+   "ipa": "leːʁɐ",
+   "emoji": "👨‍🏫",
+   "level": "A2",
+   "gl": {
+    "en": "male teacher",
+    "vi": "giáo viên nam"
+   },
+   "ex": {
+    "de": "Der Lehrer schreibt die neuen Wörter an die Tafel.",
+    "en": "The teacher writes the new words on the board.",
+    "vi": "Thầy giáo viết các từ mới lên bảng."
+   }
+  },
+  {
+   "word": "Lehrerin",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Lehrerinnen",
+   "ipa": "leːʁəʁɪn",
+   "emoji": "👩‍🏫",
+   "level": "A2",
+   "gl": {
+    "en": "female teacher",
+    "vi": "giáo viên nữ"
+   },
+   "ex": {
+    "de": "Unsere Lehrerin gibt uns oft kurze Übungen.",
+    "en": "Our teacher often gives us short exercises.",
+    "vi": "Cô giáo của chúng tôi thường cho chúng tôi các bài tập ngắn."
+   }
+  },
+  {
+   "word": "Schüler",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Schüler",
+   "ipa": "ʃyːlɐ",
+   "emoji": "🎒",
+   "level": "A2",
+   "gl": {
+    "en": "pupil, school student",
+    "vi": "học sinh"
+   },
+   "ex": {
+    "de": "Jeder Schüler bekommt ein Heft für den Kurs.",
+    "en": "Every pupil gets a notebook for the course.",
+    "vi": "Mỗi học sinh nhận một cuốn vở cho khóa học."
+   }
+  },
+  {
+   "word": "Student",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Studenten",
+   "ipa": "ʃtudɛnt",
+   "emoji": "🎓",
+   "level": "A2",
+   "gl": {
+    "en": "university student",
+    "vi": "sinh viên"
+   },
+   "ex": {
+    "de": "James ist Student und lernt jeden Abend Deutsch.",
+    "en": "James is a student and learns German every evening.",
+    "vi": "James là sinh viên và học tiếng Đức mỗi tối."
+   }
+  },
+  {
+   "word": "Verkäufer",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Verkäufer",
+   "ipa": "fɛɐkɔɪfɐ",
+   "emoji": "🛒",
+   "level": "A2",
+   "gl": {
+    "en": "salesman, shop assistant",
+    "vi": "nhân viên bán hàng"
+   },
+   "ex": {
+    "de": "Der Verkäufer zeigt Emma zwei verschiedene Jacken.",
+    "en": "The shop assistant shows Emma two different jackets.",
+    "vi": "Nhân viên bán hàng cho Emma xem hai chiếc áo khoác khác nhau."
+   }
+  },
+  {
+   "word": "Koch",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Köche",
+   "ipa": "kɔx",
+   "emoji": "👨‍🍳",
+   "level": "A2",
+   "gl": {
+    "en": "cook, chef",
+    "vi": "đầu bếp"
+   },
+   "ex": {
+    "de": "Carlos arbeitet als Koch in einem beliebten Restaurant.",
+    "en": "Carlos works as a cook in a popular restaurant.",
+    "vi": "Carlos làm đầu bếp trong một nhà hàng được yêu thích."
+   }
+  },
+  {
+   "word": "Polizist",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Polizisten",
+   "ipa": "polɪtsɪst",
+   "emoji": "👮",
+   "level": "A2",
+   "gl": {
+    "en": "policeman",
+    "vi": "cảnh sát nam"
+   },
+   "ex": {
+    "de": "Der Polizist hilft der Frau an der Kreuzung.",
+    "en": "The policeman helps the woman at the crossing.",
+    "vi": "Anh cảnh sát giúp người phụ nữ ở ngã tư."
+   }
+  },
+  {
+   "word": "Unterricht",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Unterricht",
+   "ipa": "ʊntɐʁɪçt",
+   "emoji": "📚",
+   "level": "A2",
+   "gl": {
+    "en": "lessons, teaching",
+    "vi": "giờ học, buổi học"
+   },
+   "ex": {
+    "de": "Der Unterricht endet um halb eins.",
+    "en": "The lesson ends at half past twelve.",
+    "vi": "Buổi học kết thúc lúc mười hai giờ rưỡi."
+   }
+  },
+  {
+   "word": "Kurs",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Kurse",
+   "ipa": "kʊʁs",
+   "emoji": "📖",
+   "level": "A2",
+   "gl": {
+    "en": "course",
+    "vi": "khóa học"
+   },
+   "ex": {
+    "de": "Ama besucht einen Kurs am Dienstag und Donnerstag.",
+    "en": "Ama attends a course on Tuesday and Thursday.",
+    "vi": "Ama tham dự một khóa học vào thứ Ba và thứ Năm."
+   }
+  },
+  {
+   "word": "Prüfung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Prüfungen",
+   "ipa": "pʁyːfʊŋ",
+   "emoji": "📝",
+   "level": "A2",
+   "gl": {
+    "en": "exam",
+    "vi": "kỳ thi, bài kiểm tra"
+   },
+   "ex": {
+    "de": "Die Prüfung ist am Freitag um neun Uhr.",
+    "en": "The exam is on Friday at nine o'clock.",
+    "vi": "Kỳ thi diễn ra vào thứ Sáu lúc chín giờ."
+   }
+  },
+  {
+   "word": "Hausaufgabe",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Hausaufgaben",
+   "ipa": "haʊsaʊfɡaːbə",
+   "level": "A2",
+   "gl": {
+    "en": "homework",
+    "vi": "bài tập về nhà"
+   },
+   "ex": {
+    "de": "Emma macht ihre Hausaufgabe am Abend.",
+    "en": "Emma does her homework in the evening.",
+    "vi": "Emma làm bài tập về nhà vào buổi tối."
+   }
+  },
+  {
+   "word": "Übung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Übungen",
+   "ipa": "yːbʊŋ",
+   "emoji": "✏️",
+   "level": "A2",
+   "gl": {
+    "en": "exercise, practice",
+    "vi": "bài tập, luyện tập"
+   },
+   "ex": {
+    "de": "Diese Übung hilft mir beim Schreiben.",
+    "en": "This exercise helps me with writing.",
+    "vi": "Bài tập này giúp tôi luyện viết."
+   }
+  },
+  {
+   "word": "Note",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Noten",
+   "ipa": "noːtə",
+   "emoji": "💯",
+   "level": "A2",
+   "gl": {
+    "en": "grade, mark",
+    "vi": "điểm số"
+   },
+   "ex": {
+    "de": "James bekommt eine gute Note für seinen Aufsatz.",
+    "en": "James gets a good grade for his essay.",
+    "vi": "James nhận điểm tốt cho bài luận của mình."
+   }
+  },
+  {
+   "word": "Pause",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Pausen",
+   "ipa": "paʊzə",
+   "emoji": "☕",
+   "level": "A2",
+   "gl": {
+    "en": "break",
+    "vi": "giờ nghỉ giải lao"
+   },
+   "ex": {
+    "de": "Nach zwei Stunden machen wir eine kurze Pause.",
+    "en": "After two hours we take a short break.",
+    "vi": "Sau hai giờ, chúng tôi nghỉ giải lao một lúc ngắn."
+   }
+  },
+  {
+   "word": "Heft",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Hefte",
+   "ipa": "hɛft",
+   "emoji": "📒",
+   "level": "A2",
+   "gl": {
+    "en": "notebook, exercise book",
+    "vi": "cuốn vở"
+   },
+   "ex": {
+    "de": "Mein Heft liegt neben dem Wörterbuch.",
+    "en": "My notebook is next to the dictionary.",
+    "vi": "Cuốn vở của tôi nằm cạnh cuốn từ điển."
+   }
+  },
+  {
+   "word": "Wörterbuch",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Wörterbücher",
+   "ipa": "vœʁtɐbuːx",
+   "emoji": "📕",
+   "level": "A2",
+   "gl": {
+    "en": "dictionary",
+    "vi": "từ điển"
+   },
+   "ex": {
+    "de": "Im Wörterbuch finde ich die Bedeutung schnell.",
+    "en": "In the dictionary I find the meaning quickly.",
+    "vi": "Trong từ điển, tôi tìm nghĩa rất nhanh."
+   }
+  },
+  {
+   "word": "Praktikum",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Praktika",
+   "ipa": "pʁaktɪkʊm",
+   "level": "A2",
+   "gl": {
+    "en": "internship",
+    "vi": "kỳ thực tập"
+   },
+   "ex": {
+    "de": "Carlos macht im Sommer ein Praktikum bei einer Firma.",
+    "en": "Carlos is doing an internship at a company in summer.",
+    "vi": "Carlos thực tập tại một công ty vào mùa hè."
+   }
+  },
+  {
+   "word": "lernen",
+   "pos": "v",
+   "ipa": "lɛʁnən",
+   "level": "A2",
+   "verb": {
+    "praes3": "lernt",
+    "perfekt": "hat gelernt"
+   },
+   "gl": {
+    "en": "to learn",
+    "vi": "học"
+   },
+   "ex": {
+    "de": "Wir lernen neue Wörter mit kurzen Sätzen.",
+    "en": "We learn new words with short sentences.",
+    "vi": "Chúng tôi học từ mới bằng các câu ngắn."
+   }
+  },
+  {
+   "word": "studieren",
+   "pos": "v",
+   "ipa": "ʃtudiːʁən",
+   "level": "A2",
+   "verb": {
+    "praes3": "studiert",
+    "perfekt": "hat studiert"
+   },
+   "gl": {
+    "en": "to study at university",
+    "vi": "học đại học"
+   },
+   "ex": {
+    "de": "Emma studiert Geschichte an einer Universität.",
+    "en": "Emma studies history at a university.",
+    "vi": "Emma học lịch sử tại một trường đại học."
+   }
+  },
+  {
+   "word": "üben",
+   "pos": "v",
+   "ipa": "yːbən",
+   "level": "A2",
+   "verb": {
+    "praes3": "übt",
+    "perfekt": "hat geübt"
+   },
+   "gl": {
+    "en": "to practise",
+    "vi": "luyện tập"
+   },
+   "ex": {
+    "de": "Ama übt die Aussprache jeden Morgen zehn Minuten.",
+    "en": "Ama practises pronunciation for ten minutes every morning.",
+    "vi": "Ama luyện phát âm mười phút mỗi sáng."
+   }
+  },
+  {
+   "word": "wiederholen",
+   "pos": "v",
+   "ipa": "viːdɐhoːlən",
+   "emoji": "🔁",
+   "level": "A2",
+   "verb": {
+    "praes3": "wiederholt",
+    "perfekt": "hat wiederholt"
+   },
+   "gl": {
+    "en": "to repeat, revise",
+    "vi": "ôn lại, lặp lại"
+   },
+   "ex": {
+    "de": "Vor der Prüfung wiederholen wir alle wichtigen Wörter.",
+    "en": "Before the exam we revise all the important words.",
+    "vi": "Trước kỳ thi, chúng tôi ôn lại tất cả các từ quan trọng."
+   }
+  },
+  {
+   "word": "arbeiten",
+   "pos": "v",
+   "ipa": "aʁbaɪtən",
+   "level": "A2",
+   "verb": {
+    "praes3": "arbeitet",
+    "perfekt": "hat gearbeitet"
+   },
+   "gl": {
+    "en": "to work",
+    "vi": "làm việc"
+   },
+   "ex": {
+    "de": "Mein Vater arbeitet von Montag bis Freitag.",
+    "en": "My father works from Monday to Friday.",
+    "vi": "Bố tôi làm việc từ thứ Hai đến thứ Sáu."
+   }
+  },
+  {
+   "word": "verdienen",
+   "pos": "v",
+   "ipa": "fɛɐdiːnən",
+   "emoji": "💶",
+   "level": "A2",
+   "verb": {
+    "praes3": "verdient",
+    "perfekt": "hat verdient"
+   },
+   "gl": {
+    "en": "to earn",
+    "vi": "kiếm được, nhận lương"
+   },
+   "ex": {
+    "de": "Als Kellner verdient James genug für seine Miete.",
+    "en": "As a waiter James earns enough for his rent.",
+    "vi": "Làm bồi bàn, James kiếm đủ tiền trả tiền thuê nhà."
+   }
+  },
+  {
+   "word": "antworten",
+   "pos": "v",
+   "ipa": "antvɔʁtən",
+   "level": "A2",
+   "verb": {
+    "praes3": "antwortet",
+    "perfekt": "hat geantwortet"
+   },
+   "gl": {
+    "en": "to answer",
+    "vi": "trả lời"
+   },
+   "ex": {
+    "de": "Die Schülerin antwortet schnell auf die Frage.",
+    "en": "The pupil answers the question quickly.",
+    "vi": "Nữ học sinh trả lời câu hỏi rất nhanh."
+   }
+  },
+  {
+   "word": "beginnen",
+   "pos": "v",
+   "ipa": "bəɡɪnən",
+   "emoji": "▶️",
+   "level": "A2",
+   "verb": {
+    "praes3": "beginnt",
+    "perfekt": "hat begonnen"
+   },
+   "gl": {
+    "en": "to begin, start",
+    "vi": "bắt đầu"
+   },
+   "ex": {
+    "de": "Der Kurs beginnt nächste Woche am Montag.",
+    "en": "The course begins next week on Monday.",
+    "vi": "Khóa học bắt đầu vào thứ Hai tuần tới."
+   }
+  },
+  {
+   "word": "bestehen",
+   "pos": "v",
+   "ipa": "bəʃteːən",
+   "emoji": "✅",
+   "level": "A2",
+   "verb": {
+    "praes3": "besteht",
+    "perfekt": "hat bestanden"
+   },
+   "gl": {
+    "en": "to pass an exam",
+    "vi": "đỗ, vượt qua kỳ thi"
+   },
+   "ex": {
+    "de": "Hoffentlich besteht Ama die Prüfung im Juni.",
+    "en": "Hopefully Ama will pass the exam in June.",
+    "vi": "Hy vọng Ama sẽ đỗ kỳ thi vào tháng Sáu."
+   }
+  },
+  {
+   "word": "unterrichten",
+   "pos": "v",
+   "ipa": "ʊntɐʁɪçtən",
+   "level": "A2",
+   "verb": {
+    "praes3": "unterrichtet",
+    "perfekt": "hat unterrichtet"
+   },
+   "gl": {
+    "en": "to teach",
+    "vi": "dạy học"
+   },
+   "ex": {
+    "de": "Unsere Lehrerin unterrichtet Deutsch und Englisch.",
+    "en": "Our teacher teaches German and English.",
+    "vi": "Cô giáo của chúng tôi dạy tiếng Đức và tiếng Anh."
+   }
+  },
+  {
+   "word": "fleißig",
+   "pos": "adj",
+   "ipa": "flaɪsɪç",
+   "level": "A2",
+   "gl": {
+    "en": "hard-working, diligent",
+    "vi": "chăm chỉ"
+   },
+   "ex": {
+    "de": "Carlos ist fleißig und macht alle Aufgaben pünktlich.",
+    "en": "Carlos is hard-working and does all his tasks on time.",
+    "vi": "Carlos chăm chỉ và làm mọi nhiệm vụ đúng giờ."
+   }
+  },
+  {
+   "word": "pünktlich",
+   "pos": "adj",
+   "ipa": "pʏŋktlɪç",
+   "emoji": "⏰",
+   "level": "A2",
+   "gl": {
+    "en": "punctual, on time",
+    "vi": "đúng giờ"
+   },
+   "ex": {
+    "de": "Bitte sei pünktlich zum Unterricht am Morgen.",
+    "en": "Please be on time for lessons in the morning.",
+    "vi": "Hãy đến đúng giờ cho buổi học vào buổi sáng."
+   }
+  },
+  {
+   "word": "schwierig",
+   "pos": "adj",
+   "ipa": "ʃviːʁɪç",
+   "emoji": "🧩",
+   "level": "A2",
+   "gl": {
+    "en": "difficult",
+    "vi": "khó"
+   },
+   "ex": {
+    "de": "Die letzte Aufgabe war wirklich schwierig für mich.",
+    "en": "The last task was really difficult for me.",
+    "vi": "Nhiệm vụ cuối cùng thực sự khó đối với tôi."
+   }
+  },
+  {
+   "word": "interessant",
+   "pos": "adj",
+   "ipa": "ɪntəʁɛsant",
+   "emoji": "🤔",
+   "level": "A2",
+   "gl": {
+    "en": "interesting",
+    "vi": "thú vị"
+   },
+   "ex": {
+    "de": "Der Vortrag über Berufe war sehr interessant.",
+    "en": "The talk about professions was very interesting.",
+    "vi": "Bài thuyết trình về các nghề nghiệp rất thú vị."
+   }
+  },
+  {
+   "word": "langweilig",
+   "pos": "adj",
+   "ipa": "laŋvaɪlɪç",
+   "emoji": "🥱",
+   "level": "A2",
+   "gl": {
+    "en": "boring",
+    "vi": "nhàm chán"
+   },
+   "ex": {
+    "de": "Ohne Beispiele wird der Unterricht schnell langweilig.",
+    "en": "Without examples the lesson quickly becomes boring.",
+    "vi": "Không có ví dụ, buổi học nhanh chóng trở nên nhàm chán."
+   }
+  },
+  {
+   "word": "offen",
+   "pos": "adj",
+   "ipa": "ɔfn̩",
+   "emoji": "🔓",
+   "level": "A2",
+   "gl": {
+    "en": "open",
+    "vi": "mở, cởi mở"
+   },
+   "ex": {
+    "de": "Die Tür vom Büro ist offen.",
+    "en": "The office door is open.",
+    "vi": "Cửa văn phòng đang mở."
+   }
+  },
+  {
+   "word": "zufrieden",
+   "pos": "adj",
+   "ipa": "tsufʁiːdən",
+   "emoji": "🙂",
+   "level": "A2",
+   "gl": {
+    "en": "satisfied, content",
+    "vi": "hài lòng"
+   },
+   "ex": {
+    "de": "Emma ist mit ihrer neuen Arbeit sehr zufrieden.",
+    "en": "Emma is very satisfied with her new job.",
+    "vi": "Emma rất hài lòng với công việc mới của mình."
+   }
+  },
+  {
+   "word": "gemeinsam",
+   "pos": "adv",
+   "ipa": "ɡəmaɪnzaːm",
+   "emoji": "🤝",
+   "level": "A2",
+   "gl": {
+    "en": "together",
+    "vi": "cùng nhau"
+   },
+   "ex": {
+    "de": "Die Schüler lernen gemeinsam für die Prüfung.",
+    "en": "The students study together for the exam.",
+    "vi": "Các học sinh cùng nhau ôn thi."
+   }
+  },
+  {
+   "word": "zuerst",
+   "pos": "adv",
+   "ipa": "tsueːɐst",
+   "level": "A2",
+   "gl": {
+    "en": "first",
+    "vi": "trước tiên"
+   },
+   "ex": {
+    "de": "Zuerst liest Ama den Text, dann beantwortet sie Fragen.",
+    "en": "First Ama reads the text, then she answers questions.",
+    "vi": "Trước tiên Ama đọc bài, sau đó cô ấy trả lời câu hỏi."
+   }
+  },
+  {
+   "word": "häufig",
+   "pos": "adv",
+   "ipa": "hɔɪfɪç",
+   "level": "A2",
+   "gl": {
+    "en": "often, frequently",
+    "vi": "thường xuyên"
+   },
+   "ex": {
+    "de": "Carlos kommt häufig zu spät zum Unterricht.",
+    "en": "Carlos often arrives late for class.",
+    "vi": "Carlos thường xuyên đến lớp muộn."
+   }
+  },
+  {
+   "word": "endlich",
+   "pos": "adv",
+   "ipa": "ɛntlɪç",
+   "emoji": "🎉",
+   "level": "A2",
+   "gl": {
+    "en": "finally, at last",
+    "vi": "cuối cùng"
+   },
+   "ex": {
+    "de": "Nach langem Lernen besteht Emma endlich die Prüfung.",
+    "en": "After studying for a long time Emma finally passes the exam.",
+    "vi": "Sau thời gian dài học tập, Emma cuối cùng đã đỗ kỳ thi."
+   }
+  },
+  {
+   "word": "Bus",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Busse",
+   "ipa": "bʊs",
+   "emoji": "🚌",
+   "level": "A2",
+   "gl": {
+    "en": "bus",
+    "vi": "xe buýt"
+   },
+   "ex": {
+    "de": "Der Bus kommt in fünf Minuten.",
+    "en": "The bus arrives in five minutes.",
+    "vi": "Xe buýt đến trong năm phút nữa."
+   }
+  },
+  {
+   "word": "Fahrrad",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Fahrräder",
+   "ipa": "faːɐʁaːt",
+   "emoji": "🚲",
+   "level": "A2",
+   "gl": {
+    "en": "bicycle",
+    "vi": "xe đạp"
+   },
+   "ex": {
+    "de": "Carlos fährt jeden Morgen mit dem Fahrrad.",
+    "en": "Carlos rides a bicycle every morning.",
+    "vi": "Carlos đạp xe mỗi buổi sáng."
+   }
+  },
+  {
+   "word": "Flugzeug",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Flugzeuge",
+   "ipa": "fluːktsɔɪk",
+   "emoji": "✈️",
+   "level": "A2",
+   "gl": {
+    "en": "airplane",
+    "vi": "máy bay"
+   },
+   "ex": {
+    "de": "Das Flugzeug landet am Abend hier.",
+    "en": "The airplane lands here in the evening.",
+    "vi": "Máy bay hạ cánh ở đây vào buổi tối."
+   }
+  },
+  {
+   "word": "Taxi",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Taxis",
+   "ipa": "taksi",
+   "emoji": "🚕",
+   "level": "A2",
+   "gl": {
+    "en": "taxi",
+    "vi": "xe tắc xi"
+   },
+   "ex": {
+    "de": "James nimmt ein Taxi zum Flughafen.",
+    "en": "James takes a taxi to the airport.",
+    "vi": "James đi taxi đến sân bay."
+   }
+  },
+  {
+   "word": "U-Bahn",
+   "pos": "n",
+   "gender": "f",
+   "plural": "U-Bahnen",
+   "ipa": "uːbaːn",
+   "emoji": "🚇",
+   "level": "A2",
+   "gl": {
+    "en": "subway, underground",
+    "vi": "tàu điện ngầm"
+   },
+   "ex": {
+    "de": "Die U-Bahn ist schneller als der Bus.",
+    "en": "The subway is faster than the bus.",
+    "vi": "Tàu điện ngầm nhanh hơn xe buýt."
+   }
+  },
+  {
+   "word": "Haltestelle",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Haltestellen",
+   "ipa": "haltəʃtɛlə",
+   "emoji": "🚏",
+   "level": "A2",
+   "gl": {
+    "en": "bus stop",
+    "vi": "trạm dừng xe"
+   },
+   "ex": {
+    "de": "Die Haltestelle ist direkt vor dem Hotel.",
+    "en": "The bus stop is right in front of the hotel.",
+    "vi": "Trạm dừng xe ở ngay trước khách sạn."
+   }
+  },
+  {
+   "word": "Flughafen",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Flughäfen",
+   "ipa": "fluːkhaːfn̩",
+   "emoji": "🛫",
+   "level": "A2",
+   "gl": {
+    "en": "airport",
+    "vi": "sân bay"
+   },
+   "ex": {
+    "de": "Wir müssen früh am Flughafen sein.",
+    "en": "We must be at the airport early.",
+    "vi": "Chúng tôi phải đến sân bay sớm."
+   }
+  },
+  {
+   "word": "Fahrkarte",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Fahrkarten",
+   "ipa": "faːɐkaʁtə",
+   "emoji": "🎫",
+   "level": "A2",
+   "gl": {
+    "en": "ticket",
+    "vi": "vé tàu xe"
+   },
+   "ex": {
+    "de": "Ich kaufe eine Fahrkarte für morgen.",
+    "en": "I am buying a ticket for tomorrow.",
+    "vi": "Tôi mua một vé tàu xe cho ngày mai."
+   }
+  },
+  {
+   "word": "Reise",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Reisen",
+   "ipa": "ʁaɪzə",
+   "emoji": "🌍",
+   "level": "A2",
+   "gl": {
+    "en": "trip, journey",
+    "vi": "chuyến đi"
+   },
+   "ex": {
+    "de": "Unsere Reise war lang, aber sehr schön.",
+    "en": "Our trip was long, but very nice.",
+    "vi": "Chuyến đi của chúng tôi dài nhưng rất đẹp."
+   }
+  },
+  {
+   "word": "Urlaub",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Urlaube",
+   "ipa": "uːɐlaʊp",
+   "emoji": "🌴",
+   "level": "A2",
+   "gl": {
+    "en": "holiday, vacation",
+    "vi": "kỳ nghỉ"
+   },
+   "ex": {
+    "de": "Emma macht im Urlaub eine Reise ans Meer.",
+    "en": "Emma takes a trip to the sea on holiday.",
+    "vi": "Trong kỳ nghỉ, Emma đi du lịch biển."
+   }
+  },
+  {
+   "word": "Rezeption",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Rezeptionen",
+   "ipa": "ʁetseptsjoːn",
+   "emoji": "🛎️",
+   "level": "A2",
+   "gl": {
+    "en": "reception desk",
+    "vi": "quầy lễ tân"
+   },
+   "ex": {
+    "de": "An der Rezeption fragt James nach dem Frühstück.",
+    "en": "At the reception desk, James asks about breakfast.",
+    "vi": "Ở quầy lễ tân, James hỏi về bữa sáng."
+   }
+  },
+  {
+   "word": "Koffer",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Koffer",
+   "ipa": "kɔfɐ",
+   "emoji": "🧳",
+   "level": "A2",
+   "gl": {
+    "en": "suitcase",
+    "vi": "chiếc va li"
+   },
+   "ex": {
+    "de": "Mein Koffer steht schon vor der Tür.",
+    "en": "My suitcase is already by the door.",
+    "vi": "Va li của tôi đã ở trước cửa rồi."
+   }
+  },
+  {
+   "word": "Rucksack",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Rucksäcke",
+   "ipa": "ʁʊkzak",
+   "emoji": "🎒",
+   "level": "A2",
+   "gl": {
+    "en": "backpack",
+    "vi": "ba lô"
+   },
+   "ex": {
+    "de": "Ama trägt einen Rucksack auf der Reise.",
+    "en": "Ama carries a backpack on the trip.",
+    "vi": "Ama mang ba lô trong chuyến đi."
+   }
+  },
+  {
+   "word": "Karte",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Karten",
+   "ipa": "kaʁtə",
+   "emoji": "🗺️",
+   "level": "A2",
+   "gl": {
+    "en": "map",
+    "vi": "bản đồ"
+   },
+   "ex": {
+    "de": "Auf der Karte sehe ich den Park.",
+    "en": "On the map I can see the park.",
+    "vi": "Trên bản đồ tôi thấy công viên."
+   }
+  },
+  {
+   "word": "Ecke",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Ecken",
+   "ipa": "ɛkə",
+   "level": "A2",
+   "gl": {
+    "en": "corner",
+    "vi": "góc phố"
+   },
+   "ex": {
+    "de": "An der Ecke steht ein Café.",
+    "en": "There is a café on the corner.",
+    "vi": "Ở góc phố có một quán cà phê."
+   }
+  },
+  {
+   "word": "Kreuzung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Kreuzungen",
+   "ipa": "kʁɔɪtsʊŋ",
+   "level": "A2",
+   "gl": {
+    "en": "intersection",
+    "vi": "ngã tư"
+   },
+   "ex": {
+    "de": "An der Kreuzung müssen wir links abbiegen.",
+    "en": "At the intersection we must turn left.",
+    "vi": "Ở ngã tư chúng tôi phải rẽ trái."
+   }
+  },
+  {
+   "word": "Ampel",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Ampeln",
+   "ipa": "ampəl",
+   "emoji": "🚦",
+   "level": "A2",
+   "gl": {
+    "en": "traffic light",
+    "vi": "đèn giao thông"
+   },
+   "ex": {
+    "de": "An der Ampel müssen Autos halten.",
+    "en": "Cars must stop at the traffic light.",
+    "vi": "Ô tô phải dừng ở đèn giao thông."
+   }
+  },
+  {
+   "word": "Brücke",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Brücken",
+   "ipa": "bʁʏkə",
+   "emoji": "🌉",
+   "level": "A2",
+   "gl": {
+    "en": "bridge",
+    "vi": "cầu"
+   },
+   "ex": {
+    "de": "Die Brücke führt über den Fluss.",
+    "en": "The bridge leads over the river.",
+    "vi": "Cây cầu bắc qua sông."
+   }
+  },
+  {
+   "word": "Park",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Parks",
+   "ipa": "paʁk",
+   "emoji": "🌳",
+   "level": "A2",
+   "gl": {
+    "en": "park",
+    "vi": "công viên"
+   },
+   "ex": {
+    "de": "Viele Leute sitzen im Park und lesen.",
+    "en": "Many people sit in the park and read.",
+    "vi": "Nhiều người ngồi trong công viên và đọc sách."
+   }
+  },
+  {
+   "word": "Zentrum",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Zentren",
+   "ipa": "tsɛntʁʊm",
+   "emoji": "🏙️",
+   "level": "A2",
+   "gl": {
+    "en": "centre, downtown",
+    "vi": "trung tâm"
+   },
+   "ex": {
+    "de": "Das Zentrum ist am Wochenende sehr voll.",
+    "en": "The centre is very busy at the weekend.",
+    "vi": "Trung tâm rất đông vào cuối tuần."
+   }
+  },
+  {
+   "word": "Insel",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Inseln",
+   "ipa": "ɪnzl̩",
+   "emoji": "🏝️",
+   "level": "A2",
+   "gl": {
+    "en": "island",
+    "vi": "đảo"
+   },
+   "ex": {
+    "de": "Die Insel ist nur mit dem Schiff erreichbar.",
+    "en": "The island can only be reached by ship.",
+    "vi": "Đảo chỉ đến được bằng tàu thủy."
+   }
+  },
+  {
+   "word": "Strand",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Strände",
+   "ipa": "ʃtʁant",
+   "emoji": "🏖️",
+   "level": "A2",
+   "gl": {
+    "en": "beach",
+    "vi": "bãi biển"
+   },
+   "ex": {
+    "de": "Am Strand schwimmt Emma im Meer.",
+    "en": "Emma swims in the sea at the beach.",
+    "vi": "Ở bãi biển, Emma bơi dưới biển."
+   }
+  },
+  {
+   "word": "fahren",
+   "pos": "v",
+   "ipa": "faːʁən",
+   "level": "A2",
+   "verb": {
+    "praes3": "fährt",
+    "perfekt": "ist gefahren"
+   },
+   "gl": {
+    "en": "to drive, to ride",
+    "vi": "lái xe, đi xe"
+   },
+   "ex": {
+    "de": "Wir fahren morgen mit dem Bus ins Zentrum.",
+    "en": "We travel by bus into the centre tomorrow.",
+    "vi": "Ngày mai chúng tôi đi xe buýt vào trung tâm."
+   }
+  },
+  {
+   "word": "reisen",
+   "pos": "v",
+   "ipa": "ʁaɪzn̩",
+   "level": "A2",
+   "verb": {
+    "praes3": "reist",
+    "perfekt": "ist gereist"
+   },
+   "gl": {
+    "en": "to travel",
+    "vi": "đi du lịch"
+   },
+   "ex": {
+    "de": "Ama reist gern allein und sieht viele Orte.",
+    "en": "Ama likes travelling alone and sees many places.",
+    "vi": "Ama thích đi du lịch một mình và xem nhiều nơi."
+   }
+  },
+  {
+   "word": "ankommen",
+   "pos": "v",
+   "ipa": "ankɔmən",
+   "level": "A2",
+   "verb": {
+    "praes3": "kommt an",
+    "perfekt": "ist angekommen"
+   },
+   "gl": {
+    "en": "to arrive",
+    "vi": "đến nơi"
+   },
+   "ex": {
+    "de": "Der Bus kommt um acht Uhr an.",
+    "en": "The bus arrives at eight o'clock.",
+    "vi": "Xe buýt đến nơi lúc tám giờ."
+   }
+  },
+  {
+   "word": "abfahren",
+   "pos": "v",
+   "ipa": "apfaːʁən",
+   "level": "A2",
+   "verb": {
+    "praes3": "fährt ab",
+    "perfekt": "ist abgefahren"
+   },
+   "gl": {
+    "en": "to depart",
+    "vi": "khởi hành"
+   },
+   "ex": {
+    "de": "Unser Bus fährt in zehn Minuten ab.",
+    "en": "Our bus departs in ten minutes.",
+    "vi": "Xe buýt của chúng tôi khởi hành sau mười phút."
+   }
+  },
+  {
+   "word": "einsteigen",
+   "pos": "v",
+   "ipa": "aɪnʃtaɪɡn̩",
+   "level": "A2",
+   "verb": {
+    "praes3": "steigt ein",
+    "perfekt": "ist eingestiegen"
+   },
+   "gl": {
+    "en": "to get on",
+    "vi": "lên xe, lên tàu"
+   },
+   "ex": {
+    "de": "James steigt zuerst in den Bus ein.",
+    "en": "James gets on the bus first.",
+    "vi": "James lên xe buýt trước."
+   }
+  },
+  {
+   "word": "aussteigen",
+   "pos": "v",
+   "ipa": "aʊsʃtaɪɡn̩",
+   "level": "A2",
+   "verb": {
+    "praes3": "steigt aus",
+    "perfekt": "ist ausgestiegen"
+   },
+   "gl": {
+    "en": "to get off",
+    "vi": "xuống xe"
+   },
+   "ex": {
+    "de": "Emma steigt an der nächsten Haltestelle aus.",
+    "en": "Emma gets off at the next stop.",
+    "vi": "Emma xuống xe ở trạm dừng tiếp theo."
+   }
+  },
+  {
+   "word": "umsteigen",
+   "pos": "v",
+   "ipa": "ʊmʃtaɪɡn̩",
+   "level": "A2",
+   "verb": {
+    "praes3": "steigt um",
+    "perfekt": "ist umgestiegen"
+   },
+   "gl": {
+    "en": "to transfer",
+    "vi": "chuyển xe, chuyển tàu"
+   },
+   "ex": {
+    "de": "Am Zentrum steigt Carlos in die U-Bahn um.",
+    "en": "At the centre, Carlos changes to the subway.",
+    "vi": "Ở trung tâm, Carlos chuyển sang tàu điện ngầm."
+   }
+  },
+  {
+   "word": "buchen",
+   "pos": "v",
+   "ipa": "buːxn̩",
+   "level": "A2",
+   "verb": {
+    "praes3": "bucht",
+    "perfekt": "hat gebucht"
+   },
+   "gl": {
+    "en": "to book",
+    "vi": "đặt vé, đặt phòng"
+   },
+   "ex": {
+    "de": "Ich buche das Hotelzimmer für zwei Nächte.",
+    "en": "I book the hotel room for two nights.",
+    "vi": "Tôi đặt phòng khách sạn cho hai đêm."
+   }
+  },
+  {
+   "word": "reservieren",
+   "pos": "v",
+   "ipa": "ʁezɛʁviːʁən",
+   "level": "A2",
+   "verb": {
+    "praes3": "reserviert",
+    "perfekt": "hat reserviert"
+   },
+   "gl": {
+    "en": "to reserve",
+    "vi": "đặt trước"
+   },
+   "ex": {
+    "de": "Wir reservieren einen Platz im Flugzeug.",
+    "en": "We reserve a seat on the airplane.",
+    "vi": "Chúng tôi đặt trước một chỗ trên máy bay."
+   }
+  },
+  {
+   "word": "packen",
+   "pos": "v",
+   "ipa": "pakn̩",
+   "level": "A2",
+   "verb": {
+    "praes3": "packt",
+    "perfekt": "hat gepackt"
+   },
+   "gl": {
+    "en": "to pack",
+    "vi": "xếp hành lý"
+   },
+   "ex": {
+    "de": "Ama packt ihren Koffer am Abend.",
+    "en": "Ama packs her suitcase in the evening.",
+    "vi": "Ama xếp hành lý vào va li vào buổi tối."
+   }
+  },
+  {
+   "word": "entfernt",
+   "pos": "adj",
+   "ipa": "ɛntfɛʁnt",
+   "level": "A2",
+   "gl": {
+    "en": "far away",
+    "vi": "cách xa"
+   },
+   "ex": {
+    "de": "Das Hotel ist zwei Kilometer entfernt.",
+    "en": "The hotel is two kilometres away.",
+    "vi": "Khách sạn cách đây hai ki-lô-mét."
+   }
+  },
+  {
+   "word": "günstig",
+   "pos": "adj",
+   "ipa": "ɡʏnstɪç",
+   "emoji": "🏷️",
+   "level": "A2",
+   "gl": {
+    "en": "cheap, favourable",
+    "vi": "rẻ, có lợi"
+   },
+   "ex": {
+    "de": "Die Fahrkarte ist heute besonders günstig.",
+    "en": "The ticket is especially cheap today.",
+    "vi": "Hôm nay vé đặc biệt rẻ."
+   }
+  },
+  {
+   "word": "links",
+   "pos": "adv",
+   "ipa": "lɪŋks",
+   "emoji": "⬅️",
+   "level": "A2",
+   "gl": {
+    "en": "left",
+    "vi": "bên trái"
+   },
+   "ex": {
+    "de": "Biegen Sie hier links ab!",
+    "en": "Turn left here!",
+    "vi": "Hãy rẽ trái ở đây!"
+   }
+  },
+  {
+   "word": "rechts",
+   "pos": "adv",
+   "ipa": "ʁɛçts",
+   "emoji": "➡️",
+   "level": "A2",
+   "gl": {
+    "en": "right",
+    "vi": "bên phải"
+   },
+   "ex": {
+    "de": "Rechts von der Ampel ist das Hotel.",
+    "en": "The hotel is to the right of the traffic light.",
+    "vi": "Khách sạn ở bên phải đèn giao thông."
+   }
+  },
+  {
+   "word": "geradeaus",
+   "pos": "adv",
+   "ipa": "ɡəʁaːdəaʊs",
+   "emoji": "⬆️",
+   "level": "A2",
+   "gl": {
+    "en": "straight ahead",
+    "vi": "thẳng phía trước"
+   },
+   "ex": {
+    "de": "Fahren Sie geradeaus bis zur Brücke.",
+    "en": "Drive straight ahead to the bridge.",
+    "vi": "Hãy đi thẳng phía trước đến cây cầu."
+   }
+  },
+  {
+   "word": "gegenüber",
+   "pos": "prep",
+   "ipa": "ɡeːɡn̩yːbɐ",
+   "level": "A2",
+   "gl": {
+    "en": "opposite",
+    "vi": "đối diện"
+   },
+   "ex": {
+    "de": "Gegenüber dem Hotel ist ein Café.",
+    "en": "Opposite the hotel there is a café.",
+    "vi": "Đối diện khách sạn có một quán cà phê."
+   }
+  },
+  {
+   "word": "unterwegs",
+   "pos": "adv",
+   "ipa": "ʊntɐveːks",
+   "emoji": "🧭",
+   "level": "A2",
+   "gl": {
+    "en": "on the way",
+    "vi": "trên đường đi"
+   },
+   "ex": {
+    "de": "Wir sind schon unterwegs zum Flughafen.",
+    "en": "We are already on the way to the airport.",
+    "vi": "Chúng tôi đã trên đường đi đến sân bay."
+   }
+  },
+  {
+   "word": "Zahn",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Zähne",
+   "ipa": "tsaːn",
+   "emoji": "🦷",
+   "level": "A2",
+   "gl": {
+    "en": "tooth",
+    "vi": "răng"
+   },
+   "ex": {
+    "de": "Der Zahn hinten links tut Carlos weh.",
+    "en": "Carlos's back left tooth hurts.",
+    "vi": "Răng ở phía sau bên trái của Carlos bị đau."
+   }
+  },
+  {
+   "word": "Hals",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Hälse",
+   "ipa": "hals",
+   "level": "A2",
+   "gl": {
+    "en": "neck, throat",
+    "vi": "cổ, họng"
+   },
+   "ex": {
+    "de": "Mein Hals ist trocken und rau.",
+    "en": "My throat is dry and rough.",
+    "vi": "Cổ họng tôi khô và rát."
+   }
+  },
+  {
+   "word": "Bein",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Beine",
+   "ipa": "baɪn",
+   "emoji": "🦵",
+   "level": "A2",
+   "gl": {
+    "en": "leg",
+    "vi": "chân"
+   },
+   "ex": {
+    "de": "Mein rechtes Bein ist nach dem Spaziergang müde.",
+    "en": "My right leg is tired after the walk.",
+    "vi": "Chân phải của tôi mệt sau chuyến đi dạo."
+   }
+  },
+  {
+   "word": "Fuß",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Füße",
+   "ipa": "fuːs",
+   "emoji": "🦶",
+   "level": "A2",
+   "gl": {
+    "en": "foot",
+    "vi": "bàn chân"
+   },
+   "ex": {
+    "de": "Emma hat sich den Fuß am Stein gestoßen.",
+    "en": "Emma bumped her foot on the stone.",
+    "vi": "Emma va bàn chân vào đá."
+   }
+  },
+  {
+   "word": "Rücken",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Rücken",
+   "ipa": "ʁʏkn̩",
+   "level": "A2",
+   "gl": {
+    "en": "back",
+    "vi": "lưng"
+   },
+   "ex": {
+    "de": "James sitzt gerade, damit sein Rücken nicht schmerzt.",
+    "en": "James sits up straight so his back does not hurt.",
+    "vi": "James ngồi thẳng để lưng không đau."
+   }
+  },
+  {
+   "word": "Bauch",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Bäuche",
+   "ipa": "baʊx",
+   "level": "A2",
+   "gl": {
+    "en": "stomach, belly",
+    "vi": "bụng"
+   },
+   "ex": {
+    "de": "Mein Bauch knurrt vor dem Mittagessen.",
+    "en": "My stomach is growling before lunch.",
+    "vi": "Bụng tôi sôi trước bữa trưa."
+   }
+  },
+  {
+   "word": "Apotheke",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Apotheken",
+   "ipa": "apoteːkə",
+   "emoji": "⚕️",
+   "level": "A2",
+   "gl": {
+    "en": "pharmacy",
+    "vi": "hiệu thuốc"
+   },
+   "ex": {
+    "de": "In der Apotheke kauft Ama ein Pflaster.",
+    "en": "Ama buys a plaster at the pharmacy.",
+    "vi": "Ama mua một miếng băng cá nhân ở hiệu thuốc."
+   }
+  },
+  {
+   "word": "Medikament",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Medikamente",
+   "ipa": "medikamɛnt",
+   "emoji": "💊",
+   "level": "A2",
+   "gl": {
+    "en": "medicine",
+    "vi": "thuốc"
+   },
+   "ex": {
+    "de": "Dieses Medikament nimmt Emma nur nach dem Frühstück.",
+    "en": "Emma takes this medicine only after breakfast.",
+    "vi": "Emma chỉ uống thuốc này sau bữa sáng."
+   }
+  },
+  {
+   "word": "Schmerz",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Schmerzen",
+   "ipa": "ʃmɛʁts",
+   "emoji": "🤕",
+   "level": "A2",
+   "gl": {
+    "en": "pain",
+    "vi": "cơn đau"
+   },
+   "ex": {
+    "de": "Der Schmerz in meinem Knie wird langsam weniger.",
+    "en": "The pain in my knee is slowly easing.",
+    "vi": "Cơn đau ở đầu gối của tôi đang giảm dần."
+   }
+  },
+  {
+   "word": "Fieber",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Fieber",
+   "ipa": "fiːbɐ",
+   "emoji": "🌡️",
+   "level": "A2",
+   "gl": {
+    "en": "fever",
+    "vi": "sốt"
+   },
+   "ex": {
+    "de": "James hat Fieber und bleibt im Bett.",
+    "en": "James has a fever and stays in bed.",
+    "vi": "James bị sốt và nằm trên giường."
+   }
+  },
+  {
+   "word": "Wetter",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Wetter",
+   "ipa": "vɛtɐ",
+   "emoji": "🌦️",
+   "level": "A2",
+   "gl": {
+    "en": "weather",
+    "vi": "thời tiết"
+   },
+   "ex": {
+    "de": "Das Wetter ist am Wochenende warm und trocken.",
+    "en": "The weather is warm and dry at the weekend.",
+    "vi": "Thời tiết cuối tuần ấm và khô."
+   }
+  },
+  {
+   "word": "Regen",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Regen",
+   "ipa": "ʁeːɡn̩",
+   "emoji": "🌧️",
+   "level": "A2",
+   "gl": {
+    "en": "rain",
+    "vi": "mưa"
+   },
+   "ex": {
+    "de": "Nach dem Regen sind die Wege im Park nass.",
+    "en": "After the rain, the paths in the park are wet.",
+    "vi": "Sau cơn mưa, các lối đi trong công viên đều ướt."
+   }
+  },
+  {
+   "word": "Schnee",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Schnee",
+   "ipa": "ʃneː",
+   "emoji": "❄️",
+   "level": "A2",
+   "gl": {
+    "en": "snow",
+    "vi": "tuyết"
+   },
+   "ex": {
+    "de": "Der Schnee bedeckt die Felder hinter dem Dorf.",
+    "en": "The snow covers the fields behind the village.",
+    "vi": "Tuyết phủ các cánh đồng sau ngôi làng."
+   }
+  },
+  {
+   "word": "Wind",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Winde",
+   "ipa": "vɪnt",
+   "emoji": "🌬️",
+   "level": "A2",
+   "gl": {
+    "en": "wind",
+    "vi": "gió"
+   },
+   "ex": {
+    "de": "Der Wind bewegt die Blätter am Baum.",
+    "en": "The wind moves the leaves on the tree.",
+    "vi": "Gió làm những chiếc lá trên cây lay động."
+   }
+  },
+  {
+   "word": "Wolke",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Wolken",
+   "ipa": "vɔlkə",
+   "emoji": "☁️",
+   "level": "A2",
+   "gl": {
+    "en": "cloud",
+    "vi": "đám mây"
+   },
+   "ex": {
+    "de": "Eine dunkle Wolke zieht über den Berg.",
+    "en": "A dark cloud is moving over the mountain.",
+    "vi": "Một đám mây đen đang trôi qua ngọn núi."
+   }
+  },
+  {
+   "word": "Baum",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Bäume",
+   "ipa": "baʊm",
+   "emoji": "🌳",
+   "level": "A2",
+   "gl": {
+    "en": "tree",
+    "vi": "cây"
+   },
+   "ex": {
+    "de": "Unter dem Baum sitzt ein Vogel und singt.",
+    "en": "A bird sits under the tree and sings.",
+    "vi": "Một con chim đậu dưới gốc cây và hót."
+   }
+  },
+  {
+   "word": "Blume",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Blumen",
+   "ipa": "bluːmə",
+   "emoji": "🌸",
+   "level": "A2",
+   "gl": {
+    "en": "flower",
+    "vi": "bông hoa"
+   },
+   "ex": {
+    "de": "Diese Blume duftet am Abend besonders gut.",
+    "en": "This flower smells especially good in the evening.",
+    "vi": "Bông hoa này buổi tối thơm đặc biệt dễ chịu."
+   }
+  },
+  {
+   "word": "Wald",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Wälder",
+   "ipa": "valt",
+   "emoji": "🌲",
+   "level": "A2",
+   "gl": {
+    "en": "forest",
+    "vi": "rừng"
+   },
+   "ex": {
+    "de": "Im Wald ist die Luft kühl und frisch.",
+    "en": "The air in the forest is cool and fresh.",
+    "vi": "Không khí trong rừng mát và trong lành."
+   }
+  },
+  {
+   "word": "Fluss",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Flüsse",
+   "ipa": "flʊs",
+   "emoji": "🏞️",
+   "level": "A2",
+   "gl": {
+    "en": "river",
+    "vi": "sông"
+   },
+   "ex": {
+    "de": "Der Fluss fließt langsam durch das grüne Tal.",
+    "en": "The river flows slowly through the green valley.",
+    "vi": "Con sông chảy chậm qua thung lũng xanh."
+   }
+  },
+  {
+   "word": "Vogel",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Vögel",
+   "ipa": "foːɡl̩",
+   "emoji": "🐦",
+   "level": "A2",
+   "gl": {
+    "en": "bird",
+    "vi": "chim"
+   },
+   "ex": {
+    "de": "Ein Vogel sitzt auf dem Zaun und schaut uns an.",
+    "en": "A bird sits on the fence and looks at us.",
+    "vi": "Một con chim đậu trên hàng rào và nhìn chúng tôi."
+   }
+  },
+  {
+   "word": "regnen",
+   "pos": "v",
+   "ipa": "ʁeːɡnən",
+   "emoji": "🌧️",
+   "level": "A2",
+   "verb": {
+    "praes3": "regnet",
+    "perfekt": "hat geregnet"
+   },
+   "gl": {
+    "en": "to rain",
+    "vi": "trời mưa"
+   },
+   "ex": {
+    "de": "Am Nachmittag soll es wieder regnen.",
+    "en": "It is supposed to rain again in the afternoon.",
+    "vi": "Chiều nay dự kiến trời sẽ mưa lại."
+   }
+  },
+  {
+   "word": "schneien",
+   "pos": "v",
+   "ipa": "ʃnaɪən",
+   "emoji": "🌨️",
+   "level": "A2",
+   "verb": {
+    "praes3": "schneit",
+    "perfekt": "hat geschneit"
+   },
+   "gl": {
+    "en": "to snow",
+    "vi": "tuyết rơi"
+   },
+   "ex": {
+    "de": "In den Bergen kann es morgen schneien.",
+    "en": "It may snow in the mountains tomorrow.",
+    "vi": "Ngày mai trên núi có thể có tuyết rơi."
+   }
+  },
+  {
+   "word": "wehtun",
+   "pos": "v",
+   "ipa": "veːtuːn",
+   "level": "A2",
+   "verb": {
+    "praes3": "tut weh",
+    "perfekt": "hat wehgetan"
+   },
+   "gl": {
+    "en": "to hurt",
+    "vi": "đau"
+   },
+   "ex": {
+    "de": "Mein Knie tut beim Treppensteigen weh.",
+    "en": "My knee hurts when I climb the stairs.",
+    "vi": "Đầu gối tôi đau khi leo cầu thang."
+   }
+  },
+  {
+   "word": "freuen",
+   "pos": "v",
+   "ipa": "fʁɔɪən",
+   "emoji": "😊",
+   "level": "A2",
+   "verb": {
+    "praes3": "freut sich",
+    "perfekt": "hat sich gefreut"
+   },
+   "gl": {
+    "en": "to be happy, pleased",
+    "vi": "vui mừng"
+   },
+   "ex": {
+    "de": "Carlos freut sich über den Besuch seiner Schwester.",
+    "en": "Carlos is happy about his sister's visit.",
+    "vi": "Carlos vui vì chị gái đến thăm."
+   }
+  },
+  {
+   "word": "husten",
+   "pos": "v",
+   "ipa": "huːstn̩",
+   "emoji": "😷",
+   "level": "A2",
+   "verb": {
+    "praes3": "hustet",
+    "perfekt": "hat gehustet"
+   },
+   "gl": {
+    "en": "to cough",
+    "vi": "ho"
+   },
+   "ex": {
+    "de": "James hustet seit gestern und ruht sich aus.",
+    "en": "James has been coughing since yesterday and is resting.",
+    "vi": "James ho từ hôm qua và đang nghỉ ngơi."
+   }
+  },
+  {
+   "word": "niesen",
+   "pos": "v",
+   "ipa": "niːzn̩",
+   "emoji": "🤧",
+   "level": "A2",
+   "verb": {
+    "praes3": "niest",
+    "perfekt": "hat geniest"
+   },
+   "gl": {
+    "en": "to sneeze",
+    "vi": "hắt hơi"
+   },
+   "ex": {
+    "de": "Ama niest, weil viel Staub in der Luft ist.",
+    "en": "Ama sneezes because there is a lot of dust in the air.",
+    "vi": "Ama hắt hơi vì trong không khí có nhiều bụi."
+   }
+  },
+  {
+   "word": "lächeln",
+   "pos": "v",
+   "ipa": "lɛçl̩n",
+   "emoji": "🙂",
+   "level": "A2",
+   "verb": {
+    "praes3": "lächelt",
+    "perfekt": "hat gelächelt"
+   },
+   "gl": {
+    "en": "to smile",
+    "vi": "mỉm cười"
+   },
+   "ex": {
+    "de": "Emma lächelt, als sie die Blumen sieht.",
+    "en": "Emma smiles when she sees the flowers.",
+    "vi": "Emma mỉm cười khi nhìn thấy những bông hoa."
+   }
+  },
+  {
+   "word": "weinen",
+   "pos": "v",
+   "ipa": "vaɪnən",
+   "emoji": "😢",
+   "level": "A2",
+   "verb": {
+    "praes3": "weint",
+    "perfekt": "hat geweint"
+   },
+   "gl": {
+    "en": "to cry",
+    "vi": "khóc"
+   },
+   "ex": {
+    "de": "Carlos weint leise bei dem traurigen Film.",
+    "en": "Carlos cries quietly during the sad film.",
+    "vi": "Carlos khóc lặng lẽ khi xem bộ phim buồn."
+   }
+  },
+  {
+   "word": "lachen",
+   "pos": "v",
+   "ipa": "laxən",
+   "emoji": "😂",
+   "level": "A2",
+   "verb": {
+    "praes3": "lacht",
+    "perfekt": "hat gelacht"
+   },
+   "gl": {
+    "en": "to laugh",
+    "vi": "cười"
+   },
+   "ex": {
+    "de": "Wir lachen über den Witz von James.",
+    "en": "We laugh at James's joke.",
+    "vi": "Chúng tôi cười vì câu đùa của James."
+   }
+  },
+  {
+   "word": "frieren",
+   "pos": "v",
+   "ipa": "fʁiːʁən",
+   "emoji": "🥶",
+   "level": "A2",
+   "verb": {
+    "praes3": "friert",
+    "perfekt": "hat gefroren"
+   },
+   "gl": {
+    "en": "to freeze, feel cold",
+    "vi": "lạnh cóng"
+   },
+   "ex": {
+    "de": "Ohne Jacke friert Ama im kalten Wind.",
+    "en": "Without a jacket, Ama is freezing in the cold wind.",
+    "vi": "Không có áo khoác, Ama lạnh cóng trong gió lạnh."
+   }
+  },
+  {
+   "word": "gesund",
+   "pos": "adj",
+   "ipa": "ɡəzʊnt",
+   "emoji": "🌿",
+   "level": "A2",
+   "gl": {
+    "en": "healthy",
+    "vi": "khỏe mạnh"
+   },
+   "ex": {
+    "de": "Viel Schlaf und Bewegung halten Emma gesund.",
+    "en": "Plenty of sleep and exercise keep Emma healthy.",
+    "vi": "Ngủ đủ và vận động giúp Emma khỏe mạnh."
+   }
+  },
+  {
+   "word": "müde",
+   "pos": "adj",
+   "ipa": "myːdə",
+   "emoji": "😴",
+   "level": "A2",
+   "gl": {
+    "en": "tired",
+    "vi": "mệt"
+   },
+   "ex": {
+    "de": "Ama ist müde und möchte früh schlafen.",
+    "en": "Ama is tired and wants to sleep early.",
+    "vi": "Ama mệt và muốn ngủ sớm."
+   }
+  },
+  {
+   "word": "traurig",
+   "pos": "adj",
+   "ipa": "tʁaʊʁɪç",
+   "emoji": "😢",
+   "level": "A2",
+   "gl": {
+    "en": "sad",
+    "vi": "buồn"
+   },
+   "ex": {
+    "de": "Carlos ist traurig, weil sein Vogel krank ist.",
+    "en": "Carlos is sad because his bird is ill.",
+    "vi": "Carlos buồn vì con chim của anh ấy bị ốm."
+   }
+  },
+  {
+   "word": "wütend",
+   "pos": "adj",
+   "ipa": "vyːtənt",
+   "emoji": "😠",
+   "level": "A2",
+   "gl": {
+    "en": "angry",
+    "vi": "tức giận"
+   },
+   "ex": {
+    "de": "James ist wütend über den lauten Lärm in der Nacht.",
+    "en": "James is angry about the loud noise at night.",
+    "vi": "James tức giận vì tiếng ồn lớn vào ban đêm."
+   }
+  },
+  {
+   "word": "nervös",
+   "pos": "adj",
+   "ipa": "nɛʁvøːs",
+   "emoji": "😬",
+   "level": "A2",
+   "gl": {
+    "en": "nervous",
+    "vi": "lo lắng"
+   },
+   "ex": {
+    "de": "Vor dem Gespräch ist Ama ein bisschen nervös.",
+    "en": "Ama is a bit nervous before the conversation.",
+    "vi": "Trước cuộc trò chuyện, Ama hơi lo lắng."
+   }
+  },
+  {
+   "word": "drinnen",
+   "pos": "adv",
+   "ipa": "dʁɪnən",
+   "emoji": "🏠",
+   "level": "A2",
+   "gl": {
+    "en": "inside, indoors",
+    "vi": "ở trong nhà"
+   },
+   "ex": {
+    "de": "Bei Regen bleiben die Kinder drinnen.",
+    "en": "When it rains, the children stay indoors.",
+    "vi": "Trời mưa thì trẻ con ở trong nhà."
+   }
+  },
+  {
+   "word": "seitdem",
+   "pos": "conj",
+   "ipa": "zaɪtdeːm",
+   "level": "A2",
+   "gl": {
+    "en": "since then",
+    "vi": "kể từ đó"
+   },
+   "ex": {
+    "de": "Seitdem es regnet, ist die Luft frisch.",
+    "en": "Since it started raining, the air is fresh.",
+    "vi": "Từ khi trời mưa, không khí trong lành."
+   }
+  },
+  {
+   "word": "Sport",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Sportarten",
+   "ipa": "ʃpɔʁt",
+   "emoji": "🏅",
+   "level": "A2",
+   "gl": {
+    "en": "sport",
+    "vi": "thể thao"
+   },
+   "ex": {
+    "de": "James macht dreimal pro Woche Sport.",
+    "en": "James does sport three times a week.",
+    "vi": "James tập thể thao ba lần một tuần."
+   }
+  },
+  {
+   "word": "Fußball",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Fußbälle",
+   "ipa": "fuːsbal",
+   "emoji": "⚽",
+   "level": "A2",
+   "gl": {
+    "en": "football",
+    "vi": "bóng đá"
+   },
+   "ex": {
+    "de": "Wir spielen am Samstag Fußball im Park.",
+    "en": "We play football in the park on Saturday.",
+    "vi": "Chúng tôi chơi bóng đá ở công viên vào thứ Bảy."
+   }
+  },
+  {
+   "word": "Training",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Trainings",
+   "ipa": "tʁeːnɪŋ",
+   "emoji": "🏋️",
+   "level": "A2",
+   "gl": {
+    "en": "training",
+    "vi": "buổi tập luyện"
+   },
+   "ex": {
+    "de": "Unser Training beginnt um sechs Uhr am Abend.",
+    "en": "Our training starts at six in the evening.",
+    "vi": "Buổi tập của chúng tôi bắt đầu lúc sáu giờ tối."
+   }
+  },
+  {
+   "word": "Mannschaft",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Mannschaften",
+   "ipa": "manʃaft",
+   "emoji": "👥",
+   "level": "A2",
+   "gl": {
+    "en": "team",
+    "vi": "đội, đội bóng"
+   },
+   "ex": {
+    "de": "Unsere Mannschaft trainiert jeden Dienstag zusammen.",
+    "en": "Our team trains together every Tuesday.",
+    "vi": "Đội của chúng tôi tập luyện cùng nhau mỗi thứ Ba."
+   }
+  },
+  {
+   "word": "Hobby",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Hobbys",
+   "ipa": "hɔbi",
+   "emoji": "🎨",
+   "level": "A2",
+   "gl": {
+    "en": "hobby",
+    "vi": "sở thích"
+   },
+   "ex": {
+    "de": "Emma hat ein neues Hobby: Sie malt Bilder.",
+    "en": "Emma has a new hobby: she paints pictures.",
+    "vi": "Emma có một sở thích mới: cô ấy vẽ tranh."
+   }
+  },
+  {
+   "word": "Konzert",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Konzerte",
+   "ipa": "kɔntsɛʁt",
+   "emoji": "🎵",
+   "level": "A2",
+   "gl": {
+    "en": "concert",
+    "vi": "buổi hòa nhạc"
+   },
+   "ex": {
+    "de": "Ama geht am Freitag mit Emma ins Konzert.",
+    "en": "Ama is going to a concert with Emma on Friday.",
+    "vi": "Ama sẽ đi nghe hòa nhạc với Emma vào thứ Sáu."
+   }
+  },
+  {
+   "word": "Theater",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Theater",
+   "ipa": "teaːtɐ",
+   "emoji": "🎭",
+   "level": "A2",
+   "gl": {
+    "en": "theatre",
+    "vi": "nhà hát"
+   },
+   "ex": {
+    "de": "James geht am Sonntag mit Carlos ins Theater.",
+    "en": "James is going to the theatre with Carlos on Sunday.",
+    "vi": "James sẽ đi nhà hát với Carlos vào Chủ nhật."
+   }
+  },
+  {
+   "word": "Museum",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Museen",
+   "ipa": "muzeːʊm",
+   "emoji": "🏛️",
+   "level": "A2",
+   "gl": {
+    "en": "museum",
+    "vi": "bảo tàng"
+   },
+   "ex": {
+    "de": "Im Museum sehen wir alte Bilder und Karten.",
+    "en": "In the museum we see old pictures and maps.",
+    "vi": "Trong bảo tàng, chúng tôi xem tranh và bản đồ cũ."
+   }
+  },
+  {
+   "word": "Geburtstag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Geburtstage",
+   "ipa": "ɡəbuːɐtstaːk",
+   "emoji": "🎂",
+   "level": "A2",
+   "gl": {
+    "en": "birthday",
+    "vi": "sinh nhật"
+   },
+   "ex": {
+    "de": "Carlos hat im Mai Geburtstag und feiert mit uns.",
+    "en": "Carlos has his birthday in May and celebrates with us.",
+    "vi": "Carlos có sinh nhật vào tháng Năm và ăn mừng cùng chúng tôi."
+   }
+  },
+  {
+   "word": "Geschenk",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Geschenke",
+   "ipa": "ɡəʃɛŋk",
+   "emoji": "🎁",
+   "level": "A2",
+   "gl": {
+    "en": "present, gift",
+    "vi": "món quà"
+   },
+   "ex": {
+    "de": "Ama kauft ein Geschenk für Emma.",
+    "en": "Ama is buying a present for Emma.",
+    "vi": "Ama mua một món quà cho Emma."
+   }
+  },
+  {
+   "word": "Einladung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Einladungen",
+   "ipa": "aɪnlaːdʊŋ",
+   "emoji": "✉️",
+   "level": "A2",
+   "gl": {
+    "en": "invitation",
+    "vi": "lời mời"
+   },
+   "ex": {
+    "de": "James bekommt eine Einladung zur Party am Freitag.",
+    "en": "James receives an invitation to the party on Friday.",
+    "vi": "James nhận được lời mời dự tiệc vào thứ Sáu."
+   }
+  },
+  {
+   "word": "Wochenende",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Wochenenden",
+   "ipa": "vɔxn̩ʔɛndə",
+   "emoji": "🌤️",
+   "level": "A2",
+   "gl": {
+    "en": "weekend",
+    "vi": "cuối tuần"
+   },
+   "ex": {
+    "de": "Am Wochenende schlafen wir lange und frühstücken zusammen.",
+    "en": "At the weekend we sleep late and have breakfast together.",
+    "vi": "Vào cuối tuần, chúng tôi ngủ muộn và ăn sáng cùng nhau."
+   }
+  },
+  {
+   "word": "Freizeit",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Freizeit",
+   "ipa": "fʁaɪtsaɪt",
+   "emoji": "🌴",
+   "level": "A2",
+   "gl": {
+    "en": "free time",
+    "vi": "thời gian rảnh"
+   },
+   "ex": {
+    "de": "In seiner Freizeit spielt Carlos Gitarre.",
+    "en": "In his free time, Carlos plays the guitar.",
+    "vi": "Vào thời gian rảnh, Carlos chơi ghi-ta."
+   }
+  },
+  {
+   "word": "Internet",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Internet",
+   "ipa": "ɪntɐnɛt",
+   "emoji": "🌐",
+   "level": "A2",
+   "gl": {
+    "en": "internet",
+    "vi": "mạng internet"
+   },
+   "ex": {
+    "de": "Emma sucht im Internet nach einem Rezept.",
+    "en": "Emma is looking for a recipe on the internet.",
+    "vi": "Emma đang tìm một công thức nấu ăn trên internet."
+   }
+  },
+  {
+   "word": "Kamera",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Kameras",
+   "ipa": "kaməʁa",
+   "emoji": "📷",
+   "level": "A2",
+   "gl": {
+    "en": "camera",
+    "vi": "máy ảnh"
+   },
+   "ex": {
+    "de": "James macht mit seiner Kamera schöne Bilder vom See.",
+    "en": "James takes beautiful pictures of the lake with his camera.",
+    "vi": "James chụp những bức ảnh đẹp về hồ bằng máy ảnh của anh ấy."
+   }
+  },
+  {
+   "word": "Bildschirm",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Bildschirme",
+   "ipa": "bɪltʃɪʁm",
+   "emoji": "🖥️",
+   "level": "A2",
+   "gl": {
+    "en": "screen",
+    "vi": "màn hình"
+   },
+   "ex": {
+    "de": "Ich lese die Nachricht auf dem Bildschirm.",
+    "en": "I read the message on the screen.",
+    "vi": "Tôi đọc tin nhắn trên màn hình."
+   }
+  },
+  {
+   "word": "E-Mail",
+   "pos": "n",
+   "gender": "f",
+   "plural": "E-Mails",
+   "ipa": "iːmeːl",
+   "emoji": "📧",
+   "level": "A2",
+   "gl": {
+    "en": "email",
+    "vi": "thư điện tử"
+   },
+   "ex": {
+    "de": "Die E-Mail von Carlos ist sehr kurz.",
+    "en": "The email from Carlos is very short.",
+    "vi": "Thư điện tử của Carlos rất ngắn."
+   }
+  },
+  {
+   "word": "fernsehen",
+   "pos": "v",
+   "ipa": "fɛʁnzeːən",
+   "emoji": "📺",
+   "level": "A2",
+   "verb": {
+    "praes3": "sieht fern",
+    "perfekt": "hat ferngesehen"
+   },
+   "gl": {
+    "en": "to watch tv",
+    "vi": "xem truyền hình"
+   },
+   "ex": {
+    "de": "Emma sieht am Abend gern fern.",
+    "en": "Emma likes watching TV in the evening.",
+    "vi": "Emma thích xem ti-vi vào buổi tối."
+   }
+  },
+  {
+   "word": "anrufen",
+   "pos": "v",
+   "ipa": "anʁuːfn̩",
+   "emoji": "📱",
+   "level": "A2",
+   "verb": {
+    "praes3": "ruft an",
+    "perfekt": "hat angerufen"
+   },
+   "gl": {
+    "en": "to call, phone",
+    "vi": "gọi điện thoại"
+   },
+   "ex": {
+    "de": "Carlos ruft Emma am Sonntag an.",
+    "en": "Carlos calls Emma on Sunday.",
+    "vi": "Carlos gọi điện cho Emma vào Chủ nhật."
+   }
+  },
+  {
+   "word": "bekommen",
+   "pos": "v",
+   "ipa": "bəkɔmən",
+   "emoji": "📦",
+   "level": "A2",
+   "verb": {
+    "praes3": "bekommt",
+    "perfekt": "hat bekommen"
+   },
+   "gl": {
+    "en": "to get, receive",
+    "vi": "nhận được"
+   },
+   "ex": {
+    "de": "James bekommt eine Antwort auf seine E-Mail.",
+    "en": "James receives a reply to his email.",
+    "vi": "James nhận được câu trả lời cho thư điện tử của anh ấy."
+   }
+  },
+  {
+   "word": "treffen",
+   "pos": "v",
+   "ipa": "tʁɛfn̩",
+   "emoji": "🤝",
+   "level": "A2",
+   "verb": {
+    "praes3": "trifft",
+    "perfekt": "hat getroffen"
+   },
+   "gl": {
+    "en": "to meet",
+    "vi": "gặp"
+   },
+   "ex": {
+    "de": "Wir treffen uns am Samstag im Park.",
+    "en": "We are meeting in the park on Saturday.",
+    "vi": "Chúng tôi gặp nhau ở công viên vào thứ Bảy."
+   }
+  },
+  {
+   "word": "wandern",
+   "pos": "v",
+   "ipa": "vandɐn",
+   "emoji": "🥾",
+   "level": "A2",
+   "verb": {
+    "praes3": "wandert",
+    "perfekt": "ist gewandert"
+   },
+   "gl": {
+    "en": "to hike",
+    "vi": "đi bộ đường dài"
+   },
+   "ex": {
+    "de": "Am Wochenende wandern wir im Wald.",
+    "en": "At the weekend we hike in the forest.",
+    "vi": "Cuối tuần chúng tôi đi bộ trong rừng."
+   }
+  },
+  {
+   "word": "grillen",
+   "pos": "v",
+   "ipa": "ɡʁɪlən",
+   "emoji": "🍖",
+   "level": "A2",
+   "verb": {
+    "praes3": "grillt",
+    "perfekt": "hat gegrillt"
+   },
+   "gl": {
+    "en": "to barbecue",
+    "vi": "nướng thịt ngoài trời"
+   },
+   "ex": {
+    "de": "Am Samstag grillen wir im Garten.",
+    "en": "On Saturday we barbecue in the garden.",
+    "vi": "Thứ bảy chúng tôi nướng thịt trong vườn."
+   }
+  },
+  {
+   "word": "feiern",
+   "pos": "v",
+   "ipa": "faɪɐn",
+   "emoji": "🥳",
+   "level": "A2",
+   "verb": {
+    "praes3": "feiert",
+    "perfekt": "hat gefeiert"
+   },
+   "gl": {
+    "en": "to celebrate",
+    "vi": "ăn mừng"
+   },
+   "ex": {
+    "de": "Wir feiern am Samstag zusammen im Garten.",
+    "en": "We celebrate together in the garden on Saturday.",
+    "vi": "Chúng tôi ăn mừng cùng nhau trong vườn vào thứ Bảy."
+   }
+  },
+  {
+   "word": "joggen",
+   "pos": "v",
+   "ipa": "dʒɔɡn̩",
+   "emoji": "🏃",
+   "level": "A2",
+   "verb": {
+    "praes3": "joggt",
+    "perfekt": "ist gejoggt"
+   },
+   "gl": {
+    "en": "to jog",
+    "vi": "chạy bộ nhẹ"
+   },
+   "ex": {
+    "de": "James joggt jeden Morgen im Park.",
+    "en": "James jogs in the park every morning.",
+    "vi": "James chạy bộ trong công viên mỗi sáng."
+   }
+  },
+  {
+   "word": "backen",
+   "pos": "v",
+   "ipa": "bakn̩",
+   "emoji": "🧁",
+   "level": "A2",
+   "verb": {
+    "praes3": "bäckt",
+    "perfekt": "hat gebacken"
+   },
+   "gl": {
+    "en": "to bake",
+    "vi": "nướng bánh"
+   },
+   "ex": {
+    "de": "Ama bäckt einen Kuchen für die Party.",
+    "en": "Ama bakes a cake for the party.",
+    "vi": "Ama nướng một chiếc bánh cho bữa tiệc."
+   }
+  },
+  {
+   "word": "verlieren",
+   "pos": "v",
+   "ipa": "fɛɐliːʁən",
+   "emoji": "😔",
+   "level": "A2",
+   "verb": {
+    "praes3": "verliert",
+    "perfekt": "hat verloren"
+   },
+   "gl": {
+    "en": "to lose",
+    "vi": "thua"
+   },
+   "ex": {
+    "de": "Emma verliert oft beim Kartenspielen gegen Ama.",
+    "en": "Emma often loses to Ama at card games.",
+    "vi": "Emma thường thua Ama khi chơi bài."
+   }
+  },
+  {
+   "word": "schwimmen",
+   "pos": "v",
+   "ipa": "ʃvɪmən",
+   "emoji": "🏊",
+   "level": "A2",
+   "verb": {
+    "praes3": "schwimmt",
+    "perfekt": "ist geschwommen"
+   },
+   "gl": {
+    "en": "to swim",
+    "vi": "bơi"
+   },
+   "ex": {
+    "de": "Im Sommer schwimmen wir jeden Tag im See.",
+    "en": "In summer we swim in the lake every day.",
+    "vi": "Vào mùa hè, chúng tôi bơi ở hồ mỗi ngày."
+   }
+  },
+  {
+   "word": "spannend",
+   "pos": "adj",
+   "ipa": "ʃpanənt",
+   "emoji": "🤩",
+   "level": "A2",
+   "gl": {
+    "en": "exciting",
+    "vi": "hấp dẫn"
+   },
+   "ex": {
+    "de": "Das Konzert gestern war sehr spannend.",
+    "en": "The concert yesterday was very exciting.",
+    "vi": "Buổi hòa nhạc hôm qua rất thú vị."
+   }
+  },
+  {
+   "word": "regelmäßig",
+   "pos": "adj",
+   "ipa": "ʁeːɡlmɛːsɪç",
+   "level": "A2",
+   "gl": {
+    "en": "regular, regularly",
+    "vi": "đều đặn"
+   },
+   "ex": {
+    "de": "Carlos macht regelmäßig Sport am Morgen.",
+    "en": "Carlos regularly does sport in the morning.",
+    "vi": "Carlos tập thể thao đều đặn vào buổi sáng."
+   }
+  },
+  {
+   "word": "aktiv",
+   "pos": "adj",
+   "ipa": "aktiːf",
+   "emoji": "🏃",
+   "level": "A2",
+   "gl": {
+    "en": "active",
+    "vi": "năng động"
+   },
+   "ex": {
+    "de": "Ama ist sehr aktiv und schwimmt jeden Morgen.",
+    "en": "Ama is very active and swims every morning.",
+    "vi": "Ama rất năng động và bơi mỗi buổi sáng."
+   }
+  },
+  {
+   "word": "dass",
+   "pos": "conj",
+   "ipa": "das",
+   "level": "A2",
+   "gl": {
+    "en": "that",
+    "vi": "rằng"
+   },
+   "ex": {
+    "de": "Ama sagt, dass sie morgen keine Zeit hat.",
+    "en": "Ama says that she has no time tomorrow.",
+    "vi": "Ama nói rằng ngày mai cô ấy không có thời gian."
+   }
+  },
+  {
+   "word": "morgens",
+   "pos": "adv",
+   "ipa": "mɔʁɡn̩s",
+   "emoji": "🌅",
+   "level": "A2",
+   "gl": {
+    "en": "in the morning",
+    "vi": "vào buổi sáng"
+   },
+   "ex": {
+    "de": "Morgens hört Emma gern Musik.",
+    "en": "In the morning Emma likes listening to music.",
+    "vi": "Buổi sáng Emma thích nghe nhạc."
+   }
+  },
+  {
+   "word": "meistens",
+   "pos": "adv",
+   "ipa": "maɪstn̩s",
+   "level": "A2",
+   "gl": {
+    "en": "mostly, usually",
+    "vi": "thường, đa phần"
+   },
+   "ex": {
+    "de": "Meistens frühstücke ich um sieben Uhr.",
+    "en": "I usually have breakfast at seven o'clock.",
+    "vi": "Tôi thường ăn sáng lúc bảy giờ."
+   }
+  },
+  {
+   "word": "selten",
+   "pos": "adv",
+   "ipa": "zɛltn̩",
+   "level": "A2",
+   "gl": {
+    "en": "rarely, seldom",
+    "vi": "hiếm khi"
+   },
+   "ex": {
+    "de": "Im Winter spielt Carlos selten Tennis.",
+    "en": "Carlos rarely plays tennis in winter.",
+    "vi": "Carlos hiếm khi chơi quần vợt vào mùa đông."
+   }
+  },
+  {
+   "word": "Gesellschaft",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Gesellschaften",
+   "ipa": "ɡəzɛlʃaft",
+   "level": "B1",
+   "gl": {
+    "en": "society",
+    "vi": "xã hội"
+   },
+   "ex": {
+    "de": "In unserer Gesellschaft helfen Nachbarn einander oft.",
+    "en": "In our society, neighbours often help each other.",
+    "vi": "Trong xã hội của chúng ta, hàng xóm thường giúp đỡ nhau."
+   }
+  },
+  {
+   "word": "Bürger",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Bürger",
+   "ipa": "bʏʁɡɐ",
+   "level": "B1",
+   "gl": {
+    "en": "citizen",
+    "vi": "công dân"
+   },
+   "ex": {
+    "de": "Jeder Bürger darf seine Meinung frei sagen.",
+    "en": "Every citizen may freely express his opinion.",
+    "vi": "Mỗi công dân đều được tự do nói ý kiến của mình."
+   }
+  },
+  {
+   "word": "Gemeinschaft",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Gemeinschaften",
+   "ipa": "ɡəmaɪnʃaft",
+   "level": "B1",
+   "gl": {
+    "en": "community",
+    "vi": "cộng đồng"
+   },
+   "ex": {
+    "de": "Unsere Gemeinschaft trifft sich einmal im Monat im Park.",
+    "en": "Our community meets once a month in the park.",
+    "vi": "Cộng đồng của chúng ta họp mặt mỗi tháng một lần ở công viên."
+   }
+  },
+  {
+   "word": "Öffentlichkeit",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Öffentlichkeit",
+   "ipa": "œfntlɪçkaɪt",
+   "level": "B1",
+   "gl": {
+    "en": "the public",
+    "vi": "công chúng"
+   },
+   "ex": {
+    "de": "Diese Nachricht ist für die Öffentlichkeit wichtig.",
+    "en": "This news is important for the public.",
+    "vi": "Tin tức này quan trọng đối với công chúng."
+   }
+  },
+  {
+   "word": "Zeitung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Zeitungen",
+   "ipa": "tsaɪtʊŋ",
+   "emoji": "📰",
+   "level": "B1",
+   "gl": {
+    "en": "newspaper",
+    "vi": "tờ báo"
+   },
+   "ex": {
+    "de": "Emma liest morgens die Zeitung beim Frühstück.",
+    "en": "Emma reads the newspaper at breakfast in the morning.",
+    "vi": "Emma đọc báo vào buổi sáng khi ăn sáng."
+   }
+  },
+  {
+   "word": "Presse",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Pressen",
+   "ipa": "pʁɛsə",
+   "emoji": "📰",
+   "level": "B1",
+   "gl": {
+    "en": "the press",
+    "vi": "báo chí"
+   },
+   "ex": {
+    "de": "Die Presse berichtet ausführlich über die neue Brücke.",
+    "en": "The press reports in detail about the new bridge.",
+    "vi": "Báo chí đưa tin chi tiết về cây cầu mới."
+   }
+  },
+  {
+   "word": "Bericht",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Berichte",
+   "ipa": "bəʁɪçt",
+   "level": "B1",
+   "gl": {
+    "en": "report",
+    "vi": "bản tin, báo cáo"
+   },
+   "ex": {
+    "de": "Sein Bericht über das Konzert war sehr interessant.",
+    "en": "His report about the concert was very interesting.",
+    "vi": "Bài tường thuật của anh ấy về buổi hòa nhạc rất thú vị."
+   }
+  },
+  {
+   "word": "Artikel",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Artikel",
+   "ipa": "aʁtɪkl̩",
+   "emoji": "📄",
+   "level": "B1",
+   "gl": {
+    "en": "article",
+    "vi": "bài báo"
+   },
+   "ex": {
+    "de": "Dieser Artikel erklärt das Thema in einfachen Worten.",
+    "en": "This article explains the topic in simple words.",
+    "vi": "Bài báo này giải thích chủ đề bằng những từ đơn giản."
+   }
+  },
+  {
+   "word": "Interview",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Interviews",
+   "ipa": "ɪntɐvjuː",
+   "emoji": "🎤",
+   "level": "B1",
+   "gl": {
+    "en": "interview",
+    "vi": "cuộc phỏng vấn"
+   },
+   "ex": {
+    "de": "Im Interview spricht die Sängerin über ihre Arbeit.",
+    "en": "In the interview, the singer talks about her work.",
+    "vi": "Trong cuộc phỏng vấn, nữ ca sĩ nói về công việc của mình."
+   }
+  },
+  {
+   "word": "Werbung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Werbungen",
+   "ipa": "vɛʁbʊŋ",
+   "emoji": "📢",
+   "level": "B1",
+   "gl": {
+    "en": "advertising, advertisement",
+    "vi": "quảng cáo"
+   },
+   "ex": {
+    "de": "Diese Werbung zeigt ein neues Fahrrad für Familien.",
+    "en": "This advertisement shows a new bicycle for families.",
+    "vi": "Quảng cáo này giới thiệu một chiếc xe đạp mới cho các gia đình."
+   }
+  },
+  {
+   "word": "Sender",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Sender",
+   "ipa": "zɛndɐ",
+   "emoji": "📺",
+   "level": "B1",
+   "gl": {
+    "en": "channel, station",
+    "vi": "kênh truyền hình"
+   },
+   "ex": {
+    "de": "Welcher Sender zeigt heute Abend den Film?",
+    "en": "Which channel is showing the film this evening?",
+    "vi": "Kênh nào chiếu bộ phim tối nay?"
+   }
+  },
+  {
+   "word": "Zuschauer",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Zuschauer",
+   "ipa": "tsuːʃaʊɐ",
+   "emoji": "👀",
+   "level": "B1",
+   "gl": {
+    "en": "viewer, spectator",
+    "vi": "khán giả"
+   },
+   "ex": {
+    "de": "Viele Zuschauer fanden die Sendung spannend und lustig.",
+    "en": "Many viewers found the programme exciting and funny.",
+    "vi": "Nhiều khán giả thấy chương trình hấp dẫn và vui nhộn."
+   }
+  },
+  {
+   "word": "Journalist",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Journalisten",
+   "ipa": "ʒʊʁnalɪst",
+   "level": "B1",
+   "gl": {
+    "en": "journalist",
+    "vi": "nhà báo"
+   },
+   "ex": {
+    "de": "Der Journalist stellt dem Bürgermeister drei Fragen.",
+    "en": "The journalist asks the mayor three questions.",
+    "vi": "Nhà báo đặt cho thị trưởng ba câu hỏi."
+   }
+  },
+  {
+   "word": "Diskussion",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Diskussionen",
+   "ipa": "dɪskʊsi̯oːn",
+   "level": "B1",
+   "gl": {
+    "en": "discussion",
+    "vi": "cuộc thảo luận"
+   },
+   "ex": {
+    "de": "Nach dem Film gab es eine lange Diskussion.",
+    "en": "After the film, there was a long discussion.",
+    "vi": "Sau bộ phim, đã có một cuộc thảo luận dài."
+   }
+  },
+  {
+   "word": "Debatte",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Debatten",
+   "ipa": "debatə",
+   "level": "B1",
+   "gl": {
+    "en": "debate",
+    "vi": "cuộc tranh luận"
+   },
+   "ex": {
+    "de": "Gestern dauerte die Debatte über neue Busse zwei Stunden.",
+    "en": "Yesterday, the debate about new buses lasted two hours.",
+    "vi": "Hôm qua, cuộc tranh luận về xe buýt mới kéo dài hai giờ."
+   }
+  },
+  {
+   "word": "Argument",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Argumente",
+   "ipa": "aʁɡumɛnt",
+   "level": "B1",
+   "gl": {
+    "en": "argument, reason",
+    "vi": "luận điểm, lý lẽ"
+   },
+   "ex": {
+    "de": "Ihr Argument war klar und leicht zu verstehen.",
+    "en": "Her argument was clear and easy to understand.",
+    "vi": "Luận điểm của cô ấy rõ ràng và dễ hiểu."
+   }
+  },
+  {
+   "word": "Vorteil",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Vorteile",
+   "ipa": "foːɐtaɪl",
+   "level": "B1",
+   "gl": {
+    "en": "advantage",
+    "vi": "ưu điểm, lợi thế"
+   },
+   "ex": {
+    "de": "Ein Vorteil dieser Wohnung ist die ruhige Lage.",
+    "en": "One advantage of this flat is its quiet location.",
+    "vi": "Một ưu điểm của căn hộ này là vị trí yên tĩnh."
+   }
+  },
+  {
+   "word": "Nachteil",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Nachteile",
+   "ipa": "naːxtaɪl",
+   "level": "B1",
+   "gl": {
+    "en": "disadvantage",
+    "vi": "nhược điểm"
+   },
+   "ex": {
+    "de": "Ein Nachteil ist der lange Weg zur Arbeit.",
+    "en": "One disadvantage is the long way to work.",
+    "vi": "Một nhược điểm là đường đi làm dài."
+   }
+  },
+  {
+   "word": "Unterschied",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Unterschiede",
+   "ipa": "ʊntɐʃiːt",
+   "level": "B1",
+   "gl": {
+    "en": "difference",
+    "vi": "sự khác biệt"
+   },
+   "ex": {
+    "de": "Der Unterschied zwischen beiden Plänen ist deutlich.",
+    "en": "The difference between the two plans is clear.",
+    "vi": "Sự khác biệt giữa hai kế hoạch rất rõ ràng."
+   }
+  },
+  {
+   "word": "Entwicklung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Entwicklungen",
+   "ipa": "ɛntvɪklʊŋ",
+   "level": "B1",
+   "gl": {
+    "en": "development",
+    "vi": "sự phát triển"
+   },
+   "ex": {
+    "de": "Durch die Entwicklung der Technik verändert sich unser Alltag stark.",
+    "en": "Through the development of technology, our everyday life is changing a lot.",
+    "vi": "Sự phát triển của công nghệ đang thay đổi mạnh mẽ đời sống hằng ngày của chúng ta."
+   }
+  },
+  {
+   "word": "Veränderung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Veränderungen",
+   "ipa": "fɛɐʔɛndəʁʊŋ",
+   "level": "B1",
+   "gl": {
+    "en": "change",
+    "vi": "sự thay đổi"
+   },
+   "ex": {
+    "de": "Jede Veränderung braucht Zeit und Geduld.",
+    "en": "Every change needs time and patience.",
+    "vi": "Mọi sự thay đổi đều cần thời gian và sự kiên nhẫn."
+   }
+  },
+  {
+   "word": "Vergangenheit",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Vergangenheiten",
+   "ipa": "fɛɐɡaŋənhaɪt",
+   "level": "B1",
+   "gl": {
+    "en": "past",
+    "vi": "quá khứ"
+   },
+   "ex": {
+    "de": "In der Vergangenheit gab es hier nur wenige Geschäfte.",
+    "en": "In the past, there were only a few shops here.",
+    "vi": "Trong quá khứ, ở đây chỉ có vài cửa hàng."
+   }
+  },
+  {
+   "word": "Gesetz",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Gesetze",
+   "ipa": "ɡəzɛts",
+   "level": "B1",
+   "gl": {
+    "en": "law",
+    "vi": "luật, đạo luật"
+   },
+   "ex": {
+    "de": "Dieses Gesetz schützt Tiere in der Natur.",
+    "en": "This law protects animals in nature.",
+    "vi": "Đạo luật này bảo vệ động vật trong tự nhiên."
+   }
+  },
+  {
+   "word": "Freiheit",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Freiheiten",
+   "ipa": "fʁaɪhaɪt",
+   "level": "B1",
+   "gl": {
+    "en": "freedom",
+    "vi": "tự do"
+   },
+   "ex": {
+    "de": "Freiheit bedeutet auch Verantwortung für andere Menschen.",
+    "en": "Freedom also means responsibility for other people.",
+    "vi": "Tự do cũng có nghĩa là trách nhiệm đối với người khác."
+   }
+  },
+  {
+   "word": "berichten",
+   "pos": "v",
+   "ipa": "bəʁɪçtn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "berichtet",
+    "perfekt": "hat berichtet"
+   },
+   "gl": {
+    "en": "to report",
+    "vi": "tường thuật, đưa tin"
+   },
+   "ex": {
+    "de": "Die Zeitung berichtet heute über ein neues Theater.",
+    "en": "The newspaper is reporting today on a new theatre.",
+    "vi": "Hôm nay tờ báo đưa tin về một nhà hát mới."
+   }
+  },
+  {
+   "word": "veröffentlichen",
+   "pos": "v",
+   "ipa": "fɛɐœfntlɪçn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "veröffentlicht",
+    "perfekt": "hat veröffentlicht"
+   },
+   "gl": {
+    "en": "to publish",
+    "vi": "xuất bản, công bố"
+   },
+   "ex": {
+    "de": "Ama veröffentlicht ihre Fotos in einer Zeitschrift.",
+    "en": "Ama publishes her photos in a magazine.",
+    "vi": "Ama đăng ảnh của mình trên một tạp chí."
+   }
+  },
+  {
+   "word": "diskutieren",
+   "pos": "v",
+   "ipa": "dɪskutiːʁən",
+   "level": "B1",
+   "verb": {
+    "praes3": "diskutiert",
+    "perfekt": "hat diskutiert"
+   },
+   "gl": {
+    "en": "to discuss",
+    "vi": "thảo luận"
+   },
+   "ex": {
+    "de": "Wir diskutieren am Abend über den neuen Plan.",
+    "en": "In the evening, we discuss the new plan.",
+    "vi": "Buổi tối chúng tôi thảo luận về kế hoạch mới."
+   }
+  },
+  {
+   "word": "behaupten",
+   "pos": "v",
+   "ipa": "bəhaʊptn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "behauptet",
+    "perfekt": "hat behauptet"
+   },
+   "gl": {
+    "en": "to claim",
+    "vi": "khẳng định, cho rằng"
+   },
+   "ex": {
+    "de": "Carlos behauptet, der Film sei sehr langweilig.",
+    "en": "Carlos claims that the film is very boring.",
+    "vi": "Carlos cho rằng bộ phim rất nhàm chán."
+   }
+  },
+  {
+   "word": "zustimmen",
+   "pos": "v",
+   "ipa": "tsuːʃtɪmən",
+   "level": "B1",
+   "verb": {
+    "praes3": "stimmt zu",
+    "perfekt": "hat zugestimmt"
+   },
+   "gl": {
+    "en": "to agree",
+    "vi": "đồng ý, tán thành"
+   },
+   "ex": {
+    "de": "Emma stimmt mir in diesem Punkt zu.",
+    "en": "Emma agrees with me on this point.",
+    "vi": "Emma đồng ý với tôi ở điểm này."
+   }
+  },
+  {
+   "word": "widersprechen",
+   "pos": "v",
+   "ipa": "viːdɐʃpʁɛçn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "widerspricht",
+    "perfekt": "hat widersprochen"
+   },
+   "gl": {
+    "en": "to contradict, disagree",
+    "vi": "phản đối, cãi lại"
+   },
+   "ex": {
+    "de": "James widerspricht seinem Kollegen nur selten.",
+    "en": "James rarely contradicts his colleague.",
+    "vi": "James hiếm khi phản đối đồng nghiệp của mình."
+   }
+  },
+  {
+   "word": "überzeugen",
+   "pos": "v",
+   "ipa": "yːbɐtsɔɪɡn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "überzeugt",
+    "perfekt": "hat überzeugt"
+   },
+   "gl": {
+    "en": "to convince",
+    "vi": "thuyết phục"
+   },
+   "ex": {
+    "de": "Ihre ruhige Art überzeugt viele Zuhörer.",
+    "en": "Her calm manner convinces many listeners.",
+    "vi": "Cách nói điềm tĩnh của cô ấy thuyết phục được nhiều người nghe."
+   }
+  },
+  {
+   "word": "entscheiden",
+   "pos": "v",
+   "ipa": "ɛntʃaɪdn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "entscheidet",
+    "perfekt": "hat entschieden"
+   },
+   "gl": {
+    "en": "to decide",
+    "vi": "quyết định"
+   },
+   "ex": {
+    "de": "Wir entscheiden morgen gemeinsam über die Reise.",
+    "en": "Tomorrow we will decide together about the trip.",
+    "vi": "Ngày mai chúng tôi sẽ cùng nhau quyết định về chuyến đi."
+   }
+  },
+  {
+   "word": "wählen",
+   "pos": "v",
+   "ipa": "vɛːlən",
+   "level": "B1",
+   "verb": {
+    "praes3": "wählt",
+    "perfekt": "hat gewählt"
+   },
+   "gl": {
+    "en": "to choose, vote",
+    "vi": "chọn, bầu chọn"
+   },
+   "ex": {
+    "de": "Die Bürger wählen am Sonntag einen neuen Bürgermeister.",
+    "en": "On Sunday, the citizens elect a new mayor.",
+    "vi": "Vào Chủ nhật, các công dân bầu một thị trưởng mới."
+   }
+  },
+  {
+   "word": "kritisieren",
+   "pos": "v",
+   "ipa": "kʁitiziːʁən",
+   "level": "B1",
+   "verb": {
+    "praes3": "kritisiert",
+    "perfekt": "hat kritisiert"
+   },
+   "gl": {
+    "en": "to criticise",
+    "vi": "phê bình, chỉ trích"
+   },
+   "ex": {
+    "de": "Viele Leser kritisieren den Artikel in ihren Briefen.",
+    "en": "Many readers criticise the article in their letters.",
+    "vi": "Nhiều độc giả phê bình bài báo trong thư của họ."
+   }
+  },
+  {
+   "word": "loben",
+   "pos": "v",
+   "ipa": "loːbn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "lobt",
+    "perfekt": "hat gelobt"
+   },
+   "gl": {
+    "en": "to praise",
+    "vi": "khen ngợi"
+   },
+   "ex": {
+    "de": "Die Lehrerin lobt Emma für ihre gute Präsentation.",
+    "en": "The teacher praises Emma for her good presentation.",
+    "vi": "Cô giáo khen Emma vì bài thuyết trình tốt của cô ấy."
+   }
+  },
+  {
+   "word": "öffentlich",
+   "pos": "adj",
+   "ipa": "œfntlɪç",
+   "level": "B1",
+   "gl": {
+    "en": "public",
+    "vi": "công cộng"
+   },
+   "ex": {
+    "de": "Der Park ist ein öffentlicher Ort für alle.",
+    "en": "The park is a public place for everyone.",
+    "vi": "Công viên là nơi công cộng dành cho mọi người."
+   }
+  },
+  {
+   "word": "privat",
+   "pos": "adj",
+   "ipa": "pʁivaːt",
+   "level": "B1",
+   "gl": {
+    "en": "private",
+    "vi": "riêng tư"
+   },
+   "ex": {
+    "de": "Diese Fotos sind privat und nur für meine Familie.",
+    "en": "These photos are private and only for my family.",
+    "vi": "Những bức ảnh này là riêng tư và chỉ dành cho gia đình tôi."
+   }
+  },
+  {
+   "word": "sozial",
+   "pos": "adj",
+   "ipa": "zotsi̯aːl",
+   "level": "B1",
+   "gl": {
+    "en": "social",
+    "vi": "xã hội, thuộc xã hội"
+   },
+   "ex": {
+    "de": "Soziale Projekte helfen älteren Menschen im Alltag.",
+    "en": "Social projects help older people in everyday life.",
+    "vi": "Các dự án xã hội giúp người cao tuổi trong đời sống hằng ngày."
+   }
+  },
+  {
+   "word": "kulturell",
+   "pos": "adj",
+   "ipa": "kʊltuʁɛl",
+   "level": "B1",
+   "gl": {
+    "en": "cultural",
+    "vi": "văn hóa"
+   },
+   "ex": {
+    "de": "Das Fest bietet viele kulturelle Angebote mit Musik.",
+    "en": "The festival offers many cultural activities with music.",
+    "vi": "Lễ hội có nhiều hoạt động văn hóa với âm nhạc."
+   }
+  },
+  {
+   "word": "modern",
+   "pos": "adj",
+   "ipa": "modɛʁn",
+   "level": "B1",
+   "gl": {
+    "en": "modern",
+    "vi": "hiện đại"
+   },
+   "ex": {
+    "de": "Das neue Museum wirkt hell und modern.",
+    "en": "The new museum looks bright and modern.",
+    "vi": "Bảo tàng mới trông sáng sủa và hiện đại."
+   }
+  },
+  {
+   "word": "traditionell",
+   "pos": "adj",
+   "ipa": "tʁaditsi̯onɛl",
+   "level": "B1",
+   "gl": {
+    "en": "traditional",
+    "vi": "truyền thống"
+   },
+   "ex": {
+    "de": "Zum Fest tragen viele Leute traditionelle Kleidung.",
+    "en": "At the festival, many people wear traditional clothes.",
+    "vi": "Vào lễ hội, nhiều người mặc trang phục truyền thống."
+   }
+  },
+  {
+   "word": "bekannt",
+   "pos": "adj",
+   "ipa": "bəkant",
+   "level": "B1",
+   "gl": {
+    "en": "well-known",
+    "vi": "nổi tiếng, quen thuộc"
+   },
+   "ex": {
+    "de": "Die Sängerin ist in vielen Ländern bekannt.",
+    "en": "The singer is well known in many countries.",
+    "vi": "Nữ ca sĩ nổi tiếng ở nhiều nước."
+   }
+  },
+  {
+   "word": "dagegen",
+   "pos": "adv",
+   "ipa": "daɡeːɡn̩",
+   "level": "B1",
+   "gl": {
+    "en": "against it",
+    "vi": "phản đối"
+   },
+   "ex": {
+    "de": "Viele Leute sind dagegen und sagen ihre Meinung offen.",
+    "en": "Many people are against it and openly say their opinion.",
+    "vi": "Nhiều người phản đối điều đó và công khai nói ý kiến của mình."
+   }
+  },
+  {
+   "word": "übrigens",
+   "pos": "adv",
+   "ipa": "yːbʁɪɡəns",
+   "level": "B1",
+   "gl": {
+    "en": "by the way",
+    "vi": "nhân tiện"
+   },
+   "ex": {
+    "de": "Übrigens beginnt das Interview heute erst um acht.",
+    "en": "By the way, the interview only starts at eight today.",
+    "vi": "Nhân tiện, cuộc phỏng vấn hôm nay tám giờ mới bắt đầu."
+   }
+  },
+  {
+   "word": "jedenfalls",
+   "pos": "adv",
+   "ipa": "jeːdn̩fals",
+   "level": "B1",
+   "gl": {
+    "en": "in any case",
+    "vi": "dù sao, ít nhất"
+   },
+   "ex": {
+    "de": "Jedenfalls sollten wir zuerst alle Meinungen hören.",
+    "en": "In any case, we should first hear all opinions.",
+    "vi": "Dù sao thì trước tiên chúng ta nên lắng nghe mọi ý kiến."
+   }
+  },
+  {
+   "word": "besonders",
+   "pos": "adv",
+   "ipa": "bəzɔndɐs",
+   "level": "B1",
+   "gl": {
+    "en": "especially",
+    "vi": "đặc biệt"
+   },
+   "ex": {
+    "de": "Dieses Thema ist für junge Leute besonders wichtig.",
+    "en": "This topic is especially important for young people.",
+    "vi": "Chủ đề này đặc biệt quan trọng đối với người trẻ."
+   }
+  },
+  {
+   "word": "Gehalt",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Gehälter",
+   "ipa": "ɡəhalt",
+   "emoji": "💶",
+   "level": "B1",
+   "gl": {
+    "en": "salary",
+    "vi": "lương"
+   },
+   "ex": {
+    "de": "Emma bekommt ihr Gehalt am Monatsende auf ihr Konto.",
+    "en": "Emma receives her salary in her account at the end of the month.",
+    "vi": "Emma nhận lương vào tài khoản vào cuối tháng."
+   }
+  },
+  {
+   "word": "Konto",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Konten",
+   "ipa": "kɔnto",
+   "emoji": "🏧",
+   "level": "B1",
+   "gl": {
+    "en": "account",
+    "vi": "tài khoản"
+   },
+   "ex": {
+    "de": "Carlos eröffnet ein Konto bei einer Bank in seiner Nähe.",
+    "en": "Carlos opens an account at a bank near him.",
+    "vi": "Carlos mở một tài khoản tại ngân hàng gần nơi ở."
+   }
+  },
+  {
+   "word": "Bank",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Banken",
+   "ipa": "baŋk",
+   "emoji": "🏦",
+   "level": "B1",
+   "gl": {
+    "en": "bank",
+    "vi": "ngân hàng"
+   },
+   "ex": {
+    "de": "Die Bank ist am Samstag geschlossen, aber der Automat funktioniert.",
+    "en": "The bank is closed on Saturday, but the cash machine works.",
+    "vi": "Ngân hàng đóng cửa vào thứ Bảy, nhưng máy rút tiền vẫn hoạt động."
+   }
+  },
+  {
+   "word": "Kredit",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Kredite",
+   "ipa": "kʁediːt",
+   "emoji": "💳",
+   "level": "B1",
+   "gl": {
+    "en": "loan",
+    "vi": "khoản vay"
+   },
+   "ex": {
+    "de": "James nimmt einen Kredit für ein neues Auto auf.",
+    "en": "James takes out a loan for a new car.",
+    "vi": "James vay một khoản tiền để mua xe mới."
+   }
+  },
+  {
+   "word": "Schulden",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Schulden",
+   "ipa": "ʃʊldn̩",
+   "emoji": "📉",
+   "level": "B1",
+   "gl": {
+    "en": "debts",
+    "vi": "các khoản nợ"
+   },
+   "ex": {
+    "de": "Ama möchte ihre Schulden Schritt für Schritt zurückzahlen.",
+    "en": "Ama wants to pay back her debts step by step.",
+    "vi": "Ama muốn trả dần các khoản nợ của mình."
+   }
+  },
+  {
+   "word": "Steuer",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Steuern",
+   "ipa": "ʃtɔɪɐ",
+   "level": "B1",
+   "gl": {
+    "en": "tax",
+    "vi": "thuế"
+   },
+   "ex": {
+    "de": "Die Steuer wird direkt vom Gehalt abgezogen.",
+    "en": "The tax is deducted directly from the salary.",
+    "vi": "Thuế được trừ trực tiếp vào lương."
+   }
+  },
+  {
+   "word": "Versicherung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Versicherungen",
+   "ipa": "fɛɐzɪçəʁʊŋ",
+   "emoji": "🛡️",
+   "level": "B1",
+   "gl": {
+    "en": "insurance",
+    "vi": "bảo hiểm"
+   },
+   "ex": {
+    "de": "Eine gute Versicherung schützt uns bei einem Unfall.",
+    "en": "Good insurance protects us in case of an accident.",
+    "vi": "Bảo hiểm tốt bảo vệ chúng ta khi xảy ra tai nạn."
+   }
+  },
+  {
+   "word": "Vertrag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Verträge",
+   "ipa": "fɛɐtʁaːk",
+   "emoji": "📝",
+   "level": "B1",
+   "gl": {
+    "en": "contract",
+    "vi": "hợp đồng"
+   },
+   "ex": {
+    "de": "Bitte lesen Sie den Vertrag genau, bevor Sie unterschreiben.",
+    "en": "Please read the contract carefully before you sign.",
+    "vi": "Vui lòng đọc kỹ hợp đồng trước khi ký."
+   }
+  },
+  {
+   "word": "Unterschrift",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Unterschriften",
+   "ipa": "ʊntɐʃʁɪft",
+   "emoji": "✍️",
+   "level": "B1",
+   "gl": {
+    "en": "signature",
+    "vi": "chữ ký"
+   },
+   "ex": {
+    "de": "Ihre Unterschrift fehlt noch unten auf dem Formular.",
+    "en": "Your signature is still missing at the bottom of the form.",
+    "vi": "Chữ ký của bạn vẫn còn thiếu ở cuối mẫu đơn."
+   }
+  },
+  {
+   "word": "Dokument",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Dokumente",
+   "ipa": "dokumɛnt",
+   "emoji": "📄",
+   "level": "B1",
+   "gl": {
+    "en": "document",
+    "vi": "tài liệu, giấy tờ"
+   },
+   "ex": {
+    "de": "Dieses Dokument ist wichtig, also bewahren Sie es sicher auf.",
+    "en": "This document is important, so keep it in a safe place.",
+    "vi": "Tài liệu này quan trọng, vì vậy hãy cất giữ cẩn thận."
+   }
+  },
+  {
+   "word": "Formular",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Formulare",
+   "ipa": "fɔʁmulaːɐ",
+   "emoji": "📋",
+   "level": "B1",
+   "gl": {
+    "en": "form",
+    "vi": "mẫu đơn, biểu mẫu"
+   },
+   "ex": {
+    "de": "Füllen Sie das Formular bitte mit einem blauen Stift aus.",
+    "en": "Please fill in the form with a blue pen.",
+    "vi": "Vui lòng điền mẫu đơn bằng bút xanh."
+   }
+  },
+  {
+   "word": "Antrag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Anträge",
+   "ipa": "antʁaːk",
+   "emoji": "📨",
+   "level": "B1",
+   "gl": {
+    "en": "application",
+    "vi": "đơn xin, hồ sơ xin"
+   },
+   "ex": {
+    "de": "Der Antrag muss bis Freitag bei der Behörde sein.",
+    "en": "The application must reach the office by Friday.",
+    "vi": "Đơn xin phải đến cơ quan trước thứ Sáu."
+   }
+  },
+  {
+   "word": "Ausweis",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Ausweise",
+   "ipa": "aʊsvaɪs",
+   "emoji": "🪪",
+   "level": "B1",
+   "gl": {
+    "en": "identity card",
+    "vi": "thẻ căn cước, giấy tờ tùy thân"
+   },
+   "ex": {
+    "de": "Zeigen Sie bitte Ihren Ausweis an der Rezeption.",
+    "en": "Please show your identity card at reception.",
+    "vi": "Vui lòng xuất trình giấy tờ tùy thân tại quầy lễ tân."
+   }
+  },
+  {
+   "word": "Bescheinigung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Bescheinigungen",
+   "ipa": "bəʃaɪnɪɡʊŋ",
+   "emoji": "📜",
+   "level": "B1",
+   "gl": {
+    "en": "certificate",
+    "vi": "giấy chứng nhận"
+   },
+   "ex": {
+    "de": "Der Arzt gibt Emma eine Bescheinigung für ihren Arbeitgeber.",
+    "en": "The doctor gives Emma a certificate for her employer.",
+    "vi": "Bác sĩ cấp cho Emma một giấy chứng nhận để nộp cho người sử dụng lao động."
+   }
+  },
+  {
+   "word": "Rechnung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Rechnungen",
+   "ipa": "ʁɛçnʊŋ",
+   "emoji": "🧾",
+   "level": "B1",
+   "gl": {
+    "en": "bill, invoice",
+    "vi": "hóa đơn"
+   },
+   "ex": {
+    "de": "Diese Rechnung für die Reparatur ist höher als erwartet.",
+    "en": "This bill for the repair is higher than expected.",
+    "vi": "Hóa đơn sửa chữa này cao hơn dự kiến."
+   }
+  },
+  {
+   "word": "Quittung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Quittungen",
+   "ipa": "kvɪtʊŋ",
+   "level": "B1",
+   "gl": {
+    "en": "receipt",
+    "vi": "biên lai"
+   },
+   "ex": {
+    "de": "Bewahren Sie die Quittung auf, falls das Gerät kaputtgeht.",
+    "en": "Keep the receipt in case the device breaks.",
+    "vi": "Hãy giữ biên lai phòng khi thiết bị bị hỏng."
+   }
+  },
+  {
+   "word": "Betrag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Beträge",
+   "ipa": "bətraːk",
+   "level": "B1",
+   "gl": {
+    "en": "amount",
+    "vi": "số tiền"
+   },
+   "ex": {
+    "de": "Der Betrag auf der Rechnung ist leider falsch.",
+    "en": "The amount on the bill is unfortunately wrong.",
+    "vi": "Số tiền trên hóa đơn tiếc là bị sai."
+   }
+  },
+  {
+   "word": "Überweisung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Überweisungen",
+   "ipa": "yːbɐvaɪzʊŋ",
+   "emoji": "📲",
+   "level": "B1",
+   "gl": {
+    "en": "bank transfer",
+    "vi": "chuyển khoản"
+   },
+   "ex": {
+    "de": "Die Überweisung dauert meistens einen Werktag.",
+    "en": "The bank transfer usually takes one working day.",
+    "vi": "Việc chuyển khoản thường mất một ngày làm việc."
+   }
+  },
+  {
+   "word": "Bargeld",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Bargeld",
+   "ipa": "baːɐɡɛlt",
+   "emoji": "💵",
+   "level": "B1",
+   "gl": {
+    "en": "cash",
+    "vi": "tiền mặt"
+   },
+   "ex": {
+    "de": "Ich habe kein Bargeld dabei und zahle mit Karte.",
+    "en": "I have no cash with me, so I pay by card.",
+    "vi": "Tôi không mang theo tiền mặt nên thanh toán bằng thẻ."
+   }
+  },
+  {
+   "word": "Lebenslauf",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Lebensläufe",
+   "ipa": "leːbənslaʊf",
+   "emoji": "🗂️",
+   "level": "B1",
+   "gl": {
+    "en": "curriculum vitae",
+    "vi": "sơ yếu lý lịch"
+   },
+   "ex": {
+    "de": "Emmas Lebenslauf ist kurz und klar aufgebaut.",
+    "en": "Emma's curriculum vitae is short and clearly structured.",
+    "vi": "Sơ yếu lý lịch của Emma ngắn gọn và trình bày rõ ràng."
+   }
+  },
+  {
+   "word": "Bewerbung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Bewerbungen",
+   "ipa": "bəvɛʁbʊŋ",
+   "emoji": "📩",
+   "level": "B1",
+   "gl": {
+    "en": "job application",
+    "vi": "hồ sơ ứng tuyển"
+   },
+   "ex": {
+    "de": "Carlos schickt seine Bewerbung an eine Firma in der Nähe.",
+    "en": "Carlos sends his job application to a company nearby.",
+    "vi": "Carlos gửi hồ sơ ứng tuyển tới một công ty gần đó."
+   }
+  },
+  {
+   "word": "Vorstellungsgespräch",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Vorstellungsgespräche",
+   "ipa": "foːɐʃtɛlʊŋsɡəʃpʁɛːç",
+   "emoji": "🤝",
+   "level": "B1",
+   "gl": {
+    "en": "job interview",
+    "vi": "buổi phỏng vấn xin việc"
+   },
+   "ex": {
+    "de": "Das Vorstellungsgespräch dauert etwa eine halbe Stunde.",
+    "en": "The job interview lasts about half an hour.",
+    "vi": "Buổi phỏng vấn xin việc kéo dài khoảng nửa giờ."
+   }
+  },
+  {
+   "word": "Stelle",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Stellen",
+   "ipa": "ʃtɛlə",
+   "emoji": "📌",
+   "level": "B1",
+   "gl": {
+    "en": "job, position",
+    "vi": "vị trí công việc"
+   },
+   "ex": {
+    "de": "Ama hat eine neue Stelle in einem Krankenhaus gefunden.",
+    "en": "Ama has found a new job in a hospital.",
+    "vi": "Ama đã tìm được một công việc mới tại bệnh viện."
+   }
+  },
+  {
+   "word": "Abteilung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Abteilungen",
+   "ipa": "aptaɪlʊŋ",
+   "emoji": "🏢",
+   "level": "B1",
+   "gl": {
+    "en": "department",
+    "vi": "phòng ban, bộ phận"
+   },
+   "ex": {
+    "de": "Unsere Abteilung hat zehn Mitarbeiter und eine neue Leitung.",
+    "en": "Our department has ten employees and a new head.",
+    "vi": "Phòng ban của chúng tôi có mười nhân viên và một trưởng phòng mới."
+   }
+  },
+  {
+   "word": "Frist",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Fristen",
+   "ipa": "fʁɪst",
+   "emoji": "⏰",
+   "level": "B1",
+   "gl": {
+    "en": "deadline",
+    "vi": "thời hạn"
+   },
+   "ex": {
+    "de": "Die Frist für die Bewerbung endet am Freitag.",
+    "en": "The deadline for the application ends on Friday.",
+    "vi": "Thời hạn nộp hồ sơ ứng tuyển kết thúc vào thứ Sáu."
+   }
+  },
+  {
+   "word": "Mitarbeiter",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Mitarbeiter",
+   "ipa": "mɪtaʁbaɪtɐ",
+   "emoji": "👥",
+   "level": "B1",
+   "gl": {
+    "en": "employee, colleague",
+    "vi": "nhân viên"
+   },
+   "ex": {
+    "de": "Ein neuer Mitarbeiter beginnt am Montag in unserer Abteilung.",
+    "en": "A new employee starts in our department on Monday.",
+    "vi": "Một nhân viên mới bắt đầu làm việc tại phòng ban của chúng tôi vào thứ Hai."
+   }
+  },
+  {
+   "word": "sparen",
+   "pos": "v",
+   "ipa": "ʃpaːʁən",
+   "emoji": "🐷",
+   "level": "B1",
+   "verb": {
+    "praes3": "spart",
+    "perfekt": "hat gespart"
+   },
+   "gl": {
+    "en": "to save",
+    "vi": "tiết kiệm"
+   },
+   "ex": {
+    "de": "Wir sparen jeden Monat Geld für eine Reise.",
+    "en": "We save money every month for a trip.",
+    "vi": "Chúng tôi tiết kiệm tiền mỗi tháng cho một chuyến đi."
+   }
+  },
+  {
+   "word": "ausgeben",
+   "pos": "v",
+   "ipa": "aʊsɡeːbn̩",
+   "emoji": "🛒",
+   "level": "B1",
+   "verb": {
+    "praes3": "gibt aus",
+    "perfekt": "hat ausgegeben"
+   },
+   "gl": {
+    "en": "to spend",
+    "vi": "chi tiêu"
+   },
+   "ex": {
+    "de": "James gibt zu viel Geld für Kleidung aus.",
+    "en": "James spends too much money on clothes.",
+    "vi": "James chi quá nhiều tiền cho quần áo."
+   }
+  },
+  {
+   "word": "leihen",
+   "pos": "v",
+   "ipa": "laɪən",
+   "emoji": "🤲",
+   "level": "B1",
+   "verb": {
+    "praes3": "leiht",
+    "perfekt": "hat geliehen"
+   },
+   "gl": {
+    "en": "to lend, borrow",
+    "vi": "cho vay, mượn"
+   },
+   "ex": {
+    "de": "Kannst du mir bis morgen zehn Euro leihen?",
+    "en": "Can you lend me ten euros until tomorrow?",
+    "vi": "Bạn có thể cho mình vay mười euro đến ngày mai không?"
+   }
+  },
+  {
+   "word": "zurückzahlen",
+   "pos": "v",
+   "ipa": "tsurʏktsaːlən",
+   "emoji": "↩️",
+   "level": "B1",
+   "verb": {
+    "praes3": "zahlt zurück",
+    "perfekt": "hat zurückgezahlt"
+   },
+   "gl": {
+    "en": "to pay back",
+    "vi": "trả lại tiền"
+   },
+   "ex": {
+    "de": "Emma zahlt das Geld nächste Woche an Carlos zurück.",
+    "en": "Emma pays the money back to Carlos next week.",
+    "vi": "Emma sẽ trả lại tiền cho Carlos vào tuần tới."
+   }
+  },
+  {
+   "word": "überweisen",
+   "pos": "v",
+   "ipa": "yːbɐvaɪzn̩",
+   "emoji": "💸",
+   "level": "B1",
+   "verb": {
+    "praes3": "überweist",
+    "perfekt": "hat überwiesen"
+   },
+   "gl": {
+    "en": "to transfer money",
+    "vi": "chuyển khoản"
+   },
+   "ex": {
+    "de": "Ich überweise die Miete am ersten Tag des Monats.",
+    "en": "I transfer the rent on the first day of the month.",
+    "vi": "Tôi chuyển tiền thuê nhà vào ngày đầu tháng."
+   }
+  },
+  {
+   "word": "unterschreiben",
+   "pos": "v",
+   "ipa": "ʊntɐʃʁaɪbn̩",
+   "emoji": "🖊️",
+   "level": "B1",
+   "verb": {
+    "praes3": "unterschreibt",
+    "perfekt": "hat unterschrieben"
+   },
+   "gl": {
+    "en": "to sign",
+    "vi": "ký tên"
+   },
+   "ex": {
+    "de": "Sie müssen hier unten links unterschreiben.",
+    "en": "You must sign here at the bottom left.",
+    "vi": "Bạn phải ký ở góc dưới bên trái này."
+   }
+  },
+  {
+   "word": "beantragen",
+   "pos": "v",
+   "ipa": "bəantʁaːɡn̩",
+   "emoji": "📨",
+   "level": "B1",
+   "verb": {
+    "praes3": "beantragt",
+    "perfekt": "hat beantragt"
+   },
+   "gl": {
+    "en": "to apply for",
+    "vi": "xin cấp, nộp đơn xin"
+   },
+   "ex": {
+    "de": "Ama beantragt einen neuen Ausweis beim Amt.",
+    "en": "Ama applies for a new identity card at the office.",
+    "vi": "Ama nộp đơn xin cấp giấy tờ tùy thân mới tại cơ quan."
+   }
+  },
+  {
+   "word": "kündigen",
+   "pos": "v",
+   "ipa": "kʏndɪɡn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "kündigt",
+    "perfekt": "hat gekündigt"
+   },
+   "gl": {
+    "en": "to cancel, resign",
+    "vi": "hủy hợp đồng, thôi việc"
+   },
+   "ex": {
+    "de": "James möchte seinen Vertrag zum Monatsende kündigen.",
+    "en": "James wants to cancel his contract at the end of the month.",
+    "vi": "James muốn hủy hợp đồng vào cuối tháng."
+   }
+  },
+  {
+   "word": "einstellen",
+   "pos": "v",
+   "ipa": "aɪnʃtɛlən",
+   "level": "B1",
+   "verb": {
+    "praes3": "stellt ein",
+    "perfekt": "hat eingestellt"
+   },
+   "gl": {
+    "en": "to hire",
+    "vi": "tuyển dụng"
+   },
+   "ex": {
+    "de": "Die Firma stellt im Frühjahr drei neue Mitarbeiter ein.",
+    "en": "The company hires three new employees in spring.",
+    "vi": "Công ty tuyển ba nhân viên mới vào mùa xuân."
+   }
+  },
+  {
+   "word": "entlassen",
+   "pos": "v",
+   "ipa": "ɛntlasn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "entlässt",
+    "perfekt": "hat entlassen"
+   },
+   "gl": {
+    "en": "to dismiss, lay off",
+    "vi": "sa thải, cho thôi việc"
+   },
+   "ex": {
+    "de": "Leider musste die Firma einige Mitarbeiter entlassen.",
+    "en": "Unfortunately, the company had to lay off some employees.",
+    "vi": "Tiếc là công ty đã phải cho một số nhân viên thôi việc."
+   }
+  },
+  {
+   "word": "bewerben",
+   "pos": "v",
+   "ipa": "bəvɛʁbn̩",
+   "emoji": "📧",
+   "level": "B1",
+   "verb": {
+    "praes3": "bewirbt sich",
+    "perfekt": "hat sich beworben"
+   },
+   "gl": {
+    "en": "to apply for a job",
+    "vi": "ứng tuyển"
+   },
+   "ex": {
+    "de": "Emma bewirbt sich um eine Stelle als Lehrerin.",
+    "en": "Emma applies for a job as a teacher.",
+    "vi": "Emma ứng tuyển vị trí giáo viên."
+   }
+  },
+  {
+   "word": "selbstständig",
+   "pos": "adj",
+   "ipa": "zɛlpstʃtɛndɪç",
+   "level": "B1",
+   "gl": {
+    "en": "self-employed",
+    "vi": "tự kinh doanh, làm tự do"
+   },
+   "ex": {
+    "de": "Carlos ist selbstständig und arbeitet von zu Hause.",
+    "en": "Carlos is self-employed and works from home.",
+    "vi": "Carlos làm tự do và làm việc tại nhà."
+   }
+  },
+  {
+   "word": "arbeitslos",
+   "pos": "adj",
+   "ipa": "aʁbaɪtsloːs",
+   "level": "B1",
+   "gl": {
+    "en": "unemployed",
+    "vi": "thất nghiệp"
+   },
+   "ex": {
+    "de": "James ist seit zwei Monaten arbeitslos und sucht eine Stelle.",
+    "en": "James has been unemployed for two months and is looking for a job.",
+    "vi": "James thất nghiệp hai tháng nay và đang tìm việc."
+   }
+  },
+  {
+   "word": "beruflich",
+   "pos": "adj",
+   "ipa": "bəʁuːflɪç",
+   "level": "B1",
+   "gl": {
+    "en": "professional, work-related",
+    "vi": "thuộc công việc, nghề nghiệp"
+   },
+   "ex": {
+    "de": "Ama reist beruflich oft in andere Städte.",
+    "en": "Ama often travels to other cities for work.",
+    "vi": "Ama thường đi công tác tới các thành phố khác."
+   }
+  },
+  {
+   "word": "finanziell",
+   "pos": "adj",
+   "ipa": "finantsiɛl",
+   "level": "B1",
+   "gl": {
+    "en": "financial",
+    "vi": "thuộc tài chính"
+   },
+   "ex": {
+    "de": "Finanziell hat die Familie gerade eine schwierige Zeit.",
+    "en": "The family is having a difficult time financially at the moment.",
+    "vi": "Gia đình đang trải qua giai đoạn khó khăn về tài chính."
+   }
+  },
+  {
+   "word": "schriftlich",
+   "pos": "adj",
+   "ipa": "ʃʁɪftlɪç",
+   "level": "B1",
+   "gl": {
+    "en": "in writing",
+    "vi": "bằng văn bản"
+   },
+   "ex": {
+    "de": "Bitte bestätigen Sie den Termin schriftlich per E-Mail.",
+    "en": "Please confirm the appointment in writing by email.",
+    "vi": "Vui lòng xác nhận lịch hẹn bằng văn bản qua email."
+   }
+  },
+  {
+   "word": "gültig",
+   "pos": "adj",
+   "ipa": "ɡʏltɪç",
+   "emoji": "✅",
+   "level": "B1",
+   "gl": {
+    "en": "valid",
+    "vi": "còn hiệu lực"
+   },
+   "ex": {
+    "de": "Mein Ausweis ist noch drei Jahre gültig.",
+    "en": "My identity card is still valid for three years.",
+    "vi": "Giấy tờ tùy thân của tôi còn hiệu lực ba năm nữa."
+   }
+  },
+  {
+   "word": "zuständig",
+   "pos": "adj",
+   "ipa": "tsuːʃtɛndɪç",
+   "level": "B1",
+   "gl": {
+    "en": "responsible",
+    "vi": "phụ trách, có trách nhiệm"
+   },
+   "ex": {
+    "de": "Emma ist für unsere Abteilung zuständig.",
+    "en": "Emma is responsible for our department.",
+    "vi": "Emma phụ trách phòng ban của chúng tôi."
+   }
+  },
+  {
+   "word": "monatlich",
+   "pos": "adv",
+   "ipa": "moːnatlɪç",
+   "emoji": "📅",
+   "level": "B1",
+   "gl": {
+    "en": "monthly",
+    "vi": "hằng tháng"
+   },
+   "ex": {
+    "de": "Monatlich wird die Miete von meinem Konto abgebucht.",
+    "en": "The rent is debited from my account monthly.",
+    "vi": "Tiền thuê nhà được trừ hằng tháng từ tài khoản của tôi."
+   }
+  },
+  {
+   "word": "jährlich",
+   "pos": "adv",
+   "ipa": "jɛːɐlɪç",
+   "emoji": "🗓️",
+   "level": "B1",
+   "gl": {
+    "en": "yearly",
+    "vi": "hằng năm"
+   },
+   "ex": {
+    "de": "Wir zahlen die Versicherung jährlich statt monatlich.",
+    "en": "We pay the insurance yearly instead of monthly.",
+    "vi": "Chúng tôi đóng bảo hiểm hằng năm thay vì hằng tháng."
+   }
+  },
+  {
+   "word": "rechtzeitig",
+   "pos": "adv",
+   "ipa": "ʁɛçttsaɪtɪç",
+   "level": "B1",
+   "gl": {
+    "en": "in good time",
+    "vi": "kịp thời, đúng hạn"
+   },
+   "ex": {
+    "de": "Schicken Sie den Antrag bitte rechtzeitig ab.",
+    "en": "Please send the application in good time.",
+    "vi": "Vui lòng gửi đơn xin đúng hạn."
+   }
+  },
+  {
+   "word": "dringend",
+   "pos": "adv",
+   "ipa": "dʁɪŋənt",
+   "emoji": "⏰",
+   "level": "B1",
+   "gl": {
+    "en": "urgently",
+    "vi": "khẩn cấp, gấp"
+   },
+   "ex": {
+    "de": "Neue Mitarbeiter braucht die Firma dringend.",
+    "en": "The company urgently needs new employees.",
+    "vi": "Công ty cần gấp nhân viên mới."
+   }
+  },
+  {
+   "word": "innerhalb",
+   "pos": "prep",
+   "ipa": "ɪnɐhalp",
+   "level": "B1",
+   "gl": {
+    "en": "within",
+    "vi": "trong vòng"
+   },
+   "ex": {
+    "de": "Antworten Sie bitte innerhalb einer Woche auf unsere Nachricht.",
+    "en": "Please reply to our message within a week.",
+    "vi": "Vui lòng trả lời tin nhắn của chúng tôi trong vòng một tuần."
+   }
+  },
+  {
+   "word": "mindestens",
+   "pos": "adv",
+   "ipa": "mɪndəstn̩s",
+   "level": "B1",
+   "gl": {
+    "en": "at least",
+    "vi": "ít nhất"
+   },
+   "ex": {
+    "de": "Die Ausbildung dauert mindestens zwei Jahre.",
+    "en": "The training lasts at least two years.",
+    "vi": "Khóa đào tạo kéo dài ít nhất hai năm."
+   }
+  },
+  {
+   "word": "Umwelt",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Umwelten",
+   "ipa": "ʊmvɛlt",
+   "emoji": "🌍",
+   "level": "B1",
+   "gl": {
+    "en": "environment",
+    "vi": "môi trường"
+   },
+   "ex": {
+    "de": "Wir müssen die Umwelt für unsere Kinder schützen.",
+    "en": "We must protect the environment for our children.",
+    "vi": "Chúng ta phải bảo vệ môi trường cho con cái mình."
+   }
+  },
+  {
+   "word": "Klima",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Klimata",
+   "ipa": "kliːma",
+   "emoji": "🌡️",
+   "level": "B1",
+   "gl": {
+    "en": "climate",
+    "vi": "khí hậu"
+   },
+   "ex": {
+    "de": "Das Klima in dieser Region ist im Sommer oft trocken.",
+    "en": "The climate in this region is often dry in summer.",
+    "vi": "Khí hậu ở vùng này vào mùa hè thường khô."
+   }
+  },
+  {
+   "word": "Energie",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Energien",
+   "ipa": "enɛʁɡiː",
+   "emoji": "⚡",
+   "level": "B1",
+   "gl": {
+    "en": "energy",
+    "vi": "năng lượng"
+   },
+   "ex": {
+    "de": "Emma spart Energie und schaltet abends unnötige Lampen aus.",
+    "en": "Emma saves energy and turns off unnecessary lamps in the evening.",
+    "vi": "Emma tiết kiệm năng lượng và tắt những đèn không cần thiết vào buổi tối."
+   }
+  },
+  {
+   "word": "Strom",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Ströme",
+   "ipa": "ʃtʁoːm",
+   "emoji": "🔌",
+   "level": "B1",
+   "gl": {
+    "en": "electricity, power",
+    "vi": "điện"
+   },
+   "ex": {
+    "de": "Ohne Strom funktionieren Kühlschrank und Heizung nicht.",
+    "en": "Without electricity, the fridge and heating do not work.",
+    "vi": "Không có điện, tủ lạnh và hệ thống sưởi không hoạt động."
+   }
+  },
+  {
+   "word": "Müll",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Müll",
+   "ipa": "mʏl",
+   "emoji": "🗑️",
+   "level": "B1",
+   "gl": {
+    "en": "rubbish, waste",
+    "vi": "rác"
+   },
+   "ex": {
+    "de": "Carlos trennt den Müll zu Hause in mehrere Behälter.",
+    "en": "Carlos separates the rubbish at home into several containers.",
+    "vi": "Carlos phân loại rác ở nhà vào nhiều thùng khác nhau."
+   }
+  },
+  {
+   "word": "Plastik",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Plastik",
+   "ipa": "plastɪk",
+   "emoji": "🧴",
+   "level": "B1",
+   "gl": {
+    "en": "plastic",
+    "vi": "nhựa"
+   },
+   "ex": {
+    "de": "Viele Verpackungen aus Plastik lassen sich gut recyceln.",
+    "en": "Many plastic packages can be recycled well.",
+    "vi": "Nhiều bao bì bằng nhựa có thể tái chế tốt."
+   }
+  },
+  {
+   "word": "Luft",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Lüfte",
+   "ipa": "lʊft",
+   "emoji": "💨",
+   "level": "B1",
+   "gl": {
+    "en": "air",
+    "vi": "không khí"
+   },
+   "ex": {
+    "de": "Nach dem Regen ist die Luft im Park besonders frisch.",
+    "en": "After the rain, the air in the park is especially fresh.",
+    "vi": "Sau cơn mưa, không khí trong công viên đặc biệt trong lành."
+   }
+  },
+  {
+   "word": "Pflanze",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Pflanzen",
+   "ipa": "pflantsə",
+   "emoji": "🌱",
+   "level": "B1",
+   "gl": {
+    "en": "plant",
+    "vi": "cây, thực vật"
+   },
+   "ex": {
+    "de": "Ama gießt ihre Pflanze jeden Morgen sorgfältig und langsam.",
+    "en": "Ama waters her plant carefully and slowly every morning.",
+    "vi": "Ama tưới cây của cô ấy cẩn thận và chậm rãi mỗi sáng."
+   }
+  },
+  {
+   "word": "Verschmutzung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Verschmutzungen",
+   "ipa": "fɛɐʃmʊtsʊŋ",
+   "emoji": "🏭",
+   "level": "B1",
+   "gl": {
+    "en": "pollution",
+    "vi": "sự ô nhiễm"
+   },
+   "ex": {
+    "de": "Die Verschmutzung des Flusses macht den Bewohnern Sorgen.",
+    "en": "The pollution of the river worries the residents.",
+    "vi": "Sự ô nhiễm của dòng sông khiến cư dân lo lắng."
+   }
+  },
+  {
+   "word": "Allergie",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Allergien",
+   "ipa": "alɛʁɡiː",
+   "emoji": "🤧",
+   "level": "B1",
+   "gl": {
+    "en": "allergy",
+    "vi": "dị ứng"
+   },
+   "ex": {
+    "de": "James hat eine Allergie gegen Pollen im Frühling.",
+    "en": "James has an allergy to pollen in spring.",
+    "vi": "James bị dị ứng phấn hoa vào mùa xuân."
+   }
+  },
+  {
+   "word": "Lärm",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Lärm",
+   "ipa": "lɛʁm",
+   "emoji": "🔊",
+   "level": "B1",
+   "gl": {
+    "en": "noise",
+    "vi": "tiếng ồn"
+   },
+   "ex": {
+    "de": "Der Lärm von der Baustelle stört Emma beim Lernen.",
+    "en": "The noise from the construction site disturbs Emma while studying.",
+    "vi": "Tiếng ồn từ công trường làm Emma khó tập trung học."
+   }
+  },
+  {
+   "word": "Verkehr",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Verkehr",
+   "ipa": "fɛɐkeːɐ",
+   "emoji": "🚦",
+   "level": "B1",
+   "gl": {
+    "en": "traffic",
+    "vi": "giao thông"
+   },
+   "ex": {
+    "de": "Morgens ist der Verkehr in der Innenstadt sehr dicht.",
+    "en": "In the morning, traffic in the city centre is very heavy.",
+    "vi": "Vào buổi sáng, giao thông ở trung tâm thành phố rất đông."
+   }
+  },
+  {
+   "word": "Stau",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Staus",
+   "ipa": "ʃtaʊ",
+   "emoji": "🚗",
+   "level": "B1",
+   "gl": {
+    "en": "traffic jam",
+    "vi": "kẹt xe"
+   },
+   "ex": {
+    "de": "Wegen eines Unfalls gab es gestern einen langen Stau.",
+    "en": "Because of an accident, there was a long traffic jam yesterday.",
+    "vi": "Vì một vụ tai nạn, hôm qua đã có một vụ kẹt xe dài."
+   }
+  },
+  {
+   "word": "Fußgänger",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Fußgänger",
+   "ipa": "fuːsɡɛŋɐ",
+   "emoji": "🚶",
+   "level": "B1",
+   "gl": {
+    "en": "pedestrian",
+    "vi": "người đi bộ"
+   },
+   "ex": {
+    "de": "Jeder Fußgänger sollte an dieser Kreuzung besonders vorsichtig sein.",
+    "en": "Every pedestrian should be especially careful at this crossing.",
+    "vi": "Mỗi người đi bộ nên đặc biệt cẩn thận ở ngã tư này."
+   }
+  },
+  {
+   "word": "Einwohner",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Einwohner",
+   "ipa": "aɪnvoːnɐ",
+   "emoji": "🏘️",
+   "level": "B1",
+   "gl": {
+    "en": "resident, inhabitant",
+    "vi": "cư dân"
+   },
+   "ex": {
+    "de": "Viele Einwohner wünschen sich mehr Grünflächen in ihrem Viertel.",
+    "en": "Many residents want more green spaces in their district.",
+    "vi": "Nhiều cư dân mong muốn có thêm không gian xanh trong khu của họ."
+   }
+  },
+  {
+   "word": "Viertel",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Viertel",
+   "ipa": "fɪʁtl̩",
+   "emoji": "🏙️",
+   "level": "B1",
+   "gl": {
+    "en": "district, neighbourhood",
+    "vi": "khu phố, quận"
+   },
+   "ex": {
+    "de": "Unser Viertel hat kleine Cafés und einen ruhigen Park.",
+    "en": "Our district has small cafés and a quiet park.",
+    "vi": "Khu phố của chúng tôi có những quán cà phê nhỏ và một công viên yên tĩnh."
+   }
+  },
+  {
+   "word": "Baustelle",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Baustellen",
+   "ipa": "baʊʃtɛlə",
+   "emoji": "🏗️",
+   "level": "B1",
+   "gl": {
+    "en": "construction site",
+    "vi": "công trường xây dựng"
+   },
+   "ex": {
+    "de": "Die Baustelle vor dem Markt bleibt noch einige Wochen.",
+    "en": "The construction site in front of the market will remain for a few more weeks.",
+    "vi": "Công trường trước chợ sẽ còn tồn tại thêm vài tuần nữa."
+   }
+  },
+  {
+   "word": "Miete",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Mieten",
+   "ipa": "miːtə",
+   "emoji": "🏠",
+   "level": "B1",
+   "gl": {
+    "en": "rent",
+    "vi": "tiền thuê nhà"
+   },
+   "ex": {
+    "de": "Nächstes Jahr steigt die Miete deutlich.",
+    "en": "The rent will rise noticeably next year.",
+    "vi": "Tiền thuê nhà sẽ tăng đáng kể vào năm tới."
+   }
+  },
+  {
+   "word": "Heizung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Heizungen",
+   "ipa": "haɪtsʊŋ",
+   "emoji": "♨️",
+   "level": "B1",
+   "gl": {
+    "en": "heating",
+    "vi": "hệ thống sưởi"
+   },
+   "ex": {
+    "de": "Im Winter stellt Carlos die Heizung abends etwas niedriger.",
+    "en": "In winter, Carlos turns the heating down a little in the evening.",
+    "vi": "Vào mùa đông, Carlos giảm hệ thống sưởi xuống một chút vào buổi tối."
+   }
+  },
+  {
+   "word": "Forschung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Forschungen",
+   "ipa": "fɔʁʃʊŋ",
+   "emoji": "🔬",
+   "level": "B1",
+   "gl": {
+    "en": "research",
+    "vi": "nghiên cứu"
+   },
+   "ex": {
+    "de": "Neue Forschung sucht nach besseren Batterien für Elektroautos.",
+    "en": "New research is looking for better batteries for electric cars.",
+    "vi": "Nghiên cứu mới đang tìm kiếm pin tốt hơn cho xe điện."
+   }
+  },
+  {
+   "word": "Wissenschaftler",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Wissenschaftler",
+   "ipa": "vɪsənʃaftlɐ",
+   "emoji": "👨‍🔬",
+   "level": "B1",
+   "gl": {
+    "en": "scientist",
+    "vi": "nhà khoa học"
+   },
+   "ex": {
+    "de": "Ein Wissenschaftler erklärt den Schülern sein neues Experiment.",
+    "en": "A scientist explains his new experiment to the pupils.",
+    "vi": "Một nhà khoa học giải thích thí nghiệm mới của ông cho học sinh."
+   }
+  },
+  {
+   "word": "Experiment",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Experimente",
+   "ipa": "ɛkspeʁimɛnt",
+   "emoji": "🧪",
+   "level": "B1",
+   "gl": {
+    "en": "experiment",
+    "vi": "thí nghiệm"
+   },
+   "ex": {
+    "de": "Das Experiment zeigt, wie Pflanzen auf Licht reagieren.",
+    "en": "The experiment shows how plants react to light.",
+    "vi": "Thí nghiệm cho thấy cây phản ứng với ánh sáng như thế nào."
+   }
+  },
+  {
+   "word": "Ursache",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Ursachen",
+   "ipa": "uːɐzaxə",
+   "emoji": "❓",
+   "level": "B1",
+   "gl": {
+    "en": "cause, reason",
+    "vi": "nguyên nhân"
+   },
+   "ex": {
+    "de": "Als Ursache für den Stau galt eine gesperrte Straße.",
+    "en": "The cause of the traffic jam was a closed road.",
+    "vi": "Nguyên nhân của vụ kẹt xe là một con đường bị đóng."
+   }
+  },
+  {
+   "word": "Gesundheit",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Gesundheit",
+   "ipa": "ɡəzʊnthaɪt",
+   "emoji": "❤️",
+   "level": "B1",
+   "gl": {
+    "en": "health",
+    "vi": "sức khỏe"
+   },
+   "ex": {
+    "de": "Regelmäßige Bewegung ist wichtig für die Gesundheit.",
+    "en": "Regular exercise is important for health.",
+    "vi": "Vận động thường xuyên quan trọng đối với sức khỏe."
+   }
+  },
+  {
+   "word": "Ernährung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Ernährung",
+   "ipa": "ɛɐnɛːʁʊŋ",
+   "emoji": "🥗",
+   "level": "B1",
+   "gl": {
+    "en": "nutrition, diet",
+    "vi": "dinh dưỡng, chế độ ăn"
+   },
+   "ex": {
+    "de": "Eine ausgewogene Ernährung enthält viel Gemüse und wenig Zucker.",
+    "en": "A balanced diet contains lots of vegetables and little sugar.",
+    "vi": "Chế độ ăn cân bằng chứa nhiều rau và ít đường."
+   }
+  },
+  {
+   "word": "Bewegung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Bewegungen",
+   "ipa": "bəveːɡʊŋ",
+   "emoji": "🏃",
+   "level": "B1",
+   "gl": {
+    "en": "exercise, movement",
+    "vi": "vận động, chuyển động"
+   },
+   "ex": {
+    "de": "Tägliche Bewegung hilft Ama, sich besser zu entspannen.",
+    "en": "Daily exercise helps Ama relax better.",
+    "vi": "Vận động hằng ngày giúp Ama thư giãn tốt hơn."
+   }
+  },
+  {
+   "word": "schützen",
+   "pos": "v",
+   "ipa": "ʃʏtsn̩",
+   "emoji": "🛡️",
+   "level": "B1",
+   "verb": {
+    "praes3": "schützt",
+    "perfekt": "hat geschützt"
+   },
+   "gl": {
+    "en": "to protect",
+    "vi": "bảo vệ"
+   },
+   "ex": {
+    "de": "Bäume schützen Bewohner vor Hitze und Lärm.",
+    "en": "Trees protect residents from heat and noise.",
+    "vi": "Cây cối bảo vệ cư dân khỏi nắng nóng và tiếng ồn."
+   }
+  },
+  {
+   "word": "vermeiden",
+   "pos": "v",
+   "ipa": "fɛɐmaɪdn̩",
+   "emoji": "🚫",
+   "level": "B1",
+   "verb": {
+    "praes3": "vermeidet",
+    "perfekt": "hat vermieden"
+   },
+   "gl": {
+    "en": "to avoid",
+    "vi": "tránh"
+   },
+   "ex": {
+    "de": "Wir sollten unnötige Fahrten mit dem Auto vermeiden.",
+    "en": "We should avoid unnecessary trips by car.",
+    "vi": "Chúng ta nên tránh những chuyến đi không cần thiết bằng ô tô."
+   }
+  },
+  {
+   "word": "reduzieren",
+   "pos": "v",
+   "ipa": "ʁedutsiːʁən",
+   "emoji": "📉",
+   "level": "B1",
+   "verb": {
+    "praes3": "reduziert",
+    "perfekt": "hat reduziert"
+   },
+   "gl": {
+    "en": "to reduce",
+    "vi": "giảm bớt"
+   },
+   "ex": {
+    "de": "Die Gemeinde will den Lärm in Wohngebieten reduzieren.",
+    "en": "The municipality wants to reduce noise in residential areas.",
+    "vi": "Chính quyền địa phương muốn giảm tiếng ồn ở các khu dân cư."
+   }
+  },
+  {
+   "word": "verbrauchen",
+   "pos": "v",
+   "ipa": "fɛɐbʁaʊxn̩",
+   "emoji": "🔋",
+   "level": "B1",
+   "verb": {
+    "praes3": "verbraucht",
+    "perfekt": "hat verbraucht"
+   },
+   "gl": {
+    "en": "to consume, use up",
+    "vi": "tiêu thụ, dùng hết"
+   },
+   "ex": {
+    "de": "Alte Kühlschränke verbrauchen oft besonders viel Strom.",
+    "en": "Old fridges often consume especially a lot of electricity.",
+    "vi": "Tủ lạnh cũ thường tiêu thụ đặc biệt nhiều điện."
+   }
+  },
+  {
+   "word": "recyceln",
+   "pos": "v",
+   "ipa": "ʁisaɪkl̩n",
+   "emoji": "♻️",
+   "level": "B1",
+   "verb": {
+    "praes3": "recycelt",
+    "perfekt": "hat recycelt"
+   },
+   "gl": {
+    "en": "to recycle",
+    "vi": "tái chế"
+   },
+   "ex": {
+    "de": "Emma recycelt Glas und Papier in getrennten Containern.",
+    "en": "Emma recycles glass and paper in separate containers.",
+    "vi": "Emma tái chế thủy tinh và giấy trong các thùng riêng."
+   }
+  },
+  {
+   "word": "pflanzen",
+   "pos": "v",
+   "ipa": "pflantsn̩",
+   "emoji": "🌳",
+   "level": "B1",
+   "verb": {
+    "praes3": "pflanzt",
+    "perfekt": "hat gepflanzt"
+   },
+   "gl": {
+    "en": "to plant",
+    "vi": "trồng cây"
+   },
+   "ex": {
+    "de": "Die Schüler pflanzen neue Bäume neben dem Spielplatz.",
+    "en": "The pupils plant new trees next to the playground.",
+    "vi": "Học sinh trồng cây mới bên cạnh sân chơi."
+   }
+  },
+  {
+   "word": "wachsen",
+   "pos": "v",
+   "ipa": "vaksn̩",
+   "emoji": "🌿",
+   "level": "B1",
+   "verb": {
+    "praes3": "wächst",
+    "perfekt": "ist gewachsen"
+   },
+   "gl": {
+    "en": "to grow",
+    "vi": "lớn lên, mọc"
+   },
+   "ex": {
+    "de": "Tomaten wachsen im Sommer am besten an einem sonnigen Ort.",
+    "en": "Tomatoes grow best in summer in a sunny place.",
+    "vi": "Cà chua mọc tốt nhất vào mùa hè ở nơi có nắng."
+   }
+  },
+  {
+   "word": "entstehen",
+   "pos": "v",
+   "ipa": "ɛntʃteːən",
+   "level": "B1",
+   "verb": {
+    "praes3": "entsteht",
+    "perfekt": "ist entstanden"
+   },
+   "gl": {
+    "en": "to arise, develop",
+    "vi": "phát sinh, hình thành"
+   },
+   "ex": {
+    "de": "Bei starker Hitze können im Sommer Probleme entstehen.",
+    "en": "In intense heat, problems can arise in summer.",
+    "vi": "Khi trời nóng gay gắt, các vấn đề có thể phát sinh vào mùa hè."
+   }
+  },
+  {
+   "word": "untersuchen",
+   "pos": "v",
+   "ipa": "ʊntɐzuːxn̩",
+   "emoji": "🔍",
+   "level": "B1",
+   "verb": {
+    "praes3": "untersucht",
+    "perfekt": "hat untersucht"
+   },
+   "gl": {
+    "en": "to examine, investigate",
+    "vi": "khám, kiểm tra, điều tra"
+   },
+   "ex": {
+    "de": "Die Ärztin untersucht James und stellt ihm einige Fragen.",
+    "en": "The doctor examines James and asks him some questions.",
+    "vi": "Bác sĩ khám cho James và hỏi anh ấy vài câu."
+   }
+  },
+  {
+   "word": "behandeln",
+   "pos": "v",
+   "ipa": "bəhandl̩n",
+   "emoji": "🩺",
+   "level": "B1",
+   "verb": {
+    "praes3": "behandelt",
+    "perfekt": "hat behandelt"
+   },
+   "gl": {
+    "en": "to treat",
+    "vi": "điều trị, xử lý"
+   },
+   "ex": {
+    "de": "Der Arzt behandelt die Allergie mit einem neuen Medikament.",
+    "en": "The doctor treats the allergy with a new medicine.",
+    "vi": "Bác sĩ điều trị dị ứng bằng một loại thuốc mới."
+   }
+  },
+  {
+   "word": "sammeln",
+   "pos": "v",
+   "ipa": "zaml̩n",
+   "emoji": "🧺",
+   "level": "B1",
+   "verb": {
+    "praes3": "sammelt",
+    "perfekt": "hat gesammelt"
+   },
+   "gl": {
+    "en": "to collect",
+    "vi": "thu gom, sưu tầm"
+   },
+   "ex": {
+    "de": "Die Kinder sammeln im Park leere Flaschen.",
+    "en": "The children collect empty bottles in the park.",
+    "vi": "Bọn trẻ thu gom chai rỗng trong công viên."
+   }
+  },
+  {
+   "word": "umweltfreundlich",
+   "pos": "adj",
+   "ipa": "ʊmvɛltfʁɔɪntlɪç",
+   "emoji": "🌱",
+   "level": "B1",
+   "gl": {
+    "en": "environmentally friendly",
+    "vi": "thân thiện với môi trường"
+   },
+   "ex": {
+    "de": "Fahrradfahren ist umweltfreundlich und gut für die Gesundheit.",
+    "en": "Cycling is environmentally friendly and good for health.",
+    "vi": "Đi xe đạp thân thiện với môi trường và tốt cho sức khỏe."
+   }
+  },
+  {
+   "word": "nachhaltig",
+   "pos": "adj",
+   "ipa": "naːxhaltɪç",
+   "emoji": "♻️",
+   "level": "B1",
+   "gl": {
+    "en": "sustainable",
+    "vi": "bền vững"
+   },
+   "ex": {
+    "de": "Nachhaltige Produkte halten oft länger und schonen Ressourcen.",
+    "en": "Sustainable products often last longer and conserve resources.",
+    "vi": "Sản phẩm bền vững thường dùng lâu hơn và tiết kiệm tài nguyên."
+   }
+  },
+  {
+   "word": "erneuerbar",
+   "pos": "adj",
+   "ipa": "ɛɐnɔɪɐbaːɐ",
+   "emoji": "☀️",
+   "level": "B1",
+   "gl": {
+    "en": "renewable",
+    "vi": "có thể tái tạo"
+   },
+   "ex": {
+    "de": "Solarenergie ist eine erneuerbare Energiequelle für viele Gebäude.",
+    "en": "Solar energy is a renewable energy source for many buildings.",
+    "vi": "Năng lượng mặt trời là nguồn năng lượng tái tạo cho nhiều tòa nhà."
+   }
+  },
+  {
+   "word": "schädlich",
+   "pos": "adj",
+   "ipa": "ʃɛːtlɪç",
+   "emoji": "⚠️",
+   "level": "B1",
+   "gl": {
+    "en": "harmful",
+    "vi": "có hại"
+   },
+   "ex": {
+    "de": "Zu viel Zucker ist schädlich für die Zähne.",
+    "en": "Too much sugar is harmful for your teeth.",
+    "vi": "Quá nhiều đường có hại cho răng."
+   }
+  },
+  {
+   "word": "wissenschaftlich",
+   "pos": "adj",
+   "ipa": "vɪsənʃaftlɪç",
+   "emoji": "🔬",
+   "level": "B1",
+   "gl": {
+    "en": "scientific",
+    "vi": "thuộc khoa học"
+   },
+   "ex": {
+    "de": "Eine wissenschaftliche Studie braucht genaue Messungen und Geduld.",
+    "en": "A scientific study needs precise measurements and patience.",
+    "vi": "Một nghiên cứu khoa học cần đo lường chính xác và sự kiên nhẫn."
+   }
+  },
+  {
+   "word": "trotz",
+   "pos": "prep",
+   "ipa": "tʁɔts",
+   "level": "B1",
+   "gl": {
+    "en": "despite, in spite of",
+    "vi": "mặc dù, bất chấp"
+   },
+   "ex": {
+    "de": "Trotz des Regens geht Carlos zu Fuß zur Arbeit.",
+    "en": "Despite the rain, Carlos walks to work.",
+    "vi": "Mặc dù trời mưa, Carlos đi bộ đi làm."
+   }
+  },
+  {
+   "word": "entlang",
+   "pos": "prep",
+   "ipa": "ɛntlaŋ",
+   "level": "B1",
+   "gl": {
+    "en": "along",
+    "vi": "dọc theo"
+   },
+   "ex": {
+    "de": "Entlang des Flusses stehen viele alte Bäume.",
+    "en": "Many old trees stand along the river.",
+    "vi": "Dọc theo dòng sông có nhiều cây cổ thụ."
+   }
+  },
+  {
+   "word": "außerhalb",
+   "pos": "prep",
+   "ipa": "aʊsɐhalp",
+   "level": "B1",
+   "gl": {
+    "en": "outside",
+    "vi": "bên ngoài"
+   },
+   "ex": {
+    "de": "Außerhalb des Zentrums ist die Luft oft sauberer.",
+    "en": "Outside the centre, the air is often cleaner.",
+    "vi": "Bên ngoài trung tâm, không khí thường sạch hơn."
+   }
+  },
+  {
+   "word": "ständig",
+   "pos": "adv",
+   "ipa": "ʃtɛndɪç",
+   "level": "B1",
+   "gl": {
+    "en": "constantly",
+    "vi": "liên tục, không ngừng"
+   },
+   "ex": {
+    "de": "Der Verkehr in der Innenstadt nimmt ständig zu.",
+    "en": "Traffic in the city centre keeps increasing constantly.",
+    "vi": "Giao thông ở trung tâm thành phố liên tục tăng."
+   }
+  },
+  {
+   "word": "künftig",
+   "pos": "adv",
+   "ipa": "kʏnftɪç",
+   "level": "B1",
+   "gl": {
+    "en": "in future",
+    "vi": "trong tương lai"
+   },
+   "ex": {
+    "de": "Künftig sollen mehr Busse elektrisch durch das Viertel fahren.",
+    "en": "In future, more buses are to travel electrically through the district.",
+    "vi": "Trong tương lai, nhiều xe buýt hơn sẽ chạy điện qua khu phố."
+   }
+  },
+  {
+   "word": "Möglichkeit",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Möglichkeiten",
+   "ipa": "møːklɪçkaɪt",
+   "level": "B1",
+   "gl": {
+    "en": "possibility, opportunity",
+    "vi": "khả năng, cơ hội"
+   },
+   "ex": {
+    "de": "Es gibt eine gute Möglichkeit für ein Praktikum im Sommer.",
+    "en": "There is a good opportunity for an internship in summer.",
+    "vi": "Có một cơ hội tốt cho kỳ thực tập vào mùa hè."
+   }
+  },
+  {
+   "word": "Fähigkeit",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Fähigkeiten",
+   "ipa": "fɛːɪçkaɪt",
+   "level": "B1",
+   "gl": {
+    "en": "ability, skill",
+    "vi": "khả năng, năng lực"
+   },
+   "ex": {
+    "de": "Carlos hat die Fähigkeit, schwierige Aufgaben schnell zu lösen.",
+    "en": "Carlos has the ability to solve difficult tasks quickly.",
+    "vi": "Carlos có khả năng giải quyết các nhiệm vụ khó một cách nhanh chóng."
+   }
+  },
+  {
+   "word": "Geduld",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Geduld",
+   "ipa": "ɡədʊlt",
+   "level": "B1",
+   "gl": {
+    "en": "patience",
+    "vi": "sự kiên nhẫn"
+   },
+   "ex": {
+    "de": "Beim Lernen braucht man viel Geduld und Zeit.",
+    "en": "Learning requires a lot of patience and time.",
+    "vi": "Việc học cần nhiều sự kiên nhẫn và thời gian."
+   }
+  },
+  {
+   "word": "Mut",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Mut",
+   "ipa": "muːt",
+   "level": "B1",
+   "gl": {
+    "en": "courage",
+    "vi": "lòng can đảm"
+   },
+   "ex": {
+    "de": "Ama hatte den Mut, ihre Meinung offen zu sagen.",
+    "en": "Ama had the courage to state her opinion openly.",
+    "vi": "Ama đã có can đảm để nói rõ ý kiến của mình."
+   }
+  },
+  {
+   "word": "Angst",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Ängste",
+   "ipa": "aŋst",
+   "emoji": "😟",
+   "level": "B1",
+   "gl": {
+    "en": "fear, anxiety",
+    "vi": "nỗi sợ"
+   },
+   "ex": {
+    "de": "James hat Angst vor dem Test am Freitag.",
+    "en": "James is afraid of the test on Friday.",
+    "vi": "James sợ bài kiểm tra vào thứ Sáu."
+   }
+  },
+  {
+   "word": "Freude",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Freuden",
+   "ipa": "fʁɔɪdə",
+   "emoji": "😊",
+   "level": "B1",
+   "gl": {
+    "en": "joy",
+    "vi": "niềm vui"
+   },
+   "ex": {
+    "de": "Die gute Nachricht brachte Emma große Freude.",
+    "en": "The good news brought Emma great joy.",
+    "vi": "Tin tốt đã mang lại niềm vui lớn cho Emma."
+   }
+  },
+  {
+   "word": "Hoffnung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Hoffnungen",
+   "ipa": "hɔfnʊŋ",
+   "emoji": "🌱",
+   "level": "B1",
+   "gl": {
+    "en": "hope",
+    "vi": "hy vọng"
+   },
+   "ex": {
+    "de": "Wir haben Hoffnung, dass das Wetter besser wird.",
+    "en": "We hope that the weather will get better.",
+    "vi": "Chúng tôi hy vọng thời tiết sẽ tốt hơn."
+   }
+  },
+  {
+   "word": "Zweifel",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Zweifel",
+   "ipa": "tsvaɪfl̩",
+   "level": "B1",
+   "gl": {
+    "en": "doubt",
+    "vi": "sự nghi ngờ"
+   },
+   "ex": {
+    "de": "Ama hat Zweifel, ob der Plan wirklich funktioniert.",
+    "en": "Ama has doubts about whether the plan really works.",
+    "vi": "Ama nghi ngờ liệu kế hoạch có thật sự hiệu quả không."
+   }
+  },
+  {
+   "word": "Erinnerung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Erinnerungen",
+   "ipa": "ɛɐɪnəʁʊŋ",
+   "level": "B1",
+   "gl": {
+    "en": "memory",
+    "vi": "kỷ niệm, ký ức"
+   },
+   "ex": {
+    "de": "Diese Fotos sind eine schöne Erinnerung an den Urlaub.",
+    "en": "These photos are a lovely memory of the holiday.",
+    "vi": "Những bức ảnh này là một kỷ niệm đẹp về kỳ nghỉ."
+   }
+  },
+  {
+   "word": "Gedanke",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Gedanken",
+   "ipa": "ɡədaŋkə",
+   "level": "B1",
+   "gl": {
+    "en": "thought",
+    "vi": "ý nghĩ"
+   },
+   "ex": {
+    "de": "Ein guter Gedanke kam Emma beim Spaziergang.",
+    "en": "A good thought came to Emma during her walk.",
+    "vi": "Một ý nghĩ hay đã đến với Emma trong lúc đi dạo."
+   }
+  },
+  {
+   "word": "Eindruck",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Eindrücke",
+   "ipa": "aɪndʁʊk",
+   "level": "B1",
+   "gl": {
+    "en": "impression",
+    "vi": "ấn tượng"
+   },
+   "ex": {
+    "de": "Der neue Kollege machte einen guten Eindruck auf alle.",
+    "en": "The new colleague made a good impression on everyone.",
+    "vi": "Đồng nghiệp mới đã gây ấn tượng tốt với mọi người."
+   }
+  },
+  {
+   "word": "Zusammenhang",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Zusammenhänge",
+   "ipa": "tsuzamənhaŋ",
+   "level": "B1",
+   "gl": {
+    "en": "connection, context",
+    "vi": "mối liên hệ"
+   },
+   "ex": {
+    "de": "Es gibt einen Zusammenhang zwischen Schlaf und Gesundheit.",
+    "en": "There is a connection between sleep and health.",
+    "vi": "Có mối liên hệ giữa giấc ngủ và sức khỏe."
+   }
+  },
+  {
+   "word": "vorschlagen",
+   "pos": "v",
+   "ipa": "foːɐʃlaːɡn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "schlägt vor",
+    "perfekt": "hat vorgeschlagen"
+   },
+   "gl": {
+    "en": "to suggest, propose",
+    "vi": "đề xuất"
+   },
+   "ex": {
+    "de": "Emma schlägt einen Ausflug am Wochenende vor.",
+    "en": "Emma suggests a trip at the weekend.",
+    "vi": "Emma đề xuất một chuyến đi chơi vào cuối tuần."
+   }
+  },
+  {
+   "word": "teilnehmen",
+   "pos": "v",
+   "ipa": "taɪlneːmən",
+   "level": "B1",
+   "verb": {
+    "praes3": "nimmt teil",
+    "perfekt": "hat teilgenommen"
+   },
+   "gl": {
+    "en": "to take part",
+    "vi": "góp mặt, tham gia"
+   },
+   "ex": {
+    "de": "An dem Sprachkurs nimmt Carlos gern teil.",
+    "en": "Carlos enjoys taking part in the language course.",
+    "vi": "Carlos thích tham gia khóa học ngôn ngữ."
+   }
+  },
+  {
+   "word": "stattfinden",
+   "pos": "v",
+   "ipa": "ʃtatfɪndn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "findet statt",
+    "perfekt": "hat stattgefunden"
+   },
+   "gl": {
+    "en": "to take place",
+    "vi": "diễn ra"
+   },
+   "ex": {
+    "de": "Das Konzert findet am Samstag im Park statt.",
+    "en": "The concert takes place in the park on Saturday.",
+    "vi": "Buổi hòa nhạc diễn ra ở công viên vào thứ Bảy."
+   }
+  },
+  {
+   "word": "vorbereiten",
+   "pos": "v",
+   "ipa": "foːɐbəʁaɪtn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "bereitet vor",
+    "perfekt": "hat vorbereitet"
+   },
+   "gl": {
+    "en": "to prepare",
+    "vi": "chuẩn bị"
+   },
+   "ex": {
+    "de": "Ama bereitet das Abendessen für ihre Gäste vor.",
+    "en": "Ama prepares dinner for her guests.",
+    "vi": "Ama chuẩn bị bữa tối cho khách của mình."
+   }
+  },
+  {
+   "word": "vorstellen",
+   "pos": "v",
+   "ipa": "foːɐʃtɛlən",
+   "level": "B1",
+   "verb": {
+    "praes3": "stellt sich vor",
+    "perfekt": "hat sich vorgestellt"
+   },
+   "gl": {
+    "en": "to introduce oneself",
+    "vi": "tự giới thiệu"
+   },
+   "ex": {
+    "de": "James stellt sich den neuen Kollegen kurz vor.",
+    "en": "James briefly introduces himself to the new colleagues.",
+    "vi": "James giới thiệu ngắn gọn bản thân với các đồng nghiệp mới."
+   }
+  },
+  {
+   "word": "erinnern",
+   "pos": "v",
+   "ipa": "ɛɐɪnɐn",
+   "level": "B1",
+   "verb": {
+    "praes3": "erinnert sich",
+    "perfekt": "hat sich erinnert"
+   },
+   "gl": {
+    "en": "to remember",
+    "vi": "nhớ lại"
+   },
+   "ex": {
+    "de": "Emma erinnert sich gern an den letzten Sommer.",
+    "en": "Emma likes remembering last summer.",
+    "vi": "Emma thích nhớ lại mùa hè năm ngoái."
+   }
+  },
+  {
+   "word": "weitermachen",
+   "pos": "v",
+   "ipa": "vaɪtɐmaxn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "macht weiter",
+    "perfekt": "hat weitergemacht"
+   },
+   "gl": {
+    "en": "to continue",
+    "vi": "tiếp tục"
+   },
+   "ex": {
+    "de": "Nach der Pause macht Ama mit der Arbeit weiter.",
+    "en": "After the break, Ama continues with her work.",
+    "vi": "Sau giờ nghỉ, Ama tiếp tục công việc của mình."
+   }
+  },
+  {
+   "word": "herausfinden",
+   "pos": "v",
+   "ipa": "hɛʁaʊsfɪndn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "findet heraus",
+    "perfekt": "hat herausgefunden"
+   },
+   "gl": {
+    "en": "to find out",
+    "vi": "tìm ra"
+   },
+   "ex": {
+    "de": "James findet die Antwort im Text schnell heraus.",
+    "en": "James quickly finds out the answer in the text.",
+    "vi": "James nhanh chóng tìm ra câu trả lời trong văn bản."
+   }
+  },
+  {
+   "word": "feststellen",
+   "pos": "v",
+   "ipa": "fɛstʃtɛlən",
+   "level": "B1",
+   "verb": {
+    "praes3": "stellt fest",
+    "perfekt": "hat festgestellt"
+   },
+   "gl": {
+    "en": "to notice, establish",
+    "vi": "nhận ra, xác định"
+   },
+   "ex": {
+    "de": "Emma stellt fest, dass ihr Schlüssel fehlt.",
+    "en": "Emma notices that her key is missing.",
+    "vi": "Emma nhận ra chìa khóa của mình bị thiếu."
+   }
+  },
+  {
+   "word": "erreichen",
+   "pos": "v",
+   "ipa": "ɛɐʁaɪçn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "erreicht",
+    "perfekt": "hat erreicht"
+   },
+   "gl": {
+    "en": "to reach, achieve",
+    "vi": "đạt được"
+   },
+   "ex": {
+    "de": "Carlos erreicht sein Ziel nach langem Training.",
+    "en": "Carlos reaches his goal after long training.",
+    "vi": "Carlos đạt được mục tiêu của mình sau thời gian dài luyện tập."
+   }
+  },
+  {
+   "word": "erhalten",
+   "pos": "v",
+   "ipa": "ɛɐhaltn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "erhält",
+    "perfekt": "hat erhalten"
+   },
+   "gl": {
+    "en": "to receive",
+    "vi": "nhận được"
+   },
+   "ex": {
+    "de": "Ama erhält eine Nachricht von ihrer Schwester.",
+    "en": "Ama receives a message from her sister.",
+    "vi": "Ama nhận được tin nhắn từ chị gái của mình."
+   }
+  },
+  {
+   "word": "vergessen",
+   "pos": "v",
+   "ipa": "fɛɐɡɛsn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "vergisst",
+    "perfekt": "hat vergessen"
+   },
+   "gl": {
+    "en": "to forget",
+    "vi": "quên"
+   },
+   "ex": {
+    "de": "Oft vergisst James seinen Regenschirm im Büro.",
+    "en": "James often forgets his umbrella at the office.",
+    "vi": "James thường quên ô của mình ở văn phòng."
+   }
+  },
+  {
+   "word": "beschreiben",
+   "pos": "v",
+   "ipa": "bəʃʁaɪbn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "beschreibt",
+    "perfekt": "hat beschrieben"
+   },
+   "gl": {
+    "en": "to describe",
+    "vi": "mô tả"
+   },
+   "ex": {
+    "de": "Den Weg zum Museum beschreibt Carlos sehr genau.",
+    "en": "Carlos describes the way to the museum very precisely.",
+    "vi": "Carlos mô tả đường đến bảo tàng rất chính xác."
+   }
+  },
+  {
+   "word": "vergleichen",
+   "pos": "v",
+   "ipa": "fɛɐɡlaɪçn̩",
+   "level": "B1",
+   "verb": {
+    "praes3": "vergleicht",
+    "perfekt": "hat verglichen"
+   },
+   "gl": {
+    "en": "to compare",
+    "vi": "so sánh"
+   },
+   "ex": {
+    "de": "Die Preise in zwei Geschäften vergleicht Ama genau.",
+    "en": "Ama compares the prices in two shops carefully.",
+    "vi": "Ama so sánh giá cả ở hai cửa hàng một cách cẩn thận."
+   }
+  },
+  {
+   "word": "empfehlen",
+   "pos": "v",
+   "ipa": "ɛmpfeːlən",
+   "level": "B1",
+   "verb": {
+    "praes3": "empfiehlt",
+    "perfekt": "hat empfohlen"
+   },
+   "gl": {
+    "en": "to recommend",
+    "vi": "giới thiệu, khuyên dùng"
+   },
+   "ex": {
+    "de": "James empfiehlt dieses Restaurant allen seinen Gästen.",
+    "en": "James recommends this restaurant to all his guests.",
+    "vi": "James giới thiệu nhà hàng này cho tất cả khách của mình."
+   }
+  },
+  {
+   "word": "gelingen",
+   "pos": "v",
+   "ipa": "ɡəlɪŋən",
+   "level": "B1",
+   "verb": {
+    "praes3": "gelingt",
+    "perfekt": "ist gelungen"
+   },
+   "gl": {
+    "en": "to succeed",
+    "vi": "thành công"
+   },
+   "ex": {
+    "de": "Der Versuch gelingt Emma beim zweiten Mal.",
+    "en": "Emma succeeds in the attempt the second time.",
+    "vi": "Emma thành công trong lần thử thứ hai."
+   }
+  },
+  {
+   "word": "notwendig",
+   "pos": "adj",
+   "ipa": "noːtvɛndɪç",
+   "level": "B1",
+   "gl": {
+    "en": "necessary",
+    "vi": "cần thiết"
+   },
+   "ex": {
+    "de": "Regelmäßige Pausen sind beim Lernen notwendig.",
+    "en": "Regular breaks are necessary when learning.",
+    "vi": "Nghỉ giải lao đều đặn là cần thiết khi học."
+   }
+  },
+  {
+   "word": "geduldig",
+   "pos": "adj",
+   "ipa": "ɡədʊldɪç",
+   "emoji": "🧘",
+   "level": "B1",
+   "gl": {
+    "en": "patient",
+    "vi": "kiên nhẫn"
+   },
+   "ex": {
+    "de": "Emma bleibt geduldig und erklärt alles noch einmal.",
+    "en": "Emma stays patient and explains everything once more.",
+    "vi": "Emma vẫn kiên nhẫn và giải thích lại mọi thứ."
+   }
+  },
+  {
+   "word": "überrascht",
+   "pos": "adj",
+   "ipa": "yːbɐʁaʃt",
+   "level": "B1",
+   "gl": {
+    "en": "surprised",
+    "vi": "ngạc nhiên"
+   },
+   "ex": {
+    "de": "Emma war über die Nachricht sehr überrascht.",
+    "en": "Emma was very surprised by the news.",
+    "vi": "Emma rất ngạc nhiên trước tin tức đó."
+   }
+  },
+  {
+   "word": "verantwortlich",
+   "pos": "adj",
+   "ipa": "fɛɐantvɔʁtlɪç",
+   "level": "B1",
+   "gl": {
+    "en": "responsible",
+    "vi": "có trách nhiệm"
+   },
+   "ex": {
+    "de": "James ist für die Planung des Festes verantwortlich.",
+    "en": "James is responsible for planning the celebration.",
+    "vi": "James chịu trách nhiệm lên kế hoạch cho buổi lễ."
+   }
+  },
+  {
+   "word": "zuverlässig",
+   "pos": "adj",
+   "ipa": "tsuːfɛɐlɛsɪç",
+   "level": "B1",
+   "gl": {
+    "en": "reliable",
+    "vi": "đáng tin cậy"
+   },
+   "ex": {
+    "de": "Carlos ist ein zuverlässiger Kollege und hilft gern.",
+    "en": "Carlos is a reliable colleague and gladly helps.",
+    "vi": "Carlos là đồng nghiệp đáng tin cậy và sẵn lòng giúp đỡ."
+   }
+  },
+  {
+   "word": "jedoch",
+   "pos": "adv",
+   "ipa": "jeːdɔx",
+   "level": "B1",
+   "gl": {
+    "en": "however",
+    "vi": "tuy nhiên"
+   },
+   "ex": {
+    "de": "Der Plan war gut, jedoch fehlte uns die Zeit.",
+    "en": "The plan was good, however we lacked the time.",
+    "vi": "Kế hoạch thì tốt, tuy nhiên chúng tôi thiếu thời gian."
+   }
+  },
+  {
+   "word": "allerdings",
+   "pos": "adv",
+   "ipa": "alɐdɪŋs",
+   "level": "B1",
+   "gl": {
+    "en": "though, admittedly",
+    "vi": "tuy nhiên, quả thật"
+   },
+   "ex": {
+    "de": "Carlos kommt gern mit, allerdings erst nach der Arbeit.",
+    "en": "Carlos is happy to come along, though only after work.",
+    "vi": "Carlos sẵn lòng đi cùng, tuy nhiên chỉ sau giờ làm việc."
+   }
+  },
+  {
+   "word": "inzwischen",
+   "pos": "adv",
+   "ipa": "ɪntsvɪʃn̩",
+   "level": "B1",
+   "gl": {
+    "en": "meanwhile, by now",
+    "vi": "trong khi đó, giờ đây"
+   },
+   "ex": {
+    "de": "Inzwischen wohnt Ama in einer anderen Wohnung.",
+    "en": "Ama now lives in a different flat.",
+    "vi": "Giờ đây Ama sống trong một căn hộ khác."
+   }
+  },
+  {
+   "word": "vermutlich",
+   "pos": "adv",
+   "ipa": "fɛɐmuːtlɪç",
+   "level": "B1",
+   "gl": {
+    "en": "probably, presumably",
+    "vi": "có lẽ, chắc là"
+   },
+   "ex": {
+    "de": "Der Zug kommt vermutlich etwas später an.",
+    "en": "The train will probably arrive a little later.",
+    "vi": "Chắc là tàu sẽ đến muộn một chút."
+   }
+  }
+ ]
+}
