@@ -1,0 +1,6008 @@
+{
+ "v": 1,
+ "tl": "zh",
+ "status": "cho-dich",
+ "note": "Từ Muse (đợt 11/12), chờ CI điền gl 15 ngôn ngữ + IPA/pinyin (espeak-ng) rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "二",
+   "pos": "num",
+   "pinyin": "èr",
+   "gl": "two",
+   "ex": "我家住在二楼。",
+   "exEn": "My family lives on the second floor.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "三",
+   "pos": "num",
+   "pinyin": "sān",
+   "gl": "three",
+   "ex": "桌子上有三本书。",
+   "exEn": "There are three books on the table.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "四",
+   "pos": "num",
+   "pinyin": "sì",
+   "gl": "four",
+   "ex": "我们家有四个人。",
+   "exEn": "There are four people in our family.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "五",
+   "pos": "num",
+   "pinyin": "wǔ",
+   "gl": "five",
+   "ex": "她买了五个苹果。",
+   "exEn": "She bought five apples.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "六",
+   "pos": "num",
+   "pinyin": "liù",
+   "gl": "six",
+   "ex": "今天是星期六。",
+   "exEn": "Today is Saturday.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "七",
+   "pos": "num",
+   "pinyin": "qī",
+   "gl": "seven",
+   "ex": "他七点起床。",
+   "exEn": "He gets up at seven o'clock.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "八",
+   "pos": "num",
+   "pinyin": "bā",
+   "gl": "eight",
+   "ex": "教室里有八把椅子。",
+   "exEn": "There are eight chairs in the classroom.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "九",
+   "pos": "num",
+   "pinyin": "jiǔ",
+   "gl": "nine",
+   "ex": "我九点去学校。",
+   "exEn": "I go to school at nine o'clock.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "十",
+   "pos": "num",
+   "pinyin": "shí",
+   "gl": "ten",
+   "ex": "这本书十块钱。",
+   "exEn": "This book costs ten yuan.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "百",
+   "pos": "num",
+   "pinyin": "bǎi",
+   "gl": "hundred",
+   "ex": "他有一百块钱。",
+   "exEn": "He has one hundred yuan.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "个",
+   "pos": "measure",
+   "pinyin": "gè",
+   "gl": "general measure word",
+   "ex": "我想要一个面包。",
+   "exEn": "I would like a loaf of bread.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "本",
+   "pos": "measure",
+   "pinyin": "běn",
+   "gl": "measure word for books",
+   "ex": "她借了两本书。",
+   "exEn": "She borrowed two books.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "张",
+   "pos": "measure",
+   "pinyin": "zhāng",
+   "gl": "measure word for flat objects",
+   "ex": "请给我一张纸。",
+   "exEn": "Please give me a sheet of paper.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "件",
+   "pos": "measure",
+   "pinyin": "jiàn",
+   "gl": "measure word for clothes and matters",
+   "ex": "这件衣服很好看。",
+   "exEn": "This piece of clothing looks very nice.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "条",
+   "pos": "measure",
+   "pinyin": "tiáo",
+   "gl": "measure word for long thin things",
+   "ex": "那条路很长。",
+   "exEn": "That road is very long.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "杯",
+   "pos": "measure",
+   "pinyin": "bēi",
+   "gl": "cup; glass (measure word)",
+   "ex": "我想喝一杯水。",
+   "exEn": "I would like to drink a glass of water.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "瓶",
+   "pos": "measure",
+   "pinyin": "píng",
+   "gl": "bottle (measure word)",
+   "ex": "他买了一瓶牛奶。",
+   "exEn": "He bought a bottle of milk.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "左边",
+   "pos": "noun",
+   "pinyin": "zuǒbian",
+   "gl": "left side",
+   "ex": "银行在学校的左边。",
+   "exEn": "The bank is on the left side of the school.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "右边",
+   "pos": "noun",
+   "pinyin": "yòubian",
+   "gl": "right side",
+   "ex": "我的包在椅子右边。",
+   "exEn": "My bag is on the right side of the chair.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "前面",
+   "pos": "noun",
+   "pinyin": "qiánmiàn",
+   "gl": "front; in front",
+   "ex": "车站就在前面。",
+   "exEn": "The station is just in front.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "后面",
+   "pos": "noun",
+   "pinyin": "hòumiàn",
+   "gl": "back; behind",
+   "ex": "花园在房子后面。",
+   "exEn": "The garden is behind the house.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "上面",
+   "pos": "noun",
+   "pinyin": "shàngmiàn",
+   "gl": "top; above",
+   "ex": "书在桌子上面。",
+   "exEn": "The book is on top of the table.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "下面",
+   "pos": "noun",
+   "pinyin": "xiàmiàn",
+   "gl": "bottom; below",
+   "ex": "猫在床下面睡觉。",
+   "exEn": "The cat is sleeping under the bed.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "旁边",
+   "pos": "noun",
+   "pinyin": "pángbiān",
+   "gl": "beside; next to",
+   "ex": "她坐在我旁边。",
+   "exEn": "She is sitting next to me.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "中间",
+   "pos": "noun",
+   "pinyin": "zhōngjiān",
+   "gl": "middle; centre",
+   "ex": "公园在城市中间。",
+   "exEn": "The park is in the centre of the city.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "哪儿",
+   "pos": "pron",
+   "pinyin": "nǎr",
+   "gl": "where",
+   "ex": "你住在哪儿？",
+   "exEn": "Where do you live?",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "什么时候",
+   "pos": "phrase",
+   "pinyin": "shénme shíhou",
+   "gl": "when; what time",
+   "ex": "你什么时候回家？",
+   "exEn": "When are you going home?",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "几点",
+   "pos": "phrase",
+   "pinyin": "jǐ diǎn",
+   "gl": "what time",
+   "ex": "现在几点？",
+   "exEn": "What time is it now?",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "哪个",
+   "pos": "pron",
+   "pinyin": "nǎge",
+   "gl": "which one",
+   "ex": "你喜欢哪个颜色？",
+   "exEn": "Which colour do you like?",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "经常",
+   "pos": "adv",
+   "pinyin": "jīngcháng",
+   "gl": "often; frequently",
+   "ex": "我经常去图书馆。",
+   "exEn": "I often go to the library.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "总是",
+   "pos": "adv",
+   "pinyin": "zǒngshì",
+   "gl": "always",
+   "ex": "她总是很早起床。",
+   "exEn": "She always gets up early.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "常常",
+   "pos": "adv",
+   "pinyin": "chángcháng",
+   "gl": "often",
+   "ex": "我们常常一起吃饭。",
+   "exEn": "We often eat together.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "有时",
+   "pos": "adv",
+   "pinyin": "yǒushí",
+   "gl": "sometimes",
+   "ex": "他有时走路去上班。",
+   "exEn": "He sometimes walks to work.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "很少",
+   "pos": "adv",
+   "pinyin": "hěn shǎo",
+   "gl": "rarely; seldom",
+   "ex": "我很少喝咖啡。",
+   "exEn": "I rarely drink coffee.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "每天",
+   "pos": "adv",
+   "pinyin": "měitiān",
+   "gl": "every day",
+   "ex": "她每天学习汉语。",
+   "exEn": "She studies Chinese every day.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "椅子",
+   "pos": "noun",
+   "pinyin": "yǐzi",
+   "gl": "chair",
+   "ex": "这把椅子很舒服。",
+   "exEn": "This chair is very comfortable.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "灯",
+   "pos": "noun",
+   "pinyin": "dēng",
+   "gl": "lamp; light",
+   "ex": "房间里的灯很亮。",
+   "exEn": "The lamp in the room is very bright.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "包",
+   "pos": "noun",
+   "pinyin": "bāo",
+   "gl": "bag",
+   "ex": "我的包在桌子上。",
+   "exEn": "My bag is on the table.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "纸",
+   "pos": "noun",
+   "pinyin": "zhǐ",
+   "gl": "paper",
+   "ex": "我需要一张白纸。",
+   "exEn": "I need a sheet of white paper.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "笔",
+   "pos": "noun",
+   "pinyin": "bǐ",
+   "gl": "pen; pencil",
+   "ex": "你有笔吗？",
+   "exEn": "Do you have a pen?",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "碗",
+   "pos": "noun",
+   "pinyin": "wǎn",
+   "gl": "bowl",
+   "ex": "她吃了一碗米饭。",
+   "exEn": "She ate a bowl of rice.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "盘子",
+   "pos": "noun",
+   "pinyin": "pánzi",
+   "gl": "plate; dish",
+   "ex": "盘子里有水果。",
+   "exEn": "There is fruit on the plate.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "筷子",
+   "pos": "noun",
+   "pinyin": "kuàizi",
+   "gl": "chopsticks",
+   "ex": "我会用筷子吃饭。",
+   "exEn": "I can eat with chopsticks.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "勺子",
+   "pos": "noun",
+   "pinyin": "sháozi",
+   "gl": "spoon",
+   "ex": "请给我一个勺子。",
+   "exEn": "Please give me a spoon.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "电视",
+   "pos": "noun",
+   "pinyin": "diànshì",
+   "gl": "television",
+   "ex": "他们晚上看电视。",
+   "exEn": "They watch television in the evening.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "毛巾",
+   "pos": "noun",
+   "pinyin": "máojīn",
+   "gl": "towel",
+   "ex": "毛巾在浴室里。",
+   "exEn": "The towel is in the bathroom.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "牙刷",
+   "pos": "noun",
+   "pinyin": "yáshuā",
+   "gl": "toothbrush",
+   "ex": "我的牙刷是蓝色的。",
+   "exEn": "My toothbrush is blue.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "镜子",
+   "pos": "noun",
+   "pinyin": "jìngzi",
+   "gl": "mirror",
+   "ex": "她站在镜子前面。",
+   "exEn": "She is standing in front of the mirror.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "眼镜",
+   "pos": "noun",
+   "pinyin": "yǎnjìng",
+   "gl": "glasses",
+   "ex": "他戴着一副眼镜。",
+   "exEn": "He is wearing a pair of glasses.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "帽子",
+   "pos": "noun",
+   "pinyin": "màozi",
+   "gl": "hat; cap",
+   "ex": "这顶帽子太小了。",
+   "exEn": "This hat is too small.",
+   "cefr": "A1",
+   "topic": "basics"
+  },
+  {
+   "word": "点菜",
+   "pos": "verb",
+   "pinyin": "diǎncài",
+   "gl": "to order food",
+   "ex": "服务员，我们想点菜。",
+   "exEn": "Waiter, we would like to order food.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "服务员",
+   "pos": "noun",
+   "pinyin": "fúwùyuán",
+   "gl": "waiter; waitress",
+   "ex": "服务员，请给我菜单。",
+   "exEn": "Waiter, please give me the menu.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "好吃",
+   "pos": "adj",
+   "pinyin": "hǎochī",
+   "gl": "delicious; tasty",
+   "ex": "这家餐厅的菜很好吃。",
+   "exEn": "The food at this restaurant is delicious.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "难吃",
+   "pos": "adj",
+   "pinyin": "nánchī",
+   "gl": "unpalatable; bad-tasting",
+   "ex": "这个汤有点难吃。",
+   "exEn": "This soup tastes a bit bad.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "甜",
+   "pos": "adj",
+   "pinyin": "tián",
+   "gl": "sweet",
+   "ex": "这个蛋糕太甜了。",
+   "exEn": "This cake is too sweet.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "辣",
+   "pos": "adj",
+   "pinyin": "là",
+   "gl": "spicy; hot",
+   "ex": "四川菜常常很辣。",
+   "exEn": "Sichuan food is often very spicy.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "咸",
+   "pos": "adj",
+   "pinyin": "xián",
+   "gl": "salty",
+   "ex": "汤里盐太多，太咸了。",
+   "exEn": "There is too much salt in the soup; it is too salty.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "酸",
+   "pos": "adj",
+   "pinyin": "suān",
+   "gl": "sour",
+   "ex": "这个柠檬很酸。",
+   "exEn": "This lemon is very sour.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "苦",
+   "pos": "adj",
+   "pinyin": "kǔ",
+   "gl": "bitter",
+   "ex": "咖啡不加糖有点苦。",
+   "exEn": "Coffee without sugar is a bit bitter.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "饿",
+   "pos": "adj",
+   "pinyin": "è",
+   "gl": "hungry",
+   "ex": "我很饿，想吃面条。",
+   "exEn": "I am very hungry and want to eat noodles.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "渴",
+   "pos": "adj",
+   "pinyin": "kě",
+   "gl": "thirsty",
+   "ex": "跑步以后我很渴。",
+   "exEn": "I am very thirsty after running.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "饱",
+   "pos": "adj",
+   "pinyin": "bǎo",
+   "gl": "full (after eating)",
+   "ex": "我吃饱了，谢谢。",
+   "exEn": "I am full, thank you.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "早餐",
+   "pos": "noun",
+   "pinyin": "zǎocān",
+   "gl": "breakfast",
+   "ex": "我每天吃早餐。",
+   "exEn": "I eat breakfast every day.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "午餐",
+   "pos": "noun",
+   "pinyin": "wǔcān",
+   "gl": "lunch",
+   "ex": "我们十二点吃午餐。",
+   "exEn": "We have lunch at twelve o'clock.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "晚餐",
+   "pos": "noun",
+   "pinyin": "wǎncān",
+   "gl": "dinner; supper",
+   "ex": "晚餐我们吃鱼和青菜。",
+   "exEn": "For dinner we eat fish and greens.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "牛肉",
+   "pos": "noun",
+   "pinyin": "niúròu",
+   "gl": "beef",
+   "ex": "她不吃牛肉。",
+   "exEn": "She does not eat beef.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "鸡肉",
+   "pos": "noun",
+   "pinyin": "jīròu",
+   "gl": "chicken (meat)",
+   "ex": "这道菜用鸡肉做的。",
+   "exEn": "This dish is made with chicken.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "猪肉",
+   "pos": "noun",
+   "pinyin": "zhūròu",
+   "gl": "pork",
+   "ex": "市场里的猪肉很新鲜。",
+   "exEn": "The pork at the market is very fresh.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "鱼",
+   "pos": "noun",
+   "pinyin": "yú",
+   "gl": "fish",
+   "ex": "湖里有很多鱼。",
+   "exEn": "There are many fish in the lake.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "蔬菜",
+   "pos": "noun",
+   "pinyin": "shūcài",
+   "gl": "vegetables",
+   "ex": "多吃蔬菜对身体好。",
+   "exEn": "Eating more vegetables is good for your health.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "水果",
+   "pos": "noun",
+   "pinyin": "shuǐguǒ",
+   "gl": "fruit",
+   "ex": "她每天吃水果。",
+   "exEn": "She eats fruit every day.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "香蕉",
+   "pos": "noun",
+   "pinyin": "xiāngjiāo",
+   "gl": "banana",
+   "ex": "猴子喜欢吃香蕉。",
+   "exEn": "Monkeys like to eat bananas.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "橙子",
+   "pos": "noun",
+   "pinyin": "chéngzi",
+   "gl": "orange",
+   "ex": "这个橙子很甜。",
+   "exEn": "This orange is very sweet.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "西瓜",
+   "pos": "noun",
+   "pinyin": "xīguā",
+   "gl": "watermelon",
+   "ex": "夏天吃西瓜很舒服。",
+   "exEn": "Eating watermelon in summer feels great.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "葡萄",
+   "pos": "noun",
+   "pinyin": "pútao",
+   "gl": "grapes",
+   "ex": "桌子上有一串葡萄。",
+   "exEn": "There is a bunch of grapes on the table.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "土豆",
+   "pos": "noun",
+   "pinyin": "tǔdòu",
+   "gl": "potato",
+   "ex": "土豆可以做很多菜。",
+   "exEn": "Potatoes can be made into many dishes.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "西红柿",
+   "pos": "noun",
+   "pinyin": "xīhóngshì",
+   "gl": "tomato",
+   "ex": "西红柿炒鸡蛋很好吃。",
+   "exEn": "Stir-fried tomato with egg is delicious.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "黄瓜",
+   "pos": "noun",
+   "pinyin": "huángguā",
+   "gl": "cucumber",
+   "ex": "黄瓜很清爽。",
+   "exEn": "Cucumber is very refreshing.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "豆腐",
+   "pos": "noun",
+   "pinyin": "dòufu",
+   "gl": "tofu",
+   "ex": "豆腐又便宜又营养。",
+   "exEn": "Tofu is both cheap and nutritious.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "汤",
+   "pos": "noun",
+   "pinyin": "tāng",
+   "gl": "soup",
+   "ex": "妈妈做了一碗热汤。",
+   "exEn": "Mum made a bowl of hot soup.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "咖啡",
+   "pos": "noun",
+   "pinyin": "kāfēi",
+   "gl": "coffee",
+   "ex": "你想喝咖啡还是茶？",
+   "exEn": "Would you like coffee or tea?",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "啤酒",
+   "pos": "noun",
+   "pinyin": "píjiǔ",
+   "gl": "beer",
+   "ex": "他很少喝啤酒。",
+   "exEn": "He rarely drinks beer.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "结账",
+   "pos": "verb",
+   "pinyin": "jiézhàng",
+   "gl": "to pay the bill",
+   "ex": "服务员，我们要结账。",
+   "exEn": "Waiter, we would like to pay the bill.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "现金",
+   "pos": "noun",
+   "pinyin": "xiànjīn",
+   "gl": "cash",
+   "ex": "我身上没有现金。",
+   "exEn": "I have no cash on me.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "刷卡",
+   "pos": "verb",
+   "pinyin": "shuākǎ",
+   "gl": "to pay by card",
+   "ex": "这里可以刷卡吗？",
+   "exEn": "Can I pay by card here?",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "打折",
+   "pos": "verb",
+   "pinyin": "dǎzhé",
+   "gl": "to give a discount",
+   "ex": "这件衣服今天打折。",
+   "exEn": "This item of clothing is discounted today.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "便宜一点",
+   "pos": "phrase",
+   "pinyin": "piányi yìdiǎn",
+   "gl": "a bit cheaper",
+   "ex": "太贵了，便宜一点吧。",
+   "exEn": "It is too expensive; please make it a bit cheaper.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "试穿",
+   "pos": "verb",
+   "pinyin": "shìchuān",
+   "gl": "to try on (clothes)",
+   "ex": "我可以试穿这件外套吗？",
+   "exEn": "May I try on this coat?",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "外套",
+   "pos": "noun",
+   "pinyin": "wàitào",
+   "gl": "coat; jacket",
+   "ex": "冬天要穿厚外套。",
+   "exEn": "You need to wear a thick coat in winter.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "衬衫",
+   "pos": "noun",
+   "pinyin": "chènshān",
+   "gl": "shirt",
+   "ex": "他穿着白衬衫。",
+   "exEn": "He is wearing a white shirt.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "裤子",
+   "pos": "noun",
+   "pinyin": "kùzi",
+   "gl": "trousers; pants",
+   "ex": "这条裤子太长了。",
+   "exEn": "These trousers are too long.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "裙子",
+   "pos": "noun",
+   "pinyin": "qúnzi",
+   "gl": "skirt; dress",
+   "ex": "她买了一条红裙子。",
+   "exEn": "She bought a red skirt.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "袜子",
+   "pos": "noun",
+   "pinyin": "wàzi",
+   "gl": "socks",
+   "ex": "我的袜子找不到了。",
+   "exEn": "I cannot find my socks.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "手套",
+   "pos": "noun",
+   "pinyin": "shǒutào",
+   "gl": "gloves",
+   "ex": "天冷的时候戴手套。",
+   "exEn": "Wear gloves when it is cold.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "围巾",
+   "pos": "noun",
+   "pinyin": "wéijīn",
+   "gl": "scarf",
+   "ex": "妈妈送我一条围巾。",
+   "exEn": "Mum gave me a scarf.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "颜色",
+   "pos": "noun",
+   "pinyin": "yánsè",
+   "gl": "colour",
+   "ex": "你最喜欢什么颜色？",
+   "exEn": "What colour do you like best?",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "黑色",
+   "pos": "noun",
+   "pinyin": "hēisè",
+   "gl": "black",
+   "ex": "黑色衣服很百搭。",
+   "exEn": "Black clothes go with everything.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "白色",
+   "pos": "noun",
+   "pinyin": "báisè",
+   "gl": "white",
+   "ex": "白色的墙看起来很干净。",
+   "exEn": "White walls look very clean.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "蓝色",
+   "pos": "noun",
+   "pinyin": "lánsè",
+   "gl": "blue",
+   "ex": "天空是蓝色的。",
+   "exEn": "The sky is blue.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "绿色",
+   "pos": "noun",
+   "pinyin": "lǜsè",
+   "gl": "green",
+   "ex": "春天的树叶是绿色的。",
+   "exEn": "Leaves are green in spring.",
+   "cefr": "A2",
+   "topic": "eatshop"
+  },
+  {
+   "word": "教室",
+   "pos": "noun",
+   "pinyin": "jiàoshì",
+   "gl": "classroom",
+   "ex": "我们的教室在一楼。",
+   "exEn": "Our classroom is on the first floor.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "黑板",
+   "pos": "noun",
+   "pinyin": "hēibǎn",
+   "gl": "blackboard",
+   "ex": "老师在黑板上写字。",
+   "exEn": "The teacher writes on the blackboard.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "课本",
+   "pos": "noun",
+   "pinyin": "kèběn",
+   "gl": "textbook",
+   "ex": "请打开课本第十页。",
+   "exEn": "Please open your textbook to page ten.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "笔记本",
+   "pos": "noun",
+   "pinyin": "bǐjìběn",
+   "gl": "notebook",
+   "ex": "我把生词写在笔记本上。",
+   "exEn": "I write new words in my notebook.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "铅笔",
+   "pos": "noun",
+   "pinyin": "qiānbǐ",
+   "gl": "pencil",
+   "ex": "铅笔在书包里。",
+   "exEn": "The pencil is in the schoolbag.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "橡皮",
+   "pos": "noun",
+   "pinyin": "xiàngpí",
+   "gl": "eraser",
+   "ex": "借我一下你的橡皮。",
+   "exEn": "Lend me your eraser for a moment.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "书包",
+   "pos": "noun",
+   "pinyin": "shūbāo",
+   "gl": "schoolbag",
+   "ex": "孩子的书包很重。",
+   "exEn": "The child's schoolbag is very heavy.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "图书馆",
+   "pos": "noun",
+   "pinyin": "túshūguǎn",
+   "gl": "library",
+   "ex": "图书馆里很安静。",
+   "exEn": "It is very quiet in the library.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "上课",
+   "pos": "verb",
+   "pinyin": "shàngkè",
+   "gl": "to attend class; to have a lesson",
+   "ex": "我们八点开始上课。",
+   "exEn": "We start class at eight o'clock.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "下课",
+   "pos": "verb",
+   "pinyin": "xiàkè",
+   "gl": "to finish class",
+   "ex": "下课以后我们去吃饭。",
+   "exEn": "After class we will go to eat.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "早退",
+   "pos": "verb",
+   "pinyin": "zǎotuì",
+   "gl": "to leave early",
+   "ex": "他今天有事，早退了。",
+   "exEn": "He had something on today and left early.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "请假",
+   "pos": "verb",
+   "pinyin": "qǐngjià",
+   "gl": "to ask for leave",
+   "ex": "她生病了，要请假。",
+   "exEn": "She is ill and needs to ask for leave.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "复习",
+   "pos": "verb",
+   "pinyin": "fùxí",
+   "gl": "to review; to revise",
+   "ex": "考试前要认真复习。",
+   "exEn": "You should revise carefully before the exam.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "预习",
+   "pos": "verb",
+   "pinyin": "yùxí",
+   "gl": "to preview (a lesson)",
+   "ex": "上课前先预习新课。",
+   "exEn": "Preview the new lesson before class.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "练习",
+   "pos": "verb",
+   "pinyin": "liànxí",
+   "gl": "to practise",
+   "ex": "每天练习说汉语。",
+   "exEn": "Practise speaking Chinese every day.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "回答",
+   "pos": "verb",
+   "pinyin": "huídá",
+   "gl": "to answer; to reply",
+   "ex": "请回答这个问题。",
+   "exEn": "Please answer this question.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "提问",
+   "pos": "verb",
+   "pinyin": "tíwèn",
+   "gl": "to ask a question",
+   "ex": "学生可以随时提问。",
+   "exEn": "Students may ask questions at any time.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "懂",
+   "pos": "verb",
+   "pinyin": "dǒng",
+   "gl": "to understand",
+   "ex": "这句话我不太懂。",
+   "exEn": "I do not quite understand this sentence.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "记住",
+   "pos": "verb",
+   "pinyin": "jìzhù",
+   "gl": "to remember; to memorise",
+   "ex": "请记住这个生词。",
+   "exEn": "Please remember this new word.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "忘记",
+   "pos": "verb",
+   "pinyin": "wàngjì",
+   "gl": "to forget",
+   "ex": "我忘记带作业了。",
+   "exEn": "I forgot to bring my homework.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "生词",
+   "pos": "noun",
+   "pinyin": "shēngcí",
+   "gl": "new word; vocabulary",
+   "ex": "今天我们学了十个生词。",
+   "exEn": "Today we learned ten new words.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "句子",
+   "pos": "noun",
+   "pinyin": "jùzi",
+   "gl": "sentence",
+   "ex": "这个句子很长。",
+   "exEn": "This sentence is very long.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "发音",
+   "pos": "noun",
+   "pinyin": "fāyīn",
+   "gl": "pronunciation",
+   "ex": "她的汉语发音很准。",
+   "exEn": "Her Chinese pronunciation is very accurate.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "听力",
+   "pos": "noun",
+   "pinyin": "tīnglì",
+   "gl": "listening (skill)",
+   "ex": "听力练习有点难。",
+   "exEn": "The listening exercise is a bit difficult.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "阅读",
+   "pos": "noun",
+   "pinyin": "yuèdú",
+   "gl": "reading",
+   "ex": "阅读能帮你学生词。",
+   "exEn": "Reading can help you learn new words.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "写作",
+   "pos": "noun",
+   "pinyin": "xiězuò",
+   "gl": "writing",
+   "ex": "写作课在星期五。",
+   "exEn": "The writing class is on Friday.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "校长",
+   "pos": "noun",
+   "pinyin": "xiàozhǎng",
+   "gl": "headteacher; principal",
+   "ex": "校长今天来听课。",
+   "exEn": "The principal came to observe the class today.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "同学",
+   "pos": "noun",
+   "pinyin": "tóngxué",
+   "gl": "classmate",
+   "ex": "我的同学都很友好。",
+   "exEn": "My classmates are all very friendly.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "医生",
+   "pos": "noun",
+   "pinyin": "yīshēng",
+   "gl": "doctor",
+   "ex": "医生让我多休息。",
+   "exEn": "The doctor told me to rest more.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "护士",
+   "pos": "noun",
+   "pinyin": "hùshi",
+   "gl": "nurse",
+   "ex": "护士每天量体温。",
+   "exEn": "The nurse takes temperatures every day.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "厨师",
+   "pos": "noun",
+   "pinyin": "chúshī",
+   "gl": "chef; cook",
+   "ex": "他是一名厨师。",
+   "exEn": "He is a chef.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "教授",
+   "pos": "noun",
+   "pinyin": "jiàoshòu",
+   "gl": "professor",
+   "ex": "这位教授讲课很有趣。",
+   "exEn": "This professor lectures very interestingly.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "农民",
+   "pos": "noun",
+   "pinyin": "nóngmín",
+   "gl": "farmer",
+   "ex": "农民在田里工作。",
+   "exEn": "Farmers work in the fields.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "工人",
+   "pos": "noun",
+   "pinyin": "gōngrén",
+   "gl": "worker",
+   "ex": "工厂里有很多工人。",
+   "exEn": "There are many workers in the factory.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "商人",
+   "pos": "noun",
+   "pinyin": "shāngrén",
+   "gl": "businessperson; merchant",
+   "ex": "他父亲是个商人。",
+   "exEn": "His father is a businessperson.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "记者",
+   "pos": "noun",
+   "pinyin": "jìzhě",
+   "gl": "journalist; reporter",
+   "ex": "记者在采访运动员。",
+   "exEn": "The journalist is interviewing the athlete.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "演员",
+   "pos": "noun",
+   "pinyin": "yǎnyuán",
+   "gl": "actor; actress",
+   "ex": "这位演员演得很好。",
+   "exEn": "This actor performs very well.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "歌手",
+   "pos": "noun",
+   "pinyin": "gēshǒu",
+   "gl": "singer",
+   "ex": "她是我喜欢的歌手。",
+   "exEn": "She is a singer I like.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "画家",
+   "pos": "noun",
+   "pinyin": "huàjiā",
+   "gl": "painter; artist",
+   "ex": "这位画家画山水画。",
+   "exEn": "This painter paints landscape paintings.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "工程师",
+   "pos": "noun",
+   "pinyin": "gōngchéngshī",
+   "gl": "engineer",
+   "ex": "工程师在检查机器。",
+   "exEn": "The engineer is checking the machine.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "秘书",
+   "pos": "noun",
+   "pinyin": "mìshū",
+   "gl": "secretary",
+   "ex": "秘书帮老板安排会议。",
+   "exEn": "The secretary helps the boss arrange meetings.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "同事",
+   "pos": "noun",
+   "pinyin": "tóngshì",
+   "gl": "colleague",
+   "ex": "我的同事都很热心。",
+   "exEn": "My colleagues are all very warm-hearted.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "会议室",
+   "pos": "noun",
+   "pinyin": "huìyìshì",
+   "gl": "meeting room",
+   "ex": "会议室在三楼。",
+   "exEn": "The meeting room is on the third floor.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "文件",
+   "pos": "noun",
+   "pinyin": "wénjiàn",
+   "gl": "document; file",
+   "ex": "请把文件发给我。",
+   "exEn": "Please send the document to me.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "打印",
+   "pos": "verb",
+   "pinyin": "dǎyìn",
+   "gl": "to print",
+   "ex": "我去打印这份文件。",
+   "exEn": "I will go and print this document.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "复印",
+   "pos": "verb",
+   "pinyin": "fùyìn",
+   "gl": "to photocopy",
+   "ex": "这张纸要复印两份。",
+   "exEn": "This sheet needs two photocopies.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "开会",
+   "pos": "verb",
+   "pinyin": "kāihuì",
+   "gl": "to hold a meeting",
+   "ex": "下午三点开会。",
+   "exEn": "There is a meeting at three in the afternoon.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "加班",
+   "pos": "verb",
+   "pinyin": "jiābān",
+   "gl": "to work overtime",
+   "ex": "他今天晚上要加班。",
+   "exEn": "He has to work overtime tonight.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "休息",
+   "pos": "verb",
+   "pinyin": "xiūxi",
+   "gl": "to rest; to take a break",
+   "ex": "累了就休息一下。",
+   "exEn": "If you are tired, take a rest.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "周末",
+   "pos": "noun",
+   "pinyin": "zhōumò",
+   "gl": "weekend",
+   "ex": "周末我们去爬山。",
+   "exEn": "At the weekend we will go hiking.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "机场",
+   "pos": "noun",
+   "pinyin": "jīchǎng",
+   "gl": "airport",
+   "ex": "机场离市区很远。",
+   "exEn": "The airport is far from the city centre.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "飞机",
+   "pos": "noun",
+   "pinyin": "fēijī",
+   "gl": "aeroplane",
+   "ex": "飞机下午三点起飞。",
+   "exEn": "The plane takes off at three in the afternoon.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "火车站",
+   "pos": "noun",
+   "pinyin": "huǒchēzhàn",
+   "gl": "railway station",
+   "ex": "火车站在市中心。",
+   "exEn": "The railway station is in the city centre.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "汽车",
+   "pos": "noun",
+   "pinyin": "qìchē",
+   "gl": "car; automobile",
+   "ex": "他开汽车去上班。",
+   "exEn": "He drives a car to work.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "自行车",
+   "pos": "noun",
+   "pinyin": "zìxíngchē",
+   "gl": "bicycle",
+   "ex": "我骑自行车去学校。",
+   "exEn": "I ride a bicycle to school.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "摩托车",
+   "pos": "noun",
+   "pinyin": "mótuōchē",
+   "gl": "motorcycle",
+   "ex": "摩托车比自行车快。",
+   "exEn": "A motorcycle is faster than a bicycle.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "出租车",
+   "pos": "noun",
+   "pinyin": "chūzūchē",
+   "gl": "taxi",
+   "ex": "我们打出租车去机场。",
+   "exEn": "We will take a taxi to the airport.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "公共汽车",
+   "pos": "noun",
+   "pinyin": "gōnggòng qìchē",
+   "gl": "bus",
+   "ex": "公共汽车站就在前面。",
+   "exEn": "The bus stop is just ahead.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "地铁站",
+   "pos": "noun",
+   "pinyin": "dìtiězhàn",
+   "gl": "underground station",
+   "ex": "地铁站入口在左边。",
+   "exEn": "The entrance to the underground station is on the left.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "船",
+   "pos": "noun",
+   "pinyin": "chuán",
+   "gl": "boat; ship",
+   "ex": "我们坐船去小岛。",
+   "exEn": "We will take a boat to the small island.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "票",
+   "pos": "noun",
+   "pinyin": "piào",
+   "gl": "ticket",
+   "ex": "我买了两张电影票。",
+   "exEn": "I bought two cinema tickets.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "车票",
+   "pos": "noun",
+   "pinyin": "chēpiào",
+   "gl": "train or bus ticket",
+   "ex": "车票已经卖完了。",
+   "exEn": "The tickets have already sold out.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "座位",
+   "pos": "noun",
+   "pinyin": "zuòwèi",
+   "gl": "seat",
+   "ex": "你的座位在窗边。",
+   "exEn": "Your seat is by the window.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "行李箱",
+   "pos": "noun",
+   "pinyin": "xínglixiāng",
+   "gl": "suitcase",
+   "ex": "行李箱太重了。",
+   "exEn": "The suitcase is too heavy.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "背包",
+   "pos": "noun",
+   "pinyin": "bēibāo",
+   "gl": "backpack",
+   "ex": "他背着一个大背包。",
+   "exEn": "He is carrying a big backpack.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "出发",
+   "pos": "verb",
+   "pinyin": "chūfā",
+   "gl": "to set out; to depart",
+   "ex": "我们明天早上出发。",
+   "exEn": "We set out tomorrow morning.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "到达",
+   "pos": "verb",
+   "pinyin": "dàodá",
+   "gl": "to arrive",
+   "ex": "飞机晚上到达北京。",
+   "exEn": "The plane arrives in Beijing in the evening.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "启程",
+   "pos": "verb",
+   "pinyin": "qǐchéng",
+   "gl": "to set off on a journey",
+   "ex": "我们明天一早启程。",
+   "exEn": "We set off on our journey early tomorrow.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "返程",
+   "pos": "noun",
+   "pinyin": "fǎnchéng",
+   "gl": "return journey",
+   "ex": "返程的票已经买好了。",
+   "exEn": "The ticket for the return journey is already bought.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "进去",
+   "pos": "verb",
+   "pinyin": "jìnqù",
+   "gl": "to go in; to enter",
+   "ex": "请慢慢进去。",
+   "exEn": "Please go in slowly.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "进站",
+   "pos": "verb",
+   "pinyin": "jìnzhàn",
+   "gl": "to enter the station",
+   "ex": "火车慢慢进站了。",
+   "exEn": "The train slowly entered the station.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "上去",
+   "pos": "verb",
+   "pinyin": "shàngqù",
+   "gl": "to go up",
+   "ex": "我们坐电梯上去。",
+   "exEn": "We will take the lift up.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "下来",
+   "pos": "verb",
+   "pinyin": "xiàlái",
+   "gl": "to come down",
+   "ex": "雨慢慢下来了。",
+   "exEn": "The rain is slowly coming down.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "过马路",
+   "pos": "phrase",
+   "pinyin": "guò mǎlù",
+   "gl": "to cross the road",
+   "ex": "过马路要看红绿灯。",
+   "exEn": "Look at the traffic lights when crossing the road.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "红绿灯",
+   "pos": "noun",
+   "pinyin": "hónglǜdēng",
+   "gl": "traffic lights",
+   "ex": "红绿灯坏了。",
+   "exEn": "The traffic lights are broken.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "十字路口",
+   "pos": "noun",
+   "pinyin": "shízì lùkǒu",
+   "gl": "crossroads; intersection",
+   "ex": "银行在十字路口旁边。",
+   "exEn": "The bank is beside the crossroads.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "桥",
+   "pos": "noun",
+   "pinyin": "qiáo",
+   "gl": "bridge",
+   "ex": "这座桥很长。",
+   "exEn": "This bridge is very long.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "路口",
+   "pos": "noun",
+   "pinyin": "lùkǒu",
+   "gl": "junction; street corner",
+   "ex": "我们在路口见面。",
+   "exEn": "We will meet at the street corner.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "方向",
+   "pos": "noun",
+   "pinyin": "fāngxiàng",
+   "gl": "direction",
+   "ex": "你走错方向了。",
+   "exEn": "You are going in the wrong direction.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "东边",
+   "pos": "noun",
+   "pinyin": "dōngbian",
+   "gl": "east side",
+   "ex": "太阳从东边升起。",
+   "exEn": "The sun rises in the east.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "西边",
+   "pos": "noun",
+   "pinyin": "xībian",
+   "gl": "west side",
+   "ex": "学校在公园西边。",
+   "exEn": "The school is on the west side of the park.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "南边",
+   "pos": "noun",
+   "pinyin": "nánbian",
+   "gl": "south side",
+   "ex": "南边有一条河。",
+   "exEn": "There is a river to the south.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "北边",
+   "pos": "noun",
+   "pinyin": "běibian",
+   "gl": "north side",
+   "ex": "北边冬天很冷。",
+   "exEn": "It is very cold in the north in winter.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "远",
+   "pos": "adj",
+   "pinyin": "yuǎn",
+   "gl": "far",
+   "ex": "我家离学校很远。",
+   "exEn": "My home is far from the school.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "近",
+   "pos": "adj",
+   "pinyin": "jìn",
+   "gl": "near; close",
+   "ex": "超市离我家很近。",
+   "exEn": "The supermarket is close to my home.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "入住",
+   "pos": "verb",
+   "pinyin": "rùzhù",
+   "gl": "to check in; to move in",
+   "ex": "客人下午入住酒店。",
+   "exEn": "Guests check in to the hotel in the afternoon.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "前台",
+   "pos": "noun",
+   "pinyin": "qiántái",
+   "gl": "reception; front desk",
+   "ex": "请到前台登记。",
+   "exEn": "Please register at the front desk.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "登记",
+   "pos": "verb",
+   "pinyin": "dēngjì",
+   "gl": "to register; to check in",
+   "ex": "入住前要先登记。",
+   "exEn": "You need to register before checking in.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "退房",
+   "pos": "verb",
+   "pinyin": "tuìfáng",
+   "gl": "to check out (of a hotel)",
+   "ex": "我们中午退房。",
+   "exEn": "We check out at noon.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "单人间",
+   "pos": "noun",
+   "pinyin": "dānrénjiān",
+   "gl": "single room",
+   "ex": "我想要一个单人间。",
+   "exEn": "I would like a single room.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "双人间",
+   "pos": "noun",
+   "pinyin": "shuāngrénjiān",
+   "gl": "double room",
+   "ex": "双人间还有吗？",
+   "exEn": "Are there any double rooms left?",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "换乘",
+   "pos": "verb",
+   "pinyin": "huànchéng",
+   "gl": "to transfer (transport)",
+   "ex": "在这里换乘地铁。",
+   "exEn": "Transfer to the underground here.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "电梯",
+   "pos": "noun",
+   "pinyin": "diàntī",
+   "gl": "lift; elevator",
+   "ex": "电梯在一楼大厅。",
+   "exEn": "The lift is in the ground-floor lobby.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "爬山",
+   "pos": "verb",
+   "pinyin": "páshān",
+   "gl": "to climb a mountain; to hike",
+   "ex": "周末我们去爬山。",
+   "exEn": "At the weekend we go hiking.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "观光",
+   "pos": "verb",
+   "pinyin": "guānguāng",
+   "gl": "to sightsee",
+   "ex": "游客在城里观光。",
+   "exEn": "Tourists are sightseeing in the city.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "山",
+   "pos": "noun",
+   "pinyin": "shān",
+   "gl": "mountain; hill",
+   "ex": "那座山很高。",
+   "exEn": "That mountain is very high.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "河",
+   "pos": "noun",
+   "pinyin": "hé",
+   "gl": "river",
+   "ex": "河里的水很清。",
+   "exEn": "The water in the river is very clear.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "湖",
+   "pos": "noun",
+   "pinyin": "hú",
+   "gl": "lake",
+   "ex": "湖边有很多树。",
+   "exEn": "There are many trees by the lake.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "靠岸",
+   "pos": "verb",
+   "pinyin": "kào'àn",
+   "gl": "to dock; to come alongside",
+   "ex": "船慢慢靠岸了。",
+   "exEn": "The boat slowly docked.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "拍照",
+   "pos": "verb",
+   "pinyin": "pāizhào",
+   "gl": "to take a photo",
+   "ex": "她在桥上拍照。",
+   "exEn": "She is taking photos on the bridge.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "头疼",
+   "pos": "verb",
+   "pinyin": "tóuténg",
+   "gl": "to have a headache",
+   "ex": "我今天头疼，想早点睡。",
+   "exEn": "I have a headache today and want to sleep early.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "发烧",
+   "pos": "verb",
+   "pinyin": "fāshāo",
+   "gl": "to have a fever",
+   "ex": "孩子发烧了，要看医生。",
+   "exEn": "The child has a fever and needs to see a doctor.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "咳嗽",
+   "pos": "verb",
+   "pinyin": "késou",
+   "gl": "to cough",
+   "ex": "他咳嗽了好几天。",
+   "exEn": "He has been coughing for several days.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "肚子疼",
+   "pos": "phrase",
+   "pinyin": "dùzi téng",
+   "gl": "to have a stomachache",
+   "ex": "吃太多冰的会肚子疼。",
+   "exEn": "Eating too much cold food gives you a stomachache.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "牙疼",
+   "pos": "verb",
+   "pinyin": "yáténg",
+   "gl": "to have toothache",
+   "ex": "我牙疼，要去看牙医。",
+   "exEn": "I have toothache and need to see a dentist.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "牙医",
+   "pos": "noun",
+   "pinyin": "yáyī",
+   "gl": "dentist",
+   "ex": "牙医让我少吃糖。",
+   "exEn": "The dentist told me to eat less sugar.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "感冒药",
+   "pos": "noun",
+   "pinyin": "gǎnmàoyào",
+   "gl": "cold medicine",
+   "ex": "感冒药一天吃三次。",
+   "exEn": "Take the cold medicine three times a day.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "体温",
+   "pos": "noun",
+   "pinyin": "tǐwēn",
+   "gl": "body temperature",
+   "ex": "护士先量了体温。",
+   "exEn": "The nurse first took the temperature.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "血压",
+   "pos": "noun",
+   "pinyin": "xuèyā",
+   "gl": "blood pressure",
+   "ex": "爷爷的血压有点高。",
+   "exEn": "Grandfather's blood pressure is a bit high.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "过敏",
+   "pos": "verb",
+   "pinyin": "guòmǐn",
+   "gl": "to be allergic",
+   "ex": "她对花生过敏。",
+   "exEn": "She is allergic to peanuts.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "受伤",
+   "pos": "verb",
+   "pinyin": "shòushāng",
+   "gl": "to be injured",
+   "ex": "他踢球的时候受伤了。",
+   "exEn": "He was injured while playing football.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "伤口",
+   "pos": "noun",
+   "pinyin": "shāngkǒu",
+   "gl": "wound; cut",
+   "ex": "伤口要用干净的水洗。",
+   "exEn": "Wash the wound with clean water.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "休息好",
+   "pos": "phrase",
+   "pinyin": "xiūxi hǎo",
+   "gl": "to rest well",
+   "ex": "生病的时候要休息好。",
+   "exEn": "When you are ill, you need to rest well.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "锻炼",
+   "pos": "verb",
+   "pinyin": "duànliàn",
+   "gl": "to exercise; to work out",
+   "ex": "每天锻炼半小时。",
+   "exEn": "Exercise for half an hour every day.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "跑步",
+   "pos": "verb",
+   "pinyin": "pǎobù",
+   "gl": "to run; to jog",
+   "ex": "他早上跑步五公里。",
+   "exEn": "He runs five kilometres in the morning.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "散步",
+   "pos": "verb",
+   "pinyin": "sànbù",
+   "gl": "to take a walk",
+   "ex": "晚饭后我们去散步。",
+   "exEn": "After dinner we go for a walk.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "瑜伽",
+   "pos": "noun",
+   "pinyin": "yújiā",
+   "gl": "yoga",
+   "ex": "她每周练两次瑜伽。",
+   "exEn": "She does yoga twice a week.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "肌肉",
+   "pos": "noun",
+   "pinyin": "jīròu",
+   "gl": "muscle",
+   "ex": "运动以后肌肉有点酸。",
+   "exEn": "My muscles ache a bit after exercise.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "骨头",
+   "pos": "noun",
+   "pinyin": "gǔtou",
+   "gl": "bone",
+   "ex": "狗喜欢啃骨头。",
+   "exEn": "Dogs like to gnaw bones.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "心脏",
+   "pos": "noun",
+   "pinyin": "xīnzàng",
+   "gl": "heart",
+   "ex": "心脏跳得很快。",
+   "exEn": "My heart is beating very fast.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "眼睛",
+   "pos": "noun",
+   "pinyin": "yǎnjing",
+   "gl": "eye",
+   "ex": "看久了眼睛会累。",
+   "exEn": "Your eyes get tired after looking for a long time.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "耳朵",
+   "pos": "noun",
+   "pinyin": "ěrduo",
+   "gl": "ear",
+   "ex": "他的耳朵听得很清楚。",
+   "exEn": "His ears hear very clearly.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "鼻子",
+   "pos": "noun",
+   "pinyin": "bízi",
+   "gl": "nose",
+   "ex": "感冒的时候鼻子不通。",
+   "exEn": "When you have a cold, your nose is blocked.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "嘴巴",
+   "pos": "noun",
+   "pinyin": "zuǐba",
+   "gl": "mouth",
+   "ex": "张开嘴巴，啊。",
+   "exEn": "Open your mouth, ah.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "脖子",
+   "pos": "noun",
+   "pinyin": "bózi",
+   "gl": "neck",
+   "ex": "低头太久脖子会酸。",
+   "exEn": "Your neck aches if you look down too long.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "肩膀",
+   "pos": "noun",
+   "pinyin": "jiānbǎng",
+   "gl": "shoulder",
+   "ex": "他的肩膀很宽。",
+   "exEn": "His shoulders are very broad.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "手臂",
+   "pos": "noun",
+   "pinyin": "shǒubì",
+   "gl": "arm",
+   "ex": "她抬起手臂打招呼。",
+   "exEn": "She raised her arm to say hello.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "手指",
+   "pos": "noun",
+   "pinyin": "shǒuzhǐ",
+   "gl": "finger",
+   "ex": "我的手指被门夹了。",
+   "exEn": "My finger got caught in the door.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "腿",
+   "pos": "noun",
+   "pinyin": "tuǐ",
+   "gl": "leg",
+   "ex": "跑完步腿有点酸。",
+   "exEn": "My legs ache a bit after running.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "脚",
+   "pos": "noun",
+   "pinyin": "jiǎo",
+   "gl": "foot",
+   "ex": "他的脚很大。",
+   "exEn": "His feet are very big.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "皮肤",
+   "pos": "noun",
+   "pinyin": "pífū",
+   "gl": "skin",
+   "ex": "她的皮肤很光滑。",
+   "exEn": "Her skin is very smooth.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "头发",
+   "pos": "noun",
+   "pinyin": "tóufa",
+   "gl": "hair",
+   "ex": "她的头发又长又黑。",
+   "exEn": "Her hair is long and black.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "睡眠",
+   "pos": "noun",
+   "pinyin": "shuìmián",
+   "gl": "sleep",
+   "ex": "睡眠不足会影响记忆。",
+   "exEn": "Lack of sleep affects memory.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "失眠",
+   "pos": "verb",
+   "pinyin": "shīmián",
+   "gl": "to suffer from insomnia",
+   "ex": "压力大容易失眠。",
+   "exEn": "High stress easily causes insomnia.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "做梦",
+   "pos": "verb",
+   "pinyin": "zuòmèng",
+   "gl": "to dream",
+   "ex": "我昨晚做梦了。",
+   "exEn": "I had a dream last night.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "醒来",
+   "pos": "verb",
+   "pinyin": "xǐnglái",
+   "gl": "to wake up",
+   "ex": "我六点就醒来了。",
+   "exEn": "I woke up at six o'clock.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "放松",
+   "pos": "verb",
+   "pinyin": "fàngsōng",
+   "gl": "to relax",
+   "ex": "听音乐能让人放松。",
+   "exEn": "Listening to music helps people relax.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "呼吸",
+   "pos": "verb",
+   "pinyin": "hūxī",
+   "gl": "to breathe",
+   "ex": "深呼吸几次就平静了。",
+   "exEn": "Take a few deep breaths and you will calm down.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "紧张感",
+   "pos": "noun",
+   "pinyin": "jǐnzhānggǎn",
+   "gl": "feeling of nervousness",
+   "ex": "考试前有紧张感很正常。",
+   "exEn": "Feeling nervous before an exam is normal.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "焦虑",
+   "pos": "adj",
+   "pinyin": "jiāolǜ",
+   "gl": "anxious",
+   "ex": "等结果的时候她很焦虑。",
+   "exEn": "She felt anxious while waiting for the result.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "心情",
+   "pos": "noun",
+   "pinyin": "xīnqíng",
+   "gl": "mood; state of mind",
+   "ex": "今天我的心情很好。",
+   "exEn": "I am in a very good mood today.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "愉快",
+   "pos": "adj",
+   "pinyin": "yúkuài",
+   "gl": "happy; pleasant",
+   "ex": "祝你周末愉快。",
+   "exEn": "Have a pleasant weekend.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "难受",
+   "pos": "adj",
+   "pinyin": "nánshòu",
+   "gl": "unwell; uncomfortable",
+   "ex": "我有点难受，想躺下。",
+   "exEn": "I feel a bit unwell and want to lie down.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "舒服",
+   "pos": "adj",
+   "pinyin": "shūfu",
+   "gl": "comfortable",
+   "ex": "这张沙发很舒服。",
+   "exEn": "This sofa is very comfortable.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "健康饮食",
+   "pos": "phrase",
+   "pinyin": "jiànkāng yǐnshí",
+   "gl": "healthy diet",
+   "ex": "健康饮食要少油少盐。",
+   "exEn": "A healthy diet should have less oil and salt.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "维生素",
+   "pos": "noun",
+   "pinyin": "wéishēngsù",
+   "gl": "vitamin",
+   "ex": "水果里有很多维生素。",
+   "exEn": "Fruit contains many vitamins.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "减肥",
+   "pos": "verb",
+   "pinyin": "jiǎnféi",
+   "gl": "to lose weight",
+   "ex": "他想通过运动减肥。",
+   "exEn": "He wants to lose weight through exercise.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "体重",
+   "pos": "noun",
+   "pinyin": "tǐzhòng",
+   "gl": "body weight",
+   "ex": "她每月量一次体重。",
+   "exEn": "She weighs herself once a month.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "身高",
+   "pos": "noun",
+   "pinyin": "shēngāo",
+   "gl": "height (of a person)",
+   "ex": "他的身高是一米八。",
+   "exEn": "His height is one metre eighty.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "体检",
+   "pos": "noun",
+   "pinyin": "tǐjiǎn",
+   "gl": "medical check-up",
+   "ex": "公司每年安排体检。",
+   "exEn": "The company arranges a medical check-up every year.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "上网",
+   "pos": "verb",
+   "pinyin": "shàngwǎng",
+   "gl": "to go online",
+   "ex": "他每天上网看新闻。",
+   "exEn": "He goes online to read the news every day.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "网站",
+   "pos": "noun",
+   "pinyin": "wǎngzhàn",
+   "gl": "website",
+   "ex": "这个网站有很多课程。",
+   "exEn": "This website has many courses.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "浏览",
+   "pos": "verb",
+   "pinyin": "liúlǎn",
+   "gl": "to browse",
+   "ex": "她浏览了新闻网站。",
+   "exEn": "She browsed the news website.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "点击",
+   "pos": "verb",
+   "pinyin": "diǎnjī",
+   "gl": "to click",
+   "ex": "点击这里看详情。",
+   "exEn": "Click here to see the details.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "搜索",
+   "pos": "verb",
+   "pinyin": "sōusuǒ",
+   "gl": "to search",
+   "ex": "我上网搜索了这家店。",
+   "exEn": "I searched for this shop online.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "下载量",
+   "pos": "noun",
+   "pinyin": "xiàzǎiliàng",
+   "gl": "number of downloads",
+   "ex": "这个软件下载量很高。",
+   "exEn": "This software has a high number of downloads.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "上传",
+   "pos": "verb",
+   "pinyin": "shàngchuán",
+   "gl": "to upload",
+   "ex": "她上传了旅行照片。",
+   "exEn": "She uploaded her travel photos.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "分享",
+   "pos": "verb",
+   "pinyin": "fēnxiǎng",
+   "gl": "to share",
+   "ex": "他把文章分享给朋友。",
+   "exEn": "He shared the article with his friends.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "关注",
+   "pos": "verb",
+   "pinyin": "guānzhù",
+   "gl": "to follow; to pay attention to",
+   "ex": "我关注了她的账号。",
+   "exEn": "I followed her account.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "追星",
+   "pos": "verb",
+   "pinyin": "zhuīxīng",
+   "gl": "to follow celebrities",
+   "ex": "年轻人喜欢追星。",
+   "exEn": "Young people like following celebrities.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "评论",
+   "pos": "noun",
+   "pinyin": "pínglùn",
+   "gl": "comment",
+   "ex": "这条视频评论很多。",
+   "exEn": "This video has many comments.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "点赞",
+   "pos": "verb",
+   "pinyin": "diǎnzàn",
+   "gl": "to like (online)",
+   "ex": "我给她的照片点赞了。",
+   "exEn": "I liked her photo.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "转发",
+   "pos": "verb",
+   "pinyin": "zhuǎnfā",
+   "gl": "to repost; to forward",
+   "ex": "请不要随便转发消息。",
+   "exEn": "Please do not forward messages carelessly.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "消息",
+   "pos": "noun",
+   "pinyin": "xiāoxi",
+   "gl": "news; message",
+   "ex": "我收到一条好消息。",
+   "exEn": "I received a piece of good news.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "新闻",
+   "pos": "noun",
+   "pinyin": "xīnwén",
+   "gl": "news",
+   "ex": "他早上看新闻。",
+   "exEn": "He reads the news in the morning.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "订阅",
+   "pos": "verb",
+   "pinyin": "dìngyuè",
+   "gl": "to subscribe to",
+   "ex": "他订阅了这份报纸。",
+   "exEn": "He subscribed to this newspaper.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "出版",
+   "pos": "verb",
+   "pinyin": "chūbǎn",
+   "gl": "to publish",
+   "ex": "这本书去年出版。",
+   "exEn": "This book was published last year.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "广告",
+   "pos": "noun",
+   "pinyin": "guǎnggào",
+   "gl": "advertisement",
+   "ex": "广告太多了，我不喜欢。",
+   "exEn": "There are too many advertisements; I do not like it.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "节目",
+   "pos": "noun",
+   "pinyin": "jiémù",
+   "gl": "programme; show",
+   "ex": "这个节目很有意思。",
+   "exEn": "This programme is very interesting.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "电视剧",
+   "pos": "noun",
+   "pinyin": "diànshìjù",
+   "gl": "TV drama series",
+   "ex": "她喜欢看电视剧。",
+   "exEn": "She likes watching TV dramas.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "纪录片",
+   "pos": "noun",
+   "pinyin": "jìlùpiàn",
+   "gl": "documentary",
+   "ex": "纪录片讲的是海洋。",
+   "exEn": "The documentary is about the ocean.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "动画片",
+   "pos": "noun",
+   "pinyin": "dònghuàpiàn",
+   "gl": "cartoon; animated film",
+   "ex": "孩子爱看动画片。",
+   "exEn": "Children love watching cartoons.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "播出",
+   "pos": "verb",
+   "pinyin": "bōchū",
+   "gl": "to broadcast; to air",
+   "ex": "节目今晚播出。",
+   "exEn": "The programme airs tonight.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "上映",
+   "pos": "verb",
+   "pinyin": "shàngyìng",
+   "gl": "to be released (film)",
+   "ex": "新电影明天上映。",
+   "exEn": "The new film is released tomorrow.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "观众",
+   "pos": "noun",
+   "pinyin": "guānzhòng",
+   "gl": "audience; spectators",
+   "ex": "观众们热烈鼓掌。",
+   "exEn": "The audience applauded warmly.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "直播",
+   "pos": "noun",
+   "pinyin": "zhíbō",
+   "gl": "live stream; live broadcast",
+   "ex": "今晚有足球直播。",
+   "exEn": "There is a live football broadcast tonight.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "主播",
+   "pos": "noun",
+   "pinyin": "zhǔbō",
+   "gl": "streamer; presenter",
+   "ex": "主播正在介绍产品。",
+   "exEn": "The streamer is introducing a product.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "短视频",
+   "pos": "noun",
+   "pinyin": "duǎnshìpín",
+   "gl": "short video",
+   "ex": "短视频越来越受欢迎。",
+   "exEn": "Short videos are becoming more and more popular.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "耳机",
+   "pos": "noun",
+   "pinyin": "ěrjī",
+   "gl": "earphones; headphones",
+   "ex": "他戴着耳机听歌。",
+   "exEn": "He is wearing earphones and listening to songs.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "充电",
+   "pos": "verb",
+   "pinyin": "chōngdiàn",
+   "gl": "to charge (a battery)",
+   "ex": "手机没电了，要充电。",
+   "exEn": "The phone is out of battery and needs charging.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "充电器",
+   "pos": "noun",
+   "pinyin": "chōngdiànqì",
+   "gl": "charger",
+   "ex": "我忘记带充电器了。",
+   "exEn": "I forgot to bring my charger.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "电池",
+   "pos": "noun",
+   "pinyin": "diànchí",
+   "gl": "battery",
+   "ex": "电池用完了。",
+   "exEn": "The battery has run out.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "屏幕",
+   "pos": "noun",
+   "pinyin": "píngmù",
+   "gl": "screen",
+   "ex": "手机屏幕碎了。",
+   "exEn": "The phone screen is cracked.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "键盘",
+   "pos": "noun",
+   "pinyin": "jiànpán",
+   "gl": "keyboard",
+   "ex": "新键盘打字很舒服。",
+   "exEn": "Typing on the new keyboard feels comfortable.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "鼠标",
+   "pos": "noun",
+   "pinyin": "shǔbiāo",
+   "gl": "mouse (computer)",
+   "ex": "鼠标没电了。",
+   "exEn": "The mouse has run out of battery.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "打印机",
+   "pos": "noun",
+   "pinyin": "dǎyìnjī",
+   "gl": "printer",
+   "ex": "打印机在办公室角落。",
+   "exEn": "The printer is in the corner of the office.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "相机",
+   "pos": "noun",
+   "pinyin": "xiàngjī",
+   "gl": "camera",
+   "ex": "他用相机拍风景。",
+   "exEn": "He uses a camera to photograph scenery.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "照片",
+   "pos": "noun",
+   "pinyin": "zhàopiàn",
+   "gl": "photograph",
+   "ex": "这张照片拍得真好。",
+   "exEn": "This photograph was taken really well.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "聊天",
+   "pos": "verb",
+   "pinyin": "liáotiān",
+   "gl": "to chat",
+   "ex": "我们晚上聊天吧。",
+   "exEn": "Let us chat in the evening.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "短信",
+   "pos": "noun",
+   "pinyin": "duǎnxìn",
+   "gl": "text message",
+   "ex": "她给我发了一条短信。",
+   "exEn": "She sent me a text message.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "语音",
+   "pos": "noun",
+   "pinyin": "yǔyīn",
+   "gl": "voice message; speech",
+   "ex": "我听了你的语音。",
+   "exEn": "I listened to your voice message.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "视频通话",
+   "pos": "phrase",
+   "pinyin": "shìpín tōnghuà",
+   "gl": "video call",
+   "ex": "我们每周视频通话。",
+   "exEn": "We have a video call every week.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "游戏",
+   "pos": "noun",
+   "pinyin": "yóuxì",
+   "gl": "game",
+   "ex": "孩子们在玩游戏。",
+   "exEn": "The children are playing a game.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "玩家",
+   "pos": "noun",
+   "pinyin": "wánjiā",
+   "gl": "player (of a game)",
+   "ex": "这个游戏玩家很多。",
+   "exEn": "This game has many players.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "升级",
+   "pos": "verb",
+   "pinyin": "shēngjí",
+   "gl": "to upgrade",
+   "ex": "软件需要升级。",
+   "exEn": "The software needs upgrading.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "走红",
+   "pos": "verb",
+   "pinyin": "zǒuhóng",
+   "gl": "to become popular",
+   "ex": "这首歌突然走红了。",
+   "exEn": "This song suddenly became popular.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "谣言",
+   "pos": "noun",
+   "pinyin": "yáoyán",
+   "gl": "rumour",
+   "ex": "不要相信网上的谣言。",
+   "exEn": "Do not believe rumours online.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "真相",
+   "pos": "noun",
+   "pinyin": "zhēnxiàng",
+   "gl": "truth; real facts",
+   "ex": "大家想知道真相。",
+   "exEn": "Everyone wants to know the truth.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "记者会",
+   "pos": "noun",
+   "pinyin": "jìzhěhuì",
+   "gl": "press conference",
+   "ex": "下午有一场记者会。",
+   "exEn": "There is a press conference in the afternoon.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "采访",
+   "pos": "verb",
+   "pinyin": "cǎifǎng",
+   "gl": "to interview (journalism)",
+   "ex": "记者采访了校长。",
+   "exEn": "The journalist interviewed the principal.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "简历",
+   "pos": "noun",
+   "pinyin": "jiǎnlì",
+   "gl": "CV; résumé",
+   "ex": "请把简历发到邮箱。",
+   "exEn": "Please send your CV to the email address.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "面试",
+   "pos": "noun",
+   "pinyin": "miànshì",
+   "gl": "job interview",
+   "ex": "她明天去面试。",
+   "exEn": "She is going to a job interview tomorrow.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "招聘",
+   "pos": "verb",
+   "pinyin": "zhāopìn",
+   "gl": "to recruit; to hire",
+   "ex": "公司正在招聘销售。",
+   "exEn": "The company is recruiting sales staff.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "应聘",
+   "pos": "verb",
+   "pinyin": "yìngpìn",
+   "gl": "to apply for a job",
+   "ex": "他应聘了这家公司。",
+   "exEn": "He applied for a job at this company.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "职位",
+   "pos": "noun",
+   "pinyin": "zhíwèi",
+   "gl": "position; post",
+   "ex": "这个职位需要经验。",
+   "exEn": "This position requires experience.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "部门",
+   "pos": "noun",
+   "pinyin": "bùmén",
+   "gl": "department",
+   "ex": "她在销售部门工作。",
+   "exEn": "She works in the sales department.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "经理",
+   "pos": "noun",
+   "pinyin": "jīnglǐ",
+   "gl": "manager",
+   "ex": "经理下午开会。",
+   "exEn": "The manager has a meeting in the afternoon.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "员工",
+   "pos": "noun",
+   "pinyin": "yuángōng",
+   "gl": "employee; staff",
+   "ex": "公司有一百名员工。",
+   "exEn": "The company has one hundred employees.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "老板娘",
+   "pos": "noun",
+   "pinyin": "lǎobǎnniáng",
+   "gl": "female boss; proprietress",
+   "ex": "老板娘很热情。",
+   "exEn": "The proprietress is very warm-hearted.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "合同",
+   "pos": "noun",
+   "pinyin": "hétong",
+   "gl": "contract",
+   "ex": "签合同前要看清楚。",
+   "exEn": "Read carefully before signing the contract.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "签约",
+   "pos": "verb",
+   "pinyin": "qiānyuē",
+   "gl": "to sign a contract",
+   "ex": "双方今天签约。",
+   "exEn": "Both sides sign the contract today.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "工资单",
+   "pos": "noun",
+   "pinyin": "gōngzīdān",
+   "gl": "payslip",
+   "ex": "工资单发到邮箱了。",
+   "exEn": "The payslip was sent to the email inbox.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "奖金",
+   "pos": "noun",
+   "pinyin": "jiǎngjīn",
+   "gl": "bonus",
+   "ex": "年底公司发奖金。",
+   "exEn": "The company gives bonuses at the end of the year.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "加薪",
+   "pos": "verb",
+   "pinyin": "jiāxīn",
+   "gl": "to get a pay rise",
+   "ex": "他工作努力，得到了加薪。",
+   "exEn": "He worked hard and received a pay rise.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "辞职",
+   "pos": "verb",
+   "pinyin": "cízhí",
+   "gl": "to resign",
+   "ex": "她决定辞职去旅行。",
+   "exEn": "She decided to resign and go travelling.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "失业",
+   "pos": "verb",
+   "pinyin": "shīyè",
+   "gl": "to lose one's job; to be unemployed",
+   "ex": "失业以后他很着急。",
+   "exEn": "After losing his job he felt very anxious.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "退休",
+   "pos": "verb",
+   "pinyin": "tuìxiū",
+   "gl": "to retire",
+   "ex": "爷爷六十岁退休。",
+   "exEn": "Grandfather retired at sixty.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "培训",
+   "pos": "noun",
+   "pinyin": "péixùn",
+   "gl": "training",
+   "ex": "新员工要参加培训。",
+   "exEn": "New employees must attend training.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "技能",
+   "pos": "noun",
+   "pinyin": "jìnéng",
+   "gl": "skill",
+   "ex": "沟通也是一种技能。",
+   "exEn": "Communication is also a skill.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "能力",
+   "pos": "noun",
+   "pinyin": "nénglì",
+   "gl": "ability; capability",
+   "ex": "他的学习能力很强。",
+   "exEn": "His learning ability is very strong.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "责任",
+   "pos": "noun",
+   "pinyin": "zérèn",
+   "gl": "responsibility",
+   "ex": "这是我的责任。",
+   "exEn": "This is my responsibility.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "目标",
+   "pos": "noun",
+   "pinyin": "mùbiāo",
+   "gl": "goal; target",
+   "ex": "今年的目标是学好汉语。",
+   "exEn": "This year's goal is to learn Chinese well.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "计划表",
+   "pos": "noun",
+   "pinyin": "jìhuàbiǎo",
+   "gl": "schedule; plan chart",
+   "ex": "计划表贴在墙上。",
+   "exEn": "The schedule is posted on the wall.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "截止日期",
+   "pos": "phrase",
+   "pinyin": "jiézhǐ rìqī",
+   "gl": "deadline",
+   "ex": "截止日期是星期五。",
+   "exEn": "The deadline is Friday.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "报告",
+   "pos": "noun",
+   "pinyin": "bàogào",
+   "gl": "report",
+   "ex": "他写了一份报告。",
+   "exEn": "He wrote a report.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "汇报",
+   "pos": "verb",
+   "pinyin": "huìbào",
+   "gl": "to report (to a superior)",
+   "ex": "她向经理汇报工作。",
+   "exEn": "She reports her work to the manager.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "讨论",
+   "pos": "verb",
+   "pinyin": "tǎolùn",
+   "gl": "to discuss",
+   "ex": "我们讨论一下这个问题。",
+   "exEn": "Let us discuss this problem.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "决定权",
+   "pos": "noun",
+   "pinyin": "juédìngquán",
+   "gl": "right to decide",
+   "ex": "决定权在老板手里。",
+   "exEn": "The right to decide lies with the boss.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "客户",
+   "pos": "noun",
+   "pinyin": "kèhù",
+   "gl": "client; customer",
+   "ex": "客户对服务很满意。",
+   "exEn": "The client is very satisfied with the service.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "订单",
+   "pos": "noun",
+   "pinyin": "dìngdān",
+   "gl": "order (for goods)",
+   "ex": "新订单增加了很多。",
+   "exEn": "New orders have increased a lot.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "产品",
+   "pos": "noun",
+   "pinyin": "chǎnpǐn",
+   "gl": "product",
+   "ex": "这个产品质量很好。",
+   "exEn": "This product is of very good quality.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "市场",
+   "pos": "noun",
+   "pinyin": "shìchǎng",
+   "gl": "market",
+   "ex": "市场竞争很激烈。",
+   "exEn": "Market competition is very fierce.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "销售",
+   "pos": "noun",
+   "pinyin": "xiāoshòu",
+   "gl": "sales",
+   "ex": "她负责产品销售。",
+   "exEn": "She is responsible for product sales.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "利润",
+   "pos": "noun",
+   "pinyin": "lìrùn",
+   "gl": "profit",
+   "ex": "今年利润增加了。",
+   "exEn": "Profits increased this year.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "成本",
+   "pos": "noun",
+   "pinyin": "chéngběn",
+   "gl": "cost",
+   "ex": "成本太高，利润就少。",
+   "exEn": "If costs are too high, profit is low.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "预算",
+   "pos": "noun",
+   "pinyin": "yùsuàn",
+   "gl": "budget",
+   "ex": "这个项目预算有限。",
+   "exEn": "The budget for this project is limited.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "贷款",
+   "pos": "noun",
+   "pinyin": "dàikuǎn",
+   "gl": "loan",
+   "ex": "他向银行申请贷款。",
+   "exEn": "He applied to the bank for a loan.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "利息",
+   "pos": "noun",
+   "pinyin": "lìxī",
+   "gl": "interest (on money)",
+   "ex": "贷款利息不高。",
+   "exEn": "The loan interest is not high.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "存款",
+   "pos": "noun",
+   "pinyin": "cúnkuǎn",
+   "gl": "savings; deposit",
+   "ex": "她有一笔存款。",
+   "exEn": "She has some savings.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "取钱",
+   "pos": "verb",
+   "pinyin": "qǔqián",
+   "gl": "to withdraw money",
+   "ex": "我去银行取钱。",
+   "exEn": "I am going to the bank to withdraw money.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "存钱",
+   "pos": "verb",
+   "pinyin": "cúnqián",
+   "gl": "to save money; to deposit money",
+   "ex": "年轻人要学会存钱。",
+   "exEn": "Young people should learn to save money.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "银行卡",
+   "pos": "noun",
+   "pinyin": "yínhángkǎ",
+   "gl": "bank card",
+   "ex": "银行卡在钱包里。",
+   "exEn": "The bank card is in the wallet.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "钱包",
+   "pos": "noun",
+   "pinyin": "qiánbāo",
+   "gl": "wallet; purse",
+   "ex": "我的钱包丢了。",
+   "exEn": "I lost my wallet.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "发票",
+   "pos": "noun",
+   "pinyin": "fāpiào",
+   "gl": "invoice; receipt",
+   "ex": "请给我一张发票。",
+   "exEn": "Please give me an invoice.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "税",
+   "pos": "noun",
+   "pinyin": "shuì",
+   "gl": "tax",
+   "ex": "收入高，税也高。",
+   "exEn": "Higher income means higher tax.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "保险",
+   "pos": "noun",
+   "pinyin": "bǎoxiǎn",
+   "gl": "insurance",
+   "ex": "他买了健康保险。",
+   "exEn": "He bought health insurance.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "投资",
+   "pos": "verb",
+   "pinyin": "tóuzī",
+   "gl": "to invest",
+   "ex": "投资有风险，要小心。",
+   "exEn": "Investing carries risk, so be careful.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "股票",
+   "pos": "noun",
+   "pinyin": "gǔpiào",
+   "gl": "shares; stock",
+   "ex": "股票价格每天变化。",
+   "exEn": "Share prices change every day.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "创业",
+   "pos": "verb",
+   "pinyin": "chuàngyè",
+   "gl": "to start a business",
+   "ex": "他毕业后自己创业。",
+   "exEn": "After graduating, he started his own business.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "团队",
+   "pos": "noun",
+   "pinyin": "tuánduì",
+   "gl": "team",
+   "ex": "团队合作很重要。",
+   "exEn": "Teamwork is very important.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "父母",
+   "pos": "noun",
+   "pinyin": "fùmǔ",
+   "gl": "parents",
+   "ex": "父母很关心孩子。",
+   "exEn": "Parents care a lot about their children.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "爷爷",
+   "pos": "noun",
+   "pinyin": "yéye",
+   "gl": "grandfather (paternal)",
+   "ex": "爷爷喜欢下棋。",
+   "exEn": "Grandfather likes playing chess.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "奶奶",
+   "pos": "noun",
+   "pinyin": "nǎinai",
+   "gl": "grandmother (paternal)",
+   "ex": "奶奶做的菜很好吃。",
+   "exEn": "Grandmother's cooking is delicious.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "外公",
+   "pos": "noun",
+   "pinyin": "wàigōng",
+   "gl": "grandfather (maternal)",
+   "ex": "外公住在乡下。",
+   "exEn": "My maternal grandfather lives in the countryside.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "外婆",
+   "pos": "noun",
+   "pinyin": "wàipó",
+   "gl": "grandmother (maternal)",
+   "ex": "外婆给我讲故事。",
+   "exEn": "My maternal grandmother tells me stories.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "叔叔",
+   "pos": "noun",
+   "pinyin": "shūshu",
+   "gl": "uncle",
+   "ex": "叔叔送我一本书。",
+   "exEn": "Uncle gave me a book.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "阿姨",
+   "pos": "noun",
+   "pinyin": "āyí",
+   "gl": "aunt; auntie",
+   "ex": "阿姨住在我们楼下。",
+   "exEn": "Auntie lives downstairs from us.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "表哥",
+   "pos": "noun",
+   "pinyin": "biǎogē",
+   "gl": "older male cousin",
+   "ex": "表哥比我大三岁。",
+   "exEn": "My older male cousin is three years older than me.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "邻居",
+   "pos": "noun",
+   "pinyin": "línjū",
+   "gl": "neighbour",
+   "ex": "邻居们都很友好。",
+   "exEn": "The neighbours are all very friendly.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "客人",
+   "pos": "noun",
+   "pinyin": "kèrén",
+   "gl": "guest; visitor",
+   "ex": "今晚家里有客人。",
+   "exEn": "We have guests at home tonight.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "主人",
+   "pos": "noun",
+   "pinyin": "zhǔrén",
+   "gl": "host; owner",
+   "ex": "主人热情地招待客人。",
+   "exEn": "The host warmly entertained the guests.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "朋友圈",
+   "pos": "noun",
+   "pinyin": "péngyouquān",
+   "gl": "circle of friends; social feed",
+   "ex": "她在朋友圈发了照片。",
+   "exEn": "She posted photos on her social feed.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "聚会",
+   "pos": "noun",
+   "pinyin": "jùhuì",
+   "gl": "get-together; party",
+   "ex": "周末有朋友聚会。",
+   "exEn": "There is a friends' get-together at the weekend.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "生日",
+   "pos": "noun",
+   "pinyin": "shēngrì",
+   "gl": "birthday",
+   "ex": "今天是她的生日。",
+   "exEn": "Today is her birthday.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "礼物",
+   "pos": "noun",
+   "pinyin": "lǐwù",
+   "gl": "gift; present",
+   "ex": "我给妈妈买了礼物。",
+   "exEn": "I bought a gift for Mum.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "结婚",
+   "pos": "verb",
+   "pinyin": "jiéhūn",
+   "gl": "to get married",
+   "ex": "他们明年结婚。",
+   "exEn": "They are getting married next year.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "婚礼",
+   "pos": "noun",
+   "pinyin": "hūnlǐ",
+   "gl": "wedding",
+   "ex": "婚礼在酒店举行。",
+   "exEn": "The wedding is held at a hotel.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "新娘",
+   "pos": "noun",
+   "pinyin": "xīnniáng",
+   "gl": "bride",
+   "ex": "新娘穿着白裙子。",
+   "exEn": "The bride is wearing a white dress.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "新郎",
+   "pos": "noun",
+   "pinyin": "xīnláng",
+   "gl": "groom",
+   "ex": "新郎很紧张。",
+   "exEn": "The groom is very nervous.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "宝宝",
+   "pos": "noun",
+   "pinyin": "bǎobao",
+   "gl": "baby",
+   "ex": "宝宝睡着了。",
+   "exEn": "The baby has fallen asleep.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "老人",
+   "pos": "noun",
+   "pinyin": "lǎorén",
+   "gl": "old person; elderly people",
+   "ex": "我们要帮助老人。",
+   "exEn": "We should help elderly people.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "年轻人",
+   "pos": "noun",
+   "pinyin": "niánqīngrén",
+   "gl": "young person",
+   "ex": "年轻人喜欢新事物。",
+   "exEn": "Young people like new things.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "节日",
+   "pos": "noun",
+   "pinyin": "jiérì",
+   "gl": "festival; holiday",
+   "ex": "春节是中国重要的节日。",
+   "exEn": "Spring Festival is an important festival in China.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "春节",
+   "pos": "noun",
+   "pinyin": "chūnjié",
+   "gl": "Spring Festival; Chinese New Year",
+   "ex": "春节时家人一起吃饭。",
+   "exEn": "Families eat together during Spring Festival.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "中秋节",
+   "pos": "noun",
+   "pinyin": "zhōngqiūjié",
+   "gl": "Mid-Autumn Festival",
+   "ex": "中秋节我们吃月饼。",
+   "exEn": "We eat mooncakes at the Mid-Autumn Festival.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "月饼",
+   "pos": "noun",
+   "pinyin": "yuèbǐng",
+   "gl": "mooncake",
+   "ex": "月饼有很多口味。",
+   "exEn": "Mooncakes come in many flavours.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "红包",
+   "pos": "noun",
+   "pinyin": "hóngbāo",
+   "gl": "red envelope (money gift)",
+   "ex": "孩子收到一个红包。",
+   "exEn": "The child received a red envelope.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "习俗",
+   "pos": "noun",
+   "pinyin": "xísú",
+   "gl": "custom; tradition",
+   "ex": "每个地方习俗不同。",
+   "exEn": "Customs differ from place to place.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "习惯",
+   "pos": "noun",
+   "pinyin": "xíguàn",
+   "gl": "habit",
+   "ex": "早睡是个好习惯。",
+   "exEn": "Going to bed early is a good habit.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "礼貌",
+   "pos": "noun",
+   "pinyin": "lǐmào",
+   "gl": "politeness; manners",
+   "ex": "对人要有礼貌。",
+   "exEn": "Be polite to others.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "客气",
+   "pos": "adj",
+   "pinyin": "kèqi",
+   "gl": "polite; courteous",
+   "ex": "他对客人很客气。",
+   "exEn": "He is very polite to guests.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "热情",
+   "pos": "adj",
+   "pinyin": "rèqíng",
+   "gl": "warm; enthusiastic",
+   "ex": "这里的人很热情。",
+   "exEn": "The people here are very warm.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "友好",
+   "pos": "adj",
+   "pinyin": "yǒuhǎo",
+   "gl": "friendly",
+   "ex": "她对新同学很友好。",
+   "exEn": "She is friendly to new classmates.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "善良",
+   "pos": "adj",
+   "pinyin": "shànliáng",
+   "gl": "kind-hearted",
+   "ex": "善良的人受欢迎。",
+   "exEn": "Kind-hearted people are popular.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "诚实",
+   "pos": "adj",
+   "pinyin": "chéngshí",
+   "gl": "honest",
+   "ex": "诚实是重要的品质。",
+   "exEn": "Honesty is an important quality.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "勇敢地",
+   "pos": "adv",
+   "pinyin": "yǒnggǎn de",
+   "gl": "bravely",
+   "ex": "他勇敢地说出想法。",
+   "exEn": "He bravely spoke out his idea.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "害羞",
+   "pos": "adj",
+   "pinyin": "hàixiū",
+   "gl": "shy",
+   "ex": "小女孩有点害羞。",
+   "exEn": "The little girl is a bit shy.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "活泼",
+   "pos": "adj",
+   "pinyin": "huópō",
+   "gl": "lively; vivacious",
+   "ex": "这个孩子很活泼。",
+   "exEn": "This child is very lively.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "安静",
+   "pos": "adj",
+   "pinyin": "ānjìng",
+   "gl": "quiet; peaceful",
+   "ex": "图书馆里很安静。",
+   "exEn": "It is very quiet in the library.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "认真",
+   "pos": "adj",
+   "pinyin": "rènzhēn",
+   "gl": "serious; conscientious",
+   "ex": "她学习很认真。",
+   "exEn": "She studies very conscientiously.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "努力",
+   "pos": "verb",
+   "pinyin": "nǔlì",
+   "gl": "to work hard; to strive",
+   "ex": "只要努力就会进步。",
+   "exEn": "As long as you work hard, you will improve.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "帮忙",
+   "pos": "verb",
+   "pinyin": "bāngmáng",
+   "gl": "to help; to lend a hand",
+   "ex": "你能帮忙搬箱子吗？",
+   "exEn": "Can you help move the box?",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "照顾",
+   "pos": "verb",
+   "pinyin": "zhàogù",
+   "gl": "to look after; to care for",
+   "ex": "她照顾生病的妈妈。",
+   "exEn": "She looks after her sick mother.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "陪伴",
+   "pos": "verb",
+   "pinyin": "péibàn",
+   "gl": "to accompany; to keep company",
+   "ex": "孩子需要父母陪伴。",
+   "exEn": "Children need their parents' company.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "道歉",
+   "pos": "verb",
+   "pinyin": "dàoqiàn",
+   "gl": "to apologise",
+   "ex": "他向朋友道歉。",
+   "exEn": "He apologised to his friend.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "原谅",
+   "pos": "verb",
+   "pinyin": "yuánliàng",
+   "gl": "to forgive",
+   "ex": "请原谅我的错误。",
+   "exEn": "Please forgive my mistake.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "感谢",
+   "pos": "verb",
+   "pinyin": "gǎnxiè",
+   "gl": "to thank; to be grateful",
+   "ex": "感谢你的帮助。",
+   "exEn": "Thank you for your help.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "邀请",
+   "pos": "verb",
+   "pinyin": "yāoqǐng",
+   "gl": "to invite",
+   "ex": "她邀请我去她家。",
+   "exEn": "She invited me to her home.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "拒绝",
+   "pos": "verb",
+   "pinyin": "jùjué",
+   "gl": "to refuse; to decline",
+   "ex": "他拒绝了邀请。",
+   "exEn": "He declined the invitation.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "接受",
+   "pos": "verb",
+   "pinyin": "jiēshòu",
+   "gl": "to accept",
+   "ex": "我接受你的建议。",
+   "exEn": "I accept your suggestion.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "晴天",
+   "pos": "noun",
+   "pinyin": "qíngtiān",
+   "gl": "sunny day",
+   "ex": "今天是晴天，适合出门。",
+   "exEn": "Today is sunny, good for going out.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "多云",
+   "pos": "adj",
+   "pinyin": "duōyún",
+   "gl": "cloudy",
+   "ex": "今天多云，不太热。",
+   "exEn": "It is cloudy today and not too hot.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "下雨",
+   "pos": "verb",
+   "pinyin": "xiàyǔ",
+   "gl": "to rain",
+   "ex": "外面下雨了，带伞吧。",
+   "exEn": "It is raining outside; take an umbrella.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "下雪",
+   "pos": "verb",
+   "pinyin": "xiàxuě",
+   "gl": "to snow",
+   "ex": "冬天这里常常下雪。",
+   "exEn": "It often snows here in winter.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "刮风",
+   "pos": "verb",
+   "pinyin": "guāfēng",
+   "gl": "to be windy",
+   "ex": "今天刮风，穿厚一点。",
+   "exEn": "It is windy today; dress warmly.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "雷",
+   "pos": "noun",
+   "pinyin": "léi",
+   "gl": "thunder",
+   "ex": "打雷的时候不要站在树下。",
+   "exEn": "Do not stand under a tree during thunder.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "闪电",
+   "pos": "noun",
+   "pinyin": "shǎndiàn",
+   "gl": "lightning",
+   "ex": "夜里闪电很亮。",
+   "exEn": "The lightning at night was very bright.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "雾",
+   "pos": "noun",
+   "pinyin": "wù",
+   "gl": "fog; mist",
+   "ex": "早上雾很大，开车小心。",
+   "exEn": "The fog is thick this morning; drive carefully.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "结冰",
+   "pos": "verb",
+   "pinyin": "jiébīng",
+   "gl": "to freeze over",
+   "ex": "湖面结冰了。",
+   "exEn": "The surface of the lake has frozen over.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "春天",
+   "pos": "noun",
+   "pinyin": "chūntiān",
+   "gl": "spring",
+   "ex": "春天花都开了。",
+   "exEn": "In spring all the flowers bloom.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "夏天",
+   "pos": "noun",
+   "pinyin": "xiàtiān",
+   "gl": "summer",
+   "ex": "夏天很热，要多喝水。",
+   "exEn": "Summer is hot; drink plenty of water.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "秋天",
+   "pos": "noun",
+   "pinyin": "qiūtiān",
+   "gl": "autumn; fall",
+   "ex": "秋天的叶子变黄了。",
+   "exEn": "Autumn leaves turn yellow.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "冬天",
+   "pos": "noun",
+   "pinyin": "dōngtiān",
+   "gl": "winter",
+   "ex": "冬天我们去滑雪。",
+   "exEn": "In winter we go skiing.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "季节",
+   "pos": "noun",
+   "pinyin": "jìjié",
+   "gl": "season",
+   "ex": "你最喜欢哪个季节？",
+   "exEn": "Which season do you like best?",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "树",
+   "pos": "noun",
+   "pinyin": "shù",
+   "gl": "tree",
+   "ex": "公园里有很多树。",
+   "exEn": "There are many trees in the park.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "花",
+   "pos": "noun",
+   "pinyin": "huā",
+   "gl": "flower",
+   "ex": "她买了一束花。",
+   "exEn": "She bought a bunch of flowers.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "种植",
+   "pos": "verb",
+   "pinyin": "zhòngzhí",
+   "gl": "to plant; to grow",
+   "ex": "农民种植蔬菜。",
+   "exEn": "Farmers grow vegetables.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "叶子",
+   "pos": "noun",
+   "pinyin": "yèzi",
+   "gl": "leaf",
+   "ex": "叶子从树上落下来。",
+   "exEn": "Leaves fall from the tree.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "森林",
+   "pos": "noun",
+   "pinyin": "sēnlín",
+   "gl": "forest",
+   "ex": "森林里空气很好。",
+   "exEn": "The air in the forest is very good.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "干旱",
+   "pos": "adj",
+   "pinyin": "gānhàn",
+   "gl": "dry; arid",
+   "ex": "这里气候干旱。",
+   "exEn": "The climate here is arid.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "海洋",
+   "pos": "noun",
+   "pinyin": "hǎiyáng",
+   "gl": "ocean; sea",
+   "ex": "海洋里有很多动物。",
+   "exEn": "There are many animals in the ocean.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "动物",
+   "pos": "noun",
+   "pinyin": "dòngwù",
+   "gl": "animal",
+   "ex": "孩子们喜欢小动物。",
+   "exEn": "Children like small animals.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "熊猫",
+   "pos": "noun",
+   "pinyin": "xióngmāo",
+   "gl": "panda",
+   "ex": "熊猫喜欢吃竹子。",
+   "exEn": "Pandas like to eat bamboo.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "老虎",
+   "pos": "noun",
+   "pinyin": "lǎohǔ",
+   "gl": "tiger",
+   "ex": "老虎是森林之王。",
+   "exEn": "The tiger is the king of the forest.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "大象",
+   "pos": "noun",
+   "pinyin": "dàxiàng",
+   "gl": "elephant",
+   "ex": "大象的鼻子很长。",
+   "exEn": "An elephant's trunk is very long.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "猴子",
+   "pos": "noun",
+   "pinyin": "hóuzi",
+   "gl": "monkey",
+   "ex": "猴子在树上跳来跳去。",
+   "exEn": "Monkeys jump around in the trees.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "兔子",
+   "pos": "noun",
+   "pinyin": "tùzi",
+   "gl": "rabbit",
+   "ex": "兔子吃胡萝卜。",
+   "exEn": "Rabbits eat carrots.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "马",
+   "pos": "noun",
+   "pinyin": "mǎ",
+   "gl": "horse",
+   "ex": "他骑马跑得很快。",
+   "exEn": "He rides a horse very fast.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "牛",
+   "pos": "noun",
+   "pinyin": "niú",
+   "gl": "cow; ox",
+   "ex": "田里有一头牛。",
+   "exEn": "There is a cow in the field.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "羊",
+   "pos": "noun",
+   "pinyin": "yáng",
+   "gl": "sheep; goat",
+   "ex": "山坡上有许多羊。",
+   "exEn": "There are many sheep on the hillside.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "鸡",
+   "pos": "noun",
+   "pinyin": "jī",
+   "gl": "chicken",
+   "ex": "鸡在院子里找食。",
+   "exEn": "The chicken is looking for food in the yard.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "飞翔",
+   "pos": "verb",
+   "pinyin": "fēixiáng",
+   "gl": "to soar; to fly",
+   "ex": "鸟儿在天空飞翔。",
+   "exEn": "Birds soar in the sky.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "鸟",
+   "pos": "noun",
+   "pinyin": "niǎo",
+   "gl": "bird",
+   "ex": "鸟在天上飞。",
+   "exEn": "Birds fly in the sky.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "蝴蝶",
+   "pos": "noun",
+   "pinyin": "húdié",
+   "gl": "butterfly",
+   "ex": "花丛中有蝴蝶。",
+   "exEn": "There are butterflies among the flowers.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "采蜜",
+   "pos": "verb",
+   "pinyin": "cǎimì",
+   "gl": "to collect nectar",
+   "ex": "蜜蜂忙着采蜜。",
+   "exEn": "The bees are busy collecting nectar.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "环境保护",
+   "pos": "phrase",
+   "pinyin": "huánjìng bǎohù",
+   "gl": "environmental protection",
+   "ex": "环境保护人人有责。",
+   "exEn": "Environmental protection is everyone's responsibility.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "垃圾",
+   "pos": "noun",
+   "pinyin": "lājī",
+   "gl": "rubbish; waste",
+   "ex": "请把垃圾扔进桶里。",
+   "exEn": "Please throw the rubbish into the bin.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "垃圾桶",
+   "pos": "noun",
+   "pinyin": "lājītǒng",
+   "gl": "rubbish bin",
+   "ex": "垃圾桶在门口。",
+   "exEn": "The rubbish bin is by the door.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "回收",
+   "pos": "verb",
+   "pinyin": "huíshōu",
+   "gl": "to recycle; to recover",
+   "ex": "塑料瓶可以回收。",
+   "exEn": "Plastic bottles can be recycled.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "塑料",
+   "pos": "noun",
+   "pinyin": "sùliào",
+   "gl": "plastic",
+   "ex": "少用塑料袋。",
+   "exEn": "Use fewer plastic bags.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "污染源",
+   "pos": "noun",
+   "pinyin": "wūrǎnyuán",
+   "gl": "source of pollution",
+   "ex": "工厂是污染源之一。",
+   "exEn": "Factories are one source of pollution.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "空气质量",
+   "pos": "phrase",
+   "pinyin": "kōngqì zhìliàng",
+   "gl": "air quality",
+   "ex": "今天空气质量很好。",
+   "exEn": "The air quality is very good today.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "节约",
+   "pos": "verb",
+   "pinyin": "jiéyuē",
+   "gl": "to save; to economise",
+   "ex": "我们要节约用水。",
+   "exEn": "We should save water.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "浪费",
+   "pos": "verb",
+   "pinyin": "làngfèi",
+   "gl": "to waste",
+   "ex": "不要浪费食物。",
+   "exEn": "Do not waste food.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "能源",
+   "pos": "noun",
+   "pinyin": "néngyuán",
+   "gl": "energy",
+   "ex": "太阳能是清洁能源。",
+   "exEn": "Solar power is clean energy.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "太阳能",
+   "pos": "noun",
+   "pinyin": "tàiyángnéng",
+   "gl": "solar energy",
+   "ex": "屋顶装了太阳能板。",
+   "exEn": "Solar panels are installed on the roof.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "农村",
+   "pos": "noun",
+   "pinyin": "nóngcūn",
+   "gl": "countryside; rural area",
+   "ex": "农村的生活很安静。",
+   "exEn": "Life in the countryside is very quiet.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "耕种",
+   "pos": "verb",
+   "pinyin": "gēngzhòng",
+   "gl": "to plough and sow; to farm",
+   "ex": "春天农民开始耕种。",
+   "exEn": "In spring farmers start ploughing and sowing.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "小麦",
+   "pos": "noun",
+   "pinyin": "xiǎomài",
+   "gl": "wheat",
+   "ex": "小麦可以做面粉。",
+   "exEn": "Wheat can be made into flour.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "收获",
+   "pos": "verb",
+   "pinyin": "shōuhuò",
+   "gl": "to harvest",
+   "ex": "秋天是收获的季节。",
+   "exEn": "Autumn is the season for harvesting.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "观点",
+   "pos": "noun",
+   "pinyin": "guāndiǎn",
+   "gl": "viewpoint; opinion",
+   "ex": "每个人都有自己的观点。",
+   "exEn": "Everyone has their own viewpoint.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "看法",
+   "pos": "noun",
+   "pinyin": "kànfǎ",
+   "gl": "view; opinion",
+   "ex": "我对这件事有不同看法。",
+   "exEn": "I have a different view on this matter.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "理由",
+   "pos": "noun",
+   "pinyin": "lǐyóu",
+   "gl": "reason; grounds",
+   "ex": "请说说你的理由。",
+   "exEn": "Please tell us your reasons.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "原因",
+   "pos": "noun",
+   "pinyin": "yuányīn",
+   "gl": "cause; reason",
+   "ex": "失败的原因有很多。",
+   "exEn": "There are many causes of failure.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "结果",
+   "pos": "noun",
+   "pinyin": "jiéguǒ",
+   "gl": "result; outcome",
+   "ex": "努力的结果令人满意。",
+   "exEn": "The result of the effort is satisfying.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "影响",
+   "pos": "verb",
+   "pinyin": "yǐngxiǎng",
+   "gl": "to influence; to affect",
+   "ex": "天气会影响心情。",
+   "exEn": "Weather can affect your mood.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "导致",
+   "pos": "verb",
+   "pinyin": "dǎozhì",
+   "gl": "to lead to; to cause",
+   "ex": "粗心导致了错误。",
+   "exEn": "Carelessness led to the mistake.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "造成",
+   "pos": "verb",
+   "pinyin": "zàochéng",
+   "gl": "to cause; to bring about",
+   "ex": "大雨造成了堵车。",
+   "exEn": "Heavy rain caused traffic jams.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "因此",
+   "pos": "conj",
+   "pinyin": "yīncǐ",
+   "gl": "therefore; as a result",
+   "ex": "他病了，因此没来上班。",
+   "exEn": "He was ill, therefore he did not come to work.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "然而",
+   "pos": "conj",
+   "pinyin": "rán'ér",
+   "gl": "however; yet",
+   "ex": "他很累，然而还在工作。",
+   "exEn": "He is tired, yet he is still working.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "尽管",
+   "pos": "conj",
+   "pinyin": "jǐnguǎn",
+   "gl": "although; despite",
+   "ex": "尽管下雨，他还是来了。",
+   "exEn": "Although it rained, he still came.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "即使",
+   "pos": "conj",
+   "pinyin": "jíshǐ",
+   "gl": "even if",
+   "ex": "即使失败，也不要放弃。",
+   "exEn": "Even if you fail, do not give up.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "假如",
+   "pos": "conj",
+   "pinyin": "jiǎrú",
+   "gl": "if; supposing",
+   "ex": "假如明天下雨，我们就改期。",
+   "exEn": "If it rains tomorrow, we will reschedule.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "只有",
+   "pos": "conj",
+   "pinyin": "zhǐyǒu",
+   "gl": "only if",
+   "ex": "只有练习，才能提高。",
+   "exEn": "Only by practising can you improve.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "无论",
+   "pos": "conj",
+   "pinyin": "wúlùn",
+   "gl": "no matter; regardless of",
+   "ex": "无论多难，他都不放弃。",
+   "exEn": "No matter how hard it is, he never gives up.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "反而",
+   "pos": "adv",
+   "pinyin": "fǎn'ér",
+   "gl": "on the contrary; instead",
+   "ex": "雨不但没停，反而更大了。",
+   "exEn": "The rain not only did not stop, it grew heavier instead.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "甚至",
+   "pos": "adv",
+   "pinyin": "shènzhì",
+   "gl": "even",
+   "ex": "他甚至忘记了生日。",
+   "exEn": "He even forgot his birthday.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "尤其",
+   "pos": "adv",
+   "pinyin": "yóuqí",
+   "gl": "especially",
+   "ex": "我喜欢水果，尤其喜欢苹果。",
+   "exEn": "I like fruit, especially apples.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "特别",
+   "pos": "adv",
+   "pinyin": "tèbié",
+   "gl": "particularly; especially",
+   "ex": "今天特别冷。",
+   "exEn": "It is particularly cold today.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "相当",
+   "pos": "adv",
+   "pinyin": "xiāngdāng",
+   "gl": "quite; fairly",
+   "ex": "这件工作相当难。",
+   "exEn": "This job is quite difficult.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "比较",
+   "pos": "adv",
+   "pinyin": "bǐjiào",
+   "gl": "relatively; comparatively",
+   "ex": "今天比较暖和。",
+   "exEn": "Today is relatively warm.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "越来越",
+   "pos": "adv",
+   "pinyin": "yuèláiyuè",
+   "gl": "more and more",
+   "ex": "天气越来越热了。",
+   "exEn": "The weather is getting hotter and hotter.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "差不多",
+   "pos": "adv",
+   "pinyin": "chàbuduō",
+   "gl": "almost; about",
+   "ex": "他差不多到了。",
+   "exEn": "He has almost arrived.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "几乎",
+   "pos": "adv",
+   "pinyin": "jīhū",
+   "gl": "almost; nearly",
+   "ex": "我几乎忘了这件事。",
+   "exEn": "I almost forgot about this.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "大概",
+   "pos": "adv",
+   "pinyin": "dàgài",
+   "gl": "probably; roughly",
+   "ex": "他大概五点到。",
+   "exEn": "He will probably arrive at five.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "也许会",
+   "pos": "phrase",
+   "pinyin": "yěxǔ huì",
+   "gl": "might; perhaps will",
+   "ex": "明天也许会下雨。",
+   "exEn": "It might rain tomorrow.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "肯定会",
+   "pos": "phrase",
+   "pinyin": "kěndìng huì",
+   "gl": "will certainly",
+   "ex": "他肯定会来帮忙。",
+   "exEn": "He will certainly come to help.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "值得",
+   "pos": "verb",
+   "pinyin": "zhídé",
+   "gl": "to be worth",
+   "ex": "这本书值得一读。",
+   "exEn": "This book is worth reading.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "适合",
+   "pos": "verb",
+   "pinyin": "shìhé",
+   "gl": "to suit; to be suitable for",
+   "ex": "这份工作适合你。",
+   "exEn": "This job suits you.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "同意",
+   "pos": "verb",
+   "pinyin": "tóngyì",
+   "gl": "to agree",
+   "ex": "我同意你的看法。",
+   "exEn": "I agree with your view.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "反对",
+   "pos": "verb",
+   "pinyin": "fǎnduì",
+   "gl": "to oppose; to object to",
+   "ex": "他反对这个计划。",
+   "exEn": "He opposes this plan.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "支持",
+   "pos": "verb",
+   "pinyin": "zhīchí",
+   "gl": "to support",
+   "ex": "家人支持他的决定。",
+   "exEn": "His family supports his decision.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "怀疑",
+   "pos": "verb",
+   "pinyin": "huáiyí",
+   "gl": "to doubt; to suspect",
+   "ex": "我怀疑他说错了。",
+   "exEn": "I doubt what he said is right.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "相信自己",
+   "pos": "phrase",
+   "pinyin": "xiāngxìn zìjǐ",
+   "gl": "to believe in oneself",
+   "ex": "相信自己，你能做到。",
+   "exEn": "Believe in yourself; you can do it.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "重要性",
+   "pos": "noun",
+   "pinyin": "zhòngyàoxìng",
+   "gl": "importance",
+   "ex": "大家都知道健康的重要性。",
+   "exEn": "Everyone knows the importance of health.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "优点",
+   "pos": "noun",
+   "pinyin": "yōudiǎn",
+   "gl": "advantage; strength",
+   "ex": "他的优点是耐心。",
+   "exEn": "His strength is patience.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "缺点",
+   "pos": "noun",
+   "pinyin": "quēdiǎn",
+   "gl": "shortcoming; weakness",
+   "ex": "每个人都有缺点。",
+   "exEn": "Everyone has shortcomings.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "好处",
+   "pos": "noun",
+   "pinyin": "hǎochù",
+   "gl": "benefit; advantage",
+   "ex": "运动有很多好处。",
+   "exEn": "Exercise has many benefits.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "坏处",
+   "pos": "noun",
+   "pinyin": "huàichù",
+   "gl": "disadvantage; harm",
+   "ex": "熬夜对身体有坏处。",
+   "exEn": "Staying up late harms your health.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "区别",
+   "pos": "noun",
+   "pinyin": "qūbié",
+   "gl": "difference; distinction",
+   "ex": "这两个词有区别。",
+   "exEn": "There is a difference between these two words.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "相同",
+   "pos": "adj",
+   "pinyin": "xiāngtóng",
+   "gl": "same; identical",
+   "ex": "我们有相同的爱好。",
+   "exEn": "We have the same hobby.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "不同",
+   "pos": "adj",
+   "pinyin": "bùtóng",
+   "gl": "different",
+   "ex": "每个人的想法不同。",
+   "exEn": "Everyone's ideas are different.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "相似",
+   "pos": "adj",
+   "pinyin": "xiāngsì",
+   "gl": "similar",
+   "ex": "他们的性格很相似。",
+   "exEn": "Their personalities are very similar.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "相反",
+   "pos": "adj",
+   "pinyin": "xiāngfǎn",
+   "gl": "opposite; contrary",
+   "ex": "结果正好相反。",
+   "exEn": "The result was exactly the opposite.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "明显",
+   "pos": "adj",
+   "pinyin": "míngxiǎn",
+   "gl": "obvious; clear",
+   "ex": "他的进步很明显。",
+   "exEn": "His progress is very obvious.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "显然",
+   "pos": "adv",
+   "pinyin": "xiǎnrán",
+   "gl": "obviously; clearly",
+   "ex": "显然，他准备得很充分。",
+   "exEn": "Obviously, he prepared very thoroughly.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "实际上",
+   "pos": "adv",
+   "pinyin": "shíjìshang",
+   "gl": "in fact; actually",
+   "ex": "实际上他早就知道了。",
+   "exEn": "In fact, he knew long ago.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "总之",
+   "pos": "conj",
+   "pinyin": "zǒngzhī",
+   "gl": "in short; in a word",
+   "ex": "总之，健康最重要。",
+   "exEn": "In short, health matters most.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "例如",
+   "pos": "adv",
+   "pinyin": "lìrú",
+   "gl": "for example",
+   "ex": "例如，苹果就很好吃。",
+   "exEn": "For example, apples are delicious.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "换句话说",
+   "pos": "phrase",
+   "pinyin": "huàn jù huà shuō",
+   "gl": "in other words",
+   "ex": "换句话说，我们成功了。",
+   "exEn": "In other words, we succeeded.",
+   "cefr": "B2",
+   "topic": "opinion"
+  },
+  {
+   "word": "教育",
+   "pos": "noun",
+   "pinyin": "jiàoyù",
+   "gl": "education",
+   "ex": "教育改变人的生活。",
+   "exEn": "Education changes people's lives.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "入学",
+   "pos": "verb",
+   "pinyin": "rùxué",
+   "gl": "to start school; to enrol",
+   "ex": "孩子六岁入学。",
+   "exEn": "Children start school at six.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "升学",
+   "pos": "verb",
+   "pinyin": "shēngxué",
+   "gl": "to advance to a higher school",
+   "ex": "升学考试在六月。",
+   "exEn": "The entrance exam for the next level is in June.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "大学",
+   "pos": "noun",
+   "pinyin": "dàxué",
+   "gl": "university",
+   "ex": "她考上了大学。",
+   "exEn": "She was admitted to university.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "研究生",
+   "pos": "noun",
+   "pinyin": "yánjiūshēng",
+   "gl": "postgraduate student",
+   "ex": "他是研究生二年级。",
+   "exEn": "He is a second-year postgraduate student.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "毕业",
+   "pos": "verb",
+   "pinyin": "bìyè",
+   "gl": "to graduate",
+   "ex": "她今年大学毕业。",
+   "exEn": "She graduates from university this year.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "考取",
+   "pos": "verb",
+   "pinyin": "kǎoqǔ",
+   "gl": "to obtain by examination",
+   "ex": "她考取了教师资格。",
+   "exEn": "She obtained a teaching qualification by examination.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "奖学金",
+   "pos": "noun",
+   "pinyin": "jiǎngxuéjīn",
+   "gl": "scholarship",
+   "ex": "她得到了奖学金。",
+   "exEn": "She received a scholarship.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "学费",
+   "pos": "noun",
+   "pinyin": "xuéfèi",
+   "gl": "tuition fees",
+   "ex": "学费一年比一年高。",
+   "exEn": "Tuition fees rise year by year.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "选课",
+   "pos": "verb",
+   "pinyin": "xuǎnkè",
+   "gl": "to choose courses",
+   "ex": "学生网上选课。",
+   "exEn": "Students choose courses online.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "选修课",
+   "pos": "noun",
+   "pinyin": "xuǎnxiūkè",
+   "gl": "elective course",
+   "ex": "我选了音乐选修课。",
+   "exEn": "I chose a music elective course.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "必修课",
+   "pos": "noun",
+   "pinyin": "bìxiūkè",
+   "gl": "compulsory course",
+   "ex": "数学是必修课。",
+   "exEn": "Mathematics is a compulsory course.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "法律",
+   "pos": "noun",
+   "pinyin": "fǎlǜ",
+   "gl": "law",
+   "ex": "人人都要遵守法律。",
+   "exEn": "Everyone must obey the law.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "规定",
+   "pos": "noun",
+   "pinyin": "guīdìng",
+   "gl": "regulation; rule",
+   "ex": "学校规定不能迟到。",
+   "exEn": "School rules say you must not be late.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "规则",
+   "pos": "noun",
+   "pinyin": "guīzé",
+   "gl": "rule",
+   "ex": "游戏规则很简单。",
+   "exEn": "The rules of the game are very simple.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "权利",
+   "pos": "noun",
+   "pinyin": "quánlì",
+   "gl": "right (legal)",
+   "ex": "消费者有退货的权利。",
+   "exEn": "Consumers have the right to return goods.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "义务",
+   "pos": "noun",
+   "pinyin": "yìwù",
+   "gl": "duty; obligation",
+   "ex": "照顾父母是义务。",
+   "exEn": "Caring for parents is a duty.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "审理",
+   "pos": "verb",
+   "pinyin": "shěnlǐ",
+   "gl": "to hear (a case)",
+   "ex": "法院下周审理此案。",
+   "exEn": "The court will hear this case next week.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "律师",
+   "pos": "noun",
+   "pinyin": "lǜshī",
+   "gl": "lawyer",
+   "ex": "律师帮他处理合同。",
+   "exEn": "The lawyer helped him handle the contract.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "报警",
+   "pos": "verb",
+   "pinyin": "bàojǐng",
+   "gl": "to report to the police",
+   "ex": "丢了东西要报警。",
+   "exEn": "If you lose something, report it to the police.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "罚款",
+   "pos": "noun",
+   "pinyin": "fákuǎn",
+   "gl": "fine; penalty",
+   "ex": "乱停车会被罚款。",
+   "exEn": "Parking illegally leads to a fine.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "办理",
+   "pos": "verb",
+   "pinyin": "bànlǐ",
+   "gl": "to handle; to process",
+   "ex": "他在办理签证手续。",
+   "exEn": "He is processing his visa paperwork.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "身份证",
+   "pos": "noun",
+   "pinyin": "shēnfènzhèng",
+   "gl": "identity card",
+   "ex": "办手续需要身份证。",
+   "exEn": "You need an identity card for the paperwork.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "手续",
+   "pos": "noun",
+   "pinyin": "shǒuxù",
+   "gl": "procedures; formalities",
+   "ex": "手续办得很顺利。",
+   "exEn": "The paperwork went very smoothly.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "申请表",
+   "pos": "noun",
+   "pinyin": "shēnqǐngbiǎo",
+   "gl": "application form",
+   "ex": "请填好申请表。",
+   "exEn": "Please fill in the application form.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "批准",
+   "pos": "verb",
+   "pinyin": "pīzhǔn",
+   "gl": "to approve",
+   "ex": "申请已经批准了。",
+   "exEn": "The application has been approved.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "政府",
+   "pos": "noun",
+   "pinyin": "zhèngfǔ",
+   "gl": "government",
+   "ex": "政府修了新路。",
+   "exEn": "The government built a new road.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "治理",
+   "pos": "verb",
+   "pinyin": "zhìlǐ",
+   "gl": "to govern; to manage",
+   "ex": "治理城市需要耐心。",
+   "exEn": "Governing a city requires patience.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "社区",
+   "pos": "noun",
+   "pinyin": "shèqū",
+   "gl": "community; neighbourhood",
+   "ex": "社区有图书馆和公园。",
+   "exEn": "The community has a library and a park.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "居委会",
+   "pos": "noun",
+   "pinyin": "jūwěihuì",
+   "gl": "residents' committee",
+   "ex": "居委会通知大家开会。",
+   "exEn": "The residents' committee notified everyone of the meeting.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "公共服务",
+   "pos": "phrase",
+   "pinyin": "gōnggòng fúwù",
+   "gl": "public services",
+   "ex": "公共服务越来越方便。",
+   "exEn": "Public services are becoming more convenient.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "交通规则",
+   "pos": "phrase",
+   "pinyin": "jiāotōng guīzé",
+   "gl": "traffic rules",
+   "ex": "开车要遵守交通规则。",
+   "exEn": "You must obey traffic rules when driving.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "企业",
+   "pos": "noun",
+   "pinyin": "qǐyè",
+   "gl": "enterprise; company",
+   "ex": "这家企业发展很快。",
+   "exEn": "This enterprise is developing fast.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "行业",
+   "pos": "noun",
+   "pinyin": "hángyè",
+   "gl": "industry; trade",
+   "ex": "他在这个行业工作多年。",
+   "exEn": "He has worked in this industry for many years.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "竞争对手",
+   "pos": "phrase",
+   "pinyin": "jìngzhēng duìshǒu",
+   "gl": "competitor",
+   "ex": "竞争对手推出了新产品。",
+   "exEn": "A competitor launched a new product.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "消费者",
+   "pos": "noun",
+   "pinyin": "xiāofèizhě",
+   "gl": "consumer",
+   "ex": "消费者喜欢物美价廉。",
+   "exEn": "Consumers like good quality at low prices.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "售后服务",
+   "pos": "phrase",
+   "pinyin": "shòuhòu fúwù",
+   "gl": "after-sales service",
+   "ex": "这家店售后服务很好。",
+   "exEn": "This shop's after-sales service is very good.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "投诉",
+   "pos": "verb",
+   "pinyin": "tóusù",
+   "gl": "to complain",
+   "ex": "客户投诉了服务态度。",
+   "exEn": "The customer complained about the service attitude.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "赔偿",
+   "pos": "verb",
+   "pinyin": "péicháng",
+   "gl": "to compensate",
+   "ex": "公司赔偿了他的损失。",
+   "exEn": "The company compensated him for his loss.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "退款",
+   "pos": "verb",
+   "pinyin": "tuìkuǎn",
+   "gl": "to refund",
+   "ex": "不满意可以退款。",
+   "exEn": "If you are not satisfied, you can get a refund.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "保修",
+   "pos": "noun",
+   "pinyin": "bǎoxiū",
+   "gl": "warranty; guarantee repair",
+   "ex": "手机保修一年。",
+   "exEn": "The phone has a one-year warranty.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "维修",
+   "pos": "verb",
+   "pinyin": "wéixiū",
+   "gl": "to repair; to maintain",
+   "ex": "空调需要维修。",
+   "exEn": "The air conditioner needs repairing.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "快递",
+   "pos": "noun",
+   "pinyin": "kuàidì",
+   "gl": "express delivery; parcel",
+   "ex": "快递明天送到。",
+   "exEn": "The parcel will be delivered tomorrow.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "包裹",
+   "pos": "noun",
+   "pinyin": "bāoguǒ",
+   "gl": "parcel; package",
+   "ex": "包裹放在门口。",
+   "exEn": "The parcel is by the door.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "邮局",
+   "pos": "noun",
+   "pinyin": "yóujú",
+   "gl": "post office",
+   "ex": "邮局在银行旁边。",
+   "exEn": "The post office is next to the bank.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "寄信",
+   "pos": "verb",
+   "pinyin": "jìxìn",
+   "gl": "to post a letter",
+   "ex": "她去邮局寄信。",
+   "exEn": "She went to the post office to post a letter.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "水电费",
+   "pos": "noun",
+   "pinyin": "shuǐdiànfèi",
+   "gl": "utility bills",
+   "ex": "这个月水电费不高。",
+   "exEn": "Utility bills are not high this month.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "管理",
+   "pos": "verb",
+   "pinyin": "guǎnlǐ",
+   "gl": "to manage; to administer",
+   "ex": "她管理一个小团队。",
+   "exEn": "She manages a small team.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "停车场",
+   "pos": "noun",
+   "pinyin": "tíngchēchǎng",
+   "gl": "car park",
+   "ex": "停车场在地下。",
+   "exEn": "The car park is underground.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "公共场所",
+   "pos": "phrase",
+   "pinyin": "gōnggòng chǎngsuǒ",
+   "gl": "public place",
+   "ex": "公共场所不要大声说话。",
+   "exEn": "Do not talk loudly in public places.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "自由",
+   "pos": "noun",
+   "pinyin": "zìyóu",
+   "gl": "freedom",
+   "ex": "每个人都向往自由。",
+   "exEn": "Everyone longs for freedom.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "幸福",
+   "pos": "noun",
+   "pinyin": "xìngfú",
+   "gl": "happiness; well-being",
+   "ex": "幸福来自简单的生活。",
+   "exEn": "Happiness comes from a simple life.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "梦想",
+   "pos": "noun",
+   "pinyin": "mèngxiǎng",
+   "gl": "dream; aspiration",
+   "ex": "他的梦想是当医生。",
+   "exEn": "His dream is to become a doctor.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "理想",
+   "pos": "noun",
+   "pinyin": "lǐxiǎng",
+   "gl": "ideal; aspiration",
+   "ex": "理想需要努力实现。",
+   "exEn": "Ideals require effort to achieve.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "现实",
+   "pos": "noun",
+   "pinyin": "xiànshí",
+   "gl": "reality",
+   "ex": "现实和想象不一样。",
+   "exEn": "Reality is different from imagination.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "机会",
+   "pos": "noun",
+   "pinyin": "jīhuì",
+   "gl": "opportunity; chance",
+   "ex": "机会来了要抓住。",
+   "exEn": "When an opportunity comes, seize it.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "挑战",
+   "pos": "noun",
+   "pinyin": "tiǎozhàn",
+   "gl": "challenge",
+   "ex": "新工作是一个挑战。",
+   "exEn": "The new job is a challenge.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "困难",
+   "pos": "noun",
+   "pinyin": "kùnnan",
+   "gl": "difficulty",
+   "ex": "遇到困难不要怕。",
+   "exEn": "Do not be afraid when you meet difficulties.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "成功",
+   "pos": "noun",
+   "pinyin": "chénggōng",
+   "gl": "success",
+   "ex": "成功需要耐心。",
+   "exEn": "Success requires patience.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "失败",
+   "pos": "noun",
+   "pinyin": "shībài",
+   "gl": "failure",
+   "ex": "失败是成功的一部分。",
+   "exEn": "Failure is part of success.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "经验教训",
+   "pos": "phrase",
+   "pinyin": "jīngyàn jiàoxùn",
+   "gl": "lesson learned",
+   "ex": "这次失败是经验教训。",
+   "exEn": "This failure is a lesson learned.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "信心",
+   "pos": "noun",
+   "pinyin": "xìnxīn",
+   "gl": "confidence",
+   "ex": "他对考试有信心。",
+   "exEn": "He has confidence in the exam.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "勇气",
+   "pos": "noun",
+   "pinyin": "yǒngqì",
+   "gl": "courage",
+   "ex": "说真话需要勇气。",
+   "exEn": "Telling the truth requires courage.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "耐心地",
+   "pos": "adv",
+   "pinyin": "nàixīn de",
+   "gl": "patiently",
+   "ex": "老师耐心地解释。",
+   "exEn": "The teacher explained patiently.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "智慧",
+   "pos": "noun",
+   "pinyin": "zhìhuì",
+   "gl": "wisdom",
+   "ex": "老人有很多智慧。",
+   "exEn": "Old people have much wisdom.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "知识",
+   "pos": "noun",
+   "pinyin": "zhīshi",
+   "gl": "knowledge",
+   "ex": "知识改变命运。",
+   "exEn": "Knowledge changes destiny.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "文化",
+   "pos": "noun",
+   "pinyin": "wénhuà",
+   "gl": "culture",
+   "ex": "每个国家文化不同。",
+   "exEn": "Every country has a different culture.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "历史",
+   "pos": "noun",
+   "pinyin": "lìshǐ",
+   "gl": "history",
+   "ex": "他喜欢读历史书。",
+   "exEn": "He likes reading history books.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "传统",
+   "pos": "noun",
+   "pinyin": "chuántǒng",
+   "gl": "tradition",
+   "ex": "这是我们家的传统。",
+   "exEn": "This is our family's tradition.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "价值",
+   "pos": "noun",
+   "pinyin": "jiàzhí",
+   "gl": "value; worth",
+   "ex": "这幅画价值很高。",
+   "exEn": "This painting has great value.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "意义",
+   "pos": "noun",
+   "pinyin": "yìyì",
+   "gl": "meaning; significance",
+   "ex": "这件事很有意义。",
+   "exEn": "This matter is very meaningful.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "目的",
+   "pos": "noun",
+   "pinyin": "mùdì",
+   "gl": "purpose; aim",
+   "ex": "学习的目的不是考试。",
+   "exEn": "The purpose of learning is not exams.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "方法",
+   "pos": "noun",
+   "pinyin": "fāngfǎ",
+   "gl": "method; way",
+   "ex": "这个方法很有效。",
+   "exEn": "This method is very effective.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "方式",
+   "pos": "noun",
+   "pinyin": "fāngshì",
+   "gl": "way; manner",
+   "ex": "生活方式影响健康。",
+   "exEn": "Lifestyle affects health.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "过程",
+   "pos": "noun",
+   "pinyin": "guòchéng",
+   "gl": "process",
+   "ex": "学习是一个过程。",
+   "exEn": "Learning is a process.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "阶段",
+   "pos": "noun",
+   "pinyin": "jiēduàn",
+   "gl": "stage; phase",
+   "ex": "这是学习的初级阶段。",
+   "exEn": "This is the early stage of learning.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "程度",
+   "pos": "noun",
+   "pinyin": "chéngdù",
+   "gl": "degree; extent",
+   "ex": "他的汉语程度不错。",
+   "exEn": "His level of Chinese is quite good.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "水平",
+   "pos": "noun",
+   "pinyin": "shuǐpíng",
+   "gl": "level; standard",
+   "ex": "她的水平提高很快。",
+   "exEn": "Her level improved quickly.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "质量",
+   "pos": "noun",
+   "pinyin": "zhìliàng",
+   "gl": "quality",
+   "ex": "质量比数量重要。",
+   "exEn": "Quality matters more than quantity.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "数量",
+   "pos": "noun",
+   "pinyin": "shùliàng",
+   "gl": "quantity; amount",
+   "ex": "数量太多，用不完。",
+   "exEn": "There is too much quantity; we cannot use it all.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "效率高",
+   "pos": "phrase",
+   "pinyin": "xiàolǜ gāo",
+   "gl": "highly efficient",
+   "ex": "他的工作效率高。",
+   "exEn": "His work is highly efficient.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "复杂",
+   "pos": "adj",
+   "pinyin": "fùzá",
+   "gl": "complex; complicated",
+   "ex": "这个问题很复杂。",
+   "exEn": "This problem is very complex.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "简单明了",
+   "pos": "phrase",
+   "pinyin": "jiǎndān míngliǎo",
+   "gl": "simple and clear",
+   "ex": "说明写得简单明了。",
+   "exEn": "The instructions are written simply and clearly.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "深刻",
+   "pos": "adj",
+   "pinyin": "shēnkè",
+   "gl": "profound; deep",
+   "ex": "这本书给我深刻印象。",
+   "exEn": "This book left a profound impression on me.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "丰富",
+   "pos": "adj",
+   "pinyin": "fēngfù",
+   "gl": "rich; abundant",
+   "ex": "他的经验很丰富。",
+   "exEn": "His experience is very rich.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "缺乏",
+   "pos": "verb",
+   "pinyin": "quēfá",
+   "gl": "to lack; to be short of",
+   "ex": "他缺乏经验。",
+   "exEn": "He lacks experience.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "存在",
+   "pos": "verb",
+   "pinyin": "cúnzài",
+   "gl": "to exist",
+   "ex": "问题一直存在。",
+   "exEn": "The problem has always existed.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "转变",
+   "pos": "verb",
+   "pinyin": "zhuǎnbiàn",
+   "gl": "to transform; to change",
+   "ex": "他的态度发生了转变。",
+   "exEn": "His attitude has changed.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "改变",
+   "pos": "verb",
+   "pinyin": "gǎibiàn",
+   "gl": "to change",
+   "ex": "习惯很难改变。",
+   "exEn": "Habits are hard to change.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "发展",
+   "pos": "verb",
+   "pinyin": "fāzhǎn",
+   "gl": "to develop",
+   "ex": "科技发展很快。",
+   "exEn": "Technology develops quickly.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "提高",
+   "pos": "verb",
+   "pinyin": "tígāo",
+   "gl": "to raise; to improve",
+   "ex": "多练习能提高水平。",
+   "exEn": "More practice can improve your level.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "降低",
+   "pos": "verb",
+   "pinyin": "jiàngdī",
+   "gl": "to lower; to reduce",
+   "ex": "商店降低了价格。",
+   "exEn": "The shop lowered its prices.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "增加",
+   "pos": "verb",
+   "pinyin": "zēngjiā",
+   "gl": "to increase",
+   "ex": "学生数量增加了。",
+   "exEn": "The number of students has increased.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "减少",
+   "pos": "verb",
+   "pinyin": "jiǎnshǎo",
+   "gl": "to decrease; to reduce",
+   "ex": "我们要减少浪费。",
+   "exEn": "We should reduce waste.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "保持",
+   "pos": "verb",
+   "pinyin": "bǎochí",
+   "gl": "to keep; to maintain",
+   "ex": "保持安静，考试开始了。",
+   "exEn": "Keep quiet; the exam has started.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "坚持",
+   "pos": "verb",
+   "pinyin": "jiānchí",
+   "gl": "to persist; to insist on",
+   "ex": "坚持运动，身体会变好。",
+   "exEn": "Persist with exercise and your health will improve.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "放弃",
+   "pos": "verb",
+   "pinyin": "fàngqì",
+   "gl": "to give up",
+   "ex": "不要轻易放弃。",
+   "exEn": "Do not give up easily.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "实现",
+   "pos": "verb",
+   "pinyin": "shíxiàn",
+   "gl": "to realise; to achieve",
+   "ex": "他实现了梦想。",
+   "exEn": "He realised his dream.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "获得",
+   "pos": "verb",
+   "pinyin": "huòdé",
+   "gl": "to obtain; to gain",
+   "ex": "她获得了奖学金。",
+   "exEn": "She obtained a scholarship.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "失去",
+   "pos": "verb",
+   "pinyin": "shīqù",
+   "gl": "to lose",
+   "ex": "不要失去信心。",
+   "exEn": "Do not lose confidence.",
+   "cefr": "B2",
+   "topic": "abstract"
+  }
+ ]
+}
