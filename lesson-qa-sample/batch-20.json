@@ -1,0 +1,98 @@
+[
+ {
+  "id": "I571",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "What are the advantages of booking a package tour?",
+   "a": "The biggest advantage is convenience. Everything is arranged for you, including transport, hotels, meals and a guide, so you don't have to research or worry about logistics. It's also usually cheaper than booking each part separately, because tour companies get group discounts. Package tours are especially suitable for older travellers or people visiting a country where they don't speak the language. The downside is that the schedule can be rigid, and you might not have time to explore at your own pace. Still, for a first visit, it's a stress-free option.",
+   "vocab": [
+    [
+     "arranged for you",
+     "được sắp xếp sẵn"
+    ],
+    [
+     "logistics",
+     "khâu hậu cần"
+    ],
+    [
+     "group discounts",
+     "ưu đãi theo nhóm"
+    ],
+    [
+     "rigid",
+     "cứng nhắc"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I572",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Asking a customer-service agent for a refund",
+   "you": "Say your item is faulty, give the order details, ask for a refund, and check how long it will take.",
+   "turn": {
+    "a": [
+     "No problem. I will email a return label. You get the money in five working days.",
+     "No problem. I'll email you a return label. The refund arrives within five working days of us receiving the item.",
+     "Not a problem. I'll email you a prepaid return label now, and the refund will go back to your card within five working days of us receiving the item."
+    ],
+    "h": [
+     "OK, thank you. Will I get an email when it is done?",
+     "Okay, thank you. Will I get a confirmation email once the refund is done?",
+     "That's fine, thank you. Will I receive a confirmation email when the refund is processed, in case it doesn't show up on my statement?"
+    ],
+    "tip": "Cảm ơn và hỏi có email xác nhận không",
+    "br": [
+     [
+      "email|confirm|notify|message",
+      "Yes, you will receive one."
+     ],
+     [
+      "thank|fine|okay|great",
+      "You are welcome."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I573",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, write the correct answer. Use only one word in each gap.",
+   "n": 12,
+   "a": [
+    "that",
+    "which"
+   ],
+   "cue": "are exchanged in a single morning",
+   "explain": "A relative pronoun is needed to link \"apologies\" and the verb \"are exchanged\"."
+  }
+ },
+ {
+  "id": "I574",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "ar+de",
+  "content": {
+   "word": "plenty",
+   "pos": "pron",
+   "ipaUK": "/ˈplenti/",
+   "ipaUS": "(same)",
+   "vi": "nhiều, dồi dào",
+   "def": "a large amount of something; a lot; not too little",
+   "example": "Don't worry, we have plenty of time.",
+   "translations": {
+    "ar": "كثير",
+    "de": "eine Menge"
+   }
+  }
+ }
+]
