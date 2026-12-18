@@ -176,7 +176,6 @@
 "Chưa có từ nào để chia sẻ":"لا توجد كلمات للمشاركة بعد",
 "Chưa có từ nào để nghe.":"لا توجد كلمات للعب بعد.",
 "Chưa có từ sắp quên":"لا توجد كلمات على وشك النسيان بعد",
-"Chưa dịch được cả câu – nghĩa từng từ:":"تعذّرت ترجمة الجملة كاملة. معنى كل كلمة:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"لا يمكن إرسالها. يرجى المحاولة مرة أخرى أو إرسال بريد إلكتروني إلى support@lexkite.com.",
 "Chưa nêu rõ quan điểm.":"لم يتم ذكر الموقف بوضوح.",
 "Chưa thấy cấu trúc của bài trong câu.":"بنية هذا الدرس ليست في جملتك بعد.",
