@@ -182,6 +182,13 @@ async function visit(page, c, route) {
   else { if (!page.url().includes('/app/')) await page.goto(`${BASE}/app/?sandbox=1&hl=${c.l}#/home`, { waitUntil: 'networkidle' }).catch(() => {}); await page.keyboard.press('Shift').catch(() => {}); await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/' + route); await page.waitForTimeout(900); }
   await page.addStyleTag({ content: STILL }).catch(() => {});
   await page.evaluate(() => document.fonts && document.fonts.ready).catch(() => {});
+  // phông icon (ligature 'arrow_back'…) có thể chưa nạp lúc đo: fonts.ready trả về ngay khi chưa có yêu cầu nạp → chữ ligature rộng hơn ô 1em, bị tính tràn giả. Ép nạp thật + đợi check() đúng rồi mới đo.
+  await page.evaluate(async () => {
+    if (!document.fonts) return;
+    const fams = ['Material Symbols Rounded', 'Material Symbols Outlined'].filter(f => [...document.querySelectorAll('[class*="material-symbols"]')].some(e => getComputedStyle(e).fontFamily.includes(f)));
+    for (const f of fams) { await document.fonts.load('24px "' + f + '"', 'arrow_back').catch(() => {}); for (let i = 0; i < 40 && !document.fonts.check('24px "' + f + '"', 'arrow_back'); i++) await new Promise(r => setTimeout(r, 100)); }
+    await document.fonts.ready; await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+  }).catch(() => {});
 }
 // Lỗi JS/console + CLS của route vừa vẽ → mục báo cáo (gom theo thông điệp đã bỏ số/URL); gọi xong thì đặt lại bộ đếm cho route sau
 async function vitals(page) {
