@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 92
+publishAt: 2027-06-18T20:18:00+05:30
 ---
 Prepositions of place and movement answer two different questions. Place prepositions say where something is: *The lamp is above the desk.* Movement prepositions say where something goes: *She walked across the room.* Some words, such as *over* and *under*, can do both jobs, so the verb and the picture in your mind matter as much as the preposition itself.
 

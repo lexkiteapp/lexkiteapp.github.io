@@ -21,6 +21,7 @@ shots: [
 diagrams: [
   {id: d1, type: compare, title: "Vague vs clear voicemail endings", cols: ["Vague", "Clear"], rows: [["Please call me back", "Please call me back about Thursday's delivery"], ["Let me know", "Let me know about the contract"], ["I will call you yesterday", "I called yesterday"]]}
 ]
+publishAt: 2026-12-24T08:52:00+05:30
 ---
 A good recorded message answers four questions: who is speaking, why they called, what should happen next, and how to reply. The English voicemail and voice message phrases below help you give those answers in a calm order, whether you are leaving a message for a colleague, a clinic reception desk, or a friend who cannot pick up.
 

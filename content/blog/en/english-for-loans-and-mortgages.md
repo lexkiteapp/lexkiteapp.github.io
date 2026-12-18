@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 93
+publishAt: 2027-05-31T21:51:00+05:30
 ---
 English vocabulary for loans and mortgages becomes much easier when you learn the words as one small story: a **borrower** takes out a loan, a **lender** provides the money, and the borrower repays it, with **interest**, over an agreed **term**, while a **mortgage** is a particular kind of loan, used to buy a home or other property. Around that story sit a few more key words: **deposit**, **repayment**, **collateral** and **guarantor**.
 

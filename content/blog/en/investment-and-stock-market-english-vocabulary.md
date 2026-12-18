@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 93
+publishAt: 2027-06-16T20:28:00+05:30
 ---
 English vocabulary for investing and the stock market becomes easier when you sort words by the job they do. Some name things people own, such as *shares* and *bonds*. Some describe uncertainty, such as *risk* and *volatile*. Others report movement, such as *rise*, *dip* and *recover*. Learn those three groups, with their usual partners, and headlines become far less mysterious.
 

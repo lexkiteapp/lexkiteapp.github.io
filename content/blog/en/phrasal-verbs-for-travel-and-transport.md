@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 90
+publishAt: 2027-05-07T12:51:00+05:30
 ---
 The phrasal verbs for travel that you hear most often describe a journey in stages: you set off, get on a bus or train, check in at an airport, and eventually get back home. Learn about fifteen of them well, together with their grammar patterns, and ordinary travel English becomes far easier to follow. The small word after the verb — off, on, in, out or up — usually carries the direction or the result.
 

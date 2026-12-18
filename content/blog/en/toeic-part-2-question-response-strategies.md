@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 94
+publishAt: 2027-03-04T19:43:00+05:30
 ---
 In TOEIC Part 2 question and response, you hear a short question or statement and three possible replies, and you choose the one that fits best. Nothing is printed in your test book, and each item is played only once. Success depends less on difficult vocabulary than on three habits: catching the first few words, predicting the kind of answer the opening expects, and rejecting replies that merely sound similar.
 
