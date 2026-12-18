@@ -47,5 +47,15 @@
 "Chuỗi thắng": "Win streak",
 "Tỉ lệ thắng": "Win rate",
 "Mình đoán từ Lexkite hôm nay {n}/6: {g}": "I guessed the Lexkite word of the day in {n}/6: {g}",
+"Nhấn": "Stressed",
+"Yếu": "Weak",
+"Giai điệu của câu": "Sentence melody",
+"Từ {i}/{n}: nhấn hay yếu?": "Word {i} of {n}: stressed or weak?",
+"Đúng {a}/{b} từ": "Correct on {a} of {b} words",
+"Sai – đây là từ nhấn": "Wrong – this word is stressed",
+"Sai – đây là từ yếu": "Wrong – this word is weak",
+"Câu lên giọng ở cuối": "Rising at the end (question)",
+"Câu xuống giọng ở cuối": "Falling at the end (statement)",
+"Bật/tắt âm": "Sound on/off",
 });
 })(typeof self !== 'undefined' ? self : this);
