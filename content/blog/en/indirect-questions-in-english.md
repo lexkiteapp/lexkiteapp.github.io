@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 93
+publishAt: 2027-04-29T08:53:00+05:30
 ---
 Indirect questions in English place a question inside a polite opening, and the clause after that opening keeps ordinary statement word order, so "Where is the station?" becomes "Could you tell me where the station is?" with the subject before the verb and no extra "do". That single adjustment is the heart of the pattern, and almost every rule below is the same rule seen from a different angle.
 

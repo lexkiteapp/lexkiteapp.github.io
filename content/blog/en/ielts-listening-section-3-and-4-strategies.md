@@ -17,6 +17,7 @@ shots: [
   {id: s1, route: '#/listening', crop: main},
   {id: s2, route: '#/goal', crop: main}
 ]
+publishAt: 2027-01-05T08:43:00+05:30
 ---
 IELTS listening section 3 and 4 feel harder for a clear reason: the listening job changes. Sections 1 and 2 mostly ask you to catch facts in everyday situations. Sections 3 and 4 ask you to follow thinking — opinions, reasons, corrections and the structure of a talk — in academic settings.
 

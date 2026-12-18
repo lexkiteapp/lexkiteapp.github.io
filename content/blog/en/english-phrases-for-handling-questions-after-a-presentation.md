@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/practice/learn', crop: main},
   {id: s2, route: '#/practice/speak', crop: main}
 ]
+publishAt: 2027-04-17T09:28:00+05:30
 ---
 The talk ends, hands go up, and suddenly there is no script. English phrases for answering questions after a presentation give you a small set of reliable moves for that moment: invite a question, check what it means, pause without panic, answer what you can, and close cleanly.
 

@@ -17,6 +17,7 @@ shots: [
   {id: s1, route: '#/speaking/p2', crop: main},
   {id: s2, route: '#/speaking', crop: main}
 ]
+publishAt: 2027-01-13T21:55:00+05:30
 ---
 The IELTS Speaking Part 2 cue card gives you one minute to prepare, then asks you to speak for one to two minutes on a single topic. The safest way to use that minute is not to write sentences. Choose one specific story you can actually tell, note keywords for its beginning, middle and end, and decide how you will finish. That kind of plan carries you through two minutes far better than a memorised script, which tends to collapse as soon as a word or idea does not come.
 

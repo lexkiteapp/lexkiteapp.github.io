@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 90
+publishAt: 2027-05-09T19:38:00+05:30
 ---
 The most useful phrasal verbs with get are easier to learn in meaning groups than as one long list, because *get up, get away* and *get back* describe movement, while *get over, get through* and *get by* describe coping with difficulty. The small word after *get* often gives a useful clue, although each combination still needs its own example and grammar pattern. The contrasts below suit B1–B2 learners who recognise these phrases but hesitate when choosing between them.
 
