@@ -32,6 +32,7 @@ const LAZY = [
   { file: 'js/rare-actions.js', bundle: 'idlep', routes: [] }, // BA9: cứu chuỗi + nhập JSON, nạp cùng idlep
   { file: 'js/lexis.js', bundle: 'writing', routes: [] }, // D12: Lexis (AWL/từ nối) – chỉ trang viết/đọc/nghe/nói/thi thử dùng
   { file: 'js/stats-page.js', bundle: 'statsp', routes: ['stats'] }, // 06/11: Tiến độ & huy hiệu + thời điểm vàng/tuần này/cấp độ nhớ
+  { file: 'js/hubs-pages.js', bundle: 'hubp', routes: ['skills', 'skill', 'tests'] }, // 17/12: trang trung tâm Kỹ năng/Thi thử (nội dung theo kỳ thi) ra khỏi hubs.js
 ];
 for (const L of LAZY) {
   ok(fs.existsSync('web/' + L.file), `${L.file} tồn tại`);
