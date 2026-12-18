@@ -21,6 +21,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 95
+publishAt: 2027-01-31T19:22:00+05:30
 ---
 Good IELTS vocabulary for describing trends is not a long list of dramatic synonyms. It is a small set of verbs, nouns and adverbs you can combine accurately: *rose sharply*, *a steady decline*, *remained stable at 40%*. The preposition matters as much as the verb, because *rose by 5%* and *rose to 5%* describe completely different movements.
 

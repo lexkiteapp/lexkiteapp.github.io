@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 90
+publishAt: 2027-05-01T19:04:00+05:30
 ---
 English often describes people and emotions with a verb plus a small word such as *up*, *down* or *out*. These phrasal verbs for feelings and relationships sound natural in everyday speech: you *get on with* a colleague, *fall out* with a friend, then *make up* again. Learn each one as a complete chunk, with its pattern and a typical partner word, and it becomes much easier to use.
 

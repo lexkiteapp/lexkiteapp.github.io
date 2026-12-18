@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/grammar', crop: main},
   {id: s2, route: '#/practice/learn', crop: main}
 ]
+publishAt: 2027-03-24T08:21:00+05:30
 ---
 Adjectives vs adverbs comes down to one question: what does the word describe? Use an adjective for a person, thing, or state (“She is a careful driver”) and an adverb for an action, an adjective, or another adverb (“She drives carefully”). That test settles most cases, but “good/well”, “hard/hardly”, and “real/really” need extra attention.
 

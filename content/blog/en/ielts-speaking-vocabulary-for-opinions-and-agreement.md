@@ -17,6 +17,7 @@ shots: [
   {id: s1, route: '#/phrases', crop: main},
   {id: s2, route: '#/speaking/p3', crop: main}
 ]
+publishAt: 2027-01-25T19:24:00+05:30
 ---
 The best IELTS speaking phrases for giving opinions are not the longest ones. They are the ones you can say without stopping to think, and then leave behind while you explain your idea. A short opener such as *Personally, I think…* or *I'd say…* does its job in two seconds. What matters after that is the reason, the example, and how clearly you connect them.
 
