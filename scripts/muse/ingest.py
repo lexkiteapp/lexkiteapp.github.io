@@ -83,7 +83,7 @@ for it in json.load(open(a.plan)):
         trial.setdefault(L, []).append(dict(file=it['file'], ok=not why, wer=None if wer is None else round(wer, 3), why=why, text=it['text'], heard=heard)); print('✓' if not why else '✗', it['file'], why or f'{wer:.2f}'); ok += not why
         if not why and it.get('pub'): shutil.copyfile(dst, f"{a.out}/{it['keys'][0]}-s3.mp3"); res[it['keys'][0]] = f'ok|5.00|{wer:.3f}|L'   # xuất bản (tầng L = bản ngữ đa ngôn ngữ; không tính vào cổng TB-lô TTS)
         continue
-    if it.get('long'):   # lớp 'long' (nghe thi/hội thoại nhiều giọng, 10–90 s; docs/specs/long-audio-ingest.md): CÙNG cổng người (WER ≤ 10 % small→medium, SNR ≥ 25 dB, −16 LUFS ±0,6, clip), chỉ đổi trần độ dài 15 s → 90 s. Ra <id>-s3.mp3, tầng G.
+    if it.get('long'):   # lớp 'long' (nghe thi/hội thoại nhiều giọng, 10–90 s; docs/specs/long-audio-ingest.md): CÙNG cổng người (WER ≤ 10 % small→medium, SNR ≥ 25 dB, −16 LUFS ±0,6, clip), chỉ đổi trần độ dài 15 s → 90 s. Ra <id>-s3.mp3, tầng G (nội dung bài cho app: node scripts/muse/long-data.mjs → web/cpack/longaudio/data.js).
         k = it['keys'][0]; dst = f'{a.out}/{k}-s3.mp3'; n += 1; why = ''; wer = 0.0; heard = ''
         try:
             if not os.path.exists(src): raise ValueError('thiếu tệp')

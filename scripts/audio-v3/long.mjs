@@ -1,7 +1,7 @@
 // Chỉ mục lớp 'long' (nghe thi ls###, hội thoại dA/dB###; docs/specs/long-audio-ingest.md): sổ khóa infra/long-keys.txt → web/cpack/longaudio/keys.js (g.LONG_AUDIO_OK).
 // Tách khỏi s3-index (khóa băm câu): khóa đây là id bài, app chỉ phát bài có mp3 thật. Kill switch dùng chung audio_v3=0 (cpack/longaudio/app.js).
 import fs from 'node:fs';
-export const LONG_KEYS = 'infra/long-keys.txt', LONG_JS = 'web/cpack/longaudio/keys.js', LONG_RE = /^(ls|dA|dB)\d{3}$/;
+const LONG_KEYS = 'infra/long-keys.txt', LONG_JS = 'web/cpack/longaudio/keys.js', LONG_RE = /^(ls|dA|dB)\d{3}$/;
 export const readLong = () => new Set((fs.existsSync(LONG_KEYS) ? fs.readFileSync(LONG_KEYS, 'utf8') : '').split('\n').filter(k => LONG_RE.test(k)));
 export function writeLong(keys) {
   const ks = [...keys].filter(k => LONG_RE.test(k)).sort();

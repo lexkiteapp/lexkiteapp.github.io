@@ -1,6 +1,6 @@
 // 🎧 Bài nghe dài giọng người thật (docs/specs/long-audio-ingest.md): kế hoạch nạp lớp 'long' (plan.mjs), dữ liệu khớp CSV, chỉ mục keys.js,
 // màn #/longaudio (jsdom): chỉ hiện bài có mp3, thẻ nghe + lời thoại, kill switch audio_v3=0, bundle + route đăng ký. Chạy trong npm test.
-import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import vm from 'node:vm'; import { execFileSync } from 'node:child_process'; import { JSDOM } from 'jsdom'; import { appSrc } from './lib/app-src.mjs';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { JSDOM } from 'jsdom'; import { appSrc } from './lib/app-src.mjs';
 const errs = []; let n = 0; const ok = (c, m) => { n++; if (!c) errs.push(m); }, rd = f => fs.readFileSync(f, 'utf8');
 // 1) plan.mjs: 160 tệp, khóa = id, long:true, không đụng lineKey
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'longplan-')); for (const f of fs.readdirSync('docs/muse').filter(f => /^long-.*\.csv$/.test(f))) fs.copyFileSync(`docs/muse/${f}`, `${tmp}/${f}`);
