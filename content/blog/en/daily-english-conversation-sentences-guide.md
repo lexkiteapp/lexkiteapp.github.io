@@ -177,3 +177,4 @@ For errands, read [English for opening a bank account abroad](/en/blog/english-f
 
 For two high-stakes everyday settings, see [English phrases at the doctor](/en/blog/english-for-newcomers-doctor/) and [English phrases at the bank](/en/blog/english-for-newcomers-bank/).
 
+Related reading: [English vocabulary for food and cooking](/en/blog/english-vocabulary-for-food-and-cooking/) and [phrasal verbs for everyday life at home](/en/blog/phrasal-verbs-for-everyday-life-at-home/).

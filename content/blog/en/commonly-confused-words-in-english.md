@@ -164,3 +164,5 @@ Because Task 1 describes changes in data, and both verbs describe increases. *Fi
 
 ### How can I remember "stationary" and "stationery"?
 Link the **e** in *stationery* to **e**nvelope, which is a kind of stationery. The **a** in *stationary* can remind you of a car that is st**a**nding still.
+
+Related reading: [adjectives and adverbs: rules and common mistakes](/en/blog/adjectives-vs-adverbs-rules-and-common-mistakes/).

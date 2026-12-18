@@ -73,6 +73,54 @@
     ],
     "en": "My father is a bank employee.",
     "why": "です follows the noun phrase ending in 銀行員 to politely identify the father as a bank employee."
+   },
+   {
+    "s": "私の兄は消防士___。",
+    "a": "です",
+    "o": [
+     "です",
+     "ます",
+     "ください",
+     "します"
+    ],
+    "en": "My older brother is a firefighter.",
+    "why": "A noun naming a profession takes です to close a polite identity sentence; ます and ました attach to verb stems, not to nouns."
+   },
+   {
+    "s": "「ケンジさんは医者ですか。」「いいえ、医者___。看護師です。」",
+    "a": "ではありません",
+    "o": [
+     "ます",
+     "ではありません",
+     "ください",
+     "します"
+    ],
+    "en": "Is Kenji a doctor? No, he is not a doctor. He is a nurse.",
+    "why": "The negative answer いいえ requires ではありません after the noun 医者; plain です would contradict the denial, and verb endings cannot follow a noun."
+   },
+   {
+    "s": "こちらは新しい店長___。",
+    "a": "です",
+    "o": [
+     "ます",
+     "ください",
+     "です",
+     "します"
+    ],
+    "en": "This is the new store manager.",
+    "why": "Introducing a person by role uses noun plus です in polite speech; the other options are verb endings and cannot follow 店長."
+   },
+   {
+    "s": "「あの男性はお父さんですか。」「いいえ、私の父___。学校の先生です。」",
+    "a": "ではありません",
+    "o": [
+     "ます",
+     "ください",
+     "します",
+     "ではありません"
+    ],
+    "en": "Is that man your father? No, he is not my father. He is a school teacher.",
+    "why": "After いいえ, the noun 父 needs the negative copula ではありません; です would say the opposite, and ます or ください cannot follow a noun."
    }
   ],
   "desu-negative": [
@@ -221,6 +269,54 @@
     ],
     "en": "The day before yesterday was not Sunday.",
     "why": "The polite past negative of ではない is ではありませんでした."
+   },
+   {
+    "s": "先週の土曜日は祭りの日___。",
+    "a": "でした",
+    "o": [
+     "でした",
+     "です",
+     "ます",
+     "ました"
+    ],
+    "en": "Last Saturday was a festival day.",
+    "why": "先週 places the event in the past, so the noun phrase takes past です, namely でした; present です clashes with the time word."
+   },
+   {
+    "s": "子どものころ、私の家は海の近く___。",
+    "a": "でした",
+    "o": [
+     "です",
+     "でした",
+     "ます",
+     "ません"
+    ],
+    "en": "When I was a child, my house was near the sea.",
+    "why": "子どものころ describes a past state, so 近く is followed by でした; present です does not match the childhood time frame."
+   },
+   {
+    "s": "昨日の天気は晴れ___。一日中曇っていました。",
+    "a": "ではありませんでした",
+    "o": [
+     "です",
+     "ます",
+     "ではありませんでした",
+     "を"
+    ],
+    "en": "Yesterday's weather was not sunny. It was cloudy all day.",
+    "why": "A past negative noun sentence uses ではありませんでした; でした would claim it was sunny and contradict the cloudy second sentence."
+   },
+   {
+    "s": "先月まで彼は大学生___が、今は会社員です。",
+    "a": "でした",
+    "o": [
+     "です",
+     "ます",
+     "ません",
+     "でした"
+    ],
+    "en": "Until last month he was a university student, but now he is an office worker.",
+    "why": "先月まで and the contrast with 今は require past でした after 大学生; present です would clash with both time expressions."
    }
   ],
   "ka-question": [
@@ -369,6 +465,54 @@
     ],
     "en": "Who is that teacher over there?",
     "why": "は makes あちらの先生 the topic of the sentence about asking that teacher’s identity."
+   },
+   {
+    "s": "___サッカーが好きです。",
+    "a": "弟は",
+    "o": [
+     "弟は",
+     "で",
+     "へ",
+     "に"
+    ],
+    "en": "My younger brother likes soccer.",
+    "why": "は marks 弟 as the topic, and the liked thing then takes が; を, に and で cannot introduce the person the sentence is about."
+   },
+   {
+    "s": "___甘いです。",
+    "a": "このケーキは",
+    "o": [
+     "と",
+     "このケーキは",
+     "へ",
+     "で"
+    ],
+    "en": "This cake is sweet.",
+    "why": "は marks このケーキ as the topic being described; を marks an object and に or で mark direction, time or means, none of which fits here."
+   },
+   {
+    "s": "___休みです。",
+    "a": "明日は",
+    "o": [
+     "に",
+     "で",
+     "明日は",
+     "と"
+    ],
+    "en": "Tomorrow is a day off.",
+    "why": "は makes 明日 the topic of the statement; を, へ and で would turn tomorrow into an object, direction or means, which is ungrammatical here."
+   },
+   {
+    "s": "___どこに住んでいますか。",
+    "a": "田中さんは",
+    "o": [
+     "と",
+     "に",
+     "で",
+     "田中さんは"
+    ],
+    "en": "Where does Tanaka live?",
+    "why": "は marks 田中さん as the topic the question asks about; を, に and で cannot stand between the person's name and the question that follows."
    }
   ],
   "mo-also": [
@@ -591,6 +735,54 @@
     ],
     "en": "Which person is Yamamoto?",
     "why": "A question word as the subject of a sentence takes が."
+   },
+   {
+    "s": "妹は___上手です。",
+    "a": "ピアノが",
+    "o": [
+     "ピアノが",
+     "で",
+     "へ",
+     "を"
+    ],
+    "en": "My younger sister is good at the piano.",
+    "why": "With 上手, the skill itself takes が, giving ピアノが上手; を would need a verb, and に or へ mark direction, not the skill."
+   },
+   {
+    "s": "部屋に___あります。",
+    "a": "ベッドが",
+    "o": [
+     "に",
+     "ベッドが",
+     "を",
+     "へ"
+    ],
+    "en": "There is a bed in the room.",
+    "why": "In an existence sentence the thing that exists takes が before あります; を, に and で cannot mark the existing item."
+   },
+   {
+    "s": "___この鍵を落としましたか。",
+    "a": "だれが",
+    "o": [
+     "で",
+     "に",
+     "だれが",
+     "へ"
+    ],
+    "en": "Who dropped this key?",
+    "why": "A question word acting as subject takes が, never は; を is already used for the key and に cannot mark the person who acted."
+   },
+   {
+    "s": "私は辛い___苦手です。",
+    "a": "食べ物が",
+    "o": [
+     "を",
+     "へ",
+     "に",
+     "食べ物が"
+    ],
+    "en": "I am not good with spicy food.",
+    "why": "苦手 takes が for the thing one is weak with, just like 好き; を, に and で do not mark the object of 苦手."
    }
   ],
   "wo-object": [
@@ -739,6 +931,54 @@
     ],
     "en": "I came to Japan on April third.",
     "why": "に marks 四月三日 as the specific time or date when arriving in Japan occurs."
+   },
+   {
+    "s": "会議は___あります。",
+    "a": "午後三時に",
+    "o": [
+     "午後三時に",
+     "で",
+     "が",
+     "へ"
+    ],
+    "en": "The meeting is at three in the afternoon.",
+    "why": "A specific clock time takes に, so 三時にあります; を, で and へ cannot mark the time at which something takes place."
+   },
+   {
+    "s": "___図書館へ行きます。",
+    "a": "金曜日に",
+    "o": [
+     "を",
+     "金曜日に",
+     "が",
+     "へ"
+    ],
+    "en": "I go to the library on Friday.",
+    "why": "Days of the week take に for the time of an action; で marks place or means and を or へ cannot mark the day."
+   },
+   {
+    "s": "旅行は___行きます。",
+    "a": "八月に",
+    "o": [
+     "へ",
+     "が",
+     "八月に",
+     "を"
+    ],
+    "en": "I will go on a trip in August.",
+    "why": "A named month takes に as a point in time; で, を and へ cannot attach to 八月 to say when the trip happens."
+   },
+   {
+    "s": "電車は___駅を出ます。",
+    "a": "八時五分に",
+    "o": [
+     "が",
+     "で",
+     "を",
+     "八時五分に"
+    ],
+    "en": "The train leaves the station at five past eight.",
+    "why": "The departure time takes に; を is already marking 駅, and で or へ cannot express the clock time."
    }
   ],
   "ni-destination": [
@@ -961,6 +1201,54 @@
     ],
     "en": "My brother drinks soup with a spoon.",
     "why": "で marks スプーン as the means or instrument used for drinking soup."
+   },
+   {
+    "s": "兄は___大学へ通います。",
+    "a": "自転車で",
+    "o": [
+     "自転車で",
+     "へ",
+     "に",
+     "を"
+    ],
+    "en": "My older brother commutes to university by bicycle.",
+    "why": "で marks the means of transport, so 自転車で通います; に, を and へ cannot express travelling by bicycle."
+   },
+   {
+    "s": "___りんごを切ります。",
+    "a": "ナイフで",
+    "o": [
+     "が",
+     "ナイフで",
+     "に",
+     "を"
+    ],
+    "en": "I cut the apple with a knife.",
+    "why": "で marks the tool used for an action, giving ナイフで切ります; に, を and へ cannot mark the instrument."
+   },
+   {
+    "s": "彼は___手紙を書きました。",
+    "a": "英語で",
+    "o": [
+     "に",
+     "へ",
+     "英語で",
+     "が"
+    ],
+    "en": "He wrote the letter in English.",
+    "why": "で marks the language used as a means, so 英語で書きました; the other particles cannot show the medium of writing."
+   },
+   {
+    "s": "___島へ渡ります。",
+    "a": "船で",
+    "o": [
+     "へ",
+     "が",
+     "に",
+     "船で"
+    ],
+    "en": "We cross to the island by boat.",
+    "why": "で marks the vehicle used to cross, so 船で渡ります; に would need a verb like 乗る, and を or へ cannot mark the means."
    }
   ],
   "to-with": [
@@ -1109,6 +1397,54 @@
     ],
     "en": "I go by bicycle from home to school.",
     "why": "から marks 家 as the starting point of the bicycle trip in the から…まで range."
+   },
+   {
+    "s": "図書館は午前十時___午後八時まで開いています。",
+    "a": "から",
+    "o": [
+     "から",
+     "まで",
+     "で",
+     "を"
+    ],
+    "en": "The library is open from ten in the morning until eight in the evening.",
+    "why": "から marks the starting time and pairs with まで for the end; repeating まで or using で or を cannot express the start of the period."
+   },
+   {
+    "s": "私の家から駅___歩いて十分です。",
+    "a": "まで",
+    "o": [
+     "から",
+     "まで",
+     "に",
+     "で"
+    ],
+    "en": "It is a ten-minute walk from my house to the station.",
+    "why": "まで marks the endpoint of the distance after から; a second から, or に or で, cannot mark the destination of the walk here."
+   },
+   {
+    "s": "仕事は月曜日___金曜日までです。",
+    "a": "から",
+    "o": [
+     "まで",
+     "で",
+     "から",
+     "を"
+    ],
+    "en": "Work is from Monday to Friday.",
+    "why": "から gives the first day of the span and まで the last; まで twice, or で or を, cannot mark the beginning day."
+   },
+   {
+    "s": "この電車は東京から大阪___行きます。",
+    "a": "まで",
+    "o": [
+     "から",
+     "で",
+     "を",
+     "まで"
+    ],
+    "en": "This train goes from Tokyo to Osaka.",
+    "why": "まで marks Osaka as the final destination after から; another から, or で or を, cannot express the endpoint of the journey."
    }
   ],
   "ya-list": [
@@ -1331,6 +1667,54 @@
     ],
     "en": "Pointing at a far building: that building over there is the city hall.",
     "why": "Before a noun, something far away takes あの, not あれ."
+   },
+   {
+    "s": "（手に持った写真を見せて）___写真は去年撮りました。",
+    "a": "この",
+    "o": [
+     "この",
+     "これ",
+     "ここ",
+     "あそこ"
+    ],
+    "en": "I took this photo last year.",
+    "why": "この must stand directly before a noun, giving この写真; これ, ここ and これら are standalone words and cannot modify 写真."
+   },
+   {
+    "s": "（相手の机にある本を指して）___本は誰のですか。",
+    "a": "その",
+    "o": [
+     "これ",
+     "その",
+     "どこ",
+     "あれ"
+    ],
+    "en": "Whose book is that one on your desk?",
+    "why": "その modifies a noun near the listener, giving その本; それ, そこ and それら cannot be placed directly before 本."
+   },
+   {
+    "s": "（遠くの山を指して）___山の名前は何ですか。",
+    "a": "あの",
+    "o": [
+     "あれ",
+     "あそこ",
+     "あの",
+     "どこ"
+    ],
+    "en": "What is the name of that mountain over there?",
+    "why": "あの modifies a noun far from both speakers, giving あの山; あれ, あそこ and あれら are standalone forms that cannot precede 山."
+   },
+   {
+    "s": "___店でこの靴を買いましたか。",
+    "a": "どの",
+    "o": [
+     "どれ",
+     "どこ",
+     "ここ",
+     "どの"
+    ],
+    "en": "At which shop did you buy these shoes?",
+    "why": "どの asks which one and must precede a noun, giving どの店; どれ, どこ and どれら cannot modify 店 directly."
    }
   ],
   "koko-soko-asoko": [
@@ -1479,6 +1863,54 @@
     ],
     "en": "There is a bench in the park.",
     "why": "A bench is an object, so it takes ある rather than いる."
+   },
+   {
+    "s": "駅の前に交番が___。",
+    "a": "あります",
+    "o": [
+     "あります",
+     "います",
+     "できます",
+     "きます"
+    ],
+    "en": "There is a police box in front of the station.",
+    "why": "A building is inanimate, so existence uses あります; います and its forms are only for people and animals."
+   },
+   {
+    "s": "公園に子どもたちがたくさん___。",
+    "a": "います",
+    "o": [
+     "あります",
+     "います",
+     "できます",
+     "ません"
+    ],
+    "en": "There are many children in the park.",
+    "why": "Children are animate, so existence uses います; あります and its forms are for inanimate things, and たくさん rules out a negative."
+   },
+   {
+    "s": "もう全部食べましたから、冷蔵庫に卵が___。",
+    "a": "ありません",
+    "o": [
+     "あります",
+     "います",
+     "ありません",
+     "します"
+    ],
+    "en": "We already ate them all, so there are no eggs in the refrigerator.",
+    "why": "Eggs are inanimate and the first clause says they are gone, so ありません is needed; います forms are for animate beings and あります contradicts the reason."
+   },
+   {
+    "s": "池のそばに犬が二匹___。",
+    "a": "います",
+    "o": [
+     "あります",
+     "します",
+     "きます",
+     "います"
+    ],
+    "en": "There are two dogs beside the pond.",
+    "why": "Dogs are animals, so existence uses います; あります and its forms describe inanimate things only."
    }
   ],
   "location-ni-aru": [
@@ -1701,6 +2133,54 @@
     ],
     "en": "My mother is busy, but she still takes a bath every night.",
     "why": "入ります is the polite non-past form for her continuing evening routine."
+   },
+   {
+    "s": "健康のために、明日から毎朝六時に起き___。",
+    "a": "ます",
+    "o": [
+     "ます",
+     "ました",
+     "ません",
+     "でした"
+    ],
+    "en": "For my health, I will get up at six every morning from tomorrow.",
+    "why": "明日から points to the future, so the polite present ます is used; ました is past and ません would contradict the health purpose."
+   },
+   {
+    "s": "私は肉を食べ___。野菜だけ食べます。",
+    "a": "ません",
+    "o": [
+     "ました",
+     "ません",
+     "です",
+     "ませんでした"
+    ],
+    "en": "I do not eat meat. I eat only vegetables.",
+    "why": "The second sentence says only vegetables are eaten, so the negative ません is required; ます and ました would claim meat is or was eaten."
+   },
+   {
+    "s": "来月、友達と海へ行き___。とても楽しみです。",
+    "a": "ます",
+    "o": [
+     "ました",
+     "ません",
+     "ます",
+     "でした"
+    ],
+    "en": "Next month I will go to the sea with a friend. I am really looking forward to it.",
+    "why": "来月 is future time, so ます expresses the plan; ました is past and ません contradicts looking forward to the trip."
+   },
+   {
+    "s": "弟は毎晩宿題をし___。終わってから寝ます。",
+    "a": "ます",
+    "o": [
+     "ません",
+     "ました",
+     "でした",
+     "ます"
+    ],
+    "en": "My younger brother does his homework every evening. He sleeps after finishing it.",
+    "why": "毎晩 describes a present habit, so ます is used; ました is past and ません contradicts finishing the homework before bed."
    }
   ],
   "masen-negative": [
@@ -1849,6 +2329,54 @@
     ],
     "en": "I took medicine a little while ago. After that I slept a bit.",
     "why": "飲みました is the polite past verb form used for the completed event of taking medicine a short while ago."
+   },
+   {
+    "s": "昨夜、雨が降り___。",
+    "a": "ました",
+    "o": [
+     "ました",
+     "ます",
+     "ません",
+     "ましょう"
+    ],
+    "en": "It rained last night.",
+    "why": "昨夜 is past time, so the polite past ました closes the sentence; ます and ません are present forms and ましょう is a suggestion."
+   },
+   {
+    "s": "先週、新しい眼鏡を買い___。",
+    "a": "ました",
+    "o": [
+     "ます",
+     "ました",
+     "ません",
+     "ましょう"
+    ],
+    "en": "I bought new glasses last week.",
+    "why": "先週 places the purchase in the past, requiring ました; present ます or ません cannot describe last week's action."
+   },
+   {
+    "s": "昨日は忙しくて、昼ご飯を一度も食べ___。",
+    "a": "ませんでした",
+    "o": [
+     "ます",
+     "ましょう",
+     "ませんでした",
+     "ません"
+    ],
+    "en": "I was busy yesterday and did not eat lunch at all.",
+    "why": "一度も with a past time word requires the past negative ませんでした; ました would say lunch was eaten and ます is present tense."
+   },
+   {
+    "s": "今朝、駅でバスに乗り___。",
+    "a": "ました",
+    "o": [
+     "ます",
+     "ません",
+     "ましょう",
+     "ました"
+    ],
+    "en": "I got on a bus at the station this morning.",
+    "why": "今朝 with a completed action takes polite past ました; ます and ません describe present or future, not this morning's ride."
    }
   ],
   "masendeshita-past-neg": [
@@ -2071,6 +2599,54 @@
     ],
     "en": "Would you like to take a walk in the park together tomorrow morning?",
     "why": "しませんか politely invites the listener to join in taking a walk in the park tomorrow morning, rather than asking about a past action."
+   },
+   {
+    "s": "明日、一緒に山へ___か。",
+    "a": "登りません",
+    "o": [
+     "登りません",
+     "ましたか",
+     "ました",
+     "ませんでした"
+    ],
+    "en": "Would you like to climb a mountain together tomorrow?",
+    "why": "An invitation uses the negative question ませんか; ましたか asks about the past and cannot invite someone for tomorrow."
+   },
+   {
+    "s": "今度の休みに、私の家で料理を___か。",
+    "a": "作りません",
+    "o": [
+     "ましたか",
+     "作りません",
+     "ました",
+     "ませんでした"
+    ],
+    "en": "Would you like to cook together at my house on the next day off?",
+    "why": "ませんか turns the verb into a polite invitation for a future plan; the past forms ました and ませんでした cannot invite."
+   },
+   {
+    "s": "週末、湖の近くを___か。",
+    "a": "散歩しません",
+    "o": [
+     "ませんでした",
+     "ませんでしたか",
+     "散歩しません",
+     "ました"
+    ],
+    "en": "Would you like to take a walk near the lake this weekend?",
+    "why": "The invitation pattern is verb stem plus ませんか; past endings would ask whether the walk already happened."
+   },
+   {
+    "s": "来月、一緒に写真展へ___か。",
+    "a": "行きません",
+    "o": [
+     "ませんでしたか",
+     "ました",
+     "ませんでした",
+     "行きません"
+    ],
+    "en": "Would you like to go to a photo exhibition together next month?",
+    "why": "来月 is in the future and the sentence invites, so ませんか is needed; ましたか and the other past forms cannot make an invitation."
    }
   ],
   "tai-want": [
@@ -2219,6 +2795,54 @@
     ],
     "en": "Please sit here.",
     "why": "座る becomes 座って, so the request is 座ってください."
+   },
+   {
+    "s": "寒いですから、窓を___ください。",
+    "a": "閉めて",
+    "o": [
+     "閉めて",
+     "たください",
+     "るください",
+     "ってください"
+    ],
+    "en": "It is cold, so please close the window.",
+    "why": "A request uses the te-form plus ください, and 閉める becomes 閉めて; dictionary, polite and past forms cannot precede ください."
+   },
+   {
+    "s": "この漢字の読み方を___ください。",
+    "a": "教えて",
+    "o": [
+     "るください",
+     "教えて",
+     "たください",
+     "ってください"
+    ],
+    "en": "Please tell me how to read this kanji.",
+    "why": "教えて is the te-form needed before ください; 教える, 教えます and 教えた are dictionary, polite and past forms that cannot make this request."
+   },
+   {
+    "s": "ここに車を___ください。",
+    "a": "止めて",
+    "o": [
+     "ってください",
+     "たください",
+     "止めて",
+     "るください"
+    ],
+    "en": "Please park your car here.",
+    "why": "止めてください is the te-form request pattern; 止める, 止めます and 止めた cannot be followed by ください."
+   },
+   {
+    "s": "もう少しゆっくり___ください。",
+    "a": "話して",
+    "o": [
+     "るください",
+     "ってください",
+     "たください",
+     "話して"
+    ],
+    "en": "Please speak a little more slowly.",
+    "why": "話す changes to 話して in the te-form before ください; the dictionary, polite and past forms do not fit the request pattern."
    }
   ],
   "i-adj-present": [
@@ -2441,6 +3065,54 @@
     ],
     "en": "Yesterday’s party wasn’t much fun.",
     "why": "あまり needs a negative, and past negative is くなかった."
+   },
+   {
+    "s": "昨日の海は冷た___。泳ぐのをやめました。",
+    "a": "かったです",
+    "o": [
+     "かったです",
+     "く",
+     "い",
+     "いじゃなかった"
+    ],
+    "en": "The sea was cold yesterday. I gave up swimming.",
+    "why": "An i-adjective drops its final い and adds かったです for the past, giving 冷たかったです; the negative forms contradict giving up swimming."
+   },
+   {
+    "s": "先週の試合は面白___。最後まで見ました。",
+    "a": "かったです",
+    "o": [
+     "く",
+     "かったです",
+     "いじゃなかった",
+     "くない"
+    ],
+    "en": "Last week's match was interesting. I watched it to the end.",
+    "why": "先週 requires the past form 面白かったです; present いです clashes with the time and the negative forms contradict watching to the end."
+   },
+   {
+    "s": "昨夜の部屋はあまり暖か___。",
+    "a": "くなかったです",
+    "o": [
+     "い",
+     "くないでした",
+     "くなかったです",
+     "いじゃなかった"
+    ],
+    "en": "The room was not very warm last night.",
+    "why": "あまり pairs with a negative, and the past negative of an i-adjective is くなかったです; かったです cannot follow あまり."
+   },
+   {
+    "s": "子どものころは背が低___。今は高いです。",
+    "a": "かったです",
+    "o": [
+     "くない",
+     "い",
+     "く",
+     "かったです"
+    ],
+    "en": "I was short when I was a child. Now I am tall.",
+    "why": "The contrast with 今は requires past 低かったです; present forms clash with 子どものころ and the negative would remove the contrast."
    }
   ],
   "na-adj-present": [
@@ -2589,6 +3261,54 @@
     ],
     "en": "I was free yesterday.",
     "why": "A na-adjective takes でした in the past, not the i-adjective ending かった."
+   },
+   {
+    "s": "この道は暗くて危ないので、安全___。",
+    "a": "ではありません",
+    "o": [
+     "ではありません",
+     "くありません",
+     "です",
+     "しません"
+    ],
+    "en": "This road is dark and dangerous, so it is not safe.",
+    "why": "A na-adjective such as 安全 takes ではありません in the negative; くありません is the i-adjective pattern and です would contradict the danger."
+   },
+   {
+    "s": "昨日、図書館は静か___。よく勉強できました。",
+    "a": "でした",
+    "o": [
+     "です",
+     "でした",
+     "かったです",
+     "ました"
+    ],
+    "en": "The library was quiet yesterday. I could study well.",
+    "why": "昨日 requires past でした after the na-adjective 静か; かったです is the i-adjective past and ではありません contradicts studying well."
+   },
+   {
+    "s": "彼は今、元気___。風邪で寝ています。",
+    "a": "ではありません",
+    "o": [
+     "くありません",
+     "です",
+     "ではありません",
+     "く"
+    ],
+    "en": "He is not well now. He is in bed with a cold.",
+    "why": "今 and the cold require present negative ではありません after 元気; くありません belongs to i-adjectives and でした is past tense."
+   },
+   {
+    "s": "先週は暇___。仕事がたくさんありました。",
+    "a": "ではありませんでした",
+    "o": [
+     "です",
+     "な",
+     "でしょうか",
+     "ではありませんでした"
+    ],
+    "en": "I was not free last week. I had a lot of work.",
+    "why": "A past negative na-adjective uses ではありませんでした; でした would contradict the heavy work and くありませんでした mixes adjective types."
    }
   ],
   "adj-and-noun": [
@@ -2811,6 +3531,54 @@
     ],
     "en": "Who is the woman in this photo? My mother.",
     "why": "だれ asks about a person, which fits an answer naming a relative."
+   },
+   {
+    "s": "「駅は___ですか。」「あの信号の向こうです。」",
+    "a": "どこ",
+    "o": [
+     "どこ",
+     "いつ",
+     "だれ",
+     "どう"
+    ],
+    "en": "Where is the station? It is beyond that traffic light.",
+    "why": "The answer gives a place, so the question word is どこ; いつ asks when, だれ asks who and どう asks how."
+   },
+   {
+    "s": "「___が窓を割りましたか。」「弟です。」",
+    "a": "だれ",
+    "o": [
+     "いつ",
+     "だれ",
+     "どこ",
+     "いくつ"
+    ],
+    "en": "Who broke the window? My younger brother did.",
+    "why": "The answer names a person, so だれが asks who acted; 何, いつ and どこ cannot ask about the person here."
+   },
+   {
+    "s": "「会議は___始まりますか。」「十時です。」",
+    "a": "いつ",
+    "o": [
+     "どこ",
+     "だれ",
+     "いつ",
+     "いくら"
+    ],
+    "en": "When does the meeting start? At ten o'clock.",
+    "why": "The answer is a time, so いつ asks when; どこ, だれ and 何 cannot ask for the starting time in this pattern."
+   },
+   {
+    "s": "「この料理は___ですか。」「少し辛いです。」",
+    "a": "どう",
+    "o": [
+     "どこ",
+     "いつ",
+     "いくら",
+     "どう"
+    ],
+    "en": "How is this dish? It is a little spicy.",
+    "why": "どうですか asks for an impression, which the spicy answer gives; 何, どこ and いつ ask what, where and when instead."
    }
   ],
   "ikura-price": [
@@ -2959,6 +3727,54 @@
     ],
     "en": "Ten 100-yen coins make 1,000 yen.",
     "why": "Ten times one hundred is one thousand, written 千."
+   },
+   {
+    "s": "千円札が五枚で、全部で___円です。",
+    "a": "五千",
+    "o": [
+     "五千",
+     "します",
+     "できます",
+     "一万"
+    ],
+    "en": "Five thousand-yen bills make five thousand yen in total.",
+    "why": "Five bills of one thousand yen total 五千円; 五百, 五万 and 五十 give the wrong amount for five thousand-yen bills."
+   },
+   {
+    "s": "学生が二十人と先生が一人で、全部で___人です。",
+    "a": "二十一",
+    "o": [
+     "十",
+     "二十一",
+     "できます",
+     "ます"
+    ],
+    "en": "With twenty students and one teacher, there are twenty-one people in total.",
+    "why": "Twenty plus one is 二十一, read in tens then ones; 二十, 二十二 and 十二 do not match the sum."
+   },
+   {
+    "s": "この本は三百ページと五十ページで、全部で___ページです。",
+    "a": "三百五十",
+    "o": [
+     "十",
+     "できます",
+     "三百五十",
+     "ます"
+    ],
+    "en": "This book has three hundred pages and fifty pages, three hundred fifty pages in total.",
+    "why": "Japanese numbers run hundreds, tens, ones, so 300 plus 50 is 三百五十; the other options misplace the hundreds or tens."
+   },
+   {
+    "s": "百円のお菓子を三つ買うと、___円です。",
+    "a": "三百",
+    "o": [
+     "ます",
+     "が",
+     "百",
+     "三百"
+    ],
+    "en": "If you buy three hundred-yen sweets, it comes to three hundred yen.",
+    "why": "Three items at one hundred yen each total 三百円; 三十, 三千 and 三百三 do not equal three times one hundred."
    }
   ],
   "time-clock": [
@@ -3181,6 +3997,54 @@
     ],
     "en": "I ate one egg and then another, so I ate two in total.",
     "why": "One and one makes 二つ in the つ series."
+   },
+   {
+    "s": "桃を___ください。",
+    "a": "四つ",
+    "o": [
+     "四つ",
+     "四人",
+     "四枚",
+     "四本"
+    ],
+    "en": "Please give me four peaches.",
+    "why": "The native counter つ counts general objects like peaches, giving 四つ; 人 counts people, 枚 flat things and 本 long thin things."
+   },
+   {
+    "s": "箱の中に消しゴムが___あります。",
+    "a": "六つ",
+    "o": [
+     "六人",
+     "六つ",
+     "六枚",
+     "二人"
+    ],
+    "en": "There are six erasers in the box.",
+    "why": "Erasers are counted with the general native counter つ here, giving 六つ; 人, 枚 and 本 are for people, flat items and long items."
+   },
+   {
+    "s": "袋の中にパンが___あります。",
+    "a": "三つ",
+    "o": [
+     "三人",
+     "三枚",
+     "三つ",
+     "三本"
+    ],
+    "en": "There are three bread rolls in the bag.",
+    "why": "Bread rolls take the native counter つ, giving 三つ; 人, 枚 and 本 count people, flat things and long thin things instead."
+   },
+   {
+    "s": "お皿の上に飴が___あります。",
+    "a": "七つ",
+    "o": [
+     "二冊",
+     "二匹",
+     "三本",
+     "七つ"
+    ],
+    "en": "There are seven candies on the plate.",
+    "why": "The native counter つ counts the candies as general objects, giving 七つ; 人, 枚 and 本 count people, flat items and long items."
    }
   ],
   "counter-people": [
@@ -3329,6 +4193,54 @@
     ],
     "en": "There are two frogs in the pond.",
     "why": "Small animals such as frogs use the counter 匹."
+   },
+   {
+    "s": "封筒を三___ください。",
+    "a": "枚",
+    "o": [
+     "枚",
+     "本",
+     "人",
+     "杯"
+    ],
+    "en": "Please give me three envelopes.",
+    "why": "枚 counts flat thin items such as envelopes; 本 is for long thin things, 個 for small round things and 人 for people."
+   },
+   {
+    "s": "庭に木が二___あります。",
+    "a": "本",
+    "o": [
+     "枚",
+     "本",
+     "人",
+     "冊"
+    ],
+    "en": "There are two trees in the garden.",
+    "why": "本 counts long cylindrical items such as trees; 枚 is for flat items, 個 for small round items and 人 for people."
+   },
+   {
+    "s": "じゃがいもを五___買いました。",
+    "a": "個",
+    "o": [
+     "枚",
+     "本",
+     "個",
+     "人"
+    ],
+    "en": "I bought five potatoes.",
+    "why": "個 counts small roundish items such as potatoes; 枚 is for flat items, 本 for long items and 人 for people."
+   },
+   {
+    "s": "タオルを四___洗いました。",
+    "a": "枚",
+    "o": [
+     "本",
+     "人",
+     "杯",
+     "枚"
+    ],
+    "en": "I washed four towels.",
+    "why": "枚 counts flat items such as towels; 本, 個 and 人 are counters for long things, small round things and people."
    }
   ],
   "suki-kirai": [
@@ -3551,6 +4463,54 @@
     ],
     "en": "My brother waited for a friend at the station at seven.",
     "why": "で marks 駅 as the location where the younger brother waited for his friend."
+   },
+   {
+    "s": "私は図書館で本___読みます。",
+    "a": "を",
+    "o": [
+     "を",
+     "が",
+     "に",
+     "で"
+    ],
+    "en": "I read a book at the library.",
+    "why": "The object 本 takes を before the final verb 読みます; が would make the book a subject and に or で cannot mark the thing read."
+   },
+   {
+    "s": "母は台所___料理をします。",
+    "a": "で",
+    "o": [
+     "を",
+     "で",
+     "に",
+     "へ"
+    ],
+    "en": "My mother cooks in the kitchen.",
+    "why": "で marks the place where the action happens, and the verb stays last; を already marks 料理 and に or へ cannot mark the action place."
+   },
+   {
+    "s": "弟は友達___サッカーをします。",
+    "a": "と",
+    "o": [
+     "を",
+     "に",
+     "と",
+     "で"
+    ],
+    "en": "My younger brother plays soccer with a friend.",
+    "why": "と marks the person an action is done with, placed before the object and verb; を already marks サッカー and に or で cannot mean together with."
+   },
+   {
+    "s": "彼女は自転車で学校___行きます。",
+    "a": "へ",
+    "o": [
+     "を",
+     "で",
+     "が",
+     "へ"
+    ],
+    "en": "She goes to school by bicycle.",
+    "why": "へ marks the destination 学校 before the final verb 行きます; で already marks the bicycle and を or が cannot mark the destination."
    }
   ],
   "frequency-adverbs": [
@@ -3699,6 +4659,54 @@
     ],
     "en": "There was a lot of homework over winter break; it was tough.",
     "why": "たくさん expresses a large amount in a positive sentence."
+   },
+   {
+    "s": "このスープは___熱いです。少し冷ましてから飲みます。",
+    "a": "とても",
+    "o": [
+     "とても",
+     "あまり",
+     "どんどん",
+     "決して"
+    ],
+    "en": "This soup is very hot. I will let it cool a little before drinking it.",
+    "why": "とても intensifies an adjective in an affirmative sentence; たくさん counts quantity and あまり or 少しも need a negative ending."
+   },
+   {
+    "s": "宿題が___あって、今日は忙しいです。",
+    "a": "たくさん",
+    "o": [
+     "とても",
+     "たくさん",
+     "あまり",
+     "全然"
+    ],
+    "en": "I have a lot of homework, so I am busy today.",
+    "why": "たくさん expresses a large quantity before あります; とても modifies adjectives and あまり or 全然 require a negative."
+   },
+   {
+    "s": "もう___待ってください。すぐ終わります。",
+    "a": "少し",
+    "o": [
+     "とても",
+     "全然",
+     "少し",
+     "ほとんど"
+    ],
+    "en": "Please wait a little longer. It will finish soon.",
+    "why": "少し means a little and fits finishing soon; たくさん would mean waiting a lot and とても or 全然 cannot modify 待ってください here."
+   },
+   {
+    "s": "この映画は___面白くありません。少しだけ面白いです。",
+    "a": "あまり",
+    "o": [
+     "全然",
+     "とても",
+     "どんどん",
+     "あまり"
+    ],
+    "en": "This movie is not very interesting. It is only a little interesting.",
+    "why": "あまり with a negative means not very, matching a little interesting; 全然 or とても with the negative would deny any interest at all."
    }
   ],
   "motion-ni-iku": [
@@ -3847,6 +4855,54 @@
     ],
     "en": "For the next three months, I look forward to working with you.",
     "why": "します completes the fixed polite phrase どうぞよろしくお願いします for the upcoming three months."
+   },
+   {
+    "s": "私は新しい学生のミナ___。",
+    "a": "です",
+    "o": [
+     "です",
+     "ます",
+     "ました",
+     "ません"
+    ],
+    "en": "I am Mina, a new student.",
+    "why": "A polite self-introduction ends a noun sentence with です; ます, ました and ません are verb endings and cannot follow a name."
+   },
+   {
+    "s": "明日からこの店で働き___。",
+    "a": "ます",
+    "o": [
+     "ください",
+     "ます",
+     "お願いし",
+     "ましょう"
+    ],
+    "en": "I will work at this shop from tomorrow.",
+    "why": "明日から is future, so the verb stem 働き takes polite ます; です and でした follow nouns and ください cannot follow this stem alone."
+   },
+   {
+    "s": "昨日、先生に会い___。",
+    "a": "ました",
+    "o": [
+     "ます",
+     "ません",
+     "ました",
+     "ましょう"
+    ],
+    "en": "I met my teacher yesterday.",
+    "why": "昨日 requires polite past ました after the verb stem 会い; ます is present and です or でした cannot attach to a verb stem."
+   },
+   {
+    "s": "席の予約をお願い___。",
+    "a": "します",
+    "o": [
+     "ます",
+     "ない",
+     "ません",
+     "します"
+    ],
+    "en": "I would like to reserve a seat, please.",
+    "why": "お願いします is the fixed polite request form; お願いです, お願いでした and お願います are not grammatical combinations."
    }
   ],
   "te-form-request": [
@@ -4069,6 +5125,54 @@
     ],
     "en": "I know Yamada's phone number.",
     "why": "Knowing is expressed with 知っています, from the te-form 知って."
+   },
+   {
+    "s": "写真の中で、彼女は赤いセーターを___。",
+    "a": "着ています",
+    "o": [
+     "着ています",
+     "るいます",
+     "たいです",
+     "にいます"
+    ],
+    "en": "In the photo, she is wearing a red sweater.",
+    "why": "着ています describes the resulting state of wearing clothes in the photo; 着ます is a habit or future and 着ました is a finished past action."
+   },
+   {
+    "s": "窓は今も___。部屋は暖かいです。",
+    "a": "閉まっています",
+    "o": [
+     "たいます",
+     "閉まっています",
+     "ません",
+     "ましょう"
+    ],
+    "en": "The window is still closed now. The room is warm.",
+    "why": "今も requires the continuing state 閉まっています; 閉まります and 閉まりました describe the event, not the present state."
+   },
+   {
+    "s": "あの店は今も___。買い物ができます。",
+    "a": "開いています",
+    "o": [
+     "ません",
+     "ます",
+     "開いています",
+     "にいます"
+    ],
+    "en": "That shop is still open now. We can do our shopping.",
+    "why": "開いています shows the resulting state of being open; 開きます and 開きました name the opening event and 開きません contradicts shopping."
+   },
+   {
+    "s": "私は彼女の名前を今も___。",
+    "a": "覚えています",
+    "o": [
+     "たいます",
+     "たいです",
+     "ます",
+     "覚えています"
+    ],
+    "en": "I still remember her name now.",
+    "why": "今も with a memory requires the state 覚えています; 覚えます and 覚えました describe learning, not the continuing state of remembering."
    }
   ],
   "te-mo-ii": [
@@ -4217,6 +5321,54 @@
     ],
     "en": "You must not swim in this river.",
     "why": "泳いではいけません uses the て-form plus は (or voiced では) to prohibit swimming in this river."
+   },
+   {
+    "s": "試験中、友達と話し___いけません。",
+    "a": "ては",
+    "o": [
+     "ては",
+     "ても",
+     "でも",
+     "ないと"
+    ],
+    "en": "You must not talk with friends during the exam.",
+    "why": "Prohibition uses the te-form plus はいけません, giving 話してはいけません; も, が and を cannot replace は in this pattern."
+   },
+   {
+    "s": "ここに車を止め___いけません。",
+    "a": "ては",
+    "o": [
+     "ても",
+     "ては",
+     "ないと",
+     "でも"
+    ],
+    "en": "You must not park your car here.",
+    "why": "止めてはいけません is the prohibition pattern with te-form plus は; ても would mean even if and が or を are ungrammatical here."
+   },
+   {
+    "s": "廊下を走っ___いけません。",
+    "a": "ては",
+    "o": [
+     "ても",
+     "ば",
+     "ては",
+     "でも"
+    ],
+    "en": "You must not run in the hallway.",
+    "why": "走ってはいけません uses the te-form of 走る plus はいけません; も, が and を cannot form a prohibition after the te-form."
+   },
+   {
+    "s": "授業中に漫画を読ん___いけません。",
+    "a": "では",
+    "o": [
+     "でも",
+     "ば",
+     "ないと",
+     "では"
+    ],
+    "en": "You must not read comics during class.",
+    "why": "読む has the voiced te-form 読んで, so prohibition is 読んではいけません; でも means even if and でが or でを are ungrammatical."
    }
   ],
   "nai-form": [
@@ -4439,6 +5591,54 @@
     ],
     "en": "You must take your passport when going abroad.",
     "why": "持っていかなければなりません expresses the requirement to take a passport when traveling abroad."
+   },
+   {
+    "s": "明日までにレポートを___。",
+    "a": "書かなければなりません",
+    "o": [
+     "書かなければなりません",
+     "なくても",
+     "ないで",
+     "なくて"
+    ],
+    "en": "I must write the report by tomorrow.",
+    "why": "なければなりません attaches to the negative stem 書か, giving 書かなければなりません; the stem, dictionary and ない forms cannot precede it."
+   },
+   {
+    "s": "この薬は毎日___。",
+    "a": "飲まなければなりません",
+    "o": [
+     "ないで",
+     "飲まなければなりません",
+     "なくても",
+     "なくて"
+    ],
+    "en": "I must take this medicine every day.",
+    "why": "飲む becomes 飲ま before なければなりません; 飲み, 飲む and 飲まない are the wrong stems for the must pattern."
+   },
+   {
+    "s": "明日は早いですから、今夜は早く___。",
+    "a": "寝なければなりません",
+    "o": [
+     "ないで",
+     "なくても",
+     "寝なければなりません",
+     "なくて"
+    ],
+    "en": "Tomorrow is an early start, so I must go to bed early tonight.",
+    "why": "寝る drops る to give 寝なければなりません; polite, dictionary and ない forms cannot stand before なければなりません."
+   },
+   {
+    "s": "約束の時間に駅へ___。",
+    "a": "行かなければなりません",
+    "o": [
+     "ないで",
+     "なくて",
+     "なくても",
+     "行かなければなりません"
+    ],
+    "en": "I must go to the station at the promised time.",
+    "why": "行く becomes 行か before なければなりません; 行きます, 行く and 行かない are the wrong stems for the must pattern."
    }
   ],
   "nakute-mo-ii": [
@@ -4587,6 +5787,54 @@
     ],
     "en": "Last night I swam in the pool.",
     "why": "Verbs ending in ぐ take いだ in the plain past."
+   },
+   {
+    "s": "昨日、公園で友達と遊ん___。",
+    "a": "だ",
+    "o": [
+     "だ",
+     "た",
+     "て",
+     "で"
+    ],
+    "en": "Yesterday I played with a friend in the park.",
+    "why": "遊ぶ has the voiced te-form 遊んで, so its plain past is 遊んだ; 遊んた mixes the two patterns and て or で are not past endings."
+   },
+   {
+    "s": "先週、新しい自転車を買っ___。",
+    "a": "た",
+    "o": [
+     "だ",
+     "た",
+     "て",
+     "で"
+    ],
+    "en": "Last week I bought a new bicycle.",
+    "why": "買う becomes 買って in the te-form, so the plain past is 買った; 買っだ is ungrammatical and て or で do not mark the past."
+   },
+   {
+    "s": "昨夜、母に手紙を書い___。",
+    "a": "た",
+    "o": [
+     "だ",
+     "て",
+     "た",
+     "で"
+    ],
+    "en": "Last night I wrote a letter to my mother.",
+    "why": "書く becomes 書いて, so the plain past is 書いた; 書いだ is a common error and て or で cannot close a past sentence."
+   },
+   {
+    "s": "さっき、雨が止ん___。",
+    "a": "だ",
+    "o": [
+     "た",
+     "て",
+     "で",
+     "だ"
+    ],
+    "en": "The rain stopped just now.",
+    "why": "止む has the voiced te-form 止んで, so its plain past is 止んだ; 止んた is ungrammatical and て or で are not past forms."
    }
   ],
   "dictionary-form": [
@@ -4809,6 +6057,54 @@
     ],
     "en": "I have heard this song before.",
     "why": "聞いたことがある expresses past experience of having heard the song before; the negative ことがない indicates no such experience."
+   },
+   {
+    "s": "私は馬に乗っ___ことがあります。",
+    "a": "た",
+    "o": [
+     "た",
+     "ほど",
+     "ところ",
+     "ところが"
+    ],
+    "en": "I have ridden a horse before.",
+    "why": "Experience uses the plain past plus ことがあります, giving 乗ったことがあります; 乗って, 乗っだ and 乗っます cannot precede こと here."
+   },
+   {
+    "s": "私は一度も納豆を食べたことが___。",
+    "a": "ありません",
+    "o": [
+     "ところが",
+     "ありません",
+     "たまで",
+     "ほど"
+    ],
+    "en": "I have never eaten natto, not even once.",
+    "why": "一度も requires the negative ありません after 食べたことが; あります contradicts 一度も and います forms are for animate existence."
+   },
+   {
+    "s": "雪だるまを作っ___ことがあります。",
+    "a": "た",
+    "o": [
+     "たところ",
+     "たまで",
+     "た",
+     "のが"
+    ],
+    "en": "I have made a snowman before.",
+    "why": "作る becomes 作った in the plain past before ことがあります; 作って, 作っだ and 作っます do not fit the experience pattern."
+   },
+   {
+    "s": "前に三年間、外国で働いたことが___。",
+    "a": "あります",
+    "o": [
+     "ところが",
+     "ものが",
+     "まで",
+     "あります"
+    ],
+    "en": "I worked abroad for three years before.",
+    "why": "A stated past period of work requires 働いたことがあります; ありません contradicts the three years and います forms mark animate existence."
    }
   ],
   "tsumori-plan": [
@@ -4957,6 +6253,54 @@
     ],
     "en": "Before the exam I'll read my notes once more.",
     "why": "試験の前に uses 前に after a plain verb or noun plus の to locate the action of reviewing notes before the exam."
+   },
+   {
+    "s": "会議が始まる___、資料を読みます。",
+    "a": "前に",
+    "o": [
+     "前に",
+     "てから",
+     "たり",
+     "ながら"
+    ],
+    "en": "Before the meeting starts, I read the materials.",
+    "why": "A dictionary-form verb plus 前に means before doing, giving 始まる前に; 前で, 前を and 前へ cannot express before an action."
+   },
+   {
+    "s": "旅行___前に、ホテルを予約しました。",
+    "a": "の",
+    "o": [
+     "てから",
+     "の",
+     "たり",
+     "後で"
+    ],
+    "en": "Before the trip, I reserved a hotel.",
+    "why": "A noun needs の before 前に, giving 旅行の前に; 旅行に前に, 旅行を前に and 旅行は前に are ungrammatical."
+   },
+   {
+    "s": "家を出る___、鍵を確認します。",
+    "a": "前に",
+    "o": [
+     "ながら",
+     "てから",
+     "前に",
+     "後で"
+    ],
+    "en": "Before leaving home, I check my keys.",
+    "why": "出る is in dictionary form before 前に, meaning before leaving; 前で, 前を and 前へ cannot follow a verb to mean before."
+   },
+   {
+    "s": "試合___前に、よく寝ました。",
+    "a": "の",
+    "o": [
+     "後で",
+     "てから",
+     "たり",
+     "の"
+    ],
+    "en": "Before the match, I slept well.",
+    "why": "The noun 試合 takes の before 前に, giving 試合の前に; に, を and で cannot link the noun to 前に."
    }
   ],
   "ato-de": [
@@ -5327,6 +6671,54 @@
     ],
     "en": "I like meat but dislike fish.",
     "why": "が contrasts two topics marked with は."
+   },
+   {
+    "s": "この靴は軽いです___、少し小さいです。",
+    "a": "が",
+    "o": [
+     "が",
+     "から",
+     "ので",
+     "ため"
+    ],
+    "en": "These shoes are light, but they are a little small.",
+    "why": "が after です contrasts light with small; から and ので would give a reason and ながら cannot follow です in this pattern."
+   },
+   {
+    "s": "行きたい___、今日は忙しいです。",
+    "a": "けど",
+    "o": [
+     "から",
+     "けど",
+     "ので",
+     "まで"
+    ],
+    "en": "I want to go, but I am busy today.",
+    "why": "けど after the plain form 行きたい contrasts wanting to go with being busy; から and ので give reasons and ながら is ungrammatical here."
+   },
+   {
+    "s": "彼は若いです___、仕事の経験がたくさんあります。",
+    "a": "が",
+    "o": [
+     "から",
+     "ので",
+     "が",
+     "ても"
+    ],
+    "en": "He is young, but he has a lot of work experience.",
+    "why": "ですが contrasts youth with experience; から and ので would make youth the reason for experience, which reverses the logic."
+   },
+   {
+    "s": "映画は長かった___、面白かったです。",
+    "a": "けど",
+    "o": [
+     "から",
+     "ので",
+     "に",
+     "けど"
+    ],
+    "en": "The movie was long, but it was interesting.",
+    "why": "けど after the plain past 長かった expresses contrast; から and ので express cause and ながら cannot follow a past adjective."
    }
   ],
   "node-because": [
@@ -5549,6 +6941,54 @@
     ],
     "en": "That shop might already be closed.",
     "why": "閉まっているかもしれない (or polite かもしれません) expresses the shop possibly being closed as uncertain."
+   },
+   {
+    "s": "明日は雪が___。",
+    "a": "降るかもしれません",
+    "o": [
+     "降るかもしれません",
+     "ありません",
+     "ましょう",
+     "ませんか"
+    ],
+    "en": "It might snow tomorrow.",
+    "why": "A plain-form verb plus かもしれません expresses possibility; the past and malformed endings cannot follow 降る to mean might."
+   },
+   {
+    "s": "電車が___。早めに出ましょう。",
+    "a": "遅れるかもしれません",
+    "o": [
+     "ませんか",
+     "遅れるかもしれません",
+     "ありません",
+     "たいです"
+    ],
+    "en": "The train might be late. Let us leave early.",
+    "why": "遅れる plus かもしれません states a possibility that justifies leaving early; past or malformed forms do not express might."
+   },
+   {
+    "s": "この問題は___。",
+    "a": "難しいかもしれません",
+    "o": [
+     "ましょう",
+     "ませんでした",
+     "難しいかもしれません",
+     "ありません"
+    ],
+    "en": "This problem might be difficult.",
+    "why": "An i-adjective in plain form takes かもしれません directly, with no だ; adding だ, でした or a past ending breaks the pattern."
+   },
+   {
+    "s": "彼女はもう___。電話は明日にしましょう。",
+    "a": "寝ているかもしれません",
+    "o": [
+     "ませんでした",
+     "ありません",
+     "ましょう",
+     "寝ているかもしれません"
+    ],
+    "en": "She might already be asleep. Let us phone tomorrow instead.",
+    "why": "寝ている plus かもしれません expresses a present possibility; the past and malformed endings cannot follow 寝ている here."
    }
   ],
   "hou-ga-ii": [
@@ -5697,6 +7137,54 @@
     ],
     "en": "Sorry, I can't go today.",
     "why": "The plain negative potential 行けない is the casual form of 行けません."
+   },
+   {
+    "s": "ねえ、今日の宿題、もう終わっ___？",
+    "a": "た",
+    "o": [
+     "た",
+     "ます",
+     "べ",
+     "ま"
+    ],
+    "en": "Hey, have you finished today's homework already?",
+    "why": "Casual speech uses the plain past form 終わった, so た completes the verb; だ, る and す cannot attach to the stem 終わっ."
+   },
+   {
+    "s": "明日は早く起きるから、今日は早く寝___よ。",
+    "a": "る",
+    "o": [
+     "ました",
+     "る",
+     "み",
+     "ます"
+    ],
+    "en": "I have to get up early tomorrow, so I will go to bed early today.",
+    "why": "In casual speech the plain dictionary form 寝る is used before よ; れ, ら and り leave the verb unfinished and ungrammatical here."
+   },
+   {
+    "s": "この店のパン、安かっ___よ。",
+    "a": "た",
+    "o": [
+     "ます",
+     "った",
+     "た",
+     "ました"
+    ],
+    "en": "The bread at this shop was cheap, you know.",
+    "why": "The plain past of an i-adjective ends in かった, giving 安かった; だ, て and い do not form a past adjective after 安かっ."
+   },
+   {
+    "s": "今日は雨が降ら___よ。傘はいらないよ。",
+    "a": "ない",
+    "o": [
+     "ます",
+     "ないだ",
+     "なく",
+     "ない"
+    ],
+    "en": "It will not rain today, so you do not need an umbrella.",
+    "why": "The plain negative 降らない fits casual speech; ます, した and たい cannot follow the negative stem 降ら."
    }
   ],
   "to-omou": [
@@ -5919,6 +7407,54 @@
     ],
     "en": "My goal this year is to read 100 books.",
     "why": "本を百冊読むこと nominalizes the action of reading one hundred books as a goal before です."
+   },
+   {
+    "s": "私の一番の楽しみは、休みの日に庭で野菜を育てる___です。",
+    "a": "こと",
+    "o": [
+     "こと",
+     "もの",
+     "ところ",
+     "ほど"
+    ],
+    "en": "My greatest pleasure is growing vegetables in the garden on my days off.",
+    "why": "こと turns the verb phrase 育てる into a noun naming the activity; もの, ところ and はず cannot serve as the noun after 楽しみは in this pattern."
+   },
+   {
+    "s": "健康のために、毎日日記を書く___しました。",
+    "a": "ことに",
+    "o": [
+     "もの",
+     "ことに",
+     "ほど",
+     "ところ"
+    ],
+    "en": "For my health, I decided to write in a diary every day.",
+    "why": "The decision pattern is dictionary form plus ことにする; ものにする, ところにする and はずにする do not express a decision."
+   },
+   {
+    "s": "彼が引っ越した___を、昨日友達から聞きました。",
+    "a": "こと",
+    "o": [
+     "もの",
+     "ところ",
+     "こと",
+     "ほど"
+    ],
+    "en": "I heard from a friend yesterday that he had moved house.",
+    "why": "こと nominalizes the clause 引っ越した so it can take を as the thing heard; もの, はず and ため cannot be the object in this meaning."
+   },
+   {
+    "s": "毎朝歩く___、もう三か月続けています。",
+    "a": "ことを",
+    "o": [
+     "もの",
+     "ほど",
+     "ところ",
+     "ことを"
+    ],
+    "en": "I have kept up walking every morning for three months now.",
+    "why": "こと makes 歩く into a noun phrase that can be the object of 続ける; the other nouns cannot name the continued activity here."
    }
   ],
   "no-nominalizer": [
@@ -6067,6 +7603,54 @@
     ],
     "en": "The shop I always go to is in front of the station.",
     "why": "店 is the noun that 私がいつも行く modifies."
+   },
+   {
+    "s": "先週図書館で借り___本を、今日返します。",
+    "a": "た",
+    "o": [
+     "た",
+     "ます",
+     "て",
+     "行く"
+    ],
+    "en": "I will return the book I borrowed from the library last week today.",
+    "why": "A clause modifying a noun uses the plain form, so 借りた本 is correct; polite ました and ます and the te-form て cannot modify 本."
+   },
+   {
+    "s": "兄___作ったカレーは、少し辛かったです。",
+    "a": "が",
+    "o": [
+     "毎日",
+     "が",
+     "て",
+     "とても"
+    ],
+    "en": "The curry my older brother made was a little spicy.",
+    "why": "The subject inside a noun-modifying clause is marked with が, as in 兄が作った; は cannot mark the subject inside the clause, and で and へ give no subject."
+   },
+   {
+    "s": "背が高___学生が、教室の後ろに座っています。",
+    "a": "い",
+    "o": [
+     "ます",
+     "たです",
+     "い",
+     "いつも"
+    ],
+    "en": "A tall student is sitting at the back of the classroom.",
+    "why": "An i-adjective modifies a noun in its plain form 高い; the adverbial く and the noun forms さ and み cannot modify 学生."
+   },
+   {
+    "s": "有名___歌手のコンサートへ、来月行きます。",
+    "a": "な",
+    "o": [
+     "行く",
+     "ます",
+     "九時",
+     "な"
+    ],
+    "en": "I am going to a famous singer's concert next month.",
+    "why": "A na-adjective takes な before a noun, as in 有名な歌手; の, だ and に cannot link 有名 to 歌手."
    }
   ],
   "adj-ku-naru": [
@@ -6289,6 +7873,54 @@
     ],
     "en": "There is more rain this year than last year.",
     "why": "より marks last year as the base of comparison."
+   },
+   {
+    "s": "この部屋はあの部屋___明るいです。",
+    "a": "より",
+    "o": [
+     "より",
+     "から",
+     "まで",
+     "へ"
+    ],
+    "en": "This room is brighter than that room.",
+    "why": "より marks the standard of comparison, meaning 'than'; から, まで and へ cannot introduce the thing compared against."
+   },
+   {
+    "s": "猫と犬と、どちら___好きですか。",
+    "a": "が",
+    "o": [
+     "を",
+     "が",
+     "に",
+     "へ"
+    ],
+    "en": "Which do you like better, cats or dogs?",
+    "why": "In the question AとBとどちらが, the question word どちら takes が; は, を and に do not fit this comparison pattern."
+   },
+   {
+    "s": "歩くより、自転車のほう___速いです。",
+    "a": "が",
+    "o": [
+     "を",
+     "に",
+     "が",
+     "へ"
+    ],
+    "en": "A bicycle is faster than walking.",
+    "why": "The chosen side in のほうが is the subject and takes が; を, に and へ cannot mark the subject of 速いです."
+   },
+   {
+    "s": "私はコーヒーより、紅茶のほう___よく飲みます。",
+    "a": "を",
+    "o": [
+     "に",
+     "で",
+     "まで",
+     "を"
+    ],
+    "en": "I drink tea more often than coffee.",
+    "why": "紅茶のほう is the object of 飲みます, so it takes を; が would make it a subject, and に and で do not mark the object."
    }
   ],
   "compare-ichiban": [
@@ -6437,6 +8069,54 @@
     ],
     "en": "The book looks about to fall. Careful.",
     "why": "落ちそう uses the adjective or verb stem plus そう to express the visual impression that the book seems about to fall."
+   },
+   {
+    "s": "子どもが今にも泣き___です。",
+    "a": "そう",
+    "o": [
+     "そう",
+     "らしい",
+     "よう",
+     "ように"
+    ],
+    "en": "The child looks as if he is about to cry.",
+    "why": "The verb stem 泣き plus そうです shows something is about to happen; らしい, みたい and はず cannot attach to the stem this way."
+   },
+   {
+    "s": "このスープは熱___。気をつけてください。",
+    "a": "そうです",
+    "o": [
+     "そうな",
+     "そうです",
+     "よう",
+     "ように"
+    ],
+    "en": "This soup looks hot, so please be careful.",
+    "why": "An i-adjective drops its final い before そうです, giving 熱そう; さそう, くそう and みそう are not valid adjective stems."
+   },
+   {
+    "s": "彼女は新しい仕事で忙し___です。",
+    "a": "そう",
+    "o": [
+     "よう",
+     "らしい",
+     "そう",
+     "ように"
+    ],
+    "en": "She looks busy with her new job.",
+    "why": "忙しい loses its final い to form 忙しそうです, describing appearance; くそう, さそう and みそう cannot follow the adjective stem."
+   },
+   {
+    "s": "この仕事は大変___。時間がかかりそうです。",
+    "a": "そうです",
+    "o": [
+     "らしく",
+     "そうな",
+     "よう",
+     "そうです"
+    ],
+    "en": "This job looks tough and seems likely to take time.",
+    "why": "A na-adjective stem takes そうです directly, as in 大変そうです; なそう, にそう and でそう are ungrammatical combinations."
    }
   ],
   "sugiru": [
@@ -6807,6 +8487,54 @@
     ],
     "en": "My brother ate all the cake. None is left.",
     "why": "てしまいました shows the action was completed entirely."
+   },
+   {
+    "s": "大切な写真をうっかり消して___。",
+    "a": "しまいました",
+    "o": [
+     "しまいました",
+     "ていきました",
+     "てみました",
+     "たしまいました"
+    ],
+    "en": "I accidentally deleted an important photo, unfortunately.",
+    "why": "てしまう expresses regret over an accidental result, matching うっかり; ておく and てみる imply intention, and てある describes a prepared state."
+   },
+   {
+    "s": "この小説は面白くて、昨日全部読ん___しまいました。",
+    "a": "で",
+    "o": [
+     "ていきました",
+     "で",
+     "てみました",
+     "でありました"
+    ],
+    "en": "This novel was so interesting that I read all of it yesterday.",
+    "why": "読む has the te-form 読んで, which しまう follows; 読んて, 読んだ and 読んた cannot precede しまいました."
+   },
+   {
+    "s": "寝坊して、会議に遅れて___。",
+    "a": "しまいました",
+    "o": [
+     "でおきる",
+     "てあげました",
+     "しまいました",
+     "たしまいました"
+    ],
+    "en": "I overslept and ended up late for the meeting.",
+    "why": "てしまう marks the regrettable outcome of being late; ておく, てみる and てある describe preparation, trying, or a resulting state instead."
+   },
+   {
+    "s": "私の分まで、弟がケーキを全部食べ___しまいました。もう残っていません。",
+    "a": "て",
+    "o": [
+     "ていきました",
+     "たしまいました",
+     "てください",
+     "て"
+    ],
+    "en": "My younger brother ate all the cake, including my share, and none is left.",
+    "why": "食べる has the te-form 食べて before しまう; 食べて is the only form that can connect to しまいました here."
    }
   ],
   "te-oku": [
@@ -7029,6 +8757,54 @@
     ],
     "en": "When winter comes, this mountain turns white with snow.",
     "why": "冬になると expresses a predictable consequence: the mountain turning white with snow."
+   },
+   {
+    "s": "この薬を飲む___、眠くなります。",
+    "a": "と",
+    "o": [
+     "と",
+     "ば",
+     "ながら",
+     "たら"
+    ],
+    "en": "When you take this medicine, you become sleepy.",
+    "why": "と after the dictionary form states a natural, automatic result; ば, のに and ても cannot attach to 飲む in this pattern."
+   },
+   {
+    "s": "春に___と、庭の花が咲きます。",
+    "a": "なる",
+    "o": [
+     "たら",
+     "なる",
+     "ながら",
+     "ば"
+    ],
+    "en": "When spring comes, the flowers in the garden bloom.",
+    "why": "The conditional と follows the plain dictionary form なる; polite なります, past なった and te-form なって cannot precede と here."
+   },
+   {
+    "s": "左へ曲がる___、郵便局があります。",
+    "a": "と",
+    "o": [
+     "ば",
+     "ながら",
+     "と",
+     "たら"
+    ],
+    "en": "Turn left and you will find the post office.",
+    "why": "と is used for directions and the result you naturally find; ば, のに and ても do not attach to 曲がる to give directions."
+   },
+   {
+    "s": "この道をまっすぐ___と、駅に出ます。",
+    "a": "行く",
+    "o": [
+     "ながら",
+     "たら",
+     "ば",
+     "行く"
+    ],
+    "en": "Go straight along this road and you will come out at the station.",
+    "why": "Dictionary form 行く plus と gives the direction pattern; 行きます, 行った and 行って cannot come before conditional と."
    }
   ],
   "ba-conditional-basic": [
@@ -7177,6 +8953,54 @@
     ],
     "en": "This machine has been repaired, so you can use it now.",
     "why": "使えます is the polite potential form expressing being able to use a repaired device."
+   },
+   {
+    "s": "彼女は中国語が話___ます。",
+    "a": "せ",
+    "o": [
+     "せ",
+     "ました",
+     "です",
+     "ましょう"
+    ],
+    "en": "She can speak Chinese.",
+    "why": "The potential of 話す is 話せる, so 話せます follows the object marked with が; 話します would need を, and 話さます and 話すます are not forms."
+   },
+   {
+    "s": "この漢字は難しくて、私には読め___。",
+    "a": "ません",
+    "o": [
+     "ます",
+     "ません",
+     "ました",
+     "ましょう"
+    ],
+    "en": "This kanji is difficult, and I cannot read it.",
+    "why": "The negative potential 読めません matches the difficulty stated; 読めます and 読めました claim ability, and 読めましょう is not a valid form."
+   },
+   {
+    "s": "私は納豆が___ません。においが苦手です。",
+    "a": "食べられ",
+    "o": [
+     "ましょう",
+     "ました",
+     "食べられ",
+     "です"
+    ],
+    "en": "I cannot eat natto because I dislike the smell.",
+    "why": "The ichidan potential is 食べられる, giving 食べられません; 食べるません and 食べますません are malformed, and 食べさせません is causative, not potential."
+   },
+   {
+    "s": "彼は一人で料理が___ます。",
+    "a": "でき",
+    "o": [
+     "ました",
+     "ましょう",
+     "です",
+     "でき"
+    ],
+    "en": "He can cook on his own.",
+    "why": "する has the potential form できる, so できます is used; するます and します cannot follow が here, and させます is causative."
    }
   ],
   "volitional-basic": [
@@ -7399,6 +9223,54 @@
     ],
     "en": "Would you like another cup of tea?",
     "why": "杯 counts cups of tea."
+   },
+   {
+    "s": "図書館で本を三___借りました。",
+    "a": "冊",
+    "o": [
+     "冊",
+     "回",
+     "台",
+     "杯"
+    ],
+    "en": "I borrowed three books from the library.",
+    "why": "冊 counts bound books and magazines; 回 counts occasions, 台 counts machines, and 杯 counts cups or glasses."
+   },
+   {
+    "s": "テーブルの上にコーヒーが二___あります。",
+    "a": "杯",
+    "o": [
+     "冊",
+     "杯",
+     "台",
+     "回"
+    ],
+    "en": "There are two cups of coffee on the table.",
+    "why": "杯 counts cups of a drink; 冊 is for books, 台 for machines, and 回 for the number of times something happens."
+   },
+   {
+    "s": "駐車場にバスが四___止まっています。",
+    "a": "台",
+    "o": [
+     "冊",
+     "杯",
+     "台",
+     "回"
+    ],
+    "en": "Four buses are parked in the car park.",
+    "why": "台 counts vehicles and machines such as buses; 冊, 杯 and 回 count books, cups and occasions instead."
+   },
+   {
+    "s": "彼はこの映画を三___見ました。",
+    "a": "回",
+    "o": [
+     "冊",
+     "台",
+     "杯",
+     "回"
+    ],
+    "en": "He has seen this film three times.",
+    "why": "回 counts how many times an action happens; 冊, 台 and 杯 are counters for books, machines and cups, not viewings."
    }
   ],
   "duration-kan": [
@@ -7547,6 +9419,54 @@
     ],
     "en": "There are only two male students in this class.",
     "why": "しか must be followed by a negative such as いません."
+   },
+   {
+    "s": "今日の会議には三人___参加しませんでした。ほかの人はみんな欠席でした。",
+    "a": "しか",
+    "o": [
+     "しか",
+     "まで",
+     "へ",
+     "を"
+    ],
+    "en": "Only three people attended today's meeting and everyone else was absent.",
+    "why": "しか must pair with a negative verb to mean 'only', as in 三人しか参加しませんでした; まで, から and へ cannot express this limitation."
+   },
+   {
+    "s": "私は朝ご飯にパン___食べます。ほかの物は食べません。",
+    "a": "だけ",
+    "o": [
+     "しか",
+     "だけ",
+     "へ",
+     "ずつ"
+    ],
+    "en": "I eat only bread for breakfast and nothing else.",
+    "why": "だけ with an affirmative verb means 'only'; しか would require a negative verb, and へ and で cannot limit the food eaten."
+   },
+   {
+    "s": "彼は日本語___話せません。ほかの言葉は分かりません。",
+    "a": "しか",
+    "o": [
+     "まで",
+     "へ",
+     "しか",
+     "ずつ"
+    ],
+    "en": "He can speak only Japanese and understands no other language.",
+    "why": "しか plus the negative potential 話せません means Japanese is the only language he can speak; まで, から and へ do not form this pattern."
+   },
+   {
+    "s": "休みの日は、家で本を読む___です。外出はしません。",
+    "a": "だけ",
+    "o": [
+     "しか",
+     "まで",
+     "へ",
+     "だけ"
+    ],
+    "en": "On my days off I just read books at home and do not go out.",
+    "why": "Dictionary form plus だけです means 'just do that and nothing else'; しかです is ungrammatical, and まで and へ cannot close the sentence this way."
    }
   ],
   "demo-particle": [
@@ -7695,6 +9615,54 @@
     ],
     "en": "Don't you know? That person is a famous singer.",
     "why": "よ asserts information the listener lacks."
+   },
+   {
+    "s": "二人で夕日を見ながら言いました。「きれいな夕日です___。」",
+    "a": "ね",
+    "o": [
+     "ね",
+     "を",
+     "に",
+     "へ"
+    ],
+    "en": "Watching the sunset together, she said, 'What a beautiful sunset, isn't it?'",
+    "why": "ね invites the listener to share a feeling both can see; よ would present it as new information, and を and が cannot end the sentence."
+   },
+   {
+    "s": "「あの店は日曜日が休みです___。知らないでしょう？」",
+    "a": "よ",
+    "o": [
+     "を",
+     "よ",
+     "へ",
+     "に"
+    ],
+    "en": "'That shop is closed on Sundays, you know. You did not know, did you?'",
+    "why": "よ passes on information the listener does not yet know; ね would assume shared knowledge, and を and が are not sentence-final particles."
+   },
+   {
+    "s": "「危ないです___。車が来ています。」",
+    "a": "よ",
+    "o": [
+     "を",
+     "に",
+     "よ",
+     "で"
+    ],
+    "en": "'Watch out! A car is coming.'",
+    "why": "よ gives a warning or new information to the listener; ね seeks agreement instead of warning, and を and に cannot end the sentence."
+   },
+   {
+    "s": "「この歌、懐かしいです___。」「本当に、子どものころを思い出します。」",
+    "a": "ね",
+    "o": [
+     "を",
+     "に",
+     "で",
+     "ね"
+    ],
+    "en": "'This song brings back memories, doesn't it?' 'It really does; it reminds me of my childhood.'",
+    "why": "ね asks for agreement about a shared feeling, which the reply gives; よ would merely inform, and を and に cannot close the sentence."
    }
   ],
   "kedo-soften": [
@@ -7917,6 +9885,54 @@
     ],
     "en": "Did you go somewhere during summer vacation?",
     "why": "どこか combines a question word with か to refer indefinitely to somewhere visited during summer vacation."
+   },
+   {
+    "s": "おなかがすきました。___食べましょうか。",
+    "a": "何か",
+    "o": [
+     "何か",
+     "何も",
+     "どこか",
+     "誰も"
+    ],
+    "en": "I am hungry. Shall we eat something?",
+    "why": "何か means 'something' in questions and offers; 何も needs a negative verb, 誰か means someone, and どこか means somewhere."
+   },
+   {
+    "s": "人の声がします。玄関に___来たようです。",
+    "a": "誰か",
+    "o": [
+     "何も",
+     "誰か",
+     "どこか",
+     "誰も"
+    ],
+    "en": "I can hear a voice; it seems someone has come to the front door.",
+    "why": "誰か means 'someone' and fits the voice at the door; 何も and 誰も require negative verbs, and どこか means somewhere."
+   },
+   {
+    "s": "週末、___へ出かけたいです。",
+    "a": "どこか",
+    "o": [
+     "何か",
+     "どこも",
+     "どこか",
+     "どこにも"
+    ],
+    "en": "I want to go out somewhere this weekend.",
+    "why": "どこかへ means 'to somewhere'; 何か and 誰か cannot take へ as a destination, and どこも needs a negative verb."
+   },
+   {
+    "s": "困ったときは、___に相談してください。",
+    "a": "誰か",
+    "o": [
+     "何か",
+     "どこか",
+     "誰も",
+     "誰か"
+    ],
+    "en": "When you are in trouble, please talk to someone about it.",
+    "why": "誰かに相談する means to consult someone; 何か and どこか cannot be the person consulted, and 誰も requires a negative verb."
    }
   ],
   "nani-mo": [
@@ -8065,6 +10081,54 @@
     ],
     "en": "It's a holiday, so the bank should be closed.",
     "why": "Noun plus の plus はず states a logical expectation."
+   },
+   {
+    "s": "彼は学生___はずです。制服を着ています。",
+    "a": "の",
+    "o": [
+     "の",
+     "つもり",
+     "ほど",
+     "より"
+    ],
+    "en": "He should be a student, since he is wearing a uniform.",
+    "why": "A noun takes の before はず, as in 学生のはず; 学生なはず, 学生だはず and 学生にはず are all ungrammatical."
+   },
+   {
+    "s": "この部屋は静か___はずです。窓が二重になっています。",
+    "a": "な",
+    "o": [
+     "まで",
+     "な",
+     "つもり",
+     "くせ"
+    ],
+    "en": "This room should be quiet because the windows are double-glazed.",
+    "why": "A na-adjective takes な before はず, as in 静かなはず; の, だ and に cannot link 静か to はず."
+   },
+   {
+    "s": "彼女はもう家に帰った___です。六時に会社を出ました。",
+    "a": "はず",
+    "o": [
+     "ため",
+     "つもり",
+     "はず",
+     "まで"
+    ],
+    "en": "She should already be home, since she left the office at six.",
+    "why": "Plain past 帰った plus はずです expresses a confident expectation; はずだです, はずなです and はずにです are malformed endings."
+   },
+   {
+    "s": "彼はうそをつく___がありません。とても正直な人です。",
+    "a": "はず",
+    "o": [
+     "ところ",
+     "ため",
+     "より",
+     "はず"
+    ],
+    "en": "There is no way he would tell a lie; he is a very honest person.",
+    "why": "はずがない means something cannot possibly be true; ものがありません, ところがありません and ためがありません do not form this expression."
    }
   ],
   "koto-ni-naru-a2": [
@@ -8287,6 +10351,54 @@
     ],
     "en": "My bicycle was stolen by a thief and I was really troubled.",
     "why": "The passive of 盗む is 盗まれる, in て-form."
+   },
+   {
+    "s": "私は電車で知らない人に足を踏ま___、痛かったです。",
+    "a": "れて",
+    "o": [
+     "れて",
+     "かせて",
+     "来れば",
+     "えば"
+    ],
+    "en": "A stranger stepped on my foot on the train and it hurt.",
+    "why": "The indirect passive 踏まれて shows the speaker suffered the action; 踏ませて is causative, and 踏まれる and 踏まれた cannot connect to the next clause."
+   },
+   {
+    "s": "忙しいときに友達に___、仕事が進みませんでした。",
+    "a": "来られて",
+    "o": [
+     "って",
+     "来られて",
+     "来ない",
+     "らせて"
+    ],
+    "en": "A friend came over when I was busy, so my work did not get done.",
+    "why": "来られて is the suffering passive for an unwelcome visit; 来て cannot follow に here, and てもらって and てあげて describe favours, not trouble."
+   },
+   {
+    "s": "私は先生に名前を間違え___、少し恥ずかしかったです。",
+    "a": "られて",
+    "o": [
+     "んで",
+     "んだら",
+     "られて",
+     "いて"
+    ],
+    "en": "My teacher got my name wrong and I felt a little embarrassed.",
+    "why": "間違えられて is the passive showing the speaker was adversely affected; 間違えて, 間違えさせて and 間違えてもらって do not express being troubled."
+   },
+   {
+    "s": "夜中に犬にほえ___、目が覚めてしまいました。",
+    "a": "られて",
+    "o": [
+     "来させ",
+     "らせて",
+     "んだら",
+     "られて"
+    ],
+    "en": "A dog barked in the night and woke me up, unfortunately.",
+    "why": "ほえられて is the suffering passive used when an animal's action troubles the speaker; the causative and favour forms do not fit the unwelcome result."
    }
   ],
   "passive-neutral": [
@@ -8435,6 +10547,54 @@
     ],
     "en": "A little while ago my mother had my sister clean the room.",
     "why": "さっき needs the past causative させました."
+   },
+   {
+    "s": "昨日、先生は学生に漢字を何度も書か___。",
+    "a": "せました",
+    "o": [
+     "せました",
+     "せます",
+     "せません",
+     "せましょう"
+    ],
+    "en": "Yesterday the teacher made the students write the kanji many times.",
+    "why": "The causative of 書く is 書かせる, and 昨日 requires the past 書かせました; the present, negative and volitional forms clash with the past time."
+   },
+   {
+    "s": "健康のために、母は子どもに野菜を食べ___ました。",
+    "a": "させ",
+    "o": [
+     "せません",
+     "させ",
+     "させます",
+     "せましょう"
+    ],
+    "en": "For his health, the mother made her child eat vegetables.",
+    "why": "The ichidan causative is 食べさせる, so させ completes it; 食べせました is a common error, 食べられました is passive, and 食べたました is malformed."
+   },
+   {
+    "s": "部長は新しい社員に報告書を作成___ました。",
+    "a": "させ",
+    "o": [
+     "させましょう",
+     "させません",
+     "させ",
+     "させます"
+    ],
+    "en": "The manager had the new employee prepare the report.",
+    "why": "する forms the causative させる, as in 作成させました; 作成せました and 作成られました are not valid forms, and 作成たました is malformed."
+   },
+   {
+    "s": "授業で、先生は学生に物語を読ま___ました。",
+    "a": "せ",
+    "o": [
+     "させましょう",
+     "せます",
+     "せましょう",
+     "せ"
+    ],
+    "en": "In class, the teacher had the students read the story aloud.",
+    "why": "The godan causative of 読む is 読ませる, so せ is correct; 読まさせる doubles the causative, 読まれました is passive, and 読またました is malformed."
    }
   ],
   "causative-permission": [
@@ -8657,6 +10817,54 @@
     ],
     "en": "Please let me use the restroom.",
     "why": "使わせてください uses the causative て-form to express asking permission to use the restroom."
+   },
+   {
+    "s": "私にその荷物を持た___ください。",
+    "a": "せて",
+    "o": [
+     "せて",
+     "れて",
+     "させて",
+     "って"
+    ],
+    "en": "Please let me carry that luggage.",
+    "why": "The causative te-form 持たせて plus ください asks permission to do something; 持たれて is passive, 持たせ is unfinished, and 持たさせて doubles the causative."
+   },
+   {
+    "s": "この資料をコピーさ___いただけませんか。",
+    "a": "せて",
+    "o": [
+     "れて",
+     "せて",
+     "させて",
+     "れば"
+    ],
+    "en": "Could I please make a copy of this document?",
+    "why": "する becomes させて in the causative, giving コピーさせていただけませんか; コピーされて is passive, コピーささせて doubles the ending, and コピーさせ is unfinished."
+   },
+   {
+    "s": "今日は体調が悪いので、早く帰ら___もらえませんか。",
+    "a": "せて",
+    "o": [
+     "れて",
+     "させて",
+     "せて",
+     "れば"
+    ],
+    "en": "I am not feeling well today, so could I please go home early?",
+    "why": "帰らせる is the causative of 帰る, and its te-form 帰らせて asks for permission; 帰られて is passive, 帰らさせて is a double causative, and 帰らせ is unfinished."
+   },
+   {
+    "s": "この問題を私に考え___ください。",
+    "a": "させて",
+    "o": [
+     "られて",
+     "って",
+     "れて",
+     "させて"
+    ],
+    "en": "Please let me think about this problem.",
+    "why": "The ichidan causative is 考えさせる, so 考えさせてください is correct; 考えせて and 考えられて are wrong forms, and 考えさせください is unfinished."
    }
   ],
   "ba-conditional-forms": [
@@ -8805,6 +11013,54 @@
     ],
     "en": "When I finished my coffee, I found a picture at the bottom of the cup.",
     "why": "飲んだら uses the voiced past conditional to introduce a discovery after drinking the coffee."
+   },
+   {
+    "s": "玄関のドアを___、猫が座っていました。",
+    "a": "開けたら",
+    "o": [
+     "開けたら",
+     "ても",
+     "ては",
+     "るとき"
+    ],
+    "en": "When I opened the front door, a cat was sitting there.",
+    "why": "Past form plus たら introduces a past discovery; 開ければ and 開けるなら set up conditions, and 開けると cannot be followed by a past discovery."
+   },
+   {
+    "s": "駅に___、友達が待っていました。",
+    "a": "着いたら",
+    "o": [
+     "ても",
+     "着いたら",
+     "でも",
+     "ので"
+    ],
+    "en": "When I arrived at the station, my friend was waiting for me.",
+    "why": "着いたら marks the moment of arrival and the scene found then; 着いければ is malformed, and 着くなら and 着くと cannot precede this past result."
+   },
+   {
+    "s": "引き出しを開け___、古い写真が出てきました。",
+    "a": "たら",
+    "o": [
+     "れば",
+     "るなら",
+     "たら",
+     "ので"
+    ],
+    "en": "When I opened the drawer, an old photograph turned up.",
+    "why": "開けたら presents what was discovered on opening the drawer; 開ければ and 開けるなら are hypothetical, and 開けると does not fit a one-time past discovery."
+   },
+   {
+    "s": "家に帰っ___、弟が料理を作っていました。",
+    "a": "たら",
+    "o": [
+     "ては",
+     "れば",
+     "るとき",
+     "たら"
+    ],
+    "en": "When I got home, my younger brother was cooking.",
+    "why": "帰ったら introduces the scene discovered on arriving home; 帰っければ is malformed, and 帰るなら and 帰ると cannot lead into this past discovery."
    }
   ],
   "nara-conditional": [
@@ -9027,6 +11283,54 @@
     ],
     "en": "When I was a student, I had a part-time job.",
     "why": "Noun plus の plus とき gives the time period."
+   },
+   {
+    "s": "学生___とき、よく図書館で勉強しました。",
+    "a": "の",
+    "o": [
+     "の",
+     "ほど",
+     "あいだ",
+     "はず"
+    ],
+    "en": "When I was a student, I often studied in the library.",
+    "why": "A noun takes の before とき, as in 学生のとき; 学生なとき, 学生だとき and 学生にとき are ungrammatical."
+   },
+   {
+    "s": "暇___とき、近くの公園を散歩します。",
+    "a": "な",
+    "o": [
+     "まま",
+     "な",
+     "はず",
+     "ほど"
+    ],
+    "en": "When I am free, I take a walk in the nearby park.",
+    "why": "A na-adjective takes な before とき, as in 暇なとき; 暇のとき, 暇だとき and 暇にとき cannot link the adjective to とき."
+   },
+   {
+    "s": "旅行に行く___、いつも地図を持って行きます。",
+    "a": "とき",
+    "o": [
+     "ほど",
+     "はず",
+     "とき",
+     "ばかり"
+    ],
+    "en": "When I go on a trip, I always take a map with me.",
+    "why": "Dictionary form plus とき means 'when' for a regular habit; 行くほど, 行くよう and 行くはず cannot introduce the occasion this way."
+   },
+   {
+    "s": "雨が降った___、道がぬれています。",
+    "a": "とき",
+    "o": [
+     "ほど",
+     "はず",
+     "ばかり",
+     "とき"
+    ],
+    "en": "When it has rained, the roads are wet.",
+    "why": "Past form plus とき refers to the time after rain has fallen; 降ったほど, 降ったよう and 降ったはず do not form a time clause."
    }
   ],
   "aida-clause": [
@@ -9175,6 +11479,54 @@
     ],
     "en": "For birthdays I give things like flowers or sweets.",
     "why": "とか is repeated or paired to list examples."
+   },
+   {
+    "s": "休みの日は、散歩___読書とかをします。",
+    "a": "とか",
+    "o": [
+     "とか",
+     "へ",
+     "しか",
+     "まで"
+    ],
+    "en": "On my days off I do things like taking walks and reading.",
+    "why": "とか after each example, as in 散歩とか読書とか, lists activities loosely; へ, で and から cannot list examples this way."
+   },
+   {
+    "s": "机の上に、ペンやノート___があります。",
+    "a": "など",
+    "o": [
+     "へ",
+     "など",
+     "しか",
+     "だけ"
+    ],
+    "en": "There are pens, notebooks and so on on the desk.",
+    "why": "や lists examples and など closes the list meaning 'and so on'; と, も and へ cannot follow ノート to complete the list."
+   },
+   {
+    "s": "朝ご飯には、パン___卵とかを食べます。",
+    "a": "とか",
+    "o": [
+     "へ",
+     "ほど",
+     "とか",
+     "だけ"
+    ],
+    "en": "For breakfast I eat things like bread and eggs.",
+    "why": "パンとか卵とか gives loose examples of breakfast food; へ, で and から cannot connect the two examples."
+   },
+   {
+    "s": "冷蔵庫に、野菜や果物___が入っています。",
+    "a": "など",
+    "o": [
+     "へ",
+     "しか",
+     "ほど",
+     "など"
+    ],
+    "en": "There are vegetables, fruit and other things in the fridge.",
+    "why": "野菜や果物など lists examples with や and closes with など; と, も and へ cannot complete this example list before が."
    }
   ],
   "youni-purpose": [
@@ -9397,6 +11749,54 @@
     ],
     "en": "Because of a power outage, the elevator stopped.",
     "why": "停電のため gives a formal reason for the elevator stopping. ので would need 停電なので after a noun; the other options show no cause."
+   },
+   {
+    "s": "台風___ため、飛行機が遅れています。",
+    "a": "の",
+    "o": [
+     "の",
+     "うち",
+     "ばかり",
+     "ほど"
+    ],
+    "en": "The flight is delayed because of the typhoon.",
+    "why": "A noun takes の before ため for a formal reason, as in 台風のため; 台風なため, 台風だため and 台風にため are ungrammatical."
+   },
+   {
+    "s": "熱がある___、今日は学校を休みます。",
+    "a": "ため",
+    "o": [
+     "ほど",
+     "ため",
+     "ばかり",
+     "ので"
+    ],
+    "en": "Because I have a fever, I will stay home from school today.",
+    "why": "Plain form plus ため gives a formal reason; 熱があるほど, 熱があるよう and 熱があるはず cannot state the cause of resting."
+   },
+   {
+    "s": "道路が混んでいた___、約束に遅れました。",
+    "a": "ため",
+    "o": [
+     "ほど",
+     "ので",
+     "ため",
+     "ばかり"
+    ],
+    "en": "Because the roads were crowded, I was late for my appointment.",
+    "why": "Past plain form plus ため states the reason for being late; 混んでいたほど, よう and はず do not express a cause here."
+   },
+   {
+    "s": "地震の___、建物が揺れました。",
+    "a": "ため",
+    "o": [
+     "ほど",
+     "ばかり",
+     "うち",
+     "ため"
+    ],
+    "en": "Because of the earthquake, the building shook.",
+    "why": "Noun plus のため states a formal cause; 地震のほど, 地震のよう and 地震のはず cannot introduce the reason the building shook."
    }
   ],
   "you-da-resemble": [
@@ -9545,6 +11945,54 @@
     ],
     "en": "From what I hear, that teacher is very strict.",
     "why": "厳しいらしいです passes on what the speaker has heard. Before です the plain form らしい is needed; らしく, らしくて and らしさ are other forms."
+   },
+   {
+    "s": "彼は来月引っ越す___。友達から聞きました。",
+    "a": "らしいです",
+    "o": [
+     "らしいです",
+     "らしく",
+     "らしくて",
+     "らしさ"
+    ],
+    "en": "Apparently he is moving next month; I heard it from a friend.",
+    "why": "Plain form plus らしいです reports hearsay; 引っ越すらしくです, らしいだです and らしくてです are malformed endings."
+   },
+   {
+    "s": "田中さんは病気___です。昨日会社を休んだそうです。",
+    "a": "らしい",
+    "o": [
+     "らしくて",
+     "らしい",
+     "らしさ",
+     "らしく"
+    ],
+    "en": "Apparently Tanaka is ill; I hear he was absent from work yesterday.",
+    "why": "A noun takes らしい directly, as in 病気らしい; 病気ならしい, 病気だらしい and 病気のらしい are ungrammatical."
+   },
+   {
+    "s": "この町は冬、雪が多い___。",
+    "a": "らしいです",
+    "o": [
+     "らしさ",
+     "らしく",
+     "らしいです",
+     "らしくて"
+    ],
+    "en": "Apparently this town gets a lot of snow in winter.",
+    "why": "An i-adjective in plain form takes らしいです for hearsay; 多いらしくです, らしいだです and らしくてです cannot close the sentence."
+   },
+   {
+    "s": "彼女はピアノが上手___です。発表会で弾くそうです。",
+    "a": "らしい",
+    "o": [
+     "らしく",
+     "らしさ",
+     "らしくて",
+     "らしい"
+    ],
+    "en": "Apparently she is good at the piano and will play at the recital.",
+    "why": "A na-adjective stem takes らしい directly, as in 上手らしい; 上手ならしい, 上手だらしい and 上手のらしい are wrong combinations."
    }
   ],
   "sou-da-hearsay": [
@@ -9767,6 +12215,54 @@
     ],
     "en": "I want to be a good cook like my mother.",
     "why": "みたいな directly follows a noun and modifies the next noun."
+   },
+   {
+    "s": "彼女は鳥___歌います。",
+    "a": "みたいに",
+    "o": [
+     "みたいに",
+     "はず",
+     "そう",
+     "らしい"
+    ],
+    "en": "She sings like a bird.",
+    "why": "Noun plus みたいに describes the manner of an action; みたいなに, みたいでに and みたいのに are ungrammatical combinations."
+   },
+   {
+    "s": "兄___スポーツ選手になりたいです。",
+    "a": "みたいな",
+    "o": [
+     "はず",
+     "みたいな",
+     "そう",
+     "らしい"
+    ],
+    "en": "I want to become an athlete like my older brother.",
+    "why": "みたいな modifies the following noun スポーツ選手; みたいにな, みたいでな and みたいのな cannot link 兄 to the noun."
+   },
+   {
+    "s": "この部屋は冷蔵庫___寒いです。",
+    "a": "みたいに",
+    "o": [
+     "そう",
+     "はず",
+     "みたいに",
+     "らしい"
+    ],
+    "en": "This room is as cold as a refrigerator.",
+    "why": "みたいに modifies the adjective 寒い to give a comparison; みたいなに, みたいでに and みたいのに are not valid forms."
+   },
+   {
+    "s": "彼は子ども___です。いつも元気でよく笑います。",
+    "a": "みたい",
+    "o": [
+     "はず",
+     "らしい",
+     "そう",
+     "みたい"
+    ],
+    "en": "He is like a child, always cheerful and laughing a lot.",
+    "why": "みたいです closes a polite comparison sentence; みたいなです, みたいにです and みたいのです cannot end the sentence."
    }
   ],
   "hazu-wake": [
@@ -9915,6 +12411,54 @@
     ],
     "en": "Even though it is Sunday, I have to go to work.",
     "why": "日曜日なのに connects the noun 日曜日 with concessive のに, indicating work despite it being Sunday."
+   },
+   {
+    "s": "一生懸命練習した___、試合に負けてしまいました。",
+    "a": "のに",
+    "o": [
+     "のに",
+     "ので",
+     "から",
+     "ために"
+    ],
+    "en": "Although I practised hard, I lost the match.",
+    "why": "のに marks a result contrary to expectation after hard practice; ので and から would give a cause, and 練習したても is a malformed form."
+   },
+   {
+    "s": "春___のに、まだ雪が降っています。",
+    "a": "な",
+    "o": [
+     "から",
+     "な",
+     "ながら",
+     "ので"
+    ],
+    "en": "Even though it is spring, it is still snowing.",
+    "why": "A noun takes な before のに, as in 春なのに; 春ののに, 春だのに and 春にのに are ungrammatical."
+   },
+   {
+    "s": "高いお金を払った___、この時計はすぐ壊れました。",
+    "a": "のに",
+    "o": [
+     "ので",
+     "から",
+     "のに",
+     "ために"
+    ],
+    "en": "Even though I paid a lot of money, this watch broke soon after.",
+    "why": "のに contrasts the high price with the disappointing result; ので and から state causes, and 払ったても is not a valid form."
+   },
+   {
+    "s": "彼は日本に十年住んでいる___、漢字があまり読めません。",
+    "a": "のに",
+    "o": [
+     "ので",
+     "から",
+     "まま",
+     "のに"
+    ],
+    "en": "Although he has lived in Japan for ten years, he cannot read kanji very well.",
+    "why": "のに shows the surprising contrast with ten years in Japan; ので and から would make it a reason, and 住んでいるても is malformed."
    }
   ],
   "node-reason-written": [
@@ -10137,6 +12681,54 @@
     ],
     "en": "Although still a child, they expressed a very thoughtful opinion.",
     "why": "子どもながら introduces a contrast between the person’s young age and their thoughtful opinion."
+   },
+   {
+    "s": "残念___、その店はもう閉まっていました。",
+    "a": "ながら",
+    "o": [
+     "ながら",
+     "ように",
+     "ているながら",
+     "から"
+    ],
+    "en": "Unfortunately, that shop had already closed.",
+    "why": "残念ながら is a fixed expression meaning 'unfortunately'; 残念ながらて, ながらに and ながらで are not valid forms."
+   },
+   {
+    "s": "彼は答えを知ってい___、何も言いませんでした。",
+    "a": "ながら",
+    "o": [
+     "ていたながら",
+     "ながら",
+     "ていてながら",
+     "ほど"
+    ],
+    "en": "Although he knew the answer, he said nothing.",
+    "why": "知っていながら means 'although he knew' and contrasts with his silence; 知っていながらて, ながらに and ながらで cannot form this clause."
+   },
+   {
+    "s": "小さい___、この店は品物が豊富です。",
+    "a": "ながらも",
+    "o": [
+     "ていてながら",
+     "ていたながら",
+     "ながらも",
+     "から"
+    ],
+    "en": "Although this shop is small, it has a wide range of goods.",
+    "why": "An i-adjective plus ながらも concedes a point, as in 小さいながらも; ながらても, ながらにも and ながらでも are malformed."
+   },
+   {
+    "s": "学生___、彼女は会社を経営しています。",
+    "a": "ながら",
+    "o": [
+     "ほど",
+     "ているながら",
+     "から",
+     "ながら"
+    ],
+    "en": "Although she is a student, she runs a company.",
+    "why": "A noun plus ながら concedes one fact against another, as in 学生ながら; 学生ながらて, ながらに and ながらで are not valid combinations."
    }
   ],
   "te-iku-kuru": [
@@ -10285,6 +12877,54 @@
     ],
     "en": "The hotel is already booked, so it's fine.",
     "why": "Plain てある links to から to give the reason."
+   },
+   {
+    "s": "壁にポスターが貼___あります。",
+    "a": "って",
+    "o": [
+     "って",
+     "ていきます",
+     "てみます",
+     "ておきます"
+    ],
+    "en": "A poster has been put up on the wall.",
+    "why": "The te-form of 貼る is 貼って, and てある shows the resulting state; 貼て, 貼った and 貼る cannot precede あります."
+   },
+   {
+    "s": "テーブルの上に料理が並べ___あります。",
+    "a": "て",
+    "o": [
+     "ておきます",
+     "て",
+     "ていきます",
+     "ています"
+    ],
+    "en": "Dishes have been laid out on the table.",
+    "why": "並べてあります shows dishes arranged in advance and left ready; 並べたあります, 並べるあります and 並べないあります are malformed."
+   },
+   {
+    "s": "会議の資料はもう準備し___あります。",
+    "a": "て",
+    "o": [
+     "ておき",
+     "てしまいます",
+     "て",
+     "ておきます"
+    ],
+    "en": "The documents for the meeting have already been prepared.",
+    "why": "準備してあります means the documents were prepared beforehand and are ready; 準備したあります, 準備するあります and 準備しないあります are invalid."
+   },
+   {
+    "s": "玄関のドア___開けてあります。",
+    "a": "が",
+    "o": [
+     "ていきます",
+     "ています",
+     "てしまいます",
+     "が"
+    ],
+    "en": "The front door has been left open.",
+    "why": "With てある the thing left in a state takes が, as in ドアが開けてあります; に, へ and で cannot mark the door here."
    }
   ],
   "te-iru-completed": [
@@ -10507,6 +13147,54 @@
     ],
     "en": "I've only this moment arrived at the station.",
     "why": "Past form plus ところ plus たった今 shows something just finished."
+   },
+   {
+    "s": "たった今、仕事が終わっ___ところです。",
+    "a": "た",
+    "o": [
+     "た",
+     "まま",
+     "ばかり",
+     "はず"
+    ],
+    "en": "I have just finished work right now.",
+    "why": "Past form plus ところです means 'have just done', as in 終わったところ; 終わってところ, 終わる in this stem and 終わらないところ do not fit たった今."
+   },
+   {
+    "s": "まだ半分しか終わっていません。今、レポートを書い___ところです。",
+    "a": "ている",
+    "o": [
+     "つもり",
+     "ている",
+     "はず",
+     "まま"
+    ],
+    "en": "I am only halfway through and am in the middle of writing the report now.",
+    "why": "ているところです shows an action in progress; 書いたところ would mean just finished, and 書いるところ and 書いないところ are malformed."
+   },
+   {
+    "s": "これから映画が始まる___です。席に座ってください。",
+    "a": "ところ",
+    "o": [
+     "ほど",
+     "ばかり",
+     "ところ",
+     "はず"
+    ],
+    "en": "The film is about to start, so please take your seat.",
+    "why": "Dictionary form plus ところです means 'about to do'; 始まるほどです, 始まるためです and 始まるばかりです cannot express this moment."
+   },
+   {
+    "s": "たった今、雨が止ん___ところです。",
+    "a": "だ",
+    "o": [
+     "ほど",
+     "はず",
+     "ばかりに",
+     "だ"
+    ],
+    "en": "The rain has just stopped right now.",
+    "why": "The past form 止んだ plus ところです means the rain has just stopped; 止んでところ, 止んるところ and 止んないところ are not valid forms."
    }
   ],
   "ta-bakari-te-bakari": [
@@ -10655,6 +13343,54 @@
     ],
     "en": "I have a worry I cannot tell even my best friend.",
     "why": "にさえ marks the closest person as an extreme example."
+   },
+   {
+    "s": "子ども___知っている歌です。",
+    "a": "さえ",
+    "o": [
+     "さえ",
+     "ずつ",
+     "しか",
+     "ばかり"
+    ],
+    "en": "It is a song that even children know.",
+    "why": "さえ after a noun means 'even', stressing that children too know it; へ, から and で cannot add this emphasis."
+   },
+   {
+    "s": "忙しくて、昼ご飯を食べる時間___ありません。",
+    "a": "さえ",
+    "o": [
+     "しか",
+     "さえ",
+     "ほど",
+     "ずつ"
+    ],
+    "en": "I am so busy that I do not even have time to eat lunch.",
+    "why": "時間さえありません means 'not even time' with the negative verb; 時間へ, 時間から and 時間で cannot form this expression."
+   },
+   {
+    "s": "彼は自分の名前___書けません。",
+    "a": "さえも",
+    "o": [
+     "より",
+     "ずつ",
+     "さえも",
+     "ばかり"
+    ],
+    "en": "He cannot even write his own name.",
+    "why": "名前さえ書けません stresses that even his name is beyond him; 名前へ, 名前から and 名前で cannot mark the thing he cannot write."
+   },
+   {
+    "s": "家族___話せない秘密があります。",
+    "a": "にさえ",
+    "o": [
+     "より",
+     "ばかり",
+     "ずつ",
+     "にさえ"
+    ],
+    "en": "I have a secret that I cannot tell even my family.",
+    "why": "にさえ adds 'even' after the particle, as in 家族にさえ話せない; にへ, にから and にで are ungrammatical particle combinations."
    }
   ],
   "hodo-kurai": [
@@ -10877,6 +13613,54 @@
     ],
     "en": "I think it is people who learn from failure who can move closer to success.",
     "why": "失敗から学んだ人こそ uses こそ to single out and emphasize the people who learn from failure."
+   },
+   {
+    "s": "今度___、約束を守ります。",
+    "a": "こそ",
+    "o": [
+     "こそ",
+     "へ",
+     "と",
+     "ほど"
+    ],
+    "en": "This time, I will definitely keep my promise.",
+    "why": "こそ emphasises 今度 as the occasion that matters; 今度へ, 今度から and 今度で cannot give this emphasis before the verb."
+   },
+   {
+    "s": "「お世話になりました。」「こちら___、ありがとうございました。」",
+    "a": "こそ",
+    "o": [
+     "へ",
+     "こそ",
+     "を",
+     "ばかり"
+    ],
+    "en": "'Thank you for all your help.' 'It is I who should thank you.'",
+    "why": "こちらこそ is the set reply meaning 'the same to you'; こちらへ, こちらから and こちらで cannot form this expression."
+   },
+   {
+    "s": "努力する人___、夢をかなえられます。",
+    "a": "こそが",
+    "o": [
+     "と",
+     "ばかり",
+     "こそが",
+     "さえ"
+    ],
+    "en": "It is people who make an effort who can make their dreams come true.",
+    "why": "こそ singles out 努力する人 as exactly the people meant; 人へ, 人から and 人で cannot mark the subject with this emphasis."
+   },
+   {
+    "s": "今日___、部屋を掃除します。先週から延ばしていました。",
+    "a": "こそ",
+    "o": [
+     "へ",
+     "しか",
+     "ほど",
+     "こそ"
+    ],
+    "en": "Today, at last, I will clean my room; I have been putting it off since last week.",
+    "why": "今日こそ stresses today as the day it will finally happen; 今日へ, 今日から and 今日で do not express this determination."
    }
   ],
   "toshite": [
@@ -11025,6 +13809,54 @@
     ],
     "en": "I want to know more about this company.",
     "why": "について marks the topic of knowledge wanted."
+   },
+   {
+    "s": "日本の文化___、発表します。",
+    "a": "について",
+    "o": [
+     "について",
+     "にとって",
+     "によって",
+     "において"
+    ],
+    "en": "I will give a presentation about Japanese culture.",
+    "why": "について marks the topic of a presentation; にとって means 'for', に対して means 'toward', and によって means 'by means of', none of which name a topic."
+   },
+   {
+    "s": "将来___、友達と話しました。",
+    "a": "について",
+    "o": [
+     "にとって",
+     "について",
+     "によって",
+     "において"
+    ],
+    "en": "I talked with a friend about the future.",
+    "why": "について introduces what the conversation was about; にとって, に対して and によって cannot mark the topic of 話しました."
+   },
+   {
+    "s": "この本は日本の歴史___本です。",
+    "a": "についての",
+    "o": [
+     "にとって",
+     "において",
+     "についての",
+     "によって"
+    ],
+    "en": "This book is a book about Japanese history.",
+    "why": "についての before a noun means 'about', as in 歴史についての本; にとっての, に対しての and によっての cannot describe the book's topic."
+   },
+   {
+    "s": "環境問題___、もっと知りたいです。",
+    "a": "についても",
+    "o": [
+     "にとって",
+     "として",
+     "において",
+     "についても"
+    ],
+    "en": "I want to know more about environmental problems.",
+    "why": "について marks the subject one wants to know about; にとって, に対して and によって do not introduce the topic of 知りたい."
    }
   ],
   "ni-yotte": [
@@ -11247,6 +14079,54 @@
     ],
     "en": "I'm saving for the future.",
     "why": "Noun plus の plus ために states the purpose."
+   },
+   {
+    "s": "子ども___ために、毎月貯金しています。",
+    "a": "の",
+    "o": [
+     "の",
+     "を",
+     "くらい",
+     "は"
+    ],
+    "en": "I save money every month for my children.",
+    "why": "A noun takes の before ために, as in 子どものために; 子どもなために, 子どもだために and 子どもにために are ungrammatical."
+   },
+   {
+    "s": "健康___、毎朝散歩しています。",
+    "a": "のために",
+    "o": [
+     "くらい",
+     "のために",
+     "は",
+     "ほど"
+    ],
+    "en": "I take a walk every morning for my health.",
+    "why": "健康のために states the purpose of the walks; 健康のように means 'like health', 健康のせいで blames health, and 健康のはずで is malformed."
+   },
+   {
+    "s": "試験に合格する___、毎日勉強しています。",
+    "a": "ために",
+    "o": [
+     "ように",
+     "を",
+     "ために",
+     "くらい"
+    ],
+    "en": "I study every day in order to pass the exam.",
+    "why": "Dictionary form plus ために expresses purpose; 合格するせいで gives a cause, and はずで and ほどで cannot state the goal."
+   },
+   {
+    "s": "地域の人々___ために、図書館を作りました。",
+    "a": "の",
+    "o": [
+     "ほど",
+     "は",
+     "ように",
+     "の"
+    ],
+    "en": "We built a library for the people of the area.",
+    "why": "人々のために needs の between the noun and ために; 人々なために, 人々だために and 人々にために are ungrammatical."
    }
   ],
   "ni-kanshite": [
@@ -11395,6 +14275,54 @@
     ],
     "en": "You need three eggs to make this dish.",
     "why": "この料理を作るのに marks the activity for which three eggs are needed."
+   },
+   {
+    "s": "このはさみは紙を切る___。",
+    "a": "のに使います",
+    "o": [
+     "のに使います",
+     "ほど",
+     "まで",
+     "ように"
+    ],
+    "en": "These scissors are used for cutting paper.",
+    "why": "のに marks the purpose for which something is used, so 切るのに使います is correct; のは, のを and のが cannot express purpose before 使います."
+   },
+   {
+    "s": "引っ越しの準備をする___、段ボールが必要です。",
+    "a": "のに",
+    "o": [
+     "ほど",
+     "のに",
+     "まで",
+     "ように"
+    ],
+    "en": "Cardboard boxes are needed for preparing to move house.",
+    "why": "するのに必要です states what is needed in order to do something; のは would make a topic and のを or のが do not fit before 必要です."
+   },
+   {
+    "s": "この橋を渡る___。",
+    "a": "のに五分かかります",
+    "o": [
+     "ように",
+     "まで",
+     "のに五分かかります",
+     "ばかり"
+    ],
+    "en": "It takes five minutes to cross this bridge.",
+    "why": "Time or cost needed for an action takes the dictionary form plus のに and かかります; the other particles cannot mark that required time."
+   },
+   {
+    "s": "この椅子は長く座る___。",
+    "a": "のに向いています",
+    "o": [
+     "まで",
+     "ほど",
+     "ばかり",
+     "のに向いています"
+    ],
+    "en": "This chair is suitable for sitting on for a long time.",
+    "why": "のに向いています means suitable for a purpose, here sitting for a long time; のは, のを and のが do not form this purpose expression."
    }
   ],
   "koto-ni-suru": [
@@ -11543,6 +14471,54 @@
     ],
     "en": "I try to use the stairs as much as possible.",
     "why": "階段を使うように + する describes a conscious effort or habit, here trying to take the stairs when possible."
+   },
+   {
+    "s": "朝起きたら、水を一杯飲む___。",
+    "a": "ようにしています",
+    "o": [
+     "ようにしています",
+     "ほど",
+     "ようだ",
+     "ようで"
+    ],
+    "en": "I try to drink a glass of water when I get up in the morning.",
+    "why": "ようにしています describes a habit someone makes an effort to keep; ほどに, ばかりに and だけに cannot form this effort expression."
+   },
+   {
+    "s": "会議には五分前に着く___。",
+    "a": "ようにしてください",
+    "o": [
+     "まで",
+     "ようにしてください",
+     "ばかり",
+     "より"
+    ],
+    "en": "Please try to arrive five minutes before the meeting.",
+    "why": "ようにしてください asks someone to make an effort to do something; the other forms do not create this polite request pattern."
+   },
+   {
+    "s": "甘い物を食べ過ぎない___。",
+    "a": "ようにしています",
+    "o": [
+     "ばかり",
+     "ような",
+     "ようにしています",
+     "より"
+    ],
+    "en": "I try not to eat too many sweet things.",
+    "why": "A negative verb plus ようにしています means trying to avoid a habit; ほどに, ばかりに and だけに are not used in this pattern."
+   },
+   {
+    "s": "毎晩、明日の予定を確認する___。",
+    "a": "ようにしましょう",
+    "o": [
+     "ようで",
+     "ほど",
+     "ばかり",
+     "ようにしましょう"
+    ],
+    "en": "Let us make a habit of checking tomorrow's plans every night.",
+    "why": "ようにしましょう proposes making something a regular effort or habit; the distractors cannot follow the dictionary form in this meaning."
    }
   ],
   "beki-should": [
@@ -11765,6 +14741,54 @@
     ],
     "en": "The construction is scheduled to finish next month.",
     "why": "予定 fits a planned completion date."
+   },
+   {
+    "s": "まだ場所も決まっていませんが、将来は田舎で暮らす___。",
+    "a": "つもりです",
+    "o": [
+     "つもりです",
+     "ところ",
+     "ばかり",
+     "ほど"
+    ],
+    "en": "I have not decided where yet, but I intend to live in the countryside in the future.",
+    "why": "つもりです shows a personal intention that is not yet fixed as a schedule; 予定です would imply an arranged plan, and the に forms are ungrammatical."
+   },
+   {
+    "s": "新しい図書館は来月開館する___。",
+    "a": "予定です",
+    "o": [
+     "わけ",
+     "予定です",
+     "ため",
+     "ところ"
+    ],
+    "en": "The new library is scheduled to open next month.",
+    "why": "予定です is used for a scheduled event, while つもりです expresses a person's intention and cannot describe a building's opening."
+   },
+   {
+    "s": "まだ決めていませんが、今年は海外旅行に行かない___。",
+    "a": "つもりです",
+    "o": [
+     "ため",
+     "わけ",
+     "つもりです",
+     "ほど"
+    ],
+    "en": "I have not decided yet, but I intend not to travel abroad this year.",
+    "why": "A personal, still-unfixed intention takes つもりです; 予定です suggests a settled schedule, which conflicts with まだ決めていません."
+   },
+   {
+    "s": "出張は来週の月曜日からの___。",
+    "a": "予定です",
+    "o": [
+     "ため",
+     "はず",
+     "わけ",
+     "予定です"
+    ],
+    "en": "The business trip is scheduled to start next Monday.",
+    "why": "A fixed work schedule takes 予定です after からの; つもりです is for a person's intention and does not fit a trip timetable."
    }
   ],
   "nakereba-ikenai": [
@@ -11913,6 +14937,54 @@
     ],
     "en": "Even when he is busy at work, he reads every day.",
     "why": "忙しくても indicates that being busy at work does not prevent him from reading every day."
+   },
+   {
+    "s": "どんなに疲れてい___、犬の散歩には行きます。",
+    "a": "ても",
+    "o": [
+     "ても",
+     "たら",
+     "れば",
+     "かったら"
+    ],
+    "en": "No matter how tired I am, I still take the dog for a walk.",
+    "why": "The て-form plus も gives the concession 'even if', so 疲れていても is correct; でも follows nouns and な-adjectives, not verb て-forms."
+   },
+   {
+    "s": "このかばんは重く___、丈夫なので毎日使っています。",
+    "a": "ても",
+    "o": [
+     "ので",
+     "ても",
+     "くれば",
+     "と"
+    ],
+    "en": "Even though this bag is heavy, it is sturdy, so I use it every day.",
+    "why": "An い-adjective changes to くても for 'even if', giving 重くても; 高いでも style forms with でも or いも are ungrammatical."
+   },
+   {
+    "s": "たとえ休みの日___、この店は開いています。",
+    "a": "でも",
+    "o": [
+     "では",
+     "くれば",
+     "でも",
+     "なら"
+    ],
+    "en": "Even on a day off, this shop is open.",
+    "why": "A noun takes でも after たとえ for 'even if it is...', so 休みの日でも is correct; ても needs a verb or adjective form before it."
+   },
+   {
+    "s": "いくら説明し___、彼はなかなか納得しません。",
+    "a": "ても",
+    "o": [
+     "いと",
+     "なら",
+     "ので",
+     "ても"
+    ],
+    "en": "No matter how much I explain, he will not easily agree.",
+    "why": "いくら plus the て-form and も means 'no matter how much', so 説明しても is required; でも cannot attach directly to a verb stem."
    }
   ],
   "tara-dou": [
@@ -12135,6 +15207,54 @@
     ],
     "en": "I am thinking about what would make a good present.",
     "why": "か turns the clause into an embedded question."
+   },
+   {
+    "s": "彼は明日___分かりません。",
+    "a": "来るか",
+    "o": [
+     "来るか",
+     "を",
+     "へ",
+     "が"
+    ],
+    "en": "I do not know whether he will come tomorrow.",
+    "why": "An embedded question ends with か before 分かりません, giving 来るか分かりません; を, が and に cannot introduce the embedded question."
+   },
+   {
+    "s": "どの電車に乗れば___教えてください。",
+    "a": "いいか",
+    "o": [
+     "に",
+     "いいか",
+     "は",
+     "へ"
+    ],
+    "en": "Please tell me which train I should take.",
+    "why": "The question word どの makes an embedded question, which must be closed with か before 教えてください; the other particles leave it ungrammatical."
+   },
+   {
+    "s": "彼女が何と___覚えていません。",
+    "a": "言ったか",
+    "o": [
+     "に",
+     "が",
+     "言ったか",
+     "を"
+    ],
+    "en": "I do not remember what she said.",
+    "why": "何と言ったか is the embedded question that is the object of remembering; 言ったを, 言ったが and 言ったに cannot mark that clause."
+   },
+   {
+    "s": "部屋の鍵をどこに___思い出せません。",
+    "a": "置いたか",
+    "o": [
+     "は",
+     "に",
+     "を",
+     "置いたか"
+    ],
+    "en": "I cannot remember where I put the room key.",
+    "why": "どこに置いたか forms an embedded question before 思い出せません; を, が and は do not close an embedded question clause."
    }
   ],
   "to-iu-noun": [
@@ -12283,6 +15403,54 @@
     ],
     "en": "If you want to speak Japanese well, you should read aloud every day.",
     "why": "声に出して読むことだ recommends reading aloud as Japanese speaking practice."
+   },
+   {
+    "s": "風邪を早く治したければ、よく休む___。",
+    "a": "ことです",
+    "o": [
+     "ことです",
+     "はず",
+     "ため",
+     "ところの"
+    ],
+    "en": "If you want to get over your cold quickly, you should rest well.",
+    "why": "ことだ or ことです after the dictionary form gives advice about what one should do; はずです states expectation and わけです gives an explanation."
+   },
+   {
+    "s": "忘れ物をしたくなければ、出かける前に確認する___。",
+    "a": "ことだ",
+    "o": [
+     "ところの",
+     "ことだ",
+     "わけ",
+     "はず"
+    ],
+    "en": "If you do not want to forget anything, check before you go out.",
+    "why": "The advice pattern is dictionary form plus ことだ, here 確認することだ; はずだ, わけだ and ためだ do not give this recommendation."
+   },
+   {
+    "s": "目を疲れさせたくなければ、画面を長く見ない___。",
+    "a": "ことです",
+    "o": [
+     "わけ",
+     "ため",
+     "ことです",
+     "はず"
+    ],
+    "en": "If you do not want to tire your eyes, you should not look at a screen for long.",
+    "why": "Negative advice uses the ない-form plus ことです, so 見ないことです is correct; the other endings express expectation or explanation, not advice."
+   },
+   {
+    "s": "上手に泳ぎたければ、呼吸の練習を続ける___。",
+    "a": "ことだ",
+    "o": [
+     "ため",
+     "ところの",
+     "わけ",
+     "ことだ"
+    ],
+    "en": "If you want to swim well, keep practising your breathing.",
+    "why": "〜たければ、〜ことだ is the advice pattern, so 続けることだ fits; はずだ and わけだ would change it into expectation or reasoning."
    }
   ],
   "nda-explanation": [
@@ -12505,6 +15673,54 @@
     ],
     "en": "I'll look after your luggage.",
     "why": "Humble お plus stem plus する fits my own action."
+   },
+   {
+    "s": "校長先生は三時に学校へお戻り___。",
+    "a": "になります",
+    "o": [
+     "になります",
+     "して",
+     "なさい",
+     "し"
+    ],
+    "en": "The principal will return to school at three o'clock.",
+    "why": "For a respected person's action, お plus the verb stem plus になる is honorific; します and いたします are humble and would lower the principal."
+   },
+   {
+    "s": "私がその書類をお預かり___。",
+    "a": "します",
+    "o": [
+     "になります",
+     "します",
+     "なさいます",
+     "して"
+    ],
+    "en": "I will keep those documents for you.",
+    "why": "お預かりします is the humble form for the speaker's own action; になります and なさいます are honorific and cannot describe oneself."
+   },
+   {
+    "s": "お客様はもうお席にお着き___か。",
+    "a": "になりました",
+    "o": [
+     "し",
+     "なさいます",
+     "になりました",
+     "申して"
+    ],
+    "en": "Has the guest already taken his seat?",
+    "why": "A guest's action takes the honorific お着きになりました; しました and いたしました are humble forms used only for the speaker's side."
+   },
+   {
+    "s": "明日、私が駅までお送り___。",
+    "a": "いたします",
+    "o": [
+     "になります",
+     "なさいます",
+     "して",
+     "いたします"
+    ],
+    "en": "Tomorrow I will take you to the station.",
+    "why": "お送りいたします humbly describes the speaker's action; になります, なさいます and くださいます raise the subject and cannot be used for oneself."
    }
   ],
   "o-verb-ni-naru": [
@@ -12653,6 +15869,54 @@
     ],
     "en": "I’ll call you later.",
     "why": "お電話します uses お／ご + action noun or verb stem + する as a humble form for the speaker’s action, here calling the listener later."
+   },
+   {
+    "s": "資料の内容は、私が___。",
+    "a": "ご説明します",
+    "o": [
+     "ご説明します",
+     "お送りになり",
+     "送られ",
+     "お電話になり"
+    ],
+    "en": "I will explain the contents of the materials.",
+    "why": "説明 is a Sino-Japanese noun, so the humble form is ご説明します; お説明 is the wrong prefix and になります or なさいます are honorific."
+   },
+   {
+    "s": "重い箱は、私が___。",
+    "a": "お持ちします",
+    "o": [
+     "お送りくださり",
+     "お持ちします",
+     "お持ちください",
+     "お手伝いなさい"
+    ],
+    "en": "I will carry the heavy box.",
+    "why": "The humble pattern is お plus the verb stem plus します, giving お持ちします; ご持ち is wrong and the other options are honorific."
+   },
+   {
+    "s": "後ほど、私から電話で___。",
+    "a": "ご連絡します",
+    "o": [
+     "お預かりください",
+     "お手伝いくださり",
+     "ご連絡します",
+     "預かられ"
+    ],
+    "en": "I will contact you by phone later.",
+    "why": "連絡 takes ご in the humble form ご連絡します; お連絡 uses the wrong prefix, and になります or なさいます would honor the speaker."
+   },
+   {
+    "s": "入口で、私が皆様を___。",
+    "a": "お迎えします",
+    "o": [
+     "お電話ください",
+     "お持ちください",
+     "預かられ",
+     "お迎えします"
+    ],
+    "en": "I will welcome everyone at the entrance.",
+    "why": "迎える is a native Japanese verb, so the humble form is お迎えします; ご迎え is incorrect and the other options are honorific, not humble."
    }
   ],
   "irassharu-set": [
@@ -12875,6 +16139,54 @@
     ],
     "en": "A staff member will explain the details.",
     "why": "説明 is Chinese-origin, so the humble ご applies."
+   },
+   {
+    "s": "___意見をお聞かせください。",
+    "a": "ご",
+    "o": [
+     "ご",
+     "お",
+     "小",
+     "大"
+    ],
+    "en": "Please let me hear your opinion.",
+    "why": "意見 is a Sino-Japanese word, so the polite prefix is ご, giving ご意見; お意見 uses the wrong prefix for this word."
+   },
+   {
+    "s": "___手紙、ありがとうございました。",
+    "a": "お",
+    "o": [
+     "ご",
+     "お",
+     "大",
+     "小"
+    ],
+    "en": "Thank you very much for your letter.",
+    "why": "手紙 is a native Japanese word and takes お, giving お手紙; ご is used with Sino-Japanese words such as ご意見 or ご住所."
+   },
+   {
+    "s": "___都合のよい日を教えてください。",
+    "a": "ご",
+    "o": [
+     "お",
+     "小",
+     "ご",
+     "大"
+    ],
+    "en": "Please tell me a day that is convenient for you.",
+    "why": "都合 is a Sino-Japanese word, so ご都合 is the polite form; お都合 pairs the prefix with the wrong type of word."
+   },
+   {
+    "s": "___電話番号をこちらにお書きください。",
+    "a": "お",
+    "o": [
+     "ご",
+     "小",
+     "大",
+     "お"
+    ],
+    "en": "Please write your telephone number here.",
+    "why": "電話番号 conventionally takes お, giving お電話番号; ご電話番号 is not the standard polite form for this word."
    }
   ],
   "counter-irregular": [
@@ -13023,6 +16335,54 @@
     ],
     "en": "There is a sparrow in the garden.",
     "why": "羽 counts birds; 一羽 is いちわ, referring to a single sparrow."
+   },
+   {
+    "s": "庭に猫が二___います。",
+    "a": "匹",
+    "o": [
+     "匹",
+     "羽",
+     "頭",
+     "足"
+    ],
+    "en": "There are two cats in the garden.",
+    "why": "匹 counts small animals such as cats and dogs; 羽 counts birds, 頭 counts large animals and 足 counts pairs of footwear."
+   },
+   {
+    "s": "牧場に馬が三___います。",
+    "a": "頭",
+    "o": [
+     "匹",
+     "頭",
+     "羽",
+     "足"
+    ],
+    "en": "There are three horses on the ranch.",
+    "why": "Large animals such as horses and elephants are counted with 頭; 匹 is for small animals and 羽 is for birds."
+   },
+   {
+    "s": "新しい靴を二___買いました。",
+    "a": "足",
+    "o": [
+     "匹",
+     "頭",
+     "足",
+     "羽"
+    ],
+    "en": "I bought two pairs of new shoes.",
+    "why": "足 counts pairs of shoes and socks, so 二足 means two pairs; 匹, 頭 and 羽 are counters for animals and birds."
+   },
+   {
+    "s": "受付は一___にあります。",
+    "a": "階",
+    "o": [
+     "足",
+     "匹",
+     "頭",
+     "階"
+    ],
+    "en": "The reception desk is on the first floor.",
+    "why": "階 counts floors of a building, so 一階 is the first floor; 足, 匹 and 頭 count footwear pairs and animals."
    }
   ],
   "age-date-number": [
@@ -13245,6 +16605,54 @@
     ],
     "en": "His explanation went very smoothly.",
     "why": "Na-adjective past polite is でした, not かったです."
+   },
+   {
+    "s": "このバッグはとてもコンパクト___。",
+    "a": "です",
+    "o": [
+     "です",
+     "ます",
+     "かったです",
+     "い"
+    ],
+    "en": "This bag is very compact.",
+    "why": "コンパクト is a な-adjective loanword, so it ends a polite sentence with です directly; コンパクトいです treats it wrongly as an い-adjective."
+   },
+   {
+    "s": "彼はとてもハンサム___人です。",
+    "a": "な",
+    "o": [
+     "い",
+     "な",
+     "に",
+     "ます"
+    ],
+    "en": "He is a very handsome man.",
+    "why": "A な-adjective loanword needs な before a noun, giving ハンサムな人; ハンサムい人 and the other forms are ungrammatical."
+   },
+   {
+    "s": "昨日買ったシャツは、あまりカジュアル___。",
+    "a": "ではありませんでした",
+    "o": [
+     "に",
+     "い",
+     "ではありませんでした",
+     "ます"
+    ],
+    "en": "The shirt I bought yesterday was not very casual.",
+    "why": "The negative past of a な-adjective is ではありませんでした, so カジュアルではありませんでした is correct; it does not conjugate like an い-adjective."
+   },
+   {
+    "s": "このホテルはリッチ___雰囲気です。",
+    "a": "な",
+    "o": [
+     "い",
+     "に",
+     "ます",
+     "な"
+    ],
+    "en": "This hotel has a luxurious atmosphere.",
+    "why": "リッチ is a な-adjective, so な links it to 雰囲気; リッチい雰囲気 wrongly gives it an い-adjective ending."
    }
   ],
   "fukugou-verb": [
@@ -13393,6 +16801,54 @@
     ],
     "en": "The town's population is aging.",
     "why": "高齢化 uses 化 to describe an aging population."
+   },
+   {
+    "s": "彼の意見はとても論理___です。",
+    "a": "的",
+    "o": [
+     "的",
+     "性",
+     "化",
+     "家"
+    ],
+    "en": "His opinion is very logical.",
+    "why": "的 turns 論理 into a な-adjective meaning 'logical', so 論理的です is correct; 性 makes a noun and 化 makes a process noun."
+   },
+   {
+    "s": "この素材は耐久___が高いです。",
+    "a": "性",
+    "o": [
+     "的",
+     "性",
+     "化",
+     "中"
+    ],
+    "en": "This material has high durability.",
+    "why": "性 forms an abstract noun meaning a quality, so 耐久性が高い means durability is high; 的 would make an adjective that cannot be the subject here."
+   },
+   {
+    "s": "工場の自動___が進んでいます。",
+    "a": "化",
+    "o": [
+     "的",
+     "性",
+     "化",
+     "家"
+    ],
+    "en": "Automation of the factory is progressing.",
+    "why": "化 means '-isation', so 自動化 is automation as a process that can progress; 自動的 is an adjective and cannot be the subject of 進んでいます."
+   },
+   {
+    "s": "彼女は社交___な性格です。",
+    "a": "的",
+    "o": [
+     "性",
+     "化",
+     "家",
+     "的"
+    ],
+    "en": "She has a sociable personality.",
+    "why": "社交的 is a な-adjective, so 社交的な性格 is correct; 社交性 is a noun meaning sociability and cannot take な before 性格."
    }
   ],
   "onomatopoeia": [
@@ -13615,6 +17071,54 @@
     ],
     "en": "My sister sings well. And she is good at dancing too.",
     "why": "そして adds a related fact."
+   },
+   {
+    "s": "この部屋は広いです。___、駅からも近いです。",
+    "a": "それに",
+    "o": [
+     "それに",
+     "しかし",
+     "だから",
+     "たとえば"
+    ],
+    "en": "This room is spacious. Besides, it is close to the station.",
+    "why": "それに adds another good point, 'besides'; それから shows sequence in time, しかし shows contrast and だから shows a result."
+   },
+   {
+    "s": "まず野菜を洗いました。___、小さく切りました。",
+    "a": "それから",
+    "o": [
+     "しかし",
+     "それから",
+     "だから",
+     "たとえば"
+    ],
+    "en": "First I washed the vegetables. Then I cut them into small pieces.",
+    "why": "それから marks the next step in a sequence after まず; それに adds a point rather than ordering steps, and しかし and だから do not fit."
+   },
+   {
+    "s": "彼は朝早く起きました。___、家族のために朝ご飯を作りました。",
+    "a": "そして",
+    "o": [
+     "しかし",
+     "だから",
+     "そして",
+     "つまり"
+    ],
+    "en": "He got up early in the morning. And he made breakfast for his family.",
+    "why": "そして links two successive actions in a narrative; それに adds an extra point, しかし contrasts and だから would claim the first action caused the second."
+   },
+   {
+    "s": "スーパーで買い物をしました。___、郵便局へ行きました。",
+    "a": "それから",
+    "o": [
+     "しかし",
+     "だから",
+     "なぜなら",
+     "それから"
+    ],
+    "en": "I did some shopping at the supermarket. Then I went to the post office.",
+    "why": "それから shows that going to the post office happened after the shopping; それに would merely add a point and しかし would need a contrast."
    }
   ],
   "discourse-dakara": [
@@ -13763,6 +17267,54 @@
     ],
     "en": "I went to the shop after a long time. But it was gone.",
     "why": "ところが introduces a surprising outcome after an action."
+   },
+   {
+    "s": "調査は順調に進みました。___、最後に問題が見つかりました。",
+    "a": "しかし",
+    "o": [
+     "しかし",
+     "それに",
+     "だから",
+     "それから"
+    ],
+    "en": "The investigation went smoothly. However, a problem was found at the end.",
+    "why": "しかし introduces a contrasting, unexpected turn in formal writing; それに adds, だから gives a result and そして continues in the same direction."
+   },
+   {
+    "s": "「今日は忙しいんだ。___、明日なら大丈夫だよ。」",
+    "a": "でも",
+    "o": [
+     "それに",
+     "でも",
+     "だから",
+     "つまり"
+    ],
+    "en": "I am busy today. But tomorrow would be fine.",
+    "why": "でも is the casual spoken 'but' that fits this conversation; ところが needs an unexpected result, and それに and だから do not contrast."
+   },
+   {
+    "s": "約束の時間に駅へ行った。___、友達はもう帰っていた。",
+    "a": "ところが",
+    "o": [
+     "それに",
+     "だから",
+     "ところが",
+     "それから"
+    ],
+    "en": "I went to the station at the promised time. But my friend had already gone home.",
+    "why": "ところが introduces a result opposite to what was expected; それに adds information and だから and そして cannot mark this surprise."
+   },
+   {
+    "s": "彼は仕事の経験が豊富です。___、この機械を使うのは初めてです。",
+    "a": "しかし",
+    "o": [
+     "それに",
+     "だから",
+     "それから",
+     "しかし"
+    ],
+    "en": "He has plenty of work experience. However, this is his first time using this machine.",
+    "why": "しかし contrasts his general experience with this particular first time; the other connectives add, conclude or continue instead of contrasting."
    }
   ],
   "discourse-tsumari": [
@@ -13985,6 +17537,54 @@
     ],
     "en": "Yesterday I met the president's wife.",
     "why": "お目にかかる is the humble verb for meeting a respected person."
+   },
+   {
+    "s": "来週、貴社へ___。",
+    "a": "伺います",
+    "o": [
+     "伺います",
+     "いらっしゃいます",
+     "おっしゃいます",
+     "になります"
+    ],
+    "en": "I will visit your company next week.",
+    "why": "伺う is the humble verb for the speaker going or visiting; いらっしゃいます, おっしゃいます and ご覧になります are honorific forms for others."
+   },
+   {
+    "s": "私はミナと___。",
+    "a": "申します",
+    "o": [
+     "おっしゃいます",
+     "申します",
+     "いらっしゃいます",
+     "お言いになります"
+    ],
+    "en": "My name is Mina.",
+    "why": "申す is the humble verb for saying, used when giving one's own name; おっしゃいます is honorific and cannot be used about oneself."
+   },
+   {
+    "s": "いただいた資料は、すでに___。",
+    "a": "拝見しました",
+    "o": [
+     "ご覧になりました",
+     "いらっしゃいました",
+     "拝見しました",
+     "くださいます"
+    ],
+    "en": "I have already looked at the materials you gave me.",
+    "why": "拝見する is the humble verb for looking at something received; ご覧になる is honorific and would wrongly raise the speaker."
+   },
+   {
+    "s": "私は先生から本を___。",
+    "a": "いただきました",
+    "o": [
+     "お言いになります",
+     "おいでになりました",
+     "おいでになります",
+     "いただきました"
+    ],
+    "en": "I received a book from my teacher.",
+    "why": "いただく humbly means receiving from a superior, so 本をいただきました is correct; くださる needs the giver as subject and さしあげる means giving."
    }
   ],
   "teineigo-gozaimasu": [
@@ -14133,6 +17733,54 @@
     ],
     "en": "Please feel free to take a pamphlet.",
     "why": "お取りください uses お + 取る stem + ください to invite the listener to take a brochure."
+   },
+   {
+    "s": "どうぞ、こちらへお___ください。",
+    "a": "進み",
+    "o": [
+     "進み",
+     "注意し",
+     "待って",
+     "あげ"
+    ],
+    "en": "Please come this way.",
+    "why": "The honorific request is お plus the verb stem plus ください, giving お進みください; the て-form, dictionary form and past form cannot follow お here."
+   },
+   {
+    "s": "こちらに住所をご___ください。",
+    "a": "記入",
+    "o": [
+     "取って",
+     "記入",
+     "やる",
+     "待つ"
+    ],
+    "en": "Please fill in your address here.",
+    "why": "A Sino-Japanese noun takes ご plus the noun plus ください, giving ご記入ください; adding して, する or した breaks the pattern."
+   },
+   {
+    "s": "足元にお気をつけ___。",
+    "a": "ください",
+    "o": [
+     "座った",
+     "やる",
+     "ください",
+     "ご確認の"
+    ],
+    "en": "Please watch your step.",
+    "why": "お気をつけください is the set honorific request meaning 'please take care'; the て-form, dictionary form and conditional form leave the request unfinished."
+   },
+   {
+    "s": "アンケートにご協力___。",
+    "a": "ください",
+    "o": [
+     "ご確認で",
+     "取って",
+     "ご確認を",
+     "ください"
+    ],
+    "en": "Please cooperate by completing the questionnaire.",
+    "why": "ご協力ください is the standard polite request with a Sino-Japanese noun; くださって, くださる and くだされば leave the sentence unfinished."
    }
   ],
   "sasete-itadaku": [
@@ -14355,6 +18003,54 @@
     ],
     "en": "We ask for your continued guidance.",
     "why": "お願い申し上げます is the formal request phrase."
+   },
+   {
+    "s": "ご迷惑をおかけし、誠に___ございません。",
+    "a": "申し訳",
+    "o": [
+     "申し訳",
+     "くださいます",
+     "無礼",
+     "いらっしゃいまして"
+    ],
+    "en": "We are truly sorry for the inconvenience we have caused.",
+    "why": "誠に申し訳ございません is the formal set phrase for a sincere apology; adding に, で or が after 申し訳 breaks the fixed expression."
+   },
+   {
+    "s": "ご検討のほど、よろしく___申し上げます。",
+    "a": "お願い",
+    "o": [
+     "なさいます",
+     "お願い",
+     "やり",
+     "になります"
+    ],
+    "en": "We kindly ask you to consider this matter.",
+    "why": "よろしくお願い申し上げます is the formal business request formula; お願い is the noun form that fits before 申し上げます."
+   },
+   {
+    "s": "まずは書面にてお礼___。",
+    "a": "申し上げます",
+    "o": [
+     "いらっしゃいまして",
+     "願えば",
+     "申し上げます",
+     "し"
+    ],
+    "en": "First of all, I would like to thank you in writing.",
+    "why": "お礼申し上げます humbly expresses thanks in business letters; 申し上げになります and おっしゃいます misuse honorific forms for the writer."
+   },
+   {
+    "s": "引き続きご愛顧のほど、よろしくお願い___。",
+    "a": "いたします",
+    "o": [
+     "なさいます",
+     "くださいます",
+     "になります",
+     "いたします"
+    ],
+    "en": "We appreciate your continued patronage and support.",
+    "why": "よろしくお願いいたします is the standard polite closing request; なさいます, くださいます and になります cannot follow お願い in this formula."
    }
   ],
   "keigo-email": [
@@ -14503,6 +18199,54 @@
     ],
     "en": "I gave a presentation on the theme of changes in educational settings.",
     "why": "Before a noun, において changes to における to modify it."
+   },
+   {
+    "s": "研修はオンライン___行われます。",
+    "a": "において",
+    "o": [
+     "において",
+     "ついて",
+     "とって",
+     "に関して"
+    ],
+    "en": "The training will be held online.",
+    "why": "において marks the formal setting where something takes place, before the verb 行われます; における must modify a following noun instead."
+   },
+   {
+    "s": "スポーツの世界___、彼はよく知られています。",
+    "a": "において",
+    "o": [
+     "に関して",
+     "において",
+     "にわたっては",
+     "にしたがっては"
+    ],
+    "en": "In the world of sports, he is well known.",
+    "why": "において means 'in' a field or sphere in formal style; における needs a noun after it and にして does not express this meaning."
+   },
+   {
+    "s": "この地域___は、冬に雪が多いです。",
+    "a": "において",
+    "o": [
+     "につれては",
+     "おき",
+     "において",
+     "対して"
+    ],
+    "en": "In this region, there is a lot of snow in winter.",
+    "why": "においては topicalises the formal location 'in this region'; におけるは and においてのは are ungrammatical combinations."
+   },
+   {
+    "s": "「日本___食文化」について書かれた本を読みました。",
+    "a": "における",
+    "o": [
+     "対して",
+     "おいた",
+     "にわたっては",
+     "における"
+    ],
+    "en": "I read a book written about food culture in Japan.",
+    "why": "における modifies the following noun 食文化, meaning food culture in Japan; においての is the common error this pattern avoids."
    }
   ],
   "ni-kansuru-modifier": [
@@ -14725,6 +18469,54 @@
     ],
     "en": "In this region, summers are rainy, whereas it hardly rains in winter.",
     "why": "のに対して contrasts two opposite situations."
+   },
+   {
+    "s": "お客___丁寧な言葉を使いましょう。",
+    "a": "に対して",
+    "o": [
+     "に対して",
+     "にとって",
+     "によって",
+     "にしたがって"
+    ],
+    "en": "Let us use polite language towards customers.",
+    "why": "に対して marks the person towards whom an attitude or action is directed; にとって gives a viewpoint and によって gives a means or cause."
+   },
+   {
+    "s": "安全___意識が高まっています。",
+    "a": "に対する",
+    "o": [
+     "にとって",
+     "に対する",
+     "によって",
+     "わたって"
+    ],
+    "en": "Awareness of safety is increasing.",
+    "why": "に対する modifies the following noun 意識, giving awareness directed at safety; に対して cannot directly modify a noun in this way."
+   },
+   {
+    "s": "北の地域は雪が多い___、南の地域は暖かいです。",
+    "a": "のに対して",
+    "o": [
+     "にとって",
+     "によって",
+     "のに対して",
+     "わたって"
+    ],
+    "en": "While the northern region has a lot of snow, the southern region is warm.",
+    "why": "のに対して after a clause sets up a contrast between two situations; のにとって, のによって and のについて cannot form this contrast."
+   },
+   {
+    "s": "彼の質問___、先生は丁寧に答えました。",
+    "a": "に対して",
+    "o": [
+     "にとって",
+     "によって",
+     "において",
+     "に対して"
+    ],
+    "en": "The teacher answered his question politely.",
+    "why": "質問に対して答える means answering in response to a question; にとって, によって and にかけて do not mark the target of the answer."
    }
   ],
   "ni-shitagatte": [
@@ -14873,6 +18665,54 @@
     ],
     "en": "A major problem for farmers is water shortage.",
     "why": "農家にとっての uses の to turn the viewpoint phrase into a modifier of 大問題, a major problem for farmers."
+   },
+   {
+    "s": "___、毎日の練習は欠かせません。",
+    "a": "選手にとって",
+    "o": [
+     "選手にとって",
+     "によって",
+     "つれて",
+     "よっての"
+    ],
+    "en": "For an athlete, daily practice is essential.",
+    "why": "にとって gives the viewpoint 'for an athlete' before an evaluation; によって means by means of and に対して marks a target."
+   },
+   {
+    "s": "___、この機械の操作は難しいです。",
+    "a": "初心者にとって",
+    "o": [
+     "つれて",
+     "初心者にとって",
+     "よっての",
+     "よって"
+    ],
+    "en": "For a beginner, operating this machine is difficult.",
+    "why": "にとって shows for whom something is difficult; によって, に対して and につれて cannot express this viewpoint before an evaluation."
+   },
+   {
+    "s": "___、遊びは学びの一つです。",
+    "a": "子どもたちにとって",
+    "o": [
+     "よって",
+     "かけての",
+     "子どもたちにとって",
+     "よっての"
+    ],
+    "en": "For children, play is one form of learning.",
+    "why": "にとって marks the people from whose standpoint the judgement is made; the other particles express means, target or topic instead."
+   },
+   {
+    "s": "___重要なのは、社員の信頼です。",
+    "a": "会社にとって",
+    "o": [
+     "にかけて",
+     "にわたって",
+     "かけての",
+     "会社にとって"
+    ],
+    "en": "What is important for a company is the trust of its employees.",
+    "why": "会社にとって重要なのは means 'what is important for a company'; に対して, につれて and にかけて cannot introduce this viewpoint."
    }
   ],
   "to-shite-wa": [
@@ -15021,6 +18861,54 @@
     ],
     "en": "The flood damage spread, centered on the riverside district.",
     "why": "を中心に ends in に before the verb."
+   },
+   {
+    "s": "公園___、住宅が並んでいます。",
+    "a": "を中心に",
+    "o": [
+     "を中心に",
+     "が中心に",
+     "用心",
+     "を中心が"
+    ],
+    "en": "Houses stand in rows around the park.",
+    "why": "を中心に means centred on or around a place, with を marking the centre; が, に and で cannot form this expression."
+   },
+   {
+    "s": "この雑誌は料理___内容です。",
+    "a": "を中心とした",
+    "o": [
+     "関心",
+     "を中心とした",
+     "熱心",
+     "中心地"
+    ],
+    "en": "This magazine mainly features content about cooking.",
+    "why": "を中心とした modifies the following noun 内容, meaning centred on cooking; the centre must be marked with を, not が, に or で."
+   },
+   {
+    "s": "その祭りは神社___行われます。",
+    "a": "を中心に",
+    "o": [
+     "が中心に",
+     "関心",
+     "を中心に",
+     "中心と"
+    ],
+    "en": "The festival is held around the shrine.",
+    "why": "を中心に shows the shrine as the centre of the event; が中心に, に中心に and で中心に are not grammatical forms of this pattern."
+   },
+   {
+    "s": "彼は歴史___研究しています。",
+    "a": "を中心に",
+    "o": [
+     "が中心に",
+     "真ん中ほど",
+     "も",
+     "を中心に"
+    ],
+    "en": "He is doing research mainly on history.",
+    "why": "を中心に研究する means researching with a topic as the main focus; the topic takes を in this expression, not が, に or で."
    }
   ],
   "wo-hajime": [
@@ -15243,6 +19131,54 @@
     ],
     "en": "This apartment is not only old but also far from the station.",
     "why": "古いだけでなく adds the additional drawback of being far from the station, marked by も."
+   },
+   {
+    "s": "彼女は___、ピアノも上手です。",
+    "a": "歌ばかりか",
+    "o": [
+     "歌ばかりか",
+     "まま",
+     "ところで",
+     "ばかりの"
+    ],
+    "en": "She is good not only at singing but also at the piano.",
+    "why": "ばかりか plus も means 'not only... but also'; ばかりに, ばかりで and ばかりを cannot set up this addition."
+   },
+   {
+    "s": "この店は___、味もいいです。",
+    "a": "安いばかりか",
+    "o": [
+     "まま",
+     "安いばかりか",
+     "ほど",
+     "より"
+    ],
+    "en": "This shop is not only cheap, but the food tastes good too.",
+    "why": "An adjective plus ばかりか adds a second, stronger point with も; the other forms do not create the 'not only' pattern."
+   },
+   {
+    "s": "彼は___、宿題も忘れてきました。",
+    "a": "遅刻したばかりか",
+    "o": [
+     "ばかりに",
+     "ほど",
+     "遅刻したばかりか",
+     "くせに"
+    ],
+    "en": "He not only arrived late, but he also forgot his homework.",
+    "why": "A past clause plus ばかりか introduces an additional surprising fact; ばかりに would give a reason and the others are ungrammatical here."
+   },
+   {
+    "s": "その本は___、大人にも読まれています。",
+    "a": "子どもばかりか",
+    "o": [
+     "ばかりも",
+     "ところで",
+     "ように",
+     "子どもばかりか"
+    ],
+    "en": "That book is read not only by children but also by adults.",
+    "why": "子どもばかりか大人にも means not only children but adults too; ばかりに, ばかりで and ばかりを cannot express this addition."
    }
   ],
   "ue-ni": [
@@ -15391,6 +19327,54 @@
     ],
     "en": "Looking after your health is essential when studying abroad.",
     "why": "留学生活を送るうえで identifies life as an international student as the context requiring attention to health."
+   },
+   {
+    "s": "家を___、場所はとても大切です。",
+    "a": "買ううえで",
+    "o": [
+     "買ううえで",
+     "うちに",
+     "くせに",
+     "あまり"
+    ],
+    "en": "When buying a house, the location is very important.",
+    "why": "Dictionary form plus うえで means 'in doing' or 'when it comes to doing'; うえに, うえを and うえが do not form this expression."
+   },
+   {
+    "s": "現場を___、計画を立てます。",
+    "a": "見たうえで",
+    "o": [
+     "くせに",
+     "見たうえで",
+     "あまり",
+     "うえに"
+    ],
+    "en": "We will make the plan after seeing the site.",
+    "why": "Past form plus うえで means doing something after first doing another; うえに would add a further point instead of showing this order."
+   },
+   {
+    "s": "日本で___、礼儀は重要です。",
+    "a": "働くうえで",
+    "o": [
+     "まで",
+     "くせに",
+     "働くうえで",
+     "ばかりに"
+    ],
+    "en": "When working in Japan, good manners are important.",
+    "why": "働くうえで means 'in the course of working' and introduces what matters then; the other particles after うえ are ungrammatical here."
+   },
+   {
+    "s": "見積もりを___、契約書にサインしました。",
+    "a": "確認したうえで",
+    "o": [
+     "あまり",
+     "うちに",
+     "ところが",
+     "確認したうえで"
+    ],
+    "en": "I signed the contract after checking the estimate.",
+    "why": "確認したうえで shows the signing happened after the checking was completed; うえに cannot mark this completed first step."
    }
   ],
   "hanmen": [
@@ -15613,6 +19597,54 @@
     ],
     "en": "Despite my efforts, there were no results.",
     "why": "努力したにもかかわらず contrasts making an effort with failing to obtain results."
+   },
+   {
+    "s": "___、電車は通常どおり動いています。",
+    "a": "雪にもかかわらず",
+    "o": [
+     "雪にもかかわらず",
+     "おかげで",
+     "につれて",
+     "におうじて"
+    ],
+    "en": "Despite the snow, the trains are running as usual.",
+    "why": "A noun attaches directly to にもかかわらず, giving 雪にもかかわらず; adding だ or な before it is a common error."
+   },
+   {
+    "s": "彼は___、立派に会社を経営しています。",
+    "a": "若いにもかかわらず",
+    "o": [
+     "にしたがって",
+     "若いにもかかわらず",
+     "せいで",
+     "につれて"
+    ],
+    "en": "Despite being young, he runs his company admirably.",
+    "why": "An い-adjective in plain form takes にもかかわらず directly, so 若いにもかかわらず is correct; だ and な must not be inserted."
+   },
+   {
+    "s": "何度も___、本番で間違えてしまいました。",
+    "a": "練習したにもかかわらず",
+    "o": [
+     "にしたがって",
+     "につれて",
+     "練習したにもかかわらず",
+     "のおかげで"
+    ],
+    "en": "Despite practising many times, I made a mistake in the real performance.",
+    "why": "A past clause takes にもかかわらず to mean 'despite having done so'; the forms with だ, な or かかわらす are incorrect."
+   },
+   {
+    "s": "その商品は___、よく売れています。",
+    "a": "高いにもかかわらず",
+    "o": [
+     "ために",
+     "おかげで",
+     "におうじて",
+     "高いにもかかわらず"
+    ],
+    "en": "Despite being expensive, that product sells well.",
+    "why": "高いにもかかわらず contrasts the high price with good sales; an い-adjective never takes だ or な before にもかかわらず."
    }
   ],
   "kuse-ni": [
@@ -15761,6 +19793,54 @@
     ],
     "en": "Even if it's cheap, there's no need to buy three.",
     "why": "とはいえ uses the form いえ."
+   },
+   {
+    "s": "旅行の計画は立てた___、ホテルはまだ予約していません。",
+    "a": "ものの",
+    "o": [
+     "ものの",
+     "ものなら",
+     "いい",
+     "ことで"
+    ],
+    "en": "Although I have made a travel plan, I have not booked a hotel yet.",
+    "why": "ものの after a plain clause means 'although', contrasting the plan with the unbooked hotel; ものに, ものが and ものを cannot form this concession."
+   },
+   {
+    "s": "彼は日本語を勉強している___、漢字はまだ苦手です。",
+    "a": "ものの",
+    "o": [
+     "いう",
+     "ものの",
+     "うえで",
+     "とおりに"
+    ],
+    "en": "Although he is studying Japanese, he is still not good at kanji.",
+    "why": "勉強しているものの concedes the studying before the contrasting weakness; the other particles after もの do not create this 'although' clause."
+   },
+   {
+    "s": "子ども___いえ、しっかりした考えを持っています。",
+    "a": "とは",
+    "o": [
+     "には",
+     "ように",
+     "とは",
+     "とたん"
+    ],
+    "en": "Although he is a child, he has firm ideas of his own.",
+    "why": "とはいえ means 'although' after a noun, giving 子どもとはいえ; 子どもはいえ and the other combinations are ungrammatical."
+   },
+   {
+    "s": "安い___いえ、品質は悪くありません。",
+    "a": "とは",
+    "o": [
+     "には",
+     "ほど",
+     "では",
+     "とは"
+    ],
+    "en": "Although it is cheap, the quality is not bad.",
+    "why": "An adjective plus とはいえ concedes a point before contrasting it, so 安いとはいえ is correct; はいえ alone cannot follow the adjective."
    }
   ],
   "nagara-mo": [
@@ -15983,6 +20063,54 @@
     ],
     "en": "Precisely because expectations were high, the letdown was great.",
     "why": "期待が大きかっただけに emphasizes high expectations as the reason for an especially strong disappointment."
+   },
+   {
+    "s": "プロ___、仕事が速いですね。",
+    "a": "だけあって",
+    "o": [
+     "だけあって",
+     "うちに",
+     "にもかかわらず",
+     "ところに"
+    ],
+    "en": "As expected of a professional, you work fast.",
+    "why": "だけあって gives the expected good result that matches a status, 'as expected of a pro'; だけでは, だけでも and だけから cannot express this."
+   },
+   {
+    "s": "長く練習した___、演奏がとても安定しています。",
+    "a": "だけあって",
+    "o": [
+     "ものの",
+     "だけあって",
+     "ばかりに",
+     "うちに"
+    ],
+    "en": "As you would expect from all that practice, the performance is very steady.",
+    "why": "だけあって links long practice to the fittingly steady result; the other forms mean 'only' in ways that do not fit this praise."
+   },
+   {
+    "s": "楽しみにしていた___、中止と聞いてがっかりしました。",
+    "a": "だけに",
+    "o": [
+     "ばかりに",
+     "くせに",
+     "だけに",
+     "うちに"
+    ],
+    "en": "Precisely because I had been looking forward to it, I was disappointed to hear it was cancelled.",
+    "why": "だけに shows the feeling is stronger precisely because of the expectation; だけあって praises an expected good quality and does not fit disappointment."
+   },
+   {
+    "s": "有名な店___、客が次々に来ます。",
+    "a": "だけあって",
+    "o": [
+     "ものの",
+     "ばかりに",
+     "ままに",
+     "だけあって"
+    ],
+    "en": "As expected of a famous shop, customers keep coming one after another.",
+    "why": "だけあって presents the stream of customers as exactly what a famous shop would attract; だけでは, だけでも and だけから cannot do this."
    }
   ],
   "okage-sei": [
@@ -16131,6 +20259,54 @@
     ],
     "en": "I object precisely because I care about you.",
     "why": "あなたのためを思うからこそ stresses concern for the listener as the reason the speaker objects."
+   },
+   {
+    "s": "毎日練習した___、試合で勝つことができました。",
+    "a": "からこそ",
+    "o": [
+     "からこそ",
+     "からには",
+     "からといって",
+     "からでは"
+    ],
+    "en": "It is precisely because I practised every day that I was able to win the match.",
+    "why": "からこそ stresses the one real reason, 'precisely because'; からには expresses resolve and からといって means 'just because', so neither fits."
+   },
+   {
+    "s": "大切な友達___、本当のことを言いたいのです。",
+    "a": "だからこそ",
+    "o": [
+     "ばかり",
+     "だからこそ",
+     "どころか",
+     "からといって"
+    ],
+    "en": "It is precisely because you are an important friend that I want to tell you the truth.",
+    "why": "A noun needs だからこそ, with だ before からこそ; 友達からこそ drops the necessary だ and the other forms are ungrammatical."
+   },
+   {
+    "s": "失敗を経験した___、人の気持ちが分かるようになりました。",
+    "a": "からこそ",
+    "o": [
+     "からには",
+     "からといって",
+     "からこそ",
+     "のくせに"
+    ],
+    "en": "It is precisely because I experienced failure that I came to understand other people's feelings.",
+    "why": "からこそ singles out the experience of failure as the reason for the change; からには and からといって would give resolve or dismissal instead."
+   },
+   {
+    "s": "家族の支えがあった___、ここまで来られました。",
+    "a": "からこそ",
+    "o": [
+     "からには",
+     "からといって",
+     "からでは",
+     "からこそ"
+    ],
+    "en": "It is precisely because my family supported me that I have been able to come this far.",
+    "why": "あったからこそ emphasises the family's support as the decisive reason; the distractors express resolve, 'just because' or an ungrammatical form."
    }
   ],
   "bakari-ni": [
@@ -16353,6 +20529,54 @@
     ],
     "en": "I want to see many countries while I'm young.",
     "why": "若いうちに describes doing something within the period of being young."
+   },
+   {
+    "s": "雨が___、洗濯物を取り込みましょう。",
+    "a": "降らないうちに",
+    "o": [
+     "降らないうちに",
+     "くせに",
+     "とおりに",
+     "ならなく"
+    ],
+    "en": "Let us bring in the laundry before it rains.",
+    "why": "ないうちに means 'before' a change happens, so 降らないうちに is 'before it rains'; うちは, うちが and うちを cannot mark this timing."
+   },
+   {
+    "s": "本を___、電車は駅に着きました。",
+    "a": "読んでいるうちに",
+    "o": [
+     "ならなく",
+     "読んでいるうちに",
+     "ならず",
+     "いて"
+    ],
+    "en": "While I was reading a book, the train arrived at the station.",
+    "why": "ているうちに means 'while' an ongoing action continues and something else happens; the other particles after うち do not express this."
+   },
+   {
+    "s": "___、庭の掃除を終えましょう。",
+    "a": "明るいうちに",
+    "o": [
+     "なれない",
+     "かわりに",
+     "明るいうちに",
+     "まえに"
+    ],
+    "en": "Let us finish cleaning the garden while it is still light.",
+    "why": "An い-adjective plus うちに means 'while it is still...', urging action before dark; うちは, うちが and うちを are ungrammatical here."
+   },
+   {
+    "s": "子どもが___、仕事を進めました。",
+    "a": "寝ているうちに",
+    "o": [
+     "ならなく",
+     "くせに",
+     "あとで",
+     "寝ているうちに"
+    ],
+    "en": "While the child was sleeping, I got on with my work.",
+    "why": "寝ているうちに marks the period during which the work was done; only うちに, not うちは, うちが or うちを, expresses this time span."
    }
   ],
   "tsutsu": [
@@ -16501,6 +20725,54 @@
     ],
     "en": "The more you look at this picture, the more depth it has.",
     "why": "ほど completes the more... the more pattern."
+   },
+   {
+    "s": "漢字は書け___書くほど、覚えやすくなります。",
+    "a": "ば",
+    "o": [
+     "ば",
+     "と",
+     "たら",
+     "ばかり"
+    ],
+    "en": "The more you write kanji, the easier they become to remember.",
+    "why": "The pattern is the ば-form plus the dictionary form and ほど, giving 書けば書くほど; と, たら and なら cannot start this 'the more' pattern."
+   },
+   {
+    "s": "値段が高ければ高い___、品質がいいとは限りません。",
+    "a": "ほど",
+    "o": [
+     "ばかり",
+     "ほど",
+     "やら",
+     "近くて"
+    ],
+    "en": "A higher price does not necessarily mean better quality.",
+    "why": "高ければ高いほど completes 'the higher, the...'; だけ, くらい and ばかり cannot follow the repeated adjective in this pattern."
+   },
+   {
+    "s": "話せば話す___、日本語に慣れてきます。",
+    "a": "ほど",
+    "o": [
+     "ばかり",
+     "たら",
+     "ほど",
+     "て"
+    ],
+    "en": "The more you speak, the more used to Japanese you become.",
+    "why": "話せば話すほど is the 'the more you speak, the more...' pattern; だけ, くらい and ばかり do not complete it grammatically."
+   },
+   {
+    "s": "調べれ___調べるほど、疑問が増えてきました。",
+    "a": "ば",
+    "o": [
+     "と",
+     "たら",
+     "近さ",
+     "ば"
+    ],
+    "en": "The more I investigated, the more questions I had.",
+    "why": "調べれば調べるほど uses the ば-form to start 'the more... the more'; 調べれと, 調べれたら and 調べれなら are not valid forms here."
    }
   ],
   "dokoro-ka": [
@@ -16723,6 +20995,54 @@
     ],
     "en": "I came close to missing the last train.",
     "why": "乗り遅れるところだった with もう少しで expresses narrowly avoiding missing the last train."
+   },
+   {
+    "s": "危うく大事な書類をなくす___。",
+    "a": "ところでした",
+    "o": [
+     "ところでした",
+     "ところを",
+     "ところに",
+     "つつ"
+    ],
+    "en": "I nearly lost some important documents.",
+    "why": "Dictionary form plus ところでした means something nearly happened, so なくすところでした is correct; ところに, ところが and ところを cannot form it."
+   },
+   {
+    "s": "階段でつまずいて、転ぶ___。",
+    "a": "ところだった",
+    "o": [
+     "わけ",
+     "ところだった",
+     "ところが",
+     "もの"
+    ],
+    "en": "I tripped on the stairs and nearly fell.",
+    "why": "転ぶところだった means 'I almost fell' but did not; adding に, が or を after ところ breaks the 'nearly' expression."
+   },
+   {
+    "s": "電話がなければ、会議の時間を間違える___。",
+    "a": "ところでした",
+    "o": [
+     "もの",
+     "ところに",
+     "ところでした",
+     "まで"
+    ],
+    "en": "If it had not been for the phone call, I would have mistaken the meeting time.",
+    "why": "間違えるところでした shows the mistake was narrowly avoided; the forms with ところに, ところが or ところを are ungrammatical."
+   },
+   {
+    "s": "あやうく熱いお茶をこぼす___。",
+    "a": "ところだった",
+    "o": [
+     "ため",
+     "はず",
+     "わけ",
+     "ところだった"
+    ],
+    "en": "I nearly spilled the hot tea.",
+    "why": "あやうく plus dictionary form and ところだった means 'nearly did' something; ところにだった and the other options are not valid forms."
    }
   ],
   "kakeru-kakeru": [
@@ -16871,6 +21191,54 @@
     ],
     "en": "I was warned by the teacher not to forget my homework.",
     "why": "注意された is the passive of 注意する, reporting that the teacher warned the speaker not to forget homework."
+   },
+   {
+    "s": "先生は生徒に、廊下を___注意しました。",
+    "a": "走らないように",
+    "o": [
+     "走らないように",
+     "用心",
+     "ところに",
+     "そうに"
+    ],
+    "en": "The teacher warned the students not to run in the corridor.",
+    "why": "ように注意する reports an instruction indirectly, here 走らないように; ことに, ために and ほどに cannot introduce the content of the warning."
+   },
+   {
+    "s": "母は私に、野菜を___言いました。",
+    "a": "食べるように",
+    "o": [
+     "用心",
+     "食べるように",
+     "うえに",
+     "ものに"
+    ],
+    "en": "My mother told me to eat my vegetables.",
+    "why": "ように言う reports what someone was told to do, giving 食べるように言いました; ことに言う and the other forms are ungrammatical."
+   },
+   {
+    "s": "上司に、資料を明日までに___頼まれました。",
+    "a": "用意するように",
+    "o": [
+     "用心",
+     "うちに",
+     "用意するように",
+     "ところに"
+    ],
+    "en": "My boss asked me to prepare the materials by tomorrow.",
+    "why": "ように頼まれる means being asked to do something, so 用意するように頼まれました is correct; ことに, ために and ほどに do not fit."
+   },
+   {
+    "s": "コーチに、毎日ストレッチを___言われました。",
+    "a": "するように",
+    "o": [
+     "そうに",
+     "ことに",
+     "ところに",
+     "するように"
+    ],
+    "en": "My coach told me to stretch every day.",
+    "why": "するように言われました reports an instruction received from the coach; ことに, ために and ほどに cannot mark the instructed action."
    }
   ],
   "you-ni-naru-b2": [
@@ -17093,6 +21461,54 @@
     ],
     "en": "This fish is in danger of extinction.",
     "why": "絶滅するおそれがある expresses a risk of extinction, not a confirmed outcome."
+   },
+   {
+    "s": "強い風で看板が落ちる___があります。",
+    "a": "おそれ",
+    "o": [
+     "おそれ",
+     "つもり",
+     "がたい",
+     "かたい"
+    ],
+    "en": "There is a risk that the sign will fall in the strong wind.",
+    "why": "おそれがある follows a plain verb to warn of a feared possibility; つもり expresses a person's intention, and かねない or かもしれない cannot be followed by があります here."
+   },
+   {
+    "s": "この薬は眠気を起こし___ので、運転前に飲まないでください。",
+    "a": "かねない",
+    "o": [
+     "おどろき",
+     "かねない",
+     "まま",
+     "かたい"
+    ],
+    "en": "This medicine could make you sleepy, so please do not take it before driving.",
+    "why": "The verb stem plus かねない warns that a bad result may well happen; おそれ and つもり need a plain verb before them, and かねなく cannot connect to ので."
+   },
+   {
+    "s": "情報をそのまま公開すると、個人が特定される___があります。",
+    "a": "おそれ",
+    "o": [
+     "つもり",
+     "予定",
+     "おそれ",
+     "はず"
+    ],
+    "en": "If the information is published as it is, there is a risk that individuals will be identified.",
+    "why": "おそれがある marks an undesirable possibility after a plain verb; つもり and 予定 imply intention or a schedule, and かねない cannot take があります."
+   },
+   {
+    "s": "急いで直さないと、機械が止まってしまい___。",
+    "a": "かねない",
+    "o": [
+     "はず",
+     "ばかり",
+     "かたい",
+     "かねない"
+    ],
+    "en": "If we do not repair it quickly, the machine may well stop working.",
+    "why": "A verb stem plus かねない means a bad outcome is quite possible; おそれです and つもりです do not attach to a verb stem, and かねなく leaves the sentence unfinished."
    }
   ],
   "kaneru-gatai": [
@@ -17241,6 +21657,54 @@
     ],
     "en": "Looking at the facts, I must admit he is right.",
     "why": "The set phrase ends in 得ない."
+   },
+   {
+    "s": "上司に頼まれた以上、引き受け___を得ません。",
+    "a": "ざる",
+    "o": [
+     "ざる",
+     "すまない",
+     "いられない",
+     "ない"
+    ],
+    "en": "Since my boss asked me, I have no choice but to take it on.",
+    "why": "ざるを得ない attaches to the negative stem without ない, so 引き受けざる is correct; adding ない, る or た before ざる breaks the fixed form."
+   },
+   {
+    "s": "彼は招待された以上、来ざるを___。",
+    "a": "得ない",
+    "o": [
+     "ない",
+     "得ない",
+     "いられない",
+     "ず"
+    ],
+    "en": "Since he has been invited, he has no choice but to come.",
+    "why": "The fixed pattern is ざるを得ない, so only 得ない completes it; 得る, 得ます and 得たい never follow ざるを in this expression."
+   },
+   {
+    "s": "体調が悪くても、今日の発表はせ___を得ません。",
+    "a": "ざる",
+    "o": [
+     "いられない",
+     "ぬの",
+     "ざる",
+     "できない"
+    ],
+    "en": "Even though I feel unwell, I have no choice but to give today's presentation.",
+    "why": "する has the special negative stem せ before ざるを得ない; するざる, しないざる and しざる are all incorrect forms of this pattern."
+   },
+   {
+    "s": "道が通行止めなので、遠回りせざるを___。",
+    "a": "得ません",
+    "o": [
+     "できない",
+     "ぬの",
+     "ないで",
+     "得ません"
+    ],
+    "en": "The road is closed, so we have no choice but to take a detour.",
+    "why": "The polite form of the pattern is ざるを得ません; 得ます, 得ました and 得たいです cannot follow ざるを because 得ない is part of the fixed expression."
    }
   ],
   "nai-wake-ni-wa": [
@@ -17463,6 +21927,54 @@
     ],
     "en": "Waiting alone, I'm terribly anxious.",
     "why": "不安でたまりません expresses extreme anxiety about waiting alone."
+   },
+   {
+    "s": "夏の午後、部屋が蒸し暑くて___。",
+    "a": "たまらない",
+    "o": [
+     "たまらない",
+     "たまります",
+     "たまりました",
+     "かまわない"
+    ],
+    "en": "On a summer afternoon, the room is unbearably hot and humid.",
+    "why": "An i-adjective in the くて form plus たまらない expresses an unbearable feeling; the affirmative たまります, たまりました and たまるでしょう do not form this pattern."
+   },
+   {
+    "s": "明日の発表が気になって___がない。",
+    "a": "しかた",
+    "o": [
+     "かまわない",
+     "しかた",
+     "しかけ",
+     "すまない"
+    ],
+    "en": "I cannot stop worrying about tomorrow's presentation.",
+    "why": "てしかたがない is a fixed pattern for a feeling one cannot control, so the particle must be が; を, に and で do not complete the expression."
+   },
+   {
+    "s": "試験に受かって、うれしくて___。",
+    "a": "しかたがない",
+    "o": [
+     "たまります",
+     "しかけ",
+     "しかたがない",
+     "かまわない"
+    ],
+    "en": "I passed the exam and I am so happy I can hardly stand it.",
+    "why": "くてしかたがない expresses an overwhelming feeling; しかたをありません and しかたにありません use the wrong particle, and たまります is not the negative form the pattern needs."
+   },
+   {
+    "s": "足がかゆくて___。",
+    "a": "たまりません",
+    "o": [
+     "たまります",
+     "たまりました",
+     "みかた",
+     "たまりません"
+    ],
+    "en": "My foot itches unbearably.",
+    "why": "The polite form is てたまりません for an unbearable sensation; the affirmative forms たまります, たまりました and たまるでしょう cannot express this meaning."
    }
   ],
   "tagaru-garu": [
@@ -17611,6 +22123,54 @@
     ],
     "en": "No parking here.",
     "why": "車を止めるべからず is an old-fashioned prohibition against parking here."
+   },
+   {
+    "s": "図書室では大声で話す___。",
+    "a": "べからず",
+    "o": [
+     "べからず",
+     "を",
+     "たら",
+     "てから"
+    ],
+    "en": "Do not speak loudly in the library room.",
+    "why": "べからず follows the dictionary form in written prohibitions, so 話すべからず is correct; てはならない would need the te-form 話して, and ない or た cannot precede べからず here."
+   },
+   {
+    "s": "試験中、携帯電話を使って___ならない。",
+    "a": "は",
+    "o": [
+     "を",
+     "は",
+     "ずは",
+     "ずして"
+    ],
+    "en": "You must not use a mobile phone during the exam.",
+    "why": "The prohibition pattern is verb-てはならない, so the particle is は; が, を and にも cannot stand between て and ならない."
+   },
+   {
+    "s": "他人の日記を勝手に___。",
+    "a": "読んではならない",
+    "o": [
+     "ざる",
+     "まじき",
+     "読んではならない",
+     "ずして"
+    ],
+    "en": "You must not read someone else's diary without permission.",
+    "why": "てはならない needs the te-form, giving 読んではならない; 読むてはならない and 読んでべからず mix the two patterns, and べからず needs the dictionary form, not 読んだ."
+   },
+   {
+    "s": "この薬は子どもが飲んで___。",
+    "a": "はならない",
+    "o": [
+     "てから",
+     "へ",
+     "に",
+     "はならない"
+    ],
+    "en": "Children must not take this medicine.",
+    "why": "飲んではならない is the standard written prohibition; はなります is not a prohibition, and が or を cannot replace は in てはならない."
    }
   ],
   "moraemasenka": [
@@ -17833,6 +22393,54 @@
     ],
     "en": "If that rumor isn’t true, why did it spread so widely?",
     "why": "事実でないとすると assumes the rumor is untrue and reasons from that premise; しよう, した and して cannot form とすると."
+   },
+   {
+    "s": "海外で暮らす___、まず言葉を勉強したいです。",
+    "a": "としたら",
+    "o": [
+     "としたら",
+     "しなくて",
+     "せいで",
+     "しては"
+    ],
+    "en": "If I were to live abroad, I would first like to study the language.",
+    "why": "としたら introduces a hypothetical situation and a wish or question follows; とすたら, としらた and としたらば are not real forms of this pattern."
+   },
+   {
+    "s": "彼の説明が正しい___、犯人は近くにいたことになります。",
+    "a": "とすれば",
+    "o": [
+     "にしては",
+     "とすれば",
+     "せいで",
+     "くせに"
+    ],
+    "en": "If his explanation is correct, the culprit must have been nearby.",
+    "why": "とすれば sets up an assumption from which a conclusion is drawn; とすれは, としれば and とすればに are malformed versions of the expression."
+   },
+   {
+    "s": "明日雨が降る___、遠足は中止になるでしょう。",
+    "a": "とすると",
+    "o": [
+     "しなくて",
+     "せいで",
+     "とすると",
+     "しよう"
+    ],
+    "en": "If it rains tomorrow, the school trip will probably be cancelled.",
+    "why": "とすると assumes a situation and states the likely result; とすれと, としたらと and とするだと are not grammatical forms."
+   },
+   {
+    "s": "一人で店を開く___、どんな店にしたいですか。",
+    "a": "とすれば",
+    "o": [
+     "ところで",
+     "にしては",
+     "した",
+     "とすれば"
+    ],
+    "en": "If you were to open a shop on your own, what kind of shop would you want?",
+    "why": "とすれば presents a hypothetical case before a question; としれは, とすれは and とすればか distort the fixed form and are ungrammatical."
    }
   ],
   "ta-toshite-mo": [
@@ -17981,6 +22589,54 @@
     ],
     "en": "Barring special circumstances, the schedule won't change.",
     "why": "ないかぎり expresses unless."
+   },
+   {
+    "s": "練習を続け___、上達は望めません。",
+    "a": "ないかぎり",
+    "o": [
+     "ないかぎり",
+     "ばかり",
+     "わけ",
+     "たび"
+    ],
+    "en": "Unless you keep practising, you cannot expect to improve.",
+    "why": "ないかぎり means 'unless' and pairs with a negative result; を or に cannot follow かぎり here, and るかぎり would mean 'as long as you practise', the opposite of the result."
+   },
+   {
+    "s": "私の知る___、その店は日曜も開いています。",
+    "a": "かぎり",
+    "o": [
+     "たび",
+     "かぎり",
+     "ないばかり",
+     "ないほど"
+    ],
+    "en": "As far as I know, that shop is open on Sundays too.",
+    "why": "知るかぎり means 'as far as I know' with no particle before かぎり; のかぎり is wrong, and に or で cannot follow かぎり in this expression."
+   },
+   {
+    "s": "健康でいる___、仕事を続けたいです。",
+    "a": "かぎり",
+    "o": [
+     "ないばかり",
+     "たび",
+     "かぎり",
+     "ばかり"
+    ],
+    "en": "As long as I stay healthy, I want to keep working.",
+    "why": "ているかぎり means 'as long as' a state continues; のかぎり is ungrammatical after a verb, and で or に cannot be added after かぎり here."
+   },
+   {
+    "s": "連絡が___、こちらからは動きません。",
+    "a": "ないかぎり",
+    "o": [
+     "ほど",
+     "ばかり",
+     "ないほど",
+     "ないかぎり"
+    ],
+    "en": "Unless we hear from them, we will not take any action on our side.",
+    "why": "ないかぎり sets the condition 'unless' before a negative main clause; を, に and で cannot follow かぎり in this fixed pattern."
    }
   ],
   "nara-no": [
@@ -18203,6 +22859,54 @@
     ],
     "en": "Why, it's already past the appointed time!",
     "why": "過ぎているじゃないか expresses surprise or reproach at realizing the agreed time has already passed."
+   },
+   {
+    "s": "この料理、思ったよりおいしい___か。",
+    "a": "じゃない",
+    "o": [
+     "じゃない",
+     "じゃなく",
+     "だ",
+     "じゃなくて"
+    ],
+    "en": "This dish is tastier than I expected, isn't it!",
+    "why": "An i-adjective takes じゃないか for a surprised or emphatic 'isn't it'; じゃなく cannot end the sentence, and じゃありません or ではないです do not attach to an i-adjective."
+   },
+   {
+    "s": "さあ、みんなで歌おう___。",
+    "a": "じゃないか",
+    "o": [
+     "でも",
+     "じゃないか",
+     "へは",
+     "じゃなく"
+    ],
+    "en": "Come on, let's all sing together!",
+    "why": "The volitional form plus じゃないか makes an encouraging suggestion; じゃなくか, じゃあるか and じゃなかろうか are not forms of this expression."
+   },
+   {
+    "s": "あれ、鍵がここにある___か。",
+    "a": "じゃない",
+    "o": [
+     "じゃなく",
+     "には",
+     "じゃない",
+     "に"
+    ],
+    "en": "Oh look, the key is right here, isn't it!",
+    "why": "A plain verb plus じゃないか expresses surprised discovery; じゃなく cannot close the sentence, and じゃありません or ではないです do not follow a plain verb this way."
+   },
+   {
+    "s": "この町は静か___。",
+    "a": "じゃないか",
+    "o": [
+     "で",
+     "の",
+     "だ",
+     "じゃないか"
+    ],
+    "en": "This town is quiet, isn't it!",
+    "why": "A na-adjective stem takes じゃないか for an emphatic observation; じゃなくか, じゃあるか and じゃなかろうか are malformed and ungrammatical."
    }
   ],
   "yoo-da-hearsay": [
@@ -18351,6 +23055,54 @@
     ],
     "en": "One should not waste food.",
     "why": "食べ物を粗末にするものではない uses V-るものではない to express the general norm against wasting food."
+   },
+   {
+    "s": "子どものころ、祖母の家でよく餅を___。",
+    "a": "ついたものだ",
+    "o": [
+     "ついたものだ",
+     "ものに",
+     "ものは",
+     "ばかり"
+    ],
+    "en": "When I was a child, we often used to pound rice cakes at my grandmother's house.",
+    "why": "Past verb plus ものだ recalls a repeated past habit, so ついたものだ fits 子どものころ; the present つくものだ states a general truth, and ついている or つくだろう cannot express the memory."
+   },
+   {
+    "s": "人の話は最後まで聞く___だ。",
+    "a": "もの",
+    "o": [
+     "ものか",
+     "もの",
+     "まま",
+     "ものに"
+    ],
+    "en": "You should listen to people through to the end.",
+    "why": "Dictionary form plus ものだ states a general truth or what one should do; ものではないだ, ものなだ and ものかだ are ungrammatical endings."
+   },
+   {
+    "s": "困っている人を___。",
+    "a": "笑うものではない",
+    "o": [
+     "ばかりだ",
+     "ばかり",
+     "笑うものではない",
+     "ものを"
+    ],
+    "en": "You should not laugh at someone who is in trouble.",
+    "why": "Dictionary form plus ものではない means one should not do something; 笑ってものではない uses the wrong verb form, and ものなだ or ものかだ are not real endings."
+   },
+   {
+    "s": "学生時代は、毎朝早く起きて走った___です。",
+    "a": "もの",
+    "o": [
+     "ものか",
+     "ばかりだ",
+     "はず",
+     "もの"
+    ],
+    "en": "In my student days, I used to get up early every morning and run.",
+    "why": "Past verb plus ものです politely recalls a past habit; ものなです, ものかです and ものだです combine endings that cannot go together."
    }
   ],
   "no-dewa-nai-ka": [
@@ -18573,6 +23325,54 @@
     ],
     "en": "How is the first kanji read in the word for a volcano?",
     "why": "火山 is read かざん, using the on-reading か of 火. The reading of 山 is voiced to ざん in this word."
+   },
+   {
+    "s": "「電車」の「電」の読みは___。",
+    "a": "でん",
+    "o": [
+     "でん",
+     "ひ",
+     "くさ",
+     "せん"
+    ],
+    "en": "In the word for 'train', the first character is read 'den'.",
+    "why": "In a compound word the on'yomi でん is used for 電; てん and れん are readings of other characters, and でんき is the reading of the whole word 電気, not of 電 alone."
+   },
+   {
+    "s": "「雨」だけで読むときの読みは___。",
+    "a": "あめ",
+    "o": [
+     "あき",
+     "あめ",
+     "がわ",
+     "くう"
+    ],
+    "en": "When the character for rain stands alone, it is read 'ame'.",
+    "why": "A single kanji for a native word takes the kun'yomi あめ; う is the on'yomi used in compounds, あま appears only before another element, and うり is not a reading of 雨."
+   },
+   {
+    "s": "「学校」の「校」の読みは___。",
+    "a": "こう",
+    "o": [
+     "もの",
+     "せん",
+     "こう",
+     "から"
+    ],
+    "en": "In the word for 'school', the second character is read 'kou'.",
+    "why": "校 takes the on'yomi こう in the compound 学校; きょう and ごう belong to other characters, and こうい is not a reading of this single character."
+   },
+   {
+    "s": "「手紙」の「手」の読みは___。",
+    "a": "て",
+    "o": [
+     "がわ",
+     "くさ",
+     "もの",
+     "て"
+    ],
+    "en": "In the word for 'letter', the first character is read 'te'.",
+    "why": "手紙 is a native compound, so 手 keeps its kun'yomi て; しゅ is the on'yomi, た appears in a few special compounds, and てん is not a reading of 手."
    }
   ],
   "jukugo-structure": [
@@ -18721,6 +23521,54 @@
     ],
     "en": "There is warmth in the way he speaks.",
     "why": "み expresses a felt quality, as in 温かみ."
+   },
+   {
+    "s": "この坂の険し___は、地図では分かりません。",
+    "a": "さ",
+    "o": [
+     "さ",
+     "み",
+     "け",
+     "そう"
+    ],
+    "en": "The steepness of this slope cannot be seen from the map.",
+    "why": "The stem of an i-adjective plus さ names a measurable quality, giving 険しさ; 険しみ is not a word, and さみ or いさ cannot form this noun."
+   },
+   {
+    "s": "夕焼けで、空に赤___が差してきました。",
+    "a": "み",
+    "o": [
+     "そう",
+     "み",
+     "く",
+     "め"
+    ],
+    "en": "A reddish tinge began to spread across the sky at sunset.",
+    "why": "赤み means a reddish tinge and is one of the set words formed with み; 赤さ would name the degree of redness and does not go with 差してきました, and みさ or さみ are not suffixes."
+   },
+   {
+    "s": "夜の森の静か___に耳を澄ましました。",
+    "a": "さ",
+    "o": [
+     "み",
+     "け",
+     "さ",
+     "な"
+    ],
+    "en": "I listened intently to the quietness of the forest at night.",
+    "why": "A na-adjective stem plus さ makes an abstract noun, giving 静かさ; 静かみ is not a word, and なさ or さみ cannot nominalize 静か."
+   },
+   {
+    "s": "彼はさらなる高___を目指しています。",
+    "a": "み",
+    "o": [
+     "な",
+     "く",
+     "め",
+     "み"
+    ],
+    "en": "He is aiming for even greater heights.",
+    "why": "高み means a high place or higher level and is the set form with み; 高さ means measurable height and cannot be what he aims for here, and みさ or さみ are not suffixes."
    }
   ],
   "mei-kanji-prefix": [
@@ -19091,6 +23939,54 @@
     ],
     "en": "The fee revision takes effect next fiscal year.",
     "why": "改定 is the noun for revising something such as fees."
+   },
+   {
+    "s": "新しい駅の___は来年の春の予定です。",
+    "a": "開業",
+    "o": [
+     "開業",
+     "開く",
+     "開いた",
+     "終わる"
+    ],
+    "en": "The opening of the new station is scheduled for next spring.",
+    "why": "Written nominal style uses the action noun 開業 as the topic before は; the verb forms 開く, 開いた and 開業する cannot stand as the subject noun here."
+   },
+   {
+    "s": "映画の___は来月の予定です。",
+    "a": "公開",
+    "o": [
+     "開く",
+     "公開",
+     "改札",
+     "売った"
+    ],
+    "en": "The release of the film is scheduled for next month.",
+    "why": "公開 is the action noun meaning a film's release, so 映画の公開は is correct; 公開する, 公ける and 公開した are verb forms and cannot be the topic noun."
+   },
+   {
+    "s": "橋の修理の___は来月末の見込みです。",
+    "a": "完了",
+    "o": [
+     "終わる",
+     "終わった",
+     "完了",
+     "売って"
+    ],
+    "en": "The completion of the bridge repairs is expected at the end of next month.",
+    "why": "修理の完了は uses the action noun 完了 in formal written style; 完了する, 終わる and 終わった are verbs and cannot follow の as the topic."
+   },
+   {
+    "s": "新制度の___は来年度からの見込みです。",
+    "a": "導入",
+    "o": [
+     "注意",
+     "中心",
+     "中立",
+     "導入"
+    ],
+    "en": "The introduction of the new system is expected from next fiscal year.",
+    "why": "導入 is the formal action noun for introducing a system; 導入する, 入れる and 入れた are verb forms and do not fit the noun-topic pattern 新制度の___は."
    }
   ],
   "da-dearu": [
@@ -19239,6 +24135,54 @@
     ],
     "en": "That method may not be very good.",
     "why": "かもしれません is the fixed pattern for possibility."
+   },
+   {
+    "s": "その案は予算の面で難しい___。",
+    "a": "かもしれません",
+    "o": [
+     "かもしれません",
+     "たくさん",
+     "いろう",
+     "あろう"
+    ],
+    "en": "That proposal might be difficult in terms of the budget.",
+    "why": "かもしれません softens a judgement into a possibility; かもありません, かもいません and かもれしません are not real forms of this hedging expression."
+   },
+   {
+    "s": "その計画は、少し無理がある___かと思います。",
+    "a": "のではない",
+    "o": [
+     "くれよう",
+     "のではない",
+     "たびたび",
+     "が"
+    ],
+    "en": "I think that plan might be a little unrealistic.",
+    "why": "のではないかと思います is a soft way to give an opinion; のないか and のがか are ungrammatical, and のではないです cannot be followed by かと思います."
+   },
+   {
+    "s": "すみません、___お名前を教えていただけますか。",
+    "a": "ちょっと",
+    "o": [
+     "たびたび",
+     "あろう",
+     "ちょっと",
+     "に"
+    ],
+    "en": "Excuse me, could you tell me your name?",
+    "why": "ちょっと softens a request and makes it sound less abrupt; なかなか and かなり describe degree and do not fit, and 少々 cannot modify asking for a name."
+   },
+   {
+    "s": "申し訳ございません。___お時間をいただけますでしょうか。",
+    "a": "少々",
+    "o": [
+     "よ",
+     "に",
+     "いろう",
+     "少々"
+    ],
+    "en": "I am very sorry, but could I have a little of your time?",
+    "why": "少々 politely means 'a little' and softens the request for time; なかなか, かなり and ずいぶん mean 'quite' or 'considerably' and would make the request sound demanding."
    }
   ],
   "opinion-phrases": [
@@ -19461,6 +24405,54 @@
     ],
     "en": "Please evacuate following the staff's instructions.",
     "why": "に従って expresses following instructions."
+   },
+   {
+    "s": "子どもの成長___、服のサイズを変えていきます。",
+    "a": "に応じて",
+    "o": [
+     "に応じて",
+     "にわたって",
+     "先立って",
+     "に対して"
+    ],
+    "en": "We change the size of the clothes according to the child's growth.",
+    "why": "に応じて means changing in line with something that varies, here the child's growth; に反して means the opposite, and に応じるて or に応じで are malformed."
+   },
+   {
+    "s": "安全のため、係員の指示___、列に並んでください。",
+    "a": "に従って",
+    "o": [
+     "反して",
+     "に従って",
+     "かけて",
+     "対して"
+    ],
+    "en": "For safety, please follow the staff member's instructions and line up.",
+    "why": "に従って means following instructions or rules, which fits 安全のため; に逆らって means defying them, and に従うて or に従いで are not correct forms."
+   },
+   {
+    "s": "気温の変化___、服装を調整します。",
+    "a": "に応じて",
+    "o": [
+     "に対して",
+     "かけて",
+     "に応じて",
+     "対して"
+    ],
+    "en": "I adjust my clothing according to changes in temperature.",
+    "why": "に応じて is used when something changes in response to a varying condition like temperature; に反して would mean going against it, and the other two forms are malformed."
+   },
+   {
+    "s": "マニュアル___、機械を点検してください。",
+    "a": "に従って",
+    "o": [
+     "かけて",
+     "対して",
+     "にとって",
+     "に従って"
+    ],
+    "en": "Please inspect the machine in accordance with the manual.",
+    "why": "に従って expresses acting in line with a manual or rule; に逆らって means doing the opposite, and に従うて or に従いを are ungrammatical."
    }
   ],
   "ni-hokanaranai": [
@@ -19608,6 +24600,54 @@
     ],
     "en": "Falling sales forced the company to cut staff.",
     "why": "人員の削減を余儀なくされた marks the unavoidable staff reduction with を."
+   },
+   {
+    "s": "洪水のため、住民は避難を___。",
+    "a": "余儀なくされました",
+    "o": [
+     "余儀なくされました",
+     "余儀なくしました",
+     "した",
+     "できた"
+    ],
+    "en": "Because of the flood, the residents were forced to evacuate.",
+    "why": "を余儀なくされる means being forced to do something, so the passive 余儀なくされました fits the residents; the active しました would make them force someone else, and the other two forms are malformed."
+   },
+   {
+    "s": "資金の不足が、店に閉店を余儀なく___。",
+    "a": "させました",
+    "o": [
+     "されました",
+     "させました",
+     "余儀なくさせました",
+     "に"
+    ],
+    "en": "The lack of funds forced the shop to close down.",
+    "why": "When a cause forces someone, を余儀なくさせる is used, giving させました; されました would make the lack of funds the one being forced, and the other forms are malformed."
+   },
+   {
+    "s": "選手はけがのため、出場の辞退___余儀なくされました。",
+    "a": "を",
+    "o": [
+     "に",
+     "させた",
+     "を",
+     "できた"
+    ],
+    "en": "Because of an injury, the athlete was forced to withdraw from the competition.",
+    "why": "The pattern takes を before 余儀なくされる, marking what the person is forced to do; に, が and は cannot stand in this position."
+   },
+   {
+    "s": "大雪により、列車は運転の見合わせを余儀___されました。",
+    "a": "なく",
+    "o": [
+     "なしに",
+     "なき",
+     "ない",
+     "なく"
+    ],
+    "en": "Due to heavy snow, the trains were forced to suspend operations.",
+    "why": "余儀なくされる is the fixed form, so なく is required; なしに, なくに and なき do not form this expression."
    }
   ],
   "ni-taeru": [
@@ -19830,6 +24870,54 @@
     ],
     "en": "We conduct new experiments building on last year's research results.",
     "why": "上で after a verb needs the た-form: 踏まえた上で = after taking into account; 踏まえて/踏まえに/踏まえよう cannot precede 上で."
+   },
+   {
+    "s": "アンケートの結果___踏まえて、メニューを改めました。",
+    "a": "を",
+    "o": [
+     "を",
+     "に",
+     "が",
+     "問わず"
+    ],
+    "en": "Based on the survey results, we revised the menu.",
+    "why": "を踏まえて means taking something as a basis, so the particle is を; に, が and は cannot precede 踏まえて in this pattern."
+   },
+   {
+    "s": "専門家の助言を___、新しい計画を立てました。",
+    "a": "踏まえて",
+    "o": [
+     "踏まえに",
+     "踏まえて",
+     "踏まえよう",
+     "へ"
+    ],
+    "en": "Based on the expert's advice, we drew up a new plan.",
+    "why": "助言を踏まえて means building on the advice; 踏んで would mean stepping on it, 踏まえに is not a connecting form, and 踏まえました cannot link to the next clause."
+   },
+   {
+    "s": "前年の実績を踏まえた___、今年の目標を決めます。",
+    "a": "上で",
+    "o": [
+     "が",
+     "で",
+     "上で",
+     "へ"
+    ],
+    "en": "Based on last year's results, we will decide this year's goals.",
+    "why": "を踏まえた上で means deciding after taking something into account; 上を, 上が and 上へ do not form this expression."
+   },
+   {
+    "s": "利用者の意見を___新しい制度が始まりました。",
+    "a": "踏まえた",
+    "o": [
+     "踏まえに",
+     "踏まえたの",
+     "限って",
+     "踏まえた"
+    ],
+    "en": "A new system based on users' opinions has started.",
+    "why": "を踏まえた modifies the following noun 新しい制度; 踏まえに and 踏まえました cannot modify a noun, and 踏んで would mean stepping on the opinions."
    }
   ],
   "ni-sai-shite": [
@@ -19978,6 +25066,54 @@
     ],
     "en": "With this, we bring the meeting to a close.",
     "why": "をもちまして is the formal form of をもって."
+   },
+   {
+    "s": "来月一日___もって、新しい料金が適用されます。",
+    "a": "を",
+    "o": [
+     "を",
+     "に",
+     "が",
+     "もった"
+    ],
+    "en": "The new fees will apply as of the first of next month.",
+    "why": "をもって marks a formal starting point in notices, so the particle is を; に, が and は cannot precede もって in this expression."
+   },
+   {
+    "s": "結果は、メールを___お知らせいたします。",
+    "a": "もって",
+    "o": [
+     "もちて",
+     "もって",
+     "に",
+     "もちますて"
+    ],
+    "en": "We will inform you of the result by email.",
+    "why": "をもって can mean 'by means of' in formal writing, as in notifying by email; もちに, もちて and もってに are not forms of this expression."
+   },
+   {
+    "s": "以上を___、本日の報告を終わります。",
+    "a": "もちまして",
+    "o": [
+     "もってまして",
+     "よって",
+     "もちまして",
+     "もちますて"
+    ],
+    "en": "With that, I will conclude today's report.",
+    "why": "をもちまして is the polite formal form used to close a report or ceremony; もってまして, もちましに and もってまし are malformed versions."
+   },
+   {
+    "s": "申込は金曜日を___締め切ります。",
+    "a": "もって",
+    "o": [
+     "もちて",
+     "が",
+     "とって",
+     "もって"
+    ],
+    "en": "Applications will close as of Friday.",
+    "why": "をもって with a date or day marks a formal deadline, giving 金曜日をもって; もちに, もちて and もってに do not form this expression."
    }
   ],
   "ni-kagiru": [
@@ -20200,6 +25336,54 @@
     ],
     "en": "Criticism arose over the textbook's wording.",
     "why": "The matter takes を before めぐって."
+   },
+   {
+    "s": "新しい公園の計画___めぐって、住民の意見が分かれています。",
+    "a": "を",
+    "o": [
+     "を",
+     "に",
+     "が",
+     "めぐり"
+    ],
+    "en": "Residents' opinions are divided over the plan for the new park.",
+    "why": "をめぐって marks the issue around which opinions clash, so the particle is を; に, が and は cannot precede めぐって here."
+   },
+   {
+    "s": "これは、失われた手紙を___物語です。",
+    "a": "めぐる",
+    "o": [
+     "めぐって",
+     "めぐる",
+     "めぐろう",
+     "が"
+    ],
+    "en": "This is a story revolving around a lost letter.",
+    "why": "をめぐる modifies a following noun, here 物語; めぐって cannot modify a noun, and めぐりに or めぐった do not form this pattern."
+   },
+   {
+    "s": "料金の値上げを___、利用者から不満の声が上がりました。",
+    "a": "めぐって",
+    "o": [
+     "めぐる",
+     "めぐろう",
+     "めぐって",
+     "が"
+    ],
+    "en": "Complaints rose from users over the fee increase.",
+    "why": "をめぐって connects the disputed issue to the main clause; めぐる needs a noun after it, and めぐりに or めぐった cannot link the clauses."
+   },
+   {
+    "s": "土地の利用を___議論が続いています。",
+    "a": "めぐる",
+    "o": [
+     "めぐって",
+     "が",
+     "めぐれ",
+     "めぐる"
+    ],
+    "en": "The debate over land use is continuing.",
+    "why": "をめぐる議論 means a debate centred on an issue, so めぐる modifies 議論; めぐって, めぐりに and めぐった cannot stand before the noun here."
    }
   ],
   "ni-itaru": [
@@ -20348,6 +25532,54 @@
     ],
     "en": "It may be summer break, but with so much homework I can't play.",
     "why": "夏休みとはいうものの acknowledges the summer vacation while contrasting it with having too much homework to play."
+   },
+   {
+    "s": "彼は若い___、仕事はとても丁寧です。",
+    "a": "とはいえ",
+    "o": [
+     "とはいえ",
+     "とはいえば",
+     "いうより",
+     "ものなら"
+    ],
+    "en": "Although he is young, his work is very careful.",
+    "why": "とはいえ follows the plain form to concede a point before a contrast; とはいえば, とはいえに and とはいえで are malformed forms."
+   },
+   {
+    "s": "値段は高い___、品質には満足しています。",
+    "a": "とはいうものの",
+    "o": [
+     "いうより",
+     "とはいうものの",
+     "ものなら",
+     "とすれば"
+    ],
+    "en": "Although the price is high, I am satisfied with the quality.",
+    "why": "とはいうものの concedes the high price before the contrasting satisfaction; the versions ending in に, へ or か do not form this concessive expression."
+   },
+   {
+    "s": "練習を始めたばかりだ___、彼女の演奏は見事です。",
+    "a": "とはいえ",
+    "o": [
+     "とはいえば",
+     "はいえば",
+     "とはいえ",
+     "として"
+    ],
+    "en": "Although she has only just started practising, her playing is splendid.",
+    "why": "Plain form だ plus とはいえ sets up the contrast; とはいえば, とはいえに and とはいえを are not grammatical forms of the expression."
+   },
+   {
+    "s": "一人暮らしは自由だ___、家事はすべて自分でしなければなりません。",
+    "a": "とはいうものの",
+    "o": [
+     "ことに",
+     "ものなら",
+     "いうより",
+     "とはいうものの"
+    ],
+    "en": "Although living alone is free, you have to do all the housework yourself.",
+    "why": "とはいうものの follows the plain form and introduces a contrasting drawback; the versions with に, が or へ cannot make this concession."
    }
   ],
   "tokoro-wo": [
@@ -20570,6 +25802,54 @@
     ],
     "en": "It is precisely because I care about your future that I’m giving you this advice.",
     "why": "考えればこそ emphasizes concern for the listener’s future as the reason for offering advice; のだ makes the explanation explicit."
+   },
+   {
+    "s": "皆が協力___、この計画は成功するのです。",
+    "a": "すればこそ",
+    "o": [
+     "すればこそ",
+     "ど",
+     "るこそ",
+     "と"
+    ],
+    "en": "It is precisely because everyone cooperates that this plan will succeed.",
+    "why": "The conditional すれば plus こそ stresses the one essential reason; するこそ, したらこそ and するばこそ do not form the ばこそ pattern."
+   },
+   {
+    "s": "子どもの将来を思え___、今のうちに貯金するのです。",
+    "a": "ばこそ",
+    "o": [
+     "るこそ",
+     "ばこそ",
+     "ばまで",
+     "て"
+    ],
+    "en": "It is precisely because I think of my child's future that I am saving now.",
+    "why": "思えばこそ uses the ば conditional plus こそ to emphasise the motive; たらこそ, るこそ and ばこそに are ungrammatical here."
+   },
+   {
+    "s": "引き受けた___、最後までやり遂げます。",
+    "a": "からには",
+    "o": [
+     "ものか",
+     "ても",
+     "からには",
+     "ど"
+    ],
+    "en": "Now that I have taken it on, I will see it through to the end.",
+    "why": "Plain past plus からには means 'now that' and implies resolve; からに, からでは and たらには do not form this expression."
+   },
+   {
+    "s": "十分な睡眠が取れ___、朝から頭が働くのです。",
+    "a": "ばこそ",
+    "o": [
+     "るこそ",
+     "ものか",
+     "まい",
+     "ばこそ"
+    ],
+    "en": "It is precisely because I get enough sleep that my mind works from the morning.",
+    "why": "取れればこそ combines the conditional of 取れる with こそ to stress the reason; たらこそ, るこそ and ばこそに cannot express this emphasis."
    }
   ],
   "kara-ni-wa": [
@@ -20718,6 +25998,54 @@
     ],
     "en": "We decided the presentation order class by class.",
     "why": "Noun plus ごとに gives the sense of for each unit."
+   },
+   {
+    "s": "この薬は食後、八時間___飲んでください。",
+    "a": "ごとに",
+    "o": [
+     "ごとに",
+     "たびに",
+     "ごとで",
+     "つど"
+    ],
+    "en": "Please take this medicine every eight hours after meals.",
+    "why": "A time interval plus ごとに means 'every' that interval; たびに follows verbs, not time nouns, and ごとで or ごとの cannot express the interval."
+   },
+   {
+    "s": "彼女は会う___、新しい話を聞かせてくれます。",
+    "a": "たびに",
+    "o": [
+     "たびで",
+     "たびに",
+     "がち",
+     "ずつ"
+    ],
+    "en": "Every time we meet, she tells me something new.",
+    "why": "Dictionary form plus たびに means 'every time' an action happens; たびで, たびを and たびが do not form this expression."
+   },
+   {
+    "s": "この道には百メートル___に標識があります。",
+    "a": "ごと",
+    "o": [
+     "たび",
+     "がち",
+     "ごと",
+     "っぱなし"
+    ],
+    "en": "There are signs every one hundred metres along this road.",
+    "why": "A distance plus ごとに means 'every' that distance, so ごと is required; たび follows verbs, and ごて or ごた are not words."
+   },
+   {
+    "s": "彼は旅行する___、写真をたくさん撮ります。",
+    "a": "たびに",
+    "o": [
+     "たびで",
+     "ずつに",
+     "っぱなし",
+     "たびに"
+    ],
+    "en": "Every time he travels, he takes a lot of photographs.",
+    "why": "するたびに means 'every time he travels'; たびで, たびを and たびが cannot follow the dictionary form in this pattern."
    }
   ],
   "ni-ataru": [
@@ -20940,6 +26268,54 @@
     ],
     "en": "If someone were to fall on this slope, they could be seriously injured.",
     "why": "転ぼうものなら uses the volitional form + ものなら to express a hypothetical action with a potentially harmful consequence."
+   },
+   {
+    "s": "提出期限を過ぎよう___、単位が取れなくなります。",
+    "a": "ものなら",
+    "o": [
+     "ものなら",
+     "しまい",
+     "しろう",
+     "こと"
+    ],
+    "en": "If you were to miss the submission deadline, you would lose the credit.",
+    "why": "The volitional form plus ものなら warns of a bad result, giving 過ぎようものなら; ことなら, ものに and ものが do not form this warning pattern."
+   },
+   {
+    "s": "彼の前でその話をし___ものなら、機嫌を損ねてしまいます。",
+    "a": "よう",
+    "o": [
+     "した",
+     "よう",
+     "して",
+     "しよ"
+    ],
+    "en": "If you were to bring up that topic in front of him, you would put him in a bad mood.",
+    "why": "ものなら needs the volitional form しよう before it; したものなら, しないものなら and してものなら are ungrammatical."
+   },
+   {
+    "s": "うっかり財布を落とそう___、大変なことになります。",
+    "a": "ものなら",
+    "o": [
+     "こと",
+     "かも",
+     "ものなら",
+     "もので"
+    ],
+    "en": "If you were carelessly to drop your wallet, it would be a serious problem.",
+    "why": "Volitional 落とそう plus ものなら warns what would happen; ことなら, ものでは and ものにも cannot complete the pattern."
+   },
+   {
+    "s": "試験中に携帯電話が___ものなら、退場させられます。",
+    "a": "鳴ろう",
+    "o": [
+     "して",
+     "もので",
+     "さえ",
+     "鳴ろう"
+    ],
+    "en": "If a mobile phone were to ring during the exam, you would be made to leave.",
+    "why": "ものなら follows the volitional form 鳴ろう to imagine a bad event; 鳴った, 鳴らない and 鳴って cannot stand before ものなら."
    }
   ],
   "to-iedomo": [
@@ -21088,6 +26464,54 @@
     ],
     "en": "I wonder if there isn't some good way.",
     "why": "いい方法はないものだろうか uses ものだろうか to express a hopeful search for a good method."
+   },
+   {
+    "s": "この重い荷物、どうにか運べない___か。",
+    "a": "もの",
+    "o": [
+     "もの",
+     "こと",
+     "か",
+     "なかろ"
+    ],
+    "en": "Isn't there some way to carry this heavy luggage?",
+    "why": "ないものか expresses a wish that something could be done, especially with どうにか; ないことか, ないものにか and ないものがか are ungrammatical."
+   },
+   {
+    "s": "何とか彼に連絡でき___。",
+    "a": "ないものでしょうか",
+    "o": [
+     "な",
+     "ないものでしょうか",
+     "ず",
+     "なけれ"
+    ],
+    "en": "I wonder if there is some way to contact him.",
+    "why": "ないものでしょうか politely wonders whether something might be possible; the versions with こと, ものに or ものが do not form the expression."
+   },
+   {
+    "s": "近くに静かな公園は___。",
+    "a": "ないものか",
+    "o": [
+     "なかったら",
+     "な",
+     "ないものか",
+     "ものを"
+    ],
+    "en": "I wish there were a quiet park nearby.",
+    "why": "ないものか after a noun with は expresses a wish for something that does not exist; ないことか, ないものに and ないものが cannot close the sentence this way."
+   },
+   {
+    "s": "何とか雨がやまない___。",
+    "a": "ものだろうか",
+    "o": [
+     "なく",
+     "なけれ",
+     "ものを",
+     "ものだろうか"
+    ],
+    "en": "I wonder if the rain might somehow stop.",
+    "why": "ないものだろうか wonders hopefully whether something might happen; ことだろうか, ものにだろうか and ものがだろうか are not forms of this pattern."
    }
   ],
   "zu-ni-sumu": [
@@ -21310,6 +26734,54 @@
     ],
     "en": "Not knowing the address, there is no way to send a letter.",
     "why": "送りようがない uses the stem 送り + ようがない, expressing that unknown address information makes sending the letter impracticable."
+   },
+   {
+    "s": "鍵をなくしてしまったので、家に入り___がありません。",
+    "a": "よう",
+    "o": [
+     "よう",
+     "だけ",
+     "すまない",
+     "こと"
+    ],
+    "en": "I have lost my key, so there is no way to get into the house.",
+    "why": "The verb stem plus ようがありません means there is no way to do something; ようを, ように and ようで cannot replace ようが in this pattern."
+   },
+   {
+    "s": "こんなに説明が分かりにくいと、理解___。",
+    "a": "しようがありません",
+    "o": [
+     "いない",
+     "しようがありません",
+     "へ",
+     "に"
+    ],
+    "en": "With an explanation this hard to follow, there is no way to understand it.",
+    "why": "する becomes しようがありません in this pattern; するがありません keeps the wrong verb form, and しように or しようを use the wrong particle."
+   },
+   {
+    "s": "証拠が何もないので、犯人を特定し___。",
+    "a": "ようがありません",
+    "o": [
+     "ようがあります",
+     "いない",
+     "ようがありません",
+     "を"
+    ],
+    "en": "There is no evidence at all, so there is no way to identify the culprit.",
+    "why": "The stem 特定し plus ようがありません means identification is impossible; ようを, しように and the repeated するようが are all malformed here."
+   },
+   {
+    "s": "電話番号を聞き忘れたので、連絡の取り___がありません。",
+    "a": "よう",
+    "o": [
+     "に",
+     "ほど",
+     "ようがあります",
+     "よう"
+    ],
+    "en": "I forgot to ask for the phone number, so there is no way to get in touch.",
+    "why": "取りようがありません uses the verb stem plus ようがありません for 'no way to contact'; ようを, ように and ようで do not form the expression."
    }
   ],
   "nu-bekarazu": [
@@ -21458,6 +26930,54 @@
     ],
     "en": "His research is highly regarded at home and abroad.",
     "why": "Passive of 評価する is 評価される, giving 評価されている."
+   },
+   {
+    "s": "この歌は、昔から子どもたちに親しまれて___。",
+    "a": "います",
+    "o": [
+     "います",
+     "言わられて",
+     "らて",
+     "言れて"
+    ],
+    "en": "This song has long been loved by children.",
+    "why": "The passive 親しまれて plus います shows a continuing state of being loved; いです, いるです and いにます are not polite forms of いる."
+   },
+   {
+    "s": "その建物は、昔に建てられたと___います。",
+    "a": "言われて",
+    "o": [
+     "言れて",
+     "言われて",
+     "すられています",
+     "思れて"
+    ],
+    "en": "That building is said to have been built long ago.",
+    "why": "と言われています is the standard passive for 'is said to be'; 言れて, 言わて and 言われに are malformed passive forms of 言う."
+   },
+   {
+    "s": "この問題の原因は、機械の故障だと___います。",
+    "a": "考えられて",
+    "o": [
+     "考えれて",
+     "考えらて",
+     "考えられて",
+     "させれています"
+    ],
+    "en": "The cause of this problem is thought to be a machine failure.",
+    "why": "と考えられています expresses a generally held view in the passive; 考えれて, 考えらて and 考えにれて distort the passive form of 考える."
+   },
+   {
+    "s": "その祭りは、長く続いているものと___。",
+    "a": "されています",
+    "o": [
+     "かれて",
+     "すられています",
+     "言れて",
+     "されています"
+    ],
+    "en": "That festival is regarded as having continued for a long time.",
+    "why": "とされています is a formal passive meaning 'is regarded as'; されにいます, されいます and してされています are ungrammatical forms."
    }
   ],
   "causative-reflection": [
@@ -21680,6 +27200,54 @@
     ],
     "en": "Your voice is a little faint on the line. Could you say that again, please?",
     "why": "Honorific おっしゃる serves for the listener's words."
+   },
+   {
+    "s": "（社外からの電話に）田中は本日休んで___。",
+    "a": "おります",
+    "o": [
+     "おります",
+     "いらっしゃいます",
+     "おっしゃいます",
+     "お越しになります"
+    ],
+    "en": "Tanaka is off work today.",
+    "why": "For one's own colleague speaking to an outsider, the humble ております is used; いらっしゃいます and おられます honour Tanaka wrongly, and てございます is ungrammatical."
+   },
+   {
+    "s": "明日の午前、私が資料を持ってそちらへ___。",
+    "a": "伺います",
+    "o": [
+     "いらっしゃいます",
+     "伺います",
+     "おっしゃいます",
+     "おいでになります"
+    ],
+    "en": "Tomorrow morning, I will visit you with the materials.",
+    "why": "伺います is the humble verb for one's own visit to the other party; いらっしゃいます and おいでになります are honorifics for the other person, and おっしゃいます means 'say'."
+   },
+   {
+    "s": "お客様がお帰りになりましたら、私がご連絡___。",
+    "a": "いたします",
+    "o": [
+     "なさいます",
+     "申していただけ",
+     "いたします",
+     "ご覧になって"
+    ],
+    "en": "When the guest has left, I will contact you.",
+    "why": "ご連絡いたします is the humble form for one's own action; なさいます and くださいます honour the other person, and いただきます would mean receiving the contact."
+   },
+   {
+    "s": "先方はもうお着きに___か。",
+    "a": "なりました",
+    "o": [
+     "なさいます",
+     "召し上がって",
+     "おいでになります",
+     "なりました"
+    ],
+    "en": "Has the other party already arrived?",
+    "why": "お着きになりました is the honorific form for the other party's arrival; いたしました is humble, and くださいました or いただきました cannot follow お着きに."
    }
   ],
   "sonkei-adjective": [
@@ -21828,6 +27396,54 @@
     ],
     "en": "To a greater or lesser degree, everyone has worries.",
     "why": "大なり小なり is the set phrase meaning in some degree."
+   },
+   {
+    "s": "彼は鳥の___自由に空を飛びたいと言いました。",
+    "a": "ごとく",
+    "o": [
+     "ごとく",
+     "ごとき",
+     "ごとし",
+     "を"
+    ],
+    "en": "He said he wanted to fly freely through the sky like a bird.",
+    "why": "のごとく is the written form used before a verb or adjective phrase, here 自由に飛びたい; ごとき needs a noun after it, ごとし ends a sentence, and ごときに is not a form."
+   },
+   {
+    "s": "まるで絵の___景色でした。",
+    "a": "ごとき",
+    "o": [
+     "ごとく",
+     "ごとき",
+     "ごとし",
+     "ごとに"
+    ],
+    "en": "It was scenery just like a painting.",
+    "why": "のごとき modifies the following noun 景色 in written style; ごとく and ごとし cannot stand before a noun, and ごときに is ungrammatical."
+   },
+   {
+    "s": "メール___手紙なりで、連絡をください。",
+    "a": "なり",
+    "o": [
+     "し",
+     "ならば",
+     "なり",
+     "ず"
+    ],
+    "en": "Please contact me by email or by letter, whichever you like.",
+    "why": "AなりBなり offers a choice between options in written style, giving メールなり手紙なりで; なりに, なりを and なりが break the paired pattern."
+   },
+   {
+    "s": "彼の姿は、まるで彫刻の___。",
+    "a": "ごとし",
+    "o": [
+     "ごとき",
+     "ごとく",
+     "なる",
+     "ごとし"
+    ],
+    "en": "His figure was just like a sculpture.",
+    "why": "のごとし is the sentence-ending written form meaning 'like'; ごとき needs a noun after it, ごとく needs a following predicate, and ごときに is not a form."
    }
   ],
   "noun-clause-kotogara": [
@@ -22050,6 +27666,54 @@
     ],
     "en": "The takoyaki at this shop is really tasty.",
     "why": "めっちゃ is a colloquial intensifier meaning very or really, associated with Kansai speech and now widely used in casual Japanese."
+   },
+   {
+    "s": "店の人は笑って「___、また来てな」と言いました。",
+    "a": "おおきに",
+    "o": [
+     "おおきに",
+     "あかん",
+     "めっちゃ",
+     "ちゃう"
+    ],
+    "en": "The shopkeeper smiled and said, 'Thanks, come again.'",
+    "why": "おおきに is the Kansai way of saying thank you, fitting また来てな; あかん means 'no good', めっちゃ means 'very', and 行かへん means 'I won't go', none of which thank the customer."
+   },
+   {
+    "s": "関西弁で言うと、今日は用事があるから飲み会には行か___。",
+    "a": "へん",
+    "o": [
+     "しんどい",
+     "へん",
+     "やで",
+     "ねん"
+    ],
+    "en": "In Kansai dialect: I have something on today, so I won't go to the drinks party.",
+    "why": "Kansai dialect replaces the negative ない with へん, giving 行かへん; ない is the standard form the sentence asks to avoid, and へんに or へんを leave the sentence unfinished."
+   },
+   {
+    "s": "このたこ焼き、___うまいなあ。",
+    "a": "めっちゃ",
+    "o": [
+     "あかん",
+     "おおきに",
+     "めっちゃ",
+     "ねん"
+    ],
+    "en": "These takoyaki are really tasty.",
+    "why": "めっちゃ is the Kansai word for 'very', modifying うまい; あかん means 'no good', おおきに means 'thanks', and 行かへん means 'I won't go', so none can modify the adjective."
+   },
+   {
+    "s": "約束を破るのは___。",
+    "a": "あかん",
+    "o": [
+     "おおきに",
+     "めっちゃ",
+     "ちゃう",
+     "あかん"
+    ],
+    "en": "Breaking a promise is no good.",
+    "why": "あかん is the Kansai expression meaning 'no good' or 'must not'; おおきに means 'thanks', and めっちゃ or ほんまに are adverbs that cannot end the sentence as a judgement."
    }
   ],
   "idioms-yojijukugo": [
@@ -22198,6 +27862,54 @@
     ],
     "en": "Fall seven times, rise eight: I will try again.",
     "why": "The proverb is 七転び八起き, about perseverance."
+   },
+   {
+    "s": "小さな貯金でも、続けていれば大きな額になります。___も積もれば山となると言います。",
+    "a": "塵",
+    "o": [
+     "塵",
+     "水",
+     "六",
+     "進め"
+    ],
+    "en": "Even small savings grow into a large sum if you keep going; even dust, piled up, becomes a mountain, as they say.",
+    "why": "The proverb is 塵も積もれば山となる, about small things accumulating; 風, 水 and 火 do not appear in this fixed saying and do not pile up into a mountain."
+   },
+   {
+    "s": "どんなに上手な人でも間違えることがあります。弘法にも___の誤りと言います。",
+    "a": "筆",
+    "o": [
+     "七",
+     "筆",
+     "犬",
+     "水"
+    ],
+    "en": "Even the most skilled person makes mistakes; even a master calligrapher slips with the brush, as they say.",
+    "why": "The proverb 弘法にも筆の誤り uses 筆, the brush; 墨, 紙 and 字 are related to writing but are not the word in this fixed proverb."
+   },
+   {
+    "s": "見た目より実用的なものがいいですね。花より___と言います。",
+    "a": "団子",
+    "o": [
+     "猫",
+     "走れ",
+     "団子",
+     "水"
+    ],
+    "en": "Practical things are better than pretty ones; dumplings over flowers, as they say.",
+    "why": "花より団子 is the fixed proverb preferring substance over appearance; 餅, 桜 and 菓子 are plausible words but do not complete this saying."
+   },
+   {
+    "s": "価値の分からない人に貴重なものを渡しても無駄です。猫に___と言います。",
+    "a": "小判",
+    "o": [
+     "百年",
+     "心",
+     "九",
+     "小判"
+    ],
+    "en": "Giving something precious to someone who cannot appreciate it is wasted; it is like gold coins to a cat, as they say.",
+    "why": "猫に小判 is the fixed proverb for something wasted on someone who cannot value it; お金, 魚 and 金貨 do not appear in this saying."
    }
   ],
   "idioms-kanyouku": [

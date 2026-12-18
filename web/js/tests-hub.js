@@ -1,5 +1,5 @@
 /* 🏁 Tab Thi thử (Stitch v2 "tests", khung tự sinh web/js/st/v2/tests.js · bind/tests.json): điểm dự đoán + mục tiêu, thi thử đầy đủ, kiểm tra nhanh,
- * lối vào đề khác (CBT, Listening 40 câu, ngữ pháp 40, Cambridge) và lịch sử điểm. Tải lười (gói testsv2): hubs.js chỉ gọi App.testsV2 khi gói có mặt, thiếu thì vẽ bản cũ.
+ * lối vào đề khác (CBT, Listening 40 câu, ngữ pháp 40, Cambridge) và lịch sử điểm. Tải lười (gói testsv2): hubs-pages.js (gói hubp) chỉ gọi App.testsV2 khi gói có mặt, thiếu thì vẽ bản cũ.
  * @icons headphones auto_stories edit_note record_voice_over devices school */
 (function () {
   const ICON = { listening: 'headphones', reading: 'auto_stories', writing: 'edit_note', speaking: 'record_voice_over' };
