@@ -21,7 +21,7 @@
     diary: ['js/i18n/en/score30.js', 'js/i18n/en/diary.js', 'js/speak/score.js', 'cpack/score-app/score30.js', 'cpack/diary-app/diary.js'], // 🎙️ Nhật ký giọng nói: thu 1 câu ở mốc 0/7/14/30/60/90 ngày, chấm bằng Speak.score+Score30.grade, lưu IndexedDB trên máy (docs/specs/voice-diary.md)
     diaryvid: ['js/lib/save-file.js', 'js/characters.js', 'cpack/diary-app/diary-video.js'], // 🎬 dựng video 9:16 trước/sau trên máy – chỉ khi bấm Chia sẻ
     shadow: ['js/speak/score.js', 'js/pron/shadow.js'], // Nói đuổi liên tục (nút trong pron/rhythm.js)
-    words: ['js/i18n/en/topics.js', 'cpack/lib/topics-more.js', 'cpack/lib/skills.js', 'cpack/lib/awl.js', 'cpack/lib/ngsl.js', 'cpack/lib/ngsl2.js', 'cpack/lib/office.js', 'js/distract.js'], // 4 kho từ (~145 KB nén) – không chặn trang đầu, tải khi cần/lúc rảnh
+    words: ['js/i18n/en/topics.js', 'cpack/lib/topics-more.js', 'cpack/lib/skills.js', 'cpack/lib/awl.js', 'cpack/lib/ngsl.js', 'cpack/lib/ngsl3.js', 'cpack/lib/ngsl2.js', 'cpack/lib/office.js', 'js/distract.js'], // 4 kho từ (~145 KB nén) – không chặn trang đầu, tải khi cần/lúc rảnh
     readings: ['js/lexis.js', 'js/reading.js', 'js/readings.js', 'cpack/readings/more.js', 'cpack/readings/more2.js', 'cpack/readings/more3.js', 'cpack/readings/hl.js', 'js/choice-kit.js', 'js/exam-clock.js', 'js/cbt.js', 'js/method.js'], // 30 bài đọc – chỉ tải khi cần (trang chủ tự điền mục "Bài đọc hôm nay")
     l1: ['cpack/grammar-l1/ar.js', 'cpack/grammar-l1/de.js', 'cpack/grammar-l1/es.js', 'cpack/grammar-l1/fr.js', 'cpack/grammar-l1/hi.js', 'cpack/grammar-l1/id.js', 'cpack/grammar-l1/ja.js', 'cpack/grammar-l1/ko.js', 'cpack/grammar-l1/pt.js', 'cpack/grammar-l1/ru.js', 'cpack/grammar-l1/th.js', 'cpack/grammar-l1/tr.js', 'cpack/grammar-l1/vi.js', 'cpack/grammar-l1/zh.js'], // ghi chú "vì sao sai" theo tiếng mẹ đẻ – grammar.js nạp đúng 1 gói theo ngôn ngữ giao diện (L1_PACK), KHÔNG prefetch cả 14
     micdiag: ['cpack/lesson/micdiag.js'], // chẩn đoán lỗi micro (micro câm / nhận dạng hỏng) – chỉ nạp khi nhận dạng kết thúc không kết quả
@@ -183,6 +183,7 @@
     pxw: ['js/i18n/en/rhythm.js', 'js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'cpack/game/game-crossword.js', 'cpack/play-app/xw-core.js', 'cpack/play-app/play-crossword.js'], // 🧩 Ô chữ mỗi ngày (game-system P5; khung Stitch game-crossword)
     pwd: ['js/i18n/en/rhythm.js', 'js/i18n/en/lazyui.js', 'cpack/play-app/play-wordle.js'],
     ppn: ['js/i18n/en/rhythm.js', 'js/i18n/en/lazyui.js', 'js/i18n/en/lesson.js', 'cpack/play-app/play-piano.js'], // 🎹 Đàn trọng âm
+    phv: ['js/i18n/en/rhythm.js', 'js/i18n/en/v2.js', 'js/i18n/en/lazyui.js', 'cpack/play-app/play-hive.js'], // 🐝 Tổ ong chữ
     ppm: ['js/i18n/en/rhythm.js', 'js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'cpack/game/game-picmatch.js', 'cpack/play-app/play-picmatch.js'], // 🖼️ Ghép tranh
     pgames: ['js/i18n/en/rhythm.js', 'cpack/play-app/match-v2.js', 'js/study-games.js', 'js/pron/coach.js', 'cpack/play-app/play-blitz.js', 'cpack/play-app/play-rhythm.js'], // ⚡ Thử thách 60 giây (docs/specs/play-learn.md)
     rmodes: ['js/i18n/en/rmodes.js', 'js/study-modes.js'], // 🔁 Ôn tập đa chế độ (Gõ phản xạ · Nghe chọn nghĩa) + ✍️ thẻ "Câu của bạn" [P2-1.2/P2-1.1-UI]
