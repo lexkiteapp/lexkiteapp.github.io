@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 90
+publishAt: 2027-05-15T19:22:00+05:30
 ---
 A question tag is the short question at the end of a statement, as in "You're coming tomorrow, aren't you?" Question tags in English follow a clear pattern: copy the auxiliary verb from the statement, add the pronoun that matches the subject, and usually reverse the polarity, so a positive statement takes a negative tag and a negative statement takes a positive one. If the statement has no auxiliary, English borrows a form of "do", matched to the tense and the person.
 

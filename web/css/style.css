@@ -29,6 +29,7 @@
 
 /* Đổi sáng/tối mượt (app.js fadeTheme →… CSS-NOTES §2 */
 @media (prefers-reduced-motion: no-preference) { html.lk-theming, html.lk-theming *, html.lk-theming *::before, html.lk-theming *::after { transition: background-color .18s var(--ease-std), color .18s var(--ease-std), border-color .18s var(--ease-std), fill .18s var(--ease-std), stroke .18s var(--ease-std), box-shadow .18s var(--ease-std) !important; } }
+.lk-pz, .lk-pz::after { animation-play-state: paused !important; }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { background: var(--bg); color: var(--text); font: 15.5px/1.6 var(--font); -webkit-font-smoothing: antialiased; }

@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/library', crop: main},
   {id: s2, route: '#/review', crop: main}
 ]
+publishAt: 2027-04-19T19:17:00+05:30
 ---
 The core English phrases for making appointments are short and fixed: *I would like to make an appointment*, *Would Thursday suit you?* and *Could we move it to Friday?* If you learn those three patterns, plus the right preposition for the time, you can book, confirm, change or cancel most appointments without a long explanation.
 

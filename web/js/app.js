@@ -522,8 +522,11 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
   const Scroll = (() => {
     const de = document.documentElement, pos = new Map(); let off = 0, seq = 0, cur = '', inputAt = 0, movedAt = 0;
     try { history.scrollRestoration = 'manual'; } catch (e) { /* bỏ qua */ }
-    const still = () => { off = 0; de.classList.remove('lk-scrolling'); };
-    addEventListener('scroll', () => { movedAt = performance.now(); if (off) clearTimeout(off); else de.classList.add('lk-scrolling'); off = setTimeout(still, 160); }, { passive: true });
+    // Cuộn: .lk-pz lên CHÍNH phần tử có hiệu ứng vô hạn; đổi class <html> = tính lại style cả trang (reading 80–90 ms)
+    const PAUSE = '.flame-icon, svg .blink, svg .flap-l, svg .flap-r, .st-fl .fl-mid, .st-fl .fl-core, .node.current, [data-pz], .shimmer-fx, .pill-shimmer';
+    let pz = [];
+    const still = () => { off = 0; for (const e of pz) e.classList.remove('lk-pz'); pz = []; };
+    addEventListener('scroll', () => { movedAt = performance.now(); if (off) clearTimeout(off); else { pz = [...de.querySelectorAll(PAUSE)]; for (const e of pz) e.classList.add('lk-pz'); } off = setTimeout(still, 160); }, { passive: true });
     const input = () => { inputAt = performance.now(); };
     for (const k of ['touchstart', 'touchmove', 'wheel']) addEventListener(k, input, { passive: true });
     return {

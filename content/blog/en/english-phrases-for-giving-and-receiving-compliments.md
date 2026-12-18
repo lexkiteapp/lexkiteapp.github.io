@@ -21,6 +21,7 @@ shots: [
 diagrams: [
   {id: d1, type: compare, title: "Replying to a compliment", cols: ["Stops the conversation", "Keeps it warm"], rows: [["No, it was terrible", "Thank you, I am glad it was clear"], ["Rejects the speaker's judgement", "Accepts the praise, then adds a small detail"]]}
 ]
+publishAt: 2026-12-26T09:16:00+05:30
 ---
 To give a good compliment in English, say exactly what you noticed and why it worked: *Your examples made the idea easy to follow.* To reply, accept the praise first and then add one small detail, as in *Thank you. I chose those examples for beginners.* That pattern sits behind most natural English compliments and responses.
 

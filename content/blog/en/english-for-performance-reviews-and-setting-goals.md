@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/library', crop: main},
   {id: s2, route: '#/practice/learn', crop: main}
 ]
+publishAt: 2027-04-05T21:16:00+05:30
 ---
 Good English for performance reviews does three jobs: it shows what you achieved, explains difficulties without sounding defensive, and turns next steps into clear goals. You need accurate past tenses, measured adjectives, and sentence frames you can adapt under pressure — not rare vocabulary.
 
