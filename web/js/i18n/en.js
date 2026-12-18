@@ -716,6 +716,8 @@
 'Thi thử 4 kỹ năng': 'Full mock test',
 'Tài nguyên miễn phí': 'Free resources',
 'Luyện tập': 'Practice',
+'Luyện nhanh 2 phút': 'Quick 2-minute practice',
+'Nghe, ghép câu, sửa lỗi, hội thoại – 6 bài ngắn có giải thích': 'Listen, build, fix, chat – 6 short exercises with tips',
 'Trò chơi & bài tập': 'Games & exercises',
 'Thư viện phát âm': 'Pronunciation library',
 'Luyện phát âm từ': 'Word pronunciation',
