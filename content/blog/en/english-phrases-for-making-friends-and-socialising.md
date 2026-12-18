@@ -21,6 +21,7 @@ shots: [
 diagrams: [
   {id: d1, type: compare, title: "Present perfect vs past simple in small talk", cols: ["Up to now (present perfect)", "Finished time (past simple)"], rows: [["Have you just moved here?", "When did you move here?"], ["How long have you lived here?", "How long did you live there?"]]}
 ]
+publishAt: 2026-12-30T07:05:00+05:30
 ---
 The most useful English phrases for making friends are not long or clever, because friendship usually begins with a short exchange that feels easy rather than with a perfect speech. You need phrases for four jobs — opening a conversation, showing interest, suggesting a plan, and leaving the door open for next time — and learning a few for each, together with the grammar inside them, makes socialising far less stressful at A2–B2 level.
 

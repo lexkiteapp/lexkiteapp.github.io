@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/review', crop: main},
   {id: s2, route: '#/phrases', crop: main}
 ]
+publishAt: 2027-04-13T12:19:00+05:30
 ---
 A good apology names the problem, accepts your part in it, and leaves the other person room to respond. English phrases for apologising range from a one-word *Sorry* on a bus to a formal *I apologise for the delay* in an email, and choosing well means matching the phrase to the size of the problem.
 

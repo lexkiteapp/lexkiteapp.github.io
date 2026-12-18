@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 92
+publishAt: 2027-06-04T09:01:00+05:30
 ---
 English vocabulary for personal finance and budgeting is the language of ordinary choices: what comes in, what goes out, what you keep, and what you owe. The core set is small, so learn *income, expenses, savings, budget, afford* and *debt* with the verbs that naturally go with them, and you can already explain most everyday money situations clearly.
 

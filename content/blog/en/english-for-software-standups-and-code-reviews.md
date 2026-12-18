@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 93
+publishAt: 2027-06-06T08:22:00+05:30
 ---
 Good English for stand-up meetings and code reviews is short, specific and kind. In a stand-up, say what you finished, what you will do next and what is blocking you. In a review, describe the code and the risk, not the person, and offer a clear next step. Those two habits cover most of the language you need.
 

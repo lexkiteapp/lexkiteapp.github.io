@@ -21,6 +21,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 95
+publishAt: 2027-01-29T20:02:00+05:30
 ---
 The short answer to how to manage time in the IELTS writing test is to decide your split before you write a sentence. Give each task its own share of the clock, protect a few minutes at the end of each share for checking, and move on when a checkpoint arrives, even if one paragraph feels unfinished. The two tasks share one test, so time borrowed from the second task is never free.
 

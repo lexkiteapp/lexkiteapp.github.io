@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/review', crop: main},
   {id: s2, route: '#/practice/learn', crop: main}
 ]
+publishAt: 2027-04-21T08:09:00+05:30
 ---
 Saying *I am happy* or *I am angry* is rarely wrong, but it is often too blunt. Good English vocabulary for feelings and emotions lets you show **how strong** a feeling is, **what caused it**, and whether two feelings exist at the same time. That precision matters in conversation, stories, emails and exam speaking.
 

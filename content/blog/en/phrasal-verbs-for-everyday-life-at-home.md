@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 91
+publishAt: 2027-05-03T09:35:00+05:30
 ---
 The most useful phrasal verbs for daily routines describe small actions that you repeat every day: you **wake up**, **put on** your shoes, **turn off** the light and **clean up** after dinner. Learn them inside a normal day rather than as a random list, and each verb stays attached to a place, an object and a moment.
 

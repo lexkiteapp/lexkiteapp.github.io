@@ -38,12 +38,13 @@ ok(pill.querySelector('.lk-rep-l') && pill.querySelector('.lk-rep-l').textConten
 ok(d.documentElement.classList.contains('lk-fab') && /--fab-space:\d+px/.test(CSS) && /html\.lk-fab body:not\(\.cbt-mode\):not\(\.bare\) \.view\{padding-bottom:calc\([^}]*var\(--fab-space\)/.test(CSS), 'html.lk-fab + .view padding-bottom có var(--fab-space) → nội dung cuối trang không bị nút che');
 ok(/html\[data-has-learn\] \.lk-rep:not\(\.in-side\)[^{]*html\[data-has-grade\] \.lk-rep[^{]*html\[data-has-sheet\] \.lk-rep[^{]*html\[data-has-overlay\] \.lk-rep[^{]*\{display:none\}/.test(CSS) && /FLAGS\s*=\s*\{[^}]*\.learn-bar[^}]*\.grade-bar[^}]*#modal:not\(\[hidden\]\)[^}]*dialog\[open\]/.test(fs.readFileSync(new URL('../../web/js/ui.js', import.meta.url), 'utf8')) && /body\.focus \.lk-rep/.test(CSS), 'ẩn khi có thanh "Tiếp tục"/thanh chấm/hộp thoại/màn tập trung (cờ data-has-* trên <html>, không :has() gốc)');
 ok(/\.lk-rep-l\{display:none\}/.test(CSS) && /\.lk-rep\.in-side \.lk-rep-l\{display:inline\}/.test(CSS) && pill.title === 'Report' && pill.getAttribute('data-i18n-title'), 'nút nổi 44 px: nhãn không vẽ (không thành chữ tràn/bị cắt – visual-qa btn-text-overflow, stitch-diff chữ cắt), tên đọc = title đã dịch; thanh bên hiện nhãn');
-{ const U = fs.readFileSync(new URL('../../web/js/report-pill-ui.js', import.meta.url), 'utf8'); ok(/elementsFromPoint/.test(U) && /'lk:drawn', later/.test(U) && /off \|\| cov/.test(U), 'nút nổi né nút bấm của trang (journey: ⚑ không đè "Học tiếp →"): đo khi vẽ xong/dừng cuộn, ẩn bằng .off'); }
+{ const U = fs.readFileSync(new URL('../../web/js/report-pill-ui.js', import.meta.url), 'utf8'); ok(/requestAnimationFrame\(function \(\) \{ setTimeout\(dir, 0\)/.test(U), 'hướng cuộn: đọc scrollY sau khung, không ép tính style trong sự kiện cuộn (scroll-perf reading)'); ok(/elementsFromPoint/.test(U) && /'lk:drawn', later/.test(U) && /off \|\| cov/.test(U), 'nút nổi né nút bấm của trang (journey: ⚑ không đè "Học tiếp →"): đo khi vẽ xong/dừng cuộn, ẩn bằng .off'); }
 ok(/FLAGS\s*=\s*\{[^}]*overlay:\s*'\.sel-bar:not\(\[hidden\]\)/.test(fs.readFileSync(new URL('../../web/js/ui.js', import.meta.url), 'utf8')), 'cờ overlay chỉ tính thanh bôi đen ĐANG HIỆN (.sel-bar luôn có sẵn, ẩn bằng [hidden]) – không ẩn vĩnh viễn nút ⚑');
-const scrollTo = y => { Object.defineProperty(w, 'scrollY', { configurable: true, value: y }); w.dispatchEvent(new w.Event('scroll')); };
-scrollTo(400); ok(pill.classList.contains('off'), 'cuộn xuống → ẩn nút');
-scrollTo(300); ok(!pill.classList.contains('off'), 'cuộn lên → hiện lại');
-scrollTo(0);
+// hướng cuộn đọc SAU khung (rAF → setTimeout 0, không ép tính style trong sự kiện cuộn) → chờ 1 khung rồi mới kiểm
+const scrollTo = async y => { Object.defineProperty(w, 'scrollY', { configurable: true, value: y }); w.dispatchEvent(new w.Event('scroll')); await new Promise(r => setTimeout(r, 60)); };
+await scrollTo(400); ok(pill.classList.contains('off'), 'cuộn xuống → ẩn nút');
+await scrollTo(300); ok(!pill.classList.contains('off'), 'cuộn lên → hiện lại');
+await scrollTo(0);
 const inp = d.createElement('input'); d.getElementById('view').appendChild(inp); inp.focus();
 ok(pill.classList.contains('kb'), 'đang gõ vào ô nhập → ẩn (không đè ô nhập/bàn phím ảo)');
 inp.blur(); await new Promise(r => setTimeout(r, 5)); ok(!pill.classList.contains('kb'), 'rời ô nhập → hiện lại'); inp.remove();
