@@ -212,7 +212,11 @@
   "mcq:precision-genre-c2#0": 1,
   "mcq:able-allowed-b1#0": 1,
   "mcq:precision-genre-c2#2": 1,
-  "mcq:comparing-a2#1": 1
+  "mcq:comparing-a2#1": 1,
+  "mcq:adjective-order-adverbs-b1#1": 1,
+  "mcq:want-to-purpose-a2#2": 1,
+  "mcq:cleft-sentences-b2#1": 1,
+  "mcq:literary-relative-comparison-c2#2": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -324,6 +328,12 @@
    "at": "2026-12-12",
    "accepted": {
     "grammar/mcq": 7
+   }
+  },
+  {
+   "at": "2026-12-18",
+   "accepted": {
+    "grammar/mcq": 0
    }
   },
   {
