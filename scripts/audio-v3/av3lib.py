@@ -13,7 +13,7 @@ def _wer(ref, hyp):
         p, d[0] = d[0], i
         for j, y in enumerate(h, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
     return d[-1] / max(1, len(r)), r, h
-def gate(ref, heard, mos, x16, orig=None, sr=16000, human=False):
+def gate(ref, heard, mos, x16, orig=None, sr=16000, human=False, maxsec=15):
     """→ '' nếu đạt, ngược lại lý do. x16: pcm 16 kHz của file mp3 đã chuẩn hoá. WER lấy bản tốt hơn của (chữ đã đọc thành lời, chữ gốc có số/ký hiệu): Whisper viết "7:45", "$1,250" bằng chữ số."""
     w, r, h = min((_wer(x, heard) for x in (ref, orig or ref)), key=lambda t: t[0])
     if w > WER_MAX and not (len(r) <= 3 and ''.join(r) == ''.join(h)): return f'WER {w:.2f}: "{heard[:60]}"'
@@ -23,7 +23,7 @@ def gate(ref, heard, mos, x16, orig=None, sr=16000, human=False):
     if not len(on): return 'im lặng'
     lead, tail = on[0] / 100, (len(db) - 1 - on[-1]) / 100
     if human:
-        if not 0.2 <= len(x16) / sr <= 15: return f'độ dài {len(x16) / sr:.2f}s'
+        if not 0.2 <= len(x16) / sr <= maxsec: return f'độ dài {len(x16) / sr:.2f}s'
     if lead > EDGE_MAX or tail > EDGE_MAX: return f'lặng mép {lead:.2f}/{tail:.2f}'   # (PR #4217 lỡ xoá dòng này khi dời SNR sang noise.py → selftest 'lặng đầu' đỏ, issue #4391)
     run, gap = 0, 0
     for v in db[on[0]:on[-1] + 1]:

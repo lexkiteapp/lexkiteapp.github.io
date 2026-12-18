@@ -112,15 +112,15 @@ for it in json.load(open(a.plan)):
         pcm = load(src)
         if not len(pcm): raise ValueError('im lặng sau khi cắt')
         if not encode(pcm, dst): raise ValueError('độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP')
-        x = pcm16(dst); heard = hear(dst); why = gate(t, heard, 5.0, x, orig=txt, human=True)
+        x = pcm16(dst); heard = hear(dst); why = gate(t, heard, 5.0, x, orig=txt, human=True, maxsec=it.get('maxsec', 15))
         wer = min(_wer(r_, heard)[0] for r_ in (t, txt))
         if why.startswith('WER'):
             if _m1 != 'small.en' and not spelled(heard):   # lượt 1 nhanh trượt → nghe lại bằng small.en (cổng gốc) trước khi gọi medium
-                heard = pad_hear(small(), dst); why = gate(t, heard, 5.0, x, orig=txt, human=True); wer = min(_wer(r_, heard)[0] for r_ in (t, txt))
+                heard = pad_hear(small(), dst); why = gate(t, heard, 5.0, x, orig=txt, human=True, maxsec=it.get('maxsec', 15)); wer = min(_wer(r_, heard)[0] for r_ in (t, txt))
         if why.startswith('WER'):
             if spelled(heard): rep['rerecord'].append(dict(file=it['file'], text=it['text'], heard=heard, why='đánh vần thay vì đọc từ'))
             else:
-                h2 = hear2(dst); w2 = min(_wer(r_, h2)[0] for r_ in (t, txt)); why2 = gate(t, h2, 5.0, x, orig=txt, human=True)
+                h2 = hear2(dst); w2 = min(_wer(r_, h2)[0] for r_ in (t, txt)); why2 = gate(t, h2, 5.0, x, orig=txt, human=True, maxsec=it.get('maxsec', 15))
                 if not why2: rep['asr2'].append(dict(file=it['file'], text=it['text'], heard1=heard, heard2=h2, wer1=round(wer, 3), wer2=round(w2, 3))); why, wer = '', w2
                 else: rep['rerecord'].append(dict(file=it['file'], text=it['text'], heard=heard, heard2=h2, why='ASR thứ hai cũng không khớp: ' + why2))
         elif why: rep['other'].append(dict(file=it['file'], text=it['text'], why=why))

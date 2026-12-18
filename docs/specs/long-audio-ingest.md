@@ -27,3 +27,9 @@ Không gắn bài mới vào đề IELTS/Cambridge/TOEIC có câu hỏi (chưa c
 
 ## Nghiệm thu
 `node scripts/test/long-audio.mjs` (plan 160 bài, dữ liệu khớp CSV, màn jsdom, kill switch, bundle/route/i18n, tầng G trong merge) xanh · `muse-check-long`/`audio-v3` ra danh sách id trượt → gửi Muse · id đạt mới vào `keys.js`.
+
+## Bổ sung: gói Cambridge nghe có clip dài (`MUSE-GIONG_cambridge-nghe-*`)
+Khác lớp `long` ở trên: đây là **khóa -s3 thường** (`KVoice.lineKey(giọng, chữ)`) nên tệp vào `s3-index` và audio-coverage nâng đúng câu; chỉ **trần độ dài** được nới riêng.
+- `node scripts/muse/camb-csv.mjs <DE-BAI/clips.json> --out docs/muse/<gói>.csv`: id clip `<cấp>t<đề>-p<phần>u<bài>l<dòng>` → dòng kịch bản trong `web/cpack/cambridge` (đối chiếu chữ; id/chữ lệch hoặc đề chưa gộp = lỗi) → giọng app (`KVoice.voices`, người dẫn `bm_george`) + khóa. Chạy SAU khi đề t7/t8… đã gộp vào repo.
+- Cột `tran_giay` (16–90): clip >28 từ ghi 90 → `plan.mjs` `maxsec` → `ingest.py` → `av3lib.gate(maxsec=…)`. Mặc định 15 s không đổi; SNR ≥ 25 dB, −16 LUFS, WER ≤ 10 % (small→medium), clipping, lặng mép giữ nguyên.
+- Gói trả `.wav`; CSV đặt `ten_tep_dich=<id>.wav` (ingest đọc mọi định dạng qua ffmpeg). Test: `scripts/test/camb-long.mjs`.
