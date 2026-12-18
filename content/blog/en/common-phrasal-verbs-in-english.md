@@ -129,3 +129,4 @@ To integrate multi-word expressions into your spontaneous productive vocabulary,
 
 If you need them for your job, our list of [phrasal verbs for work](/en/blog/phrasal-verbs-for-work-meanings/) groups 30 verbs by meetings, deadlines, teamwork and email.
 
+Related reading: [phrasal verbs for emotions and relationships](/en/blog/phrasal-verbs-for-emotions-and-relationships/) and [phrasal verbs with get and their meanings](/en/blog/phrasal-verbs-with-get-meanings-and-examples/).

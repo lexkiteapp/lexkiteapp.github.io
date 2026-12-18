@@ -229,3 +229,5 @@ Stay calm and say *Could you try it again?* or *I'll use another card.* Afterwar
 ### Is this advice about which account to choose?
 
 No. This guide only helps with the language. Fees, rules and documents vary by bank and country, so always check with your bank or a qualified adviser.
+
+Related reading: [English vocabulary for loans and mortgages](/en/blog/english-for-loans-and-mortgages/) and [English for personal finance and budgeting](/en/blog/english-for-personal-finance-and-budgeting/).
