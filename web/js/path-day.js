@@ -214,8 +214,16 @@
         if (html) { const tmp = document.createElement('div'); tmp.innerHTML = html; bind(tmp); body.append(...tmp.childNodes); }
       };
       put(chunk(Math.min(flat.length, Math.max(10, ciDay + 5))));
-      // Giữ chỗ cho phần chưa vẽ: chiều cao trung bình mỗi ngày của lô đầu × tổng số ngày → trang không dài thêm dần khi đang cuộn (nhảy bố cục)
-      if (pos < flat.length && pos) body.style.minHeight = Math.round(body.offsetHeight / pos * flat.length) + 'px';
+      // Giữ chỗ cho phần chưa vẽ → trang không dài thêm/co lại khi đang cuộn (nhảy bố cục). Đo RIÊNG thẻ bài và dòng ngày của lô đầu
+      // (17/12: chia đều cả khối cho số ngày lệch ~1600 px vì lô đầu nhiều thẻ bài hơn phần sau → bỏ giữ chỗ lúc vẽ xong là trang co giữa lúc cuộn, scroll-perf phone #/path).
+      if (pos < flat.length && pos) {
+        const kids = [...body.children], LIST = V ? '[data-days]' : '.nodes', cs = getComputedStyle(body);
+        const end = body.getBoundingClientRect().bottom - parseFloat(cs.paddingBottom) - parseFloat(cs.borderBottomWidth);
+        let hH = 0, nH = 0, lH = 0, nD = 0;
+        kids.forEach((k, i) => { const span = (i + 1 < kids.length ? kids[i + 1].getBoundingClientRect().top : end) - k.getBoundingClientRect().top; if (k.matches(LIST)) { lH += span; nD += k.childElementCount; } else { hH += span; nH++; } });
+        const restHeads = flat.slice(pos).filter(f => f.j === 0).length, restDays = flat.length - pos;
+        body.style.minHeight = Math.round(nD && nH ? body.offsetHeight + restHeads * hH / nH + restDays * lH / nD : body.offsetHeight / pos * flat.length) + 'px';
+      }
       while (pos < flat.length) {
         await nextFrame(); if (!body.isConnected) return;
         put(chunk(Math.min(flat.length, pos + 8)));

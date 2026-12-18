@@ -52,6 +52,7 @@ jobs:
       - name: Cài ffmpeg + dựng kho từ
         if: steps.plan.outputs.todo != '0'
         run: |
+          bash scripts/build-extension.sh >/dev/null   # extension/app không còn commit (#4065) → dựng add-on trước, nếu không build-lexicon ENOENT extension/app/cpack/lib
           node scripts/build-lexicon.mjs --write >/dev/null
       - name: Dựng bản web + phụ đề EN + thẻ + câu đố EN
         if: steps.plan.outputs.todo != '0'
