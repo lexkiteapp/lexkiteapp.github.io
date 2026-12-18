@@ -35,6 +35,6 @@ const bun = rd('web/js/bundles.js'), app = appSrc(); ok(/longaudio: \['js\/i18n\
 const en = rd('web/js/i18n/en/longaudio.js') + rd('web/js/i18n/en/lazyui.js'), src = rd('web/cpack/longaudio/app.js') + rd('web/js/listen-hub.js') + rd('web/js/roleplay-hub.js');
 const keys = [...src.matchAll(/\bT?\bt?\(\s*'((?:[^'\\]|\\.)*)'/g)].map(x => x[1]).filter(k => /Bài nghe thi giọng|Hội thoại hằng ngày giọng|Giọng người thật|Chưa có bài nào|Nghe bài này|Dừng nghe|lời thoại|giọng người thật/.test(k)); ok(keys.length >= 8 && keys.every(k => en.includes(JSON.stringify(k))), 'mọi chuỗi mới có bản tiếng Anh: ' + keys.filter(k => !en.includes(JSON.stringify(k))).join(' | '));
 // 6) merge.mjs: tầng G → chỉ mục riêng, không vào s3-index
-const mg = rd('scripts/audio-v3/merge.mjs'); ok(/\(m && m\[1\] === 'G' \? long : done\)\.add\(k\)/.test(mg) && /m\[3\] !== 'G'/.test(mg), 'merge: tầng G vào chỉ mục long, không tính cổng TB-lô');
+const mg = rd('scripts/audio-v3/merge.mjs'); ok(/\(g \? long : done\)\.add\(k\)/.test(mg) && /\|G\$\/\.test/.test(mg) && !/\(\\d\|M\|C\|L\|G\)/.test(mg), 'merge: tầng G vào chỉ mục long, không tính cổng TB-lô');
 fs.rmSync(tmp, { recursive: true, force: true });
 if (errs.length) { console.error(errs.map(e => '✗ ' + e).join('\n')); process.exit(1); } console.log(`✓ long-audio: ${n} kiểm tra – plan 160 bài, dữ liệu khớp CSV, màn #/longaudio, kill switch, bundle/route/i18n`);
