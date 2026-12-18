@@ -38,7 +38,8 @@ jobs:
         with: { node-version: 22 }
       - name: Dựng kho (dist/lexicon.json)
         if: env.SKIP != '1'
-        run: node scripts/build-lexicon.mjs --write
+        # extension/app không còn commit (13/12, #4065) → dựng add-on trước, nếu không build-lexicon ENOENT extension/app/cpack/lib (đỏ từ 14/12)
+        run: bash scripts/build-extension.sh >/dev/null && node scripts/build-lexicon.mjs --write
       - name: Dịch theo nghĩa + duyệt
         if: env.SKIP != '1'
         run: node scripts/lexicon/i18n-job.mjs --calls "$LX_IN1" $LX_IN2

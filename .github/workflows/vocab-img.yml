@@ -57,7 +57,7 @@ jobs:
           python3 -c "from PIL import Image, features; print('Pillow', Image.__version__, 'jpg', features.check('jpg'), 'webp', features.check('webp'))"
       - name: Kho từ vựng (dist/lexicon.json)
         if: steps.lease.outputs.skip != '1'
-        run: node scripts/build-lexicon.mjs --write
+        run: bash scripts/build-extension.sh >/dev/null && node scripts/build-lexicon.mjs --write   # extension/app không còn commit (#4065) → dựng add-on trước, nếu không build-lexicon ENOENT extension/app/cpack/lib
       - name: Chọn nghĩa
         if: steps.lease.outputs.skip != '1'
         run: |

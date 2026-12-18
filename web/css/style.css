@@ -1039,19 +1039,12 @@ html.has-banner .main { padding-bottom: calc(60px + env(safe-area-inset-bottom))
 .tl-f { display: none; }
 @media (max-width: 1023px) { .tl-f { display: inline; } }
 .exam-chip .chev { font-size: .7rem; color: var(--muted); }
-.hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .8rem; }
-.hub-h { margin-top: 1.4rem; }
 .hub-card, .hub-hero { display: flex; align-items: center; gap: .9rem; color: var(--text); padding: 1rem 1.1rem; text-decoration: none; }
 @media (hover: hover) { .hub-card:hover, .hub-hero:hover { text-decoration: none; } }
 .hub-ic { flex: none; width: 46px; height: 46px; display: grid; place-items: center; font-size: 1.5rem; border-radius: 14px; background: var(--surface-2); }
 .hub-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .15rem; }
 .hub-tx b { text-wrap: balance; }
 .hub-tx small { color: var(--muted); font-size: .84rem; line-height: 1.4; text-wrap: pretty; }
-.hub-meta { flex: none; font-size: .78rem; font-weight: 700; color: var(--accent-text); }
-.hub-hero { margin-bottom: .4rem; background: linear-gradient(135deg, var(--primary-soft), var(--surface)); border-color: color-mix(in srgb, var(--primary) 30%, var(--line)); }
-.hub-hero .hub-ic { background: var(--surface); }
-.hub-more { margin-top: 1.2rem; }
-.hub-more > summary { cursor: pointer; font-weight: 700; color: var(--muted); padding: .4rem 0; }
 .crumb { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; width: 100%; margin-bottom: .35rem; color: var(--muted); font-weight: 600; }
 .crumb a { color: var(--muted); }
 @media (hover: hover) { .crumb a:hover { color: var(--primary); } }
@@ -1059,8 +1052,8 @@ html.has-banner .main { padding-bottom: calc(60px + env(safe-area-inset-bottom))
 /* Trang Tôi + thẻ tài khoản: css/me.css (tải lười – App.meCss trong hubs.js) */
 @media (max-width: 640px) {
   .top-stats .exam-chip { display: none; } /* điện thoại: đổi kỳ thi ngay trên trang Kỹ năng/Thi thử/Tôi – nhường chỗ cho ô tra từ */
-  .hub-grid { grid-template-columns: 1fr; gap: .6rem; }
   .hub-card { padding: .85rem .95rem; }
+
 }
 
 /* ---------- Trang Hôm nay: 4 khối ---------- */
@@ -1254,10 +1247,6 @@ button.avatar { border: 0; padding: 0; cursor: pointer; font: inherit; font-weig
 .gmix-leg i { width: .7rem; height: .7rem; border-radius: 3px; display: inline-block; }
 .gm-again { background: var(--again); } .gm-hard { background: var(--hard); } .gm-good { background: var(--good); } .gm-easy { background: var(--accent); }
 /* Thẻ "hub-hero": nút dài (es/de/ru…) không được ép cột chữ – điện thoại thì nút xuống dòng, rộng hết thẻ */
-.hub-hero { flex-wrap: wrap; }
-.hub-hero .hub-tx { flex: 1 1 14rem; }
-.hub-hero > .btn { flex: none; margin-left: auto; white-space: nowrap; }
-@media (max-width: 560px) { .hub-hero > .btn { flex: 1 1 100%; justify-content: center; text-align: center; } }
 
 /* Visual QA: tương phản chữ vàng, highlight ví dụ, vùng chạm */
 .ex mark { color: var(--text); }

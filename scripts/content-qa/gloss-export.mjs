@@ -11,7 +11,7 @@ const lang = process.argv[2], out = arg('out', 'gloss-batches'), size = +arg('si
 globalThis.t = s => s;
 const g = {};
 new Function('self', fs.readFileSync('web/js/data.js', 'utf8'))(g);
-const CORE = ['ngsl.js', 'ngsl2.js', 'tsl-a.js', 'tsl-b.js', 'topics-more.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js'];
+const CORE = ['ngsl.js', 'ngsl3.js', 'ngsl2.js', 'tsl-a.js', 'tsl-b.js', 'topics-more.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js'];
 const rank = f => (CORE.indexOf(f) + 1) || 99;
 for (const p of lexFiles(f => !/^notes/.test(f)).sort((a, b) => rank(path.basename(a)) - rank(path.basename(b)) || path.basename(a).localeCompare(path.basename(b)))) { try { new Function('self', fs.readFileSync(p, 'utf8'))(g); } catch (e) { /* bỏ qua */ } }
 const W = new Map();
