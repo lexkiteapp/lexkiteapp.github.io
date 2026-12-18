@@ -1,5 +1,5 @@
 /* 🎯 Tab Kỹ năng (Stitch v2 "skills", khung tự sinh web/js/st/v2/skills.js · bind/skills.json): một gợi ý luyện tiếp + danh sách phẳng.
- * Tải lười (gói skillsv2): hubs.js chỉ gọi App.skillsV2 khi gói có mặt, thiếu gói thì vẽ bản cũ.
+ * Tải lười (gói skillsv2): hubs-pages.js (gói hubp) chỉ gọi App.skillsV2 khi gói có mặt, thiếu gói thì vẽ bản cũ.
  * @icons headphones menu_book edit mic auto_fix_high graphic_eq school edit_note flag grid_view chevron_right expand_more play_arrow */
 (function () {
   const DAY = 864e5, ICON = { listening: 'headphones', reading: 'menu_book', writing: 'edit', speaking: 'mic' };
