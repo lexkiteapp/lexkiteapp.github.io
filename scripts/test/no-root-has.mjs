@@ -14,6 +14,11 @@ if (/void\s+view\.offsetWidth/.test(appSrc())) fail('web/js/app.js: route() ép 
 if (!/watchFlags/.test(fs.readFileSync('web/js/ui.js', 'utf8'))) fail('web/js/ui.js: thiếu watchFlags (cờ data-has-*)');
 // 21/11 (Scroll perf main đỏ): ngọn lửa SVG (.st-fl, transform-box:fill-box, vô hạn) tính lại layout MỖI khung khi cuộn (~400 lần, 117–294 ms; --variant noanim → 2 lần). Các tuyến ux1 KHÔNG nạp lazy-ui.css (app.js LZCSS) nên luật tạm dừng ở đó không tới → runtime.js phải tự mang luật tạm dừng khi cuộn.
 const rt = fs.readFileSync('web/js/st/v2/runtime.js', 'utf8');
-if (!/\.lk-scrolling \.st-fl \.fl-mid[^{]*\{[^}]*animation-play-state:\s*paused/.test(rt)) fail('web/js/st/v2/runtime.js: ngọn lửa .st-fl chạy vô hạn mà thiếu `.lk-scrolling … {animation-play-state:paused}` (lazy-ui.css không nạp ở ux1) → layout mỗi khung khi cuộn');
+if (!/\.st-fl \.fl-mid\.lk-pz[^{]*\{[^}]*animation-play-state:\s*paused/.test(rt)) fail('web/js/st/v2/runtime.js: ngọn lửa .st-fl chạy vô hạn mà thiếu `.st-fl .fl-mid.lk-pz … {animation-play-state:paused}` (lazy-ui.css không nạp ở ux1) → layout mỗi khung khi cuộn');
+// 18/12: tạm dừng khi cuộn = .lk-pz trên CHÍNH phần tử (app.js PAUSE); đổi class ở <html>/<body> khi cuộn = tính lại style cả trang (reading 34k px: 80–90 ms/lần)
+{ const a = appSrc(), m = /const PAUSE = '([^']+)'/.exec(a);
+  if (!m || !['.st-fl .fl-mid', '.st-fl .fl-core', '.flame-icon', '.shimmer-fx'].every(x => m[1].includes(x))) fail('web/js/app.js: PAUSE (hiệu ứng tạm dừng khi cuộn) thiếu .st-fl .fl-mid/.fl-core/.flame-icon/.shimmer-fx');
+  if (/addEventListener\('scroll'[^\n]*\b(de|document\.documentElement|document\.body)\.classList\.(add|remove|toggle)/.test(a)) fail('web/js/app.js: bộ lắng nghe cuộn đổi class ở <html>/<body> → tính lại style cả trang mỗi đợt cuộn'); }
+for (const f of ['web/css/style.css', 'web/css/lazy-ui.css']) if (/\.lk-scrolling\b/.test(fs.readFileSync(f, 'utf8'))) fail(f + ': còn bộ chọn .lk-scrolling (class gốc khi cuộn đã bỏ – dùng .lk-pz)');
 if (bad) process.exit(1);
 console.log('✓ no-root-has: không còn :has() hậu duệ ở html/body, lesson/ui.js không ép layout bằng offsetWidth');
