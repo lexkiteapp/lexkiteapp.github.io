@@ -24,8 +24,10 @@ for (const csv of files) { const rows = parse(csv), H = rows.shift(), ix = k => 
     if (!voice) { console.error(`giọng không rõ: "${r[ix('giong')]}" (${r[cFile]})`); process.exit(1); }
     const fk = /(?:^|\/)([0-9a-z]+)\.mp3$/.exec(r[cFile] || '')?.[1], wantK = x.KVoice.lineKey(voice, text);
     if (ix('giong') >= 0 && !VOICE[who] && fk && fk !== wantK) { console.error(`khóa tên tệp ${fk} ≠ khóa tính lại ${wantK} (${r[cFile]}) – lệch băm/chữ`); process.exit(1); }   // gói City đặt tên tệp = khóa: bắt lệch
+    const ms = ix('tran_giay') >= 0 ? Number(r[ix('tran_giay')]) : 0, maxsec = ms > 15 && ms <= 90 ? ms : 0;   // lớp 'dài' của khóa thường (bài nghe Cambridge): nới RIÊNG độ dài ≤ ms giây (15 < ms ≤ 90), mọi ngưỡng khác giữ
+    if (ms && !maxsec) { console.error(`tran_giay phải 16–90: "${r[ix('tran_giay')]}" (${r[cFile]})`); process.exit(1); }
     const kc = ix('khoa') >= 0 ? r[ix('khoa')] : '', keys = kc ? kc.split(';') : [wantK];
-    plan.push({ file, keys, text, inApp: keys.every(k => jobs.has(k)), ...(VOICE[who] ? {} : { tier: 'C' }) }); } }   // tier C = giọng nhân vật City (hoàn tác riêng: rollback.mjs --tier C)
+    plan.push({ file, keys, text, inApp: keys.every(k => jobs.has(k)), ...(VOICE[who] ? {} : { tier: 'C' }), ...(maxsec ? { maxsec } : {}) }); } }   // tier C = giọng nhân vật City (hoàn tác riêng: rollback.mjs --tier C)
 
 fs.mkdirSync(out.replace(/\/[^/]*$/, '') || '.', { recursive: true }); fs.writeFileSync(out, JSON.stringify(plan));
 console.log(`muse plan: ${plan.length} tệp · khớp câu có sẵn trong app ${plan.filter(p => p.inApp).length} · ${plan.reduce((n, p) => n + p.keys.length, 0)} khóa · đề xuất (chưa có trong app) ${plan.filter(p => !p.inApp).length}`);
