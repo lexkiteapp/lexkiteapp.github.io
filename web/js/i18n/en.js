@@ -415,6 +415,8 @@
 'Nối 6 ảnh với đúng từ – nhìn là nhớ': 'Match 6 pictures to their words – see it, remember it',
 "Đoán từ mỗi ngày": "Daily word guess",
 "Đoán từ của bạn trong 6 lượt, chia sẻ ô màu": "Guess one of your own words in 6 tries and share the colours",
+"Đàn trọng âm": "Stress piano",
+"Chơi giai điệu của câu: từ nhấn cao, từ yếu thấp": "Play the sentence melody: stressed words high, weak words low",
 }); })(typeof self !== 'undefined' ? self : this);
 
 /* English UI strings – study.js, plan.js, path.js, method.js, goal.js */
