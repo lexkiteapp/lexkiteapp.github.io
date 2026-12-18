@@ -192,3 +192,5 @@ For Listening & Reading, the highest total scaled score is 990, made of two sect
 ETS's Score User Guide says scores are kept on file and reported for two years from the test date. A school or employer may set its own rule, so check with them.
 
 *TOEIC is a registered trademark of ETS. Lexkite is an independent learning app and is not affiliated with or endorsed by ETS. Official facts above come from ets.org, read 6 Dec 2026; please confirm current details with ETS or its local representative.*
+
+Related reading: [TOEIC Speaking and Writing test tips](/en/blog/toeic-speaking-and-writing-test-tips/).

@@ -186,3 +186,4 @@ Mastering **workplace english abbreviations** accelerates everyday administrativ
 
 {{youtube: | Essential Workplace English Abbreviations for Professional Emails}}
 
+Related reading: [English for short work messages and chat](/en/blog/english-for-short-work-messages-and-chat/).

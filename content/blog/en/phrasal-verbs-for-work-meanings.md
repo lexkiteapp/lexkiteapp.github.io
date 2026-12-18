@@ -170,3 +170,5 @@ Because the particle changes the meaning in ways that are not always logical, an
 *Hand in* means to submit something to a person in authority, such as a report. *Hand over* means to give control or possession to someone else, such as a project, a key or a task.
 
 Lexkite is a practice tool for English learners; it does not replace a workplace course.
+
+Related reading: [phrasal verbs for emotions and relationships](/en/blog/phrasal-verbs-for-emotions-and-relationships/), [phrasal verbs with get and their meanings](/en/blog/phrasal-verbs-with-get-meanings-and-examples/) and [phrasal verbs with take and put](/en/blog/phrasal-verbs-with-take-and-put/).

@@ -225,3 +225,5 @@ It is common in informal speech, so it is not exactly wrong. In formal writing, 
 ### What is the difference between "if" and "when"?
 
 *When* shows you expect something to happen; *if* shows it may or may not happen. *When I get home, I'll call you* (I will get home). *If I get home early, I'll call you* (I might not).
+
+Related reading: [unless, as long as and provided that](/en/blog/unless-as-long-as-provided-that-conditionals/).

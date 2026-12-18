@@ -52,6 +52,7 @@ jobs:
       # Luôn chuẩn hoá kho (IPA Mỹ, bản chép add-on, dist) + tab mới add-on rồi mới lưu; cổng còn đỏ → không commit.
       - name: Chuẩn hoá kho + tab mới add-on (docs/LEXICON.md)
         run: |
+          bash scripts/build-extension.sh >/dev/null   # extension/app không còn commit (#4065) → dựng add-on trước, nếu không build-lexicon ENOENT extension/app/cpack/lib
           node scripts/build-lexicon.mjs --write | tail -2
           node scripts/gen-newtab.mjs | tail -1
           node scripts/build-lexicon.mjs
