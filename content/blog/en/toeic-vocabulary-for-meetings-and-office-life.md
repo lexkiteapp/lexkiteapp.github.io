@@ -18,6 +18,7 @@ factChecked: 2026-12-17
 author: Lexkite
 status: ready
 qualityScore: 94
+publishAt: 2027-03-18T07:21:00+05:30
 ---
 A meeting moves from Tuesday to Thursday. The agenda arrives late, the deadline stays the same, and one colleague cannot attend. If you can follow that small story in English, you already know why TOEIC vocabulary for meetings and office life matters: these words describe who does what, where, and by when.
 

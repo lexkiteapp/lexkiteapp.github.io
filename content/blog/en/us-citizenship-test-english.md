@@ -196,3 +196,5 @@ The English test is taken in English. Some applicants who qualify for an age-bas
 USCIS generally gives a second opportunity to retake the part you did not pass, usually at a later appointment. Confirm the details for your case on the official website.
 
 Lexkite is an independent learning tool and is not affiliated with USCIS or any government agency. The example sentences in this article are original and written for practice.
+
+Related reading: [English for a US visa interview](/en/blog/us-visa-interview-english-questions/).

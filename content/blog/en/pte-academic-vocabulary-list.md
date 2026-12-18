@@ -189,3 +189,5 @@ Only if you are sure of the meaning, collocation and grammar. Precise, common ac
 Yes. Tasks such as Read Aloud and Repeat Sentence depend on hearing and pronouncing words clearly, so knowing how an academic word sounds is as important as knowing what it means.
 
 PTE and PTE Academic are trademarks of Pearson. Lexkite is not affiliated with or endorsed by Pearson. To compare this test with IELTS for migration, see [PTE vs IELTS for Australia](/en/blog/pte-vs-ielts-australia/).
+
+Related reading: [PTE Academic Describe Image and Retell Lecture](/en/blog/pte-academic-speaking-describe-image-and-retell-lecture/).

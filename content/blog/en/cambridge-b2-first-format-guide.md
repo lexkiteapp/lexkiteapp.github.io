@@ -126,3 +126,5 @@ Yes. FCE, First Certificate in English, was the older name of the exam that is n
 ### Which part is hardest?
 
 It differs between candidates. Candidates often find Part 4 key word transformations and Part 7 multiple matching demanding because both need precise reading and grammar control. Check your own practice results to see which part costs you most.
+
+Related reading: [Cambridge B2 First writing: essay, article and email](/en/blog/cambridge-b2-first-writing-essay-article-and-email/).

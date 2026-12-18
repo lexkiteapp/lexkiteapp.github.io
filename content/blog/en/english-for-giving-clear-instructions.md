@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/library', crop: main},
   {id: s2, route: '#/practice/learn', crop: main}
 ]
+publishAt: 2027-04-01T09:02:00+05:30
 ---
 Clear instructions do three jobs at once: they name each action, put the actions in order, and check that the listener can follow. The most useful English phrases for giving instructions are short and plain: *First, open the file. Then check the date. After that, send it to me.* Add a softer form when you ask a person to act, and a checking question at the end, and most misunderstandings never start.
 
@@ -158,3 +159,5 @@ Ask about your explanation rather than their ability: *Does that make sense?* or
 ### What should I do when someone still looks confused?
 
 Change the words, not the volume. Use a simpler verb, point at the object, draw the order, or write the key word. Say *Let me say that another way,* give one step at a time, and check again before you continue.
+
+Related reading: [English for online tutoring](/en/blog/english-for-online-tutoring-and-teaching-remotely/).

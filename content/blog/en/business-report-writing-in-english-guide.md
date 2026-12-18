@@ -118,3 +118,4 @@ Producing clean, high-impact business documentation requires intuitive command o
 
 By refining your skills in **business report writing in english**, you establish yourself as a dependable, analytically rigorous professional capable of translating technical findings into decisive organizational value. Continuous practice transforms written communication into a potent competitive advantage across international teams, unlocking new horizons for career advancement and leadership influence.
 
+Related reading: [English vocabulary for investing and the stock market](/en/blog/investment-and-stock-market-english-vocabulary/).
