@@ -256,7 +256,6 @@ body.cbt-mode .view { max-width: none; padding: 0; }
 .qe-pct { font-weight: 800; } .qe-pct.ok { color: var(--good-text); } .qe-pct.mid { color: var(--gold-text); } .qe-pct.no { color: var(--again-text); }
 .qe-n { border: 1px solid var(--line); background: var(--bg); color: var(--text); border-radius: 6px; padding: 0 .4rem; font: 700 .8rem/1.6 inherit; cursor: pointer; margin: 0 .15rem .15rem 0; }
 .qe-flash { outline: 3px solid var(--primary); outline-offset: 2px; transition: outline .3s; }
-.lk-pz, .lk-pz::after { animation-play-state: paused !important; } /* app.js Scroll.PAUSE gắn .lk-pz khi đang cuộn */
 .rx-timer { font-size: 2rem; font-weight: 800; min-width: 3.5rem; text-align: center; color: var(--primary); font-variant-numeric: tabular-nums; }
 .rx-stage { min-height: 11rem; text-align: center; display: flex; flex-direction: column; justify-content: center; gap: .5rem; padding: 1.4rem; }
 .rx-sent { font-size: 1.35rem; line-height: 1.7; }
