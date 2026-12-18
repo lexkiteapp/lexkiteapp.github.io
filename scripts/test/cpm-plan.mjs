@@ -4,7 +4,7 @@ import { HIGH_CPM, PRIORITY_LANGS } from '../../functions/api/_cpm.js';
 import { LANGS } from '../seo/gsc.mjs';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗', m); } };
 const P = JSON.parse(fs.readFileSync('content/blog/plan/2027-01-cpm-clusters.json', 'utf8')), T = P.topics;
-const appSrc = ['app', 'hubs', 'path'].map(f => fs.readFileSync(`web/js/${f}.js`, 'utf8')).join('\n');
+const appSrc = ['app', 'hubs', 'hubs-pages', 'path'].map(f => fs.readFileSync(`web/js/${f}.js`, 'utf8')).join('\n');
 const units = new Set(fs.readdirSync('content/confidence/units').map(f => JSON.parse(fs.readFileSync(`content/confidence/units/${f}`, 'utf8')).id));
 const posts = new Set(LANGS.flatMap(l => (fs.existsSync(`content/blog/${l}`) ? fs.readdirSync(`content/blog/${l}`) : []).map(f => f.replace(/\.md$/, ''))));
 ok(new Set(T.map(t => t.id)).size === T.length, 'id trùng');
