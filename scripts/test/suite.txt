@@ -622,6 +622,7 @@ node scripts/say-native/slang.mjs --check
 node scripts/test/topic-depth.mjs
 node scripts/test/play-crossword.mjs
 node scripts/test/play-wordle.mjs
+node scripts/test/play-piano.mjs
 node scripts/test/play-picmatch.mjs
 node scripts/test/gt-bands.mjs
 node scripts/test/qengine-types.mjs
