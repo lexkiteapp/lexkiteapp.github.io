@@ -674,6 +674,8 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
   // Ghi chú học từ soạn sẵn (AI tầng T0 – không cần mạng/khóa): mẹo nhớ, lỗi người Việt hay mắc, cách dùng khi thi, họ từ.
   // Chia theo chữ cái đầu (js/notes/a.json…) → chỉ tải phần cần; chỗ hiển thị là ô trống được điền khi dữ liệu về.
   const notesCache = {};
+  const meoCache = {};   // 🪄 mẹo liên tưởng (Muse): js/meo/<chữ>.json {từ: mẹo} → trường q của ghi chú; thiếu/lỗi → {} (không chặn thẻ)
+  const meoFile = w => { const c = /^[a-z]/.test(w) ? w[0] : '_'; return meoCache[c] || (meoCache[c] = fetch(`js/meo/${c}.json`).then(r => r.ok ? r.json() : {}).catch(() => { delete meoCache[c]; return {}; })); };
   const notesFile = w => { const c = /^[a-z]/.test(w) ? w[0] : '_'; return notesCache[c] || (notesCache[c] = fetch(`js/notes/${c}.json`).then(r => r.ok ? r.json() : {}).catch(() => { delete notesCache[c]; return {}; })); };
   // 🧩 Bài học trộn (cờ lesson_mix: config công khai… APP-NOTES §46
   // 🧭 UX1 "Một app duy nhất" (cờ ux1, mặc định TẮT… APP-NOTES §47
@@ -705,7 +707,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
   App.imgKey = c => (c.tl ? String(c.img || '').split('#') : [c.word, c.pos]); // [từ, loại] để gọi App.vimg; thẻ tl không có img → người gọi bỏ ảnh
   // Khối "Hiểu sâu": HTML đã dựng nhớ theo từ → lần vẽ lại (từ… APP-NOTES §56
   const notesMem = new Map(), notesP = {};
-  App.notesReady = word => { const w = String(word || '').toLowerCase(); if (notesMem.has(w)) return Promise.resolve(notesMem.get(w)); return notesP[w] || (notesP[w] = Promise.all([notesFile(w), App.need('wordcard').then(() => window.WordCard && WordCard.ready)]).then(([m]) => { const n = Object.hasOwn(m, w) && m[w], h = n && window.WordCard ? WordCard.notes(n, w) : ''; notesMem.set(w, h); return h; }).catch(() => { delete notesP[w]; return ''; })); };
+  App.notesReady = word => { const w = String(word || '').toLowerCase(); if (notesMem.has(w)) return Promise.resolve(notesMem.get(w)); return notesP[w] || (notesP[w] = Promise.all([notesFile(w), meoFile(w), App.need('wordcard').then(() => window.WordCard && WordCard.ready)]).then(([m, q]) => { const n0 = Object.hasOwn(m, w) && m[w], n = Object.hasOwn(q, w) ? { ...n0, q: q[w] } : n0, h = n && window.WordCard ? WordCard.notes(n, w) : ''; notesMem.set(w, h); return h; }).catch(() => { delete notesP[w]; return ''; })); };
   App.notesHtml = word => { const w = String(word || '').toLowerCase(), h = notesMem.get(w); return h != null ? `<div class="wn-slot" data-notes="${esc(w)}" data-done="1">${h}</div>` : `<div class="wn-slot" data-notes="${esc(w)}"></div>`; };
   const fillNotes = () => document.querySelectorAll('.wn-slot[data-notes]:not([data-done])').forEach(el => { el.dataset.done = 1; App.notesReady(el.dataset.notes).then(h => { if (h && el.isConnected) el.innerHTML = h; }); });
   // Chip cụm từ/đồng nghĩa/họ từ: chạm = nghe · chạm lần 2 (hoặc giữ) = tra nghĩa tại chỗ (đang học) / mở từ điển
