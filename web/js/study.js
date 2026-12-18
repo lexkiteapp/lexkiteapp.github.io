@@ -424,6 +424,7 @@
     picmatch: { em: '🖼️', get name() { return t('Ghép tranh'); }, run: runPicmatch },
     wordle: { em: '🔤', get name() { return t('Đoán từ mỗi ngày'); }, run: runWordle },
     piano: { em: '🎹', get name() { return t('Đàn trọng âm'); }, run: runPiano },
+    hive: { em: '🐝', get name() { return t('Tổ ong chữ'); }, run: lazyGame('runHive') },
     crossword: { em: '🧩', get name() { return t('Ô chữ mỗi ngày'); }, run: runCrossword },
     match: { em: '⚡', get name() { return t('Ghép thẻ'); }, run: runMatch },
     speak: { em: '🎙️', get name() { return t('Luyện phát âm'); }, run: runSpeak },

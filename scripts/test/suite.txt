@@ -351,6 +351,7 @@ node scripts/test/tools-pages.mjs
 node scripts/test/authority-pages.mjs
 node scripts/test/seo-twin.mjs
 node scripts/test/dict-pages.mjs
+node scripts/test/dict-select-stable.mjs
 node scripts/test/dict-stage.mjs
 node scripts/test/dict-enrich.mjs
 node scripts/test/native-auth.mjs
@@ -623,6 +624,7 @@ node scripts/test/topic-depth.mjs
 node scripts/test/play-crossword.mjs
 node scripts/test/play-wordle.mjs
 node scripts/test/play-piano.mjs
+node scripts/test/play-hive.mjs
 node scripts/test/play-picmatch.mjs
 node scripts/test/gt-bands.mjs
 node scripts/test/qengine-types.mjs
