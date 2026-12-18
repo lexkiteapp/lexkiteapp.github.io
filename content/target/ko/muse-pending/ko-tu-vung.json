@@ -1,0 +1,6202 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "status": "cho-dich",
+ "note": "Từ Muse (đợt 11/12), chờ CI điền gl 15 ngôn ngữ + IPA/pinyin (espeak-ng) rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "보증금",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💰",
+   "gl": {
+    "en": "rental deposit",
+    "vi": "tiền đặt cọc thuê nhà"
+   },
+   "ex": {
+    "ko": "새 원룸의 보증금은 조금 비싸요.",
+    "en": "The deposit for the new studio apartment is a bit expensive.",
+    "vi": "Tiền đặt cọc của căn hộ một phòng mới hơi đắt."
+   }
+  },
+  {
+   "word": "관리비",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🏢",
+   "gl": {
+    "en": "building maintenance fee",
+    "vi": "phí quản lý tòa nhà"
+   },
+   "ex": {
+    "ko": "이번 달 관리비는 지난달보다 적어요.",
+    "en": "This month's maintenance fee is lower than last month's.",
+    "vi": "Phí quản lý tháng này thấp hơn tháng trước."
+   }
+  },
+  {
+   "word": "계약서",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📄",
+   "gl": {
+    "en": "contract document",
+    "vi": "bản hợp đồng"
+   },
+   "ex": {
+    "ko": "계약서를 꼼꼼히 읽고 서명했어요.",
+    "en": "I read the contract carefully and signed it.",
+    "vi": "Tôi đã đọc kỹ hợp đồng rồi ký."
+   }
+  },
+  {
+   "word": "원룸",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🏠",
+   "gl": {
+    "en": "studio apartment",
+    "vi": "căn hộ một phòng"
+   },
+   "ex": {
+    "ko": "학교 근처 원룸에서 혼자 살아요.",
+    "en": "I live alone in a studio apartment near school.",
+    "vi": "Tôi sống một mình trong căn hộ một phòng gần trường."
+   }
+  },
+  {
+   "word": "현관",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🚪",
+   "gl": {
+    "en": "front entrance",
+    "vi": "lối vào nhà"
+   },
+   "ex": {
+    "ko": "현관 앞에 신발을 가지런히 놓아요.",
+    "en": "I place my shoes neatly in front of the entrance.",
+    "vi": "Tôi xếp giày ngay ngắn trước lối vào."
+   }
+  },
+  {
+   "word": "분리수거",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "♻️",
+   "gl": {
+    "en": "separate waste collection",
+    "vi": "phân loại rác"
+   },
+   "ex": {
+    "ko": "수요일 저녁에 분리수거를 해요.",
+    "en": "I sort the recycling on Wednesday evenings.",
+    "vi": "Tối thứ Tư tôi phân loại rác."
+   }
+  },
+  {
+   "word": "세탁기",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "👕",
+   "gl": {
+    "en": "washing machine",
+    "vi": "máy giặt"
+   },
+   "ex": {
+    "ko": "세탁기가 고장 나서 수리를 맡겼어요.",
+    "en": "The washing machine broke, so I sent it for repair.",
+    "vi": "Máy giặt bị hỏng nên tôi đã gửi sửa."
+   }
+  },
+  {
+   "word": "냉장고",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🧊",
+   "gl": {
+    "en": "refrigerator",
+    "vi": "tủ lạnh"
+   },
+   "ex": {
+    "ko": "냉장고에 우유와 달걀이 있어요.",
+    "en": "There are milk and eggs in the refrigerator.",
+    "vi": "Trong tủ lạnh có sữa và trứng."
+   }
+  },
+  {
+   "word": "에어컨",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "❄️",
+   "gl": {
+    "en": "air conditioner",
+    "vi": "máy điều hòa"
+   },
+   "ex": {
+    "ko": "더워서 에어컨을 잠깐 켰어요.",
+    "en": "It was hot, so I turned on the air conditioner for a while.",
+    "vi": "Trời nóng nên tôi bật điều hòa một lúc."
+   }
+  },
+  {
+   "word": "영수증",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🧾",
+   "gl": {
+    "en": "receipt",
+    "vi": "hóa đơn, biên lai"
+   },
+   "ex": {
+    "ko": "영수증을 가방에 넣어 두었어요.",
+    "en": "I put the receipt in my bag.",
+    "vi": "Tôi đã để biên lai vào túi."
+   }
+  },
+  {
+   "word": "환불",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💵",
+   "gl": {
+    "en": "refund",
+    "vi": "sự hoàn tiền"
+   },
+   "ex": {
+    "ko": "사이즈가 안 맞아서 환불을 받았어요.",
+    "en": "The size did not fit, so I got a refund.",
+    "vi": "Kích cỡ không vừa nên tôi đã được hoàn tiền."
+   }
+  },
+  {
+   "word": "계산대",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🛒",
+   "gl": {
+    "en": "checkout counter",
+    "vi": "quầy thanh toán"
+   },
+   "ex": {
+    "ko": "계산대 앞에서 잠시 기다려 주세요.",
+    "en": "Please wait a moment in front of the checkout counter.",
+    "vi": "Vui lòng đợi một lát trước quầy thanh toán."
+   }
+  },
+  {
+   "word": "장바구니",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🧺",
+   "gl": {
+    "en": "shopping basket",
+    "vi": "giỏ mua sắm"
+   },
+   "ex": {
+    "ko": "장바구니에 채소와 과일을 담았어요.",
+    "en": "I put vegetables and fruit in the shopping basket.",
+    "vi": "Tôi đã cho rau và trái cây vào giỏ mua sắm."
+   }
+  },
+  {
+   "word": "신용카드",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💳",
+   "gl": {
+    "en": "credit card",
+    "vi": "thẻ tín dụng"
+   },
+   "ex": {
+    "ko": "신용카드로 결제해도 돼요?",
+    "en": "Can I pay by credit card?",
+    "vi": "Tôi thanh toán bằng thẻ tín dụng được không?"
+   }
+  },
+  {
+   "word": "환승",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🔁",
+   "gl": {
+    "en": "transfer",
+    "vi": "sự chuyển tuyến"
+   },
+   "ex": {
+    "ko": "이 역에서 환승하면 더 빨라요.",
+    "en": "It is faster if you transfer at this station.",
+    "vi": "Chuyển tuyến ở ga này sẽ nhanh hơn."
+   }
+  },
+  {
+   "word": "교통카드",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🚇",
+   "gl": {
+    "en": "transportation card",
+    "vi": "thẻ giao thông"
+   },
+   "ex": {
+    "ko": "교통카드에 돈을 충전했어요.",
+    "en": "I charged money onto my transportation card.",
+    "vi": "Tôi đã nạp tiền vào thẻ giao thông."
+   }
+  },
+  {
+   "word": "막차",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🚆",
+   "gl": {
+    "en": "last train or bus",
+    "vi": "chuyến xe cuối"
+   },
+   "ex": {
+    "ko": "막차를 놓쳐서 택시를 탔어요.",
+    "en": "I missed the last train, so I took a taxi.",
+    "vi": "Tôi lỡ chuyến cuối nên đã đi taxi."
+   }
+  },
+  {
+   "word": "운전면허",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🚗",
+   "gl": {
+    "en": "driver's license",
+    "vi": "bằng lái xe"
+   },
+   "ex": {
+    "ko": "작년에 운전면허를 땄어요.",
+    "en": "I got my driver's license last year.",
+    "vi": "Năm ngoái tôi đã lấy bằng lái xe."
+   }
+  },
+  {
+   "word": "주유소",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "⛽",
+   "gl": {
+    "en": "gas station",
+    "vi": "trạm xăng"
+   },
+   "ex": {
+    "ko": "주유소에서 기름을 가득 넣었어요.",
+    "en": "I filled up with fuel at the gas station.",
+    "vi": "Tôi đã đổ đầy xăng ở trạm xăng."
+   }
+  },
+  {
+   "word": "미용실",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "✂️",
+   "gl": {
+    "en": "hair salon",
+    "vi": "tiệm làm tóc"
+   },
+   "ex": {
+    "ko": "주말에 미용실에서 머리를 잘랐어요.",
+    "en": "I got my hair cut at a salon on the weekend.",
+    "vi": "Cuối tuần tôi đã cắt tóc ở tiệm làm tóc."
+   }
+  },
+  {
+   "word": "치과",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🦷",
+   "gl": {
+    "en": "dental clinic",
+    "vi": "phòng khám nha khoa"
+   },
+   "ex": {
+    "ko": "이가 아파서 치과에 예약했어요.",
+    "en": "My tooth hurt, so I made an appointment at the dental clinic.",
+    "vi": "Răng đau nên tôi đã đặt lịch ở phòng khám nha khoa."
+   }
+  },
+  {
+   "word": "응급실",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🏥",
+   "gl": {
+    "en": "emergency room",
+    "vi": "phòng cấp cứu"
+   },
+   "ex": {
+    "ko": "밤에 열이 나서 응급실에 갔어요.",
+    "en": "I had a fever at night and went to the emergency room.",
+    "vi": "Ban đêm tôi bị sốt nên đã đến phòng cấp cứu."
+   }
+  },
+  {
+   "word": "처방전",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💊",
+   "gl": {
+    "en": "prescription",
+    "vi": "đơn thuốc"
+   },
+   "ex": {
+    "ko": "처방전을 약국에 가져가세요.",
+    "en": "Please take the prescription to the pharmacy.",
+    "vi": "Hãy mang đơn thuốc đến hiệu thuốc."
+   }
+  },
+  {
+   "word": "건강검진",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🩺",
+   "gl": {
+    "en": "health checkup",
+    "vi": "khám sức khỏe tổng quát"
+   },
+   "ex": {
+    "ko": "올해 건강검진은 다음 주예요.",
+    "en": "This year's health checkup is next week.",
+    "vi": "Buổi khám sức khỏe năm nay là vào tuần sau."
+   }
+  },
+  {
+   "word": "증상",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🤒",
+   "gl": {
+    "en": "symptom",
+    "vi": "triệu chứng"
+   },
+   "ex": {
+    "ko": "감기 증상이 있으면 푹 쉬세요.",
+    "en": "If you have cold symptoms, please rest well.",
+    "vi": "Nếu có triệu chứng cảm, hãy nghỉ ngơi thật kỹ."
+   }
+  },
+  {
+   "word": "계약하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📝",
+   "gl": {
+    "en": "to sign a contract",
+    "vi": "ký hợp đồng"
+   },
+   "ex": {
+    "ko": "내일 집주인과 계약하기로 했어요.",
+    "en": "I decided to sign a contract with the landlord tomorrow.",
+    "vi": "Ngày mai tôi sẽ ký hợp đồng với chủ nhà."
+   }
+  },
+  {
+   "word": "청소하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🧹",
+   "gl": {
+    "en": "to clean",
+    "vi": "dọn dẹp, vệ sinh"
+   },
+   "ex": {
+    "ko": "주말마다 방을 청소해요.",
+    "en": "I clean my room every weekend.",
+    "vi": "Mỗi cuối tuần tôi dọn phòng."
+   }
+  },
+  {
+   "word": "빨래하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "👕",
+   "gl": {
+    "en": "to do laundry",
+    "vi": "giặt đồ"
+   },
+   "ex": {
+    "ko": "아침에 빨래하고 집을 나섰어요.",
+    "en": "I did the laundry in the morning and left home.",
+    "vi": "Buổi sáng tôi giặt đồ rồi ra khỏi nhà."
+   }
+  },
+  {
+   "word": "설거지하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🍽️",
+   "gl": {
+    "en": "to wash dishes",
+    "vi": "rửa bát"
+   },
+   "ex": {
+    "ko": "저녁을 먹고 바로 설거지했어요.",
+    "en": "I washed the dishes right after dinner.",
+    "vi": "Ăn tối xong tôi rửa bát ngay."
+   }
+  },
+  {
+   "word": "장보다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🛒",
+   "gl": {
+    "en": "to buy groceries",
+    "vi": "đi chợ mua đồ ăn"
+   },
+   "ex": {
+    "ko": "오늘 장보러 시장에 가요.",
+    "en": "I am going to the market today to buy groceries.",
+    "vi": "Hôm nay tôi đi chợ mua đồ ăn."
+   }
+  },
+  {
+   "word": "주문하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📱",
+   "gl": {
+    "en": "to order",
+    "vi": "đặt hàng, gọi món"
+   },
+   "ex": {
+    "ko": "전화로 음식을 주문했어요.",
+    "en": "I ordered food by phone.",
+    "vi": "Tôi đã gọi món qua điện thoại."
+   }
+  },
+  {
+   "word": "예약하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📅",
+   "gl": {
+    "en": "to make a reservation",
+    "vi": "đặt chỗ, đặt lịch"
+   },
+   "ex": {
+    "ko": "식당에 두 명으로 예약했어요.",
+    "en": "I made a reservation for two at the restaurant.",
+    "vi": "Tôi đã đặt bàn hai người ở nhà hàng."
+   }
+  },
+  {
+   "word": "취소하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "❌",
+   "gl": {
+    "en": "to cancel",
+    "vi": "hủy bỏ"
+   },
+   "ex": {
+    "ko": "일이 생겨서 약속을 취소했어요.",
+    "en": "Something came up, so I canceled the appointment.",
+    "vi": "Có việc phát sinh nên tôi đã hủy cuộc hẹn."
+   }
+  },
+  {
+   "word": "교환하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🔄",
+   "gl": {
+    "en": "to exchange",
+    "vi": "đổi hàng"
+   },
+   "ex": {
+    "ko": "색깔이 마음에 안 들어서 교환했어요.",
+    "en": "I did not like the color, so I exchanged it.",
+    "vi": "Tôi không thích màu nên đã đổi hàng."
+   }
+  },
+  {
+   "word": "수리하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🔧",
+   "gl": {
+    "en": "to repair",
+    "vi": "sửa chữa"
+   },
+   "ex": {
+    "ko": "고장 난 자전거를 수리했어요.",
+    "en": "I repaired the broken bicycle.",
+    "vi": "Tôi đã sửa chiếc xe đạp bị hỏng."
+   }
+  },
+  {
+   "word": "충전하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🔋",
+   "gl": {
+    "en": "to charge",
+    "vi": "sạc điện"
+   },
+   "ex": {
+    "ko": "자기 전에 휴대전화를 충전해요.",
+    "en": "I charge my phone before going to sleep.",
+    "vi": "Trước khi ngủ tôi sạc điện thoại."
+   }
+  },
+  {
+   "word": "갈아타다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🚇",
+   "gl": {
+    "en": "to transfer to another",
+    "vi": "chuyển sang xe khác"
+   },
+   "ex": {
+    "ko": "다음 역에서 버스로 갈아타요.",
+    "en": "I transfer to a bus at the next station.",
+    "vi": "Ở ga tiếp theo tôi chuyển sang xe buýt."
+   }
+  },
+  {
+   "word": "주차하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🅿️",
+   "gl": {
+    "en": "to park",
+    "vi": "đỗ xe"
+   },
+   "ex": {
+    "ko": "건물 뒤에 차를 주차했어요.",
+    "en": "I parked the car behind the building.",
+    "vi": "Tôi đã đỗ xe phía sau tòa nhà."
+   }
+  },
+  {
+   "word": "편리하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "convenient",
+    "vi": "tiện lợi"
+   },
+   "ex": {
+    "ko": "이 동네는 교통이 편리해요.",
+    "en": "Transportation is convenient in this neighborhood.",
+    "vi": "Khu này giao thông tiện lợi."
+   }
+  },
+  {
+   "word": "불편하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "inconvenient, uncomfortable",
+    "vi": "bất tiện, khó chịu"
+   },
+   "ex": {
+    "ko": "의자가 딱딱해서 조금 불편해요.",
+    "en": "The chair is hard, so it is a bit uncomfortable.",
+    "vi": "Ghế cứng nên hơi khó chịu."
+   }
+  },
+  {
+   "word": "깨끗하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "✨",
+   "gl": {
+    "en": "clean",
+    "vi": "sạch sẽ"
+   },
+   "ex": {
+    "ko": "새 방이 밝고 깨끗해요.",
+    "en": "The new room is bright and clean.",
+    "vi": "Căn phòng mới sáng và sạch sẽ."
+   }
+  },
+  {
+   "word": "조용하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🤫",
+   "gl": {
+    "en": "quiet",
+    "vi": "yên tĩnh"
+   },
+   "ex": {
+    "ko": "밤에는 이 거리가 조용해요.",
+    "en": "This street is quiet at night.",
+    "vi": "Ban đêm con phố này yên tĩnh."
+   }
+  },
+  {
+   "word": "안전하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🛡️",
+   "gl": {
+    "en": "safe",
+    "vi": "an toàn"
+   },
+   "ex": {
+    "ko": "이 길은 밤에도 안전해요.",
+    "en": "This road is safe even at night.",
+    "vi": "Con đường này ban đêm cũng an toàn."
+   }
+  },
+  {
+   "word": "신선하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🥬",
+   "gl": {
+    "en": "fresh",
+    "vi": "tươi"
+   },
+   "ex": {
+    "ko": "시장 채소가 아주 신선해요.",
+    "en": "The market vegetables are very fresh.",
+    "vi": "Rau ở chợ rất tươi."
+   }
+  },
+  {
+   "word": "피곤하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😴",
+   "gl": {
+    "en": "tired",
+    "vi": "mệt mỏi"
+   },
+   "ex": {
+    "ko": "오늘은 일이 많아서 피곤해요.",
+    "en": "I am tired today because I had a lot of work.",
+    "vi": "Hôm nay nhiều việc nên tôi mệt."
+   }
+  },
+  {
+   "word": "직접",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "directly, in person",
+    "vi": "trực tiếp"
+   },
+   "ex": {
+    "ko": "가게에 직접 가서 확인했어요.",
+    "en": "I went to the store in person and checked.",
+    "vi": "Tôi đã đến cửa hàng trực tiếp để kiểm tra."
+   }
+  },
+  {
+   "word": "자주",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "often",
+    "vi": "thường xuyên"
+   },
+   "ex": {
+    "ko": "저는 이 카페에 자주 와요.",
+    "en": "I come to this cafe often.",
+    "vi": "Tôi thường xuyên đến quán cà phê này."
+   }
+  },
+  {
+   "word": "특히",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "especially",
+    "vi": "đặc biệt là"
+   },
+   "ex": {
+    "ko": "특히 아침에는 길이 많이 막혀요.",
+    "en": "The roads are especially congested in the morning.",
+    "vi": "Đặc biệt vào buổi sáng đường rất tắc."
+   }
+  },
+  {
+   "word": "혹시",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "by any chance",
+    "vi": "liệu có, có khi nào"
+   },
+   "ex": {
+    "ko": "혹시 이 근처에 약국이 있어요?",
+    "en": "Is there a pharmacy near here by any chance?",
+    "vi": "Không biết gần đây có hiệu thuốc không?"
+   }
+  },
+  {
+   "word": "아니면",
+   "pos": "conj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "or, otherwise",
+    "vi": "hoặc là, nếu không"
+   },
+   "ex": {
+    "ko": "버스 아니면 지하철로 가요.",
+    "en": "I go by bus or by subway.",
+    "vi": "Tôi đi bằng xe buýt hoặc tàu điện ngầm."
+   }
+  },
+  {
+   "word": "직장",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🏢",
+   "gl": {
+    "en": "workplace",
+    "vi": "nơi làm việc"
+   },
+   "ex": {
+    "ko": "직장이 집에서 가까워서 좋아요.",
+    "en": "I like that my workplace is close to home.",
+    "vi": "Tôi thích vì nơi làm việc gần nhà."
+   }
+  },
+  {
+   "word": "직원",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "👥",
+   "gl": {
+    "en": "employee",
+    "vi": "nhân viên"
+   },
+   "ex": {
+    "ko": "새 직원이 오늘부터 일해요.",
+    "en": "The new employee starts work today.",
+    "vi": "Nhân viên mới bắt đầu làm việc từ hôm nay."
+   }
+  },
+  {
+   "word": "업무",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💼",
+   "gl": {
+    "en": "work duties",
+    "vi": "công việc, nhiệm vụ"
+   },
+   "ex": {
+    "ko": "오늘 업무를 모두 마쳤어요.",
+    "en": "I finished all my work today.",
+    "vi": "Hôm nay tôi đã hoàn thành mọi công việc."
+   }
+  },
+  {
+   "word": "회의",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🗣️",
+   "gl": {
+    "en": "meeting",
+    "vi": "cuộc họp"
+   },
+   "ex": {
+    "ko": "오후 세 시에 회의가 있어요.",
+    "en": "There is a meeting at three in the afternoon.",
+    "vi": "Ba giờ chiều có cuộc họp."
+   }
+  },
+  {
+   "word": "일정",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📅",
+   "gl": {
+    "en": "schedule",
+    "vi": "lịch trình"
+   },
+   "ex": {
+    "ko": "내일 일정을 다시 확인해요.",
+    "en": "I check tomorrow's schedule again.",
+    "vi": "Tôi kiểm tra lại lịch trình ngày mai."
+   }
+  },
+  {
+   "word": "야근",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🌙",
+   "gl": {
+    "en": "overtime work",
+    "vi": "làm thêm giờ buổi tối"
+   },
+   "ex": {
+    "ko": "어제는 야근해서 늦게 잤어요.",
+    "en": "I worked overtime yesterday and slept late.",
+    "vi": "Hôm qua tôi làm thêm nên ngủ muộn."
+   }
+  },
+  {
+   "word": "휴가",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🏖️",
+   "gl": {
+    "en": "vacation, leave",
+    "vi": "kỳ nghỉ, ngày phép"
+   },
+   "ex": {
+    "ko": "여름 휴가 때 바다에 갈 거예요.",
+    "en": "I will go to the sea during my summer vacation.",
+    "vi": "Kỳ nghỉ hè tôi sẽ đi biển."
+   }
+  },
+  {
+   "word": "면접",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🤝",
+   "gl": {
+    "en": "job interview",
+    "vi": "phỏng vấn xin việc"
+   },
+   "ex": {
+    "ko": "면접 전에 회사에 대해 공부했어요.",
+    "en": "I studied about the company before the interview.",
+    "vi": "Trước phỏng vấn tôi đã tìm hiểu về công ty."
+   }
+  },
+  {
+   "word": "이력서",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📄",
+   "gl": {
+    "en": "resume",
+    "vi": "sơ yếu lý lịch"
+   },
+   "ex": {
+    "ko": "이력서를 이메일로 보냈어요.",
+    "en": "I sent my resume by email.",
+    "vi": "Tôi đã gửi sơ yếu lý lịch qua email."
+   }
+  },
+  {
+   "word": "학기",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎓",
+   "gl": {
+    "en": "semester",
+    "vi": "học kỳ"
+   },
+   "ex": {
+    "ko": "이번 학기에는 수업이 많아요.",
+    "en": "I have many classes this semester.",
+    "vi": "Học kỳ này tôi có nhiều môn học."
+   }
+  },
+  {
+   "word": "강의",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎤",
+   "gl": {
+    "en": "lecture",
+    "vi": "bài giảng"
+   },
+   "ex": {
+    "ko": "교수님 강의가 재미있어요.",
+    "en": "The professor's lecture is interesting.",
+    "vi": "Bài giảng của giáo sư rất thú vị."
+   }
+  },
+  {
+   "word": "수업",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📚",
+   "gl": {
+    "en": "class, lesson",
+    "vi": "buổi học, môn học"
+   },
+   "ex": {
+    "ko": "수업이 끝나면 도서관에 가요.",
+    "en": "After class, I go to the library.",
+    "vi": "Sau buổi học, tôi đến thư viện."
+   }
+  },
+  {
+   "word": "장학금",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💰",
+   "gl": {
+    "en": "scholarship",
+    "vi": "học bổng"
+   },
+   "ex": {
+    "ko": "성적이 좋아서 장학금을 받았어요.",
+    "en": "I received a scholarship because my grades were good.",
+    "vi": "Tôi nhận học bổng vì thành tích tốt."
+   }
+  },
+  {
+   "word": "등록금",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💳",
+   "gl": {
+    "en": "tuition fee",
+    "vi": "học phí"
+   },
+   "ex": {
+    "ko": "등록금을 다음 주까지 내야 해요.",
+    "en": "I have to pay the tuition by next week.",
+    "vi": "Tôi phải nộp học phí trước tuần sau."
+   }
+  },
+  {
+   "word": "선배",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "👤",
+   "gl": {
+    "en": "senior colleague or student",
+    "vi": "tiền bối"
+   },
+   "ex": {
+    "ko": "선배가 과제를 도와주었어요.",
+    "en": "My senior helped me with the assignment.",
+    "vi": "Tiền bối đã giúp tôi làm bài tập."
+   }
+  },
+  {
+   "word": "감정",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💭",
+   "gl": {
+    "en": "emotion, feeling",
+    "vi": "cảm xúc"
+   },
+   "ex": {
+    "ko": "솔직하게 감정을 말하기 어려워요.",
+    "en": "It is hard to express my feelings honestly.",
+    "vi": "Thật khó để nói thật cảm xúc của mình."
+   }
+  },
+  {
+   "word": "걱정",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😟",
+   "gl": {
+    "en": "worry",
+    "vi": "sự lo lắng"
+   },
+   "ex": {
+    "ko": "시험 걱정에 잠을 못 잤어요.",
+    "en": "I could not sleep because I was worried about the exam.",
+    "vi": "Tôi lo cho kỳ thi nên không ngủ được."
+   }
+  },
+  {
+   "word": "불안",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😰",
+   "gl": {
+    "en": "anxiety",
+    "vi": "sự bất an, lo âu"
+   },
+   "ex": {
+    "ko": "발표 전에 불안이 커졌어요.",
+    "en": "My anxiety grew before the presentation.",
+    "vi": "Trước buổi thuyết trình, sự lo âu của tôi tăng lên."
+   }
+  },
+  {
+   "word": "자신감",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💪",
+   "gl": {
+    "en": "confidence",
+    "vi": "sự tự tin"
+   },
+   "ex": {
+    "ko": "연습을 많이 해서 자신감이 생겼어요.",
+    "en": "I gained confidence by practicing a lot.",
+    "vi": "Tôi luyện tập nhiều nên đã có sự tự tin."
+   }
+  },
+  {
+   "word": "희망",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🌈",
+   "gl": {
+    "en": "hope",
+    "vi": "hy vọng"
+   },
+   "ex": {
+    "ko": "힘들어도 희망을 잃지 않아요.",
+    "en": "Even when things are hard, I do not lose hope.",
+    "vi": "Dù khó khăn, tôi không mất hy vọng."
+   }
+  },
+  {
+   "word": "초대",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💌",
+   "gl": {
+    "en": "invitation",
+    "vi": "lời mời"
+   },
+   "ex": {
+    "ko": "친구의 초대를 기쁘게 받았어요.",
+    "en": "I happily accepted my friend's invitation.",
+    "vi": "Tôi vui vẻ nhận lời mời của bạn."
+   }
+  },
+  {
+   "word": "축제",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎉",
+   "gl": {
+    "en": "festival",
+    "vi": "lễ hội"
+   },
+   "ex": {
+    "ko": "학교 축제가 금요일에 열려요.",
+    "en": "The school festival is held on Friday.",
+    "vi": "Lễ hội của trường diễn ra vào thứ Sáu."
+   }
+  },
+  {
+   "word": "기념일",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎂",
+   "gl": {
+    "en": "anniversary, special day",
+    "vi": "ngày kỷ niệm"
+   },
+   "ex": {
+    "ko": "부모님 결혼 기념일에 꽃을 샀어요.",
+    "en": "I bought flowers on my parents' wedding anniversary.",
+    "vi": "Tôi đã mua hoa vào ngày kỷ niệm cưới của bố mẹ."
+   }
+  },
+  {
+   "word": "오해",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😕",
+   "gl": {
+    "en": "misunderstanding",
+    "vi": "sự hiểu lầm"
+   },
+   "ex": {
+    "ko": "작은 오해 때문에 친구와 싸웠어요.",
+    "en": "I argued with my friend because of a small misunderstanding.",
+    "vi": "Tôi cãi nhau với bạn vì một hiểu lầm nhỏ."
+   }
+  },
+  {
+   "word": "성격",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🙂",
+   "gl": {
+    "en": "personality",
+    "vi": "tính cách"
+   },
+   "ex": {
+    "ko": "동생은 성격이 밝고 활발해요.",
+    "en": "My younger sibling has a bright and lively personality.",
+    "vi": "Em tôi có tính cách vui vẻ và năng động."
+   }
+  },
+  {
+   "word": "제출하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📤",
+   "gl": {
+    "en": "to submit",
+    "vi": "nộp, trình nộp"
+   },
+   "ex": {
+    "ko": "보고서를 오늘까지 제출해야 해요.",
+    "en": "I have to submit the report by today.",
+    "vi": "Tôi phải nộp báo cáo trong hôm nay."
+   }
+  },
+  {
+   "word": "발표하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎤",
+   "gl": {
+    "en": "to present",
+    "vi": "thuyết trình, phát biểu"
+   },
+   "ex": {
+    "ko": "내일 수업에서 발표해요.",
+    "en": "I will present in class tomorrow.",
+    "vi": "Ngày mai tôi thuyết trình trong lớp."
+   }
+  },
+  {
+   "word": "결정하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "✅",
+   "gl": {
+    "en": "to decide",
+    "vi": "quyết định"
+   },
+   "ex": {
+    "ko": "주말 계획을 함께 결정했어요.",
+    "en": "We decided on the weekend plan together.",
+    "vi": "Chúng tôi đã cùng quyết định kế hoạch cuối tuần."
+   }
+  },
+  {
+   "word": "동의하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "👍",
+   "gl": {
+    "en": "to agree",
+    "vi": "đồng ý"
+   },
+   "ex": {
+    "ko": "친구의 의견에 동의해요.",
+    "en": "I agree with my friend's opinion.",
+    "vi": "Tôi đồng ý với ý kiến của bạn."
+   }
+  },
+  {
+   "word": "반대하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "👎",
+   "gl": {
+    "en": "to oppose",
+    "vi": "phản đối"
+   },
+   "ex": {
+    "ko": "저는 그 계획에 반대해요.",
+    "en": "I oppose that plan.",
+    "vi": "Tôi phản đối kế hoạch đó."
+   }
+  },
+  {
+   "word": "주장하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🗣️",
+   "gl": {
+    "en": "to claim, argue",
+    "vi": "khẳng định, chủ trương"
+   },
+   "ex": {
+    "ko": "그는 자신의 의견을 강하게 주장했어요.",
+    "en": "He strongly argued his opinion.",
+    "vi": "Anh ấy đã mạnh mẽ khẳng định ý kiến của mình."
+   }
+  },
+  {
+   "word": "노력하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💪",
+   "gl": {
+    "en": "to make an effort",
+    "vi": "nỗ lực, cố gắng"
+   },
+   "ex": {
+    "ko": "매일 조금씩 노력하고 있어요.",
+    "en": "I am making an effort little by little every day.",
+    "vi": "Mỗi ngày tôi đều cố gắng một chút."
+   }
+  },
+  {
+   "word": "참석하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🙋",
+   "gl": {
+    "en": "to attend",
+    "vi": "tham dự"
+   },
+   "ex": {
+    "ko": "회의에 참석하지 못해서 미안해요.",
+    "en": "I am sorry I could not attend the meeting.",
+    "vi": "Tôi xin lỗi vì không thể tham dự cuộc họp."
+   }
+  },
+  {
+   "word": "축하하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎉",
+   "gl": {
+    "en": "to congratulate",
+    "vi": "chúc mừng"
+   },
+   "ex": {
+    "ko": "친구의 생일을 축하해 주었어요.",
+    "en": "I wished my friend a happy birthday.",
+    "vi": "Tôi đã chúc mừng sinh nhật bạn."
+   }
+  },
+  {
+   "word": "사과하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🙏",
+   "gl": {
+    "en": "to apologize",
+    "vi": "xin lỗi"
+   },
+   "ex": {
+    "ko": "늦어서 친구에게 사과했어요.",
+    "en": "I apologized to my friend for being late.",
+    "vi": "Tôi đã xin lỗi bạn vì đến muộn."
+   }
+  },
+  {
+   "word": "응원하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📣",
+   "gl": {
+    "en": "to cheer for, support",
+    "vi": "cổ vũ, ủng hộ"
+   },
+   "ex": {
+    "ko": "가족이 저를 항상 응원해요.",
+    "en": "My family always supports me.",
+    "vi": "Gia đình luôn cổ vũ tôi."
+   }
+  },
+  {
+   "word": "졸업하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎓",
+   "gl": {
+    "en": "to graduate",
+    "vi": "tốt nghiệp"
+   },
+   "ex": {
+    "ko": "내년에 대학교를 졸업해요.",
+    "en": "I graduate from university next year.",
+    "vi": "Năm sau tôi tốt nghiệp đại học."
+   }
+  },
+  {
+   "word": "바쁘다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "busy",
+    "vi": "bận rộn"
+   },
+   "ex": {
+    "ko": "요즘 일이 많아서 바쁘지만 건강을 챙겨요.",
+    "en": "I am busy with a lot of work these days, but I take care of my health.",
+    "vi": "Dạo này nhiều việc nên bận, nhưng tôi vẫn chăm sóc sức khỏe."
+   }
+  },
+  {
+   "word": "중요하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "important",
+    "vi": "quan trọng"
+   },
+   "ex": {
+    "ko": "약속 시간을 지키는 것이 중요해요.",
+    "en": "It is important to keep appointment times.",
+    "vi": "Việc giữ đúng giờ hẹn rất quan trọng."
+   }
+  },
+  {
+   "word": "필요하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "necessary, needed",
+    "vi": "cần thiết"
+   },
+   "ex": {
+    "ko": "이 일에는 경험이 필요해요.",
+    "en": "Experience is needed for this work.",
+    "vi": "Công việc này cần kinh nghiệm."
+   }
+  },
+  {
+   "word": "친절하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🙂",
+   "gl": {
+    "en": "kind",
+    "vi": "tốt bụng, thân thiện"
+   },
+   "ex": {
+    "ko": "그 직원은 손님에게 친절해요.",
+    "en": "That employee is kind to customers.",
+    "vi": "Nhân viên đó thân thiện với khách."
+   }
+  },
+  {
+   "word": "성실하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "diligent, sincere",
+    "vi": "chăm chỉ, tận tâm"
+   },
+   "ex": {
+    "ko": "동료가 성실해서 믿음이 가요.",
+    "en": "My colleague is diligent, so I trust them.",
+    "vi": "Đồng nghiệp chăm chỉ nên tôi tin tưởng."
+   }
+  },
+  {
+   "word": "솔직하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "honest, frank",
+    "vi": "thẳng thắn, thật lòng"
+   },
+   "ex": {
+    "ko": "솔직한 대답을 해 줘서 고마워요.",
+    "en": "Thank you for giving me an honest answer.",
+    "vi": "Cảm ơn bạn đã trả lời thẳng thắn."
+   }
+  },
+  {
+   "word": "행복하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😊",
+   "gl": {
+    "en": "happy",
+    "vi": "hạnh phúc"
+   },
+   "ex": {
+    "ko": "가족과 함께 있을 때 행복해요.",
+    "en": "I am happy when I am with my family.",
+    "vi": "Tôi hạnh phúc khi ở bên gia đình."
+   }
+  },
+  {
+   "word": "슬프다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😢",
+   "gl": {
+    "en": "sad",
+    "vi": "buồn"
+   },
+   "ex": {
+    "ko": "소식을 듣고 슬프지만 힘을 내요.",
+    "en": "I am sad to hear the news, but I am staying strong.",
+    "vi": "Nghe tin tôi buồn nhưng vẫn cố gắng mạnh mẽ."
+   }
+  },
+  {
+   "word": "솔직히",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "honestly",
+    "vi": "thật lòng mà nói"
+   },
+   "ex": {
+    "ko": "솔직히 말하면 조금 피곤해요.",
+    "en": "To be honest, I am a little tired.",
+    "vi": "Thật lòng mà nói, tôi hơi mệt."
+   }
+  },
+  {
+   "word": "실제로",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "actually, in reality",
+    "vi": "thực tế là"
+   },
+   "ex": {
+    "ko": "실제로 해 보니까 생각보다 쉬웠어요.",
+    "en": "When I actually tried it, it was easier than I thought.",
+    "vi": "Khi thực tế làm thử, nó dễ hơn tôi nghĩ."
+   }
+  },
+  {
+   "word": "그러니까",
+   "pos": "conj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "so, therefore",
+    "vi": "vì vậy, cho nên"
+   },
+   "ex": {
+    "ko": "그러니까 우산을 꼭 가져가세요.",
+    "en": "So please be sure to take an umbrella.",
+    "vi": "Vì vậy nhất định hãy mang ô theo."
+   }
+  },
+  {
+   "word": "그래도",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "even so, still",
+    "vi": "dù vậy, vẫn"
+   },
+   "ex": {
+    "ko": "그래도 포기하지 않고 계속해요.",
+    "en": "Still, I keep going without giving up.",
+    "vi": "Dù vậy, tôi vẫn tiếp tục mà không bỏ cuộc."
+   }
+  },
+  {
+   "word": "물론",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "of course",
+    "vi": "tất nhiên"
+   },
+   "ex": {
+    "ko": "물론 도와줄 수 있어요.",
+    "en": "Of course I can help you.",
+    "vi": "Tất nhiên tôi có thể giúp bạn."
+   }
+  },
+  {
+   "word": "신청하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to apply for",
+    "vi": "đăng ký, nộp đơn"
+   },
+   "ex": {
+    "ko": "저는 수업을 신청했어요.",
+    "en": "I applied for the class.",
+    "vi": "Tôi đã đăng ký lớp học."
+   }
+  },
+  {
+   "word": "확인하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "✅",
+   "gl": {
+    "en": "to check and confirm",
+    "vi": "kiểm tra, xác nhận"
+   },
+   "ex": {
+    "ko": "출발하기 전에 시간을 확인했어요.",
+    "en": "I checked the time before leaving.",
+    "vi": "Tôi đã kiểm tra giờ trước khi đi."
+   }
+  },
+  {
+   "word": "연락하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📞",
+   "gl": {
+    "en": "to contact",
+    "vi": "liên lạc"
+   },
+   "ex": {
+    "ko": "도착하면 바로 연락해 주세요.",
+    "en": "Please contact me as soon as you arrive.",
+    "vi": "Khi đến nơi, xin hãy liên lạc ngay với tôi."
+   }
+  },
+  {
+   "word": "초대하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💌",
+   "gl": {
+    "en": "to invite",
+    "vi": "mời"
+   },
+   "ex": {
+    "ko": "친구를 집에 초대했어요.",
+    "en": "I invited a friend to my house.",
+    "vi": "Tôi đã mời một người bạn đến nhà."
+   }
+  },
+  {
+   "word": "등록하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to register",
+    "vi": "đăng ký"
+   },
+   "ex": {
+    "ko": "오늘 학교에 등록했어요.",
+    "en": "I registered at school today.",
+    "vi": "Hôm nay tôi đã đăng ký ở trường."
+   }
+  },
+  {
+   "word": "복습하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📚",
+   "gl": {
+    "en": "to review lessons",
+    "vi": "ôn bài"
+   },
+   "ex": {
+    "ko": "시험 전에 배운 내용을 복습해요.",
+    "en": "I review what I learned before a test.",
+    "vi": "Tôi ôn lại nội dung đã học trước kỳ thi."
+   }
+  },
+  {
+   "word": "걱정하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😟",
+   "gl": {
+    "en": "to worry",
+    "vi": "lo lắng"
+   },
+   "ex": {
+    "ko": "너무 걱정하지 마세요.",
+    "en": "Please do not worry too much.",
+    "vi": "Xin đừng lo lắng quá nhiều."
+   }
+  },
+  {
+   "word": "계속하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "▶️",
+   "gl": {
+    "en": "to continue",
+    "vi": "tiếp tục"
+   },
+   "ex": {
+    "ko": "비가 와도 연습을 계속했어요.",
+    "en": "I continued practicing even though it rained.",
+    "vi": "Dù trời mưa, tôi vẫn tiếp tục luyện tập."
+   }
+  },
+  {
+   "word": "반복하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🔁",
+   "gl": {
+    "en": "to repeat",
+    "vi": "lặp lại"
+   },
+   "ex": {
+    "ko": "같은 말을 반복하지 마세요.",
+    "en": "Please do not repeat the same words.",
+    "vi": "Xin đừng lặp lại những lời giống nhau."
+   }
+  },
+  {
+   "word": "표현하다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💬",
+   "gl": {
+    "en": "to express",
+    "vi": "bày tỏ, biểu đạt"
+   },
+   "ex": {
+    "ko": "자신의 생각을 솔직하게 표현해요.",
+    "en": "I express my thoughts honestly.",
+    "vi": "Tôi bày tỏ suy nghĩ của mình một cách thẳng thắn."
+   }
+  },
+  {
+   "word": "외우다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🧠",
+   "gl": {
+    "en": "to memorize",
+    "vi": "học thuộc"
+   },
+   "ex": {
+    "ko": "새 단어를 외우고 있어요.",
+    "en": "I am memorizing new words.",
+    "vi": "Tôi đang học thuộc từ mới."
+   }
+  },
+  {
+   "word": "믿다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🤝",
+   "gl": {
+    "en": "to believe",
+    "vi": "tin"
+   },
+   "ex": {
+    "ko": "저는 그 말을 믿어요.",
+    "en": "I believe those words.",
+    "vi": "Tôi tin những lời đó."
+   }
+  },
+  {
+   "word": "웃다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😄",
+   "gl": {
+    "en": "to laugh",
+    "vi": "cười"
+   },
+   "ex": {
+    "ko": "아이가 크게 웃어요.",
+    "en": "The child laughs loudly.",
+    "vi": "Đứa trẻ cười lớn."
+   }
+  },
+  {
+   "word": "빌리다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📖",
+   "gl": {
+    "en": "to borrow",
+    "vi": "mượn"
+   },
+   "ex": {
+    "ko": "친구에게 책을 빌리고 싶어요.",
+    "en": "I want to borrow a book from a friend.",
+    "vi": "Tôi muốn mượn sách của bạn."
+   }
+  },
+  {
+   "word": "갚다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "💵",
+   "gl": {
+    "en": "to repay",
+    "vi": "trả nợ"
+   },
+   "ex": {
+    "ko": "빌린 돈을 오늘 갚았어요.",
+    "en": "I repaid the borrowed money today.",
+    "vi": "Hôm nay tôi đã trả số tiền đã mượn."
+   }
+  },
+  {
+   "word": "모으다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🐷",
+   "gl": {
+    "en": "to gather or save",
+    "vi": "gom góp, tiết kiệm"
+   },
+   "ex": {
+    "ko": "여행을 위해 돈을 모으고 있어요.",
+    "en": "I am saving money for a trip.",
+    "vi": "Tôi đang tiết kiệm tiền cho chuyến đi."
+   }
+  },
+  {
+   "word": "잃다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "😢",
+   "gl": {
+    "en": "to lose",
+    "vi": "đánh mất"
+   },
+   "ex": {
+    "ko": "어제 열쇠를 잃어버렸어요.",
+    "en": "I lost my key yesterday.",
+    "vi": "Hôm qua tôi đã làm mất chìa khóa."
+   }
+  },
+  {
+   "word": "잊다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🤔",
+   "gl": {
+    "en": "to forget",
+    "vi": "quên"
+   },
+   "ex": {
+    "ko": "약속 시간을 잊었어요.",
+    "en": "I forgot the appointment time.",
+    "vi": "Tôi đã quên giờ hẹn."
+   }
+  },
+  {
+   "word": "닫다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🚪",
+   "gl": {
+    "en": "to close",
+    "vi": "đóng"
+   },
+   "ex": {
+    "ko": "문을 닫아 주세요.",
+    "en": "Please close the door.",
+    "vi": "Xin hãy đóng cửa lại."
+   }
+  },
+  {
+   "word": "씻다",
+   "pos": "verb",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🧼",
+   "gl": {
+    "en": "to wash",
+    "vi": "rửa sạch"
+   },
+   "ex": {
+    "ko": "밥을 먹기 전에 손을 씻어요.",
+    "en": "I wash my hands before eating.",
+    "vi": "Tôi rửa tay trước khi ăn cơm."
+   }
+  },
+  {
+   "word": "한가하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "not busy; free",
+    "vi": "rảnh rỗi, thong thả"
+   },
+   "ex": {
+    "ko": "오늘은 조금 한가해요.",
+    "en": "I am a bit free today.",
+    "vi": "Hôm nay tôi hơi rảnh."
+   }
+  },
+  {
+   "word": "평범하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "ordinary",
+    "vi": "bình thường"
+   },
+   "ex": {
+    "ko": "평범한 하루를 보냈어요.",
+    "en": "I spent an ordinary day.",
+    "vi": "Tôi đã trải qua một ngày bình thường."
+   }
+  },
+  {
+   "word": "위험하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "⚠️",
+   "gl": {
+    "en": "dangerous",
+    "vi": "nguy hiểm"
+   },
+   "ex": {
+    "ko": "밤에 혼자 걷는 것은 위험해요.",
+    "en": "Walking alone at night is dangerous.",
+    "vi": "Đi bộ một mình vào ban đêm rất nguy hiểm."
+   }
+  },
+  {
+   "word": "당연하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "natural; obvious",
+    "vi": "đương nhiên"
+   },
+   "ex": {
+    "ko": "그 결과는 당연해요.",
+    "en": "That result is only natural.",
+    "vi": "Kết quả đó là đương nhiên."
+   }
+  },
+  {
+   "word": "분명하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "clear; evident",
+    "vi": "rõ ràng"
+   },
+   "ex": {
+    "ko": "그 설명이 분명해요.",
+    "en": "That explanation is clear.",
+    "vi": "Lời giải thích đó rõ ràng."
+   }
+  },
+  {
+   "word": "정확하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎯",
+   "gl": {
+    "en": "accurate",
+    "vi": "chính xác"
+   },
+   "ex": {
+    "ko": "그의 설명은 정확하고 쉬워요.",
+    "en": "His explanation is accurate and easy.",
+    "vi": "Lời giải thích của anh ấy chính xác và dễ hiểu."
+   }
+  },
+  {
+   "word": "간단하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "✨",
+   "gl": {
+    "en": "simple",
+    "vi": "đơn giản"
+   },
+   "ex": {
+    "ko": "이 요리는 간단하고 맛있어요.",
+    "en": "This dish is simple and delicious.",
+    "vi": "Món ăn này đơn giản và ngon."
+   }
+  },
+  {
+   "word": "특별하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🌟",
+   "gl": {
+    "en": "special",
+    "vi": "đặc biệt"
+   },
+   "ex": {
+    "ko": "오늘은 특별한 날이에요.",
+    "en": "Today is a special day.",
+    "vi": "Hôm nay là một ngày đặc biệt."
+   }
+  },
+  {
+   "word": "유명하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "⭐",
+   "gl": {
+    "en": "famous",
+    "vi": "nổi tiếng"
+   },
+   "ex": {
+    "ko": "이 식당은 맛으로 유명해요.",
+    "en": "This restaurant is famous for its taste.",
+    "vi": "Nhà hàng này nổi tiếng vì hương vị."
+   }
+  },
+  {
+   "word": "애매하다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "vague; ambiguous",
+    "vi": "mơ hồ"
+   },
+   "ex": {
+    "ko": "대답이 조금 애매해요.",
+    "en": "The answer is a bit vague.",
+    "vi": "Câu trả lời hơi mơ hồ."
+   }
+  },
+  {
+   "word": "게으르다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "lazy",
+    "vi": "lười biếng"
+   },
+   "ex": {
+    "ko": "그는 게으르지 않아요.",
+    "en": "He is not lazy.",
+    "vi": "Anh ấy không lười biếng."
+   }
+  },
+  {
+   "word": "젊다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🌱",
+   "gl": {
+    "en": "young",
+    "vi": "trẻ"
+   },
+   "ex": {
+    "ko": "그는 나이보다 젊어 보여요.",
+    "en": "He looks younger than his age.",
+    "vi": "Anh ấy trông trẻ hơn tuổi."
+   }
+  },
+  {
+   "word": "넓다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "↔️",
+   "gl": {
+    "en": "wide and spacious",
+    "vi": "rộng"
+   },
+   "ex": {
+    "ko": "이 방은 넓고 밝아요.",
+    "en": "This room is spacious and bright.",
+    "vi": "Căn phòng này rộng và sáng."
+   }
+  },
+  {
+   "word": "깊다",
+   "pos": "adj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🌊",
+   "gl": {
+    "en": "deep",
+    "vi": "sâu"
+   },
+   "ex": {
+    "ko": "이 강은 깊고 물이 맑아요.",
+    "en": "This river is deep and its water is clear.",
+    "vi": "Con sông này sâu và nước trong."
+   }
+  },
+  {
+   "word": "바로",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "immediately; right away",
+    "vi": "ngay lập tức"
+   },
+   "ex": {
+    "ko": "집에 바로 갔어요.",
+    "en": "I went straight home.",
+    "vi": "Tôi đã về nhà ngay."
+   }
+  },
+  {
+   "word": "때때로",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🕐",
+   "gl": {
+    "en": "sometimes",
+    "vi": "thỉnh thoảng"
+   },
+   "ex": {
+    "ko": "때때로 혼자 여행하고 싶어요.",
+    "en": "Sometimes I want to travel alone.",
+    "vi": "Thỉnh thoảng tôi muốn đi du lịch một mình."
+   }
+  },
+  {
+   "word": "보통",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📅",
+   "gl": {
+    "en": "usually",
+    "vi": "thông thường"
+   },
+   "ex": {
+    "ko": "보통 아침 일곱 시에 일어나요.",
+    "en": "I usually get up at seven in the morning.",
+    "vi": "Thông thường tôi dậy lúc bảy giờ sáng."
+   }
+  },
+  {
+   "word": "주로",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎯",
+   "gl": {
+    "en": "mainly",
+    "vi": "chủ yếu"
+   },
+   "ex": {
+    "ko": "저는 주로 버스를 이용해요.",
+    "en": "I mainly use the bus.",
+    "vi": "Tôi chủ yếu đi xe buýt."
+   }
+  },
+  {
+   "word": "먼저",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "first",
+    "vi": "trước tiên"
+   },
+   "ex": {
+    "ko": "먼저 손을 씻으세요.",
+    "en": "Please wash your hands first.",
+    "vi": "Hãy rửa tay trước tiên."
+   }
+  },
+  {
+   "word": "나중에",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "later",
+    "vi": "sau này, lát nữa"
+   },
+   "ex": {
+    "ko": "나중에 다시 전화할게요.",
+    "en": "I will call again later.",
+    "vi": "Lát nữa tôi sẽ gọi lại."
+   }
+  },
+  {
+   "word": "함께",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "together",
+    "vi": "cùng nhau"
+   },
+   "ex": {
+    "ko": "함께 점심을 먹어요.",
+    "en": "Let us eat lunch together.",
+    "vi": "Chúng ta cùng ăn trưa nhé."
+   }
+  },
+  {
+   "word": "드디어",
+   "pos": "adv",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎉",
+   "gl": {
+    "en": "finally",
+    "vi": "cuối cùng đã"
+   },
+   "ex": {
+    "ko": "드디어 시험이 끝났어요.",
+    "en": "The test finally ended.",
+    "vi": "Kỳ thi cuối cùng đã kết thúc."
+   }
+  },
+  {
+   "word": "그러나",
+   "pos": "conj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "↔️",
+   "gl": {
+    "en": "but; however",
+    "vi": "nhưng, tuy nhiên"
+   },
+   "ex": {
+    "ko": "그러나 그는 포기하지 않았어요.",
+    "en": "But he did not give up.",
+    "vi": "Nhưng anh ấy đã không bỏ cuộc."
+   }
+  },
+  {
+   "word": "그렇지만",
+   "pos": "conj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "however",
+    "vi": "thế nhưng"
+   },
+   "ex": {
+    "ko": "피곤해요. 그렇지만 숙제를 끝내야 해요.",
+    "en": "I am tired. However, I have to finish my homework.",
+    "vi": "Tôi mệt. Thế nhưng tôi phải làm xong bài tập."
+   }
+  },
+  {
+   "word": "그럼에도",
+   "pos": "conj",
+   "topik": 3,
+   "level": "B1",
+   "gl": {
+    "en": "nevertheless",
+    "vi": "dẫu vậy"
+   },
+   "ex": {
+    "ko": "비가 왔지만 그럼에도 출발했어요.",
+    "en": "It rained, but we still set out.",
+    "vi": "Trời mưa nhưng chúng tôi vẫn khởi hành."
+   }
+  },
+  {
+   "word": "또는",
+   "pos": "conj",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🔀",
+   "gl": {
+    "en": "or",
+    "vi": "hoặc"
+   },
+   "ex": {
+    "ko": "차 또는 커피를 마실래요?",
+    "en": "Would you like tea or coffee?",
+    "vi": "Bạn muốn uống trà hoặc cà phê?"
+   }
+  },
+  {
+   "word": "축하",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "🎉",
+   "gl": {
+    "en": "congratulations",
+    "vi": "sự chúc mừng"
+   },
+   "ex": {
+    "ko": "생일 축하를 받았어요.",
+    "en": "I received birthday congratulations.",
+    "vi": "Tôi đã nhận được lời chúc mừng sinh nhật."
+   }
+  },
+  {
+   "word": "환영",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "👋",
+   "gl": {
+    "en": "welcome",
+    "vi": "sự chào đón"
+   },
+   "ex": {
+    "ko": "따뜻한 환영을 받았어요.",
+    "en": "I received a warm welcome.",
+    "vi": "Tôi đã nhận được sự chào đón ấm áp."
+   }
+  },
+  {
+   "word": "응원",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "📣",
+   "gl": {
+    "en": "support and cheering",
+    "vi": "sự cổ vũ"
+   },
+   "ex": {
+    "ko": "친구들의 응원이 큰 힘이 됐어요.",
+    "en": "My friends' support gave me great strength.",
+    "vi": "Sự cổ vũ của bạn bè đã tiếp thêm sức mạnh lớn cho tôi."
+   }
+  },
+  {
+   "word": "칭찬",
+   "pos": "noun",
+   "topik": 3,
+   "level": "B1",
+   "emoji": "👏",
+   "gl": {
+    "en": "praise",
+    "vi": "lời khen"
+   },
+   "ex": {
+    "ko": "선생님의 칭찬을 듣고 기뻤어요.",
+    "en": "I was happy to hear the teacher's praise.",
+    "vi": "Tôi vui khi nghe lời khen của giáo viên."
+   }
+  },
+  {
+   "word": "법률",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "⚖️",
+   "gl": {
+    "en": "law",
+    "vi": "luật, pháp luật"
+   },
+   "ex": {
+    "ko": "새로운 법률이 다음 달부터 적용돼요.",
+    "en": "The new law applies from next month.",
+    "vi": "Luật mới được áp dụng từ tháng sau."
+   }
+  },
+  {
+   "word": "정부",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🏛️",
+   "gl": {
+    "en": "government",
+    "vi": "chính phủ"
+   },
+   "ex": {
+    "ko": "정부는 복지 정책을 발표했어요.",
+    "en": "The government announced a welfare policy.",
+    "vi": "Chính phủ đã công bố chính sách phúc lợi."
+   }
+  },
+  {
+   "word": "국민",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "👥",
+   "gl": {
+    "en": "citizens; the people",
+    "vi": "nhân dân, công dân"
+   },
+   "ex": {
+    "ko": "국민 모두가 투표할 수 있어요.",
+    "en": "All citizens can vote.",
+    "vi": "Mọi công dân đều có thể bỏ phiếu."
+   }
+  },
+  {
+   "word": "시민",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🧑",
+   "gl": {
+    "en": "citizen",
+    "vi": "thị dân, công dân"
+   },
+   "ex": {
+    "ko": "시민들이 공원을 깨끗하게 지켜요.",
+    "en": "Citizens keep the park clean.",
+    "vi": "Các công dân giữ công viên sạch sẽ."
+   }
+  },
+  {
+   "word": "복지",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🤲",
+   "gl": {
+    "en": "welfare",
+    "vi": "phúc lợi"
+   },
+   "ex": {
+    "ko": "노인 복지가 중요한 문제예요.",
+    "en": "Welfare for the elderly is an important issue.",
+    "vi": "Phúc lợi cho người cao tuổi là vấn đề quan trọng."
+   }
+  },
+  {
+   "word": "제도",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📋",
+   "gl": {
+    "en": "system; institution",
+    "vi": "chế độ, thể chế"
+   },
+   "ex": {
+    "ko": "새로운 제도가 곧 시작돼요.",
+    "en": "The new system will start soon.",
+    "vi": "Chế độ mới sẽ sớm bắt đầu."
+   }
+  },
+  {
+   "word": "정책",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📜",
+   "gl": {
+    "en": "policy",
+    "vi": "chính sách"
+   },
+   "ex": {
+    "ko": "이 정책은 청년을 지원해요.",
+    "en": "This policy supports young people.",
+    "vi": "Chính sách này hỗ trợ thanh niên."
+   }
+  },
+  {
+   "word": "선거",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🗳️",
+   "gl": {
+    "en": "election",
+    "vi": "bầu cử"
+   },
+   "ex": {
+    "ko": "이번 선거에 많은 사람이 참여해요.",
+    "en": "Many people are taking part in this election.",
+    "vi": "Nhiều người tham gia cuộc bầu cử lần này."
+   }
+  },
+  {
+   "word": "투표",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🗳️",
+   "gl": {
+    "en": "voting; a vote",
+    "vi": "việc bỏ phiếu"
+   },
+   "ex": {
+    "ko": "투표는 내일 아침에 시작돼요.",
+    "en": "Voting starts tomorrow morning.",
+    "vi": "Việc bỏ phiếu bắt đầu vào sáng mai."
+   }
+  },
+  {
+   "word": "대통령",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "👔",
+   "gl": {
+    "en": "president",
+    "vi": "tổng thống"
+   },
+   "ex": {
+    "ko": "대통령은 국민에게 연설했어요.",
+    "en": "The president gave a speech to the people.",
+    "vi": "Tổng thống đã phát biểu trước nhân dân."
+   }
+  },
+  {
+   "word": "단체",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "👥",
+   "gl": {
+    "en": "organization; group",
+    "vi": "tổ chức, đoàn thể"
+   },
+   "ex": {
+    "ko": "이 단체는 어려운 이웃을 도와요.",
+    "en": "This organization helps neighbors in need.",
+    "vi": "Tổ chức này giúp đỡ những người hàng xóm khó khăn."
+   }
+  },
+  {
+   "word": "협회",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🤝",
+   "gl": {
+    "en": "association",
+    "vi": "hiệp hội"
+   },
+   "ex": {
+    "ko": "협회에서 회의를 열었어요.",
+    "en": "The association held a meeting.",
+    "vi": "Hiệp hội đã tổ chức một cuộc họp."
+   }
+  },
+  {
+   "word": "위원회",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "👥",
+   "gl": {
+    "en": "committee",
+    "vi": "ủy ban"
+   },
+   "ex": {
+    "ko": "위원회가 문제를 조사하고 있어요.",
+    "en": "The committee is investigating the problem.",
+    "vi": "Ủy ban đang điều tra vấn đề."
+   }
+  },
+  {
+   "word": "여론",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "💬",
+   "gl": {
+    "en": "public opinion",
+    "vi": "dư luận"
+   },
+   "ex": {
+    "ko": "여론이 정책에 큰 영향을 줘요.",
+    "en": "Public opinion has a big influence on policy.",
+    "vi": "Dư luận có ảnh hưởng lớn đến chính sách."
+   }
+  },
+  {
+   "word": "언론",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📰",
+   "gl": {
+    "en": "the press; media",
+    "vi": "truyền thông, báo chí"
+   },
+   "ex": {
+    "ko": "언론이 사건을 자세히 보도해요.",
+    "en": "The media reports the incident in detail.",
+    "vi": "Truyền thông đưa tin chi tiết về sự việc."
+   }
+  },
+  {
+   "word": "기사",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📰",
+   "gl": {
+    "en": "article",
+    "vi": "bài báo"
+   },
+   "ex": {
+    "ko": "오늘 신문 기사를 읽었어요.",
+    "en": "I read a newspaper article today.",
+    "vi": "Hôm nay tôi đã đọc một bài báo."
+   }
+  },
+  {
+   "word": "기자",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🎤",
+   "gl": {
+    "en": "reporter; journalist",
+    "vi": "phóng viên, nhà báo"
+   },
+   "ex": {
+    "ko": "기자가 현장에서 소식을 전해요.",
+    "en": "The reporter delivers the news from the scene.",
+    "vi": "Phóng viên truyền tin từ hiện trường."
+   }
+  },
+  {
+   "word": "보도",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📺",
+   "gl": {
+    "en": "news report",
+    "vi": "sự đưa tin"
+   },
+   "ex": {
+    "ko": "정확한 보도가 중요해요.",
+    "en": "Accurate reporting is important.",
+    "vi": "Đưa tin chính xác là điều quan trọng."
+   }
+  },
+  {
+   "word": "홍보",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📣",
+   "gl": {
+    "en": "promotion; publicity",
+    "vi": "quảng bá, tuyên truyền"
+   },
+   "ex": {
+    "ko": "회사가 새 제품 홍보를 시작했어요.",
+    "en": "The company started promoting its new product.",
+    "vi": "Công ty đã bắt đầu quảng bá sản phẩm mới."
+   }
+  },
+  {
+   "word": "고객",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🛍️",
+   "gl": {
+    "en": "customer; client",
+    "vi": "khách hàng"
+   },
+   "ex": {
+    "ko": "고객의 의견을 듣는 것이 중요해요.",
+    "en": "It is important to listen to customers' opinions.",
+    "vi": "Lắng nghe ý kiến của khách hàng là điều quan trọng."
+   }
+  },
+  {
+   "word": "제품",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📦",
+   "gl": {
+    "en": "product",
+    "vi": "sản phẩm"
+   },
+   "ex": {
+    "ko": "이 제품은 품질이 좋아요.",
+    "en": "This product is of good quality.",
+    "vi": "Sản phẩm này có chất lượng tốt."
+   }
+  },
+  {
+   "word": "이익",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "💰",
+   "gl": {
+    "en": "profit; benefit",
+    "vi": "lợi nhuận, lợi ích"
+   },
+   "ex": {
+    "ko": "회사의 이익이 올해 늘었어요.",
+    "en": "The company's profit increased this year.",
+    "vi": "Lợi nhuận của công ty đã tăng trong năm nay."
+   }
+  },
+  {
+   "word": "매출",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📈",
+   "gl": {
+    "en": "sales revenue",
+    "vi": "doanh thu bán hàng"
+   },
+   "ex": {
+    "ko": "지난달 매출이 크게 늘었어요.",
+    "en": "Sales revenue increased greatly last month.",
+    "vi": "Doanh thu tháng trước đã tăng mạnh."
+   }
+  },
+  {
+   "word": "문화",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🎭",
+   "gl": {
+    "en": "culture",
+    "vi": "văn hóa"
+   },
+   "ex": {
+    "ko": "다른 문화를 이해하는 것이 중요해요.",
+    "en": "It is important to understand other cultures.",
+    "vi": "Hiểu các nền văn hóa khác là điều quan trọng."
+   }
+  },
+  {
+   "word": "역사",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📜",
+   "gl": {
+    "en": "history",
+    "vi": "lịch sử"
+   },
+   "ex": {
+    "ko": "오래된 역사를 공부하고 있어요.",
+    "en": "I am studying old history.",
+    "vi": "Tôi đang học lịch sử xưa."
+   }
+  },
+  {
+   "word": "증가하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📈",
+   "gl": {
+    "en": "to increase",
+    "vi": "tăng lên"
+   },
+   "ex": {
+    "ko": "관광객 수가 매년 증가해요.",
+    "en": "The number of tourists increases every year.",
+    "vi": "Số lượng khách du lịch tăng mỗi năm."
+   }
+  },
+  {
+   "word": "감소하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📉",
+   "gl": {
+    "en": "to decrease",
+    "vi": "giảm xuống"
+   },
+   "ex": {
+    "ko": "출산율이 계속 감소하고 있어요.",
+    "en": "The birth rate keeps decreasing.",
+    "vi": "Tỷ lệ sinh tiếp tục giảm."
+   }
+  },
+  {
+   "word": "발전하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🚀",
+   "gl": {
+    "en": "to develop",
+    "vi": "phát triển"
+   },
+   "ex": {
+    "ko": "기술이 빠르게 발전하고 있어요.",
+    "en": "Technology is developing rapidly.",
+    "vi": "Công nghệ đang phát triển nhanh chóng."
+   }
+  },
+  {
+   "word": "확대하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🔍",
+   "gl": {
+    "en": "to expand",
+    "vi": "mở rộng"
+   },
+   "ex": {
+    "ko": "회사가 해외 사업을 확대했어요.",
+    "en": "The company expanded its overseas business.",
+    "vi": "Công ty đã mở rộng hoạt động kinh doanh ở nước ngoài."
+   }
+  },
+  {
+   "word": "개선하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🔧",
+   "gl": {
+    "en": "to improve",
+    "vi": "cải thiện"
+   },
+   "ex": {
+    "ko": "교통 환경을 개선해야 해요.",
+    "en": "We need to improve the traffic environment.",
+    "vi": "Chúng ta cần cải thiện môi trường giao thông."
+   }
+  },
+  {
+   "word": "방지하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🛡️",
+   "gl": {
+    "en": "to prevent",
+    "vi": "phòng ngừa, ngăn chặn"
+   },
+   "ex": {
+    "ko": "사고를 방지하기 위해 규칙을 지켜요.",
+    "en": "We follow the rules to prevent accidents.",
+    "vi": "Chúng ta tuân thủ quy tắc để phòng ngừa tai nạn."
+   }
+  },
+  {
+   "word": "협력하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🤝",
+   "gl": {
+    "en": "to cooperate",
+    "vi": "hợp tác"
+   },
+   "ex": {
+    "ko": "두 나라가 경제 분야에서 협력해요.",
+    "en": "The two countries cooperate in the economic field.",
+    "vi": "Hai nước hợp tác trong lĩnh vực kinh tế."
+   }
+  },
+  {
+   "word": "투자하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "💹",
+   "gl": {
+    "en": "to invest",
+    "vi": "đầu tư"
+   },
+   "ex": {
+    "ko": "그는 새 사업에 투자했어요.",
+    "en": "He invested in a new business.",
+    "vi": "Anh ấy đã đầu tư vào một doanh nghiệp mới."
+   }
+  },
+  {
+   "word": "운영하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🏢",
+   "gl": {
+    "en": "to operate; run",
+    "vi": "vận hành, điều hành"
+   },
+   "ex": {
+    "ko": "그녀는 작은 가게를 운영해요.",
+    "en": "She runs a small shop.",
+    "vi": "Cô ấy điều hành một cửa hàng nhỏ."
+   }
+  },
+  {
+   "word": "관리하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🗂️",
+   "gl": {
+    "en": "to manage",
+    "vi": "quản lý"
+   },
+   "ex": {
+    "ko": "직원이 고객 정보를 관리해요.",
+    "en": "The employee manages customer information.",
+    "vi": "Nhân viên quản lý thông tin khách hàng."
+   }
+  },
+  {
+   "word": "제안하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to propose; to suggest",
+    "vi": "đề xuất"
+   },
+   "ex": {
+    "ko": "새로운 계획을 제안했어요.",
+    "en": "I proposed a new plan.",
+    "vi": "Tôi đã đề xuất một kế hoạch mới."
+   }
+  },
+  {
+   "word": "승인하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to approve",
+    "vi": "phê duyệt"
+   },
+   "ex": {
+    "ko": "회사가 계획을 승인했어요.",
+    "en": "The company approved the plan.",
+    "vi": "Công ty đã phê duyệt kế hoạch."
+   }
+  },
+  {
+   "word": "찬성하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🙆",
+   "gl": {
+    "en": "to agree; favor",
+    "vi": "tán thành"
+   },
+   "ex": {
+    "ko": "저는 그 의견에 찬성해요.",
+    "en": "I agree with that opinion.",
+    "vi": "Tôi tán thành ý kiến đó."
+   }
+  },
+  {
+   "word": "경제적",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "💰",
+   "gl": {
+    "en": "economic; economical",
+    "vi": "thuộc kinh tế"
+   },
+   "ex": {
+    "ko": "이 방법은 경제적이고 효율적이에요.",
+    "en": "This method is economical and efficient.",
+    "vi": "Phương pháp này tiết kiệm và hiệu quả."
+   }
+  },
+  {
+   "word": "사회적",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "👥",
+   "gl": {
+    "en": "social",
+    "vi": "thuộc xã hội"
+   },
+   "ex": {
+    "ko": "사회적 문제가 점점 커지고 있어요.",
+    "en": "Social problems are growing bigger and bigger.",
+    "vi": "Các vấn đề xã hội ngày càng lớn."
+   }
+  },
+  {
+   "word": "법적",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "⚖️",
+   "gl": {
+    "en": "legal",
+    "vi": "thuộc pháp luật"
+   },
+   "ex": {
+    "ko": "법적 절차를 따라야 해요.",
+    "en": "We must follow legal procedures.",
+    "vi": "Chúng ta phải tuân theo thủ tục pháp lý."
+   }
+  },
+  {
+   "word": "국제적",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🌍",
+   "gl": {
+    "en": "international",
+    "vi": "mang tính quốc tế"
+   },
+   "ex": {
+    "ko": "국제적 협력이 필요해요.",
+    "en": "International cooperation is necessary.",
+    "vi": "Hợp tác quốc tế là cần thiết."
+   }
+  },
+  {
+   "word": "전문적",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🎓",
+   "gl": {
+    "en": "professional",
+    "vi": "mang tính chuyên môn"
+   },
+   "ex": {
+    "ko": "전문적 지식이 필요해요.",
+    "en": "Professional knowledge is necessary.",
+    "vi": "Kiến thức chuyên môn là cần thiết."
+   }
+  },
+  {
+   "word": "효율적",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "⚙️",
+   "gl": {
+    "en": "efficient",
+    "vi": "hiệu quả"
+   },
+   "ex": {
+    "ko": "이 방식은 효율적이에요.",
+    "en": "This method is efficient.",
+    "vi": "Phương pháp này hiệu quả."
+   }
+  },
+  {
+   "word": "공평하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "⚖️",
+   "gl": {
+    "en": "fair",
+    "vi": "công bằng"
+   },
+   "ex": {
+    "ko": "규칙은 모두에게 공평해야 해요.",
+    "en": "The rules should be fair to everyone.",
+    "vi": "Quy tắc nên công bằng với mọi người."
+   }
+  },
+  {
+   "word": "다양하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🌈",
+   "gl": {
+    "en": "diverse",
+    "vi": "đa dạng"
+   },
+   "ex": {
+    "ko": "이 도시에는 다양한 문화가 있어요.",
+    "en": "This city has diverse cultures.",
+    "vi": "Thành phố này có nhiều nền văn hóa đa dạng."
+   }
+  },
+  {
+   "word": "급격히",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📈",
+   "gl": {
+    "en": "rapidly",
+    "vi": "một cách nhanh chóng"
+   },
+   "ex": {
+    "ko": "물가가 급격히 올랐어요.",
+    "en": "Prices rose rapidly.",
+    "vi": "Giá cả đã tăng nhanh chóng."
+   }
+  },
+  {
+   "word": "지속적으로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🔄",
+   "gl": {
+    "en": "continuously",
+    "vi": "một cách liên tục"
+   },
+   "ex": {
+    "ko": "경제가 지속적으로 성장하고 있어요.",
+    "en": "The economy is growing continuously.",
+    "vi": "Nền kinh tế đang tăng trưởng liên tục."
+   }
+  },
+  {
+   "word": "반면에",
+   "pos": "conj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "↔️",
+   "gl": {
+    "en": "on the other hand",
+    "vi": "mặt khác, trái lại"
+   },
+   "ex": {
+    "ko": "형은 조용해요. 반면에 동생은 활발해요.",
+    "en": "My older brother is quiet. On the other hand, my younger sibling is lively.",
+    "vi": "Anh trai tôi trầm lặng. Mặt khác, em tôi hoạt bát."
+   }
+  },
+  {
+   "word": "그러므로",
+   "pos": "conj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "➡️",
+   "gl": {
+    "en": "therefore",
+    "vi": "vì vậy, do đó"
+   },
+   "ex": {
+    "ko": "시간이 부족해요. 그러므로 계획을 바꿔야 해요.",
+    "en": "Time is short. Therefore, we must change the plan.",
+    "vi": "Thời gian không đủ. Vì vậy, chúng ta phải thay đổi kế hoạch."
+   }
+  },
+  {
+   "word": "오염",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🏭",
+   "gl": {
+    "en": "pollution",
+    "vi": "ô nhiễm"
+   },
+   "ex": {
+    "ko": "강물의 오염이 점점 심해지고 있어요.",
+    "en": "The river pollution is getting worse and worse.",
+    "vi": "Ô nhiễm nước sông ngày càng nghiêm trọng hơn."
+   }
+  },
+  {
+   "word": "온실가스",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🌡️",
+   "gl": {
+    "en": "greenhouse gas",
+    "vi": "khí nhà kính"
+   },
+   "ex": {
+    "ko": "온실가스가 늘면 지구가 더워져요.",
+    "en": "If greenhouse gases increase, the Earth gets warmer.",
+    "vi": "Nếu khí nhà kính tăng, Trái Đất sẽ nóng lên."
+   }
+  },
+  {
+   "word": "탄소",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "carbon",
+    "vi": "cacbon"
+   },
+   "ex": {
+    "ko": "나무는 공기 중의 탄소를 흡수해요.",
+    "en": "Trees absorb carbon in the air.",
+    "vi": "Cây hấp thụ cacbon trong không khí."
+   }
+  },
+  {
+   "word": "재활용",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "♻️",
+   "gl": {
+    "en": "recycling",
+    "vi": "tái chế"
+   },
+   "ex": {
+    "ko": "재활용은 쓰레기를 줄이는 좋은 방법이에요.",
+    "en": "Recycling is a good way to reduce waste.",
+    "vi": "Tái chế là cách tốt để giảm rác."
+   }
+  },
+  {
+   "word": "습도",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "humidity",
+    "vi": "độ ẩm"
+   },
+   "ex": {
+    "ko": "오늘 습도가 높아요.",
+    "en": "The humidity is high today.",
+    "vi": "Hôm nay độ ẩm cao."
+   }
+  },
+  {
+   "word": "자원",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "resource",
+    "vi": "tài nguyên"
+   },
+   "ex": {
+    "ko": "물은 소중한 자원이에요.",
+    "en": "Water is a precious resource.",
+    "vi": "Nước là tài nguyên quý giá."
+   }
+  },
+  {
+   "word": "생태계",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🌿",
+   "gl": {
+    "en": "ecosystem",
+    "vi": "hệ sinh thái"
+   },
+   "ex": {
+    "ko": "숲이 사라지면 생태계가 무너져요.",
+    "en": "If forests disappear, the ecosystem collapses.",
+    "vi": "Nếu rừng biến mất, hệ sinh thái sẽ sụp đổ."
+   }
+  },
+  {
+   "word": "멸종",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "extinction",
+    "vi": "tuyệt chủng"
+   },
+   "ex": {
+    "ko": "그 동물은 멸종 위기에 처해 있어요.",
+    "en": "That animal is in danger of extinction.",
+    "vi": "Loài động vật đó đang có nguy cơ tuyệt chủng."
+   }
+  },
+  {
+   "word": "수질",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "💧",
+   "gl": {
+    "en": "water quality",
+    "vi": "chất lượng nước"
+   },
+   "ex": {
+    "ko": "이 강의 수질이 많이 좋아졌어요.",
+    "en": "The water quality of this river has improved a lot.",
+    "vi": "Chất lượng nước của con sông này đã cải thiện nhiều."
+   }
+  },
+  {
+   "word": "토양",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "soil",
+    "vi": "đất, thổ nhưỡng"
+   },
+   "ex": {
+    "ko": "비가 적으면 토양이 건조해져요.",
+    "en": "If there is little rain, the soil becomes dry.",
+    "vi": "Nếu ít mưa, đất sẽ trở nên khô."
+   }
+  },
+  {
+   "word": "산림",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🌲",
+   "gl": {
+    "en": "forest",
+    "vi": "rừng"
+   },
+   "ex": {
+    "ko": "산림을 보호하면 공기가 맑아져요.",
+    "en": "If we protect forests, the air becomes cleaner.",
+    "vi": "Nếu bảo vệ rừng, không khí sẽ trong lành hơn."
+   }
+  },
+  {
+   "word": "분석",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📊",
+   "gl": {
+    "en": "analysis",
+    "vi": "phân tích"
+   },
+   "ex": {
+    "ko": "선생님은 자료 분석 결과를 설명했어요.",
+    "en": "The teacher explained the results of the data analysis.",
+    "vi": "Giáo viên đã giải thích kết quả phân tích dữ liệu."
+   }
+  },
+  {
+   "word": "백신",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "💉",
+   "gl": {
+    "en": "vaccine",
+    "vi": "vắc xin"
+   },
+   "ex": {
+    "ko": "아이들은 병원에서 백신을 맞았어요.",
+    "en": "The children got vaccinated at the hospital.",
+    "vi": "Bọn trẻ đã tiêm vắc xin ở bệnh viện."
+   }
+  },
+  {
+   "word": "감염",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "infection",
+    "vi": "lây nhiễm"
+   },
+   "ex": {
+    "ko": "손을 씻으면 감염을 예방할 수 있어요.",
+    "en": "Washing your hands can prevent infection.",
+    "vi": "Rửa tay có thể phòng ngừa lây nhiễm."
+   }
+  },
+  {
+   "word": "에너지",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "energy",
+    "vi": "năng lượng"
+   },
+   "ex": {
+    "ko": "에너지를 아껴 써요.",
+    "en": "We use energy sparingly.",
+    "vi": "Chúng tôi dùng năng lượng tiết kiệm."
+   }
+  },
+  {
+   "word": "진단",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🩺",
+   "gl": {
+    "en": "diagnosis",
+    "vi": "chẩn đoán"
+   },
+   "ex": {
+    "ko": "정확한 진단을 위해 검사가 필요해요.",
+    "en": "A test is needed for an accurate diagnosis.",
+    "vi": "Cần xét nghiệm để chẩn đoán chính xác."
+   }
+  },
+  {
+   "word": "영양",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🥗",
+   "gl": {
+    "en": "nutrition",
+    "vi": "dinh dưỡng"
+   },
+   "ex": {
+    "ko": "채소는 영양이 풍부한 음식이에요.",
+    "en": "Vegetables are food rich in nutrients.",
+    "vi": "Rau là thực phẩm giàu dinh dưỡng."
+   }
+  },
+  {
+   "word": "비만",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "obesity",
+    "vi": "béo phì"
+   },
+   "ex": {
+    "ko": "운동 부족은 비만의 원인이 돼요.",
+    "en": "A lack of exercise causes obesity.",
+    "vi": "Thiếu vận động là nguyên nhân gây béo phì."
+   }
+  },
+  {
+   "word": "면역",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🛡️",
+   "gl": {
+    "en": "immunity",
+    "vi": "miễn dịch"
+   },
+   "ex": {
+    "ko": "잠을 잘 자면 면역이 강해져요.",
+    "en": "Sleeping well strengthens your immunity.",
+    "vi": "Ngủ đủ giấc giúp miễn dịch mạnh hơn."
+   }
+  },
+  {
+   "word": "단백질",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🥚",
+   "gl": {
+    "en": "protein",
+    "vi": "chất đạm"
+   },
+   "ex": {
+    "ko": "달걀에는 단백질이 많이 들어 있어요.",
+    "en": "Eggs contain a lot of protein.",
+    "vi": "Trứng chứa nhiều chất đạm."
+   }
+  },
+  {
+   "word": "교육과정",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "📚",
+   "gl": {
+    "en": "curriculum",
+    "vi": "chương trình giáo dục"
+   },
+   "ex": {
+    "ko": "새 교육과정은 내년 봄부터 시작돼요.",
+    "en": "The new curriculum starts next spring.",
+    "vi": "Chương trình giáo dục mới bắt đầu từ mùa xuân năm sau."
+   }
+  },
+  {
+   "word": "로봇",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "robot",
+    "vi": "rô-bốt"
+   },
+   "ex": {
+    "ko": "로봇이 일을 도와줘요.",
+    "en": "The robot helps with work.",
+    "vi": "Rô-bốt giúp đỡ công việc."
+   }
+  },
+  {
+   "word": "진로",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🧭",
+   "gl": {
+    "en": "career path",
+    "vi": "hướng nghề nghiệp"
+   },
+   "ex": {
+    "ko": "학생들은 진로 상담을 받고 있어요.",
+    "en": "The students are receiving career counseling.",
+    "vi": "Học sinh đang nhận tư vấn hướng nghề nghiệp."
+   }
+  },
+  {
+   "word": "인공지능",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🤖",
+   "gl": {
+    "en": "artificial intelligence",
+    "vi": "trí tuệ nhân tạo"
+   },
+   "ex": {
+    "ko": "인공지능이 번역 일을 도와주고 있어요.",
+    "en": "Artificial intelligence is helping with translation work.",
+    "vi": "Trí tuệ nhân tạo đang hỗ trợ công việc dịch thuật."
+   }
+  },
+  {
+   "word": "개인정보",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🔒",
+   "gl": {
+    "en": "personal information",
+    "vi": "thông tin cá nhân"
+   },
+   "ex": {
+    "ko": "개인정보는 다른 사람과 공유하면 안 돼요.",
+    "en": "You must not share personal information with others.",
+    "vi": "Không được chia sẻ thông tin cá nhân với người khác."
+   }
+  },
+  {
+   "word": "배출하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to emit",
+    "vi": "thải ra"
+   },
+   "ex": {
+    "ko": "공장은 연기를 많이 배출해요.",
+    "en": "The factory emits a lot of smoke.",
+    "vi": "Nhà máy thải ra nhiều khói."
+   }
+  },
+  {
+   "word": "재활용하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "♻️",
+   "gl": {
+    "en": "to recycle",
+    "vi": "tái chế"
+   },
+   "ex": {
+    "ko": "유리병을 재활용하면 자원을 아낄 수 있어요.",
+    "en": "If you recycle glass bottles, you can save resources.",
+    "vi": "Nếu tái chế chai thủy tinh, có thể tiết kiệm tài nguyên."
+   }
+  },
+  {
+   "word": "절약하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to save",
+    "vi": "tiết kiệm"
+   },
+   "ex": {
+    "ko": "전기를 절약하면 요금이 줄어들어요.",
+    "en": "If you save electricity, your bill goes down.",
+    "vi": "Nếu tiết kiệm điện, tiền điện sẽ giảm."
+   }
+  },
+  {
+   "word": "측정하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🌡️",
+   "gl": {
+    "en": "to measure",
+    "vi": "đo lường"
+   },
+   "ex": {
+    "ko": "간호사는 환자의 체온을 측정했어요.",
+    "en": "The nurse measured the patient's temperature.",
+    "vi": "Y tá đã đo nhiệt độ của bệnh nhân."
+   }
+  },
+  {
+   "word": "예방하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to prevent",
+    "vi": "phòng ngừa"
+   },
+   "ex": {
+    "ko": "규칙적인 운동은 질병을 예방해요.",
+    "en": "Regular exercise prevents disease.",
+    "vi": "Tập thể dục đều đặn giúp phòng ngừa bệnh tật."
+   }
+  },
+  {
+   "word": "치료하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🩺",
+   "gl": {
+    "en": "to treat",
+    "vi": "điều trị"
+   },
+   "ex": {
+    "ko": "의사는 환자를 정성껏 치료했어요.",
+    "en": "The doctor treated the patient with great care.",
+    "vi": "Bác sĩ đã tận tâm điều trị cho bệnh nhân."
+   }
+  },
+  {
+   "word": "감염되다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to become infected",
+    "vi": "bị lây nhiễm"
+   },
+   "ex": {
+    "ko": "그 바이러스에 감염되면 열이 나요.",
+    "en": "If you become infected with that virus, you get a fever.",
+    "vi": "Nếu nhiễm vi rút đó, bạn sẽ bị sốt."
+   }
+  },
+  {
+   "word": "확산되다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to spread",
+    "vi": "lan rộng"
+   },
+   "ex": {
+    "ko": "소문이 빠르게 확산되고 있어요.",
+    "en": "The rumor is spreading quickly.",
+    "vi": "Tin đồn đang lan rộng nhanh chóng."
+   }
+  },
+  {
+   "word": "보급하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to distribute widely",
+    "vi": "cấp phát, phổ biến rộng rãi"
+   },
+   "ex": {
+    "ko": "학교는 학생들에게 태블릿을 보급했어요.",
+    "en": "The school distributed tablets to the students.",
+    "vi": "Trường đã cấp máy tính bảng cho học sinh."
+   }
+  },
+  {
+   "word": "활용하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to make use of",
+    "vi": "tận dụng"
+   },
+   "ex": {
+    "ko": "빈 시간을 활용해 한국어를 공부해요.",
+    "en": "I make use of my free time to study Korean.",
+    "vi": "Tôi tận dụng thời gian trống để học tiếng Hàn."
+   }
+  },
+  {
+   "word": "대체하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to replace",
+    "vi": "thay thế"
+   },
+   "ex": {
+    "ko": "종이컵을 텀블러로 대체했어요.",
+    "en": "I replaced the paper cup with a tumbler.",
+    "vi": "Tôi đã thay cốc giấy bằng bình giữ nhiệt."
+   }
+  },
+  {
+   "word": "개발하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "💻",
+   "gl": {
+    "en": "to develop",
+    "vi": "phát triển, chế tạo"
+   },
+   "ex": {
+    "ko": "회사는 새로운 앱을 개발하고 있어요.",
+    "en": "The company is developing a new app.",
+    "vi": "Công ty đang phát triển ứng dụng mới."
+   }
+  },
+  {
+   "word": "설치하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to install",
+    "vi": "cài đặt, lắp đặt"
+   },
+   "ex": {
+    "ko": "새 프로그램을 설치했어요.",
+    "en": "I installed a new program.",
+    "vi": "Tôi đã cài một chương trình mới."
+   }
+  },
+  {
+   "word": "유해하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "harmful",
+    "vi": "có hại"
+   },
+   "ex": {
+    "ko": "담배 연기는 건강에 유해해요.",
+    "en": "Cigarette smoke is harmful to your health.",
+    "vi": "Khói thuốc lá có hại cho sức khỏe."
+   }
+  },
+  {
+   "word": "위생적이다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "hygienic",
+    "vi": "vệ sinh"
+   },
+   "ex": {
+    "ko": "이 식당은 위생적이에요.",
+    "en": "This restaurant is hygienic.",
+    "vi": "Nhà hàng này vệ sinh."
+   }
+  },
+  {
+   "word": "친환경적이다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "eco-friendly",
+    "vi": "thân thiện môi trường"
+   },
+   "ex": {
+    "ko": "이 제품은 친환경적이에요.",
+    "en": "This product is eco-friendly.",
+    "vi": "Sản phẩm này thân thiện môi trường."
+   }
+  },
+  {
+   "word": "활발하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "lively; active",
+    "vi": "sôi nổi, tích cực"
+   },
+   "ex": {
+    "ko": "교육 활동이 활발해요.",
+    "en": "Educational activities are lively.",
+    "vi": "Các hoạt động giáo dục rất sôi nổi."
+   }
+  },
+  {
+   "word": "차분하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "calm",
+    "vi": "điềm tĩnh"
+   },
+   "ex": {
+    "ko": "차분하게 설명을 들었어요.",
+    "en": "I listened to the explanation calmly.",
+    "vi": "Tôi đã điềm tĩnh nghe giải thích."
+   }
+  },
+  {
+   "word": "효율적이다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "efficient",
+    "vi": "hiệu quả"
+   },
+   "ex": {
+    "ko": "이 방법은 시간 면에서 효율적이에요.",
+    "en": "This method is efficient in terms of time.",
+    "vi": "Phương pháp này hiệu quả về mặt thời gian."
+   }
+  },
+  {
+   "word": "필수적이다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "essential",
+    "vi": "thiết yếu"
+   },
+   "ex": {
+    "ko": "충분한 수면은 건강에 필수적이에요.",
+    "en": "Enough sleep is essential for health.",
+    "vi": "Ngủ đủ giấc là thiết yếu cho sức khỏe."
+   }
+  },
+  {
+   "word": "계속해서",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "continuously",
+    "vi": "liên tục"
+   },
+   "ex": {
+    "ko": "계속해서 연습하고 있어요.",
+    "en": "I keep practicing continuously.",
+    "vi": "Tôi đang luyện tập liên tục."
+   }
+  },
+  {
+   "word": "효과적으로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "effectively",
+    "vi": "một cách hiệu quả"
+   },
+   "ex": {
+    "ko": "그림을 사용하면 효과적으로 설명할 수 있어요.",
+    "en": "Using pictures, you can explain effectively.",
+    "vi": "Sử dụng hình ảnh có thể giải thích một cách hiệu quả."
+   }
+  },
+  {
+   "word": "적극적으로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "actively",
+    "vi": "một cách tích cực, chủ động"
+   },
+   "ex": {
+    "ko": "학생들은 토론에 적극적으로 참여했어요.",
+    "en": "The students actively participated in the discussion.",
+    "vi": "Học sinh đã tích cực tham gia thảo luận."
+   }
+  },
+  {
+   "word": "반대로",
+   "pos": "conj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "on the contrary",
+    "vi": "ngược lại"
+   },
+   "ex": {
+    "ko": "반대로 비용이 줄었어요.",
+    "en": "On the contrary, costs decreased.",
+    "vi": "Ngược lại, chi phí đã giảm."
+   }
+  },
+  {
+   "word": "예를 들어",
+   "pos": "expr",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "for example",
+    "vi": "ví dụ như"
+   },
+   "ex": {
+    "ko": "예를 들어 사과와 바나나는 과일이에요.",
+    "en": "For example, apples and bananas are fruits.",
+    "vi": "Ví dụ, táo và chuối là trái cây."
+   }
+  },
+  {
+   "word": "극복하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to overcome",
+    "vi": "vượt qua, khắc phục"
+   },
+   "ex": {
+    "ko": "그는 어려움을 극복하고 졸업했어요.",
+    "en": "He overcame the difficulties and graduated.",
+    "vi": "Anh ấy đã vượt qua khó khăn và tốt nghiệp."
+   }
+  },
+  {
+   "word": "고려하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to consider",
+    "vi": "cân nhắc"
+   },
+   "ex": {
+    "ko": "결정하기 전에 여러 가지를 고려해요.",
+    "en": "Before deciding, I consider many things.",
+    "vi": "Trước khi quyết định, tôi cân nhắc nhiều điều."
+   }
+  },
+  {
+   "word": "인정하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to admit",
+    "vi": "thừa nhận"
+   },
+   "ex": {
+    "ko": "그는 자신의 실수를 인정했어요.",
+    "en": "He admitted his own mistake.",
+    "vi": "Anh ấy đã thừa nhận lỗi của mình."
+   }
+  },
+  {
+   "word": "강조하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to emphasize",
+    "vi": "nhấn mạnh"
+   },
+   "ex": {
+    "ko": "선생님은 복습의 중요성을 강조했어요.",
+    "en": "The teacher emphasized the importance of review.",
+    "vi": "Giáo viên đã nhấn mạnh tầm quan trọng của việc ôn tập."
+   }
+  },
+  {
+   "word": "신뢰하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🤝",
+   "gl": {
+    "en": "to trust",
+    "vi": "tin tưởng"
+   },
+   "ex": {
+    "ko": "나는 그 친구를 깊이 신뢰해요.",
+    "en": "I deeply trust that friend.",
+    "vi": "Tôi rất tin tưởng người bạn đó."
+   }
+  },
+  {
+   "word": "의심하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to suspect",
+    "vi": "nghi ngờ"
+   },
+   "ex": {
+    "ko": "경찰은 그 남자를 의심하고 있어요.",
+    "en": "The police suspect that man.",
+    "vi": "Cảnh sát đang nghi ngờ người đàn ông đó."
+   }
+  },
+  {
+   "word": "만족하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "😊",
+   "gl": {
+    "en": "to be satisfied",
+    "vi": "hài lòng"
+   },
+   "ex": {
+    "ko": "손님들은 서비스에 만족했어요.",
+    "en": "The customers were satisfied with the service.",
+    "vi": "Khách hàng đã hài lòng với dịch vụ."
+   }
+  },
+  {
+   "word": "실망하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "😞",
+   "gl": {
+    "en": "to be disappointed",
+    "vi": "thất vọng"
+   },
+   "ex": {
+    "ko": "결과가 나빠서 모두 실망했어요.",
+    "en": "Everyone was disappointed because the result was bad.",
+    "vi": "Mọi người thất vọng vì kết quả không tốt."
+   }
+  },
+  {
+   "word": "참여하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to participate",
+    "vi": "tham dự, tham gia vào"
+   },
+   "ex": {
+    "ko": "많은 학생이 행사에 참여했어요.",
+    "en": "Many students participated in the event.",
+    "vi": "Nhiều học sinh đã tham gia sự kiện."
+   }
+  },
+  {
+   "word": "판단하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to judge",
+    "vi": "đánh giá, phán đoán"
+   },
+   "ex": {
+    "ko": "겉모습만으로 사람을 판단하면 안 돼요.",
+    "en": "You should not judge a person by appearance alone.",
+    "vi": "Không nên đánh giá một người chỉ qua vẻ bề ngoài."
+   }
+  },
+  {
+   "word": "설득하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to persuade",
+    "vi": "thuyết phục"
+   },
+   "ex": {
+    "ko": "저는 친구를 설득했어요.",
+    "en": "I persuaded my friend.",
+    "vi": "Tôi đã thuyết phục bạn mình."
+   }
+  },
+  {
+   "word": "거절하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to refuse",
+    "vi": "từ chối"
+   },
+   "ex": {
+    "ko": "저는 제안을 거절했어요.",
+    "en": "I refused the proposal.",
+    "vi": "Tôi đã từ chối đề xuất."
+   }
+  },
+  {
+   "word": "존중하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to respect",
+    "vi": "tôn trọng"
+   },
+   "ex": {
+    "ko": "서로의 의견을 존중해야 해요.",
+    "en": "We should respect each other's opinions.",
+    "vi": "Chúng ta nên tôn trọng ý kiến của nhau."
+   }
+  },
+  {
+   "word": "추구하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to pursue",
+    "vi": "theo đuổi"
+   },
+   "ex": {
+    "ko": "모두 행복을 추구해요.",
+    "en": "Everyone pursues happiness.",
+    "vi": "Mọi người đều theo đuổi hạnh phúc."
+   }
+  },
+  {
+   "word": "집중하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🎯",
+   "gl": {
+    "en": "to focus",
+    "vi": "tập trung"
+   },
+   "ex": {
+    "ko": "수업 시간에는 공부에 집중해요.",
+    "en": "During class, I focus on studying.",
+    "vi": "Trong giờ học, tôi tập trung vào việc học."
+   }
+  },
+  {
+   "word": "기여하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to contribute",
+    "vi": "đóng góp"
+   },
+   "ex": {
+    "ko": "그의 연구는 과학 발전에 기여했어요.",
+    "en": "His research contributed to scientific development.",
+    "vi": "Nghiên cứu của anh ấy đã đóng góp cho sự phát triển khoa học."
+   }
+  },
+  {
+   "word": "양보하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to yield",
+    "vi": "nhường nhịn"
+   },
+   "ex": {
+    "ko": "버스에서 노인에게 자리를 양보했어요.",
+    "en": "I gave up my seat to an elderly person on the bus.",
+    "vi": "Tôi đã nhường ghế cho người cao tuổi trên xe buýt."
+   }
+  },
+  {
+   "word": "의존하다",
+   "pos": "verb",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "to depend on",
+    "vi": "phụ thuộc vào"
+   },
+   "ex": {
+    "ko": "아직 부모님께 의존해요.",
+    "en": "I still depend on my parents.",
+    "vi": "Tôi vẫn phụ thuộc vào bố mẹ."
+   }
+  },
+  {
+   "word": "긍정적이다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "positive",
+    "vi": "tích cực"
+   },
+   "ex": {
+    "ko": "그의 태도는 긍정적이에요.",
+    "en": "His attitude is positive.",
+    "vi": "Thái độ của anh ấy tích cực."
+   }
+  },
+  {
+   "word": "부정적이다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "negative",
+    "vi": "tiêu cực"
+   },
+   "ex": {
+    "ko": "그의 생각은 부정적이에요.",
+    "en": "His thinking is negative.",
+    "vi": "Suy nghĩ của anh ấy tiêu cực."
+   }
+  },
+  {
+   "word": "가능하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "possible",
+    "vi": "có thể"
+   },
+   "ex": {
+    "ko": "온라인으로 예약하는 것이 가능해요.",
+    "en": "It is possible to make a reservation online.",
+    "vi": "Có thể đặt chỗ trực tuyến."
+   }
+  },
+  {
+   "word": "불가능하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "impossible",
+    "vi": "không thể"
+   },
+   "ex": {
+    "ko": "하루 만에 모든 일을 끝내는 것은 불가능해요.",
+    "en": "It is impossible to finish all the work in one day.",
+    "vi": "Không thể hoàn thành mọi công việc trong một ngày."
+   }
+  },
+  {
+   "word": "확실하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "certain",
+    "vi": "chắc chắn"
+   },
+   "ex": {
+    "ko": "내일 비가 올 것이 확실해요.",
+    "en": "It is certain that it will rain tomorrow.",
+    "vi": "Chắc chắn ngày mai trời sẽ mưa."
+   }
+  },
+  {
+   "word": "적절하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "appropriate",
+    "vi": "phù hợp"
+   },
+   "ex": {
+    "ko": "이 옷은 면접에 적절해요.",
+    "en": "These clothes are appropriate for an interview.",
+    "vi": "Bộ quần áo này phù hợp cho buổi phỏng vấn."
+   }
+  },
+  {
+   "word": "부족하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "insufficient",
+    "vi": "thiếu, chưa đủ"
+   },
+   "ex": {
+    "ko": "시간이 부족해서 서둘러야 해요.",
+    "en": "Time is insufficient, so we have to hurry.",
+    "vi": "Thời gian không đủ nên chúng ta phải vội."
+   }
+  },
+  {
+   "word": "합리적이다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "rational",
+    "vi": "hợp lý"
+   },
+   "ex": {
+    "ko": "그 결정은 합리적이에요.",
+    "en": "That decision is rational.",
+    "vi": "Quyết định đó hợp lý."
+   }
+  },
+  {
+   "word": "겸손하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "humble",
+    "vi": "khiêm tốn"
+   },
+   "ex": {
+    "ko": "그녀는 성공한 뒤에도 겸손해요.",
+    "en": "She is humble even after her success.",
+    "vi": "Cô ấy vẫn khiêm tốn ngay cả sau khi thành công."
+   }
+  },
+  {
+   "word": "논리적이다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "logical",
+    "vi": "lô-gíc, hợp lý"
+   },
+   "ex": {
+    "ko": "그 설명은 논리적이에요.",
+    "en": "That explanation is logical.",
+    "vi": "Lời giải thích đó hợp lý."
+   }
+  },
+  {
+   "word": "신중하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "cautious",
+    "vi": "thận trọng"
+   },
+   "ex": {
+    "ko": "중요한 결정은 신중하게 해야 해요.",
+    "en": "Important decisions should be made cautiously.",
+    "vi": "Quyết định quan trọng cần được đưa ra một cách thận trọng."
+   }
+  },
+  {
+   "word": "유연하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "flexible",
+    "vi": "linh hoạt"
+   },
+   "ex": {
+    "ko": "그의 사고방식은 매우 유연해요.",
+    "en": "His way of thinking is very flexible.",
+    "vi": "Cách suy nghĩ của anh ấy rất linh hoạt."
+   }
+  },
+  {
+   "word": "엄격하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "strict",
+    "vi": "nghiêm khắc"
+   },
+   "ex": {
+    "ko": "우리 선생님은 규칙에 엄격해요.",
+    "en": "Our teacher is strict about the rules.",
+    "vi": "Giáo viên của chúng tôi nghiêm khắc về quy tắc."
+   }
+  },
+  {
+   "word": "공정하다",
+   "pos": "adj",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "⚖️",
+   "gl": {
+    "en": "fair",
+    "vi": "công bằng"
+   },
+   "ex": {
+    "ko": "심판은 공정하게 경기를 진행했어요.",
+    "en": "The referee conducted the game fairly.",
+    "vi": "Trọng tài đã điều hành trận đấu một cách công bằng."
+   }
+  },
+  {
+   "word": "사실은",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "in fact",
+    "vi": "thật ra"
+   },
+   "ex": {
+    "ko": "사실은 조금 피곤해요.",
+    "en": "In fact, I am a bit tired.",
+    "vi": "Thật ra tôi hơi mệt."
+   }
+  },
+  {
+   "word": "다행히",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "fortunately",
+    "vi": "may mắn là"
+   },
+   "ex": {
+    "ko": "다행히 비가 그쳤어요.",
+    "en": "Fortunately, the rain stopped.",
+    "vi": "May mắn là mưa đã tạnh."
+   }
+  },
+  {
+   "word": "대체로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "generally",
+    "vi": "nhìn chung"
+   },
+   "ex": {
+    "ko": "오늘 날씨는 대체로 맑아요.",
+    "en": "Today's weather is generally clear.",
+    "vi": "Thời tiết hôm nay nhìn chung trời quang."
+   }
+  },
+  {
+   "word": "당연히",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "naturally; of course",
+    "vi": "đương nhiên"
+   },
+   "ex": {
+    "ko": "당연히 약속을 지켜야 해요.",
+    "en": "Of course, we must keep promises.",
+    "vi": "Đương nhiên phải giữ lời hứa."
+   }
+  },
+  {
+   "word": "갑자기",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "suddenly",
+    "vi": "đột nhiên"
+   },
+   "ex": {
+    "ko": "하늘이 갑자기 어두워졌어요.",
+    "en": "The sky suddenly became dark.",
+    "vi": "Bầu trời đột nhiên tối sầm lại."
+   }
+  },
+  {
+   "word": "상대적으로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "relatively",
+    "vi": "tương đối"
+   },
+   "ex": {
+    "ko": "이 도시는 상대적으로 물가가 저렴해요.",
+    "en": "This city has relatively low prices.",
+    "vi": "Thành phố này có giá cả tương đối rẻ."
+   }
+  },
+  {
+   "word": "기본적으로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "basically",
+    "vi": "về cơ bản"
+   },
+   "ex": {
+    "ko": "이 규칙은 기본적으로 모두에게 적용돼요.",
+    "en": "This rule basically applies to everyone.",
+    "vi": "Quy tắc này về cơ bản áp dụng cho mọi người."
+   }
+  },
+  {
+   "word": "일반적으로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "in general",
+    "vi": "thông thường, nhìn chung"
+   },
+   "ex": {
+    "ko": "일반적으로 사람들은 아침에 커피를 마셔요.",
+    "en": "In general, people drink coffee in the morning.",
+    "vi": "Thông thường, mọi người uống cà phê vào buổi sáng."
+   }
+  },
+  {
+   "word": "구체적으로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "specifically",
+    "vi": "một cách cụ thể"
+   },
+   "ex": {
+    "ko": "계획을 구체적으로 설명해 주세요.",
+    "en": "Please explain the plan specifically.",
+    "vi": "Hãy giải thích kế hoạch một cách cụ thể."
+   }
+  },
+  {
+   "word": "객관적으로",
+   "pos": "adv",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "objectively",
+    "vi": "một cách khách quan"
+   },
+   "ex": {
+    "ko": "상황을 객관적으로 바라봐야 해요.",
+    "en": "We should look at the situation objectively.",
+    "vi": "Chúng ta nên nhìn nhận tình hình một cách khách quan."
+   }
+  },
+  {
+   "word": "태도",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "attitude",
+    "vi": "thái độ"
+   },
+   "ex": {
+    "ko": "그의 태도는 늘 긍정적이에요.",
+    "en": "His attitude is always positive.",
+    "vi": "Thái độ của anh ấy luôn tích cực."
+   }
+  },
+  {
+   "word": "목적",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🎯",
+   "gl": {
+    "en": "purpose",
+    "vi": "mục đích"
+   },
+   "ex": {
+    "ko": "이 회의의 목적은 계획을 정하는 거예요.",
+    "en": "The purpose of this meeting is to decide on a plan.",
+    "vi": "Mục đích của cuộc họp này là quyết định kế hoạch."
+   }
+  },
+  {
+   "word": "의도",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "intention",
+    "vi": "ý định"
+   },
+   "ex": {
+    "ko": "그의 의도를 정확히 알 수 없어요.",
+    "en": "I cannot know his intention exactly.",
+    "vi": "Tôi không thể biết chính xác ý định của anh ấy."
+   }
+  },
+  {
+   "word": "원인",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "cause",
+    "vi": "nguyên nhân"
+   },
+   "ex": {
+    "ko": "사고의 원인을 조사하고 있어요.",
+    "en": "We are investigating the cause of the accident.",
+    "vi": "Chúng tôi đang điều tra nguyên nhân vụ tai nạn."
+   }
+  },
+  {
+   "word": "책임",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "responsibility",
+    "vi": "trách nhiệm"
+   },
+   "ex": {
+    "ko": "부모는 자녀를 돌볼 책임이 있어요.",
+    "en": "Parents have a responsibility to care for their children.",
+    "vi": "Cha mẹ có trách nhiệm chăm sóc con cái."
+   }
+  },
+  {
+   "word": "의무",
+   "pos": "noun",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "duty",
+    "vi": "nghĩa vụ"
+   },
+   "ex": {
+    "ko": "시민은 법을 지킬 의무가 있어요.",
+    "en": "Citizens have a duty to obey the law.",
+    "vi": "Công dân có nghĩa vụ tuân thủ pháp luật."
+   }
+  },
+  {
+   "word": "실례합니다",
+   "pos": "expr",
+   "topik": 4,
+   "level": "B2",
+   "gl": {
+    "en": "excuse me",
+    "vi": "xin lỗi, làm phiền"
+   },
+   "ex": {
+    "ko": "실례합니다, 길 좀 물어봐도 될까요?",
+    "en": "Excuse me, may I ask for directions?",
+    "vi": "Xin lỗi, tôi có thể hỏi đường không?"
+   }
+  },
+  {
+   "word": "축하드립니다",
+   "pos": "expr",
+   "topik": 4,
+   "level": "B2",
+   "emoji": "🎉",
+   "gl": {
+    "en": "congratulations",
+    "vi": "xin chúc mừng"
+   },
+   "ex": {
+    "ko": "생일을 진심으로 축하드립니다.",
+    "en": "I sincerely wish you a happy birthday.",
+    "vi": "Xin chân thành chúc mừng sinh nhật bạn."
+   }
+  },
+  {
+   "word": "담론",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "discourse",
+    "vi": "diễn ngôn"
+   },
+   "ex": {
+    "ko": "새로운 담론이 사회 문제를 바라보는 시각을 바꾸었다.",
+    "en": "A new discourse changed how society views social problems.",
+    "vi": "Một diễn ngôn mới đã thay đổi cách nhìn về các vấn đề xã hội."
+   }
+  },
+  {
+   "word": "쟁점",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "issue at stake",
+    "vi": "vấn đề tranh luận chính"
+   },
+   "ex": {
+    "ko": "이번 논의의 핵심 쟁점은 비용 부담 방식이다.",
+    "en": "The key issue in this discussion is how to share the costs.",
+    "vi": "Vấn đề cốt lõi của cuộc thảo luận này là cách chia sẻ chi phí."
+   }
+  },
+  {
+   "word": "전제",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "premise",
+    "vi": "tiền đề"
+   },
+   "ex": {
+    "ko": "그 주장은 인간이 합리적이라는 전제 위에 서 있다.",
+    "en": "That argument rests on the premise that humans are rational.",
+    "vi": "Lập luận đó dựa trên tiền đề rằng con người là lý tính."
+   }
+  },
+  {
+   "word": "논거",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "grounds for argument",
+    "vi": "luận cứ"
+   },
+   "ex": {
+    "ko": "주장을 뒷받침할 논거가 충분히 제시되지 않았다.",
+    "en": "Sufficient grounds to support the claim were not presented.",
+    "vi": "Luận cứ để chống đỡ cho lập luận chưa được đưa ra đầy đủ."
+   }
+  },
+  {
+   "word": "타당성",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "validity",
+    "vi": "tính hợp lý"
+   },
+   "ex": {
+    "ko": "정책의 타당성을 판단하려면 장기적 효과를 살펴야 한다.",
+    "en": "To judge a policy's validity, its long-term effects must be examined.",
+    "vi": "Để đánh giá tính hợp lý của chính sách, cần xem xét hiệu quả dài hạn."
+   }
+  },
+  {
+   "word": "객관성",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "objectivity",
+    "vi": "tính khách quan"
+   },
+   "ex": {
+    "ko": "기사는 객관성을 유지하며 양쪽 입장을 전했다.",
+    "en": "The article maintained objectivity and conveyed both sides' positions.",
+    "vi": "Bài báo giữ tính khách quan và truyền đạt lập trường của cả hai phía."
+   }
+  },
+  {
+   "word": "보편성",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "universality",
+    "vi": "tính phổ quát"
+   },
+   "ex": {
+    "ko": "인권의 보편성은 문화 차이를 넘어 인정되어야 한다.",
+    "en": "The universality of human rights should be recognized beyond cultural differences.",
+    "vi": "Tính phổ quát của nhân quyền cần được thừa nhận vượt qua khác biệt văn hóa."
+   }
+  },
+  {
+   "word": "정체성",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "identity",
+    "vi": "bản sắc, căn tính"
+   },
+   "ex": {
+    "ko": "언어는 개인의 정체성을 형성하는 중요한 요소이다.",
+    "en": "Language is an important factor shaping an individual's identity.",
+    "vi": "Ngôn ngữ là yếu tố quan trọng hình thành bản sắc cá nhân."
+   }
+  },
+  {
+   "word": "계층",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "social class",
+    "vi": "tầng lớp xã hội"
+   },
+   "ex": {
+    "ko": "소득 격차는 계층 간 이동을 어렵게 만든다.",
+    "en": "Income gaps make movement between social classes difficult.",
+    "vi": "Chênh lệch thu nhập khiến việc dịch chuyển giữa các tầng lớp trở nên khó khăn."
+   }
+  },
+  {
+   "word": "불평등",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "inequality",
+    "vi": "bất bình đẳng"
+   },
+   "ex": {
+    "ko": "교육 기회의 불평등은 세대를 거쳐 이어질 수 있다.",
+    "en": "Inequality in educational opportunity can continue across generations.",
+    "vi": "Bất bình đẳng về cơ hội giáo dục có thể kéo dài qua nhiều thế hệ."
+   }
+  },
+  {
+   "word": "양극화",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "polarization",
+    "vi": "sự phân cực"
+   },
+   "ex": {
+    "ko": "소득 양극화가 심해질수록 사회적 갈등도 커진다.",
+    "en": "As income polarization worsens, social conflict also grows.",
+    "vi": "Phân cực thu nhập càng nghiêm trọng, xung đột xã hội càng lớn."
+   }
+  },
+  {
+   "word": "저출산",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "low birth rate",
+    "vi": "mức sinh thấp"
+   },
+   "ex": {
+    "ko": "저출산은 노동 인구 감소로 이어질 수 있다.",
+    "en": "A low birth rate can lead to a shrinking workforce.",
+    "vi": "Mức sinh thấp có thể dẫn đến giảm dân số lao động."
+   }
+  },
+  {
+   "word": "고령화",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "population aging",
+    "vi": "già hóa dân số"
+   },
+   "ex": {
+    "ko": "고령화가 빠르게 진행되면서 돌봄 수요가 늘고 있다.",
+    "en": "As population aging progresses rapidly, demand for care is increasing.",
+    "vi": "Khi già hóa dân số diễn ra nhanh, nhu cầu chăm sóc đang tăng."
+   }
+  },
+  {
+   "word": "윤리",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "ethics",
+    "vi": "đạo đức học, luân lý"
+   },
+   "ex": {
+    "ko": "윤리 교육이 중요하다.",
+    "en": "Ethics education is important.",
+    "vi": "Giáo dục đạo đức là quan trọng."
+   }
+  },
+  {
+   "word": "재정",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "public finance",
+    "vi": "tài chính công"
+   },
+   "ex": {
+    "ko": "정부 재정이 악화되면 공공 서비스가 줄어들 수 있다.",
+    "en": "If government finances worsen, public services may be reduced.",
+    "vi": "Nếu tài chính chính phủ xấu đi, dịch vụ công có thể bị cắt giảm."
+   }
+  },
+  {
+   "word": "실업",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "unemployment",
+    "vi": "thất nghiệp"
+   },
+   "ex": {
+    "ko": "청년 실업이 길어지면 사회 전체의 활력이 떨어진다.",
+    "en": "If youth unemployment lasts long, society as a whole loses vitality.",
+    "vi": "Thất nghiệp ở thanh niên kéo dài sẽ làm giảm sức sống của toàn xã hội."
+   }
+  },
+  {
+   "word": "생산성",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "productivity",
+    "vi": "năng suất"
+   },
+   "ex": {
+    "ko": "자동화는 생산성을 높이지만 일자리 변화를 동반한다.",
+    "en": "Automation raises productivity but brings changes to jobs.",
+    "vi": "Tự động hóa nâng cao năng suất nhưng đi kèm thay đổi việc làm."
+   }
+  },
+  {
+   "word": "경쟁력",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "competitiveness",
+    "vi": "năng lực cạnh tranh"
+   },
+   "ex": {
+    "ko": "기업의 경쟁력은 기술과 인재에 달려 있다.",
+    "en": "A company's competitiveness depends on technology and talent.",
+    "vi": "Năng lực cạnh tranh của doanh nghiệp phụ thuộc vào công nghệ và nhân tài."
+   }
+  },
+  {
+   "word": "혁신",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "innovation",
+    "vi": "đổi mới sáng tạo"
+   },
+   "ex": {
+    "ko": "혁신 없이는 산업 구조를 바꾸기 어렵다.",
+    "en": "Without innovation, it is hard to change the industrial structure.",
+    "vi": "Không có đổi mới thì khó thay đổi cơ cấu công nghiệp."
+   }
+  },
+  {
+   "word": "세계화",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "globalization",
+    "vi": "toàn cầu hóa"
+   },
+   "ex": {
+    "ko": "세계화는 상품과 정보의 이동을 빠르게 만들었다.",
+    "en": "Globalization has sped up the movement of goods and information.",
+    "vi": "Toàn cầu hóa đã làm nhanh hơn sự lưu chuyển hàng hóa và thông tin."
+   }
+  },
+  {
+   "word": "도덕",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "morality",
+    "vi": "đạo đức"
+   },
+   "ex": {
+    "ko": "도덕적 판단이 필요하다.",
+    "en": "Moral judgment is needed.",
+    "vi": "Cần có phán đoán đạo đức."
+   }
+  },
+  {
+   "word": "헌법",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "constitution",
+    "vi": "hiến pháp"
+   },
+   "ex": {
+    "ko": "헌법은 국민의 기본권을 보장하는 최고 규범이다.",
+    "en": "The constitution is the highest norm guaranteeing citizens' basic rights.",
+    "vi": "Hiến pháp là quy phạm cao nhất bảo đảm quyền cơ bản của công dân."
+   }
+  },
+  {
+   "word": "민주주의",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "democracy",
+    "vi": "dân chủ"
+   },
+   "ex": {
+    "ko": "민주주의는 시민의 참여 없이는 유지되기 어렵다.",
+    "en": "Democracy is hard to maintain without citizen participation.",
+    "vi": "Dân chủ khó duy trì nếu không có sự tham gia của công dân."
+   }
+  },
+  {
+   "word": "평등",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "equality",
+    "vi": "bình đẳng"
+   },
+   "ex": {
+    "ko": "법 앞의 평등은 민주 사회의 기본 원칙이다.",
+    "en": "Equality before the law is a basic principle of a democratic society.",
+    "vi": "Bình đẳng trước pháp luật là nguyên tắc cơ bản của xã hội dân chủ."
+   }
+  },
+  {
+   "word": "구조",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "structure",
+    "vi": "cấu trúc"
+   },
+   "ex": {
+    "ko": "사회 구조가 변하고 있다.",
+    "en": "The social structure is changing.",
+    "vi": "Cấu trúc xã hội đang thay đổi."
+   }
+  },
+  {
+   "word": "체제",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "system; regime",
+    "vi": "thể chế, hệ thống"
+   },
+   "ex": {
+    "ko": "새로운 체제가 마련되었다.",
+    "en": "A new system was established.",
+    "vi": "Một thể chế mới đã được thiết lập."
+   }
+  },
+  {
+   "word": "안보",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "national security",
+    "vi": "an ninh quốc gia"
+   },
+   "ex": {
+    "ko": "안보는 군사력만으로 지킬 수 있는 문제가 아니다.",
+    "en": "National security is not something that can be protected by military power alone.",
+    "vi": "An ninh quốc gia không phải vấn đề chỉ có thể bảo vệ bằng sức mạnh quân sự."
+   }
+  },
+  {
+   "word": "통일",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "unification",
+    "vi": "thống nhất"
+   },
+   "ex": {
+    "ko": "통일은 오랜 준비와 사회적 합의가 필요한 과제이다.",
+    "en": "Unification is a task requiring long preparation and social consensus.",
+    "vi": "Thống nhất là nhiệm vụ cần chuẩn bị lâu dài và đồng thuận xã hội."
+   }
+  },
+  {
+   "word": "갈등",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "conflict",
+    "vi": "xung đột, mâu thuẫn"
+   },
+   "ex": {
+    "ko": "세대 간 갈등은 가치관 차이에서 비롯되기도 한다.",
+    "en": "Generational conflict sometimes stems from differences in values.",
+    "vi": "Xung đột giữa các thế hệ đôi khi bắt nguồn từ khác biệt về quan niệm giá trị."
+   }
+  },
+  {
+   "word": "협상",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "negotiation",
+    "vi": "đàm phán"
+   },
+   "ex": {
+    "ko": "협상이 결렬되면 양쪽 모두 손해를 볼 수 있다.",
+    "en": "If negotiations break down, both sides may suffer losses.",
+    "vi": "Nếu đàm phán đổ vỡ, cả hai phía đều có thể chịu thiệt hại."
+   }
+  },
+  {
+   "word": "제기하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to raise an issue",
+    "vi": "nêu ra vấn đề"
+   },
+   "ex": {
+    "ko": "그는 회의에서 새로운 문제를 제기하였다.",
+    "en": "He raised a new issue at the meeting.",
+    "vi": "Anh ấy đã nêu một vấn đề mới trong cuộc họp."
+   }
+  },
+  {
+   "word": "지적하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to point out",
+    "vi": "chỉ ra"
+   },
+   "ex": {
+    "ko": "전문가들은 제도의 허점을 지적하였다.",
+    "en": "Experts pointed out loopholes in the system.",
+    "vi": "Các chuyên gia đã chỉ ra lỗ hổng của chế độ."
+   }
+  },
+  {
+   "word": "검토하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to review carefully",
+    "vi": "xem xét, rà soát"
+   },
+   "ex": {
+    "ko": "위원회는 제안서를 신중히 검토하였다.",
+    "en": "The committee carefully reviewed the proposal.",
+    "vi": "Ủy ban đã xem xét kỹ lưỡng bản đề xuất."
+   }
+  },
+  {
+   "word": "반영하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to reflect",
+    "vi": "phản ánh"
+   },
+   "ex": {
+    "ko": "새 규정은 현장의 의견을 반영하였다.",
+    "en": "The new regulations reflected opinions from the field.",
+    "vi": "Quy định mới đã phản ánh ý kiến từ cơ sở thực tế."
+   }
+  },
+  {
+   "word": "촉진하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to promote",
+    "vi": "thúc đẩy"
+   },
+   "ex": {
+    "ko": "정부 지원은 기술 개발을 촉진한다.",
+    "en": "Government support promotes technological development.",
+    "vi": "Sự hỗ trợ của chính phủ thúc đẩy phát triển công nghệ."
+   }
+  },
+  {
+   "word": "저해하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to hinder",
+    "vi": "cản trở"
+   },
+   "ex": {
+    "ko": "과도한 규제는 기업의 성장을 저해한다.",
+    "en": "Excessive regulation hinders corporate growth.",
+    "vi": "Quy định quá mức cản trở sự tăng trưởng của doanh nghiệp."
+   }
+  },
+  {
+   "word": "완화하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to alleviate",
+    "vi": "làm giảm nhẹ"
+   },
+   "ex": {
+    "ko": "이 조치는 교통 혼잡을 완화하는 데 도움이 된다.",
+    "en": "This measure helps alleviate traffic congestion.",
+    "vi": "Biện pháp này giúp giảm nhẹ ùn tắc giao thông."
+   }
+  },
+  {
+   "word": "강화하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to strengthen",
+    "vi": "tăng cường"
+   },
+   "ex": {
+    "ko": "학교는 학생 안전 교육을 강화하였다.",
+    "en": "The school strengthened safety education for students.",
+    "vi": "Nhà trường đã tăng cường giáo dục an toàn cho học sinh."
+   }
+  },
+  {
+   "word": "수반하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to entail",
+    "vi": "đi kèm, kéo theo"
+   },
+   "ex": {
+    "ko": "개발은 환경 파괴를 수반할 수 있다.",
+    "en": "Development can entail environmental destruction.",
+    "vi": "Phát triển có thể kéo theo phá hủy môi trường."
+   }
+  },
+  {
+   "word": "초래하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to bring about",
+    "vi": "gây ra, dẫn đến"
+   },
+   "ex": {
+    "ko": "무분별한 개발은 심각한 오염을 초래하였다.",
+    "en": "Indiscriminate development brought about serious pollution.",
+    "vi": "Phát triển bừa bãi đã gây ra ô nhiễm nghiêm trọng."
+   }
+  },
+  {
+   "word": "보장하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to guarantee",
+    "vi": "bảo đảm"
+   },
+   "ex": {
+    "ko": "국가는 모든 시민의 권리를 보장해야 한다.",
+    "en": "The state must guarantee the rights of all citizens.",
+    "vi": "Nhà nước phải bảo đảm quyền của mọi công dân."
+   }
+  },
+  {
+   "word": "침해하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to infringe upon",
+    "vi": "xâm phạm"
+   },
+   "ex": {
+    "ko": "타인의 사생활을 침해해서는 안 된다.",
+    "en": "One must not infringe upon another person's privacy.",
+    "vi": "Không được xâm phạm đời tư của người khác."
+   }
+  },
+  {
+   "word": "부적절하다",
+   "pos": "adj",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "inappropriate",
+    "vi": "không phù hợp"
+   },
+   "ex": {
+    "ko": "그 발언은 공식 석상에 부적절하다.",
+    "en": "That remark is inappropriate for an official occasion.",
+    "vi": "Phát ngôn đó không phù hợp với dịp chính thức."
+   }
+  },
+  {
+   "word": "불가피하다",
+   "pos": "adj",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "unavoidable",
+    "vi": "không thể tránh khỏi"
+   },
+   "ex": {
+    "ko": "인구 감소에 따른 변화는 불가피하다.",
+    "en": "Changes resulting from population decline are unavoidable.",
+    "vi": "Những thay đổi do dân số giảm là không thể tránh khỏi."
+   }
+  },
+  {
+   "word": "명백하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "obvious",
+    "vi": "rõ ràng, hiển nhiên"
+   },
+   "ex": {
+    "ko": "증거가 명백하므로 더 이상의 논쟁은 필요 없다.",
+    "en": "The evidence is clear, so no further debate is needed.",
+    "vi": "Bằng chứng rõ ràng nên không cần tranh luận thêm."
+   }
+  },
+  {
+   "word": "상당하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "considerable",
+    "vi": "đáng kể"
+   },
+   "ex": {
+    "ko": "이 사업에는 상당한 비용이 든다.",
+    "en": "This project requires considerable cost.",
+    "vi": "Dự án này tốn chi phí đáng kể."
+   }
+  },
+  {
+   "word": "이처럼",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "like this; thus",
+    "vi": "như thế này, như vậy"
+   },
+   "ex": {
+    "ko": "이처럼 변화가 빠르게 진행된다.",
+    "en": "Change is proceeding rapidly like this.",
+    "vi": "Sự thay đổi đang diễn ra nhanh như vậy."
+   }
+  },
+  {
+   "word": "나아가",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "furthermore",
+    "vi": "hơn nữa"
+   },
+   "ex": {
+    "ko": "나아가 국제 협력도 확대되어야 한다.",
+    "en": "Furthermore, international cooperation should also be expanded.",
+    "vi": "Hơn nữa, hợp tác quốc tế cũng cần được mở rộng."
+   }
+  },
+  {
+   "word": "궁극적으로",
+   "pos": "adv",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "ultimately",
+    "vi": "xét đến cùng"
+   },
+   "ex": {
+    "ko": "궁극적으로 교육의 목적은 인간의 성장이다.",
+    "en": "Ultimately, the purpose of education is human growth.",
+    "vi": "Xét đến cùng, mục đích của giáo dục là sự trưởng thành của con người."
+   }
+  },
+  {
+   "word": "결과적으로",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "as a result",
+    "vi": "kết quả là"
+   },
+   "ex": {
+    "ko": "결과적으로 그 정책은 기대만큼 효과를 내지 못했다.",
+    "en": "As a result, the policy did not produce as much effect as expected.",
+    "vi": "Kết quả là chính sách đó không mang lại hiệu quả như kỳ vọng."
+   }
+  },
+  {
+   "word": "기인하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to stem from",
+    "vi": "bắt nguồn từ"
+   },
+   "ex": {
+    "ko": "이 문제는 정보 부족에 기인한다.",
+    "en": "This problem stems from a lack of information.",
+    "vi": "Vấn đề này bắt nguồn từ việc thiếu thông tin."
+   }
+  },
+  {
+   "word": "대두되다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to emerge prominently",
+    "vi": "nổi lên thành vấn đề"
+   },
+   "ex": {
+    "ko": "환경 문제가 사회적 쟁점으로 대두되었다.",
+    "en": "Environmental issues have emerged as a social issue.",
+    "vi": "Vấn đề môi trường đã nổi lên thành vấn đề xã hội gây tranh luận."
+   }
+  },
+  {
+   "word": "부각되다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to be highlighted",
+    "vi": "được làm nổi bật"
+   },
+   "ex": {
+    "ko": "그의 공헌이 이번 연구에서 부각되었다.",
+    "en": "His contribution was highlighted in this study.",
+    "vi": "Đóng góp của anh ấy đã được làm nổi bật trong nghiên cứu lần này."
+   }
+  },
+  {
+   "word": "심화되다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to intensify",
+    "vi": "trở nên trầm trọng hơn"
+   },
+   "ex": {
+    "ko": "지역 간 격차가 해마다 심화되고 있다.",
+    "en": "The gap between regions is intensifying every year.",
+    "vi": "Chênh lệch giữa các khu vực đang trầm trọng hơn mỗi năm."
+   }
+  },
+  {
+   "word": "지속되다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to continue",
+    "vi": "tiếp diễn, kéo dài"
+   },
+   "ex": {
+    "ko": "가뭄이 몇 달째 지속되고 있다.",
+    "en": "The drought has been continuing for several months.",
+    "vi": "Hạn hán đã kéo dài mấy tháng nay."
+   }
+  },
+  {
+   "word": "전개되다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to unfold",
+    "vi": "diễn ra, triển khai"
+   },
+   "ex": {
+    "ko": "논쟁은 예상과 다른 방향으로 전개되었다.",
+    "en": "The debate unfolded in an unexpected direction.",
+    "vi": "Cuộc tranh luận đã diễn ra theo hướng khác với dự đoán."
+   }
+  },
+  {
+   "word": "구축하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to establish",
+    "vi": "xây dựng, thiết lập"
+   },
+   "ex": {
+    "ko": "두 기관은 협력 체계를 구축하였다.",
+    "en": "The two institutions established a cooperative system.",
+    "vi": "Hai cơ quan đã thiết lập hệ thống hợp tác."
+   }
+  },
+  {
+   "word": "확보하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to secure",
+    "vi": "bảo đảm, giành được"
+   },
+   "ex": {
+    "ko": "기업은 우수한 인재를 확보하려 애쓴다.",
+    "en": "Companies strive to secure outstanding talent.",
+    "vi": "Doanh nghiệp nỗ lực giành được nhân tài xuất sắc."
+   }
+  },
+  {
+   "word": "상실하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to lose",
+    "vi": "đánh mất"
+   },
+   "ex": {
+    "ko": "그는 사고로 시력을 상실하였다.",
+    "en": "He lost his eyesight in an accident.",
+    "vi": "Anh ấy đã mất thị lực do tai nạn."
+   }
+  },
+  {
+   "word": "감당하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to handle",
+    "vi": "gánh vác, chịu đựng"
+   },
+   "ex": {
+    "ko": "혼자서 그 많은 일을 감당하기 어렵다.",
+    "en": "It is hard to handle that much work alone.",
+    "vi": "Một mình khó gánh vác nhiều việc như vậy."
+   }
+  },
+  {
+   "word": "직면하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to face",
+    "vi": "đối mặt"
+   },
+   "ex": {
+    "ko": "우리는 새로운 위기에 직면해 있다.",
+    "en": "We are facing a new crisis.",
+    "vi": "Chúng ta đang đối mặt với một cuộc khủng hoảng mới."
+   }
+  },
+  {
+   "word": "벗어나다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to escape from",
+    "vi": "thoát khỏi"
+   },
+   "ex": {
+    "ko": "그는 가난에서 벗어나려고 열심히 일하였다.",
+    "en": "He worked hard to escape from poverty.",
+    "vi": "Anh ấy đã làm việc chăm chỉ để thoát khỏi nghèo đói."
+   }
+  },
+  {
+   "word": "드러내다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to reveal",
+    "vi": "bộc lộ, làm lộ ra"
+   },
+   "ex": {
+    "ko": "그녀는 감정을 쉽게 드러내지 않는다.",
+    "en": "She does not easily reveal her emotions.",
+    "vi": "Cô ấy không dễ bộc lộ cảm xúc."
+   }
+  },
+  {
+   "word": "뒷받침하다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to back up",
+    "vi": "chống đỡ, hậu thuẫn"
+   },
+   "ex": {
+    "ko": "자료가 그의 주장을 뒷받침한다.",
+    "en": "The data backs up his claim.",
+    "vi": "Dữ liệu chống đỡ cho lập luận của anh ấy."
+   }
+  },
+  {
+   "word": "무너뜨리다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to bring down",
+    "vi": "phá đổ, làm sụp đổ"
+   },
+   "ex": {
+    "ko": "오랜 편견을 무너뜨리는 데 그가 앞장섰다.",
+    "en": "He took the lead in breaking down long-standing prejudice.",
+    "vi": "Anh ấy đi đầu trong việc phá bỏ định kiến lâu đời."
+   }
+  },
+  {
+   "word": "뒤흔들다",
+   "pos": "verb",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "to shake up",
+    "vi": "làm lung lay, chấn động"
+   },
+   "ex": {
+    "ko": "그 사건은 사회 전체를 뒤흔들었다.",
+    "en": "That incident shook the whole of society.",
+    "vi": "Sự việc đó đã làm chấn động toàn xã hội."
+   }
+  },
+  {
+   "word": "야기하다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to cause",
+    "vi": "gây ra"
+   },
+   "ex": {
+    "ko": "갈등을 야기할 수 있다.",
+    "en": "It can cause conflict.",
+    "vi": "Nó có thể gây ra xung đột."
+   }
+  },
+  {
+   "word": "거치다",
+   "pos": "verb",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "to go through",
+    "vi": "trải qua"
+   },
+   "ex": {
+    "ko": "여러 단계를 거치면서 그는 경험을 쌓았다.",
+    "en": "He gained experience as he went through several stages.",
+    "vi": "Anh ấy tích lũy kinh nghiệm khi trải qua nhiều giai đoạn."
+   }
+  },
+  {
+   "word": "막연하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "vague",
+    "vi": "mơ hồ"
+   },
+   "ex": {
+    "ko": "막연한 기대만으로는 목표를 이룰 수 없다.",
+    "en": "Vague expectations alone cannot achieve a goal.",
+    "vi": "Chỉ với kỳ vọng mơ hồ thì không thể đạt mục tiêu."
+   }
+  },
+  {
+   "word": "모호하다",
+   "pos": "adj",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "ambiguous",
+    "vi": "mập mờ, không rõ ràng"
+   },
+   "ex": {
+    "ko": "그의 답변은 모호해서 뜻을 알기 어려웠다.",
+    "en": "His answer was ambiguous, so its meaning was hard to understand.",
+    "vi": "Câu trả lời của anh ấy mập mờ nên khó hiểu ý."
+   }
+  },
+  {
+   "word": "선명하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "vivid",
+    "vi": "rõ nét, sống động"
+   },
+   "ex": {
+    "ko": "그날의 기억이 아직도 선명하다.",
+    "en": "The memory of that day is still vivid.",
+    "vi": "Ký ức về ngày hôm đó vẫn còn rõ nét."
+   }
+  },
+  {
+   "word": "치열하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "intense",
+    "vi": "gay gắt, khốc liệt"
+   },
+   "ex": {
+    "ko": "두 팀의 경쟁이 매우 치열하였다.",
+    "en": "The competition between the two teams was very intense.",
+    "vi": "Sự cạnh tranh giữa hai đội rất gay gắt."
+   }
+  },
+  {
+   "word": "치밀하다",
+   "pos": "adj",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "meticulous",
+    "vi": "tỉ mỉ, chặt chẽ"
+   },
+   "ex": {
+    "ko": "치밀한 계획 덕분에 사업이 성공하였다.",
+    "en": "The business succeeded thanks to a meticulous plan.",
+    "vi": "Doanh nghiệp thành công nhờ kế hoạch tỉ mỉ, chặt chẽ."
+   }
+  },
+  {
+   "word": "정교하다",
+   "pos": "adj",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "sophisticated",
+    "vi": "tinh xảo, tinh vi"
+   },
+   "ex": {
+    "ko": "이 기계는 정교한 부품으로 이루어져 있다.",
+    "en": "This machine is made of sophisticated parts.",
+    "vi": "Máy này gồm những linh kiện tinh xảo."
+   }
+  },
+  {
+   "word": "취약하다",
+   "pos": "adj",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "vulnerable",
+    "vi": "dễ bị tổn thương"
+   },
+   "ex": {
+    "ko": "이 지역은 홍수에 취약하다.",
+    "en": "This region is vulnerable to flooding.",
+    "vi": "Khu vực này dễ bị tổn thương trước lũ lụt."
+   }
+  },
+  {
+   "word": "과도하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "excessive",
+    "vi": "quá mức"
+   },
+   "ex": {
+    "ko": "과도한 업무는 건강을 해칠 수 있다.",
+    "en": "Excessive work can harm one's health.",
+    "vi": "Công việc quá mức có thể gây hại cho sức khỏe."
+   }
+  },
+  {
+   "word": "부당하다",
+   "pos": "adj",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "unjust",
+    "vi": "bất công, không chính đáng"
+   },
+   "ex": {
+    "ko": "부당한 대우를 받으면 목소리를 내야 한다.",
+    "en": "If you receive unjust treatment, you should speak up.",
+    "vi": "Nếu bị đối xử bất công, bạn nên lên tiếng."
+   }
+  },
+  {
+   "word": "섬세하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "delicate; sensitive",
+    "vi": "tinh tế, nhạy cảm"
+   },
+   "ex": {
+    "ko": "섬세한 관찰이 필요하다.",
+    "en": "Delicate observation is needed.",
+    "vi": "Cần sự quan sát tinh tế."
+   }
+  },
+  {
+   "word": "과감하다",
+   "pos": "adj",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "bold",
+    "vi": "táo bạo, quyết đoán"
+   },
+   "ex": {
+    "ko": "그는 과감한 투자로 회사를 키웠다.",
+    "en": "He grew the company through bold investment.",
+    "vi": "Anh ấy đã phát triển công ty bằng khoản đầu tư táo bạo."
+   }
+  },
+  {
+   "word": "허전하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "feeling empty",
+    "vi": "trống vắng, hụt hẫng"
+   },
+   "ex": {
+    "ko": "친구가 떠난 뒤 방이 허전하게 느껴졌다.",
+    "en": "After my friend left, the room felt empty.",
+    "vi": "Sau khi bạn rời đi, căn phòng cảm thấy trống vắng."
+   }
+  },
+  {
+   "word": "막막하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "daunting",
+    "vi": "mịt mờ, bế tắc"
+   },
+   "ex": {
+    "ko": "앞날이 막막하게 느껴질 때도 있다.",
+    "en": "There are times when the future feels daunting.",
+    "vi": "Cũng có lúc tương lai cảm thấy mịt mờ, bế tắc."
+   }
+  },
+  {
+   "word": "냉정하다",
+   "pos": "adj",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "cool-headed; calm",
+    "vi": "lạnh lùng, điềm tĩnh"
+   },
+   "ex": {
+    "ko": "냉정한 판단이 요구된다.",
+    "en": "Cool-headed judgment is required.",
+    "vi": "Cần sự phán đoán điềm tĩnh."
+   }
+  },
+  {
+   "word": "차츰",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "gradually",
+    "vi": "dần dần"
+   },
+   "ex": {
+    "ko": "날씨가 차츰 따뜻해지고 있다.",
+    "en": "The weather is gradually getting warmer.",
+    "vi": "Thời tiết đang dần ấm lên."
+   }
+  },
+  {
+   "word": "두드러지게",
+   "pos": "adv",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "noticeably",
+    "vi": "một cách nổi bật"
+   },
+   "ex": {
+    "ko": "올해는 수출이 두드러지게 늘었다.",
+    "en": "Exports increased noticeably this year.",
+    "vi": "Năm nay xuất khẩu tăng một cách nổi bật."
+   }
+  },
+  {
+   "word": "뚜렷이",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "distinctly",
+    "vi": "rõ rệt"
+   },
+   "ex": {
+    "ko": "그의 얼굴이 사진에 뚜렷이 보인다.",
+    "en": "His face is distinctly visible in the photo.",
+    "vi": "Khuôn mặt anh ấy hiện rõ rệt trong bức ảnh."
+   }
+  },
+  {
+   "word": "필연적으로",
+   "pos": "adv",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "inevitably",
+    "vi": "tất yếu, không tránh khỏi"
+   },
+   "ex": {
+    "ko": "기술 발전은 필연적으로 생활 방식을 바꾼다.",
+    "en": "Technological development inevitably changes ways of life.",
+    "vi": "Phát triển công nghệ tất yếu làm thay đổi lối sống."
+   }
+  },
+  {
+   "word": "끝내",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "in the end",
+    "vi": "cuối cùng, rốt cuộc"
+   },
+   "ex": {
+    "ko": "그는 끝내 자신의 꿈을 이루었다.",
+    "en": "In the end, he achieved his dream.",
+    "vi": "Cuối cùng anh ấy đã thực hiện được ước mơ của mình."
+   }
+  },
+  {
+   "word": "굳이",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "insistently",
+    "vi": "cố tình, nhất quyết"
+   },
+   "ex": {
+    "ko": "그는 굳이 어려운 길을 택하였다.",
+    "en": "He insistently chose the difficult path.",
+    "vi": "Anh ấy nhất quyết chọn con đường khó khăn."
+   }
+  },
+  {
+   "word": "마지못해",
+   "pos": "adv",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "reluctantly",
+    "vi": "miễn cưỡng, bất đắc dĩ"
+   },
+   "ex": {
+    "ko": "그녀는 마지못해 제안을 받아들였다.",
+    "en": "She reluctantly accepted the proposal.",
+    "vi": "Cô ấy miễn cưỡng chấp nhận đề xuất."
+   }
+  },
+  {
+   "word": "뜻밖에",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "unexpectedly",
+    "vi": "ngoài dự đoán"
+   },
+   "ex": {
+    "ko": "뜻밖에 옛 친구를 길에서 만났다.",
+    "en": "Unexpectedly, I met an old friend on the street.",
+    "vi": "Ngoài dự đoán, tôi gặp lại bạn cũ trên đường."
+   }
+  },
+  {
+   "word": "차라리",
+   "pos": "adv",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "rather",
+    "vi": "thà còn hơn"
+   },
+   "ex": {
+    "ko": "차라리 솔직하게 말하는 편이 낫다.",
+    "en": "It would be better to speak honestly instead.",
+    "vi": "Thà nói thẳng thắn còn tốt hơn."
+   }
+  },
+  {
+   "word": "어느덧",
+   "pos": "adv",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "before one realizes it",
+    "vi": "lúc nào không hay"
+   },
+   "ex": {
+    "ko": "어느덧 겨울이 지나고 봄이 왔다.",
+    "en": "Before we knew it, winter passed and spring came.",
+    "vi": "Lúc nào không hay, mùa đông đã qua và mùa xuân đến."
+   }
+  },
+  {
+   "word": "일석이조",
+   "pos": "expr",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "two birds, one stone",
+    "vi": "một công đôi việc"
+   },
+   "ex": {
+    "ko": "자전거로 출근하면 건강과 환경에 모두 좋아 일석이조이다.",
+    "en": "Commuting by bicycle is good for both health and the environment, killing two birds with one stone.",
+    "vi": "Đi làm bằng xe đạp tốt cho cả sức khỏe và môi trường, một công đôi việc."
+   }
+  },
+  {
+   "word": "전화위복",
+   "pos": "expr",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "blessing in disguise",
+    "vi": "trong họa có phúc"
+   },
+   "ex": {
+    "ko": "실패가 오히려 전화위복이 되어 더 큰 성공을 가져왔다.",
+    "en": "The failure instead became a blessing in disguise and brought greater success.",
+    "vi": "Thất bại ngược lại trở thành trong họa có phúc và mang lại thành công lớn hơn."
+   }
+  },
+  {
+   "word": "유비무환",
+   "pos": "expr",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "being prepared prevents trouble",
+    "vi": "có chuẩn bị thì không lo"
+   },
+   "ex": {
+    "ko": "유비무환의 자세로 재난에 대비해야 한다.",
+    "en": "We must prepare for disasters with an attitude of preparedness.",
+    "vi": "Cần chuẩn bị cho thiên tai với tinh thần có chuẩn bị thì không lo."
+   }
+  },
+  {
+   "word": "과유불급",
+   "pos": "expr",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "too much equals too little",
+    "vi": "quá mức cũng như chưa đủ"
+   },
+   "ex": {
+    "ko": "과유불급이니 운동도 적당히 해야 한다.",
+    "en": "Too much is as bad as too little, so exercise should also be moderate.",
+    "vi": "Quá mức cũng như chưa đủ, nên tập thể dục cũng cần vừa phải."
+   }
+  },
+  {
+   "word": "새옹지마",
+   "pos": "expr",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "fortune is unpredictable",
+    "vi": "họa phúc khó lường"
+   },
+   "ex": {
+    "ko": "인생은 새옹지마라 좋은 일 뒤에 나쁜 일이 올 수도 있다.",
+    "en": "Life is unpredictable; bad things can follow good things.",
+    "vi": "Đời người họa phúc khó lường, sau chuyện tốt có thể đến chuyện xấu."
+   }
+  },
+  {
+   "word": "여지",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "room or scope",
+    "vi": "khoảng trống, khả năng còn lại"
+   },
+   "ex": {
+    "ko": "아직 개선의 여지가 많이 남아 있다.",
+    "en": "There is still much room for improvement.",
+    "vi": "Vẫn còn nhiều khả năng cải thiện."
+   }
+  },
+  {
+   "word": "맹점",
+   "pos": "noun",
+   "topik": 6,
+   "level": "C1",
+   "gl": {
+    "en": "blind spot",
+    "vi": "điểm mù, chỗ yếu"
+   },
+   "ex": {
+    "ko": "이 이론의 맹점은 인간의 감정을 무시한다는 점이다.",
+    "en": "The blind spot of this theory is that it ignores human emotions.",
+    "vi": "Điểm mù của lý thuyết này là bỏ qua cảm xúc con người."
+   }
+  },
+  {
+   "word": "여파",
+   "pos": "noun",
+   "topik": 5,
+   "level": "C1",
+   "gl": {
+    "en": "aftermath",
+    "vi": "dư âm, hệ lụy"
+   },
+   "ex": {
+    "ko": "태풍의 여파로 곳곳에서 피해가 발생하였다.",
+    "en": "Damage occurred in many places in the aftermath of the typhoon.",
+    "vi": "Thiệt hại xảy ra nhiều nơi do hệ lụy của bão."
+   }
+  }
+ ]
+}

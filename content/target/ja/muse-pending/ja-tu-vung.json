@@ -1,0 +1,6502 @@
+{
+ "v": 1,
+ "tl": "ja",
+ "status": "cho-dich",
+ "note": "Từ Muse (đợt 11/12), chờ CI điền gl 15 ngôn ngữ + IPA/pinyin (espeak-ng) rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "洗濯物",
+   "pos": "noun",
+   "kana": "せんたくもの",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🧺",
+   "gl": {
+    "en": "laundry",
+    "vi": "đồ giặt"
+   },
+   "ex": {
+    "ja": "雨の日は洗濯物が乾きにくいです。",
+    "en": "Laundry is hard to dry on rainy days.",
+    "vi": "Ngày mưa đồ giặt khó khô."
+   }
+  },
+  {
+   "word": "掃除機",
+   "pos": "noun",
+   "kana": "そうじき",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🧹",
+   "gl": {
+    "en": "vacuum cleaner",
+    "vi": "máy hút bụi"
+   },
+   "ex": {
+    "ja": "掃除機で部屋のほこりを吸いました。",
+    "en": "I vacuumed up the dust in the room.",
+    "vi": "Tôi đã hút bụi trong phòng bằng máy hút bụi."
+   }
+  },
+  {
+   "word": "電子レンジ",
+   "pos": "noun",
+   "kana": "でんしレンジ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🍲",
+   "gl": {
+    "en": "microwave oven",
+    "vi": "lò vi sóng"
+   },
+   "ex": {
+    "ja": "電子レンジでご飯を温めました。",
+    "en": "I heated the rice in the microwave.",
+    "vi": "Tôi đã hâm cơm bằng lò vi sóng."
+   }
+  },
+  {
+   "word": "炊飯器",
+   "pos": "noun",
+   "kana": "すいはんき",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🍚",
+   "gl": {
+    "en": "rice cooker",
+    "vi": "nồi cơm điện"
+   },
+   "ex": {
+    "ja": "炊飯器のご飯がもう炊けました。",
+    "en": "The rice in the rice cooker is ready.",
+    "vi": "Cơm trong nồi cơm điện đã chín rồi."
+   }
+  },
+  {
+   "word": "まな板",
+   "pos": "noun",
+   "kana": "まないた",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🔪",
+   "gl": {
+    "en": "cutting board",
+    "vi": "thớt"
+   },
+   "ex": {
+    "ja": "まな板の上で野菜を切ります。",
+    "en": "I cut vegetables on the cutting board.",
+    "vi": "Tôi cắt rau trên thớt."
+   }
+  },
+  {
+   "word": "醤油",
+   "pos": "noun",
+   "kana": "しょうゆ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🍶",
+   "gl": {
+    "en": "soy sauce",
+    "vi": "nước tương"
+   },
+   "ex": {
+    "ja": "魚に少し醤油をかけて食べました。",
+    "en": "I ate the fish with a little soy sauce.",
+    "vi": "Tôi ăn cá với một chút nước tương."
+   }
+  },
+  {
+   "word": "味噌",
+   "pos": "noun",
+   "kana": "みそ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🥣",
+   "gl": {
+    "en": "miso paste",
+    "vi": "tương miso"
+   },
+   "ex": {
+    "ja": "味噌で温かい汁を作りました。",
+    "en": "I made warm soup with miso.",
+    "vi": "Tôi đã nấu món súp nóng bằng miso."
+   }
+  },
+  {
+   "word": "浴室",
+   "pos": "noun",
+   "kana": "よくしつ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🛁",
+   "gl": {
+    "en": "bathroom",
+    "vi": "phòng tắm"
+   },
+   "ex": {
+    "ja": "浴室の鏡が湯気で曇っています。",
+    "en": "The bathroom mirror is fogged with steam.",
+    "vi": "Gương phòng tắm bị mờ vì hơi nước."
+   }
+  },
+  {
+   "word": "レシート",
+   "pos": "noun",
+   "kana": "レシート",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🧾",
+   "gl": {
+    "en": "receipt",
+    "vi": "biên lai"
+   },
+   "ex": {
+    "ja": "レシートを財布に入れておきます。",
+    "en": "I keep the receipt in my wallet.",
+    "vi": "Tôi để biên lai trong ví."
+   }
+  },
+  {
+   "word": "お釣り",
+   "pos": "noun",
+   "kana": "おつり",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🪙",
+   "gl": {
+    "en": "change from a payment",
+    "vi": "tiền thối lại"
+   },
+   "ex": {
+    "ja": "お釣りを確認してから店を出ました。",
+    "en": "I checked my change before leaving the store.",
+    "vi": "Tôi kiểm tra tiền thối rồi mới rời cửa hàng."
+   }
+  },
+  {
+   "word": "商品",
+   "pos": "noun",
+   "kana": "しょうひん",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🛍️",
+   "gl": {
+    "en": "product; goods",
+    "vi": "sản phẩm, hàng hóa"
+   },
+   "ex": {
+    "ja": "この商品は来週から安くなります。",
+    "en": "This product will be cheaper from next week.",
+    "vi": "Sản phẩm này sẽ rẻ hơn từ tuần sau."
+   }
+  },
+  {
+   "word": "在庫",
+   "pos": "noun",
+   "kana": "ざいこ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "📦",
+   "gl": {
+    "en": "stock; inventory",
+    "vi": "hàng tồn kho"
+   },
+   "ex": {
+    "ja": "在庫が少ないので早めに注文します。",
+    "en": "Stock is low, so I will order early.",
+    "vi": "Hàng tồn kho ít nên tôi sẽ đặt sớm."
+   }
+  },
+  {
+   "word": "試着",
+   "pos": "noun",
+   "kana": "しちゃく",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "👕",
+   "gl": {
+    "en": "trying on clothes",
+    "vi": "mặc thử"
+   },
+   "ex": {
+    "ja": "試着してから服のサイズを決めました。",
+    "en": "I decided the clothing size after trying it on.",
+    "vi": "Tôi mặc thử rồi mới quyết định cỡ quần áo."
+   }
+  },
+  {
+   "word": "返品",
+   "pos": "noun",
+   "kana": "へんぴん",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "↩️",
+   "gl": {
+    "en": "return of goods",
+    "vi": "trả lại hàng"
+   },
+   "ex": {
+    "ja": "サイズが合わず、靴を返品しました。",
+    "en": "The size did not fit, so I returned the shoes.",
+    "vi": "Cỡ không vừa nên tôi đã trả lại đôi giày."
+   }
+  },
+  {
+   "word": "商店街",
+   "pos": "noun",
+   "kana": "しょうてんがい",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🏬",
+   "gl": {
+    "en": "shopping street",
+    "vi": "phố mua sắm"
+   },
+   "ex": {
+    "ja": "商店街には小さな店がたくさんあります。",
+    "en": "There are many small shops in the shopping street.",
+    "vi": "Ở phố mua sắm có nhiều cửa hàng nhỏ."
+   }
+  },
+  {
+   "word": "敷金",
+   "pos": "noun",
+   "kana": "しききん",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "💴",
+   "gl": {
+    "en": "security deposit",
+    "vi": "tiền đặt cọc nhà"
+   },
+   "ex": {
+    "ja": "引っ越しの前に敷金を払いました。",
+    "en": "I paid the security deposit before moving.",
+    "vi": "Tôi đã trả tiền đặt cọc trước khi chuyển nhà."
+   }
+  },
+  {
+   "word": "契約",
+   "pos": "noun",
+   "kana": "けいやく",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "📄",
+   "gl": {
+    "en": "contract",
+    "vi": "hợp đồng"
+   },
+   "ex": {
+    "ja": "部屋の契約書に名前を書きました。",
+    "en": "I wrote my name on the room contract.",
+    "vi": "Tôi đã viết tên vào hợp đồng thuê phòng."
+   }
+  },
+  {
+   "word": "暖房",
+   "pos": "noun",
+   "kana": "だんぼう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🔥",
+   "gl": {
+    "en": "heating",
+    "vi": "hệ thống sưởi"
+   },
+   "ex": {
+    "ja": "寒いので暖房をつけて寝ました。",
+    "en": "It was cold, so I slept with the heating on.",
+    "vi": "Trời lạnh nên tôi bật sưởi rồi đi ngủ."
+   }
+  },
+  {
+   "word": "分別",
+   "pos": "noun",
+   "kana": "ぶんべつ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "♻️",
+   "gl": {
+    "en": "sorting waste",
+    "vi": "phân loại rác"
+   },
+   "ex": {
+    "ja": "ゴミは種類ごとに分別してください。",
+    "en": "Please sort the garbage by type.",
+    "vi": "Hãy phân loại rác theo từng loại."
+   }
+  },
+  {
+   "word": "証明書",
+   "pos": "noun",
+   "kana": "しょうめいしょ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "📄",
+   "gl": {
+    "en": "certificate",
+    "vi": "giấy chứng nhận"
+   },
+   "ex": {
+    "ja": "受付で証明書を見せてください。",
+    "en": "Please show your certificate at the reception desk.",
+    "vi": "Hãy xuất trình giấy chứng nhận ở quầy tiếp tân."
+   }
+  },
+  {
+   "word": "改札",
+   "pos": "noun",
+   "kana": "かいさつ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🚉",
+   "gl": {
+    "en": "ticket gate",
+    "vi": "cổng soát vé"
+   },
+   "ex": {
+    "ja": "改札を出るとすぐ店があります。",
+    "en": "There is a shop right after the ticket gate.",
+    "vi": "Ra khỏi cổng soát vé là có cửa hàng ngay."
+   }
+  },
+  {
+   "word": "時刻表",
+   "pos": "noun",
+   "kana": "じこくひょう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🕐",
+   "gl": {
+    "en": "timetable",
+    "vi": "bảng giờ tàu xe"
+   },
+   "ex": {
+    "ja": "時刻表を見て次の電車を待ちます。",
+    "en": "I check the timetable and wait for the next train.",
+    "vi": "Tôi xem bảng giờ rồi chờ chuyến tàu tiếp theo."
+   }
+  },
+  {
+   "word": "遅延",
+   "pos": "noun",
+   "kana": "ちえん",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🚃",
+   "gl": {
+    "en": "delay",
+    "vi": "sự chậm trễ"
+   },
+   "ex": {
+    "ja": "電車の遅延で会社に遅れました。",
+    "en": "I was late for work because of a train delay.",
+    "vi": "Tôi đi làm muộn vì tàu bị trễ."
+   }
+  },
+  {
+   "word": "指定席",
+   "pos": "noun",
+   "kana": "していせき",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "💺",
+   "gl": {
+    "en": "reserved seat",
+    "vi": "ghế đặt trước"
+   },
+   "ex": {
+    "ja": "指定席の切符を早めに買いました。",
+    "en": "I bought a reserved-seat ticket early.",
+    "vi": "Tôi đã mua vé ghế đặt trước từ sớm."
+   }
+  },
+  {
+   "word": "横断歩道",
+   "pos": "noun",
+   "kana": "おうだんほどう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🚶",
+   "gl": {
+    "en": "crosswalk",
+    "vi": "vạch qua đường"
+   },
+   "ex": {
+    "ja": "横断歩道を渡るときは左右を見ます。",
+    "en": "I look both ways when crossing at a crosswalk.",
+    "vi": "Khi qua vạch qua đường, tôi nhìn hai bên."
+   }
+  },
+  {
+   "word": "干す",
+   "pos": "verb",
+   "kana": "ほす",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "👕",
+   "gl": {
+    "en": "to hang out to dry",
+    "vi": "phơi"
+   },
+   "ex": {
+    "ja": "洗濯物を外に干して出かけました。",
+    "en": "I hung the laundry outside and went out.",
+    "vi": "Tôi phơi đồ giặt bên ngoài rồi ra ngoài."
+   }
+  },
+  {
+   "word": "拭く",
+   "pos": "verb",
+   "kana": "ふく",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🧽",
+   "gl": {
+    "en": "to wipe",
+    "vi": "lau"
+   },
+   "ex": {
+    "ja": "食事の前にテーブルを拭きました。",
+    "en": "I wiped the table before the meal.",
+    "vi": "Tôi đã lau bàn trước bữa ăn."
+   }
+  },
+  {
+   "word": "しまう",
+   "pos": "verb",
+   "kana": "しまう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🗄️",
+   "gl": {
+    "en": "to put away",
+    "vi": "cất đi"
+   },
+   "ex": {
+    "ja": "使った道具は元の場所にしまいます。",
+    "en": "I put the tools I used back in their place.",
+    "vi": "Tôi cất dụng cụ đã dùng về chỗ cũ."
+   }
+  },
+  {
+   "word": "壊れる",
+   "pos": "verb",
+   "kana": "こわれる",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "💥",
+   "gl": {
+    "en": "to break; stop working",
+    "vi": "bị hỏng"
+   },
+   "ex": {
+    "ja": "古い時計が昨日壊れてしまいました。",
+    "en": "The old clock broke yesterday.",
+    "vi": "Chiếc đồng hồ cũ đã bị hỏng hôm qua."
+   }
+  },
+  {
+   "word": "汚れる",
+   "pos": "verb",
+   "kana": "よごれる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to get dirty",
+    "vi": "bị bẩn"
+   },
+   "ex": {
+    "ja": "雨で靴が汚れてしまいました。",
+    "en": "My shoes got dirty in the rain.",
+    "vi": "Giày của tôi bị bẩn vì mưa."
+   }
+  },
+  {
+   "word": "蒸す",
+   "pos": "verb",
+   "kana": "むす",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "♨️",
+   "gl": {
+    "en": "to steam",
+    "vi": "hấp"
+   },
+   "ex": {
+    "ja": "野菜を蒸すと甘くなります。",
+    "en": "Vegetables become sweet when steamed.",
+    "vi": "Rau hấp lên sẽ ngọt hơn."
+   }
+  },
+  {
+   "word": "切る",
+   "pos": "verb",
+   "kana": "きる",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🔪",
+   "gl": {
+    "en": "to cut",
+    "vi": "cắt"
+   },
+   "ex": {
+    "ja": "包丁で玉ねぎを細く切ります。",
+    "en": "I cut the onion thinly with a knife.",
+    "vi": "Tôi dùng dao cắt hành tây thành sợi nhỏ."
+   }
+  },
+  {
+   "word": "味わう",
+   "pos": "verb",
+   "kana": "あじわう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "😋",
+   "gl": {
+    "en": "to taste; savor",
+    "vi": "thưởng thức vị"
+   },
+   "ex": {
+    "ja": "新しい料理をゆっくり味わいました。",
+    "en": "I slowly savored the new dish.",
+    "vi": "Tôi từ từ thưởng thức món ăn mới."
+   }
+  },
+  {
+   "word": "支払う",
+   "pos": "verb",
+   "kana": "しはらう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "💳",
+   "gl": {
+    "en": "to pay",
+    "vi": "thanh toán"
+   },
+   "ex": {
+    "ja": "家賃は月末までに支払います。",
+    "en": "I pay the rent by the end of the month.",
+    "vi": "Tôi thanh toán tiền nhà trước cuối tháng."
+   }
+  },
+  {
+   "word": "探す",
+   "pos": "verb",
+   "kana": "さがす",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🔍",
+   "gl": {
+    "en": "to look for",
+    "vi": "tìm kiếm"
+   },
+   "ex": {
+    "ja": "売り場で安い鞄を探しています。",
+    "en": "I am looking for a cheap bag in the store.",
+    "vi": "Tôi đang tìm chiếc túi rẻ trong cửa hàng."
+   }
+  },
+  {
+   "word": "乗り遅れる",
+   "pos": "verb",
+   "kana": "のりおくれる",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🚃",
+   "gl": {
+    "en": "to miss a train",
+    "vi": "lỡ chuyến tàu"
+   },
+   "ex": {
+    "ja": "寝坊して電車に乗り遅れました。",
+    "en": "I overslept and missed the train.",
+    "vi": "Tôi ngủ quên nên lỡ chuyến tàu."
+   }
+  },
+  {
+   "word": "間に合う",
+   "pos": "verb",
+   "kana": "まにあう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "⏰",
+   "gl": {
+    "en": "to be in time",
+    "vi": "kịp giờ"
+   },
+   "ex": {
+    "ja": "走れば次のバスに間に合います。",
+    "en": "If we run, we will catch the next bus.",
+    "vi": "Nếu chạy thì sẽ kịp chuyến xe buýt tiếp theo."
+   }
+  },
+  {
+   "word": "不便",
+   "pos": "adj",
+   "kana": "ふべん",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "inconvenient",
+    "vi": "bất tiện"
+   },
+   "ex": {
+    "ja": "この町は店が少なくて不便です。",
+    "en": "This town is inconvenient because it has few shops.",
+    "vi": "Thị trấn này bất tiện vì ít cửa hàng."
+   }
+  },
+  {
+   "word": "新鮮",
+   "pos": "adj",
+   "kana": "しんせん",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🐟",
+   "gl": {
+    "en": "fresh",
+    "vi": "tươi"
+   },
+   "ex": {
+    "ja": "新鮮な魚を市場で買いました。",
+    "en": "I bought fresh fish at the market.",
+    "vi": "Tôi đã mua cá tươi ở chợ."
+   }
+  },
+  {
+   "word": "濃い",
+   "pos": "adj",
+   "kana": "こい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "strong; thick in flavor",
+    "vi": "đậm"
+   },
+   "ex": {
+    "ja": "このスープは味が濃いです。",
+    "en": "This soup has a strong flavor.",
+    "vi": "Món súp này có vị đậm."
+   }
+  },
+  {
+   "word": "酸っぱい",
+   "pos": "adj",
+   "kana": "すっぱい",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🍋",
+   "gl": {
+    "en": "sour",
+    "vi": "chua"
+   },
+   "ex": {
+    "ja": "このみかんは少し酸っぱいです。",
+    "en": "This mandarin orange is a little sour.",
+    "vi": "Quả quýt này hơi chua."
+   }
+  },
+  {
+   "word": "広い",
+   "pos": "adj",
+   "kana": "ひろい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "spacious; wide",
+    "vi": "rộng"
+   },
+   "ex": {
+    "ja": "新しい部屋は前より広いです。",
+    "en": "The new room is more spacious than the old one.",
+    "vi": "Căn phòng mới rộng hơn phòng cũ."
+   }
+  },
+  {
+   "word": "暖かい",
+   "pos": "adj",
+   "kana": "あたたかい",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "☀️",
+   "gl": {
+    "en": "warm",
+    "vi": "ấm áp"
+   },
+   "ex": {
+    "ja": "今日は暖かいので窓を開けました。",
+    "en": "It is warm today, so I opened the window.",
+    "vi": "Hôm nay trời ấm nên tôi mở cửa sổ."
+   }
+  },
+  {
+   "word": "涼しい",
+   "pos": "adj",
+   "kana": "すずしい",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🍃",
+   "gl": {
+    "en": "cool",
+    "vi": "mát mẻ"
+   },
+   "ex": {
+    "ja": "夕方になると風が涼しくなります。",
+    "en": "The wind becomes cool in the evening.",
+    "vi": "Đến chiều gió trở nên mát mẻ."
+   }
+  },
+  {
+   "word": "蒸し暑い",
+   "pos": "adj",
+   "kana": "むしあつい",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🥵",
+   "gl": {
+    "en": "hot and humid",
+    "vi": "oi bức"
+   },
+   "ex": {
+    "ja": "蒸し暑い日は冷たい水が欲しくなります。",
+    "en": "On hot and humid days, I want cold water.",
+    "vi": "Vào ngày oi bức, tôi muốn uống nước lạnh."
+   }
+  },
+  {
+   "word": "たいてい",
+   "pos": "adv",
+   "kana": "たいてい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "usually; mostly",
+    "vi": "thường, hầu hết"
+   },
+   "ex": {
+    "ja": "朝ご飯はたいてい家で食べます。",
+    "en": "I usually eat breakfast at home.",
+    "vi": "Tôi thường ăn sáng ở nhà."
+   }
+  },
+  {
+   "word": "きちんと",
+   "pos": "adv",
+   "kana": "きちんと",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "properly; neatly",
+    "vi": "cẩn thận, gọn gàng"
+   },
+   "ex": {
+    "ja": "部屋をきちんと片付けてから出かけます。",
+    "en": "I tidy the room properly before going out.",
+    "vi": "Tôi dọn phòng gọn gàng rồi mới ra ngoài."
+   }
+  },
+  {
+   "word": "だんだん",
+   "pos": "adv",
+   "kana": "だんだん",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "gradually",
+    "vi": "dần dần"
+   },
+   "ex": {
+    "ja": "日がだんだん長くなってきました。",
+    "en": "The days are gradually getting longer.",
+    "vi": "Ngày đang dần dài ra."
+   }
+  },
+  {
+   "word": "もうすぐ",
+   "pos": "adv",
+   "kana": "もうすぐ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "soon; almost",
+    "vi": "sắp, chẳng mấy chốc"
+   },
+   "ex": {
+    "ja": "もうすぐ駅に着くので準備します。",
+    "en": "We will arrive at the station soon, so I will get ready.",
+    "vi": "Sắp đến ga nên tôi chuẩn bị."
+   }
+  },
+  {
+   "word": "ぜひ",
+   "pos": "adv",
+   "kana": "ぜひ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "by all means",
+    "vi": "nhất định"
+   },
+   "ex": {
+    "ja": "ぜひ新しい店に行ってみてください。",
+    "en": "Please do try going to the new shop.",
+    "vi": "Nhất định hãy thử đến cửa hàng mới nhé."
+   }
+  },
+  {
+   "word": "会議",
+   "pos": "noun",
+   "kana": "かいぎ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "💼",
+   "gl": {
+    "en": "meeting",
+    "vi": "cuộc họp"
+   },
+   "ex": {
+    "ja": "会議は午後三時から始まります。",
+    "en": "The meeting starts at three in the afternoon.",
+    "vi": "Cuộc họp bắt đầu lúc ba giờ chiều."
+   }
+  },
+  {
+   "word": "残業",
+   "pos": "noun",
+   "kana": "ざんぎょう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🌙",
+   "gl": {
+    "en": "overtime work",
+    "vi": "làm thêm giờ"
+   },
+   "ex": {
+    "ja": "今日は残業があって帰りが遅くなります。",
+    "en": "I have overtime today, so I will get home late.",
+    "vi": "Hôm nay tôi làm thêm giờ nên về nhà muộn."
+   }
+  },
+  {
+   "word": "有給",
+   "pos": "noun",
+   "kana": "ゆうきゅう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🏖️",
+   "gl": {
+    "en": "paid leave",
+    "vi": "nghỉ phép có lương"
+   },
+   "ex": {
+    "ja": "来週、有給を取って旅行に行きます。",
+    "en": "I will take paid leave and travel next week.",
+    "vi": "Tuần sau tôi nghỉ phép có lương để đi du lịch."
+   }
+  },
+  {
+   "word": "面接",
+   "pos": "noun",
+   "kana": "めんせつ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🤝",
+   "gl": {
+    "en": "interview",
+    "vi": "phỏng vấn"
+   },
+   "ex": {
+    "ja": "面接の前に会社のことを調べました。",
+    "en": "I researched the company before the interview.",
+    "vi": "Tôi đã tìm hiểu về công ty trước buổi phỏng vấn."
+   }
+  },
+  {
+   "word": "履歴書",
+   "pos": "noun",
+   "kana": "りれきしょ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "📄",
+   "gl": {
+    "en": "resume",
+    "vi": "sơ yếu lý lịch"
+   },
+   "ex": {
+    "ja": "履歴書に今までの仕事を書きました。",
+    "en": "I wrote my past jobs on my resume.",
+    "vi": "Tôi đã viết các công việc trước đây vào sơ yếu lý lịch."
+   }
+  },
+  {
+   "word": "転職",
+   "pos": "noun",
+   "kana": "てんしょく",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "changing jobs",
+    "vi": "chuyển việc"
+   },
+   "ex": {
+    "ja": "転職してから通勤が楽になりました。",
+    "en": "Commuting became easier after I changed jobs.",
+    "vi": "Sau khi chuyển việc, việc đi làm trở nên dễ dàng hơn."
+   }
+  },
+  {
+   "word": "業務",
+   "pos": "noun",
+   "kana": "ぎょうむ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "work duties",
+    "vi": "nghiệp vụ, công việc"
+   },
+   "ex": {
+    "ja": "新しい業務に少しずつ慣れてきました。",
+    "en": "I have gradually gotten used to the new duties.",
+    "vi": "Tôi dần quen với công việc mới."
+   }
+  },
+  {
+   "word": "成果",
+   "pos": "noun",
+   "kana": "せいか",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "result; achievement",
+    "vi": "thành quả"
+   },
+   "ex": {
+    "ja": "練習の成果が試合で出ました。",
+    "en": "The results of practice showed in the match.",
+    "vi": "Thành quả luyện tập đã thể hiện trong trận đấu."
+   }
+  },
+  {
+   "word": "講義",
+   "pos": "noun",
+   "kana": "こうぎ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🎓",
+   "gl": {
+    "en": "lecture",
+    "vi": "bài giảng"
+   },
+   "ex": {
+    "ja": "先生の講義は分かりやすかったです。",
+    "en": "The teacher's lecture was easy to understand.",
+    "vi": "Bài giảng của giáo viên rất dễ hiểu."
+   }
+  },
+  {
+   "word": "復習",
+   "pos": "noun",
+   "kana": "ふくしゅう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "📚",
+   "gl": {
+    "en": "review; revision",
+    "vi": "ôn tập"
+   },
+   "ex": {
+    "ja": "寝る前に今日の授業を復習します。",
+    "en": "I review today's lesson before going to bed.",
+    "vi": "Trước khi ngủ tôi ôn lại bài học hôm nay."
+   }
+  },
+  {
+   "word": "参考書",
+   "pos": "noun",
+   "kana": "さんこうしょ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "📖",
+   "gl": {
+    "en": "reference book",
+    "vi": "sách tham khảo"
+   },
+   "ex": {
+    "ja": "参考書を見ながら問題を解きました。",
+    "en": "I solved the problems while looking at a reference book.",
+    "vi": "Tôi giải bài tập trong khi xem sách tham khảo."
+   }
+  },
+  {
+   "word": "入学",
+   "pos": "noun",
+   "kana": "にゅうがく",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🏫",
+   "gl": {
+    "en": "entering a school",
+    "vi": "nhập học"
+   },
+   "ex": {
+    "ja": "妹は来年、大学に入学します。",
+    "en": "My younger sister will enter university next year.",
+    "vi": "Em gái tôi sẽ vào đại học năm sau."
+   }
+  },
+  {
+   "word": "出席",
+   "pos": "noun",
+   "kana": "しゅっせき",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "attendance",
+    "vi": "có mặt, tham dự"
+   },
+   "ex": {
+    "ja": "会議への出席をメールで知らせました。",
+    "en": "I informed them of my attendance at the meeting by email.",
+    "vi": "Tôi đã thông báo việc tham dự cuộc họp qua email."
+   }
+  },
+  {
+   "word": "目標",
+   "pos": "noun",
+   "kana": "もくひょう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🎯",
+   "gl": {
+    "en": "goal; target",
+    "vi": "mục tiêu"
+   },
+   "ex": {
+    "ja": "今年の目標は毎日運動することです。",
+    "en": "My goal this year is to exercise every day.",
+    "vi": "Mục tiêu năm nay của tôi là tập thể dục mỗi ngày."
+   }
+  },
+  {
+   "word": "解決",
+   "pos": "noun",
+   "kana": "かいけつ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "solution",
+    "vi": "giải quyết"
+   },
+   "ex": {
+    "ja": "問題の解決には時間がかかります。",
+    "en": "Solving the problem will take time.",
+    "vi": "Việc giải quyết vấn đề sẽ mất thời gian."
+   }
+  },
+  {
+   "word": "反対",
+   "pos": "noun",
+   "kana": "はんたい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "opposition; opposite",
+    "vi": "phản đối"
+   },
+   "ex": {
+    "ja": "私はその意見に反対です。",
+    "en": "I am opposed to that opinion.",
+    "vi": "Tôi phản đối ý kiến đó."
+   }
+  },
+  {
+   "word": "理由",
+   "pos": "noun",
+   "kana": "りゆう",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "reason",
+    "vi": "lý do"
+   },
+   "ex": {
+    "ja": "遅れた理由を先生に説明しました。",
+    "en": "I explained the reason for being late to the teacher.",
+    "vi": "Tôi đã giải thích lý do đi muộn với giáo viên."
+   }
+  },
+  {
+   "word": "興味",
+   "pos": "noun",
+   "kana": "きょうみ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "interest",
+    "vi": "hứng thú, quan tâm"
+   },
+   "ex": {
+    "ja": "歴史に興味を持って本を読みました。",
+    "en": "I became interested in history and read a book.",
+    "vi": "Tôi có hứng thú với lịch sử nên đã đọc sách."
+   }
+  },
+  {
+   "word": "表情",
+   "pos": "noun",
+   "kana": "ひょうじょう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🙂",
+   "gl": {
+    "en": "facial expression",
+    "vi": "biểu cảm"
+   },
+   "ex": {
+    "ja": "彼女の表情から気持ちが分かりました。",
+    "en": "I could tell her feelings from her facial expression.",
+    "vi": "Tôi hiểu cảm xúc của cô ấy qua biểu cảm."
+   }
+  },
+  {
+   "word": "悲しみ",
+   "pos": "noun",
+   "kana": "かなしみ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "😢",
+   "gl": {
+    "en": "sadness",
+    "vi": "nỗi buồn"
+   },
+   "ex": {
+    "ja": "友達との別れに悲しみを感じました。",
+    "en": "I felt sadness at parting with my friend.",
+    "vi": "Tôi cảm thấy buồn khi chia tay bạn."
+   }
+  },
+  {
+   "word": "心配",
+   "pos": "noun",
+   "kana": "しんぱい",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "😟",
+   "gl": {
+    "en": "worry; concern",
+    "vi": "lo lắng"
+   },
+   "ex": {
+    "ja": "試験の結果が心配で眠れませんでした。",
+    "en": "I was so worried about the exam result that I could not sleep.",
+    "vi": "Tôi lo lắng về kết quả kỳ thi đến mức không ngủ được."
+   }
+  },
+  {
+   "word": "安心",
+   "pos": "noun",
+   "kana": "あんしん",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "😌",
+   "gl": {
+    "en": "relief; peace of mind",
+    "vi": "yên tâm"
+   },
+   "ex": {
+    "ja": "無事だと聞いて安心しました。",
+    "en": "I felt relieved to hear everyone was safe.",
+    "vi": "Nghe tin mọi người an toàn, tôi yên tâm."
+   }
+  },
+  {
+   "word": "祭り",
+   "pos": "noun",
+   "kana": "まつり",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🏮",
+   "gl": {
+    "en": "festival",
+    "vi": "lễ hội"
+   },
+   "ex": {
+    "ja": "夏祭りでは屋台の食べ物を楽しみました。",
+    "en": "At the summer festival, I enjoyed food from the stalls.",
+    "vi": "Tại lễ hội mùa hè, tôi thưởng thức đồ ăn ở các quầy hàng."
+   }
+  },
+  {
+   "word": "記念日",
+   "pos": "noun",
+   "kana": "きねんび",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🎂",
+   "gl": {
+    "en": "anniversary",
+    "vi": "ngày kỷ niệm"
+   },
+   "ex": {
+    "ja": "結婚記念日に花を贈りました。",
+    "en": "I gave flowers on our wedding anniversary.",
+    "vi": "Tôi tặng hoa vào ngày kỷ niệm kết hôn."
+   }
+  },
+  {
+   "word": "信頼",
+   "pos": "noun",
+   "kana": "しんらい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "trust",
+    "vi": "lòng tin, tin tưởng"
+   },
+   "ex": {
+    "ja": "長い付き合いから信頼が生まれました。",
+    "en": "Trust grew from our long relationship.",
+    "vi": "Lòng tin nảy sinh từ mối quan hệ lâu dài."
+   }
+  },
+  {
+   "word": "引き受ける",
+   "pos": "verb",
+   "kana": "ひきうける",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to take on; accept",
+    "vi": "đảm nhận"
+   },
+   "ex": {
+    "ja": "難しい仕事を引き受けることにしました。",
+    "en": "I decided to take on the difficult job.",
+    "vi": "Tôi quyết định đảm nhận công việc khó."
+   }
+  },
+  {
+   "word": "提出する",
+   "pos": "verb",
+   "kana": "ていしゅつする",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "📤",
+   "gl": {
+    "en": "to submit",
+    "vi": "nộp"
+   },
+   "ex": {
+    "ja": "レポートを金曜日に提出する予定です。",
+    "en": "I plan to submit the report on Friday.",
+    "vi": "Tôi dự định nộp báo cáo vào thứ Sáu."
+   }
+  },
+  {
+   "word": "報告する",
+   "pos": "verb",
+   "kana": "ほうこくする",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to report",
+    "vi": "báo cáo"
+   },
+   "ex": {
+    "ja": "結果を上司に報告することになりました。",
+    "en": "I ended up having to report the results to my boss.",
+    "vi": "Tôi phải báo cáo kết quả với cấp trên."
+   }
+  },
+  {
+   "word": "相談する",
+   "pos": "verb",
+   "kana": "そうだんする",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to consult",
+    "vi": "trao đổi, bàn bạc"
+   },
+   "ex": {
+    "ja": "進路について先生に相談することにしました。",
+    "en": "I decided to consult my teacher about my future path.",
+    "vi": "Tôi quyết định trao đổi với giáo viên về hướng đi tương lai."
+   }
+  },
+  {
+   "word": "確認する",
+   "pos": "verb",
+   "kana": "かくにんする",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "✔️",
+   "gl": {
+    "en": "to check; confirm",
+    "vi": "xác nhận"
+   },
+   "ex": {
+    "ja": "出かける前に予定を確認することにしています。",
+    "en": "I make a point of checking my schedule before going out.",
+    "vi": "Tôi luôn xác nhận lịch trình trước khi ra ngoài."
+   }
+  },
+  {
+   "word": "検討する",
+   "pos": "verb",
+   "kana": "けんとうする",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to consider; examine",
+    "vi": "xem xét, cân nhắc"
+   },
+   "ex": {
+    "ja": "新しい計画を来週検討する予定です。",
+    "en": "We plan to consider the new plan next week.",
+    "vi": "Chúng tôi dự định xem xét kế hoạch mới vào tuần sau."
+   }
+  },
+  {
+   "word": "決める",
+   "pos": "verb",
+   "kana": "きめる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to decide",
+    "vi": "quyết định"
+   },
+   "ex": {
+    "ja": "会議で来月の予定を決めました。",
+    "en": "We decided next month's schedule at the meeting.",
+    "vi": "Chúng tôi đã quyết định lịch tháng sau trong cuộc họp."
+   }
+  },
+  {
+   "word": "発表する",
+   "pos": "verb",
+   "kana": "はっぴょうする",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🎤",
+   "gl": {
+    "en": "to present; announce",
+    "vi": "trình bày, phát biểu"
+   },
+   "ex": {
+    "ja": "授業で調べたことを発表する予定です。",
+    "en": "I plan to present what I researched in class.",
+    "vi": "Tôi dự định trình bày nội dung đã tìm hiểu trong giờ học."
+   }
+  },
+  {
+   "word": "合格する",
+   "pos": "verb",
+   "kana": "ごうかくする",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🎉",
+   "gl": {
+    "en": "to pass an exam",
+    "vi": "đỗ, đậu"
+   },
+   "ex": {
+    "ja": "頑張って試験に合格することができました。",
+    "en": "I worked hard and was able to pass the exam.",
+    "vi": "Tôi đã cố gắng và đỗ kỳ thi."
+   }
+  },
+  {
+   "word": "悩む",
+   "pos": "verb",
+   "kana": "なやむ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "😔",
+   "gl": {
+    "en": "to worry; be troubled",
+    "vi": "trăn trở, lo nghĩ"
+   },
+   "ex": {
+    "ja": "将来のことで悩んでいます。",
+    "en": "I am worried about my future.",
+    "vi": "Tôi đang trăn trở về tương lai."
+   }
+  },
+  {
+   "word": "喜ぶ",
+   "pos": "verb",
+   "kana": "よろこぶ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "😊",
+   "gl": {
+    "en": "to be pleased",
+    "vi": "vui mừng"
+   },
+   "ex": {
+    "ja": "合格の知らせに家族が喜びました。",
+    "en": "My family was pleased by the news that I passed.",
+    "vi": "Gia đình vui mừng trước tin tôi đỗ."
+   }
+  },
+  {
+   "word": "付き合う",
+   "pos": "verb",
+   "kana": "つきあう",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "💑",
+   "gl": {
+    "en": "to date; associate with",
+    "vi": "hẹn hò, giao du"
+   },
+   "ex": {
+    "ja": "彼女とは大学時代から付き合っています。",
+    "en": "I have been dating her since university.",
+    "vi": "Tôi hẹn hò với cô ấy từ thời đại học."
+   }
+  },
+  {
+   "word": "必要",
+   "pos": "adj",
+   "kana": "ひつよう",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "necessary",
+    "vi": "cần thiết"
+   },
+   "ex": {
+    "ja": "この仕事には経験が必要です。",
+    "en": "Experience is necessary for this job.",
+    "vi": "Công việc này cần có kinh nghiệm."
+   }
+  },
+  {
+   "word": "大切",
+   "pos": "adj",
+   "kana": "たいせつ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "important; precious",
+    "vi": "quan trọng, quý giá"
+   },
+   "ex": {
+    "ja": "家族との時間を大切にしています。",
+    "en": "I value time with my family.",
+    "vi": "Tôi trân trọng thời gian bên gia đình."
+   }
+  },
+  {
+   "word": "重要",
+   "pos": "adj",
+   "kana": "じゅうよう",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "important",
+    "vi": "quan trọng"
+   },
+   "ex": {
+    "ja": "健康のために睡眠は重要です。",
+    "en": "Sleep is important for health.",
+    "vi": "Giấc ngủ quan trọng đối với sức khỏe."
+   }
+  },
+  {
+   "word": "真面目",
+   "pos": "adj",
+   "kana": "まじめ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "serious; diligent",
+    "vi": "nghiêm túc, chăm chỉ"
+   },
+   "ex": {
+    "ja": "彼は真面目に毎日勉強しています。",
+    "en": "He studies seriously every day.",
+    "vi": "Anh ấy học tập nghiêm túc mỗi ngày."
+   }
+  },
+  {
+   "word": "優しい",
+   "pos": "adj",
+   "kana": "やさしい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "kind; gentle",
+    "vi": "tốt bụng, hiền lành"
+   },
+   "ex": {
+    "ja": "優しい先生が困ったときに助けてくれました。",
+    "en": "A kind teacher helped me when I was in trouble.",
+    "vi": "Giáo viên tốt bụng đã giúp tôi khi gặp khó khăn."
+   }
+  },
+  {
+   "word": "もったいない",
+   "pos": "adj",
+   "kana": "もったいない",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "wasteful; a shame to waste",
+    "vi": "lãng phí, đáng tiếc"
+   },
+   "ex": {
+    "ja": "食べ物を捨てるのはもったいないです。",
+    "en": "It is wasteful to throw away food.",
+    "vi": "Vứt bỏ thức ăn thật lãng phí."
+   }
+  },
+  {
+   "word": "うらやましい",
+   "pos": "adj",
+   "kana": "うらやましい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "envious",
+    "vi": "ghen tị"
+   },
+   "ex": {
+    "ja": "旅行に行ける友達がうらやましいです。",
+    "en": "I envy my friend who gets to travel.",
+    "vi": "Tôi ghen tị với người bạn được đi du lịch."
+   }
+  },
+  {
+   "word": "なつかしい",
+   "pos": "adj",
+   "kana": "なつかしい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "nostalgic",
+    "vi": "hoài niệm, nhớ nhung"
+   },
+   "ex": {
+    "ja": "子供の頃の写真を見て、なつかしくなりました。",
+    "en": "Looking at photos from my childhood made me nostalgic.",
+    "vi": "Xem ảnh thời thơ ấu, tôi thấy hoài niệm."
+   }
+  },
+  {
+   "word": "やはり",
+   "pos": "adv",
+   "kana": "やはり",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "as expected; after all",
+    "vi": "quả nhiên, vẫn là"
+   },
+   "ex": {
+    "ja": "やはり練習すれば上手になります。",
+    "en": "As expected, you improve if you practice.",
+    "vi": "Quả nhiên luyện tập thì sẽ giỏi lên."
+   }
+  },
+  {
+   "word": "たぶん",
+   "pos": "adv",
+   "kana": "たぶん",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "probably",
+    "vi": "có lẽ"
+   },
+   "ex": {
+    "ja": "たぶん彼は明日来ると思います。",
+    "en": "I think he will probably come tomorrow.",
+    "vi": "Tôi nghĩ có lẽ ngày mai anh ấy sẽ đến."
+   }
+  },
+  {
+   "word": "むしろ",
+   "pos": "adv",
+   "kana": "むしろ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "rather",
+    "vi": "thà, hơn là"
+   },
+   "ex": {
+    "ja": "暑い日はむしろ家で休みたいです。",
+    "en": "On hot days, I would rather rest at home.",
+    "vi": "Vào ngày nóng, tôi thà nghỉ ở nhà còn hơn."
+   }
+  },
+  {
+   "word": "とにかく",
+   "pos": "adv",
+   "kana": "とにかく",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "anyway; in any case",
+    "vi": "dù sao đi nữa"
+   },
+   "ex": {
+    "ja": "とにかく、まずやってみましょう。",
+    "en": "Anyway, let us just try it first.",
+    "vi": "Dù sao đi nữa, trước hết hãy thử làm xem."
+   }
+  },
+  {
+   "word": "逆に",
+   "pos": "adv",
+   "kana": "ぎゃくに",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "conversely; on the contrary",
+    "vi": "ngược lại"
+   },
+   "ex": {
+    "ja": "逆に、失敗から学ぶことも多いです。",
+    "en": "Conversely, there is much to learn from failure.",
+    "vi": "Ngược lại, cũng có nhiều điều học được từ thất bại."
+   }
+  },
+  {
+   "word": "集める",
+   "pos": "verb",
+   "kana": "あつめる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to gather; collect",
+    "vi": "thu thập, gom lại"
+   },
+   "ex": {
+    "ja": "友達と古い切手を集めています。",
+    "en": "I collect old stamps with my friends.",
+    "vi": "Tôi sưu tập tem cũ cùng bạn bè."
+   }
+  },
+  {
+   "word": "決まる",
+   "pos": "verb",
+   "kana": "きまる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to be decided",
+    "vi": "được quyết định"
+   },
+   "ex": {
+    "ja": "会議の日程が決まりました。",
+    "en": "The meeting schedule has been decided.",
+    "vi": "Lịch họp đã được quyết định."
+   }
+  },
+  {
+   "word": "倒れる",
+   "pos": "verb",
+   "kana": "たおれる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to fall over",
+    "vi": "đổ, ngã"
+   },
+   "ex": {
+    "ja": "木が風で倒れました。",
+    "en": "The tree fell over in the wind.",
+    "vi": "Cây đã đổ vì gió."
+   }
+  },
+  {
+   "word": "増える",
+   "pos": "verb",
+   "kana": "ふえる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to increase",
+    "vi": "tăng lên"
+   },
+   "ex": {
+    "ja": "この町では外国人が増えています。",
+    "en": "The number of foreigners is increasing in this town.",
+    "vi": "Số người nước ngoài ở thị trấn này đang tăng."
+   }
+  },
+  {
+   "word": "増やす",
+   "pos": "verb",
+   "kana": "ふやす",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to increase something",
+    "vi": "tăng thêm"
+   },
+   "ex": {
+    "ja": "毎月少しずつ貯金を増やします。",
+    "en": "I increase my savings little by little every month.",
+    "vi": "Mỗi tháng tôi tăng tiền tiết kiệm một chút."
+   }
+  },
+  {
+   "word": "続く",
+   "pos": "verb",
+   "kana": "つづく",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to continue",
+    "vi": "tiếp tục, kéo dài"
+   },
+   "ex": {
+    "ja": "雨が三日間続いています。",
+    "en": "The rain has continued for three days.",
+    "vi": "Mưa đã kéo dài ba ngày."
+   }
+  },
+  {
+   "word": "続ける",
+   "pos": "verb",
+   "kana": "つづける",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to continue something",
+    "vi": "tiếp tục làm"
+   },
+   "ex": {
+    "ja": "毎日日本語の勉強を続けます。",
+    "en": "I continue studying Japanese every day.",
+    "vi": "Tôi tiếp tục học tiếng Nhật mỗi ngày."
+   }
+  },
+  {
+   "word": "曲がる",
+   "pos": "verb",
+   "kana": "まがる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to bend; to turn",
+    "vi": "cong, rẽ"
+   },
+   "ex": {
+    "ja": "道が右に曲がっています。",
+    "en": "The road bends to the right.",
+    "vi": "Con đường cong sang phải."
+   }
+  },
+  {
+   "word": "覚える",
+   "pos": "verb",
+   "kana": "おぼえる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to memorize",
+    "vi": "ghi nhớ"
+   },
+   "ex": {
+    "ja": "新しい言葉を覚えました。",
+    "en": "I memorized new words.",
+    "vi": "Tôi đã ghi nhớ từ mới."
+   }
+  },
+  {
+   "word": "割れる",
+   "pos": "verb",
+   "kana": "われる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to crack; break",
+    "vi": "nứt, vỡ"
+   },
+   "ex": {
+    "ja": "地震で窓ガラスが割れました。",
+    "en": "The window glass broke in the earthquake.",
+    "vi": "Kính cửa sổ vỡ do động đất."
+   }
+  },
+  {
+   "word": "見つかる",
+   "pos": "verb",
+   "kana": "みつかる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to be found",
+    "vi": "được tìm thấy"
+   },
+   "ex": {
+    "ja": "無くした鍵が見つかりました。",
+    "en": "The key I had lost was found.",
+    "vi": "Chiếc chìa khóa bị mất đã được tìm thấy."
+   }
+  },
+  {
+   "word": "見つける",
+   "pos": "verb",
+   "kana": "みつける",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to find",
+    "vi": "tìm thấy"
+   },
+   "ex": {
+    "ja": "公園で小さな花を見つけました。",
+    "en": "I found a small flower in the park.",
+    "vi": "Tôi đã tìm thấy một bông hoa nhỏ trong công viên."
+   }
+  },
+  {
+   "word": "慣れる",
+   "pos": "verb",
+   "kana": "なれる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to get used to",
+    "vi": "quen với"
+   },
+   "ex": {
+    "ja": "新しい仕事に少し慣れました。",
+    "en": "I have gotten a little used to my new job.",
+    "vi": "Tôi đã hơi quen với công việc mới."
+   }
+  },
+  {
+   "word": "泳ぐ",
+   "pos": "verb",
+   "kana": "およぐ",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "🏊",
+   "gl": {
+    "en": "to swim",
+    "vi": "bơi"
+   },
+   "ex": {
+    "ja": "夏休みに海で泳ぎたいです。",
+    "en": "I want to swim in the sea during summer vacation.",
+    "vi": "Tôi muốn bơi ở biển vào kỳ nghỉ hè."
+   }
+  },
+  {
+   "word": "響く",
+   "pos": "verb",
+   "kana": "ひびく",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to echo; resound",
+    "vi": "vang lên"
+   },
+   "ex": {
+    "ja": "山に鐘の音が響いています。",
+    "en": "The sound of a bell echoes in the mountains.",
+    "vi": "Tiếng chuông vang lên trên núi."
+   }
+  },
+  {
+   "word": "回す",
+   "pos": "verb",
+   "kana": "まわす",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to turn; rotate",
+    "vi": "xoay, vặn lại"
+   },
+   "ex": {
+    "ja": "鍵を右に回してください。",
+    "en": "Please turn the key to the right.",
+    "vi": "Hãy xoay chìa khóa sang phải."
+   }
+  },
+  {
+   "word": "拾う",
+   "pos": "verb",
+   "kana": "ひろう",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to pick up",
+    "vi": "nhặt lên"
+   },
+   "ex": {
+    "ja": "道で財布を拾いました。",
+    "en": "I picked up a wallet on the street.",
+    "vi": "Tôi đã nhặt được một chiếc ví trên đường."
+   }
+  },
+  {
+   "word": "外す",
+   "pos": "verb",
+   "kana": "はずす",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to remove; take off",
+    "vi": "tháo ra, gỡ ra"
+   },
+   "ex": {
+    "ja": "部屋に入る前に帽子を外します。",
+    "en": "I take off my hat before entering the room.",
+    "vi": "Tôi tháo mũ trước khi vào phòng."
+   }
+  },
+  {
+   "word": "貸す",
+   "pos": "verb",
+   "kana": "かす",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to lend",
+    "vi": "cho mượn"
+   },
+   "ex": {
+    "ja": "友達に辞書を貸しました。",
+    "en": "I lent my dictionary to my friend.",
+    "vi": "Tôi đã cho bạn mượn từ điển."
+   }
+  },
+  {
+   "word": "借りる",
+   "pos": "verb",
+   "kana": "かりる",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "to borrow",
+    "vi": "mượn, vay"
+   },
+   "ex": {
+    "ja": "図書館で本を三冊借りました。",
+    "en": "I borrowed three books from the library.",
+    "vi": "Tôi đã mượn ba cuốn sách ở thư viện."
+   }
+  },
+  {
+   "word": "重い",
+   "pos": "adj",
+   "kana": "おもい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "heavy",
+    "vi": "nặng"
+   },
+   "ex": {
+    "ja": "この箱はとても重いです。",
+    "en": "This box is very heavy.",
+    "vi": "Cái hộp này rất nặng."
+   }
+  },
+  {
+   "word": "固い",
+   "pos": "adj",
+   "kana": "かたい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "hard; stiff",
+    "vi": "cứng"
+   },
+   "ex": {
+    "ja": "このパンは固いです。",
+    "en": "This bread is hard.",
+    "vi": "Bánh mì này cứng."
+   }
+  },
+  {
+   "word": "古い",
+   "pos": "adj",
+   "kana": "ふるい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "old (things)",
+    "vi": "cũ"
+   },
+   "ex": {
+    "ja": "古い家に住んでいます。",
+    "en": "I live in an old house.",
+    "vi": "Tôi sống trong một ngôi nhà cũ."
+   }
+  },
+  {
+   "word": "臭い",
+   "pos": "adj",
+   "kana": "くさい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "smelly; stinky",
+    "vi": "hôi, có mùi khó chịu"
+   },
+   "ex": {
+    "ja": "ごみが臭いので外に出します。",
+    "en": "The trash smells, so I will take it outside.",
+    "vi": "Rác có mùi hôi nên tôi sẽ mang ra ngoài."
+   }
+  },
+  {
+   "word": "眩しい",
+   "pos": "adj",
+   "kana": "まぶしい",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "✨",
+   "gl": {
+    "en": "dazzling; bright",
+    "vi": "chói mắt"
+   },
+   "ex": {
+    "ja": "朝の太陽が眩しいです。",
+    "en": "The morning sun is dazzling.",
+    "vi": "Mặt trời buổi sáng chói mắt."
+   }
+  },
+  {
+   "word": "暇",
+   "pos": "adj",
+   "kana": "ひま",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "free; not busy",
+    "vi": "rảnh rỗi"
+   },
+   "ex": {
+    "ja": "明日は暇ですか。",
+    "en": "Are you free tomorrow?",
+    "vi": "Ngày mai bạn có rảnh không?"
+   }
+  },
+  {
+   "word": "懐かしい",
+   "pos": "adj",
+   "kana": "なつかしい",
+   "jlpt": 3,
+   "level": "B1",
+   "emoji": "📷",
+   "gl": {
+    "en": "nostalgic",
+    "vi": "gợi nhớ, hoài niệm"
+   },
+   "ex": {
+    "ja": "この歌を聞くと懐かしいです。",
+    "en": "Hearing this song makes me feel nostalgic.",
+    "vi": "Nghe bài hát này tôi thấy hoài niệm."
+   }
+  },
+  {
+   "word": "細かい",
+   "pos": "adj",
+   "kana": "こまかい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "detailed; fine",
+    "vi": "chi tiết, tỉ mỉ"
+   },
+   "ex": {
+    "ja": "細かい説明をありがとうございます。",
+    "en": "Thank you for the detailed explanation.",
+    "vi": "Cảm ơn bạn đã giải thích chi tiết."
+   }
+  },
+  {
+   "word": "上手",
+   "pos": "adj",
+   "kana": "じょうず",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "skillful",
+    "vi": "giỏi, khéo"
+   },
+   "ex": {
+    "ja": "彼は日本語が上手です。",
+    "en": "He is good at Japanese.",
+    "vi": "Anh ấy giỏi tiếng Nhật."
+   }
+  },
+  {
+   "word": "簡単",
+   "pos": "adj",
+   "kana": "かんたん",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "easy; simple",
+    "vi": "đơn giản, dễ"
+   },
+   "ex": {
+    "ja": "この問題は簡単だと思います。",
+    "en": "I think this problem is easy.",
+    "vi": "Tôi nghĩ bài toán này dễ."
+   }
+  },
+  {
+   "word": "自由",
+   "pos": "adj",
+   "kana": "じゆう",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "free",
+    "vi": "tự do"
+   },
+   "ex": {
+    "ja": "休みの日は自由に過ごしたいです。",
+    "en": "On my days off, I want to spend my time freely.",
+    "vi": "Vào ngày nghỉ, tôi muốn tự do dành thời gian."
+   }
+  },
+  {
+   "word": "特別",
+   "pos": "adj",
+   "kana": "とくべつ",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "special",
+    "vi": "đặc biệt"
+   },
+   "ex": {
+    "ja": "今日は特別な日です。",
+    "en": "Today is a special day.",
+    "vi": "Hôm nay là một ngày đặc biệt."
+   }
+  },
+  {
+   "word": "普通",
+   "pos": "adj",
+   "kana": "ふつう",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "ordinary; usual",
+    "vi": "bình thường, thông thường"
+   },
+   "ex": {
+    "ja": "普通の日は七時に起きます。",
+    "en": "On ordinary days, I get up at seven.",
+    "vi": "Vào những ngày bình thường, tôi dậy lúc bảy giờ."
+   }
+  },
+  {
+   "word": "得意",
+   "pos": "adj",
+   "kana": "とくい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "good at",
+    "vi": "giỏi về"
+   },
+   "ex": {
+    "ja": "私は料理が得意です。",
+    "en": "I am good at cooking.",
+    "vi": "Tôi giỏi nấu ăn."
+   }
+  },
+  {
+   "word": "惜しい",
+   "pos": "adj",
+   "kana": "おしい",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "regrettable; so close",
+    "vi": "tiếc, suýt được"
+   },
+   "ex": {
+    "ja": "あと少しで惜しかったです。",
+    "en": "It was so close, what a pity.",
+    "vi": "Chỉ thiếu một chút nữa, thật tiếc."
+   }
+  },
+  {
+   "word": "ずいぶん",
+   "pos": "adv",
+   "kana": "ずいぶん",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "quite; considerably",
+    "vi": "khá, đáng kể"
+   },
+   "ex": {
+    "ja": "彼はずいぶん背が高くなりました。",
+    "en": "He has become quite tall.",
+    "vi": "Anh ấy đã cao lên khá nhiều."
+   }
+  },
+  {
+   "word": "結構",
+   "pos": "adv",
+   "kana": "けっこう",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "quite; fairly",
+    "vi": "khá, tương đối"
+   },
+   "ex": {
+    "ja": "この店の料理は結構美味しいです。",
+    "en": "The food at this restaurant is quite delicious.",
+    "vi": "Món ăn ở quán này khá ngon."
+   }
+  },
+  {
+   "word": "全然",
+   "pos": "adv",
+   "kana": "ぜんぜん",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "not at all",
+    "vi": "hoàn toàn không"
+   },
+   "ex": {
+    "ja": "昨夜は全然眠れませんでした。",
+    "en": "I could not sleep at all last night.",
+    "vi": "Tối qua tôi hoàn toàn không ngủ được."
+   }
+  },
+  {
+   "word": "どんどん",
+   "pos": "adv",
+   "kana": "どんどん",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "steadily; rapidly",
+    "vi": "nhanh chóng, đều đều"
+   },
+   "ex": {
+    "ja": "仕事がどんどん進みます。",
+    "en": "The work is progressing steadily.",
+    "vi": "Công việc đang tiến triển đều đều."
+   }
+  },
+  {
+   "word": "ついに",
+   "pos": "adv",
+   "kana": "ついに",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "finally; at last",
+    "vi": "cuối cùng thì"
+   },
+   "ex": {
+    "ja": "ついに試験に合格しました。",
+    "en": "I finally passed the exam.",
+    "vi": "Cuối cùng tôi đã đỗ kỳ thi."
+   }
+  },
+  {
+   "word": "ゆっくり",
+   "pos": "adv",
+   "kana": "ゆっくり",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "slowly",
+    "vi": "chậm rãi"
+   },
+   "ex": {
+    "ja": "ゆっくり話してください。",
+    "en": "Please speak slowly.",
+    "vi": "Xin hãy nói chậm rãi."
+   }
+  },
+  {
+   "word": "徐々に",
+   "pos": "adv",
+   "kana": "じょじょに",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "gradually",
+    "vi": "dần dần"
+   },
+   "ex": {
+    "ja": "天気は徐々に良くなっています。",
+    "en": "The weather is gradually getting better.",
+    "vi": "Thời tiết đang dần tốt lên."
+   }
+  },
+  {
+   "word": "主に",
+   "pos": "adv",
+   "kana": "おもに",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "mainly",
+    "vi": "chủ yếu"
+   },
+   "ex": {
+    "ja": "彼は主に野菜を食べます。",
+    "en": "He mainly eats vegetables.",
+    "vi": "Anh ấy chủ yếu ăn rau."
+   }
+  },
+  {
+   "word": "または",
+   "pos": "conj",
+   "kana": "または",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "or",
+    "vi": "hoặc"
+   },
+   "ex": {
+    "ja": "電話またはメールで連絡してください。",
+    "en": "Please contact me by phone or email.",
+    "vi": "Hãy liên lạc bằng điện thoại hoặc email."
+   }
+  },
+  {
+   "word": "けれども",
+   "pos": "conj",
+   "kana": "けれども",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "but; however",
+    "vi": "nhưng, tuy nhiên"
+   },
+   "ex": {
+    "ja": "雨でしたけれども、出かけました。",
+    "en": "It was raining, but I went out.",
+    "vi": "Trời mưa nhưng tôi vẫn ra ngoài."
+   }
+  },
+  {
+   "word": "なぜなら",
+   "pos": "conj",
+   "kana": "なぜなら",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "because",
+    "vi": "bởi vì"
+   },
+   "ex": {
+    "ja": "なぜなら、彼は仕事で忙しいからです。",
+    "en": "Because he is busy with work.",
+    "vi": "Bởi vì anh ấy bận công việc."
+   }
+  },
+  {
+   "word": "そのため",
+   "pos": "conj",
+   "kana": "そのため",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "therefore; for that reason",
+    "vi": "vì vậy, do đó"
+   },
+   "ex": {
+    "ja": "道が混んでいました。そのため遅れました。",
+    "en": "The roads were crowded. Therefore, I was late.",
+    "vi": "Đường đông. Vì vậy tôi đã đến muộn."
+   }
+  },
+  {
+   "word": "計画",
+   "pos": "noun",
+   "kana": "けいかく",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "plan",
+    "vi": "kế hoạch"
+   },
+   "ex": {
+    "ja": "旅行の計画を立てました。",
+    "en": "I made a travel plan.",
+    "vi": "Tôi đã lập kế hoạch du lịch."
+   }
+  },
+  {
+   "word": "様子",
+   "pos": "noun",
+   "kana": "ようす",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "situation; appearance",
+    "vi": "tình hình, dáng vẻ"
+   },
+   "ex": {
+    "ja": "彼の様子がいつもと違います。",
+    "en": "His appearance is different from usual.",
+    "vi": "Dáng vẻ của anh ấy khác thường ngày."
+   }
+  },
+  {
+   "word": "経験",
+   "pos": "noun",
+   "kana": "けいけん",
+   "jlpt": 3,
+   "level": "B1",
+   "gl": {
+    "en": "experience",
+    "vi": "kinh nghiệm"
+   },
+   "ex": {
+    "ja": "海外で働いた経験があります。",
+    "en": "I have experience working abroad.",
+    "vi": "Tôi có kinh nghiệm làm việc ở nước ngoài."
+   }
+  },
+  {
+   "word": "貿易",
+   "pos": "noun",
+   "kana": "ぼうえき",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🚢",
+   "gl": {
+    "en": "trade",
+    "vi": "thương mại"
+   },
+   "ex": {
+    "ja": "貿易は国の経済を支えています。",
+    "en": "Trade supports the country's economy.",
+    "vi": "Thương mại hỗ trợ nền kinh tế của đất nước."
+   }
+  },
+  {
+   "word": "輸出",
+   "pos": "noun",
+   "kana": "ゆしゅつ",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "📦",
+   "gl": {
+    "en": "export",
+    "vi": "xuất khẩu"
+   },
+   "ex": {
+    "ja": "車の輸出が増えています。",
+    "en": "Car exports are increasing.",
+    "vi": "Xuất khẩu ô tô đang tăng."
+   }
+  },
+  {
+   "word": "費用",
+   "pos": "noun",
+   "kana": "ひよう",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "cost; expense",
+    "vi": "chi phí"
+   },
+   "ex": {
+    "ja": "引っ越しの費用を計算しました。",
+    "en": "I calculated the cost of moving.",
+    "vi": "Tôi đã tính chi phí chuyển nhà."
+   }
+  },
+  {
+   "word": "利益",
+   "pos": "noun",
+   "kana": "りえき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "profit",
+    "vi": "lợi nhuận"
+   },
+   "ex": {
+    "ja": "会社は今年大きな利益を得ました。",
+    "en": "The company made a large profit this year.",
+    "vi": "Công ty đã thu được lợi nhuận lớn năm nay."
+   }
+  },
+  {
+   "word": "損失",
+   "pos": "noun",
+   "kana": "そんしつ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "loss",
+    "vi": "tổn thất, thua lỗ"
+   },
+   "ex": {
+    "ja": "火事で大きな損失が出ました。",
+    "en": "The fire caused a large loss.",
+    "vi": "Vụ cháy đã gây tổn thất lớn."
+   }
+  },
+  {
+   "word": "支出",
+   "pos": "noun",
+   "kana": "ししゅつ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "expenditure; spending",
+    "vi": "chi tiêu, khoản chi"
+   },
+   "ex": {
+    "ja": "家計の支出を見直しました。",
+    "en": "I reviewed our household spending.",
+    "vi": "Tôi đã xem lại chi tiêu gia đình."
+   }
+  },
+  {
+   "word": "賃金",
+   "pos": "noun",
+   "kana": "ちんぎん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "wages",
+    "vi": "tiền lương"
+   },
+   "ex": {
+    "ja": "賃金が上がると生活が楽になります。",
+    "en": "When wages rise, life becomes easier.",
+    "vi": "Khi tiền lương tăng, cuộc sống sẽ dễ dàng hơn."
+   }
+  },
+  {
+   "word": "雇用",
+   "pos": "noun",
+   "kana": "こよう",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "employment",
+    "vi": "tuyển dụng, việc làm"
+   },
+   "ex": {
+    "ja": "雇用を増やす政策が必要です。",
+    "en": "Policies to increase employment are needed.",
+    "vi": "Cần chính sách tăng việc làm."
+   }
+  },
+  {
+   "word": "経営",
+   "pos": "noun",
+   "kana": "けいえい",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "management; operation",
+    "vi": "quản lý, điều hành"
+   },
+   "ex": {
+    "ja": "店の経営は簡単ではありません。",
+    "en": "Running a shop is not easy.",
+    "vi": "Việc điều hành cửa hàng không hề dễ."
+   }
+  },
+  {
+   "word": "生産",
+   "pos": "noun",
+   "kana": "せいさん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "production",
+    "vi": "sản xuất"
+   },
+   "ex": {
+    "ja": "米の生産が減っています。",
+    "en": "Rice production is decreasing.",
+    "vi": "Sản lượng gạo đang giảm."
+   }
+  },
+  {
+   "word": "宣伝",
+   "pos": "noun",
+   "kana": "せんでん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "advertising; publicity",
+    "vi": "quảng cáo, tuyên truyền"
+   },
+   "ex": {
+    "ja": "新しい商品の宣伝を始めました。",
+    "en": "We started advertising the new product.",
+    "vi": "Chúng tôi đã bắt đầu quảng cáo sản phẩm mới."
+   }
+  },
+  {
+   "word": "規則",
+   "pos": "noun",
+   "kana": "きそく",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "rule; regulation",
+    "vi": "quy định, quy tắc"
+   },
+   "ex": {
+    "ja": "学校の規則を守ります。",
+    "en": "We follow the school rules.",
+    "vi": "Chúng tôi tuân thủ quy định của trường."
+   }
+  },
+  {
+   "word": "憲法",
+   "pos": "noun",
+   "kana": "けんぽう",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "📜",
+   "gl": {
+    "en": "constitution",
+    "vi": "hiến pháp"
+   },
+   "ex": {
+    "ja": "憲法は国の基本的な法律です。",
+    "en": "The constitution is the country's fundamental law.",
+    "vi": "Hiến pháp là luật cơ bản của đất nước."
+   }
+  },
+  {
+   "word": "裁判",
+   "pos": "noun",
+   "kana": "さいばん",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "⚖️",
+   "gl": {
+    "en": "trial; court case",
+    "vi": "phiên tòa, xét xử"
+   },
+   "ex": {
+    "ja": "裁判は来月始まります。",
+    "en": "The trial will begin next month.",
+    "vi": "Phiên tòa sẽ bắt đầu vào tháng sau."
+   }
+  },
+  {
+   "word": "判決",
+   "pos": "noun",
+   "kana": "はんけつ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "court judgment",
+    "vi": "phán quyết"
+   },
+   "ex": {
+    "ja": "裁判所が判決を下しました。",
+    "en": "The court handed down its judgment.",
+    "vi": "Tòa án đã đưa ra phán quyết."
+   }
+  },
+  {
+   "word": "犯罪",
+   "pos": "noun",
+   "kana": "はんざい",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "crime",
+    "vi": "hành vi phạm tội"
+   },
+   "ex": {
+    "ja": "犯罪を防ぐことが大切です。",
+    "en": "It is important to prevent crime.",
+    "vi": "Ngăn chặn tội phạm là điều quan trọng."
+   }
+  },
+  {
+   "word": "差別",
+   "pos": "noun",
+   "kana": "さべつ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "discrimination",
+    "vi": "phân biệt đối xử"
+   },
+   "ex": {
+    "ja": "差別は決して許されません。",
+    "en": "Discrimination must never be allowed.",
+    "vi": "Phân biệt đối xử tuyệt đối không được phép."
+   }
+  },
+  {
+   "word": "政治",
+   "pos": "noun",
+   "kana": "せいじ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "politics",
+    "vi": "chính trị"
+   },
+   "ex": {
+    "ja": "政治に関心を持つ人が増えています。",
+    "en": "More people are becoming interested in politics.",
+    "vi": "Số người quan tâm đến chính trị đang tăng."
+   }
+  },
+  {
+   "word": "条約",
+   "pos": "noun",
+   "kana": "じょうやく",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "treaty",
+    "vi": "hiệp ước"
+   },
+   "ex": {
+    "ja": "両国は新しい条約を結びました。",
+    "en": "The two countries concluded a new treaty.",
+    "vi": "Hai nước đã ký hiệp ước mới."
+   }
+  },
+  {
+   "word": "放送",
+   "pos": "noun",
+   "kana": "ほうそう",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "📺",
+   "gl": {
+    "en": "broadcast",
+    "vi": "phát sóng"
+   },
+   "ex": {
+    "ja": "ニュースの放送が始まりました。",
+    "en": "The news broadcast has begun.",
+    "vi": "Chương trình phát sóng tin tức đã bắt đầu."
+   }
+  },
+  {
+   "word": "報道",
+   "pos": "noun",
+   "kana": "ほうどう",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "📰",
+   "gl": {
+    "en": "news reporting",
+    "vi": "đưa tin"
+   },
+   "ex": {
+    "ja": "事故の報道が続いています。",
+    "en": "Reporting on the accident is continuing.",
+    "vi": "Việc đưa tin về vụ tai nạn vẫn tiếp diễn."
+   }
+  },
+  {
+   "word": "保険",
+   "pos": "noun",
+   "kana": "ほけん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "insurance",
+    "vi": "bảo hiểm"
+   },
+   "ex": {
+    "ja": "保険に入っていますか。",
+    "en": "Are you insured?",
+    "vi": "Bạn có tham gia bảo hiểm không?"
+   }
+  },
+  {
+   "word": "責任",
+   "pos": "noun",
+   "kana": "せきにん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "responsibility",
+    "vi": "trách nhiệm"
+   },
+   "ex": {
+    "ja": "自分の仕事に責任を持ちます。",
+    "en": "I take responsibility for my own work.",
+    "vi": "Tôi chịu trách nhiệm về công việc của mình."
+   }
+  },
+  {
+   "word": "部門",
+   "pos": "noun",
+   "kana": "ぶもん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "department; division",
+    "vi": "bộ phận, phòng ban"
+   },
+   "ex": {
+    "ja": "彼は営業部門で働いています。",
+    "en": "He works in the sales department.",
+    "vi": "Anh ấy làm việc ở bộ phận kinh doanh."
+   }
+  },
+  {
+   "word": "消費者",
+   "pos": "noun",
+   "kana": "しょうひしゃ",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🛒",
+   "gl": {
+    "en": "consumer",
+    "vi": "người tiêu dùng"
+   },
+   "ex": {
+    "ja": "消費者の意見を聞くことが大切です。",
+    "en": "It is important to listen to consumers' opinions.",
+    "vi": "Lắng nghe ý kiến người tiêu dùng là quan trọng."
+   }
+  },
+  {
+   "word": "支援する",
+   "pos": "verb",
+   "kana": "しえんする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to support",
+    "vi": "hỗ trợ"
+   },
+   "ex": {
+    "ja": "被災者を支援する団体があります。",
+    "en": "There are organizations that support disaster victims.",
+    "vi": "Có những tổ chức hỗ trợ người bị thiên tai."
+   }
+  },
+  {
+   "word": "競争する",
+   "pos": "verb",
+   "kana": "きょうそうする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to compete",
+    "vi": "cạnh tranh"
+   },
+   "ex": {
+    "ja": "価格で競争する企業が多いです。",
+    "en": "Many companies compete on price.",
+    "vi": "Nhiều công ty cạnh tranh về giá."
+   }
+  },
+  {
+   "word": "解決する",
+   "pos": "verb",
+   "kana": "かいけつする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to solve; resolve",
+    "vi": "giải quyết"
+   },
+   "ex": {
+    "ja": "問題を解決する方法を考えます。",
+    "en": "I will think of a way to solve the problem.",
+    "vi": "Tôi sẽ nghĩ cách giải quyết vấn đề."
+   }
+  },
+  {
+   "word": "対応する",
+   "pos": "verb",
+   "kana": "たいおうする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to respond; deal with",
+    "vi": "ứng phó, xử lý"
+   },
+   "ex": {
+    "ja": "変化に対応する力が必要です。",
+    "en": "The ability to respond to change is necessary.",
+    "vi": "Cần khả năng ứng phó với thay đổi."
+   }
+  },
+  {
+   "word": "評価する",
+   "pos": "verb",
+   "kana": "ひょうかする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to evaluate",
+    "vi": "đánh giá"
+   },
+   "ex": {
+    "ja": "仕事の結果を評価する会議があります。",
+    "en": "There is a meeting to evaluate the work results.",
+    "vi": "Có cuộc họp để đánh giá kết quả công việc."
+   }
+  },
+  {
+   "word": "分析する",
+   "pos": "verb",
+   "kana": "ぶんせきする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to analyze",
+    "vi": "phân tích"
+   },
+   "ex": {
+    "ja": "データを分析する仕事をしています。",
+    "en": "I work analyzing data.",
+    "vi": "Tôi làm công việc phân tích dữ liệu."
+   }
+  },
+  {
+   "word": "信頼する",
+   "pos": "verb",
+   "kana": "しんらいする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to trust",
+    "vi": "tin tưởng"
+   },
+   "ex": {
+    "ja": "彼を信頼する理由があります。",
+    "en": "There is a reason to trust him.",
+    "vi": "Có lý do để tin tưởng anh ấy."
+   }
+  },
+  {
+   "word": "負担する",
+   "pos": "verb",
+   "kana": "ふたんする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to bear a burden",
+    "vi": "gánh chịu chi phí"
+   },
+   "ex": {
+    "ja": "費用を負担する人を決めました。",
+    "en": "We decided who would bear the cost.",
+    "vi": "Chúng tôi đã quyết định người chịu chi phí."
+   }
+  },
+  {
+   "word": "参加する",
+   "pos": "verb",
+   "kana": "さんかする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to participate",
+    "vi": "tham dự, tham gia"
+   },
+   "ex": {
+    "ja": "会議に参加する予定です。",
+    "en": "I plan to participate in the meeting.",
+    "vi": "Tôi dự định tham gia cuộc họp."
+   }
+  },
+  {
+   "word": "廃止する",
+   "pos": "verb",
+   "kana": "はいしする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to abolish",
+    "vi": "bãi bỏ"
+   },
+   "ex": {
+    "ja": "古い制度を廃止する案が出ました。",
+    "en": "A proposal to abolish the old system was presented.",
+    "vi": "Đề xuất bãi bỏ chế độ cũ đã được đưa ra."
+   }
+  },
+  {
+   "word": "制定する",
+   "pos": "verb",
+   "kana": "せいていする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to enact; establish",
+    "vi": "ban hành"
+   },
+   "ex": {
+    "ja": "新しい法律を制定する必要があります。",
+    "en": "It is necessary to enact a new law.",
+    "vi": "Cần ban hành một đạo luật mới."
+   }
+  },
+  {
+   "word": "購入する",
+   "pos": "verb",
+   "kana": "こうにゅうする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "to purchase",
+    "vi": "mua sắm"
+   },
+   "ex": {
+    "ja": "家を購入する人が増えています。",
+    "en": "More people are buying houses.",
+    "vi": "Số người mua nhà đang tăng."
+   }
+  },
+  {
+   "word": "投資する",
+   "pos": "verb",
+   "kana": "とうしする",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "📈",
+   "gl": {
+    "en": "to invest",
+    "vi": "đầu tư"
+   },
+   "ex": {
+    "ja": "将来のために投資する人もいます。",
+    "en": "Some people invest for the future.",
+    "vi": "Cũng có người đầu tư cho tương lai."
+   }
+  },
+  {
+   "word": "主要",
+   "pos": "adj",
+   "kana": "しゅよう",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "main; major",
+    "vi": "chủ yếu, chính"
+   },
+   "ex": {
+    "ja": "主要な問題を話し合いました。",
+    "en": "We discussed the main issues.",
+    "vi": "Chúng tôi đã bàn các vấn đề chính."
+   }
+  },
+  {
+   "word": "違法",
+   "pos": "adj",
+   "kana": "いほう",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "illegal",
+    "vi": "bất hợp pháp, trái luật"
+   },
+   "ex": {
+    "ja": "違法な行為は許されません。",
+    "en": "Illegal acts are not allowed.",
+    "vi": "Hành vi trái luật không được phép."
+   }
+  },
+  {
+   "word": "正式",
+   "pos": "adj",
+   "kana": "せいしき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "formal; official",
+    "vi": "chính thức"
+   },
+   "ex": {
+    "ja": "正式な発表を待っています。",
+    "en": "We are waiting for the official announcement.",
+    "vi": "Chúng tôi đang chờ thông báo chính thức."
+   }
+  },
+  {
+   "word": "公的",
+   "pos": "adj",
+   "kana": "こうてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "public; official",
+    "vi": "thuộc cơ quan công quyền"
+   },
+   "ex": {
+    "ja": "公的な支援を受けることができます。",
+    "en": "You can receive public support.",
+    "vi": "Bạn có thể nhận hỗ trợ từ cơ quan công quyền."
+   }
+  },
+  {
+   "word": "法的",
+   "pos": "adj",
+   "kana": "ほうてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "legal",
+    "vi": "pháp lý"
+   },
+   "ex": {
+    "ja": "法的な問題を専門家に相談しました。",
+    "en": "I consulted a specialist about a legal problem.",
+    "vi": "Tôi đã hỏi chuyên gia về vấn đề pháp lý."
+   }
+  },
+  {
+   "word": "民主的",
+   "pos": "adj",
+   "kana": "みんしゅてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "democratic",
+    "vi": "dân chủ"
+   },
+   "ex": {
+    "ja": "民主的な選挙が行われました。",
+    "en": "A democratic election was held.",
+    "vi": "Một cuộc bầu cử dân chủ đã được tổ chức."
+   }
+  },
+  {
+   "word": "合理的",
+   "pos": "adj",
+   "kana": "ごうりてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "rational; reasonable",
+    "vi": "hợp lý"
+   },
+   "ex": {
+    "ja": "合理的な計画を立てることが大切です。",
+    "en": "It is important to make a rational plan.",
+    "vi": "Lập kế hoạch hợp lý là điều quan trọng."
+   }
+  },
+  {
+   "word": "効率的",
+   "pos": "adj",
+   "kana": "こうりつてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "efficient",
+    "vi": "hiệu quả"
+   },
+   "ex": {
+    "ja": "効率的な働き方を考えています。",
+    "en": "I am thinking about an efficient way of working.",
+    "vi": "Tôi đang nghĩ về cách làm việc hiệu quả."
+   }
+  },
+  {
+   "word": "さらに",
+   "pos": "adv",
+   "kana": "さらに",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "furthermore",
+    "vi": "hơn nữa, thêm nữa"
+   },
+   "ex": {
+    "ja": "さらに詳しく説明します。",
+    "en": "I will explain in more detail.",
+    "vi": "Tôi sẽ giải thích chi tiết hơn nữa."
+   }
+  },
+  {
+   "word": "かえって",
+   "pos": "adv",
+   "kana": "かえって",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "on the contrary",
+    "vi": "ngược lại, trái lại"
+   },
+   "ex": {
+    "ja": "薬を飲んだら、かえって眠くなりました。",
+    "en": "After taking the medicine, I became sleepy instead.",
+    "vi": "Uống thuốc xong, ngược lại tôi lại buồn ngủ."
+   }
+  },
+  {
+   "word": "一方で",
+   "pos": "conj",
+   "kana": "いっぽうで",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "on the other hand",
+    "vi": "mặt khác"
+   },
+   "ex": {
+    "ja": "彼は働く一方で、大学でも学んでいます。",
+    "en": "He works and, on the other hand, studies at university.",
+    "vi": "Anh ấy đi làm, đồng thời cũng học đại học."
+   }
+  },
+  {
+   "word": "その結果",
+   "pos": "conj",
+   "kana": "そのけっか",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "as a result",
+    "vi": "kết quả là, do đó"
+   },
+   "ex": {
+    "ja": "彼は努力しました。その結果、合格しました。",
+    "en": "He worked hard. As a result, he passed.",
+    "vi": "Anh ấy đã nỗ lực. Kết quả là anh ấy đã đỗ."
+   }
+  },
+  {
+   "word": "温暖化",
+   "pos": "noun",
+   "kana": "おんだんか",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🌍",
+   "gl": {
+    "en": "global warming",
+    "vi": "hiện tượng nóng lên toàn cầu"
+   },
+   "ex": {
+    "ja": "温暖化が進み、海面が上がっています。",
+    "en": "Global warming is progressing and sea levels are rising.",
+    "vi": "Sự nóng lên toàn cầu đang tiến triển và mực nước biển đang dâng."
+   }
+  },
+  {
+   "word": "二酸化炭素",
+   "pos": "noun",
+   "kana": "にさんかたんそ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "carbon dioxide",
+    "vi": "khí cacbonic"
+   },
+   "ex": {
+    "ja": "工場から二酸化炭素が排出されています。",
+    "en": "Carbon dioxide is being emitted from the factory.",
+    "vi": "Khí cacbonic đang được thải ra từ nhà máy."
+   }
+  },
+  {
+   "word": "排出",
+   "pos": "noun",
+   "kana": "はいしゅつ",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🏭",
+   "gl": {
+    "en": "emission; discharge",
+    "vi": "sự thải ra"
+   },
+   "ex": {
+    "ja": "車の排出ガスを減らす必要があります。",
+    "en": "We need to reduce car exhaust emissions.",
+    "vi": "Cần giảm khí thải từ ô tô."
+   }
+  },
+  {
+   "word": "廃棄物",
+   "pos": "noun",
+   "kana": "はいきぶつ",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🗑️",
+   "gl": {
+    "en": "waste; refuse",
+    "vi": "chất thải"
+   },
+   "ex": {
+    "ja": "廃棄物は決められた日に出してください。",
+    "en": "Please put out waste on the designated day.",
+    "vi": "Hãy đổ chất thải vào ngày quy định."
+   }
+  },
+  {
+   "word": "リサイクル",
+   "pos": "noun",
+   "kana": "リサイクル",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "♻️",
+   "gl": {
+    "en": "recycling",
+    "vi": "tái chế"
+   },
+   "ex": {
+    "ja": "空き缶はリサイクルできます。",
+    "en": "Empty cans can be recycled.",
+    "vi": "Lon rỗng có thể tái chế."
+   }
+  },
+  {
+   "word": "生態系",
+   "pos": "noun",
+   "kana": "せいたいけい",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🌲",
+   "gl": {
+    "en": "ecosystem",
+    "vi": "hệ sinh thái"
+   },
+   "ex": {
+    "ja": "森は多くの生き物の生態系を支えています。",
+    "en": "Forests support the ecosystems of many living things.",
+    "vi": "Rừng hỗ trợ hệ sinh thái của nhiều sinh vật."
+   }
+  },
+  {
+   "word": "洪水",
+   "pos": "noun",
+   "kana": "こうずい",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🌊",
+   "gl": {
+    "en": "flood",
+    "vi": "lũ lụt"
+   },
+   "ex": {
+    "ja": "大雨で川があふれ、洪水になりました。",
+    "en": "Heavy rain made the river overflow and caused a flood.",
+    "vi": "Mưa lớn khiến sông tràn bờ và gây lũ lụt."
+   }
+  },
+  {
+   "word": "干ばつ",
+   "pos": "noun",
+   "kana": "かんばつ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "drought",
+    "vi": "hạn hán"
+   },
+   "ex": {
+    "ja": "干ばつで畑の作物が育ちません。",
+    "en": "Crops in the fields cannot grow because of the drought.",
+    "vi": "Cây trồng trên ruộng không lớn được do hạn hán."
+   }
+  },
+  {
+   "word": "細胞",
+   "pos": "noun",
+   "kana": "さいぼう",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🔬",
+   "gl": {
+    "en": "cell",
+    "vi": "tế bào"
+   },
+   "ex": {
+    "ja": "人の体はたくさんの細胞でできています。",
+    "en": "The human body is made of many cells.",
+    "vi": "Cơ thể người được tạo thành từ rất nhiều tế bào."
+   }
+  },
+  {
+   "word": "遺伝子",
+   "pos": "noun",
+   "kana": "いでんし",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🧬",
+   "gl": {
+    "en": "gene",
+    "vi": "gen di truyền"
+   },
+   "ex": {
+    "ja": "親から子へ遺伝子が伝わります。",
+    "en": "Genes are passed from parents to children.",
+    "vi": "Gen được truyền từ cha mẹ sang con cái."
+   }
+  },
+  {
+   "word": "ウイルス",
+   "pos": "noun",
+   "kana": "ウイルス",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🦠",
+   "gl": {
+    "en": "virus",
+    "vi": "vi rút"
+   },
+   "ex": {
+    "ja": "このウイルスは空気を通して広がります。",
+    "en": "This virus spreads through the air.",
+    "vi": "Vi rút này lây lan qua không khí."
+   }
+  },
+  {
+   "word": "細菌",
+   "pos": "noun",
+   "kana": "さいきん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "bacterium",
+    "vi": "vi khuẩn"
+   },
+   "ex": {
+    "ja": "手を洗うと細菌を減らせます。",
+    "en": "Washing your hands can reduce bacteria.",
+    "vi": "Rửa tay có thể làm giảm vi khuẩn."
+   }
+  },
+  {
+   "word": "免疫",
+   "pos": "noun",
+   "kana": "めんえき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "immunity",
+    "vi": "miễn dịch"
+   },
+   "ex": {
+    "ja": "よく寝ると免疫の働きがよくなります。",
+    "en": "Sleeping well improves how the immune system works.",
+    "vi": "Ngủ đủ giấc giúp hệ miễn dịch hoạt động tốt hơn."
+   }
+  },
+  {
+   "word": "ワクチン",
+   "pos": "noun",
+   "kana": "ワクチン",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "💉",
+   "gl": {
+    "en": "vaccine",
+    "vi": "vắc xin"
+   },
+   "ex": {
+    "ja": "子どもはワクチンを受けることができます。",
+    "en": "Children can receive a vaccine.",
+    "vi": "Trẻ em có thể tiêm vắc xin."
+   }
+  },
+  {
+   "word": "感染",
+   "pos": "noun",
+   "kana": "かんせん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "infection",
+    "vi": "sự lây nhiễm"
+   },
+   "ex": {
+    "ja": "感染を防ぐため、手を洗いましょう。",
+    "en": "Let's wash our hands to prevent infection.",
+    "vi": "Hãy rửa tay để phòng lây nhiễm."
+   }
+  },
+  {
+   "word": "予防",
+   "pos": "noun",
+   "kana": "よぼう",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "prevention",
+    "vi": "phòng ngừa"
+   },
+   "ex": {
+    "ja": "毎日の運動は病気の予防になります。",
+    "en": "Daily exercise helps prevent illness.",
+    "vi": "Tập thể dục hằng ngày giúp phòng bệnh."
+   }
+  },
+  {
+   "word": "手術",
+   "pos": "noun",
+   "kana": "しゅじゅつ",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🏥",
+   "gl": {
+    "en": "surgery; operation",
+    "vi": "phẫu thuật"
+   },
+   "ex": {
+    "ja": "父は来週、足の手術を受けます。",
+    "en": "My father will have leg surgery next week.",
+    "vi": "Tuần sau bố tôi sẽ phẫu thuật chân."
+   }
+  },
+  {
+   "word": "入院",
+   "pos": "noun",
+   "kana": "にゅういん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "hospitalization",
+    "vi": "nhập viện"
+   },
+   "ex": {
+    "ja": "祖母は検査のため入院しました。",
+    "en": "My grandmother was hospitalized for tests.",
+    "vi": "Bà tôi đã nhập viện để kiểm tra."
+   }
+  },
+  {
+   "word": "アレルギー",
+   "pos": "noun",
+   "kana": "アレルギー",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🤧",
+   "gl": {
+    "en": "allergy",
+    "vi": "dị ứng"
+   },
+   "ex": {
+    "ja": "私は卵にアレルギーがあります。",
+    "en": "I have an allergy to eggs.",
+    "vi": "Tôi bị dị ứng với trứng."
+   }
+  },
+  {
+   "word": "学習",
+   "pos": "noun",
+   "kana": "がくしゅう",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "📚",
+   "gl": {
+    "en": "learning; study",
+    "vi": "việc học tập"
+   },
+   "ex": {
+    "ja": "毎日少しずつ学習を続けることが大切です。",
+    "en": "It is important to keep studying a little every day.",
+    "vi": "Điều quan trọng là tiếp tục học một chút mỗi ngày."
+   }
+  },
+  {
+   "word": "評価",
+   "pos": "noun",
+   "kana": "ひょうか",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "evaluation",
+    "vi": "đánh giá"
+   },
+   "ex": {
+    "ja": "先生は生徒の発表を評価しました。",
+    "en": "The teacher evaluated the students' presentations.",
+    "vi": "Giáo viên đã đánh giá bài thuyết trình của học sinh."
+   }
+  },
+  {
+   "word": "進路",
+   "pos": "noun",
+   "kana": "しんろ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "future course; career path",
+    "vi": "hướng đi tương lai"
+   },
+   "ex": {
+    "ja": "高校生は自分の進路について考えます。",
+    "en": "High school students think about their future course.",
+    "vi": "Học sinh trung học suy nghĩ về hướng đi tương lai của mình."
+   }
+  },
+  {
+   "word": "理論",
+   "pos": "noun",
+   "kana": "りろん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "theory",
+    "vi": "lý thuyết"
+   },
+   "ex": {
+    "ja": "この理論は実験で確かめられました。",
+    "en": "This theory was confirmed by experiment.",
+    "vi": "Lý thuyết này đã được xác nhận bằng thí nghiệm."
+   }
+  },
+  {
+   "word": "統計",
+   "pos": "noun",
+   "kana": "とうけい",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "📊",
+   "gl": {
+    "en": "statistics",
+    "vi": "thống kê"
+   },
+   "ex": {
+    "ja": "統計によると、人口は減っています。",
+    "en": "According to statistics, the population is decreasing.",
+    "vi": "Theo thống kê, dân số đang giảm."
+   }
+  },
+  {
+   "word": "人工知能",
+   "pos": "noun",
+   "kana": "じんこうちのう",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🤖",
+   "gl": {
+    "en": "artificial intelligence",
+    "vi": "trí tuệ nhân tạo"
+   },
+   "ex": {
+    "ja": "人工知能は文章を作ることができます。",
+    "en": "Artificial intelligence can create texts.",
+    "vi": "Trí tuệ nhân tạo có thể tạo văn bản."
+   }
+  },
+  {
+   "word": "発生する",
+   "pos": "verb",
+   "kana": "はっせいする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "occur; happen",
+    "vi": "xảy ra, phát sinh"
+   },
+   "ex": {
+    "ja": "地震が発生することがあります。",
+    "en": "Earthquakes can occur.",
+    "vi": "Động đất có thể xảy ra."
+   }
+  },
+  {
+   "word": "回復する",
+   "pos": "verb",
+   "kana": "かいふくする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "recover",
+    "vi": "hồi phục"
+   },
+   "ex": {
+    "ja": "彼は病気から回復することができました。",
+    "en": "He was able to recover from his illness.",
+    "vi": "Anh ấy đã có thể hồi phục sau bệnh."
+   }
+  },
+  {
+   "word": "悪化する",
+   "pos": "verb",
+   "kana": "あっかする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "worsen; deteriorate",
+    "vi": "xấu đi, trầm trọng hơn"
+   },
+   "ex": {
+    "ja": "天気が悪化する前に帰りましょう。",
+    "en": "Let's go home before the weather worsens.",
+    "vi": "Hãy về nhà trước khi thời tiết xấu đi."
+   }
+  },
+  {
+   "word": "開発する",
+   "pos": "verb",
+   "kana": "かいはつする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "develop",
+    "vi": "phát triển"
+   },
+   "ex": {
+    "ja": "会社は新しいアプリを開発することにしました。",
+    "en": "The company decided to develop a new app.",
+    "vi": "Công ty đã quyết định phát triển một ứng dụng mới."
+   }
+  },
+  {
+   "word": "活用する",
+   "pos": "verb",
+   "kana": "かつようする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "make good use of",
+    "vi": "tận dụng tốt"
+   },
+   "ex": {
+    "ja": "空いた時間を活用することが大切です。",
+    "en": "It is important to make good use of free time.",
+    "vi": "Điều quan trọng là tận dụng tốt thời gian rảnh."
+   }
+  },
+  {
+   "word": "充電する",
+   "pos": "verb",
+   "kana": "じゅうでんする",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🔋",
+   "gl": {
+    "en": "charge a battery",
+    "vi": "sạc pin"
+   },
+   "ex": {
+    "ja": "寝る前に携帯電話を充電する必要があります。",
+    "en": "I need to charge my mobile phone before bed.",
+    "vi": "Tôi cần sạc điện thoại di động trước khi ngủ."
+   }
+  },
+  {
+   "word": "更新する",
+   "pos": "verb",
+   "kana": "こうしんする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "update; renew",
+    "vi": "cập nhật, gia hạn"
+   },
+   "ex": {
+    "ja": "パスワードを定期的に更新する必要があります。",
+    "en": "You need to update your password regularly.",
+    "vi": "Cần cập nhật mật khẩu định kỳ."
+   }
+  },
+  {
+   "word": "検索する",
+   "pos": "verb",
+   "kana": "けんさくする",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🔍",
+   "gl": {
+    "en": "search for information",
+    "vi": "tìm kiếm"
+   },
+   "ex": {
+    "ja": "分からない言葉を検索することができます。",
+    "en": "You can search for words you do not know.",
+    "vi": "Bạn có thể tìm kiếm những từ không biết."
+   }
+  },
+  {
+   "word": "入学する",
+   "pos": "verb",
+   "kana": "にゅうがくする",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🎓",
+   "gl": {
+    "en": "enter a school",
+    "vi": "nhập học"
+   },
+   "ex": {
+    "ja": "妹は来年、大学に入学することになりました。",
+    "en": "My younger sister will enter university next year.",
+    "vi": "Em gái tôi sẽ vào đại học vào năm tới."
+   }
+  },
+  {
+   "word": "計算する",
+   "pos": "verb",
+   "kana": "けいさんする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "calculate",
+    "vi": "tính toán"
+   },
+   "ex": {
+    "ja": "合計金額を計算することができます。",
+    "en": "You can calculate the total amount.",
+    "vi": "Bạn có thể tính tổng số tiền."
+   }
+  },
+  {
+   "word": "退院する",
+   "pos": "verb",
+   "kana": "たいいんする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "leave hospital",
+    "vi": "xuất viện"
+   },
+   "ex": {
+    "ja": "祖父は明日退院することができます。",
+    "en": "My grandfather can leave the hospital tomorrow.",
+    "vi": "Ngày mai ông tôi có thể xuất viện."
+   }
+  },
+  {
+   "word": "比較する",
+   "pos": "verb",
+   "kana": "ひかくする",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "compare",
+    "vi": "so sánh"
+   },
+   "ex": {
+    "ja": "二つの結果を比較する必要があります。",
+    "en": "We need to compare the two results.",
+    "vi": "Cần so sánh hai kết quả."
+   }
+  },
+  {
+   "word": "発見する",
+   "pos": "verb",
+   "kana": "はっけんする",
+   "jlpt": 2,
+   "level": "B2",
+   "emoji": "🔭",
+   "gl": {
+    "en": "discover",
+    "vi": "phát hiện"
+   },
+   "ex": {
+    "ja": "科学者は新しい星を発見することができました。",
+    "en": "Scientists were able to discover a new star.",
+    "vi": "Các nhà khoa học đã phát hiện một ngôi sao mới."
+   }
+  },
+  {
+   "word": "再生可能",
+   "pos": "adj",
+   "kana": "さいせいかのう",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "renewable",
+    "vi": "có thể tái tạo"
+   },
+   "ex": {
+    "ja": "太陽光は再生可能なエネルギーです。",
+    "en": "Solar power is a renewable energy source.",
+    "vi": "Năng lượng mặt trời là nguồn năng lượng tái tạo."
+   }
+  },
+  {
+   "word": "有害",
+   "pos": "adj",
+   "kana": "ゆうがい",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "harmful",
+    "vi": "có hại"
+   },
+   "ex": {
+    "ja": "この煙は体に有害です。",
+    "en": "This smoke is harmful to the body.",
+    "vi": "Khói này có hại cho cơ thể."
+   }
+  },
+  {
+   "word": "衛生的",
+   "pos": "adj",
+   "kana": "えいせいてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "hygienic",
+    "vi": "vệ sinh, sạch sẽ"
+   },
+   "ex": {
+    "ja": "この店の台所は衛生的です。",
+    "en": "This shop's kitchen is hygienic.",
+    "vi": "Bếp của cửa hàng này vệ sinh."
+   }
+  },
+  {
+   "word": "慢性",
+   "pos": "adj",
+   "kana": "まんせい",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "chronic",
+    "vi": "mãn tính"
+   },
+   "ex": {
+    "ja": "彼は慢性の腰痛に悩んでいます。",
+    "en": "He suffers from chronic back pain.",
+    "vi": "Anh ấy khổ sở vì đau lưng mãn tính."
+   }
+  },
+  {
+   "word": "急性",
+   "pos": "adj",
+   "kana": "きゅうせい",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "acute",
+    "vi": "cấp tính"
+   },
+   "ex": {
+    "ja": "急性の腹痛で病院へ行きました。",
+    "en": "I went to the hospital with acute stomach pain.",
+    "vi": "Tôi đã đến bệnh viện vì đau bụng cấp tính."
+   }
+  },
+  {
+   "word": "機能的",
+   "pos": "adj",
+   "kana": "きのうてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "functional",
+    "vi": "tiện dụng, nhiều chức năng"
+   },
+   "ex": {
+    "ja": "このかばんはポケットが多く機能的です。",
+    "en": "This bag is functional, with many pockets.",
+    "vi": "Chiếc túi này tiện dụng, có nhiều ngăn."
+   }
+  },
+  {
+   "word": "実用的",
+   "pos": "adj",
+   "kana": "じつようてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "practical",
+    "vi": "thiết thực"
+   },
+   "ex": {
+    "ja": "実用的な道具を選ぶことが大切です。",
+    "en": "It is important to choose practical tools.",
+    "vi": "Điều quan trọng là chọn dụng cụ thiết thực."
+   }
+  },
+  {
+   "word": "急激",
+   "pos": "adj",
+   "kana": "きゅうげき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "sudden; rapid",
+    "vi": "đột ngột, nhanh chóng"
+   },
+   "ex": {
+    "ja": "急激な気温の変化に注意してください。",
+    "en": "Please be careful of sudden changes in temperature.",
+    "vi": "Hãy chú ý đến sự thay đổi nhiệt độ đột ngột."
+   }
+  },
+  {
+   "word": "定期的に",
+   "pos": "adv",
+   "kana": "ていきてきに",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "regularly",
+    "vi": "định kỳ, thường xuyên"
+   },
+   "ex": {
+    "ja": "健康のため、定期的に運動しています。",
+    "en": "I exercise regularly for my health.",
+    "vi": "Tôi tập thể dục định kỳ vì sức khỏe."
+   }
+  },
+  {
+   "word": "すでに",
+   "pos": "adv",
+   "kana": "すでに",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "already",
+    "vi": "đã ... rồi"
+   },
+   "ex": {
+    "ja": "会議はすでに始まっています。",
+    "en": "The meeting has already started.",
+    "vi": "Cuộc họp đã bắt đầu rồi."
+   }
+  },
+  {
+   "word": "しかしながら",
+   "pos": "conj",
+   "kana": "しかしながら",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "however",
+    "vi": "tuy nhiên"
+   },
+   "ex": {
+    "ja": "薬は効きます。しかしながら、副作用もあります。",
+    "en": "The medicine works. However, it also has side effects.",
+    "vi": "Thuốc có tác dụng. Tuy nhiên, nó cũng có tác dụng phụ."
+   }
+  },
+  {
+   "word": "具体的には",
+   "pos": "expr",
+   "kana": "ぐたいてきには",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "specifically",
+    "vi": "cụ thể là"
+   },
+   "ex": {
+    "ja": "具体的には、毎日三十分歩くことです。",
+    "en": "Specifically, it means walking for thirty minutes every day.",
+    "vi": "Cụ thể là đi bộ ba mươi phút mỗi ngày."
+   }
+  },
+  {
+   "word": "寄与",
+   "pos": "noun",
+   "kana": "きよ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "contribution",
+    "vi": "sự đóng góp"
+   },
+   "ex": {
+    "ja": "彼の研究は医学の発展に寄与しました。",
+    "en": "His research contributed to the development of medicine.",
+    "vi": "Nghiên cứu của anh ấy đã đóng góp cho sự phát triển của y học."
+   }
+  },
+  {
+   "word": "貢献",
+   "pos": "noun",
+   "kana": "こうけん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "contribution",
+    "vi": "sự cống hiến"
+   },
+   "ex": {
+    "ja": "彼女は地域の活動に大きく貢献しました。",
+    "en": "She made a great contribution to community activities.",
+    "vi": "Cô ấy đã đóng góp lớn cho hoạt động cộng đồng."
+   }
+  },
+  {
+   "word": "対応",
+   "pos": "noun",
+   "kana": "たいおう",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "response; handling",
+    "vi": "cách xử lý, ứng phó"
+   },
+   "ex": {
+    "ja": "問題への対応が遅れてしまいました。",
+    "en": "The response to the problem was delayed.",
+    "vi": "Việc xử lý vấn đề đã bị chậm trễ."
+   }
+  },
+  {
+   "word": "特性",
+   "pos": "noun",
+   "kana": "とくせい",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "characteristic; property",
+    "vi": "đặc tính"
+   },
+   "ex": {
+    "ja": "この材料の特性を調べる必要があります。",
+    "en": "We need to investigate the characteristics of this material.",
+    "vi": "Cần tìm hiểu đặc tính của vật liệu này."
+   }
+  },
+  {
+   "word": "連絡",
+   "pos": "noun",
+   "kana": "れんらく",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "contact; communication",
+    "vi": "liên lạc"
+   },
+   "ex": {
+    "ja": "変更があればすぐに連絡してください。",
+    "en": "Please contact me immediately if there is a change.",
+    "vi": "Nếu có thay đổi, hãy liên lạc ngay."
+   }
+  },
+  {
+   "word": "参加",
+   "pos": "noun",
+   "kana": "さんか",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "participation",
+    "vi": "sự tham gia"
+   },
+   "ex": {
+    "ja": "会議への参加を希望する人は申し出てください。",
+    "en": "Those who wish to participate in the meeting, please let us know.",
+    "vi": "Ai muốn tham gia cuộc họp, hãy báo cho biết."
+   }
+  },
+  {
+   "word": "ご案内",
+   "pos": "noun",
+   "kana": "ごあんない",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "guidance; information",
+    "vi": "sự hướng dẫn, thông báo"
+   },
+   "ex": {
+    "ja": "会場のご案内をいたします。",
+    "en": "I will guide you to the venue.",
+    "vi": "Tôi sẽ hướng dẫn quý vị đến hội trường."
+   }
+  },
+  {
+   "word": "退職",
+   "pos": "noun",
+   "kana": "たいしょく",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "resignation; retirement",
+    "vi": "nghỉ việc, về hưu"
+   },
+   "ex": {
+    "ja": "彼は長年勤めた会社を退職しました。",
+    "en": "He retired from the company where he had worked for many years.",
+    "vi": "Anh ấy đã nghỉ việc ở công ty đã gắn bó nhiều năm."
+   }
+  },
+  {
+   "word": "ご確認",
+   "pos": "noun",
+   "kana": "ごかくにん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "your confirmation",
+    "vi": "sự xác nhận của quý vị"
+   },
+   "ex": {
+    "ja": "内容のご確認をお願いいたします。",
+    "en": "Please confirm the contents.",
+    "vi": "Xin quý vị xác nhận nội dung."
+   }
+  },
+  {
+   "word": "ご協力",
+   "pos": "noun",
+   "kana": "ごきょうりょく",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "your cooperation",
+    "vi": "sự hợp tác của quý vị"
+   },
+   "ex": {
+    "ja": "ご協力いただき、ありがとうございます。",
+    "en": "Thank you for your cooperation.",
+    "vi": "Xin cảm ơn sự hợp tác của quý vị."
+   }
+  },
+  {
+   "word": "ご理解",
+   "pos": "noun",
+   "kana": "ごりかい",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "your understanding",
+    "vi": "sự thông cảm của quý vị"
+   },
+   "ex": {
+    "ja": "ご理解いただけると助かります。",
+    "en": "We would appreciate your understanding.",
+    "vi": "Chúng tôi rất mong nhận được sự thông cảm của quý vị."
+   }
+  },
+  {
+   "word": "ご都合",
+   "pos": "noun",
+   "kana": "ごつごう",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "your convenience",
+    "vi": "lịch thuận tiện của quý vị"
+   },
+   "ex": {
+    "ja": "ご都合のよい日を教えてください。",
+    "en": "Please let me know a day that is convenient for you.",
+    "vi": "Hãy cho tôi biết ngày thuận tiện với quý vị."
+   }
+  },
+  {
+   "word": "もたらす",
+   "pos": "verb",
+   "kana": "もたらす",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "bring about",
+    "vi": "mang lại, gây ra"
+   },
+   "ex": {
+    "ja": "新しい技術は大きな変化をもたらしました。",
+    "en": "The new technology brought about great change.",
+    "vi": "Công nghệ mới đã mang lại thay đổi lớn."
+   }
+  },
+  {
+   "word": "取り上げる",
+   "pos": "verb",
+   "kana": "とりあげる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "take up a topic",
+    "vi": "đưa ra thảo luận"
+   },
+   "ex": {
+    "ja": "会議で環境問題を取り上げました。",
+    "en": "We took up environmental issues at the meeting.",
+    "vi": "Chúng tôi đã đưa vấn đề môi trường ra thảo luận trong cuộc họp."
+   }
+  },
+  {
+   "word": "思いやる",
+   "pos": "verb",
+   "kana": "おもいやる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "be considerate of",
+    "vi": "quan tâm, thông cảm"
+   },
+   "ex": {
+    "ja": "相手の気持ちを思いやることが大切です。",
+    "en": "It is important to be considerate of the other person's feelings.",
+    "vi": "Điều quan trọng là quan tâm đến cảm xúc của đối phương."
+   }
+  },
+  {
+   "word": "基づく",
+   "pos": "verb",
+   "kana": "もとづく",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "be based on",
+    "vi": "dựa trên"
+   },
+   "ex": {
+    "ja": "この計画は調査の結果に基づいています。",
+    "en": "This plan is based on the survey results.",
+    "vi": "Kế hoạch này dựa trên kết quả khảo sát."
+   }
+  },
+  {
+   "word": "乗り越える",
+   "pos": "verb",
+   "kana": "のりこえる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "overcome",
+    "vi": "vượt qua"
+   },
+   "ex": {
+    "ja": "彼女は多くの困難を乗り越えました。",
+    "en": "She overcame many difficulties.",
+    "vi": "Cô ấy đã vượt qua nhiều khó khăn."
+   }
+  },
+  {
+   "word": "取り組む",
+   "pos": "verb",
+   "kana": "とりくむ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "tackle; work on",
+    "vi": "giải quyết, bắt tay vào"
+   },
+   "ex": {
+    "ja": "私たちは新しい課題に取り組んでいます。",
+    "en": "We are working on a new task.",
+    "vi": "Chúng tôi đang giải quyết một nhiệm vụ mới."
+   }
+  },
+  {
+   "word": "思いつく",
+   "pos": "verb",
+   "kana": "おもいつく",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "come up with",
+    "vi": "nghĩ ra"
+   },
+   "ex": {
+    "ja": "よい方法を思いつくことができました。",
+    "en": "I was able to come up with a good method.",
+    "vi": "Tôi đã nghĩ ra một phương pháp tốt."
+   }
+  },
+  {
+   "word": "努める",
+   "pos": "verb",
+   "kana": "つとめる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "strive; endeavor",
+    "vi": "cố gắng"
+   },
+   "ex": {
+    "ja": "彼は約束を守るよう努めています。",
+    "en": "He strives to keep his promises.",
+    "vi": "Anh ấy cố gắng giữ lời hứa."
+   }
+  },
+  {
+   "word": "心がける",
+   "pos": "verb",
+   "kana": "こころがける",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "keep in mind; try",
+    "vi": "lưu tâm, cố gắng làm"
+   },
+   "ex": {
+    "ja": "健康のため、早寝早起きを心がけています。",
+    "en": "For my health, I try to go to bed and get up early.",
+    "vi": "Vì sức khỏe, tôi cố gắng ngủ sớm dậy sớm."
+   }
+  },
+  {
+   "word": "防ぐ",
+   "pos": "verb",
+   "kana": "ふせぐ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "prevent; defend against",
+    "vi": "phòng tránh, ngăn ngừa"
+   },
+   "ex": {
+    "ja": "事故を防ぐため、速度を落としましょう。",
+    "en": "Let's slow down to prevent accidents.",
+    "vi": "Hãy giảm tốc độ để phòng tránh tai nạn."
+   }
+  },
+  {
+   "word": "抑える",
+   "pos": "verb",
+   "kana": "おさえる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "suppress; keep down",
+    "vi": "kìm nén, hạn chế"
+   },
+   "ex": {
+    "ja": "彼は怒りを抑えて冷静に話しました。",
+    "en": "He suppressed his anger and spoke calmly.",
+    "vi": "Anh ấy kìm nén cơn giận và nói một cách bình tĩnh."
+   }
+  },
+  {
+   "word": "高める",
+   "pos": "verb",
+   "kana": "たかめる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "raise; enhance",
+    "vi": "nâng cao"
+   },
+   "ex": {
+    "ja": "読書は知識を高めるのに役立ちます。",
+    "en": "Reading helps increase knowledge.",
+    "vi": "Đọc sách giúp nâng cao kiến thức."
+   }
+  },
+  {
+   "word": "思い浮かべる",
+   "pos": "verb",
+   "kana": "おもいうかべる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "picture; recall",
+    "vi": "hình dung, nhớ lại"
+   },
+   "ex": {
+    "ja": "故郷の景色を思い浮かべました。",
+    "en": "I pictured the scenery of my hometown.",
+    "vi": "Tôi đã hình dung phong cảnh quê hương."
+   }
+  },
+  {
+   "word": "見なす",
+   "pos": "verb",
+   "kana": "みなす",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "regard as",
+    "vi": "coi là"
+   },
+   "ex": {
+    "ja": "この行為は規則違反と見なされます。",
+    "en": "This act is regarded as a rule violation.",
+    "vi": "Hành vi này được coi là vi phạm quy định."
+   }
+  },
+  {
+   "word": "引き起こす",
+   "pos": "verb",
+   "kana": "ひきおこす",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "cause; trigger",
+    "vi": "gây ra"
+   },
+   "ex": {
+    "ja": "不注意が大きな事故を引き起こしました。",
+    "en": "Carelessness caused a major accident.",
+    "vi": "Sự bất cẩn đã gây ra một tai nạn lớn."
+   }
+  },
+  {
+   "word": "なさる",
+   "pos": "verb",
+   "kana": "なさる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "do (honorific)",
+    "vi": "làm (kính ngữ)"
+   },
+   "ex": {
+    "ja": "先生は毎朝散歩をなさっています。",
+    "en": "The teacher takes a walk every morning.",
+    "vi": "Thầy cô đi dạo mỗi sáng."
+   }
+  },
+  {
+   "word": "おっしゃる",
+   "pos": "verb",
+   "kana": "おっしゃる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "say (honorific)",
+    "vi": "nói (kính ngữ)"
+   },
+   "ex": {
+    "ja": "先生は大切なことをおっしゃいました。",
+    "en": "The teacher said something important.",
+    "vi": "Thầy cô đã nói điều quan trọng."
+   }
+  },
+  {
+   "word": "参る",
+   "pos": "verb",
+   "kana": "まいる",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "go; come (humble)",
+    "vi": "đi, đến (khiêm nhường)"
+   },
+   "ex": {
+    "ja": "明日、そちらへ参ります。",
+    "en": "I will come to your place tomorrow.",
+    "vi": "Ngày mai tôi sẽ đến chỗ quý vị."
+   }
+  },
+  {
+   "word": "理想的",
+   "pos": "adj",
+   "kana": "りそうてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "ideal",
+    "vi": "lý tưởng"
+   },
+   "ex": {
+    "ja": "理想的な生活について考えました。",
+    "en": "I thought about an ideal life.",
+    "vi": "Tôi đã suy nghĩ về cuộc sống lý tưởng."
+   }
+  },
+  {
+   "word": "一般的",
+   "pos": "adj",
+   "kana": "いっぱんてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "general; common",
+    "vi": "thông thường, phổ biến"
+   },
+   "ex": {
+    "ja": "一般的な方法で問題を解きました。",
+    "en": "I solved the problem by a common method.",
+    "vi": "Tôi đã giải quyết vấn đề bằng phương pháp thông thường."
+   }
+  },
+  {
+   "word": "不可欠",
+   "pos": "adj",
+   "kana": "ふかけつ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "indispensable",
+    "vi": "không thể thiếu"
+   },
+   "ex": {
+    "ja": "水は生活に不可欠です。",
+    "en": "Water is indispensable for life.",
+    "vi": "Nước là không thể thiếu trong cuộc sống."
+   }
+  },
+  {
+   "word": "必須",
+   "pos": "adj",
+   "kana": "ひっす",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "essential; required",
+    "vi": "bắt buộc, thiết yếu"
+   },
+   "ex": {
+    "ja": "この資格は応募に必須です。",
+    "en": "This qualification is essential for applying.",
+    "vi": "Chứng chỉ này là bắt buộc khi ứng tuyển."
+   }
+  },
+  {
+   "word": "有益",
+   "pos": "adj",
+   "kana": "ゆうえき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "beneficial",
+    "vi": "hữu ích"
+   },
+   "ex": {
+    "ja": "この本は学生にとって有益です。",
+    "en": "This book is beneficial for students.",
+    "vi": "Cuốn sách này hữu ích cho học sinh."
+   }
+  },
+  {
+   "word": "極端",
+   "pos": "adj",
+   "kana": "きょくたん",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "extreme",
+    "vi": "cực đoan"
+   },
+   "ex": {
+    "ja": "極端な意見には注意が必要です。",
+    "en": "We need to be careful with extreme opinions.",
+    "vi": "Cần cẩn thận với những ý kiến cực đoan."
+   }
+  },
+  {
+   "word": "積極的",
+   "pos": "adj",
+   "kana": "せっきょくてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "positive; proactive",
+    "vi": "tích cực, chủ động"
+   },
+   "ex": {
+    "ja": "彼女は会議で積極的に意見を述べます。",
+    "en": "She actively expresses her opinions in meetings.",
+    "vi": "Cô ấy tích cực bày tỏ ý kiến trong cuộc họp."
+   }
+  },
+  {
+   "word": "特殊",
+   "pos": "adj",
+   "kana": "とくしゅ",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "special",
+    "vi": "đặc biệt"
+   },
+   "ex": {
+    "ja": "特殊な道具が必要な作業です。",
+    "en": "This is work that requires special tools.",
+    "vi": "Đây là công việc cần dụng cụ đặc biệt."
+   }
+  },
+  {
+   "word": "私的",
+   "pos": "adj",
+   "kana": "してき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "private; personal",
+    "vi": "cá nhân, riêng tư"
+   },
+   "ex": {
+    "ja": "私的な理由で会議を欠席しました。",
+    "en": "I was absent from the meeting for personal reasons.",
+    "vi": "Tôi đã vắng mặt trong cuộc họp vì lý do cá nhân."
+   }
+  },
+  {
+   "word": "迅速",
+   "pos": "adj",
+   "kana": "じんそく",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "prompt; quick",
+    "vi": "nhanh chóng, kịp thời"
+   },
+   "ex": {
+    "ja": "迅速な対応が求められています。",
+    "en": "A prompt response is required.",
+    "vi": "Cần có sự ứng phó nhanh chóng."
+   }
+  },
+  {
+   "word": "具体的",
+   "pos": "adj",
+   "kana": "ぐたいてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "concrete; specific",
+    "vi": "cụ thể"
+   },
+   "ex": {
+    "ja": "具体的な例を挙げて説明してください。",
+    "en": "Please explain by giving concrete examples.",
+    "vi": "Hãy giải thích bằng cách đưa ra ví dụ cụ thể."
+   }
+  },
+  {
+   "word": "現実的",
+   "pos": "adj",
+   "kana": "げんじつてき",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "realistic",
+    "vi": "thực tế"
+   },
+   "ex": {
+    "ja": "現実的な計画を立てることが大切です。",
+    "en": "It is important to make a realistic plan.",
+    "vi": "Điều quan trọng là lập kế hoạch thực tế."
+   }
+  },
+  {
+   "word": "それに加えて",
+   "pos": "conj",
+   "kana": "それにくわえて",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "in addition; moreover",
+    "vi": "hơn nữa, thêm vào đó"
+   },
+   "ex": {
+    "ja": "それに加えて、費用も安くなりました。",
+    "en": "In addition, the cost also became cheaper.",
+    "vi": "Hơn nữa, chi phí cũng đã rẻ hơn."
+   }
+  },
+  {
+   "word": "次第に",
+   "pos": "adv",
+   "kana": "しだいに",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "gradually",
+    "vi": "dần dần"
+   },
+   "ex": {
+    "ja": "空は次第に暗くなっていきました。",
+    "en": "The sky gradually grew darker.",
+    "vi": "Bầu trời dần tối đi."
+   }
+  },
+  {
+   "word": "頻繁に",
+   "pos": "adv",
+   "kana": "ひんぱんに",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "frequently",
+    "vi": "thường xuyên"
+   },
+   "ex": {
+    "ja": "彼は頻繁に図書館を利用します。",
+    "en": "He frequently uses the library.",
+    "vi": "Anh ấy thường xuyên sử dụng thư viện."
+   }
+  },
+  {
+   "word": "まれに",
+   "pos": "adv",
+   "kana": "まれに",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "rarely",
+    "vi": "hiếm khi"
+   },
+   "ex": {
+    "ja": "この地域では雪がまれに降ります。",
+    "en": "Snow rarely falls in this area.",
+    "vi": "Ở khu vực này tuyết hiếm khi rơi."
+   }
+  },
+  {
+   "word": "同様に",
+   "pos": "adv",
+   "kana": "どうように",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "similarly",
+    "vi": "tương tự"
+   },
+   "ex": {
+    "ja": "同様に、子どもにも分かりやすく説明しました。",
+    "en": "Similarly, I explained it in a way children could understand.",
+    "vi": "Tương tự, tôi đã giải thích dễ hiểu cho trẻ em."
+   }
+  },
+  {
+   "word": "ちなみに",
+   "pos": "adv",
+   "kana": "ちなみに",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "by the way",
+    "vi": "nhân tiện"
+   },
+   "ex": {
+    "ja": "ちなみに、この店は日曜日が休みです。",
+    "en": "By the way, this shop is closed on Sundays.",
+    "vi": "Nhân tiện, cửa hàng này đóng cửa vào Chủ nhật."
+   }
+  },
+  {
+   "word": "恐れ入ります",
+   "pos": "expr",
+   "kana": "おそれいります",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "excuse me; thank you",
+    "vi": "xin lỗi, cảm phiền"
+   },
+   "ex": {
+    "ja": "恐れ入りますが、もう一度お願いできますか。",
+    "en": "Excuse me, could you please do it once more?",
+    "vi": "Xin lỗi, quý vị có thể làm lại một lần nữa không?"
+   }
+  },
+  {
+   "word": "お待たせしました",
+   "pos": "expr",
+   "kana": "おまたせしました",
+   "jlpt": 2,
+   "level": "B2",
+   "gl": {
+    "en": "sorry to keep you waiting",
+    "vi": "xin lỗi đã để chờ"
+   },
+   "ex": {
+    "ja": "お待たせしました。すぐにご案内いたします。",
+    "en": "Sorry to keep you waiting. I will guide you right away.",
+    "vi": "Xin lỗi đã để quý vị chờ. Tôi sẽ hướng dẫn ngay."
+   }
+  },
+  {
+   "word": "理念",
+   "pos": "noun",
+   "kana": "りねん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "guiding principle",
+    "vi": "triết lý cốt lõi"
+   },
+   "ex": {
+    "ja": "この学校は自主性を重んじる理念を掲げている。",
+    "en": "This school upholds a principle of valuing independence.",
+    "vi": "Trường này đề cao triết lý coi trọng tính tự chủ."
+   }
+  },
+  {
+   "word": "枠組み",
+   "pos": "noun",
+   "kana": "わくぐみ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "framework; structure",
+    "vi": "khuôn khổ, khung"
+   },
+   "ex": {
+    "ja": "新しい制度の枠組みを来月までに決める。",
+    "en": "We will decide the framework for the new system by next month.",
+    "vi": "Chúng ta sẽ quyết định khuôn khổ của chế độ mới trước tháng sau."
+   }
+  },
+  {
+   "word": "根拠",
+   "pos": "noun",
+   "kana": "こんきょ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "grounds; basis",
+    "vi": "căn cứ"
+   },
+   "ex": {
+    "ja": "その主張には明確な根拠が欠けている。",
+    "en": "That claim lacks clear grounds.",
+    "vi": "Luận điểm đó thiếu căn cứ rõ ràng."
+   }
+  },
+  {
+   "word": "論拠",
+   "pos": "noun",
+   "kana": "ろんきょ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "argument; logical basis",
+    "vi": "luận cứ"
+   },
+   "ex": {
+    "ja": "筆者は資料を示して論拠を補強した。",
+    "en": "The author strengthened the argument by presenting materials.",
+    "vi": "Tác giả đã củng cố luận cứ bằng cách đưa ra tài liệu."
+   }
+  },
+  {
+   "word": "仮説",
+   "pos": "noun",
+   "kana": "かせつ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "hypothesis",
+    "vi": "giả thuyết"
+   },
+   "ex": {
+    "ja": "実験の結果は当初の仮説を裏付けた。",
+    "en": "The experiment results supported the initial hypothesis.",
+    "vi": "Kết quả thí nghiệm đã ủng hộ giả thuyết ban đầu."
+   }
+  },
+  {
+   "word": "実証",
+   "pos": "noun",
+   "kana": "じっしょう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "empirical proof",
+    "vi": "chứng minh thực nghiệm"
+   },
+   "ex": {
+    "ja": "理論だけでなく実証も求められる。",
+    "en": "Not only theory but also empirical proof is required.",
+    "vi": "Không chỉ lý thuyết mà còn cần chứng minh thực nghiệm."
+   }
+  },
+  {
+   "word": "要因",
+   "pos": "noun",
+   "kana": "よういん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "factor; cause",
+    "vi": "yếu tố, nguyên nhân"
+   },
+   "ex": {
+    "ja": "価格の上昇には複数の要因がある。",
+    "en": "There are several factors behind the price rise.",
+    "vi": "Có nhiều yếu tố dẫn đến việc giá tăng."
+   }
+  },
+  {
+   "word": "推移",
+   "pos": "noun",
+   "kana": "すいい",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "transition over time",
+    "vi": "sự chuyển biến theo thời gian"
+   },
+   "ex": {
+    "ja": "人口の推移をグラフで確認した。",
+    "en": "I checked population changes over time in a graph.",
+    "vi": "Tôi đã kiểm tra sự chuyển biến dân số qua biểu đồ."
+   }
+  },
+  {
+   "word": "変遷",
+   "pos": "noun",
+   "kana": "へんせん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "historical change; transition",
+    "vi": "quá trình thay đổi"
+   },
+   "ex": {
+    "ja": "制度の変遷を時代ごとに追った。",
+    "en": "I traced changes in the system by period.",
+    "vi": "Tôi đã theo dõi quá trình thay đổi của chế độ theo từng thời kỳ."
+   }
+  },
+  {
+   "word": "衰退",
+   "pos": "noun",
+   "kana": "すいたい",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "decline; decay",
+    "vi": "suy thoái, suy tàn"
+   },
+   "ex": {
+    "ja": "その産業は長く衰退が続いている。",
+    "en": "That industry has been in decline for a long time.",
+    "vi": "Ngành đó đã suy thoái trong thời gian dài."
+   }
+  },
+  {
+   "word": "浸透",
+   "pos": "noun",
+   "kana": "しんとう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "permeation; spread",
+    "vi": "sự thấm sâu, lan tỏa"
+   },
+   "ex": {
+    "ja": "新しい考え方が社会に浸透した。",
+    "en": "The new idea spread throughout society.",
+    "vi": "Tư tưởng mới đã lan tỏa sâu vào xã hội."
+   }
+  },
+  {
+   "word": "定着",
+   "pos": "noun",
+   "kana": "ていちゃく",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "establishment; taking root",
+    "vi": "sự định hình, bén rễ"
+   },
+   "ex": {
+    "ja": "在宅勤務が職場に定着しつつある。",
+    "en": "Working from home is taking root in workplaces.",
+    "vi": "Làm việc tại nhà đang dần trở thành thông lệ ở nơi làm việc."
+   }
+  },
+  {
+   "word": "拡充",
+   "pos": "noun",
+   "kana": "かくじゅう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "expansion; enhancement",
+    "vi": "mở rộng, tăng cường"
+   },
+   "ex": {
+    "ja": "支援体制の拡充が急がれている。",
+    "en": "Expanding the support system is urgent.",
+    "vi": "Việc tăng cường hệ thống hỗ trợ đang rất cấp thiết."
+   }
+  },
+  {
+   "word": "施行",
+   "pos": "noun",
+   "kana": "しこう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "coming into effect",
+    "vi": "thi hành, có hiệu lực"
+   },
+   "ex": {
+    "ja": "新しい法律は来春から施行される。",
+    "en": "The new law will come into effect next spring.",
+    "vi": "Luật mới sẽ có hiệu lực từ mùa xuân tới."
+   }
+  },
+  {
+   "word": "制定",
+   "pos": "noun",
+   "kana": "せいてい",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "enactment; establishment",
+    "vi": "ban hành, thiết lập"
+   },
+   "ex": {
+    "ja": "安全に関する規則が新たに制定された。",
+    "en": "New rules concerning safety were enacted.",
+    "vi": "Quy định mới về an toàn đã được ban hành."
+   }
+  },
+  {
+   "word": "廃止",
+   "pos": "noun",
+   "kana": "はいし",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "abolition",
+    "vi": "bãi bỏ"
+   },
+   "ex": {
+    "ja": "古い制度の廃止が正式に決まった。",
+    "en": "Abolishing the old system was officially decided.",
+    "vi": "Việc bãi bỏ chế độ cũ đã được chính thức quyết định."
+   }
+  },
+  {
+   "word": "推進",
+   "pos": "noun",
+   "kana": "すいしん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "promotion; advancement",
+    "vi": "thúc đẩy"
+   },
+   "ex": {
+    "ja": "改革の推進には市民の協力が要る。",
+    "en": "Promoting reform requires citizens' cooperation.",
+    "vi": "Thúc đẩy cải cách cần sự hợp tác của người dân."
+   }
+  },
+  {
+   "word": "抑制",
+   "pos": "noun",
+   "kana": "よくせい",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "restraint; suppression",
+    "vi": "kiềm chế, ngăn chặn"
+   },
+   "ex": {
+    "ja": "物価の上昇を抑制する策が議論された。",
+    "en": "Measures to restrain price rises were discussed.",
+    "vi": "Các biện pháp kiềm chế giá tăng đã được thảo luận."
+   }
+  },
+  {
+   "word": "阻止",
+   "pos": "noun",
+   "kana": "そし",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "prevention; blocking",
+    "vi": "ngăn chặn"
+   },
+   "ex": {
+    "ja": "感染の拡大を阻止するために対策を取った。",
+    "en": "Measures were taken to prevent the spread of infection.",
+    "vi": "Đã thực hiện biện pháp để ngăn chặn lây nhiễm lan rộng."
+   }
+  },
+  {
+   "word": "措置",
+   "pos": "noun",
+   "kana": "そち",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "measure; step",
+    "vi": "biện pháp xử lý"
+   },
+   "ex": {
+    "ja": "政府は緊急の措置を発表した。",
+    "en": "The government announced emergency measures.",
+    "vi": "Chính phủ đã công bố biện pháp khẩn cấp."
+   }
+  },
+  {
+   "word": "論点",
+   "pos": "noun",
+   "kana": "ろんてん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "point of discussion",
+    "vi": "điểm thảo luận"
+   },
+   "ex": {
+    "ja": "会議では三つの論点が示された。",
+    "en": "Three points for discussion were presented at the meeting.",
+    "vi": "Tại cuộc họp, ba điểm thảo luận đã được nêu ra."
+   }
+  },
+  {
+   "word": "争点",
+   "pos": "noun",
+   "kana": "そうてん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "issue in dispute",
+    "vi": "điểm tranh luận"
+   },
+   "ex": {
+    "ja": "選挙の最大の争点は経済政策だった。",
+    "en": "The biggest election issue was economic policy.",
+    "vi": "Điểm tranh luận lớn nhất của cuộc bầu cử là chính sách kinh tế."
+   }
+  },
+  {
+   "word": "側面",
+   "pos": "noun",
+   "kana": "そくめん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "aspect; side",
+    "vi": "khía cạnh"
+   },
+   "ex": {
+    "ja": "この問題には経済的な側面もある。",
+    "en": "This problem also has an economic aspect.",
+    "vi": "Vấn đề này cũng có khía cạnh kinh tế."
+   }
+  },
+  {
+   "word": "局面",
+   "pos": "noun",
+   "kana": "きょくめん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "phase; situation",
+    "vi": "cục diện, giai đoạn"
+   },
+   "ex": {
+    "ja": "交渉は新たな局面に入った。",
+    "en": "The negotiations entered a new phase.",
+    "vi": "Cuộc đàm phán đã bước sang cục diện mới."
+   }
+  },
+  {
+   "word": "情勢",
+   "pos": "noun",
+   "kana": "じょうせい",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "situation; state of affairs",
+    "vi": "tình hình, cục thế"
+   },
+   "ex": {
+    "ja": "国際情勢は依然として不安定だ。",
+    "en": "The international situation remains unstable.",
+    "vi": "Tình hình quốc tế vẫn bất ổn."
+   }
+  },
+  {
+   "word": "実態",
+   "pos": "noun",
+   "kana": "じったい",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "actual condition; reality",
+    "vi": "thực trạng"
+   },
+   "ex": {
+    "ja": "調査で労働環境の実態が明らかになった。",
+    "en": "The survey revealed the actual state of the working environment.",
+    "vi": "Khảo sát đã làm rõ thực trạng môi trường lao động."
+   }
+  },
+  {
+   "word": "展望",
+   "pos": "noun",
+   "kana": "てんぼう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "outlook; prospect",
+    "vi": "triển vọng, viễn cảnh"
+   },
+   "ex": {
+    "ja": "将来の展望を示す報告書が公表された。",
+    "en": "A report showing future prospects was published.",
+    "vi": "Báo cáo nêu triển vọng tương lai đã được công bố."
+   }
+  },
+  {
+   "word": "指標",
+   "pos": "noun",
+   "kana": "しひょう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "indicator; index",
+    "vi": "chỉ số, chỉ tiêu"
+   },
+   "ex": {
+    "ja": "失業率は景気の重要な指標だ。",
+    "en": "The unemployment rate is an important economic indicator.",
+    "vi": "Tỷ lệ thất nghiệp là chỉ số kinh tế quan trọng."
+   }
+  },
+  {
+   "word": "領域",
+   "pos": "noun",
+   "kana": "りょういき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "domain; field",
+    "vi": "lĩnh vực, phạm vi"
+   },
+   "ex": {
+    "ja": "彼は数学の新たな領域を開拓した。",
+    "en": "He pioneered a new field of mathematics.",
+    "vi": "Ông ấy đã mở ra lĩnh vực mới trong toán học."
+   }
+  },
+  {
+   "word": "施策",
+   "pos": "noun",
+   "kana": "しさく",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "policy measure",
+    "vi": "chính sách, biện pháp"
+   },
+   "ex": {
+    "ja": "子育て支援の施策が拡充された。",
+    "en": "Child-rearing support measures were expanded.",
+    "vi": "Các biện pháp hỗ trợ nuôi dạy con đã được tăng cường."
+   }
+  },
+  {
+   "word": "位置づける",
+   "pos": "verb",
+   "kana": "いちづける",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to position; to define",
+    "vi": "định vị, xác định vị trí"
+   },
+   "ex": {
+    "ja": "本書はその事件を転換点と位置づけている。",
+    "en": "This book positions that incident as a turning point.",
+    "vi": "Cuốn sách này xác định sự kiện đó là bước ngoặt."
+   }
+  },
+  {
+   "word": "解明する",
+   "pos": "verb",
+   "kana": "かいめいする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to clarify; to elucidate",
+    "vi": "làm sáng tỏ"
+   },
+   "ex": {
+    "ja": "原因を解明することが研究の目的だ。",
+    "en": "Clarifying the cause is the purpose of the research.",
+    "vi": "Làm sáng tỏ nguyên nhân là mục đích của nghiên cứu."
+   }
+  },
+  {
+   "word": "模索する",
+   "pos": "verb",
+   "kana": "もさくする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to search for solutions",
+    "vi": "tìm kiếm, mò mẫm tìm"
+   },
+   "ex": {
+    "ja": "両者は合意への道を模索する姿勢を示した。",
+    "en": "Both sides showed a stance of searching for a path to agreement.",
+    "vi": "Hai bên đã thể hiện thái độ tìm kiếm con đường đi đến thỏa thuận."
+   }
+  },
+  {
+   "word": "提唱する",
+   "pos": "verb",
+   "kana": "ていしょうする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to advocate; to propose",
+    "vi": "đề xướng, chủ trương"
+   },
+   "ex": {
+    "ja": "彼は教育改革を提唱する論文を発表した。",
+    "en": "He published a paper advocating educational reform.",
+    "vi": "Ông ấy đã công bố bài viết đề xướng cải cách giáo dục."
+   }
+  },
+  {
+   "word": "要請する",
+   "pos": "verb",
+   "kana": "ようせいする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to request formally",
+    "vi": "yêu cầu chính thức"
+   },
+   "ex": {
+    "ja": "市は国に支援を要請する文書を送った。",
+    "en": "The city sent a document formally requesting support from the national government.",
+    "vi": "Thành phố đã gửi văn bản chính thức yêu cầu chính phủ hỗ trợ."
+   }
+  },
+  {
+   "word": "勧告する",
+   "pos": "verb",
+   "kana": "かんこくする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to recommend; to advise",
+    "vi": "khuyến nghị"
+   },
+   "ex": {
+    "ja": "委員会は制度の見直しを勧告する報告書を出した。",
+    "en": "The committee issued a report recommending a review of the system.",
+    "vi": "Ủy ban đã đưa ra báo cáo khuyến nghị xem xét lại chế độ."
+   }
+  },
+  {
+   "word": "統括する",
+   "pos": "verb",
+   "kana": "とうかつする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to oversee overall",
+    "vi": "quản lý tổng thể"
+   },
+   "ex": {
+    "ja": "彼は事業全体を統括する立場にある。",
+    "en": "He is in a position to oversee the entire business.",
+    "vi": "Ông ấy ở vị trí quản lý tổng thể toàn bộ hoạt động kinh doanh."
+   }
+  },
+  {
+   "word": "批准する",
+   "pos": "verb",
+   "kana": "ひじゅんする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to ratify",
+    "vi": "phê chuẩn"
+   },
+   "ex": {
+    "ja": "議会は条約を批准する手続きに入った。",
+    "en": "Parliament began procedures to ratify the treaty.",
+    "vi": "Quốc hội đã bắt đầu thủ tục phê chuẩn hiệp ước."
+   }
+  },
+  {
+   "word": "顕著",
+   "pos": "adj",
+   "kana": "けんちょ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "remarkable; striking",
+    "vi": "rõ rệt, nổi bật"
+   },
+   "ex": {
+    "ja": "その効果は若い世代に顕著に現れた。",
+    "en": "The effect appeared markedly among younger generations.",
+    "vi": "Hiệu quả đó thể hiện rõ rệt ở thế hệ trẻ."
+   }
+  },
+  {
+   "word": "画期的",
+   "pos": "adj",
+   "kana": "かっきてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "groundbreaking; epoch-making",
+    "vi": "mang tính đột phá"
+   },
+   "ex": {
+    "ja": "これは画期的な発見として評価された。",
+    "en": "This was praised as a groundbreaking discovery.",
+    "vi": "Đây được đánh giá là phát hiện mang tính đột phá."
+   }
+  },
+  {
+   "word": "普遍的",
+   "pos": "adj",
+   "kana": "ふへんてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "universal",
+    "vi": "phổ quát"
+   },
+   "ex": {
+    "ja": "自由は普遍的な価値とされている。",
+    "en": "Freedom is regarded as a universal value.",
+    "vi": "Tự do được coi là giá trị phổ quát."
+   }
+  },
+  {
+   "word": "抽象的",
+   "pos": "adj",
+   "kana": "ちゅうしょうてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "abstract",
+    "vi": "trừu tượng"
+   },
+   "ex": {
+    "ja": "説明が抽象的で分かりにくい。",
+    "en": "The explanation is abstract and hard to understand.",
+    "vi": "Lời giải thích trừu tượng và khó hiểu."
+   }
+  },
+  {
+   "word": "客観的",
+   "pos": "adj",
+   "kana": "きゃっかんてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "objective",
+    "vi": "khách quan"
+   },
+   "ex": {
+    "ja": "客観的な資料に基づいて判断すべきだ。",
+    "en": "We should judge based on objective materials.",
+    "vi": "Nên phán đoán dựa trên tài liệu khách quan."
+   }
+  },
+  {
+   "word": "論理的",
+   "pos": "adj",
+   "kana": "ろんりてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "logical",
+    "vi": "có tính logic"
+   },
+   "ex": {
+    "ja": "彼は論理的に意見を述べた。",
+    "en": "He stated his opinion logically.",
+    "vi": "Anh ấy đã trình bày ý kiến một cách logic."
+   }
+  },
+  {
+   "word": "潜在的",
+   "pos": "adj",
+   "kana": "せんざいてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "potential; latent",
+    "vi": "tiềm ẩn"
+   },
+   "ex": {
+    "ja": "その地域には潜在的な需要がある。",
+    "en": "That region has potential demand.",
+    "vi": "Khu vực đó có nhu cầu tiềm ẩn."
+   }
+  },
+  {
+   "word": "あくまで",
+   "pos": "adv",
+   "kana": "あくまで",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "strictly; to the end",
+    "vi": "đến cùng, tuyệt đối"
+   },
+   "ex": {
+    "ja": "彼はあくまで自分の主張を曲げなかった。",
+    "en": "He refused to yield his claim to the end.",
+    "vi": "Anh ấy nhất quyết không nhượng bộ luận điểm của mình đến cùng."
+   }
+  },
+  {
+   "word": "そもそも",
+   "pos": "adv",
+   "kana": "そもそも",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "in the first place",
+    "vi": "vốn dĩ, ngay từ đầu"
+   },
+   "ex": {
+    "ja": "そもそも計画自体に無理があった。",
+    "en": "The plan itself was unreasonable in the first place.",
+    "vi": "Vốn dĩ bản thân kế hoạch đã không hợp lý."
+   }
+  },
+  {
+   "word": "とりわけ",
+   "pos": "adv",
+   "kana": "とりわけ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "especially; above all",
+    "vi": "đặc biệt là"
+   },
+   "ex": {
+    "ja": "とりわけ若者の間で人気が高い。",
+    "en": "It is especially popular among young people.",
+    "vi": "Nó đặc biệt được giới trẻ ưa chuộng."
+   }
+  },
+  {
+   "word": "ひいては",
+   "pos": "adv",
+   "kana": "ひいては",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "and by extension",
+    "vi": "và xa hơn là, qua đó"
+   },
+   "ex": {
+    "ja": "地域の発展はひいては国の利益になる。",
+    "en": "Regional development, by extension, benefits the country.",
+    "vi": "Sự phát triển của địa phương, qua đó, mang lại lợi ích cho đất nước."
+   }
+  },
+  {
+   "word": "もはや",
+   "pos": "adv",
+   "kana": "もはや",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "already; no longer",
+    "vi": "không còn nữa"
+   },
+   "ex": {
+    "ja": "もはや議論の余地はない。",
+    "en": "There is no longer room for discussion.",
+    "vi": "Không còn chỗ cho tranh luận nữa."
+   }
+  },
+  {
+   "word": "価値観",
+   "pos": "noun",
+   "kana": "かちかん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "sense of values",
+    "vi": "hệ giá trị, quan niệm giá trị"
+   },
+   "ex": {
+    "ja": "世代によって価値観は大きく異なる。",
+    "en": "Values differ greatly by generation.",
+    "vi": "Hệ giá trị khác nhau nhiều theo thế hệ."
+   }
+  },
+  {
+   "word": "先入観",
+   "pos": "noun",
+   "kana": "せんにゅうかん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "preconception; prejudice",
+    "vi": "định kiến sẵn có"
+   },
+   "ex": {
+    "ja": "先入観を持たずに話を聞くべきだ。",
+    "en": "We should listen without preconceptions.",
+    "vi": "Nên lắng nghe mà không mang định kiến sẵn có."
+   }
+  },
+  {
+   "word": "偏見",
+   "pos": "noun",
+   "kana": "へんけん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "prejudice; bias",
+    "vi": "thành kiến, thiên kiến"
+   },
+   "ex": {
+    "ja": "偏見をなくすには対話が欠かせない。",
+    "en": "Dialogue is essential to eliminate prejudice.",
+    "vi": "Đối thoại là không thể thiếu để xóa bỏ thành kiến."
+   }
+  },
+  {
+   "word": "促す",
+   "pos": "verb",
+   "kana": "うながす",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to urge; to prompt",
+    "vi": "thúc giục, thúc đẩy"
+   },
+   "ex": {
+    "ja": "政府は企業に投資を促した。",
+    "en": "The government urged companies to invest.",
+    "vi": "Chính phủ đã thúc giục doanh nghiệp đầu tư."
+   }
+  },
+  {
+   "word": "阻む",
+   "pos": "verb",
+   "kana": "はばむ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to block; to hinder",
+    "vi": "ngăn cản, cản trở"
+   },
+   "ex": {
+    "ja": "悪天候が復旧作業を阻んでいる。",
+    "en": "Bad weather is hindering restoration work.",
+    "vi": "Thời tiết xấu đang cản trở công tác khôi phục."
+   }
+  },
+  {
+   "word": "妨げる",
+   "pos": "verb",
+   "kana": "さまたげる",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to hinder; to obstruct",
+    "vi": "gây trở ngại"
+   },
+   "ex": {
+    "ja": "騒音が集中を妨げることがある。",
+    "en": "Noise can sometimes hinder concentration.",
+    "vi": "Tiếng ồn đôi khi gây trở ngại cho sự tập trung."
+   }
+  },
+  {
+   "word": "担う",
+   "pos": "verb",
+   "kana": "になう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to bear; to shoulder",
+    "vi": "đảm đương, gánh vác"
+   },
+   "ex": {
+    "ja": "若者が地域の未来を担っている。",
+    "en": "Young people are shouldering the region's future.",
+    "vi": "Giới trẻ đang gánh vác tương lai của địa phương."
+   }
+  },
+  {
+   "word": "携わる",
+   "pos": "verb",
+   "kana": "たずさわる",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to be involved in",
+    "vi": "tham gia, đảm nhiệm"
+   },
+   "ex": {
+    "ja": "彼女は長年教育に携わってきた。",
+    "en": "She has been involved in education for many years.",
+    "vi": "Cô ấy đã tham gia công tác giáo dục nhiều năm."
+   }
+  },
+  {
+   "word": "臨む",
+   "pos": "verb",
+   "kana": "のぞむ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to face; to attend",
+    "vi": "đối mặt, tham dự"
+   },
+   "ex": {
+    "ja": "選手は決勝に臨む姿勢を語った。",
+    "en": "The player described their mindset for the final.",
+    "vi": "Vận động viên chia sẻ tâm thế trước trận chung kết."
+   }
+  },
+  {
+   "word": "捉える",
+   "pos": "verb",
+   "kana": "とらえる",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to grasp; to capture",
+    "vi": "nắm bắt, nhìn nhận"
+   },
+   "ex": {
+    "ja": "現象を正確に捉える視点が重要だ。",
+    "en": "A perspective that grasps phenomena accurately is important.",
+    "vi": "Góc nhìn nắm bắt chính xác hiện tượng là quan trọng."
+   }
+  },
+  {
+   "word": "追求する",
+   "pos": "verb",
+   "kana": "ついきゅうする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to pursue",
+    "vi": "theo đuổi"
+   },
+   "ex": {
+    "ja": "企業は利益だけを追求すべきではない。",
+    "en": "Companies should not pursue profit alone.",
+    "vi": "Doanh nghiệp không nên chỉ theo đuổi lợi nhuận."
+   }
+  },
+  {
+   "word": "探究する",
+   "pos": "verb",
+   "kana": "たんきゅうする",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to inquire into",
+    "vi": "khám phá, tìm hiểu sâu"
+   },
+   "ex": {
+    "ja": "彼は真理を探究する姿勢を貫いた。",
+    "en": "He maintained an attitude of inquiring into truth.",
+    "vi": "Ông ấy kiên trì thái độ tìm hiểu sâu chân lý."
+   }
+  },
+  {
+   "word": "図る",
+   "pos": "verb",
+   "kana": "はかる",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to aim at; to plan",
+    "vi": "mưu cầu, hướng tới"
+   },
+   "ex": {
+    "ja": "両国は関係の改善を図っている。",
+    "en": "The two countries are aiming to improve relations.",
+    "vi": "Hai nước đang hướng tới cải thiện quan hệ."
+   }
+  },
+  {
+   "word": "志す",
+   "pos": "verb",
+   "kana": "こころざす",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to aspire to",
+    "vi": "lập chí, hướng tới"
+   },
+   "ex": {
+    "ja": "彼は医師を志して勉強に励んだ。",
+    "en": "He aspired to become a doctor and studied hard.",
+    "vi": "Anh ấy lập chí làm bác sĩ và chăm chỉ học tập."
+   }
+  },
+  {
+   "word": "掲げる",
+   "pos": "verb",
+   "kana": "かかげる",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to uphold; to display",
+    "vi": "nêu cao, giương cao"
+   },
+   "ex": {
+    "ja": "団体は平和の実現を目標に掲げた。",
+    "en": "The organization upheld realizing peace as its goal.",
+    "vi": "Tổ chức đã nêu cao mục tiêu thực hiện hòa bình."
+   }
+  },
+  {
+   "word": "打ち出す",
+   "pos": "verb",
+   "kana": "うちだす",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to launch; to present",
+    "vi": "đưa ra, tung ra"
+   },
+   "ex": {
+    "ja": "市は新たな支援策を打ち出した。",
+    "en": "The city launched new support measures.",
+    "vi": "Thành phố đã đưa ra biện pháp hỗ trợ mới."
+   }
+  },
+  {
+   "word": "働きかける",
+   "pos": "verb",
+   "kana": "はたらきかける",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to urge; to influence",
+    "vi": "tác động, vận động"
+   },
+   "ex": {
+    "ja": "彼は仲間に参加を働きかけた。",
+    "en": "He urged his colleagues to participate.",
+    "vi": "Anh ấy đã vận động đồng nghiệp tham gia."
+   }
+  },
+  {
+   "word": "呼びかける",
+   "pos": "verb",
+   "kana": "よびかける",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to call on; to appeal",
+    "vi": "kêu gọi"
+   },
+   "ex": {
+    "ja": "市長は市民に協力を呼びかけた。",
+    "en": "The mayor called on citizens to cooperate.",
+    "vi": "Thị trưởng đã kêu gọi người dân hợp tác."
+   }
+  },
+  {
+   "word": "委ねる",
+   "pos": "verb",
+   "kana": "ゆだねる",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to entrust",
+    "vi": "giao phó, ủy thác"
+   },
+   "ex": {
+    "ja": "判断は専門家の意見に委ねられた。",
+    "en": "The decision was left to expert opinion.",
+    "vi": "Quyết định được giao cho ý kiến của chuyên gia."
+   }
+  },
+  {
+   "word": "託す",
+   "pos": "verb",
+   "kana": "たくす",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to entrust",
+    "vi": "gửi gắm, ủy thác"
+   },
+   "ex": {
+    "ja": "彼は夢を次世代に託した。",
+    "en": "He entrusted his dream to the next generation.",
+    "vi": "Ông ấy gửi gắm ước mơ cho thế hệ sau."
+   }
+  },
+  {
+   "word": "背負う",
+   "pos": "verb",
+   "kana": "せおう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "to bear; to shoulder",
+    "vi": "gánh vác, mang trên lưng"
+   },
+   "ex": {
+    "ja": "彼は大きな責任を背負っている。",
+    "en": "He is shouldering a great responsibility.",
+    "vi": "Anh ấy đang gánh vác trách nhiệm lớn."
+   }
+  },
+  {
+   "word": "著しい",
+   "pos": "adj",
+   "kana": "いちじるしい",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "remarkable; considerable",
+    "vi": "đáng kể, rõ rệt"
+   },
+   "ex": {
+    "ja": "近年、技術の進歩は著しい。",
+    "en": "In recent years, technological progress has been remarkable.",
+    "vi": "Những năm gần đây, tiến bộ công nghệ rất đáng kể."
+   }
+  },
+  {
+   "word": "目覚ましい",
+   "pos": "adj",
+   "kana": "めざましい",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "remarkable; striking",
+    "vi": "nổi bật, ấn tượng"
+   },
+   "ex": {
+    "ja": "彼女の成長は目覚ましいものがある。",
+    "en": "Her growth is remarkable.",
+    "vi": "Sự trưởng thành của cô ấy rất ấn tượng."
+   }
+  },
+  {
+   "word": "圧倒的",
+   "pos": "adj",
+   "kana": "あっとうてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "overwhelming",
+    "vi": "áp đảo"
+   },
+   "ex": {
+    "ja": "その案は圧倒的な支持を得た。",
+    "en": "That proposal gained overwhelming support.",
+    "vi": "Đề xuất đó nhận được sự ủng hộ áp đảo."
+   }
+  },
+  {
+   "word": "独創的",
+   "pos": "adj",
+   "kana": "どくそうてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "original; creative",
+    "vi": "sáng tạo độc đáo"
+   },
+   "ex": {
+    "ja": "彼の独創的な発想が評価された。",
+    "en": "His original idea was highly praised.",
+    "vi": "Ý tưởng sáng tạo độc đáo của anh ấy được đánh giá cao."
+   }
+  },
+  {
+   "word": "斬新",
+   "pos": "adj",
+   "kana": "ざんしん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "novel; innovative",
+    "vi": "mới mẻ, tân tiến"
+   },
+   "ex": {
+    "ja": "斬新なデザインが注目を集めた。",
+    "en": "The novel design attracted attention.",
+    "vi": "Thiết kế mới mẻ đã thu hút sự chú ý."
+   }
+  },
+  {
+   "word": "主観的",
+   "pos": "adj",
+   "kana": "しゅかんてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "subjective",
+    "vi": "chủ quan"
+   },
+   "ex": {
+    "ja": "主観的な判断だけでは不十分だ。",
+    "en": "Subjective judgment alone is insufficient.",
+    "vi": "Chỉ phán đoán chủ quan là chưa đủ."
+   }
+  },
+  {
+   "word": "体系的",
+   "pos": "adj",
+   "kana": "たいけいてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "systematic",
+    "vi": "có hệ thống"
+   },
+   "ex": {
+    "ja": "体系的に学ぶことが大切です。",
+    "en": "It is important to learn systematically.",
+    "vi": "Học một cách có hệ thống là quan trọng."
+   }
+  },
+  {
+   "word": "生産的",
+   "pos": "adj",
+   "kana": "せいさんてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "productive",
+    "vi": "hiệu quả, năng suất"
+   },
+   "ex": {
+    "ja": "生産的な会議になりました。",
+    "en": "It was a productive meeting.",
+    "vi": "Đó là một cuộc họp hiệu quả."
+   }
+  },
+  {
+   "word": "消極的",
+   "pos": "adj",
+   "kana": "しょうきょくてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "passive; negative",
+    "vi": "tiêu cực, thụ động"
+   },
+   "ex": {
+    "ja": "彼は新しい提案に消極的だった。",
+    "en": "He was passive toward the new proposal.",
+    "vi": "Anh ấy tỏ ra thụ động trước đề xuất mới."
+   }
+  },
+  {
+   "word": "主体的",
+   "pos": "adj",
+   "kana": "しゅたいてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "proactive; independent",
+    "vi": "chủ động, tự chủ"
+   },
+   "ex": {
+    "ja": "学生が主体的に学ぶ環境を整える。",
+    "en": "We create an environment where students learn proactively.",
+    "vi": "Tạo môi trường để học sinh học tập chủ động."
+   }
+  },
+  {
+   "word": "自発的",
+   "pos": "adj",
+   "kana": "じはつてき",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "voluntary; spontaneous",
+    "vi": "tự phát, tự nguyện"
+   },
+   "ex": {
+    "ja": "住民の自発的な協力が広がった。",
+    "en": "Voluntary cooperation among residents spread.",
+    "vi": "Sự hợp tác tự nguyện của cư dân đã lan rộng."
+   }
+  },
+  {
+   "word": "漠然",
+   "pos": "adj",
+   "kana": "ばくぜん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "vague; obscure",
+    "vi": "mơ hồ"
+   },
+   "ex": {
+    "ja": "漠然とした不安を感じていた。",
+    "en": "I felt a vague anxiety.",
+    "vi": "Tôi cảm thấy một nỗi bất an mơ hồ."
+   }
+  },
+  {
+   "word": "緻密",
+   "pos": "adj",
+   "kana": "ちみつ",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "precise; meticulous",
+    "vi": "tỉ mỉ, chặt chẽ"
+   },
+   "ex": {
+    "ja": "緻密な計画が成功につながった。",
+    "en": "A meticulous plan led to success.",
+    "vi": "Kế hoạch tỉ mỉ chặt chẽ đã dẫn đến thành công."
+   }
+  },
+  {
+   "word": "明瞭",
+   "pos": "adj",
+   "kana": "めいりょう",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "clear; distinct",
+    "vi": "rõ ràng, rành mạch"
+   },
+   "ex": {
+    "ja": "明瞭な説明で理解が深まった。",
+    "en": "The clear explanation deepened understanding.",
+    "vi": "Lời giải thích rõ ràng giúp hiểu sâu hơn."
+   }
+  },
+  {
+   "word": "あえて",
+   "pos": "adv",
+   "kana": "あえて",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "deliberately; dare to",
+    "vi": "cố ý, dám"
+   },
+   "ex": {
+    "ja": "彼はあえて困難な道を選んだ。",
+    "en": "He deliberately chose the difficult path.",
+    "vi": "Anh ấy cố ý chọn con đường khó khăn."
+   }
+  },
+  {
+   "word": "いわば",
+   "pos": "adv",
+   "kana": "いわば",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "so to speak",
+    "vi": "có thể nói là, ví như"
+   },
+   "ex": {
+    "ja": "彼はチームのいわば頭脳だ。",
+    "en": "He is, so to speak, the brain of the team.",
+    "vi": "Anh ấy có thể nói là bộ não của đội."
+   }
+  },
+  {
+   "word": "反対に",
+   "pos": "adv",
+   "kana": "はんたいに",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "on the contrary",
+    "vi": "ngược lại"
+   },
+   "ex": {
+    "ja": "反対に、費用が増えました。",
+    "en": "On the contrary, costs increased.",
+    "vi": "Ngược lại, chi phí đã tăng."
+   }
+  },
+  {
+   "word": "かねて",
+   "pos": "adv",
+   "kana": "かねて",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "previously; for some time",
+    "vi": "từ trước, bấy lâu"
+   },
+   "ex": {
+    "ja": "かねてから計画していた旅行に出た。",
+    "en": "I went on a trip I had planned for some time.",
+    "vi": "Tôi đã đi chuyến du lịch đã lên kế hoạch từ trước."
+   }
+  },
+  {
+   "word": "さほど",
+   "pos": "adv",
+   "kana": "さほど",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "not so much",
+    "vi": "không đến mức, chẳng mấy"
+   },
+   "ex": {
+    "ja": "その問題はさほど深刻ではない。",
+    "en": "That problem is not so serious.",
+    "vi": "Vấn đề đó không nghiêm trọng đến mức ấy."
+   }
+  },
+  {
+   "word": "しきりに",
+   "pos": "adv",
+   "kana": "しきりに",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "repeatedly; frequently",
+    "vi": "liên tục, không ngừng"
+   },
+   "ex": {
+    "ja": "彼はしきりに時計を見ていた。",
+    "en": "He kept looking at his watch repeatedly.",
+    "vi": "Anh ấy liên tục nhìn đồng hồ."
+   }
+  },
+  {
+   "word": "じっくり",
+   "pos": "adv",
+   "kana": "じっくり",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "carefully; thoroughly",
+    "vi": "kỹ lưỡng, cẩn thận"
+   },
+   "ex": {
+    "ja": "じっくり考えてから答えてください。",
+    "en": "Please think carefully before answering.",
+    "vi": "Hãy suy nghĩ kỹ lưỡng rồi trả lời."
+   }
+  },
+  {
+   "word": "ただちに",
+   "pos": "adv",
+   "kana": "ただちに",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "immediately; at once",
+    "vi": "ngay lập tức"
+   },
+   "ex": {
+    "ja": "異常があればただちに報告してください。",
+    "en": "If there is anything abnormal, report it immediately.",
+    "vi": "Nếu có bất thường, hãy báo cáo ngay lập tức."
+   }
+  },
+  {
+   "word": "なおさら",
+   "pos": "adv",
+   "kana": "なおさら",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "even more",
+    "vi": "càng hơn nữa"
+   },
+   "ex": {
+    "ja": "雨の日はなおさら注意が必要だ。",
+    "en": "On rainy days, even more caution is needed.",
+    "vi": "Ngày mưa càng cần chú ý hơn nữa."
+   }
+  },
+  {
+   "word": "にわかに",
+   "pos": "adv",
+   "kana": "にわかに",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "suddenly; abruptly",
+    "vi": "đột ngột, bất chợt"
+   },
+   "ex": {
+    "ja": "空がにわかに暗くなった。",
+    "en": "The sky suddenly darkened.",
+    "vi": "Bầu trời đột ngột tối lại."
+   }
+  },
+  {
+   "word": "一目瞭然",
+   "pos": "expr",
+   "kana": "いちもくりょうぜん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "clear at a glance",
+    "vi": "rõ như ban ngày, nhìn là rõ"
+   },
+   "ex": {
+    "ja": "結果は一目瞭然だった。",
+    "en": "The result was clear at a glance.",
+    "vi": "Kết quả rõ như ban ngày."
+   }
+  },
+  {
+   "word": "試行錯誤",
+   "pos": "expr",
+   "kana": "しこうさくご",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "trial and error",
+    "vi": "thử và sai, mò mẫm thử nghiệm"
+   },
+   "ex": {
+    "ja": "試行錯誤を重ねて方法を見つけた。",
+    "en": "Through repeated trial and error, I found a method.",
+    "vi": "Qua nhiều lần thử và sai, tôi đã tìm ra phương pháp."
+   }
+  },
+  {
+   "word": "臨機応変",
+   "pos": "expr",
+   "kana": "りんきおうへん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "adapting to circumstances",
+    "vi": "ứng biến linh hoạt"
+   },
+   "ex": {
+    "ja": "臨機応変に対応することが求められる。",
+    "en": "We are required to respond flexibly according to circumstances.",
+    "vi": "Cần ứng phó linh hoạt tùy tình huống."
+   }
+  },
+  {
+   "word": "一長一短",
+   "pos": "expr",
+   "kana": "いっちょういったん",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "merits and demerits",
+    "vi": "có ưu có nhược"
+   },
+   "ex": {
+    "ja": "どの方法にも一長一短がある。",
+    "en": "Every method has merits and demerits.",
+    "vi": "Phương pháp nào cũng có ưu và nhược điểm."
+   }
+  },
+  {
+   "word": "言うまでもない",
+   "pos": "expr",
+   "kana": "いうまでもない",
+   "jlpt": 1,
+   "level": "C1",
+   "gl": {
+    "en": "needless to say",
+    "vi": "không cần phải nói"
+   },
+   "ex": {
+    "ja": "健康が大切なのは言うまでもない。",
+    "en": "Needless to say, health is important.",
+    "vi": "Không cần phải nói, sức khỏe rất quan trọng."
+   }
+  }
+ ]
+}
