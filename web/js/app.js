@@ -295,6 +295,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
     listen: ['listening', 'toeic'],
     'listen-test': 'listening',
     listening: 'listening',
+    longaudio: 'longaudio', // 🎧 bài nghe dài giọng người thật (docs/specs/long-audio-ingest.md)
     mediate: 'mediate',
     method: 'readings',
     mock: ['listening', 'writing', 'speak', 'mock'],
