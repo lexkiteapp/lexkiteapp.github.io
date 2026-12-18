@@ -1,0 +1,3731 @@
+{
+ "v": 1,
+ "tl": "es",
+ "status": "cho-dich",
+ "note": "Từ B2–C1 Muse (đợt 13), chờ CI điền gl 15 ngôn ngữ + IPA (espeak-ng) rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "convivencia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "living together; coexistence",
+   "ex": "La convivencia entre vecinos mejora con respeto y paciencia.",
+   "exEn": "Living together among neighbors improves with respect and patience.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "emigrante",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "emigrant",
+   "ex": "Cada emigrante mantiene contacto frecuente con su familia.",
+   "exEn": "Each emigrant keeps frequent contact with their family.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "costumbre",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "custom; habit",
+   "ex": "En mi familia tenemos la costumbre de cenar juntos.",
+   "exEn": "In my family we have the custom of having dinner together.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "derecho",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "right; law",
+   "ex": "Toda persona tiene derecho a una educación gratuita.",
+   "exEn": "Everyone has the right to a free education.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "matrimonio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "marriage",
+   "ex": "Ana y Carlos celebraron su matrimonio con amigos cercanos.",
+   "exEn": "Ana and Carlos celebrated their marriage with close friends.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "juventud",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "youth; young people",
+   "ex": "La juventud de la ciudad participa en actividades culturales.",
+   "exEn": "The city's young people take part in cultural activities.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "periodista",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "journalist",
+   "ex": "La periodista entrevistó a varios vecinos del barrio.",
+   "exEn": "The journalist interviewed several neighbors in the neighborhood.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "vivienda",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "housing; home",
+   "ex": "Buscar una vivienda cerca del centro cuesta mucho.",
+   "exEn": "Looking for housing near downtown costs a lot.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "peatón",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "pedestrian",
+   "ex": "Cada peatón debe cruzar por la esquina señalada.",
+   "exEn": "Every pedestrian must cross at the marked corner.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "reciclaje",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "recycling",
+   "ex": "Con el reciclaje, el vecindario produce menos basura.",
+   "exEn": "With recycling, the neighborhood produces less trash.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "beca",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "scholarship; grant",
+   "ex": "Emma recibió una beca para estudiar en la universidad.",
+   "exEn": "Emma received a scholarship to study at the university.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "asignatura",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "school subject",
+   "ex": "Mi asignatura favorita este año es la historia.",
+   "exEn": "My favorite subject this year is history.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "integración",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "integration; inclusion",
+   "ex": "La integración de nuevos vecinos fortalece la comunidad.",
+   "exEn": "The integration of new neighbors strengthens the community.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "estereotipo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "stereotype",
+   "ex": "Un estereotipo nunca describe bien a una persona.",
+   "exEn": "A stereotype never describes a person well.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "tolerancia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "tolerance",
+   "ex": "La tolerancia ayuda a convivir con personas diferentes.",
+   "exEn": "Tolerance helps us live alongside different people.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "voluntariado",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "volunteering; volunteer work",
+   "ex": "El voluntariado en la biblioteca reúne a muchos jóvenes.",
+   "exEn": "Volunteering at the library brings together many young people.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "ciudadanía",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "citizenship",
+   "ex": "Carlos obtuvo la ciudadanía después de varios años aquí.",
+   "exEn": "Carlos obtained citizenship after several years here.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "nacionalidad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nationality",
+   "ex": "En el formulario preguntan tu nacionalidad y tu dirección.",
+   "exEn": "On the form they ask your nationality and your address.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "acento",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "accent",
+   "ex": "Ana tiene un acento de otra región.",
+   "exEn": "Ana has an accent from another region.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "contraseña",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "password",
+   "ex": "Cambia tu contraseña si compartes la computadora familiar.",
+   "exEn": "Change your password if you share the family computer.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "convivir",
+   "pos": "verb",
+   "gl": "to live together; to coexist",
+   "ex": "Los estudiantes aprenden a convivir en la residencia universitaria.",
+   "exEn": "Students learn to live together in the university residence.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mudarse",
+   "pos": "verb",
+   "gl": "to move house",
+   "ex": "Ana quiere mudarse a un apartamento más luminoso.",
+   "exEn": "Ana wants to move to a brighter apartment.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "alquilar",
+   "pos": "verb",
+   "gl": "to rent",
+   "ex": "Vamos a alquilar una casa cerca de la escuela.",
+   "exEn": "We are going to rent a house near the school.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "compartir",
+   "pos": "verb",
+   "gl": "to share",
+   "ex": "Los hermanos comparten el cuarto durante las vacaciones.",
+   "exEn": "The siblings share the room during vacation.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "aprobar",
+   "pos": "verb",
+   "gl": "to pass; to approve",
+   "ex": "Carlos aprobó el examen final de matemáticas ayer.",
+   "exEn": "Carlos passed the final math exam yesterday.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "graduarse",
+   "pos": "verb",
+   "gl": "to graduate",
+   "ex": "Emma se gradúa de la universidad este mes.",
+   "exEn": "Emma graduates from the university this month.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "emigrar",
+   "pos": "verb",
+   "gl": "to emigrate",
+   "ex": "El tío de Carlos emigró buscando mejores oportunidades laborales.",
+   "exEn": "Carlos's uncle emigrated looking for better job opportunities.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "adaptarse",
+   "pos": "verb",
+   "gl": "to adapt; to adjust",
+   "ex": "Los niños se adaptan rápidamente a una escuela nueva.",
+   "exEn": "Children adapt quickly to a new school.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "integrarse",
+   "pos": "verb",
+   "gl": "to integrate; to fit in",
+   "ex": "Participar en deportes ayuda a integrarse en la comunidad.",
+   "exEn": "Participating in sports helps people fit into the community.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "pertenecer",
+   "pos": "verb",
+   "gl": "to belong",
+   "ex": "Este parque pertenece a todo el vecindario.",
+   "exEn": "This park belongs to the whole neighborhood.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "comunicarse",
+   "pos": "verb",
+   "gl": "to communicate",
+   "ex": "Nos comunicamos con la familia por mensajes diarios.",
+   "exEn": "We communicate with our family through daily messages.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "informar",
+   "pos": "verb",
+   "gl": "to inform; to report",
+   "ex": "Cada mañana, el periódico informa sobre el transporte urbano.",
+   "exEn": "Every morning, the newspaper reports on urban transportation.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "conectar",
+   "pos": "verb",
+   "gl": "to connect",
+   "ex": "La nueva ruta conecta el barrio con el centro.",
+   "exEn": "The new route connects the neighborhood with downtown.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "urbano",
+   "pos": "adj",
+   "gl": "urban",
+   "ex": "En las zonas alejadas, el transporte urbano es escaso.",
+   "exEn": "In outlying areas, urban transportation is scarce.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "público",
+   "pos": "adj",
+   "gl": "public",
+   "ex": "El parque público abre temprano todos los días.",
+   "exEn": "The public park opens early every day.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "social",
+   "pos": "adj",
+   "gl": "social",
+   "ex": "Alrededor del mercado gira la vida social del barrio.",
+   "exEn": "The neighborhood's social life revolves around the market.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "bilingüe",
+   "pos": "adj",
+   "gl": "bilingual",
+   "ex": "Una escuela bilingüe atrae a familias de varios países.",
+   "exEn": "A bilingual school attracts families from several countries.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "familiar",
+   "pos": "adj",
+   "gl": "family; familiar",
+   "ex": "A los vecinos les gusta el ambiente familiar de la cafetería.",
+   "exEn": "The neighbors like the family atmosphere of the café.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "disponible",
+   "pos": "adj",
+   "gl": "available",
+   "ex": "Hay una vivienda disponible en la calle principal.",
+   "exEn": "There is housing available on the main street.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "accesible",
+   "pos": "adj",
+   "gl": "accessible; affordable",
+   "ex": "El centro es accesible en autobús desde mi casa.",
+   "exEn": "Downtown is accessible by bus from my house.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "concurrido",
+   "pos": "adj",
+   "gl": "busy; crowded",
+   "ex": "Los sábados, el mercado está muy concurrido por la mañana.",
+   "exEn": "On Saturdays, the market is very crowded in the morning.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "responsable",
+   "pos": "adj",
+   "gl": "responsible",
+   "ex": "Una vecina responsable cuida las plantas del edificio.",
+   "exEn": "A responsible neighbor takes care of the building's plants.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "cotidiano",
+   "pos": "adj",
+   "gl": "daily; everyday",
+   "ex": "Muchos vecinos se cansan del ruido cotidiano de la calle.",
+   "exEn": "Many neighbors get tired of the everyday noise of the street.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "recientemente",
+   "pos": "adv",
+   "gl": "recently",
+   "ex": "Recientemente abrieron una biblioteca en nuestro barrio.",
+   "exEn": "Recently they opened a library in our neighborhood.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "probablemente",
+   "pos": "adv",
+   "gl": "probably",
+   "ex": "Probablemente Ana llegue temprano a la reunión familiar.",
+   "exEn": "Ana will probably arrive early at the family gathering.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "afortunadamente",
+   "pos": "adv",
+   "gl": "fortunately",
+   "ex": "Afortunadamente, la escuela queda cerca de nuestra casa.",
+   "exEn": "Fortunately, the school is near our house.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "durante",
+   "pos": "prep",
+   "gl": "during; for",
+   "ex": "Durante el verano, los niños juegan en el parque.",
+   "exEn": "During the summer, the children play in the park.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "red social",
+   "pos": "phrase",
+   "gl": "social network",
+   "ex": "Cada red social tiene reglas distintas para sus usuarios.",
+   "exEn": "Each social network has different rules for its users.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "llevarse bien",
+   "pos": "phrase",
+   "gl": "to get along well",
+   "ex": "Los vecinos se llevan bien y se ayudan siempre.",
+   "exEn": "The neighbors get along well and always help each other.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "hacer cola",
+   "pos": "phrase",
+   "gl": "to stand in line",
+   "ex": "Tuvimos que hacer cola para entrar al museo.",
+   "exEn": "We had to stand in line to enter the museum.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "nómina",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "payroll",
+   "ex": "La empresa paga la nómina cada quince días.",
+   "exEn": "The company pays the payroll every two weeks.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "contratación",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "hiring",
+   "ex": "La contratación de personal nuevo empieza el lunes próximo.",
+   "exEn": "The hiring of new staff starts next Monday.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "turno",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "shift; turn",
+   "ex": "Carlos trabaja en el turno de la noche esta semana.",
+   "exEn": "Carlos works the night shift this week.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "gasto",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "expense",
+   "ex": "El gasto mensual en transporte aumentó mucho últimamente.",
+   "exEn": "The monthly expense on transportation has increased a lot lately.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "factura",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "invoice; bill",
+   "ex": "Ana pidió la factura después de pagar la cena.",
+   "exEn": "Ana asked for the bill after paying for dinner.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "pérdida",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "loss",
+   "ex": "Durante el invierno, la tienda tuvo una pérdida importante.",
+   "exEn": "During the winter, the store had a significant loss.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "ahorro",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "saving; savings",
+   "ex": "Su ahorro mensual le permite viajar sin pedir préstamos.",
+   "exEn": "His monthly savings allow him to travel without taking out loans.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "reclamación",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "complaint; claim",
+   "ex": "Presenté una reclamación porque el producto llegó dañado ayer.",
+   "exEn": "I filed a complaint because the product arrived damaged yesterday.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "servicio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "service",
+   "ex": "En este hotel, el servicio fue amable y muy rápido.",
+   "exEn": "At this hotel, the service was friendly and very fast.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "reserva",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "reservation",
+   "ex": "Hice una reserva para dos noches en la costa.",
+   "exEn": "I made a reservation for two nights on the coast.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "equipaje",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "luggage",
+   "ex": "Mi equipaje llegó con retraso al aeropuerto de la ciudad.",
+   "exEn": "My luggage arrived late at the city airport.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "devolución",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "return; refund",
+   "ex": "La tienda acepta la devolución dentro de treinta días.",
+   "exEn": "The store accepts returns within thirty days.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "reembolso",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "refund",
+   "ex": "Solicité un reembolso por el vuelo cancelado la semana pasada.",
+   "exEn": "I requested a refund for the flight canceled last week.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "currículum",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "résumé; cv",
+   "ex": "Envía tu currículum antes del viernes por la mañana.",
+   "exEn": "Send your résumé before Friday morning.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "trabajador",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "worker",
+   "ex": "Cada trabajador recibe dos días libres por semana.",
+   "exEn": "Each worker gets two days off per week.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "oficina",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "office",
+   "ex": "Nuestra oficina está cerca de la estación central.",
+   "exEn": "Our office is near the central station.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "permiso",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "permission; leave",
+   "ex": "Emma pidió permiso para salir temprano el jueves.",
+   "exEn": "Emma asked for permission to leave early on Thursday.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "capacitación",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "training",
+   "ex": "La capacitación para empleados nuevos dura tres días completos.",
+   "exEn": "The training for new employees lasts three full days.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "contrato",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "contract",
+   "ex": "Firmaron el contrato después de leer todas las condiciones.",
+   "exEn": "They signed the contract after reading all the conditions.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "atención",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "attention; service",
+   "ex": "La atención al cliente mejoró mucho este mes.",
+   "exEn": "Customer service improved a lot this month.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "ahorrar",
+   "pos": "verb",
+   "gl": "to save money",
+   "ex": "Quiero ahorrar para comprar una computadora nueva pronto.",
+   "exEn": "I want to save money to buy a new computer soon.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "gastar",
+   "pos": "verb",
+   "gl": "to spend",
+   "ex": "No conviene gastar todo el sueldo en una semana.",
+   "exEn": "It is not wise to spend your whole salary in one week.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "invertir",
+   "pos": "verb",
+   "gl": "to invest",
+   "ex": "Carlos decidió invertir parte de sus ahorros en educación.",
+   "exEn": "Carlos decided to invest part of his savings in education.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "devolver",
+   "pos": "verb",
+   "gl": "to return; give back",
+   "ex": "Debes devolver el producto si no funciona bien.",
+   "exEn": "You must return the product if it does not work well.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "inscribirse",
+   "pos": "verb",
+   "gl": "to enroll; sign up",
+   "ex": "Ana quiere inscribirse en un curso de contabilidad en línea.",
+   "exEn": "Ana wants to enroll in an online accounting course.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "registrarse",
+   "pos": "verb",
+   "gl": "to register; check in",
+   "ex": "Los huéspedes deben registrarse en la recepción al llegar.",
+   "exEn": "Guests must check in at the front desk upon arrival.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "dimitir",
+   "pos": "verb",
+   "gl": "to resign",
+   "ex": "El gerente decidió dimitir después de cinco años difíciles.",
+   "exEn": "The manager decided to resign after five difficult years.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "jubilarse",
+   "pos": "verb",
+   "gl": "to retire",
+   "ex": "Mi padre planea jubilarse a los sesenta y cinco años.",
+   "exEn": "My father plans to retire at sixty-five.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "capacitar",
+   "pos": "verb",
+   "gl": "to train",
+   "ex": "Van a capacitar al personal en técnicas de ventas.",
+   "exEn": "They are going to train the staff in sales techniques.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "coordinar",
+   "pos": "verb",
+   "gl": "to coordinate",
+   "ex": "Emma coordina las reuniones semanales de todo el equipo.",
+   "exEn": "Emma coordinates the weekly meetings of the whole team.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "gestionar",
+   "pos": "verb",
+   "gl": "to manage; arrange",
+   "ex": "Necesito gestionar el permiso antes de viajar por trabajo.",
+   "exEn": "I need to arrange the permit before traveling for work.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "planificar",
+   "pos": "verb",
+   "gl": "to plan",
+   "ex": "Vamos a planificar el presupuesto del próximo trimestre juntos.",
+   "exEn": "We are going to plan next quarter's budget together.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "postularse",
+   "pos": "verb",
+   "gl": "to apply for a job",
+   "ex": "Ana decidió postularse para el puesto de asistente administrativa.",
+   "exEn": "Ana decided to apply for the administrative assistant position.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "presencial",
+   "pos": "adj",
+   "gl": "in-person",
+   "ex": "Desde marzo, el curso presencial se ofrece solo los sábados.",
+   "exEn": "Since March, the in-person course is offered only on Saturdays.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "asequible",
+   "pos": "adj",
+   "gl": "affordable",
+   "ex": "Buscan un local asequible cerca de la estación central.",
+   "exEn": "They are looking for affordable premises near the central station.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "eficiente",
+   "pos": "adj",
+   "gl": "efficient",
+   "ex": "Un equipo eficiente termina el proyecto antes del plazo.",
+   "exEn": "An efficient team finishes the project before the deadline.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "productivo",
+   "pos": "adj",
+   "gl": "productive",
+   "ex": "Fue un día productivo para todo el departamento comercial.",
+   "exEn": "It was a productive day for the whole sales department.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "urgente",
+   "pos": "adj",
+   "gl": "urgent",
+   "ex": "Recibí un mensaje urgente de mi jefe esta mañana.",
+   "exEn": "I received an urgent message from my boss this morning.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "opcional",
+   "pos": "adj",
+   "gl": "optional",
+   "ex": "El seguro de viaje es opcional, pero muy recomendable.",
+   "exEn": "Travel insurance is optional, but highly recommended.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "incluido",
+   "pos": "adj",
+   "gl": "included",
+   "ex": "El desayuno está incluido en el precio de la habitación.",
+   "exEn": "Breakfast is included in the price of the room.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "autónomo",
+   "pos": "adj",
+   "gl": "self-employed; independent",
+   "ex": "Carlos trabaja como autónomo desde su casa para varias empresas.",
+   "exEn": "Carlos works as a self-employed person from home for several companies.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "administrativo",
+   "pos": "adj",
+   "gl": "administrative",
+   "ex": "El personal administrativo organiza los documentos de la oficina.",
+   "exEn": "The administrative staff organizes the office documents.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "empresarial",
+   "pos": "adj",
+   "gl": "business; corporate",
+   "ex": "La reunión empresarial terminó con un nuevo acuerdo comercial.",
+   "exEn": "The business meeting ended with a new trade agreement.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "mensualmente",
+   "pos": "adv",
+   "gl": "monthly",
+   "ex": "Pago el alquiler mensualmente mediante una transferencia bancaria segura.",
+   "exEn": "I pay the rent monthly by secure bank transfer.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "semanalmente",
+   "pos": "adv",
+   "gl": "weekly",
+   "ex": "El equipo se reúne semanalmente para revisar los pedidos pendientes.",
+   "exEn": "The team meets weekly to review pending orders.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "puntualmente",
+   "pos": "adv",
+   "gl": "punctually; on time",
+   "ex": "Los empleados llegan puntualmente a la oficina cada mañana.",
+   "exEn": "The employees arrive at the office on time every morning.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "en efectivo",
+   "pos": "phrase",
+   "gl": "in cash",
+   "ex": "Prefiero pagar en efectivo cuando compro en el mercado.",
+   "exEn": "I prefer to pay in cash when I shop at the market.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "por adelantado",
+   "pos": "phrase",
+   "gl": "in advance",
+   "ex": "Reservamos el hotel por adelantado para conseguir mejor precio.",
+   "exEn": "We booked the hotel in advance to get a better price.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "a plazo",
+   "pos": "phrase",
+   "gl": "in installments",
+   "ex": "Compró la computadora a plazo en doce pagos mensuales.",
+   "exEn": "He bought the computer in installments in twelve monthly payments.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "en oferta",
+   "pos": "phrase",
+   "gl": "on sale",
+   "ex": "Estas maletas están en oferta hasta el domingo próximo.",
+   "exEn": "These suitcases are on sale until next Sunday.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "incertidumbre",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "uncertainty",
+   "ex": "Aquella incertidumbre sobre el futuro le quitaba el sueño.",
+   "exEn": "Uncertainty about the future kept her awake at night.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "desencanto",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disenchantment; disillusionment",
+   "ex": "Su desencanto creció al ver que nada cambiaba.",
+   "exEn": "His disenchantment grew when he saw that nothing was changing.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "añoranza",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "longing; yearning",
+   "ex": "Siente añoranza por las tardes de su infancia.",
+   "exEn": "She feels a longing for the afternoons of her childhood.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "gratitud",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "gratitude",
+   "ex": "Con una carta muy sincera, expresó su gratitud.",
+   "exEn": "She expressed her gratitude with a very sincere letter.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "vergüenza",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "shame; embarrassment",
+   "ex": "Le daba vergüenza hablar delante de tanta gente.",
+   "exEn": "He felt embarrassed speaking in front of so many people.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "culpa",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "guilt; blame",
+   "ex": "No cargues con una culpa que no es tuya.",
+   "exEn": "Do not carry guilt that is not yours.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "ansiedad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "anxiety",
+   "ex": "Antes de la entrevista final, su ansiedad aumentó.",
+   "exEn": "Her anxiety increased before the final interview.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "melancolía",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "melancholy",
+   "ex": "Una suave melancolía acompañaba aquella vieja canción.",
+   "exEn": "A gentle melancholy accompanied that old song.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "euforia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "euphoria",
+   "ex": "Durante unos minutos, la euforia del equipo fue total.",
+   "exEn": "For a few minutes, the team's euphoria was complete.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "desasosiego",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "unease; restlessness",
+   "ex": "Un desasosiego constante no le permitía concentrarse.",
+   "exEn": "Constant unease did not let him concentrate.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "alivio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "relief",
+   "ex": "Respiró con alivio cuando terminó la larga espera.",
+   "exEn": "She breathed with relief when the long wait ended.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "desesperación",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "desperation; despair",
+   "ex": "Su desesperación era evidente en cada mensaje.",
+   "exEn": "His desperation was evident in every message.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "plenitud",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "fullness; fulfilment",
+   "ex": "En el campo encontró una sensación de plenitud.",
+   "exEn": "In the countryside she found a feeling of fulfilment.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "sesgo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bias",
+   "ex": "Todo análisis debe reconocer su propio sesgo.",
+   "exEn": "Every analysis should acknowledge its own bias.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "ambigüedad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ambiguity",
+   "ex": "Esa ambigüedad en su respuesta generó más dudas.",
+   "exEn": "The ambiguity of his answer raised further doubts.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "coherencia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "coherence; consistency",
+   "ex": "Su discurso ganó coherencia tras la segunda revisión.",
+   "exEn": "Her speech gained coherence after the second revision.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "contradicción",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "contradiction",
+   "ex": "Hay una contradicción entre lo que dice y hace.",
+   "exEn": "There is a contradiction between what he says and does.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "repercusión",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "repercussion; impact",
+   "ex": "Aquella decisión tuvo una repercusión inesperada.",
+   "exEn": "That decision had an unexpected repercussion.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "desencadenante",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "trigger; cause",
+   "ex": "El comentario fue el desencadenante de la discusión.",
+   "exEn": "The comment was the trigger for the argument.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "matiz",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "nuance; shade",
+   "ex": "Cada matiz cambia el sentido de la frase.",
+   "exEn": "Each nuance changes the meaning of the sentence.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "alcance",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "scope; reach",
+   "ex": "Aún desconocemos el alcance real del problema.",
+   "exEn": "We still do not know the real scope of the problem.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "transformación",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "transformation",
+   "ex": "La ciudad vivió una transformación profunda y silenciosa.",
+   "exEn": "The city underwent a deep and quiet transformation.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "evolución",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "evolution; development",
+   "ex": "Como escritora, su evolución resulta admirable.",
+   "exEn": "Her development as a writer is admirable.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "deterioro",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "deterioration",
+   "ex": "El deterioro del edificio avanzaba sin pausa.",
+   "exEn": "The deterioration of the building continued without pause.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "auge",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "boom; peak",
+   "ex": "Durante su auge, el barrio atraía a muchos artistas.",
+   "exEn": "During its boom, the neighbourhood attracted many artists.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "declive",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "decline",
+   "ex": "El declive del puerto afectó a todo el pueblo.",
+   "exEn": "The decline of the port affected the whole town.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "estabilidad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "stability",
+   "ex": "Buscan estabilidad después de años de cambios constantes.",
+   "exEn": "They seek stability after years of constant change.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "equilibrio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "balance; equilibrium",
+   "ex": "Mantener el equilibrio entre trabajo y descanso es difícil.",
+   "exEn": "Keeping a balance between work and rest is difficult.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "consenso",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "consensus",
+   "ex": "Sin consenso, el plan difícilmente saldrá adelante.",
+   "exEn": "Without consensus, the plan will hardly move forward.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "discrepancia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "discrepancy; disagreement",
+   "ex": "Existe una discrepancia clara entre ambos informes.",
+   "exEn": "There is a clear discrepancy between the two reports.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "divergencia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "divergence",
+   "ex": "La divergencia de opiniones enriqueció el debate.",
+   "exEn": "The divergence of opinions enriched the debate.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "convergencia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "convergence",
+   "ex": "Celebraron la convergencia de ideas tan distintas.",
+   "exEn": "They celebrated the convergence of such different ideas.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "ruptura",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "break; rupture",
+   "ex": "La ruptura del acuerdo sorprendió a todos.",
+   "exEn": "The break in the agreement surprised everyone.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "continuidad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "continuity",
+   "ex": "La continuidad del proyecto depende de nuevos fondos.",
+   "exEn": "The continuity of the project depends on new funding.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "impulso",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "impulse; momentum",
+   "ex": "Un impulso repentino lo llevó a llamar a Emma.",
+   "exEn": "A sudden impulse led him to call Emma.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "voluntad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "will; willingness",
+   "ex": "Su voluntad de aprender nunca desapareció.",
+   "exEn": "Her willingness to learn never disappeared.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "perseverancia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "perseverance",
+   "ex": "Gracias a su perseverancia, Carlos terminó la novela.",
+   "exEn": "Thanks to his perseverance, Carlos finished the novel.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "resiliencia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "resilience",
+   "ex": "La resiliencia de la comunidad impresionó a los visitantes.",
+   "exEn": "The community's resilience impressed the visitors.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "vulnerabilidad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "vulnerability",
+   "ex": "Reconocer la propia vulnerabilidad exige mucho valor.",
+   "exEn": "Acknowledging one's own vulnerability takes great courage.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "autonomía",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "autonomy",
+   "ex": "La autonomía del grupo creció con cada decisión.",
+   "exEn": "The group's autonomy grew with each decision.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "ambiguo",
+   "pos": "adj",
+   "gl": "ambiguous",
+   "ex": "Su mensaje ambiguo dejó a todos confundidos.",
+   "exEn": "His ambiguous message left everyone confused.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "coherente",
+   "pos": "adj",
+   "gl": "coherent; consistent",
+   "ex": "Necesitamos un plan coherente y realista.",
+   "exEn": "We need a coherent and realistic plan.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "contradictorio",
+   "pos": "adj",
+   "gl": "contradictory",
+   "ex": "Recibimos un informe contradictorio sobre el mismo tema.",
+   "exEn": "We received a contradictory report on the same subject.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "abstracto",
+   "pos": "adj",
+   "gl": "abstract",
+   "ex": "Prefiere el arte abstracto al retrato clásico.",
+   "exEn": "She prefers abstract art to classical portraiture.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "irreversible",
+   "pos": "adj",
+   "gl": "irreversible",
+   "ex": "El daño irreversible obligó a cerrar el camino.",
+   "exEn": "The irreversible damage forced the road to close.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "desencadenar",
+   "pos": "verb",
+   "gl": "to trigger; to unleash",
+   "ex": "Una sola frase puede desencadenar un conflicto enorme.",
+   "exEn": "A single sentence can trigger a huge conflict.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "derivar",
+   "pos": "verb",
+   "gl": "to derive; to stem from",
+   "ex": "Muchos problemas derivan de una mala comunicación.",
+   "exEn": "Many problems stem from poor communication.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "implicar",
+   "pos": "verb",
+   "gl": "to imply; to involve",
+   "ex": "Aceptar el cargo implica asumir nuevas responsabilidades.",
+   "exEn": "Accepting the post involves taking on new responsibilities.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "reflejar",
+   "pos": "verb",
+   "gl": "to reflect",
+   "ex": "Su rostro reflejaba una profunda tristeza.",
+   "exEn": "His face reflected a deep sadness.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "percibir",
+   "pos": "verb",
+   "gl": "to perceive; to sense",
+   "ex": "Ama percibe cambios que otros no notan.",
+   "exEn": "Ama perceives changes that others do not notice.",
+   "cefr": "C1",
+   "topic": "abstract-nouns"
+  },
+  {
+   "word": "matizar",
+   "pos": "verb",
+   "gl": "to qualify; nuance",
+   "ex": "Marta matizó su opinión tras escuchar los nuevos datos.",
+   "exEn": "Marta qualified her opinion after hearing the new data.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "sopesar",
+   "pos": "verb",
+   "gl": "to weigh up",
+   "ex": "Diego sopesó las ventajas antes de firmar el contrato.",
+   "exEn": "Diego weighed up the advantages before signing the contract.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "vislumbrar",
+   "pos": "verb",
+   "gl": "to glimpse; foresee",
+   "ex": "Lucía vislumbraba una solución, aunque todavía faltaban detalles importantes.",
+   "exEn": "Lucía could foresee a solution, although important details were still missing.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "dilucidar",
+   "pos": "verb",
+   "gl": "to clarify; elucidate",
+   "ex": "El equipo dilucidó el origen del error en la reunión.",
+   "exEn": "The team clarified the origin of the error in the meeting.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "corroborar",
+   "pos": "verb",
+   "gl": "to corroborate; confirm",
+   "ex": "Los documentos corroboran la versión que ofreció el testigo.",
+   "exEn": "The documents corroborate the version offered by the witness.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "refutar",
+   "pos": "verb",
+   "gl": "to refute",
+   "ex": "Andrés refutó cada argumento con ejemplos muy claros.",
+   "exEn": "Andrés refuted every argument with very clear examples.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "esgrimir",
+   "pos": "verb",
+   "gl": "to wield; put forward",
+   "ex": "Carmen esgrimió razones económicas para defender su propuesta.",
+   "exEn": "Carmen put forward economic reasons to defend her proposal.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "propiciar",
+   "pos": "verb",
+   "gl": "to foster; bring about",
+   "ex": "Un ambiente tranquilo propicia conversaciones honestas y productivas.",
+   "exEn": "A calm atmosphere fosters honest and productive conversations.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "contrarrestar",
+   "pos": "verb",
+   "gl": "to counteract",
+   "ex": "Medidas oportunas pueden contrarrestar el efecto de la sequía.",
+   "exEn": "Timely measures can counteract the effect of the drought.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "socavar",
+   "pos": "verb",
+   "gl": "to undermine",
+   "ex": "Las dudas constantes socavan la confianza del grupo.",
+   "exEn": "Constant doubts undermine the confidence of the group.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "paliar",
+   "pos": "verb",
+   "gl": "to alleviate; relieve",
+   "ex": "Tras descansar, logramos paliar el cansancio acumulado.",
+   "exEn": "After resting, we managed to alleviate the accumulated tiredness.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "agudizar",
+   "pos": "verb",
+   "gl": "to sharpen; worsen",
+   "ex": "La falta de sueño agudiza su irritabilidad por las tardes.",
+   "exEn": "Lack of sleep worsens her irritability in the afternoons.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "erradicar",
+   "pos": "verb",
+   "gl": "to eradicate",
+   "ex": "La campaña busca erradicar prácticas injustas en el barrio.",
+   "exEn": "The campaign seeks to eradicate unfair practices in the neighborhood.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "disuadir",
+   "pos": "verb",
+   "gl": "to dissuade; deter",
+   "ex": "Pablo intentó disuadirla de vender la casa familiar.",
+   "exEn": "Pablo tried to dissuade her from selling the family house.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "desconcertar",
+   "pos": "verb",
+   "gl": "to bewilder; unsettle",
+   "ex": "Su silencio repentino desconcertó a todos los presentes.",
+   "exEn": "His sudden silence bewildered everyone present.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "instar",
+   "pos": "verb",
+   "gl": "to urge",
+   "ex": "La directora instó al personal a revisar el procedimiento.",
+   "exEn": "The director urged the staff to review the procedure.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "eludir",
+   "pos": "verb",
+   "gl": "to evade; avoid",
+   "ex": "Jorge eludió la pregunta cambiando de tema rápidamente.",
+   "exEn": "Jorge evaded the question by quickly changing the subject.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "zanjar",
+   "pos": "verb",
+   "gl": "to settle; resolve",
+   "ex": "Una breve conversación zanjó el desacuerdo entre hermanas.",
+   "exEn": "A brief conversation settled the disagreement between sisters.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "constatar",
+   "pos": "verb",
+   "gl": "to verify; confirm",
+   "ex": "Al llegar, constatamos que la sala estaba vacía.",
+   "exEn": "Upon arriving, we confirmed that the room was empty.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "entrañar",
+   "pos": "verb",
+   "gl": "to entail; involve",
+   "ex": "Todo cambio importante entraña cierto riesgo para la familia.",
+   "exEn": "Every important change entails a certain risk for the family.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "suscitar",
+   "pos": "verb",
+   "gl": "to arouse; raise",
+   "ex": "Su propuesta suscitó interés entre los jóvenes del pueblo.",
+   "exEn": "Her proposal aroused interest among the young people in town.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "recalcar",
+   "pos": "verb",
+   "gl": "to emphasize; stress",
+   "ex": "Sofía recalcó la importancia de llegar puntualmente.",
+   "exEn": "Sofía emphasized the importance of arriving on time.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "prescindir de",
+   "pos": "phrase",
+   "gl": "to do without",
+   "ex": "Podemos prescindir de ese gasto durante algunos meses.",
+   "exEn": "We can do without that expense for a few months.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "carecer de",
+   "pos": "phrase",
+   "gl": "to lack",
+   "ex": "Ese informe carece de datos recientes sobre el tema.",
+   "exEn": "The report lacks recent data on the subject.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "radicar en",
+   "pos": "phrase",
+   "gl": "to lie in; stem from",
+   "ex": "El problema radica en la falta de comunicación.",
+   "exEn": "The problem lies in the lack of communication.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "desembocar en",
+   "pos": "phrase",
+   "gl": "to lead to; end in",
+   "ex": "La discusión desembocó en un acuerdo bastante justo.",
+   "exEn": "The discussion led to a fairly fair agreement.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "incurrir en",
+   "pos": "phrase",
+   "gl": "to incur; commit",
+   "ex": "Raúl incurrió en un error al copiar las cifras.",
+   "exEn": "Raúl committed an error when copying the figures.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "aferrarse a",
+   "pos": "phrase",
+   "gl": "to cling to",
+   "ex": "Ana se aferra a sus recuerdos de infancia.",
+   "exEn": "Ana clings to her childhood memories.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "minucioso",
+   "pos": "adj",
+   "gl": "meticulous; thorough",
+   "ex": "Luis hizo un análisis minucioso de cada documento.",
+   "exEn": "Luis made a meticulous analysis of each document.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "riguroso",
+   "pos": "adj",
+   "gl": "rigorous; strict",
+   "ex": "Aquel examen riguroso exigía respuestas muy precisas.",
+   "exEn": "That rigorous exam required very precise answers.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "escueto",
+   "pos": "adj",
+   "gl": "brief; concise",
+   "ex": "Recibimos un mensaje escueto, pero bastante claro.",
+   "exEn": "We received a brief message, but a fairly clear one.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "tajante",
+   "pos": "adj",
+   "gl": "categorical; blunt",
+   "ex": "Su respuesta tajante cerró cualquier debate posterior.",
+   "exEn": "Her blunt response closed off any later debate.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "categórico",
+   "pos": "adj",
+   "gl": "categorical; emphatic",
+   "ex": "El médico fue categórico al recomendar más descanso.",
+   "exEn": "The doctor was emphatic in recommending more rest.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "verosímil",
+   "pos": "adj",
+   "gl": "plausible; believable",
+   "ex": "Esa explicación parece verosímil, aunque falta confirmarla.",
+   "exEn": "That explanation seems plausible, although it still needs confirming.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "fidedigno",
+   "pos": "adj",
+   "gl": "reliable; trustworthy",
+   "ex": "Buscamos un testimonio fidedigno sobre lo ocurrido ayer.",
+   "exEn": "We are looking for reliable testimony about what happened yesterday.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "reticente",
+   "pos": "adj",
+   "gl": "reluctant; reticent",
+   "ex": "Elena se mostró reticente a aceptar la invitación.",
+   "exEn": "Elena was reluctant to accept the invitation.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "reacio",
+   "pos": "adj",
+   "gl": "reluctant; unwilling",
+   "ex": "Mi vecino era reacio a cambiar su rutina diaria.",
+   "exEn": "My neighbor was reluctant to change his daily routine.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "irrefutable",
+   "pos": "adj",
+   "gl": "irrefutable",
+   "ex": "Presentaron una prueba irrefutable durante la audiencia pública.",
+   "exEn": "They presented irrefutable evidence during the public hearing.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "efímero",
+   "pos": "adj",
+   "gl": "ephemeral; short-lived",
+   "ex": "El entusiasmo efímero desapareció tras la primera dificultad.",
+   "exEn": "The short-lived enthusiasm disappeared after the first difficulty.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "inminente",
+   "pos": "adj",
+   "gl": "imminent",
+   "ex": "Ante la lluvia inminente, guardamos las sillas del patio.",
+   "exEn": "With rain imminent, we put away the patio chairs.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "desmesurado",
+   "pos": "adj",
+   "gl": "excessive; disproportionate",
+   "ex": "Cobraron un precio desmesurado por una reparación sencilla.",
+   "exEn": "They charged an excessive price for a simple repair.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "ínfimo",
+   "pos": "adj",
+   "gl": "tiny; minimal",
+   "ex": "Quedaba una cantidad ínfima de azúcar en casa.",
+   "exEn": "A tiny amount of sugar was left at home.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "provechoso",
+   "pos": "adj",
+   "gl": "beneficial; profitable",
+   "ex": "Fue un intercambio provechoso para ambas escuelas.",
+   "exEn": "It was a beneficial exchange for both schools.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "perjudicial",
+   "pos": "adj",
+   "gl": "harmful; detrimental",
+   "ex": "Fumar resulta perjudicial para la salud de cualquiera.",
+   "exEn": "Smoking is harmful to the health of anyone.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "alentador",
+   "pos": "adj",
+   "gl": "encouraging",
+   "ex": "El resultado alentador animó a todo el equipo.",
+   "exEn": "The encouraging result cheered up the whole team.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "aplomo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "composure; poise",
+   "ex": "Respondió con aplomo ante las preguntas más difíciles del público.",
+   "exEn": "She answered with composure to the audience's hardest questions.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "tesón",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "tenacity; perseverance",
+   "ex": "Con tesón, Carmen terminó el proyecto a tiempo.",
+   "exEn": "With tenacity, Carmen finished the project on time.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "recelo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mistrust; suspicion",
+   "ex": "Miró el contrato con recelo antes de firmarlo.",
+   "exEn": "He looked at the contract with mistrust before signing it.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "rotundamente",
+   "pos": "adv",
+   "gl": "flatly; categorically",
+   "ex": "Pablo negó rotundamente haber recibido aquel mensaje.",
+   "exEn": "Pablo flatly denied having received that message.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "inadvertidamente",
+   "pos": "adv",
+   "gl": "inadvertently; unintentionally",
+   "ex": "Inadvertidamente, dejé las llaves dentro del auto.",
+   "exEn": "Inadvertently, I left the keys inside the car.",
+   "cefr": "C1",
+   "topic": "verbs-adjs"
+  },
+  {
+   "word": "biodiversidad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "variety of living species",
+   "ex": "En el bosque, la biodiversidad protege el suelo y el agua regional.",
+   "exEn": "In the forest, biodiversity protects the soil and the regional water.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "sostenibilidad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "sustainability",
+   "ex": "Para la empresa, la sostenibilidad guía las decisiones sobre energía y residuos.",
+   "exEn": "For the company, sustainability guides decisions about energy and waste.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "deforestación",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deforestation",
+   "ex": "Cada año, la deforestación reduce el hábitat de muchas especies tropicales.",
+   "exEn": "Every year, deforestation reduces the habitat of many tropical species.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "reforestación",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "reforestation",
+   "ex": "Con árboles nativos, la reforestación de la ladera ayudará a prevenir inundaciones.",
+   "exEn": "With native trees, reforestation of the hillside will help prevent floods.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "abastecimiento",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "supply; provisioning",
+   "ex": "Tras reparar las tuberías, el abastecimiento de agua mejoró en el barrio.",
+   "exEn": "After repairing the pipes, the water supply improved in the neighborhood.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "turbina",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "turbine",
+   "ex": "Una turbina eólica convierte el viento en electricidad para la comunidad.",
+   "exEn": "A wind turbine converts wind into electricity for the community.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "microplástico",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "microplastic",
+   "ex": "Los científicos encontraron microplástico en muestras de agua del río.",
+   "exEn": "Scientists found microplastic in water samples from the river.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "genoma",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "genome",
+   "ex": "Nuestro genoma contiene información heredada de ambos padres.",
+   "exEn": "Our genome contains information inherited from both parents.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "anticuerpo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "antibody",
+   "ex": "Cada anticuerpo reconoce una amenaza concreta y ayuda a combatirla.",
+   "exEn": "Each antibody recognizes a specific threat and helps fight it.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "contagio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "spread of infection",
+   "ex": "Cuando mejoró la ventilación, el contagio disminuyó en las aulas de la escuela.",
+   "exEn": "When ventilation improved, the spread of infection decreased in the school classrooms.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "hipertensión",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "high blood pressure",
+   "ex": "Durante la consulta, la médica explicó cómo controlar la hipertensión.",
+   "exEn": "During the appointment, the doctor explained how to control high blood pressure.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "recaída",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "relapse",
+   "ex": "Tras la recaída, el paciente volvió a la clínica para una revisión.",
+   "exEn": "After the relapse, the patient returned to the clinic for a checkup.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "correlación",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "correlation",
+   "ex": "Existe una correlación clara entre el sueño insuficiente y la fatiga.",
+   "exEn": "There is a clear correlation between insufficient sleep and fatigue.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "muestreo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sampling",
+   "ex": "Antes del análisis, el muestreo debe cubrir varias zonas del río.",
+   "exEn": "Before the analysis, the sampling must cover several areas of the river.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "ciberseguridad",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cybersecurity",
+   "ex": "Proteger cuentas y archivos exige una buena ciberseguridad en la institución.",
+   "exEn": "Protecting accounts and files requires good cybersecurity at the institution.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "cifrado",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "encryption",
+   "ex": "Gracias al cifrado, personas ajenas no pueden leer los mensajes privados.",
+   "exEn": "Thanks to encryption, outsiders cannot read the private messages.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "asteroide",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "asteroid",
+   "ex": "Anoche, un asteroide pasó lejos de la Tierra sin causar daños.",
+   "exEn": "Last night, an asteroid passed far from Earth without causing damage.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "deshielo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "thaw; ice melting",
+   "ex": "En primavera, el deshielo de la montaña aumentó el caudal del río.",
+   "exEn": "In spring, the mountain thaw increased the river's flow.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "glaciar",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "glacier",
+   "ex": "Poco a poco, el glaciar retrocede por el aumento de las temperaturas.",
+   "exEn": "Little by little, the glacier retreats because of rising temperatures.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "ecosistema",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "ecosystem",
+   "ex": "Un ecosistema sano depende del equilibrio entre plantas, animales y agua.",
+   "exEn": "A healthy ecosystem depends on the balance among plants, animals, and water.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "mitigar",
+   "pos": "verb",
+   "gl": "to mitigate; to lessen",
+   "ex": "Los árboles ayudan a mitigar el calor en las calles de la ciudad.",
+   "exEn": "Trees help mitigate the heat on city streets.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "reutilizar",
+   "pos": "verb",
+   "gl": "to reuse",
+   "ex": "En casa reutilizamos las bolsas de tela para hacer las compras.",
+   "exEn": "At home we reuse cloth bags for shopping.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "diagnosticar",
+   "pos": "verb",
+   "gl": "to diagnose",
+   "ex": "Después de revisar los análisis, la doctora diagnosticó la infección del paciente.",
+   "exEn": "After reviewing the test results, the doctor diagnosed the patient's infection.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "vacunar",
+   "pos": "verb",
+   "gl": "to vaccinate",
+   "ex": "Vacunaron a los estudiantes en la escuela durante la mañana.",
+   "exEn": "They vaccinated the students at school during the morning.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "purificar",
+   "pos": "verb",
+   "gl": "to purify",
+   "ex": "Antes de enviarla a los hogares, la instalación purifica el agua.",
+   "exEn": "Before sending it to homes, the facility purifies the water.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "descontaminar",
+   "pos": "verb",
+   "gl": "to decontaminate",
+   "ex": "Tras el derrame, brigadas locales lograron descontaminar la bahía afectada.",
+   "exEn": "After the spill, local crews managed to decontaminate the affected bay.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "replicar",
+   "pos": "verb",
+   "gl": "to replicate; to reproduce",
+   "ex": "Otro equipo replicó el experimento con una muestra distinta y obtuvo resultados parecidos.",
+   "exEn": "Another team replicated the experiment with a different sample and obtained similar results.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "almacenar",
+   "pos": "verb",
+   "gl": "to store",
+   "ex": "Sin ocupar espacio en la computadora, el sistema almacena archivos grandes.",
+   "exEn": "Without taking up space on the computer, the system stores large files.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "cifrar",
+   "pos": "verb",
+   "gl": "to encrypt",
+   "ex": "Ciframos los documentos sensibles antes de enviarlos por correo electrónico.",
+   "exEn": "We encrypt sensitive documents before sending them by email.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "piratear",
+   "pos": "verb",
+   "gl": "to hack; to pirate",
+   "ex": "Alguien intentó piratear la cuenta, pero el sistema bloqueó el acceso.",
+   "exEn": "Someone tried to hack the account, but the system blocked access.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "automatizar",
+   "pos": "verb",
+   "gl": "to automate",
+   "ex": "Para reducir errores humanos, la fábrica automatizó varias tareas repetitivas.",
+   "exEn": "To reduce human errors, the factory automated several repetitive tasks.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "subvencionar",
+   "pos": "verb",
+   "gl": "to subsidize; to fund",
+   "ex": "El gobierno subvenciona el transporte público en las zonas rurales del país.",
+   "exEn": "The government subsidizes public transport in the country's rural areas.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "filtrar",
+   "pos": "verb",
+   "gl": "to filter; to leak",
+   "ex": "Cada mañana, la máquina filtra el aire y retiene el polvo fino.",
+   "exEn": "Every morning, the machine filters the air and traps fine dust.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "sostenible",
+   "pos": "adj",
+   "gl": "sustainable",
+   "ex": "Un transporte sostenible reduce el ruido y mejora el aire urbano.",
+   "exEn": "Sustainable transport reduces noise and improves urban air.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "renovable",
+   "pos": "adj",
+   "gl": "renewable",
+   "ex": "Procedente del sol y el viento, la energía renovable llega a muchas casas.",
+   "exEn": "Coming from the sun and wind, renewable energy reaches many homes.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "biodegradable",
+   "pos": "adj",
+   "gl": "biodegradable",
+   "ex": "Este envase biodegradable se descompone sin dejar residuos tóxicos en el suelo.",
+   "exEn": "This biodegradable packaging breaks down without leaving toxic waste in the soil.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "reciclable",
+   "pos": "adj",
+   "gl": "recyclable",
+   "ex": "Separado del resto de la basura, el vidrio reciclable se lleva a otro contenedor.",
+   "exEn": "Separated from the rest of the trash, recyclable glass is taken to another container.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "inalámbrico",
+   "pos": "adj",
+   "gl": "wireless",
+   "ex": "El teclado inalámbrico funciona sin cables sobre el escritorio de Ana.",
+   "exEn": "Ana's wireless keyboard works without cables on her desk.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "crónico",
+   "pos": "adj",
+   "gl": "chronic",
+   "ex": "Un dolor crónico puede afectar el sueño y el trabajo diario.",
+   "exEn": "Chronic pain can affect sleep and daily work.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "contagioso",
+   "pos": "adj",
+   "gl": "contagious",
+   "ex": "Si el virus es contagioso, conviene evitar el contacto cercano temporalmente.",
+   "exEn": "If the virus is contagious, it is advisable to avoid close contact temporarily.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "preventivo",
+   "pos": "adj",
+   "gl": "preventive",
+   "ex": "Un examen preventivo permite detectar problemas antes de que empeoren.",
+   "exEn": "A preventive checkup makes it possible to detect problems before they worsen.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "experimental",
+   "pos": "adj",
+   "gl": "experimental",
+   "ex": "Solo dentro de un estudio controlado se ofrece el tratamiento experimental.",
+   "exEn": "The experimental treatment is offered only within a controlled study.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "resiliente",
+   "pos": "adj",
+   "gl": "resilient",
+   "ex": "Una comunidad resiliente se recupera mejor después de una tormenta fuerte.",
+   "exEn": "A resilient community recovers better after a strong storm.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "simultáneamente",
+   "pos": "adv",
+   "gl": "simultaneously",
+   "ex": "Ambos sensores registran la temperatura simultáneamente en lugares distintos de la sala.",
+   "exEn": "Both sensors record the temperature simultaneously in different places in the room.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "supuestamente",
+   "pos": "adv",
+   "gl": "supposedly; allegedly",
+   "ex": "El aparato, supuestamente más eficiente, consumía demasiada energía en casa.",
+   "exEn": "The device, supposedly more efficient, consumed too much energy at home.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "inevitablemente",
+   "pos": "adv",
+   "gl": "inevitably",
+   "ex": "Sin mantenimiento, la máquina se deteriorará inevitablemente con el paso del tiempo.",
+   "exEn": "Without maintenance, the machine will inevitably deteriorate over time.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "en tiempo real",
+   "pos": "phrase",
+   "gl": "in real time",
+   "ex": "Mediante la aplicación, los pasajeros ven la ubicación del autobús en tiempo real.",
+   "exEn": "Through the application, passengers see the bus location in real time.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "a largo plazo",
+   "pos": "phrase",
+   "gl": "in the long term",
+   "ex": "Invertir en educación produce beneficios a largo plazo para toda la sociedad.",
+   "exEn": "Investing in education produces long-term benefits for all of society.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "huella de carbono",
+   "pos": "phrase",
+   "gl": "carbon footprint",
+   "ex": "Viajar en tren reduce la huella de carbono de cada pasajero.",
+   "exEn": "Traveling by train reduces each passenger's carbon footprint.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "base de datos",
+   "pos": "phrase",
+   "gl": "database",
+   "ex": "La biblioteca actualizó su base de datos para facilitar las búsquedas.",
+   "exEn": "The library updated its database to make searches easier.",
+   "cefr": "C1",
+   "topic": "science-tech"
+  },
+  {
+   "word": "acervo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "collection; cultural heritage",
+   "ex": "El museo conserva un acervo de fotografías antiguas del barrio.",
+   "exEn": "The museum preserves a collection of old photographs of the neighborhood.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "alegoría",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "allegory",
+   "ex": "La novela usa una alegoría para hablar del poder y la memoria.",
+   "exEn": "The novel uses an allegory to talk about power and memory.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "anacronismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "anachronism",
+   "ex": "Poner un teléfono moderno en esa época sería un anacronismo evidente.",
+   "exEn": "Putting a modern telephone in that era would be an obvious anachronism.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "antología",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "anthology",
+   "ex": "Publicaron una antología de cuentos breves escritos por autores jóvenes.",
+   "exEn": "They published an anthology of short stories written by young authors.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "arquetipo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "archetype",
+   "ex": "Un héroe solitario es un arquetipo frecuente en las historias tradicionales.",
+   "exEn": "The solitary hero is a frequent archetype in traditional stories.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "autoría",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "authorship",
+   "ex": "Gracias a la firma, se confirmó la autoría de la carta.",
+   "exEn": "Thanks to the signature, the authorship of the letter was confirmed.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "cosmovisión",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "worldview",
+   "ex": "Cada comunidad expresa su cosmovisión mediante relatos, fiestas y costumbres compartidas.",
+   "exEn": "Each community expresses its worldview through stories, festivals and shared customs.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "curaduría",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "curation",
+   "ex": "Para la exposición, la curaduría ordena las obras por temas.",
+   "exEn": "For the exhibition, the curation arranges the works by theme.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "dramaturgia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "playwriting; dramaturgy",
+   "ex": "Estudia dramaturgia porque quiere escribir obras para teatro comunitario.",
+   "exEn": "She studies playwriting because she wants to write plays for community theater.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "encuadre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "framing; shot composition",
+   "ex": "Con ese encuadre, queda espacio libre alrededor del rostro de la actriz.",
+   "exEn": "With that framing, free space remains around the actress's face.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "epílogo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "epilogue",
+   "ex": "En el epílogo, la narradora revela el destino de los personajes.",
+   "exEn": "In the epilogue, the narrator reveals the characters' fate.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "escenografía",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "stage design; set design",
+   "ex": "La escenografía recrea una calle estrecha con luces cálidas y balcones.",
+   "exEn": "The set design recreates a narrow street with warm lights and balconies.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "estribillo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "refrain; chorus",
+   "ex": "Todo el público cantó el estribillo durante el concierto al aire libre.",
+   "exEn": "The whole audience sang the chorus during the outdoor concert.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "folclore",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "folklore",
+   "ex": "El festival celebra el folclore con danzas, trajes y música tradicional.",
+   "exEn": "The festival celebrates folklore with dances, costumes and traditional music.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "manuscrito",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "manuscript",
+   "ex": "Guardó el manuscrito en una caja para protegerlo de la humedad.",
+   "exEn": "He kept the manuscript in a box to protect it from humidity.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "mecenas",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "patron of the arts",
+   "ex": "Una mecenas local financió la restauración del teatro del pueblo.",
+   "exEn": "A local patron financed the restoration of the town theater.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "neologismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "neologism; new word",
+   "ex": "Ese neologismo nació en las redes y ya aparece en conversaciones cotidianas.",
+   "exEn": "That neologism was born on social media and already appears in everyday conversations.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "partitura",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "musical score",
+   "ex": "La pianista estudió la partitura antes de ensayar con la orquesta.",
+   "exEn": "The pianist studied the score before rehearsing with the orchestra.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "tertulia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "social gathering; discussion circle",
+   "ex": "Los viernes, la tertulia reúne a vecinos para comentar libros y películas.",
+   "exEn": "On Fridays, the discussion circle brings neighbors together to talk about books and films.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "vestigio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "vestige; trace",
+   "ex": "Queda un vestigio de la antigua muralla junto al río.",
+   "exEn": "A vestige of the old wall remains beside the river.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "aludir",
+   "pos": "verb",
+   "gl": "to allude; to refer",
+   "ex": "En su discurso, aludió a la infancia sin mencionar nombres propios.",
+   "exEn": "In his speech, he alluded to childhood without mentioning proper names.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "ambientar",
+   "pos": "verb",
+   "gl": "to set; to create atmosphere",
+   "ex": "Ambientaron la película en un puerto pequeño y lluvioso del norte.",
+   "exEn": "They set the film in a small, rainy port in the north.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "bosquejar",
+   "pos": "verb",
+   "gl": "to sketch; to outline",
+   "ex": "Primero bosquejó el retrato con lápiz antes de usar los colores.",
+   "exEn": "First she sketched the portrait in pencil before using colors.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "desmitificar",
+   "pos": "verb",
+   "gl": "to demystify",
+   "ex": "El documental busca desmitificar la vida de los artistas famosos.",
+   "exEn": "The documentary seeks to demystify the lives of famous artists.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "encarnar",
+   "pos": "verb",
+   "gl": "to embody; to portray",
+   "ex": "La actriz encarna a una maestra que defiende su escuela rural.",
+   "exEn": "The actress portrays a teacher who defends her rural school.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "escenificar",
+   "pos": "verb",
+   "gl": "to stage; to dramatize",
+   "ex": "Los estudiantes escenificaron un cuento tradicional en el patio de la escuela.",
+   "exEn": "The students staged a traditional tale in the schoolyard.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "esculpir",
+   "pos": "verb",
+   "gl": "to sculpt; to carve",
+   "ex": "Esculpió una figura de madera para la entrada del centro cultural.",
+   "exEn": "He sculpted a wooden figure for the entrance of the cultural center.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "evocar",
+   "pos": "verb",
+   "gl": "to evoke; to recall",
+   "ex": "Esa melodía evoca los veranos largos en la casa de mi abuela.",
+   "exEn": "That melody evokes the long summers at my grandmother's house.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "ilustrar",
+   "pos": "verb",
+   "gl": "to illustrate",
+   "ex": "Ilustró el libro infantil con dibujos de animales y paisajes coloridos.",
+   "exEn": "She illustrated the children's book with drawings of animals and colorful landscapes.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "narrar",
+   "pos": "verb",
+   "gl": "to narrate; to tell",
+   "ex": "Mi abuelo narraba historias del pueblo después de la cena familiar.",
+   "exEn": "My grandfather used to tell stories about the town after the family dinner.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "plasmar",
+   "pos": "verb",
+   "gl": "to capture; to express",
+   "ex": "La pintora plasmó la luz del amanecer en un lienzo enorme.",
+   "exEn": "The painter captured the dawn light on a huge canvas.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "reinterpretar",
+   "pos": "verb",
+   "gl": "to reinterpret",
+   "ex": "Cada generación reinterpreta los clásicos según sus propias preguntas y experiencias.",
+   "exEn": "Each generation reinterprets the classics according to its own questions and experiences.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "reseñar",
+   "pos": "verb",
+   "gl": "to review",
+   "ex": "Reseñó la novela nueva en una revista cultural de la ciudad.",
+   "exEn": "He reviewed the new novel in a cultural magazine in the city.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "atemporal",
+   "pos": "adj",
+   "gl": "timeless",
+   "ex": "Es una historia atemporal sobre la amistad, la pérdida y la esperanza.",
+   "exEn": "It is a timeless story about friendship, loss and hope.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "barroco",
+   "pos": "adj",
+   "gl": "baroque; ornate",
+   "ex": "El edificio barroco tiene columnas decoradas y una fachada muy detallada.",
+   "exEn": "The baroque building has decorated columns and a very detailed facade.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "costumbrista",
+   "pos": "adj",
+   "gl": "depicting local customs",
+   "ex": "Su pintura costumbrista muestra mercados, fiestas y oficios de su región.",
+   "exEn": "Her painting depicting local customs shows markets, festivals and trades from her region.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "elocuente",
+   "pos": "adj",
+   "gl": "eloquent",
+   "ex": "Fue un discurso elocuente que conmovió a todo el público presente.",
+   "exEn": "It was an eloquent speech that moved the whole audience present.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "escénico",
+   "pos": "adj",
+   "gl": "stage; scenic",
+   "ex": "Todo vestuario escénico debe verse bien desde las últimas filas.",
+   "exEn": "Stage costumes must look good from the back rows.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "evocador",
+   "pos": "adj",
+   "gl": "evocative",
+   "ex": "Un título evocador despertó la curiosidad de muchos lectores jóvenes.",
+   "exEn": "An evocative title aroused the curiosity of many young readers.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "folclórico",
+   "pos": "adj",
+   "gl": "folkloric; folk",
+   "ex": "Aprendieron un baile folclórico para la fiesta anual de la comunidad.",
+   "exEn": "They learned a folk dance for the community's annual festival.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "melancólico",
+   "pos": "adj",
+   "gl": "melancholic; wistful",
+   "ex": "Ese poema melancólico habla de una casa vacía junto al mar.",
+   "exEn": "That melancholic poem speaks of an empty house by the sea.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "onírico",
+   "pos": "adj",
+   "gl": "dreamlike",
+   "ex": "La película tiene un ambiente onírico, con colores suaves y escenas extrañas.",
+   "exEn": "The film has a dreamlike atmosphere, with soft colors and strange scenes.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "vanguardista",
+   "pos": "adj",
+   "gl": "avant-garde; groundbreaking",
+   "ex": "Esa revista vanguardista publicaba poemas experimentales y diseños muy atrevidos.",
+   "exEn": "That avant-garde magazine published experimental poems and very bold designs.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "metafóricamente",
+   "pos": "adv",
+   "gl": "metaphorically",
+   "ex": "Hablando metafóricamente, el viaje representa una búsqueda de identidad personal.",
+   "exEn": "Speaking metaphorically, the journey represents a search for personal identity.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "poéticamente",
+   "pos": "adv",
+   "gl": "poetically",
+   "ex": "Describió poéticamente el río como una cinta de plata tranquila.",
+   "exEn": "She poetically described the river as a calm silver ribbon.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "simbólicamente",
+   "pos": "adv",
+   "gl": "symbolically",
+   "ex": "Simbólicamente, la puerta abierta sugiere un comienzo lleno de posibilidades.",
+   "exEn": "Symbolically, the open door suggests a beginning full of possibilities.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "entre líneas",
+   "pos": "phrase",
+   "gl": "between the lines",
+   "ex": "Hay que leer entre líneas para entender su crítica discreta.",
+   "exEn": "You have to read between the lines to understand his discreet criticism.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "obra maestra",
+   "pos": "phrase",
+   "gl": "masterpiece",
+   "ex": "Consideran esa novela una obra maestra de la literatura regional.",
+   "exEn": "They consider that novel a masterpiece of regional literature.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "telón de fondo",
+   "pos": "phrase",
+   "gl": "backdrop; background",
+   "ex": "El mar sirve como telón de fondo en casi todas sus historias.",
+   "exEn": "The sea serves as a backdrop in almost all of her stories.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "de antaño",
+   "pos": "phrase",
+   "gl": "of yesteryear; old-fashioned",
+   "ex": "Conservan fotografías de antaño en un álbum familiar muy cuidado.",
+   "exEn": "They keep photographs of yesteryear in a well-preserved family album.",
+   "cefr": "C1",
+   "topic": "culture-arts"
+  },
+  {
+   "word": "por consiguiente",
+   "pos": "adv",
+   "gl": "therefore; consequently",
+   "ex": "El tren llegó tarde; por consiguiente, perdimos la conexión con el autobús.",
+   "exEn": "The train arrived late; therefore, we missed the connection with the bus.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en consecuencia",
+   "pos": "adv",
+   "gl": "as a result; consequently",
+   "ex": "María no entregó el informe a tiempo y, en consecuencia, recibió una advertencia.",
+   "exEn": "María did not submit the report on time and, as a result, received a warning.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "no obstante",
+   "pos": "adv",
+   "gl": "nevertheless; however",
+   "ex": "El proyecto era costoso; no obstante, la directora decidió aprobarlo.",
+   "exEn": "The project was expensive; nevertheless, the director decided to approve it.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "por el contrario",
+   "pos": "adv",
+   "gl": "on the contrary",
+   "ex": "Carlos no se enfadó; por el contrario, agradeció la crítica con una sonrisa.",
+   "exEn": "Carlos did not get angry; on the contrary, he thanked them for the criticism with a smile.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en primer lugar",
+   "pos": "phrase",
+   "gl": "first of all; firstly",
+   "ex": "En primer lugar, quiero agradecer su presencia en esta reunión.",
+   "exEn": "First of all, I want to thank you for your presence at this meeting.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "por un lado",
+   "pos": "phrase",
+   "gl": "on the one hand",
+   "ex": "Por un lado, vivir cerca del trabajo ahorra tiempo cada día.",
+   "exEn": "On the one hand, living near work saves time every day.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "por otro lado",
+   "pos": "phrase",
+   "gl": "on the other hand",
+   "ex": "Por otro lado, la vivienda en el centro suele ser más cara.",
+   "exEn": "On the other hand, housing in the center tends to be more expensive.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en definitiva",
+   "pos": "adv",
+   "gl": "in short; ultimately",
+   "ex": "En definitiva, el acuerdo beneficia a ambas partes por igual.",
+   "exEn": "In short, the agreement benefits both parties equally.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en resumen",
+   "pos": "adv",
+   "gl": "in summary; in short",
+   "ex": "En resumen, necesitamos más tiempo y un presupuesto mayor.",
+   "exEn": "In summary, we need more time and a larger budget.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "de hecho",
+   "pos": "adv",
+   "gl": "in fact; actually",
+   "ex": "Diego parece tímido; de hecho, habla con mucha seguridad en público.",
+   "exEn": "Diego seems shy; in fact, he speaks very confidently in public.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "es decir",
+   "pos": "phrase",
+   "gl": "that is to say",
+   "ex": "Llegaremos al mediodía, es decir, alrededor de las doce.",
+   "exEn": "We will arrive at midday, that is to say, around twelve.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en otras palabras",
+   "pos": "phrase",
+   "gl": "in other words",
+   "ex": "El problema, en otras palabras, no tiene una solución sencilla.",
+   "exEn": "The problem, in other words, has no simple solution.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en particular",
+   "pos": "adv",
+   "gl": "in particular; especially",
+   "ex": "Me gustan los museos, en particular los de historia antigua.",
+   "exEn": "I like museums, in particular those about ancient history.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "asimismo",
+   "pos": "adv",
+   "gl": "likewise; also",
+   "ex": "Asimismo, la biblioteca ofrecerá talleres gratuitos durante el verano.",
+   "exEn": "Likewise, the library will offer free workshops during the summer.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "pese a que",
+   "pos": "conj",
+   "gl": "despite the fact that",
+   "ex": "Pese a que llovía, salimos a caminar por el parque.",
+   "exEn": "Despite the fact that it was raining, we went out for a walk in the park.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "si bien",
+   "pos": "conj",
+   "gl": "although; even though",
+   "ex": "Si bien el libro es largo, se lee con mucha facilidad.",
+   "exEn": "Although the book is long, it reads very easily.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "aun cuando",
+   "pos": "conj",
+   "gl": "even if; even though",
+   "ex": "Aun cuando no estés de acuerdo, escucha su propuesta completa.",
+   "exEn": "Even if you do not agree, listen to her full proposal.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "mientras que",
+   "pos": "conj",
+   "gl": "whereas; while",
+   "ex": "Ana prefiere el té, mientras que Luis siempre pide café.",
+   "exEn": "Ana prefers tea, whereas Luis always orders coffee.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "dado que",
+   "pos": "conj",
+   "gl": "given that; since",
+   "ex": "Dado que no había entradas, decidimos ver otra película.",
+   "exEn": "Given that there were no tickets, we decided to watch another film.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "puesto que",
+   "pos": "conj",
+   "gl": "since; because",
+   "ex": "No saldré ahora, puesto que todavía está lloviendo mucho.",
+   "exEn": "I will not go out now, since it is still raining a lot.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "a causa de",
+   "pos": "prep",
+   "gl": "because of; due to",
+   "ex": "El vuelo se retrasó a causa de la niebla densa.",
+   "exEn": "The flight was delayed because of the dense fog.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "gracias a",
+   "pos": "prep",
+   "gl": "thanks to",
+   "ex": "Gracias a su ayuda, terminamos el trabajo antes del plazo.",
+   "exEn": "Thanks to her help, we finished the work before the deadline.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "a fin de",
+   "pos": "prep",
+   "gl": "in order to",
+   "ex": "Estudia cada día a fin de mejorar su pronunciación.",
+   "exEn": "She studies every day in order to improve her pronunciation.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "de modo que",
+   "pos": "conj",
+   "gl": "so; as a result",
+   "ex": "Lucía llegó temprano, de modo que pudo elegir asiento.",
+   "exEn": "Lucía arrived early, so she was able to choose a seat.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "así como",
+   "pos": "conj",
+   "gl": "as well as",
+   "ex": "Invitamos a los vecinos, así como a varios amigos cercanos.",
+   "exEn": "We invited the neighbors, as well as several close friends.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "siempre que",
+   "pos": "conj",
+   "gl": "as long as; provided that",
+   "ex": "Puedes usar mi coche siempre que lo devuelvas esta noche.",
+   "exEn": "You can use my car as long as you return it tonight.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "siempre y cuando",
+   "pos": "conj",
+   "gl": "provided that; as long as",
+   "ex": "Acepto el cambio siempre y cuando respeten el acuerdo original.",
+   "exEn": "I accept the change provided that they respect the original agreement.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "a menos que",
+   "pos": "conj",
+   "gl": "unless",
+   "ex": "No iremos a la playa a menos que haga buen tiempo.",
+   "exEn": "We will not go to the beach unless the weather is good.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en caso de",
+   "pos": "prep",
+   "gl": "in case of",
+   "ex": "Llama a la oficina en caso de emergencia durante el viaje.",
+   "exEn": "Call the office in case of emergency during the trip.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "tan pronto como",
+   "pos": "conj",
+   "gl": "as soon as",
+   "ex": "Tan pronto como llegue a casa, te enviaré un mensaje.",
+   "exEn": "As soon as I get home, I will send you a message.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "a medida que",
+   "pos": "conj",
+   "gl": "as; progressively",
+   "ex": "A medida que avanzaba el curso, ganaba más confianza.",
+   "exEn": "As the course progressed, I gained more confidence.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "salvo que",
+   "pos": "conj",
+   "gl": "unless; except if",
+   "ex": "Iremos mañana, salvo que el tiempo empeore durante la noche.",
+   "exEn": "We will go tomorrow, unless the weather gets worse during the night.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "sin que",
+   "pos": "conj",
+   "gl": "without (doing something)",
+   "ex": "Salió de la sala sin que nadie se diera cuenta.",
+   "exEn": "He left the room without anyone noticing.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "así pues",
+   "pos": "adv",
+   "gl": "thus; therefore",
+   "ex": "Así pues, queda aprobada la propuesta por unanimidad.",
+   "exEn": "Thus, the proposal is approved unanimously.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "de ahí que",
+   "pos": "conj",
+   "gl": "hence; that is why",
+   "ex": "No dormí bien anoche; de ahí que hoy esté tan cansado.",
+   "exEn": "I did not sleep well last night; hence I am so tired today.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "frente a",
+   "pos": "prep",
+   "gl": "opposite; facing",
+   "ex": "La farmacia está frente a la plaza principal del barrio.",
+   "exEn": "The pharmacy is opposite the main square of the neighborhood.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en cuanto a",
+   "pos": "prep",
+   "gl": "as for; regarding",
+   "ex": "En cuanto a los gastos, hablaremos de ellos mañana.",
+   "exEn": "As for the expenses, we will talk about them tomorrow.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "a raíz de",
+   "pos": "prep",
+   "gl": "as a result of; following",
+   "ex": "A raíz de la tormenta, varias calles quedaron inundadas.",
+   "exEn": "As a result of the storm, several streets were flooded.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en virtud de",
+   "pos": "prep",
+   "gl": "by virtue of; under",
+   "ex": "En virtud de este acuerdo, ambas empresas compartirán recursos.",
+   "exEn": "By virtue of this agreement, both companies will share resources.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "pese a",
+   "pos": "prep",
+   "gl": "despite; in spite of",
+   "ex": "Pese a la lluvia, el mercado estaba lleno de gente.",
+   "exEn": "Despite the rain, the market was full of people.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en lugar de",
+   "pos": "prep",
+   "gl": "instead of; rather than",
+   "ex": "Tomamos el tren hasta la ciudad en lugar de conducir.",
+   "exEn": "We took the train to the city instead of driving.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "a través de",
+   "pos": "prep",
+   "gl": "through; across",
+   "ex": "El río pasa a través de un valle estrecho y verde.",
+   "exEn": "The river passes through a narrow, green valley.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "por medio de",
+   "pos": "prep",
+   "gl": "by means of; through",
+   "ex": "Se comunican por medio de mensajes escritos cada semana.",
+   "exEn": "They communicate by means of written messages every week.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en torno a",
+   "pos": "prep",
+   "gl": "around; concerning",
+   "ex": "La conversación giró en torno a la educación pública.",
+   "exEn": "The conversation revolved around public education.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "a favor de",
+   "pos": "prep",
+   "gl": "in favor of",
+   "ex": "La mayoría votó a favor de la nueva propuesta.",
+   "exEn": "The majority voted in favor of the new proposal.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en contra de",
+   "pos": "prep",
+   "gl": "against; opposed to",
+   "ex": "Varios vecinos se manifestaron en contra de la construcción.",
+   "exEn": "Several neighbors demonstrated against the construction.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "sin duda",
+   "pos": "adv",
+   "gl": "undoubtedly; without doubt",
+   "ex": "Sin duda, es la mejor opción para nuestro equipo.",
+   "exEn": "Undoubtedly, it is the best option for our team.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en cualquier caso",
+   "pos": "adv",
+   "gl": "in any case; anyway",
+   "ex": "Te avisaré, en cualquier caso, antes de tomar una decisión.",
+   "exEn": "I will let you know, in any case, before making a decision.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "en gran medida",
+   "pos": "adv",
+   "gl": "largely; to a great extent",
+   "ex": "El éxito depende en gran medida de la preparación previa.",
+   "exEn": "Success depends largely on prior preparation.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "a continuación",
+   "pos": "adv",
+   "gl": "next; then",
+   "ex": "A continuación, la profesora explicará el ejercicio con ejemplos.",
+   "exEn": "Next, the teacher will explain the exercise with examples.",
+   "cefr": "C1",
+   "topic": "connectors"
+  },
+  {
+   "word": "tener en cuenta",
+   "pos": "phrase",
+   "gl": "to bear in mind",
+   "ex": "Ten en cuenta el tráfico antes de salir de casa.",
+   "exEn": "Keep traffic in mind before leaving home.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "dar igual",
+   "pos": "phrase",
+   "gl": "to not matter",
+   "ex": "Me da igual el color, elige el que prefieras.",
+   "exEn": "I do not care about the color; choose whichever you prefer.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "a la larga",
+   "pos": "phrase",
+   "gl": "in the long run",
+   "ex": "A la larga, dormir bien mejora la memoria y el ánimo.",
+   "exEn": "In the long run, sleeping well improves memory and mood.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "hacer falta",
+   "pos": "phrase",
+   "gl": "to be needed",
+   "ex": "Hace falta más tiempo para terminar el informe con calma.",
+   "exEn": "More time is needed to finish the report calmly.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "ponerse de acuerdo",
+   "pos": "phrase",
+   "gl": "to reach agreement",
+   "ex": "Los vecinos se pusieron de acuerdo sobre el horario del parque.",
+   "exEn": "The neighbors reached agreement about the park schedule.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "salir adelante",
+   "pos": "phrase",
+   "gl": "to get ahead; succeed",
+   "ex": "Con paciencia y trabajo, la familia salió adelante.",
+   "exEn": "With patience and work, the family got ahead.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "dar por hecho",
+   "pos": "phrase",
+   "gl": "to take for granted",
+   "ex": "No des por hecho que todos entienden las instrucciones.",
+   "exEn": "Do not take it for granted that everyone understands the instructions.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "a primera vista",
+   "pos": "phrase",
+   "gl": "at first sight",
+   "ex": "A primera vista, la casa parecía pequeña pero era amplia.",
+   "exEn": "At first sight, the house seemed small but it was spacious.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "por suerte",
+   "pos": "phrase",
+   "gl": "fortunately; luckily",
+   "ex": "Por suerte, encontramos las llaves antes de salir.",
+   "exEn": "Fortunately, we found the keys before leaving.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "cada vez más",
+   "pos": "phrase",
+   "gl": "more and more",
+   "ex": "El barrio está cada vez más tranquilo por las noches.",
+   "exEn": "The neighborhood is increasingly calm at night.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "poco a poco",
+   "pos": "phrase",
+   "gl": "little by little",
+   "ex": "Poco a poco, Ana aprendió a tocar la guitarra.",
+   "exEn": "Little by little, Ana learned to play the guitar.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "más o menos",
+   "pos": "phrase",
+   "gl": "more or less",
+   "ex": "El viaje dura más o menos tres horas en autobús.",
+   "exEn": "The trip takes more or less three hours by bus.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "no cabe duda",
+   "pos": "phrase",
+   "gl": "there is no doubt",
+   "ex": "No cabe duda de que el equipo jugó muy bien.",
+   "exEn": "There is no doubt that the team played very well.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "vale la pena",
+   "pos": "phrase",
+   "gl": "to be worthwhile",
+   "ex": "Vale la pena visitar el museo temprano en la mañana.",
+   "exEn": "It is worth visiting the museum early in the morning.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "tener razón",
+   "pos": "phrase",
+   "gl": "to be right",
+   "ex": "Tienes razón, debimos revisar el mapa antes.",
+   "exEn": "You are right; we should have checked the map first.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "dar miedo",
+   "pos": "phrase",
+   "gl": "to be scary; frighten",
+   "ex": "Esa película me dio miedo anoche en casa.",
+   "exEn": "That movie scared me last night at home.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "dar risa",
+   "pos": "phrase",
+   "gl": "to make someone laugh",
+   "ex": "El comentario de Marta nos dio risa durante la cena.",
+   "exEn": "Marta's comment made us laugh during dinner.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "dar pena",
+   "pos": "phrase",
+   "gl": "to cause embarrassment",
+   "ex": "Me da pena pedir ayuda otra vez hoy.",
+   "exEn": "I feel embarrassed asking for help again today.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "hacer daño",
+   "pos": "phrase",
+   "gl": "to hurt; cause harm",
+   "ex": "Ese golpe le hizo daño a Luis en la rodilla.",
+   "exEn": "That blow hurt Luis's knee.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "llamar la atención",
+   "pos": "phrase",
+   "gl": "to attract attention",
+   "ex": "El cartel rojo llamó la atención de todos los pasajeros.",
+   "exEn": "The red sign attracted the attention of all the passengers.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "llegar a tiempo",
+   "pos": "phrase",
+   "gl": "to arrive on time",
+   "ex": "Llegamos a tiempo para tomar el tren de la tarde.",
+   "exEn": "We arrived on time to catch the afternoon train.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "a propósito",
+   "pos": "phrase",
+   "gl": "on purpose; by the way",
+   "ex": "Diego guardó el recibo a propósito en su bolsillo.",
+   "exEn": "Diego kept the receipt in his pocket on purpose.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "sin querer",
+   "pos": "phrase",
+   "gl": "unintentionally; by accident",
+   "ex": "Sin querer, borré el mensaje importante de ayer.",
+   "exEn": "I accidentally deleted yesterday's important message.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "por casualidad",
+   "pos": "phrase",
+   "gl": "by chance",
+   "ex": "Nos encontramos por casualidad en la estación central.",
+   "exEn": "We met by chance at the central station.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "en broma",
+   "pos": "phrase",
+   "gl": "as a joke",
+   "ex": "Lo dijo en broma, no te enojes con él.",
+   "exEn": "He said it as a joke; do not get angry with him.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "tomar en serio",
+   "pos": "phrase",
+   "gl": "to take seriously",
+   "ex": "Toma en serio los consejos de tu doctora.",
+   "exEn": "Take your doctor's advice seriously.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "dejar de lado",
+   "pos": "phrase",
+   "gl": "to set aside",
+   "ex": "Dejaron de lado sus diferencias para trabajar juntos.",
+   "exEn": "They set aside their differences to work together.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "echar un vistazo",
+   "pos": "phrase",
+   "gl": "to take a look",
+   "ex": "Échale un vistazo al menú antes de pedir.",
+   "exEn": "Take a look at the menu before ordering.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "dar una mano",
+   "pos": "phrase",
+   "gl": "to lend a hand",
+   "ex": "¿Me das una mano con estas cajas pesadas?",
+   "exEn": "Can you give me a hand with these heavy boxes?",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "meter la pata",
+   "pos": "phrase",
+   "gl": "to make a blunder",
+   "ex": "Metí la pata al mencionar la sorpresa de Carla.",
+   "exEn": "I made a blunder by mentioning Carla's surprise.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "quedarse en blanco",
+   "pos": "phrase",
+   "gl": "to go blank",
+   "ex": "Durante el examen, me quedé en blanco por un momento.",
+   "exEn": "During the exam, I went blank for a moment.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "pasar por alto",
+   "pos": "phrase",
+   "gl": "to overlook",
+   "ex": "Pasaron por alto un detalle importante del contrato.",
+   "exEn": "They overlooked an important detail in the contract.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "caer bien",
+   "pos": "phrase",
+   "gl": "to be well liked",
+   "ex": "Me cae bien tu hermano, es muy amable.",
+   "exEn": "I like your brother; he is very kind.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "hacer hincapié",
+   "pos": "phrase",
+   "gl": "to emphasize",
+   "ex": "Durante la charla, hizo hincapié en la puntualidad del equipo.",
+   "exEn": "During the talk, she emphasized the team's punctuality.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "ir al grano",
+   "pos": "phrase",
+   "gl": "to get to the point",
+   "ex": "Vamos al grano: necesitamos decidir hoy mismo.",
+   "exEn": "Let's get to the point: we need to decide today.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "a grandes rasgos",
+   "pos": "phrase",
+   "gl": "in broad terms",
+   "ex": "A grandes rasgos, el plan incluye tres etapas principales.",
+   "exEn": "In broad terms, the plan includes three main stages.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "hacer las paces",
+   "pos": "phrase",
+   "gl": "to make peace; reconcile",
+   "ex": "Después de discutir, hicieron las paces en el café.",
+   "exEn": "After arguing, they made peace at the café.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "romper el hielo",
+   "pos": "phrase",
+   "gl": "to break the ice",
+   "ex": "Un juego breve ayudó a romper el hielo en clase.",
+   "exEn": "A short game helped break the ice in class.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "estar al tanto",
+   "pos": "phrase",
+   "gl": "to be aware; informed",
+   "ex": "Estoy al tanto de los cambios en el horario.",
+   "exEn": "I am aware of the changes to the schedule.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "salir de dudas",
+   "pos": "phrase",
+   "gl": "to clear up doubts",
+   "ex": "Pregunta directamente para salir de dudas esta tarde.",
+   "exEn": "Ask directly to clear up your doubts this afternoon.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "hacer caso",
+   "pos": "phrase",
+   "gl": "to heed; pay attention",
+   "ex": "Haz caso a las señales de la carretera.",
+   "exEn": "Pay attention to the road signs.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "seguir adelante",
+   "pos": "phrase",
+   "gl": "to move forward; carry on",
+   "ex": "A pesar del cansancio, siguieron adelante con el proyecto.",
+   "exEn": "Despite their tiredness, they carried on with the project.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "darse cuenta",
+   "pos": "verb",
+   "gl": "to realize",
+   "ex": "Me di cuenta del error al revisar el correo.",
+   "exEn": "I realized the mistake when checking the email.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "llevar a cabo",
+   "pos": "verb",
+   "gl": "to carry out",
+   "ex": "El equipo llevó a cabo la encuesta en varias ciudades.",
+   "exEn": "The team carried out the survey in several cities.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "tener lugar",
+   "pos": "verb",
+   "gl": "to take place",
+   "ex": "La reunión tendrá lugar el próximo martes por la tarde.",
+   "exEn": "The meeting will take place next Tuesday afternoon.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "prestar atención",
+   "pos": "verb",
+   "gl": "to pay attention",
+   "ex": "Presta atención a la explicación de la profesora.",
+   "exEn": "Pay attention to the teacher's explanation.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "tomar una decisión",
+   "pos": "verb",
+   "gl": "to make a decision",
+   "ex": "Tomaron una decisión después de hablar con calma.",
+   "exEn": "They made a decision after talking calmly.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "perder el tiempo",
+   "pos": "verb",
+   "gl": "to waste time",
+   "ex": "No pierdas el tiempo esperando sin hacer nada.",
+   "exEn": "Do not waste time waiting without doing anything.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "estar harto",
+   "pos": "adj",
+   "gl": "fed up",
+   "ex": "Estoy harto de esperar en filas tan largas.",
+   "exEn": "I am fed up with waiting in such long lines.",
+   "cefr": "C1",
+   "topic": "idioms"
+  },
+  {
+   "word": "estar pendiente",
+   "pos": "adj",
+   "gl": "watchful; pending",
+   "ex": "Estaré pendiente de tu mensaje durante el viaje.",
+   "exEn": "I will keep an eye out for your message during the trip.",
+   "cefr": "C1",
+   "topic": "idioms"
+  }
+ ]
+}

@@ -485,6 +485,7 @@
         "web/cpack/lib/skills.js",
         "web/cpack/lib/awl.js",
         "web/cpack/lib/ngsl.js",
+        "web/cpack/lib/ngsl3.js",
         "web/cpack/lib/ngsl2.js",
         "web/cpack/lib/office.js",
         "web/cpack/lib/tsl-a.js",
@@ -624,7 +625,10 @@
           "def": "excellent; high quality",
           "ex": "This is a good place to study.",
           "col": [],
-          "syn": [],
+          "syn": [
+            "fine",
+            "great"
+          ],
           "level": "A1",
           "emoji": "👍",
           "ipaUS": "",
@@ -677,7 +681,9 @@
           "def": "actually existing or happening, not imagined",
           "ex": "Is that a real diamond?",
           "col": [],
-          "syn": [],
+          "syn": [
+            "genuine"
+          ],
           "level": "A1",
           "emoji": "✅",
           "ipaUS": "",

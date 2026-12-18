@@ -11,7 +11,8 @@ if (!repos.length) { console.error('watch: không có kho audio nào'); process.
 const keys = [...readS3()].sort();
 if (A.includes('--offline')) { console.log(`✓ muse-watch (offline): ${repos.map(r => r.id).join('→')} · ${keys.length} khóa -s3`); process.exit(0); }
 const step = Math.max(1, Math.floor(keys.length / N)), pick = keys.filter((_, i) => i % step === 0).slice(0, N);
-const probe = async (url, tries = 3) => { for (let i = 0; i < tries; i++) { try { const r = await fetch(url, { method: 'HEAD', redirect: 'follow' }); if (r.status === 404) return 404; if (r.ok) return +(r.headers.get('content-length') || 0) > 1024 && /audio\/mpeg|octet/.test(r.headers.get('content-type') || '') ? 200 : 'bad'; } catch (e) { /* thử lại */ } await new Promise(r => setTimeout(r, 2000 * (i + 1))); } return 'err'; };
+// Pages trả .mp3 với Content-Type audio/mp3 (12/2026, trước là audio/mpeg) → nhận cả hai; vẫn đòi >1 KB
+const probe = async (url, tries = 3) => { for (let i = 0; i < tries; i++) { try { const r = await fetch(url, { method: 'HEAD', redirect: 'follow' }); if (r.status === 404) return 404; if (r.ok) return +(r.headers.get('content-length') || 0) > 1024 && /audio\/(mpeg|mp3)|octet/.test(r.headers.get('content-type') || '') ? 200 : 'bad'; } catch (e) { /* thử lại */ } await new Promise(r => setTimeout(r, 2000 * (i + 1))); } return 'err'; };
 const miss = [], per = Object.fromEntries(repos.map(r => [r.id, 0]));
 let next = 0; await Promise.all(Array.from({ length: 8 }, async () => { while (next < pick.length) { const k = pick[next++]; let found = false;
   for (const r of repos) { const s = await probe(`${r.pages}audio/l/${k}-s3.mp3`); if (s === 200) { per[r.id]++; found = true; break; } if (s !== 404) { miss.push(`${k} ${r.id}:${s}`); } }

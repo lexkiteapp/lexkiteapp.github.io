@@ -319,7 +319,8 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
     say: 'say',
     score: 'score30',
     settings: ['remind', 'settings'],
-    skills: 'skillsv2',
+    skill: 'hubp',
+    skills: ['hubp', 'skillsv2'],
     speak: 'pas',
     speaking: 'speak',
     stats: ['words', 'streak', 'statsp'],
@@ -327,7 +328,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
     streak: ['streak', 'ret'],
     style: 'quick',
     task1: 'writing',
-    tests: 'testsv2',
+    tests: ['hubp', 'testsv2'],
     tlprep: 'tlpick',
     toefl: ['listening', 'toefl'],
     'toefl-p': ['listening', 'toefl'],
@@ -521,8 +522,11 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
   const Scroll = (() => {
     const de = document.documentElement, pos = new Map(); let off = 0, seq = 0, cur = '', inputAt = 0, movedAt = 0;
     try { history.scrollRestoration = 'manual'; } catch (e) { /* bỏ qua */ }
-    const still = () => { off = 0; de.classList.remove('lk-scrolling'); };
-    addEventListener('scroll', () => { movedAt = performance.now(); if (off) clearTimeout(off); else de.classList.add('lk-scrolling'); off = setTimeout(still, 160); }, { passive: true });
+    // Cuộn: .lk-pz lên CHÍNH phần tử có hiệu ứng vô hạn; đổi class <html> = tính lại style cả trang (reading 80–90 ms)
+    const PAUSE = '.flame-icon, svg .blink, svg .flap-l, svg .flap-r, .st-fl .fl-mid, .st-fl .fl-core, .node.current, [data-pz], .shimmer-fx, .pill-shimmer';
+    let pz = [];
+    const still = () => { off = 0; for (const e of pz) e.classList.remove('lk-pz'); pz = []; };
+    addEventListener('scroll', () => { movedAt = performance.now(); if (off) clearTimeout(off); else { pz = [...de.querySelectorAll(PAUSE)]; for (const e of pz) e.classList.add('lk-pz'); } off = setTimeout(still, 160); }, { passive: true });
     const input = () => { inputAt = performance.now(); };
     for (const k of ['touchstart', 'touchmove', 'wheel']) addEventListener(k, input, { passive: true });
     return {
@@ -945,6 +949,8 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
       ['rhythm', '🥁', t('Nhịp điệu'), t('Chạm đúng nhịp nhấn của câu tiếng Anh'), 'var(--primary-soft)'],
       ['crossword', '🧩', t('Ô chữ mỗi ngày'), t('Từ của bạn đan thành ô chữ – mỗi ngày một ô mới'), 'var(--gold-soft)'],
       ['wordle', '🔤', t('Đoán từ mỗi ngày'), t('Đoán từ của bạn trong 6 lượt, chia sẻ ô màu'), 'var(--good-soft)'],
+      ['piano', '🎹', t('Đàn trọng âm'), t('Chơi giai điệu của câu: từ nhấn cao, từ yếu thấp'), 'var(--primary-soft)'],
+      ['hive', '🐝', t('Tổ ong chữ'), t('Ghép 7 chữ thành từ của bạn'), 'var(--gold-soft)'],
       ['picmatch', '🖼️', t('Ghép tranh'), t('Nối 6 ảnh với đúng từ – nhìn là nhớ'), 'var(--gold-soft)'],
       ['match', '⚡', t('Ghép thẻ'), t('Ghép từ với nghĩa thật nhanh'), 'var(--gold-soft)'],
       ['speak', '🎙️', t('Luyện phát âm'), t('Nói vào micro, chấm điểm ngay'), 'var(--primary-soft)'],
