@@ -1,6 +1,6 @@
 // Cổng dữ liệu "vòng ngày nói + viết" (content/outcomes/day-loop/<A1..C1>.json, Muse đợt 15): khuôn, độ dài theo cấp, 3 lỗi khác loại, EN thuần/VI có dấu,
 // không thương hiệu/văn mẫu AI, id + topic + câu nói không trùng, KHÔNG trùng ngữ nghĩa với tiêu đề roleplay/đề write/ideas đã có (chồng ≥ 80 % từ khóa).
-import fs from 'node:fs'; import path from 'node:path';
+import fs from 'node:fs';
 const LV = { A1: { sp: [3, 8], md: [5, 25] }, A2: { sp: [4, 10], md: [8, 35] }, B1: { sp: [5, 12], md: [12, 45] }, B2: { sp: [6, 14], md: [18, 60] }, C1: { sp: [7, 14], md: [22, 75] } };
 const TYPES = new Set(['article','tense','preposition','plural','word-order','subject-verb','word-choice','missing-subject','collocation','pronoun','other']);
 const VI = /[àáâãèéêìíòóôõùúýăđĩũơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i, BAN = /(duolingo|babbel|busuu|memrise|rosetta|chatgpt|gemini|claude|midjourney|muse ai|google|facebook|youtube|tiktok|netflix|\bhttps?:\/\/|www\.)/i, FORB = /\b(delve|tapestry|game[- ]changer|ultimate guide|studies show|research shows)\b/i;
