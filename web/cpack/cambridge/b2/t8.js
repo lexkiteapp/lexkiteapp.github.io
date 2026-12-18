@@ -849,7 +849,7 @@
        },
        {
         "s": "M",
-        "t": "Hmm. You might get used to it."
+        "t": "You might get used to it."
        },
        {
         "s": "W",

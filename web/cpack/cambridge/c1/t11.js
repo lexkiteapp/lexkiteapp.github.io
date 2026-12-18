@@ -114,7 +114,7 @@
           { say: "Extract one. You hear two friends talking about a cookery course the man has just finished." },
           { s: "W", t: "So, has the course turned you into a chef?" },
           { s: "M", t: "Hardly. I only went because my sister bought me the voucher for my birthday, and I felt guilty letting it expire. I expected to be bored rigid, to be honest." },
-          { s: "W", t: "And were you?" },
+          { s: "W", t: "And were you bored?" },
           { s: "M", t: "Not at all. What nobody tells you is how much of cooking is preparation. We spent the first hour just chopping, weighing and lining things up in little bowls. The actual cooking took ten minutes. Once everything was ready, though, it was strangely relaxing. I even bought myself a decent knife." },
         ], items: [
           { n: 1, q: "Why did the man go on the cookery course?", options: ["He wanted to learn to cook for his sister.", "He hoped to become a professional chef.", "He had been given the course as a present."], a: 2, cue: "my sister bought me the voucher for my birthday", explain: "He went because his sister gave him a voucher and he felt guilty wasting it. He never suggests he wants to cook professionally." },

@@ -789,7 +789,7 @@
        },
        {
         "s": "W",
-        "t": "And the journey in?"
+        "t": "What about the journey in?"
        },
        {
         "s": "M",

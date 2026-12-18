@@ -24,3 +24,21 @@ export function squeeze(pcm, sr = 24000) {
   out.set(pcm.subarray(from), at);
   return out;
 }
+
+// Câu rất dài (bài nghe độc thoại 90–150 chữ): Kokoro đọc một mạch bị nuốt/méo đầu câu, lặng giữa câu >0,4 s, hụt hơi → trượt cổng ASR/cấu trúc ở MỌI phương án tốc độ.
+// Tách theo câu thành cụm ≤ LONG_CHUNK chữ, đọc từng cụm rồi nối bằng GAP_S lặng (≤ cổng 0,4 s). Câu ≤ LONG_WORDS chữ giữ nguyên đường cũ (không đổi file đã có).
+export const LONG_WORDS = 45, LONG_CHUNK = 35, GAP_S = 0.25;
+export function chunkText(t) {
+  const s = (String(t).match(/[^.!?]+[.!?]*\s*/g) || [String(t)]).map(x => x.trim()).filter(Boolean), out = []; let cur = [], n = 0;
+  for (const x of s) { const w = x.split(/\s+/).length; if (cur.length && n + w > LONG_CHUNK) { out.push(cur.join(' ')); cur = []; n = 0; } cur.push(x); n += w; }
+  if (cur.length) out.push(cur.join(' ')); return out;
+}
+/** tts.generate cho câu bất kỳ độ dài → đối tượng như tts.generate (có .audio Float32, .sampling_rate, .save) nhưng câu dài được đọc theo cụm. */
+export async function generateLong(tts, text, opt) {
+  if (String(text).split(/\s+/).length <= LONG_WORDS) return tts.generate(text, opt);
+  const parts = []; let first = null;
+  for (const c of chunkText(text)) { const a = await tts.generate(c, opt); first ||= a; parts.push(a.audio); }
+  const sr = first.sampling_rate, gap = Math.round(GAP_S * sr), out = new Float32Array(parts.reduce((n, p) => n + p.length, 0) + gap * (parts.length - 1)); let at = 0;
+  for (const [i, p] of parts.entries()) { if (i) at += gap; out.set(p, at); at += p.length; }
+  first.audio = out; return first;
+}
