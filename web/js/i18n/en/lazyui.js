@@ -1152,7 +1152,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 "10 từ: xem ảnh, nghe, nói, chọn tranh": "10 words: see the picture, listen, say it, pick it",
 "Nghe liên tục": "Play continuously",
 "Hẹn giờ tắt": "Sleep timer",
-"Luyện nhanh 2 phút": "Quick 2-minute practice",
 "Nghe và chọn đáp án": "Listen and choose",
 "Chọn câu đúng": "Pick the correct sentence",
 "Ghép câu tiếng Anh": "Build the English sentence",
