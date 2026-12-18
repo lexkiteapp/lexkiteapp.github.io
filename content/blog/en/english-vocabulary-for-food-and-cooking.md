@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/dict', crop: main},
   {id: s2, route: '#/review', crop: main}
 ]
+publishAt: 2027-04-25T08:32:00+05:30
 ---
 Good English vocabulary for food and cooking helps you follow a recipe, describe what is on your plate, and explain what you like when you eat out. The encouraging part is that these words fall into clear groups — verbs for preparing and heating food, adjectives for taste and texture, and phrases that recipes use again and again.
 

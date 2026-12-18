@@ -62,7 +62,7 @@
   "mcq:prepositions#0": 2,
   "mcq:prepositions-time-place-basic#0": 2,
   "mcq:pronouns#0": 2,
-  "mcq:comparatives-superlatives#1": 1,
+  "mcq:comparatives-superlatives#1": 2,
   "mcq:a-an-plurals#1": 2,
   "mcq:adjectives-adverbs#1": 2,
   "mcq:complex-sentences#1": 2,
@@ -161,13 +161,13 @@
   "mcq:nouns#1": 2,
   "mcq:abstract-articles-c1#1": 2,
   "mcq:the-some-any-a1#1": 2,
-  "mcq:verb-types#1": 1,
+  "mcq:verb-types#1": 2,
   "mcq:stative-dynamic#1": 2,
   "mcq:numbers-dates-times-a1#0": 2,
   "mcq:sentences-word-order-a1#0": 2,
   "mcq:unless-wish-b1#0": 2,
   "mcq:quantity-adjective-comparison-c1#1": 2,
-  "mcq:question-tags-a2#1": 1,
+  "mcq:question-tags-a2#1": 2,
   "mcq:adjectives-very-a1#1": 1,
   "mcq:prepositions-movement-time-a2#0": 2,
   "mcq:ing-ed-too-enough-a2#0": 2,
@@ -183,10 +183,10 @@
   "mcq:noun-clause-summary-c1#0": 2,
   "mcq:numbers-data-a2#0": 2,
   "mcq:deduction-present-b1#0": 2,
-  "mcq:tense-nuance-c1#1": 1,
-  "mcq:quantity-adjective-comparison-c1#2": 1,
-  "mcq:question-tags-a2#2": 1,
-  "mcq:the-places-reflexive-b1#2": 1,
+  "mcq:tense-nuance-c1#1": 2,
+  "mcq:quantity-adjective-comparison-c1#2": 2,
+  "mcq:question-tags-a2#2": 2,
+  "mcq:the-places-reflexive-b1#2": 2,
   "mcq:past-perfect-continuous-b1#0": 1,
   "mcq:question-tags-a2#0": 1,
   "mcq:adjective-order-adverbs-b1#0": 1,
@@ -210,7 +210,9 @@
   "mcq:reference-substitution#1": 1,
   "mcq:wh-questions-a1#1": 1,
   "mcq:precision-genre-c2#0": 1,
-  "mcq:able-allowed-b1#0": 1
+  "mcq:able-allowed-b1#0": 1,
+  "mcq:precision-genre-c2#2": 1,
+  "mcq:comparing-a2#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -322,6 +324,12 @@
    "at": "2026-12-12",
    "accepted": {
     "grammar/mcq": 7
+   }
+  },
+  {
+   "at": "2026-12-18",
+   "accepted": {
+    "grammar/mcq": 0
    }
   }
  ]

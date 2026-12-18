@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/library', crop: main},
   {id: s2, route: '#/practice/learn', crop: main}
 ]
+publishAt: 2027-04-01T09:02:00+05:30
 ---
 Clear instructions do three jobs at once: they name each action, put the actions in order, and check that the listener can follow. The most useful English phrases for giving instructions are short and plain: *First, open the file. Then check the date. After that, send it to me.* Add a softer form when you ask a person to act, and a checking question at the end, and most misunderstandings never start.
 

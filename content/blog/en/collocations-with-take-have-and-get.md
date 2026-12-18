@@ -18,6 +18,7 @@ shots: [
   {id: s1, route: '#/dict', crop: main},
   {id: s2, route: '#/practice/learn', crop: main}
 ]
+publishAt: 2027-03-30T21:28:00+05:30
 ---
 You take a break, have a shower and get ready, but nothing in the nouns tells you which verb goes with which. Collocations with take have and get are partnerships: *take* often means you do something deliberately, *have* often means you experience something, and *get* often means something changes or comes to you.
 

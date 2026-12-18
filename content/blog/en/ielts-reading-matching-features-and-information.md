@@ -17,6 +17,7 @@ shots: [
   {id: s1, route: '#/reading', crop: main},
   {id: s2, route: '#/goal', crop: main}
 ]
+publishAt: 2027-01-07T21:57:00+05:30
 ---
 IELTS matching information and matching features look similar on the page, but they ask your brain to do two different jobs. In matching information, you find which paragraph contains a particular idea. In matching features, you decide which person, place or thing from a list a statement belongs to. Seeing that difference makes your search method clearer and faster.
 
