@@ -1,0 +1,5408 @@
+{
+ "v": 1,
+ "tl": "fi",
+ "status": "cho-dich",
+ "note": "Từ Muse (đợt 11/12), chờ CI điền gl 15 ngôn ngữ + IPA/pinyin (espeak-ng) rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "cefr": "A1",
+   "ex": "Avain on laukussa.",
+   "exEn": "The key is in the bag.",
+   "gl": "key",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "avain"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Tämä laukku on uusi.",
+   "exEn": "This bag is new.",
+   "gl": "bag; handbag",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "laukku"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Lompakkoni on pöydällä.",
+   "exEn": "My wallet is on the table.",
+   "gl": "wallet; purse",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "lompakko"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Peili on seinällä.",
+   "exEn": "The mirror is on the wall.",
+   "gl": "mirror",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "peili"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Sohva on olohuoneessa.",
+   "exEn": "The sofa is in the living room.",
+   "gl": "sofa; couch",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "sohva"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Matto on lattialla.",
+   "exEn": "The rug is on the floor.",
+   "gl": "rug; carpet",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "matto"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Seinällä on iso kuva.",
+   "exEn": "There is a big picture on the wall.",
+   "gl": "wall",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "seinä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Lattia on kylmä aamulla.",
+   "exEn": "The floor is cold in the morning.",
+   "gl": "floor",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "lattia"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Katto on valkoinen.",
+   "exEn": "The ceiling is white.",
+   "gl": "ceiling; roof",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "katto"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Kylpyhuone on pieni mutta siisti.",
+   "exEn": "The bathroom is small but tidy.",
+   "gl": "bathroom",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "kylpyhuone"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Makuuhuoneessa on leveä sänky.",
+   "exEn": "There is a wide bed in the bedroom.",
+   "gl": "bedroom",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "makuuhuone"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Emman silmät ovat ruskeat.",
+   "exEn": "Emma's eyes are brown.",
+   "gl": "eye",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "silmä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Korvani on kipeä tänään.",
+   "exEn": "My ear is sore today.",
+   "gl": "ear",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "korva"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Nenäni on kylmä ulkona.",
+   "exEn": "My nose is cold outside.",
+   "gl": "nose",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "nenä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Suuni on kuiva.",
+   "exEn": "My mouth is dry.",
+   "gl": "mouth",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "suu"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Jalkani sattuu hieman.",
+   "exEn": "My foot hurts a little.",
+   "gl": "foot; leg",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "jalka"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Hiukseni ovat pitkät ja ruskeat.",
+   "exEn": "My hair is long and brown.",
+   "gl": "hair",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "hius"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Yö on hiljainen ja rauhallinen.",
+   "exEn": "The night is quiet and peaceful.",
+   "gl": "night",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "yö"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Kesällä uimme usein järvessä.",
+   "exEn": "In summer we often swim in a lake.",
+   "gl": "summer",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "kesä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Talvella sataa usein lunta.",
+   "exEn": "In winter it often snows.",
+   "gl": "winter",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "talvi"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Mikä on lempivärisi?",
+   "exEn": "What is your favourite colour?",
+   "gl": "colour; color",
+   "pos": "noun",
+   "topic": "basics",
+   "word": "väri"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Voitko avata ikkunan, kiitos?",
+   "exEn": "Can you open the window, please?",
+   "gl": "to open",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "avata"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Muista sulkea ovi lähtiessäsi.",
+   "exEn": "Remember to close the door when you leave.",
+   "gl": "to close; to shut",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "sulkea"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Istun tuolilla ikkunan vieressä.",
+   "exEn": "I am sitting on a chair by the window.",
+   "gl": "to sit",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "istua"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Hänen täytyy seistä jonossa.",
+   "exEn": "He or she has to stand in a queue.",
+   "gl": "to stand",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "seistä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Lapsi haluaa nukkua jo.",
+   "exEn": "The child wants to sleep already.",
+   "gl": "to sleep",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "nukkua"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Haluan herätä aikaisin huomenna.",
+   "exEn": "I want to wake up early tomorrow.",
+   "gl": "to wake up",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "herätä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Asun pienessä asunnossa kaupungissa.",
+   "exEn": "I live in a small flat in the city.",
+   "gl": "to live; to reside",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "asua"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Muista pestä kätesi ennen ruokaa.",
+   "exEn": "Remember to wash your hands before eating.",
+   "gl": "to wash",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "pestä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Emma haluaa pukea takin päälleen.",
+   "exEn": "Emma wants to put her coat on.",
+   "gl": "to dress; to put on",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "pukea"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Haluan lukea tämän kirjan illalla.",
+   "exEn": "I want to read this book in the evening.",
+   "gl": "to read",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "lukea"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Kirjoitan viestin ystävälleni tänään.",
+   "exEn": "I am writing a message to my friend today.",
+   "gl": "to write",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "kirjoittaa"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Etsin avaimiani kaikkialta.",
+   "exEn": "I am looking for my keys everywhere.",
+   "gl": "to look for; to search",
+   "pos": "verb",
+   "topic": "basics",
+   "word": "etsiä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Taivas on sininen tänään.",
+   "exEn": "The sky is blue today.",
+   "gl": "blue",
+   "pos": "adj",
+   "topic": "basics",
+   "word": "sininen"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Puisto on vihreä kesällä.",
+   "exEn": "The park is green in summer.",
+   "gl": "green",
+   "pos": "adj",
+   "topic": "basics",
+   "word": "vihreä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Keltainen takki on tuolilla.",
+   "exEn": "The yellow coat is on the chair.",
+   "gl": "yellow",
+   "pos": "adj",
+   "topic": "basics",
+   "word": "keltainen"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Musta kissa nukkuu sohvalla.",
+   "exEn": "A black cat is sleeping on the sofa.",
+   "gl": "black",
+   "pos": "adj",
+   "topic": "basics",
+   "word": "musta"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Valkoinen paita on puhdas.",
+   "exEn": "The white shirt is clean.",
+   "gl": "white",
+   "pos": "adj",
+   "topic": "basics",
+   "word": "valkoinen"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Tie on pitkä ja hiljainen.",
+   "exEn": "The road is long and quiet.",
+   "gl": "long; tall",
+   "pos": "adj",
+   "topic": "basics",
+   "word": "pitkä"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Huone on lämmin ja mukava.",
+   "exEn": "The room is warm and cosy.",
+   "gl": "warm",
+   "pos": "adj",
+   "topic": "basics",
+   "word": "lämmin"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Pöydällä on kuusi omenaa.",
+   "exEn": "There are six apples on the table.",
+   "gl": "six",
+   "pos": "num",
+   "topic": "basics",
+   "word": "kuusi"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Viikossa on seitsemän päivää.",
+   "exEn": "There are seven days in a week.",
+   "gl": "seven",
+   "pos": "num",
+   "topic": "basics",
+   "word": "seitsemän"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Luokassa on kahdeksan oppilasta.",
+   "exEn": "There are eight pupils in the class.",
+   "gl": "eight",
+   "pos": "num",
+   "topic": "basics",
+   "word": "kahdeksan"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Kello on yhdeksän aamulla.",
+   "exEn": "It is nine o'clock in the morning.",
+   "gl": "nine",
+   "pos": "num",
+   "topic": "basics",
+   "word": "yhdeksän"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Ostin kymmenen munaa kaupasta.",
+   "exEn": "I bought ten eggs from the shop.",
+   "gl": "ten",
+   "pos": "num",
+   "topic": "basics",
+   "word": "kymmenen"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Käyn usein puistossa iltaisin.",
+   "exEn": "I often go to the park in the evenings.",
+   "gl": "often",
+   "pos": "adv",
+   "topic": "basics",
+   "word": "usein"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Syön harvoin makeisia.",
+   "exEn": "I rarely eat sweets.",
+   "gl": "rarely; seldom",
+   "pos": "adv",
+   "topic": "basics",
+   "word": "harvoin"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Kauppa on vasemmalla puolella tietä.",
+   "exEn": "The shop is on the left side of the road.",
+   "gl": "on the left",
+   "pos": "adv",
+   "topic": "basics",
+   "word": "vasemmalla"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Pankki on oikealla, aseman vieressä.",
+   "exEn": "The bank is on the right, next to the station.",
+   "gl": "on the right",
+   "pos": "adv",
+   "topic": "basics",
+   "word": "oikealla"
+  },
+  {
+   "cefr": "A1",
+   "ex": "Montako kirjaa sinulla on?",
+   "exEn": "How many books do you have?",
+   "gl": "how many",
+   "pos": "pron",
+   "topic": "basics",
+   "word": "montako"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Aamiainen on pöydällä kello kahdeksalta.",
+   "exEn": "Breakfast is on the table at eight o'clock.",
+   "gl": "breakfast",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "aamiainen"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Lounas alkaa kello kahdeltatoista.",
+   "exEn": "Lunch begins at twelve o'clock.",
+   "gl": "lunch",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "lounas"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Illallinen on valmis kello kuudelta.",
+   "exEn": "Dinner is ready at six o'clock.",
+   "gl": "dinner; evening meal",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "illallinen"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Kahvi on kuumaa ja vahvaa.",
+   "exEn": "The coffee is hot and strong.",
+   "gl": "coffee",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "kahvi"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Tee on valmis, ole hyvä.",
+   "exEn": "The tea is ready, here you are.",
+   "gl": "tea",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "tee"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Keitän munan aamiaiseksi.",
+   "exEn": "I boil an egg for breakfast.",
+   "gl": "egg",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "muna"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Juusto on leivän päällä.",
+   "exEn": "The cheese is on the bread.",
+   "gl": "cheese",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "juusto"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Ostan perunoita torilta huomenna.",
+   "exEn": "I will buy potatoes from the market tomorrow.",
+   "gl": "potato",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "peruna"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Tomaatti on punainen ja mehukas.",
+   "exEn": "The tomato is red and juicy.",
+   "gl": "tomato",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "tomaatti"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Hedelmä on makea ja tuore.",
+   "exEn": "The fruit is sweet and fresh.",
+   "gl": "fruit",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "hedelmä"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Tämä vihannes on vihreä.",
+   "exEn": "This vegetable is green.",
+   "gl": "vegetable",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "vihannes"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Liha on pehmeää ja maukasta.",
+   "exEn": "The meat is tender and tasty.",
+   "gl": "meat",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "liha"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Leipomo aukeaa aikaisin aamulla.",
+   "exEn": "The bakery opens early in the morning.",
+   "gl": "bakery",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "leipomo"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Supermarketti on auki myöhään asti.",
+   "exEn": "The supermarket is open until late.",
+   "gl": "supermarket",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "supermarketti"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Myyjä auttaa minua kaupassa.",
+   "exEn": "The shop assistant helps me in the shop.",
+   "gl": "shop assistant; seller",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "myyjä"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Takki on lämmin talvella.",
+   "exEn": "The coat is warm in winter.",
+   "gl": "coat; jacket",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "takki"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Mekko on sininen ja kaunis.",
+   "exEn": "The dress is blue and beautiful.",
+   "gl": "dress",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "mekko"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Hattu suojaa päätä auringolta.",
+   "exEn": "A hat protects your head from the sun.",
+   "gl": "hat",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "hattu"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Ruokalista on jo pöydällä.",
+   "exEn": "The menu is already on the table.",
+   "gl": "menu",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "ruokalista"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Voinko saada laskun, kiitos?",
+   "exEn": "Can I have the bill, please?",
+   "gl": "bill; invoice",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "lasku"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Kahvi maksaa kolme euroa.",
+   "exEn": "The coffee costs three euros.",
+   "gl": "euro",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "euro"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Kassi on täynnä ostoksia.",
+   "exEn": "The bag is full of shopping.",
+   "gl": "bag; shopping bag",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "kassi"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Laita maito koriin, kiitos.",
+   "exEn": "Put the milk in the basket, please.",
+   "gl": "basket; shopping basket",
+   "pos": "noun",
+   "topic": "eatshop",
+   "word": "kori"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Voinko tilata lounaan nyt?",
+   "exEn": "Can I order lunch now?",
+   "gl": "to order",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "tilata"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Ostan tuoretta leipää leipomosta.",
+   "exEn": "I buy fresh bread from the bakery.",
+   "gl": "to buy",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "ostaa"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Myyjä osaa myydä hyviä tuotteita.",
+   "exEn": "The shop assistant knows how to sell good products.",
+   "gl": "to sell",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "myydä"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Valitsen punaisen mekon tänään.",
+   "exEn": "I choose the red dress today.",
+   "gl": "to choose; to pick",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "valita"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Maistan keittoa ennen tarjoilua.",
+   "exEn": "I taste the soup before serving it.",
+   "gl": "to taste",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "maistaa"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Osaan keittää perunoita hyvin.",
+   "exEn": "I know how to cook potatoes well.",
+   "gl": "to cook; to boil",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "keittää"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Paistan usein munia aamiaiseksi.",
+   "exEn": "I often fry eggs for breakfast.",
+   "gl": "to fry; to bake",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "paistaa"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Voitko leikata leivän kahtia?",
+   "exEn": "Can you cut the bread in half?",
+   "gl": "to cut",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "leikata"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Auta minua pakata ostokset kassiin.",
+   "exEn": "Help me pack the shopping into a bag.",
+   "gl": "to pack",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "pakata"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Palautan takin kauppaan huomenna.",
+   "exEn": "I will return the coat to the shop tomorrow.",
+   "gl": "to return; to give back",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "palauttaa"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Haluan varata pöydän kahdelle illaksi.",
+   "exEn": "I want to book a table for two for the evening.",
+   "gl": "to book; to reserve",
+   "pos": "verb",
+   "topic": "eatshop",
+   "word": "varata"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Leipä on tuoretta tänään.",
+   "exEn": "The bread is fresh today.",
+   "gl": "fresh",
+   "pos": "adj",
+   "topic": "eatshop",
+   "word": "tuore"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Kakku on makea ja pehmeä.",
+   "exEn": "The cake is sweet and soft.",
+   "gl": "sweet",
+   "pos": "adj",
+   "topic": "eatshop",
+   "word": "makea"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Keitto on liian suolaista.",
+   "exEn": "The soup is too salty.",
+   "gl": "salty",
+   "pos": "adj",
+   "topic": "eatshop",
+   "word": "suolainen"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Sitruuna on hapan.",
+   "exEn": "The lemon is sour.",
+   "gl": "sour",
+   "pos": "adj",
+   "topic": "eatshop",
+   "word": "hapan"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Kastike on tulinen.",
+   "exEn": "The sauce is spicy.",
+   "gl": "spicy; hot",
+   "pos": "adj",
+   "topic": "eatshop",
+   "word": "tulinen"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Tämä takki on halpa.",
+   "exEn": "This coat is cheap.",
+   "gl": "cheap; inexpensive",
+   "pos": "adj",
+   "topic": "eatshop",
+   "word": "halpa"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Kallis ravintola on keskustassa.",
+   "exEn": "The expensive restaurant is in the centre.",
+   "gl": "expensive",
+   "pos": "adj",
+   "topic": "eatshop",
+   "word": "kallis"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Kilo perunoita maksaa vähän.",
+   "exEn": "A kilo of potatoes costs little.",
+   "gl": "kilogram; kilo",
+   "pos": "measure",
+   "topic": "eatshop",
+   "word": "kilo"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Ostan litran maitoa kaupasta.",
+   "exEn": "I buy a litre of milk from the shop.",
+   "gl": "litre; liter",
+   "pos": "measure",
+   "topic": "eatshop",
+   "word": "litra"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Tarvitsen sata grammaa juustoa.",
+   "exEn": "I need a hundred grams of cheese.",
+   "gl": "gram",
+   "pos": "measure",
+   "topic": "eatshop",
+   "word": "gramma"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Ostokset maksavat yhteensä kymmenen euroa.",
+   "exEn": "The shopping costs ten euros in total.",
+   "gl": "in total; altogether",
+   "pos": "adv",
+   "topic": "eatshop",
+   "word": "yhteensä"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Maksamme erikseen, kiitos.",
+   "exEn": "We will pay separately, thank you.",
+   "gl": "separately",
+   "pos": "adv",
+   "topic": "eatshop",
+   "word": "erikseen"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Lapset syövät ilmaiseksi sunnuntaisin.",
+   "exEn": "Children eat for free on Sundays.",
+   "gl": "for free; free of charge",
+   "pos": "adv",
+   "topic": "eatshop",
+   "word": "ilmaiseksi"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Kiitos paljon avustasi tänään.",
+   "exEn": "Thank you very much for your help today.",
+   "gl": "thank you very much",
+   "pos": "phrase",
+   "topic": "eatshop",
+   "word": "kiitos paljon"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Ole hyvä, tässä on kahvisi.",
+   "exEn": "Here you are, here is your coffee.",
+   "gl": "here you are; you're welcome",
+   "pos": "phrase",
+   "topic": "eatshop",
+   "word": "ole hyvä"
+  },
+  {
+   "cefr": "A2",
+   "ex": "Ei kiitos, olen jo syönyt.",
+   "exEn": "No thank you, I have already eaten.",
+   "gl": "no thank you",
+   "pos": "phrase",
+   "topic": "eatshop",
+   "word": "ei kiitos"
+  },
+  {
+   "word": "reppu",
+   "pos": "noun",
+   "gl": "backpack",
+   "ex": "Reppuni on tuolilla luokassa.",
+   "exEn": "My backpack is on a chair in the classroom.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "vihko",
+   "pos": "noun",
+   "gl": "notebook; exercise book",
+   "ex": "Emma kirjoittaa uuteen vihkoon.",
+   "exEn": "Emma is writing in a new notebook.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "kynä",
+   "pos": "noun",
+   "gl": "pencil; pen",
+   "ex": "Kynäni on pöydällä, voitko antaa sen?",
+   "exEn": "My pencil is on the table, can you pass it?",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "pyyhekumi",
+   "pos": "noun",
+   "gl": "eraser",
+   "ex": "Lainaatko pyyhekumia hetkeksi?",
+   "exEn": "Can I borrow your eraser for a moment?",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "oppikirja",
+   "pos": "noun",
+   "gl": "textbook",
+   "ex": "Oppikirja on auki pöydälläni.",
+   "exEn": "The textbook is open on my desk.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "sanakirja",
+   "pos": "noun",
+   "gl": "dictionary",
+   "ex": "Tarkistan sanan sanakirjasta nopeasti.",
+   "exEn": "I will quickly check the word in a dictionary.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "lukujärjestys",
+   "pos": "noun",
+   "gl": "timetable; schedule",
+   "ex": "Lukujärjestys muuttuu ensi viikolla.",
+   "exEn": "The timetable changes next week.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "välitunti",
+   "pos": "noun",
+   "gl": "break; recess",
+   "ex": "Välitunnilla syömme välipalaa ulkona.",
+   "exEn": "During the break we eat a snack outside.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "läksy",
+   "pos": "noun",
+   "gl": "homework",
+   "ex": "Teitkö läksyn jo eilen illalla?",
+   "exEn": "Did you already do the homework last night?",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "essee",
+   "pos": "noun",
+   "gl": "essay",
+   "ex": "Kirjoitan esseen huomenna aamulla.",
+   "exEn": "I will write the essay tomorrow morning.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "esitelmä",
+   "pos": "noun",
+   "gl": "presentation",
+   "ex": "Esitelmäni alkaa kello yhdeksän.",
+   "exEn": "My presentation starts at nine o'clock.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "ryhmätyö",
+   "pos": "noun",
+   "gl": "group work; group project",
+   "ex": "Ryhmätyö valmistuu perjantaihin mennessä.",
+   "exEn": "The group project will be ready by Friday.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "kirjasto",
+   "pos": "noun",
+   "gl": "library",
+   "ex": "Kirjastossa on hiljaista ja rauhallista.",
+   "exEn": "It is quiet and peaceful in the library.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "liikuntasali",
+   "pos": "noun",
+   "gl": "gym; sports hall",
+   "ex": "Liikuntasalissa pelaamme palloa tänään.",
+   "exEn": "We are playing ball in the gym today.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "ruokala",
+   "pos": "noun",
+   "gl": "canteen; cafeteria",
+   "ex": "Ruokalassa on tänään keittoa.",
+   "exEn": "There is soup in the canteen today.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "rehtori",
+   "pos": "noun",
+   "gl": "principal; headteacher",
+   "ex": "Rehtori puhuu juhlasalissa aamulla.",
+   "exEn": "The principal speaks in the assembly hall in the morning.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "koulukaveri",
+   "pos": "noun",
+   "gl": "school friend; classmate",
+   "ex": "Koulukaverini auttaa minua matematiikassa.",
+   "exEn": "My school friend helps me with maths.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "oppitunti",
+   "pos": "noun",
+   "gl": "lesson",
+   "ex": "Oppitunti alkaa pian, istu alas.",
+   "exEn": "The lesson starts soon, sit down.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "työvuoro",
+   "pos": "noun",
+   "gl": "work shift",
+   "ex": "Työvuoroni päättyy kello neljä.",
+   "exEn": "My shift ends at four o'clock.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "työkaveri",
+   "pos": "noun",
+   "gl": "colleague; workmate",
+   "ex": "Työkaverini soittaa minulle lounaalla.",
+   "exEn": "My colleague calls me at lunch.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "kalenteri",
+   "pos": "noun",
+   "gl": "calendar",
+   "ex": "Merkitsen tapaamisen kalenteriin heti.",
+   "exEn": "I will mark the meeting in the calendar right away.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "tapaaminen",
+   "pos": "noun",
+   "gl": "meeting; appointment",
+   "ex": "Tapaaminen on huomenna kello kymmenen.",
+   "exEn": "The appointment is tomorrow at ten o'clock.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "opiskella",
+   "pos": "verb",
+   "gl": "to study",
+   "ex": "Opiskelen suomea joka ilta kotona.",
+   "exEn": "I study Finnish every evening at home.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "opettaa",
+   "pos": "verb",
+   "gl": "teach",
+   "ex": "Opettaja opettaa meille suomea.",
+   "exEn": "The teacher teaches us Finnish.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "kerrata",
+   "pos": "verb",
+   "gl": "revise; review",
+   "ex": "Minun täytyy kerrata sanat huomenna.",
+   "exEn": "I have to revise the words tomorrow.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "laskea",
+   "pos": "verb",
+   "gl": "to calculate; to count",
+   "ex": "Laskemme tehtävän yhdessä taululla.",
+   "exEn": "We calculate the task together on the board.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "vastata",
+   "pos": "verb",
+   "gl": "to answer; to reply",
+   "ex": "Vastaatko kysymykseen ääneen, Emma?",
+   "exEn": "Will you answer the question out loud, Emma?",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "kysyä",
+   "pos": "verb",
+   "gl": "to ask",
+   "ex": "Kysyn opettajalta apua tunnin jälkeen.",
+   "exEn": "I will ask the teacher for help after the lesson.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "selittää",
+   "pos": "verb",
+   "gl": "to explain",
+   "ex": "Selitätkö tämän asian vielä kerran?",
+   "exEn": "Can you explain this thing once more?",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "valmistaa",
+   "pos": "verb",
+   "gl": "to prepare; to make",
+   "ex": "Valmistan esitelmän viikonloppuna rauhassa.",
+   "exEn": "I will prepare the presentation calmly at the weekend.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "valmistua",
+   "pos": "verb",
+   "gl": "to graduate; to be completed",
+   "ex": "Valmistun koulusta ensi keväänä.",
+   "exEn": "I graduate from school next spring.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "työskennellä",
+   "pos": "verb",
+   "gl": "to work",
+   "ex": "Työskentelen toimistossa maanantaista perjantaihin.",
+   "exEn": "I work in an office from Monday to Friday.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "hakea",
+   "pos": "verb",
+   "gl": "to apply for; to fetch",
+   "ex": "Aion hakea uutta työtä keväällä.",
+   "exEn": "I plan to apply for a new job in the spring.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "siirtää",
+   "pos": "verb",
+   "gl": "postpone; move",
+   "ex": "Voitko siirtää tapaamisen perjantaille?",
+   "exEn": "Can you move the meeting to Friday?",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "perua",
+   "pos": "verb",
+   "gl": "to cancel",
+   "ex": "Perun tapaamisen, koska olen kipeä.",
+   "exEn": "I am cancelling the appointment because I am ill.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "helppo",
+   "pos": "adj",
+   "gl": "easy",
+   "ex": "Tämä tehtävä on todella helppo.",
+   "exEn": "This task is really easy.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "vaikea",
+   "pos": "adj",
+   "gl": "difficult; hard",
+   "ex": "Koe oli vaikea mutta kiinnostava.",
+   "exEn": "The exam was difficult but interesting.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "tärkeä",
+   "pos": "adj",
+   "gl": "important",
+   "ex": "Tärkeä kokous alkaa kohta.",
+   "exEn": "An important meeting starts soon.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "kiireinen",
+   "pos": "adj",
+   "gl": "busy",
+   "ex": "Olen kiireinen koko tämän viikon.",
+   "exEn": "I am busy all this week.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "ahkera",
+   "pos": "adj",
+   "gl": "hard-working; diligent",
+   "ex": "Ahkera oppilas tekee läksyt ajoissa.",
+   "exEn": "A hard-working pupil does homework on time.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "hiljainen",
+   "pos": "adj",
+   "gl": "quiet",
+   "ex": "Luokassa on hiljainen tunnelma tänään.",
+   "exEn": "There is a quiet atmosphere in the classroom today.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "aikainen",
+   "pos": "adj",
+   "gl": "early",
+   "ex": "Aikainen aamu sopii minulle hyvin.",
+   "exEn": "An early morning suits me well.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "vapaa",
+   "pos": "adj",
+   "gl": "free; off (work)",
+   "ex": "Huomenna minulla on vapaa päivä.",
+   "exEn": "Tomorrow I have a day off.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "ajoissa",
+   "pos": "adv",
+   "gl": "on time",
+   "ex": "Saavun kokoukseen ajoissa joka kerta.",
+   "exEn": "I arrive at the meeting on time every time.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "myöhässä",
+   "pos": "adv",
+   "gl": "late",
+   "ex": "Bussi oli myöhässä aamulla taas.",
+   "exEn": "The bus was late again in the morning.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "jälkeen",
+   "pos": "prep",
+   "gl": "after",
+   "ex": "Tunnin jälkeen menemme kirjastoon.",
+   "exEn": "After the lesson we go to the library.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "aikana",
+   "pos": "prep",
+   "gl": "during",
+   "ex": "Kokouksen aikana puhelin on hiljainen.",
+   "exEn": "During the meeting the phone is silent.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "vuorotellen",
+   "pos": "adv",
+   "gl": "in turns; taking turns",
+   "ex": "Luemme tekstiä vuorotellen ääneen.",
+   "exEn": "We read the text aloud in turns.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "huolellisesti",
+   "pos": "adv",
+   "gl": "carefully",
+   "ex": "Tarkista vastauksesi huolellisesti vielä.",
+   "exEn": "Check your answer carefully once more.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "etukäteen",
+   "pos": "adv",
+   "gl": "in advance",
+   "ex": "Ilmoita poissaolosta etukäteen opettajalle.",
+   "exEn": "Tell the teacher about an absence in advance.",
+   "cefr": "A2",
+   "topic": "schoolwork"
+  },
+  {
+   "word": "lentokenttä",
+   "pos": "noun",
+   "gl": "airport",
+   "ex": "Lentokentällä on paljon matkustajia aamulla.",
+   "exEn": "There are many passengers at the airport in the morning.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "lentokone",
+   "pos": "noun",
+   "gl": "airplane",
+   "ex": "Lentokone lähtee pian, istu paikallesi.",
+   "exEn": "The airplane leaves soon, sit in your seat.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "rautatieasema",
+   "pos": "noun",
+   "gl": "railway station",
+   "ex": "Rautatieasemalla odotamme junaa laiturilla.",
+   "exEn": "At the railway station we wait for the train on the platform.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "laituri",
+   "pos": "noun",
+   "gl": "platform; pier",
+   "ex": "Laiturilla seisoo paljon ihmisiä.",
+   "exEn": "Many people are standing on the platform.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "satama",
+   "pos": "noun",
+   "gl": "harbour; port",
+   "ex": "Satamassa on isoja laivoja.",
+   "exEn": "There are big ships in the harbour.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "laiva",
+   "pos": "noun",
+   "gl": "ship",
+   "ex": "Laiva saapuu satamaan illalla.",
+   "exEn": "The ship arrives at the harbour in the evening.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "taksi",
+   "pos": "noun",
+   "gl": "taxi",
+   "ex": "Tilaan taksin hotellin eteen.",
+   "exEn": "I will order a taxi to the front of the hotel.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "raitiovaunu",
+   "pos": "noun",
+   "gl": "tram",
+   "ex": "Raitiovaunu pysähtyy torin lähellä.",
+   "exEn": "The tram stops near the market square.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "pysäkki",
+   "pos": "noun",
+   "gl": "stop (bus or tram)",
+   "ex": "Pysäkillä odottaa kolme ihmistä.",
+   "exEn": "Three people are waiting at the stop.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "risteys",
+   "pos": "noun",
+   "gl": "intersection; crossroads",
+   "ex": "Risteyksessä käänny vasemmalle.",
+   "exEn": "At the intersection, turn left.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "suojatie",
+   "pos": "noun",
+   "gl": "crosswalk; pedestrian crossing",
+   "ex": "Ylitä katu suojatiellä varovasti.",
+   "exEn": "Cross the street carefully at the crosswalk.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "matkustaja",
+   "pos": "noun",
+   "gl": "passenger",
+   "ex": "Matkustaja näyttää lippunsa kuljettajalle.",
+   "exEn": "The passenger shows the ticket to the driver.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "lähtö",
+   "pos": "noun",
+   "gl": "departure",
+   "ex": "Lähtömme on kello kuusi aamulla.",
+   "exEn": "Our departure is at six in the morning.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "saapuminen",
+   "pos": "noun",
+   "gl": "arrival",
+   "ex": "Saapuminen myöhästyy tunnin verran.",
+   "exEn": "The arrival is delayed by an hour.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "vastaanotto",
+   "pos": "noun",
+   "gl": "reception; front desk",
+   "ex": "Vastaanotossa saat avaimen huoneeseesi.",
+   "exEn": "At reception you get the key to your room.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "parveke",
+   "pos": "noun",
+   "gl": "balcony",
+   "ex": "Huoneessa on pieni parveke.",
+   "exEn": "The room has a small balcony.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "välipala",
+   "pos": "noun",
+   "gl": "snack",
+   "ex": "Syön välipalan junassa.",
+   "exEn": "I eat a snack on the train.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "näkymä",
+   "pos": "noun",
+   "gl": "view",
+   "ex": "Huoneesta on kaunis näkymä järvelle.",
+   "exEn": "The room has a beautiful view of the lake.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "vierailija",
+   "pos": "noun",
+   "gl": "visitor",
+   "ex": "Vierailija kysyy tietä vastaanotosta.",
+   "exEn": "The visitor asks for directions at reception.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "retki",
+   "pos": "noun",
+   "gl": "trip; excursion",
+   "ex": "Retki saarelle alkaa aamulla.",
+   "exEn": "The trip to the island starts in the morning.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "saari",
+   "pos": "noun",
+   "gl": "island",
+   "ex": "Saarelle pääsee lautalla kesällä.",
+   "exEn": "You can get to the island by ferry in summer.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "järvi",
+   "pos": "noun",
+   "gl": "lake",
+   "ex": "Järven rannalla on pieni mökki.",
+   "exEn": "There is a small cottage on the shore of the lake.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "matkustaa",
+   "pos": "verb",
+   "gl": "to travel",
+   "ex": "Matkustamme junalla pohjoiseen kesällä.",
+   "exEn": "We travel north by train in summer.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "lentää",
+   "pos": "verb",
+   "gl": "to fly",
+   "ex": "Haluamme lentää kotiin huomenna illalla.",
+   "exEn": "We want to fly home tomorrow evening.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "ajaa",
+   "pos": "verb",
+   "gl": "to drive",
+   "ex": "Ajan hitaasti, koska tie on liukas.",
+   "exEn": "I drive slowly because the road is slippery.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "pysähtyä",
+   "pos": "verb",
+   "gl": "to stop",
+   "ex": "Bussi pysähtyy seuraavalla pysäkillä.",
+   "exEn": "The bus stops at the next stop.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "nousta",
+   "pos": "verb",
+   "gl": "to get on; to rise",
+   "ex": "Meidän täytyy nousta junaan nyt.",
+   "exEn": "We have to get on the train now.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "poistua",
+   "pos": "verb",
+   "gl": "to leave; to get off",
+   "ex": "Poistumme junasta seuraavalla asemalla.",
+   "exEn": "We get off the train at the next station.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "tiedustella",
+   "pos": "verb",
+   "gl": "inquire; ask about",
+   "ex": "Tiedustelen huoneen hintaa vastaanotosta.",
+   "exEn": "I am asking reception about the room price.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "purkaa",
+   "pos": "verb",
+   "gl": "unpack",
+   "ex": "Purkamme laukut hotellihuoneessa.",
+   "exEn": "We unpack the bags in the hotel room.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "kantaa",
+   "pos": "verb",
+   "gl": "to carry",
+   "ex": "Voitko kantaa laukkuni portaita ylös?",
+   "exEn": "Can you carry my bag up the stairs?",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "opastaa",
+   "pos": "verb",
+   "gl": "guide",
+   "ex": "Opas opastaa ryhmää kaupungilla.",
+   "exEn": "The guide is guiding the group around town.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "saapua",
+   "pos": "verb",
+   "gl": "to arrive",
+   "ex": "Junamme pitäisi saapua kello kahdeksan.",
+   "exEn": "Our train should arrive at eight o'clock.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "palata",
+   "pos": "verb",
+   "gl": "to return; to go back",
+   "ex": "Haluamme palata kotiin sunnuntaina.",
+   "exEn": "We want to return home on Sunday.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "viipyä",
+   "pos": "verb",
+   "gl": "to stay (for a time)",
+   "ex": "Haluamme viipyä kaupungissa kolme päivää.",
+   "exEn": "We want to stay in the city for three days.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "korkea",
+   "pos": "adj",
+   "gl": "high; tall",
+   "ex": "Hotelli on korkea rakennus.",
+   "exEn": "The hotel is a tall building.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "lyhyt",
+   "pos": "adj",
+   "gl": "short",
+   "ex": "Lyhyt kävely sopii aamuun hyvin.",
+   "exEn": "A short walk fits the morning well.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "nopea",
+   "pos": "adj",
+   "gl": "fast; quick",
+   "ex": "Nopea juna saapuu kohta asemalle.",
+   "exEn": "The fast train arrives at the station soon.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "hidas",
+   "pos": "adj",
+   "gl": "slow",
+   "ex": "Hidas bussi ärsyttää aamulla joskus.",
+   "exEn": "A slow bus is sometimes annoying in the morning.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "täysi",
+   "pos": "adj",
+   "gl": "full",
+   "ex": "Juna on täysi tänä aamuna.",
+   "exEn": "The train is full this morning.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "tyhjä",
+   "pos": "adj",
+   "gl": "empty",
+   "ex": "Huone on tyhjä ja siisti.",
+   "exEn": "The room is empty and tidy.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "siisti",
+   "pos": "adj",
+   "gl": "tidy; clean",
+   "ex": "Huoneemme on siisti ja valoisa.",
+   "exEn": "Our room is tidy and bright.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "valoisa",
+   "pos": "adj",
+   "gl": "bright; light",
+   "ex": "Valoisa huone tuntuu mukavalta.",
+   "exEn": "A bright room feels pleasant.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "kaukana",
+   "pos": "adv",
+   "gl": "far away",
+   "ex": "Lentokenttä on kaukana keskustasta.",
+   "exEn": "The airport is far from the city centre.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "vasemmalle",
+   "pos": "adv",
+   "gl": "to the left",
+   "ex": "Käänny vasemmalle seuraavasta risteyksestä.",
+   "exEn": "Turn left at the next intersection.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "oikealle",
+   "pos": "adv",
+   "gl": "to the right",
+   "ex": "Aja oikealle sillan jälkeen.",
+   "exEn": "Drive to the right after the bridge.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "suoraan",
+   "pos": "adv",
+   "gl": "straight ahead; directly",
+   "ex": "Mene suoraan ja näet aseman.",
+   "exEn": "Go straight ahead and you will see the station.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "ulkona",
+   "pos": "adv",
+   "gl": "outside",
+   "ex": "Ulkona sataa, otan sateenvarjon mukaan.",
+   "exEn": "It is raining outside, I will take an umbrella.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "sisällä",
+   "pos": "adv",
+   "gl": "inside",
+   "ex": "Odotamme sisällä, koska ulkona sataa.",
+   "exEn": "We wait inside because it is raining outside.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "hyvää matkaa",
+   "pos": "phrase",
+   "gl": "have a good trip",
+   "ex": "Hyvää matkaa, nähdään ensi viikolla!",
+   "exEn": "Have a good trip, see you next week!",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Hyvä uni tukee terveyttä joka päivä.",
+   "exEn": "Good sleep supports health every day.",
+   "gl": "health",
+   "pos": "noun",
+   "topic": "health",
+   "word": "terveys"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä sairaus kestää yleensä vain muutaman päivän.",
+   "exEn": "This illness usually lasts only a few days.",
+   "gl": "illness; disease",
+   "pos": "noun",
+   "topic": "health",
+   "word": "sairaus"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Emmalla on flunssa, joten hän jää kotiin.",
+   "exEn": "Emma has the flu, so she is staying at home.",
+   "gl": "flu; bad cold",
+   "pos": "noun",
+   "topic": "health",
+   "word": "flunssa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Hänen yskänsä kuulostaa jo paljon paremmalta.",
+   "exEn": "Her cough already sounds much better.",
+   "gl": "cough",
+   "pos": "noun",
+   "topic": "health",
+   "word": "yskä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Nuha tekee hengittämisestä vaikeaa yöllä.",
+   "exEn": "A head cold makes breathing difficult at night.",
+   "gl": "runny nose; head cold",
+   "pos": "noun",
+   "topic": "health",
+   "word": "nuha"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kurkkuani särkee, kun juon kylmää vettä.",
+   "exEn": "My throat hurts when I drink cold water.",
+   "gl": "throat",
+   "pos": "noun",
+   "topic": "health",
+   "word": "kurkku"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Selkäni on kipeä pitkän työpäivän jälkeen.",
+   "exEn": "My back is sore after a long workday.",
+   "gl": "back",
+   "pos": "noun",
+   "topic": "health",
+   "word": "selkä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Vatsani tuntuu paremmalta kevyen aterian jälkeen.",
+   "exEn": "My stomach feels better after a light meal.",
+   "gl": "stomach; belly",
+   "pos": "noun",
+   "topic": "health",
+   "word": "vatsa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä hammas on ollut kipeä eilisestä lähtien.",
+   "exEn": "This tooth has been sore since yesterday.",
+   "gl": "tooth",
+   "pos": "noun",
+   "topic": "health",
+   "word": "hammas"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kuiva iho tarvitsee kosteuttavaa voidetta talvella.",
+   "exEn": "Dry skin needs moisturising cream in winter.",
+   "gl": "skin",
+   "pos": "noun",
+   "topic": "health",
+   "word": "iho"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Riittävä uni auttaa muistia ja keskittymistä.",
+   "exEn": "Enough sleep helps memory and concentration.",
+   "gl": "sleep; dream",
+   "pos": "noun",
+   "topic": "health",
+   "word": "uni"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Pieni jännitys ennen esitystä on aivan normaalia.",
+   "exEn": "A little nervousness before a performance is quite normal.",
+   "gl": "tension; nervousness",
+   "pos": "noun",
+   "topic": "health",
+   "word": "jännitys"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Säännöllinen liikunta vahvistaa sydäntä ja lihaksia.",
+   "exEn": "Regular exercise strengthens the heart and muscles.",
+   "gl": "exercise; physical activity",
+   "pos": "noun",
+   "topic": "health",
+   "word": "liikunta"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Carlos käy kuntosalilla kolme kertaa viikossa.",
+   "exEn": "Carlos goes to the gym three times a week.",
+   "gl": "gym",
+   "pos": "noun",
+   "topic": "health",
+   "word": "kuntosali"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Jooga auttaa minua hengittämään rauhallisesti.",
+   "exEn": "Yoga helps me breathe calmly.",
+   "gl": "yoga",
+   "pos": "noun",
+   "topic": "health",
+   "word": "jooga"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kevyt venyttely tuntuu hyvältä juoksun jälkeen.",
+   "exEn": "Light stretching feels good after a run.",
+   "gl": "stretching",
+   "pos": "noun",
+   "topic": "health",
+   "word": "venyttely"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lepo on tärkeää, kun keho on väsynyt.",
+   "exEn": "Rest is important when the body is tired.",
+   "gl": "rest",
+   "pos": "noun",
+   "topic": "health",
+   "word": "lepo"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Apteekista saa laastareita ja vitamiineja.",
+   "exEn": "You can get plasters and vitamins at the pharmacy.",
+   "gl": "pharmacy",
+   "pos": "noun",
+   "topic": "health",
+   "word": "apteekki"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lääkäri kirjoitti reseptin silmätipoille.",
+   "exEn": "The doctor wrote a prescription for eye drops.",
+   "gl": "prescription",
+   "pos": "noun",
+   "topic": "health",
+   "word": "resepti"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä vitamiini otetaan aamulla ruoan kanssa.",
+   "exEn": "This vitamin is taken in the morning with food.",
+   "gl": "vitamin",
+   "pos": "noun",
+   "topic": "health",
+   "word": "vitamiini"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Laita laastari pieneen haavaan sormessasi.",
+   "exEn": "Put a plaster on the small cut on your finger.",
+   "gl": "plaster; adhesive bandage",
+   "pos": "noun",
+   "topic": "health",
+   "word": "laastari"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Hänen painonsa pysyy samana vuodesta toiseen.",
+   "exEn": "His weight stays the same from year to year.",
+   "gl": "weight",
+   "pos": "noun",
+   "topic": "health",
+   "word": "paino"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kävely ulkona parantaa usein mielialaani.",
+   "exEn": "Walking outside often improves my mood.",
+   "gl": "mood",
+   "pos": "noun",
+   "topic": "health",
+   "word": "mieliala"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Uneksin usein kesästä.",
+   "exEn": "I often dream about summer.",
+   "gl": "dream",
+   "pos": "verb",
+   "topic": "health",
+   "word": "uneksia"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Valvoin myöhään eilen illalla.",
+   "exEn": "I stayed up late last night.",
+   "gl": "stay awake",
+   "pos": "verb",
+   "topic": "health",
+   "word": "valvoa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Haluan levätä hetken ennen illallista.",
+   "exEn": "I want to rest for a moment before dinner.",
+   "gl": "to rest",
+   "pos": "verb",
+   "topic": "health",
+   "word": "levätä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Rentoudun parhaiten lämpimässä saunassa.",
+   "exEn": "I relax best in a warm sauna.",
+   "gl": "to relax",
+   "pos": "verb",
+   "topic": "health",
+   "word": "rentoutua"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Aivastan aina, kun haistan voimakasta hajuvettä.",
+   "exEn": "I always sneeze when I smell strong perfume.",
+   "gl": "to sneeze",
+   "pos": "verb",
+   "topic": "health",
+   "word": "aivastaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Yskin vähemmän kuin viime viikolla.",
+   "exEn": "I am coughing less than last week.",
+   "gl": "to cough",
+   "pos": "verb",
+   "topic": "health",
+   "word": "yskiä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Toivon, että paranet pian ja pääset ulos.",
+   "exEn": "I hope you get better soon and can go outside.",
+   "gl": "to get better; to heal",
+   "pos": "verb",
+   "topic": "health",
+   "word": "parantua"
+  },
+  {
+   "cefr": "B1",
+   "ex": "James sairasti kotona koko viikonlopun.",
+   "exEn": "James was ill at home all weekend.",
+   "gl": "to be ill",
+   "pos": "verb",
+   "topic": "health",
+   "word": "sairastaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Venyttele jalkojasi varovasti harjoituksen jälkeen.",
+   "exEn": "Stretch your legs carefully after the workout.",
+   "gl": "to stretch",
+   "pos": "verb",
+   "topic": "health",
+   "word": "venytellä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Hengitä syvään ja laske hitaasti kymmeneen.",
+   "exEn": "Breathe deeply and count slowly to ten.",
+   "gl": "to breathe",
+   "pos": "verb",
+   "topic": "health",
+   "word": "hengittää"
+  },
+  {
+   "cefr": "B1",
+   "ex": "En jaksa enää kävellä pitkiä matkoja tänään.",
+   "exEn": "I no longer have the energy to walk long distances today.",
+   "gl": "to have the energy; to cope",
+   "pos": "verb",
+   "topic": "health",
+   "word": "jaksaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Huolehdi terveydestäsi syömällä monipuolisesti.",
+   "exEn": "Take care of your health by eating a varied diet.",
+   "gl": "to take care of",
+   "pos": "verb",
+   "topic": "health",
+   "word": "huolehtia"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Hän toipuu flunssasta rauhassa kotona.",
+   "exEn": "He is recovering from the flu peacefully at home.",
+   "gl": "to recover",
+   "pos": "verb",
+   "topic": "health",
+   "word": "toipua"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Terve ihminen jaksaa nauttia arjesta.",
+   "exEn": "A healthy person has the energy to enjoy everyday life.",
+   "gl": "healthy",
+   "pos": "adj",
+   "topic": "health",
+   "word": "terve"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Sairas lapsi tarvitsee lepoa ja huolenpitoa.",
+   "exEn": "A sick child needs rest and care.",
+   "gl": "sick; ill",
+   "pos": "adj",
+   "topic": "health",
+   "word": "sairas"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Niskani on kipeä huonon nukkuma-asennon vuoksi.",
+   "exEn": "My neck is sore because of a bad sleeping position.",
+   "gl": "sore; painful",
+   "pos": "adj",
+   "topic": "health",
+   "word": "kipeä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Olen uupunut pitkän ja kiireisen viikon jälkeen.",
+   "exEn": "I am exhausted after a long and busy week.",
+   "gl": "exhausted; worn out",
+   "pos": "adj",
+   "topic": "health",
+   "word": "uupunut"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Ama on hermostunut ennen tärkeää haastattelua.",
+   "exEn": "Ama is nervous before an important interview.",
+   "gl": "nervous",
+   "pos": "adj",
+   "topic": "health",
+   "word": "hermostunut"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Aamiaisen jälkeen tunnen oloni energiseksi.",
+   "exEn": "After breakfast I feel energetic.",
+   "gl": "energetic; full of energy",
+   "pos": "adj",
+   "topic": "health",
+   "word": "energinen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Olen huolestunut ystäväni voinnista.",
+   "exEn": "I am worried about how my friend is feeling.",
+   "gl": "worried",
+   "pos": "adj",
+   "topic": "health",
+   "word": "huolestunut"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kävelen päivittäin vähintään puoli tuntia.",
+   "exEn": "I walk for at least half an hour daily.",
+   "gl": "daily; every day",
+   "pos": "adv",
+   "topic": "health",
+   "word": "päivittäin"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Juotko riittävästi vettä kuumana päivänä?",
+   "exEn": "Do you drink enough water on a hot day?",
+   "gl": "enough; sufficiently",
+   "pos": "adv",
+   "topic": "health",
+   "word": "riittävästi"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Harjoittelen säännöllisesti, mutta en liian kovaa.",
+   "exEn": "I exercise regularly, but not too hard.",
+   "gl": "regularly",
+   "pos": "adv",
+   "topic": "health",
+   "word": "säännöllisesti"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Nousen aikaisin joka aamu.",
+   "exEn": "I get up early every morning.",
+   "gl": "early",
+   "pos": "adv",
+   "topic": "health",
+   "word": "aikaisin"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Yöllä huoneen tulisi olla viileä ja hiljainen.",
+   "exEn": "At night the room should be cool and quiet.",
+   "gl": "at night",
+   "pos": "adv",
+   "topic": "health",
+   "word": "yöllä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Syömme terveellisesti myös kiireisinä arkipäivinä.",
+   "exEn": "We eat healthily even on busy weekdays.",
+   "gl": "healthily",
+   "pos": "adv",
+   "topic": "health",
+   "word": "terveellisesti"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Toipuminen tapahtuu parhaiten rauhassa kotona.",
+   "exEn": "Recovery happens best in peace at home.",
+   "gl": "in peace; undisturbed",
+   "pos": "adv",
+   "topic": "health",
+   "word": "rauhassa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Internet toimii hitaasti tässä huoneessa.",
+   "exEn": "The internet works slowly in this room.",
+   "gl": "internet",
+   "pos": "noun",
+   "topic": "media",
+   "word": "internet"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä uutinen kiinnostaa monia lukijoita.",
+   "exEn": "This news item interests many readers.",
+   "gl": "news item; piece of news",
+   "pos": "noun",
+   "topic": "media",
+   "word": "uutinen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lehti ilmestyy joka aamu kotiin.",
+   "exEn": "The newspaper is delivered to our home every morning.",
+   "gl": "newspaper; magazine",
+   "pos": "noun",
+   "topic": "media",
+   "word": "lehti"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kuuntelemme radiota autossa matkalla mökille.",
+   "exEn": "We listen to the radio in the car on the way to the cottage.",
+   "gl": "radio",
+   "pos": "noun",
+   "topic": "media",
+   "word": "radio"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Televisio on olohuoneen nurkassa.",
+   "exEn": "The television is in the corner of the living room.",
+   "gl": "television",
+   "pos": "noun",
+   "topic": "media",
+   "word": "televisio"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä mainos näkyy joka ilta televisiossa.",
+   "exEn": "This advertisement appears on television every evening.",
+   "gl": "advertisement",
+   "pos": "noun",
+   "topic": "media",
+   "word": "mainos"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Vaihdanko kanavaa vai katsotko tätä ohjelmaa?",
+   "exEn": "Shall I change the channel or are you watching this programme?",
+   "gl": "channel",
+   "pos": "noun",
+   "topic": "media",
+   "word": "kanava"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Uusi ohjelma alkaa kello kahdeksan.",
+   "exEn": "The new programme starts at eight o'clock.",
+   "gl": "programme; show",
+   "pos": "noun",
+   "topic": "media",
+   "word": "ohjelma"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä kuva on otettu viime kesänä rannalla.",
+   "exEn": "This photo was taken last summer at the beach.",
+   "gl": "picture; photo",
+   "pos": "noun",
+   "topic": "media",
+   "word": "kuva"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Katsoimme videon yhdessä eilen illalla.",
+   "exEn": "We watched the video together last night.",
+   "gl": "video",
+   "pos": "noun",
+   "topic": "media",
+   "word": "video"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Hänen äänensä kuuluu selvästi puhelimessa.",
+   "exEn": "Her voice can be heard clearly on the phone.",
+   "gl": "voice; sound",
+   "pos": "noun",
+   "topic": "media",
+   "word": "ääni"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Toinen kuuloke ei toimi kunnolla.",
+   "exEn": "One earphone is not working properly.",
+   "gl": "earphone; headphone",
+   "pos": "noun",
+   "topic": "media",
+   "word": "kuuloke"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Pieni kaiutin soi yllättävän kovaa.",
+   "exEn": "The small speaker plays surprisingly loudly.",
+   "gl": "speaker; loudspeaker",
+   "pos": "noun",
+   "topic": "media",
+   "word": "kaiutin"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Unohdin laturin kotiin, joten akku loppuu pian.",
+   "exEn": "I forgot the charger at home, so the battery will run out soon.",
+   "gl": "charger",
+   "pos": "noun",
+   "topic": "media",
+   "word": "laturi"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kaapeli ei yllä pöydälle asti.",
+   "exEn": "The cable does not reach as far as the table.",
+   "gl": "cable",
+   "pos": "noun",
+   "topic": "media",
+   "word": "kaapeli"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Yhteys katkesi kesken tärkeän puhelun.",
+   "exEn": "The connection was cut off in the middle of an important call.",
+   "gl": "connection",
+   "pos": "noun",
+   "topic": "media",
+   "word": "yhteys"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Loin uuden tilin verkkokauppaa varten.",
+   "exEn": "I created a new account for the online shop.",
+   "gl": "account",
+   "pos": "noun",
+   "topic": "media",
+   "word": "tili"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Uusi käyttäjä saa ohjeet sähköpostilla.",
+   "exEn": "A new user receives the instructions by email.",
+   "gl": "user",
+   "pos": "noun",
+   "topic": "media",
+   "word": "käyttäjä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kirjoitin ystävällisen kommentin hänen kuvaansa.",
+   "exEn": "I wrote a friendly comment on her photo.",
+   "gl": "comment",
+   "pos": "noun",
+   "topic": "media",
+   "word": "kommentti"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Hänellä on tuhansia seuraajia verkossa.",
+   "exEn": "She has thousands of followers online.",
+   "gl": "follower",
+   "pos": "noun",
+   "topic": "media",
+   "word": "seuraaja"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä julkaisu sai paljon tykkäyksiä.",
+   "exEn": "This post received many likes.",
+   "gl": "post; publication",
+   "pos": "noun",
+   "topic": "media",
+   "word": "julkaisu"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Otsikko kertoo uutisen tärkeimmän asian.",
+   "exEn": "The headline tells the most important thing about the news.",
+   "gl": "headline; title",
+   "pos": "noun",
+   "topic": "media",
+   "word": "otsikko"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Sivuston sisältö päivittyy joka aamu.",
+   "exEn": "The content of the website is updated every morning.",
+   "gl": "content",
+   "pos": "noun",
+   "topic": "media",
+   "word": "sisältö"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kamera tallentaa kuvat muistikortille.",
+   "exEn": "The camera saves the photos on a memory card.",
+   "gl": "camera",
+   "pos": "noun",
+   "topic": "media",
+   "word": "kamera"
+  },
+  {
+   "cefr": "B1",
+   "ex": "En halua selata puhelinta koko iltaa.",
+   "exEn": "I do not want to scroll through my phone all evening.",
+   "gl": "to browse; to scroll through",
+   "pos": "verb",
+   "topic": "media",
+   "word": "selata"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Voit ladata sovelluksen ilmaiseksi.",
+   "exEn": "You can download the app for free.",
+   "gl": "to download; to load",
+   "pos": "verb",
+   "topic": "media",
+   "word": "ladata"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Haluatko jakaa tämän videon ystävillesi?",
+   "exEn": "Do you want to share this video with your friends?",
+   "gl": "to share",
+   "pos": "verb",
+   "topic": "media",
+   "word": "jakaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Julkaise kuva vasta, kun olet tyytyväinen siihen.",
+   "exEn": "Post the photo only when you are happy with it.",
+   "gl": "to publish; to post",
+   "pos": "verb",
+   "topic": "media",
+   "word": "julkaista"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Seuraan muutamaa ruokablogia säännöllisesti.",
+   "exEn": "I follow a few food blogs regularly.",
+   "gl": "to follow",
+   "pos": "verb",
+   "topic": "media",
+   "word": "seurata"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tallenna tiedosto ennen kuin suljet ohjelman.",
+   "exEn": "Save the file before you close the programme.",
+   "gl": "to save; to record",
+   "pos": "verb",
+   "topic": "media",
+   "word": "tallentaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Poistan vanhat viestit puhelimestani säännöllisesti.",
+   "exEn": "I regularly delete old messages from my phone.",
+   "gl": "to delete; to remove",
+   "pos": "verb",
+   "topic": "media",
+   "word": "poistaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lähetän sinulle linkin heti kohta.",
+   "exEn": "I will send you the link in a moment.",
+   "gl": "to send",
+   "pos": "verb",
+   "topic": "media",
+   "word": "lähettää"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Vastaanotin viestisi vasta myöhään illalla.",
+   "exEn": "I received your message only late in the evening.",
+   "gl": "to receive",
+   "pos": "verb",
+   "topic": "media",
+   "word": "vastaanottaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kirjaudu sisään omalla salasanallasi.",
+   "exEn": "Log in with your own password.",
+   "gl": "to log in",
+   "pos": "verb",
+   "topic": "media",
+   "word": "kirjautua"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Klikataan kuvaa yhdessä.",
+   "exEn": "Let us click the picture together.",
+   "gl": "click",
+   "pos": "verb",
+   "topic": "media",
+   "word": "klikata"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Yritys mainostaa uutta tuotettaan radiossa.",
+   "exEn": "The company advertises its new product on the radio.",
+   "gl": "to advertise",
+   "pos": "verb",
+   "topic": "media",
+   "word": "mainostaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Päivitä sovellus, jotta se toimii paremmin.",
+   "exEn": "Update the app so that it works better.",
+   "gl": "to update",
+   "pos": "verb",
+   "topic": "media",
+   "word": "päivittää"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Digitaalinen lehti on helppo lukea matkalla.",
+   "exEn": "A digital newspaper is easy to read while travelling.",
+   "gl": "digital",
+   "pos": "adj",
+   "topic": "media",
+   "word": "digitaalinen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä ohjelma on suosittu nuorten keskuudessa.",
+   "exEn": "This programme is popular among young people.",
+   "gl": "popular",
+   "pos": "adj",
+   "topic": "media",
+   "word": "suosittu"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Julkinen keskustelu jatkuu vielä huomenna.",
+   "exEn": "The public discussion will continue tomorrow.",
+   "gl": "public",
+   "pos": "adj",
+   "topic": "media",
+   "word": "julkinen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Yksityinen viesti näkyy vain vastaanottajalle.",
+   "exEn": "A private message is visible only to the recipient.",
+   "gl": "private",
+   "pos": "adj",
+   "topic": "media",
+   "word": "yksityinen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Maksullinen palvelu sisältää enemmän sisältöä.",
+   "exEn": "The paid service includes more content.",
+   "gl": "paid; chargeable",
+   "pos": "adj",
+   "topic": "media",
+   "word": "maksullinen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä sovellus on ilmainen kaikille käyttäjille.",
+   "exEn": "This app is free of charge for all users.",
+   "gl": "free of charge",
+   "pos": "adj",
+   "topic": "media",
+   "word": "ilmainen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Ajankohtainen aihe herättää paljon keskustelua.",
+   "exEn": "A topical subject sparks a lot of discussion.",
+   "gl": "topical; current",
+   "pos": "adj",
+   "topic": "media",
+   "word": "ajankohtainen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Ostamme liput usein verkossa etukäteen.",
+   "exEn": "We often buy the tickets online in advance.",
+   "gl": "online",
+   "pos": "adv",
+   "topic": "media",
+   "word": "verkossa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Ottelu näytetään suorana televisiossa illalla.",
+   "exEn": "The match is shown live on television in the evening.",
+   "gl": "live",
+   "pos": "adv",
+   "topic": "media",
+   "word": "suorana"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Toisinaan luen uutisia aamulla.",
+   "exEn": "Sometimes I read the news in the morning.",
+   "gl": "sometimes; occasionally",
+   "pos": "adv",
+   "topic": "media",
+   "word": "toisinaan"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Puhelin soi jatkuvasti työpäivän aikana.",
+   "exEn": "The phone rings constantly during the workday.",
+   "gl": "constantly; all the time",
+   "pos": "adv",
+   "topic": "media",
+   "word": "jatkuvasti"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Löydät tiedon helposti hakukoneella.",
+   "exEn": "You can find the information easily with a search engine.",
+   "gl": "easily",
+   "pos": "adv",
+   "topic": "media",
+   "word": "helposti"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Käytä verkkoa turvallisesti ja vaihda salasana usein.",
+   "exEn": "Use the internet safely and change your password often.",
+   "gl": "safely",
+   "pos": "adv",
+   "topic": "media",
+   "word": "turvallisesti"
+  },
+  {
+   "word": "työhakemus",
+   "pos": "noun",
+   "gl": "job application",
+   "ex": "Lähetin työhakemuksen eilen illalla yritykseen.",
+   "exEn": "I sent the job application to the company yesterday evening.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "työhaastattelu",
+   "pos": "noun",
+   "gl": "job interview",
+   "ex": "Työhaastattelu on huomenna kello kymmenen aamulla.",
+   "exEn": "The job interview is tomorrow at ten in the morning.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "ansioluettelo",
+   "pos": "noun",
+   "gl": "CV; résumé",
+   "ex": "Emma päivitti ansioluettelonsa ennen hakemuksen lähettämistä.",
+   "exEn": "Emma updated her CV before sending the application.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "hakija",
+   "pos": "noun",
+   "gl": "applicant; candidate",
+   "ex": "Monta hakijaa haki samaa paikkaa keväällä.",
+   "exEn": "Many applicants applied for the same position in spring.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "työntekijä",
+   "pos": "noun",
+   "gl": "employee; worker",
+   "ex": "Uusi työntekijä aloittaa tiimissämme ensi maanantaina.",
+   "exEn": "A new employee starts in our team next Monday.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "työnantaja",
+   "pos": "noun",
+   "gl": "employer",
+   "ex": "Työnantaja tarjoaa koulutusta kaikille uusille työntekijöille.",
+   "exEn": "The employer offers training to all new employees.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "esimies",
+   "pos": "noun",
+   "gl": "supervisor; boss",
+   "ex": "Esimieheni hyväksyi lomani jo viime viikolla.",
+   "exEn": "My supervisor approved my holiday already last week.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "kollega",
+   "pos": "noun",
+   "gl": "colleague",
+   "ex": "Kollegani auttoi minua vaikean tehtävän kanssa.",
+   "exEn": "My colleague helped me with a difficult task.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "tiimi",
+   "pos": "noun",
+   "gl": "team",
+   "ex": "Tiimimme kokoontuu joka tiistai aamulla toimistolla.",
+   "exEn": "Our team meets every Tuesday morning at the office.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "vastuu",
+   "pos": "noun",
+   "gl": "responsibility",
+   "ex": "Sinulla on vastuu tästä tärkeästä projektista.",
+   "exEn": "You have responsibility for this important project.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "kokemus",
+   "pos": "noun",
+   "gl": "experience",
+   "ex": "Hänellä on pitkä kokemus asiakaspalvelusta ja myynnistä.",
+   "exEn": "He has long experience in customer service and sales.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "taito",
+   "pos": "noun",
+   "gl": "skill; ability",
+   "ex": "Kielitaito on tärkeä taito tässä työssä.",
+   "exEn": "Language proficiency is an important skill in this job.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "koulutus",
+   "pos": "noun",
+   "gl": "education; training",
+   "ex": "Koulutus kestää kaksi päivää ensi viikolla.",
+   "exEn": "The training lasts two days next week.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "pätevyys",
+   "pos": "noun",
+   "gl": "qualification; competence",
+   "ex": "Työ vaatii hyvän pätevyyden ja pitkän kokemuksen.",
+   "exEn": "The job requires good qualifications and long experience.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "pankki",
+   "pos": "noun",
+   "gl": "bank",
+   "ex": "Pankki on auki arkisin kello viiteen asti.",
+   "exEn": "The bank is open on weekdays until five o'clock.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "kortti",
+   "pos": "noun",
+   "gl": "card",
+   "ex": "Kortti on lompakossani.",
+   "exEn": "The card is in my wallet.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "laina",
+   "pos": "noun",
+   "gl": "loan",
+   "ex": "Otimme lainan uutta asuntoa varten viime vuonna.",
+   "exEn": "We took out a loan for a new apartment last year.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "korko",
+   "pos": "noun",
+   "gl": "interest rate",
+   "ex": "Lainan korko nousi hieman tämän vuoden alussa.",
+   "exEn": "The interest rate on the loan rose slightly at the beginning of this year.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "budjetti",
+   "pos": "noun",
+   "gl": "budget",
+   "ex": "Teimme budjetin koko vuodelle yhdessä esimiehen kanssa.",
+   "exEn": "We made a budget for the whole year together with the supervisor.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "kulu",
+   "pos": "noun",
+   "gl": "expense; cost",
+   "ex": "Matkan kulut olivat pienet.",
+   "exEn": "The costs of the trip were small.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "vero",
+   "pos": "noun",
+   "gl": "tax",
+   "ex": "Maksamme veroa palkasta joka kuukausi Suomessa.",
+   "exEn": "We pay tax on our salary every month in Finland.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "työaika",
+   "pos": "noun",
+   "gl": "working hours",
+   "ex": "Työaikani alkaa aamulla kello kahdeksan yleensä.",
+   "exEn": "My working hours usually start at eight in the morning.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "ylityö",
+   "pos": "noun",
+   "gl": "overtime",
+   "ex": "Tein ylityötä eilen, koska projekti oli kiireinen.",
+   "exEn": "I worked overtime yesterday because the project was urgent.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "erota",
+   "pos": "verb",
+   "gl": "resign; leave a job",
+   "ex": "Hän aikoo erota työstään keväällä.",
+   "exEn": "He plans to leave his job in the spring.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "palkata",
+   "pos": "verb",
+   "gl": "to hire; to employ",
+   "ex": "Yritys aikoo palkata kolme uutta työntekijää kesällä.",
+   "exEn": "The company intends to hire three new employees in the summer.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "irtisanoutua",
+   "pos": "verb",
+   "gl": "to resign",
+   "ex": "Carlos irtisanoutui työstään ja muutti toiseen kaupunkiin.",
+   "exEn": "Carlos resigned from his job and moved to another city.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "neuvotella",
+   "pos": "verb",
+   "gl": "to negotiate",
+   "ex": "Neuvottelemme palkasta esimiehen kanssa huomenna aamulla.",
+   "exEn": "We will negotiate about the salary with the supervisor tomorrow morning.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "esitellä",
+   "pos": "verb",
+   "gl": "to present; to introduce",
+   "ex": "Voitko esitellä itsesi lyhyesti haastattelun alussa?",
+   "exEn": "Can you introduce yourself briefly at the start of the interview?",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "suunnitella",
+   "pos": "verb",
+   "gl": "to plan",
+   "ex": "Suunnittelen työviikkoni aina sunnuntai-iltana etukäteen.",
+   "exEn": "I always plan my working week in advance on Sunday evening.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "säästää",
+   "pos": "verb",
+   "gl": "to save money",
+   "ex": "Säästän joka kuukausi hieman rahaa tulevaisuutta varten.",
+   "exEn": "I save a little money every month for the future.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "lainata",
+   "pos": "verb",
+   "gl": "to borrow; to lend",
+   "ex": "Lainaan kirjastosta kirjan viikonlopuksi kotiin.",
+   "exEn": "I will borrow a book from the library for the weekend.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "sijoittaa",
+   "pos": "verb",
+   "gl": "to invest",
+   "ex": "Hän sijoittaa osan palkastaan rahastoon kuukausittain.",
+   "exEn": "He invests part of his salary in a fund every month.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "ansaita",
+   "pos": "verb",
+   "gl": "to earn",
+   "ex": "James ansaitsee hyvin uudessa työssään kaupungissa.",
+   "exEn": "James earns well in his new job in the city.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "allekirjoittaa",
+   "pos": "verb",
+   "gl": "to sign",
+   "ex": "Allekirjoitin sopimuksen eilen esimieheni toimistossa.",
+   "exEn": "I signed the contract yesterday in my supervisor's office.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "valmistautua",
+   "pos": "verb",
+   "gl": "to prepare oneself",
+   "ex": "Valmistaudun haastatteluun lukemalla yrityksestä etukäteen.",
+   "exEn": "I prepare for the interview by reading about the company in advance.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "johtaa",
+   "pos": "verb",
+   "gl": "to lead; to manage",
+   "ex": "Ama haluaa johtaa pientä tiimiä tulevaisuudessa.",
+   "exEn": "Ama wants to lead a small team in the future.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "ammattimainen",
+   "pos": "adj",
+   "gl": "professional",
+   "ex": "Hänen käytöksensä haastattelussa oli rauhallinen ja ammattimainen.",
+   "exEn": "Her behaviour in the interview was calm and professional.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "kokenut",
+   "pos": "adj",
+   "gl": "experienced",
+   "ex": "Kokenut työntekijä opetti meille uuden ohjelman käytön.",
+   "exEn": "An experienced employee taught us how to use the new program.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "osaava",
+   "pos": "adj",
+   "gl": "competent; skilled",
+   "ex": "Hän on osaava työntekijä.",
+   "exEn": "She is a competent employee.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "luotettava",
+   "pos": "adj",
+   "gl": "reliable; trustworthy",
+   "ex": "Tarvitsemme luotettavan ihmisen tähän vastuulliseen tehtävään.",
+   "exEn": "We need a reliable person for this responsible task.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "joustava",
+   "pos": "adj",
+   "gl": "flexible",
+   "ex": "Työaikamme on joustava, joten voin aloittaa myöhemmin.",
+   "exEn": "Our working hours are flexible, so I can start later.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "määräaikainen",
+   "pos": "adj",
+   "gl": "fixed-term; temporary",
+   "ex": "Sain määräaikaisen työsopimuksen kuudeksi kuukaudeksi keväällä.",
+   "exEn": "I got a fixed-term employment contract for six months in spring.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "kokoaikainen",
+   "pos": "adj",
+   "gl": "full-time",
+   "ex": "Hän etsii kokoaikaista työtä läheltä kotiaan.",
+   "exEn": "She is looking for full-time work near her home.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "tehokkaasti",
+   "pos": "adv",
+   "gl": "efficiently; effectively",
+   "ex": "Tiimi työskenteli tehokkaasti ja valmistui ennen määräaikaa.",
+   "exEn": "The team worked efficiently and finished before the deadline.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "ajoittain",
+   "pos": "adv",
+   "gl": "from time to time",
+   "ex": "Työskentelen ajoittain viikonloppuisin.",
+   "exEn": "I work from time to time on weekends.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "etänä",
+   "pos": "adv",
+   "gl": "remotely; from home",
+   "ex": "Työskentelen etänä kahtena päivänä viikossa kotona.",
+   "exEn": "I work remotely from home two days a week.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "vuoksi",
+   "pos": "prep",
+   "gl": "because of; due to",
+   "ex": "Kiireen vuoksi kokous siirrettiin ensi viikolle.",
+   "exEn": "Because of the rush, the meeting was moved to next week.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "ellei",
+   "pos": "conj",
+   "gl": "unless; if not",
+   "ex": "Lähden kotiin, ellei esimies tarvitse minua.",
+   "exEn": "I will go home unless the supervisor needs me.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "prosentti",
+   "pos": "measure",
+   "gl": "percent",
+   "ex": "Korko on nyt kolme prosenttia vuodessa pankissa.",
+   "exEn": "The interest rate is now three percent per year at the bank.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "jokainen",
+   "pos": "pron",
+   "gl": "everyone; each",
+   "ex": "Jokainen työntekijä saa oman tietokoneen työtä varten.",
+   "exEn": "Each employee gets their own computer for work.",
+   "cefr": "B1",
+   "topic": "career"
+  },
+  {
+   "word": "naapuri",
+   "pos": "noun",
+   "gl": "neighbour",
+   "ex": "Naapurimme auttoi meitä muuttamisessa viime viikonloppuna.",
+   "exEn": "Our neighbour helped us with moving last weekend.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "naapurusto",
+   "pos": "noun",
+   "gl": "neighbourhood",
+   "ex": "Naapurusto on rauhallinen ja lähellä hyviä palveluita.",
+   "exEn": "The neighbourhood is peaceful and close to good services.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "ystävyys",
+   "pos": "noun",
+   "gl": "friendship",
+   "ex": "Heidän ystävyytensä on kestänyt jo monta vuotta.",
+   "exEn": "Their friendship has lasted for many years already.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "suhde",
+   "pos": "noun",
+   "gl": "relationship",
+   "ex": "Hyvä suhde vaatii luottamusta ja rehellisyyttä aina.",
+   "exEn": "A good relationship always requires trust and honesty.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "avioliitto",
+   "pos": "noun",
+   "gl": "marriage",
+   "ex": "Avioliitto on tärkeä osa monen ihmisen elämää.",
+   "exEn": "Marriage is an important part of many people's lives.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kihlaus",
+   "pos": "noun",
+   "gl": "engagement",
+   "ex": "He kertoivat kihlauksestaan perheelle sunnuntain lounaalla.",
+   "exEn": "They told their family about their engagement at Sunday lunch.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "vauva",
+   "pos": "noun",
+   "gl": "baby",
+   "ex": "Vauva nukkuu rauhallisesti äitinsä sylissä kotona.",
+   "exEn": "The baby is sleeping peacefully in its mother's arms at home.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "aikuinen",
+   "pos": "noun",
+   "gl": "adult",
+   "ex": "Jokainen aikuinen vastaa omista päätöksistään elämässä.",
+   "exEn": "Every adult is responsible for their own decisions in life.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "vanhus",
+   "pos": "noun",
+   "gl": "elderly person",
+   "ex": "Autoin vanhusta kantamaan ostokset kotiin eilen.",
+   "exEn": "I helped an elderly person carry the shopping home yesterday.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "vieras",
+   "pos": "noun",
+   "gl": "guest; visitor",
+   "ex": "Meillä on vieras illalla, joten siivoan asunnon.",
+   "exEn": "We have a guest in the evening, so I am cleaning the apartment.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "juhla",
+   "pos": "noun",
+   "gl": "party; celebration",
+   "ex": "Juhla alkaa lauantaina kello kuusi illalla pihalla.",
+   "exEn": "The party starts on Saturday at six in the evening in the yard.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "syntymäpäivä",
+   "pos": "noun",
+   "gl": "birthday",
+   "ex": "Emman syntymäpäivä on ensi viikolla, ostin hänelle lahjan.",
+   "exEn": "Emma's birthday is next week, I bought her a gift.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "lahja",
+   "pos": "noun",
+   "gl": "gift; present",
+   "ex": "Annoin lahjan ystävälleni hänen syntymäpäivänään eilen.",
+   "exEn": "I gave a gift to my friend on her birthday yesterday.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "perinne",
+   "pos": "noun",
+   "gl": "tradition",
+   "ex": "Perheen perinne on syödä yhdessä joka sunnuntai.",
+   "exEn": "The family's tradition is to eat together every Sunday.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "tapa",
+   "pos": "noun",
+   "gl": "custom; habit",
+   "ex": "Suomessa on tapa tervehtiä kättelemällä uutta ihmistä.",
+   "exEn": "In Finland, it is a custom to greet a new person by shaking hands.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kutsu",
+   "pos": "noun",
+   "gl": "invitation",
+   "ex": "Sain kutsun naapurin juhliin ensi lauantaina illalla.",
+   "exEn": "I received an invitation to the neighbour's party next Saturday evening.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "vierailu",
+   "pos": "noun",
+   "gl": "visit",
+   "ex": "Vierailu isovanhempien luona oli mukava viikonloppuna.",
+   "exEn": "The visit to the grandparents was nice at the weekend.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "yhteisö",
+   "pos": "noun",
+   "gl": "community",
+   "ex": "Pieni yhteisö järjestää tapahtumia kaikille asukkaille kesällä.",
+   "exEn": "The small community organises events for all residents in summer.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kylä",
+   "pos": "noun",
+   "gl": "village",
+   "ex": "Kylässä kaikki tuntevat toisensa melko hyvin.",
+   "exEn": "In the village, everyone knows each other quite well.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kulttuuri",
+   "pos": "noun",
+   "gl": "culture",
+   "ex": "Opin paljon uudesta kulttuurista matkalla viime vuonna.",
+   "exEn": "I learned a lot about a new culture on a trip last year.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kohteliaisuus",
+   "pos": "noun",
+   "gl": "politeness; courtesy",
+   "ex": "Kohteliaisuus on tärkeää, kun tapaat uusia ihmisiä.",
+   "exEn": "Politeness is important when you meet new people.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "luottamus",
+   "pos": "noun",
+   "gl": "trust; confidence",
+   "ex": "Luottamus rakentuu hitaasti, mutta se voi kadota nopeasti.",
+   "exEn": "Trust builds slowly, but it can disappear quickly.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "riita",
+   "pos": "noun",
+   "gl": "argument; quarrel",
+   "ex": "Pieni riita unohtui nopeasti hyvän keskustelun jälkeen.",
+   "exEn": "The small argument was quickly forgotten after a good conversation.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "tutustua",
+   "pos": "verb",
+   "gl": "to get to know",
+   "ex": "Tutustuin uusiin naapureihin pihajuhlassa viime kesänä.",
+   "exEn": "I got to know the new neighbours at a yard party last summer.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kutsua",
+   "pos": "verb",
+   "gl": "to invite",
+   "ex": "Kutsun ystäväni illalliselle kotiini perjantaina illalla.",
+   "exEn": "I will invite my friends to dinner at my home on Friday evening.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "vierailla",
+   "pos": "verb",
+   "gl": "to visit",
+   "ex": "Vierailen usein isoäitini luona sunnuntaisin iltapäivällä.",
+   "exEn": "I often visit my grandmother on Sunday afternoons.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "juhlia",
+   "pos": "verb",
+   "gl": "to celebrate",
+   "ex": "Juhlimme syntymäpäivää yhdessä perheen kanssa kotona.",
+   "exEn": "We celebrate the birthday together with the family at home.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "onnitella",
+   "pos": "verb",
+   "gl": "to congratulate",
+   "ex": "Onnittelen sinua lämpimästi uuden työpaikkasi johdosta!",
+   "exEn": "I warmly congratulate you on your new job!",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kiittää",
+   "pos": "verb",
+   "gl": "to thank",
+   "ex": "Haluan kiittää naapuriani avusta viime viikolla.",
+   "exEn": "I want to thank my neighbour for the help last week.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "tukea",
+   "pos": "verb",
+   "gl": "to support",
+   "ex": "Perheeni haluaa tukea minua vaikeina aikoina aina.",
+   "exEn": "My family always wants to support me in difficult times.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "luottaa",
+   "pos": "verb",
+   "gl": "to trust",
+   "ex": "Voit luottaa minuun, pidän salaisuutesi aina itselläni.",
+   "exEn": "You can trust me, I will always keep your secret.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "riidellä",
+   "pos": "verb",
+   "gl": "to argue; to quarrel",
+   "ex": "He eivät halua riidellä pienistä asioista kotona.",
+   "exEn": "They do not want to argue about small things at home.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "sopia",
+   "pos": "verb",
+   "gl": "to make up; to agree",
+   "ex": "Riidan jälkeen he päättivät sopia ja jatkaa yhdessä.",
+   "exEn": "After the argument, they decided to make up and continue together.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "välittää",
+   "pos": "verb",
+   "gl": "to care about",
+   "ex": "Välitän paljon ystävistäni ja perheestäni joka päivä.",
+   "exEn": "I care a lot about my friends and family every day.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "antaa",
+   "pos": "verb",
+   "gl": "give",
+   "ex": "Voit antaa lahjan ystävälle.",
+   "exEn": "You can give a gift to a friend.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "arvostaa",
+   "pos": "verb",
+   "gl": "appreciate; value",
+   "ex": "Arvostan naapurini apua paljon.",
+   "exEn": "I appreciate my neighbour's help a lot.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "ystävällinen",
+   "pos": "adj",
+   "gl": "friendly; kind",
+   "ex": "Uusi naapurimme on todella ystävällinen ja avulias ihminen.",
+   "exEn": "Our new neighbour is a really friendly and helpful person.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kohtelias",
+   "pos": "adj",
+   "gl": "polite",
+   "ex": "Kohtelias lapsi sanoo kiitos ja ole hyvä.",
+   "exEn": "A polite child says thank you and please.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "rehellinen",
+   "pos": "adj",
+   "gl": "honest",
+   "ex": "Rehellinen ihminen kertoo totuuden myös vaikeissa tilanteissa.",
+   "exEn": "An honest person tells the truth even in difficult situations.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "avulias",
+   "pos": "adj",
+   "gl": "helpful",
+   "ex": "Avulias naapuri kantoi raskaat laukkuni ylös portaita.",
+   "exEn": "A helpful neighbour carried my heavy bags up the stairs.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "seurallinen",
+   "pos": "adj",
+   "gl": "sociable; outgoing",
+   "ex": "James on seurallinen ja tutustuu helposti uusiin ihmisiin.",
+   "exEn": "James is sociable and easily gets to know new people.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "ujo",
+   "pos": "adj",
+   "gl": "shy",
+   "ex": "Ama oli ujo lapsena, mutta nyt hän puhuu rohkeasti.",
+   "exEn": "Ama was shy as a child, but now she speaks bravely.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "antelias",
+   "pos": "adj",
+   "gl": "generous",
+   "ex": "Antelias isoäiti antaa usein lahjoja lapsenlapsilleen juhlissa.",
+   "exEn": "A generous grandmother often gives gifts to her grandchildren at celebrations.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "keskenään",
+   "pos": "adv",
+   "gl": "among themselves; with each other",
+   "ex": "Lapset leikkivät keskenään pihalla koko iltapäivän ajan.",
+   "exEn": "The children play among themselves in the yard all afternoon.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "juhlapäivinä",
+   "pos": "adv",
+   "gl": "on holidays",
+   "ex": "Perhe kokoontuu juhlapäivinä yhteen.",
+   "exEn": "The family gathers together on holidays.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "mielellään",
+   "pos": "adv",
+   "gl": "gladly; with pleasure",
+   "ex": "Autan mielelläni vanhaa naapuriani kauppa-asioissa viikoittain.",
+   "exEn": "I gladly help my old neighbour with shopping matters weekly.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "toisilleen",
+   "pos": "pron",
+   "gl": "to each other",
+   "ex": "Ystävät antavat toisilleen pieniä lahjoja juhlissa usein.",
+   "exEn": "Friends often give each other small gifts at celebrations.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "molemmat",
+   "pos": "pron",
+   "gl": "both",
+   "ex": "Molemmat sisarukset asuvat samassa kaupungissa nykyään.",
+   "exEn": "Both siblings live in the same city nowadays.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "kesken",
+   "pos": "prep",
+   "gl": "among; between",
+   "ex": "Ystävien kesken puhumme avoimesti kaikista asioista.",
+   "exEn": "Among friends, we talk openly about everything.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "paljon onnea",
+   "pos": "phrase",
+   "gl": "congratulations; happy birthday",
+   "ex": "Paljon onnea syntymäpäivänäsi, toivon sinulle hyvää vuotta!",
+   "exEn": "Happy birthday to you, I wish you a good year!",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lampi on metsän keskellä.",
+   "exEn": "The pond is in the middle of the forest.",
+   "gl": "pond",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "lampi"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Joki virtaa hitaasti kylän läpi mereen.",
+   "exEn": "The river flows slowly through the village to the sea.",
+   "gl": "river",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "joki"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Niemi työntyy mereen.",
+   "exEn": "The cape extends into the sea.",
+   "gl": "cape; peninsula",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "niemi"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Meri on tänään rauhallinen ja kirkas.",
+   "exEn": "The sea is calm and clear today.",
+   "gl": "sea",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "meri"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Pelto on keväällä vielä märkä ja pehmeä.",
+   "exEn": "The field is still wet and soft in spring.",
+   "gl": "field",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "pelto"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Maaseudulla ilma on puhdasta ja hiljaista.",
+   "exEn": "In the countryside the air is clean and quiet.",
+   "gl": "countryside",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "maaseutu"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lähiössä on rauhallista asua.",
+   "exEn": "It is peaceful to live in the suburb.",
+   "gl": "suburb",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "lähiö"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Metsässä elää monia eläimiä, kuten jäniksiä ja oravia.",
+   "exEn": "Many animals live in the forest, such as hares and squirrels.",
+   "gl": "animal",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "eläin"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Pieni lintu laulaa puussa joka aamu.",
+   "exEn": "A small bird sings in the tree every morning.",
+   "gl": "bird",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "lintu"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Hevonen syö heinää tallin edessä.",
+   "exEn": "The horse is eating hay in front of the stable.",
+   "gl": "horse",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "hevonen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Karhu nukkuu talvella pitkään luolassaan.",
+   "exEn": "The bear sleeps for a long time in its cave in winter.",
+   "gl": "bear",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "karhu"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Iso puu antaa varjoa kuumana päivänä.",
+   "exEn": "A large tree gives shade on a hot day.",
+   "gl": "tree; wood",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "puu"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kukka tarvitsee vettä ja auringonvaloa kasvaakseen.",
+   "exEn": "A flower needs water and sunlight to grow.",
+   "gl": "flower",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "kukka"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Avaa ikkuna, niin raikasta ilmaa tulee sisään.",
+   "exEn": "Open the window so fresh air comes in.",
+   "gl": "air",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "ilma"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lämpötila laskee yöllä alle nollan.",
+   "exEn": "The temperature falls below zero at night.",
+   "gl": "temperature",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "lämpötila"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Myrsky kaatoi puita ja katkaisi sähköt yöllä.",
+   "exEn": "The storm felled trees and cut the power at night.",
+   "gl": "storm",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "myrsky"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Sumu peittää tien, joten aja varovasti.",
+   "exEn": "Fog covers the road, so drive carefully.",
+   "gl": "fog",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "sumu"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Jää on vielä liian ohutta kävelemiseen.",
+   "exEn": "The ice is still too thin to walk on.",
+   "gl": "ice",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "jää"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Meidän pitää suojella ympäristöä joka päivä.",
+   "exEn": "We must protect the environment every day.",
+   "gl": "environment",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "ympäristö"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Aurinko antaa meille puhdasta energiaa.",
+   "exEn": "The sun gives us clean energy.",
+   "gl": "energy",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "energia"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Sähkö on kallista talvella, kun lämmitys on päällä.",
+   "exEn": "Electricity is expensive in winter when the heating is on.",
+   "gl": "electricity",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "sähkö"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lajittele jäte oikeisiin astioihin keittiössä.",
+   "exEn": "Sort the waste into the right containers in the kitchen.",
+   "gl": "waste; rubbish",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "jäte"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kierrätys säästää raaka-aineita ja energiaa.",
+   "exEn": "Recycling saves raw materials and energy.",
+   "gl": "recycling",
+   "pos": "noun",
+   "topic": "nature",
+   "word": "kierrätys"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Voimme suojella luontoa pienillä teoilla.",
+   "exEn": "We can protect nature with small actions.",
+   "gl": "to protect",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "suojella"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Emma kierrättää pullot ja tölkit kaupassa.",
+   "exEn": "Emma recycles the bottles and cans at the shop.",
+   "gl": "to recycle",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "kierrättää"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Vähennämme jätteen määrää kotona.",
+   "exEn": "We reduce the amount of waste at home.",
+   "gl": "reduce",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "vähentää"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lajittelemme paperin, lasin ja muovin erikseen.",
+   "exEn": "We sort paper, glass and plastic separately.",
+   "gl": "to sort",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "lajitella"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Istutamme keväällä uusia puita puistoon.",
+   "exEn": "In spring we plant new trees in the park.",
+   "gl": "to plant",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "istuttaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tomaatit kasvavat hyvin aurinkoisella parvekkeella.",
+   "exEn": "Tomatoes grow well on a sunny balcony.",
+   "gl": "to grow",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "kasvaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Ulkona sataa lunta, joten ota hansikkaat mukaan.",
+   "exEn": "It is snowing outside, so take your gloves with you.",
+   "gl": "to rain; to fall as precipitation",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "sataa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Aurinko loistaa kirkkaasti tänään.",
+   "exEn": "The sun is shining brightly today.",
+   "gl": "shine",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "loistaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kylmä tuuli puhaltaa mereltä kaupunkiin.",
+   "exEn": "A cold wind blows from the sea into the city.",
+   "gl": "to blow",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "puhaltaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lumi alkaa sulata, kun kevät tulee.",
+   "exEn": "The snow begins to melt when spring comes.",
+   "gl": "to melt",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "sulata"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Pieni järvi jäätyy usein jo marraskuussa.",
+   "exEn": "A small lake often freezes as early as November.",
+   "gl": "to freeze",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "jäätyä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tehdas ei saa saastuttaa jokea eikä ilmaa.",
+   "exEn": "A factory must not pollute the river or the air.",
+   "gl": "to pollute",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "saastuttaa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Omenapuut kukkivat toukokuussa kauniisti.",
+   "exEn": "Apple trees bloom beautifully in May.",
+   "gl": "to bloom; to flower",
+   "pos": "verb",
+   "topic": "nature",
+   "word": "kukkia"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tänään on kylmä, joten pukeudu lämpimästi.",
+   "exEn": "It is cold today, so dress warmly.",
+   "gl": "cold",
+   "pos": "adj",
+   "topic": "nature",
+   "word": "kylmä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Kesällä hiekka voi olla hyvin kuumaa.",
+   "exEn": "In summer the sand can be very hot.",
+   "gl": "hot",
+   "pos": "adj",
+   "topic": "nature",
+   "word": "kuuma"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tänään on aurinkoinen päivä.",
+   "exEn": "Today is a sunny day.",
+   "gl": "sunny",
+   "pos": "adj",
+   "topic": "nature",
+   "word": "aurinkoinen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Ilta on viileä, mutta ilma tuntuu raikkaalta.",
+   "exEn": "The evening is cool, but the air feels fresh.",
+   "gl": "cool",
+   "pos": "adj",
+   "topic": "nature",
+   "word": "viileä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Maa on kuiva, koska ei ole satanut viikkoon.",
+   "exEn": "The ground is dry because it has not rained for a week.",
+   "gl": "dry",
+   "pos": "adj",
+   "topic": "nature",
+   "word": "kuiva"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Takki on märkä sateen jälkeen.",
+   "exEn": "The jacket is wet after the rain.",
+   "gl": "wet",
+   "pos": "adj",
+   "topic": "nature",
+   "word": "märkä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tämä järvi on puhdas ja rauhallinen.",
+   "exEn": "This lake is clean and peaceful.",
+   "gl": "clean",
+   "pos": "adj",
+   "topic": "nature",
+   "word": "puhdas"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Älä jätä likaista roskaa luontoon.",
+   "exEn": "Do not leave dirty litter in nature.",
+   "gl": "dirty",
+   "pos": "adj",
+   "topic": "nature",
+   "word": "likainen"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Vietämme aikaa luonnossa viikonloppuna.",
+   "exEn": "We spend time in nature at the weekend.",
+   "gl": "in nature",
+   "pos": "adv",
+   "topic": "nature",
+   "word": "luonnossa"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Lapset leikkivät pihalla.",
+   "exEn": "The children are playing in the yard.",
+   "gl": "in the yard",
+   "pos": "adv",
+   "topic": "nature",
+   "word": "pihalla"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Puu kasvaa talon vieressä.",
+   "exEn": "A tree grows beside the house.",
+   "gl": "beside; next to",
+   "pos": "adv",
+   "topic": "nature",
+   "word": "vieressä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Puiston keskellä on pieni lampi.",
+   "exEn": "There is a small pond in the middle of the park.",
+   "gl": "in the middle of",
+   "pos": "prep",
+   "topic": "nature",
+   "word": "keskellä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Istumme järven äärellä ja katselemme auringonlaskua.",
+   "exEn": "We sit by the lake and watch the sunset.",
+   "gl": "by; beside",
+   "pos": "prep",
+   "topic": "nature",
+   "word": "äärellä"
+  },
+  {
+   "cefr": "B1",
+   "ex": "Tien varrella kasvaa korkeita mäntyjä.",
+   "exEn": "Tall pines grow along the road.",
+   "gl": "along; by",
+   "pos": "prep",
+   "topic": "nature",
+   "word": "varrella"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Mielipiteeni on, että muutos on tarpeellinen.",
+   "exEn": "My opinion is that the change is necessary.",
+   "gl": "opinion",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "mielipide"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Emma kertoi näkemyksensä asiasta kokouksessa.",
+   "exEn": "Emma shared her view on the matter at the meeting.",
+   "gl": "view; opinion",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "näkemys"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Perustelusi on hyvä, mutta tarvitsee esimerkin.",
+   "exEn": "Your reasoning is good, but it needs an example.",
+   "gl": "justification; reasoning",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "perustelu"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Vahva argumentti perustuu selkeisiin tosiasioihin.",
+   "exEn": "A strong argument is based on clear facts.",
+   "gl": "argument; reason",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "argumentti"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Mikä on syy tähän päätökseen?",
+   "exEn": "What is the reason for this decision?",
+   "gl": "reason; cause",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "syy"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Päätöksellä voi olla odottamattomia seurauksia.",
+   "exEn": "The decision may have unexpected consequences.",
+   "gl": "consequence",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "seuraus"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Muutoksella on suuri vaikutus arkeemme.",
+   "exEn": "The change has a big effect on our everyday life.",
+   "gl": "effect; influence",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "vaikutus"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Mikä on ero näiden kahden vaihtoehdon välillä?",
+   "exEn": "What is the difference between these two alternatives?",
+   "gl": "difference",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "ero"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Tämän vaihtoehdon etu on sen edullinen hinta.",
+   "exEn": "The advantage of this option is its affordable price.",
+   "gl": "advantage; benefit",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "etu"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Suurin haitta on pitkä matka töihin.",
+   "exEn": "The biggest disadvantage is the long journey to work.",
+   "gl": "disadvantage; harm",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "haitta"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Riski on pieni, jos suunnittelemme hyvin.",
+   "exEn": "The risk is small if we plan well.",
+   "gl": "risk",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "riski"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Meillä on mahdollisuus parantaa tilannetta yhdessä.",
+   "exEn": "We have an opportunity to improve the situation together.",
+   "gl": "possibility; opportunity",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "mahdollisuus"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Onnistumisen todennäköisyys kasvaa hyvällä valmistautumisella.",
+   "exEn": "The probability of success increases with good preparation.",
+   "gl": "probability; likelihood",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "todennäköisyys"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Emme voi sanoa sitä täydellä varmuudella.",
+   "exEn": "We cannot say that with complete certainty.",
+   "gl": "certainty",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "varmuus"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Minulla on pieni epäilys tämän suunnitelman suhteen.",
+   "exEn": "I have a small doubt about this plan.",
+   "gl": "doubt",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "epäilys"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Väitteesi tarvitsee vahvempaa näyttöä tuekseen.",
+   "exEn": "Your claim needs stronger evidence to support it.",
+   "gl": "claim; statement",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "väite"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Johtopäätös on, että tarvitsemme lisää aikaa.",
+   "exEn": "The conclusion is that we need more time.",
+   "gl": "conclusion",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "johtopäätös"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Löysimme ratkaisun, joka sopii kaikille.",
+   "exEn": "We found a solution that suits everyone.",
+   "gl": "solution",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "ratkaisu"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Toinen vaihtoehto on halvempi, mutta hitaampi.",
+   "exEn": "The other alternative is cheaper but slower.",
+   "gl": "alternative; option",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "vaihtoehto"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Valinta ei ole helppo, koska molemmat ovat hyviä.",
+   "exEn": "The choice is not easy because both are good.",
+   "gl": "choice",
+   "pos": "noun",
+   "topic": "opinion",
+   "word": "valinta"
+  },
+  {
+   "cefr": "B2",
+   "ex": "James väittää, että hinta nousee pian.",
+   "exEn": "James claims that the price will rise soon.",
+   "gl": "to claim; to argue",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "väittää"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Perustele valintasi yhdellä selkeällä esimerkillä.",
+   "exEn": "Justify your choice with one clear example.",
+   "gl": "to justify; to give reasons",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "perustella"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Ehdotan, että aloitamme huomenna aikaisemmin.",
+   "exEn": "I suggest that we start earlier tomorrow.",
+   "gl": "to suggest; to propose",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "ehdottaa"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Suosittelen tätä vaihtoehtoa sen helppouden vuoksi.",
+   "exEn": "I recommend this option because of its ease.",
+   "gl": "to recommend",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "suositella"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Verrataan ensin hintoja ja laatua rauhassa.",
+   "exEn": "Let us first compare the prices and quality calmly.",
+   "gl": "to compare",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "verrata"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Arvioin, että työ kestää kaksi viikkoa.",
+   "exEn": "I estimate that the work will take two weeks.",
+   "gl": "to estimate; to assess",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "arvioida"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Tuloksista voimme päätellä, että idea toimii.",
+   "exEn": "From the results we can conclude that the idea works.",
+   "gl": "to conclude; to infer",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "päätellä"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Viivästys johtuu huonosta säästä.",
+   "exEn": "The delay is due to bad weather.",
+   "gl": "to be due to; to result from",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "johtua"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Kiire voi aiheuttaa virheitä työssä.",
+   "exEn": "Hurry can cause mistakes at work.",
+   "gl": "to cause",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "aiheuttaa"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Uni vaikuttaa vahvasti keskittymiseen seuraavana päivänä.",
+   "exEn": "Sleep strongly affects concentration the next day.",
+   "gl": "to affect; to influence",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "vaikuttaa"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Hinta riippuu valitusta vaihtoehdosta.",
+   "exEn": "The price depends on the chosen option.",
+   "gl": "to depend on",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "riippua"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Voimme olettaa, että kaikki tulevat ajoissa.",
+   "exEn": "We can assume that everyone will arrive on time.",
+   "gl": "to assume; to suppose",
+   "pos": "verb",
+   "topic": "opinion",
+   "word": "olettaa"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Tämä on olennainen kysymys.",
+   "exEn": "This is an essential question.",
+   "gl": "essential",
+   "pos": "adj",
+   "topic": "opinion",
+   "word": "olennainen"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Muutos on merkittävä koko ryhmälle.",
+   "exEn": "The change is significant for the whole group.",
+   "gl": "significant",
+   "pos": "adj",
+   "topic": "opinion",
+   "word": "merkittävä"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Sade on todennäköinen iltapäivällä.",
+   "exEn": "Rain is likely in the afternoon.",
+   "gl": "likely; probable",
+   "pos": "adj",
+   "topic": "opinion",
+   "word": "todennäköinen"
+  },
+  {
+   "cefr": "B2",
+   "ex": "On mahdollista, että kokous siirtyy huomiselle.",
+   "exEn": "It is possible that the meeting will move to tomorrow.",
+   "gl": "possible",
+   "pos": "adj",
+   "topic": "opinion",
+   "word": "mahdollinen"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Tulevaisuus tuntuu epävarmalta, mutta jatkamme silti.",
+   "exEn": "The future feels uncertain, but we continue anyway.",
+   "gl": "uncertain",
+   "pos": "adj",
+   "topic": "opinion",
+   "word": "epävarma"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Selkeä selitys auttaa kaikkia ymmärtämään asian.",
+   "exEn": "A clear explanation helps everyone understand the matter.",
+   "gl": "clear",
+   "pos": "adj",
+   "topic": "opinion",
+   "word": "selkeä"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Emmalla on vahva syy valintaansa.",
+   "exEn": "Emma has a strong reason for her choice.",
+   "gl": "strong",
+   "pos": "adj",
+   "topic": "opinion",
+   "word": "vahva"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Tämä tieto on hyödyllinen päätöstä tehdessä.",
+   "exEn": "This information is useful when making a decision.",
+   "gl": "useful; beneficial",
+   "pos": "adj",
+   "topic": "opinion",
+   "word": "hyödyllinen"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Carlos tulee todennäköisesti hieman myöhässä.",
+   "exEn": "Carlos will probably arrive a little late.",
+   "gl": "probably",
+   "pos": "adv",
+   "topic": "opinion",
+   "word": "todennäköisesti"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Tämä on ehdottomasti paras vaihtoehto meille.",
+   "exEn": "This is definitely the best option for us.",
+   "gl": "definitely; absolutely",
+   "pos": "adv",
+   "topic": "opinion",
+   "word": "ehdottomasti"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Arvostan erityisesti Emman rehellisyyttä.",
+   "exEn": "I especially appreciate Emma's honesty.",
+   "gl": "especially; particularly",
+   "pos": "adv",
+   "topic": "opinion",
+   "word": "erityisesti"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Tehtävä oli melko helppo, mutta vei aikaa.",
+   "exEn": "The task was quite easy but took time.",
+   "gl": "quite; fairly",
+   "pos": "adv",
+   "topic": "opinion",
+   "word": "melko"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Olen erittäin tyytyväinen lopputulokseen.",
+   "exEn": "I am extremely satisfied with the result.",
+   "gl": "extremely; very",
+   "pos": "adv",
+   "topic": "opinion",
+   "word": "erittäin"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Toisaalta halvempi vaihtoehto voi olla hitaampi.",
+   "exEn": "On the other hand, the cheaper option may be slower.",
+   "gl": "on the other hand",
+   "pos": "adv",
+   "topic": "opinion",
+   "word": "toisaalta"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Lisäksi tarvitsemme enemmän aikaa valmistautumiseen.",
+   "exEn": "In addition, we need more time to prepare.",
+   "gl": "in addition; besides",
+   "pos": "adv",
+   "topic": "opinion",
+   "word": "lisäksi"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Voimme esimerkiksi aloittaa pienemmällä ryhmällä.",
+   "exEn": "We can, for example, start with a smaller group.",
+   "gl": "for example",
+   "pos": "adv",
+   "topic": "opinion",
+   "word": "esimerkiksi"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Mikäli sää sallii, lähdemme huomenna retkelle.",
+   "exEn": "If the weather allows, we will go on a trip tomorrow.",
+   "gl": "if; provided that",
+   "pos": "conj",
+   "topic": "opinion",
+   "word": "mikäli"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Kaikki tulivat paitsi yksi.",
+   "exEn": "Everyone came except one person.",
+   "gl": "except",
+   "pos": "prep",
+   "topic": "opinion",
+   "word": "paitsi"
+  },
+  {
+   "word": "viranomainen",
+   "pos": "noun",
+   "gl": "authority; public authority",
+   "ex": "Viranomainen käsittelee hakemuksesi kahden viikon kuluessa.",
+   "exEn": "The authority will process your application within two weeks.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "kunta",
+   "pos": "noun",
+   "gl": "municipality",
+   "ex": "Kunta järjestää asukkaille maksuttoman neuvontatilaisuuden.",
+   "exEn": "The municipality is organising a free advice session for residents.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "hallinto",
+   "pos": "noun",
+   "gl": "administration",
+   "ex": "Kaupungin hallinto julkaisi uudet aukioloajat verkkosivuillaan.",
+   "exEn": "The city administration published the new opening hours on its website.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "hakemus",
+   "pos": "noun",
+   "gl": "application",
+   "ex": "Lähetin hakemuksen ennen määräajan päättymistä.",
+   "exEn": "I sent the application before the deadline expired.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "lupa",
+   "pos": "noun",
+   "gl": "permit; permission",
+   "ex": "Tarvitsetko lupaa terassin rakentamiseen?",
+   "exEn": "Do you need a permit to build a terrace?",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "todistus",
+   "pos": "noun",
+   "gl": "certificate; report card",
+   "ex": "Emma sai todistuksen suoritetusta kurssista.",
+   "exEn": "Emma received a certificate for the completed course.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "oppilaitos",
+   "pos": "noun",
+   "gl": "educational institution",
+   "ex": "Oppilaitos tarjoaa iltakursseja aikuisille opiskelijoille.",
+   "exEn": "The educational institution offers evening courses for adult students.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "apuraha",
+   "pos": "noun",
+   "gl": "grant; scholarship",
+   "ex": "Carlos haki apurahaa ulkomailla opiskelua varten.",
+   "exEn": "Carlos applied for a grant for studying abroad.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "palvelu",
+   "pos": "noun",
+   "gl": "service",
+   "ex": "Tämä palvelu on saatavilla myös viikonloppuisin.",
+   "exEn": "This service is also available at weekends.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "asiakaspalvelu",
+   "pos": "noun",
+   "gl": "customer service",
+   "ex": "Asiakaspalvelu vastasi kysymykseeni nopeasti ja ystävällisesti.",
+   "exEn": "Customer service answered my question quickly and kindly.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "valitus",
+   "pos": "noun",
+   "gl": "complaint",
+   "ex": "Tein valituksen, koska maksu oli virheellinen.",
+   "exEn": "I made a complaint because the payment was incorrect.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "korvaus",
+   "pos": "noun",
+   "gl": "compensation; replacement",
+   "ex": "Sain korvauksen myöhästyneestä toimituksesta.",
+   "exEn": "I received compensation for the delayed delivery.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "laki",
+   "pos": "noun",
+   "gl": "law",
+   "ex": "Laki kieltää pysäköinnin tämän rakennuksen eteen.",
+   "exEn": "The law prohibits parking in front of this building.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "sääntö",
+   "pos": "noun",
+   "gl": "rule; regulation",
+   "ex": "Jokaisen opiskelijan tulee noudattaa tätä sääntöä.",
+   "exEn": "Every student must follow this rule.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "oikeus",
+   "pos": "noun",
+   "gl": "right; justice",
+   "ex": "Sinulla on oikeus saada päätös kirjallisesti.",
+   "exEn": "You have the right to receive the decision in writing.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "velvollisuus",
+   "pos": "noun",
+   "gl": "duty; obligation",
+   "ex": "Työnantajalla on velvollisuus huolehtia työturvallisuudesta.",
+   "exEn": "The employer has a duty to ensure occupational safety.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "ehto",
+   "pos": "noun",
+   "gl": "condition; term",
+   "ex": "Sopimuksen ehto koskee maksun palauttamista.",
+   "exEn": "The contract term concerns refunding the payment.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "verotus",
+   "pos": "noun",
+   "gl": "taxation",
+   "ex": "Verotus muuttuu hieman ensi vuonna.",
+   "exEn": "Taxation will change slightly next year.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "maksu",
+   "pos": "noun",
+   "gl": "payment; fee",
+   "ex": "Maksu erääntyy kuun viimeisenä päivänä.",
+   "exEn": "The payment is due on the last day of the month.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "takuu",
+   "pos": "noun",
+   "gl": "warranty; guarantee",
+   "ex": "Puhelimella on kahden vuoden takuu.",
+   "exEn": "The phone has a two-year warranty.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "yritys",
+   "pos": "noun",
+   "gl": "company; business",
+   "ex": "Pieni yritys palkkasi kolme uutta työntekijää.",
+   "exEn": "The small company hired three new employees.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "rahoitus",
+   "pos": "noun",
+   "gl": "funding; financing",
+   "ex": "Hankkeen rahoitus tulee useasta eri lähteestä.",
+   "exEn": "The project funding comes from several different sources.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "anoa",
+   "pos": "verb",
+   "gl": "apply for (formally)",
+   "ex": "Voit anoa apurahaa sähköisellä lomakkeella.",
+   "exEn": "You can apply for a grant using an electronic form.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "reklamoida",
+   "pos": "verb",
+   "gl": "complain about a product or service",
+   "ex": "Reklamoin myymälälle rikkinäisestä tuotteesta eilen.",
+   "exEn": "I complained to the shop about the broken product yesterday.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "noudattaa",
+   "pos": "verb",
+   "gl": "comply with; follow",
+   "ex": "Kaikkien vuokralaisten täytyy noudattaa talon järjestyssääntöjä.",
+   "exEn": "All tenants must follow the house rules.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "rikkoa",
+   "pos": "verb",
+   "gl": "break (a rule or law); break",
+   "ex": "Sääntöjä ei saa rikkoa ilman seurauksia.",
+   "exEn": "Rules must not be broken without consequences.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "peruuttaa",
+   "pos": "verb",
+   "gl": "cancel",
+   "ex": "Peruutin ajanvarauksen, koska sairastuin.",
+   "exEn": "I cancelled the appointment because I fell ill.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "hyvittää",
+   "pos": "verb",
+   "gl": "compensate; refund",
+   "ex": "Myymälä hyvitti viallisen tuotteen hinnan asiakkaalle.",
+   "exEn": "The shop refunded the price of the faulty product to the customer.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "käsitellä",
+   "pos": "verb",
+   "gl": "process; handle",
+   "ex": "Toimisto käsittelee hakemukset saapumisjärjestyksessä.",
+   "exEn": "The office processes applications in the order they arrive.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "ilmoittaa",
+   "pos": "verb",
+   "gl": "notify; report; announce",
+   "ex": "Ilmoita osoitteenmuutoksesta kunnalle kahden viikon sisällä.",
+   "exEn": "Notify the municipality of your change of address within two weeks.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "perustaa",
+   "pos": "verb",
+   "gl": "found; establish",
+   "ex": "James perusti oman yrityksen viime vuonna.",
+   "exEn": "James founded his own company last year.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "myöntää",
+   "pos": "verb",
+   "gl": "grant; admit",
+   "ex": "Kunta voi myöntää apurahan nuorille taiteilijoille.",
+   "exEn": "The municipality can award a grant to young artists.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "hylätä",
+   "pos": "verb",
+   "gl": "reject; discard",
+   "ex": "Viranomainen voi hylätä hakemuksen puutteellisten tietojen vuoksi.",
+   "exEn": "The authority may reject the application because of incomplete information.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "hyväksyä",
+   "pos": "verb",
+   "gl": "approve; accept",
+   "ex": "Hallitus hyväksyi ehdotuksen yksimielisesti eilen.",
+   "exEn": "The board approved the proposal unanimously yesterday.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "vahvistaa",
+   "pos": "verb",
+   "gl": "confirm; strengthen",
+   "ex": "Vahvista osallistumisesi vastaamalla tähän viestiin.",
+   "exEn": "Confirm your participation by replying to this message.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "irtisanoa",
+   "pos": "verb",
+   "gl": "terminate; give notice",
+   "ex": "Vuokralainen irtisanoi vuokrasopimuksen kuukautta etukäteen.",
+   "exEn": "The tenant terminated the lease a month in advance.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "kunnallinen",
+   "pos": "adj",
+   "gl": "municipal",
+   "ex": "Kunnallinen päiväkoti sijaitsee kirjaston lähellä.",
+   "exEn": "The municipal daycare centre is located near the library.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "maksuton",
+   "pos": "adj",
+   "gl": "free of charge",
+   "ex": "Kirjaston neuvonta on maksutonta kaikille asukkaille.",
+   "exEn": "The library's advice service is free of charge for all residents.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "pakollinen",
+   "pos": "adj",
+   "gl": "compulsory; mandatory",
+   "ex": "Tämä kurssi on pakollinen ensimmäisen vuoden opiskelijoille.",
+   "exEn": "This course is compulsory for first-year students.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "vapaaehtoinen",
+   "pos": "adj",
+   "gl": "voluntary",
+   "ex": "Osallistuminen kyselyyn on täysin vapaaehtoista.",
+   "exEn": "Participation in the survey is completely voluntary.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "virallinen",
+   "pos": "adj",
+   "gl": "official; formal",
+   "ex": "Sain virallisen vastauksen hakemukseeni tänään.",
+   "exEn": "I received an official reply to my application today.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "laillinen",
+   "pos": "adj",
+   "gl": "legal; lawful",
+   "ex": "Onko tämä toiminta laillista kaikissa tilanteissa?",
+   "exEn": "Is this activity legal in all situations?",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "pätevä",
+   "pos": "adj",
+   "gl": "valid; qualified",
+   "ex": "Ajokorttisi on pätevä vielä kaksi vuotta.",
+   "exEn": "Your driving licence is valid for another two years.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "voimassa",
+   "pos": "adv",
+   "gl": "in force; valid",
+   "ex": "Uusi hinnasto on voimassa ensi kuusta alkaen.",
+   "exEn": "The new price list is in force from next month.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "mennessä",
+   "pos": "prep",
+   "gl": "by (a deadline)",
+   "ex": "Palauta lomake perjantaihin mennessä toimistoon.",
+   "exEn": "Return the form to the office by Friday.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "nojalla",
+   "pos": "prep",
+   "gl": "on the basis of; under",
+   "ex": "Päätös tehtiin tämän lain nojalla.",
+   "exEn": "The decision was made under this law.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "puolesta",
+   "pos": "prep",
+   "gl": "on behalf of; for",
+   "ex": "Emma toimi yrityksen puolesta kokouksessa.",
+   "exEn": "Emma acted on behalf of the company at the meeting.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "kirjallisesti",
+   "pos": "adv",
+   "gl": "in writing",
+   "ex": "Vahvista peruutus aina kirjallisesti sähköpostilla.",
+   "exEn": "Always confirm a cancellation in writing by email.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "välittömästi",
+   "pos": "adv",
+   "gl": "immediately",
+   "ex": "Ilmoita vahingosta välittömästi asiakaspalveluun.",
+   "exEn": "Report the damage to customer service immediately.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "saatavilla",
+   "pos": "adv",
+   "gl": "available",
+   "ex": "Lippuja on vielä saatavilla iltanäytökseen.",
+   "exEn": "Tickets are still available for the evening screening.",
+   "cefr": "B2",
+   "topic": "institutions"
+  },
+  {
+   "word": "merkitys",
+   "pos": "noun",
+   "gl": "meaning; significance",
+   "ex": "Sanalla voi olla useita merkityksiä eri yhteyksissä.",
+   "exEn": "A word can have several meanings in different contexts.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tarkoitus",
+   "pos": "noun",
+   "gl": "purpose; intention",
+   "ex": "Matkan tarkoitus on tavata vanhoja ystäviä.",
+   "exEn": "The purpose of the trip is to meet old friends.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tavoite",
+   "pos": "noun",
+   "gl": "goal; aim",
+   "ex": "Tavoitteeni on puhua suomea sujuvasti vuoden kuluttua.",
+   "exEn": "My goal is to speak Finnish fluently in a year.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tilanne",
+   "pos": "noun",
+   "gl": "situation",
+   "ex": "Tilanne parani, kun saimme lisätietoja.",
+   "exEn": "The situation improved when we received more information.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "muutos",
+   "pos": "noun",
+   "gl": "change",
+   "ex": "Pieni muutos aikataulussa auttoi kaikkia.",
+   "exEn": "A small change in the schedule helped everyone.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "kehitys",
+   "pos": "noun",
+   "gl": "development; progress",
+   "ex": "Teknologian kehitys muuttaa työskentelytapoja nopeasti.",
+   "exEn": "The development of technology is changing ways of working quickly.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "olosuhde",
+   "pos": "noun",
+   "gl": "circumstance",
+   "ex": "Olosuhteet pakottivat meidät muuttamaan suunnitelmaa.",
+   "exEn": "Circumstances forced us to change the plan.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "haaste",
+   "pos": "noun",
+   "gl": "challenge",
+   "ex": "Uusi tehtävä on kiinnostava haaste koko tiimille.",
+   "exEn": "The new task is an interesting challenge for the whole team.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "este",
+   "pos": "noun",
+   "gl": "obstacle; barrier",
+   "ex": "Kielitaidon puute ei ole este ystävyydelle.",
+   "exEn": "A lack of language skills is not an obstacle to friendship.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "kokonaisuus",
+   "pos": "noun",
+   "gl": "whole; entity",
+   "ex": "Arvioimme tilannetta kokonaisuutena, emme yksityiskohtina.",
+   "exEn": "We assess the situation as a whole, not as details.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tasapaino",
+   "pos": "noun",
+   "gl": "balance",
+   "ex": "Työn ja levon tasapaino on tärkeää.",
+   "exEn": "Balance between work and rest is important.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "arvo",
+   "pos": "noun",
+   "gl": "value; worth",
+   "ex": "Esineen tunnearvo on suurempi kuin sen rahallinen arvo.",
+   "exEn": "The object's sentimental value is greater than its monetary value.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "hyöty",
+   "pos": "noun",
+   "gl": "benefit; advantage",
+   "ex": "Kurssista oli minulle paljon hyötyä työssäni.",
+   "exEn": "The course was very beneficial to me in my work.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "ominaisuus",
+   "pos": "noun",
+   "gl": "quality; characteristic",
+   "ex": "Kärsivällisyys on hyödyllinen ominaisuus opettajalle.",
+   "exEn": "Patience is a useful quality for a teacher.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "asenne",
+   "pos": "noun",
+   "gl": "attitude",
+   "ex": "Myönteinen asenne auttaa vaikeissakin tilanteissa.",
+   "exEn": "A positive attitude helps even in difficult situations.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "ajatus",
+   "pos": "noun",
+   "gl": "thought; idea",
+   "ex": "Ajatus muutosta kaupunkiin kiehtoo minua.",
+   "exEn": "The thought of moving to the city fascinates me.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "käsitys",
+   "pos": "noun",
+   "gl": "notion; understanding",
+   "ex": "Minulla on erilainen käsitys asiasta.",
+   "exEn": "I have a different understanding of the matter.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "peruste",
+   "pos": "noun",
+   "gl": "basis; grounds; reason",
+   "ex": "Päätökselle ei ollut riittäviä perusteita.",
+   "exEn": "There were no sufficient grounds for the decision.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "todiste",
+   "pos": "noun",
+   "gl": "evidence; proof",
+   "ex": "Väitteelle tarvitaan vahva todiste.",
+   "exEn": "Strong evidence is needed for the claim.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "toivo",
+   "pos": "noun",
+   "gl": "hope",
+   "ex": "Toivo paremmasta huomisesta antaa voimaa.",
+   "exEn": "Hope for a better tomorrow gives strength.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "rohkeus",
+   "pos": "noun",
+   "gl": "courage",
+   "ex": "Rohkeus ei tarkoita pelon puuttumista.",
+   "exEn": "Courage does not mean an absence of fear.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "vapaus",
+   "pos": "noun",
+   "gl": "freedom; liberty",
+   "ex": "Vapaus valita oma ammatti on tärkeää.",
+   "exEn": "The freedom to choose your own profession is important.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "epäillä",
+   "pos": "verb",
+   "gl": "doubt; suspect",
+   "ex": "Epäilen, että hän unohti kokouksen.",
+   "exEn": "I suspect that they forgot the meeting.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tunnistaa",
+   "pos": "verb",
+   "gl": "recognise; identify",
+   "ex": "Tunnistatko tämän laulun ensimmäisistä sävelistä?",
+   "exEn": "Do you recognise this song from its first notes?",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "kokea",
+   "pos": "verb",
+   "gl": "experience; feel",
+   "ex": "Haluaisin kokea jotain aivan uutta matkalla.",
+   "exEn": "I would like to experience something completely new on the trip.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "välttää",
+   "pos": "verb",
+   "gl": "avoid",
+   "ex": "Yritän välttää turhaa kiirettä aamuisin.",
+   "exEn": "I try to avoid unnecessary hurry in the mornings.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "harkita",
+   "pos": "verb",
+   "gl": "consider; contemplate",
+   "ex": "Harkitsen tarjousta vielä yön yli.",
+   "exEn": "I will consider the offer overnight.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "liioitella",
+   "pos": "verb",
+   "gl": "exaggerate",
+   "ex": "Älä liioittele ongelman suuruutta turhaan.",
+   "exEn": "Do not exaggerate the size of the problem unnecessarily.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "yleistää",
+   "pos": "verb",
+   "gl": "generalise",
+   "ex": "Yhdestä tapauksesta ei voi yleistää koko ryhmään.",
+   "exEn": "You cannot generalise from one case to the whole group.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tarkentaa",
+   "pos": "verb",
+   "gl": "specify; clarify",
+   "ex": "Voisitko tarkentaa, mitä tarkoitat tällä kohdalla?",
+   "exEn": "Could you specify what you mean by this point?",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "havaita",
+   "pos": "verb",
+   "gl": "notice; detect",
+   "ex": "Havaitsin virheen vasta tarkistettuani tekstin uudelleen.",
+   "exEn": "I noticed the error only after checking the text again.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "pohtia",
+   "pos": "verb",
+   "gl": "ponder; reflect on",
+   "ex": "Pohtikaa yhdessä, mikä ratkaisu toimii parhaiten.",
+   "exEn": "Consider together which solution works best.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "korostaa",
+   "pos": "verb",
+   "gl": "emphasise",
+   "ex": "Emma korosti yhteistyön merkitystä puheessaan.",
+   "exEn": "Emma emphasised the importance of cooperation in her speech.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "onnistua",
+   "pos": "verb",
+   "gl": "succeed; manage",
+   "ex": "Carlos onnistui korjaamaan pyörän itse.",
+   "exEn": "Carlos managed to repair the bike himself.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "kehittyä",
+   "pos": "verb",
+   "gl": "develop; improve",
+   "ex": "Taitosi kehittyvät harjoittelemalla säännöllisesti.",
+   "exEn": "Your skills develop by practising regularly.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "ilmeinen",
+   "pos": "adj",
+   "gl": "obvious; apparent",
+   "ex": "Virhe oli ilmeinen kaikille osallistujille.",
+   "exEn": "The error was obvious to all participants.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tarpeellinen",
+   "pos": "adj",
+   "gl": "necessary; needed",
+   "ex": "Lepo on tarpeellista kiireisen viikon jälkeen.",
+   "exEn": "Rest is necessary after a busy week.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "epäselvä",
+   "pos": "adj",
+   "gl": "unclear; vague",
+   "ex": "Ohje jäi epäselväksi monelle opiskelijalle.",
+   "exEn": "The instruction remained unclear to many students.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "monimutkainen",
+   "pos": "adj",
+   "gl": "complex; complicated",
+   "ex": "Ongelma on monimutkaisempi kuin aluksi luulimme.",
+   "exEn": "The problem is more complex than we first thought.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "herkkä",
+   "pos": "adj",
+   "gl": "sensitive; delicate",
+   "ex": "Hän on herkkä kritiikille mutta oppii siitä.",
+   "exEn": "They are sensitive to criticism but learn from it.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "syvällinen",
+   "pos": "adj",
+   "gl": "profound; in-depth",
+   "ex": "Kävimme syvällisen keskustelun elämän valinnoista.",
+   "exEn": "We had a profound discussion about life choices.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tarkka",
+   "pos": "adj",
+   "gl": "exact; precise; careful",
+   "ex": "Anna mahdollisimman tarkka kuvaus tapahtuneesta.",
+   "exEn": "Give as exact a description as possible of what happened.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "pinnallinen",
+   "pos": "adj",
+   "gl": "superficial",
+   "ex": "Pinnallinen selitys ei riitä tähän kysymykseen.",
+   "exEn": "A superficial explanation is not enough for this question.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "käytännössä",
+   "pos": "adv",
+   "gl": "in practice",
+   "ex": "Suunnitelma toimii käytännössä paremmin kuin odotimme.",
+   "exEn": "The plan works in practice better than we expected.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "periaatteessa",
+   "pos": "adv",
+   "gl": "in principle",
+   "ex": "Periaatteessa olen samaa mieltä kanssasi.",
+   "exEn": "In principle, I agree with you.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "vähitellen",
+   "pos": "adv",
+   "gl": "gradually; little by little",
+   "ex": "Sää lämpenee vähitellen kevään edetessä.",
+   "exEn": "The weather warms gradually as spring progresses.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "tuskin",
+   "pos": "adv",
+   "gl": "hardly; scarcely",
+   "ex": "Hän tuskin ehtii junaan enää.",
+   "exEn": "They will hardly make the train anymore.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "toisin sanoen",
+   "pos": "phrase",
+   "gl": "in other words",
+   "ex": "Toisin sanoen meidän täytyy aloittaa alusta.",
+   "exEn": "In other words, we must start from the beginning.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "itse asiassa",
+   "pos": "phrase",
+   "gl": "in fact; actually",
+   "ex": "Itse asiassa idea oli hänen oma.",
+   "exEn": "In fact, the idea was their own.",
+   "cefr": "B2",
+   "topic": "abstract"
+  },
+  {
+   "word": "sen sijaan",
+   "pos": "phrase",
+   "gl": "instead; rather",
+   "ex": "Älä kiirehdi, vaan tee työ sen sijaan huolellisesti.",
+   "exEn": "Do not rush; instead, do the work carefully.",
+   "cefr": "B2",
+   "topic": "abstract"
+  }
+ ]
+}
