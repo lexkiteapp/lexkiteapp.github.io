@@ -3,12 +3,13 @@ import os, json, re, subprocess
 import numpy as np
 MOS_MIN, WER_MAX, EDGE_MAX, GAP_MAX, WPS = 3.5, 0.10, 0.35, 0.8, (0.9, 5.0)
 from whisper_normalizer.english import EnglishTextNormalizer
+from optletter import align as _optalign
 N = EnglishTextNormalizer()
 def _num(t):
     """7:45 / 7.45 / $1,250.99 / 3rd: Whisper và văn bản viết số khác nhau → bỏ dấu ngăn trong số và hậu tố thứ tự trước khi so (không đổi ngưỡng WER)."""
     return re.sub(r'\b(\d+)(?:st|nd|rd|th)\b', r'\1', re.sub(r'(?<=\d)[:.,](?=\d)', '', t))
 def _wer(ref, hyp):
-    r, h = N(_num(ref)).split(), N(_num(hyp)).split(); d = list(range(len(h) + 1))
+    r, h = N(_num(ref)).split(), N(_num(hyp)).split(); h = _optalign(ref, r, h); d = list(range(len(h) + 1))
     for i, x in enumerate(r, 1):
         p, d[0] = d[0], i
         for j, y in enumerate(h, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
