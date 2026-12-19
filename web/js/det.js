@@ -4,7 +4,7 @@
 (function () {
   const { $, $$, esc, toast } = UI, App = window.App, { state, routes } = App, view = App.view;
   // ---------- Lõi thích ứng (thuần) ----------
-  const clamp = x => Math.max(1, Math.min(5, x)), rnd = n => Math.floor(Math.random() * n);
+  const clamp = x => Math.max(1, Math.min(5, x));
   /** n mục chưa dùng, độ khó gần năng lực th nhất (hòa → ngẫu nhiên) */
   const pick = (bank, th, n, used = new Set()) => bank.filter(x => !used.has(x)).map(x => [Math.abs(x.lv - th) + Math.random() * 0.5, x]).sort((a, b) => a[0] - b[0]).slice(0, n).map(a => a[1]);
   /** năng lực mới theo độ chính xác 0..1 của một vòng (đúng ≥70% → lên) */
