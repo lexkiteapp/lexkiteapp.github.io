@@ -197,6 +197,7 @@
       await App.reward({ quizzes: 2, listens: LP.length, readings: 1, xp: Game.xpFor('exam', { right: lr + rr, total: LP.length }) });
       if (App.logMistake) [...Object.entries(res.L).map(x => ['listening', ...x]), ...Object.entries(res.R).map(x => ['reading', ...x])].filter(([, , r]) => !r.ok).forEach(([kind, q, r]) => App.logMistake({ kind, q: `TOEIC Test ${n} · ${q}: ${r.q || ''}`, answer: r.answer, given: r.given || I18N.tk('(bỏ trống)'), explain: r.explain || '', ref: '' }));
       if (total >= 700) { Sfx.win(); confetti(140); }
+      const xpParts = (() => { const by = {}; [['L', res.L], ['R', res.R]].forEach(([k, o]) => Object.values(o).forEach(r => { const key = k + r.part; (by[key] = by[key] || { label: (k === 'L' ? 'Listening' : 'Reading') + ' Part ' + r.part, ok: 0, n: 0 }); by[key].n++; if (r.ok) by[key].ok++; })); return Object.values(by).map(x => ({ key: x.label, label: x.label, s: x.ok / x.n, href: '#/toeic' })); })();
       const sheet = o => `<div class="lsheet">${Object.keys(o).map(Number).sort((a, b) => a - b).map(q => `<div class="${o[q].ok ? 'ok' : 'no'}"><b>${q}</b> ${o[q].ok ? '✓' : '✗'} <span>${esc(o[q].answer)}</span></div>`).join('')}</div>`;
       view.innerHTML = `<div class="study-wrap" style="max-width:860px"><div class="card celebrate"><div class="em">${window.Kit ? Kit.svg(total >= 700 ? 'win' : total >= 450 ? 'happy' : 'think', 80, true) : '💼'}</div><h2>${t('{n}/990 điểm (ước tính)', { n: total })}</h2>
         <div class="mk-bands" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><span>🎧</span><b>${ls}</b><small>Listening · ${lr}/${lt}</small></div><div><span>📖</span><b>${rs}</b><small>Reading · ${rr}/${rt}</small></div></div>
@@ -210,7 +211,9 @@
         ${(() => { const wrong = [...Object.entries(res.L), ...Object.entries(res.R)].filter(([, r]) => !r.ok); return wrong.length ? `<div class="card"><details open><summary><b>🔍 ${t('Xem lại {n} câu sai', { n: wrong.length })}</b></summary>${wrong.map(([q, r]) => `<div class="tx-rev"><div><span class="qn">${q}</span> ${esc(r.q || '')}</div><div class="small">❌ ${esc(r.given || t('(bỏ trống)'))} · ✅ <b>${esc(r.answer)}</b></div>${r.explain ? `<div class="tiny muted">💡 ${esc(r.explain)}</div>` : ''}</div>`).join('')}</details></div>` : ''; })()}
         <div class="card"><details><summary><b>🎧 ${t('Đáp án Listening')}</b></summary>${sheet(res.L)}</details></div>
         <div class="card"><details><summary><b>📖 ${t('Đáp án Reading')}</b></summary>${sheet(res.R)}</details></div>
+        <div id="xpHost"></div>
         <div class="row center"><a class="btn primary" href="#/toeic">${t('Về TOEIC')}</a><a class="btn" href="#/mistakes">📕 ${t('Sổ lỗi sai')}</a></div></div>`;
+      App.lazy('xplan').then(() => XPlan.show($('#xpHost'), 'toeic', xpParts)).catch(() => { /* bỏ qua */ });
     };
     // Màn hình bắt đầu kiểu phòng thi: cấu trúc đề, kiểm tra loa, lịch sử điểm
     const lq = LP.map(p => QE.numsOf(p).length), rParts = RT.parts.map(pt => ({ part: pt.part, q: unitsOf(pt).reduce((a, u) => a + QE.numsOf({ groups: u.groups }).length, 0) }));
