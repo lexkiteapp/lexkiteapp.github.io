@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-121",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The training coordinator gave a ------- overview of the onboarding schedule to new hires.",
+   "options": [
+    "brief",
+    "briefly",
+    "brevity",
+    "briefness"
+   ],
+   "answer": 0,
+   "cue": "overview of the onboarding schedule",
+   "explain": {
+    "correct": "Trước danh từ “overview” cần tính từ “brief” nghĩa là ngắn gọn, súc tích.",
+    "distractors": [
+     "“briefly” là trạng từ, không bổ nghĩa trực tiếp cho danh từ “overview”.",
+     "“brevity” là danh từ, không đứng trước danh từ để bổ nghĩa như vậy.",
+     "“briefness” là danh từ hiếm dùng, sai từ loại trong vị trí này."
+    ]
+   }
+  },
+  {
+   "id": "T5-122",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "New employees are required ------- the safety training before their first shift.",
+   "options": [
+    "completing",
+    "to complete",
+    "complete",
+    "completes"
+   ],
+   "answer": 1,
+   "cue": "are required",
+   "explain": {
+    "correct": "Cấu trúc “be required to do” nghĩa là bắt buộc phải làm việc gì.",
+    "distractors": [
+     "“completing” là dạng V-ing, không đi với cấu trúc “be required”.",
+     "“complete” nguyên mẫu thiếu “to” sau cấu trúc bị động “are required”.",
+     "“completes” là động từ chia ngôi thứ ba, sai cấu trúc yêu cầu."
+    ]
+   }
+  },
+  {
+   "id": "T5-123",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "The recruiter is responsible ------- scheduling interviews with shortlisted candidates this week.",
+   "options": [
+    "of",
+    "with",
+    "for",
+    "about"
+   ],
+   "answer": 2,
+   "cue": "is responsible",
+   "explain": {
+    "correct": "Cụm cố định “be responsible for” nghĩa là chịu trách nhiệm về việc gì.",
+    "distractors": [
+     "“responsible of” không phải cụm giới từ đúng trong tiếng Anh chuẩn.",
+     "“responsible with” không diễn tả trách nhiệm phụ trách một công việc.",
+     "“responsible about” không phải cách kết hợp giới từ được chấp nhận."
+    ]
+   }
+  },
+  {
+   "id": "T5-124",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "The workshop will be postponed ------- enough employees register for the session.",
+   "options": [
+    "although",
+    "because",
+    "despite",
+    "unless"
+   ],
+   "answer": 3,
+   "cue": "will be postponed",
+   "explain": {
+    "correct": "“unless” nghĩa là trừ khi, hợp logic hoãn nếu không đủ người đăng ký.",
+    "distractors": [
+     "“although” tạo quan hệ tương phản, trái logic đủ người thì không hoãn.",
+     "“because” chỉ nguyên nhân, nhưng đủ người đăng ký không gây hoãn.",
+     "“despite” đi với danh từ hoặc V-ing, không đi với mệnh đề đầy đủ."
+    ]
+   }
+  },
+  {
+   "id": "T5-125",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Each candidate must bring ------- identification card to the interview appointment tomorrow.",
+   "options": [
+    "their",
+    "they",
+    "them",
+    "themselves"
+   ],
+   "answer": 0,
+   "cue": "Each candidate",
+   "explain": {
+    "correct": "Trước danh từ “identification card” cần tính từ sở hữu “their” của ứng viên.",
+    "distractors": [
+     "“they” là đại từ chủ ngữ, không đứng trước danh từ để sở hữu.",
+     "“them” là đại từ tân ngữ, không bổ nghĩa sở hữu cho danh từ.",
+     "“themselves” là đại từ phản thân, không dùng trước danh từ như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-126",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The company plans to ------- twenty additional technicians during the spring hiring period.",
+   "options": [
+    "resign",
+    "hire",
+    "retire",
+    "graduate"
+   ],
+   "answer": 1,
+   "cue": "twenty additional technicians",
+   "explain": {
+    "correct": "“hire” nghĩa là tuyển dụng, hợp với việc bổ sung thêm hai mươi kỹ thuật viên.",
+    "distractors": [
+     "“resign” nghĩa là từ chức, là nội động từ không nhận tân ngữ người.",
+     "“retire” nghĩa là nghỉ hưu, không dùng với tân ngữ chỉ người được tuyển.",
+     "“graduate” nghĩa là tốt nghiệp, không diễn tả hành động tuyển nhân viên."
+    ]
+   }
+  },
+  {
+   "id": "T5-127",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Please ------- attention to the instructions during the orientation session this morning.",
+   "options": [
+    "make",
+    "do",
+    "pay",
+    "take"
+   ],
+   "answer": 2,
+   "cue": "attention to the instructions",
+   "explain": {
+    "correct": "Cụm cố định “pay attention to” nghĩa là chú ý đến điều gì.",
+    "distractors": [
+     "“make attention” không phải cụm động từ cố định trong tiếng Anh.",
+     "“do attention” sai kết hợp từ, không diễn tả sự chú ý.",
+     "“take attention” không phải cụm chuẩn đi với “to the instructions”."
+    ]
+   }
+  },
+  {
+   "id": "T5-128",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "The revised training program is ------- effective than the previous version for beginners.",
+   "options": [
+    "most",
+    "very",
+    "as",
+    "more"
+   ],
+   "answer": 3,
+   "cue": "than the previous version",
+   "explain": {
+    "correct": "So sánh hơn với tính từ dài dùng “more effective than” để đối chiếu hai chương trình.",
+    "distractors": [
+     "“most effective” là so sánh nhất, không đi với “than” phía sau.",
+     "“very effective than” sai vì “very” không tạo cấu trúc so sánh hơn.",
+     "“as effective” cần “as” thứ hai, không đi với “than” ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-129",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The mentor ------- guided the new interns received an award yesterday afternoon.",
+   "options": [
+    "who",
+    "whom",
+    "which",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "The mentor",
+   "explain": {
+    "correct": "Đại từ quan hệ “who” làm chủ ngữ cho “guided” và chỉ người cố vấn.",
+    "distractors": [
+     "“whom” làm tân ngữ, không thể làm chủ ngữ của động từ “guided”.",
+     "“which” chỉ vật, không dùng cho người cố vấn trong câu này.",
+     "“whose” chỉ sở hữu, cần danh từ theo sau chứ không đứng một mình."
+    ]
+   }
+  },
+  {
+   "id": "T5-130",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "Only ------- applicants met all the requirements for the senior supervisor position.",
+   "options": [
+    "a little",
+    "a few",
+    "much",
+    "little"
+   ],
+   "answer": 1,
+   "cue": "applicants met all",
+   "explain": {
+    "correct": "“a few” dùng với danh từ đếm được số nhiều “applicants”, nghĩa một vài người.",
+    "distractors": [
+     "“a little” dùng với danh từ không đếm được, không hợp với “applicants”.",
+     "“much” dùng với danh từ không đếm được, sai với ứng viên đếm được.",
+     "“little” dùng cho lượng không đếm được, không đứng trước “applicants”."
+    ]
+   }
+  },
+  {
+   "id": "T5-131",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "Emma handled the difficult interview questions very ------- during the final round.",
+   "options": [
+    "professional",
+    "profession",
+    "professionally",
+    "professionalism"
+   ],
+   "answer": 2,
+   "cue": "questions very",
+   "explain": {
+    "correct": "Sau “very” và bổ nghĩa cho động từ “handled” cần trạng từ “professionally”.",
+    "distractors": [
+     "“professional” là tính từ, không bổ nghĩa cho động từ “handled”.",
+     "“profession” là danh từ chỉ nghề nghiệp, sai từ loại ở đây.",
+     "“professionalism” là danh từ trừu tượng, không làm trạng từ bổ nghĩa."
+    ]
+   }
+  },
+  {
+   "id": "T5-132",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "The hiring manager suggested ------- the interview process to reduce waiting time.",
+   "options": [
+    "to shorten",
+    "shorten",
+    "shortened",
+    "shortening"
+   ],
+   "answer": 3,
+   "cue": "suggested",
+   "explain": {
+    "correct": "Sau “suggest” dùng V-ing “shortening” để đề xuất rút ngắn quy trình phỏng vấn.",
+    "distractors": [
+     "“suggest to shorten” không phải cấu trúc chuẩn của động từ “suggest”.",
+     "“shorten” nguyên mẫu không đứng trực tiếp sau “suggested” trong cấu trúc này.",
+     "“shortened” là quá khứ, không làm tân ngữ dạng V-ing sau “suggested”."
+    ]
+   }
+  },
+  {
+   "id": "T5-133",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "All trainees must comply ------- the updated workplace safety regulations at all times.",
+   "options": [
+    "with",
+    "to",
+    "for",
+    "about"
+   ],
+   "answer": 0,
+   "cue": "must comply",
+   "explain": {
+    "correct": "Cụm “comply with” nghĩa là tuân thủ quy định an toàn nơi làm việc.",
+    "distractors": [
+     "“comply to” không phải giới từ đi kèm đúng của động từ “comply”.",
+     "“comply for” không diễn tả việc tuân thủ một quy định cụ thể.",
+     "“comply about” sai kết hợp giới từ trong tiếng Anh chuẩn."
+    ]
+   }
+  },
+  {
+   "id": "T5-134",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "Carlos accepted the position ------- the salary was lower than he expected.",
+   "options": [
+    "because",
+    "although",
+    "unless",
+    "so that"
+   ],
+   "answer": 1,
+   "cue": "accepted the position",
+   "explain": {
+    "correct": "“although” tạo tương phản: vẫn nhận việc dù mức lương thấp hơn kỳ vọng.",
+    "distractors": [
+     "“because” chỉ nguyên nhân, nhưng lương thấp không phải lý do nhận việc.",
+     "“unless” nghĩa trừ khi, làm câu trái logic chấp nhận vị trí.",
+     "“so that” chỉ mục đích, không hợp với mệnh đề lương thấp phía sau."
+    ]
+   }
+  },
+  {
+   "id": "T5-135",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The supervisor praised Ama for ------- excellent presentation during staff training yesterday.",
+   "options": [
+    "she",
+    "hers",
+    "her",
+    "herself"
+   ],
+   "answer": 2,
+   "cue": "praised Ama for",
+   "explain": {
+    "correct": "Trước cụm danh từ “excellent presentation” cần tính từ sở hữu “her” của Ama.",
+    "distractors": [
+     "“she” là đại từ chủ ngữ, không đứng trước danh từ để chỉ sở hữu.",
+     "“hers” là đại từ sở hữu đứng độc lập, không đi trước danh từ.",
+     "“herself” là đại từ phản thân, không bổ nghĩa sở hữu cho “presentation”."
+    ]
+   }
+  },
+  {
+   "id": "T5-136",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Human resources will ------- all applications before inviting candidates for interviews next week.",
+   "options": [
+    "attend",
+    "arrive",
+    "belong",
+    "evaluate"
+   ],
+   "answer": 3,
+   "cue": "all applications before",
+   "explain": {
+    "correct": "“evaluate” nghĩa là đánh giá hồ sơ trước khi mời ứng viên phỏng vấn.",
+    "distractors": [
+     "“attend” nghĩa là tham dự, không dùng với tân ngữ “applications” như vậy.",
+     "“arrive” là nội động từ đến nơi, không nhận tân ngữ hồ sơ.",
+     "“belong” nghĩa là thuộc về, cần giới từ và không hợp nghĩa đánh giá."
+    ]
+   }
+  },
+  {
+   "id": "T5-137",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "New staff members should ------- an effort to arrive early for training.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "pay"
+   ],
+   "answer": 0,
+   "cue": "an effort to arrive",
+   "explain": {
+    "correct": "Cụm cố định “make an effort” nghĩa là cố gắng làm điều gì đó.",
+    "distractors": [
+     "“do an effort” sai kết hợp động từ với danh từ “effort”.",
+     "“take an effort” không phải cụm chuẩn diễn tả sự cố gắng.",
+     "“pay an effort” không dùng trong tiếng Anh, dù “pay attention” thì đúng."
+    ]
+   }
+  },
+  {
+   "id": "T5-138",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "Of the three training centers, the downtown facility is the -------.",
+   "options": [
+    "larger",
+    "largest",
+    "large",
+    "more large"
+   ],
+   "answer": 1,
+   "cue": "Of the three",
+   "explain": {
+    "correct": "So sánh nhất trong ba trung tâm dùng “the largest” để chỉ cơ sở lớn nhất.",
+    "distractors": [
+     "“larger” là so sánh hơn giữa hai đối tượng, không hợp với ba trung tâm.",
+     "“large” là tính từ thường, thiếu dạng so sánh nhất sau “the”.",
+     "“more large” sai vì tính từ ngắn “large” thêm đuôi “-est”."
+    ]
+   }
+  },
+  {
+   "id": "T5-139",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The position ------- Emma applied for requires strong communication skills and patience.",
+   "options": [
+    "who",
+    "whom",
+    "that",
+    "whose"
+   ],
+   "answer": 2,
+   "cue": "applied for",
+   "explain": {
+    "correct": "Đại từ quan hệ “that” thay cho vật “position” và làm tân ngữ của “for”.",
+    "distractors": [
+     "“who” chỉ người, không thay cho vị trí công việc là vật.",
+     "“whom” chỉ người làm tân ngữ, không dùng cho “position”.",
+     "“whose” chỉ sở hữu, không phù hợp cấu trúc “applied for” ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-140",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "There is ------- time left to complete the mandatory compliance course today.",
+   "options": [
+    "few",
+    "many",
+    "several",
+    "little"
+   ],
+   "answer": 3,
+   "cue": "time left",
+   "explain": {
+    "correct": "“little” dùng với danh từ không đếm được “time”, nghĩa còn rất ít thời gian.",
+    "distractors": [
+     "“few” dùng với danh từ đếm được số nhiều, không hợp với “time”.",
+     "“many” cần danh từ đếm được số nhiều, sai với “time” không đếm được.",
+     "“several” chỉ một vài đơn vị đếm được, không đứng trước “time”."
+    ]
+   }
+  },
+  {
+   "id": "T5-141",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The ------- of new employees increased after the company expanded its benefits.",
+   "options": [
+    "number",
+    "numerous",
+    "numerously",
+    "numerate"
+   ],
+   "answer": 0,
+   "cue": "of new employees",
+   "explain": {
+    "correct": "Sau “The” và trước “of” cần danh từ “number” chỉ số lượng nhân viên.",
+    "distractors": [
+     "“numerous” là tính từ, không làm chủ ngữ danh từ trước “of”.",
+     "“numerously” là trạng từ, sai từ loại trong vị trí chủ ngữ này.",
+     "“numerate” là động từ liệt kê, không đứng sau mạo từ “The”."
+    ]
+   }
+  },
+  {
+   "id": "T5-142",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "All application forms must be ------- before the interview begins tomorrow morning.",
+   "options": [
+    "submit",
+    "submitted",
+    "submitting",
+    "submits"
+   ],
+   "answer": 1,
+   "cue": "must be",
+   "explain": {
+    "correct": "Cấu trúc bị động “must be submitted” nghĩa là mẫu đơn phải được nộp.",
+    "distractors": [
+     "“submit” nguyên mẫu không đi sau “be” trong câu bị động này.",
+     "“submitting” là dạng chủ động tiếp diễn, không hợp chủ ngữ là mẫu đơn.",
+     "“submits” là động từ chia ngôi thứ ba, sai sau “must be”."
+    ]
+   }
+  },
+  {
+   "id": "T5-143",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "Emma is interested ------- joining the leadership development program next quarter.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "for"
+   ],
+   "answer": 2,
+   "cue": "is interested",
+   "explain": {
+    "correct": "Cụm cố định “be interested in” nghĩa là quan tâm, muốn tham gia việc gì.",
+    "distractors": [
+     "“interested on” không phải giới từ đi kèm đúng của “interested”.",
+     "“interested at” không diễn tả sự quan tâm đến một chương trình.",
+     "“interested for” sai kết hợp, không dùng với V-ing phía sau."
+    ]
+   }
+  },
+  {
+   "id": "T5-144",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "Please notify your supervisor ------- you are unable to attend the training.",
+   "options": [
+    "despite",
+    "whereas",
+    "unless",
+    "if"
+   ],
+   "answer": 3,
+   "cue": "notify your supervisor",
+   "explain": {
+    "correct": "“if” giới thiệu điều kiện: hãy báo cấp trên nếu bạn không thể dự đào tạo.",
+    "distractors": [
+     "“despite” đi với danh từ hoặc V-ing, không đi với mệnh đề đầy đủ.",
+     "“whereas” chỉ tương phản, không hợp yêu cầu thông báo theo điều kiện.",
+     "“unless” nghĩa trừ khi, đảo ngược điều kiện cần thông báo cấp trên."
+    ]
+   }
+  },
+  {
+   "id": "T5-145",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The new employees introduced ------- to their colleagues during orientation this morning.",
+   "options": [
+    "themselves",
+    "them",
+    "their",
+    "they"
+   ],
+   "answer": 0,
+   "cue": "introduced",
+   "explain": {
+    "correct": "Chủ ngữ số nhiều tự giới thiệu mình nên dùng đại từ phản thân “themselves”.",
+    "distractors": [
+     "“them” chỉ người khác, không phản chiếu lại chủ ngữ nhân viên mới.",
+     "“their” là tính từ sở hữu, cần danh từ theo sau mới đúng.",
+     "“they” là đại từ chủ ngữ, không làm tân ngữ sau “introduced”."
+    ]
+   }
+  },
+  {
+   "id": "T5-146",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The manager decided to ------- the deadline for submitting performance reviews.",
+   "options": [
+    "expand",
+    "extend",
+    "increase",
+    "raise"
+   ],
+   "answer": 1,
+   "cue": "the deadline for submitting",
+   "explain": {
+    "correct": "“extend the deadline” nghĩa là gia hạn thời hạn nộp bản đánh giá hiệu suất.",
+    "distractors": [
+     "“expand the deadline” không phải cách nói chuẩn về việc gia hạn.",
+     "“increase the deadline” nghe không tự nhiên, không chỉ việc dời hạn.",
+     "“raise the deadline” sai kết hợp từ khi nói về thời hạn nộp."
+    ]
+   }
+  },
+  {
+   "id": "T5-147",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Applicants are expected to ------- a good impression during the job interview.",
+   "options": [
+    "do",
+    "take",
+    "make",
+    "pay"
+   ],
+   "answer": 2,
+   "cue": "a good impression",
+   "explain": {
+    "correct": "Cụm cố định “make a good impression” nghĩa là tạo ấn tượng tốt.",
+    "distractors": [
+     "“do a good impression” sai động từ kết hợp với danh từ “impression”.",
+     "“take a good impression” không phải cụm chuẩn trong tiếng Anh.",
+     "“pay a good impression” không dùng, dù “pay attention” là cụm đúng."
+    ]
+   }
+  },
+  {
+   "id": "T5-148",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "James has ------- experience in recruitment than any other team member.",
+   "options": [
+    "most",
+    "many",
+    "much",
+    "more"
+   ],
+   "answer": 3,
+   "cue": "than any other",
+   "explain": {
+    "correct": "So sánh hơn với danh từ không đếm được “experience” dùng “more ... than”.",
+    "distractors": [
+     "“most experience” là so sánh nhất, không đi với “than” phía sau.",
+     "“many experience” sai vì “experience” ở nghĩa này không đếm được.",
+     "“much experience than” thiếu dạng so sánh hơn “more” trước “than”."
+    ]
+   }
+  },
+  {
+   "id": "T5-149",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The trainer ------- workshop received excellent feedback will lead another session.",
+   "options": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "answer": 0,
+   "cue": "workshop received excellent feedback",
+   "explain": {
+    "correct": "“whose” chỉ sở hữu: buổi hội thảo của huấn luyện viên nhận phản hồi tốt.",
+    "distractors": [
+     "“who” làm chủ ngữ chỉ người, nhưng phía sau là danh từ “workshop”.",
+     "“whom” làm tân ngữ chỉ người, không đứng trước danh từ sở hữu.",
+     "“which” chỉ vật, không diễn tả quan hệ sở hữu với huấn luyện viên."
+    ]
+   }
+  },
+  {
+   "id": "T5-150",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "------- employee must complete the annual ethics training by December.",
+   "options": [
+    "All",
+    "Every",
+    "Many",
+    "Several"
+   ],
+   "answer": 1,
+   "cue": "employee must complete",
+   "explain": {
+    "correct": "“Every” đi với danh từ số ít “employee”, nghĩa mỗi nhân viên đều phải hoàn thành.",
+    "distractors": [
+     "“All employee” sai vì “all” cần danh từ số nhiều hoặc không đếm được.",
+     "“Many employee” sai số, “many” phải đi với danh từ số nhiều.",
+     "“Several employee” sai số, “several” cần danh từ đếm được số nhiều."
+    ]
+   }
+  }
+ ]
+}

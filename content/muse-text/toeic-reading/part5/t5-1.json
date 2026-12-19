@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-001",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The manager gave a ------- explanation of the new filing system.",
+   "options": [
+    "clear",
+    "clearly",
+    "clarity",
+    "clears"
+   ],
+   "answer": 0,
+   "cue": "explanation of the new filing system",
+   "explain": {
+    "correct": "Trước danh từ “explanation” cần tính từ, nên “clear” (rõ ràng) là đáp án đúng.",
+    "distractors": [
+     "“clearly” là trạng từ, không đứng trước danh từ để bổ nghĩa như vậy.",
+     "“clarity” là danh từ, không thể bổ nghĩa trực tiếp cho “explanation”.",
+     "“clears” là động từ chia ngôi thứ ba, sai vị trí trước danh từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-002",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "Emma ------- the meeting notes to everyone yesterday afternoon.",
+   "options": [
+    "sends",
+    "sent",
+    "send",
+    "sending"
+   ],
+   "answer": 1,
+   "cue": "yesterday afternoon",
+   "explain": {
+    "correct": "“yesterday afternoon” chỉ thời gian quá khứ, nên dùng “sent”, quá khứ của “send”.",
+    "distractors": [
+     "“sends” là hiện tại đơn, mâu thuẫn với mốc “yesterday afternoon”.",
+     "“send” là dạng nguyên mẫu, không hợp với chủ ngữ và thời gian quá khứ.",
+     "“sending” là dạng V-ing, không tự làm động từ chính trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-003",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "Please send the signed form ------- Emma in the human resources office.",
+   "options": [
+    "under",
+    "with",
+    "to",
+    "from"
+   ],
+   "answer": 2,
+   "cue": "send the signed form",
+   "explain": {
+    "correct": "Cụm “send something to someone” nghĩa là gửi cái gì cho ai, nên dùng “to”.",
+    "distractors": [
+     "“under Emma” vô nghĩa, không diễn tả người nhận biểu mẫu.",
+     "“with Emma” nghĩa là cùng Emma, không diễn tả người nhận biểu mẫu.",
+     "“from Emma” chỉ nguồn gửi đi, ngược với ý cần gửi tới Emma."
+    ]
+   }
+  },
+  {
+   "id": "T5-004",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "The report is ready, ------- the slides still need a few changes.",
+   "options": [
+    "because",
+    "if",
+    "unless",
+    "but"
+   ],
+   "answer": 3,
+   "cue": "still need a few changes",
+   "explain": {
+    "correct": "Hai vế tương phản: báo cáo xong nhưng slide còn cần sửa, nên dùng “but”.",
+    "distractors": [
+     "“because” chỉ nguyên nhân, không hợp quan hệ tương phản giữa hai vế.",
+     "“if” mở mệnh đề điều kiện, khiến câu thiếu vế chính hoàn chỉnh.",
+     "“unless” nghĩa là trừ khi, không diễn tả sự tương phản cần thiết."
+    ]
+   }
+  },
+  {
+   "id": "T5-005",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "The new assistant introduced ------- to the team on her first day.",
+   "options": [
+    "herself",
+    "himself",
+    "themselves",
+    "itself"
+   ],
+   "answer": 0,
+   "cue": "her first day",
+   "explain": {
+    "correct": "Trợ lý là nữ (“her”) và tự giới thiệu mình, nên dùng “herself”.",
+    "distractors": [
+     "“himself” dùng cho nam, trái với “her” trong câu.",
+     "“themselves” dùng cho chủ ngữ số nhiều, không hợp với một trợ lý.",
+     "“itself” dùng cho vật hoặc con vật, không dùng cho người trợ lý."
+    ]
+   }
+  },
+  {
+   "id": "T5-006",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "Please ------- the old files in the cabinet by the window.",
+   "options": [
+    "borrow",
+    "store",
+    "spend",
+    "lend"
+   ],
+   "answer": 1,
+   "cue": "in the cabinet",
+   "explain": {
+    "correct": "“store files in the cabinet” nghĩa là cất hồ sơ vào tủ, hợp ngữ cảnh nhất.",
+    "distractors": [
+     "“borrow” là mượn, không đi với việc cất hồ sơ vào tủ.",
+     "“spend” dùng cho thời gian hoặc tiền, không dùng với hồ sơ trong tủ.",
+     "“lend” là cho mượn, không diễn tả hành động cất hồ sơ vào tủ."
+    ]
+   }
+  },
+  {
+   "id": "T5-007",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Only managers ------- access to the salary records in this system.",
+   "options": [
+    "make",
+    "do",
+    "have",
+    "take"
+   ],
+   "answer": 2,
+   "cue": "access to the salary records",
+   "explain": {
+    "correct": "Cụm cố định “have access to” nghĩa là có quyền truy cập, nên dùng “have”.",
+    "distractors": [
+     "“make access” không phải cụm cố định diễn tả quyền truy cập.",
+     "“do access” sai kết hợp động từ với danh từ “access”.",
+     "“take access” không dùng để nói có quyền xem hồ sơ lương."
+    ]
+   }
+  },
+  {
+   "id": "T5-008",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "This office is ------- than the one we used last year.",
+   "options": [
+    "largest",
+    "large",
+    "more large",
+    "larger"
+   ],
+   "answer": 3,
+   "cue": "than the one",
+   "explain": {
+    "correct": "Có “than” nên cần so sánh hơn của tính từ ngắn: “larger”.",
+    "distractors": [
+     "“largest” là so sánh nhất, cần “the” và không đi với “than”.",
+     "“large” là dạng nguyên, không diễn tả so sánh với “than”.",
+     "“more large” sai vì tính từ ngắn dùng đuôi “-er”, không dùng “more”."
+    ]
+   }
+  },
+  {
+   "id": "T5-009",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The employee ------- organized the workshop received a thank-you note.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": 0,
+   "cue": "organized the workshop",
+   "explain": {
+    "correct": "Mệnh đề quan hệ cần chủ ngữ chỉ người làm hành động “organized”, nên dùng “who”.",
+    "distractors": [
+     "“which” dùng cho vật, không thay cho “the employee” ở vị trí chủ ngữ.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp ở đây.",
+     "“whom” là tân ngữ, không làm chủ ngữ của “organized”."
+    ]
+   }
+  },
+  {
+   "id": "T5-010",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "There are ------- chairs in the meeting room for twenty people.",
+   "options": [
+    "much",
+    "enough",
+    "little",
+    "any"
+   ],
+   "answer": 1,
+   "cue": "for twenty people",
+   "explain": {
+    "correct": "“enough chairs for twenty people” nghĩa là đủ ghế cho hai mươi người.",
+    "distractors": [
+     "“much” dùng với danh từ không đếm được, không dùng với “chairs”.",
+     "“little” dùng với danh từ không đếm được, sai với “chairs” số nhiều.",
+     "“any” không dùng trong câu khẳng định này để chỉ số lượng đủ."
+    ]
+   }
+  },
+  {
+   "id": "T5-011",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The director spoke ------- about the changes to the work schedule.",
+   "options": [
+    "brief",
+    "briefness",
+    "briefly",
+    "briefs"
+   ],
+   "answer": 2,
+   "cue": "spoke",
+   "explain": {
+    "correct": "Sau động từ “spoke” cần trạng từ bổ nghĩa, nên dùng “briefly” (ngắn gọn).",
+    "distractors": [
+     "“brief” là tính từ, không bổ nghĩa trực tiếp cho động từ “spoke”.",
+     "“briefness” là danh từ, không đứng sau “spoke” trong cấu trúc này.",
+     "“briefs” là động từ hoặc danh từ số nhiều, sai chức năng trong câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-012",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "The documents must ------- by Friday afternoon at the latest.",
+   "options": [
+    "sign",
+    "signing",
+    "signs",
+    "be signed"
+   ],
+   "answer": 3,
+   "cue": "must",
+   "explain": {
+    "correct": "Tài liệu được ký nên cần bị động sau “must”: “must be signed”.",
+    "distractors": [
+     "“sign” là chủ động, khiến tài liệu tự ký, sai nghĩa.",
+     "“signing” là dạng V-ing, không đi sau “must” trong cấu trúc này.",
+     "“signs” là động từ chia ngôi thứ ba, không hợp sau “must”."
+    ]
+   }
+  },
+  {
+   "id": "T5-013",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "Emma has worked in this department ------- three years.",
+   "options": [
+    "for",
+    "since",
+    "from",
+    "during"
+   ],
+   "answer": 0,
+   "cue": "three years",
+   "explain": {
+    "correct": "Khoảng thời gian “three years” đi với “for” trong thì hiện tại hoàn thành.",
+    "distractors": [
+     "“since” cần mốc thời gian cụ thể, không đi với khoảng “three years”.",
+     "“from three years” không diễn tả độ dài thời gian đã làm việc.",
+     "“during three years” sai vì “during” cần một sự kiện hoặc giai đoạn xác định."
+    ]
+   }
+  },
+  {
+   "id": "T5-014",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "------- Carlos nor James attended the morning briefing today.",
+   "options": [
+    "Either",
+    "Neither",
+    "Both",
+    "Not only"
+   ],
+   "answer": 1,
+   "cue": "nor James",
+   "explain": {
+    "correct": "Cấu trúc cố định “Neither ... nor ...” nghĩa là cả hai đều không.",
+    "distractors": [
+     "“Either” đi với “or”, không đi với “nor” trong câu này.",
+     "“Both” đi với “and”, không kết hợp với “nor”.",
+     "“Not only” đi với “but also”, không đi với “nor”."
+    ]
+   }
+  },
+  {
+   "id": "T5-015",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "James prepared the presentation by ------- without any help.",
+   "options": [
+    "herself",
+    "themselves",
+    "himself",
+    "itself"
+   ],
+   "answer": 2,
+   "cue": "James prepared",
+   "explain": {
+    "correct": "James là nam và tự làm một mình, nên “by himself” là đáp án đúng.",
+    "distractors": [
+     "“herself” dùng cho nữ, trái với chủ ngữ James là nam.",
+     "“themselves” dùng cho số nhiều, không hợp với một mình James.",
+     "“itself” dùng cho vật, không dùng cho James."
+    ]
+   }
+  },
+  {
+   "id": "T5-016",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "The manager asked us to ------- the meeting until next week.",
+   "options": [
+    "cancel",
+    "attend",
+    "finish",
+    "postpone"
+   ],
+   "answer": 3,
+   "cue": "until next week",
+   "explain": {
+    "correct": "“postpone until next week” nghĩa là hoãn cuộc họp tới tuần sau, hợp với “until”.",
+    "distractors": [
+     "“cancel” là hủy hẳn, không đi với “until next week”.",
+     "“attend the meeting until next week” không diễn tả việc dời lịch họp.",
+     "“finish the meeting until next week” sai nghĩa và sai kết hợp với “until”."
+    ]
+   }
+  },
+  {
+   "id": "T5-017",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Please ------- sure the door is locked when you leave.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "get"
+   ],
+   "answer": 0,
+   "cue": "sure the door is locked",
+   "explain": {
+    "correct": "Cụm cố định “make sure” nghĩa là hãy chắc chắn, nên dùng “make”.",
+    "distractors": [
+     "“do sure” không phải cụm cố định trong tiếng Anh.",
+     "“take sure” sai kết hợp động từ với “sure”.",
+     "“get sure” không diễn tả yêu cầu kiểm tra cửa đã khóa."
+    ]
+   }
+  },
+  {
+   "id": "T5-018",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "Of all the offices, this one is the ------- to the station.",
+   "options": [
+    "closer",
+    "closest",
+    "close",
+    "more close"
+   ],
+   "answer": 1,
+   "cue": "Of all the offices",
+   "explain": {
+    "correct": "So sánh nhất trong số tất cả văn phòng cần “the closest”.",
+    "distractors": [
+     "“closer” là so sánh hơn, không hợp với “the” và “of all”.",
+     "“close” là dạng nguyên, không diễn tả mức gần nhất.",
+     "“more close” sai dạng so sánh của tính từ ngắn “close”."
+    ]
+   }
+  },
+  {
+   "id": "T5-019",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The report ------- Emma wrote last week is on your desk.",
+   "options": [
+    "who",
+    "whose",
+    "that",
+    "whom"
+   ],
+   "answer": 2,
+   "cue": "Emma wrote last week",
+   "explain": {
+    "correct": "“that” thay cho vật “the report” làm tân ngữ của “wrote”.",
+    "distractors": [
+     "“who” dùng cho người, không thay cho “the report”.",
+     "“whose” chỉ sở hữu, không làm tân ngữ của “wrote”.",
+     "“whom” dùng cho người làm tân ngữ, không dùng cho báo cáo."
+    ]
+   }
+  },
+  {
+   "id": "T5-020",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "How ------- time do we need to finish this presentation?",
+   "options": [
+    "many",
+    "few",
+    "several",
+    "much"
+   ],
+   "answer": 3,
+   "cue": "time",
+   "explain": {
+    "correct": "“time” là danh từ không đếm được nên hỏi “How much time”.",
+    "distractors": [
+     "“many” dùng với danh từ đếm được số nhiều, không dùng với “time”.",
+     "“few” dùng với danh từ đếm được, sai với “time”.",
+     "“several” dùng với danh từ đếm được số nhiều, không hợp với “time”."
+    ]
+   }
+  },
+  {
+   "id": "T5-021",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The new policy will ------- all employees starting next month.",
+   "options": [
+    "affect",
+    "effect",
+    "effective",
+    "effectively"
+   ],
+   "answer": 0,
+   "cue": "will",
+   "explain": {
+    "correct": "Sau “will” cần động từ; “affect” nghĩa là ảnh hưởng tới nhân viên.",
+    "distractors": [
+     "“effect” thường là danh từ “kết quả”, không nghĩa là ảnh hưởng tới người.",
+     "“effective” là tính từ, không đứng sau “will” làm động từ chính.",
+     "“effectively” là trạng từ, không thể làm động từ chính sau “will”."
+    ]
+   }
+  },
+  {
+   "id": "T5-022",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "While Emma was speaking, Carlos ------- notes on his laptop.",
+   "options": [
+    "takes",
+    "was taking",
+    "take",
+    "taken"
+   ],
+   "answer": 1,
+   "cue": "While Emma was speaking",
+   "explain": {
+    "correct": "Hành động đang diễn ra song song trong quá khứ nên dùng “was taking”.",
+    "distractors": [
+     "“takes” là hiện tại đơn, mâu thuẫn với “was speaking”.",
+     "“take” là dạng nguyên, không hợp với chủ ngữ Carlos và thời quá khứ.",
+     "“taken” là phân từ, cần trợ động từ đi kèm mới thành câu đúng."
+    ]
+   }
+  },
+  {
+   "id": "T5-023",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "Several employees are interested ------- the new language course.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "for"
+   ],
+   "answer": 2,
+   "cue": "interested",
+   "explain": {
+    "correct": "Cụm cố định “be interested in” nghĩa là quan tâm tới điều gì.",
+    "distractors": [
+     "“interested on” sai giới từ đi kèm cố định với “interested”.",
+     "“interested at” không dùng để chỉ đối tượng quan tâm là khóa học.",
+     "“interested for” không phải kết hợp đúng với tính từ “interested”."
+    ]
+   }
+  },
+  {
+   "id": "T5-024",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "The office will close early today ------- of the heavy snow.",
+   "options": [
+    "despite",
+    "instead",
+    "in spite",
+    "because"
+   ],
+   "answer": 3,
+   "cue": "of the heavy snow",
+   "explain": {
+    "correct": "“because of” chỉ nguyên nhân đóng cửa sớm là tuyết lớn.",
+    "distractors": [
+     "“despite of” sai cấu trúc; “despite” không đi với “of”.",
+     "“instead of the heavy snow” nghĩa là thay vì tuyết, vô lý trong câu.",
+     "“in spite of” chỉ sự nhượng bộ, trái logic đóng cửa vì tuyết."
+    ]
+   }
+  },
+  {
+   "id": "T5-025",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "This laptop is mine, and that one on the desk is -------.",
+   "options": [
+    "yours",
+    "your",
+    "you",
+    "yourself"
+   ],
+   "answer": 0,
+   "cue": "that one on the desk is",
+   "explain": {
+    "correct": "Sau “is” cần đại từ sở hữu “yours” nghĩa là của bạn.",
+    "distractors": [
+     "“your” là tính từ sở hữu, cần danh từ theo sau.",
+     "“you” là đại từ nhân xưng, không diễn tả sở hữu ở vị trí này.",
+     "“yourself” là đại từ phản thân, không dùng để chỉ chiếc laptop của bạn."
+    ]
+   }
+  },
+  {
+   "id": "T5-026",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "The attendance sheet is blank, so please ------- your name at the top.",
+   "options": [
+    "read",
+    "write",
+    "listen",
+    "speak"
+   ],
+   "answer": 1,
+   "cue": "sheet is blank",
+   "explain": {
+    "correct": "Tờ điểm danh còn trống nên cần “write your name” ở phía trên.",
+    "distractors": [
+     "“read your name” không hợp vì tờ giấy đang trống, chưa có tên.",
+     "“listen your name” sai kết hợp và không diễn tả việc điền tên.",
+     "“speak your name at the top” không hợp với việc ghi lên tờ giấy."
+    ]
+   }
+  },
+  {
+   "id": "T5-027",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "We had to ------- a decision quickly during the emergency meeting.",
+   "options": [
+    "do",
+    "give",
+    "make",
+    "have"
+   ],
+   "answer": 2,
+   "cue": "a decision quickly",
+   "explain": {
+    "correct": "Cụm cố định “make a decision” nghĩa là đưa ra quyết định.",
+    "distractors": [
+     "“do a decision” sai kết hợp động từ với “decision”.",
+     "“give a decision” không phải cụm chuẩn để nói tự quyết định.",
+     "“have a decision” không diễn tả hành động đưa ra quyết định."
+    ]
+   }
+  },
+  {
+   "id": "T5-028",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "The new printer is much ------- than the old one upstairs.",
+   "options": [
+    "fastest",
+    "fast",
+    "more fast",
+    "faster"
+   ],
+   "answer": 3,
+   "cue": "than the old one",
+   "explain": {
+    "correct": "Có “than” và “much” nhấn mạnh so sánh hơn: “much faster”.",
+    "distractors": [
+     "“fastest” là so sánh nhất, không đi với “than”.",
+     "“fast” là dạng nguyên, không diễn tả so sánh hơn.",
+     "“more fast” sai vì tính từ ngắn dùng “faster”."
+    ]
+   }
+  },
+  {
+   "id": "T5-029",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The manager ------- office is next to mine is on vacation.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "whom"
+   ],
+   "answer": 0,
+   "cue": "office is next to mine",
+   "explain": {
+    "correct": "“whose office” chỉ văn phòng của người quản lý, diễn tả sở hữu.",
+    "distractors": [
+     "“who office” sai vì “who” không chỉ sở hữu trước danh từ.",
+     "“which office” không chỉ sở hữu của người quản lý.",
+     "“whom office” sai vì “whom” là tân ngữ, không đứng trước danh từ sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-030",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "Only a ------- employees attended the optional workshop yesterday.",
+   "options": [
+    "little",
+    "few",
+    "much",
+    "amount"
+   ],
+   "answer": 1,
+   "cue": "employees attended",
+   "explain": {
+    "correct": "“a few employees” nghĩa là một vài nhân viên, dùng với danh từ đếm được.",
+    "distractors": [
+     "“a little” dùng với danh từ không đếm được, sai với “employees”.",
+     "“a much employees” sai cấu trúc và sai loại danh từ.",
+     "“a amount employees” sai ngữ pháp; “amount” không đi trực tiếp như vậy."
+    ]
+   }
+  }
+ ]
+}

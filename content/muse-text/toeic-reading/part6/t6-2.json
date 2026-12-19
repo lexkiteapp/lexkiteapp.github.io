@@ -1,0 +1,894 @@
+{
+ "texts": [
+  {
+   "id": "T6-011",
+   "level": "B2",
+   "kind": "announcement",
+   "title": "Product Launch Postponed",
+   "text": "We regret to announce that the launch of our new desk lamp has been -----(1)----- until next month. During final testing, engineers found a fault in the switch that could -----(2)----- the lamp to overheat. The problem affects only a small number of sample units, but safety must come before speed.\n\n-----(3)-----. Customers who placed early orders will receive a full refund or may keep their orders at the original price. Our sales team will contact each customer directly this week to explain the available choices clearly.\n\nA revised launch date will be announced -----(4)----- the replacement switch passes every safety test. We apologize for this delay and appreciate your patience while we complete the necessary repairs.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "canceled",
+      "postponed",
+      "completed",
+      "delivered"
+     ],
+     "answer": 1,
+     "cue": "until next month",
+     "explain": {
+      "correct": "\"postponed until next month\" nghĩa là hoãn tới tháng sau, hợp với việc ra mắt bị chậm.",
+      "distractors": [
+       "\"canceled until\" không tự nhiên vì hủy hẳn không đi với mốc hoãn tới tháng sau.",
+       "\"completed until next month\" sai nghĩa vì hoàn thành không kéo dài tới một mốc tương lai.",
+       "\"delivered until\" sai vì giao hàng không diễn tả việc hoãn lịch ra mắt sản phẩm."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "repair",
+      "inspect",
+      "replace",
+      "cause"
+     ],
+     "answer": 3,
+     "cue": "the lamp to overheat",
+     "explain": {
+      "correct": "\"cause the lamp to overheat\" nghĩa là khiến đèn quá nóng, đúng cấu trúc cause something to do.",
+      "distractors": [
+       "\"repair the lamp to overheat\" vô lý vì sửa đèn không nhằm làm đèn quá nóng.",
+       "\"inspect the lamp to overheat\" sai vì kiểm tra không gây ra hiện tượng quá nóng.",
+       "\"replace the lamp to overheat\" sai cấu trúc và nghĩa, thay đèn không gây quá nóng."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "sentence",
+     "options": [
+      "We will not sell the lamp until the fault has been fixed.",
+      "The new lamp is already available in all our stores.",
+      "Our offices will close early for the spring holiday.",
+      "Several lamps were displayed at last year's trade fair."
+     ],
+     "answer": 0,
+     "cue": "Customers who placed early orders will receive a full refund",
+     "explain": {
+      "correct": "Câu sau nói khách được hoàn tiền, nên câu điền phải nói đèn chưa bán vì lỗi chưa sửa.",
+      "distractors": [
+       "Đèn đã bán ở mọi cửa hàng mâu thuẫn với việc hoãn ra mắt và hoàn tiền.",
+       "Giờ đóng cửa ngày lễ không liên quan tới lỗi đèn hay việc hoàn tiền.",
+       "Việc trưng bày năm ngoái không giải thích được chính sách hoàn tiền cho khách đặt trước."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "although",
+      "unless",
+      "once",
+      "despite"
+     ],
+     "answer": 2,
+     "cue": "passes every safety test",
+     "explain": {
+      "correct": "\"once\" nghĩa là một khi, ngày ra mắt công bố sau khi công tắc mới qua kiểm tra.",
+      "distractors": [
+       "\"although\" tạo nhượng bộ, khiến việc công bố ngày nghe vô lý dù kiểm tra đã đạt.",
+       "\"unless\" đảo ngược điều kiện, thành chỉ công bố khi công tắc không qua kiểm tra.",
+       "\"despite\" cần danh từ hoặc V-ing, không đứng trước mệnh đề đầy đủ như ở đây."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-012",
+   "level": "B2",
+   "kind": "memo",
+   "title": "Warehouse Safety Reminder",
+   "text": "To: Warehouse team\nFrom: James, Safety Office\nSubject: Safety reminder\n\n-----(1)-----. For this reason, all staff must wear protective gloves and safety shoes whenever they handle heavy boxes. Keep all walkways clear so that everyone can move safely between the loading area and storage rooms.\n\nForklift drivers should sound the horn -----(2)----- they turn at the end of each aisle. Boxes must not be stacked higher than the red line painted -----(3)----- the storage shelves. Never climb on shelves to reach an item; use a ladder or ask a coworker for help.\n\nPlease report any damaged equipment to your supervisor -----(4)----- so that repairs can be arranged quickly. Supervisors will inspect each area at the end of every shift and record any problems they find.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "sentence",
+     "options": [
+      "The cafeteria will serve lunch thirty minutes earlier tomorrow.",
+      "New parking permits can be collected from the front desk.",
+      "Two workers were injured last week while moving heavy equipment.",
+      "The warehouse will hire three drivers next spring."
+     ],
+     "answer": 2,
+     "cue": "For this reason, all staff must wear protective gloves",
+     "explain": {
+      "correct": "\"For this reason\" ở câu sau cần lý do trước đó, chính là hai nhân viên bị thương.",
+      "distractors": [
+       "Giờ ăn trưa sớm không giải thích vì sao phải đeo găng tay và giày bảo hộ.",
+       "Giấy phép đỗ xe không liên quan tới yêu cầu trang bị bảo hộ khi khuân hộp.",
+       "Việc tuyển tài xế không phải lý do bắt buộc đeo đồ bảo hộ lao động."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "before",
+      "during",
+      "without",
+      "despite"
+     ],
+     "answer": 0,
+     "cue": "they turn at the end",
+     "explain": {
+      "correct": "\"before they turn\" nghĩa là trước khi rẽ, tài xế bấm còi cảnh báo người xung quanh.",
+      "distractors": [
+       "\"during\" đi với danh từ, không đứng trước mệnh đề \"they turn\" như trong câu này.",
+       "\"without they turn\" sai ngữ pháp vì without cần danh từ hoặc dạng V-ing phía sau.",
+       "\"despite they turn\" sai ngữ pháp vì despite không đi trực tiếp với mệnh đề đầy đủ."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "inside",
+      "below",
+      "behind",
+      "above"
+     ],
+     "answer": 3,
+     "cue": "stacked higher than the red line",
+     "explain": {
+      "correct": "Vạch đỏ sơn phía trên kệ đánh dấu chiều cao tối đa được phép xếp các thùng hàng.",
+      "distractors": [
+       "Vạch sơn bên trong kệ không thể làm mốc chiều cao tối đa cho việc xếp thùng.",
+       "Vạch dưới kệ thấp hơn cả kệ, không hợp làm giới hạn chiều cao xếp thùng hàng.",
+       "Vạch sau kệ bị che khuất, nhân viên không nhìn thấy để tuân theo giới hạn chiều cao."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "rarely",
+      "immediately",
+      "eventually",
+      "yesterday"
+     ],
+     "answer": 1,
+     "cue": "so that repairs can be arranged quickly",
+     "explain": {
+      "correct": "\"immediately\" nghĩa là ngay lập tức, hợp với mục đích để việc sửa chữa được sắp xếp nhanh.",
+      "distractors": [
+       "\"rarely\" nghĩa là hiếm khi, trái với yêu cầu báo hỏng để sửa chữa kịp thời.",
+       "\"eventually\" nghĩa là cuối cùng mới báo, mâu thuẫn với việc sửa chữa nhanh chóng phía sau.",
+       "\"yesterday\" chỉ quá khứ, không hợp với mệnh lệnh báo cáo trong hiện tại ở câu này."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-013",
+   "level": "B2",
+   "kind": "email",
+   "title": "Conference Registration Details",
+   "text": "Dear Emma,\n\nThank you for registering for our annual training conference, which will -----(1)----- place at the Riverside Hotel. Your registration fee includes lunch on both days, printed materials, and access to every workshop session. If you need a vegetarian meal, please inform us -----(2)----- advance so the kitchen can prepare it.\n\nRegistration desks will open at eight in the morning, thirty minutes before the first session begins. Please bring a photo identification card, -----(3)----- you will not be admitted to the workshop rooms. A detailed schedule will be sent to all participants one week before the conference starts.\n\n-----(4)-----. For this reason, we recommend booking a room as soon as possible to avoid disappointment. We look forward to welcoming you and hope you enjoy a useful and enjoyable conference.\n\nBest regards,\nJames",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "take",
+      "make",
+      "do",
+      "hold"
+     ],
+     "answer": 0,
+     "cue": "place at the Riverside Hotel",
+     "explain": {
+      "correct": "Cụm cố định \"take place\" nghĩa là diễn ra, dùng cho hội nghị tổ chức tại khách sạn.",
+      "distractors": [
+       "\"make place\" không phải cụm đúng để nói một sự kiện diễn ra tại địa điểm.",
+       "\"do place\" sai cụm cố định, không diễn tả hội nghị được tổ chức ở khách sạn.",
+       "\"hold place\" sai vì hold đi với sự kiện, không đi với danh từ place ở đây."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "at",
+      "by",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "cue": "advance so the kitchen",
+     "explain": {
+      "correct": "Cụm \"in advance\" nghĩa là trước, báo trước để nhà bếp chuẩn bị suất ăn chay.",
+      "distractors": [
+       "\"at advance\" không phải cụm giới từ đúng trong tiếng Anh để chỉ việc báo trước.",
+       "\"by advance\" sai cụm cố định, không dùng để nói thông báo trước cho nhà bếp.",
+       "\"on advance\" sai giới từ, cụm đúng phải là \"in advance\" khi nói báo trước."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "so",
+      "otherwise",
+      "therefore",
+      "meanwhile"
+     ],
+     "answer": 1,
+     "cue": "you will not be admitted",
+     "explain": {
+      "correct": "\"otherwise\" nghĩa là nếu không, không mang giấy tờ thì sẽ không được vào phòng hội thảo.",
+      "distractors": [
+       "\"so\" chỉ kết quả tích cực, ở đây kết quả là bị từ chối vào phòng.",
+       "\"therefore\" nghĩa là do đó, biến việc bị cấm vào thành kết quả của mang giấy tờ.",
+       "\"meanwhile\" chỉ thời gian đồng thời, không diễn tả điều kiện nếu không mang giấy tờ."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "sentence",
+     "options": [
+      "The hotel restaurant serves breakfast from six until ten.",
+      "A photographer will take pictures during the opening ceremony.",
+      "Please switch off your phone during each presentation.",
+      "Only a limited number of hotel rooms remain available."
+     ],
+     "answer": 3,
+     "cue": "we recommend booking a room as soon as possible",
+     "explain": {
+      "correct": "\"For this reason\" cần lý do đặt phòng sớm, chính là số phòng khách sạn còn lại ít.",
+      "distractors": [
+       "Giờ phục vụ bữa sáng không giải thích vì sao phải đặt phòng càng sớm càng tốt.",
+       "Việc chụp ảnh khai mạc không liên quan tới nguy cơ hết phòng khách sạn.",
+       "Yêu cầu tắt điện thoại không phải lý do khuyên khách đặt phòng sớm tránh thất vọng."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-014",
+   "level": "B2",
+   "kind": "information",
+   "title": "Baggage Policy Update",
+   "text": "Each passenger may take one carry-on bag and one small personal item -----(1)----- board the aircraft. Checked bags may weigh up to twenty-three kilograms each, and oversized items require advance approval from us.\n\n-----(2)-----. Therefore, please weigh your bags at home and remove anything unnecessary before leaving for the airport. Sharp objects, tools, and large bottles of liquid must be packed in checked baggage, -----(3)----- in carry-on bags.\n\nIf your checked bag is delayed, our staff will deliver it to your hotel without charge. Fragile items should be wrapped carefully, as we cannot accept -----(4)----- for damage to poorly packed belongings. Please label every bag clearly with your name and destination so it can be identified quickly.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+     ],
+     "answer": 3,
+     "cue": "board the aircraft",
+     "explain": {
+      "correct": "Cụm \"on board the aircraft\" nghĩa là lên máy bay, mang theo hành lý xách tay.",
+      "distractors": [
+       "\"in board\" không phải cụm đúng để nói mang hành lý lên máy bay.",
+       "\"at board\" sai giới từ, cụm cố định phải là \"on board\" trong ngữ cảnh này.",
+       "\"by board\" sai cụm, không diễn tả việc mang túi lên khoang máy bay."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "sentence",
+     "options": [
+      "Meals will be served shortly after the aircraft takes off.",
+      "Bags that exceed the weight limit will be charged an extra fee.",
+      "Passengers may choose their seats when they book online.",
+      "The flight crew will announce the weather before landing."
+     ],
+     "answer": 1,
+     "cue": "please weigh your bags at home",
+     "explain": {
+      "correct": "Câu sau khuyên cân túi ở nhà, nên câu điền phải nói túi quá cân bị thu phí.",
+      "distractors": [
+       "Bữa ăn trên máy bay không giải thích vì sao hành khách nên cân túi trước.",
+       "Việc chọn chỗ ngồi không liên quan tới lời khuyên cân hành lý tại nhà.",
+       "Thông báo thời tiết không phải lý do bỏ bớt đồ thừa trước khi ra sân bay."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "instead",
+      "also",
+      "rather than",
+      "as well as"
+     ],
+     "answer": 2,
+     "cue": "must be packed in checked baggage",
+     "explain": {
+      "correct": "\"rather than\" nghĩa là thay vì, vật sắc nhọn phải để hành lý ký gửi chứ không xách tay.",
+      "distractors": [
+       "\"instead in carry-on bags\" sai cấu trúc, instead không đứng như vậy trong câu này.",
+       "\"also\" nghĩa là cũng, cho phép để vật sắc nhọn trong túi xách tay, trái quy định.",
+       "\"as well as\" nghĩa là cũng như, trái với yêu cầu chỉ để trong hành lý ký gửi."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "responsibility",
+      "permission",
+      "attention",
+      "advantage"
+     ],
+     "answer": 0,
+     "cue": "for damage to poorly packed belongings",
+     "explain": {
+      "correct": "Cụm \"accept responsibility for\" nghĩa là chịu trách nhiệm về hư hỏng của đồ đóng gói kém.",
+      "distractors": [
+       "\"accept permission for damage\" sai nghĩa, giấy phép không liên quan tới trách nhiệm bồi thường hư hỏng.",
+       "\"accept attention for damage\" không phải cụm đúng để nói chịu trách nhiệm về hư hỏng.",
+       "\"accept advantage for damage\" vô lý vì lợi thế không đi với trách nhiệm hư hỏng."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-015",
+   "level": "B2",
+   "kind": "notice",
+   "title": "Required Software Update",
+   "text": "A new version of our accounting software will be -----(1)----- on all office computers this weekend. The update fixes several printing errors and adds a faster search tool -----(2)----- older customer records. Installation will take about forty minutes, and no files or settings will be changed by it.\n\n-----(3)-----. For this reason, please save your work and log out before leaving the office on Friday. Managers should remind their teams about the change during meetings held later this week at work.\n\nAfter the update, the program may look slightly different, but all main buttons remain in place. If the program does not open on Monday, contact the support team -----(4)----- help immediately. Thank you for your cooperation while we improve the systems everyone uses every day.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "written",
+      "printed",
+      "installed",
+      "delivered"
+     ],
+     "answer": 2,
+     "cue": "on all office computers",
+     "explain": {
+      "correct": "Phần mềm được \"installed on computers\", tức cài đặt lên mọi máy tính văn phòng cuối tuần này.",
+      "distractors": [
+       "\"written on computers\" chỉ viết lên máy, không diễn tả cài đặt phần mềm mới.",
+       "\"printed on computers\" vô lý vì in ấn không thực hiện trên máy tính như vậy.",
+       "\"delivered on computers\" sai giới từ và nghĩa, giao hàng không phải cài đặt phần mềm."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "between",
+      "against",
+      "without",
+      "for"
+     ],
+     "answer": 3,
+     "cue": "older customer records",
+     "explain": {
+      "correct": "Công cụ tìm kiếm \"for older customer records\" nghĩa là dành cho hồ sơ khách hàng cũ.",
+      "distractors": [
+       "\"tool between records\" sai nghĩa, công cụ không nằm giữa các hồ sơ khách hàng cũ.",
+       "\"tool against records\" vô lý vì công cụ tìm kiếm không chống lại hồ sơ khách hàng.",
+       "\"tool without records\" trái mục đích tìm kiếm hồ sơ khách hàng cũ nhanh hơn."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "sentence",
+     "options": [
+      "The office kitchen will be cleaned during the weekend.",
+      "All computers must remain switched on during the installation.",
+      "A training session will be held next Tuesday afternoon.",
+      "Please return borrowed laptops to the front desk."
+     ],
+     "answer": 1,
+     "cue": "please save your work and log out",
+     "explain": {
+      "correct": "\"For this reason\" cần lý do lưu việc và đăng xuất, chính là máy phải bật để cài đặt.",
+      "distractors": [
+       "Việc vệ sinh bếp không giải thích vì sao phải lưu công việc và đăng xuất.",
+       "Buổi đào tạo thứ Ba không liên quan tới yêu cầu đăng xuất trước thứ Sáu.",
+       "Việc trả máy tính xách tay không phải lý do lưu việc trước khi rời văn phòng."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "for",
+      "with",
+      "by",
+      "at"
+     ],
+     "answer": 0,
+     "cue": "contact the support team",
+     "explain": {
+      "correct": "Cụm \"contact the support team for help\" nghĩa là liên hệ đội hỗ trợ để được giúp.",
+      "distractors": [
+       "\"contact team with help\" sai cụm, with không diễn tả mục đích xin trợ giúp.",
+       "\"contact team by help\" sai giới từ, by không đi với help theo nghĩa này.",
+       "\"contact team at help\" vô lý vì at chỉ nơi chốn hoặc thời điểm cụ thể."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-016",
+   "level": "B2",
+   "kind": "letter",
+   "title": "Supplier Contract Renewal",
+   "text": "Dear Mr. Miller,\n\n-----(1)-----. As a result, we would like to renew our agreement for another two years on similar terms. A draft of the renewed agreement is enclosed for your review and comments before signing.\n\nUnder the renewed contract, deliveries will continue -----(2)----- a week, on Tuesday and Friday mornings. Payment will be made within fourteen days -----(3)----- receipt of each correct invoice from your company. We value this partnership and hope it will continue to benefit both of our companies greatly.\n\nPlease sign both copies of the contract and return one copy -----(4)----- us by the end of next week. Please let me know if any clause needs further discussion before we finalize the document.\n\nYours sincerely,\nEmma Carter",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "sentence",
+     "options": [
+      "Your company has supplied our stores reliably and on time throughout the past three years.",
+      "Our stores will close early during the winter holiday period.",
+      "Several customers have asked about our new gift cards.",
+      "The delivery entrance is located behind the main building."
+     ],
+     "answer": 0,
+     "cue": "we would like to renew our agreement",
+     "explain": {
+      "correct": "\"As a result\" cần lý do gia hạn, chính là nhà cung cấp giao hàng đáng tin cậy đúng hẹn.",
+      "distractors": [
+       "Giờ đóng cửa ngày lễ không giải thích quyết định gia hạn hợp đồng hai năm.",
+       "Thẻ quà tặng khách hỏi không liên quan tới việc gia hạn thỏa thuận cung cấp hàng.",
+       "Vị trí lối giao hàng không phải lý do muốn gia hạn hợp đồng với nhà cung cấp."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "once",
+      "twice",
+      "three times",
+      "every"
+     ],
+     "answer": 1,
+     "cue": "on Tuesday and Friday mornings",
+     "explain": {
+      "correct": "Giao hàng thứ Ba và thứ Sáu là \"twice a week\", tức hai lần mỗi tuần đều đặn.",
+      "distractors": [
+       "\"once a week\" chỉ một lần, mâu thuẫn với hai ngày giao hàng thứ Ba, thứ Sáu.",
+       "\"three times a week\" là ba lần, không khớp hai ngày được nêu trong câu.",
+       "\"every a week\" sai ngữ pháp, every không đứng trước mạo từ a như vậy."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "at",
+      "by",
+      "during",
+      "of"
+     ],
+     "answer": 3,
+     "cue": "within fourteen days",
+     "explain": {
+      "correct": "\"within fourteen days of receipt\" nghĩa là trong mười bốn ngày kể từ khi nhận hóa đơn.",
+      "distractors": [
+       "\"days at receipt\" sai giới từ, at không diễn tả mốc kể từ khi nhận hóa đơn.",
+       "\"days by receipt\" sai cấu trúc, by không hợp sau khoảng thời gian mười bốn ngày.",
+       "\"days during receipt\" vô lý vì receipt là một mốc, không phải khoảng thời gian dài."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "at",
+      "with",
+      "to",
+      "from"
+     ],
+     "answer": 2,
+     "cue": "return one copy",
+     "explain": {
+      "correct": "\"return one copy to us\" nghĩa là gửi trả một bản hợp đồng cho chúng tôi.",
+      "distractors": [
+       "\"return copy at us\" sai giới từ, at không chỉ người nhận bản hợp đồng.",
+       "\"return copy with us\" sai nghĩa, with không diễn tả gửi trả cho chúng tôi.",
+       "\"return copy from us\" đảo ngược hướng, thành lấy bản sao từ phía chúng tôi."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-017",
+   "level": "B2",
+   "kind": "notice",
+   "title": "Enrollment Now Open",
+   "text": "Enrollment for the new school term is now open -----(1)----- children aged five to eleven years. Parents must complete an application form and provide a copy of each child's birth -----(2)-----. The school office is open on weekday mornings for parents who need help with forms.\n\nApplications received after the deadline will be placed on a waiting list -----(3)----- spaces become available. Guided tours for new families will take place every Friday afternoon during the enrollment period. Children who are offered a place will receive a welcome pack before the term begins.\n\n-----(4)-----. For this reason, early application is strongly recommended, especially for the youngest age groups this year. Please contact the office if your child needs additional support or has special dietary requirements.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "with",
+      "for",
+      "by",
+      "at"
+     ],
+     "answer": 1,
+     "cue": "children aged five to eleven",
+     "explain": {
+      "correct": "Tuyển sinh \"open for children\" nghĩa là mở cho trẻ em từ năm tới mười một tuổi.",
+      "distractors": [
+       "\"open with children\" sai giới từ, with không chỉ đối tượng được tuyển sinh vào trường.",
+       "\"open by children\" thành trẻ em mở tuyển sinh, sai vai trò trong câu này.",
+       "\"open at children\" sai giới từ, at không đi với đối tượng tuyển sinh như vậy."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "certificate",
+      "license",
+      "passport",
+      "diploma"
+     ],
+     "answer": 0,
+     "cue": "a copy of each child's birth",
+     "explain": {
+      "correct": "Cụm \"birth certificate\" là giấy khai sinh, giấy tờ phụ huynh phải nộp bản sao cho trường.",
+      "distractors": [
+       "\"birth license\" không phải tên giấy tờ, license thường là giấy phép lái xe chẳng hạn.",
+       "\"birth passport\" không phải cụm đúng, hộ chiếu không đi kèm birth như giấy khai sinh.",
+       "\"birth diploma\" vô lý vì diploma là văn bằng tốt nghiệp, không phải giấy khai sinh."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "although",
+      "because",
+      "until",
+      "despite"
+     ],
+     "answer": 2,
+     "cue": "placed on a waiting list",
+     "explain": {
+      "correct": "\"until spaces become available\" nghĩa là chờ tới khi có chỗ trống mới được nhận vào học.",
+      "distractors": [
+       "\"although\" tạo nhượng bộ vô lý, có chỗ trống mà vẫn phải nằm danh sách chờ.",
+       "\"because\" biến việc có chỗ trống thành lý do bị đưa vào danh sách chờ, ngược nghĩa.",
+       "\"despite\" cần danh từ hoặc V-ing, không đứng trước mệnh đề đầy đủ spaces become available."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "sentence",
+     "options": [
+      "The school cafeteria offers hot meals every weekday at noon.",
+      "A new playground will be built behind the main hall.",
+      "Parents may visit classrooms during the open evening.",
+      "Places in several classes are expected to fill quickly."
+     ],
+     "answer": 3,
+     "cue": "early application is strongly recommended",
+     "explain": {
+      "correct": "\"For this reason\" cần lý do nộp sớm, chính là nhiều lớp dự kiến sẽ đầy nhanh chóng.",
+      "distractors": [
+       "Bữa ăn trưa ở trường không giải thích vì sao phụ huynh nên nộp hồ sơ sớm.",
+       "Sân chơi mới không liên quan tới nguy cơ các lớp hết chỗ nhanh chóng.",
+       "Việc thăm lớp buổi tối không phải lý do khuyên nộp hồ sơ càng sớm càng tốt."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-018",
+   "level": "B2",
+   "kind": "advertisement",
+   "title": "Join Our Gym Today",
+   "text": "Members who join this week will receive their first month completely -----(1)----- of charge. Special offers are available for students, couples, and families who join together this month only.\n\n-----(2)-----. That is why every new member receives a personal training plan designed around their own goals. Friendly instructors lead classes throughout the day, from early morning sessions to relaxed evening yoga classes.\n\nOur modern equipment includes treadmills, rowing machines, and weights suitable -----(3)----- beginners and experienced athletes alike. Membership includes unlimited classes, so you can try yoga, cycling, or dance -----(4)----- extra cost. Lockers, showers, and a sauna are included, so you can relax after every workout session. Visit us today for a free tour and see how easy getting started can be.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "full",
+      "out",
+      "in",
+      "free"
+     ],
+     "answer": 3,
+     "cue": "their first month completely",
+     "explain": {
+      "correct": "Cụm \"free of charge\" nghĩa là miễn phí, tháng đầu tiên không phải trả tiền tập.",
+      "distractors": [
+       "\"full of charge\" không phải cụm đúng, full of thường đi với danh từ khác.",
+       "\"out of charge\" sai cụm cố định, không diễn tả tháng tập miễn phí cho hội viên.",
+       "\"in of charge\" sai ngữ pháp, hai giới từ đứng cạnh nhau không tạo nghĩa đúng."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "sentence",
+     "options": [
+      "Our cafe serves fresh salads and smoothies all day long.",
+      "Parking is available in the lot behind the building.",
+      "We believe exercise should fit your life, not control it.",
+      "The pool opens at six o'clock every morning."
+     ],
+     "answer": 2,
+     "cue": "every new member receives a personal training plan",
+     "explain": {
+      "correct": "\"That is why\" cần triết lý trước đó, tập luyện phải hợp cuộc sống nên có kế hoạch riêng.",
+      "distractors": [
+       "Quán cà phê phục vụ salad không giải thích vì sao mỗi hội viên có kế hoạch riêng.",
+       "Chỗ đỗ xe sau tòa nhà không liên quan tới kế hoạch luyện tập cá nhân hóa.",
+       "Giờ mở cửa hồ bơi không phải lý do thiết kế kế hoạch theo mục tiêu riêng."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "for",
+      "with",
+      "by",
+      "at"
+     ],
+     "answer": 0,
+     "cue": "beginners and experienced athletes alike",
+     "explain": {
+      "correct": "Cấu trúc \"suitable for beginners\" nghĩa là phù hợp cho người mới và vận động viên giàu kinh nghiệm.",
+      "distractors": [
+       "\"suitable with beginners\" sai giới từ, suitable luôn đi với for chỉ đối tượng phù hợp.",
+       "\"suitable by beginners\" sai cấu trúc, by không chỉ người mà thiết bị phù hợp.",
+       "\"suitable at beginners\" sai giới từ, at không dùng sau suitable trong ngữ cảnh này."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "with",
+      "at no",
+      "for an",
+      "by"
+     ],
+     "answer": 1,
+     "cue": "Membership includes unlimited classes",
+     "explain": {
+      "correct": "Cụm \"at no extra cost\" nghĩa là không tốn thêm chi phí, hợp với gói lớp không giới hạn.",
+      "distractors": [
+       "\"with extra cost\" trái ý gói hội viên đã bao gồm các lớp không giới hạn.",
+       "\"for an extra cost\" cũng trái ý bao gồm lớp học trong phí hội viên.",
+       "\"by extra cost\" sai cụm giới từ, không diễn tả việc học lớp không tốn thêm tiền."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-019",
+   "level": "B2",
+   "kind": "memo",
+   "title": "Office Recycling Program",
+   "text": "To: All staff\nFrom: Emma, Office Manager\nSubject: Recycling\n\nStarting next week, our office will separate paper, plastic, and glass -----(1)----- recycling instead of general waste. Please rinse food containers before placing them in the blue bins located -----(2)----- each kitchen area. Batteries and printer cartridges should be returned to the supply room for safe disposal by specialists.\n\n-----(3)-----. Therefore, confidential papers must still go into the locked shredding boxes near the copy room. Small daily habits like these will greatly reduce the amount of waste our office produces.\n\nIf a bin is full, please inform the cleaning team rather than leaving items -----(4)----- the floor. Thank you for helping us keep the workplace clean and protect the environment around us.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "for",
+      "with",
+      "by",
+      "against"
+     ],
+     "answer": 0,
+     "cue": "instead of general waste",
+     "explain": {
+      "correct": "Phân loại rác \"for recycling\" nghĩa là để tái chế thay vì bỏ vào rác thải thông thường.",
+      "distractors": [
+       "\"separate with recycling\" sai giới từ, with không chỉ mục đích phân loại rác tái chế.",
+       "\"separate by recycling\" sai cấu trúc, by không diễn tả mục đích để tái chế rác.",
+       "\"separate against recycling\" vô lý vì against nghĩa là chống lại việc tái chế rác thải."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "between",
+      "above",
+      "under",
+      "beside"
+     ],
+     "answer": 3,
+     "cue": "blue bins located",
+     "explain": {
+      "correct": "Thùng xanh đặt \"beside each kitchen area\", tức bên cạnh mỗi khu bếp cho nhân viên dễ dùng.",
+      "distractors": [
+       "\"between each kitchen\" sai ngữ pháp vì between cần hai đối tượng hoặc danh từ số nhiều.",
+       "Thùng rác phía trên khu bếp không hợp lý và nhân viên khó bỏ hộp vào.",
+       "Thùng rác dưới khu bếp vô lý, không phải vị trí đặt thùng cho nhân viên sử dụng."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "sentence",
+     "options": [
+      "The kitchen will receive a new refrigerator next month.",
+      "Regular recycling bins are not secure enough for sensitive documents.",
+      "Staff meetings will move to a larger room upstairs.",
+      "Please label food stored in the shared refrigerator."
+     ],
+     "answer": 1,
+     "cue": "confidential papers must still go into the locked shredding boxes",
+     "explain": {
+      "correct": "\"Therefore\" cần lý do dùng hộp khóa, chính là thùng thường không đủ an toàn cho tài liệu nhạy cảm.",
+      "distractors": [
+       "Tủ lạnh mới trong bếp không giải thích vì sao giấy mật phải vào hộp khóa.",
+       "Phòng họp lớn hơn không liên quan tới yêu cầu hủy giấy tờ mật an toàn.",
+       "Dán nhãn thức ăn không phải lý do đặt giấy mật vào hộp hủy có khóa."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "above",
+      "between",
+      "on",
+      "through"
+     ],
+     "answer": 2,
+     "cue": "leaving items",
+     "explain": {
+      "correct": "\"leaving items on the floor\" nghĩa là để đồ trên sàn, điều nhân viên không nên làm.",
+      "distractors": [
+       "\"items above the floor\" chỉ đồ lơ lửng trên sàn, không hợp hành động để đồ xuống.",
+       "\"between the floor\" sai ngữ pháp vì between cần hai mốc hoặc vật thể khác nhau.",
+       "\"items through the floor\" nghĩa là xuyên qua sàn, hoàn toàn vô lý trong ngữ cảnh này."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-020",
+   "level": "B2",
+   "kind": "email",
+   "title": "Share Your Feedback",
+   "text": "Dear valued customer,\n\n-----(1)-----. For this reason, we are asking recent customers to complete a short survey about their experience. You may skip any question that does not apply to your most recent purchase experience.\n\nThe survey takes about five minutes, and your answers will remain completely -----(2)----- and anonymous. Everyone who completes the survey will be entered -----(3)----- a prize draw for a shopping voucher. We read every response carefully and share a summary of changes with customers each season.\n\nPlease complete the survey -----(4)----- the end of this month so we can review results promptly. Thank you for your time and for choosing to shop with us again very recently.\n\nBest regards,\nAma",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "sentence",
+     "options": [
+      "Our delivery drivers will wear new uniforms next month.",
+      "The store will open an additional checkout this weekend.",
+      "Your opinions help us improve the products and services we offer.",
+      "A sale on winter clothing begins early next week."
+     ],
+     "answer": 2,
+     "cue": "we are asking recent customers to complete a short survey",
+     "explain": {
+      "correct": "\"For this reason\" cần lý do khảo sát, chính là ý kiến khách giúp cải thiện sản phẩm, dịch vụ.",
+      "distractors": [
+       "Đồng phục tài xế mới không giải thích vì sao công ty khảo sát khách hàng gần đây.",
+       "Quầy thanh toán thêm không liên quan tới việc hỏi ý kiến về trải nghiệm mua sắm.",
+       "Đợt giảm giá quần áo mùa đông không phải lý do gửi khảo sát cho khách hàng."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "public",
+      "confidential",
+      "published",
+      "shared"
+     ],
+     "answer": 1,
+     "cue": "and anonymous",
+     "explain": {
+      "correct": "\"confidential and anonymous\" nghĩa là bảo mật và ẩn danh, câu trả lời không bị tiết lộ.",
+      "distractors": [
+       "\"public\" nghĩa là công khai, mâu thuẫn trực tiếp với anonymous là ẩn danh phía sau.",
+       "\"published\" nghĩa là được công bố, trái với cam kết câu trả lời ẩn danh, bảo mật.",
+       "\"shared\" nghĩa là bị chia sẻ, trái với ý giữ kín câu trả lời của khách hàng."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "at",
+      "with",
+      "by",
+      "into"
+     ],
+     "answer": 3,
+     "cue": "a prize draw for a shopping voucher",
+     "explain": {
+      "correct": "Cụm \"entered into a prize draw\" nghĩa là được đưa vào đợt rút thăm trúng thưởng.",
+      "distractors": [
+       "\"entered at a prize draw\" sai giới từ, at không đi với entered theo nghĩa này.",
+       "\"entered with a prize draw\" sai cấu trúc, with không chỉ việc tham gia rút thăm.",
+       "\"entered by a prize draw\" đảo vai trò, thành đợt rút thăm đưa người vào."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "by",
+      "since",
+      "during",
+      "between"
+     ],
+     "answer": 0,
+     "cue": "the end of this month",
+     "explain": {
+      "correct": "\"by the end of this month\" là hạn chót hoàn thành khảo sát trước khi tổng kết quả.",
+      "distractors": [
+       "\"since the end\" chỉ mốc quá khứ kéo dài, không hợp hạn chót trong tương lai.",
+       "\"during the end\" sai vì during đi với khoảng thời gian, không đi với điểm cuối.",
+       "\"between\" cần hai mốc thời gian, ở đây chỉ có một mốc cuối tháng duy nhất."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

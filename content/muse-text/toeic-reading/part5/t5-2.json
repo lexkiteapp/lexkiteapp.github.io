@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-031",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "Customers were ------- with the friendly service at the counter.",
+   "options": [
+    "satisfied",
+    "satisfy",
+    "satisfaction",
+    "satisfying"
+   ],
+   "answer": 0,
+   "cue": "were",
+   "explain": {
+    "correct": "Sau “were” cần tính từ chỉ cảm xúc khách hàng: “satisfied with”.",
+    "distractors": [
+     "“satisfy” là động từ nguyên mẫu, không đứng sau “were” ở đây.",
+     "“satisfaction” là danh từ, không hợp cấu trúc “were ... with”.",
+     "“satisfying” chỉ tính chất gây hài lòng, không chỉ cảm xúc của khách."
+    ]
+   }
+  },
+  {
+   "id": "T5-032",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "The waiter ------- our order a few minutes ago.",
+   "options": [
+    "takes",
+    "took",
+    "take",
+    "taking"
+   ],
+   "answer": 1,
+   "cue": "a few minutes ago",
+   "explain": {
+    "correct": "“ago” chỉ quá khứ nên dùng “took”, quá khứ của “take”.",
+    "distractors": [
+     "“takes” là hiện tại đơn, mâu thuẫn với “ago”.",
+     "“take” là dạng nguyên, không hợp với chủ ngữ số ít và quá khứ.",
+     "“taking” là dạng V-ing, không tự làm động từ chính trong câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-033",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "The customer complained ------- the cold soup to the manager.",
+   "options": [
+    "on",
+    "at",
+    "about",
+    "for"
+   ],
+   "answer": 2,
+   "cue": "complained",
+   "explain": {
+    "correct": "Cụm “complain about something” nghĩa là phàn nàn về điều gì.",
+    "distractors": [
+     "“complained on the soup” sai giới từ đi kèm với “complain”.",
+     "“complained at the soup” không diễn tả nội dung phàn nàn.",
+     "“complained for the soup” không phải kết hợp đúng trong ngữ cảnh này."
+    ]
+   }
+  },
+  {
+   "id": "T5-034",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "The store was crowded, ------- the staff stayed calm and helpful.",
+   "options": [
+    "because",
+    "if",
+    "unless",
+    "but"
+   ],
+   "answer": 3,
+   "cue": "stayed calm and helpful",
+   "explain": {
+    "correct": "Hai vế tương phản: cửa hàng đông nhưng nhân viên vẫn bình tĩnh, dùng “but”.",
+    "distractors": [
+     "“because” chỉ nguyên nhân, không hợp quan hệ tương phản giữa hai vế.",
+     "“if” mở mệnh đề điều kiện, khiến câu thiếu cấu trúc hoàn chỉnh.",
+     "“unless” nghĩa là trừ khi, không diễn tả sự tương phản cần thiết."
+    ]
+   }
+  },
+  {
+   "id": "T5-035",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "Ama chose the red dress because ------- fit her perfectly.",
+   "options": [
+    "it",
+    "they",
+    "them",
+    "itself"
+   ],
+   "answer": 0,
+   "cue": "the red dress",
+   "explain": {
+    "correct": "Chiếc váy là vật số ít nên đại từ chủ ngữ là “it”.",
+    "distractors": [
+     "“they” dùng cho số nhiều, không thay cho một chiếc váy.",
+     "“them” là tân ngữ số nhiều, không làm chủ ngữ của “fit”.",
+     "“itself” là đại từ phản thân, không làm chủ ngữ thay cho chiếc váy."
+    ]
+   }
+  },
+  {
+   "id": "T5-036",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "Please ask the waiter for the ------- when you finish eating.",
+   "options": [
+    "menu",
+    "bill",
+    "table",
+    "kitchen"
+   ],
+   "answer": 1,
+   "cue": "finish eating",
+   "explain": {
+    "correct": "Ăn xong thì xin “bill” (hóa đơn) để thanh toán.",
+    "distractors": [
+     "“menu” dùng khi chọn món trước bữa ăn, không phải lúc ăn xong.",
+     "“ask for the table” không hợp khi đã ăn xong và cần thanh toán.",
+     "“ask for the kitchen” vô lý trong ngữ cảnh xin hóa đơn."
+    ]
+   }
+  },
+  {
+   "id": "T5-037",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Customers can ------- an order at the counter or by phone.",
+   "options": [
+    "do",
+    "give",
+    "place",
+    "book"
+   ],
+   "answer": 2,
+   "cue": "an order",
+   "explain": {
+    "correct": "Cụm cố định “place an order” nghĩa là đặt hàng.",
+    "distractors": [
+     "“do an order” sai kết hợp động từ với “order”.",
+     "“give an order” nghĩa là ra lệnh, không phải đặt món hay đặt hàng.",
+     "“book an order” không phải cụm chuẩn để nói đặt hàng."
+    ]
+   }
+  },
+  {
+   "id": "T5-038",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "The lunch menu is ------- than the dinner menu here.",
+   "options": [
+    "cheapest",
+    "cheap",
+    "more cheap",
+    "cheaper"
+   ],
+   "answer": 3,
+   "cue": "than the dinner menu",
+   "explain": {
+    "correct": "Có “than” nên cần so sánh hơn “cheaper” cho thực đơn trưa.",
+    "distractors": [
+     "“cheapest” là so sánh nhất, không đi với “than”.",
+     "“cheap” là dạng nguyên, không diễn tả so sánh hơn.",
+     "“more cheap” sai vì tính từ ngắn dùng đuôi “-er”."
+    ]
+   }
+  },
+  {
+   "id": "T5-039",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The customer ------- left her bag returned to the store.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": 0,
+   "cue": "left her bag",
+   "explain": {
+    "correct": "Mệnh đề quan hệ cần chủ ngữ chỉ người “left her bag”, nên dùng “who”.",
+    "distractors": [
+     "“which” dùng cho vật, không thay cho khách hàng ở vị trí chủ ngữ.",
+     "“whose” chỉ sở hữu, cần danh từ theo sau và không hợp ở đây.",
+     "“whom” là tân ngữ, không làm chủ ngữ của “left”."
+    ]
+   }
+  },
+  {
+   "id": "T5-040",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "There is ------- sugar in this coffee; it tastes very sweet.",
+   "options": [
+    "too many",
+    "too much",
+    "few",
+    "several"
+   ],
+   "answer": 1,
+   "cue": "sugar in this coffee",
+   "explain": {
+    "correct": "“sugar” không đếm được và cà phê quá ngọt nên dùng “too much”.",
+    "distractors": [
+     "“too many” dùng với danh từ đếm được số nhiều, sai với “sugar”.",
+     "“few” dùng với danh từ đếm được và trái với ý quá ngọt.",
+     "“several” dùng với danh từ đếm được số nhiều, không dùng với “sugar”."
+    ]
+   }
+  },
+  {
+   "id": "T5-041",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The shop assistant greeted us ------- at the entrance.",
+   "options": [
+    "warm",
+    "warmth",
+    "warmly",
+    "warms"
+   ],
+   "answer": 2,
+   "cue": "greeted us",
+   "explain": {
+    "correct": "Sau động từ “greeted” cần trạng từ “warmly” để bổ nghĩa cách chào.",
+    "distractors": [
+     "“warm” là tính từ, không bổ nghĩa trực tiếp cho động từ “greeted”.",
+     "“warmth” là danh từ, sai chức năng sau động từ trong câu.",
+     "“warms” là động từ chia ngôi thứ ba, không hợp vị trí này."
+    ]
+   }
+  },
+  {
+   "id": "T5-042",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "Fresh bread is ------- by our bakers every morning.",
+   "options": [
+    "bake",
+    "bakes",
+    "baking",
+    "baked"
+   ],
+   "answer": 3,
+   "cue": "by our bakers",
+   "explain": {
+    "correct": "Bánh được thợ nướng nên cần bị động “is baked by”.",
+    "distractors": [
+     "“is bake” sai cấu trúc; sau “is” không dùng động từ nguyên mẫu như vậy.",
+     "“is bakes” sai vì “bakes” là động từ chia ngôi thứ ba.",
+     "“is baking by our bakers” sai nghĩa chủ động và không hợp với “by”."
+    ]
+   }
+  },
+  {
+   "id": "T5-043",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "The new cafe is located ------- the bank and the post office.",
+   "options": [
+    "between",
+    "among",
+    "through",
+    "across"
+   ],
+   "answer": 0,
+   "cue": "the bank and the post office",
+   "explain": {
+    "correct": "Nằm giữa hai địa điểm cụ thể nên dùng “between ... and ...”.",
+    "distractors": [
+     "“among” dùng cho nhiều đối tượng trong một nhóm, không hợp hai địa điểm.",
+     "“through the bank and post office” nghĩa là xuyên qua, sai vị trí quán.",
+     "“across the bank and post office” không diễn tả vị trí ở giữa hai nơi."
+    ]
+   }
+  },
+  {
+   "id": "T5-044",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "------- the dish was spicy, Ama finished the whole bowl.",
+   "options": [
+    "Because",
+    "Although",
+    "Unless",
+    "Since"
+   ],
+   "answer": 1,
+   "cue": "finished the whole bowl",
+   "explain": {
+    "correct": "Món cay nhưng vẫn ăn hết là quan hệ nhượng bộ, nên dùng “Although”.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân; cay không phải lý do ăn hết cả bát.",
+     "“Unless” nghĩa là trừ khi, không hợp quan hệ nhượng bộ trong câu.",
+     "“Since” chỉ nguyên nhân hoặc thời gian, trái logic tương phản ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-045",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "Carlos forgot his wallet, so Emma lent ------- some money.",
+   "options": [
+    "he",
+    "his",
+    "him",
+    "himself"
+   ],
+   "answer": 2,
+   "cue": "lent",
+   "explain": {
+    "correct": "Sau “lent” cần tân ngữ chỉ Carlos là nam: “lent him some money”.",
+    "distractors": [
+     "“he” là đại từ chủ ngữ, không đứng sau “lent” làm tân ngữ.",
+     "“his” là sở hữu, cần danh từ theo sau và sai vị trí.",
+     "“himself” là phản thân, không dùng khi Emma cho Carlos vay tiền."
+    ]
+   }
+  },
+  {
+   "id": "T5-046",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "The waiter will ------- your food to the table in a minute.",
+   "options": [
+    "borrow",
+    "order",
+    "eat",
+    "bring"
+   ],
+   "answer": 3,
+   "cue": "to the table",
+   "explain": {
+    "correct": "“bring food to the table” nghĩa là mang món ăn tới bàn.",
+    "distractors": [
+     "“borrow your food to the table” sai nghĩa mượn và sai kết hợp.",
+     "“order your food to the table” không diễn tả việc mang món tới bàn.",
+     "“eat your food to the table” vô lý vì phục vụ không ăn món của khách."
+    ]
+   }
+  },
+  {
+   "id": "T5-047",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "We need to ------- a table for six people tonight.",
+   "options": [
+    "book",
+    "make",
+    "do",
+    "give"
+   ],
+   "answer": 0,
+   "cue": "a table for six people",
+   "explain": {
+    "correct": "Cụm “book a table” nghĩa là đặt bàn trước tại nhà hàng.",
+    "distractors": [
+     "“make a table” nghĩa là làm một cái bàn, không phải đặt bàn.",
+     "“do a table” sai kết hợp động từ với “table”.",
+     "“give a table” không diễn tả việc đặt chỗ cho sáu người."
+    ]
+   }
+  },
+  {
+   "id": "T5-048",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "Of the three desserts, the chocolate cake is the -------.",
+   "options": [
+    "sweeter",
+    "sweetest",
+    "sweet",
+    "more sweet"
+   ],
+   "answer": 1,
+   "cue": "Of the three desserts",
+   "explain": {
+    "correct": "So sánh nhất trong ba món tráng miệng cần “the sweetest”.",
+    "distractors": [
+     "“sweeter” là so sánh hơn, không hợp với “the” và “of the three”.",
+     "“sweet” là dạng nguyên, không diễn tả mức ngọt nhất.",
+     "“more sweet” sai dạng so sánh nhất của tính từ ngắn “sweet”."
+    ]
+   }
+  },
+  {
+   "id": "T5-049",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The dish ------- we ordered contains peanuts and chili.",
+   "options": [
+    "who",
+    "whose",
+    "that",
+    "whom"
+   ],
+   "answer": 2,
+   "cue": "we ordered",
+   "explain": {
+    "correct": "“that” thay cho vật “the dish” làm tân ngữ của “ordered”.",
+    "distractors": [
+     "“who” dùng cho người, không thay cho món ăn.",
+     "“whose” chỉ sở hữu, không làm tân ngữ của “ordered”.",
+     "“whom” dùng cho người làm tân ngữ, không dùng cho món ăn."
+    ]
+   }
+  },
+  {
+   "id": "T5-050",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "How ------- customers visited the store in total yesterday?",
+   "options": [
+    "much",
+    "little",
+    "amount",
+    "many"
+   ],
+   "answer": 3,
+   "cue": "customers visited",
+   "explain": {
+    "correct": "“customers” đếm được số nhiều nên hỏi “How many customers”.",
+    "distractors": [
+     "“much” dùng với danh từ không đếm được, sai với “customers”.",
+     "“little” dùng với danh từ không đếm được, không hợp với “customers”.",
+     "“amount” không đứng trong cấu trúc “How amount customers”."
+    ]
+   }
+  },
+  {
+   "id": "T5-051",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The manager handled the complaint in a ------- manner.",
+   "options": [
+    "professional",
+    "professionally",
+    "profession",
+    "professionals"
+   ],
+   "answer": 0,
+   "cue": "a",
+   "explain": {
+    "correct": "Giữa “a” và “manner” cần tính từ “professional” bổ nghĩa cho danh từ.",
+    "distractors": [
+     "“professionally” là trạng từ, không đứng giữa “a” và “manner”.",
+     "“profession” là danh từ, không bổ nghĩa đúng cho “manner” ở đây.",
+     "“professionals” là danh từ số nhiều, sai vị trí trước “manner”."
+    ]
+   }
+  },
+  {
+   "id": "T5-052",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "While we were eating, the waiter ------- our glasses with water.",
+   "options": [
+    "fills",
+    "filled",
+    "fill",
+    "filling"
+   ],
+   "answer": 1,
+   "cue": "While we were eating",
+   "explain": {
+    "correct": "Hành động xảy ra trong quá khứ khi đang ăn nên dùng “filled”.",
+    "distractors": [
+     "“fills” là hiện tại đơn, mâu thuẫn với “were eating”.",
+     "“fill” là dạng nguyên, không hợp với chủ ngữ và thời quá khứ.",
+     "“filling” là dạng V-ing, cần trợ động từ mới thành động từ chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-053",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "Customers must pay ------- the counter before leaving the store.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": 2,
+   "cue": "pay",
+   "explain": {
+    "correct": "Cụm “pay at the counter” nghĩa là thanh toán tại quầy.",
+    "distractors": [
+     "“pay in the counter” sai giới từ chỉ vị trí thanh toán.",
+     "“pay on the counter” nghĩa là trả trên mặt quầy, không đúng cụm chuẩn.",
+     "“pay by the counter” chỉ phương tiện hoặc gần quầy, không hợp ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-054",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "As part of today's offer, you will receive a free drink ------- you buy two sandwiches.",
+   "options": [
+    "although",
+    "unless",
+    "because",
+    "if"
+   ],
+   "answer": 3,
+   "cue": "free drink",
+   "explain": {
+    "correct": "Đồ uống miễn phí là điều kiện khi mua hai bánh, nên dùng “if”.",
+    "distractors": [
+     "“although” chỉ nhượng bộ, không diễn tả điều kiện nhận đồ uống miễn phí.",
+     "“unless” nghĩa là trừ khi, đảo ngược điều kiện của chương trình khuyến mãi.",
+     "“because” chỉ nguyên nhân, không hợp cấu trúc điều kiện nhận ưu đãi."
+    ]
+   }
+  },
+  {
+   "id": "T5-055",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "The children washed ------- hands before lunch at the restaurant.",
+   "options": [
+    "their",
+    "theirs",
+    "them",
+    "they"
+   ],
+   "answer": 0,
+   "cue": "hands before lunch",
+   "explain": {
+    "correct": "Trước danh từ “hands” cần tính từ sở hữu “their”.",
+    "distractors": [
+     "“theirs” là đại từ sở hữu, không đứng trước danh từ “hands”.",
+     "“them” là tân ngữ, không bổ nghĩa sở hữu cho “hands”.",
+     "“they” là đại từ chủ ngữ, không đứng trước “hands” như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-056",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "The store will ------- at nine tonight, so please hurry.",
+   "options": [
+    "open",
+    "close",
+    "arrive",
+    "sleep"
+   ],
+   "answer": 1,
+   "cue": "please hurry",
+   "explain": {
+    "correct": "Cửa hàng sắp đóng lúc chín giờ nên mới giục nhanh lên.",
+    "distractors": [
+     "“open at nine tonight” trái với lời giục vì sắp hết giờ mua sắm.",
+     "“arrive at nine” không dùng cho cửa hàng trong ngữ cảnh này.",
+     "“sleep at nine” không dùng để nói giờ đóng cửa của cửa hàng."
+    ]
+   }
+  },
+  {
+   "id": "T5-057",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "The new shop quickly ------- popular with local customers.",
+   "options": [
+    "made",
+    "did",
+    "became",
+    "took"
+   ],
+   "answer": 2,
+   "cue": "popular with local customers",
+   "explain": {
+    "correct": "Cụm “become popular with” nghĩa là trở nên phổ biến với khách địa phương.",
+    "distractors": [
+     "“made popular” cần tân ngữ, không tự nói cửa hàng trở nên phổ biến.",
+     "“did popular” sai kết hợp động từ với tính từ “popular”.",
+     "“took popular” không phải cụm diễn tả trở nên được ưa chuộng."
+    ]
+   }
+  },
+  {
+   "id": "T5-058",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "This jacket is ------- expensive than the one in the window.",
+   "options": [
+    "most",
+    "very",
+    "much",
+    "more"
+   ],
+   "answer": 3,
+   "cue": "expensive than",
+   "explain": {
+    "correct": "Tính từ dài “expensive” dùng “more expensive than” cho so sánh hơn.",
+    "distractors": [
+     "“most expensive” là so sánh nhất, không đi với “than”.",
+     "“very expensive than” sai vì “very” không tạo cấu trúc so sánh hơn.",
+     "“much expensive than” sai; “much” chỉ nhấn mạnh trước dạng so sánh hơn."
+    ]
+   }
+  },
+  {
+   "id": "T5-059",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The restaurant ------- chef won an award is fully booked tonight.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "whom"
+   ],
+   "answer": 0,
+   "cue": "chef won an award",
+   "explain": {
+    "correct": "“whose chef” chỉ đầu bếp của nhà hàng, diễn tả sở hữu.",
+    "distractors": [
+     "“who chef” sai vì “who” không chỉ sở hữu trước danh từ.",
+     "“which chef” không chỉ sở hữu của nhà hàng trong cấu trúc này.",
+     "“whom chef” sai vì “whom” là tân ngữ, không đứng trước danh từ sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-060",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "There are only a ------- tables left for tonight's dinner service.",
+   "options": [
+    "little",
+    "few",
+    "much",
+    "amount"
+   ],
+   "answer": 1,
+   "cue": "tables left",
+   "explain": {
+    "correct": "“a few tables” nghĩa là vài bàn còn lại, dùng với danh từ đếm được.",
+    "distractors": [
+     "“a little” dùng với danh từ không đếm được, sai với “tables”.",
+     "“a much tables” sai cấu trúc và sai loại danh từ.",
+     "“a amount tables” sai ngữ pháp; “amount” không đi trực tiếp như vậy."
+    ]
+   }
+  }
+ ]
+}
