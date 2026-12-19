@@ -16,7 +16,7 @@ import { CSS, SEO_CSS, UI_JS, siteHeader, siteFooter, appHref, landingHref } fro
 import { toolPath, toolStrings } from '../lib/tools-links.mjs';
 import { adsOn } from '../lib/ads-static.mjs'; // 💰 ô quảng cáo trang từ, chỉ khi config bật + có mã ô 'dict' (docs/ADS.md §1)
 import { DICT_PATH as T_ALL, ENABLED, T, SITE, hubPath, wordPath, letterPath, slugOf, renderWord, renderHub, renderSitemap, parseOpen, isIndexable } from '../../workers/dict/render.mjs';
-import { listAny, readJson } from '../lib/gz.mjs';
+import { listAny, readJson, existsAny } from '../lib/gz.mjs';
 
 const VI_RE = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i; // nhãn soạn tiếng Việt trong "Cách dùng từ" → không lọt sang trang en
 export const QUALITY_MIN = 70, WORDS_MIN = 150; // ngưỡng ứng viên index (§5) – chỉ được TĂNG
@@ -51,7 +51,7 @@ export function loadSources(blogLangs = ENABLED) {
   for (const e of Object.values(INDEX)) if (e) addS(e.ex);
   for (const k of U.KINDS) for (const e of U.load(k)) for (const x of e.items || []) for (const q of x.ex || []) addS(U.example(q).text);
   for (const a of corpus.values()) a.sort((x, y) => x.length - y.length || x.localeCompare(y));
-  const wn = fs.existsSync('content/dict/wordnet.json') ? J('content/dict/wordnet.json').words : {}; // Open English WordNet (CC BY 4.0) – scripts/dict/wordnet.mjs
+  const wn = existsAny('content/dict/wordnet.json') ? J('content/dict/wordnet.json').words : {}; // Open English WordNet (CC BY 4.0) – scripts/dict/wordnet.mjs
   const addF = n => Object.assign({}, ...listAny('content/dict/add').filter(f => f === `${n}.json` || (f.startsWith(`${n}-b`) && f.endsWith('.json'))).sort().map(f => J(`content/dict/add/${f}`))), add = { w: addF('words'), en: addF('en'), vi: addF('vi') }; // bổ sung tự viết cho từ chưa đạt ngưỡng (docs §12)
   return { INDEX, audioKey, notes, U, usage, blog, corpus, wn, add };
 }
