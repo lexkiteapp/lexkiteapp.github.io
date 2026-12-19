@@ -20,7 +20,7 @@ export function flowStats(prs, mainCommits = []) {
     mainCommits: mainCommits.length, botCommits: bots.length, botPct: mainCommits.length ? r1(100 * bots.length / mainCommits.length) : null,
   };
 }
-export const toMd = s => `**Thông lượng PR** (${s.n} PR gộp gần nhất): mở→gộp p50 ${s.p50h} h · p90 ${s.p90h} h · gộp main lại ${s.remergedPct ?? '?'} % (${s.remerged}/${s.sampled}) · commit bot trên main ${s.botPct ?? '?'} % (${s.botCommits}/${s.mainCommits})`;
+const toMd = s => `**Thông lượng PR** (${s.n} PR gộp gần nhất): mở→gộp p50 ${s.p50h} h · p90 ${s.p90h} h · gộp main lại ${s.remergedPct ?? '?'} % (${s.remerged}/${s.sampled}) · commit bot trên main ${s.botPct ?? '?'} % (${s.botCommits}/${s.mainCommits})`;
 
 async function cli(argv) {
   const n = +(argv[argv.indexOf('--n') + 1] || 100), base = `/repos/${REPO}`;
