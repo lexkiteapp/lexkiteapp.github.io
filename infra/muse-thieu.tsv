@@ -1349,7 +1349,6 @@ w/tl1p1-l43.wav	thu-lai	(D) Several boats are on the water in the distance.	ASR 
 w/tl1p2-l103.wav	thu-lai	C. On Thursday at the latest.	ASR thứ hai cũng không khớp: WER 0.33: "See you on Thursday at the latest."
 w/tl1p2-l11.wav	thu-lai	A. Yes, I live nearby.	ASR thứ hai cũng không khớp: WER 0.20: "Yes, I live nearby."
 w/tl1p2-l12.wav	loi	B. The accounting department.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-w/tl1p2-l129.wav	loi	Number 28.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/tl1p2-l13.wav	thu-lai	C. Not until next Monday.	ASR thứ hai cũng không khớp: WER 0.20: "See, not until next Monday."
 w/tl1p2-l139.wav	thu-lai	C. At the stationery store.	ASR thứ hai cũng không khớp: WER 0.20: "C at the stationary store."
 w/tl1p2-l37.wav	thu-lai	C. The deadline was extended.	ASR thứ hai cũng không khớp: WER 0.20: "See, the deadline was extended."
