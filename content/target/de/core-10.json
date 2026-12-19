@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "de",
  "variant": "de-DE",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 de_50k",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
@@ -493,7 +493,7 @@
    "pos": "adv",
    "ipa": "ˈeːbən",
    "gl": {
-    "vi": "exactly",
+    "vi": "đúng là",
     "en": "just, exactly",
     "es": "justo",
     "pt": "exatamente",
@@ -503,7 +503,7 @@
     "th": "พอดี",
     "zh": "恰好",
     "ja": "ちょうど",
-    "ko": "그냥",
+    "ko": "바로",
     "hi": "सिर्फ, ठीक",
     "ar": "فقط، بالضبط",
     "ru": "ровно",
@@ -1330,5 +1330,14 @@
     "spot": true
    }
   }
- ]
+ ],
+ "review": {
+  "by": "sonnet-review-B",
+  "at": "2026-12-19",
+  "checked": 77,
+  "fixed": 4,
+  "dropped": 0,
+  "sample": 77,
+  "note": "mẫu mỗi 6 từ trên toàn bộ lõi; lỗi de 4/77 (gl rải rác); cổng cơ học build --check xanh"
+ }
 }

@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "de",
  "variant": "de-DE",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 de_50k",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
@@ -257,7 +257,7 @@
     "vi": "đúng lúc",
     "en": "just / straight",
     "es": "justo",
-    "pt": "exatamente",
+    "pt": "agora mesmo",
     "fr": "juste",
     "de": "gerade",
     "id": "baru saja",
@@ -265,9 +265,9 @@
     "zh": "正好",
     "ja": "ちょうど",
     "ko": "바로",
-    "hi": "सिर्फ",
-    "ar": "فقط",
-    "ru": "прямо",
+    "hi": "अभी-अभी",
+    "ar": "للتو",
+    "ru": "только что",
     "tr": "tam"
    },
    "ex": {
@@ -1085,5 +1085,14 @@
     ]
    }
   }
- ]
+ ],
+ "review": {
+  "by": "sonnet-review-B",
+  "at": "2026-12-19",
+  "checked": 77,
+  "fixed": 4,
+  "dropped": 0,
+  "sample": 77,
+  "note": "mẫu mỗi 6 từ trên toàn bộ lõi; lỗi de 4/77 (gl rải rác); cổng cơ học build --check xanh"
+ }
 }

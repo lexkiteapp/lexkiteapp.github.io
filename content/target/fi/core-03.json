@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "fi",
  "variant": "fi-FI",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 fi_50k",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/fi/fi_50k.txt",
@@ -3413,5 +3413,14 @@
     ]
    }
   }
- ]
+ ],
+ "review": {
+  "by": "sonnet-review-B",
+  "at": "2026-12-19",
+  "checked": 45,
+  "fixed": 0,
+  "dropped": 0,
+  "sample": 45,
+  "note": "mẫu mỗi 6 từ trên toàn bộ lõi; lỗi de 4/77 (gl rải rác); cổng cơ học build --check xanh"
+ }
 }
