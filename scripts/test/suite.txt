@@ -100,6 +100,7 @@ node scripts/test/pron-gop.mjs
 node scripts/test/pron-pairs.mjs
 node scripts/test/pron-coach.mjs
 node scripts/test/pron-shadow.mjs
+node scripts/test/pron-wrong.mjs
 node scripts/test/call-engine.mjs
 node scripts/test/call-rt.mjs
 node scripts/test/feedback-eval.mjs
@@ -679,6 +680,7 @@ node scripts/test/gate-checks.mjs
 node scripts/test/empty-kit.mjs
 node scripts/vocab-img/empty-kit-css.mjs --check
 node scripts/test/match-v2.mjs
+node scripts/test/long-audio.mjs
 node scripts/test/syn-tier-data.mjs
 node scripts/test/day-loop-data.mjs
 node scripts/test/pron-l1-data.mjs
@@ -689,3 +691,4 @@ node scripts/test/muse-hoi-thoai-data.mjs
 node scripts/test/opt-letter.mjs
 node scripts/test/usage-vi-data.mjs
 node scripts/test/mini10.mjs
+node scripts/test/xplan.mjs
