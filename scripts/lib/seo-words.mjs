@@ -3,6 +3,7 @@
 // Chỉ đọc nguồn (kho từ, web/packs, web/js/notes, web/cpack/usage, WordNet, bài mẫu Writing/Speaking); không ghi file. N: SEO_N_MAIN (1500), SEO_N_PRIORITY (650: ngôn ngữ thị trường CPM cao, functions/api/_cpm.js), SEO_N_OTHER (400).
 // indexable(l, e) = đúng điều kiện build-seo-pages dùng cho robots: trong tập idxW (không mỏng, không trùng trang từ điển) VÀ đạt DEPTH_MIN.
 import fs from 'node:fs'; import vm from 'node:vm';
+import { readJson, listAny, existsAny } from './gz.mjs';
 import { loadBrowserIndex } from '../lexicon/shards.mjs';
 import { seoPic } from '../lexicon/img.mjs';
 import { loadVocab } from './seo-data.mjs';
@@ -22,7 +23,7 @@ const LKV = globalThis.self.LK_VERBS;
 
 const N_MAIN = +(process.env.SEO_N_MAIN || 1500), N_OTHER = +(process.env.SEO_N_OTHER || 400), N_PRIORITY = +(process.env.SEO_N_PRIORITY || 650);
 
-export const J = f => JSON.parse(fs.readFileSync(f, 'utf8'));
+export const J = readJson;
 export const RTL = new Set(['ar']);
 export const slugOf = w => String(w).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 export const gpos = p => { p = String(p || '').toLowerCase(); return /^(n|noun)\b/.test(p) ? 'n' : /^(phr ?v|phrasal)/.test(p) ? 'phrv' : /^(v|verb)\b/.test(p) ? 'v' : /^adj/.test(p) ? 'adj' : /^adv/.test(p) ? 'adv' : /^idiom/.test(p) ? 'idiom' : /^(phr|phrase|expr)/.test(p) ? 'phr' : /^prep/.test(p) ? 'prep' : /^conj/.test(p) ? 'conj' : /^pron/.test(p) ? 'pron' : p; };
@@ -44,7 +45,7 @@ const notes = {}; for (const f of fs.readdirSync('web/js/notes').filter(f => f.e
 // Ghi chú dùng từ + ví dụ có bản dịch do người/AI soạn rồi chấm độc lập (content/dict/enrich/<lang>.json = { từ: { n, x: [[câu EN, bản dịch]] } }; cổng scripts/test/dict-enrich.mjs).
 // Là NỘI DUNG THẬT làm trang đủ DEPTH_MIN (không hạ ngưỡng); chọn từ theo số đo GSC (scripts/dict/enrich-queue.mjs).
 // Lô mở rộng (§13) ghi ở enrich/<lang>-bN.json (cùng định dạng) → không đụng file của lô làm giàu khác; gộp ở đây và ở cổng dict-enrich.
-export const enrichFiles = l => fs.readdirSync('content/dict/enrich').filter(f => f === `${l}.json` || (f.startsWith(`${l}-b`) && f.endsWith('.json'))).sort();
+export const enrichFiles = l => listAny('content/dict/enrich').filter(f => f === `${l}.json` || (f.startsWith(`${l}-b`) && f.endsWith('.json'))).sort();
 export const ENR = Object.fromEntries(LANGS.map(l => [l, Object.assign({}, ...enrichFiles(l).map(f => J(`content/dict/enrich/${f}`)))]));
 const gloss = (l, e) => { const p = packs[l], k = e.word.toLowerCase(); return (p && (p[k + '#' + gpos(e.pos)] || p[k])) || null; };
 
@@ -66,7 +67,7 @@ const mainRanked = all.slice(0, N_MAIN);
 // Mở rộng kho (docs/SEO-DICT-PAGES.md §13): từ ngoài top N_MAIN do content/dict/add/pool-ext.json chọn (theo GSC/tần suất/IELTS-TOEIC), mỗi từ có dữ liệu tự viết trong add/*-bN.json.
 // Thêm CUỐI danh sách, không đếm vào N_MAIN/N_PRIORITY/N_OTHER → các trang hiện có không đổi thứ tự, không đổi URL.
 const EXT_F = 'content/dict/add/pool-ext.json';
-const extWords = fs.existsSync(EXT_F) ? J(EXT_F).words || [] : [];
+const extWords = existsAny(EXT_F) ? J(EXT_F).words || [] : [];
 const byWord = new Map(all.map(e => [e.word.toLowerCase(), e]));
 const mainSet = new Set(mainRanked);
 const extRanked = extWords.map(w => byWord.get(String(w).toLowerCase())).filter(e => e && !mainSet.has(e));

@@ -1,10 +1,11 @@
 // Cổng "200/200": mọi từ thí điểm (n=200) đạt ngưỡng index ở en + vi; dữ liệu bổ sung content/dict/add/* hợp lệ (docs/SEO-DICT-PAGES.md §12).
 import fs from 'node:fs';
 import { build } from '../dict/build.mjs';
+import { readJson, listAny } from '../lib/gz.mjs';
 const r = build({ n: 200, pool: 200, write: false }); let bad = 0;
 const fail = m => { console.error('✗ ' + m); bad++; };
 for (const l of ['en', 'vi']) for (const d of r.pages[l]) if (!d.quality.index) fail(`${l}/${d.word}: điểm ${d.quality.score}, ${d.quality.words} chữ – dưới ngưỡng`);
-const J = f => JSON.parse(fs.readFileSync(f, 'utf8')), addAll = n => Object.assign({}, ...fs.readdirSync('content/dict/add').filter(f => f === `${n}.json` || (f.startsWith(`${n}-b`) && f.endsWith('.json'))).sort().map(f => J(`content/dict/add/${f}`))), W = addAll('words'), VI = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
+const J = readJson, addAll = n => Object.assign({}, ...listAny('content/dict/add').filter(f => f === `${n}.json` || (f.startsWith(`${n}-b`) && f.endsWith('.json'))).sort().map(f => J(`content/dict/add/${f}`))), W = addAll('words'), VI = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
 for (const l of ['en', 'vi']) for (const [w, x] of Object.entries(addAll(l))) {
   if (w === '_note') continue;
   if (!W[w]) fail(`${l}/${w}: thiếu trong words.json`);
