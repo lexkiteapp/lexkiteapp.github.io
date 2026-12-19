@@ -1,0 +1,894 @@
+{
+ "texts": [
+  {
+   "id": "T6-021",
+   "level": "B2",
+   "kind": "notice",
+   "title": "Factory Maintenance Closure Next Week",
+   "text": "All machines in the north workshop must be switched off -----(1)----- the maintenance team begins its inspection on Monday morning. Engineers will replace worn belts, clean the cooling units, and test every safety switch -----(2)----- during the four-day closure. Production orders already confirmed for this week will be completed at our smaller south workshop instead of here. Supervisors should move essential tools to the storage room -----(3)----- Sunday afternoon so that nothing blocks the work areas. The canteen and office areas will remain open, although the corridor beside the workshop will be restricted to engineers. Deliveries of spare parts should go to the rear gate, where Carlos will sign for each package on arrival. -----(4)-----. Anyone who needs access during the closure should ask the duty supervisor for permission first. Ordinary production will resume on Friday morning once managers confirm that all the equipment is completely safe again. Thank you for your cooperation.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "during",
+      "between",
+      "before",
+      "under"
+     ],
+     "answer": 2,
+     "cue": "the maintenance team begins",
+     "explain": {
+      "correct": "Máy phải tắt trước khi đội bảo trì bắt đầu kiểm tra vào sáng thứ Hai.",
+      "distractors": [
+       "\"during\" đi với danh từ, không đi với mệnh đề \"the team begins\".",
+       "\"between\" cần hai mốc thời gian, không hợp với mệnh đề này.",
+       "\"under\" chỉ vị trí phía dưới, không chỉ thời điểm trước khi bắt đầu."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "carefully",
+      "careful",
+      "care",
+      "cared"
+     ],
+     "answer": 0,
+     "cue": "test every safety switch",
+     "explain": {
+      "correct": "Cần trạng từ bổ nghĩa cho \"test\" nên đáp án đúng là \"carefully\" (cẩn thận).",
+      "distractors": [
+       "\"careful\" là tính từ, không bổ nghĩa cho động từ \"test\" được.",
+       "\"care\" là danh từ hoặc động từ, không đứng ở vị trí trạng từ này.",
+       "\"cared\" là động từ quá khứ, không bổ nghĩa cho \"test\" được."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "since",
+      "during",
+      "between",
+      "by"
+     ],
+     "answer": 3,
+     "cue": "Sunday afternoon",
+     "explain": {
+      "correct": "\"by Sunday afternoon\" nghĩa là chậm nhất chiều Chủ nhật, hợp với hạn chót di chuyển dụng cụ.",
+      "distractors": [
+       "\"since Sunday\" chỉ việc kéo dài từ Chủ nhật trong quá khứ.",
+       "\"during\" đi với khoảng thời gian, không đi với một buổi cụ thể.",
+       "\"between\" cần hai mốc, chẳng hạn between Saturday and Sunday."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "sentence",
+     "options": [
+      "The canteen will serve a special lunch for visitors on Friday.",
+      "Workers must not enter the closed hall while engineers are testing the machines.",
+      "Several new workers joined the company at the beginning of this month.",
+      "The south workshop recently bought two trucks for deliveries to customers."
+     ],
+     "answer": 1,
+     "cue": "Anyone who needs access during the closure",
+     "explain": {
+      "correct": "Câu sau nói ai cần vào phải xin phép, nên câu điền phải cấm công nhân tự ý vào xưởng đóng cửa.",
+      "distractors": [
+       "Bữa trưa đặc biệt ở căng tin không liên quan tới câu sau về xin phép vào khu đóng cửa.",
+       "Nhân viên mới gia nhập công ty không giải thích được việc phải xin phép vào.",
+       "Xe tải giao hàng không liên quan tới việc vào khu vực đang đóng cửa."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-022",
+   "level": "B2",
+   "kind": "announcement",
+   "title": "Hotel Renovation Notice for Guests",
+   "text": "During the renovation, guest rooms on the third floor will be unavailable -----(1)----- new bathrooms are installed in each room. -----(2)-----. Guests staying on those floors may hear some noise between nine and five each day. To reduce disturbance, noisy work will be limited -----(3)----- weekdays and will stop before the evening meal service begins. The reception desk will move temporarily to the small office beside the main entrance downstairs. Workers will use the service stairs, so the guest elevator will remain available for visitors. Breakfast will still be served in the usual dining room, and room prices will not change during the work. If the noise disturbs you, please contact reception, and we will offer you a -----(4)----- room on another floor. We apologize for any inconvenience and thank you for your patience while we improve our hotel for future guests.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "while",
+      "during",
+      "between",
+      "under"
+     ],
+     "answer": 0,
+     "cue": "new bathrooms are installed",
+     "explain": {
+      "correct": "\"while\" nối hai việc diễn ra đồng thời: phòng không dùng được trong lúc lắp phòng tắm mới.",
+      "distractors": [
+       "\"during\" đi với danh từ, không đi với mệnh đề \"new bathrooms are installed\".",
+       "\"between\" cần hai mốc, không hợp với mệnh đề phía sau chỗ trống.",
+       "\"under\" chỉ vị trí phía dưới, không diễn tả thời gian đồng thời."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "sentence",
+     "options": [
+      "Our restaurant has added several vegetarian dishes to its evening menu.",
+      "Tickets for the city theater can be purchased at the front desk.",
+      "All other floors will remain open throughout the renovation period.",
+      "The hotel garden is a popular place for wedding photographs in summer."
+     ],
+     "answer": 2,
+     "cue": "Guests staying on those floors",
+     "explain": {
+      "correct": "Câu sau nhắc \"those floors\" nên câu điền phải nói các tầng còn lại vẫn mở cửa.",
+      "distractors": [
+       "Món ăn chay mới không tạo tiền đề cho \"those floors\" ở câu sau.",
+       "Vé nhà hát không liên quan tới tiếng ồn ở các tầng còn lại.",
+       "Khu vườn khách sạn không giải thích được câu sau về khách ở các tầng đó."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "at",
+      "to",
+      "with",
+      "by"
+     ],
+     "answer": 1,
+     "cue": "noisy work will be limited",
+     "explain": {
+      "correct": "Cụm cố định \"be limited to\" nghĩa là bị giới hạn trong phạm vi ngày thường.",
+      "distractors": [
+       "\"limited at weekdays\" không phải cụm cố định; giới từ đúng phải là \"to\".",
+       "\"limited with weekdays\" sai giới từ trong cụm \"limited to\" quen thuộc.",
+       "\"limited by weekdays\" nghe như bị giới hạn bởi ngày thường, sai nghĩa."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "quietness",
+      "quietly",
+      "quieten",
+      "quieter"
+     ],
+     "answer": 3,
+     "cue": "If the noise disturbs you",
+     "explain": {
+      "correct": "Khách bị tiếng ồn làm phiền nên được đề nghị phòng yên tĩnh hơn, tức \"quieter\".",
+      "distractors": [
+       "\"quietness\" là danh từ, không bổ nghĩa cho danh từ \"room\" được.",
+       "\"quietly\" là trạng từ, không đứng trước danh từ \"room\" được.",
+       "\"quieten\" là động từ, không hợp vị trí tính từ trước \"room\"."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-023",
+   "level": "B2",
+   "kind": "announcement",
+   "title": "Annual Job Fair Invitation",
+   "text": "Local employers will meet job seekers at the community center during our annual job fair next Saturday morning. Visitors should bring several copies of their resume because many companies will accept applications -----(1)----- the event. Workshops on interview skills will be held in Room B, and seats will be given to visitors -----(2)----- arrive early. -----(3)-----. This helps organizers estimate attendance and plan enough seating for the afternoon workshops. Company representatives will explain current vacancies and answer questions about training, pay, and opportunities for -----(4)-----. Employers from health care, retail, banking, and manufacturing will attend, so visitors should allow plenty of time. Emma, our careers adviser, will offer free advice on improving resumes and preparing answers for common interview questions. Doors open at nine in the morning, and the final workshop finishes at four in the afternoon.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "while",
+      "between",
+      "under",
+      "during"
+     ],
+     "answer": 3,
+     "cue": "accept applications",
+     "explain": {
+      "correct": "\"during the event\" nghĩa là trong suốt sự kiện, hợp với việc nhận hồ sơ tại chỗ.",
+      "distractors": [
+       "\"while the event\" sai vì \"while\" cần mệnh đề có động từ phía sau.",
+       "\"between\" cần hai mốc thời gian, không đi với một sự kiện đơn lẻ.",
+       "\"under the event\" không diễn tả thời gian diễn ra sự kiện được."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "which",
+      "who",
+      "whom",
+      "whose"
+     ],
+     "answer": 1,
+     "cue": "seats will be given to visitors",
+     "explain": {
+      "correct": "Đại từ quan hệ làm chủ ngữ thay cho \"visitors\" chỉ người phải là \"who\".",
+      "distractors": [
+       "\"which\" dùng cho vật, không thay cho danh từ chỉ người \"visitors\".",
+       "\"whom\" là tân ngữ, không làm chủ ngữ cho động từ \"arrive\".",
+       "\"whose\" chỉ sở hữu, không hợp với động từ \"arrive\" ngay sau đó."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "sentence",
+     "options": [
+      "Parking charges at the community center will double from next month.",
+      "Most employers at the fair are looking for experienced engineers only.",
+      "Registration is free, but visitors are asked to sign in at the entrance desk.",
+      "A free lunch will be served to every visitor in the main hall."
+     ],
+     "answer": 2,
+     "cue": "This helps organizers estimate attendance",
+     "explain": {
+      "correct": "Việc ký tên khi vào giúp ước tính số người tham dự, nên câu điền phải nói về đăng ký.",
+      "distractors": [
+       "Phí đỗ xe tăng không giải thích việc ban tổ chức ước tính số người tham dự.",
+       "Việc chỉ tuyển kỹ sư không liên quan tới ước tính lượng khách tham dự.",
+       "Bữa trưa miễn phí không tạo căn cứ cho việc ước tính số người đến."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "promotion",
+      "promote",
+      "promoted",
+      "promotes"
+     ],
+     "answer": 0,
+     "cue": "opportunities for",
+     "explain": {
+      "correct": "Sau \"opportunities for\" cần danh từ \"promotion\" nghĩa là cơ hội thăng tiến.",
+      "distractors": [
+       "\"promote\" là động từ, không đứng sau giới từ \"for\" ở đây.",
+       "\"promoted\" là dạng quá khứ, không làm danh từ sau \"for\" được.",
+       "\"promotes\" là động từ ngôi thứ ba, không hợp sau giới từ \"for\"."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-024",
+   "level": "B2",
+   "kind": "email",
+   "title": "Updated Delivery Schedule for Stores",
+   "text": "-----(1)-----. Under the new schedule, your store will receive deliveries on Tuesdays and Fridays each week. Please place orders by noon on the day -----(2)----- each delivery so warehouse staff can prepare the boxes. Morning deliveries will arrive between eight and eleven, although heavy traffic may occasionally cause a short delay. If a delivery is delayed by severe weather, the driver will telephone the store -----(3)----- soon as possible. Frozen goods will travel in a separate vehicle to keep them at a safe temperature throughout the journey. Store managers should check each box carefully and report any damaged items -----(4)----- twenty-four hours. The old Monday delivery will stop, so please adjust your ordering habits before the new schedule begins next week. If you have questions about the change, please contact James in the logistics office during normal working hours.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "sentence",
+     "options": [
+      "The warehouse walls will be painted light blue during the summer holidays.",
+      "We are changing our delivery days to make routes shorter and more reliable for every store.",
+      "All our drivers will receive new uniforms at the beginning of next month.",
+      "Prices of several popular products will rise slightly later this year."
+     ],
+     "answer": 1,
+     "cue": "Under the new schedule",
+     "explain": {
+      "correct": "Câu sau nói \"lịch mới\" nên câu điền phải thông báo việc thay đổi ngày giao hàng.",
+      "distractors": [
+       "Màu sơn kho hàng không dẫn tới lịch giao hàng mới ở câu sau.",
+       "Đồng phục tài xế mới không liên quan tới ngày giao hàng thay đổi.",
+       "Giá sản phẩm tăng không giải thích được lịch giao hàng mới phía sau."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "during",
+      "between",
+      "under",
+      "before"
+     ],
+     "answer": 3,
+     "cue": "place orders by noon",
+     "explain": {
+      "correct": "Phải đặt hàng vào trưa ngày trước mỗi chuyến giao để kho kịp chuẩn bị.",
+      "distractors": [
+       "Đặt hàng vào trưa ngày giao hàng thì quá muộn để kho chuẩn bị hộp.",
+       "\"between each delivery\" sai vì \"between\" cần hai mốc rõ ràng.",
+       "\"under each delivery\" không diễn tả quan hệ thời gian trước sau."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "as",
+      "so",
+      "more",
+      "most"
+     ],
+     "answer": 0,
+     "cue": "soon as possible",
+     "explain": {
+      "correct": "Cụm cố định \"as soon as possible\" nghĩa là càng sớm càng tốt.",
+      "distractors": [
+       "Cụm cố định là \"as soon as possible\", không dùng \"so soon as\".",
+       "\"more soon as possible\" sai cấu trúc so sánh quen thuộc trong tiếng Anh.",
+       "\"most soon as possible\" không phải cụm cố định đúng ngữ pháp."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "between",
+      "under",
+      "within",
+      "since"
+     ],
+     "answer": 2,
+     "cue": "report any damaged items",
+     "explain": {
+      "correct": "\"within twenty-four hours\" nghĩa là trong vòng hai mươi bốn giờ, hợp với hạn báo cáo.",
+      "distractors": [
+       "\"between twenty-four hours\" sai vì thiếu mốc thứ hai đi kèm.",
+       "\"under twenty-four hours\" không diễn tả hạn chót báo cáo hàng hỏng.",
+       "\"since\" chỉ mốc quá khứ, không hợp với khoảng hạn hai mươi bốn giờ."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-025",
+   "level": "B2",
+   "kind": "advertisement",
+   "title": "New Exhibition at City Museum",
+   "text": "Discover how local families lived, worked, and celebrated together -----(1)----- the past one hundred years in our region. The exhibition includes photographs, letters, tools, and clothing -----(2)----- by residents from neighborhoods across the whole region. Children can press buttons to hear recorded stories and try simple games that grandparents played many years ago. Guided tours will leave from the main hall every hour, and school groups can book a special tour -----(3)----- advance. Emma, the museum curator, will give short talks on Saturday afternoons about the most unusual objects on display. The exhibition runs until the end of next month, and the museum opens daily from nine until six. -----(4)-----. Adult tickets can be bought at the entrance desk or reserved through the museum office.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "between",
+      "under",
+      "since",
+      "over"
+     ],
+     "answer": 3,
+     "cue": "past one hundred years",
+     "explain": {
+      "correct": "\"over the past one hundred years\" nghĩa là trong suốt một trăm năm qua.",
+      "distractors": [
+       "\"between the past one hundred years\" sai vì thiếu hai mốc thời gian.",
+       "\"under\" chỉ vị trí phía dưới, không chỉ khoảng thời gian trăm năm.",
+       "\"since the past\" sai cấu trúc; \"since\" cần một mốc thời gian cụ thể."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "donate",
+      "donates",
+      "donated",
+      "donating"
+     ],
+     "answer": 2,
+     "cue": "by residents",
+     "explain": {
+      "correct": "Cụm \"donated by residents\" là bị động rút gọn: đồ vật được cư dân quyên tặng.",
+      "distractors": [
+       "\"clothing donate by residents\" sai vì cần dạng bị động rút gọn.",
+       "\"donates\" là động từ ngôi thứ ba, không hợp cấu trúc bị động này.",
+       "\"clothing donating by residents\" sai nghĩa vì quần áo không tự quyên tặng."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "by"
+     ],
+     "answer": 0,
+     "cue": "book a special tour",
+     "explain": {
+      "correct": "Cụm cố định \"in advance\" nghĩa là đặt trước, hợp với việc đặt tour cho trường học.",
+      "distractors": [
+       "Cụm cố định là \"in advance\", không dùng \"at advance\" trong tiếng Anh.",
+       "\"on advance\" không phải cụm cố định chỉ việc đặt trước.",
+       "\"by advance\" sai giới từ; đặt tour trước phải dùng \"in advance\"."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "sentence",
+     "options": [
+      "The museum cafe serves sandwiches, cakes, and hot drinks throughout the day.",
+      "Admission is free for children under twelve when they visit with an adult.",
+      "Visitors can buy postcards and books about local history in the gift shop.",
+      "A large parking area for buses is located behind the museum building."
+     ],
+     "answer": 1,
+     "cue": "Adult tickets can be bought",
+     "explain": {
+      "correct": "Câu sau nói vé người lớn nên câu trước phải nói trẻ em được vào miễn phí.",
+      "distractors": [
+       "Quán cà phê bảo tàng không tạo tương phản với vé người lớn ở câu sau.",
+       "Quà lưu niệm không liên quan tới việc mua vé người lớn phía sau.",
+       "Bãi đỗ xe buýt không giải thích được thông tin vé người lớn tiếp theo."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-026",
+   "level": "B2",
+   "kind": "letter",
+   "title": "Your New Rental Agreement",
+   "text": "Thank you for choosing our apartment; this letter explains the main terms of your rental agreement -----(1)----- you sign it. -----(2)-----. You will need to arrange those two services yourself before moving into the apartment. The lease lasts twelve months, and either side must give two months of notice before ending it early. A deposit equal to one month's rent must be paid -----(3)----- the keys are given to you. Please keep the apartment clean and report any problems with the plumbing or heating -----(4)-----. Smoking is not permitted inside the building, although tenants may use the small garden behind the house. If an appliance stops working through normal use, the landlord will arrange and pay for its repair. Please sign both copies of the agreement and return one copy to our office this week.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "during",
+      "before",
+      "between",
+      "under"
+     ],
+     "answer": 1,
+     "cue": "you sign it",
+     "explain": {
+      "correct": "Thư giải thích điều khoản trước khi người thuê ký hợp đồng thuê nhà.",
+      "distractors": [
+       "\"during you sign it\" sai vì \"during\" không đi với mệnh đề.",
+       "\"between you sign it\" không diễn tả quan hệ thời gian trước sau.",
+       "\"under you sign it\" hoàn toàn sai nghĩa và sai cấu trúc câu."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "sentence",
+     "options": [
+      "The monthly rent includes water and heating but does not include electricity or internet service.",
+      "Parking spaces behind the building are available for an extra monthly charge.",
+      "Small pets are welcome in the apartment with the landlord's written permission.",
+      "The landlord will repaint the living room before the next tenant arrives."
+     ],
+     "answer": 0,
+     "cue": "arrange those two services yourself",
+     "explain": {
+      "correct": "\"those two services\" chỉ điện và internet, hai dịch vụ không gồm trong tiền thuê.",
+      "distractors": [
+       "Chỗ đỗ xe thu phí không tạo tiền đề cho \"those two services\" phía sau.",
+       "Việc nuôi thú cưng không liên quan tới hai dịch vụ phải tự sắp xếp.",
+       "Sơn lại phòng khách không giải thích được hai dịch vụ ở câu sau."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "during",
+      "between",
+      "when",
+      "under"
+     ],
+     "answer": 2,
+     "cue": "keys are given",
+     "explain": {
+      "correct": "Tiền đặt cọc phải trả khi chìa khóa được trao cho người thuê nhà.",
+      "distractors": [
+       "\"during the keys are given\" sai vì \"during\" không đi với mệnh đề.",
+       "\"between the keys are given\" không diễn tả thời điểm nhận chìa khóa.",
+       "\"under the keys are given\" sai cả nghĩa lẫn cấu trúc ngữ pháp."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "prompt",
+      "promptness",
+      "prompted",
+      "promptly"
+     ],
+     "answer": 3,
+     "cue": "report any problems",
+     "explain": {
+      "correct": "Cần trạng từ \"promptly\" bổ nghĩa cho \"report\": báo sự cố ngay lập tức.",
+      "distractors": [
+       "\"prompt\" là tính từ, không bổ nghĩa cho động từ \"report\" được.",
+       "\"promptness\" là danh từ, không đứng cuối câu bổ nghĩa cho \"report\".",
+       "\"prompted\" là động từ quá khứ, không hợp vị trí trạng từ này."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-027",
+   "level": "B2",
+   "kind": "memo",
+   "title": "Free Health Screening for Staff",
+   "text": "All employees are invited to a free health screening in the training room -----(1)----- Wednesday and Thursday. Nurses will check blood pressure, vision, and weight, and they will give each person a short written -----(2)-----. -----(3)-----. Please choose a time that does not conflict with important meetings or customer appointments. Results are completely confidential and will never be shared with managers or other employees in the company. If you wear glasses, please bring them with you so the vision test gives an accurate result. There is no need to stop eating before the screening, although drinking plenty of water is recommended. If you cannot attend your appointment, please cancel it -----(4)----- that another employee can take your place.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "under"
+     ],
+     "answer": 2,
+     "cue": "Wednesday and Thursday",
+     "explain": {
+      "correct": "Ngày cụ thể trong tuần đi với giới từ \"on\": on Wednesday and Thursday.",
+      "distractors": [
+       "\"at Wednesday\" sai giới từ; ngày trong tuần phải đi với \"on\".",
+       "\"in Wednesday\" sai giới từ; \"in\" dùng cho tháng hoặc năm.",
+       "\"under Wednesday\" không diễn tả thời gian diễn ra buổi khám."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "reporting",
+      "reported",
+      "reporters",
+      "report"
+     ],
+     "answer": 3,
+     "cue": "short written",
+     "explain": {
+      "correct": "Sau tính từ \"written\" cần danh từ \"report\": bản báo cáo ngắn bằng văn bản.",
+      "distractors": [
+       "\"a short written reporting\" sai vì cần danh từ đếm được \"report\".",
+       "\"a written reported\" sai vì \"reported\" không làm danh từ chính được.",
+       "\"reporters\" chỉ người đưa tin, không phải bản kết quả khám sức khỏe."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "sentence",
+     "options": [
+      "The cafeteria will offer healthier salads and soups starting next week.",
+      "Appointments will last about fifteen minutes and should be booked through the personnel office.",
+      "New exercise equipment has been installed in the small staff gym.",
+      "Employees may take up to three weeks of holiday each year."
+     ],
+     "answer": 1,
+     "cue": "Please choose a time",
+     "explain": {
+      "correct": "Câu sau bảo chọn giờ nên câu điền phải nói về đặt lịch hẹn khám.",
+      "distractors": [
+       "Thực đơn căng tin lành mạnh không dẫn tới việc chọn giờ ở câu sau.",
+       "Thiết bị tập gym mới không liên quan tới việc chọn thời gian khám.",
+       "Kỳ nghỉ hằng năm không tạo tiền đề cho việc chọn giờ khám sức khỏe."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "so",
+      "because",
+      "although",
+      "unless"
+     ],
+     "answer": 0,
+     "cue": "another employee can take",
+     "explain": {
+      "correct": "Cấu trúc \"so that\" chỉ mục đích: hủy lịch để nhân viên khác lấy chỗ.",
+      "distractors": [
+       "\"because that\" sai cấu trúc; mệnh đề mục đích cần \"so that\".",
+       "\"although that\" không diễn tả mục đích nhường chỗ cho người khác.",
+       "\"unless that\" sai cấu trúc và đảo ngược ý nghĩa của câu."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-028",
+   "level": "B2",
+   "kind": "article",
+   "title": "New Branch Opens Downtown",
+   "text": "-----(1)-----. The new shop will employ eighteen people and will sell bread, cakes, and light lunches. The owners chose the location because thousands of office workers pass the building -----(2)----- day on their way to work. Inside, customers will find comfortable seating, free drinking water, and a counter designed -----(3)----- quick takeaway orders. James, who managed the company's first shop, will train the new team during its opening month downtown. Most ingredients will come from nearby farms, and unsold bread will be donated to a local charity each evening. To celebrate the opening, the first one hundred customers will receive a free pastry -----(4)----- their coffee. The branch will open from seven in the morning until eight in the evening, seven days a week. Neighbors have welcomed the shop, saying the street needed an affordable place for breakfast and lunch.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "sentence",
+     "options": [
+      "A family-owned bakery chain will open its newest branch in the downtown shopping district next month.",
+      "The city council plans to repair several roads in the downtown area.",
+      "Farmers sell fresh vegetables at the market every Saturday morning downtown.",
+      "Office rents in the shopping district have risen steadily in recent years."
+     ],
+     "answer": 0,
+     "cue": "The new shop will employ",
+     "explain": {
+      "correct": "Câu sau nói \"cửa hàng mới\" nên câu điền phải thông báo mở chi nhánh bánh mới.",
+      "distractors": [
+       "Sửa đường của hội đồng thành phố không tạo tiền đề cho \"the new shop\".",
+       "Chợ nông sản thứ Bảy không liên quan tới cửa hàng mới ở câu sau.",
+       "Giá thuê văn phòng tăng không giải thích được nhân viên của cửa hàng mới."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "many",
+      "every",
+      "much",
+      "few"
+     ],
+     "answer": 1,
+     "cue": "pass the building",
+     "explain": {
+      "correct": "\"every day\" nghĩa là mỗi ngày, hợp với dòng nhân viên văn phòng đi qua.",
+      "distractors": [
+       "\"many day\" sai ngữ pháp vì \"many\" cần danh từ số nhiều phía sau.",
+       "\"much day\" sai vì \"much\" dùng cho danh từ không đếm được.",
+       "\"few day\" sai ngữ pháp và nghĩa cũng không hợp với hàng nghìn người."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "at",
+      "under",
+      "between",
+      "for"
+     ],
+     "answer": 3,
+     "cue": "quick takeaway orders",
+     "explain": {
+      "correct": "\"designed for\" chỉ mục đích: quầy được thiết kế cho đơn mang đi nhanh.",
+      "distractors": [
+       "\"designed at quick orders\" sai giới từ chỉ mục đích của quầy hàng.",
+       "\"designed under quick orders\" không diễn tả mục đích phục vụ mang đi.",
+       "\"designed between quick orders\" sai cả nghĩa lẫn cấu trúc câu."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "between",
+      "under",
+      "with",
+      "during"
+     ],
+     "answer": 2,
+     "cue": "free pastry",
+     "explain": {
+      "correct": "Bánh ngọt miễn phí được tặng kèm với cà phê nên giới từ đúng là \"with\".",
+      "distractors": [
+       "\"between their coffee\" sai vì \"between\" cần hai đối tượng rõ ràng.",
+       "\"under their coffee\" chỉ vị trí phía dưới cốc cà phê, sai nghĩa.",
+       "\"during their coffee\" không diễn tả bánh tặng kèm cùng cà phê."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-029",
+   "level": "B2",
+   "kind": "information",
+   "title": "Ordering Groceries Online Made Easy",
+   "text": "Our new online ordering system allows customers to buy groceries from home at any time -----(1)----- day or night. After choosing your items, check the list carefully before you -----(2)----- your payment details on the final page. If an item is unavailable, we will suggest a similar product or remove it -----(3)----- your bill automatically. Fresh fruit, vegetables, and meat are selected on the morning of delivery by experienced store staff members. There is a small delivery charge for orders under thirty dollars, but larger orders are delivered completely free. If anything arrives damaged, contact our help desk and we will refund the item without any argument. -----(4)-----. Drivers will send a message when they are on their way to your home.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "in",
+      "of",
+      "for",
+      "by"
+     ],
+     "answer": 1,
+     "cue": "any time",
+     "explain": {
+      "correct": "Cụm cố định \"at any time of day or night\" nghĩa là bất cứ lúc nào ngày đêm.",
+      "distractors": [
+       "\"any time in day or night\" sai cụm cố định \"time of day\".",
+       "\"any time for day or night\" không phải cách diễn đạt đúng trong tiếng Anh.",
+       "\"any time by day or night\" sai giới từ trong cụm cố định này."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "entry",
+      "enters",
+      "entering",
+      "enter"
+     ],
+     "answer": 3,
+     "cue": "payment details",
+     "explain": {
+      "correct": "Sau \"before you\" cần động từ nguyên thể \"enter\": nhập thông tin thanh toán.",
+      "distractors": [
+       "\"before you entry\" sai vì sau chủ ngữ \"you\" cần động từ \"enter\".",
+       "\"before you enters\" sai hòa hợp chủ ngữ vì chủ ngữ là \"you\".",
+       "\"before you entering\" sai cấu trúc; cần động từ nguyên thể \"enter\"."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "from",
+      "between",
+      "under",
+      "during"
+     ],
+     "answer": 0,
+     "cue": "remove it",
+     "explain": {
+      "correct": "Động từ \"remove\" đi với \"from\": loại món hàng khỏi hóa đơn của khách.",
+      "distractors": [
+       "\"remove it between your bill\" sai giới từ chỉ việc loại khỏi hóa đơn.",
+       "\"remove it under your bill\" chỉ vị trí phía dưới, hoàn toàn sai nghĩa.",
+       "\"remove it during your bill\" không diễn tả việc trừ khỏi hóa đơn."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "sentence",
+     "options": [
+      "Our store shelves are restocked every evening after the shop closes.",
+      "Simple recipes using seasonal vegetables are printed on the back of receipts.",
+      "You can choose a delivery time that suits your schedule during the checkout process.",
+      "Loyalty points can be exchanged for discounts on selected household products."
+     ],
+     "answer": 2,
+     "cue": "Drivers will send a message",
+     "explain": {
+      "correct": "Câu sau nói tài xế nhắn tin nên câu điền phải nói về chọn giờ giao hàng.",
+      "distractors": [
+       "Việc xếp lại kệ hàng không dẫn tới tài xế nhắn tin ở câu sau.",
+       "Công thức nấu ăn trên hóa đơn không liên quan tới tài xế giao hàng.",
+       "Điểm tích lũy đổi giảm giá không tạo tiền đề cho tin nhắn của tài xế."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-030",
+   "level": "B2",
+   "kind": "email",
+   "title": "Invitation to Staff Awards Ceremony",
+   "text": "You are warmly invited to our annual staff awards ceremony in the main hall -----(1)----- Friday evening. -----(2)-----. Winners will be announced during the ceremony, and each will receive a certificate and a small gift. Doors open at six, dinner will be served at seven, and Carlos will host the evening program. Please reply to Emma by Tuesday so we know how many seats and meals to -----(3)-----. Guests may bring one family member, but children must remain with an adult -----(4)----- the event. A photographer will take pictures of each winner, and copies will be shared with all staff afterwards. Dress is smart casual, so there is no need to wear a suit or formal evening clothes. We hope you can join us to celebrate the hard work of colleagues across every department.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "under"
+     ],
+     "answer": 2,
+     "cue": "Friday evening",
+     "explain": {
+      "correct": "Buổi tối của một ngày cụ thể đi với \"on\": on Friday evening.",
+      "distractors": [
+       "\"at Friday evening\" sai giới từ; buổi của ngày cụ thể dùng \"on\".",
+       "\"in Friday evening\" sai vì \"in\" dùng cho buổi nói chung, không kèm ngày.",
+       "\"under Friday evening\" không diễn tả thời gian tổ chức buổi lễ."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "sentence",
+     "options": [
+      "This year, awards will recognize outstanding teamwork, customer service, and creative problem solving across all departments.",
+      "Parking near the main hall will be limited because of road repairs.",
+      "The dinner menu includes chicken, fish, and a vegetarian main course.",
+      "Our offices will close early on Friday for the annual ceremony."
+     ],
+     "answer": 0,
+     "cue": "Winners will be announced",
+     "explain": {
+      "correct": "Câu sau nói công bố người thắng nên câu điền phải giới thiệu các hạng mục giải thưởng.",
+      "distractors": [
+       "Chỗ đỗ xe hạn chế không tạo tiền đề cho người thắng giải ở câu sau.",
+       "Thực đơn bữa tối không liên quan tới việc công bố người thắng giải.",
+       "Văn phòng đóng cửa sớm không giải thích được giải thưởng ở câu tiếp theo."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "preparation",
+      "prepared",
+      "preparing",
+      "prepare"
+     ],
+     "answer": 3,
+     "cue": "seats and meals",
+     "explain": {
+      "correct": "Sau \"to\" cần động từ nguyên thể \"prepare\": chuẩn bị ghế ngồi và bữa ăn.",
+      "distractors": [
+       "\"meals to preparation\" sai vì sau \"to\" cần động từ nguyên thể.",
+       "\"to prepared\" sai cấu trúc; \"to\" đi với động từ nguyên thể \"prepare\".",
+       "\"to preparing\" sai ngữ pháp trong cấu trúc mục đích ở câu này."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "between",
+      "throughout",
+      "under",
+      "since"
+     ],
+     "answer": 1,
+     "cue": "remain with an adult",
+     "explain": {
+      "correct": "Trẻ phải ở cùng người lớn trong suốt sự kiện nên dùng \"throughout the event\".",
+      "distractors": [
+       "\"between the event\" sai vì \"between\" cần hai mốc thời gian rõ ràng.",
+       "\"under the event\" chỉ vị trí phía dưới sự kiện, hoàn toàn sai nghĩa.",
+       "\"since the event\" chỉ thời gian từ sau sự kiện, ngược ý câu."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

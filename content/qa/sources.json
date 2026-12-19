@@ -2,6 +2,7 @@
  "_doc": "Sổ đăng ký MỌI nguồn nội dung học – cổng QA (docs/CONTENT-QA.md, scripts/content-qa/gate.mjs). Thư mục nội dung mới chưa có ở đây → CI đỏ. checks: schema · lexicon · pair (✗/✓) · cefr · judges (2 giám khảo) · translation · spot (≥5%/lô) · reports (tự ẩn). gen=true: có nội dung sinh tự động → bắt buộc judges + translation + spot.",
  "sources": [
   {"id": "irregular-verbs", "paths": ["content/verbs", "web/js/irv"], "owner": "claude", "gen": false, "checks": ["schema", "cefr"], "delegate": ["test/verbs.mjs"], "doc": "docs/LEXICON.md"},
+  {"id": "muse-toeic-reading", "paths": ["content/muse-text/toeic-reading"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/muse-toeic-reading-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "teach-lines", "paths": ["web/cpack/teach"], "owner": "claude", "gen": false, "checks": ["schema", "translation"], "delegate": ["test/teach-lines.mjs"], "doc": "docs/plans/dispatch-queue.md"},
   {"id": "day-loop", "paths": ["content/outcomes"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/day-loop-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "pron-l1-hard", "paths": ["content/pron"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/pron-l1-data.mjs"], "doc": "docs/CONTENT-QA.md"},

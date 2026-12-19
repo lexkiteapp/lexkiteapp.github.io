@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-211",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "The board gave ------- approval to the merger after reviewing the independent valuation.",
+   "options": [
+    "provisionally",
+    "provision",
+    "provisional",
+    "provisionality"
+   ],
+   "answer": 2,
+   "cue": "approval to the merger",
+   "explain": {
+    "correct": "Đáp án 'provisional' đúng vì trước danh từ approval cần tính từ provisional nghĩa tạm thời.",
+    "distractors": [
+     "'provisionally' sai vì là trạng từ, không bổ nghĩa trực tiếp cho danh từ approval.",
+     "'provision' sai vì là danh từ, không đứng trước approval như tính từ.",
+     "'provisionality' sai vì là danh từ trừu tượng, sai loại từ trước approval."
+    ]
+   }
+  },
+  {
+   "id": "T5-212",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "Rarely ------- a contract clause attracted so much scrutiny from the legal team.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "to have"
+   ],
+   "answer": 0,
+   "cue": "Rarely",
+   "explain": {
+    "correct": "Đáp án 'has' đúng vì đảo ngữ sau Rarely với chủ ngữ số ít clause dùng has.",
+    "distractors": [
+     "'have' sai vì dùng cho chủ ngữ số nhiều, clause ở đây số ít.",
+     "'having' sai vì là dạng V-ing, không tạo cấu trúc đảo ngữ hoàn chỉnh.",
+     "'to have' sai vì là nguyên mẫu có to, không đứng sau Rarely như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-213",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "The agreement remains binding ------- both parties unless terminated in writing.",
+   "options": [
+    "over",
+    "among",
+    "across",
+    "on"
+   ],
+   "answer": 3,
+   "cue": "binding",
+   "explain": {
+    "correct": "Đáp án 'on' đúng vì cụm binding on somebody nghĩa là ràng buộc đối với ai.",
+    "distractors": [
+     "'over' sai vì không đi với binding để chỉ bên bị ràng buộc.",
+     "'among' sai vì nghĩa là ở giữa nhiều bên, không hợp cụm binding.",
+     "'across' sai vì nghĩa là băng qua, không hợp quan hệ ràng buộc pháp lý."
+    ]
+   }
+  },
+  {
+   "id": "T5-214",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "The strategy will succeed only ------- regional managers commit resources to its implementation.",
+   "options": [
+    "despite",
+    "if",
+    "whereas",
+    "unless"
+   ],
+   "answer": 1,
+   "cue": "only",
+   "explain": {
+    "correct": "Đáp án 'if' đúng vì cấu trúc only if chỉ điều kiện duy nhất để chiến lược thành công.",
+    "distractors": [
+     "'despite' sai vì sau despite cần cụm danh từ, không phải mệnh đề đầy đủ.",
+     "'whereas' sai vì chỉ tương phản, không diễn tả điều kiện duy nhất.",
+     "'unless' sai vì nghĩa là trừ khi, đảo ngược điều kiện thành công của chiến lược."
+    ]
+   }
+  },
+  {
+   "id": "T5-215",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Each director must disclose any interest that could influence ------- judgment on the transaction.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": 2,
+   "cue": "judgment on the transaction",
+   "explain": {
+    "correct": "Đáp án 'their' đúng vì trước danh từ judgment cần tính từ sở hữu their.",
+    "distractors": [
+     "'they' sai vì là đại từ chủ ngữ, không đứng trước danh từ judgment.",
+     "'them' sai vì là đại từ tân ngữ, không bổ nghĩa cho judgment.",
+     "'theirs' sai vì là sở hữu độc lập, không đứng trước danh từ judgment."
+    ]
+   }
+  },
+  {
+   "id": "T5-216",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The committee decided to ------- the decision until further financial data became available.",
+   "options": [
+    "defer",
+    "defeat",
+    "defend",
+    "deliver"
+   ],
+   "answer": 0,
+   "cue": "until further financial data",
+   "explain": {
+    "correct": "Đáp án 'defer' đúng vì hoãn quyết định đến khi có thêm dữ liệu dùng defer.",
+    "distractors": [
+     "'defeat' sai vì nghĩa là đánh bại, không dùng với việc hoãn quyết định.",
+     "'defend' sai vì nghĩa là bảo vệ, không hợp mốc until chờ dữ liệu.",
+     "'deliver' sai vì nghĩa là đưa ra quyết định, trái ngược việc chờ thêm dữ liệu."
+    ]
+   }
+  },
+  {
+   "id": "T5-217",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The new policy aims to ------- a balance between flexibility and financial control.",
+   "options": [
+    "hit",
+    "beat",
+    "knock",
+    "strike"
+   ],
+   "answer": 3,
+   "cue": "a balance between",
+   "explain": {
+    "correct": "Đáp án 'strike' đúng vì cụm cố định strike a balance nghĩa là cân bằng hai yếu tố.",
+    "distractors": [
+     "'hit' sai vì không có cụm hit a balance với nghĩa cân bằng.",
+     "'beat' sai vì không có cụm beat a balance với nghĩa cân bằng.",
+     "'knock' sai vì không có cụm knock a balance với nghĩa cân bằng."
+    ]
+   }
+  },
+  {
+   "id": "T5-218",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "The revised terms are ------- favorable to suppliers than the original draft was.",
+   "options": [
+    "considerable more",
+    "considerably more",
+    "most",
+    "more considerable"
+   ],
+   "answer": 1,
+   "cue": "than the original draft",
+   "explain": {
+    "correct": "Đáp án 'considerably more' đúng vì trạng từ considerably bổ nghĩa cho more favorable trong so sánh hơn.",
+    "distractors": [
+     "'considerable more' sai vì considerable là tính từ, không bổ nghĩa cho more.",
+     "'most' sai vì là so sánh nhất, không đi với than trong câu.",
+     "'more considerable' sai vì đặt sai vị trí và không tạo dạng so sánh đúng với favorable."
+    ]
+   }
+  },
+  {
+   "id": "T5-219",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The proposal, ------- the board approved unanimously, will take effect next quarter.",
+   "options": [
+    "who",
+    "whose",
+    "which",
+    "what"
+   ],
+   "answer": 2,
+   "cue": "The proposal",
+   "explain": {
+    "correct": "Đáp án 'which' đúng vì mệnh đề quan hệ không xác định chỉ vật proposal dùng which.",
+    "distractors": [
+     "'who' sai vì chỉ người, không dùng cho proposal là vật.",
+     "'whose' sai vì chỉ sở hữu, nhưng sau chỗ trống là chủ ngữ the board.",
+     "'what' sai vì không dùng làm đại từ quan hệ sau danh từ proposal."
+    ]
+   }
+  },
+  {
+   "id": "T5-220",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "------- of the directors objected to the revised compensation package at the meeting.",
+   "options": [
+    "Few",
+    "Little",
+    "Much",
+    "Least"
+   ],
+   "answer": 0,
+   "cue": "of the directors",
+   "explain": {
+    "correct": "Đáp án 'Few' đúng vì directors đếm được số nhiều nên dùng Few chỉ số ít người.",
+    "distractors": [
+     "'Little' sai vì dùng với danh từ không đếm được, không hợp directors.",
+     "'Much' sai vì dùng với danh từ không đếm được, không hợp directors.",
+     "\"Least\" là dạng so sánh nhất, không dùng mở đầu câu với \"of the directors\" như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-221",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Her ------- analysis of the market persuaded investors to support the expansion plan.",
+   "options": [
+    "rigorously",
+    "rigor",
+    "rigorousness",
+    "rigorous"
+   ],
+   "answer": 3,
+   "cue": "analysis of the market",
+   "explain": {
+    "correct": "Đáp án 'rigorous' đúng vì trước danh từ analysis cần tính từ rigorous nghĩa chặt chẽ.",
+    "distractors": [
+     "'rigorously' sai vì là trạng từ, không bổ nghĩa trực tiếp cho danh từ analysis.",
+     "'rigor' sai vì là danh từ, không đứng trước analysis như tính từ.",
+     "'rigorousness' sai vì là danh từ trừu tượng, sai loại từ trước analysis."
+    ]
+   }
+  },
+  {
+   "id": "T5-222",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "The contract requires that each supplier ------- defects within ten days of delivery.",
+   "options": [
+    "remedies",
+    "remedy",
+    "remedied",
+    "remedying"
+   ],
+   "answer": 1,
+   "cue": "requires that each supplier",
+   "explain": {
+    "correct": "Đáp án 'remedy' đúng vì sau requires that dùng giả định thức, động từ nguyên mẫu remedy.",
+    "distractors": [
+     "'remedies' sai vì là dạng chia ngôi thứ ba, không dùng trong giả định thức này.",
+     "'remedied' sai vì là quá khứ, không hợp yêu cầu hợp đồng ở hiện tại.",
+     "'remedying' sai vì là dạng V-ing đứng một mình, không tạo vị ngữ đúng."
+    ]
+   }
+  },
+  {
+   "id": "T5-223",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "The company acted ------- accordance with the governance code when appointing auditors.",
+   "options": [
+    "on",
+    "by",
+    "in",
+    "at"
+   ],
+   "answer": 2,
+   "cue": "accordance with",
+   "explain": {
+    "correct": "Đáp án 'in' đúng vì cụm cố định in accordance with nghĩa là theo đúng quy định.",
+    "distractors": [
+     "'on' sai vì không tạo cụm cố định với accordance with.",
+     "'by' sai vì không tạo cụm cố định với accordance with.",
+     "'at' sai vì không tạo cụm cố định với accordance with."
+    ]
+   }
+  },
+  {
+   "id": "T5-224",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "------- the initial costs are high, the investment should reduce expenses over time.",
+   "options": [
+    "Although",
+    "Despite",
+    "Because of",
+    "Unless"
+   ],
+   "answer": 0,
+   "cue": "the initial costs are high",
+   "explain": {
+    "correct": "Đáp án 'Although' đúng vì chi phí cao nhưng đầu tư vẫn giảm chi tiêu là quan hệ nhượng bộ.",
+    "distractors": [
+     "'Despite' sai vì sau despite cần cụm danh từ, không phải mệnh đề đầy đủ.",
+     "'Because of' sai vì sau because of cần cụm danh từ và nghĩa nguyên nhân không hợp.",
+     "'Unless' sai vì nghĩa là trừ khi, làm quan hệ nhượng bộ trở nên vô lý."
+    ]
+   }
+  },
+  {
+   "id": "T5-225",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Emma, the chief executive, presented the restructuring plan with ------- deputy to shareholders.",
+   "options": [
+    "she",
+    "hers",
+    "herself",
+    "her"
+   ],
+   "answer": 3,
+   "cue": "deputy to shareholders",
+   "explain": {
+    "correct": "Đáp án 'her' đúng vì trước danh từ deputy cần tính từ sở hữu her chỉ Emma.",
+    "distractors": [
+     "'she' sai vì là đại từ chủ ngữ, không đứng trước danh từ deputy.",
+     "'hers' sai vì là sở hữu độc lập, không đứng trước danh từ deputy.",
+     "'herself' sai vì là đại từ phản thân, không bổ nghĩa cho deputy."
+    ]
+   }
+  },
+  {
+   "id": "T5-226",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "Directors must ------- conflicts of interest before voting on related transactions.",
+   "options": [
+    "disguise",
+    "disclose",
+    "dismiss",
+    "distract"
+   ],
+   "answer": 1,
+   "cue": "conflicts of interest",
+   "explain": {
+    "correct": "Đáp án 'disclose' đúng vì nghĩa vụ quản trị là công khai xung đột lợi ích, dùng disclose.",
+    "distractors": [
+     "'disguise' sai vì nghĩa là che giấu, trái ngược nghĩa vụ công khai minh bạch.",
+     "'dismiss' sai vì nghĩa là bác bỏ hoặc sa thải, không hợp conflicts of interest.",
+     "'distract' sai vì nghĩa là làm phân tâm, không dùng với xung đột lợi ích."
+    ]
+   }
+  },
+  {
+   "id": "T5-227",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The firm entered ------- negotiations with the union over revised working conditions.",
+   "options": [
+    "onto",
+    "inside",
+    "into",
+    "within"
+   ],
+   "answer": 2,
+   "cue": "negotiations with the union",
+   "explain": {
+    "correct": "Đáp án 'into' đúng vì cụm enter into negotiations nghĩa là bước vào đàm phán.",
+    "distractors": [
+     "'onto' sai vì không tạo cụm cố định enter onto negotiations.",
+     "'inside' sai vì không tạo cụm cố định enter inside negotiations.",
+     "'within' sai vì không tạo cụm cố định enter within negotiations."
+    ]
+   }
+  },
+  {
+   "id": "T5-228",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "No other proposal was ------- carefully costed as the one submitted by finance.",
+   "options": [
+    "as",
+    "more",
+    "most",
+    "than"
+   ],
+   "answer": 0,
+   "cue": "carefully costed",
+   "explain": {
+    "correct": "Đáp án 'as' đúng vì cấu trúc as cộng trạng từ cộng as chỉ mức độ ngang bằng.",
+    "distractors": [
+     "'more' sai vì more carefully costed cần than, không đi với as phía sau.",
+     "'most' sai vì là so sánh nhất, không hợp cấu trúc có as phía sau.",
+     "'than' sai vì than đứng trước carefully costed là sai cấu trúc so sánh."
+    ]
+   }
+  },
+  {
+   "id": "T5-229",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The director ------- resignation surprised shareholders had served for a decade.",
+   "options": [
+    "who",
+    "whom",
+    "which",
+    "whose"
+   ],
+   "answer": 3,
+   "cue": "resignation surprised shareholders",
+   "explain": {
+    "correct": "Đáp án 'whose' đúng vì chỉ sở hữu của director đối với resignation nên dùng whose.",
+    "distractors": [
+     "'who' sai vì chỉ người làm chủ ngữ, không chỉ sở hữu trước resignation.",
+     "'whom' sai vì là tân ngữ chỉ người, không đứng trước danh từ resignation.",
+     "'which' sai vì chỉ vật và không diễn tả sở hữu trước resignation."
+    ]
+   }
+  },
+  {
+   "id": "T5-230",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "The board allocated ------- funding to compliance than to marketing this year.",
+   "options": [
+    "many",
+    "more",
+    "few",
+    "several"
+   ],
+   "answer": 1,
+   "cue": "than to marketing",
+   "explain": {
+    "correct": "Đáp án 'more' đúng vì so sánh lượng funding với than nên dùng more.",
+    "distractors": [
+     "'many' sai vì dùng với danh từ đếm được và không đi với than như vậy.",
+     "'few' sai vì dùng với danh từ đếm được, funding không đếm được.",
+     "'several' sai vì dùng với danh từ đếm được, funding không đếm được."
+    ]
+   }
+  },
+  {
+   "id": "T5-231",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "The strategy requires ------- execution if the company is to regain market share.",
+   "options": [
+    "discipline",
+    "disciplining",
+    "disciplined",
+    "disciplines"
+   ],
+   "answer": 2,
+   "cue": "execution",
+   "explain": {
+    "correct": "Đáp án 'disciplined' đúng vì trước danh từ execution cần tính từ disciplined nghĩa có kỷ luật.",
+    "distractors": [
+     "'discipline' sai vì là danh từ hoặc động từ, không bổ nghĩa cho execution.",
+     "'disciplining' sai vì là dạng V-ing, không hợp nghĩa thực thi có kỷ luật.",
+     "'disciplines' sai vì là động từ chia ngôi thứ ba hoặc danh từ số nhiều, sai vị trí."
+    ]
+   }
+  },
+  {
+   "id": "T5-232",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "Had the board acted sooner, the losses ------- considerably smaller.",
+   "options": [
+    "would have been",
+    "will be",
+    "are",
+    "have been"
+   ],
+   "answer": 0,
+   "cue": "Had the board acted sooner",
+   "explain": {
+    "correct": "Đáp án 'would have been' đúng vì câu điều kiện đảo ngữ quá khứ cần would have been ở mệnh đề chính.",
+    "distractors": [
+     "'will be' sai vì là tương lai đơn, không hợp điều kiện trái thực tế quá khứ.",
+     "'are' sai vì là hiện tại, không hợp điều kiện trái thực tế quá khứ.",
+     "'have been' sai vì là hiện tại hoàn thành, không diễn tả kết quả giả định quá khứ."
+    ]
+   }
+  },
+  {
+   "id": "T5-233",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "The clause protects the company ------- liability arising from delays beyond its control.",
+   "options": [
+    "among",
+    "between",
+    "across",
+    "against"
+   ],
+   "answer": 3,
+   "cue": "liability arising from delays",
+   "explain": {
+    "correct": "Đáp án 'against' đúng vì cụm protect against liability nghĩa là bảo vệ khỏi trách nhiệm pháp lý.",
+    "distractors": [
+     "'among' sai vì nghĩa là ở giữa nhiều vật, không hợp cụm protect.",
+     "'between' sai vì cần hai phía đi kèm, không hợp liability trong câu.",
+     "'across' sai vì nghĩa là băng qua, không hợp quan hệ bảo vệ pháp lý."
+    ]
+   }
+  },
+  {
+   "id": "T5-234",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "The merger will proceed, ------- regulators raise no objections during the review period.",
+   "options": [
+    "despite that",
+    "provided that",
+    "because of that",
+    "whereas that"
+   ],
+   "answer": 1,
+   "cue": "regulators raise no objections",
+   "explain": {
+    "correct": "Đáp án 'provided that' đúng vì provided that chỉ điều kiện để thương vụ được tiến hành.",
+    "distractors": [
+     "'despite that' sai vì chỉ nhượng bộ và không đứng trước mệnh đề điều kiện như vậy.",
+     "'because of that' sai vì chỉ nguyên nhân và sai cấu trúc trước mệnh đề này.",
+     "'whereas that' sai vì chỉ tương phản và sai cấu trúc trước mệnh đề này."
+    ]
+   }
+  },
+  {
+   "id": "T5-235",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Shareholders may appoint a proxy to vote on ------- behalf at the annual meeting.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": 2,
+   "cue": "behalf at the annual meeting",
+   "explain": {
+    "correct": "Đáp án 'their' đúng vì cụm on their behalf nghĩa là thay mặt cho cổ đông.",
+    "distractors": [
+     "'they' sai vì là đại từ chủ ngữ, không đứng trước danh từ behalf.",
+     "'them' sai vì là đại từ tân ngữ, không bổ nghĩa cho behalf.",
+     "'theirs' sai vì là sở hữu độc lập, không đứng trước danh từ behalf."
+    ]
+   }
+  },
+  {
+   "id": "T5-236",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The contract allows either party to ------- the agreement with written notice given ninety days in advance.",
+   "options": [
+    "terminate",
+    "tolerate",
+    "translate",
+    "transport"
+   ],
+   "answer": 0,
+   "cue": "the agreement",
+   "explain": {
+    "correct": "Đáp án 'terminate' đúng vì chấm dứt hợp đồng bằng thông báo trước dùng terminate.",
+    "distractors": [
+     "'tolerate' sai vì nghĩa là chịu đựng, không dùng với việc chấm dứt hợp đồng.",
+     "'translate' sai vì nghĩa là dịch thuật, không liên quan chấm dứt hợp đồng.",
+     "'transport' sai vì nghĩa là vận chuyển, không dùng với agreement."
+    ]
+   }
+  },
+  {
+   "id": "T5-237",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "Management must ------- responsibility for the failure to meet safety targets.",
+   "options": [
+    "make",
+    "do",
+    "pay",
+    "take"
+   ],
+   "answer": 3,
+   "cue": "responsibility for the failure",
+   "explain": {
+    "correct": "Đáp án 'take' đúng vì cụm take responsibility for nghĩa là chịu trách nhiệm về việc gì.",
+    "distractors": [
+     "'make' sai vì không có cụm make responsibility for với nghĩa chịu trách nhiệm.",
+     "'do' sai vì không có cụm do responsibility for với nghĩa chịu trách nhiệm.",
+     "'pay' sai vì không có cụm pay responsibility for với nghĩa chịu trách nhiệm."
+    ]
+   }
+  },
+  {
+   "id": "T5-238",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "The second draft is ------- than the first in its treatment of termination rights.",
+   "options": [
+    "clearest",
+    "clearer",
+    "clearly",
+    "clarity"
+   ],
+   "answer": 1,
+   "cue": "than the first",
+   "explain": {
+    "correct": "Đáp án 'clearer' đúng vì so sánh hai bản dự thảo và có than nên dùng clearer.",
+    "distractors": [
+     "'clearest' sai vì là so sánh nhất, không đi trực tiếp với than như vậy.",
+     "'clearly' sai vì là trạng từ, không làm bổ ngữ so sánh sau is.",
+     "'clarity' sai vì là danh từ, không tạo dạng so sánh trước than."
+    ]
+   }
+  },
+  {
+   "id": "T5-239",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "This is the clause ------- interpretation has divided the legal advisers for months.",
+   "options": [
+    "who",
+    "whom",
+    "whose",
+    "which"
+   ],
+   "answer": 2,
+   "cue": "interpretation has divided",
+   "explain": {
+    "correct": "Đáp án 'whose' đúng vì chỉ sở hữu của clause đối với interpretation nên dùng whose.",
+    "distractors": [
+     "'who' sai vì chỉ người làm chủ ngữ, không chỉ sở hữu trước interpretation.",
+     "'whom' sai vì là tân ngữ chỉ người, không đứng trước danh từ interpretation.",
+     "'which' sai vì chỉ vật nhưng không diễn tả sở hữu trước interpretation."
+    ]
+   }
+  },
+  {
+   "id": "T5-240",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "Very ------- contracts permit unilateral changes without consent from the other party.",
+   "options": [
+    "few",
+    "little",
+    "much",
+    "least"
+   ],
+   "answer": 0,
+   "cue": "contracts permit",
+   "explain": {
+    "correct": "Đáp án 'few' đúng vì contracts đếm được số nhiều nên dùng few chỉ số lượng ít.",
+    "distractors": [
+     "'little' sai vì dùng với danh từ không đếm được, không hợp contracts.",
+     "'much' sai vì dùng với danh từ không đếm được, không hợp contracts.",
+     "\"least\" là dạng so sánh nhất, không đi với \"contracts\" sau \"very\" trong câu này."
+    ]
+   }
+  }
+ ]
+}
