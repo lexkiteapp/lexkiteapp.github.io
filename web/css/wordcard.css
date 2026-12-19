@@ -32,3 +32,4 @@
 .wc-tag { padding: .05rem .5rem; border-radius: 6px; font-size: .74rem; font-weight: 700; color: color-mix(in srgb, var(--g) var(--gp), var(--text)); background: color-mix(in srgb, var(--g) 13%, var(--surface)); }
 .wc-ftx { font-size: .85rem; color: var(--muted); }
 @media (max-width: 480px) { .wc-body { padding-left: .9rem; } }
+@media (prefers-reduced-motion: reduce) { .wc-sec[open] .wc-body { animation: none; } }
