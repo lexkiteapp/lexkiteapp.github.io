@@ -3,6 +3,7 @@
  "sources": [
   {"id": "irregular-verbs", "paths": ["content/verbs", "web/js/irv"], "owner": "claude", "gen": false, "checks": ["schema", "cefr"], "delegate": ["test/verbs.mjs"], "doc": "docs/LEXICON.md"},
   {"id": "teach-lines", "paths": ["web/cpack/teach"], "owner": "claude", "gen": false, "checks": ["schema", "translation"], "delegate": ["test/teach-lines.mjs"], "doc": "docs/plans/dispatch-queue.md"},
+  {"id": "day-loop", "paths": ["content/outcomes"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/day-loop-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "pron-l1-hard", "paths": ["content/pron"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/pron-l1-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "outcomes", "paths": ["web/cpack/outcomes"], "owner": "claude", "gen": false, "checks": ["schema", "cefr"], "delegate": ["test/outcomes.mjs"], "doc": "docs/specs/outcomes-3-6m.md"},
   {

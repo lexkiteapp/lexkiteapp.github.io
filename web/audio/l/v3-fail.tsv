@@ -76,6 +76,8 @@ khóa	lý do trượt cổng audio-v3
 113gef6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 113j229	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 113qft1	lỗi ValueError: nhiễu nền SNR 24 dB
+113r9xk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+11421pj	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11464eo	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1149fnb	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 114dgo6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -88,6 +90,7 @@ khóa	lý do trượt cổng audio-v3
 117fprf	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 117gnjb	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 118a5cw	tốc độ 6.6 chữ/s
+119xevl	WER 0.12: "That's why investment in seawalls, mangrove restoration, and"
 11b4q7q	WER 0.18: "The company bylaws require an annual meeting of all sharehol"
 11bh1gz	lỗi ValueError: nhiễu nền SNR 21 dB
 11bsph0	WER 1.00: "ACADEMK"
@@ -106,6 +109,7 @@ khóa	lý do trượt cổng audio-v3
 11jsokd	lỗi ValueError: nhiễu nền SNR 20 dB
 11k2akh	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11k2l96	WER 0.25: "Rest in drink water."
+11k4h22	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11kc47t	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11kn5is	lỗi ValueError: nhiễu nền SNR 23 dB
 11l28rr	WER 1.00: "Caught."
@@ -121,6 +125,7 @@ khóa	lý do trượt cổng audio-v3
 11qf7fj	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11qor52	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11r53el	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+11rytxz	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11s9q6b	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 11scs5t	lỗi ValueError: nhiễu nền SNR 24 dB
 11sf9nr	MOS 3.24
@@ -140,11 +145,11 @@ khóa	lý do trượt cổng audio-v3
 11yq96d	độ dài 24.92s
 11z174m	lỗi ValueError: nhiễu nền SNR 16 dB
 11z6vxr	lỗi ValueError: nhiễu nền SNR 16 dB
-11zq2v	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 121b3uz	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 121nlkx	độ dài 26.64s
 121wm15	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1222jjy	độ dài 29.20s
+123buty	MOS 3.36
 123fk1l	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 123mo15	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 123qt8k	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -156,7 +161,6 @@ khóa	lý do trượt cổng audio-v3
 1263lk6	tốc độ 5.3 chữ/s
 1264tdy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1267qx2	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-126amym	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 127lkvq	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1281slm	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1284szx	WER 0.25: "We quote all prices FOB HiFong port."
@@ -167,27 +171,32 @@ khóa	lý do trượt cổng audio-v3
 12atum1	WER 1.00: "All market."
 12auvnz	lỗi ValueError: nhiễu nền SNR 25 dB
 12ba0zo	lỗi ValueError: nhiễu nền SNR 22 dB
+12bewkr	WER 0.15: "I went to Dala in the central highlands about two months ago"
 12bi8vp	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12bky0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12c0852	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12co2vu	WER 2.00: "Like this."
 12d7f7e	WER 1.00: "Like that none. Good idea."
 12e9vsh	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+12eh7nl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12enb3s	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12f1xuk	WER 0.50: "4."
 12fnpfc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+12fwdxb	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12g9evt	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12hsvn8	WER 0.25: "It's called Barn 2. You should go."
 12hth76	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12huq6e	WER 0.25: "Yes! Sorry to bother you."
 12jhm2y	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12k9koc	lỗi ValueError: nhiễu nền SNR 16 dB
+12kj5yn	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12lj6jy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12m3krg	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12mogwd	lỗi ValueError: nhiễu nền SNR 14 dB
 12n1mhj	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12n1wc8	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12n3ebj	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+12n61i4	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12nj33o	MOS 3.48
 12ny6so	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12o673w	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -200,12 +209,14 @@ khóa	lý do trượt cổng audio-v3
 12s7htz	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12sxrmy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12taa8w	WER 0.50: "Is this mighty?"
+12u2ts0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12w3jv8	WER 3.00: "As Tro Nomai."
 12w3q3t	lỗi ValueError: nhiễu nền SNR 25 dB
 12wu81x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12x85b2	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12xx1b5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12ye4a9	lỗi ValueError: nhiễu nền SNR 22 dB
+12zhg0a	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 12zlswf	WER 0.40: "and happy to accept."
 12zpz4h	lỗi ValueError: nhiễu nền SNR 18 dB
 131bms	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -213,6 +224,7 @@ khóa	lý do trượt cổng audio-v3
 131r4hh	WER 0.22: "Regular exercise improves both physical and mental wellbeing"
 1321bis	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1321xx9	WER 0.33: "Where is the new bookshelf?"
+132elci	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1330rnz	WER 1.00: "points."
 1344fyk	lỗi ValueError: nhiễu nền SNR 20 dB
 1347yoy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -230,12 +242,12 @@ khóa	lý do trượt cổng audio-v3
 13ckczk	lỗi ValueError: nhiễu nền SNR 25 dB
 13e0tgo	WER 0.14: "I bought a gift for my mom."
 13e6y7e	lỗi ValueError: nhiễu nền SNR 22 dB
-13eo5k1	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 13eveva	WER 0.25: "Well thank you."
 13ewp2k	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 13fkc21	WER 0.17: "He's saved to buy a bike."
 13gqd4q	WER 1.00: "Huh?"
 13gx7p0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+13hii9y	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 13horah	lỗi ValueError: nhiễu nền SNR 22 dB
 13jnnw6	lỗi ValueError: nhiễu nền SNR 24 dB
 13k72ns	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -243,10 +255,12 @@ khóa	lý do trượt cổng audio-v3
 13kzfh9	WER 0.22: "I still send him a message every Teacher's Day."
 13l5okv	lỗi ValueError: nhiễu nền SNR 21 dB
 13l74hz	lỗi ValueError: nhiễu nền SNR 16 dB
+13n6ifv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 13n7tjh	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 13nl7om	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 13oj4fv	WER 0.22: "My confidence is higher than this ferries roof."
 13olydj	WER 0.17: "Would you like to come to my housewarming party next Saturda"
+13omz13	WER 0.12: "In the photo, my grandfather is wearing a slightly oversized"
 13ozcik	WER 0.12: "The two managers return to their respective offices."
 13p66fz	lỗi ValueError: nhiễu nền SNR 12 dB
 13pw02g	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -257,6 +271,7 @@ khóa	lý do trượt cổng audio-v3
 13s1hu2	WER 0.18: "The new timetable will be put up on the notice board tomorro"
 13tutcy	WER 0.20: "One flour, not 20 sandwiches."
 13txuvf	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+13u5lct	tốc độ 5.3 chữ/s
 13ugiaq	lỗi ValueError: nhiễu nền SNR 22 dB
 13vw2af	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 13wr6qd	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -272,7 +287,6 @@ khóa	lý do trượt cổng audio-v3
 13zxasa	lỗi ValueError: nhiễu nền SNR 22 dB
 1400cnt	lỗi ValueError: nhiễu nền SNR 22 dB
 1402dpp	WER 0.17: "We check out at 11am."
-1405xne	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 141rucb	tốc độ 6.5 chữ/s
 141s0o8	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1424g82	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -281,12 +295,12 @@ khóa	lý do trượt cổng audio-v3
 145h31w	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 145jlnf	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 145l4fm	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-145luzh	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-145z9f3	WER 0.20: "Hi, this is Anna Silva."
+145z9f3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 147515e	lỗi ValueError: nhiễu nền SNR 24 dB
 147rh6g	lỗi ValueError: nhiễu nền SNR 25 dB
 147vvxq	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-14828g5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+148e4q6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+148iudv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14amf0y	WER 0.13: "The living room is more for the family, so I only go there a"
 14bd1m6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14brp1y	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -303,6 +317,7 @@ khóa	lý do trượt cổng audio-v3
 14juncm	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14k1f7l	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14kcfgf	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+14keku9	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14kyt1k	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14llu4u	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14nbswv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -311,6 +326,7 @@ khóa	lý do trượt cổng audio-v3
 14o1eu1	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14o4h2o	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14oabc6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+14ofhbz	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14ot6qn	lỗi ValueError: nhiễu nền SNR 23 dB
 14ou4ty	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14ovajp	tốc độ 5.6 chữ/s
@@ -327,17 +343,17 @@ khóa	lý do trượt cổng audio-v3
 14rmosr	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14s1gtr	WER 0.25: "Now, we can walk."
 14sp4uo	độ dài 28.96s
+14v7mx0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14vm9w5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14vmyaz	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14y1qq8	tốc độ 5.9 chữ/s
-14ybel2	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14z5oe5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 14zvtj2	WER 0.50: "to"
 150n0r5	lỗi ValueError: nhiễu nền SNR 25 dB
 1517etj	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1521wx9	lỗi ValueError: nhiễu nền SNR 24 dB
 1522g2l	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-1529r1t	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1528w8y	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 152botk	lỗi ValueError: nhiễu nền SNR 22 dB
 152ewc7	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 152pv57	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -353,7 +369,8 @@ khóa	lý do trượt cổng audio-v3
 159y1j2	lỗi ValueError: nhiễu nền SNR 24 dB
 15ahvcv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15auo34	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-15b8wxd	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+15b2ybe	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+15bew66	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15btqfn	lỗi ValueError: nhiễu nền SNR 23 dB
 15c0bx1	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15ch5tk	WER 1.00: "Doc."
@@ -364,7 +381,6 @@ khóa	lý do trượt cổng audio-v3
 15ejyrd	tốc độ 5.6 chữ/s
 15evq48	lỗi ValueError: nhiễu nền SNR 24 dB
 15f79w0	lỗi ValueError: nhiễu nền SNR 24 dB
-15faxtt	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15g7lqc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15gk69p	lỗi ValueError: nhiễu nền SNR 21 dB
 15gkn6v	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -373,7 +389,7 @@ khóa	lý do trượt cổng audio-v3
 15h8xbi	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15htmxv	lỗi ValueError: nhiễu nền SNR 22 dB
 15i4frq	WER 0.43: "It's Sam to Sam."
-15idwk4	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+15ik9x1	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15iqjlk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15iwaot	WER 1.00: "Competation."
 15jmk21	WER 0.18: "She is a successful business person who owns three hotels in"
@@ -395,6 +411,7 @@ khóa	lý do trượt cổng audio-v3
 15tu7nc	WER 0.18: "I saw a flyer about the volunteer program on the notice boar"
 15u0g0s	lỗi ValueError: nhiễu nền SNR 23 dB
 15u4l8s	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+15ujynx	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15v20qg	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15vltzl	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 15vvb2t	lỗi ValueError: nhiễu nền SNR 24 dB
@@ -403,13 +420,13 @@ khóa	lý do trượt cổng audio-v3
 15x6cm9	WER 0.33: "Small to OK."
 15z7ain	WER 0.25: "The earthquake measured 6.7."
 160t7j7	lỗi ValueError: nhiễu nền SNR 21 dB
-161fhxp	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 161ka4	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 161xgg	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1627r3u	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 162dq2x	lỗi ValueError: nhiễu nền SNR 24 dB
-164lvpj	tốc độ 5.5 chữ/s
+164lvpj	tốc độ 5.4 chữ/s
 1661owk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1667t2o	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1678wgr	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 167957x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 167i52n	lỗi ValueError: nhiễu nền SNR 19 dB
@@ -419,11 +436,11 @@ khóa	lý do trượt cổng audio-v3
 169t6e9	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16a813l	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16ba9a7	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-16bn9g6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16bz8zt	lỗi ValueError: nhiễu nền SNR 17 dB
 16cfvfx	lỗi ValueError: nhiễu nền SNR 23 dB
 16ckcut	lỗi ValueError: nhiễu nền SNR 22 dB
 16dx38y	lỗi ValueError: nhiễu nền SNR 20 dB
+16fvqea	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16goj67	WER 1.00: "Torr?"
 16hldzv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16ho68e	tốc độ 5.7 chữ/s
@@ -433,6 +450,7 @@ khóa	lý do trượt cổng audio-v3
 16iqwtq	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16iyxyu	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16j19e3	lỗi ValueError: nhiễu nền SNR 19 dB
+16j2rii	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 16jm3mq	lỗi ValueError: nhiễu nền SNR 16 dB
 16lh58y	lỗi ValueError: nhiễu nền SNR 20 dB
 16livj7	WER 5.00: "P. R. E. Spent N."
@@ -456,7 +474,6 @@ khóa	lý do trượt cổng audio-v3
 170l9rv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 170o6oj	WER 1.00: "Urge"
 1712ha1	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-17159z3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1718got	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 172fka3	lỗi ValueError: nhiễu nền SNR 15 dB
 172s31k	lỗi ValueError: nhiễu nền SNR 23 dB
@@ -477,6 +494,7 @@ khóa	lý do trượt cổng audio-v3
 17az4sd	lỗi ValueError: nhiễu nền SNR 25 dB
 17b1r8t	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17b7evt	WER 0.12: "The Cambridge B2 First format has four papers, reading and u"
+17b8thf	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17d893	lỗi ValueError: nhiễu nền SNR 22 dB
 17d9obi	lỗi ValueError: nhiễu nền SNR 23 dB
 17g4b56	WER 1.00: "Tones."
@@ -485,13 +503,11 @@ khóa	lý do trượt cổng audio-v3
 17hakce	WER 1.00: "Torr?"
 17i47mm	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17j5yni	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-17l8is9	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17n4yui	độ dài 26.60s
 17neq5f	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17nu7g5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17nuk5f	tốc độ 5.3 chữ/s
 17o16hs	lỗi ValueError: nhiễu nền SNR 16 dB
-17o1nts	WER 0.20: "And I claim for them."
 17o854z	WER 1.00: "thoughts"
 17oc5ko	lỗi ValueError: nhiễu nền SNR 21 dB
 17otuhc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -503,7 +519,6 @@ khóa	lý do trượt cổng audio-v3
 17s4fjx	lỗi ValueError: nhiễu nền SNR 25 dB
 17thko1	lỗi ValueError: nhiễu nền SNR 18 dB
 17tntus	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-17tobez	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17ucdbb	lỗi ValueError: nhiễu nền SNR 20 dB
 17uhnx3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17urldv	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -511,16 +526,16 @@ khóa	lý do trượt cổng audio-v3
 17v8wyy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17w0yh2	độ dài 32.44s
 17w4drz	WER 0.25: "My GPA is 3.0."
+17wmr96	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17wrafq	lỗi ValueError: nhiễu nền SNR 22 dB
 17x01e8	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17x94z9	WER 0.20: "Our company offers flex time to all employees with young chi"
+17yc22k	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 17zjyz8	MOS 3.17
 17znwu2	WER 1.00: "Hm, vaccine."
 17zp26y	lỗi ValueError: nhiễu nền SNR 23 dB
 17zt2oc	độ dài 37.00s
 17zz2xh	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-180am0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-180l3oi	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 181bpoy	lỗi ValueError: nhiễu nền SNR 22 dB
 182c3d7	lỗi ValueError: nhiễu nền SNR 23 dB
 182ui76	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -529,7 +544,8 @@ khóa	lý do trượt cổng audio-v3
 1840m4v	lỗi ValueError: nhiễu nền SNR 21 dB
 1847xc3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 184mx3h	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-1866za5	MOS 3.43
+184odcs	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+1866za5	MOS 3.49
 186gnkv	WER 0.20: "The preparation started days before."
 187bjhl	WER 1.00: "Reconciliation"
 187e0kw	độ dài 16.88s
@@ -542,7 +558,6 @@ khóa	lý do trượt cổng audio-v3
 18f7e4u	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18fnk5p	lỗi ValueError: nhiễu nền SNR 19 dB
 18g3mfp	WER 0.15: "Do a lingo English test versus IELTS compared, format, where"
-18gbmg0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18hh64l	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18i4r8v	độ dài 24.92s
 18jjwa5	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -550,6 +565,7 @@ khóa	lý do trượt cổng audio-v3
 18k70mp	lỗi ValueError: nhiễu nền SNR 23 dB
 18k9q23	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18kejvg	lặng mép 0.03/0.45
+18kirlb	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18mcdkl	WER 1.00: "OBJECT verb"
 18n1sv4	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18ndeso	lỗi ValueError: nhiễu nền SNR 16 dB
@@ -560,32 +576,31 @@ khóa	lý do trượt cổng audio-v3
 18piob8	WER 0.17: "My parents are hardworking people who rarely take a day off."
 18tvajo	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18txd7g	lỗi ValueError: nhiễu nền SNR 21 dB
+18txm7g	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18ub9ri	lỗi ValueError: nhiễu nền SNR 23 dB
-18vu3mn	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18wsnf4	lỗi ValueError: nhiễu nền SNR 23 dB
 18x9sk4	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-18xgngq	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 18xmcr7	lỗi ValueError: nhiễu nền SNR 21 dB
 18ynglv	lỗi ValueError: nhiễu nền SNR 21 dB
 18z1ccm	lỗi ValueError: nhiễu nền SNR 21 dB
 18z82xk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 190tg3n	lỗi ValueError: nhiễu nền SNR 24 dB
 190ud08	WER 0.78: "which pushes them to design lighter, recyclable alternatives"
-191vv4j	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 192gywn	lỗi ValueError: nhiễu nền SNR 21 dB
 193qk1s	WER 0.25: "We promise to keep in touch after graduations."
 193qlpj	WER 1.00: "Notes?"
 194io30	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+194nnmo	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1950m09	lỗi ValueError: nhiễu nền SNR 20 dB
 195hbls	lỗi ValueError: nhiễu nền SNR 18 dB
 19714kn	tốc độ 5.8 chữ/s
 1997bpe	WER 1.00: "Back!"
 199q5pr	lỗi ValueError: nhiễu nền SNR 15 dB
-199rqq6	MOS 3.47
+199rqq6	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19aox6a	lỗi ValueError: nhiễu nền SNR 21 dB
 19ay0op	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19b3365	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-19b53lw	WER 0.18: "Ew, I accept your apology. Let us enjoy the evening."
+19b53lw	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19bzmyi	WER 0.17: "We've finally arrived at our destination."
 19eq4n7	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19es8uk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -606,7 +621,6 @@ khóa	lý do trượt cổng audio-v3
 19mon5p	WER 2.00: "K'now"
 19o08gu	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19pwlyk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-19qk2tp	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19rpg51	lỗi ValueError: nhiễu nền SNR 16 dB
 19uezkd	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19uhrss	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -614,20 +628,21 @@ khóa	lý do trượt cổng audio-v3
 19xzvbg	WER 0.12: "Inspectors scrutinize the company's accounts for errors."
 19ybov6	lỗi ValueError: nhiễu nền SNR 24 dB
 19ydy52	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+19ynbcp	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19zc988	lỗi ValueError: nhiễu nền SNR 24 dB
 19zenvg	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 19zg311	WER 0.14: "You should ensure your house against fire."
 1a0qq05	lỗi ValueError: nhiễu nền SNR 25 dB
-1a17v7o	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-1a18csu	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1a1n91n	lỗi ValueError: nhiễu nền SNR 23 dB
 1a2niqd	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1a2rbz5	lỗi ValueError: nhiễu nền SNR 20 dB
 1a3jikz	WER 0.33: "to 8 p.m."
 1a4reej	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1a4z1ce	WER 0.11: "Let me check my calendar. Yes that works."
+1a51rvi	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1a5k6do	lỗi ValueError: nhiễu nền SNR 23 dB
 1a5tody	lỗi ValueError: nhiễu nền SNR 18 dB
+1a6l22c	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1a7tmy3	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1a7vdbh	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1a8nk4m	WER 0.14: "Twist the lid to open the bottles."
@@ -638,7 +653,9 @@ khóa	lý do trượt cổng audio-v3
 1acxuyr	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1acz88k	WER 0.12: "A short speech will precede the award ceremony."
 1adiz4l	lỗi ValueError: nhiễu nền SNR 24 dB
+1aefioy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1aega6v	WER 0.22: "Ecotourism in Kukfuang provides income for local villagers."
+1aegrsm	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1aeh95y	độ dài 31.52s
 1aewclm	lỗi ValueError: nhiễu nền SNR 18 dB
 1ag1yjt	WER 0.14: "The bank sent its top sales staff on an incentive trip to Fu"
@@ -647,8 +664,8 @@ khóa	lý do trượt cổng audio-v3
 1ahsjlz	lỗi ValueError: nhiễu nền SNR 13 dB
 1ajbhhj	lỗi ValueError: nhiễu nền SNR 25 dB
 1akpcbf	lỗi ValueError: nhiễu nền SNR 24 dB
+1akqhgp	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1akwhl7	lỗi ValueError: nhiễu nền SNR 24 dB
-1akx0v2	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 1akzgpf	WER 0.15: "Please fasten your seatbelts and return your seats to an upr"
 1al7rj	lỗi ValueError: nhiễu nền SNR 18 dB
 1algt31	WER 1.00: "Ooh, general."
