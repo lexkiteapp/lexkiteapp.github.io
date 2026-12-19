@@ -19,12 +19,33 @@
     const onD = wd[0].firstElementChild, offD = wd[6].firstElementChild, onC = onD.className, onH = onD.innerHTML, offC = offD.className, offH = offD.innerHTML, onL = wd[0].lastElementChild.className, offL = wd[6].lastElementChild.className, todL = wd[5].lastElementChild.className;
     wd.forEach((el, i) => { const dot = el.firstElementChild, lab = el.lastElementChild; dot.className = W.on[i] ? onC : offC; dot.innerHTML = W.on[i] ? onH : offH; lab.className = i === W.today ? todL : W.on[i] ? onL : offL; try { lab.textContent = new Intl.DateTimeFormat(lang, { weekday: 'narrow' }).format(W.days[i]); } catch (e) { lab.textContent = ''; } if (i === W.today && W.on[i]) dot.classList.add('ring-2', 'ring-offset-1', 'ring-[#F2553B]'); });
   }
+  // 🗓️ Thử thách tuần (ROADMAP-17-12 #23): chơi ≥ WK.goal game KHÁC NHAU trong tuần (T2→CN, giờ máy) → +WK.xp XP một lần/tuần. Cá nhân, lưu máy ('vb.wk'), không gửi đi.
+  // Thay "giải đấu" khi nhóm vắng. Tắt khẩn: cfg từ xa `weekly_off` hoặc localStorage 'lk.noweekly' = '1'. Id game = tuyến #/practice/<id> lúc kết thúc.
+  const WK = { goal: 3, xp: 60, key: 'vb.wk' };
+  const wkOff = () => { try { if (localStorage.getItem('lk.noweekly') === '1') return true; const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), v = c && c.v && c.v.weekly_off; return v === true || v === '1' || v === 'true'; } catch (e) { return false; } };
+  const wkStart = d => { const x = new Date(d); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
+  /** Thuần: trạng thái cũ + id game + thời điểm → { s mới, n (≤ goal), done (vừa đạt mục tiêu tuần này) }. Id rỗng/đã chơi → không tính thêm; sang tuần mới → làm lại từ đầu. */
+  function wkStep(s, id, now) {
+    const w = wkStart(now); s = s && s.w === w && Array.isArray(s.g) ? { w, g: s.g.slice(0, 30), d: s.d ? 1 : 0 } : { w, g: [], d: 0 };
+    if (/^[a-z]{2,20}$/.test(id || '') && !s.g.includes(id)) s.g.push(id);
+    const done = !s.d && s.g.length >= WK.goal; if (done) s.d = 1;
+    return { s, n: Math.min(s.g.length, WK.goal), done };
+  }
+  function weekly() {
+    if (wkOff()) return '';
+    try {
+      const id = ((/^#\/practice\/([a-z]+)/.exec(location.hash) || [])[1]) || '', r = wkStep(JSON.parse(localStorage.getItem(WK.key) || 'null'), id, new Date());
+      localStorage.setItem(WK.key, JSON.stringify(r.s));
+      if (r.done && g.App && App.reward) { App.reward({ xp: WK.xp }); setTimeout(() => { try { UI.toast('🗓️ ' + t('Hoàn thành thử thách tuần! +{xp} XP', { xp: WK.xp }), 4000); } catch (e) { /* bỏ qua */ } }, 600); }
+      return row('event_available', t('Thử thách tuần: {n}/{goal} game khác nhau', { n: r.n, goal: WK.goal }), r.n >= WK.goal ? '✓' : '');
+    } catch (e) { return ''; }
+  }
   function show(view, o) {
     const acc = Math.max(0, Math.min(100, Math.round(o.acc || 0))), tiles = (o.tiles || []).slice(0, 4), words = (o.words || []).map(w => ({ card: { word: w.word || w } }));
     const act = g.App && App.activeDays ? App.activeDays() : new Set(), now = new Date(), key = g.Core.todayKey, W = g.Game.weekDots(act, now, key), run = Math.max(g.App && App.streak ? App.streak() : 0, g.Game.runOf(act, now, key));
     const d = { close: o.close || '#/practice', chip: o.chip, acc: acc + '%', xpL: '+' + (o.xp | 0) + ' XP',
       combo: '', first: '', mins: '', nwords: '', streakT: t('Chuỗi hiện tại') + ': ' + unit(run, 'day'), weekN: t('Tuần này') + ': ' + unit(W.n, 'day'), streak: String(run), off1: Math.round(201.06 * (1 - acc / 100) * 100) / 100, off2: Math.round(144.51 * (1 - Math.max(0, Math.min(1, o.ring2 == null ? 1 : o.ring2))) * 100) / 100,
-      sub: o.sub || (acc >= 80 ? t('Tuyệt vời!') : t('Làm tốt lắm, cứ tiếp tục nhé!')), learned: ' ', more: o.more || '', wl: words,
+      sub: o.sub || (acc >= 80 ? t('Tuyệt vời!') : t('Làm tốt lắm, cứ tiếp tục nhé!')), learned: ' ', more: (o.more || '') + weekly(), wl: words,
       rev: o.rev ? o.rev.label : t('Chế độ khác'), revHref: o.rev ? o.rev.href : '#/practice', revIcon: o.rev ? o.rev.icon || 'apps' : 'apps' };
     const root = ST2.mount(view, 'lesson-complete', d, null); root.id = 'lsn'; root.classList.add('lsn-v2', 'lsn-end', 'st-end', 'gend');
     try { window.scrollTo(0, 0); } catch (e) { /* bỏ qua */ }
@@ -43,5 +64,5 @@
     if (ag) ag.focus({ preventScroll: true });
     return root;
   }
-  g.GameEnd = { show, row };
+  g.GameEnd = { show, row, wk: { step: wkStep, start: wkStart, off: wkOff, WK } };
 })(typeof self !== 'undefined' ? self : this);
