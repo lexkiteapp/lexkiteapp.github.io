@@ -52,8 +52,6 @@
 - [welcome](specs/welcome.md) — màn chào + thiết lập lần đầu: ai thấy gì, đi đâu; đọc khi sửa welcome.js, onboard.js, gen-hero
 - [first-lesson-3min](specs/first-lesson-3min.md) — bài đầu 3 phút cho người mới: 4 từ nội dung, ≤15 bước; đọc khi sửa firstlesson.js, path-day.js go, study.js runLearn
 - [kokoro-on-device](specs/kokoro-on-device.md) — Kokoro chạy trên máy (kokoro-js, Web Worker) cho chữ chưa có file dựng sẵn: cấp máy, tải lười, R2, cờ kl/kl_pct, lùi giọng máy; đọc khi: sửa web/js/klocal*.js, bật/tắt từ xa
-- [community](specs/community.md) — Spec Cộng đồng người học 3/11: phòng học, chat, phòng nói WebRTC, mời bạn/bạn học, học chung, an toàn + tuổi, $0 (DO/D1/TURN), 7 đợt sau cờ `community`; đọc khi: làm bất kỳ phần nào của #/community
-- [play-learn](specs/play-learn.md) — Spec vừa chơi vừa học 3/11: benchmark 6 app, lớp phản hồi (âm −16 LUFS, rung, reduced-motion), Thử thách 60 giây trên SRS thật + thách đấu bạn, mốc M1–M3, gate CI; đọc khi: thêm mini-game/âm thanh/hiệu ứng phản hồi
 - [game-system](specs/game-system.md) — Hệ thống game hoá chung 22/11: kiểm kê XP/chuỗi/giải/mini-game/âm, một luật thưởng Game.xpFor, 5 phần PR; đọc khi: sửa XP/chuỗi/giải/huy hiệu/combo/màn hoàn thành
 - [outcomes-3-6m](specs/outcomes-3-6m.md) — Đầu ra 3–6 tháng: vòng ngày nói + viết, lộ trình 12/24 tuần, lỗi → SRS, bài đo 4 tuần/lần #/outcome (mốc 1); đọc khi: làm lộ trình/nhiệm vụ nói-viết/đo tiến bộ/phần thưởng
 - [CAPACITY.md](CAPACITY.md) — Chi phí Cloudflare theo người dùng (đo bằng Miniflare, không dội production), kiến trúc mở rộng; đọc khi: lập kế hoạch tải/chi phí hoặc thêm endpoint đọc/ghi D1
@@ -137,8 +135,6 @@
 - [words-off-pages](specs/words-off-pages.md) — Spec chuyển trang từ 13 ngôn ngữ sang R2 + Pages Function (giữ URL); đọc khi: làm SEO-ARCH § Ngân sách file
 - [words-noindex-dynamic](specs/words-noindex-dynamic.md) — Trang từ noindex R2 dựng từ shard; đọc khi: sửa noindex /words/
 - [words-noindex-en](specs/words-noindex-en.md) — noindex en từ shard; đọc khi: dist chạm 18.000 file
-- [notifications](specs/notifications.md) — Chuẩn mọi thông báo (push, nhắc học, toast, banner, báo lỗi): hỏi quyền sau giá trị, tắt dễ, ≤1/ngày, giọng không dọa, toast một-cái có nút sửa, 15 ngôn ngữ;…; đọc khi: thêm/sửa thông báo/toast
-- [exit-button](specs/exit-button.md) — Lối thoát mọi màn học: nút X/Quay lại ở top-bar, Esc, back hệ thống, vuốt iOS, hỏi nhẹ khi đang dở (module web/js/exit-guard.js); đọc khi: thêm màn học/route mới, sửa top-bar màn học, exit-sweep đỏ
 - [Khung học chung Next/Back + xếp câu, điền từ](specs/learn-flow-nav.md) — hiện trạng điều hướng ~30 màn học, Enter/thanh FOCUS, ChoiceKit tiles/accept, cổng nav-sweep; đọc khi thêm/sửa màn học hoặc nav-sweep đỏ
 - [target-language](specs/target-language.md) — Ngôn ngữ đích (pt-BR, thử): Target/tl khác ngôn ngữ nghĩa, khóa thẻ `pt:`, giọng theo bảng, Kokoro + espeak pt-br, 30 từ mẫu, cờ…; đọc khi: đụng thẻ/SRS, giọng, nội dung ngôn ngữ đích
 - [content-lots.md](content-lots.md) — Lô nội dung cho phiên Sonnet (lộ trình SCORE ≥ 95): file riêng, mẫu chuẩn, cổng, token, điểm/công; đọc khi mở/soát một lô nội dung
@@ -149,13 +145,11 @@
 - [portuguese-course](specs/portuguese-course.md) — Khóa tiếng Bồ Đào Nha Brazil (tl `pt`): cùng engine es/fr, đợt W0–W7; đọc khi đụng `content/target/pt/`.
 - [target-gap](specs/target-gap-es-fr-pt.md) — Còn thiếu es/fr/pt.
 - [tl-hubs](specs/tl-hubs.md) — Hub tab đích.
-- [japanese-course](specs/japanese-course.md) — Khóa tiếng Nhật (tl `ja`, JLPT N5→N1) cho 14 ngôn ngữ: cùng engine es/fr, đặc thù chữ viết ở `scripts/target/ja-kana.mjs` (kana → romaji/IPA, mora, furigana, chấm IME), 8 đợt W0–W7; đọc khi đụng `content/target/ja/`.
 - [japanese-exam-w5](specs/japanese-exam-w5.md) — W5 luyện theo định dạng JLPT N5→N1 (spec, chờ duyệt); đọc khi làm thi thử tiếng Nhật
 - [korean-course](specs/korean-course.md) — Khóa tiếng Hàn (tl `ko`, TOPIK 1→6): như es/fr/ja, đặc thù ở `ko-hangul.mjs`; đọc khi đụng `content/target/ko/`. 6 phần: [g6](specs/grammar-6part-tl.md).
 - [korean-hangul-screen](specs/korean-hangul-screen.md) — Spec màn bài Hangul ko (3 màn, dữ liệu, cổng, lô); đọc khi làm bài Hangul/W1a của khóa ko.
 - [german-course](specs/german-course.md) · [chinese](specs/chinese-course.md) · [finnish](specs/finnish-course.md) — khóa de/zh/fi; đọc khi đụng content/target/<tl>
 - [spanish-exam-w5](specs/spanish-exam-w5.md) — W5 luyện định dạng DELE/SIELE (spec + trạng thái đợt 1); đọc khi làm thi thử TBN
-- [content-private](specs/content-private.md) — Chuyển đề/lời giải/bài học/kho từ sang repo private lexkite-content ($0, runner public + deploy key, fixtures, cổng chống lộ); đọc khi: sửa dữ liệu nội dung, workflow sinh nội dung, build/deploy hoặc job đỏ content-leak
 - [REPORTS.md](REPORTS.md) — Báo lỗi người dùng (Report a problem): mã LX-xxxx, link #/report/<mã>, AI phân loại nền, ưu tiên và Claude Code xử lý; đọc khi: sửa luồng báo lỗi
 - [BACKUP.md](BACKUP.md) — Kiểm kê sao lưu theo loại dữ liệu: nguồn gốc, bản sao (ở đâu, bao lâu, diễn tập), RPO/RTO, lỗ hổng + kế hoạch đóng, bundle tăng dần + gương git ngoài GitHub; đọc khi: thêm loại dữ liệu mới hoặc khôi phục
 - [ROLLBACK.md](ROLLBACK.md) — Sao lưu & khôi phục nhanh: mục 0 làm đúng thứ tự khi có sự cố; rollback Pages, git, D1 Time Travel, app/add-on, kho âm thanh; đọc khi: CÓ SỰ CỐ hoặc cần khôi phục
@@ -196,7 +190,6 @@
 - [MUSE.md](MUSE.md) — Muse thu âm giáo viên Emma/James: CSV lô `docs/muse/`, nạp qua audio-v3.yml `muse_branch` thành `-s3`; đọc khi: gửi lô thu hoặc nạp zip Muse
 - [specs/muse-teacher-lines.md](specs/muse-teacher-lines.md) — Lời giáo viên cố định bằng bản thu Muse (`KVoice.teacherLine`, cờ `teacher_lines`); đọc khi: nối thêm màn
 - [muse/AUDIO-HOSTING.md](muse/AUDIO-HOSTING.md) — Lưu trữ + phát 46k bản thu Muse (kho Pages m2/m3/m5, rollback bằng chỉ mục); đọc khi: thêm lô Muse
-- [audio-quality](specs/audio-quality.md) — Chất lượng giọng đọc/phát âm/nghe: điểm hiện tại theo mảng (~64/100), 5 nâng cấp $0 lên 100, có nên dùng ElevenLabs (giá, điều khoản); đọc khi: sửa giọng đọc, chấm phát âm, nghe, TTS trả phí
 - [ci-fast-lane](specs/ci-fast-lane.md) — CI làn nhanh + nặng một lần: PR chỉ chạy làn nhanh (≤10 phút), việc nặng ở merge queue, không bỏ check nào; đọc khi: sửa merge-queue.yml, required-gate, heavy-gate, thêm workflow nặng
 - [media-one-source](specs/media-one-source.md) — Một kịch bản → 4 đầu ra (video nhúng, dọc, podcast MP3+RSS, truyện đọc): ánh xạ, QC, chỗ đặt trong app, thước đo; đọc khi thêm đầu ra
 - [lexkite-city](specs/lexkite-city.md) — truyện tranh `#/stories/city`
