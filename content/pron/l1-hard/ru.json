@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "ru",
+   "id": "θ",
+   "ipa": "/θ/",
+   "pairs": [
+    {
+     "a": "think",
+     "b": "sink",
+     "ipa_a": "/θɪŋk/",
+     "ipa_b": "/sɪŋk/"
+    },
+    {
+     "a": "thin",
+     "b": "sin",
+     "ipa_a": "/θɪn/",
+     "ipa_b": "/sɪn/"
+    },
+    {
+     "a": "mouth",
+     "b": "mouse",
+     "ipa_a": "/maʊθ/",
+     "ipa_b": "/maʊs/"
+    }
+   ],
+   "tip_l1": "Поставьте кончик языка между зубами и выдохните без голоса; не заменяйте звук русскими с, т или ф.",
+   "loi_en": "Russian speakers often replace it with s, t or f, so think can sound like sink.",
+   "luyen_en": "I think this is right."
+  },
+  {
+   "l1": "ru",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "then",
+     "b": "den",
+     "ipa_a": "/ðen/",
+     "ipa_b": "/den/"
+    },
+    {
+     "a": "breathe",
+     "b": "breed",
+     "ipa_a": "/briːð/",
+     "ipa_b": "/briːd/"
+    }
+   ],
+   "tip_l1": "Кончик языка слегка между зубами, включите голос и дайте воздуху течь; это не русские з или д.",
+   "loi_en": "It is often replaced by z or d, so they may sound like day.",
+   "luyen_en": "They live near the park."
+  },
+  {
+   "l1": "ru",
+   "id": "w",
+   "ipa": "/w/",
+   "pairs": [
+    {
+     "a": "wet",
+     "b": "vet",
+     "ipa_a": "/wet/",
+     "ipa_b": "/vet/"
+    },
+    {
+     "a": "wine",
+     "b": "vine",
+     "ipa_a": "/waɪn/",
+     "ipa_b": "/vaɪn/"
+    },
+    {
+     "a": "west",
+     "b": "vest",
+     "ipa_a": "/west/",
+     "ipa_b": "/vest/"
+    }
+   ],
+   "tip_l1": "Округлите губы, как для у, не касайтесь зубами нижней губы и быстро перейдите к следующему гласному.",
+   "loi_en": "Speakers often use v with teeth on the lip, so wine sounds like vine.",
+   "luyen_en": "We drank wine with dinner."
+  },
+  {
+   "l1": "ru",
+   "id": "h",
+   "ipa": "/h/",
+   "pairs": [
+    {
+     "a": "heat",
+     "b": "eat",
+     "ipa_a": "/hiːt/",
+     "ipa_b": "/iːt/"
+    },
+    {
+     "a": "hair",
+     "b": "air",
+     "ipa_a": "/heə/",
+     "ipa_b": "/eə/"
+    },
+    {
+     "a": "hill",
+     "b": "ill",
+     "ipa_a": "/hɪl/",
+     "ipa_b": "/ɪl/"
+    }
+   ],
+   "tip_l1": "Выдохните тёплый воздух из горла с открытым ртом; не делайте хриплый русский х в глубине рта.",
+   "loi_en": "A hard throat sound like Russian kh may replace the soft breath, making it too strong.",
+   "luyen_en": "Her hair looks nice today."
+  },
+  {
+   "l1": "ru",
+   "id": "ŋ",
+   "ipa": "/ŋ/",
+   "pairs": [
+    {
+     "a": "sing",
+     "b": "sin",
+     "ipa_a": "/sɪŋ/",
+     "ipa_b": "/sɪn/"
+    },
+    {
+     "a": "thing",
+     "b": "thin",
+     "ipa_a": "/θɪŋ/",
+     "ipa_b": "/θɪn/"
+    },
+    {
+     "a": "singer",
+     "b": "sinner",
+     "ipa_a": "/sɪŋə/",
+     "ipa_b": "/sɪnə/"
+    }
+   ],
+   "tip_l1": "Поднимите заднюю часть языка к мягкому нёбу и выпустите звук через нос, без дополнительного г в конце.",
+   "loi_en": "An extra g is often added after it, so sing ends with a hard extra sound.",
+   "luyen_en": "We sing songs every Friday."
+  },
+  {
+   "l1": "ru",
+   "id": "ɪ",
+   "ipa": "/ɪ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "sheep",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/ʃiːp/"
+    },
+    {
+     "a": "live",
+     "b": "leave",
+     "ipa_a": "/lɪv/",
+     "ipa_b": "/liːv/"
+    },
+    {
+     "a": "fill",
+     "b": "feel",
+     "ipa_a": "/fɪl/",
+     "ipa_b": "/fiːl/"
+    }
+   ],
+   "tip_l1": "Короткий расслабленный звук: язык ниже и свободнее, чем при долгом и; не тяните гласный в словах.",
+   "loi_en": "It is often made long and tense like ee, so ship can sound like sheep.",
+   "luyen_en": "The ship left at six."
+  },
+  {
+   "l1": "ru",
+   "id": "ʊ",
+   "ipa": "/ʊ/",
+   "pairs": [
+    {
+     "a": "full",
+     "b": "fool",
+     "ipa_a": "/fʊl/",
+     "ipa_b": "/fuːl/"
+    },
+    {
+     "a": "pull",
+     "b": "pool",
+     "ipa_a": "/pʊl/",
+     "ipa_b": "/puːl/"
+    },
+    {
+     "a": "look",
+     "b": "luck",
+     "ipa_a": "/lʊk/",
+     "ipa_b": "/lʌk/"
+    }
+   ],
+   "tip_l1": "Коротко и расслабленно округлите губы, язык не оттягивайте сильно назад; звук заметно короче долгого у.",
+   "loi_en": "It is often stretched into a long oo sound, so full can sound like fool.",
+   "luyen_en": "The bag is full now."
+  },
+  {
+   "l1": "ru",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "bad",
+     "b": "bed",
+     "ipa_a": "/bæd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "man",
+     "b": "men",
+     "ipa_a": "/mæn/",
+     "ipa_b": "/men/"
+    },
+    {
+     "a": "sat",
+     "b": "set",
+     "ipa_a": "/sæt/",
+     "ipa_b": "/set/"
+    }
+   ],
+   "tip_l1": "Широко откройте рот, опустите челюсть и растяните губы; звук между русскими а и э, но короче.",
+   "loi_en": "It is often raised toward e, so bad can sound like bed to listeners.",
+   "luyen_en": "That man is very kind."
+  },
+  {
+   "l1": "ru",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "bird",
+     "b": "bed",
+     "ipa_a": "/bɜːd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "work",
+     "b": "walk",
+     "ipa_a": "/wɜːk/",
+     "ipa_b": "/wɔːk/"
+    },
+    {
+     "a": "shirt",
+     "b": "short",
+     "ipa_a": "/ʃɜːt/",
+     "ipa_b": "/ʃɔːt/"
+    }
+   ],
+   "tip_l1": "Язык в центре рта, губы расслаблены и не округлены; тяните ровный гласный и не добавляйте р.",
+   "loi_en": "A rolled r is often added after the vowel, making bird sound heavy and rhotic.",
+   "luyen_en": "We work together every day."
+  },
+  {
+   "l1": "ru",
+   "id": "əʊ",
+   "ipa": "/əʊ/",
+   "pairs": [
+    {
+     "a": "coat",
+     "b": "caught",
+     "ipa_a": "/kəʊt/",
+     "ipa_b": "/kɔːt/"
+    },
+    {
+     "a": "low",
+     "b": "law",
+     "ipa_a": "/ləʊ/",
+     "ipa_b": "/lɔː/"
+    },
+    {
+     "a": "boat",
+     "b": "bought",
+     "ipa_a": "/bəʊt/",
+     "ipa_b": "/bɔːt/"
+    }
+   ],
+   "tip_l1": "Начните с расслабленного э, затем губы плавно округляются к у; не произносите одно долгое русское о.",
+   "loi_en": "It is often kept as one long o sound, without the glide toward oo.",
+   "luyen_en": "Put your coat on please."
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "ko",
+   "id": "f",
+   "ipa": "/f/",
+   "pairs": [
+    {
+     "a": "fine",
+     "b": "pine",
+     "ipa_a": "/faɪn/",
+     "ipa_b": "/paɪn/"
+    },
+    {
+     "a": "coffee",
+     "b": "copy",
+     "ipa_a": "/kɒfi/",
+     "ipa_b": "/kɒpi/"
+    },
+    {
+     "a": "safe",
+     "b": "save",
+     "ipa_a": "/seɪf/",
+     "ipa_b": "/seɪv/"
+    }
+   ],
+   "tip_l1": "윗니를 아랫입술에 가볍게 대고 목을 울리지 않은 채 바람만 세게 내보내세요. 두 입술은 닫지 마세요.",
+   "loi_en": "Learners often use p or h instead, so fine can sound like pine and coffee like copy.",
+   "luyen_en": "The coffee is fine for me."
+  },
+  {
+   "l1": "ko",
+   "id": "v",
+   "ipa": "/v/",
+   "pairs": [
+    {
+     "a": "very",
+     "b": "berry",
+     "ipa_a": "/veri/",
+     "ipa_b": "/beri/"
+    },
+    {
+     "a": "vote",
+     "b": "boat",
+     "ipa_a": "/vəʊt/",
+     "ipa_b": "/bəʊt/"
+    },
+    {
+     "a": "leave",
+     "b": "leaf",
+     "ipa_a": "/liːv/",
+     "ipa_b": "/liːf/"
+    }
+   ],
+   "tip_l1": "윗니를 아랫입술에 가볍게 대고 목을 울리며 바람을 내보내세요. 두 입술을 닫아 터뜨리지 마세요.",
+   "loi_en": "Learners often use b or p instead, so very can sound like berry and vote like boat.",
+   "luyen_en": "Please leave very early tomorrow morning."
+  },
+  {
+   "l1": "ko",
+   "id": "θ",
+   "ipa": "/θ/",
+   "pairs": [
+    {
+     "a": "thin",
+     "b": "tin",
+     "ipa_a": "/θɪn/",
+     "ipa_b": "/tɪn/"
+    },
+    {
+     "a": "three",
+     "b": "tree",
+     "ipa_a": "/θriː/",
+     "ipa_b": "/triː/"
+    },
+    {
+     "a": "mouth",
+     "b": "mouse",
+     "ipa_a": "/maʊθ/",
+     "ipa_b": "/maʊs/"
+    }
+   ],
+   "tip_l1": "혀끝을 윗니 끝에 가볍게 대고 목을 울리지 않은 채 이 사이로 바람을 내보내세요.",
+   "loi_en": "Learners often use s or t instead, so thin can sound like tin and three like tree.",
+   "luyen_en": "Three thin books are on top."
+  },
+  {
+   "l1": "ko",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "then",
+     "b": "den",
+     "ipa_a": "/ðen/",
+     "ipa_b": "/den/"
+    },
+    {
+     "a": "clothe",
+     "b": "close",
+     "ipa_a": "/kləʊð/",
+     "ipa_b": "/kləʊz/"
+    }
+   ],
+   "tip_l1": "혀끝을 윗니 끝에 가볍게 대고 목을 울리며 바람을 길게 내보내세요. 강하게 터뜨리지 마세요.",
+   "loi_en": "Learners often use d or z instead, so they can sound like day and then like den.",
+   "luyen_en": "They close the shop at nine."
+  },
+  {
+   "l1": "ko",
+   "id": "z",
+   "ipa": "/z/",
+   "pairs": [
+    {
+     "a": "zip",
+     "b": "sip",
+     "ipa_a": "/zɪp/",
+     "ipa_b": "/sɪp/"
+    },
+    {
+     "a": "lazy",
+     "b": "lacy",
+     "ipa_a": "/leɪzi/",
+     "ipa_b": "/leɪsi/"
+    },
+    {
+     "a": "buzz",
+     "b": "bus",
+     "ipa_a": "/bʌz/",
+     "ipa_b": "/bʌs/"
+    }
+   ],
+   "tip_l1": "혀끝을 윗잇몸 가까이 두고 목을 강하게 울리며 바람을 길게 내보내세요. 끝소리까지 울림을 유지하세요.",
+   "loi_en": "Learners often use s without voicing, so zip can sound like sip and buzz like bus.",
+   "luyen_en": "I heard a loud buzz outside."
+  },
+  {
+   "l1": "ko",
+   "id": "l",
+   "ipa": "/l/",
+   "pairs": [
+    {
+     "a": "light",
+     "b": "right",
+     "ipa_a": "/laɪt/",
+     "ipa_b": "/raɪt/"
+    },
+    {
+     "a": "play",
+     "b": "pray",
+     "ipa_a": "/pleɪ/",
+     "ipa_b": "/preɪ/"
+    },
+    {
+     "a": "alive",
+     "b": "arrive",
+     "ipa_a": "/əlaɪv/",
+     "ipa_b": "/əraɪv/"
+    }
+   ],
+   "tip_l1": "혀끝을 윗잇몸에 단단히 붙인 채 목을 울리고 혀 양옆으로 바람을 흘려보내세요. 혀를 튕기지 마세요.",
+   "loi_en": "Learners often tap the tongue or use r instead, so light can sound like right to listeners.",
+   "luyen_en": "Turn the light on and play."
+  },
+  {
+   "l1": "ko",
+   "id": "r",
+   "ipa": "/r/",
+   "pairs": [
+    {
+     "a": "right",
+     "b": "light",
+     "ipa_a": "/raɪt/",
+     "ipa_b": "/laɪt/"
+    },
+    {
+     "a": "pray",
+     "b": "play",
+     "ipa_a": "/preɪ/",
+     "ipa_b": "/pleɪ/"
+    },
+    {
+     "a": "correct",
+     "b": "collect",
+     "ipa_a": "/kərekt/",
+     "ipa_b": "/kəlekt/"
+    }
+   ],
+   "tip_l1": "혀끝을 어디에도 대지 말고 살짝 말아 뒤로 당기세요. 입술을 가볍게 둥글게 하고 목을 울리세요.",
+   "loi_en": "Learners often tap the tongue or use l instead, so right can sound like light to listeners.",
+   "luyen_en": "Turn right and pray for rain."
+  },
+  {
+   "l1": "ko",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "bad",
+     "b": "bed",
+     "ipa_a": "/bæd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "sat",
+     "b": "set",
+     "ipa_a": "/sæt/",
+     "ipa_b": "/set/"
+    },
+    {
+     "a": "black",
+     "b": "block",
+     "ipa_a": "/blæk/",
+     "ipa_b": "/blɒk/"
+    }
+   ],
+   "tip_l1": "입을 위아래로 크게 벌리고 턱을 내리세요. 혀를 낮고 평평하게 두고 짧고 또렷하게 소리 내세요.",
+   "loi_en": "Learners often use e or a instead, so bad can sound like bed and sat like set.",
+   "luyen_en": "The black bag is very bad."
+  },
+  {
+   "l1": "ko",
+   "id": "ʊ",
+   "ipa": "/ʊ/",
+   "pairs": [
+    {
+     "a": "put",
+     "b": "pot",
+     "ipa_a": "/pʊt/",
+     "ipa_b": "/pɒt/"
+    },
+    {
+     "a": "could",
+     "b": "code",
+     "ipa_a": "/kʊd/",
+     "ipa_b": "/kəʊd/"
+    },
+    {
+     "a": "full",
+     "b": "fool",
+     "ipa_a": "/fʊl/",
+     "ipa_b": "/fuːl/"
+    }
+   ],
+   "tip_l1": "입술을 살짝 둥글게 하고 혀를 뒤쪽에 둔 채 짧고 약하게 소리 내세요. 길게 늘리지 마세요.",
+   "loi_en": "Learners often make it long like oo, so full can sound like fool to many listeners.",
+   "luyen_en": "Put the full cup down please."
+  },
+  {
+   "l1": "ko",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "work",
+     "b": "walk",
+     "ipa_a": "/wɜːk/",
+     "ipa_b": "/wɔːk/"
+    },
+    {
+     "a": "hurt",
+     "b": "heart",
+     "ipa_a": "/hɜːt/",
+     "ipa_b": "/hɑːt/"
+    },
+    {
+     "a": "first",
+     "b": "fast",
+     "ipa_a": "/fɜːst/",
+     "ipa_b": "/fɑːst/"
+    }
+   ],
+   "tip_l1": "입을 가볍게 벌리고 혀를 입 가운데에 둔 채 길게 소리 내세요. 입술을 둥글게 하지 마세요.",
+   "loi_en": "Learners often shorten it or add r, so hurt can sound like heart and work like walk.",
+   "luyen_en": "Work hard and finish first today."
+  }
+ ]
+}

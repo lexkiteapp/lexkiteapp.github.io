@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "ja",
+   "id": "l",
+   "ipa": "/l/",
+   "pairs": [
+    {
+     "a": "low",
+     "b": "row",
+     "ipa_a": "/ləʊ/",
+     "ipa_b": "/rəʊ/"
+    },
+    {
+     "a": "fly",
+     "b": "fry",
+     "ipa_a": "/flaɪ/",
+     "ipa_b": "/fraɪ/"
+    },
+    {
+     "a": "alive",
+     "b": "arrive",
+     "ipa_a": "/əlaɪv/",
+     "ipa_b": "/əraɪv/"
+    }
+   ],
+   "tip_l1": "舌先を上の歯茎につけたまま声を出し、弾かずに少し伸ばします。舌の両側から息が流れます。",
+   "loi_en": "Learners often flick the tongue like the Japanese r-sound, so low and row can sound the same.",
+   "luyen_en": "Please fly low over the sea."
+  },
+  {
+   "l1": "ja",
+   "id": "r",
+   "ipa": "/r/",
+   "pairs": [
+    {
+     "a": "red",
+     "b": "led",
+     "ipa_a": "/red/",
+     "ipa_b": "/led/"
+    },
+    {
+     "a": "grass",
+     "b": "glass",
+     "ipa_a": "/ɡrɑːs/",
+     "ipa_b": "/ɡlɑːs/"
+    },
+    {
+     "a": "arrive",
+     "b": "alive",
+     "ipa_a": "/əraɪv/",
+     "ipa_b": "/əlaɪv/"
+    }
+   ],
+   "tip_l1": "舌先をどこにもつけず、少し丸めて奥へ引きます。唇を軽く丸め、声を響かせて伸ばしましょう。",
+   "loi_en": "Learners often tap the tongue once, so red can sound close to led or a Japanese ra sound.",
+   "luyen_en": "The red grass looks very dry."
+  },
+  {
+   "l1": "ja",
+   "id": "θ",
+   "ipa": "/θ/",
+   "pairs": [
+    {
+     "a": "thank",
+     "b": "tank",
+     "ipa_a": "/θæŋk/",
+     "ipa_b": "/tæŋk/"
+    },
+    {
+     "a": "think",
+     "b": "sink",
+     "ipa_a": "/θɪŋk/",
+     "ipa_b": "/sɪŋk/"
+    },
+    {
+     "a": "path",
+     "b": "pass",
+     "ipa_a": "/pɑːθ/",
+     "ipa_b": "/pɑːs/"
+    }
+   ],
+   "tip_l1": "舌先を上の前歯に軽く当て、歯の間から息だけを出します。喉は震わせず、sより舌を前に出します。",
+   "loi_en": "Learners often use s or t instead, so think can sound like sink and thank like tank.",
+   "luyen_en": "Thank you, I think so too."
+  },
+  {
+   "l1": "ja",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "those",
+     "b": "doze",
+     "ipa_a": "/ðəʊz/",
+     "ipa_b": "/dəʊz/"
+    },
+    {
+     "a": "clothe",
+     "b": "close",
+     "ipa_a": "/kləʊð/",
+     "ipa_b": "/kləʊz/"
+    }
+   ],
+   "tip_l1": "舌先を上の前歯に軽く当て、喉を震わせながら息を出します。dのように強くはじかないのがコツです。",
+   "loi_en": "Learners often use d or z instead, so they can sound like day and those like doze.",
+   "luyen_en": "They close the door at night."
+  },
+  {
+   "l1": "ja",
+   "id": "v",
+   "ipa": "/v/",
+   "pairs": [
+    {
+     "a": "vest",
+     "b": "best",
+     "ipa_a": "/vest/",
+     "ipa_b": "/best/"
+    },
+    {
+     "a": "van",
+     "b": "ban",
+     "ipa_a": "/væn/",
+     "ipa_b": "/bæn/"
+    },
+    {
+     "a": "curve",
+     "b": "curb",
+     "ipa_a": "/kɜːv/",
+     "ipa_b": "/kɜːb/"
+    }
+   ],
+   "tip_l1": "上の前歯を下唇に軽く当て、喉を震わせながら息をすき間から出します。唇同士は閉じません。",
+   "loi_en": "Learners often close both lips for b, so vest can sound like best and van like ban.",
+   "luyen_en": "The van is the best choice."
+  },
+  {
+   "l1": "ja",
+   "id": "f",
+   "ipa": "/f/",
+   "pairs": [
+    {
+     "a": "fan",
+     "b": "pan",
+     "ipa_a": "/fæn/",
+     "ipa_b": "/pæn/"
+    },
+    {
+     "a": "coffee",
+     "b": "copy",
+     "ipa_a": "/kɒfi/",
+     "ipa_b": "/kɒpi/"
+    },
+    {
+     "a": "leaf",
+     "b": "leap",
+     "ipa_a": "/liːf/",
+     "ipa_b": "/liːp/"
+    }
+   ],
+   "tip_l1": "上の前歯を下唇に軽く当て、喉を震わせず息だけを強く出します。唇同士は閉じません。",
+   "loi_en": "Learners often use h or p instead, so fan can sound like pan and coffee like copy.",
+   "luyen_en": "Turn the fan on, please now."
+  },
+  {
+   "l1": "ja",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "cat",
+     "b": "cut",
+     "ipa_a": "/kæt/",
+     "ipa_b": "/kʌt/"
+    },
+    {
+     "a": "man",
+     "b": "men",
+     "ipa_a": "/mæn/",
+     "ipa_b": "/men/"
+    },
+    {
+     "a": "black",
+     "b": "block",
+     "ipa_a": "/blæk/",
+     "ipa_b": "/blɒk/"
+    }
+   ],
+   "tip_l1": "口を横にも縦にも大きく開け、あごを下げます。エより口を開き、アより前に響かせて短く言います。",
+   "loi_en": "Learners often use a or e instead, so cat can sound like cut and man like men.",
+   "luyen_en": "The black cat sat down quietly."
+  },
+  {
+   "l1": "ja",
+   "id": "ʌ",
+   "ipa": "/ʌ/",
+   "pairs": [
+    {
+     "a": "cup",
+     "b": "cap",
+     "ipa_a": "/kʌp/",
+     "ipa_b": "/kæp/"
+    },
+    {
+     "a": "luck",
+     "b": "lock",
+     "ipa_a": "/lʌk/",
+     "ipa_b": "/lɒk/"
+    },
+    {
+     "a": "run",
+     "b": "ran",
+     "ipa_a": "/rʌn/",
+     "ipa_b": "/ræn/"
+    }
+   ],
+   "tip_l1": "口を少し開け、舌を真ん中に置いて短く弱く出します。アとオの間くらいで、長く伸ばしません。",
+   "loi_en": "Learners often use a or o instead, so cup can sound like cap and luck like lock.",
+   "luyen_en": "Run and fill the cup quickly."
+  },
+  {
+   "l1": "ja",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "bird",
+     "b": "board",
+     "ipa_a": "/bɜːd/",
+     "ipa_b": "/bɔːd/"
+    },
+    {
+     "a": "girl",
+     "b": "gull",
+     "ipa_a": "/ɡɜːl/",
+     "ipa_b": "/ɡʌl/"
+    },
+    {
+     "a": "learn",
+     "b": "lawn",
+     "ipa_a": "/lɜːn/",
+     "ipa_b": "/lɔːn/"
+    }
+   ],
+   "tip_l1": "口を軽く開けて舌を真ん中に置き、長く伸ばします。rの音を付けず、唇は丸めません。",
+   "loi_en": "Learners often add a vowel or r after it, so bird can sound like board to listeners.",
+   "luyen_en": "The girl can learn very fast."
+  },
+  {
+   "l1": "ja",
+   "id": "ʊ",
+   "ipa": "/ʊ/",
+   "pairs": [
+    {
+     "a": "full",
+     "b": "fool",
+     "ipa_a": "/fʊl/",
+     "ipa_b": "/fuːl/"
+    },
+    {
+     "a": "pull",
+     "b": "pool",
+     "ipa_a": "/pʊl/",
+     "ipa_b": "/puːl/"
+    },
+    {
+     "a": "good",
+     "b": "god",
+     "ipa_a": "/ɡʊd/",
+     "ipa_b": "/ɡɒd/"
+    }
+   ],
+   "tip_l1": "唇を少し丸め、舌を後ろに置いて短く弱く出します。ウより口を緩め、長く伸ばしません。",
+   "loi_en": "Learners often make it long like oo, so full can sound like fool and pull like pool.",
+   "luyen_en": "Pull the good book down please."
+  }
+ ]
+}
