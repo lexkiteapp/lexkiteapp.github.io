@@ -8,6 +8,7 @@
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"Tippen Sie auf Start und sprechen Sie laut und deutlich. Tippen Sie noch einmal, wenn Sie fertig sind.",
 "Bắt đầu bài đo":"Test starten",
 "Bắt đầu ghi âm":"Aufnahme starten",
+"Chia sẻ chứng nhận":"Zertifikat teilen",
 "Chỉ số qua từng lần đo":"Ihre Werte im Verlauf",
 "Cố gắng nói ít nhất 1 phút. Máy tự dừng ở 2 phút.":"Sprechen Sie möglichst 1 Minute oder länger. Die Aufnahme stoppt automatisch nach 2 Minuten.",
 "Dừng ghi âm":"Aufnahme stoppen",

@@ -8,6 +8,7 @@
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"Ketuk Mulai, lalu bicara dengan suara keras dan jelas. Ketuk lagi kalau sudah selesai.",
 "Bắt đầu bài đo":"Mulai tes",
 "Bắt đầu ghi âm":"Mulai merekam",
+"Chia sẻ chứng nhận":"Bagikan sertifikat",
 "Chỉ số qua từng lần đo":"Angka-angkamu dari waktu ke waktu",
 "Cố gắng nói ít nhất 1 phút. Máy tự dừng ở 2 phút.":"Usahakan bicara minimal 1 menit. Rekaman berhenti otomatis di menit ke-2.",
 "Dừng ghi âm":"Hentikan rekaman",

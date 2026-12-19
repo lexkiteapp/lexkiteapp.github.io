@@ -8,6 +8,9 @@
 (function () {
   const g = window, App = g.App; if (!App || !App.routes) return;
   const O = g.Outcomes, { $, esc, toast } = UI, { state, routes } = App;
+  // 🏅 Chứng nhận Can-do chia sẻ được (ShareCard.openCert, js/share-card.js): nút ẩn tới khi gói 'share' nạp xong; tắt khẩn cfg cert=0
+  const certBtn = e => (e && e.all ? `<button class="btn block" data-cert hidden>🏅 ${t('Chia sẻ chứng nhận')}</button>` : '');
+  const bindCert = (root, e, at) => { const b = root.querySelector('[data-cert]'); if (!b) return; App.need('share').then(() => { if (!g.ShareCard || !ShareCard.certOn()) return b.remove(); b.hidden = false; b.onclick = () => ShareCard.openCert({ cefr: e.all, dims: DIMS().map(([k, l]) => [l, e[k]]), at }); }).catch(() => b.remove()); };
   const KEEP_AUDIO = 6; // giữ ghi âm lần đầu + 5 lần gần nhất
 
   // ---------- Ghi âm trên máy (IndexedDB riêng, không đồng bộ) ----------
@@ -108,12 +111,14 @@
         <p>${t('Lần đo gần nhất: {date} · Ước tính {cefr}', { date: esc(fmtDate(last.at)), cefr: esc(e.all || '–') })}</p>
         <div class="oc-grid">${DIMS().map(([k, l]) => `<div class="oc-dim"><span>${l}</span><b>${esc(e[k] || '–')}</b></div>`).join('')}</div>
         <p class="small muted">${t('Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.')}</p>
+        ${certBtn(e)}
         ${d.due ? `<a class="btn primary lg block" href="#/outcome/go">${t('Làm bài đo tháng này')}</a>` : `<p><b>${t('Lần đo tiếp theo: còn {n} ngày', { n: d.days })}</b></p><a class="btn block" href="#/outcome/go">${t('Đo lại ngay')}</a>`}
       </div>
       <div class="card"><h2>${t('Chỉ số qua từng lần đo')}</h2><div class="oc-chart">${metrics}</div></div>
       ${checks.length > 1 ? `<div class="card"><h2>${t('Nghe lại: lần đầu và mới nhất')}</h2><div class="oc-cmp">${col(first, t('Lần đầu'))}${col(last, t('Mới nhất'))}</div></div>` : ''}
       <div class="card"><p class="small muted">${t('Ghi âm chỉ lưu trên máy này (giữ lần đầu + 5 lần gần nhất), không gửi đi đâu. Chỉ số và bài viết được đồng bộ khi bạn đăng nhập.')}</p>
         <button class="btn ghost" id="ocDelAud">${t('Xóa ghi âm trên máy')}</button></div></div>`;
+    bindCert(view, e, last.at);
     const urls = [];
     App.cleanups.push(() => urls.forEach(u => URL.revokeObjectURL(u)));
     for (const el of view.querySelectorAll('[data-aud]')) {
@@ -212,7 +217,8 @@
         ${C.xp ? `<p><b>+${C.xp} XP</b> <span class="small muted">${t('theo số từ bạn đã nói và viết')}</span></p>` : ''}</div>
         ${fixes.length ? `<div class="card"><h2>${t('Sửa trước những điểm này')}</h2>${fixes.map(f => `<div class="oc-fix"><b>${esc(t(f.title || ''))}</b>${f.bad ? `<div lang="en"><del>${esc(f.bad)}</del>${f.fix ? ` → <ins>${esc(f.fix)}</ins>` : ''}</div>` : ''}${f.lesson ? `<a class="small" href="#/grammar/${encodeURIComponent(f.lesson)}">${t('Học điểm ngữ pháp này →')}</a>` : ''}</div>`).join('')}</div>` : ''}
         <div class="card"><p>${t('Lần đo tiếp theo sau 4 tuần. Khi đó bạn sẽ nghe lại bản ghi hôm nay cạnh bản mới.')}</p>
-        <a class="btn primary lg block" href="#/outcome">${t('Xem tiến bộ')}</a><a class="btn block" href="#/confidence">${t('Luyện nói tiếp')}</a></div></div>`;
+        ${certBtn(e)}<a class="btn primary lg block" href="#/outcome">${t('Xem tiến bộ')}</a><a class="btn block" href="#/confidence">${t('Luyện nói tiếp')}</a></div></div>`;
+      bindCert(view, e, C.at);
     };
     intro();
   }

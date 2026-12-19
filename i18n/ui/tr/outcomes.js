@@ -8,6 +8,7 @@
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"Başlat'a dokun, sonra yüksek sesle ve net konuş. Bitirince tekrar dokun.",
 "Bắt đầu bài đo":"Testi başlat",
 "Bắt đầu ghi âm":"Kaydı başlat",
+"Chia sẻ chứng nhận":"Sertifikayı paylaş",
 "Chỉ số qua từng lần đo":"Zaman içindeki rakamların",
 "Cố gắng nói ít nhất 1 phút. Máy tự dừng ở 2 phút.":"En az 1 dakika konuşmaya çalış. Kayıt 2 dakikada kendiliğinden durur.",
 "Dừng ghi âm":"Kaydı durdur",

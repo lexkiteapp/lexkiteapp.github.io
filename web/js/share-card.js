@@ -165,5 +165,54 @@
     } catch (e) { /* bỏ qua */ }
   }
 
-  g.ShareCard = { open, render, stats, link, kindOf, refSync, inviteLink };
+  // ===== Chứng nhận Can-do (ROADMAP-17-12 #14): ảnh PNG 1080×1080 từ lần đo #/outcome; chỉ số THẬT của lần đo, ghi rõ "ước tính", không phải chứng chỉ =====
+  // Tắt khẩn: cfg cert='0' (lk.cfg) · lk.cert='0' / ?cert=0|1 ép tay. certOn() cho nơi gọi (outcomes.js) ẩn nút.
+  const certOn = () => { try { const q = /[?&]cert=([01])\b/.exec(location.search + location.hash); if (q && LS) LS.setItem('lk.cert', q[1]); const f = LS && LS.getItem('lk.cert'); if (f === '1' || f === '0') return f === '1'; return ((JSON.parse((LS && LS.getItem('lk.cfg')) || '{}') || {}).v || {}).cert !== '0'; } catch (e) { return true; } };
+  // D = { cefr: 'B1', dims: [[nhãn, 'B1'], …] (≤ 5), at: ms }
+  async function renderCert(cv, D) {
+    const W = 1080, H = 1080, P = 90, ctx = cv.getContext('2d'), F = fontOf(), rtl = d.documentElement.dir === 'rtl';
+    cv.width = W; cv.height = H; if (!ctx) return;
+    try { await d.fonts.ready; } catch (e) { /* bỏ qua */ }
+    ctx.direction = rtl ? 'rtl' : 'ltr';
+    const bg = ctx.createLinearGradient(0, 0, W * 0.4, H); bg.addColorStop(0, C.teal); bg.addColorStop(1, '#082425'); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = C.gold; ctx.lineWidth = 6; rr(ctx, 36, 36, W - 72, H - 72, 40); ctx.stroke();
+    ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.font = `800 52px ${F}`;
+    const lw = ctx.measureText('lex').width, kw = ctx.measureText('kite').width, wx = (W - lw - kw) / 2;
+    ctx.save(); ctx.direction = 'ltr'; ctx.fillStyle = '#fff'; ctx.fillText('lex', wx, 110);
+    const kg = ctx.createLinearGradient(wx + lw, 0, wx + lw + kw, 0); kg.addColorStop(0, C.coral); kg.addColorStop(1, C.orange); ctx.fillStyle = kg; ctx.fillText('kite', wx + lw, 110); ctx.restore();
+    ctx.textAlign = 'center'; const cx = W / 2;
+    ctx.fillStyle = C.gold; fit(ctx, T('Chứng nhận Can-do'), cx, 215, W - 2 * P, 64, 800, F);
+    ctx.fillStyle = 'rgba(255,255,255,.8)'; fit(ctx, new Date(D.at || Date.now()).toLocaleDateString((g.I18N && I18N.lang && I18N.lang()) || 'en', { year: 'numeric', month: 'long', day: 'numeric' }), cx, 280, W - 2 * P, 32, 500, F);
+    ctx.fillStyle = C.cream; ctx.beginPath(); ctx.arc(cx, 470, 140, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = C.teal; fit(ctx, D.cefr, cx, 475, 220, 120, 800, F);
+    ctx.fillStyle = '#fff'; fit(ctx, T('Ước tính CEFR {cefr}', { cefr: D.cefr }), cx, 660, W - 2 * P, 44, 700, F);
+    const dims = (D.dims || []).filter(x => x && x[1]).slice(0, 5), n = dims.length || 1, gap = 16, cw = (W - 2 * P - gap * (n - 1)) / n;
+    dims.forEach(([lb, v], i) => { const x = P + (rtl ? n - 1 - i : i) * (cw + gap); ctx.fillStyle = 'rgba(255,255,255,.08)'; rr(ctx, x, 705, cw, 120, 22); ctx.fill(); ctx.fillStyle = C.orange; fit(ctx, String(v), x + cw / 2, 745, cw - 16, 44, 800, F); ctx.fillStyle = 'rgba(255,255,255,.75)'; fit(ctx, String(lb), x + cw / 2, 797, cw - 12, 22, 600, F); });
+    ctx.fillStyle = 'rgba(255,255,255,.62)'; fit(ctx, T('Ước tính theo rubric CEFR của Lexkite, không phải chứng chỉ chính thức.'), cx, 880, W - 2 * P, 24, 500, F);
+    const qs = 110, qy = H - qs - 70, qx = rtl ? W - P - qs : P; ctx.fillStyle = '#fff'; rr(ctx, qx, qy, qs, qs, 14); ctx.fill();
+    if (g.LKQR) try { const q = LKQR.make(link('cert', 'qr')), m = q.size + 4, c = qs / m; ctx.fillStyle = C.teal; for (let r = 0; r < q.size; r++) for (let k = 0; k < q.size; k++) if (q.matrix[r][k]) ctx.fillRect(Math.floor(qx + (k + 2) * c), Math.floor(qy + (r + 2) * c), Math.ceil(c), Math.ceil(c)); } catch (e) { /* bỏ qua */ }
+    ctx.textAlign = 'start'; const fx = rtl ? qx - 28 : qx + qs + 28; if (rtl) ctx.textAlign = 'right';
+    ctx.fillStyle = '#fff'; fit(ctx, 'lexkite.com', fx, qy + qs * 0.4, W - 2 * P - qs - 28, 40, 800, F);
+    ctx.fillStyle = 'rgba(255,255,255,.75)'; fit(ctx, T('Học từ vựng & luyện thi miễn phí'), fx, qy + qs * 0.78, W - 2 * P - qs - 28, 24, 500, F);
+  }
+  async function openCert(D) {
+    await dict(); css();
+    const { modal, toast, download } = g.UI;
+    const box = modal(`<div class="sc"><h2 id="scTitle">🏅 ${T('Chứng nhận Can-do')}</h2>
+      <canvas id="scCv" width="1080" height="1080" role="img" aria-label="${T('Ước tính CEFR {cefr}', { cefr: D.cefr })}"></canvas>
+      <div class="sc-act"><button type="button" class="btn primary" id="scShare">📤 ${T('Chia sẻ')}</button><button type="button" class="btn" id="scDl">⬇️ ${T('Tải ảnh')}</button><button type="button" class="btn ghost" data-close>${T('Đóng')}</button></div></div>`);
+    box.setAttribute('aria-labelledby', 'scTitle'); ev('open', 'cert');
+    const cv = box.querySelector('#scCv'), name = `lexkite-cando-${D.cefr}-${new Date(D.at || Date.now()).toISOString().slice(0, 10)}.png`, text = T('Mình vừa đo tiếng Anh ở mức ước tính {cefr} cùng Lexkite 🎯 Thử miễn phí tại {url}', { cefr: D.cefr, url: link('cert', 'link') });
+    let blob = null; renderCert(cv, D).then(() => toBlob(cv)).then(b => { blob = b; });
+    const save = async () => { ev('dl', 'cert'); const b = blob || await toBlob(cv); if (b) download(b, name); else toast(T('Không tải được – thử lại sau')); };
+    box.querySelector('#scDl').onclick = save;
+    box.querySelector('#scShare').onclick = async () => {
+      ev('send', 'cert'); const b = blob || await toBlob(cv); if (!b || !g.LKFile) return save();
+      let r; try { r = await LKFile.save(b, name, { share: true, title: T('Chứng nhận Can-do'), text }); } catch (e) { return toast(T('Không tải được – thử lại sau')); }
+      if (r === 'saved') try { await navigator.clipboard.writeText(text); toast(T('Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé')); } catch (e) { /* bỏ qua */ }
+    };
+    const m = d.getElementById('modal'); if (m && 'MutationObserver' in g) { const mo = new MutationObserver(() => { if (m.hidden || !cv.isConnected) { cv.width = cv.height = 0; mo.disconnect(); } }); mo.observe(m, { attributes: true, attributeFilter: ['hidden'], childList: true, subtree: true }); }
+  }
+
+  g.ShareCard = { open, render, stats, link, kindOf, refSync, inviteLink, openCert, certOn };
 })(typeof self !== 'undefined' ? self : this);
