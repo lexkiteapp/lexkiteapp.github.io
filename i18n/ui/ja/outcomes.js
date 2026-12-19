@@ -8,6 +8,7 @@
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"「スタート」をタップして、大きな声ではっきり話してください。終わったらもう一度タップします。",
 "Bắt đầu bài đo":"チェックを始める",
 "Bắt đầu ghi âm":"録音を始める",
+"Chia sẻ chứng nhận":"認定証をシェア",
 "Chỉ số qua từng lần đo":"これまでの数値の推移",
 "Cố gắng nói ít nhất 1 phút. Máy tự dừng ở 2 phút.":"1分以上を目安に話してみましょう。2分で自動的に止まります。",
 "Dừng ghi âm":"録音を止める",
@@ -63,6 +64,5 @@
 "Ước tính tổng: {cefr}":"総合推定:{cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"LexkiteのCEFRルーブリックによる推定です。資格・認定ではありません。",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"LexkiteのCEFRルーブリックによる推定です。資格・認定ではありません。検出できるのは一般的なミスのみです。",
-"Chia sẻ chứng nhận":"認定証をシェア",
 });
 })(typeof self !== 'undefined' ? self : this);

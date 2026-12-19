@@ -8,6 +8,7 @@
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"Нажмите «Старт» и говорите громко и чётко. Когда закончите, нажмите ещё раз.",
 "Bắt đầu bài đo":"Начать тест",
 "Bắt đầu ghi âm":"Начать запись",
+"Chia sẻ chứng nhận":"Поделиться сертификатом",
 "Chỉ số qua từng lần đo":"Ваши показатели со временем",
 "Cố gắng nói ít nhất 1 phút. Máy tự dừng ở 2 phút.":"Постарайтесь говорить не меньше 1 минуты. Запись остановится сама через 2 минуты.",
 "Dừng ghi âm":"Остановить запись",
@@ -63,6 +64,5 @@
 "Ước tính tổng: {cefr}":"Общая оценка: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Оценка по шкале CEFR от Lexkite – это не сертификат.",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Оценка по шкале CEFR от Lexkite – это не сертификат. Обнаруживаются только распространённые ошибки.",
-"Chia sẻ chứng nhận":"Поделиться сертификатом",
 });
 })(typeof self !== 'undefined' ? self : this);

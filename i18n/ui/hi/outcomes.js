@@ -8,6 +8,7 @@
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"शुरू करें दबाएँ, फिर ज़ोर से और साफ़ बोलें। पूरा होने पर फिर से दबाएँ।",
 "Bắt đầu bài đo":"जाँच शुरू करें",
 "Bắt đầu ghi âm":"रिकॉर्डिंग शुरू करें",
+"Chia sẻ chứng nhận":"प्रमाणपत्र साझा करें",
 "Chỉ số qua từng lần đo":"समय के साथ आपके आँकड़े",
 "Cố gắng nói ít nhất 1 phút. Máy tự dừng ở 2 phút.":"कम से कम 1 मिनट बोलने की कोशिश करें। रिकॉर्डिंग 2 मिनट पर अपने-आप रुक जाती है।",
 "Dừng ghi âm":"रिकॉर्डिंग रोकें",
@@ -63,6 +64,5 @@
 "Ước tính tổng: {cefr}":"कुल अनुमान: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Lexkite के CEFR रूब्रिक से अनुमानित – यह कोई प्रमाणपत्र नहीं है।",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Lexkite के CEFR रूब्रिक से अनुमानित – यह कोई प्रमाणपत्र नहीं है। सिर्फ़ आम गलतियाँ पकड़ी जाती हैं।",
-"Chia sẻ chứng nhận":"प्रमाणपत्र साझा करें",
 });
 })(typeof self !== 'undefined' ? self : this);
