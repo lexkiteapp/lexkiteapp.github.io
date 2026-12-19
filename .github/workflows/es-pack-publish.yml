@@ -1,0 +1,39 @@
+# ci-policy: no-concurrency – chạy tay, mỗi lượt một bản gói; nhóm chung sẽ huỷ lượt chờ = mất việc đăng
+# Native C16: đăng gói khóa tiếng Tây Ban Nha (es-course.json + es-ui-<lang>.json ×15, sinh từ web/cpack/es bằng scripts/native/gen-es-pack.mjs) lên kho media m4 (infra/media-repos.json, kind img, state open)
+# → https://lexkiteapp.github.io/lexkite-media-4/es/v1/<tệp> (GitHub Pages, CORS *). KHÔNG vào repo chính, KHÔNG secret mới: dùng MEDIA4_DEPLOY_KEY có sẵn (cùng blog-media-push).
+# Cách dùng: Actions › es-pack-publish › Run (ref = main). Chạy lại an toàn (ghi đè cùng đường dẫn; nội dung sinh tất định).
+# ROLLBACK: (a) gói v1 hỏng → chạy lại workflow ở ref là commit tốt trước đó (ghi đè v1); hoặc (b) vào lexkiteapp/lexkite-media-4: git revert <commit "es-pack-publish: …"> rồi push; app luôn có starter 27 KB trong bundle nên không hỏng khi tải lỗi.
+name: es-pack-publish
+on:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Kiểm dữ liệu + sinh gói
+        run: |
+          node scripts/test/native-es-pack.mjs
+          node scripts/native/gen-es-pack.mjs --out .media-out/es/v1
+          ls -la .media-out/es/v1
+          find .media-out -type f -size +1000k | grep . && { echo "::error::tệp > 1 MB (giới hạn Pages/CDN dự kiến)"; exit 1; } || true
+      - name: Đăng m4
+        env: { K: '${{ secrets.MEDIA4_DEPLOY_KEY }}', RID: '${{ github.run_id }}', SHA: '${{ github.sha }}' }
+        run: |
+          [ -n "$K" ] || { echo "::error::thiếu secret MEDIA4_DEPLOY_KEY"; exit 1; }
+          install -m 600 /dev/null "$RUNNER_TEMP/m4key" && printf '%s\n' "$K" > "$RUNNER_TEMP/m4key"
+          MEDIA_KEY_M4="$RUNNER_TEMP/m4key" node scripts/media/push.mjs --src .media-out --kind img --repo m4 --msg "es-pack-publish: ${SHA::10} (run $RID)"
+      - name: Kiểm 200 + JSON hợp lệ trên Pages của m4 (Pages cần ~1–2 phút)
+        run: |
+          cat > $RUNNER_TEMP/v.mjs <<'J'
+          import fs from 'fs';
+          const o = 'https://lexkiteapp.github.io/lexkite-media-4/es/v1/', fl = fs.readdirSync('.media-out/es/v1'); let bad = [];
+          for (let t = 0; t < 8; t++) { bad = []; for (const f of fl) { let ok = false; try { const r = await fetch(o + f); ok = r.ok && JSON.parse(await r.text()).schema === 1; } catch {} if (!ok) bad.push(f); } if (!bad.length) break; await new Promise(r => setTimeout(r, 30000)); }
+          console.log(`✓ ${fl.length - bad.length}/${fl.length} có trên Pages của m4`); if (bad.length) { console.error('thiếu/hỏng:', bad.join(' ')); process.exit(1); }
+          J
+          node $RUNNER_TEMP/v.mjs
