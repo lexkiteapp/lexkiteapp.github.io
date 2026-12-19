@@ -2,12 +2,12 @@
 import fs from 'node:fs'; import { execFileSync } from 'node:child_process';
 let bad = 0; const ok = (c, m) => { if (!c) { bad++; console.error('✗ ' + m); } };
 const src = fs.readFileSync('scripts/audio-v3/av3lib.py', 'utf8');
-const m = /def _dig\(t\):[\s\S]*?return o\n/.exec(src); ok(!!m, 'có _dig trong av3lib.py');
+const m = /def _dig\(t\):[\s\S]*?\n    return [^\n]*\n/.exec(src); ok(!!m, 'có _dig trong av3lib.py');
 const py = `${m ? m[0] : ''}
 import json
-print(json.dumps([_dig('it s 0 7 7 3 4 5 9 2 6 1 8'.split()), _dig('it s 07734 592618'.split()), _dig('it s 07 945 318 662'.split()), _dig('it s 07945 318 662'.split()), _dig('room 12 at 5 pm'.split()), _dig('07734 592619'.split())]))`;
+print(json.dumps([_dig('it s 0 7 7 3 4 5 9 2 6 1 8'.split()), _dig('it s 07734 592618'.split()), _dig('it s 07 945 318 662'.split()), _dig('it s 07945 318 662'.split()), _dig('room 12 at 5 pm'.split()), _dig('07734 592619'.split()), _dig('it s 7734 592618'.split()), _dig('it s 07734592618'.split())]))`;
 const o = JSON.parse(execFileSync('python3', ['-c', py], { encoding: 'utf8' }));
-ok(o[0].join(' ') === 'it s 07734592618' && o[0].join(' ') === o[1].join(' '), 'đọc từng chữ số ≙ ghi liền');
+ok(o[0].join(' ') === o[1].join(' ') && o[1].join(' ') === o[6].join(' ') && o[6].join(' ') === o[7].join(' '), 'đọc từng chữ số ≙ ghi liền ≙ Whisper bỏ số 0 đầu ("7734 592618")');
 ok(o[2].join(' ') === o[3].join(' '), '"07 945 318 662" ≙ "07945 318 662"');
 ok(o[4].join(' ') === 'room 12 at 5 pm', 'số rời bị chữ ngăn → giữ nguyên');
 ok(o[5][0] !== o[1][1], 'sai một chữ số vẫn khác');

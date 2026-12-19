@@ -9,12 +9,12 @@ def _num(t):
     """7:45 / 7.45 / $1,250.99 / 3rd: Whisper và văn bản viết số khác nhau → bỏ dấu ngăn trong số và hậu tố thứ tự trước khi so (không đổi ngưỡng WER)."""
     return re.sub(r'\b(\d+)(?:st|nd|rd|th)\b', r'\1', re.sub(r'(?<=\d)[:.,](?=\d)', '', t))
 def _dig(t):
-    """Chuỗi số đọc từng chữ ("0, 7, 7, 3, 4 – 5, 9…") và máy ghi liền/nhóm khác nhau ("07734 592618", "07 945 318") → gộp các token toàn chữ số liền nhau thành một: chuỗi chữ số vẫn phải khớp từng chữ (không đổi ngưỡng WER)."""
+    """Chuỗi số đọc từng chữ ("0, 7, 7, 3, 4 – 5, 9…") và máy ghi liền/nhóm khác nhau ("07734 592618", "07 945 318") → gộp các token toàn chữ số liền nhau thành một: chuỗi chữ số vẫn phải khớp từng chữ (trừ số 0 đầu dãy – chuẩn hoá Whisper bỏ), không đổi ngưỡng WER."""
     o = []
     for w in t:
         if o and w.isdigit() and o[-1].isdigit(): o[-1] += w
         else: o.append(w)
-    return o
+    return [x.lstrip('0') or '0' if x.isdigit() else x for x in o]   # Whisper bỏ số 0 đầu của "07734" → "7734" khi nghe/ghi chữ số; so không tính số 0 đầu
 def _wer(ref, hyp):
     r, h = _dig(N(_num(ref)).split()), _dig(N(_num(hyp)).split()); h = _optalign(ref, r, h); d = list(range(len(h) + 1))
     for i, x in enumerate(r, 1):
