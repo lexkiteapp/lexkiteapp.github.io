@@ -31,6 +31,7 @@
   "listen": {"variant": "inner", "surface": ["listening"]},
   "listen-test": {"variant": "inner", "surface": ["listening"]},
   "listening": {"variant": "inner", "surface": ["listening"]},
+  "longaudio": {"variant": "inner", "surface": ["listening"]},
   "me": {"variant": "hub", "surface": ["me"]},
   "method": {"variant": "inner", "surface": ["info"]},
   "mistakes": {"variant": "inner", "surface": ["mistakes"]},
