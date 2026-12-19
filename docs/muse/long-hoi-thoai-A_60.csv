@@ -1,0 +1,388 @@
+﻿id,nhom,muc_tieu,chu_can_doc,kich_ban,giong,toc_do,so_ky_tu,ten_tep
+dA001,A2,buying shoes,"Hi, can I help you find something? Yes, please. I'm looking for black running shoes, size ten. Sure. These are very popular. They are on sale today. How much are they? Sixty-five dollars. They were ninety. Nice. Can I try them on? They look a little small. Of course. Let me bring you a bigger size too.","F-US: Hi, can I help you find something?
+M-US: Yes, please. I'm looking for black running shoes, size ten.
+F-US: Sure. These are very popular. They are on sale today.
+M-US: How much are they?
+F-US: Sixty-five dollars. They were ninety.
+M-US: Nice. Can I try them on? They look a little small.
+F-US: Of course. Let me bring you a bigger size too.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,303,hoithoai/dA001.mp3
+dA002,A2,ordering at a restaurant,"Good evening. Are you ready to order? Yes. I'd like the chicken soup, please, and then the fish with chips. Certainly. Would you like something to drink? Just water for me. My friend will have an orange juice. Lovely. The soup will be here in five minutes. Thank you very much.","M-UK: Good evening. Are you ready to order?
+F-UK: Yes. I'd like the chicken soup, please, and then the fish with chips.
+M-UK: Certainly. Would you like something to drink?
+F-UK: Just water for me. My friend will have an orange juice.
+M-UK: Lovely. The soup will be here in five minutes.
+F-UK: Thank you very much.",F-UK (nữ Anh) + M-UK (nam Anh),thường,277,hoithoai/dA002.mp3
+dA003,A2,headache at the doctor,"Good morning. What seems to be the problem? I have a bad headache. It started two days ago. Do you have a fever or feel sick? No fever, but I feel tired all the time. How many hours do you sleep at night? Maybe five. I'm working late every day. I think you need more rest. Drink water and come back on Friday.","F-UK: Good morning. What seems to be the problem?
+M-US: I have a bad headache. It started two days ago.
+F-UK: Do you have a fever or feel sick?
+M-US: No fever, but I feel tired all the time.
+F-UK: How many hours do you sleep at night?
+M-US: Maybe five. I'm working late every day.
+F-UK: I think you need more rest. Drink water and come back on Friday.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,309,hoithoai/dA003.mp3
+dA004,A2,looking at a flat to rent,"Welcome. This is the living room. It gets a lot of sun. It's very bright. How many bedrooms are there? Two. The kitchen is small, but it has a new fridge. And how much is the rent? Nine hundred and fifty dollars a month, with water included. That's a bit expensive. Can I think about it and call you tomorrow? Of course. Here is my card.","M-US: Welcome. This is the living room. It gets a lot of sun.
+F-US: It's very bright. How many bedrooms are there?
+M-US: Two. The kitchen is small, but it has a new fridge.
+F-US: And how much is the rent?
+M-US: Nine hundred and fifty dollars a month, with water included.
+F-US: That's a bit expensive. Can I think about it and call you tomorrow?
+M-US: Of course. Here is my card.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,337,hoithoai/dA004.mp3
+dA005,A2,asking for directions,"Excuse me, is there a post office near here? Yes, there is one on Queen Street. Is it far? I don't have a car. No, only ten minutes on foot. Go straight, then turn left at the bank. Turn left at the bank. And then? It's next to the bakery, on your right. Brilliant, thanks a lot.","F-UK: Excuse me, is there a post office near here?
+M-UK: Yes, there is one on Queen Street.
+F-UK: Is it far? I don't have a car.
+M-UK: No, only ten minutes on foot. Go straight, then turn left at the bank.
+F-UK: Turn left at the bank. And then?
+M-UK: It's next to the bakery, on your right.
+F-UK: Brilliant, thanks a lot.",F-UK (nữ Anh) + M-UK (nam Anh),thường,279,hoithoai/dA005.mp3
+dA006,A2,airport check-in,"Hello. Can I see your passport, please? Here you are. I'm going to Madrid. Thank you. Do you have any bags to check in? Yes, just this one. It's a bit heavy. No problem. Here is your ticket. Gate twelve, and boarding is at half past seven. Thank you. Where can I buy a coffee? There is a cafe past security, on the left.","F-US: Hello. Can I see your passport, please?
+M-UK: Here you are. I'm going to Madrid.
+F-US: Thank you. Do you have any bags to check in?
+M-UK: Yes, just this one. It's a bit heavy.
+F-US: No problem. Here is your ticket. Gate twelve, and boarding is at half past seven.
+M-UK: Thank you. Where can I buy a coffee?
+F-US: There is a cafe past security, on the left.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,320,hoithoai/dA006.mp3
+dA007,A2,opening a bank account,"Good afternoon. How can I help? I'd like to open a bank account, please. Certainly. Do you have your passport and a document with your address? Yes, I have my passport and a letter from my landlord. Perfect. Please fill in this form and sign at the bottom. Will I get a card today? No, it comes by post in about five days.","M-UK: Good afternoon. How can I help?
+F-US: I'd like to open a bank account, please.
+M-UK: Certainly. Do you have your passport and a document with your address?
+F-US: Yes, I have my passport and a letter from my landlord.
+M-UK: Perfect. Please fill in this form and sign at the bottom.
+F-US: Will I get a card today?
+M-UK: No, it comes by post in about five days.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,322,hoithoai/dA007.mp3
+dA008,A2,noisy neighbour,"Hello. Sorry to bother you. I live downstairs. Oh, hi. Is something wrong? Your music is quite loud at night. I can't sleep. I'm so sorry. I didn't know. I'll turn it down. Thank you. I really like your dog, by the way. Thanks. He's very friendly. Maybe you can meet him this weekend.","F-UK: Hello. Sorry to bother you. I live downstairs.
+M-US: Oh, hi. Is something wrong?
+F-UK: Your music is quite loud at night. I can't sleep.
+M-US: I'm so sorry. I didn't know. I'll turn it down.
+F-UK: Thank you. I really like your dog, by the way.
+M-US: Thanks. He's very friendly. Maybe you can meet him this weekend.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,284,hoithoai/dA008.mp3
+dA009,A2,classmates and homework,"Hey Anna, did you do the English homework? Yes, I finished it last night. Did you? Not yet. I don't understand question four. It's easy. You write about your best friend. Oh, I see. Can we study together after class? Sure. Let's meet in the library at four o'clock. I always forget my books at home.","M-US: Hey Anna, did you do the English homework?
+F-US: Yes, I finished it last night. Did you?
+M-US: Not yet. I don't understand question four.
+F-US: It's easy. You write about your best friend.
+M-US: Oh, I see. Can we study together after class?
+F-US: Sure. Let's meet in the library at four o'clock. I always forget my books at home.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,299,hoithoai/dA009.mp3
+dA010,A2,booking an appointment by phone,"Dr Brown's office. How can I help you? Hello. I'd like to make an appointment for next week. Let me check. Is Tuesday at quarter past ten good for you? I work on Tuesday morning. Do you have anything in the afternoon? Yes, half past three on Wednesday. Wednesday is perfect. My name is Tom Clark. Great, Mr Clark. See you then.","F-UK: Dr Brown's office. How can I help you?
+M-UK: Hello. I'd like to make an appointment for next week.
+F-UK: Let me check. Is Tuesday at quarter past ten good for you?
+M-UK: I work on Tuesday morning. Do you have anything in the afternoon?
+F-UK: Yes, half past three on Wednesday.
+M-UK: Wednesday is perfect. My name is Tom Clark.
+F-UK: Great, Mr Clark. See you then.",F-UK (nữ Anh) + M-UK (nam Anh),thường,327,hoithoai/dA010.mp3
+dA011,A2,fixing a bike,"Hi, my bike has a flat tire. Can you fix it? Let me look. Yes, there's a small hole. How long will it take? About twenty minutes. It costs eight dollars. That's fine. I'll wait outside. Okay. Why don't you get a coffee next door? Good idea. See you soon.","M-US: Hi, my bike has a flat tire. Can you fix it?
+F-US: Let me look. Yes, there's a small hole.
+M-US: How long will it take?
+F-US: About twenty minutes. It costs eight dollars.
+M-US: That's fine. I'll wait outside.
+F-US: Okay. Why don't you get a coffee next door?
+M-US: Good idea. See you soon.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,254,hoithoai/dA011.mp3
+dA012,A2,booking a hotel room,"Grand Hotel, good morning. Hello. I'd like a room for two nights, please. Certainly. For which dates? From the tenth of June. Is breakfast included? Yes, it is. The room is one hundred and ten dollars a night. That sounds good. Does the room have a good view? Yes, you can see the sea from the window.","F-US: Grand Hotel, good morning.
+M-UK: Hello. I'd like a room for two nights, please.
+F-US: Certainly. For which dates?
+M-UK: From the tenth of June. Is breakfast included?
+F-US: Yes, it is. The room is one hundred and ten dollars a night.
+M-UK: That sounds good. Does the room have a good view?
+F-US: Yes, you can see the sea from the window.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,301,hoithoai/dA012.mp3
+dA013,A2,talking about a football match,Did you watch the match last night? Yes! It was amazing. We won three to two. I missed the first half. I was at work. You missed two goals. The last one was in the ninetieth minute. Oh no! I want to see it. Is there a video online? Yes. Come to my house and we can watch it together.,"M-UK: Did you watch the match last night?
+M-US: Yes! It was amazing. We won three to two.
+M-UK: I missed the first half. I was at work.
+M-US: You missed two goals. The last one was in the ninetieth minute.
+M-UK: Oh no! I want to see it. Is there a video online?
+M-US: Yes. Come to my house and we can watch it together.",M-UK (nam Anh) + M-US (nam Mỹ),thường,283,hoithoai/dA013.mp3
+dA014,A2,cooking pasta,"What are you making for dinner? Pasta with tomato sauce. Do you want to help? Sure. What should I do? Cut the onions, please. I'll boil the water. Do we need garlic? Yes, two small pieces. It will be ready in fifteen minutes. It smells wonderful already. Please open the window, it is getting warm in here.","F-UK: What are you making for dinner?
+F-US: Pasta with tomato sauce. Do you want to help?
+F-UK: Sure. What should I do?
+F-US: Cut the onions, please. I'll boil the water.
+F-UK: Do we need garlic?
+F-US: Yes, two small pieces. It will be ready in fifteen minutes.
+F-UK: It smells wonderful already. Please open the window, it is getting warm in here.",F-UK (nữ Anh) + F-US (nữ Mỹ),thường,306,hoithoai/dA014.mp3
+dA015,A2,buying a bus ticket,"Hello. One ticket to Boston, please. One way or return? Return, please. I'm coming back on Sunday. That's twenty-four dollars. The next bus leaves at ten past two. Which platform is it? Platform four. It's just over there. Thank you very much. I have a big bag, so I want a seat near the door.","M-US: Hello. One ticket to Boston, please.
+F-US: One way or return?
+M-US: Return, please. I'm coming back on Sunday.
+F-US: That's twenty-four dollars. The next bus leaves at ten past two.
+M-US: Which platform is it?
+F-US: Platform four. It's just over there.
+M-US: Thank you very much. I have a big bag, so I want a seat near the door.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,293,hoithoai/dA015.mp3
+dA016,A2,at the pharmacy,"Hello. Do you have something for a cough? Yes. Is it a dry cough or a wet one? It's dry, and my throat hurts too. Try this syrup. Take two spoons, three times a day. How much is it? Six pounds fifty. If it doesn't get better, see a doctor.","F-UK: Hello. Do you have something for a cough?
+M-UK: Yes. Is it a dry cough or a wet one?
+F-UK: It's dry, and my throat hurts too.
+M-UK: Try this syrup. Take two spoons, three times a day.
+F-UK: How much is it?
+M-UK: Six pounds fifty. If it doesn't get better, see a doctor.",F-UK (nữ Anh) + M-UK (nam Anh),thường,239,hoithoai/dA016.mp3
+dA017,A2,at the hairdresser,"Hi, how would you like your hair today? Just a short cut, please. Not too short on top. Okay. Do you want me to wash it first? Yes, please. I have a job interview tomorrow. Oh, good luck! You'll look great. Thanks. I'm a little nervous. I really want to look neat and professional.","F-US: Hi, how would you like your hair today?
+M-US: Just a short cut, please. Not too short on top.
+F-US: Okay. Do you want me to wash it first?
+M-US: Yes, please. I have a job interview tomorrow.
+F-US: Oh, good luck! You'll look great.
+M-US: Thanks. I'm a little nervous. I really want to look neat and professional.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,281,hoithoai/dA017.mp3
+dA018,A2,supermarket shopping,"Do we need milk? Yes, and eggs. We have only two left. Okay. What about bread? We bought some yesterday. Let's get apples and cheese. The apples are on sale. One pound a kilo. Lovely. Let's take two kilos. I'll get a basket. We also need rice and some tomatoes for dinner.","M-UK: Do we need milk?
+F-UK: Yes, and eggs. We have only two left.
+M-UK: Okay. What about bread?
+F-UK: We bought some yesterday. Let's get apples and cheese.
+M-UK: The apples are on sale. One pound a kilo.
+F-UK: Lovely. Let's take two kilos.
+M-UK: I'll get a basket. We also need rice and some tomatoes for dinner.",F-UK (nữ Anh) + M-UK (nam Anh),thường,272,hoithoai/dA018.mp3
+dA019,A2,sending a parcel,"Next, please. How can I help you? I want to send this parcel to Canada. Let me weigh it. It's two kilos. Do you want it fast? How long does the cheap one take? About two weeks. The fast one takes four days. It's a birthday present, so I'll take the fast one. That's thirty dollars, please.","F-US: Next, please. How can I help you?
+M-UK: I want to send this parcel to Canada.
+F-US: Let me weigh it. It's two kilos. Do you want it fast?
+M-UK: How long does the cheap one take?
+F-US: About two weeks. The fast one takes four days.
+M-UK: It's a birthday present, so I'll take the fast one.
+F-US: That's thirty dollars, please.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,289,hoithoai/dA019.mp3
+dA020,A2,getting a library card,"Hello. I'd like a library card, please. Of course. Do you live in this town? Yes, I moved here last month. Then I need your address and one photo ID. Here you are. How many books can I borrow? Five books for three weeks. It's free. Wonderful. Thank you. I want to read novels in English every week.","F-UK: Hello. I'd like a library card, please.
+M-UK: Of course. Do you live in this town?
+F-UK: Yes, I moved here last month.
+M-UK: Then I need your address and one photo ID.
+F-UK: Here you are. How many books can I borrow?
+M-UK: Five books for three weeks. It's free.
+F-UK: Wonderful. Thank you. I want to read novels in English every week.",F-UK (nữ Anh) + M-UK (nam Anh),thường,298,hoithoai/dA020.mp3
+dA021,A2,buying cinema tickets,"Two tickets for the seven o'clock film, please. I'm sorry, that one is full. There's one at nine fifteen. Hmm. That's a bit late. What about tomorrow? Tomorrow at seven there are plenty of seats. Great. Two tickets, please. How much? Twenty-two dollars. Enjoy the movie. My sister loves films, so she is happy to wait.","M-US: Two tickets for the seven o'clock film, please.
+F-US: I'm sorry, that one is full. There's one at nine fifteen.
+M-US: Hmm. That's a bit late. What about tomorrow?
+F-US: Tomorrow at seven there are plenty of seats.
+M-US: Great. Two tickets, please. How much?
+F-US: Twenty-two dollars. Enjoy the movie. My sister loves films, so she is happy to wait.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,318,hoithoai/dA021.mp3
+dA022,A2,lost umbrella,"Excuse me. I think I left my umbrella on the train. What does it look like? It's blue, with a wooden handle. Let me check the lost property box. Which train was it? The eight fifteen from Leeds. Yes, here it is. Please write your name on this paper. I will come back tomorrow if it is not there.","F-UK: Excuse me. I think I left my umbrella on the train.
+M-UK: What does it look like?
+F-UK: It's blue, with a wooden handle.
+M-UK: Let me check the lost property box. Which train was it?
+F-UK: The eight fifteen from Leeds.
+M-UK: Yes, here it is. Please write your name on this paper. I will come back tomorrow if it is not there.",F-UK (nữ Anh) + M-UK (nam Anh),thường,295,hoithoai/dA022.mp3
+dA023,A2,invitation to a birthday party,"Hi Jake. It's my birthday on Saturday. Would you like to come to my party? Of course! What time does it start? At six o'clock, at my apartment. Should I bring something? Maybe some juice or a cake. I'll make pizza. Perfect. I love pizza. See you on Saturday. I am very happy that you can come.","F-US: Hi Jake. It's my birthday on Saturday. Would you like to come to my party?
+M-US: Of course! What time does it start?
+F-US: At six o'clock, at my apartment.
+M-US: Should I bring something?
+F-US: Maybe some juice or a cake. I'll make pizza.
+M-US: Perfect. I love pizza. See you on Saturday. I am very happy that you can come.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,293,hoithoai/dA023.mp3
+dA024,A2,weekend weather plans,"What are you doing this weekend? I want to go to the beach, but it will rain on Saturday. What about Sunday? It should be sunny. Good idea. Do you want to come? Yes, please. I'll bring a ball and some sandwiches. Brilliant. Let's leave at nine in the morning.","M-UK: What are you doing this weekend?
+F-UK: I want to go to the beach, but it will rain on Saturday.
+M-UK: What about Sunday? It should be sunny.
+F-UK: Good idea. Do you want to come?
+M-UK: Yes, please. I'll bring a ball and some sandwiches.
+F-UK: Brilliant. Let's leave at nine in the morning.",F-UK (nữ Anh) + M-UK (nam Anh),thường,259,hoithoai/dA024.mp3
+dA025,A2,joining a gym,"Welcome to Fit Zone. Are you interested in a membership? Yes. How much is it? Thirty dollars a month. You can use the pool and the classes. What time do you open? Six in the morning, and we close at ten at night. That's good. Can I try it for one day first? Sure. Your first visit is free.","F-US: Welcome to Fit Zone. Are you interested in a membership?
+M-US: Yes. How much is it?
+F-US: Thirty dollars a month. You can use the pool and the classes.
+M-US: What time do you open?
+F-US: Six in the morning, and we close at ten at night.
+M-US: That's good. Can I try it for one day first?
+F-US: Sure. Your first visit is free.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,289,hoithoai/dA025.mp3
+dA026,A2,coffee shop order,"Hi. What can I get for you? A large latte, please, and a chocolate muffin. Sure. Would you like it here or to go? To go, please. I'm in a hurry. That's seven dollars fifty. Here you are. Keep the change. I have a busy morning at the office today. Thanks! Have a nice day.","M-US: Hi. What can I get for you?
+F-UK: A large latte, please, and a chocolate muffin.
+M-US: Sure. Would you like it here or to go?
+F-UK: To go, please. I'm in a hurry.
+M-US: That's seven dollars fifty.
+F-UK: Here you are. Keep the change. I have a busy morning at the office today.
+M-US: Thanks! Have a nice day.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,271,hoithoai/dA026.mp3
+dA027,A2,missing the train,"Excuse me. When is the next train to Oxford? The next one leaves at twenty to five. Oh no. I just missed the four o'clock train. Don't worry. You can wait in the cafe. It's warm there. Does my ticket still work? Yes, it works all day. Platform two. I am visiting my grandmother and she is waiting for me.","F-US: Excuse me. When is the next train to Oxford?
+M-UK: The next one leaves at twenty to five.
+F-US: Oh no. I just missed the four o'clock train.
+M-UK: Don't worry. You can wait in the cafe. It's warm there.
+F-US: Does my ticket still work?
+M-UK: Yes, it works all day. Platform two. I am visiting my grandmother and she is waiting for me.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,304,hoithoai/dA027.mp3
+dA028,A2,returning a jacket,"Hello. I bought this jacket last week, but it's too big. Do you have the receipt? Yes, here it is. Thank you. Would you like a smaller size or your money back? A smaller size, please. Medium. Let me check. Yes, we have one in blue. Perfect. That's even nicer.","M-UK: Hello. I bought this jacket last week, but it's too big.
+F-UK: Do you have the receipt?
+M-UK: Yes, here it is.
+F-UK: Thank you. Would you like a smaller size or your money back?
+M-UK: A smaller size, please. Medium.
+F-UK: Let me check. Yes, we have one in blue.
+M-UK: Perfect. That's even nicer.",F-UK (nữ Anh) + M-UK (nam Anh),thường,259,hoithoai/dA028.mp3
+dA029,A2,at the dentist,"Hello, Mr Lee. Please sit down. What's wrong? My tooth hurts when I drink something cold. Open your mouth, please. Does this hurt? Yes, a little. Right there. You have a small hole. I can fix it today. Will it hurt? No, don't worry. It takes thirty minutes. Please sit still and breathe slowly, and it will be over soon.","F-US: Hello, Mr Lee. Please sit down. What's wrong?
+M-US: My tooth hurts when I drink something cold.
+F-US: Open your mouth, please. Does this hurt?
+M-US: Yes, a little. Right there.
+F-US: You have a small hole. I can fix it today.
+M-US: Will it hurt?
+F-US: No, don't worry. It takes thirty minutes. Please sit still and breathe slowly, and it will be over soon.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,320,hoithoai/dA029.mp3
+dA030,A2,taking a taxi,"Where to, madam? The central station, please. My train leaves in thirty minutes. No problem. The traffic is light today. How much will it cost? About twelve pounds fifty. That's fine. Can you stop at the main entrance? I have a heavy suitcase and I am a little late. Of course. We are almost there.","M-UK: Where to, madam?
+F-US: The central station, please. My train leaves in thirty minutes.
+M-UK: No problem. The traffic is light today.
+F-US: How much will it cost?
+M-UK: About twelve pounds fifty.
+F-US: That's fine. Can you stop at the main entrance? I have a heavy suitcase and I am a little late.
+M-UK: Of course. We are almost there.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,298,hoithoai/dA030.mp3
+dA031,B1,job interview,"Thanks for coming in. Could you tell me a bit about your previous job? Sure. I worked in a call centre for three years, helping customers with technical problems. What did you enjoy most about it? Solving problems under pressure. I also trained new colleagues, which I really liked. That's useful experience. Why do you want to leave? I'd like more responsibility, and this role seems like a great chance to grow. Good answer. We'll let you know by Friday.","F-UK: Thanks for coming in. Could you tell me a bit about your previous job?
+M-US: Sure. I worked in a call centre for three years, helping customers with technical problems.
+F-UK: What did you enjoy most about it?
+M-US: Solving problems under pressure. I also trained new colleagues, which I really liked.
+F-UK: That's useful experience. Why do you want to leave?
+M-US: I'd like more responsibility, and this role seems like a great chance to grow.
+F-UK: Good answer. We'll let you know by Friday.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,456,hoithoai/dA031.mp3
+dA032,B1,"broken heating, talking to landlord","Hello, Mrs Reed. I'm calling because the heating hasn't worked for three days. Oh dear. Have you checked that the boiler is switched on? Yes, and I've tried resetting it twice. There's a strange noise, too. That doesn't sound good. I'll send an engineer tomorrow morning. Thank you. Will someone need to be home? Yes, please. He'll arrive between nine and noon. That's fine. I'll work from home.","M-US: Hello, Mrs Reed. I'm calling because the heating hasn't worked for three days.
+F-UK: Oh dear. Have you checked that the boiler is switched on?
+M-US: Yes, and I've tried resetting it twice. There's a strange noise, too.
+F-UK: That doesn't sound good. I'll send an engineer tomorrow morning.
+M-US: Thank you. Will someone need to be home?
+F-UK: Yes, please. He'll arrive between nine and noon.
+M-US: That's fine. I'll work from home.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,395,hoithoai/dA032.mp3
+dA033,B1,flight cancelled,"I'm sorry, sir, but your flight to Chicago has been cancelled because of the storm. That's a disaster. I have an important meeting tomorrow morning. I can put you on the first flight tomorrow, which leaves at six forty. Is there any chance of a hotel for tonight? Yes, the airline will pay for it. Here is a voucher and a meal coupon. That's very helpful. I appreciate it. Again, I apologise for the inconvenience.","F-US: I'm sorry, sir, but your flight to Chicago has been cancelled because of the storm.
+M-UK: That's a disaster. I have an important meeting tomorrow morning.
+F-US: I can put you on the first flight tomorrow, which leaves at six forty.
+M-UK: Is there any chance of a hotel for tonight?
+F-US: Yes, the airline will pay for it. Here is a voucher and a meal coupon.
+M-UK: That's very helpful. I appreciate it.
+F-US: Again, I apologise for the inconvenience.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,414,hoithoai/dA033.mp3
+dA034,B1,complaining at a restaurant,"Excuse me. I ordered the steak well done, but this is almost raw. I'm so sorry about that. Let me take it back to the kitchen. Thank you. We've also been waiting forty minutes for our drinks. I do apologise. We're short of staff tonight. I'll bring the drinks right away, free of charge. That's kind of you. I just want to enjoy the evening. Of course. I'll check on you myself in a few minutes.","M-UK: Excuse me. I ordered the steak well done, but this is almost raw.
+F-UK: I'm so sorry about that. Let me take it back to the kitchen.
+M-UK: Thank you. We've also been waiting forty minutes for our drinks.
+F-UK: I do apologise. We're short of staff tonight. I'll bring the drinks right away, free of charge.
+M-UK: That's kind of you. I just want to enjoy the evening.
+F-UK: Of course. I'll check on you myself in a few minutes.",F-UK (nữ Anh) + M-UK (nam Anh),thường,395,hoithoai/dA034.mp3
+dA035,B1,moving house,"Are you all packed? The moving truck comes at eight tomorrow. Almost. I still have to wrap the plates and empty the bookshelf. I can come over after work and help you carry boxes. That would be great. I didn't realise I owned so many books. Don't forget to change your address at the bank. Good point. I'll do it online tonight, before I forget.","F-US: Are you all packed? The moving truck comes at eight tomorrow.
+M-US: Almost. I still have to wrap the plates and empty the bookshelf.
+F-US: I can come over after work and help you carry boxes.
+M-US: That would be great. I didn't realise I owned so many books.
+F-US: Don't forget to change your address at the bank.
+M-US: Good point. I'll do it online tonight, before I forget.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,345,hoithoai/dA035.mp3
+dA036,B1,sports injury,"How's your knee? You were limping at the match. Not great. I twisted it while I was running, and it's swollen. Have you seen a doctor? Yes. She says I shouldn't play for at least six weeks. That must be frustrating, especially before the final. It is, but I'd rather heal properly than make it worse. Sensible. I'll bring you some soup this weekend.","M-UK: How's your knee? You were limping at the match.
+F-UK: Not great. I twisted it while I was running, and it's swollen.
+M-UK: Have you seen a doctor?
+F-UK: Yes. She says I shouldn't play for at least six weeks.
+M-UK: That must be frustrating, especially before the final.
+F-UK: It is, but I'd rather heal properly than make it worse.
+M-UK: Sensible. I'll bring you some soup this weekend.",F-UK (nữ Anh) + M-UK (nam Anh),thường,349,hoithoai/dA036.mp3
+dA037,B1,late online order,"Customer service, how can I help you? I ordered a laptop bag two weeks ago, but it still hasn't arrived. I'm sorry to hear that. Could you give me your order number? It's four, seven, nine, two, one. The tracking page hasn't changed since last Monday. I see the problem. The parcel was sent to the wrong warehouse. I'll send a new one today. Thanks. Will I get it by the weekend? With express delivery, yes. There's no extra charge.","F-US: Customer service, how can I help you?
+M-US: I ordered a laptop bag two weeks ago, but it still hasn't arrived.
+F-US: I'm sorry to hear that. Could you give me your order number?
+M-US: It's four, seven, nine, two, one. The tracking page hasn't changed since last Monday.
+F-US: I see the problem. The parcel was sent to the wrong warehouse. I'll send a new one today.
+M-US: Thanks. Will I get it by the weekend?
+F-US: With express delivery, yes. There's no extra charge.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,432,hoithoai/dA037.mp3
+dA038,B1,planning a trip together,"I've been thinking about our holiday. How about Portugal in September? Sounds nice. Is it still hot then? Yes, but not as crowded as in summer, and the flights are cheaper. I'd like to visit Lisbon and maybe spend a few days on the coast. We could rent a car, if you don't mind driving. Not at all. I'll look at hotels tonight and send you some options.","F-UK: I've been thinking about our holiday. How about Portugal in September?
+M-US: Sounds nice. Is it still hot then?
+F-UK: Yes, but not as crowded as in summer, and the flights are cheaper.
+M-US: I'd like to visit Lisbon and maybe spend a few days on the coast.
+F-UK: We could rent a car, if you don't mind driving.
+M-US: Not at all. I'll look at hotels tonight and send you some options.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,353,hoithoai/dA038.mp3
+dA039,B1,parent-teacher meeting,"Thank you for coming, Mrs Davis. Let's talk about Emily's progress. Of course. Is she doing all right? She seems to find maths difficult. She's improving, but she needs to practise fractions more at home. I'll sit with her every evening. What about her reading? Excellent. She reads better than most children in her class. That's wonderful news. Thank you for being so patient with her.","M-UK: Thank you for coming, Mrs Davis. Let's talk about Emily's progress.
+F-US: Of course. Is she doing all right? She seems to find maths difficult.
+M-UK: She's improving, but she needs to practise fractions more at home.
+F-US: I'll sit with her every evening. What about her reading?
+M-UK: Excellent. She reads better than most children in her class.
+F-US: That's wonderful news. Thank you for being so patient with her.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,386,hoithoai/dA039.mp3
+dA040,B1,car trouble at the garage,"I took your car for a test drive. The brakes are in bad shape. I thought so. They've been making a squeaking noise for weeks. You need new brake pads, and the front tires are almost worn out. How much will all of that cost? About four hundred and eighty dollars. I can finish by Thursday. Fine. Please do the brakes first. I'll deal with the tires next month.","F-US: I took your car for a test drive. The brakes are in bad shape.
+M-US: I thought so. They've been making a squeaking noise for weeks.
+F-US: You need new brake pads, and the front tires are almost worn out.
+M-US: How much will all of that cost?
+F-US: About four hundred and eighty dollars. I can finish by Thursday.
+M-US: Fine. Please do the brakes first. I'll deal with the tires next month.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,359,hoithoai/dA040.mp3
+dA041,B1,lost bank card,"Hello, I need to report a lost card. I think someone may have stolen it. I'm sorry to hear that. Can you confirm your full name and date of birth? Daniel Foster, the fourth of March, nineteen ninety. Thank you. I've blocked the card. Have you noticed any strange payments? Yes, one for ninety pounds in a shop I've never been to. We'll investigate it and refund you. A new card will arrive within three days.","M-UK: Hello, I need to report a lost card. I think someone may have stolen it.
+F-UK: I'm sorry to hear that. Can you confirm your full name and date of birth?
+M-UK: Daniel Foster, the fourth of March, nineteen ninety.
+F-UK: Thank you. I've blocked the card. Have you noticed any strange payments?
+M-UK: Yes, one for ninety pounds in a shop I've never been to.
+F-UK: We'll investigate it and refund you. A new card will arrive within three days.",F-UK (nữ Anh) + M-UK (nam Anh),thường,408,hoithoai/dA041.mp3
+dA042,B1,volunteering,"I'm thinking about volunteering at the animal shelter on weekends. That's a lovely idea. What would you do there? Walk the dogs, clean the cages, and help families choose a pet. I'd love to join you. I haven't had time for anything useful lately. Great! They said new volunteers need a short training session first. Send me the details. I'll ask my manager for Saturday mornings off.","F-US: I'm thinking about volunteering at the animal shelter on weekends.
+M-UK: That's a lovely idea. What would you do there?
+F-US: Walk the dogs, clean the cages, and help families choose a pet.
+M-UK: I'd love to join you. I haven't had time for anything useful lately.
+F-US: Great! They said new volunteers need a short training session first.
+M-UK: Send me the details. I'll ask my manager for Saturday mornings off.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,383,hoithoai/dA042.mp3
+dA043,B1,preparing for a dinner party,"How many guests are coming on Saturday? Eight, including us. One of them is vegetarian. Then we could make a mushroom risotto as the main dish. Perfect. I'll start with a salad and do a lemon cake for dessert. Should I buy some wine, or would you rather have juice? Both, please. And remember to get extra chairs from your brother.","M-US: How many guests are coming on Saturday?
+F-UK: Eight, including us. One of them is vegetarian.
+M-US: Then we could make a mushroom risotto as the main dish.
+F-UK: Perfect. I'll start with a salad and do a lemon cake for dessert.
+M-US: Should I buy some wine, or would you rather have juice?
+F-UK: Both, please. And remember to get extra chairs from your brother.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,331,hoithoai/dA043.mp3
+dA044,B1,marathon training,"I signed up for a half marathon in October. Really? That's serious. How are you training? I run three times a week, and I'm adding one kilometre each Sunday. Be careful not to do too much too soon. That's how people get hurt. I know. I've also started doing yoga to stay flexible. Smart. If you need a running partner, I'm happy to join you.","F-UK: I signed up for a half marathon in October.
+M-UK: Really? That's serious. How are you training?
+F-UK: I run three times a week, and I'm adding one kilometre each Sunday.
+M-UK: Be careful not to do too much too soon. That's how people get hurt.
+F-UK: I know. I've also started doing yoga to stay flexible.
+M-UK: Smart. If you need a running partner, I'm happy to join you.",F-UK (nữ Anh) + M-UK (nam Anh),thường,341,hoithoai/dA044.mp3
+dA045,B1,changing a phone contract,"I'm calling about my phone plan. The bills keep getting higher. Let me check. It looks like you're paying for extra data you don't use. I thought so. Is there a cheaper plan? Yes, we have one for twenty dollars a month with unlimited calls. Does it include a contract, or can I cancel whenever I want? No contract. You can cancel at any time. Then please switch me today.","M-US: I'm calling about my phone plan. The bills keep getting higher.
+F-US: Let me check. It looks like you're paying for extra data you don't use.
+M-US: I thought so. Is there a cheaper plan?
+F-US: Yes, we have one for twenty dollars a month with unlimited calls.
+M-US: Does it include a contract, or can I cancel whenever I want?
+F-US: No contract. You can cancel at any time.
+M-US: Then please switch me today.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,371,hoithoai/dA045.mp3
+dA046,B1,lost luggage,"Good evening. My suitcase didn't come out on the belt. I'm sorry, madam. Let's fill out a report. What does it look like? It's large and red, with a yellow ribbon on the handle. We'll track it. It may have stayed at the previous airport. I'm staying at a hotel for a week. Can you deliver it there? Absolutely. We'll call you as soon as we find it, probably within twenty-four hours.","F-UK: Good evening. My suitcase didn't come out on the belt.
+M-US: I'm sorry, madam. Let's fill out a report. What does it look like?
+F-UK: It's large and red, with a yellow ribbon on the handle.
+M-US: We'll track it. It may have stayed at the previous airport.
+F-UK: I'm staying at a hotel for a week. Can you deliver it there?
+M-US: Absolutely. We'll call you as soon as we find it, probably within twenty-four hours.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,383,hoithoai/dA046.mp3
+dA047,B1,changing a work shift,"Hi Sara, could I ask a favour? Would you swap shifts with me on Friday? Depends. What time do you need off? The afternoon. My sister is arriving from abroad, and I want to pick her up. Sure, I can cover that. But can you take my Sunday morning? No problem at all. I owe you one. Just tell our manager so she can update the schedule.","M-UK: Hi Sara, could I ask a favour? Would you swap shifts with me on Friday?
+F-US: Depends. What time do you need off?
+M-UK: The afternoon. My sister is arriving from abroad, and I want to pick her up.
+F-US: Sure, I can cover that. But can you take my Sunday morning?
+M-UK: No problem at all. I owe you one.
+F-US: Just tell our manager so she can update the schedule.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,332,hoithoai/dA047.mp3
+dA048,B1,visiting a museum,"Two adult tickets, please. Is there a student discount? Yes, with a valid card. Adults are fourteen pounds, students nine. We have one student and one adult then. Is there a guided tour? The next one starts at half past eleven. It lasts about an hour. Excellent. Are we allowed to take photos? Yes, but without a flash. Enjoy the exhibition.","F-US: Two adult tickets, please. Is there a student discount?
+M-UK: Yes, with a valid card. Adults are fourteen pounds, students nine.
+F-US: We have one student and one adult then. Is there a guided tour?
+M-UK: The next one starts at half past eleven. It lasts about an hour.
+F-US: Excellent. Are we allowed to take photos?
+M-UK: Yes, but without a flash. Enjoy the exhibition.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,341,hoithoai/dA048.mp3
+dA049,B1,camping trip preparation,"Have you packed the tent? The weather report says it might rain. Yes, and I added two extra blankets. The nights are cold up there. Good thinking. I'll bring the stove and enough food for three days. Don't forget a torch and a first aid kit. Already in the bag. Shall we leave at six to avoid the traffic? Yes, let's. I'm really looking forward to the fresh air.","M-US: Have you packed the tent? The weather report says it might rain.
+F-UK: Yes, and I added two extra blankets. The nights are cold up there.
+M-US: Good thinking. I'll bring the stove and enough food for three days.
+F-UK: Don't forget a torch and a first aid kit.
+M-US: Already in the bag. Shall we leave at six to avoid the traffic?
+F-UK: Yes, let's. I'm really looking forward to the fresh air.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,362,hoithoai/dA049.mp3
+dA050,B1,laptop repair,"My laptop keeps shutting down without warning. Can you take a look? Certainly. How old is it? About four years. It also gets very hot. The fan is probably full of dust. I'll clean it and test the battery. How long will that take, and what will it cost? Two days, and around forty pounds, unless the battery needs replacing. Okay. Please call me before you change anything expensive.","F-UK: My laptop keeps shutting down without warning. Can you take a look?
+M-UK: Certainly. How old is it?
+F-UK: About four years. It also gets very hot.
+M-UK: The fan is probably full of dust. I'll clean it and test the battery.
+F-UK: How long will that take, and what will it cost?
+M-UK: Two days, and around forty pounds, unless the battery needs replacing.
+F-UK: Okay. Please call me before you change anything expensive.",F-UK (nữ Anh) + M-UK (nam Anh),thường,382,hoithoai/dA050.mp3
+dA051,B1,vet visit with a cat,"So what seems to be wrong with Whiskers today? She hasn't eaten properly for two days, and she hides under the sofa. Has she been outside recently? Yes, she came home with a small cut on her paw last week. It could be an infection. I'll give her an injection and some tablets. Should I bring her back? Yes, next Thursday, so I can make sure she's recovering.","M-US: So what seems to be wrong with Whiskers today?
+F-US: She hasn't eaten properly for two days, and she hides under the sofa.
+M-US: Has she been outside recently?
+F-US: Yes, she came home with a small cut on her paw last week.
+M-US: It could be an infection. I'll give her an injection and some tablets.
+F-US: Should I bring her back?
+M-US: Yes, next Thursday, so I can make sure she's recovering.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,358,hoithoai/dA051.mp3
+dA052,B1,home insurance question,"I'd like to know whether my home insurance covers water damage. Let me look at your policy. Was it a burst pipe or a leak from outside? A pipe burst under the kitchen sink. The floor is ruined. Then yes, you're covered, but there's a two hundred dollar deductible. That's fine. What do I need to send you? Photos of the damage and the plumber's invoice. We'll process it within ten days.","F-UK: I'd like to know whether my home insurance covers water damage.
+M-US: Let me look at your policy. Was it a burst pipe or a leak from outside?
+F-UK: A pipe burst under the kitchen sink. The floor is ruined.
+M-US: Then yes, you're covered, but there's a two hundred dollar deductible.
+F-UK: That's fine. What do I need to send you?
+M-US: Photos of the damage and the plumber's invoice. We'll process it within ten days.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,387,hoithoai/dA052.mp3
+dA053,B1,choosing a wedding gift,"We need to decide what to buy Chloe and Ben for their wedding. Their list online has a coffee machine. It's a bit expensive, though. We could split the cost with Mark and Julie. That's a nice idea. Then we don't have to spend a fortune each. I'll message them tonight. Maybe we can add a handwritten card too. Yes, something personal always means more than the gift itself.","F-US: We need to decide what to buy Chloe and Ben for their wedding.
+M-UK: Their list online has a coffee machine. It's a bit expensive, though.
+F-US: We could split the cost with Mark and Julie.
+M-UK: That's a nice idea. Then we don't have to spend a fortune each.
+F-US: I'll message them tonight. Maybe we can add a handwritten card too.
+M-UK: Yes, something personal always means more than the gift itself.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,373,hoithoai/dA053.mp3
+dA054,B1,book club discussion,"So, what did everyone think of this month's novel? I found the beginning slow, but the ending completely surprised me. Same here. I didn't expect the main character to leave her family. I felt sorry for her husband, though. He tried so hard. True. Next month's book is shorter, so there's no excuse not to finish it. I'll read it on the train. See you all in four weeks.","M-UK: So, what did everyone think of this month's novel?
+F-UK: I found the beginning slow, but the ending completely surprised me.
+M-UK: Same here. I didn't expect the main character to leave her family.
+F-UK: I felt sorry for her husband, though. He tried so hard.
+M-UK: True. Next month's book is shorter, so there's no excuse not to finish it.
+F-UK: I'll read it on the train. See you all in four weeks.",F-UK (nữ Anh) + M-UK (nam Anh),thường,370,hoithoai/dA054.mp3
+dA055,B1,parcel for the neighbour,"Hi! A delivery man left a parcel with me yesterday. I think it's yours. Oh, thank goodness. I was starting to worry. It's a birthday present for my mother. I put it in the hallway. I didn't want to leave it outside. That's really kind. Can I bring you something to say thanks? No need. But if you hear me playing the piano too late, just tell me. Deal. Honestly, I enjoy it.","F-US: Hi! A delivery man left a parcel with me yesterday. I think it's yours.
+M-US: Oh, thank goodness. I was starting to worry. It's a birthday present for my mother.
+F-US: I put it in the hallway. I didn't want to leave it outside.
+M-US: That's really kind. Can I bring you something to say thanks?
+F-US: No need. But if you hear me playing the piano too late, just tell me.
+M-US: Deal. Honestly, I enjoy it.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,374,hoithoai/dA055.mp3
+dA056,B1,studying abroad,"I got accepted to a university in Scotland for next year! Congratulations! That's wonderful. Which course will you take? Environmental science. I'm excited, but I'm worried about the cost of living. Look into scholarships. And share a flat with other students to save money. Good advice. Do you think I'll understand the accent? After a few weeks you will, I promise. Just keep asking people to repeat things.","M-US: I got accepted to a university in Scotland for next year!
+F-UK: Congratulations! That's wonderful. Which course will you take?
+M-US: Environmental science. I'm excited, but I'm worried about the cost of living.
+F-UK: Look into scholarships. And share a flat with other students to save money.
+M-US: Good advice. Do you think I'll understand the accent?
+F-UK: After a few weeks you will, I promise. Just keep asking people to repeat things.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,409,hoithoai/dA056.mp3
+dA057,B1,healthier eating,I've decided to eat more healthily. No more fast food for lunch. Good for you. What will you eat instead? I'll bring salads and fruit from home. And drink less coffee. That's tough. I can't survive without my morning cup. I'm not giving it up completely. Just one cup a day. Maybe I'll try that too. Let's see who lasts longer.,"F-UK: I've decided to eat more healthily. No more fast food for lunch.
+M-US: Good for you. What will you eat instead?
+F-UK: I'll bring salads and fruit from home. And drink less coffee.
+M-US: That's tough. I can't survive without my morning cup.
+F-UK: I'm not giving it up completely. Just one cup a day.
+M-US: Maybe I'll try that too. Let's see who lasts longer.",F-UK (nữ Anh) + M-US (nam Mỹ),thường,327,hoithoai/dA057.mp3
+dA058,B1,music festival plans,"Have you got your tickets for the festival yet? Not yet. They sold out quickly, but I found two on a resale website. Are they at the original price? A bit higher, but I really want to see my favourite band. Be careful. Make sure the website is trustworthy before you pay. Good point. I'll read the reviews first.","M-UK: Have you got your tickets for the festival yet?
+F-US: Not yet. They sold out quickly, but I found two on a resale website.
+M-UK: Are they at the original price?
+F-US: A bit higher, but I really want to see my favourite band.
+M-UK: Be careful. Make sure the website is trustworthy before you pay.
+F-US: Good point. I'll read the reviews first.",F-US (nữ Mỹ) + M-UK (nam Anh),thường,312,hoithoai/dA058.mp3
+dA059,B1,power cut at home,"Did the lights just go out in your flat too? Yes. I looked outside and the whole street is dark. I called the electricity company. They say it should be back in two hours. Two hours? My phone is at ten percent. Do you have a candle? I have a few, and a torch. Come over, and we can play cards. Great idea. I'll bring snacks from my fridge before everything gets warm.","F-US: Did the lights just go out in your flat too?
+M-US: Yes. I looked outside and the whole street is dark.
+F-US: I called the electricity company. They say it should be back in two hours.
+M-US: Two hours? My phone is at ten percent. Do you have a candle?
+F-US: I have a few, and a torch. Come over, and we can play cards.
+M-US: Great idea. I'll bring snacks from my fridge before everything gets warm.",F-US (nữ Mỹ) + M-US (nam Mỹ),thường,367,hoithoai/dA059.mp3
+dA060,B1,sharing chores with a flatmate,"Can we talk about the washing up? The sink has been full since Monday. Sorry. I've had late shifts all week and I was exhausted. I understand, but I can't do everything myself. You're right. Why don't we make a simple schedule? Good. I'll cook on weekdays, and you clean up after dinner. Agreed. And I'll take out the rubbish every morning too.","F-UK: Can we talk about the washing up? The sink has been full since Monday.
+M-UK: Sorry. I've had late shifts all week and I was exhausted.
+F-UK: I understand, but I can't do everything myself.
+M-UK: You're right. Why don't we make a simple schedule?
+F-UK: Good. I'll cook on weekdays, and you clean up after dinner.
+M-UK: Agreed. And I'll take out the rubbish every morning too.",F-UK (nữ Anh) + M-UK (nam Anh),thường,344,hoithoai/dA060.mp3

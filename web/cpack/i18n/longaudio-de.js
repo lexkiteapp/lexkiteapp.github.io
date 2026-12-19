@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/de/longaudio.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.de=Object.assign(D.de||{},{_rzeb:"Prüfungs-Hörverstehen mit echten Stimmen",_o81d:"Noch keine Lektionen – bald verfügbar.",_obvd:"Anhalten",_yqes:"Echte Stimmen sind vorübergehend aus – die App nutzt die Computerstimme.",_6j0m:"Alltagsdialoge mit echten Stimmen",_2lkl:"Diese Lektion anhören",_d64c:"Text anzeigen",_fqca:"Text ausblenden"});})(typeof self!=='undefined'?self:this);

@@ -1152,6 +1152,8 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 "10 từ: xem ảnh, nghe, nói, chọn tranh": "10 words: see the picture, listen, say it, pick it",
 "Nghe liên tục": "Play continuously",
 "Hẹn giờ tắt": "Sleep timer",
+"Nghe đề thi giọng người thật": "Exam listening with real voices",
+"Nghe hội thoại giọng người thật": "Listen to dialogues with real voices",
   // ← en/writing.js
   // ← en/xcore.js
   'Dán đoạn văn – gạch chân lỗi, sửa 1 chạm': 'Paste a text – see mistakes underlined, fix them in one tap',
