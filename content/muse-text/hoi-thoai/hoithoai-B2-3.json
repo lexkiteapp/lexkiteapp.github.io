@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-B2-021",
+   "level": "B2",
+   "theme": "travel",
+   "title": "Making a Travel Insurance Claim",
+   "setting": "You are calling an insurance company after your suitcase was damaged and some belongings went missing during a flight home.",
+   "settingVi": "Bạn gọi cho công ty bảo hiểm sau khi vali bị hư hỏng và một số đồ đạc bị thất lạc trong chuyến bay về nhà.",
+   "ai": {
+    "name": "Emma",
+    "role": "insurance claims adviser"
+   },
+   "turns": [
+    {
+     "ai": "Hello, I understand you would like to make a claim. Could you briefly explain what happened?",
+     "options": [
+      {
+       "text": "Yes, my suitcase arrived badly damaged, and a few items were missing from inside.",
+       "why": "“Badly damaged” và “missing from inside” diễn đạt chính xác, tự nhiên hơn."
+      },
+      {
+       "text": "Yes, my suitcase is broken very much and things are not inside it now.",
+       "why": "Cách nói vụng, “broken very much” không phải cụm tự nhiên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am sorry to hear that. Did you report the damage at the airport?",
+     "options": [
+      {
+       "text": "Yes, I reported it and they gave a paper for confirm damage.",
+       "why": "“For confirm” sai cấu trúc, nên dùng mệnh đề rút gọn."
+      },
+      {
+       "text": "I did, and the staff gave me a report confirming the damage.",
+       "why": "Mệnh đề “confirming the damage” gọn và đúng ngữ pháp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That helps a lot. Do you still have receipts for the missing items?",
+     "options": [
+      {
+       "text": "I have most of them, although I bought the headphones quite a while ago.",
+       "why": "“Quite a while ago” là cách nói thời gian rất tự nhiên."
+      },
+      {
+       "text": "I have most receipts, but I bought headphones before long time ago.",
+       "why": "“Before long time ago” thừa và sai trật tự từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That should not be a problem if you can show proof of purchase.",
+     "options": [
+      {
+       "text": "I also can send photos from suitcase and lock which is damaged.",
+       "why": "“Photos from suitcase” thiếu mạo từ và nghe dịch từng chữ."
+      },
+      {
+       "text": "I can also send photos of the suitcase and the damaged lock.",
+       "why": "Trật tự “can also” và mạo từ “the” đều chuẩn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Please upload everything through the link I have just emailed you.",
+     "options": [
+      {
+       "text": "Thanks. How many time you need for processing claim like this?",
+       "why": "“How many time” sai vì “time” ở đây không đếm được."
+      },
+      {
+       "text": "Thanks. How long does it usually take to process a claim like this?",
+       "why": "“How long does it take to process” là cấu trúc hỏi thời gian chuẩn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Most straightforward claims are settled within ten working days or so.",
+     "options": [
+      {
+       "text": "That sounds reasonable. Will you keep me updated if anything is missing?",
+       "why": "“Keep me updated” là cụm rất hay dùng trong ngữ cảnh dịch vụ."
+      },
+      {
+       "text": "That is reasonable. You will tell me if something is not enough, yes?",
+       "why": "Câu hỏi đuôi “yes?” ở cuối nghe cộc và không tự nhiên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Is there anything else you would like to add?",
+     "options": [
+      {
+       "text": "Only the delay made me must buy essential things in that evening.",
+       "why": "“Made me must” sai cấu trúc, không dùng hai động từ như vậy."
+      },
+      {
+       "text": "Only that the delay meant I had to buy some essentials that evening.",
+       "why": "“Meant I had to” diễn đạt hệ quả một cách mượt mà."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Please include those receipts too, and we will assess the whole claim together.",
+     "options": [
+      {
+       "text": "I will upload everything tonight and wait to hear from you.",
+       "why": "“Wait to hear from you” là cách kết thúc lịch sự, tự nhiên."
+      },
+      {
+       "text": "I upload everything tonight and I wait your answer from you.",
+       "why": "Thiếu “will” cho tương lai và “wait your answer” thiếu giới từ."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-022",
+   "level": "B2",
+   "theme": "study",
+   "title": "Is This Online Course Worthwhile",
+   "setting": "You are asking a friend who recently finished an online design course whether it is worth paying for.",
+   "settingVi": "Bạn hỏi một người bạn vừa học xong khóa thiết kế trực tuyến xem khóa học có đáng tiền hay không.",
+   "ai": {
+    "name": "James",
+    "role": "experienced online learner"
+   },
+   "turns": [
+    {
+     "ai": "So, you are thinking of signing up for that design course?",
+     "options": [
+      {
+       "text": "I am, but I do not know is it worth money or not.",
+       "why": "Trật tự câu hỏi trực tiếp bị giữ nguyên sau “know”, nghe sai."
+      },
+      {
+       "text": "I am, but I am not sure whether it is worth the money.",
+       "why": "“Whether it is worth the money” là cấu trúc gián tiếp chuẩn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "It depends what you want to get out of it, really.",
+     "options": [
+      {
+       "text": "Mainly practical skills, rather than just watching endless theory videos.",
+       "why": "“Rather than” tạo tương phản rõ và tự nhiên."
+      },
+      {
+       "text": "Mainly practical skills, not only watch theory videos very many.",
+       "why": "“Very many” đặt cuối câu sai vị trí và thiếu mạo từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Then you will probably like it, because every module ends with a project.",
+     "options": [
+      {
+       "text": "That is good. The tutor gave feedback useful for you really?",
+       "why": "“Feedback useful” sai trật tự tính từ, câu hỏi cũng vụng."
+      },
+      {
+       "text": "That is reassuring. Did the tutor actually give useful feedback?",
+       "why": "“Actually” nhấn mạnh việc kiểm chứng chất lượng phản hồi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, usually within a couple of days, and it was fairly detailed.",
+     "options": [
+      {
+       "text": "How much time did you need to set aside each week?",
+       "why": "“Set aside” nghĩa dành riêng thời gian, rất hợp ngữ cảnh học."
+      },
+      {
+       "text": "How much time you needed to spend for each week?",
+       "why": "Thiếu trợ động từ “did” và “for each week” thừa giới từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Around four hours, although some assignments took considerably longer than expected.",
+     "options": [
+      {
+       "text": "That is manageable, as long as I can study at my own pace.",
+       "why": "“At my own pace” là cụm cố định chỉ nhịp học riêng."
+      },
+      {
+       "text": "That is okay if I can study with my own speed.",
+       "why": "“With my own speed” là dịch từng chữ, không phải cụm chuẩn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "You can, and the lessons stay available after you finish the course.",
+     "options": [
+      {
+       "text": "That makes me decide yes, honestly speaking to you.",
+       "why": "“Decide yes” cộc và không tự nhiên trong tiếng Anh."
+      },
+      {
+       "text": "That tips the balance for me, to be honest.",
+       "why": "“Tips the balance” nghĩa yếu tố quyết định, rất B2."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a discount this week, but do not rush into it.",
+     "options": [
+      {
+       "text": "I will read a few reviews first and sleep on it.",
+       "why": "“Sleep on it” nghĩa suy nghĩ qua đêm trước khi quyết định."
+      },
+      {
+       "text": "I will read reviews first and sleep about it tonight.",
+       "why": "“Sleep about it” sai giới từ của thành ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Sensible plan. Let me know if you want to see my projects.",
+     "options": [
+      {
+       "text": "I want very much, specially final project you said before.",
+       "why": "“Specially” dùng sai, cần “especially”, và thiếu mạo từ."
+      },
+      {
+       "text": "I would love to, especially the final one you mentioned earlier.",
+       "why": "“I would love to” lịch sự và nhiệt tình hơn “I want”."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-023",
+   "level": "B2",
+   "theme": "social",
+   "title": "Clearing Up a Misunderstanding",
+   "setting": "You meet a close friend for coffee after a message you sent was taken the wrong way.",
+   "settingVi": "Bạn gặp một người bạn thân uống cà phê sau khi tin nhắn của bạn bị hiểu sai ý.",
+   "ai": {
+    "name": "Ama",
+    "role": "close friend"
+   },
+   "turns": [
+    {
+     "ai": "I have to admit, your message yesterday really caught me off guard.",
+     "options": [
+      {
+       "text": "I am sorry. It came across much harsher than I intended.",
+       "why": "“Came across” diễn tả ấn tượng gây ra cho người đọc."
+      },
+      {
+       "text": "Sorry. My message sounded more strong than I wanted it.",
+       "why": "“More strong” sai dạng so sánh, cần “harsher”."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I thought you were blaming me for cancelling at the last minute.",
+     "options": [
+      {
+       "text": "That was not my intention at all, honestly.",
+       "why": "“That was not my intention” là cách đính chính rõ ràng, nhẹ nhàng."
+      },
+      {
+       "text": "I did not want to mean that thing at all.",
+       "why": "“Want to mean” vụng, người bản ngữ không nói như vậy."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Maybe I overreacted a bit because I was already stressed.",
+     "options": [
+      {
+       "text": "I understand why you felt upset, when I look behind.",
+       "why": "“Look behind” là nhìn ra phía sau, sai nghĩa hoàn toàn."
+      },
+      {
+       "text": "I can see why it upset you, though, looking back.",
+       "why": "“Looking back” nghĩa nhìn lại sự việc, rất tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "It is partly my fault too. I should have asked instead of assuming.",
+     "options": [
+      {
+       "text": "Do not stay on it. We are okay now, yes?",
+       "why": "“Stay on it” không mang nghĩa buông bỏ chuyện cũ."
+      },
+      {
+       "text": "Let us not dwell on it. Are we okay now?",
+       "why": "“Dwell on it” nghĩa cứ nghĩ mãi về chuyện không vui."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We are. I would hate for something so small to come between us.",
+     "options": [
+      {
+       "text": "Same here. Your friendship means a lot to me.",
+       "why": "“Means a lot to me” diễn đạt tình cảm chân thành, tự nhiên."
+      },
+      {
+       "text": "Me also. Your friendship is very important with me.",
+       "why": "“Important with me” sai giới từ, phải là “to me”."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Next time, I will just call you if something sounds off.",
+     "options": [
+      {
+       "text": "Good idea. Messages are easy for reading wrong sometimes.",
+       "why": "“Easy for reading wrong” sai cấu trúc và trật tự từ."
+      },
+      {
+       "text": "That sounds good. Texts are so easy to misread sometimes.",
+       "why": "“Easy to misread” gọn và đúng collocation."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Exactly, especially when there is no tone of voice.",
+     "options": [
+      {
+       "text": "We order another coffee and talk another subject, okay?",
+       "why": "Thiếu trợ động từ và “talk another subject” thiếu giới từ."
+      },
+      {
+       "text": "Shall we order another coffee and change the subject?",
+       "why": "“Shall we” là cách rủ rê lịch sự, thân thiện."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Gladly. And thanks for clearing the air so quickly.",
+     "options": [
+      {
+       "text": "I am just relieved we talked it through properly.",
+       "why": "“Talked it through” nghĩa bàn kỹ để giải quyết khúc mắc."
+      },
+      {
+       "text": "I feel relax because we talked about it good.",
+       "why": "“Feel relax” sai dạng từ, cần tính từ “relieved”."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-024",
+   "level": "B2",
+   "theme": "social",
+   "title": "Planning a Neighbourhood Street Festival",
+   "setting": "You and a neighbour are organising a small street festival and discussing food stalls, music and permissions.",
+   "settingVi": "Bạn và một người hàng xóm đang tổ chức lễ hội đường phố nhỏ, bàn về quầy ẩm thực, âm nhạc và giấy phép.",
+   "ai": {
+    "name": "Carlos",
+    "role": "neighbourhood committee member"
+   },
+   "turns": [
+    {
+     "ai": "If we close the street, we need permission from the council first.",
+     "options": [
+      {
+       "text": "I will search about application process in this afternoon.",
+       "why": "“Search about” sai giới từ và “in this afternoon” thừa “in”."
+      },
+      {
+       "text": "I will look into the application process this afternoon.",
+       "why": "“Look into” nghĩa tìm hiểu kỹ một vấn đề."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Good. How many food stalls do you think we can fit in?",
+     "options": [
+      {
+       "text": "Maybe six, if we leave place for people move around.",
+       "why": "“Leave place” và thiếu “to” trước “move” đều sai."
+      },
+      {
+       "text": "Perhaps six, as long as we leave room for people to move around.",
+       "why": "“Leave room for” là cụm chuẩn chỉ chừa không gian."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We should also ask local shops whether they want to get involved.",
+     "options": [
+      {
+       "text": "The bakery has already offered to run a cake stall.",
+       "why": "“Offered to run” đúng cấu trúc offer cộng to-infinitive."
+      },
+      {
+       "text": "The bakery already offered running a stall for cakes.",
+       "why": "Sau “offer” không dùng V-ing như trong câu này."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is generous. What about music without disturbing older residents?",
+     "options": [
+      {
+       "text": "We could keep it acoustic and wrap up by early evening.",
+       "why": "“Wrap up” nghĩa kết thúc chương trình một cách tự nhiên."
+      },
+      {
+       "text": "We can keep acoustic music and finish in early evening time.",
+       "why": "“Early evening time” thừa từ và nghe dịch từng chữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "A kids' corner might help families stay a bit longer.",
+     "options": [
+      {
+       "text": "We can make face painting place near community hall building.",
+       "why": "“Make place” vụng và thiếu mạo từ trước “community hall”."
+      },
+      {
+       "text": "We could set up face painting near the community hall.",
+       "why": "“Set up” hợp với việc bố trí một khu hoạt động."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We will need volunteers to help with setting up and clearing away.",
+     "options": [
+      {
+       "text": "I can put a notice up and see who comes forward.",
+       "why": "“Come forward” nghĩa tình nguyện đứng ra giúp."
+      },
+      {
+       "text": "I can put notice and see who will come to front.",
+       "why": "“Come to front” là đi lên phía trước, sai nghĩa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What if it rains on the day? We need a backup plan.",
+     "options": [
+      {
+       "text": "The hall is free, so we could move everything indoors if necessary.",
+       "why": "“If necessary” gọn, hợp cho kế hoạch dự phòng."
+      },
+      {
+       "text": "Hall is free, so we move all things inside if need.",
+       "why": "Thiếu mạo từ và “if need” sai cấu trúc điều kiện rút gọn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That covers the worst case. Shall we meet again on Thursday?",
+     "options": [
+      {
+       "text": "Yes, I bring budget roughly for we discuss together.",
+       "why": "“Budget roughly” sai vị trí trạng từ và “for we” sai ngữ pháp."
+      },
+      {
+       "text": "Yes, and I will bring a rough budget for us to go through.",
+       "why": "“Go through” nghĩa xem xét kỹ từng mục ngân sách."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-025",
+   "level": "B2",
+   "theme": "work",
+   "title": "Discussing Edits to an Article",
+   "setting": "You are reviewing suggested edits to your magazine article with the editor before it goes to print.",
+   "settingVi": "Bạn cùng biên tập viên rà soát các đề xuất chỉnh sửa bài tạp chí trước khi bài được in.",
+   "ai": {
+    "name": "Emma",
+    "role": "magazine editor"
+   },
+   "turns": [
+    {
+     "ai": "I have tightened the introduction, but kept your main argument intact.",
+     "options": [
+      {
+       "text": "That works well. The opening feels much sharper now.",
+       "why": "“Feels much sharper” nhận xét biên tập tự nhiên, có sắc thái."
+      },
+      {
+       "text": "That is good. Opening is more sharp than before now.",
+       "why": "“More sharp” sai so sánh và thiếu mạo từ “the”."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I also moved the interview quote higher up the page.",
+     "options": [
+      {
+       "text": "Good decision. It catches attention of reader immediately fast.",
+       "why": "“Immediately fast” thừa, “attention of reader” thiếu mạo từ."
+      },
+      {
+       "text": "Good call. It grabs the reader's attention straight away.",
+       "why": "“Good call” và “grabs attention” đều là cụm biên tập tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is one paragraph I think we could cut altogether.",
+     "options": [
+      {
+       "text": "Which? I do not want lose detail about background.",
+       "why": "Thiếu “to” sau “want” và câu quá cộc."
+      },
+      {
+       "text": "Which one? I am reluctant to lose the background detail.",
+       "why": "“Reluctant to lose” thể hiện do dự một cách tinh tế."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The second one repeats a point you make more clearly later.",
+     "options": [
+      {
+       "text": "Fair enough. Cutting it will probably improve the flow.",
+       "why": "“Fair enough” thừa nhận lập luận hợp lý, rất tự nhiên."
+      },
+      {
+       "text": "Okay fair. Cut it will make flow more better.",
+       "why": "“More better” sai so sánh kép."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Could you double-check the figures in the final section?",
+     "options": [
+      {
+       "text": "Of course. I check them with original report again.",
+       "why": "“Check with” mang nghĩa hỏi ý kiến, không phải đối chiếu số liệu."
+      },
+      {
+       "text": "Of course. I will cross-check them against the original report.",
+       "why": "“Cross-check against” nghĩa đối chiếu với nguồn gốc."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The headline is still a bit long for the layout.",
+     "options": [
+      {
+       "text": "How about shortening it to something punchier, like Cities That Listen?",
+       "why": "“How about shortening” là cách đề xuất lịch sự, chuẩn."
+      },
+      {
+       "text": "Maybe make it short more punchy, like Cities That Listen?",
+       "why": "“Short more punchy” sai trật tự và dạng so sánh."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is catchy without overselling what the article actually says.",
+     "options": [
+      {
+       "text": "Exactly. I would rather avoid a misleading headline.",
+       "why": "“Would rather avoid” và “misleading” đều chính xác, gọn."
+      },
+      {
+       "text": "Yes. I prefer avoid headline which makes people misunderstand.",
+       "why": "Sau “prefer” cần “to avoid” trong cấu trúc này."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Once you approve these changes, we can send it to print.",
+     "options": [
+      {
+       "text": "I am happy, so you can send print now please.",
+       "why": "“Send print” thiếu giới từ và mạo từ, nghe vụng."
+      },
+      {
+       "text": "I am happy with them, so please go ahead.",
+       "why": "“Go ahead” là cách đồng ý cho tiến hành rất tự nhiên."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-026",
+   "level": "B2",
+   "theme": "daily",
+   "title": "Talking Through a Career Change",
+   "setting": "You are telling your partner that you are seriously considering leaving your job to retrain as a teacher.",
+   "settingVi": "Bạn nói với người bạn đời rằng mình đang nghiêm túc cân nhắc nghỉ việc để học lại làm giáo viên.",
+   "ai": {
+    "name": "James",
+    "role": "your partner"
+   },
+   "turns": [
+    {
+     "ai": "You have seemed restless at work lately. What is on your mind?",
+     "options": [
+      {
+       "text": "I think about changing direction completely since long time.",
+       "why": "Thiếu thì hoàn thành tiếp diễn và “since long time” sai."
+      },
+      {
+       "text": "I have been thinking about a complete change of direction.",
+       "why": "“Have been thinking about” cho thấy suy nghĩ kéo dài tới hiện tại."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "A change of direction? That sounds pretty major.",
+     "options": [
+      {
+       "text": "I would love to retrain as a teacher, if we can afford it.",
+       "why": "“Retrain as” là cụm chuẩn cho học nghề mới."
+      },
+      {
+       "text": "I want learn again for become teacher, if money is enough.",
+       "why": "“Learn again for become” sai cấu trúc và thiếu mạo từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I had no idea you felt that strongly about teaching.",
+     "options": [
+      {
+       "text": "It has been at the back of my mind for years.",
+       "why": "“At the back of my mind” nghĩa luôn âm thầm nghĩ tới."
+      },
+      {
+       "text": "It stayed in behind of my mind for many years.",
+       "why": "“In behind of” sai giới từ hoàn toàn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What worries me most is the drop in income at first.",
+     "options": [
+      {
+       "text": "That worries me main too, so we need save money buffer.",
+       "why": "“Worries me main” sai trật tự và thiếu mạo từ."
+      },
+      {
+       "text": "That is my main concern too, so we would need a buffer.",
+       "why": "“Main concern” và “buffer” diễn đạt lo lắng tài chính chính xác."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Could you test the waters before handing in your notice?",
+     "options": [
+      {
+       "text": "I could volunteer at a school one day a week.",
+       "why": "“Volunteer at a school” đúng giới từ và tự nhiên."
+      },
+      {
+       "text": "I can be volunteer in school one day every week.",
+       "why": "“Be volunteer” thiếu mạo từ, “in school” nghe như học sinh."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That would give you a realistic sense of the job.",
+     "options": [
+      {
+       "text": "If job not suits me, I lose only little thing.",
+       "why": "Thiếu trợ động từ và “little thing” không tự nhiên."
+      },
+      {
+       "text": "And if it does not suit me, I will have lost very little.",
+       "why": "“Does not suit me” và thì tương lai hoàn thành đều chuẩn B2."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I want to support you, even if the timing feels daunting.",
+     "options": [
+      {
+       "text": "That is very meaning. I was nervous to bring up it.",
+       "why": "“Bring up it” sai vị trí đại từ, phải là “bring it up”."
+      },
+      {
+       "text": "That means a great deal. I was nervous about bringing it up.",
+       "why": "“Bringing it up” đúng vị trí đại từ trong phrasal verb."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Let us sit down this weekend and work through the numbers together.",
+     "options": [
+      {
+       "text": "Agreed. Whatever we decide, I want us to decide it together.",
+       "why": "“Whatever we decide” là mệnh đề nhượng bộ tự nhiên, ấm áp."
+      },
+      {
+       "text": "Agree. Whatever decision, I want we decide together it.",
+       "why": "“I want we decide” thiếu “us to” trong cấu trúc."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-027",
+   "level": "B2",
+   "theme": "service",
+   "title": "Negotiating a Wedding Venue Package",
+   "setting": "You are discussing a wedding package with a venue manager and trying to agree on price and timings.",
+   "settingVi": "Bạn đang thảo luận gói tổ chức đám cưới với quản lý địa điểm để thống nhất giá cả và thời gian.",
+   "ai": {
+    "name": "Ama",
+    "role": "wedding venue manager"
+   },
+   "turns": [
+    {
+     "ai": "Our standard package includes the hall, catering and a coordinator on the day.",
+     "options": [
+      {
+       "text": "That sounds comprehensive. Is there any flexibility on the price?",
+       "why": "“Flexibility on the price” là cách thương lượng lịch sự."
+      },
+      {
+       "text": "That sounds full. Price can be flexible a little or not?",
+       "why": "Câu hỏi cộc và “sounds full” không hợp ngữ cảnh gói dịch vụ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We may be able to offer a discount for a weekday wedding.",
+     "options": [
+      {
+       "text": "We decide Saturday already and cannot change it unfortunately.",
+       "why": "Cách nói cứng, thiếu sắc thái thương lượng."
+      },
+      {
+       "text": "We are fairly set on a Saturday, unfortunately.",
+       "why": "“Fairly set on” nghĩa đã khá quyết định, vẫn mềm mỏng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Then perhaps we can include the drinks reception at no extra cost.",
+     "options": [
+      {
+       "text": "That would certainly help. What time would we need to finish?",
+       "why": "“Would certainly help” lịch sự và có điều kiện giả định."
+      },
+      {
+       "text": "That helps sure. What time we must finish party?",
+       "why": "“Helps sure” sai trạng từ và câu hỏi thiếu trợ động từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Music usually ends at midnight, although extensions are sometimes possible.",
+     "options": [
+      {
+       "text": "Could we stretch it by an hour if we keep the volume down?",
+       "why": "“Stretch it by an hour” và “keep the volume down” đều idiomatic."
+      },
+      {
+       "text": "Can we make one hour more if volume is small?",
+       "why": "“Volume is small” dịch từng chữ, không tự nhiên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I would need to check with our licence, but it may be possible.",
+     "options": [
+      {
+       "text": "Please check. It makes evening very different for us.",
+       "why": "“Very different” mơ hồ, không diễn đạt được lợi ích."
+      },
+      {
+       "text": "Please do. It would make a real difference to the evening.",
+       "why": "“Make a real difference” là collocation nhấn mạnh tác động."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How many guests are you expecting, roughly speaking?",
+     "options": [
+      {
+       "text": "About eighty people, but final number maybe goes down little.",
+       "why": "“Goes down little” thiếu “a little” và mạo từ."
+      },
+      {
+       "text": "Around eighty, although the final number may drop slightly.",
+       "why": "“May drop slightly” diễn đạt biến động nhẹ rất chuẩn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We can adjust catering numbers up to a week beforehand.",
+     "options": [
+      {
+       "text": "That takes the pressure off. When would the deposit be due?",
+       "why": "“Takes the pressure off” nghĩa giảm áp lực, rất tự nhiên."
+      },
+      {
+       "text": "That makes less pressure. When I must pay deposit money?",
+       "why": "“Deposit money” thừa và câu hỏi nghe cộc."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "A small deposit secures the date, with the balance due later.",
+     "options": [
+      {
+       "text": "If you confirm extension, we book immediately now.",
+       "why": "Thiếu mạo từ và “immediately now” thừa, gây áp lực."
+      },
+      {
+       "text": "If you can confirm the extension, we are ready to book.",
+       "why": "“Ready to book” chốt thỏa thuận lịch sự, rõ điều kiện."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-028",
+   "level": "B2",
+   "theme": "work",
+   "title": "Pitching a Startup Idea",
+   "setting": "You are presenting your startup idea to a potential investor and answering questions about customers and revenue.",
+   "settingVi": "Bạn trình bày ý tưởng khởi nghiệp trước nhà đầu tư tiềm năng và trả lời câu hỏi về khách hàng, doanh thu.",
+   "ai": {
+    "name": "Carlos",
+    "role": "potential investor"
+   },
+   "turns": [
+    {
+     "ai": "In one sentence, what problem does your product actually solve?",
+     "options": [
+      {
+       "text": "It helps small shops follow stock and not buy expensive software.",
+       "why": "“Follow stock” sai động từ, nghe dịch từng chữ."
+      },
+      {
+       "text": "It helps small shops keep track of stock without expensive software.",
+       "why": "“Keep track of stock” là collocation kinh doanh chuẩn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who are your main competitors, and how do you stand out?",
+     "options": [
+      {
+       "text": "Larger platforms exist, but they are often too complex for small teams.",
+       "why": "“Larger platforms” và số nhiều “teams” đều chuẩn."
+      },
+      {
+       "text": "Big platforms exist, but they are too complex for small team.",
+       "why": "“Small team” thiếu mạo từ hoặc dạng số nhiều."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Have you tested the idea with real customers yet?",
+     "options": [
+      {
+       "text": "Yes, some shops try it since few months ago already.",
+       "why": "“Since few months ago” sai cấu trúc thời gian."
+      },
+      {
+       "text": "Yes, several shops have been trialling it for the past few months.",
+       "why": "“Have been trialling” đúng thì cho quá trình còn tiếp diễn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What feedback have you had so far?",
+     "options": [
+      {
+       "text": "Users say save time, but starting use it must more simple.",
+       "why": "Thiếu chủ ngữ và “more simple” vụng hơn “simpler”."
+      },
+      {
+       "text": "Users say it saves time, although onboarding needs to be simpler.",
+       "why": "“Onboarding” là thuật ngữ khởi nghiệp chỉ quá trình bắt đầu dùng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How do you plan to make money in the long run?",
+     "options": [
+      {
+       "text": "Through a modest monthly subscription, with a free basic version.",
+       "why": "“Modest monthly subscription” diễn đạt mô hình giá rõ ràng."
+      },
+      {
+       "text": "By subscription every month small money, and free version basic.",
+       "why": "Trật tự tính từ lộn xộn, “small money” không tự nhiên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What would you spend the investment on first?",
+     "options": [
+      {
+       "text": "Mainly product development and one extra support specialist.",
+       "why": "Danh từ “product development” song song với “specialist” rất gọn."
+      },
+      {
+       "text": "Mainly develop product and hire one support person more.",
+       "why": "“One support person more” sai trật tự từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "The market is crowded. Why will customers switch to you?",
+     "options": [
+      {
+       "text": "Because we focus one job and do it very good.",
+       "why": "Thiếu “on” và “very good” sai dạng trạng từ."
+      },
+      {
+       "text": "Because we focus on one job and do it exceptionally well.",
+       "why": "“Focus on” đúng giới từ, “exceptionally well” là trạng từ chuẩn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Send me your figures and I will take a closer look.",
+     "options": [
+      {
+       "text": "I will send them today. Thanks for your time and questions.",
+       "why": "“Thanks for your time” là lời cảm ơn chuyên nghiệp chuẩn."
+      },
+      {
+       "text": "I send them today. Thank for your time and questions.",
+       "why": "“Thank for” sai, cần “thanks for” hoặc “thank you for”."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-029",
+   "level": "B2",
+   "theme": "study",
+   "title": "Setting Language Exchange Goals",
+   "setting": "You are meeting a language-exchange partner for the first time and agreeing how to structure your weekly sessions.",
+   "settingVi": "Bạn gặp bạn trao đổi ngôn ngữ lần đầu và thống nhất cách tổ chức các buổi học hằng tuần.",
+   "ai": {
+    "name": "Emma",
+    "role": "language-exchange partner"
+   },
+   "turns": [
+    {
+     "ai": "Shall we spend half the session in each language?",
+     "options": [
+      {
+       "text": "That seems fair, as long as we stick to the time limit.",
+       "why": "“Stick to” nghĩa tuân thủ kế hoạch đã thống nhất."
+      },
+      {
+       "text": "That is fair, if we follow time limit strictly.",
+       "why": "“Follow time limit” thiếu mạo từ và kém tự nhiên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What would you most like to improve over the next few months?",
+     "options": [
+      {
+       "text": "Speaking fluently without translating everything in my head first.",
+       "why": "Dạng V-ing “speaking fluently” song song và tự nhiên."
+      },
+      {
+       "text": "Speak fluent without translate everything in head before.",
+       "why": "“Speak fluent” sai dạng trạng từ, thiếu mạo từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I mainly need help with pronunciation and natural phrases.",
+     "options": [
+      {
+       "text": "I can show phrases which sound not natural, if help.",
+       "why": "“If help” thiếu chủ ngữ và động từ."
+      },
+      {
+       "text": "I can point out phrases that sound unnatural, if that helps.",
+       "why": "“Point out” nghĩa chỉ ra lỗi một cách nhẹ nhàng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Please do, but try not to interrupt me mid-sentence.",
+     "options": [
+      {
+       "text": "Of course. I will jot down corrections and share them afterwards.",
+       "why": "“Jot down” nghĩa ghi nhanh, rất hợp ngữ cảnh học."
+      },
+      {
+       "text": "Of course. I write corrections down and share after.",
+       "why": "“Share after” thiếu tân ngữ và trạng từ đầy đủ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Should we choose a topic before each session?",
+     "options": [
+      {
+       "text": "Yes, by that way we prepare vocabulary useful before.",
+       "why": "“By that way” sai cụm và tính từ đặt sau danh từ."
+      },
+      {
+       "text": "Yes, that way we can both prepare some useful vocabulary.",
+       "why": "“That way” là cụm nối hệ quả tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We could also swap short voice messages during the week.",
+     "options": [
+      {
+       "text": "I like idea. It keeps motivation go between sessions.",
+       "why": "“Motivation go” sai cấu trúc động từ."
+      },
+      {
+       "text": "I like that idea. It keeps the momentum going between sessions.",
+       "why": "“Keeps the momentum going” diễn đạt duy trì đà học tập."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How strict should we be about correcting every mistake?",
+     "options": [
+      {
+       "text": "Focus on mistakes that block understanding, rather than every slip.",
+       "why": "“Block understanding” và “slip” phân biệt lỗi nặng nhẹ tinh tế."
+      },
+      {
+       "text": "Correct mistakes which stop understand, not every small mistake.",
+       "why": "“Stop understand” sai dạng động từ sau “stop”."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great, that sounds like a workable plan for both of us.",
+     "options": [
+      {
+       "text": "We try one month and see how we progress it.",
+       "why": "“Progress it” sai vì “progress” ở đây không có tân ngữ."
+      },
+      {
+       "text": "Let us try it for a month and see how we get on.",
+       "why": "“See how we get on” nghĩa xem tiến triển ra sao."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-030",
+   "level": "B2",
+   "theme": "service",
+   "title": "Resolving a Refund Disagreement Calmly",
+   "setting": "You are speaking to a shop manager about a faulty jacket and a refund you believe you are entitled to.",
+   "settingVi": "Bạn nói chuyện với quản lý cửa hàng về chiếc áo khoác bị lỗi và khoản hoàn tiền bạn cho là mình được hưởng.",
+   "ai": {
+    "name": "James",
+    "role": "shop manager"
+   },
+   "turns": [
+    {
+     "ai": "I understand you are unhappy with the jacket. What seems to be the problem?",
+     "options": [
+      {
+       "text": "Zip broke after one week, so I want refund money please.",
+       "why": "“Want refund money” cộc, thiếu mạo từ và thừa “money”."
+      },
+      {
+       "text": "The zip broke after a week, so I would like a refund, please.",
+       "why": "“I would like a refund” lịch sự hơn hẳn “I want”."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We can offer an exchange, but refunds are not normally given.",
+     "options": [
+      {
+       "text": "I understand, but item had fault when I bought.",
+       "why": "Thiếu mạo từ và “had fault” không tự nhiên."
+      },
+      {
+       "text": "I appreciate that, but the item was faulty when I bought it.",
+       "why": "“I appreciate that” thừa nhận chính sách trước khi phản biện."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Did you keep the receipt from when you purchased it?",
+     "options": [
+      {
+       "text": "Yes, I have it here, along with the original tags.",
+       "why": "“Along with” nối thông tin gọn và trang trọng vừa phải."
+      },
+      {
+       "text": "Yes, I have here receipt and original tags also.",
+       "why": "Trật tự “have here receipt” sai và thiếu mạo từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "The policy allows exchanges within thirty days of purchase.",
+     "options": [
+      {
+       "text": "But faulty product must be exception surely.",
+       "why": "Thiếu mạo từ và “must be exception” quá cứng."
+      },
+      {
+       "text": "Even so, a faulty product should surely be an exception.",
+       "why": "“Even so” nhượng bộ rồi phản biện rất B2."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I can check with my supervisor, although it may take a moment.",
+     "options": [
+      {
+       "text": "Please do. I am happy to wait while you check.",
+       "why": "“Happy to wait while you check” lịch sự, kiên nhẫn."
+      },
+      {
+       "text": "Please check. I can wait you checking it.",
+       "why": "“Wait you checking” thiếu “for” và cấu trúc sai."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "My supervisor says we can refund the jacket, but not the delivery charge.",
+     "options": [
+      {
+       "text": "That is fair compromise. Thank you check for me.",
+       "why": "Thiếu mạo từ và “thank you check” sai cấu trúc."
+      },
+      {
+       "text": "That seems like a fair compromise. Thank you for checking.",
+       "why": "“Fair compromise” là collocation chuẩn cho thỏa hiệp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The money should appear in your account within a few days.",
+     "options": [
+      {
+       "text": "Could you give me a reference number, just in case?",
+       "why": "“Just in case” nghĩa phòng khi có trục trặc, rất tự nhiên."
+      },
+      {
+       "text": "Give me reference number for if problem happens.",
+       "why": "Câu mệnh lệnh cộc và “for if” sai cấu trúc."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly, it is printed at the bottom of this receipt.",
+     "options": [
+      {
+       "text": "Thanks for sorting this out. I appreciate your help.",
+       "why": "“Sorting this out” nghĩa giải quyết xong vấn đề."
+      },
+      {
+       "text": "Thanks for solve this. I appreciate help from you.",
+       "why": "Sau “for” cần V-ing “solving”, không dùng nguyên mẫu."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  }
+ ]
+}
