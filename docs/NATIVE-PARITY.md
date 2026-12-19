@@ -14,7 +14,7 @@ P01 khung 5 tab · P02 Today · P03 trình học bài · P04 ôn FSRS · P05 t�
 |---|---|---|---|---|
 | P10 Thi (readiness, mock, CBT, placement, TOEIC/TOEFL/IELTS/Cambridge, 11 route) | Cả mục | Cao (nhiều màn, đề dài) | Một phần: vectors/gói đề từ JS web (`gen-placement.mjs` đã có phần placement) | Mốc M5; lớn nhất |
 | P11 Me (stats, streak+freeze, league, cài đặt, báo lỗi, liên hệ, lớp, handoff, welcome; 10 route) | Cả mục | Trung bình–cao | Một phần: vectors thống kê/streak từ `core.js`, league = gọi `/api/league` | Phụ thuộc C06/C13/C15 (màn cài đặt) |
-| **C06 Nhắc học** | Lịch cục bộ + FCM/APNs + hỏi quyền mềm | Trung bình | **Vectors đã xong** (`vectors/remind.json`, PR kèm doc này: 16 kịch bản + giờ yên lặng/chọn giờ/thói quen/quyền/hỏi lại) | Port Swift/Kotlin cần CI native; FCM cần khóa Firebase của owner |
+| **C06 Nhắc học** | Lên lịch hệ thống (UNUserNotificationCenter/AlarmManager) + FCM/APNs + màn hỏi quyền | Trung bình | **Logic thuần xong cả hai nền tảng:** `LKCore/Remind.swift` + `core/remind/Remind.kt`, test vectors `remind.json` (`RemindVectorTests`, `RemindVectorsTest`; Swift đã chạy khớp 100 % ở UTC và New_York) | Còn: nối lịch hệ thống, bảng chữ `tplText` → strings 15 ngôn ngữ, FCM cần khóa của owner; chưa đánh dấu `done` |
 | C07 Widget (WidgetKit, Glance) | Cả mục | Trung bình | Một phần: dữ liệu "từ trong ngày + chuỗi" từ gói nội dung | Cần target mới (XcodeGen) + Glance; ảnh duyệt |
 | C12 AI trên máy (Apple Foundation Models/Translation; Gemini Nano; fallback `/api/ai`) | Cả mục | Cao (API thiết bị, phần cứng) | Không (cần thiết bị) | Giữ tầng fallback `/api/ai` trước |
 | C13 Quảng cáo (AdMob, UMP đồng ý, thưởng) | Cả mục | Trung bình | Một phần: luật tần suất/trần từ `ads-reward` | Cần ID AdMob của owner; không in ID vào repo |
@@ -23,7 +23,7 @@ P01 khung 5 tab · P02 Today · P03 trình học bài · P04 ôn FSRS · P05 t�
 | C16 Ngôn ngữ đích khác (khóa Tây Ban Nha…) | Cả mục | Trung bình | Có: gói nội dung qua cùng API (`content-schema.mjs`) | Nội dung do Muse/CI |
 
 ## Thứ tự đề xuất (an toàn → nặng)
-1. **C06 vectors** (xong, PR này) → port `LKCore.Remind` + `:core` Remind bằng `remind.json` (test thuần, không UI).
+1. **C06**: vectors + port logic Swift/Kotlin (xong) → nối lịch hệ thống + màn quyền (cần CI native).
 2. C14, C15 (nhỏ, dữ liệu dùng chung) → C16 (nội dung).
 3. P11 (vectors stats/streak) → C07 → C13.
 4. P10 (lớn nhất, nhiều PR) và C12 (cần thiết bị) cuối.
