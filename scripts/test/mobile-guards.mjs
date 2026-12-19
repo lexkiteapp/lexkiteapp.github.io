@@ -18,7 +18,7 @@ const rt = app.slice(app.indexOf('const b = [].concat(ROUTE_BUNDLE[name]'), app.
 ok(/document\.body\.classList\.toggle\('focus'/.test(rt) && (app.match(/classList\.toggle\('focus'/g) || []).length === 1, 'chế độ tập trung (ẩn thanh trên) bật NGAY đầu route, trước khi đợi tải gói (CLS 0,07–0,09 khi vào ôn/luyện)');
 ok(/const mo = new MutationObserver\(crumb\); mo\.observe\(view, \{ childList: true \}\)/.test(app) && /finally \{ mo\.disconnect\(\); \}/.test(app), 'breadcrumb chèn ngay khi trang vẽ .page-head (không đợi dữ liệu → CLS từ điển 0,04–0,05)');
 const b = JSON.parse(rd('scripts/test/mobile-qa.budget.json'));
-ok(b['tap<44'] === 0 && b.hscroll === 0 && b['kbd-cover'] === 0 && b.cls <= 0.1 && b.inp_ms <= 200 && b.lcp_ms <= 2500 && b.lcp_deep_ms <= 10000 && b.tbt_ms <= 200, 'ngân sách mobile-qa không bị nới (44 px, 0 tràn, CLS ≤ 0,1, INP ≤ 200 ms, LCP ≤ 2,5 s)');
+ok(b['tap<44'] === 0 && b.hscroll === 0 && b['kbd-cover'] === 0 && b.cls <= 0.1 && b.inp_ms <= 200 && b.lcp_ms <= 2500 && b.lcp_deep_ms <= 3500 && b.tbt_ms <= 120, 'ngân sách mobile-qa không bị nới (44 px, 0 tràn, CLS ≤ 0,1, INP ≤ 200 ms, LCP ≤ 2,5 s)');
 const MQA = rd('.github/workflows/mobile-qa.yml');
 ok(/serve-web\.mjs out\/site 8080/.test(MQA), 'mobile-qa đo qua máy chủ có nén (như Cloudflare), không dùng python http.server');
 ok(/app-loader\.mjs out\/site\/app\/index\.html/.test(MQA) && /esbuild@[\d.]+ .*--minify .*--outdir=\.\.\/out\/site/.test(MQA), 'mobile-qa đo bản phát hành như build-web.sh (JS khung app nạp sau lần vẽ đầu + rút gọn), không đo web/ thô');
