@@ -61,6 +61,9 @@
   const hasVi = () => lang() === 'vi';
   const pill = (w, a) => `<button type="button" class="chip" data-say="${esc(w)}" lang="en" translate="no" aria-label="${esc(t('Nghe mẫu'))}: ${esc(w)}">${ic('volume-2')} ${esc(w)}</button>`;
 
+  /** track(phones:[{score}]) – ghi điểm âm của lần nói này vào tuần hiện tại (localStorage vb.pron.gop) */
+  function track(phones) { if (!Array.isArray(phones) || !phones.length) return; const st = load(GKEY); record(st, phones.map(f => f && f.score), Date.now()); save(GKEY, st); }
+
   /** panel(host, { word:{w,st,ph}, onUpdate(word), acc }) – vẽ chi tiết 1 từ sai vào host; "Nói lại" chấm riêng từ đó (Speak.score) và cập nhật qua onUpdate */
   async function panel(host, o) {
     const x = o.word, S = g.PRON || [], items = await loadL1(); if (!host.isConnected) return;
@@ -88,7 +91,7 @@
       btn.disabled = true; res.textContent = t('Nói theo ngay bây giờ…');
       const r = await g.Speak.score({ target: d.word, mode: 'drill', accent: acc }); if (!host.isConnected) return; btn.disabled = false;
       if (r.error || r.unclear) { res.textContent = r.error ? t('Không dùng được mic – chuyển sang nghe và đọc theo.') : t('Chưa nghe rõ – thử lại gần mic hơn.'); return; }
-      const st = load(GKEY); record(st, (r.phones || []).map(f => f && f.score), Date.now()); save(GKEY, st);
+      track(r.phones);
       const m = g.PronShadow.mark(r.words, r.phones)[0];
       if (m && m.st === 'ok') { res.innerHTML = `<b>${ic('check')} ${t('Đúng rồi – tốt lắm!')}</b>`; if (o.onUpdate) o.onUpdate(m); }
       else { res.textContent = t('Chưa đúng hẳn – nghe mẫu rồi thử thêm lần nữa.'); if (m && o.onUpdate) { o.onUpdate(m); panel(host, { ...o, word: { ...m, ids: x.ids } }); } }
@@ -106,5 +109,5 @@
       panel(pd, { word: { w: (i.pairs[0] || [''])[0], st: 'miss', ph: [], ids: [i.id] }, onUpdate: m => { if (m.st === 'ok') { const p = load(PKEY); p[i.id] = Math.max(p[i.id] || 0, DONE); save(PKEY, p); } } }); });
   }
 
-  g.PronWrong = { ipaOf, detail, path, weekKey, record, weekly, panel, extras, loadL1, GKEY, PKEY, DONE, A2I };
+  g.PronWrong = { ipaOf, detail, path, weekKey, record, weekly, panel, extras, track, loadL1, GKEY, PKEY, DONE, A2I };
 })(typeof self !== 'undefined' ? self : this);
