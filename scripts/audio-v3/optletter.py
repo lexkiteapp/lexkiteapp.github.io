@@ -11,5 +11,5 @@ def align(ref_raw, r, h):
     if not L or not h: return h
     if r and r[0] == L and h[0] in ALIAS[L] and h[0] != L: return [L] + list(h[1:])
     # "(A) …": bộ chuẩn hoá Whisper XOÁ chữ trong ngoặc nên ref mất chữ cái còn bản nghe có "A."/"See," → bỏ từ đầu bản nghe (chỉ khi là tên chữ cái đúng)
-    if str(ref_raw).lstrip().startswith('(') and (not r or r[0] != L) and h[0] in ALIAS[L]: return list(h[1:])
+    if str(ref_raw).lstrip().startswith('(') and h[0] in ALIAS[L] and (not r or r[0] != L or (len(h) > 1 and h[1] == L)): return list(h[1:])
     return h

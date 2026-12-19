@@ -18,6 +18,8 @@ out['lower_prefix'] = align('c. not', T('c not'), T('see not'))
 out['paren_a'] = align('(A) The women are shaking hands.', T('the women are shaking hands'), T('a the women are shaking hands'))
 out['paren_c'] = align('(C) Some customers wait.', T('some customers wait'), T('see some customers wait'))
 out['paren_wrong'] = align('(C) Some customers wait.', T('some customers wait'), T('bee some customers wait'))
+out['paren_aa'] = align('(A) A man is watering a plant.', T('a man is watering a plant'), T('a a man is watering a plant'))
+out['paren_aa0'] = align('(A) A man is watering a plant.', T('a man is watering a plant'), T('a man is watering a plant'))
 out['pl'] = [prefix_letter(x) for x in ('A. x', '(B) x', 'Hi. x', 'C.x', 'A', 'See, x')]
 print(json.dumps(out))`;
 const o = JSON.parse(execFileSync('python3', ['-c', py], { encoding: 'utf8' }));
@@ -25,6 +27,7 @@ ok(o.c_see[0] === 'c' && o.c_see.join(' ') === 'c not until next monday', '"See,
 ok(o.a_ay[0] === 'a', '"Ay, …" khớp "A. …"');
 ok(o.paren[0] === 'c', '"(C) …" ← "see"');
 ok(o.paren_a.join(' ') === 'the women are shaking hands' && o.paren_c[0] === 'some', '"(A) …": ref mất chữ cái (chuẩn hoá xoá ngoặc) → bỏ tên chữ cái ở bản nghe');
+ok(o.paren_aa.join(' ') === 'a man is watering a plant' && o.paren_aa0.join(' ') === 'a man is watering a plant', '"(A) A man…": nghe "A. A man" → bỏ chữ cái thừa; nghe "A man" giữ nguyên');
 ok(o.paren_wrong[0] === 'bee', '"(C)" nghe "bee" vẫn trượt');
 ok(o.b_bee[0] === 'b' && o.d_dee[0] === 'd', 'B→bee, D→dee');
 ok(o.real_word[0] === 'c' && o.real_word[1] === 'shells' && o.real_word.length === 6, 'chỉ đổi tên chữ cái; từ thừa/khác thật sự vẫn còn → vẫn tính lỗi');
