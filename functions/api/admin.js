@@ -7,6 +7,7 @@ import { setup as hitSetup, dayOf as vday, TZ, hitMode, aeOnline } from './hit.j
 import { growthData, growthRoll } from './growth.js';
 import { retentionData } from './_retention.js';
 import { channelData } from './_funnel.js';
+import { viralData } from './_viral.js';
 import { tierShare, landStats } from './_cpm.js';
 import { loadDays, merge, top, distinctBy, sumOf, freqOf, perDay, unkey, vidsHash, wvAdd, vitalsOf } from './_rollup.js';
 import { purgeNotices } from './notices.js';
@@ -660,9 +661,9 @@ export const OPS = {
     return cached(`retention-v1?d=${P}&x=${vidsHash(vids)}`, 600, () => retentionData(db, P, vids));
   },
   // Phễu theo kênh/mã bài UTM (functions/api/_funnel.js, docs/specs/funnel.md) – đệm 10 phút theo kỳ
-  async channels(db, b) {
-    const P = [7, 30, 90].includes(+b.days) ? +b.days : 30;
-    return cached('channels-v1?d=' + P, 600, () => channelData(db, P));
+  async channels(db, b, who, env) {
+    const P = [7, 30, 90].includes(+b.days) ? +b.days : 30, { vids } = await humanWhere(db, env);
+    return cached(`channels-v2?d=${P}&x=${vidsHash(vids)}`, 600, async () => ({ ...(await channelData(db, P)), viral: await viralData(db, Date.now(), new Set(vids)).catch(() => null) })); // viral: vòng lan truyền theo tuần (_viral.js); lỗi → null, bảng kênh vẫn hiện
   },
   async errors(db) { return { rows: await all(db, 'SELECT * FROM errors ORDER BY last DESC LIMIT 200') }; },
   async errorsClear(db, b) { if (b.h) await db.prepare('DELETE FROM errors WHERE h = ?').bind(String(b.h)).run(); else await db.prepare('DELETE FROM errors').run(); return { ok: true }; },
