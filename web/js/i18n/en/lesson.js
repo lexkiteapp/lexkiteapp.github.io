@@ -62,6 +62,8 @@ D.en = Object.assign(D.en || {}, {
 'Những từ bạn hay quên': "Words you often forget",
 'Vì sao?': "Why?",
 'Tuyệt!': "Great!",
+'Câu cuối rồi!': "Last one!",
+'Nửa chặng rồi!': "Halfway there!",
 'Kiểm tra đáp án': "Check answer",
 'Từ bạn đã tra': "Your lookup",
 'Ghép cặp': "Match the pairs",
