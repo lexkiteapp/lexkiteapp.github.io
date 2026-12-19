@@ -197,6 +197,21 @@ ChatGPT rà 7011/7011 mục (checkpoint `language_review_complete_source_limitat
 
 **DE cloze B1/B2:** +563 câu cho 90 điểm (Sonnet viết 7/điểm, kiểm cơ học: một ___, đáp án trong 4 phương án, why chứa đáp án; Opus giải mù từng câu: nhận 567/584, bỏ 17; bỏ thêm 4 theo drill-quality c/e). Xáo vị trí đáp án đều 25%. AI-assisted, chưa có giáo viên bản ngữ xác minh độc lập.
 
+### 6d. Đo khoảng cách Đích de/zh/fi → 95 (19/12/2026, `node scripts/target/gap.mjs`; ROADMAP #15)
+Nguồn số: `content/pipeline/SCORE.md` (một nguồn) + đếm tệp chờ. Điểm mất = trọng số × thiếu; **kho từ qua cổng (30/3.000) mất 33,8 điểm ở cả ba**, mọi thứ còn lại nhỏ hơn.
+
+| | de (40,1) | zh (54,9) | fi (54,9) |
+|---|---|---|---|
+| Từ qua cổng | −33,8 | −33,8 | −33,8 |
+| Cuộc gọi AI (0 · 12 · 12 / 24) | −11,4 | −5,7 | −5,7 |
+| Xếp lớp (0 · 40 · 40 / 40) | −9,1 | 0 | 0 |
+| Chủ đề phát âm (0 / 8) | −5,7 | −5,7 | −5,7 |
+| Ngữ pháp · điền từ · Can-do | đủ | đủ | đủ |
+| Lõi `core-*` chờ duyệt (không tính vì `status≠reviewed`; đủ 15 nghĩa·IPA·ví dụ) | 465 từ | 231 | 266 |
+| Muse chờ dịch (`muse-pending/`) | 941 | 600 | 600 |
+
+Đường lên 95: (1) **duyệt lõi** + dịch `muse-pending` qua CI (de ≈ 1.400, zh ≈ 830, fi ≈ 870 từ); (2) gói Muse chữ từ mới `MUSE-CHU_lang-<tl>-1` (600 từ/ngôn ngữ, nạp bằng `scripts/muse/ingest-lang-words.mjs`, test `muse-lang-words`) → khoảng 2.000+ từ mỗi ngôn ngữ; (3) còn thiếu tới 3.000: lô sau cùng khuôn; (4) de: cuộc gọi 24 + xếp lớp 40 (`placement-build`) + phát âm 8; zh/fi: cuộc gọi B2/C1 12 + phát âm 8. Chưa bật `ready:true`: chờ điểm ≥ 95 và cờ 50→100 %.
+
 ## 7. Tuyến Claude cho kho từ (06/12, khi hạn mức Gemini/Groq nghẽn: 24 từ/100 phút)
 `gen.mjs --ext-out f` dựng lô ứng viên (lemma qua kaikki, chống trùng, kèm lời nhắc soạn/chấm/dịch ngược của bảng `tl-gen.mjs`), không gọi AI. Phiên Claude: Sonnet soạn mục (lô 50–100), hai phiên chấm mù tách biệt (khác phiên, ưu tiên khác mô hình) + một phiên dịch ngược, ghi vào `content/target/<tl>/ext/in-NN.json` (`drafts`, `auditA`, `auditB`, `bt`, `models`). Dispatch `target-content` với `ext=<đường tệp>` chạy `gen.mjs --ext-in`: ĐÚNG cổng cũ (LanguageTool 0 lỗi → ngưỡng giám khảo ≥ 4 cả hai → dịch ngược đủ 13 ngôn ngữ → `validate` → trùng lemma → IPA espeak → Wiktionary), không vòng sửa, không nới ngưỡng. `qa.judges` ghi tên mô hình thật. Tệp thiếu `auditA/auditB/bt` → ai-pool chấm (giám khảo khác họ người soạn: cf2/gemini; chế độ "chỉ có bản soạn"). Giám khảo cùng họ với người soạn là điểm yếu so với đường ai-pool → bù bằng LanguageTool + Wiktionary tự kiểm (de) và mẫu soát ≥ 5 %. Tệp `ext/` chỉ nằm ở nhánh dispatch, không vào PR dữ liệu.
 Chạy cục bộ chỉ dựng ứng viên: `NODE_USE_ENV_PROXY=1 node scripts/target/gen.mjs --tl de --n 60 --ext-out <tệp>`.
