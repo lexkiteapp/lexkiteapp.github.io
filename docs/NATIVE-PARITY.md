@@ -19,7 +19,7 @@ P01 khung 5 tab · P02 Today · P03 trình học bài · P04 ôn FSRS · P05 t�
 | C12 AI trên máy (Apple Foundation Models/Translation; Gemini Nano; fallback `/api/ai`) | Cả mục | Cao (API thiết bị, phần cứng) | Không (cần thiết bị) | Giữ tầng fallback `/api/ai` trước |
 | C13 Quảng cáo (AdMob, UMP đồng ý, thưởng) | Cả mục | Trung bình | Một phần: luật tần suất/trần từ `ads-reward` | Cần ID AdMob của owner; không in ID vào repo |
 | C14 Nhắc cập nhật + nội dung từ xa | Thẻ "vui lòng cập nhật" (UI) + tải gói nội dung từ xa | Thấp–trung bình | **Một nửa đã có:** `flags.json` (`content_remote_enabled`, `content_max_schema`, phiên bản tối thiểu) → `Flags.swift/.kt`; thiếu màn thẻ cập nhật + đường nạp nội dung ký | Thay OTA của web; UI cần ảnh duyệt |
-| C15 Chia sẻ + hỏi đánh giá | Thẻ chia sẻ (từ, tiến độ) bằng share sheet | Thấp | **Hỏi đánh giá đã xong:** `review-prompt.json` + `ReviewPrompt.swift/.kt` + `rate-prompt.mjs`; thiếu thẻ chia sẻ (ảnh 1:1/4:5) | Cần ảnh thẻ duyệt |
+| C15 Chia sẻ + hỏi đánh giá | Thẻ chia sẻ (hình thẻ 1:1/9:16, share sheet) | Thấp | **Đã xong:** hỏi đánh giá (`review-prompt.json` + `ReviewPrompt.swift/.kt`) và LIÊN KẾT/LOẠI THẺ + UTM chung web (`vectors/share.json`, `LKCore/ShareLink.swift`, `core/share/ShareLink.kt`, `native-share.mjs`); thiếu vẽ thẻ + share sheet (UI) | Khi web có kiểu mốc 7/30/100 (#4703) thì thêm vào vectors; ảnh thẻ coordinator duyệt từ báo cáo CI |
 | C16 Ngôn ngữ đích khác (khóa Tây Ban Nha…) | Cả mục | Trung bình | Có: gói nội dung qua cùng API (`content-schema.mjs`) | Nội dung do Muse/CI |
 
 ## Thứ tự đề xuất (an toàn → nặng)
