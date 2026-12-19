@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { VI, BAD } from '../../lib/i18n-rules.mjs';
 import { has } from '../../i18n-english.mjs';
 import { changedIds, rowsAt } from './qa-scope.mjs';
+import { readJson } from '../../lib/gz.mjs';
 
 const ROOT = fileURLToPath(new URL('../../../', import.meta.url)), J = f => JSON.parse(fs.readFileSync(ROOT + f, 'utf8'));
 const A = process.argv.slice(2), ONLINE = A.includes('--online'), WRITE = A.includes('--write'), ONLY = A.filter(x => !x.startsWith('--'));
@@ -16,7 +17,7 @@ const rows = FILES.flatMap(f => J(f).rows).filter(r => !ONLY.length || ONLY.incl
 const REF = (A.find(x => x.startsWith('--online-changed=')) || '').split('=')[1];
 let SCOPE = null;
 if (REF && ONLINE) { SCOPE = new Set(); for (const f of FILES) { const c = changedIds(rowsAt(REF, f), J(f).rows); if (c === null) { SCOPE = null; console.log(`  (không đọc được ${REF}:${f} – dịch ngược TẤT CẢ hàng)`); break; } c.forEach(id => SCOPE.add(id)); } if (SCOPE) console.log(`  dịch ngược online: ${SCOPE.size}/${rows.length} hàng đổi so với ${REF}; còn lại chỉ kiểm tĩnh (kiểm đủ chạy ở main + lịch đêm)`); }
-const WN = J('content/dict/wordnet.json').words, senses = s => String(s).split(/[;；]/).map(x => x.split(/[,、，]/)[0].trim()).filter(Boolean);
+const WN = readJson('content/dict/wordnet.json').words, senses = s => String(s).split(/[;；]/).map(x => x.split(/[,、，]/)[0].trim()).filter(Boolean);
 let lex = null;
 async function gloss(L, w, n) {
   if (L === 'vi') { lex ||= await (await import('../../lexicon/lib.mjs')).loadAllPlus(); const e = lex.find(x => x.row[0].toLowerCase() === w); return e ? senses(e.row[3])[n - 1] || null : null; }

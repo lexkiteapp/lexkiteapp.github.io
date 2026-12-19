@@ -2,11 +2,12 @@
 // Câu ≥ 4 từ có độ trùng nghĩa thấp bị đánh dấu "nghi sai nghĩa" → web/i18n/backcheck.json (tab Quản trị → Chất lượng hiển thị).
 // Có đệm theo nội dung (content/i18n-backcheck-cache.json): chỉ kiểm câu mới/đổi → chạy lại rất nhẹ. Dùng: node scripts/i18n-backcheck.mjs [lang …]
 import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
+import { existsAny, readJson, pack } from './lib/gz.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), DIR = path.join(ROOT, 'web/js/i18n');
 const load = f => { const g = {}; new Function('self', fs.readFileSync(f, 'utf8'))(g); return g.I18N_DICT || {}; };
 const EN = load(path.join(DIR, 'en.js')).en || {};
 const LANGS = process.argv.slice(2).length ? process.argv.slice(2) : fs.readFileSync(path.join(ROOT, 'scripts/i18n-langs.txt'), 'utf8').split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('#'));
-const CF = path.join(ROOT, 'content/i18n-backcheck-cache.json'), cache = fs.existsSync(CF) ? JSON.parse(fs.readFileSync(CF, 'utf8')) : {};
+const CF = path.join(ROOT, 'content/i18n-backcheck-cache.json'), cache = existsAny(CF) ? readJson(CF) : {};
 const hash = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
 const clean = s => String(s).replace(/<[^>]+>|\{\w+\}|&\w+;/g, ' ');
 const words = s => clean(s).toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').split(/\s+/).filter(w => w.length > 2).map(w => w.replace(/(ing|ed|es|s)$/, ''));
@@ -32,7 +33,7 @@ for (const lang of LANGS) {
   const scored = items.filter(x => cache[x.h]), low = scored.filter(x => cache[x.h][1] < 0.34).sort((a, b) => cache[a.h][1] - cache[b.h][1]);
   report.langs[lang] = { checked: scored.length, ok: +(100 * (1 - low.length / Math.max(1, scored.length))).toFixed(1), flagged: low.slice(0, 80).map(x => ({ h: x.h, key: x.k, en: x.en, tr: x.tr, back: cache[x.h][0], score: cache[x.h][1] })) };
   console.log(`\r✓ ${lang}: ${scored.length} câu · ${report.langs[lang].ok}% khớp nghĩa · nghi sai ${low.length}`);
-  fs.writeFileSync(CF, JSON.stringify(cache));
+  fs.writeFileSync(CF, JSON.stringify(cache)); pack([CF], 0); // nén gzip, bỏ bản thô (docs/STORAGE.md §2e)
 }
 report.at = Date.now();
 fs.writeFileSync(path.join(ROOT, 'web/i18n/backcheck.json'), JSON.stringify(report));
