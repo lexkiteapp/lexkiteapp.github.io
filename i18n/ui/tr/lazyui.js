@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"Konuşma denemesi (puanlı)",
 "Lượt {i}/{n}":"Tur {i}/{n}",
 "Lượt ôn 14 ngày qua":"İncelemeler, son 14 gün",
+"Lượt ôn {n} ngày qua":"Son {n} günün tekrarları",
 "Lượt đóng băng còn lại:":"Kalan seri dondurma:",
 "Lần {n}: {date}":"Sahte {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"Aralıklı tekrar (FSRS)",
@@ -1203,6 +1204,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Akademik kelime yoğunluğuna, sıralamalara, bağlantılı kelimelere, sözcük çeşitliliğine ve tekrara dayalı otomatik tahmin; yalnızca referans amaçlıdır, sınav yapan kişinin yerine geçmez.",
 "Ủng hộ":"Lehte",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"Tekrar\" = hatırlayamadınız → kart öğrenme adımına (1 dakika) geri döner ve kararlılığı düşer. “Zor” = çaba harcayarak hatırladınız → aralık sadece biraz uzuyor. Dürüstçe cevap verin – FSRS bunu sizin için en iyi programı oluşturmak için kullanır.",
-"Lượt ôn {n} ngày qua":"Son {n} günün tekrarları",
 });
 })(typeof self !== 'undefined' ? self : this);

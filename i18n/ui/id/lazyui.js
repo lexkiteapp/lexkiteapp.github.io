@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"Latihan bicara (dinilai)",
 "Lượt {i}/{n}":"Giliran {i}/{n}",
 "Lượt ôn 14 ngày qua":"Ulasan, 14 hari terakhir",
+"Lượt ôn {n} ngày qua":"Ulasan, {n} hari terakhir",
 "Lượt đóng băng còn lại:":"Sisa pembeku rentetan:",
 "Lần {n}: {date}":"Mengejek {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"Pengulangan berjarak (FSRS)",
@@ -1203,6 +1204,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Perkiraan otomatis berdasarkan kepadatan kata akademis, kolokasi, kata penghubung, variasi leksikal, dan pengulangan – hanya untuk referensi, bukan pengganti penguji.",
 "Ủng hộ":"Mendukung",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Lagi” = Anda tidak dapat mengingatnya → kartu kembali ke langkah pembelajaran (1 menit) dan stabilitasnya menurun. “Sulit” = Anda mengingatnya dengan susah payah → intervalnya hanya bertambah sedikit. Jawab dengan jujur ​​– FSRS menggunakan ini untuk membuat jadwal terbaik untuk Anda.",
-"Lượt ôn {n} ngày qua":"Ulasan, {n} hari terakhir",
 });
 })(typeof self !== 'undefined' ? self : this);

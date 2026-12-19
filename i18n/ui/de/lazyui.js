@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"Sprechversuche (bewertet)",
 "Lượt {i}/{n}":"Runde {i}/{n}",
 "Lượt ôn 14 ngày qua":"Wiederholungen, letzte 14 Tage",
+"Lượt ôn {n} ngày qua":"Wiederholungen, letzte {n} Tage",
 "Lượt đóng băng còn lại:":"Verbleibender Serienschutz:",
 "Lần {n}: {date}":"Probetest {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"Intervallwiederholung (FSRS)",
@@ -1203,6 +1204,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Automatische Schätzung anhand des Anteils akademischer Wörter, der Kollokationen, Bindewörter, Wortschatzvielfalt und Wiederholungen – nur zur Orientierung, kein Ersatz für eine prüfende Person.",
 "Ủng hộ":"Dafür",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"„Nochmal“ = Sie konnten sich nicht daran erinnern → die Karteikarte geht zurück zum Lernschritt (1 Min.) und ihre Stabilität sinkt. „Schwer“ = Sie haben sich nur mit Mühe daran erinnert → das Intervall verlängert sich nur wenig. Antworten Sie ehrlich – FSRS nutzt dies, um Ihren Wiederholungsplan zu optimieren.",
-"Lượt ôn {n} ngày qua":"Wiederholungen, letzte {n} Tage",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"Respostas faladas (pontuadas)",
 "Lượt {i}/{n}":"Turno {i}/{n}",
 "Lượt ôn 14 ngày qua":"Avaliações, últimos 14 dias",
+"Lượt ôn {n} ngày qua":"Revisões, últimos {n} dias",
 "Lượt đóng băng còn lại:":"Congelamentos restantes:",
 "Lần {n}: {date}":"Simulação {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"Repetição espaçada (FSRS)",
@@ -1203,6 +1204,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimativa automática baseada na densidade de palavras acadêmicas, colocações, palavras de ligação, variedade lexical e repetição – apenas para referência, não um substituto para um examinador.",
 "Ủng hộ":"A favor",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“De novo” = você não conseguiu lembrar → o cartão volta para a etapa de aprendizagem (1 min) e sua estabilidade cai. “Difícil” = você lembrou com esforço → o intervalo aumenta apenas um pouco. Responda honestamente – o FSRS usa isso para criar o melhor cronograma para você.",
-"Lượt ôn {n} ngày qua":"Revisões, últimos {n} dias",
 });
 })(typeof self !== 'undefined' ? self : this);
