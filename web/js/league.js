@@ -49,6 +49,20 @@
   };
   window.League = League;
 
+  // Giải đấu rỗng: ít hơn MIN_REAL người thật trong nhóm → không bày bảng/hạng/vùng thăng-xuống (trông như bot, mất uy tín).
+  // Tắt khẩn: vb.flag.lgq = '0' (máy này) hoặc cấu hình từ xa lgq = '0'/false (mọi người) → hiện bảng như cũ. Mặc định BẬT.
+  const MIN_REAL = 5;
+  function sparse(board, local, cfg) {
+    if (local === '0') return false;
+    if (local !== '1') { const v = cfg && cfg.lgq; if (v === '0' || v === false || v === 'false') return false; }
+    return (board || []).length < MIN_REAL;
+  }
+  League.MIN_REAL = MIN_REAL; League.sparse = sparse;
+  League.isSparse = function (board) {
+    let l = null, c = {}; try { l = localStorage.getItem('vb.flag.lgq'); c = JSON.parse(localStorage.getItem('lk.cfg') || '{}').v || {}; } catch (e) { /* bỏ qua */ }
+    return sparse(board, l, c);
+  };
+
   // ---------- Thẻ ở trang chủ (dưới Kế hoạch hôm nay) ----------
   League.renderHomeCard = async function (el) {
     if (!el) return;
@@ -69,6 +83,10 @@
       const res = await window.Sync.league('me');
       if (!res || !res.member) {
         el.innerHTML = card('div', '', '🥉', 'rgba(205,127,50,.15)', '#cd7f32', `<b>${t('Giải đấu tuần')}</b><span class="muted">${t('Chưa tham gia')}</span>`, t('Gia nhập nhóm 30 người tuần này để thi đua thăng hạng'), `<a class="btn sm primary lg-hc-cta" href="#/league">${t('Tham gia ngay')} →</a>`);
+        return;
+      }
+      if (League.isSparse(res.board)) {
+        el.innerHTML = card('a', '#/league', UI.icon('trophy'), 'color-mix(in srgb, var(--gold) 15%, transparent)', 'var(--gold)', `<b>${t('Giải đấu tuần')}</b>`, t('Đang chờ thêm người học: {n}/{m}', { n: (res.board || []).length, m: MIN_REAL }), '<span class="muted" aria-hidden="true">›</span>');
         return;
       }
       const tr = getTier(res.member.tier);
@@ -321,6 +339,20 @@
     const board = data.board || [];
     const me = board.find(x => x.me) || { rank: '–', xp: data.member.xp, nick: data.member.nick };
     const leftTime = timeRemaining(data.week && data.week.end);
+
+    if (League.isSparse(board)) { // chưa đủ người thật: một thẻ chờ + mời bạn, không bảng/hạng/vùng
+      meta.innerHTML = `<span class="pill muted" title="${t('Thời gian còn lại')}">⏳ ${leftTime}</span>
+        <button type="button" class="btn sm ghost" id="leagueChangeNickBtn" title="${t('Đổi biệt danh')}">✏️ ${esc(data.member.nick)}</button>`;
+      const nb = $('#leagueChangeNickBtn'); if (nb) nb.onclick = () => League.promptChangeNick(data.member.nick);
+      body.innerHTML = `<div class="card league-wait-card" style="text-align:center;padding:2rem 1.2rem;max-width:540px;margin:0 auto">
+          <div style="font-size:3rem;margin-bottom:.4rem">${UI.icon('trophy')}</div>
+          <h2 style="margin:0 0 .4rem">${t('Giải đấu sẽ mở khi đủ người học')}</h2>
+          <p class="muted" style="margin:0 0 1rem">${t('Cần {m} người thật trong nhóm để xếp hạng công bằng. Hiện có {n}. XP của bạn vẫn được ghi lại.', { n: board.length, m: MIN_REAL })}</p>
+          <button type="button" class="btn primary" id="leagueInvite">${t('Mời bạn cùng học')}</button>
+        </div>`;
+      const ib = $('#leagueInvite'); if (ib) ib.onclick = async () => { try { if (!window.ShareCard) await App.need('share'); window.ShareCard.open(); } catch (e) { /* bỏ qua */ } };
+      return;
+    }
 
     // Meta ở góc trên trang
     meta.innerHTML = `
