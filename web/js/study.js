@@ -641,17 +641,26 @@
     let seq = qs; // 🎯 Cơ hội thứ 2 (js/ad-offers.js): seq = các câu sai làm lại, điểm cộng dồn trên tổng qs
     const again = () => runQuiz(src, mode, as);
     const notice = FX ? (as === 'speak' ? 'mic' : mode === 'listen' && FX.audioOff() ? 'audio' : '') : '';
+    // 🔧 Sửa lỗi cuối bài (cpack/fixq, nhóm thử A/B + tắt khẩn cfg fixq=0): hết lượt thì làm lại ≤ 5 câu vừa sai trước màn kết quả; không đổi điểm/XP gốc
+    const fixStart = async () => {
+      await App.need('fixq').catch(() => {});
+      const FQ = window.FixQ; if (!FQ) return finish();
+      FQ.track('seen');
+      if (!FQ.on()) return finish();
+      seq = FQ.pick(run.wq); run.fix = { ok: 0, n: seq.length }; run.i = 0; next();
+    };
     const next = () => {
-      if (run.i >= seq.length) return finish();
+      if (run.i >= seq.length) return !run.fix && !run.second && run.wq.length ? fixStart() : finish();
       const q = seq[run.i];
       if (FX && FX.audioOff() && q.type === 'type-listen') q.type = 'type-vi'; // 🔇 đang tạm tắt bài nghe
-      view.innerHTML = `<div class="study-wrap">${head(run.second ? '🎯 ' + t('Cơ hội thứ 2') + ' · ' + title : title, run.i, seq.length, `✅ ${run.score}`)}<div id="qbox"></div></div>`;
+      view.innerHTML = `<div class="study-wrap">${head(run.fix ? '🔧 ' + FixQ.head() + ' · ' + title : run.second ? '🎯 ' + t('Cơ hội thứ 2') + ' · ' + title : title, run.i, seq.length, `✅ ${run.fix ? run.fix.ok : run.score}`)}<div id="qbox"></div></div>`;
       guardExit(() => run.i > 0);
       // 💪 8 câu đúng liền → mời chế độ khó (1 lần/lượt; câu còn lại: gõ thay vì chọn, ít gợi ý, +6 XP)
-      if (FX && !run.second && FX.wantsHard(run.c, qs.length - run.i, mode)) { document.onkeydown = null; return FX.offerHard($('#qbox'), run.c, yes => { if (yes) FX.harden(qs.slice(run.i)); next(); }); }
+      if (FX && !run.second && !run.fix && FX.wantsHard(run.c, qs.length - run.i, mode)) { document.onkeydown = null; return FX.offerHard($('#qbox'), run.c, yes => { if (yes) FX.harden(qs.slice(run.i)); next(); }); }
       if (notice && run.i === 0) $('.study-top').before(FX.note(notice, again));
       { const nq = seq[run.i + 1]; if (nq) setTimeout(() => preDis(nq), 0); }
       renderQuestion($('#qbox'), q, (ok, el) => {
+        if (run.fix) { if (ok) run.fix.ok++; run.i++; return next(); } // vòng sửa lỗi: không tính điểm/XP/chuỗi
         const xp = Game.xpFor('answer', { mode: 'type', hard: q.hard });
         if (ok) { run.score++; run.xp += xp; App.reward({ xp }, el); } else { run.wrong.push(q.w); run.wq.push(q); }
         if (src === 'due' && !run.second) gradeDue(q.w, ok, run);
@@ -662,6 +671,7 @@
     };
     const finish = () => {
       document.onkeydown = null; hab('mini_done');
+      if (run.fix && !run.fix.fin) { run.fix.fin = 1; const FQ = window.FixQ; if (FQ) { FQ.track('done'); if (run.fix.ok) FQ.track('ok'); if (run.fix.ok === run.fix.n) FQ.track('all'); } }
       const pct = Math.round(run.score / qs.length * 100);
       const perfect = pct === 100;
       if (!run.second) { run.base = Game.xpFor('set', { right: run.score, total: qs.length, paid: 1 }); App.reward({ quizzes: 1, perfect: perfect ? 1 : 0, xp: run.base }); } // cơ hội 2: không tính thêm lượt quiz/thưởng gốc
@@ -674,6 +684,7 @@
         <h2 style="margin-top:1rem">${t('{score}/{total} câu đúng', { score: run.score, total: qs.length })}</h2>
         ${band ? `<p>${t('Mức từ vựng ước tính: <b>Band {band}</b>', { band })} <span class="muted small">${t('(tham khảo)')}</span></p>` : ''}
         ${FX ? FX.summary(run.c, run.xp + run.base, pct) : `<p class="muted">+${run.xp + run.base} XP</p>`}
+        ${run.fix ? `<p class="muted">🔧 ${FixQ.sum(run.fix.ok, run.fix.n)}</p>` : ''}
         ${run.wrong.length ? `<p>${t('Cần ôn lại:')}</p><div class="row center">${run.wrong.map(w => `<a class="chip" href="#/dict/${encodeURIComponent(w.word)}">${esc(w.word)}</a>`).join('')}</div>
           ${run.wrong.some(w => !App.inDeck(w.word)) ? `<p><button class="btn sm" id="addWrong">+ ${t('Đưa các từ sai vào flashcard')}</button></p>` : ''}` : `<p>${t('Không sai câu nào – xuất sắc!')} 🎉</p>`}
         ${unit ? `<div class="feedback ${pct >= 80 ? 'ok' : 'no'}" style="position:static;margin:1rem 0">${pct >= 80 ? '🏁 ' + t('<b>Hoàn thành bài!</b> Các từ đã được thêm vào flashcard để ôn đúng thời điểm vàng.') : '🔁 ' + t('Cần đạt <b>80%</b> để hoàn thành bài – ôn lại các từ sai rồi thử lại nhé.')}</div>` : ''}

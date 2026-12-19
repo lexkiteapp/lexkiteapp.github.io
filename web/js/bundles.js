@@ -97,6 +97,7 @@
     remind: ['js/i18n/en/remind.js', 'js/remind.js'],
     d4: ['js/i18n/en/d4.js', 'cpack/d4/d4.js'], // 🎮 Ôn 3 phút bằng trò chơi: nhóm thử D4 (App.d4Arm/d4On), lối vào Hôm nay, chấm FSRS cho Ghép thẻ + Phản xạ
     d5: ['js/i18n/en/d5.js', 'cpack/d5/d5.js'], // 🔁 lỗi sai quay lại đúng lúc: loại lỗi + "Vì sao" + đóng sau 2 lần cách ≥ 1 ngày (nhóm thử D5; nạp từ mistake-variant.js)
+    fixq: ['js/i18n/en/fixq.js', 'cpack/fixq/fixq.js'], // 🔧 Sửa lỗi cuối bài: làm lại ≤ 5 câu vừa sai trước màn kết quả (nhóm thử A/B + tắt khẩn cfg fixq=0; nạp từ study.js runQuiz)
     d2: ['cpack/d2/tomorrow.js'], // 🌙 kết bài có lý do quay lại: "Ngày mai" + xin quyền nhắc (nhóm thử D2; nạp từ remind.js)
     mail: ['cpack/mail-app/mail.js'], // email nhắc học (remind.js mailSync)
     getapp: ['js/i18n/en/getapp.js', 'js/getapp-bar.js'], // 📲 băng rôn mỏng Tải app/Thêm vào Chrome đầu trang, nạp lúc rảnh từ idle-page.js (docs/specs/getapp-bar.md)
