@@ -1,10 +1,10 @@
 {
- "total": 94.1,
+ "total": 94.3,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 87.5,
-   "coverage": 87.5,
+   "score": 87.6,
+   "coverage": 87.6,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -31,7 +31,7 @@
     },
     {
      "k": "đồng nghĩa",
-     "have": 8464,
+     "have": 8623,
      "std": 13000,
      "w": 8,
      "future": false
@@ -205,7 +205,7 @@
     },
     {
      "k": "Đọc: bài",
-     "have": 908,
+     "have": 1061,
      "std": 600,
      "w": 15,
      "future": false
@@ -240,7 +240,7 @@
     },
     {
      "k": "Đọc ngắn C1",
-     "have": 84,
+     "have": 220,
      "std": 80,
      "w": 3,
      "future": false
@@ -396,21 +396,21 @@
     },
     {
      "k": "Cambridge B1",
-     "have": 6,
+     "have": 7,
      "std": 6,
      "w": 8,
      "future": true
     },
     {
      "k": "Cambridge B2",
-     "have": 6,
+     "have": 8,
      "std": 6,
      "w": 8,
      "future": true
     },
     {
      "k": "Cambridge C1",
-     "have": 6,
+     "have": 8,
      "std": 6,
      "w": 8,
      "future": true
@@ -426,8 +426,8 @@
   },
   "quality": {
    "name": "Chất lượng đề",
-   "score": 97,
-   "coverage": 97,
+   "score": 97.1,
+   "coverage": 97.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -447,14 +447,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 98.1,
+     "have": 98.4,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 95.2,
+     "have": 95.3,
      "std": 100,
      "w": 15,
      "future": false
@@ -470,8 +470,8 @@
   },
   "lkf": {
    "name": "Khung Can-do",
-   "score": 84.5,
-   "coverage": 84.5,
+   "score": 85.2,
+   "coverage": 85.2,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -491,14 +491,14 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12750,
-     "std": 12750,
+     "have": 12767,
+     "std": 12767,
      "w": 35,
      "future": false
     },
     {
      "k": "mục tiêu đã có nội dung luyện",
-     "have": 244,
+     "have": 259,
      "std": 600,
      "w": 25,
      "future": false
@@ -507,8 +507,8 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 94.9,
-   "coverage": 94.9,
+   "score": 95,
+   "coverage": 95,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -528,14 +528,14 @@
     },
     {
      "k": "Bộ từ",
-     "have": 85.1,
+     "have": 85.5,
      "std": 100,
      "w": 25,
      "future": false
     },
     {
      "k": "Kỹ năng",
-     "have": 96.6,
+     "have": 96.5,
      "std": 100,
      "w": 25,
      "future": false
@@ -544,8 +544,8 @@
   },
   "i18n": {
    "name": "i18n",
-   "score": 83.2,
-   "coverage": 83.2,
+   "score": 83.5,
+   "coverage": 83.5,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -565,7 +565,7 @@
     },
     {
      "k": "gói nghĩa từ theo ngôn ngữ",
-     "have": 6.8,
+     "have": 6.9,
      "std": 13,
      "w": 20,
      "future": false
@@ -718,7 +718,7 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 1812,
+     "have": 2288,
      "std": 495,
      "w": 15,
      "future": true
@@ -732,7 +732,7 @@
     },
     {
      "k": "cuộc gọi AI A1→B2+",
-     "have": 24,
+     "have": 44,
      "std": 24,
      "w": 10,
      "future": true
@@ -776,7 +776,7 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 1800,
+     "have": 2240,
      "std": 495,
      "w": 15,
      "future": true
@@ -790,7 +790,7 @@
     },
     {
      "k": "cuộc gọi AI A1→B2+",
-     "have": 25,
+     "have": 45,
      "std": 24,
      "w": 10,
      "future": true
@@ -813,14 +813,14 @@
   },
   "target:de": {
    "name": "Đích de",
-   "score": 40.1,
-   "coverage": 40.1,
+   "score": 45.4,
+   "coverage": 45.4,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 30,
+     "have": 495,
      "std": 3000,
      "w": 30,
      "future": true
@@ -871,14 +871,14 @@
   },
   "target:zh": {
    "name": "Đích zh",
-   "score": 40.1,
-   "coverage": 40.1,
+   "score": 57.5,
+   "coverage": 57.5,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 30,
+     "have": 261,
      "std": 3000,
      "w": 30,
      "future": true
@@ -906,7 +906,7 @@
     },
     {
      "k": "cuộc gọi AI A1→B2+",
-     "have": 0,
+     "have": 12,
      "std": 24,
      "w": 10,
      "future": true
@@ -920,7 +920,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 0,
+     "have": 40,
      "std": 40,
      "w": 8,
      "future": true
@@ -929,14 +929,14 @@
   },
   "target:fi": {
    "name": "Đích fi",
-   "score": 40.1,
-   "coverage": 40.1,
+   "score": 57.9,
+   "coverage": 57.9,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 30,
+     "have": 296,
      "std": 3000,
      "w": 30,
      "future": true
@@ -964,7 +964,7 @@
     },
     {
      "k": "cuộc gọi AI A1→B2+",
-     "have": 0,
+     "have": 12,
      "std": 24,
      "w": 10,
      "future": true
@@ -978,7 +978,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 0,
+     "have": 40,
      "std": 40,
      "w": 8,
      "future": true
@@ -1045,8 +1045,8 @@
   },
   "parity:es": {
    "name": "Ngang EN es",
-   "score": 87.2,
-   "coverage": 87.2,
+   "score": 87.5,
+   "coverage": 87.5,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1080,7 +1080,7 @@
     },
     {
      "k": "câu ví dụ dịch 15 ngôn ngữ",
-     "have": 222,
+     "have": 372,
      "std": 5000,
      "w": 10,
      "future": true
@@ -1124,8 +1124,8 @@
   },
   "parity:fr": {
    "name": "Ngang EN fr",
-   "score": 83.4,
-   "coverage": 83.4,
+   "score": 83.7,
+   "coverage": 83.7,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1159,7 +1159,7 @@
     },
     {
      "k": "câu ví dụ dịch 15 ngôn ngữ",
-     "have": 419,
+     "have": 569,
      "std": 5000,
      "w": 10,
      "future": true
@@ -1203,8 +1203,8 @@
   },
   "parity:ja": {
    "name": "Ngang EN ja",
-   "score": 62.3,
-   "coverage": 62.3,
+   "score": 70.4,
+   "coverage": 70.4,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1224,7 +1224,7 @@
     },
     {
      "k": "bài tập ngữ pháp (10/điểm)",
-     "have": 1812,
+     "have": 2288,
      "std": 2300,
      "w": 15,
      "future": false
@@ -1252,7 +1252,7 @@
     },
     {
      "k": "cuộc gọi AI",
-     "have": 24,
+     "have": 44,
      "std": 48,
      "w": 10,
      "future": false
@@ -1282,8 +1282,8 @@
   },
   "parity:ko": {
    "name": "Ngang EN ko",
-   "score": 60,
-   "coverage": 60,
+   "score": 67.8,
+   "coverage": 67.8,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1303,7 +1303,7 @@
     },
     {
      "k": "bài tập ngữ pháp (10/điểm)",
-     "have": 1800,
+     "have": 2240,
      "std": 2300,
      "w": 15,
      "future": false
@@ -1331,7 +1331,7 @@
     },
     {
      "k": "cuộc gọi AI",
-     "have": 25,
+     "have": 45,
      "std": 48,
      "w": 10,
      "future": false
@@ -1361,8 +1361,8 @@
   },
   "parity:pt": {
    "name": "Ngang EN pt",
-   "score": 82.3,
-   "coverage": 82.3,
+   "score": 82.6,
+   "coverage": 82.6,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1396,7 +1396,7 @@
     },
     {
      "k": "câu ví dụ dịch 15 ngôn ngữ",
-     "have": 0,
+     "have": 150,
      "std": 5000,
      "w": 10,
      "future": true
@@ -1448,7 +1448,7 @@
   },
   "parity": {
    "name": "Đích ngang tiếng Anh",
-   "score": 75,
+   "score": 78.4,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
