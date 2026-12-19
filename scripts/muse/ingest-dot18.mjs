@@ -16,7 +16,7 @@ export const CDN = 'https://lexkiteapp.github.io/lexkite-media-4/';
 export const SOUNDS = { p: [21, 'p'], v: [28, 'v'], 'ŋ': [40, 'ng'], 'tʃ': [36, 'ch'], 'ɪ': [2, 'ih'], e: [3, 'e'], 'æ': [4, 'ae'], 'ɒ': [6, 'o'], 'ʌ': [10, 'uh'], 'əʊ': [17, 'ow'], 'θ': [29, 'th'], 'ð': [30, 'dh'], w: [43, 'w'], r: [42, 'r'], z: [32, 'z'], 'dʒ': [37, 'j'], 'eɪ': [13, 'ay'], 'ɜː': [11, 'er'], 'ʃ': [33, 'sh'], h: [35, 'h'], 'ʊ': [8, 'u'], 'ʒ': [34, 'zh'], 'ə': [12, 'schwa'], l: [41, 'l'], f: [27, 'f'], s: [31, 's'] };
 export const DET_IDS = ['wp1', 'wp2', 'wp3', 'wp4', 'wp5', 'wp6', 'wp7', 'wp8'];
 const SCRIPT = { ja: /[぀-ヿ一-鿿]/, ko: /[가-힯]/, zh: /[一-鿿]/, ar: /[؀-ۿ]/, hi: /[ऀ-ॿ]/, ru: /[Ѐ-ӿ]/, th: /[฀-๿]/ };
-export const MOUTH_MIN = 20, MOUTH_MAX = 150;
+const MOUTH_MIN = 20, MOUTH_MAX = 150;
 
 /** Kích thước ảnh PNG / JPEG / WebP từ đầu tệp → [w, h] | null */
 export function imgSize(b) {
