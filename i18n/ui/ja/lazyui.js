@@ -833,6 +833,7 @@
 "Trợ lý viết":"ライティングアシスタント",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"素晴らしい！それが Lexkite が言葉を定着させる方法です。",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"素晴らしい！このレッスンの構成を正しく使用しました。",
+"Tuần này bạn nhớ chắc {n} từ":"今週は {n} 語をしっかり覚えています",
 "Tuần này của bạn":"あなたの今週",
 "Tuần này {pct}%":"今週 {pct}%",
 "TÔ SÁNG:":"ハイライト：",
@@ -1203,6 +1204,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"学術的な単語の密度、連語、接続単語、語彙の多様性、反復に基づいた自動推定 - 参考のみであり、試験官の代わりとなるものではありません。",
 "Ủng hộ":"賛成",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"「もう一度」 = 思い出せなかった → カードは学習ステップ (1 分) に戻り、安定性が低下します。 「難しい」＝頑張って思い出した→間隔が少しだけ伸びる。正直に答えてください – FSRS はこれを使用して、お客様に最適なスケジュールを作成します。",
-"Tuần này bạn nhớ chắc {n} từ":"今週は {n} 語をしっかり覚えています",
 });
 })(typeof self !== 'undefined' ? self : this);
