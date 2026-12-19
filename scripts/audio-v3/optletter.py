@@ -8,5 +8,8 @@ def prefix_letter(ref_raw):
 def align(ref_raw, r, h):
     """r, h = token đã chuẩn hoá của ref/hyp. Trả h với từ đầu thay bằng chữ cái nếu ref mở bằng tiền tố phương án và máy nghe tên chữ cái thành từ đồng âm."""
     L = prefix_letter(ref_raw)
-    if L and r and r[0] == L and h and h[0] in ALIAS[L] and h[0] != L: return [L] + list(h[1:])
+    if not L or not h: return h
+    if r and r[0] == L and h[0] in ALIAS[L] and h[0] != L: return [L] + list(h[1:])
+    # "(A) …": bộ chuẩn hoá Whisper XOÁ chữ trong ngoặc nên ref mất chữ cái còn bản nghe có "A."/"See," → bỏ từ đầu bản nghe (chỉ khi là tên chữ cái đúng)
+    if str(ref_raw).lstrip().startswith('(') and (not r or r[0] != L) and h[0] in ALIAS[L]: return list(h[1:])
     return h
