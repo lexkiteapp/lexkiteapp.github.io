@@ -53,3 +53,5 @@
     "terser": "^5.36.0"
   }
 }
+    "lexicon:kho-tu-pack": "node scripts/lexicon/kho-tu/pack.mjs",
+    "lexicon:kho-tu-apply": "node scripts/lexicon/kho-tu/apply.mjs",

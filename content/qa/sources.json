@@ -1,6 +1,7 @@
 {
  "_doc": "Sổ đăng ký MỌI nguồn nội dung học – cổng QA (docs/CONTENT-QA.md, scripts/content-qa/gate.mjs). Thư mục nội dung mới chưa có ở đây → CI đỏ. checks: schema · lexicon · pair (✗/✓) · cefr · judges (2 giám khảo) · translation · spot (≥5%/lô) · reports (tự ẩn). gen=true: có nội dung sinh tự động → bắt buộc judges + translation + spot.",
  "sources": [
+  {"id": "muse-kho-tu", "paths": ["content/muse-text/kho-tu", "content/lexicon/kho-tu"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/muse-kho-tu-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "muse-hoi-thoai", "paths": ["content/muse-text/hoi-thoai"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/muse-hoi-thoai-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "irregular-verbs", "paths": ["content/verbs", "web/js/irv"], "owner": "claude", "gen": false, "checks": ["schema", "cefr"], "delegate": ["test/verbs.mjs"], "doc": "docs/LEXICON.md"},
   {"id": "muse-toeic-reading", "paths": ["content/muse-text/toeic-reading"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/muse-toeic-reading-data.mjs"], "doc": "docs/CONTENT-QA.md"},
