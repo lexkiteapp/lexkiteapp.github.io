@@ -1,0 +1,28 @@
+/* UI pt – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["pt"] = Object.assign(D["pt"] || {}, {
+"Cao nhất: {s}/160":"Melhor: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"Selecione todas as palavras que são palavras reais do inglês. As falsas parecem inglesas, mas não significam nada.",
+"Các loại câu còn lại sẽ được thêm dần.":"Mais tipos de questões serão adicionados aos poucos.",
+"DET – nghe và gõ lại câu":"DET – ouça e digite a frase",
+"DET – từ này có thật không: {w}":"DET – é uma palavra real?: {w}",
+"Gõ câu bạn nghe được…":"Digite a frase que ouviu…",
+"Hết lượt nghe":"Sem reproduções restantes",
+"Luyện Duolingo English Test":"Treino do Duolingo English Test",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"Ouça a frase e digite exatamente o que ouvir.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"Ouça e digite a frase: 5 frases, dificuldade automática.",
+"Nghe lại ({n})":"Ouvir de novo ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"Distinga palavras reais do inglês das falsas: 3 rodadas, dificuldade automática.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"Este recurso está em testes e ainda não está aberto a todos.",
+"Tốt – vòng sau khó hơn":"Bom: a próxima rodada é mais difícil",
+"Từ giả (không có trong tiếng Anh)":"Palavra falsa (não existe em inglês)",
+"Từ thật":"Palavra real",
+"Vòng sau sẽ dễ hơn một chút":"A próxima rodada será um pouco mais fácil",
+"Vòng {i}/{n}":"Rodada {i}/{n}",
+"Về trang Luyện DET":"Voltar ao treino de DET",
+"Về trang Luyện thi":"Voltar ao treino para provas",
+"{r}/{n} câu đúng":"{r}/{n} frases corretas",
+"{r}/{n} từ phân loại đúng":"{r}/{n} palavras classificadas corretamente",
+"Điểm ước tính: {s}/160":"Pontuação estimada: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"Questões próprias que se adaptam ao seu nível: apenas referência, não é uma pontuação oficial do Duolingo.",
+});
+})(typeof self !== 'undefined' ? self : this);

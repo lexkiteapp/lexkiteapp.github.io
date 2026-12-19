@@ -1,0 +1,28 @@
+/* UI ja – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
+"Cao nhất: {s}/160":"最高：{s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"実際にある英単語をすべて選んでください。偽の単語は英語らしく見えますが、意味がありません。",
+"Các loại câu còn lại sẽ được thêm dần.":"ほかの問題タイプも順次追加します。",
+"DET – nghe và gõ lại câu":"DET – 文を聞いて入力",
+"DET – từ này có thật không: {w}":"DET – 実在する単語か：{w}",
+"Gõ câu bạn nghe được…":"聞こえた文を入力…",
+"Hết lượt nghe":"再生回数を使い切りました",
+"Luyện Duolingo English Test":"Duolingo English Test の練習",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"文を聞いて、聞こえたとおりに入力してください。",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"文を聞いて入力します。5文、難易度は自動調整。",
+"Nghe lại ({n})":"もう一度聞く（{n}）",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"本物の英単語と偽の単語を見分けます。3ラウンド、難易度は自動調整。",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"この機能はテスト中で、まだ全員には公開されていません。",
+"Tốt – vòng sau khó hơn":"いいですね。次のラウンドは難しくなります",
+"Từ giả (không có trong tiếng Anh)":"偽の単語（英語にはありません）",
+"Từ thật":"実在する単語",
+"Vòng sau sẽ dễ hơn một chút":"次のラウンドは少し易しくなります",
+"Vòng {i}/{n}":"第{i}/{n}ラウンド",
+"Về trang Luyện DET":"DET練習に戻る",
+"Về trang Luyện thi":"試験対策に戻る",
+"{r}/{n} câu đúng":"{r}/{n}文正解",
+"{r}/{n} từ phân loại đúng":"{r}/{n}語を正しく分類しました",
+"Điểm ước tính: {s}/160":"推定スコア：{s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"自作の問題で、レベルに合わせて難易度が変わります。参考用であり、Duolingo の公式スコアではありません。",
+});
+})(typeof self !== 'undefined' ? self : this);

@@ -276,6 +276,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
     criteria: 'criteria',
     day: ['words', 'pathx', 'dayv2'],
     deck: ['words', 'deckp'],
+    det: 'det',
     diary: 'diary', // 🎙️ Nhật ký giọng nói ngày 1 vs ngày 30 (docs/specs/voice-diary.md)
     dict: ['vcore', 'uidx', 'dictp'],
     dictation: ['listening', 'toeic'],

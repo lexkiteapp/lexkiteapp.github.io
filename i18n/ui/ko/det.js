@@ -1,0 +1,28 @@
+/* UI ko – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
+"Cao nhất: {s}/160":"최고: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"실제로 있는 영어 단어를 모두 고르세요. 가짜 단어는 영어처럼 보이지만 뜻이 없어요.",
+"Các loại câu còn lại sẽ được thêm dần.":"나머지 문제 유형도 차례로 추가될 예정이에요.",
+"DET – nghe và gõ lại câu":"DET – 문장 듣고 입력하기",
+"DET – từ này có thật không: {w}":"DET – 실제 있는 단어일까요: {w}",
+"Gõ câu bạn nghe được…":"들은 문장을 입력하세요…",
+"Hết lượt nghe":"들을 수 있는 횟수가 끝났어요",
+"Luyện Duolingo English Test":"Duolingo English Test 연습",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"문장을 듣고 들은 그대로 입력하세요.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"문장을 듣고 입력하기 – 5문장, 난이도 자동 조절.",
+"Nghe lại ({n})":"다시 듣기 ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"진짜 영어 단어와 가짜 단어 구별하기 – 3라운드, 난이도 자동 조절.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"이 기능은 테스트 중이라 아직 모두에게 열려 있지 않아요.",
+"Tốt – vòng sau khó hơn":"좋아요 – 다음 라운드는 더 어려워요",
+"Từ giả (không có trong tiếng Anh)":"가짜 단어 (영어에 없음)",
+"Từ thật":"실제 단어",
+"Vòng sau sẽ dễ hơn một chút":"다음 라운드는 조금 더 쉬워요",
+"Vòng {i}/{n}":"{i}/{n}라운드",
+"Về trang Luyện DET":"DET 연습으로 돌아가기",
+"Về trang Luyện thi":"시험 연습으로 돌아가기",
+"{r}/{n} câu đúng":"{r}/{n}문장 정답",
+"{r}/{n} từ phân loại đúng":"{r}/{n}개 단어를 정확히 분류했어요",
+"Điểm ước tính: {s}/160":"예상 점수: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"직접 만든 문제로, 수준에 맞게 조정돼요. 참고용이며 Duolingo 공식 점수가 아니에요.",
+});
+})(typeof self !== 'undefined' ? self : this);

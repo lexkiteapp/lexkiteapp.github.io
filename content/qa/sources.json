@@ -226,6 +226,22 @@
    ]
   },
   {
+   "id": "det",
+   "paths": [
+    "web/js/det.js",
+    "web/cpack/det"
+   ],
+   "owner": "claude",
+   "gen": false,
+   "checks": [
+    "schema"
+   ],
+   "delegate": [
+    "test/det.mjs"
+   ],
+   "doc": "docs/specs/det-practice.md"
+  },
+  {
    "id": "toefl",
    "paths": [
     "web/js/toefl",
