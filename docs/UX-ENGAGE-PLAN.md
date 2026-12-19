@@ -1,5 +1,7 @@
 # UX-ENGAGE-PLAN – bớt "nhàm" (18/12/2026)
 
+> TL;DR: Audit nhanh vì sao bài học thấy "nhàm" và danh sách PR nhỏ đã/sẽ làm (chỉ chữ, không đổi bố cục/ngưỡng). Đọc khi: chọn việc UX giữ chân, nhịp bài học.
+
 Audit nhanh trên main 17/12 (lesson/ui.js, game.js, feel.js, streak-ui.js, retention.js, rare-actions.js, plan/path-day, remind.js) đối chiếu `docs/LEARN-UX-GAP.md`. Kết luận: phần lớn đã có (haptic, âm tăng cao độ theo combo, chuỗi + đóng băng + cứu chuỗi, mục tiêu ngày, liên đoàn, thẻ chia sẻ, mời bạn, bài 3 phút, thích ứng kỹ năng). "Nhàm" còn lại là **chi tiết cảm giác** và **thiếu số đo**.
 
 ## Đã làm (PR nhỏ, chỉ chữ, không đổi bố cục/ngưỡng)
