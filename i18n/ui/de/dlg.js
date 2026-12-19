@@ -1,0 +1,25 @@
+/* UI de – dlg (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
+"Bạn hiểu đúng {n}/{m} lượt":"Sie haben {n}/{m} Runden richtig verstanden",
+"Bạn nói":"Sie haben gesagt",
+"Bỏ qua phần nói":"Sprechen überspringen",
+"Chưa nghe rõ – thử lại gần mic hơn.":"Nicht gut verstanden – versuchen Sie es näher am Mikrofon.",
+"Chưa sao – nghe chậm rồi nói lại nhé.":"Kein Problem – hören Sie langsam zu und sprechen Sie noch einmal.",
+"Chưa đúng – câu hợp lý hơn được tô xanh.":"Noch nicht ganz – die passendere Antwort ist grün markiert.",
+"Chọn câu đáp":"Antwort wählen",
+"Chọn tình huống khác":"Andere Situation wählen",
+"Gần rồi! Nghe lại mẫu rồi thử thêm lần nữa.":"Fast! Hören Sie das Vorbild noch einmal und versuchen Sie es erneut.",
+"Hiện chữ":"Text anzeigen",
+"Không dùng được mic – chuyển sang nghe và đọc theo.":"Das Mikrofon ist nicht verfügbar – Umschalten auf „Zuhören und Mitlesen“.",
+"Không tải được hội thoại. Thử lại sau.":"Das Gespräch konnte nicht geladen werden. Versuchen Sie es später erneut.",
+"Lượt {n}/{m}":"Zug {n}/{m}",
+"Nghe rồi chọn câu đáp hợp lý nhất.":"Hören Sie zu und wählen Sie die passendste Antwort.",
+"Nói câu đúng":"Richtige Antwort sprechen",
+"Nói theo ngay bây giờ…":"Sprechen Sie jetzt mit…",
+"Rất tốt – nghe tự nhiên!":"Sehr gut – das klang natürlich!",
+"Xong hội thoại!":"Gespräch geschafft!",
+"Đã nói {n} câu":"{n} Antworten gesprochen",
+"Đúng rồi!":"Richtig!",
+"Ẩn chữ":"Text ausblenden",
+});
+})(typeof self !== 'undefined' ? self : this);
