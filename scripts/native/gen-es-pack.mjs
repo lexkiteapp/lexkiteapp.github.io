@@ -5,7 +5,7 @@
  * Chạy: node scripts/native/gen-es-pack.mjs [--out <thư mục>]  (ghi gói đầy đủ + starter) · --check (so byte starter; scripts/test/native-es-pack.mjs gọi, kiểm toàn bộ gói trong bộ nhớ). docs/specs/target-language.md, docs/NATIVE-PARITY.md (C16). */
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-export const DIR = 'web/cpack/es', STARTER = 'native/shared/gen/content-pack/es-starter.json', BASE_URL = 'https://lexkite.com/data/es/';
+export const DIR = 'web/cpack/es', STARTER = 'native/shared/gen/content-pack/es-starter.json', BASE_URL = 'https://lexkiteapp.github.io/lexkite-media-4/es/v1/';
 export const LANGS = ['ar', 'de', 'en', 'es', 'fr', 'hi', 'id', 'ja', 'ko', 'pt', 'ru', 'th', 'tr', 'vi', 'zh'];
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const run = files => { const g = { console }; g.self = g; vm.createContext(g); for (const f of files) vm.runInContext(fs.readFileSync(path.join(ROOT, DIR, f), 'utf8'), g, { filename: `${DIR}/${f}` }); return g; };
