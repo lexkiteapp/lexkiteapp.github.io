@@ -12,17 +12,18 @@ import path from 'path';
 import { execFileSync } from 'child_process';
 import { arg, loadJson, loadLedger, summary, alert, downloadCopy } from './lib.mjs';
 import { restoreChain } from './code-mirror.mjs';
+import { dispatchOnce } from '../ci/dispatch-once.mjs';
 
 const DAY = 864e5;
 /** Hạn tuổi mỗi sổ (ngày) = chu kỳ chạy + 1 ngày dư. Sổ chưa có file: chỉ báo sau `grace` (workflow mới chưa kịp chạy lần đầu). */
 export const STALE = [
-  { file: 'infra/backups/code-bundle.json', kind: 'backup_code', label: 'Mã nguồn – bundle đầy đủ (code-bundle, hằng tuần)', maxDays: 8, at: m => m.items && m.items[0] && m.items[0].at },
-  { file: 'infra/backups/code-mirror.json', kind: 'backup_code', label: 'Mã nguồn – bundle tăng dần (code-mirror, hằng ngày)', maxDays: 2, at: m => m.items && m.items[0] && m.items[0].at, grace: '2026-12-10' },
-  { file: 'infra/backups/d1-main.json', kind: 'backup_d1', label: 'D1 ngoài Cloudflare (d1-backup, hằng ngày)', maxDays: 2, at: m => m.items && m.items[0] && m.items[0].at },
-  { file: 'infra/backups/releases.json', kind: 'backup_rel', label: 'Bản phát hành đã ký (release-archive, hằng tuần)', maxDays: 8, at: m => m.updated },
-  { file: 'infra/backups/code-mirror.json', kind: 'backup_code', label: 'Gương GitLab private (mỗi lần main đổi)', maxDays: 1, at: m => m.gitlab && m.gitlab.at, grace: '2026-12-17' },
-  { file: 'infra/backups/offsite.json', kind: 'backup_rel', label: 'Bản sao thứ ba Hugging Face private (offsite-sync, hằng ngày)', maxDays: 2, at: m => m.updated, grace: '2026-12-17' },
-  { file: 'infra/backups/media.json', kind: 'backup_rel', label: 'Kho media + GitHub Releases (media-archive, hằng tuần)', maxDays: 8, at: m => m.updated, grace: '2026-12-17' },
+  { file: 'infra/backups/code-bundle.json', run: 'code-bundle.yml', kind: 'backup_code', label: 'Mã nguồn – bundle đầy đủ (code-bundle, hằng tuần)', maxDays: 8, at: m => m.items && m.items[0] && m.items[0].at },
+  { file: 'infra/backups/code-mirror.json', run: 'code-mirror.yml', kind: 'backup_code', label: 'Mã nguồn – bundle tăng dần (code-mirror, hằng ngày)', maxDays: 2, at: m => m.items && m.items[0] && m.items[0].at, grace: '2026-12-10' },
+  { file: 'infra/backups/d1-main.json', run: 'd1-backup.yml', kind: 'backup_d1', label: 'D1 ngoài Cloudflare (d1-backup, hằng ngày)', maxDays: 2, at: m => m.items && m.items[0] && m.items[0].at },
+  { file: 'infra/backups/releases.json', run: 'release-archive.yml', kind: 'backup_rel', label: 'Bản phát hành đã ký (release-archive, hằng tuần)', maxDays: 8, at: m => m.updated },
+  { file: 'infra/backups/code-mirror.json', run: 'code-mirror.yml', kind: 'backup_code', label: 'Gương GitLab private (mỗi lần main đổi)', maxDays: 1, at: m => m.gitlab && m.gitlab.at, grace: '2026-12-17' },
+  { file: 'infra/backups/offsite.json', run: 'offsite-sync.yml', kind: 'backup_rel', label: 'Bản sao thứ ba Hugging Face private (offsite-sync, hằng ngày)', maxDays: 2, at: m => m.updated, grace: '2026-12-17' },
+  { file: 'infra/backups/media.json', run: 'media-archive.yml', kind: 'backup_rel', label: 'Kho media + GitHub Releases (media-archive, hằng tuần)', maxDays: 8, at: m => m.updated, grace: '2026-12-17' },
 ];
 /** Kiểm tuổi (thuần): load(file) → đối tượng | null. → [{ file, kind, label, ok, days, why }]. */
 export function staleness(load, now = Date.now(), rules = STALE) {
@@ -33,6 +34,15 @@ export function staleness(load, now = Date.now(), rules = STALE) {
   });
 }
 
+/** Tự chữa (19/12, ROADMAP-17-12 #25): cron GitHub hay bỏ lượt tuần (code-bundle 08/12 → 16/12: backup-health đỏ 4 lần liền, ngày thứ 9,6 mới có người chạy tay; cron-watch chỉ đá khi quá 3× chu kỳ = 21 ngày).
+ *  Mỗi sổ QUÁ HẠN → dispatch đúng workflow sinh ra nó (không trùng khi đang chạy). Báo động KHÔNG bị tắt: bước vẫn đỏ + cờ Quản trị như cũ. Thuần: results = staleness(); → danh sách workflow (không trùng). */
+export const healPlan = results => [...new Set(results.filter(r => !r.ok && r.run).map(r => r.run))];
+/** api = { runs(file) → runs[] đang chờ/chạy, dispatch(file, ref) } → [{ file, sent, why }]. Lỗi từng workflow không chặn các workflow khác. */
+export async function heal(files, api, ref = 'main') {
+  const out = [];
+  for (const file of files) { try { const r = await dispatchOnce(api, file, ref); out.push({ file, sent: r.sent, why: r.why || 'đã dispatch' }); } catch (e) { out.push({ file, sent: false, why: 'lỗi: ' + String(e.message).slice(0, 120) }); } }
+  return out;
+}
 const git = (args, o = {}) => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 28, ...o }).trim();
 async function fetchItem(it, dir) {
   const dest = path.join(dir, it.name);
@@ -88,6 +98,13 @@ async function main() {
     for (const r of staleness(f => loadLedger(f, null))) {
       lines.push(`| ${r.ok ? '✓' : '✗'} | ${r.label} | ${r.days == null ? '–' : r.days.toFixed(1) + ' ngày'} | ${r.maxDays} | ${r.why || ''} |`);
       if (!r.ok) fails.push([r.kind, `${r.label}: ${r.why}`]);
+    }
+    const res = staleness(f => loadLedger(f, null)), todo = A.includes('--heal') && process.env.GITHUB_TOKEN ? healPlan(res) : [];
+    if (todo.length) {
+      const H = { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN, Accept: 'application/vnd.github+json' }, base = `https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/workflows`;
+      const api = { runs: async f => (await Promise.all(['queued', 'in_progress'].map(async st => ((await (await fetch(`${base}/${f}/runs?status=${st}&per_page=20`, { headers: H })).json()).workflow_runs) || []))).flat(),
+        dispatch: async (f, ref) => { const r = await fetch(`${base}/${f}/dispatches`, { method: 'POST', headers: H, body: JSON.stringify({ ref }) }); if (!r.ok) throw new Error('HTTP ' + r.status); } };
+      lines.push(...(await heal(todo, api)).map(h => `| ↻ | tự chữa: ${h.file} | | | ${h.sent ? 'đã dispatch' : h.why} |`));
     }
     summary('### Tuổi bản sao lưu\n| | Loại | Tuổi | Hạn (ngày) | |\n|---|---|---|---|---|\n' + lines.join('\n'));
   }
