@@ -2,9 +2,9 @@
 // Gói MUSE CHỮ đợt 18 – làm giàu trang từ EN (content/dict/enrich/en-b29NN.json): ghi chú dùng từ + collocation + 2–3 ví dụ cho từ NGSL/AWL còn thiếu.
 // Dùng: node scripts/muse/pack-enrich.mjs <thư-mục-ra> [n=300]  → <ra>/MUSE-CHU_d18_enrich-en_<n>.zip (BRIEF.md + queue/part-NN.json ×50 từ + VI-DU-MAU.json).
 // Nạp lại: node scripts/muse/ingest-enrich.mjs <zip|thư-mục> [--write]. Test thuần: scripts/test/muse-enrich-pack.mjs. Quy trình: docs/SEO-DICT-PAGES.md §11.
-import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import { fileURLToPath, pathToFileURL } from 'node:url';
+import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import { pathToFileURL } from 'node:url';
 
-export const PART = 50, NOTE = [45, 110], EX = [25, 170], LISTS = ['ngsl', 'ngsl2', 'ngsl3', 'awl', 'nawl'];
+export const PART = 50, NOTE = [45, 110], EX = [25, 170]; const LISTS = ['ngsl', 'ngsl2', 'ngsl3', 'awl', 'nawl'];
 
 /** Tập từ NGSL/AWL (viết thường) từ web/cpack/lib/<list>.js: mỗi dòng dữ liệu bắt đầu bằng ['từ', '/ipa/' … */
 export function listWords(root = '.') {
@@ -54,7 +54,7 @@ export const SAMPLE = {
 };
 
 /** Gom queue qua enrich-queue.mjs (đúng bộ lọc: chưa đủ DEPTH_MIN, chưa có trong enrich/en*.json). */
-export function loadQueue(lang = 'en', n = 800) {
+function loadQueue(lang = 'en', n = 800) {
   const r = spawnSync(process.execPath, ['scripts/dict/enrich-queue.mjs', lang, String(n)], { encoding: 'utf8', maxBuffer: 1 << 26 });
   if (r.status !== 0) throw new Error('enrich-queue lỗi: ' + (r.stderr || '').slice(0, 200)); return JSON.parse(r.stdout);
 }
