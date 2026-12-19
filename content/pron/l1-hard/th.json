@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "th",
+   "id": "v",
+   "ipa": "/v/",
+   "pairs": [
+    {
+     "a": "van",
+     "b": "fan",
+     "ipa_a": "/væn/",
+     "ipa_b": "/fæn/"
+    },
+    {
+     "a": "leave",
+     "b": "leaf",
+     "ipa_a": "/liːv/",
+     "ipa_b": "/liːf/"
+    },
+    {
+     "a": "very",
+     "b": "ferry",
+     "ipa_a": "/veri/",
+     "ipa_b": "/feri/"
+    }
+   ],
+   "tip_l1": "ฟันบนแตะริมฝีปากล่าง ให้คอสั่น ไม่เป่าลมแรง",
+   "loi_en": "Thai speakers often replace this sound with w or f, so van may sound like fan.",
+   "luyen_en": "Please leave the van here."
+  },
+  {
+   "l1": "th",
+   "id": "z",
+   "ipa": "/z/",
+   "pairs": [
+    {
+     "a": "zoo",
+     "b": "sue",
+     "ipa_a": "/zuː/",
+     "ipa_b": "/suː/"
+    },
+    {
+     "a": "prize",
+     "b": "price",
+     "ipa_a": "/praɪz/",
+     "ipa_b": "/praɪs/"
+    },
+    {
+     "a": "zip",
+     "b": "sip",
+     "ipa_a": "/zɪp/",
+     "ipa_b": "/sɪp/"
+    }
+   ],
+   "tip_l1": "ลิ้นใกล้ปุ่มเหงือกบน ฟันชิดกัน ออกเสียงให้คอสั่นตลอด",
+   "loi_en": "Thai has no voiced z, so zoo often sounds like sue and prize like price.",
+   "luyen_en": "The prize is at the zoo."
+  },
+  {
+   "l1": "th",
+   "id": "ʃ",
+   "ipa": "/ʃ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "chip",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/tʃɪp/"
+    },
+    {
+     "a": "wash",
+     "b": "watch",
+     "ipa_a": "/wɒʃ/",
+     "ipa_b": "/wɒtʃ/"
+    },
+    {
+     "a": "sheep",
+     "b": "cheap",
+     "ipa_a": "/ʃiːp/",
+     "ipa_b": "/tʃiːp/"
+    }
+   ],
+   "tip_l1": "ห่อริมฝีปากเล็กน้อย ลิ้นใกล้เพดาน เป่าลมยาวไม่แตะเพดาน",
+   "loi_en": "Thai speakers may add a t-like stop, so ship sounds like chip and wash like watch.",
+   "luyen_en": "Wash the ship this evening please."
+  },
+  {
+   "l1": "th",
+   "id": "θ",
+   "ipa": "/θ/",
+   "pairs": [
+    {
+     "a": "think",
+     "b": "sink",
+     "ipa_a": "/θɪŋk/",
+     "ipa_b": "/sɪŋk/"
+    },
+    {
+     "a": "three",
+     "b": "tree",
+     "ipa_a": "/θriː/",
+     "ipa_b": "/triː/"
+    },
+    {
+     "a": "mouth",
+     "b": "mouse",
+     "ipa_a": "/maʊθ/",
+     "ipa_b": "/maʊs/"
+    }
+   ],
+   "tip_l1": "ปลายลิ้นแตะขอบฟันบน เป่าลมผ่านช่องแคบ คอไม่สั่น",
+   "loi_en": "Thai speakers often use s or t, so think sounds like sink and three like tree.",
+   "luyen_en": "I think three is enough."
+  },
+  {
+   "l1": "th",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "breathe",
+     "b": "breed",
+     "ipa_a": "/briːð/",
+     "ipa_b": "/briːd/"
+    },
+    {
+     "a": "clothing",
+     "b": "closing",
+     "ipa_a": "/kləʊðɪŋ/",
+     "ipa_b": "/kləʊzɪŋ/"
+    }
+   ],
+   "tip_l1": "ปลายลิ้นอยู่ระหว่างฟัน เป่าลมเบาๆ ให้คอสั่นตลอด",
+   "loi_en": "Thai speakers often replace this sound with d or z, so they may sound like day.",
+   "luyen_en": "They breathe slowly and feel calm."
+  },
+  {
+   "l1": "th",
+   "id": "dʒ",
+   "ipa": "/dʒ/",
+   "pairs": [
+    {
+     "a": "joke",
+     "b": "choke",
+     "ipa_a": "/dʒəʊk/",
+     "ipa_b": "/tʃəʊk/"
+    },
+    {
+     "a": "jet",
+     "b": "yet",
+     "ipa_a": "/dʒet/",
+     "ipa_b": "/jet/"
+    },
+    {
+     "a": "ridge",
+     "b": "rich",
+     "ipa_a": "/rɪdʒ/",
+     "ipa_b": "/rɪtʃ/"
+    }
+   ],
+   "tip_l1": "ลิ้นแตะเพดานแล้วปล่อยเสียง ให้คอสั่น ไม่เป่าลมแรง",
+   "loi_en": "Thai speakers may weaken the voiced sound, so joke can sound like choke and jet like yet.",
+   "luyen_en": "The jet joke made us laugh."
+  },
+  {
+   "l1": "th",
+   "id": "r",
+   "ipa": "/r/",
+   "pairs": [
+    {
+     "a": "right",
+     "b": "light",
+     "ipa_a": "/raɪt/",
+     "ipa_b": "/laɪt/"
+    },
+    {
+     "a": "red",
+     "b": "led",
+     "ipa_a": "/red/",
+     "ipa_b": "/led/"
+    },
+    {
+     "a": "grass",
+     "b": "glass",
+     "ipa_a": "/ɡrɑːs/",
+     "ipa_b": "/ɡlɑːs/"
+    }
+   ],
+   "tip_l1": "ลิ้นยกขึ้นแต่ไม่แตะเพดาน ไม่รัวลิ้น ให้เสียงไหลต่อเนื่อง",
+   "loi_en": "Thai speakers may trill the tongue or use l, so right can sound like light.",
+   "luyen_en": "Turn right at the red light."
+  },
+  {
+   "l1": "th",
+   "id": "s",
+   "ipa": "/s/",
+   "pairs": [
+    {
+     "a": "face",
+     "b": "fate",
+     "ipa_a": "/feɪs/",
+     "ipa_b": "/feɪt/"
+    },
+    {
+     "a": "bus",
+     "b": "but",
+     "ipa_a": "/bʌs/",
+     "ipa_b": "/bʌt/"
+    },
+    {
+     "a": "rice",
+     "b": "right",
+     "ipa_a": "/raɪs/",
+     "ipa_b": "/raɪt/"
+    }
+   ],
+   "tip_l1": "ลิ้นใกล้ปุ่มเหงือก เป่าลมซู่ยาวจนจบ โดยเฉพาะท้ายคำ",
+   "loi_en": "Thai speakers often stop final s abruptly, so bus may sound like but and face like fate.",
+   "luyen_en": "Her face is on the bus."
+  },
+  {
+   "l1": "th",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "bird",
+     "b": "bed",
+     "ipa_a": "/bɜːd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "word",
+     "b": "ward",
+     "ipa_a": "/wɜːd/",
+     "ipa_b": "/wɔːd/"
+    },
+    {
+     "a": "first",
+     "b": "fast",
+     "ipa_a": "/fɜːst/",
+     "ipa_b": "/fɑːst/"
+    }
+   ],
+   "tip_l1": "ปากผ่อนคลาย ลิ้นอยู่กลางปาก ออกเสียงยาว ไม่ห่อปาก",
+   "loi_en": "Thai speakers may use a short e-like vowel, so bird can sound close to bed.",
+   "luyen_en": "The bird heard a strange word."
+  },
+  {
+   "l1": "th",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "bad",
+     "b": "bed",
+     "ipa_a": "/bæd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "man",
+     "b": "men",
+     "ipa_a": "/mæn/",
+     "ipa_b": "/men/"
+    },
+    {
+     "a": "sat",
+     "b": "set",
+     "ipa_a": "/sæt/",
+     "ipa_b": "/set/"
+    }
+   ],
+   "tip_l1": "อ้าปากกว้าง ลิ้นต่ำไปข้างหน้า ออกเสียงสั้นเปิดกว้าง",
+   "loi_en": "Thai speakers often raise this vowel toward e, so bad may sound like bed and man like men.",
+   "luyen_en": "The man sat on the bed."
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "de",
+   "id": "θ",
+   "ipa": "/θ/",
+   "pairs": [
+    {
+     "a": "think",
+     "b": "sink",
+     "ipa_a": "/θɪŋk/",
+     "ipa_b": "/sɪŋk/"
+    },
+    {
+     "a": "three",
+     "b": "tree",
+     "ipa_a": "/θriː/",
+     "ipa_b": "/triː/"
+    },
+    {
+     "a": "mouth",
+     "b": "mouse",
+     "ipa_a": "/maʊθ/",
+     "ipa_b": "/maʊs/"
+    }
+   ],
+   "tip_l1": "Lege die Zungenspitze leicht zwischen die Zähne, blase nur Luft hindurch und lasse die Stimme dabei aus.",
+   "loi_en": "Speakers often use s, t or f instead, so think may sound like sink or tink.",
+   "luyen_en": "I think this is right."
+  },
+  {
+   "l1": "de",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "then",
+     "b": "den",
+     "ipa_a": "/ðen/",
+     "ipa_b": "/den/"
+    },
+    {
+     "a": "breathe",
+     "b": "breed",
+     "ipa_a": "/briːð/",
+     "ipa_b": "/briːd/"
+    }
+   ],
+   "tip_l1": "Lege die Zungenspitze zwischen die Zähne, lasse die Stimme summen und den Luftstrom weich weiterfließen.",
+   "loi_en": "Speakers often use d, s or z instead, so they may sound like day.",
+   "luyen_en": "They will come then go."
+  },
+  {
+   "l1": "de",
+   "id": "w",
+   "ipa": "/w/",
+   "pairs": [
+    {
+     "a": "west",
+     "b": "vest",
+     "ipa_a": "/west/",
+     "ipa_b": "/vest/"
+    },
+    {
+     "a": "wine",
+     "b": "vine",
+     "ipa_a": "/waɪn/",
+     "ipa_b": "/vaɪn/"
+    },
+    {
+     "a": "wet",
+     "b": "vet",
+     "ipa_a": "/wet/",
+     "ipa_b": "/vet/"
+    }
+   ],
+   "tip_l1": "Runde die Lippen eng wie beim Pfeifen, berühre sie nicht mit den Zähnen und gleite sofort in den Vokal.",
+   "loi_en": "Speakers often use v with teeth on the lip, so west may sound like vest.",
+   "luyen_en": "We went west this morning."
+  },
+  {
+   "l1": "de",
+   "id": "r",
+   "ipa": "/r/",
+   "pairs": [
+    {
+     "a": "rain",
+     "b": "lane",
+     "ipa_a": "/reɪn/",
+     "ipa_b": "/leɪn/"
+    },
+    {
+     "a": "road",
+     "b": "load",
+     "ipa_a": "/rəʊd/",
+     "ipa_b": "/ləʊd/"
+    },
+    {
+     "a": "free",
+     "b": "flee",
+     "ipa_a": "/friː/",
+     "ipa_b": "/fliː/"
+    }
+   ],
+   "tip_l1": "Ziehe die Zungenspitze zurück, ohne den Gaumen zu berühren, runde die Lippen leicht und lasse die Stimme klingen.",
+   "loi_en": "Speakers may make it in the throat, so rain sounds harsher than the smooth English sound.",
+   "luyen_en": "The rain fell all day."
+  },
+  {
+   "l1": "de",
+   "id": "z",
+   "ipa": "/z/",
+   "pairs": [
+    {
+     "a": "zip",
+     "b": "sip",
+     "ipa_a": "/zɪp/",
+     "ipa_b": "/sɪp/"
+    },
+    {
+     "a": "zoo",
+     "b": "sue",
+     "ipa_a": "/zuː/",
+     "ipa_b": "/suː/"
+    },
+    {
+     "a": "buzz",
+     "b": "bus",
+     "ipa_a": "/bʌz/",
+     "ipa_b": "/bʌs/"
+    }
+   ],
+   "tip_l1": "Bringe die Zähne fast zusammen, lasse die Stimme wie bei einer Biene summen und halte den Luftstrom schmal.",
+   "loi_en": "Speakers often make it voiceless like s, especially at the end, so buzz sounds like bus.",
+   "luyen_en": "The zip on my bag broke."
+  },
+  {
+   "l1": "de",
+   "id": "dʒ",
+   "ipa": "/dʒ/",
+   "pairs": [
+    {
+     "a": "joke",
+     "b": "choke",
+     "ipa_a": "/dʒəʊk/",
+     "ipa_b": "/tʃəʊk/"
+    },
+    {
+     "a": "ridge",
+     "b": "rich",
+     "ipa_a": "/rɪdʒ/",
+     "ipa_b": "/rɪtʃ/"
+    },
+    {
+     "a": "badge",
+     "b": "batch",
+     "ipa_a": "/bædʒ/",
+     "ipa_b": "/bætʃ/"
+    }
+   ],
+   "tip_l1": "Beginne mit der Zunge am Gaumen, löse sie kurz und lasse die Stimme sofort mitklingen, nicht nur Luft.",
+   "loi_en": "Speakers often make it voiceless like ch, so joke may sound too much like choke.",
+   "luyen_en": "That joke made everyone laugh."
+  },
+  {
+   "l1": "de",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "cat",
+     "b": "cut",
+     "ipa_a": "/kæt/",
+     "ipa_b": "/kʌt/"
+    },
+    {
+     "a": "bad",
+     "b": "bed",
+     "ipa_a": "/bæd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "man",
+     "b": "men",
+     "ipa_a": "/mæn/",
+     "ipa_b": "/men/"
+    }
+   ],
+   "tip_l1": "Öffne den Mund weit, senke die Zunge und spreize die Lippen leicht; der Laut bleibt kurz und offen.",
+   "loi_en": "Speakers often use a closer e sound, so bad may be heard as bed.",
+   "luyen_en": "The man waited outside quietly."
+  },
+  {
+   "l1": "de",
+   "id": "eɪ",
+   "ipa": "/eɪ/",
+   "pairs": [
+    {
+     "a": "late",
+     "b": "let",
+     "ipa_a": "/leɪt/",
+     "ipa_b": "/let/"
+    },
+    {
+     "a": "pain",
+     "b": "pen",
+     "ipa_a": "/peɪn/",
+     "ipa_b": "/pen/"
+    },
+    {
+     "a": "sale",
+     "b": "sell",
+     "ipa_a": "/seɪl/",
+     "ipa_b": "/sel/"
+    }
+   ],
+   "tip_l1": "Beginne mit offenem Mund und gleite dann mit steigender Zunge zu einem leichten i hin, ohne anzuhalten.",
+   "loi_en": "Speakers often hold one long steady vowel, so late loses its glide and sounds flat.",
+   "luyen_en": "Please do not be late."
+  },
+  {
+   "l1": "de",
+   "id": "əʊ",
+   "ipa": "/əʊ/",
+   "pairs": [
+    {
+     "a": "boat",
+     "b": "bought",
+     "ipa_a": "/bəʊt/",
+     "ipa_b": "/bɔːt/"
+    },
+    {
+     "a": "coat",
+     "b": "caught",
+     "ipa_a": "/kəʊt/",
+     "ipa_b": "/kɔːt/"
+    },
+    {
+     "a": "low",
+     "b": "law",
+     "ipa_a": "/ləʊ/",
+     "ipa_b": "/lɔː/"
+    }
+   ],
+   "tip_l1": "Beginne entspannt in der Mundmitte und runde die Lippen erst am Ende zu einem leichten u.",
+   "loi_en": "Speakers often hold one long steady o, so boat loses its glide and sounds flat.",
+   "luyen_en": "The boat left at noon."
+  },
+  {
+   "l1": "de",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "bird",
+     "b": "bed",
+     "ipa_a": "/bɜːd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "word",
+     "b": "ward",
+     "ipa_a": "/wɜːd/",
+     "ipa_b": "/wɔːd/"
+    },
+    {
+     "a": "turn",
+     "b": "torn",
+     "ipa_a": "/tɜːn/",
+     "ipa_b": "/tɔːn/"
+    }
+   ],
+   "tip_l1": "Halte Zunge und Lippen entspannt in der Mitte, dehne den Laut und sprich kein r danach.",
+   "loi_en": "Speakers may add an r or use a short vowel, so bird sounds less smooth.",
+   "luyen_en": "The bird sang this morning."
+  }
+ ]
+}
