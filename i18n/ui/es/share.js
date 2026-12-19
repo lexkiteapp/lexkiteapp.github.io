@@ -1,14 +1,17 @@
 /* UI es – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["es"] = Object.assign(D["es"] || {}, {
 "Bài đăng 1:1":"Publicación 1:1",
+"Bạn kiên trì thật! Khoe cho bạn bè cùng học nhé?":"¡Qué constancia! ¿Lo compartes para que tus amigos se unan?",
 "Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Tú y tu amigo reciben +{xp} XP y 1 protector de racha cuando termine su primera lección",
 "Chia sẻ":"Compartir",
 "Hôm nay mình đã học bài!":"¡Hoy estudié!",
 "Học từ vựng & luyện thi miễn phí":"Vocabulario y preparación de exámenes gratis",
+"Khoe thành tích":"Comparte tu progreso",
 "Link mời đã được chép – dán gửi bạn nhé":"Enlace de invitación copiado: pégalo y envíaselo a un amigo",
 "Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"Tómate un café y repasa unas tarjetas ☕ – y tendrás algo que presumir.",
 "Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"Estoy aprendiendo inglés gratis con Lexkite. Prueba una lección de 1 minuto: ¡los dos recibimos un regalo! {url}",
 "Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}":"Estoy aprendiendo inglés cada día con Lexkite 🔥 Aprende gratis en {url}",
+"Mốc {n} ngày liên tục!":"¡Hito: {n} días seguidos!",
 "Mời bạn học cùng":"Invitar a un amigo",
 "Não bạn đang ở chế độ nghỉ dưỡng":"Tu cerebro está en modo vacaciones",
 "Story 9:16":"Historia 9:16",

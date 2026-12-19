@@ -1,14 +1,17 @@
 /* UI id – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "Bài đăng 1:1":"Postingan 1:1",
+"Bạn kiên trì thật! Khoe cho bạn bè cùng học nhé?":"Gigih sekali! Bagikan agar teman ikut belajar?",
 "Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Kamu dan temanmu sama-sama dapat +{xp} XP dan 1 pelindung rentetan saat dia menyelesaikan pelajaran pertama",
 "Chia sẻ":"Bagikan",
 "Hôm nay mình đã học bài!":"Hari ini aku sudah belajar!",
 "Học từ vựng & luyện thi miễn phí":"Belajar kosakata & persiapan ujian gratis",
+"Khoe thành tích":"Bagikan progres",
 "Link mời đã được chép – dán gửi bạn nhé":"Tautan undangan disalin – tempel dan kirim ke temanmu",
 "Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"Ngopi dulu lalu ulang beberapa kartu ☕ – setelah itu ada prestasi untuk dipamerkan.",
 "Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"Aku belajar bahasa Inggris gratis dengan Lexkite. Coba pelajaran 1 menit – kita sama-sama dapat hadiah! {url}",
 "Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}":"Aku belajar bahasa Inggris setiap hari dengan Lexkite 🔥 Belajar gratis di {url}",
+"Mốc {n} ngày liên tục!":"Pencapaian {n} hari berturut-turut!",
 "Mời bạn học cùng":"Undang teman",
 "Não bạn đang ở chế độ nghỉ dưỡng":"Otakmu sedang mode liburan",
 "Story 9:16":"Story 9:16",

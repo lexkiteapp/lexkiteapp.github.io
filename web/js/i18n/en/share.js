@@ -22,4 +22,7 @@
   'Link mời đã được chép – dán gửi bạn nhé': 'Invite link copied – paste it to a friend',
   '🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi': '🎁 A friend invited you! Get +{xp} XP and 1 streak freeze',
   '🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi': '🎉 {n} of your invited friends finished their first lesson – you get +{xp} XP and 1 streak freeze',
+  "Mốc {n} ngày liên tục!": "Streak milestone: {n} days!",
+  "Bạn kiên trì thật! Khoe cho bạn bè cùng học nhé?": "You are really persistent! Share it so friends can join you?",
+  'Khoe thành tích': 'Share your progress',
 }); })(typeof self !== 'undefined' ? self : this);
