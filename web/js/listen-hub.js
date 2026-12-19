@@ -33,6 +33,7 @@
     document.body.classList.remove('st', 'v2on'); // khung chung inner (như #/pron): giữ thanh trên (Back), thanh 5 tab và lề #view chung
     App.view.querySelectorAll('.v2-listen-hub div[aria-label]:not([role])').forEach(el => el.setAttribute('role', 'img'));
     const on = App.view.querySelector('.v2-listen-hub a[aria-current="page"]'); if (on && on.scrollIntoView) on.scrollIntoView({ inline: 'center', block: 'nearest' }); // Test đang chọn luôn nằm trong vùng thấy
+    { const p = document.createElement('p'), a = document.createElement('a'); p.className = 'c'; a.className = 'btn ghost'; a.href = '#/longaudio/listen'; a.textContent = '🎧 ' + t('Nghe đề thi giọng người thật'); p.appendChild(a); App.view.appendChild(p); } // bài nghe dài giọng người thật (docs/specs/long-audio-ingest.md)
     App.bindCommon();
   };
 })();

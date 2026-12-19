@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/fr/longaudio.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.fr=Object.assign(D.fr||{},{_rzeb:"Compréhension orale d’examen avec de vraies voix",_o81d:"Aucune leçon pour l’instant : bientôt disponible.",_obvd:"Arrêter",_yqes:"Les vraies voix sont désactivées pour le moment : l’appli utilise la voix de l’ordinateur.",_6j0m:"Dialogues du quotidien avec de vraies voix",_2lkl:"Écouter cette leçon",_d64c:"Afficher le texte",_fqca:"Masquer le texte"});})(typeof self!=='undefined'?self:this);
