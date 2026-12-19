@@ -29,6 +29,11 @@ ok(w.WordCard.parseFamily('areas (n, số nhiều)', 'area')[0].pos === 'n, số
 const U = w.WordCard.parseUsage(NOTE.curriculum.u);
 ok(U.length === 2 && U[0].tag === 'Writing Task 2' && U[1].tag === 'Speaking Part 3', 'dùng khi thi: tách mốc Writing Task 2 / Speaking Part 3');
 
+// 🪄 Mẹo liên tưởng (q, Muse đợt 13+14): hiện TRƯỚC mẹo nhớ cũ, cùng một mục; chỉ có q cũng đủ dựng khối
+const QH = w.WordCard.notes({ q: 'Mẹo liên tưởng A.', m: 'Mẹo gốc B.' }, 'x'), QO = w.WordCard.notes({ q: 'Chỉ có mẹo A.' }, 'x');
+ok(/wc-q2/.test(QH) && QH.indexOf('Mẹo liên tưởng A') < QH.indexOf('Mẹo gốc B') && (QH.match(/data-wc="m"/g) || []).length === 1, 'mẹo q hiện trước m trong cùng một mục Mẹo nhớ');
+ok(/Chỉ có mẹo A/.test(QO) && /data-wc="m"/.test(QO), 'chỉ có q → vẫn dựng mục Mẹo nhớ');
+
 // ===== Thẻ ôn tập: từ mới “curriculum” =====
 await w.App.addWord(w.IELTS_DATA.INDEX.curriculum, null, { silent: true });
 await go('#/review', 400);

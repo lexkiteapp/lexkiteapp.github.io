@@ -1,7 +1,7 @@
 /* 🧠 Thẻ từ – khối "Hiểu sâu" dùng chung cho Ôn tập (mặt sau thẻ), Học thông minh (thẻ từ mới) và Từ điển:
    💡 Mẹo nhớ · ⚠️ Lỗi hay gặp (cặp ✕ sai / ✓ đúng) · 🎯 Dùng khi thi · 🌳 Họ từ (chip + từ loại).
    Tải lười: App.need('wordcard') (app.js renderNotes). Không gọi t() lúc nạp module – chỉ lúc vẽ.
-   Dữ liệu ghi chú soạn bằng tiếng Việt (js/notes/<chữ>.json: m, e, u, f); câu/cụm tiếng Anh là NỘI DUNG học → không dịch,
+   Dữ liệu ghi chú soạn bằng tiếng Việt (js/notes/<chữ>.json: q mẹo liên tưởng Muse, m, e, u, f); câu/cụm tiếng Anh là NỘI DUNG học → không dịch,
    phần giải thích tiếng Việt nằm trong .wn nên vẫn được app.js dịch sang ngôn ngữ người học. */
 (function () {
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -103,9 +103,10 @@
   const lvSlot = word => { if (!word || !window.App || !App.need) return ''; setTimeout(() => App.need('lvideo').then(() => window.LessonVideo && LessonVideo.scan()).catch(() => {}), 0); return `<div class="lv-slot" hidden data-lv="${esc(JSON.stringify({ mode: 'word', words: [String(word).toLowerCase()] }))}"></div>`; };
   function notes(n, word) {
     if (!n) return lvSlot(word);
+    const mm = [n.q ? `<p class="wc-p wc-q2">${quotes(n.q)}</p>` : '', n.m ? `<p class="wc-p">${quotes(n.m)}</p>` : ''].join('');
     const fam = n.f ? parseFamily(n.f, word).filter(x => x.w).length : 0, errs = n.e ? parseErrors(n.e).pairs.length : 0;
     const body = [
-      n.m ? sec('m', '💡', t('Mẹo nhớ'), '', `<p class="wc-p">${quotes(n.m)}</p>`) : '',
+      mm ? sec('m', '💡', t('Mẹo nhớ'), '', mm) : '',
       n.e ? sec('e', '⚠️', t('Lỗi hay gặp'), errs || '', errHtml(n.e)) : '',
       n.u ? sec('u', '🎯', t('Dùng khi thi'), '', useHtml(n.u)) : '',
       n.f ? sec('f', '🌳', t('Họ từ'), fam || '', famHtml(n.f, word)) : '',
