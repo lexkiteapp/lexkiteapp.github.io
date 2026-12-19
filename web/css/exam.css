@@ -81,3 +81,4 @@
 .mprin > .row:last-child { flex-wrap: wrap; min-width: 0; }
 .mprin .btn.sm { min-height: 44px; white-space: normal; text-align: center; }
 .mprin .chip { max-width: 100%; white-space: normal; }
+@media (prefers-reduced-motion: reduce) { .tx-flash, .mk-dot.on { animation: none; } }
