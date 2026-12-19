@@ -118,6 +118,21 @@
    ]
   },
   {
+   "id": "meo-nho-tu",
+   "paths": [
+    "web/js/meo"
+   ],
+   "owner": "claude",
+   "gen": false,
+   "checks": [
+    "schema"
+   ],
+   "delegate": [
+    "test/wordcard-ui.mjs"
+   ],
+   "doc": "docs/CONTENT-QA.md"
+  },
+  {
    "id": "usage",
    "paths": [
     "web/cpack/usage"

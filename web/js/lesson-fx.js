@@ -112,11 +112,12 @@
   const harden = qs => qs.forEach(q => { q.hard = true; if (q.type === 'mcq-vi' || q.type === 'mcq-en') q.type = 'type-vi'; });
 
   // ---------- (c) Giải thích ----------
-  const notesP = {};
+  const notesP = {}, meoP = {};
   const notesOf = word => {
     const w = String(word || '').toLowerCase(), c = /^[a-z]/.test(w) ? w[0] : '_';
     const p = notesP[c] || (notesP[c] = (g.fetch ? fetch(`js/notes/${c}.json`).then(r => r.ok ? r.json() : {}) : Promise.resolve({})).catch(() => { delete notesP[c]; return {}; }));
-    return p.then(m => (m && Object.prototype.hasOwnProperty.call(m, w) ? m[w] : null));
+    const q = meoP[c] || (meoP[c] = (g.fetch ? fetch(`js/meo/${c}.json`).then(r => r.ok ? r.json() : {}) : Promise.resolve({})).catch(() => { delete meoP[c]; return {}; }));   // 🪄 mẹo liên tưởng (trường q)
+    return Promise.all([p, q]).then(([m, mq]) => { const n = m && Object.prototype.hasOwnProperty.call(m, w) ? m[w] : null; return mq && Object.prototype.hasOwnProperty.call(mq, w) ? Object.assign({}, n, { q: mq[w] }) : n; });
   };
   // Thêm nút 💡 Giải thích vào bảng phản hồi – chỉ khi từ có ghi chú; resize() cập nhật chiều cao chừa đáy
   function explain(fb, word, resize) {
