@@ -15,7 +15,7 @@
 .wc-sec[open] > summary .wc-chev { transform: rotate(-135deg); margin-bottom: -.1rem; }
 .wc-body { padding: .1rem .9rem .9rem calc(.9rem + 32px + .65rem); line-height: 1.6; font-size: .95rem; }
 .wc-sec[open] .wc-body { animation: fade .2s ease-out; }
-.wc-p { margin: 0; } .wc-q2 + .wc-p { margin-top: .55rem; }
+.wc-p { margin: 0; } .wc-q2 + .wc-p { margin-top: var(--sp-2); }
 .wc-q { font-style: italic; font-weight: 600; color: var(--text); }
 .wc-pairs, .wc-notes, .wc-use { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
 .wc-pair { display: grid; gap: .2rem; padding: .55rem .7rem; border-radius: 12px; background: var(--surface-2); }
