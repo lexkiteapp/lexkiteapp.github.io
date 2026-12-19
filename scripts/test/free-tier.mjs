@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { evaluate, markdown, r2Class, level, LIMITS, WARN, ALERT } from '../free-tier/limits.mjs';
-import { cfUsage, pagesBuilds, writeState, intradayMain } from '../free-tier/guard.mjs';
+import { cfUsage, pagesBuilds, d1Storage, writeState, intradayMain } from '../free-tier/guard.mjs';
 import { project, decide, hourly, writeIntraday, pauseWorkflows, query as iQuery, PAUSE, r2Gate, r2Usage, R2_FREE } from '../free-tier/intraday.mjs';
 import { r2Frozen } from '../lib/r2-freeze.mjs';
 import { r2Config } from '../lib/media-store.mjs';
@@ -55,6 +55,15 @@ await ok('pagesBuilds skips [CF-Pages-Skip], stops at month start', async () => 
   const f = async url => { calls++; const p = +new URL(url).searchParams.get('page'); return { ok: true, json: async () => ({ success: true, result: pages[p - 1] || [] }) }; };
   const r = await pagesBuilds('t', 'a', 'lexkite', now, f);
   assert.equal(r.value, 3); assert.equal(calls, 2); assert.match(r.note, /1 preview/);
+});
+
+await ok('d1Storage: tổng + DB lớn nhất vào đúng khoá, lỗi quyền thì ném', async () => {
+  const f = async () => ({ ok: true, json: async () => ({ success: true, result: [{ name: 'a', file_size: 100 * 1024 ** 2 }, { name: 'b', file_size: 450 * 1024 ** 2 }] }) });
+  const r = await d1Storage('t', 'a', {}, f), r2 = await d1Storage('t', 'a', { second: true }, f);
+  assert.deepEqual(r.map(x => x.key), ['d1_storage', 'd1_db']); assert.equal(r[0].value, 550 * 1024 ** 2); assert.equal(r[1].note, 'b'); assert.equal(r2[1].key, 'd1b_db');
+  const ev = evaluate(r); assert.equal(ev.rows.find(x => x.key === 'd1_db').level, 'alert'); // 450/500 MB = 90 % → cảnh báo, trần giữ nguyên
+  assert.equal(LIMITS.d1_db.limit, 500 * 1024 ** 2); assert.equal(LIMITS.d1_storage.limit, 5 * 1024 ** 3);
+  await assert.rejects(d1Storage('t', 'a', {}, async () => ({ ok: false, status: 403, json: async () => ({ success: false }) })), /d1 list 403/);
 });
 
 await ok('writeState only on change', () => {
