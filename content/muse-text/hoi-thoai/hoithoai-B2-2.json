@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-B2-011",
+   "level": "B2",
+   "theme": "work",
+   "title": "Giving Constructive Feedback Kindly",
+   "setting": "You are reviewing a junior colleague's draft report and want to give honest, encouraging feedback about structure, charts, tone and next steps.",
+   "settingVi": "Bạn đang xem bản nháp báo cáo của đồng nghiệp trẻ và muốn góp ý thẳng thắn nhưng khích lệ về bố cục, biểu đồ, giọng văn.",
+   "ai": {
+    "name": "James",
+    "role": "junior colleague"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for looking at my draft report. I know the introduction still needs quite a lot of work.",
+     "options": [
+      {
+       "text": "Overall it is promising, though tightening the introduction would make your main point land much sooner.",
+       "why": "Khen trước rồi góp ý cụ thể, vừa khích lệ vừa chỉ rõ điểm cần sửa."
+      },
+      {
+       "text": "Your introduction is bad and too long, so you must rewrite all of it immediately today.",
+       "why": "Chê thẳng và ra lệnh gắt, dễ khiến đồng nghiệp trẻ phòng thủ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is helpful. Would you suggest cutting the background section or moving it later in the report?",
+     "options": [
+      {
+       "text": "Cut everything because nobody wants to read background information in a report at work anyway.",
+       "why": "Phủ định toàn bộ phần nền, bỏ qua giá trị của thông tin hỗ trợ."
+      },
+      {
+       "text": "I would move it later, because readers need your recommendation before they get the full context.",
+       "why": "Đưa đề xuất lên trước giúp người đọc nắm ý chính rồi mới xem bối cảnh."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I see. What about the charts? I worried they might be too detailed for senior managers.",
+     "options": [
+      {
+       "text": "They are clear, but one summary chart would help busy managers grasp the trend at a glance.",
+       "why": "Công nhận điểm tốt và gợi ý biểu đồ tổng hợp rất thực tế."
+      },
+      {
+       "text": "The charts have too many numbers and managers will probably not understand them at all.",
+       "why": "Đánh giá thấp cả biểu đồ lẫn người đọc, nghe thiếu tôn trọng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Should I explain every figure, or focus only on the changes that affect our budget?",
+     "options": [
+      {
+       "text": "Explain every single figure because leaving anything out will make the report look incomplete.",
+       "why": "Ôm đồm mọi con số khiến báo cáo nặng nề và mất trọng tâm."
+      },
+      {
+       "text": "Focus on the budget impact, and put the supporting figures in an appendix for anyone interested.",
+       "why": "Tập trung tác động ngân sách, chi tiết để phụ lục là cách trình bày chuyên nghiệp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That makes sense. Is my tone professional enough, or does it sound too uncertain in places?",
+     "options": [
+      {
+       "text": "It is professional, although a few hedges make strong findings sound less confident than they are.",
+       "why": "Nhận xét cân bằng, chỉ đúng chỗ dùng từ giảm nhẹ quá mức."
+      },
+      {
+       "text": "Your tone is weak and uncertain, so you should sound much more confident everywhere.",
+       "why": "Gán nhãn yếu đuối cho cả giọng văn, quá chung chung và gây nản."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Could you give me an example of a sentence I should make more direct?",
+     "options": [
+      {
+       "text": "Just remove every uncertain word and then all of your sentences will sound direct enough.",
+       "why": "Lời khuyên máy móc, xóa hết từ giảm nhẹ có thể làm câu quá khẳng định."
+      },
+      {
+       "text": "Instead of saying costs might possibly rise, state clearly that costs are expected to rise.",
+       "why": "Ví dụ cụ thể giúp đồng nghiệp thấy ngay cách viết trực tiếp hơn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I will revise those parts tonight. When would be a good time for you to review it again?",
+     "options": [
+      {
+       "text": "Send it tomorrow morning, and I will go through the changes before our team meeting.",
+       "why": "Hẹn mốc rõ ràng và cam kết xem lại trước cuộc họp."
+      },
+      {
+       "text": "Send it whenever, but do not expect me to check every small change again.",
+       "why": "Nghe thờ ơ, làm mất tinh thần người vừa nhận góp ý."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you. I feel clearer about the priorities now and less worried about starting again.",
+     "options": [
+      {
+       "text": "Good, because starting again would waste time and you still have plenty to fix.",
+       "why": "Nhấn vào lỗi còn lại, kết thúc buổi góp ý bằng cảm giác nặng nề."
+      },
+      {
+       "text": "You have done the hard thinking already; this revision is mainly about sharpening the presentation.",
+       "why": "Ghi nhận phần khó đã xong, biến việc sửa thành bước hoàn thiện nhẹ nhàng."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-012",
+   "level": "B2",
+   "theme": "work",
+   "title": "Planning A Product Launch",
+   "setting": "You are planning a product launch event with the marketing manager, discussing the audience, venue, speakers, demonstrations, publicity and follow-up afterwards.",
+   "settingVi": "Bạn cùng quản lý tiếp thị lên kế hoạch sự kiện ra mắt sản phẩm, bàn về khách mời, địa điểm, diễn giả, trình diễn và truyền thông.",
+   "ai": {
+    "name": "Emma",
+    "role": "marketing manager"
+   },
+   "turns": [
+    {
+     "ai": "We need to lock in the launch date soon. What should we prioritise when choosing the venue?",
+     "options": [
+      {
+       "text": "A central venue with good transport links will make it easier for journalists and partners to attend.",
+       "why": "Ưu tiên vị trí thuận tiện giúp khách mời và báo chí dễ tham dự."
+      },
+      {
+       "text": "We need the biggest venue possible, even if nobody can travel there easily at all.",
+       "why": "Chỉ chạy theo quy mô mà bỏ qua khả năng di chuyển của khách."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Agreed. How can we make the demonstration memorable without turning it into a long sales pitch?",
+     "options": [
+      {
+       "text": "Just show every feature one by one and talk until everyone understands the whole product.",
+       "why": "Liệt kê mọi tính năng dễ biến buổi ra mắt thành bài thuyết trình dài."
+      },
+      {
+       "text": "Let guests try the key features themselves, with short guided demos rather than a lengthy presentation.",
+       "why": "Cho khách tự trải nghiệm tạo ấn tượng mạnh hơn nghe giới thiệu suông."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That could work well. Who should we invite to speak alongside our chief executive?",
+     "options": [
+      {
+       "text": "A customer who uses the product daily would add credibility and a more human perspective.",
+       "why": "Khách hàng thật tăng độ tin cậy và mang góc nhìn gần gũi."
+      },
+      {
+       "text": "Only senior executives should speak because customers will not sound professional enough for journalists.",
+       "why": "Loại bỏ tiếng nói khách hàng làm sự kiện thiếu sức thuyết phục thực tế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Good point. How early should we send invitations to avoid clashing with other industry events?",
+     "options": [
+      {
+       "text": "Send them the day before, because people always decide at the last minute anyway.",
+       "why": "Gửi quá sát ngày khiến khách khó sắp xếp và dễ trùng lịch khác."
+      },
+      {
+       "text": "Six weeks ahead gives people time to plan, and we can send a gentle reminder later.",
+       "why": "Gửi sớm kèm nhắc nhẹ là nhịp mời sự kiện rất hợp lý."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What about the press pack? Journalists usually want clear facts without wading through marketing language.",
+     "options": [
+      {
+       "text": "Include concise specifications, pricing, strong images and one quotable line from the chief executive.",
+       "why": "Gói báo chí gọn, đủ số liệu và hình ảnh sẽ tiện cho phóng viên."
+      },
+      {
+       "text": "Fill it with slogans and long paragraphs so journalists have plenty of material to read.",
+       "why": "Nhồi khẩu hiệu khiến phóng viên khó tìm thông tin cốt lõi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We also need a backup plan if the live demonstration fails on the day itself.",
+     "options": [
+      {
+       "text": "If it fails, we can apologise and hope the audience does not mind very much.",
+       "why": "Chỉ xin lỗi mà không có phương án dự phòng là quá bị động."
+      },
+      {
+       "text": "Record a polished demo video in advance, and keep a technician nearby throughout the event.",
+       "why": "Video dự phòng và kỹ thuật viên túc trực giúp xử lý sự cố êm thấm."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How should we follow up with guests who showed interest but did not place an order?",
+     "options": [
+      {
+       "text": "Send a personalised thank-you note with a trial offer and a named contact for questions.",
+       "why": "Thư cảm ơn cá nhân hóa kèm dùng thử giữ được mối quan tâm sau sự kiện."
+      },
+      {
+       "text": "Email everyone the same discount every day until they finally decide to buy something.",
+       "why": "Gửi thư dồn dập mỗi ngày dễ bị coi là spam gây phiền."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That covers the main pieces. Shall we draft the running order together this afternoon?",
+     "options": [
+      {
+       "text": "Maybe later, because running orders usually sort themselves out on the actual day.",
+       "why": "Phó mặc cho ngày diễn ra là rủi ro không cần thiết."
+      },
+      {
+       "text": "Yes, let us map out timings, speakers and demos so nothing is left to chance.",
+       "why": "Cùng chốt thứ tự và thời lượng giúp sự kiện diễn ra trơn tru."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-013",
+   "level": "B2",
+   "theme": "daily",
+   "title": "Talking About Rising Rents",
+   "setting": "You are chatting with a close friend over coffee about rising rents, smaller flats, saving for a deposit and difficult housing choices.",
+   "settingVi": "Bạn trò chuyện với bạn thân bên ly cà phê về tiền thuê nhà tăng, căn hộ nhỏ dần, việc tiết kiệm đặt cọc và lựa chọn chỗ ở.",
+   "ai": {
+    "name": "Ama",
+    "role": "close friend"
+   },
+   "turns": [
+    {
+     "ai": "My landlord has raised the rent again, and honestly I am starting to feel squeezed every month.",
+     "options": [
+      {
+       "text": "That sounds stressful. Have you looked at whether moving further out would actually save much overall?",
+       "why": "Thấu hiểu áp lực và gợi mở so sánh tổng chi phí khi chuyển xa hơn."
+      },
+      {
+       "text": "Just move somewhere cheaper immediately, because paying more rent is always a stupid decision.",
+       "why": "Ra lệnh và phán xét, bỏ qua chi phí chuyển nhà lẫn đi lại."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I checked a few places, but cheaper flats mean a much longer commute and higher travel costs.",
+     "options": [
+      {
+       "text": "Then stay where you are and stop complaining, since every option has some problem anyway.",
+       "why": "Bảo bạn ngừng than phiền nghe lạnh lùng và đóng sập cuộc trò chuyện."
+      },
+      {
+       "text": "It is a trade-off, is it not? Saving on rent rarely helps if commuting eats the difference.",
+       "why": "Nhìn nhận sự đánh đổi cân bằng, đúng bản chất bài toán chi phí."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Exactly. I keep wondering whether I should try to buy somewhere small instead of renting forever.",
+     "options": [
+      {
+       "text": "Buying is always better, so you should borrow as much as the bank allows you.",
+       "why": "Khuyên vay tối đa là liều lĩnh, không xét khả năng trả nợ."
+      },
+      {
+       "text": "It depends on the deposit and job security; buying too soon can leave you with no cushion.",
+       "why": "Cân nhắc tiền đặt cọc và dự phòng cho thấy tư duy tài chính thận trọng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Saving the deposit is the hard part when rent already takes such a big share of my salary.",
+     "options": [
+      {
+       "text": "Could you house-share for a year or two and put the difference straight into savings?",
+       "why": "Ở ghép tạm thời để dồn tiền tiết kiệm là gợi ý khả thi."
+      },
+      {
+       "text": "You clearly spend too much on coffee, so cutting that will solve the deposit problem.",
+       "why": "Đổ lỗi cho cà phê trivial hóa một vấn đề tài chính lớn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "House-sharing again feels like going backwards, although financially it probably makes sense right now.",
+     "options": [
+      {
+       "text": "Plenty of people do it strategically; it is a means to an end, not a failure.",
+       "why": "Định khung lại việc ở ghép thành chiến lược, giúp bạn đỡ mặc cảm."
+      },
+      {
+       "text": "At your age, house-sharing is embarrassing, so you should avoid it whatever it costs.",
+       "why": "Chê bai theo tuổi tác gây tổn thương và phi thực tế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What would you do if your rent went up by the same amount next spring?",
+     "options": [
+      {
+       "text": "I would negotiate first, pointing out that I pay on time and look after the place.",
+       "why": "Thương lượng dựa trên lịch sử thuê tốt là bước đi khôn ngoan."
+      },
+      {
+       "text": "I would refuse to pay anything and wait to see what the landlord does next.",
+       "why": "Từ chối trả tiền thuê có thể dẫn tới rắc rối pháp lý nghiêm trọng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Negotiating feels awkward, but I suppose the worst they can say is no to me.",
+     "options": [
+      {
+       "text": "Exactly, and a polite email costs nothing. Would it help if we drafted one together?",
+       "why": "Đề nghị cùng soạn thư biến lo lắng thành hành động cụ thể."
+      },
+      {
+       "text": "If it feels awkward, forget it, because landlords never change their minds for anyone.",
+       "why": "Khẳng định tuyệt đối khiến bạn bỏ lỡ cơ hội thương lượng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That would really help. I feel better having a plan instead of just worrying about it.",
+     "options": [
+      {
+       "text": "Fine, but do not expect the plan to change anything about your housing situation.",
+       "why": "Giọng bi quan làm mất động lực vừa được khơi lên."
+      },
+      {
+       "text": "Anytime. Let us look at your budget first, then write something calm and reasonable together.",
+       "why": "Bắt đầu từ ngân sách rồi mới viết thư, trình tự rất hợp lý."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-014",
+   "level": "B2",
+   "theme": "service",
+   "title": "Improving Our Local Park",
+   "setting": "You are speaking to a council officer about improving a neglected local park, covering lighting, paths, play equipment, litter and community involvement.",
+   "settingVi": "Bạn trao đổi với cán bộ hội đồng địa phương về cải tạo công viên bị bỏ quên, gồm chiếu sáng, lối đi, thiết bị chơi và rác thải.",
+   "ai": {
+    "name": "Carlos",
+    "role": "council officer"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for raising this. Which problems in the park concern residents most at the moment?",
+     "options": [
+      {
+       "text": "Everything is terrible and the council never does anything for our neighbourhood at all.",
+       "why": "Phàn nàn chung chung và công kích khiến cán bộ khó nắm vấn đề cụ thể."
+      },
+      {
+       "text": "The broken lighting and uneven paths worry people most, especially parents walking home after dark.",
+       "why": "Nêu đúng hai vấn đề ưu tiên kèm lý do an toàn rất thuyết phục."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Lighting is a common concern. Have residents reported specific spots where they feel unsafe?",
+     "options": [
+      {
+       "text": "Yes, the path near the pond is almost completely dark, and several lamps have been out for months.",
+       "why": "Chỉ rõ vị trí và thời gian hỏng đèn giúp việc kiểm tra dễ dàng."
+      },
+      {
+       "text": "People feel unsafe everywhere, so you should probably replace every lamp in the whole park.",
+       "why": "Yêu cầu thay toàn bộ đèn thiếu căn cứ và khó được duyệt ngân sách."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We can inspect those lamps this week. What about the children's play area in the corner?",
+     "options": [
+      {
+       "text": "Remove the play area entirely because children make too much noise for nearby houses anyway.",
+       "why": "Đề xuất dỡ bỏ sân chơi đi ngược lợi ích cộng đồng và trẻ em."
+      },
+      {
+       "text": "The swings are rusty and one slide is cracked, so a safety check feels quite urgent.",
+       "why": "Mô tả hư hỏng cụ thể làm rõ tính cấp thiết của kiểm tra an toàn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Understood. Litter has also been mentioned in several emails. How bad is it on weekends?",
+     "options": [
+      {
+       "text": "Bins overflow by Sunday afternoon, which suggests we need larger bins or more frequent collections.",
+       "why": "Quan sát theo thời điểm dẫn tới giải pháp tăng thùng hoặc tần suất thu gom."
+      },
+      {
+       "text": "There is litter everywhere because people here simply do not care about anything at all.",
+       "why": "Đổ lỗi cho toàn bộ cư dân nghe cay nghiệt và không đưa ra giải pháp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would local volunteers be willing to help with planting or clean-up days if we provided equipment?",
+     "options": [
+      {
+       "text": "Volunteers should do everything themselves, since the council clearly cannot be trusted with anything.",
+       "why": "Đẩy hết việc cho tình nguyện viên và mất niềm tin vào hợp tác hai bên."
+      },
+      {
+       "text": "Many would, especially if the council supplied tools, gloves and a skip for green waste.",
+       "why": "Điều kiện hỗ trợ rõ ràng khiến đề xuất tình nguyện khả thi hơn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is encouraging. How should we consult residents who rarely attend public meetings?",
+     "options": [
+      {
+       "text": "Hold one meeting at the town hall and assume everyone who cares will turn up.",
+       "why": "Chỉ một cuộc họp sẽ bỏ sót nhiều cư dân bận rộn hoặc ngại phát biểu."
+      },
+      {
+       "text": "An online survey plus notices in the park would reach people who cannot attend meetings.",
+       "why": "Kết hợp khảo sát trực tuyến và thông báo tại chỗ mở rộng người tham gia."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Budget is limited this year, so we may need to phase the improvements over several months.",
+     "options": [
+      {
+       "text": "Phasing is fine, provided lighting and safety repairs come first and timelines are published clearly.",
+       "why": "Chấp nhận làm theo giai đoạn nhưng đặt điều kiện ưu tiên và minh bạch tiến độ."
+      },
+      {
+       "text": "If you cannot do everything immediately, there is no point starting any of it now.",
+       "why": "Tư duy tất cả hoặc không gì khiến cải tạo bị đình trệ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I will send you the inspection dates and a draft plan for residents to comment on.",
+     "options": [
+      {
+       "text": "That sounds great, and I will share it with our residents' group so more voices are heard.",
+       "why": "Hứa lan tỏa kế hoạch giúp quá trình tham vấn rộng rãi hơn."
+      },
+      {
+       "text": "Send it if you like, but nobody will probably read a council plan anyway.",
+       "why": "Thái độ thờ ơ làm yếu đi thiện chí hợp tác vừa xây dựng."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-015",
+   "level": "B2",
+   "theme": "service",
+   "title": "Sorting Out A Wrong Bill",
+   "setting": "You are calling customer support about an incorrect utility bill, explaining the sudden increase, checking meter readings and arranging a corrected statement.",
+   "settingVi": "Bạn gọi bộ phận hỗ trợ về hóa đơn tiện ích sai, giải thích mức tăng bất thường, kiểm tra số đồng hồ và đề nghị cấp lại hóa đơn.",
+   "ai": {
+    "name": "Emma",
+    "role": "customer support agent"
+   },
+   "turns": [
+    {
+     "ai": "Good morning, how can I help you with your account today?",
+     "options": [
+      {
+       "text": "My latest bill is almost double the usual amount, although our usage has not really changed.",
+       "why": "Nêu rõ mức tăng bất thường và thói quen dùng không đổi, rất dễ kiểm tra."
+      },
+      {
+       "text": "Your company has charged me far too much and I want this fixed right now immediately.",
+       "why": "Giọng buộc tội và hối thúc khiến cuộc gọi căng thẳng ngay từ đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am sorry to hear that. Could you confirm the meter reading shown on the bill?",
+     "options": [
+      {
+       "text": "Why should I confirm anything when your company is the one that made the mistake?",
+       "why": "Từ chối hợp tác làm chậm quá trình tìm ra lỗi hóa đơn."
+      },
+      {
+       "text": "Certainly. The reading looks much higher than the figure I noted last week at home.",
+       "why": "So sánh số trên hóa đơn với số tự ghi giúp khoanh vùng sai lệch."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you. That suggests the reading may have been estimated rather than taken from the meter.",
+     "options": [
+      {
+       "text": "Estimates are just an excuse, so I refuse to discuss this bill any further today.",
+       "why": "Gạt bỏ giải thích và đóng cuộc trò chuyện không giải quyết được gì."
+      },
+      {
+       "text": "Would an estimated reading explain such a jump, and can you recalculate using my actual figure?",
+       "why": "Hỏi đúng nguyên nhân và đề nghị tính lại theo số thực tế."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, we can. I will also check whether a previous payment was applied to the wrong account.",
+     "options": [
+      {
+       "text": "Please do, because I paid on time last month and I have the bank confirmation here.",
+       "why": "Cung cấp bằng chứng thanh toán hỗ trợ việc đối soát tài khoản."
+      },
+      {
+       "text": "You probably lost my payment, so check your system properly before charging me again.",
+       "why": "Buộc tội làm mất tiền nghe gay gắt dù chưa có bằng chứng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I can see your payment arrived safely. The problem seems to be the estimated reading alone.",
+     "options": [
+      {
+       "text": "Fine, but I still do not trust your bills and I will not pay anything ever.",
+       "why": "Tuyên bố không trả nữa là cực đoan và gây hậu quả cho chính mình."
+      },
+      {
+       "text": "That is reassuring. Will the corrected bill replace this one, or should I pay part of it now?",
+       "why": "Hỏi rõ cách xử lý hóa đơn sửa để tránh bị phạt chậm trả."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Please do not pay this version. We will issue a corrected bill and extend the payment deadline.",
+     "options": [
+      {
+       "text": "Could you email written confirmation of that, so I have a record for my files?",
+       "why": "Xin xác nhận bằng văn bản là thói quen cẩn thận khi xử lý tranh chấp."
+      },
+      {
+       "text": "Words are not enough, so I need you to promise nothing like this happens again.",
+       "why": "Đòi cam kết tuyệt đối là điều nhân viên không thể bảo đảm."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Is there anything else about the account you would like me to check?",
+     "options": [
+      {
+       "text": "Check everything, because your whole system is obviously broken and unreliable for every customer.",
+       "why": "Yêu cầu mơ hồ kèm công kích hệ thống không giúp kiểm tra cụ thể."
+      },
+      {
+       "text": "Actually, could we switch to monthly readings so estimates do not cause this problem again?",
+       "why": "Chuyển sang đọc số hằng tháng ngăn lỗi ước tính tái diễn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is done, and your corrected bill should arrive within a few working days.",
+     "options": [
+      {
+       "text": "Thank you for sorting it out so clearly. I appreciate you checking the payment as well.",
+       "why": "Cảm ơn cụ thể những việc đã làm khép lại cuộc gọi lịch sự."
+      },
+      {
+       "text": "Finally. Try not to send me another wrong bill next month, please.",
+       "why": "Lời kết mỉa mai làm mất thiện cảm dù vấn đề đã giải quyết."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-016",
+   "level": "B2",
+   "theme": "work",
+   "title": "Mentoring A Nervous Intern",
+   "setting": "You are mentoring a nervous new intern during her first week, helping her prioritise tasks, ask questions, join meetings and build confidence.",
+   "settingVi": "Bạn hướng dẫn một thực tập sinh mới còn lo lắng trong tuần đầu, giúp cô ấy ưu tiên công việc, đặt câu hỏi và tự tin hơn.",
+   "ai": {
+    "name": "James",
+    "role": "new intern"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. I have been given several tasks already and I am not sure where to start.",
+     "options": [
+      {
+       "text": "Start with the easiest task and ignore the rest until someone complains about them loudly.",
+       "why": "Bỏ mặc các việc còn lại dễ gây chậm tiến độ và mất niềm tin."
+      },
+      {
+       "text": "Let us list them together and rank them by deadline, so the priorities feel manageable.",
+       "why": "Liệt kê và xếp theo hạn chót biến mớ việc thành kế hoạch rõ ràng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That helps. I also worry about asking too many questions and interrupting people who look busy.",
+     "options": [
+      {
+       "text": "Questions are expected in your first weeks; try grouping small ones and asking them together.",
+       "why": "Khuyến khích hỏi và gợi ý gom câu hỏi là lời khuyên thực tế, tinh tế."
+      },
+      {
+       "text": "Do not ask questions at all, because busy people will think you are incompetent.",
+       "why": "Cấm hỏi khiến thực tập sinh càng lo và dễ làm sai âm thầm."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "In meetings I understand most things, but everyone speaks so fast that I miss key decisions.",
+     "options": [
+      {
+       "text": "Take brief notes during the meeting and check the actions with me afterwards if anything is unclear.",
+       "why": "Ghi chú ngắn và đối chiếu sau họp giúp nắm quyết định mà không bị ngợp."
+      },
+      {
+       "text": "Just nod along and pretend you understood, because nobody will notice the difference anyway.",
+       "why": "Giả vờ hiểu có thể khiến bạn bỏ sót việc được giao."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What should I do if I realise I have made a mistake in a document I already sent?",
+     "options": [
+      {
+       "text": "Hide it and hope nobody opens the document before the project ends next month.",
+       "why": "Che giấu sai sót là thiếu trung thực và rủi ro lớn hơn nhiều."
+      },
+      {
+       "text": "Flag it early with a corrected version; people respect honesty far more than silent fixes.",
+       "why": "Báo sớm kèm bản sửa thể hiện trách nhiệm và giữ được uy tín."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is reassuring. How will I know whether I am doing well during this internship?",
+     "options": [
+      {
+       "text": "Ask for specific feedback after each task, and keep a short log of what you learn.",
+       "why": "Xin phản hồi cụ thể và ghi nhật ký học tập giúp thấy tiến bộ rõ ràng."
+      },
+      {
+       "text": "If nobody criticises you, assume everything is perfect and never ask for feedback.",
+       "why": "Im lặng không đồng nghĩa hoàn hảo, bỏ qua cơ hội cải thiện."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I would love to present something small by the end of the month, if that seems realistic.",
+     "options": [
+      {
+       "text": "Presenting is too risky for an intern, so you should stay quiet for the whole placement.",
+       "why": "Ngăn cản trải nghiệm trình bày làm mất cơ hội phát triển quý giá."
+      },
+      {
+       "text": "It is realistic. Start with a five-minute update and we will rehearse it together beforehand.",
+       "why": "Mục tiêu nhỏ kèm tập dượt trước giúp xây tự tin từng bước."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who should I approach when you are away and something urgent comes up unexpectedly?",
+     "options": [
+      {
+       "text": "Wait until I return, even if the urgent problem blocks the rest of the team.",
+       "why": "Chờ đợi việc khẩn cấp làm cả nhóm bị tắc theo."
+      },
+      {
+       "text": "Sarah in operations is your backup contact, and she already knows you may call on her.",
+       "why": "Chỉ rõ người dự phòng đã được báo trước giúp xử lý khẩn cấp suôn sẻ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I feel much calmer now. Is there one habit you wish you had built earlier in your career?",
+     "options": [
+      {
+       "text": "Writing down decisions and deadlines straight away; memory is far less reliable than people think.",
+       "why": "Thói quen ghi lại quyết định là lời khuyên nghề nghiệp giá trị, dễ áp dụng."
+      },
+      {
+       "text": "Working through lunch every day, because breaks only slow down your career progress.",
+       "why": "Bỏ bữa trưa thường xuyên hại sức khỏe và hiệu suất lâu dài."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-017",
+   "level": "B2",
+   "theme": "work",
+   "title": "Balancing Workload With Manager",
+   "setting": "You are discussing workload balance with your manager, explaining competing deadlines, asking to reprioritise projects and agreeing realistic expectations for the month.",
+   "settingVi": "Bạn trao đổi với quản lý về cân bằng khối lượng việc, giải thích các hạn chót chồng chéo và đề nghị sắp xếp lại ưu tiên dự án.",
+   "ai": {
+    "name": "Ama",
+    "role": "line manager"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for booking this chat. How are you finding the current workload across your projects?",
+     "options": [
+      {
+       "text": "It is fine, I suppose, although everything is due at once and I am working late.",
+       "why": "Nói ổn rồi than thở mâu thuẫn, quản lý khó biết mức độ thật."
+      },
+      {
+       "text": "Honestly, three deadlines landing together is stretching me thin, and quality may start to suffer.",
+       "why": "Thẳng thắn nêu rủi ro chất lượng giúp quản lý thấy cần can thiệp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I appreciate your honesty. Which project feels most at risk if nothing changes this month?",
+     "options": [
+      {
+       "text": "The client report, because the data arrives late and I still need time to check it properly.",
+       "why": "Chỉ rõ dự án rủi ro và nguyên nhân dữ liệu chậm rất cụ thể."
+      },
+      {
+       "text": "All of them, because I have far too much work and nobody seems to care.",
+       "why": "Than phiền chung chung và trách móc khiến khó tìm giải pháp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Could we move the internal presentation to next month without causing problems for other teams?",
+     "options": [
+      {
+       "text": "That would help a lot, provided stakeholders hear about the change from both of us early.",
+       "why": "Chấp nhận dời lịch kèm điều kiện thông báo sớm cho các bên liên quan."
+      },
+      {
+       "text": "Move it whenever you like, because internal presentations do not matter to anyone here.",
+       "why": "Xem nhẹ buổi trình bày nội bộ có thể làm phật lòng đồng nghiệp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What support would make the client report more manageable over the next two weeks?",
+     "options": [
+      {
+       "text": "Nothing really, I will just work weekends until the report is finished somehow.",
+       "why": "Tự ôm việc cuối tuần không bền vững và che giấu vấn đề nguồn lực."
+      },
+      {
+       "text": "An analyst for half a day would help clean the data while I draft the findings.",
+       "why": "Đề xuất hỗ trợ cụ thể, giới hạn thời gian rõ ràng nên dễ được duyệt."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That sounds reasonable. Are there tasks you are doing that someone else could reasonably own?",
+     "options": [
+      {
+       "text": "I do everything myself because delegating takes longer than simply finishing tasks on my own.",
+       "why": "Giữ hết việc vì ngại bàn giao làm quá tải kéo dài mãi."
+      },
+      {
+       "text": "The weekly status update could rotate within the team, which would free up my Friday afternoons.",
+       "why": "Luân phiên việc lặp lại chia sẻ gánh nặng công bằng cho cả nhóm."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Agreed. How should we check in so this does not build up unnoticed again?",
+     "options": [
+      {
+       "text": "A brief fortnightly check-in would let us reprioritise before deadlines start colliding again.",
+       "why": "Kiểm tra định kỳ ngắn giúp điều chỉnh ưu tiên trước khi quá tải."
+      },
+      {
+       "text": "Just wait until I am completely overwhelmed, then we can discuss the workload properly.",
+       "why": "Chờ đến lúc kiệt sức mới bàn là cách quản lý rủi ro rất kém."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "One more thing: how comfortable do you feel pushing back on requests outside your role?",
+     "options": [
+      {
+       "text": "I accept every extra request, because saying no might damage my reputation with colleagues.",
+       "why": "Nhận mọi việc phát sinh khiến quá tải âm thầm quay lại."
+      },
+      {
+       "text": "I can push back politely if we agree priorities, though I still worry about seeming unhelpful.",
+       "why": "Từ chối lịch sự dựa trên ưu tiên đã thống nhất là cách xử lý trưởng thành."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Let us also agree what good looks like this month, rather than expecting everything at once.",
+     "options": [
+      {
+       "text": "Yes, clear priorities would help me focus and say no to lower-value requests politely.",
+       "why": "Ưu tiên rõ ràng cho phép từ chối việc ít giá trị một cách lịch sự."
+      },
+      {
+       "text": "I will simply try harder and hope the month somehow becomes less busy eventually.",
+       "why": "Chỉ cố gắng hơn mà không đổi cách làm khó giải quyết gốc rễ."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-018",
+   "level": "B2",
+   "theme": "study",
+   "title": "Choosing A Research Topic",
+   "setting": "You are choosing a research topic with your supervisor, narrowing a broad interest into a feasible question with suitable methods and sources.",
+   "settingVi": "Bạn cùng giảng viên hướng dẫn chọn đề tài nghiên cứu, thu hẹp mối quan tâm rộng thành câu hỏi khả thi với phương pháp và nguồn phù hợp.",
+   "ai": {
+    "name": "Carlos",
+    "role": "research supervisor"
+   },
+   "turns": [
+    {
+     "ai": "You mentioned an interest in city transport. What aspect of it fascinates you most at present?",
+     "options": [
+      {
+       "text": "Everything about transport is interesting, so I want to cover the whole subject in depth.",
+       "why": "Muốn bao quát mọi thứ khiến đề tài quá rộng cho một luận văn."
+      },
+      {
+       "text": "I am curious why some neighbourhoods rely on buses far more than others nearby.",
+       "why": "Câu hỏi so sánh giữa các khu vực tạo hướng nghiên cứu tập trung, thú vị."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is promising. How might you narrow it into a question you can answer within one term?",
+     "options": [
+      {
+       "text": "I will research every city in the country and compare all their transport systems fully.",
+       "why": "Phạm vi cả nước vượt quá thời gian và nguồn lực một học kỳ."
+      },
+      {
+       "text": "Comparing two similar districts with different bus use would keep the scope realistic and focused.",
+       "why": "So sánh hai khu tương tự giữ phạm vi vừa sức mà vẫn có chiều sâu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Good. What data could you realistically collect without a large research budget available?",
+     "options": [
+      {
+       "text": "I could survey residents at bus stops and interview a small number of regular commuters.",
+       "why": "Khảo sát tại trạm và phỏng vấn ít người là phương pháp rẻ, khả thi."
+      },
+      {
+       "text": "I need expensive national data, otherwise the research will not be taken seriously by anyone.",
+       "why": "Đòi dữ liệu đắt tiền không cần thiết cho câu hỏi quy mô nhỏ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Interviews would add depth. How will you make sure your sample is not too one-sided?",
+     "options": [
+      {
+       "text": "I will only interview people who agree with my opinion about public transport in cities.",
+       "why": "Chọn mẫu thiên lệch làm kết quả mất giá trị khoa học."
+      },
+      {
+       "text": "Surveying at different times and locations should capture commuters with varied routines and views.",
+       "why": "Đa dạng thời gian, địa điểm giúp mẫu cân bằng và đáng tin hơn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Have you found enough academic sources, or is the literature still looking rather thin?",
+     "options": [
+      {
+       "text": "Sources do not matter much if my own survey results are interesting enough for readers.",
+       "why": "Xem nhẹ tài liệu học thuật làm nền tảng lý thuyết yếu đi."
+      },
+      {
+       "text": "There is solid work on transport poverty, though less on the two districts I chose.",
+       "why": "Đánh giá nguồn cân bằng, thừa nhận khoảng trống nghiên cứu cụ thể."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That gap could be your contribution. What is your main concern about the project timeline?",
+     "options": [
+      {
+       "text": "Ethics approval for interviews may take weeks, so I should apply as early as possible.",
+       "why": "Lo ngại phê duyệt đạo đức và nộp sớm cho thấy kế hoạch chu đáo."
+      },
+      {
+       "text": "I have no concerns, because research projects always finish exactly when students expect them.",
+       "why": "Quá lạc quan, bỏ qua thủ tục và rủi ro chậm tiến độ thường gặp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Exactly. Shall we draft a one-page proposal with your question, methods and key sources?",
+     "options": [
+      {
+       "text": "I will write the whole dissertation first and summarise it as a proposal afterwards.",
+       "why": "Viết luận văn trước đề cương là trình tự ngược và lãng phí."
+      },
+      {
+       "text": "Yes, a short proposal will help me check feasibility before I commit to data collection.",
+       "why": "Đề cương ngắn giúp kiểm tra tính khả thi trước khi thu thập dữ liệu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Send me the draft next week and we will refine the question together in our meeting.",
+     "options": [
+      {
+       "text": "Thank you. I will include a rough timeline so we can spot any unrealistic stages early.",
+       "why": "Kèm lịch trình sơ bộ giúp phát hiện giai đoạn phi thực tế sớm."
+      },
+      {
+       "text": "I will send something eventually, whenever the draft feels completely finished and perfect.",
+       "why": "Chờ hoàn hảo mới gửi làm mất cơ hội nhận góp ý kịp thời."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-019",
+   "level": "B2",
+   "theme": "social",
+   "title": "Planning A School Reunion",
+   "setting": "You are on a school reunion committee, planning the venue, invitations, budget, programme, photographs and ways to include former teachers.",
+   "settingVi": "Bạn tham gia ban tổ chức họp lớp, lên kế hoạch địa điểm, thư mời, ngân sách, chương trình, ảnh kỷ niệm và mời thầy cô cũ.",
+   "ai": {
+    "name": "Emma",
+    "role": "reunion committee chair"
+   },
+   "turns": [
+    {
+     "ai": "We have a date at last. What kind of venue would suit a reunion after so many years?",
+     "options": [
+      {
+       "text": "Somewhere relaxed with space to mingle, rather than a formal hall with fixed seating.",
+       "why": "Không gian thoải mái để trò chuyện hợp với họp lớp hơn tiệc trang trọng."
+      },
+      {
+       "text": "The most expensive hotel available, because anything cheaper will look unimpressive to old classmates.",
+       "why": "Chạy theo sang trọng gây áp lực chi phí cho mọi người."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Agreed. How do we reach classmates who have moved away or changed their contact details?",
+     "options": [
+      {
+       "text": "Only invite people we already talk to, because searching for others takes far too long.",
+       "why": "Chỉ mời người quen sẵn làm họp lớp mất ý nghĩa đoàn tụ rộng rãi."
+      },
+      {
+       "text": "A shared online group plus word of mouth should gradually track down most of the year.",
+       "why": "Nhóm trực tuyến kết hợp truyền miệng giúp tìm lại bạn cũ hiệu quả."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What about the budget? We need something affordable without the evening feeling cheap or rushed.",
+     "options": [
+      {
+       "text": "A modest ticket covering food and music, with a small fund for anyone struggling financially.",
+       "why": "Vé vừa phải kèm quỹ hỗ trợ thể hiện sự chu đáo, bao dung."
+      },
+      {
+       "text": "Charge a high price and assume everyone can afford it after all these years apart.",
+       "why": "Giá cao mặc định khả năng chi trả có thể loại trừ nhiều bạn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Should we invite former teachers, or keep the evening just for our year group?",
+     "options": [
+      {
+       "text": "Teachers would not want to come, so there is no point asking any of them.",
+       "why": "Tự quyết thay thầy cô bỏ lỡ niềm vui được mời dự họp lớp."
+      },
+      {
+       "text": "Inviting a few favourite teachers would mean a lot, provided we cover their meals.",
+       "why": "Mời thầy cô yêu quý và lo phần ăn là cử chỉ tri ân tinh tế."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How can we make the programme nostalgic without speeches dragging on all evening?",
+     "options": [
+      {
+       "text": "Let everyone speak for ten minutes, because people love hearing long speeches at reunions.",
+       "why": "Bài phát biểu dài nối tiếp nhau dễ làm buổi tối lê thê, buồn ngủ."
+      },
+      {
+       "text": "A short slideshow and a quiz about our school days would spark memories without dominating.",
+       "why": "Trình chiếu ngắn và trò đố vui khơi kỷ niệm mà không chiếm hết buổi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Photographs from school would be wonderful. How should we collect them from classmates?",
+     "options": [
+      {
+       "text": "Ask people to upload scans to a shared folder, with a deadline a week before.",
+       "why": "Thư mục chung kèm hạn nộp giúp gom ảnh gọn gàng, kịp chuẩn bị."
+      },
+      {
+       "text": "Hope people bring printed photos on the night and sort everything out then somehow.",
+       "why": "Phó mặc đêm diễn ra dễ thiếu ảnh và hỗn loạn khâu trình chiếu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Some classmates may feel nervous about coming alone after such a long time apart.",
+     "options": [
+      {
+       "text": "If they feel nervous, they can simply stay at home and miss the reunion entirely.",
+       "why": "Thờ ơ với bạn ngại ngùng đi ngược tinh thần đoàn tụ."
+      },
+      {
+       "text": "Name badges with school photos would break the ice and help people recognise each other.",
+       "why": "Thẻ tên kèm ảnh cũ giúp nhận ra nhau và bắt chuyện dễ dàng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Lovely. Shall we divide tasks now so nobody ends up doing everything alone?",
+     "options": [
+      {
+       "text": "Yes, I will handle invitations if you book the venue and someone else manages the budget.",
+       "why": "Chia việc cụ thể theo đầu mối tránh dồn gánh nặng lên một người."
+      },
+      {
+       "text": "You can organise everything yourself, since you suggested the reunion in the first place.",
+       "why": "Đẩy hết việc cho người đề xuất là thiếu công bằng trong ban tổ chức."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-020",
+   "level": "B2",
+   "theme": "work",
+   "title": "Negotiating Flexible Working Hours",
+   "setting": "You are negotiating flexible working hours with the HR manager, proposing a trial arrangement that protects team coverage, meetings and client commitments.",
+   "settingVi": "Bạn thương lượng giờ làm linh hoạt với quản lý nhân sự, đề xuất giai đoạn thử nghiệm vẫn bảo đảm nhân sự, cuộc họp và cam kết khách hàng.",
+   "ai": {
+    "name": "James",
+    "role": "HR manager"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for coming in. Could you explain the flexible arrangement you have in mind?",
+     "options": [
+      {
+       "text": "I want to work whenever I feel like it and skip meetings that do not suit me.",
+       "why": "Đòi tự do tuyệt đối và bỏ họp nghe thiếu trách nhiệm với nhóm."
+      },
+      {
+       "text": "I would like to start earlier on three days, while keeping core hours for meetings and clients.",
+       "why": "Đề xuất cụ thể vẫn giữ giờ cốt lõi cho họp và khách hàng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What is driving the request, if you do not mind me asking about your circumstances?",
+     "options": [
+      {
+       "text": "My commute is far worse at peak time, and earlier starts would also help with school drop-off.",
+       "why": "Lý do đi lại và đưa con đi học rõ ràng, dễ thông cảm."
+      },
+      {
+       "text": "Everyone else seems flexible, so I think I deserve the same treatment as them.",
+       "why": "So bì với người khác yếu hơn trình bày nhu cầu cá nhân cụ thể."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How would the arrangement affect handovers with colleagues who start at the usual time?",
+     "options": [
+      {
+       "text": "Colleagues can figure things out themselves, because handovers are not really my problem anymore.",
+       "why": "Phủi tay với bàn giao gây hại cho phối hợp nhóm."
+      },
+      {
+       "text": "I would leave written updates and stay reachable online until the standard finishing time.",
+       "why": "Cập nhật văn bản và trực tuyến đến giờ thường lệ bảo đảm bàn giao."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Client calls sometimes run late in the afternoon. How would you handle those situations?",
+     "options": [
+      {
+       "text": "On client days I can shift back to standard hours, as long as we plan ahead together.",
+       "why": "Linh hoạt đổi lại giờ chuẩn ngày có khách thể hiện thiện chí hai chiều."
+      },
+      {
+       "text": "Clients will simply have to call earlier, because my new hours cannot change for anyone.",
+       "why": "Bắt khách hàng thích ứng cứng nhắc có thể làm hại quan hệ kinh doanh."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would you be open to a trial period before we make the arrangement permanent for you?",
+     "options": [
+      {
+       "text": "A trial makes sense. We could review coverage and output together after two months.",
+       "why": "Thử nghiệm kèm đánh giá sau hai tháng là cách tiếp cận thận trọng, công bằng."
+      },
+      {
+       "text": "Trials are pointless, so I need a permanent agreement before I agree to anything.",
+       "why": "Từ chối thử nghiệm làm mất cơ hội chứng minh hiệu quả thực tế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What measures should we use to judge whether the trial is working well overall?",
+     "options": [
+      {
+       "text": "If I feel happier, that should be enough proof that the arrangement is working.",
+       "why": "Chỉ dựa cảm xúc cá nhân thiếu tiêu chí khách quan cho tổ chức."
+      },
+      {
+       "text": "Meeting attendance, response times and project deadlines would give us a fair, objective picture.",
+       "why": "Tiêu chí đo được giúp đánh giá thử nghiệm công bằng, minh bạch."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Your manager supports the idea in principle, but she wants reassurance about Friday coverage.",
+     "options": [
+      {
+       "text": "I could keep Fridays on standard hours, since that is when the team plans the following week.",
+       "why": "Giữ thứ Sáu giờ chuẩn đáp đúng lo ngại về nhân sự cuối tuần."
+      },
+      {
+       "text": "Fridays are not my concern, so the team will need to manage coverage without me.",
+       "why": "Bỏ mặc nhân sự thứ Sáu làm yếu đề xuất thương lượng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That compromise should work. I will draft the trial terms for you and your manager to sign.",
+     "options": [
+      {
+       "text": "Finally. Flexible hours should have been offered to everyone years ago, in my opinion.",
+       "why": "Lời kết phàn nàn làm giảm thiện cảm dù đã đạt thỏa thuận."
+      },
+      {
+       "text": "Thank you. I appreciate you considering it, and I will make sure coverage stays seamless.",
+       "why": "Cảm ơn kèm cam kết bảo đảm nhân sự khép lại thương lượng tích cực."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  }
+ ]
+}

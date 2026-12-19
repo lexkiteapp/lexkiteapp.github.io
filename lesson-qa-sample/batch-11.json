@@ -1,0 +1,499 @@
+[
+ {
+  "id": "I301",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Talking to your flatmate about chores",
+   "you": "Politely say there is a problem with the dishes or cleaning, suggest a simple plan, and agree on it.",
+   "turn": {
+    "a": [
+     "OK, that is fair. Let's do it.",
+     "Okay, that sounds fair to me. Let's try it for a month.",
+     "That sounds perfectly fair. Let's try it for a month and see how it goes. I'll put a rota on the fridge."
+    ],
+    "h": [
+     "Great, thank you. I'll write it down.",
+     "Great, thanks. I can write the rota and put it on the fridge.",
+     "Great, thanks for being so open about it. I'll type up the rota tonight and send you a copy."
+    ],
+    "tip": "Cảm ơn và nói bạn sẽ làm gì tiếp",
+    "br": [
+     [
+      "write|type|make|rota|fridge|send",
+      "Perfect, thanks."
+     ],
+     [
+      "thank|great|good|nice",
+      "No problem at all."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I302",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "id+ja",
+  "content": {
+   "word": "uncertain",
+   "pos": "adj",
+   "ipaUK": "/ʌnˈsɜːtən/",
+   "ipaUS": "/ənˈsɜːrtn/",
+   "vi": "không chắc chắn",
+   "def": "not known or not definite",
+   "example": "The future of the project is uncertain until the government confirms the funding.",
+   "translations": {
+    "id": "tak menentu",
+    "ja": "不明, 不確か"
+   }
+  }
+ },
+ {
+  "id": "I303",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "es+fr",
+  "content": {
+   "word": "aboard",
+   "pos": "adv",
+   "ipaUK": "/əˈbɔːd/",
+   "ipaUS": "/əˈbɔːrd/",
+   "vi": "trên (tàu, xe, máy bay)",
+   "def": "on or onto a ship, plane, or train",
+   "example": "All passengers must be aboard the ship by 9:30 a.m.",
+   "translations": {
+    "es": "a bordo",
+    "fr": "à bord"
+   }
+  }
+ },
+ {
+  "id": "I304",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "wrong": "I have two cat.",
+   "right": "I have two cats.",
+   "explanation_in_lang": "ภาษาไทยใช้ลักษณนาม (แมวสองตัว) โดยไม่เปลี่ยนรูปคำนาม แต่ภาษาอังกฤษต้องเติม -s เมื่อเป็นพหูพจน์",
+   "lang": "th"
+  }
+ },
+ {
+  "id": "I305",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "th+tr",
+  "content": {
+   "word": "FYI",
+   "pos": "abbr",
+   "ipaUK": "/ˌef waɪ ˈaɪ/",
+   "ipaUS": "/ˌef waɪ ˈaɪ/",
+   "vi": "để anh/chị biết",
+   "def": "for your information",
+   "example": "FYI, the meeting room has changed to 4B.",
+   "translations": {}
+  }
+ },
+ {
+  "id": "I306",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "vi_source": "Từ vựng chung chung: \"bad effects\", \"bad things\", \"many things\", \"useful\"; thiếu cụm chính xác như addictive, screen time, online safety ở mức tự nhiên → LR 6.",
+   "lang": "zh",
+   "translation": "通用词汇：“bad effects”、“bad things”、“many things”、“useful”；缺乏确切的短语，如成瘾、屏幕时间、自然水平的在线安全 → LR 6。"
+  }
+ },
+ {
+  "id": "I307",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "de+es",
+  "content": {
+   "word": "within",
+   "pos": "prep",
+   "ipaUK": "/wɪðˈɪn/",
+   "ipaUS": "/wɪˈðɪn/",
+   "vi": "trong vòng",
+   "def": "not beyond the limits of a particular space, time, or range",
+   "example": "You will receive an answer within three days.",
+   "translations": {
+    "de": "innerhalb",
+    "es": "dentro, dentro de"
+   }
+  }
+ },
+ {
+  "id": "I308",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "wrong": "I am very exciting about the trip.",
+   "right": "I am very excited about the trip.",
+   "explanation_in_lang": "ความรู้สึกของคนใช้ -ed (excited, bored) ส่วนสิ่งที่ทำให้เกิดความรู้สึกใช้ -ing (exciting, boring)",
+   "lang": "th"
+  }
+ },
+ {
+  "id": "I309",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Alternatives to If",
+   "q": "Leave now; ___, you'll miss the bus.",
+   "options": [
+    "unless",
+    "provided",
+    "otherwise",
+    "in case"
+   ],
+   "answer": 2,
+   "explain": "otherwise = nếu không thì (đứng sau dấu chấm phẩy, trước dấu phẩy) → otherwise, you'll miss the bus."
+  }
+ },
+ {
+  "id": "I310",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "vi_source": "Chê trách thói quen bằng will / would nhấn mạnh",
+   "lang": "zh",
+   "translation": "批评一个带有压力意志的习惯"
+  }
+ },
+ {
+  "id": "I311",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "This / That / These / Those and Possessive 's",
+   "t": "fill",
+   "q": "___ are my parents. (gần, số nhiều)",
+   "a": [
+    "These"
+   ],
+   "ex": "Số nhiều ở gần → These. Câu hoàn chỉnh: These are my parents."
+  }
+ },
+ {
+  "id": "I312",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "wrong": "We bought some furnitures.",
+   "right": "We bought some furniture.",
+   "explanation_in_lang": "furniture, information, advice は数えられない名詞なので、-s も a/an も付きません。",
+   "lang": "ja"
+  }
+ },
+ {
+  "id": "I313",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "wrong": "My sister is a nurse. He works at night.",
+   "right": "My sister is a nurse. She works at night.",
+   "explanation_in_lang": "คำว่า \"เขา\" ใช้ได้ทั้งชายและหญิง แต่ภาษาอังกฤษต้องแยก he (ผู้ชาย) กับ she (ผู้หญิง)",
+   "lang": "th"
+  }
+ },
+ {
+  "id": "I314",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "celebrate",
+   "why": "Celebrate takes a direct object.",
+   "w": "We celebrated for her birthday.",
+   "r": "We celebrated her birthday.",
+   "ex": [
+    "They celebrated their win.",
+    "How do you celebrate New Year?"
+   ],
+   "mem": "Celebrate + event"
+  }
+ },
+ {
+  "id": "I315",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "q": "Chọn dạng số nhiều ĐÚNG của \"potato\", \"photo\", \"hero\":",
+   "options": [
+    "potatos, photoes, heros",
+    "potatoes, photos, heroes",
+    "potatoes, photoes, heroes",
+    "potatos, photos, heros"
+   ],
+   "answer": 1,
+   "explain": "potatoes, heroes (+es); photo là từ rút gọn → photos. potatos và heros thiếu -es; photoes thừa -e."
+  }
+ },
+ {
+  "id": "I316",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "vi_source": "Cụm ngắn the committee đứng trước, cụm nặng (the long report that…) đứng cuối. Các câu khác đặt cụm nặng ở giữa hoặc sai trật tự. → câu đúng: They gave the committee the long report that the consultants had prepared.",
+   "lang": "th",
+   "translation": "วลีสั้นๆ ที่คณะกรรมการมาก่อน และวลีที่หนักหน่วง (รายงานยาวๆ ว่า...) มาก่อน ส่วนประโยคอื่นๆ ใส่วลีหนักไว้ตรงกลาง หรือใช้ลำดับผิด → ประโยคที่ถูกต้อง: พวกเขาแจ้งรายงานยาวที่ที่ปรึกษาเตรียมไว้ให้คณะกรรมการ"
+  }
+ },
+ {
+  "id": "I317",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Basic Prepositions of Time & Place",
+   "q": "There is a clock ___ the wall.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "under"
+   ],
+   "answer": 0,
+   "explain": "Đồng hồ treo trên bề mặt tường → on the wall. in là bên trong bức tường; at không tả vị trí trên bề mặt; under là bên dưới."
+  }
+ },
+ {
+  "id": "I318",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "vi_source": "sẽ đặt gánh nặng khổng lồ lên",
+   "lang": "ko",
+   "translation": "큰 부담을 주게 됩니다"
+  }
+ },
+ {
+  "id": "I319",
+  "kind": "exam-listen",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "A local radio presenter reports on changes to household recycling collections in the district.",
+   "n": 17,
+   "text": "Marsh Lane",
+   "a": "A",
+   "cue": "it will take over the Monday slot that Brookside is leaving",
+   "explain": "Marsh Lane cũ là thứ 4 nhưng sẽ nhận lại khung thứ 2 mà Brookside nhường. Câu nghe được: “it will take over the Monday slot that Brookside is leaving.”"
+  }
+ },
+ {
+  "id": "I320",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Participle Clauses",
+   "t": "verb",
+   "q": "___ for over a decade, the survey provides a reliable picture of household spending. (conduct)",
+   "a": [
+    "Conducted",
+    "Having been conducted"
+   ],
+   "ex": "Cuộc khảo sát ĐƯỢC tiến hành → bị động → Conducted (hoặc Having been conducted để nhấn mạnh đã xảy ra trước). \"Conducting\" sai vì khảo sát không tự tiến hành."
+  }
+ },
+ {
+  "id": "I321",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Should schools and workplaces require people to wear uniforms?",
+   "a": "I think uniforms make sense in schools, because they reduce competition over expensive clothes and help students feel they belong to the same community. They also save parents time and money in the morning. In workplaces, it depends on the job. Nurses, chefs and pilots need uniforms for safety and hygiene, but in creative offices people may work better when they can express themselves. Overall, I'd support uniforms where there's a practical reason, and allow more freedom elsewhere, as long as people dress appropriately.",
+   "vocab": [
+    [
+     "feel they belong",
+     "cảm thấy thuộc về"
+    ],
+    [
+     "hygiene",
+     "vệ sinh"
+    ],
+    [
+     "express themselves",
+     "thể hiện bản thân"
+    ],
+    [
+     "dress appropriately",
+     "ăn mặc phù hợp"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I322",
+  "kind": "exam-listen",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "The station manager of a community radio station gives a briefing to new volunteers.",
+   "n": 17,
+   "text": "Music library",
+   "a": "B",
+   "cue": "the first door on your right is the music library",
+   "explain": "Hành lang bên trái lễ tân, cửa đầu tiên bên phải. Câu nghe được: “the first door on your right is the music library.”"
+  }
+ },
+ {
+  "id": "I323",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Pronouns: I / me / my",
+   "q": "___ am a teacher.",
+   "options": [
+    "Me",
+    "My",
+    "Mine",
+    "I"
+   ],
+   "answer": 3,
+   "explain": "Làm chủ ngữ của am → I. Me là tân ngữ, My là tính từ sở hữu, Mine không đứng trước động từ như vậy."
+  }
+ },
+ {
+  "id": "I324",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "recognise",
+   "why": "Recognise takes a direct object.",
+   "w": "I did not recognise to him at first.",
+   "r": "I did not recognise him at first.",
+   "ex": [
+    "I recognised her voice.",
+    "The degree is recognised abroad."
+   ],
+   "mem": "Recognise + person"
+  }
+ },
+ {
+  "id": "I325",
+  "kind": "exam-listen",
+  "level": "C1",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in economic history explains how costs, risk and institutions shaped trade in the ancient world.",
+   "n": 33,
+   "text": "Compared with land, sending cargo by ship cost about ___ % as much",
+   "a": [
+    "20",
+    "twenty"
+   ],
+   "cue": "sea freight cost roughly twenty per cent of what the same cargo would have cost to move overland",
+   "explain": "1 nghiên cứu ước tính chi phí đường biển chỉ bằng khoảng 20% chi phí đường bộ. Câu nghe được: “sea freight cost roughly twenty per cent of what the same cargo would have cost to move overland.”"
+  }
+ },
+ {
+  "id": "I326",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "terrified",
+   "why": "Terrified goes with of.",
+   "w": "She is terrified from snakes.",
+   "r": "She is terrified of snakes.",
+   "ex": [
+    "He is terrified of flying.",
+    "I was terrified of the dark."
+   ],
+   "mem": "Terrified of"
+  }
+ },
+ {
+  "id": "I327",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "ja+ko",
+  "content": {
+   "word": "conspicuous",
+   "pos": "adj",
+   "ipaUK": "/kənˈspɪkjuəs/",
+   "ipaUS": "(same)",
+   "vi": "dễ thấy, gây chú ý",
+   "def": "very easy to notice",
+   "example": "The new tower is a conspicuous feature of the skyline.",
+   "translations": {
+    "ja": "重立つ",
+    "ko": "눈에 띄는; 뚜렷한"
+   }
+  }
+ },
+ {
+  "id": "I328",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Clauses & Phrases of Purpose and Result",
+   "t": "rewrite",
+   "q": "She whispered because she didn't want to wake the baby.",
+   "start": "She whispered so as",
+   "a": [
+    "She whispered so as not to wake the baby.",
+    "She whispered so as not to wake up the baby."
+   ],
+   "ex": "Chỉ mục đích phủ định: so as not to + V nguyên mẫu (để không…) → so as not to wake the baby."
+  }
+ },
+ {
+  "id": "I329",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "comparison",
+   "why": "The fixed phrase is in comparison with.",
+   "w": "In comparison of last year, sales are higher.",
+   "r": "In comparison with last year, sales are higher.",
+   "ex": [
+    "By comparison, this is cheap.",
+    "He made a comparison between the two."
+   ],
+   "mem": "In comparison WITH"
+  }
+ },
+ {
+  "id": "I330",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "ru+th",
+  "content": {
+   "word": "cause",
+   "pos": "v",
+   "ipaUK": "/kɔːz/",
+   "ipaUS": "/kɑːz/",
+   "vi": "gây ra",
+   "def": "to make something happen; create effect or result",
+   "example": "Heavy rain caused flooding in several towns.",
+   "translations": {
+    "ru": "вызывать",
+    "th": "บันดล, แดดาล"
+   }
+  }
+ }
+]

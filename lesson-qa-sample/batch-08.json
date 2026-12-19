@@ -1,0 +1,543 @@
+[
+ {
+  "id": "I211",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "vi_source": "Cô ấy tự viết xong bài (chủ động) → Having finished, không dùng bị động.",
+   "lang": "de",
+   "translation": "Sie schrieb es selbst zu Ende (Aktiv) → Having finished, keine Passivform."
+  }
+ },
+ {
+  "id": "I212",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "rewrite",
+   "q": "They plan the trip carefully.",
+   "start": "Last month, they",
+   "a": [
+    "Last month, they planned the trip carefully."
+   ],
+   "ex": "Plan → planned (gấp đôi n)."
+  }
+ },
+ {
+  "id": "I213",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in marine biology explains why and how large whales migrate, and the threats they now face.",
+   "n": 35,
+   "text": "Position data from tags on the whales are sent to a ___",
+   "a": [
+    "satellite",
+    "satellites"
+   ],
+   "cue": "the information is passed on to a satellite",
+   "explain": "Mỗi khi cá voi nổi lên mặt nước, thiết bị gắn trên lưng truyền thông tin tới vệ tinh rồi về phòng thí nghiệm. Câu nghe được: “the information is passed on to a satellite.”"
+  }
+ },
+ {
+  "id": "I214",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Nuanced Hedging, Distance and Reporting Verbs",
+   "q": "Phần nào sai? \"Studies suggest (A) that sleep definitely (B) improves (C) memory (D).\"",
+   "options": [
+    "suggest",
+    "definitely",
+    "improves",
+    "memory"
+   ],
+   "answer": 1,
+   "explain": "Suggest là rào đón, definitely mâu thuẫn. Phần sai là (B)."
+  }
+ },
+ {
+  "id": "I215",
+  "kind": "exam-readtest",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "Seeds in Cold Storage",
+   "n": 11,
+   "text": "The Svalbard store operates in a similar way to a safe ___.",
+   "a": [
+    "deposit box"
+   ],
+   "cue": "works rather like a safe deposit box"
+  }
+ },
+ {
+  "id": "I216",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Participle Clauses",
+   "q": "Câu nào cùng nghĩa? “The policy, which was introduced in 2015, reduced plastic waste.”",
+   "options": [
+    "The policy, introduced in 2015, reduced plastic waste.",
+    "The policy introducing in 2015 reduced plastic waste.",
+    "Introducing in 2015, the policy reduced plastic waste.",
+    "The policy, having introduced in 2015, reduced plastic waste."
+   ],
+   "answer": 0,
+   "explain": "Rút gọn mệnh đề quan hệ bị động (which was introduced) → introduced. introducing/Introducing mang nghĩa chủ động (chính sách tự giới thiệu); having introduced cũng chủ động, sai nghĩa."
+  }
+ },
+ {
+  "id": "I217",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "wrong": "I live here since three years.",
+   "right": "I have lived here for three years.",
+   "explanation_in_lang": "„Ich wohne hier seit drei Jahren“ → present perfect; für eine Zeitdauer steht for, für einen Zeitpunkt since.",
+   "lang": "de"
+  }
+ },
+ {
+  "id": "I218",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "fr+hi",
+  "content": {
+   "word": "despite",
+   "pos": "prep",
+   "ipaUK": "/dɪˈspaɪt/",
+   "ipaUS": "(same)",
+   "vi": "mặc dù; bất chấp",
+   "def": "without being affected by something",
+   "example": "Despite rising costs, demand for air travel continues to grow.",
+   "translations": {
+    "fr": "malgré",
+    "hi": "इसके बावजूद"
+   }
+  }
+ },
+ {
+  "id": "I219",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "A phone screening call with a recruiter",
+   "you": "Introduce yourself, talk about your experience, say why you want the job, give your salary expectations and availability.",
+   "turn": {
+    "a": [
+     "Hello, this is Rachel. Is this a good time to talk?",
+     "Hello, this is Rachel from the recruitment team. Is now a good time for a quick chat?",
+     "Good morning, this is Rachel from the recruitment team. Thanks for taking my call. Is now still a convenient time for a chat?"
+    ],
+    "h": [
+     "Yes, it is. I can talk now.",
+     "Yes, this is a good time. Thank you for calling.",
+     "Yes, now is perfect, thank you. I've set aside the next twenty minutes, so I'm all yours."
+    ],
+    "tip": "Xác nhận có thể nói chuyện ngay",
+    "br": [
+     [
+      "yes|good|time|fine|talk|ready",
+      "Great, let's get started."
+     ],
+     [
+      "thank|call|pleased",
+      "My pleasure."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I220",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Asking about an evening course",
+   "you": "Ask about an English course: the level, the days and times, the price, and how to enrol.",
+   "turn": {
+    "a": [
+     "OK. The class is Tuesday and Thursday, from six to eight.",
+     "Okay. The intermediate class is on Tuesdays and Thursdays from six to eight.",
+     "Okay. Our intermediate class runs on Tuesdays and Thursdays from six to eight, and there's a Saturday morning alternative if that suits you better."
+    ],
+    "h": [
+     "Tuesday and Thursday is good. How long is the course?",
+     "Tuesday and Thursday works for me. How many weeks is the course?",
+     "Tuesday and Thursday would suit me. How many weeks does the course last, and is there a lot of homework?"
+    ],
+    "tip": "Chọn lịch học và hỏi thời lượng",
+    "br": [
+     [
+      "tuesday|thursday|saturday|weekend",
+      "Good choice."
+     ],
+     [
+      "long|weeks|months|homework|last",
+      "Let me explain the timetable."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I221",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "qualified",
+   "why": "Qualified takes to plus a verb.",
+   "w": "She is qualified for teach English.",
+   "r": "She is qualified to teach English.",
+   "ex": [
+    "He is qualified to drive.",
+    "Are you qualified to help?"
+   ],
+   "mem": "Qualified to + verb"
+  }
+ },
+ {
+  "id": "I222",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "zh+ar",
+  "content": {
+   "word": "that's a tricky question",
+   "pos": "phrase",
+   "ipaUK": "/ðæts ə ˈtrɪki ˈkwestʃən/",
+   "ipaUS": "/ðæts ə ˈtrɪki ˈkwestʃn/",
+   "vi": "câu hỏi đó khó đấy",
+   "def": "a natural way to gain time before answering a hard question",
+   "example": "That's a tricky question, but I think money matters more to adults.",
+   "translations": {
+    "zh": "这是一个棘手的问题",
+    "ar": "هذا سؤال صعب"
+   }
+  }
+ },
+ {
+  "id": "I223",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Dependent Prepositions",
+   "q": "Câu nào đúng?",
+   "options": [
+    "The government should invest on public transportation.",
+    "The government should invest in public transportation.",
+    "The government should invest to public transportation.",
+    "The government should invest for public transportation."
+   ],
+   "answer": 1,
+   "explain": "invest in sth = đầu tư vào cái gì → invest in public transportation. Không dùng on/to/for. on, to, for không đi với invest theo nghĩa đầu tư vào."
+  }
+ },
+ {
+  "id": "I224",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Do you think you spend too much time scrolling through your feed?",
+   "a": "Sometimes, yes. I often pick up my phone just to check one message and then find myself scrolling for half an hour without noticing. It's a bad habit, especially at night. Recently I've set a daily time limit on the app, and when it runs out, I try to read a book or go for a walk instead.",
+   "vocab": [
+    [
+     "scrolling",
+     "lướt xem"
+    ],
+    [
+     "bad habit",
+     "thói quen xấu"
+    ],
+    [
+     "time limit",
+     "giới hạn thời gian"
+    ],
+    [
+     "runs out",
+     "hết"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I225",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "fr+hi",
+  "content": {
+   "word": "everyone",
+   "pos": "pron",
+   "ipaUK": "/ˈevriwʌn/",
+   "ipaUS": "(same)",
+   "vi": "mọi người",
+   "def": "every person; everybody",
+   "example": "Everyone in the class passed the exam.",
+   "translations": {
+    "fr": "tout le monde, chacun",
+    "hi": "हर"
+   }
+  }
+ },
+ {
+  "id": "I226",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "wrong": "I live here since 2015.",
+   "right": "I have lived here since 2015.",
+   "explanation_in_lang": "«2015'ten beri burada yaşıyorum»: geçmişte başlayıp devam eden durum için present perfect kullanılır.",
+   "lang": "tr"
+  }
+ },
+ {
+  "id": "I227",
+  "kind": "exam-readtest",
+  "level": "C1",
+  "lang": "en",
+  "content": {
+   "context": "The Paradox of Plenty",
+   "n": 36,
+   "q": "The writer mentions a wine enthusiast and a nervous guest in order to show",
+   "options": [
+    "how existing preferences affect the response to a wide choice.",
+    "why expensive products cause more anxiety.",
+    "how social pressure leads to quicker decisions.",
+    "why experts dislike long lists."
+   ],
+   "a": 0,
+   "cue": "A wine enthusiast is rarely discouraged by a long list"
+  }
+ },
+ {
+  "id": "I228",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Making a travel insurance claim",
+   "you": "Explain what happened and what was lost or damaged, give key details and ask what happens next.",
+   "turn": {
+    "a": [
+     "OK. Do you have a police report and a receipt?",
+     "Okay. Do you have the police report and a receipt for the phone?",
+     "Understood. To process the claim I'll need the police report and proof of ownership, such as a receipt or a bank statement."
+    ],
+    "h": [
+     "I have the police report. I do not have the receipt, but I have a bank statement.",
+     "I have the police report, but I've lost the receipt. Would a bank statement be enough?",
+     "I have the police report with me. I can't find the original receipt, but I can send the bank statement showing the purchase. Would that be acceptable?"
+    ],
+    "tip": "Nói bạn có giấy tờ nào, thiếu gì",
+    "br": [
+     [
+      "bank|statement|email|order",
+      "That should be fine."
+     ],
+     [
+      "lost|no|not|don't",
+      "Don't worry, there are other ways to prove it."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I229",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "vi_source": "Tiếng Việt hay bỏ \"là\" trước tính từ (\"Tôi mệt\"), nhưng tiếng Anh luôn cần be: I am tired, không nói I tired.",
+   "lang": "ar",
+   "translation": "تتجاهل العديد من اللغات الفعل قبل الصفات، لكن اللغة الإنجليزية تحتاج دائمًا إلى أن تقول: \"أنا متعب\"، وليس \"أنا متعب\" أبدًا."
+  }
+ },
+ {
+  "id": "I230",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "wrong": "Is very hot today.",
+   "right": "It is very hot today.",
+   "explanation_in_lang": "日本語では主語を省略できますが、英語では天気・時間・距離の文にも主語 it が必要です。",
+   "lang": "ja"
+  }
+ },
+ {
+  "id": "I231",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "vi_source": "Bổ nghĩa cho động từ increased cần trạng từ → dramatically. increased, after và reopened đều đúng.",
+   "lang": "id",
+   "translation": "Untuk memodifikasi kata kerja meningkat, diperlukan kata keterangan → secara dramatis. meningkat, setelah dan dibuka kembali semuanya benar."
+  }
+ },
+ {
+  "id": "I232",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "borrow",
+   "why": "Borrow means take for a short time. Lend means give for a short time.",
+   "w": "Can you borrow me your pen?",
+   "r": "Can you lend me your pen?",
+   "ex": [
+    "Can I borrow your umbrella?",
+    "I often borrow books from the library."
+   ],
+   "mem": "Borrow in, lend out"
+  }
+ },
+ {
+  "id": "I233",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "vi_source": "Chọn câu cùng chủ đề nhưng lặp lại ý đã có, hoặc nói sang chuyện khác khiến câu sau mất liên kết.",
+   "lang": "ru",
+   "translation": "Выбор предложения на ту же тему, повторяющего уже заданную идею, или предложения, которое переходит на другую тему, так что следующее предложение теряет связь."
+  }
+ },
+ {
+  "id": "I234",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "pt+ru",
+  "content": {
+   "word": "whether",
+   "pos": "conj",
+   "ipaUK": "/ˈweðə/",
+   "ipaUS": "/ˈweðər/",
+   "vi": "liệu, có hay không",
+   "def": "if something will happen or not",
+   "example": "I'm not sure whether the shop is open today.",
+   "translations": {
+    "pt": "se",
+    "ru": "ли"
+   }
+  }
+ },
+ {
+  "id": "I235",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Wh- Questions: what, where, who, when, why, how",
+   "q": "Câu nào đúng?",
+   "options": [
+    "Where does you work?",
+    "Where do you work?",
+    "Where you work?",
+    "You work where do?"
+   ],
+   "answer": 1,
+   "explain": "Wh- + do + you + V. Câu 3 thiếu do, câu 1 sai does với you, câu 4 sai trật tự."
+  }
+ },
+ {
+  "id": "I236",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Punctuation: Commas, Semicolons, Colons, Apostrophes, Hyphens",
+   "q": "Câu nào đúng?",
+   "options": [
+    "Unemployment fell, this was good news.",
+    "Unemployment fell this was good news.",
+    "Unemployment fell, which was good news.",
+    "Unemployment fell: which was good news."
+   ],
+   "answer": 2,
+   "explain": "Nối hai ý bằng mệnh đề quan hệ which để tránh lỗi comma splice → Unemployment fell, which was good news. Câu 1 nối hai câu bằng dấu phẩy (comma splice); câu 2 thiếu dấu câu; dấu hai chấm không đứng trước which."
+  }
+ },
+ {
+  "id": "I237",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Describe an occasion when you gave someone a hand.",
+   "a": "I'd like to talk about a time I helped an elderly tourist at a train station last summer.\n\nI was waiting for a train to visit my cousin when I noticed a Japanese woman, in her seventies, looking anxiously at the departure board. She was holding a printed ticket and kept asking staff for directions, but there seemed to be a language barrier, and they were too busy to give her much attention.\n\nI went over and asked, in English, whether she needed any help. It turned out her train had been moved to a different platform at the last minute and the announcement had only been made in Vietnamese. There were only about ten minutes left, so I carried her suitcase down the stairs, walked her across to the right platform and made sure she found her seat.\n\nAfterwards, I felt surprisingly emotional. She thanked me over and over and even tried to give me a little keychain from her bag, which I accepted because it seemed to mean a lot to her. What stayed with me was how easily she could have missed her train if nobody had stepped in. It reminded me that a few minutes of my time can make a huge difference to someone in an unfamiliar place, and I've tried to be more observant ever since.",
+   "vocab": [
+    [
+     "a language barrier",
+     "rào cản ngôn ngữ"
+    ],
+    [
+     "at the last minute",
+     "vào phút chót"
+    ],
+    [
+     "step in",
+     "can thiệp, ra tay giúp đỡ"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I238",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "ru+th",
+  "content": {
+   "word": "walk someone through",
+   "pos": "phrasal v",
+   "ipaUK": "/ˌwɔːk ˈsʌmwʌn θruː/",
+   "ipaUS": "(same)",
+   "vi": "hướng dẫn ai từng bước",
+   "def": "to explain each step of a process to someone",
+   "example": "The technician walked me through the setup process over the phone.",
+   "translations": {
+    "ru": "провести кого-нибудь через",
+    "th": "เดินผ่านใครบางคน"
+   }
+  }
+ },
+ {
+  "id": "I239",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "wrong": "Because I was tired, so I went to bed.",
+   "right": "Because I was tired, I went to bed.",
+   "explanation_in_lang": "\"因为……所以……\"：英语 because 和 so 只能用一个。",
+   "lang": "zh"
+  }
+ },
+ {
+  "id": "I240",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "wrong": "I bought a car red.",
+   "right": "I bought a red car.",
+   "explanation_in_lang": "الصفة في العربية تأتي بعد الموصوف، وفي الإنجليزية تأتي قبله.",
+   "lang": "ar"
+  }
+ }
+]

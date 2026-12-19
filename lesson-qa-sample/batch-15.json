@@ -1,0 +1,541 @@
+[
+ {
+  "id": "I421",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Hedging & Cautious Language",
+   "t": "rewrite",
+   "q": "Perhaps the results are wrong.",
+   "start": "The results appear",
+   "a": [
+    "The results appear to be wrong."
+   ],
+   "ex": "appear + to be + tính từ (dường như…) là cách rào đón trang trọng."
+  }
+ },
+ {
+  "id": "I422",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "vi_source": "sự phản ánh phần lớn tích cực của những cơ hội đang thay đổi",
+   "lang": "de",
+   "translation": "ein weitgehend positives Zeichen für sich wandelnde Chancen"
+  }
+ },
+ {
+  "id": "I423",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Ellipsis, Substitution and Spoken Grammar",
+   "t": "error",
+   "parts": [
+    "He has left,",
+    "and",
+    "so I have."
+   ],
+   "w": 2,
+   "fix": "so have I.",
+   "ex": "so + trợ động từ + S. Câu đúng: He has left, and so have I"
+  }
+ },
+ {
+  "id": "I424",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "How do you usually get to work or school?",
+   "a": "These days, I usually cycle to university, which takes about twenty minutes. It's cheaper than taking a motorbike taxi, and it's a nice way to wake myself up in the morning. When it's pouring with rain, though, I give in and book a ride through an app, because arriving soaking wet isn't ideal.",
+   "vocab": [
+    [
+     "wake myself up",
+     "làm mình tỉnh táo"
+    ],
+    [
+     "give in",
+     "chịu thua, nhượng bộ"
+    ],
+    [
+     "soaking wet",
+     "ướt sũng"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I425",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Possessive Case",
+   "t": "form",
+   "q": "The ___ section of the library is full of picture books. (CHILDREN)",
+   "a": [
+    "children's"
+   ],
+   "ex": "Số nhiều bất quy tắc (không tận cùng -s) → thêm 's."
+  }
+ },
+ {
+  "id": "I426",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "verb",
+   "q": "She has always ___ tea to coffee. (prefer)",
+   "a": [
+    "preferred"
+   ],
+   "ex": "Prefer có trọng âm cuối → preferred."
+  }
+ },
+ {
+  "id": "I427",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "complicated",
+   "why": "The adjective ends in -ed.",
+   "w": "The rules are very complicate.",
+   "r": "The rules are very complicated.",
+   "ex": [
+    "It is a complicated problem.",
+    "Do not make it complicated."
+   ],
+   "mem": "Complicate is a verb"
+  }
+ },
+ {
+  "id": "I428",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Emphasis: Emphatic do, Fronting, Cleft Sentences",
+   "q": "I ___ appreciate your help – it made a huge difference.",
+   "options": [
+    "have",
+    "does",
+    "do",
+    "am"
+   ],
+   "answer": 2,
+   "explain": "Trợ động từ nhấn mạnh do + V nguyên mẫu (thật sự…) với chủ ngữ I. \"am appreciate\" và \"have appreciate\" sai cấu trúc; \"does\" sai hòa hợp với I."
+  }
+ },
+ {
+  "id": "I429",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "A student visa interview",
+   "you": "Answer questions about where you will study, why, how you will pay and what you will do afterwards.",
+   "turn": {
+    "a": [
+     "What will you study, and where?",
+     "What course will you study, and at which university?",
+     "Which course have you been offered, and why did you choose that particular university?"
+    ],
+    "h": [
+     "I will study business at the University of Leeds.",
+     "I'll study business management at the University of Leeds. It has a good programme.",
+     "I've been offered a place on the business management master's at Leeds. I chose it for its strong links with industry and its one-year format."
+    ],
+    "tip": "Nói ngành học, trường và lý do chọn",
+    "br": [
+     [
+      "business|leeds|course|university|master",
+      "I see."
+     ],
+     [
+      "why|because|chose|choose|good",
+      "That is a reasonable reason."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I430",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "ja+ko",
+  "content": {
+   "word": "nevertheless",
+   "pos": "adv",
+   "ipaUK": "/ˌnevəðəˈles/",
+   "ipaUS": "/ˌnevərðəˈles/",
+   "vi": "tuy nhiên; dù vậy",
+   "def": "despite something that you have just mentioned",
+   "example": "The plan is expensive. Nevertheless, it is worth the investment.",
+   "translations": {
+    "ja": "それにもかかわらず, それでも",
+    "ko": "그럼에도; 그럼에도 불구하고; 그렇지 않아도"
+   }
+  }
+ },
+ {
+  "id": "I431",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "nowadays",
+   "why": "Nowadays is an adverb, so do not put in before it.",
+   "w": "In nowadays, many people use phones.",
+   "r": "Nowadays, many people use phones.",
+   "ex": [
+    "Nowadays, many people shop online.",
+    "Nowadays I walk to work."
+   ],
+   "mem": "Nowadays needs no IN"
+  }
+ },
+ {
+  "id": "I432",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "wrong": "Everyone are ready for the test.",
+   "right": "Everyone is ready for the test.",
+   "explanation_in_lang": "हिंदी में «सब लोग» के साथ बहुवचन क्रिया «हैं» आती है। अंग्रेज़ी में everyone एकवचन है और is लेता है।",
+   "lang": "hi"
+  }
+ },
+ {
+  "id": "I433",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Do you prefer borrowing books or buying them?",
+   "a": "It depends on the book. If it's something I'll only read once, I borrow it, because it saves money and space. But if I really love a book, I like to own a copy so I can underline things and read it again. My shelves are already packed, so I've become a bit more selective about what I buy.",
+   "vocab": [
+    [
+     "selective",
+     "kén chọn"
+    ],
+    [
+     "underline",
+     "gạch chân"
+    ],
+    [
+     "packed",
+     "chật kín"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I434",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "\"houses\" (danh từ số nhiều) được phát âm là:",
+   "options": [
+    "/ˈhaʊsɪz/",
+    "/haʊss/",
+    "/ˈhaʊzs/",
+    "/ˈhaʊzɪz/"
+   ],
+   "answer": 3,
+   "explain": "House /haʊs/ → houses /ˈhaʊzɪz/: âm /s/ đổi thành /z/. /ˈhaʊsɪz/ giữ /s/ là sai; hai cách đọc còn lại thiếu nguyên âm /ɪ/."
+  }
+ },
+ {
+  "id": "I435",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose the answer (A, B, C or D) which you think fits best according to the text.",
+   "n": 35,
+   "q": "What does the narrator mean by \"It was not quite a lie\"?",
+   "options": [
+    "She had said what her mother wanted to hear.",
+    "She had not yet read the whole ledger.",
+    "She believed that the greenhouse really was empty.",
+    "She was keeping what she had found to herself in order to respect her aunt."
+   ],
+   "a": 3,
+   "cue": "the nearest I could come to loyalty",
+   "explain": "The narrator says there is \"nothing\" in the greenhouse, which is false in a literal sense, but it protects her aunt's private record, so it is a form of loyalty."
+  }
+ },
+ {
+  "id": "I436",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "fr+hi",
+  "content": {
+   "word": "point at",
+   "pos": "phr v",
+   "ipaUK": "/ˈpɔɪnt ət/",
+   "ipaUS": "(same)",
+   "vi": "chỉ vào",
+   "def": "to show something by holding out your finger towards it",
+   "example": "One of the men is pointing at a chart on the screen.",
+   "translations": {
+    "fr": "indiquer la direction",
+    "hi": "पर संकेत दो"
+   }
+  }
+ },
+ {
+  "id": "I437",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "vi_source": "Hình phễu in → on → at: càng cụ thể càng hẹp",
+   "lang": "pt",
+   "translation": "Formato de funil em → em → em: quanto mais específico, mais estreito"
+  }
+ },
+ {
+  "id": "I438",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "vi_source": "Dạng yếu nâng cao: should have, would have…",
+   "lang": "th",
+   "translation": "รูปเสียงเบาขั้นสูง: should have, would have…"
+  }
+ },
+ {
+  "id": "I439",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Is it acceptable to turn historical buildings into hotels or shops?",
+   "a": "Generally, yes, as long as the character of the building is respected. An empty heritage building tends to fall apart because nobody pays for its upkeep, whereas a hotel or café brings in income that can fund repairs. A good example is an old factory converted into a bookshop where the original beams and brickwork are kept. The problem only arises when owners rip out the interior and leave nothing but the outer walls, because then it's historical in name only.",
+   "vocab": [
+    [
+     "fall apart",
+     "xuống cấp, đổ nát"
+    ],
+    [
+     "upkeep",
+     "chi phí/công việc bảo trì"
+    ],
+    [
+     "in name only",
+     "chỉ trên danh nghĩa"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I440",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "rewrite",
+   "q": "She tries to visit her grandparents every week.",
+   "start": "Last year, she",
+   "a": [
+    "Last year, she tried to visit her grandparents every week."
+   ],
+   "ex": "Phụ âm + y → ied: tried."
+  }
+ },
+ {
+  "id": "I441",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "vi_source": "Nhân viên trung thành tạo dựng được mối quan hệ tin cậy với đồng nghiệp và cấp trên.",
+   "lang": "de",
+   "translation": "Loyale Mitarbeiter bauen vertrauensvolle Beziehungen zu Kollegen und Vorgesetzten auf."
+  }
+ },
+ {
+  "id": "I442",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "tr+zh",
+  "content": {
+   "word": "spill",
+   "pos": "v",
+   "ipaUK": "/spɪl/",
+   "ipaUS": "(same)",
+   "vi": "làm đổ, tràn",
+   "def": "to accidentally pour liquid out",
+   "example": "He accidentally spilled coffee on the contract during the meeting.",
+   "translations": {
+    "tr": "dökmek",
+    "zh": "洒"
+   }
+  }
+ },
+ {
+  "id": "I443",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "conclusion",
+   "why": "The linking phrase has no article.",
+   "w": "In the conclusion, I think both ideas work.",
+   "r": "In conclusion, I think both ideas work.",
+   "ex": [
+    "We came to a conclusion.",
+    "In conclusion, thank you for listening."
+   ],
+   "mem": "In conclusion"
+  }
+ },
+ {
+  "id": "I444",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Admitting a mistake to your boss",
+   "you": "Tell him about the mistake, say how serious it is, take responsibility, propose a fix and how to avoid it again.",
+   "turn": {
+    "a": [
+     "What kind of mistake?",
+     "I see. What kind of mistake was it, and how big is it?",
+     "I see. What exactly went wrong, and how big a problem are we talking about?"
+    ],
+    "h": [
+     "I wrote the wrong price. It is too low.",
+     "I used last year's price, so the invoice is two thousand pounds too low.",
+     "I used last year's price list by accident, so the invoice is two thousand pounds too low. It hasn't been paid yet, which is fortunate."
+    ],
+    "tip": "Mô tả lỗi và mức độ nghiêm trọng",
+    "br": [
+     [
+      "price|low|wrong|pounds|thousand|list",
+      "Right, so we undercharged them."
+     ],
+     [
+      "paid|yet|fortunate|luckily",
+      "That's good news at least."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I445",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Dense Nominal Style and the Stylistic Passive",
+   "q": "She had her bag ___ at the station.",
+   "options": [
+    "steal",
+    "stealing",
+    "stolen",
+    "to steal"
+   ],
+   "answer": 2,
+   "explain": "Causative: have + tân ngữ + V-ed. Các dạng khác sai. → câu đúng: She had her bag stolen at the station."
+  }
+ },
+ {
+  "id": "I446",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "vi_source": "loài có nguy cơ tuyệt chủng",
+   "lang": "ja",
+   "translation": "絶滅の危機に瀕している種"
+  }
+ },
+ {
+  "id": "I447",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Full Range of Inversion",
+   "t": "fill",
+   "q": "Nowhere ___ there more evidence of this than in Asia. (be)",
+   "a": [
+    "is"
+   ],
+   "ex": "Nowhere + is there + S; hiện tại."
+  }
+ },
+ {
+  "id": "I448",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "vi_source": "Thân 1: nguyên nhân – công việc kém ổn định (tái cấu trúc), thay đổi giá trị của người trẻ, nền tảng tuyển dụng trực tuyến",
+   "lang": "zh",
+   "translation": "茎一：原因——工作不稳定（重组）、年轻人价值观改变、在线招聘平台"
+  }
+ },
+ {
+  "id": "I449",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Discussing your own performance review",
+   "you": "Describe your main achievements with an example, admit one area to improve, and suggest goals for next year.",
+   "turn": {
+    "a": [
+     "Good. What goal do you want for next year?",
+     "Good. So what goals would you like to set for next year?",
+     "That's a fair point, and we can arrange support. Looking ahead, what goals would you like to set for next year?"
+    ],
+    "h": [
+     "I want to lead a new project.",
+     "I'd like to lead another big project and give two presentations to the management team.",
+     "I'd like to lead a larger cross-team project next year and present the results to management, which would let me work on my confidence in a real setting."
+    ],
+    "tip": "Đề xuất mục tiêu cho năm sau",
+    "br": [
+     [
+      "lead|project|manage|present|goal",
+      "I think that is realistic."
+     ],
+     [
+      "train|course|learn|coach",
+      "We can arrange that."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I450",
+  "kind": "exam-readtest",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "The Long Winter Sleep",
+   "n": 3,
+   "text": "Laboratory animals hibernate for longer than wild ones.",
+   "a": "NOT GIVEN",
+   "cue": "animals kept in unchanging laboratory conditions"
+  }
+ }
+]
