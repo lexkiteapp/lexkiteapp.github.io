@@ -41,7 +41,7 @@ async function fetchItem(it, dir) {
 }
 
 async function drillCode(OUT) {
-  const inc = (loadLedger('infra/backups/code-mirror.json', { items: [] }).items || [])[0], fulls = loadJson('infra/backups/code-bundle.json', { items: [] }).items || [];
+  const inc = (loadLedger('infra/backups/code-mirror.json', { items: [] }).items || [])[0], fulls = loadLedger('infra/backups/code-bundle.json', { items: [] }).items || [];
   const full = inc ? fulls.find(x => x.name === inc.baseName) : fulls[0];
   if (!full) throw new Error('không có bản đầy đủ' + (inc ? ' ' + inc.baseName : '') + ' trong sổ code-bundle');
   const f = await fetchItem(full, OUT), i = inc ? await fetchItem(inc, OUT) : null;
