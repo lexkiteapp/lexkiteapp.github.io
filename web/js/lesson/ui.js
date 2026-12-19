@@ -281,8 +281,9 @@
       const pc = Math.round(s.progress * 100), fl = $('#lsnFill'), pe = $('#lsnPct'), qn2 = $('#lsnQn'), cb = $('#lsnCombo'), ct = $('#lsnComboT');
       if (fl) fl.style.width = pc + '%'; b.setAttribute('aria-valuenow', pc); if (pe) pe.textContent = pc + '%';
       if (qn2) qn2.textContent = t('Câu {a}/{b}', { a: Math.min(s.solved + 1, s.total), b: s.total });
-      const kind = s.combo >= 3 ? '' : (cur && TITLE(cur)) || '';
-      if (ct) ct.textContent = s.combo >= 3 ? t('COMBO ×{n}', { n: s.combo }) : kind; if (cb) { cb.classList.toggle('on', s.combo >= 3); cb.style.visibility = ct && ct.textContent ? 'visible' : ''; const ic = cb.querySelector('.material-symbols-outlined'); if (ic) ic.textContent = s.combo >= 3 ? 'local_fire_department' : 'edit_note'; }
+      const half = s.total >= 6 && s.solved === Math.floor(s.total / 2), last = s.total >= 3 && s.solved === s.total - 1; // nhịp bài: giữa chặng / câu cuối → lời nhắn thay nhãn dạng câu (không combo)
+      const kind = s.combo >= 3 ? '' : last ? t('Câu cuối rồi!') : half ? t('Nửa chặng rồi!') : (cur && TITLE(cur)) || '';
+      if (ct) ct.textContent = s.combo >= 3 ? t('COMBO ×{n}', { n: s.combo }) : kind; if (cb) { cb.classList.toggle('on', s.combo >= 3); cb.style.visibility = ct && ct.textContent ? 'visible' : ''; const ic = cb.querySelector('.material-symbols-outlined'); if (ic) ic.textContent = s.combo >= 3 ? 'local_fire_department' : last || half ? 'flag' : 'edit_note'; }
       if (window.Feel && Feel.on) { if (Feel.fill) Feel.fill(b, pc); if (Feel.combo && s.combo >= 3 && cb) Feel.combo(cb, s.combo); }
       return;
     }
@@ -677,6 +678,8 @@
     if (m) { const sub = document.createElement('span'); sub.className = 'lsn-osub block text-[11px] leading-[14px] tracking-[0.04em] font-semibold break-words ' + (good ? 'lt:text-[#0F6B63] dk:text-[#4FD1C5]' : bad ? 'lt:text-[#900f00] dk:text-[#ff8a7a]' : 'lt:text-[#4A5F65] dk:text-[#9DB5BA]'); sub.lang = document.documentElement.lang || ''; sub.dir = 'auto'; sub.textContent = m; box.appendChild(sub); }
     box.insertAdjacentHTML('afterend', good || bad ? `<div class="lsn-otag mt-1 flex items-center gap-1 ${good ? 'lt:text-[#0D6964] dk:text-[#4FD1C5]' : 'lt:text-[#ba1a1a] dk:text-[#ff8a7a]'}" lang="${esc(document.documentElement.lang || '')}" dir="auto"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">${good ? 'check' : 'arrow_downward'}</span><span class="text-[11px] leading-[14px] tracking-[0.04em] font-bold">${esc(good ? t('Lựa chọn đúng') : t('Đáp án của bạn'))}</span></div>` : '<div class="h-4" aria-hidden="true"></div>');
   }
+  // Lời khen đổi theo nhịp (đỡ nhàm): combo ≥ 5 → "Quá đỉnh!", còn lại xoay 3 câu theo số câu đã xong. Chỉ chữ, không đổi bố cục.
+  function praise(combo) { return combo >= 5 ? t('Quá đỉnh!') : [t('Đúng rồi!'), t('Chuẩn rồi!'), t('Tuyệt!')][(L.sess.solved || 0) % 3]; }
   function feedbackV2(it, ok) {
     const foot = $('#lsnFoot'), c = it.card, last = L.sess.log.slice(-1)[0] || {}, qf = view.querySelector('.lsn-qfoot'), combo = L.sess.combo, streak = App.streak ? App.streak() : 0;
     if (qf) { qf.hidden = true; qf.after(foot); }
@@ -693,7 +696,7 @@
     const en = sentOf(it), box = c ? `<div class="${ST.BOOST}" id="lsnBoost" hidden></div><div class="${ST.XP}" id="lsnXp" hidden></div>` : en ? `<div class="${ST.XP}" id="lsnXp" hidden></div>` : '';
     const extra = pills + dictDiff(it) + (it.type === 'fix' ? `<p class="lsn-fixed m-0 text-[15px] leading-5 font-bold" lang="en">✓ ${esc(it.fixed)}</p>${it.note ? `<p class="m-0 text-[13px] leading-[18px]" lang="en">${esc(it.note)}</p>` : ''}` : '') + (en ? '<div id="lsnCard" class="lsn-fb"></div>' : '') + storyWhy(it);
     const q = { qkind: '', qpre: '', qpick: '', qpost: '' }; // đáp án chỉ hiện MỘT lần, ngay tại chỗ (viên tô màu trong câu / thẻ đáp án / ô nhập): không còn thẻ lặp câu trên cùng
-    const d = Object.assign(ok ? { head: t('Đúng rồi!'), xp: last.retry ? '' : '+2 XP' } : { head: it.type === 'match' ? t('Có cặp ghép nhầm') : t('Chưa đúng'), answer: it.type === 'match' ? '' : it.answer }, dict, q, { extra, boxes: box ? `<div class="lsn-fb flex flex-col gap-[0.5rem]">${box}</div>` : '' });
+    const d = Object.assign(ok ? { head: praise(combo), xp: last.retry ? '' : '+2 XP' } : { head: it.type === 'match' ? t('Có cặp ghép nhầm') : t('Chưa đúng'), answer: it.type === 'match' ? '' : it.answer }, dict, q, { extra, boxes: box ? `<div class="lsn-fb flex flex-col gap-[0.5rem]">${box}</div>` : '' });
     const K = ok ? 'feedback-correct' : 'feedback-wrong', o2 = ST2[K](d);
     foot.innerHTML = `<div class="v2s-${K}">${o2.main}</div>`;
     view.querySelectorAll('.lsn-fq').forEach(x => x.remove());

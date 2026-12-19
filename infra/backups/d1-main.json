@@ -4,6 +4,46 @@
  "db": "lexkite-sync",
  "items": [
   {
+   "name": "lexkite-d1-main-20261219.bak.ndjson",
+   "day": "2026-12-19",
+   "week": "2026-W51",
+   "at": "2026-12-19T05:28:18.090Z",
+   "sha256": "9b77fe5e75737a13d68f08db46cb3f2e4364f0876f54b2e837501c6aa0a068da",
+   "size": 5711124,
+   "rows": 1564,
+   "counts": {
+    "users": 364,
+    "docs": 505,
+    "league_member": 27,
+    "league_week": 64,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 513,
+    "reports": 16,
+    "report_events": 51,
+    "config": 22,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 1,
+    "api_keys": 1
+   },
+   "copies": [
+    {
+     "driveId": 27,
+     "fileId": "1I_pUFwJ3RtcbsYAg2CDK0sS3q-t5E3fL"
+    },
+    {
+     "driveId": 30,
+     "fileId": "1HOGxJxiHAlgBkRRFJvuFwR0m5gEZsDpV"
+    }
+   ]
+  },
+  {
    "name": "lexkite-d1-main-20261218.bak.ndjson",
    "day": "2026-12-18",
    "week": "2026-W51",
@@ -524,45 +564,6 @@
    ]
   },
   {
-   "name": "lexkite-d1-main-20261130.bak.ndjson",
-   "week": "2026-W49",
-   "at": "2026-11-30T08:08:04.683Z",
-   "sha256": "c39c50db4f3bb69931fe79b21f56e5e584f939a0ffff8a1b92e8809035c01222",
-   "size": 3780565,
-   "rows": 1296,
-   "counts": {
-    "users": 243,
-    "docs": 384,
-    "league_member": 19,
-    "league_week": 39,
-    "classes": 0,
-    "class_member": 0,
-    "class_task": 0,
-    "class_progress": 0,
-    "notices": 0,
-    "notice_reads": 0,
-    "vid_uid": 341,
-    "reports": 13,
-    "report_events": 40,
-    "config": 21,
-    "quota_config": 0,
-    "quota_allow": 0,
-    "quota_block": 0,
-    "quota_flag": 0,
-    "api_keys": 196
-   },
-   "copies": [
-    {
-     "driveId": 2,
-     "fileId": "1APWfK__NfrNxU-9YEj4CHqTdSXcbu_sk"
-    },
-    {
-     "driveId": 42,
-     "fileId": "1uNWU7nqI4TBlLs26DJuO-ZbuhT1Bgwj7"
-    }
-   ]
-  },
-  {
    "name": "lexkite-d1-main-20261123.bak.ndjson",
    "week": "2026-W48",
    "at": "2026-11-23T07:28:39.755Z",
@@ -758,5 +759,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T05:28:02.245Z"
+ "updated": "2026-12-19T05:28:18.090Z"
 }

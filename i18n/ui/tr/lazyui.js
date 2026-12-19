@@ -176,7 +176,6 @@
 "Chưa có từ nào để chia sẻ":"Henüz paylaşılacak kelime yok",
 "Chưa có từ nào để nghe.":"Henüz oynanacak kelime yok.",
 "Chưa có từ sắp quên":"Henüz unutulmaya yüz tutan kelime yok",
-"Chưa dịch được cả câu – nghĩa từng từ:":"Cümlenin tamamı çevrilemedi. Kelimelerin anlamları:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"Gönderilemedi. Lütfen tekrar deneyin veya support@lexkite.com adresine e-posta gönderin.",
 "Chưa nêu rõ quan điểm.":"Pozisyon açıkça belirtilmemiştir.",
 "Chưa thấy cấu trúc của bài trong câu.":"Bu dersin yapısı henüz cümlenizde yok.",

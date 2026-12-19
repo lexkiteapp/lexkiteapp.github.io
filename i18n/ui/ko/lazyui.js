@@ -176,7 +176,6 @@
 "Chưa có từ nào để chia sẻ":"아직 공유할 단어가 없습니다.",
 "Chưa có từ nào để nghe.":"아직 재생할 단어가 없습니다.",
 "Chưa có từ sắp quên":"아직 잊어 가는 단어가 없어요",
-"Chưa dịch được cả câu – nghĩa từng từ:":"문장 전체를 번역하지 못했습니다. 단어별 뜻:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"보낼 수 없습니다. 다시 시도하거나 support@lexkite.com으로 이메일을 보내주세요.",
 "Chưa nêu rõ quan điểm.":"입장이 명확히 밝혀지지 않았습니다.",
 "Chưa thấy cấu trúc của bài trong câu.":"이 수업의 구조가 아직 문장에 포함되어 있지 않습니다.",

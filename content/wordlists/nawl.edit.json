@@ -2090,5 +2090,68 @@
  "parenthesis": {
   "def": "one of a pair of brackets ( ); also extra information inside a sentence",
   "ex": "Write the abbreviation in a parenthesis after the full name."
+ },
+ "critically": {
+  "def": "in a careful way that judges quality, truth, or importance",
+  "ex": "Students should read advertisements critically instead of believing every claim.",
+  "pos": "adv",
+  "vi": "một cách phê phán",
+  "level": "B2"
+ },
+ "discourse": {
+  "def": "serious spoken or written discussion about a particular subject",
+  "ex": "Public discourse about education often focuses on funding and teacher training.",
+  "pos": "n",
+  "vi": "diễn ngôn, thảo luận",
+  "level": "C1"
+ },
+ "interestingly": {
+  "def": "used to introduce a fact that is surprising or worth noticing",
+  "ex": "Interestingly, older customers preferred the simpler design over the colorful one.",
+  "pos": "adv",
+  "vi": "điều thú vị là",
+  "level": "B2"
+ },
+ "nonlinear": {
+  "def": "not changing at a steady rate or in a straight line",
+  "ex": "The graph shows a nonlinear pattern as temperature rises during summer.",
+  "pos": "adj",
+  "vi": "phi tuyến tính",
+  "level": "C1"
+ },
+ "onwards": {
+  "def": "continuing forward from a particular time or point",
+  "ex": "From April onwards, the shop will stay open later each evening.",
+  "pos": "adv",
+  "vi": "trở đi, về sau",
+  "level": "B2"
+ },
+ "primitive": {
+  "def": "simple and early in development, without advanced features or methods",
+  "ex": "Early farmers used primitive tools made from stone and wood.",
+  "pos": "adj",
+  "vi": "nguyên thủy, thô sơ",
+  "level": "B2"
+ },
+ "randomize": {
+  "def": "to arrange or choose things by chance rather than pattern",
+  "ex": "Researchers randomize participants so each group starts with similar characteristics.",
+  "pos": "v",
+  "vi": "ngẫu nhiên hóa",
+  "level": "C1"
+ },
+ "symbolic": {
+  "def": "representing an idea or quality rather than having practical effect",
+  "ex": "Planting the first tree was a symbolic start to the project.",
+  "pos": "adj",
+  "vi": "mang tính biểu tượng",
+  "level": "B2"
+ },
+ "whichever": {
+  "def": "any one of a set, no matter which is chosen",
+  "ex": "Choose whichever payment method is easiest for your family budget.",
+  "pos": "det",
+  "vi": "bất cứ cái nào",
+  "level": "B1"
  }
 }
