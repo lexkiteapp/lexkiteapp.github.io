@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/ar/longaudio.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.ar=Object.assign(D.ar||{},{_rzeb:"استماع للامتحانات بأصوات حقيقية",_o81d:"لا توجد دروس بعد – قريبًا.",_obvd:"إيقاف",_yqes:"الأصوات الحقيقية متوقفة مؤقتًا – يستخدم التطبيق صوت الحاسوب.",_6j0m:"حوارات يومية بأصوات حقيقية",_2lkl:"استمع إلى هذا الدرس",_d64c:"عرض النص",_fqca:"إخفاء النص"});})(typeof self!=='undefined'?self:this);
