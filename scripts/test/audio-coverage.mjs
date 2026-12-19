@@ -38,3 +38,9 @@ import fs from 'node:fs';
 assert.ok(!/noHq:\s*!!o\.voice/.test(fs.readFileSync('web/js/lesson/teacher.js', 'utf8')), 'web/js/lesson/teacher.js: dự phòng không được bỏ qua giọng Kokoro (noHq)');
 // Commit chỉ mục 1 dòng khi nhiều workflow cùng ghi (scripts/ci/commit-regen.sh)
 await import('./commit-regen.mjs');
+// --list: danh sách cụ thể phần thiếu (nhóm·giọng·loại·chữ·khóa) khớp ĐÚNG số "thiếu" của bảng độ phủ → chia Kokoro/giọng người không lệch số
+{
+  const { measure, missingList } = await import('../audio/coverage.mjs'), m = await measure(), rows = await missingList();
+  assert.equal(rows.length, Object.values(m).reduce((a, x) => a + x.missing, 0), 'missingList khớp tổng thiếu của measure');
+  assert.ok(rows.every(r => r.length === 5 && r[4]), 'mỗi dòng đủ 5 cột và có khóa');
+}

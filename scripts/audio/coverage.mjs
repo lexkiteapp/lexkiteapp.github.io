@@ -26,6 +26,16 @@ export async function measure() {
   return out;
 }
 // Từ (chưa) có giọng Kokoro của MỌI giọng (thuần theo dữ liệu repo) – cổng xuất lô lexicon-expand dùng: lô mới nhiều từ chưa có giọng làm npm test đỏ (06/11: 54 từ > GRACE ${GRACE})
+// Danh sách CỤ THỂ phần thiếu: nhóm · giọng · loại (câu/từ) · chữ · khóa (--list [tệp.tsv]) → từ đó chia: Kokoro (audio.yml, miễn phí) hay gói giọng người (Muse)
+export async function missingList() {
+  const { jobs, groups } = collect(), { have } = readIndex(), res = readRes(), rows = [];
+  for (const [g, keys] of groups) for (const k of keys) if (!have.has(k)) { const j = jobs.get(k) || {}; rows.push([g, j.voice || '?', 'câu', (j.text || '').replace(/\s+/g, ' '), k]); }
+  const ex0 = process.env.WORD_AUDIO_EXPAND; process.env.WORD_AUDIO_EXPAND = '1';
+  const words = await wordCorpus().finally(() => { if (ex0 == null) delete process.env.WORD_AUDIO_EXPAND; else process.env.WORD_AUDIO_EXPAND = ex0; });
+  const { KVoice } = (() => { const c = { self: {} }; c.self = c; new Function('self', fs.readFileSync('web/js/listen/kvoice.js', 'utf8'))(c); return c; })();
+  VOICES.forEach((v, i) => words.forEach(w => { if (!((res.get(w) || [])[i] === 'ok' || have.has(KVoice.lineKey(v, w)))) rows.push([`words-${v === 'af_heart' ? 'us' : 'uk'}`, v, 'từ', w, KVoice.lineKey(v, w)]); }));
+  return rows;
+}
 export function wordsWithoutAudio(words) {
   const { have } = readIndex(), res = readRes(), { KVoice } = (() => { const c = { self: {} }; c.self = c; new Function('self', fs.readFileSync('web/js/listen/kvoice.js', 'utf8'))(c); return c; })();
   return words.filter(w => VOICES.some((v, i) => !((res.get(w) || [])[i] === 'ok' || have.has(KVoice.lineKey(v, w)))));
@@ -55,6 +65,8 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const m = await measure(), A = process.argv, floor = readFloor(), md = `## Độ phủ giọng Kokoro dựng sẵn\n${table(m)}`;
   console.log(md);
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md + '\n');
+  if (A.includes('--list')) { const rows = await missingList(), f = A[A.indexOf('--list') + 1]; const tsv = ['nhom\tgiong\tloai\tchu\tkhoa', ...rows.map(r => r.join('\t'))].join('\n') + '\n';
+    if (f && !f.startsWith('--')) fs.writeFileSync(f, tsv); else process.stdout.write(tsv); const by = {}; for (const r of rows) { const k = `${r[1]} · ${r[2]}`; by[k] = (by[k] || 0) + 1; } console.log(`✓ ${rows.length} mục thiếu — ` + Object.entries(by).map(([k, n]) => `${k}: ${n}`).join(' · ')); }
   if (A.includes('--ratchet')) { fs.writeFileSync(FLOOR, JSON.stringify(ratchet(m, floor), null, 1) + '\n'); console.log(`✓ sàn → ${FLOOR}`); }
   if (A.includes('--check')) { const bad = verdict(m, floor); if (bad.length) { console.error('✗ độ phủ giọng Kokoro tụt:\n  ' + bad.join('\n  ')); process.exit(1); } console.log('✓ độ phủ không tụt dưới sàn'); }
 }
