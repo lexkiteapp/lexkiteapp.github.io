@@ -8,6 +8,9 @@ N = EnglishTextNormalizer()
 def _num(t):
     """7:45 / 7.45 / $1,250.99 / 3rd: Whisper và văn bản viết số khác nhau → bỏ dấu ngăn trong số và hậu tố thứ tự trước khi so (không đổi ngưỡng WER)."""
     return re.sub(r'\b(\d+)(?:st|nd|rd|th)\b', r'\1', re.sub(r'(?<=\d)[:.,](?=\d)', '', t))
+def phone_dash(t):
+    """Dãy chữ số đọc từng chữ ("0, 7, 7, 3, 4 – 5, 9, 2, 6, 1, 8"): gạch ngang giữa hai nhóm là chỗ NGẮT, không phải khoảng ("to" do spoken()) → thay bằng dấu cách. Chỉ khi hai bên là danh sách chữ số cách bằng dấu phẩy; "5–10" vẫn đọc "to"."""
+    return re.sub(r'(\d,\s*\d)\s*[–—]\s*(\d,)', r'\1 \2', t)
 def _dig(t):
     """Chuỗi số đọc từng chữ ("0, 7, 7, 3, 4 – 5, 9…") và máy ghi liền/nhóm khác nhau ("07734 592618", "07 945 318") → gộp các token toàn chữ số liền nhau thành một: chuỗi chữ số vẫn phải khớp từng chữ (trừ số 0 đầu dãy – chuẩn hoá Whisper bỏ), không đổi ngưỡng WER."""
     o = []

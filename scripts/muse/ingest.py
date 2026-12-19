@@ -12,7 +12,7 @@ ap = argparse.ArgumentParser(); [ap.add_argument('--' + k, required=True) for k 
 from prosody import normalize, spoken
 import asr_lib
 from asr_lib import hear
-from av3lib import gate, _wer, encode, pcm16, WER_MAX
+from av3lib import gate, _wer, encode, pcm16, WER_MAX, phone_dash
 from noise import noise_snr, SNR_MIN
 COMP = 'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=1'   # nén nhẹ: đỉnh người thu cao hơn TTS → đạt −16 LUFS mà không kẹp mạnh
 TRIM = 'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,areverse,' + COMP
@@ -83,7 +83,7 @@ for it in json.load(open(a.plan)):
         if not why and it.get('pub'): shutil.copyfile(dst, f"{a.out}/{it['keys'][0]}-s3.mp3"); res[it['keys'][0]] = f'ok|5.00|{wer:.3f}|L'   # xuất bản (tầng L = bản ngữ đa ngôn ngữ; không tính vào cổng TB-lô TTS)
         continue
     if not os.path.exists(src): print('thiếu', it['file']); continue
-    ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(it['text']); t = normalize(txt)
+    ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(phone_dash(it['text'])); t = normalize(txt)
     try:
         raw16 = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', src, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-']), np.float32); snr = noise_snr(raw16)   # nền đo trên bản GỐC (chưa cắt lặng)
         if snr is not None and snr < SNR_MIN: raise ValueError(f'nhiễu nền SNR {snr:.0f} dB')
