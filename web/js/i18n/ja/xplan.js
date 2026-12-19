@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/ja/xplan.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.ja=Object.assign(D.ja||{},{_kmt4:"今週の3つのこと",_e2rr:"どこで点を落としているか分かり、的確に練習できます",_q5tj:"これらは今日のプランにも表示されます。",_9ijg:"{part} をもう一度練習しましょう（現在 {p}%）",_i6rd:"直近の{n}個のミスをやり直しましょう",_6xm4:"一番弱い分野：15分、終わったら解説を読みましょう",_e3wv:"2番目に弱い分野：10分、終わったら解説を読みましょう",_buoj:"自分で答えを思い出しましょう。ミスノートで間隔をあけて復習できます",_b4rn:"一番弱い問題タイプを見る",_gjty:"目標 {b}",_x1u0:"試験日と目標を設定する"});})(typeof self!=='undefined'?self:this);
